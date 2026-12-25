@@ -24,7 +24,7 @@ public class BaoQingTianOptionUIController : UIControllerBase
 	[AutoBind("./LiziDummy", AutoBindAttribute.InitState.NotInit, false)]
 	private GameObject m_lizi;
 
-	public bool IsUnlock => GameStaticVar.gamePlayer._0024NiD(m_config.CaseId)?.QuestionClueIds.Contains(m_config.ID) ?? false;
+	public bool IsUnlock => GameStaticVar.gamePlayer._0024PjD(m_config.CaseId)?.QuestionClueIds.Contains(m_config.ID) ?? false;
 
 	public int ID => m_config.ID;
 
@@ -33,46 +33,46 @@ public class BaoQingTianOptionUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateItem(ConfigDataBaoQingTianQuestionClueInfo _1, Action<BaoQingTianOptionUIController> _1, GameObject _1)
+	public void UpdateItem(ConfigDataBaoQingTianQuestionClueInfo p1, Action<BaoQingTianOptionUIController> p2, GameObject p3)
 	{
-		m_config = _1;
+		m_config = p1;
 		m_commonUIStateController.SetToUIStateExtra("CanClick");
 		if (m_button == null)
 		{
 			gameObject.AddComponent<EmptyImage>();
 			m_button = gameObject.AddComponent<Button>();
 			m_button.onClick.AddListener(OnButtonClick);
-			m_clickAction = _1;
+			m_clickAction = p2;
 		}
 		if (lizi == null)
 		{
-			lizi = UnityEngine.Object.Instantiate(_1);
+			lizi = UnityEngine.Object.Instantiate(p3);
 			lizi.transform.position = Vector3.zero;
 			lizi.transform.SetParent(m_lizi.transform, worldPositionStays: false);
 			lizi.SetActive(value: false);
 		}
 	}
 
-	public void OnClick(bool _1, bool _1)
+	public void OnClick(bool p1, bool p2)
 	{
 		if (IsUnlock)
 		{
-			lizi.SetActive(_1);
-			if (_1)
+			lizi.SetActive(p1);
+			if (p1)
 			{
 				lizi.GetComponent<ParticleSystem>().Play(withChildren: true);
 			}
 			CommonUIStateController commonUIStateController = m_commonUIStateController;
-			string text;
-			if (_1)
+			string p3;
+			if (p1)
 			{
-				text = "OnClick";
+				p3 = "OnClick";
 			}
 			else
 			{
-				text = (_1 ? "Freezed" : "CanClick");
+				p3 = (p2 ? "Freezed" : "CanClick");
 			}
-			commonUIStateController.SetToUIStateExtra(text);
+			commonUIStateController.SetToUIStateExtra(p3);
 		}
 	}
 

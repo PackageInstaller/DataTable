@@ -14,32 +14,32 @@ public class ActorPlayAnimationBehaviour : PlayableBehaviour
 
 	public int interactionID;
 
-	public override void OnPlayableCreate(Playable _1)
+	public override void OnPlayableCreate(Playable p1)
 	{
 		Debug.Log("[ActorPlayAnimation] Init.");
-		director = _1.GetGraph().GetResolver() as PlayableDirector;
+		director = p1.GetGraph().GetResolver() as PlayableDirector;
 	}
 
-	public override void OnBehaviourPlay(Playable _1, FrameData _1)
+	public override void OnBehaviourPlay(Playable p1, FrameData p2)
 	{
 		Debug.Log("[ActorPlayAnimation] Play.");
 		if (interactionID > 0)
 		{
-			Singleton<EventManager>.Instance._0024wNb(EventID.CampInteraction, actorID, interactionID);
+			Singleton<EventManager>.Instance._0024cOb(EventID.CampInteraction, actorID, interactionID);
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024wNb(EventID.PlayAnimation, actorID, aniStateName);
+			Singleton<EventManager>.Instance._0024cOb(EventID.PlayAnimation, actorID, aniStateName);
 		}
-		base.OnBehaviourPlay(_1, _1);
+		base.OnBehaviourPlay(p1, p2);
 	}
 
-	public override void OnGraphStop(Playable _1)
+	public override void OnGraphStop(Playable p1)
 	{
 		if (interactionID <= 0)
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.RestoreAnimation, actorID);
+			Singleton<EventManager>.Instance._0024BOb(EventID.RestoreAnimation, actorID);
 		}
-		base.OnGraphStop(_1);
+		base.OnGraphStop(p1);
 	}
 }

@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public sealed class ConveneOperationalActivityInfo : OperationalActivityInfoBase
 {
 	[CompilerGenerated]
-	private int _0024OlA;
+	private int _0024HLA;
 
 	[CompilerGenerated]
-	private int _0024plA;
+	private int _0024iLA;
 
 	public int ReceiveRewardIndexes
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024OlA;
+			return _0024HLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OlA = value;
+			_0024HLA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public sealed class ConveneOperationalActivityInfo : OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024plA;
+			return _0024iLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024plA = value;
+			_0024iLA = value;
 		}
 	}
 }

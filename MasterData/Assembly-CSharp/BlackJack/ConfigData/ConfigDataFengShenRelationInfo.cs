@@ -139,17 +139,17 @@ public sealed class ConfigDataFengShenRelationInfo : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFengShenRelationInfo(ConfigDataFengShenRelationInfo _1)
+	public ConfigDataFengShenRelationInfo(ConfigDataFengShenRelationInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharId_ = _1.CharId_;
-		RoundId_ = _1.RoundId_;
-		Loop_ = _1.Loop_;
-		Schedule_ = _1.Schedule_;
-		MapEventRandomId_ = _1.MapEventRandomId_;
-		FixedMapEvents_ = _1.FixedMapEvents_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharId_ = p1.CharId_;
+		RoundId_ = p1.RoundId_;
+		Loop_ = p1.Loop_;
+		Schedule_ = p1.Schedule_;
+		MapEventRandomId_ = p1.MapEventRandomId_;
+		FixedMapEvents_ = p1.FixedMapEvents_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -159,51 +159,51 @@ public sealed class ConfigDataFengShenRelationInfo : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFengShenRelationInfo);
+		return Equals(p1 as ConfigDataFengShenRelationInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFengShenRelationInfo _1)
+	public bool Equals(ConfigDataFengShenRelationInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (RoundId != _1.RoundId)
+		if (RoundId != p1.RoundId)
 		{
 			return false;
 		}
-		if (Loop != _1.Loop)
+		if (Loop != p1.Loop)
 		{
 			return false;
 		}
-		if (Schedule != _1.Schedule)
+		if (Schedule != p1.Schedule)
 		{
 			return false;
 		}
-		if (MapEventRandomId != _1.MapEventRandomId)
+		if (MapEventRandomId != p1.MapEventRandomId)
 		{
 			return false;
 		}
-		if (!FixedMapEvents_.Equals(_1.FixedMapEvents_))
+		if (!FixedMapEvents_.Equals(p1.FixedMapEvents_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -249,42 +249,42 @@ public sealed class ConfigDataFengShenRelationInfo : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharId);
 		}
 		if (RoundId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RoundId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RoundId);
 		}
 		if (Loop != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Loop);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Loop);
 		}
 		if (Schedule != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Schedule);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Schedule);
 		}
 		if (MapEventRandomId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(MapEventRandomId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MapEventRandomId);
 		}
-		FixedMapEvents_.WriteTo(_1, _repeated_FixedMapEvents_codec);
+		FixedMapEvents_.WriteTo(p1, _repeated_FixedMapEvents_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -325,40 +325,40 @@ public sealed class ConfigDataFengShenRelationInfo : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFengShenRelationInfo _1)
+	public void MergeFrom(ConfigDataFengShenRelationInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		if (_1.RoundId != 0)
+		if (p1.RoundId != 0)
 		{
-			RoundId = _1.RoundId;
+			RoundId = p1.RoundId;
 		}
-		if (_1.Loop != 0)
+		if (p1.Loop != 0)
 		{
-			Loop = _1.Loop;
+			Loop = p1.Loop;
 		}
-		if (_1.Schedule != 0)
+		if (p1.Schedule != 0)
 		{
-			Schedule = _1.Schedule;
+			Schedule = p1.Schedule;
 		}
-		if (_1.MapEventRandomId != 0)
+		if (p1.MapEventRandomId != 0)
 		{
-			MapEventRandomId = _1.MapEventRandomId;
+			MapEventRandomId = p1.MapEventRandomId;
 		}
 		if (FixedMapEvents_ == CommonFields.DefaultIntPairs)
 		{
 			FixedMapEvents_ = CommonFields.TempIntPairs;
-			FixedMapEvents_.Add(_1.FixedMapEvents_);
+			FixedMapEvents_.Add(p1.FixedMapEvents_);
 			if (FixedMapEvents_.Count != 0)
 			{
 				CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -370,45 +370,45 @@ public sealed class ConfigDataFengShenRelationInfo : IMessage<ConfigDataFengShen
 		}
 		else
 		{
-			FixedMapEvents_.Add(_1.FixedMapEvents_);
+			FixedMapEvents_.Add(p1.FixedMapEvents_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 32u:
-				RoundId = _1.ReadInt32();
+				RoundId = p1.ReadInt32();
 				break;
 			case 40u:
-				Loop = _1.ReadInt32();
+				Loop = p1.ReadInt32();
 				break;
 			case 48u:
-				Schedule = _1.ReadInt32();
+				Schedule = p1.ReadInt32();
 				break;
 			case 56u:
-				MapEventRandomId = _1.ReadInt32();
+				MapEventRandomId = p1.ReadInt32();
 				break;
 			case 66u:
 				if (FixedMapEvents_ == CommonFields.DefaultIntPairs)
 				{
 					FixedMapEvents_ = CommonFields.TempIntPairs;
-					FixedMapEvents_.AddEntriesFrom(_1, _repeated_FixedMapEvents_codec);
+					FixedMapEvents_.AddEntriesFrom(p1, _repeated_FixedMapEvents_codec);
 					if (FixedMapEvents_.Count != 0)
 					{
 						CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -420,7 +420,7 @@ public sealed class ConfigDataFengShenRelationInfo : IMessage<ConfigDataFengShen
 				}
 				else
 				{
-					FixedMapEvents_.AddEntriesFrom(_1, _repeated_FixedMapEvents_codec);
+					FixedMapEvents_.AddEntriesFrom(p1, _repeated_FixedMapEvents_codec);
 				}
 				break;
 			}

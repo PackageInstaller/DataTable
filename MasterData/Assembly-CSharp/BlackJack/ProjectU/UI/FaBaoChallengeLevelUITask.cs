@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FaBaoChallengeLevelUITask(string _1) : UITask(_1)
+public class FaBaoChallengeLevelUITask(string p1) : UITask(p1)
 {
 	private FaBaoChallengeLevelUIController m_mainCtrl;
 
@@ -40,23 +40,23 @@ public class FaBaoChallengeLevelUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(int _1)
+	public static void StartUITask(int p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(FaBaoChallengeLevelUITask).Name);
-		uIIntentCustom.SetParam("id", _1);
+		uIIntentCustom.SetParam("id", p1);
 		UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -78,19 +78,19 @@ public class FaBaoChallengeLevelUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdatePanel(m_levelId);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnBattleBtnClick(UIControllerBase _1)
+	private void OnBattleBtnClick(UIControllerBase p1)
 	{
 		if (!FaBaoChallengeUtil.CanOpen())
 		{
@@ -100,8 +100,8 @@ public class FaBaoChallengeLevelUITask(string _1) : UITask(_1)
 		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(m_levelId);
 		if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && configDataFaBaoChallengeLevelInfo != null)
 		{
-			int num = (((projectUPlayerContext.GamePlayer._0024tSD(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber ?? 0) >= configDataFaBaoChallengeLevelInfo.LevelNumber) ? configDataFaBaoChallengeLevelInfo.EnergySuccess : configDataFaBaoChallengeLevelInfo.FirstEnergySuccess);
-			if (!projectUPlayerContext.GamePlayer._0024ZiD(num))
+			int p2 = (((projectUPlayerContext.GamePlayer._0024vTD(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber ?? 0) >= configDataFaBaoChallengeLevelInfo.LevelNumber) ? configDataFaBaoChallengeLevelInfo.EnergySuccess : configDataFaBaoChallengeLevelInfo.FirstEnergySuccess);
+			if (!projectUPlayerContext.GamePlayer._0024BJD(p2))
 			{
 				CommonUtility.ShowErroCodesStringInfoAndSpecial(2005);
 				return;
@@ -113,22 +113,22 @@ public class FaBaoChallengeLevelUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void BattleStartNetworkOnStop(Task _1)
+	private void BattleStartNetworkOnStop(Task p1)
 	{
-		FaBaoChallengeBattleStartNetwork faBaoChallengeBattleStartNetwork = _1 as FaBaoChallengeBattleStartNetwork;
+		FaBaoChallengeBattleStartNetwork faBaoChallengeBattleStartNetwork = p1 as FaBaoChallengeBattleStartNetwork;
 		if (faBaoChallengeBattleStartNetwork.Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(faBaoChallengeBattleStartNetwork.Result);
 		}
 		else
 		{
-			Singleton<BattleManager>.Instance.StartBattle(faBaoChallengeBattleStartNetwork.m_battleSceneCnfId, false, true);
+			Singleton<BattleManager>.Instance.StartBattle(faBaoChallengeBattleStartNetwork.m_battleSceneCnfId, p2: false, p3: true);
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_levelId = uIIntentCustom.GetStructParam<int>("id");
 		}

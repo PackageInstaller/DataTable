@@ -78,13 +78,13 @@ public sealed class LoginByAuthTokenAck : IMessage<LoginByAuthTokenAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public LoginByAuthTokenAck(LoginByAuthTokenAck _1)
+	public LoginByAuthTokenAck(LoginByAuthTokenAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		NeedRedirect_ = _1.NeedRedirect_;
-		SessionToken_ = _1.SessionToken_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		NeedRedirect_ = p1.NeedRedirect_;
+		SessionToken_ = p1.SessionToken_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class LoginByAuthTokenAck : IMessage<LoginByAuthTokenAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as LoginByAuthTokenAck);
+		return Equals(p1 as LoginByAuthTokenAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(LoginByAuthTokenAck _1)
+	public bool Equals(LoginByAuthTokenAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (NeedRedirect != _1.NeedRedirect)
+		if (NeedRedirect != p1.NeedRedirect)
 		{
 			return false;
 		}
-		if (SessionToken != _1.SessionToken)
+		if (SessionToken != p1.SessionToken)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class LoginByAuthTokenAck : IMessage<LoginByAuthTokenAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (NeedRedirect)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(NeedRedirect);
+			p1.WriteRawTag(16);
+			p1.WriteBool(NeedRedirect);
 		}
 		if (SessionToken.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(SessionToken);
+			p1.WriteRawTag(26);
+			p1.WriteString(SessionToken);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class LoginByAuthTokenAck : IMessage<LoginByAuthTokenAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(LoginByAuthTokenAck _1)
+	public void MergeFrom(LoginByAuthTokenAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.NeedRedirect)
+			if (p1.NeedRedirect)
 			{
-				NeedRedirect = _1.NeedRedirect;
+				NeedRedirect = p1.NeedRedirect;
 			}
-			if (_1.SessionToken.Length != 0)
+			if (p1.SessionToken.Length != 0)
 			{
-				SessionToken = _1.SessionToken;
+				SessionToken = p1.SessionToken;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				NeedRedirect = _1.ReadBool();
+				NeedRedirect = p1.ReadBool();
 				break;
 			case 26u:
-				SessionToken = _1.ReadString();
+				SessionToken = p1.ReadString();
 				break;
 			}
 		}

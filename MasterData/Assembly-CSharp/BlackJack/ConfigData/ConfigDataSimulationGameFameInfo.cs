@@ -267,20 +267,20 @@ public sealed class ConfigDataSimulationGameFameInfo : IMessage<ConfigDataSimula
 		return Level >= configDataSimulationGameFameInfo.Level;
 	}
 
-	public static ConfigDataSimulationGameFameInfo GetNextLevel(ConfigDataSimulationGameFameInfo _1)
+	public static ConfigDataSimulationGameFameInfo GetNextLevel(ConfigDataSimulationGameFameInfo p1)
 	{
-		if (_1 == null || _1.IsMaxLevel())
+		if (p1 == null || p1.IsMaxLevel())
 		{
 			return null;
 		}
-		List<ConfigDataSimulationGameFameInfo> fameLevelsOfGroupId = GetFameLevelsOfGroupId(_1.GroupId);
+		List<ConfigDataSimulationGameFameInfo> fameLevelsOfGroupId = GetFameLevelsOfGroupId(p1.GroupId);
 		if (fameLevelsOfGroupId == null)
 		{
 			return null;
 		}
 		foreach (ConfigDataSimulationGameFameInfo item in fameLevelsOfGroupId)
 		{
-			if (_1.Level < item.Level)
+			if (p1.Level < item.Level)
 			{
 				return item;
 			}
@@ -288,18 +288,18 @@ public sealed class ConfigDataSimulationGameFameInfo : IMessage<ConfigDataSimula
 		return null;
 	}
 
-	public static ConfigDataSimulationGameFameInfo GetPreLevel(ConfigDataSimulationGameFameInfo _1)
+	public static ConfigDataSimulationGameFameInfo GetPreLevel(ConfigDataSimulationGameFameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		List<ConfigDataSimulationGameFameInfo> fameLevelsOfGroupId = GetFameLevelsOfGroupId(_1.GroupId);
+		List<ConfigDataSimulationGameFameInfo> fameLevelsOfGroupId = GetFameLevelsOfGroupId(p1.GroupId);
 		if (fameLevelsOfGroupId == null)
 		{
 			return null;
 		}
-		int num = _1.Level - 1;
+		int num = p1.Level - 1;
 		foreach (ConfigDataSimulationGameFameInfo item in fameLevelsOfGroupId)
 		{
 			if (item.Level == num)
@@ -310,26 +310,26 @@ public sealed class ConfigDataSimulationGameFameInfo : IMessage<ConfigDataSimula
 		return null;
 	}
 
-	public static List<ConfigDataSimulationGameFameInfo> GetFameLevelsOfGroupId(int _1)
+	public static List<ConfigDataSimulationGameFameInfo> GetFameLevelsOfGroupId(int p1)
 	{
 		List<ConfigDataSimulationGameFameInfo> value = null;
-		if (!s_famesOfGroup.TryGetValue(_1, out value))
+		if (!s_famesOfGroup.TryGetValue(p1, out value))
 		{
 			value = new List<ConfigDataSimulationGameFameInfo>();
 		}
 		return value;
 	}
 
-	public static void RegistFameInfo(ConfigDataSimulationGameFameInfo _1)
+	public static void RegistFameInfo(ConfigDataSimulationGameFameInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (!s_famesOfGroup.TryGetValue(_1.GroupId, out var value))
+			if (!s_famesOfGroup.TryGetValue(p1.GroupId, out var value))
 			{
 				value = new List<ConfigDataSimulationGameFameInfo>();
-				s_famesOfGroup.set_Item(_1.GroupId, value);
+				s_famesOfGroup.set_Item(p1.GroupId, value);
 			}
-			value.Add(_1);
+			value.Add(p1);
 			value.Sort((ConfigDataSimulationGameFameInfo configDataSimulationGameFameInfo, ConfigDataSimulationGameFameInfo configDataSimulationGameFameInfo2) => configDataSimulationGameFameInfo.Level - configDataSimulationGameFameInfo2.Level);
 		}
 	}
@@ -340,25 +340,25 @@ public sealed class ConfigDataSimulationGameFameInfo : IMessage<ConfigDataSimula
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSimulationGameFameInfo(ConfigDataSimulationGameFameInfo _1)
+	public ConfigDataSimulationGameFameInfo(ConfigDataSimulationGameFameInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupId_ = _1.GroupId_;
-		Level_ = _1.Level_;
-		FamePoints_ = _1.FamePoints_;
-		InComeBase_ = _1.InComeBase_;
-		GiftRateBase_ = _1.GiftRateBase_;
-		GiftTime_ = _1.GiftTime_;
-		GiftInComes_ = _1.GiftInComes_.Clone();
-		AudienceCount_ = _1.AudienceCount_;
-		AudienceStartTime_ = _1.AudienceStartTime_;
-		AudienceEndTime_ = _1.AudienceEndTime_;
-		EmotionStartTime_ = _1.EmotionStartTime_;
-		EmotionEndTime_ = _1.EmotionEndTime_;
-		EmotionsWeigth_ = _1.EmotionsWeigth_.Clone();
-		EmotionsInComeWeigth_ = _1.EmotionsInComeWeigth_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupId_ = p1.GroupId_;
+		Level_ = p1.Level_;
+		FamePoints_ = p1.FamePoints_;
+		InComeBase_ = p1.InComeBase_;
+		GiftRateBase_ = p1.GiftRateBase_;
+		GiftTime_ = p1.GiftTime_;
+		GiftInComes_ = p1.GiftInComes_.Clone();
+		AudienceCount_ = p1.AudienceCount_;
+		AudienceStartTime_ = p1.AudienceStartTime_;
+		AudienceEndTime_ = p1.AudienceEndTime_;
+		EmotionStartTime_ = p1.EmotionStartTime_;
+		EmotionEndTime_ = p1.EmotionEndTime_;
+		EmotionsWeigth_ = p1.EmotionsWeigth_.Clone();
+		EmotionsInComeWeigth_ = p1.EmotionsInComeWeigth_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -368,83 +368,83 @@ public sealed class ConfigDataSimulationGameFameInfo : IMessage<ConfigDataSimula
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSimulationGameFameInfo);
+		return Equals(p1 as ConfigDataSimulationGameFameInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSimulationGameFameInfo _1)
+	public bool Equals(ConfigDataSimulationGameFameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (FamePoints != _1.FamePoints)
+		if (FamePoints != p1.FamePoints)
 		{
 			return false;
 		}
-		if (InComeBase != _1.InComeBase)
+		if (InComeBase != p1.InComeBase)
 		{
 			return false;
 		}
-		if (GiftRateBase != _1.GiftRateBase)
+		if (GiftRateBase != p1.GiftRateBase)
 		{
 			return false;
 		}
-		if (GiftTime != _1.GiftTime)
+		if (GiftTime != p1.GiftTime)
 		{
 			return false;
 		}
-		if (!GiftInComes_.Equals(_1.GiftInComes_))
+		if (!GiftInComes_.Equals(p1.GiftInComes_))
 		{
 			return false;
 		}
-		if (AudienceCount != _1.AudienceCount)
+		if (AudienceCount != p1.AudienceCount)
 		{
 			return false;
 		}
-		if (AudienceStartTime != _1.AudienceStartTime)
+		if (AudienceStartTime != p1.AudienceStartTime)
 		{
 			return false;
 		}
-		if (AudienceEndTime != _1.AudienceEndTime)
+		if (AudienceEndTime != p1.AudienceEndTime)
 		{
 			return false;
 		}
-		if (EmotionStartTime != _1.EmotionStartTime)
+		if (EmotionStartTime != p1.EmotionStartTime)
 		{
 			return false;
 		}
-		if (EmotionEndTime != _1.EmotionEndTime)
+		if (EmotionEndTime != p1.EmotionEndTime)
 		{
 			return false;
 		}
-		if (!EmotionsWeigth_.Equals(_1.EmotionsWeigth_))
+		if (!EmotionsWeigth_.Equals(p1.EmotionsWeigth_))
 		{
 			return false;
 		}
-		if (!EmotionsInComeWeigth_.Equals(_1.EmotionsInComeWeigth_))
+		if (!EmotionsInComeWeigth_.Equals(p1.EmotionsInComeWeigth_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -516,74 +516,74 @@ public sealed class ConfigDataSimulationGameFameInfo : IMessage<ConfigDataSimula
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (FamePoints != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FamePoints);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FamePoints);
 		}
 		if (InComeBase != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(InComeBase);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(InComeBase);
 		}
 		if (GiftRateBase != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(GiftRateBase);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(GiftRateBase);
 		}
 		if (GiftTime != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(GiftTime);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(GiftTime);
 		}
-		GiftInComes_.WriteTo(_1, _repeated_GiftInComes_codec);
+		GiftInComes_.WriteTo(p1, _repeated_GiftInComes_codec);
 		if (AudienceCount != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(AudienceCount);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(AudienceCount);
 		}
 		if (AudienceStartTime != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(AudienceStartTime);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(AudienceStartTime);
 		}
 		if (AudienceEndTime != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(AudienceEndTime);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(AudienceEndTime);
 		}
 		if (EmotionStartTime != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(EmotionStartTime);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(EmotionStartTime);
 		}
 		if (EmotionEndTime != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(EmotionEndTime);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(EmotionEndTime);
 		}
-		EmotionsWeigth_.WriteTo(_1, _repeated_EmotionsWeigth_codec);
-		EmotionsInComeWeigth_.WriteTo(_1, _repeated_EmotionsInComeWeigth_codec);
+		EmotionsWeigth_.WriteTo(p1, _repeated_EmotionsWeigth_codec);
+		EmotionsInComeWeigth_.WriteTo(p1, _repeated_EmotionsInComeWeigth_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -650,44 +650,44 @@ public sealed class ConfigDataSimulationGameFameInfo : IMessage<ConfigDataSimula
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSimulationGameFameInfo _1)
+	public void MergeFrom(ConfigDataSimulationGameFameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.FamePoints != 0)
+		if (p1.FamePoints != 0)
 		{
-			FamePoints = _1.FamePoints;
+			FamePoints = p1.FamePoints;
 		}
-		if (_1.InComeBase != 0)
+		if (p1.InComeBase != 0)
 		{
-			InComeBase = _1.InComeBase;
+			InComeBase = p1.InComeBase;
 		}
-		if (_1.GiftRateBase != 0)
+		if (p1.GiftRateBase != 0)
 		{
-			GiftRateBase = _1.GiftRateBase;
+			GiftRateBase = p1.GiftRateBase;
 		}
-		if (_1.GiftTime != 0)
+		if (p1.GiftTime != 0)
 		{
-			GiftTime = _1.GiftTime;
+			GiftTime = p1.GiftTime;
 		}
 		if (GiftInComes_ == CommonFields.DefaultInts)
 		{
 			GiftInComes_ = CommonFields.TempInts;
-			GiftInComes_.Add(_1.GiftInComes_);
+			GiftInComes_.Add(p1.GiftInComes_);
 			if (GiftInComes_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -699,32 +699,32 @@ public sealed class ConfigDataSimulationGameFameInfo : IMessage<ConfigDataSimula
 		}
 		else
 		{
-			GiftInComes_.Add(_1.GiftInComes_);
+			GiftInComes_.Add(p1.GiftInComes_);
 		}
-		if (_1.AudienceCount != 0)
+		if (p1.AudienceCount != 0)
 		{
-			AudienceCount = _1.AudienceCount;
+			AudienceCount = p1.AudienceCount;
 		}
-		if (_1.AudienceStartTime != 0)
+		if (p1.AudienceStartTime != 0)
 		{
-			AudienceStartTime = _1.AudienceStartTime;
+			AudienceStartTime = p1.AudienceStartTime;
 		}
-		if (_1.AudienceEndTime != 0)
+		if (p1.AudienceEndTime != 0)
 		{
-			AudienceEndTime = _1.AudienceEndTime;
+			AudienceEndTime = p1.AudienceEndTime;
 		}
-		if (_1.EmotionStartTime != 0)
+		if (p1.EmotionStartTime != 0)
 		{
-			EmotionStartTime = _1.EmotionStartTime;
+			EmotionStartTime = p1.EmotionStartTime;
 		}
-		if (_1.EmotionEndTime != 0)
+		if (p1.EmotionEndTime != 0)
 		{
-			EmotionEndTime = _1.EmotionEndTime;
+			EmotionEndTime = p1.EmotionEndTime;
 		}
 		if (EmotionsWeigth_ == CommonFields.DefaultInts)
 		{
 			EmotionsWeigth_ = CommonFields.TempInts;
-			EmotionsWeigth_.Add(_1.EmotionsWeigth_);
+			EmotionsWeigth_.Add(p1.EmotionsWeigth_);
 			if (EmotionsWeigth_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -736,12 +736,12 @@ public sealed class ConfigDataSimulationGameFameInfo : IMessage<ConfigDataSimula
 		}
 		else
 		{
-			EmotionsWeigth_.Add(_1.EmotionsWeigth_);
+			EmotionsWeigth_.Add(p1.EmotionsWeigth_);
 		}
 		if (EmotionsInComeWeigth_ == CommonFields.DefaultInts)
 		{
 			EmotionsInComeWeigth_ = CommonFields.TempInts;
-			EmotionsInComeWeigth_.Add(_1.EmotionsInComeWeigth_);
+			EmotionsInComeWeigth_.Add(p1.EmotionsInComeWeigth_);
 			if (EmotionsInComeWeigth_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -753,49 +753,49 @@ public sealed class ConfigDataSimulationGameFameInfo : IMessage<ConfigDataSimula
 		}
 		else
 		{
-			EmotionsInComeWeigth_.Add(_1.EmotionsInComeWeigth_);
+			EmotionsInComeWeigth_.Add(p1.EmotionsInComeWeigth_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				FamePoints = _1.ReadInt32();
+				FamePoints = p1.ReadInt32();
 				break;
 			case 48u:
-				InComeBase = _1.ReadInt32();
+				InComeBase = p1.ReadInt32();
 				break;
 			case 56u:
-				GiftRateBase = _1.ReadInt32();
+				GiftRateBase = p1.ReadInt32();
 				break;
 			case 64u:
-				GiftTime = _1.ReadInt32();
+				GiftTime = p1.ReadInt32();
 				break;
 			case 72u:
 			case 74u:
 				if (GiftInComes_ == CommonFields.DefaultInts)
 				{
 					GiftInComes_ = CommonFields.TempInts;
-					GiftInComes_.AddEntriesFrom(_1, _repeated_GiftInComes_codec);
+					GiftInComes_.AddEntriesFrom(p1, _repeated_GiftInComes_codec);
 					if (GiftInComes_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -807,30 +807,30 @@ public sealed class ConfigDataSimulationGameFameInfo : IMessage<ConfigDataSimula
 				}
 				else
 				{
-					GiftInComes_.AddEntriesFrom(_1, _repeated_GiftInComes_codec);
+					GiftInComes_.AddEntriesFrom(p1, _repeated_GiftInComes_codec);
 				}
 				break;
 			case 80u:
-				AudienceCount = _1.ReadInt32();
+				AudienceCount = p1.ReadInt32();
 				break;
 			case 88u:
-				AudienceStartTime = _1.ReadInt32();
+				AudienceStartTime = p1.ReadInt32();
 				break;
 			case 96u:
-				AudienceEndTime = _1.ReadInt32();
+				AudienceEndTime = p1.ReadInt32();
 				break;
 			case 104u:
-				EmotionStartTime = _1.ReadInt32();
+				EmotionStartTime = p1.ReadInt32();
 				break;
 			case 112u:
-				EmotionEndTime = _1.ReadInt32();
+				EmotionEndTime = p1.ReadInt32();
 				break;
 			case 120u:
 			case 122u:
 				if (EmotionsWeigth_ == CommonFields.DefaultInts)
 				{
 					EmotionsWeigth_ = CommonFields.TempInts;
-					EmotionsWeigth_.AddEntriesFrom(_1, _repeated_EmotionsWeigth_codec);
+					EmotionsWeigth_.AddEntriesFrom(p1, _repeated_EmotionsWeigth_codec);
 					if (EmotionsWeigth_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -842,7 +842,7 @@ public sealed class ConfigDataSimulationGameFameInfo : IMessage<ConfigDataSimula
 				}
 				else
 				{
-					EmotionsWeigth_.AddEntriesFrom(_1, _repeated_EmotionsWeigth_codec);
+					EmotionsWeigth_.AddEntriesFrom(p1, _repeated_EmotionsWeigth_codec);
 				}
 				break;
 			case 128u:
@@ -850,7 +850,7 @@ public sealed class ConfigDataSimulationGameFameInfo : IMessage<ConfigDataSimula
 				if (EmotionsInComeWeigth_ == CommonFields.DefaultInts)
 				{
 					EmotionsInComeWeigth_ = CommonFields.TempInts;
-					EmotionsInComeWeigth_.AddEntriesFrom(_1, _repeated_EmotionsInComeWeigth_codec);
+					EmotionsInComeWeigth_.AddEntriesFrom(p1, _repeated_EmotionsInComeWeigth_codec);
 					if (EmotionsInComeWeigth_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -862,7 +862,7 @@ public sealed class ConfigDataSimulationGameFameInfo : IMessage<ConfigDataSimula
 				}
 				else
 				{
-					EmotionsInComeWeigth_.AddEntriesFrom(_1, _repeated_EmotionsInComeWeigth_codec);
+					EmotionsInComeWeigth_.AddEntriesFrom(p1, _repeated_EmotionsInComeWeigth_codec);
 				}
 				break;
 			}

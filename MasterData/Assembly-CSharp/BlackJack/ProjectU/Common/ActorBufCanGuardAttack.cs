@@ -5,9 +5,9 @@ using ProjectU.LogicBase.Utility;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorBufCanGuardAttack(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufTriggerable(_1, _1, _1, _1), IActorBufWithSrcAndTargets
+public class ActorBufCanGuardAttack(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufTriggerable(p1, p2, p3, p4), IActorBufWithSrcAndTargets
 {
-	private Grid2D? _0024NH;
+	private Grid2D? _0024oH;
 
 	protected int m_hitCount;
 
@@ -19,17 +19,17 @@ public class ActorBufCanGuardAttack(int _1, ConfigDataActorBufInfo _1, int _1, i
 
 	protected SkillFormType? m_initSkillFormType;
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		if (m_srcSkill != null)
 		{
 			m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificActionInitActor(this);
-			if (m_srcSkill._0024yeA() != null)
+			if (m_srcSkill._0024CEA() != null)
 			{
-				_0024NH = Grid2D._0024Efb(m_srcSkill._0024yeA()._0024DH(), m_owner._0024lFC());
+				_0024oH = Grid2D._0024KFb(m_srcSkill._0024CEA()._0024DH(), m_owner._0024GGC());
 			}
 			m_hitCount = 0;
-			m_initSkillFormType = m_srcSkill._0024FEA(null);
+			m_initSkillFormType = m_srcSkill._0024kEA(null);
 		}
 	}
 
@@ -112,27 +112,27 @@ public class ActorBufCanGuardAttack(int _1, ConfigDataActorBufInfo _1, int _1, i
 		return 0;
 	}
 
-	public virtual List<BattleGrid> _0024RKC()
+	public virtual List<BattleGrid> _0024pLC()
 	{
 		int num = _0024pL();
 		if (num > 0)
 		{
 			return _0024qL(num);
 		}
-		if (!_0024NH.HasValue)
+		if (!_0024oH.HasValue)
 		{
 			return EnumerableEmptyRefs.EmptyGridLst;
 		}
 		List<BattleGrid> list = new List<BattleGrid>();
-		Grid2D grid2D = Grid2D._0024efb(m_owner._0024lFC(), _0024NH.Value);
-		foreach (BattleGridInfo4Attack item in m_srcSkill._0024HSC(_0024El()._0024tEd(grid2D), _0024ML(), _1: false, null, m_initSkillFormType))
+		Grid2D p = Grid2D._0024kFb(m_owner._0024GGC(), _0024oH.Value);
+		foreach (BattleGridInfo4Attack item in m_srcSkill._0024gTC(_0024El()._0024vFd(p), _0024ML(), p3: false, null, m_initSkillFormType))
 		{
 			list.Add(item.m_battleGrid);
 		}
 		return list;
 	}
 
-	private List<BattleGrid> _0024qL(int _1)
+	private List<BattleGrid> _0024qL(int p1)
 	{
 		ConfigDataBufRangeToForm configDataBufRangeToForm = ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(_0024PL());
 		if (configDataBufRangeToForm == null)
@@ -140,9 +140,9 @@ public class ActorBufCanGuardAttack(int _1, ConfigDataActorBufInfo _1, int _1, i
 			return EnumerableEmptyRefs.EmptyGridLst;
 		}
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (BattleActorChar item in _0024El()._0024QUC())
+		foreach (BattleActorChar item in _0024El()._0024rVC())
 		{
-			if (ActorBufTargetFilter._0024vT(m_owner, item, _1, this))
+			if (ActorBufTargetFilter._0024vx(m_owner, item, p1, this))
 			{
 				list.Add(item);
 			}
@@ -154,17 +154,17 @@ public class ActorBufCanGuardAttack(int _1, ConfigDataActorBufInfo _1, int _1, i
 		List<Grid2D> list2 = new List<Grid2D>();
 		foreach (BattleActorChar item2 in list)
 		{
-			list2.Add(item2._0024lFC());
+			list2.Add(item2._0024GGC());
 		}
 		List<BattleGrid> list3 = new List<BattleGrid>();
 		foreach (BattleActorChar item3 in list)
 		{
-			BattleGrid battleGrid = item3._0024SFC();
+			BattleGrid battleGrid = item3._0024oGC();
 			if (battleGrid == null)
 			{
 				continue;
 			}
-			ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024by(_0024El(), battleGrid, configDataBufRangeToForm.FormType);
+			ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024Dy(_0024El(), battleGrid, configDataBufRangeToForm.FormType);
 			foreach (BattleGrid item4 in listUsePool)
 			{
 				if (item4 != null && !list2.Contains(item4._0024DH()) && !list3.Contains(item4))
@@ -177,49 +177,49 @@ public class ActorBufCanGuardAttack(int _1, ConfigDataActorBufInfo _1, int _1, i
 		return list3;
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
 		ListActorPosChangeAfterGuardAttack.Clear();
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected void _0024QL(List<BattleGrid> _1, ref BattleGrid _1)
+	protected void _0024QL(List<BattleGrid> p1, ref BattleGrid p2)
 	{
 		m_targetEnemies.Clear();
-		m_targetEnemies.AddRange(_0024JkC());
+		m_targetEnemies.AddRange(_0024hlC());
 		if (!_0024nL())
 		{
 			return;
 		}
 		int num = int.MaxValue;
-		if (!_0024NH.HasValue || m_targetEnemies.Count <= 0)
+		if (!_0024oH.HasValue || m_targetEnemies.Count <= 0)
 		{
 			return;
 		}
 		BattleActorBase battleActorBase = m_targetEnemies.get_Item(0);
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p1)
 		{
 			if (item == null)
 			{
 				continue;
 			}
-			Grid2D grid2D = Grid2D._0024Efb(battleActorBase._0024lFC(), item._0024DH());
-			if ((_0024NH.Value.X == 0 && grid2D.X == 0) || (_0024NH.Value.Y == 0 && grid2D.Y == 0))
+			Grid2D grid2D = Grid2D._0024KFb(battleActorBase._0024GGC(), item._0024DH());
+			if ((_0024oH.Value.X == 0 && grid2D.X == 0) || (_0024oH.Value.Y == 0 && grid2D.Y == 0))
 			{
-				int num2 = Grid2D._0024afb(m_owner._0024lFC(), item._0024DH());
+				int num2 = Grid2D._0024gFb(m_owner._0024GGC(), item._0024DH());
 				if (num2 < num)
 				{
 					num = num2;
-					_1 = item;
+					p2 = item;
 				}
 				BattleActorChar battleActorChar = item._0024JH();
-				if (battleActorChar != null && !BattleTeamTypeRelationship._0024hyA(m_owner, battleActorChar) && !m_targetEnemies.Contains(battleActorChar))
+				if (battleActorChar != null && !BattleTeamTypeRelationship._0024bYA(m_owner, battleActorChar) && !m_targetEnemies.Contains(battleActorChar))
 				{
 					m_targetEnemies.Add(battleActorChar);
 				}
@@ -227,19 +227,19 @@ public class ActorBufCanGuardAttack(int _1, ConfigDataActorBufInfo _1, int _1, i
 		}
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		if (_0024mL() > 0 && _0024SKC() >= _0024mL())
+		if (_0024mL() > 0 && _0024qLC() >= _0024mL())
 		{
 			return;
 		}
-		BattleActorBase battleActorBase = _0024JkC().FirstOrDefault();
-		if (battleActorBase == null || battleActorBase._0024MFC() || BattleTeamTypeRelationship._0024HyA(battleActorBase._0024gFC(), m_owner._0024gFC()) || m_owner._0024MFC())
+		BattleActorBase battleActorBase = _0024hlC().FirstOrDefault();
+		if (battleActorBase == null || battleActorBase._0024iGC() || BattleTeamTypeRelationship._0024BYA(battleActorBase._0024BGC(), m_owner._0024BGC()) || m_owner._0024iGC())
 		{
 			return;
 		}
-		BattleGrid battleGrid = battleActorBase._0024SFC();
-		List<BattleGrid> list = _0024RKC();
+		BattleGrid battleGrid = battleActorBase._0024oGC();
+		List<BattleGrid> list = _0024pLC();
 		if (!list.Contains(battleGrid))
 		{
 			if (!battleGrid._0024NH())
@@ -260,87 +260,87 @@ public class ActorBufCanGuardAttack(int _1, ConfigDataActorBufInfo _1, int _1, i
 				return;
 			}
 		}
-		BattleGrid  = null;
-		_0024QL(list, ref );
-		if ( != null)
+		BattleGrid p = null;
+		_0024QL(list, ref p);
+		if (p != null)
 		{
-			m_owner._0024jab(m_owner, ._0024DH());
+			m_owner._0024NAb(m_owner, p._0024DH());
 		}
 		int num = _0024NL();
 		if (num > 0)
 		{
-			battleActorBase._0024kAb(battleActorBase, num, 0, , _0024NH);
+			battleActorBase._0024pbb(battleActorBase, num, 0, p, _0024oH);
 		}
 		int num2 = _0024oL();
 		if (num2 > 0)
 		{
-			m_owner._0024Lab(m_owner, num2);
-			m_owner._0024Cab();
-			BattleActorChar battleActorChar = ((_0024bl() != null) ? _0024bl() : m_owner);
-			ActorBufTriggerHelper._0024xu(m_targetEnemies, _0024KL(), _0024lL(), -1, BufSrcType.BuffApply, battleActorChar, null, this);
-			m_owner._0024Cab();
-			m_owner._0024Cab();
-			ActorBufTriggerHelper._0024Xu(m_owner, _0024LL(), _0024OL(), -1, BufSrcType.BuffApply, m_owner, null, this);
-			m_owner._0024Cab();
+			m_owner._0024qAb(m_owner, num2);
+			m_owner._0024hAb();
+			BattleActorChar p2 = ((_0024bl() != null) ? _0024bl() : m_owner);
+			ActorBufTriggerHelper._0024Yu(m_targetEnemies, _0024KL(), _0024lL(), -1, BufSrcType.BuffApply, p2, null, this);
+			m_owner._0024hAb();
+			m_owner._0024hAb();
+			ActorBufTriggerHelper._0024zu(m_owner, _0024LL(), _0024OL(), -1, BufSrcType.BuffApply, m_owner, null, this);
+			m_owner._0024hAb();
 		}
 		else
 		{
-			m_owner._0024Cab();
-			ActorBufTriggerHelper._0024Xu(m_owner, _0024LL(), _0024OL(), -1, BufSrcType.BuffApply, m_owner, null, this);
-			m_owner._0024Cab();
-			m_owner._0024Cab();
-			BattleActorChar battleActorChar2 = ((_0024bl() != null) ? _0024bl() : m_owner);
-			ActorBufTriggerHelper._0024xu(m_targetEnemies, _0024KL(), _0024lL(), -1, BufSrcType.BuffApply, battleActorChar2, null, this);
-			m_owner._0024Cab();
+			m_owner._0024hAb();
+			ActorBufTriggerHelper._0024zu(m_owner, _0024LL(), _0024OL(), -1, BufSrcType.BuffApply, m_owner, null, this);
+			m_owner._0024hAb();
+			m_owner._0024hAb();
+			BattleActorChar p3 = ((_0024bl() != null) ? _0024bl() : m_owner);
+			ActorBufTriggerHelper._0024Yu(m_targetEnemies, _0024KL(), _0024lL(), -1, BufSrcType.BuffApply, p3, null, this);
+			m_owner._0024hAb();
 		}
 		_0024sL();
-		battleActorBase._0024Cab();
+		battleActorBase._0024hAb();
 		if (battleActorBase._0024Ki())
 		{
-			battleActorBase._0024oi(_1: true);
+			battleActorBase._0024oi(p1: true);
 		}
-		if (battleActorBase._0024MFC())
+		if (battleActorBase._0024iGC())
 		{
-			int num3 = ((m_srcSkill != null) ? m_srcSkill._0024XsC() : 0);
-			DamageSourceInfo damageSourceInfo = new DamageSourceInfo(DamageSourceType.Skill, num3);
-			battleActorBase._0024pi(m_owner, damageSourceInfo);
+			int p4 = ((m_srcSkill != null) ? m_srcSkill._0024wtC() : 0);
+			DamageSourceInfo p5 = new DamageSourceInfo(DamageSourceType.Skill, p4);
+			battleActorBase._0024pi(m_owner, p5);
 		}
-		battleActorBase._0024Cab();
-		m_owner._0024MiC(m_owner);
+		battleActorBase._0024hAb();
+		m_owner._0024IjC(m_owner);
 		m_hitCount++;
 	}
 
-	public virtual void _0024sKC()
+	public virtual void _0024PLC()
 	{
-		if (_0024SKC() >= _0024mL())
+		if (_0024qLC() >= _0024mL())
 		{
-			m_owner.BattleActorBufContainer._0024FGC(_0024wK());
+			m_owner.BattleActorBufContainer._0024BHC(_0024wK());
 		}
 	}
 
 	public Grid2D? _0024rL()
 	{
-		return _0024NH;
+		return _0024oH;
 	}
 
-	protected virtual int _0024SKC()
+	protected virtual int _0024qLC()
 	{
 		return m_hitCount;
 	}
 
-	public override void _0024LkC()
+	public override void _0024jlC()
 	{
-		base._0024LkC();
-		_0024NH = null;
+		base._0024jlC();
+		_0024oH = null;
 		m_hitCount = 0;
 		ListActorPosChangeAfterGuardAttack.Clear();
 	}
 
-	public void _0024RL(BattleActorBase _1)
+	public void _0024RL(BattleActorBase p1)
 	{
-		if (!ListActorPosChangeAfterGuardAttack.Contains(_1))
+		if (!ListActorPosChangeAfterGuardAttack.Contains(p1))
 		{
-			ListActorPosChangeAfterGuardAttack.Add(_1);
+			ListActorPosChangeAfterGuardAttack.Add(p1);
 		}
 	}
 
@@ -349,12 +349,12 @@ public class ActorBufCanGuardAttack(int _1, ConfigDataActorBufInfo _1, int _1, i
 		for (int i = 0; i < ListActorPosChangeAfterGuardAttack.Count; i++)
 		{
 			BattleActorBase battleActorBase = ListActorPosChangeAfterGuardAttack.get_Item(i);
-			((IBattleActorCharCompOwner)battleActorBase)._0024qsC()._0024tEd(battleActorBase._0024lFC())?._0024IH(battleActorBase, _1: false);
+			((IBattleActorCharCompOwner)battleActorBase)._0024OtC()._0024vFd(battleActorBase._0024GGC())?._0024IH(battleActorBase, p2: false);
 		}
 		ListActorPosChangeAfterGuardAttack.Clear();
 	}
 
-	public BattleActorBase _0024tKC()
+	public BattleActorBase _0024QLC()
 	{
 		if (_0024nL())
 		{
@@ -363,7 +363,7 @@ public class ActorBufCanGuardAttack(int _1, ConfigDataActorBufInfo _1, int _1, i
 		return null;
 	}
 
-	public List<BattleActorBase> _0024TKC()
+	public List<BattleActorBase> _0024rLC()
 	{
 		if (_0024nL())
 		{

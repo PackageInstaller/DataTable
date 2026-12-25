@@ -97,7 +97,7 @@ public class BattlePassOverviewRewardItemUIController : UIControllerBase
 
 	public void Init()
 	{
-		m_scrollItemCtrl.Init(this, _1: false);
+		m_scrollItemCtrl.Init(this, p2: false);
 		foreach (BattlePassOverviewItemIconUIController itemIcon in m_itemIconList)
 		{
 			itemIcon.Init();
@@ -109,72 +109,72 @@ public class BattlePassOverviewRewardItemUIController : UIControllerBase
 		return m_scrollItemCtrl.ItemIndex;
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollItemCtrl = m_scrollItemCtrl;
-		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, _1);
+		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, p1);
 	}
 
-	public void UpdateItem(int _1, int _1, int _1, int _1, ConfigDataBattlePassLevelInfo _1, bool _1 = false)
+	public void UpdateItem(int p1, int p2, int p3, int p4, ConfigDataBattlePassLevelInfo p5, bool p6 = false)
 	{
-		IsShowContent(_1 != null);
-		if (_1 != null)
+		IsShowContent(p5 != null);
+		if (p5 != null)
 		{
-			Level = _1.Level;
+			Level = p5.Level;
 			IsExtra = false;
-			IsPreview = _1;
-			UpdateBg(_1, _1);
-			m_goldBar.SetActiveSafely(_1 + 1 == Level && !IsPreview && !IsExtra);
-			bool flag = _1 >= _1.Level;
+			IsPreview = p6;
+			UpdateBg(p1, p2);
+			m_goldBar.SetActiveSafely(p4 + 1 == Level && !IsPreview && !IsExtra);
+			bool flag = p4 >= p5.Level;
 			CommonUIStateController mainStateCtrl = m_mainStateCtrl;
-			string text;
-			if (_1)
+			string p7;
+			if (p6)
 			{
-				text = "Nomal";
+				p7 = "Nomal";
 			}
 			else
 			{
-				text = (flag ? "NowLevel" : "Grey");
+				p7 = (flag ? "NowLevel" : "Grey");
 			}
-			mainStateCtrl.SetToUIStateExtra(text, false, false);
-			string text2 = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip), Level);
-			m_levelText.text = text2;
-			m_levelTextGrey.text = text2;
+			mainStateCtrl.SetToUIStateExtra(p7, p2: false, p3: false);
+			string text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelTip), Level);
+			m_levelText.text = text;
+			m_levelTextGrey.text = text;
 			List<ItemInfo> list = new List<ItemInfo>();
-			if (BattlePassUtil.GetDropGroupRewardList(_1.NormalReward).Count <= 0)
+			if (BattlePassUtil.GetDropGroupRewardList(p5.NormalReward).Count <= 0)
 			{
 				list.Add(null);
 			}
-			list.AddRange(BattlePassUtil.GetLevelRewardItemList(_1, _1, _1: false));
-			UpdateReward(_1, _1, list, _1);
+			list.AddRange(BattlePassUtil.GetLevelRewardItemList(p3, p5, p3: false));
+			UpdateReward(p3, p4, list, p6);
 		}
 	}
 
-	public void UpdateExtraReward(int _1, int _1, int _1, int _1, int _1, int _1, bool _1 = false)
+	public void UpdateExtraReward(int p1, int p2, int p3, int p4, int p5, int p6, bool p7 = false)
 	{
-		IsShowContent(_1: true);
+		IsShowContent(p1: true);
 		Level = int.MaxValue;
 		IsExtra = true;
-		IsPreview = _1;
-		UpdateBg(_1, 0);
-		m_goldBar.SetActiveSafely(_1: false);
-		bool flag = _1 > _1;
+		IsPreview = p7;
+		UpdateBg(p1, 0);
+		m_goldBar.SetActiveSafely(p2: false);
+		bool flag = p2 > p3;
 		CommonUIStateController mainStateCtrl = m_mainStateCtrl;
-		string text;
-		if (_1 || IsExtra)
+		string p8;
+		if (p7 || IsExtra)
 		{
-			text = "Nomal";
+			p8 = "Nomal";
 		}
 		else
 		{
-			text = (flag ? "NowLevel" : "Grey");
+			p8 = (flag ? "NowLevel" : "Grey");
 		}
-		mainStateCtrl.SetToUIStateExtra(text, false, false);
-		string text2 = $"{string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip), _1)}+";
-		m_levelText.text = text2;
-		m_levelTextGrey.text = text2;
+		mainStateCtrl.SetToUIStateExtra(p8, p2: false, p3: false);
+		string text = $"{string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelTip), p3)}+";
+		m_levelText.text = text;
+		m_levelTextGrey.text = text;
 		List<ItemInfo> list = new List<ItemInfo>();
-		List<ItemInfo> dropGroupRewardList = BattlePassUtil.GetDropGroupRewardList(_1);
+		List<ItemInfo> dropGroupRewardList = BattlePassUtil.GetDropGroupRewardList(p5);
 		if (dropGroupRewardList.Count > 0)
 		{
 			list.AddRange(dropGroupRewardList);
@@ -183,67 +183,67 @@ public class BattlePassOverviewRewardItemUIController : UIControllerBase
 		{
 			list.Add(null);
 		}
-		list.AddRange(BattlePassUtil.GetDropGroupRewardList(_1));
-		UpdateReward(_1, _1, list, _1, _1: true, _1);
+		list.AddRange(BattlePassUtil.GetDropGroupRewardList(p6));
+		UpdateReward(p4, p2, list, p7, p5: true, p3);
 	}
 
-	private void UpdateBg(int _1, int _1)
+	private void UpdateBg(int p1, int p2)
 	{
 		if (!IsExtra && !IsPreview)
 		{
-			m_bgStateCtrl.SetActiveSafely(_1: true);
-			string text = GetBgState(_1, _1);
-			if (_1 == _1)
+			m_bgStateCtrl.SetActiveSafely(p2: true);
+			string p3 = GetBgState(p1, p2);
+			if (p1 == p2)
 			{
 				m_bgLayoutGroup.startCorner = GridLayoutGroup.Corner.UpperLeft;
-				SetBgImageOrder(text, _1: true);
-				text = "All";
+				SetBgImageOrder(p3, p2: true);
+				p3 = "All";
 			}
-			else if (_1 == 0)
+			else if (p1 == 0)
 			{
 				m_bgLayoutGroup.startCorner = GridLayoutGroup.Corner.UpperRight;
-				SetBgImageOrder(text, _1: false);
-				text = "All";
+				SetBgImageOrder(p3, p2: false);
+				p3 = "All";
 			}
-			m_bgStateCtrl.SetToUIStateExtra(text, false, false);
+			m_bgStateCtrl.SetToUIStateExtra(p3, p2: false, p3: false);
 		}
 		else
 		{
-			m_bgStateCtrl.SetActiveSafely(_1: false);
+			m_bgStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void UpdateReward(int _1, int _1, List<ItemInfo> _1, bool _1, bool _1 = false, int _1 = 0)
+	private void UpdateReward(int p1, int p2, List<ItemInfo> p3, bool p4, bool p5 = false, int p6 = 0)
 	{
-		bool flag = BattlePassUtil.IsPremiumPassActivated(_1);
-		int num = PlayerContext.GamePlayer._0024pJD();
-		int num2 = PlayerContext.GamePlayer._0024PJD();
+		bool p7 = BattlePassUtil.IsPremiumPassActivated(p1);
+		int p8 = PlayerContext.GamePlayer._0024rKD();
+		int p9 = PlayerContext.GamePlayer._0024RKD();
 		for (int i = 0; i < m_itemIconList.Count; i++)
 		{
-			if (_1.Count > i && m_itemIconList.get_Item(i) != null)
+			if (p3.Count > i && m_itemIconList.get_Item(i) != null)
 			{
 				m_itemIconList.get_Item(i).RegisterOwnerCtrl(this);
-				m_itemIconList.get_Item(i).UpdateItem(i, _1.get_Item(i), num2, num, _1, _1, flag);
+				m_itemIconList.get_Item(i).UpdateItem(i, p3.get_Item(i), p9, p8, p2, p6, p7);
 			}
 			else
 			{
-				m_itemIconList.get_Item(i).SetActiveSafely(_1: false);
+				m_itemIconList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private void IsShowContent(bool _1)
+	private void IsShowContent(bool p1)
 	{
 		m_mainStateCtrl.SetToUIStateExtra("Nomal");
-		m_levelText.SetActiveSafely(_1);
-		m_itemIconDummy1.SetActiveSafely(_1);
-		m_itemIconDummy2.SetActiveSafely(_1);
-		m_itemIconDummy3.SetActiveSafely(_1);
+		m_levelText.SetActiveSafely(p1);
+		m_itemIconDummy1.SetActiveSafely(p1);
+		m_itemIconDummy2.SetActiveSafely(p1);
+		m_itemIconDummy3.SetActiveSafely(p1);
 	}
 
-	private string GetBgState(int _1, int _1)
+	private string GetBgState(int p1, int p2)
 	{
-		return (_1 % 5) switch
+		return (p1 % 5) switch
 		{
 			0 => "Light", 
 			1 => "LightBack", 
@@ -254,12 +254,12 @@ public class BattlePassOverviewRewardItemUIController : UIControllerBase
 		};
 	}
 
-	private void SetBgImageOrder(string _1, bool _1)
+	private void SetBgImageOrder(string p1, bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "Light":
-			if (_1)
+			if (p2)
 			{
 				m_bgLightImage.transform.SetAsLastSibling();
 				m_bgLightBackImage.transform.SetAsLastSibling();
@@ -275,7 +275,7 @@ public class BattlePassOverviewRewardItemUIController : UIControllerBase
 			}
 			break;
 		case "LightBack":
-			if (_1)
+			if (p2)
 			{
 				m_bgLightBackImage.transform.SetAsLastSibling();
 				m_bgDarkImage.transform.SetAsLastSibling();
@@ -291,7 +291,7 @@ public class BattlePassOverviewRewardItemUIController : UIControllerBase
 			}
 			break;
 		case "Dark":
-			if (_1)
+			if (p2)
 			{
 				m_bgDarkImage.transform.SetAsLastSibling();
 				m_bgDarkBackImage.transform.SetAsLastSibling();
@@ -307,7 +307,7 @@ public class BattlePassOverviewRewardItemUIController : UIControllerBase
 			}
 			break;
 		case "DarkBack":
-			if (_1)
+			if (p2)
 			{
 				m_bgDarkBackImage.transform.SetAsLastSibling();
 				m_bgLightImage.transform.SetAsLastSibling();

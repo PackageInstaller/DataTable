@@ -44,27 +44,27 @@ public class GmHeroUIController : UIControllerBase
 		RegEvent();
 	}
 
-	private void OnAddHeroBtnClick(UIControllerBase _1)
+	private void OnAddHeroBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(AddHero());
 	}
 
-	private void OnGrowHeroBtnClick(UIControllerBase _1)
+	private void OnGrowHeroBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(GrowHero());
 	}
 
-	private void OnResetHeroBtnClick(UIControllerBase _1)
+	private void OnResetHeroBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(ResetHero());
 	}
 
 	private void RegEvent()
 	{
-		Singleton<EventManager>.Instance._0024QNb(EventID.Gm_CharSelected, (int selectedCharId) =>
+		Singleton<EventManager>.Instance._0024Wob(EventID.Gm_CharSelected, (int p1) =>
 		{
-			m_selectedCharId = selectedCharId;
-			m_charInputField.text = selectedCharId.ToString();
+			m_selectedCharId = p1;
+			m_charInputField.text = p1.ToString();
 		});
 	}
 
@@ -74,9 +74,9 @@ public class GmHeroUIController : UIControllerBase
 		{
 			yield break;
 		}
-		CommandLineModuleNet.GMCmd.SendGMCmdReq($"AddCharacter {result}", (int num) =>
+		CommandLineModuleNet.GMCmd.SendGMCmdReq($"AddCharacter {result}", (int p1) =>
 		{
-			if (num == 0)
+			if (p1 == 0)
 			{
 				TipWindowUITask.ShowTipWindow("操作成功,1秒后重新登陆");
 				Relogin();
@@ -90,18 +90,18 @@ public class GmHeroUIController : UIControllerBase
 		{
 			yield break;
 		}
-		IStaticActor staticActor = gamePlayer._0024qmD(m_selectedCharId);
+		IStaticActor staticActor = gamePlayer._0024snD(m_selectedCharId);
 		int playerLevelMax = ConfigDataPlayerLevelInfo.GetPlayerLevelMax();
-		if (gamePlayer._0024uiD() < playerLevelMax)
+		if (gamePlayer._0024wjD() < playerLevelMax)
 		{
-			CommandLineModuleNet.GMCmd.SendGMCmdReq($"SetPlayerLevel {playerLevelMax}", delegate
+			CommandLineModuleNet.GMCmd.SendGMCmdReq($"SetPlayerLevel {playerLevelMax}", (int p1) =>
 			{
 			});
 		}
 		int charLevelMax = ConfigDataCharacterLevelInfo.CharLevelMax;
-		if (gamePlayer._0024qmD(m_selectedCharId)._0024bFC() < charLevelMax)
+		if (gamePlayer._0024snD(m_selectedCharId)._0024WgC() < charLevelMax)
 		{
-			CommandLineModuleNet.GMCmd.SendGMCmdReq($"CharacterLevelUp {m_selectedCharId} {charLevelMax}", delegate
+			CommandLineModuleNet.GMCmd.SendGMCmdReq($"CharacterLevelUp {m_selectedCharId} {charLevelMax}", (int p1) =>
 			{
 			});
 		}
@@ -109,11 +109,11 @@ public class GmHeroUIController : UIControllerBase
 		foreach (InnerPowerBranch value in Enum.GetValues(typeof(InnerPowerBranch)))
 		{
 			int maxInnerPowerUnitLevel = configDataInnerPowerInfo.GetMaxInnerPowerUnitLevel(value);
-			CommandLineModuleNet.GMCmd.SendGMCmdReq($"LearnInnerPower {m_selectedCharId} {(int)value} {maxInnerPowerUnitLevel}", delegate
+			CommandLineModuleNet.GMCmd.SendGMCmdReq($"LearnInnerPower {m_selectedCharId} {(int)value} {maxInnerPowerUnitLevel}", (int p1) =>
 			{
 			});
 		}
-		BlackJack.ProjectU.Common.CharacterInfo characterInfo = gamePlayer._0024omD(m_selectedCharId);
+		BlackJack.ProjectU.Common.CharacterInfo characterInfo = gamePlayer._0024qnD(m_selectedCharId);
 		if (characterInfo == null)
 		{
 			yield break;
@@ -121,7 +121,7 @@ public class GmHeroUIController : UIControllerBase
 		int num = ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(m_selectedCharId).UpStarCounts.Count + 1;
 		if (characterInfo.Star < num)
 		{
-			CommandLineModuleNet.GMCmd.SendGMCmdReq($"CharacterStarUp {m_selectedCharId} {num}", delegate
+			CommandLineModuleNet.GMCmd.SendGMCmdReq($"CharacterStarUp {m_selectedCharId} {num}", (int p1) =>
 			{
 			});
 		}
@@ -129,59 +129,59 @@ public class GmHeroUIController : UIControllerBase
 		{
 			yield break;
 		}
-		CommandLineModuleNet.GMCmd.SendGMCmdReq($"WeaponGradeUp {characterInfo.Weapon.Config.GradeMax} {m_selectedCharId}", delegate
+		CommandLineModuleNet.GMCmd.SendGMCmdReq($"WeaponGradeUp {characterInfo.Weapon.Config.GradeMax} {m_selectedCharId}", (int p1) =>
 		{
 		});
 		int weaponEnhanceMaxLv = ConfigDataWeaponEnhanceInfo.WeaponEnhanceMaxLv;
-		if (gamePlayer._0024qmD(m_selectedCharId)._0024QiC() < weaponEnhanceMaxLv)
+		if (gamePlayer._0024snD(m_selectedCharId)._0024MjC() < weaponEnhanceMaxLv)
 		{
-			CommandLineModuleNet.GMCmd.SendGMCmdReq($"WeaponEnhance {m_selectedCharId} {weaponEnhanceMaxLv}", delegate
+			CommandLineModuleNet.GMCmd.SendGMCmdReq($"WeaponEnhance {m_selectedCharId} {weaponEnhanceMaxLv}", (int p1) =>
 			{
 			});
 		}
 		List<int> equipIdList = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(m_selectedCharId).EquipIds;
-		int num2 = (from keyValuePair in ConfigDataLoader.Instance.GetAllConfigDataCharacterEquipEnhanceInfo()
-			where keyValuePair.Value.EquipId == equipIdList.FirstOrDefault()
-			select keyValuePair.Value.Section).Max();
-		CommandLineModuleNet.GMCmd.SendGMCmdReq($"EquipEnhance {m_selectedCharId} {num2}", delegate
+		int num2 = (from p1 in ConfigDataLoader.Instance.GetAllConfigDataCharacterEquipEnhanceInfo()
+			where p1.Value.EquipId == equipIdList.FirstOrDefault()
+			select p1.Value.Section).Max();
+		CommandLineModuleNet.GMCmd.SendGMCmdReq($"EquipEnhance {m_selectedCharId} {num2}", (int p1) =>
 		{
 		});
-		foreach (CharacterStargazingStepInfo item in staticActor._0024DNC())
+		foreach (CharacterStargazingStepInfo item in staticActor._0024cOC())
 		{
 			ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(item.StepId);
 			if (item.Level < configDataCharacterStargazingStepInfo.LevelNum)
 			{
-				CommandLineModuleNet.GMCmd.SendGMCmdReq($"setcharacterstargazinglevel {m_selectedCharId} {item.StepId} {configDataCharacterStargazingStepInfo.LevelNum}", delegate
+				CommandLineModuleNet.GMCmd.SendGMCmdReq($"setcharacterstargazinglevel {m_selectedCharId} {item.StepId} {configDataCharacterStargazingStepInfo.LevelNum}", (int p1) =>
 				{
 				});
 			}
 		}
-		foreach (CharacterStargazingStepInfo item2 in staticActor._0024ENC())
+		foreach (CharacterStargazingStepInfo item2 in staticActor._0024dOC())
 		{
 			ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(item2.StepId);
 			if (item2.Level < configDataCharacterStargazingStepInfo2.LevelNum)
 			{
-				CommandLineModuleNet.GMCmd.SendGMCmdReq($"setcharacterbigstarlevel {m_selectedCharId} {item2.StepId} {configDataCharacterStargazingStepInfo2.LevelNum}", delegate
+				CommandLineModuleNet.GMCmd.SendGMCmdReq($"setcharacterbigstarlevel {m_selectedCharId} {item2.StepId} {configDataCharacterStargazingStepInfo2.LevelNum}", (int p1) =>
 				{
 				});
 			}
 		}
-		if (staticActor._0024wld())
+		if (staticActor._0024ymd())
 		{
-			CommandLineModuleNet.GMCmd.SendGMCmdReq($"unlockdivineweapon {1} {m_selectedCharId}", delegate
+			CommandLineModuleNet.GMCmd.SendGMCmdReq($"unlockdivineweapon {1} {m_selectedCharId}", (int p1) =>
 			{
 			});
-			CommandLineModuleNet.GMCmd.SendGMCmdReq($"SetStarCrystalSlotRecommend {m_selectedCharId} {1}", delegate
+			CommandLineModuleNet.GMCmd.SendGMCmdReq($"SetStarCrystalSlotRecommend {m_selectedCharId} {1}", (int p1) =>
 			{
 			});
 		}
-		CommandLineModuleNet.GMCmd.SendGMCmdReq($"SetInnerForceMax {m_selectedCharId} {1}", delegate
+		CommandLineModuleNet.GMCmd.SendGMCmdReq($"SetInnerForceMax {m_selectedCharId} {1}", (int p1) =>
 		{
 		});
-		CommandLineModuleNet.GMCmd.SendGMCmdReq($"SetInnerForceSkill {m_selectedCharId} {1} {0}", delegate
+		CommandLineModuleNet.GMCmd.SendGMCmdReq($"SetInnerForceSkill {m_selectedCharId} {1} {0}", (int p1) =>
 		{
 		});
-		CommandLineModuleNet.GMCmd.SendGMCmdReq($"unlockallskins {m_selectedCharId}", delegate
+		CommandLineModuleNet.GMCmd.SendGMCmdReq($"unlockallskins {m_selectedCharId}", (int p1) =>
 		{
 		});
 		TipWindowUITask.ShowTipWindow("操作成功,10秒后重新登陆");
@@ -192,9 +192,9 @@ public class GmHeroUIController : UIControllerBase
 	private IEnumerator ResetHero()
 	{
 		yield return new WaitForSeconds(0.1f);
-		CommandLineModuleNet.GMCmd.SendGMCmdReq($"rj -c {m_selectedCharId}", (int num) =>
+		CommandLineModuleNet.GMCmd.SendGMCmdReq($"rj -c {m_selectedCharId}", (int p1) =>
 		{
-			if (num == 0)
+			if (p1 == 0)
 			{
 				TipWindowUITask.ShowTipWindow("操作成功,1秒后重新登陆");
 				Relogin();
@@ -202,14 +202,14 @@ public class GmHeroUIController : UIControllerBase
 		});
 	}
 
-	private bool IsOwnSelectedChar(int _1)
+	private bool IsOwnSelectedChar(int p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext))
 		{
 			return false;
 		}
 		if (!(from charInstanceInfo in projectUPlayerContext.GetOwnedCharacters()
-			select charInstanceInfo.m_charId).Contains(_1))
+			select charInstanceInfo.m_charId).Contains(p1))
 		{
 			return false;
 		}

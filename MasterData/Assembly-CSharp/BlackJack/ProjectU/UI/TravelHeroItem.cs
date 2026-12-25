@@ -19,10 +19,10 @@ public class TravelHeroItem : UIControllerBase
 		m_imgQualityBg.sprite = null;
 	}
 
-	public virtual void SetActive(bool _1)
+	public virtual void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
-		if (!_1)
+		gameObject.SetActiveSafely(p1);
+		if (!p1)
 		{
 			m_imgIcon.sprite = null;
 			m_imgQualityBg.sprite = null;

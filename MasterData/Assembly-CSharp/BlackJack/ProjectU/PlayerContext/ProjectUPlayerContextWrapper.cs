@@ -7,9 +7,9 @@ public class ProjectUPlayerContextWrapper : IClientEventHandler
 {
 	private readonly IPlayerContextNetworkEventHandler m_playerContext;
 
-	public ProjectUPlayerContextWrapper(IPlayerContextNetworkEventHandler _1)
+	public ProjectUPlayerContextWrapper(IPlayerContextNetworkEventHandler p1)
 	{
-		m_playerContext = _1;
+		m_playerContext = p1;
 	}
 
 	public void OnConnected()
@@ -22,23 +22,23 @@ public class ProjectUPlayerContextWrapper : IClientEventHandler
 		m_playerContext.OnGameServerDisconnected();
 	}
 
-	public void OnError(int _1, string _1 = null)
+	public void OnError(int p1, string p2 = null)
 	{
-		m_playerContext.OnGameServerError(_1, _1);
+		m_playerContext.OnGameServerError(p1, p2);
 	}
 
-	public void OnLoginByAuthTokenAck(int _1, bool _1, string _1)
+	public void OnLoginByAuthTokenAck(int p1, bool p2, string p3)
 	{
-		m_playerContext.OnLoginByAuthTokenAck(_1, _1, _1);
+		m_playerContext.OnLoginByAuthTokenAck(p1, p2, p3);
 	}
 
-	public void OnLoginBySessionTokenAck(int _1)
+	public void OnLoginBySessionTokenAck(int p1)
 	{
-		m_playerContext.OnLoginBySessionTokenAck(_1);
+		m_playerContext.OnLoginBySessionTokenAck(p1);
 	}
 
-	public void OnMessage(object _1, int _1)
+	public void OnMessage(object p1, int p2)
 	{
-		m_playerContext.OnGameServerMessage(_1, _1);
+		m_playerContext.OnGameServerMessage(p1, p2);
 	}
 }

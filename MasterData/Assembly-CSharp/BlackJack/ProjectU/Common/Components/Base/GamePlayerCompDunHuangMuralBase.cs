@@ -8,7 +8,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompDunHuangMuralBase : GamePlayerCompBase, IGamePlayerCompDunHuangMuralBase, IGamePlayerComp, IGamePlayerDunHuangMuralBase, IGameEventPipeListener
 {
-	private IDunHuangMuralDataContainerBase _0024GJb;
+	private IDunHuangMuralDataContainerBase _0024ekb;
 
 	protected IGamePlayerCompUnrealSeaBase m_compUnrealSeaBase;
 
@@ -20,8 +20,8 @@ public abstract class GamePlayerCompDunHuangMuralBase : GamePlayerCompBase, IGam
 
 	protected IGamePlayerCompOperationalActivityBase m_compOperationalActivityBase;
 
-	protected GamePlayerCompDunHuangMuralBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompDunHuangMuralBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -36,52 +36,52 @@ public abstract class GamePlayerCompDunHuangMuralBase : GamePlayerCompBase, IGam
 		{
 			return false;
 		}
-		_0024GJb = _0024fQB()._0024dQd();
-		m_compUnrealSeaBase = _0024fQB()._0024ypD<IGamePlayerCompUnrealSeaBase>("UnrealSea");
-		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		if (!_0024nRB())
+		_0024ekb = _0024NrB()._0024fRd();
+		m_compUnrealSeaBase = _0024NrB()._0024aQD<IGamePlayerCompUnrealSeaBase>("UnrealSea");
+		m_compFuncOpenBase = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compOperationalActivityBase = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compEventPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		if (!_0024VsB())
 		{
-			m_compEventPipeBase._0024PsD(this);
+			m_compEventPipeBase._0024RtD(this);
 		}
 		return true;
 	}
 
-	public List<int> _0024kQD()
+	public List<int> _0024mRD()
 	{
-		return _0024GJb._0024aXe();
+		return _0024ekb._0024pYe();
 	}
 
-	public bool _0024KQD(int _1)
+	public bool _0024MRD(int p1)
 	{
-		return _0024GJb._0024AXe(_1);
+		return _0024ekb._0024PYe(p1);
 	}
 
-	public bool _0024lQD(int _1, bool _1, out int _1)
+	public bool _0024nRD(int p1, bool p2, out int p3)
 	{
-		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(_1);
+		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(p1);
 		if (configDataDunHuangMuralPaintInfo == null)
 		{
-			_1 = 12800;
+			p3 = 12800;
 			return false;
 		}
 		foreach (DunHuangPaintUnlockInfo item in configDataDunHuangMuralPaintInfo.PaintUnlock)
 		{
 			int condType = item.CondType;
-			if (!m_compUnrealSeaBase._0024OzD(condType))
+			if (!m_compUnrealSeaBase._0024Qae(condType))
 			{
-				_1 = 12801;
+				p3 = 12801;
 				return false;
 			}
 		}
-		if (_1)
+		if (p2)
 		{
 			bool flag = false;
 			foreach (int needColorInfo in configDataDunHuangMuralPaintInfo.NeedColorInfos)
 			{
-				if (_0024GJb._0024AXe(needColorInfo))
+				if (_0024ekb._0024PYe(needColorInfo))
 				{
 					flag = true;
 					break;
@@ -89,33 +89,33 @@ public abstract class GamePlayerCompDunHuangMuralBase : GamePlayerCompBase, IGam
 			}
 			if (!flag)
 			{
-				_1 = 12802;
+				p3 = 12802;
 				return false;
 			}
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public List<DunHuangMuralRegionInfo> _0024LQD(int _1)
+	public List<DunHuangMuralRegionInfo> _0024NRD(int p1)
 	{
-		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(_1);
+		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(p1);
 		if (configDataDunHuangMuralPaintInfo == null)
 		{
-			_0024HQB("GetDunHuangPaintRegionInfos no paint config:{0}", _1);
+			_0024qrB("GetDunHuangPaintRegionInfos no paint config:{0}", p1);
 			return EnumerableEmptyRefs.EmptyDunHuangMuralRegionInfos;
 		}
 		List<DunHuangMuralRegionInfo> list = null;
 		foreach (int regionId in configDataDunHuangMuralPaintInfo.RegionIds)
 		{
-			DunHuangMuralRegionInfo dunHuangMuralRegionInfo = _0024GJb._0024BXe(regionId);
+			DunHuangMuralRegionInfo dunHuangMuralRegionInfo = _0024ekb._0024QYe(regionId);
 			if (dunHuangMuralRegionInfo != null)
 			{
 				if (list == null)
 				{
 					list = new List<DunHuangMuralRegionInfo>();
 				}
-				list.Add(dunHuangMuralRegionInfo._0024VGb());
+				list.Add(dunHuangMuralRegionInfo._0024BHb());
 			}
 		}
 		if (list == null)
@@ -125,65 +125,65 @@ public abstract class GamePlayerCompDunHuangMuralBase : GamePlayerCompBase, IGam
 		return list;
 	}
 
-	public bool _0024mQD(int _1, List<DunHuangMuralRegionInfo> _1, out int _1)
+	public bool _0024oRD(int p1, List<DunHuangMuralRegionInfo> p2, out int p3)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_DunHuang, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_DunHuang, out p3))
 		{
 			return false;
 		}
-		if (!m_compOperationalActivityBase._0024kAe(OperationalActivityType.OperationalActivityType_DunHuang, out _1, ActivtyOpenLimitFlag.InOperation))
+		if (!m_compOperationalActivityBase._0024mBe(OperationalActivityType.OperationalActivityType_DunHuang, out p3, ActivtyOpenLimitFlag.InOperation))
 		{
 			return false;
 		}
-		if (!_0024lQD(_1, _1: true, out _1))
+		if (!_0024nRD(p1, p2: true, out p3))
 		{
 			return false;
 		}
-		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(_1);
-		foreach (DunHuangMuralRegionInfo item in _1)
+		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(p1);
+		foreach (DunHuangMuralRegionInfo item in p2)
 		{
 			if (!configDataDunHuangMuralPaintInfo.RegionIds.Contains(item.RegionId))
 			{
-				_1 = 12803;
+				p3 = 12803;
 				return false;
 			}
 			if (item.SelectedColorId != 0 && !configDataDunHuangMuralPaintInfo.NeedColorInfos.Contains(item.SelectedColorId))
 			{
-				_1 = 12804;
+				p3 = 12804;
 				return false;
 			}
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024MQD(int _1, out int _1)
+	public bool _0024ORD(int p1, out int p2)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_DunHuang, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_DunHuang, out p2))
 		{
 			return false;
 		}
-		if (!m_compOperationalActivityBase._0024kAe(OperationalActivityType.OperationalActivityType_DunHuang, out _1, ActivtyOpenLimitFlag.InOperation))
+		if (!m_compOperationalActivityBase._0024mBe(OperationalActivityType.OperationalActivityType_DunHuang, out p2, ActivtyOpenLimitFlag.InOperation))
 		{
 			return false;
 		}
-		if (!_0024OQD(_1, out _1))
+		if (!_0024QRD(p1, out p2))
 		{
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024nQD(int _1)
+	public bool _0024pRD(int p1)
 	{
-		IEnumerable<int> dunHuangMuralIdsByActivity = ConfigDataLoader.Instance.GetDunHuangMuralIdsByActivity(_1);
-		return _0024GJb._0024dXe(dunHuangMuralIdsByActivity);
+		IEnumerable<int> dunHuangMuralIdsByActivity = ConfigDataLoader.Instance.GetDunHuangMuralIdsByActivity(p1);
+		return _0024ekb._0024sYe(dunHuangMuralIdsByActivity);
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
@@ -191,44 +191,44 @@ public abstract class GamePlayerCompDunHuangMuralBase : GamePlayerCompBase, IGam
 		return new List<GameEventIdDefine> { GameEventIdDefine.AddItem };
 	}
 
-	public void OnEvent(GameEvent _1)
+	public void OnEvent(GameEvent p1)
 	{
-		if (_1.m_eventId == GameEventIdDefine.AddItem)
+		if (p1.m_eventId == GameEventIdDefine.AddItem)
 		{
-			int p = ((GameEventDefault)_1).m_p1;
-			_0024MRB(p);
+			int p2 = ((GameEventDefault)p1).m_p1;
+			_0024vsB(p2);
 		}
 	}
 
-	private void _0024MRB(int _1)
+	private void _0024vsB(int p1)
 	{
-		if (ConfigDataLoader.Instance.GetDunHuangMuralItemUnlockColor(_1, out var _2) && !_0024GJb._0024AXe(_2))
+		if (ConfigDataLoader.Instance.GetDunHuangMuralItemUnlockColor(p1, out var p2) && !_0024ekb._0024PYe(p2))
 		{
-			_0024GJb._0024bXe(_2);
-			if (_0024nRB())
+			_0024ekb._0024qYe(p2);
+			if (_0024VsB())
 			{
-				m_compEventPipeBase._0024qsD(this);
+				m_compEventPipeBase._0024stD(this);
 			}
 		}
 	}
 
-	public void _0024NQD()
+	public void _0024PRD()
 	{
 		foreach (KeyValuePair<int, ConfigDataDunHuangMuralColorInfo> item in ConfigDataLoader.Instance.GetAllConfigDataDunHuangMuralColorInfo())
 		{
 			int key = item.Key;
-			if (!_0024GJb._0024AXe(key))
+			if (!_0024ekb._0024PYe(key))
 			{
-				_0024GJb._0024bXe(key);
+				_0024ekb._0024qYe(key);
 			}
 		}
-		if (_0024nRB())
+		if (_0024VsB())
 		{
-			m_compEventPipeBase._0024qsD(this);
+			m_compEventPipeBase._0024stD(this);
 		}
 	}
 
-	public void _0024oQD()
+	public void _0024qRD()
 	{
 		List<int> list = new List<int>();
 		foreach (KeyValuePair<int, ConfigDataDunHuangMuralPaintInfo> item in ConfigDataLoader.Instance.GetAllConfigDataDunHuangMuralPaintInfo())
@@ -249,19 +249,19 @@ public abstract class GamePlayerCompDunHuangMuralBase : GamePlayerCompBase, IGam
 				}
 			}
 		}
-		int  = 0;
+		int p = 0;
 		foreach (int item2 in list)
 		{
-			m_compUnrealSeaBase._0024MPe(item2, out );
+			m_compUnrealSeaBase._0024Bre(item2, out p);
 		}
 	}
 
-	public bool _0024OQD(int _1, out int _1)
+	public bool _0024QRD(int p1, out int p2)
 	{
-		ConfigDataDunHuangMuralInfo configDataDunHuangMuralInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(_1);
+		ConfigDataDunHuangMuralInfo configDataDunHuangMuralInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(p1);
 		if (configDataDunHuangMuralInfo == null)
 		{
-			_1 = 12800;
+			p2 = 12800;
 			return false;
 		}
 		foreach (int paint in configDataDunHuangMuralInfo.PaintList)
@@ -269,26 +269,26 @@ public abstract class GamePlayerCompDunHuangMuralBase : GamePlayerCompBase, IGam
 			ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(paint);
 			if (configDataDunHuangMuralPaintInfo == null)
 			{
-				_1 = 12800;
+				p2 = 12800;
 				return false;
 			}
 			foreach (int regionId in configDataDunHuangMuralPaintInfo.RegionIds)
 			{
-				if (_0024GJb._0024BXe(regionId) != null)
+				if (_0024ekb._0024QYe(regionId) != null)
 				{
-					_1 = 0;
+					p2 = 0;
 					return true;
 				}
 			}
 		}
-		_1 = 12805;
+		p2 = 12805;
 		return false;
 	}
 
-	private bool _0024nRB()
+	private bool _0024VsB()
 	{
-		List<int> list = _0024kQD();
+		List<int> p = _0024mRD();
 		IEnumerable<int> dunHuangMuralAllColors = ConfigDataLoader.Instance.GetDunHuangMuralAllColors();
-		return list.Equal(dunHuangMuralAllColors, _1: false);
+		return p.Equal(dunHuangMuralAllColors, p3: false);
 	}
 }

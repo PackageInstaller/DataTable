@@ -58,9 +58,9 @@ public class YunShanReviewMapItemUIController : UIControllerBase
 
 	public event Action<int> EventOnPVButtonClick;
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		m_areaId = _1;
+		m_areaId = p1;
 		m_button.OnClick.RemoveListener(OnAreaButtonClick);
 		m_button.OnClick.AddListener(OnAreaButtonClick);
 		if (m_pvButton != null)
@@ -70,19 +70,19 @@ public class YunShanReviewMapItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p2;
 		if (IsLock)
 		{
-			text = "Lock";
+			p2 = "Lock";
 		}
 		else
 		{
-			text = ((_1 == m_areaId) ? "Activate" : "Inactivate");
+			p2 = ((p1 == m_areaId) ? "Activate" : "Inactivate");
 		}
-		stateCtrl.SetToUIStateExtra(text);
+		stateCtrl.SetToUIStateExtra(p2);
 		if (m_pvButton != null)
 		{
 			m_pvButton.SetActiveSafely(HasPv);

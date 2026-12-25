@@ -88,14 +88,14 @@ public sealed class ConfigDataEventCompleteSequenceInfo : IMessage<ConfigDataEve
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataEventCompleteSequenceInfo(ConfigDataEventCompleteSequenceInfo _1)
+	public ConfigDataEventCompleteSequenceInfo(ConfigDataEventCompleteSequenceInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		WorldGroupId_ = _1.WorldGroupId_;
-		Sequence_ = _1.Sequence_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		WorldGroupId_ = p1.WorldGroupId_;
+		Sequence_ = p1.Sequence_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataEventCompleteSequenceInfo : IMessage<ConfigDataEve
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataEventCompleteSequenceInfo);
+		return Equals(p1 as ConfigDataEventCompleteSequenceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataEventCompleteSequenceInfo _1)
+	public bool Equals(ConfigDataEventCompleteSequenceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (WorldGroupId != _1.WorldGroupId)
+		if (WorldGroupId != p1.WorldGroupId)
 		{
 			return false;
 		}
-		if (!Sequence_.Equals(_1.Sequence_))
+		if (!Sequence_.Equals(p1.Sequence_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataEventCompleteSequenceInfo : IMessage<ConfigDataEve
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (WorldGroupId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(WorldGroupId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(WorldGroupId);
 		}
-		Sequence_.WriteTo(_1, _repeated_Sequence_codec);
+		Sequence_.WriteTo(p1, _repeated_Sequence_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,28 +220,28 @@ public sealed class ConfigDataEventCompleteSequenceInfo : IMessage<ConfigDataEve
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataEventCompleteSequenceInfo _1)
+	public void MergeFrom(ConfigDataEventCompleteSequenceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
-		if (_1.WorldGroupId != 0)
+		if (p1.WorldGroupId != 0)
 		{
-			WorldGroupId = _1.WorldGroupId;
+			WorldGroupId = p1.WorldGroupId;
 		}
 		if (Sequence_ == CommonFields.DefaultInts)
 		{
 			Sequence_ = CommonFields.TempInts;
-			Sequence_.Add(_1.Sequence_);
+			Sequence_.Add(p1.Sequence_);
 			if (Sequence_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -253,37 +253,37 @@ public sealed class ConfigDataEventCompleteSequenceInfo : IMessage<ConfigDataEve
 		}
 		else
 		{
-			Sequence_.Add(_1.Sequence_);
+			Sequence_.Add(p1.Sequence_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				WorldGroupId = _1.ReadInt32();
+				WorldGroupId = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (Sequence_ == CommonFields.DefaultInts)
 				{
 					Sequence_ = CommonFields.TempInts;
-					Sequence_.AddEntriesFrom(_1, _repeated_Sequence_codec);
+					Sequence_.AddEntriesFrom(p1, _repeated_Sequence_codec);
 					if (Sequence_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -295,7 +295,7 @@ public sealed class ConfigDataEventCompleteSequenceInfo : IMessage<ConfigDataEve
 				}
 				else
 				{
-					Sequence_.AddEntriesFrom(_1, _repeated_Sequence_codec);
+					Sequence_.AddEntriesFrom(p1, _repeated_Sequence_codec);
 				}
 				break;
 			}

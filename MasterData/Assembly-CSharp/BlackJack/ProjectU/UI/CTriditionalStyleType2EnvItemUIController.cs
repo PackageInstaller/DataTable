@@ -17,9 +17,9 @@ public class CTriditionalStyleType2EnvItemUIController : UIControllerBase
 	[AutoBind("./Text1", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_descText;
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		ConfigDataCTriditionalStyleExtInitEnvInfo configDataCTriditionalStyleExtInitEnvInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExtInitEnvInfo(_1);
+		ConfigDataCTriditionalStyleExtInitEnvInfo configDataCTriditionalStyleExtInitEnvInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExtInitEnvInfo(p1);
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataCTriditionalStyleExtInitEnvInfo.Icon);
 		m_nameText.SetTextSafely(configDataCTriditionalStyleExtInitEnvInfo.Name);
 		m_descText.SetTextSafely(configDataCTriditionalStyleExtInitEnvInfo.Desc);

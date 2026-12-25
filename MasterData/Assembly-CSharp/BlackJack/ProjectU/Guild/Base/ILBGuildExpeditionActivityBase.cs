@@ -6,33 +6,33 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface ILBGuildExpeditionActivityBase : ILBGuildActivityBase
 {
-	List<ILBExpeditionBossBase> _0024aAC();
+	List<ILBExpeditionBossBase> _0024vbC();
 
-	ILBExpeditionBossBase _0024AAC(int _1);
+	ILBExpeditionBossBase _0024VbC(int p1);
 
-	ILBExpeditionBossBase _0024bAC();
+	ILBExpeditionBossBase _0024wbC();
 
-	int _0024BAC();
+	int _0024WbC();
 
-	int _0024cAC();
+	int _0024xbC();
 
-	bool _0024CAC();
+	bool _0024XbC();
 
-	int _0024dAC();
+	int _0024ybC();
 
-	ConfigDataGuildExpeditionInfo _0024DAC();
+	ConfigDataGuildExpeditionInfo _0024YbC();
 
-	DateTime _0024eAC(DateTime _1);
+	DateTime _0024zbC(DateTime p1);
 
-	DateTime _0024EAC(DateTime _1);
+	DateTime _0024ZbC(DateTime p1);
 
-	DateTime _0024fAC(DateTime _1);
+	DateTime _0024aBC(DateTime p1);
 
-	void _0024FAC();
+	void _0024ABC();
 
-	bool _0024gAC(int _1, string _1);
+	bool _0024bBC(int p1, string p2);
 
-	bool _0024GAC(int _1, string _1);
+	bool _0024BBC(int p1, string p2);
 
-	void _0024hAC();
+	void _0024cBC();
 }

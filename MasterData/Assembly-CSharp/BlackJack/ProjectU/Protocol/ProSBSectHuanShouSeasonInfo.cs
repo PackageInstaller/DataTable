@@ -89,15 +89,15 @@ public sealed class ProSBSectHuanShouSeasonInfo : IMessage<ProSBSectHuanShouSeas
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectHuanShouSeasonInfo(ProSBSectHuanShouSeasonInfo _1)
+	public ProSBSectHuanShouSeasonInfo(ProSBSectHuanShouSeasonInfo p1)
 		: this()
 	{
-		HuanShouPrefabList_ = _1.HuanShouPrefabList_.Clone();
-		CrystalPlanList_ = _1.CrystalPlanList_.Clone();
-		ResourcePointStartProduceTsInfos_ = _1.ResourcePointStartProduceTsInfos_.Clone();
-		DailyPrayTime_ = _1.DailyPrayTime_;
-		FormationPrefabIndex_ = _1.FormationPrefabIndex_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		HuanShouPrefabList_ = p1.HuanShouPrefabList_.Clone();
+		CrystalPlanList_ = p1.CrystalPlanList_.Clone();
+		ResourcePointStartProduceTsInfos_ = p1.ResourcePointStartProduceTsInfos_.Clone();
+		DailyPrayTime_ = p1.DailyPrayTime_;
+		FormationPrefabIndex_ = p1.FormationPrefabIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -107,43 +107,43 @@ public sealed class ProSBSectHuanShouSeasonInfo : IMessage<ProSBSectHuanShouSeas
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectHuanShouSeasonInfo);
+		return Equals(p1 as ProSBSectHuanShouSeasonInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectHuanShouSeasonInfo _1)
+	public bool Equals(ProSBSectHuanShouSeasonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!HuanShouPrefabList_.Equals(_1.HuanShouPrefabList_))
+		if (!HuanShouPrefabList_.Equals(p1.HuanShouPrefabList_))
 		{
 			return false;
 		}
-		if (!CrystalPlanList_.Equals(_1.CrystalPlanList_))
+		if (!CrystalPlanList_.Equals(p1.CrystalPlanList_))
 		{
 			return false;
 		}
-		if (!ResourcePointStartProduceTsInfos_.Equals(_1.ResourcePointStartProduceTsInfos_))
+		if (!ResourcePointStartProduceTsInfos_.Equals(p1.ResourcePointStartProduceTsInfos_))
 		{
 			return false;
 		}
-		if (DailyPrayTime != _1.DailyPrayTime)
+		if (DailyPrayTime != p1.DailyPrayTime)
 		{
 			return false;
 		}
-		if (FormationPrefabIndex != _1.FormationPrefabIndex)
+		if (FormationPrefabIndex != p1.FormationPrefabIndex)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -175,24 +175,24 @@ public sealed class ProSBSectHuanShouSeasonInfo : IMessage<ProSBSectHuanShouSeas
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		HuanShouPrefabList_.WriteTo(_1, _repeated_HuanShouPrefabList_codec);
-		CrystalPlanList_.WriteTo(_1, _repeated_CrystalPlanList_codec);
-		ResourcePointStartProduceTsInfos_.WriteTo(_1, _repeated_ResourcePointStartProduceTsInfos_codec);
+		HuanShouPrefabList_.WriteTo(p1, _repeated_HuanShouPrefabList_codec);
+		CrystalPlanList_.WriteTo(p1, _repeated_CrystalPlanList_codec);
+		ResourcePointStartProduceTsInfos_.WriteTo(p1, _repeated_ResourcePointStartProduceTsInfos_codec);
 		if (DailyPrayTime != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DailyPrayTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DailyPrayTime);
 		}
 		if (FormationPrefabIndex != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FormationPrefabIndex);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FormationPrefabIndex);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -219,50 +219,50 @@ public sealed class ProSBSectHuanShouSeasonInfo : IMessage<ProSBSectHuanShouSeas
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectHuanShouSeasonInfo _1)
+	public void MergeFrom(ProSBSectHuanShouSeasonInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			HuanShouPrefabList_.Add(_1.HuanShouPrefabList_);
-			CrystalPlanList_.Add(_1.CrystalPlanList_);
-			ResourcePointStartProduceTsInfos_.Add(_1.ResourcePointStartProduceTsInfos_);
-			if (_1.DailyPrayTime != 0)
+			HuanShouPrefabList_.Add(p1.HuanShouPrefabList_);
+			CrystalPlanList_.Add(p1.CrystalPlanList_);
+			ResourcePointStartProduceTsInfos_.Add(p1.ResourcePointStartProduceTsInfos_);
+			if (p1.DailyPrayTime != 0)
 			{
-				DailyPrayTime = _1.DailyPrayTime;
+				DailyPrayTime = p1.DailyPrayTime;
 			}
-			if (_1.FormationPrefabIndex != 0)
+			if (p1.FormationPrefabIndex != 0)
 			{
-				FormationPrefabIndex = _1.FormationPrefabIndex;
+				FormationPrefabIndex = p1.FormationPrefabIndex;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				HuanShouPrefabList_.AddEntriesFrom(_1, _repeated_HuanShouPrefabList_codec);
+				HuanShouPrefabList_.AddEntriesFrom(p1, _repeated_HuanShouPrefabList_codec);
 				break;
 			case 18u:
-				CrystalPlanList_.AddEntriesFrom(_1, _repeated_CrystalPlanList_codec);
+				CrystalPlanList_.AddEntriesFrom(p1, _repeated_CrystalPlanList_codec);
 				break;
 			case 26u:
-				ResourcePointStartProduceTsInfos_.AddEntriesFrom(_1, _repeated_ResourcePointStartProduceTsInfos_codec);
+				ResourcePointStartProduceTsInfos_.AddEntriesFrom(p1, _repeated_ResourcePointStartProduceTsInfos_codec);
 				break;
 			case 32u:
-				DailyPrayTime = _1.ReadInt32();
+				DailyPrayTime = p1.ReadInt32();
 				break;
 			case 40u:
-				FormationPrefabIndex = _1.ReadInt32();
+				FormationPrefabIndex = p1.ReadInt32();
 				break;
 			}
 		}

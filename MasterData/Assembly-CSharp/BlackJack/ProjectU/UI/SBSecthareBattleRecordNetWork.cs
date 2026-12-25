@@ -11,11 +11,11 @@ internal class SBSecthareBattleRecordNetWork : NetWorkTaskBase
 
 	private int m_destination;
 
-	public SBSecthareBattleRecordNetWork(ulong _1, ulong _1, int _1)
+	public SBSecthareBattleRecordNetWork(ulong p1, ulong p2, int p3)
 	{
-		m_challengeReportId = _1;
-		m_cityReportId = _1;
-		m_destination = _1;
+		m_challengeReportId = p1;
+		m_cityReportId = p2;
+		m_destination = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -46,9 +46,9 @@ internal class SBSecthareBattleRecordNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1, ulong _1, ulong _1, int _1)
+	private void OnAck(int p1, ulong p2, ulong p3, int p4)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

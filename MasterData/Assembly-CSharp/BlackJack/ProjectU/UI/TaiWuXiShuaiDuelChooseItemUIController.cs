@@ -69,24 +69,24 @@ public sealed class TaiWuXiShuaiDuelChooseItemUIController : UIControllerBase
 		}
 	}
 
-	public void SetData(TaiWuXiShuaiCricketInfo _1, int _1, bool _1)
+	public void SetData(TaiWuXiShuaiCricketInfo p1, int p2, bool p3)
 	{
 		if ((object)m_cricketSpine == null)
 		{
 			m_cricketSpine = TaiWuXiShuaiUIUtility.SpawnOrDeSpawnCricketSpine(m_spineParent);
 		}
-		m_cricketUid = _1.CricketUid;
+		m_cricketUid = p1.CricketUid;
 		m_state.SetToUIStateExtra("Normal");
-		m_qualityState.SetToUIStateExtra(TaiWuXiShuaiUIUtility.GetCricketQualityStateName(_1.Grade));
-		m_nameText.text = TaiWuXiShuaiUIUtility.GetCricketName(_1);
-		m_selectImage.SetActive(_1);
-		bool flag = _1 >= 0 && _1 < BattlePosStates.Length;
+		m_qualityState.SetToUIStateExtra(TaiWuXiShuaiUIUtility.GetCricketQualityStateName(p1.Grade));
+		m_nameText.text = TaiWuXiShuaiUIUtility.GetCricketName(p1);
+		m_selectImage.SetActive(p3);
+		bool flag = p2 >= 0 && p2 < BattlePosStates.Length;
 		m_battlePos.SetActive(flag);
 		if (flag)
 		{
-			m_battlePosState.SetToUIStateExtra(BattlePosStates[_1]);
+			m_battlePosState.SetToUIStateExtra(BattlePosStates[p2]);
 		}
-		if (m_cricketSpine.SetData(_1))
+		if (m_cricketSpine.SetData(p1))
 		{
 			m_cricketSpine.PlayIdle();
 		}

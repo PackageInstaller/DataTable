@@ -6,11 +6,11 @@ public interface IArenaBattleTeam : ITeam
 {
 	DateTime OverdueDateTime { get; set; }
 
-	void _0024Oid();
+	void _0024Qjd();
 
-	IArenaBattleTeamMember _0024pid();
+	IArenaBattleTeamMember _0024rjd();
 
-	void _0024Pid(string _1);
+	void _0024Rjd(string p1);
 
-	void _0024qid(int _1);
+	void _0024sjd(int p1);
 }

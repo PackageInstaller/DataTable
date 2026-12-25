@@ -67,7 +67,7 @@ public class WisperBoxUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		SetButtonClickListener("m_wisperButton", OnWisperBoxOpenButtonClick);
 		SetButtonClickListener("m_wisperContainerCloseButton", OnWisperBoxCloseButtonClick);
-		SetWisperPlayerContainerActive(_1: false);
+		SetWisperPlayerContainerActive(p1: false);
 	}
 
 	public override void Clear()
@@ -86,11 +86,11 @@ public class WisperBoxUIController : UIControllerBase
 		m_wisperPlayerContentIsShow = false;
 	}
 
-	public void UpdateCurWisperBoxInfo(UserSummary _1, List<UserSummary> _1)
+	public void UpdateCurWisperBoxInfo(UserSummary p1, List<UserSummary> p2)
 	{
-		SetWisperPlayerContainerActive(_1: false);
-		m_currentWisperPlayer = _1;
-		m_wispers = _1;
+		SetWisperPlayerContainerActive(p1: false);
+		m_currentWisperPlayer = p1;
+		m_wispers = p2;
 		UpdateWisperPlayerState();
 		if (m_currentWisperPlayer != null)
 		{
@@ -101,16 +101,16 @@ public class WisperBoxUIController : UIControllerBase
 		UpdateRedPointState(GameStaticVar.playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
 	}
 
-	public void ShowOrHideWisperBox(bool _1)
+	public void ShowOrHideWisperBox(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
-	public void UpdateRedPointState(int _1)
+	public void UpdateRedPointState(int p1)
 	{
 		if (m_wisperPlayerRedMask != null)
 		{
-			m_wisperPlayerRedMask.SetActiveSafely(_1 != 0);
+			m_wisperPlayerRedMask.SetActiveSafely(p1 != 0);
 		}
 	}
 
@@ -126,15 +126,15 @@ public class WisperBoxUIController : UIControllerBase
 		}
 		else
 		{
-			ShowOrHideWisperBox(_1: false);
+			ShowOrHideWisperBox(p1: false);
 		}
 	}
 
-	private void OnWisperBoxOpenButtonClick(UIControllerBase _1)
+	private void OnWisperBoxOpenButtonClick(UIControllerBase p1)
 	{
 		if (m_wisperPlayerContentIsShow)
 		{
-			SetWisperPlayerContainerActive(_1: false);
+			SetWisperPlayerContainerActive(p1: false);
 		}
 		else
 		{
@@ -165,40 +165,40 @@ public class WisperBoxUIController : UIControllerBase
 				}
 				if (wisperPlayerUIController != null)
 				{
-					bool flag = m_currentWisperPlayer != null && m_currentWisperPlayer.UserId == wisper.UserId;
-					wisperPlayerUIController.UpdateInfo(wisper, flag, projectUPlayerContext.GamePlayer._0024jUd(ChatChannelType.Wisper, wisper.UserId));
+					bool p2 = m_currentWisperPlayer != null && m_currentWisperPlayer.UserId == wisper.UserId;
+					wisperPlayerUIController.UpdateInfo(wisper, p2, projectUPlayerContext.GamePlayer._0024lVd(ChatChannelType.Wisper, wisper.UserId));
 					wisperPlayerUIController.EventOnSelect += OnUserSelectItemClick;
-					wisperPlayerUIController.SetActiveSafely(_1: true);
+					wisperPlayerUIController.SetActiveSafely(p2: true);
 				}
 				num++;
 			}
-			SetWisperPlayerContainerActive(_1: true);
+			SetWisperPlayerContainerActive(p1: true);
 		}
 	}
 
-	private void OnWisperBoxCloseButtonClick(UIControllerBase _1)
+	private void OnWisperBoxCloseButtonClick(UIControllerBase p1)
 	{
 		UpdateWisperPlayerState();
-		SetWisperPlayerContainerActive(_1: false);
+		SetWisperPlayerContainerActive(p1: false);
 		foreach (WisperPlayerUIController wisperItem in m_wisperItemList)
 		{
-			wisperItem.SetActiveSafely(_1: false);
+			wisperItem.SetActiveSafely(p2: false);
 			wisperItem.EventOnSelect -= OnUserSelectItemClick;
 		}
 	}
 
-	private void OnUserSelectItemClick(UserSummary _1)
+	private void OnUserSelectItemClick(UserSummary p1)
 	{
 		OnWisperBoxCloseButtonClick(null);
 		if (EventOnChangePrivateChatPlayer != null)
 		{
-			EventOnChangePrivateChatPlayer(_1);
+			EventOnChangePrivateChatPlayer(p1);
 		}
 	}
 
-	private void SetWisperPlayerContainerActive(bool _1)
+	private void SetWisperPlayerContainerActive(bool p1)
 	{
-		m_wisperPlayerContentIsShow = _1;
+		m_wisperPlayerContentIsShow = p1;
 		m_wisperPlayerContainer.SetActiveSafely(m_wisperPlayerContentIsShow);
 		m_buttonUIState.SetToUIStateExtra(m_wisperPlayerContentIsShow ? "Up" : "Down");
 	}

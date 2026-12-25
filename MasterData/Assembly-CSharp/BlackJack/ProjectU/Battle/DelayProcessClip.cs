@@ -12,12 +12,12 @@ public class DelayProcessClip : ProcessClip
 
 	public bool ignoreTimeScale;
 
-	public static DelayProcessClip Create(float _1, bool _1 = false, bool _1 = false)
+	public static DelayProcessClip Create(float p1, bool p2 = false, bool p3 = false)
 	{
 		DelayProcessClip delayProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<DelayProcessClip>();
-		delayProcessClip.delayTime = _1;
-		delayProcessClip.exceptZero = _1;
-		delayProcessClip.ignoreTimeScale = _1;
+		delayProcessClip.delayTime = p1;
+		delayProcessClip.exceptZero = p2;
+		delayProcessClip.ignoreTimeScale = p3;
 		return delayProcessClip;
 	}
 

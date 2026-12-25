@@ -73,13 +73,13 @@ public class CampBookBottomUIController : UIControllerBase
 
 	public event Action EventCampLevelUp;
 
-	public void UpdateView(GameFunctionType _1, bool _1)
+	public void UpdateView(GameFunctionType p1, bool p2)
 	{
-		m_functionType = _1;
-		m_bookButtonGroup.SetActiveSafely(_1);
-		m_collectionButton.SetActiveSafely(!_1);
+		m_functionType = p1;
+		m_bookButtonGroup.SetActiveSafely(p2);
+		m_collectionButton.SetActiveSafely(!p2);
 		UpdateInfo();
-		if (_1)
+		if (p2)
 		{
 			UpdateBtnBottom();
 		}
@@ -87,14 +87,14 @@ public class CampBookBottomUIController : UIControllerBase
 
 	public void UpdateInfo()
 	{
-		int num = m_playerContext.GamePlayer._0024ulD();
-		int num2 = m_playerContext.GamePlayer._0024vlD();
+		int num = m_playerContext.GamePlayer._0024wmD();
+		int num2 = m_playerContext.GamePlayer._0024xmD();
 		ConfigDataPlayerCampLevelInfo configDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerCampLevelInfo(num);
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelTip);
 		m_levelText.text = string.Format(format, num);
 		CommonUIStateController component = m_headInfoGroup.GetComponent<CommonUIStateController>();
-		int  = 0;
-		bool flag = m_playerContext.GamePlayer._0024SlD(out );
+		int p = 0;
+		bool flag = m_playerContext.GamePlayer._0024UmD(out p);
 		float num3 = 0f;
 		if (configDataPlayerCampLevelInfo != null)
 		{
@@ -105,7 +105,7 @@ public class CampBookBottomUIController : UIControllerBase
 		{
 			m_expText.text = "";
 		}
-		if ( == 5405)
+		if (p == 5405)
 		{
 			m_expText.text = "0/-";
 		}
@@ -153,59 +153,59 @@ public class CampBookBottomUIController : UIControllerBase
 		{
 			OnOpenFunc(GameFunctionType.GameFunctionType_Atlas);
 		});
-		m_upButton.SetActiveSafely(_1: false);
+		m_upButton.SetActiveSafely(p2: false);
 		m_headInfoGroup.onClick.AddListener(OnPlayerLevelUp);
 		PlayerContext.EventOnCampsiteDialog += OnCampsiteDialogRes;
 	}
 
-	protected void OnCampsiteDialogRes(int _1, int _1, int _1, int _1, int _1, List<BagItem> _1)
+	protected void OnCampsiteDialogRes(int p1, int p2, int p3, int p4, int p5, List<BagItem> p6)
 	{
 		UpdateInfo();
 	}
 
 	public void UpdateBtnBottom()
 	{
-		m_bookButton1.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Diary, _1: false));
-		m_bookButton2.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_BambooRoom, _1: false));
-		m_bookButton3.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ShareBook, _1: false));
-		m_bookButton5.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Atlas, _1: false));
-		m_bookButton4.SetActiveSafely(_1: false);
-		SetSelectSingleBtn(m_bookButton1, _1: false);
-		SetSelectSingleBtn(m_bookButton2, _1: false);
-		SetSelectSingleBtn(m_bookButton3, _1: false);
-		SetSelectSingleBtn(m_bookButton5, _1: false);
+		m_bookButton1.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Diary, p2: false));
+		m_bookButton2.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_BambooRoom, p2: false));
+		m_bookButton3.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ShareBook, p2: false));
+		m_bookButton5.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Atlas, p2: false));
+		m_bookButton4.SetActiveSafely(p2: false);
+		SetSelectSingleBtn(m_bookButton1, p2: false);
+		SetSelectSingleBtn(m_bookButton2, p2: false);
+		SetSelectSingleBtn(m_bookButton3, p2: false);
+		SetSelectSingleBtn(m_bookButton5, p2: false);
 		if (m_functionType == GameFunctionType.GameFunctionType_Diary)
 		{
-			SetSelectSingleBtn(m_bookButton1, _1: true);
+			SetSelectSingleBtn(m_bookButton1, p2: true);
 		}
 		else if (m_functionType == GameFunctionType.GameFunctionType_BambooRoom)
 		{
-			SetSelectSingleBtn(m_bookButton2, _1: true);
+			SetSelectSingleBtn(m_bookButton2, p2: true);
 		}
 		else if (m_functionType == GameFunctionType.GameFunctionType_ShareBook)
 		{
-			SetSelectSingleBtn(m_bookButton3, _1: true);
+			SetSelectSingleBtn(m_bookButton3, p2: true);
 		}
 		else if (m_functionType == GameFunctionType.GameFunctionType_Atlas)
 		{
-			SetSelectSingleBtn(m_bookButton5, _1: true);
+			SetSelectSingleBtn(m_bookButton5, p2: true);
 		}
 	}
 
-	private void SetSelectSingleBtn(Button _1, bool _1)
+	private void SetSelectSingleBtn(Button p1, bool p2)
 	{
-		CommonUIStateController componentInChildren = _1.GetComponentInChildren<CommonUIStateController>();
+		CommonUIStateController componentInChildren = p1.GetComponentInChildren<CommonUIStateController>();
 		if ((bool)componentInChildren && componentInChildren.gameObject.activeSelf)
 		{
-			componentInChildren.SetToUIStateExtra(_1 ? "Selected" : "Normal");
+			componentInChildren.SetToUIStateExtra(p2 ? "Selected" : "Normal");
 		}
 	}
 
-	private void OnOpenFunc(GameFunctionType _1)
+	private void OnOpenFunc(GameFunctionType p1)
 	{
-		if (_1 != m_functionType && EventGoToFunc != null)
+		if (p1 != m_functionType && EventGoToFunc != null)
 		{
-			EventGoToFunc(_1);
+			EventGoToFunc(p1);
 		}
 	}
 
@@ -216,14 +216,14 @@ public class CampBookBottomUIController : UIControllerBase
 
 	private void OnPlayerLevelUp()
 	{
-		int  = 0;
-		if (!m_playerContext.GamePlayer._0024SlD(out ))
+		int p = 0;
+		if (!m_playerContext.GamePlayer._0024UmD(out p))
 		{
 			ShowDesUI();
 			return;
 		}
-		int num = m_playerContext.GamePlayer._0024ulD();
-		ConfigDataPlayerCampLevelInfo configDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerCampLevelInfo(num);
+		int p2 = m_playerContext.GamePlayer._0024wmD();
+		ConfigDataPlayerCampLevelInfo configDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerCampLevelInfo(p2);
 		m_showReward.Clear();
 		CommonLogicUtil.ConvertDropIdToBagItemBase(configDataPlayerCampLevelInfo.Reward, out m_showReward);
 		CampPlayerLevelUpNetTask campPlayerLevelUpNetTask = new CampPlayerLevelUpNetTask();

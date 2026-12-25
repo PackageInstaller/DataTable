@@ -32,20 +32,20 @@ public class LogManager
 		return m_instance;
 	}
 
-	public bool Initlize(bool _1, bool _1, string _1, string _1, Action<string, string> _1 = null)
+	public bool Initlize(bool p1, bool p2, string p3, string p4, Action<string, string> p5 = null)
 	{
 		if (m_inited)
 		{
 			return true;
 		}
-		NeedEngineLog = _1;
-		NeedFileLog = _1;
-		if (_1)
+		NeedEngineLog = p1;
+		NeedFileLog = p2;
+		if (p2)
 		{
-			FileLogger = new FileLogger(_1, _1);
-			if (_1 != null)
+			FileLogger = new FileLogger(p3, p4);
+			if (p5 != null)
 			{
-				FileLogger.EventOnLog += _1;
+				FileLogger.EventOnLog += p5;
 			}
 		}
 		Application.logMessageReceived += OnEngineLog;
@@ -72,69 +72,69 @@ public class LogManager
 		}
 	}
 
-	private void OnEngineLog(string _1, string _1, LogType _1)
+	private void OnEngineLog(string p1, string p2, LogType p3)
 	{
 		if (DisableEngineLogCallback)
 		{
 			return;
 		}
-		switch (_1)
+		switch (p3)
 		{
 		case LogType.Error:
 		case LogType.Assert:
 		case LogType.Exception:
-			WriteFileLogError(_1, _1 == LogType.Exception);
-			if (!string.IsNullOrEmpty(_1))
+			WriteFileLogError(p1, p3 == LogType.Exception);
+			if (!string.IsNullOrEmpty(p2))
 			{
-				WriteFileLogError(_1, _1 == LogType.Exception);
+				WriteFileLogError(p2, p3 == LogType.Exception);
 			}
 			break;
 		case LogType.Log:
-			WriteFileLog(_1);
-			if (!string.IsNullOrEmpty(_1))
+			WriteFileLog(p1);
+			if (!string.IsNullOrEmpty(p2))
 			{
-				WriteFileLog(_1);
+				WriteFileLog(p2);
 			}
 			break;
 		case LogType.Warning:
-			WriteFileLogWarning(_1);
-			if (!string.IsNullOrEmpty(_1))
+			WriteFileLogWarning(p1);
+			if (!string.IsNullOrEmpty(p2))
 			{
-				WriteFileLogWarning(_1);
+				WriteFileLogWarning(p2);
 			}
 			break;
 		}
 	}
 
-	public void WriteFileLogError(string _1, bool _1 = false)
+	public void WriteFileLogError(string p1, bool p2 = false)
 	{
-		if ((NeedFileLog | _1) && FileLogger != null)
+		if ((NeedFileLog | p2) && FileLogger != null)
 		{
-			FileLogger.WriteLog(_1, "ERROR");
+			FileLogger.WriteLog(p1, "ERROR");
 		}
 	}
 
-	public void WriteFileLogWarning(string _1)
+	public void WriteFileLogWarning(string p1)
 	{
 		if (NeedFileLog && FileLogger != null)
 		{
-			FileLogger.WriteLog(_1, "WARNING");
+			FileLogger.WriteLog(p1, "WARNING");
 		}
 	}
 
-	public void WriteFileLog(string _1)
+	public void WriteFileLog(string p1)
 	{
 		if (NeedFileLog && FileLogger != null)
 		{
-			FileLogger.WriteLog(_1, "DEBUG");
+			FileLogger.WriteLog(p1, "DEBUG");
 		}
 	}
 
-	public void WriteFileLog(string _1, params object[] _1)
+	public void WriteFileLog(string p1, params object[] p2)
 	{
 		if (NeedFileLog && FileLogger != null)
 		{
-			FileLogger.WriteLog("DEBUG", _1, _1);
+			FileLogger.WriteLog("DEBUG", p1, p2);
 		}
 	}
 }

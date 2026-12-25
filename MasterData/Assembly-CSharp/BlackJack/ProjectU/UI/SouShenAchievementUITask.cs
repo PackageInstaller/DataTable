@@ -11,7 +11,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievementUITask).Name)
+public class SouShenAchievementUITask(string p1) : UITask(typeof(SouShenAchievementUITask).Name)
 {
 	private MissionType m_missionType;
 
@@ -71,8 +71,8 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 		foreach (ConfigDataSouShenAchieveTypeInfo value in ConfigDataLoader.Instance.GetAllConfigDataSouShenAchieveTypeInfo().Values)
 		{
 			dictionary.set_Item(value.ID, 0);
-			int  = 0;
-			if (GameStaticVar.gamePlayer._0024iEe((SouShenAchieveType)value.ID, out ))
+			int p = 0;
+			if (GameStaticVar.gamePlayer._0024QFe((SouShenAchieveType)value.ID, out p))
 			{
 				dictionary.get_Item(value.ID)++;
 				result = true;
@@ -80,8 +80,8 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 		}
 		foreach (ConfigDataSouShenAchieveInfo value2 in ConfigDataLoader.Instance.GetAllConfigDataSouShenAchieveInfo().Values)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(value2.RelateMission);
-			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024oyD(value2.RelateMission);
+			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024ije())
 			{
 				dictionary.get_Item((int)value2.AchieveType)++;
 				result = true;
@@ -89,23 +89,23 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 		}
 		foreach (int key in dictionary.Keys)
 		{
-			string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall_ACHIEVEMENT_TAB), key.ToString());
-			Singleton<RedPointSystem>.Instance._0024ppb(text, dictionary.get_Item(key));
+			string p2 = string.Format(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall_ACHIEVEMENT_TAB), key.ToString());
+			Singleton<RedPointSystem>.Instance._0024WPb(p2, dictionary.get_Item(key));
 		}
 		return result;
 	}
 
-	public static SouShenAchievementUITask StartUITask(UIIntent _1, SouShenAchieveType _1 = SouShenAchieveType.SouShenAchieveType_ExploreEvent, int _1 = 0)
+	public static SouShenAchievementUITask StartUITask(UIIntent p1, SouShenAchieveType p2 = SouShenAchieveType.SouShenAchieveType_ExploreEvent, int p3 = 0)
 	{
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SouShenAchievement, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_SouShenAchievement, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SouShenAchievement);
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SouShenAchievementUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SouShenAchievementUITask).Name);
 		uIIntentReturnable.SetParam("ParamKey_MissionType", MissionType.MissionType_SouShen);
-		uIIntentReturnable.SetParam("ParamKey_SouShenAchieveType", _1);
-		uIIntentReturnable.SetParam("ParamKey_AchieveId", _1);
+		uIIntentReturnable.SetParam("ParamKey_SouShenAchieveType", p2);
+		uIIntentReturnable.SetParam("ParamKey_AchieveId", p3);
 		SouShenAchievementUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable) as SouShenAchievementUITask;
 		if (obj == null)
 		{
@@ -114,22 +114,22 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -213,7 +213,7 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 			{
 				m_missionCountDic.set_Item((int)value2.AchieveType, 1);
 			}
-			if (GameStaticVar.gamePlayer._0024rxD(value2.RelateMission))
+			if (GameStaticVar.gamePlayer._0024tyD(value2.RelateMission))
 			{
 				if (m_compMissionCountDic.ContainsKey((int)value2.AchieveType))
 				{
@@ -238,7 +238,7 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 		m_mainCtrl.UpdateInfo(m_processingMissions, m_completedMissionList, m_initAchieveId);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_initAchieveId = 0;
 	}
@@ -249,10 +249,10 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 		UpdateRedPoint();
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenAchievementUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -262,28 +262,28 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 		});
 	}
 
-	private void OnGetRewardButtonClick(int _1)
+	private void OnGetRewardButtonClick(int p1)
 	{
 		Debug.Log("SouShenAchievementUITask.OnGetRewardButtonClick");
-		CommonActivityAchievementUITask.GetMissionReward(_1, (bool flag) =>
+		CommonActivityAchievementUITask.GetMissionReward(p1, (bool flag) =>
 		{
 			if (flag)
 			{
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 			}
 		});
 	}
 
-	private void OnGetAchievementButtonClick(int _1)
+	private void OnGetAchievementButtonClick(int p1)
 	{
 		Debug.Log("SouShenAchievementUITask.OnGetAchievementButtonClick");
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024iEe((SouShenAchieveType)_1, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024QFe((SouShenAchieveType)p1, out p2))
 		{
 			return;
 		}
-		SouShenGetAchievementNetTask souShenGetAchievementNetTask = new SouShenGetAchievementNetTask((SouShenAchieveType)_1);
+		SouShenGetAchievementNetTask souShenGetAchievementNetTask = new SouShenGetAchievementNetTask((SouShenAchieveType)p1);
 		souShenGetAchievementNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is SouShenGetAchievementNetTask souShenGetAchievementNetTask2)
@@ -294,37 +294,37 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 				}
 				else
 				{
-					ConfigDataSouShenAchieveTypeRewardInfo configDataSouShenAchieveTypeRewardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenAchieveTypeRewardInfo(_1);
+					ConfigDataSouShenAchieveTypeRewardInfo configDataSouShenAchieveTypeRewardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenAchieveTypeRewardInfo(p1);
 					List<int> list = new List<int> { configDataSouShenAchieveTypeRewardInfo.RewardCardID };
-					SouShenLotteryUITask.StartTask(list, list, false);
+					SouShenLotteryUITask.StartTask(list, list, p3: false);
 					StartUpdatePipeLine();
-					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 				}
 			}
 		};
 		souShenGetAchievementNetTask.Start();
 	}
 
-	private void OnCardDetailButtonClick(int _1)
+	private void OnCardDetailButtonClick(int p1)
 	{
 		Debug.Log("SouShenAchievementUITask.OnCardDetailButtonClick");
 		_ = m_currIntent;
-		SouShenCardDetailUITask.StartUITask(m_currIntent, 0, _1, _1: false);
+		SouShenCardDetailUITask.StartUITask(m_currIntent, 0, p1, p4: false);
 	}
 
-	private void OnTabButtonClick(int _1)
+	private void OnTabButtonClick(int p1)
 	{
 		Debug.Log("SouShenAchievementUITask.OnTabButtonClick");
-		if (m_achievementType != _1)
+		if (m_achievementType != p1)
 		{
-			m_achievementType = _1;
+			m_achievementType = p1;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_missionType = uIIntentCustom.GetStructParam<MissionType>("ParamKey_MissionType");
 			m_achievementType = uIIntentCustom.GetStructParam<int>("ParamKey_SouShenAchieveType");

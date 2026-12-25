@@ -89,15 +89,15 @@ public sealed class ProXiyouGlobalInfo : IMessage<ProXiyouGlobalInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProXiyouGlobalInfo(ProXiyouGlobalInfo _1)
+	public ProXiyouGlobalInfo(ProXiyouGlobalInfo p1)
 		: this()
 	{
-		GameConfId_ = _1.GameConfId_;
-		HighestPassedLevel_ = _1.HighestPassedLevel_;
-		UnlockedInitRelicIds_ = _1.UnlockedInitRelicIds_.Clone();
-		UnlockedInitMonsterRefinerIds_ = _1.UnlockedInitMonsterRefinerIds_.Clone();
-		UnlockedCanByCardPackIds_ = _1.UnlockedCanByCardPackIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GameConfId_ = p1.GameConfId_;
+		HighestPassedLevel_ = p1.HighestPassedLevel_;
+		UnlockedInitRelicIds_ = p1.UnlockedInitRelicIds_.Clone();
+		UnlockedInitMonsterRefinerIds_ = p1.UnlockedInitMonsterRefinerIds_.Clone();
+		UnlockedCanByCardPackIds_ = p1.UnlockedCanByCardPackIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -107,43 +107,43 @@ public sealed class ProXiyouGlobalInfo : IMessage<ProXiyouGlobalInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProXiyouGlobalInfo);
+		return Equals(p1 as ProXiyouGlobalInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProXiyouGlobalInfo _1)
+	public bool Equals(ProXiyouGlobalInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GameConfId != _1.GameConfId)
+		if (GameConfId != p1.GameConfId)
 		{
 			return false;
 		}
-		if (HighestPassedLevel != _1.HighestPassedLevel)
+		if (HighestPassedLevel != p1.HighestPassedLevel)
 		{
 			return false;
 		}
-		if (!UnlockedInitRelicIds_.Equals(_1.UnlockedInitRelicIds_))
+		if (!UnlockedInitRelicIds_.Equals(p1.UnlockedInitRelicIds_))
 		{
 			return false;
 		}
-		if (!UnlockedInitMonsterRefinerIds_.Equals(_1.UnlockedInitMonsterRefinerIds_))
+		if (!UnlockedInitMonsterRefinerIds_.Equals(p1.UnlockedInitMonsterRefinerIds_))
 		{
 			return false;
 		}
-		if (!UnlockedCanByCardPackIds_.Equals(_1.UnlockedCanByCardPackIds_))
+		if (!UnlockedCanByCardPackIds_.Equals(p1.UnlockedCanByCardPackIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -175,24 +175,24 @@ public sealed class ProXiyouGlobalInfo : IMessage<ProXiyouGlobalInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GameConfId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GameConfId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GameConfId);
 		}
 		if (HighestPassedLevel != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(HighestPassedLevel);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(HighestPassedLevel);
 		}
-		UnlockedInitRelicIds_.WriteTo(_1, _repeated_UnlockedInitRelicIds_codec);
-		UnlockedInitMonsterRefinerIds_.WriteTo(_1, _repeated_UnlockedInitMonsterRefinerIds_codec);
-		UnlockedCanByCardPackIds_.WriteTo(_1, _repeated_UnlockedCanByCardPackIds_codec);
+		UnlockedInitRelicIds_.WriteTo(p1, _repeated_UnlockedInitRelicIds_codec);
+		UnlockedInitMonsterRefinerIds_.WriteTo(p1, _repeated_UnlockedInitMonsterRefinerIds_codec);
+		UnlockedCanByCardPackIds_.WriteTo(p1, _repeated_UnlockedCanByCardPackIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -219,53 +219,53 @@ public sealed class ProXiyouGlobalInfo : IMessage<ProXiyouGlobalInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProXiyouGlobalInfo _1)
+	public void MergeFrom(ProXiyouGlobalInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GameConfId != 0)
+			if (p1.GameConfId != 0)
 			{
-				GameConfId = _1.GameConfId;
+				GameConfId = p1.GameConfId;
 			}
-			if (_1.HighestPassedLevel != 0)
+			if (p1.HighestPassedLevel != 0)
 			{
-				HighestPassedLevel = _1.HighestPassedLevel;
+				HighestPassedLevel = p1.HighestPassedLevel;
 			}
-			UnlockedInitRelicIds_.Add(_1.UnlockedInitRelicIds_);
-			UnlockedInitMonsterRefinerIds_.Add(_1.UnlockedInitMonsterRefinerIds_);
-			UnlockedCanByCardPackIds_.Add(_1.UnlockedCanByCardPackIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			UnlockedInitRelicIds_.Add(p1.UnlockedInitRelicIds_);
+			UnlockedInitMonsterRefinerIds_.Add(p1.UnlockedInitMonsterRefinerIds_);
+			UnlockedCanByCardPackIds_.Add(p1.UnlockedCanByCardPackIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GameConfId = _1.ReadInt32();
+				GameConfId = p1.ReadInt32();
 				break;
 			case 16u:
-				HighestPassedLevel = _1.ReadInt32();
+				HighestPassedLevel = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				UnlockedInitRelicIds_.AddEntriesFrom(_1, _repeated_UnlockedInitRelicIds_codec);
+				UnlockedInitRelicIds_.AddEntriesFrom(p1, _repeated_UnlockedInitRelicIds_codec);
 				break;
 			case 32u:
 			case 34u:
-				UnlockedInitMonsterRefinerIds_.AddEntriesFrom(_1, _repeated_UnlockedInitMonsterRefinerIds_codec);
+				UnlockedInitMonsterRefinerIds_.AddEntriesFrom(p1, _repeated_UnlockedInitMonsterRefinerIds_codec);
 				break;
 			case 40u:
 			case 42u:
-				UnlockedCanByCardPackIds_.AddEntriesFrom(_1, _repeated_UnlockedCanByCardPackIds_codec);
+				UnlockedCanByCardPackIds_.AddEntriesFrom(p1, _repeated_UnlockedCanByCardPackIds_codec);
 				break;
 			}
 		}

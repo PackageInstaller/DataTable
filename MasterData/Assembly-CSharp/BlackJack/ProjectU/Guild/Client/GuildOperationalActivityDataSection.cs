@@ -6,11 +6,11 @@ namespace BlackJack.ProjectU.Guild.Client;
 
 public class GuildOperationalActivityDataSection : GuildOperationalActivityDataSectionBase, IGuildDataSection, IGuildSelfDataSectionBase
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		ProGuildOperationalActivityDSInfo proGuildOperationalActivityDSInfo = _1 as ProGuildOperationalActivityDSInfo;
-		_0024Kcb((ushort)proGuildOperationalActivityDSInfo.Version, (ushort)proGuildOperationalActivityDSInfo.Version);
-		m_guildConveneOperationalActivityInfo = PBTransformer._0024tAB(proGuildOperationalActivityDSInfo.GuildConveneInfo);
+		ProGuildOperationalActivityDSInfo proGuildOperationalActivityDSInfo = p1 as ProGuildOperationalActivityDSInfo;
+		_0024PCb((ushort)proGuildOperationalActivityDSInfo.Version, (ushort)proGuildOperationalActivityDSInfo.Version);
+		m_guildConveneOperationalActivityInfo = PBTransformer._0024ABB(proGuildOperationalActivityDSInfo.GuildConveneInfo);
 	}
 }

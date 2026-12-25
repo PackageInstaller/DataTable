@@ -10,21 +10,21 @@ public abstract class BattleActorCompBase : CommonActorCompBase, IBattleActorCom
 
 	protected IBattleCompMap m_compMap;
 
-	protected BattleActorCompBase(IBattleActorCompOwner _1)
-		: base(_1)
+	protected BattleActorCompBase(IBattleActorCompOwner p1)
+		: base(p1)
 	{
-		m_owner = _1;
-		m_env = _1._0024qsC();
-		m_compMap = ((IBattleCompOwner)m_env)._0024QCd();
+		m_owner = p1;
+		m_env = p1._0024OtC();
+		m_compMap = ((IBattleCompOwner)m_env)._0024SDd();
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		m_compBasicCtx = m_owner._0024rsC();
+		m_compBasicCtx = m_owner._0024PtC();
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
 		return true;
 	}

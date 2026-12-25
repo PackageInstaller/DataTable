@@ -54,12 +54,12 @@ public sealed class ProLockedGameFuction : IMessage<ProLockedGameFuction>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProLockedGameFuction(ProLockedGameFuction _1)
+	public ProLockedGameFuction(ProLockedGameFuction p1)
 		: this()
 	{
-		GameFunction_ = _1.GameFunction_;
-		ParamList_ = _1.ParamList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GameFunction_ = p1.GameFunction_;
+		ParamList_ = p1.ParamList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProLockedGameFuction : IMessage<ProLockedGameFuction>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProLockedGameFuction);
+		return Equals(p1 as ProLockedGameFuction);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProLockedGameFuction _1)
+	public bool Equals(ProLockedGameFuction p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GameFunction != _1.GameFunction)
+		if (GameFunction != p1.GameFunction)
 		{
 			return false;
 		}
-		if (!ParamList_.Equals(_1.ParamList_))
+		if (!ParamList_.Equals(p1.ParamList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProLockedGameFuction : IMessage<ProLockedGameFuction>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GameFunction != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GameFunction);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GameFunction);
 		}
-		ParamList_.WriteTo(_1, _repeated_ParamList_codec);
+		ParamList_.WriteTo(p1, _repeated_ParamList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProLockedGameFuction : IMessage<ProLockedGameFuction>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProLockedGameFuction _1)
+	public void MergeFrom(ProLockedGameFuction p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GameFunction != 0)
+			if (p1.GameFunction != 0)
 			{
-				GameFunction = _1.GameFunction;
+				GameFunction = p1.GameFunction;
 			}
-			ParamList_.Add(_1.ParamList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ParamList_.Add(p1.ParamList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GameFunction = _1.ReadInt32();
+				GameFunction = p1.ReadInt32();
 				break;
 			case 18u:
-				ParamList_.AddEntriesFrom(_1, _repeated_ParamList_codec);
+				ParamList_.AddEntriesFrom(p1, _repeated_ParamList_codec);
 				break;
 			}
 		}

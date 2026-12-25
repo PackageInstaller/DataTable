@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class FengShenDataContainer : FengShenDataContainerBase, IFengShenDataContainer, IFengShenDataContainerBase
 {
-	private FengShenDataSection _0024xFb;
+	private FengShenDataSection _0024Ugb;
 
-	public override void _0024jED(FengShenDataSectionBase _1)
+	public override void _0024lFD(FengShenDataSectionBase p1)
 	{
-		base._0024jED(_1);
-		_0024xFb = _1 as FengShenDataSection;
+		base._0024lFD(p1);
+		_0024Ugb = p1 as FengShenDataSection;
 	}
 }

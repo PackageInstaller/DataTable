@@ -40,10 +40,10 @@ public class ConfigDataDeserializer<T> where T : IMessage, new()
 		}
 	}
 
-	public void InitData(byte[] _1, int _1, int _1)
+	public void InitData(byte[] p1, int p2, int p3)
 	{
-		m_data = new byte[_1];
-		Array.Copy(_1, _1, m_data, 0, _1);
+		m_data = new byte[p3];
+		Array.Copy(p1, p2, m_data, 0, p3);
 	}
 
 	public bool DeserializeID()

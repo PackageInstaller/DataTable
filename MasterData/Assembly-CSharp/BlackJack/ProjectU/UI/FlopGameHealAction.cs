@@ -19,7 +19,7 @@ public class FlopGameHealAction : FlopGameAction
 		FlopGameUITask flopGameUITask = UIUtility.FindUITaskWithType<FlopGameUITask>();
 		if (flopGameUITask != null)
 		{
-			flopGameUITask.GetCurGridCtrl().SetGridMaskActive(_1: false);
+			flopGameUITask.GetCurGridCtrl().SetGridMaskActive(p1: false);
 			{
 				foreach (TearlessGateHealViewInfo healViewInfo in tearlessGateHealResultInfo.HealViewInfos)
 				{

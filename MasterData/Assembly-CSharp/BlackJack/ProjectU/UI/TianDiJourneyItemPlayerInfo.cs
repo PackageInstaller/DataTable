@@ -17,21 +17,21 @@ public class TianDiJourneyItemPlayerInfo : TianDiJourneyUIDetailItemBase
 	[AutoBind("./Item/TextLevel", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_levelTxt;
 
-	public override void UpdateView(TianDiJourneyMilestoneItem _1)
+	public override void UpdateView(TianDiJourneyMilestoneItem p1)
 	{
-		UpdateTimeText(_1, m_timeTxt);
-		switch (_1.MilestoneItemType)
+		UpdateTimeText(p1, m_timeTxt);
+		switch (p1.MilestoneItemType)
 		{
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_CreateRole:
-			m_enterObj.SetActiveSafely(_1: true);
-			m_levelTxt.SetActiveSafely(_1: false);
+			m_enterObj.SetActiveSafely(p2: true);
+			m_levelTxt.SetActiveSafely(p2: false);
 			break;
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_ReachLevel:
 		{
-			m_enterObj.SetActiveSafely(_1: false);
-			m_levelTxt.SetActiveSafely(_1: true);
-			ConfigDataTianDiJourneyMilestoneTypeInfo configDataTianDiJourneyMilestoneTypeInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneTypeInfo((int)_1.MilestoneItemType);
-			m_levelTxt.text = string.Format(ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), _1.KeyId);
+			m_enterObj.SetActiveSafely(p2: false);
+			m_levelTxt.SetActiveSafely(p2: true);
+			ConfigDataTianDiJourneyMilestoneTypeInfo configDataTianDiJourneyMilestoneTypeInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneTypeInfo((int)p1.MilestoneItemType);
+			m_levelTxt.text = string.Format(ConfigDataUtils._0024Shb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), p1.KeyId);
 			break;
 		}
 		default:

@@ -9,9 +9,9 @@ public class BotGameBattleRewardNetTask : NetWorkTaskBase<BotGameBattleRewardNet
 
 	public List<BagItem> BattleRewards { get; private set; } = new List<BagItem>();
 
-	public BotGameBattleRewardNetTask(int _1)
+	public BotGameBattleRewardNetTask(int p1)
 	{
-		m_rewardScore = _1;
+		m_rewardScore = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,13 +31,13 @@ public class BotGameBattleRewardNetTask : NetWorkTaskBase<BotGameBattleRewardNet
 		m_playerContext.EventOnBotGameBattleRewardGetAck -= OnAck;
 	}
 
-	private void OnAck(int _1, List<BagItem> _1)
+	private void OnAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
+		Result = p1;
 		BattleRewards.Clear();
-		if (_1 != null)
+		if (p2 != null)
 		{
-			BattleRewards.AddRange(_1);
+			BattleRewards.AddRange(p2);
 		}
 		OnTransactionComplete();
 	}

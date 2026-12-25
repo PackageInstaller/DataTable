@@ -38,15 +38,15 @@ public class ChasmIntelligenceUIController : UIControllerBase
 		m_closeBtn.onClick.AddListener(OnCloseBtnClick);
 	}
 
-	public void Show(ConfigDataChasmNodeInfo _1, bool _1 = true)
+	public void Show(ConfigDataChasmNodeInfo p1, bool p2 = true)
 	{
-		m_nodeConfig = _1;
-		m_stateCtrl.SetToUIStateExtra("Show", false, false);
-		if (_1)
+		m_nodeConfig = p1;
+		m_stateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
+		if (p2)
 		{
 			m_scroll.verticalNormalizedPosition = 1f;
 		}
-		int num = _1?.NodeParam.Count ?? 0;
+		int num = p1?.NodeParam.Count ?? 0;
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_itemParent, num);
 		for (int i = 0; i < num; i++)
 		{
@@ -57,17 +57,17 @@ public class ChasmIntelligenceUIController : UIControllerBase
 			}
 			if (null == chasmIntelligenceItemUIController)
 			{
-				chasmIntelligenceItemUIController = GameObjectInstanteUtil.Instantiate(m_item, m_itemParent.transform, _1: false).GetComponent<ChasmIntelligenceItemUIController>();
+				chasmIntelligenceItemUIController = GameObjectInstanteUtil.Instantiate(m_item, m_itemParent.transform, p3: false).GetComponent<ChasmIntelligenceItemUIController>();
 			}
-			chasmIntelligenceItemUIController.UpdateNode(ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(_1.NodeParam.get_Item(i)), OnEventConfirmBtnClick);
+			chasmIntelligenceItemUIController.UpdateNode(ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(p1.NodeParam.get_Item(i)), OnEventConfirmBtnClick);
 		}
 	}
 
-	private void OnEventConfirmBtnClick(ConfigDataChasmNodeInfo _1)
+	private void OnEventConfirmBtnClick(ConfigDataChasmNodeInfo p1)
 	{
 		if (EventOnInformationNodeBtnClick != null)
 		{
-			EventOnInformationNodeBtnClick(_1);
+			EventOnInformationNodeBtnClick(p1);
 		}
 	}
 

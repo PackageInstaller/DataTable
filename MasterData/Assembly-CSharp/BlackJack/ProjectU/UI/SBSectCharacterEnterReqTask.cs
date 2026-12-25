@@ -19,9 +19,9 @@ public class SBSectCharacterEnterReqTask : PeakArenaNetTaskBase<SBSectCharacterE
 		m_playerContext.EventOnSBSectCharacterEnterAck -= OnReqSBSectCharacterEnterAck;
 	}
 
-	private void OnReqSBSectCharacterEnterAck(int _1)
+	private void OnReqSBSectCharacterEnterAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

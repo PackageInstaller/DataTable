@@ -14,7 +14,7 @@ using UnityEngine.SceneManagement;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class OldRegionSingleUITask(string _1) : UITask(typeof(OldRegionSingleUITask).Name)
+public sealed class OldRegionSingleUITask(string p1) : UITask(typeof(OldRegionSingleUITask).Name)
 {
 	private OldRegionSingleUIController m_mainCtrl;
 
@@ -66,11 +66,11 @@ public sealed class OldRegionSingleUITask(string _1) : UITask(typeof(OldRegionSi
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static OldRegionSingleUITask StartUITask(UIIntent _1, int _1 = 0, Action _1 = null)
+	public static OldRegionSingleUITask StartUITask(UIIntent p1, int p2 = 0, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(OldRegionSingleUITask).Name);
-		uIIntentReturnable.SetParam("LevelId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is OldRegionSingleUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(OldRegionSingleUITask).Name);
+		uIIntentReturnable.SetParam("LevelId", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is OldRegionSingleUITask result))
 		{
 			Debug.LogError("start OldRegionSingleUITask error! ");
 			return null;
@@ -78,12 +78,12 @@ public sealed class OldRegionSingleUITask(string _1) : UITask(typeof(OldRegionSi
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InintFromIntent(_1 as UIIntentCustom);
+		InintFromIntent(p1 as UIIntentCustom);
 		WorldMapUtil.HideScene();
 		HandleUIAudioChange();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -93,22 +93,22 @@ public sealed class OldRegionSingleUITask(string _1) : UITask(typeof(OldRegionSi
 
 	protected override void OnPause()
 	{
-		ActiveLayer(_1: false);
+		ActiveLayer(p1: false);
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InintFromIntent(_1 as UIIntentCustom);
-		ActiveLayer(_1: true);
+		InintFromIntent(p1 as UIIntentCustom);
+		ActiveLayer(p1: true);
 		HandleUIAudioChange();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudioChange();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -212,20 +212,20 @@ public sealed class OldRegionSingleUITask(string _1) : UITask(typeof(OldRegionSi
 		});
 	}
 
-	private void OnEventEnter(ConfigDataOldRegionLevelInfo _1)
+	private void OnEventEnter(ConfigDataOldRegionLevelInfo p1)
 	{
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024Oae(_1.ID, _1: false, out _2))
+		int p2 = 0;
+		if (!m_playerContext.GamePlayer._0024Qbe(p1.ID, p2: false, out p2))
 		{
-			WorldMapUtil.HanleEnterLevelError(_2);
+			WorldMapUtil.HanleEnterLevelError(p2);
 		}
 		else
 		{
-			if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_OldRegion, _1.ID))
+			if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_OldRegion, p1.ID))
 			{
 				return;
 			}
-			OldRegionSingleEnterNetTask oldRegionSingleEnterNetTask = new OldRegionSingleEnterNetTask(_1.ID);
+			OldRegionSingleEnterNetTask oldRegionSingleEnterNetTask = new OldRegionSingleEnterNetTask(p1.ID);
 			oldRegionSingleEnterNetTask.EventOnStop += (Task task) =>
 			{
 				if (task is OldRegionSingleEnterNetTask oldRegionSingleEnterNetTask2)
@@ -236,7 +236,7 @@ public sealed class OldRegionSingleUITask(string _1) : UITask(typeof(OldRegionSi
 					}
 					else
 					{
-						Singleton<BattleManager>.Instance.StartBattle(_1.BattleSceneId, false, true);
+						Singleton<BattleManager>.Instance.StartBattle(p1.BattleSceneId, p2: false, p3: true);
 					}
 				}
 			};
@@ -250,16 +250,16 @@ public sealed class OldRegionSingleUITask(string _1) : UITask(typeof(OldRegionSi
 		Pause();
 	}
 
-	private void OnEventSelectCb(ConfigDataOldRegionLevelInfo _1)
+	private void OnEventSelectCb(ConfigDataOldRegionLevelInfo p1)
 	{
-		m_curOldLevelInfo = _1;
+		m_curOldLevelInfo = p1;
 		if (m_curOldLevelInfo != null)
 		{
 			m_sceneCtrl.UpdateInfo(m_curOldLevelInfo.ShowMonsters);
 		}
 	}
 
-	private void OnAchCb(UIControllerBase _1)
+	private void OnAchCb(UIControllerBase p1)
 	{
 		if (m_curOldLevelInfo != null && m_curOldLevelInfo.BattleSceneId != 0)
 		{
@@ -272,7 +272,7 @@ public sealed class OldRegionSingleUITask(string _1) : UITask(typeof(OldRegionSi
 		}
 	}
 
-	private void OnSweepBtnCb(UIControllerBase _1)
+	private void OnSweepBtnCb(UIControllerBase p1)
 	{
 		Debug.Log("[OldRegionSingleUITask] Click SweepBtn");
 		if (m_curOldLevelInfo == null)
@@ -282,9 +282,9 @@ public sealed class OldRegionSingleUITask(string _1) : UITask(typeof(OldRegionSi
 		int iD = m_curOldLevelInfo.ID;
 		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_OldRegion, iD))
 		{
-			if (!m_playerContext.GamePlayer._0024qae(iD, out var _2))
+			if (!m_playerContext.GamePlayer._0024sbe(iD, out var p2))
 			{
-				WorldMapUtil.HanleEnterLevelError(_2);
+				WorldMapUtil.HanleEnterLevelError(p2);
 				return;
 			}
 			OldRegionSweepNetTask oldRegionSweepNetTask = new OldRegionSweepNetTask(iD);
@@ -293,9 +293,9 @@ public sealed class OldRegionSingleUITask(string _1) : UITask(typeof(OldRegionSi
 		}
 	}
 
-	private void OnOldRegionSweepNetTaskEvent(Task _1)
+	private void OnOldRegionSweepNetTaskEvent(Task p1)
 	{
-		if (_1 is OldRegionSweepNetTask { IsNetworkError: false, Result: var result } oldRegionSweepNetTask)
+		if (p1 is OldRegionSweepNetTask { IsNetworkError: false, Result: var result } oldRegionSweepNetTask)
 		{
 			if (result == 0)
 			{
@@ -317,10 +317,10 @@ public sealed class OldRegionSingleUITask(string _1) : UITask(typeof(OldRegionSi
 		}
 	}
 
-	private void InintFromIntent(UIIntentCustom _1)
+	private void InintFromIntent(UIIntentCustom p1)
 	{
 		m_singleCopyInfo = OldRegionUtils.GetOldRegionInfoByType(OldRegionCopyType.OldRegionCopyType_Single);
-		int structParam = _1.GetStructParam<int>("LevelId");
+		int structParam = p1.GetStructParam<int>("LevelId");
 		if (structParam != 0 && ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(structParam) != null)
 		{
 			m_curOldLevelInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(structParam);
@@ -331,14 +331,14 @@ public sealed class OldRegionSingleUITask(string _1) : UITask(typeof(OldRegionSi
 		}
 	}
 
-	private void ActiveLayer(bool _1)
+	private void ActiveLayer(bool p1)
 	{
 		foreach (GameObject unitySceneRootObj in m_unitySceneLayer.UnitySceneRootObjs)
 		{
-			unitySceneRootObj.SetActiveSafely(_1);
+			unitySceneRootObj.SetActiveSafely(p1);
 		}
 		UnitySceneLayer unitySceneLayer = m_layerArray[0] as UnitySceneLayer;
-		if (_1 && unitySceneLayer != null)
+		if (p1 && unitySceneLayer != null)
 		{
 			UnityEngine.SceneManagement.SceneManager.SetActiveScene(unitySceneLayer.Scene);
 		}

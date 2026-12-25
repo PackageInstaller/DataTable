@@ -5,20 +5,20 @@ namespace BlackJack.ProjectU.Common;
 
 public class CharacterStargazingPropertiesProvider : CommonPropertiesProvider
 {
-	private int _0024kW;
+	private int _0024Ax;
 
-	private readonly IEnumerable<CharacterStargazingStepInfo> _0024KW;
+	private readonly IEnumerable<CharacterStargazingStepInfo> _0024bx;
 
-	public CharacterStargazingPropertiesProvider(int _1, IEnumerable<CharacterStargazingStepInfo> _1)
+	public CharacterStargazingPropertiesProvider(int p1, IEnumerable<CharacterStargazingStepInfo> p2)
 	{
-		_0024kW = _1;
-		_0024KW = _1;
+		_0024Ax = p1;
+		_0024bx = p2;
 	}
 
-	public void _0024Hbb()
+	public void _0024MBb()
 	{
-		_0024rbb();
-		foreach (CharacterStargazingStepInfo item in _0024KW)
+		_0024wBb();
+		foreach (CharacterStargazingStepInfo item in _0024bx)
 		{
 			int stepId = item.StepId;
 			int level = item.Level;
@@ -31,7 +31,7 @@ public class CharacterStargazingPropertiesProvider : CommonPropertiesProvider
 			{
 				foreach (CommonPropertyInfo property in characterStargazingLevelInfo.Properties)
 				{
-					_0024Pbb(new CommonPropertyInfo
+					_0024UBb(new CommonPropertyInfo
 					{
 						Id = property.Id,
 						Value = property.Value
@@ -40,23 +40,23 @@ public class CharacterStargazingPropertiesProvider : CommonPropertiesProvider
 			}
 			else
 			{
-				DebugUtility._0024rdb("CharacterStargazingPropertiesProvider::CalcProperties Stargazing Error, CharId={0} Step={1} Level={2}", _0024kW, stepId, level);
+				DebugUtility._0024WDb("CharacterStargazingPropertiesProvider::CalcProperties Stargazing Error, CharId={0} Step={1} Level={2}", _0024Ax, stepId, level);
 			}
 		}
-		_0024pbb();
+		_0024uBb();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
 	}
 
-	public void _0024ibb()
+	public void _0024nBb()
 	{
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
-		_0024Hbb();
+		_0024MBb();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);

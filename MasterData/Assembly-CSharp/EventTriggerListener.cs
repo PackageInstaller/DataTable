@@ -4,7 +4,7 @@ using UnityEngine.EventSystems;
 
 public class EventTriggerListener : EventTrigger
 {
-	public delegate void VoidDelegate(GameObject _1);
+	public delegate void VoidDelegate(GameObject p1);
 
 	public VoidDelegate onClick;
 
@@ -26,27 +26,27 @@ public class EventTriggerListener : EventTrigger
 
 	public VoidDelegate onEndDrag;
 
-	public static EventTriggerListener Get(GameObject _1)
+	public static EventTriggerListener Get(GameObject p1)
 	{
-		EventTriggerListener eventTriggerListener = _1.GetComponent<EventTriggerListener>();
+		EventTriggerListener eventTriggerListener = p1.GetComponent<EventTriggerListener>();
 		if (eventTriggerListener == null)
 		{
-			eventTriggerListener = _1.AddComponent<EventTriggerListener>();
+			eventTriggerListener = p1.AddComponent<EventTriggerListener>();
 		}
 		return eventTriggerListener;
 	}
 
-	public static EventTriggerListener Get(Transform _1)
+	public static EventTriggerListener Get(Transform p1)
 	{
-		EventTriggerListener eventTriggerListener = _1.GetComponent<EventTriggerListener>();
+		EventTriggerListener eventTriggerListener = p1.GetComponent<EventTriggerListener>();
 		if (eventTriggerListener == null)
 		{
-			eventTriggerListener = _1.gameObject.AddComponent<EventTriggerListener>();
+			eventTriggerListener = p1.gameObject.AddComponent<EventTriggerListener>();
 		}
 		return eventTriggerListener;
 	}
 
-	public override void OnPointerClick(PointerEventData _1)
+	public override void OnPointerClick(PointerEventData p1)
 	{
 		if (UIControllerBase.CheckAndUpdateCurrFrameButtonClickStateInfo() && onClick != null)
 		{
@@ -54,7 +54,7 @@ public class EventTriggerListener : EventTrigger
 		}
 	}
 
-	public override void OnPointerUp(PointerEventData _1)
+	public override void OnPointerUp(PointerEventData p1)
 	{
 		if (onUp != null)
 		{
@@ -62,7 +62,7 @@ public class EventTriggerListener : EventTrigger
 		}
 	}
 
-	public override void OnPointerDown(PointerEventData _1)
+	public override void OnPointerDown(PointerEventData p1)
 	{
 		if (onDown != null)
 		{
@@ -70,7 +70,7 @@ public class EventTriggerListener : EventTrigger
 		}
 	}
 
-	public override void OnPointerEnter(PointerEventData _1)
+	public override void OnPointerEnter(PointerEventData p1)
 	{
 		if (onEnter != null)
 		{
@@ -78,7 +78,7 @@ public class EventTriggerListener : EventTrigger
 		}
 	}
 
-	public override void OnPointerExit(PointerEventData _1)
+	public override void OnPointerExit(PointerEventData p1)
 	{
 		if (onExit != null)
 		{
@@ -86,7 +86,7 @@ public class EventTriggerListener : EventTrigger
 		}
 	}
 
-	public override void OnSelect(BaseEventData _1)
+	public override void OnSelect(BaseEventData p1)
 	{
 		if (onSelect != null)
 		{
@@ -94,7 +94,7 @@ public class EventTriggerListener : EventTrigger
 		}
 	}
 
-	public override void OnDeselect(BaseEventData _1)
+	public override void OnDeselect(BaseEventData p1)
 	{
 		if (onDeselect != null)
 		{
@@ -102,7 +102,7 @@ public class EventTriggerListener : EventTrigger
 		}
 	}
 
-	public override void OnBeginDrag(PointerEventData _1)
+	public override void OnBeginDrag(PointerEventData p1)
 	{
 		if (onBeginDrag != null)
 		{
@@ -110,7 +110,7 @@ public class EventTriggerListener : EventTrigger
 		}
 	}
 
-	public override void OnEndDrag(PointerEventData _1)
+	public override void OnEndDrag(PointerEventData p1)
 	{
 		if (onEndDrag != null)
 		{
@@ -118,7 +118,7 @@ public class EventTriggerListener : EventTrigger
 		}
 	}
 
-	public override void OnUpdateSelected(BaseEventData _1)
+	public override void OnUpdateSelected(BaseEventData p1)
 	{
 		if (onUpdateSelect != null)
 		{

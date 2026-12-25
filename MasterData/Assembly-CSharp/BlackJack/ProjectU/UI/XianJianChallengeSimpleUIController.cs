@@ -38,7 +38,7 @@ public class XianJianChallengeSimpleUIController : XianJianChallengeUIController
 
 	protected override void OnBindFiledsCompleted()
 	{
-		m_stageItem.SetActiveSafely(_1: false);
+		m_stageItem.SetActiveSafely(p2: false);
 		m_itemPool.Setup(m_stageItem.gameObject, m_natureContents);
 		m_scoreTextList.Add(m_scoreText1);
 		m_scoreTextList.Add(m_scoreText2);
@@ -47,7 +47,7 @@ public class XianJianChallengeSimpleUIController : XianJianChallengeUIController
 		m_scoreTextList.Add(m_scoreText5);
 	}
 
-	protected override void ShowViewByModel(int _1)
+	protected override void ShowViewByModel(int p1)
 	{
 		ShowList();
 		UpdateTimeText();
@@ -59,9 +59,9 @@ public class XianJianChallengeSimpleUIController : XianJianChallengeUIController
 		m_itemPool.Deactive();
 		foreach (KeyValuePair<int, BossChallengeNodeInfo> challengeInfo in ChallengeInfos)
 		{
-			bool  = false;
-			XianJianChallengeItemSimpleUIController xianJianChallengeItemSimpleUIController = m_itemPool.Allocate(out );
-			if ()
+			bool p = false;
+			XianJianChallengeItemSimpleUIController xianJianChallengeItemSimpleUIController = m_itemPool.Allocate(out p);
+			if (p)
 			{
 				xianJianChallengeItemSimpleUIController.EventOnSelect += OnStartBattle;
 			}
@@ -69,11 +69,11 @@ public class XianJianChallengeSimpleUIController : XianJianChallengeUIController
 		}
 	}
 
-	private void OnStartBattle(XianJianChallengeItemUIController _1)
+	private void OnStartBattle(XianJianChallengeItemUIController p1)
 	{
-		if (_1.ChallengeInfoConf.LevelList.Count >= 1)
+		if (p1.ChallengeInfoConf.LevelList.Count >= 1)
 		{
-			ConfigDataBossChallengeLevelInfo configDataBossChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeLevelInfo(_1.ChallengeInfoConf.LevelList.get_Item(0));
+			ConfigDataBossChallengeLevelInfo configDataBossChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeLevelInfo(p1.ChallengeInfoConf.LevelList.get_Item(0));
 			OnEnterCb(configDataBossChallengeLevelInfo);
 		}
 	}

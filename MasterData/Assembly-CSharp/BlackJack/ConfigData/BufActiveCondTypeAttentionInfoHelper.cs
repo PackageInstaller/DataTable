@@ -8,16 +8,16 @@ public class BufActiveCondTypeAttentionInfoHelper
 
 	private Dictionary<BufFuncType, List<ActorBufActiveCondType>> m_funcType2ActiveCondTypes = new Dictionary<BufFuncType, List<ActorBufActiveCondType>>(EqualityComparerConfigData.m_bufFuncTypeComparer);
 
-	public bool IsAttentionActiveCond(BufFuncType _1, ActorBufActiveCondType _1)
+	public bool IsAttentionActiveCond(BufFuncType p1, ActorBufActiveCondType p2)
 	{
-		if (_1 == ActorBufActiveCondType.ActorBufActiveCondType_CondOrCombine || _1 == ActorBufActiveCondType.ActorBufActiveCondType_CondAndCombine)
+		if (p2 == ActorBufActiveCondType.ActorBufActiveCondType_CondOrCombine || p2 == ActorBufActiveCondType.ActorBufActiveCondType_CondAndCombine)
 		{
 			return true;
 		}
-		if (!m_funcType2ActiveCondTypes.ContainsKey(_1))
+		if (!m_funcType2ActiveCondTypes.ContainsKey(p1))
 		{
 			return false;
 		}
-		return m_funcType2ActiveCondTypes.get_Item(_1).Contains(_1);
+		return m_funcType2ActiveCondTypes.get_Item(p1).Contains(p2);
 	}
 }

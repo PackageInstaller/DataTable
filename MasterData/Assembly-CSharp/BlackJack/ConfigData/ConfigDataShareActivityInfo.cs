@@ -40,6 +40,14 @@ public sealed class ConfigDataShareActivityInfo : IMessage<ConfigDataShareActivi
 
 	private int ShareRewardMailTemplateId_;
 
+	public const int JumpTypeFieldNumber = 9;
+
+	private ShareActivityJumpType JumpType_;
+
+	public const int JumpParamFieldNumber = 10;
+
+	private int JumpParam_;
+
 	[DebuggerNonUserCode]
 	public static MessageParser<ConfigDataShareActivityInfo> Parser => _parser;
 
@@ -141,22 +149,50 @@ public sealed class ConfigDataShareActivityInfo : IMessage<ConfigDataShareActivi
 	}
 
 	[DebuggerNonUserCode]
+	public ShareActivityJumpType JumpType
+	{
+		get
+		{
+			return JumpType_;
+		}
+		set
+		{
+			JumpType_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int JumpParam
+	{
+		get
+		{
+			return JumpParam_;
+		}
+		set
+		{
+			JumpParam_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
 	public ConfigDataShareActivityInfo()
 	{
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataShareActivityInfo(ConfigDataShareActivityInfo _1)
+	public ConfigDataShareActivityInfo(ConfigDataShareActivityInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		StaticImage_ = _1.StaticImage_;
-		PublicizeImage_ = _1.PublicizeImage_;
-		CardPoolInfoId_ = _1.CardPoolInfoId_;
-		VedioId_ = _1.VedioId_;
-		ShareRewardMailTemplateId_ = _1.ShareRewardMailTemplateId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		StaticImage_ = p1.StaticImage_;
+		PublicizeImage_ = p1.PublicizeImage_;
+		CardPoolInfoId_ = p1.CardPoolInfoId_;
+		VedioId_ = p1.VedioId_;
+		ShareRewardMailTemplateId_ = p1.ShareRewardMailTemplateId_;
+		JumpType_ = p1.JumpType_;
+		JumpParam_ = p1.JumpParam_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +202,59 @@ public sealed class ConfigDataShareActivityInfo : IMessage<ConfigDataShareActivi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataShareActivityInfo);
+		return Equals(p1 as ConfigDataShareActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataShareActivityInfo _1)
+	public bool Equals(ConfigDataShareActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (StaticImage != _1.StaticImage)
+		if (StaticImage != p1.StaticImage)
 		{
 			return false;
 		}
-		if (PublicizeImage != _1.PublicizeImage)
+		if (PublicizeImage != p1.PublicizeImage)
 		{
 			return false;
 		}
-		if (CardPoolInfoId != _1.CardPoolInfoId)
+		if (CardPoolInfoId != p1.CardPoolInfoId)
 		{
 			return false;
 		}
-		if (VedioId != _1.VedioId)
+		if (VedioId != p1.VedioId)
 		{
 			return false;
 		}
-		if (ShareRewardMailTemplateId != _1.ShareRewardMailTemplateId)
+		if (ShareRewardMailTemplateId != p1.ShareRewardMailTemplateId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		if (JumpType != p1.JumpType)
+		{
+			return false;
+		}
+		if (JumpParam != p1.JumpParam)
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -245,6 +289,14 @@ public sealed class ConfigDataShareActivityInfo : IMessage<ConfigDataShareActivi
 		{
 			num ^= ShareRewardMailTemplateId.GetHashCode();
 		}
+		if (JumpType != ShareActivityJumpType.ShareActivityJumpType_Legacy)
+		{
+			num ^= JumpType.GetHashCode();
+		}
+		if (JumpParam != 0)
+		{
+			num ^= JumpParam.GetHashCode();
+		}
 		if (_unknownFields != null)
 		{
 			num ^= _unknownFields.GetHashCode();
@@ -259,46 +311,56 @@ public sealed class ConfigDataShareActivityInfo : IMessage<ConfigDataShareActivi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (StaticImage.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(StaticImage);
+			p1.WriteRawTag(34);
+			p1.WriteString(StaticImage);
 		}
 		if (PublicizeImage.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(PublicizeImage);
+			p1.WriteRawTag(42);
+			p1.WriteString(PublicizeImage);
 		}
 		if (CardPoolInfoId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(CardPoolInfoId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(CardPoolInfoId);
 		}
 		if (VedioId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(VedioId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(VedioId);
 		}
 		if (ShareRewardMailTemplateId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ShareRewardMailTemplateId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ShareRewardMailTemplateId);
+		}
+		if (JumpType != ShareActivityJumpType.ShareActivityJumpType_Legacy)
+		{
+			p1.WriteRawTag(72);
+			p1.WriteEnum((int)JumpType);
+		}
+		if (JumpParam != 0)
+		{
+			p1.WriteRawTag(80);
+			p1.WriteInt32(JumpParam);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -334,6 +396,14 @@ public sealed class ConfigDataShareActivityInfo : IMessage<ConfigDataShareActivi
 		{
 			num += 1 + CodedOutputStream.ComputeInt32Size(ShareRewardMailTemplateId);
 		}
+		if (JumpType != ShareActivityJumpType.ShareActivityJumpType_Legacy)
+		{
+			num += 1 + CodedOutputStream.ComputeEnumSize((int)JumpType);
+		}
+		if (JumpParam != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(JumpParam);
+		}
 		if (_unknownFields != null)
 		{
 			num += _unknownFields.CalculateSize();
@@ -342,73 +412,87 @@ public sealed class ConfigDataShareActivityInfo : IMessage<ConfigDataShareActivi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataShareActivityInfo _1)
+	public void MergeFrom(ConfigDataShareActivityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.StaticImage.Length != 0)
+			if (p1.StaticImage.Length != 0)
 			{
-				StaticImage = _1.StaticImage;
+				StaticImage = p1.StaticImage;
 			}
-			if (_1.PublicizeImage.Length != 0)
+			if (p1.PublicizeImage.Length != 0)
 			{
-				PublicizeImage = _1.PublicizeImage;
+				PublicizeImage = p1.PublicizeImage;
 			}
-			if (_1.CardPoolInfoId != 0)
+			if (p1.CardPoolInfoId != 0)
 			{
-				CardPoolInfoId = _1.CardPoolInfoId;
+				CardPoolInfoId = p1.CardPoolInfoId;
 			}
-			if (_1.VedioId != 0)
+			if (p1.VedioId != 0)
 			{
-				VedioId = _1.VedioId;
+				VedioId = p1.VedioId;
 			}
-			if (_1.ShareRewardMailTemplateId != 0)
+			if (p1.ShareRewardMailTemplateId != 0)
 			{
-				ShareRewardMailTemplateId = _1.ShareRewardMailTemplateId;
+				ShareRewardMailTemplateId = p1.ShareRewardMailTemplateId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			if (p1.JumpType != ShareActivityJumpType.ShareActivityJumpType_Legacy)
+			{
+				JumpType = p1.JumpType;
+			}
+			if (p1.JumpParam != 0)
+			{
+				JumpParam = p1.JumpParam;
+			}
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				StaticImage = string.Intern(_1.ReadString());
+				StaticImage = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				PublicizeImage = string.Intern(_1.ReadString());
+				PublicizeImage = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				CardPoolInfoId = _1.ReadInt32();
+				CardPoolInfoId = p1.ReadInt32();
 				break;
 			case 56u:
-				VedioId = _1.ReadInt32();
+				VedioId = p1.ReadInt32();
 				break;
 			case 64u:
-				ShareRewardMailTemplateId = _1.ReadInt32();
+				ShareRewardMailTemplateId = p1.ReadInt32();
+				break;
+			case 72u:
+				JumpType_ = (ShareActivityJumpType)p1.ReadEnum();
+				break;
+			case 80u:
+				JumpParam = p1.ReadInt32();
 				break;
 			}
 		}

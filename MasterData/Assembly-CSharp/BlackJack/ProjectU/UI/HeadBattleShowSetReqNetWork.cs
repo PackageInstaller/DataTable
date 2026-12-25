@@ -6,9 +6,9 @@ public class HeadBattleShowSetReqNetWork : NetWorkTaskBase<HeadBattleShowSetReqN
 {
 	private int m_portraitId;
 
-	public HeadBattleShowSetReqNetWork(int _1)
+	public HeadBattleShowSetReqNetWork(int p1)
 	{
-		m_portraitId = _1;
+		m_portraitId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -30,9 +30,9 @@ public class HeadBattleShowSetReqNetWork : NetWorkTaskBase<HeadBattleShowSetReqN
 		GameStaticVar.playerContext.EventOnHeadBattleShowSetAck -= OnHeadBattleShowSetAck;
 	}
 
-	private void OnHeadBattleShowSetAck(int _1)
+	private void OnHeadBattleShowSetAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -58,14 +58,14 @@ public sealed class AdventureEventUIController : UIControllerBase
 
 	public event Action EventonClose;
 
-	public void ShowEventInfo(ConfigDataWayPointEventInfo _1, WayPointInfo _1)
+	public void ShowEventInfo(ConfigDataWayPointEventInfo p1, WayPointInfo p2)
 	{
 		LockUITask.ShowLockUI(LockUIType.GameLock);
-		m_uiState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_uiState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
 			LockUITask.HideLockUI();
 		});
-		if (_1.IsDanger)
+		if (p1.IsDanger)
 		{
 			m_uiDetailState.SetToUIStateExtra("Boss");
 		}
@@ -73,9 +73,9 @@ public sealed class AdventureEventUIController : UIControllerBase
 		{
 			m_uiDetailState.SetToUIStateExtra("Normal");
 		}
-		m_leveltitleTxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		m_descTxt.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.FuncTypeParam);
+		m_leveltitleTxt.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		m_descTxt.text = ConfigDataUtils._0024Shb(p1.DescStrKey);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.FuncTypeParam);
 		if (configDataBattleSceneInfo == null)
 		{
 			m_levelvalueTxt.text = "??";
@@ -84,28 +84,28 @@ public sealed class AdventureEventUIController : UIControllerBase
 		{
 			m_levelvalueTxt.text = configDataBattleSceneInfo.DefaultNpcLevel.ToString();
 		}
-		int num = (m_playerContext.GamePlayer._0024dWD(_1.ID) ? _1.EnergySuccess : _1.FirstEnergySuccess);
+		int num = (m_playerContext.GamePlayer._0024fXD(p1.ID) ? p1.EnergySuccess : p1.FirstEnergySuccess);
 		m_staminaCostTxt.text = num.ToString();
-		m_heroWrap.SetActor(_1.CharImageId, EFlatActorRootType.Adventure, EFlatActorResourceType.Picture);
-		m_heroWrap.Play(_1.MotionName, _1.EmotionName, 0.2f, _1: true);
+		m_heroWrap.SetActor(p1.CharImageId, EFlatActorRootType.Adventure, EFlatActorResourceType.Picture);
+		m_heroWrap.Play(p1.MotionName, p1.EmotionName, 0.2f, p4: true);
 		AudioPlayUtility.PlaySoundIndependently("UI_AdventureEventWindow_Show");
-		if (_1.EventType != WayPointEventType.WayPointEventType_Fortuitous)
+		if (p1.EventType != WayPointEventType.WayPointEventType_Fortuitous)
 		{
-			ShowItemsInfo(_1.FirstRewardDropId);
+			ShowItemsInfo(p1.FirstRewardDropId);
 		}
 		else
 		{
-			ShowItemsInfo(_1.RewardDropId);
+			ShowItemsInfo(p1.RewardDropId);
 		}
-		EvtConfig = _1;
-		WayptInfo = _1;
+		EvtConfig = p1;
+		WayptInfo = p2;
 	}
 
 	public void Hide()
 	{
-		m_uiState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_uiState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		});
 		if (EventonClose != null)
 		{
@@ -113,15 +113,15 @@ public sealed class AdventureEventUIController : UIControllerBase
 		}
 	}
 
-	private void ShowItemsInfo(int _1)
+	private void ShowItemsInfo(int p1)
 	{
 		ClearItem();
-		if (ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(p1) == null)
 		{
 			return;
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out var _2);
-		for (int i = 0; i < _2.Count; i++)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out var p2);
+		for (int i = 0; i < p2.Count; i++)
 		{
 			if (i < m_itemRoot.childCount)
 			{
@@ -129,7 +129,7 @@ public sealed class AdventureEventUIController : UIControllerBase
 				GameObject objectFromPool = m_itemPool.GetObjectFromPool("AdventureEventUIController_Item");
 				objectFromPool.transform.SetParent(child, worldPositionStays: false);
 				CommonItemIconUIController commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(objectFromPool);
-				commonItemIconUIController.SetItemInfo(_2.get_Item(i), _2.get_Item(i).m_count > 0);
+				commonItemIconUIController.SetItemInfo(p2.get_Item(i), p2.get_Item(i).m_count > 0);
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}
 		}
@@ -154,7 +154,7 @@ public sealed class AdventureEventUIController : UIControllerBase
 		m_backButton.OnClick.AddListener(() =>
 		{
 			CommonUtility.FireWorldMapEnterEnd();
-			Singleton<EventManager>.Instance._0024VNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
+			Singleton<EventManager>.Instance._0024BOb(EventID.WorldMap_OnMoveToPreWayPoint, p2: true);
 			Hide();
 		});
 		m_goButton.OnClick.RemoveAllListeners();
@@ -186,16 +186,16 @@ public sealed class AdventureEventUIController : UIControllerBase
 		m_heroWrap.Init(m_staticHeroWrap);
 	}
 
-	private void itemPool_EventOnPoolObjectCreated(string _1, GameObject _1)
+	private void itemPool_EventOnPoolObjectCreated(string p1, GameObject p2)
 	{
-		PrefabControllerCreater.CreateAllControllers(_1);
+		PrefabControllerCreater.CreateAllControllers(p2);
 	}
 
 	private void TryStartBattle()
 	{
 		if (AdventureEventSweepUtils.IsNiLunZhiHuangFull() && AdventureEventSweepUtils.isShiLunZhiYuTask(EvtConfig))
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AdventureEventSweepItemFull), StartBattle, null, MessageBoxType.Normal, _1: true);
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_AdventureEventSweepItemFull), StartBattle, null, MessageBoxType.Normal, p5: true);
 		}
 		else
 		{

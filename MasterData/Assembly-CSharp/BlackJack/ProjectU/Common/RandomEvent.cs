@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class RandomEvent : WorldWayPointEventInfo
 {
 	[CompilerGenerated]
-	private int _0024fwA;
+	private int _0024AWA;
 
 	[CompilerGenerated]
-	private long _0024FwA;
+	private long _0024bWA;
 
 	public int WayPointId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024fwA;
+			return _0024AWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fwA = value;
+			_0024AWA = value;
 		}
 	}
 
@@ -30,27 +30,27 @@ public class RandomEvent : WorldWayPointEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FwA;
+			return _0024bWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FwA = value;
+			_0024bWA = value;
 		}
 	}
 
-	public RandomEvent(int _1)
-		: base(_1)
+	public RandomEvent(int p1)
+		: base(p1)
 	{
 	}
 
-	public bool _0024inb(DateTime _1)
+	public bool _0024oNb(DateTime p1)
 	{
-		return ExpiredTime <= _1.Ticks;
+		return ExpiredTime <= p1.Ticks;
 	}
 
-	public bool _0024Inb(DateTime _1)
+	public bool _0024ONb(DateTime p1)
 	{
-		return _0024inb(_1);
+		return _0024oNb(p1);
 	}
 }

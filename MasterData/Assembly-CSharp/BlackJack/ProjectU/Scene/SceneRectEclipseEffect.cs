@@ -122,7 +122,7 @@ public class SceneRectEclipseEffect
 		m_isInit = false;
 	}
 
-	public void UpdateEffectPosition(Grid2D _1, Grid2D _1)
+	public void UpdateEffectPosition(Grid2D p1, Grid2D p2)
 	{
 		if (!m_isInit)
 		{
@@ -131,39 +131,39 @@ public class SceneRectEclipseEffect
 		}
 		if (m_up != null)
 		{
-			m_up.position = new Vector3((float)_1.m_x + (float)(_1.m_x - _1.m_x) / 2f, 0f, _1.m_y + 1);
-			m_up.localScale = new Vector3(_1.m_x - _1.m_x, 1f, 1f);
+			m_up.position = new Vector3((float)p1.m_x + (float)(p2.m_x - p1.m_x) / 2f, 0f, p2.m_y + 1);
+			m_up.localScale = new Vector3(p2.m_x - p1.m_x, 1f, 1f);
 		}
 		if (m_down != null)
 		{
-			m_down.position = new Vector3((float)_1.m_x + (float)(_1.m_x - _1.m_x) / 2f, 0f, _1.m_y - 1);
-			m_down.localScale = new Vector3(_1.m_x - _1.m_x, 1f, 1f);
+			m_down.position = new Vector3((float)p1.m_x + (float)(p2.m_x - p1.m_x) / 2f, 0f, p1.m_y - 1);
+			m_down.localScale = new Vector3(p2.m_x - p1.m_x, 1f, 1f);
 		}
 		if (m_left != null)
 		{
-			m_left.position = new Vector3(_1.m_x - 1, 0f, (float)_1.m_y + (float)(_1.m_y - _1.m_y) / 2f);
-			m_left.localScale = new Vector3(_1.m_y - _1.m_y, 1f, 1f);
+			m_left.position = new Vector3(p1.m_x - 1, 0f, (float)p1.m_y + (float)(p2.m_y - p1.m_y) / 2f);
+			m_left.localScale = new Vector3(p2.m_y - p1.m_y, 1f, 1f);
 		}
 		if (m_right != null)
 		{
-			m_right.position = new Vector3(_1.m_x + 1, 0f, (float)_1.m_y + (float)(_1.m_y - _1.m_y) / 2f);
-			m_right.localScale = new Vector3(_1.m_y - _1.m_y, 1f, 1f);
+			m_right.position = new Vector3(p2.m_x + 1, 0f, (float)p1.m_y + (float)(p2.m_y - p1.m_y) / 2f);
+			m_right.localScale = new Vector3(p2.m_y - p1.m_y, 1f, 1f);
 		}
 		if (m_leftUp != null)
 		{
-			m_leftUp.position = new Vector3(_1.m_x - 1, 0f, _1.m_y + 1);
+			m_leftUp.position = new Vector3(p1.m_x - 1, 0f, p2.m_y + 1);
 		}
 		if (m_leftDown != null)
 		{
-			m_leftDown.position = new Vector3(_1.m_x - 1, 0f, _1.m_y - 1);
+			m_leftDown.position = new Vector3(p1.m_x - 1, 0f, p1.m_y - 1);
 		}
 		if (m_rightUp != null)
 		{
-			m_rightUp.position = new Vector3(_1.m_x + 1, 0f, _1.m_y + 1);
+			m_rightUp.position = new Vector3(p2.m_x + 1, 0f, p2.m_y + 1);
 		}
 		if (m_rightDown != null)
 		{
-			m_rightDown.position = new Vector3(_1.m_x + 1, 0f, _1.m_y - 1);
+			m_rightDown.position = new Vector3(p2.m_x + 1, 0f, p1.m_y - 1);
 		}
 	}
 }

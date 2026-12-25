@@ -203,22 +203,22 @@ public sealed class SoulArrangeUIController : UIControllerBase
 
 	public UIProcess CreateShowPanelState()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(bool _1 = true, int _1 = -1)
+	public void UpdateView(bool p1 = true, int p2 = -1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_selectFilterPlans.Clear();
 			m_filterData.ResetFilterValues();
 			m_arrangeSel.SetSoulFilterPlanData(m_filterData);
 			m_filterCtrl.ClearSelections();
 			m_txtfilterBtn.text = m_originFilterText;
-			if (_1 > 0)
+			if (p2 > 0)
 			{
-				m_panelToggleType = _1;
+				m_panelToggleType = p2;
 			}
 		}
 		if (m_isAscend == -1)
@@ -231,14 +231,14 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		}
 		if (m_panelToggleType == 1)
 		{
-			ShowFilterTogglePanel(_1);
+			ShowFilterTogglePanel(p1);
 		}
 		else
 		{
-			ShowFilterPlansTogglePlanel(_1);
+			ShowFilterPlansTogglePlanel(p1);
 		}
 		UpdateButtonGroupState();
-		bool flag = GameStaticVar.gamePlayer != null && GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SoulFilter, out var _);
+		bool flag = GameStaticVar.gamePlayer != null && GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_SoulFilter, out var _);
 		flag &= UIUtility.CheckFunOtherCond(GameFunctionType.GameFunctionType_SoulFilter);
 		m_filterSuitButton.SetActiveSafely(flag && m_panelToggleType == 1);
 	}
@@ -246,7 +246,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 	public void CleanCache()
 	{
 		m_selItems.Clear();
-		m_returnSortBtn.SetActiveSafely(_1: false);
+		m_returnSortBtn.SetActiveSafely(p2: false);
 		m_isAscend = 1;
 		m_chooseallstate = false;
 	}
@@ -267,7 +267,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		m_filterCtrl = SoulItemListFilterController.CreateCtrl(base.gameObject.transform);
 		m_filterCtrl.OnClose = OnFilterClose;
 		m_filterCtrl.OnWatch = OnFilterItemWatch;
-		m_filterCtrl.SetActiveSafely(_1: false);
+		m_filterCtrl.SetActiveSafely(p2: false);
 		m_originFilterText = m_txtfilterBtn.text;
 		m_btnSortOrder.onClick.AddListener(OnOrderBtnCb);
 		m_allButton.onClick.AddListener(OnChooseAllCb);
@@ -280,11 +280,11 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		m_arrangeSel.OnLabelCb = OnDisLabel;
 		m_filterButton.AddClickListener(() =>
 		{
-			ShowFilterTogglePanel(_1: false);
+			ShowFilterTogglePanel(p1: false);
 		});
 		m_planButton.AddClickListener(() =>
 		{
-			ShowFilterPlansTogglePlanel(_1: false);
+			ShowFilterPlansTogglePlanel(p1: false);
 		});
 		m_savePlanBtn.AddClickListener(() =>
 		{
@@ -307,7 +307,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		m_itemTipCtrlList.Clear();
 	}
 
-	private void ShowSoullist(bool _1 = false)
+	private void ShowSoullist(bool p1 = false)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
@@ -316,7 +316,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		ClearSoulTip();
 		m_itemCtrlList.Clear();
 		m_nofilterbagItems.Clear();
-		IEnumerable<SoulItemInfo> enumerable = projectUPlayerContext.GamePlayer._0024lhD<SoulItemInfo>();
+		IEnumerable<SoulItemInfo> enumerable = projectUPlayerContext.GamePlayer._0024niD<SoulItemInfo>();
 		m_nofilterbagItems.Clear();
 		foreach (SoulItemInfo item in enumerable)
 		{
@@ -338,7 +338,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		{
 			m_bagItems.Clear();
 			byte b = 1;
-			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024tcD();
+			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024vdD();
 			int num = source.Count();
 			for (int num2 = m_selectFilterPlans.Count - 1; num2 >= 0; num2--)
 			{
@@ -378,21 +378,21 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		}
 		if (m_bagItems.Count > 0)
 		{
-			m_bagItems.Sort((SoulItemInfo soulItemInfo, SoulItemInfo soulItemInfo2) => SoulFilterPlanFilterUIUtil.SoulListItemCompare(soulItemInfo, soulItemInfo2, sortType, m_isAscend));
+			m_bagItems.Sort((SoulItemInfo p3, SoulItemInfo p4) => SoulFilterPlanFilterUIUtil.SoulListItemCompare(p3, p4, sortType, m_isAscend));
 		}
 		if (m_bagItems.Count > 0)
 		{
-			m_emptyDescText.SetActiveSafely(_1: false);
+			m_emptyDescText.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_emptyDescText.SetActiveSafely(_1: true);
+			m_emptyDescText.SetActiveSafely(p2: true);
 		}
 		int num4 = 20;
 		int count = m_bagItems.Count;
 		int num5 = ((count > num4) ? count : num4);
 		m_loopScrollView.totalCount = num5;
-		if (_1)
+		if (p1)
 		{
 			m_loopScrollView.RefillCells();
 			m_loopScrollView.normalizedPosition = Vector2.one;
@@ -400,42 +400,42 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		else
 		{
 			Vector2 normalizedPosition = m_loopScrollView.normalizedPosition;
-			int num6 = ((m_loopScrollView.StartItemIndex < num5) ? m_loopScrollView.StartItemIndex : 0);
-			m_loopScrollView.RefillCells(num6, _1: false);
+			int p2 = ((m_loopScrollView.StartItemIndex < num5) ? m_loopScrollView.StartItemIndex : 0);
+			m_loopScrollView.RefillCells(p2, p2: false);
 			m_loopScrollView.normalizedPosition = normalizedPosition;
 		}
 		m_arrangeSel.ShowView(m_selItems.ToList());
 	}
 
-	private void ShowFilterTogglePanel(bool _1 = true)
+	private void ShowFilterTogglePanel(bool p1 = true)
 	{
 		m_panelToggleType = 1;
 		m_panelStateCtrl.SetToUIStateExtra("Filter");
 		CloseHelperPanel();
 		CancelAllItem();
-		ShowSoullist(_1);
+		ShowSoullist(p1);
 	}
 
-	private void ShowFilterPlansTogglePlanel(bool _1 = true)
+	private void ShowFilterPlansTogglePlanel(bool p1 = true)
 	{
 		m_panelToggleType = 2;
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			int num = projectUPlayerContext.GamePlayer._0024tcD().Count();
+			int num = projectUPlayerContext.GamePlayer._0024vdD().Count();
 			CloseHelperPanel();
 			CancelAllItem();
 			m_panelStateCtrl.SetToUIStateExtra((num > 0) ? "PlanButton" : "None");
-			UpdateFilterPlansTogglePlanel(_1);
+			UpdateFilterPlansTogglePlanel(p1);
 		}
 	}
 
-	public void UpdateFilterPlansTogglePlanel(bool _1 = false)
+	public void UpdateFilterPlansTogglePlanel(bool p1 = false)
 	{
 		if (m_panelToggleType == 2 && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			int totalCount = projectUPlayerContext.GamePlayer._0024tcD().Count();
+			int totalCount = projectUPlayerContext.GamePlayer._0024vdD().Count();
 			m_planScrollView.totalCount = totalCount;
-			if (_1)
+			if (p1)
 			{
 				m_planScrollView.RefillCells();
 				m_planScrollView.normalizedPosition = Vector2.one;
@@ -443,26 +443,26 @@ public sealed class SoulArrangeUIController : UIControllerBase
 			else
 			{
 				Vector2 normalizedPosition = m_planScrollView.normalizedPosition;
-				int num = ((m_planScrollView.StartItemIndex < m_planScrollView.totalCount) ? m_planScrollView.StartItemIndex : 0);
-				m_planScrollView.RefillCells(num, _1: false);
+				int p2 = ((m_planScrollView.StartItemIndex < m_planScrollView.totalCount) ? m_planScrollView.StartItemIndex : 0);
+				m_planScrollView.RefillCells(p2, p2: false);
 				m_planScrollView.normalizedPosition = normalizedPosition;
 			}
 			UpdatePlanSimpleItemSelectState();
-			ShowSoullist(_1);
+			ShowSoullist(p1);
 		}
 	}
 
-	private void OnPlanItemPoolObjectCreate(string _1, GameObject _1)
+	private void OnPlanItemPoolObjectCreate(string p1, GameObject p2)
 	{
-		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = GameObjectUtility.AddControllerToGameObject<SoulFilterPlanSimpleItemUIController>(_1);
+		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = GameObjectUtility.AddControllerToGameObject<SoulFilterPlanSimpleItemUIController>(p2);
 		soulFilterPlanSimpleItemUIController.Init(soulFilterPlanSimpleItemUIController);
 		soulFilterPlanSimpleItemUIController.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(soulFilterPlanSimpleItemUIController.EventOnUIItemClick, new Action<UIControllerBase>(OnPlanSimpleItemClick));
 		soulFilterPlanSimpleItemUIController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(soulFilterPlanSimpleItemUIController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnPlanSimpleItemFill));
 	}
 
-	private void OnPlanSimpleItemClick(UIControllerBase _1)
+	private void OnPlanSimpleItemClick(UIControllerBase p1)
 	{
-		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = _1 as SoulFilterPlanSimpleItemUIController;
+		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = p1 as SoulFilterPlanSimpleItemUIController;
 		if (m_selectFilterPlans.Contains(soulFilterPlanSimpleItemUIController.ItemIndex))
 		{
 			m_selectFilterPlans.Remove(soulFilterPlanSimpleItemUIController.ItemIndex);
@@ -475,12 +475,12 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		ShowSoullist();
 	}
 
-	private void OnPlanSimpleItemFill(UIControllerBase _1)
+	private void OnPlanSimpleItemFill(UIControllerBase p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024tcD();
-			SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = _1 as SoulFilterPlanSimpleItemUIController;
+			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024vdD();
+			SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = p1 as SoulFilterPlanSimpleItemUIController;
 			soulFilterPlanSimpleItemUIController.UpdateView(source.ElementAt(soulFilterPlanSimpleItemUIController.ItemIndex));
 			soulFilterPlanSimpleItemUIController.UpdateMSelectState(m_selectFilterPlans.Contains(soulFilterPlanSimpleItemUIController.ItemIndex));
 		}
@@ -503,14 +503,14 @@ public sealed class SoulArrangeUIController : UIControllerBase
 			m_clipboardCtrl = CommonGetInputTextUIController.CreateCtrl(transform);
 			m_clipboardCtrl.EventOnConfirm += OnImportPlanCodeConfirm;
 		}
-		m_clipboardCtrl.ShowOrCloseEffect(_1: true);
+		m_clipboardCtrl.ShowOrCloseEffect(p1: true);
 	}
 
-	private void OnImportPlanCodeConfirm(string _1)
+	private void OnImportPlanCodeConfirm(string p1)
 	{
 		if (EventOnImportFilterPlanCb != null)
 		{
-			EventOnImportFilterPlanCb(_1);
+			EventOnImportFilterPlanCb(p1);
 		}
 	}
 
@@ -519,29 +519,29 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		m_loopScrollView.normalizedPosition = Vector2.one;
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (_1 == "bagItem")
+		if (p1 == "bagItem")
 		{
-			CommonItemIconUIController component = _1.gameObject.GetComponent<CommonItemIconUIController>();
+			CommonItemIconUIController component = p2.gameObject.GetComponent<CommonItemIconUIController>();
 			component.Init();
 			component.RegisterItemClickEvent(OnBagItemClick);
 			component.RegisterItemNeedFillEvent(OnBagItemNeedFill);
 			m_itemCtrlList.Add(component);
 		}
-		else if (_1 == m_soulTipItemPool && _1.gameObject.GetComponent<SoulTipController>() == null)
+		else if (p1 == m_soulTipItemPool && p2.gameObject.GetComponent<SoulTipController>() == null)
 		{
-			GameObjectUtility.AddControllerToGameObject<SoulTipController>(_1);
+			GameObjectUtility.AddControllerToGameObject<SoulTipController>(p2);
 		}
 	}
 
-	public SoulTipController BindTipToObj(CommonItemIconUIController _1)
+	public SoulTipController BindTipToObj(CommonItemIconUIController p1)
 	{
-		Transform transform = _1.transform.Find("ItemDummy");
+		Transform transform = p1.transform.Find("ItemDummy");
 		if (transform == null)
 		{
 			SoulTipController component = m_listItemPool.GetObjectFromPool(m_soulTipItemPool).GetComponent<SoulTipController>();
-			component.transform.SetParent(_1.transform);
+			component.transform.SetParent(p1.transform);
 			component.transform.localScale = Vector3.one;
 			RectTransform obj = component.gameObject.transform as RectTransform;
 			obj.anchorMin = new Vector2(0.5f, 0.5f);
@@ -554,9 +554,9 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		return transform.GetComponent<SoulTipController>();
 	}
 
-	public SoulTipController GetTipFromObj(CommonItemIconUIController _1)
+	public SoulTipController GetTipFromObj(CommonItemIconUIController p1)
 	{
-		Transform transform = _1.transform.Find("ItemDummy");
+		Transform transform = p1.transform.Find("ItemDummy");
 		if (transform != null)
 		{
 			return transform.GetComponent<SoulTipController>();
@@ -564,9 +564,9 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		return null;
 	}
 
-	private void OnBagItemNeedFill(UIControllerBase _1)
+	private void OnBagItemNeedFill(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (commonItemIconUIController == null)
 		{
 			return;
@@ -574,7 +574,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		int itemIndex = commonItemIconUIController.ScrollItemCtrl.ItemIndex;
 		if (itemIndex < m_bagItems.Count)
 		{
-			commonItemIconUIController.SetItemInfo(m_bagItems.get_Item(itemIndex), false);
+			commonItemIconUIController.SetItemInfo(m_bagItems.get_Item(itemIndex), p2: false);
 			commonItemIconUIController.ShowCheckFrame(m_selItems.Contains(commonItemIconUIController.BagItem as SoulItemInfo));
 			if (!m_itemCtrlList.Contains(commonItemIconUIController))
 			{
@@ -583,7 +583,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 			return;
 		}
 		commonItemIconUIController.SetNoItemInfo();
-		commonItemIconUIController.SetNoItemState(_1: true);
+		commonItemIconUIController.SetNoItemState(p1: true);
 		SoulTipController tipFromObj = GetTipFromObj(commonItemIconUIController);
 		if (tipFromObj != null)
 		{
@@ -597,9 +597,9 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		ItemGetApproachUITask.StartUITask(ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataConfigableConstInt).ItemType, configDataConfigableConstInt, BelongTask.CurrentIntent);
 	}
 
-	private void OnBagItemClick(UIControllerBase _1)
+	private void OnBagItemClick(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (commonItemIconUIController == null || commonItemIconUIController.BagItem == null)
 		{
 			return;
@@ -634,29 +634,29 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		}
 	}
 
-	public static int CommonMatID(SoulItemInfo _1)
+	public static int CommonMatID(SoulItemInfo p1)
 	{
-		if (_1.Config == null)
+		if (p1.Config == null)
 		{
 			return 0;
 		}
-		if (_1.Config.CommonMaterialIds.Count == 0)
+		if (p1.Config.CommonMaterialIds.Count == 0)
 		{
 			return 0;
 		}
-		return _1.Config.CommonMaterialIds.get_Item(0);
+		return p1.Config.CommonMaterialIds.get_Item(0);
 	}
 
-	public static int CompareBool(bool _1, bool _1)
+	public static int CompareBool(bool p1, bool p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			if (!_1)
+			if (!p2)
 			{
 				return -1;
 			}
 		}
-		else if (_1 && !_1)
+		else if (p2 && !p1)
 		{
 			return 1;
 		}
@@ -667,7 +667,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_Characteri_TongHun_Show");
 		m_filterCtrl.Show(null, m_nofilterbagItems);
-		m_returnSortBtn.SetActiveSafely(_1: true);
+		m_returnSortBtn.SetActiveSafely(p2: true);
 	}
 
 	private void OnChooseAllCb()
@@ -679,7 +679,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		else
 		{
 			ChooseAllItems();
-			SetChooseAllState(_1: true);
+			SetChooseAllState(p1: true);
 			m_chooseallstate = true;
 		}
 		ShowSoullist();
@@ -688,7 +688,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 	public void CancelAllItem()
 	{
 		m_selItems.Clear();
-		SetChooseAllState(_1: false);
+		SetChooseAllState(p1: false);
 		m_chooseallstate = false;
 	}
 
@@ -698,9 +698,9 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		m_selItems.AddRange(m_bagItems);
 	}
 
-	private void SetChooseAllState(bool _1)
+	private void SetChooseAllState(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_chooseAllState.SetToUIStateExtra("CancelAll");
 		}
@@ -712,12 +712,12 @@ public sealed class SoulArrangeUIController : UIControllerBase
 
 	public void UpdateButtonGroupState()
 	{
-		List<Rarity> list = new List<Rarity>
+		List<Rarity> p = new List<Rarity>
 		{
 			Rarity.Rarity_R,
 			Rarity.Rarity_SR
 		};
-		int count = m_playerContext.GamePlayer.GetCanDecomposeSouls(list, _1: true).Count;
+		int count = m_playerContext.GamePlayer.GetCanDecomposeSouls(p, p2: true).Count;
 		m_dissolveButtonHint.SetActiveSafely(count > 0);
 		m_dissolveButtonHintText.SetTextSafely(count);
 	}
@@ -742,21 +742,21 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		{
 			m_uiSortOrderState.SetToUIStateExtra("Down");
 		}
-		ShowSoullist(_1: true);
+		ShowSoullist(p1: true);
 	}
 
-	private void OnCloseSortItemfilter(UIControllerBase _1)
+	private void OnCloseSortItemfilter(UIControllerBase p1)
 	{
 		CloseHelperPanel();
 	}
 
-	private void CloseHelperPanel(bool _1 = false)
+	private void CloseHelperPanel(bool p1 = false)
 	{
-		if (m_filterCtrl.mbShow | _1)
+		if (m_filterCtrl.mbShow | p1)
 		{
-			m_filterCtrl.Close(_1);
+			m_filterCtrl.Close(p1);
 		}
-		m_returnSortBtn.SetActiveSafely(_1: false);
+		m_returnSortBtn.SetActiveSafely(p2: false);
 	}
 
 	private void OnBackBtnCb()
@@ -770,46 +770,46 @@ public sealed class SoulArrangeUIController : UIControllerBase
 	private void OnActionSel()
 	{
 		CancelAllItem();
-		ShowSoullist(_1: true);
+		ShowSoullist(p1: true);
 	}
 
 	private void OnArrangeReset()
 	{
 		m_filterData.ResetFilterValues();
-		ShowSoullist(_1: true);
+		ShowSoullist(p1: true);
 	}
 
-	private void OnArrangeLock(bool _1)
+	private void OnArrangeLock(bool p1)
 	{
 		if (EventOnLockCb != null)
 		{
-			EventOnLockCb(_1);
+			EventOnLockCb(p1);
 		}
 	}
 
-	private void OnArrangeDiscard(bool _1)
+	private void OnArrangeDiscard(bool p1)
 	{
 		if (EventOnDiscardCb != null)
 		{
-			EventOnDiscardCb(_1);
+			EventOnDiscardCb(p1);
 		}
 	}
 
-	private void OnDisLabel(int _1)
+	private void OnDisLabel(int p1)
 	{
 		if (EventOnLabelCb != null)
 		{
-			EventOnLabelCb(_1);
+			EventOnLabelCb(p1);
 		}
 	}
 
-	private void OnSoulDesClose(PointerEventData _1)
+	private void OnSoulDesClose(PointerEventData p1)
 	{
 		UpdateItemCtrlLockState();
 		m_arrangeSel.ShowView(m_selItems.ToList());
-		if (_1 != null && _1.pointerCurrentRaycast.gameObject != null)
+		if (p1 != null && p1.pointerCurrentRaycast.gameObject != null)
 		{
-			StartCoroutine(DelayAutoClick(_1));
+			StartCoroutine(DelayAutoClick(p1));
 		}
 		else
 		{
@@ -817,58 +817,58 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		}
 	}
 
-	private IEnumerator DelayAutoClick(PointerEventData _1)
+	private IEnumerator DelayAutoClick(PointerEventData p1)
 	{
 		yield return 1;
-		if (_1 == null || !(_1.pointerCurrentRaycast.gameObject != null))
+		if (p1 == null || !(p1.pointerCurrentRaycast.gameObject != null))
 		{
 			yield break;
 		}
 		mRCastResults.Clear();
-		EventSystem.current.RaycastAll(_1, mRCastResults);
+		EventSystem.current.RaycastAll(p1, mRCastResults);
 		for (int i = 0; i < mRCastResults.Count; i++)
 		{
 			if (mRCastResults.get_Item(i).gameObject != null)
 			{
-				AutoClickComponent.Click(mRCastResults.get_Item(i).gameObject, _1);
+				AutoClickComponent.Click(mRCastResults.get_Item(i).gameObject, p1);
 				break;
 			}
 		}
 		ShowSoullist();
 	}
 
-	private void OnDesDrag(PointerEventData _1, int _1)
+	private void OnDesDrag(PointerEventData p1, int p2)
 	{
-		if (_1 == null || !(_1.pointerCurrentRaycast.gameObject != null))
+		if (p1 == null || !(p1.pointerCurrentRaycast.gameObject != null))
 		{
 			return;
 		}
 		mRCastResults.Clear();
 		if (EventSystem.current != null)
 		{
-			EventSystem.current.RaycastAll(_1, mRCastResults);
+			EventSystem.current.RaycastAll(p1, mRCastResults);
 			for (int i = 0; i < mRCastResults.Count; i++)
 			{
 				if (mRCastResults.get_Item(i).gameObject == m_loopScrollView.gameObject)
 				{
-					switch (_1)
+					switch (p2)
 					{
 					case -1:
-						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.beginDragHandler);
+						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.beginDragHandler);
 						break;
 					case 0:
-						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.dragHandler);
+						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.dragHandler);
 						break;
 					case 1:
-						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.endDragHandler);
+						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.endDragHandler);
 						break;
 					}
 				}
 			}
 		}
-		else if (_1 == 1)
+		else if (p2 == 1)
 		{
-			ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.endDragHandler);
+			ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.endDragHandler);
 		}
 	}
 
@@ -886,22 +886,22 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		}
 	}
 
-	private void OnFilterClose(bool _1)
+	private void OnFilterClose(bool p1)
 	{
 		m_txtfilterBtn.text = (m_filterCtrl.IsSelectionEmpty() ? m_originFilterText : m_filterCtrl.GetShowNameString());
-		m_returnSortBtn.SetActiveSafely(_1: false);
+		m_returnSortBtn.SetActiveSafely(p2: false);
 		CancelAllItem();
-		if (_1)
+		if (p1)
 		{
-			ShowSoullist(_1: true);
+			ShowSoullist(p1: true);
 		}
 	}
 
-	private void OnFilterItemWatch(ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
+	private void OnFilterItemWatch(ConfigDataSoulSuitInfo p1, List<SoulItemInfo> p2)
 	{
 		if (EventOnWatchSoulGetApproach != null)
 		{
-			EventOnWatchSoulGetApproach(_1, _1);
+			EventOnWatchSoulGetApproach(p1, p2);
 		}
 	}
 }

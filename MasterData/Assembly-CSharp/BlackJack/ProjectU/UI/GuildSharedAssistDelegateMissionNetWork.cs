@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.UI;
 public class GuildSharedAssistDelegateMissionNetWork : NetWorkTaskBase
 {
 	public GuildSharedAssistDelegateMissionNetWork()
-		: base(0f, false, false)
+		: base(0f, p2: false, p3: false)
 	{
 	}
 

@@ -121,7 +121,7 @@ public sealed class ConfigDataSouShenMonsterRefinerNPCInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -136,7 +136,7 @@ public sealed class ConfigDataSouShenMonsterRefinerNPCInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenMonsterRefinerNPCInfo()
@@ -144,17 +144,17 @@ public sealed class ConfigDataSouShenMonsterRefinerNPCInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenMonsterRefinerNPCInfo(ConfigDataSouShenMonsterRefinerNPCInfo _1)
+	public ConfigDataSouShenMonsterRefinerNPCInfo(ConfigDataSouShenMonsterRefinerNPCInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MonsterRefiner_ = _1.MonsterRefiner_;
-		NPCCardGroupId_ = _1.NPCCardGroupId_;
-		NpcCardActionIdList_ = _1.NpcCardActionIdList_.Clone();
-		ActorAi_ = _1.ActorAi_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MonsterRefiner_ = p1.MonsterRefiner_;
+		NPCCardGroupId_ = p1.NPCCardGroupId_;
+		NpcCardActionIdList_ = p1.NpcCardActionIdList_.Clone();
+		ActorAi_ = p1.ActorAi_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,51 +164,51 @@ public sealed class ConfigDataSouShenMonsterRefinerNPCInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenMonsterRefinerNPCInfo);
+		return Equals(p1 as ConfigDataSouShenMonsterRefinerNPCInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenMonsterRefinerNPCInfo _1)
+	public bool Equals(ConfigDataSouShenMonsterRefinerNPCInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MonsterRefiner != _1.MonsterRefiner)
+		if (MonsterRefiner != p1.MonsterRefiner)
 		{
 			return false;
 		}
-		if (NPCCardGroupId != _1.NPCCardGroupId)
+		if (NPCCardGroupId != p1.NPCCardGroupId)
 		{
 			return false;
 		}
-		if (!NpcCardActionIdList_.Equals(_1.NpcCardActionIdList_))
+		if (!NpcCardActionIdList_.Equals(p1.NpcCardActionIdList_))
 		{
 			return false;
 		}
-		if (ActorAi != _1.ActorAi)
+		if (ActorAi != p1.ActorAi)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -254,42 +254,42 @@ public sealed class ConfigDataSouShenMonsterRefinerNPCInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MonsterRefiner != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MonsterRefiner);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MonsterRefiner);
 		}
 		if (NPCCardGroupId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(NPCCardGroupId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(NPCCardGroupId);
 		}
-		NpcCardActionIdList_.WriteTo(_1, _repeated_NpcCardActionIdList_codec);
+		NpcCardActionIdList_.WriteTo(p1, _repeated_NpcCardActionIdList_codec);
 		if (ActorAi != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ActorAi);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ActorAi);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -330,28 +330,28 @@ public sealed class ConfigDataSouShenMonsterRefinerNPCInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenMonsterRefinerNPCInfo _1)
+	public void MergeFrom(ConfigDataSouShenMonsterRefinerNPCInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.MonsterRefiner != 0)
+		if (p1.MonsterRefiner != 0)
 		{
-			MonsterRefiner = _1.MonsterRefiner;
+			MonsterRefiner = p1.MonsterRefiner;
 		}
-		if (_1.NPCCardGroupId != 0)
+		if (p1.NPCCardGroupId != 0)
 		{
-			NPCCardGroupId = _1.NPCCardGroupId;
+			NPCCardGroupId = p1.NPCCardGroupId;
 		}
 		if (NpcCardActionIdList_ == CommonFields.DefaultInts)
 		{
 			NpcCardActionIdList_ = CommonFields.TempInts;
-			NpcCardActionIdList_.Add(_1.NpcCardActionIdList_);
+			NpcCardActionIdList_.Add(p1.NpcCardActionIdList_);
 			if (NpcCardActionIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -363,49 +363,49 @@ public sealed class ConfigDataSouShenMonsterRefinerNPCInfo : IMessage<ConfigData
 		}
 		else
 		{
-			NpcCardActionIdList_.Add(_1.NpcCardActionIdList_);
+			NpcCardActionIdList_.Add(p1.NpcCardActionIdList_);
 		}
-		if (_1.ActorAi != 0)
+		if (p1.ActorAi != 0)
 		{
-			ActorAi = _1.ActorAi;
+			ActorAi = p1.ActorAi;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescriptionStrKey.Length != 0)
+		if (p1.DescriptionStrKey.Length != 0)
 		{
-			DescriptionStrKey = _1.DescriptionStrKey;
+			DescriptionStrKey = p1.DescriptionStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MonsterRefiner = _1.ReadInt32();
+				MonsterRefiner = p1.ReadInt32();
 				break;
 			case 32u:
-				NPCCardGroupId = _1.ReadInt32();
+				NPCCardGroupId = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (NpcCardActionIdList_ == CommonFields.DefaultInts)
 				{
 					NpcCardActionIdList_ = CommonFields.TempInts;
-					NpcCardActionIdList_.AddEntriesFrom(_1, _repeated_NpcCardActionIdList_codec);
+					NpcCardActionIdList_.AddEntriesFrom(p1, _repeated_NpcCardActionIdList_codec);
 					if (NpcCardActionIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -417,17 +417,17 @@ public sealed class ConfigDataSouShenMonsterRefinerNPCInfo : IMessage<ConfigData
 				}
 				else
 				{
-					NpcCardActionIdList_.AddEntriesFrom(_1, _repeated_NpcCardActionIdList_codec);
+					NpcCardActionIdList_.AddEntriesFrom(p1, _repeated_NpcCardActionIdList_codec);
 				}
 				break;
 			case 48u:
-				ActorAi = _1.ReadInt32();
+				ActorAi = p1.ReadInt32();
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

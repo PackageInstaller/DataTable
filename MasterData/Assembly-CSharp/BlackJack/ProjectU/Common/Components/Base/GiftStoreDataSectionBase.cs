@@ -7,7 +7,7 @@ public abstract class GiftStoreDataSectionBase : DataSection
 {
 	protected List<GiftStoreItem> m_boughtItems = new List<GiftStoreItem>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_GiftStore;
 	}
@@ -17,57 +17,57 @@ public abstract class GiftStoreDataSectionBase : DataSection
 		m_boughtItems.Clear();
 	}
 
-	public GiftStoreItem _0024Mvc(int _1)
+	public GiftStoreItem _0024Hwc(int p1)
 	{
-		return m_boughtItems.Find((GiftStoreItem giftStoreItem) => giftStoreItem.Id == _1);
+		return m_boughtItems.Find((GiftStoreItem giftStoreItem) => giftStoreItem.Id == p1);
 	}
 
-	public IEnumerable<GiftStoreItem> _0024nvc()
+	public IEnumerable<GiftStoreItem> _0024iwc()
 	{
 		return m_boughtItems;
 	}
 
-	public void _0024Nvc(int _1, DateTime _1)
+	public void _0024Iwc(int p1, DateTime p2)
 	{
-		GiftStoreItem giftStoreItem = _0024Mvc(_1);
+		GiftStoreItem giftStoreItem = _0024Hwc(p1);
 		if (giftStoreItem != null)
 		{
 			giftStoreItem.BoughtNum = 0;
-			giftStoreItem.NextRefreshTime = _1;
-			_0024uGd();
+			giftStoreItem.NextRefreshTime = p2;
+			_0024wHd();
 		}
 	}
 
-	public void _0024ovc(IEnumerable<int> _1)
+	public void _0024jwc(IEnumerable<int> p1)
 	{
-		foreach (int id in _1)
+		foreach (int id in p1)
 		{
 			m_boughtItems.RemoveAll((GiftStoreItem giftStoreItem) => giftStoreItem.Id == id);
 		}
-		_0024uGd();
+		_0024wHd();
 	}
 
-	public void _0024Ovc(GiftStoreItem _1)
+	public void _0024Jwc(GiftStoreItem p1)
 	{
-		m_boughtItems.Add(_1);
-		_0024uGd();
+		m_boughtItems.Add(p1);
+		_0024wHd();
 	}
 
-	public void _0024pvc(GiftStoreItem _1)
+	public void _0024kwc(GiftStoreItem p1)
 	{
-		if (m_boughtItems.Find((GiftStoreItem giftStoreItem) => giftStoreItem.Id == _1.Id) == null)
+		if (m_boughtItems.Find((GiftStoreItem giftStoreItem) => giftStoreItem.Id == p1.Id) == null)
 		{
-			m_boughtItems.Add(_1);
+			m_boughtItems.Add(p1);
 		}
 	}
 
-	public void _0024Pvc(GiftStoreItem _1)
+	public void _0024Kwc(GiftStoreItem p1)
 	{
-		int num = m_boughtItems.FindIndex((GiftStoreItem giftStoreItem) => giftStoreItem.Id == _1.Id);
+		int num = m_boughtItems.FindIndex((GiftStoreItem giftStoreItem) => giftStoreItem.Id == p1.Id);
 		if (num != -1)
 		{
-			m_boughtItems.set_Item(num, _1);
-			_0024uGd();
+			m_boughtItems.set_Item(num, p1);
+			_0024wHd();
 		}
 	}
 }

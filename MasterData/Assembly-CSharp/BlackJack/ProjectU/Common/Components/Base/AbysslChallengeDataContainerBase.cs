@@ -5,202 +5,202 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class AbysslChallengeDataContainerBase : IAbysslChallengeDataContainerBase
 {
-	private AbysslChallengeDataSectionBase _0024bRb;
+	private AbysslChallengeDataSectionBase _0024XRb;
 
-	public virtual void _0024SeD(AbysslChallengeDataSectionBase _1)
+	public virtual void _0024UfD(AbysslChallengeDataSectionBase p1)
 	{
-		_0024bRb = _1;
+		_0024XRb = p1;
 	}
 
-	public T _0024nRe<T>(int _1) where T : IAbysslChallengeLevelBase
+	public T _0024cte<T>(int p1) where T : IAbysslChallengeLevelBase
 	{
-		return _0024bRb._0024Ouc<T>(_1);
+		return _0024XRb._0024Jvc<T>(p1);
 	}
 
-	public IEnumerable<T> _0024NRe<T>() where T : IAbysslChallengeLevelBase
+	public IEnumerable<T> _0024Cte<T>() where T : IAbysslChallengeLevelBase
 	{
-		return _0024bRb._0024ouc<T>();
+		return _0024XRb._0024jvc<T>();
 	}
 
-	public int _0024oRe()
+	public int _0024dte()
 	{
-		return _0024bRb.m_sweepAvailableCount;
+		return _0024XRb.m_sweepAvailableCount;
 	}
 
-	public void _0024ORe(int _1)
+	public void _0024Dte(int p1)
 	{
-		_0024bRb.m_sweepAvailableCount = _1;
-		_0024bRb._0024uGd();
+		_0024XRb.m_sweepAvailableCount = p1;
+		_0024XRb._0024wHd();
 	}
 
-	public AbyssChallengeRoundInfo _0024pRe()
+	public AbyssChallengeRoundInfo _0024ete()
 	{
-		return _0024bRb.CurRoundInfo;
+		return _0024XRb.CurRoundInfo;
 	}
 
-	public void _0024PRe(AbyssChallengeRoundInfo _1)
+	public void _0024Ete(AbyssChallengeRoundInfo p1)
 	{
-		_0024bRb.CurRoundInfo = _1;
-		_0024bRb._0024uGd();
+		_0024XRb.CurRoundInfo = p1;
+		_0024XRb._0024wHd();
 	}
 
-	public void _0024qRe()
+	public void _0024fte()
 	{
-		if (_0024bRb.CurRoundInfo != null)
+		if (_0024XRb.CurRoundInfo != null)
 		{
-			_0024bRb.CurRoundInfo.FirstHalfRewardGet = true;
-			_0024bRb._0024uGd();
+			_0024XRb.CurRoundInfo.FirstHalfRewardGet = true;
+			_0024XRb._0024wHd();
 		}
 	}
 
-	public void _0024QRe()
+	public void _0024Fte()
 	{
-		if (_0024bRb.CurRoundInfo != null)
+		if (_0024XRb.CurRoundInfo != null)
 		{
-			_0024bRb.CurRoundInfo.FirstHalfPass = true;
-			_0024bRb._0024uGd();
+			_0024XRb.CurRoundInfo.FirstHalfPass = true;
+			_0024XRb._0024wHd();
 		}
 	}
 
-	public void _0024rRe()
+	public void _0024gte()
 	{
-		if (_0024bRb.CurRoundInfo != null && _0024bRb.CurRoundInfo.FirstHalfPass)
+		if (_0024XRb.CurRoundInfo != null && _0024XRb.CurRoundInfo.FirstHalfPass)
 		{
-			_0024bRb.CurRoundInfo.FirstHalfPass = false;
-			_0024bRb.CurRoundInfo.FirstHalfCharSimpleInfos.Clear();
-			_0024bRb.CurRoundInfo.FirstHalfAchievementIds.Clear();
-			_0024bRb._0024uGd();
+			_0024XRb.CurRoundInfo.FirstHalfPass = false;
+			_0024XRb.CurRoundInfo.FirstHalfCharSimpleInfos.Clear();
+			_0024XRb.CurRoundInfo.FirstHalfAchievementIds.Clear();
+			_0024XRb._0024wHd();
 		}
 	}
 
-	public void _0024RRe(IEnumerable<int> _1)
+	public void _0024Gte(IEnumerable<int> p1)
 	{
-		if (_0024bRb.CurRoundInfo != null)
+		if (_0024XRb.CurRoundInfo != null)
 		{
-			_0024bRb.CurRoundInfo.FirstHalfAchievementIds.Clear();
-			_0024bRb.CurRoundInfo.FirstHalfAchievementIds.AddRange(_1);
-			_0024bRb._0024uGd();
+			_0024XRb.CurRoundInfo.FirstHalfAchievementIds.Clear();
+			_0024XRb.CurRoundInfo.FirstHalfAchievementIds.AddRange(p1);
+			_0024XRb._0024wHd();
 		}
 	}
 
-	public IEnumerable<int> _0024sRe()
+	public IEnumerable<int> _0024hte()
 	{
-		if (_0024bRb.CurRoundInfo == null)
+		if (_0024XRb.CurRoundInfo == null)
 		{
 			yield break;
 		}
-		foreach (int firstHalfAchievementId in _0024bRb.CurRoundInfo.FirstHalfAchievementIds)
+		foreach (int firstHalfAchievementId in _0024XRb.CurRoundInfo.FirstHalfAchievementIds)
 		{
 			yield return firstHalfAchievementId;
 		}
 	}
 
-	public void _0024SRe(IEnumerable<CharSimpleInfo> _1)
+	public void _0024Hte(IEnumerable<CharSimpleInfo> p1)
 	{
-		if (_0024bRb.CurRoundInfo != null)
+		if (_0024XRb.CurRoundInfo != null)
 		{
-			_0024bRb.CurRoundInfo.FirstHalfCharSimpleInfos.Clear();
-			_0024bRb.CurRoundInfo.FirstHalfCharSimpleInfos.AddRange(_1);
-			_0024bRb._0024uGd();
+			_0024XRb.CurRoundInfo.FirstHalfCharSimpleInfos.Clear();
+			_0024XRb.CurRoundInfo.FirstHalfCharSimpleInfos.AddRange(p1);
+			_0024XRb._0024wHd();
 		}
 	}
 
-	public void _0024tRe(int _1, int _1)
+	public void _0024ite(int p1, int p2)
 	{
-		if (_0024bRb.CurRoundInfo != null && _1 >= 0 && _1 < _0024bRb.CurRoundInfo.SecondFormationCharIds.Count)
+		if (_0024XRb.CurRoundInfo != null && p1 >= 0 && p1 < _0024XRb.CurRoundInfo.SecondFormationCharIds.Count)
 		{
-			_0024bRb.CurRoundInfo.SecondFormationCharIds.set_Item(_1, _1);
-			_0024bRb._0024uGd();
+			_0024XRb.CurRoundInfo.SecondFormationCharIds.set_Item(p1, p2);
+			_0024XRb._0024wHd();
 		}
 	}
 
-	public int _0024TRe()
+	public int _0024Ite()
 	{
-		if (_0024bRb.CurRoundInfo == null)
+		if (_0024XRb.CurRoundInfo == null)
 		{
 			return 0;
 		}
-		return _0024bRb.CurRoundInfo.SecondTopDamage;
+		return _0024XRb.CurRoundInfo.SecondTopDamage;
 	}
 
-	public void _0024uRe(int _1, IEnumerable<CharSimpleInfo> _1, List<PlayerTeamBattleFormationInfo.ReInforceItem> _1)
+	public void _0024jte(int p1, IEnumerable<CharSimpleInfo> p2, List<PlayerTeamBattleFormationInfo.ReInforceItem> p3)
 	{
-		if (_0024bRb.CurRoundInfo != null && _1 > _0024bRb.CurRoundInfo.SecondTopDamage)
+		if (_0024XRb.CurRoundInfo != null && p1 > _0024XRb.CurRoundInfo.SecondTopDamage)
 		{
-			_0024bRb.CurRoundInfo.SecondTopDamage = _1;
-			_0024bRb.CurRoundInfo.SecondCompetedInfo.CharSimpleInfos.Clear();
-			_0024bRb.CurRoundInfo.SecondCompetedInfo.CharSimpleInfos.AddRange(_1);
-			_0024bRb.CurRoundInfo.SecondCompetedInfo.ReInforceSkills.Clear();
-			if (_1 != null)
+			_0024XRb.CurRoundInfo.SecondTopDamage = p1;
+			_0024XRb.CurRoundInfo.SecondCompetedInfo.CharSimpleInfos.Clear();
+			_0024XRb.CurRoundInfo.SecondCompetedInfo.CharSimpleInfos.AddRange(p2);
+			_0024XRb.CurRoundInfo.SecondCompetedInfo.ReInforceSkills.Clear();
+			if (p3 != null)
 			{
-				_0024bRb.CurRoundInfo.SecondCompetedInfo.ReInforceSkills.AddRange(_1);
+				_0024XRb.CurRoundInfo.SecondCompetedInfo.ReInforceSkills.AddRange(p3);
 			}
-			_0024bRb._0024uGd();
+			_0024XRb._0024wHd();
 		}
 	}
 
-	public int _0024URe()
+	public int _0024Jte()
 	{
-		return _0024bRb.NewHardSweepStage;
+		return _0024XRb.NewHardSweepStage;
 	}
 
-	public void _0024vRe(int _1, bool _1)
+	public void _0024kte(int p1, bool p2)
 	{
-		if (_1 >= 0 && (_1 || _1 > _0024bRb.NewHardSweepStage))
+		if (p1 >= 0 && (p2 || p1 > _0024XRb.NewHardSweepStage))
 		{
-			_0024bRb.NewHardSweepStage = _1;
-			_0024bRb._0024uGd();
+			_0024XRb.NewHardSweepStage = p1;
+			_0024XRb._0024wHd();
 		}
 	}
 
-	public void _0024VRe(int _1)
+	public void _0024Kte(int p1)
 	{
-		if (_1 > 0 && _0024bRb.CurRoundInfo != null)
+		if (p1 > 0 && _0024XRb.CurRoundInfo != null)
 		{
-			_0024bRb.CurRoundInfo.WeekSweepTimes += _1;
-			_0024bRb.CurRoundInfo.TotalSweepTimes += _1;
-			_0024bRb._0024uGd();
+			_0024XRb.CurRoundInfo.WeekSweepTimes += p1;
+			_0024XRb.CurRoundInfo.TotalSweepTimes += p1;
+			_0024XRb._0024wHd();
 		}
 	}
 
-	public void _0024wRe()
+	public void _0024lte()
 	{
-		if (_0024bRb.CurRoundInfo != null)
+		if (_0024XRb.CurRoundInfo != null)
 		{
-			_0024bRb.CurRoundInfo.WeekSweepTimes = 0;
-			_0024bRb._0024uGd();
+			_0024XRb.CurRoundInfo.WeekSweepTimes = 0;
+			_0024XRb._0024wHd();
 		}
 	}
 
-	public void _0024WRe(int _1)
+	public void _0024Lte(int p1)
 	{
-		if (_0024bRb.CurRoundInfo != null)
+		if (_0024XRb.CurRoundInfo != null)
 		{
-			_0024bRb.CurRoundInfo.SweepRewardNum = _1;
-			_0024bRb._0024uGd();
+			_0024XRb.CurRoundInfo.SweepRewardNum = p1;
+			_0024XRb._0024wHd();
 		}
 	}
 
-	public void _0024xRe(DateTime _1)
+	public void _0024mte(DateTime p1)
 	{
-		if (_0024bRb.CurRoundInfo != null)
+		if (_0024XRb.CurRoundInfo != null)
 		{
-			_0024bRb.CurRoundInfo.NextWeeklyRefreshTime = _1;
-			_0024bRb._0024uGd();
+			_0024XRb.CurRoundInfo.NextWeeklyRefreshTime = p1;
+			_0024XRb._0024wHd();
 		}
 	}
 
-	public void _0024XRe(Dictionary<int, int> _1)
+	public void _0024Mte(Dictionary<int, int> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = new Dictionary<int, int>();
+			p1 = new Dictionary<int, int>();
 		}
-		_0024bRb.m_boss2RankP1 = _1;
+		_0024XRb.m_boss2RankP1 = p1;
 	}
 
-	public Dictionary<int, int> _0024yRe()
+	public Dictionary<int, int> _0024nte()
 	{
-		return _0024bRb.m_boss2RankP1;
+		return _0024XRb.m_boss2RankP1;
 	}
 }

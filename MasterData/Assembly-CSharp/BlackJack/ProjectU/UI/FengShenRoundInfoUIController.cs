@@ -55,24 +55,24 @@ public class FengShenRoundInfoUIController : UIControllerBase
 		m_itemPool.Setup(m_item, m_content);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
-		m_roundId = _1;
-		UpdatePrevNextBtnState(_1);
-		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(_1);
+		m_roundId = p1;
+		UpdatePrevNextBtnState(p1);
+		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(p1);
 		if (configDataFengShenRoundInfo != null)
 		{
-			m_titleTxt.text = ConfigDataUtils._0024MGb(configDataFengShenRoundInfo.TitleStrKey);
-			string[] array = ConfigDataUtils._0024MGb(configDataFengShenRoundInfo.DescStrKey).Split(m_splitArr, StringSplitOptions.None);
-			bool _2 = false;
+			m_titleTxt.text = ConfigDataUtils._0024Shb(configDataFengShenRoundInfo.TitleStrKey);
+			string[] array = ConfigDataUtils._0024Shb(configDataFengShenRoundInfo.DescStrKey).Split(m_splitArr, StringSplitOptions.None);
+			bool p2 = false;
 			for (int i = 0; i < array.Length; i++)
 			{
-				m_itemPool.Refresh(i, out _2).transform.Find("Text").GetComponent<Text>().text = array[i];
+				m_itemPool.Refresh(i, out p2).transform.Find("Text").GetComponent<Text>().text = array[i];
 			}
 			m_itemPool.DeactiveFrom(array.Length);
 		}
@@ -113,11 +113,11 @@ public class FengShenRoundInfoUIController : UIControllerBase
 		}
 	}
 
-	private void UpdatePrevNextBtnState(int _1)
+	private void UpdatePrevNextBtnState(int p1)
 	{
 		ConfigDataFengShenEntryInfo entryInfo = FengShenGameUtil.GetEntryInfo();
-		bool flag = entryInfo != null && entryInfo.StartRoundId == _1;
-		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(_1);
+		bool flag = entryInfo != null && entryInfo.StartRoundId == p1;
+		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(p1);
 		bool flag2 = configDataFengShenRoundInfo != null && configDataFengShenRoundInfo.NextRoundId <= 0;
 		m_prevBtn.SetActiveSafely(!flag);
 		m_nextBtn.SetActiveSafely(!flag2);

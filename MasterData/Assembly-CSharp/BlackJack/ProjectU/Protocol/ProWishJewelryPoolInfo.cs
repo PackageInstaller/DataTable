@@ -208,22 +208,22 @@ public sealed class ProWishJewelryPoolInfo : IMessage<ProWishJewelryPoolInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProWishJewelryPoolInfo(ProWishJewelryPoolInfo _1)
+	public ProWishJewelryPoolInfo(ProWishJewelryPoolInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		SingleSelectedTimes_ = _1.SingleSelectedTimes_;
-		FiveSelectedTimes_ = _1.FiveSelectedTimes_;
-		CurGuaranteedTimes_ = _1.CurGuaranteedTimes_;
-		DoneGetTrackTimes_ = _1.DoneGetTrackTimes_;
-		CurTrackItemId_ = _1.CurTrackItemId_;
-		CurTrackSSRTimes_ = _1.CurTrackSSRTimes_;
-		SelectedCoreItemIds_ = _1.SelectedCoreItemIds_.Clone();
-		SelectedTrackItemIds_ = _1.SelectedTrackItemIds_.Clone();
-		SelectedRecordInfos_ = _1.SelectedRecordInfos_.Clone();
-		LastSelectedTime_ = _1.LastSelectedTime_;
-		IsClosed_ = _1.IsClosed_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		SingleSelectedTimes_ = p1.SingleSelectedTimes_;
+		FiveSelectedTimes_ = p1.FiveSelectedTimes_;
+		CurGuaranteedTimes_ = p1.CurGuaranteedTimes_;
+		DoneGetTrackTimes_ = p1.DoneGetTrackTimes_;
+		CurTrackItemId_ = p1.CurTrackItemId_;
+		CurTrackSSRTimes_ = p1.CurTrackSSRTimes_;
+		SelectedCoreItemIds_ = p1.SelectedCoreItemIds_.Clone();
+		SelectedTrackItemIds_ = p1.SelectedTrackItemIds_.Clone();
+		SelectedRecordInfos_ = p1.SelectedRecordInfos_.Clone();
+		LastSelectedTime_ = p1.LastSelectedTime_;
+		IsClosed_ = p1.IsClosed_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,71 +233,71 @@ public sealed class ProWishJewelryPoolInfo : IMessage<ProWishJewelryPoolInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProWishJewelryPoolInfo);
+		return Equals(p1 as ProWishJewelryPoolInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProWishJewelryPoolInfo _1)
+	public bool Equals(ProWishJewelryPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (SingleSelectedTimes != _1.SingleSelectedTimes)
+		if (SingleSelectedTimes != p1.SingleSelectedTimes)
 		{
 			return false;
 		}
-		if (FiveSelectedTimes != _1.FiveSelectedTimes)
+		if (FiveSelectedTimes != p1.FiveSelectedTimes)
 		{
 			return false;
 		}
-		if (CurGuaranteedTimes != _1.CurGuaranteedTimes)
+		if (CurGuaranteedTimes != p1.CurGuaranteedTimes)
 		{
 			return false;
 		}
-		if (DoneGetTrackTimes != _1.DoneGetTrackTimes)
+		if (DoneGetTrackTimes != p1.DoneGetTrackTimes)
 		{
 			return false;
 		}
-		if (CurTrackItemId != _1.CurTrackItemId)
+		if (CurTrackItemId != p1.CurTrackItemId)
 		{
 			return false;
 		}
-		if (CurTrackSSRTimes != _1.CurTrackSSRTimes)
+		if (CurTrackSSRTimes != p1.CurTrackSSRTimes)
 		{
 			return false;
 		}
-		if (!SelectedCoreItemIds_.Equals(_1.SelectedCoreItemIds_))
+		if (!SelectedCoreItemIds_.Equals(p1.SelectedCoreItemIds_))
 		{
 			return false;
 		}
-		if (!SelectedTrackItemIds_.Equals(_1.SelectedTrackItemIds_))
+		if (!SelectedTrackItemIds_.Equals(p1.SelectedTrackItemIds_))
 		{
 			return false;
 		}
-		if (!SelectedRecordInfos_.Equals(_1.SelectedRecordInfos_))
+		if (!SelectedRecordInfos_.Equals(p1.SelectedRecordInfos_))
 		{
 			return false;
 		}
-		if (LastSelectedTime != _1.LastSelectedTime)
+		if (LastSelectedTime != p1.LastSelectedTime)
 		{
 			return false;
 		}
-		if (IsClosed != _1.IsClosed)
+		if (IsClosed != p1.IsClosed)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -357,59 +357,59 @@ public sealed class ProWishJewelryPoolInfo : IMessage<ProWishJewelryPoolInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (SingleSelectedTimes != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SingleSelectedTimes);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SingleSelectedTimes);
 		}
 		if (FiveSelectedTimes != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FiveSelectedTimes);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FiveSelectedTimes);
 		}
 		if (CurGuaranteedTimes != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CurGuaranteedTimes);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CurGuaranteedTimes);
 		}
 		if (DoneGetTrackTimes != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DoneGetTrackTimes);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DoneGetTrackTimes);
 		}
 		if (CurTrackItemId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(CurTrackItemId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(CurTrackItemId);
 		}
 		if (CurTrackSSRTimes != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CurTrackSSRTimes);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CurTrackSSRTimes);
 		}
-		SelectedCoreItemIds_.WriteTo(_1, _repeated_SelectedCoreItemIds_codec);
-		SelectedTrackItemIds_.WriteTo(_1, _repeated_SelectedTrackItemIds_codec);
-		SelectedRecordInfos_.WriteTo(_1, _repeated_SelectedRecordInfos_codec);
+		SelectedCoreItemIds_.WriteTo(p1, _repeated_SelectedCoreItemIds_codec);
+		SelectedTrackItemIds_.WriteTo(p1, _repeated_SelectedTrackItemIds_codec);
+		SelectedRecordInfos_.WriteTo(p1, _repeated_SelectedRecordInfos_codec);
 		if (LastSelectedTime != 0L)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt64(LastSelectedTime);
+			p1.WriteRawTag(88);
+			p1.WriteInt64(LastSelectedTime);
 		}
 		if (IsClosed)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteBool(IsClosed);
+			p1.WriteRawTag(96);
+			p1.WriteBool(IsClosed);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -464,101 +464,101 @@ public sealed class ProWishJewelryPoolInfo : IMessage<ProWishJewelryPoolInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProWishJewelryPoolInfo _1)
+	public void MergeFrom(ProWishJewelryPoolInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.SingleSelectedTimes != 0)
+			if (p1.SingleSelectedTimes != 0)
 			{
-				SingleSelectedTimes = _1.SingleSelectedTimes;
+				SingleSelectedTimes = p1.SingleSelectedTimes;
 			}
-			if (_1.FiveSelectedTimes != 0)
+			if (p1.FiveSelectedTimes != 0)
 			{
-				FiveSelectedTimes = _1.FiveSelectedTimes;
+				FiveSelectedTimes = p1.FiveSelectedTimes;
 			}
-			if (_1.CurGuaranteedTimes != 0)
+			if (p1.CurGuaranteedTimes != 0)
 			{
-				CurGuaranteedTimes = _1.CurGuaranteedTimes;
+				CurGuaranteedTimes = p1.CurGuaranteedTimes;
 			}
-			if (_1.DoneGetTrackTimes != 0)
+			if (p1.DoneGetTrackTimes != 0)
 			{
-				DoneGetTrackTimes = _1.DoneGetTrackTimes;
+				DoneGetTrackTimes = p1.DoneGetTrackTimes;
 			}
-			if (_1.CurTrackItemId != 0)
+			if (p1.CurTrackItemId != 0)
 			{
-				CurTrackItemId = _1.CurTrackItemId;
+				CurTrackItemId = p1.CurTrackItemId;
 			}
-			if (_1.CurTrackSSRTimes != 0)
+			if (p1.CurTrackSSRTimes != 0)
 			{
-				CurTrackSSRTimes = _1.CurTrackSSRTimes;
+				CurTrackSSRTimes = p1.CurTrackSSRTimes;
 			}
-			SelectedCoreItemIds_.Add(_1.SelectedCoreItemIds_);
-			SelectedTrackItemIds_.Add(_1.SelectedTrackItemIds_);
-			SelectedRecordInfos_.Add(_1.SelectedRecordInfos_);
-			if (_1.LastSelectedTime != 0L)
+			SelectedCoreItemIds_.Add(p1.SelectedCoreItemIds_);
+			SelectedTrackItemIds_.Add(p1.SelectedTrackItemIds_);
+			SelectedRecordInfos_.Add(p1.SelectedRecordInfos_);
+			if (p1.LastSelectedTime != 0L)
 			{
-				LastSelectedTime = _1.LastSelectedTime;
+				LastSelectedTime = p1.LastSelectedTime;
 			}
-			if (_1.IsClosed)
+			if (p1.IsClosed)
 			{
-				IsClosed = _1.IsClosed;
+				IsClosed = p1.IsClosed;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				SingleSelectedTimes = _1.ReadInt32();
+				SingleSelectedTimes = p1.ReadInt32();
 				break;
 			case 24u:
-				FiveSelectedTimes = _1.ReadInt32();
+				FiveSelectedTimes = p1.ReadInt32();
 				break;
 			case 32u:
-				CurGuaranteedTimes = _1.ReadInt32();
+				CurGuaranteedTimes = p1.ReadInt32();
 				break;
 			case 40u:
-				DoneGetTrackTimes = _1.ReadInt32();
+				DoneGetTrackTimes = p1.ReadInt32();
 				break;
 			case 48u:
-				CurTrackItemId = _1.ReadInt32();
+				CurTrackItemId = p1.ReadInt32();
 				break;
 			case 56u:
-				CurTrackSSRTimes = _1.ReadInt32();
+				CurTrackSSRTimes = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
-				SelectedCoreItemIds_.AddEntriesFrom(_1, _repeated_SelectedCoreItemIds_codec);
+				SelectedCoreItemIds_.AddEntriesFrom(p1, _repeated_SelectedCoreItemIds_codec);
 				break;
 			case 72u:
 			case 74u:
-				SelectedTrackItemIds_.AddEntriesFrom(_1, _repeated_SelectedTrackItemIds_codec);
+				SelectedTrackItemIds_.AddEntriesFrom(p1, _repeated_SelectedTrackItemIds_codec);
 				break;
 			case 82u:
-				SelectedRecordInfos_.AddEntriesFrom(_1, _repeated_SelectedRecordInfos_codec);
+				SelectedRecordInfos_.AddEntriesFrom(p1, _repeated_SelectedRecordInfos_codec);
 				break;
 			case 88u:
-				LastSelectedTime = _1.ReadInt64();
+				LastSelectedTime = p1.ReadInt64();
 				break;
 			case 96u:
-				IsClosed = _1.ReadBool();
+				IsClosed = p1.ReadBool();
 				break;
 			}
 		}

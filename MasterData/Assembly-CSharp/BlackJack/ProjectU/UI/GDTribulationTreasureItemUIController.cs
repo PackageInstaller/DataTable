@@ -57,29 +57,29 @@ public class GDTribulationTreasureItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateView(int _1, int _1, int _1)
+	public void UpdateView(int p1, int p2, int p3)
 	{
-		TreasureId = _1;
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
-		ConfigDataGDTribulationTreasureInfo configDataGDTribulationTreasureInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationTreasureInfo(_1);
+		TreasureId = p3;
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024zXd(p1);
+		ConfigDataGDTribulationTreasureInfo configDataGDTribulationTreasureInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationTreasureInfo(p3);
 		if (configDataGDTribulationTreasureInfo != null && gDTribulationEntryInfo != null)
 		{
-			bool flag = GDTribulationSpUtil.IsTreasureUnlock(_1);
-			bool flag2 = GDTribulationSpUtil.IsTreasureCareerRight(_1, _1);
-			int num = gDTribulationEntryInfo._0024Wib(_1);
+			bool flag = GDTribulationSpUtil.IsTreasureUnlock(p3);
+			bool flag2 = GDTribulationSpUtil.IsTreasureCareerRight(p3, p2);
+			int num = gDTribulationEntryInfo._0024Cjb(p3);
 			CommonUIStateController stateCtrl = m_stateCtrl;
-			string text;
+			string p4;
 			if (flag)
 			{
-				text = ((!flag2) ? "Gray" : "Common");
+				p4 = ((!flag2) ? "Gray" : "Common");
 			}
 			else
 			{
-				text = "Lock";
+				p4 = "Lock";
 			}
-			stateCtrl.SetToUIStateExtra(text);
+			stateCtrl.SetToUIStateExtra(p4);
 			m_understateCtrl.SetToUIStateExtra((num > 0) ? "Hero" : "Gold");
-			m_new.SetActiveSafely(GDTribulationSpUtil.IsNewTreasure(_1, _1));
+			m_new.SetActiveSafely(GDTribulationSpUtil.IsNewTreasure(p1, p3));
 			if (num > 0)
 			{
 				m_heroImage.sprite = UIUtility.GetHeadIconWithSkin(num);
@@ -95,12 +95,12 @@ public class GDTribulationTreasureItemUIController : UIControllerBase
 		}
 	}
 
-	public void SelectTreasure(int _1)
+	public void SelectTreasure(int p1)
 	{
-		m_selectObj.SetActiveSafely(_1 == TreasureId);
-		if (_1 == TreasureId)
+		m_selectObj.SetActiveSafely(p1 == TreasureId);
+		if (p1 == TreasureId)
 		{
-			m_new.SetActiveSafely(_1: false);
+			m_new.SetActiveSafely(p2: false);
 		}
 	}
 

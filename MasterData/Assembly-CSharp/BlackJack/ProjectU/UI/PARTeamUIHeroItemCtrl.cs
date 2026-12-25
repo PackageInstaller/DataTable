@@ -16,12 +16,12 @@ public class PARTeamUIHeroItemCtrl : UIControllerBase
 	[AutoBind("./HeadImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_headImage;
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_stateCtrl.SetToUIStateExtra((_1 == 0) ? "UnSelect" : "Select");
-		if (_1 > 0)
+		m_stateCtrl.SetToUIStateExtra((p1 == 0) ? "UnSelect" : "Select");
+		if (p1 > 0)
 		{
-			UIUtility.SetSmallHeadIcon(m_headImage, m_qualityImage, _1, false);
+			UIUtility.SetSmallHeadIcon(m_headImage, m_qualityImage, p1, p4: false);
 		}
 	}
 }

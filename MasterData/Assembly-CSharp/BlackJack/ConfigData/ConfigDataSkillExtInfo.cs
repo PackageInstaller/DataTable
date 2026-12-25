@@ -63,13 +63,13 @@ public sealed class ConfigDataSkillExtInfo : IMessage<ConfigDataSkillExtInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSkillExtInfo(ConfigDataSkillExtInfo _1)
+	public ConfigDataSkillExtInfo(ConfigDataSkillExtInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GridSelectParam_ = _1.GridSelectParam_.Clone();
-		CastTargetFilterParam_ = _1.CastTargetFilterParam_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GridSelectParam_ = p1.GridSelectParam_.Clone();
+		CastTargetFilterParam_ = p1.CastTargetFilterParam_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ConfigDataSkillExtInfo : IMessage<ConfigDataSkillExtInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSkillExtInfo);
+		return Equals(p1 as ConfigDataSkillExtInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSkillExtInfo _1)
+	public bool Equals(ConfigDataSkillExtInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!GridSelectParam_.Equals(_1.GridSelectParam_))
+		if (!GridSelectParam_.Equals(p1.GridSelectParam_))
 		{
 			return false;
 		}
-		if (!CastTargetFilterParam_.Equals(_1.CastTargetFilterParam_))
+		if (!CastTargetFilterParam_.Equals(p1.CastTargetFilterParam_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ConfigDataSkillExtInfo : IMessage<ConfigDataSkillExtInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		GridSelectParam_.WriteTo(_1, _repeated_GridSelectParam_codec);
-		CastTargetFilterParam_.WriteTo(_1, _repeated_CastTargetFilterParam_codec);
+		GridSelectParam_.WriteTo(p1, _repeated_GridSelectParam_codec);
+		CastTargetFilterParam_.WriteTo(p1, _repeated_CastTargetFilterParam_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,20 +167,20 @@ public sealed class ConfigDataSkillExtInfo : IMessage<ConfigDataSkillExtInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSkillExtInfo _1)
+	public void MergeFrom(ConfigDataSkillExtInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (GridSelectParam_ == CommonFields.DefaultInts)
 		{
 			GridSelectParam_ = CommonFields.TempInts;
-			GridSelectParam_.Add(_1.GridSelectParam_);
+			GridSelectParam_.Add(p1.GridSelectParam_);
 			if (GridSelectParam_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -192,12 +192,12 @@ public sealed class ConfigDataSkillExtInfo : IMessage<ConfigDataSkillExtInfo>, I
 		}
 		else
 		{
-			GridSelectParam_.Add(_1.GridSelectParam_);
+			GridSelectParam_.Add(p1.GridSelectParam_);
 		}
 		if (CastTargetFilterParam_ == CommonFields.DefaultInts)
 		{
 			CastTargetFilterParam_ = CommonFields.TempInts;
-			CastTargetFilterParam_.Add(_1.CastTargetFilterParam_);
+			CastTargetFilterParam_.Add(p1.CastTargetFilterParam_);
 			if (CastTargetFilterParam_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -209,31 +209,31 @@ public sealed class ConfigDataSkillExtInfo : IMessage<ConfigDataSkillExtInfo>, I
 		}
 		else
 		{
-			CastTargetFilterParam_.Add(_1.CastTargetFilterParam_);
+			CastTargetFilterParam_.Add(p1.CastTargetFilterParam_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (GridSelectParam_ == CommonFields.DefaultInts)
 				{
 					GridSelectParam_ = CommonFields.TempInts;
-					GridSelectParam_.AddEntriesFrom(_1, _repeated_GridSelectParam_codec);
+					GridSelectParam_.AddEntriesFrom(p1, _repeated_GridSelectParam_codec);
 					if (GridSelectParam_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -245,7 +245,7 @@ public sealed class ConfigDataSkillExtInfo : IMessage<ConfigDataSkillExtInfo>, I
 				}
 				else
 				{
-					GridSelectParam_.AddEntriesFrom(_1, _repeated_GridSelectParam_codec);
+					GridSelectParam_.AddEntriesFrom(p1, _repeated_GridSelectParam_codec);
 				}
 				break;
 			case 32u:
@@ -253,7 +253,7 @@ public sealed class ConfigDataSkillExtInfo : IMessage<ConfigDataSkillExtInfo>, I
 				if (CastTargetFilterParam_ == CommonFields.DefaultInts)
 				{
 					CastTargetFilterParam_ = CommonFields.TempInts;
-					CastTargetFilterParam_.AddEntriesFrom(_1, _repeated_CastTargetFilterParam_codec);
+					CastTargetFilterParam_.AddEntriesFrom(p1, _repeated_CastTargetFilterParam_codec);
 					if (CastTargetFilterParam_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -265,7 +265,7 @@ public sealed class ConfigDataSkillExtInfo : IMessage<ConfigDataSkillExtInfo>, I
 				}
 				else
 				{
-					CastTargetFilterParam_.AddEntriesFrom(_1, _repeated_CastTargetFilterParam_codec);
+					CastTargetFilterParam_.AddEntriesFrom(p1, _repeated_CastTargetFilterParam_codec);
 				}
 				break;
 			}

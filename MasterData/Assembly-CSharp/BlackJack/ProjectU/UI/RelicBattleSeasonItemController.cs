@@ -32,10 +32,10 @@ public class RelicBattleSeasonItemController : UIControllerBase
 		});
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
-		m_configId = _1;
-		m_version.text = RelicBattleRankUITask.GetSeasonStr(_1);
-		m_name.text = RelicBattleRankUITask.GetSeasonNameStr(_1);
+		m_configId = p1;
+		m_version.text = RelicBattleRankUITask.GetSeasonStr(p1);
+		m_name.text = RelicBattleRankUITask.GetSeasonNameStr(p1);
 	}
 }

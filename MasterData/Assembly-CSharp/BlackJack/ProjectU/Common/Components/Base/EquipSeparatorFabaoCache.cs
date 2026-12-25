@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 public class EquipSeparatorFabaoCache
 {
 	[CompilerGenerated]
-	private int _0024TJb;
+	private int _0024rkb;
 
 	[CompilerGenerated]
-	private Dictionary<int, FaBaoEnchantSlotInfo> _0024uJb;
+	private Dictionary<int, FaBaoEnchantSlotInfo> _0024Rkb;
 
 	public int FabaoId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024TJb;
+			return _0024rkb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024TJb = value;
+			_0024rkb = value;
 		}
 	}
 
@@ -30,54 +30,54 @@ public class EquipSeparatorFabaoCache
 		[CompilerGenerated]
 		get
 		{
-			return _0024uJb;
+			return _0024Rkb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024uJb = value;
+			_0024Rkb = value;
 		}
 	}
 
-	public EquipSeparatorFabaoCache(int _1)
+	public EquipSeparatorFabaoCache(int p1)
 	{
-		FabaoId = _1;
+		FabaoId = p1;
 		EnchantSlotInfos = new Dictionary<int, FaBaoEnchantSlotInfo>();
 	}
 
-	public FaBaoEnchantSlotInfo _0024LsB(int _1)
+	public FaBaoEnchantSlotInfo _0024uSB(int p1)
 	{
-		if (!EnchantSlotInfos.TryGetValue(_1, out var value))
+		if (!EnchantSlotInfos.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public void _0024msB(int _1, int _1)
+	public void _0024USB(int p1, int p2)
 	{
-		if (_0024LsB(_1) == null)
+		if (_0024uSB(p2) == null)
 		{
 			FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = new FaBaoEnchantSlotInfo();
-			faBaoEnchantSlotInfo.CharacterId = _1;
-			faBaoEnchantSlotInfo.SlotId = _1;
+			faBaoEnchantSlotInfo.CharacterId = p1;
+			faBaoEnchantSlotInfo.SlotId = p2;
 			EnchantSlotInfos.set_Item(faBaoEnchantSlotInfo.SlotId, faBaoEnchantSlotInfo);
 		}
 	}
 
-	public void _0024MsB(int _1)
+	public void _0024vSB(int p1)
 	{
-		if (_0024LsB(_1) != null)
+		if (_0024uSB(p1) != null)
 		{
-			EnchantSlotInfos.Remove(_1);
+			EnchantSlotInfos.Remove(p1);
 		}
 	}
 
-	public bool _0024nsB(int _1)
+	public bool _0024VSB(int p1)
 	{
 		foreach (FaBaoEnchantSlotInfo value in EnchantSlotInfos.Values)
 		{
-			if (value.CharacterId == _1)
+			if (value.CharacterId == p1)
 			{
 				return true;
 			}

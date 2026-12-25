@@ -102,54 +102,54 @@ public class InnerReinforceUnitUICtrl : MonoBehaviour, IInnerUpgradeUnitInfoUICo
 		}
 	}
 
-	public void UpdateView(int _1, ConfigDataInnerPowerUnitInfo _1, bool _1 = true, int _1 = 0)
+	public void UpdateView(int p1, ConfigDataInnerPowerUnitInfo p2, bool p3 = true, int p4 = 0)
 	{
-		m_uiCtrl.m_stateCtrl.SetToUIStateExtra("Show", false, false);
-		m_charId = _1;
-		m_reinforceId = _1;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+		m_uiCtrl.m_stateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
+		m_charId = p1;
+		m_reinforceId = p4;
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
 		if (m_reinforceId == 0)
 		{
-			m_reinforceId = staticActor._0024Old().ReInforceIds.get_Item(0);
+			m_reinforceId = staticActor._0024Qmd().ReInforceIds.get_Item(0);
 		}
-		ConfigDataCharacterReInforceInfo configDataCharacterReInforceInfo = ConfigDataLoader.Instance.GetConfigDataCharacterReInforceInfo(_1);
-		int skillId = configDataCharacterReInforceInfo.GetSkillId(staticActor._0024BFC(), _1: true);
+		ConfigDataCharacterReInforceInfo configDataCharacterReInforceInfo = ConfigDataLoader.Instance.GetConfigDataCharacterReInforceInfo(p4);
+		int skillId = configDataCharacterReInforceInfo.GetSkillId(staticActor._0024xgC(), p2: true);
 		if (m_skillUIInfo == null)
 		{
 			m_skillUIInfo = new SkillUIInfo(skillId, SkillTypeEnum.PositiveSkill);
 		}
 		else
 		{
-			m_skillUIInfo._0024ZSb(skillId, SkillTypeEnum.PositiveSkill);
+			m_skillUIInfo._0024hTb(skillId, SkillTypeEnum.PositiveSkill);
 		}
-		bool flag = staticActor._0024ehC().Any();
+		bool flag = staticActor._0024aiC().Any();
 		m_uiCtrl.m_skillIconState.SetToUIStateExtra(flag ? "Normal" : "Grey");
-		string text = SkillUIInfo._0024atb(skillId, SkillTypeEnum.PositiveSkill);
-		m_uiCtrl.m_skillIcon.sprite = AssetUtility.GetSprite(text);
-		Text text2 = m_uiCtrl.m_descText;
+		string p5 = SkillUIInfo._0024HTb(skillId, SkillTypeEnum.PositiveSkill);
+		m_uiCtrl.m_skillIcon.sprite = AssetUtility.GetSprite(p5);
+		Text p6 = m_uiCtrl.m_descText;
 		if (ShowFormatSkillDesc(m_skillUIInfo))
 		{
-			text2 = null;
+			p6 = null;
 		}
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(m_skillUIInfo, null, m_uiCtrl.m_skillNameText, text2);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(m_skillUIInfo, null, m_uiCtrl.m_skillNameText, p6);
 		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(m_skillUIInfo, m_uiCtrl.m_cdText, m_uiCtrl.m_typeText, m_uiCtrl.m_scopeText, m_uiCtrl.m_rangeText);
-		int _2;
+		int p7;
 		if (flag)
 		{
 			m_uiCtrl.m_skillStateUI.SetToUIStateExtra("Done");
 		}
-		else if (!staticActor._0024dhC(_1, out _2))
+		else if (!staticActor._0024zHC(p4, out p7))
 		{
 			m_uiCtrl.m_skillStateUI.SetToUIStateExtra("Locked");
 			GameObjectUtility.SetGameObjectChildrenActiveCount(m_uiCtrl.m_lockGroupTxt, 2);
-			UpdateUnlockInfo(0, StringTableId.StringTableId_ReinforceTips14.GetString(), staticActor._0024BFC() >= 4);
-			UpdateUnlockInfo(1, StringTableId.StringTableId_ReinforceTips15.GetString(), staticActor._0024hmd() >= 1.0);
+			UpdateUnlockInfo(0, StringTableId.StringTableId_ReinforceTips14.GetString(), staticActor._0024xgC() >= 4);
+			UpdateUnlockInfo(1, StringTableId.StringTableId_ReinforceTips15.GetString(), staticActor._0024jnd() >= 1.0);
 		}
 		else
 		{
 			m_uiCtrl.m_skillStateUI.SetToUIStateExtra("Normal");
-			UpdateMaterials(_1, configDataCharacterReInforceInfo.UnlockNeedItems);
-			bool flag2 = GameStaticVar.gamePlayer._0024ShD(configDataCharacterReInforceInfo.UnlockNeedItems);
+			UpdateMaterials(p1, configDataCharacterReInforceInfo.UnlockNeedItems);
+			bool flag2 = GameStaticVar.gamePlayer._0024UiD(configDataCharacterReInforceInfo.UnlockNeedItems);
 			m_uiCtrl.m_confirmBtnState.SetToUIStateExtra(flag2 ? "Normal" : "Grey");
 		}
 	}
@@ -162,20 +162,20 @@ public class InnerReinforceUnitUICtrl : MonoBehaviour, IInnerUpgradeUnitInfoUICo
 		}
 	}
 
-	private void UpdateUnlockInfo(int _1, string _1, bool _1)
+	private void UpdateUnlockInfo(int p1, string p2, bool p3)
 	{
-		Transform child = m_uiCtrl.m_lockGroupTxt.transform.GetChild(_1);
-		child.Find("Text").GetComponent<Text>().SetTextSafely(_1);
-		child.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1 ? "Normal" : "Red");
+		Transform child = m_uiCtrl.m_lockGroupTxt.transform.GetChild(p1);
+		child.Find("Text").GetComponent<Text>().SetTextSafely(p2);
+		child.GetComponent<CommonUIStateController>().SetToUIStateExtra(p3 ? "Normal" : "Red");
 	}
 
-	private void UpdateMaterials(int _1, List<ItemInfo> _1)
+	private void UpdateMaterials(int p1, List<ItemInfo> p2)
 	{
-		GameObjectUtility.SetGameObjectChildrenActiveCount(m_uiCtrl.m_itemCost, _1.Count);
+		GameObjectUtility.SetGameObjectChildrenActiveCount(m_uiCtrl.m_itemCost, p2.Count);
 		int childCount = m_uiCtrl.m_itemCost.transform.childCount;
-		for (int i = 0; i < childCount && i < _1.Count; i++)
+		for (int i = 0; i < childCount && i < p2.Count; i++)
 		{
-			m_uiCtrl.m_itemCost.transform.GetChild(i).gameObject.GetOrAddComponent<CharacterInnerMatUIController>().ShowView(_1, _1.get_Item(i), OnNeedMaterialClick);
+			m_uiCtrl.m_itemCost.transform.GetChild(i).gameObject.GetOrAddComponent<CharacterInnerMatUIController>().ShowView(p1, p2.get_Item(i), OnNeedMaterialClick);
 		}
 	}
 
@@ -192,36 +192,36 @@ public class InnerReinforceUnitUICtrl : MonoBehaviour, IInnerUpgradeUnitInfoUICo
 		ReinforceSkillUITask.StartTask(m_charId, m_reinforceId);
 	}
 
-	private void OnNeedMaterialClick(CharacterInnerMatUIController _1)
+	private void OnNeedMaterialClick(CharacterInnerMatUIController p1)
 	{
 		if (EventOnNeedMaterialClick != null)
 		{
-			EventOnNeedMaterialClick(_1.ItemInfo);
+			EventOnNeedMaterialClick(p1.ItemInfo);
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
 		Transform transform = m_uiCtrl.m_canvasGroup.transform;
-		if (_1.Equals("skill"))
+		if (p1.Equals("skill"))
 		{
 			float width = transform.GetComponent<RectTransform>().rect.width;
-			CommonSkillSimpleDescUIController.ShowSkillDesc(_1, transform, new Vector2(0f - width, 0f));
+			CommonSkillSimpleDescUIController.ShowSkillDesc(p2, transform, new Vector2(0f - width, 0f));
 		}
-		else if (_1.Equals("buff"))
+		else if (p1.Equals("buff"))
 		{
 			float width2 = transform.GetComponent<RectTransform>().rect.width;
-			CommonSkillSimpleDescUIController.ShowBuffDesc(_1, transform, new Vector2(0f - width2, 0f));
+			CommonSkillSimpleDescUIController.ShowBuffDesc(p2, transform, new Vector2(0f - width2, 0f));
 		}
 	}
 
-	private bool ShowFormatSkillDesc(SkillUIInfo _1)
+	private bool ShowFormatSkillDesc(SkillUIInfo p1)
 	{
-		if (m_uiCtrl.m_descState == null || m_formatDescCtrl == null || _1 == null)
+		if (m_uiCtrl.m_descState == null || m_formatDescCtrl == null || p1 == null)
 		{
 			return false;
 		}
-		if (!m_formatDescCtrl.ShowFormatDesc(_1.m_desc, _1.m_skillType))
+		if (!m_formatDescCtrl.ShowFormatDesc(p1.m_desc, p1.m_skillType))
 		{
 			m_uiCtrl.m_descState.SetToUIStateExtra("Normal");
 			return false;

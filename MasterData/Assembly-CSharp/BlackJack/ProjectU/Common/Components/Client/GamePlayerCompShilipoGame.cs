@@ -5,10 +5,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompShilipoGame : GamePlayerCompShilipoGameBase, IGamePlayerCompShilipoGame, IGamePlayerCompShilipoGameBase, IGamePlayerComp, IGamePlayerShilipoGameBase, IGamePlayerShilipoGame
 {
-	private IShilipoGameDataContainer _0024LEb;
+	private IShilipoGameDataContainer _0024jfb;
 
-	public GamePlayerCompShilipoGame(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompShilipoGame(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -18,38 +18,38 @@ public sealed class GamePlayerCompShilipoGame : GamePlayerCompShilipoGameBase, I
 		{
 			return false;
 		}
-		_0024LEb = _0024fQB()._0024Tqd() as IShilipoGameDataContainer;
+		_0024jfb = _0024NrB()._0024Vrd() as IShilipoGameDataContainer;
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024rAD(Dictionary<int, int> _1)
+	public void _0024tBD(Dictionary<int, int> p1)
 	{
-		int num = _0024LEb._0024tGE();
-		_0024LEb._0024TGE(++num);
-		int num2 = _0024YHc(_1);
-		_0024zHc(num2);
-		int num3 = _0024LEb._0024uGE();
-		int num4 = 0;
-		foreach (int value in _1.Values)
+		int num = _0024jfb._0024JiE();
+		_0024jfb._0024kiE(++num);
+		int p2 = _0024MIc(p1);
+		_0024nIc(p2);
+		int num2 = _0024jfb._0024KiE();
+		int num3 = 0;
+		foreach (int value in p1.Values)
 		{
-			num4 += value;
+			num3 += value;
 		}
-		if (num4 > num3)
+		if (num3 > num2)
 		{
-			_0024LEb._0024UGE(num4);
-			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ShilipoGameHighestKillCountChange, num4));
+			_0024jfb._0024liE(num3);
+			m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.ShilipoGameHighestKillCountChange, num3));
 		}
 		ObjectGameEvent objectGameEvent = new ObjectGameEvent(GameEventIdDefine.ShilipoGameComplete, 1);
-		objectGameEvent._0024chb(0, new Dictionary<int, int>(_1));
-		m_compEventPipeBase._0024QsD(objectGameEvent);
+		objectGameEvent._0024iHb(0, new Dictionary<int, int>(p1));
+		m_compEventPipeBase._0024StD(objectGameEvent);
 	}
 }

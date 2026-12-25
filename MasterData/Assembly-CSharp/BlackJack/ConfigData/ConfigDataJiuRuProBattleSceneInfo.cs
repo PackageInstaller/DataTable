@@ -179,25 +179,25 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataJiuRuProBattleSceneInfo(ConfigDataJiuRuProBattleSceneInfo _1)
+	public ConfigDataJiuRuProBattleSceneInfo(ConfigDataJiuRuProBattleSceneInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupId_ = _1.GroupId_;
-		RandomAreaParam1_ = _1.RandomAreaParam1_.Clone();
-		RandomAreaParam2_ = _1.RandomAreaParam2_.Clone();
-		RandomAreaParam3_ = _1.RandomAreaParam3_.Clone();
-		RandomAreaParam4_ = _1.RandomAreaParam4_.Clone();
-		RandomAreaParam5_ = _1.RandomAreaParam5_.Clone();
-		RandomAreaParam6_ = _1.RandomAreaParam6_.Clone();
-		RandomAreaForHero_ = _1.RandomAreaForHero_.Clone();
-		RandomAreaForFacilitie_ = _1.RandomAreaForFacilitie_.Clone();
-		RandomSummonNormalGroup_ = _1.RandomSummonNormalGroup_.Clone();
-		RandomSummonRareGroup_ = _1.RandomSummonRareGroup_.Clone();
-		RandomSummonHeroGroup_ = _1.RandomSummonHeroGroup_.Clone();
-		RandomSummonFacilitieGroup_ = _1.RandomSummonFacilitieGroup_.Clone();
-		GroupRefreshRule_ = _1.GroupRefreshRule_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupId_ = p1.GroupId_;
+		RandomAreaParam1_ = p1.RandomAreaParam1_.Clone();
+		RandomAreaParam2_ = p1.RandomAreaParam2_.Clone();
+		RandomAreaParam3_ = p1.RandomAreaParam3_.Clone();
+		RandomAreaParam4_ = p1.RandomAreaParam4_.Clone();
+		RandomAreaParam5_ = p1.RandomAreaParam5_.Clone();
+		RandomAreaParam6_ = p1.RandomAreaParam6_.Clone();
+		RandomAreaForHero_ = p1.RandomAreaForHero_.Clone();
+		RandomAreaForFacilitie_ = p1.RandomAreaForFacilitie_.Clone();
+		RandomSummonNormalGroup_ = p1.RandomSummonNormalGroup_.Clone();
+		RandomSummonRareGroup_ = p1.RandomSummonRareGroup_.Clone();
+		RandomSummonHeroGroup_ = p1.RandomSummonHeroGroup_.Clone();
+		RandomSummonFacilitieGroup_ = p1.RandomSummonFacilitieGroup_.Clone();
+		GroupRefreshRule_ = p1.GroupRefreshRule_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,83 +207,83 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataJiuRuProBattleSceneInfo);
+		return Equals(p1 as ConfigDataJiuRuProBattleSceneInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataJiuRuProBattleSceneInfo _1)
+	public bool Equals(ConfigDataJiuRuProBattleSceneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (!RandomAreaParam1_.Equals(_1.RandomAreaParam1_))
+		if (!RandomAreaParam1_.Equals(p1.RandomAreaParam1_))
 		{
 			return false;
 		}
-		if (!RandomAreaParam2_.Equals(_1.RandomAreaParam2_))
+		if (!RandomAreaParam2_.Equals(p1.RandomAreaParam2_))
 		{
 			return false;
 		}
-		if (!RandomAreaParam3_.Equals(_1.RandomAreaParam3_))
+		if (!RandomAreaParam3_.Equals(p1.RandomAreaParam3_))
 		{
 			return false;
 		}
-		if (!RandomAreaParam4_.Equals(_1.RandomAreaParam4_))
+		if (!RandomAreaParam4_.Equals(p1.RandomAreaParam4_))
 		{
 			return false;
 		}
-		if (!RandomAreaParam5_.Equals(_1.RandomAreaParam5_))
+		if (!RandomAreaParam5_.Equals(p1.RandomAreaParam5_))
 		{
 			return false;
 		}
-		if (!RandomAreaParam6_.Equals(_1.RandomAreaParam6_))
+		if (!RandomAreaParam6_.Equals(p1.RandomAreaParam6_))
 		{
 			return false;
 		}
-		if (!RandomAreaForHero_.Equals(_1.RandomAreaForHero_))
+		if (!RandomAreaForHero_.Equals(p1.RandomAreaForHero_))
 		{
 			return false;
 		}
-		if (!RandomAreaForFacilitie_.Equals(_1.RandomAreaForFacilitie_))
+		if (!RandomAreaForFacilitie_.Equals(p1.RandomAreaForFacilitie_))
 		{
 			return false;
 		}
-		if (!RandomSummonNormalGroup_.Equals(_1.RandomSummonNormalGroup_))
+		if (!RandomSummonNormalGroup_.Equals(p1.RandomSummonNormalGroup_))
 		{
 			return false;
 		}
-		if (!RandomSummonRareGroup_.Equals(_1.RandomSummonRareGroup_))
+		if (!RandomSummonRareGroup_.Equals(p1.RandomSummonRareGroup_))
 		{
 			return false;
 		}
-		if (!RandomSummonHeroGroup_.Equals(_1.RandomSummonHeroGroup_))
+		if (!RandomSummonHeroGroup_.Equals(p1.RandomSummonHeroGroup_))
 		{
 			return false;
 		}
-		if (!RandomSummonFacilitieGroup_.Equals(_1.RandomSummonFacilitieGroup_))
+		if (!RandomSummonFacilitieGroup_.Equals(p1.RandomSummonFacilitieGroup_))
 		{
 			return false;
 		}
-		if (!GroupRefreshRule_.Equals(_1.GroupRefreshRule_))
+		if (!GroupRefreshRule_.Equals(p1.GroupRefreshRule_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -325,34 +325,34 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupId);
 		}
-		RandomAreaParam1_.WriteTo(_1, _repeated_RandomAreaParam1_codec);
-		RandomAreaParam2_.WriteTo(_1, _repeated_RandomAreaParam2_codec);
-		RandomAreaParam3_.WriteTo(_1, _repeated_RandomAreaParam3_codec);
-		RandomAreaParam4_.WriteTo(_1, _repeated_RandomAreaParam4_codec);
-		RandomAreaParam5_.WriteTo(_1, _repeated_RandomAreaParam5_codec);
-		RandomAreaParam6_.WriteTo(_1, _repeated_RandomAreaParam6_codec);
-		RandomAreaForHero_.WriteTo(_1, _repeated_RandomAreaForHero_codec);
-		RandomAreaForFacilitie_.WriteTo(_1, _repeated_RandomAreaForFacilitie_codec);
-		RandomSummonNormalGroup_.WriteTo(_1, _repeated_RandomSummonNormalGroup_codec);
-		RandomSummonRareGroup_.WriteTo(_1, _repeated_RandomSummonRareGroup_codec);
-		RandomSummonHeroGroup_.WriteTo(_1, _repeated_RandomSummonHeroGroup_codec);
-		RandomSummonFacilitieGroup_.WriteTo(_1, _repeated_RandomSummonFacilitieGroup_codec);
-		GroupRefreshRule_.WriteTo(_1, _repeated_GroupRefreshRule_codec);
+		RandomAreaParam1_.WriteTo(p1, _repeated_RandomAreaParam1_codec);
+		RandomAreaParam2_.WriteTo(p1, _repeated_RandomAreaParam2_codec);
+		RandomAreaParam3_.WriteTo(p1, _repeated_RandomAreaParam3_codec);
+		RandomAreaParam4_.WriteTo(p1, _repeated_RandomAreaParam4_codec);
+		RandomAreaParam5_.WriteTo(p1, _repeated_RandomAreaParam5_codec);
+		RandomAreaParam6_.WriteTo(p1, _repeated_RandomAreaParam6_codec);
+		RandomAreaForHero_.WriteTo(p1, _repeated_RandomAreaForHero_codec);
+		RandomAreaForFacilitie_.WriteTo(p1, _repeated_RandomAreaForFacilitie_codec);
+		RandomSummonNormalGroup_.WriteTo(p1, _repeated_RandomSummonNormalGroup_codec);
+		RandomSummonRareGroup_.WriteTo(p1, _repeated_RandomSummonRareGroup_codec);
+		RandomSummonHeroGroup_.WriteTo(p1, _repeated_RandomSummonHeroGroup_codec);
+		RandomSummonFacilitieGroup_.WriteTo(p1, _repeated_RandomSummonFacilitieGroup_codec);
+		GroupRefreshRule_.WriteTo(p1, _repeated_GroupRefreshRule_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -389,24 +389,24 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataJiuRuProBattleSceneInfo _1)
+	public void MergeFrom(ConfigDataJiuRuProBattleSceneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
 		if (RandomAreaParam1_ == CommonFields.DefaultConfActorPoses)
 		{
 			RandomAreaParam1_ = CommonFields.TempConfActorPoses;
-			RandomAreaParam1_.Add(_1.RandomAreaParam1_);
+			RandomAreaParam1_.Add(p1.RandomAreaParam1_);
 			if (RandomAreaParam1_.Count != 0)
 			{
 				CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -418,12 +418,12 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 		}
 		else
 		{
-			RandomAreaParam1_.Add(_1.RandomAreaParam1_);
+			RandomAreaParam1_.Add(p1.RandomAreaParam1_);
 		}
 		if (RandomAreaParam2_ == CommonFields.DefaultConfActorPoses)
 		{
 			RandomAreaParam2_ = CommonFields.TempConfActorPoses;
-			RandomAreaParam2_.Add(_1.RandomAreaParam2_);
+			RandomAreaParam2_.Add(p1.RandomAreaParam2_);
 			if (RandomAreaParam2_.Count != 0)
 			{
 				CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -435,12 +435,12 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 		}
 		else
 		{
-			RandomAreaParam2_.Add(_1.RandomAreaParam2_);
+			RandomAreaParam2_.Add(p1.RandomAreaParam2_);
 		}
 		if (RandomAreaParam3_ == CommonFields.DefaultConfActorPoses)
 		{
 			RandomAreaParam3_ = CommonFields.TempConfActorPoses;
-			RandomAreaParam3_.Add(_1.RandomAreaParam3_);
+			RandomAreaParam3_.Add(p1.RandomAreaParam3_);
 			if (RandomAreaParam3_.Count != 0)
 			{
 				CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -452,12 +452,12 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 		}
 		else
 		{
-			RandomAreaParam3_.Add(_1.RandomAreaParam3_);
+			RandomAreaParam3_.Add(p1.RandomAreaParam3_);
 		}
 		if (RandomAreaParam4_ == CommonFields.DefaultConfActorPoses)
 		{
 			RandomAreaParam4_ = CommonFields.TempConfActorPoses;
-			RandomAreaParam4_.Add(_1.RandomAreaParam4_);
+			RandomAreaParam4_.Add(p1.RandomAreaParam4_);
 			if (RandomAreaParam4_.Count != 0)
 			{
 				CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -469,12 +469,12 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 		}
 		else
 		{
-			RandomAreaParam4_.Add(_1.RandomAreaParam4_);
+			RandomAreaParam4_.Add(p1.RandomAreaParam4_);
 		}
 		if (RandomAreaParam5_ == CommonFields.DefaultConfActorPoses)
 		{
 			RandomAreaParam5_ = CommonFields.TempConfActorPoses;
-			RandomAreaParam5_.Add(_1.RandomAreaParam5_);
+			RandomAreaParam5_.Add(p1.RandomAreaParam5_);
 			if (RandomAreaParam5_.Count != 0)
 			{
 				CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -486,12 +486,12 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 		}
 		else
 		{
-			RandomAreaParam5_.Add(_1.RandomAreaParam5_);
+			RandomAreaParam5_.Add(p1.RandomAreaParam5_);
 		}
 		if (RandomAreaParam6_ == CommonFields.DefaultConfActorPoses)
 		{
 			RandomAreaParam6_ = CommonFields.TempConfActorPoses;
-			RandomAreaParam6_.Add(_1.RandomAreaParam6_);
+			RandomAreaParam6_.Add(p1.RandomAreaParam6_);
 			if (RandomAreaParam6_.Count != 0)
 			{
 				CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -503,12 +503,12 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 		}
 		else
 		{
-			RandomAreaParam6_.Add(_1.RandomAreaParam6_);
+			RandomAreaParam6_.Add(p1.RandomAreaParam6_);
 		}
 		if (RandomAreaForHero_ == CommonFields.DefaultConfActorPoses)
 		{
 			RandomAreaForHero_ = CommonFields.TempConfActorPoses;
-			RandomAreaForHero_.Add(_1.RandomAreaForHero_);
+			RandomAreaForHero_.Add(p1.RandomAreaForHero_);
 			if (RandomAreaForHero_.Count != 0)
 			{
 				CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -520,12 +520,12 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 		}
 		else
 		{
-			RandomAreaForHero_.Add(_1.RandomAreaForHero_);
+			RandomAreaForHero_.Add(p1.RandomAreaForHero_);
 		}
 		if (RandomAreaForFacilitie_ == CommonFields.DefaultConfActorPoses)
 		{
 			RandomAreaForFacilitie_ = CommonFields.TempConfActorPoses;
-			RandomAreaForFacilitie_.Add(_1.RandomAreaForFacilitie_);
+			RandomAreaForFacilitie_.Add(p1.RandomAreaForFacilitie_);
 			if (RandomAreaForFacilitie_.Count != 0)
 			{
 				CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -537,12 +537,12 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 		}
 		else
 		{
-			RandomAreaForFacilitie_.Add(_1.RandomAreaForFacilitie_);
+			RandomAreaForFacilitie_.Add(p1.RandomAreaForFacilitie_);
 		}
 		if (RandomSummonNormalGroup_ == CommonFields.DefaultInts)
 		{
 			RandomSummonNormalGroup_ = CommonFields.TempInts;
-			RandomSummonNormalGroup_.Add(_1.RandomSummonNormalGroup_);
+			RandomSummonNormalGroup_.Add(p1.RandomSummonNormalGroup_);
 			if (RandomSummonNormalGroup_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -554,12 +554,12 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 		}
 		else
 		{
-			RandomSummonNormalGroup_.Add(_1.RandomSummonNormalGroup_);
+			RandomSummonNormalGroup_.Add(p1.RandomSummonNormalGroup_);
 		}
 		if (RandomSummonRareGroup_ == CommonFields.DefaultInts)
 		{
 			RandomSummonRareGroup_ = CommonFields.TempInts;
-			RandomSummonRareGroup_.Add(_1.RandomSummonRareGroup_);
+			RandomSummonRareGroup_.Add(p1.RandomSummonRareGroup_);
 			if (RandomSummonRareGroup_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -571,12 +571,12 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 		}
 		else
 		{
-			RandomSummonRareGroup_.Add(_1.RandomSummonRareGroup_);
+			RandomSummonRareGroup_.Add(p1.RandomSummonRareGroup_);
 		}
 		if (RandomSummonHeroGroup_ == CommonFields.DefaultInts)
 		{
 			RandomSummonHeroGroup_ = CommonFields.TempInts;
-			RandomSummonHeroGroup_.Add(_1.RandomSummonHeroGroup_);
+			RandomSummonHeroGroup_.Add(p1.RandomSummonHeroGroup_);
 			if (RandomSummonHeroGroup_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -588,12 +588,12 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 		}
 		else
 		{
-			RandomSummonHeroGroup_.Add(_1.RandomSummonHeroGroup_);
+			RandomSummonHeroGroup_.Add(p1.RandomSummonHeroGroup_);
 		}
 		if (RandomSummonFacilitieGroup_ == CommonFields.DefaultInts)
 		{
 			RandomSummonFacilitieGroup_ = CommonFields.TempInts;
-			RandomSummonFacilitieGroup_.Add(_1.RandomSummonFacilitieGroup_);
+			RandomSummonFacilitieGroup_.Add(p1.RandomSummonFacilitieGroup_);
 			if (RandomSummonFacilitieGroup_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -605,12 +605,12 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 		}
 		else
 		{
-			RandomSummonFacilitieGroup_.Add(_1.RandomSummonFacilitieGroup_);
+			RandomSummonFacilitieGroup_.Add(p1.RandomSummonFacilitieGroup_);
 		}
 		if (GroupRefreshRule_ == CommonFields.DefaultInts)
 		{
 			GroupRefreshRule_ = CommonFields.TempInts;
-			GroupRefreshRule_.Add(_1.GroupRefreshRule_);
+			GroupRefreshRule_.Add(p1.GroupRefreshRule_);
 			if (GroupRefreshRule_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -622,33 +622,33 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 		}
 		else
 		{
-			GroupRefreshRule_.Add(_1.GroupRefreshRule_);
+			GroupRefreshRule_.Add(p1.GroupRefreshRule_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (RandomAreaParam1_ == CommonFields.DefaultConfActorPoses)
 				{
 					RandomAreaParam1_ = CommonFields.TempConfActorPoses;
-					RandomAreaParam1_.AddEntriesFrom(_1, _repeated_RandomAreaParam1_codec);
+					RandomAreaParam1_.AddEntriesFrom(p1, _repeated_RandomAreaParam1_codec);
 					if (RandomAreaParam1_.Count != 0)
 					{
 						CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -660,14 +660,14 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				}
 				else
 				{
-					RandomAreaParam1_.AddEntriesFrom(_1, _repeated_RandomAreaParam1_codec);
+					RandomAreaParam1_.AddEntriesFrom(p1, _repeated_RandomAreaParam1_codec);
 				}
 				break;
 			case 42u:
 				if (RandomAreaParam2_ == CommonFields.DefaultConfActorPoses)
 				{
 					RandomAreaParam2_ = CommonFields.TempConfActorPoses;
-					RandomAreaParam2_.AddEntriesFrom(_1, _repeated_RandomAreaParam2_codec);
+					RandomAreaParam2_.AddEntriesFrom(p1, _repeated_RandomAreaParam2_codec);
 					if (RandomAreaParam2_.Count != 0)
 					{
 						CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -679,14 +679,14 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				}
 				else
 				{
-					RandomAreaParam2_.AddEntriesFrom(_1, _repeated_RandomAreaParam2_codec);
+					RandomAreaParam2_.AddEntriesFrom(p1, _repeated_RandomAreaParam2_codec);
 				}
 				break;
 			case 50u:
 				if (RandomAreaParam3_ == CommonFields.DefaultConfActorPoses)
 				{
 					RandomAreaParam3_ = CommonFields.TempConfActorPoses;
-					RandomAreaParam3_.AddEntriesFrom(_1, _repeated_RandomAreaParam3_codec);
+					RandomAreaParam3_.AddEntriesFrom(p1, _repeated_RandomAreaParam3_codec);
 					if (RandomAreaParam3_.Count != 0)
 					{
 						CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -698,14 +698,14 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				}
 				else
 				{
-					RandomAreaParam3_.AddEntriesFrom(_1, _repeated_RandomAreaParam3_codec);
+					RandomAreaParam3_.AddEntriesFrom(p1, _repeated_RandomAreaParam3_codec);
 				}
 				break;
 			case 58u:
 				if (RandomAreaParam4_ == CommonFields.DefaultConfActorPoses)
 				{
 					RandomAreaParam4_ = CommonFields.TempConfActorPoses;
-					RandomAreaParam4_.AddEntriesFrom(_1, _repeated_RandomAreaParam4_codec);
+					RandomAreaParam4_.AddEntriesFrom(p1, _repeated_RandomAreaParam4_codec);
 					if (RandomAreaParam4_.Count != 0)
 					{
 						CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -717,14 +717,14 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				}
 				else
 				{
-					RandomAreaParam4_.AddEntriesFrom(_1, _repeated_RandomAreaParam4_codec);
+					RandomAreaParam4_.AddEntriesFrom(p1, _repeated_RandomAreaParam4_codec);
 				}
 				break;
 			case 66u:
 				if (RandomAreaParam5_ == CommonFields.DefaultConfActorPoses)
 				{
 					RandomAreaParam5_ = CommonFields.TempConfActorPoses;
-					RandomAreaParam5_.AddEntriesFrom(_1, _repeated_RandomAreaParam5_codec);
+					RandomAreaParam5_.AddEntriesFrom(p1, _repeated_RandomAreaParam5_codec);
 					if (RandomAreaParam5_.Count != 0)
 					{
 						CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -736,14 +736,14 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				}
 				else
 				{
-					RandomAreaParam5_.AddEntriesFrom(_1, _repeated_RandomAreaParam5_codec);
+					RandomAreaParam5_.AddEntriesFrom(p1, _repeated_RandomAreaParam5_codec);
 				}
 				break;
 			case 74u:
 				if (RandomAreaParam6_ == CommonFields.DefaultConfActorPoses)
 				{
 					RandomAreaParam6_ = CommonFields.TempConfActorPoses;
-					RandomAreaParam6_.AddEntriesFrom(_1, _repeated_RandomAreaParam6_codec);
+					RandomAreaParam6_.AddEntriesFrom(p1, _repeated_RandomAreaParam6_codec);
 					if (RandomAreaParam6_.Count != 0)
 					{
 						CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -755,14 +755,14 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				}
 				else
 				{
-					RandomAreaParam6_.AddEntriesFrom(_1, _repeated_RandomAreaParam6_codec);
+					RandomAreaParam6_.AddEntriesFrom(p1, _repeated_RandomAreaParam6_codec);
 				}
 				break;
 			case 82u:
 				if (RandomAreaForHero_ == CommonFields.DefaultConfActorPoses)
 				{
 					RandomAreaForHero_ = CommonFields.TempConfActorPoses;
-					RandomAreaForHero_.AddEntriesFrom(_1, _repeated_RandomAreaForHero_codec);
+					RandomAreaForHero_.AddEntriesFrom(p1, _repeated_RandomAreaForHero_codec);
 					if (RandomAreaForHero_.Count != 0)
 					{
 						CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -774,14 +774,14 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				}
 				else
 				{
-					RandomAreaForHero_.AddEntriesFrom(_1, _repeated_RandomAreaForHero_codec);
+					RandomAreaForHero_.AddEntriesFrom(p1, _repeated_RandomAreaForHero_codec);
 				}
 				break;
 			case 90u:
 				if (RandomAreaForFacilitie_ == CommonFields.DefaultConfActorPoses)
 				{
 					RandomAreaForFacilitie_ = CommonFields.TempConfActorPoses;
-					RandomAreaForFacilitie_.AddEntriesFrom(_1, _repeated_RandomAreaForFacilitie_codec);
+					RandomAreaForFacilitie_.AddEntriesFrom(p1, _repeated_RandomAreaForFacilitie_codec);
 					if (RandomAreaForFacilitie_.Count != 0)
 					{
 						CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -793,7 +793,7 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				}
 				else
 				{
-					RandomAreaForFacilitie_.AddEntriesFrom(_1, _repeated_RandomAreaForFacilitie_codec);
+					RandomAreaForFacilitie_.AddEntriesFrom(p1, _repeated_RandomAreaForFacilitie_codec);
 				}
 				break;
 			case 96u:
@@ -801,7 +801,7 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				if (RandomSummonNormalGroup_ == CommonFields.DefaultInts)
 				{
 					RandomSummonNormalGroup_ = CommonFields.TempInts;
-					RandomSummonNormalGroup_.AddEntriesFrom(_1, _repeated_RandomSummonNormalGroup_codec);
+					RandomSummonNormalGroup_.AddEntriesFrom(p1, _repeated_RandomSummonNormalGroup_codec);
 					if (RandomSummonNormalGroup_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -813,7 +813,7 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				}
 				else
 				{
-					RandomSummonNormalGroup_.AddEntriesFrom(_1, _repeated_RandomSummonNormalGroup_codec);
+					RandomSummonNormalGroup_.AddEntriesFrom(p1, _repeated_RandomSummonNormalGroup_codec);
 				}
 				break;
 			case 104u:
@@ -821,7 +821,7 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				if (RandomSummonRareGroup_ == CommonFields.DefaultInts)
 				{
 					RandomSummonRareGroup_ = CommonFields.TempInts;
-					RandomSummonRareGroup_.AddEntriesFrom(_1, _repeated_RandomSummonRareGroup_codec);
+					RandomSummonRareGroup_.AddEntriesFrom(p1, _repeated_RandomSummonRareGroup_codec);
 					if (RandomSummonRareGroup_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -833,7 +833,7 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				}
 				else
 				{
-					RandomSummonRareGroup_.AddEntriesFrom(_1, _repeated_RandomSummonRareGroup_codec);
+					RandomSummonRareGroup_.AddEntriesFrom(p1, _repeated_RandomSummonRareGroup_codec);
 				}
 				break;
 			case 112u:
@@ -841,7 +841,7 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				if (RandomSummonHeroGroup_ == CommonFields.DefaultInts)
 				{
 					RandomSummonHeroGroup_ = CommonFields.TempInts;
-					RandomSummonHeroGroup_.AddEntriesFrom(_1, _repeated_RandomSummonHeroGroup_codec);
+					RandomSummonHeroGroup_.AddEntriesFrom(p1, _repeated_RandomSummonHeroGroup_codec);
 					if (RandomSummonHeroGroup_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -853,7 +853,7 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				}
 				else
 				{
-					RandomSummonHeroGroup_.AddEntriesFrom(_1, _repeated_RandomSummonHeroGroup_codec);
+					RandomSummonHeroGroup_.AddEntriesFrom(p1, _repeated_RandomSummonHeroGroup_codec);
 				}
 				break;
 			case 120u:
@@ -861,7 +861,7 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				if (RandomSummonFacilitieGroup_ == CommonFields.DefaultInts)
 				{
 					RandomSummonFacilitieGroup_ = CommonFields.TempInts;
-					RandomSummonFacilitieGroup_.AddEntriesFrom(_1, _repeated_RandomSummonFacilitieGroup_codec);
+					RandomSummonFacilitieGroup_.AddEntriesFrom(p1, _repeated_RandomSummonFacilitieGroup_codec);
 					if (RandomSummonFacilitieGroup_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -873,7 +873,7 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				}
 				else
 				{
-					RandomSummonFacilitieGroup_.AddEntriesFrom(_1, _repeated_RandomSummonFacilitieGroup_codec);
+					RandomSummonFacilitieGroup_.AddEntriesFrom(p1, _repeated_RandomSummonFacilitieGroup_codec);
 				}
 				break;
 			case 128u:
@@ -881,7 +881,7 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				if (GroupRefreshRule_ == CommonFields.DefaultInts)
 				{
 					GroupRefreshRule_ = CommonFields.TempInts;
-					GroupRefreshRule_.AddEntriesFrom(_1, _repeated_GroupRefreshRule_codec);
+					GroupRefreshRule_.AddEntriesFrom(p1, _repeated_GroupRefreshRule_codec);
 					if (GroupRefreshRule_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -893,7 +893,7 @@ public sealed class ConfigDataJiuRuProBattleSceneInfo : IMessage<ConfigDataJiuRu
 				}
 				else
 				{
-					GroupRefreshRule_.AddEntriesFrom(_1, _repeated_GroupRefreshRule_codec);
+					GroupRefreshRule_.AddEntriesFrom(p1, _repeated_GroupRefreshRule_codec);
 				}
 				break;
 			}

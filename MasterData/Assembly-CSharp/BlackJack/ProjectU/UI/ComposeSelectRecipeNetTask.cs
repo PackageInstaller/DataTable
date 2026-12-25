@@ -14,11 +14,11 @@ public class ComposeSelectRecipeNetTask : NetWorkTaskBase
 
 	public Dictionary<TripodDropType, List<BagItem>> Items => m_rewards;
 
-	public ComposeSelectRecipeNetTask(int _1, bool _1)
+	public ComposeSelectRecipeNetTask(int p1, bool p2)
 	{
 		m_isDisableInput = true;
-		m_poolId = _1;
-		m_isSingle = _1;
+		m_poolId = p1;
+		m_isSingle = p2;
 		m_autoRetry = false;
 	}
 
@@ -40,10 +40,10 @@ public class ComposeSelectRecipeNetTask : NetWorkTaskBase
 		return m_playerContext.SendTripodSelectReq(m_poolId, m_isSingle);
 	}
 
-	private void OnTripodSelectAck(int _1, Dictionary<TripodDropType, List<BagItem>> _1)
+	private void OnTripodSelectAck(int p1, Dictionary<TripodDropType, List<BagItem>> p2)
 	{
-		Result = _1;
-		m_rewards = _1;
+		Result = p1;
+		m_rewards = p2;
 		OnTransactionComplete();
 	}
 }

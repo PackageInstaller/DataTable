@@ -115,56 +115,56 @@ public sealed class ConfigDataFengShenSkillInfo : IMessage<ConfigDataFengShenSki
 	[DebuggerNonUserCode]
 	public RepeatedField<int> PassiveSkills => PassiveSkills_;
 
-	public static void SetSkill(ConfigDataFengShenSkillInfo _1)
+	public static void SetSkill(ConfigDataFengShenSkillInfo p1)
 	{
 		if (m_skillInfos == null)
 		{
 			m_skillInfos = new Dictionary<int, Dictionary<int, List<ConfigDataFengShenSkillInfo>>>();
 		}
-		if (!m_skillInfos.TryGetValue(_1.RoundId, out var value))
+		if (!m_skillInfos.TryGetValue(p1.RoundId, out var value))
 		{
 			value = new Dictionary<int, List<ConfigDataFengShenSkillInfo>>();
-			m_skillInfos.Add(_1.RoundId, value);
+			m_skillInfos.Add(p1.RoundId, value);
 		}
-		if (!value.TryGetValue(_1.CharId, out var value2))
+		if (!value.TryGetValue(p1.CharId, out var value2))
 		{
 			value2 = new List<ConfigDataFengShenSkillInfo>();
-			value.Add(_1.CharId, value2);
+			value.Add(p1.CharId, value2);
 		}
-		value2.Add(_1);
+		value2.Add(p1);
 		value2.Sort((ConfigDataFengShenSkillInfo configDataFengShenSkillInfo2, ConfigDataFengShenSkillInfo configDataFengShenSkillInfo) => configDataFengShenSkillInfo.Level - configDataFengShenSkillInfo2.Level);
 	}
 
-	public static ConfigDataFengShenSkillInfo GetSkillInfo(int _1, int _1, int _1)
+	public static ConfigDataFengShenSkillInfo GetSkillInfo(int p1, int p2, int p3)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataFengShenSkillInfo();
 		if (m_skillInfos == null)
 		{
 			return null;
 		}
-		if (!m_skillInfos.TryGetValue(_1, out var value))
+		if (!m_skillInfos.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
-		if (!value.TryGetValue(_1, out var value2))
+		if (!value.TryGetValue(p2, out var value2))
 		{
 			return null;
 		}
-		return value2.Find((ConfigDataFengShenSkillInfo configDataFengShenSkillInfo) => configDataFengShenSkillInfo.Level <= _1);
+		return value2.Find((ConfigDataFengShenSkillInfo configDataFengShenSkillInfo) => configDataFengShenSkillInfo.Level <= p3);
 	}
 
-	public static List<ConfigDataFengShenSkillInfo> GetSkillInfoList(int _1, int _1)
+	public static List<ConfigDataFengShenSkillInfo> GetSkillInfoList(int p1, int p2)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataFengShenSkillInfo();
 		if (m_skillInfos == null)
 		{
 			return null;
 		}
-		if (!m_skillInfos.TryGetValue(_1, out var value))
+		if (!m_skillInfos.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
-		if (!value.TryGetValue(_1, out var value2))
+		if (!value.TryGetValue(p2, out var value2))
 		{
 			return null;
 		}
@@ -183,16 +183,16 @@ public sealed class ConfigDataFengShenSkillInfo : IMessage<ConfigDataFengShenSki
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFengShenSkillInfo(ConfigDataFengShenSkillInfo _1)
+	public ConfigDataFengShenSkillInfo(ConfigDataFengShenSkillInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharId_ = _1.CharId_;
-		RoundId_ = _1.RoundId_;
-		Level_ = _1.Level_;
-		Skills_ = _1.Skills_.Clone();
-		PassiveSkills_ = _1.PassiveSkills_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharId_ = p1.CharId_;
+		RoundId_ = p1.RoundId_;
+		Level_ = p1.Level_;
+		Skills_ = p1.Skills_.Clone();
+		PassiveSkills_ = p1.PassiveSkills_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,47 +202,47 @@ public sealed class ConfigDataFengShenSkillInfo : IMessage<ConfigDataFengShenSki
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFengShenSkillInfo);
+		return Equals(p1 as ConfigDataFengShenSkillInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFengShenSkillInfo _1)
+	public bool Equals(ConfigDataFengShenSkillInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (RoundId != _1.RoundId)
+		if (RoundId != p1.RoundId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (!Skills_.Equals(_1.Skills_))
+		if (!Skills_.Equals(p1.Skills_))
 		{
 			return false;
 		}
-		if (!PassiveSkills_.Equals(_1.PassiveSkills_))
+		if (!PassiveSkills_.Equals(p1.PassiveSkills_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -281,33 +281,33 @@ public sealed class ConfigDataFengShenSkillInfo : IMessage<ConfigDataFengShenSki
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharId);
 		}
 		if (RoundId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RoundId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RoundId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Level);
 		}
-		Skills_.WriteTo(_1, _repeated_Skills_codec);
-		PassiveSkills_.WriteTo(_1, _repeated_PassiveSkills_codec);
+		Skills_.WriteTo(p1, _repeated_Skills_codec);
+		PassiveSkills_.WriteTo(p1, _repeated_PassiveSkills_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -341,32 +341,32 @@ public sealed class ConfigDataFengShenSkillInfo : IMessage<ConfigDataFengShenSki
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFengShenSkillInfo _1)
+	public void MergeFrom(ConfigDataFengShenSkillInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		if (_1.RoundId != 0)
+		if (p1.RoundId != 0)
 		{
-			RoundId = _1.RoundId;
+			RoundId = p1.RoundId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
 		if (Skills_ == CommonFields.DefaultInts)
 		{
 			Skills_ = CommonFields.TempInts;
-			Skills_.Add(_1.Skills_);
+			Skills_.Add(p1.Skills_);
 			if (Skills_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -378,12 +378,12 @@ public sealed class ConfigDataFengShenSkillInfo : IMessage<ConfigDataFengShenSki
 		}
 		else
 		{
-			Skills_.Add(_1.Skills_);
+			Skills_.Add(p1.Skills_);
 		}
 		if (PassiveSkills_ == CommonFields.DefaultInts)
 		{
 			PassiveSkills_ = CommonFields.TempInts;
-			PassiveSkills_.Add(_1.PassiveSkills_);
+			PassiveSkills_.Add(p1.PassiveSkills_);
 			if (PassiveSkills_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -395,40 +395,40 @@ public sealed class ConfigDataFengShenSkillInfo : IMessage<ConfigDataFengShenSki
 		}
 		else
 		{
-			PassiveSkills_.Add(_1.PassiveSkills_);
+			PassiveSkills_.Add(p1.PassiveSkills_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 32u:
-				RoundId = _1.ReadInt32();
+				RoundId = p1.ReadInt32();
 				break;
 			case 40u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (Skills_ == CommonFields.DefaultInts)
 				{
 					Skills_ = CommonFields.TempInts;
-					Skills_.AddEntriesFrom(_1, _repeated_Skills_codec);
+					Skills_.AddEntriesFrom(p1, _repeated_Skills_codec);
 					if (Skills_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -440,7 +440,7 @@ public sealed class ConfigDataFengShenSkillInfo : IMessage<ConfigDataFengShenSki
 				}
 				else
 				{
-					Skills_.AddEntriesFrom(_1, _repeated_Skills_codec);
+					Skills_.AddEntriesFrom(p1, _repeated_Skills_codec);
 				}
 				break;
 			case 56u:
@@ -448,7 +448,7 @@ public sealed class ConfigDataFengShenSkillInfo : IMessage<ConfigDataFengShenSki
 				if (PassiveSkills_ == CommonFields.DefaultInts)
 				{
 					PassiveSkills_ = CommonFields.TempInts;
-					PassiveSkills_.AddEntriesFrom(_1, _repeated_PassiveSkills_codec);
+					PassiveSkills_.AddEntriesFrom(p1, _repeated_PassiveSkills_codec);
 					if (PassiveSkills_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -460,7 +460,7 @@ public sealed class ConfigDataFengShenSkillInfo : IMessage<ConfigDataFengShenSki
 				}
 				else
 				{
-					PassiveSkills_.AddEntriesFrom(_1, _repeated_PassiveSkills_codec);
+					PassiveSkills_.AddEntriesFrom(p1, _repeated_PassiveSkills_codec);
 				}
 				break;
 			}

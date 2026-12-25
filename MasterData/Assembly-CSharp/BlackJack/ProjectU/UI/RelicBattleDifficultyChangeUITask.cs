@@ -6,7 +6,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class RelicBattleDifficultyChangeUITask(string _1) : UITask(typeof(RelicBattleDifficultyChangeUITask).Name)
+public class RelicBattleDifficultyChangeUITask(string p1) : UITask(typeof(RelicBattleDifficultyChangeUITask).Name)
 {
 	private static string ParamKey_ActionOnConfirm = "ActionOnConfirm";
 
@@ -49,11 +49,11 @@ public class RelicBattleDifficultyChangeUITask(string _1) : UITask(typeof(RelicB
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static RelicBattleDifficultyChangeUITask StartUITask(int _1, Action _1)
+	public static RelicBattleDifficultyChangeUITask StartUITask(int p1, Action p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(RelicBattleDifficultyChangeUITask).Name);
-		uIIntentCustom.SetParam(ParamKey_ActionOnConfirm, _1);
-		uIIntentCustom.SetParam(ParamKey_EntryId, _1);
+		uIIntentCustom.SetParam(ParamKey_ActionOnConfirm, p2);
+		uIIntentCustom.SetParam(ParamKey_EntryId, p1);
 		RelicBattleDifficultyChangeUITask obj = UIManager.Instance.StartUITask(uIIntentCustom) as RelicBattleDifficultyChangeUITask;
 		if (obj == null)
 		{
@@ -62,22 +62,22 @@ public class RelicBattleDifficultyChangeUITask(string _1) : UITask(typeof(RelicB
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -134,20 +134,20 @@ public class RelicBattleDifficultyChangeUITask(string _1) : UITask(typeof(RelicB
 		m_mainCtrl.UpdatePanel(m_curDifficulty, m_selectDifficulty, m_difficultyList);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RelicBattleDifficultyChangeUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RelicBattleDifficultyChangeUITask.OnConfirmButtonClick");
 		RelicBattleMainUtil.SetDifficulty(m_selectDifficulty);
@@ -159,19 +159,19 @@ public class RelicBattleDifficultyChangeUITask(string _1) : UITask(typeof(RelicB
 		}
 	}
 
-	private void OnDifficultyItemClick(int _1)
+	private void OnDifficultyItemClick(int p1)
 	{
 		Debug.Log("RelicBattleDifficultyChangeUITask.OnDifficultyItemClick");
-		if (m_selectDifficulty != _1)
+		if (m_selectDifficulty != p1)
 		{
-			m_selectDifficulty = _1;
+			m_selectDifficulty = p1;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 			ActionOnConfirm = uIIntentCustom.GetClassParam<Action>(ParamKey_ActionOnConfirm);

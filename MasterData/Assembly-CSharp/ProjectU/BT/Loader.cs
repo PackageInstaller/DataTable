@@ -13,15 +13,15 @@ public class Loader : Singleton<Loader>
 {
 	private static CacheFileManager _0024Kf;
 
-	public void _0024mg(string _1, string _1)
+	public void _0024mg(string p1, string p2)
 	{
 		_0024Kf = new CacheFileManager();
 		Workspace.Instance.FileFormat = Workspace.EFileFormat.EFF_bson;
-		Workspace.Instance.FilePath = _1;
+		Workspace.Instance.FilePath = p1;
 		Workspace.Instance.MetaFile = "ProjectU";
 		Config.IsHotReload = false;
 		_0024Ng();
-		_0024ng(ResourceManager.Instance.GetBundleDatas(_1));
+		_0024ng(ResourceManager.Instance.GetBundleDatas(p2));
 		_0024Og(_0024og());
 	}
 
@@ -35,9 +35,9 @@ public class Loader : Singleton<Loader>
 		}
 	}
 
-	private static void _0024ng(IEnumerable<string> _1)
+	private static void _0024ng(IEnumerable<string> p1)
 	{
-		foreach (string item in _1)
+		foreach (string item in p1)
 		{
 			TextAsset textAsset = ResourceManager.Instance.LoadAssetSync<TextAsset>(item);
 			_0024Kf._0024lg(item, textAsset.bytes);
@@ -46,10 +46,10 @@ public class Loader : Singleton<Loader>
 
 	private static string _0024Ng()
 	{
-		string  = "";
-		Workspace.EFileFormat _2 = Workspace.Instance.FileFormat;
-		Workspace.Instance._0024uE("", ref , ref _2);
-		if (!( == ".bson"))
+		string p = "";
+		Workspace.EFileFormat p2 = Workspace.Instance.FileFormat;
+		Workspace.Instance._0024uE("", ref p, ref p2);
+		if (!(p == ".bson"))
 		{
 			return "*.xml";
 		}
@@ -68,19 +68,19 @@ public class Loader : Singleton<Loader>
 		{
 			if (value2 != BtName.BtName_Null)
 			{
-				list.Add(value2._0024BYA());
+				list.Add(value2._0024VYA());
 				if (dictionary.TryGetValue(value2, out var value) & value)
 				{
-					list.Add(value2._0024BYA() + BattleActorCompAI.PredictBTNameSuffix);
+					list.Add(value2._0024VYA() + BattleActorCompAI.PredictBTNameSuffix);
 				}
 			}
 		}
 		return list;
 	}
 
-	private static void _0024Og(IEnumerable<string> _1)
+	private static void _0024Og(IEnumerable<string> p1)
 	{
-		foreach (string item in _1)
+		foreach (string item in p1)
 		{
 			if (!Workspace.Instance._0024UE(item))
 			{

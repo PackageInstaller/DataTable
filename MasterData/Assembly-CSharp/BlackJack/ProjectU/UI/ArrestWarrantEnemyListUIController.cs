@@ -22,18 +22,18 @@ public class ArrestWarrantEnemyListUIController : UIControllerBase
 		m_pool.Init(OnItemInit);
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		_1.AddComponent(GameObjectUtility.AddControllerToGameObject<ArrestWarrantEnemyItemUIController>(_1.obj));
+		p1.AddComponent(GameObjectUtility.AddControllerToGameObject<ArrestWarrantEnemyItemUIController>(p1.obj));
 	}
 
-	public void SetInfo(List<BattleResultDataCollection.EnemyResultInfo> _1)
+	public void SetInfo(List<BattleResultDataCollection.EnemyResultInfo> p1)
 	{
 		m_pool.ReleaseAll();
 		int num = 0;
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			BattleResultDataCollection.EnemyResultInfo info = _1.get_Item(i);
+			BattleResultDataCollection.EnemyResultInfo info = p1.get_Item(i);
 			if (info.count > 0)
 			{
 				m_pool.FetchComponent<ArrestWarrantEnemyItemUIController>().SetInfo(info);

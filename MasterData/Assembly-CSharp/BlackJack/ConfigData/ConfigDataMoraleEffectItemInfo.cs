@@ -145,7 +145,7 @@ public sealed class ConfigDataMoraleEffectItemInfo : IMessage<ConfigDataMoraleEf
 		}
 	}
 
-	public string DisplayInfo => ConfigDataUtils._0024MGb(DisplayInfoStrKey);
+	public string DisplayInfo => ConfigDataUtils._0024Shb(DisplayInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public string TitleStrKey
@@ -160,7 +160,7 @@ public sealed class ConfigDataMoraleEffectItemInfo : IMessage<ConfigDataMoraleEf
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024Shb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMoraleEffectItemInfo()
@@ -168,18 +168,18 @@ public sealed class ConfigDataMoraleEffectItemInfo : IMessage<ConfigDataMoraleEf
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMoraleEffectItemInfo(ConfigDataMoraleEffectItemInfo _1)
+	public ConfigDataMoraleEffectItemInfo(ConfigDataMoraleEffectItemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Point_ = _1.Point_;
-		Condition_ = _1.Condition_;
-		Point2_ = _1.Point2_;
-		Condition2_ = _1.Condition2_;
-		Icon_ = _1.Icon_;
-		DisplayInfoStrKey_ = _1.DisplayInfoStrKey_;
-		TitleStrKey_ = _1.TitleStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Point_ = p1.Point_;
+		Condition_ = p1.Condition_;
+		Point2_ = p1.Point2_;
+		Condition2_ = p1.Condition2_;
+		Icon_ = p1.Icon_;
+		DisplayInfoStrKey_ = p1.DisplayInfoStrKey_;
+		TitleStrKey_ = p1.TitleStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -189,55 +189,55 @@ public sealed class ConfigDataMoraleEffectItemInfo : IMessage<ConfigDataMoraleEf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMoraleEffectItemInfo);
+		return Equals(p1 as ConfigDataMoraleEffectItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMoraleEffectItemInfo _1)
+	public bool Equals(ConfigDataMoraleEffectItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Point != _1.Point)
+		if (Point != p1.Point)
 		{
 			return false;
 		}
-		if (Condition != _1.Condition)
+		if (Condition != p1.Condition)
 		{
 			return false;
 		}
-		if (Point2 != _1.Point2)
+		if (Point2 != p1.Point2)
 		{
 			return false;
 		}
-		if (Condition2 != _1.Condition2)
+		if (Condition2 != p1.Condition2)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (DisplayInfoStrKey != _1.DisplayInfoStrKey)
+		if (DisplayInfoStrKey != p1.DisplayInfoStrKey)
 		{
 			return false;
 		}
-		if (TitleStrKey != _1.TitleStrKey)
+		if (TitleStrKey != p1.TitleStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -290,51 +290,51 @@ public sealed class ConfigDataMoraleEffectItemInfo : IMessage<ConfigDataMoraleEf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Point != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Point);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Point);
 		}
 		if (Condition != MoraleCondition.MoraleCondition_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Condition);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Condition);
 		}
 		if (Point2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Point2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Point2);
 		}
 		if (Condition2 != MoraleCondition.MoraleCondition_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)Condition2);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)Condition2);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(58);
+			p1.WriteString(Icon);
 		}
 		if (DisplayInfoStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DisplayInfoStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(DisplayInfoStrKey);
 		}
 		if (TitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(TitleStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(TitleStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -382,80 +382,80 @@ public sealed class ConfigDataMoraleEffectItemInfo : IMessage<ConfigDataMoraleEf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMoraleEffectItemInfo _1)
+	public void MergeFrom(ConfigDataMoraleEffectItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Point != 0)
+			if (p1.Point != 0)
 			{
-				Point = _1.Point;
+				Point = p1.Point;
 			}
-			if (_1.Condition != MoraleCondition.MoraleCondition_None)
+			if (p1.Condition != MoraleCondition.MoraleCondition_None)
 			{
-				Condition = _1.Condition;
+				Condition = p1.Condition;
 			}
-			if (_1.Point2 != 0)
+			if (p1.Point2 != 0)
 			{
-				Point2 = _1.Point2;
+				Point2 = p1.Point2;
 			}
-			if (_1.Condition2 != MoraleCondition.MoraleCondition_None)
+			if (p1.Condition2 != MoraleCondition.MoraleCondition_None)
 			{
-				Condition2 = _1.Condition2;
+				Condition2 = p1.Condition2;
 			}
-			if (_1.Icon.Length != 0)
+			if (p1.Icon.Length != 0)
 			{
-				Icon = _1.Icon;
+				Icon = p1.Icon;
 			}
-			if (_1.DisplayInfoStrKey.Length != 0)
+			if (p1.DisplayInfoStrKey.Length != 0)
 			{
-				DisplayInfoStrKey = _1.DisplayInfoStrKey;
+				DisplayInfoStrKey = p1.DisplayInfoStrKey;
 			}
-			if (_1.TitleStrKey.Length != 0)
+			if (p1.TitleStrKey.Length != 0)
 			{
-				TitleStrKey = _1.TitleStrKey;
+				TitleStrKey = p1.TitleStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Point = _1.ReadInt32();
+				Point = p1.ReadInt32();
 				break;
 			case 32u:
-				Condition_ = (MoraleCondition)_1.ReadEnum();
+				Condition_ = (MoraleCondition)p1.ReadEnum();
 				break;
 			case 40u:
-				Point2 = _1.ReadInt32();
+				Point2 = p1.ReadInt32();
 				break;
 			case 48u:
-				Condition2_ = (MoraleCondition)_1.ReadEnum();
+				Condition2_ = (MoraleCondition)p1.ReadEnum();
 				break;
 			case 58u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				DisplayInfoStrKey = string.Intern(_1.ReadString());
+				DisplayInfoStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				TitleStrKey = string.Intern(_1.ReadString());
+				TitleStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

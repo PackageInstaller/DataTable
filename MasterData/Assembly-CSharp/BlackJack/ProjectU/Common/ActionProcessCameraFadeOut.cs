@@ -6,8 +6,8 @@ public class ActionProcessCameraFadeOut : ActionProcess
 {
 	public int m_blackFlag;
 
-	public ActionProcessCameraFadeOut(int _1)
-		: base(_1)
+	public ActionProcessCameraFadeOut(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_CameraFadeOut;
 	}

@@ -7,13 +7,13 @@ namespace BlackJack.ProjectU.Common;
 public class RedPointCharSetUpInfo
 {
 	[CompilerGenerated]
-	private bool _0024zoA;
+	private bool _0024sOA;
 
 	[CompilerGenerated]
-	private Dictionary<int, bool> _0024ZoA;
+	private Dictionary<int, bool> _0024SOA;
 
 	[CompilerGenerated]
-	private Dictionary<int, Dictionary<int, bool>> _0024aOA;
+	private Dictionary<int, Dictionary<int, bool>> _0024tOA;
 
 	public static readonly List<GameFunctionType> s_supportedRedPoint = new List<GameFunctionType>
 	{
@@ -32,12 +32,12 @@ public class RedPointCharSetUpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zoA;
+			return _0024sOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zoA = value;
+			_0024sOA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class RedPointCharSetUpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZoA;
+			return _0024SOA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ZoA = value;
+			_0024SOA = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class RedPointCharSetUpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aOA;
+			return _0024tOA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024aOA = value;
+			_0024tOA = value;
 		}
 	}
 
@@ -76,7 +76,7 @@ public class RedPointCharSetUpInfo
 		CharSetupInfo = new Dictionary<int, Dictionary<int, bool>>();
 	}
 
-	public RedPointCharSetUpInfo _0024HKb()
+	public RedPointCharSetUpInfo _0024Nlb()
 	{
 		RedPointCharSetUpInfo redPointCharSetUpInfo = new RedPointCharSetUpInfo();
 		redPointCharSetUpInfo.CloseAllCharsRedPoint = CloseAllCharsRedPoint;

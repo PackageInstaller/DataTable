@@ -6,8 +6,8 @@ public class ActionProcessSkillPredictStart : ActionProcess
 {
 	public SkillPredictInfo m_skillPredictInfo;
 
-	public ActionProcessSkillPredictStart(int _1)
-		: base(_1)
+	public ActionProcessSkillPredictStart(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SkillPredictStart;
 	}

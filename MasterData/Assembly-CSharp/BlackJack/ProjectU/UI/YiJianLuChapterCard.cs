@@ -31,19 +31,19 @@ public class YiJianLuChapterCard : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
-	public void Inflate(ConfigDataSwordCompetitionChapterInfo _1, Action<UIControllerBase> _1)
+	public void Inflate(ConfigDataSwordCompetitionChapterInfo p1, Action<UIControllerBase> p2)
 	{
-		Data = _1;
-		bool flag = YiJianLuHelper.IsChapterUnlock(_1);
-		m_txtChapterTitle.SetTextSafely(_1.GetLocName());
-		m_txtChapterNum.SetTextSafely(_1.GetLocDesc());
+		Data = p1;
+		bool flag = YiJianLuHelper.IsChapterUnlock(p1);
+		m_txtChapterTitle.SetTextSafely(p1.GetLocName());
+		m_txtChapterNum.SetTextSafely(p1.GetLocDesc());
 		m_stateCtrl.SetToUIStateExtra(flag ? "Unlocked" : "Locked");
-		SetButtonClickListener("m_btnChoose", _1);
-		m_newTip.SetActiveSafely(YiJianLuHelper.IsNewChapter(_1.ID));
+		SetButtonClickListener("m_btnChoose", p2);
+		m_newTip.SetActiveSafely(YiJianLuHelper.IsNewChapter(p1.ID));
 	}
 }

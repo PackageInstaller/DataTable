@@ -18,14 +18,14 @@ public class Precondition : AttachAction
 
 		public bool m_bAnd;
 
-		public override bool _0024nYc(List<property_t> _1)
+		public override bool _0024iZc(List<property_t> p1)
 		{
-			bool result = base._0024nYc(_1);
+			bool result = base._0024iZc(p1);
 			try
 			{
-				for (int i = 0; i < _1.Count; i++)
+				for (int i = 0; i < p1.Count; i++)
 				{
-					property_t property_t2 = _1.get_Item(i);
+					property_t property_t2 = p1.get_Item(i);
 					if (property_t2.name == "BinaryOperator")
 					{
 						if (property_t2.value == "Or")
@@ -92,12 +92,12 @@ public class Precondition : AttachAction
 		m_ActionConfig = new PreconditionConfig();
 	}
 
-	public override bool _0024NYc(Agent _1, BehaviorTask _1)
+	public override bool _0024IZc(Agent p1, BehaviorTask p2)
 	{
-		if (!(_1._0024rD() is Precondition))
+		if (!(p2._0024rD() is Precondition))
 		{
 			return false;
 		}
-		return base._0024NYc(_1, _1);
+		return base._0024IZc(p1, p2);
 	}
 }

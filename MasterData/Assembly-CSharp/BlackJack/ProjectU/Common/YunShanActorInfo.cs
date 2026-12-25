@@ -7,28 +7,28 @@ namespace BlackJack.ProjectU.Common;
 public class YunShanActorInfo
 {
 	[CompilerGenerated]
-	private int _0024zWA;
+	private int _0024UxA;
 
 	[CompilerGenerated]
-	private bool _0024ZWA;
+	private bool _0024vxA;
 
 	public List<int> Skills = new List<int>();
 
 	public List<int> PassiveSkills = new List<int>();
 
-	private List<int> _0024axA = new List<int>();
+	private List<int> _0024VxA = new List<int>();
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024zWA;
+			return _0024UxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zWA = value;
+			_0024UxA = value;
 		}
 	}
 
@@ -37,69 +37,69 @@ public class YunShanActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZWA;
+			return _0024vxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZWA = value;
+			_0024vxA = value;
 		}
 	}
 
-	public void _0024vnb(IEnumerable<int> _1)
+	public void _0024bob(IEnumerable<int> p1)
 	{
-		_0024axA.Clear();
-		_0024axA.AddRange(_1);
+		_0024VxA.Clear();
+		_0024VxA.AddRange(p1);
 	}
 
-	public IEnumerable<int> _0024Vnb()
+	public IEnumerable<int> _0024Bob()
 	{
-		foreach (int item in _0024axA)
+		foreach (int item in _0024VxA)
 		{
 			yield return item;
 		}
 	}
 
-	public int _0024wnb(ushort _1)
+	public int _0024cob(ushort p1)
 	{
-		if (_0024axA.Count <= _1)
+		if (_0024VxA.Count <= p1)
 		{
 			return 0;
 		}
-		return _0024axA.get_Item((int)_1);
+		return _0024VxA.get_Item((int)p1);
 	}
 
-	public bool _0024Wnb(int _1, ushort _1)
+	public bool _0024Cob(int p1, ushort p2)
 	{
 		ushort num = 2;
-		if (_1 >= num)
+		if (p2 >= num)
 		{
 			return false;
 		}
-		int num2 = _1 - _0024axA.Count + 1;
+		int num2 = p2 - _0024VxA.Count + 1;
 		if (num2 > 0)
 		{
-			_0024axA.AddRange(Enumerable.Repeat(0, num2));
+			_0024VxA.AddRange(Enumerable.Repeat(0, num2));
 		}
-		_0024axA.set_Item((int)_1, _1);
+		_0024VxA.set_Item((int)p2, p1);
 		return true;
 	}
 
-	public void _0024xnb(ushort _1)
+	public void _0024dob(ushort p1)
 	{
-		if (_0024axA.Count > _1)
+		if (_0024VxA.Count > p1)
 		{
-			_0024axA.set_Item((int)_1, 0);
+			_0024VxA.set_Item((int)p1, 0);
 		}
 	}
 
-	public void _0024Xnb(int _1)
+	public void _0024Dob(int p1)
 	{
-		for (int i = 0; i < _0024axA.Count; i++)
+		for (int i = 0; i < _0024VxA.Count; i++)
 		{
-			if (_0024axA.get_Item(i) == _1)
+			if (_0024VxA.get_Item(i) == p1)
 			{
-				_0024axA.set_Item(i, 0);
+				_0024VxA.set_Item(i, 0);
 				break;
 			}
 		}

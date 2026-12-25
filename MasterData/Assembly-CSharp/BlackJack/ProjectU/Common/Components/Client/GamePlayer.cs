@@ -12,5160 +12,5218 @@ using ProjectU.LogicComp.DataStruct;
 
 namespace BlackJack.ProjectU.Common.Components.Client;
 
-public class GamePlayer : GamePlayerBase, IGamePlayer, IGamePlayerFund, IGamePlayerFundBase, IGamePlayerBossChallengeEx, IGamePlayerBossChallengeExBase, IGamePlayerTianDiZhanJi, IGamePlayerTianDiZhanJiBase, IGamePlayerTianDiJourney, IGamePlayerTianDiJourneyBase, IGamePlayerTearlessGate, IGamePlayerTearlessGateBase, IGamePlayerDunHuangMural, IGamePlayerDunHuangMuralBase, IGamePlayerFish, IGamePlayerFishBase, IGamePlayerYunShan, IGamePlayerYunShanBase, IGamePlayerBackFlow, IGamePlayerBackFlowBase, IGamePlayerProgressReward, IGamePlayerProgressRewardBase, IGamePlayerCustomizedCharacter, IGamePlayerCustomizedCharacterBase, IGamePlayerSelfBuildSect, IGamePlayerSelfBuildSectBase, IGamePlayerPreviewLevel, IGamePlayerPreviewLevelBase, IGamePlayerSouShen, IGamePlayerSouShenBase, IGamePlayerAppoint, IGamePlayerAppointBase, IGamePlayerXiyou, IGamePlayerXiyouBase, IGamePlayerEquipSeparator, IGamePlayerEquipSeparatorBase, IGamePlayerStarShift, IGamePlayerStarShiftBase, IGamePlayerRiftReview, IGamePlayerRiftReviewBase, IGamePlayerJiuruCompanion, IGamePlayerJiuruCompanionBase, IGamePlayerULRBox, IGamePlayerULRBoxBase, IGamePlayerFaBaoChallenge, IGamePlayerFaBaoChallengeBase, IGamePlayerEightDiagram, IGamePlayerEightDiagramBase, IGamePlayerAbyssReappear, IGamePlayerAbyssReappearBase, IGamePlayerCloudGallery, IGamePlayerCloudGalleryBase, IGamePlayerFengShen, IGamePlayerFengShenBase, IGamePlayerCrossword, IGamePlayerCrosswordBase, IGamePlayerHotSpring, IGamePlayerHotSpringBase, IGamePlayerSelectWishJewelry, IGamePlayerSelectWishJewelryBase, IGamePlayerGDTribulation, IGamePlayerGDTribulationBase, IGamePlayerRelicBattle, IGamePlayerRelicBattleBase, IGamePlayerCTriditionalStyle, IGamePlayerCTriditionalStyleBase, IGamePlayerBotGame, IGamePlayerBotGameBase, IGamePlayerVote, IGamePlayerVoteBase, IGamePlayerJiuRuPro, IGamePlayerJiuRuProBase, IGamePlayerCelebrityStory, IGamePlayerCelebrityStoryBase, IGamePlayerStorySummary, IGamePlayerStorySummaryBase, IGamePlayerOldWorldClassic, IGamePlayerOldWorldClassicBase, IGamePlayerSimulationGame, IGamePlayerSimulationGameBase, IGamePlayerBase, IGamePlayerBasicCtxBase, IGamePlayerEventDispatcherBase, IGamePlayerWorldMapBase, IGamePlayerCharacterBase, IGamePlayerRiftBase, IGamePlayerBattleBase, IGamePlayerSelectCardBase, IGamePlayerBagBase, IGamePlayerMailBase, IGamePlayerChatBase, IGamePlayerFriendBase, IGamePlayerDelegateMissionBase, IGamePlayerPrestigeBase, IGamePlayerEveryDaySignBase, IGamePlayerArenaBase, IGamePlayerPushBase, IGamePlayerMissionBase, IGamePlayerDataStatisticsBase, IGamePlayerGMCmdBase, IGamePlayerFixedStoreBase, IGamePlayerRandomStoreBase, IGamePlayerFuncOpenBase, IGamePlayerSecretsDailyCopyBase, IGamePlayerSummaryBase, IGamePlayerComposeBase, IGamePlayerTeamBase, IGamePlayerCampsiteBase, IGamePlayerConditionBase, IGamePlayerSurveyBase, IGamePlayerDanmakuBase, IGamePlayerGuildBase, IGamePlayerRankingListBase, IGamePlayerCommentBase, IGamePlayerMountainBase, IGamePlayerCliqueManualBase, IGamePlayerShrineBase, IGamePlayerHalloweenBase, IGamePlayerOperationalActivityBase, IGamePlayerOperationalActivityMakeMoneyBase, IGamePlayerOperationalActivityLionDanceBase, IGamePlayerCompOperationalActiveBaseDecorateHouse, IGamePlayerCompOperationalActiveBasePrayer, IGamePlayerShareBookBase, IGamePlayerClientFuncEntryBase, IGamePlayerCharSimpleInfoBase, IGamePlayerUseItemBase, IGamePlayerResourceBase, IGamePlayerGiftStoreBase, IGamePlayerRechargeStoreBase, IGamePlayerUnrealSeaBase, IGamePlayerFuncLockBase, IGamePlayerMotseTheoryBase, IGamePlayerExchangeStoreBase, IGamePlayerChasmBase, IGamePlayerOldRegionBase, IGamePlayerBuddhaBase, IGamePlayerSoulPlanBase, IGamePlayerActivityCampBase, IGamePlayerShilipoGameBase, IGamePlayerBossChallengeBase, IGamePlayerBattlePassBase, IGamePlayerDiceBase, IGamePlayerClimbTowerBase, IGamePlayerJiuruTowerBase, IGamePlayerPeakArenaBase, IGamePlayerGuildBattleBase, IGamePlayerHomeBase, IGamePlayerHomeFlowerPoolBase, IGamePlayerHomeCookingBase, IGamePlayerHomePlantBase, IGamePlayerHomeTravelBase, IGamePlayerHomeDailyBase, IGamePlayerBaoQingTianBase, IGamePlayerCliqueChallengeBase, IGamePlayerAbysslChallengeBase, IGamePlayerRaffleBase, IGamePlayerSwordCompetitionBase, IGamePlayerJewelryPlanBase, IGamePlayerFaBaoBase, IGamePlayerFaBaoConditionBase, IGamePlayerBasicCtx, IGamePlayerEventDispatcher, IGamePlayerWorldMap, IGamePlayerCharacter, IGamePlayerBag, IGamePlayerUseItem, IGamePlayerGMCmd, IGamePlayerBattle, IGamePlayerRift, IGamePlayerSelectedCard, IGamePlayerMail, IGamePlayerChat, IGamePlayerFriend, IGamePlayerDelegateMission, IGamePlayerPrestige, IGamePlayerEveryDaySign, IGamePlayerArena, IGamePlayerPeakArena, IGamePlayerPush, IGamePlayerMission, IGamePlayerDataStatistics, IGamePlayerFixedStore, IGamePlayerRandomStore, IGamePlayerSecretsDailyCopy, IGamePlayerFuncOpen, IGamePlayerSummary, IGamePlayerCompose, IGamePlayerTeam, IGamePlayerSurvey, IGamePlayerCampsite, IGamePlayerRedPoint, IGamePlayerRedPointBase, IGamePlayerDanmaku, IGamePlayerGuild, IGamePlayerRankingList, IGamePlayerComment, IGamePlayerCliqueManual, IGamePlayerMountain, IGamePlayerShrine, IGamePlayerHalloween, IGamePlayerOperationalActivity, IGamePlayerShareBook, IGamePlayerClientFuncEntry, IGamePlayerCharSimpleInfo, IGamePlayerResource, IGamePlayerGiftStore, IGamePlayerRechargeStore, IGamePlayerUnrealSea, IGamePlayerFuncLock, IGamePlayerMotseTheory, IGamePlayerExchangeStore, IGamePlayerChasm, IGamePlayerOldRegion, IGamePlayerBuddha, IGamePlayerSoulPlan, IGamePlayerActivityCamp, IGamePlayerShilipoGame, IGamePlayerBossChallenge, IGamePlayerBattlePass, IGamePlayerDice, IGamePlayerClimbTower, IGamePlayerJiuruTower, IGamePlayerGuildBattle, IGamePlayerHome, IGamePlayerCliqueChallenge, IGamePlayerAbysslChallenge, IGamePlayerRaffle, IGamePlayerSwordCompetition, IGamePlayerJewelryPlan, IGamePlayerFaBao, IGamePlayerSixXuanXu, IGamePlayerSixXuanXuBase, IGamePlayerTaiWuXiShuai, IGamePlayerTaiWuXiShuaiBase, IGamePlayerEnv, IGamePlayerEnvBase
+public class GamePlayer : GamePlayerBase, IGamePlayer, IGamePlayerMajorBattleField, IGamePlayerMajorBattleFieldBase, IGamePlayerFund, IGamePlayerFundBase, IGamePlayerBossChallengeEx, IGamePlayerBossChallengeExBase, IGamePlayerTianDiZhanJi, IGamePlayerTianDiZhanJiBase, IGamePlayerTianDiJourney, IGamePlayerTianDiJourneyBase, IGamePlayerTearlessGate, IGamePlayerTearlessGateBase, IGamePlayerDunHuangMural, IGamePlayerDunHuangMuralBase, IGamePlayerFish, IGamePlayerFishBase, IGamePlayerYunShan, IGamePlayerYunShanBase, IGamePlayerBackFlow, IGamePlayerBackFlowBase, IGamePlayerProgressReward, IGamePlayerProgressRewardBase, IGamePlayerCustomizedCharacter, IGamePlayerCustomizedCharacterBase, IGamePlayerSelfBuildSect, IGamePlayerSelfBuildSectBase, IGamePlayerPreviewLevel, IGamePlayerPreviewLevelBase, IGamePlayerSouShen, IGamePlayerSouShenBase, IGamePlayerAppoint, IGamePlayerAppointBase, IGamePlayerXiyou, IGamePlayerXiyouBase, IGamePlayerEquipSeparator, IGamePlayerEquipSeparatorBase, IGamePlayerStarShift, IGamePlayerStarShiftBase, IGamePlayerRiftReview, IGamePlayerRiftReviewBase, IGamePlayerJiuruCompanion, IGamePlayerJiuruCompanionBase, IGamePlayerULRBox, IGamePlayerULRBoxBase, IGamePlayerFaBaoChallenge, IGamePlayerFaBaoChallengeBase, IGamePlayerEightDiagram, IGamePlayerEightDiagramBase, IGamePlayerAbyssReappear, IGamePlayerAbyssReappearBase, IGamePlayerCloudGallery, IGamePlayerCloudGalleryBase, IGamePlayerFengShen, IGamePlayerFengShenBase, IGamePlayerCrossword, IGamePlayerCrosswordBase, IGamePlayerHotSpring, IGamePlayerHotSpringBase, IGamePlayerSelectWishJewelry, IGamePlayerSelectWishJewelryBase, IGamePlayerGDTribulation, IGamePlayerGDTribulationBase, IGamePlayerRelicBattle, IGamePlayerRelicBattleBase, IGamePlayerCTriditionalStyle, IGamePlayerCTriditionalStyleBase, IGamePlayerBotGame, IGamePlayerBotGameBase, IGamePlayerVote, IGamePlayerVoteBase, IGamePlayerJiuRuPro, IGamePlayerJiuRuProBase, IGamePlayerCelebrityStory, IGamePlayerCelebrityStoryBase, IGamePlayerStorySummary, IGamePlayerStorySummaryBase, IGamePlayerOldWorldClassic, IGamePlayerOldWorldClassicBase, IGamePlayerSimulationGame, IGamePlayerSimulationGameBase, IGamePlayerBase, IGamePlayerBasicCtxBase, IGamePlayerEventDispatcherBase, IGamePlayerWorldMapBase, IGamePlayerCharacterBase, IGamePlayerRiftBase, IGamePlayerBattleBase, IGamePlayerSelectCardBase, IGamePlayerBagBase, IGamePlayerMailBase, IGamePlayerChatBase, IGamePlayerFriendBase, IGamePlayerDelegateMissionBase, IGamePlayerPrestigeBase, IGamePlayerEveryDaySignBase, IGamePlayerArenaBase, IGamePlayerPushBase, IGamePlayerMissionBase, IGamePlayerDataStatisticsBase, IGamePlayerGMCmdBase, IGamePlayerFixedStoreBase, IGamePlayerRandomStoreBase, IGamePlayerFuncOpenBase, IGamePlayerSecretsDailyCopyBase, IGamePlayerSummaryBase, IGamePlayerComposeBase, IGamePlayerTeamBase, IGamePlayerCampsiteBase, IGamePlayerConditionBase, IGamePlayerSurveyBase, IGamePlayerDanmakuBase, IGamePlayerGuildBase, IGamePlayerRankingListBase, IGamePlayerCommentBase, IGamePlayerMountainBase, IGamePlayerCliqueManualBase, IGamePlayerShrineBase, IGamePlayerHalloweenBase, IGamePlayerOperationalActivityBase, IGamePlayerOperationalActivityMakeMoneyBase, IGamePlayerOperationalActivityLionDanceBase, IGamePlayerCompOperationalActiveBaseDecorateHouse, IGamePlayerCompOperationalActiveBasePrayer, IGamePlayerShareBookBase, IGamePlayerClientFuncEntryBase, IGamePlayerCharSimpleInfoBase, IGamePlayerUseItemBase, IGamePlayerResourceBase, IGamePlayerGiftStoreBase, IGamePlayerRechargeStoreBase, IGamePlayerUnrealSeaBase, IGamePlayerFuncLockBase, IGamePlayerMotseTheoryBase, IGamePlayerExchangeStoreBase, IGamePlayerChasmBase, IGamePlayerOldRegionBase, IGamePlayerBuddhaBase, IGamePlayerSoulPlanBase, IGamePlayerActivityCampBase, IGamePlayerShilipoGameBase, IGamePlayerBossChallengeBase, IGamePlayerBattlePassBase, IGamePlayerDiceBase, IGamePlayerClimbTowerBase, IGamePlayerJiuruTowerBase, IGamePlayerPeakArenaBase, IGamePlayerGuildBattleBase, IGamePlayerHomeBase, IGamePlayerHomeFlowerPoolBase, IGamePlayerHomeCookingBase, IGamePlayerHomePlantBase, IGamePlayerHomeTravelBase, IGamePlayerHomeDailyBase, IGamePlayerBaoQingTianBase, IGamePlayerCliqueChallengeBase, IGamePlayerAbysslChallengeBase, IGamePlayerRaffleBase, IGamePlayerSwordCompetitionBase, IGamePlayerJewelryPlanBase, IGamePlayerFaBaoBase, IGamePlayerFaBaoConditionBase, IGamePlayerBasicCtx, IGamePlayerEventDispatcher, IGamePlayerWorldMap, IGamePlayerCharacter, IGamePlayerBag, IGamePlayerUseItem, IGamePlayerGMCmd, IGamePlayerBattle, IGamePlayerRift, IGamePlayerSelectedCard, IGamePlayerMail, IGamePlayerChat, IGamePlayerFriend, IGamePlayerDelegateMission, IGamePlayerPrestige, IGamePlayerEveryDaySign, IGamePlayerArena, IGamePlayerPeakArena, IGamePlayerPush, IGamePlayerMission, IGamePlayerDataStatistics, IGamePlayerFixedStore, IGamePlayerRandomStore, IGamePlayerSecretsDailyCopy, IGamePlayerFuncOpen, IGamePlayerSummary, IGamePlayerCompose, IGamePlayerTeam, IGamePlayerSurvey, IGamePlayerCampsite, IGamePlayerRedPoint, IGamePlayerRedPointBase, IGamePlayerDanmaku, IGamePlayerGuild, IGamePlayerRankingList, IGamePlayerComment, IGamePlayerCliqueManual, IGamePlayerMountain, IGamePlayerShrine, IGamePlayerHalloween, IGamePlayerOperationalActivity, IGamePlayerShareBook, IGamePlayerClientFuncEntry, IGamePlayerCharSimpleInfo, IGamePlayerResource, IGamePlayerGiftStore, IGamePlayerRechargeStore, IGamePlayerUnrealSea, IGamePlayerFuncLock, IGamePlayerMotseTheory, IGamePlayerExchangeStore, IGamePlayerChasm, IGamePlayerOldRegion, IGamePlayerBuddha, IGamePlayerSoulPlan, IGamePlayerActivityCamp, IGamePlayerShilipoGame, IGamePlayerBossChallenge, IGamePlayerBattlePass, IGamePlayerDice, IGamePlayerClimbTower, IGamePlayerJiuruTower, IGamePlayerGuildBattle, IGamePlayerHome, IGamePlayerCliqueChallenge, IGamePlayerAbysslChallenge, IGamePlayerRaffle, IGamePlayerSwordCompetition, IGamePlayerJewelryPlan, IGamePlayerFaBao, IGamePlayerSixXuanXu, IGamePlayerSixXuanXuBase, IGamePlayerTaiWuXiShuai, IGamePlayerTaiWuXiShuaiBase, IGamePlayerEnv, IGamePlayerEnvBase
 {
-	private GamePlayerCompBasicCtx _0024vgb;
+	private GamePlayerCompBasicCtx _0024SGb;
 
-	private GamePlayerCompEventDispatcher _0024Vgb;
+	private GamePlayerCompEventDispatcher _0024tGb;
 
-	private GamePlayerCompWorldMap _0024wgb;
+	private GamePlayerCompWorldMap _0024TGb;
 
-	private GamePlayerCompEventPipe _0024Wgb;
+	private GamePlayerCompEventPipe _0024uGb;
 
-	private GamePlayerCompCharacter _0024xgb;
+	private GamePlayerCompCharacter _0024UGb;
 
-	private GamePlayerCompBag _0024Xgb;
+	private GamePlayerCompBag _0024vGb;
 
-	private GamePlayerCompUseItem _0024ygb;
+	private GamePlayerCompUseItem _0024VGb;
 
-	private GamePlayerCompGMCmd _0024Ygb;
+	private GamePlayerCompGMCmd _0024wGb;
 
-	private GamePlayerCompBattle _0024zgb;
+	private GamePlayerCompBattle _0024WGb;
 
-	private GamePlayerCompRift _0024Zgb;
+	private GamePlayerCompRift _0024xGb;
 
-	private GamePlayerCompSelectCard _0024aGb;
+	private GamePlayerCompSelectCard _0024XGb;
 
-	private GamePlayerCompMail _0024AGb;
+	private GamePlayerCompMail _0024yGb;
 
-	private GamePlayerCompChat _0024bGb;
+	private GamePlayerCompChat _0024YGb;
 
-	private GamePlayerCompFriend _0024BGb;
+	private GamePlayerCompFriend _0024zGb;
 
-	private GamePlayerCompDelegateMission _0024cGb;
+	private GamePlayerCompDelegateMission _0024ZGb;
 
-	private GamePlayerCompPrestige _0024CGb;
+	private GamePlayerCompPrestige _0024ahb;
 
-	private GamePlayerCompEveryDaySign _0024dGb;
+	private GamePlayerCompEveryDaySign _0024Ahb;
 
-	private GamePlayerCompArena _0024DGb;
+	private GamePlayerCompArena _0024bhb;
 
-	private GamePlayerCompPeakArena _0024eGb;
+	private GamePlayerCompPeakArena _0024Bhb;
 
-	private GamePlayerCompPush _0024EGb;
+	private GamePlayerCompPush _0024chb;
 
-	private GamePlayerCompMission _0024fGb;
+	private GamePlayerCompMission _0024Chb;
 
-	private GamePlayerCompDataStatistics _0024FGb;
+	private GamePlayerCompDataStatistics _0024dhb;
 
-	private IGamePlayerCompFixedStore _0024gGb;
+	private IGamePlayerCompFixedStore _0024Dhb;
 
-	private IGamePlayerCompRandomStore _0024GGb;
+	private IGamePlayerCompRandomStore _0024ehb;
 
-	private IGamePlayerCompSecretsDailyCopy _0024hGb;
+	private IGamePlayerCompSecretsDailyCopy _0024Ehb;
 
-	private IGamePlayerCompCompose _0024HGb;
+	private IGamePlayerCompCompose _0024fhb;
 
-	private IGamePlayerCompFuncOpen _0024iGb;
+	private IGamePlayerCompFuncOpen _0024Fhb;
 
-	private IGamePlayerCompSummary _0024IGb;
+	private IGamePlayerCompSummary _0024ghb;
 
-	private IGamePlayerCompTeam _0024jGb;
+	private IGamePlayerCompTeam _0024Ghb;
 
-	private IGamePlayerCompSurvey _0024JGb;
+	private IGamePlayerCompSurvey _0024hhb;
 
-	private IGamePlayerCompCampsite _0024kGb;
+	private IGamePlayerCompCampsite _0024Hhb;
 
-	private IGamePlayerCompCondition _0024KGb;
+	private IGamePlayerCompCondition _0024ihb;
 
-	private IGamePlayerRedPoint _0024lGb;
+	private IGamePlayerRedPoint _0024Ihb;
 
-	private IGamePlayerCompDanmaku _0024LGb;
+	private IGamePlayerCompDanmaku _0024jhb;
 
-	private IGamePlayerCompGuild _0024mGb;
+	private IGamePlayerCompGuild _0024Jhb;
 
-	private IGamePlayerCompRankingList _0024MGb;
+	private IGamePlayerCompRankingList _0024khb;
 
-	private IGamePlayerCompComment _0024nGb;
+	private IGamePlayerCompComment _0024Khb;
 
-	private IGamePlayerCliqueManual _0024NGb;
+	private IGamePlayerCliqueManual _0024lhb;
 
-	private IGamePlayerCompMountain _0024oGb;
+	private IGamePlayerCompMountain _0024Lhb;
 
-	private IGamePlayerCompShrine _0024OGb;
+	private IGamePlayerCompShrine _0024mhb;
 
-	private IGamePlayerCompHalloween _0024pGb;
+	private IGamePlayerCompHalloween _0024Mhb;
 
-	private IGamePlayerCompOperationalActivity _0024PGb;
+	private IGamePlayerCompOperationalActivity _0024nhb;
 
-	private IGamePlayerCompShareBook _0024qGb;
+	private IGamePlayerCompShareBook _0024Nhb;
 
-	private IGamePlayerCompMessageNotification _0024QGb;
+	private IGamePlayerCompMessageNotification _0024ohb;
 
-	private IGamePlayerCompClientFuncEntry _0024rGb;
+	private IGamePlayerCompClientFuncEntry _0024Ohb;
 
-	private IGamePlayerCompCharSimpleInfo _0024RGb;
+	private IGamePlayerCompCharSimpleInfo _0024phb;
 
-	private IGamePlayerCompResource _0024sGb;
+	private IGamePlayerCompResource _0024Phb;
 
-	private IGamePlayerCompGiftStore _0024SGb;
+	private IGamePlayerCompGiftStore _0024qhb;
 
-	private IGamePlayerCompRechargeStore _0024tGb;
+	private IGamePlayerCompRechargeStore _0024Qhb;
 
-	private IGamePlayerCompUnrealSea _0024TGb;
+	private IGamePlayerCompUnrealSea _0024rhb;
 
-	private IGamePlayerCompFuncLock _0024uGb;
+	private IGamePlayerCompFuncLock _0024Rhb;
 
-	private IGamePlayerCompMotseTheory _0024UGb;
+	private IGamePlayerCompMotseTheory _0024shb;
 
-	private IGamePlayerCompExchangeStore _0024vGb;
+	private IGamePlayerCompExchangeStore _0024Shb;
 
-	private IGamePlayerCompChasm _0024VGb;
+	private IGamePlayerCompChasm _0024thb;
 
-	private IGamePlayerCompOldRegion _0024wGb;
+	private IGamePlayerCompOldRegion _0024Thb;
 
-	private IGamePlayerCompBuddha _0024WGb;
+	private IGamePlayerCompBuddha _0024uhb;
 
-	private IGamePlayerCompSoulPlan _0024xGb;
+	private IGamePlayerCompSoulPlan _0024Uhb;
 
-	private IGamePlayerCompActivityCamp _0024XGb;
+	private IGamePlayerCompActivityCamp _0024vhb;
 
-	private IGamePlayerCompShilipoGame _0024yGb;
+	private IGamePlayerCompShilipoGame _0024Vhb;
 
-	private IGamePlayerCompBossChallenge _0024YGb;
+	private IGamePlayerCompBossChallenge _0024whb;
 
-	private IGamePlayerCompBattlePass _0024zGb;
+	private IGamePlayerCompBattlePass _0024Whb;
 
-	private IGamePlayerCompDice _0024ZGb;
+	private IGamePlayerCompDice _0024xhb;
 
-	private IGamePlayerClimbTower _0024ahb;
+	private IGamePlayerClimbTower _0024Xhb;
 
-	private IGamePlayerJiuruTower _0024Ahb;
+	private IGamePlayerJiuruTower _0024yhb;
 
-	private IGamePlayerCompFund _0024bhb;
+	private IGamePlayerCompFund _0024Yhb;
 
-	private IGamePlayerGuildBattle _0024Bhb;
+	private IGamePlayerGuildBattle _0024zhb;
 
-	private IGamePlayerCompHome _0024chb;
+	private IGamePlayerCompHome _0024Zhb;
 
-	private IGamePlayerCompBaoQingTian _0024Chb;
+	private IGamePlayerCompBaoQingTian _0024aHb;
 
-	private IGamePlayerCompBossChallengeEx _0024dhb;
+	private IGamePlayerCompBossChallengeEx _0024AHb;
 
-	private IGamePlayerCompCliqueChallenge _0024Dhb;
+	private IGamePlayerCompCliqueChallenge _0024bHb;
 
-	private IGamePlayerCompAbysslChallenge _0024ehb;
+	private IGamePlayerCompAbysslChallenge _0024BHb;
 
-	private IGamePlayerCompRaffle _0024Ehb;
+	private IGamePlayerCompRaffle _0024cHb;
 
-	private IGamePlayerCompSwordCompetition _0024fhb;
+	private IGamePlayerCompSwordCompetition _0024CHb;
 
-	private IGamePlayerCompJewelryPlan _0024Fhb;
+	private IGamePlayerCompJewelryPlan _0024dHb;
 
-	private IGamePlayerCompTianDiZhanJi _0024ghb;
+	private IGamePlayerCompTianDiZhanJi _0024DHb;
 
-	private IGamePlayerCompTianDiJourney _0024Ghb;
+	private IGamePlayerCompTianDiJourney _0024eHb;
 
-	private IGamePlayerCompTearlessGate _0024hhb;
+	private IGamePlayerCompTearlessGate _0024EHb;
 
-	private IGamePlayerCompDunHuangMural _0024Hhb;
+	private IGamePlayerCompDunHuangMural _0024fHb;
 
-	private IGamePlayerCompFish _0024ihb;
+	private IGamePlayerCompFish _0024FHb;
 
-	private IGamePlayerCompFaBao _0024Ihb;
+	private IGamePlayerCompFaBao _0024gHb;
 
-	private IGamePlayerCompYunShan _0024jhb;
+	private IGamePlayerCompYunShan _0024GHb;
 
-	private IGamePlayerCompBackFlow _0024Jhb;
+	private IGamePlayerCompBackFlow _0024hHb;
 
-	private IGamePlayerCompProgressReward _0024khb;
+	private IGamePlayerCompProgressReward _0024HHb;
 
-	private IGamePlayerCompCustomizedCharacter _0024Khb;
+	private IGamePlayerCompCustomizedCharacter _0024iHb;
 
-	private IGamePlayerCompSelfBuildSect _0024lhb;
+	private IGamePlayerCompSelfBuildSect _0024IHb;
 
-	private IGamePlayerCompPreviewLevel _0024Lhb;
+	private IGamePlayerCompPreviewLevel _0024jHb;
 
-	private IGamePlayerCompSouShen _0024mhb;
+	private IGamePlayerCompSouShen _0024JHb;
 
-	private IGamePlayerCompAppoint _0024Mhb;
+	private IGamePlayerCompAppoint _0024kHb;
 
-	private IGamePlayerCompXiyou _0024nhb;
+	private IGamePlayerCompXiyou _0024KHb;
 
-	private IGamePlayerCompEquipSeparator _0024Nhb;
+	private IGamePlayerCompEquipSeparator _0024lHb;
 
-	private IGamePlayerCompStarShift _0024ohb;
+	private IGamePlayerCompStarShift _0024LHb;
 
-	private IGamePlayerCompRiftReview _0024Ohb;
+	private IGamePlayerCompRiftReview _0024mHb;
 
-	private IGamePlayerCompJiuruCompanion _0024phb;
+	private IGamePlayerCompJiuruCompanion _0024MHb;
 
-	private IGamePlayerCompWuDaoCup _0024Phb;
+	private IGamePlayerCompWuDaoCup _0024nHb;
 
-	private IGamePlayerCompULRBox _0024Qhb;
+	private IGamePlayerCompULRBox _0024oHb;
 
-	private IGamePlayerCompFaBaoChallenge _0024rhb;
+	private IGamePlayerCompFaBaoChallenge _0024OHb;
 
-	private IGamePlayerCompEightDiagram _0024Rhb;
+	private IGamePlayerCompEightDiagram _0024pHb;
 
-	private IGamePlayerCompAbyssReappear _0024shb;
+	private IGamePlayerCompAbyssReappear _0024PHb;
 
-	private IGamePlayerCompCloudGallery _0024Shb;
+	private IGamePlayerCompCloudGallery _0024qHb;
 
-	private IGamePlayerCompFengShen _0024thb;
+	private IGamePlayerCompFengShen _0024QHb;
 
-	private IGamePlayerCompCrossword _0024Thb;
+	private IGamePlayerCompCrossword _0024rHb;
 
-	private IGamePlayerCompHotSpring _0024uhb;
+	private IGamePlayerCompHotSpring _0024RHb;
 
-	private IGamePlayerCompSelectWishJewelry _0024Uhb;
+	private IGamePlayerCompSelectWishJewelry _0024sHb;
 
-	private IGamePlayerCompGDTribulation _0024vhb;
+	private IGamePlayerCompGDTribulation _0024SHb;
 
-	private IGamePlayerCompRelicBattle _0024Vhb;
+	private IGamePlayerCompRelicBattle _0024tHb;
 
-	private IGamePlayerCompCTriditionalStyle _0024whb;
+	private IGamePlayerCompCTriditionalStyle _0024THb;
 
-	private IGamePlayerCompBotGame _0024Whb;
+	private IGamePlayerCompBotGame _0024uHb;
 
-	private IGamePlayerCompVote _0024xhb;
+	private IGamePlayerCompVote _0024UHb;
 
-	private IGamePlayerCompJiuRuPro _0024Xhb;
+	private IGamePlayerCompJiuRuPro _0024vHb;
 
-	private IGamePlayerCompCelebrityStory _0024yhb;
+	private IGamePlayerCompCelebrityStory _0024VHb;
 
-	private IGamePlayerCompStorySummary _0024Yhb;
+	private IGamePlayerCompStorySummary _0024wHb;
 
-	private IGamePlayerCompOldWorldClassic _0024zhb;
+	private IGamePlayerCompOldWorldClassic _0024WHb;
 
-	private IGamePlayerCompSimulationGame _0024Zhb;
+	private IGamePlayerCompSimulationGame _0024xHb;
 
-	private IGamePlayerCompSixXuanXu _0024aHb;
+	private IGamePlayerCompSixXuanXu _0024XHb;
 
-	private IGamePlayerCompTaiWuXiShuai _0024AHb;
+	private IGamePlayerCompTaiWuXiShuai _0024yHb;
 
-	private DateTime _0024bHb;
+	private DateTime _0024YHb;
 
-	public List<ArenaTopRankUserSummary> ArenaTopRankPlayers => _0024DGb.ArenaTopRankPlayers;
+	private IGamePlayerCompMajorBattleField _0024zHb;
 
-	public GamePlayer(IDataContainerProvider _1, IGamePlayerContextEnv _1)
-		: base(_1, _1)
+	public List<ArenaTopRankUserSummary> ArenaTopRankPlayers => _0024bhb.ArenaTopRankPlayers;
+
+	public GamePlayer(IDataContainerProvider p1, IGamePlayerContextEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected override void _0024zfD()
+	protected override void _0024bGD()
 	{
-		_0024Xgb = _0024bXB<GamePlayerCompBag>();
-		_0024Wgb = _0024bXB<GamePlayerCompEventPipe>();
-		_0024vgb = _0024bXB<GamePlayerCompBasicCtx>();
-		_0024Vgb = _0024bXB<GamePlayerCompEventDispatcher>();
-		_0024wgb = _0024bXB<GamePlayerCompWorldMap>();
-		_0024xgb = _0024bXB<GamePlayerCompCharacter>();
-		_0024ygb = _0024bXB<GamePlayerCompUseItem>();
-		_0024Ygb = _0024bXB<GamePlayerCompGMCmd>();
-		_0024zgb = _0024bXB<GamePlayerCompBattle>();
-		_0024Zgb = _0024bXB<GamePlayerCompRift>();
-		_0024aGb = _0024bXB<GamePlayerCompSelectCard>();
-		_0024AGb = _0024bXB<GamePlayerCompMail>();
-		_0024bGb = _0024bXB<GamePlayerCompChat>();
-		_0024BGb = _0024bXB<GamePlayerCompFriend>();
-		_0024cGb = _0024bXB<GamePlayerCompDelegateMission>();
-		_0024CGb = _0024bXB<GamePlayerCompPrestige>();
-		_0024dGb = _0024bXB<GamePlayerCompEveryDaySign>();
-		_0024EGb = _0024bXB<GamePlayerCompPush>();
-		_0024DGb = _0024bXB<GamePlayerCompArena>();
-		_0024eGb = _0024bXB<GamePlayerCompPeakArena>();
-		_0024fGb = _0024bXB<GamePlayerCompMission>();
-		_0024FGb = _0024bXB<GamePlayerCompDataStatistics>();
-		_0024gGb = _0024bXB<GamePlayerCompFixedStore>();
-		_0024GGb = _0024bXB<GamePlayerCompRandomStore>();
-		_0024hGb = _0024bXB<GamePlayerCompSecretsDailyCopy>();
-		_0024HGb = _0024bXB<GamePlayerCompCompose>();
-		_0024iGb = _0024bXB<GamePlayerCompFuncOpen>();
-		_0024IGb = _0024bXB<GamePlayerCompSummary>();
-		_0024jGb = _0024bXB<GamePlayerCompTeam>();
-		_0024JGb = _0024bXB<GamePlayerCompSurvey>();
-		_0024KGb = _0024bXB<GamePlayerCompCondition>();
-		_0024kGb = _0024bXB<GamePlayerCompCampsite>();
-		_0024lGb = _0024bXB<GamePlayerCompRedPoint>();
-		_0024LGb = _0024bXB<GamePlayerCompDanmaku>();
-		_0024mGb = _0024bXB<GamePlayerCompGuild>();
-		_0024MGb = _0024bXB<GamePlayerCompRankingList>();
-		_0024nGb = _0024bXB<GamePlayerCompComment>();
-		_0024NGb = _0024bXB<GamePlayerCompCliqueManual>();
-		_0024oGb = _0024bXB<GamePlayerCompMountain>();
-		_0024OGb = _0024bXB<GamePlayerCompShrine>();
-		_0024pGb = _0024bXB<GamePlayerCompHalloween>();
-		_0024PGb = _0024bXB<GamePlayerCompOperationalActivity>();
-		_0024qGb = _0024bXB<GamePlayerCompShareBook>();
-		_0024QGb = _0024bXB<GamePlayerCompMessageNotification>();
-		_0024rGb = _0024bXB<GamePlayerCompClientFuncEntry>();
-		_0024RGb = _0024bXB<GamePlayerCompCharSimpleInfo>();
-		_0024sGb = _0024bXB<GamePlayerCompResource>();
-		_0024SGb = _0024bXB<GamePlayerCompGiftStore>();
-		_0024tGb = _0024bXB<GamePlayerCompRechargeStore>();
-		_0024khb = _0024bXB<GamePlayerCompProgressReward>();
-		_0024TGb = _0024bXB<GamePlayerCompUnrealSea>();
-		_0024uGb = _0024bXB<GamePlayerCompFuncLock>();
-		_0024UGb = _0024bXB<GamePlayerCompMotseTheory>();
-		_0024vGb = _0024bXB<GamePlayerCompExchangeStore>();
-		_0024VGb = _0024bXB<GamePlayerCompChasm>();
-		_0024wGb = _0024bXB<GamePlayerCompOldRegion>();
-		_0024WGb = _0024bXB<GamePlayerCompBuddha>();
-		_0024xGb = _0024bXB<GamePlayerCompSoulPlan>();
-		_0024XGb = _0024bXB<GamePlayerCompActivityCamp>();
-		_0024yGb = _0024bXB<GamePlayerCompShilipoGame>();
-		_0024YGb = _0024bXB<GamePlayerCompBossChallenge>();
-		_0024zGb = _0024bXB<GamePlayerCompBattlePass>();
-		_0024ZGb = _0024bXB<GamePlayerCompDice>();
-		_0024ahb = _0024bXB<GamePlayerCompClimbTower>();
-		_0024Ahb = _0024bXB<GamePlayerCompJiuruTower>();
-		_0024bhb = _0024bXB<GamePlayerCompFund>();
-		_0024Bhb = _0024bXB<GamePlayerCompGuildBattle>();
-		_0024chb = _0024bXB<GamePlayerCompHome>();
-		_0024Chb = _0024bXB<GamePlayerCompBaoQingTian>();
-		_0024dhb = _0024bXB<GamePlayerCompBossChallengeEx>();
-		_0024Dhb = _0024bXB<GamePlayerCompCliqueChallenge>();
-		_0024ehb = _0024bXB<GamePlayerCompAbysslChallenge>();
-		_0024Ehb = _0024bXB<GamePlayerCompRaffle>();
-		_0024fhb = _0024bXB<GamePlayerCompSwordCompetition>();
-		_0024Fhb = _0024bXB<GamePlayerCompJewelryPlan>();
-		_0024ghb = _0024bXB<GamePlayerCompTianDiZhanJi>();
-		_0024Ghb = _0024bXB<GamePlayerCompTianDiJourney>();
-		_0024hhb = _0024bXB<GamePlayerCompTearlessGate>();
-		_0024Hhb = _0024bXB<GamePlayerCompDunHuangMural>();
-		_0024ihb = _0024bXB<GamePlayerCompFish>();
-		_0024Ihb = _0024bXB<GamePlayerCompFaBao>();
-		_0024jhb = _0024bXB<GamePlayerCompYunShan>();
-		_0024Jhb = _0024bXB<GamePlayerCompBackFlow>();
-		_0024Khb = _0024bXB<GamePlayerCompCustomizedCharacter>();
-		_0024lhb = _0024bXB<GamePlayerCompSelfBuildSect>();
-		_0024Lhb = _0024bXB<GamePlayerCompPreviewLevel>();
-		_0024mhb = _0024bXB<GamePlayerCompSouShen>();
-		_0024Mhb = _0024bXB<GamePlayerCompAppoint>();
-		_0024nhb = _0024bXB<GamePlayerCompXiyou>();
-		_0024Nhb = _0024bXB<GamePlayerCompEquipSeparator>();
-		_0024ohb = _0024bXB<GamePlayerCompStarShift>();
-		_0024Ohb = _0024bXB<GamePlayerCompRiftReview>();
-		_0024phb = _0024bXB<GamePlayerCompJiuruCompanion>();
-		_0024Phb = _0024bXB<GamePlayerCompWuDaoCup>();
-		_0024Qhb = _0024bXB<GamePlayerCompULRBox>();
-		_0024rhb = _0024bXB<GamePlayerCompFaBaoChallenge>();
-		_0024Rhb = _0024bXB<GamePlayerCompEightDiagram>();
-		_0024shb = _0024bXB<GamePlayerCompAbyssReappear>();
-		_0024Shb = _0024bXB<GamePlayerCompCloudGallery>();
-		_0024thb = _0024bXB<GamePlayerCompFengShen>();
-		_0024Thb = _0024bXB<GamePlayerCompCrossword>();
-		_0024uhb = _0024bXB<GamePlayerCompHotSpring>();
-		_0024Uhb = _0024bXB<GamePlayerCompSelectWishJewelry>();
-		_0024vhb = _0024bXB<GamePlayerCompGDTribulation>();
-		_0024Vhb = _0024bXB<GamePlayerCompRelicBattle>();
-		_0024whb = _0024bXB<GamePlayerCompCTriditionalStyle>();
-		_0024Whb = _0024bXB<GamePlayerCompBotGame>();
-		_0024xhb = _0024bXB<GamePlayerCompVote>();
-		_0024Xhb = _0024bXB<GamePlayerCompJiuRuPro>();
-		_0024yhb = _0024bXB<GamePlayerCompCelebrityStory>();
-		_0024Yhb = _0024bXB<GamePlayerCompStorySummary>();
-		_0024zhb = _0024bXB<GamePlayerCompOldWorldClassic>();
-		_0024Zhb = _0024bXB<GamePlayerCompSimulationGame>();
-		_0024aHb = _0024bXB<GamePlayerCompSixXuanXu>();
-		_0024AHb = _0024bXB<GamePlayerCompTaiWuXiShuai>();
+		_0024vGb = _0024MyB<GamePlayerCompBag>();
+		_0024uGb = _0024MyB<GamePlayerCompEventPipe>();
+		_0024SGb = _0024MyB<GamePlayerCompBasicCtx>();
+		_0024tGb = _0024MyB<GamePlayerCompEventDispatcher>();
+		_0024TGb = _0024MyB<GamePlayerCompWorldMap>();
+		_0024UGb = _0024MyB<GamePlayerCompCharacter>();
+		_0024VGb = _0024MyB<GamePlayerCompUseItem>();
+		_0024wGb = _0024MyB<GamePlayerCompGMCmd>();
+		_0024WGb = _0024MyB<GamePlayerCompBattle>();
+		_0024xGb = _0024MyB<GamePlayerCompRift>();
+		_0024XGb = _0024MyB<GamePlayerCompSelectCard>();
+		_0024yGb = _0024MyB<GamePlayerCompMail>();
+		_0024YGb = _0024MyB<GamePlayerCompChat>();
+		_0024zGb = _0024MyB<GamePlayerCompFriend>();
+		_0024ZGb = _0024MyB<GamePlayerCompDelegateMission>();
+		_0024ahb = _0024MyB<GamePlayerCompPrestige>();
+		_0024Ahb = _0024MyB<GamePlayerCompEveryDaySign>();
+		_0024chb = _0024MyB<GamePlayerCompPush>();
+		_0024bhb = _0024MyB<GamePlayerCompArena>();
+		_0024Bhb = _0024MyB<GamePlayerCompPeakArena>();
+		_0024Chb = _0024MyB<GamePlayerCompMission>();
+		_0024dhb = _0024MyB<GamePlayerCompDataStatistics>();
+		_0024Dhb = _0024MyB<GamePlayerCompFixedStore>();
+		_0024ehb = _0024MyB<GamePlayerCompRandomStore>();
+		_0024Ehb = _0024MyB<GamePlayerCompSecretsDailyCopy>();
+		_0024fhb = _0024MyB<GamePlayerCompCompose>();
+		_0024Fhb = _0024MyB<GamePlayerCompFuncOpen>();
+		_0024ghb = _0024MyB<GamePlayerCompSummary>();
+		_0024Ghb = _0024MyB<GamePlayerCompTeam>();
+		_0024hhb = _0024MyB<GamePlayerCompSurvey>();
+		_0024ihb = _0024MyB<GamePlayerCompCondition>();
+		_0024Hhb = _0024MyB<GamePlayerCompCampsite>();
+		_0024Ihb = _0024MyB<GamePlayerCompRedPoint>();
+		_0024jhb = _0024MyB<GamePlayerCompDanmaku>();
+		_0024Jhb = _0024MyB<GamePlayerCompGuild>();
+		_0024khb = _0024MyB<GamePlayerCompRankingList>();
+		_0024Khb = _0024MyB<GamePlayerCompComment>();
+		_0024lhb = _0024MyB<GamePlayerCompCliqueManual>();
+		_0024Lhb = _0024MyB<GamePlayerCompMountain>();
+		_0024mhb = _0024MyB<GamePlayerCompShrine>();
+		_0024Mhb = _0024MyB<GamePlayerCompHalloween>();
+		_0024nhb = _0024MyB<GamePlayerCompOperationalActivity>();
+		_0024Nhb = _0024MyB<GamePlayerCompShareBook>();
+		_0024ohb = _0024MyB<GamePlayerCompMessageNotification>();
+		_0024Ohb = _0024MyB<GamePlayerCompClientFuncEntry>();
+		_0024phb = _0024MyB<GamePlayerCompCharSimpleInfo>();
+		_0024Phb = _0024MyB<GamePlayerCompResource>();
+		_0024qhb = _0024MyB<GamePlayerCompGiftStore>();
+		_0024Qhb = _0024MyB<GamePlayerCompRechargeStore>();
+		_0024HHb = _0024MyB<GamePlayerCompProgressReward>();
+		_0024rhb = _0024MyB<GamePlayerCompUnrealSea>();
+		_0024Rhb = _0024MyB<GamePlayerCompFuncLock>();
+		_0024shb = _0024MyB<GamePlayerCompMotseTheory>();
+		_0024Shb = _0024MyB<GamePlayerCompExchangeStore>();
+		_0024thb = _0024MyB<GamePlayerCompChasm>();
+		_0024Thb = _0024MyB<GamePlayerCompOldRegion>();
+		_0024uhb = _0024MyB<GamePlayerCompBuddha>();
+		_0024Uhb = _0024MyB<GamePlayerCompSoulPlan>();
+		_0024vhb = _0024MyB<GamePlayerCompActivityCamp>();
+		_0024Vhb = _0024MyB<GamePlayerCompShilipoGame>();
+		_0024whb = _0024MyB<GamePlayerCompBossChallenge>();
+		_0024Whb = _0024MyB<GamePlayerCompBattlePass>();
+		_0024xhb = _0024MyB<GamePlayerCompDice>();
+		_0024Xhb = _0024MyB<GamePlayerCompClimbTower>();
+		_0024yhb = _0024MyB<GamePlayerCompJiuruTower>();
+		_0024Yhb = _0024MyB<GamePlayerCompFund>();
+		_0024zhb = _0024MyB<GamePlayerCompGuildBattle>();
+		_0024Zhb = _0024MyB<GamePlayerCompHome>();
+		_0024aHb = _0024MyB<GamePlayerCompBaoQingTian>();
+		_0024AHb = _0024MyB<GamePlayerCompBossChallengeEx>();
+		_0024bHb = _0024MyB<GamePlayerCompCliqueChallenge>();
+		_0024BHb = _0024MyB<GamePlayerCompAbysslChallenge>();
+		_0024cHb = _0024MyB<GamePlayerCompRaffle>();
+		_0024CHb = _0024MyB<GamePlayerCompSwordCompetition>();
+		_0024dHb = _0024MyB<GamePlayerCompJewelryPlan>();
+		_0024DHb = _0024MyB<GamePlayerCompTianDiZhanJi>();
+		_0024eHb = _0024MyB<GamePlayerCompTianDiJourney>();
+		_0024EHb = _0024MyB<GamePlayerCompTearlessGate>();
+		_0024fHb = _0024MyB<GamePlayerCompDunHuangMural>();
+		_0024FHb = _0024MyB<GamePlayerCompFish>();
+		_0024gHb = _0024MyB<GamePlayerCompFaBao>();
+		_0024GHb = _0024MyB<GamePlayerCompYunShan>();
+		_0024hHb = _0024MyB<GamePlayerCompBackFlow>();
+		_0024iHb = _0024MyB<GamePlayerCompCustomizedCharacter>();
+		_0024IHb = _0024MyB<GamePlayerCompSelfBuildSect>();
+		_0024jHb = _0024MyB<GamePlayerCompPreviewLevel>();
+		_0024JHb = _0024MyB<GamePlayerCompSouShen>();
+		_0024kHb = _0024MyB<GamePlayerCompAppoint>();
+		_0024KHb = _0024MyB<GamePlayerCompXiyou>();
+		_0024lHb = _0024MyB<GamePlayerCompEquipSeparator>();
+		_0024LHb = _0024MyB<GamePlayerCompStarShift>();
+		_0024mHb = _0024MyB<GamePlayerCompRiftReview>();
+		_0024MHb = _0024MyB<GamePlayerCompJiuruCompanion>();
+		_0024nHb = _0024MyB<GamePlayerCompWuDaoCup>();
+		_0024oHb = _0024MyB<GamePlayerCompULRBox>();
+		_0024OHb = _0024MyB<GamePlayerCompFaBaoChallenge>();
+		_0024pHb = _0024MyB<GamePlayerCompEightDiagram>();
+		_0024PHb = _0024MyB<GamePlayerCompAbyssReappear>();
+		_0024qHb = _0024MyB<GamePlayerCompCloudGallery>();
+		_0024QHb = _0024MyB<GamePlayerCompFengShen>();
+		_0024rHb = _0024MyB<GamePlayerCompCrossword>();
+		_0024RHb = _0024MyB<GamePlayerCompHotSpring>();
+		_0024sHb = _0024MyB<GamePlayerCompSelectWishJewelry>();
+		_0024SHb = _0024MyB<GamePlayerCompGDTribulation>();
+		_0024tHb = _0024MyB<GamePlayerCompRelicBattle>();
+		_0024THb = _0024MyB<GamePlayerCompCTriditionalStyle>();
+		_0024uHb = _0024MyB<GamePlayerCompBotGame>();
+		_0024UHb = _0024MyB<GamePlayerCompVote>();
+		_0024vHb = _0024MyB<GamePlayerCompJiuRuPro>();
+		_0024VHb = _0024MyB<GamePlayerCompCelebrityStory>();
+		_0024wHb = _0024MyB<GamePlayerCompStorySummary>();
+		_0024WHb = _0024MyB<GamePlayerCompOldWorldClassic>();
+		_0024xHb = _0024MyB<GamePlayerCompSimulationGame>();
+		_0024XHb = _0024MyB<GamePlayerCompSixXuanXu>();
+		_0024zHb = _0024MyB<GamePlayerCompMajorBattleField>();
+		_0024yHb = _0024MyB<GamePlayerCompTaiWuXiShuai>();
 	}
 
-	protected override void _0024ZfD()
+	protected override void _0024BGD()
 	{
-		base._0024ZfD();
-		_0024bHb = _0024NTd();
+		base._0024BGD();
+		_0024YHb = _0024PUd();
 	}
 
-	public void _0024VkB(uint _1)
+	public void _0024elB(uint p1)
 	{
-		if (!(_0024NTd() >= _0024bHb))
+		if (!(_0024PUd() >= _0024YHb))
 		{
 			return;
 		}
 		int num = 5000;
 		foreach (IGamePlayerComp comp in m_comps)
 		{
-			comp._0024DUd((uint)num);
+			comp._0024FVd((uint)num);
 		}
-		_0024bHb = _0024bHb.AddMilliseconds(num);
+		_0024YHb = _0024YHb.AddMilliseconds(num);
 	}
 
-	public int _0024wkB()
+	public int _0024ElB()
 	{
-		return _0024vgb._0024uiD();
+		return _0024SGb._0024wjD();
 	}
 
-	public int _0024WkB()
+	public int _0024flB()
 	{
-		return _0024vgb._0024viD();
+		return _0024SGb._0024xjD();
 	}
 
-	public void _0024lTd(string _1, bool _1)
+	public void _0024nUd(string p1, bool p2)
 	{
-		((IGamePlayerBasicCtx)_0024vgb)._0024lTd(_1, _1);
+		((IGamePlayerBasicCtx)_0024SGb)._0024nUd(p1, p2);
 	}
 
-	public void _0024LTd(int _1)
+	public void _0024NUd(int p1)
 	{
-		((IGamePlayerBasicCtx)_0024vgb)._0024LTd(_1);
+		((IGamePlayerBasicCtx)_0024SGb)._0024NUd(p1);
 	}
 
-	public void _0024mTd(int _1, int _1, DateTime _1, bool _1)
+	public void _0024oUd(int p1, int p2, DateTime p3, bool p4)
 	{
-		_0024vgb._0024mTd(_1, _1, _1, _1);
+		_0024SGb._0024oUd(p1, p2, p3, p4);
 	}
 
-	public void _0024MTd(CurrencyType _1, long _1)
+	public void _0024OUd(CurrencyType p1, long p2)
 	{
-		_0024vgb._0024MTd(_1, _1);
+		_0024SGb._0024OUd(p1, p2);
 	}
 
-	public WayPointInfo _0024jDD()
+	public WayPointInfo _0024lED()
 	{
-		return _0024wgb._0024jDD();
+		return _0024TGb._0024lED();
 	}
 
-	public WayPointInfo _0024JDD(int _1)
+	public WayPointInfo _0024LED(int p1)
 	{
-		return _0024wgb._0024JDD(_1);
+		return _0024TGb._0024LED(p1);
 	}
 
-	public int _0024kDD()
+	public int _0024mED()
 	{
-		return _0024wgb._0024kDD();
+		return _0024TGb._0024mED();
 	}
 
-	public int _0024KDD()
+	public int _0024MED()
 	{
-		return _0024wgb._0024KDD();
+		return _0024TGb._0024MED();
 	}
 
-	public int _0024lDD(int _1)
+	public int _0024nED(int p1)
 	{
-		return _0024wgb._0024lDD(_1);
+		return _0024TGb._0024nED(p1);
 	}
 
-	public int _0024LDD()
+	public int _0024NED()
 	{
-		return _0024wgb._0024LDD();
+		return _0024TGb._0024NED();
 	}
 
-	public int _0024mDD(int _1)
+	public int _0024oED(int p1)
 	{
-		return _0024wgb._0024mDD(_1);
+		return _0024TGb._0024oED(p1);
 	}
 
-	public void _0024MDD(ref int _1)
+	public void _0024OED(ref int p1)
 	{
-		_0024wgb._0024MDD(ref _1);
+		_0024TGb._0024OED(ref p1);
 	}
 
-	public void _0024nDD(int _1, int _1, int _1)
+	public void _0024pED(int p1, int p2, int p3)
 	{
-		_0024wgb._0024nDD(_1, _1, _1);
+		_0024TGb._0024pED(p1, p2, p3);
 	}
 
-	public void _0024NDD(int _1, int _1, int _1, bool _1, List<int> _1, List<int> _1, BattleRecord _1, int _1, bool _1)
+	public void _0024PED(int p1, int p2, int p3, bool p4, List<int> p5, List<int> p6, BattleRecord p7, int p8, bool p9)
 	{
-		_0024wgb._0024NDD(_1, _1, _1, _1, _1, _1, _1, _1, _1);
+		_0024TGb._0024PED(p1, p2, p3, p4, p5, p6, p7, p8, p9);
 	}
 
-	public void _0024oDD(IDictionary<int, int> _1)
+	public void _0024qED(IDictionary<int, int> p1)
 	{
-		_0024wgb._0024oDD(_1);
+		_0024TGb._0024qED(p1);
 	}
 
-	public List<RandomEvent> _0024ODD()
+	public List<RandomEvent> _0024QED()
 	{
-		return _0024wgb._0024ODD();
+		return _0024TGb._0024QED();
 	}
 
-	public RandomEvent _0024pDD(int _1, int _1)
+	public RandomEvent _0024rED(int p1, int p2)
 	{
-		return _0024wgb._0024pDD(_1, _1);
+		return _0024TGb._0024rED(p1, p2);
 	}
 
-	public List<KeyValuePair<int, int>> _0024PDD(int _1)
+	public List<KeyValuePair<int, int>> _0024RED(int p1)
 	{
-		return _0024wgb._0024PDD(_1);
+		return _0024TGb._0024RED(p1);
 	}
 
-	public bool _0024qDD(int _1)
+	public bool _0024sED(int p1)
 	{
-		return _0024wgb._0024qDD(_1);
+		return _0024TGb._0024sED(p1);
 	}
 
-	public bool _0024QDD(int _1)
+	public bool _0024SED(int p1)
 	{
-		return _0024wgb._0024QDD(_1);
+		return _0024TGb._0024SED(p1);
 	}
 
-	public int _0024rDD(int _1)
+	public int _0024tED(int p1)
 	{
-		return _0024wgb._0024rDD(_1);
+		return _0024TGb._0024tED(p1);
 	}
 
-	public void _0024RDD(int _1, int _1, int _1)
+	public void _0024TED(int p1, int p2, int p3)
 	{
-		_0024wgb._0024RDD(_1, _1, _1);
+		_0024TGb._0024TED(p1, p2, p3);
 	}
 
-	public bool _0024sDD()
+	public bool _0024uED()
 	{
-		return _0024wgb._0024sDD();
+		return _0024TGb._0024uED();
 	}
 
-	public override int _0024aFD()
+	public override int _0024cGD()
 	{
-		return _0024zwd().Count;
+		return _0024bXd().Count;
 	}
 
-	public override void _0024MJd(string _1, string _1, bool _1, CharInstanceInfo _1, long _1)
+	public override void _0024OKd(string p1, string p2, bool p3, CharInstanceInfo p4, long p5)
 	{
-		base._0024MJd(_1, _1, _1, _1, _1);
-		_0024lWd(_1, _1);
+		base._0024OKd(p1, p2, p3, p4, p5);
+		_0024nXd(p1, p4);
 	}
 
-	public void _0024xkB(CharacterInfo _1)
+	public void _0024FlB(CharacterInfo p1)
 	{
-		_0024xgb._0024YmD(_1, GameFunctionType.GameFunctionType_None);
+		_0024UGb._0024AND(p1, GameFunctionType.GameFunctionType_None);
 	}
 
-	public int _0024kud(int _1)
+	public int _0024mvd(int p1)
 	{
-		return _0024xgb._0024kud(_1);
+		return _0024UGb._0024mvd(p1);
 	}
 
-	public bool _0024Kud(int _1)
+	public bool _0024Mvd(int p1)
 	{
-		return _0024xgb._0024Kud(_1);
+		return _0024UGb._0024Mvd(p1);
 	}
 
-	public int _0024lud(int _1)
+	public int _0024nvd(int p1)
 	{
-		return _0024xgb._0024lud(_1);
+		return _0024UGb._0024nvd(p1);
 	}
 
-	public void _0024Lud(int _1, List<BagItem> _1)
+	public void _0024Nvd(int p1, List<BagItem> p2)
 	{
-		_0024xgb._0024Lud(_1, _1);
+		_0024UGb._0024Nvd(p1, p2);
 	}
 
-	public bool _0024qud(int _1, int _1, List<BagItem> _1, out int _1)
+	public bool _0024svd(int p1, int p2, List<BagItem> p3, out int p4)
 	{
-		return _0024xgb._0024qud(_1, _1, _1, out _1);
+		return _0024UGb._0024svd(p1, p2, p3, out p4);
 	}
 
-	public bool _0024Qud(int _1, List<int> _1, List<BagItem> _1, out int _1)
+	public bool _0024Svd(int p1, List<int> p2, List<BagItem> p3, out int p4)
 	{
-		return _0024xgb._0024Qud(_1, _1, _1, out _1);
+		return _0024UGb._0024Svd(p1, p2, p3, out p4);
 	}
 
-	public void _0024rud(int _1, int _1, List<BagItem> _1)
+	public void _0024tvd(int p1, int p2, List<BagItem> p3)
 	{
-		_0024xgb._0024rud(_1, _1, _1);
+		_0024UGb._0024tvd(p1, p2, p3);
 	}
 
-	public void _0024Vud(int _1, List<BagItem> _1)
+	public void _0024Xvd(int p1, List<BagItem> p2)
 	{
-		_0024xgb._0024Vud(_1, _1);
+		_0024UGb._0024Xvd(p1, p2);
 	}
 
-	public bool _0024Mud(int _1, int _1, int _1, IEnumerable<BagItem> _1, int _1, int _1)
+	public bool _0024Ovd(int p1, int p2, int p3, IEnumerable<BagItem> p4, int p5, int p6)
 	{
-		return _0024xgb._0024Mud(_1, _1, _1, _1, _1, _1);
+		return _0024UGb._0024Ovd(p1, p2, p3, p4, p5, p6);
 	}
 
-	public void _0024nud(int _1, int _1, int _1)
+	public void _0024pvd(int p1, int p2, int p3)
 	{
-		_0024xgb._0024nud(_1, _1, _1);
+		_0024UGb._0024pvd(p1, p2, p3);
 	}
 
-	public void _0024Nud(int _1, int _1, int _1, int _1, int _1, int _1, int _1)
+	public void _0024Pvd(int p1, int p2, int p3, int p4, int p5, int p6, int p7)
 	{
-		_0024xgb._0024Nud(_1, _1, _1, _1, _1, _1, _1);
+		_0024UGb._0024Pvd(p1, p2, p3, p4, p5, p6, p7);
 	}
 
-	public void _0024oud(int _1, int _1)
+	public void _0024qvd(int p1, int p2)
 	{
-		_0024xgb._0024oud(_1, _1);
+		_0024UGb._0024qvd(p1, p2);
 	}
 
-	public void _0024Oud(int _1, int _1, int _1)
+	public void _0024Qvd(int p1, int p2, int p3)
 	{
-		_0024xgb._0024Oud(_1, _1, _1);
+		_0024UGb._0024Qvd(p1, p2, p3);
 	}
 
-	public void _0024pud(int _1, int _1)
+	public void _0024rvd(int p1, int p2)
 	{
-		_0024xgb._0024pud(_1, _1);
+		_0024UGb._0024rvd(p1, p2);
 	}
 
-	public IEnumerable<ConfigDataDivineWeaponEnhanceUnitLevelInfo> _0024Pud(int _1, DivineWeaponEnhanceGroupType _1, int _1, int _1)
+	public IEnumerable<ConfigDataDivineWeaponEnhanceUnitLevelInfo> _0024Rvd(int p1, DivineWeaponEnhanceGroupType p2, int p3, int p4)
 	{
-		return _0024xgb._0024Pud(_1, _1, _1, _1);
+		return _0024UGb._0024Rvd(p1, p2, p3, p4);
 	}
 
-	public bool _0024Tud(int _1, int _1)
+	public bool _0024Vvd(int p1, int p2)
 	{
-		return _0024xgb._0024Tud(_1, _1);
+		return _0024UGb._0024Vvd(p1, p2);
 	}
 
-	public bool _0024uud(int _1)
+	public bool _0024wvd(int p1)
 	{
-		return _0024xgb._0024uud(_1);
+		return _0024UGb._0024wvd(p1);
 	}
 
-	public int _0024Uud(int _1)
+	public int _0024Wvd(int p1)
 	{
-		return _0024xgb._0024Uud(_1);
+		return _0024UGb._0024Wvd(p1);
 	}
 
-	public HashSet<int> _0024vud(int _1)
+	public HashSet<int> _0024xvd(int p1)
 	{
-		return _0024xgb._0024vud(_1);
+		return _0024UGb._0024xvd(p1);
 	}
 
-	public void _0024tud(int _1, bool _1, int _1, int _1, out int _1)
+	public void _0024vvd(int p1, bool p2, int p3, int p4, out int p5)
 	{
-		_0024xgb._0024tud(_1, _1, _1, _1, out _1);
+		_0024UGb._0024vvd(p1, p2, p3, p4, out p5);
 	}
 
-	public void _0024qtd(IEnumerable<BagItem> _1, IEnumerable<AddCurrencyRule> _1, GameFunctionType _1 = GameFunctionType.GameFunctionType_None, string _1 = "")
+	public void _0024sud(IEnumerable<BagItem> p1, IEnumerable<AddCurrencyRule> p2, GameFunctionType p3 = GameFunctionType.GameFunctionType_None, string p4 = "")
 	{
-		_0024Xgb._0024qtd(_1, _1, _1, _1);
+		_0024vGb._0024sud(p1, p2, p3, p4);
 	}
 
-	public int _0024Qtd(int _1, ItemType _1)
+	public int _0024Sud(int p1, ItemType p2)
 	{
-		return _0024Xgb._0024Qtd(_1, _1);
+		return _0024vGb._0024Sud(p1, p2);
 	}
 
-	public int _0024rtd(ItemType _1, int _1)
+	public int _0024tud(ItemType p1, int p2)
 	{
-		return _0024Xgb._0024rtd(_1, _1);
+		return _0024vGb._0024tud(p1, p2);
 	}
 
-	public IEnumerable<T> _0024Rtd<T>(ItemType _1) where T : BagItem
+	public IEnumerable<T> _0024Tud<T>(ItemType p1) where T : BagItem
 	{
-		return _0024Xgb._0024Rtd<T>(_1);
+		return _0024vGb._0024Tud<T>(p1);
 	}
 
-	public IEnumerable<T> _0024std<T>(ItemType _1) where T : BagItem
+	public IEnumerable<T> _0024uud<T>(ItemType p1) where T : BagItem
 	{
-		return _0024Xgb._0024std<T>(_1);
+		return _0024vGb._0024uud<T>(p1);
 	}
 
-	public IEnumerable<T> _0024Std<T>(ItemType _1, int _1) where T : BagItem
+	public IEnumerable<T> _0024Uud<T>(ItemType p1, int p2) where T : BagItem
 	{
-		return _0024Xgb._0024Std<T>(_1, _1);
+		return _0024vGb._0024Uud<T>(p1, p2);
 	}
 
-	public IEnumerable<T> _0024otd<T>(BagType _1) where T : BagItem
+	public IEnumerable<T> _0024qud<T>(BagType p1) where T : BagItem
 	{
-		return _0024Xgb._0024otd<T>(_1);
+		return _0024vGb._0024qud<T>(p1);
 	}
 
-	public IEnumerable<T> _0024Otd<T>(BagType _1) where T : BagItem
+	public IEnumerable<T> _0024Qud<T>(BagType p1) where T : BagItem
 	{
-		return _0024Xgb._0024Otd<T>(_1);
+		return _0024vGb._0024Qud<T>(p1);
 	}
 
-	public IEnumerable<T> _0024ptd<T>(ItemFunType _1) where T : BagItem
+	public IEnumerable<T> _0024rud<T>(ItemFunType p1) where T : BagItem
 	{
-		return _0024Xgb._0024ptd<T>(_1);
+		return _0024vGb._0024rud<T>(p1);
 	}
 
-	public void _0024Ptd(IEnumerable<BagItem> _1, GameFunctionType _1 = GameFunctionType.GameFunctionType_None, string _1 = "", bool _1 = false)
+	public void _0024Rud(IEnumerable<BagItem> p1, GameFunctionType p2 = GameFunctionType.GameFunctionType_None, string p3 = "", bool p4 = false)
 	{
-		_0024Xgb._0024Ptd(_1, _1, _1, _1);
+		_0024vGb._0024Rud(p1, p2, p3, p4);
 	}
 
-	public IEnumerable<int> _0024ttd()
+	public IEnumerable<int> _0024vud()
 	{
-		return _0024Xgb._0024ttd();
+		return _0024vGb._0024vud();
 	}
 
-	public long _0024Ttd(List<int> _1)
+	public long _0024Vud(List<int> p1)
 	{
-		return _0024Xgb._0024Ttd(_1);
+		return _0024vGb._0024Vud(p1);
 	}
 
-	public void _0024utd(SoulItemInfo _1, List<long> _1, List<BagItem> _1)
+	public void _0024wud(SoulItemInfo p1, List<long> p2, List<BagItem> p3)
 	{
-		_0024Xgb._0024utd(_1, _1, _1);
+		_0024vGb._0024wud(p1, p2, p3);
 	}
 
-	public Fix64 _0024Utd(long _1)
+	public Fix64 _0024Wud(long p1)
 	{
-		return _0024Xgb._0024Utd(_1);
+		return _0024vGb._0024Wud(p1);
 	}
 
-	public void _0024vtd(List<long> _1, BagItem _1)
+	public void _0024xud(List<long> p1, BagItem p2)
 	{
-		_0024Xgb._0024vtd(_1, _1);
+		_0024vGb._0024xud(p1, p2);
 	}
 
-	public void _0024Vtd(long _1)
+	public void _0024Xud(long p1)
 	{
-		_0024Xgb._0024Vtd(_1);
+		_0024vGb._0024Xud(p1);
 	}
 
-	public void _0024wtd(long _1, bool _1)
+	public void _0024yud(long p1, bool p2)
 	{
-		_0024Xgb._0024wtd(_1, _1);
+		_0024vGb._0024yud(p1, p2);
 	}
 
-	public int _0024Wtd(SoulItemInfo _1, int _1)
+	public int _0024Yud(SoulItemInfo p1, int p2)
 	{
-		return _0024Xgb._0024Wtd(_1, _1);
+		return _0024vGb._0024Yud(p1, p2);
 	}
 
-	public void _0024xtd(int _1, IEnumerable<long> _1)
+	public void _0024zud(int p1, IEnumerable<long> p2)
 	{
-		_0024Xgb._0024xtd(_1, _1);
+		_0024vGb._0024zud(p1, p2);
 	}
 
-	public IEnumerable<int> _0024Xtd()
+	public IEnumerable<int> _0024Zud()
 	{
-		return _0024Xgb._0024Xtd();
+		return _0024vGb._0024Zud();
 	}
 
-	public int _0024ytd(BagType _1)
+	public int _0024aUd(BagType p1)
 	{
-		return _0024Xgb._0024ytd(_1);
+		return _0024vGb._0024aUd(p1);
 	}
 
-	public int _0024kTd()
+	public int _0024mUd()
 	{
-		return _0024Xgb._0024kTd();
+		return _0024vGb._0024mUd();
 	}
 
-	public int _0024KTd(int _1)
+	public int _0024MUd(int p1)
 	{
-		return _0024Xgb._0024KTd(_1);
+		return _0024vGb._0024MUd(p1);
 	}
 
-	public void _0024ztd(List<BagItem> _1, List<BagItem> _1)
+	public void _0024bUd(List<BagItem> p1, List<BagItem> p2)
 	{
-		_0024Xgb._0024ztd(_1, _1);
+		_0024vGb._0024bUd(p1, p2);
 	}
 
-	public void _0024Ztd(List<long> _1, List<ItemInfo> _1, BagItem _1, int _1)
+	public void _0024BUd(List<long> p1, List<ItemInfo> p2, BagItem p3, int p4)
 	{
-		_0024Xgb._0024Ztd(_1, _1, _1, _1);
+		_0024vGb._0024BUd(p1, p2, p3, p4);
 	}
 
-	public void _0024Ytd(int _1, bool _1)
+	public void _0024AUd(int p1, bool p2)
 	{
-		_0024Xgb._0024Ytd(_1, _1);
+		_0024vGb._0024AUd(p1, p2);
 	}
 
-	public IEnumerable<int> _0024aTd()
+	public IEnumerable<int> _0024cUd()
 	{
-		return _0024Xgb._0024aTd();
+		return _0024vGb._0024cUd();
 	}
 
-	public void _0024ATd(int _1, int _1, long _1)
+	public void _0024CUd(int p1, int p2, long p3)
 	{
-		_0024Xgb._0024ATd(_1, _1, _1);
+		_0024vGb._0024CUd(p1, p2, p3);
 	}
 
-	public void _0024pZd(int _1)
+	public void _0024rAD(int p1)
 	{
-		_0024Zgb._0024pZd(_1);
+		_0024xGb._0024rAD(p1);
 	}
 
-	public void _0024PZd(int _1, int _1, bool _1, List<int> _1, List<int> _1, BattleRecord _1, int _1, bool _1)
+	public void _0024RAD(int p1, int p2, bool p3, List<int> p4, List<int> p5, BattleRecord p6, int p7, bool p8)
 	{
-		_0024Zgb._0024PZd(_1, _1, _1, _1, _1, _1, _1, _1);
+		_0024xGb._0024RAD(p1, p2, p3, p4, p5, p6, p7, p8);
 	}
 
-	public void _0024qZd(int _1, int _1)
+	public void _0024sAD(int p1, int p2)
 	{
-		_0024Zgb._0024qZd(_1, _1);
+		_0024xGb._0024sAD(p1, p2);
 	}
 
-	public void _0024QZd(int _1, int _1)
+	public void _0024SAD(int p1, int p2)
 	{
-		_0024Zgb._0024QZd(_1, _1);
+		_0024xGb._0024SAD(p1, p2);
 	}
 
-	public IEnumerable<RiftChapterInfo> _0024rZd(int _1)
+	public IEnumerable<RiftChapterInfo> _0024tAD(int p1)
 	{
-		return _0024Zgb._0024rZd(_1);
+		return _0024xGb._0024tAD(p1);
 	}
 
-	public RiftChapterBehavieInfo _0024RZd(int _1)
+	public RiftChapterBehavieInfo _0024TAD(int p1)
 	{
-		return _0024Zgb._0024RZd(_1);
+		return _0024xGb._0024TAD(p1);
 	}
 
-	public bool _0024sZd()
+	public bool _0024uAD()
 	{
-		return _0024Zgb._0024sZd();
+		return _0024xGb._0024uAD();
 	}
 
-	public void _0024PTd(BattleResultStatInfo _1)
+	public void _0024RUd(BattleResultStatInfo p1)
 	{
-		_0024zgb._0024PTd(_1);
+		_0024WGb._0024RUd(p1);
 	}
 
-	public BattleResultStatInfo _0024OTd()
+	public BattleResultStatInfo _0024QUd()
 	{
-		return _0024zgb._0024OTd();
+		return _0024WGb._0024QUd();
 	}
 
-	public Dictionary<int, Grid2D> _0024oTd(BattleType _1, BattleFormationArchiveType _1, ConfigDataBattleSceneInfo _1, BattleCamp _1, out List<PlayerTeamBattleFormationInfo.ReInforceItem> _1)
+	public Dictionary<int, Grid2D> _0024qUd(BattleType p1, BattleFormationArchiveType p2, ConfigDataBattleSceneInfo p3, BattleCamp p4, out List<PlayerTeamBattleFormationInfo.ReInforceItem> p5)
 	{
-		return _0024zgb._0024oTd(_1, _1, _1, _1, out _1);
+		return _0024WGb._0024qUd(p1, p2, p3, p4, out p5);
 	}
 
-	public void _0024XZd(int _1, bool _1, List<int> _1, CardGuaranteeTimesInfo _1, DateTime _1, SelectCardCostTypeResult _1)
+	public void _0024ZAD(int p1, bool p2, List<int> p3, CardGuaranteeTimesInfo p4, DateTime p5, SelectCardCostTypeResult p6)
 	{
-		_0024aGb._0024XZd(_1, _1, _1, _1, _1, _1);
+		_0024XGb._0024ZAD(p1, p2, p3, p4, p5, p6);
 	}
 
-	public void _0024yZd(int _1, IReadOnlyList<int> _1)
+	public void _0024abD(int p1, IReadOnlyList<int> p2)
 	{
-		_0024aGb._0024yZd(_1, _1);
+		_0024XGb._0024abD(p1, p2);
 	}
 
-	public void _0024YZd(int _1)
+	public void _0024AbD(int p1)
 	{
-		_0024aGb._0024YZd(_1);
+		_0024XGb._0024AbD(p1);
 	}
 
-	public void _0024zZd(int _1, List<SelectedCardUnit> _1, Dictionary<int, SelectedPoolStatistics> _1)
+	public void _0024bbD(int p1, List<SelectedCardUnit> p2, Dictionary<int, SelectedPoolStatistics> p3)
 	{
-		_0024aGb._0024zZd(_1, _1, _1);
+		_0024XGb._0024bbD(p1, p2, p3);
 	}
 
-	public int _0024ZZd(int _1, bool _1)
+	public int _0024BbD(int p1, bool p2)
 	{
-		return _0024aGb._0024ZZd(_1, _1);
+		return _0024XGb._0024BbD(p1, p2);
 	}
 
-	public List<SelectedCardUnit> _0024aaD()
+	public List<SelectedCardUnit> _0024cbD()
 	{
-		return _0024aGb._0024aaD();
+		return _0024XGb._0024cbD();
 	}
 
-	public Dictionary<int, SelectedPoolStatistics> _0024AaD()
+	public Dictionary<int, SelectedPoolStatistics> _0024CbD()
 	{
-		return _0024aGb._0024AaD();
+		return _0024XGb._0024CbD();
 	}
 
-	public CardGuaranteeTimesInfo _0024baD(int _1)
+	public CardGuaranteeTimesInfo _0024dbD(int p1)
 	{
-		return _0024aGb._0024baD(_1);
+		return _0024XGb._0024dbD(p1);
 	}
 
-	public int _0024BaD(int _1)
+	public int _0024DbD(int p1)
 	{
-		return _0024aGb._0024BaD(_1);
+		return _0024XGb._0024DbD(p1);
 	}
 
-	public int _0024caD(int _1)
+	public int _0024ebD(int p1)
 	{
-		return _0024aGb._0024caD(_1);
+		return _0024XGb._0024ebD(p1);
 	}
 
-	public void _0024CaD(int _1)
+	public void _0024EbD(int p1)
 	{
-		_0024aGb._0024CaD(_1);
+		_0024XGb._0024EbD(p1);
 	}
 
-	public void _0024tXd(List<Mail> _1)
+	public void _0024vYd(List<Mail> p1)
 	{
-		_0024AGb._0024tXd(_1);
+		_0024yGb._0024vYd(p1);
 	}
 
-	public void _0024TXd()
+	public void _0024VYd()
 	{
-		_0024AGb._0024TXd();
+		_0024yGb._0024VYd();
 	}
 
-	public bool _0024uXd(out int _1)
+	public bool _0024wYd(out int p1)
 	{
-		return _0024AGb._0024uXd(out _1);
+		return _0024yGb._0024wYd(out p1);
 	}
 
-	public void _0024UXd(List<ulong> _1)
+	public void _0024WYd(List<ulong> p1)
 	{
-		_0024AGb._0024UXd(_1);
+		_0024yGb._0024WYd(p1);
 	}
 
-	public void _0024eUd(ChatChannelType _1, List<ChatInfo> _1)
+	public void _0024gVd(ChatChannelType p1, List<ChatInfo> p2)
 	{
-		_0024bGb._0024eUd(_1, _1);
+		_0024YGb._0024gVd(p1, p2);
 	}
 
-	public void _0024EUd(ChatChannelType _1, ChatInfo _1)
+	public void _0024GVd(ChatChannelType p1, ChatInfo p2)
 	{
-		_0024bGb._0024EUd(_1, _1);
+		_0024YGb._0024GVd(p1, p2);
 	}
 
-	public void _0024fUd(ChatInfo _1, string _1)
+	public void _0024hVd(ChatInfo p1, string p2)
 	{
-		_0024bGb._0024fUd(_1, _1);
+		_0024YGb._0024hVd(p1, p2);
 	}
 
-	public void _0024FUd(ChatChannelType _1)
+	public void _0024HVd(ChatChannelType p1)
 	{
-		_0024bGb._0024FUd(_1);
+		_0024YGb._0024HVd(p1);
 	}
 
-	public void _0024gUd()
+	public void _0024iVd()
 	{
-		_0024bGb._0024gUd();
+		_0024YGb._0024iVd();
 	}
 
-	public IEnumerable<ChatInfo> _0024GUd(ChatChannelType _1, string _1 = null)
+	public IEnumerable<ChatInfo> _0024IVd(ChatChannelType p1, string p2 = null)
 	{
-		return _0024bGb._0024GUd(_1, _1);
+		return _0024YGb._0024IVd(p1, p2);
 	}
 
-	public IEnumerable<UserSummary> _0024hUd()
+	public IEnumerable<UserSummary> _0024jVd()
 	{
-		return _0024bGb._0024hUd();
+		return _0024YGb._0024jVd();
 	}
 
-	public void _0024HUd(UserSummary _1)
+	public void _0024JVd(UserSummary p1)
 	{
-		_0024bGb._0024HUd(_1);
+		_0024YGb._0024JVd(p1);
 	}
 
-	public UserSummary _0024iUd()
+	public UserSummary _0024kVd()
 	{
-		return _0024bGb._0024iUd();
+		return _0024YGb._0024kVd();
 	}
 
-	public void _0024IUd(string _1)
+	public void _0024KVd(string p1)
 	{
-		_0024bGb._0024IUd(_1);
+		_0024YGb._0024KVd(p1);
 	}
 
-	public int _0024jUd(ChatChannelType _1, string _1 = null)
+	public int _0024lVd(ChatChannelType p1, string p2 = null)
 	{
-		return _0024bGb._0024jUd(_1, _1);
+		return _0024YGb._0024lVd(p1, p2);
 	}
 
-	public void _0024JUd(ChatChannelType _1, string _1 = null)
+	public void _0024LVd(ChatChannelType p1, string p2 = null)
 	{
-		_0024bGb._0024JUd(_1, _1);
+		_0024YGb._0024LVd(p1, p2);
 	}
 
-	public void _0024kUd()
+	public void _0024mVd()
 	{
-		_0024bGb._0024kUd();
+		_0024YGb._0024mVd();
 	}
 
-	public void _0024KUd()
+	public void _0024MVd()
 	{
-		_0024bGb._0024KUd();
+		_0024YGb._0024MVd();
 	}
 
-	public ChatSaveData _0024lUd()
+	public ChatSaveData _0024nVd()
 	{
-		return _0024bGb._0024lUd();
+		return _0024YGb._0024nVd();
 	}
 
-	public void _0024LUd(ChatSaveData _1)
+	public void _0024NVd(ChatSaveData p1)
 	{
-		_0024bGb._0024LUd(_1);
+		_0024YGb._0024NVd(p1);
 	}
 
-	public bool _0024mUd(out int _1)
+	public bool _0024oVd(out int p1)
 	{
-		return _0024bGb._0024mUd(out _1);
+		return _0024YGb._0024oVd(out p1);
 	}
 
-	public void _0024BWd(UserSocialRelationInfo _1)
+	public void _0024DXd(UserSocialRelationInfo p1)
 	{
-		_0024BGb._0024BWd(_1);
+		_0024zGb._0024DXd(p1);
 	}
 
-	public void _0024cWd(FriendSocialRelationFlag _1, bool _1, List<UserSummary> _1)
+	public void _0024eXd(FriendSocialRelationFlag p1, bool p2, List<UserSummary> p3)
 	{
-		_0024BGb._0024cWd(_1, _1, _1);
+		_0024zGb._0024eXd(p1, p2, p3);
 	}
 
-	public List<UserSummary> _0024CWd()
+	public List<UserSummary> _0024EXd()
 	{
-		return _0024BGb._0024CWd();
+		return _0024zGb._0024EXd();
 	}
 
-	public List<UserSummary> _0024dWd()
+	public List<UserSummary> _0024fXd()
 	{
-		return _0024BGb._0024dWd();
+		return _0024zGb._0024fXd();
 	}
 
-	public void _0024DWd(List<UserSummary> _1)
+	public void _0024FXd(List<UserSummary> p1)
 	{
-		_0024BGb._0024DWd(_1);
+		_0024zGb._0024FXd(p1);
 	}
 
-	public void _0024eWd(List<UserSummary> _1)
+	public void _0024gXd(List<UserSummary> p1)
 	{
-		_0024BGb._0024eWd(_1);
+		_0024zGb._0024gXd(p1);
 	}
 
-	public new bool _0024EWd(string _1)
+	public new bool _0024GXd(string p1)
 	{
-		return _0024BGb._0024EWd(_1);
+		return _0024zGb._0024GXd(p1);
 	}
 
-	public bool _0024fWd(string _1)
+	public bool _0024hXd(string p1)
 	{
-		return _0024BGb._0024fWd(_1);
+		return _0024zGb._0024hXd(p1);
 	}
 
-	public List<UserSummary> _0024zwd()
+	public List<UserSummary> _0024bXd()
 	{
-		return _0024BGb._0024zwd();
+		return _0024zGb._0024bXd();
 	}
 
-	public List<UserSummary> _0024Zwd()
+	public List<UserSummary> _0024BXd()
 	{
-		return _0024BGb._0024Zwd();
+		return _0024zGb._0024BXd();
 	}
 
-	public List<UserSummary> _0024aWd()
+	public List<UserSummary> _0024cXd()
 	{
-		return _0024BGb._0024aWd();
+		return _0024zGb._0024cXd();
 	}
 
-	public List<UserSummary> _0024AWd()
+	public List<UserSummary> _0024CXd()
 	{
-		return _0024BGb._0024AWd();
+		return _0024zGb._0024CXd();
 	}
 
-	public List<UserSummary> _0024bWd()
+	public List<UserSummary> _0024dXd()
 	{
-		return _0024BGb._0024bWd();
+		return _0024zGb._0024dXd();
 	}
 
-	public void _0024FWd(Dictionary<BusinessCardDisPlayCharacterSite, int> _1)
+	public void _0024HXd(Dictionary<BusinessCardDisPlayCharacterSite, int> p1)
 	{
-		_0024BGb._0024FWd(_1);
+		_0024zGb._0024HXd(p1);
 	}
 
-	public void _0024gWd(List<string> _1)
+	public void _0024iXd(List<string> p1)
 	{
-		_0024BGb._0024gWd(_1);
+		_0024zGb._0024iXd(p1);
 	}
 
-	public bool _0024nWd(out int _1)
+	public bool _0024pXd(out int p1)
 	{
-		return _0024BGb._0024nWd(out _1);
+		return _0024zGb._0024pXd(out p1);
 	}
 
-	public void _0024GWd(CoupletsScrollType _1, int _1, int _1)
+	public void _0024IXd(CoupletsScrollType p1, int p2, int p3)
 	{
-		_0024BGb._0024GWd(_1, _1, _1);
+		_0024zGb._0024IXd(p1, p2, p3);
 	}
 
-	public void _0024hWd()
+	public void _0024jXd()
 	{
-		_0024BGb._0024hWd();
+		_0024zGb._0024jXd();
 	}
 
-	public void _0024HWd(string _1, int _1, int _1)
+	public void _0024JXd(string p1, int p2, int p3)
 	{
-		_0024BGb._0024HWd(_1, _1, _1);
+		_0024zGb._0024JXd(p1, p2, p3);
 	}
 
-	public void _0024iWd(List<int> _1)
+	public void _0024kXd(List<int> p1)
 	{
-		_0024BGb._0024iWd(_1);
+		_0024zGb._0024kXd(p1);
 	}
 
-	public void _0024IWd(List<int> _1)
+	public void _0024KXd(List<int> p1)
 	{
-		_0024BGb._0024IWd(_1);
+		_0024zGb._0024KXd(p1);
 	}
 
-	public void _0024jWd()
+	public void _0024lXd()
 	{
-		_0024BGb._0024jWd();
+		_0024zGb._0024lXd();
 	}
 
-	public void _0024JWd()
+	public void _0024LXd()
 	{
-		_0024BGb._0024JWd();
+		_0024zGb._0024LXd();
 	}
 
-	public void _0024kWd(List<FriendAidCharSimpleInfo> _1)
+	public void _0024mXd(List<FriendAidCharSimpleInfo> p1)
 	{
-		_0024BGb._0024kWd(_1);
+		_0024zGb._0024mXd(p1);
 	}
 
-	public List<FriendAidCharSimpleInfo> _0024KWd()
+	public List<FriendAidCharSimpleInfo> _0024MXd()
 	{
-		return _0024BGb._0024KWd();
+		return _0024zGb._0024MXd();
 	}
 
-	public void _0024lWd(string _1, CharInstanceInfo _1)
+	public void _0024nXd(string p1, CharInstanceInfo p2)
 	{
-		_0024BGb._0024lWd(_1, _1);
+		_0024zGb._0024nXd(p1, p2);
 	}
 
-	public CharInstanceInfo _0024LWd(string _1, int _1)
+	public CharInstanceInfo _0024NXd(string p1, int p2)
 	{
-		return _0024BGb._0024LWd(_1, _1);
+		return _0024zGb._0024NXd(p1, p2);
 	}
 
-	public IStaticActor _0024mWd(string _1, int _1)
+	public IStaticActor _0024oXd(string p1, int p2)
 	{
-		return _0024BGb._0024mWd(_1, _1);
+		return _0024zGb._0024oXd(p1, p2);
 	}
 
-	public long _0024MWd(long _1, bool _1)
+	public long _0024OXd(long p1, bool p2)
 	{
-		return _0024BGb._0024MWd(_1, _1);
+		return _0024zGb._0024OXd(p1, p2);
 	}
 
-	public IEnumerable<int> _0024vvd(DistrictType _1)
+	public IEnumerable<int> _0024xwd(DistrictType p1)
 	{
-		return _0024cGb._0024vvd(_1);
+		return _0024ZGb._0024xwd(p1);
 	}
 
-	public void _0024Vvd(PendingDelegateMissionInfo _1)
+	public void _0024Xwd(PendingDelegateMissionInfo p1)
 	{
-		_0024cGb._0024Vvd(_1);
+		_0024ZGb._0024Xwd(p1);
 	}
 
-	public void _0024wvd(ProcessingDelegateMissionInfo _1)
+	public void _0024ywd(ProcessingDelegateMissionInfo p1)
 	{
-		_0024cGb._0024wvd(_1);
+		_0024ZGb._0024ywd(p1);
 	}
 
-	public void _0024Wvd(WaitCooperateDelegateMissionInfo _1)
+	public void _0024Ywd(WaitCooperateDelegateMissionInfo p1)
 	{
-		_0024cGb._0024Wvd(_1);
+		_0024ZGb._0024Ywd(p1);
 	}
 
-	public void _0024xvd(int _1)
+	public void _0024zwd(int p1)
 	{
-		_0024cGb._0024xvd(_1);
+		_0024ZGb._0024zwd(p1);
 	}
 
-	public void _0024Xvd(int _1)
+	public void _0024Zwd(int p1)
 	{
-		_0024cGb._0024Xvd(_1);
+		_0024ZGb._0024Zwd(p1);
 	}
 
-	public void _0024Tvd(int _1, DateTime _1)
+	public void _0024Vwd(int p1, DateTime p2)
 	{
-		_0024cGb._0024Tvd(_1, _1);
+		_0024ZGb._0024Vwd(p1, p2);
 	}
 
-	public void _0024uvd(ProcessingDelegateMissionInfo _1)
+	public void _0024wwd(ProcessingDelegateMissionInfo p1)
 	{
-		_0024cGb._0024uvd(_1);
+		_0024ZGb._0024wwd(p1);
 	}
 
-	public void _0024Uvd(int _1, bool _1)
+	public void _0024Wwd(int p1, bool p2)
 	{
-		_0024cGb._0024Uvd(_1, _1);
+		_0024ZGb._0024Wwd(p1, p2);
 	}
 
-	public void _0024xVd(DateTime _1, int _1)
+	public void _0024zWd(DateTime p1, int p2)
 	{
-		_0024dGb._0024xVd(_1, _1);
+		_0024Ahb._0024zWd(p1, p2);
 	}
 
-	public void _0024dtd(ArenaBattleInfo _1, bool _1)
+	public void _0024fud(ArenaBattleInfo p1, bool p2)
 	{
-		_0024DGb._0024dtd(_1, _1);
+		_0024bhb._0024fud(p1, p2);
 	}
 
-	public void _0024etd(ulong _1, bool _1, ArenaBattleInfo _1)
+	public void _0024gud(ulong p1, bool p2, ArenaBattleInfo p3)
 	{
-		_0024DGb._0024etd(_1, _1, _1);
+		_0024bhb._0024gud(p1, p2, p3);
 	}
 
-	public void _0024ftd(int _1, bool _1, BattleRecord _1)
+	public void _0024hud(int p1, bool p2, BattleRecord p3)
 	{
-		_0024DGb._0024ftd(_1, _1, _1);
+		_0024bhb._0024hud(p1, p2, p3);
 	}
 
-	public void _0024gtd(List<ArenaBattleReportInfo> _1, int _1)
+	public void _0024iud(List<ArenaBattleReportInfo> p1, int p2)
 	{
-		_0024DGb._0024gtd(_1, _1);
+		_0024bhb._0024iud(p1, p2);
 	}
 
-	public void _0024Dtd(ArenaBattleInfo _1)
+	public void _0024Fud(ArenaBattleInfo p1)
 	{
-		_0024DGb._0024Dtd(_1);
+		_0024bhb._0024Fud(p1);
 	}
 
-	public void _0024Ftd(List<ArenaPlayerSimpleInfo> _1, long _1)
+	public void _0024Hud(List<ArenaPlayerSimpleInfo> p1, long p2)
 	{
-		_0024DGb._0024Ftd(_1, _1);
+		_0024bhb._0024Hud(p1, p2);
 	}
 
-	public int _0024Etd(ulong _1)
+	public int _0024Gud(ulong p1)
 	{
-		return _0024DGb._0024Etd(_1);
+		return _0024bhb._0024Gud(p1);
 	}
 
-	public ArenaBattleReportInfo _0024Gtd(ulong _1)
+	public ArenaBattleReportInfo _0024Iud(ulong p1)
 	{
-		return _0024DGb._0024Gtd(_1);
+		return _0024bhb._0024Iud(p1);
 	}
 
-	public void _0024htd(ArenaPlayerInfo _1)
+	public void _0024jud(ArenaPlayerInfo p1)
 	{
-		_0024DGb._0024htd(_1);
+		_0024bhb._0024jud(p1);
 	}
 
-	public void _0024Htd(bool _1)
+	public void _0024Jud(bool p1)
 	{
-		_0024DGb._0024Htd(_1);
+		_0024bhb._0024Jud(p1);
 	}
 
-	public int _0024jtd()
+	public int _0024lud()
 	{
-		return _0024DGb._0024jtd();
+		return _0024bhb._0024lud();
 	}
 
-	public int _0024itd()
+	public int _0024kud()
 	{
-		return _0024DGb._0024itd();
+		return _0024bhb._0024kud();
 	}
 
-	public int _0024Itd()
+	public int _0024Kud()
 	{
-		return _0024DGb._0024Itd();
+		return _0024bhb._0024Kud();
 	}
 
-	public int _0024Jtd()
+	public int _0024Lud()
 	{
-		return _0024DGb._0024Jtd();
+		return _0024bhb._0024Lud();
 	}
 
-	public int _0024ktd()
+	public int _0024mud()
 	{
-		return _0024DGb._0024ktd();
+		return _0024bhb._0024mud();
 	}
 
-	public void _0024Ktd(int _1, bool _1, int _1, int _1, int _1, List<int> _1, ArenaSeasonHistoryInfo _1)
+	public void _0024Mud(int p1, bool p2, int p3, int p4, int p5, List<int> p6, ArenaSeasonHistoryInfo p7)
 	{
-		_0024DGb._0024Ktd(_1, _1, _1, _1, _1, _1, _1);
+		_0024bhb._0024Mud(p1, p2, p3, p4, p5, p6, p7);
 	}
 
-	public void _0024CYd(int _1)
+	public void _0024EZd(int p1)
 	{
-		_0024eGb._0024CYd(_1);
+		_0024Bhb._0024EZd(p1);
 	}
 
-	public void _0024dYd(int _1)
+	public void _0024fZd(int p1)
 	{
-		_0024eGb._0024dYd(_1);
+		_0024Bhb._0024fZd(p1);
 	}
 
-	public void _0024DYd(int _1)
+	public void _0024FZd(int p1)
 	{
-		_0024eGb._0024DYd(_1);
+		_0024Bhb._0024FZd(p1);
 	}
 
-	public new PeakArenaPlayerInfo _0024AFD()
+	public new PeakArenaPlayerInfo _0024CGD()
 	{
-		return _0024eGb._0024AFD();
+		return _0024Bhb._0024CGD();
 	}
 
-	public new PeakArenaSeasonInfo _0024bFD()
+	public new PeakArenaSeasonInfo _0024dGD()
 	{
-		return _0024eGb._0024bFD();
+		return _0024Bhb._0024dGD();
 	}
 
-	public new void _0024BFD(PeakArenaBattleReportInfo _1)
+	public new void _0024DGD(PeakArenaBattleReportInfo p1)
 	{
-		_0024eGb._0024BFD(_1);
+		_0024Bhb._0024DGD(p1);
 	}
 
-	public void _0024eYd(int _1)
+	public void _0024gZd(int p1)
 	{
-		_0024eGb._0024eYd(_1);
+		_0024Bhb._0024gZd(p1);
 	}
 
-	public void _0024EYd(int _1, int _1)
+	public void _0024GZd(int p1, int p2)
 	{
-		_0024eGb._0024EYd(_1, _1);
+		_0024Bhb._0024GZd(p1, p2);
 	}
 
-	public void _0024fYd(List<PeakArenaBattleReportInfo> _1, int _1)
+	public void _0024hZd(List<PeakArenaBattleReportInfo> p1, int p2)
 	{
-		_0024eGb._0024fYd(_1, _1);
+		_0024Bhb._0024hZd(p1, p2);
 	}
 
-	public new bool _0024cFD()
+	public new bool _0024eGD()
 	{
-		return _0024eGb._0024cFD();
+		return _0024Bhb._0024eGD();
 	}
 
-	public int _0024FYd()
+	public int _0024HZd()
 	{
-		return _0024eGb._0024FYd();
+		return _0024Bhb._0024HZd();
 	}
 
-	public void _0024gYd(List<PeakArenaSelectedPublicBoxCharacterInfo> _1)
+	public void _0024iZd(List<PeakArenaSelectedPublicBoxCharacterInfo> p1)
 	{
-		_0024eGb._0024gYd(_1);
+		_0024Bhb._0024iZd(p1);
 	}
 
-	public List<PeakArenaSelectedPublicBoxCharacterInfo> _0024GYd()
+	public List<PeakArenaSelectedPublicBoxCharacterInfo> _0024IZd()
 	{
-		return _0024eGb._0024GYd();
+		return _0024Bhb._0024IZd();
 	}
 
-	public bool _0024hYd(string _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1)
+	public bool _0024jZd(string p1, List<CharInstanceInfo> p2, List<CharInstanceInfo> p3, List<CharInstanceInfo> p4)
 	{
-		return _0024eGb._0024hYd(_1, _1, _1, _1);
+		return _0024Bhb._0024jZd(p1, p2, p3, p4);
 	}
 
-	public bool _0024HYd(string _1, List<int> _1, List<int> _1, List<int> _1)
+	public bool _0024JZd(string p1, List<int> p2, List<int> p3, List<int> p4)
 	{
-		return _0024eGb._0024HYd(_1, _1, _1, _1);
+		return _0024Bhb._0024JZd(p1, p2, p3, p4);
 	}
 
-	public long _0024iYd()
+	public long _0024kZd()
 	{
-		return _0024eGb._0024iYd();
+		return _0024Bhb._0024kZd();
 	}
 
-	public void _0024IYd(PeakArenaGlobalSeasonInfo _1, long _1)
+	public void _0024KZd(PeakArenaGlobalSeasonInfo p1, long p2)
 	{
-		_0024eGb._0024IYd(_1, _1);
+		_0024Bhb._0024KZd(p1, p2);
 	}
 
-	public List<PeakArenaPlayOffMatchupInfo> _0024jYd(ArenaKnockoutsGroupType _1)
+	public List<PeakArenaPlayOffMatchupInfo> _0024lZd(ArenaKnockoutsGroupType p1)
 	{
-		return _0024eGb._0024jYd(_1);
+		return _0024Bhb._0024lZd(p1);
 	}
 
-	public List<PeakArenaPlayOffMatchupInfo> _0024JYd(int _1)
+	public List<PeakArenaPlayOffMatchupInfo> _0024LZd(int p1)
 	{
-		return _0024eGb._0024JYd(_1);
+		return _0024Bhb._0024LZd(p1);
 	}
 
-	public ArenaKnockoutsMatchState _0024kYd(int _1)
+	public ArenaKnockoutsMatchState _0024mZd(int p1)
 	{
-		return _0024eGb._0024kYd(_1);
+		return _0024Bhb._0024mZd(p1);
 	}
 
-	public ArenaKnockoutsPlayerState _0024KYd(int _1, string _1)
+	public ArenaKnockoutsPlayerState _0024MZd(int p1, string p2)
 	{
-		return _0024eGb._0024KYd(_1, _1);
+		return _0024Bhb._0024MZd(p1, p2);
 	}
 
-	public void _0024lYd(List<UserSummary> _1)
+	public void _0024nZd(List<UserSummary> p1)
 	{
-		_0024eGb._0024lYd(_1);
+		_0024Bhb._0024nZd(p1);
 	}
 
-	public UserSummary _0024LYd(ArenaKnockoutsGroupType _1, int _1, int _1)
+	public UserSummary _0024NZd(ArenaKnockoutsGroupType p1, int p2, int p3)
 	{
-		return _0024eGb._0024LYd(_1, _1, _1);
+		return _0024Bhb._0024NZd(p1, p2, p3);
 	}
 
-	public UserSummary _0024mYd(string _1)
+	public UserSummary _0024oZd(string p1)
 	{
-		return _0024eGb._0024mYd(_1);
+		return _0024Bhb._0024oZd(p1);
 	}
 
-	public bool _0024MYd(ArenaKnockoutsGroupType _1, int _1)
+	public bool _0024OZd(ArenaKnockoutsGroupType p1, int p2)
 	{
-		return _0024eGb._0024MYd(_1, _1);
+		return _0024Bhb._0024OZd(p1, p2);
 	}
 
-	public int _0024nYd(int _1, string _1)
+	public int _0024pZd(int p1, string p2)
 	{
-		return _0024eGb._0024nYd(_1, _1);
+		return _0024Bhb._0024pZd(p1, p2);
 	}
 
-	public void _0024NYd(bool _1)
+	public void _0024PZd(bool p1)
 	{
-		_0024eGb._0024NYd(_1);
+		_0024Bhb._0024PZd(p1);
 	}
 
-	public ArenaKnockoutsGroupType _0024oYd()
+	public ArenaKnockoutsGroupType _0024qZd()
 	{
-		return _0024eGb._0024oYd();
+		return _0024Bhb._0024qZd();
 	}
 
-	public ArenaKnockoutsGroupType _0024OYd(string _1, bool _1)
+	public ArenaKnockoutsGroupType _0024QZd(string p1, bool p2)
 	{
-		return _0024eGb._0024OYd(_1, _1);
+		return _0024Bhb._0024QZd(p1, p2);
 	}
 
-	public bool _0024pYd(string _1)
+	public bool _0024rZd(string p1)
 	{
-		return _0024eGb._0024pYd(_1);
+		return _0024Bhb._0024rZd(p1);
 	}
 
-	public void _0024PYd(int _1)
+	public void _0024RZd(int p1)
 	{
-		_0024eGb._0024PYd(_1);
+		_0024Bhb._0024RZd(p1);
 	}
 
-	public long _0024qYd(int _1, string _1)
+	public long _0024sZd(int p1, string p2)
 	{
-		return _0024eGb._0024qYd(_1, _1);
+		return _0024Bhb._0024sZd(p1, p2);
 	}
 
-	public int _0024QYd()
+	public int _0024SZd()
 	{
-		return _0024eGb._0024QYd();
+		return _0024Bhb._0024SZd();
 	}
 
-	public int _0024rYd()
+	public int _0024tZd()
 	{
-		return _0024eGb._0024rYd();
+		return _0024Bhb._0024tZd();
 	}
 
-	public int _0024RYd()
+	public int _0024TZd()
 	{
-		return _0024eGb._0024RYd();
+		return _0024Bhb._0024TZd();
 	}
 
-	public void _0024sYd(PeakArenaBattleDataInfo _1)
+	public void _0024uZd(PeakArenaBattleDataInfo p1)
 	{
-		_0024eGb._0024sYd(_1);
+		_0024Bhb._0024uZd(p1);
 	}
 
-	public void _0024SYd(int _1, int _1)
+	public void _0024UZd(int p1, int p2)
 	{
-		_0024eGb._0024SYd(_1, _1);
+		_0024Bhb._0024UZd(p1, p2);
 	}
 
-	public void _0024tYd(List<int> _1)
+	public void _0024vZd(List<int> p1)
 	{
-		_0024eGb._0024tYd(_1);
+		_0024Bhb._0024vZd(p1);
 	}
 
-	public IEnumerable<int> _0024TYd(string _1)
+	public IEnumerable<int> _0024VZd(string p1)
 	{
-		return _0024eGb._0024TYd(_1);
+		return _0024Bhb._0024VZd(p1);
 	}
 
-	public void _0024Azd(int _1, List<int> _1, List<int> _1)
+	public void _0024CaD(int p1, List<int> p2, List<int> p3)
 	{
-		_0024eGb._0024Azd(_1, _1, _1);
+		_0024Bhb._0024CaD(p1, p2, p3);
 	}
 
-	public List<ChatInfo> _0024bzd(int _1)
+	public List<ChatInfo> _0024daD(int p1)
 	{
-		return _0024eGb._0024bzd(_1);
+		return _0024Bhb._0024daD(p1);
 	}
 
-	public void _0024Bzd(int _1, ChatInfo _1)
+	public void _0024DaD(int p1, ChatInfo p2)
 	{
-		_0024eGb._0024Bzd(_1, _1);
+		_0024Bhb._0024DaD(p1, p2);
 	}
 
-	public DateTime _0024byd()
+	public DateTime _0024dzd()
 	{
-		return _0024fGb._0024byd();
+		return _0024Chb._0024dzd();
 	}
 
-	public void _0024Byd(int _1)
+	public void _0024Dzd(int p1)
 	{
-		_0024fGb._0024Byd(_1);
+		_0024Chb._0024Dzd(p1);
 	}
 
-	public void _0024cyd(int _1, int _1, List<BagItem> _1)
+	public void _0024ezd(int p1, int p2, List<BagItem> p3)
 	{
-		_0024fGb._0024cyd(_1, _1, _1);
+		_0024Chb._0024ezd(p1, p2, p3);
 	}
 
-	public bool _0024Cyd(int _1, int _1)
+	public bool _0024Ezd(int p1, int p2)
 	{
-		return _0024fGb._0024Cyd(_1, _1);
+		return _0024Chb._0024Ezd(p1, p2);
 	}
 
-	public void _0024dyd(int _1, int _1, List<BagItem> _1)
+	public void _0024fzd(int p1, int p2, List<BagItem> p3)
 	{
-		_0024fGb._0024dyd(_1, _1, _1);
+		_0024Chb._0024fzd(p1, p2, p3);
 	}
 
-	public void _0024Dyd(MissionType _1, List<int> _1)
+	public void _0024Fzd(MissionType p1, List<int> p2)
 	{
-		_0024fGb._0024Dyd(_1, _1);
+		_0024Chb._0024Fzd(p1, p2);
 	}
 
-	public void _0024eyd(int _1, bool _1, List<BagItem> _1)
+	public void _0024gzd(int p1, bool p2, List<BagItem> p3)
 	{
-		_0024fGb._0024eyd(_1, _1, _1);
+		_0024Chb._0024gzd(p1, p2, p3);
 	}
 
-	public int _0024Eyd()
+	public int _0024Gzd()
 	{
-		return _0024fGb._0024Eyd();
+		return _0024Chb._0024Gzd();
 	}
 
-	public void _0024fyd(bool _1, List<BagItem> _1)
+	public void _0024hzd(bool p1, List<BagItem> p2)
 	{
-		_0024fGb._0024fyd(_1, _1);
+		_0024Chb._0024hzd(p1, p2);
 	}
 
-	public IEnumerable<int> _0024Fyd(bool _1)
+	public IEnumerable<int> _0024Hzd(bool p1)
 	{
-		return _0024fGb._0024Fyd(_1);
+		return _0024Chb._0024Hzd(p1);
 	}
 
-	public int _0024gyd()
+	public int _0024izd()
 	{
-		return _0024fGb._0024gyd();
+		return _0024Chb._0024izd();
 	}
 
-	public bool _0024Gyd(int _1)
+	public bool _0024Izd(int p1)
 	{
-		return _0024fGb._0024Gyd(_1);
+		return _0024Chb._0024Izd(p1);
 	}
 
-	public void _0024hyd(List<int> _1, List<BagItem> _1)
+	public void _0024jzd(List<int> p1, List<BagItem> p2)
 	{
-		_0024fGb._0024hyd(_1, _1);
+		_0024Chb._0024jzd(p1, p2);
 	}
 
-	public bool _0024ywd(FixedStore _1, FixedStoreItem _1, int _1, out int _1)
+	public bool _0024aXd(FixedStore p1, FixedStoreItem p2, int p3, out int p4)
 	{
-		return _0024gGb._0024ywd(_1, _1, _1, out _1);
+		return _0024Dhb._0024aXd(p1, p2, p3, out p4);
 	}
 
-	public bool _0024Ywd(int _1, int _1, int _1, DateTime _1, out int _1)
+	public bool _0024AXd(int p1, int p2, int p3, DateTime p4, out int p5)
 	{
-		return _0024gGb._0024Ywd(_1, _1, _1, _1, out _1);
+		return _0024Dhb._0024AXd(p1, p2, p3, p4, out p5);
 	}
 
-	public void _0024Izd(RandomStore _1)
+	public void _0024KaD(RandomStore p1)
 	{
-		_0024GGb._0024Izd(_1);
+		_0024ehb._0024KaD(p1);
 	}
 
-	public void _0024jzd(RandomStore _1)
+	public void _0024laD(RandomStore p1)
 	{
-		_0024GGb._0024jzd(_1);
+		_0024ehb._0024laD(p1);
 	}
 
-	public void _0024Jzd(int _1, int _1, int _1)
+	public void _0024LaD(int p1, int p2, int p3)
 	{
-		_0024GGb._0024Jzd(_1, _1, _1);
+		_0024ehb._0024LaD(p1, p2, p3);
 	}
 
-	public bool _0024Ivd(List<BagItem> _1, List<BagItem> _1, out int _1)
+	public bool _0024Kwd(List<BagItem> p1, List<BagItem> p2, out int p3)
 	{
-		return _0024HGb._0024Ivd(_1, _1, out _1);
+		return _0024fhb._0024Kwd(p1, p2, out p3);
 	}
 
-	public void _0024jvd(int _1, bool _1)
+	public void _0024lwd(int p1, bool p2)
 	{
-		_0024HGb._0024jvd(_1, _1);
+		_0024fhb._0024lwd(p1, p2);
 	}
 
-	public void _0024ycD(int _1)
+	public void _0024aDD(int p1)
 	{
-		_0024JGb._0024ycD(_1);
+		_0024hhb._0024aDD(p1);
 	}
 
-	public void _0024YcD(Survey _1)
+	public void _0024ADD(Survey p1)
 	{
-		_0024JGb._0024YcD(_1);
+		_0024hhb._0024ADD(p1);
 	}
 
-	public void _0024zcD(Survey _1)
+	public void _0024bDD(Survey p1)
 	{
-		_0024JGb._0024zcD(_1);
+		_0024hhb._0024bDD(p1);
 	}
 
-	public void _0024ZcD(int _1, bool _1)
+	public void _0024BDD(int p1, bool p2)
 	{
-		_0024JGb._0024ZcD(_1, _1);
+		_0024hhb._0024BDD(p1, p2);
 	}
 
-	public Survey _0024aCD()
+	public Survey _0024cDD()
 	{
-		return _0024JGb._0024aCD();
+		return _0024hhb._0024cDD();
 	}
 
-	public void _0024gud(int _1, int _1, int _1, sbyte _1)
+	public void _0024ivd(int p1, int p2, int p3, sbyte p4)
 	{
-		_0024kGb._0024gud(_1, _1, _1, _1);
+		_0024Hhb._0024ivd(p1, p2, p3, p4);
 	}
 
-	public void _0024Gud(int _1, int _1, int _1, sbyte _1)
+	public void _0024Ivd(int p1, int p2, int p3, sbyte p4)
 	{
-		_0024kGb._0024Gud(_1, _1, _1, _1);
+		_0024Hhb._0024Ivd(p1, p2, p3, p4);
 	}
 
-	public void _0024hud(int _1)
+	public void _0024jvd(int p1)
 	{
-		_0024kGb._0024hud(_1);
+		_0024Hhb._0024jvd(p1);
 	}
 
-	public void _0024Hud(int _1)
+	public void _0024Jvd(int p1)
 	{
-		_0024kGb._0024Hud(_1);
+		_0024Hhb._0024Jvd(p1);
 	}
 
-	public void _0024VZd(SecretsCopyType _1, int _1, int _1 = 0)
+	public void _0024XAD(SecretsCopyType p1, int p2, int p3 = 0)
 	{
-		_0024hGb._0024VZd(_1, _1, _1);
+		_0024Ehb._0024XAD(p1, p2, p3);
 	}
 
-	public void _0024wZd(SecretsCopyType _1, int _1, int _1, BattleRecord _1, bool _1, List<int> _1, List<int> _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1, out SecretsDailyCopyFinishedInterfaceInfo _1, int _1)
+	public void _0024yAD(SecretsCopyType p1, int p2, int p3, BattleRecord p4, bool p5, List<int> p6, List<int> p7, List<BagItem> p8, List<BagItem> p9, List<BagItem> p10, out SecretsDailyCopyFinishedInterfaceInfo p11, int p12)
 	{
-		_0024hGb._0024wZd(_1, _1, _1, _1, _1, _1, _1, _1, _1, _1, out _1, _1);
+		_0024Ehb._0024yAD(p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, out p11, p12);
 	}
 
-	public void _0024WZd(SecretsCopyType _1, int _1, bool _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1, out SecretsDailyCopyFinishedInterfaceInfo _1)
+	public void _0024YAD(SecretsCopyType p1, int p2, bool p3, List<BagItem> p4, List<BagItem> p5, List<BagItem> p6, out SecretsDailyCopyFinishedInterfaceInfo p7)
 	{
-		_0024hGb._0024WZd(_1, _1, _1, _1, _1, _1, out _1);
+		_0024Ehb._0024YAD(p1, p2, p3, p4, p5, p6, out p7);
 	}
 
-	public void _0024xZd(int _1, int _1)
+	public void _0024zAD(int p1, int p2)
 	{
-		_0024hGb._0024xZd(_1, _1);
+		_0024Ehb._0024zAD(p1, p2);
 	}
 
-	public ISectionTeam _0024jCD()
+	public ISectionTeam _0024lDD()
 	{
-		return _0024jGb._0024jCD();
+		return _0024Ghb._0024lDD();
 	}
 
-	public void _0024JCD(SectionTeam _1)
+	public void _0024LDD(SectionTeam p1)
 	{
-		_0024jGb._0024JCD(_1);
+		_0024Ghb._0024LDD(p1);
 	}
 
-	public void _0024qTd(ulong _1)
+	public void _0024sUd(ulong p1)
 	{
-		((IGamePlayerBattle)_0024zgb)._0024qTd(_1);
+		((IGamePlayerBattle)_0024WGb)._0024sUd(p1);
 	}
 
-	public IClientGameSession _0024QTd()
+	public IClientGameSession _0024SUd()
 	{
-		return ((IGamePlayerBattle)_0024zgb)._0024QTd();
+		return ((IGamePlayerBattle)_0024WGb)._0024SUd();
 	}
 
-	public bool _0024rTd(GameSessionInitInfo _1)
+	public bool _0024tUd(GameSessionInitInfo p1)
 	{
-		return ((IGamePlayerBattle)_0024zgb)._0024rTd(_1);
+		return ((IGamePlayerBattle)_0024WGb)._0024tUd(p1);
 	}
 
-	public void _0024RTd()
+	public void _0024TUd()
 	{
-		_0024zgb._0024RTd();
+		_0024WGb._0024TUd();
 	}
 
-	public void _0024sTd(BattleRecord _1, BattleStatisticsInfo _1)
+	public void _0024uUd(BattleRecord p1, BattleStatisticsInfo p2)
 	{
-		_0024zgb._0024sTd(_1, _1);
+		_0024WGb._0024uUd(p1, p2);
 	}
 
-	public bool _0024STd(int _1)
+	public bool _0024UUd(int p1)
 	{
-		return _0024zgb._0024STd(_1);
+		return _0024WGb._0024UUd(p1);
 	}
 
-	public bool _0024Uzd(GameFunctionType _1, int _1 = 0)
+	public bool _0024WaD(GameFunctionType p1, int p2 = 0)
 	{
-		return _0024lGb._0024Uzd(_1, _1);
+		return _0024Ihb._0024WaD(p1, p2);
 	}
 
-	public bool _0024vzd(GameFunctionType _1, int _1 = 0, int _1 = 0)
+	public bool _0024xaD(GameFunctionType p1, int p2 = 0, int p3 = 0)
 	{
-		return _0024lGb._0024vzd(_1, _1, _1);
+		return _0024Ihb._0024xaD(p1, p2, p3);
 	}
 
-	public bool _0024Vzd(GameFunctionType _1)
+	public bool _0024XaD(GameFunctionType p1)
 	{
-		return _0024lGb._0024Vzd(_1);
+		return _0024Ihb._0024XaD(p1);
 	}
 
-	public void _0024wzd(GameFunctionType _1)
+	public void _0024yaD(GameFunctionType p1)
 	{
-		_0024lGb._0024wzd(_1);
+		_0024Ihb._0024yaD(p1);
 	}
 
-	public void _0024yzd(GameFunctionType _1)
+	public void _0024aAD(GameFunctionType p1)
 	{
-		_0024lGb._0024yzd(_1);
+		_0024Ihb._0024aAD(p1);
 	}
 
-	public void _0024Yzd(GameFunctionType _1, int _1, int _1)
+	public void _0024AAD(GameFunctionType p1, int p2, int p3)
 	{
-		_0024lGb._0024Yzd(_1, _1, _1);
+		_0024Ihb._0024AAD(p1, p2, p3);
 	}
 
-	public bool _0024zzd(GameFunctionType _1, int _1)
+	public bool _0024bAD(GameFunctionType p1, int p2)
 	{
-		return _0024lGb._0024zzd(_1, _1);
+		return _0024Ihb._0024bAD(p1, p2);
 	}
 
-	public bool _0024Zzd(GameFunctionType _1, int _1, out int _1)
+	public bool _0024BAD(GameFunctionType p1, int p2, out int p3)
 	{
-		return _0024lGb._0024Zzd(_1, _1, out _1);
+		return _0024Ihb._0024BAD(p1, p2, out p3);
 	}
 
-	public void _0024aZd(GameFunctionType _1)
+	public void _0024cAD(GameFunctionType p1)
 	{
-		_0024lGb._0024aZd(_1);
+		_0024Ihb._0024cAD(p1);
 	}
 
-	public void _0024AZd(GameFunctionType _1, int _1, List<int> _1)
+	public void _0024CAD(GameFunctionType p1, int p2, List<int> p3)
 	{
-		_0024lGb._0024AZd(_1, _1, _1);
+		_0024Ihb._0024CAD(p1, p2, p3);
 	}
 
-	public bool _0024bZd(GameFunctionType _1, int _1)
+	public bool _0024dAD(GameFunctionType p1, int p2)
 	{
-		return _0024lGb._0024bZd(_1, _1);
+		return _0024Ihb._0024dAD(p1, p2);
 	}
 
-	public bool _0024BZd(GameFunctionType _1, int _1, out List<int> _1)
+	public bool _0024DAD(GameFunctionType p1, int p2, out List<int> p3)
 	{
-		return _0024lGb._0024BZd(_1, _1, out _1);
+		return _0024Ihb._0024DAD(p1, p2, out p3);
 	}
 
-	public bool _0024cZd(GameFunctionType _1, int _1, int _1)
+	public bool _0024eAD(GameFunctionType p1, int p2, int p3)
 	{
-		return _0024lGb._0024cZd(_1, _1, _1);
+		return _0024Ihb._0024eAD(p1, p2, p3);
 	}
 
-	public bool _0024CZd(GameFunctionType _1, int _1, int _1)
+	public bool _0024EAD(GameFunctionType p1, int p2, int p3)
 	{
-		return _0024lGb._0024CZd(_1, _1, _1);
+		return _0024Ihb._0024EAD(p1, p2, p3);
 	}
 
-	public bool _0024Xzd(GameFunctionType _1, int _1 = 0)
+	public bool _0024ZaD(GameFunctionType p1, int p2 = 0)
 	{
-		return _0024lGb._0024Xzd(_1, _1);
+		return _0024Ihb._0024ZaD(p1, p2);
 	}
 
-	public RedPointPersistenceData _0024Wzd()
+	public RedPointPersistenceData _0024YaD()
 	{
-		return _0024lGb._0024Wzd();
+		return _0024Ihb._0024YaD();
 	}
 
-	public void _0024xzd(RedPointPersistenceData _1)
+	public void _0024zaD(RedPointPersistenceData p1)
 	{
-		_0024lGb._0024xzd(_1);
+		_0024Ihb._0024zaD(p1);
 	}
 
-	public GamePlayerCompDataStatistics _0024XkB()
+	public GamePlayerCompDataStatistics _0024glB()
 	{
-		return _0024FGb;
+		return _0024dhb;
 	}
 
-	public void _0024vVd(Action<int> _1)
+	public void _0024xWd(Action<int> p1)
 	{
-		_0024Vgb._0024vVd(_1);
+		_0024tGb._0024xWd(p1);
 	}
 
-	public void _0024VVd(Action<int> _1)
+	public void _0024XWd(Action<int> p1)
 	{
-		_0024Vgb._0024VVd(_1);
+		_0024tGb._0024XWd(p1);
 	}
 
-	public void _0024wVd(Action<NotificationMessage> _1)
+	public void _0024yWd(Action<NotificationMessage> p1)
 	{
-		_0024Vgb._0024wVd(_1);
+		_0024tGb._0024yWd(p1);
 	}
 
-	public LevelDanmaku _0024Rvd()
+	public LevelDanmaku _0024Twd()
 	{
-		return _0024LGb._0024Rvd();
+		return _0024jhb._0024Twd();
 	}
 
-	public void _0024svd(LevelDanmaku _1)
+	public void _0024uwd(LevelDanmaku p1)
 	{
-		_0024LGb._0024svd(_1);
+		_0024jhb._0024uwd(p1);
 	}
 
-	public void _0024Svd(PostDanmakuEntry _1)
+	public void _0024Uwd(PostDanmakuEntry p1)
 	{
-		_0024LGb._0024Svd(_1);
+		_0024jhb._0024Uwd(p1);
 	}
 
-	public void _0024tvd()
+	public void _0024vwd()
 	{
-		_0024LGb._0024tvd();
+		_0024jhb._0024vwd();
 	}
 
-	public IGuild _0024mxd()
+	public IGuild _0024oyd()
 	{
-		return _0024mGb._0024mxd();
+		return _0024Jhb._0024oyd();
 	}
 
-	public void _0024Mxd(IGuild _1)
+	public void _0024Oyd(IGuild p1)
 	{
-		_0024mGb._0024Mxd(_1);
+		_0024Jhb._0024Oyd(p1);
 	}
 
-	public void _0024Jyd(int _1, DateTime _1, Queue<MountainBattleNodeInfo> _1, Queue<MountainEventNodeInfo> _1)
+	public void _0024Lzd(int p1, DateTime p2, Queue<MountainBattleNodeInfo> p3, Queue<MountainEventNodeInfo> p4)
 	{
-		_0024oGb._0024Jyd(_1, _1, _1, _1);
+		_0024Lhb._0024Lzd(p1, p2, p3, p4);
 	}
 
-	public new void _0024CFD(DateTime _1)
+	public new void _0024EGD(DateTime p1)
 	{
-		_0024oGb._0024CFD(_1);
+		_0024Lhb._0024EGD(p1);
 	}
 
-	public MountainCurrentNodeState _0024Kyd()
+	public MountainCurrentNodeState _0024Mzd()
 	{
-		return _0024oGb._0024Kyd();
+		return _0024Lhb._0024Mzd();
 	}
 
-	public Dictionary<int, int> _0024lyd()
+	public Dictionary<int, int> _0024nzd()
 	{
-		return _0024oGb._0024lyd();
+		return _0024Lhb._0024nzd();
 	}
 
-	public MountainSeasonStatisticsInfo _0024Lyd()
+	public MountainSeasonStatisticsInfo _0024Nzd()
 	{
-		return _0024oGb._0024Lyd();
+		return _0024Lhb._0024Nzd();
 	}
 
-	public int _0024kyd()
+	public int _0024mzd()
 	{
-		return _0024oGb._0024kyd();
+		return _0024Lhb._0024mzd();
 	}
 
-	public List<MountainNodeInfo> _0024myd()
+	public List<MountainNodeInfo> _0024ozd()
 	{
-		return _0024oGb._0024myd();
+		return _0024Lhb._0024ozd();
 	}
 
-	public MountainSeasonState _0024Myd()
+	public MountainSeasonState _0024Ozd()
 	{
-		return _0024oGb._0024Myd();
+		return _0024Lhb._0024Ozd();
 	}
 
-	public int _0024Iyd()
+	public int _0024Kzd()
 	{
-		return _0024oGb._0024Iyd();
+		return _0024Lhb._0024Kzd();
 	}
 
-	public void _0024jyd(bool _1, List<BagItem> _1, List<BagItem> _1, BattleRecord _1)
+	public void _0024lzd(bool p1, List<BagItem> p2, List<BagItem> p3, BattleRecord p4)
 	{
-		_0024oGb._0024jyd(_1, _1, _1, _1);
+		_0024Lhb._0024lzd(p1, p2, p3, p4);
 	}
 
-	public int _0024nyd()
+	public int _0024pzd()
 	{
-		return _0024oGb._0024nyd();
+		return _0024Lhb._0024pzd();
 	}
 
-	public void _0024Nyd(int _1, List<BagItem> _1)
+	public void _0024Pzd(int p1, List<BagItem> p2)
 	{
-		_0024oGb._0024Nyd(_1, _1);
+		_0024Lhb._0024Pzd(p1, p2);
 	}
 
-	public bool _0024Kzd(string _1)
+	public bool _0024MaD(string p1)
 	{
-		return _0024MGb._0024Kzd(_1);
+		return _0024khb._0024MaD(p1);
 	}
 
-	public void _0024lzd(RankingListInfo _1)
+	public void _0024naD(RankingListInfo p1)
 	{
-		_0024MGb._0024lzd(_1);
+		_0024khb._0024naD(p1);
 	}
 
-	public RankingListInfo _0024Lzd(string _1)
+	public RankingListInfo _0024NaD(string p1)
 	{
-		return _0024MGb._0024Lzd(_1);
+		return _0024khb._0024NaD(p1);
 	}
 
-	public List<CharCommentEntry> _0024Hvd(int _1, CommentType _1)
+	public List<CharCommentEntry> _0024Jwd(int p1, CommentType p2)
 	{
-		return _0024nGb._0024Hvd(_1, _1);
+		return _0024Khb._0024Jwd(p1, p2);
 	}
 
-	public void _0024ivd(int _1, CommentType _1, List<CharCommentEntry> _1)
+	public void _0024kwd(int p1, CommentType p2, List<CharCommentEntry> p3)
 	{
-		_0024nGb._0024ivd(_1, _1, _1);
+		_0024Khb._0024kwd(p1, p2, p3);
 	}
 
-	public void _0024zUd(int _1)
+	public void _0024bwd(int p1)
 	{
-		_0024NGb._0024zUd(_1);
+		_0024lhb._0024bwd(p1);
 	}
 
-	public IEnumerable<int> _0024ZUd()
+	public IEnumerable<int> _0024Bwd()
 	{
-		return _0024NGb._0024ZUd();
+		return _0024lhb._0024Bwd();
 	}
 
-	public CliqueMissionInfo _0024avd(int _1)
+	public CliqueMissionInfo _0024cwd(int p1)
 	{
-		return _0024NGb._0024avd(_1);
+		return _0024lhb._0024cwd(p1);
 	}
 
-	public IEnumerable<int> _0024Avd()
+	public IEnumerable<int> _0024Cwd()
 	{
-		return _0024NGb._0024Avd();
+		return _0024lhb._0024Cwd();
 	}
 
-	public IEnumerable<CliqueMissionInfo> _0024bvd()
+	public IEnumerable<CliqueMissionInfo> _0024dwd()
 	{
-		return _0024NGb._0024bvd();
+		return _0024lhb._0024dwd();
 	}
 
-	public ShrineState _0024RAD()
+	public ShrineState _0024TBD()
 	{
-		return _0024OGb._0024RAD();
+		return _0024mhb._0024TBD();
 	}
 
-	public void _0024sAD(int _1 = 0)
+	public void _0024uBD(int p1 = 0)
 	{
-		_0024OGb._0024sAD();
+		_0024mhb._0024uBD();
 	}
 
-	public void _0024SAD(int _1 = 0)
+	public void _0024UBD(int p1 = 0)
 	{
-		_0024OGb._0024SAD();
+		_0024mhb._0024UBD();
 	}
 
-	public void _0024tAD()
+	public void _0024vBD()
 	{
-		_0024OGb._0024tAD();
+		_0024mhb._0024vBD();
 	}
 
-	public int _0024TAD()
+	public int _0024VBD()
 	{
-		return _0024OGb._0024TAD();
+		return _0024mhb._0024VBD();
 	}
 
-	public int _0024uAD()
+	public int _0024wBD()
 	{
-		return _0024OGb._0024uAD();
+		return _0024mhb._0024wBD();
 	}
 
-	public int _0024UAD()
+	public int _0024WBD()
 	{
-		return _0024OGb._0024UAD();
+		return _0024mhb._0024WBD();
 	}
 
-	public int _0024vAD()
+	public int _0024xBD()
 	{
-		return _0024OGb._0024vAD();
+		return _0024mhb._0024xBD();
 	}
 
-	public void _0024VAD(int _1)
+	public void _0024XBD(int p1)
 	{
-		_0024OGb._0024VAD(_1);
+		_0024mhb._0024XBD(p1);
 	}
 
-	public void _0024Txd(bool _1, int _1, BattleRecord _1)
+	public void _0024Vyd(bool p1, int p2, BattleRecord p3)
 	{
-		_0024pGb._0024Txd(_1, _1, _1);
+		_0024Mhb._0024Vyd(p1, p2, p3);
 	}
 
-	public HashSet<int> _0024Uxd()
+	public HashSet<int> _0024Wyd()
 	{
-		return _0024pGb._0024Uxd();
+		return _0024Mhb._0024Wyd();
 	}
 
-	public HashSet<int> _0024uxd()
+	public HashSet<int> _0024wyd()
 	{
-		return _0024pGb._0024uxd();
+		return _0024Mhb._0024wyd();
 	}
 
-	public void _0024qAD(int _1)
+	public void _0024sBD(int p1)
 	{
-		_0024qGb._0024qAD(_1);
+		_0024Nhb._0024sBD(p1);
 	}
 
-	public PictureAlbumState _0024QAD(int _1)
+	public PictureAlbumState _0024SBD(int p1)
 	{
-		return _0024qGb._0024QAD(_1);
+		return _0024Nhb._0024SBD(p1);
 	}
 
-	public bool _0024syd(OperationalActivityInfoBase _1, out ILBOperationalActivityBase _1)
+	public bool _0024uzd(OperationalActivityInfoBase p1, out ILBOperationalActivityBase p2)
 	{
-		return _0024PGb._0024syd(_1, out _1);
+		return _0024nhb._0024uzd(p1, out p2);
 	}
 
-	public bool _0024Syd(ProOperationalActivityBasInfo _1, out ILBOperationalActivityBase _1)
+	public bool _0024Uzd(ProOperationalActivityBasInfo p1, out ILBOperationalActivityBase p2)
 	{
-		return _0024PGb._0024Syd(_1, out _1);
+		return _0024nhb._0024Uzd(p1, out p2);
 	}
 
-	public void _0024tyd()
+	public void _0024vzd()
 	{
-		_0024PGb._0024tyd();
+		_0024nhb._0024vzd();
 	}
 
-	public void _0024Tyd(int _1)
+	public void _0024Vzd(int p1)
 	{
-		_0024PGb._0024Tyd(_1);
+		_0024nhb._0024Vzd(p1);
 	}
 
-	public void _0024uyd(int _1, int _1)
+	public void _0024wzd(int p1, int p2)
 	{
-		_0024PGb._0024uyd(_1, _1);
+		_0024nhb._0024wzd(p1, p2);
 	}
 
-	public void _0024Uyd(ulong _1, RechargeBenefitLinkInfo _1)
+	public void _0024Wzd(ulong p1, RechargeBenefitLinkInfo p2)
 	{
-		_0024PGb._0024Uyd(_1, _1);
+		_0024nhb._0024Wzd(p1, p2);
 	}
 
-	public void _0024vyd(ulong _1)
+	public void _0024xzd(ulong p1)
 	{
-		_0024PGb._0024vyd(_1);
+		_0024nhb._0024xzd(p1);
 	}
 
-	public void _0024Vyd(WebInfoShowControl _1)
+	public void _0024Xzd(WebInfoShowControl p1)
 	{
-		_0024PGb._0024Vyd(_1);
+		_0024nhb._0024Xzd(p1);
 	}
 
-	public WebInfoShowControl _0024wyd()
+	public WebInfoShowControl _0024yzd()
 	{
-		return _0024PGb._0024wyd();
+		return _0024nhb._0024yzd();
 	}
 
-	public void _0024Wyd(ulong _1)
+	public void _0024Yzd(ulong p1)
 	{
-		_0024PGb._0024Wyd(_1);
+		_0024nhb._0024Yzd(p1);
 	}
 
-	public void _0024xyd(ulong _1, int _1)
+	public void _0024zzd(ulong p1, int p2)
 	{
-		_0024PGb._0024xyd(_1, _1);
+		_0024nhb._0024zzd(p1, p2);
 	}
 
-	public void _0024Xyd(ulong _1, int _1)
+	public void _0024Zzd(ulong p1, int p2)
 	{
-		_0024PGb._0024Xyd(_1, _1);
+		_0024nhb._0024Zzd(p1, p2);
 	}
 
-	public void _0024yyd()
+	public void _0024aZd()
 	{
-		_0024PGb._0024yyd();
+		_0024nhb._0024aZd();
 	}
 
-	public void _0024Yyd(int _1)
+	public void _0024AZd(int p1)
 	{
-		_0024PGb._0024Yyd(_1);
+		_0024nhb._0024AZd(p1);
 	}
 
-	public void _0024zyd(int _1)
+	public void _0024bZd(int p1)
 	{
-		_0024PGb._0024zyd(_1);
+		_0024nhb._0024bZd(p1);
 	}
 
-	public void _0024Zyd(int _1)
+	public void _0024BZd(int p1)
 	{
-		_0024PGb._0024Zyd(_1);
+		_0024nhb._0024BZd(p1);
 	}
 
-	public void _0024aYd(ulong _1, int _1)
+	public void _0024cZd(ulong p1, int p2)
 	{
-		_0024PGb._0024aYd(_1, _1);
+		_0024nhb._0024cZd(p1, p2);
 	}
 
-	public void _0024AYd(ulong _1, int _1, AccumulateSelectCardReceiveRewardType _1)
+	public void _0024CZd(ulong p1, int p2, AccumulateSelectCardReceiveRewardType p3)
 	{
-		_0024PGb._0024AYd(_1, _1, _1);
+		_0024nhb._0024CZd(p1, p2, p3);
 	}
 
-	public bool _0024bYd(ulong _1)
+	public bool _0024dZd(ulong p1)
 	{
-		return _0024PGb._0024bYd(_1);
+		return _0024nhb._0024dZd(p1);
 	}
 
-	public int _0024BYd(ulong _1)
+	public int _0024DZd(ulong p1)
 	{
-		return _0024PGb._0024BYd(_1);
+		return _0024nhb._0024DZd(p1);
 	}
 
-	public void _0024cYd(ulong _1)
+	public void _0024eZd(ulong p1)
 	{
-		_0024PGb._0024cYd(_1);
+		_0024nhb._0024eZd(p1);
 	}
 
-	public List<BackFlowRecommendItemInfo> _0024Mtd()
+	public List<BackFlowRecommendItemInfo> _0024Oud()
 	{
-		return _0024Jhb._0024Mtd();
+		return _0024hHb._0024Oud();
 	}
 
-	public List<ConfigDataBackFlowBlessItemInfo> _0024ntd()
+	public List<ConfigDataBackFlowBlessItemInfo> _0024pud()
 	{
-		return _0024Jhb._0024ntd();
+		return _0024hHb._0024pud();
 	}
 
-	public ConfigDataBackFlowBlessItemInfo[] _0024Ntd()
+	public ConfigDataBackFlowBlessItemInfo[] _0024Pud()
 	{
-		return _0024Jhb._0024Ntd();
+		return _0024hHb._0024Pud();
 	}
 
-	public bool _0024nUd(ClientFuncEntry _1)
+	public bool _0024pVd(ClientFuncEntry p1)
 	{
-		return _0024rGb._0024nUd(_1);
+		return _0024Ohb._0024pVd(p1);
 	}
 
-	public void _0024NUd(IEnumerable<ClientFuncEntry> _1)
+	public void _0024PVd(IEnumerable<ClientFuncEntry> p1)
 	{
-		_0024rGb._0024NUd(_1);
+		_0024Ohb._0024PVd(p1);
 	}
 
-	public IEnumerable<SystemPushType> _0024Gzd()
+	public IEnumerable<SystemPushType> _0024IaD()
 	{
-		return _0024EGb._0024Gzd();
+		return _0024chb._0024IaD();
 	}
 
-	public bool _0024hzd()
+	public bool _0024jaD()
 	{
-		return _0024EGb._0024hzd();
+		return _0024chb._0024jaD();
 	}
 
-	public void _0024Hzd()
+	public void _0024JaD()
 	{
-		_0024EGb._0024Hzd();
+		_0024chb._0024JaD();
 	}
 
-	public void _0024nZd(int _1, DateTime _1)
+	public void _0024pAD(int p1, DateTime p2)
 	{
-		_0024sGb._0024nZd(_1, _1);
+		_0024Phb._0024pAD(p1, p2);
 	}
 
-	public int _0024NZd()
+	public int _0024PAD()
 	{
-		return _0024sGb._0024NZd();
+		return _0024Phb._0024PAD();
 	}
 
-	public void _0024mzd(int _1, int _1, string _1)
+	public void _0024oaD(int p1, int p2, string p3)
 	{
-		_0024tGb._0024mzd(_1, _1, _1);
+		_0024Qhb._0024oaD(p1, p2, p3);
 	}
 
-	public void _0024Mzd(string _1)
+	public void _0024OaD(string p1)
 	{
-		_0024tGb._0024Mzd(_1);
+		_0024Qhb._0024OaD(p1);
 	}
 
-	public void _0024nzd(int _1)
+	public void _0024paD(int p1)
 	{
-		_0024tGb._0024nzd(_1);
+		_0024Qhb._0024paD(p1);
 	}
 
-	public IEnumerable<string> _0024jxd()
+	public IEnumerable<string> _0024lyd()
 	{
-		return _0024SGb._0024jxd();
+		return _0024qhb._0024lyd();
 	}
 
-	public void _0024Jxd(string _1, int _1, int _1, DateTime _1, int _1, bool _1, DateTime _1, DateTime _1)
+	public void _0024Lyd(string p1, int p2, int p3, DateTime p4, int p5, bool p6, DateTime p7, DateTime p8)
 	{
-		_0024SGb._0024Jxd(_1, _1, _1, _1, _1, _1, _1, _1);
+		_0024qhb._0024Lyd(p1, p2, p3, p4, p5, p6, p7, p8);
 	}
 
-	public void _0024kxd(string _1)
+	public void _0024myd(string p1)
 	{
-		_0024SGb._0024kxd(_1);
+		_0024qhb._0024myd(p1);
 	}
 
-	public void _0024Kxd(int _1, List<BagItem> _1, DateTime _1)
+	public void _0024Myd(int p1, List<BagItem> p2, DateTime p3)
 	{
-		_0024SGb._0024Kxd(_1, _1, _1);
+		_0024qhb._0024Myd(p1, p2, p3);
 	}
 
-	public bool _0024lxd(ConfigDataGiftStoreItemInfo _1)
+	public bool _0024nyd(ConfigDataGiftStoreItemInfo p1)
 	{
-		return _0024SGb._0024lxd(_1);
+		return _0024qhb._0024nyd(p1);
 	}
 
-	public void _0024FDD(int _1, bool _1, BattleRecord _1)
+	public void _0024HED(int p1, bool p2, BattleRecord p3)
 	{
-		_0024TGb._0024FDD(_1, _1, _1);
+		_0024rhb._0024HED(p1, p2, p3);
 	}
 
-	public void _0024HDD(int _1, out int _1, out int _1)
+	public void _0024JED(int p1, out int p2, out int p3)
 	{
-		_0024TGb._0024HDD(_1, out _1, out _1);
+		_0024rhb._0024JED(p1, out p2, out p3);
 	}
 
-	public void _0024gDD(int _1, int _1)
+	public void _0024iED(int p1, int p2)
 	{
-		_0024TGb._0024gDD(_1, _1);
+		_0024rhb._0024iED(p1, p2);
 	}
 
-	public void _0024GDD(int _1, int _1)
+	public void _0024IED(int p1, int p2)
 	{
-		_0024TGb._0024GDD(_1, _1);
+		_0024rhb._0024IED(p1, p2);
 	}
 
-	public void _0024hDD(int _1, int _1)
+	public void _0024jED(int p1, int p2)
 	{
-		_0024TGb._0024hDD(_1, _1);
+		_0024rhb._0024jED(p1, p2);
 	}
 
-	public bool _0024iDD(ItemType _1, int _1, long _1, int _1, List<int> _1, bool _1, GameFunctionType _1, string _1)
+	public bool _0024kED(ItemType p1, int p2, long p3, int p4, List<int> p5, bool p6, GameFunctionType p7, string p8)
 	{
-		return _0024ygb._0024iDD(_1, _1, _1, _1, _1, _1, _1, _1);
+		return _0024VGb._0024kED(p1, p2, p3, p4, p5, p6, p7, p8);
 	}
 
-	public new bool _0024dFD(int _1, int _1, out int _1)
+	public new bool _0024fGD(int p1, int p2, out int p3)
 	{
-		return _0024ygb._0024dFD(_1, _1, out _1);
+		return _0024VGb._0024fGD(p1, p2, out p3);
 	}
 
-	public void _0024oWd(LockedGameFunction _1, List<LockGameFuncParam> _1)
+	public void _0024qXd(LockedGameFunction p1, List<LockGameFuncParam> p2)
 	{
-		_0024uGb._0024oWd(_1, _1);
+		_0024Rhb._0024qXd(p1, p2);
 	}
 
-	public IEnumerable<LockGameFuncParam> _0024OWd(LockedGameFunction _1)
+	public IEnumerable<LockGameFuncParam> _0024QXd(LockedGameFunction p1)
 	{
-		return _0024uGb._0024OWd(_1);
+		return _0024Rhb._0024QXd(p1);
 	}
 
-	public void _0024lSd(int _1, bool _1)
+	public void _0024nTd(int p1, bool p2)
 	{
-		_0024ehb._0024lSd(_1, _1);
+		_0024BHb._0024nTd(p1, p2);
 	}
 
-	public void _0024LSd(BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024NTd(BattleRecord p1, BattleResultStatInfo p2)
 	{
-		_0024ehb._0024LSd(_1, _1);
+		_0024BHb._0024NTd(p1, p2);
 	}
 
-	public void _0024mSd(int _1, int _1, int _1)
+	public void _0024oTd(int p1, int p2, int p3)
 	{
-		_0024ehb._0024mSd(_1, _1, _1);
+		_0024BHb._0024oTd(p1, p2, p3);
 	}
 
-	public IEnumerable<PlayerTeamBattleFormationInfo.Item> _0024qSd(int _1)
+	public IEnumerable<PlayerTeamBattleFormationInfo.Item> _0024sTd(int p1)
 	{
-		return _0024ehb._0024qSd(_1);
+		return _0024BHb._0024sTd(p1);
 	}
 
-	public void _0024MSd(int _1)
+	public void _0024OTd(int p1)
 	{
-		_0024ehb._0024MSd(_1);
+		_0024BHb._0024OTd(p1);
 	}
 
-	public void _0024nSd(int _1, int _1)
+	public void _0024pTd(int p1, int p2)
 	{
-		_0024ehb._0024nSd(_1, _1);
+		_0024BHb._0024pTd(p1, p2);
 	}
 
-	public int _0024NSd()
+	public int _0024PTd()
 	{
-		return _0024ehb._0024NSd();
+		return _0024BHb._0024PTd();
 	}
 
-	public int _0024oSd()
+	public int _0024qTd()
 	{
-		return _0024ehb._0024oSd();
+		return _0024BHb._0024qTd();
 	}
 
-	public bool _0024OSd()
+	public bool _0024QTd()
 	{
-		return _0024ehb._0024OSd();
+		return _0024BHb._0024QTd();
 	}
 
-	public void _0024pSd(Dictionary<int, int> _1)
+	public void _0024rTd(Dictionary<int, int> p1)
 	{
-		_0024ehb._0024pSd(_1);
+		_0024BHb._0024rTd(p1);
 	}
 
-	public Dictionary<int, int> _0024PSd()
+	public Dictionary<int, int> _0024RTd()
 	{
-		return _0024ehb._0024PSd();
+		return _0024BHb._0024RTd();
 	}
 
-	public void _0024Hyd(bool _1, int _1, BattleRecord _1)
+	public void _0024Jzd(bool p1, int p2, BattleRecord p3)
 	{
-		_0024UGb._0024Hyd(_1, _1, _1);
+		_0024shb._0024Jzd(p1, p2, p3);
 	}
 
-	public void _0024iyd(bool _1, int _1, BattleRecord _1, int _1)
+	public void _0024kzd(bool p1, int p2, BattleRecord p3, int p4)
 	{
-		_0024UGb._0024iyd(_1, _1, _1, _1);
+		_0024shb._0024kzd(p1, p2, p3, p4);
 	}
 
-	public bool _0024XVd(int _1, int _1, int _1, out int _1)
+	public bool _0024ZWd(int p1, int p2, int p3, out int p4)
 	{
-		return _0024vGb._0024XVd(_1, _1, _1, out _1);
+		return _0024Shb._0024ZWd(p1, p2, p3, out p4);
 	}
 
-	public bool _0024yVd(int _1, Dictionary<int, int> _1, out int _1)
+	public bool _0024axd(int p1, Dictionary<int, int> p2, out int p3)
 	{
-		return _0024vGb._0024yVd(_1, _1, out _1);
+		return _0024Shb._0024axd(p1, p2, out p3);
 	}
 
-	public ExchangeStore _0024YVd(int _1)
+	public ExchangeStore _0024Axd(int p1)
 	{
-		return _0024vGb._0024YVd(_1);
+		return _0024Shb._0024Axd(p1);
 	}
 
-	public void _0024zVd(int _1)
+	public void _0024bxd(int p1)
 	{
-		_0024vGb._0024zVd(_1);
+		_0024Shb._0024bxd(p1);
 	}
 
-	public IGlobalEventOfChasm _0024wud()
+	public IGlobalEventOfChasm _0024yvd()
 	{
-		return _0024VGb._0024wud();
+		return _0024thb._0024yvd();
 	}
 
-	public void _0024Wud(ProChasmInfo _1)
+	public void _0024Yvd(ProChasmInfo p1)
 	{
-		_0024VGb._0024Wud(_1);
+		_0024thb._0024Yvd(p1);
 	}
 
-	public void _0024xud(ProChasmInfo _1)
+	public void _0024zvd(ProChasmInfo p1)
 	{
-		_0024VGb._0024xud(_1);
+		_0024thb._0024zvd(p1);
 	}
 
-	public IEnumerable<int> _0024oyd()
+	public IEnumerable<int> _0024qzd()
 	{
-		return _0024wGb._0024oyd();
+		return _0024Thb._0024qzd();
 	}
 
-	public int? _0024Oyd()
+	public int? _0024Qzd()
 	{
-		return _0024wGb._0024Oyd();
+		return _0024Thb._0024Qzd();
 	}
 
-	public void _0024pyd(bool _1, int _1, int _1, int _1, BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024rzd(bool p1, int p2, int p3, int p4, BattleRecord p5, BattleResultStatInfo p6)
 	{
-		_0024wGb._0024pyd(_1, _1, _1, _1, _1, _1);
+		_0024Thb._0024rzd(p1, p2, p3, p4, p5, p6);
 	}
 
-	public void _0024qyd(int _1)
+	public void _0024szd(int p1)
 	{
-		_0024wGb._0024qyd(_1);
+		_0024Thb._0024szd(p1);
 	}
 
-	public bool _0024Qyd(int _1, out int _1, out string _1)
+	public bool _0024Szd(int p1, out int p2, out string p3)
 	{
-		return _0024wGb._0024Qyd(_1, out _1, out _1);
+		return _0024Thb._0024Szd(p1, out p2, out p3);
 	}
 
-	public void _0024Dud(int _1, bool _1, int _1)
+	public void _0024Fvd(int p1, bool p2, int p3)
 	{
-		_0024WGb._0024Dud(_1, _1, _1);
+		_0024uhb._0024Fvd(p1, p2, p3);
 	}
 
-	public int _0024eud(int _1)
+	public int _0024gvd(int p1)
 	{
-		return _0024WGb._0024eud(_1);
+		return _0024uhb._0024gvd(p1);
 	}
 
-	public void _0024Eud(int _1)
+	public void _0024Gvd(int p1)
 	{
-		_0024WGb._0024Eud(_1);
+		_0024uhb._0024Gvd(p1);
 	}
 
-	public void _0024rcD(SoulPlanInfo _1)
+	public void _0024tdD(SoulPlanInfo p1)
 	{
-		_0024xGb._0024rcD(_1);
+		_0024Uhb._0024tdD(p1);
 	}
 
-	public void _0024RcD(int _1)
+	public void _0024TdD(int p1)
 	{
-		_0024xGb._0024RcD(_1);
+		_0024Uhb._0024TdD(p1);
 	}
 
-	public void _0024scD(int _1, int _1)
+	public void _0024udD(int p1, int p2)
 	{
-		_0024xGb._0024scD(_1, _1);
+		_0024Uhb._0024udD(p1, p2);
 	}
 
-	public void _0024ScD(int _1, bool _1)
+	public void _0024UdD(int p1, bool p2)
 	{
-		_0024xGb._0024ScD(_1, _1);
+		_0024Uhb._0024UdD(p1, p2);
 	}
 
-	public IEnumerable<SoulFilterPlanInfo> _0024tcD()
+	public IEnumerable<SoulFilterPlanInfo> _0024vdD()
 	{
-		return _0024xGb._0024tcD();
+		return _0024Uhb._0024vdD();
 	}
 
-	public void _0024TcD(SoulFilterPlanInfo _1)
+	public void _0024VdD(SoulFilterPlanInfo p1)
 	{
-		_0024xGb._0024TcD(_1);
+		_0024Uhb._0024VdD(p1);
 	}
 
-	public void _0024ucD(int _1, SoulFilterPlanInfo _1)
+	public void _0024wdD(int p1, SoulFilterPlanInfo p2)
 	{
-		_0024xGb._0024ucD(_1, _1);
+		_0024Uhb._0024wdD(p1, p2);
 	}
 
-	public void _0024UcD(int _1, string _1)
+	public void _0024WdD(int p1, string p2)
 	{
-		_0024xGb._0024UcD(_1, _1);
+		_0024Uhb._0024WdD(p1, p2);
 	}
 
-	public void _0024vcD(int _1)
+	public void _0024xdD(int p1)
 	{
-		_0024xGb._0024vcD(_1);
+		_0024Uhb._0024xdD(p1);
 	}
 
-	public void _0024VcD(List<SoulFilterPlanInfo> _1)
+	public void _0024XdD(List<SoulFilterPlanInfo> p1)
 	{
-		_0024xGb._0024VcD(_1);
+		_0024Uhb._0024XdD(p1);
 	}
 
-	public void _0024wSd(int _1, int _1, sbyte _1)
+	public void _0024yTd(int p1, int p2, sbyte p3)
 	{
-		_0024XGb._0024wSd(_1, _1, _1);
+		_0024vhb._0024yTd(p1, p2, p3);
 	}
 
-	public void _0024rAD(Dictionary<int, int> _1)
+	public void _0024tBD(Dictionary<int, int> p1)
 	{
-		_0024yGb._0024rAD(_1);
+		_0024Vhb._0024tBD(p1);
 	}
 
-	public BossChallengeEntryInfo _0024UTd(int _1)
+	public BossChallengeEntryInfo _0024WUd(int p1)
 	{
-		return _0024YGb._0024UTd(_1);
-	}
-
-	public int _0024vTd()
-	{
-		return _0024YGb._0024vTd();
-	}
-
-	public void _0024tTd(int _1)
-	{
-		_0024zGb._0024tTd(_1);
-	}
-
-	public void _0024TTd(int _1, int _1)
-	{
-		_0024zGb._0024TTd(_1, _1);
-	}
-
-	public void _0024uTd(bool _1)
-	{
-		_0024zGb._0024uTd(_1);
-	}
-
-	public void _0024pUd(int _1, ClimbTowerEventInfo _1)
-	{
-		_0024ahb._0024pUd(_1, _1);
-	}
-
-	public IStaticActor _0024PUd(int _1, int _1)
-	{
-		return _0024ahb._0024PUd(_1, _1);
-	}
-
-	public bool _0024qUd(int _1, int _1)
-	{
-		return _0024ahb._0024qUd(_1, _1);
-	}
-
-	public int _0024QUd()
-	{
-		return _0024ahb._0024QUd();
-	}
-
-	public int _0024rUd()
-	{
-		return _0024ahb._0024rUd();
-	}
-
-	public bool _0024RUd(int _1)
-	{
-		return _0024ahb._0024RUd(_1);
-	}
-
-	public int _0024QXd()
-	{
-		return _0024Ahb._0024QXd();
-	}
-
-	public void _0024rXd(JiuruTowerType _1, int _1, int _1)
-	{
-		_0024Ahb._0024rXd(_1, _1, _1);
-	}
-
-	public void _0024RXd(JiuruTowerType _1, int _1, int _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, out JiuruTowerBattleFinishInterfaceInfo _1)
-	{
-		_0024Ahb._0024RXd(_1, _1, _1, _1, _1, _1, _1, out _1);
-	}
-
-	public void _0024sXd(int _1)
-	{
-		_0024Ahb._0024sXd(_1);
-	}
-
-	public void _0024SXd(JiuruTowerType _1, int _1, List<BagItem> _1, out JiuruTowerSweepInterfaceInfo _1)
-	{
-		_0024Ahb._0024SXd(_1, _1, _1, out _1);
-	}
-
-	public void _0024PWd(int _1)
-	{
-		_0024bhb._0024PWd(_1);
-	}
-
-	public void _0024Nxd(int _1, GuildBattleAttackBattleInfo _1)
-	{
-		_0024Bhb._0024Nxd(_1, _1);
-	}
-
-	public void _0024oxd(int _1, BattleRecord _1, bool _1)
-	{
-		_0024Bhb._0024oxd(_1, _1, _1);
-	}
-
-	public void _0024Oxd(int _1, GuildBattleAttackBattleInfo _1)
-	{
-		_0024Bhb._0024Oxd(_1, _1);
-	}
-
-	public void _0024pxd(ulong _1, int _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, int _1, out GuildBattleAttackFormationFinishInterfaceInfo _1)
-	{
-		_0024Bhb._0024pxd(_1, _1, _1, _1, _1, _1, _1, out _1);
-	}
-
-	public void _0024Pxd(int _1, GuildBattlePVEBattleInfo _1)
-	{
-		_0024Bhb._0024Pxd(_1, _1);
-	}
-
-	public void _0024qxd(int _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, int _1, GuildBattlePVEFinishInterfaceInfo _1)
-	{
-		_0024Bhb._0024qxd(_1, _1, _1, _1, _1, _1, _1);
-	}
-
-	public void _0024Qxd(List<BagItem> _1)
-	{
-		_0024Bhb._0024Qxd(_1);
-	}
-
-	public int _0024rxd()
-	{
-		return _0024Bhb._0024rxd();
-	}
-
-	public bool _0024Rxd(int _1)
-	{
-		return _0024Bhb._0024Rxd(_1);
-	}
-
-	public HashSet<int> _0024sxd(int _1)
-	{
-		return _0024Bhb._0024sxd(_1);
-	}
-
-	public void _0024Sxd(int _1, List<BagItem> _1)
-	{
-		_0024Bhb._0024Sxd(_1, _1);
-	}
-
-	public void _0024vxd(int _1, int _1, int _1, HomeTravelHistoryInfo _1)
-	{
-		_0024chb._0024vxd(_1, _1, _1, _1);
-	}
-
-	public void _0024Vxd(int _1, int _1, int _1, HomeTravelHistoryInfo _1)
-	{
-		_0024chb._0024Vxd(_1, _1, _1, _1);
-	}
-
-	public void _0024wxd(Dictionary<int, int> _1, Dictionary<int, int> _1)
-	{
-		_0024chb._0024wxd(_1, _1);
-	}
-
-	public void _0024Wxd(int _1)
-	{
-		_0024chb._0024Wxd(_1);
-	}
-
-	public void _0024dXd(int _1, List<BagItem> _1, int _1)
-	{
-		_0024chb._0024dXd(_1, _1, _1);
-	}
-
-	public void _0024Xxd(int _1, int _1, int _1, DateTime _1, DateTime _1, List<PlantSeedEventInfo> _1)
-	{
-		_0024chb._0024Xxd(_1, _1, _1, _1, _1, _1);
-	}
-
-	public void _0024yxd(int _1, IEnumerable<PlantSeedEventInfo> _1)
-	{
-		_0024chb._0024yxd(_1, _1);
-	}
-
-	public void _0024Yxd(DateTime _1)
-	{
-		_0024chb._0024Yxd(_1);
-	}
-
-	public void _0024zxd()
-	{
-		_0024chb._0024zxd();
-	}
-
-	public void _0024Zxd(HomeAutoData _1)
-	{
-		_0024chb._0024Zxd(_1);
-	}
-
-	public void _0024aXd(DateTime _1)
-	{
-		_0024chb._0024aXd(_1);
-	}
-
-	public List<ItemInfo> _0024AXd()
-	{
-		return _0024chb._0024AXd();
-	}
-
-	public List<ItemInfo> _0024bXd(List<HomeAutoTravelData> _1, int _1)
-	{
-		return _0024chb._0024bXd(_1, _1);
-	}
-
-	public int _0024BXd(List<HomeAutoTravelData> _1)
-	{
-		return _0024chb._0024BXd(_1);
-	}
-
-	public void _0024cXd(List<HomeTravelInfo> _1)
-	{
-		_0024chb._0024cXd(_1);
-	}
-
-	public void _0024CXd(Dictionary<int, int> _1, Dictionary<int, int> _1)
-	{
-		_0024chb._0024CXd(_1, _1);
-	}
-
-	public int _0024wTd()
-	{
-		return _0024dhb._0024wTd();
-	}
-
-	public void _0024WTd(int _1, bool _1, bool _1, List<int> _1)
-	{
-		_0024dhb._0024WTd(_1, _1, _1, _1);
-	}
-
-	public void _0024xTd(int _1)
-	{
-		_0024dhb._0024xTd(_1);
-	}
-
-	public void _0024SUd(int _1, bool _1)
-	{
-		_0024Dhb._0024SUd(_1, _1);
-	}
-
-	public void _0024tUd(int _1, bool _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, out CliqueChallengeBattleFinishInterfaceInfo _1)
-	{
-		_0024Dhb._0024tUd(_1, _1, _1, _1, _1, _1, out _1);
-	}
-
-	public void _0024TUd(CliqueChallengeEventInfo _1)
-	{
-		_0024Dhb._0024TUd(_1);
-	}
-
-	public void _0024uUd(List<CliqueChallengeEventInfo> _1)
-	{
-		_0024Dhb._0024uUd(_1);
-	}
-
-	public void _0024UUd(List<CliqueChallengeCliqueType> _1, int _1, List<BagItem> _1)
-	{
-		_0024Dhb._0024UUd(_1, _1, _1);
-	}
-
-	public void _0024vUd(List<BagItem> _1)
-	{
-		_0024Dhb._0024vUd(_1);
-	}
-
-	public CliqueChallengeEventInfo _0024VUd(int _1)
-	{
-		return _0024Dhb._0024VUd(_1);
-	}
-
-	public CliqueChallenge _0024wUd()
-	{
-		return _0024Dhb._0024wUd();
-	}
-
-	public int _0024WUd()
-	{
-		return _0024Dhb._0024WUd();
+		return _0024whb._0024WUd(p1);
 	}
 
 	public int _0024xUd()
 	{
-		return _0024Dhb._0024xUd();
+		return _0024whb._0024xUd();
 	}
 
-	public CliqueChallengeCollectLimitOpenInfo _0024XUd(CliqueChallengeCliqueType _1)
+	public void _0024vUd(int p1)
 	{
-		return _0024Dhb._0024XUd(_1);
+		_0024Whb._0024vUd(p1);
 	}
 
-	public void _0024yUd(int _1, List<BagItem> _1)
+	public void _0024VUd(int p1, int p2)
 	{
-		_0024Dhb._0024yUd(_1, _1);
+		_0024Whb._0024VUd(p1, p2);
 	}
 
-	public void _0024YUd(int _1, int _1, List<BagItem> _1)
+	public void _0024wUd(bool p1)
 	{
-		_0024Dhb._0024YUd(_1, _1, _1);
+		_0024Whb._0024wUd(p1);
 	}
 
-	public void _0024ACD(int _1)
+	public void _0024rVd(int p1, ClimbTowerEventInfo p2)
 	{
-		_0024fhb._0024ACD(_1);
+		_0024Xhb._0024rVd(p1, p2);
 	}
 
-	public void _0024bCD(int _1, bool _1, BattleRecord _1, List<int> _1)
+	public IStaticActor _0024RVd(int p1, int p2)
 	{
-		_0024fhb._0024bCD(_1, _1, _1, _1);
+		return _0024Xhb._0024RVd(p1, p2);
 	}
 
-	public void _0024BCD(out int _1, out int _1)
+	public bool _0024sVd(int p1, int p2)
 	{
-		_0024fhb._0024BCD(out _1, out _1);
+		return _0024Xhb._0024sVd(p1, p2);
 	}
 
-	public void _0024izd(int _1, IDictionary<int, int> _1, IEnumerable<PrizeRecord> _1, int _1)
+	public int _0024SVd()
 	{
-		_0024Ehb._0024izd(_1, _1, _1, _1);
+		return _0024Xhb._0024SVd();
 	}
 
-	public bool _0024JXd(JewelryPlanInfo _1)
+	public int _0024tVd()
 	{
-		return _0024Fhb._0024JXd(_1);
+		return _0024Xhb._0024tVd();
 	}
 
-	public bool _0024kXd(int _1, int _1)
+	public bool _0024TVd(int p1)
+	{
+		return _0024Xhb._0024TVd(p1);
+	}
+
+	public int _0024SYd()
+	{
+		return _0024yhb._0024SYd();
+	}
+
+	public void _0024tYd(JiuruTowerType p1, int p2, int p3)
+	{
+		_0024yhb._0024tYd(p1, p2, p3);
+	}
+
+	public void _0024TYd(JiuruTowerType p1, int p2, int p3, BattleRecord p4, bool p5, List<int> p6, List<BagItem> p7, out JiuruTowerBattleFinishInterfaceInfo p8)
+	{
+		_0024yhb._0024TYd(p1, p2, p3, p4, p5, p6, p7, out p8);
+	}
+
+	public void _0024uYd(int p1)
+	{
+		_0024yhb._0024uYd(p1);
+	}
+
+	public void _0024UYd(JiuruTowerType p1, int p2, List<BagItem> p3, out JiuruTowerSweepInterfaceInfo p4)
+	{
+		_0024yhb._0024UYd(p1, p2, p3, out p4);
+	}
+
+	public void _0024RXd(int p1)
+	{
+		_0024Yhb._0024RXd(p1);
+	}
+
+	public void _0024Pyd(int p1, GuildBattleAttackBattleInfo p2)
+	{
+		_0024zhb._0024Pyd(p1, p2);
+	}
+
+	public void _0024qyd(int p1, BattleRecord p2, bool p3)
+	{
+		_0024zhb._0024qyd(p1, p2, p3);
+	}
+
+	public void _0024Qyd(int p1, GuildBattleAttackBattleInfo p2)
+	{
+		_0024zhb._0024Qyd(p1, p2);
+	}
+
+	public void _0024ryd(ulong p1, int p2, BattleRecord p3, bool p4, List<int> p5, List<BagItem> p6, int p7, out GuildBattleAttackFormationFinishInterfaceInfo p8)
+	{
+		_0024zhb._0024ryd(p1, p2, p3, p4, p5, p6, p7, out p8);
+	}
+
+	public void _0024Ryd(int p1, GuildBattlePVEBattleInfo p2)
+	{
+		_0024zhb._0024Ryd(p1, p2);
+	}
+
+	public void _0024syd(int p1, BattleRecord p2, bool p3, List<int> p4, List<BagItem> p5, int p6, GuildBattlePVEFinishInterfaceInfo p7)
+	{
+		_0024zhb._0024syd(p1, p2, p3, p4, p5, p6, p7);
+	}
+
+	public void _0024Syd(List<BagItem> p1)
+	{
+		_0024zhb._0024Syd(p1);
+	}
+
+	public int _0024tyd()
+	{
+		return _0024zhb._0024tyd();
+	}
+
+	public bool _0024Tyd(int p1)
+	{
+		return _0024zhb._0024Tyd(p1);
+	}
+
+	public HashSet<int> _0024uyd(int p1)
+	{
+		return _0024zhb._0024uyd(p1);
+	}
+
+	public void _0024Uyd(int p1, List<BagItem> p2)
+	{
+		_0024zhb._0024Uyd(p1, p2);
+	}
+
+	public void _0024xyd(int p1, int p2, int p3, HomeTravelHistoryInfo p4)
+	{
+		_0024Zhb._0024xyd(p1, p2, p3, p4);
+	}
+
+	public void _0024Xyd(int p1, int p2, int p3, HomeTravelHistoryInfo p4)
+	{
+		_0024Zhb._0024Xyd(p1, p2, p3, p4);
+	}
+
+	public void _0024yyd(Dictionary<int, int> p1, Dictionary<int, int> p2)
+	{
+		_0024Zhb._0024yyd(p1, p2);
+	}
+
+	public void _0024Yyd(int p1)
+	{
+		_0024Zhb._0024Yyd(p1);
+	}
+
+	public void _0024fYd(int p1, List<BagItem> p2, int p3)
+	{
+		_0024Zhb._0024fYd(p1, p2, p3);
+	}
+
+	public void _0024Zyd(int p1, int p2, int p3, DateTime p4, DateTime p5, List<PlantSeedEventInfo> p6)
+	{
+		_0024Zhb._0024Zyd(p1, p2, p3, p4, p5, p6);
+	}
+
+	public void _0024aYd(int p1, IEnumerable<PlantSeedEventInfo> p2)
+	{
+		_0024Zhb._0024aYd(p1, p2);
+	}
+
+	public void _0024AYd(DateTime p1)
+	{
+		_0024Zhb._0024AYd(p1);
+	}
+
+	public void _0024bYd()
+	{
+		_0024Zhb._0024bYd();
+	}
+
+	public void _0024BYd(HomeAutoData p1)
+	{
+		_0024Zhb._0024BYd(p1);
+	}
+
+	public void _0024cYd(DateTime p1)
+	{
+		_0024Zhb._0024cYd(p1);
+	}
+
+	public List<ItemInfo> _0024CYd()
+	{
+		return _0024Zhb._0024CYd();
+	}
+
+	public List<ItemInfo> _0024dYd(List<HomeAutoTravelData> p1, int p2)
+	{
+		return _0024Zhb._0024dYd(p1, p2);
+	}
+
+	public int _0024DYd(List<HomeAutoTravelData> p1)
+	{
+		return _0024Zhb._0024DYd(p1);
+	}
+
+	public void _0024eYd(List<HomeTravelInfo> p1)
+	{
+		_0024Zhb._0024eYd(p1);
+	}
+
+	public void _0024EYd(Dictionary<int, int> p1, Dictionary<int, int> p2)
+	{
+		_0024Zhb._0024EYd(p1, p2);
+	}
+
+	public int _0024yUd()
+	{
+		return _0024AHb._0024yUd();
+	}
+
+	public void _0024YUd(int p1, bool p2, bool p3, List<int> p4)
+	{
+		_0024AHb._0024YUd(p1, p2, p3, p4);
+	}
+
+	public void _0024zUd(int p1)
+	{
+		_0024AHb._0024zUd(p1);
+	}
+
+	public void _0024UVd(int p1, bool p2)
+	{
+		_0024bHb._0024UVd(p1, p2);
+	}
+
+	public void _0024vVd(int p1, bool p2, BattleRecord p3, bool p4, List<int> p5, List<BagItem> p6, out CliqueChallengeBattleFinishInterfaceInfo p7)
+	{
+		_0024bHb._0024vVd(p1, p2, p3, p4, p5, p6, out p7);
+	}
+
+	public void _0024VVd(CliqueChallengeEventInfo p1)
+	{
+		_0024bHb._0024VVd(p1);
+	}
+
+	public void _0024wVd(List<CliqueChallengeEventInfo> p1)
+	{
+		_0024bHb._0024wVd(p1);
+	}
+
+	public void _0024WVd(List<CliqueChallengeCliqueType> p1, int p2, List<BagItem> p3)
+	{
+		_0024bHb._0024WVd(p1, p2, p3);
+	}
+
+	public void _0024xVd(List<BagItem> p1)
+	{
+		_0024bHb._0024xVd(p1);
+	}
+
+	public CliqueChallengeEventInfo _0024XVd(int p1)
+	{
+		return _0024bHb._0024XVd(p1);
+	}
+
+	public CliqueChallenge _0024yVd()
+	{
+		return _0024bHb._0024yVd();
+	}
+
+	public int _0024YVd()
+	{
+		return _0024bHb._0024YVd();
+	}
+
+	public int _0024zVd()
+	{
+		return _0024bHb._0024zVd();
+	}
+
+	public CliqueChallengeCollectLimitOpenInfo _0024ZVd(CliqueChallengeCliqueType p1)
+	{
+		return _0024bHb._0024ZVd(p1);
+	}
+
+	public void _0024awd(int p1, List<BagItem> p2)
+	{
+		_0024bHb._0024awd(p1, p2);
+	}
+
+	public void _0024Awd(int p1, int p2, List<BagItem> p3)
+	{
+		_0024bHb._0024Awd(p1, p2, p3);
+	}
+
+	public void _0024CDD(int p1)
+	{
+		_0024CHb._0024CDD(p1);
+	}
+
+	public void _0024dDD(int p1, bool p2, BattleRecord p3, List<int> p4)
+	{
+		_0024CHb._0024dDD(p1, p2, p3, p4);
+	}
+
+	public void _0024DDD(out int p1, out int p2)
+	{
+		_0024CHb._0024DDD(out p1, out p2);
+	}
+
+	public void _0024kaD(int p1, IDictionary<int, int> p2, IEnumerable<PrizeRecord> p3, int p4)
+	{
+		_0024cHb._0024kaD(p1, p2, p3, p4);
+	}
+
+	public bool _0024LYd(JewelryPlanInfo p1)
+	{
+		return _0024dHb._0024LYd(p1);
+	}
+
+	public bool _0024mYd(int p1, int p2)
 	{
 		throw new NotImplementedException();
 	}
 
-	public bool _0024KXd(int _1, int _1)
+	public bool _0024MYd(int p1, int p2)
 	{
-		return _0024Fhb._0024KXd(_1, _1);
+		return _0024dHb._0024MYd(p1, p2);
 	}
 
-	public int _0024NdD()
+	public int _0024PeD()
 	{
-		return _0024ghb._0024NdD();
+		return _0024DHb._0024PeD();
 	}
 
-	public void _0024odD(int _1, int _1, IEnumerable<int> _1)
+	public void _0024qeD(int p1, int p2, IEnumerable<int> p3)
 	{
-		_0024ghb._0024odD(_1, _1, _1);
+		_0024DHb._0024qeD(p1, p2, p3);
 	}
 
-	public void _0024OdD(bool _1, TianDiZhanJiChallengeLevelInfo _1, BattleResultStatInfo _1)
+	public void _0024QeD(bool p1, TianDiZhanJiChallengeLevelInfo p2, BattleResultStatInfo p3)
 	{
-		_0024ghb._0024OdD(_1, _1, _1);
+		_0024DHb._0024QeD(p1, p2, p3);
 	}
 
-	public void _0024pdD(int _1)
+	public void _0024reD(int p1)
 	{
-		_0024ghb._0024pdD(_1);
+		_0024DHb._0024reD(p1);
 	}
 
-	public int _0024PdD(TianDiZhanJiChallengeLevelInfo _1)
+	public int _0024ReD(TianDiZhanJiChallengeLevelInfo p1)
 	{
-		return _0024ghb._0024PdD(_1);
+		return _0024DHb._0024ReD(p1);
 	}
 
-	public void _0024kCD(List<TearlessGateResultInfo> _1)
+	public void _0024mDD(List<TearlessGateResultInfo> p1)
 	{
-		_0024hhb._0024kCD(_1);
+		_0024EHb._0024mDD(p1);
 	}
 
-	public void _0024KCD()
+	public void _0024MDD()
 	{
-		_0024hhb._0024KCD();
+		_0024EHb._0024MDD();
 	}
 
-	public void _0024lCD(List<TearlessGateResultInfo> _1)
+	public void _0024nDD(List<TearlessGateResultInfo> p1)
 	{
-		_0024hhb._0024lCD(_1);
+		_0024EHb._0024nDD(p1);
 	}
 
-	public void _0024LCD(List<TearlessGateResultInfo> _1)
+	public void _0024NDD(List<TearlessGateResultInfo> p1)
 	{
-		_0024hhb._0024LCD(_1);
+		_0024EHb._0024NDD(p1);
 	}
 
-	public void _0024mCD(Grid2D _1, List<int> _1, int _1)
+	public void _0024oDD(Grid2D p1, List<int> p2, int p3)
 	{
-		_0024hhb._0024mCD(_1, _1, _1);
+		_0024EHb._0024oDD(p1, p2, p3);
 	}
 
-	public void _0024MCD(Grid2D _1, BattleRecord _1, TearlessGateBattleFinishResult _1)
+	public void _0024ODD(Grid2D p1, BattleRecord p2, TearlessGateBattleFinishResult p3)
 	{
-		_0024hhb._0024MCD(_1, _1, _1);
+		_0024EHb._0024ODD(p1, p2, p3);
 	}
 
-	public void _0024nCD(List<BagItem> _1)
+	public void _0024pDD(List<BagItem> p1)
 	{
-		_0024hhb._0024nCD(_1);
+		_0024EHb._0024pDD(p1);
 	}
 
-	public void _0024NCD(List<TearlessGateResultInfo> _1)
+	public void _0024PDD(List<TearlessGateResultInfo> p1)
 	{
-		_0024hhb._0024NCD(_1);
+		_0024EHb._0024PDD(p1);
 	}
 
-	public void _0024oCD()
+	public void _0024qDD()
 	{
-		_0024hhb._0024oCD();
+		_0024EHb._0024qDD();
 	}
 
-	public void _0024OCD(TearlessGateGameInfo _1)
+	public void _0024QDD(TearlessGateGameInfo p1)
 	{
-		_0024hhb._0024OCD(_1);
+		_0024EHb._0024QDD(p1);
 	}
 
-	public TearlessGateGameInfo _0024pCD()
+	public TearlessGateGameInfo _0024rDD()
 	{
-		return _0024hhb._0024pCD();
+		return _0024EHb._0024rDD();
 	}
 
-	public TearlessGateLevelInfo _0024PCD()
+	public TearlessGateLevelInfo _0024RDD()
 	{
-		return _0024hhb._0024PCD();
+		return _0024EHb._0024RDD();
 	}
 
-	public TearlessGateGridInfo[,] _0024qCD()
+	public TearlessGateGridInfo[,] _0024sDD()
 	{
-		return _0024hhb._0024qCD();
+		return _0024EHb._0024sDD();
 	}
 
-	public HashSet<int> _0024QCD()
+	public HashSet<int> _0024SDD()
 	{
-		return _0024hhb._0024QCD();
+		return _0024EHb._0024SDD();
 	}
 
-	public int _0024rCD()
+	public int _0024tDD()
 	{
-		return _0024hhb._0024rCD();
+		return _0024EHb._0024tDD();
 	}
 
-	public bool _0024RCD(Grid2D _1, int _1, int _1, List<TearlessGateResultInfo> _1, out int _1)
+	public bool _0024TDD(Grid2D p1, int p2, int p3, List<TearlessGateResultInfo> p4, out int p5)
 	{
-		return _0024hhb._0024RCD(_1, _1, _1, _1, out _1);
+		return _0024EHb._0024TDD(p1, p2, p3, p4, out p5);
 	}
 
-	public IEnumerable<TearlessGateStoreItem> _0024sCD(Grid2D _1)
+	public IEnumerable<TearlessGateStoreItem> _0024uDD(Grid2D p1)
 	{
-		return _0024hhb._0024sCD(_1);
+		return _0024EHb._0024uDD(p1);
 	}
 
-	public bool _0024tCD(int _1, int _1, List<TearlessGateResultInfo> _1, out int _1)
+	public bool _0024vDD(int p1, int p2, List<TearlessGateResultInfo> p3, out int p4)
 	{
-		return _0024hhb._0024tCD(_1, _1, _1, out _1);
+		return _0024EHb._0024vDD(p1, p2, p3, out p4);
 	}
 
-	public IEnumerable<TearlessGateStoreItem> _0024TCD()
+	public IEnumerable<TearlessGateStoreItem> _0024VDD()
 	{
-		return _0024hhb._0024TCD();
+		return _0024EHb._0024VDD();
 	}
 
-	public bool _0024uCD(List<TearlessGateStoreItem> _1)
+	public bool _0024wDD(List<TearlessGateStoreItem> p1)
 	{
-		return _0024hhb._0024uCD(_1);
+		return _0024EHb._0024wDD(p1);
 	}
 
-	public TearlessGateStoreItem _0024SCD(Grid2D _1, int _1)
+	public TearlessGateStoreItem _0024UDD(Grid2D p1, int p2)
 	{
-		return _0024hhb._0024SCD(_1, _1);
+		return _0024EHb._0024UDD(p1, p2);
 	}
 
-	public void _0024UCD(int _1, Grid2D _1, List<TearlessGateResultInfo> _1)
+	public void _0024WDD(int p1, Grid2D p2, List<TearlessGateResultInfo> p3)
 	{
-		_0024hhb._0024UCD(_1, _1, _1);
+		_0024EHb._0024WDD(p1, p2, p3);
 	}
 
-	public bool _0024vCD(int _1, Grid2D _1, out int _1)
+	public bool _0024xDD(int p1, Grid2D p2, out int p3)
 	{
-		return _0024hhb._0024vCD(_1, _1, out _1);
+		return _0024EHb._0024xDD(p1, p2, out p3);
 	}
 
-	public bool _0024jdD(int _1, out int _1)
+	public bool _0024leD(int p1, out int p2)
 	{
-		return _0024hhb._0024jdD(_1, out _1);
+		return _0024EHb._0024leD(p1, out p2);
 	}
 
-	public void _0024JdD(int _1)
+	public void _0024LeD(int p1)
 	{
-		_0024hhb._0024JdD(_1);
+		_0024EHb._0024LeD(p1);
 	}
 
-	public ConfigDataTearlessGateFacultyLevelInfo _0024kdD(int _1)
+	public ConfigDataTearlessGateFacultyLevelInfo _0024meD(int p1)
 	{
-		return _0024hhb._0024kdD(_1);
+		return _0024EHb._0024meD(p1);
 	}
 
-	public ConfigDataTearlessGateFacultyLevelInfo _0024KdD(int _1, out int _1)
+	public ConfigDataTearlessGateFacultyLevelInfo _0024MeD(int p1, out int p2)
 	{
-		return _0024hhb._0024KdD(_1, out _1);
+		return _0024EHb._0024MeD(p1, out p2);
 	}
 
-	public int _0024ldD(int _1)
+	public int _0024neD(int p1)
 	{
-		return _0024hhb._0024ldD(_1);
+		return _0024EHb._0024neD(p1);
 	}
 
-	public int _0024LdD(ConfigDataTearlessGateFacultyInfo _1)
+	public int _0024NeD(ConfigDataTearlessGateFacultyInfo p1)
 	{
-		return _0024hhb._0024LdD(_1);
+		return _0024EHb._0024NeD(p1);
 	}
 
-	public bool _0024mdD(ConfigDataTearlessGateFacultyLevelInfo _1)
+	public bool _0024oeD(ConfigDataTearlessGateFacultyLevelInfo p1)
 	{
-		return _0024hhb._0024mdD(_1);
+		return _0024EHb._0024oeD(p1);
 	}
 
-	public void _0024zCD(int _1)
+	public void _0024beD(int p1)
 	{
-		_0024hhb._0024zCD(_1);
+		_0024EHb._0024beD(p1);
 	}
 
-	public void _0024ZCD(int _1)
+	public void _0024BeD(int p1)
 	{
-		_0024hhb._0024ZCD(_1);
+		_0024EHb._0024BeD(p1);
 	}
 
-	public void _0024adD(int _1, int _1)
+	public void _0024ceD(int p1, int p2)
 	{
-		_0024hhb._0024adD(_1, _1);
+		_0024EHb._0024ceD(p1, p2);
 	}
 
-	public bool _0024AdD(int _1)
+	public bool _0024CeD(int p1)
 	{
-		return _0024hhb._0024AdD(_1);
+		return _0024EHb._0024CeD(p1);
 	}
 
-	public bool _0024bdD(int _1)
+	public bool _0024deD(int p1)
 	{
-		return _0024hhb._0024bdD(_1);
+		return _0024EHb._0024deD(p1);
 	}
 
-	public bool _0024BdD(int _1)
+	public bool _0024DeD(int p1)
 	{
-		return _0024hhb._0024BdD(_1);
+		return _0024EHb._0024DeD(p1);
 	}
 
-	public int _0024cdD(int _1)
+	public int _0024eeD(int p1)
 	{
-		return _0024hhb._0024cdD(_1);
+		return _0024EHb._0024eeD(p1);
 	}
 
-	public bool _0024CdD(int _1, int _1)
+	public bool _0024EeD(int p1, int p2)
 	{
-		return _0024hhb._0024CdD(_1, _1);
+		return _0024EHb._0024EeD(p1, p2);
 	}
 
-	public IEnumerable<int> _0024WCD()
+	public IEnumerable<int> _0024YDD()
 	{
-		return _0024hhb._0024WCD();
+		return _0024EHb._0024YDD();
 	}
 
-	public int _0024xCD(int _1, int _1 = 0)
+	public int _0024zDD(int p1, int p2 = 0)
 	{
-		return _0024hhb._0024xCD(_1, _1);
+		return _0024EHb._0024zDD(p1, p2);
 	}
 
-	public int _0024XCD(int _1)
+	public int _0024ZDD(int p1)
 	{
-		return _0024hhb._0024XCD(_1);
+		return _0024EHb._0024ZDD(p1);
 	}
 
-	public int _0024yCD(int _1, int _1 = 0)
+	public int _0024aeD(int p1, int p2 = 0)
 	{
-		return _0024hhb._0024yCD(_1, _1);
+		return _0024EHb._0024aeD(p1, p2);
 	}
 
-	public int _0024YCD(int _1)
+	public int _0024AeD(int p1)
 	{
-		return _0024hhb._0024YCD(_1);
+		return _0024EHb._0024AeD(p1);
 	}
 
-	public ITearlessGateBuf _0024ddD(int _1)
+	public ITearlessGateBuf _0024feD(int p1)
 	{
-		return _0024hhb._0024ddD(_1);
+		return _0024EHb._0024feD(p1);
 	}
 
-	public void _0024DdD(int _1, Grid2D _1, int _1, List<TearlessGateResultInfo> _1)
+	public void _0024FeD(int p1, Grid2D p2, int p3, List<TearlessGateResultInfo> p4)
 	{
-		_0024hhb._0024DdD(_1, _1, _1, _1);
+		_0024EHb._0024FeD(p1, p2, p3, p4);
 	}
 
-	public int _0024edD(int _1)
+	public int _0024geD(int p1)
 	{
-		return _0024hhb._0024edD(_1);
+		return _0024EHb._0024geD(p1);
 	}
 
-	public int _0024EdD()
+	public int _0024GeD()
 	{
-		return _0024hhb._0024EdD();
+		return _0024EHb._0024GeD();
 	}
 
-	public void _0024MdD(List<TianDiJourneyMilestoneRankQueryItem> _1)
+	public void _0024OeD(List<TianDiJourneyMilestoneRankQueryItem> p1)
 	{
-		_0024Ghb._0024MdD(_1);
+		_0024eHb._0024OeD(p1);
 	}
 
-	public void _0024ndD(List<TianDiJourneyAbyssChallengeHardItem> _1)
+	public void _0024peD(List<TianDiJourneyAbyssChallengeHardItem> p1)
 	{
-		_0024Ghb._0024ndD(_1);
+		_0024eHb._0024peD(p1);
 	}
 
-	public void _0024yvd(int _1, List<DunHuangMuralRegionInfo> _1)
+	public void _0024aWd(int p1, List<DunHuangMuralRegionInfo> p2)
 	{
-		_0024Hhb._0024yvd(_1, _1);
+		_0024fHb._0024aWd(p1, p2);
 	}
 
-	public void _0024Yvd(int _1)
+	public void _0024AWd(int p1)
 	{
-		_0024Hhb._0024Yvd(_1);
+		_0024fHb._0024AWd(p1);
 	}
 
-	public void _0024vwd(int _1, int _1, List<int> _1)
+	public void _0024xxd(int p1, int p2, List<int> p3)
 	{
-		_0024ihb._0024vwd(_1, _1, _1);
+		_0024FHb._0024xxd(p1, p2, p3);
 	}
 
-	public void _0024Vwd(List<FishScoreInfo> _1)
+	public void _0024Xxd(List<FishScoreInfo> p1)
 	{
-		_0024ihb._0024Vwd(_1);
+		_0024FHb._0024Xxd(p1);
 	}
 
-	public int _0024wwd(int _1)
+	public int _0024yxd(int p1)
 	{
-		return _0024ihb._0024wwd(_1);
+		return _0024FHb._0024yxd(p1);
 	}
 
-	public bool _0024Wwd(int _1)
+	public bool _0024Yxd(int p1)
 	{
-		return _0024ihb._0024Wwd(_1);
+		return _0024FHb._0024Yxd(p1);
 	}
 
-	public bool _0024xwd()
+	public bool _0024zxd()
 	{
-		return _0024ihb._0024xwd();
+		return _0024FHb._0024zxd();
 	}
 
-	public FishScoreInfo _0024Xwd()
+	public FishScoreInfo _0024Zxd()
 	{
-		return _0024ihb._0024Xwd();
+		return _0024FHb._0024Zxd();
 	}
 
-	public void _0024awd(int _1)
+	public void _0024cxd(int p1)
 	{
-		_0024Ihb._0024awd(_1);
+		_0024gHb._0024cxd(p1);
 	}
 
-	public void _0024Awd(int _1, int _1)
+	public void _0024Cxd(int p1, int p2)
 	{
-		_0024Ihb._0024Awd(_1, _1);
+		_0024gHb._0024Cxd(p1, p2);
 	}
 
-	public void _0024bwd(int _1)
+	public void _0024dxd(int p1)
 	{
-		_0024Ihb._0024bwd(_1);
+		_0024gHb._0024dxd(p1);
 	}
 
-	public void _0024Bwd(int _1, int _1)
+	public void _0024Dxd(int p1, int p2)
 	{
-		_0024Ihb._0024Bwd(_1, _1);
+		_0024gHb._0024Dxd(p1, p2);
 	}
 
-	public void _0024cwd(int _1, int _1)
+	public void _0024exd(int p1, int p2)
 	{
-		_0024Ihb._0024cwd(_1, _1);
+		_0024gHb._0024exd(p1, p2);
 	}
 
-	public void _0024Cwd(int _1, int _1, int _1)
+	public void _0024Exd(int p1, int p2, int p3)
 	{
-		_0024Ihb._0024Cwd(_1, _1, _1);
+		_0024gHb._0024Exd(p1, p2, p3);
 	}
 
-	public void _0024dwd(int _1, int _1, int _1)
+	public void _0024fxd(int p1, int p2, int p3)
 	{
-		_0024Ihb._0024dwd(_1, _1, _1);
+		_0024gHb._0024fxd(p1, p2, p3);
 	}
 
-	public void _0024Dwd(int _1, int _1, List<BagItem> _1, out Dictionary<int, int> _1, out int _1)
+	public void _0024Fxd(int p1, int p2, List<BagItem> p3, out Dictionary<int, int> p4, out int p5)
 	{
-		_0024Ihb._0024Dwd(_1, _1, _1, out _1, out _1);
+		_0024gHb._0024Fxd(p1, p2, p3, out p4, out p5);
 	}
 
-	public void _0024Ewd(int _1, int _1)
+	public void _0024Gxd(int p1, int p2)
 	{
-		_0024Ihb._0024Ewd(_1, _1);
+		_0024gHb._0024Gxd(p1, p2);
 	}
 
-	public FaBaoFormationSetupActor _0024ewd(int _1)
+	public FaBaoFormationSetupActor _0024gxd(int p1)
 	{
-		return _0024Ihb._0024ewd(_1);
+		return _0024gHb._0024gxd(p1);
 	}
 
-	public bool _0024fwd(BattleType _1, List<int> _1, out List<ConfigDataFaBaoAttachEnergyActivityInfo> _1, out int _1)
+	public bool _0024hxd(BattleType p1, List<int> p2, out List<ConfigDataFaBaoAttachEnergyActivityInfo> p3, out int p4)
 	{
-		return _0024Ihb._0024fwd(_1, _1, out _1, out _1);
+		return _0024gHb._0024hxd(p1, p2, out p3, out p4);
 	}
 
-	public void _0024Fwd(Dictionary<int, int> _1)
+	public void _0024Hxd(Dictionary<int, int> p1)
 	{
-		_0024Ihb._0024Fwd(_1);
+		_0024gHb._0024Hxd(p1);
 	}
 
-	public int _0024gwd()
+	public int _0024ixd()
 	{
-		return _0024Ihb._0024gwd();
+		return _0024gHb._0024ixd();
 	}
 
-	public IFaBaoActor _0024hwd(int _1, int _1)
+	public IFaBaoActor _0024jxd(int p1, int p2)
 	{
-		return _0024Ihb._0024hwd(_1, _1);
+		return _0024gHb._0024jxd(p1, p2);
 	}
 
-	public IFaBaoActor _0024Hwd(int _1, int _1, Dictionary<int, int> _1)
+	public IFaBaoActor _0024Jxd(int p1, int p2, Dictionary<int, int> p3)
 	{
-		return _0024Ihb._0024Hwd(_1, _1, _1);
+		return _0024gHb._0024Jxd(p1, p2, p3);
 	}
 
-	public void _0024keD(int _1, int _1, bool _1, int _1)
+	public void _0024mfD(int p1, int p2, bool p3, int p4)
 	{
-		_0024jhb._0024keD(_1, _1, _1, _1);
+		_0024GHb._0024mfD(p1, p2, p3, p4);
 	}
 
-	public void _0024KeD(int _1, int _1, bool _1, int _1)
+	public void _0024MfD(int p1, int p2, bool p3, int p4)
 	{
-		_0024jhb._0024KeD(_1, _1, _1, _1);
+		_0024GHb._0024MfD(p1, p2, p3, p4);
 	}
 
-	public void _0024leD(int _1, List<BagItem> _1)
+	public void _0024nfD(int p1, List<BagItem> p2)
 	{
-		_0024jhb._0024leD(_1, _1);
+		_0024GHb._0024nfD(p1, p2);
 	}
 
-	public YunShanActorInfo _0024LeD(int _1, int _1)
+	public YunShanActorInfo _0024NfD(int p1, int p2)
 	{
-		return _0024jhb._0024LeD(_1, _1);
+		return _0024GHb._0024NfD(p1, p2);
 	}
 
-	public IEnumerable<YunShanActorInfo> _0024meD(int _1)
+	public IEnumerable<YunShanActorInfo> _0024ofD(int p1)
 	{
-		return _0024jhb._0024meD(_1);
+		return _0024GHb._0024ofD(p1);
 	}
 
-	public new bool _0024DFD(int _1, int _1)
+	public new bool _0024FGD(int p1, int p2)
 	{
-		return _0024jhb._0024DFD(_1, _1);
+		return _0024GHb._0024FGD(p1, p2);
 	}
 
-	public void _0024MeD(int _1, int _1)
+	public void _0024OfD(int p1, int p2)
 	{
-		_0024jhb._0024MeD(_1, _1);
+		_0024GHb._0024OfD(p1, p2);
 	}
 
-	public void _0024neD(int _1, List<BagItem> _1, YunShanEventBattleResult _1)
+	public void _0024pfD(int p1, List<BagItem> p2, YunShanEventBattleResult p3)
 	{
-		_0024jhb._0024neD(_1, _1, _1);
+		_0024GHb._0024pfD(p1, p2, p3);
 	}
 
-	public IEnumerable<YunShanGuardInfo> _0024NeD(int _1)
+	public IEnumerable<YunShanGuardInfo> _0024PfD(int p1)
 	{
-		return _0024jhb._0024NeD(_1);
+		return _0024GHb._0024PfD(p1);
 	}
 
-	public YunShanGuardInfo _0024oeD(int _1, int _1)
+	public YunShanGuardInfo _0024qfD(int p1, int p2)
 	{
-		return _0024jhb._0024oeD(_1, _1);
+		return _0024GHb._0024qfD(p1, p2);
 	}
 
-	public void _0024OeD(int _1, int _1, ushort _1, int _1)
+	public void _0024QfD(int p1, int p2, ushort p3, int p4)
 	{
-		_0024jhb._0024OeD(_1, _1, _1, _1);
+		_0024GHb._0024QfD(p1, p2, p3, p4);
 	}
 
-	public void _0024peD(int _1, int _1, ushort _1)
+	public void _0024rfD(int p1, int p2, ushort p3)
 	{
-		_0024jhb._0024peD(_1, _1, _1);
+		_0024GHb._0024rfD(p1, p2, p3);
 	}
 
-	public void _0024PeD(int _1, int _1)
+	public void _0024RfD(int p1, int p2)
 	{
-		_0024jhb._0024PeD(_1, _1);
+		_0024GHb._0024RfD(p1, p2);
 	}
 
-	public void _0024qeD(int _1, bool _1, List<BagItem> _1, BattleRecord _1)
+	public void _0024sfD(int p1, bool p2, List<BagItem> p3, BattleRecord p4)
 	{
-		_0024jhb._0024qeD(_1, _1, _1, _1);
+		_0024GHb._0024sfD(p1, p2, p3, p4);
 	}
 
-	public void _0024QeD(int _1, List<BagItem> _1)
+	public void _0024SfD(int p1, List<BagItem> p2)
 	{
-		_0024jhb._0024QeD(_1, _1);
+		_0024GHb._0024SfD(p1, p2);
 	}
 
-	public YunShanClientData _0024reD(int _1)
+	public YunShanClientData _0024tfD(int p1)
 	{
-		return _0024jhb._0024reD(_1);
+		return _0024GHb._0024tfD(p1);
 	}
 
-	public void _0024ReD(int _1, YunShanRefineDemonSingleGameStatistic _1)
+	public void _0024TfD(int p1, YunShanRefineDemonSingleGameStatistic p2)
 	{
-		_0024jhb._0024ReD(_1, _1);
+		_0024GHb._0024TfD(p1, p2);
 	}
 
-	public void _0024ltd(int _1)
+	public void _0024nud(int p1)
 	{
-		_0024Jhb._0024ltd(_1);
+		_0024hHb._0024nud(p1);
 	}
 
-	public List<int> _0024Ltd()
+	public List<int> _0024Nud()
 	{
-		return _0024Jhb._0024Ltd();
+		return _0024hHb._0024Nud();
 	}
 
-	public bool _0024mtd(int _1)
+	public bool _0024oud(int p1)
 	{
-		return _0024Jhb._0024mtd(_1);
+		return _0024hHb._0024oud(p1);
 	}
 
-	public void _0024gzd(int _1, int _1)
+	public void _0024iaD(int p1, int p2)
 	{
-		_0024khb._0024gzd(_1, _1);
+		_0024HHb._0024iaD(p1, p2);
 	}
 
-	public bool _0024VCD()
+	public bool _0024XDD()
 	{
-		return _0024hhb._0024VCD();
+		return _0024EHb._0024XDD();
 	}
 
-	public bool _0024wCD()
+	public bool _0024yDD()
 	{
-		return _0024hhb._0024wCD();
+		return _0024EHb._0024yDD();
 	}
 
-	public bool _0024fdD()
+	public bool _0024heD()
 	{
-		return _0024hhb._0024fdD();
+		return _0024EHb._0024heD();
 	}
 
-	public IEnumerable<Grid2D> _0024FdD(SkillFormType _1, Grid2D _1)
+	public IEnumerable<Grid2D> _0024HeD(SkillFormType p1, Grid2D p2)
 	{
-		return _0024hhb._0024FdD(_1, _1);
+		return _0024EHb._0024HeD(p1, p2);
 	}
 
-	public bool _0024lvd(int _1, out int _1, out int _1, out int _1)
+	public bool _0024nwd(int p1, out int p2, out int p3, out int p4)
 	{
-		return _0024Khb._0024lvd(_1, out _1, out _1, out _1);
+		return _0024iHb._0024nwd(p1, out p2, out p3, out p4);
 	}
 
-	public int _0024Lvd(long _1)
+	public int _0024Nwd(long p1)
 	{
-		return _0024Khb._0024Lvd(_1);
+		return _0024iHb._0024Nwd(p1);
 	}
 
-	public int _0024mvd(long _1)
+	public int _0024owd(long p1)
 	{
-		return _0024Khb._0024mvd(_1);
+		return _0024iHb._0024owd(p1);
 	}
 
-	public void _0024Mvd(bool _1, List<CustomizedCharacterInfo> _1)
+	public void _0024Owd(bool p1, List<CustomizedCharacterInfo> p2)
 	{
-		_0024Khb._0024Mvd(_1, _1);
+		_0024iHb._0024Owd(p1, p2);
 	}
 
-	public void _0024Nvd()
+	public void _0024Pwd()
 	{
-		_0024Khb._0024Nvd();
+		_0024iHb._0024Pwd();
 	}
 
-	public void _0024ovd()
+	public void _0024qwd()
 	{
-		_0024Khb._0024ovd();
+		_0024iHb._0024qwd();
 	}
 
-	public void _0024nvd(List<CustomizedCharacterInfo> _1)
+	public void _0024pwd(List<CustomizedCharacterInfo> p1)
 	{
-		_0024Khb._0024nvd(_1);
+		_0024iHb._0024pwd(p1);
 	}
 
-	public void _0024Ovd(int _1, int _1, bool _1, bool _1)
+	public void _0024Qwd(int p1, int p2, bool p3, bool p4)
 	{
-		_0024Khb._0024Ovd(_1, _1, _1, _1);
+		_0024iHb._0024Qwd(p1, p2, p3, p4);
 	}
 
-	public void _0024pvd(int _1, int _1, bool _1, bool _1)
+	public void _0024rwd(int p1, int p2, bool p3, bool p4)
 	{
-		_0024Khb._0024pvd(_1, _1, _1, _1);
+		_0024iHb._0024rwd(p1, p2, p3, p4);
 	}
 
-	public void _0024Pvd(int _1, long _1)
+	public void _0024Rwd(int p1, long p2)
 	{
-		_0024Khb._0024Pvd(_1, _1);
+		_0024iHb._0024Rwd(p1, p2);
 	}
 
-	public void _0024qvd(int _1, CharacterEquipType _1)
+	public void _0024swd(int p1, CharacterEquipType p2)
 	{
-		_0024Khb._0024qvd(_1, _1);
+		_0024iHb._0024swd(p1, p2);
 	}
 
-	public void _0024Qvd(int _1, long _1, int _1)
+	public void _0024Swd(int p1, long p2, int p3)
 	{
-		_0024Khb._0024Qvd(_1, _1, _1);
+		_0024iHb._0024Swd(p1, p2, p3);
 	}
 
-	public void _0024rvd(int _1, long _1)
+	public void _0024twd(int p1, long p2)
 	{
-		_0024Khb._0024rvd(_1, _1);
+		_0024iHb._0024twd(p1, p2);
 	}
 
-	public void _0024HAD(List<long> _1)
+	public void _0024JBD(List<long> p1)
 	{
-		_0024lhb._0024HAD(_1);
+		_0024IHb._0024JBD(p1);
 	}
 
-	public void _0024iAD(List<KeyValuePair<int, int>> _1)
+	public void _0024kBD(List<KeyValuePair<int, int>> p1)
 	{
-		_0024lhb._0024iAD(_1);
+		_0024IHb._0024kBD(p1);
 	}
 
-	public void _0024IAD(Dictionary<int, DateTime> _1)
+	public void _0024KBD(Dictionary<int, DateTime> p1)
 	{
-		_0024lhb._0024IAD(_1);
+		_0024IHb._0024KBD(p1);
 	}
 
-	public void _0024jAD(int _1)
+	public void _0024lBD(int p1)
 	{
-		_0024lhb._0024jAD(_1);
+		_0024IHb._0024lBD(p1);
 	}
 
-	public int _0024JAD(int _1)
+	public int _0024LBD(int p1)
 	{
-		return _0024lhb._0024JAD(_1);
+		return _0024IHb._0024LBD(p1);
 	}
 
-	public bool _0024kAD(int _1)
+	public bool _0024mBD(int p1)
 	{
-		return _0024lhb._0024kAD(_1);
+		return _0024IHb._0024mBD(p1);
 	}
 
-	public void _0024KAD(int _1)
+	public void _0024MBD(int p1)
 	{
-		_0024lhb._0024KAD(_1);
+		_0024IHb._0024MBD(p1);
 	}
 
-	public PlayerTeamBattleFormationInfo.HuanShouItem _0024lAD()
+	public PlayerTeamBattleFormationInfo.HuanShouItem _0024nBD()
 	{
-		return _0024lhb._0024lAD();
+		return _0024IHb._0024nBD();
 	}
 
-	public PlayerTeamBattleFormationInfo.HuanShouItem _0024LAD(int _1)
+	public PlayerTeamBattleFormationInfo.HuanShouItem _0024NBD(int p1)
 	{
-		return _0024lhb._0024LAD(_1);
+		return _0024IHb._0024NBD(p1);
 	}
 
-	public int _0024mAD()
+	public int _0024oBD()
 	{
-		return _0024lhb._0024mAD();
+		return _0024IHb._0024oBD();
 	}
 
-	public List<SBSectHuanShouCrystalInstance> _0024MAD()
+	public List<SBSectHuanShouCrystalInstance> _0024OBD()
 	{
-		return _0024lhb._0024MAD();
+		return _0024IHb._0024OBD();
 	}
 
-	public void _0024xaD(List<SBSectChallengeReportInfo> _1)
+	public void _0024zbD(List<SBSectChallengeReportInfo> p1)
 	{
-		_0024lhb._0024xaD(_1);
+		_0024IHb._0024zbD(p1);
 	}
 
-	public DateTime _0024yaD()
+	public DateTime _0024aBD()
 	{
-		return _0024lhb._0024yaD();
+		return _0024IHb._0024aBD();
 	}
 
-	public bool _0024EaD(int _1, out int _1, out int _1, out int _1)
+	public bool _0024GbD(int p1, out int p2, out int p3, out int p4)
 	{
-		return _0024lhb._0024EaD(_1, out _1, out _1, out _1);
+		return _0024IHb._0024GbD(p1, out p2, out p3, out p4);
 	}
 
-	public int _0024faD(long _1)
+	public int _0024hbD(long p1)
 	{
-		return _0024lhb._0024faD(_1);
+		return _0024IHb._0024hbD(p1);
 	}
 
-	public int _0024FaD(long _1)
+	public int _0024HbD(long p1)
 	{
-		return _0024lhb._0024FaD(_1);
+		return _0024IHb._0024HbD(p1);
 	}
 
-	public int _0024gaD()
+	public int _0024ibD()
 	{
-		return _0024lhb._0024gaD();
+		return _0024IHb._0024ibD();
 	}
 
-	public void _0024GaD(bool _1, List<SBSectCharacterInfo> _1)
+	public void _0024IbD(bool p1, List<SBSectCharacterInfo> p2)
 	{
-		_0024lhb._0024GaD(_1, _1);
+		_0024IHb._0024IbD(p1, p2);
 	}
 
-	public void _0024haD()
+	public void _0024jbD()
 	{
-		_0024lhb._0024haD();
+		_0024IHb._0024jbD();
 	}
 
-	public void _0024HaD()
+	public void _0024JbD()
 	{
-		_0024lhb._0024HaD();
+		_0024IHb._0024JbD();
 	}
 
-	public void _0024iaD(int _1)
+	public void _0024kbD(int p1)
 	{
-		_0024lhb._0024iaD(_1);
+		_0024IHb._0024kbD(p1);
 	}
 
-	public void _0024IaD(int _1)
+	public void _0024KbD(int p1)
 	{
-		_0024lhb._0024IaD(_1);
+		_0024IHb._0024KbD(p1);
 	}
 
-	public void _0024jaD(Dictionary<int, int> _1)
+	public void _0024lbD(Dictionary<int, int> p1)
 	{
-		_0024lhb._0024jaD(_1);
+		_0024IHb._0024lbD(p1);
 	}
 
-	public void _0024JaD(int _1, int _1)
+	public void _0024LbD(int p1, int p2)
 	{
-		_0024lhb._0024JaD(_1, _1);
+		_0024IHb._0024LbD(p1, p2);
 	}
 
-	public void _0024NaD(int _1, SBSectSeasonStage _1, int _1)
+	public void _0024PbD(int p1, SBSectSeasonStage p2, int p3)
 	{
-		_0024lhb._0024NaD(_1, _1, _1);
+		_0024IHb._0024PbD(p1, p2, p3);
 	}
 
-	public void _0024naD(int _1, SBSectSeasonStage _1, int _1)
+	public void _0024pbD(int p1, SBSectSeasonStage p2, int p3)
 	{
-		_0024lhb._0024naD(_1, _1, _1);
+		_0024IHb._0024pbD(p1, p2, p3);
 	}
 
-	public void _0024kaD(int _1, int _1, bool _1, bool _1)
+	public void _0024mbD(int p1, int p2, bool p3, bool p4)
 	{
-		_0024lhb._0024kaD(_1, _1, _1, _1);
+		_0024IHb._0024mbD(p1, p2, p3, p4);
 	}
 
-	public void _0024KaD(int _1, int _1, bool _1, bool _1)
+	public void _0024MbD(int p1, int p2, bool p3, bool p4)
 	{
-		_0024lhb._0024KaD(_1, _1, _1, _1);
+		_0024IHb._0024MbD(p1, p2, p3, p4);
 	}
 
-	public void _0024laD(int _1, long _1)
+	public void _0024nbD(int p1, long p2)
 	{
-		_0024lhb._0024laD(_1, _1);
+		_0024IHb._0024nbD(p1, p2);
 	}
 
-	public void _0024LaD(int _1, CharacterEquipType _1)
+	public void _0024NbD(int p1, CharacterEquipType p2)
 	{
-		_0024lhb._0024LaD(_1, _1);
+		_0024IHb._0024NbD(p1, p2);
 	}
 
-	public void _0024maD(int _1, long _1, int _1)
+	public void _0024obD(int p1, long p2, int p3)
 	{
-		_0024lhb._0024maD(_1, _1, _1);
+		_0024IHb._0024obD(p1, p2, p3);
 	}
 
-	public void _0024MaD(int _1, long _1)
+	public void _0024ObD(int p1, long p2)
 	{
-		_0024lhb._0024MaD(_1, _1);
+		_0024IHb._0024ObD(p1, p2);
 	}
 
-	public void _0024oaD(int _1, SBSectSeasonStage _1)
+	public void _0024qbD(int p1, SBSectSeasonStage p2)
 	{
-		_0024lhb._0024oaD(_1, _1);
+		_0024IHb._0024qbD(p1, p2);
 	}
 
-	public void _0024OaD(int _1)
+	public void _0024QbD(int p1)
 	{
-		_0024lhb._0024OaD(_1);
+		_0024IHb._0024QbD(p1);
 	}
 
-	public void _0024paD(ulong _1, SBSectDefenceInfo _1, SBSectDefencePlayerSummaryInfo _1, DateTime _1, int _1)
+	public void _0024rbD(ulong p1, SBSectDefenceInfo p2, SBSectDefencePlayerSummaryInfo p3, DateTime p4, int p5)
 	{
-		_0024lhb._0024paD(_1, _1, _1, _1, _1);
+		_0024IHb._0024rbD(p1, p2, p3, p4, p5);
 	}
 
-	public void _0024PaD(ulong _1, bool _1)
+	public void _0024RbD(ulong p1, bool p2)
 	{
-		_0024lhb._0024PaD(_1, _1);
+		_0024IHb._0024RbD(p1, p2);
 	}
 
-	public void _0024qaD(ulong _1, SBSectDefenceInfo _1, SBSectDefencePlayerSummaryInfo _1, DateTime _1, int _1, ulong _1)
+	public void _0024sbD(ulong p1, SBSectDefenceInfo p2, SBSectDefencePlayerSummaryInfo p3, DateTime p4, int p5, ulong p6)
 	{
-		_0024lhb._0024qaD(_1, _1, _1, _1, _1, _1);
+		_0024IHb._0024sbD(p1, p2, p3, p4, p5, p6);
 	}
 
-	public void _0024QaD(int _1, List<BagItem> _1)
+	public void _0024SbD(int p1, List<BagItem> p2)
 	{
-		_0024lhb._0024QaD(_1, _1);
+		_0024IHb._0024SbD(p1, p2);
 	}
 
-	public IEnumerable<SBSectChallengeReportInfo> _0024raD()
+	public IEnumerable<SBSectChallengeReportInfo> _0024tbD()
 	{
-		return _0024lhb._0024raD();
+		return _0024IHb._0024tbD();
 	}
 
-	public bool _0024XaD()
+	public bool _0024ZbD()
 	{
-		return _0024lhb._0024XaD();
+		return _0024IHb._0024ZbD();
 	}
 
-	public void _0024AAD(long _1, List<ItemInfo> _1, int _1)
+	public void _0024CBD(long p1, List<ItemInfo> p2, int p3)
 	{
-		_0024lhb._0024AAD(_1, _1, _1);
+		_0024IHb._0024CBD(p1, p2, p3);
 	}
 
-	public void _0024bAD(long _1, List<int> _1, int _1, SBSectHuanShouCrystalTermInfo _1)
+	public void _0024dBD(long p1, List<int> p2, int p3, SBSectHuanShouCrystalTermInfo p4)
 	{
-		_0024lhb._0024bAD(_1, _1, _1, _1);
+		_0024IHb._0024dBD(p1, p2, p3, p4);
 	}
 
-	public void _0024BAD(long _1, int _1, SBSectHuanShouCrystalTermInfo _1)
+	public void _0024DBD(long p1, int p2, SBSectHuanShouCrystalTermInfo p3)
 	{
-		_0024lhb._0024BAD(_1, _1, _1);
+		_0024IHb._0024DBD(p1, p2, p3);
 	}
 
-	public void _0024cAD(long _1, bool _1)
+	public void _0024eBD(long p1, bool p2)
 	{
-		_0024lhb._0024cAD(_1, _1);
+		_0024IHb._0024eBD(p1, p2);
 	}
 
-	public void _0024CAD(int _1, int _1, long _1)
+	public void _0024EBD(int p1, int p2, long p3)
 	{
-		_0024lhb._0024CAD(_1, _1, _1);
+		_0024IHb._0024EBD(p1, p2, p3);
 	}
 
-	public void _0024dAD(int _1, int _1)
+	public void _0024fBD(int p1, int p2)
 	{
-		_0024lhb._0024dAD(_1, _1);
+		_0024IHb._0024fBD(p1, p2);
 	}
 
-	public void _0024DAD(int _1, int _1)
+	public void _0024FBD(int p1, int p2)
 	{
-		_0024lhb._0024DAD(_1, _1);
+		_0024IHb._0024FBD(p1, p2);
 	}
 
-	public void _0024eAD(int _1, string _1)
+	public void _0024gBD(int p1, string p2)
 	{
-		_0024lhb._0024eAD(_1, _1);
+		_0024IHb._0024gBD(p1, p2);
 	}
 
-	public void _0024EAD(int _1)
+	public void _0024GBD(int p1)
 	{
-		_0024lhb._0024EAD(_1);
+		_0024IHb._0024GBD(p1);
 	}
 
-	public void _0024fAD(int _1, int _1)
+	public void _0024hBD(int p1, int p2)
 	{
-		_0024lhb._0024fAD(_1, _1);
+		_0024IHb._0024hBD(p1, p2);
 	}
 
-	public void _0024FAD(int _1, string _1)
+	public void _0024HBD(int p1, string p2)
 	{
-		_0024lhb._0024FAD(_1, _1);
+		_0024IHb._0024HBD(p1, p2);
 	}
 
-	public void _0024gAD(int _1, int _1)
+	public void _0024iBD(int p1, int p2)
 	{
-		_0024lhb._0024gAD(_1, _1);
+		_0024IHb._0024iBD(p1, p2);
 	}
 
-	public void _0024GAD(int _1)
+	public void _0024IBD(int p1)
 	{
-		_0024lhb._0024GAD(_1);
+		_0024IHb._0024IBD(p1);
 	}
 
-	public void _0024hAD(int _1)
+	public void _0024jBD(int p1)
 	{
-		_0024lhb._0024hAD(_1);
+		_0024IHb._0024jBD(p1);
 	}
 
-	public void _0024RaD()
+	public void _0024TbD()
 	{
-		_0024lhb._0024RaD();
+		_0024IHb._0024TbD();
 	}
 
-	public IEnumerable<SBSectCityInfo> _0024saD()
+	public IEnumerable<SBSectCityInfo> _0024ubD()
 	{
-		return _0024lhb._0024saD();
+		return _0024IHb._0024ubD();
 	}
 
-	public bool _0024SaD()
+	public bool _0024UbD()
 	{
-		return _0024lhb._0024SaD();
+		return _0024IHb._0024UbD();
 	}
 
-	public void _0024taD(List<BagItem> _1)
+	public void _0024vbD(List<BagItem> p1)
 	{
-		_0024lhb._0024taD(_1);
+		_0024IHb._0024vbD(p1);
 	}
 
-	public SBSectDefenceInfo _0024TaD()
+	public SBSectDefenceInfo _0024VbD()
 	{
-		return _0024lhb._0024TaD();
+		return _0024IHb._0024VbD();
 	}
 
-	public void _0024uaD(SBSectCityDefenceSimpleInfo _1)
+	public void _0024wbD(SBSectCityDefenceSimpleInfo p1)
 	{
-		_0024lhb._0024uaD(_1);
+		_0024IHb._0024wbD(p1);
 	}
 
-	public void _0024UaD(int _1, int _1)
+	public void _0024WbD(int p1, int p2)
 	{
-		_0024lhb._0024UaD(_1, _1);
+		_0024IHb._0024WbD(p1, p2);
 	}
 
-	public void _0024vaD(int _1, SBSectAttackCityBattleResult _1, BattleRecord _1, out List<int> _1)
+	public void _0024xbD(int p1, SBSectAttackCityBattleResult p2, BattleRecord p3, out List<int> p4)
 	{
-		_0024lhb._0024vaD(_1, _1, _1, out _1);
+		_0024IHb._0024xbD(p1, p2, p3, out p4);
 	}
 
-	public void _0024VaD()
+	public void _0024XbD()
 	{
-		_0024lhb._0024VaD();
+		_0024IHb._0024XbD();
 	}
 
-	public void _0024waD(bool _1)
+	public void _0024ybD(bool p1)
 	{
-		_0024lhb._0024waD(_1);
+		_0024IHb._0024ybD(p1);
 	}
 
-	public bool _0024WaD(out FormationPlayerInfo _1, out List<PlayerTeamBattleFormationInfo.Item> _1)
+	public bool _0024YbD(out FormationPlayerInfo p1, out List<PlayerTeamBattleFormationInfo.Item> p2)
 	{
-		return _0024lhb._0024WaD(out _1, out _1);
+		return _0024IHb._0024YbD(out p1, out p2);
 	}
 
-	public void _0024YaD(int _1, int _1)
+	public void _0024ABD(int p1, int p2)
 	{
-		_0024lhb._0024YaD(_1, _1);
+		_0024IHb._0024ABD(p1, p2);
 	}
 
-	public void _0024zaD(int _1)
+	public void _0024bBD(int p1)
 	{
-		_0024lhb._0024zaD(_1);
+		_0024IHb._0024bBD(p1);
 	}
 
-	public bool _0024ZaD(out FormationPlayerInfo _1, out List<PlayerTeamBattleFormationInfo.Item> _1)
+	public bool _0024BBD(out FormationPlayerInfo p1, out List<PlayerTeamBattleFormationInfo.Item> p2)
 	{
-		return _0024lhb._0024ZaD(out _1, out _1);
+		return _0024IHb._0024BBD(out p1, out p2);
 	}
 
-	public void _0024fzd(int _1, int _1)
+	public void _0024haD(int p1, int p2)
 	{
-		_0024Lhb._0024fzd(_1, _1);
+		_0024jHb._0024haD(p1, p2);
 	}
 
-	public PreviewLevelBattleFinishInterfaceInfo _0024Fzd(int _1, int _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, List<BagItem> _1)
+	public PreviewLevelBattleFinishInterfaceInfo _0024HaD(int p1, int p2, BattleRecord p3, bool p4, List<int> p5, List<BagItem> p6, List<BagItem> p7)
 	{
-		return _0024Lhb._0024Fzd(_1, _1, _1, _1, _1, _1, _1);
+		return _0024jHb._0024HaD(p1, p2, p3, p4, p5, p6, p7);
 	}
 
-	public SouShenCharacterMonsterRefinerCard _0024ibD(int _1)
+	public SouShenCharacterMonsterRefinerCard _0024kcD(int p1)
 	{
-		return _0024mhb._0024ibD(_1);
+		return _0024JHb._0024kcD(p1);
 	}
 
-	public SouShenCharacterCard _0024IbD(int _1)
+	public SouShenCharacterCard _0024KcD(int p1)
 	{
-		return _0024mhb._0024IbD(_1);
+		return _0024JHb._0024KcD(p1);
 	}
 
-	public SouShenMonsterCard _0024jbD(int _1)
+	public SouShenMonsterCard _0024lcD(int p1)
 	{
-		return _0024mhb._0024jbD(_1);
+		return _0024JHb._0024lcD(p1);
 	}
 
-	public SouShenSpellCard _0024JbD(int _1)
+	public SouShenSpellCard _0024LcD(int p1)
 	{
-		return _0024mhb._0024JbD(_1);
+		return _0024JHb._0024LcD(p1);
 	}
 
-	public int _0024kbD(int _1)
+	public int _0024mcD(int p1)
 	{
-		return _0024mhb._0024kbD(_1);
+		return _0024JHb._0024mcD(p1);
 	}
 
-	public bool _0024KbD(int _1, out SouShenCharacterMonsterRefinerCard _1, out List<SouShenCharacterCard> _1, out List<SouShenMonsterCard> _1, out List<SouShenSpellCard> _1)
+	public bool _0024McD(int p1, out SouShenCharacterMonsterRefinerCard p2, out List<SouShenCharacterCard> p3, out List<SouShenMonsterCard> p4, out List<SouShenSpellCard> p5)
 	{
-		return _0024mhb._0024KbD(_1, out _1, out _1, out _1, out _1);
+		return _0024JHb._0024McD(p1, out p2, out p3, out p4, out p5);
 	}
 
-	public SouShenCharacterCard _0024lbD(int _1, int _1)
+	public SouShenCharacterCard _0024ncD(int p1, int p2)
 	{
-		return _0024mhb._0024lbD(_1, _1);
+		return _0024JHb._0024ncD(p1, p2);
 	}
 
-	public IStaticActor _0024LbD(int _1, int _1)
+	public IStaticActor _0024NcD(int p1, int p2)
 	{
-		return _0024mhb._0024LbD(_1, _1);
+		return _0024JHb._0024NcD(p1, p2);
 	}
 
-	public IStaticActor _0024mbD(int _1)
+	public IStaticActor _0024ocD(int p1)
 	{
-		return _0024mhb._0024mbD(_1);
+		return _0024JHb._0024ocD(p1);
 	}
 
-	public IStaticActor _0024MbD(int _1)
+	public IStaticActor _0024OcD(int p1)
 	{
-		return _0024mhb._0024MbD(_1);
+		return _0024JHb._0024OcD(p1);
 	}
 
-	public IStaticActor _0024nbD(int _1)
+	public IStaticActor _0024pcD(int p1)
 	{
-		return _0024mhb._0024nbD(_1);
+		return _0024JHb._0024pcD(p1);
 	}
 
-	public IStaticActor _0024hbD(int _1)
+	public IStaticActor _0024jcD(int p1)
 	{
-		return _0024mhb._0024hbD(_1);
+		return _0024JHb._0024jcD(p1);
 	}
 
-	public IStaticActor _0024HbD(int _1)
+	public IStaticActor _0024JcD(int p1)
 	{
-		return _0024mhb._0024HbD(_1);
+		return _0024JHb._0024JcD(p1);
 	}
 
-	public SouShenCharacterMonsterRefinerCard _0024NbD(int _1)
+	public SouShenCharacterMonsterRefinerCard _0024PcD(int p1)
 	{
-		return _0024mhb._0024NbD(_1);
+		return _0024JHb._0024PcD(p1);
 	}
 
-	public SouShenMonsterCard _0024obD(int _1, int _1)
+	public SouShenMonsterCard _0024qcD(int p1, int p2)
 	{
-		return _0024mhb._0024obD(_1, _1);
+		return _0024JHb._0024qcD(p1, p2);
 	}
 
-	public SouShenSpellCard _0024ObD(int _1, int _1)
+	public SouShenSpellCard _0024QcD(int p1, int p2)
 	{
-		return _0024mhb._0024ObD(_1, _1);
+		return _0024JHb._0024QcD(p1, p2);
 	}
 
-	public IEnumerable<SouShenCharacterMonsterRefinerCard> _0024pbD()
+	public IEnumerable<SouShenCharacterMonsterRefinerCard> _0024rcD()
 	{
-		return _0024mhb._0024pbD();
+		return _0024JHb._0024rcD();
 	}
 
-	public IEnumerable<int> _0024PbD()
+	public IEnumerable<int> _0024RcD()
 	{
-		return _0024mhb._0024PbD();
+		return _0024JHb._0024RcD();
 	}
 
-	public IEnumerable<SouShenCharacterCard> _0024qbD()
+	public IEnumerable<SouShenCharacterCard> _0024scD()
 	{
-		return _0024mhb._0024qbD();
+		return _0024JHb._0024scD();
 	}
 
-	public IEnumerable<int> _0024QbD()
+	public IEnumerable<int> _0024ScD()
 	{
-		return _0024mhb._0024QbD();
+		return _0024JHb._0024ScD();
 	}
 
-	public IEnumerable<SouShenMonsterCard> _0024rbD()
+	public IEnumerable<SouShenMonsterCard> _0024tcD()
 	{
-		return _0024mhb._0024rbD();
+		return _0024JHb._0024tcD();
 	}
 
-	public IEnumerable<int> _0024RbD()
+	public IEnumerable<int> _0024TcD()
 	{
-		return _0024mhb._0024RbD();
+		return _0024JHb._0024TcD();
 	}
 
-	public IEnumerable<SouShenSpellCard> _0024sbD()
+	public IEnumerable<SouShenSpellCard> _0024ucD()
 	{
-		return _0024mhb._0024sbD();
+		return _0024JHb._0024ucD();
 	}
 
-	public IEnumerable<int> _0024SbD()
+	public IEnumerable<int> _0024UcD()
 	{
-		return _0024mhb._0024SbD();
+		return _0024JHb._0024UcD();
 	}
 
-	public void _0024tbD(SouShenCardGroupInfo _1)
+	public void _0024vcD(SouShenCardGroupInfo p1)
 	{
-		_0024mhb._0024tbD(_1);
+		_0024JHb._0024vcD(p1);
 	}
 
-	public void _0024TbD(int _1, int _1, List<int> _1, List<int> _1)
+	public void _0024VcD(int p1, int p2, List<int> p3, List<int> p4)
 	{
-		_0024mhb._0024TbD(_1, _1, _1, _1);
+		_0024JHb._0024VcD(p1, p2, p3, p4);
 	}
 
-	public void _0024ubD(bool _1, int _1, int _1, bool _1)
+	public void _0024wcD(bool p1, int p2, int p3, bool p4)
 	{
-		_0024mhb._0024ubD(_1, _1, _1, _1);
+		_0024JHb._0024wcD(p1, p2, p3, p4);
 	}
 
-	public void _0024UbD(int _1, string _1)
+	public void _0024WcD(int p1, string p2)
 	{
-		_0024mhb._0024UbD(_1, _1);
+		_0024JHb._0024WcD(p1, p2);
 	}
 
-	public void _0024vbD(int _1, List<int> _1)
+	public void _0024xcD(int p1, List<int> p2)
 	{
-		_0024mhb._0024vbD(_1, _1);
+		_0024JHb._0024xcD(p1, p2);
 	}
 
-	public void _0024wbD(List<int> _1)
+	public void _0024ycD(List<int> p1)
 	{
-		_0024mhb._0024wbD(_1);
+		_0024JHb._0024ycD(p1);
 	}
 
-	public void _0024WbD(int _1, int _1, int _1, bool _1, bool _1)
+	public void _0024YcD(int p1, int p2, int p3, bool p4, bool p5)
 	{
-		_0024mhb._0024WbD(_1, _1, _1, _1, _1);
+		_0024JHb._0024YcD(p1, p2, p3, p4, p5);
 	}
 
-	public void _0024xbD(int _1)
+	public void _0024zcD(int p1)
 	{
-		_0024mhb._0024xbD(_1);
+		_0024JHb._0024zcD(p1);
 	}
 
-	public void _0024XbD(int _1, List<int> _1)
+	public void _0024ZcD(int p1, List<int> p2)
 	{
-		_0024mhb._0024XbD(_1, _1);
+		_0024JHb._0024ZcD(p1, p2);
 	}
 
-	public void _0024ybD(List<int> _1, List<BagItem> _1)
+	public void _0024aCD(List<int> p1, List<BagItem> p2)
 	{
-		_0024mhb._0024ybD(_1, _1);
+		_0024JHb._0024aCD(p1, p2);
 	}
 
-	public void _0024YbD(int _1, SouShenCardGroupExportInfo _1)
+	public void _0024ACD(int p1, SouShenCardGroupExportInfo p2)
 	{
-		_0024mhb._0024YbD(_1, _1);
+		_0024JHb._0024ACD(p1, p2);
 	}
 
-	public void _0024zbD(List<int> _1, DateTime _1)
+	public void _0024bCD(List<int> p1, DateTime p2)
 	{
-		_0024mhb._0024zbD(_1, _1);
+		_0024JHb._0024bCD(p1, p2);
 	}
 
-	public IEnumerable<SouShenMissionNPCInfo> _0024ZbD()
+	public IEnumerable<SouShenMissionNPCInfo> _0024BCD()
 	{
-		return _0024mhb._0024ZbD();
+		return _0024JHb._0024BCD();
 	}
 
-	public void _0024aBD(int _1)
+	public void _0024cCD(int p1)
 	{
-		_0024mhb._0024aBD(_1);
+		_0024JHb._0024cCD(p1);
 	}
 
-	public IEnumerable<SouShenBossChallengeInfo> _0024ABD()
+	public IEnumerable<SouShenBossChallengeInfo> _0024CCD()
 	{
-		return _0024mhb._0024ABD();
+		return _0024JHb._0024CCD();
 	}
 
-	public void _0024CBD(bool _1, int _1, int _1, int _1)
+	public void _0024ECD(bool p1, int p2, int p3, int p4)
 	{
-		_0024mhb._0024CBD(_1, _1, _1, _1);
+		_0024JHb._0024ECD(p1, p2, p3, p4);
 	}
 
-	public void _0024dBD(BattleRecord _1, SouShenBattleResultInfo _1)
+	public void _0024fCD(BattleRecord p1, SouShenBattleResultInfo p2)
 	{
-		_0024mhb._0024dBD(_1, _1);
+		_0024JHb._0024fCD(p1, p2);
 	}
 
-	public IEnumerable<SouShenCardGroupInfo> _0024bBD()
+	public IEnumerable<SouShenCardGroupInfo> _0024dCD()
 	{
-		return _0024mhb._0024bBD();
+		return _0024JHb._0024dCD();
 	}
 
-	public void _0024BBD(int _1)
+	public void _0024DCD(int p1)
 	{
-		_0024mhb._0024BBD(_1);
+		_0024JHb._0024DCD(p1);
 	}
 
-	public int _0024cBD()
+	public int _0024eCD()
 	{
-		return _0024mhb._0024cBD();
+		return _0024JHb._0024eCD();
 	}
 
-	public void _0024CbD(SouShenAchieveType _1)
+	public void _0024EcD(SouShenAchieveType p1)
 	{
-		_0024mhb._0024CbD(_1);
+		_0024JHb._0024EcD(p1);
 	}
 
-	public void _0024dbD(int _1)
+	public void _0024fcD(int p1)
 	{
-		_0024mhb._0024dbD(_1);
+		_0024JHb._0024fcD(p1);
 	}
 
-	public bool _0024DbD(int _1)
+	public bool _0024FcD(int p1)
 	{
-		return _0024mhb._0024DbD(_1);
+		return _0024JHb._0024FcD(p1);
 	}
 
-	public bool _0024ebD(int _1)
+	public bool _0024gcD(int p1)
 	{
-		return _0024mhb._0024ebD(_1);
+		return _0024JHb._0024gcD(p1);
 	}
 
-	public bool _0024EbD(int _1, SouShenExploreEventUnlockCondition _1)
+	public bool _0024GcD(int p1, SouShenExploreEventUnlockCondition p2)
 	{
-		return _0024mhb._0024EbD(_1, _1);
+		return _0024JHb._0024GcD(p1, p2);
 	}
 
-	public bool _0024fbD(int _1, out DateTime _1)
+	public bool _0024hcD(int p1, out DateTime p2)
 	{
-		return _0024mhb._0024fbD(_1, out _1);
+		return _0024JHb._0024hcD(p1, out p2);
 	}
 
-	public void _0024FbD(int _1, List<BagItem> _1)
+	public void _0024HcD(int p1, List<BagItem> p2)
 	{
-		_0024mhb._0024FbD(_1, _1);
+		_0024JHb._0024HcD(p1, p2);
 	}
 
-	public bool _0024gbD(int _1, out SouShenExploreClientData _1)
+	public bool _0024icD(int p1, out SouShenExploreClientData p2)
 	{
-		return _0024mhb._0024gbD(_1, out _1);
+		return _0024JHb._0024icD(p1, out p2);
 	}
 
-	public void _0024DBD(List<BagItem> _1)
+	public void _0024FCD(List<BagItem> p1)
 	{
-		_0024mhb._0024DBD(_1);
+		_0024JHb._0024FCD(p1);
 	}
 
-	public void _0024eBD(SouShenPVPBattleReportInfo _1)
+	public void _0024gCD(SouShenPVPBattleReportInfo p1)
 	{
-		_0024mhb._0024eBD(_1);
+		_0024JHb._0024gCD(p1);
 	}
 
-	public IEnumerable<SouShenPVPBattleReportInfo> _0024EBD()
+	public IEnumerable<SouShenPVPBattleReportInfo> _0024GCD()
 	{
-		return _0024mhb._0024EBD();
+		return _0024JHb._0024GCD();
 	}
 
-	public void _0024fBD(SouShenCardPoolInfo _1, int _1, List<int> _1, List<int> _1, int _1)
+	public void _0024hCD(SouShenCardPoolInfo p1, int p2, List<int> p3, List<int> p4, int p5)
 	{
-		_0024mhb._0024fBD(_1, _1, _1, _1, _1);
+		_0024JHb._0024hCD(p1, p2, p3, p4, p5);
 	}
 
-	public void _0024FBD(int _1)
+	public void _0024HCD(int p1)
 	{
-		_0024mhb._0024FBD(_1);
+		_0024JHb._0024HCD(p1);
 	}
 
-	public void _0024gBD(int _1)
+	public void _0024iCD(int p1)
 	{
-		_0024mhb._0024gBD(_1);
+		_0024JHb._0024iCD(p1);
 	}
 
-	public IEnumerable<ConfigDataSouShenSelectCardPoolInfo> _0024GBD()
+	public IEnumerable<ConfigDataSouShenSelectCardPoolInfo> _0024ICD()
 	{
-		return _0024mhb._0024GBD();
+		return _0024JHb._0024ICD();
 	}
 
-	public bool _0024hBD()
+	public bool _0024jCD()
 	{
-		return _0024mhb._0024hBD();
+		return _0024JHb._0024jCD();
 	}
 
-	public int _0024HBD()
+	public int _0024JCD()
 	{
-		return _0024mhb._0024HBD();
+		return _0024JHb._0024JCD();
 	}
 
-	public int _0024iBD()
+	public int _0024kCD()
 	{
-		return _0024mhb._0024iBD();
+		return _0024JHb._0024kCD();
 	}
 
-	public void _0024WSd(int _1, int _1, List<int> _1, DateTime _1, int _1)
+	public void _0024YTd(int p1, int p2, List<int> p3, DateTime p4, int p5)
 	{
-		_0024Mhb._0024WSd(_1, _1, _1, _1, _1);
+		_0024kHb._0024YTd(p1, p2, p3, p4, p5);
 	}
 
-	public void _0024xSd()
+	public void _0024zTd()
 	{
-		_0024Mhb._0024xSd();
+		_0024kHb._0024zTd();
 	}
 
-	public void _0024XSd(GameFunctionType _1, bool _1)
+	public void _0024ZTd(GameFunctionType p1, bool p2)
 	{
-		_0024Mhb._0024XSd(_1, _1);
+		_0024kHb._0024ZTd(p1, p2);
 	}
 
-	public void _0024ySd(GameFunctionType _1)
+	public void _0024aud(GameFunctionType p1)
 	{
-		_0024Mhb._0024ySd(_1);
+		_0024kHb._0024aud(p1);
 	}
 
-	public void _0024YSd(int _1)
+	public void _0024Aud(int p1)
 	{
-		_0024Mhb._0024YSd(_1);
+		_0024kHb._0024Aud(p1);
 	}
 
-	public void _0024zSd(int _1)
+	public void _0024bud(int p1)
 	{
-		_0024Mhb._0024zSd(_1);
+		_0024kHb._0024bud(p1);
 	}
 
-	public void _0024ZSd()
+	public void _0024Bud()
 	{
-		_0024Mhb._0024ZSd();
+		_0024kHb._0024Bud();
 	}
 
-	public void _0024atd(AppointCompleteInfo _1)
+	public void _0024cud(AppointCompleteInfo p1)
 	{
-		_0024Mhb._0024atd(_1);
+		_0024kHb._0024cud(p1);
 	}
 
-	public AppointInfo _0024Atd()
+	public AppointInfo _0024Cud()
 	{
-		return _0024Mhb._0024Atd();
+		return _0024kHb._0024Cud();
 	}
 
-	public int _0024btd()
+	public int _0024dud()
 	{
-		return _0024Mhb._0024btd();
+		return _0024kHb._0024dud();
 	}
 
-	public int _0024Btd()
+	public int _0024Dud()
 	{
-		return _0024Mhb._0024Btd();
+		return _0024kHb._0024Dud();
 	}
 
-	public List<GameFunctionType> _0024ctd()
+	public List<GameFunctionType> _0024eud()
 	{
-		return _0024Mhb._0024ctd();
+		return _0024kHb._0024eud();
 	}
 
-	public GameFunctionType _0024Ctd()
+	public GameFunctionType _0024Eud()
 	{
-		return _0024Mhb._0024Ctd();
+		return _0024kHb._0024Eud();
 	}
 
-	public void _0024zDD(XiyouGameInfo _1)
+	public void _0024bfD(XiyouGameInfo p1)
 	{
-		_0024nhb._0024zDD(_1);
+		_0024KHb._0024bfD(p1);
 	}
 
-	public void _0024ZDD()
+	public void _0024BfD()
 	{
-		_0024nhb._0024ZDD();
+		_0024KHb._0024BfD();
 	}
 
-	public void _0024aeD(XiyouWayPointInfo _1)
+	public void _0024cfD(XiyouWayPointInfo p1)
 	{
-		_0024nhb._0024aeD(_1);
+		_0024KHb._0024cfD(p1);
 	}
 
-	public void _0024AeD(int _1, List<int> _1)
+	public void _0024CfD(int p1, List<int> p2)
 	{
-		_0024nhb._0024AeD(_1, _1);
+		_0024KHb._0024CfD(p1, p2);
 	}
 
-	public void _0024beD(int _1, List<int> _1, XiyouEventInfo _1)
+	public void _0024dfD(int p1, List<int> p2, XiyouEventInfo p3)
 	{
-		_0024nhb._0024beD(_1, _1, _1);
+		_0024KHb._0024dfD(p1, p2, p3);
 	}
 
-	public void _0024BeD(List<XiyouGetRewardReqParam> _1)
+	public void _0024DfD(List<XiyouGetRewardReqParam> p1)
 	{
-		_0024nhb._0024BeD(_1);
+		_0024KHb._0024DfD(p1);
 	}
 
-	public void _0024ceD(XiyouOpenedCardPackInfo _1, int _1, int _1)
+	public void _0024efD(XiyouOpenedCardPackInfo p1, int p2, int p3)
 	{
-		_0024nhb._0024ceD(_1, _1, _1);
+		_0024KHb._0024efD(p1, p2, p3);
 	}
 
-	public void _0024CeD(List<int> _1)
+	public void _0024EfD(List<int> p1)
 	{
-		_0024nhb._0024CeD(_1);
+		_0024KHb._0024EfD(p1);
 	}
 
-	public void _0024deD(int _1, int _1)
+	public void _0024ffD(int p1, int p2)
 	{
-		_0024nhb._0024deD(_1, _1);
+		_0024KHb._0024ffD(p1, p2);
 	}
 
-	public void _0024DeD(BattleRecord _1, XiyouWayPointBattleResultInfo _1)
+	public void _0024FfD(BattleRecord p1, XiyouWayPointBattleResultInfo p2)
 	{
-		_0024nhb._0024DeD(_1, _1);
+		_0024KHb._0024FfD(p1, p2);
 	}
 
-	public void _0024eeD(int _1, XiyouGameRecordInfo _1)
+	public void _0024gfD(int p1, XiyouGameRecordInfo p2)
 	{
-		_0024nhb._0024eeD(_1, _1);
+		_0024KHb._0024gfD(p1, p2);
 	}
 
-	public void _0024EeD(int _1)
+	public void _0024GfD(int p1)
 	{
-		_0024nhb._0024EeD(_1);
+		_0024KHb._0024GfD(p1);
 	}
 
-	public int _0024feD()
+	public int _0024hfD()
 	{
-		return _0024nhb._0024feD();
+		return _0024KHb._0024hfD();
 	}
 
-	public int _0024FeD()
+	public int _0024HfD()
 	{
-		return _0024nhb._0024FeD();
+		return _0024KHb._0024HfD();
 	}
 
-	public int _0024geD()
+	public int _0024ifD()
 	{
-		return _0024nhb._0024geD();
+		return _0024KHb._0024ifD();
 	}
 
-	public XiyouGameRecordInfo _0024GeD()
+	public XiyouGameRecordInfo _0024IfD()
 	{
-		return _0024nhb._0024GeD();
+		return _0024KHb._0024IfD();
 	}
 
-	public DateTime _0024heD(int _1)
+	public DateTime _0024jfD(int p1)
 	{
-		return _0024nhb._0024heD(_1);
+		return _0024KHb._0024jfD(p1);
 	}
 
-	public void _0024HeD(int _1, int _1, int _1)
+	public void _0024JfD(int p1, int p2, int p3)
 	{
-		_0024nhb._0024HeD(_1, _1, _1);
+		_0024KHb._0024JfD(p1, p2, p3);
 	}
 
-	public void _0024ieD(BattleRecord _1, XiyouBossBattleResultInfo _1)
+	public void _0024kfD(BattleRecord p1, XiyouBossBattleResultInfo p2)
 	{
-		_0024nhb._0024ieD(_1, _1);
+		_0024KHb._0024kfD(p1, p2);
 	}
 
-	public void _0024IeD(int _1, int _1)
+	public void _0024KfD(int p1, int p2)
 	{
-		_0024nhb._0024IeD(_1, _1);
+		_0024KHb._0024KfD(p1, p2);
 	}
 
-	public bool _0024jeD(int _1, int _1, out int _1)
+	public bool _0024lfD(int p1, int p2, out int p3)
 	{
-		return _0024nhb._0024jeD(_1, _1, out _1);
+		return _0024KHb._0024lfD(p1, p2, out p3);
 	}
 
-	public bool _0024FVd(EquipSeparatorType _1)
+	public bool _0024HWd(EquipSeparatorType p1)
 	{
-		return _0024Nhb._0024FVd(_1);
+		return _0024lHb._0024HWd(p1);
 	}
 
-	public void _0024gVd(EquipSeparatorType _1)
+	public void _0024iWd(EquipSeparatorType p1)
 	{
-		_0024Nhb._0024gVd(_1);
+		_0024lHb._0024iWd(p1);
 	}
 
-	public void _0024HVd(EquipSeparatorType _1, int _1, int _1, bool _1, bool _1)
+	public void _0024JWd(EquipSeparatorType p1, int p2, int p3, bool p4, bool p5)
 	{
-		_0024Nhb._0024HVd(_1, _1, _1, _1, _1);
+		_0024lHb._0024JWd(p1, p2, p3, p4, p5);
 	}
 
-	public void _0024iVd(EquipSeparatorType _1, int _1, int _1, long _1, bool _1, out List<int> _1)
+	public void _0024kWd(EquipSeparatorType p1, int p2, int p3, long p4, bool p5, out List<int> p6)
 	{
-		_0024Nhb._0024iVd(_1, _1, _1, _1, _1, out _1);
+		_0024lHb._0024kWd(p1, p2, p3, p4, p5, out p6);
 	}
 
-	public void _0024IVd(EquipSeparatorType _1, int _1, long _1, int _1, bool _1, out List<int> _1)
+	public void _0024KWd(EquipSeparatorType p1, int p2, long p3, int p4, bool p5, out List<int> p6)
 	{
-		_0024Nhb._0024IVd(_1, _1, _1, _1, _1, out _1);
+		_0024lHb._0024KWd(p1, p2, p3, p4, p5, out p6);
 	}
 
-	public void _0024jVd(EquipSeparatorType _1, int _1, int _1, int _1, bool _1)
+	public void _0024lWd(EquipSeparatorType p1, int p2, int p3, int p4, bool p5)
 	{
-		_0024Nhb._0024jVd(_1, _1, _1, _1, _1);
+		_0024lHb._0024lWd(p1, p2, p3, p4, p5);
 	}
 
-	public void _0024JVd(EquipSeparatorType _1, int _1, int _1)
+	public void _0024LWd(EquipSeparatorType p1, int p2, int p3)
 	{
-		_0024Nhb._0024JVd(_1, _1, _1);
+		_0024lHb._0024LWd(p1, p2, p3);
 	}
 
-	public void _0024kVd(EquipSeparatorType _1, int _1, int _1, out List<int> _1)
+	public void _0024mWd(EquipSeparatorType p1, int p2, int p3, out List<int> p4)
 	{
-		_0024Nhb._0024kVd(_1, _1, _1, out _1);
+		_0024lHb._0024mWd(p1, p2, p3, out p4);
 	}
 
-	public void _0024KVd(EquipSeparatorType _1, int _1, int _1, out List<int> _1)
+	public void _0024MWd(EquipSeparatorType p1, int p2, int p3, out List<int> p4)
 	{
-		_0024Nhb._0024KVd(_1, _1, _1, out _1);
+		_0024lHb._0024MWd(p1, p2, p3, out p4);
 	}
 
-	public void _0024lVd(EquipSeparatorType _1, int _1, bool _1, int _1, int _1, out int _1)
+	public void _0024nWd(EquipSeparatorType p1, int p2, bool p3, int p4, int p5, out int p6)
 	{
-		_0024Nhb._0024lVd(_1, _1, _1, _1, _1, out _1);
+		_0024lHb._0024nWd(p1, p2, p3, p4, p5, out p6);
 	}
 
-	public void _0024GVd(EquipSeparatorType _1)
+	public void _0024IWd(EquipSeparatorType p1)
 	{
-		_0024Nhb._0024GVd(_1);
+		_0024lHb._0024IWd(p1);
 	}
 
-	public void _0024hVd(EquipSeparatorType _1, int _1, bool _1)
+	public void _0024jWd(EquipSeparatorType p1, int p2, bool p3)
 	{
-		_0024Nhb._0024hVd(_1, _1, _1);
+		_0024lHb._0024jWd(p1, p2, p3);
 	}
 
-	public IEnumerable<IStaticActor> _0024LVd(EquipSeparatorType _1)
+	public IEnumerable<IStaticActor> _0024NWd(EquipSeparatorType p1)
 	{
-		return _0024Nhb._0024LVd(_1);
+		return _0024lHb._0024NWd(p1);
 	}
 
-	public IEnumerable<IStaticActor> _0024mVd(EquipSeparatorType _1)
+	public IEnumerable<IStaticActor> _0024oWd(EquipSeparatorType p1)
 	{
-		return _0024Nhb._0024mVd(_1);
+		return _0024lHb._0024oWd(p1);
 	}
 
-	public int _0024MVd(EquipSeparatorType _1, long _1)
+	public int _0024OWd(EquipSeparatorType p1, long p2)
 	{
-		return _0024Nhb._0024MVd(_1, _1);
+		return _0024lHb._0024OWd(p1, p2);
 	}
 
-	public int _0024nVd(EquipSeparatorType _1, long _1)
+	public int _0024pWd(EquipSeparatorType p1, long p2)
 	{
-		return _0024Nhb._0024nVd(_1, _1);
+		return _0024lHb._0024pWd(p1, p2);
 	}
 
-	public int _0024NVd(EquipSeparatorType _1, int _1, int _1)
+	public int _0024PWd(EquipSeparatorType p1, int p2, int p3)
 	{
-		return _0024Nhb._0024NVd(_1, _1, _1);
+		return _0024lHb._0024PWd(p1, p2, p3);
 	}
 
-	public int _0024oVd(EquipSeparatorType _1, int _1, out int _1)
+	public int _0024qWd(EquipSeparatorType p1, int p2, out int p3)
 	{
-		return _0024Nhb._0024oVd(_1, _1, out _1);
+		return _0024lHb._0024qWd(p1, p2, out p3);
 	}
 
-	public bool _0024OVd(EquipSeparatorType _1)
+	public bool _0024QWd(EquipSeparatorType p1)
 	{
-		return _0024Nhb._0024OVd(_1);
+		return _0024lHb._0024QWd(p1);
 	}
 
-	public IEnumerable<int> _0024pVd(EquipSeparatorType _1)
+	public IEnumerable<int> _0024rWd(EquipSeparatorType p1)
 	{
-		return _0024Nhb._0024pVd(_1);
+		return _0024lHb._0024rWd(p1);
 	}
 
-	public SoulPlanInfo _0024PVd(EquipSeparatorType _1, int _1)
+	public SoulPlanInfo _0024RWd(EquipSeparatorType p1, int p2)
 	{
-		return _0024Nhb._0024PVd(_1, _1);
+		return _0024lHb._0024RWd(p1, p2);
 	}
 
-	public bool _0024qVd(EquipSeparatorType _1, int _1, out int _1, out int _1, out int _1)
+	public bool _0024sWd(EquipSeparatorType p1, int p2, out int p3, out int p4, out int p5)
 	{
-		return _0024Nhb._0024qVd(_1, _1, out _1, out _1, out _1);
+		return _0024lHb._0024sWd(p1, p2, out p3, out p4, out p5);
 	}
 
-	public bool _0024QVd(EquipSeparatorType _1, IStaticActor _1, int _1, bool _1, bool _1, out int _1)
+	public bool _0024SWd(EquipSeparatorType p1, IStaticActor p2, int p3, bool p4, bool p5, out int p6)
 	{
-		return _0024Nhb._0024QVd(_1, _1, _1, _1, _1, out _1);
+		return _0024lHb._0024SWd(p1, p2, p3, p4, p5, out p6);
 	}
 
-	public bool _0024rVd(EquipSeparatorType _1, int _1, int _1, List<int> _1, out int _1)
+	public bool _0024tWd(EquipSeparatorType p1, int p2, int p3, List<int> p4, out int p5)
 	{
-		return _0024Nhb._0024rVd(_1, _1, _1, _1, out _1);
+		return _0024lHb._0024tWd(p1, p2, p3, p4, out p5);
 	}
 
-	public void _0024SZd(int _1)
+	public void _0024UAD(int p1)
 	{
-		_0024Ohb._0024SZd(_1);
+		_0024mHb._0024UAD(p1);
 	}
 
-	public void _0024tZd(int _1, bool _1, List<int> _1, List<int> _1, BattleRecord _1, List<RiftReviewSectionInfo> _1)
+	public void _0024vAD(int p1, bool p2, List<int> p3, List<int> p4, BattleRecord p5, List<RiftReviewSectionInfo> p6)
 	{
-		_0024Ohb._0024tZd(_1, _1, _1, _1, _1, _1);
+		_0024mHb._0024vAD(p1, p2, p3, p4, p5, p6);
 	}
 
-	public void _0024TZd(RiftChapterDifficult _1, out ItemInfo _1, out int _1, out int _1)
+	public void _0024VAD(RiftChapterDifficult p1, out ItemInfo p2, out int p3, out int p4)
 	{
-		_0024Ohb._0024TZd(_1, out _1, out _1, out _1);
+		_0024mHb._0024VAD(p1, out p2, out p3, out p4);
 	}
 
-	public void _0024uZd(int _1, out ItemInfo _1, out int _1, out int _1)
+	public void _0024wAD(int p1, out ItemInfo p2, out int p3, out int p4)
 	{
-		_0024Ohb._0024uZd(_1, out _1, out _1, out _1);
+		_0024mHb._0024wAD(p1, out p2, out p3, out p4);
 	}
 
-	public void _0024UZd(int _1)
+	public void _0024WAD(int p1)
 	{
-		_0024Ohb._0024UZd(_1);
+		_0024mHb._0024WAD(p1);
 	}
 
-	public bool _0024vZd(int _1, out int _1, out int _1)
+	public bool _0024xAD(int p1, out int p2, out int p3)
 	{
-		return _0024Ohb._0024vZd(_1, out _1, out _1);
+		return _0024mHb._0024xAD(p1, out p2, out p3);
 	}
 
-	public void _0024mXd(int _1, int _1)
+	public void _0024oYd(int p1, int p2)
 	{
-		_0024phb._0024mXd(_1, _1);
+		_0024MHb._0024oYd(p1, p2);
 	}
 
-	public void _0024MXd(int _1, bool _1, List<BagItem> _1, List<int> _1, BattleRecord _1)
+	public void _0024OYd(int p1, bool p2, List<BagItem> p3, List<int> p4, BattleRecord p5)
 	{
-		_0024phb._0024MXd(_1, _1, _1, _1, _1);
+		_0024MHb._0024OYd(p1, p2, p3, p4, p5);
 	}
 
-	public void _0024nXd(int _1, List<BagItem> _1, List<int> _1)
+	public void _0024pYd(int p1, List<BagItem> p2, List<int> p3)
 	{
-		_0024phb._0024nXd(_1, _1, _1);
+		_0024MHb._0024pYd(p1, p2, p3);
 	}
 
-	public void _0024NXd()
+	public void _0024PYd()
 	{
-		_0024phb._0024NXd();
+		_0024MHb._0024PYd();
 	}
 
-	public int _0024oXd()
+	public int _0024qYd()
 	{
-		return _0024phb._0024oXd();
+		return _0024MHb._0024qYd();
 	}
 
-	public HashSet<int> _0024OXd()
+	public HashSet<int> _0024QYd()
 	{
-		return _0024phb._0024OXd();
+		return _0024MHb._0024QYd();
 	}
 
-	public Dictionary<int, JiuruCompanionEnterInfo> _0024pXd()
+	public Dictionary<int, JiuruCompanionEnterInfo> _0024rYd()
 	{
-		return _0024phb._0024pXd();
+		return _0024MHb._0024rYd();
 	}
 
-	public HashSet<int> _0024PXd()
+	public HashSet<int> _0024RYd()
 	{
-		return _0024phb._0024PXd();
+		return _0024MHb._0024RYd();
 	}
 
-	public JiuruCompanionEnterInfo _0024qXd(int _1)
+	public JiuruCompanionEnterInfo _0024sYd(int p1)
 	{
-		return _0024phb._0024qXd(_1);
+		return _0024MHb._0024sYd(p1);
 	}
 
-	public void _0024ykB(int _1, int _1)
+	public void _0024GlB(int p1, int p2)
 	{
-		_0024Phb._0024tDD(_1, _1);
+		_0024nHb._0024vED(p1, p2);
 	}
 
-	public void _0024YkB(int _1, int _1, int _1)
+	public void _0024hlB(int p1, int p2, int p3)
 	{
-		_0024Phb._0024TDD(_1, _1, _1);
+		_0024nHb._0024VED(p1, p2, p3);
 	}
 
-	public void _0024zkB(int _1, int _1, bool _1, List<BagItem> _1, List<BagItem> _1, List<RewardSlotKey> _1, int _1, bool _1, List<int> _1, BattleRecord _1, List<int> _1)
+	public void _0024HlB(int p1, int p2, bool p3, List<BagItem> p4, List<BagItem> p5, List<RewardSlotKey> p6, int p7, bool p8, List<int> p9, BattleRecord p10, List<int> p11)
 	{
-		_0024Phb._0024uDD(_1, _1, _1, _1, _1, _1, _1, _1, _1, _1, _1);
+		_0024nHb._0024wED(p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11);
 	}
 
-	public void _0024ZkB(int _1, int _1, List<BagItem> _1, List<RewardSlotKey> _1, List<int> _1)
+	public void _0024ilB(int p1, int p2, List<BagItem> p3, List<RewardSlotKey> p4, List<int> p5)
 	{
-		_0024Phb._0024UDD(_1, _1, _1, _1, _1);
+		_0024nHb._0024WED(p1, p2, p3, p4, p5);
 	}
 
-	public void _0024aKB(int _1)
+	public void _0024IlB(int p1)
 	{
-		_0024Phb._0024vDD(_1);
+		_0024nHb._0024xED(p1);
 	}
 
-	public void _0024AKB(int _1, int _1, int _1)
+	public void _0024jlB(int p1, int p2, int p3)
 	{
-		_0024Phb._0024VDD(_1, _1, _1);
+		_0024nHb._0024XED(p1, p2, p3);
 	}
 
-	public ConfigDataWuDaoCupLevelInfo _0024bKB(int _1, int _1)
+	public ConfigDataWuDaoCupLevelInfo _0024JlB(int p1, int p2)
 	{
-		return _0024Phb._0024wDD(_1, _1);
+		return _0024nHb._0024yED(p1, p2);
 	}
 
-	public int _0024BKB(int _1, int _1)
+	public int _0024klB(int p1, int p2)
 	{
-		return _0024Phb._0024WDD(_1, _1);
+		return _0024nHb._0024YED(p1, p2);
 	}
 
-	public HashSet<int> _0024cKB(int _1, int _1)
+	public HashSet<int> _0024KlB(int p1, int p2)
 	{
-		return _0024Phb._0024xDD(_1, _1);
+		return _0024nHb._0024zED(p1, p2);
 	}
 
-	public int _0024CKB(int _1)
+	public int _0024llB(int p1)
 	{
-		return _0024Phb._0024XDD(_1);
+		return _0024nHb._0024ZED(p1);
 	}
 
-	public HashSet<int> _0024dKB(int _1)
+	public HashSet<int> _0024LlB(int p1)
 	{
-		return _0024Phb._0024yDD(_1);
+		return _0024nHb._0024afD(p1);
 	}
 
-	public IEnumerable<WuDaoCupEntryInfo> _0024DKB()
+	public IEnumerable<WuDaoCupEntryInfo> _0024mlB()
 	{
-		return _0024Phb._0024YDD();
+		return _0024nHb._0024AfD();
 	}
 
-	public IEnumerable<ULRBoxInfo> _0024DDD()
+	public IEnumerable<ULRBoxInfo> _0024FED()
 	{
-		return _0024Qhb._0024DDD();
+		return _0024oHb._0024FED();
 	}
 
-	public bool _0024eDD(int _1, int _1)
+	public bool _0024gED(int p1, int p2)
 	{
-		return _0024Qhb._0024eDD(_1, _1);
+		return _0024oHb._0024gED(p1, p2);
 	}
 
-	public bool _0024EDD(int _1)
+	public bool _0024GED(int p1)
 	{
-		return _0024Qhb._0024EDD(_1);
+		return _0024oHb._0024GED(p1);
 	}
 
-	public int _0024fDD(int _1)
+	public int _0024hED(int p1)
 	{
-		return _0024Qhb._0024fDD(_1);
+		return _0024oHb._0024hED(p1);
 	}
 
-	public bool _0024Iwd(int _1, int _1)
+	public bool _0024Kxd(int p1, int p2)
 	{
-		return _0024rhb._0024Iwd(_1, _1);
+		return _0024OHb._0024Kxd(p1, p2);
 	}
 
-	public void _0024zvd(int _1, bool _1, int _1)
+	public void _0024bWd(int p1, bool p2, int p3)
 	{
-		_0024Rhb._0024zvd(_1, _1, _1);
+		_0024pHb._0024bWd(p1, p2, p3);
 	}
 
-	public void _0024Zvd(int _1, bool _1, bool _1, List<BagItem> _1, BattleRecord _1)
+	public void _0024BWd(int p1, bool p2, bool p3, List<BagItem> p4, BattleRecord p5)
 	{
-		_0024Rhb._0024Zvd(_1, _1, _1, _1, _1);
+		_0024pHb._0024BWd(p1, p2, p3, p4, p5);
 	}
 
-	public void _0024aVd(int _1)
+	public void _0024cWd(int p1)
 	{
-		_0024Rhb._0024aVd(_1);
+		_0024pHb._0024cWd(p1);
 	}
 
-	public EightDiagramFightRecord _0024AVd(int _1)
+	public EightDiagramFightRecord _0024CWd(int p1)
 	{
-		return _0024Rhb._0024AVd(_1);
+		return _0024pHb._0024CWd(p1);
 	}
 
-	public EightDiagramRewardInfo _0024bVd(int _1)
+	public EightDiagramRewardInfo _0024dWd(int p1)
 	{
-		return _0024Rhb._0024bVd(_1);
+		return _0024pHb._0024dWd(p1);
 	}
 
-	public IEnumerable<int> _0024BVd(int _1)
+	public IEnumerable<int> _0024DWd(int p1)
 	{
-		return _0024Rhb._0024BVd(_1);
+		return _0024pHb._0024DWd(p1);
 	}
 
-	public IEnumerable<PlayerTeamBattleFormationInfo.Item> _0024cVd(int _1)
+	public IEnumerable<PlayerTeamBattleFormationInfo.Item> _0024eWd(int p1)
 	{
-		return _0024Rhb._0024cVd(_1);
+		return _0024pHb._0024eWd(p1);
 	}
 
-	public void _0024jSd(int _1, int _1, List<BagItem> _1)
+	public void _0024lTd(int p1, int p2, List<BagItem> p3)
 	{
-		_0024shb._0024jSd(_1, _1, _1);
+		_0024PHb._0024lTd(p1, p2, p3);
 	}
 
-	public void _0024JSd(int _1, int _1)
+	public void _0024LTd(int p1, int p2)
 	{
-		_0024shb._0024JSd(_1, _1);
+		_0024PHb._0024LTd(p1, p2);
 	}
 
-	public void _0024kSd(int _1, BattleRecord _1, BattleResultStatInfo _1, out List<CharSimpleInfo> _1)
+	public void _0024mTd(int p1, BattleRecord p2, BattleResultStatInfo p3, out List<CharSimpleInfo> p4)
 	{
-		_0024shb._0024kSd(_1, _1, _1, out _1);
+		_0024PHb._0024mTd(p1, p2, p3, out p4);
 	}
 
-	public AbyssReappearLevelInfo _0024KSd(int _1)
+	public AbyssReappearLevelInfo _0024MTd(int p1)
 	{
-		return _0024shb._0024KSd(_1);
+		return _0024PHb._0024MTd(p1);
 	}
 
-	public void _0024Bvd(int _1)
+	public void _0024Dwd(int p1)
 	{
-		_0024Shb._0024Bvd(_1);
+		_0024qHb._0024Dwd(p1);
 	}
 
-	public void _0024cvd(int _1, List<int> _1)
+	public void _0024ewd(int p1, List<int> p2)
 	{
-		_0024Shb._0024cvd(_1, _1);
+		_0024qHb._0024ewd(p1, p2);
 	}
 
-	public void _0024Cvd(int _1, int _1)
+	public void _0024Ewd(int p1, int p2)
 	{
-		_0024Shb._0024Cvd(_1, _1);
+		_0024qHb._0024Ewd(p1, p2);
 	}
 
-	public void _0024dvd(int _1, BattleRecord _1, BattleStatisticsInfo _1, List<int> _1)
+	public void _0024fwd(int p1, BattleRecord p2, BattleStatisticsInfo p3, List<int> p4)
 	{
-		_0024Shb._0024dvd(_1, _1, _1, _1);
+		_0024qHb._0024fwd(p1, p2, p3, p4);
 	}
 
-	public void _0024Dvd(int _1, List<BagItem> _1)
+	public void _0024Fwd(int p1, List<BagItem> p2)
 	{
-		_0024Shb._0024Dvd(_1, _1);
+		_0024qHb._0024Fwd(p1, p2);
 	}
 
-	public int _0024evd(int _1)
+	public int _0024gwd(int p1)
 	{
-		return _0024Shb._0024evd(_1);
+		return _0024qHb._0024gwd(p1);
 	}
 
-	public bool _0024Evd(int _1, out int _1)
+	public bool _0024Gwd(int p1, out int p2)
 	{
-		return _0024Shb._0024Evd(_1, out _1);
+		return _0024qHb._0024Gwd(p1, out p2);
 	}
 
-	public IEnumerable<CloudGalleryLevelInfo> _0024fvd(int _1)
+	public IEnumerable<CloudGalleryLevelInfo> _0024hwd(int p1)
 	{
-		return _0024Shb._0024fvd(_1);
+		return _0024qHb._0024hwd(p1);
 	}
 
-	public bool _0024Fvd(int _1, out int _1)
+	public bool _0024Hwd(int p1, out int p2)
 	{
-		return _0024Shb._0024Fvd(_1, out _1);
+		return _0024qHb._0024Hwd(p1, out p2);
 	}
 
-	public int _0024gvd(int _1)
+	public int _0024iwd(int p1)
 	{
-		return _0024Shb._0024gvd(_1);
+		return _0024qHb._0024iwd(p1);
 	}
 
-	public bool _0024Gvd(int _1, int _1)
+	public bool _0024Iwd(int p1, int p2)
 	{
-		return _0024Shb._0024Gvd(_1, _1);
+		return _0024qHb._0024Iwd(p1, p2);
 	}
 
-	public int _0024hvd(int _1, int _1)
+	public int _0024jwd(int p1, int p2)
 	{
-		return _0024Shb._0024hvd(_1, _1);
+		return _0024qHb._0024jwd(p1, p2);
 	}
 
-	public FengShenRoundInfo _0024jwd()
+	public FengShenRoundInfo _0024lxd()
 	{
-		return _0024thb._0024jwd();
+		return _0024QHb._0024lxd();
 	}
 
-	public IStaticActor _0024Jwd(int _1, int _1, int _1)
+	public IStaticActor _0024Lxd(int p1, int p2, int p3)
 	{
-		return _0024thb._0024Jwd(_1, _1, _1);
+		return _0024QHb._0024Lxd(p1, p2, p3);
 	}
 
-	public int _0024kwd(int _1)
+	public int _0024mxd(int p1)
 	{
-		return _0024thb._0024kwd(_1);
+		return _0024QHb._0024mxd(p1);
 	}
 
-	public void _0024Kwd(int _1, int _1)
+	public void _0024Mxd(int p1, int p2)
 	{
-		_0024thb._0024Kwd(_1, _1);
+		_0024QHb._0024Mxd(p1, p2);
 	}
 
-	public void _0024lwd(out FengShenFinalStatisticsInfo _1)
+	public void _0024nxd(out FengShenFinalStatisticsInfo p1)
 	{
-		_0024thb._0024lwd(out _1);
+		_0024QHb._0024nxd(out p1);
 	}
 
-	public void _0024Lwd(int _1)
+	public void _0024Nxd(int p1)
 	{
-		_0024thb._0024Lwd(_1);
+		_0024QHb._0024Nxd(p1);
 	}
 
-	public void _0024mwd(int _1, int _1, bool _1)
+	public void _0024oxd(int p1, int p2, bool p3)
 	{
-		_0024thb._0024mwd(_1, _1, _1);
+		_0024QHb._0024oxd(p1, p2, p3);
 	}
 
-	public void _0024Mwd(int _1, int _1, bool _1)
+	public void _0024Oxd(int p1, int p2, bool p3)
 	{
-		_0024thb._0024Mwd(_1, _1, _1);
+		_0024QHb._0024Oxd(p1, p2, p3);
 	}
 
-	public void _0024nwd(int _1)
+	public void _0024pxd(int p1)
 	{
-		_0024thb._0024nwd(_1);
+		_0024QHb._0024pxd(p1);
 	}
 
-	public void _0024Nwd(FengShenTrainingInfo _1, IEnumerable<FengShenMapEventInfo> _1)
+	public void _0024Pxd(FengShenTrainingInfo p1, IEnumerable<FengShenMapEventInfo> p2)
 	{
-		_0024thb._0024Nwd(_1, _1);
+		_0024QHb._0024Pxd(p1, p2);
 	}
 
-	public void _0024owd(List<int> _1)
+	public void _0024qxd(List<int> p1)
 	{
-		_0024thb._0024owd(_1);
+		_0024QHb._0024qxd(p1);
 	}
 
-	public void _0024Owd(int _1)
+	public void _0024Qxd(int p1)
 	{
-		_0024thb._0024Owd(_1);
+		_0024QHb._0024Qxd(p1);
 	}
 
-	public void _0024pwd(int _1, bool _1, out FengShenFinalStatisticsInfo _1)
+	public void _0024rxd(int p1, bool p2, out FengShenFinalStatisticsInfo p3)
 	{
-		_0024thb._0024pwd(_1, _1, out _1);
+		_0024QHb._0024rxd(p1, p2, out p3);
 	}
 
-	public void _0024Pwd(FengShenTrainingInfo _1)
+	public void _0024Rxd(FengShenTrainingInfo p1)
 	{
-		_0024thb._0024Pwd(_1);
+		_0024QHb._0024Rxd(p1);
 	}
 
-	public Dictionary<FengShenTrainingPropertyType, int> _0024qwd(FengShenTrainingInfo _1, List<int> _1)
+	public Dictionary<FengShenTrainingPropertyType, int> _0024sxd(FengShenTrainingInfo p1, List<int> p2)
 	{
-		return _0024thb._0024qwd(_1, _1);
+		return _0024QHb._0024sxd(p1, p2);
 	}
 
-	public FengShenTrainingEffectMultipleResultInfo _0024Qwd(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1)
+	public FengShenTrainingEffectMultipleResultInfo _0024Sxd(FengShenTrainingInfo p1, FengShenTrainingExecInstructionInfo p2)
 	{
-		return _0024thb._0024Qwd(_1, _1);
+		return _0024QHb._0024Sxd(p1, p2);
 	}
 
-	public IEnumerable<PlayerTeamBattleFormationInfo.Item> _0024Rwd(int _1)
+	public IEnumerable<PlayerTeamBattleFormationInfo.Item> _0024Txd(int p1)
 	{
-		return _0024thb._0024Rwd(_1);
+		return _0024QHb._0024Txd(p1);
 	}
 
-	public void _0024rwd(FengShenTrainingInfo _1)
+	public void _0024txd(FengShenTrainingInfo p1)
 	{
-		_0024thb._0024rwd(_1);
+		_0024QHb._0024txd(p1);
 	}
 
-	public int _0024DXd(int _1)
+	public int _0024FYd(int p1)
 	{
-		return _0024uhb._0024DXd(_1);
+		return _0024RHb._0024FYd(p1);
 	}
 
-	public HotSpringRoleInfo _0024eXd(int _1)
+	public HotSpringRoleInfo _0024gYd(int p1)
 	{
-		return _0024uhb._0024eXd(_1);
+		return _0024RHb._0024gYd(p1);
 	}
 
-	public int _0024EXd()
+	public int _0024GYd()
 	{
-		return _0024uhb._0024EXd();
+		return _0024RHb._0024GYd();
 	}
 
-	public int _0024fXd()
+	public int _0024hYd()
 	{
-		return _0024uhb._0024fXd();
+		return _0024RHb._0024hYd();
 	}
 
-	public IEnumerable<int> _0024FXd()
+	public IEnumerable<int> _0024HYd()
 	{
-		return _0024uhb._0024FXd();
+		return _0024RHb._0024HYd();
 	}
 
-	public void _0024gXd(int _1, int _1, List<int> _1)
+	public void _0024iYd(int p1, int p2, List<int> p3)
 	{
-		_0024uhb._0024gXd(_1, _1, _1);
+		_0024RHb._0024iYd(p1, p2, p3);
 	}
 
-	public void _0024GXd(int _1, HotSpringGameStatisticInfo _1)
+	public void _0024IYd(int p1, HotSpringGameStatisticInfo p2)
 	{
-		_0024uhb._0024GXd(_1, _1);
+		_0024RHb._0024IYd(p1, p2);
 	}
 
-	public void _0024hXd()
+	public void _0024jYd()
 	{
-		_0024uhb._0024hXd();
+		_0024RHb._0024jYd();
 	}
 
-	public void _0024HXd(int _1, int _1, List<BagItem> _1)
+	public void _0024JYd(int p1, int p2, List<BagItem> p3)
 	{
-		_0024uhb._0024HXd(_1, _1, _1);
+		_0024RHb._0024JYd(p1, p2, p3);
 	}
 
-	public void _0024iXd(List<HotSpringBroadcastInfo> _1)
+	public void _0024kYd(List<HotSpringBroadcastInfo> p1)
 	{
-		_0024uhb._0024iXd(_1);
+		_0024RHb._0024kYd(p1);
 	}
 
-	public bool _0024IXd()
+	public bool _0024KYd()
 	{
-		return _0024uhb._0024IXd();
+		return _0024RHb._0024KYd();
 	}
 
-	public HotSpringBroadcastInfo _0024jXd()
+	public HotSpringBroadcastInfo _0024lYd()
 	{
-		return _0024uhb._0024jXd();
+		return _0024RHb._0024lYd();
 	}
 
-	public bool _0024Jvd(int _1)
+	public bool _0024Lwd(int p1)
 	{
-		return _0024Thb._0024Jvd(_1);
+		return _0024rHb._0024Lwd(p1);
 	}
 
-	public int _0024kvd()
+	public int _0024mwd()
 	{
-		return _0024Thb._0024kvd();
+		return _0024rHb._0024mwd();
 	}
 
-	public void _0024daD(WishJewelrySelectResultInfo _1)
+	public void _0024fbD(WishJewelrySelectResultInfo p1)
 	{
-		_0024Uhb._0024daD(_1);
+		_0024sHb._0024fbD(p1);
 	}
 
-	public void _0024DaD(int _1, int _1, int _1)
+	public void _0024FbD(int p1, int p2, int p3)
 	{
-		_0024Uhb._0024DaD(_1, _1, _1);
+		_0024sHb._0024FbD(p1, p2, p3);
 	}
 
-	public void _0024eaD(ulong _1, List<BagItem> _1)
+	public void _0024gbD(ulong p1, List<BagItem> p2)
 	{
-		_0024Uhb._0024eaD(_1, _1);
+		_0024sHb._0024gbD(p1, p2);
 	}
 
-	public void _0024qWd(int _1, int _1, int _1, List<BagItem> _1)
+	public void _0024sXd(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		_0024vhb._0024qWd(_1, _1, _1, _1);
+		_0024SHb._0024sXd(p1, p2, p3, p4);
 	}
 
-	public void _0024QWd(int _1, int _1, List<int> _1, List<BagItem> _1, BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024SXd(int p1, int p2, List<int> p3, List<BagItem> p4, BattleRecord p5, BattleResultStatInfo p6)
 	{
-		_0024vhb._0024QWd(_1, _1, _1, _1, _1, _1);
+		_0024SHb._0024SXd(p1, p2, p3, p4, p5, p6);
 	}
 
-	public void _0024rWd(int _1, int _1, int _1)
+	public void _0024tXd(int p1, int p2, int p3)
 	{
-		_0024vhb._0024rWd(_1, _1, _1);
+		_0024SHb._0024tXd(p1, p2, p3);
 	}
 
-	public void _0024RWd(int _1, int _1, int _1, List<BagItem> _1)
+	public void _0024TXd(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		_0024vhb._0024RWd(_1, _1, _1, _1);
+		_0024SHb._0024TXd(p1, p2, p3, p4);
 	}
 
-	public void _0024sWd(int _1, int _1, List<BagItem> _1)
+	public void _0024uXd(int p1, int p2, List<BagItem> p3)
 	{
-		_0024vhb._0024sWd(_1, _1, _1);
+		_0024SHb._0024uXd(p1, p2, p3);
 	}
 
-	public void _0024SWd(int _1, int _1)
+	public void _0024UXd(int p1, int p2)
 	{
-		_0024vhb._0024SWd(_1, _1);
+		_0024SHb._0024UXd(p1, p2);
 	}
 
-	public void _0024tWd(int _1, int _1, int _1)
+	public void _0024vXd(int p1, int p2, int p3)
 	{
-		_0024vhb._0024tWd(_1, _1, _1);
+		_0024SHb._0024vXd(p1, p2, p3);
 	}
 
-	public void _0024TWd(int _1, int _1)
+	public void _0024VXd(int p1, int p2)
 	{
-		_0024vhb._0024TWd(_1, _1);
+		_0024SHb._0024VXd(p1, p2);
 	}
 
-	public void _0024uWd(int _1, int _1)
+	public void _0024wXd(int p1, int p2)
 	{
-		_0024vhb._0024uWd(_1, _1);
+		_0024SHb._0024wXd(p1, p2);
 	}
 
-	public void _0024UWd(int _1, int _1, int _1, bool _1)
+	public void _0024WXd(int p1, int p2, int p3, bool p4)
 	{
-		_0024vhb._0024UWd(_1, _1, _1, _1);
+		_0024SHb._0024WXd(p1, p2, p3, p4);
 	}
 
-	public void _0024vWd(int _1, int _1, int _1, bool _1, List<int> _1)
+	public void _0024xXd(int p1, int p2, int p3, bool p4, List<int> p5)
 	{
-		_0024vhb._0024vWd(_1, _1, _1, _1, _1);
+		_0024SHb._0024xXd(p1, p2, p3, p4, p5);
 	}
 
-	public void _0024VWd(int _1, int _1, List<int> _1)
+	public void _0024XXd(int p1, int p2, List<int> p3)
 	{
-		_0024vhb._0024VWd(_1, _1, _1);
+		_0024SHb._0024XXd(p1, p2, p3);
 	}
 
-	public void _0024wWd(int _1, List<BagItem> _1)
+	public void _0024yXd(int p1, List<BagItem> p2)
 	{
-		_0024vhb._0024wWd(_1, _1);
+		_0024SHb._0024yXd(p1, p2);
 	}
 
-	public void _0024WWd(int _1, int _1)
+	public void _0024YXd(int p1, int p2)
 	{
-		_0024vhb._0024WWd(_1, _1);
+		_0024SHb._0024YXd(p1, p2);
 	}
 
-	public GDTribulationEntryInfo _0024xWd(int _1)
+	public GDTribulationEntryInfo _0024zXd(int p1)
 	{
-		return _0024vhb._0024xWd(_1);
+		return _0024SHb._0024zXd(p1);
 	}
 
-	public GDTribulationEntryInfo _0024yWd(int _1)
+	public GDTribulationEntryInfo _0024ayd(int p1)
 	{
-		return _0024vhb._0024yWd(_1);
+		return _0024SHb._0024ayd(p1);
 	}
 
-	public GDTribulationLevelInfo _0024YWd(int _1, int _1)
+	public GDTribulationLevelInfo _0024Ayd(int p1, int p2)
 	{
-		return _0024vhb._0024YWd(_1, _1);
+		return _0024SHb._0024Ayd(p1, p2);
 	}
 
-	public int _0024zWd()
+	public int _0024byd()
 	{
-		return _0024vhb._0024zWd();
+		return _0024SHb._0024byd();
 	}
 
-	public int _0024ZWd()
+	public int _0024Byd()
 	{
-		return _0024vhb._0024ZWd();
+		return _0024SHb._0024Byd();
 	}
 
-	public int _0024axd()
+	public int _0024cyd()
 	{
-		return _0024vhb._0024axd();
+		return _0024SHb._0024cyd();
 	}
 
-	public GDTribulationEntryInfo _0024XWd()
+	public GDTribulationEntryInfo _0024ZXd()
 	{
-		return _0024vhb._0024XWd();
+		return _0024SHb._0024ZXd();
 	}
 
-	public bool _0024Axd(int _1, out int _1, out int _1, out Dictionary<int, int> _1)
+	public bool _0024Cyd(int p1, out int p2, out int p3, out Dictionary<int, int> p4)
 	{
-		return _0024vhb._0024Axd(_1, out _1, out _1, out _1);
+		return _0024SHb._0024Cyd(p1, out p2, out p3, out p4);
 	}
 
-	public int _0024Cxd(GDTribulationEntryInfo _1, GDTribulationFabaoStrengthType _1)
+	public int _0024Eyd(GDTribulationEntryInfo p1, GDTribulationFabaoStrengthType p2)
 	{
-		return _0024vhb._0024Cxd(_1, _1);
+		return _0024SHb._0024Eyd(p1, p2);
 	}
 
-	public void _0024bxd(PlayerTeamBattleFormationInfo _1, ConfigDataBattleSceneInfo _1)
+	public void _0024dyd(PlayerTeamBattleFormationInfo p1, ConfigDataBattleSceneInfo p2)
 	{
-		_0024vhb._0024bxd(_1, _1);
+		_0024SHb._0024dyd(p1, p2);
 	}
 
-	public bool _0024Bxd(ConfigDataBattleSceneInfo _1, out int _1, out Grid2D _1)
+	public bool _0024Dyd(ConfigDataBattleSceneInfo p1, out int p2, out Grid2D p3)
 	{
-		return _0024vhb._0024Bxd(_1, out _1, out _1);
+		return _0024SHb._0024Dyd(p1, out p2, out p3);
 	}
 
-	public bool _0024cxd(int _1)
+	public bool _0024eyd(int p1)
 	{
-		return _0024vhb._0024cxd(_1);
+		return _0024SHb._0024eyd(p1);
 	}
 
-	public void _0024dZd(int _1, int _1)
+	public void _0024fAD(int p1, int p2)
 	{
-		_0024Vhb._0024dZd(_1, _1);
+		_0024tHb._0024fAD(p1, p2);
 	}
 
-	public void _0024DZd(int _1, int _1, List<int> _1, List<BagItem> _1, BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024FAD(int p1, int p2, List<int> p3, List<BagItem> p4, BattleRecord p5, BattleResultStatInfo p6)
 	{
-		_0024Vhb._0024DZd(_1, _1, _1, _1, _1, _1);
+		_0024tHb._0024FAD(p1, p2, p3, p4, p5, p6);
 	}
 
-	public void _0024eZd(int _1, int _1)
+	public void _0024gAD(int p1, int p2)
 	{
-		_0024Vhb._0024eZd(_1, _1);
+		_0024tHb._0024gAD(p1, p2);
 	}
 
-	public IEnumerable<RelicBattleEntryInfo> _0024EZd()
+	public IEnumerable<RelicBattleEntryInfo> _0024GAD()
 	{
-		return _0024Vhb._0024EZd();
+		return _0024tHb._0024GAD();
 	}
 
-	public IEnumerable<int> _0024fZd()
+	public IEnumerable<int> _0024hAD()
 	{
-		return _0024Vhb._0024fZd();
+		return _0024tHb._0024hAD();
 	}
 
-	public int _0024FZd()
+	public int _0024HAD()
 	{
-		return _0024Vhb._0024FZd();
+		return _0024tHb._0024HAD();
 	}
 
-	public int _0024gZd()
+	public int _0024iAD()
 	{
-		return _0024Vhb._0024gZd();
+		return _0024tHb._0024iAD();
 	}
 
-	public int _0024GZd()
+	public int _0024IAD()
 	{
-		return _0024Vhb._0024GZd();
+		return _0024tHb._0024IAD();
 	}
 
-	public void _0024fud(int _1, int _1, int _1)
+	public void _0024hvd(int p1, int p2, int p3)
 	{
-		_0024whb._0024fud(_1, _1, _1);
+		_0024THb._0024hvd(p1, p2, p3);
 	}
 
-	public void _0024Fud(int _1, int _1, List<BagItem> _1, BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024Hvd(int p1, int p2, List<BagItem> p3, BattleRecord p4, BattleResultStatInfo p5)
 	{
-		_0024whb._0024Fud(_1, _1, _1, _1, _1);
+		_0024THb._0024Hvd(p1, p2, p3, p4, p5);
 	}
 
-	public void _0024yTd(BotGameDisplayInfo _1, BotGameSeasonRedisInfo _1)
+	public void _0024avd(BotGameDisplayInfo p1, BotGameSeasonRedisInfo p2)
 	{
-		_0024Whb._0024yTd(_1, _1);
+		_0024uHb._0024avd(p1, p2);
 	}
 
-	public void _0024YTd(List<CharSimplestInfo> _1)
+	public void _0024zQe(List<CharSimplestInfo> p1, List<int> p2)
 	{
-		_0024Whb._0024YTd(_1);
+		_0024uHb._0024zQe(p1, p2);
 	}
 
-	public void _0024zTd(int _1, bool _1, BotGameBottedInfo _1)
+	public void _0024bvd(int p1, bool p2, BotGameBottedInfo p3)
 	{
-		_0024Whb._0024zTd(_1, _1, _1);
+		_0024uHb._0024bvd(p1, p2, p3);
 	}
 
-	public void _0024ZTd(int _1, List<BagItem> _1)
+	public void _0024Bvd(int p1, List<BagItem> p2)
 	{
-		_0024Whb._0024ZTd(_1, _1);
+		_0024uHb._0024Bvd(p1, p2);
 	}
 
-	public void _0024aud()
+	public void _0024cvd()
 	{
-		_0024Whb._0024aud();
+		_0024uHb._0024cvd();
 	}
 
-	public void _0024Aud(int _1, ulong _1, BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024Cvd(int p1, ulong p2, BattleRecord p3, BattleResultStatInfo p4)
 	{
-		_0024Whb._0024Aud(_1, _1, _1, _1);
+		_0024uHb._0024Cvd(p1, p2, p3, p4);
 	}
 
-	public void _0024bud(int _1, List<BagItem> _1)
+	public void _0024dvd(int p1, List<BagItem> p2)
 	{
-		_0024Whb._0024bud(_1, _1);
+		_0024uHb._0024dvd(p1, p2);
 	}
 
-	public int _0024Bud()
+	public int _0024Dvd()
 	{
-		return _0024Whb._0024Bud();
+		return _0024uHb._0024Dvd();
 	}
 
-	public void _0024cud(int _1, List<BagItem> _1)
+	public void _0024evd(int p1, List<BagItem> p2)
 	{
-		_0024Whb._0024cud(_1, _1);
+		_0024uHb._0024evd(p1, p2);
 	}
 
-	public void _0024Cud()
+	public void _0024Evd()
 	{
-		_0024Whb._0024Cud();
+		_0024uHb._0024Evd();
 	}
 
-	public void _0024dud(int _1, BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024fvd(int p1, BattleRecord p2, BattleResultStatInfo p3)
 	{
-		_0024Whb._0024dud(_1, _1, _1);
+		_0024uHb._0024fvd(p1, p2, p3);
 	}
 
-	public void _0024lXd(int _1, int _1, List<int> _1, int _1)
+	public void _0024nYd(int p1, int p2, List<int> p3, int p4)
 	{
-		_0024Xhb._0024lXd(_1, _1, _1, _1);
+		_0024vHb._0024nYd(p1, p2, p3, p4);
 	}
 
-	public void _0024LXd(int _1, int _1, int _1, int _1, BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024NYd(int p1, int p2, int p3, int p4, BattleRecord p5, BattleResultStatInfo p6)
 	{
-		_0024Xhb._0024LXd(_1, _1, _1, _1, _1, _1);
+		_0024vHb._0024NYd(p1, p2, p3, p4, p5, p6);
 	}
 
-	public void _0024iud(int _1, List<int> _1, Dictionary<int, int> _1, CelebrityStoryEventInfo _1)
+	public void _0024kvd(int p1, List<int> p2, Dictionary<int, int> p3, CelebrityStoryEventInfo p4)
 	{
-		_0024yhb._0024iud(_1, _1, _1, _1);
+		_0024VHb._0024kvd(p1, p2, p3, p4);
 	}
 
-	public void _0024Iud(int _1)
+	public void _0024Kvd(int p1)
 	{
-		_0024yhb._0024Iud(_1);
+		_0024VHb._0024Kvd(p1);
 	}
 
-	public void _0024jud(int _1, CelebrityStoryEventInfo _1)
+	public void _0024lvd(int p1, CelebrityStoryEventInfo p2)
 	{
-		_0024yhb._0024jud(_1, _1);
+		_0024VHb._0024lvd(p1, p2);
 	}
 
-	public Dictionary<int, int> _0024Jud(int _1)
+	public Dictionary<int, int> _0024Lvd(int p1)
 	{
-		return _0024yhb._0024Jud(_1);
+		return _0024VHb._0024Lvd(p1);
 	}
 
-	public List<StorySummarySpecialItemInfo> _0024wcD(int _1)
+	public List<StorySummarySpecialItemInfo> _0024ydD(int p1)
 	{
-		return _0024Yhb._0024wcD(_1);
+		return _0024wHb._0024ydD(p1);
 	}
 
-	public void _0024WcD(int _1, out int _1, out int _1)
+	public void _0024YdD(int p1, out int p2, out int p3)
 	{
-		_0024Yhb._0024WcD(_1, out _1, out _1);
+		_0024wHb._0024YdD(p1, out p2, out p3);
 	}
 
-	public int _0024XcD(int _1)
+	public int _0024ZdD(int p1)
 	{
-		return _0024Yhb._0024XcD(_1);
+		return _0024wHb._0024ZdD(p1);
 	}
 
-	public void _0024xcD(int _1, int _1)
+	public void _0024zdD(int p1, int p2)
 	{
-		_0024Yhb._0024xcD(_1, _1);
+		_0024wHb._0024zdD(p1, p2);
 	}
 
-	public void _0024ryd(GameFunctionType _1)
+	public void _0024tzd(GameFunctionType p1)
 	{
-		_0024zhb._0024ryd(_1);
+		_0024WHb._0024tzd(p1);
 	}
 
-	public void _0024Ryd()
+	public void _0024Tzd()
 	{
-		_0024zhb._0024Ryd();
+		_0024WHb._0024Tzd();
 	}
 
-	public void _0024ZAD(int _1, IEnumerable<int> _1)
+	public void _0024BcD(int p1, IEnumerable<int> p2)
 	{
-		_0024aHb._0024ZAD(_1, _1);
+		_0024XHb._0024BcD(p1, p2);
 	}
 
-	public void _0024eKB(int _1, int _1, int _1)
+	public void _0024MlB(int p1, int p2, int p3)
 	{
-		_0024aHb._0024abD(_1, _1, _1);
+		_0024XHb._0024ccD(p1, p2, p3);
 	}
 
-	private void _0024eFD(int _1, int _1, int _1)
+	private void _0024gGD(int p1, int p2, int p3)
 	{
-		_0024eKB(_1, _1, _1);
+		_0024MlB(p1, p2, p3);
 	}
 
-	void IGamePlayerSixXuanXu._0024abD(int _1, int _1, int _1)
+	void IGamePlayerSixXuanXu._0024ccD(int p1, int p2, int p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $eFD
-		this._0024eFD(_1, _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $gGD
+		this._0024gGD(p1, p2, p3);
 	}
 
-	public void _0024AbD(SixXuanXuBattleFinishResult _1, BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024CcD(SixXuanXuBattleFinishResult p1, BattleRecord p2, BattleResultStatInfo p3)
 	{
-		_0024aHb._0024AbD(_1, _1, _1);
+		_0024XHb._0024CcD(p1, p2, p3);
 	}
 
-	public void _0024bbD(int _1, int _1)
+	public void _0024dcD(int p1, int p2)
 	{
-		_0024aHb._0024bbD(_1, _1);
+		_0024XHb._0024dcD(p1, p2);
 	}
 
-	public IEnumerable<SixXuanXuEntryInfo> _0024BbD()
+	public IEnumerable<SixXuanXuEntryInfo> _0024DcD()
 	{
-		return _0024aHb._0024BbD();
+		return _0024XHb._0024DcD();
 	}
 
-	public int _0024cCD()
+	public int _0024eDD()
 	{
-		return _0024AHb._0024cCD();
+		return _0024yHb._0024eDD();
 	}
 
-	public void _0024CCD(int _1, int _1, int _1)
+	public void _0024EDD(int p1, int p2, int p3)
 	{
-		_0024AHb._0024CCD(_1, _1, _1);
+		_0024yHb._0024EDD(p1, p2, p3);
 	}
 
-	public void _0024dCD(TaiWuXiShuaiCaptureStartResult _1)
+	public void _0024fDD(TaiWuXiShuaiCaptureStartResult p1)
 	{
-		_0024AHb._0024dCD(_1);
+		_0024yHb._0024fDD(p1);
 	}
 
-	public void _0024DCD(int _1, TaiWuXiShuaiCaptureToolUseResult _1)
+	public void _0024FDD(int p1, TaiWuXiShuaiCaptureToolUseResult p2)
 	{
-		_0024AHb._0024DCD(_1, _1);
+		_0024yHb._0024FDD(p1, p2);
 	}
 
-	public void _0024eCD(int _1, TaiWuXiShuaiCaptureCommitResult _1)
+	public void _0024gDD(int p1, TaiWuXiShuaiCaptureCommitResult p2)
 	{
-		_0024AHb._0024eCD(_1, _1);
+		_0024yHb._0024gDD(p1, p2);
 	}
 
-	public void _0024ECD(int _1)
+	public void _0024GDD(int p1)
 	{
-		_0024AHb._0024ECD(_1);
+		_0024yHb._0024GDD(p1);
 	}
 
-	public void _0024fCD(int _1, IEnumerable<long> _1, IEnumerable<BagItem> _1)
+	public void _0024hDD(int p1, IEnumerable<long> p2, IEnumerable<BagItem> p3)
 	{
-		_0024AHb._0024fCD(_1, _1, _1);
+		_0024yHb._0024hDD(p1, p2, p3);
 	}
 
-	public void _0024FCD(int _1, IEnumerable<BagItem> _1)
+	public void _0024HDD(int p1, IEnumerable<BagItem> p2)
 	{
-		_0024AHb._0024FCD(_1, _1);
+		_0024yHb._0024HDD(p1, p2);
 	}
 
-	public void _0024gCD(int _1, IEnumerable<long> _1)
+	public void _0024iDD(int p1, IEnumerable<long> p2)
 	{
-		_0024AHb._0024gCD(_1, _1);
+		_0024yHb._0024iDD(p1, p2);
 	}
 
-	public void _0024GCD(TaiWuXiShuaiIdentifyResult _1)
+	public void _0024IDD(TaiWuXiShuaiIdentifyResult p1)
 	{
-		_0024AHb._0024GCD(_1);
+		_0024yHb._0024IDD(p1);
 	}
 
-	public void _0024hCD(int _1, int _1, IEnumerable<BagItem> _1)
+	public void _0024jDD(int p1, int p2, IEnumerable<BagItem> p3)
 	{
-		_0024AHb._0024hCD(_1, _1, _1);
+		_0024yHb._0024jDD(p1, p2, p3);
 	}
 
-	public void _0024HCD(int _1, int _1, bool _1, IEnumerable<BagItem> _1)
+	public void _0024JDD(int p1, int p2, bool p3, IEnumerable<BagItem> p4)
 	{
-		_0024AHb._0024HCD(_1, _1, _1, _1);
+		_0024yHb._0024JDD(p1, p2, p3, p4);
 	}
 
-	public void _0024iCD(int _1, int _1, IEnumerable<BagItem> _1)
+	public void _0024kDD(int p1, int p2, IEnumerable<BagItem> p3)
 	{
-		_0024AHb._0024iCD(_1, _1, _1);
+		_0024yHb._0024kDD(p1, p2, p3);
 	}
 
-	public void _0024wAD(int _1, SimulationGameOperateInfo _1)
+	public void _0024yBD(int p1, SimulationGameOperateInfo p2)
 	{
-		_0024Zhb._0024wAD(_1, _1);
+		_0024xHb._0024yBD(p1, p2);
 	}
 
-	public void _0024WAD(int _1, int _1, List<int> _1, bool _1)
+	public void _0024YBD(int p1, int p2, List<int> p3, bool p4)
 	{
-		_0024Zhb._0024WAD(_1, _1, _1, _1);
+		_0024xHb._0024YBD(p1, p2, p3, p4);
 	}
 
-	public void _0024xAD(int _1, int _1)
+	public void _0024zBD(int p1, int p2)
 	{
-		_0024Zhb._0024xAD(_1, _1);
+		_0024xHb._0024zBD(p1, p2);
 	}
 
-	public void _0024XAD(int _1, int _1, int _1)
+	public void _0024ZBD(int p1, int p2, int p3)
 	{
-		_0024Zhb._0024XAD(_1, _1, _1);
+		_0024xHb._0024ZBD(p1, p2, p3);
 	}
 
-	public void _0024yAD(int _1, int _1)
+	public void _0024acD(int p1, int p2)
 	{
-		_0024Zhb._0024yAD(_1, _1);
+		_0024xHb._0024acD(p1, p2);
 	}
 
-	public IEnumerable<KeyValuePair<int, bool>> _0024YAD(int _1)
+	public IEnumerable<KeyValuePair<int, bool>> _0024AcD(int p1)
 	{
-		return _0024Zhb._0024YAD(_1);
+		return _0024xHb._0024AcD(p1);
 	}
 
-	public void _0024zAD(int _1, List<int> _1, out Dictionary<int, int> _1)
+	public void _0024bcD(int p1, List<int> p2, out Dictionary<int, int> p3)
 	{
-		_0024Zhb._0024zAD(_1, _1, out _1);
+		_0024xHb._0024bcD(p1, p2, out p3);
+	}
+
+	public bool _0024xYd(int p1, List<int> p2, List<int> p3, out MajorBattleFieldOperationResultInfo p4)
+	{
+		return _0024zHb._0024xYd(p1, p2, p3, out p4);
+	}
+
+	public bool _0024XYd(int p1, int p2, List<int> p3)
+	{
+		return _0024zHb._0024XYd(p1, p2, p3);
+	}
+
+	public bool _0024yYd(int p1, int p2)
+	{
+		return _0024zHb._0024yYd(p1, p2);
+	}
+
+	public bool _0024YYd(int p1, int p2, List<int> p3, out MajorBattleFieldOperationResultInfo p4)
+	{
+		return _0024zHb._0024YYd(p1, p2, p3, out p4);
+	}
+
+	public bool _0024zYd(int p1, int p2, MajorBattleFieldTeamBattleInfo p3, int p4)
+	{
+		return _0024zHb._0024zYd(p1, p2, p3, p4);
+	}
+
+	public bool _0024SOE(int p1, int p2, bool p3, int p4, Dictionary<int, int> p5, List<int> p6, BattleRecord p7, BattleStatisticsInfo p8, out MajorBattleFieldOperationResultInfo p9)
+	{
+		return _0024zHb._0024SOE(p1, p2, p3, p4, p5, p6, p7, p8, out p9);
+	}
+
+	public bool _0024azd(int p1, out MajorBattleFieldOperationResultInfo p2)
+	{
+		return _0024zHb._0024azd(p1, out p2);
+	}
+
+	public bool _0024Azd(int p1, int p2)
+	{
+		return _0024zHb._0024Azd(p1, p2);
+	}
+
+	public bool _0024bzd(int p1)
+	{
+		return _0024zHb._0024bzd(p1);
+	}
+
+	public bool _0024Bzd(int p1, int p2, List<BagItem> p3)
+	{
+		return _0024zHb._0024Bzd(p1, p2, p3);
+	}
+
+	public bool _0024czd(int p1, int p2, List<BagItem> p3)
+	{
+		return _0024zHb._0024czd(p1, p2, p3);
 	}
 }

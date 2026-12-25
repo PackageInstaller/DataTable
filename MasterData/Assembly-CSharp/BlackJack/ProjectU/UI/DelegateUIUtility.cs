@@ -95,29 +95,29 @@ public static class DelegateUIUtility
 		m_conditionParamMap.Add(6, nameDelegateParamInfo5);
 	}
 
-	public static DelegateConditionParamInfo GetConditionParamInfo(EDelegateConditionParamType _1)
+	public static DelegateConditionParamInfo GetConditionParamInfo(EDelegateConditionParamType p1)
 	{
-		if (m_conditionParamMap.TryGetValue((int)_1, out var value))
+		if (m_conditionParamMap.TryGetValue((int)p1, out var value))
 		{
 			return value;
 		}
 		return null;
 	}
 
-	public static bool IsMissionDistrictOpen(int _1)
+	public static bool IsMissionDistrictOpen(int p1)
 	{
-		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1);
+		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1);
 		if (configDataDelegateMissionInfo == null)
 		{
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024jxD(configDataDelegateMissionInfo.District);
+		return GameStaticVar.gamePlayer._0024lyD(configDataDelegateMissionInfo.District);
 	}
 
-	public static bool CanDelegateMissionStart(int _1, IList<int> _1)
+	public static bool CanDelegateMissionStart(int p1, IList<int> p2)
 	{
-		List<IStaticActor> charList = GetCharList(_1);
-		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1);
+		List<IStaticActor> charList = GetCharList(p2);
+		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1);
 		if (configDataDelegateMissionInfo == null)
 		{
 			return false;
@@ -132,49 +132,49 @@ public static class DelegateUIUtility
 		return true;
 	}
 
-	public static string GetConditionTargetStr(DelegateAcceptCondInfo _1)
+	public static string GetConditionTargetStr(DelegateAcceptCondInfo p1)
 	{
-		if (m_conditionInfoMap.TryGetValue((int)_1.Type, out var value))
+		if (m_conditionInfoMap.TryGetValue((int)p1.Type, out var value))
 		{
-			return value.GetTargetStr(_1);
+			return value.GetTargetStr(p1);
 		}
 		return string.Empty;
 	}
 
-	public static string GetConditionProgressStr(DelegateAcceptCondInfo _1, IList<int> _1)
+	public static string GetConditionProgressStr(DelegateAcceptCondInfo p1, IList<int> p2)
 	{
-		List<IStaticActor> charList = GetCharList(_1);
-		if (m_conditionInfoMap.TryGetValue((int)_1.Type, out var value))
+		List<IStaticActor> charList = GetCharList(p2);
+		if (m_conditionInfoMap.TryGetValue((int)p1.Type, out var value))
 		{
-			int conditionProgressCount = GetConditionProgressCount(_1, charList);
-			return value.GetProgressStr(_1, conditionProgressCount);
+			int conditionProgressCount = GetConditionProgressCount(p1, charList);
+			return value.GetProgressStr(p1, conditionProgressCount);
 		}
 		return string.Empty;
 	}
 
-	public static bool CheckConditionReach(DelegateAcceptCondInfo _1, IList<int> _1)
+	public static bool CheckConditionReach(DelegateAcceptCondInfo p1, IList<int> p2)
 	{
-		if (m_conditionInfoMap.TryGetValue((int)_1.Type, out var value))
+		if (m_conditionInfoMap.TryGetValue((int)p1.Type, out var value))
 		{
-			List<IStaticActor> charList = GetCharList(_1);
-			int conditionProgressCount = GetConditionProgressCount(_1, charList);
-			return value.CheckCountComplete(conditionProgressCount, value.GetMaxCount(_1));
+			List<IStaticActor> charList = GetCharList(p2);
+			int conditionProgressCount = GetConditionProgressCount(p1, charList);
+			return value.CheckCountComplete(conditionProgressCount, value.GetMaxCount(p1));
 		}
 		return false;
 	}
 
-	public static int GetConditionProgressCount(DelegateAcceptCondInfo _1, IList<int> _1)
+	public static int GetConditionProgressCount(DelegateAcceptCondInfo p1, IList<int> p2)
 	{
-		return GetConditionProgressCount(_1, GetCharList(_1));
+		return GetConditionProgressCount(p1, GetCharList(p2));
 	}
 
-	public static int GetConditionProgressCount(DelegateAcceptCondInfo _1, IList<IStaticActor> _1)
+	public static int GetConditionProgressCount(DelegateAcceptCondInfo p1, IList<IStaticActor> p2)
 	{
 		int num = 0;
-		if (m_conditionInfoMap.TryGetValue((int)_1.Type, out var value))
+		if (m_conditionInfoMap.TryGetValue((int)p1.Type, out var value))
 		{
-			value.AnalyzeParams(_1);
-			foreach (IStaticActor item in _1)
+			value.AnalyzeParams(p1);
+			foreach (IStaticActor item in p2)
 			{
 				num += value.GetCount(item);
 			}
@@ -182,17 +182,17 @@ public static class DelegateUIUtility
 		return num;
 	}
 
-	public static bool CheckConditionProgressCount(DelegateAcceptCondInfo _1, IList<IStaticActor> _1)
+	public static bool CheckConditionProgressCount(DelegateAcceptCondInfo p1, IList<IStaticActor> p2)
 	{
-		if (m_conditionInfoMap.TryGetValue((int)_1.Type, out var value))
+		if (m_conditionInfoMap.TryGetValue((int)p1.Type, out var value))
 		{
-			value.AnalyzeParams(_1);
+			value.AnalyzeParams(p1);
 			int num = 0;
-			foreach (IStaticActor item in _1)
+			foreach (IStaticActor item in p2)
 			{
 				num += value.GetCount(item);
 			}
-			if (num < value.GetMaxCount(_1))
+			if (num < value.GetMaxCount(p1))
 			{
 				return false;
 			}
@@ -200,31 +200,31 @@ public static class DelegateUIUtility
 		return true;
 	}
 
-	public static bool CheckMissionAlwaysShow(ConfigDataDelegateMissionInfo _1)
+	public static bool CheckMissionAlwaysShow(ConfigDataDelegateMissionInfo p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024AqD(_1.ID) && CheckMissionAlwaysShowByCondition(_1))
+		if (!GameStaticVar.gamePlayer._0024CrD(p1.ID) && CheckMissionAlwaysShowByCondition(p1))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static bool CheckMissionAlwaysShowByCondition(ConfigDataDelegateMissionInfo _1)
+	public static bool CheckMissionAlwaysShowByCondition(ConfigDataDelegateMissionInfo p1)
 	{
-		if (_1.MissionShowType != MissionShowType.MissionShowType_PlayerLevel)
+		if (p1.MissionShowType != MissionShowType.MissionShowType_PlayerLevel)
 		{
-			return _1.MissionShowType == MissionShowType.MissionShowType_PrestigeLevel;
+			return p1.MissionShowType == MissionShowType.MissionShowType_PrestigeLevel;
 		}
 		return true;
 	}
 
-	public static List<IStaticActor> GetCharList(IList<int> _1)
+	public static List<IStaticActor> GetCharList(IList<int> p1)
 	{
 		m_tempCharInfoList.Clear();
 		GamePlayer gamePlayer = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer;
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			IStaticActor staticActor = gamePlayer._0024qmD(item);
+			IStaticActor staticActor = gamePlayer._0024snD(item);
 			if (staticActor != null)
 			{
 				m_tempCharInfoList.Add(staticActor);
@@ -233,10 +233,10 @@ public static class DelegateUIUtility
 		return m_tempCharInfoList;
 	}
 
-	public static int OnRewardItemSort(ItemInfo _1, ItemInfo _1)
+	public static int OnRewardItemSort(ItemInfo p1, ItemInfo p2)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
-		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.ItemId);
+		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2.ItemId);
 		if (configDataItemInfo == null || configDataItemInfo2 == null)
 		{
 			return 0;
@@ -244,50 +244,50 @@ public static class DelegateUIUtility
 		int num = configDataItemInfo2.Rarity.CompareTo(configDataItemInfo.Rarity);
 		if (num == 0)
 		{
-			num = _1.ItemId.CompareTo(_1.ItemId);
+			num = p1.ItemId.CompareTo(p2.ItemId);
 		}
 		return num;
 	}
 
-	public static void RefreshItemPool(GameObjectPool _1, ConfigDataDelegateMissionInfo _1, List<int> _1, bool _1)
+	public static void RefreshItemPool(GameObjectPool p1, ConfigDataDelegateMissionInfo p2, List<int> p3, bool p4)
 	{
-		_1.ReleaseAll();
-		Predicate<ItemInfo> predicate = null;
-		if (IsMissionActorPiece(_1) && _1 != null)
+		p1.ReleaseAll();
+		Predicate<ItemInfo> p5 = null;
+		if (IsMissionActorPiece(p2) && p3 != null)
 		{
-			List<ItemInfo> actorFregmentItemList = GetActorFregmentItemList(_1, _1);
-			UIUtility.RefreshItemPool(_1, actorFregmentItemList, _1, _1: false, RefreshNormalItem);
-			predicate = OnCheckRemoveRewardItem;
+			List<ItemInfo> actorFregmentItemList = GetActorFregmentItemList(p2, p3);
+			UIUtility.RefreshItemPool(p1, actorFregmentItemList, p4, p4: false, RefreshNormalItem);
+			p5 = OnCheckRemoveRewardItem;
 		}
-		RefreshDropGroupIdList(_1, _1, m_tempIntList, m_tempIntList2);
-		RefreshItemPool(_1, m_tempIntList, predicate, RefreshNormalItem);
-		RefreshItemPool(_1, m_tempIntList2, predicate, RefreshBonusItem);
+		RefreshDropGroupIdList(p2, p3, m_tempIntList, m_tempIntList2);
+		RefreshItemPool(p1, m_tempIntList, p5, RefreshNormalItem);
+		RefreshItemPool(p1, m_tempIntList2, p5, RefreshBonusItem);
 	}
 
-	public static void RefreshItemCtrlList(List<CommonItemIconUIController> _1, ConfigDataDelegateMissionInfo _1, List<int> _1, bool _1)
+	public static void RefreshItemCtrlList(List<CommonItemIconUIController> p1, ConfigDataDelegateMissionInfo p2, List<int> p3, bool p4)
 	{
-		int _2 = 0;
-		Predicate<ItemInfo> predicate = null;
-		if (IsMissionActorPiece(_1) && _1 != null)
+		int p5 = 0;
+		Predicate<ItemInfo> p6 = null;
+		if (IsMissionActorPiece(p2) && p3 != null)
 		{
-			List<ItemInfo> actorFregmentItemList = GetActorFregmentItemList(_1, _1);
-			UIUtility.RefreshItemCtrlList(_1, actorFregmentItemList, _1, _2, RefreshNormalItem);
-			_2 += actorFregmentItemList.Count;
-			predicate = OnCheckRemoveRewardItem;
+			List<ItemInfo> actorFregmentItemList = GetActorFregmentItemList(p2, p3);
+			UIUtility.RefreshItemCtrlList(p1, actorFregmentItemList, p4, p5, RefreshNormalItem);
+			p5 += actorFregmentItemList.Count;
+			p6 = OnCheckRemoveRewardItem;
 		}
-		RefreshDropGroupIdList(_1, _1, m_tempIntList, m_tempIntList2);
-		RefreshItemCtrlList(_1, m_tempIntList, ref _2, predicate, RefreshNormalItem);
-		RefreshItemCtrlList(_1, m_tempIntList2, ref _2, predicate, RefreshBonusItem);
+		RefreshDropGroupIdList(p2, p3, m_tempIntList, m_tempIntList2);
+		RefreshItemCtrlList(p1, m_tempIntList, ref p5, p6, RefreshNormalItem);
+		RefreshItemCtrlList(p1, m_tempIntList2, ref p5, p6, RefreshBonusItem);
 	}
 
-	private static List<ItemInfo> GetActorFregmentItemList(ConfigDataDelegateMissionInfo _1, List<int> _1)
+	private static List<ItemInfo> GetActorFregmentItemList(ConfigDataDelegateMissionInfo p1, List<int> p2)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
-		int count = GameStaticVar.gamePlayer._0024QqD(_1, _1);
-		for (int i = 0; i < _1.Count; i++)
+		int count = GameStaticVar.gamePlayer._0024SrD(p1, p2);
+		for (int i = 0; i < p2.Count; i++)
 		{
-			int num = _1.get_Item(i);
-			ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(num);
+			int p3 = p2.get_Item(i);
+			ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(p3);
 			if (configDataCharacterBaseInfo != null)
 			{
 				ItemInfo itemInfo = new ItemInfo();
@@ -300,97 +300,97 @@ public static class DelegateUIUtility
 		return list;
 	}
 
-	private static void RefreshNormalItem(CommonItemIconUIController _1, ItemInfo _1)
+	private static void RefreshNormalItem(CommonItemIconUIController p1, ItemInfo p2)
 	{
-		_1.ShowBonusMark(_1: false);
+		p1.ShowBonusMark(p1: false);
 	}
 
-	private static void RefreshBonusItem(CommonItemIconUIController _1, ItemInfo _1)
+	private static void RefreshBonusItem(CommonItemIconUIController p1, ItemInfo p2)
 	{
-		_1.ShowBonusMark(_1: true);
+		p1.ShowBonusMark(p1: true);
 	}
 
-	private static void RefreshDropGroupIdList(ConfigDataDelegateMissionInfo _1, IList<int> _1, List<int> _1, List<int> _1)
+	private static void RefreshDropGroupIdList(ConfigDataDelegateMissionInfo p1, IList<int> p2, List<int> p3, List<int> p4)
 	{
-		_1.Clear();
-		_1.Clear();
-		_1.Add(_1.CompletedDrop);
-		if (_1 != null)
+		p3.Clear();
+		p4.Clear();
+		p3.Add(p1.CompletedDrop);
+		if (p2 != null)
 		{
-			CheckAndAddDropByBonus(_1.BonusCond1, _1.BonusDropReward1, _1, _1);
-			CheckAndAddDropByBonus(_1.BonusCond2, _1.BonusDropReward2, _1, _1);
-			CheckAndAddDropByBonus(_1.BonusCond3, _1.BonusDropReward3, _1, _1);
+			CheckAndAddDropByBonus(p1.BonusCond1, p1.BonusDropReward1, p2, p4);
+			CheckAndAddDropByBonus(p1.BonusCond2, p1.BonusDropReward2, p2, p4);
+			CheckAndAddDropByBonus(p1.BonusCond3, p1.BonusDropReward3, p2, p4);
 		}
 		else
 		{
-			_1.Add(_1.BonusDropReward1);
-			_1.Add(_1.BonusDropReward2);
-			_1.Add(_1.BonusDropReward3);
+			p4.Add(p1.BonusDropReward1);
+			p4.Add(p1.BonusDropReward2);
+			p4.Add(p1.BonusDropReward3);
 		}
 	}
 
-	private static void RefreshItemPool(GameObjectPool _1, List<int> _1, Predicate<ItemInfo> _1, Action<CommonItemIconUIController, ItemInfo> _1 = null)
+	private static void RefreshItemPool(GameObjectPool p1, List<int> p2, Predicate<ItemInfo> p3, Action<CommonItemIconUIController, ItemInfo> p4 = null)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p2.Count; i++)
 		{
-			UIUtility.AddItemInfoToListByDropGroup(_1.get_Item(i), m_tempItemInfoList);
+			UIUtility.AddItemInfoToListByDropGroup(p2.get_Item(i), m_tempItemInfoList);
 		}
-		if (_1 != null)
+		if (p3 != null)
 		{
-			m_tempItemInfoList.RemoveAll(_1);
+			m_tempItemInfoList.RemoveAll(p3);
 		}
 		m_tempItemInfoList.Sort(UIUtility.OnBagItemSort);
-		UIUtility.RefreshItemPool(_1, m_tempItemInfoList, _1: true, _1: false, _1);
+		UIUtility.RefreshItemPool(p1, m_tempItemInfoList, p3: true, p4: false, p4);
 		m_tempItemInfoList.Clear();
 	}
 
-	public static void RefreshItemCtrlList(List<CommonItemIconUIController> _1, List<int> _1, ref int _1, Predicate<ItemInfo> _1, Action<CommonItemIconUIController, ItemInfo> _1 = null)
+	public static void RefreshItemCtrlList(List<CommonItemIconUIController> p1, List<int> p2, ref int p3, Predicate<ItemInfo> p4, Action<CommonItemIconUIController, ItemInfo> p5 = null)
 	{
 		m_tempItemInfoList.Clear();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p2.Count; i++)
 		{
-			UIUtility.AddItemInfoToListByDropGroup(_1.get_Item(i), m_tempItemInfoList);
+			UIUtility.AddItemInfoToListByDropGroup(p2.get_Item(i), m_tempItemInfoList);
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			m_tempItemInfoList.RemoveAll(_1);
+			m_tempItemInfoList.RemoveAll(p4);
 		}
 		m_tempItemInfoList.Sort(UIUtility.OnBagItemSort);
-		for (int j = _1; j < _1.Count; j++)
+		for (int j = p3; j < p1.Count; j++)
 		{
-			int num = j - _1;
+			int num = j - p3;
 			if (num >= 0 && num < m_tempItemInfoList.Count)
 			{
 				ItemInfo itemInfo = m_tempItemInfoList.get_Item(num);
-				CommonItemIconUIController commonItemIconUIController = _1.get_Item(j);
+				CommonItemIconUIController commonItemIconUIController = p1.get_Item(j);
 				commonItemIconUIController.SetItemInfo(itemInfo, itemInfo.Count > 0);
-				commonItemIconUIController.SetActiveSafely(_1: true);
-				_1?.Invoke(commonItemIconUIController, itemInfo);
+				commonItemIconUIController.SetActiveSafely(p2: true);
+				p5?.Invoke(commonItemIconUIController, itemInfo);
 			}
 			else
 			{
-				_1.get_Item(j).SetActiveSafely(_1: false);
+				p1.get_Item(j).SetActiveSafely(p2: false);
 			}
 		}
-		_1 += m_tempItemInfoList.Count;
+		p3 += m_tempItemInfoList.Count;
 		m_tempItemInfoList.Clear();
 	}
 
-	private static bool OnCheckRemoveRewardItem(ItemInfo _1)
+	private static bool OnCheckRemoveRewardItem(ItemInfo p1)
 	{
-		if (_1.ItemType == ItemType.ItemType_SpecialItem)
+		if (p1.ItemType == ItemType.ItemType_SpecialItem)
 		{
-			return _1.ItemId == ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DelegateMissionSpecialDropShow);
+			return p1.ItemId == ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_DelegateMissionSpecialDropShow);
 		}
 		return false;
 	}
 
-	private static void CheckAndAddDropByBonus(IList<DelegateAcceptCondInfo> _1, int _1, IList<int> _1, List<int> _1)
+	private static void CheckAndAddDropByBonus(IList<DelegateAcceptCondInfo> p1, int p2, IList<int> p3, List<int> p4)
 	{
 		bool flag = true;
-		foreach (DelegateAcceptCondInfo item in _1)
+		foreach (DelegateAcceptCondInfo item in p1)
 		{
-			if (!CheckConditionReach(item, _1))
+			if (!CheckConditionReach(item, p3))
 			{
 				flag = false;
 				break;
@@ -398,91 +398,91 @@ public static class DelegateUIUtility
 		}
 		if (flag)
 		{
-			_1.Add(_1);
+			p4.Add(p2);
 		}
 	}
 
-	public static void RefreshMissionLeftTimeText(Text _1, DateTime _1, ref int _1)
+	public static void RefreshMissionLeftTimeText(Text p1, DateTime p2, ref int p3)
 	{
-		TimeSpan timeSpan = _1 - GameStaticVar.playerContext.GetCurrServerTime();
-		int num = (int)timeSpan.TotalSeconds;
-		if (num != _1)
+		TimeSpan p4 = p2 - GameStaticVar.playerContext.GetCurrServerTime();
+		int num = (int)p4.TotalSeconds;
+		if (num != p3)
 		{
-			_1 = num;
+			p3 = num;
 			string empty = string.Empty;
-			empty = ((_1 > 0) ? UIUtility.TimeSpanToStringDay2(timeSpan) : "--:--:--");
-			_1.text = empty;
+			empty = ((p3 > 0) ? UIUtility.TimeSpanToStringDay2(p4) : "--:--:--");
+			p1.text = empty;
 		}
 	}
 
-	public static bool IsMissionUnique(int _1)
+	public static bool IsMissionUnique(int p1)
 	{
-		return IsMissionUnique(ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1));
+		return IsMissionUnique(ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1));
 	}
 
-	public static bool IsMissionUnique(ConfigDataDelegateMissionInfo _1)
+	public static bool IsMissionUnique(ConfigDataDelegateMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		return _1.Quality == DelegateQualityType.DelegateQualityType_SSR;
+		return p1.Quality == DelegateQualityType.DelegateQualityType_SSR;
 	}
 
-	public static bool IsMissionActorPiece(int _1)
+	public static bool IsMissionActorPiece(int p1)
 	{
-		return IsMissionActorPiece(ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1));
+		return IsMissionActorPiece(ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1));
 	}
 
-	public static bool IsMissionActorPiece(ConfigDataDelegateMissionInfo _1)
+	public static bool IsMissionActorPiece(ConfigDataDelegateMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		return _1.CharacterFregment > 0;
+		return p1.CharacterFregment > 0;
 	}
 
-	public static bool IsMissionAssist(int _1)
+	public static bool IsMissionAssist(int p1)
 	{
-		return IsMissionAssist(ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1));
+		return IsMissionAssist(ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1));
 	}
 
-	public static bool IsMissionAssist(ConfigDataDelegateMissionInfo _1)
+	public static bool IsMissionAssist(ConfigDataDelegateMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		return _1.Quality == DelegateQualityType.DelegateQualityType_R;
+		return p1.Quality == DelegateQualityType.DelegateQualityType_R;
 	}
 
-	public static bool IsMissionDaily(int _1)
+	public static bool IsMissionDaily(int p1)
 	{
-		return IsMissionDaily(ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1));
+		return IsMissionDaily(ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1));
 	}
 
-	public static bool IsMissionDaily(ConfigDataDelegateMissionInfo _1)
+	public static bool IsMissionDaily(ConfigDataDelegateMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		return _1.Quality == DelegateQualityType.DelegateQualityType_SR;
+		return p1.Quality == DelegateQualityType.DelegateQualityType_SR;
 	}
 
-	public static bool IsMissionLimitDaily(int _1)
+	public static bool IsMissionLimitDaily(int p1)
 	{
-		return IsMissionLimitDaily(ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1));
+		return IsMissionLimitDaily(ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1));
 	}
 
-	public static bool IsMissionLimitDaily(ConfigDataDelegateMissionInfo _1)
+	public static bool IsMissionLimitDaily(ConfigDataDelegateMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		return _1.Quality == DelegateQualityType.DelegateQualityType_Active;
+		return p1.Quality == DelegateQualityType.DelegateQualityType_Active;
 	}
 
 	public static int GetDelegateProcessSlotMaxCount()
@@ -492,20 +492,20 @@ public static class DelegateUIUtility
 
 	public static int GetStashMissionSlotMaxCount()
 	{
-		return ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxDelegateMissionAddSlotCount);
+		return ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_MaxDelegateMissionAddSlotCount);
 	}
 
 	public static int GetStashMissionSlotCount()
 	{
-		return (GameStaticVar.gamePlayer as GamePlayer)._0024XpD(RectificationFunctionType.AddDelegateSlotCount);
+		return (GameStaticVar.gamePlayer as GamePlayer)._0024ZqD(RectificationFunctionType.AddDelegateSlotCount);
 	}
 
-	public static int GetProcessingMissionCount(bool _1 = false)
+	public static int GetProcessingMissionCount(bool p1 = false)
 	{
 		int num = 0;
-		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024wPD())
+		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024yQD())
 		{
-			if (!((ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(item._0024uqD()).Type == DelegateType.DelegateType_Assist) & _1) && !item._0024XqD())
+			if (!((ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(item._0024wrD()).Type == DelegateType.DelegateType_Assist) & p1) && !item._0024ZrD())
 			{
 				num++;
 			}
@@ -513,12 +513,12 @@ public static class DelegateUIUtility
 		return num;
 	}
 
-	public static int GetCompleteMissionCount(bool _1 = false)
+	public static int GetCompleteMissionCount(bool p1 = false)
 	{
 		int num = 0;
-		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024wPD())
+		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024yQD())
 		{
-			if (!((ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(item._0024uqD()).Type == DelegateType.DelegateType_Assist) & _1) && item._0024XqD())
+			if (!((ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(item._0024wrD()).Type == DelegateType.DelegateType_Assist) & p1) && item._0024ZrD())
 			{
 				num++;
 			}
@@ -526,13 +526,13 @@ public static class DelegateUIUtility
 		return num;
 	}
 
-	public static int GetCompleteTimeInSecond(ConfigDataDelegateMissionInfo _1)
+	public static int GetCompleteTimeInSecond(ConfigDataDelegateMissionInfo p1)
 	{
-		int num = GameStaticVar.gamePlayer._0024bZD(MonthCardEffectType.MonthCardEffectType_DelegateReduceTime);
+		int num = GameStaticVar.gamePlayer._0024dAe(MonthCardEffectType.MonthCardEffectType_DelegateReduceTime);
 		if (num > 0 && num <= 100)
 		{
-			return (10000 - num * 100) * _1.CompleteTime * 60 / 10000;
+			return (10000 - num * 100) * p1.CompleteTime * 60 / 10000;
 		}
-		return _1.CompleteTime * 60;
+		return p1.CompleteTime * 60;
 	}
 }

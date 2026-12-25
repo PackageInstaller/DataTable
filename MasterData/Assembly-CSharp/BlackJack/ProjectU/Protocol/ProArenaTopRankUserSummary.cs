@@ -78,13 +78,13 @@ public sealed class ProArenaTopRankUserSummary : IMessage<ProArenaTopRankUserSum
 	}
 
 	[DebuggerNonUserCode]
-	public ProArenaTopRankUserSummary(ProArenaTopRankUserSummary _1)
+	public ProArenaTopRankUserSummary(ProArenaTopRankUserSummary p1)
 		: this()
 	{
-		UserSummary_ = ((_1.UserSummary_ != null) ? _1.UserSummary_.Clone() : null);
-		ArenaLevel_ = _1.ArenaLevel_;
-		ArenaPoints_ = _1.ArenaPoints_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserSummary_ = ((p1.UserSummary_ != null) ? p1.UserSummary_.Clone() : null);
+		ArenaLevel_ = p1.ArenaLevel_;
+		ArenaPoints_ = p1.ArenaPoints_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProArenaTopRankUserSummary : IMessage<ProArenaTopRankUserSum
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProArenaTopRankUserSummary);
+		return Equals(p1 as ProArenaTopRankUserSummary);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProArenaTopRankUserSummary _1)
+	public bool Equals(ProArenaTopRankUserSummary p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(UserSummary, _1.UserSummary))
+		if (!object.Equals(UserSummary, p1.UserSummary))
 		{
 			return false;
 		}
-		if (ArenaLevel != _1.ArenaLevel)
+		if (ArenaLevel != p1.ArenaLevel)
 		{
 			return false;
 		}
-		if (ArenaPoints != _1.ArenaPoints)
+		if (ArenaPoints != p1.ArenaPoints)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProArenaTopRankUserSummary : IMessage<ProArenaTopRankUserSum
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserSummary_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(UserSummary);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(UserSummary);
 		}
 		if (ArenaLevel != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ArenaLevel);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ArenaLevel);
 		}
 		if (ArenaPoints != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteUInt32(ArenaPoints);
+			p1.WriteRawTag(24);
+			p1.WriteUInt32(ArenaPoints);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class ProArenaTopRankUserSummary : IMessage<ProArenaTopRankUserSum
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProArenaTopRankUserSummary _1)
+	public void MergeFrom(ProArenaTopRankUserSummary p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.UserSummary_ != null)
+		if (p1.UserSummary_ != null)
 		{
 			if (UserSummary_ == null)
 			{
 				UserSummary_ = new ProUserSummary();
 			}
-			UserSummary.MergeFrom(_1.UserSummary);
+			UserSummary.MergeFrom(p1.UserSummary);
 		}
-		if (_1.ArenaLevel != 0)
+		if (p1.ArenaLevel != 0)
 		{
-			ArenaLevel = _1.ArenaLevel;
+			ArenaLevel = p1.ArenaLevel;
 		}
-		if (_1.ArenaPoints != 0)
+		if (p1.ArenaPoints != 0)
 		{
-			ArenaPoints = _1.ArenaPoints;
+			ArenaPoints = p1.ArenaPoints;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (UserSummary_ == null)
 				{
 					UserSummary_ = new ProUserSummary();
 				}
-				_1.ReadMessage(UserSummary_);
+				p1.ReadMessage(UserSummary_);
 				break;
 			case 16u:
-				ArenaLevel = _1.ReadInt32();
+				ArenaLevel = p1.ReadInt32();
 				break;
 			case 24u:
-				ArenaPoints = _1.ReadUInt32();
+				ArenaPoints = p1.ReadUInt32();
 				break;
 			}
 		}

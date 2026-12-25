@@ -8,60 +8,60 @@ public abstract class ActorBufAddOriginalSkillCDBase : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	protected ActorBufAddOriginalSkillCDBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufAddOriginalSkillCDBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorByTarget(this, _0024lJ(), _0024LJ(), _0024mJ());
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override List<Grid2D> _0024kkC()
+	protected override List<Grid2D> _0024HlC()
 	{
-		return m_bufEffectTargetsCollector._0024ZkC();
+		return m_bufEffectTargetsCollector._0024xlC();
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		SkillGroup skillGroup = _0024MJ();
+		SkillGroup p = _0024MJ();
 		int num = _0024nJ();
-		int num2 = _0024NJ();
-		foreach (BattleActorBase item in _0024JkC())
+		int p2 = _0024NJ();
+		foreach (BattleActorBase item in _0024hlC())
 		{
 			List<ActorSkillBase> list = new List<ActorSkillBase>();
-			foreach (ActorSkillBase item2 in item._0024fhC())
+			foreach (ActorSkillBase item2 in item._0024biC())
 			{
-				if (item2._0024qCA(skillGroup))
+				if (item2._0024vCA(p))
 				{
 					list.Add(item2);
 				}
 			}
 			if (num > 1 && list.Count > num)
 			{
-				list.Sort((ActorSkillBase actorSkillBase, ActorSkillBase actorSkillBase2) => actorSkillBase._0024XsC() - actorSkillBase2._0024XsC());
+				list.Sort((ActorSkillBase actorSkillBase, ActorSkillBase actorSkillBase2) => actorSkillBase._0024wtC() - actorSkillBase2._0024wtC());
 				list = list.GetRange(0, num);
 			}
 			foreach (ActorSkillBase item3 in list)
 			{
-				item3._0024ycA(num2);
+				item3._0024dCA(p2);
 			}
 		}
 		throw new NotImplementedException();

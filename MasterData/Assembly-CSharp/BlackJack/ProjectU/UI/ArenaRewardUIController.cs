@@ -140,7 +140,7 @@ public class ArenaRewardUIController : UIControllerBase
 		PrefabControllerCreater.CreateAllControllers(m_arenaRewardItem);
 		m_rewardItemPool.EventOnPoolObjectCreated += OnItemPoolObjectCreated;
 		m_rewardItemPool.CreatePools();
-		m_mainUIState.SetActiveSafely(_1: false);
+		m_mainUIState.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -161,23 +161,23 @@ public class ArenaRewardUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void ShowUI(ArenaPlayerInfo _1, ConfigDataArenaSeasonLevelInfo _1, List<ConfigDataArenaSeasonLevelInfo> _1, List<ArenaShiLunMissionUIData> _1, ArenaRewardTabType _1)
+	public void ShowUI(ArenaPlayerInfo p1, ConfigDataArenaSeasonLevelInfo p2, List<ConfigDataArenaSeasonLevelInfo> p3, List<ArenaShiLunMissionUIData> p4, ArenaRewardTabType p5)
 	{
-		m_tabType = _1;
-		RefreshData(_1, _1, _1, _1);
+		m_tabType = p5;
+		RefreshData(p1, p2, p3, p4);
 		m_shiLunScrollView.StopMovement();
 		m_shiLunScrollView.verticalNormalizedPosition = 1f;
-		m_mainUIState.SetToUIStateExtra("Show", false, false);
+		m_mainUIState.SetToUIStateExtra("Show", p2: false, p3: false);
 	}
 
-	public void RefreshData(ArenaPlayerInfo _1, ConfigDataArenaSeasonLevelInfo _1, List<ConfigDataArenaSeasonLevelInfo> _1, List<ArenaShiLunMissionUIData> _1)
+	public void RefreshData(ArenaPlayerInfo p1, ConfigDataArenaSeasonLevelInfo p2, List<ConfigDataArenaSeasonLevelInfo> p3, List<ArenaShiLunMissionUIData> p4)
 	{
-		m_arenaPlayerInfo = _1;
-		m_currentLevelInfo = _1;
+		m_arenaPlayerInfo = p1;
+		m_currentLevelInfo = p2;
 		m_arenaSeasonLevelInfo.Clear();
-		m_arenaSeasonLevelInfo.AddRange(_1);
+		m_arenaSeasonLevelInfo.AddRange(p3);
 		m_shiLunMissions.Clear();
-		m_shiLunMissions.AddRange(_1);
+		m_shiLunMissions.AddRange(p4);
 		bool flag = m_shiLunMissions.Count > 0;
 		m_rewardToggle.SetActiveSafely(flag);
 		m_shiLunToggle.SetActiveSafely(flag);
@@ -186,18 +186,18 @@ public class ArenaRewardUIController : UIControllerBase
 		{
 			m_tabType = ArenaRewardTabType.Reward;
 		}
-		SetTab(m_tabType, _1: false);
+		SetTab(m_tabType, p2: false);
 		RefreshArenaReward();
 		RefreshShiLunMissions();
-		UpdateCountdown(GameStaticVar.gamePlayer._0024NTd());
+		UpdateCountdown(GameStaticVar.gamePlayer._0024PUd());
 	}
 
-	public void CloseUI(Action _1)
+	public void CloseUI(Action p1)
 	{
-		m_mainUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			m_mainUIState.SetActiveSafely(_1: false);
-			_1?.Invoke();
+			m_mainUIState.SetActiveSafely(p2: false);
+			p1?.Invoke();
 		});
 	}
 
@@ -205,11 +205,11 @@ public class ArenaRewardUIController : UIControllerBase
 	{
 		m_rewardItemScrollView.totalCount = m_arenaSeasonLevelInfo.Count;
 		m_rewardItemScrollView.RefillCells();
-		m_leftTimetext.text = ArenaHelper._0024hDb(m_arenaPlayerInfo.Season);
+		m_leftTimetext.text = ArenaHelper._0024Meb(m_arenaPlayerInfo.Season);
 		if (m_currentLevelInfo != null)
 		{
 			m_levelIcon.sprite = AssetUtility.GetSprite(m_currentLevelInfo.Icon);
-			m_levelText.text = ConfigDataUtils._0024MGb(m_currentLevelInfo.LevelTextStrKey);
+			m_levelText.text = ConfigDataUtils._0024Shb(m_currentLevelInfo.LevelTextStrKey);
 			m_expTextNum.text = $"{m_arenaPlayerInfo.Exp}/{m_currentLevelInfo.Exp}";
 			m_expProgressBar.fillAmount = ((m_currentLevelInfo.Exp > 0) ? ((float)m_arenaPlayerInfo.Exp * 1f / (float)m_currentLevelInfo.Exp) : 0f);
 		}
@@ -229,42 +229,42 @@ public class ArenaRewardUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateCountdown(DateTime _1)
+	public void UpdateCountdown(DateTime p1)
 	{
-		TimeSpan timeSpan = GameStaticVar.gamePlayer._0024dGD() - _1;
-		if (GameStaticVar.gamePlayer._0024HGD())
+		TimeSpan p2 = GameStaticVar.gamePlayer._0024fHD() - p1;
+		if (GameStaticVar.gamePlayer._0024JHD())
 		{
-			timeSpan = TimeSpan.FromHours(2.0);
+			p2 = TimeSpan.FromHours(2.0);
 		}
-		m_resetTimeText.SetTextSafely(FormatCountdown(timeSpan, _1: false));
+		m_resetTimeText.SetTextSafely(FormatCountdown(p2, p2: false));
 		foreach (ArenaShiLunItemUIController shiLunItemCtrl in m_shiLunItemCtrls)
 		{
-			shiLunItemCtrl.UpdateCountdown(_1);
+			shiLunItemCtrl.UpdateCountdown(p1);
 		}
 	}
 
-	public void UpdateTabRedPoint(bool _1, bool _1)
+	public void UpdateTabRedPoint(bool p1, bool p2)
 	{
-		m_rewardRedMark.SetActiveSafely(_1);
-		m_shiLunRedMark.SetActiveSafely(_1);
+		m_rewardRedMark.SetActiveSafely(p1);
+		m_shiLunRedMark.SetActiveSafely(p2);
 	}
 
-	public static string FormatCountdown(TimeSpan _1, bool _1)
+	public static string FormatCountdown(TimeSpan p1, bool p2)
 	{
-		if (_1.TotalSeconds <= 0.0)
+		if (p1.TotalSeconds <= 0.0)
 		{
 			return string.Empty;
 		}
 		string arg;
-		if (_1.Days > 0)
+		if (p1.Days > 0)
 		{
-			arg = UIUtility.TimeSpanToStringJustDay(_1, _1: false);
+			arg = UIUtility.TimeSpanToStringJustDay(p1, p2: false);
 		}
 		else
 		{
-			arg = ((_1.Hours >= 1) ? UIUtility.TimeSpanToStringJustHour(_1, _1: false) : UIUtility.TimeSpanToStringJustMinu(_1));
+			arg = ((p1.Hours >= 1) ? UIUtility.TimeSpanToStringJustHour(p1, p2: false) : UIUtility.TimeSpanToStringJustMinu(p1));
 		}
-		return string.Format((_1 ? StringTableId.StringTableId_CommonUnlockTimeTip : StringTableId.StringTableId_CommonEndTimeTip).GetString(), arg);
+		return string.Format((p2 ? StringTableId.StringTableId_CommonUnlockTimeTip : StringTableId.StringTableId_CommonEndTimeTip).GetString(), arg);
 	}
 
 	private void EnsureShiLunItemControllers()
@@ -275,10 +275,10 @@ public class ArenaRewardUIController : UIControllerBase
 		}
 		if (m_shiLunMissions.Count > m_shiLunContent.childCount && m_shiLunContent.childCount > 0)
 		{
-			GameObject gameObject = m_shiLunContent.GetChild(0).gameObject;
+			GameObject p = m_shiLunContent.GetChild(0).gameObject;
 			while (m_shiLunContent.childCount < m_shiLunMissions.Count)
 			{
-				GameObjectInstanteUtil.Instantiate(gameObject, m_shiLunContent);
+				GameObjectInstanteUtil.Instantiate(p, m_shiLunContent);
 			}
 		}
 		for (int i = 0; i < m_shiLunContent.childCount; i++)
@@ -289,55 +289,55 @@ public class ArenaRewardUIController : UIControllerBase
 		}
 	}
 
-	private void SetTab(ArenaRewardTabType _1, bool _1)
+	private void SetTab(ArenaRewardTabType p1, bool p2)
 	{
-		m_tabType = _1;
-		bool flag = _1 == ArenaRewardTabType.Reward;
+		m_tabType = p1;
+		bool flag = p1 == ArenaRewardTabType.Reward;
 		m_rewardToggleState.SetToUIStateExtra(flag ? "Select" : "Unselect");
 		bool activeSelf = m_shiLunToggleState.gameObject.activeSelf;
 		m_shiLunToggleState.SetToUIStateExtra(flag ? "Unselect" : "Select");
 		m_shiLunToggleState.SetActiveSafely(activeSelf);
-		if (_1)
+		if (p2)
 		{
-			EventOnTabChanged?.Invoke(_1);
+			EventOnTabChanged?.Invoke(p1);
 		}
 	}
 
-	private void OnRewardToggleClick(UIControllerBase _1)
+	private void OnRewardToggleClick(UIControllerBase p1)
 	{
-		SetTab(ArenaRewardTabType.Reward, _1: true);
+		SetTab(ArenaRewardTabType.Reward, p2: true);
 	}
 
-	private void OnShiLunToggleClick(UIControllerBase _1)
+	private void OnShiLunToggleClick(UIControllerBase p1)
 	{
-		SetTab(ArenaRewardTabType.ShiLun, _1: true);
+		SetTab(ArenaRewardTabType.ShiLun, p2: true);
 	}
 
-	private void OnExplainButtonClick(UIControllerBase _1)
+	private void OnExplainButtonClick(UIControllerBase p1)
 	{
-		m_tipsState.SetActiveSafely(_1: true);
+		m_tipsState.SetActiveSafely(p2: true);
 		m_tipsState.SetToUIStateExtra("Show");
 	}
 
-	private void OnTipsBackButtonClick(UIControllerBase _1)
+	private void OnTipsBackButtonClick(UIControllerBase p1)
 	{
-		m_tipsState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_tipsState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			m_tipsState.SetActiveSafely(_1: false);
+			m_tipsState.SetActiveSafely(p2: false);
 		});
 	}
 
-	private void OnItemPoolObjectCreated(string _1, GameObject _1)
+	private void OnItemPoolObjectCreated(string p1, GameObject p2)
 	{
-		ArenaRewardItemUIController component = _1.GetComponent<ArenaRewardItemUIController>();
+		ArenaRewardItemUIController component = p2.GetComponent<ArenaRewardItemUIController>();
 		component.Init();
 		component.RegisterItemNeedFillEvent(OnRankItemNeedFill);
 		component.EventOnGetReward = OnReceiveReward;
 	}
 
-	private void OnRankItemNeedFill(UIControllerBase _1)
+	private void OnRankItemNeedFill(UIControllerBase p1)
 	{
-		ArenaRewardItemUIController arenaRewardItemUIController = _1 as ArenaRewardItemUIController;
+		ArenaRewardItemUIController arenaRewardItemUIController = p1 as ArenaRewardItemUIController;
 		if (arenaRewardItemUIController == null)
 		{
 			return;
@@ -349,10 +349,10 @@ public class ArenaRewardUIController : UIControllerBase
 			return;
 		}
 		ConfigDataArenaSeasonLevelInfo configDataArenaSeasonLevelInfo = m_arenaSeasonLevelInfo.get_Item(itemIndex);
-		ArenaRewardItemUIController.GetAwardState getAwardState;
+		ArenaRewardItemUIController.GetAwardState p2;
 		if (m_arenaPlayerInfo.RewardReceivedLevel.Contains(configDataArenaSeasonLevelInfo.Level))
 		{
-			getAwardState = ArenaRewardItemUIController.GetAwardState.Received;
+			p2 = ArenaRewardItemUIController.GetAwardState.Received;
 		}
 		else
 		{
@@ -364,15 +364,15 @@ public class ArenaRewardUIController : UIControllerBase
 					receivedAwardLevel = num;
 				}
 			});
-			getAwardState = ((receivedAwardLevel + 1 == configDataArenaSeasonLevelInfo.Level && configDataArenaSeasonLevelInfo.Level <= m_arenaPlayerInfo.Level) ? ArenaRewardItemUIController.GetAwardState.CanGetAward : ArenaRewardItemUIController.GetAwardState.CannotGetAward);
+			p2 = ((receivedAwardLevel + 1 == configDataArenaSeasonLevelInfo.Level && configDataArenaSeasonLevelInfo.Level <= m_arenaPlayerInfo.Level) ? ArenaRewardItemUIController.GetAwardState.CanGetAward : ArenaRewardItemUIController.GetAwardState.CannotGetAward);
 		}
-		arenaRewardItemUIController.UpdateView(configDataArenaSeasonLevelInfo, getAwardState);
+		arenaRewardItemUIController.UpdateView(configDataArenaSeasonLevelInfo, p2);
 	}
 
-	private void OnReceiveReward(ConfigDataArenaSeasonLevelInfo _1)
+	private void OnReceiveReward(ConfigDataArenaSeasonLevelInfo p1)
 	{
-		m_currentLevel = _1.Level;
-		if (_1.HasMapReward && m_arenaPlayerInfo.NextLevelRewardBattleMapIds.Count > 0)
+		m_currentLevel = p1.Level;
+		if (p1.HasMapReward && m_arenaPlayerInfo.NextLevelRewardBattleMapIds.Count > 0)
 		{
 			m_mapSelecteGroupUIState.SetToUIStateExtra("Show");
 			int num = 0;
@@ -397,12 +397,12 @@ public class ArenaRewardUIController : UIControllerBase
 					{
 						m_currentSelectMapId = configDataArenaBattleInfo.ID;
 					}
-					m_arenaRewardMaps.get_Item(num++).SetActiveSafely(_1: true);
+					m_arenaRewardMaps.get_Item(num++).SetActiveSafely(p2: true);
 				}
 			}
 			while (num < m_arenaRewardMaps.Count)
 			{
-				m_arenaRewardMaps.get_Item(num++).SetActiveSafely(_1: false);
+				m_arenaRewardMaps.get_Item(num++).SetActiveSafely(p2: false);
 			}
 		}
 		else
@@ -411,29 +411,29 @@ public class ArenaRewardUIController : UIControllerBase
 		}
 	}
 
-	private void OnCloseButtonClickCallBack(UIControllerBase _1)
+	private void OnCloseButtonClickCallBack(UIControllerBase p1)
 	{
 		EventOnClose?.Invoke();
 	}
 
-	private void OnMapSelecteGroupCloseButtonClickCallBack(UIControllerBase _1)
+	private void OnMapSelecteGroupCloseButtonClickCallBack(UIControllerBase p1)
 	{
 		m_mapSelecteGroupUIState.SetToUIStateExtra("Close");
 	}
 
-	private void OnMapSelecteGroupConfirmButtonClickCallBack(UIControllerBase _1)
+	private void OnMapSelecteGroupConfirmButtonClickCallBack(UIControllerBase p1)
 	{
 		m_mapSelecteGroupUIState.SetToUIStateExtra("Close");
 		EventOnGetLevelReward?.Invoke(m_currentLevel, m_currentSelectMapId);
 	}
 
-	private void EventOnSelectMapCallBack(int _1)
+	private void EventOnSelectMapCallBack(int p1)
 	{
-		m_currentSelectMapId = _1;
+		m_currentSelectMapId = p1;
 	}
 
-	private void OnShiLunMissionReward(int _1)
+	private void OnShiLunMissionReward(int p1)
 	{
-		EventOnGetMissionReward?.Invoke(_1);
+		EventOnGetMissionReward?.Invoke(p1);
 	}
 }

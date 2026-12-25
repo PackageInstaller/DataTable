@@ -6,127 +6,127 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorSkillCooperateAttackBase : ActorSkillNonNormalAttackBase
 {
-	protected ActorSkillCooperateAttackBase(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	protected ActorSkillCooperateAttackBase(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected void _0024uEA(BattleGrid _1, bool _1 = false, List<int> _1 = null, bool _1 = false, bool _1 = true, int _1 = 0)
+	protected void _0024zEA(BattleGrid p1, bool p2 = false, List<int> p3 = null, bool p4 = false, bool p5 = true, int p6 = 0)
 	{
-		ActionProcessAttackBase actionProcessAttackBase = _0024TtC();
+		ActionProcessAttackBase actionProcessAttackBase = _0024TuC();
 		if (actionProcessAttackBase is ActionProcessCooperateProcess actionProcessCooperateProcess)
 		{
-			if (_1)
+			if (p4)
 			{
 				actionProcessCooperateProcess.m_cooperateType = CooperateType.CooperateType_AddBuff;
 			}
-			if (_1 != 0)
+			if (p6 != 0)
 			{
-				actionProcessCooperateProcess.m_processSkillId = _1;
+				actionProcessCooperateProcess.m_processSkillId = p6;
 			}
 		}
 		RepeatedField<int> funcParams = m_conf.FuncParams;
 		int num = ((funcParams.Count > 0) ? funcParams.get_Item(0) : 0);
 		int num2 = ((funcParams.Count > 1) ? funcParams.get_Item(1) : 0);
-		BattleActorChar battleActorChar = (BattleActorChar)m_env._0024gQC()._0024iDd();
+		BattleActorChar battleActorChar = (BattleActorChar)m_env._0024ERC()._0024kEd();
 		if (battleActorChar == null)
 		{
 			return;
 		}
-		BattleActorChar battleActorChar2 = _0024LeA();
+		BattleActorChar battleActorChar2 = _0024qeA();
 		if (battleActorChar2 == null)
 		{
 			return;
 		}
-		actionProcessAttackBase._0024mZA(battleActorChar2._0024AFC());
+		actionProcessAttackBase._0024Qab(battleActorChar2._0024wgC());
 		if (num != 0)
 		{
-			battleActorChar._0024EGC(num, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null, _1: false, null, _1);
+			battleActorChar._0024AHC(num, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null, p9: false, null, p5);
 		}
 		int num3 = ((funcParams.Count > 2) ? funcParams.get_Item(2) : 0);
-		if (num3 != 0 && battleActorChar._0024dGC(num3, 1, false, false))
+		if (num3 != 0 && battleActorChar._0024zhC(num3, 1, p3: false))
 		{
 			int num4 = ((funcParams.Count > 3) ? funcParams.get_Item(3) : 0);
 			if (num4 != 0)
 			{
-				battleActorChar._0024EGC(num4, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null, _1: false, null, _1);
+				battleActorChar._0024AHC(num4, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null, p9: false, null, p5);
 			}
 		}
 		int num5 = ((funcParams.Count > 4) ? funcParams.get_Item(4) : 0);
 		if (num5 != 0)
 		{
-			m_env._0024gQC()._0024Ifd()?._0024EGC(num5, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null, _1: false, null, _1);
+			m_env._0024ERC()._0024Kgd()?._0024AHC(num5, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null, p9: false, null, p5);
 		}
 		if (num2 != 0)
 		{
-			battleActorChar2._0024EGC(num2, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null, _1: false, null, _1);
+			battleActorChar2._0024AHC(num2, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null, p9: false, null, p5);
 		}
 	}
 
-	protected void _0024UEA(BattleGrid _1, bool _1 = false, List<int> _1 = null, bool _1 = false, bool _1 = false, int _1 = 0)
+	protected void _0024ZEA(BattleGrid p1, bool p2 = false, List<int> p3 = null, bool p4 = false, bool p5 = false, int p6 = 0)
 	{
-		ActionProcess actionProcess = (_1 ? _0024TtC() : _0024cTC());
+		ActionProcess actionProcess = (p4 ? _0024TuC() : _0024cUC());
 		if (actionProcess is ActionProcessCooperateProcess actionProcessCooperateProcess)
 		{
-			if (_1)
+			if (p5)
 			{
 				actionProcessCooperateProcess.m_cooperateType = CooperateType.CooperateType_Attack;
 			}
-			if (_1 != 0)
+			if (p6 != 0)
 			{
-				actionProcessCooperateProcess.m_processSkillId = _1;
+				actionProcessCooperateProcess.m_processSkillId = p6;
 			}
 		}
-		BattleActorChar battleActorChar = _1._0024JH();
-		_0024CTC(battleActorChar, _1: false, _1: false, _1: false, _1: false, out var _2, out var _3);
-		ActorSkillBase actorSkillBase = m_env._0024gQC()._0024Xdd();
-		BattleActorBase srcActor = actorSkillBase._0024ysC();
-		if (_2 == null)
+		BattleActorChar battleActorChar = p1._0024JH();
+		_0024CUC(battleActorChar, p2: false, p3: false, p4: false, p5: false, out var p7, out var p8);
+		ActorSkillBase actorSkillBase = m_env._0024ERC()._0024Zed();
+		BattleActorBase srcActor = actorSkillBase._0024WtC();
+		if (p7 == null)
 		{
 			return;
 		}
-		_2.m_srcActor = srcActor;
-		_2.m_directSrcActor = m_charOwner;
-		_2.m_isFromCooperate = true;
-		_2.m_damageFlag |= 1024;
-		battleActorChar._0024DgC(_2);
-		if (!_2._0024kyA())
+		p7.m_srcActor = srcActor;
+		p7.m_directSrcActor = m_charOwner;
+		p7.m_isFromCooperate = true;
+		p7.m_damageFlag |= 1024;
+		battleActorChar._0024zGC(p7);
+		if (!p7._0024eYA())
 		{
-			ActionProcess actionProcess2 = m_owner._0024TZA(_2.m_destActor, _2, actionProcess.m_id, 0);
-			if (battleActorChar._0024MFC() && actionProcess2 != null)
+			ActionProcess actionProcess2 = m_owner._0024yab(p7.m_destActor, p7, actionProcess.m_id, 0);
+			if (battleActorChar._0024iGC() && actionProcess2 != null)
 			{
 				BattleActorChar battleActorChar2 = m_srcBufSrcActor as BattleActorChar;
-				int num = 0;
-				int num2 = 0;
+				int p9 = 0;
+				int p10 = 0;
 				if (battleActorChar2 != null)
 				{
-					num = battleActorChar2._0024AFC();
-					num2 = battleActorChar2._0024oIC();
+					p9 = battleActorChar2._0024wgC();
+					p10 = battleActorChar2._0024kJC();
 				}
-				m_owner._0024SZA(battleActorChar, _0024ICA(), _1: false, actionProcess2.m_id, 0, num, num2);
-				BattleActorBase battleActorBase = ((IBattleActorCompOwner)battleActorChar)._0024rsC()._0024ROC();
-				battleActorChar._0024qi(battleActorBase, new DamageSourceInfo(DamageSourceType.Skill, actorSkillBase._0024XsC()));
+				m_owner._0024xab(battleActorChar, _0024NCA(), p4: false, actionProcess2.m_id, 0, p9, p10);
+				BattleActorBase p11 = ((IBattleActorCompOwner)battleActorChar)._0024PtC()._0024qPC();
+				battleActorChar._0024qi(p11, new DamageSourceInfo(DamageSourceType.Skill, actorSkillBase._0024wtC()));
 			}
 		}
 		AttackInfo attackInfo = new AttackInfo();
 		attackInfo.m_srcActor = srcActor;
 		attackInfo.m_srcSkill = this;
-		attackInfo._0024VyA(battleActorChar, _2, _3);
-		m_owner._0024kgC()._0024RyA(_2);
-		_0024sDA(attackInfo);
-		m_owner._0024kgC()._0024syA(attackInfo);
-		_0024uDA();
+		attackInfo._0024PYA(battleActorChar, p7, p8);
+		m_owner._0024ghC()._0024LYA(p7);
+		_0024WDA(attackInfo);
+		m_owner._0024ghC()._0024mYA(attackInfo);
+		_0024YDA();
 	}
 
-	protected override ActionProcessAttackBase _0024TtC()
+	protected override ActionProcessAttackBase _0024TuC()
 	{
-		ActionProcessCooperateProcess actionProcessCooperateProcess = ProcessFactory._0024QZA<ActionProcessCooperateProcess>(ProcessType.ProcessType_CooperateAttack);
+		ActionProcessCooperateProcess actionProcessCooperateProcess = ProcessFactory._0024vab<ActionProcessCooperateProcess>(ProcessType.ProcessType_CooperateAttack);
 		actionProcessCooperateProcess.m_owner = m_owner;
 		m_castProcess = actionProcessCooperateProcess;
-		m_castProcess.m_skillId = _0024XsC();
+		m_castProcess.m_skillId = _0024wtC();
 		actionProcessCooperateProcess.m_processSkillId = m_castProcess.m_skillId;
 		m_castProcess.m_changeedSign = m_changeedSkillSign;
-		m_env._0024cuC(m_castProcess);
+		m_env._0024CvC(m_castProcess);
 		return m_castProcess;
 	}
 }

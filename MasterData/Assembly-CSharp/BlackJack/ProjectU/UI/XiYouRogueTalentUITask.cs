@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XiYouRogueTalentUITask(string _1) : UITask(typeof(XiYouRogueTalentUITask).Name)
+public class XiYouRogueTalentUITask(string p1) : UITask(typeof(XiYouRogueTalentUITask).Name)
 {
 	private XiYouRogueTalentUIController m_mainCtrl;
 
@@ -43,10 +43,10 @@ public class XiYouRogueTalentUITask(string _1) : UITask(typeof(XiYouRogueTalentU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static XiYouRogueTalentUITask StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static XiYouRogueTalentUITask StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouRogueTalentUITask).Name);
-		XiYouRogueTalentUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as XiYouRogueTalentUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(XiYouRogueTalentUITask).Name);
+		XiYouRogueTalentUITask obj = UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2) as XiYouRogueTalentUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start XiYouRogueTalentUITask failed.");
@@ -56,10 +56,10 @@ public class XiYouRogueTalentUITask(string _1) : UITask(typeof(XiYouRogueTalentU
 
 	public static bool HasCanStudyTalent()
 	{
-		int  = 0;
+		int p = 0;
 		foreach (ConfigDataXiyouFacultyInfo value in ConfigDataLoader.Instance.GetAllConfigDataXiyouFacultyInfo().Values)
 		{
-			if (GameStaticVar.gamePlayer._0024MFe(value.ID, out ))
+			if (GameStaticVar.gamePlayer._0024xGe(value.ID, out p))
 			{
 				return true;
 			}
@@ -67,21 +67,21 @@ public class XiYouRogueTalentUITask(string _1) : UITask(typeof(XiYouRogueTalentU
 		return false;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -151,50 +151,50 @@ public class XiYouRogueTalentUITask(string _1) : UITask(typeof(XiYouRogueTalentU
 		m_mainCtrl.RefreshPanel(m_needItemIdList);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_mainCtrl.TipCtrl.ShowOrCloseTip(false, true);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			m_mainCtrl.TipCtrl.ShowOrCloseTip(p1: false, p2: true);
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XiYouRogueUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XiYouRogueUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_XiYouTalent);
 	}
 
-	private void OnTalentItemClick(int _1)
+	private void OnTalentItemClick(int p1)
 	{
 		Debug.Log("XiYouRogueUITask.OnTalentItemClick");
-		if (CheckTalentUnlock(_1))
+		if (CheckTalentUnlock(p1))
 		{
-			m_selectedTalentId = _1;
-			m_mainCtrl.TipCtrl.UpdateTip(_1);
-			m_mainCtrl.TipCtrl.ShowOrCloseTip(true, false);
+			m_selectedTalentId = p1;
+			m_mainCtrl.TipCtrl.UpdateTip(p1);
+			m_mainCtrl.TipCtrl.ShowOrCloseTip(p1: true, p2: false);
 		}
 	}
 
-	private void OnActiveTalentButtonClick(UIControllerBase _1)
+	private void OnActiveTalentButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XiYouRogueUITask.OnActiveTalentButtonClick");
 		if (!CheckTalentUnlock(m_selectedTalentId))
 		{
 			return;
 		}
-		int _2 = 0;
-		GameStaticVar.gamePlayer._0024MFe(m_selectedTalentId, out _2);
-		if (_2 != 0)
+		int p2 = 0;
+		GameStaticVar.gamePlayer._0024xGe(m_selectedTalentId, out p2);
+		if (p2 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		XiYouTalentStudyNetTask xiYouTalentStudyNetTask = new XiYouTalentStudyNetTask(m_selectedTalentId);
@@ -208,45 +208,45 @@ public class XiYouRogueTalentUITask(string _1) : UITask(typeof(XiYouRogueTalentU
 				}
 				else if (xiYouTalentStudyNetTask2.Result == 0)
 				{
-					m_mainCtrl.TipCtrl.ShowOrCloseTip(false, false);
-					StartUpdatePipeLine(null, _1: false, _1: false, _1: true, PlayTalentLearnAni);
+					m_mainCtrl.TipCtrl.ShowOrCloseTip(p1: false, p2: false);
+					StartUpdatePipeLine(null, p2: false, p3: false, p4: true, PlayTalentLearnAni);
 				}
 			}
 		};
 		xiYouTalentStudyNetTask.Start();
 	}
 
-	private void OnTalentPanelCloseButtonClick(UIControllerBase _1)
+	private void OnTalentPanelCloseButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XiYouRogueUITask.OnTalentPanelCloseButtonClick");
-		m_mainCtrl.TipCtrl.ShowOrCloseTip(false, false);
+		m_mainCtrl.TipCtrl.ShowOrCloseTip(p1: false, p2: false);
 	}
 
-	private void PlayTalentLearnAni(bool _1)
+	private void PlayTalentLearnAni(bool p1)
 	{
 	}
 
-	private bool CheckTalentUnlock(int _1)
+	private bool CheckTalentUnlock(int p1)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024NFe(_1, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024yGe(p1, out p2))
 		{
-			ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(_1);
-			if (_2 == 14582)
+			ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(p1);
+			if (p2 == 14582)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XiyouTalentTotalLevelRequireTip), configDataXiyouFacultyInfo.UnlockFacultyTotalLevel));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XiyouTalentTotalLevelRequireTip), configDataXiyouFacultyInfo.UnlockFacultyTotalLevel));
 			}
 			else
 			{
-				TipWindowUITask.ShowTipWindow((configDataXiyouFacultyInfo == null) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_FalseData) : configDataXiyouFacultyInfo.UnlockTip);
+				TipWindowUITask.ShowTipWindow((configDataXiyouFacultyInfo == null) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_FalseData) : configDataXiyouFacultyInfo.UnlockTip);
 			}
 			return false;
 		}
 		return true;
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

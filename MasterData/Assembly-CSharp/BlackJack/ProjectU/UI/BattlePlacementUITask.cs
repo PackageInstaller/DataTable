@@ -4,7 +4,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BattlePlacementUITask(string _1) : UITask(typeof(BattlePlacementUITask).Name)
+public class BattlePlacementUITask(string p1) : UITask(typeof(BattlePlacementUITask).Name)
 {
 	private BattlePlacementController m_controller;
 
@@ -35,8 +35,8 @@ public class BattlePlacementUITask(string _1) : UITask(typeof(BattlePlacementUIT
 
 	public static BattlePlacementUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BattlePlacementUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentCustom) as BattlePlacementUITask;
+		UIIntentCustom p = new UIIntentCustom(typeof(BattlePlacementUITask).Name);
+		return UIManager.Instance.StartUITask(p) as BattlePlacementUITask;
 	}
 
 	protected override void InitAllUIControllers()
@@ -65,25 +65,25 @@ public class BattlePlacementUITask(string _1) : UITask(typeof(BattlePlacementUIT
 		}
 	}
 
-	protected void CloseView(UIControllerBase _1)
+	protected void CloseView(UIControllerBase p1)
 	{
-		PlayUIProcess(m_controller.CreateUIProcess(), _1: true, delegate
+		PlayUIProcess(m_controller.CreateUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	protected void OnActorSignTabClick(UIControllerBase _1)
+	protected void OnActorSignTabClick(UIControllerBase p1)
 	{
 		m_controller.SetPanelState("ActorSign");
 	}
 
-	protected void OnCareerTabClick(UIControllerBase _1)
+	protected void OnCareerTabClick(UIControllerBase p1)
 	{
 		m_controller.SetPanelState("Career");
 	}
 
-	protected void OnFightTabClick(UIControllerBase _1)
+	protected void OnFightTabClick(UIControllerBase p1)
 	{
 		m_controller.SetPanelState("Fight");
 	}

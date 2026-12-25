@@ -6,11 +6,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class FundDataSection : FundDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		FundDataSectionNtf fundDataSectionNtf = _1 as FundDataSectionNtf;
-		_0024Kcb((ushort)fundDataSectionNtf.Version, (ushort)fundDataSectionNtf.Version);
-		FundInfo = PBTransformer._0024ZZb(fundDataSectionNtf.FundInfo);
+		FundDataSectionNtf fundDataSectionNtf = p1 as FundDataSectionNtf;
+		_0024PCb((ushort)fundDataSectionNtf.Version, (ushort)fundDataSectionNtf.Version);
+		FundInfo = PBTransformer._0024hAB(fundDataSectionNtf.FundInfo);
 	}
 }

@@ -46,12 +46,12 @@ public sealed class GuildAssistOneClickReq : IMessage<GuildAssistOneClickReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public GuildAssistOneClickReq(GuildAssistOneClickReq _1)
+	public GuildAssistOneClickReq(GuildAssistOneClickReq p1)
 		: this()
 	{
-		CooperateMissions_ = _1.CooperateMissions_.Clone();
-		SharedMissions_ = _1.SharedMissions_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CooperateMissions_ = p1.CooperateMissions_.Clone();
+		SharedMissions_ = p1.SharedMissions_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -61,31 +61,31 @@ public sealed class GuildAssistOneClickReq : IMessage<GuildAssistOneClickReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildAssistOneClickReq);
+		return Equals(p1 as GuildAssistOneClickReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildAssistOneClickReq _1)
+	public bool Equals(GuildAssistOneClickReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!CooperateMissions_.Equals(_1.CooperateMissions_))
+		if (!CooperateMissions_.Equals(p1.CooperateMissions_))
 		{
 			return false;
 		}
-		if (!SharedMissions_.Equals(_1.SharedMissions_))
+		if (!SharedMissions_.Equals(p1.SharedMissions_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -108,13 +108,13 @@ public sealed class GuildAssistOneClickReq : IMessage<GuildAssistOneClickReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		CooperateMissions_.WriteTo(_1, _repeated_CooperateMissions_codec);
-		SharedMissions_.WriteTo(_1, _repeated_SharedMissions_codec);
+		CooperateMissions_.WriteTo(p1, _repeated_CooperateMissions_codec);
+		SharedMissions_.WriteTo(p1, _repeated_SharedMissions_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,32 +132,32 @@ public sealed class GuildAssistOneClickReq : IMessage<GuildAssistOneClickReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildAssistOneClickReq _1)
+	public void MergeFrom(GuildAssistOneClickReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			CooperateMissions_.Add(_1.CooperateMissions_);
-			SharedMissions_.Add(_1.SharedMissions_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CooperateMissions_.Add(p1.CooperateMissions_);
+			SharedMissions_.Add(p1.SharedMissions_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				CooperateMissions_.AddEntriesFrom(_1, _repeated_CooperateMissions_codec);
+				CooperateMissions_.AddEntriesFrom(p1, _repeated_CooperateMissions_codec);
 				break;
 			case 18u:
-				SharedMissions_.AddEntriesFrom(_1, _repeated_SharedMissions_codec);
+				SharedMissions_.AddEntriesFrom(p1, _repeated_SharedMissions_codec);
 				break;
 			}
 		}

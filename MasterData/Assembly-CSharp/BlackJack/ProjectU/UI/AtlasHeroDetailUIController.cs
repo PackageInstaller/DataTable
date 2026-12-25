@@ -80,21 +80,21 @@ public class AtlasHeroDetailUIController : UIControllerBase
 		m_locationItemPool.Setup(m_locationAttributePrefab, m_locationAttributePrefab.transform.parent.gameObject);
 	}
 
-	public void RefreshHeroDetail(int _1)
+	public void RefreshHeroDetail(int p1)
 	{
-		m_heroId = _1;
-		m_staticActor = StaticActor.Builder._0024NoB(_1, StaticActorSourceFromType.AtlasUI) as StaticActor;
+		m_heroId = p1;
+		m_staticActor = StaticActor.Builder._0024wOB(p1, StaticActorSourceFromType.AtlasUI) as StaticActor;
 		if (m_staticActor == null)
 		{
 			return;
 		}
-		ConfigDataCharacterInfo configDataCharacterInfo = m_staticActor._0024Old();
-		m_heroName.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
-		UIUtility.SetRareImg(m_qualityImage, m_staticActor._0024EFC(), m_staticActor._0024MIC());
-		ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_staticActor._0024Smd();
-		m_attackTypeText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
-		m_rangeValueText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
-		m_moveValueText.text = ((int)(long)m_staticActor._0024WfC() / 1000).ToString();
+		ConfigDataCharacterInfo configDataCharacterInfo = m_staticActor._0024Qmd();
+		m_heroName.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
+		UIUtility.SetRareImg(m_qualityImage, m_staticActor._0024aGC(), m_staticActor._0024IJC());
+		ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_staticActor._0024Und();
+		m_attackTypeText.text = ConfigDataUtils._0024Shb(configDataSkillRangeInfo.AttackTypeNameStrKey);
+		m_rangeValueText.text = ConfigDataUtils._0024Shb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
+		m_moveValueText.text = ((int)(long)m_staticActor._0024sgC() / 1000).ToString();
 		ConfigDataCareerShowInfo careerShowInfo = ConfigDataLoader.Instance.GetCareerShowInfo(configDataCharacterInfo.Career);
 		if (careerShowInfo != null)
 		{
@@ -102,20 +102,20 @@ public class AtlasHeroDetailUIController : UIControllerBase
 			{
 				m_jobIconImage.sprite = AssetUtility.GetSprite(careerShowInfo.CareerImg);
 			}
-			m_jobText.text = ConfigDataUtils._0024MGb(careerShowInfo.NameStrKey);
+			m_jobText.text = ConfigDataUtils._0024Shb(careerShowInfo.NameStrKey);
 		}
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)configDataCharacterInfo.ActorSign);
 		if (configDataActorSignInfo != null && !string.IsNullOrEmpty(configDataActorSignInfo.RectIconPath))
 		{
 			m_propertyImage.sprite = AssetUtility.GetSprite(configDataActorSignInfo.RectIconPath);
 		}
-		m_shenBinButton.SetActiveSafely(m_staticActor._0024wld());
-		m_shenBinIconImage.sprite = AssetUtility.GetSprite(m_staticActor._0024siC().Icon);
-		ConfigDataCharacterAtlasInfo configDataCharacterAtlasInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAtlasInfo(_1);
+		m_shenBinButton.SetActiveSafely(m_staticActor._0024ymd());
+		m_shenBinIconImage.sprite = AssetUtility.GetSprite(m_staticActor._0024ojC().Icon);
+		ConfigDataCharacterAtlasInfo configDataCharacterAtlasInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAtlasInfo(p1);
 		ConfigDataCharacterOriginData configDataCharacterOriginData = ConfigDataLoader.Instance.GetConfigDataCharacterOriginData(configDataCharacterAtlasInfo.Origin);
 		if (configDataCharacterOriginData != null)
 		{
-			m_originalText.text = ConfigDataUtils._0024MGb(configDataCharacterOriginData.NameStrKey);
+			m_originalText.text = ConfigDataUtils._0024Shb(configDataCharacterOriginData.NameStrKey);
 		}
 		m_locationItemPool.Deactive();
 		foreach (int location in configDataCharacterAtlasInfo.Locations)
@@ -131,7 +131,7 @@ public class AtlasHeroDetailUIController : UIControllerBase
 
 	private void RefreshSpine()
 	{
-		m_flatActorWrap.SetActor(m_staticActor._0024NIC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
+		m_flatActorWrap.SetActor(m_staticActor._0024JJC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
 		m_flatActorWrap.SetNormalColor();
 		m_flatActorWrap.Stop(0f);
 	}

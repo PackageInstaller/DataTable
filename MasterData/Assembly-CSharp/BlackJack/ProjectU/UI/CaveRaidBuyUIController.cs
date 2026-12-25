@@ -52,36 +52,36 @@ public class CaveRaidBuyUIController : UIControllerBase
 		m_cancelBtn.onClick.AddListener(OnCancelBtnClicked);
 	}
 
-	public void UpdateView(ItemInfoWithWeight _1, int _1)
+	public void UpdateView(ItemInfoWithWeight p1, int p2)
 	{
-		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(_1.Id);
-		m_nameText.text = BagItemHelper._0024lLB(_1.Type, _1.Id);
-		m_detailText.text = BagItemHelper._0024KLB(_1.Type, _1.Id);
-		m_countText.text = _1.Count.ToString();
-		string itemIcon = UIUtility.GetItemIcon(_1.Id, _1.Type);
+		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(p1.Id);
+		m_nameText.text = BagItemHelper._0024TmB(p1.Type, p1.Id);
+		m_detailText.text = BagItemHelper._0024tmB(p1.Type, p1.Id);
+		m_countText.text = p1.Count.ToString();
+		string itemIcon = UIUtility.GetItemIcon(p1.Id, p1.Type);
 		m_itemIconImage.sprite = AssetUtility.GetSprite(itemIcon);
 		if (configDataMountainItemInfo.Price.Count > 0)
 		{
-			m_currencyRoot.SetActiveSafely(_1: true);
+			m_currencyRoot.SetActiveSafely(p2: true);
 			ItemInfo itemInfo = configDataMountainItemInfo.Price.get_Item(0);
 			string itemIcon2 = UIUtility.GetItemIcon(itemInfo.ItemId, itemInfo.ItemType);
 			m_currencyIconImage.sprite = AssetUtility.GetSprite(itemIcon2);
-			m_currencyCountText.text = (_1.Count * itemInfo.Count).ToString();
+			m_currencyCountText.text = (p1.Count * itemInfo.Count).ToString();
 		}
 		else
 		{
-			m_currencyRoot.SetActiveSafely(_1: false);
+			m_currencyRoot.SetActiveSafely(p2: false);
 		}
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

@@ -11,11 +11,11 @@ public class GuildCreateReqNetTask : NetWorkTaskBase
 
 	private bool m_bAutoJoin;
 
-	public GuildCreateReqNetTask(string _1, string _1, bool _1)
+	public GuildCreateReqNetTask(string p1, string p2, bool p3)
 	{
-		m_name = _1;
-		m_announce = _1;
-		m_bAutoJoin = _1;
+		m_name = p1;
+		m_announce = p2;
+		m_bAutoJoin = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -46,9 +46,9 @@ public class GuildCreateReqNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildCreateResult(int _1)
+	private void OnGuildCreateResult(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

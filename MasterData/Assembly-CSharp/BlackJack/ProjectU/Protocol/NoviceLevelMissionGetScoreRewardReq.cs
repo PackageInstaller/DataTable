@@ -61,12 +61,12 @@ public sealed class NoviceLevelMissionGetScoreRewardReq : IMessage<NoviceLevelMi
 	}
 
 	[DebuggerNonUserCode]
-	public NoviceLevelMissionGetScoreRewardReq(NoviceLevelMissionGetScoreRewardReq _1)
+	public NoviceLevelMissionGetScoreRewardReq(NoviceLevelMissionGetScoreRewardReq p1)
 		: this()
 	{
-		Score_ = _1.Score_;
-		IsFree_ = _1.IsFree_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Score_ = p1.Score_;
+		IsFree_ = p1.IsFree_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class NoviceLevelMissionGetScoreRewardReq : IMessage<NoviceLevelMi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as NoviceLevelMissionGetScoreRewardReq);
+		return Equals(p1 as NoviceLevelMissionGetScoreRewardReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(NoviceLevelMissionGetScoreRewardReq _1)
+	public bool Equals(NoviceLevelMissionGetScoreRewardReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (IsFree != _1.IsFree)
+		if (IsFree != p1.IsFree)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class NoviceLevelMissionGetScoreRewardReq : IMessage<NoviceLevelMi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Score != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Score);
 		}
 		if (IsFree)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsFree);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsFree);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class NoviceLevelMissionGetScoreRewardReq : IMessage<NoviceLevelMi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(NoviceLevelMissionGetScoreRewardReq _1)
+	public void MergeFrom(NoviceLevelMissionGetScoreRewardReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			if (_1.IsFree)
+			if (p1.IsFree)
 			{
-				IsFree = _1.IsFree;
+				IsFree = p1.IsFree;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 16u:
-				IsFree = _1.ReadBool();
+				IsFree = p1.ReadBool();
 				break;
 			}
 		}

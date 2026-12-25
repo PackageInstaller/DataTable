@@ -13,36 +13,36 @@ public class CustomFlexibleCamera
 
 	public GameObject VirtualCameraObj { get; private set; }
 
-	public CustomFlexibleCamera(GameObject _1, bool _1)
+	public CustomFlexibleCamera(GameObject p1, bool p2)
 	{
-		if (null != _1)
+		if (null != p1)
 		{
-			CinemachineVirtualCamera componentInChildren = _1.GetComponentInChildren<CinemachineVirtualCamera>();
+			CinemachineVirtualCamera componentInChildren = p1.GetComponentInChildren<CinemachineVirtualCamera>();
 			VirtualCameraObj = ((null != componentInChildren) ? componentInChildren.gameObject : null);
 			CinemachineConfiner cinemachineConfiner = ((componentInChildren == null) ? null : componentInChildren.GetComponent<CinemachineConfiner>());
 			if (cinemachineConfiner != null && cinemachineConfiner.enabled)
 			{
-				m_camera = new ConfinerCamera(_1);
+				m_camera = new ConfinerCamera(p1);
 				(m_camera as ConfinerCamera).Initialize();
 			}
-			else if (!_1)
+			else if (!p2)
 			{
-				m_camera = new CampCamera(_1);
+				m_camera = new CampCamera(p1);
 				(m_camera as CampCamera).Init();
 			}
 			else
 			{
-				m_camera = new FixedCamera(_1);
+				m_camera = new FixedCamera(p1);
 				m_camera.Initialize();
 			}
 		}
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (null != m_camera.Root && m_camera.Root.activeInHierarchy)
 		{
-			m_camera.Tick(_1);
+			m_camera.Tick(p1);
 		}
 	}
 

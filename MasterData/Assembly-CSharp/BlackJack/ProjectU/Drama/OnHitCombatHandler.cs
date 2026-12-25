@@ -16,8 +16,8 @@ public abstract class OnHitCombatHandler : OnHitBaseHandler
 
 	public Func<int, int> funcOnGetCurrentHit;
 
-	public OnHitCombatHandler(DramaBase _1)
-		: base(_1)
+	public OnHitCombatHandler(DramaBase p1)
+		: base(p1)
 	{
 	}
 

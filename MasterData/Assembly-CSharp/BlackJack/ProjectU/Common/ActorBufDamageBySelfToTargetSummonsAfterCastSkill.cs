@@ -15,18 +15,18 @@ public class ActorBufDamageBySelfToTargetSummonsAfterCastSkill : ActorBufTrigger
 		public int Damage;
 	}
 
-	public ActorBufDamageBySelfToTargetSummonsAfterCastSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufDamageBySelfToTargetSummonsAfterCastSkill(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		if (!base._0024jkC())
+		if (!base._0024GlC())
 		{
 			return false;
 		}
-		AttackInfo activeSkillAttackInfo = _0024El()._0024Udd().ActiveSkillAttackInfo;
+		AttackInfo activeSkillAttackInfo = _0024El()._0024Wed().ActiveSkillAttackInfo;
 		if (activeSkillAttackInfo == null)
 		{
 			return false;
@@ -34,9 +34,9 @@ public class ActorBufDamageBySelfToTargetSummonsAfterCastSkill : ActorBufTrigger
 		return _0024Mn(activeSkillAttackInfo).Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		FightCtx fightCtx = _0024El()._0024Udd();
+		FightCtx fightCtx = _0024El()._0024Wed();
 		AttackInfo activeSkillAttackInfo = fightCtx.ActiveSkillAttackInfo;
 		if (activeSkillAttackInfo == null)
 		{
@@ -60,34 +60,34 @@ public class ActorBufDamageBySelfToTargetSummonsAfterCastSkill : ActorBufTrigger
 			list = list.Take(num).ToList();
 		}
 		DamageInfo damageInfo = _0024Pn(activeSkillAttackInfo);
-		DamageInfo.DamageType damageType = damageInfo?.m_damgeType ?? DamageInfo.DamageType.Absolute;
-		ActorSign actorSign = damageInfo?.m_damageSign ?? ActorSign.ActorSign_None;
-		DamageSourceInfo damageSourceInfo = ((activeSkill != null) ? new DamageSourceInfo(DamageSourceType.Skill, activeSkill._0024XsC()) : null);
-		int num2 = _0024Qn();
+		DamageInfo.DamageType p = damageInfo?.m_damgeType ?? DamageInfo.DamageType.Absolute;
+		ActorSign p2 = damageInfo?.m_damageSign ?? ActorSign.ActorSign_None;
+		DamageSourceInfo p3 = ((activeSkill != null) ? new DamageSourceInfo(DamageSourceType.Skill, activeSkill._0024wtC()) : null);
+		int p4 = _0024Qn();
 		bool flag = false;
 		foreach (SummonDamageEntry item in list)
 		{
 			if (_0024On(item.Actor))
 			{
-				int num3 = _0024pn(item.Damage, num2);
-				if (num3 > 0)
+				int num2 = _0024pn(item.Damage, p4);
+				if (num2 > 0)
 				{
-					flag |= ActorBufTriggerHelper._0024CU(item.Actor, m_owner, num3, damageType, actorSign, damageSourceInfo, null, _1: false, activeSkill, _1: true);
+					flag |= ActorBufTriggerHelper._0024eU(item.Actor, m_owner, num2, p, p2, p3, null, p8: false, activeSkill, p10: true);
 				}
 			}
 		}
 		if (flag)
 		{
 			IBattleActorEnv battleActorEnv = _0024El();
-			battleActorEnv._0024zDd();
-			battleActorEnv._0024Lfd();
+			battleActorEnv._0024bfd();
+			battleActorEnv._0024Ngd();
 		}
 	}
 
-	private Dictionary<int, SummonDamageEntry> _0024Mn(AttackInfo _1)
+	private Dictionary<int, SummonDamageEntry> _0024Mn(AttackInfo p1)
 	{
 		Dictionary<int, SummonDamageEntry> dictionary = new Dictionary<int, SummonDamageEntry>();
-		foreach (AttackEffectInfo item in _1._0024wyA())
+		foreach (AttackEffectInfo item in p1._0024qYA())
 		{
 			BattleActorBase destActor = item.m_destActor;
 			if (destActor == null)
@@ -114,40 +114,40 @@ public class ActorBufDamageBySelfToTargetSummonsAfterCastSkill : ActorBufTrigger
 		return dictionary;
 	}
 
-	private void _0024nn(Dictionary<int, SummonDamageEntry> _1, BattleActorBase _1, int _1)
+	private void _0024nn(Dictionary<int, SummonDamageEntry> p1, BattleActorBase p2, int p3)
 	{
-		foreach (BattleActorChar item in _0024El()._0024qUC())
+		foreach (BattleActorChar item in _0024El()._0024QVC())
 		{
-			if (_0024On(item) && item.MasterID == _1._0024AFC())
+			if (_0024On(item) && item.MasterID == p2._0024wgC())
 			{
-				_0024Nn(_1, item, _1);
+				_0024Nn(p1, item, p3);
 			}
 		}
 	}
 
-	private static void _0024Nn(Dictionary<int, SummonDamageEntry> _1, BattleActorBase _1, int _1)
+	private static void _0024Nn(Dictionary<int, SummonDamageEntry> p1, BattleActorBase p2, int p3)
 	{
-		int key = _1._0024AFC();
-		if (_1.TryGetValue(key, out var value))
+		int key = p2._0024wgC();
+		if (p1.TryGetValue(key, out var value))
 		{
-			value.Damage += _1;
+			value.Damage += p3;
 			return;
 		}
-		_1.set_Item(key, new SummonDamageEntry
+		p1.set_Item(key, new SummonDamageEntry
 		{
-			Actor = _1,
-			Damage = _1
+			Actor = p2,
+			Damage = p3
 		});
 	}
 
-	private void _0024on(Dictionary<int, SummonDamageEntry> _1)
+	private void _0024on(Dictionary<int, SummonDamageEntry> p1)
 	{
 		List<int> list = null;
-		int num = _0024Qn();
-		foreach (KeyValuePair<int, SummonDamageEntry> item in _1)
+		int p2 = _0024Qn();
+		foreach (KeyValuePair<int, SummonDamageEntry> item in p1)
 		{
 			SummonDamageEntry value = item.Value;
-			if (!_0024On(value.Actor) || _0024pn(value.Damage, num) <= 0)
+			if (!_0024On(value.Actor) || _0024pn(value.Damage, p2) <= 0)
 			{
 				if (list == null)
 				{
@@ -162,31 +162,31 @@ public class ActorBufDamageBySelfToTargetSummonsAfterCastSkill : ActorBufTrigger
 		}
 		foreach (int item2 in list)
 		{
-			_1.Remove(item2);
+			p1.Remove(item2);
 		}
 	}
 
-	private bool _0024On(BattleActorBase _1)
+	private bool _0024On(BattleActorBase p1)
 	{
-		if (_1 == null || _1 == m_owner || _1._0024MFC() || _1._0024di())
+		if (p1 == null || p1 == m_owner || p1._0024iGC() || p1._0024di())
 		{
 			return false;
 		}
-		if (_1 is BattleActorChar battleActorChar && battleActorChar._0024ojC())
+		if (p1 is BattleActorChar battleActorChar && battleActorChar._0024kkC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private static int _0024pn(int _1, int _1)
+	private static int _0024pn(int p1, int p2)
 	{
-		return (int)(long)(new Fix64(_1) * new Fix64(_1) / Formula.Fix64_10000);
+		return (int)(long)(new Fix64(p1) * new Fix64(p2) / Formula.Fix64_10000);
 	}
 
-	private static DamageInfo _0024Pn(AttackInfo _1)
+	private static DamageInfo _0024Pn(AttackInfo p1)
 	{
-		foreach (AttackEffectInfo item in _1._0024wyA())
+		foreach (AttackEffectInfo item in p1._0024qYA())
 		{
 			if (item.m_damageInfo != null)
 			{

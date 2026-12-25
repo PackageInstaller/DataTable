@@ -6,61 +6,61 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCliqueChallengeBase
 {
-	bool _0024iOD(int _1, out int _1, out bool _1);
+	bool _0024kPD(int p1, out int p2, out bool p3);
 
-	bool _0024IOD(CliqueChallengeEventInfo _1, out int _1);
+	bool _0024KPD(CliqueChallengeEventInfo p1, out int p2);
 
-	bool _0024jOD(List<CliqueChallengeEventInfo> _1, out int _1);
+	bool _0024lPD(List<CliqueChallengeEventInfo> p1, out int p2);
 
-	bool _0024fOD(int _1, int _1, out int _1);
+	bool _0024hPD(int p1, int p2, out int p3);
 
-	bool _0024FOD(List<CliqueChallengeCliqueType> _1, int _1, out int _1);
+	bool _0024HPD(List<CliqueChallengeCliqueType> p1, int p2, out int p3);
 
-	bool _0024gOD(out int _1);
+	bool _0024iPD(out int p1);
 
-	void _0024sUd(int _1, int _1, out bool _1, out List<BagItem> _1);
+	void _0024uVd(int p1, int p2, out bool p3, out List<BagItem> p4);
 
-	int _0024GOD(CliqueChallengeCliqueType _1, bool _1);
+	int _0024IPD(CliqueChallengeCliqueType p1, bool p2);
 
-	bool _0024hOD(int _1, List<int> _1, out int _1);
+	bool _0024jPD(int p1, List<int> p2, out int p3);
 
-	bool _0024HOD(int _1, List<int> _1, out int _1);
+	bool _0024JPD(int p1, List<int> p2, out int p3);
 
-	int _0024JOD(int _1);
+	int _0024LPD(int p1);
 
-	bool _0024kOD(int _1, IList<int> _1, out int _1);
+	bool _0024mPD(int p1, IList<int> p2, out int p3);
 
-	int _0024KOD(int _1, IList<int> _1);
+	int _0024MPD(int p1, IList<int> p2);
 
-	void _0024lOD();
+	void _0024nPD();
 
-	void _0024LOD(int _1);
+	void _0024NPD(int p1);
 
-	ICliqueChallenge _0024mOD();
+	ICliqueChallenge _0024oPD();
 
-	int _0024MOD();
+	int _0024OPD();
 
-	int _0024nOD();
+	int _0024pPD();
 
-	int _0024NOD();
+	int _0024PPD();
 
-	int _0024oOD();
+	int _0024qPD();
 
-	ConfigDataCliqueChallengeSMatchInfo _0024OOD();
+	ConfigDataCliqueChallengeSMatchInfo _0024QPD();
 
-	int _0024pOD(CliqueChallengeCliqueType _1);
+	int _0024rPD(CliqueChallengeCliqueType p1);
 
-	int _0024POD(CliqueChallengeCliqueType _1, int _1);
+	int _0024RPD(CliqueChallengeCliqueType p1, int p2);
 
-	bool _0024qOD(int _1, int _1, int _1, out int _1);
+	bool _0024sPD(int p1, int p2, int p3, out int p4);
 
-	List<ConfigDataCliqueChallengeSMatchChallengeInfo> _0024QOD();
+	List<ConfigDataCliqueChallengeSMatchChallengeInfo> _0024SPD();
 
-	bool _0024rOD(int _1, int _1, out int _1);
+	bool _0024tPD(int p1, int p2, out int p3);
 
-	int _0024ROD();
+	int _0024TPD();
 
-	bool _0024sOD(CliqueChallengeCliqueType _1);
+	bool _0024uPD(CliqueChallengeCliqueType p1);
 
-	bool _0024SOD(CliqueChallengeCliqueType _1);
+	bool _0024UPD(CliqueChallengeCliqueType p1);
 }

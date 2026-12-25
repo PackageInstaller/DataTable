@@ -1,0 +1,131 @@
+using System;
+using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.UI;
+using BlackJack.ConfigData;
+using BlackJack.ProjectU.Common;
+
+namespace BlackJack.ProjectU.UI;
+
+public class CookingMiniGameEntryUITask(string p1) : UITask(p1)
+{
+	private readonly LayerDesc[] m_descArray = new LayerDesc[1]
+	{
+		new LayerDesc
+		{
+			m_isUILayer = true,
+			m_layerName = "HomeCookingEntryUILayer",
+			m_layerResPath = ConstDefine.m_homeCookingEntryUIPrefab
+		}
+	};
+
+	private readonly UIControllerDesc[] m_ctrlDescArray = new UIControllerDesc[1]
+	{
+		new UIControllerDesc
+		{
+			m_attachLayerName = "HomeCookingEntryUILayer",
+			m_attachPath = "./",
+			m_ctrlName = "CookingMiniGameEntryUIController",
+			m_ctrlTypeDNName = new TypeDNName("BlackJack.ProjectU.UI.CookingMiniGameEntryUIController")
+		}
+	};
+
+	private CookingMiniGameEntryUIController m_controller;
+
+	private HomeUpgradeBtnUIController m_upgradebtnCtrl;
+
+	protected override LayerDesc[] LayerDescArray => m_descArray;
+
+	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlDescArray;
+
+	public static void StartUITask(UIIntent p1, Action p2)
+	{
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(CookingMiniGameEntryUITask).Name);
+		if (UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) == null)
+		{
+			Debug.LogError("CookingMiniGameEntryUITask is failed");
+		}
+	}
+
+	protected override void OnStop()
+	{
+		base.OnStop();
+	}
+
+	protected override void InitAllUIControllers()
+	{
+		base.InitAllUIControllers();
+		m_controller = m_uiCtrlArray[0] as CookingMiniGameEntryUIController;
+		m_controller.SetButtonClickListener("m_backButton", OnCloseBtnClicked);
+		m_controller.SetButtonClickListener("m_achievementsButton", OnAchievmentBtnClicked);
+		m_controller.SetButtonClickListener("m_storageButton", OnGotoDepotBtnClicked);
+		m_controller.SetButtonClickListener("m_startButton", OnGotoMenuBtnClicked);
+		m_controller.SetButtonClickListener("m_explainButton", OnExplainButtonClicked);
+		m_upgradebtnCtrl = HomeUpgradeBtnUIController.CreateItemIcon(m_controller.m_commonUpgradeDummy.transform, m_currIntent, HomeBuildingType.HomeBuildingType_Cook, null);
+		Singleton<EventManager>.Instance._0024Wob<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgradeStateChanged);
+		Singleton<EventManager>.Instance._0024wob(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
+	}
+
+	protected override void ClearAllContextAndRes()
+	{
+		base.ClearAllContextAndRes();
+		Singleton<EventManager>.Instance._0024zob<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgradeStateChanged);
+		Singleton<EventManager>.Instance._0024Yob(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
+	}
+
+	protected override void UpdateView()
+	{
+		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
+		{
+			PlayUIProcess(m_controller.CreateUIProcess("Entrance"));
+		}
+		m_controller.UpdateAchievementRedPoint();
+		m_upgradebtnCtrl.SetInfo(m_currIntent, HomeBuildingType.HomeBuildingType_Cook);
+		ConditionInfo p = new ConditionInfo
+		{
+			CondType = ConditionType.ConditionType_BuildingLevel,
+			P1 = 4,
+			P2 = 1
+		};
+		bool p2 = GameStaticVar.gamePlayer._0024BQD(p, out var _);
+		m_controller.UpdateWareHouseButton(p2);
+	}
+
+	private void OnAchievmentBtnClicked(UIControllerBase p1)
+	{
+		CookingGameAchievementUITask.StartUITask(m_currIntent);
+	}
+
+	private void OnGotoMenuBtnClicked(UIControllerBase p1)
+	{
+		CookingGameSelectMenuUITask.StartUITask(m_currIntent);
+	}
+
+	private void OnGotoDepotBtnClicked(UIControllerBase p1)
+	{
+		HomeBagUITask.StartUITask(m_currIntent);
+	}
+
+	private void OnCloseBtnClicked(UIControllerBase p1)
+	{
+		PlayUIProcess(m_controller.CreateUIProcess("Close"), p2: true, (UIProcess uIProcess, bool flag) =>
+		{
+			Pause();
+			ReturnPrevUITask();
+		});
+	}
+
+	private void OnExplainButtonClicked(UIControllerBase p1)
+	{
+		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_HomeCooking);
+	}
+
+	private void OnHomeBuildingUpgradeStateChanged(HomeBuildingType p1)
+	{
+		m_upgradebtnCtrl.UpdateStatus();
+	}
+
+	private void OnAchievementStatusChanged()
+	{
+		m_controller.UpdateAchievementRedPoint();
+	}
+}

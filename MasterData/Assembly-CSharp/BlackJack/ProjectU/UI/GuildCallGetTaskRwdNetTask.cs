@@ -10,9 +10,9 @@ public class GuildCallGetTaskRwdNetTask : NetWorkTaskBase
 {
 	private int m_iMissionId;
 
-	public GuildCallGetTaskRwdNetTask(int _1)
+	public GuildCallGetTaskRwdNetTask(int p1)
 	{
-		m_iMissionId = _1;
+		m_iMissionId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -30,13 +30,13 @@ public class GuildCallGetTaskRwdNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnAck(int _1, ILBGamePlayerProcessingMissionBase _1, List<BagItem> _1, List<BagItem> _1, int _1)
+	protected void OnAck(int p1, ILBGamePlayerProcessingMissionBase p2, List<BagItem> p3, List<BagItem> p4, int p5)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			Debug.LogError("Mission Miss");
 		}
-		if ((_1 != null && _1._0024SHe() == m_iMissionId) || _1 == m_iMissionId)
+		if ((p2 != null && p2._0024Hje() == m_iMissionId) || p5 == m_iMissionId)
 		{
 			OnTransactionComplete();
 		}

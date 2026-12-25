@@ -11,9 +11,9 @@ public class ActivityCampPlayStageSendTransactionTask : NetWorkTaskBase
 
 	public Action<int, int> ProcessResult;
 
-	public ActivityCampPlayStageSendTransactionTask(int _1)
+	public ActivityCampPlayStageSendTransactionTask(int p1)
 	{
-		m_operationInCampId = _1;
+		m_operationInCampId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -31,16 +31,16 @@ public class ActivityCampPlayStageSendTransactionTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnActivityCampTimelineRes(int _1, int _1)
+	protected void OnActivityCampTimelineRes(int p1, int p2)
 	{
-		if (m_operationInCampId != _1)
+		if (m_operationInCampId != p2)
 		{
 			Debug.LogError("OnActivityCampTimelineRes ret mismatch:");
 			return;
 		}
 		if (ProcessResult != null)
 		{
-			ProcessResult(_1, _1);
+			ProcessResult(p1, p2);
 		}
 		OnTransactionComplete();
 	}

@@ -232,7 +232,7 @@ public sealed class ConfigDataInnerPowerUnitInfo : IMessage<ConfigDataInnerPower
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -247,7 +247,7 @@ public sealed class ConfigDataInnerPowerUnitInfo : IMessage<ConfigDataInnerPower
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataInnerPowerUnitInfo()
@@ -255,24 +255,24 @@ public sealed class ConfigDataInnerPowerUnitInfo : IMessage<ConfigDataInnerPower
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataInnerPowerUnitInfo(ConfigDataInnerPowerUnitInfo _1)
+	public ConfigDataInnerPowerUnitInfo(ConfigDataInnerPowerUnitInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NeedCharLevel_ = _1.NeedCharLevel_;
-		DependencyUnitId_ = _1.DependencyUnitId_;
-		CostPointCount_ = _1.CostPointCount_;
-		UnitType_ = _1.UnitType_;
-		WeaponLevel_ = _1.WeaponLevel_;
-		BuffId_ = _1.BuffId_;
-		BattleAssistId_ = _1.BattleAssistId_;
-		ExtensionProperties_ = _1.ExtensionProperties_.Clone();
-		Properties_ = _1.Properties_.Clone();
-		Effect_ = _1.Effect_;
-		Icon_ = _1.Icon_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NeedCharLevel_ = p1.NeedCharLevel_;
+		DependencyUnitId_ = p1.DependencyUnitId_;
+		CostPointCount_ = p1.CostPointCount_;
+		UnitType_ = p1.UnitType_;
+		WeaponLevel_ = p1.WeaponLevel_;
+		BuffId_ = p1.BuffId_;
+		BattleAssistId_ = p1.BattleAssistId_;
+		ExtensionProperties_ = p1.ExtensionProperties_.Clone();
+		Properties_ = p1.Properties_.Clone();
+		Effect_ = p1.Effect_;
+		Icon_ = p1.Icon_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -282,79 +282,79 @@ public sealed class ConfigDataInnerPowerUnitInfo : IMessage<ConfigDataInnerPower
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataInnerPowerUnitInfo);
+		return Equals(p1 as ConfigDataInnerPowerUnitInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataInnerPowerUnitInfo _1)
+	public bool Equals(ConfigDataInnerPowerUnitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NeedCharLevel != _1.NeedCharLevel)
+		if (NeedCharLevel != p1.NeedCharLevel)
 		{
 			return false;
 		}
-		if (DependencyUnitId != _1.DependencyUnitId)
+		if (DependencyUnitId != p1.DependencyUnitId)
 		{
 			return false;
 		}
-		if (CostPointCount != _1.CostPointCount)
+		if (CostPointCount != p1.CostPointCount)
 		{
 			return false;
 		}
-		if (UnitType != _1.UnitType)
+		if (UnitType != p1.UnitType)
 		{
 			return false;
 		}
-		if (WeaponLevel != _1.WeaponLevel)
+		if (WeaponLevel != p1.WeaponLevel)
 		{
 			return false;
 		}
-		if (BuffId != _1.BuffId)
+		if (BuffId != p1.BuffId)
 		{
 			return false;
 		}
-		if (BattleAssistId != _1.BattleAssistId)
+		if (BattleAssistId != p1.BattleAssistId)
 		{
 			return false;
 		}
-		if (!ExtensionProperties_.Equals(_1.ExtensionProperties_))
+		if (!ExtensionProperties_.Equals(p1.ExtensionProperties_))
 		{
 			return false;
 		}
-		if (!Properties_.Equals(_1.Properties_))
+		if (!Properties_.Equals(p1.Properties_))
 		{
 			return false;
 		}
-		if (Effect != _1.Effect)
+		if (Effect != p1.Effect)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -425,73 +425,73 @@ public sealed class ConfigDataInnerPowerUnitInfo : IMessage<ConfigDataInnerPower
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NeedCharLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(NeedCharLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(NeedCharLevel);
 		}
 		if (DependencyUnitId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DependencyUnitId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DependencyUnitId);
 		}
 		if (CostPointCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CostPointCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CostPointCount);
 		}
 		if (UnitType != InnerPowerUnitType.InnerPowerUnitType_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)UnitType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)UnitType);
 		}
 		if (WeaponLevel != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(WeaponLevel);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(WeaponLevel);
 		}
 		if (BuffId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BuffId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BuffId);
 		}
 		if (BattleAssistId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(BattleAssistId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(BattleAssistId);
 		}
-		ExtensionProperties_.WriteTo(_1, _repeated_ExtensionProperties_codec);
-		Properties_.WriteTo(_1, _repeated_Properties_codec);
+		ExtensionProperties_.WriteTo(p1, _repeated_ExtensionProperties_codec);
+		Properties_.WriteTo(p1, _repeated_Properties_codec);
 		if (Effect.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(Effect);
+			p1.WriteRawTag(98);
+			p1.WriteString(Effect);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(106);
+			p1.WriteString(Icon);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -557,48 +557,48 @@ public sealed class ConfigDataInnerPowerUnitInfo : IMessage<ConfigDataInnerPower
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataInnerPowerUnitInfo _1)
+	public void MergeFrom(ConfigDataInnerPowerUnitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.NeedCharLevel != 0)
+		if (p1.NeedCharLevel != 0)
 		{
-			NeedCharLevel = _1.NeedCharLevel;
+			NeedCharLevel = p1.NeedCharLevel;
 		}
-		if (_1.DependencyUnitId != 0)
+		if (p1.DependencyUnitId != 0)
 		{
-			DependencyUnitId = _1.DependencyUnitId;
+			DependencyUnitId = p1.DependencyUnitId;
 		}
-		if (_1.CostPointCount != 0)
+		if (p1.CostPointCount != 0)
 		{
-			CostPointCount = _1.CostPointCount;
+			CostPointCount = p1.CostPointCount;
 		}
-		if (_1.UnitType != InnerPowerUnitType.InnerPowerUnitType_None)
+		if (p1.UnitType != InnerPowerUnitType.InnerPowerUnitType_None)
 		{
-			UnitType = _1.UnitType;
+			UnitType = p1.UnitType;
 		}
-		if (_1.WeaponLevel != 0)
+		if (p1.WeaponLevel != 0)
 		{
-			WeaponLevel = _1.WeaponLevel;
+			WeaponLevel = p1.WeaponLevel;
 		}
-		if (_1.BuffId != 0)
+		if (p1.BuffId != 0)
 		{
-			BuffId = _1.BuffId;
+			BuffId = p1.BuffId;
 		}
-		if (_1.BattleAssistId != 0)
+		if (p1.BattleAssistId != 0)
 		{
-			BattleAssistId = _1.BattleAssistId;
+			BattleAssistId = p1.BattleAssistId;
 		}
 		if (ExtensionProperties_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			ExtensionProperties_ = CommonFields.TempCommonPropertyInfos;
-			ExtensionProperties_.Add(_1.ExtensionProperties_);
+			ExtensionProperties_.Add(p1.ExtensionProperties_);
 			if (ExtensionProperties_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -610,12 +610,12 @@ public sealed class ConfigDataInnerPowerUnitInfo : IMessage<ConfigDataInnerPower
 		}
 		else
 		{
-			ExtensionProperties_.Add(_1.ExtensionProperties_);
+			ExtensionProperties_.Add(p1.ExtensionProperties_);
 		}
 		if (Properties_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			Properties_ = CommonFields.TempCommonPropertyInfos;
-			Properties_.Add(_1.Properties_);
+			Properties_.Add(p1.Properties_);
 			if (Properties_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -627,67 +627,67 @@ public sealed class ConfigDataInnerPowerUnitInfo : IMessage<ConfigDataInnerPower
 		}
 		else
 		{
-			Properties_.Add(_1.Properties_);
+			Properties_.Add(p1.Properties_);
 		}
-		if (_1.Effect.Length != 0)
+		if (p1.Effect.Length != 0)
 		{
-			Effect = _1.Effect;
+			Effect = p1.Effect;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				NeedCharLevel = _1.ReadInt32();
+				NeedCharLevel = p1.ReadInt32();
 				break;
 			case 32u:
-				DependencyUnitId = _1.ReadInt32();
+				DependencyUnitId = p1.ReadInt32();
 				break;
 			case 40u:
-				CostPointCount = _1.ReadInt32();
+				CostPointCount = p1.ReadInt32();
 				break;
 			case 48u:
-				UnitType_ = (InnerPowerUnitType)_1.ReadEnum();
+				UnitType_ = (InnerPowerUnitType)p1.ReadEnum();
 				break;
 			case 56u:
-				WeaponLevel = _1.ReadInt32();
+				WeaponLevel = p1.ReadInt32();
 				break;
 			case 64u:
-				BuffId = _1.ReadInt32();
+				BuffId = p1.ReadInt32();
 				break;
 			case 72u:
-				BattleAssistId = _1.ReadInt32();
+				BattleAssistId = p1.ReadInt32();
 				break;
 			case 82u:
 				if (ExtensionProperties_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					ExtensionProperties_ = CommonFields.TempCommonPropertyInfos;
-					ExtensionProperties_.AddEntriesFrom(_1, _repeated_ExtensionProperties_codec);
+					ExtensionProperties_.AddEntriesFrom(p1, _repeated_ExtensionProperties_codec);
 					if (ExtensionProperties_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -699,14 +699,14 @@ public sealed class ConfigDataInnerPowerUnitInfo : IMessage<ConfigDataInnerPower
 				}
 				else
 				{
-					ExtensionProperties_.AddEntriesFrom(_1, _repeated_ExtensionProperties_codec);
+					ExtensionProperties_.AddEntriesFrom(p1, _repeated_ExtensionProperties_codec);
 				}
 				break;
 			case 90u:
 				if (Properties_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					Properties_ = CommonFields.TempCommonPropertyInfos;
-					Properties_.AddEntriesFrom(_1, _repeated_Properties_codec);
+					Properties_.AddEntriesFrom(p1, _repeated_Properties_codec);
 					if (Properties_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -718,20 +718,20 @@ public sealed class ConfigDataInnerPowerUnitInfo : IMessage<ConfigDataInnerPower
 				}
 				else
 				{
-					Properties_.AddEntriesFrom(_1, _repeated_Properties_codec);
+					Properties_.AddEntriesFrom(p1, _repeated_Properties_codec);
 				}
 				break;
 			case 98u:
-				Effect = string.Intern(_1.ReadString());
+				Effect = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

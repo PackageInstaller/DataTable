@@ -2,23 +2,23 @@ namespace behaviac;
 
 public class ComputeValueULong : IComputeValue<ulong>, IComputeValue
 {
-	public ulong _0024dYc(ulong _1, ulong _1)
+	public ulong _0024yzc(ulong p1, ulong p2)
 	{
-		return _1 + _1;
+		return p1 + p2;
 	}
 
-	public ulong _0024DYc(ulong _1, ulong _1)
+	public ulong _0024Yzc(ulong p1, ulong p2)
 	{
-		return _1 - _1;
+		return p1 - p2;
 	}
 
-	public ulong _0024eYc(ulong _1, ulong _1)
+	public ulong _0024zzc(ulong p1, ulong p2)
 	{
-		return _1 * _1;
+		return p1 * p2;
 	}
 
-	public ulong _0024EYc(ulong _1, ulong _1)
+	public ulong _0024Zzc(ulong p1, ulong p2)
 	{
-		return _1 / _1;
+		return p1 / p2;
 	}
 }

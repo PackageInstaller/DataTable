@@ -122,16 +122,16 @@ public sealed class ProRechargeSignActivityInfo : IMessage<ProRechargeSignActivi
 	}
 
 	[DebuggerNonUserCode]
-	public ProRechargeSignActivityInfo(ProRechargeSignActivityInfo _1)
+	public ProRechargeSignActivityInfo(ProRechargeSignActivityInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		IsActive_ = _1.IsActive_;
-		ActiveTime_ = _1.ActiveTime_;
-		SignedDays_ = _1.SignedDays_;
-		LastSignTime_ = _1.LastSignTime_;
-		GetRewardsDays_ = _1.GetRewardsDays_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		IsActive_ = p1.IsActive_;
+		ActiveTime_ = p1.ActiveTime_;
+		SignedDays_ = p1.SignedDays_;
+		LastSignTime_ = p1.LastSignTime_;
+		GetRewardsDays_ = p1.GetRewardsDays_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ProRechargeSignActivityInfo : IMessage<ProRechargeSignActivi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRechargeSignActivityInfo);
+		return Equals(p1 as ProRechargeSignActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRechargeSignActivityInfo _1)
+	public bool Equals(ProRechargeSignActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (IsActive != _1.IsActive)
+		if (IsActive != p1.IsActive)
 		{
 			return false;
 		}
-		if (ActiveTime != _1.ActiveTime)
+		if (ActiveTime != p1.ActiveTime)
 		{
 			return false;
 		}
-		if (SignedDays != _1.SignedDays)
+		if (SignedDays != p1.SignedDays)
 		{
 			return false;
 		}
-		if (LastSignTime != _1.LastSignTime)
+		if (LastSignTime != p1.LastSignTime)
 		{
 			return false;
 		}
-		if (!GetRewardsDays_.Equals(_1.GetRewardsDays_))
+		if (!GetRewardsDays_.Equals(p1.GetRewardsDays_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ProRechargeSignActivityInfo : IMessage<ProRechargeSignActivi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (IsActive)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsActive);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsActive);
 		}
 		if (ActiveTime != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(ActiveTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(ActiveTime);
 		}
 		if (SignedDays != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SignedDays);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SignedDays);
 		}
 		if (LastSignTime != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt64(LastSignTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt64(LastSignTime);
 		}
-		GetRewardsDays_.WriteTo(_1, _repeated_GetRewardsDays_codec);
+		GetRewardsDays_.WriteTo(p1, _repeated_GetRewardsDays_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,64 +290,64 @@ public sealed class ProRechargeSignActivityInfo : IMessage<ProRechargeSignActivi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRechargeSignActivityInfo _1)
+	public void MergeFrom(ProRechargeSignActivityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.IsActive)
+			if (p1.IsActive)
 			{
-				IsActive = _1.IsActive;
+				IsActive = p1.IsActive;
 			}
-			if (_1.ActiveTime != 0L)
+			if (p1.ActiveTime != 0L)
 			{
-				ActiveTime = _1.ActiveTime;
+				ActiveTime = p1.ActiveTime;
 			}
-			if (_1.SignedDays != 0)
+			if (p1.SignedDays != 0)
 			{
-				SignedDays = _1.SignedDays;
+				SignedDays = p1.SignedDays;
 			}
-			if (_1.LastSignTime != 0L)
+			if (p1.LastSignTime != 0L)
 			{
-				LastSignTime = _1.LastSignTime;
+				LastSignTime = p1.LastSignTime;
 			}
-			GetRewardsDays_.Add(_1.GetRewardsDays_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			GetRewardsDays_.Add(p1.GetRewardsDays_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				IsActive = _1.ReadBool();
+				IsActive = p1.ReadBool();
 				break;
 			case 24u:
-				ActiveTime = _1.ReadInt64();
+				ActiveTime = p1.ReadInt64();
 				break;
 			case 32u:
-				SignedDays = _1.ReadInt32();
+				SignedDays = p1.ReadInt32();
 				break;
 			case 40u:
-				LastSignTime = _1.ReadInt64();
+				LastSignTime = p1.ReadInt64();
 				break;
 			case 48u:
 			case 50u:
-				GetRewardsDays_.AddEntriesFrom(_1, _repeated_GetRewardsDays_codec);
+				GetRewardsDays_.AddEntriesFrom(p1, _repeated_GetRewardsDays_codec);
 				break;
 			}
 		}

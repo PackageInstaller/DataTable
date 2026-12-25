@@ -63,13 +63,13 @@ public sealed class ProRedPointCharSetUpInfo : IMessage<ProRedPointCharSetUpInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProRedPointCharSetUpInfo(ProRedPointCharSetUpInfo _1)
+	public ProRedPointCharSetUpInfo(ProRedPointCharSetUpInfo p1)
 		: this()
 	{
-		CloseAllCharsRedPoint_ = _1.CloseAllCharsRedPoint_;
-		SpecialCharsRedPoint_ = _1.SpecialCharsRedPoint_.Clone();
-		CharSetupInfo_ = _1.CharSetupInfo_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CloseAllCharsRedPoint_ = p1.CloseAllCharsRedPoint_;
+		SpecialCharsRedPoint_ = p1.SpecialCharsRedPoint_.Clone();
+		CharSetupInfo_ = p1.CharSetupInfo_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ProRedPointCharSetUpInfo : IMessage<ProRedPointCharSetUpInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRedPointCharSetUpInfo);
+		return Equals(p1 as ProRedPointCharSetUpInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRedPointCharSetUpInfo _1)
+	public bool Equals(ProRedPointCharSetUpInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CloseAllCharsRedPoint != _1.CloseAllCharsRedPoint)
+		if (CloseAllCharsRedPoint != p1.CloseAllCharsRedPoint)
 		{
 			return false;
 		}
-		if (!SpecialCharsRedPoint.Equals(_1.SpecialCharsRedPoint))
+		if (!SpecialCharsRedPoint.Equals(p1.SpecialCharsRedPoint))
 		{
 			return false;
 		}
-		if (!CharSetupInfo.Equals(_1.CharSetupInfo))
+		if (!CharSetupInfo.Equals(p1.CharSetupInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ProRedPointCharSetUpInfo : IMessage<ProRedPointCharSetUpInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CloseAllCharsRedPoint)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(CloseAllCharsRedPoint);
+			p1.WriteRawTag(16);
+			p1.WriteBool(CloseAllCharsRedPoint);
 		}
-		SpecialCharsRedPoint_.WriteTo(_1, _map_SpecialCharsRedPoint_codec);
-		CharSetupInfo_.WriteTo(_1, _map_CharSetupInfo_codec);
+		SpecialCharsRedPoint_.WriteTo(p1, _map_SpecialCharsRedPoint_codec);
+		CharSetupInfo_.WriteTo(p1, _map_CharSetupInfo_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,39 +167,39 @@ public sealed class ProRedPointCharSetUpInfo : IMessage<ProRedPointCharSetUpInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRedPointCharSetUpInfo _1)
+	public void MergeFrom(ProRedPointCharSetUpInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CloseAllCharsRedPoint)
+			if (p1.CloseAllCharsRedPoint)
 			{
-				CloseAllCharsRedPoint = _1.CloseAllCharsRedPoint;
+				CloseAllCharsRedPoint = p1.CloseAllCharsRedPoint;
 			}
-			SpecialCharsRedPoint_.Add(_1.SpecialCharsRedPoint_);
-			CharSetupInfo_.Add(_1.CharSetupInfo_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			SpecialCharsRedPoint_.Add(p1.SpecialCharsRedPoint_);
+			CharSetupInfo_.Add(p1.CharSetupInfo_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				CloseAllCharsRedPoint = _1.ReadBool();
+				CloseAllCharsRedPoint = p1.ReadBool();
 				break;
 			case 26u:
-				SpecialCharsRedPoint_.AddEntriesFrom(_1, _map_SpecialCharsRedPoint_codec);
+				SpecialCharsRedPoint_.AddEntriesFrom(p1, _map_SpecialCharsRedPoint_codec);
 				break;
 			case 34u:
-				CharSetupInfo_.AddEntriesFrom(_1, _map_CharSetupInfo_codec);
+				CharSetupInfo_.AddEntriesFrom(p1, _map_CharSetupInfo_codec);
 				break;
 			}
 		}

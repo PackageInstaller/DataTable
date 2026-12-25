@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FaBaoChallengeUITask(string _1) : UITask(_1)
+public class FaBaoChallengeUITask(string p1) : UITask(p1)
 {
 	private FaBaoChallengeUIController m_mainCtrl;
 
@@ -45,39 +45,39 @@ public class FaBaoChallengeUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
 		if (FaBaoChallengeUtil.CanOpen())
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FaBaoChallengeUITask).Name);
-			UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+			UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(FaBaoChallengeUITask).Name);
+			UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2);
 		}
 	}
 
-	public static UITask StartUITask(UIIntent _1, int _1, int _1, Action<bool> _1 = null)
+	public static UITask StartUITask(UIIntent p1, int p2, int p3, Action<bool> p4 = null)
 	{
 		if (!FaBaoChallengeUtil.CanOpen())
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FaBaoChallengeUITask).Name);
-		uIIntentReturnable.SetParam("ld", _1);
-		uIIntentReturnable.SetParam("ln", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as FaBaoChallengeUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FaBaoChallengeUITask).Name);
+		uIIntentReturnable.SetParam("ld", p2);
+		uIIntentReturnable.SetParam("ln", p3);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p4) as FaBaoChallengeUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -136,7 +136,7 @@ public class FaBaoChallengeUITask(string _1) : UITask(_1)
 		}
 		if (m_levelDifficulty <= 0 && m_difficultyLevels.Count > 0)
 		{
-			int num = GameStaticVar.gamePlayer._0024uiD();
+			int num = GameStaticVar.gamePlayer._0024wjD();
 			m_levelDifficulty = ((num <= m_difficultyLevels.get_Item(0)) ? m_difficultyLevels.get_Item(0) : m_difficultyLevels.get_Item(m_difficultyLevels.Count - 1));
 			for (int i = 0; i < m_difficultyLevels.Count - 1; i++)
 			{
@@ -149,10 +149,10 @@ public class FaBaoChallengeUITask(string _1) : UITask(_1)
 		FaBaoChallengeUtil.UpdateLocalOpenRedMark();
 	}
 
-	private int LevelInfoSortFun(int _1, int _1)
+	private int LevelInfoSortFun(int p1, int p2)
 	{
-		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(_1);
-		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(_1);
+		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(p1);
+		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(p2);
 		if (configDataFaBaoChallengeLevelInfo == null || configDataFaBaoChallengeLevelInfo2 == null)
 		{
 			return 0;
@@ -166,25 +166,25 @@ public class FaBaoChallengeUITask(string _1) : UITask(_1)
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			EquipSeparatorWrapper.SendEnterEquipSeparator(OperationalActivityType.OperationalActivityType_FaBaoChallenge);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnExplianButtonClick(UIControllerBase _1)
+	private void OnExplianButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_FaBaoChallenge);
 	}
 
-	private void OnAchieveButtonClick(UIControllerBase _1)
+	private void OnAchieveButtonClick(UIControllerBase p1)
 	{
 		if (!FaBaoChallengeUtil.CanOpen())
 		{
@@ -196,11 +196,11 @@ public class FaBaoChallengeUITask(string _1) : UITask(_1)
 			CommonActivityAchievementUITask.StartUITask(m_currIntent, configDataFaBaoChallengeActivityInfo.MissionIds, () =>
 			{
 				m_mainCtrl.UpdateRedMark();
-			}, null, null, _1: true);
+			}, null, null, p6: true);
 		}
 	}
 
-	private void OnEquipButtonClick(UIControllerBase _1)
+	private void OnEquipButtonClick(UIControllerBase p1)
 	{
 		if (!FaBaoChallengeUtil.CanOpen())
 		{
@@ -215,7 +215,7 @@ public class FaBaoChallengeUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnSkillButtonClick(UIControllerBase _1)
+	private void OnSkillButtonClick(UIControllerBase p1)
 	{
 		if (FaBaoChallengeUtil.CanOpen())
 		{
@@ -228,9 +228,9 @@ public class FaBaoChallengeUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_levelDifficulty = uIIntentCustom.GetStructParam<int>("ld");
 			m_levelNumber = uIIntentCustom.GetStructParam<int>("ln");

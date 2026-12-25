@@ -8,73 +8,73 @@ namespace BlackJack.ProjectU.Utility;
 
 public static class GameObjectUtility
 {
-	public static T AddPrefabController<T>(this GameObject _1) where T : class
+	public static T AddPrefabController<T>(this GameObject p1) where T : class
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		return PrefabControllerBase.AddControllerToGameObject(_1, "./", new TypeDNName(typeof(T).FullName), typeof(T).Name, null, _1: true) as T;
+		return PrefabControllerBase.AddControllerToGameObject(p1, "./", new TypeDNName(typeof(T).FullName), typeof(T).Name, null, p6: true) as T;
 	}
 
-	public static T AddControllerToGameObject<T>(GameObject _1) where T : class
+	public static T AddControllerToGameObject<T>(GameObject p1) where T : class
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		return PrefabControllerBase.AddControllerToGameObject(_1, "./", new TypeDNName(typeof(T).FullName ?? ""), typeof(T).Name, null, _1: true) as T;
+		return PrefabControllerBase.AddControllerToGameObject(p1, "./", new TypeDNName(typeof(T).FullName ?? ""), typeof(T).Name, null, p6: true) as T;
 	}
 
-	public static T AddControllerToGameObject<T>(GameObject _1, string _1) where T : class
+	public static T AddControllerToGameObject<T>(GameObject p1, string p2) where T : class
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		return PrefabControllerBase.AddControllerToGameObject(_1, _1, new TypeDNName(typeof(T).FullName ?? ""), typeof(T).Name, null, _1: true) as T;
+		return PrefabControllerBase.AddControllerToGameObject(p1, p2, new TypeDNName(typeof(T).FullName ?? ""), typeof(T).Name, null, p6: true) as T;
 	}
 
-	public static string GetDefaultName(string _1)
+	public static string GetDefaultName(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return string.Empty;
 		}
-		return Path.GetFileNameWithoutExtension(_1);
+		return Path.GetFileNameWithoutExtension(p1);
 	}
 
-	public static void DestroyChildren(GameObject _1)
+	public static void DestroyChildren(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			int childCount = _1.transform.childCount;
+			int childCount = p1.transform.childCount;
 			for (int i = 0; i < childCount; i++)
 			{
-				Object.Destroy(_1.transform.GetChild(i).gameObject);
+				Object.Destroy(p1.transform.GetChild(i).gameObject);
 			}
 		}
 	}
 
-	public static GameObject CloneGameObject(GameObject _1, Transform _1)
+	public static GameObject CloneGameObject(GameObject p1, Transform p2)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(_1, _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(p1, p2, p3: false);
 		gameObject.transform.localPosition = Vector3.zero;
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localRotation = Quaternion.identity;
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		return gameObject;
 	}
 
-	public static GameObject CreateObject(GameObject _1, Transform _1)
+	public static GameObject CreateObject(GameObject p1, Transform p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return null;
 		}
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(_1);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(p1);
 		gameObject.name = gameObject.name.Replace("(Clone)", "");
-		gameObject.transform.SetParent(_1, worldPositionStays: false);
+		gameObject.transform.SetParent(p2, worldPositionStays: false);
 		gameObject.gameObject.SetActive(value: true);
 		gameObject.gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localRotation = Quaternion.identity;
@@ -82,43 +82,43 @@ public static class GameObjectUtility
 		return gameObject;
 	}
 
-	public static GameObject FindChildGameObject(GameObject _1, string _1, bool _1 = true)
+	public static GameObject FindChildGameObject(GameObject p1, string p2, bool p3 = true)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		Transform transform = _1.transform.Find(_1);
+		Transform transform = p1.transform.Find(p2);
 		if (transform == null)
 		{
-			if (_1)
+			if (p3)
 			{
-				Debug.LogWarning(_1 + " not found.");
+				Debug.LogWarning(p2 + " not found.");
 			}
 			return null;
 		}
 		return transform.gameObject;
 	}
 
-	public static T FindChildComponent<T>(GameObject _1, string _1, bool _1 = true) where T : Component
+	public static T FindChildComponent<T>(GameObject p1, string p2, bool p3 = true) where T : Component
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		Transform transform = _1.transform.Find(_1);
+		Transform transform = p1.transform.Find(p2);
 		if (transform == null)
 		{
-			if (_1)
+			if (p3)
 			{
-				Debug.LogError(_1 + " not found.");
+				Debug.LogError(p2 + " not found.");
 			}
 			return null;
 		}
 		T component = transform.GetComponent<T>();
 		if (component == null)
 		{
-			if (_1)
+			if (p3)
 			{
 				Debug.LogError(typeof(T).Name + " componnent not found.");
 			}
@@ -127,19 +127,19 @@ public static class GameObjectUtility
 		return component;
 	}
 
-	public static GameObject FindChildGameObject_R(GameObject _1, string _1)
+	public static GameObject FindChildGameObject_R(GameObject p1, string p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		if (_1.name == _1)
+		if (p1.name == p2)
 		{
-			return _1;
+			return p1;
 		}
-		for (int i = 0; i < _1.transform.childCount; i++)
+		for (int i = 0; i < p1.transform.childCount; i++)
 		{
-			GameObject gameObject = FindChildGameObject_R(_1.transform.GetChild(i).gameObject, _1);
+			GameObject gameObject = FindChildGameObject_R(p1.transform.GetChild(i).gameObject, p2);
 			if (gameObject != null)
 			{
 				return gameObject;
@@ -148,26 +148,26 @@ public static class GameObjectUtility
 		return null;
 	}
 
-	public static void DestroyComponentList<T>(List<T> _1) where T : MonoBehaviour
+	public static void DestroyComponentList<T>(List<T> p1) where T : MonoBehaviour
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (T item in _1)
+		foreach (T item in p1)
 		{
 			Object.Destroy(item.gameObject);
 		}
 	}
 
-	public static void SetGameObjectChildrenActiveCount(GameObject _1, int _1)
+	public static void SetGameObjectChildrenActiveCount(GameObject p1, int p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			int childCount = _1.transform.childCount;
+			int childCount = p1.transform.childCount;
 			for (int i = 0; i < childCount; i++)
 			{
-				_1.transform.GetChild(i).gameObject.SetActive(i < _1);
+				p1.transform.GetChild(i).gameObject.SetActive(i < p2);
 			}
 		}
 	}

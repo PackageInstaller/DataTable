@@ -79,22 +79,22 @@ public class JsonWriter
 		Init();
 	}
 
-	public JsonWriter(StringBuilder _1)
-		: this(new StringWriter(_1))
+	public JsonWriter(StringBuilder p1)
+		: this(new StringWriter(p1))
 	{
 	}
 
-	public JsonWriter(TextWriter _1)
+	public JsonWriter(TextWriter p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("writer");
 		}
-		writer = _1;
+		writer = p1;
 		Init();
 	}
 
-	private void DoValidation(Condition _1)
+	private void DoValidation(Condition p1)
 	{
 		if (!context.ExpectingValue)
 		{
@@ -108,7 +108,7 @@ public class JsonWriter
 		{
 			throw new JsonException("A complete JSON symbol has already been written");
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case Condition.InArray:
 			if (!context.InArray)
@@ -156,20 +156,20 @@ public class JsonWriter
 		ctx_stack.Push(context);
 	}
 
-	private static void IntToHex(int _1, char[] _1)
+	private static void IntToHex(int p1, char[] p2)
 	{
 		for (int i = 0; i < 4; i++)
 		{
-			int num = _1 % 16;
+			int num = p1 % 16;
 			if (num < 10)
 			{
-				_1[3 - i] = (char)(48 + num);
+				p2[3 - i] = (char)(48 + num);
 			}
 			else
 			{
-				_1[3 - i] = (char)(65 + (num - 10));
+				p2[3 - i] = (char)(65 + (num - 10));
 			}
-			_1 >>= 4;
+			p1 >>= 4;
 		}
 	}
 
@@ -181,7 +181,7 @@ public class JsonWriter
 		}
 	}
 
-	private void Put(string _1)
+	private void Put(string p1)
 	{
 		if (pretty_print && !context.ExpectingValue)
 		{
@@ -190,17 +190,17 @@ public class JsonWriter
 				writer.Write(' ');
 			}
 		}
-		writer.Write(_1);
+		writer.Write(p1);
 	}
 
 	private void PutNewline()
 	{
-		PutNewline(_1: true);
+		PutNewline(p1: true);
 	}
 
-	private void PutNewline(bool _1)
+	private void PutNewline(bool p1)
 	{
-		if (_1 && !context.ExpectingValue && context.Count > 1)
+		if (p1 && !context.ExpectingValue && context.Count > 1)
 		{
 			writer.Write(',');
 		}
@@ -210,14 +210,14 @@ public class JsonWriter
 		}
 	}
 
-	private void PutString(string _1)
+	private void PutString(string p1)
 	{
 		Put(string.Empty);
 		writer.Write('"');
-		int length = _1.Length;
+		int length = p1.Length;
 		for (int i = 0; i < length; i++)
 		{
-			switch (_1.get_Chars(i))
+			switch (p1.get_Chars(i))
 			{
 			case '\n':
 				writer.Write("\\n");
@@ -231,7 +231,7 @@ public class JsonWriter
 			case '"':
 			case '\\':
 				writer.Write('\\');
-				writer.Write(_1.get_Chars(i));
+				writer.Write(p1.get_Chars(i));
 				continue;
 			case '\f':
 				writer.Write("\\f");
@@ -240,12 +240,12 @@ public class JsonWriter
 				writer.Write("\\b");
 				continue;
 			}
-			if (_1.get_Chars(i) >= ' ' && _1.get_Chars(i) <= '~')
+			if (p1.get_Chars(i) >= ' ' && p1.get_Chars(i) <= '~')
 			{
-				writer.Write(_1.get_Chars(i));
+				writer.Write(p1.get_Chars(i));
 				continue;
 			}
-			IntToHex(_1.get_Chars(i), hex_seq);
+			IntToHex(p1.get_Chars(i), hex_seq);
 			writer.Write("\\u");
 			writer.Write(hex_seq);
 		}
@@ -281,27 +281,27 @@ public class JsonWriter
 		}
 	}
 
-	public void Write(bool _1)
+	public void Write(bool p1)
 	{
 		DoValidation(Condition.Value);
 		PutNewline();
-		Put(_1 ? "true" : "false");
+		Put(p1 ? "true" : "false");
 		context.ExpectingValue = false;
 	}
 
-	public void Write(decimal _1)
+	public void Write(decimal p1)
 	{
 		DoValidation(Condition.Value);
 		PutNewline();
-		Put(Convert.ToString(_1, number_format));
+		Put(Convert.ToString(p1, number_format));
 		context.ExpectingValue = false;
 	}
 
-	public void Write(double _1)
+	public void Write(double p1)
 	{
 		DoValidation(Condition.Value);
 		PutNewline();
-		string text = Convert.ToString(_1, number_format);
+		string text = Convert.ToString(p1, number_format);
 		Put(text);
 		if (text.IndexOf('.') == -1 && text.IndexOf('E') == -1)
 		{
@@ -310,49 +310,49 @@ public class JsonWriter
 		context.ExpectingValue = false;
 	}
 
-	public void Write(int _1)
+	public void Write(int p1)
 	{
 		DoValidation(Condition.Value);
 		PutNewline();
-		Put(Convert.ToString(_1, number_format));
+		Put(Convert.ToString(p1, number_format));
 		context.ExpectingValue = false;
 	}
 
-	public void Write(long _1)
+	public void Write(long p1)
 	{
 		DoValidation(Condition.Value);
 		PutNewline();
-		Put(Convert.ToString(_1, number_format));
+		Put(Convert.ToString(p1, number_format));
 		context.ExpectingValue = false;
 	}
 
-	public void Write(string _1)
+	public void Write(string p1)
 	{
 		DoValidation(Condition.Value);
 		PutNewline();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Put("null");
 		}
 		else
 		{
-			PutString(_1);
+			PutString(p1);
 		}
 		context.ExpectingValue = false;
 	}
 
-	public void Write(ulong _1)
+	public void Write(ulong p1)
 	{
 		DoValidation(Condition.Value);
 		PutNewline();
-		Put(Convert.ToString(_1, number_format));
+		Put(Convert.ToString(p1, number_format));
 		context.ExpectingValue = false;
 	}
 
 	public void WriteArrayEnd()
 	{
 		DoValidation(Condition.InArray);
-		PutNewline(_1: false);
+		PutNewline(p1: false);
 		ctx_stack.Pop();
 		if (ctx_stack.Count == 1)
 		{
@@ -381,7 +381,7 @@ public class JsonWriter
 	public void WriteObjectEnd()
 	{
 		DoValidation(Condition.InObject);
-		PutNewline(_1: false);
+		PutNewline(p1: false);
 		ctx_stack.Pop();
 		if (ctx_stack.Count == 1)
 		{
@@ -407,18 +407,18 @@ public class JsonWriter
 		Indent();
 	}
 
-	public void WritePropertyName(string _1)
+	public void WritePropertyName(string p1)
 	{
 		DoValidation(Condition.Property);
 		PutNewline();
-		PutString(_1);
+		PutString(p1);
 		if (pretty_print)
 		{
-			if (_1.Length > context.Padding)
+			if (p1.Length > context.Padding)
 			{
-				context.Padding = _1.Length;
+				context.Padding = p1.Length;
 			}
-			for (int num = context.Padding - _1.Length; num >= 0; num--)
+			for (int num = context.Padding - p1.Length; num >= 0; num--)
 			{
 				writer.Write(' ');
 			}

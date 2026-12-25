@@ -21,10 +21,10 @@ public class CrosswordBattleFinishNetTask : NetWorkTaskBase
 
 	public List<int> AchievementIds => m_achievementIds;
 
-	public CrosswordBattleFinishNetTask(int _1, BattleRecord _1)
+	public CrosswordBattleFinishNetTask(int p1, BattleRecord p2)
 	{
-		m_levelId = _1;
-		m_record = _1;
+		m_levelId = p1;
+		m_record = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -44,14 +44,14 @@ public class CrosswordBattleFinishNetTask : NetWorkTaskBase
 		m_playerContext.EventOnCrosswordBattleFinishAck -= OnBattleFinishAck;
 	}
 
-	private void OnBattleFinishAck(int _1, int _1, List<int> _1)
+	private void OnBattleFinishAck(int p1, int p2, List<int> p3)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);
 		}
-		m_achievementIds.AddRange(_1);
+		m_achievementIds.AddRange(p3);
 		m_achievementRewardRewards.Clear();
 		foreach (int achievementId in m_achievementIds)
 		{

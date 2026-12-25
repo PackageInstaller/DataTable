@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompAppointBase : IGamePlayerComp, IGamePlayerAppointBase
 {
-	void _0024WgD(GameFunctionType _1, int _1, int _1);
+	void _0024YhD(GameFunctionType p1, int p2, int p3);
 
-	void _0024xgD();
+	void _0024zhD();
 }

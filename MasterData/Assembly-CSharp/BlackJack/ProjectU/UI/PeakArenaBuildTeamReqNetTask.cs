@@ -15,13 +15,13 @@ public class PeakArenaBuildTeamReqNetTask : PeakArenaNetTaskBase<PeakArenaBuildT
 
 	private BattleType m_battleType;
 
-	public PeakArenaBuildTeamReqNetTask(List<int> _1, List<int> _1, List<int> _1, List<int> _1, BattleType _1 = BattleType.BattleType_PeakArena)
+	public PeakArenaBuildTeamReqNetTask(List<int> p1, List<int> p2, List<int> p3, List<int> p4, BattleType p5 = BattleType.BattleType_PeakArena)
 	{
-		m_selectSelfHeros = _1;
-		m_selectMercenarys = _1;
-		m_selectSelfHerosForSpareTeam = _1;
-		m_selectReInforceIds = _1;
-		m_battleType = _1;
+		m_selectSelfHeros = p1;
+		m_selectMercenarys = p2;
+		m_selectSelfHerosForSpareTeam = p3;
+		m_selectReInforceIds = p4;
+		m_battleType = p5;
 	}
 
 	protected override bool StartNetWorking()
@@ -41,9 +41,9 @@ public class PeakArenaBuildTeamReqNetTask : PeakArenaNetTaskBase<PeakArenaBuildT
 		m_playerContext.EventOnPeakArenaBoxSelectNtf -= OnReqBuildTeamAck;
 	}
 
-	private void OnReqBuildTeamAck(int _1)
+	private void OnReqBuildTeamAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

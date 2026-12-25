@@ -123,7 +123,43 @@
     "ShowCharacter": true,
     "EffectCareer": "CareerType_All",
     "SceneNameStrKey": "ST:271522",
-    "AssistDescStrKey": "ST:273863"
+    "AssistDescStrKey": "ST:273961"
+  },
+  {
+    "ID": 104,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BattleAsssit_100.png@BattleAsssit_100",
+    "AssistType": "BattleAssistType_PlayerAssist",
+    "EyeCharacter": 100203400,
+    "AssistActiveCondGroup": 50,
+    "AssistEffect": [
+      {
+        "BuffId": 745000990,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "ShowCharacter": true,
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:273693",
+    "AssistDescStrKey": "ST:273694"
+  },
+  {
+    "ID": 105,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BattleAsssit_101.png@BattleAsssit_101",
+    "AssistType": "BattleAssistType_PlayerAssist",
+    "EyeCharacter": 100203600,
+    "AssistActiveCondGroup": 15,
+    "AssistEffect": [
+      {
+        "BuffId": 745001000,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "ShowCharacter": true,
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:273896",
+    "AssistDescStrKey": "ST:276382"
   },
   {
     "ID": 109,
@@ -1257,30 +1293,6 @@
     "AssistEffect": [
       {
         "BuffId": 755001380
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:94132"
-  },
-  {
-    "ID": 7139,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
-    "AssistType": "BattleAssistType_MountainAssist",
-    "AssistEffect": [
-      {
-        "BuffId": 755001390
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:94132"
-  },
-  {
-    "ID": 7140,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
-    "AssistType": "BattleAssistType_MountainAssist",
-    "AssistEffect": [
-      {
-        "BuffId": 755001400
       }
     ],
     "EffectCareer": "CareerType_All",

@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Scene;
 
 public class NotAssignmentValueException : Exception
 {
-	public NotAssignmentValueException(string _1)
-		: base(_1)
+	public NotAssignmentValueException(string p1)
+		: base(p1)
 	{
 	}
 }

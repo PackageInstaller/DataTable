@@ -27,29 +27,29 @@ public class FillColorPaintColorBtnUI : UIControllerBase
 		m_colorBtn = GetComponent<ButtonEx>();
 	}
 
-	public void SetColor(int _1)
+	public void SetColor(int p1)
 	{
-		m_colorConfigId = _1;
-		ConfigDataDunHuangMuralColorInfo configDataDunHuangMuralColorInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralColorInfo(_1);
+		m_colorConfigId = p1;
+		ConfigDataDunHuangMuralColorInfo configDataDunHuangMuralColorInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralColorInfo(p1);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataDunHuangMuralColorInfo.UnlockItem);
 		UIUtility.SetItemIcon(m_iconImage, configDataItemInfo.ID, configDataItemInfo.ItemType);
-		m_isUnlock = GameStaticVar.gamePlayer._0024KQD(_1);
+		m_isUnlock = GameStaticVar.gamePlayer._0024MRD(p1);
 		if (!m_isUnlock)
 		{
 			SetLock();
 		}
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
 		if (m_colorConfigId != 0 && m_isUnlock)
 		{
-			m_mainUIState.SetToUIStateExtra(_1 ? "Selected" : "UnSelected", true, false);
+			m_mainUIState.SetToUIStateExtra(p1 ? "Selected" : "UnSelected", p2: true, p3: false);
 		}
 	}
 
 	public void SetLock()
 	{
-		m_mainUIState.SetToUIStateExtra("Lock", true, false);
+		m_mainUIState.SetToUIStateExtra("Lock", p2: true, p3: false);
 	}
 }

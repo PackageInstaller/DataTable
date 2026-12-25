@@ -20,19 +20,19 @@ public class SBBeasPlateSlotUI : UIControllerBase
 	[AutoBind("./NumGroup/NumText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_levelText;
 
-	public void RefreshUI(SBSectHuanShouCrystalInstance _1)
+	public void RefreshUI(SBSectHuanShouCrystalInstance p1)
 	{
-		m_crystalInstance = _1;
+		m_crystalInstance = p1;
 		if (m_crystalInstance == null)
 		{
-			m_mainUIState.SetToUIStateExtra("None", true);
-			m_iconImage.SetActiveSafely(_1: false);
+			m_mainUIState.SetToUIStateExtra("None", p2: true);
+			m_iconImage.SetActiveSafely(p2: false);
 			return;
 		}
-		m_mainUIState.SetToUIStateExtra("Show", true);
-		m_iconImage.SetActiveSafely(_1: true);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_crystalInstance._0024Fme().ID);
+		m_mainUIState.SetToUIStateExtra("Show", p2: true);
+		m_iconImage.SetActiveSafely(p2: true);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_crystalInstance._0024Une().ID);
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_levelText.text = _1._0024Gme().ToString();
+		m_levelText.text = p1._0024Vne().ToString();
 	}
 }

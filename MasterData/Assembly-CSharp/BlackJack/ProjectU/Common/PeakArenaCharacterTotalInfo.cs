@@ -7,14 +7,14 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaCharacterTotalInfo
 {
 	[CompilerGenerated]
-	private int _0024jnA;
+	private int _0024cNA;
 
 	public Dictionary<PACharStatisticTotalSaveType, int> EliteStatisticDatas = new Dictionary<PACharStatisticTotalSaveType, int>();
 
 	public Dictionary<int, int> EliteTaskRewards = new Dictionary<int, int>();
 
 	[CompilerGenerated]
-	private int _0024JnA;
+	private int _0024CNA;
 
 	public int UnlockBloodTitleId;
 
@@ -23,12 +23,12 @@ public class PeakArenaCharacterTotalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jnA;
+			return _0024cNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jnA = value;
+			_0024cNA = value;
 		}
 	}
 
@@ -37,22 +37,22 @@ public class PeakArenaCharacterTotalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JnA;
+			return _0024CNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JnA = value;
+			_0024CNA = value;
 		}
 	}
 
-	public PeakArenaCharCategoryType _0024akb()
+	public PeakArenaCharCategoryType _0024gKb()
 	{
 		return ConfigDataLoader.Instance.GetPeakArenaCharCategory(CharId);
 	}
 
-	public int _0024Akb(PeakArenaCharEliteTaskType _1)
+	public int _0024GKb(PeakArenaCharEliteTaskType p1)
 	{
-		return PeakArenaBattleHelper._0024Hkb(_0024akb(), _1, EliteStatisticDatas);
+		return PeakArenaBattleHelper._0024NKb(_0024gKb(), p1, EliteStatisticDatas);
 	}
 }

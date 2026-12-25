@@ -9,19 +9,19 @@ public class SweepInstanceSoulAbyssNew : SweepInstanceBase
 {
 	private int m_roundId;
 
-	public SweepInstanceSoulAbyssNew(int _1, ItemGetApproachData _1)
-		: base(_1)
+	public SweepInstanceSoulAbyssNew(int p1, ItemGetApproachData p2)
+		: base(p2)
 	{
-		m_roundId = _1;
+		m_roundId = p1;
 	}
 
-	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
+	protected override void SendSingleSweepNetTask(BattleResultDataCollection p1, Action<int> p2)
 	{
-		if (!GameStaticVar.gamePlayer._0024GgD(m_roundId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024IhD(m_roundId, out var p3))
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(_2);
+				p2(p3);
 			}
 			return;
 		}
@@ -30,24 +30,24 @@ public class SweepInstanceSoulAbyssNew : SweepInstanceBase
 		{
 			if (abyssChallengeNewHardSweepNetTask.Result == 0)
 			{
-				_1.CollectFromTaskAfterReceive(netTask);
+				p1.CollectFromTaskAfterReceive(netTask);
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(abyssChallengeNewHardSweepNetTask.Result);
+				p2(abyssChallengeNewHardSweepNetTask.Result);
 			}
 		});
 	}
 
-	public override int GetTotalEnergyNeeded(int _1)
+	public override int GetTotalEnergyNeeded(int p1)
 	{
-		int num = GameStaticVar.gamePlayer._0024HgD();
-		return ConfigDataLoader.Instance.GetConfigDataAbysslChallengeSweepInfo(num).SweepEnergy * _1;
+		int p2 = GameStaticVar.gamePlayer._0024JhD();
+		return ConfigDataLoader.Instance.GetConfigDataAbysslChallengeSweepInfo(p2).SweepEnergy * p1;
 	}
 
 	protected override int GetSweepDailyLimitLeft()
 	{
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024EhD();
 		return Math.Max(0, ConfigDataAbysslChallengeExtInfo.Default.NewHardSweepNum - abyssChallengeRoundInfo.WeekSweepTimes);
 	}
 }

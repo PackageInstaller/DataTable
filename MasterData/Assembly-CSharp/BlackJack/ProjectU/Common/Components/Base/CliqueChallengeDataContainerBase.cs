@@ -9,124 +9,124 @@ public class CliqueChallengeDataContainerBase : ICliqueChallengeDataContainerBas
 {
 	protected CliqueChallengeDataSectionBase m_dsBase;
 
-	public virtual void _0024yVe(CliqueChallengeDataSectionBase _1)
+	public virtual void _0024nxe(CliqueChallengeDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public CliqueChallenge _0024TVe()
+	public CliqueChallenge _0024Ixe()
 	{
 		return m_dsBase.m_info;
 	}
 
-	public CliqueChallengeSparringMatchInfo _0024uVe(int _1, bool _1)
+	public CliqueChallengeSparringMatchInfo _0024jxe(int p1, bool p2)
 	{
 		CliqueChallengeSparringMatchInfo value = null;
-		if (m_dsBase.m_sparringMatchInfos.TryGetValue(_1, out value))
+		if (m_dsBase.m_sparringMatchInfos.TryGetValue(p1, out value))
 		{
 			return value;
 		}
-		if (_1)
+		if (p2)
 		{
 			value = new CliqueChallengeSparringMatchInfo();
-			m_dsBase.m_sparringMatchInfos.set_Item(_1, value);
-			m_dsBase._0024uGd();
+			m_dsBase.m_sparringMatchInfos.set_Item(p1, value);
+			m_dsBase._0024wHd();
 		}
 		return value;
 	}
 
-	public void _0024UVe(int _1, int _1, int _1)
+	public void _0024Jxe(int p1, int p2, int p3)
 	{
-		if (_1 <= 0 || _1 <= 0)
+		if (p2 <= 0 || p3 <= 0)
 		{
 			return;
 		}
-		CliqueChallengeSparringMatchInfo cliqueChallengeSparringMatchInfo = _0024uVe(_1, _1: false);
+		CliqueChallengeSparringMatchInfo cliqueChallengeSparringMatchInfo = _0024jxe(p1, p2: false);
 		if (cliqueChallengeSparringMatchInfo != null)
 		{
 			int value = 0;
-			if (!cliqueChallengeSparringMatchInfo.RacingFastPassInfo.TryGetValue(_1, out value) || _1 < value)
+			if (!cliqueChallengeSparringMatchInfo.RacingFastPassInfo.TryGetValue(p2, out value) || p3 < value)
 			{
-				cliqueChallengeSparringMatchInfo.RacingFastPassInfo.set_Item(_1, _1);
-				m_dsBase._0024uGd();
+				cliqueChallengeSparringMatchInfo.RacingFastPassInfo.set_Item(p2, p3);
+				m_dsBase._0024wHd();
 			}
 		}
 	}
 
-	public void _0024vVe(int _1, IEnumerable<int> _1, DateTime _1)
+	public void _0024kxe(int p1, IEnumerable<int> p2, DateTime p3)
 	{
-		CliqueChallengeSparringMatchInfo cliqueChallengeSparringMatchInfo = _0024uVe(_1, _1: false);
+		CliqueChallengeSparringMatchInfo cliqueChallengeSparringMatchInfo = _0024jxe(p1, p2: false);
 		if (cliqueChallengeSparringMatchInfo == null || cliqueChallengeSparringMatchInfo.IsRacingPass())
 		{
 			return;
 		}
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			if (!cliqueChallengeSparringMatchInfo.RacingFastPassInfo.ContainsKey(item))
 			{
 				return;
 			}
 		}
-		cliqueChallengeSparringMatchInfo.RacingPassTime = _1;
-		m_dsBase._0024uGd();
+		cliqueChallengeSparringMatchInfo.RacingPassTime = p3;
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024VVe(int _1, int _1)
+	public void _0024Kxe(int p1, int p2)
 	{
-		CliqueChallengeSparringMatchInfo cliqueChallengeSparringMatchInfo = _0024uVe(_1, _1: false);
-		if (cliqueChallengeSparringMatchInfo != null && cliqueChallengeSparringMatchInfo.RacingRewardIndex <= _1)
+		CliqueChallengeSparringMatchInfo cliqueChallengeSparringMatchInfo = _0024jxe(p1, p2: false);
+		if (cliqueChallengeSparringMatchInfo != null && cliqueChallengeSparringMatchInfo.RacingRewardIndex <= p2)
 		{
-			cliqueChallengeSparringMatchInfo.RacingRewardIndex = _1;
-			m_dsBase._0024uGd();
+			cliqueChallengeSparringMatchInfo.RacingRewardIndex = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public CliqueChallengeSMatchChallengeInfo _0024wVe(int _1, bool _1)
+	public CliqueChallengeSMatchChallengeInfo _0024lxe(int p1, bool p2)
 	{
 		CliqueChallengeSMatchChallengeInfo value = null;
-		if (m_dsBase.m_challengeSMatchInfos.TryGetValue(_1, out value))
+		if (m_dsBase.m_challengeSMatchInfos.TryGetValue(p1, out value))
 		{
 			return value;
 		}
-		if (_1)
+		if (p2)
 		{
 			value = new CliqueChallengeSMatchChallengeInfo();
-			m_dsBase.m_challengeSMatchInfos.set_Item(_1, value);
-			m_dsBase._0024uGd();
+			m_dsBase.m_challengeSMatchInfos.set_Item(p1, value);
+			m_dsBase._0024wHd();
 		}
 		return value;
 	}
 
-	public void _0024WVe(int _1, int _1, int _1)
+	public void _0024Lxe(int p1, int p2, int p3)
 	{
-		CliqueChallengeSMatchChallengeInfo cliqueChallengeSMatchChallengeInfo = _0024wVe(_1, _1: false);
-		if (cliqueChallengeSMatchChallengeInfo != null && (!cliqueChallengeSMatchChallengeInfo.ChallengeRewards.ContainsKey(_1) || cliqueChallengeSMatchChallengeInfo.ChallengeRewards.get_Item(_1) <= _1))
+		CliqueChallengeSMatchChallengeInfo cliqueChallengeSMatchChallengeInfo = _0024lxe(p1, p2: false);
+		if (cliqueChallengeSMatchChallengeInfo != null && (!cliqueChallengeSMatchChallengeInfo.ChallengeRewards.ContainsKey(p2) || cliqueChallengeSMatchChallengeInfo.ChallengeRewards.get_Item(p2) <= p3))
 		{
-			cliqueChallengeSMatchChallengeInfo.ChallengeRewards.set_Item(_1, _1);
-			m_dsBase._0024uGd();
+			cliqueChallengeSMatchChallengeInfo.ChallengeRewards.set_Item(p2, p3);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public DateTime _0024xVe(CliqueChallengeCliqueType _1, DateTime _1, int _1, int _1)
+	public DateTime _0024mxe(CliqueChallengeCliqueType p1, DateTime p2, int p3, int p4)
 	{
-		CliqueChallengeCollectLimitOpenInfo cliqueChallengeCollectLimitOpenInfo = _0024XVe(_1);
-		if (cliqueChallengeCollectLimitOpenInfo == null || cliqueChallengeCollectLimitOpenInfo.EndDate <= _1)
+		CliqueChallengeCollectLimitOpenInfo cliqueChallengeCollectLimitOpenInfo = _0024Mxe(p1);
+		if (cliqueChallengeCollectLimitOpenInfo == null || cliqueChallengeCollectLimitOpenInfo.EndDate <= p2)
 		{
-			cliqueChallengeCollectLimitOpenInfo = new CliqueChallengeCollectLimitOpenInfo(_1, _1, _1.AddHours(_1), _1);
+			cliqueChallengeCollectLimitOpenInfo = new CliqueChallengeCollectLimitOpenInfo(p1, p2, p2.AddHours(p3), p4);
 			m_dsBase.CollectLimitOpenInfos.set_Item(cliqueChallengeCollectLimitOpenInfo.CliqueType, cliqueChallengeCollectLimitOpenInfo);
 		}
 		else
 		{
-			cliqueChallengeCollectLimitOpenInfo.EndDate = cliqueChallengeCollectLimitOpenInfo.EndDate.AddHours(_1);
-			cliqueChallengeCollectLimitOpenInfo.Source = _1;
+			cliqueChallengeCollectLimitOpenInfo.EndDate = cliqueChallengeCollectLimitOpenInfo.EndDate.AddHours(p3);
+			cliqueChallengeCollectLimitOpenInfo.Source = p4;
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 		return cliqueChallengeCollectLimitOpenInfo.EndDate;
 	}
 
-	public CliqueChallengeCollectLimitOpenInfo _0024XVe(CliqueChallengeCliqueType _1)
+	public CliqueChallengeCollectLimitOpenInfo _0024Mxe(CliqueChallengeCliqueType p1)
 	{
-		if (!m_dsBase.CollectLimitOpenInfos.TryGetValue(_1, out var value))
+		if (!m_dsBase.CollectLimitOpenInfos.TryGetValue(p1, out var value))
 		{
 			return null;
 		}

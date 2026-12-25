@@ -13,11 +13,11 @@ public class SubmitChasmItemNetwork : NetWorkTaskBase
 
 	public List<BagItem> RewardItems { get; private set; }
 
-	public SubmitChasmItemNetwork(int _1, int _1)
-		: base(10f, true, false)
+	public SubmitChasmItemNetwork(int p1, int p2)
+		: base(10f, p2: true, p3: false)
 	{
-		m_chasmId = _1;
-		m_submitItemCount = _1;
+		m_chasmId = p1;
+		m_submitItemCount = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -48,10 +48,10 @@ public class SubmitChasmItemNetwork : NetWorkTaskBase
 		return flag | projectUPlayerContext.SendSubmitChasmItemReq(m_chasmId, m_submitItemCount);
 	}
 
-	private void OnSubmitChasmItemAck(int _1, List<BagItem> _1)
+	private void OnSubmitChasmItemAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		RewardItems = _1;
+		Result = p1;
+		RewardItems = p2;
 		OnTransactionComplete();
 	}
 }

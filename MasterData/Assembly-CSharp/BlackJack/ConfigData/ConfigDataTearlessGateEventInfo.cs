@@ -369,7 +369,7 @@ public sealed class ConfigDataTearlessGateEventInfo : IMessage<ConfigDataTearles
 		}
 	}
 
-	public string CondTip => ConfigDataUtils._0024MGb(CondTipStrKey);
+	public string CondTip => ConfigDataUtils._0024Shb(CondTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateEventInfo()
@@ -377,31 +377,31 @@ public sealed class ConfigDataTearlessGateEventInfo : IMessage<ConfigDataTearles
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateEventInfo(ConfigDataTearlessGateEventInfo _1)
+	public ConfigDataTearlessGateEventInfo(ConfigDataTearlessGateEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		EventType_ = _1.EventType_;
-		Param1_ = _1.Param1_;
-		Param2_ = _1.Param2_;
-		Param3_ = _1.Param3_;
-		SourceType_ = _1.SourceType_;
-		IsAutoComplete_ = _1.IsAutoComplete_;
-		NextEventId_ = _1.NextEventId_;
-		ArrangeInfoList_ = _1.ArrangeInfoList_.Clone();
-		PlaceCondInfoList_ = _1.PlaceCondInfoList_.Clone();
-		CompleteCondInfoList_ = _1.CompleteCondInfoList_.Clone();
-		PreDialogId_ = _1.PreDialogId_;
-		PostDialogId_ = _1.PostDialogId_;
-		IsDefaultReveal_ = _1.IsDefaultReveal_;
-		EventIcon_ = _1.EventIcon_;
-		EventImage_ = _1.EventImage_;
-		EventState_ = _1.EventState_;
-		EventIconScale_ = _1.EventIconScale_;
-		IsKeyMonster_ = _1.IsKeyMonster_;
-		CondTipStrKey_ = _1.CondTipStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		EventType_ = p1.EventType_;
+		Param1_ = p1.Param1_;
+		Param2_ = p1.Param2_;
+		Param3_ = p1.Param3_;
+		SourceType_ = p1.SourceType_;
+		IsAutoComplete_ = p1.IsAutoComplete_;
+		NextEventId_ = p1.NextEventId_;
+		ArrangeInfoList_ = p1.ArrangeInfoList_.Clone();
+		PlaceCondInfoList_ = p1.PlaceCondInfoList_.Clone();
+		CompleteCondInfoList_ = p1.CompleteCondInfoList_.Clone();
+		PreDialogId_ = p1.PreDialogId_;
+		PostDialogId_ = p1.PostDialogId_;
+		IsDefaultReveal_ = p1.IsDefaultReveal_;
+		EventIcon_ = p1.EventIcon_;
+		EventImage_ = p1.EventImage_;
+		EventState_ = p1.EventState_;
+		EventIconScale_ = p1.EventIconScale_;
+		IsKeyMonster_ = p1.IsKeyMonster_;
+		CondTipStrKey_ = p1.CondTipStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -411,107 +411,107 @@ public sealed class ConfigDataTearlessGateEventInfo : IMessage<ConfigDataTearles
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateEventInfo);
+		return Equals(p1 as ConfigDataTearlessGateEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateEventInfo _1)
+	public bool Equals(ConfigDataTearlessGateEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (EventType != _1.EventType)
+		if (EventType != p1.EventType)
 		{
 			return false;
 		}
-		if (Param1 != _1.Param1)
+		if (Param1 != p1.Param1)
 		{
 			return false;
 		}
-		if (Param2 != _1.Param2)
+		if (Param2 != p1.Param2)
 		{
 			return false;
 		}
-		if (Param3 != _1.Param3)
+		if (Param3 != p1.Param3)
 		{
 			return false;
 		}
-		if (SourceType != _1.SourceType)
+		if (SourceType != p1.SourceType)
 		{
 			return false;
 		}
-		if (IsAutoComplete != _1.IsAutoComplete)
+		if (IsAutoComplete != p1.IsAutoComplete)
 		{
 			return false;
 		}
-		if (NextEventId != _1.NextEventId)
+		if (NextEventId != p1.NextEventId)
 		{
 			return false;
 		}
-		if (!ArrangeInfoList_.Equals(_1.ArrangeInfoList_))
+		if (!ArrangeInfoList_.Equals(p1.ArrangeInfoList_))
 		{
 			return false;
 		}
-		if (!PlaceCondInfoList_.Equals(_1.PlaceCondInfoList_))
+		if (!PlaceCondInfoList_.Equals(p1.PlaceCondInfoList_))
 		{
 			return false;
 		}
-		if (!CompleteCondInfoList_.Equals(_1.CompleteCondInfoList_))
+		if (!CompleteCondInfoList_.Equals(p1.CompleteCondInfoList_))
 		{
 			return false;
 		}
-		if (PreDialogId != _1.PreDialogId)
+		if (PreDialogId != p1.PreDialogId)
 		{
 			return false;
 		}
-		if (PostDialogId != _1.PostDialogId)
+		if (PostDialogId != p1.PostDialogId)
 		{
 			return false;
 		}
-		if (IsDefaultReveal != _1.IsDefaultReveal)
+		if (IsDefaultReveal != p1.IsDefaultReveal)
 		{
 			return false;
 		}
-		if (EventIcon != _1.EventIcon)
+		if (EventIcon != p1.EventIcon)
 		{
 			return false;
 		}
-		if (EventImage != _1.EventImage)
+		if (EventImage != p1.EventImage)
 		{
 			return false;
 		}
-		if (EventState != _1.EventState)
+		if (EventState != p1.EventState)
 		{
 			return false;
 		}
-		if (EventIconScale != _1.EventIconScale)
+		if (EventIconScale != p1.EventIconScale)
 		{
 			return false;
 		}
-		if (IsKeyMonster != _1.IsKeyMonster)
+		if (IsKeyMonster != p1.IsKeyMonster)
 		{
 			return false;
 		}
-		if (CondTipStrKey != _1.CondTipStrKey)
+		if (CondTipStrKey != p1.CondTipStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -607,104 +607,104 @@ public sealed class ConfigDataTearlessGateEventInfo : IMessage<ConfigDataTearles
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (EventType != TearlessGateEventType.TearlessGateEventType_Invalid)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)EventType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)EventType);
 		}
 		if (Param1 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Param1);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Param1);
 		}
 		if (Param2 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Param2);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Param2);
 		}
 		if (Param3 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Param3);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Param3);
 		}
 		if (SourceType != TearlessGateEventSourceType.TearlessGateEventSourceType_None)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)SourceType);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)SourceType);
 		}
 		if (IsAutoComplete)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(IsAutoComplete);
+			p1.WriteRawTag(72);
+			p1.WriteBool(IsAutoComplete);
 		}
 		if (NextEventId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(NextEventId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(NextEventId);
 		}
-		ArrangeInfoList_.WriteTo(_1, _repeated_ArrangeInfoList_codec);
-		PlaceCondInfoList_.WriteTo(_1, _repeated_PlaceCondInfoList_codec);
-		CompleteCondInfoList_.WriteTo(_1, _repeated_CompleteCondInfoList_codec);
+		ArrangeInfoList_.WriteTo(p1, _repeated_ArrangeInfoList_codec);
+		PlaceCondInfoList_.WriteTo(p1, _repeated_PlaceCondInfoList_codec);
+		CompleteCondInfoList_.WriteTo(p1, _repeated_CompleteCondInfoList_codec);
 		if (PreDialogId != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(PreDialogId);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(PreDialogId);
 		}
 		if (PostDialogId != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(PostDialogId);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(PostDialogId);
 		}
 		if (IsDefaultReveal)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteBool(IsDefaultReveal);
+			p1.WriteRawTag(128, 1);
+			p1.WriteBool(IsDefaultReveal);
 		}
 		if (EventIcon.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(EventIcon);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(EventIcon);
 		}
 		if (EventImage.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(EventImage);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(EventImage);
 		}
 		if (EventState.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(EventState);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(EventState);
 		}
 		if (EventIconScale != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(EventIconScale);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(EventIconScale);
 		}
 		if (IsKeyMonster)
 		{
-			_1.WriteRawTag(168, 1);
-			_1.WriteBool(IsKeyMonster);
+			p1.WriteRawTag(168, 1);
+			p1.WriteBool(IsKeyMonster);
 		}
 		if (CondTipStrKey.Length != 0)
 		{
-			_1.WriteRawTag(178, 1);
-			_1.WriteString(CondTipStrKey);
+			p1.WriteRawTag(178, 1);
+			p1.WriteString(CondTipStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -795,52 +795,52 @@ public sealed class ConfigDataTearlessGateEventInfo : IMessage<ConfigDataTearles
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateEventInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.EventType != TearlessGateEventType.TearlessGateEventType_Invalid)
+		if (p1.EventType != TearlessGateEventType.TearlessGateEventType_Invalid)
 		{
-			EventType = _1.EventType;
+			EventType = p1.EventType;
 		}
-		if (_1.Param1 != 0)
+		if (p1.Param1 != 0)
 		{
-			Param1 = _1.Param1;
+			Param1 = p1.Param1;
 		}
-		if (_1.Param2 != 0)
+		if (p1.Param2 != 0)
 		{
-			Param2 = _1.Param2;
+			Param2 = p1.Param2;
 		}
-		if (_1.Param3 != 0)
+		if (p1.Param3 != 0)
 		{
-			Param3 = _1.Param3;
+			Param3 = p1.Param3;
 		}
-		if (_1.SourceType != TearlessGateEventSourceType.TearlessGateEventSourceType_None)
+		if (p1.SourceType != TearlessGateEventSourceType.TearlessGateEventSourceType_None)
 		{
-			SourceType = _1.SourceType;
+			SourceType = p1.SourceType;
 		}
-		if (_1.IsAutoComplete)
+		if (p1.IsAutoComplete)
 		{
-			IsAutoComplete = _1.IsAutoComplete;
+			IsAutoComplete = p1.IsAutoComplete;
 		}
-		if (_1.NextEventId != 0)
+		if (p1.NextEventId != 0)
 		{
-			NextEventId = _1.NextEventId;
+			NextEventId = p1.NextEventId;
 		}
 		if (ArrangeInfoList_ == CommonFields.DefaultArrangeInfos)
 		{
 			ArrangeInfoList_ = CommonFields.TempArrangeInfos;
-			ArrangeInfoList_.Add(_1.ArrangeInfoList_);
+			ArrangeInfoList_.Add(p1.ArrangeInfoList_);
 			if (ArrangeInfoList_.Count != 0)
 			{
 				CommonFields.TempArrangeInfos = new RepeatedField<ArrangeInfo>();
@@ -852,12 +852,12 @@ public sealed class ConfigDataTearlessGateEventInfo : IMessage<ConfigDataTearles
 		}
 		else
 		{
-			ArrangeInfoList_.Add(_1.ArrangeInfoList_);
+			ArrangeInfoList_.Add(p1.ArrangeInfoList_);
 		}
 		if (PlaceCondInfoList_ == CommonFields.DefaultTearlessGateCondInfos)
 		{
 			PlaceCondInfoList_ = CommonFields.TempTearlessGateCondInfos;
-			PlaceCondInfoList_.Add(_1.PlaceCondInfoList_);
+			PlaceCondInfoList_.Add(p1.PlaceCondInfoList_);
 			if (PlaceCondInfoList_.Count != 0)
 			{
 				CommonFields.TempTearlessGateCondInfos = new RepeatedField<TearlessGateCondInfo>();
@@ -869,12 +869,12 @@ public sealed class ConfigDataTearlessGateEventInfo : IMessage<ConfigDataTearles
 		}
 		else
 		{
-			PlaceCondInfoList_.Add(_1.PlaceCondInfoList_);
+			PlaceCondInfoList_.Add(p1.PlaceCondInfoList_);
 		}
 		if (CompleteCondInfoList_ == CommonFields.DefaultTearlessGateCondInfos)
 		{
 			CompleteCondInfoList_ = CommonFields.TempTearlessGateCondInfos;
-			CompleteCondInfoList_.Add(_1.CompleteCondInfoList_);
+			CompleteCondInfoList_.Add(p1.CompleteCondInfoList_);
 			if (CompleteCondInfoList_.Count != 0)
 			{
 				CommonFields.TempTearlessGateCondInfos = new RepeatedField<TearlessGateCondInfo>();
@@ -886,90 +886,90 @@ public sealed class ConfigDataTearlessGateEventInfo : IMessage<ConfigDataTearles
 		}
 		else
 		{
-			CompleteCondInfoList_.Add(_1.CompleteCondInfoList_);
+			CompleteCondInfoList_.Add(p1.CompleteCondInfoList_);
 		}
-		if (_1.PreDialogId != 0)
+		if (p1.PreDialogId != 0)
 		{
-			PreDialogId = _1.PreDialogId;
+			PreDialogId = p1.PreDialogId;
 		}
-		if (_1.PostDialogId != 0)
+		if (p1.PostDialogId != 0)
 		{
-			PostDialogId = _1.PostDialogId;
+			PostDialogId = p1.PostDialogId;
 		}
-		if (_1.IsDefaultReveal)
+		if (p1.IsDefaultReveal)
 		{
-			IsDefaultReveal = _1.IsDefaultReveal;
+			IsDefaultReveal = p1.IsDefaultReveal;
 		}
-		if (_1.EventIcon.Length != 0)
+		if (p1.EventIcon.Length != 0)
 		{
-			EventIcon = _1.EventIcon;
+			EventIcon = p1.EventIcon;
 		}
-		if (_1.EventImage.Length != 0)
+		if (p1.EventImage.Length != 0)
 		{
-			EventImage = _1.EventImage;
+			EventImage = p1.EventImage;
 		}
-		if (_1.EventState.Length != 0)
+		if (p1.EventState.Length != 0)
 		{
-			EventState = _1.EventState;
+			EventState = p1.EventState;
 		}
-		if (_1.EventIconScale != 0)
+		if (p1.EventIconScale != 0)
 		{
-			EventIconScale = _1.EventIconScale;
+			EventIconScale = p1.EventIconScale;
 		}
-		if (_1.IsKeyMonster)
+		if (p1.IsKeyMonster)
 		{
-			IsKeyMonster = _1.IsKeyMonster;
+			IsKeyMonster = p1.IsKeyMonster;
 		}
-		if (_1.CondTipStrKey.Length != 0)
+		if (p1.CondTipStrKey.Length != 0)
 		{
-			CondTipStrKey = _1.CondTipStrKey;
+			CondTipStrKey = p1.CondTipStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				EventType_ = (TearlessGateEventType)_1.ReadEnum();
+				EventType_ = (TearlessGateEventType)p1.ReadEnum();
 				break;
 			case 40u:
-				Param1 = _1.ReadInt32();
+				Param1 = p1.ReadInt32();
 				break;
 			case 48u:
-				Param2 = _1.ReadInt32();
+				Param2 = p1.ReadInt32();
 				break;
 			case 56u:
-				Param3 = _1.ReadInt32();
+				Param3 = p1.ReadInt32();
 				break;
 			case 64u:
-				SourceType_ = (TearlessGateEventSourceType)_1.ReadEnum();
+				SourceType_ = (TearlessGateEventSourceType)p1.ReadEnum();
 				break;
 			case 72u:
-				IsAutoComplete = _1.ReadBool();
+				IsAutoComplete = p1.ReadBool();
 				break;
 			case 80u:
-				NextEventId = _1.ReadInt32();
+				NextEventId = p1.ReadInt32();
 				break;
 			case 90u:
 				if (ArrangeInfoList_ == CommonFields.DefaultArrangeInfos)
 				{
 					ArrangeInfoList_ = CommonFields.TempArrangeInfos;
-					ArrangeInfoList_.AddEntriesFrom(_1, _repeated_ArrangeInfoList_codec);
+					ArrangeInfoList_.AddEntriesFrom(p1, _repeated_ArrangeInfoList_codec);
 					if (ArrangeInfoList_.Count != 0)
 					{
 						CommonFields.TempArrangeInfos = new RepeatedField<ArrangeInfo>();
@@ -981,14 +981,14 @@ public sealed class ConfigDataTearlessGateEventInfo : IMessage<ConfigDataTearles
 				}
 				else
 				{
-					ArrangeInfoList_.AddEntriesFrom(_1, _repeated_ArrangeInfoList_codec);
+					ArrangeInfoList_.AddEntriesFrom(p1, _repeated_ArrangeInfoList_codec);
 				}
 				break;
 			case 98u:
 				if (PlaceCondInfoList_ == CommonFields.DefaultTearlessGateCondInfos)
 				{
 					PlaceCondInfoList_ = CommonFields.TempTearlessGateCondInfos;
-					PlaceCondInfoList_.AddEntriesFrom(_1, _repeated_PlaceCondInfoList_codec);
+					PlaceCondInfoList_.AddEntriesFrom(p1, _repeated_PlaceCondInfoList_codec);
 					if (PlaceCondInfoList_.Count != 0)
 					{
 						CommonFields.TempTearlessGateCondInfos = new RepeatedField<TearlessGateCondInfo>();
@@ -1000,14 +1000,14 @@ public sealed class ConfigDataTearlessGateEventInfo : IMessage<ConfigDataTearles
 				}
 				else
 				{
-					PlaceCondInfoList_.AddEntriesFrom(_1, _repeated_PlaceCondInfoList_codec);
+					PlaceCondInfoList_.AddEntriesFrom(p1, _repeated_PlaceCondInfoList_codec);
 				}
 				break;
 			case 106u:
 				if (CompleteCondInfoList_ == CommonFields.DefaultTearlessGateCondInfos)
 				{
 					CompleteCondInfoList_ = CommonFields.TempTearlessGateCondInfos;
-					CompleteCondInfoList_.AddEntriesFrom(_1, _repeated_CompleteCondInfoList_codec);
+					CompleteCondInfoList_.AddEntriesFrom(p1, _repeated_CompleteCondInfoList_codec);
 					if (CompleteCondInfoList_.Count != 0)
 					{
 						CommonFields.TempTearlessGateCondInfos = new RepeatedField<TearlessGateCondInfo>();
@@ -1019,35 +1019,35 @@ public sealed class ConfigDataTearlessGateEventInfo : IMessage<ConfigDataTearles
 				}
 				else
 				{
-					CompleteCondInfoList_.AddEntriesFrom(_1, _repeated_CompleteCondInfoList_codec);
+					CompleteCondInfoList_.AddEntriesFrom(p1, _repeated_CompleteCondInfoList_codec);
 				}
 				break;
 			case 112u:
-				PreDialogId = _1.ReadInt32();
+				PreDialogId = p1.ReadInt32();
 				break;
 			case 120u:
-				PostDialogId = _1.ReadInt32();
+				PostDialogId = p1.ReadInt32();
 				break;
 			case 128u:
-				IsDefaultReveal = _1.ReadBool();
+				IsDefaultReveal = p1.ReadBool();
 				break;
 			case 138u:
-				EventIcon = string.Intern(_1.ReadString());
+				EventIcon = string.Intern(p1.ReadString());
 				break;
 			case 146u:
-				EventImage = string.Intern(_1.ReadString());
+				EventImage = string.Intern(p1.ReadString());
 				break;
 			case 154u:
-				EventState = string.Intern(_1.ReadString());
+				EventState = string.Intern(p1.ReadString());
 				break;
 			case 160u:
-				EventIconScale = _1.ReadInt32();
+				EventIconScale = p1.ReadInt32();
 				break;
 			case 168u:
-				IsKeyMonster = _1.ReadBool();
+				IsKeyMonster = p1.ReadBool();
 				break;
 			case 178u:
-				CondTipStrKey = string.Intern(_1.ReadString());
+				CondTipStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

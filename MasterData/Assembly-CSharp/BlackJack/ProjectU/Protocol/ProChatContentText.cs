@@ -71,13 +71,13 @@ public sealed class ProChatContentText : IMessage<ProChatContentText>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProChatContentText(ProChatContentText _1)
+	public ProChatContentText(ProChatContentText p1)
 		: this()
 	{
-		Text_ = _1.Text_;
-		StringId_ = _1.StringId_;
-		FormatStrParamList_ = _1.FormatStrParamList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Text_ = p1.Text_;
+		StringId_ = p1.StringId_;
+		FormatStrParamList_ = p1.FormatStrParamList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProChatContentText : IMessage<ProChatContentText>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProChatContentText);
+		return Equals(p1 as ProChatContentText);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProChatContentText _1)
+	public bool Equals(ProChatContentText p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Text != _1.Text)
+		if (Text != p1.Text)
 		{
 			return false;
 		}
-		if (StringId != _1.StringId)
+		if (StringId != p1.StringId)
 		{
 			return false;
 		}
-		if (!FormatStrParamList_.Equals(_1.FormatStrParamList_))
+		if (!FormatStrParamList_.Equals(p1.FormatStrParamList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProChatContentText : IMessage<ProChatContentText>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Text.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(Text);
+			p1.WriteRawTag(10);
+			p1.WriteString(Text);
 		}
 		if (StringId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(StringId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(StringId);
 		}
-		FormatStrParamList_.WriteTo(_1, _repeated_FormatStrParamList_codec);
+		FormatStrParamList_.WriteTo(p1, _repeated_FormatStrParamList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProChatContentText : IMessage<ProChatContentText>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProChatContentText _1)
+	public void MergeFrom(ProChatContentText p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Text.Length != 0)
+			if (p1.Text.Length != 0)
 			{
-				Text = _1.Text;
+				Text = p1.Text;
 			}
-			if (_1.StringId != 0)
+			if (p1.StringId != 0)
 			{
-				StringId = _1.StringId;
+				StringId = p1.StringId;
 			}
-			FormatStrParamList_.Add(_1.FormatStrParamList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			FormatStrParamList_.Add(p1.FormatStrParamList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				Text = _1.ReadString();
+				Text = p1.ReadString();
 				break;
 			case 16u:
-				StringId = _1.ReadInt32();
+				StringId = p1.ReadInt32();
 				break;
 			case 26u:
-				FormatStrParamList_.AddEntriesFrom(_1, _repeated_FormatStrParamList_codec);
+				FormatStrParamList_.AddEntriesFrom(p1, _repeated_FormatStrParamList_codec);
 				break;
 			}
 		}

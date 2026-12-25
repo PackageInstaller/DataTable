@@ -37,17 +37,17 @@ public class PVPLobbyRoomPlayerUIController : UIControllerBase
 	[AutoBind("./LevelGroup/ValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_grade;
 
-	public void UpdateInfo(PVPLobbyRoomPlayerBaseInfo _1, bool _1)
+	public void UpdateInfo(PVPLobbyRoomPlayerBaseInfo p1, bool p2)
 	{
-		if (_1 != null && _1.BaseInfo != null)
+		if (p1 != null && p1.BaseInfo != null)
 		{
-			PlayerSimpleInfo baseInfo = _1.BaseInfo;
+			PlayerSimpleInfo baseInfo = p1.BaseInfo;
 			UIUtility.SetPlayerHeadIcon(baseInfo.HeadIcon, m_playerHeader, m_playerRarity, m_headerFrameDummy.transform);
 			m_playerLevel.SetTextSafely(baseInfo.Level);
 			UIUtility.SetPlayerNameplate(m_mingPaiDummy.transform, baseInfo.EquipTitle);
 			m_playerName.SetTextSafely(baseInfo.Name);
-			PeakArenaUtils.AttachGradeIcon(_1.Grade, m_gradeIconDummy.transform, _1: true);
-			ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(_1.Grade);
+			PeakArenaUtils.AttachGradeIcon(p1.Grade, m_gradeIconDummy.transform, p3: true);
+			ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(p1.Grade);
 			m_grade.SetTextSafely(configDataPeakArenaDanInfo?.Name ?? "— —");
 		}
 	}

@@ -17,13 +17,13 @@ public class CameraShakeClip : PlayableAsset, ITimelineClipAsset
 
 	public ClipCaps clipCaps => ClipCaps.Looping;
 
-	public override Playable CreatePlayable(PlayableGraph _1, GameObject _1)
+	public override Playable CreatePlayable(PlayableGraph p1, GameObject p2)
 	{
 		CameraShakeBehaviour cameraShakeBehaviour = new CameraShakeBehaviour();
 		cameraShakeBehaviour.m_desc = m_desc;
 		cameraShakeBehaviour.m_duration = 100f;
 		cameraShakeBehaviour.m_strength = m_strength;
 		cameraShakeBehaviour.m_vibrato = m_vibrato;
-		return ScriptPlayable<CameraShakeBehaviour>.Create(_1, cameraShakeBehaviour);
+		return ScriptPlayable<CameraShakeBehaviour>.Create(p1, cameraShakeBehaviour);
 	}
 }

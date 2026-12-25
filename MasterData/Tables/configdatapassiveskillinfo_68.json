@@ -1,226 +1,498 @@
 [
   {
-    "ID": 890000236,
+    "ID": 643112192,
+    "VersionTag": 48,
     "BufIds": [
-      743000990
+      763150461,
+      763150477,
+      763150470,
+      763150478
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_Assassin_1003.png@Skill_Assassin_1003",
-    "NameStrKey": "ST:35807",
-    "DescStrKey": "ST:164579",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_110.png@Gift_110",
+    "NameStrKey": "ST:226407",
+    "DescStrKey": "ST:229244",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 643112201,
+    "VersionTag": 48,
+    "BufIds": [
+      763150561
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_210.png@Gift_210",
+    "NameStrKey": "ST:222669",
+    "DescStrKey": "ST:224599",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 643112211,
+    "VersionTag": 48,
+    "BufIds": [
+      763150581,
+      763150582,
+      763150583,
+      763150602,
+      763150584,
+      763150585,
+      763150586,
+      763150587
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_067.png@Gift_067",
+    "NameStrKey": "ST:224450",
+    "DescStrKey": "ST:224667",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 643112301,
+    "BufIds": [
+      743150811
+    ],
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_201.png@Gift_201",
+    "NameStrKey": "ST:245384",
+    "DescStrKey": "ST:246030",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 643112302,
+    "BufIds": [
+      743150812
+    ],
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_218.png@Gift_218",
+    "NameStrKey": "ST:245982",
+    "DescStrKey": "ST:246543",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 643112303,
+    "BufIds": [
+      743150813,
+      743150814
+    ],
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_218.png@Gift_218",
+    "NameStrKey": "ST:245983",
+    "DescStrKey": "ST:246666",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 643112304,
+    "BufIds": [
+      741030011,
+      743150817,
+      743150819
+    ],
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_222.png@Gift_222",
+    "NameStrKey": "ST:245984",
+    "DescStrKey": "ST:246667",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 643112305,
+    "BufIds": [
+      743150812
+    ],
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_218.png@Gift_218",
+    "NameStrKey": "ST:246023",
+    "DescStrKey": "ST:246544",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 643112306,
+    "BufIds": [
+      743150821
+    ],
+    "SkillPointsCost": 1,
+    "BattlePower": 201,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_Fire_1011.png@Skill_Fire_1011",
+    "NameStrKey": "ST:245985",
+    "DescStrKey": "ST:246035",
     "SkillTypeDescStrKey": "ST:101060"
   },
   {
-    "ID": 890000240,
+    "ID": 643112311,
+    "VersionTag": 62,
     "BufIds": [
-      763206000,
-      763206001
+      763162251,
+      763150373
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_232.png@Gift_232",
-    "NameStrKey": "ST:266736",
-    "DescStrKey": "ST:268209",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_073.png@Gift_073",
+    "NameStrKey": "ST:100589",
+    "DescStrKey": "ST:248098",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000245,
+    "ID": 643112321,
     "BufIds": [
-      763206012,
-      763206013,
-      763206014,
-      899000005
+      742401004,
+      742401050,
+      743150875,
+      743150873,
+      743150863,
+      743150891,
+      743150892
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_233.png@Gift_233",
-    "NameStrKey": "ST:268076",
-    "DescStrKey": "ST:268210",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_301.png@Gift_301",
+    "NameStrKey": "ST:250381",
+    "DescStrKey": "ST:250787",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000250,
+    "ID": 643112322,
     "BufIds": [
-      763206004,
-      763206005
+      742401050,
+      743150893
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_232.png@Gift_232",
-    "NameStrKey": "ST:266736",
-    "DescStrKey": "ST:268209",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_301.png@Gift_301",
+    "NameStrKey": "ST:250381",
+    "DescStrKey": "ST:250643",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000255,
+    "ID": 643112323,
     "BufIds": [
-      763206029,
-      763206028,
-      899000005
+      742401004,
+      742401050,
+      743150875,
+      743150873,
+      743150863,
+      743150883
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_233.png@Gift_233",
-    "NameStrKey": "ST:268076",
-    "DescStrKey": "ST:268211",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_301.png@Gift_301",
+    "NameStrKey": "ST:250381",
+    "DescStrKey": "ST:250788",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000260,
+    "ID": 643112324,
     "BufIds": [
-      763206008,
-      763206009
+      700000113,
+      743136010,
+      763155622,
+      743150842,
+      743150843
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_232.png@Gift_232",
-    "NameStrKey": "ST:266736",
-    "DescStrKey": "ST:268209",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_218.png@Gift_218",
+    "NameStrKey": "ST:249392",
+    "DescStrKey": "ST:250789",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000265,
+    "ID": 643112331,
+    "VersionTag": 51,
     "BufIds": [
-      763206026,
-      763206027,
-      899000005
+      763152100,
+      763152122
     ],
-    "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_233.png@Gift_233",
-    "NameStrKey": "ST:268076",
-    "DescStrKey": "ST:268212",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_016.png@Gift_016",
+    "NameStrKey": "ST:231837",
+    "DescStrKey": "ST:272042",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000270,
+    "ID": 643112335,
     "BufIds": [
-      763206031,
-      763206035,
-      763205107
+      743150910,
+      743150911
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_235.png@Gift_235",
-    "NameStrKey": "ST:37677",
-    "DescStrKey": "ST:268213",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_105.png@Gift_105",
+    "NameStrKey": "ST:252098",
+    "DescStrKey": "ST:252574",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000280,
+    "ID": 643112341,
     "BufIds": [
-      763206031,
-      763206035,
-      763205107
+      743150915
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_235.png@Gift_235",
-    "NameStrKey": "ST:37677",
-    "DescStrKey": "ST:268214",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_307.png@Gift_307",
+    "NameStrKey": "ST:252099",
+    "DescStrKey": "ST:252575",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000290,
+    "ID": 643112342,
     "BufIds": [
-      743105000
+      743150916
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_102.png@Gift_102",
-    "NameStrKey": "ST:5103",
-    "DescStrKey": "ST:268215",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_307.png@Gift_307",
+    "NameStrKey": "ST:252100",
+    "DescStrKey": "ST:252576",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000300,
+    "ID": 643112343,
     "BufIds": [
-      743105000
+      743150917
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_102.png@Gift_102",
-    "NameStrKey": "ST:5103",
-    "DescStrKey": "ST:268215",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_075.png@Gift_075",
+    "NameStrKey": "ST:252101",
+    "DescStrKey": "ST:252577",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000305,
+    "ID": 643112344,
     "BufIds": [
-      743000010
+      743150918
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_Guard_1006.png@Skill_Guard_1006",
-    "NameStrKey": "ST:286",
-    "DescStrKey": "ST:268216",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_075.png@Gift_075",
+    "NameStrKey": "ST:252102",
+    "DescStrKey": "ST:252323",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 643112351,
+    "BufIds": [
+      743150932
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/EXSkill_I405000012.png@EXSkill_I405000012",
+    "NameStrKey": "ST:252270",
+    "DescStrKey": "ST:252324",
     "SkillTypeDescStrKey": "ST:101060"
   },
   {
-    "ID": 890000310,
+    "ID": 643112361,
     "BufIds": [
-      743105000
+      743150953
     ],
-    "BattlePower": 1,
-    "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_102.png@Gift_102",
-    "NameStrKey": "ST:5103",
-    "DescStrKey": "ST:268215",
+    "BattlePower": 100,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_305.png@Gift_305",
+    "NameStrKey": "ST:253873",
+    "DescStrKey": "ST:253886",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000315,
+    "ID": 643112362,
     "BufIds": [
-      743000050
+      743150953
     ],
-    "BattlePower": 1,
-    "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_Guard_1005.png@Skill_Guard_1005",
-    "NameStrKey": "ST:7818",
-    "DescStrKey": "ST:268217",
-    "SkillTypeDescStrKey": "ST:101060"
-  },
-  {
-    "ID": 890000320,
-    "BufIds": [
-      742203000
-    ],
-    "BattlePower": 1,
-    "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_217.png@Gift_217",
-    "NameStrKey": "ST:30337",
-    "DescStrKey": "ST:268218",
+    "BattlePower": 100,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_307.png@Gift_307",
+    "NameStrKey": "ST:253874",
+    "DescStrKey": "ST:253887",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000330,
+    "ID": 643112363,
     "BufIds": [
-      763206039,
-      763206038,
-      763205107
+      743150954
     ],
-    "BattlePower": 1,
-    "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_217.png@Gift_217",
-    "NameStrKey": "ST:30337",
-    "DescStrKey": "ST:267382",
+    "BattlePower": 1000,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/Gift_152.png@Gift_152",
+    "NameStrKey": "ST:195357",
+    "DescStrKey": "ST:253888",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000340,
+    "ID": 643112364,
     "BufIds": [
-      743108000
+      743150955
     ],
-    "BattlePower": 1,
-    "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_251.png@Gift_251",
-    "NameStrKey": "ST:12426",
-    "DescStrKey": "ST:268219",
+    "BattlePower": 100,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_106.png@Gift_106",
+    "NameStrKey": "ST:253875",
+    "DescStrKey": "ST:253889",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000345,
+    "ID": 643112365,
+    "BufIds": [
+      742130000
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_203.png@Gift_203",
+    "NameStrKey": "ST:258223",
+    "DescStrKey": "ST:258591",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 643112366,
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_050.png@Gift_050",
+    "NameStrKey": "ST:259762",
+    "DescStrKey": "ST:259786",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 643112367,
+    "BufIds": [
+      763162578
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_105.png@Gift_105",
+    "NameStrKey": "ST:259762",
+    "DescStrKey": "ST:262474",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 643112368,
+    "BufIds": [
+      743150953
+    ],
+    "BattlePower": 100,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_305.png@Gift_305",
+    "NameStrKey": "ST:150768",
+    "DescStrKey": "ST:270508",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 890000000,
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_104.png@Gift_104",
+    "NameStrKey": "ST:5095",
+    "DescStrKey": "ST:27901",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 890000010,
+    "BufIds": [
+      890000010
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_202.png@Gift_202",
+    "NameStrKey": "ST:4891",
+    "DescStrKey": "ST:266774",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 890000020,
+    "BufIds": [
+      742120000,
+      742120002
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_222.png@Gift_222",
+    "NameStrKey": "ST:4897",
+    "DescStrKey": "ST:268184",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 890000030,
+    "BufIds": [
+      742130000
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_203.png@Gift_203",
+    "NameStrKey": "ST:36246",
+    "DescStrKey": "ST:235026",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 890000040,
+    "BufIds": [
+      742202000
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_214.png@Gift_214",
+    "NameStrKey": "ST:8736",
+    "DescStrKey": "ST:268185",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 890000050,
+    "BufIds": [
+      763205150
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_214.png@Gift_214",
+    "NameStrKey": "ST:150785",
+    "DescStrKey": "ST:268186",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 890000060,
+    "BufIds": [
+      763205150,
+      899000001
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_214.png@Gift_214",
+    "NameStrKey": "ST:150785",
+    "DescStrKey": "ST:268298",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 890000070,
+    "BufIds": [
+      763205150,
+      899000003
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_214.png@Gift_214",
+    "NameStrKey": "ST:150785",
+    "DescStrKey": "ST:268299",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 890000080,
+    "BufIds": [
+      899000000
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_105.png@Gift_105",
+    "NameStrKey": "ST:235171",
+    "DescStrKey": "ST:268189",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 890000090,
+    "BufIds": [
+      743100000
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_242.png@Gift_242",
+    "NameStrKey": "ST:30029",
+    "DescStrKey": "ST:268190",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 890000095,
     "BufIds": [
       743001210
     ],
@@ -232,141 +504,130 @@
     "SkillTypeDescStrKey": "ST:101060"
   },
   {
-    "ID": 890000346,
+    "ID": 890000100,
     "BufIds": [
-      743001630
+      743100000
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_Guard_1030.png@Skill_Guard_1030",
-    "NameStrKey": "ST:18800",
-    "DescStrKey": "ST:128668",
-    "SkillTypeDescStrKey": "ST:101060"
-  },
-  {
-    "ID": 890000350,
-    "BufIds": [
-      743108000
-    ],
-    "BattlePower": 1,
-    "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_251.png@Gift_251",
-    "NameStrKey": "ST:12426",
-    "DescStrKey": "ST:268219",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_242.png@Gift_242",
+    "NameStrKey": "ST:30029",
+    "DescStrKey": "ST:268190",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000355,
+    "ID": 890000105,
     "BufIds": [
       743000050
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_Guard_1005.png@Skill_Guard_1005",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_Assassin_1006.png@Skill_Assassin_1006",
     "NameStrKey": "ST:7818",
-    "DescStrKey": "ST:268217",
+    "DescStrKey": "ST:268192",
     "SkillTypeDescStrKey": "ST:101060"
   },
   {
-    "ID": 890000360,
+    "ID": 890000110,
     "BufIds": [
-      763206055,
-      763206064,
+      763205188
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_207.png@Gift_207",
+    "NameStrKey": "ST:266734",
+    "DescStrKey": "ST:268300",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 890000120,
+    "BufIds": [
+      742221060
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_224.png@Gift_224",
+    "NameStrKey": "ST:11978",
+    "DescStrKey": "ST:268194",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 890000130,
+    "BufIds": [
+      742221060
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_224.png@Gift_224",
+    "NameStrKey": "ST:11978",
+    "DescStrKey": "ST:268194",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 890000140,
+    "BufIds": [
+      763205189,
       763205107
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_238.png@Gift_238",
-    "NameStrKey": "ST:267364",
-    "DescStrKey": "ST:267665",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_098.png@Gift_098",
+    "NameStrKey": "ST:268168",
+    "DescStrKey": "ST:268195",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000370,
+    "ID": 890000150,
     "BufIds": [
-      763206055,
-      763206066,
+      763205191,
+      763205193
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_211.png@Gift_211",
+    "NameStrKey": "ST:266735",
+    "DescStrKey": "ST:266755",
+    "SkillTypeDescStrKey": "ST:21900"
+  },
+  {
+    "ID": 890000155,
+    "BufIds": [
+      743001730
+    ],
+    "BattlePower": 1,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/GPassive_1025.png@GPassive_1025",
+    "NameStrKey": "ST:63807",
+    "DescStrKey": "ST:268196",
+    "SkillTypeDescStrKey": "ST:101060"
+  },
+  {
+    "ID": 890000160,
+    "BufIds": [
+      763205194,
       763205107
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_238.png@Gift_238",
-    "NameStrKey": "ST:267365",
-    "DescStrKey": "ST:267666",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_Fes_002.png@Gift_Fes_002",
+    "NameStrKey": "ST:268169",
+    "DescStrKey": "ST:268197",
     "SkillTypeDescStrKey": "ST:21900"
   },
   {
-    "ID": 890000380,
+    "ID": 890000170,
     "BufIds": [
-      763206055,
-      763206068,
+      763205157,
+      763205158,
+      763205169,
+      763204539,
       763205107
     ],
     "BattlePower": 1,
     "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_238.png@Gift_238",
-    "NameStrKey": "ST:267366",
-    "DescStrKey": "ST:268220",
-    "SkillTypeDescStrKey": "ST:21900"
-  },
-  {
-    "ID": 890000390,
-    "BufIds": [
-      763206055,
-      763206070,
-      763205107
-    ],
-    "BattlePower": 1,
-    "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_238.png@Gift_238",
-    "NameStrKey": "ST:267367",
-    "DescStrKey": "ST:267668",
-    "SkillTypeDescStrKey": "ST:21900"
-  },
-  {
-    "ID": 890000400,
-    "BufIds": [
-      899000401
-    ],
-    "BattlePower": 1,
-    "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_088.png@Gift_088",
-    "NameStrKey": "ST:268960",
-    "DescStrKey": "ST:268970",
-    "SkillTypeDescStrKey": "ST:21900"
-  },
-  {
-    "ID": 890000410,
-    "BufIds": [
-      899000411,
-      899000413
-    ],
-    "BattlePower": 1,
-    "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_034.png@Gift_034",
-    "NameStrKey": "ST:268961",
-    "DescStrKey": "ST:268971",
-    "SkillTypeDescStrKey": "ST:21900"
-  },
-  {
-    "ID": 890000420,
-    "BufIds": [
-      899000421,
-      899000422
-    ],
-    "BattlePower": 1,
-    "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_240.png@Gift_240",
-    "NameStrKey": "ST:271498",
-    "DescStrKey": "ST:271517",
-    "SkillTypeDescStrKey": "ST:21900"
-  },
-  {
-    "ID": 899900001,
-    "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_009.png@Gift_009",
-    "NameStrKey": "ST:272012",
-    "DescStrKey": "ST:272041",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_247.png@Gift_247",
+    "NameStrKey": "ST:266733",
+    "DescStrKey": "ST:268198",
     "SkillTypeDescStrKey": "ST:21900"
   }
 ]

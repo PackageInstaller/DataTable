@@ -95,42 +95,42 @@ public class TravelEndUIController : UIControllerBase
 		m_rewardTagCtrlList = new List<RewardItemWithTagUIController>();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void PlayShowPanelImmediately()
 	{
-		m_btnSkipAnim.SetActiveSafely(_1: false);
-		m_panelStateCtrl.SetToUIStateExtra("Show", true);
+		m_btnSkipAnim.SetActiveSafely(p2: false);
+		m_panelStateCtrl.SetToUIStateExtra("Show", p2: true);
 	}
 
-	public void SetCityName(string _1)
+	public void SetCityName(string p1)
 	{
-		m_txtCityName.text = _1;
+		m_txtCityName.text = p1;
 	}
 
-	public void SetCityLevelText(int _1)
+	public void SetCityLevelText(int p1)
 	{
-		m_txtLevel.SetTextSafely(_1);
+		m_txtLevel.SetTextSafely(p1);
 	}
 
-	public void SetCityExpText(string _1)
+	public void SetCityExpText(string p1)
 	{
-		m_txtExp.SetTextSafely(_1);
+		m_txtExp.SetTextSafely(p1);
 	}
 
-	public void SetCityExpText(int _1, int _1)
+	public void SetCityExpText(int p1, int p2)
 	{
-		SetCityExpText(_1 + "/" + _1);
+		SetCityExpText(p1 + "/" + p2);
 	}
 
-	public void SetCityExpSlider(float _1)
+	public void SetCityExpSlider(float p1)
 	{
-		float num = m_sliderMaxWidth * Mathf.Clamp01(_1);
-		m_imgSlider.SetWidth(num);
+		float p2 = m_sliderMaxWidth * Mathf.Clamp01(p1);
+		m_imgSlider.SetWidth(p2);
 	}
 
 	public void HideAllAchievementCards()
@@ -141,14 +141,14 @@ public class TravelEndUIController : UIControllerBase
 		}
 		foreach (TravelLogAchievementItem achievementCard in m_achievementCards)
 		{
-			achievementCard.SetActive(_1: false);
+			achievementCard.SetActive(p1: false);
 		}
 	}
 
 	public TravelEndHeroCard CreateHeroCard()
 	{
 		TravelEndHeroCard travelEndHeroCard = GameObjectUtility.AddControllerToGameObject<TravelEndHeroCard>(GameObjectInstanteUtil.Instantiate(m_prefabHeroCard, m_heroLayout));
-		travelEndHeroCard.Initlize("TravelEndHeroCard", _1: true);
+		travelEndHeroCard.Initlize("TravelEndHeroCard", p2: true);
 		m_heroCards.Add(travelEndHeroCard);
 		return travelEndHeroCard;
 	}
@@ -161,7 +161,7 @@ public class TravelEndUIController : UIControllerBase
 		}
 		foreach (TravelEndHeroCard heroCard in m_heroCards)
 		{
-			heroCard.SetActive(_1: false);
+			heroCard.SetActive(p1: false);
 		}
 	}
 
@@ -173,17 +173,17 @@ public class TravelEndUIController : UIControllerBase
 		}
 		foreach (RewardItemWithTagUIController rewardTagCtrl in m_rewardTagCtrlList)
 		{
-			rewardTagCtrl.SetActiveSafely(_1: false);
+			rewardTagCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void AdjustRewardTagPos(RewardItemWithTagUIController _1, RewardItemWithTagUIController.ERewardState _1)
+	public void AdjustRewardTagPos(RewardItemWithTagUIController p1, RewardItemWithTagUIController.ERewardState p2)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case RewardItemWithTagUIController.ERewardState.Travel:
 		{
-			Transform transform2 = _1.m_rewardStateCtrl.transform.Find("TravelledImage");
+			Transform transform2 = p1.m_rewardStateCtrl.transform.Find("TravelledImage");
 			if ((bool)transform2)
 			{
 				(transform2.transform as RectTransform).anchoredPosition = new Vector2(169f, 140f);
@@ -192,7 +192,7 @@ public class TravelEndUIController : UIControllerBase
 		}
 		case RewardItemWithTagUIController.ERewardState.Unexpected:
 		{
-			Transform transform = _1.m_rewardStateCtrl.transform.Find("WindFallImage");
+			Transform transform = p1.m_rewardStateCtrl.transform.Find("WindFallImage");
 			if ((bool)transform)
 			{
 				(transform.transform as RectTransform).anchoredPosition = new Vector2(169f, 140f);
@@ -202,7 +202,7 @@ public class TravelEndUIController : UIControllerBase
 		}
 	}
 
-	public void AdjustRewardLayout(int _1)
+	public void AdjustRewardLayout(int p1)
 	{
 		int num = 5;
 		float width = (m_rewardScrollRect.transform as RectTransform).rect.width;
@@ -212,8 +212,8 @@ public class TravelEndUIController : UIControllerBase
 		{
 			num = (int)(width / (component2.cellSize.x + component2.spacing.x));
 		}
-		TravelEndUITask.Log($"AdjustRewardLayout onePageDesignCount {num}, showCount {_1}");
-		if (_1 <= num)
+		TravelEndUITask.Log($"AdjustRewardLayout onePageDesignCount {num}, showCount {p1}");
+		if (p1 <= num)
 		{
 			if (component2 != null)
 			{

@@ -37,11 +37,11 @@ public class BattleWinUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BattleWinUITask StartTask(Action _1)
+	public static BattleWinUITask StartTask(Action p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BattleWinUITask).Name);
-		uIIntentCustom.SetParam("actionOnEnd", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is BattleWinUITask result))
+		uIIntentCustom.SetParam("actionOnEnd", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is BattleWinUITask result))
 		{
 			Debug.LogError("start BattleWinUITask error! ");
 			return null;
@@ -49,26 +49,26 @@ public class BattleWinUITask : UITask
 		return result;
 	}
 
-	public BattleWinUITask(string _1)
-		: base(_1)
+	public BattleWinUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_actionOnEnd = _1.GetClassParam<Action>("actionOnEnd");
+		m_actionOnEnd = p1.GetClassParam<Action>("actionOnEnd");
 	}
 
 	protected override void InitAllUIControllers()
@@ -101,7 +101,7 @@ public class BattleWinUITask : UITask
 		m_mainCtrl.StartProcess();
 	}
 
-	private void OnMainCtrlEnd(IBattleResultProcess _1)
+	private void OnMainCtrlEnd(IBattleResultProcess p1)
 	{
 		Stop();
 		if (m_actionOnEnd != null)

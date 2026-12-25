@@ -5,74 +5,74 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufPropertiesModifyCombatConversionBySrcActor : ActorBufPropertiesModifyCombatSingle
 {
-	public ActorBufPropertiesModifyCombatConversionBySrcActor(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufPropertiesModifyCombatConversionBySrcActor(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override bool _0024jKC(PropertiesId _1, out Fix64 _1)
+	protected override bool _0024GLC(PropertiesId p1, out Fix64 p2)
 	{
-		if (!_0024OKC())
+		if (!_0024mLC())
 		{
-			_1 = Fix64.Zero;
+			p2 = Fix64.Zero;
 			return false;
 		}
-		if (!_0024zkC())
+		if (!_0024WlC())
 		{
-			_1 = Fix64.Zero;
+			p2 = Fix64.Zero;
 			return false;
 		}
-		if (_1 == _0024DLC())
+		if (p1 == _0024bMC())
 		{
-			_1 = _0024QQ() * (Fix64)_0024rQ() / new Fix64(10000);
+			p2 = _0024RQ() * (Fix64)_0024sQ() / new Fix64(10000);
 			return true;
 		}
-		_1 = Fix64.Zero;
+		p2 = Fix64.Zero;
 		return false;
 	}
 
-	protected int _0024qQ()
+	protected int _0024rQ()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected Fix64 _0024QQ()
+	protected Fix64 _0024RQ()
 	{
 		Fix64 result = Fix64.Zero;
 		if (m_srcActorChar == null)
 		{
 			return result;
 		}
-		if (_0024qQ() == 1)
+		if (_0024rQ() == 1)
 		{
-			result = m_srcActorChar._0024SfC();
+			result = m_srcActorChar._0024ogC();
 		}
-		else if (_0024qQ() == 2)
+		else if (_0024rQ() == 2)
 		{
-			result = m_srcActorChar._0024TfC();
+			result = m_srcActorChar._0024pgC();
 		}
-		else if (_0024qQ() == 3)
+		else if (_0024rQ() == 3)
 		{
-			result = m_srcActorChar._0024qFC(PropertiesId.PropertiesId_Attack_F);
+			result = m_srcActorChar._0024LGC(PropertiesId.PropertiesId_Attack_F);
 		}
-		else if (_0024qQ() == 4)
+		else if (_0024rQ() == 4)
 		{
-			result = m_srcActorChar._0024qFC(PropertiesId.PropertiesId_Spirit_F);
+			result = m_srcActorChar._0024LGC(PropertiesId.PropertiesId_Spirit_F);
 		}
 		return result;
 	}
 
-	protected override PropertiesId _0024DLC()
+	protected override PropertiesId _0024bMC()
 	{
 		PropertiesId propertiesId = (PropertiesId)m_confInfo.FuncParams.get_Item(1);
 		if (PropertiesHelper.Instance.GetPropertiesInfoById(propertiesId).Algorithm != PropertiesALG.PropertiesALG_Add)
 		{
-			DebugUtility._0024rdb("ActorBufPropertiesModifyCombat bufId:{0} propId {1} is not match PropertiesALG.PropertiesALG_Add", _0024wK(), propertiesId);
+			DebugUtility._0024WDb("ActorBufPropertiesModifyCombat bufId:{0} propId {1} is not match PropertiesALG.PropertiesALG_Add", _0024wK(), propertiesId);
 		}
 		return propertiesId;
 	}
 
-	protected int _0024rQ()
+	protected int _0024sQ()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}

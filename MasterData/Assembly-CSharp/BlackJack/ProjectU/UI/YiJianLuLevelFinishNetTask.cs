@@ -13,10 +13,10 @@ public class YiJianLuLevelFinishNetTask : NetWorkTaskBase
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public YiJianLuLevelFinishNetTask(int _1, BattleRecord _1)
+	public YiJianLuLevelFinishNetTask(int p1, BattleRecord p2)
 	{
-		LevelId = _1;
-		BattleRecord = _1;
+		LevelId = p1;
+		BattleRecord = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,10 +34,10 @@ public class YiJianLuLevelFinishNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnAck(int _1, List<BagItem> _1)
+	protected void OnAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p2;
 		OnTransactionComplete();
 	}
 

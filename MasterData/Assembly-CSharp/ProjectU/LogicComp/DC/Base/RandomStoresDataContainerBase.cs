@@ -7,22 +7,22 @@ public abstract class RandomStoresDataContainerBase : IRandomStoresDataContainer
 {
 	protected RandomStoresDataSectionBase m_dsBase;
 
-	public void Init(RandomStoresDataSectionBase _1)
+	public void Init(RandomStoresDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public RandomStore GetRandomStore(int _1)
+	public RandomStore GetRandomStore(int p1)
 	{
-		return m_dsBase._0024kVc(_1);
+		return m_dsBase._0024fWc(p1);
 	}
 
 	public void ResetManualRefreshCountOfAllRandomStores()
 	{
-		foreach (RandomStore item in m_dsBase._0024HVc())
+		foreach (RandomStore item in m_dsBase._0024CWc())
 		{
 			item.ManualRefreshNums = 0;
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 }

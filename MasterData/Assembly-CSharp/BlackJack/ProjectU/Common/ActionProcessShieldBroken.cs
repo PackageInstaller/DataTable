@@ -8,8 +8,8 @@ public class ActionProcessShieldBroken : ActionProcess
 
 	public int m_hpChange;
 
-	public ActionProcessShieldBroken(int _1)
-		: base(_1)
+	public ActionProcessShieldBroken(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ShieldBroken;
 	}

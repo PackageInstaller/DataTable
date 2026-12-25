@@ -123,10 +123,10 @@ public class BattleController
 		}
 	}
 
-	public BattleController(ControllerId _1, bool _1)
+	public BattleController(ControllerId p1, bool p2)
 	{
-		ControllerId = _1;
-		IsRealPlayer = _1;
+		ControllerId = p1;
+		IsRealPlayer = p2;
 		IsConnected = true;
 	}
 }

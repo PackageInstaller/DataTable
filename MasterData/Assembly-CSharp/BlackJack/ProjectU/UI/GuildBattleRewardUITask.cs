@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildBattleRewardUITask(string _1) : UITask(_1)
+public class GuildBattleRewardUITask(string p1) : UITask(p1)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -57,42 +57,42 @@ public class GuildBattleRewardUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, int _1 = 0, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, int p2 = 0, Action<bool> p3 = null, Action<bool> p4 = null)
 	{
 		if (!GuildBattleUtil.IsGuildBattleOpen())
 		{
 			Debug.LogError("GuildBattleRewardUITask.StartUITask GuildBattle is not running");
 			return;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		uIIntentReturnable.SetParam(ParamKey_ToggleIndex, _1);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
+		uIIntentReturnable.SetParam(ParamKey_ToggleIndex, p2);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p3, p3: true, p4);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom && _1 != null)
+		if (p1 is UIIntentCustom && p2 != null)
 		{
-			SendGetInfoReq(_1, _1);
+			SendGetInfoReq(p1, p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnNewIntent(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -138,9 +138,9 @@ public class GuildBattleRewardUITask(string _1) : UITask(_1)
 		{
 			EnablePipelineStateMask(PipeLineStateMaskType.UpdatePanel);
 			m_guildInfoList = GuildBattleUtil.GetGuildBattleRankList();
-			int gradeScore = m_playerContext.GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo().BasicInfo.GradeScore;
-			int  = 0;
-			GuildBattleUtil.ParseGradeScore(gradeScore, out m_curGrade, out );
+			int gradeScore = m_playerContext.GamePlayer._0024oyd().GetGuildBattleEntityStaticInfo().BasicInfo.GradeScore;
+			int p = 0;
+			GuildBattleUtil.ParseGradeScore(gradeScore, out m_curGrade, out p);
 			if (!m_isShowTab)
 			{
 				m_targetToggleIndex = 2;
@@ -157,21 +157,21 @@ public class GuildBattleRewardUITask(string _1) : UITask(_1)
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true, m_isShowTab));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true, m_isShowTab));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GuildBattleRewardUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(false, false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GuildBattleRewardUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_GuildBattleRank);
@@ -180,21 +180,21 @@ public class GuildBattleRewardUITask(string _1) : UITask(_1)
 	private void OnApplyButtonClick()
 	{
 		Debug.Log("GuildBattleRewardUITask.OnApplyButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(false, false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			GuildBattleApplyUITask.StartTask(m_currIntent);
 			Pause();
 		});
 	}
 
-	private void OnGradeRewardBoxButtonClick(GuildBattleGrade _1, int _1)
+	private void OnGradeRewardBoxButtonClick(GuildBattleGrade p1, int p2)
 	{
 		Debug.Log("GuildBattleRewardUITask.OnGradeRewardBoxButtonClick");
 		List<BagItem> list = new List<BagItem>();
-		List<int> gradeRankRewardDropGroupIdList = GuildBattleUtil.GetGradeRankRewardDropGroupIdList(_1);
-		if (gradeRankRewardDropGroupIdList != null && gradeRankRewardDropGroupIdList.Count > _1)
+		List<int> gradeRankRewardDropGroupIdList = GuildBattleUtil.GetGradeRankRewardDropGroupIdList(p1);
+		if (gradeRankRewardDropGroupIdList != null && gradeRankRewardDropGroupIdList.Count > p2)
 		{
-			foreach (ItemInfo rewardItem in GuildBattleUtil.GetRewardItemList(gradeRankRewardDropGroupIdList.get_Item(_1)))
+			foreach (ItemInfo rewardItem in GuildBattleUtil.GetRewardItemList(gradeRankRewardDropGroupIdList.get_Item(p2)))
 			{
 				list.Add(new BagItem(rewardItem.ItemType, rewardItem.ItemId, rewardItem.Count));
 			}
@@ -202,10 +202,10 @@ public class GuildBattleRewardUITask(string _1) : UITask(_1)
 		PreviewRewardUITask.StartUITask(m_currIntent, list);
 	}
 
-	private void OnShowPlayerInfoButtonClick(UserSummary _1)
+	private void OnShowPlayerInfoButtonClick(UserSummary p1)
 	{
 		Debug.Log("GuildBattleRewardUITask.OnRankingListItemClick");
-		PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, Vector3.zero, PostionType.Left, m_currIntent);
+		PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(p1, Vector3.zero, PostionType.Left, m_currIntent);
 		if (playerSimpleInfoUITask != null)
 		{
 			playerSimpleInfoUITask.EventOnClose += PlayerSimpleInfoUITask_OnClose;
@@ -213,18 +213,18 @@ public class GuildBattleRewardUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
-		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, p2.UserId);
 	}
 
 	protected override void OnTick()
@@ -236,45 +236,45 @@ public class GuildBattleRewardUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void SendGetInfoReq(UIIntent _1, Action<bool> _1 = null)
+	private void SendGetInfoReq(UIIntent p1, Action<bool> p2 = null)
 	{
 		GuildBattleScoreInfoGetReqNetTask guildBattleScoreInfoGetReqNetTask = new GuildBattleScoreInfoGetReqNetTask();
 		guildBattleScoreInfoGetReqNetTask.EventOnStop += (Task task) =>
 		{
 			if ((task as GuildBattleScoreInfoGetReqNetTask).Result != 0)
 			{
-				if (_1 is UIIntentCustom uIIntentCustom)
+				if (p1 is UIIntentCustom uIIntentCustom)
 				{
 					uIIntentCustom.SetParam(ParamKey_ShowTab, false);
 				}
-				_1(obj: true);
+				p2(obj: true);
 				Debug.Log("GuildBattleDefendSettingUITask.SendGetInfoReq fail");
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				if (_1 is UIIntentCustom uIIntentCustom2)
+				if (p1 is UIIntentCustom uIIntentCustom2)
 				{
-					uIIntentCustom2.SetParam(ParamKey_ShowTab, m_playerContext.GamePlayer._0024mxd().InBattle());
+					uIIntentCustom2.SetParam(ParamKey_ShowTab, m_playerContext.GamePlayer._0024oyd().InBattle());
 				}
-				_1(obj: true);
+				p2(obj: true);
 			}
 		};
 		guildBattleScoreInfoGetReqNetTask.Start();
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_isShowTab = uIIntentCustom.GetStructParam<bool>(ParamKey_ShowTab);
 			EnablePipelineStateMask(PipeLineStateMaskType.UpdatePanel);

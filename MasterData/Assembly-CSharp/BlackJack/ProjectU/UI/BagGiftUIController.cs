@@ -39,24 +39,24 @@ public sealed class BagGiftUIController : UIControllerBase
 
 	public event Action<BagItem> EventOnItemClick;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<BagItem> _1)
+	public void UpdateView(List<BagItem> p1)
 	{
 		m_bagItems.Clear();
-		m_bagItems.AddRange(_1);
+		m_bagItems.AddRange(p1);
 		m_itemInsPool.Deactive();
 		foreach (BagItem bagItem in m_bagItems)
 		{
-			bool _2 = false;
-			CommonItemIconUIController component = m_itemInsPool.Allocate(out _2).GetComponent<CommonItemIconUIController>();
+			bool p2 = false;
+			CommonItemIconUIController component = m_itemInsPool.Allocate(out p2).GetComponent<CommonItemIconUIController>();
 			component.SetItemInfo(bagItem);
-			component.SetActiveSafely(_1: true);
-			if (_2)
+			component.SetActiveSafely(p2: true);
+			if (p2)
 			{
 				component.Init();
 				component.RegisterItemClickEvent(OnBagItemClick);
@@ -64,21 +64,21 @@ public sealed class BagGiftUIController : UIControllerBase
 		}
 		m_pointInsPool.Deactive();
 		int num = 0;
-		num = _1.Count / 4 * 3;
-		if (_1.Count % 4 != 0)
+		num = p1.Count / 4 * 3;
+		if (p1.Count % 4 != 0)
 		{
-			num += _1.Count % 4;
+			num += p1.Count % 4;
 		}
 		for (int i = 0; i < num; i++)
 		{
-			bool _3 = false;
-			m_pointInsPool.Allocate(out _3).SetActiveSafely(_1: true);
+			bool p3 = false;
+			m_pointInsPool.Allocate(out p3).SetActiveSafely(p2: true);
 		}
 	}
 
-	private void OnBagItemClick(UIControllerBase _1)
+	private void OnBagItemClick(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (!(commonItemIconUIController == null) && commonItemIconUIController.BagItem != null && EventOnItemClick != null)
 		{
 			EventOnItemClick(commonItemIconUIController.BagItem);
@@ -94,11 +94,11 @@ public sealed class BagGiftUIController : UIControllerBase
 		gameObject.SetParent(m_listScrollView.gameObject);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		m_itemInsPool.Setup(gameObject, m_itemContent);
-		m_pointImage.SetActiveSafely(_1: false);
+		m_pointImage.SetActiveSafely(p2: false);
 		m_pointInsPool.Setup(m_pointImage, m_pointContent);
-		m_listScrollView.onValueChanged.AddListener(delegate
+		m_listScrollView.onValueChanged.AddListener((Vector2 p1) =>
 		{
 			RectTransform component = m_pointContent.GetComponent<RectTransform>();
 			RectTransform component2 = m_itemContent.GetComponent<RectTransform>();

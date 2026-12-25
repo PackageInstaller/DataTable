@@ -4,11 +4,11 @@ using ProjectU.LogicBase.Common;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufBase(_1, _1, _1, _1), IActorBufStoreValue
+public class ActorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufBase(p1, p2, p3, p4), IActorBufStoreValue
 {
 	protected readonly ActorBufStoreValue m_bufStoreValue = new ActorBufStoreValue();
 
-	private int _0024Jj;
+	private int _0024kj;
 
 	public int StoreCurrent
 	{
@@ -46,39 +46,39 @@ public class ActorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent(int _1, 
 		}
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		_0024HS();
-		TurnsToZero = _0024JS();
+		_0024IS();
+		TurnsToZero = _0024KS();
 	}
 
-	public override void _0024CKC(BattleActorChar _1)
+	public override void _0024aLC(BattleActorChar p1)
 	{
-		_0024hS();
+		_0024iS();
 	}
 
-	public void _0024gS(int _1)
+	public void _0024hS(int p1)
 	{
-		if (StoreCurrent <= _0024Jj)
+		if (StoreCurrent <= _0024kj)
 		{
-			Fix64 fix = new Fix64(_1) * (new Fix64(_0024iS()) / Formula.Fix64_10000);
+			Fix64 fix = new Fix64(p1) * (new Fix64(_0024jS()) / Formula.Fix64_10000);
 			if (fix < Fix64.One)
 			{
 				fix = Fix64.One;
 			}
 			StoreCurrent += (int)(long)fix;
-			StoreCurrent = ((StoreCurrent > _0024Jj) ? _0024Jj : StoreCurrent);
+			StoreCurrent = ((StoreCurrent > _0024kj) ? _0024kj : StoreCurrent);
 			StoreBaseForSubEachAction = StoreCurrent;
-			TurnsToZero = _0024JS();
-			_0024hS();
+			TurnsToZero = _0024KS();
+			_0024iS();
 		}
 	}
 
-	public void _0024GS()
+	public void _0024HS()
 	{
 		if (TurnsToZero >= 0 && StoreCurrent > 0)
 		{
-			Fix64 fix = new Fix64(StoreBaseForSubEachAction) * (Fix64.One / new Fix64(_0024JS()));
+			Fix64 fix = new Fix64(StoreBaseForSubEachAction) * (Fix64.One / new Fix64(_0024KS()));
 			StoreCurrent -= (int)(long)fix;
 			StoreCurrent = ((StoreCurrent >= 0) ? StoreCurrent : 0);
 			TurnsToZero--;
@@ -87,85 +87,85 @@ public class ActorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent(int _1, 
 			{
 				StoreCurrent = 0;
 			}
-			_0024hS();
+			_0024iS();
 		}
 	}
 
-	public void _0024hS()
+	public void _0024iS()
 	{
-		ActorBufBase actorBufBase = m_owner._0024mgC(_0024kS());
+		ActorBufBase actorBufBase = m_owner._0024ihC(_0024lS());
 		if (actorBufBase != null)
 		{
-			m_owner._0024rab(m_owner, actorBufBase, _0024NmC());
+			m_owner._0024VAb(m_owner, actorBufBase, _0024lnC());
 		}
 	}
 
-	public void _0024HS()
+	public void _0024IS()
 	{
-		if (_0024IS() == 0)
+		if (_0024JS() == 0)
 		{
-			_0024Jj = (int)(long)(new Fix64(_0024jS()) / Formula.Fix64_10000 * new Fix64(m_owner._0024zFC()));
+			_0024kj = (int)(long)(new Fix64(_0024kS()) / Formula.Fix64_10000 * new Fix64(m_owner._0024UGC()));
 		}
-	}
-
-	public int _0024iS()
-	{
-		return m_confInfo.FuncParams.get_Item(0);
-	}
-
-	public int _0024IS()
-	{
-		return m_confInfo.FuncParams.get_Item(1);
 	}
 
 	public int _0024jS()
 	{
-		return m_confInfo.FuncParams.get_Item(2);
+		return m_confInfo.FuncParams.get_Item(0);
 	}
 
 	public int _0024JS()
 	{
-		return m_confInfo.FuncParams.get_Item(3);
+		return m_confInfo.FuncParams.get_Item(1);
 	}
 
 	public int _0024kS()
 	{
+		return m_confInfo.FuncParams.get_Item(2);
+	}
+
+	public int _0024KS()
+	{
+		return m_confInfo.FuncParams.get_Item(3);
+	}
+
+	public int _0024lS()
+	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	public void _0024KS(int _1, bool _1)
+	public void _0024LS(int p1, bool p2)
 	{
-		double num = (double)_0024Jj * (double)_1 / 100.0;
+		double num = (double)_0024kj * (double)p1 / 100.0;
 		StoreCurrent += (int)num;
-		if (StoreCurrent > _0024Jj)
+		if (StoreCurrent > _0024kj)
 		{
-			StoreCurrent = _0024Jj;
+			StoreCurrent = _0024kj;
 		}
 		else if (StoreCurrent < 0)
 		{
 			StoreCurrent = 0;
 		}
 		StoreBaseForSubEachAction = StoreCurrent;
-		if (_1)
+		if (p2)
 		{
-			TurnsToZero = _0024JS();
+			TurnsToZero = _0024KS();
 		}
-		_0024hS();
+		_0024iS();
 	}
 
-	public ActorBufStoreValue _0024NmC()
+	public ActorBufStoreValue _0024lnC()
 	{
 		return m_bufStoreValue;
 	}
 
-	public override void _0024SkC(ActorBufBase _1)
+	public override void _0024qlC(ActorBufBase p1)
 	{
-		base._0024SkC(_1);
-		if (_1 is ActorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent actorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent)
+		base._0024qlC(p1);
+		if (p1 is ActorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent actorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent)
 		{
-			m_bufStoreValue._0024Ys(actorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent.m_bufStoreValue);
+			m_bufStoreValue._0024Zs(actorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent.m_bufStoreValue);
 		}
-		int num = _0024kS();
-		this._0024hU(num);
+		int p2 = _0024lS();
+		this._0024IU(p2);
 	}
 }

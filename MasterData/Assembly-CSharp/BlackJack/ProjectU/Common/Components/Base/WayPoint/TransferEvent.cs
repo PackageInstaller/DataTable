@@ -4,14 +4,14 @@ namespace BlackJack.ProjectU.Common.Components.Base.WayPoint;
 
 public class TransferEvent : PointEventBase
 {
-	public TransferEvent(int _1, IEventDataContainer _1, IEventOwner _1)
-		: base(_1, _1, _1)
+	public TransferEvent(int p1, IEventDataContainer p2, IEventOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public override bool _0024jME(out int _1, int _1 = 0)
+	public override bool _0024AoE(out int p1, int p2 = 0)
 	{
-		if (!base._0024jME(out _1, _1))
+		if (!base._0024AoE(out p1, p2))
 		{
 			return false;
 		}
@@ -36,21 +36,21 @@ public class TransferEvent : PointEventBase
 		}
 		foreach (IntPair item in configDataWorldGroupInfo.Progress)
 		{
-			if (!m_dc._0024NKE(item.Key, _1))
+			if (!m_dc._0024fmE(item.Key, p2))
 			{
 				return true;
 			}
 		}
-		_1 = 3114;
+		p1 = 3114;
 		return false;
 	}
 
-	public override bool _0024JME()
+	public override bool _0024boE()
 	{
 		return true;
 	}
 
-	public override bool _0024kME(byte _1 = 0)
+	public override bool _0024BoE(byte p1 = 0)
 	{
 		return true;
 	}

@@ -222,7 +222,7 @@ public sealed class ConfigDataSelfBuildSectSeasonInfo : IMessage<ConfigDataSelfB
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectSeasonInfo()
@@ -230,23 +230,23 @@ public sealed class ConfigDataSelfBuildSectSeasonInfo : IMessage<ConfigDataSelfB
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectSeasonInfo(ConfigDataSelfBuildSectSeasonInfo _1)
+	public ConfigDataSelfBuildSectSeasonInfo(ConfigDataSelfBuildSectSeasonInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PlayOffSeasonNum_ = _1.PlayOffSeasonNum_;
-		SeasonStartTime_ = _1.SeasonStartTime_;
-		SeasonRewardTime_ = _1.SeasonRewardTime_;
-		SeasonRewardEndTime_ = _1.SeasonRewardEndTime_;
-		SeasonFinishTime_ = _1.SeasonFinishTime_;
-		EmbattleDropId_ = _1.EmbattleDropId_;
-		EmbattleCity_ = _1.EmbattleCity_.Clone();
-		OrganIds_ = _1.OrganIds_.Clone();
-		MapPath_ = _1.MapPath_;
-		WeeklyMissionIds_ = _1.WeeklyMissionIds_.Clone();
-		SeasonMissionIds_ = _1.SeasonMissionIds_.Clone();
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PlayOffSeasonNum_ = p1.PlayOffSeasonNum_;
+		SeasonStartTime_ = p1.SeasonStartTime_;
+		SeasonRewardTime_ = p1.SeasonRewardTime_;
+		SeasonRewardEndTime_ = p1.SeasonRewardEndTime_;
+		SeasonFinishTime_ = p1.SeasonFinishTime_;
+		EmbattleDropId_ = p1.EmbattleDropId_;
+		EmbattleCity_ = p1.EmbattleCity_.Clone();
+		OrganIds_ = p1.OrganIds_.Clone();
+		MapPath_ = p1.MapPath_;
+		WeeklyMissionIds_ = p1.WeeklyMissionIds_.Clone();
+		SeasonMissionIds_ = p1.SeasonMissionIds_.Clone();
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -256,75 +256,75 @@ public sealed class ConfigDataSelfBuildSectSeasonInfo : IMessage<ConfigDataSelfB
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectSeasonInfo);
+		return Equals(p1 as ConfigDataSelfBuildSectSeasonInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectSeasonInfo _1)
+	public bool Equals(ConfigDataSelfBuildSectSeasonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PlayOffSeasonNum != _1.PlayOffSeasonNum)
+		if (PlayOffSeasonNum != p1.PlayOffSeasonNum)
 		{
 			return false;
 		}
-		if (SeasonStartTime != _1.SeasonStartTime)
+		if (SeasonStartTime != p1.SeasonStartTime)
 		{
 			return false;
 		}
-		if (SeasonRewardTime != _1.SeasonRewardTime)
+		if (SeasonRewardTime != p1.SeasonRewardTime)
 		{
 			return false;
 		}
-		if (SeasonRewardEndTime != _1.SeasonRewardEndTime)
+		if (SeasonRewardEndTime != p1.SeasonRewardEndTime)
 		{
 			return false;
 		}
-		if (SeasonFinishTime != _1.SeasonFinishTime)
+		if (SeasonFinishTime != p1.SeasonFinishTime)
 		{
 			return false;
 		}
-		if (EmbattleDropId != _1.EmbattleDropId)
+		if (EmbattleDropId != p1.EmbattleDropId)
 		{
 			return false;
 		}
-		if (!EmbattleCity_.Equals(_1.EmbattleCity_))
+		if (!EmbattleCity_.Equals(p1.EmbattleCity_))
 		{
 			return false;
 		}
-		if (!OrganIds_.Equals(_1.OrganIds_))
+		if (!OrganIds_.Equals(p1.OrganIds_))
 		{
 			return false;
 		}
-		if (MapPath != _1.MapPath)
+		if (MapPath != p1.MapPath)
 		{
 			return false;
 		}
-		if (!WeeklyMissionIds_.Equals(_1.WeeklyMissionIds_))
+		if (!WeeklyMissionIds_.Equals(p1.WeeklyMissionIds_))
 		{
 			return false;
 		}
-		if (!SeasonMissionIds_.Equals(_1.SeasonMissionIds_))
+		if (!SeasonMissionIds_.Equals(p1.SeasonMissionIds_))
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -385,60 +385,60 @@ public sealed class ConfigDataSelfBuildSectSeasonInfo : IMessage<ConfigDataSelfB
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PlayOffSeasonNum != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PlayOffSeasonNum);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PlayOffSeasonNum);
 		}
 		if (SeasonStartTime.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(SeasonStartTime);
+			p1.WriteRawTag(34);
+			p1.WriteString(SeasonStartTime);
 		}
 		if (SeasonRewardTime.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(SeasonRewardTime);
+			p1.WriteRawTag(42);
+			p1.WriteString(SeasonRewardTime);
 		}
 		if (SeasonRewardEndTime.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(SeasonRewardEndTime);
+			p1.WriteRawTag(50);
+			p1.WriteString(SeasonRewardEndTime);
 		}
 		if (SeasonFinishTime.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(SeasonFinishTime);
+			p1.WriteRawTag(58);
+			p1.WriteString(SeasonFinishTime);
 		}
 		if (EmbattleDropId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(EmbattleDropId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(EmbattleDropId);
 		}
-		EmbattleCity_.WriteTo(_1, _repeated_EmbattleCity_codec);
-		OrganIds_.WriteTo(_1, _repeated_OrganIds_codec);
+		EmbattleCity_.WriteTo(p1, _repeated_EmbattleCity_codec);
+		OrganIds_.WriteTo(p1, _repeated_OrganIds_codec);
 		if (MapPath.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(MapPath);
+			p1.WriteRawTag(90);
+			p1.WriteString(MapPath);
 		}
-		WeeklyMissionIds_.WriteTo(_1, _repeated_WeeklyMissionIds_codec);
-		SeasonMissionIds_.WriteTo(_1, _repeated_SeasonMissionIds_codec);
+		WeeklyMissionIds_.WriteTo(p1, _repeated_WeeklyMissionIds_codec);
+		SeasonMissionIds_.WriteTo(p1, _repeated_SeasonMissionIds_codec);
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -494,44 +494,44 @@ public sealed class ConfigDataSelfBuildSectSeasonInfo : IMessage<ConfigDataSelfB
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectSeasonInfo _1)
+	public void MergeFrom(ConfigDataSelfBuildSectSeasonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.PlayOffSeasonNum != 0)
+		if (p1.PlayOffSeasonNum != 0)
 		{
-			PlayOffSeasonNum = _1.PlayOffSeasonNum;
+			PlayOffSeasonNum = p1.PlayOffSeasonNum;
 		}
-		if (_1.SeasonStartTime.Length != 0)
+		if (p1.SeasonStartTime.Length != 0)
 		{
-			SeasonStartTime = _1.SeasonStartTime;
+			SeasonStartTime = p1.SeasonStartTime;
 		}
-		if (_1.SeasonRewardTime.Length != 0)
+		if (p1.SeasonRewardTime.Length != 0)
 		{
-			SeasonRewardTime = _1.SeasonRewardTime;
+			SeasonRewardTime = p1.SeasonRewardTime;
 		}
-		if (_1.SeasonRewardEndTime.Length != 0)
+		if (p1.SeasonRewardEndTime.Length != 0)
 		{
-			SeasonRewardEndTime = _1.SeasonRewardEndTime;
+			SeasonRewardEndTime = p1.SeasonRewardEndTime;
 		}
-		if (_1.SeasonFinishTime.Length != 0)
+		if (p1.SeasonFinishTime.Length != 0)
 		{
-			SeasonFinishTime = _1.SeasonFinishTime;
+			SeasonFinishTime = p1.SeasonFinishTime;
 		}
-		if (_1.EmbattleDropId != 0)
+		if (p1.EmbattleDropId != 0)
 		{
-			EmbattleDropId = _1.EmbattleDropId;
+			EmbattleDropId = p1.EmbattleDropId;
 		}
 		if (EmbattleCity_ == CommonFields.DefaultInts)
 		{
 			EmbattleCity_ = CommonFields.TempInts;
-			EmbattleCity_.Add(_1.EmbattleCity_);
+			EmbattleCity_.Add(p1.EmbattleCity_);
 			if (EmbattleCity_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -543,12 +543,12 @@ public sealed class ConfigDataSelfBuildSectSeasonInfo : IMessage<ConfigDataSelfB
 		}
 		else
 		{
-			EmbattleCity_.Add(_1.EmbattleCity_);
+			EmbattleCity_.Add(p1.EmbattleCity_);
 		}
 		if (OrganIds_ == CommonFields.DefaultInts)
 		{
 			OrganIds_ = CommonFields.TempInts;
-			OrganIds_.Add(_1.OrganIds_);
+			OrganIds_.Add(p1.OrganIds_);
 			if (OrganIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -560,16 +560,16 @@ public sealed class ConfigDataSelfBuildSectSeasonInfo : IMessage<ConfigDataSelfB
 		}
 		else
 		{
-			OrganIds_.Add(_1.OrganIds_);
+			OrganIds_.Add(p1.OrganIds_);
 		}
-		if (_1.MapPath.Length != 0)
+		if (p1.MapPath.Length != 0)
 		{
-			MapPath = _1.MapPath;
+			MapPath = p1.MapPath;
 		}
 		if (WeeklyMissionIds_ == CommonFields.DefaultInts)
 		{
 			WeeklyMissionIds_ = CommonFields.TempInts;
-			WeeklyMissionIds_.Add(_1.WeeklyMissionIds_);
+			WeeklyMissionIds_.Add(p1.WeeklyMissionIds_);
 			if (WeeklyMissionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -581,12 +581,12 @@ public sealed class ConfigDataSelfBuildSectSeasonInfo : IMessage<ConfigDataSelfB
 		}
 		else
 		{
-			WeeklyMissionIds_.Add(_1.WeeklyMissionIds_);
+			WeeklyMissionIds_.Add(p1.WeeklyMissionIds_);
 		}
 		if (SeasonMissionIds_ == CommonFields.DefaultInts)
 		{
 			SeasonMissionIds_ = CommonFields.TempInts;
-			SeasonMissionIds_.Add(_1.SeasonMissionIds_);
+			SeasonMissionIds_.Add(p1.SeasonMissionIds_);
 			if (SeasonMissionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -598,53 +598,53 @@ public sealed class ConfigDataSelfBuildSectSeasonInfo : IMessage<ConfigDataSelfB
 		}
 		else
 		{
-			SeasonMissionIds_.Add(_1.SeasonMissionIds_);
+			SeasonMissionIds_.Add(p1.SeasonMissionIds_);
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PlayOffSeasonNum = _1.ReadInt32();
+				PlayOffSeasonNum = p1.ReadInt32();
 				break;
 			case 34u:
-				SeasonStartTime = string.Intern(_1.ReadString());
+				SeasonStartTime = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				SeasonRewardTime = string.Intern(_1.ReadString());
+				SeasonRewardTime = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				SeasonRewardEndTime = string.Intern(_1.ReadString());
+				SeasonRewardEndTime = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				SeasonFinishTime = string.Intern(_1.ReadString());
+				SeasonFinishTime = string.Intern(p1.ReadString());
 				break;
 			case 64u:
-				EmbattleDropId = _1.ReadInt32();
+				EmbattleDropId = p1.ReadInt32();
 				break;
 			case 72u:
 			case 74u:
 				if (EmbattleCity_ == CommonFields.DefaultInts)
 				{
 					EmbattleCity_ = CommonFields.TempInts;
-					EmbattleCity_.AddEntriesFrom(_1, _repeated_EmbattleCity_codec);
+					EmbattleCity_.AddEntriesFrom(p1, _repeated_EmbattleCity_codec);
 					if (EmbattleCity_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -656,7 +656,7 @@ public sealed class ConfigDataSelfBuildSectSeasonInfo : IMessage<ConfigDataSelfB
 				}
 				else
 				{
-					EmbattleCity_.AddEntriesFrom(_1, _repeated_EmbattleCity_codec);
+					EmbattleCity_.AddEntriesFrom(p1, _repeated_EmbattleCity_codec);
 				}
 				break;
 			case 80u:
@@ -664,7 +664,7 @@ public sealed class ConfigDataSelfBuildSectSeasonInfo : IMessage<ConfigDataSelfB
 				if (OrganIds_ == CommonFields.DefaultInts)
 				{
 					OrganIds_ = CommonFields.TempInts;
-					OrganIds_.AddEntriesFrom(_1, _repeated_OrganIds_codec);
+					OrganIds_.AddEntriesFrom(p1, _repeated_OrganIds_codec);
 					if (OrganIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -676,18 +676,18 @@ public sealed class ConfigDataSelfBuildSectSeasonInfo : IMessage<ConfigDataSelfB
 				}
 				else
 				{
-					OrganIds_.AddEntriesFrom(_1, _repeated_OrganIds_codec);
+					OrganIds_.AddEntriesFrom(p1, _repeated_OrganIds_codec);
 				}
 				break;
 			case 90u:
-				MapPath = string.Intern(_1.ReadString());
+				MapPath = string.Intern(p1.ReadString());
 				break;
 			case 96u:
 			case 98u:
 				if (WeeklyMissionIds_ == CommonFields.DefaultInts)
 				{
 					WeeklyMissionIds_ = CommonFields.TempInts;
-					WeeklyMissionIds_.AddEntriesFrom(_1, _repeated_WeeklyMissionIds_codec);
+					WeeklyMissionIds_.AddEntriesFrom(p1, _repeated_WeeklyMissionIds_codec);
 					if (WeeklyMissionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -699,7 +699,7 @@ public sealed class ConfigDataSelfBuildSectSeasonInfo : IMessage<ConfigDataSelfB
 				}
 				else
 				{
-					WeeklyMissionIds_.AddEntriesFrom(_1, _repeated_WeeklyMissionIds_codec);
+					WeeklyMissionIds_.AddEntriesFrom(p1, _repeated_WeeklyMissionIds_codec);
 				}
 				break;
 			case 104u:
@@ -707,7 +707,7 @@ public sealed class ConfigDataSelfBuildSectSeasonInfo : IMessage<ConfigDataSelfB
 				if (SeasonMissionIds_ == CommonFields.DefaultInts)
 				{
 					SeasonMissionIds_ = CommonFields.TempInts;
-					SeasonMissionIds_.AddEntriesFrom(_1, _repeated_SeasonMissionIds_codec);
+					SeasonMissionIds_.AddEntriesFrom(p1, _repeated_SeasonMissionIds_codec);
 					if (SeasonMissionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -719,11 +719,11 @@ public sealed class ConfigDataSelfBuildSectSeasonInfo : IMessage<ConfigDataSelfB
 				}
 				else
 				{
-					SeasonMissionIds_.AddEntriesFrom(_1, _repeated_SeasonMissionIds_codec);
+					SeasonMissionIds_.AddEntriesFrom(p1, _repeated_SeasonMissionIds_codec);
 				}
 				break;
 			case 114u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

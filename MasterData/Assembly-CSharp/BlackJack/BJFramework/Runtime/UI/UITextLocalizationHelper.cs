@@ -26,17 +26,17 @@ public class UITextLocalizationHelper : TextLocalizationHelperBase
 
 	[Conditional("DEBUG_LOC")]
 	[UsedImplicitly]
-	private void ShowDebugInfo(Text _1, string _1)
+	private void ShowDebugInfo(Text p1, string p2)
 	{
-		if (string.IsNullOrEmpty(_1.text.Trim()))
+		if (string.IsNullOrEmpty(p1.text.Trim()))
 		{
-			_1.text = "[None]";
-			_1.color = Color.red;
+			p1.text = "[None]";
+			p1.color = Color.red;
 			UnityEngine.Debug.LogError("UITextLocalizationHelper cannot be used for empty text.", this);
 		}
-		else if (!string.IsNullOrEmpty(_1.Trim()))
+		else if (!string.IsNullOrEmpty(p2.Trim()))
 		{
-			_1.text = _1;
+			p1.text = p2;
 		}
 	}
 }

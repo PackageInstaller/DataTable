@@ -1,5 +1,11 @@
 [
   {
+    "ID": 110900100,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1109/Prefab/PlayEFx_0_Hero1109_CastSkill03.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "HoldTime": 2.0
+  },
+  {
     "ID": 110900200,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1109/Prefab/PlayEFx_0_Hero1109_CastSkill04.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
@@ -496,11 +502,6 @@
   {
     "ID": 111500100,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1115/Prefab/playEFx_0_Hero1115_Combat_CastSkill01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 111500101,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1115/Prefab/playEFx_1_Hero1115_Combat_CastSkill01.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   }
 ]

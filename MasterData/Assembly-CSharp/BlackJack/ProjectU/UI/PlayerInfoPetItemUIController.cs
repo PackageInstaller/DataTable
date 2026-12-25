@@ -51,21 +51,21 @@ public class PlayerInfoPetItemUIController : UIControllerBase
 		m_headButton.onClick.AddListener(OnSelectToggleValueChanged);
 	}
 
-	public void UpdateItemInfo(ConfigDataPetInfo _1, bool _1, bool _1)
+	public void UpdateItemInfo(ConfigDataPetInfo p1, bool p2, bool p3)
 	{
-		PetId = _1.ID;
-		m_isSelect = _1;
-		m_headUIState.SetToUIStateExtra(_1 ? "Normal" : "Lock", true);
+		PetId = p1.ID;
+		m_isSelect = p3;
+		m_headUIState.SetToUIStateExtra(p2 ? "Normal" : "Lock", p2: true);
 		m_selectImage.SetActiveSafely(m_isSelect);
-		m_headPortraitImage.sprite = AssetUtility.GetSprite(_1.Icon);
-		m_headImageGray.sprite = AssetUtility.GetSprite(_1.Icon);
-		UIUtility.SetCircleRarityImg(_1.Rarity, m_qualityImage);
-		m_wearObj.SetActiveSafely(PetId == m_playerContext.GamePlayer._0024JID());
+		m_headPortraitImage.sprite = AssetUtility.GetSprite(p1.Icon);
+		m_headImageGray.sprite = AssetUtility.GetSprite(p1.Icon);
+		UIUtility.SetCircleRarityImg(p1.Rarity, m_qualityImage);
+		m_wearObj.SetActiveSafely(PetId == m_playerContext.GamePlayer._0024LJD());
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_isSelect = _1;
+		m_isSelect = p1;
 		m_selectImage.SetActiveSafely(m_isSelect);
 	}
 
@@ -87,14 +87,14 @@ public class PlayerInfoPetItemUIController : UIControllerBase
 		}
 	}
 
-	public void RegisterItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemClick = _1;
+		m_scrollItemCtrl.EventOnUIItemClick = p1;
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemNeedFill = _1;
+		m_scrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
 	public int ItemIndex()

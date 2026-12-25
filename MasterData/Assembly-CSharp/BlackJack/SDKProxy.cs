@@ -76,7 +76,7 @@ public class SDKProxy : Singleton<SDKProxy>
 		}
 		else
 		{
-			PDSDK_OnInitCB(_1: true);
+			PDSDK_OnInitCB(p1: true);
 		}
 	}
 
@@ -103,16 +103,16 @@ public class SDKProxy : Singleton<SDKProxy>
 		return mbSwitchUser;
 	}
 
-	private static void SetSwitchUser(bool _1)
+	private static void SetSwitchUser(bool p1)
 	{
-		mbSwitchUser = _1;
+		mbSwitchUser = p1;
 	}
 
 	public IEnumerator SwitchUser()
 	{
 		if (meState == E_STATE.E_LOGIN || meState == E_STATE.E_LOGIN_AGENT)
 		{
-			SetSwitchUser(_1: true);
+			SetSwitchUser(p1: true);
 			Logout();
 		}
 		while (meState != E_STATE.E_INIT)
@@ -121,12 +121,12 @@ public class SDKProxy : Singleton<SDKProxy>
 		}
 		yield return new WaitForSeconds(0.3f);
 		Login();
-		SetSwitchUser(_1: false);
+		SetSwitchUser(p1: false);
 	}
 
-	public void LoginAgent(string _1)
+	public void LoginAgent(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			Debug.LogError("[SDKProxy]Login Agent Url is NULL!!");
 			return;
@@ -136,36 +136,36 @@ public class SDKProxy : Singleton<SDKProxy>
 			Debug.LogError("[SDKProxy]Login Agent m_LoginResult is error!!");
 			return;
 		}
-		string text = string.Format("{0}?{1}={2}&{3}={4}&{5}={6}&{7}={8}", _1, "opcode", WWW.EscapeURL(PDSDK.Instance.m_LoginResult.get_Item(1)), "channelId", WWW.EscapeURL(PDSDK.Instance.m_LoginResult.get_Item(2)), "data", WWW.EscapeURL(PDSDK.Instance.m_LoginResult.get_Item(0)), "deviceId", WWW.EscapeURL(PDSDK.Instance.GetDeviceID()));
+		string text = string.Format("{0}?{1}={2}&{3}={4}&{5}={6}&{7}={8}", p1, "opcode", WWW.EscapeURL(PDSDK.Instance.m_LoginResult.get_Item(1)), "channelId", WWW.EscapeURL(PDSDK.Instance.m_LoginResult.get_Item(2)), "data", WWW.EscapeURL(PDSDK.Instance.m_LoginResult.get_Item(0)), "deviceId", WWW.EscapeURL(PDSDK.Instance.GetDeviceID()));
 		Debug.Log($"[SDKProxy] LoginAgent start {text}");
-		mLoginAgentRequest = MonoSingleton<HttpManager>.Instance._0024qob(text, 10);
-		MonoSingleton<HttpManager>.Instance._0024rob(mLoginAgentRequest, OnLoginAgentSuccess, OnLoginAgentFail);
+		mLoginAgentRequest = MonoSingleton<HttpManager>.Instance._0024wOb(text, 10);
+		MonoSingleton<HttpManager>.Instance._0024xOb(mLoginAgentRequest, OnLoginAgentSuccess, OnLoginAgentFail);
 	}
 
-	public void LoginAgentWithCB(string _1, Action _1, Action _1)
+	public void LoginAgentWithCB(string p1, Action p2, Action p3)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			Debug.LogError("[SDKProxy]Login Agent Url is NULL!!");
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 			return;
 		}
 		if (PDSDK.Instance.m_LoginResult.Count < 3)
 		{
 			Debug.LogError("[SDKProxy]Login Agent m_LoginResult is error!!");
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 			return;
 		}
-		string text = string.Format("{0}?{1}={2}&{3}={4}&{5}={6}&{7}={8}", _1, "opcode", WWW.EscapeURL(PDSDK.Instance.m_LoginResult.get_Item(1)), "channelId", WWW.EscapeURL(PDSDK.Instance.m_LoginResult.get_Item(2)), "data", WWW.EscapeURL(PDSDK.Instance.m_LoginResult.get_Item(0)), "deviceId", WWW.EscapeURL(PDSDK.Instance.GetDeviceID()));
+		string text = string.Format("{0}?{1}={2}&{3}={4}&{5}={6}&{7}={8}", p1, "opcode", WWW.EscapeURL(PDSDK.Instance.m_LoginResult.get_Item(1)), "channelId", WWW.EscapeURL(PDSDK.Instance.m_LoginResult.get_Item(2)), "data", WWW.EscapeURL(PDSDK.Instance.m_LoginResult.get_Item(0)), "deviceId", WWW.EscapeURL(PDSDK.Instance.GetDeviceID()));
 		Debug.Log($"[SDKProxy] LoginAgent start {text}");
-		mLoginAgentRequest = MonoSingleton<HttpManager>.Instance._0024qob(text, 10);
-		MonoSingleton<HttpManager>.Instance._0024rob(mLoginAgentRequest, (UnityWebRequest unityWebRequest) =>
+		mLoginAgentRequest = MonoSingleton<HttpManager>.Instance._0024wOb(text, 10);
+		MonoSingleton<HttpManager>.Instance._0024xOb(mLoginAgentRequest, (UnityWebRequest unityWebRequest) =>
 		{
 			try
 			{
@@ -179,9 +179,9 @@ public class SDKProxy : Singleton<SDKProxy>
 					Token = jsonData["token"].ToString();
 					meState = E_STATE.E_LOGIN_AGENT;
 					Debug.Log("[SDKProxy]SDK LoginAgent Success!");
-					if (_1 != null)
+					if (p2 != null)
 					{
-						_1();
+						p2();
 					}
 					Event(4);
 					Event(7);
@@ -190,69 +190,69 @@ public class SDKProxy : Singleton<SDKProxy>
 				{
 					string text3 = jsonData["error"].ToString();
 					HandleSDKError(text3);
-					if (_1 != null)
+					if (p3 != null)
 					{
-						_1();
+						p3();
 					}
-					Singleton<EventManager>.Instance._0024VNb(EventID.LOGINAGENT_FAIL, text3);
+					Singleton<EventManager>.Instance._0024BOb(EventID.LOGINAGENT_FAIL, text3);
 				}
 			}
 			catch (Exception ex)
 			{
-				HandleSDKError(ex.Message, _1: true);
-				if (_1 != null)
+				HandleSDKError(ex.Message, p2: true);
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
-				Singleton<EventManager>.Instance._0024VNb(EventID.LOGINAGENT_FAIL, ex.Message);
+				Singleton<EventManager>.Instance._0024BOb(EventID.LOGINAGENT_FAIL, ex.Message);
 			}
-		}, delegate
+		}, (UnityWebRequest unityWebRequest) =>
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
-			Singleton<EventManager>.Instance._0024VNb(EventID.LOGINAGENT_FAIL, "Fail");
+			Singleton<EventManager>.Instance._0024BOb(EventID.LOGINAGENT_FAIL, "Fail");
 		});
 	}
 
-	public void HandleSDKError(string _1, bool _1 = false)
+	public void HandleSDKError(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
 			Logout();
 		}
-		Debug.LogError("Handle SDK Error: " + _1);
+		Debug.LogError("Handle SDK Error: " + p1);
 	}
 
-	public void StartGame(string _1)
+	public void StartGame(string p1)
 	{
 		if (IsInit)
 		{
-			Debug.Log("[SDKProxy] StartGame: " + _1);
-			PDSDK.Instance.StartGame(_1);
+			Debug.Log("[SDKProxy] StartGame: " + p1);
+			PDSDK.Instance.StartGame(p1);
 		}
 		else
 		{
-			Debug.LogError("[SDKProxy] StartGame Fail: SDKProxy is not init! " + _1);
+			Debug.LogError("[SDKProxy] StartGame Fail: SDKProxy is not init! " + p1);
 		}
 	}
 
-	public void DoBindPushAccount(string _1)
+	public void DoBindPushAccount(string p1)
 	{
 		if (IsInit)
 		{
-			Debug.Log("[SDKProxy] DoBindPushAccount: " + _1);
-			PDSDK.Instance.bindPushAccount(_1);
+			Debug.Log("[SDKProxy] DoBindPushAccount: " + p1);
+			PDSDK.Instance.bindPushAccount(p1);
 		}
 	}
 
-	public void DoSetExtData(string _1, string _1)
+	public void DoSetExtData(string p1, string p2)
 	{
 		if (IsInit)
 		{
-			Debug.Log($"[SDKProxy] DoSetExtData: Key: {_1}  Value: {_1}");
-			PDSDK.Instance.doSetExtData(_1, _1);
+			Debug.Log($"[SDKProxy] DoSetExtData: Key: {p1}  Value: {p2}");
+			PDSDK.Instance.doSetExtData(p1, p2);
 		}
 		else
 		{
@@ -268,11 +268,11 @@ public class SDKProxy : Singleton<SDKProxy>
 		}
 	}
 
-	public void WebInvestigation(int _1)
+	public void WebInvestigation(int p1)
 	{
 		if (IsInit)
 		{
-			string text = $"{{\"tag\":\"{_1}\"}}";
+			string text = $"{{\"tag\":\"{p1}\"}}";
 			Debug.Log($"[SDKProxy]WebInvestigation: {text}  ");
 			PDSDK.Instance.callWebView("title", 1, 3, "enq", text);
 			PDSDK.m_eventDoQuestionSucceed = OnWebInvestigationSuccess;
@@ -280,37 +280,37 @@ public class SDKProxy : Singleton<SDKProxy>
 		}
 	}
 
-	public void WebAction(string _1, string _1 = "", string _1 = "tag")
+	public void WebAction(string p1, string p2 = "", string p3 = "tag")
 	{
 		if (IsInit)
 		{
 			string text = "";
-			if (!string.IsNullOrEmpty(_1))
+			if (!string.IsNullOrEmpty(p2))
 			{
-				text = $"{{\"{_1}\":\"{_1}\"}}";
+				text = $"{{\"{p3}\":\"{p2}\"}}";
 			}
 			Debug.Log($"[SDKProxy]WebAction: {text}  ");
-			PDSDK.Instance.callWebView("title", 1, 3, _1, text);
+			PDSDK.Instance.callWebView("title", 1, 3, p1, text);
 			PDSDK.m_eventDoWebActionSucceed = OnWebActionSuccess;
 			PDSDK.m_eventDoWebActionFailed = OnWebActionFail;
 		}
 	}
 
-	public void WebAction(string _1, List<string> _1, List<string> _1)
+	public void WebAction(string p1, List<string> p2, List<string> p3)
 	{
 		if (!IsInit)
 		{
 			return;
 		}
 		string text = "";
-		if (_1 != null && _1 != null && _1.Count == _1.Count)
+		if (p3 != null && p2 != null && p3.Count == p2.Count)
 		{
 			StringBuilder stringBuilder = new StringBuilder();
 			stringBuilder.Append("{");
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p3.Count; i++)
 			{
-				stringBuilder.Append($"\"{_1.get_Item(i)}\":\"{_1.get_Item(i)}\"");
-				if (i != _1.Count - 1)
+				stringBuilder.Append($"\"{p2.get_Item(i)}\":\"{p3.get_Item(i)}\"");
+				if (i != p3.Count - 1)
 				{
 					stringBuilder.Append(",");
 				}
@@ -319,7 +319,7 @@ public class SDKProxy : Singleton<SDKProxy>
 			text = stringBuilder.ToString();
 		}
 		Debug.Log($"[SDKProxy]WebAction: {text}  ");
-		PDSDK.Instance.callWebView("title", 1, 3, _1, text);
+		PDSDK.Instance.callWebView("title", 1, 3, p1, text);
 		PDSDK.m_eventDoWebActionSucceed = OnWebActionSuccess;
 		PDSDK.m_eventDoWebActionFailed = OnWebActionFail;
 	}
@@ -372,7 +372,7 @@ public class SDKProxy : Singleton<SDKProxy>
 				Debug.LogError("GetWeiXinCode: Failed to get ProjectLPlayerContext");
 				return string.Empty;
 			}
-			return PDSDK.Instance.MakeRoleExchangeCode("61", "like", "1", projectUPlayerContext.GamePlayer._0024ojD());
+			return PDSDK.Instance.MakeRoleExchangeCode("61", "like", "1", projectUPlayerContext.GamePlayer._0024qkD());
 		}
 		return "";
 	}
@@ -414,7 +414,7 @@ public class SDKProxy : Singleton<SDKProxy>
 		}
 	}
 
-	public string GetStartGameOrCreateRoleJsonString(LoginUIServerInfo.ServerInfo _1, int _1)
+	public string GetStartGameOrCreateRoleJsonString(LoginUIServerInfo.ServerInfo p1, int p2)
 	{
 		JsonData jsonData = new JsonData();
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext))
@@ -422,7 +422,7 @@ public class SDKProxy : Singleton<SDKProxy>
 			Debug.LogError("StartGameJsonString: Failed to get ProjectLPlayerContext");
 			return string.Empty;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("StartGameJsonString: Failed to GetCurrentSelectServerInfo");
 			return string.Empty;
@@ -432,54 +432,54 @@ public class SDKProxy : Singleton<SDKProxy>
 			Debug.LogError("StartGameJsonString: si.m_sdkPlatformUserID is null.");
 			return string.Empty;
 		}
-		if (string.IsNullOrEmpty(projectUPlayerContext.GamePlayer._0024ojD()))
+		if (string.IsNullOrEmpty(projectUPlayerContext.GamePlayer._0024qkD()))
 		{
 			Debug.LogError("StartGameJsonString: pc.GetUserId() is null.");
 			return string.Empty;
 		}
-		jsonData["RoleId"] = projectUPlayerContext.GamePlayer._0024ojD();
+		jsonData["RoleId"] = projectUPlayerContext.GamePlayer._0024qkD();
 		jsonData["GameUid"] = UserId;
-		jsonData["RoleLevel"] = projectUPlayerContext.GamePlayer._0024uiD().ToString();
-		jsonData["ServerId"] = _1.m_serverId;
-		jsonData["ServerName"] = _1.m_serverName;
-		switch (_1)
+		jsonData["RoleLevel"] = projectUPlayerContext.GamePlayer._0024wjD().ToString();
+		jsonData["ServerId"] = p1.m_serverId;
+		jsonData["ServerName"] = p1.m_serverName;
+		switch (p2)
 		{
 		case 0:
-			jsonData["GameName"] = projectUPlayerContext.GamePlayer._0024tiD();
+			jsonData["GameName"] = projectUPlayerContext.GamePlayer._0024vjD();
 			break;
 		case 1:
 			jsonData["RoleName"] = "无";
 			break;
 		case 2:
-			jsonData["RoleName"] = (projectUPlayerContext.GamePlayer._0024EJD() ? projectUPlayerContext.GamePlayer._0024tiD() : "无");
+			jsonData["RoleName"] = (projectUPlayerContext.GamePlayer._0024GKD() ? projectUPlayerContext.GamePlayer._0024vjD() : "无");
 			break;
 		}
-		jsonData["Balance"] = projectUPlayerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Crystal);
+		jsonData["Balance"] = projectUPlayerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_Crystal);
 		jsonData["PartyName"] = "";
 		jsonData["VipLevel"] = 0;
 		jsonData["PushInfo"] = string.Empty;
-		if (_1 == 0 || _1 == 1)
+		if (p2 == 0 || p2 == 1)
 		{
-			jsonData["RoleCreateTime"] = CommonUtility.UnixTimeStampFrom(projectUPlayerContext.GamePlayer._0024cID().ToUniversalTime());
+			jsonData["RoleCreateTime"] = CommonUtility.UnixTimeStampFrom(projectUPlayerContext.GamePlayer._0024eJD().ToUniversalTime());
 		}
 		return jsonData.ToJson();
 	}
 
-	public void Event(int _1, string _1 = "")
+	public void Event(int p1, string p2 = "")
 	{
 		if (IsInit)
 		{
-			Debug.Log($"[SDKProxy]SDK Event: ID: {_1}  Content: {_1}");
-			PDSDK.Instance.printGameEventLog(_1.ToString(), _1);
+			Debug.Log($"[SDKProxy]SDK Event: ID: {p1}  Content: {p2}");
+			PDSDK.Instance.printGameEventLog(p1.ToString(), p2);
 		}
 	}
 
-	public void Event(string _1, string _1 = "")
+	public void Event(string p1, string p2 = "")
 	{
 		if (IsInit)
 		{
-			Debug.Log($"[SDKProxy]SDK Event: ID: {_1}  Content: {_1}");
-			PDSDK.Instance.printGameEventLog(_1, _1);
+			Debug.Log($"[SDKProxy]SDK Event: ID: {p1}  Content: {p2}");
+			PDSDK.Instance.printGameEventLog(p1, p2);
 		}
 	}
 
@@ -536,7 +536,7 @@ public class SDKProxy : Singleton<SDKProxy>
 		}
 	}
 
-	public void ScreenRecord(bool _1)
+	public void ScreenRecord(bool p1)
 	{
 	}
 
@@ -544,12 +544,12 @@ public class SDKProxy : Singleton<SDKProxy>
 	{
 	}
 
-	public void SDKRedPointNotify(int _1, string _1)
+	public void SDKRedPointNotify(int p1, string p2)
 	{
 		if (IsInit)
 		{
-			Debug.Log($"[SDKProxy] SDKRedPointNotify  SDKRedPointNotify {_1} {_1}");
-			PDSDK.Instance.noticeCenterState(_1, _1);
+			Debug.Log($"[SDKProxy] SDKRedPointNotify  SDKRedPointNotify {p1} {p2}");
+			PDSDK.Instance.noticeCenterState(p1, p2);
 		}
 	}
 
@@ -563,55 +563,55 @@ public class SDKProxy : Singleton<SDKProxy>
 		}
 	}
 
-	public void UploadBattleLog(string _1, bool _1 = true)
+	public void UploadBattleLog(string p1, bool p2 = true)
 	{
-		string text = string.Format("{0}?{1}={2}&{3}={4}&{5}={6}", "http://game-sdkbi.zlongame.com:9081/pd-bi-log-service/UploadHttpServlet", "appkey", "1571725187985", "type", _1 ? "fight" : "battlereport", "log", _1);
+		string text = string.Format("{0}?{1}={2}&{3}={4}&{5}={6}", "http://game-sdkbi.zlongame.com:9081/pd-bi-log-service/UploadHttpServlet", "appkey", "1571725187985", "type", p2 ? "fight" : "battlereport", "log", p1);
 		Debug.Log($"[SDKProxy] UploadBattleLog start {text}");
-		mUploadBattleLog = MonoSingleton<HttpManager>.Instance._0024qob(text, 10);
-		MonoSingleton<HttpManager>.Instance._0024rob(mUploadBattleLog, PDSDK_OnUploadBattleLogSuccess, PDSDK_OnUploadBattleLogFail);
+		mUploadBattleLog = MonoSingleton<HttpManager>.Instance._0024wOb(text, 10);
+		MonoSingleton<HttpManager>.Instance._0024xOb(mUploadBattleLog, PDSDK_OnUploadBattleLogSuccess, PDSDK_OnUploadBattleLogFail);
 	}
 
-	public void DoOpenURI(string _1)
+	public void DoOpenURI(string p1)
 	{
-		PDSDK.Instance.doOpenURI(_1);
+		PDSDK.Instance.doOpenURI(p1);
 	}
 
-	private void PDSK_OnLoginCB(bool _1)
+	private void PDSK_OnLoginCB(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			Debug.Log("[SDKProxy]SDK Login Success!");
 			meState = E_STATE.E_LOGIN;
-			Singleton<EventManager>.Instance._0024VNb(EventID.SDK_LOGIN_SUCCESS, PDSDK.Instance.m_LoginResult);
+			Singleton<EventManager>.Instance._0024BOb(EventID.SDK_LOGIN_SUCCESS, PDSDK.Instance.m_LoginResult);
 			PDSDK.Instance.doOpenCertification();
 		}
 		else
 		{
 			Debug.LogError("SDK Login Error!");
-			Singleton<EventManager>.Instance._0024VNb(EventID.SDK_LOGIN_FAIL, PDSDK.GetLastErrorMsg());
+			Singleton<EventManager>.Instance._0024BOb(EventID.SDK_LOGIN_FAIL, PDSDK.GetLastErrorMsg());
 		}
 	}
 
-	public void PDSK_OnLogoutCB(bool _1)
+	public void PDSK_OnLogoutCB(bool p1)
 	{
 		if (GetSwitchUser())
 		{
-			if (_1)
+			if (p1)
 			{
 				Debug.Log("[SDKProxy]SDK Logout Success!");
 				meState = E_STATE.E_INIT;
-				Singleton<EventManager>.Instance._0024vNb(EventID.SDK_LOGOUT_SUCCESS);
+				Singleton<EventManager>.Instance._0024bOb(EventID.SDK_LOGOUT_SUCCESS);
 			}
 			else
 			{
 				Debug.LogError("SDK Logout Error!");
-				Singleton<EventManager>.Instance._0024VNb(EventID.SDK_LOGOUT_FAIL, PDSDK.GetLastErrorMsg());
+				Singleton<EventManager>.Instance._0024BOb(EventID.SDK_LOGOUT_FAIL, PDSDK.GetLastErrorMsg());
 			}
 		}
-		else if (_1)
+		else if (p1)
 		{
 			Debug.Log("[SDKProxy]SDK Logout Success From Other SDK!");
-			if (Singleton<ProjectUGameStateMachine>.Instance._0024GOb() == ProjectUGameStateMachine.E_GAMESTATE.E_LOGIN)
+			if (Singleton<ProjectUGameStateMachine>.Instance._0024opb() == ProjectUGameStateMachine.E_GAMESTATE.E_LOGIN)
 			{
 				Debug.Log("[SDKProxy]SDK Logout Success From Other SDK! In Login Menu");
 				meState = E_STATE.E_INIT;
@@ -623,18 +623,18 @@ public class SDKProxy : Singleton<SDKProxy>
 				meState = E_STATE.E_INIT;
 				LoginUITask.m_isReturnToLoginAndLogin = true;
 			}
-			Singleton<EventManager>.Instance._0024vNb(EventID.SDK_LOGOUT_SUCCESS);
+			Singleton<EventManager>.Instance._0024bOb(EventID.SDK_LOGOUT_SUCCESS);
 		}
 		else
 		{
 			Debug.LogError("SDK Logout Error From Other SDK!");
-			Singleton<EventManager>.Instance._0024VNb(EventID.SDK_LOGOUT_FAIL, PDSDK.GetLastErrorMsg());
+			Singleton<EventManager>.Instance._0024BOb(EventID.SDK_LOGOUT_FAIL, PDSDK.GetLastErrorMsg());
 		}
 	}
 
-	private void PDSDK_OnInitCB(bool _1)
+	private void PDSDK_OnInitCB(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			Debug.Log("[SDKProxy]SDK Init Success!");
 			if (meState == E_STATE.E_UN_INIT)
@@ -651,52 +651,52 @@ public class SDKProxy : Singleton<SDKProxy>
 				PDSDK.Instance.m_eventOnMemoryWarning += PDSDK_OnLowMemory;
 				Event(1);
 			}
-			Singleton<EventManager>.Instance._0024vNb(EventID.SDK_INIT_SUCCESS);
+			Singleton<EventManager>.Instance._0024bOb(EventID.SDK_INIT_SUCCESS);
 		}
 		else
 		{
 			Debug.LogError("[SDKProxy]SDK Init Error!");
-			Singleton<EventManager>.Instance._0024VNb(EventID.SDK_INIT_FAIL, PDSDK.GetLastErrorMsg());
+			Singleton<EventManager>.Instance._0024BOb(EventID.SDK_INIT_FAIL, PDSDK.GetLastErrorMsg());
 		}
 	}
 
-	private void PDSDK_OnQRLoginCB(bool _1)
+	private void PDSDK_OnQRLoginCB(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			Debug.Log("[SDKProxy]SDK QRCODE Success!");
-			Singleton<EventManager>.Instance._0024vNb(EventID.SDK_QRCODE_SUCCESS);
+			Singleton<EventManager>.Instance._0024bOb(EventID.SDK_QRCODE_SUCCESS);
 		}
 		else
 		{
 			Debug.LogError("[SDKProxy]SDK QRCODE Error!");
-			Singleton<EventManager>.Instance._0024VNb(EventID.SDK_QRCODE_FAIL, PDSDK.GetLastErrorMsg());
+			Singleton<EventManager>.Instance._0024BOb(EventID.SDK_QRCODE_FAIL, PDSDK.GetLastErrorMsg());
 		}
 	}
 
-	private void PDSDK_OnSwitchUserCB(bool _1)
+	private void PDSDK_OnSwitchUserCB(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			Debug.Log("[SDKProxy]SDK Switch User Success!");
-			GameManager.Instance.Return2Login(_1: true);
-			PDSK_OnLoginCB(_1: true);
-			Singleton<EventManager>.Instance._0024vNb(EventID.SDK_SWITCHUSER_SUCCESS);
+			GameManager.Instance.Return2Login(p1: true);
+			PDSK_OnLoginCB(p1: true);
+			Singleton<EventManager>.Instance._0024bOb(EventID.SDK_SWITCHUSER_SUCCESS);
 		}
 		else
 		{
 			Debug.LogError("SDK Switch User Error!");
-			Singleton<EventManager>.Instance._0024VNb(EventID.SDK_SWITCHUSER_FAIL, PDSDK.GetLastErrorMsg());
+			Singleton<EventManager>.Instance._0024BOb(EventID.SDK_SWITCHUSER_FAIL, PDSDK.GetLastErrorMsg());
 		}
 	}
 
-	private void OnLoginAgentSuccess(UnityWebRequest _1)
+	private void OnLoginAgentSuccess(UnityWebRequest p1)
 	{
 		try
 		{
-			JsonData jsonData = JsonMapper.ToObject(_1.downloadHandler.text);
+			JsonData jsonData = JsonMapper.ToObject(p1.downloadHandler.text);
 			string text = jsonData["status"].ToString();
-			Debug.Log("[SDKProxy] OnLoginAgentSuccess: " + _1.downloadHandler.text);
+			Debug.Log("[SDKProxy] OnLoginAgentSuccess: " + p1.downloadHandler.text);
 			if (text == "ok")
 			{
 				PlatformName = jsonData["platformName"].ToString();
@@ -704,7 +704,7 @@ public class SDKProxy : Singleton<SDKProxy>
 				Token = jsonData["token"].ToString();
 				meState = E_STATE.E_LOGIN_AGENT;
 				Debug.Log("[SDKProxy]SDK LoginAgent Success!");
-				Singleton<EventManager>.Instance._0024vNb(EventID.LOGINAGENT_SUCCESS);
+				Singleton<EventManager>.Instance._0024bOb(EventID.LOGINAGENT_SUCCESS);
 				Event(4);
 				Event(7);
 			}
@@ -712,92 +712,92 @@ public class SDKProxy : Singleton<SDKProxy>
 			{
 				string text2 = jsonData["error"].ToString();
 				HandleSDKError(text2);
-				Singleton<EventManager>.Instance._0024VNb(EventID.LOGINAGENT_FAIL, text2);
+				Singleton<EventManager>.Instance._0024BOb(EventID.LOGINAGENT_FAIL, text2);
 			}
 		}
 		catch (Exception ex)
 		{
-			HandleSDKError(ex.Message, _1: true);
-			Singleton<EventManager>.Instance._0024VNb(EventID.LOGINAGENT_FAIL, ex.Message);
+			HandleSDKError(ex.Message, p2: true);
+			Singleton<EventManager>.Instance._0024BOb(EventID.LOGINAGENT_FAIL, ex.Message);
 		}
 	}
 
-	private void OnLoginAgentFail(UnityWebRequest _1)
+	private void OnLoginAgentFail(UnityWebRequest p1)
 	{
-		Debug.LogError("[SDKProxy] OnLoginAgentFail: " + _1.error);
-		HandleSDKError(_1.error);
-		Singleton<EventManager>.Instance._0024VNb(EventID.LOGINAGENT_FAIL, _1.error);
+		Debug.LogError("[SDKProxy] OnLoginAgentFail: " + p1.error);
+		HandleSDKError(p1.error);
+		Singleton<EventManager>.Instance._0024BOb(EventID.LOGINAGENT_FAIL, p1.error);
 	}
 
 	private void OnWebInvestigationSuccess()
 	{
 		Debug.Log("[SDKProxy] OnWebInvestigationSuccess");
-		Singleton<EventManager>.Instance._0024VNb(EventID.SDK_QUESTION_SUCCESS, "");
+		Singleton<EventManager>.Instance._0024BOb(EventID.SDK_QUESTION_SUCCESS, "");
 	}
 
 	private void OnWebInvestigationFail()
 	{
 		Debug.LogError("[SDKProxy] OnWebInvestigationFail");
-		Singleton<EventManager>.Instance._0024VNb(EventID.SDK_QUESTION_FAIL, "");
+		Singleton<EventManager>.Instance._0024BOb(EventID.SDK_QUESTION_FAIL, "");
 	}
 
-	private void OnWebActionSuccess(string _1)
+	private void OnWebActionSuccess(string p1)
 	{
-		Debug.Log($"[SDKProxy] {_1} OnWebActionSuccess");
-		Singleton<EventManager>.Instance._0024VNb(EventID.SDK_WEBACTION_SUCCESS, _1);
+		Debug.Log($"[SDKProxy] {p1} OnWebActionSuccess");
+		Singleton<EventManager>.Instance._0024BOb(EventID.SDK_WEBACTION_SUCCESS, p1);
 	}
 
-	private void OnWebActionFail(string _1)
+	private void OnWebActionFail(string p1)
 	{
-		Debug.Log($"[SDKProxy] {_1} OnWebActionFail");
-		Singleton<EventManager>.Instance._0024VNb(EventID.SDK_WEBACTION_FAIL, _1);
+		Debug.Log($"[SDKProxy] {p1} OnWebActionFail");
+		Singleton<EventManager>.Instance._0024BOb(EventID.SDK_WEBACTION_FAIL, p1);
 	}
 
-	private void PDSDK_OnNoticeCenterStateSuccess(string _1)
+	private void PDSDK_OnNoticeCenterStateSuccess(string p1)
 	{
-		Debug.Log($"[SDKProxy] PDSDK_OnNoticeCenterStateSuccess {_1}");
-		Singleton<EventManager>.Instance._0024VNb(EventID.SDK_NOTIFY_REDPOINT_SUCCESS, _1);
+		Debug.Log($"[SDKProxy] PDSDK_OnNoticeCenterStateSuccess {p1}");
+		Singleton<EventManager>.Instance._0024BOb(EventID.SDK_NOTIFY_REDPOINT_SUCCESS, p1);
 	}
 
-	private void PDSDK_OnNoticeCenterStateFail(string _1)
+	private void PDSDK_OnNoticeCenterStateFail(string p1)
 	{
-		Debug.Log($"[SDKProxy] PDSDK_OnNoticeCenterStateFail {_1}");
-		Singleton<EventManager>.Instance._0024VNb(EventID.SDK_NOTIFY_REDPOINT_FAIL, _1);
+		Debug.Log($"[SDKProxy] PDSDK_OnNoticeCenterStateFail {p1}");
+		Singleton<EventManager>.Instance._0024BOb(EventID.SDK_NOTIFY_REDPOINT_FAIL, p1);
 	}
 
-	private void PDSDK_OnWebFaqCB(bool _1)
+	private void PDSDK_OnWebFaqCB(bool p1)
 	{
-		Debug.Log($"[SDKProxy] PDSDK_OnWebFaqCB {_1}");
-		Singleton<EventManager>.Instance._0024VNb(EventID.SDK_WEBFAQ_CB, _1);
+		Debug.Log($"[SDKProxy] PDSDK_OnWebFaqCB {p1}");
+		Singleton<EventManager>.Instance._0024BOb(EventID.SDK_WEBFAQ_CB, p1);
 	}
 
-	private void PDSDK_OnUploadBattleLogSuccess(UnityWebRequest _1)
+	private void PDSDK_OnUploadBattleLogSuccess(UnityWebRequest p1)
 	{
-		Debug.Log($"[SDKProxy] OnUploadBattleLogSuccess {_1.downloadHandler.text}");
-		Singleton<EventManager>.Instance._0024VNb(EventID.SDK_UPLOADBATTLELOG_SUCCESS, _1.downloadHandler.text);
+		Debug.Log($"[SDKProxy] OnUploadBattleLogSuccess {p1.downloadHandler.text}");
+		Singleton<EventManager>.Instance._0024BOb(EventID.SDK_UPLOADBATTLELOG_SUCCESS, p1.downloadHandler.text);
 	}
 
-	private void PDSDK_OnUploadBattleLogFail(UnityWebRequest _1)
+	private void PDSDK_OnUploadBattleLogFail(UnityWebRequest p1)
 	{
-		Debug.Log($"[SDKProxy] OnUploadBattleLogFail {_1.error}");
-		Singleton<EventManager>.Instance._0024vNb(EventID.SDK_UPLOADBATTLELOG_FAIL);
+		Debug.Log($"[SDKProxy] OnUploadBattleLogFail {p1.error}");
+		Singleton<EventManager>.Instance._0024bOb(EventID.SDK_UPLOADBATTLELOG_FAIL);
 	}
 
-	public void Share(int _1, int _1 = 0, int _1 = 0, ulong _1 = 0uL, Action _1 = null)
+	public void Share(int p1, int p2 = 0, int p3 = 0, ulong p4 = 0uL, Action p5 = null)
 	{
-		Debug.Log($"UIUtility:Share Platform:{_1} heroId:{_1} archiveId:{_1} operationalActivityInstanceId:{_1}");
+		Debug.Log($"UIUtility:Share Platform:{p1} heroId:{p2} archiveId:{p3} operationalActivityInstanceId:{p4}");
 		TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CanNotShareOnWindows);
-		_1?.Invoke();
+		p5?.Invoke();
 	}
 
-	public void SetPayItemPrice(double _1)
+	public void SetPayItemPrice(double p1)
 	{
-		mdPrice = _1;
+		mdPrice = p1;
 	}
 
-	private void PDSDK_OnOnPaySuccess(bool _1)
+	private void PDSDK_OnOnPaySuccess(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			Event("AD_purchase", mdPrice.ToString("F2"));
 		}

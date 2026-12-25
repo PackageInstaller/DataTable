@@ -223,7 +223,7 @@ public sealed class ConfigDataGuildExpeditionBossInfo : IMessage<ConfigDataGuild
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string LevelDescStrKey
@@ -238,7 +238,7 @@ public sealed class ConfigDataGuildExpeditionBossInfo : IMessage<ConfigDataGuild
 		}
 	}
 
-	public string LevelDesc => ConfigDataUtils._0024MGb(LevelDescStrKey);
+	public string LevelDesc => ConfigDataUtils._0024Shb(LevelDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGuildExpeditionBossInfo()
@@ -246,23 +246,23 @@ public sealed class ConfigDataGuildExpeditionBossInfo : IMessage<ConfigDataGuild
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGuildExpeditionBossInfo(ConfigDataGuildExpeditionBossInfo _1)
+	public ConfigDataGuildExpeditionBossInfo(ConfigDataGuildExpeditionBossInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharacterCount_ = _1.CharacterCount_;
-		CondList_ = _1.CondList_.Clone();
-		PlayerNumber_ = _1.PlayerNumber_;
-		Fight_ = _1.Fight_;
-		DropReward_ = _1.DropReward_;
-		DropReward0_ = _1.DropReward0_;
-		DropReward3_ = _1.DropReward3_;
-		DropReward6_ = _1.DropReward6_;
-		Spine_ = _1.Spine_;
-		ItemIcon_ = _1.ItemIcon_;
-		NameStrKey_ = _1.NameStrKey_;
-		LevelDescStrKey_ = _1.LevelDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharacterCount_ = p1.CharacterCount_;
+		CondList_ = p1.CondList_.Clone();
+		PlayerNumber_ = p1.PlayerNumber_;
+		Fight_ = p1.Fight_;
+		DropReward_ = p1.DropReward_;
+		DropReward0_ = p1.DropReward0_;
+		DropReward3_ = p1.DropReward3_;
+		DropReward6_ = p1.DropReward6_;
+		Spine_ = p1.Spine_;
+		ItemIcon_ = p1.ItemIcon_;
+		NameStrKey_ = p1.NameStrKey_;
+		LevelDescStrKey_ = p1.LevelDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -272,75 +272,75 @@ public sealed class ConfigDataGuildExpeditionBossInfo : IMessage<ConfigDataGuild
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGuildExpeditionBossInfo);
+		return Equals(p1 as ConfigDataGuildExpeditionBossInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGuildExpeditionBossInfo _1)
+	public bool Equals(ConfigDataGuildExpeditionBossInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CharacterCount != _1.CharacterCount)
+		if (CharacterCount != p1.CharacterCount)
 		{
 			return false;
 		}
-		if (!CondList_.Equals(_1.CondList_))
+		if (!CondList_.Equals(p1.CondList_))
 		{
 			return false;
 		}
-		if (PlayerNumber != _1.PlayerNumber)
+		if (PlayerNumber != p1.PlayerNumber)
 		{
 			return false;
 		}
-		if (Fight != _1.Fight)
+		if (Fight != p1.Fight)
 		{
 			return false;
 		}
-		if (DropReward != _1.DropReward)
+		if (DropReward != p1.DropReward)
 		{
 			return false;
 		}
-		if (DropReward0 != _1.DropReward0)
+		if (DropReward0 != p1.DropReward0)
 		{
 			return false;
 		}
-		if (DropReward3 != _1.DropReward3)
+		if (DropReward3 != p1.DropReward3)
 		{
 			return false;
 		}
-		if (DropReward6 != _1.DropReward6)
+		if (DropReward6 != p1.DropReward6)
 		{
 			return false;
 		}
-		if (Spine != _1.Spine)
+		if (Spine != p1.Spine)
 		{
 			return false;
 		}
-		if (ItemIcon != _1.ItemIcon)
+		if (ItemIcon != p1.ItemIcon)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (LevelDescStrKey != _1.LevelDescStrKey)
+		if (LevelDescStrKey != p1.LevelDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -410,72 +410,72 @@ public sealed class ConfigDataGuildExpeditionBossInfo : IMessage<ConfigDataGuild
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CharacterCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharacterCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharacterCount);
 		}
-		CondList_.WriteTo(_1, _repeated_CondList_codec);
+		CondList_.WriteTo(p1, _repeated_CondList_codec);
 		if (PlayerNumber != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PlayerNumber);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PlayerNumber);
 		}
 		if (Fight != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Fight);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Fight);
 		}
 		if (DropReward != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(DropReward);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(DropReward);
 		}
 		if (DropReward0 != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(DropReward0);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(DropReward0);
 		}
 		if (DropReward3 != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(DropReward3);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(DropReward3);
 		}
 		if (DropReward6 != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(DropReward6);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(DropReward6);
 		}
 		if (Spine != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(Spine);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(Spine);
 		}
 		if (ItemIcon.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(ItemIcon);
+			p1.WriteRawTag(98);
+			p1.WriteString(ItemIcon);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameStrKey);
 		}
 		if (LevelDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(LevelDescStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(LevelDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -540,24 +540,24 @@ public sealed class ConfigDataGuildExpeditionBossInfo : IMessage<ConfigDataGuild
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGuildExpeditionBossInfo _1)
+	public void MergeFrom(ConfigDataGuildExpeditionBossInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CharacterCount != 0)
+		if (p1.CharacterCount != 0)
 		{
-			CharacterCount = _1.CharacterCount;
+			CharacterCount = p1.CharacterCount;
 		}
 		if (CondList_ == CommonFields.DefaultExpeditionCondInfos)
 		{
 			CondList_ = CommonFields.TempExpeditionCondInfos;
-			CondList_.Add(_1.CondList_);
+			CondList_.Add(p1.CondList_);
 			if (CondList_.Count != 0)
 			{
 				CommonFields.TempExpeditionCondInfos = new RepeatedField<ExpeditionCondInfo>();
@@ -569,73 +569,73 @@ public sealed class ConfigDataGuildExpeditionBossInfo : IMessage<ConfigDataGuild
 		}
 		else
 		{
-			CondList_.Add(_1.CondList_);
+			CondList_.Add(p1.CondList_);
 		}
-		if (_1.PlayerNumber != 0)
+		if (p1.PlayerNumber != 0)
 		{
-			PlayerNumber = _1.PlayerNumber;
+			PlayerNumber = p1.PlayerNumber;
 		}
-		if (_1.Fight != 0)
+		if (p1.Fight != 0)
 		{
-			Fight = _1.Fight;
+			Fight = p1.Fight;
 		}
-		if (_1.DropReward != 0)
+		if (p1.DropReward != 0)
 		{
-			DropReward = _1.DropReward;
+			DropReward = p1.DropReward;
 		}
-		if (_1.DropReward0 != 0)
+		if (p1.DropReward0 != 0)
 		{
-			DropReward0 = _1.DropReward0;
+			DropReward0 = p1.DropReward0;
 		}
-		if (_1.DropReward3 != 0)
+		if (p1.DropReward3 != 0)
 		{
-			DropReward3 = _1.DropReward3;
+			DropReward3 = p1.DropReward3;
 		}
-		if (_1.DropReward6 != 0)
+		if (p1.DropReward6 != 0)
 		{
-			DropReward6 = _1.DropReward6;
+			DropReward6 = p1.DropReward6;
 		}
-		if (_1.Spine != 0)
+		if (p1.Spine != 0)
 		{
-			Spine = _1.Spine;
+			Spine = p1.Spine;
 		}
-		if (_1.ItemIcon.Length != 0)
+		if (p1.ItemIcon.Length != 0)
 		{
-			ItemIcon = _1.ItemIcon;
+			ItemIcon = p1.ItemIcon;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.LevelDescStrKey.Length != 0)
+		if (p1.LevelDescStrKey.Length != 0)
 		{
-			LevelDescStrKey = _1.LevelDescStrKey;
+			LevelDescStrKey = p1.LevelDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CharacterCount = _1.ReadInt32();
+				CharacterCount = p1.ReadInt32();
 				break;
 			case 34u:
 				if (CondList_ == CommonFields.DefaultExpeditionCondInfos)
 				{
 					CondList_ = CommonFields.TempExpeditionCondInfos;
-					CondList_.AddEntriesFrom(_1, _repeated_CondList_codec);
+					CondList_.AddEntriesFrom(p1, _repeated_CondList_codec);
 					if (CondList_.Count != 0)
 					{
 						CommonFields.TempExpeditionCondInfos = new RepeatedField<ExpeditionCondInfo>();
@@ -647,38 +647,38 @@ public sealed class ConfigDataGuildExpeditionBossInfo : IMessage<ConfigDataGuild
 				}
 				else
 				{
-					CondList_.AddEntriesFrom(_1, _repeated_CondList_codec);
+					CondList_.AddEntriesFrom(p1, _repeated_CondList_codec);
 				}
 				break;
 			case 40u:
-				PlayerNumber = _1.ReadInt32();
+				PlayerNumber = p1.ReadInt32();
 				break;
 			case 48u:
-				Fight = _1.ReadInt32();
+				Fight = p1.ReadInt32();
 				break;
 			case 56u:
-				DropReward = _1.ReadInt32();
+				DropReward = p1.ReadInt32();
 				break;
 			case 64u:
-				DropReward0 = _1.ReadInt32();
+				DropReward0 = p1.ReadInt32();
 				break;
 			case 72u:
-				DropReward3 = _1.ReadInt32();
+				DropReward3 = p1.ReadInt32();
 				break;
 			case 80u:
-				DropReward6 = _1.ReadInt32();
+				DropReward6 = p1.ReadInt32();
 				break;
 			case 88u:
-				Spine = _1.ReadInt32();
+				Spine = p1.ReadInt32();
 				break;
 			case 98u:
-				ItemIcon = string.Intern(_1.ReadString());
+				ItemIcon = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				LevelDescStrKey = string.Intern(_1.ReadString());
+				LevelDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

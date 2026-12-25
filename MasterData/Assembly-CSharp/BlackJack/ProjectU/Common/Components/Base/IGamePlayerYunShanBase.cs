@@ -5,41 +5,41 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerYunShanBase
 {
-	bool _0024OFe(int _1);
+	bool _0024zGe(int p1);
 
-	bool _0024DFD(int _1, int _1);
+	bool _0024FGD(int p1, int p2);
 
-	bool _0024pFe(int _1, out int _1);
+	bool _0024ZGe(int p1, out int p2);
 
-	IEnumerable<IStaticActor> _0024PFe(int _1);
+	IEnumerable<IStaticActor> _0024ahe(int p1);
 
-	bool _0024qFe(int _1, out int _1);
+	bool _0024Ahe(int p1, out int p2);
 
-	bool _0024QFe(int _1, YunShanEventBattleParam _1, out int _1);
+	bool _0024bhe(int p1, YunShanEventBattleParam p2, out int p3);
 
-	void _0024rFe(int _1, out int _1, out int _1);
+	void _0024Bhe(int p1, out int p2, out int p3);
 
-	bool _0024RFe(int _1, int _1, ushort _1, int _1, out int _1);
+	bool _0024che(int p1, int p2, ushort p3, int p4, out int p5);
 
-	bool _0024sFe(int _1, int _1, ushort _1, out int _1);
+	bool _0024Che(int p1, int p2, ushort p3, out int p4);
 
-	bool _0024SFe(int _1, int _1, bool _1, int _1, out int _1);
+	bool _0024dhe(int p1, int p2, bool p3, int p4, out int p5);
 
-	bool _0024tFe(int _1, int _1, bool _1, int _1, out int _1);
+	bool _0024Dhe(int p1, int p2, bool p3, int p4, out int p5);
 
-	bool _0024TFe(int _1, out int _1);
+	bool _0024ehe(int p1, out int p2);
 
-	bool _0024uFe(int _1, out int _1);
+	bool _0024Ehe(int p1, out int p2);
 
-	bool _0024UFe(int _1, int _1);
+	bool _0024fhe(int p1, int p2);
 
-	bool _0024vFe(int _1, RefineDemonFireLevel _1);
+	bool _0024Fhe(int p1, RefineDemonFireLevel p2);
 
-	List<int> _0024VFe(int _1);
+	List<int> _0024ghe(int p1);
 
-	int _0024wFe(int _1);
+	int _0024Ghe(int p1);
 
-	ConfigDataRefineDemonOrderDispatchInfo _0024WFe(int _1);
+	ConfigDataRefineDemonOrderDispatchInfo _0024hhe(int p1);
 
-	bool _0024xFe(int _1, out int _1);
+	bool _0024Hhe(int p1, out int p2);
 }

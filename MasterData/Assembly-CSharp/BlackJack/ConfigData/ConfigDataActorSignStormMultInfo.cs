@@ -214,21 +214,21 @@ public sealed class ConfigDataActorSignStormMultInfo : IMessage<ConfigDataActorS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataActorSignStormMultInfo(ConfigDataActorSignStormMultInfo _1)
+	public ConfigDataActorSignStormMultInfo(ConfigDataActorSignStormMultInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SrcSign_ = _1.SrcSign_;
-		NoneMult_ = _1.NoneMult_;
-		FireMult_ = _1.FireMult_;
-		IceMult_ = _1.IceMult_;
-		ElectricityMult_ = _1.ElectricityMult_;
-		LightMult_ = _1.LightMult_;
-		ShadowMult_ = _1.ShadowMult_;
-		DuskMult_ = _1.DuskMult_;
-		GodMult_ = _1.GodMult_;
-		DemonMult_ = _1.DemonMult_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SrcSign_ = p1.SrcSign_;
+		NoneMult_ = p1.NoneMult_;
+		FireMult_ = p1.FireMult_;
+		IceMult_ = p1.IceMult_;
+		ElectricityMult_ = p1.ElectricityMult_;
+		LightMult_ = p1.LightMult_;
+		ShadowMult_ = p1.ShadowMult_;
+		DuskMult_ = p1.DuskMult_;
+		GodMult_ = p1.GodMult_;
+		DemonMult_ = p1.DemonMult_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,67 +238,67 @@ public sealed class ConfigDataActorSignStormMultInfo : IMessage<ConfigDataActorS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataActorSignStormMultInfo);
+		return Equals(p1 as ConfigDataActorSignStormMultInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataActorSignStormMultInfo _1)
+	public bool Equals(ConfigDataActorSignStormMultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SrcSign != _1.SrcSign)
+		if (SrcSign != p1.SrcSign)
 		{
 			return false;
 		}
-		if (NoneMult != _1.NoneMult)
+		if (NoneMult != p1.NoneMult)
 		{
 			return false;
 		}
-		if (FireMult != _1.FireMult)
+		if (FireMult != p1.FireMult)
 		{
 			return false;
 		}
-		if (IceMult != _1.IceMult)
+		if (IceMult != p1.IceMult)
 		{
 			return false;
 		}
-		if (ElectricityMult != _1.ElectricityMult)
+		if (ElectricityMult != p1.ElectricityMult)
 		{
 			return false;
 		}
-		if (LightMult != _1.LightMult)
+		if (LightMult != p1.LightMult)
 		{
 			return false;
 		}
-		if (ShadowMult != _1.ShadowMult)
+		if (ShadowMult != p1.ShadowMult)
 		{
 			return false;
 		}
-		if (DuskMult != _1.DuskMult)
+		if (DuskMult != p1.DuskMult)
 		{
 			return false;
 		}
-		if (GodMult != _1.GodMult)
+		if (GodMult != p1.GodMult)
 		{
 			return false;
 		}
-		if (DemonMult != _1.DemonMult)
+		if (DemonMult != p1.DemonMult)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -363,66 +363,66 @@ public sealed class ConfigDataActorSignStormMultInfo : IMessage<ConfigDataActorS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SrcSign != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)SrcSign);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)SrcSign);
 		}
 		if (NoneMult != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(NoneMult);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(NoneMult);
 		}
 		if (FireMult != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FireMult);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FireMult);
 		}
 		if (IceMult != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(IceMult);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(IceMult);
 		}
 		if (ElectricityMult != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ElectricityMult);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ElectricityMult);
 		}
 		if (LightMult != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(LightMult);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(LightMult);
 		}
 		if (ShadowMult != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ShadowMult);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ShadowMult);
 		}
 		if (DuskMult != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(DuskMult);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(DuskMult);
 		}
 		if (GodMult != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(GodMult);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(GodMult);
 		}
 		if (DemonMult != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(DemonMult);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(DemonMult);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -482,101 +482,101 @@ public sealed class ConfigDataActorSignStormMultInfo : IMessage<ConfigDataActorS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataActorSignStormMultInfo _1)
+	public void MergeFrom(ConfigDataActorSignStormMultInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.SrcSign != ActorSign.ActorSign_Unknow)
+			if (p1.SrcSign != ActorSign.ActorSign_Unknow)
 			{
-				SrcSign = _1.SrcSign;
+				SrcSign = p1.SrcSign;
 			}
-			if (_1.NoneMult != 0)
+			if (p1.NoneMult != 0)
 			{
-				NoneMult = _1.NoneMult;
+				NoneMult = p1.NoneMult;
 			}
-			if (_1.FireMult != 0)
+			if (p1.FireMult != 0)
 			{
-				FireMult = _1.FireMult;
+				FireMult = p1.FireMult;
 			}
-			if (_1.IceMult != 0)
+			if (p1.IceMult != 0)
 			{
-				IceMult = _1.IceMult;
+				IceMult = p1.IceMult;
 			}
-			if (_1.ElectricityMult != 0)
+			if (p1.ElectricityMult != 0)
 			{
-				ElectricityMult = _1.ElectricityMult;
+				ElectricityMult = p1.ElectricityMult;
 			}
-			if (_1.LightMult != 0)
+			if (p1.LightMult != 0)
 			{
-				LightMult = _1.LightMult;
+				LightMult = p1.LightMult;
 			}
-			if (_1.ShadowMult != 0)
+			if (p1.ShadowMult != 0)
 			{
-				ShadowMult = _1.ShadowMult;
+				ShadowMult = p1.ShadowMult;
 			}
-			if (_1.DuskMult != 0)
+			if (p1.DuskMult != 0)
 			{
-				DuskMult = _1.DuskMult;
+				DuskMult = p1.DuskMult;
 			}
-			if (_1.GodMult != 0)
+			if (p1.GodMult != 0)
 			{
-				GodMult = _1.GodMult;
+				GodMult = p1.GodMult;
 			}
-			if (_1.DemonMult != 0)
+			if (p1.DemonMult != 0)
 			{
-				DemonMult = _1.DemonMult;
+				DemonMult = p1.DemonMult;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SrcSign_ = (ActorSign)_1.ReadEnum();
+				SrcSign_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 32u:
-				NoneMult = _1.ReadInt32();
+				NoneMult = p1.ReadInt32();
 				break;
 			case 40u:
-				FireMult = _1.ReadInt32();
+				FireMult = p1.ReadInt32();
 				break;
 			case 48u:
-				IceMult = _1.ReadInt32();
+				IceMult = p1.ReadInt32();
 				break;
 			case 56u:
-				ElectricityMult = _1.ReadInt32();
+				ElectricityMult = p1.ReadInt32();
 				break;
 			case 64u:
-				LightMult = _1.ReadInt32();
+				LightMult = p1.ReadInt32();
 				break;
 			case 72u:
-				ShadowMult = _1.ReadInt32();
+				ShadowMult = p1.ReadInt32();
 				break;
 			case 80u:
-				DuskMult = _1.ReadInt32();
+				DuskMult = p1.ReadInt32();
 				break;
 			case 88u:
-				GodMult = _1.ReadInt32();
+				GodMult = p1.ReadInt32();
 				break;
 			case 96u:
-				DemonMult = _1.ReadInt32();
+				DemonMult = p1.ReadInt32();
 				break;
 			}
 		}

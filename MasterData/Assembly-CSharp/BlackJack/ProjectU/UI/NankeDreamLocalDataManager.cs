@@ -10,7 +10,7 @@ internal class NankeDreamLocalDataManager : SingletonLocalDataManager<NankeDream
 
 	protected override string GetRealPrefKey()
 	{
-		string arg = GameStaticVar.gamePlayer._0024ojD();
+		string arg = GameStaticVar.gamePlayer._0024qkD();
 		return $"NankeDream_{arg}";
 	}
 
@@ -20,10 +20,10 @@ internal class NankeDreamLocalDataManager : SingletonLocalDataManager<NankeDream
 		return m_localData.m_difficulty;
 	}
 
-	public void SetDifficulty(RiftChapterDifficult _1)
+	public void SetDifficulty(RiftChapterDifficult p1)
 	{
-		m_localData.m_difficulty = _1;
-		Save(_1: true);
+		m_localData.m_difficulty = p1;
+		Save(p1: true);
 	}
 
 	public bool IsFirstEnterActivity()
@@ -32,22 +32,22 @@ internal class NankeDreamLocalDataManager : SingletonLocalDataManager<NankeDream
 		return m_localData.m_isFirstEnter;
 	}
 
-	public void SetFirstEnterActivity(bool _1)
+	public void SetFirstEnterActivity(bool p1)
 	{
-		m_localData.m_isFirstEnter = _1;
-		Save(_1: true);
+		m_localData.m_isFirstEnter = p1;
+		Save(p1: true);
 	}
 
-	public void SetUnlockedSectionVisited(int _1)
+	public void SetUnlockedSectionVisited(int p1)
 	{
-		m_localData.m_dic4IsUnlockedSectionVisited.set_Item(_1, true);
-		Save(_1: true);
+		m_localData.m_dic4IsUnlockedSectionVisited.set_Item(p1, true);
+		Save(p1: true);
 	}
 
-	public bool IsUnlockedSectionVisited(int _1)
+	public bool IsUnlockedSectionVisited(int p1)
 	{
 		Init();
-		m_localData.m_dic4IsUnlockedSectionVisited.TryGetValue(_1, out var value);
+		m_localData.m_dic4IsUnlockedSectionVisited.TryGetValue(p1, out var value);
 		return value;
 	}
 }

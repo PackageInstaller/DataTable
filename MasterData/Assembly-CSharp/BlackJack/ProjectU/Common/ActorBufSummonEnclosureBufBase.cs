@@ -4,58 +4,58 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufSummonEnclosureBufBase : ActorBufTriggerable
 {
-	protected ActorBufSummonEnclosureBufBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufSummonEnclosureBufBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		BattleActorEnclosureBuf battleActorEnclosureBuf = _0024El()._0024Wdd();
-		if (_0024et() == 0 && battleActorEnclosureBuf != null && battleActorEnclosureBuf.MasterID == _0024al()._0024AFC())
+		BattleActorEnclosureBuf battleActorEnclosureBuf = _0024El()._0024Yed();
+		if (_0024ft() == 0 && battleActorEnclosureBuf != null && battleActorEnclosureBuf.MasterID == _0024al()._0024wgC())
 		{
 			return battleActorEnclosureBuf.EnclosureLevel < battleActorEnclosureBuf.Config.MaxLevel;
 		}
 		return true;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		BattleActorEnclosureBuf battleActorEnclosureBuf = _0024El()._0024Wdd();
-		if (battleActorEnclosureBuf == null || battleActorEnclosureBuf.MasterID != _0024al()._0024AFC())
+		BattleActorEnclosureBuf battleActorEnclosureBuf = _0024El()._0024Yed();
+		if (battleActorEnclosureBuf == null || battleActorEnclosureBuf.MasterID != _0024al()._0024wgC())
 		{
-			_0024dt(_0024Dt());
+			_0024et(_0024Et());
 		}
-		else if (_0024et() == 0)
+		else if (_0024ft() == 0)
 		{
-			battleActorEnclosureBuf._0024lBA(_0024al());
+			battleActorEnclosureBuf._0024pBA(_0024al());
 		}
-		else if (_0024et() == 1)
+		else if (_0024ft() == 1)
 		{
-			_0024dt(_0024Dt());
+			_0024et(_0024Et());
 		}
-		_0024El()._0024ked();
+		_0024El()._0024mfd();
 	}
 
-	private void _0024dt(int _1)
+	private void _0024et(int p1)
 	{
-		m_owner._0024Cab();
-		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceStart);
-		if (_0024El()._0024gfd(m_owner, _1, (int)m_owner._0024gFC(), m_owner._0024FFC(), m_owner._0024lFC().m_x, m_owner._0024lFC().m_y, 0, out var _2, out var _))
+		m_owner._0024hAb();
+		m_owner._0024tAb(m_owner, ProcessType.ProcessType_SummonOnceStart);
+		if (_0024El()._0024igd(m_owner, p1, (int)m_owner._0024BGC(), m_owner._0024bGC(), m_owner._0024GGC().m_x, m_owner._0024GGC().m_y, 0, out var p2, out var _))
 		{
-			m_owner._0024mab(m_owner, _2);
+			m_owner._0024QAb(m_owner, p2);
 		}
-		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
-		m_owner._0024Cab();
-		_0024El()._0024Lfd();
+		m_owner._0024tAb(m_owner, ProcessType.ProcessType_SummonOnceEnd);
+		m_owner._0024hAb();
+		_0024El()._0024Ngd();
 	}
 
-	protected int _0024Dt()
+	protected int _0024Et()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024et()
+	protected int _0024ft()
 	{
 		if (m_confInfo.FuncParams.Count <= 1)
 		{

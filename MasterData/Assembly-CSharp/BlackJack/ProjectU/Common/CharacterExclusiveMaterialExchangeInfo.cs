@@ -5,40 +5,40 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterExclusiveMaterialExchangeInfo
 {
 	[CompilerGenerated]
-	private int _0024BdA;
+	private int _0024TdA;
 
 	[CompilerGenerated]
-	private int _0024cdA;
+	private int _0024udA;
 
 	[CompilerGenerated]
-	private int _0024CdA;
+	private int _0024UdA;
 
 	[CompilerGenerated]
-	private int _0024ddA;
+	private int _0024vdA;
 
 	[CompilerGenerated]
-	private int _0024DdA;
+	private int _0024VdA;
 
 	[CompilerGenerated]
-	private int _0024edA;
+	private int _0024wdA;
 
 	[CompilerGenerated]
-	private int _0024EdA;
+	private int _0024WdA;
 
 	[CompilerGenerated]
-	private int _0024fdA;
+	private int _0024xdA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024BdA;
+			return _0024TdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BdA = value;
+			_0024TdA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class CharacterExclusiveMaterialExchangeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cdA;
+			return _0024udA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cdA = value;
+			_0024udA = value;
 		}
 	}
 
@@ -61,12 +61,12 @@ public class CharacterExclusiveMaterialExchangeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CdA;
+			return _0024UdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CdA = value;
+			_0024UdA = value;
 		}
 	}
 
@@ -75,12 +75,12 @@ public class CharacterExclusiveMaterialExchangeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ddA;
+			return _0024vdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ddA = value;
+			_0024vdA = value;
 		}
 	}
 
@@ -89,12 +89,12 @@ public class CharacterExclusiveMaterialExchangeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DdA;
+			return _0024VdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DdA = value;
+			_0024VdA = value;
 		}
 	}
 
@@ -103,12 +103,12 @@ public class CharacterExclusiveMaterialExchangeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024edA;
+			return _0024wdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024edA = value;
+			_0024wdA = value;
 		}
 	}
 
@@ -117,12 +117,12 @@ public class CharacterExclusiveMaterialExchangeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EdA;
+			return _0024WdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EdA = value;
+			_0024WdA = value;
 		}
 	}
 
@@ -131,12 +131,12 @@ public class CharacterExclusiveMaterialExchangeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fdA;
+			return _0024xdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fdA = value;
+			_0024xdA = value;
 		}
 	}
 }

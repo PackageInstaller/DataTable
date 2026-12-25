@@ -173,28 +173,28 @@ public sealed class TaiWuXiShuaiMainUIController : UIControllerBase
 		base.Clear();
 	}
 
-	internal void RefreshView(int _1, int _1, IReadOnlyList<TaiWuXiShuaiMainNodeViewData> _1, int _1)
+	internal void RefreshView(int p1, int p2, IReadOnlyList<TaiWuXiShuaiMainNodeViewData> p3, int p4)
 	{
-		m_entryId = _1;
-		m_mapId = _1;
-		RefreshMapToggleState(_1);
+		m_entryId = p1;
+		m_mapId = p2;
+		RefreshMapToggleState(p1);
 		RefreshFunctionButtons();
-		RefreshCricketLuck(_1);
+		RefreshCricketLuck(p1);
 		RefreshToolProgressDesc();
-		m_itemBuyGroupCtrl?.Refresh(_1);
-		RefreshMap(_1, _1, _1);
+		m_itemBuyGroupCtrl?.Refresh(p1);
+		RefreshMap(p2, p3, p4);
 	}
 
-	internal void EnterMap(int _1)
+	internal void EnterMap(int p1)
 	{
-		m_mapCtrl?.SwitchXiShuaiMap(_1);
+		m_mapCtrl?.SwitchXiShuaiMap(p1);
 	}
 
-	internal void RefreshBattlePanel(TaiWuXiShuaiMainNodeViewData _1)
+	internal void RefreshBattlePanel(TaiWuXiShuaiMainNodeViewData p1)
 	{
 		if (!(m_battlePanelCtrl == null))
 		{
-			m_battlePanelCtrl.Refresh(_1);
+			m_battlePanelCtrl.Refresh(p1);
 		}
 	}
 
@@ -206,41 +206,41 @@ public sealed class TaiWuXiShuaiMainUIController : UIControllerBase
 		}
 		if (null != m_changeController)
 		{
-			m_changeController.SetToUIStateExtra("BattleToDetail", true);
+			m_changeController.SetToUIStateExtra("BattleToDetail", p2: true);
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", p3: false, p4: true));
 	}
 
-	public UIProcess GetBattlePanelLayoutChangeProcess(bool _1)
+	public UIProcess GetBattlePanelLayoutChangeProcess(bool p1)
 	{
 		if (m_changeController == null)
 		{
 			return null;
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_changeController, _1 ? "DetailToBattle" : "BattleToDetail");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_changeController, p1 ? "DetailToBattle" : "BattleToDetail");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public UIProcess GetCloseUIProcess(bool _1 = false)
+	public UIProcess GetCloseUIProcess(bool p1 = false)
 	{
 		if (m_mainStateController == null)
 		{
 			return null;
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", p1));
 	}
 
-	public UIProcess GetProgressDescUIProcess(bool _1)
+	public UIProcess GetProgressDescUIProcess(bool p1)
 	{
-		return GetProgressDescUIProcess(m_progressDesc, _1);
+		return GetProgressDescUIProcess(m_progressDesc, p1);
 	}
 
-	public UIProcess GetToolProgressDescUIProcess(int _1, bool _1)
+	public UIProcess GetToolProgressDescUIProcess(int p1, bool p2)
 	{
-		return _1 switch
+		return p1 switch
 		{
-			0 => GetProgressDescUIProcess(m_toolProgressDesc1, _1), 
-			1 => GetProgressDescUIProcess(m_toolProgressDesc2, _1), 
+			0 => GetProgressDescUIProcess(m_toolProgressDesc1, p2), 
+			1 => GetProgressDescUIProcess(m_toolProgressDesc2, p2), 
 			_ => null, 
 		};
 	}
@@ -271,40 +271,40 @@ public sealed class TaiWuXiShuaiMainUIController : UIControllerBase
 		}
 	}
 
-	internal void RefreshMap(int _1, IReadOnlyList<TaiWuXiShuaiMainNodeViewData> _1, int _1)
+	internal void RefreshMap(int p1, IReadOnlyList<TaiWuXiShuaiMainNodeViewData> p2, int p3)
 	{
-		m_mapCtrl?.RefreshMapObjects(_1, _1, _1);
+		m_mapCtrl?.RefreshMapObjects(p1, p2, p3);
 	}
 
-	private void RefreshMapToggleState(int _1)
+	private void RefreshMapToggleState(int p1)
 	{
-		List<int> unlockedMapIds = GetUnlockedMapIds(_1);
-		bool flag = unlockedMapIds.Count >= 2;
+		List<int> unlockedMapIds = GetUnlockedMapIds(p1);
+		bool p2 = unlockedMapIds.Count >= 2;
 		if (m_mapToggleGroup != null)
 		{
-			m_mapToggleGroup.SetActiveSafely(flag);
+			m_mapToggleGroup.SetActiveSafely(p2);
 		}
 		RefreshMapToggleButton(unlockedMapIds, 0, m_map1Button, m_map1State, m_map1Text);
 		RefreshMapToggleButton(unlockedMapIds, 1, m_map2Button, m_map2State, m_map2Text);
 	}
 
-	private void RefreshMapToggleButton(IReadOnlyList<int> _1, int _1, ButtonEx _1, CommonUIStateController _1, Text _1)
+	private void RefreshMapToggleButton(IReadOnlyList<int> p1, int p2, ButtonEx p3, CommonUIStateController p4, Text p5)
 	{
-		int num = ((_1 >= 0 && _1 < _1.Count) ? _1.get_Item(_1) : 0);
-		if (_1 != null)
+		int num = ((p2 >= 0 && p2 < p1.Count) ? p1.get_Item(p2) : 0);
+		if (p3 != null)
 		{
-			_1.interactable = num > 0 && num != m_mapId;
+			p3.interactable = num > 0 && num != m_mapId;
 		}
-		if (_1 != null)
+		if (p5 != null)
 		{
-			_1.text = GetMapDisplayName(num);
+			p5.text = GetMapDisplayName(num);
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			string text = ((num == m_mapId) ? "Select" : "Unselect");
-			if (_1.GetUIStateDescByName(text) != null)
+			string p6 = ((num == m_mapId) ? "Select" : "Unselect");
+			if (p4.GetUIStateDescByName(p6) != null)
 			{
-				_1.SetToUIStateExtra(text);
+				p4.SetToUIStateExtra(p6);
 			}
 		}
 	}
@@ -339,10 +339,10 @@ public sealed class TaiWuXiShuaiMainUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshCricketLuck(int _1)
+	private void RefreshCricketLuck(int p1)
 	{
-		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(_1);
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024afe(_1);
+		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(p1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024Ige(p1);
 		int num = configDataTaiWuXiShuaiEntryInfo?.CricketLuckMin ?? 0;
 		int num2 = configDataTaiWuXiShuaiEntryInfo?.CricketLuckMax ?? 0;
 		int num3 = taiWuXiShuaiEntryInfo?.CricketLuck ?? num;
@@ -363,36 +363,36 @@ public sealed class TaiWuXiShuaiMainUIController : UIControllerBase
 		RefreshToolProgressDescText(toolConfigs, 1, m_toolProgressDesc2Text);
 	}
 
-	private static void RefreshToolProgressDescText(IReadOnlyList<ConfigDataTaiWuXiShuaiToolInfo> _1, int _1, Text _1)
+	private static void RefreshToolProgressDescText(IReadOnlyList<ConfigDataTaiWuXiShuaiToolInfo> p1, int p2, Text p3)
 	{
-		if (!(_1 == null))
+		if (!(p3 == null))
 		{
-			ConfigDataTaiWuXiShuaiToolInfo configDataTaiWuXiShuaiToolInfo = ((_1 != null && _1 >= 0 && _1 < _1.Count) ? _1.get_Item(_1) : null);
-			_1.text = ((configDataTaiWuXiShuaiToolInfo == null) ? string.Empty : configDataTaiWuXiShuaiToolInfo.ToolDesc);
+			ConfigDataTaiWuXiShuaiToolInfo configDataTaiWuXiShuaiToolInfo = ((p1 != null && p2 >= 0 && p2 < p1.Count) ? p1.get_Item(p2) : null);
+			p3.text = ((configDataTaiWuXiShuaiToolInfo == null) ? string.Empty : configDataTaiWuXiShuaiToolInfo.ToolDesc);
 		}
 	}
 
-	internal int GetVisibleMapIdByIndex(int _1)
+	internal int GetVisibleMapIdByIndex(int p1)
 	{
 		List<int> unlockedMapIds = GetUnlockedMapIds(m_entryId);
-		if (_1 < 0 || _1 >= unlockedMapIds.Count)
+		if (p1 < 0 || p1 >= unlockedMapIds.Count)
 		{
 			return 0;
 		}
-		return unlockedMapIds.get_Item(_1);
+		return unlockedMapIds.get_Item(p1);
 	}
 
-	private List<int> GetUnlockedMapIds(int _1)
+	private List<int> GetUnlockedMapIds(int p1)
 	{
 		List<int> list = new List<int>();
-		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(_1);
+		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(p1);
 		if (configDataTaiWuXiShuaiEntryInfo == null)
 		{
 			return list;
 		}
 		foreach (int mapId in configDataTaiWuXiShuaiEntryInfo.MapIdList)
 		{
-			if (GameStaticVar.gamePlayer._0024sEe(_1, mapId, out var _))
+			if (GameStaticVar.gamePlayer._0024Age(p1, mapId, out var _))
 			{
 				list.Add(mapId);
 			}
@@ -400,43 +400,43 @@ public sealed class TaiWuXiShuaiMainUIController : UIControllerBase
 		return list;
 	}
 
-	private static string GetMapDisplayName(int _1)
+	private static string GetMapDisplayName(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return string.Empty;
 		}
-		int linkageMapClientId = TaiWuXiShuaiViewDataUtility.GetLinkageMapClientId(_1);
+		int linkageMapClientId = TaiWuXiShuaiViewDataUtility.GetLinkageMapClientId(p1);
 		ConfigDataTaiWuLinkageMapClientInfo configDataTaiWuLinkageMapClientInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuLinkageMapClientInfo(linkageMapClientId);
 		if (configDataTaiWuLinkageMapClientInfo != null && !string.IsNullOrEmpty(configDataTaiWuLinkageMapClientInfo.Name))
 		{
 			return configDataTaiWuLinkageMapClientInfo.Name;
 		}
-		return _1.ToString();
+		return p1.ToString();
 	}
 
-	private void OnNodeClick(TaiWuXiShuaiMainNodeViewData _1)
+	private void OnNodeClick(TaiWuXiShuaiMainNodeViewData p1)
 	{
-		ActionOnNodeClick?.Invoke(_1);
+		ActionOnNodeClick?.Invoke(p1);
 	}
 
-	private void OnToolSlotClick(int _1)
+	private void OnToolSlotClick(int p1)
 	{
-		ActionOnToolSlotClick?.Invoke(_1);
+		ActionOnToolSlotClick?.Invoke(p1);
 	}
 
-	private void OnMasterCricketClick(TaiWuXiShuaiCricketInfo _1, GameObject _1)
+	private void OnMasterCricketClick(TaiWuXiShuaiCricketInfo p1, GameObject p2)
 	{
-		ActionOnMasterCricketClick?.Invoke(_1, _1);
+		ActionOnMasterCricketClick?.Invoke(p1, p2);
 	}
 
-	private static UIProcess GetProgressDescUIProcess(CommonUIStateController _1, bool _1)
+	private static UIProcess GetProgressDescUIProcess(CommonUIStateController p1, bool p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(_1, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(p1, p2 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 }

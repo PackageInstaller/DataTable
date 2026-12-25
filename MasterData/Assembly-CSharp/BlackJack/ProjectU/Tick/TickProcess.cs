@@ -21,27 +21,27 @@ public class TickProcess
 
 	public ulong tickCount => m_tickCount;
 
-	public TickProcess(float _1)
+	public TickProcess(float p1)
 	{
-		m_interval = _1;
+		m_interval = p1;
 	}
 
-	public void RegisterListener(Action<TickProcess> _1)
+	public void RegisterListener(Action<TickProcess> p1)
 	{
-		if (!m_eventOnTick.Contains(_1))
+		if (!m_eventOnTick.Contains(p1))
 		{
-			m_eventOnTick.Add(_1);
+			m_eventOnTick.Add(p1);
 		}
 	}
 
-	public void UnregisterListener(Action<TickProcess> _1)
+	public void UnregisterListener(Action<TickProcess> p1)
 	{
-		m_eventOnTick.Remove(_1);
+		m_eventOnTick.Remove(p1);
 	}
 
-	public bool ContainsAction(Action<TickProcess> _1)
+	public bool ContainsAction(Action<TickProcess> p1)
 	{
-		return m_eventOnTick.Contains(_1);
+		return m_eventOnTick.Contains(p1);
 	}
 
 	public void Start()
@@ -54,11 +54,11 @@ public class TickProcess
 		m_isStart = false;
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (m_isStart)
 		{
-			m_totalTime += _1;
+			m_totalTime += p1;
 			int num = (int)((ulong)(m_totalTime / (double)m_interval) - m_tickCount);
 			for (int i = 0; i < num; i++)
 			{

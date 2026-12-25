@@ -1,5 +1,31 @@
 [
   {
+    "ID": 741009042,
+    "LifeTime": -1,
+    "FuncType": "BufFuncType_PropertiesModifyCombat",
+    "ActiveCondIds": [
+      200,
+      1450,
+      1102,
+      1234,
+      503
+    ],
+    "PropertiesList": [
+      {
+        "Id": "PropertiesId_TotalDamageAddLevel2_NC",
+        "Value": 2000
+      }
+    ],
+    "ReplaceRule": "ReplaceRule_Refresh",
+    "LevelMax": 1,
+    "LevelPropertiesMulti": 10000,
+    "Categories": [
+      "BufCategory_None"
+    ],
+    "CanBePreventDisperse": true,
+    "TriggerBehaviorType": "TriggerBehaviorType_None"
+  },
+  {
     "ID": 741009043,
     "LifeTime": -1,
     "FuncType": "BufFuncType_PropertiesModifyCombat",
@@ -3129,7 +3155,7 @@
     "ActiveCondIds": [
       403,
       1008,
-      1844
+      203485
     ],
     "ReplaceRule": "ReplaceRule_Refresh",
     "LevelMax": 1,
@@ -3205,7 +3231,7 @@
     "ActiveCondIds": [
       403,
       1008,
-      1843,
+      203484,
       1350
     ],
     "ReplaceRule": "ReplaceRule_Refresh",
@@ -4483,37 +4509,6 @@
       700001030
     ],
     "ReplaceRule": "ReplaceRule_Refresh",
-    "LevelMax": 1,
-    "LevelPropertiesMulti": 10000,
-    "Categories": [
-      "BufCategory_None"
-    ],
-    "CanBePreventDisperse": true,
-    "TriggerBehaviorType": "TriggerBehaviorType_None"
-  },
-  {
-    "ID": 741028043,
-    "LifeTime": -1,
-    "FuncType": "BufFuncType_AttachBufOrConvert2SrcActorAfterCastSkill",
-    "FuncParams": [
-      741028007,
-      2,
-      6,
-      741028008,
-      0
-    ],
-    "ActiveCondIds": [
-      1101,
-      507,
-      1965,
-      509
-    ],
-    "AttachChildBuffs": [
-      741028026
-    ],
-    "IgnoreDead": true,
-    "ReplaceRule": "ReplaceRule_OverlapBySrc",
-    "OverlapMax": 99,
     "LevelMax": 1,
     "LevelPropertiesMulti": 10000,
     "Categories": [

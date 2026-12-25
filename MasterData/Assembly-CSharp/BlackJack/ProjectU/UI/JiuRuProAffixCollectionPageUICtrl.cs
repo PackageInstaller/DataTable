@@ -29,18 +29,18 @@ public class JiuRuProAffixCollectionPageUICtrl : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_affixItemPrefab.AddPrefabController<JiuRuProAffixCollectionItemUICtrl>();
-		m_affixItemPrefab.SetActiveSafely(_1: false);
+		m_affixItemPrefab.SetActiveSafely(p2: false);
 		m_affixNormalPool.Setup(m_affixItemPrefab, m_affixNormalParent);
 		m_affixChallengePool.Setup(m_affixItemPrefab, m_affixChallengeParent);
 	}
 
-	public void UpdateView(List<int> _1, List<int> _1)
+	public void UpdateView(List<int> p1, List<int> p2)
 	{
 		m_affixNormalPool.Deactive();
 		m_affixChallengePool.Deactive();
-		_1.Sort();
-		_1.Sort();
-		foreach (int item in _1)
+		p1.Sort();
+		p2.Sort();
+		foreach (int item in p1)
 		{
 			ConfigDataJiuRuProAffixGroupInfo configDataJiuRuProAffixGroupInfo = ConfigDataLoader.Instance.GetConfigDataJiuRuProAffixGroupInfo(item);
 			if (configDataJiuRuProAffixGroupInfo != null && configDataJiuRuProAffixGroupInfo.LevelRange != null && configDataJiuRuProAffixGroupInfo.LevelRange.Count == 2)
@@ -50,7 +50,7 @@ public class JiuRuProAffixCollectionPageUICtrl : UIControllerBase
 				jiuRuProAffixCollectionItemUICtrl.EventOnAffixDecsBtnClick += OnAffixDescPanelBtnClick;
 			}
 		}
-		foreach (int item2 in _1)
+		foreach (int item2 in p2)
 		{
 			ConfigDataJiuRuProAffixGroupInfo configDataJiuRuProAffixGroupInfo2 = ConfigDataLoader.Instance.GetConfigDataJiuRuProAffixGroupInfo(item2);
 			if (configDataJiuRuProAffixGroupInfo2 != null && configDataJiuRuProAffixGroupInfo2.LevelRange != null && configDataJiuRuProAffixGroupInfo2.LevelRange.Count != 0)
@@ -62,11 +62,11 @@ public class JiuRuProAffixCollectionPageUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnAffixDescPanelBtnClick(int _1)
+	private void OnAffixDescPanelBtnClick(int p1)
 	{
 		if (EventOnAffixDescBtnClick != null)
 		{
-			EventOnAffixDescBtnClick(_1);
+			EventOnAffixDescBtnClick(p1);
 		}
 	}
 }

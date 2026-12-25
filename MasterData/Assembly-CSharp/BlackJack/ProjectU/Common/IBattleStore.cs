@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleStore
 {
-	void _0024Yed(out List<int> _1);
+	void _0024AFd(out List<int> p1);
 
-	int _0024zed(int _1);
+	int _0024bFd(int p1);
 
-	bool _0024Zed(int _1);
+	bool _0024BFd(int p1);
 }

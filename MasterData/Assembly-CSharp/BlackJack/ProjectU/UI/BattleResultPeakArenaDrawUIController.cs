@@ -52,7 +52,7 @@ public class BattleResultPeakArenaDrawUIController : BattleResultProcessUIContro
 	protected override void OnStartProcess()
 	{
 		Play();
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 			m_canClick = true;
 		});
@@ -63,45 +63,45 @@ public class BattleResultPeakArenaDrawUIController : BattleResultProcessUIContro
 		if (m_canClick)
 		{
 			m_canClick = false;
-			m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 			{
 				End();
 			});
 		}
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		PeakArenaDrawPlayerInfo peakArenaDrawPlayerInfo = null;
-		PeakArenaDrawPlayerInfo peakArenaDrawPlayerInfo2 = null;
-		if (_1.statInfo != null && _1.record != null)
+		PeakArenaDrawPlayerInfo p2 = null;
+		PeakArenaDrawPlayerInfo p3 = null;
+		if (p1.statInfo != null && p1.record != null)
 		{
 			List<PeakArenaDrawPlayerInfo> list = new List<PeakArenaDrawPlayerInfo>();
 			PeakArenaDrawPlayerInfo hostPlayerInfo = null;
-			foreach (PlayerTeamBattleFormationInfo playerFormation in _1.record.m_playerFormationList)
+			foreach (PlayerTeamBattleFormationInfo playerFormation in p1.record.m_playerFormationList)
 			{
-				int num = _1.statInfo._0024nEb(playerFormation.m_playerCtxKey);
-				PeakArenaDrawPlayerInfo peakArenaDrawPlayerInfo3 = new PeakArenaDrawPlayerInfo();
-				list.Add(peakArenaDrawPlayerInfo3);
-				peakArenaDrawPlayerInfo3.Set(playerFormation.m_playerInfo, _1.record, num);
+				int p4 = p1.statInfo._0024tfb(playerFormation.m_playerCtxKey);
+				PeakArenaDrawPlayerInfo peakArenaDrawPlayerInfo = new PeakArenaDrawPlayerInfo();
+				list.Add(peakArenaDrawPlayerInfo);
+				peakArenaDrawPlayerInfo.Set(playerFormation.m_playerInfo, p1.record, p4);
 				if (playerFormation.m_playerCtxKey == BattleStaticVar.hostUserId)
 				{
-					hostPlayerInfo = peakArenaDrawPlayerInfo3;
+					hostPlayerInfo = peakArenaDrawPlayerInfo;
 				}
 			}
 			if (hostPlayerInfo != null)
 			{
-				peakArenaDrawPlayerInfo = hostPlayerInfo;
-				peakArenaDrawPlayerInfo2 = list.Find((PeakArenaDrawPlayerInfo peakArenaDrawPlayerInfo4) => peakArenaDrawPlayerInfo4 != hostPlayerInfo);
+				p2 = hostPlayerInfo;
+				p3 = list.Find((PeakArenaDrawPlayerInfo peakArenaDrawPlayerInfo2) => peakArenaDrawPlayerInfo2 != hostPlayerInfo);
 			}
 			else
 			{
-				peakArenaDrawPlayerInfo = list.GetValueSafely(0);
-				peakArenaDrawPlayerInfo2 = list.GetValueSafely(1);
+				p2 = list.GetValueSafely(0);
+				p3 = list.GetValueSafely(1);
 			}
 		}
-		m_leftPlayerCtrl.UpdateView(peakArenaDrawPlayerInfo, m_leftDamageNumText, m_leftDamageNumState);
-		m_rightPlayerCtrl.UpdateView(peakArenaDrawPlayerInfo2, m_rightDamageNumText, m_rightDamageNumState);
+		m_leftPlayerCtrl.UpdateView(p2, m_leftDamageNumText, m_leftDamageNumState);
+		m_rightPlayerCtrl.UpdateView(p3, m_rightDamageNumText, m_rightDamageNumState);
 	}
 
 	public void Play()

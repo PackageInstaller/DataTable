@@ -1,5 +1,10 @@
 [
   {
+    "ID": 201900040,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2019/Prefab/playEFx_Hero2019_CastSkill01_0.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
     "ID": 201900050,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2019/Prefab/playEFx_Hero2019_CastSkill02_0.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
@@ -617,14 +622,6 @@
   {
     "ID": 203200017,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2032/Prefab/PlayEfx_Hero2032_shangshi_9.prefab",
-    "CharacterSocketType": "CharacterSocketType_HudRoot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsBScale": true
-  },
-  {
-    "ID": 203200018,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2032/Prefab/PlayEfx_Hero2032_shangshi_10.prefab",
     "CharacterSocketType": "CharacterSocketType_HudRoot",
     "IsFollow": true,
     "IsLoop": true,

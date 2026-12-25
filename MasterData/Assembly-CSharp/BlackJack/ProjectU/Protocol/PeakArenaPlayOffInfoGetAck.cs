@@ -129,16 +129,16 @@ public sealed class PeakArenaPlayOffInfoGetAck : IMessage<PeakArenaPlayOffInfoGe
 	}
 
 	[DebuggerNonUserCode]
-	public PeakArenaPlayOffInfoGetAck(PeakArenaPlayOffInfoGetAck _1)
+	public PeakArenaPlayOffInfoGetAck(PeakArenaPlayOffInfoGetAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Season_ = _1.Season_;
-		StartMatchIndex_ = _1.StartMatchIndex_;
-		Version_ = _1.Version_;
-		Info_ = ((_1.Info_ != null) ? _1.Info_.Clone() : null);
-		NextMatchIndex_ = _1.NextMatchIndex_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Season_ = p1.Season_;
+		StartMatchIndex_ = p1.StartMatchIndex_;
+		Version_ = p1.Version_;
+		Info_ = ((p1.Info_ != null) ? p1.Info_.Clone() : null);
+		NextMatchIndex_ = p1.NextMatchIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class PeakArenaPlayOffInfoGetAck : IMessage<PeakArenaPlayOffInfoGe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PeakArenaPlayOffInfoGetAck);
+		return Equals(p1 as PeakArenaPlayOffInfoGetAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PeakArenaPlayOffInfoGetAck _1)
+	public bool Equals(PeakArenaPlayOffInfoGetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (Season != _1.Season)
+		if (Season != p1.Season)
 		{
 			return false;
 		}
-		if (StartMatchIndex != _1.StartMatchIndex)
+		if (StartMatchIndex != p1.StartMatchIndex)
 		{
 			return false;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!object.Equals(Info, _1.Info))
+		if (!object.Equals(Info, p1.Info))
 		{
 			return false;
 		}
-		if (NextMatchIndex != _1.NextMatchIndex)
+		if (NextMatchIndex != p1.NextMatchIndex)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class PeakArenaPlayOffInfoGetAck : IMessage<PeakArenaPlayOffInfoGe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (Season != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Season);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Season);
 		}
 		if (StartMatchIndex != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(StartMatchIndex);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(StartMatchIndex);
 		}
 		if (Version != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(Version);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(Version);
 		}
 		if (Info_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(Info);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(Info);
 		}
 		if (NextMatchIndex != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(NextMatchIndex);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(NextMatchIndex);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,75 +307,75 @@ public sealed class PeakArenaPlayOffInfoGetAck : IMessage<PeakArenaPlayOffInfoGe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PeakArenaPlayOffInfoGetAck _1)
+	public void MergeFrom(PeakArenaPlayOffInfoGetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.Season != 0)
+		if (p1.Season != 0)
 		{
-			Season = _1.Season;
+			Season = p1.Season;
 		}
-		if (_1.StartMatchIndex != 0)
+		if (p1.StartMatchIndex != 0)
 		{
-			StartMatchIndex = _1.StartMatchIndex;
+			StartMatchIndex = p1.StartMatchIndex;
 		}
-		if (_1.Version != 0L)
+		if (p1.Version != 0L)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		if (_1.Info_ != null)
+		if (p1.Info_ != null)
 		{
 			if (Info_ == null)
 			{
 				Info_ = new ProPeakArenaGlobalSeasonInfo();
 			}
-			Info.MergeFrom(_1.Info);
+			Info.MergeFrom(p1.Info);
 		}
-		if (_1.NextMatchIndex != 0)
+		if (p1.NextMatchIndex != 0)
 		{
-			NextMatchIndex = _1.NextMatchIndex;
+			NextMatchIndex = p1.NextMatchIndex;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				Season = _1.ReadInt32();
+				Season = p1.ReadInt32();
 				break;
 			case 24u:
-				StartMatchIndex = _1.ReadInt32();
+				StartMatchIndex = p1.ReadInt32();
 				break;
 			case 32u:
-				Version = _1.ReadInt64();
+				Version = p1.ReadInt64();
 				break;
 			case 42u:
 				if (Info_ == null)
 				{
 					Info_ = new ProPeakArenaGlobalSeasonInfo();
 				}
-				_1.ReadMessage(Info_);
+				p1.ReadMessage(Info_);
 				break;
 			case 48u:
-				NextMatchIndex = _1.ReadInt32();
+				NextMatchIndex = p1.ReadInt32();
 				break;
 			}
 		}

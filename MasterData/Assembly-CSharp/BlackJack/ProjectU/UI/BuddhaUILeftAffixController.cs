@@ -58,12 +58,12 @@ public class BuddhaUILeftAffixController : UIControllerBase
 		m_affixConstraintCount = m_scroll.content.GetComponent<GridLayoutGroup>().constraintCount;
 	}
 
-	public void ShowLevel(BuddhaLevelType _1, int _1, int _1)
+	public void ShowLevel(BuddhaLevelType p1, int p2, int p3)
 	{
-		m_btnGroupParent.SetActiveSafely(_1 == BuddhaLevelType.BuddhaLevelType_Challenge);
-		InitPlayerLevelBtns(_1, _1, _1);
-		UpdateBtnState(_1);
-		InitLevelAffixs(_1);
+		m_btnGroupParent.SetActiveSafely(p1 == BuddhaLevelType.BuddhaLevelType_Challenge);
+		InitPlayerLevelBtns(p1, p2, p3);
+		UpdateBtnState(p2);
+		InitLevelAffixs(p2);
 	}
 
 	public void UpdateAffixState()
@@ -79,12 +79,12 @@ public class BuddhaUILeftAffixController : UIControllerBase
 		}
 	}
 
-	private void InitPlayerLevelBtns(BuddhaLevelType _1, int _1, int _1)
+	private void InitPlayerLevelBtns(BuddhaLevelType p1, int p2, int p3)
 	{
-		if (_1 != BuddhaLevelType.BuddhaLevelType_Daily)
+		if (p1 != BuddhaLevelType.BuddhaLevelType_Daily)
 		{
 			m_levelBtns.Clear();
-			List<ConfigDataBuddhaAffixLevelInfo> groupLevels = BuddhaUIUtil.GetGroupLevels(_1);
+			List<ConfigDataBuddhaAffixLevelInfo> groupLevels = BuddhaUIUtil.GetGroupLevels(p3);
 			int num = groupLevels?.Count ?? 0;
 			GameObjectUtility.SetGameObjectChildrenActiveCount(m_btnParent.gameObject, num);
 			GameObjectUtility.SetGameObjectChildrenActiveCount(m_btnBgParent.gameObject, num);
@@ -98,9 +98,9 @@ public class BuddhaUILeftAffixController : UIControllerBase
 		}
 	}
 
-	public void InitLevelAffixs(int _1)
+	public void InitLevelAffixs(int p1)
 	{
-		m_leveInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
+		m_leveInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(p1);
 		if (m_leveInfo != null)
 		{
 			m_tmpAffixIds.Clear();
@@ -113,25 +113,25 @@ public class BuddhaUILeftAffixController : UIControllerBase
 		}
 	}
 
-	private void OnEventLevelBtnClick(ConfigDataBuddhaAffixLevelInfo _1)
+	private void OnEventLevelBtnClick(ConfigDataBuddhaAffixLevelInfo p1)
 	{
 		if (EventOnLevelBtnClick != null)
 		{
-			EventOnLevelBtnClick(_1);
+			EventOnLevelBtnClick(p1);
 		}
 	}
 
-	private void UpdateBtnState(int _1)
+	private void UpdateBtnState(int p1)
 	{
 		for (int i = 0; i < m_levelBtns.Count; i++)
 		{
-			m_levelBtns.get_Item(i).SetSelect(m_levelBtns.get_Item(i).m_levelInfo.ID == _1);
+			m_levelBtns.get_Item(i).SetSelect(m_levelBtns.get_Item(i).m_levelInfo.ID == p1);
 		}
 	}
 
-	protected void OnPoolObjectCreated(string _1, GameObject _1)
+	protected void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		BuddhaAffixItemUIController component = _1.GetComponent<BuddhaAffixItemUIController>();
+		BuddhaAffixItemUIController component = p2.GetComponent<BuddhaAffixItemUIController>();
 		component.Init(component);
 		ButtonEx component2 = component.gameObject.GetComponent<ButtonEx>();
 		if (component2 != null)
@@ -142,16 +142,16 @@ public class BuddhaUILeftAffixController : UIControllerBase
 		component.EventOnUIItemClick = OnUIItemClick;
 	}
 
-	protected void OnUIItemNeedFill(UIControllerBase _1)
+	protected void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		BuddhaAffixItemUIController buddhaAffixItemUIController = _1 as BuddhaAffixItemUIController;
-		int num = m_tmpAffixIds.get_Item(buddhaAffixItemUIController.ItemIndex);
-		buddhaAffixItemUIController.SetAffixInfo(num, m_leveInfo.ID, m_parameter);
+		BuddhaAffixItemUIController buddhaAffixItemUIController = p1 as BuddhaAffixItemUIController;
+		int p2 = m_tmpAffixIds.get_Item(buddhaAffixItemUIController.ItemIndex);
+		buddhaAffixItemUIController.SetAffixInfo(p2, m_leveInfo.ID, m_parameter);
 	}
 
-	protected void OnUIItemClick(UIControllerBase _1)
+	protected void OnUIItemClick(UIControllerBase p1)
 	{
-		BuddhaAffixItemUIController buddhaAffixItemUIController = _1 as BuddhaAffixItemUIController;
+		BuddhaAffixItemUIController buddhaAffixItemUIController = p1 as BuddhaAffixItemUIController;
 		if (buddhaAffixItemUIController != null)
 		{
 			AudioPlayUtility.PlaySoundIndependently(BuddhaUIUtil.isEnemyAffix(buddhaAffixItemUIController.m_levelId, buddhaAffixItemUIController.m_affixId) ? "UI_Common_FuTuCheng_DebuffAffix_Click" : "UI_Common_FuTuCheng_BuffAffix_Click");
@@ -162,16 +162,16 @@ public class BuddhaUILeftAffixController : UIControllerBase
 		}
 	}
 
-	private int AffixSortFun(int _1, int _1)
+	private int AffixSortFun(int p1, int p2)
 	{
-		int num = ((!m_leveInfo.OurAffixIds.Contains(_1)) ? 1 : 0);
-		int num2 = ((!m_leveInfo.OurAffixIds.Contains(_1)) ? 1 : 0);
+		int num = ((!m_leveInfo.OurAffixIds.Contains(p1)) ? 1 : 0);
+		int num2 = ((!m_leveInfo.OurAffixIds.Contains(p2)) ? 1 : 0);
 		if (num != num2)
 		{
 			return num - num2;
 		}
-		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(_1);
-		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo2 = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(_1);
+		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(p1);
+		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo2 = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(p2);
 		if (configDataBuddhaAffixInfo.Order != configDataBuddhaAffixInfo2.Order)
 		{
 			return configDataBuddhaAffixInfo.Order - configDataBuddhaAffixInfo2.Order;
@@ -187,7 +187,7 @@ public class BuddhaUILeftAffixController : UIControllerBase
 		}
 	}
 
-	private void OnAffixScrollValueChange(Vector2 _1)
+	private void OnAffixScrollValueChange(Vector2 p1)
 	{
 		float y = m_scroll.content.rect.size.y;
 		float num = m_bgscroll.content.rect.size.y;

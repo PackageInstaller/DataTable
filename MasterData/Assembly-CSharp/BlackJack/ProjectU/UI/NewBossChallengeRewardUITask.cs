@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class NewBossChallengeRewardUITask(string _1) : UITask(_1)
+public class NewBossChallengeRewardUITask(string p1) : UITask(p1)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -79,35 +79,35 @@ public class NewBossChallengeRewardUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartTask(UIIntent _1, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartTask(UIIntent p1, Action<bool> p2 = null, Action<bool> p3 = null)
 	{
-		int num = GameStaticVar.gamePlayer._0024wTd();
+		int num = GameStaticVar.gamePlayer._0024yUd();
 		if (num != 0)
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(NewBossChallengeRewardUITask).Name);
+			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(NewBossChallengeRewardUITask).Name);
 			uIIntentReturnable.SetParam("EntryId", num);
-			UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+			UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p2, p3: true, p3);
 		}
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom && _1 != null)
+		if (p1 is UIIntentCustom && p2 != null)
 		{
-			CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_BossChallengeExTotalScore, GameStaticVar.gamePlayer._0024wTd(), _1);
+			CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_BossChallengeExTotalScore, GameStaticVar.gamePlayer._0024yUd(), p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -170,8 +170,8 @@ public class NewBossChallengeRewardUITask(string _1) : UITask(_1)
 					m_rankRewardIdList.Add(value.ID);
 				}
 			}
-			string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_BossChallengeExTotalScore, m_playerContext.GamePlayer._0024wTd());
-			m_rankingListInfo = m_playerContext.GamePlayer._0024Lzd(text);
+			string p = RankingListHelper._0024Elb(RankingListType.RankingListType_BossChallengeExTotalScore, m_playerContext.GamePlayer._0024yUd());
+			m_rankingListInfo = m_playerContext.GamePlayer._0024NaD(p);
 		}
 		if ((!IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ChangeMode) && !IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.RefreshView)) || !(m_currMode == "ServerRewardMode"))
 		{
@@ -179,18 +179,18 @@ public class NewBossChallengeRewardUITask(string _1) : UITask(_1)
 		}
 		m_processingMissions.Clear();
 		m_completedMissionList.Clear();
-		List<ILBGamePlayerProcessingMissionBase>  = new List<ILBGamePlayerProcessingMissionBase>();
-		List<ConfigDataMissionInfo> _2 = new List<ConfigDataMissionInfo>();
-		CommonActivityAchievementUITask.GetMissionList(MissionType.MissionType_GlobalBossChallengeEx, ref , ref _2);
+		List<ILBGamePlayerProcessingMissionBase> p2 = new List<ILBGamePlayerProcessingMissionBase>();
+		List<ConfigDataMissionInfo> p3 = new List<ConfigDataMissionInfo>();
+		CommonActivityAchievementUITask.GetMissionList(MissionType.MissionType_GlobalBossChallengeEx, ref p2, ref p3);
 		ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(m_entryId);
-		foreach (ILBGamePlayerProcessingMissionBase item in )
+		foreach (ILBGamePlayerProcessingMissionBase item in p2)
 		{
-			if (configDataBossChallengeExEntryInfo.MissionList.Contains(item._0024SHe()))
+			if (configDataBossChallengeExEntryInfo.MissionList.Contains(item._0024Hje()))
 			{
 				m_processingMissions.Add(item);
 			}
 		}
-		foreach (ConfigDataMissionInfo item2 in _2)
+		foreach (ConfigDataMissionInfo item2 in p3)
 		{
 			if (configDataBossChallengeExEntryInfo.MissionList.Contains(item2.ID))
 			{
@@ -217,56 +217,56 @@ public class NewBossChallengeRewardUITask(string _1) : UITask(_1)
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		Debug.Log("NewBossChallengeRewardUITask.OnBackCb");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnServerRewardPanelTabClick(UIControllerBase _1)
+	private void OnServerRewardPanelTabClick(UIControllerBase p1)
 	{
 		Debug.Log("NewBossChallengeRewardUITask.OnServerRewardPanelTabClick");
 		SwitchMode("ServerRewardMode");
 	}
 
-	private void OnRankRewardPanelTabClick(UIControllerBase _1)
+	private void OnRankRewardPanelTabClick(UIControllerBase p1)
 	{
 		Debug.Log("NewBossChallengeRewardUITask.OnRankRewardPanelTabClick");
 		SwitchMode("RankRewardMode");
 	}
 
-	private void OnGetServerMissionRewardButtonClick(int _1)
+	private void OnGetServerMissionRewardButtonClick(int p1)
 	{
 		Debug.Log("NewBossChallengeRewardUITask.OnGetServerMissionRewardButtonClick");
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024mxD(_1);
-		if (m_playerContext.GamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
+		ILBGamePlayerProcessingMissionBase p2 = m_playerContext.GamePlayer._0024oyD(p1);
+		if (m_playerContext.GamePlayer._0024pYD(p2))
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
 			{
-				MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = new MissionCompletedConfirmReqNetTask(_1);
+				MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = new MissionCompletedConfirmReqNetTask(p1);
 				missionCompletedConfirmReqNetTask2.EventOnStop += OnMissionCompletedConfirmAck;
 				missionCompletedConfirmReqNetTask2.Start();
 			}, null);
 		}
 		else
 		{
-			MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(_1);
+			MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(p1);
 			missionCompletedConfirmReqNetTask.EventOnStop += OnMissionCompletedConfirmAck;
 			missionCompletedConfirmReqNetTask.Start();
 		}
 	}
 
-	private void OnMissionCompletedConfirmAck(Task _1)
+	private void OnMissionCompletedConfirmAck(Task p1)
 	{
-		if (!(_1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
+		if (!(p1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
 		{
 			Debug.LogError("MissionCompletedConfirmReqNetTask == null");
 		}
@@ -280,10 +280,10 @@ public class NewBossChallengeRewardUITask(string _1) : UITask(_1)
 			{
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask.Rewards);
 			}
-			else if (GameStaticVar.gamePlayer._0024nXD(missionCompletedConfirmReqNetTask.MissionInfo))
+			else if (GameStaticVar.gamePlayer._0024pYD(missionCompletedConfirmReqNetTask.MissionInfo))
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024SXD(missionCompletedConfirmReqNetTask.MissionInfo._0024SHe()), out var _2);
-				ShowRewardUITask.StartUITask(_2);
+				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024UYD(missionCompletedConfirmReqNetTask.MissionInfo._0024Hje()), out var p2);
+				ShowRewardUITask.StartUITask(p2);
 			}
 			EnablePipelineStateMask(PipeLineStateMaskType.RefreshView);
 			StartUpdatePipeLine();
@@ -294,9 +294,9 @@ public class NewBossChallengeRewardUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>("EntryId");
 		}
@@ -304,23 +304,23 @@ public class NewBossChallengeRewardUITask(string _1) : UITask(_1)
 		EnablePipelineStateMask(PipeLineStateMaskType.ChangeMode);
 	}
 
-	private void SwitchMode(string _1, bool _1 = false)
+	private void SwitchMode(string p1, bool p2 = false)
 	{
-		if (!(m_currMode == _1) || _1)
+		if (!(m_currMode == p1) || p2)
 		{
 			EnablePipelineStateMask(PipeLineStateMaskType.ChangeMode);
-			m_currMode = _1;
+			m_currMode = p1;
 			StartUpdatePipeLine();
 		}
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

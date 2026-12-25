@@ -5,43 +5,43 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaBattleReportInfo : BattleReportInfoBase
 {
 	[CompilerGenerated]
-	private int _0024OmA;
+	private int _0024HMA;
 
 	[CompilerGenerated]
-	private int _0024pmA;
+	private int _0024iMA;
 
 	[CompilerGenerated]
-	private int _0024PmA;
+	private int _0024IMA;
 
 	[CompilerGenerated]
-	private string _0024qmA;
+	private string _0024jMA;
 
 	[CompilerGenerated]
-	private PeakArenaPlayerSimpleInfo _0024QmA;
+	private PeakArenaPlayerSimpleInfo _0024JMA;
 
 	[CompilerGenerated]
-	private PeakArenaPlayerSimpleInfo _0024rmA;
+	private PeakArenaPlayerSimpleInfo _0024kMA;
 
 	[CompilerGenerated]
-	private int _0024RmA;
+	private int _0024KMA;
 
 	[CompilerGenerated]
-	private bool _0024smA;
+	private bool _0024lMA;
 
 	[CompilerGenerated]
-	private string _0024SmA;
+	private string _0024LMA;
 
 	public int BattleMode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024OmA;
+			return _0024HMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OmA = value;
+			_0024HMA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class PeakArenaBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024pmA;
+			return _0024iMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pmA = value;
+			_0024iMA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class PeakArenaBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024PmA;
+			return _0024IMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PmA = value;
+			_0024IMA = value;
 		}
 	}
 
@@ -78,12 +78,12 @@ public class PeakArenaBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024qmA;
+			return _0024jMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qmA = value;
+			_0024jMA = value;
 		}
 	}
 
@@ -92,12 +92,12 @@ public class PeakArenaBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024QmA;
+			return _0024JMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QmA = value;
+			_0024JMA = value;
 		}
 	}
 
@@ -106,12 +106,12 @@ public class PeakArenaBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024rmA;
+			return _0024kMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rmA = value;
+			_0024kMA = value;
 		}
 	}
 
@@ -120,12 +120,12 @@ public class PeakArenaBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024RmA;
+			return _0024KMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RmA = value;
+			_0024KMA = value;
 		}
 	}
 
@@ -134,12 +134,12 @@ public class PeakArenaBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024smA;
+			return _0024lMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024smA = value;
+			_0024lMA = value;
 		}
 	}
 
@@ -148,12 +148,12 @@ public class PeakArenaBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024SmA;
+			return _0024LMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SmA = value;
+			_0024LMA = value;
 		}
 	}
 
@@ -173,18 +173,18 @@ public class PeakArenaBattleReportInfo : BattleReportInfoBase
 		}
 	}
 
-	public override string _0024Chd(string _1)
+	public override string _0024Eid(string p1)
 	{
-		if (_1 == AttackerInfo.UserId)
+		if (p1 == AttackerInfo.UserId)
 		{
 			return DefenderInfo.Name;
 		}
 		return AttackerInfo.Name;
 	}
 
-	public PeakArenaPlayerSimpleInfo _0024aJb(string _1)
+	public PeakArenaPlayerSimpleInfo _0024gkb(string p1)
 	{
-		if (_1 == AttackerInfo.UserId)
+		if (p1 == AttackerInfo.UserId)
 		{
 			return DefenderInfo;
 		}

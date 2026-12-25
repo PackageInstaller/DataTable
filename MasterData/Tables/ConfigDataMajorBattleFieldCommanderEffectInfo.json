@@ -1,0 +1,275 @@
+[
+  {
+    "ID": 1001,
+    "Type": "MajorBattleFieldCommanderEffectType_TargetGridEffect",
+    "P1": 4,
+    "P2": 75044,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P2": 3,
+        "P3": 2
+      }
+    ]
+  },
+  {
+    "ID": 1002,
+    "Type": "MajorBattleFieldCommanderEffectType_TargetGridEffect",
+    "P1": 2,
+    "P2": 75044,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P2": 3,
+        "P3": 2
+      }
+    ]
+  },
+  {
+    "ID": 2001,
+    "Type": "MajorBattleFieldCommanderEffectType_MoveCostDelta",
+    "P1": 1,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 5,
+        "P2": 3,
+        "P3": 2
+      }
+    ]
+  },
+  {
+    "ID": 3001,
+    "Type": "MajorBattleFieldCommanderEffectType_DaySupplyCostDelta",
+    "P1": -5,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 4,
+        "P2": 3,
+        "P3": 2
+      }
+    ]
+  },
+  {
+    "ID": 4001,
+    "Type": "MajorBattleFieldCommanderEffectType_CaptureSupplyDelta",
+    "P1": 5,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 1,
+        "P2": 3,
+        "P3": 2
+      }
+    ]
+  },
+  {
+    "ID": 5001,
+    "Type": "MajorBattleFieldCommanderEffectType_TargetGridEffect",
+    "P1": 4,
+    "P2": 75048,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 2,
+        "P2": 3,
+        "P3": 2
+      }
+    ]
+  },
+  {
+    "ID": 5002,
+    "Type": "MajorBattleFieldCommanderEffectType_TargetGridEffect",
+    "P1": 2,
+    "P2": 75048,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 2,
+        "P2": 3,
+        "P3": 2
+      }
+    ]
+  },
+  {
+    "ID": 6001,
+    "Type": "MajorBattleFieldCommanderEffectType_DailyActionDelta",
+    "P1": 1,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 9,
+        "P2": 1,
+        "P3": 1
+      }
+    ]
+  },
+  {
+    "ID": 7001,
+    "Type": "MajorBattleFieldCommanderEffectType_TargetGridEffect",
+    "P1": 4,
+    "P2": 75046,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 3,
+        "P2": 3,
+        "P3": 2
+      }
+    ]
+  },
+  {
+    "ID": 7002,
+    "Type": "MajorBattleFieldCommanderEffectType_TargetGridEffect",
+    "P1": 2,
+    "P2": 75046,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 3,
+        "P2": 3,
+        "P3": 2
+      }
+    ]
+  },
+  {
+    "ID": 8001,
+    "Type": "MajorBattleFieldCommanderEffectType_BattleTurnSupplyCostDelta",
+    "P1": -3,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 7,
+        "P2": 3,
+        "P3": 2
+      }
+    ]
+  },
+  {
+    "ID": 100101,
+    "Type": "MajorBattleFieldCommanderEffectType_TargetGridEffect",
+    "P1": 4,
+    "P2": 75045,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P2": 1,
+        "P3": 1
+      }
+    ]
+  },
+  {
+    "ID": 100201,
+    "Type": "MajorBattleFieldCommanderEffectType_TargetGridEffect",
+    "P1": 2,
+    "P2": 75045,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P2": 1,
+        "P3": 1
+      }
+    ]
+  },
+  {
+    "ID": 200101,
+    "Type": "MajorBattleFieldCommanderEffectType_MoveCostDelta",
+    "P1": 2,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 5,
+        "P2": 1,
+        "P3": 1
+      }
+    ]
+  },
+  {
+    "ID": 300101,
+    "Type": "MajorBattleFieldCommanderEffectType_DaySupplyCostDelta",
+    "P1": -5
+  },
+  {
+    "ID": 400101,
+    "Type": "MajorBattleFieldCommanderEffectType_CaptureSupplyDelta",
+    "P1": 7,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 1,
+        "P2": 1,
+        "P3": 1
+      }
+    ]
+  },
+  {
+    "ID": 500101,
+    "Type": "MajorBattleFieldCommanderEffectType_TargetGridEffect",
+    "P1": 4,
+    "P2": 75049,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 2,
+        "P2": 1,
+        "P3": 1
+      }
+    ]
+  },
+  {
+    "ID": 500201,
+    "Type": "MajorBattleFieldCommanderEffectType_TargetGridEffect",
+    "P1": 2,
+    "P2": 75049,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 2,
+        "P2": 1,
+        "P3": 1
+      }
+    ]
+  },
+  {
+    "ID": 700101,
+    "Type": "MajorBattleFieldCommanderEffectType_TargetGridEffect",
+    "P1": 4,
+    "P2": 75047,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 3,
+        "P2": 1,
+        "P3": 1
+      }
+    ]
+  },
+  {
+    "ID": 700201,
+    "Type": "MajorBattleFieldCommanderEffectType_TargetGridEffect",
+    "P1": 2,
+    "P2": 75047,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 3,
+        "P2": 1,
+        "P3": 1
+      }
+    ]
+  },
+  {
+    "ID": 800101,
+    "Type": "MajorBattleFieldCommanderEffectType_BattleTurnSupplyCostDelta",
+    "P1": -5,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_TeamHaveCareerNum",
+        "P1": 7,
+        "P2": 1,
+        "P3": 1
+      }
+    ]
+  }
+]

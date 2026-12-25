@@ -39,7 +39,7 @@ public class BattlePracticeSelectMapUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_objPool.EventOnPoolObjectCreated += OnItemCreate;
 		m_objPool.CreatePools();
-		m_itemPrefab.SetActiveSafely(_1: false);
+		m_itemPrefab.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -48,18 +48,18 @@ public class BattlePracticeSelectMapUIController : UIControllerBase
 		m_mapDatas = null;
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(List<PracticeMapUIData> _1)
+	public void RefreshView(List<PracticeMapUIData> p1)
 	{
-		m_mapDatas = _1;
-		if (_1 != null && _1.Count > 0)
+		m_mapDatas = p1;
+		if (p1 != null && p1.Count > 0)
 		{
-			m_selectBattleScene = _1.get_Item(0).battleSceneId;
+			m_selectBattleScene = p1.get_Item(0).battleSceneId;
 		}
 		else
 		{
@@ -68,35 +68,35 @@ public class BattlePracticeSelectMapUIController : UIControllerBase
 		RefreshListView();
 	}
 
-	private void RefreshListView(bool _1 = true)
+	private void RefreshListView(bool p1 = true)
 	{
 		m_scrollRect.totalCount = ((m_mapDatas != null) ? m_mapDatas.Count : 0);
-		m_scrollRect.RefillCells((!_1) ? m_scrollRect.StartItemIndex : 0, _1);
+		m_scrollRect.RefillCells((!p1) ? m_scrollRect.StartItemIndex : 0, p1);
 	}
 
-	private void OnItemCreate(string _1, GameObject _1)
+	private void OnItemCreate(string p1, GameObject p2)
 	{
-		BattlePracticeSelectMapItemUIController battlePracticeSelectMapItemUIController = GameObjectUtility.AddControllerToGameObject<BattlePracticeSelectMapItemUIController>(_1);
+		BattlePracticeSelectMapItemUIController battlePracticeSelectMapItemUIController = GameObjectUtility.AddControllerToGameObject<BattlePracticeSelectMapItemUIController>(p2);
 		battlePracticeSelectMapItemUIController.EventOnItemUpdate += OnItemUpdate;
 		battlePracticeSelectMapItemUIController.EventOnItemClick += OnItemClick;
 	}
 
-	private void OnItemUpdate(BattlePracticeSelectMapItemUIController _1)
+	private void OnItemUpdate(BattlePracticeSelectMapItemUIController p1)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			PracticeMapUIData valueSafely = m_mapDatas.GetValueSafely(_1.ItemIndex);
-			_1.RefreshView(valueSafely);
-			_1.SetSelect(valueSafely != null && valueSafely.battleSceneId == m_selectBattleScene);
+			PracticeMapUIData valueSafely = m_mapDatas.GetValueSafely(p1.ItemIndex);
+			p1.RefreshView(valueSafely);
+			p1.SetSelect(valueSafely != null && valueSafely.battleSceneId == m_selectBattleScene);
 		}
 	}
 
-	private void OnItemClick(BattlePracticeSelectMapItemUIController _1)
+	private void OnItemClick(BattlePracticeSelectMapItemUIController p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			m_selectBattleScene = m_mapDatas.GetValueSafely(_1.ItemIndex)?.battleSceneId ?? 0;
-			RefreshListView(_1: false);
+			m_selectBattleScene = m_mapDatas.GetValueSafely(p1.ItemIndex)?.battleSceneId ?? 0;
+			RefreshListView(p1: false);
 		}
 	}
 }

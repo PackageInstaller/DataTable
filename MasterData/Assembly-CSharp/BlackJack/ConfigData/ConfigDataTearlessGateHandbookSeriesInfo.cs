@@ -104,7 +104,7 @@ public sealed class ConfigDataTearlessGateHandbookSeriesInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string BackgroundStoryStrKey
@@ -119,7 +119,7 @@ public sealed class ConfigDataTearlessGateHandbookSeriesInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string BackgroundStory => ConfigDataUtils._0024MGb(BackgroundStoryStrKey);
+	public string BackgroundStory => ConfigDataUtils._0024Shb(BackgroundStoryStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateHandbookSeriesInfo()
@@ -127,16 +127,16 @@ public sealed class ConfigDataTearlessGateHandbookSeriesInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateHandbookSeriesInfo(ConfigDataTearlessGateHandbookSeriesInfo _1)
+	public ConfigDataTearlessGateHandbookSeriesInfo(ConfigDataTearlessGateHandbookSeriesInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ChapterId_ = _1.ChapterId_;
-		ItemIds_ = _1.ItemIds_.Clone();
-		Reward_ = _1.Reward_;
-		NameStrKey_ = _1.NameStrKey_;
-		BackgroundStoryStrKey_ = _1.BackgroundStoryStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ChapterId_ = p1.ChapterId_;
+		ItemIds_ = p1.ItemIds_.Clone();
+		Reward_ = p1.Reward_;
+		NameStrKey_ = p1.NameStrKey_;
+		BackgroundStoryStrKey_ = p1.BackgroundStoryStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -146,47 +146,47 @@ public sealed class ConfigDataTearlessGateHandbookSeriesInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateHandbookSeriesInfo);
+		return Equals(p1 as ConfigDataTearlessGateHandbookSeriesInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateHandbookSeriesInfo _1)
+	public bool Equals(ConfigDataTearlessGateHandbookSeriesInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ChapterId != _1.ChapterId)
+		if (ChapterId != p1.ChapterId)
 		{
 			return false;
 		}
-		if (!ItemIds_.Equals(_1.ItemIds_))
+		if (!ItemIds_.Equals(p1.ItemIds_))
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (BackgroundStoryStrKey != _1.BackgroundStoryStrKey)
+		if (BackgroundStoryStrKey != p1.BackgroundStoryStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -228,37 +228,37 @@ public sealed class ConfigDataTearlessGateHandbookSeriesInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ChapterId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ChapterId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ChapterId);
 		}
-		ItemIds_.WriteTo(_1, _repeated_ItemIds_codec);
+		ItemIds_.WriteTo(p1, _repeated_ItemIds_codec);
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Reward);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(NameStrKey);
 		}
 		if (BackgroundStoryStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(BackgroundStoryStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(BackgroundStoryStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -295,24 +295,24 @@ public sealed class ConfigDataTearlessGateHandbookSeriesInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateHandbookSeriesInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateHandbookSeriesInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ChapterId != 0)
+		if (p1.ChapterId != 0)
 		{
-			ChapterId = _1.ChapterId;
+			ChapterId = p1.ChapterId;
 		}
 		if (ItemIds_ == CommonFields.DefaultInts)
 		{
 			ItemIds_ = CommonFields.TempInts;
-			ItemIds_.Add(_1.ItemIds_);
+			ItemIds_.Add(p1.ItemIds_);
 			if (ItemIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -324,46 +324,46 @@ public sealed class ConfigDataTearlessGateHandbookSeriesInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			ItemIds_.Add(_1.ItemIds_);
+			ItemIds_.Add(p1.ItemIds_);
 		}
-		if (_1.Reward != 0)
+		if (p1.Reward != 0)
 		{
-			Reward = _1.Reward;
+			Reward = p1.Reward;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.BackgroundStoryStrKey.Length != 0)
+		if (p1.BackgroundStoryStrKey.Length != 0)
 		{
-			BackgroundStoryStrKey = _1.BackgroundStoryStrKey;
+			BackgroundStoryStrKey = p1.BackgroundStoryStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ChapterId = _1.ReadInt32();
+				ChapterId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (ItemIds_ == CommonFields.DefaultInts)
 				{
 					ItemIds_ = CommonFields.TempInts;
-					ItemIds_.AddEntriesFrom(_1, _repeated_ItemIds_codec);
+					ItemIds_.AddEntriesFrom(p1, _repeated_ItemIds_codec);
 					if (ItemIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -375,17 +375,17 @@ public sealed class ConfigDataTearlessGateHandbookSeriesInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					ItemIds_.AddEntriesFrom(_1, _repeated_ItemIds_codec);
+					ItemIds_.AddEntriesFrom(p1, _repeated_ItemIds_codec);
 				}
 				break;
 			case 40u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 50u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				BackgroundStoryStrKey = string.Intern(_1.ReadString());
+				BackgroundStoryStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

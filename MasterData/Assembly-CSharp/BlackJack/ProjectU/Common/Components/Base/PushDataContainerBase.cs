@@ -5,61 +5,61 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class PushDataContainerBase : IPushDataContainerBase
 {
-	private PushDataSectionBase _0024aSb;
+	private PushDataSectionBase _0024WSb;
 
-	public virtual void _0024JEE(PushDataSectionBase _1)
+	public virtual void _0024agE(PushDataSectionBase p1)
 	{
-		_0024aSb = _1;
+		_0024WSb = p1;
 	}
 
-	public bool _0024gEE(SystemPushType _1)
+	public bool _0024WFE(SystemPushType p1)
 	{
-		if (_0024aSb.m_openPushTypes.Add(_1))
+		if (_0024WSb.m_openPushTypes.Add(p1))
 		{
-			_0024aSb._0024uGd();
+			_0024WSb._0024wHd();
 			return true;
 		}
 		return false;
 	}
 
-	public bool _0024GEE(SystemPushType _1)
+	public bool _0024xFE(SystemPushType p1)
 	{
-		if (_0024aSb.m_openPushTypes.Remove(_1))
+		if (_0024WSb.m_openPushTypes.Remove(p1))
 		{
-			_0024aSb._0024uGd();
+			_0024WSb._0024wHd();
 			return true;
 		}
 		return false;
 	}
 
-	public HashSet<SystemPushType> _0024hEE()
+	public HashSet<SystemPushType> _0024XFE()
 	{
-		return _0024aSb.m_openPushTypes;
+		return _0024WSb.m_openPushTypes;
 	}
 
-	public bool _0024HEE(SystemPushType _1)
+	public bool _0024yFE(SystemPushType p1)
 	{
-		if (_0024aSb.m_newPushTypes.Add(_1))
+		if (_0024WSb.m_newPushTypes.Add(p1))
 		{
-			_0024aSb._0024uGd();
+			_0024WSb._0024wHd();
 			return true;
 		}
 		return false;
 	}
 
-	public HashSet<SystemPushType> _0024iEE()
+	public HashSet<SystemPushType> _0024YFE()
 	{
-		return _0024aSb.m_newPushTypes;
+		return _0024WSb.m_newPushTypes;
 	}
 
-	public bool _0024IEE()
+	public bool _0024zFE()
 	{
-		return _0024aSb.m_isAlreadyGotReward;
+		return _0024WSb.m_isAlreadyGotReward;
 	}
 
-	public void _0024jEE()
+	public void _0024ZFE()
 	{
-		_0024aSb.m_isAlreadyGotReward = true;
-		_0024aSb._0024uGd();
+		_0024WSb.m_isAlreadyGotReward = true;
+		_0024WSb._0024wHd();
 	}
 }

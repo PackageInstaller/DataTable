@@ -95,9 +95,9 @@ public class SouShenCardSimpleItemUIController : UIControllerBase
 	[AutoBind("./SelectGroup", AutoBindAttribute.InitState.NotInit, true)]
 	public GameObject m_selectGroup;
 
-	public static SouShenCardSimpleItemUIController CreateUIController(Transform _1)
+	public static SouShenCardSimpleItemUIController CreateUIController(Transform p1)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodCardPrefab.prefab"), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodCardPrefab.prefab"), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		SouShenCardSimpleItemUIController souShenCardSimpleItemUIController = GameObjectUtility.AddControllerToGameObject<SouShenCardSimpleItemUIController>(gameObject);
@@ -113,17 +113,17 @@ public class SouShenCardSimpleItemUIController : UIControllerBase
 		SetButtonClickListener("m_button", OnButtonClick);
 	}
 
-	public void UpdateItem(int _1, bool _1 = false, bool _1 = true, int? _1 = null)
+	public void UpdateItem(int p1, bool p2 = false, bool p3 = true, int? p4 = null)
 	{
-		SetSelectState(_1: false);
+		SetSelectState(p1: false);
 		m_stateCtrl.SetToUIStateExtra("Normal");
-		m_newTipObj.SetActiveSafely(_1);
-		m_detailButton.SetActiveSafely(_1);
-		m_cardId = _1;
+		m_newTipObj.SetActiveSafely(p2);
+		m_detailButton.SetActiveSafely(p3);
+		m_cardId = p1;
 		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(m_cardId);
 		if (configDataSouShenCardInfo != null)
 		{
-			m_costText.text = (_1.HasValue ? _1.Value.ToString() : (configDataSouShenCardInfo.InitCost / 100).ToString());
+			m_costText.text = (p4.HasValue ? p4.Value.ToString() : (configDataSouShenCardInfo.InitCost / 100).ToString());
 			switch (configDataSouShenCardInfo.CardType)
 			{
 			case SouShenCardType.SouShenCardType_Character:
@@ -194,9 +194,9 @@ public class SouShenCardSimpleItemUIController : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra("Replace");
 	}
 
-	public void SetGotState(bool _1)
+	public void SetGotState(bool p1)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Got" : "Normal");
+		m_stateCtrl.SetToUIStateExtra(p1 ? "Got" : "Normal");
 	}
 
 	public void SetDarkState()
@@ -204,12 +204,12 @@ public class SouShenCardSimpleItemUIController : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra("FrontDark");
 	}
 
-	public void SetSelectState(bool _1)
+	public void SetSelectState(bool p1)
 	{
-		m_selectGroup.SetActiveSafely(_1);
+		m_selectGroup.SetActiveSafely(p1);
 	}
 
-	private void OnDetailButtonClick(UIControllerBase _1)
+	private void OnDetailButtonClick(UIControllerBase p1)
 	{
 		if (EventOnDetailButtonClick != null)
 		{
@@ -217,7 +217,7 @@ public class SouShenCardSimpleItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (EventOnButtonClick != null)
 		{

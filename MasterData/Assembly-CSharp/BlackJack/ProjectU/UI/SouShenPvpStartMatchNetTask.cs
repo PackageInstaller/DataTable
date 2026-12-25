@@ -16,11 +16,11 @@ public class SouShenPvpStartMatchNetTask : NetWorkTaskBase<SouShenPvpStartMatchN
 
 	public int ExpectWaitingTime { get; private set; }
 
-	public SouShenPvpStartMatchNetTask(int _1, int _1, int _1)
+	public SouShenPvpStartMatchNetTask(int p1, int p2, int p3)
 	{
-		m_cardGroupId = _1;
-		m_preCardGroupId = _1;
-		m_effectId = _1;
+		m_cardGroupId = p1;
+		m_preCardGroupId = p2;
+		m_effectId = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -40,10 +40,10 @@ public class SouShenPvpStartMatchNetTask : NetWorkTaskBase<SouShenPvpStartMatchN
 		m_playerContext.EventOnSouShenPvPMatchingAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1)
+	private void OnAck(int p1, int p2)
 	{
-		Result = _1;
-		ExpectWaitingTime = _1;
+		Result = p1;
+		ExpectWaitingTime = p2;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

@@ -32,17 +32,17 @@ public class JianghuAddSweepTimeUIController : UIControllerBase
 	[AutoBind("./Detail", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_nameStateCtrl;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(ConfigDataItemInfo _1, int _1)
+	public void UpdatePanel(ConfigDataItemInfo p1, int p2)
 	{
-		m_leftCountText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeTip), _1.ToString());
-		if (_1 != null)
+		m_leftCountText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_TimeTip), p2.ToString());
+		if (p1 != null)
 		{
-			RepeatedField<int> funParams = _1.FunParams;
+			RepeatedField<int> funParams = p1.FunParams;
 			int num = 1;
 			if (funParams.Count > 1)
 			{
@@ -50,9 +50,9 @@ public class JianghuAddSweepTimeUIController : UIControllerBase
 			}
 			StringBuilder stringBuilder = new StringBuilder();
 			stringBuilder.Append("<size=40>+</size>");
-			stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeTip), num.ToString());
+			stringBuilder.AppendFormat(ConfigDataUtils._0024thb(StringTableId.StringTableId_TimeTip), num.ToString());
 			m_addCountText.text = stringBuilder.ToString();
-			UIUtility.SetItemIcon(m_itemImage, _1.ID, _1.ItemType);
+			UIUtility.SetItemIcon(m_itemImage, p1.ID, p1.ItemType);
 		}
 	}
 }

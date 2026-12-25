@@ -7,11 +7,11 @@ namespace BlackJack.ProjectU.Battle;
 
 public class MainBattleLoader : BattleStateLoader
 {
-	protected override void OnStartLoad(object[] _1)
+	protected override void OnStartLoad(object[] p1)
 	{
 		Singleton<BattleSceneManager>.Instance.Reset();
 		Singleton<BattleSceneEffectManager>.Instance.RemoveAllEffect();
-		BattlePerformUITask.Instance.ShowOrHideSceneBloodWithBattleEvent(true);
+		BattlePerformUITask.Instance.ShowOrHideSceneBloodWithBattleEvent(p1: true);
 		if (!(m_battleState.stateMachine.GetState(EBattleStateType.Prepare) is PrepareState { isStarted: not false }) || BattleLocalManager.Instance.IsReplaying)
 		{
 			BattleSceneActorManager.Instance.ClearDeadList();
@@ -21,13 +21,13 @@ public class MainBattleLoader : BattleStateLoader
 			BattleSceneActorManager.Instance.Initialize(m_battleState.battleInstance);
 			if (!BattleLocalManager.Instance.needSkipPerform)
 			{
-				Singleton<BattleSceneManager>.Instance.UpdateBattleSceneCamera(m_battleState.battleInstance, _1: true);
+				Singleton<BattleSceneManager>.Instance.UpdateBattleSceneCamera(m_battleState.battleInstance, p2: true);
 			}
 		}
 		MonoSingleton<TimelineManager>.Instance.StopTimeline();
 		DialogUITask.DialogRecordClear();
-		Singleton<BattleSceneGridManager>.Instance.AbsolutelyShowOrHideGridEffect(_1: true);
-		Singleton<BattleSceneManager>.Instance.ShowOrHideAllTreasureBox(_1: true);
+		Singleton<BattleSceneGridManager>.Instance.AbsolutelyShowOrHideGridEffect(p1: true);
+		Singleton<BattleSceneManager>.Instance.ShowOrHideAllTreasureBox(p1: true);
 		if (BattleSceneTask.Instance != null)
 		{
 			BattleSceneTask.Instance.ResetAllSceneObjs();
@@ -37,27 +37,27 @@ public class MainBattleLoader : BattleStateLoader
 			}
 		}
 		LoadEnd();
-		Singleton<EventManager>.Instance._0024vNb(EventID.Reset_BattleBgm);
+		Singleton<EventManager>.Instance._0024bOb(EventID.Reset_BattleBgm);
 		if (m_battleState.battleSceneConfig != null && !Singleton<BattleWithdrawManager>.Instance.isWithdrawing)
 		{
 			AudioPlayUtility.PlayBackGroundMusic(m_battleState.battleSceneConfig.AttackTeamBGM);
 		}
 	}
 
-	protected override void OnStartUnload(object[] _1)
+	protected override void OnStartUnload(object[] p1)
 	{
 		BattleSceneActorManager.Instance.ClearDeadList();
 		DialogUITask.DialogRecordClear();
 		if (!Singleton<BattleWithdrawManager>.Instance.isWithdrawing)
 		{
 			Singleton<BattleSceneEffectManager>.Instance.RemoveAllEffect();
-			Singleton<BattleModeHandler>.Instance.ShowOrHideDangerRange(_1: false);
+			Singleton<BattleModeHandler>.Instance.ShowOrHideDangerRange(p1: false);
 			Singleton<BattleModeHandler>.Instance.HideAllGridAndGridEffect();
 			BattleUITask uITask = BattleUITask.GetUITask();
 			if (uITask != null)
 			{
 				uITask.ResetOnBattleEnd();
-				uITask.ShowOrHideBattleUIPrefab(_1: false);
+				uITask.ShowOrHideBattleUIPrefab(p1: false);
 			}
 			Singleton<BattlePredictManager>.DestroyInstance();
 		}

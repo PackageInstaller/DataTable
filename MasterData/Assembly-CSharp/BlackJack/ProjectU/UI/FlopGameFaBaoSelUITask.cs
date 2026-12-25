@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FlopGameFaBaoSelUITask(string _1) : UITask(typeof(FlopGameFaBaoSelUITask).Name)
+public class FlopGameFaBaoSelUITask(string p1) : UITask(typeof(FlopGameFaBaoSelUITask).Name)
 {
 	private FlopGameFaBaoSelUIController m_mainCtrl;
 
@@ -39,24 +39,24 @@ public class FlopGameFaBaoSelUITask(string _1) : UITask(typeof(FlopGameFaBaoSelU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FlopGameFaBaoSelUITask StartUITask(UIIntent _1)
+	public static FlopGameFaBaoSelUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FlopGameFaBaoSelUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable) as FlopGameFaBaoSelUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(FlopGameFaBaoSelUITask).Name);
+		return UIManager.Instance.StartUITask(p2) as FlopGameFaBaoSelUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -80,7 +80,7 @@ public class FlopGameFaBaoSelUITask(string _1) : UITask(typeof(FlopGameFaBaoSelU
 		}
 	}
 
-	private void OnChooseCb(UIControllerBase _1)
+	private void OnChooseCb(UIControllerBase p1)
 	{
 		m_mainCtrl.OnChooseCb();
 	}
@@ -98,28 +98,28 @@ public class FlopGameFaBaoSelUITask(string _1) : UITask(typeof(FlopGameFaBaoSelU
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel();
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		m_confs.Clear();
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_BenXing");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	private void OnSelectCb(UIControllerBase _1)
+	private void OnSelectCb(UIControllerBase p1)
 	{
 		Dictionary<int, ConfigDataTearlessGateFaBaoFacultyInfo> allConfigDataTearlessGateFaBaoFacultyInfo = ConfigDataLoader.Instance.GetAllConfigDataTearlessGateFaBaoFacultyInfo();
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataTearlessGateFaBaoFacultyInfo> item in allConfigDataTearlessGateFaBaoFacultyInfo)
 		{
-			if (GameStaticVar.gamePlayer._0024WsD(item.Value.ID) is FaBaoActor faBaoActor && faBaoActor._0024SNC())
+			if (GameStaticVar.gamePlayer._0024YtD(item.Value.ID) is FaBaoActor faBaoActor && faBaoActor._0024rOC())
 			{
 				num++;
 			}
@@ -146,9 +146,9 @@ public class FlopGameFaBaoSelUITask(string _1) : UITask(typeof(FlopGameFaBaoSelU
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void HandleUIAudio()

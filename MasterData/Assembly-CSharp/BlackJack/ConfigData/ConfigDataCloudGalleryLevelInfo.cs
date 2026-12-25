@@ -142,9 +142,9 @@ public sealed class ConfigDataCloudGalleryLevelInfo : IMessage<ConfigDataCloudGa
 		}
 	}
 
-	public void SetEntryInfo(ConfigDataCloudGalleryEntryInfo _1)
+	public void SetEntryInfo(ConfigDataCloudGalleryEntryInfo p1)
 	{
-		m_entryInfo = _1;
+		m_entryInfo = p1;
 	}
 
 	public ConfigDataCloudGalleryEntryInfo GetEntryInfo()
@@ -159,17 +159,17 @@ public sealed class ConfigDataCloudGalleryLevelInfo : IMessage<ConfigDataCloudGa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCloudGalleryLevelInfo(ConfigDataCloudGalleryLevelInfo _1)
+	public ConfigDataCloudGalleryLevelInfo(ConfigDataCloudGalleryLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		EnergyCost_ = _1.EnergyCost_;
-		PlayerExp_ = _1.PlayerExp_;
-		CharacterExp_ = _1.CharacterExp_;
-		EnemyChaId_ = _1.EnemyChaId_;
-		EnemyHeight_ = _1.EnemyHeight_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		EnergyCost_ = p1.EnergyCost_;
+		PlayerExp_ = p1.PlayerExp_;
+		CharacterExp_ = p1.CharacterExp_;
+		EnemyChaId_ = p1.EnemyChaId_;
+		EnemyHeight_ = p1.EnemyHeight_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -179,51 +179,51 @@ public sealed class ConfigDataCloudGalleryLevelInfo : IMessage<ConfigDataCloudGa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCloudGalleryLevelInfo);
+		return Equals(p1 as ConfigDataCloudGalleryLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCloudGalleryLevelInfo _1)
+	public bool Equals(ConfigDataCloudGalleryLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (EnergyCost != _1.EnergyCost)
+		if (EnergyCost != p1.EnergyCost)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (CharacterExp != _1.CharacterExp)
+		if (CharacterExp != p1.CharacterExp)
 		{
 			return false;
 		}
-		if (EnemyChaId != _1.EnemyChaId)
+		if (EnemyChaId != p1.EnemyChaId)
 		{
 			return false;
 		}
-		if (EnemyHeight != _1.EnemyHeight)
+		if (EnemyHeight != p1.EnemyHeight)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -272,46 +272,46 @@ public sealed class ConfigDataCloudGalleryLevelInfo : IMessage<ConfigDataCloudGa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (EnergyCost != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(EnergyCost);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(EnergyCost);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PlayerExp);
 		}
 		if (CharacterExp != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(CharacterExp);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(CharacterExp);
 		}
 		if (EnemyChaId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(EnemyChaId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(EnemyChaId);
 		}
 		if (EnemyHeight != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(EnemyHeight);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(EnemyHeight);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -355,73 +355,73 @@ public sealed class ConfigDataCloudGalleryLevelInfo : IMessage<ConfigDataCloudGa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCloudGalleryLevelInfo _1)
+	public void MergeFrom(ConfigDataCloudGalleryLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BattleSceneId != 0)
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			if (_1.EnergyCost != 0)
+			if (p1.EnergyCost != 0)
 			{
-				EnergyCost = _1.EnergyCost;
+				EnergyCost = p1.EnergyCost;
 			}
-			if (_1.PlayerExp != 0)
+			if (p1.PlayerExp != 0)
 			{
-				PlayerExp = _1.PlayerExp;
+				PlayerExp = p1.PlayerExp;
 			}
-			if (_1.CharacterExp != 0)
+			if (p1.CharacterExp != 0)
 			{
-				CharacterExp = _1.CharacterExp;
+				CharacterExp = p1.CharacterExp;
 			}
-			if (_1.EnemyChaId != 0)
+			if (p1.EnemyChaId != 0)
 			{
-				EnemyChaId = _1.EnemyChaId;
+				EnemyChaId = p1.EnemyChaId;
 			}
-			if (_1.EnemyHeight != 0)
+			if (p1.EnemyHeight != 0)
 			{
-				EnemyHeight = _1.EnemyHeight;
+				EnemyHeight = p1.EnemyHeight;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 32u:
-				EnergyCost = _1.ReadInt32();
+				EnergyCost = p1.ReadInt32();
 				break;
 			case 40u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 48u:
-				CharacterExp = _1.ReadInt32();
+				CharacterExp = p1.ReadInt32();
 				break;
 			case 56u:
-				EnemyChaId = _1.ReadInt32();
+				EnemyChaId = p1.ReadInt32();
 				break;
 			case 64u:
-				EnemyHeight = _1.ReadInt32();
+				EnemyHeight = p1.ReadInt32();
 				break;
 			}
 		}

@@ -4,9 +4,9 @@ public abstract class GuildCompBase : IGuildCompBase
 {
 	protected IGuildCompOwner m_owner;
 
-	protected GuildCompBase(IGuildCompOwner _1)
+	protected GuildCompBase(IGuildCompOwner p1)
 	{
-		m_owner = _1;
+		m_owner = p1;
 	}
 
 	public IGuildCompOwner _0024eG()

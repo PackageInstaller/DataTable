@@ -41,27 +41,27 @@ public sealed class UploadLogSelectUIController : UIControllerBase
 	[AutoBind("./Detail/ButtonGroup/CancelButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_cancelButton;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
 		if (m_mainStateCtrl == null)
 		{
 			return null;
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void RefreshSelectedDays(int _1)
+	public void RefreshSelectedDays(int p1)
 	{
-		SetToggleState(m_threeToggleStateCtrl, _1 == 3);
-		SetToggleState(m_tenToggleStateCtrl, _1 == 10);
+		SetToggleState(m_threeToggleStateCtrl, p1 == 3);
+		SetToggleState(m_tenToggleStateCtrl, p1 == 10);
 	}
 
-	private void SetToggleState(CommonUIStateController _1, bool _1)
+	private void SetToggleState(CommonUIStateController p1, bool p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			_1.SetToUIStateExtra(_1 ? "Select" : "Unselect", true);
+			p1.SetToUIStateExtra(p2 ? "Select" : "Unselect", p2: true);
 		}
 	}
 }

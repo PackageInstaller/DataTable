@@ -26,54 +26,54 @@ public class GDTribulationTreasureGroupUIController : UIControllerBase
 		m_nameTxt.text = string.Empty;
 	}
 
-	public void SetPrefab(GameObject _1)
+	public void SetPrefab(GameObject p1)
 	{
-		ItemPool.Setup(_1, gameObject);
+		ItemPool.Setup(p1, gameObject);
 	}
 
-	public void SelectTreasure(int _1)
+	public void SelectTreasure(int p1)
 	{
 		List<GDTribulationTreasureItemUIController> list = ItemPool.GetList();
 		for (int i = 0; i < list.Count; i++)
 		{
-			list.get_Item(i).SelectTreasure(_1);
+			list.get_Item(i).SelectTreasure(p1);
 		}
 	}
 
-	public void UpdateView(int _1, int _1, int _1, int _1, List<int> _1)
+	public void UpdateView(int p1, int p2, int p3, int p4, List<int> p5)
 	{
-		GroupId = _1;
+		GroupId = p2;
 		GDTribulationTreasureEffectType gDTribulationTreasureEffectType = GDTribulationTreasureEffectType.GDTribulationTreasureEffectType_Assist;
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p5.Count; i++)
 		{
-			int num = _1.get_Item(i);
+			int num = p5.get_Item(i);
 			gDTribulationTreasureEffectType = ConfigDataLoader.Instance.GetConfigDataGDTribulationTreasureInfo(num)?.EffectType ?? gDTribulationTreasureEffectType;
-			GDTribulationTreasureItemUIController gDTribulationTreasureItemUIController = ItemPool.Refresh(i, out var _2);
-			if (_2)
+			GDTribulationTreasureItemUIController gDTribulationTreasureItemUIController = ItemPool.Refresh(i, out var p6);
+			if (p6)
 			{
 				gDTribulationTreasureItemUIController.OnItemClick = OnTreasureItemClick;
 			}
-			gDTribulationTreasureItemUIController.UpdateView(_1, _1, num);
-			gDTribulationTreasureItemUIController.SelectTreasure(_1);
+			gDTribulationTreasureItemUIController.UpdateView(p1, p3, num);
+			gDTribulationTreasureItemUIController.SelectTreasure(p4);
 		}
-		ItemPool.DeactiveFrom(_1.Count);
-		StringTableId stringTableId = StringTableId.StringTableId_GDTSpTreasureBuffer;
+		ItemPool.DeactiveFrom(p5.Count);
+		StringTableId p7 = StringTableId.StringTableId_GDTSpTreasureBuffer;
 		if (gDTribulationTreasureEffectType == GDTribulationTreasureEffectType.GDTribulationTreasureEffectType_Assist)
 		{
-			stringTableId = StringTableId.StringTableId_GDTSpTreasureAssist;
+			p7 = StringTableId.StringTableId_GDTSpTreasureAssist;
 		}
 		if (gDTribulationTreasureEffectType == GDTribulationTreasureEffectType.GDTribulationTreasureEffectType_Skill)
 		{
-			stringTableId = StringTableId.StringTableId_GDTSpTreasureSkill;
+			p7 = StringTableId.StringTableId_GDTSpTreasureSkill;
 		}
-		m_nameTxt.text = stringTableId.GetString();
+		m_nameTxt.text = p7.GetString();
 	}
 
-	private void OnTreasureItemClick(int _1)
+	private void OnTreasureItemClick(int p1)
 	{
 		if (OnItemClick != null)
 		{
-			OnItemClick(GroupId, _1);
+			OnItemClick(GroupId, p1);
 		}
 	}
 }

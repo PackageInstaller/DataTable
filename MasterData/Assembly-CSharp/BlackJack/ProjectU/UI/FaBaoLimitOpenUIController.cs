@@ -52,11 +52,11 @@ public class FaBaoLimitOpenUIController : UIControllerBase
 	private void RefreshInternal()
 	{
 		m_activityPool.Deactive();
-		DateTime dateTime = (m_lastTickTime = GameStaticVar.playerContext.GetCurrServerTime());
-		IEnumerable<FaBaoModeLimitOpenInfo> enumerable = GameStaticVar.gamePlayer._0024fSD();
+		DateTime p = (m_lastTickTime = GameStaticVar.playerContext.GetCurrServerTime());
+		IEnumerable<FaBaoModeLimitOpenInfo> enumerable = GameStaticVar.gamePlayer._0024hTD();
 		foreach (FaBaoModeLimitOpenInfo item in enumerable)
 		{
-			if (item != null && item._0024cHb(dateTime))
+			if (item != null && item._0024iib(p))
 			{
 				m_activityPool.Allocate().RefreshUI(item);
 			}

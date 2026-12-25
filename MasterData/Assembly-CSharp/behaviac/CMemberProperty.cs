@@ -2,28 +2,28 @@ namespace behaviac;
 
 public class CMemberProperty<T> : CProperty<T>
 {
-	public delegate void SetFunctionPointer(Agent _1, T _1);
+	public delegate void SetFunctionPointer(Agent p1, T p2);
 
-	public delegate T GetFunctionPointer(Agent _1);
+	public delegate T GetFunctionPointer(Agent p1);
 
 	private SetFunctionPointer _0024Lb;
 
 	private GetFunctionPointer _0024mb;
 
-	public CMemberProperty(string _1, SetFunctionPointer _1, GetFunctionPointer _1)
-		: base(_1)
+	public CMemberProperty(string p1, SetFunctionPointer p2, GetFunctionPointer p3)
+		: base(p1)
 	{
-		_0024Lb = _1;
-		_0024mb = _1;
+		_0024Lb = p2;
+		_0024mb = p3;
 	}
 
-	public override T _0024Uyc(Agent _1)
+	public override T _0024Pzc(Agent p1)
 	{
-		return _0024mb(_1);
+		return _0024mb(p1);
 	}
 
-	public override void _0024Qyc(Agent _1, T _1)
+	public override void _0024Lzc(Agent p1, T p2)
 	{
-		_0024Lb(_1, _1);
+		_0024Lb(p1, p2);
 	}
 }

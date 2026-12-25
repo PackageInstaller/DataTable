@@ -107,7 +107,7 @@ public sealed class ConfigDataXiyouRelicChestInfo : IMessage<ConfigDataXiyouReli
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -122,7 +122,7 @@ public sealed class ConfigDataXiyouRelicChestInfo : IMessage<ConfigDataXiyouReli
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouRelicChestInfo()
@@ -130,16 +130,16 @@ public sealed class ConfigDataXiyouRelicChestInfo : IMessage<ConfigDataXiyouReli
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXiyouRelicChestInfo(ConfigDataXiyouRelicChestInfo _1)
+	public ConfigDataXiyouRelicChestInfo(ConfigDataXiyouRelicChestInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Icon_ = _1.Icon_;
-		RelicWeightItemList_ = _1.RelicWeightItemList_.Clone();
-		CandidateCount_ = _1.CandidateCount_;
-		DescStrKey_ = _1.DescStrKey_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Icon_ = p1.Icon_;
+		RelicWeightItemList_ = p1.RelicWeightItemList_.Clone();
+		CandidateCount_ = p1.CandidateCount_;
+		DescStrKey_ = p1.DescStrKey_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -149,47 +149,47 @@ public sealed class ConfigDataXiyouRelicChestInfo : IMessage<ConfigDataXiyouReli
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXiyouRelicChestInfo);
+		return Equals(p1 as ConfigDataXiyouRelicChestInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXiyouRelicChestInfo _1)
+	public bool Equals(ConfigDataXiyouRelicChestInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (!RelicWeightItemList_.Equals(_1.RelicWeightItemList_))
+		if (!RelicWeightItemList_.Equals(p1.RelicWeightItemList_))
 		{
 			return false;
 		}
-		if (CandidateCount != _1.CandidateCount)
+		if (CandidateCount != p1.CandidateCount)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -231,37 +231,37 @@ public sealed class ConfigDataXiyouRelicChestInfo : IMessage<ConfigDataXiyouReli
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(26);
+			p1.WriteString(Icon);
 		}
-		RelicWeightItemList_.WriteTo(_1, _repeated_RelicWeightItemList_codec);
+		RelicWeightItemList_.WriteTo(p1, _repeated_RelicWeightItemList_codec);
 		if (CandidateCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CandidateCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CandidateCount);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(DescStrKey);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -298,24 +298,24 @@ public sealed class ConfigDataXiyouRelicChestInfo : IMessage<ConfigDataXiyouReli
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXiyouRelicChestInfo _1)
+	public void MergeFrom(ConfigDataXiyouRelicChestInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
 		if (RelicWeightItemList_ == CommonFields.DefaultXiyouWeightItems)
 		{
 			RelicWeightItemList_ = CommonFields.TempXiyouWeightItems;
-			RelicWeightItemList_.Add(_1.RelicWeightItemList_);
+			RelicWeightItemList_.Add(p1.RelicWeightItemList_);
 			if (RelicWeightItemList_.Count != 0)
 			{
 				CommonFields.TempXiyouWeightItems = new RepeatedField<XiyouWeightItem>();
@@ -327,45 +327,45 @@ public sealed class ConfigDataXiyouRelicChestInfo : IMessage<ConfigDataXiyouReli
 		}
 		else
 		{
-			RelicWeightItemList_.Add(_1.RelicWeightItemList_);
+			RelicWeightItemList_.Add(p1.RelicWeightItemList_);
 		}
-		if (_1.CandidateCount != 0)
+		if (p1.CandidateCount != 0)
 		{
-			CandidateCount = _1.CandidateCount;
+			CandidateCount = p1.CandidateCount;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 34u:
 				if (RelicWeightItemList_ == CommonFields.DefaultXiyouWeightItems)
 				{
 					RelicWeightItemList_ = CommonFields.TempXiyouWeightItems;
-					RelicWeightItemList_.AddEntriesFrom(_1, _repeated_RelicWeightItemList_codec);
+					RelicWeightItemList_.AddEntriesFrom(p1, _repeated_RelicWeightItemList_codec);
 					if (RelicWeightItemList_.Count != 0)
 					{
 						CommonFields.TempXiyouWeightItems = new RepeatedField<XiyouWeightItem>();
@@ -377,17 +377,17 @@ public sealed class ConfigDataXiyouRelicChestInfo : IMessage<ConfigDataXiyouReli
 				}
 				else
 				{
-					RelicWeightItemList_.AddEntriesFrom(_1, _repeated_RelicWeightItemList_codec);
+					RelicWeightItemList_.AddEntriesFrom(p1, _repeated_RelicWeightItemList_codec);
 				}
 				break;
 			case 40u:
-				CandidateCount = _1.ReadInt32();
+				CandidateCount = p1.ReadInt32();
 				break;
 			case 50u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

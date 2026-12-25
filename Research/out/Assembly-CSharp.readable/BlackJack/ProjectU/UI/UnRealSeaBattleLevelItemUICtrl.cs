@@ -1,0 +1,244 @@
+using System.Collections.Generic;
+using System.Linq;
+using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.Prefab;
+using BlackJack.BJFramework.Runtime.UI;
+using BlackJack.ConfigData;
+using BlackJack.ProjectU.Battle;
+using BlackJack.ProjectU.Common;
+using BlackJack.ProjectU.PlayerContext;
+using BlackJack.ProjectU.Utility;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace BlackJack.ProjectU.UI;
+
+public sealed class UnRealSeaBattleLevelItemUICtrl : UIControllerBase
+{
+	private ConfigDataUnrealSeaLevelInfo m_Cfg;
+
+	private int m_iEnergyCost;
+
+	private int m_iActivityID;
+
+	private bool m_activityEnd;
+
+	[AutoBind("./NameText", AutoBindAttribute.InitState.NotInit, false)]
+	public Text m_txtName;
+
+	[AutoBind("./LevelText", AutoBindAttribute.InitState.NotInit, false)]
+	public Text m_txtLevel;
+
+	[AutoBind("./ItemGroup", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_goRwdRoot;
+
+	[AutoBind("./AchGroup", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_btnStar;
+
+	[AutoBind("./AchGroup/ValueText", AutoBindAttribute.InitState.NotInit, false)]
+	public Text m_txtStarValue;
+
+	[AutoBind("./EngryGroup/CountText", AutoBindAttribute.InitState.NotInit, false)]
+	public Text m_txtEnergyCount;
+
+	[AutoBind("./BattleButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_btnStart;
+
+	[AutoBind("./BattleButton/RedMark", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_goRedMark;
+
+	[AutoBind("./ChapterFontGroup", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_goPass;
+
+	[AutoBind("./ChapterFontGroup/Good", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_goPerfect;
+
+	[AutoBind("./ChapterFontGroup/Clear", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_goClear;
+
+	[AutoBind("./GotGroup", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_goGot;
+
+	public CommonUIStateController m_uiState;
+
+	protected override void OnBindFiledsCompleted()
+	{
+		base.OnBindFiledsCompleted();
+		m_uiState = transform.GetComponent<CommonUIStateController>();
+		m_btnStart.onClick.AddListener(OnStart);
+		if (m_btnStar != null)
+		{
+			m_btnStar.onClick.AddListener(ShowAchievementUITask);
+		}
+	}
+
+	public void Init()
+	{
+		m_uiState = transform.GetComponent<CommonUIStateController>();
+		m_btnStart.onClick.RemoveListener(OnStart);
+		m_btnStart.onClick.AddListener(OnStart);
+		if (m_btnStar != null)
+		{
+			m_btnStar.onClick.RemoveListener(ShowAchievementUITask);
+			m_btnStar.onClick.AddListener(ShowAchievementUITask);
+		}
+	}
+
+	public void ShowItem(ConfigDataUnrealSeaLevelInfo p1, int p2, bool p3, GameObjectPool<CommonItemIconUIController> p4, bool p5 = false)
+	{
+		m_Cfg = p1;
+		m_iActivityID = p2;
+		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
+		bool flag = false;
+		m_txtEnergyCount.text = "";
+		m_txtName.text = ConfigDataUtils._0024Shb(p1.DescStrKey);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.BattleSceneId);
+		if (configDataBattleSceneInfo != null)
+		{
+			string arg = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelFormat), configDataBattleSceneInfo.DefaultNpcLevel);
+			m_txtLevel.text = $"[{arg}]";
+		}
+		else
+		{
+			m_txtLevel.text = "";
+		}
+		int num = 0;
+		int num2 = 0;
+		m_iEnergyCost = 0;
+		m_goGot.SetActiveSafely(p2: false);
+		if (p3)
+		{
+			flag = projectUPlayerContext.GamePlayer._0024qae(m_Cfg.ID);
+			m_iEnergyCost = (flag ? m_Cfg.EnergySuccess : m_Cfg.FirstEnergySuccess);
+			m_txtEnergyCount.text = m_iEnergyCost.ToString();
+			CommonLogicUtil.ConvertDropIdToBagItemBase(flag ? m_Cfg.DropId : m_Cfg.FirstRewardDropId, out var p6);
+			if ((p6.Count == 0) & flag)
+			{
+				CommonLogicUtil.ConvertDropIdToBagItemBase(p1.FirstRewardDropId, out p6);
+				m_goGot.SetActiveSafely(p2: true);
+			}
+			int i;
+			for (i = 0; i < p6.Count && i < m_goRwdRoot.transform.childCount; i++)
+			{
+				CommonItemIconUIController commonItemIconUIController = p4.Allocate();
+				commonItemIconUIController.transform.SetParent(m_goRwdRoot.transform.GetChild(i), worldPositionStays: false);
+				commonItemIconUIController.SetItemInfo(p6.get_Item(i), p6.get_Item(i).m_count > 0);
+				commonItemIconUIController.RegisterDefaultItemClick();
+				if (m_goGot.activeSelf)
+				{
+					m_goGot.transform.GetChild(i).SetActiveSafely(p2: true);
+				}
+			}
+			if (m_goGot.activeSelf)
+			{
+				for (; i < m_goGot.transform.childCount; i++)
+				{
+					m_goGot.transform.GetChild(i).SetActiveSafely(p2: false);
+				}
+			}
+			IEnumerable<int> source = projectUPlayerContext.GamePlayer._0024tae(m_Cfg.ID);
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo2 = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_Cfg.BattleSceneId);
+			if (configDataBattleSceneInfo2 != null)
+			{
+				num2 = configDataBattleSceneInfo2.BattleAchievementIds.Count;
+			}
+			num = source.Count();
+		}
+		m_activityEnd = p5;
+		CommonUIStateController component = m_btnStart.GetComponent<CommonUIStateController>();
+		if (component != null)
+		{
+			if (p5)
+			{
+				component.SetToUIStateExtra("Grey");
+			}
+			else
+			{
+				component.SetToUIStateExtra("Normal");
+			}
+		}
+		m_goRedMark.SetActiveSafely(p2: false);
+		if (flag)
+		{
+			if (m_uiState != null)
+			{
+				m_uiState.SetToUIStateExtra("Normal");
+			}
+			m_goPass.SetActiveSafely(p2: true);
+			bool flag2 = num >= num2;
+			m_goPerfect.SetActiveSafely(flag2);
+			m_goClear.SetActiveSafely(!flag2);
+		}
+		else
+		{
+			if (p3)
+			{
+				if (m_uiState != null)
+				{
+					m_uiState.SetToUIStateExtra("Normal");
+				}
+				if (m_goRedMark != null)
+				{
+					m_goRedMark.SetActiveSafely(!p5 && UnRealSeaDetailUICtrl.HasNewBattle(p1.BattleSceneId));
+				}
+			}
+			else if (m_uiState != null)
+			{
+				m_uiState.SetToUIStateExtra("Grey");
+			}
+			m_goPass.SetActiveSafely(p2: false);
+		}
+		SetStar(num, num2);
+	}
+
+	public void SetStar(int p1, int p2)
+	{
+		m_txtStarValue.SetTextSafely($"{p1}/{p2}");
+	}
+
+	public void OnStart()
+	{
+		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, m_Cfg.BattleSceneId))
+		{
+			if (m_activityEnd)
+			{
+				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
+			}
+			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024BJD(m_iEnergyCost))
+			{
+				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
+				BuyEnergyUITask.StartUITask();
+			}
+			else
+			{
+				UnRealSeaDetailUICtrl.ClearNew(m_Cfg.BattleSceneId);
+				CacheBattlePreIntent();
+				new UnRealSeaBattleReqNetTask(m_iActivityID, m_Cfg).Start();
+			}
+		}
+	}
+
+	private void CacheBattlePreIntent()
+	{
+		MultiplexLinearActivityUITask multiplexLinearActivityUITask = UIUtility.FindUITaskWithType<MultiplexLinearActivityUITask>();
+		if (multiplexLinearActivityUITask != null)
+		{
+			BattleStaticVar.PreIntent = multiplexLinearActivityUITask.CurrentIntent;
+			return;
+		}
+		UnRealSeaManualUITask unRealSeaManualUITask = UIUtility.FindUITaskWithType<UnRealSeaManualUITask>();
+		if (unRealSeaManualUITask != null)
+		{
+			BattleStaticVar.PreIntent = unRealSeaManualUITask.CurrentIntent;
+		}
+	}
+
+	public void ShowAchievementUITask()
+	{
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_Cfg.BattleSceneId);
+		if (configDataBattleSceneInfo != null)
+		{
+			AchievementUITask.Show(configDataBattleSceneInfo);
+		}
+	}
+}

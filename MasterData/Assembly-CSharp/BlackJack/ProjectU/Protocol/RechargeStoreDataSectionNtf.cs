@@ -54,12 +54,12 @@ public sealed class RechargeStoreDataSectionNtf : IMessage<RechargeStoreDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public RechargeStoreDataSectionNtf(RechargeStoreDataSectionNtf _1)
+	public RechargeStoreDataSectionNtf(RechargeStoreDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		BoughtIds_ = _1.BoughtIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		BoughtIds_ = p1.BoughtIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class RechargeStoreDataSectionNtf : IMessage<RechargeStoreDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as RechargeStoreDataSectionNtf);
+		return Equals(p1 as RechargeStoreDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(RechargeStoreDataSectionNtf _1)
+	public bool Equals(RechargeStoreDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!BoughtIds_.Equals(_1.BoughtIds_))
+		if (!BoughtIds_.Equals(p1.BoughtIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class RechargeStoreDataSectionNtf : IMessage<RechargeStoreDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
-		BoughtIds_.WriteTo(_1, _repeated_BoughtIds_codec);
+		BoughtIds_.WriteTo(p1, _repeated_BoughtIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,36 +150,36 @@ public sealed class RechargeStoreDataSectionNtf : IMessage<RechargeStoreDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(RechargeStoreDataSectionNtf _1)
+	public void MergeFrom(RechargeStoreDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			BoughtIds_.Add(_1.BoughtIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			BoughtIds_.Add(p1.BoughtIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				BoughtIds_.AddEntriesFrom(_1, _repeated_BoughtIds_codec);
+				BoughtIds_.AddEntriesFrom(p1, _repeated_BoughtIds_codec);
 				break;
 			}
 		}

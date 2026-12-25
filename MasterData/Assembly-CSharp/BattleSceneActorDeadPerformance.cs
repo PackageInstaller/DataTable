@@ -53,9 +53,9 @@ public class BattleSceneActorDeadPerformance : MonoBehaviour
 			}
 		}
 
-		private void OnInfoEnd(Info _1)
+		private void OnInfoEnd(Info p1)
 		{
-			m_runningInfoList.Remove(_1);
+			m_runningInfoList.Remove(p1);
 			if (m_runningInfoList.Count == 0)
 			{
 				Action actionOnEnd = m_actionOnEnd;
@@ -64,21 +64,21 @@ public class BattleSceneActorDeadPerformance : MonoBehaviour
 			}
 		}
 
-		public void Play(int _1, bool _1, Action _1)
+		public void Play(int p1, bool p2, Action p3)
 		{
-			m_actionOnEnd = _1;
+			m_actionOnEnd = p3;
 			m_runningInfoList.AddRange(m_infoList);
 			foreach (Info info in m_infoList)
 			{
-				info.Play(_1, _1);
+				info.Play(p1, p2);
 			}
 		}
 
-		public void Tick(float _1)
+		public void Tick(float p1)
 		{
 			foreach (Info info in m_infoList)
 			{
-				info.Tick(_1);
+				info.Tick(p1);
 			}
 		}
 
@@ -102,15 +102,15 @@ public class BattleSceneActorDeadPerformance : MonoBehaviour
 			base.OnReset();
 			foreach (GameObject obj in objList)
 			{
-				obj.SetActiveSafely(_1: true);
+				obj.SetActiveSafely(p2: true);
 			}
 		}
 
-		protected override void OnTriggered(bool _1)
+		protected override void OnTriggered(bool p1)
 		{
 			foreach (GameObject obj in objList)
 			{
-				obj.SetActiveSafely(_1: false);
+				obj.SetActiveSafely(p2: false);
 			}
 			NotifyEnd();
 		}
@@ -126,15 +126,15 @@ public class BattleSceneActorDeadPerformance : MonoBehaviour
 			base.OnReset();
 			foreach (GameObject obj in objList)
 			{
-				obj.SetActiveSafely(_1: false);
+				obj.SetActiveSafely(p2: false);
 			}
 		}
 
-		protected override void OnTriggered(bool _1)
+		protected override void OnTriggered(bool p1)
 		{
 			foreach (GameObject obj in objList)
 			{
-				obj.SetActiveSafely(_1: true);
+				obj.SetActiveSafely(p2: true);
 			}
 			NotifyEnd();
 		}
@@ -143,18 +143,18 @@ public class BattleSceneActorDeadPerformance : MonoBehaviour
 	[Serializable]
 	private class HideHpBarInfo : Info
 	{
-		protected override void OnTriggered(bool _1)
+		protected override void OnTriggered(bool p1)
 		{
 			BattleSceneActorOverride battleSceneActorOverride = BattleSceneActorManager.Instance.GetSceneActor(m_actorId) as BattleSceneActorOverride;
 			if (battleSceneActorOverride != null && battleSceneActorOverride.rootSceneActor != null)
 			{
 				foreach (KeyValuePair<int, SceneActorBase> item in battleSceneActorOverride.rootSceneActor.actorMap)
 				{
-					Singleton<EventManager>.Instance._0024VNb(EventID.HideSceneActorBlood, item.Value.ActorId);
+					Singleton<EventManager>.Instance._0024BOb(EventID.HideSceneActorBlood, item.Value.ActorId);
 				}
 				return;
 			}
-			Singleton<EventManager>.Instance._0024VNb(EventID.HideSceneActorBlood, m_actorId);
+			Singleton<EventManager>.Instance._0024BOb(EventID.HideSceneActorBlood, m_actorId);
 		}
 	}
 
@@ -173,9 +173,9 @@ public class BattleSceneActorDeadPerformance : MonoBehaviour
 			m_timer.Reset();
 		}
 
-		protected override void OnTriggered(bool _1)
+		protected override void OnTriggered(bool p1)
 		{
-			if (_1)
+			if (p1)
 			{
 				NotifyEnd();
 				return;
@@ -193,9 +193,9 @@ public class BattleSceneActorDeadPerformance : MonoBehaviour
 			m_timer.Start(showTime, NotifyEnd);
 		}
 
-		protected override void OnTick(float _1)
+		protected override void OnTick(float p1)
 		{
-			m_timer.Tick(_1);
+			m_timer.Tick(p1);
 		}
 	}
 
@@ -216,12 +216,12 @@ public class BattleSceneActorDeadPerformance : MonoBehaviour
 			return m_isStart;
 		}
 
-		public void Play(int _1, bool _1)
+		public void Play(int p1, bool p2)
 		{
-			m_actorId = _1;
-			if (_1)
+			m_actorId = p1;
+			if (p2)
 			{
-				OnTriggered(_1: true);
+				OnTriggered(p1: true);
 			}
 			else
 			{
@@ -240,25 +240,25 @@ public class BattleSceneActorDeadPerformance : MonoBehaviour
 			m_isStart = false;
 		}
 
-		public void Tick(float _1)
+		public void Tick(float p1)
 		{
 			if (m_isStart)
 			{
-				m_curTime += _1;
+				m_curTime += p1;
 				if (m_curTime >= time)
 				{
 					m_isStart = false;
-					OnTriggered(_1: false);
+					OnTriggered(p1: false);
 				}
 			}
-			OnTick(_1);
+			OnTick(p1);
 		}
 
-		protected virtual void OnTriggered(bool _1)
+		protected virtual void OnTriggered(bool p1)
 		{
 		}
 
-		protected virtual void OnTick(float _1)
+		protected virtual void OnTick(float p1)
 		{
 		}
 
@@ -282,10 +282,10 @@ public class BattleSceneActorDeadPerformance : MonoBehaviour
 		}
 	}
 
-	public void Play(int _1, bool _1, Action _1)
+	public void Play(int p1, bool p2, Action p3)
 	{
 		int num = 0;
-		BattleSceneActorOverride battleSceneActorOverride = BattleSceneActorManager.Instance.GetSceneActor(_1) as BattleSceneActorOverride;
+		BattleSceneActorOverride battleSceneActorOverride = BattleSceneActorManager.Instance.GetSceneActor(p1) as BattleSceneActorOverride;
 		if (battleSceneActorOverride != null)
 		{
 			num = battleSceneActorOverride.layerIndex;
@@ -301,18 +301,18 @@ public class BattleSceneActorDeadPerformance : MonoBehaviour
 		}
 		if (performanceInfo != null)
 		{
-			performanceInfo.Play(_1, _1, _1);
+			performanceInfo.Play(p1, p2, p3);
 		}
 		else
 		{
-			_1?.Invoke();
+			p3?.Invoke();
 		}
 	}
 
-	public void ResetState(int _1)
+	public void ResetState(int p1)
 	{
 		int num = 0;
-		BattleSceneActorOverride battleSceneActorOverride = BattleSceneActorManager.Instance.GetSceneActor(_1) as BattleSceneActorOverride;
+		BattleSceneActorOverride battleSceneActorOverride = BattleSceneActorManager.Instance.GetSceneActor(p1) as BattleSceneActorOverride;
 		if (battleSceneActorOverride != null)
 		{
 			num = battleSceneActorOverride.layerIndex;

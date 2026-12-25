@@ -46,16 +46,16 @@ public class BattleResultProcessSequence : IBattleResultProcess
 		m_isPaused = true;
 	}
 
-	public void AddProcess(IBattleResultProcess _1)
+	public void AddProcess(IBattleResultProcess p1)
 	{
-		_1.actionOnEnd = OnProcessEnd;
-		_1.sequecne = this;
-		m_processList.Add(_1);
+		p1.actionOnEnd = OnProcessEnd;
+		p1.sequecne = this;
+		m_processList.Add(p1);
 	}
 
-	public bool CheckLast(IBattleResultProcess _1)
+	public bool CheckLast(IBattleResultProcess p1)
 	{
-		for (int i = m_processList.IndexOf(_1) + 1; i < m_processList.Count; i++)
+		for (int i = m_processList.IndexOf(p1) + 1; i < m_processList.Count; i++)
 		{
 			if (m_processList.get_Item(i).canStart)
 			{
@@ -93,9 +93,9 @@ public class BattleResultProcessSequence : IBattleResultProcess
 		}
 	}
 
-	private void OnProcessEnd(IBattleResultProcess _1)
+	private void OnProcessEnd(IBattleResultProcess p1)
 	{
-		if (_1 == m_curProcess)
+		if (p1 == m_curProcess)
 		{
 			ProcessNext();
 		}

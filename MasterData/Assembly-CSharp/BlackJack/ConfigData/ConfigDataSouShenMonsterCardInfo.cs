@@ -160,7 +160,7 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 		}
 	}
 
-	public string CardTypeName => ConfigDataUtils._0024MGb(CardTypeNameStrKey);
+	public string CardTypeName => ConfigDataUtils._0024Shb(CardTypeNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string CardEffectNameStrKey
@@ -175,7 +175,7 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 		}
 	}
 
-	public string CardEffectName => ConfigDataUtils._0024MGb(CardEffectNameStrKey);
+	public string CardEffectName => ConfigDataUtils._0024Shb(CardEffectNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string CardEffectDescStrKey
@@ -190,7 +190,7 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 		}
 	}
 
-	public string CardEffectDesc => ConfigDataUtils._0024MGb(CardEffectDescStrKey);
+	public string CardEffectDesc => ConfigDataUtils._0024Shb(CardEffectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenMonsterCardInfo()
@@ -198,21 +198,21 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenMonsterCardInfo(ConfigDataSouShenMonsterCardInfo _1)
+	public ConfigDataSouShenMonsterCardInfo(ConfigDataSouShenMonsterCardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharacterId_ = _1.CharacterId_;
-		NPCLevel_ = _1.NPCLevel_;
-		OverridePropertiesTemplateGroupIds_ = _1.OverridePropertiesTemplateGroupIds_.Clone();
-		LifeTurn_ = _1.LifeTurn_;
-		CanFirstTurnAction_ = _1.CanFirstTurnAction_;
-		CardEffects_ = _1.CardEffects_.Clone();
-		TalentId_ = _1.TalentId_.Clone();
-		CardTypeNameStrKey_ = _1.CardTypeNameStrKey_;
-		CardEffectNameStrKey_ = _1.CardEffectNameStrKey_;
-		CardEffectDescStrKey_ = _1.CardEffectDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharacterId_ = p1.CharacterId_;
+		NPCLevel_ = p1.NPCLevel_;
+		OverridePropertiesTemplateGroupIds_ = p1.OverridePropertiesTemplateGroupIds_.Clone();
+		LifeTurn_ = p1.LifeTurn_;
+		CanFirstTurnAction_ = p1.CanFirstTurnAction_;
+		CardEffects_ = p1.CardEffects_.Clone();
+		TalentId_ = p1.TalentId_.Clone();
+		CardTypeNameStrKey_ = p1.CardTypeNameStrKey_;
+		CardEffectNameStrKey_ = p1.CardEffectNameStrKey_;
+		CardEffectDescStrKey_ = p1.CardEffectDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -222,67 +222,67 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenMonsterCardInfo);
+		return Equals(p1 as ConfigDataSouShenMonsterCardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenMonsterCardInfo _1)
+	public bool Equals(ConfigDataSouShenMonsterCardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (NPCLevel != _1.NPCLevel)
+		if (NPCLevel != p1.NPCLevel)
 		{
 			return false;
 		}
-		if (!OverridePropertiesTemplateGroupIds_.Equals(_1.OverridePropertiesTemplateGroupIds_))
+		if (!OverridePropertiesTemplateGroupIds_.Equals(p1.OverridePropertiesTemplateGroupIds_))
 		{
 			return false;
 		}
-		if (LifeTurn != _1.LifeTurn)
+		if (LifeTurn != p1.LifeTurn)
 		{
 			return false;
 		}
-		if (CanFirstTurnAction != _1.CanFirstTurnAction)
+		if (CanFirstTurnAction != p1.CanFirstTurnAction)
 		{
 			return false;
 		}
-		if (!CardEffects_.Equals(_1.CardEffects_))
+		if (!CardEffects_.Equals(p1.CardEffects_))
 		{
 			return false;
 		}
-		if (!TalentId_.Equals(_1.TalentId_))
+		if (!TalentId_.Equals(p1.TalentId_))
 		{
 			return false;
 		}
-		if (CardTypeNameStrKey != _1.CardTypeNameStrKey)
+		if (CardTypeNameStrKey != p1.CardTypeNameStrKey)
 		{
 			return false;
 		}
-		if (CardEffectNameStrKey != _1.CardEffectNameStrKey)
+		if (CardEffectNameStrKey != p1.CardEffectNameStrKey)
 		{
 			return false;
 		}
-		if (CardEffectDescStrKey != _1.CardEffectDescStrKey)
+		if (CardEffectDescStrKey != p1.CardEffectDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -338,54 +338,54 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharacterId);
 		}
 		if (NPCLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(NPCLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(NPCLevel);
 		}
-		OverridePropertiesTemplateGroupIds_.WriteTo(_1, _repeated_OverridePropertiesTemplateGroupIds_codec);
+		OverridePropertiesTemplateGroupIds_.WriteTo(p1, _repeated_OverridePropertiesTemplateGroupIds_codec);
 		if (LifeTurn != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(LifeTurn);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(LifeTurn);
 		}
 		if (CanFirstTurnAction != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CanFirstTurnAction);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CanFirstTurnAction);
 		}
-		CardEffects_.WriteTo(_1, _repeated_CardEffects_codec);
-		TalentId_.WriteTo(_1, _repeated_TalentId_codec);
+		CardEffects_.WriteTo(p1, _repeated_CardEffects_codec);
+		TalentId_.WriteTo(p1, _repeated_TalentId_codec);
 		if (CardTypeNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(CardTypeNameStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(CardTypeNameStrKey);
 		}
 		if (CardEffectNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(CardEffectNameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(CardEffectNameStrKey);
 		}
 		if (CardEffectDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(CardEffectDescStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(CardEffectDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -436,28 +436,28 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenMonsterCardInfo _1)
+	public void MergeFrom(ConfigDataSouShenMonsterCardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CharacterId != 0)
+		if (p1.CharacterId != 0)
 		{
-			CharacterId = _1.CharacterId;
+			CharacterId = p1.CharacterId;
 		}
-		if (_1.NPCLevel != 0)
+		if (p1.NPCLevel != 0)
 		{
-			NPCLevel = _1.NPCLevel;
+			NPCLevel = p1.NPCLevel;
 		}
 		if (OverridePropertiesTemplateGroupIds_ == CommonFields.DefaultInts)
 		{
 			OverridePropertiesTemplateGroupIds_ = CommonFields.TempInts;
-			OverridePropertiesTemplateGroupIds_.Add(_1.OverridePropertiesTemplateGroupIds_);
+			OverridePropertiesTemplateGroupIds_.Add(p1.OverridePropertiesTemplateGroupIds_);
 			if (OverridePropertiesTemplateGroupIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -469,20 +469,20 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 		}
 		else
 		{
-			OverridePropertiesTemplateGroupIds_.Add(_1.OverridePropertiesTemplateGroupIds_);
+			OverridePropertiesTemplateGroupIds_.Add(p1.OverridePropertiesTemplateGroupIds_);
 		}
-		if (_1.LifeTurn != 0)
+		if (p1.LifeTurn != 0)
 		{
-			LifeTurn = _1.LifeTurn;
+			LifeTurn = p1.LifeTurn;
 		}
-		if (_1.CanFirstTurnAction != 0)
+		if (p1.CanFirstTurnAction != 0)
 		{
-			CanFirstTurnAction = _1.CanFirstTurnAction;
+			CanFirstTurnAction = p1.CanFirstTurnAction;
 		}
 		if (CardEffects_ == CommonFields.DefaultInts)
 		{
 			CardEffects_ = CommonFields.TempInts;
-			CardEffects_.Add(_1.CardEffects_);
+			CardEffects_.Add(p1.CardEffects_);
 			if (CardEffects_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -494,12 +494,12 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 		}
 		else
 		{
-			CardEffects_.Add(_1.CardEffects_);
+			CardEffects_.Add(p1.CardEffects_);
 		}
 		if (TalentId_ == CommonFields.DefaultInts)
 		{
 			TalentId_ = CommonFields.TempInts;
-			TalentId_.Add(_1.TalentId_);
+			TalentId_.Add(p1.TalentId_);
 			if (TalentId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -511,49 +511,49 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 		}
 		else
 		{
-			TalentId_.Add(_1.TalentId_);
+			TalentId_.Add(p1.TalentId_);
 		}
-		if (_1.CardTypeNameStrKey.Length != 0)
+		if (p1.CardTypeNameStrKey.Length != 0)
 		{
-			CardTypeNameStrKey = _1.CardTypeNameStrKey;
+			CardTypeNameStrKey = p1.CardTypeNameStrKey;
 		}
-		if (_1.CardEffectNameStrKey.Length != 0)
+		if (p1.CardEffectNameStrKey.Length != 0)
 		{
-			CardEffectNameStrKey = _1.CardEffectNameStrKey;
+			CardEffectNameStrKey = p1.CardEffectNameStrKey;
 		}
-		if (_1.CardEffectDescStrKey.Length != 0)
+		if (p1.CardEffectDescStrKey.Length != 0)
 		{
-			CardEffectDescStrKey = _1.CardEffectDescStrKey;
+			CardEffectDescStrKey = p1.CardEffectDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 32u:
-				NPCLevel = _1.ReadInt32();
+				NPCLevel = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (OverridePropertiesTemplateGroupIds_ == CommonFields.DefaultInts)
 				{
 					OverridePropertiesTemplateGroupIds_ = CommonFields.TempInts;
-					OverridePropertiesTemplateGroupIds_.AddEntriesFrom(_1, _repeated_OverridePropertiesTemplateGroupIds_codec);
+					OverridePropertiesTemplateGroupIds_.AddEntriesFrom(p1, _repeated_OverridePropertiesTemplateGroupIds_codec);
 					if (OverridePropertiesTemplateGroupIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -565,21 +565,21 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 				}
 				else
 				{
-					OverridePropertiesTemplateGroupIds_.AddEntriesFrom(_1, _repeated_OverridePropertiesTemplateGroupIds_codec);
+					OverridePropertiesTemplateGroupIds_.AddEntriesFrom(p1, _repeated_OverridePropertiesTemplateGroupIds_codec);
 				}
 				break;
 			case 48u:
-				LifeTurn = _1.ReadInt32();
+				LifeTurn = p1.ReadInt32();
 				break;
 			case 56u:
-				CanFirstTurnAction = _1.ReadInt32();
+				CanFirstTurnAction = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (CardEffects_ == CommonFields.DefaultInts)
 				{
 					CardEffects_ = CommonFields.TempInts;
-					CardEffects_.AddEntriesFrom(_1, _repeated_CardEffects_codec);
+					CardEffects_.AddEntriesFrom(p1, _repeated_CardEffects_codec);
 					if (CardEffects_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -591,7 +591,7 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 				}
 				else
 				{
-					CardEffects_.AddEntriesFrom(_1, _repeated_CardEffects_codec);
+					CardEffects_.AddEntriesFrom(p1, _repeated_CardEffects_codec);
 				}
 				break;
 			case 72u:
@@ -599,7 +599,7 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 				if (TalentId_ == CommonFields.DefaultInts)
 				{
 					TalentId_ = CommonFields.TempInts;
-					TalentId_.AddEntriesFrom(_1, _repeated_TalentId_codec);
+					TalentId_.AddEntriesFrom(p1, _repeated_TalentId_codec);
 					if (TalentId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -611,17 +611,17 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 				}
 				else
 				{
-					TalentId_.AddEntriesFrom(_1, _repeated_TalentId_codec);
+					TalentId_.AddEntriesFrom(p1, _repeated_TalentId_codec);
 				}
 				break;
 			case 82u:
-				CardTypeNameStrKey = string.Intern(_1.ReadString());
+				CardTypeNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				CardEffectNameStrKey = string.Intern(_1.ReadString());
+				CardEffectNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				CardEffectDescStrKey = string.Intern(_1.ReadString());
+				CardEffectDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

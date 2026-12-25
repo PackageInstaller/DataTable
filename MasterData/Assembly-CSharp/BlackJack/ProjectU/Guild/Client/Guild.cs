@@ -26,10 +26,10 @@ public class Guild : GuildBase, IGuild, IGuildBase, IGuildBasicBase, IGuildMembe
 
 	private IGuildContextEnv m_contextEnv;
 
-	public Guild(IGuildDataContainerProvider _1, IGuildContextEnv _1)
-		: base(_1)
+	public Guild(IGuildDataContainerProvider p1, IGuildContextEnv p2)
+		: base(p1)
 	{
-		m_contextEnv = _1;
+		m_contextEnv = p2;
 	}
 
 	protected override void AfterCreateComps()
@@ -46,12 +46,12 @@ public class Guild : GuildBase, IGuild, IGuildBase, IGuildBasicBase, IGuildMembe
 
 	protected override IGuildCompBasicBase CreateCompBasic()
 	{
-		return new GuildCompBasic(this, m_dcProvider._0024tCC() as IGuildBasicDataContainer, m_contextEnv);
+		return new GuildCompBasic(this, m_dcProvider._0024oDC() as IGuildBasicDataContainer, m_contextEnv);
 	}
 
 	protected override IGuildCompMembersBase CreateCompMembers()
 	{
-		return new GuildCompMembers(this, m_dcProvider._0024TCC() as IGuildMembersDataContainer);
+		return new GuildCompMembers(this, m_dcProvider._0024ODC() as IGuildMembersDataContainer);
 	}
 
 	protected override IGuildCompSummaryBase CreateCompSummary()
@@ -61,17 +61,17 @@ public class Guild : GuildBase, IGuild, IGuildBase, IGuildBasicBase, IGuildMembe
 
 	protected override IGuildCompMomentBase CreateCompMoment()
 	{
-		return new GuildCompMoment(this, m_dcProvider._0024uCC() as IGuildMomentDataContainer);
+		return new GuildCompMoment(this, m_dcProvider._0024pDC() as IGuildMomentDataContainer);
 	}
 
 	protected override IGuildCompMissionBase CreateCompMission()
 	{
-		return new GuildCompMission(this, m_dcProvider._0024UCC() as IGuildMissionDataContainer, m_contextEnv);
+		return new GuildCompMission(this, m_dcProvider._0024PDC() as IGuildMissionDataContainer, m_contextEnv);
 	}
 
 	protected override IGuildCompLogBase CreateCompLog()
 	{
-		return new GuildCompLog(this, m_dcProvider._0024vCC() as IGuildLogDataContainer);
+		return new GuildCompLog(this, m_dcProvider._0024qDC() as IGuildLogDataContainer);
 	}
 
 	protected override IGuildCompEventPipeBase CreateCompEventPipe()
@@ -86,7 +86,7 @@ public class Guild : GuildBase, IGuild, IGuildBase, IGuildBasicBase, IGuildMembe
 
 	protected override IGuildCompActivityBase CreateCompActivity()
 	{
-		return new GuildCompActivity(this, m_dcProvider._0024VCC() as IGuildActivityDataContainer, this, m_contextEnv);
+		return new GuildCompActivity(this, m_dcProvider._0024QDC() as IGuildActivityDataContainer, this, m_contextEnv);
 	}
 
 	protected override IGuildCompMailBase CreateCompMail()
@@ -101,82 +101,82 @@ public class Guild : GuildBase, IGuild, IGuildBase, IGuildBasicBase, IGuildMembe
 
 	protected override IGuildCompOperationalActivityBase CreateCompOperationalActivity()
 	{
-		return new GuildCompOperationalActivity(this, m_dcProvider._0024wCC() as IGuildOperationalActivityDataContainer);
+		return new GuildCompOperationalActivity(this, m_dcProvider._0024rDC() as IGuildOperationalActivityDataContainer);
 	}
 
 	protected override IGuildCompTalentBase CreateCompTalent()
 	{
-		return new GuildCompTalent(this, m_dcProvider._0024WCC() as IGuildTalentDataContainer);
+		return new GuildCompTalent(this, m_dcProvider._0024RDC() as IGuildTalentDataContainer);
 	}
 
 	protected override IGuildCompExpeditionTeamBase CreateCompExpeditionTeam()
 	{
-		return new GuildCompExpeditionTeam(this, m_dcProvider._0024xCC() as IGuildExpeditionTeamDataContainer);
+		return new GuildCompExpeditionTeam(this, m_dcProvider._0024sDC() as IGuildExpeditionTeamDataContainer);
 	}
 
 	protected override IGuildCompGuildBattleBase CreateCompGuildBattle()
 	{
-		return new GuildCompGuildBattle(this, m_dcProvider._0024XCC() as IGuildGuildBattleDataContainer, m_contextEnv);
+		return new GuildCompGuildBattle(this, m_dcProvider._0024SDC() as IGuildGuildBattleDataContainer, m_contextEnv);
 	}
 
 	protected override IGuildCompBattlePveBase CreateCompBattlePve()
 	{
-		return new GuildCompBattlePve(this, m_dcProvider._0024yCC() as IGuildBattlePveDataContainer);
+		return new GuildCompBattlePve(this, m_dcProvider._0024tDC() as IGuildBattlePveDataContainer);
 	}
 
-	public void OnGuildMemberExpeditionNtf(string _1, ulong _1, int _1, int _1, IEnumerable<int> _1)
+	public void OnGuildMemberExpeditionNtf(string p1, ulong p2, int p3, int p4, IEnumerable<int> p5)
 	{
-		m_compActivity.OnGuildMemberExpeditionNtf(_1, _1, _1, _1, _1);
+		m_compActivity.OnGuildMemberExpeditionNtf(p1, p2, p3, p4, p5);
 	}
 
-	public void OnGuildBattleApplyAck(bool _1)
+	public void OnGuildBattleApplyAck(bool p1)
 	{
-		m_compGuildBattle.OnGuildBattleApplyAck(_1);
+		m_compGuildBattle.OnGuildBattleApplyAck(p1);
 	}
 
-	public void OnGuildBattleSetAutoApplyAck(bool _1, bool _1)
+	public void OnGuildBattleSetAutoApplyAck(bool p1, bool p2)
 	{
-		m_compGuildBattle.OnGuildBattleSetAutoApplyAck(_1, _1);
+		m_compGuildBattle.OnGuildBattleSetAutoApplyAck(p1, p2);
 	}
 
-	public void OnGuildBattleSetDefFormationInfoAck(GuildBattleDefFormationSimpleInfo _1)
+	public void OnGuildBattleSetDefFormationInfoAck(GuildBattleDefFormationSimpleInfo p1)
 	{
-		m_compGuildBattle.OnGuildBattleSetDefFormationInfoAck(_1);
+		m_compGuildBattle.OnGuildBattleSetDefFormationInfoAck(p1);
 	}
 
-	public void OnGuildBattleDefFormationInfoGetAck(ulong _1, GuildBattleAttackIndexInfo _1, List<GuildBattleDefFormationSimpleInfo> _1)
+	public void OnGuildBattleDefFormationInfoGetAck(ulong p1, GuildBattleAttackIndexInfo p2, List<GuildBattleDefFormationSimpleInfo> p3)
 	{
-		m_compGuildBattle.OnGuildBattleDefFormationInfoGetAck(_1, _1, _1);
+		m_compGuildBattle.OnGuildBattleDefFormationInfoGetAck(p1, p2, p3);
 	}
 
-	public void OnGuildBattleResetDefFormationInfoAck(int _1)
+	public void OnGuildBattleResetDefFormationInfoAck(int p1)
 	{
-		m_compGuildBattle.OnGuildBattleResetDefFormationInfoAck(_1);
+		m_compGuildBattle.OnGuildBattleResetDefFormationInfoAck(p1);
 	}
 
-	public void OnGuildBattleSwapDefFormationIndexAck(int _1, int _1)
+	public void OnGuildBattleSwapDefFormationIndexAck(int p1, int p2)
 	{
-		m_compGuildBattle.OnGuildBattleSwapDefFormationIndexAck(_1, _1);
+		m_compGuildBattle.OnGuildBattleSwapDefFormationIndexAck(p1, p2);
 	}
 
-	public void OnGuildBattleOrderDefFormationAck(List<GuildBattleDefFormationSimpleInfo> _1)
+	public void OnGuildBattleOrderDefFormationAck(List<GuildBattleDefFormationSimpleInfo> p1)
 	{
-		m_compGuildBattle.OnGuildBattleOrderDefFormationAck(_1);
+		m_compGuildBattle.OnGuildBattleOrderDefFormationAck(p1);
 	}
 
-	public void OnGuildBattleAttackFormationFinishAck(string _1, int _1, List<int> _1, GuildBattleAttackFormationFinishInterfaceInfo _1)
+	public void OnGuildBattleAttackFormationFinishAck(string p1, int p2, List<int> p3, GuildBattleAttackFormationFinishInterfaceInfo p4)
 	{
-		m_compGuildBattle.OnGuildBattleAttackFormationFinishAck(_1, _1, _1, _1);
+		m_compGuildBattle.OnGuildBattleAttackFormationFinishAck(p1, p2, p3, p4);
 	}
 
-	public void OnGuildBattlePVEFinishAck(string _1, int _1, List<int> _1, GuildBattlePVEFinishInterfaceInfo _1)
+	public void OnGuildBattlePVEFinishAck(string p1, int p2, List<int> p3, GuildBattlePVEFinishInterfaceInfo p4)
 	{
-		m_compGuildBattle.OnGuildBattlePVEFinishAck(_1, _1, _1, _1);
+		m_compGuildBattle.OnGuildBattlePVEFinishAck(p1, p2, p3, p4);
 	}
 
-	public void OnGuildBattleUrgeAttackAck(string _1)
+	public void OnGuildBattleUrgeAttackAck(string p1)
 	{
-		m_compGuildBattle.OnGuildBattleUrgeAttackAck(_1);
+		m_compGuildBattle.OnGuildBattleUrgeAttackAck(p1);
 	}
 
 	public void OnGuildBattleAutoUrgeAttackAck()
@@ -184,9 +184,9 @@ public class Guild : GuildBase, IGuild, IGuildBase, IGuildBasicBase, IGuildMembe
 		m_compGuildBattle.OnGuildBattleAutoUrgeAttackAck();
 	}
 
-	public void OnGuildBattleSetAttackInstructionAck(ulong _1, int _1)
+	public void OnGuildBattleSetAttackInstructionAck(ulong p1, int p2)
 	{
-		m_compGuildBattle.OnGuildBattleSetAttackInstructionAck(_1, _1);
+		m_compGuildBattle.OnGuildBattleSetAttackInstructionAck(p1, p2);
 	}
 
 	public GuildBattleEntityStaticInfo GetGuildBattleEntityStaticInfo()
@@ -214,14 +214,14 @@ public class Guild : GuildBase, IGuild, IGuildBase, IGuildBasicBase, IGuildMembe
 		return m_compGuildBattle.InBattle();
 	}
 
-	public bool CanGuildBattleSetDefFormationAtIndex(string _1, int _1, out int _1)
+	public bool CanGuildBattleSetDefFormationAtIndex(string p1, int p2, out int p3)
 	{
-		return m_compGuildBattle.CanGuildBattleSetDefFormationAtIndex(_1, _1, out _1);
+		return m_compGuildBattle.CanGuildBattleSetDefFormationAtIndex(p1, p2, out p3);
 	}
 
-	public bool CanGuildBattleSimulateAttackFormationStart(int _1, out int _1)
+	public bool CanGuildBattleSimulateAttackFormationStart(int p1, out int p2)
 	{
-		return m_compGuildBattle.CanGuildBattleSimulateAttackFormationStart(_1, out _1);
+		return m_compGuildBattle.CanGuildBattleSimulateAttackFormationStart(p1, out p2);
 	}
 
 	public List<GuildBattleReportInfo> GetAllBattleReports()
@@ -229,24 +229,24 @@ public class Guild : GuildBase, IGuild, IGuildBase, IGuildBasicBase, IGuildMembe
 		return m_compGuildBattle.GetAllBattleReports();
 	}
 
-	public void OnGuildBattlePveSweepAck(string _1, int _1, int _1, int _1, int _1)
+	public void OnGuildBattlePveSweepAck(string p1, int p2, int p3, int p4, int p5)
 	{
-		m_compGuildBattle.OnGuildBattlePveSweepAck(_1, _1, _1, _1, _1);
+		m_compGuildBattle.OnGuildBattlePveSweepAck(p1, p2, p3, p4, p5);
 	}
 
-	public bool CheckTalentLevelFull(int _1)
+	public bool CheckTalentLevelFull(int p1)
 	{
-		return m_compTalent.CheckTalentLevelFull(_1);
+		return m_compTalent.CheckTalentLevelFull(p1);
 	}
 
-	public bool CheckTalentPrerequestsFilled(int _1)
+	public bool CheckTalentPrerequestsFilled(int p1)
 	{
-		return m_compTalent.CheckTalentPrerequestsFilled(_1);
+		return m_compTalent.CheckTalentPrerequestsFilled(p1);
 	}
 
-	public void UpdateTalentLevelExp(int _1, int _1, int _1, string _1, bool _1)
+	public void UpdateTalentLevelExp(int p1, int p2, int p3, string p4, bool p5)
 	{
-		m_compTalent.UpdateTalentLevelExp(_1, _1, _1, _1, _1);
+		m_compTalent.UpdateTalentLevelExp(p1, p2, p3, p4, p5);
 	}
 
 	public int GetTalentTodayItem()
@@ -264,19 +264,19 @@ public class Guild : GuildBase, IGuild, IGuildBase, IGuildBasicBase, IGuildMembe
 		m_compTalent.ResetTalentTodayItemNextRefreshTime();
 	}
 
-	public void SaveExpeditionTeam(int _1, List<int> _1)
+	public void SaveExpeditionTeam(int p1, List<int> p2)
 	{
-		m_compExpeditionTeam.SaveExpeditionTeam(_1, _1);
+		m_compExpeditionTeam.SaveExpeditionTeam(p1, p2);
 	}
 
-	public GuildExpeditionTeamInfo GetExpeditionTeam(int _1)
+	public GuildExpeditionTeamInfo GetExpeditionTeam(int p1)
 	{
-		return m_compExpeditionTeam.GetExpeditionTeam(_1);
+		return m_compExpeditionTeam.GetExpeditionTeam(p1);
 	}
 
-	public void UseExpeditionTeam(int _1, List<int> _1, string _1)
+	public void UseExpeditionTeam(int p1, List<int> p2, string p3)
 	{
-		m_compExpeditionTeam.UseExpeditionTeam(_1, _1, _1);
+		m_compExpeditionTeam.UseExpeditionTeam(p1, p2, p3);
 	}
 
 	public List<int> GetInCoolingCharIds()
@@ -284,8 +284,8 @@ public class Guild : GuildBase, IGuild, IGuildBase, IGuildBasicBase, IGuildMembe
 		return m_compExpeditionTeam.GetInCoolingCharIds();
 	}
 
-	public int GetCurPveLevelGroupId(int _1)
+	public int GetCurPveLevelGroupId(int p1)
 	{
-		return m_compBattlePve.GetCurPveLevelGroupId(_1);
+		return m_compBattlePve.GetCurPveLevelGroupId(p1);
 	}
 }

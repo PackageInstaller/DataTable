@@ -18,10 +18,10 @@ public class JiuRuCompanionBattleFinishNetTask : NetWorkTaskBase
 
 	public List<BagItem> completedRewards => m_completedRewards;
 
-	public JiuRuCompanionBattleFinishNetTask(int _1, BattleRecord _1)
+	public JiuRuCompanionBattleFinishNetTask(int p1, BattleRecord p2)
 	{
-		m_levelId = _1;
-		m_record = _1;
+		m_levelId = p1;
+		m_record = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -41,16 +41,16 @@ public class JiuRuCompanionBattleFinishNetTask : NetWorkTaskBase
 		m_playerContext.EventOnJiuruCompanionBattleFinishAck -= OnJiuRuTowerBattleFinishAck;
 	}
 
-	private void OnJiuRuTowerBattleFinishAck(int _1, List<BagItem> _1)
+	private void OnJiuRuTowerBattleFinishAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			m_completedRewards.AddRange(_1);
+			m_completedRewards.AddRange(p2);
 		}
 		OnTransactionComplete();
 	}

@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectRankListUserSummaryInfo
 {
 	[CompilerGenerated]
-	private int _0024ZqA;
+	private int _0024SQA;
 
 	[CompilerGenerated]
-	private UserSummary _0024aQA;
+	private UserSummary _0024tQA;
 
 	public int Force
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZqA;
+			return _0024SQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZqA = value;
+			_0024SQA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class SBSectRankListUserSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aQA;
+			return _0024tQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aQA = value;
+			_0024tQA = value;
 		}
 	}
 }

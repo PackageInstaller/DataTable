@@ -95,14 +95,14 @@ public sealed class ProSBSectHuanShouCrystalTermInfo : IMessage<ProSBSectHuanSho
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectHuanShouCrystalTermInfo(ProSBSectHuanShouCrystalTermInfo _1)
+	public ProSBSectHuanShouCrystalTermInfo(ProSBSectHuanShouCrystalTermInfo p1)
 		: this()
 	{
-		SlotIdx_ = _1.SlotIdx_;
-		TermType_ = _1.TermType_;
-		Rarity_ = _1.Rarity_;
-		CachedValue_ = _1.CachedValue_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SlotIdx_ = p1.SlotIdx_;
+		TermType_ = p1.TermType_;
+		Rarity_ = p1.Rarity_;
+		CachedValue_ = p1.CachedValue_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProSBSectHuanShouCrystalTermInfo : IMessage<ProSBSectHuanSho
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectHuanShouCrystalTermInfo);
+		return Equals(p1 as ProSBSectHuanShouCrystalTermInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectHuanShouCrystalTermInfo _1)
+	public bool Equals(ProSBSectHuanShouCrystalTermInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SlotIdx != _1.SlotIdx)
+		if (SlotIdx != p1.SlotIdx)
 		{
 			return false;
 		}
-		if (TermType != _1.TermType)
+		if (TermType != p1.TermType)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (CachedValue != _1.CachedValue)
+		if (CachedValue != p1.CachedValue)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProSBSectHuanShouCrystalTermInfo : IMessage<ProSBSectHuanSho
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SlotIdx != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SlotIdx);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SlotIdx);
 		}
 		if (TermType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TermType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TermType);
 		}
 		if (Rarity != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Rarity);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Rarity);
 		}
 		if (CachedValue != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CachedValue);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CachedValue);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProSBSectHuanShouCrystalTermInfo : IMessage<ProSBSectHuanSho
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectHuanShouCrystalTermInfo _1)
+	public void MergeFrom(ProSBSectHuanShouCrystalTermInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SlotIdx != 0)
+			if (p1.SlotIdx != 0)
 			{
-				SlotIdx = _1.SlotIdx;
+				SlotIdx = p1.SlotIdx;
 			}
-			if (_1.TermType != 0)
+			if (p1.TermType != 0)
 			{
-				TermType = _1.TermType;
+				TermType = p1.TermType;
 			}
-			if (_1.Rarity != 0)
+			if (p1.Rarity != 0)
 			{
-				Rarity = _1.Rarity;
+				Rarity = p1.Rarity;
 			}
-			if (_1.CachedValue != 0)
+			if (p1.CachedValue != 0)
 			{
-				CachedValue = _1.CachedValue;
+				CachedValue = p1.CachedValue;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SlotIdx = _1.ReadInt32();
+				SlotIdx = p1.ReadInt32();
 				break;
 			case 16u:
-				TermType = _1.ReadInt32();
+				TermType = p1.ReadInt32();
 				break;
 			case 24u:
-				Rarity = _1.ReadInt32();
+				Rarity = p1.ReadInt32();
 				break;
 			case 32u:
-				CachedValue = _1.ReadInt32();
+				CachedValue = p1.ReadInt32();
 				break;
 			}
 		}

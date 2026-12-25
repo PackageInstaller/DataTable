@@ -22,32 +22,32 @@ public class GMConfigInfoScrollView : UIControllerBase
 		m_objectPool = GetComponent<EasyObjectPool>();
 		m_objectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_objectPool.CreatePools();
-		m_objectPool.poolInfo[0].prefab.SetActiveSafely(_1: false);
+		m_objectPool.poolInfo[0].prefab.SetActiveSafely(p2: false);
 	}
 
-	public void ShowItemList(List<ConfigDataLoadInfo> _1)
+	public void ShowItemList(List<ConfigDataLoadInfo> p1)
 	{
-		m_configDataLoadInfoList = _1;
+		m_configDataLoadInfoList = p1;
 		m_loopVerticalScrollRect.totalCount = m_configDataLoadInfoList.Count;
 		m_loopVerticalScrollRect.RefillCells();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		GMConfigDataItemUI gMConfigDataItemUI = GameObjectUtility.AddControllerToGameObject<GMConfigDataItemUI>(_1);
+		GMConfigDataItemUI gMConfigDataItemUI = GameObjectUtility.AddControllerToGameObject<GMConfigDataItemUI>(p2);
 		gMConfigDataItemUI.Init(gMConfigDataItemUI);
 		gMConfigDataItemUI.EventOnUIItemNeedFill = OnUIItemNeedFill;
 	}
 
-	private void OnUIItemNeedFill(UIControllerBase _1)
+	private void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		GMConfigDataItemUI gMConfigDataItemUI = _1 as GMConfigDataItemUI;
+		GMConfigDataItemUI gMConfigDataItemUI = p1 as GMConfigDataItemUI;
 		if (gMConfigDataItemUI.ItemIndex >= m_configDataLoadInfoList.Count)
 		{
-			gMConfigDataItemUI.SetActiveSafely(_1: false);
+			gMConfigDataItemUI.SetActiveSafely(p2: false);
 			return;
 		}
-		gMConfigDataItemUI.SetActiveSafely(_1: true);
+		gMConfigDataItemUI.SetActiveSafely(p2: true);
 		gMConfigDataItemUI.SetItemData(m_configDataLoadInfoList.get_Item(gMConfigDataItemUI.ItemIndex));
 	}
 }

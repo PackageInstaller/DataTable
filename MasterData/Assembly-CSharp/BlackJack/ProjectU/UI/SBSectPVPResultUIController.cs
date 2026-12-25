@@ -81,7 +81,7 @@ public class SBSectPVPResultUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_rewardItemPool.Setup(m_rewardItemProto, m_rewardItemsRoot);
-		m_rewardItemProto.SetActiveSafely(_1: false);
+		m_rewardItemProto.SetActiveSafely(p2: false);
 		m_exitBtn.AddClickListener(OnExitBtnClick);
 		m_cityGateDict.Clear();
 		m_cityGateDict.Add(1, new UTuple<GameObject, Text>(m_mainGateReputation, m_mainGateReputationValue));
@@ -90,62 +90,62 @@ public class SBSectPVPResultUIController : UIControllerBase
 		m_cityGateDict.Add(4, new UTuple<GameObject, Text>(m_backGateReputation, m_backGateReputationValue));
 	}
 
-	public void ShowResultUI(AttackResultData _1, SBSectChallengeInfo _1)
+	public void ShowResultUI(AttackResultData p1, SBSectChallengeInfo p2)
 	{
 		TimeSpan sBSectSeasonFinishTimeSpan = SBSectAttackDefenseUtility.GetSBSectSeasonFinishTimeSpan();
-		string text = string.Format(StringTableId.StringTableId_SBSectSeasonRemain.GetString(), UIUtility.TimeSpanToStringJustDay(sBSectSeasonFinishTimeSpan));
-		m_seasonRemainDay.SetTextSafely(text);
-		m_currForce.SetTextSafely(_1.MyForce);
-		m_forceAdd.SetTextSafely($"({_1.AddForce:+#;-#;0})");
+		string p3 = string.Format(StringTableId.StringTableId_SBSectSeasonRemain.GetString(), UIUtility.TimeSpanToStringJustDay(sBSectSeasonFinishTimeSpan));
+		m_seasonRemainDay.SetTextSafely(p3);
+		m_currForce.SetTextSafely(p2.MyForce);
+		m_forceAdd.SetTextSafely($"({p1.AddForce:+#;-#;0})");
 		foreach (KeyValuePair<int, UTuple<GameObject, Text>> item in m_cityGateDict)
 		{
-			item.Value.Item1.SetActiveSafely(_1: false);
+			item.Value.Item1.SetActiveSafely(p2: false);
 		}
-		foreach (KeyValuePair<int, SBSectCityChallengeInfo> cityChallengeInfo in _1.CityChallengeInfos)
+		foreach (KeyValuePair<int, SBSectCityChallengeInfo> cityChallengeInfo in p2.CityChallengeInfos)
 		{
 			if (m_cityGateDict.ContainsKey(cityChallengeInfo.Key))
 			{
-				m_cityGateDict.get_Item(cityChallengeInfo.Key).Item1.SetActiveSafely(_1: true);
+				m_cityGateDict.get_Item(cityChallengeInfo.Key).Item1.SetActiveSafely(p2: true);
 				m_cityGateDict.get_Item(cityChallengeInfo.Key).Item2.SetTextSafely(cityChallengeInfo.Value.Reputation);
 			}
 		}
-		int num = _1.CityChallengeInfos.Values.Sum((SBSectCityChallengeInfo sBSectCityChallengeInfo) => sBSectCityChallengeInfo.Reputation);
+		int num = p2.CityChallengeInfos.Values.Sum((SBSectCityChallengeInfo sBSectCityChallengeInfo) => sBSectCityChallengeInfo.Reputation);
 		m_thisChallengeReputationValue.SetTextSafely(num);
-		m_thisChallengeRealGetReputationValue.SetTextSafely(_1.GetTotalReputation);
-		m_reputationOverflow.SetActiveSafely(num > _1.GetTotalReputation);
+		m_thisChallengeRealGetReputationValue.SetTextSafely(p2.GetTotalReputation);
+		m_reputationOverflow.SetActiveSafely(num > p2.GetTotalReputation);
 		m_rewardItemPool.Deactive();
-		foreach (BagItem rewardRecord in _1.RewardRecords)
+		foreach (BagItem rewardRecord in p2.RewardRecords)
 		{
 			m_rewardItemPool.Allocate().SetItemInfo(rewardRecord);
 		}
 		int num2 = 0;
 		int num3 = 0;
-		int[] array = ConfigDataSelfBuildSectBattleSettlementRule.FindMoraleRange(_1.MyForce);
+		int[] array = ConfigDataSelfBuildSectBattleSettlementRule.FindMoraleRange(p2.MyForce);
 		if (array != null && array.Length == 2)
 		{
 			num2 = array[0];
 			num3 = array[1];
 		}
-		string text2;
-		if (_1.GetTotalMorale == num2)
+		string p4;
+		if (p2.GetTotalMorale == num2)
 		{
-			text2 = "Blue";
+			p4 = "Blue";
 		}
 		else
 		{
-			text2 = ((_1.GetTotalMorale == num3) ? "Red" : "Orange");
+			p4 = ((p2.GetTotalMorale == num3) ? "Red" : "Orange");
 		}
-		m_resultState.SetToUIStateExtra(text2);
+		m_resultState.SetToUIStateExtra(p4);
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseResultUI(Action _1 = null)
+	public void CloseResultUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

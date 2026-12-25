@@ -73,41 +73,41 @@ public class DamageUIController : UIControllerBase
 		m_damageSteps = null;
 	}
 
-	public void ShowDamage(ActorDamageParam _1, SceneActorBase _1, bool _1)
+	public void ShowDamage(ActorDamageParam p1, SceneActorBase p2, bool p3)
 	{
-		m_cameraTopViewFlag = _1;
+		m_cameraTopViewFlag = p3;
 		m_canvasCamera = gameObject.GetComponentInParent<Camera>();
-		m_battleSceneActor = _1;
-		m_grid = _1.m_grid;
-		if (_1.m_damageType == ActorDamageParam.DamageType.Default && Grid2D._0024Bfb(m_grid, Grid2D.Null))
+		m_battleSceneActor = p2;
+		m_grid = p1.m_grid;
+		if (p1.m_damageType == ActorDamageParam.DamageType.Default && Grid2D._0024HFb(m_grid, Grid2D.Null))
 		{
 			m_battleSceneActor = null;
 		}
 		if (!UpdateDamageTextPos())
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		switch (_1.m_damageType)
+		switch (p1.m_damageType)
 		{
 		case ActorDamageParam.DamageType.Default:
-			ShowDamageDefault(_1);
+			ShowDamageDefault(p1);
 			break;
 		case ActorDamageParam.DamageType.Exp:
-			ShowExpValue(_1);
+			ShowExpValue(p1);
 			break;
 		}
 	}
 
-	private void ShowDamageDefault(ActorDamageParam _1)
+	private void ShowDamageDefault(ActorDamageParam p1)
 	{
-		string text = (_1.m_isDamage ? "-" : "+") + Mathf.Abs(_1.m_value);
+		string text = (p1.m_isDamage ? "-" : "+") + Mathf.Abs(p1.m_value);
 		m_text.text = text;
 		m_text1.SetTextSafely(text);
 		m_text.fontSize = m_defaultFontSize;
-		if (!_1.m_isDamage)
+		if (!p1.m_isDamage)
 		{
-			if (_1.m_shieldRestore)
+			if (p1.m_shieldRestore)
 			{
 				m_mainUIState.SetToUIStateExtra("Shield");
 			}
@@ -117,24 +117,24 @@ public class DamageUIController : UIControllerBase
 			}
 			return;
 		}
-		string textStateName = GetTextStateName(_1);
+		string textStateName = GetTextStateName(p1);
 		if (textStateName != string.Empty)
 		{
 			m_textState.SetToUIStateExtra(textStateName);
 		}
-		else if (_1.m_isCritical)
+		else if (p1.m_isCritical)
 		{
 			m_mainUIState.SetToUIStateExtra("Critical");
 		}
-		else if (_1.m_restraint > 0)
+		else if (p1.m_restraint > 0)
 		{
 			m_mainUIState.SetToUIStateExtra("Broken");
 		}
-		else if (_1.m_restraint < 0)
+		else if (p1.m_restraint < 0)
 		{
 			m_mainUIState.SetToUIStateExtra("Restrained");
 		}
-		else if (_1.m_isDodge)
+		else if (p1.m_isDodge)
 		{
 			m_mainUIState.SetToUIStateExtra("Dodge");
 		}
@@ -144,13 +144,13 @@ public class DamageUIController : UIControllerBase
 		}
 	}
 
-	private void ShowExpValue(ActorDamageParam _1)
+	private void ShowExpValue(ActorDamageParam p1)
 	{
 		m_expUIState.SetToUIStateExtra("ShowJiSha");
-		m_expText.SetTextSafely(_1.m_value);
+		m_expText.SetTextSafely(p1.m_value);
 	}
 
-	private string GetTextStateName(ActorDamageParam _1)
+	private string GetTextStateName(ActorDamageParam p1)
 	{
 		if (BattleStaticVar.battleType != BattleType.BattleType_CTriditionalStyle)
 		{
@@ -158,7 +158,7 @@ public class DamageUIController : UIControllerBase
 		}
 		if (m_damageSteps == null)
 		{
-			string[] array = ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_DamageHurtValue).Split('|');
+			string[] array = ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_DamageHurtValue).Split('|');
 			m_damageSteps = new List<int>();
 			string[] array2 = array;
 			foreach (string s in array2)
@@ -171,16 +171,16 @@ public class DamageUIController : UIControllerBase
 			m_fontMultiples = new List<float>(4) { 1.1f, 1.3f, 1.5f, 1.7f, 2f };
 		}
 		string arg = string.Empty;
-		if (_1.m_isCritical)
+		if (p1.m_isCritical)
 		{
 			arg = "Crit";
 		}
-		else if (_1.m_restraint > 0)
+		else if (p1.m_restraint > 0)
 		{
 			arg = "Attri";
 		}
 		int count = m_damageSteps.Count;
-		int num = Math.Abs(_1.m_value);
+		int num = Math.Abs(p1.m_value);
 		int j;
 		for (j = 0; j < count && j < 4 && num >= m_damageSteps.get_Item(j); j++)
 		{
@@ -189,7 +189,7 @@ public class DamageUIController : UIControllerBase
 		m_text.fontSize = fontSize;
 		m_text1.fontSize = fontSize;
 		string result = $"{j + 1}{arg}";
-		if (_1.m_restraint < 0)
+		if (p1.m_restraint < 0)
 		{
 			result = "Broken";
 		}
@@ -198,7 +198,7 @@ public class DamageUIController : UIControllerBase
 
 	private bool UpdateDamageTextPos()
 	{
-		if (m_canvasCamera == null || (m_battleSceneActor == null && Grid2D._0024bfb(m_grid, Grid2D.Null)))
+		if (m_canvasCamera == null || (m_battleSceneActor == null && Grid2D._0024hFb(m_grid, Grid2D.Null)))
 		{
 			return false;
 		}
@@ -211,7 +211,7 @@ public class DamageUIController : UIControllerBase
 				vector = new Vector3(vector.x, 0f, vector.z + (m_battleSceneActor.CharacterInfo.IsGiantism ? (-1f) : (-0.3f)));
 			}
 		}
-		else if (Grid2D._0024Bfb(m_grid, Grid2D.Null))
+		else if (Grid2D._0024HFb(m_grid, Grid2D.Null))
 		{
 			vector = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(m_grid);
 		}

@@ -155,19 +155,19 @@ public sealed class ConfigDataRiftUnrealSeaInfo : IMessage<ConfigDataRiftUnrealS
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
-	public static void RegistEntryInfo(ConfigDataRiftUnrealSeaInfo _1)
+	public static void RegistEntryInfo(ConfigDataRiftUnrealSeaInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			s_activityId2EntryInfos.set_Item(_1.ActivityID, _1);
+			s_activityId2EntryInfos.set_Item(p1.ActivityID, p1);
 		}
 	}
 
-	public static ConfigDataRiftUnrealSeaInfo GetEntryConfigByActivityId(int _1)
+	public static ConfigDataRiftUnrealSeaInfo GetEntryConfigByActivityId(int p1)
 	{
-		if (s_activityId2EntryInfos.TryGetValue(_1, out var value))
+		if (s_activityId2EntryInfos.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
@@ -180,19 +180,19 @@ public sealed class ConfigDataRiftUnrealSeaInfo : IMessage<ConfigDataRiftUnrealS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRiftUnrealSeaInfo(ConfigDataRiftUnrealSeaInfo _1)
+	public ConfigDataRiftUnrealSeaInfo(ConfigDataRiftUnrealSeaInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityID_ = _1.ActivityID_;
-		Chapters_ = _1.Chapters_.Clone();
-		HardChapters_ = _1.HardChapters_.Clone();
-		RealChapters_ = _1.RealChapters_.Clone();
-		PrefabPath_ = _1.PrefabPath_;
-		EquipSeparatorType_ = _1.EquipSeparatorType_;
-		RiftReviewBookId_ = _1.RiftReviewBookId_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityID_ = p1.ActivityID_;
+		Chapters_ = p1.Chapters_.Clone();
+		HardChapters_ = p1.HardChapters_.Clone();
+		RealChapters_ = p1.RealChapters_.Clone();
+		PrefabPath_ = p1.PrefabPath_;
+		EquipSeparatorType_ = p1.EquipSeparatorType_;
+		RiftReviewBookId_ = p1.RiftReviewBookId_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,59 +202,59 @@ public sealed class ConfigDataRiftUnrealSeaInfo : IMessage<ConfigDataRiftUnrealS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRiftUnrealSeaInfo);
+		return Equals(p1 as ConfigDataRiftUnrealSeaInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRiftUnrealSeaInfo _1)
+	public bool Equals(ConfigDataRiftUnrealSeaInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityID != _1.ActivityID)
+		if (ActivityID != p1.ActivityID)
 		{
 			return false;
 		}
-		if (!Chapters_.Equals(_1.Chapters_))
+		if (!Chapters_.Equals(p1.Chapters_))
 		{
 			return false;
 		}
-		if (!HardChapters_.Equals(_1.HardChapters_))
+		if (!HardChapters_.Equals(p1.HardChapters_))
 		{
 			return false;
 		}
-		if (!RealChapters_.Equals(_1.RealChapters_))
+		if (!RealChapters_.Equals(p1.RealChapters_))
 		{
 			return false;
 		}
-		if (PrefabPath != _1.PrefabPath)
+		if (PrefabPath != p1.PrefabPath)
 		{
 			return false;
 		}
-		if (EquipSeparatorType != _1.EquipSeparatorType)
+		if (EquipSeparatorType != p1.EquipSeparatorType)
 		{
 			return false;
 		}
-		if (RiftReviewBookId != _1.RiftReviewBookId)
+		if (RiftReviewBookId != p1.RiftReviewBookId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -302,44 +302,44 @@ public sealed class ConfigDataRiftUnrealSeaInfo : IMessage<ConfigDataRiftUnrealS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityID);
 		}
-		Chapters_.WriteTo(_1, _repeated_Chapters_codec);
-		HardChapters_.WriteTo(_1, _repeated_HardChapters_codec);
-		RealChapters_.WriteTo(_1, _repeated_RealChapters_codec);
+		Chapters_.WriteTo(p1, _repeated_Chapters_codec);
+		HardChapters_.WriteTo(p1, _repeated_HardChapters_codec);
+		RealChapters_.WriteTo(p1, _repeated_RealChapters_codec);
 		if (PrefabPath.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(PrefabPath);
+			p1.WriteRawTag(58);
+			p1.WriteString(PrefabPath);
 		}
 		if (EquipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)EquipSeparatorType);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)EquipSeparatorType);
 		}
 		if (RiftReviewBookId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(RiftReviewBookId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(RiftReviewBookId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -382,24 +382,24 @@ public sealed class ConfigDataRiftUnrealSeaInfo : IMessage<ConfigDataRiftUnrealS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRiftUnrealSeaInfo _1)
+	public void MergeFrom(ConfigDataRiftUnrealSeaInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityID != 0)
+		if (p1.ActivityID != 0)
 		{
-			ActivityID = _1.ActivityID;
+			ActivityID = p1.ActivityID;
 		}
 		if (Chapters_ == CommonFields.DefaultInts)
 		{
 			Chapters_ = CommonFields.TempInts;
-			Chapters_.Add(_1.Chapters_);
+			Chapters_.Add(p1.Chapters_);
 			if (Chapters_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -411,12 +411,12 @@ public sealed class ConfigDataRiftUnrealSeaInfo : IMessage<ConfigDataRiftUnrealS
 		}
 		else
 		{
-			Chapters_.Add(_1.Chapters_);
+			Chapters_.Add(p1.Chapters_);
 		}
 		if (HardChapters_ == CommonFields.DefaultInts)
 		{
 			HardChapters_ = CommonFields.TempInts;
-			HardChapters_.Add(_1.HardChapters_);
+			HardChapters_.Add(p1.HardChapters_);
 			if (HardChapters_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -428,12 +428,12 @@ public sealed class ConfigDataRiftUnrealSeaInfo : IMessage<ConfigDataRiftUnrealS
 		}
 		else
 		{
-			HardChapters_.Add(_1.HardChapters_);
+			HardChapters_.Add(p1.HardChapters_);
 		}
 		if (RealChapters_ == CommonFields.DefaultInts)
 		{
 			RealChapters_ = CommonFields.TempInts;
-			RealChapters_.Add(_1.RealChapters_);
+			RealChapters_.Add(p1.RealChapters_);
 			if (RealChapters_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -445,50 +445,50 @@ public sealed class ConfigDataRiftUnrealSeaInfo : IMessage<ConfigDataRiftUnrealS
 		}
 		else
 		{
-			RealChapters_.Add(_1.RealChapters_);
+			RealChapters_.Add(p1.RealChapters_);
 		}
-		if (_1.PrefabPath.Length != 0)
+		if (p1.PrefabPath.Length != 0)
 		{
-			PrefabPath = _1.PrefabPath;
+			PrefabPath = p1.PrefabPath;
 		}
-		if (_1.EquipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow)
+		if (p1.EquipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			EquipSeparatorType = _1.EquipSeparatorType;
+			EquipSeparatorType = p1.EquipSeparatorType;
 		}
-		if (_1.RiftReviewBookId != 0)
+		if (p1.RiftReviewBookId != 0)
 		{
-			RiftReviewBookId = _1.RiftReviewBookId;
+			RiftReviewBookId = p1.RiftReviewBookId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityID = _1.ReadInt32();
+				ActivityID = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (Chapters_ == CommonFields.DefaultInts)
 				{
 					Chapters_ = CommonFields.TempInts;
-					Chapters_.AddEntriesFrom(_1, _repeated_Chapters_codec);
+					Chapters_.AddEntriesFrom(p1, _repeated_Chapters_codec);
 					if (Chapters_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -500,7 +500,7 @@ public sealed class ConfigDataRiftUnrealSeaInfo : IMessage<ConfigDataRiftUnrealS
 				}
 				else
 				{
-					Chapters_.AddEntriesFrom(_1, _repeated_Chapters_codec);
+					Chapters_.AddEntriesFrom(p1, _repeated_Chapters_codec);
 				}
 				break;
 			case 40u:
@@ -508,7 +508,7 @@ public sealed class ConfigDataRiftUnrealSeaInfo : IMessage<ConfigDataRiftUnrealS
 				if (HardChapters_ == CommonFields.DefaultInts)
 				{
 					HardChapters_ = CommonFields.TempInts;
-					HardChapters_.AddEntriesFrom(_1, _repeated_HardChapters_codec);
+					HardChapters_.AddEntriesFrom(p1, _repeated_HardChapters_codec);
 					if (HardChapters_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -520,7 +520,7 @@ public sealed class ConfigDataRiftUnrealSeaInfo : IMessage<ConfigDataRiftUnrealS
 				}
 				else
 				{
-					HardChapters_.AddEntriesFrom(_1, _repeated_HardChapters_codec);
+					HardChapters_.AddEntriesFrom(p1, _repeated_HardChapters_codec);
 				}
 				break;
 			case 48u:
@@ -528,7 +528,7 @@ public sealed class ConfigDataRiftUnrealSeaInfo : IMessage<ConfigDataRiftUnrealS
 				if (RealChapters_ == CommonFields.DefaultInts)
 				{
 					RealChapters_ = CommonFields.TempInts;
-					RealChapters_.AddEntriesFrom(_1, _repeated_RealChapters_codec);
+					RealChapters_.AddEntriesFrom(p1, _repeated_RealChapters_codec);
 					if (RealChapters_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -540,20 +540,20 @@ public sealed class ConfigDataRiftUnrealSeaInfo : IMessage<ConfigDataRiftUnrealS
 				}
 				else
 				{
-					RealChapters_.AddEntriesFrom(_1, _repeated_RealChapters_codec);
+					RealChapters_.AddEntriesFrom(p1, _repeated_RealChapters_codec);
 				}
 				break;
 			case 58u:
-				PrefabPath = string.Intern(_1.ReadString());
+				PrefabPath = string.Intern(p1.ReadString());
 				break;
 			case 64u:
-				EquipSeparatorType_ = (EquipSeparatorType)_1.ReadEnum();
+				EquipSeparatorType_ = (EquipSeparatorType)p1.ReadEnum();
 				break;
 			case 72u:
-				RiftReviewBookId = _1.ReadInt32();
+				RiftReviewBookId = p1.ReadInt32();
 				break;
 			case 82u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

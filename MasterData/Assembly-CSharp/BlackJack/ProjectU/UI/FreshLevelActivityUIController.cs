@@ -88,8 +88,8 @@ public class FreshLevelActivityUIController : UIControllerBase
 		m_levelItemPool.Setup(m_levelBtnItem.gameObject, m_levelBtnScroll.content.gameObject);
 		m_scoreItemPool = new GameObjectPool<FreshLevelActivityScoreItemUIController>();
 		m_scoreItemPool.Setup(m_prefabs.GetChild(0).gameObject, m_scoreScroll.content.gameObject);
-		m_missionItem.SetActiveSafely(_1: false);
-		m_levelBtnItem.SetActiveSafely(_1: false);
+		m_missionItem.SetActiveSafely(p2: false);
+		m_levelBtnItem.SetActiveSafely(p2: false);
 		m_buyScoreGiftBtn.OnClick.AddListener(() =>
 		{
 			if (EventOnBuyLevelGiftClick != null)
@@ -100,23 +100,23 @@ public class FreshLevelActivityUIController : UIControllerBase
 		m_levelGiftGroup.GetComponent<ButtonEx>().OnClick.AddListener(OnBuyLevelGiftClick);
 	}
 
-	public void UpdateView(bool _1)
+	public void UpdateView(bool p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			m_scoreTxt.text = projectUPlayerContext.GamePlayer._0024Eyd().ToString() ?? "";
-			m_timeText.text = UIUtility.TimeSpanToString4(projectUPlayerContext.GamePlayer._0024nxD() - projectUPlayerContext.GetCurrServerTime(), "0");
-			UpdateScoreItems(_1);
-			UpdateLevelBtns(_1);
-			UpdateMissionItems(m_curLevel, _1);
+			m_scoreTxt.text = projectUPlayerContext.GamePlayer._0024Gzd().ToString() ?? "";
+			m_timeText.text = UIUtility.TimeSpanToString4(projectUPlayerContext.GamePlayer._0024pyD() - projectUPlayerContext.GetCurrServerTime(), "0");
+			UpdateScoreItems(p1);
+			UpdateLevelBtns(p1);
+			UpdateMissionItems(m_curLevel, p1);
 			UpdateGiftItem(m_curLevel);
 		}
 	}
 
-	private void UpdateLevelBtns(bool _1)
+	private void UpdateLevelBtns(bool p1)
 	{
-		int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024uiD() : 0);
-		if (_1)
+		int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024wjD() : 0);
+		if (p1)
 		{
 			m_tempLevels.Clear();
 			Dictionary<int, ConfigDataNoviceLevelMissionInfo> allConfigDataNoviceLevelMissionInfo = ConfigDataLoader.Instance.GetAllConfigDataNoviceLevelMissionInfo();
@@ -124,7 +124,7 @@ public class FreshLevelActivityUIController : UIControllerBase
 			m_tempLevels.Sort();
 		}
 		int num2 = m_tempLevels.get_Item(0);
-		bool _2 = false;
+		bool p2 = false;
 		m_levelItemPool.Deactive();
 		for (int i = 0; i < m_tempLevels.Count; i++)
 		{
@@ -136,9 +136,9 @@ public class FreshLevelActivityUIController : UIControllerBase
 			{
 				num2 = m_tempLevels.get_Item(i);
 			}
-			m_levelItemPool.Allocate(out _2).UpdateView(m_tempLevels.get_Item(i), OnLevelItemBtnClick);
+			m_levelItemPool.Allocate(out p2).UpdateView(m_tempLevels.get_Item(i), OnLevelItemBtnClick);
 		}
-		if (_2)
+		if (p2)
 		{
 			LayoutRebuilder.ForceRebuildLayoutImmediate(m_levelBtnScroll.content);
 		}
@@ -160,19 +160,19 @@ public class FreshLevelActivityUIController : UIControllerBase
 		m_levelBtnScroll.verticalNormalizedPosition = value;
 	}
 
-	private void UpdateScoreItems(bool _1)
+	private void UpdateScoreItems(bool p1)
 	{
 		if (m_scoreItems.Count < 1)
 		{
 			Dictionary<int, ConfigDataNoviceLevelMissionRewardInfo> allConfigDataNoviceLevelMissionRewardInfo = ConfigDataLoader.Instance.GetAllConfigDataNoviceLevelMissionRewardInfo();
 			m_scoreItems.AddRange(allConfigDataNoviceLevelMissionRewardInfo.Keys);
 			m_scoreItems.Sort();
-			bool _2 = false;
+			bool p2 = false;
 			m_scoreItemPool.Deactive();
 			foreach (int scoreItem in m_scoreItems)
 			{
 				_ = scoreItem;
-				m_scoreItemPool.Allocate(out _2);
+				m_scoreItemPool.Allocate(out p2);
 			}
 		}
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
@@ -184,25 +184,25 @@ public class FreshLevelActivityUIController : UIControllerBase
 		{
 			m_scoreScroll.content.GetChild(count - i).GetComponent<FreshLevelActivityScoreItemUIController>().UpdateView(m_scoreItems.get_Item(i), (i != 0) ? m_scoreItems.get_Item(i - 1) : 0, OnScoreItemBtnClick);
 		}
-		m_scoreScroll.content.GetChild(0).GetComponent<CommonUIStateController>().SetToUIStateExtra((projectUPlayerContext.GamePlayer._0024Eyd() > 0) ? "Light" : "Normal");
-		if (!_1)
+		m_scoreScroll.content.GetChild(0).GetComponent<CommonUIStateController>().SetToUIStateExtra((projectUPlayerContext.GamePlayer._0024Gzd() > 0) ? "Light" : "Normal");
+		if (!p1)
 		{
 			return;
 		}
 		int num = 0;
 		int num2 = 0;
 		int num3 = 0;
-		int _3 = 0;
-		int _4 = 0;
+		int p3 = 0;
+		int p4 = 0;
 		for (int j = 0; j < m_scoreItems.Count; j++)
 		{
 			num3 = m_scoreItems.get_Item(j);
-			if (projectUPlayerContext.GamePlayer._0024oxD(num3, _1: true, out _3) || projectUPlayerContext.GamePlayer._0024oxD(num3, _1: false, out _4))
+			if (projectUPlayerContext.GamePlayer._0024qyD(num3, p2: true, out p3) || projectUPlayerContext.GamePlayer._0024qyD(num3, p2: false, out p4))
 			{
 				num = j;
 				break;
 			}
-			if (_3 == 4617 || _4 == 4617)
+			if (p3 == 4617 || p4 == 4617)
 			{
 				num2 = j;
 			}
@@ -214,16 +214,16 @@ public class FreshLevelActivityUIController : UIControllerBase
 		m_scoreScroll.content.anchoredPosition = new Vector2(anchoredPosition.x, 0f - num4);
 	}
 
-	private void UpdateMissionItems(int _1, bool _1)
+	private void UpdateMissionItems(int p1, bool p2)
 	{
-		m_curLevel = _1;
-		ConfigDataNoviceLevelMissionInfo levelMissionCnf = ConfigDataLoader.Instance.GetConfigDataNoviceLevelMissionInfo(_1);
+		m_curLevel = p1;
+		ConfigDataNoviceLevelMissionInfo levelMissionCnf = ConfigDataLoader.Instance.GetConfigDataNoviceLevelMissionInfo(p1);
 		if (levelMissionCnf == null)
 		{
 			return;
 		}
-		bool _2 = false;
-		if (_1)
+		bool p3 = false;
+		if (p2)
 		{
 			RectTransform component = m_missionParent.GetComponent<RectTransform>();
 			component.anchoredPosition = new Vector2(component.anchoredPosition.x, 0f);
@@ -236,10 +236,10 @@ public class FreshLevelActivityUIController : UIControllerBase
 			{
 				return 0;
 			}
-			bool flag = projectUPlayerContext.GamePlayer._0024mxD(num)?._0024tHe() ?? false;
-			bool flag2 = projectUPlayerContext.GamePlayer._0024rxD(num);
-			bool flag3 = projectUPlayerContext.GamePlayer._0024mxD(num2)?._0024tHe() ?? false;
-			bool flag4 = projectUPlayerContext.GamePlayer._0024rxD(num2);
+			bool flag = projectUPlayerContext.GamePlayer._0024oyD(num)?._0024ije() ?? false;
+			bool flag2 = projectUPlayerContext.GamePlayer._0024tyD(num);
+			bool flag3 = projectUPlayerContext.GamePlayer._0024oyD(num2)?._0024ije() ?? false;
+			bool flag4 = projectUPlayerContext.GamePlayer._0024tyD(num2);
 			if (flag != flag3)
 			{
 				if (flag)
@@ -263,79 +263,79 @@ public class FreshLevelActivityUIController : UIControllerBase
 		m_missionItemPool.Deactive();
 		foreach (int tempMissionId in m_tempMissionIds)
 		{
-			m_missionItemPool.Allocate(out _2).UpdateView(tempMissionId, _1, OnMissionItemBtnClick);
+			m_missionItemPool.Allocate(out p3).UpdateView(tempMissionId, p1, OnMissionItemBtnClick);
 		}
 		foreach (FreshLevelActivityLevelItemUIController item in m_levelItemPool.GetList())
 		{
-			item.UpdateSelect(_1);
+			item.UpdateSelect(p1);
 		}
 	}
 
-	private void UpdateGiftItem(int _1)
+	private void UpdateGiftItem(int p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		int _2 = 0;
-		m_buyScoreGiftBtn.SetActiveSafely(projectUPlayerContext.GamePlayer._0024OxD(out _2));
-		ConfigDataLoader.Instance.GetConfigDataNoviceLevelMissionInfo(_1);
-		FreshLevelActivityUITask.GetFixStoreItemId(_1);
-		int _3 = 0;
-		bool _4 = true;
+		int p2 = 0;
+		m_buyScoreGiftBtn.SetActiveSafely(projectUPlayerContext.GamePlayer._0024QyD(out p2));
+		ConfigDataLoader.Instance.GetConfigDataNoviceLevelMissionInfo(p1);
+		FreshLevelActivityUITask.GetFixStoreItemId(p1);
+		int p3 = 0;
+		bool p4 = true;
 		bool flag = true;
-		GetLevelGiftId(_1, out _3, out _4);
+		GetLevelGiftId(p1, out p3, out p4);
 		string empty = string.Empty;
 		string empty2 = string.Empty;
-		bool flag2 = _3 > 0;
+		bool flag2 = p3 > 0;
 		m_levelGiftGroup.SetActiveSafely(flag2);
 		if (flag2)
 		{
-			if (_4)
+			if (p4)
 			{
-				ConfigDataFixedStoreItemInfo configDataFixedStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataFixedStoreItemInfo(_3);
+				ConfigDataFixedStoreItemInfo configDataFixedStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataFixedStoreItemInfo(p3);
 				empty = UIUtility.GetItemIcon(configDataFixedStoreItemInfo.ItemId, configDataFixedStoreItemInfo.ItemType);
 				empty2 = UIUtility.GetItemName(configDataFixedStoreItemInfo.ItemId, configDataFixedStoreItemInfo.ItemType);
 				flag = true;
 			}
 			else
 			{
-				ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_3);
+				ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p3);
 				empty = configDataGiftStoreItemInfo.BigAdvertisingImage;
-				empty2 = ConfigDataUtils._0024MGb(configDataGiftStoreItemInfo.NameStrKey);
+				empty2 = ConfigDataUtils._0024Shb(configDataGiftStoreItemInfo.NameStrKey);
 				flag = configDataGiftStoreItemInfo.Price <= 0.0;
 			}
 			m_levelGiftGroup.Find("Image").GetComponent<Image>().sprite = AssetUtility.GetSprite(empty);
 			m_levelGiftGroup.Find("IconImage/Text").GetComponent<Text>().text = empty2;
-			m_levelGiftGroup.Find("RedMark").SetActiveSafely(_1: false);
+			m_levelGiftGroup.Find("RedMark").SetActiveSafely(p2: false);
 			m_levelGiftGroup.Find("ImageBorder").SetActiveSafely(flag);
 		}
 	}
 
-	public static void UpdateItemIcon(Transform _1, int _1, List<BagItem> _1, Action<UIControllerBase> _1 = null)
+	public static void UpdateItemIcon(Transform p1, int p2, List<BagItem> p3, Action<UIControllerBase> p4 = null)
 	{
-		_1.Clear();
-		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(_1, _1);
-		if (_1.Count <= 0)
+		p3.Clear();
+		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(p2, p3);
+		if (p3.Count <= 0)
 		{
 			return;
 		}
 		Transform transform = null;
 		CommonItemIconUIController commonItemIconUIController = null;
-		if (_1.childCount > 0)
+		if (p1.childCount > 0)
 		{
-			transform = _1.GetChild(0);
+			transform = p1.GetChild(0);
 		}
 		if (transform == null)
 		{
 			GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath));
 			PrefabControllerCreater.CreateAllControllers(gameObject);
-			gameObject.transform.SetParent(_1, worldPositionStays: false);
+			gameObject.transform.SetParent(p1, worldPositionStays: false);
 			commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
-			if (_1 != null)
+			if (p4 != null)
 			{
 				commonItemIconUIController.Init();
-				commonItemIconUIController.RegisterItemClickEvent(_1);
+				commonItemIconUIController.RegisterItemClickEvent(p4);
 			}
 			else
 			{
@@ -348,30 +348,30 @@ public class FreshLevelActivityUIController : UIControllerBase
 		}
 		if (commonItemIconUIController != null)
 		{
-			commonItemIconUIController.SetItemInfo(_1.get_Item(0));
+			commonItemIconUIController.SetItemInfo(p3.get_Item(0));
 		}
 	}
 
-	private void OnScoreItemBtnClick(int _1, bool _1)
+	private void OnScoreItemBtnClick(int p1, bool p2)
 	{
 		if (EventOnGetScoreReward != null)
 		{
-			EventOnGetScoreReward(_1, _1);
+			EventOnGetScoreReward(p1, p2);
 		}
 	}
 
-	private void OnMissionItemBtnClick(int _1)
+	private void OnMissionItemBtnClick(int p1)
 	{
 		if (EventOnMissionItemClick != null)
 		{
-			EventOnMissionItemClick(_1);
+			EventOnMissionItemClick(p1);
 		}
 	}
 
-	private void OnLevelItemBtnClick(int _1)
+	private void OnLevelItemBtnClick(int p1)
 	{
-		UpdateMissionItems(_1, _1: true);
-		UpdateGiftItem(_1);
+		UpdateMissionItems(p1, p2: true);
+		UpdateGiftItem(p1);
 		m_missionState.SetToUIStateExtra("ReFlush");
 	}
 
@@ -382,34 +382,34 @@ public class FreshLevelActivityUIController : UIControllerBase
 		{
 			return;
 		}
-		int  = 0;
-		bool _2 = true;
-		GetLevelGiftId(m_curLevel, out , out _2);
-		if ( > 0)
+		int p = 0;
+		bool p2 = true;
+		GetLevelGiftId(m_curLevel, out p, out p2);
+		if (p > 0)
 		{
-			if (_2 && EventOnBuyLevelFixItemClick != null)
+			if (p2 && EventOnBuyLevelFixItemClick != null)
 			{
-				EventOnBuyLevelFixItemClick();
+				EventOnBuyLevelFixItemClick(p);
 			}
-			else if (!_2 && EventOnBuyLevelGiftClick != null)
+			else if (!p2 && EventOnBuyLevelGiftClick != null)
 			{
-				EventOnBuyLevelGiftClick();
+				EventOnBuyLevelGiftClick(p);
 			}
 		}
 	}
 
-	private void GetLevelGiftId(int _1, out int _1, out bool _1)
+	private void GetLevelGiftId(int p1, out int p2, out bool p3)
 	{
-		_1 = 0;
-		_1 = true;
+		p2 = 0;
+		p3 = true;
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		ConfigDataLoader.Instance.GetConfigDataNoviceLevelMissionInfo(_1);
-		int levelGiftId = FreshLevelActivityUITask.GetLevelGiftId(_1);
-		int fixStoreItemId = FreshLevelActivityUITask.GetFixStoreItemId(_1);
-		int _2 = 0;
+		ConfigDataLoader.Instance.GetConfigDataNoviceLevelMissionInfo(p1);
+		int levelGiftId = FreshLevelActivityUITask.GetLevelGiftId(p1);
+		int fixStoreItemId = FreshLevelActivityUITask.GetFixStoreItemId(p1);
+		int p4 = 0;
 		bool flag = false;
 		bool flag2 = false;
 		ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(levelGiftId);
@@ -419,28 +419,28 @@ public class FreshLevelActivityUIController : UIControllerBase
 			ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo((int)configDataFixedStoreItemInfo.StoreID);
 			if (configDataStoreInfo != null && configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 			{
-				FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024duD((int)configDataFixedStoreItemInfo.StoreID);
-				FixedStoreItem fixedStoreItem = fixedStore?._0024lib(fixStoreItemId);
-				if (fixedStoreItem != null && fixedStore._0024Kib(fixedStoreItem, 1, out _2))
+				FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024fvD((int)configDataFixedStoreItemInfo.StoreID);
+				FixedStoreItem fixedStoreItem = fixedStore?._0024rIb(fixStoreItemId);
+				if (fixedStoreItem != null && fixedStore._0024QIb(fixedStoreItem, 1, out p4))
 				{
 					flag = true;
 				}
-				if (fixedStoreItem != null && projectUPlayerContext.GamePlayer._0024ywd(fixedStore, fixedStoreItem, 1, out _2))
+				if (fixedStoreItem != null && projectUPlayerContext.GamePlayer._0024aXd(fixedStore, fixedStoreItem, 1, out p4))
 				{
 					flag2 = true;
 				}
 			}
 		}
-		projectUPlayerContext.GamePlayer._0024LzD(_1, out _2);
+		projectUPlayerContext.GamePlayer._0024Nae(p2, out p4);
 		if (flag2 | flag)
 		{
-			_1 = fixStoreItemId;
-			_1 = true;
+			p2 = fixStoreItemId;
+			p3 = true;
 		}
 		else if (configDataGiftStoreItemInfo != null)
 		{
-			_1 = levelGiftId;
-			_1 = false;
+			p2 = levelGiftId;
+			p3 = false;
 		}
 	}
 }

@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CampDiaryShowRewardUITask(string _1) : UITask(typeof(CampDiaryShowRewardUITask).Name)
+public class CampDiaryShowRewardUITask(string p1) : UITask(typeof(CampDiaryShowRewardUITask).Name)
 {
 	private CampDiaryShowRewardUIController m_mainCtrl;
 
@@ -38,8 +38,8 @@ public class CampDiaryShowRewardUITask(string _1) : UITask(typeof(CampDiaryShowR
 
 	public static CampDiaryShowRewardUITask StartUITask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CampDiaryShowRewardUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is CampDiaryShowRewardUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(CampDiaryShowRewardUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is CampDiaryShowRewardUITask result))
 		{
 			Debug.LogError("start CampDiaryShowRewardUITask error! ");
 			return null;
@@ -47,11 +47,11 @@ public class CampDiaryShowRewardUITask(string _1) : UITask(typeof(CampDiaryShowR
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
+		InitFromIntent(p1);
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -64,17 +64,17 @@ public class CampDiaryShowRewardUITask(string _1) : UITask(typeof(CampDiaryShowR
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
+		InitFromIntent(p1);
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -94,12 +94,12 @@ public class CampDiaryShowRewardUITask(string _1) : UITask(typeof(CampDiaryShowR
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		m_assets.Clear();
-		int num = m_playerContext.GamePlayer._0024ulD();
-		ConfigDataPlayerCampLevelInfo configDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerCampLevelInfo(num);
+		int p = m_playerContext.GamePlayer._0024wmD();
+		ConfigDataPlayerCampLevelInfo configDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerCampLevelInfo(p);
 		if (configDataPlayerCampLevelInfo != null)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataPlayerCampLevelInfo.Reward, out var );
-			UIUtility.CollectItemsSprite(, m_assets);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataPlayerCampLevelInfo.Reward, out var p2);
+			UIUtility.CollectItemsSprite(p2, m_assets);
 		}
 		m_assets.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/WorldImage_ABS/Pattern_EmptyHero.png@Pattern_EmptyHero");
 		return m_assets;
@@ -125,7 +125,7 @@ public class CampDiaryShowRewardUITask(string _1) : UITask(typeof(CampDiaryShowR
 		m_mainCtrl = m_uiCtrlArray[0] as CampDiaryShowRewardUIController;
 		if (m_mainCtrl != null)
 		{
-			m_mainCtrl.SetButtonClickListener("m_blackBGButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_blackBGButton", (UIControllerBase p1) =>
 			{
 				CloseTask();
 			});
@@ -139,7 +139,7 @@ public class CampDiaryShowRewardUITask(string _1) : UITask(typeof(CampDiaryShowR
 
 	private void CloseTask()
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 		});
@@ -149,14 +149,14 @@ public class CampDiaryShowRewardUITask(string _1) : UITask(typeof(CampDiaryShowR
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView();
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		_ = _1 is UIIntentReturnable;
+		_ = p1 is UIIntentReturnable;
 	}
 
 	protected override void PostUpdateView()

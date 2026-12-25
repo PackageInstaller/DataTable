@@ -39,9 +39,9 @@ public class GuildBattleGetSelfDefFormationInfoNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	private void OnGetInfoAck(int _1)
+	private void OnGetInfoAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 }

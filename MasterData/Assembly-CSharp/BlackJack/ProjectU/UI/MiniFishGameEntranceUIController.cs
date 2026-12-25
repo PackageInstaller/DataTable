@@ -63,14 +63,14 @@ public class MiniFishGameEntranceUIController : UIControllerBase
 		m_scoreTextAnchorPos = m_scoreText.GetComponent<RectTransform>().anchoredPosition;
 	}
 
-	public UIProcess CreateProcess(string _1)
+	public UIProcess CreateProcess(string p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_uiStateCtrl, _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_uiStateCtrl, p1));
 	}
 
-	public UIProcess CreateOpenProcess(int _1)
+	public UIProcess CreateOpenProcess(int p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_uiStateCtrl, "Show", false, true), new UIPlayingEffectInfo(m_uiStateSwitchCtrl, (_1 == 0) ? "Start" : "List", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_uiStateCtrl, "Show", p3: false, p4: true), new UIPlayingEffectInfo(m_uiStateSwitchCtrl, (p1 == 0) ? "Start" : "List", p3: false, p4: true));
 	}
 
 	public UIProcess CreateListProcess()
@@ -97,9 +97,9 @@ public class MiniFishGameEntranceUIController : UIControllerBase
 
 	public void StartPopMsg()
 	{
-		m_scoreStateCtrl.SetActiveSafely(_1: false);
+		m_scoreStateCtrl.SetActiveSafely(p2: false);
 		CancelInvoke("ShowPopMsg");
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024xwd())
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024zxd())
 		{
 			InvokeRepeating("ShowPopMsg", 0f, 6f);
 		}
@@ -111,15 +111,15 @@ public class MiniFishGameEntranceUIController : UIControllerBase
 		{
 			return;
 		}
-		if (projectUPlayerContext.GamePlayer._0024xwd())
+		if (projectUPlayerContext.GamePlayer._0024zxd())
 		{
-			FishScoreInfo fishScoreInfo = projectUPlayerContext.GamePlayer._0024Xwd();
-			m_scoreText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FishGamePopMsg), fishScoreInfo.Name, fishScoreInfo.Score);
+			FishScoreInfo fishScoreInfo = projectUPlayerContext.GamePlayer._0024Zxd();
+			m_scoreText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_FishGamePopMsg), fishScoreInfo.Name, fishScoreInfo.Score);
 			m_scoreText.rectTransform.anchoredPosition = m_scoreTextAnchorPos;
-			m_scoreStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, (bool flag) =>
+			m_scoreStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 			{
 				float width = m_scoreText.transform.parent.GetComponent<RectTransform>().rect.width;
-				if (flag && m_scoreText.preferredWidth > width)
+				if (p1 && m_scoreText.preferredWidth > width)
 				{
 					m_scoreText.rectTransform.DOAnchorPosX(m_scoreTextAnchorPos.x + width - m_scoreText.preferredWidth, 3f);
 				}
@@ -127,15 +127,15 @@ public class MiniFishGameEntranceUIController : UIControllerBase
 		}
 		else
 		{
-			m_scoreStateCtrl.SetActiveSafely(_1: false);
+			m_scoreStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnLevenBtnClick(int _1)
+	private void OnLevenBtnClick(int p1)
 	{
 		if (EventOnLevelBtnClick != null)
 		{
-			EventOnLevelBtnClick(_1);
+			EventOnLevelBtnClick(p1);
 		}
 	}
 }

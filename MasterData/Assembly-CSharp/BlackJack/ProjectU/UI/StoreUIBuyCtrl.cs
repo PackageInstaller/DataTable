@@ -64,7 +64,7 @@ public class StoreUIBuyCtrl : UIControllerBase
 		base.Clear();
 	}
 
-	private void OnBuy(UIControllerBase _1)
+	private void OnBuy(UIControllerBase p1)
 	{
 		bool flag = true;
 		if (OnBuyConfirm != null)
@@ -73,11 +73,11 @@ public class StoreUIBuyCtrl : UIControllerBase
 		}
 		if (flag)
 		{
-			OnClose(_1);
+			OnClose(p1);
 		}
 	}
 
-	private void OnClose(UIControllerBase _1)
+	private void OnClose(UIControllerBase p1)
 	{
 		m_commonUIState.SetToUIStateExtra("Close");
 		if (m_onCloseCallbackAction != null)
@@ -86,14 +86,14 @@ public class StoreUIBuyCtrl : UIControllerBase
 		}
 	}
 
-	public void ShowStoreItem(FixedStoreItem _1)
+	public void ShowStoreItem(FixedStoreItem p1)
 	{
 		m_commonUIState.SetToUIStateExtra("Show");
-		m_storeItemId = _1._0024mHb();
-		mItemInfo = _1._0024MHb();
-		DateTime dateTime = PlayerContext.GamePlayer._0024NTd();
-		m_valueTxt.text = _1._0024NHb(dateTime).ToString();
-		string text = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)_1._0024nHb());
+		m_storeItemId = p1._0024sib();
+		mItemInfo = p1._0024Sib();
+		DateTime p2 = PlayerContext.GamePlayer._0024PUd();
+		m_valueTxt.text = p1._0024Tib(p2).ToString();
+		string text = BagItemHelper._0024SmB(ItemType.ItemType_Currency, (int)p1._0024tib());
 		if (!string.IsNullOrEmpty(text))
 		{
 			m_currencyicon.sprite = AssetUtility.GetSprite(text);
@@ -106,14 +106,14 @@ public class StoreUIBuyCtrl : UIControllerBase
 		}
 	}
 
-	public void ShowRandomStoreItem(RandomStoreItem _1, int _1)
+	public void ShowRandomStoreItem(RandomStoreItem p1, int p2)
 	{
 		m_commonUIState.SetToUIStateExtra("Show");
-		m_storeItemId = _1;
-		mItemInfo = _1._0024ykb();
-		PlayerContext.GamePlayer._0024NTd();
-		m_valueTxt.text = _1._0024Xkb().ToString();
-		string text = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)_1._0024xkb());
+		m_storeItemId = p2;
+		mItemInfo = p1._0024elb();
+		PlayerContext.GamePlayer._0024PUd();
+		m_valueTxt.text = p1._0024Dlb().ToString();
+		string text = BagItemHelper._0024SmB(ItemType.ItemType_Currency, (int)p1._0024dlb());
 		if (!string.IsNullOrEmpty(text))
 		{
 			m_currencyicon.sprite = AssetUtility.GetSprite(text);

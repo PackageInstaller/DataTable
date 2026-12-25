@@ -88,14 +88,14 @@ public sealed class ProBotGameBattleDisplayInfo : IMessage<ProBotGameBattleDispl
 	}
 
 	[DebuggerNonUserCode]
-	public ProBotGameBattleDisplayInfo(ProBotGameBattleDisplayInfo _1)
+	public ProBotGameBattleDisplayInfo(ProBotGameBattleDisplayInfo p1)
 		: this()
 	{
-		CharInfos_ = _1.CharInfos_.Clone();
-		TotalDamage_ = _1.TotalDamage_;
-		TotalBeDamaged_ = _1.TotalBeDamaged_;
-		TotalHeal_ = _1.TotalHeal_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharInfos_ = p1.CharInfos_.Clone();
+		TotalDamage_ = p1.TotalDamage_;
+		TotalBeDamaged_ = p1.TotalBeDamaged_;
+		TotalHeal_ = p1.TotalHeal_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProBotGameBattleDisplayInfo : IMessage<ProBotGameBattleDispl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBotGameBattleDisplayInfo);
+		return Equals(p1 as ProBotGameBattleDisplayInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBotGameBattleDisplayInfo _1)
+	public bool Equals(ProBotGameBattleDisplayInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!CharInfos_.Equals(_1.CharInfos_))
+		if (!CharInfos_.Equals(p1.CharInfos_))
 		{
 			return false;
 		}
-		if (TotalDamage != _1.TotalDamage)
+		if (TotalDamage != p1.TotalDamage)
 		{
 			return false;
 		}
-		if (TotalBeDamaged != _1.TotalBeDamaged)
+		if (TotalBeDamaged != p1.TotalBeDamaged)
 		{
 			return false;
 		}
-		if (TotalHeal != _1.TotalHeal)
+		if (TotalHeal != p1.TotalHeal)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProBotGameBattleDisplayInfo : IMessage<ProBotGameBattleDispl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		CharInfos_.WriteTo(_1, _repeated_CharInfos_codec);
+		CharInfos_.WriteTo(p1, _repeated_CharInfos_codec);
 		if (TotalDamage != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TotalDamage);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TotalDamage);
 		}
 		if (TotalBeDamaged != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TotalBeDamaged);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TotalBeDamaged);
 		}
 		if (TotalHeal != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TotalHeal);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TotalHeal);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class ProBotGameBattleDisplayInfo : IMessage<ProBotGameBattleDispl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBotGameBattleDisplayInfo _1)
+	public void MergeFrom(ProBotGameBattleDisplayInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			CharInfos_.Add(_1.CharInfos_);
-			if (_1.TotalDamage != 0)
+			CharInfos_.Add(p1.CharInfos_);
+			if (p1.TotalDamage != 0)
 			{
-				TotalDamage = _1.TotalDamage;
+				TotalDamage = p1.TotalDamage;
 			}
-			if (_1.TotalBeDamaged != 0)
+			if (p1.TotalBeDamaged != 0)
 			{
-				TotalBeDamaged = _1.TotalBeDamaged;
+				TotalBeDamaged = p1.TotalBeDamaged;
 			}
-			if (_1.TotalHeal != 0)
+			if (p1.TotalHeal != 0)
 			{
-				TotalHeal = _1.TotalHeal;
+				TotalHeal = p1.TotalHeal;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				CharInfos_.AddEntriesFrom(_1, _repeated_CharInfos_codec);
+				CharInfos_.AddEntriesFrom(p1, _repeated_CharInfos_codec);
 				break;
 			case 16u:
-				TotalDamage = _1.ReadInt32();
+				TotalDamage = p1.ReadInt32();
 				break;
 			case 24u:
-				TotalBeDamaged = _1.ReadInt32();
+				TotalBeDamaged = p1.ReadInt32();
 				break;
 			case 32u:
-				TotalHeal = _1.ReadInt32();
+				TotalHeal = p1.ReadInt32();
 				break;
 			}
 		}

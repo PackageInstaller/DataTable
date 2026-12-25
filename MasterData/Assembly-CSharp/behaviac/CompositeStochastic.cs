@@ -9,47 +9,47 @@ public abstract class CompositeStochastic : BehaviorNode
 	{
 		protected List<int> m_set = new List<int>();
 
-		public static float _0024Je(IMethod _1, Agent _1)
+		public static float _0024Je(IMethod p1, Agent p2)
 		{
 			float num = 0f;
-			if (_1 != null)
+			if (p1 != null)
 			{
-				return ((CInstanceMember<float>)_1)._0024Tyc(_1);
+				return ((CInstanceMember<float>)p1)._0024Ozc(p2);
 			}
 			return _0024a._0024A._0024uc()._0024Uc();
 		}
 
-		public override void _0024TYc(BehaviorTask _1)
+		public override void _0024OZc(BehaviorTask p1)
 		{
-			base._0024TYc(_1);
-			((CompositeStochasticTask)_1).m_set = m_set;
+			base._0024OZc(p1);
+			((CompositeStochasticTask)p1).m_set = m_set;
 		}
 
-		public override void _0024uYc(ISerializableNode _1)
+		public override void _0024pZc(ISerializableNode p1)
 		{
-			base._0024uYc(_1);
-			CSerializationID cSerializationID = new CSerializationID("set");
-			_1._0024gYc(cSerializationID, m_set);
+			base._0024pZc(p1);
+			CSerializationID p2 = new CSerializationID("set");
+			p1._0024bZc(p2, m_set);
 		}
 
-		public override void _0024UYc(ISerializableNode _1)
+		public override void _0024PZc(ISerializableNode p1)
 		{
-			base._0024UYc(_1);
+			base._0024PZc(p1);
 		}
 
-		protected override bool _0024YYc(Agent _1)
+		protected override bool _0024TZc(Agent p1)
 		{
-			_0024ke(_1);
+			_0024ke(p1);
 			m_activeChildIndex = 0;
 			return true;
 		}
 
-		protected override void _0024zYc(Agent _1, EBTStatus _1)
+		protected override void _0024uZc(Agent p1, EBTStatus p2)
 		{
-			base._0024zYc(_1, _1);
+			base._0024uZc(p1, p2);
 		}
 
-		private void _0024ke(Agent _1)
+		private void _0024ke(Agent p1)
 		{
 			CompositeStochastic compositeStochastic = (CompositeStochastic)_0024rD();
 			int count = m_children.Count;
@@ -63,8 +63,8 @@ public abstract class CompositeStochastic : BehaviorNode
 			}
 			for (int j = 0; j < count; j++)
 			{
-				int num = (int)((float)count * _0024Je(compositeStochastic?.m_method, _1));
-				int num2 = (int)((float)count * _0024Je(compositeStochastic?.m_method, _1));
+				int num = (int)((float)count * _0024Je(compositeStochastic?.m_method, p1));
+				int num2 = (int)((float)count * _0024Je(compositeStochastic?.m_method, p1));
 				if (num != num2)
 				{
 					int value = m_set.get_Item(num);
@@ -77,12 +77,12 @@ public abstract class CompositeStochastic : BehaviorNode
 
 	protected IMethod m_method;
 
-	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
+	protected override void _0024gZc(int p1, string p2, List<property_t> p3)
 	{
-		base._0024lYc(_1, _1, _1);
-		for (int i = 0; i < _1.Count; i++)
+		base._0024gZc(p1, p2, p3);
+		for (int i = 0; i < p3.Count; i++)
 		{
-			property_t property_t2 = _1.get_Item(i);
+			property_t property_t2 = p3.get_Item(i);
 			if (property_t2.name == "RandomGenerator")
 			{
 				m_method = AgentMeta._0024wB(property_t2.value);
@@ -90,17 +90,17 @@ public abstract class CompositeStochastic : BehaviorNode
 		}
 	}
 
-	public bool _0024je(Agent _1)
+	public bool _0024je(Agent p1)
 	{
-		return _0024eD(_1);
+		return _0024eD(p1);
 	}
 
-	public override bool _0024NYc(Agent _1, BehaviorTask _1)
+	public override bool _0024IZc(Agent p1, BehaviorTask p2)
 	{
-		if (!(_1._0024rD() is CompositeStochastic))
+		if (!(p2._0024rD() is CompositeStochastic))
 		{
 			return false;
 		}
-		return base._0024NYc(_1, _1);
+		return base._0024IZc(p1, p2);
 	}
 }

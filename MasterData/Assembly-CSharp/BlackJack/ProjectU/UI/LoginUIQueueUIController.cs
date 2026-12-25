@@ -45,28 +45,28 @@ public class LoginUIQueueUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		SetButtonClickListener("m_cancelBtn", OnCancelButtonClick);
 		SetButtonClickListener("m_serverBtn", OnServerButtonClick);
-		Singleton<EventManager>.Instance._0024qNb(EventID.LOGIN_QUEUE_CANCEL_SUCCESS, OnCancelQueue);
-		Singleton<EventManager>.Instance._0024qNb(EventID.LOGIN_QUEUE_QUERY_WAITING, OnWaitQueue);
-		Singleton<EventManager>.Instance._0024qNb(EventID.LOGIN_QUEUE_RETURN_SELECTSERVER, OnReturnSelectServer);
+		Singleton<EventManager>.Instance._0024wob(EventID.LOGIN_QUEUE_CANCEL_SUCCESS, OnCancelQueue);
+		Singleton<EventManager>.Instance._0024wob(EventID.LOGIN_QUEUE_QUERY_WAITING, OnWaitQueue);
+		Singleton<EventManager>.Instance._0024wob(EventID.LOGIN_QUEUE_RETURN_SELECTSERVER, OnReturnSelectServer);
 	}
 
 	public override void Clear()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.LOGIN_QUEUE_CANCEL_SUCCESS, OnCancelQueue);
-		Singleton<EventManager>.Instance._0024SNb(EventID.LOGIN_QUEUE_QUERY_WAITING, OnWaitQueue);
-		Singleton<EventManager>.Instance._0024SNb(EventID.LOGIN_QUEUE_RETURN_SELECTSERVER, OnReturnSelectServer);
+		Singleton<EventManager>.Instance._0024Yob(EventID.LOGIN_QUEUE_CANCEL_SUCCESS, OnCancelQueue);
+		Singleton<EventManager>.Instance._0024Yob(EventID.LOGIN_QUEUE_QUERY_WAITING, OnWaitQueue);
+		Singleton<EventManager>.Instance._0024Yob(EventID.LOGIN_QUEUE_RETURN_SELECTSERVER, OnReturnSelectServer);
 		base.Clear();
 	}
 
 	public void OnCancelQueue()
 	{
-		Show(_1: false);
+		Show(p1: false);
 		meState = E_QUEUE_STATE.E_INIT;
 	}
 
 	public void OnOpenServerList()
 	{
-		Show(_1: false);
+		Show(p1: false);
 		meState = E_QUEUE_STATE.E_SELECTSERVER;
 	}
 
@@ -76,7 +76,7 @@ public class LoginUIQueueUIController : UIControllerBase
 		{
 			if (!gameObject.activeInHierarchy)
 			{
-				Show(_1: true);
+				Show(p1: true);
 				Refresh();
 			}
 			meState = E_QUEUE_STATE.E_WAITQUEUE;
@@ -90,11 +90,11 @@ public class LoginUIQueueUIController : UIControllerBase
 	public void OnReturnSelectServer()
 	{
 		meState = E_QUEUE_STATE.E_WAITQUEUE;
-		Show(_1: true);
+		Show(p1: true);
 		Refresh();
 	}
 
-	private void OnCancelButtonClick(UIControllerBase _1)
+	private void OnCancelButtonClick(UIControllerBase p1)
 	{
 		if (m_actionOnCancelBtnClicked != null)
 		{
@@ -103,7 +103,7 @@ public class LoginUIQueueUIController : UIControllerBase
 		}
 	}
 
-	private void OnServerButtonClick(UIControllerBase _1)
+	private void OnServerButtonClick(UIControllerBase p1)
 	{
 		if (m_actionOnServerBtnClicked != null)
 		{
@@ -112,16 +112,16 @@ public class LoginUIQueueUIController : UIControllerBase
 		}
 	}
 
-	public void Show(bool _1)
+	public void Show(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
 	public void Refresh()
 	{
-		m_serverText.text = LoginQueueTask._0024ovb()._0024Qvb().ToString();
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnitMinute);
-		m_timeText.text = LoginQueueTask._0024ovb()._0024qvb() + text;
-		m_playerNumText.text = LoginQueueTask._0024ovb()._0024Pvb().ToString();
+		m_serverText.text = LoginQueueTask._0024VVb()._0024yVb().ToString();
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnitMinute);
+		m_timeText.text = LoginQueueTask._0024VVb()._0024XVb() + text;
+		m_playerNumText.text = LoginQueueTask._0024VVb()._0024xVb().ToString();
 	}
 }

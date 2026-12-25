@@ -14,39 +14,39 @@ public class CommonActorCompStargazing : CommonActorCompBase, ICommonActorCompSt
 	protected ActorCompStargazingPropertiesProvider m_compStargazingPropertiesProvider;
 
 	[CompilerGenerated]
-	private Action<int> _0024dJ;
-
-	[CompilerGenerated]
 	private Action<int> _0024DJ;
 
 	[CompilerGenerated]
 	private Action<int> _0024eJ;
+
+	[CompilerGenerated]
+	private Action<int> _0024EJ;
 
 	public event Action<int> EventOnStargazingStepLevel
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action<int> action = _0024dJ;
+			Action<int> action = _0024DJ;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024dJ, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024DJ, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int> action = _0024dJ;
+			Action<int> action = _0024DJ;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024dJ, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024DJ, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -57,26 +57,26 @@ public class CommonActorCompStargazing : CommonActorCompBase, ICommonActorCompSt
 		[CompilerGenerated]
 		add
 		{
-			Action<int> action = _0024DJ;
+			Action<int> action = _0024eJ;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024DJ, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024eJ, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int> action = _0024DJ;
+			Action<int> action = _0024eJ;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024DJ, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024eJ, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -87,94 +87,94 @@ public class CommonActorCompStargazing : CommonActorCompBase, ICommonActorCompSt
 		[CompilerGenerated]
 		add
 		{
-			Action<int> action = _0024eJ;
+			Action<int> action = _0024EJ;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024eJ, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024EJ, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int> action = _0024eJ;
+			Action<int> action = _0024EJ;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024eJ, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024EJ, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	public CommonActorCompStargazing(ICommonActorCompOwner _1, ICommonActorStargazingDataContainer _1)
-		: base(_1)
+	public CommonActorCompStargazing(ICommonActorCompOwner p1, ICommonActorStargazingDataContainer p2)
+		: base(p1)
 	{
-		m_dc = _1;
-		m_compStargazingPropertiesProvider = new ActorCompStargazingPropertiesProvider(_1, m_dc._0024wRC(), _0024FNC(), _0024GNC());
+		m_dc = p2;
+		m_compStargazingPropertiesProvider = new ActorCompStargazingPropertiesProvider(p1, m_dc._0024USC(), _0024eOC(), _0024fOC());
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		base._0024dnC();
+		base._0024BoC();
 		if (m_compStargazingPropertiesProvider != null)
 		{
-			m_compStargazingPropertiesProvider._0024dnC();
-			m_owner._0024QGd()._0024VoC(m_compStargazingPropertiesProvider);
-			m_owner._0024hfC()._0024VoC(m_compStargazingPropertiesProvider);
+			m_compStargazingPropertiesProvider._0024BoC();
+			m_owner._0024SHd()._0024upC(m_compStargazingPropertiesProvider);
+			m_owner._0024CgC()._0024upC(m_compStargazingPropertiesProvider);
 		}
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		m_owner._0024rGd()._0024CNC(this);
+		m_owner._0024tHd()._0024bOC(this);
 		return true;
 	}
 
-	public IEnumerable<CharacterStargazingStepInfo> _0024DNC()
+	public IEnumerable<CharacterStargazingStepInfo> _0024cOC()
 	{
-		return m_dc._0024wRC();
+		return m_dc._0024USC();
 	}
 
-	public CharacterStargazingStepInfo _0024eNC(int _1)
+	public CharacterStargazingStepInfo _0024COC(int p1)
 	{
-		return m_dc._0024wRC().FirstOrDefault((CharacterStargazingStepInfo characterStargazingStepInfo) => characterStargazingStepInfo.StepId == _1);
+		return m_dc._0024USC().FirstOrDefault((CharacterStargazingStepInfo characterStargazingStepInfo) => characterStargazingStepInfo.StepId == p1);
 	}
 
-	public IEnumerable<CharacterStargazingStepInfo> _0024ENC()
+	public IEnumerable<CharacterStargazingStepInfo> _0024dOC()
 	{
-		return m_dc._0024WRC();
+		return m_dc._0024vSC();
 	}
 
-	public CharacterStargazingStepInfo _0024fNC(int _1)
+	public CharacterStargazingStepInfo _0024DOC(int p1)
 	{
-		return _0024ENC().FirstOrDefault((CharacterStargazingStepInfo characterStargazingStepInfo) => characterStargazingStepInfo.StepId == _1);
+		return _0024dOC().FirstOrDefault((CharacterStargazingStepInfo characterStargazingStepInfo) => characterStargazingStepInfo.StepId == p1);
 	}
 
-	public CharacterStargazingStepInfo _0024FNC()
+	public CharacterStargazingStepInfo _0024eOC()
 	{
-		return _0024ENC().FirstOrDefault((CharacterStargazingStepInfo characterStargazingStepInfo) => characterStargazingStepInfo.StepId == _0024gNC());
+		return _0024dOC().FirstOrDefault((CharacterStargazingStepInfo p1) => p1.StepId == _0024EOC());
 	}
 
-	public int _0024gNC()
+	public int _0024EOC()
 	{
-		return m_dc._0024xRC();
+		return m_dc._0024VSC();
 	}
 
-	public int _0024GNC()
+	public int _0024fOC()
 	{
 		int num = 0;
-		foreach (CharacterStargazingStepInfo item in _0024ENC())
+		foreach (CharacterStargazingStepInfo item in _0024dOC())
 		{
 			if (item.Level > 0)
 			{
@@ -184,64 +184,64 @@ public class CommonActorCompStargazing : CommonActorCompBase, ICommonActorCompSt
 		return num;
 	}
 
-	public void _0024hNC(int _1)
+	public void _0024FOC(int p1)
 	{
-		m_compStargazingPropertiesProvider._0024XV();
-		if (_0024dJ != null)
-		{
-			_0024dJ(_1);
-		}
-	}
-
-	public void _0024HNC(int _1, int _1)
-	{
-		int num = _0024GNC();
-		m_compStargazingPropertiesProvider._0024yV(num);
+		m_compStargazingPropertiesProvider._0024zV();
 		if (_0024DJ != null)
 		{
-			_0024DJ(_1);
+			_0024DJ(p1);
 		}
 	}
 
-	public void _0024iNC(int _1)
+	public void _0024gOC(int p1, int p2)
 	{
-		CharacterStargazingStepInfo characterStargazingStepInfo = _0024FNC();
-		m_compStargazingPropertiesProvider._0024YV(characterStargazingStepInfo);
+		int p3 = _0024fOC();
+		m_compStargazingPropertiesProvider._0024ZV(p3);
 		if (_0024eJ != null)
 		{
-			_0024eJ(_1);
+			_0024eJ(p1);
 		}
 	}
 
-	public void _0024INC(Action<int> _1)
+	public void _0024GOC(int p1)
 	{
-		EventOnStargazingStepLevel += _1;
+		CharacterStargazingStepInfo p2 = _0024eOC();
+		m_compStargazingPropertiesProvider._0024aw(p2);
+		if (_0024EJ != null)
+		{
+			_0024EJ(p1);
+		}
 	}
 
-	public void _0024jNC(Action<int> _1)
+	public void _0024hOC(Action<int> p1)
 	{
-		EventOnBigStarStepLevelChange += _1;
+		EventOnStargazingStepLevel += p1;
 	}
 
-	public void _0024JNC(Action<int> _1)
+	public void _0024HOC(Action<int> p1)
 	{
-		EventOnSelectBigStarStepIdChange += _1;
+		EventOnBigStarStepLevelChange += p1;
 	}
 
-	public override void _0024LnC()
+	public void _0024iOC(Action<int> p1)
 	{
-		base._0024LnC();
-		m_compStargazingPropertiesProvider._0024LnC();
+		EventOnSelectBigStarStepIdChange += p1;
 	}
 
-	public BufSrcType _0024KnC()
+	public override void _0024koC()
+	{
+		base._0024koC();
+		m_compStargazingPropertiesProvider._0024koC();
+	}
+
+	public BufSrcType _0024joC()
 	{
 		return BufSrcType.Stargazing;
 	}
 
-	public IEnumerable<int> _0024lnC()
+	public IEnumerable<int> _0024JoC()
 	{
-		CharacterStargazingStepInfo characterStargazingStepInfo = _0024FNC();
+		CharacterStargazingStepInfo characterStargazingStepInfo = _0024eOC();
 		if (characterStargazingStepInfo == null || characterStargazingStepInfo.Level <= 0)
 		{
 			yield break;

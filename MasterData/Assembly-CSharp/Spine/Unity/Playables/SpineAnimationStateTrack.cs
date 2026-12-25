@@ -11,9 +11,9 @@ public class SpineAnimationStateTrack : TrackAsset
 {
 	public int trackIndex;
 
-	public override Playable CreateTrackMixer(PlayableGraph _1, GameObject _1, int _1)
+	public override Playable CreateTrackMixer(PlayableGraph p1, GameObject p2, int p3)
 	{
-		ScriptPlayable<SpineAnimationStateMixerBehaviour> scriptPlayable = ScriptPlayable<SpineAnimationStateMixerBehaviour>.Create(_1, _1);
+		ScriptPlayable<SpineAnimationStateMixerBehaviour> scriptPlayable = ScriptPlayable<SpineAnimationStateMixerBehaviour>.Create(p1, p3);
 		scriptPlayable.GetBehaviour().trackIndex = trackIndex;
 		return scriptPlayable;
 	}

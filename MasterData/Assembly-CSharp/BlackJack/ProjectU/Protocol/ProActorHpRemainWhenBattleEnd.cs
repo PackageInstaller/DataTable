@@ -129,16 +129,16 @@ public sealed class ProActorHpRemainWhenBattleEnd : IMessage<ProActorHpRemainWhe
 	}
 
 	[DebuggerNonUserCode]
-	public ProActorHpRemainWhenBattleEnd(ProActorHpRemainWhenBattleEnd _1)
+	public ProActorHpRemainWhenBattleEnd(ProActorHpRemainWhenBattleEnd p1)
 		: this()
 	{
-		ActorId_ = _1.ActorId_;
-		CharId_ = _1.CharId_;
-		HpRemainPercent_ = _1.HpRemainPercent_;
-		SourceType_ = _1.SourceType_;
-		BattleTeamType_ = _1.BattleTeamType_;
-		HpRemainValue_ = _1.HpRemainValue_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ActorId_ = p1.ActorId_;
+		CharId_ = p1.CharId_;
+		HpRemainPercent_ = p1.HpRemainPercent_;
+		SourceType_ = p1.SourceType_;
+		BattleTeamType_ = p1.BattleTeamType_;
+		HpRemainValue_ = p1.HpRemainValue_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ProActorHpRemainWhenBattleEnd : IMessage<ProActorHpRemainWhe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProActorHpRemainWhenBattleEnd);
+		return Equals(p1 as ProActorHpRemainWhenBattleEnd);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProActorHpRemainWhenBattleEnd _1)
+	public bool Equals(ProActorHpRemainWhenBattleEnd p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ActorId != _1.ActorId)
+		if (ActorId != p1.ActorId)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (HpRemainPercent != _1.HpRemainPercent)
+		if (HpRemainPercent != p1.HpRemainPercent)
 		{
 			return false;
 		}
-		if (SourceType != _1.SourceType)
+		if (SourceType != p1.SourceType)
 		{
 			return false;
 		}
-		if (BattleTeamType != _1.BattleTeamType)
+		if (BattleTeamType != p1.BattleTeamType)
 		{
 			return false;
 		}
-		if (HpRemainValue != _1.HpRemainValue)
+		if (HpRemainValue != p1.HpRemainValue)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ProActorHpRemainWhenBattleEnd : IMessage<ProActorHpRemainWhe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ActorId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ActorId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ActorId);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CharId);
 		}
 		if (HpRemainPercent != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(HpRemainPercent);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(HpRemainPercent);
 		}
 		if (SourceType != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SourceType);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SourceType);
 		}
 		if (BattleTeamType != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(BattleTeamType);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(BattleTeamType);
 		}
 		if (HpRemainValue != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(HpRemainValue);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(HpRemainValue);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ProActorHpRemainWhenBattleEnd : IMessage<ProActorHpRemainWhe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProActorHpRemainWhenBattleEnd _1)
+	public void MergeFrom(ProActorHpRemainWhenBattleEnd p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ActorId != 0)
+			if (p1.ActorId != 0)
 			{
-				ActorId = _1.ActorId;
+				ActorId = p1.ActorId;
 			}
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.HpRemainPercent != 0)
+			if (p1.HpRemainPercent != 0)
 			{
-				HpRemainPercent = _1.HpRemainPercent;
+				HpRemainPercent = p1.HpRemainPercent;
 			}
-			if (_1.SourceType != 0)
+			if (p1.SourceType != 0)
 			{
-				SourceType = _1.SourceType;
+				SourceType = p1.SourceType;
 			}
-			if (_1.BattleTeamType != 0)
+			if (p1.BattleTeamType != 0)
 			{
-				BattleTeamType = _1.BattleTeamType;
+				BattleTeamType = p1.BattleTeamType;
 			}
-			if (_1.HpRemainValue != 0)
+			if (p1.HpRemainValue != 0)
 			{
-				HpRemainValue = _1.HpRemainValue;
+				HpRemainValue = p1.HpRemainValue;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ActorId = _1.ReadInt32();
+				ActorId = p1.ReadInt32();
 				break;
 			case 16u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 24u:
-				HpRemainPercent = _1.ReadInt32();
+				HpRemainPercent = p1.ReadInt32();
 				break;
 			case 32u:
-				SourceType = _1.ReadInt32();
+				SourceType = p1.ReadInt32();
 				break;
 			case 40u:
-				BattleTeamType = _1.ReadInt32();
+				BattleTeamType = p1.ReadInt32();
 				break;
 			case 48u:
-				HpRemainValue = _1.ReadInt32();
+				HpRemainValue = p1.ReadInt32();
 				break;
 			}
 		}

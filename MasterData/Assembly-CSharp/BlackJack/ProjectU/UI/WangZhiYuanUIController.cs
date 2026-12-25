@@ -187,31 +187,31 @@ public class WangZhiYuanUIController : UIControllerBase
 		m_progressOffset = m_progressBarContainer.rect.width - m_fillImg.rectTransform.rect.width;
 	}
 
-	public void ShowUI(ConfigDataAbyssReappearContent _1, AbyssReappearLevelInfo _1, bool _1 = true)
+	public void ShowUI(ConfigDataAbyssReappearContent p1, AbyssReappearLevelInfo p2, bool p3 = true)
 	{
-		if (_1 != null && _1 != null)
+		if (p1 != null && p2 != null)
 		{
-			m_abyssReappearConf = _1;
-			m_currLevelInfo = _1;
+			m_abyssReappearConf = p1;
+			m_currLevelInfo = p2;
 			m_abyssReappearLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(m_currLevelInfo.LevelId);
 			UpdateLeftPanel();
 			UpdateRightPanel();
 			UpdateBottomPanel();
 			UpdatePeiZhuangBtn();
-			if (_1)
+			if (p3)
 			{
 				m_mainState.SetToUIStateExtra("Show");
 			}
 		}
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -228,7 +228,7 @@ public class WangZhiYuanUIController : UIControllerBase
 		{
 			if (item.gameObject.activeSelf)
 			{
-				item.SetSelect(_1: false);
+				item.SetSelect(p1: false);
 			}
 		}
 	}
@@ -274,7 +274,7 @@ public class WangZhiYuanUIController : UIControllerBase
 			for (int i = num2; i < m_skillBtns.Count; i++)
 			{
 				UpdateSkillIcon(m_skillBtns.get_Item(i).Item1, 0, SkillTypeEnum.PassiveSkill);
-				m_skillBtns.get_Item(i).Item2.SetActiveSafely(_1: false);
+				m_skillBtns.get_Item(i).Item2.SetActiveSafely(p2: false);
 				m_skills.Add(new UTuple<int, SkillTypeEnum>(0, SkillTypeEnum.PassiveSkill));
 			}
 		}
@@ -283,31 +283,31 @@ public class WangZhiYuanUIController : UIControllerBase
 		{
 			WangZhiYuanUpHeroItemCtrl itemCtrl = m_upHeroItemPool.Allocate();
 			itemCtrl.FillInfo(upCharacterInfoId);
-			itemCtrl.ActionOnHeroBtnClick = (int arg) =>
+			itemCtrl.ActionOnHeroBtnClick = (int p1) =>
 			{
 				if (ActionOnUpHeroBtnClick != null)
 				{
-					ActionOnUpHeroBtnClick(arg, itemCtrl.gameObject);
+					ActionOnUpHeroBtnClick(p1, itemCtrl.gameObject);
 				}
 			};
 		}
 	}
 
-	private void UpdateSkillIcon(Button _1, int _1, SkillTypeEnum _1)
+	private void UpdateSkillIcon(Button p1, int p2, SkillTypeEnum p3)
 	{
-		if (_1 != 0)
+		if (p2 != 0)
 		{
-			_1.SetActiveSafely(_1: true);
-			Image component = _1.GetComponent<Image>();
+			p1.SetActiveSafely(p2: true);
+			Image component = p1.GetComponent<Image>();
 			if (component != null)
 			{
-				string text = SkillUIInfo._0024atb(_1, _1);
-				component.SetSpriteSafely(AssetUtility.GetSprite(text));
+				string p4 = SkillUIInfo._0024HTb(p2, p3);
+				component.SetSpriteSafely(AssetUtility.GetSprite(p4));
 			}
 		}
 		else
 		{
-			_1.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -315,12 +315,12 @@ public class WangZhiYuanUIController : UIControllerBase
 	{
 		if (m_abyssReappearLevelInfo.LevelType != AbyssReappearLevelType.AbyssReappearLevelType_Endless)
 		{
-			m_damagePanel.SetActiveSafely(_1: false);
+			m_damagePanel.SetActiveSafely(p2: false);
 			return;
 		}
-		m_damagePanel.SetActiveSafely(_1: true);
+		m_damagePanel.SetActiveSafely(p2: true);
 		m_maxDamageText.SetTextSafely(SoulAbyssUtility.FormatDamage(m_currLevelInfo.TopDamage));
-		int num = m_abyssReappearConf.DamageEvaluateInfoList.FindLastIndex((DamageStage damageStage) => m_currLevelInfo.TopDamage >= damageStage.DamageUpLimit);
+		int num = m_abyssReappearConf.DamageEvaluateInfoList.FindLastIndex((DamageStage p1) => m_currLevelInfo.TopDamage >= p1.DamageUpLimit);
 		if (num < 0)
 		{
 			num = 0;
@@ -334,21 +334,21 @@ public class WangZhiYuanUIController : UIControllerBase
 
 	private void QueryAndUpdateRank()
 	{
-		string key = RankingListHelper._0024Ykb(RankingListType.RankingListType_AbyssReappearDamage, m_currLevelInfo.LevelId);
-		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(key);
+		string key = RankingListHelper._0024Elb(RankingListType.RankingListType_AbyssReappearDamage, m_currLevelInfo.LevelId);
+		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024NaD(key);
 		if (rankingListInfo == null)
 		{
 			RankingListNetTask rankingListNetTask = new RankingListNetTask(RankingListType.RankingListType_AbyssReappearDamage, m_currLevelInfo.LevelId);
-			rankingListNetTask.EventOnStop += (Task task) =>
+			rankingListNetTask.EventOnStop += (Task p1) =>
 			{
-				RankingListNetTask rankingListNetTask2 = task as RankingListNetTask;
+				RankingListNetTask rankingListNetTask2 = p1 as RankingListNetTask;
 				if (rankingListNetTask2.Result != 0)
 				{
 					CommonUtility.ShowErrorCodeStringInfo(rankingListNetTask2.Result);
 				}
 				else
 				{
-					rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(key);
+					rankingListInfo = GameStaticVar.gamePlayer._0024NaD(key);
 					UpdateRank(rankingListInfo);
 				}
 			};
@@ -360,10 +360,10 @@ public class WangZhiYuanUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateRank(RankingListInfo _1)
+	private void UpdateRank(RankingListInfo p1)
 	{
-		string text = ((_1 == null || _1.CurrRank == int.MaxValue) ? StringTableId.StringTableId_NotInRank.GetString() : string.Format(StringTableId.StringTableId_ArenaRankNum.GetString(), _1.CurrRank));
-		m_rankText.SetTextSafely(text);
+		string p2 = ((p1 == null || p1.CurrRank == int.MaxValue) ? StringTableId.StringTableId_NotInRank.GetString() : string.Format(StringTableId.StringTableId_ArenaRankNum.GetString(), p1.CurrRank));
+		m_rankText.SetTextSafely(p2);
 	}
 
 	private void UpdateBottomPanel()
@@ -396,22 +396,22 @@ public class WangZhiYuanUIController : UIControllerBase
 			int evaluateValue2 = abyssReappearDamageReward.EvaluateValue;
 			float x = (float)(num6 + 1) * m_factor + m_progressOffset;
 			rewardCtrl.transform.localPosition = new Vector3(x, m_rewardBoxProto.transform.localPosition.y, m_rewardBoxProto.transform.localPosition.z);
-			WangZhiYuanRewardBoxCtrl.RewardState rewardState = WangZhiYuanRewardBoxCtrl.RewardState.Normal;
+			WangZhiYuanRewardBoxCtrl.RewardState p = WangZhiYuanRewardBoxCtrl.RewardState.Normal;
 			if (num6 <= m_currLevelInfo.ClaimedTopRewardIndex)
 			{
-				rewardState = WangZhiYuanRewardBoxCtrl.RewardState.Got;
+				p = WangZhiYuanRewardBoxCtrl.RewardState.Got;
 			}
 			else if (evaluateValue2 <= m_currLevelInfo.RewardRelatedValue)
 			{
-				rewardState = WangZhiYuanRewardBoxCtrl.RewardState.CanGet;
+				p = WangZhiYuanRewardBoxCtrl.RewardState.CanGet;
 			}
 			if (m_abyssReappearLevelInfo.LevelType == AbyssReappearLevelType.AbyssReappearLevelType_ClimbTower)
 			{
-				rewardCtrl.FillInfo(abyssReappearDamageReward, rewardState, (float)evaluateValue2 / (float)num, m_abyssReappearLevelInfo.ID);
+				rewardCtrl.FillInfo(abyssReappearDamageReward, p, (float)evaluateValue2 / (float)num, m_abyssReappearLevelInfo.ID);
 			}
 			else if (m_abyssReappearLevelInfo.LevelType == AbyssReappearLevelType.AbyssReappearLevelType_Endless)
 			{
-				rewardCtrl.FillInfo(abyssReappearDamageReward, rewardState, evaluateValue2, m_abyssReappearLevelInfo.ID);
+				rewardCtrl.FillInfo(abyssReappearDamageReward, p, evaluateValue2, m_abyssReappearLevelInfo.ID);
 			}
 			rewardCtrl.ActionOnRewardClick = () =>
 			{
@@ -453,11 +453,11 @@ public class WangZhiYuanUIController : UIControllerBase
 		}
 	}
 
-	private void OnSkillBtnClick(int _1)
+	private void OnSkillBtnClick(int p1)
 	{
-		if (_1 < m_skills.Count)
+		if (p1 < m_skills.Count)
 		{
-			CommonSkillDescUITask.StartUITask(m_skills.get_Item(_1).Item1, m_skills.get_Item(_1).Item2);
+			CommonSkillDescUITask.StartUITask(m_skills.get_Item(p1).Item1, m_skills.get_Item(p1).Item2);
 		}
 	}
 
@@ -480,11 +480,11 @@ public class WangZhiYuanUIController : UIControllerBase
 	private void OnRecommendTipBtnClick()
 	{
 		m_recommendText.SetTextSafely(StringTableId.StringTableId_WangZhiRecommendHeroTip.GetString());
-		m_recommendPopup.SetActiveSafely(_1: true);
+		m_recommendPopup.SetActiveSafely(p2: true);
 	}
 
 	private void OnRecommendPopupCloseBtnClick()
 	{
-		m_recommendPopup.SetActiveSafely(_1: false);
+		m_recommendPopup.SetActiveSafely(p2: false);
 	}
 }

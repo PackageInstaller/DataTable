@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class BotGameChampionsListUITask(string _1) : UITask(typeof(BotGameChampionsListUITask).Name)
+public sealed class BotGameChampionsListUITask(string p1) : UITask(typeof(BotGameChampionsListUITask).Name)
 {
 	private BotGameChampionsListUIController m_mainCtrl;
 
@@ -41,25 +41,25 @@ public sealed class BotGameChampionsListUITask(string _1) : UITask(typeof(BotGam
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BotGameChampionsListUITask).Name);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+		UIIntentReturnable p4 = new UIIntentReturnable(p1, typeof(BotGameChampionsListUITask).Name);
+		UIManager.Instance.StartUITaskWithPrepare(p4, p2, p3: true, p3);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (!(_1 is UIIntentCustom))
+		if (!(p1 is UIIntentCustom))
 		{
 			return;
 		}
-		int num = 0;
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+		int p3 = 0;
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
 		if (botGameGSEntryInfo != null)
 		{
-			num = (int)(botGameGSEntryInfo.Conf?.GameModeType ?? BotGameGameModeType.BotGameGameModeType_Normal);
+			p3 = (int)(botGameGSEntryInfo.Conf?.GameModeType ?? BotGameGameModeType.BotGameGameModeType_Normal);
 		}
-		BotGameGetChampionsReqNetTask botGameGetChampionsReqNetTask = new BotGameGetChampionsReqNetTask(num);
+		BotGameGetChampionsReqNetTask botGameGetChampionsReqNetTask = new BotGameGetChampionsReqNetTask(p3);
 		botGameGetChampionsReqNetTask.EventOnStop += (Task task) =>
 		{
 			BotGameGetChampionsReqNetTask botGameGetChampionsReqNetTask2 = task as BotGameGetChampionsReqNetTask;
@@ -68,20 +68,20 @@ public sealed class BotGameChampionsListUITask(string _1) : UITask(typeof(BotGam
 				m_championList = botGameGetChampionsReqNetTask2.ChampionList ?? new List<BotGameChampionRedisInfo>();
 				m_championList.Sort(CompareChampionData);
 				UpdateConsecutiveWinCount();
-				_1(obj: true);
+				p2(obj: true);
 			}
 			else
 			{
 				Debug.LogError("BotGameChampionsListUITask Erroe");
-				_1(obj: false);
+				p2(obj: false);
 			}
 		};
 		botGameGetChampionsReqNetTask.Start();
 	}
 
-	private int CompareChampionData(BotGameChampionRedisInfo _1, BotGameChampionRedisInfo _1)
+	private int CompareChampionData(BotGameChampionRedisInfo p1, BotGameChampionRedisInfo p2)
 	{
-		return _1.EntryId.CompareTo(_1.EntryId);
+		return p2.EntryId.CompareTo(p1.EntryId);
 	}
 
 	private void UpdateConsecutiveWinCount()
@@ -118,22 +118,22 @@ public sealed class BotGameChampionsListUITask(string _1) : UITask(typeof(BotGam
 		}
 	}
 
-	private bool CanJoinConsecutiveWin(BotGameChampionRedisInfo _1)
+	private bool CanJoinConsecutiveWin(BotGameChampionRedisInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (!string.IsNullOrEmpty(_1.UserId))
+		if (!string.IsNullOrEmpty(p1.UserId))
 		{
-			return _1.UserId != "0";
+			return p1.UserId != "0";
 		}
 		return false;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -151,9 +151,9 @@ public sealed class BotGameChampionsListUITask(string _1) : UITask(typeof(BotGam
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -202,7 +202,7 @@ public sealed class BotGameChampionsListUITask(string _1) : UITask(typeof(BotGam
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_championList, m_consecutiveWinCounts);
 	}
@@ -212,9 +212,9 @@ public sealed class BotGameChampionsListUITask(string _1) : UITask(typeof(BotGam
 		base.PostUpdateView();
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -224,20 +224,20 @@ public sealed class BotGameChampionsListUITask(string _1) : UITask(typeof(BotGam
 		});
 	}
 
-	private void OnPlayerCharBtnClick(int _1)
+	private void OnPlayerCharBtnClick(int p1)
 	{
-		CharacterSkinUITask.StartTaskForKillEffectPreview(_1, CurrentIntent);
+		CharacterSkinUITask.StartTaskForKillEffectPreview(p1, CurrentIntent);
 		Pause();
 	}
 
-	private void OnFormationBtnClick(BotGameChampionRedisInfo _1)
+	private void OnFormationBtnClick(BotGameChampionRedisInfo p1)
 	{
-		if (_1 == null || _1.FormationPosInfos.IsNullOrEmpty())
+		if (p1 == null || p1.FormationPosInfos.IsNullOrEmpty())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_BotGameNotRankingListInfo);
 			return;
 		}
-		BotGameRecordFormationUITask.StartUITask(CurrentIntent, null, null, null, null, BotGameRecordFormationUITask.UIMode.History, _1);
+		BotGameRecordFormationUITask.StartUITask(CurrentIntent, null, null, null, null, BotGameRecordFormationUITask.UIMode.History, p1);
 		Pause();
 	}
 }

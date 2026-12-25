@@ -8,7 +8,7 @@ public class GuildBattleDefFormationDetailInfo
 	public GuildBattleDefFormationSimpleInfo SimpleInfo = new GuildBattleDefFormationSimpleInfo();
 
 	[CompilerGenerated]
-	private int _0024YiA;
+	private int _0024QIA;
 
 	public List<PlayerTeamBattleFormationInfo.Item> ActorDetailInfos = new List<PlayerTeamBattleFormationInfo.Item>();
 
@@ -17,12 +17,12 @@ public class GuildBattleDefFormationDetailInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YiA;
+			return _0024QIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YiA = value;
+			_0024QIA = value;
 		}
 	}
 }

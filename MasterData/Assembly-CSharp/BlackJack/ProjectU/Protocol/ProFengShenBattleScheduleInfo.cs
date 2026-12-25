@@ -78,13 +78,13 @@ public sealed class ProFengShenBattleScheduleInfo : IMessage<ProFengShenBattleSc
 	}
 
 	[DebuggerNonUserCode]
-	public ProFengShenBattleScheduleInfo(ProFengShenBattleScheduleInfo _1)
+	public ProFengShenBattleScheduleInfo(ProFengShenBattleScheduleInfo p1)
 		: this()
 	{
-		EffectId_ = _1.EffectId_;
-		LifeTime_ = _1.LifeTime_;
-		EffectGroupId_ = _1.EffectGroupId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EffectId_ = p1.EffectId_;
+		LifeTime_ = p1.LifeTime_;
+		EffectGroupId_ = p1.EffectGroupId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProFengShenBattleScheduleInfo : IMessage<ProFengShenBattleSc
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFengShenBattleScheduleInfo);
+		return Equals(p1 as ProFengShenBattleScheduleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFengShenBattleScheduleInfo _1)
+	public bool Equals(ProFengShenBattleScheduleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EffectId != _1.EffectId)
+		if (EffectId != p1.EffectId)
 		{
 			return false;
 		}
-		if (LifeTime != _1.LifeTime)
+		if (LifeTime != p1.LifeTime)
 		{
 			return false;
 		}
-		if (EffectGroupId != _1.EffectGroupId)
+		if (EffectGroupId != p1.EffectGroupId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProFengShenBattleScheduleInfo : IMessage<ProFengShenBattleSc
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EffectId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EffectId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EffectId);
 		}
 		if (LifeTime != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LifeTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LifeTime);
 		}
 		if (EffectGroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EffectGroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EffectGroupId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProFengShenBattleScheduleInfo : IMessage<ProFengShenBattleSc
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFengShenBattleScheduleInfo _1)
+	public void MergeFrom(ProFengShenBattleScheduleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EffectId != 0)
+			if (p1.EffectId != 0)
 			{
-				EffectId = _1.EffectId;
+				EffectId = p1.EffectId;
 			}
-			if (_1.LifeTime != 0)
+			if (p1.LifeTime != 0)
 			{
-				LifeTime = _1.LifeTime;
+				LifeTime = p1.LifeTime;
 			}
-			if (_1.EffectGroupId != 0)
+			if (p1.EffectGroupId != 0)
 			{
-				EffectGroupId = _1.EffectGroupId;
+				EffectGroupId = p1.EffectGroupId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EffectId = _1.ReadInt32();
+				EffectId = p1.ReadInt32();
 				break;
 			case 16u:
-				LifeTime = _1.ReadInt32();
+				LifeTime = p1.ReadInt32();
 				break;
 			case 24u:
-				EffectGroupId = _1.ReadInt32();
+				EffectGroupId = p1.ReadInt32();
 				break;
 			}
 		}

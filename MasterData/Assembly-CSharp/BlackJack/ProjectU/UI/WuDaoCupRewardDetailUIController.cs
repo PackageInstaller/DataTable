@@ -27,22 +27,22 @@ public class WuDaoCupRewardDetailUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemTemplate.SetActiveSafely(_1: false);
+		m_itemTemplate.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
 		if (m_mainStateCtrl == null)
 		{
 			return null;
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdatePanel(List<WuDaoCupRewardSlotData> _1)
+	public void UpdatePanel(List<WuDaoCupRewardSlotData> p1)
 	{
-		BuildRowData(_1);
+		BuildRowData(p1);
 		EnsureRowCount(m_rowDataList.Count);
 		for (int i = 0; i < m_rowCtrlList.Count; i++)
 		{
@@ -55,15 +55,15 @@ public class WuDaoCupRewardDetailUIController : UIControllerBase
 		}
 	}
 
-	private void BuildRowData(List<WuDaoCupRewardSlotData> _1)
+	private void BuildRowData(List<WuDaoCupRewardSlotData> p1)
 	{
 		m_rowDataList.Clear();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		WuDaoCupRewardRowData wuDaoCupRewardRowData = null;
-		foreach (WuDaoCupRewardSlotData item in _1)
+		foreach (WuDaoCupRewardSlotData item in p1)
 		{
 			if (item != null && item.ProsperityConfig != null)
 			{
@@ -78,15 +78,15 @@ public class WuDaoCupRewardDetailUIController : UIControllerBase
 		}
 	}
 
-	private void EnsureRowCount(int _1)
+	private void EnsureRowCount(int p1)
 	{
 		if (!(m_itemTemplate == null))
 		{
-			while (m_rowCtrlList.Count < _1)
+			while (m_rowCtrlList.Count < p1)
 			{
-				GameObject gameObject = Object.Instantiate(m_itemTemplate, m_itemTemplate.transform.parent, worldPositionStays: false);
-				gameObject.SetActiveSafely(_1: true);
-				WuDaoCupRewardRowUIController item = GameObjectUtility.AddControllerToGameObject<WuDaoCupRewardRowUIController>(gameObject);
+				GameObject p2 = Object.Instantiate(m_itemTemplate, m_itemTemplate.transform.parent, worldPositionStays: false);
+				p2.SetActiveSafely(p2: true);
+				WuDaoCupRewardRowUIController item = GameObjectUtility.AddControllerToGameObject<WuDaoCupRewardRowUIController>(p2);
 				m_rowCtrlList.Add(item);
 			}
 		}

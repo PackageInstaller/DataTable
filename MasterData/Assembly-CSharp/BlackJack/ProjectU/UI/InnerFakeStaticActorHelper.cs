@@ -10,12 +10,12 @@ public static class InnerFakeStaticActorHelper
 
 	public static bool HaveFakeActor => m_actor != null;
 
-	public static void SetActor(IStaticActor _1)
+	public static void SetActor(IStaticActor p1)
 	{
-		m_actor = _1;
+		m_actor = p1;
 	}
 
-	public static IStaticActor GetStaticActor(int _1)
+	public static IStaticActor GetStaticActor(int p1)
 	{
 		if (HaveFakeActor)
 		{
@@ -25,6 +25,6 @@ public static class InnerFakeStaticActorHelper
 		{
 			return null;
 		}
-		return projectUPlayerContext.GamePlayer._0024qmD(_1);
+		return projectUPlayerContext.GamePlayer._0024snD(p1);
 	}
 }

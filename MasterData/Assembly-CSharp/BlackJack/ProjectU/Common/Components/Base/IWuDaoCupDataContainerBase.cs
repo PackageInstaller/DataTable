@@ -4,33 +4,33 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IWuDaoCupDataContainerBase
 {
-	WuDaoCupEntryInfo _0024vKE(int _1);
+	WuDaoCupEntryInfo _0024MmE(int p1);
 
-	bool _0024VKE(int _1, int _1);
+	bool _0024nmE(int p1, int p2);
 
-	WuDaoCupSectPassRecord _0024wKE(int _1, int _1);
+	WuDaoCupSectPassRecord _0024NmE(int p1, int p2);
 
-	bool _0024WKE(int _1, int _1, int _1);
+	bool _0024omE(int p1, int p2, int p3);
 
-	int _0024xKE(int _1, int _1);
+	int _0024OmE(int p1, int p2);
 
-	int _0024XKE(int _1);
+	int _0024pmE(int p1);
 
-	int _0024yKE(int _1);
+	int _0024PmE(int p1);
 
-	void _0024YKE(int _1, int _1);
+	void _0024qmE(int p1, int p2);
 
-	void _0024zKE(int _1);
+	void _0024QmE(int p1);
 
-	void _0024ZKE(int _1, int _1, int _1, int _1, int _1, int _1, List<RewardSlotKey> _1);
+	void _0024rmE(int p1, int p2, int p3, int p4, int p5, int p6, List<RewardSlotKey> p7);
 
-	void _0024alE(int _1, int _1, int _1);
+	void _0024RmE(int p1, int p2, int p3);
 
-	void _0024AlE(int _1, int _1);
+	void _0024smE(int p1, int p2);
 
-	void _0024blE(int _1);
+	void _0024SmE(int p1);
 
-	void _0024BlE();
+	void _0024tmE();
 
-	void _0024clE(int _1);
+	void _0024TmE(int p1);
 }

@@ -79,63 +79,72 @@ public class AchievementUIController : BattleResultProcessSequenceUIController, 
 		m_returnBtnClickable = false;
 		m_promptToggle.Initlize();
 		m_promptToggle.actionOnToggleChanged = OnToggleChanged;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		m_assistGroupBtn.onClick.AddListener(CloseAssistGroup);
 		m_assistPanelObj.AddComponent<PopWindowPositionAdjustComponent>().Init(new Vector2(0.5f, 1.5f), m_assistGroup);
-		m_assistGroup.SetActiveSafely(_1: false);
+		m_assistGroup.SetActiveSafely(p2: false);
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		AchievementItemUIController achievementItemUIController = GameObjectUtility.AddControllerToGameObject<AchievementItemUIController>(_1.obj);
-		_1.AddComponent(achievementItemUIController);
+		AchievementItemUIController p2 = GameObjectUtility.AddControllerToGameObject<AchievementItemUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
-	public void UpdateView(ConfigDataBattleSceneInfo _1, List<int> _1 = null, bool _1 = true, bool _1 = false, BattleType _1 = BattleType.BattleType_None, BattleResultDataCollection _1 = null)
+	public void UpdateView(ConfigDataBattleSceneInfo p1, List<int> p2 = null, bool p3 = true, bool p4 = false, BattleType p5 = BattleType.BattleType_None, BattleResultDataCollection p6 = null)
 	{
-		m_battleSceneId = _1.ID;
+		RefreshAchievements(p1, BattleHelper._0024HVb(p1, p5), p2, p3, p4, p5, p6);
+	}
+
+	public void UpdateAchievements(List<ConfigDataBattleAchievementInfo> p1, bool p2 = true)
+	{
+		RefreshAchievements(null, p1, null, p2, p5: false, BattleType.BattleType_None, null);
+	}
+
+	private void RefreshAchievements(ConfigDataBattleSceneInfo p1, List<ConfigDataBattleAchievementInfo> p2, List<int> p3, bool p4, bool p5, BattleType p6, BattleResultDataCollection p7)
+	{
+		m_battleSceneId = p1?.ID ?? 0;
 		m_needPlay = true;
 		m_pool.ReleaseAll();
 		m_uncompList.Clear();
 		m_compeletedList.Clear();
 		m_compeletingList.Clear();
 		m_itemCtrlList.Clear();
-		m_isAbyssChallengeNewHard = _1 == BattleType.BattleType_AbysslChallengeNewHard && GameStaticVar.gamePlayer._0024CgD().SecondBattleSceneId != _1.ID;
-		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024avb(_1, _1);
-		if (list != null)
+		m_isAbyssChallengeNewHard = p6 == BattleType.BattleType_AbysslChallengeNewHard && GameStaticVar.gamePlayer._0024EhD().SecondBattleSceneId != p1.ID;
+		if (p2 != null)
 		{
-			foreach (ConfigDataBattleAchievementInfo item in list)
+			foreach (ConfigDataBattleAchievementInfo item in p2)
 			{
 				if (!item.IsHide)
 				{
-					bool flag = ((!m_isAbyssChallengeNewHard) ? AchievementUtility.IsAchievementCompleted(item.ID) : (_1 != null && SoulAbyssNewHardUtil.IsAchievementComp(item.ID)));
-					List<ConfigDataBattleAchievementInfo> list2;
-					if (_1 != null && _1.Contains(item.ID))
+					bool flag = ((!m_isAbyssChallengeNewHard) ? AchievementUtility.IsAchievementCompleted(item.ID) : (p7 != null && SoulAbyssNewHardUtil.IsAchievementComp(item.ID)));
+					List<ConfigDataBattleAchievementInfo> list;
+					if (p3 != null && p3.Contains(item.ID))
 					{
-						list2 = m_compeletingList;
+						list = m_compeletingList;
 					}
 					else
 					{
-						list2 = ((!flag) ? m_uncompList : m_compeletedList);
+						list = ((!flag) ? m_uncompList : m_compeletedList);
 					}
-					list2.Add(item);
+					list.Add(item);
 				}
 			}
 		}
-		ShowItemList(m_compeletingList, AchievementItemUIController.EState.Completing, _1);
-		ShowItemList(m_uncompList, AchievementItemUIController.EState.Normal, _1);
-		ShowItemList(m_compeletedList, AchievementItemUIController.EState.Complete, _1);
+		ShowItemList(m_compeletingList, AchievementItemUIController.EState.Completing, p4);
+		ShowItemList(m_uncompList, AchievementItemUIController.EState.Normal, p4);
+		ShowItemList(m_compeletedList, AchievementItemUIController.EState.Complete, p4);
 		m_returnBtnClickable = false;
-		m_promptToggle.SetToggle(BattleStaticVar.achievementBattleSceneId == m_battleSceneId, _1: true);
-		m_promptToggle.SetActiveSafely(_1);
-		m_text.SetActiveSafely(_1: false);
-		if (_1 == BattleType.BattleType_RiftReview)
+		m_promptToggle.SetToggle(BattleStaticVar.achievementBattleSceneId == m_battleSceneId, p2: true);
+		m_promptToggle.SetActiveSafely(p5);
+		m_text.SetActiveSafely(p2: false);
+		if (p6 == BattleType.BattleType_RiftReview)
 		{
-			m_text.SetActiveSafely(_1: true);
+			m_text.SetActiveSafely(p2: true);
 			m_text.text = StringTableId.StringTableId_RiftReviewTip3.GetString();
 		}
-		StringTableId stringTableId = ((_1 == BattleType.BattleType_GDTribulation) ? StringTableId.StringTableId_AchievementInfo1 : StringTableId.StringTableId_AchievementInfo0);
-		m_promptToggleTxt.SetTextSafely(ConfigDataUtils._0024nGb(stringTableId));
+		StringTableId p8 = ((p6 == BattleType.BattleType_GDTribulation) ? StringTableId.StringTableId_AchievementInfo1 : StringTableId.StringTableId_AchievementInfo0);
+		m_promptToggleTxt.SetTextSafely(ConfigDataUtils._0024thb(p8));
 	}
 
 	public void SkipPlay()
@@ -154,34 +163,34 @@ public class AchievementUIController : BattleResultProcessSequenceUIController, 
 		{
 			if (itemCtrl.canStart)
 			{
-				itemCtrl.SetState(AchievementItemUIController.EState.Completing, _1: true);
+				itemCtrl.SetState(AchievementItemUIController.EState.Completing, p2: true);
 				itemCtrl.canStart = false;
 			}
 		}
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			End();
 		});
 	}
 
 	protected override void OnStartProcess()
 	{
-		gameObject.SetActiveSafely(_1: true);
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		gameObject.SetActiveSafely(p2: true);
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 			StartSequence();
 		});
 	}
 
-	protected override void OnSequenceEnd(IBattleResultProcess _1)
+	protected override void OnSequenceEnd(IBattleResultProcess p1)
 	{
 		m_returnBtnClickable = true;
 	}
 
-	private void ShowItemList(List<ConfigDataBattleAchievementInfo> _1, AchievementItemUIController.EState _1, bool _1)
+	private void ShowItemList(List<ConfigDataBattleAchievementInfo> p1, AchievementItemUIController.EState p2, bool p3)
 	{
-		foreach (ConfigDataBattleAchievementInfo item in _1)
+		foreach (ConfigDataBattleAchievementInfo item in p1)
 		{
 			AchievementItemUIController achievementItemUIController = m_pool.FetchComponent<AchievementItemUIController>();
 			achievementItemUIController.ActionOnBufClick = null;
@@ -189,15 +198,15 @@ public class AchievementUIController : BattleResultProcessSequenceUIController, 
 			{
 				achievementItemUIController.ActionOnBufClick = OnBufClick;
 			}
-			achievementItemUIController.UpdateView(item, _1, m_isAbyssChallengeNewHard);
-			if (_1 == AchievementItemUIController.EState.Completing)
+			achievementItemUIController.UpdateView(item, p3, m_isAbyssChallengeNewHard);
+			if (p2 == AchievementItemUIController.EState.Completing)
 			{
 				achievementItemUIController.SetState(AchievementItemUIController.EState.Normal);
 				achievementItemUIController.canStart = true;
 			}
 			else
 			{
-				achievementItemUIController.SetState(_1);
+				achievementItemUIController.SetState(p2);
 				achievementItemUIController.canStart = false;
 			}
 			m_itemCtrlList.Add(achievementItemUIController);
@@ -205,20 +214,20 @@ public class AchievementUIController : BattleResultProcessSequenceUIController, 
 		}
 	}
 
-	private void OnToggleChanged(bool _1)
+	private void OnToggleChanged(bool p1)
 	{
-		BattleStaticVar.achievementBattleSceneId = (_1 ? m_battleSceneId : 0);
+		BattleStaticVar.achievementBattleSceneId = (p1 ? m_battleSceneId : 0);
 	}
 
-	private void OnBufClick(ConfigDataBattleAchievementInfo _1, GameObject _1)
+	private void OnBufClick(ConfigDataBattleAchievementInfo p1, GameObject p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ConfigDataAbysslChallengeAchieveAssistInfo configDataAbysslChallengeAchieveAssistInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeAchieveAssistInfo(_1.NewHardAssistId);
+			ConfigDataAbysslChallengeAchieveAssistInfo configDataAbysslChallengeAchieveAssistInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeAchieveAssistInfo(p1.NewHardAssistId);
 			if (configDataAbysslChallengeAchieveAssistInfo != null)
 			{
-				m_assistGroup.SetActiveSafely(_1: true);
-				m_assistPanelObj.GetComponent<PopWindowPositionAdjustComponent>().AdjustPosition(_1);
+				m_assistGroup.SetActiveSafely(p2: true);
+				m_assistPanelObj.GetComponent<PopWindowPositionAdjustComponent>().AdjustPosition(p2);
 				m_assistDescText.SetTextSafely($"「{configDataAbysslChallengeAchieveAssistInfo.AssistName}」{configDataAbysslChallengeAchieveAssistInfo.AssistDesc}");
 			}
 		}
@@ -226,6 +235,6 @@ public class AchievementUIController : BattleResultProcessSequenceUIController, 
 
 	private void CloseAssistGroup()
 	{
-		m_assistGroup.SetActiveSafely(_1: false);
+		m_assistGroup.SetActiveSafely(p2: false);
 	}
 }

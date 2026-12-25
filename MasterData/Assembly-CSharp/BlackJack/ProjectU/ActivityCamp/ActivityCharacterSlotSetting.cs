@@ -100,19 +100,19 @@ public class ActivityCharacterSlotSetting : MonoBehaviour
 		mCharacterShow.Destroy();
 	}
 
-	public bool IsValid(ConfigDataActivityCharacterInCamp _1, int _1 = 0)
+	public bool IsValid(ConfigDataActivityCharacterInCamp p1, int p2 = 0)
 	{
-		return ((uint)((1 << (int)_1.ValidCampSlotType) | _1) & (uint)SlotType) != 0;
+		return ((uint)((1 << (int)p1.ValidCampSlotType) | p2) & (uint)SlotType) != 0;
 	}
 
-	public bool IsValid(int _1)
+	public bool IsValid(int p1)
 	{
-		return ((uint)(1 << _1) & (uint)SlotType) != 0;
+		return ((uint)(1 << p1) & (uint)SlotType) != 0;
 	}
 
-	public void InitialRefreshCfg(bool _1)
+	public void InitialRefreshCfg(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			mOldConfig = mSelectConfig;
 		}
@@ -121,75 +121,75 @@ public class ActivityCharacterSlotSetting : MonoBehaviour
 		mChrID = 0;
 	}
 
-	public static bool IsSameCharacter(ConfigDataActivityCharacterInCamp _1, ConfigDataActivityCharacterInCamp _1)
+	public static bool IsSameCharacter(ConfigDataActivityCharacterInCamp p1, ConfigDataActivityCharacterInCamp p2)
 	{
-		if (_1 == _1)
+		if (p1 == p2)
 		{
 			return true;
 		}
-		return _1.CharacterID == _1.CharacterID;
+		return p1.CharacterID == p2.CharacterID;
 	}
 
-	public bool TrySetRefreshCfg(ConfigDataActivityCharacterInCamp _1, ConfigDataActivityCharacterInCamp _1, List<ConfigDataActivityCharacterInCamp> _1 = null, int _1 = 0)
+	public bool TrySetRefreshCfg(ConfigDataActivityCharacterInCamp p1, ConfigDataActivityCharacterInCamp p2, List<ConfigDataActivityCharacterInCamp> p3 = null, int p4 = 0)
 	{
 		if (AnimationID > 0)
 		{
-			_1 = 0;
+			p4 = 0;
 		}
 		if (!string.IsNullOrEmpty(Animation))
 		{
-			_1 = 0;
+			p4 = 0;
 		}
-		if (!IsValid(_1, _1))
+		if (!IsValid(p1, p4))
 		{
 			return false;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return true;
 		}
-		int num = CaculateRefreshCfgPriority(_1);
-		int num2 = CaculateRefreshCfgPriority(_1);
+		int num = CaculateRefreshCfgPriority(p1);
+		int num2 = CaculateRefreshCfgPriority(p2);
 		if (mOldConfig != null)
 		{
-			if (IsSameCharacter(_1, mOldConfig))
+			if (IsSameCharacter(p1, mOldConfig))
 			{
 				num++;
 			}
-			if (IsSameCharacter(_1, mOldConfig))
+			if (IsSameCharacter(p2, mOldConfig))
 			{
 				num2++;
 			}
 		}
 		if (num > num2)
 		{
-			_1?.Clear();
+			p3?.Clear();
 			return true;
 		}
-		if (num == num2 && _1 != null)
+		if (num == num2 && p3 != null)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public void SetRefreshCfg(ConfigDataActivityCharacterInCamp _1)
+	public void SetRefreshCfg(ConfigDataActivityCharacterInCamp p1)
 	{
-		mSelectConfig = _1;
-		ConfigID = _1.ID;
+		mSelectConfig = p1;
+		ConfigID = p1.ID;
 	}
 
-	public void SetCharacterID(int _1)
+	public void SetCharacterID(int p1)
 	{
-		mChrID = _1;
+		mChrID = p1;
 	}
 
-	public static int CaculateRefreshCfgPriority(ConfigDataActivityCharacterInCamp _1)
+	public static int CaculateRefreshCfgPriority(ConfigDataActivityCharacterInCamp p1)
 	{
-		int priority = _1.Priority;
-		priority += ActivityCampMapTask.FuncDialogPriority(_1);
+		int priority = p1.Priority;
+		priority += ActivityCampMapTask.FuncDialogPriority(p1);
 		List<int> customCharIds = ActivityCampMapTask.GetCustomCharIds();
-		if (customCharIds != null && customCharIds.Count > 0 && customCharIds.Contains(_1.CharacterID))
+		if (customCharIds != null && customCharIds.Count > 0 && customCharIds.Contains(p1.CharacterID))
 		{
 			priority += 10;
 		}
@@ -200,7 +200,7 @@ public class ActivityCharacterSlotSetting : MonoBehaviour
 	{
 		if (mCharacterShow != null)
 		{
-			mCharacterShow.PlayAnimation(StayAnimation, _1: false);
+			mCharacterShow.PlayAnimation(StayAnimation, p2: false);
 		}
 	}
 
@@ -214,7 +214,7 @@ public class ActivityCharacterSlotSetting : MonoBehaviour
 				{
 					mCharacterShow.CreateCharacterByID(mChrID);
 					mCharacterShow.RefreshDialogue();
-					mCharacterShow.PlayAnimation(StayAnimation, _1: false);
+					mCharacterShow.PlayAnimation(StayAnimation, p2: false);
 				}
 				else
 				{
@@ -231,17 +231,17 @@ public class ActivityCharacterSlotSetting : MonoBehaviour
 			mChrID = mSelectConfig.CharacterID;
 			mCharacterShow.CreateCharacter(mSelectConfig);
 			mCharacterShow.RefreshDialogue();
-			mCharacterShow.PlayAnimation(StayAnimation, _1: false);
+			mCharacterShow.PlayAnimation(StayAnimation, p2: false);
 		}
 	}
 
-	public ActivityCampCharacter GetClickChr(Transform _1)
+	public ActivityCampCharacter GetClickChr(Transform p1)
 	{
 		if (mCharacterShow.GetShowCharObj == null)
 		{
 			return null;
 		}
-		if (transform == mCharacterShow.GetShowCharObj.transform || _1.IsChildOf(mCharacterShow.GetShowCharObj.transform))
+		if (transform == mCharacterShow.GetShowCharObj.transform || p1.IsChildOf(mCharacterShow.GetShowCharObj.transform))
 		{
 			return mCharacterShow;
 		}

@@ -5,7 +5,7 @@ namespace behaviac;
 [StructLayout(LayoutKind.Sequential, Size = 1)]
 public struct CSerializationID
 {
-	public CSerializationID(string _1)
+	public CSerializationID(string p1)
 	{
 	}
 }

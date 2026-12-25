@@ -146,17 +146,17 @@ public sealed class ConfigDataMountainBattleNodeInfo : IMessage<ConfigDataMounta
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMountainBattleNodeInfo(ConfigDataMountainBattleNodeInfo _1)
+	public ConfigDataMountainBattleNodeInfo(ConfigDataMountainBattleNodeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Type_ = _1.Type_;
-		Level_ = _1.Level_;
-		Reward_ = _1.Reward_;
-		FreeReward_ = _1.FreeReward_;
-		ExtortReward_ = _1.ExtortReward_;
-		ResPath_ = _1.ResPath_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Type_ = p1.Type_;
+		Level_ = p1.Level_;
+		Reward_ = p1.Reward_;
+		FreeReward_ = p1.FreeReward_;
+		ExtortReward_ = p1.ExtortReward_;
+		ResPath_ = p1.ResPath_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ConfigDataMountainBattleNodeInfo : IMessage<ConfigDataMounta
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMountainBattleNodeInfo);
+		return Equals(p1 as ConfigDataMountainBattleNodeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMountainBattleNodeInfo _1)
+	public bool Equals(ConfigDataMountainBattleNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (FreeReward != _1.FreeReward)
+		if (FreeReward != p1.FreeReward)
 		{
 			return false;
 		}
-		if (ExtortReward != _1.ExtortReward)
+		if (ExtortReward != p1.ExtortReward)
 		{
 			return false;
 		}
-		if (ResPath != _1.ResPath)
+		if (ResPath != p1.ResPath)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ConfigDataMountainBattleNodeInfo : IMessage<ConfigDataMounta
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Type != MountainBattleNodeType.MountainBattleNodeType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Type);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Reward);
 		}
 		if (FreeReward != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FreeReward);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FreeReward);
 		}
 		if (ExtortReward != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ExtortReward);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ExtortReward);
 		}
 		if (ResPath.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(ResPath);
+			p1.WriteRawTag(66);
+			p1.WriteString(ResPath);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,73 +342,73 @@ public sealed class ConfigDataMountainBattleNodeInfo : IMessage<ConfigDataMounta
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMountainBattleNodeInfo _1)
+	public void MergeFrom(ConfigDataMountainBattleNodeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Type != MountainBattleNodeType.MountainBattleNodeType_Unknow)
+			if (p1.Type != MountainBattleNodeType.MountainBattleNodeType_Unknow)
 			{
-				Type = _1.Type;
+				Type = p1.Type;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.Reward != 0)
+			if (p1.Reward != 0)
 			{
-				Reward = _1.Reward;
+				Reward = p1.Reward;
 			}
-			if (_1.FreeReward != 0)
+			if (p1.FreeReward != 0)
 			{
-				FreeReward = _1.FreeReward;
+				FreeReward = p1.FreeReward;
 			}
-			if (_1.ExtortReward != 0)
+			if (p1.ExtortReward != 0)
 			{
-				ExtortReward = _1.ExtortReward;
+				ExtortReward = p1.ExtortReward;
 			}
-			if (_1.ResPath.Length != 0)
+			if (p1.ResPath.Length != 0)
 			{
-				ResPath = _1.ResPath;
+				ResPath = p1.ResPath;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Type_ = (MountainBattleNodeType)_1.ReadEnum();
+				Type_ = (MountainBattleNodeType)p1.ReadEnum();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 48u:
-				FreeReward = _1.ReadInt32();
+				FreeReward = p1.ReadInt32();
 				break;
 			case 56u:
-				ExtortReward = _1.ReadInt32();
+				ExtortReward = p1.ReadInt32();
 				break;
 			case 66u:
-				ResPath = string.Intern(_1.ReadString());
+				ResPath = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class FaBaoLinbaoHandBookInfo
 {
 	[CompilerGenerated]
-	private int _0024XEA;
+	private int _0024PfA;
 
 	[CompilerGenerated]
-	private int _0024yEA;
+	private int _0024qfA;
 
 	[CompilerGenerated]
-	private int _0024YEA;
+	private int _0024QfA;
 
 	[CompilerGenerated]
-	private ConfigDataFaBaoLinbaoHBInfo _0024zEA;
+	private ConfigDataFaBaoLinbaoHBInfo _0024rfA;
 
 	public int LinbaoHandBookId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024XEA;
+			return _0024PfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XEA = value;
+			_0024PfA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class FaBaoLinbaoHandBookInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yEA;
+			return _0024qfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yEA = value;
+			_0024qfA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class FaBaoLinbaoHandBookInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YEA;
+			return _0024QfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YEA = value;
+			_0024QfA = value;
 		}
 	}
 
@@ -64,20 +64,20 @@ public class FaBaoLinbaoHandBookInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zEA;
+			return _0024rfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zEA = value;
+			_0024rfA = value;
 		}
 	}
 
-	public FaBaoLinbaoHandBookInfo(int _1, int _1)
+	public FaBaoLinbaoHandBookInfo(int p1, int p2)
 	{
-		LinbaoHandBookId = _1;
-		LinbaoId = _1;
+		LinbaoHandBookId = p1;
+		LinbaoId = p2;
 		FaBaoId = 0;
-		ConfHandBookInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoHBInfo(_1);
+		ConfHandBookInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoHBInfo(p1);
 	}
 }

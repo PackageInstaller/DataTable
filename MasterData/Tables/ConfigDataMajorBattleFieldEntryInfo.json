@@ -1,0 +1,78 @@
+{
+  "ID": 1001,
+  "OperationalActivityId": 267530,
+  "MapId": 1001,
+  "CommanderCount": 3,
+  "MinDeputyCount": 7,
+  "MaxDeputyCount": 12,
+  "BaseDailyActionCount": 1,
+  "BaseMoveCost": 4,
+  "AllowedDifficulties": [
+    50,
+    60,
+    70
+  ],
+  "DifficultiesFromLevel": [
+    0,
+    60,
+    70
+  ],
+  "SingleSupplyCost": 1,
+  "CommanderEffectGroupId": 1,
+  "MapGridCountX": 9,
+  "MapGridCountY": 9,
+  "FriendlyGridMoveCost": 500,
+  "EnemyGridMoveCost": 1000,
+  "InitialSupply": 100,
+  "EquipSeparatorType": "EquipSeparatorType_MajorBattleField",
+  "MaxTeamDeputyCount": 4,
+  "MaxSupply": 200,
+  "BattleSupplyBaseCost": 10,
+  "BattleSupplyExtraCost": [
+    {
+      "Count": 1,
+      "Cost": 2
+    },
+    {
+      "Count": 2,
+      "Cost": 4
+    },
+    {
+      "Count": 3,
+      "Cost": 6
+    },
+    {
+      "Count": 4,
+      "Cost": 8
+    },
+    {
+      "Count": 5,
+      "Cost": 10
+    }
+  ],
+  "BattleSupplyTurnCost": [
+    {
+      "Turn": 1,
+      "Coef": 3000
+    },
+    {
+      "Turn": 2,
+      "Coef": 5000
+    },
+    {
+      "Turn": 3,
+      "Coef": 7000
+    },
+    {
+      "Turn": 4,
+      "Coef": 10000
+    }
+  ],
+  "BattleHpInheritMinPercent": 3000,
+  "BattleDefendNpcActorIdBase": 700,
+  "SubTitleStrKey": "ST:276676",
+  "BattleNameStrKey": "ST:273146",
+  "TeamNameAStrKey": "ST:273147",
+  "TeamNameBStrKey": "ST:273148",
+  "TargetTextStrKey": "ST:273149"
+}

@@ -47,16 +47,16 @@ public class BattleResultActorRewardSequenceUIController : BattleResultProcessUI
 		m_pool.Init(OnActorItemInit);
 	}
 
-	private void OnActorItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnActorItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		BattleResultActorRewardUIController battleResultActorRewardUIController = GameObjectUtility.AddControllerToGameObject<BattleResultActorRewardUIController>(_1.obj);
+		BattleResultActorRewardUIController battleResultActorRewardUIController = GameObjectUtility.AddControllerToGameObject<BattleResultActorRewardUIController>(p1.obj);
 		battleResultActorRewardUIController.actionOnEnd = (Action<ActorRewardBaseUIController>)Delegate.Combine(battleResultActorRewardUIController.actionOnEnd, new Action<ActorRewardBaseUIController>(OnActorAnimEnd));
-		_1.AddComponent(battleResultActorRewardUIController);
+		p1.AddComponent(battleResultActorRewardUIController);
 	}
 
-	private void OnActorAnimEnd(ActorRewardBaseUIController _1)
+	private void OnActorAnimEnd(ActorRewardBaseUIController p1)
 	{
-		m_waitAnimActorCtrlList.Remove(_1);
+		m_waitAnimActorCtrlList.Remove(p1);
 		if (m_waitAnimActorCtrlList.Count == 0)
 		{
 			End();
@@ -67,7 +67,7 @@ public class BattleResultActorRewardSequenceUIController : BattleResultProcessUI
 	{
 		if (m_collection.battleType != BattleType.BattleType_XiyouStory && m_collection.battleType != BattleType.BattleType_XiyouStoryBoss && m_collection.battleType != BattleType.BattleType_XiyouBoss)
 		{
-			this.SetActiveSafely(_1: true);
+			this.SetActiveSafely(p2: true);
 			m_state.SetToUIStateExtra("Normal");
 			base.OnBeforeStartProcess();
 		}
@@ -86,19 +86,19 @@ public class BattleResultActorRewardSequenceUIController : BattleResultProcessUI
 		}
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		this.SetActiveSafely(_1: false);
-		m_collection = _1;
+		this.SetActiveSafely(p2: false);
+		m_collection = p1;
 		m_pool.ReleaseAll();
 		m_actorCtrlList.Clear();
-		int num = Mathf.Max(6, _1.actorInfoList.Count);
+		int num = Mathf.Max(6, p1.actorInfoList.Count);
 		for (int i = 0; i < num; i++)
 		{
 			BattleResultActorRewardUIController battleResultActorRewardUIController = m_pool.FetchComponent<BattleResultActorRewardUIController>();
-			if (i < _1.actorInfoList.Count)
+			if (i < p1.actorInfoList.Count)
 			{
-				battleResultActorRewardUIController.SetInfo(_1.actorInfoList.get_Item(i));
+				battleResultActorRewardUIController.SetInfo(p1.actorInfoList.get_Item(i));
 			}
 			else
 			{

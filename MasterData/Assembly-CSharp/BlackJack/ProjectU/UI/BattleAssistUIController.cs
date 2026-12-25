@@ -58,8 +58,8 @@ public class BattleAssistUIController : UIControllerBase
 	{
 		m_isShowAssistItems = false;
 		base.OnBindFiledsCompleted();
-		m_root.SetActiveSafely(_1: false);
-		ShowOrHideAssistsPanel(false, true);
+		m_root.SetActiveSafely(p2: false);
+		ShowOrHideAssistsPanel(p1: false, p2: true);
 	}
 
 	public void ShowOrHideAssistsPanel()
@@ -67,23 +67,23 @@ public class BattleAssistUIController : UIControllerBase
 		ShowOrHideAssistsPanel(!m_isShowAssistItems);
 	}
 
-	public void ShowOrHideAssistsPanel(bool _1, bool _1 = false)
+	public void ShowOrHideAssistsPanel(bool p1, bool p2 = false)
 	{
-		m_isShowAssistItems = _1;
-		m_contentUIState.SetToUIStateExtra(_1 ? "Show" : "Close", _1, false);
+		m_isShowAssistItems = p1;
+		m_contentUIState.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3: false);
 		m_assistItems.ForEach((BattleAssistItemUIController battleAssistItemUIController) =>
 		{
-			battleAssistItemUIController.ShowOrHide(_1);
+			battleAssistItemUIController.ShowOrHide(p1);
 		});
-		m_tipGroup.SetActiveSafely(_1 && BattleStaticVar.battleType == BattleType.BattleType_EightDiagram);
+		m_tipGroup.SetActiveSafely(p1 && BattleStaticVar.battleType == BattleType.BattleType_EightDiagram);
 	}
 
-	public void UpdateInfo(List<int> _1, int _1, bool _1, List<int> _1)
+	public void UpdateInfo(List<int> p1, int p2, bool p3, List<int> p4)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			m_currentSelectAssistId = -1;
-			m_root.SetActiveSafely(_1: false);
+			m_root.SetActiveSafely(p2: false);
 			return;
 		}
 		m_assistItems.ForEach((BattleAssistItemUIController battleAssistItemUIController2) =>
@@ -91,7 +91,7 @@ public class BattleAssistUIController : UIControllerBase
 			battleAssistItemUIController2.Hide();
 		});
 		int num = 0;
-		foreach (int item2 in _1)
+		foreach (int item2 in p1)
 		{
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(item2);
 			if (configDataBattleAssistInfo == null)
@@ -109,22 +109,22 @@ public class BattleAssistUIController : UIControllerBase
 				m_assistItems.Add(battleAssistItemUIController);
 			}
 			List<CharAssistUint> list = new List<CharAssistUint>();
-			foreach (int item3 in _1)
+			foreach (int item3 in p4)
 			{
 				list.Add(new CharAssistUint
 				{
 					m_charId = item3
 				});
 			}
-			bool flag = BattleAssistHelper._0024XDb(item2, list, out var _);
-			battleAssistItemUIController.UpdateInfo(configDataBattleAssistInfo, OnAssistItemButtonClick, m_isShowAssistItems, flag);
+			bool p5 = BattleAssistHelper._0024dEb(item2, list, out var _);
+			battleAssistItemUIController.UpdateInfo(configDataBattleAssistInfo, OnAssistItemButtonClick, m_isShowAssistItems, p5);
 			num++;
 		}
 		m_conditionItems.ForEach((BattleAssistConditionItemUIController battleAssistConditionItemUIController2) =>
 		{
 			battleAssistConditionItemUIController2.Hide();
 		});
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo2 = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo2 = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p2);
 		if (configDataBattleAssistInfo2 != null)
 		{
 			m_icon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataBattleAssistInfo2.Icon);
@@ -137,11 +137,11 @@ public class BattleAssistUIController : UIControllerBase
 					m_conditionItems.Add(item);
 				}
 				m_conditionItems.get_Item(0).UpdateInfo(configDataBattleAssistInfo2.EyeCharacter);
-				m_conditionItems.get_Item(0).Gray(_1: false);
-				m_conditionItems.get_Item(0).SetConditionActiveState(_1: true, m_currentSelectAssistId != _1);
-				if (!_1 && _1.Contains(configDataBattleAssistInfo2.EyeCharacter))
+				m_conditionItems.get_Item(0).Gray(p1: false);
+				m_conditionItems.get_Item(0).SetConditionActiveState(p1: true, m_currentSelectAssistId != p2);
+				if (!p3 && p4.Contains(configDataBattleAssistInfo2.EyeCharacter))
 				{
-					_1.Remove(configDataBattleAssistInfo2.EyeCharacter);
+					p4.Remove(configDataBattleAssistInfo2.EyeCharacter);
 				}
 				num = 1;
 				foreach (int activeCond in configDataBattleAssistActiveCondGroupInfo.ActiveCondList)
@@ -160,34 +160,34 @@ public class BattleAssistUIController : UIControllerBase
 							m_conditionItems.Add(battleAssistConditionItemUIController);
 						}
 						battleAssistConditionItemUIController.UpdateInfo(configDataBattleAssistActiveCondInfo);
-						bool flag2 = true;
-						battleAssistConditionItemUIController.Gray(!_1 && (flag2 = FormationHelper.CheckIsGray(ref _1, configDataBattleAssistActiveCondInfo, out var _)));
-						battleAssistConditionItemUIController.SetConditionActiveState(_1 || !flag2, m_currentSelectAssistId != _1);
+						bool flag = true;
+						battleAssistConditionItemUIController.Gray(!p3 && (flag = FormationHelper.CheckIsGray(ref p4, configDataBattleAssistActiveCondInfo, out var _)));
+						battleAssistConditionItemUIController.SetConditionActiveState(p3 || !flag, m_currentSelectAssistId != p2);
 						num++;
 					}
 				}
 			}
 		}
-		if (_1)
+		if (p3)
 		{
-			bool flag3 = m_currentSelectAssistId != _1;
-			m_battleAssistUIState.SetToUIStateExtra(flag3 ? "ReplaceAndActive" : "Active");
+			bool flag2 = m_currentSelectAssistId != p2;
+			m_battleAssistUIState.SetToUIStateExtra(flag2 ? "ReplaceAndActive" : "Active");
 		}
 		else
 		{
 			m_battleAssistUIState.SetToUIStateExtra("Deactive");
 		}
-		m_currentSelectAssistId = _1;
-		m_root.SetActiveSafely(_1: true);
-		m_emptyState.SetToUIStateExtra((_1 == 0) ? "Empty" : "Normal", true);
-		m_targetButton.SetActiveSafely(_1: true);
+		m_currentSelectAssistId = p2;
+		m_root.SetActiveSafely(p2: true);
+		m_emptyState.SetToUIStateExtra((p2 == 0) ? "Empty" : "Normal", p2: true);
+		m_targetButton.SetActiveSafely(p2: true);
 	}
 
-	private void OnAssistItemButtonClick(int _1)
+	private void OnAssistItemButtonClick(int p1)
 	{
 		if (EventOnBattleAssistSelect != null)
 		{
-			EventOnBattleAssistSelect(_1);
+			EventOnBattleAssistSelect(p1);
 		}
 	}
 }

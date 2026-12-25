@@ -21,15 +21,15 @@ public class ShortCutBtn : MonoBehaviour
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(ActivityID);
 		if (activityInfo == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		}
 		else if (!OperateActivityUIUtil.IsActivityOpen(activityInfo))
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -44,17 +44,17 @@ public class ShortCutBtn : MonoBehaviour
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 		}
-		else if (activityInfo._0024qIe() == OperationalActivityType.OperationalActivityType_WindowJump)
+		else if (activityInfo._0024fke() == OperationalActivityType.OperationalActivityType_WindowJump)
 		{
 			GeneralJump(activityInfo);
 		}
 	}
 
-	private void GeneralJump(ILBOperationalActivityBase _1)
+	private void GeneralJump(ILBOperationalActivityBase p1)
 	{
-		if (_1 != null && _1._0024QIe() != null)
+		if (p1 != null && p1._0024Fke() != null)
 		{
-			RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
+			RepeatedField<ActivityParam> operationalActivityParms = p1._0024Fke().OperationalActivityParms;
 			int num = ((operationalActivityParms != null && operationalActivityParms.Count > 0) ? operationalActivityParms.get_Item(0).P1 : (-1));
 			if (Enum.IsDefined(typeof(OperationalActivityType), num) && num == 35)
 			{

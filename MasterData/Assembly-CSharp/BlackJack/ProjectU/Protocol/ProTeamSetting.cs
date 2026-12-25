@@ -95,14 +95,14 @@ public sealed class ProTeamSetting : IMessage<ProTeamSetting>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public ProTeamSetting(ProTeamSetting _1)
+	public ProTeamSetting(ProTeamSetting p1)
 		: this()
 	{
-		JoinMinLevel_ = _1.JoinMinLevel_;
-		JoinMaxLevel_ = _1.JoinMaxLevel_;
-		Authority_ = _1.Authority_;
-		GuildId_ = _1.GuildId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		JoinMinLevel_ = p1.JoinMinLevel_;
+		JoinMaxLevel_ = p1.JoinMaxLevel_;
+		Authority_ = p1.Authority_;
+		GuildId_ = p1.GuildId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProTeamSetting : IMessage<ProTeamSetting>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTeamSetting);
+		return Equals(p1 as ProTeamSetting);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTeamSetting _1)
+	public bool Equals(ProTeamSetting p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (JoinMinLevel != _1.JoinMinLevel)
+		if (JoinMinLevel != p1.JoinMinLevel)
 		{
 			return false;
 		}
-		if (JoinMaxLevel != _1.JoinMaxLevel)
+		if (JoinMaxLevel != p1.JoinMaxLevel)
 		{
 			return false;
 		}
-		if (Authority != _1.Authority)
+		if (Authority != p1.Authority)
 		{
 			return false;
 		}
-		if (GuildId != _1.GuildId)
+		if (GuildId != p1.GuildId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProTeamSetting : IMessage<ProTeamSetting>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (JoinMinLevel != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(JoinMinLevel);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(JoinMinLevel);
 		}
 		if (JoinMaxLevel != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(JoinMaxLevel);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(JoinMaxLevel);
 		}
 		if (Authority != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Authority);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Authority);
 		}
 		if (GuildId != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteUInt64(GuildId);
+			p1.WriteRawTag(32);
+			p1.WriteUInt64(GuildId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProTeamSetting : IMessage<ProTeamSetting>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTeamSetting _1)
+	public void MergeFrom(ProTeamSetting p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.JoinMinLevel != 0)
+			if (p1.JoinMinLevel != 0)
 			{
-				JoinMinLevel = _1.JoinMinLevel;
+				JoinMinLevel = p1.JoinMinLevel;
 			}
-			if (_1.JoinMaxLevel != 0)
+			if (p1.JoinMaxLevel != 0)
 			{
-				JoinMaxLevel = _1.JoinMaxLevel;
+				JoinMaxLevel = p1.JoinMaxLevel;
 			}
-			if (_1.Authority != 0)
+			if (p1.Authority != 0)
 			{
-				Authority = _1.Authority;
+				Authority = p1.Authority;
 			}
-			if (_1.GuildId != 0L)
+			if (p1.GuildId != 0L)
 			{
-				GuildId = _1.GuildId;
+				GuildId = p1.GuildId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				JoinMinLevel = _1.ReadInt32();
+				JoinMinLevel = p1.ReadInt32();
 				break;
 			case 16u:
-				JoinMaxLevel = _1.ReadInt32();
+				JoinMaxLevel = p1.ReadInt32();
 				break;
 			case 24u:
-				Authority = _1.ReadInt32();
+				Authority = p1.ReadInt32();
 				break;
 			case 32u:
-				GuildId = _1.ReadUInt64();
+				GuildId = p1.ReadUInt64();
 				break;
 			}
 		}

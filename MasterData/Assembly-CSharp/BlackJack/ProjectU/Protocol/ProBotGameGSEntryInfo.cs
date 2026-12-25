@@ -199,21 +199,21 @@ public sealed class ProBotGameGSEntryInfo : IMessage<ProBotGameGSEntryInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ProBotGameGSEntryInfo(ProBotGameGSEntryInfo _1)
+	public ProBotGameGSEntryInfo(ProBotGameGSEntryInfo p1)
 		: this()
 	{
-		MissionRewardGet_ = _1.MissionRewardGet_.Clone();
-		BattleMissionRewardGet_ = _1.BattleMissionRewardGet_.Clone();
-		DisplayInfo_ = ((_1.DisplayInfo_ != null) ? _1.DisplayInfo_.Clone() : null);
-		EntryId_ = _1.EntryId_;
-		IsJoin_ = _1.IsJoin_;
-		BattleRewardScore_ = _1.BattleRewardScore_;
-		HisBattleScore_ = _1.HisBattleScore_;
-		MatchStartTime_ = _1.MatchStartTime_;
-		SeasonEndTime_ = _1.SeasonEndTime_;
-		HisReportId_ = _1.HisReportId_;
-		IsSyncInstance_ = _1.IsSyncInstance_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MissionRewardGet_ = p1.MissionRewardGet_.Clone();
+		BattleMissionRewardGet_ = p1.BattleMissionRewardGet_.Clone();
+		DisplayInfo_ = ((p1.DisplayInfo_ != null) ? p1.DisplayInfo_.Clone() : null);
+		EntryId_ = p1.EntryId_;
+		IsJoin_ = p1.IsJoin_;
+		BattleRewardScore_ = p1.BattleRewardScore_;
+		HisBattleScore_ = p1.HisBattleScore_;
+		MatchStartTime_ = p1.MatchStartTime_;
+		SeasonEndTime_ = p1.SeasonEndTime_;
+		HisReportId_ = p1.HisReportId_;
+		IsSyncInstance_ = p1.IsSyncInstance_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,67 +223,67 @@ public sealed class ProBotGameGSEntryInfo : IMessage<ProBotGameGSEntryInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBotGameGSEntryInfo);
+		return Equals(p1 as ProBotGameGSEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBotGameGSEntryInfo _1)
+	public bool Equals(ProBotGameGSEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!MissionRewardGet.Equals(_1.MissionRewardGet))
+		if (!MissionRewardGet.Equals(p1.MissionRewardGet))
 		{
 			return false;
 		}
-		if (!BattleMissionRewardGet.Equals(_1.BattleMissionRewardGet))
+		if (!BattleMissionRewardGet.Equals(p1.BattleMissionRewardGet))
 		{
 			return false;
 		}
-		if (!object.Equals(DisplayInfo, _1.DisplayInfo))
+		if (!object.Equals(DisplayInfo, p1.DisplayInfo))
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (IsJoin != _1.IsJoin)
+		if (IsJoin != p1.IsJoin)
 		{
 			return false;
 		}
-		if (BattleRewardScore != _1.BattleRewardScore)
+		if (BattleRewardScore != p1.BattleRewardScore)
 		{
 			return false;
 		}
-		if (HisBattleScore != _1.HisBattleScore)
+		if (HisBattleScore != p1.HisBattleScore)
 		{
 			return false;
 		}
-		if (MatchStartTime != _1.MatchStartTime)
+		if (MatchStartTime != p1.MatchStartTime)
 		{
 			return false;
 		}
-		if (SeasonEndTime != _1.SeasonEndTime)
+		if (SeasonEndTime != p1.SeasonEndTime)
 		{
 			return false;
 		}
-		if (HisReportId != _1.HisReportId)
+		if (HisReportId != p1.HisReportId)
 		{
 			return false;
 		}
-		if (IsSyncInstance != _1.IsSyncInstance)
+		if (IsSyncInstance != p1.IsSyncInstance)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -342,58 +342,58 @@ public sealed class ProBotGameGSEntryInfo : IMessage<ProBotGameGSEntryInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		MissionRewardGet_.WriteTo(_1, _map_MissionRewardGet_codec);
-		BattleMissionRewardGet_.WriteTo(_1, _map_BattleMissionRewardGet_codec);
+		MissionRewardGet_.WriteTo(p1, _map_MissionRewardGet_codec);
+		BattleMissionRewardGet_.WriteTo(p1, _map_BattleMissionRewardGet_codec);
 		if (DisplayInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(DisplayInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(DisplayInfo);
 		}
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(EntryId);
 		}
 		if (IsJoin)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsJoin);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsJoin);
 		}
 		if (BattleRewardScore != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(BattleRewardScore);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(BattleRewardScore);
 		}
 		if (HisBattleScore != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(HisBattleScore);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(HisBattleScore);
 		}
 		if (MatchStartTime != 0L)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt64(MatchStartTime);
+			p1.WriteRawTag(72);
+			p1.WriteInt64(MatchStartTime);
 		}
 		if (SeasonEndTime != 0L)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt64(SeasonEndTime);
+			p1.WriteRawTag(80);
+			p1.WriteInt64(SeasonEndTime);
 		}
 		if (HisReportId != 0L)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteUInt64(HisReportId);
+			p1.WriteRawTag(88);
+			p1.WriteUInt64(HisReportId);
 		}
 		if (IsSyncInstance)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteBool(IsSyncInstance);
+			p1.WriteRawTag(96);
+			p1.WriteBool(IsSyncInstance);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -447,104 +447,104 @@ public sealed class ProBotGameGSEntryInfo : IMessage<ProBotGameGSEntryInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBotGameGSEntryInfo _1)
+	public void MergeFrom(ProBotGameGSEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		MissionRewardGet_.Add(_1.MissionRewardGet_);
-		BattleMissionRewardGet_.Add(_1.BattleMissionRewardGet_);
-		if (_1.DisplayInfo_ != null)
+		MissionRewardGet_.Add(p1.MissionRewardGet_);
+		BattleMissionRewardGet_.Add(p1.BattleMissionRewardGet_);
+		if (p1.DisplayInfo_ != null)
 		{
 			if (DisplayInfo_ == null)
 			{
 				DisplayInfo_ = new ProBotGameDisplayInfo();
 			}
-			DisplayInfo.MergeFrom(_1.DisplayInfo);
+			DisplayInfo.MergeFrom(p1.DisplayInfo);
 		}
-		if (_1.EntryId != 0)
+		if (p1.EntryId != 0)
 		{
-			EntryId = _1.EntryId;
+			EntryId = p1.EntryId;
 		}
-		if (_1.IsJoin)
+		if (p1.IsJoin)
 		{
-			IsJoin = _1.IsJoin;
+			IsJoin = p1.IsJoin;
 		}
-		if (_1.BattleRewardScore != 0)
+		if (p1.BattleRewardScore != 0)
 		{
-			BattleRewardScore = _1.BattleRewardScore;
+			BattleRewardScore = p1.BattleRewardScore;
 		}
-		if (_1.HisBattleScore != 0)
+		if (p1.HisBattleScore != 0)
 		{
-			HisBattleScore = _1.HisBattleScore;
+			HisBattleScore = p1.HisBattleScore;
 		}
-		if (_1.MatchStartTime != 0L)
+		if (p1.MatchStartTime != 0L)
 		{
-			MatchStartTime = _1.MatchStartTime;
+			MatchStartTime = p1.MatchStartTime;
 		}
-		if (_1.SeasonEndTime != 0L)
+		if (p1.SeasonEndTime != 0L)
 		{
-			SeasonEndTime = _1.SeasonEndTime;
+			SeasonEndTime = p1.SeasonEndTime;
 		}
-		if (_1.HisReportId != 0L)
+		if (p1.HisReportId != 0L)
 		{
-			HisReportId = _1.HisReportId;
+			HisReportId = p1.HisReportId;
 		}
-		if (_1.IsSyncInstance)
+		if (p1.IsSyncInstance)
 		{
-			IsSyncInstance = _1.IsSyncInstance;
+			IsSyncInstance = p1.IsSyncInstance;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				MissionRewardGet_.AddEntriesFrom(_1, _map_MissionRewardGet_codec);
+				MissionRewardGet_.AddEntriesFrom(p1, _map_MissionRewardGet_codec);
 				break;
 			case 18u:
-				BattleMissionRewardGet_.AddEntriesFrom(_1, _map_BattleMissionRewardGet_codec);
+				BattleMissionRewardGet_.AddEntriesFrom(p1, _map_BattleMissionRewardGet_codec);
 				break;
 			case 26u:
 				if (DisplayInfo_ == null)
 				{
 					DisplayInfo_ = new ProBotGameDisplayInfo();
 				}
-				_1.ReadMessage(DisplayInfo_);
+				p1.ReadMessage(DisplayInfo_);
 				break;
 			case 32u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 40u:
-				IsJoin = _1.ReadBool();
+				IsJoin = p1.ReadBool();
 				break;
 			case 56u:
-				BattleRewardScore = _1.ReadInt32();
+				BattleRewardScore = p1.ReadInt32();
 				break;
 			case 64u:
-				HisBattleScore = _1.ReadInt32();
+				HisBattleScore = p1.ReadInt32();
 				break;
 			case 72u:
-				MatchStartTime = _1.ReadInt64();
+				MatchStartTime = p1.ReadInt64();
 				break;
 			case 80u:
-				SeasonEndTime = _1.ReadInt64();
+				SeasonEndTime = p1.ReadInt64();
 				break;
 			case 88u:
-				HisReportId = _1.ReadUInt64();
+				HisReportId = p1.ReadUInt64();
 				break;
 			case 96u:
-				IsSyncInstance = _1.ReadBool();
+				IsSyncInstance = p1.ReadBool();
 				break;
 			}
 		}

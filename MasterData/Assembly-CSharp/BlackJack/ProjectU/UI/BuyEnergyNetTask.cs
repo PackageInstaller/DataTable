@@ -34,9 +34,9 @@ public class BuyEnergyNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendBuyEnergy();
 	}
 
-	protected void OnBuyEnergyAck(int _1)
+	protected void OnBuyEnergyAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

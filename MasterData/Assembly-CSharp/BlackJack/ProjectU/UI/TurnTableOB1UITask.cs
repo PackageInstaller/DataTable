@@ -4,7 +4,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class TurnTableOB1UITask(string _1) : TurnTableOB0UITask(typeof(TurnTableOB1UITask).Name)
+public class TurnTableOB1UITask(string p1) : TurnTableOB0UITask(typeof(TurnTableOB1UITask).Name)
 {
 	private TurnTableOB1UIController m_uiHeadIconCtrl;
 
@@ -33,10 +33,10 @@ public class TurnTableOB1UITask(string _1) : TurnTableOB0UITask(typeof(TurnTable
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlDess;
 
-	public new static void StartTask(ulong _1, UIIntent _1 = null)
+	public new static void StartTask(ulong p1, UIIntent p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TurnTableOB1UITask).Name);
-		uIIntentReturnable.SetParam("keyInstance", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(TurnTableOB1UITask).Name);
+		uIIntentReturnable.SetParam("keyInstance", p1);
 		UIManager.Instance.StartUITask(uIIntentReturnable);
 	}
 

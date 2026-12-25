@@ -9,7 +9,7 @@ public class GuideActionSendEnd : GuideAction
 	protected override void OnHandle()
 	{
 		Debug.Log("StartGuide: SendEnd");
-		Singleton<EventManager>.Instance._0024VNb(EventID.GuideSendEnd, m_groupId);
+		Singleton<EventManager>.Instance._0024BOb(EventID.GuideSendEnd, m_groupId);
 		End();
 	}
 }

@@ -5,29 +5,29 @@ using ProjectU.LogicBase.Utility;
 
 namespace BlackJack.ProjectU.Common;
 
-public abstract class ActorSkillSummonBase(ConfigDataSkillInfo _1, ISkillEnv _1) : ActorSkillNonNormalAttackBase(_1, _1)
+public abstract class ActorSkillSummonBase(ConfigDataSkillInfo p1, ISkillEnv p2) : ActorSkillNonNormalAttackBase(p1, p2)
 {
 	protected BattleGrid m_summonDestGrid;
 
-	private List<BattleActorChar> _0024dp = new List<BattleActorChar>();
+	private List<BattleActorChar> _0024np = new List<BattleActorChar>();
 
-	protected override void _0024tSC()
+	protected override void _0024tTC()
 	{
 		if (this is ActorSkillSummonDuplicatedCharacter)
 		{
-			base._0024tSC();
+			base._0024tTC();
 		}
 	}
 
-	protected override void _0024kSC(bool _1 = false)
+	protected override void _0024ITC(bool p1 = false)
 	{
-		base._0024kSC(_1);
+		base._0024ITC(p1);
 		m_summonDestGrid = null;
 	}
 
-	protected override bool _0024GSC(BattleGrid _1)
+	protected override bool _0024fTC(BattleGrid p1)
 	{
-		if (!base._0024GSC(_1))
+		if (!base._0024fTC(p1))
 		{
 			return false;
 		}
@@ -35,28 +35,28 @@ public abstract class ActorSkillSummonBase(ConfigDataSkillInfo _1, ISkillEnv _1)
 		{
 			return true;
 		}
-		return _0024kTC(_1);
+		return _0024KUC(p1);
 	}
 
-	protected virtual bool _0024kTC(BattleGrid _1, int _1 = 0)
+	protected virtual bool _0024KUC(BattleGrid p1, int p2 = 0)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_0024KTC(_1));
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_0024lUC(p2));
 		MoveType moveType = configDataCharacterInfo.MoveType;
-		if (!_1._0024gH(moveType))
+		if (!p1._0024gH(moveType))
 		{
 			return false;
 		}
 		if (configDataCharacterInfo.IsGiantism)
 		{
-			Grid2D grid2D = _1._0024DH();
+			Grid2D grid2D = p1._0024DH();
 			for (int i = -1; i <= 1; i++)
 			{
 				for (int j = -1; j <= 1; j++)
 				{
 					if (i != 0 || j != 0)
 					{
-						Grid2D grid2D2 = new Grid2D(grid2D.X + i, grid2D.Y + j);
-						BattleGrid battleGrid = m_env._0024gQC()._0024tEd(grid2D2);
+						Grid2D p3 = new Grid2D(grid2D.X + i, grid2D.Y + j);
+						BattleGrid battleGrid = m_env._0024ERC()._0024vFd(p3);
 						if (battleGrid == null)
 						{
 							return false;
@@ -72,33 +72,33 @@ public abstract class ActorSkillSummonBase(ConfigDataSkillInfo _1, ISkillEnv _1)
 		return true;
 	}
 
-	public override bool _0024CSC(out int _1, List<int> _1 = null)
+	public override bool _0024bTC(out int p1, List<int> p2 = null)
 	{
-		if (!base._0024CSC(out _1, _1))
+		if (!base._0024bTC(out p1, p2))
 		{
 			return false;
 		}
-		if (!m_env._0024gQC()._0024Rfd(m_owner._0024GFC(), _0024LTC(), out _1))
+		if (!m_env._0024ERC()._0024Tgd(m_owner._0024cGC(), _0024mUC(), out p1))
 		{
 			return false;
 		}
-		switch (_0024HTC())
+		switch (_0024iUC())
 		{
 		case 0:
 		case 2:
 			return true;
 		case 1:
 		{
-			for (int num = _0024dp.Count - 1; num >= 0; num--)
+			for (int num = _0024np.Count - 1; num >= 0; num--)
 			{
-				if (_0024dp.get_Item(num) == null || (_0024dp.get_Item(num)._0024MFC() && _0024dp.get_Item(num)._0024ojC()))
+				if (_0024np.get_Item(num) == null || (_0024np.get_Item(num)._0024iGC() && _0024np.get_Item(num)._0024kkC()))
 				{
-					_0024dp.RemoveAt(num);
+					_0024np.RemoveAt(num);
 				}
 			}
-			if (_0024dp.Count > 0)
+			if (_0024np.Count > 0)
 			{
-				_1 = 1033;
+				p1 = 1033;
 				return false;
 			}
 			break;
@@ -107,115 +107,115 @@ public abstract class ActorSkillSummonBase(ConfigDataSkillInfo _1, ISkillEnv _1)
 		return true;
 	}
 
-	protected override ActionProcessAttackBase _0024TtC()
+	protected override ActionProcessAttackBase _0024TuC()
 	{
-		if (_0024HTC() == 2)
+		if (_0024iUC() == 2)
 		{
-			for (int i = 0; i < _0024dp.Count; i++)
+			for (int i = 0; i < _0024np.Count; i++)
 			{
-				if (_0024dp.get_Item(i) != null && (!_0024dp.get_Item(i)._0024MFC() || !_0024dp.get_Item(i)._0024ojC()))
+				if (_0024np.get_Item(i) != null && (!_0024np.get_Item(i)._0024iGC() || !_0024np.get_Item(i)._0024kkC()))
 				{
-					_0024dp.get_Item(i)._0024OjC();
-					_0024dp.get_Item(i)._0024Pab(_0024dp.get_Item(i), true);
+					_0024np.get_Item(i)._0024KkC();
+					_0024np.get_Item(i)._0024uAb(_0024np.get_Item(i), p3: true);
 				}
 			}
-			_0024dp.Clear();
+			_0024np.Clear();
 		}
-		return base._0024TtC();
+		return base._0024TuC();
 	}
 
-	protected BattleActorBase _0024ggA(BattleGrid _1, int _1 = 0, int _1 = 0, int _1 = 0)
+	protected BattleActorBase _0024UgA(BattleGrid p1, int p2 = 0, int p3 = 0, int p4 = 0)
 	{
-		Dictionary<PropertiesId, Fix64> _2 = null;
-		PropertyUtil._0024Rf(out _2, m_charOwner, _0024ITC(_1));
+		Dictionary<PropertiesId, Fix64> p5 = null;
+		PropertyUtil._0024Rf(out p5, m_charOwner, _0024jUC(p4));
 		int num = 0;
-		num = ((_1 != 0) ? _1 : _0024KTC(_1));
-		int num2 = _0024jTC(_1);
+		num = ((p2 != 0) ? p2 : _0024lUC(p4));
+		int num2 = _0024JUC(p4);
 		int num3 = 0;
-		num3 = ((_1 == 0) ? ((num2 == (int)m_charOwner._0024gFC()) ? m_charOwner._0024FFC() : 0) : _1);
-		int num4 = _0024lTC(_1);
+		num3 = ((p3 == 0) ? ((num2 == (int)m_charOwner._0024BGC()) ? m_charOwner._0024bGC() : 0) : p3);
+		int num4 = _0024LUC(p4);
 		if (num4 == 0)
 		{
-			num4 = m_charOwner._0024bFC();
+			num4 = m_charOwner._0024WgC();
 		}
-		if (m_env._0024gQC()._0024dfd(num, num4, _0024iTC(_1), num2, num3, _1._0024DH().m_x, _1._0024DH().m_y, _2, out var _3, out var _, m_owner, _0024JTC(_1)))
+		if (m_env._0024ERC()._0024fgd(num, num4, _0024IUC(p4), num2, num3, p1._0024DH().m_x, p1._0024DH().m_y, p5, out var p6, out var _, m_owner, _0024kUC(p4)))
 		{
-			m_charOwner._0024IiC(_3 as BattleActorChar);
-			_0024dp.Add(_3 as BattleActorChar);
-			return _3;
+			m_charOwner._0024EjC(p6 as BattleActorChar);
+			_0024np.Add(p6 as BattleActorChar);
+			return p6;
 		}
 		return null;
 	}
 
-	protected BattleActorBase _0024GgA(BattleGrid _1, CharInstanceInfo _1, int _1 = 0)
+	protected BattleActorBase _0024vgA(BattleGrid p1, CharInstanceInfo p2, int p3 = 0)
 	{
 		int num = 0;
-		int num2 = _0024jTC();
-		num = ((_1 == 0) ? ((num2 == (int)m_charOwner._0024gFC()) ? m_charOwner._0024FFC() : 0) : _1);
-		if (m_env._0024gQC()._0024Dfd(_1, _0024iTC(), num2, num, _1._0024DH().m_x, _1._0024DH().m_y, out var _2, out var _, m_owner, null, _0024JTC()))
+		int num2 = _0024JUC();
+		num = ((p3 == 0) ? ((num2 == (int)m_charOwner._0024BGC()) ? m_charOwner._0024bGC() : 0) : p3);
+		if (m_env._0024ERC()._0024Fgd(p2, _0024IUC(), num2, num, p1._0024DH().m_x, p1._0024DH().m_y, out var p4, out var _, m_owner, null, _0024kUC()))
 		{
-			m_charOwner._0024IiC(_2 as BattleActorChar);
-			_0024dp.Add(_2 as BattleActorChar);
-			return _2;
+			m_charOwner._0024EjC(p4 as BattleActorChar);
+			_0024np.Add(p4 as BattleActorChar);
+			return p4;
 		}
 		return null;
 	}
 
-	protected virtual int _0024KTC(int _1 = 0)
+	protected virtual int _0024lUC(int p1 = 0)
 	{
 		return m_conf.FuncParams.get_Item(0);
 	}
 
-	protected virtual int _0024lTC(int _1 = 0)
+	protected virtual int _0024LUC(int p1 = 0)
 	{
 		return m_conf.FuncParams.get_Item(1);
 	}
 
-	protected virtual int _0024HTC(int _1 = 0)
+	protected virtual int _0024iUC(int p1 = 0)
 	{
 		return 0;
 	}
 
-	protected virtual int _0024iTC(int _1 = 0)
+	protected virtual int _0024IUC(int p1 = 0)
 	{
 		return 10000;
 	}
 
-	protected bool _0024hgA(int _1, out int _1)
+	protected bool _0024VgA(int p1, out int p2)
 	{
-		if (m_conf.FuncParams.Count > _1)
+		if (m_conf.FuncParams.Count > p1)
 		{
-			if (m_conf.FuncParams.get_Item(_1) == 0)
+			if (m_conf.FuncParams.get_Item(p1) == 0)
 			{
-				_1 = m_owner.GetHpPercent();
+				p2 = m_owner.GetHpPercent();
 				return true;
 			}
-			if (m_conf.FuncParams.get_Item(_1) > 0)
+			if (m_conf.FuncParams.get_Item(p1) > 0)
 			{
-				_1 = m_conf.FuncParams.get_Item(_1);
+				p2 = m_conf.FuncParams.get_Item(p1);
 				return true;
 			}
 		}
-		_1 = 10000;
+		p2 = 10000;
 		return false;
 	}
 
-	protected virtual int _0024ITC(int _1 = 0)
+	protected virtual int _0024jUC(int p1 = 0)
 	{
 		return 0;
 	}
 
-	protected virtual int _0024jTC(int _1 = 0)
+	protected virtual int _0024JUC(int p1 = 0)
 	{
-		return (int)m_owner._0024gFC();
+		return (int)m_owner._0024BGC();
 	}
 
-	protected virtual int _0024LTC()
+	protected virtual int _0024mUC()
 	{
 		return 1;
 	}
 
-	protected virtual bool _0024JTC(int _1 = 0)
+	protected virtual bool _0024kUC(int p1 = 0)
 	{
 		return false;
 	}

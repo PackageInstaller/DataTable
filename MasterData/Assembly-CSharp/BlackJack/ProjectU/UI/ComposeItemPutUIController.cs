@@ -78,24 +78,24 @@ public class ComposeItemPutUIController : UIControllerBase
 
 	public event Action<BagItem> EventOnLockItem;
 
-	public void ShowView(BagItem _1, int _1, ComposeUIMode _1)
+	public void ShowView(BagItem p1, int p2, ComposeUIMode p3)
 	{
 		if (!IsShow)
 		{
 			m_panelUICtrl.SetToUIStateExtra("Show");
 		}
 		IsShow = true;
-		m_curbagItem = _1;
-		m_showMode = _1;
-		m_maxCount = _1;
+		m_curbagItem = p1;
+		m_showMode = p3;
+		m_maxCount = p2;
 		m_inputField.text = "1";
-		m_itemCtrl.SetItemInfo(_1, _1.m_type != ItemType.ItemType_EnchantmentScroll);
+		m_itemCtrl.SetItemInfo(p1, p1.m_type != ItemType.ItemType_EnchantmentScroll);
 		CommonUIStateController component = m_lockState.GetComponent<CommonUIStateController>();
-		m_switchState.SetActiveSafely(_1.IsLocked);
-		m_useButton.SetActiveSafely(!_1.IsLocked);
+		m_switchState.SetActiveSafely(p1.IsLocked);
+		m_useButton.SetActiveSafely(!p1.IsLocked);
 		if (m_itemDesctext != null)
 		{
-			string itemDesc = UIUtility.GetItemDesc(_1.m_itemId, _1.m_type);
+			string itemDesc = UIUtility.GetItemDesc(p1.m_itemId, p1.m_type);
 			if ((object)m_itemDesctext != null)
 			{
 				m_itemDesctext.SetContentText(itemDesc);
@@ -105,16 +105,16 @@ public class ComposeItemPutUIController : UIControllerBase
 				m_itemDesctext.text = UnderscoreLinkText.ReplaceLink(itemDesc);
 			}
 		}
-		m_nameText.text = UIUtility.GetItemName(_1.m_itemId, _1.m_type);
-		if (_1.m_type == ItemType.ItemType_EnchantmentScroll)
+		m_nameText.text = UIUtility.GetItemName(p1.m_itemId, p1.m_type);
+		if (p1.m_type == ItemType.ItemType_EnchantmentScroll)
 		{
-			m_btnGroup.SetActiveSafely(_1: false);
-			component.SetToUIStateExtra(_1.IsLocked ? "Lock" : "Unlock");
+			m_btnGroup.SetActiveSafely(p2: false);
+			component.SetToUIStateExtra(p1.IsLocked ? "Lock" : "Unlock");
 		}
 		else
 		{
-			m_btnGroup.SetActiveSafely(_1: true);
-			component.SetActiveSafely(_1: false);
+			m_btnGroup.SetActiveSafely(p2: true);
+			component.SetActiveSafely(p2: false);
 		}
 		ShowJewelry();
 	}
@@ -122,7 +122,7 @@ public class ComposeItemPutUIController : UIControllerBase
 	public void Hide()
 	{
 		IsShow = false;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -136,24 +136,24 @@ public class ComposeItemPutUIController : UIControllerBase
 		m_useButton.onClick.AddListener(OnUserCb);
 		m_lockState.onClick.AddListener(OnLockCb);
 		m_itemCtrl = CommonItemIconUIController.CreateItemIcon(m_itemDummy.transform, null);
-		m_starBGGroup.SetActiveSafely(_1: false);
-		m_starGroup.SetActiveSafely(_1: false);
+		m_starBGGroup.SetActiveSafely(p2: false);
+		m_starGroup.SetActiveSafely(p2: false);
 		m_itemDesctext.OnLinkClick.AddListener(OnContentLinkTextClick);
 	}
 
 	private void ShowJewelry()
 	{
-		m_equipGroup.SetActiveSafely(_1: false);
+		m_equipGroup.SetActiveSafely(p2: false);
 		if (m_curbagItem.m_type == ItemType.ItemType_EnchantmentScroll)
 		{
-			m_equipGroup.SetActiveSafely(_1: true);
+			m_equipGroup.SetActiveSafely(p2: true);
 			m_numText.text = ComposeUtils.GetScrollItemCount(m_curbagItem).ToString();
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		UIUtility.OnContentLinkTextClick(_1, _1, m_itemDesctext.gameObject);
+		UIUtility.OnContentLinkTextClick(p1, p2, m_itemDesctext.gameObject);
 	}
 
 	private void OnCloseCb()
@@ -191,15 +191,15 @@ public class ComposeItemPutUIController : UIControllerBase
 		m_inputField.text = selectableMaxCount.ToString();
 	}
 
-	private void OnUserFieldTextChange(string _1)
+	private void OnUserFieldTextChange(string p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = m_inputField.text;
+			p1 = m_inputField.text;
 		}
-		if (_1 != "")
+		if (p1 != "")
 		{
-			int num = int.Parse(_1);
+			int num = int.Parse(p1);
 			int selectableMaxCount = GetSelectableMaxCount();
 			if (selectableMaxCount < num)
 			{
@@ -215,7 +215,7 @@ public class ComposeItemPutUIController : UIControllerBase
 		{
 			IsShow = false;
 			m_inputField.text = "";
-			m_panelUICtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_panelUICtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 			{
 			});
 			if (EventOnUseItem != null)

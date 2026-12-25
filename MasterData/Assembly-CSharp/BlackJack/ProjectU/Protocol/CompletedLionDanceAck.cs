@@ -139,17 +139,17 @@ public sealed class CompletedLionDanceAck : IMessage<CompletedLionDanceAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public CompletedLionDanceAck(CompletedLionDanceAck _1)
+	public CompletedLionDanceAck(CompletedLionDanceAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		SongConfId_ = _1.SongConfId_;
-		Score_ = _1.Score_;
-		BatterCount_ = _1.BatterCount_;
-		BlowCount_ = _1.BlowCount_;
-		Evaluation_ = _1.Evaluation_;
-		BagItems_ = _1.BagItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		SongConfId_ = p1.SongConfId_;
+		Score_ = p1.Score_;
+		BatterCount_ = p1.BatterCount_;
+		BlowCount_ = p1.BlowCount_;
+		Evaluation_ = p1.Evaluation_;
+		BagItems_ = p1.BagItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -159,51 +159,51 @@ public sealed class CompletedLionDanceAck : IMessage<CompletedLionDanceAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CompletedLionDanceAck);
+		return Equals(p1 as CompletedLionDanceAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CompletedLionDanceAck _1)
+	public bool Equals(CompletedLionDanceAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (SongConfId != _1.SongConfId)
+		if (SongConfId != p1.SongConfId)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (BatterCount != _1.BatterCount)
+		if (BatterCount != p1.BatterCount)
 		{
 			return false;
 		}
-		if (BlowCount != _1.BlowCount)
+		if (BlowCount != p1.BlowCount)
 		{
 			return false;
 		}
-		if (Evaluation != _1.Evaluation)
+		if (Evaluation != p1.Evaluation)
 		{
 			return false;
 		}
-		if (!BagItems_.Equals(_1.BagItems_))
+		if (!BagItems_.Equals(p1.BagItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -249,42 +249,42 @@ public sealed class CompletedLionDanceAck : IMessage<CompletedLionDanceAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (SongConfId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SongConfId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SongConfId);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Score);
 		}
 		if (BatterCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BatterCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BatterCount);
 		}
 		if (BlowCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(BlowCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(BlowCount);
 		}
 		if (Evaluation != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Evaluation);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Evaluation);
 		}
-		BagItems_.WriteTo(_1, _repeated_BagItems_codec);
+		BagItems_.WriteTo(p1, _repeated_BagItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -325,70 +325,70 @@ public sealed class CompletedLionDanceAck : IMessage<CompletedLionDanceAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CompletedLionDanceAck _1)
+	public void MergeFrom(CompletedLionDanceAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.SongConfId != 0)
+			if (p1.SongConfId != 0)
 			{
-				SongConfId = _1.SongConfId;
+				SongConfId = p1.SongConfId;
 			}
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			if (_1.BatterCount != 0)
+			if (p1.BatterCount != 0)
 			{
-				BatterCount = _1.BatterCount;
+				BatterCount = p1.BatterCount;
 			}
-			if (_1.BlowCount != 0)
+			if (p1.BlowCount != 0)
 			{
-				BlowCount = _1.BlowCount;
+				BlowCount = p1.BlowCount;
 			}
-			if (_1.Evaluation != 0)
+			if (p1.Evaluation != 0)
 			{
-				Evaluation = _1.Evaluation;
+				Evaluation = p1.Evaluation;
 			}
-			BagItems_.Add(_1.BagItems_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			BagItems_.Add(p1.BagItems_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				SongConfId = _1.ReadInt32();
+				SongConfId = p1.ReadInt32();
 				break;
 			case 24u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 32u:
-				BatterCount = _1.ReadInt32();
+				BatterCount = p1.ReadInt32();
 				break;
 			case 40u:
-				BlowCount = _1.ReadInt32();
+				BlowCount = p1.ReadInt32();
 				break;
 			case 48u:
-				Evaluation = _1.ReadInt32();
+				Evaluation = p1.ReadInt32();
 				break;
 			case 58u:
-				BagItems_.AddEntriesFrom(_1, _repeated_BagItems_codec);
+				BagItems_.AddEntriesFrom(p1, _repeated_BagItems_codec);
 				break;
 			}
 		}

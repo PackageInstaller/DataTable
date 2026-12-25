@@ -46,27 +46,27 @@ public class FestivalWordItemUIController : FestivalWordItemBaseUIController, IB
 		m_panelState.SetToUIStateExtra(m_isGet ? "Normal" : "Grey");
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
 		if (EventOnBeginDrag != null)
 		{
-			EventOnBeginDrag(this, _1);
+			EventOnBeginDrag(this, p1);
 		}
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		if (EventOnEndDrag != null)
 		{
-			EventOnEndDrag(this, _1);
+			EventOnEndDrag(this, p1);
 		}
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 		if (EventOnDrag != null)
 		{
-			EventOnDrag(this, _1);
+			EventOnDrag(this, p1);
 		}
 	}
 }

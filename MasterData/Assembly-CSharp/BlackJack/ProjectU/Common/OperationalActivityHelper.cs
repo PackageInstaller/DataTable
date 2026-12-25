@@ -7,12 +7,12 @@ namespace BlackJack.ProjectU.Common;
 
 public static class OperationalActivityHelper
 {
-	private static readonly List<int> _0024SKA = new List<int>(0);
+	private static readonly List<int> _0024LlA = new List<int>(0);
 
-	public static OperationalActivityInfoBase _0024Ujb(ConfigDataOperationalActivityInfo _1)
+	public static OperationalActivityInfoBase _0024Akb(ConfigDataOperationalActivityInfo p1)
 	{
 		OperationalActivityInfoBase operationalActivityInfoBase = null;
-		switch (_1.ActivityType)
+		switch (p1.ActivityType)
 		{
 		case OperationalActivityType.OperationalActivityType_PlayerLevelUp:
 		case OperationalActivityType.OperationalActivityType_AccumulateDaysLogin:
@@ -27,10 +27,10 @@ public static class OperationalActivityHelper
 		case OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter:
 		{
 			MissionOperationalActivityInfo missionOperationalActivityInfo = new MissionOperationalActivityInfo();
-			for (int i = 0; i < _1.OperationalActivityParms.Count; i++)
+			for (int i = 0; i < p1.OperationalActivityParms.Count; i++)
 			{
 				OperationalActivityMissionStatus status = OperationalActivityMissionStatus.UnCompleted;
-				if (_1.ActivityType == OperationalActivityType.OperationalActivityType_AppointmenteActivity)
+				if (p1.ActivityType == OperationalActivityType.OperationalActivityType_AppointmenteActivity)
 				{
 					status = OperationalActivityMissionStatus.Completed;
 				}
@@ -98,6 +98,7 @@ public static class OperationalActivityHelper
 		case OperationalActivityType.OperationalActivityType_TaiWuXiShuai:
 		case OperationalActivityType.OperationalActivityType_KongShanLaiKe:
 		case OperationalActivityType.OperationalActivityType_NoNameBook:
+		case OperationalActivityType.OperationalActivityType_MajorBattleField:
 			return new ShowOperationalActivityInfo();
 		case OperationalActivityType.OperationalActivityType_RechargeBenefit:
 			return new RechargeBenefitOperationActivityInfo();
@@ -118,11 +119,11 @@ public static class OperationalActivityHelper
 		case OperationalActivityType.OperationalActivityType_FreeTenSelect:
 			return new FreeTenSelectOperationalActivityInfo();
 		case OperationalActivityType.OperationalActivityType_RechargeSign:
-			return _0024wjb(_1);
+			return _0024ckb(p1);
 		case OperationalActivityType.OperationalActivityType_LinearGift:
 			return new LinearGiftOperationalActivityInfo();
 		case OperationalActivityType.OperationalActivityType_AccumulateSelectCard:
-			return _0024xjb(_1);
+			return _0024dkb(p1);
 		case OperationalActivityType.OperationalActivityType_SelectWishJewelry:
 			return new SelectWishJewelryActivityInfo();
 		case OperationalActivityType.OperationalActivityType_CharacterSkinReClaim:
@@ -132,30 +133,30 @@ public static class OperationalActivityHelper
 		}
 	}
 
-	public static bool _0024vjb(ConfigDataOperationalActivityInfo _1)
+	public static bool _0024bkb(ConfigDataOperationalActivityInfo p1)
 	{
-		if (_1.ActivitionType == OperationalActivityActivitionType.OperationalActivityActivitionType_PlayerCreated || _1.ActivitionType == OperationalActivityActivitionType.OperationalActivityActivitionType_ActiveForever || _1.ActivityType == OperationalActivityType.OperationalActivityType_BackFlow)
+		if (p1.ActivitionType == OperationalActivityActivitionType.OperationalActivityActivitionType_PlayerCreated || p1.ActivitionType == OperationalActivityActivitionType.OperationalActivityActivitionType_ActiveForever || p1.ActivityType == OperationalActivityType.OperationalActivityType_BackFlow)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static List<int> _0024Vjb()
+	public static List<int> _0024Bkb()
 	{
 		Dictionary<int, ConfigDataBackFlowActivityGroupInfo> allConfigDataBackFlowActivityGroupInfo = ConfigDataLoader.Instance.GetAllConfigDataBackFlowActivityGroupInfo();
 		if (allConfigDataBackFlowActivityGroupInfo.Any())
 		{
-			int num = allConfigDataBackFlowActivityGroupInfo.Max((KeyValuePair<int, ConfigDataBackFlowActivityGroupInfo> keyValuePair) => keyValuePair.Key);
-			return ConfigDataLoader.Instance.GetConfigDataBackFlowActivityGroupInfo(num).BackFlowActivityIds;
+			int p = allConfigDataBackFlowActivityGroupInfo.Max((KeyValuePair<int, ConfigDataBackFlowActivityGroupInfo> keyValuePair) => keyValuePair.Key);
+			return ConfigDataLoader.Instance.GetConfigDataBackFlowActivityGroupInfo(p).BackFlowActivityIds;
 		}
-		return _0024SKA;
+		return _0024LlA;
 	}
 
-	public static OperationalActivityInfoBase _0024wjb(ConfigDataOperationalActivityInfo _1)
+	public static OperationalActivityInfoBase _0024ckb(ConfigDataOperationalActivityInfo p1)
 	{
 		RechargeSignOperationalActivityInfo rechargeSignOperationalActivityInfo = new RechargeSignOperationalActivityInfo();
-		foreach (ActivityParam operationalActivityParm in _1.OperationalActivityParms)
+		foreach (ActivityParam operationalActivityParm in p1.OperationalActivityParms)
 		{
 			if (operationalActivityParm.P2 != 4)
 			{
@@ -181,12 +182,12 @@ public static class OperationalActivityHelper
 		return rechargeSignOperationalActivityInfo;
 	}
 
-	public static ConfigDataBackFlowActivity _0024Wjb(int _1, BackFlowType _1)
+	public static ConfigDataBackFlowActivity _0024Ckb(int p1, BackFlowType p2)
 	{
 		foreach (KeyValuePair<int, ConfigDataBackFlowActivity> item in ConfigDataLoader.Instance.GetAllConfigDataBackFlowActivity())
 		{
 			ConfigDataBackFlowActivity value = item.Value;
-			if (value.BackFlowID == _1 && value.ActivityType == _1)
+			if (value.BackFlowID == p1 && value.ActivityType == p2)
 			{
 				return value;
 			}
@@ -194,12 +195,12 @@ public static class OperationalActivityHelper
 		return null;
 	}
 
-	public static OperationalActivityInfoBase _0024xjb(ConfigDataOperationalActivityInfo _1)
+	public static OperationalActivityInfoBase _0024dkb(ConfigDataOperationalActivityInfo p1)
 	{
 		AccumulateSelectCardActivityInfo accumulateSelectCardActivityInfo = new AccumulateSelectCardActivityInfo();
-		if (_1.OperationalActivityParms.Count > 0)
+		if (p1.OperationalActivityParms.Count > 0)
 		{
-			ActivityParam activityParam = _1.OperationalActivityParms.get_Item(0);
+			ActivityParam activityParam = p1.OperationalActivityParms.get_Item(0);
 			ConfigDataAccumulateSelectCardActivityInfo configDataAccumulateSelectCardActivityInfo = ConfigDataLoader.Instance.GetConfigDataAccumulateSelectCardActivityInfo(activityParam.P1);
 			if (configDataAccumulateSelectCardActivityInfo != null)
 			{

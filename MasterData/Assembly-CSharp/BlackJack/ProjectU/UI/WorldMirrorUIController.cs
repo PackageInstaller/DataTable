@@ -37,15 +37,15 @@ public sealed class WorldMirrorUIController : UIControllerBase
 
 	public event Action<IPointEvent> EventOnEnter;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(IPointNode _1)
+	public void UpdateView(IPointNode p1)
 	{
-		m_pointNode = _1;
+		m_pointNode = p1;
 		UpdateEventInfos();
 		UpdateChooseDirPanel();
 	}
@@ -74,9 +74,9 @@ public sealed class WorldMirrorUIController : UIControllerBase
 		m_goToButton.onClick.AddListener(OnGotoBtnCb);
 	}
 
-	private void SelectIndexEvent(int _1)
+	private void SelectIndexEvent(int p1)
 	{
-		m_curIndex = _1;
+		m_curIndex = p1;
 		UpdateEventInfos();
 		UpdateChooseDirPanel();
 	}
@@ -85,80 +85,80 @@ public sealed class WorldMirrorUIController : UIControllerBase
 	{
 		for (int i = 0; i < 3; i++)
 		{
-			CommonUIStateController  = null;
-			IPointEvent _2 = null;
-			GetIndexStateCtrlAndEvent(i, ref , ref _2);
-			UpdateSingleEventInfo(, _2, m_curIndex == i);
+			CommonUIStateController p = null;
+			IPointEvent p2 = null;
+			GetIndexStateCtrlAndEvent(i, ref p, ref p2);
+			UpdateSingleEventInfo(p, p2, m_curIndex == i);
 		}
 	}
 
-	private void UpdateSingleEventInfo(CommonUIStateController _1, IPointEvent _1, bool _1)
+	private void UpdateSingleEventInfo(CommonUIStateController p1, IPointEvent p2, bool p3)
 	{
-		Text text = UIUtility.FindChildComponent<Text>(_1.gameObject, "TitleBoard/Text", _1: false);
-		Text text2 = UIUtility.FindChildComponent<Text>(_1.gameObject, "TextGroup/Text", _1: false);
-		Text text3 = UIUtility.FindChildComponent<Text>(_1.gameObject, "TextGroup/Text1", _1: false);
-		Transform transform = UIUtility.FindChildComponent<Transform>(_1.gameObject, "TitleBoard", _1: false);
-		if (_1 == null)
+		Text text = UIUtility.FindChildComponent<Text>(p1.gameObject, "TitleBoard/Text", p3: false);
+		Text text2 = UIUtility.FindChildComponent<Text>(p1.gameObject, "TextGroup/Text", p3: false);
+		Text text3 = UIUtility.FindChildComponent<Text>(p1.gameObject, "TextGroup/Text1", p3: false);
+		Transform p4 = UIUtility.FindChildComponent<Transform>(p1.gameObject, "TitleBoard", p3: false);
+		if (p2 == null)
 		{
-			_1.SetToUIStateExtra("Locked");
-			transform.SetActiveSafely(_1: false);
+			p1.SetToUIStateExtra("Locked");
+			p4.SetActiveSafely(p2: false);
 			return;
 		}
-		_1.SetToUIStateExtra(_1 ? "Selected" : "Unselected");
-		WorldWayPointEventInfo worldWayPointEventInfo = _1._0024LME();
-		_ = _1._0024LME().Config;
+		p1.SetToUIStateExtra(p3 ? "Selected" : "Unselected");
+		WorldWayPointEventInfo worldWayPointEventInfo = p2._0024doE();
+		_ = p2._0024doE().Config;
 		if ((bool)text)
 		{
-			text.text = ConfigDataUtils._0024MGb(worldWayPointEventInfo.Config.NameStrKey);
+			text.text = ConfigDataUtils._0024Shb(worldWayPointEventInfo.Config.NameStrKey);
 		}
 		if ((bool)text2)
 		{
-			text2.text = ConfigDataUtils._0024MGb(worldWayPointEventInfo.Config.DescStrKey);
+			text2.text = ConfigDataUtils._0024Shb(worldWayPointEventInfo.Config.DescStrKey);
 		}
 		if ((bool)text3)
 		{
-			text3.SetActiveSafely(_1: false);
+			text3.SetActiveSafely(p2: false);
 		}
-		transform.SetActiveSafely(_1: true);
+		p4.SetActiveSafely(p2: true);
 	}
 
 	private void UpdateChooseDirPanel()
 	{
-		CommonUIStateController  = null;
-		IPointEvent _2 = null;
-		GetIndexStateCtrlAndEvent(m_curIndex, ref , ref _2);
+		CommonUIStateController p = null;
+		IPointEvent p2 = null;
+		GetIndexStateCtrlAndEvent(m_curIndex, ref p, ref p2);
 		CommonUIStateController component = m_goToButton.GetComponent<CommonUIStateController>();
 		if ((bool)component)
 		{
-			component.SetToUIStateExtra((m_curIndex != -1 && _2 != null) ? "Exsist" : "Disappear");
+			component.SetToUIStateExtra((m_curIndex != -1 && p2 != null) ? "Exsist" : "Disappear");
 		}
 	}
 
-	private void GetIndexStateCtrlAndEvent(int _1, ref CommonUIStateController _1, ref IPointEvent _1)
+	private void GetIndexStateCtrlAndEvent(int p1, ref CommonUIStateController p2, ref IPointEvent p3)
 	{
-		List<IPointEvent> list = m_pointNode._0024wME().ToList();
-		_1 = null;
-		switch (_1)
+		List<IPointEvent> list = m_pointNode._0024NoE().ToList();
+		p3 = null;
+		switch (p1)
 		{
 		case 0:
-			_1 = m_crystal1.GetComponent<CommonUIStateController>();
+			p2 = m_crystal1.GetComponent<CommonUIStateController>();
 			if (list.Count > 0)
 			{
-				_1 = list.get_Item(0);
+				p3 = list.get_Item(0);
 			}
 			break;
 		case 1:
-			_1 = m_crystal2.GetComponent<CommonUIStateController>();
+			p2 = m_crystal2.GetComponent<CommonUIStateController>();
 			if (list.Count > 1)
 			{
-				_1 = list.get_Item(1);
+				p3 = list.get_Item(1);
 			}
 			break;
 		default:
-			_1 = m_crystal3.GetComponent<CommonUIStateController>();
+			p2 = m_crystal3.GetComponent<CommonUIStateController>();
 			if (list.Count > 2)
 			{
-				_1 = list.get_Item(2);
+				p3 = list.get_Item(2);
 			}
 			break;
 		}
@@ -168,12 +168,12 @@ public sealed class WorldMirrorUIController : UIControllerBase
 	{
 		if (m_curIndex != -1)
 		{
-			CommonUIStateController  = null;
-			IPointEvent _2 = null;
-			GetIndexStateCtrlAndEvent(m_curIndex, ref , ref _2);
-			if (EventOnEnter != null && _2 != null)
+			CommonUIStateController p = null;
+			IPointEvent p2 = null;
+			GetIndexStateCtrlAndEvent(m_curIndex, ref p, ref p2);
+			if (EventOnEnter != null && p2 != null)
 			{
-				EventOnEnter(_2);
+				EventOnEnter(p2);
 			}
 		}
 	}

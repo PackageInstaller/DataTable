@@ -7,46 +7,46 @@ namespace BlackJack.ProjectU.WorldMap;
 
 public class WorldEventOpenStrategyNormal : WorldEventOpenStrategyBase
 {
-	public override WorldWayPointEventInfo GetHappeningEventInfoOnWayPoint(int _1)
+	public override WorldWayPointEventInfo GetHappeningEventInfoOnWayPoint(int p1)
 	{
-		IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(_1);
+		IPointNode pointNode = m_playerContext.GamePlayer._0024lXD(p1);
 		if (pointNode == null)
 		{
 			Debug.Log("GetHappeningEventInfoOnWayPoint ,node is null");
 			return null;
 		}
-		int _2 = 0;
+		int p2 = 0;
 		WorldWayPointEventInfo worldWayPointEventInfo = null;
-		foreach (IPointEvent item in pointNode._0024wME())
+		foreach (IPointEvent item in pointNode._0024NoE())
 		{
-			if (item._0024jME(out _2))
+			if (item._0024AoE(out p2))
 			{
 				if (worldWayPointEventInfo == null)
 				{
-					worldWayPointEventInfo = item._0024LME();
+					worldWayPointEventInfo = item._0024doE();
 				}
-				else if (worldWayPointEventInfo.EventId < item._0024LME().EventId)
+				else if (worldWayPointEventInfo.EventId < item._0024doE().EventId)
 				{
-					worldWayPointEventInfo = item._0024LME();
+					worldWayPointEventInfo = item._0024doE();
 				}
 			}
 		}
-		if (pointNode._0024rME() == WayPointState.Unlock && worldWayPointEventInfo == null)
+		if (pointNode._0024IoE() == WayPointState.Unlock && worldWayPointEventInfo == null)
 		{
-			foreach (IPointEvent item2 in pointNode._0024wME())
+			foreach (IPointEvent item2 in pointNode._0024NoE())
 			{
-				ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(item2._0024LME().EventId);
+				ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(item2._0024doE().EventId);
 				if (configDataWayPointEventInfo == null)
 				{
 					continue;
 				}
-				int _3 = 0;
-				if (!item2._0024kME(0) && m_playerContext.GamePlayer._0024aPD(configDataWayPointEventInfo.DisplayCondition, out _3))
+				int p3 = 0;
+				if (!item2._0024BoE(0) && m_playerContext.GamePlayer._0024cQD(configDataWayPointEventInfo.DisplayCondition, out p3))
 				{
-					ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(item2._0024LME().EventId);
+					ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(item2._0024doE().EventId);
 					if (configDataWayPointEventLogicFuncInfo == null || !configDataWayPointEventLogicFuncInfo.UnLockHide)
 					{
-						worldWayPointEventInfo = item2._0024LME();
+						worldWayPointEventInfo = item2._0024doE();
 					}
 					break;
 				}
@@ -55,19 +55,19 @@ public class WorldEventOpenStrategyNormal : WorldEventOpenStrategyBase
 		return worldWayPointEventInfo;
 	}
 
-	public override int GetHappeningEventCountOnWayPoint(int _1)
+	public override int GetHappeningEventCountOnWayPoint(int p1)
 	{
-		IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(_1);
+		IPointNode pointNode = m_playerContext.GamePlayer._0024lXD(p1);
 		if (pointNode == null)
 		{
 			Debug.Log("GetHappeningEventInfoOnWayPoint ,node is null");
 			return 0;
 		}
-		HashSet<IPointEvent> hashSet = pointNode._0024wME();
+		HashSet<IPointEvent> hashSet = pointNode._0024NoE();
 		int num = 0;
 		foreach (IPointEvent item in hashSet)
 		{
-			if (item._0024LME().Config != null && item._0024jME(out var _))
+			if (item._0024doE().Config != null && item._0024AoE(out var _))
 			{
 				num++;
 			}
@@ -75,13 +75,13 @@ public class WorldEventOpenStrategyNormal : WorldEventOpenStrategyBase
 		return num;
 	}
 
-	public override bool CanEventStart(IPointEvent _1)
+	public override bool CanEventStart(IPointEvent p1)
 	{
-		if (_1._0024LME().Config == null)
+		if (p1._0024doE().Config == null)
 		{
 			return false;
 		}
-		if (_1._0024jME(out var _))
+		if (p1._0024AoE(out var _))
 		{
 			return true;
 		}

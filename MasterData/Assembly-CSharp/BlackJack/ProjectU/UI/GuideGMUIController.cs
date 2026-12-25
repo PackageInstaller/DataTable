@@ -107,34 +107,34 @@ public class GuideGMUIController : UIControllerBase
 		m_groupItemPool.Init(OnGroupItemInit);
 	}
 
-	private void OnGroupItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnGroupItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		GuideGMItemUIController guideGMItemUIController = GameObjectUtility.AddControllerToGameObject<GuideGMItemUIController>(_1.obj);
+		GuideGMItemUIController guideGMItemUIController = GameObjectUtility.AddControllerToGameObject<GuideGMItemUIController>(p1.obj);
 		guideGMItemUIController.actionOnClicked = (Action<GuideGMItemUIController>)Delegate.Combine(guideGMItemUIController.actionOnClicked, new Action<GuideGMItemUIController>(OnItemClicked));
-		_1.AddComponent(guideGMItemUIController);
+		p1.AddComponent(guideGMItemUIController);
 	}
 
-	private void OnItemClicked(GuideGMItemUIController _1)
+	private void OnItemClicked(GuideGMItemUIController p1)
 	{
 		if (m_state == EState.Group)
 		{
 			GuideGMItemUIController selectedCtrlByGroupInfo = GetSelectedCtrlByGroupInfo();
 			if (selectedCtrlByGroupInfo != null)
 			{
-				selectedCtrlByGroupInfo.SetHighlight(_1: false);
+				selectedCtrlByGroupInfo.SetHighlight(p1: false);
 			}
-			m_selectedGroupInfo = _1.groupInfo;
+			m_selectedGroupInfo = p1.groupInfo;
 		}
 		else if (m_state == EState.Step)
 		{
 			GuideGMItemUIController selectedCtrlByStepInfo = GetSelectedCtrlByStepInfo();
 			if (selectedCtrlByStepInfo != null)
 			{
-				selectedCtrlByStepInfo.SetHighlight(_1: false);
+				selectedCtrlByStepInfo.SetHighlight(p1: false);
 			}
-			m_selectedStepInfo = _1.stepInfo;
+			m_selectedStepInfo = p1.stepInfo;
 		}
-		_1.SetHighlight(_1: true);
+		p1.SetHighlight(p1: true);
 		UpdateBtnGroup();
 	}
 
@@ -249,7 +249,7 @@ public class GuideGMUIController : UIControllerBase
 			if (guideGroup.needShowInGmUi)
 			{
 				GuideGMItemUIController guideGMItemUIController = m_groupItemPool.FetchComponent<GuideGMItemUIController>();
-				guideGMItemUIController.SetHighlight(_1: false);
+				guideGMItemUIController.SetHighlight(p1: false);
 				guideGMItemUIController.SetInfo(guideGroup);
 				m_itemCtrlList.Add(guideGMItemUIController);
 				if (m_selectedGroupInfo == null)
@@ -261,7 +261,7 @@ public class GuideGMUIController : UIControllerBase
 		GuideGMItemUIController selectedCtrlByGroupInfo = GetSelectedCtrlByGroupInfo();
 		if (selectedCtrlByGroupInfo != null)
 		{
-			selectedCtrlByGroupInfo.SetHighlight(_1: true);
+			selectedCtrlByGroupInfo.SetHighlight(p1: true);
 		}
 		UpdateBtnGroup();
 	}
@@ -273,7 +273,7 @@ public class GuideGMUIController : UIControllerBase
 		foreach (GuideStepInfo step in m_selectedGroupInfo.stepList)
 		{
 			GuideGMItemUIController guideGMItemUIController = m_groupItemPool.FetchComponent<GuideGMItemUIController>();
-			guideGMItemUIController.SetHighlight(_1: false);
+			guideGMItemUIController.SetHighlight(p1: false);
 			guideGMItemUIController.SetInfo(step);
 			m_itemCtrlList.Add(guideGMItemUIController);
 		}
@@ -289,7 +289,7 @@ public class GuideGMUIController : UIControllerBase
 		selectedCtrlByStepInfo = GetSelectedCtrlByStepInfo();
 		if (selectedCtrlByStepInfo != null)
 		{
-			selectedCtrlByStepInfo.SetHighlight(_1: true);
+			selectedCtrlByStepInfo.SetHighlight(p1: true);
 		}
 		UpdateBtnGroup();
 	}
@@ -323,51 +323,51 @@ public class GuideGMUIController : UIControllerBase
 		if (m_state == EState.Group)
 		{
 			GuideGMItemUIController selectedCtrlByGroupInfo = GetSelectedCtrlByGroupInfo();
-			m_actionBtn.SetActiveSafely(_1: false);
-			m_detailBtn.SetActiveSafely(_1: true);
-			m_unsafeBtn.SetActiveSafely(_1: true);
+			m_actionBtn.SetActiveSafely(p2: false);
+			m_detailBtn.SetActiveSafely(p2: true);
+			m_unsafeBtn.SetActiveSafely(p2: true);
 			switch (selectedCtrlByGroupInfo.state)
 			{
 			case GuideGMItemUIController.EState.Normal:
-				m_startBtn.SetActiveSafely(_1: true);
-				m_completeBtn.SetActiveSafely(_1: true);
-				m_lockBtn.SetActiveSafely(_1: true);
-				m_unlockBtn.SetActiveSafely(_1: false);
-				m_resetBtn.SetActiveSafely(_1: false);
+				m_startBtn.SetActiveSafely(p2: true);
+				m_completeBtn.SetActiveSafely(p2: true);
+				m_lockBtn.SetActiveSafely(p2: true);
+				m_unlockBtn.SetActiveSafely(p2: false);
+				m_resetBtn.SetActiveSafely(p2: false);
 				break;
 			case GuideGMItemUIController.EState.Lock:
-				m_startBtn.SetActiveSafely(_1: true);
-				m_completeBtn.SetActiveSafely(_1: false);
-				m_lockBtn.SetActiveSafely(_1: false);
-				m_unlockBtn.SetActiveSafely(_1: true);
-				m_resetBtn.SetActiveSafely(_1: false);
+				m_startBtn.SetActiveSafely(p2: true);
+				m_completeBtn.SetActiveSafely(p2: false);
+				m_lockBtn.SetActiveSafely(p2: false);
+				m_unlockBtn.SetActiveSafely(p2: true);
+				m_resetBtn.SetActiveSafely(p2: false);
 				break;
 			case GuideGMItemUIController.EState.Complete:
-				m_startBtn.SetActiveSafely(_1: true);
-				m_completeBtn.SetActiveSafely(_1: false);
-				m_lockBtn.SetActiveSafely(_1: false);
-				m_unlockBtn.SetActiveSafely(_1: false);
-				m_resetBtn.SetActiveSafely(_1: true);
+				m_startBtn.SetActiveSafely(p2: true);
+				m_completeBtn.SetActiveSafely(p2: false);
+				m_lockBtn.SetActiveSafely(p2: false);
+				m_unlockBtn.SetActiveSafely(p2: false);
+				m_resetBtn.SetActiveSafely(p2: true);
 				break;
 			case GuideGMItemUIController.EState.Running:
-				m_startBtn.SetActiveSafely(_1: false);
-				m_completeBtn.SetActiveSafely(_1: true);
-				m_lockBtn.SetActiveSafely(_1: true);
-				m_unlockBtn.SetActiveSafely(_1: false);
-				m_resetBtn.SetActiveSafely(_1: false);
+				m_startBtn.SetActiveSafely(p2: false);
+				m_completeBtn.SetActiveSafely(p2: true);
+				m_lockBtn.SetActiveSafely(p2: true);
+				m_unlockBtn.SetActiveSafely(p2: false);
+				m_resetBtn.SetActiveSafely(p2: false);
 				break;
 			}
 		}
 		else if (m_state == EState.Step)
 		{
-			m_actionBtn.SetActiveSafely(_1: true);
-			m_detailBtn.SetActiveSafely(_1: false);
-			m_startBtn.SetActiveSafely(_1: false);
-			m_lockBtn.SetActiveSafely(_1: false);
-			m_unlockBtn.SetActiveSafely(_1: false);
-			m_completeBtn.SetActiveSafely(_1: false);
-			m_resetBtn.SetActiveSafely(_1: false);
-			m_unsafeBtn.SetActiveSafely(_1: false);
+			m_actionBtn.SetActiveSafely(p2: true);
+			m_detailBtn.SetActiveSafely(p2: false);
+			m_startBtn.SetActiveSafely(p2: false);
+			m_lockBtn.SetActiveSafely(p2: false);
+			m_unlockBtn.SetActiveSafely(p2: false);
+			m_completeBtn.SetActiveSafely(p2: false);
+			m_resetBtn.SetActiveSafely(p2: false);
+			m_unsafeBtn.SetActiveSafely(p2: false);
 		}
 	}
 }

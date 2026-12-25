@@ -1,0 +1,10 @@
+namespace BlackJack.ProjectU.Common;
+
+public enum CooperateAttackEffect
+{
+	CooperateAttackEffect_Enhance2Friend,
+	CooperateAttackEffect_Hit2Enemy,
+	CooperateAttackEffect_Weak2Enemy,
+	CooperateAttackEffect_EnhanceAndAttack,
+	CooperateAttackEffect_Enhance2FriendAfterSkill
+}

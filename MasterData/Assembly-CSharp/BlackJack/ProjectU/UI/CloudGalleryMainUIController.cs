@@ -71,25 +71,25 @@ public class CloudGalleryMainUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_scoreItemPool.Setup(m_scoreItemPrefab, m_scrollContent);
 		m_ScoreScrollView.GetComponent<EmptyImage>().raycastTarget = true;
-		m_ScoreScrollView.EventOnSetNormalizePosition += (float verticalNormalizedPosition) =>
+		m_ScoreScrollView.EventOnSetNormalizePosition += (float p1) =>
 		{
-			m_bGImagesScrollView.verticalNormalizedPosition = verticalNormalizedPosition;
+			m_bGImagesScrollView.verticalNormalizedPosition = p1;
 		};
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void RefreshUI(bool _1)
+	public void RefreshUI(bool p1)
 	{
-		RefreshScoreScrollView(_1);
+		RefreshScoreScrollView(p1);
 		RefreshEnterBtnUI();
 	}
 
-	private void RefreshScoreScrollView(bool _1)
+	private void RefreshScoreScrollView(bool p1)
 	{
 		try
 		{
@@ -98,12 +98,12 @@ public class CloudGalleryMainUIController : UIControllerBase
 			CloudGalleryHelper.FirstRewardIdAfterPassHardMode();
 			for (int num = entryInfo.ScoreRewardIdList.Count - 1; num >= 0; num--)
 			{
-				int num2 = entryInfo.ScoreRewardIdList.get_Item(num);
-				AllocScoreItemUI().RefreshUI(num2);
+				int p2 = entryInfo.ScoreRewardIdList.get_Item(num);
+				AllocScoreItemUI().RefreshUI(p2);
 			}
 			AllocScoreItemUI().SetEmptyUI();
 			RefreshScrollLimit();
-			if (_1)
+			if (p1)
 			{
 				m_ScoreScrollView.verticalNormalizedPosition = m_ScoreScrollView.maxNormalizedPosition;
 			}
@@ -116,9 +116,9 @@ public class CloudGalleryMainUIController : UIControllerBase
 
 	private CloudGalleryScoreItemUI AllocScoreItemUI()
 	{
-		bool  = false;
-		CloudGalleryScoreItemUI scoreItemUI = m_scoreItemPool.Allocate(out );
-		if ()
+		bool p = false;
+		CloudGalleryScoreItemUI scoreItemUI = m_scoreItemPool.Allocate(out p);
+		if (p)
 		{
 			scoreItemUI.m_rewardBtn.OnClick.AddListener(() =>
 			{

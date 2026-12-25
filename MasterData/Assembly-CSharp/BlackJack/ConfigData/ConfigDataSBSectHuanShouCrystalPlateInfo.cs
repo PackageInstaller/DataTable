@@ -164,7 +164,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalPlateInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameKey);
+	public string Name => ConfigDataUtils._0024Shb(NameKey);
 
 	[DebuggerNonUserCode]
 	public string ActiveConditionStrKey
@@ -179,7 +179,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalPlateInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string ActiveConditionStr => ConfigDataUtils._0024MGb(ActiveConditionStrKey);
+	public string ActiveConditionStr => ConfigDataUtils._0024Shb(ActiveConditionStrKey);
 
 	[DebuggerNonUserCode]
 	public string FeatureTermStrKey
@@ -194,17 +194,17 @@ public sealed class ConfigDataSBSectHuanShouCrystalPlateInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string FeatureTermStr => ConfigDataUtils._0024MGb(FeatureTermStrKey);
+	public string FeatureTermStr => ConfigDataUtils._0024Shb(FeatureTermStrKey);
 
-	public static List<ConfigDataSBSectHuanShouCrystalPlateInfo> GetSeasonAllHuanShouCrystalPlate(int _1)
+	public static List<ConfigDataSBSectHuanShouCrystalPlateInfo> GetSeasonAllHuanShouCrystalPlate(int p1)
 	{
 		if (!AllHasInit)
 		{
 			ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouCrystalPlateInfo();
 		}
-		if (s_SeasonHuanShouCrystalPlateList.ContainsKey(_1))
+		if (s_SeasonHuanShouCrystalPlateList.ContainsKey(p1))
 		{
-			return s_SeasonHuanShouCrystalPlateList.get_Item(_1);
+			return s_SeasonHuanShouCrystalPlateList.get_Item(p1);
 		}
 		return null;
 	}
@@ -215,20 +215,20 @@ public sealed class ConfigDataSBSectHuanShouCrystalPlateInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSBSectHuanShouCrystalPlateInfo(ConfigDataSBSectHuanShouCrystalPlateInfo _1)
+	public ConfigDataSBSectHuanShouCrystalPlateInfo(ConfigDataSBSectHuanShouCrystalPlateInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SeasonId_ = _1.SeasonId_;
-		UnlockSectLevel_ = _1.UnlockSectLevel_;
-		FeatureActiveConditions_ = _1.FeatureActiveConditions_.Clone();
-		FeatureBuff_ = _1.FeatureBuff_;
-		Icon_ = _1.Icon_;
-		BigPrefab_ = _1.BigPrefab_;
-		NameKey_ = _1.NameKey_;
-		ActiveConditionStrKey_ = _1.ActiveConditionStrKey_;
-		FeatureTermStrKey_ = _1.FeatureTermStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SeasonId_ = p1.SeasonId_;
+		UnlockSectLevel_ = p1.UnlockSectLevel_;
+		FeatureActiveConditions_ = p1.FeatureActiveConditions_.Clone();
+		FeatureBuff_ = p1.FeatureBuff_;
+		Icon_ = p1.Icon_;
+		BigPrefab_ = p1.BigPrefab_;
+		NameKey_ = p1.NameKey_;
+		ActiveConditionStrKey_ = p1.ActiveConditionStrKey_;
+		FeatureTermStrKey_ = p1.FeatureTermStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,63 +238,63 @@ public sealed class ConfigDataSBSectHuanShouCrystalPlateInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSBSectHuanShouCrystalPlateInfo);
+		return Equals(p1 as ConfigDataSBSectHuanShouCrystalPlateInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSBSectHuanShouCrystalPlateInfo _1)
+	public bool Equals(ConfigDataSBSectHuanShouCrystalPlateInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (UnlockSectLevel != _1.UnlockSectLevel)
+		if (UnlockSectLevel != p1.UnlockSectLevel)
 		{
 			return false;
 		}
-		if (!FeatureActiveConditions_.Equals(_1.FeatureActiveConditions_))
+		if (!FeatureActiveConditions_.Equals(p1.FeatureActiveConditions_))
 		{
 			return false;
 		}
-		if (FeatureBuff != _1.FeatureBuff)
+		if (FeatureBuff != p1.FeatureBuff)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (BigPrefab != _1.BigPrefab)
+		if (BigPrefab != p1.BigPrefab)
 		{
 			return false;
 		}
-		if (NameKey != _1.NameKey)
+		if (NameKey != p1.NameKey)
 		{
 			return false;
 		}
-		if (ActiveConditionStrKey != _1.ActiveConditionStrKey)
+		if (ActiveConditionStrKey != p1.ActiveConditionStrKey)
 		{
 			return false;
 		}
-		if (FeatureTermStrKey != _1.FeatureTermStrKey)
+		if (FeatureTermStrKey != p1.FeatureTermStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -352,57 +352,57 @@ public sealed class ConfigDataSBSectHuanShouCrystalPlateInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SeasonId);
 		}
 		if (UnlockSectLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UnlockSectLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UnlockSectLevel);
 		}
-		FeatureActiveConditions_.WriteTo(_1, _repeated_FeatureActiveConditions_codec);
+		FeatureActiveConditions_.WriteTo(p1, _repeated_FeatureActiveConditions_codec);
 		if (FeatureBuff != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FeatureBuff);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FeatureBuff);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(58);
+			p1.WriteString(Icon);
 		}
 		if (BigPrefab.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(BigPrefab);
+			p1.WriteRawTag(66);
+			p1.WriteString(BigPrefab);
 		}
 		if (NameKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameKey);
 		}
 		if (ActiveConditionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(ActiveConditionStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(ActiveConditionStrKey);
 		}
 		if (FeatureTermStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(FeatureTermStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(FeatureTermStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -455,28 +455,28 @@ public sealed class ConfigDataSBSectHuanShouCrystalPlateInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSBSectHuanShouCrystalPlateInfo _1)
+	public void MergeFrom(ConfigDataSBSectHuanShouCrystalPlateInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SeasonId != 0)
+		if (p1.SeasonId != 0)
 		{
-			SeasonId = _1.SeasonId;
+			SeasonId = p1.SeasonId;
 		}
-		if (_1.UnlockSectLevel != 0)
+		if (p1.UnlockSectLevel != 0)
 		{
-			UnlockSectLevel = _1.UnlockSectLevel;
+			UnlockSectLevel = p1.UnlockSectLevel;
 		}
 		if (FeatureActiveConditions_ == CommonFields.DefaultActiveConditions)
 		{
 			FeatureActiveConditions_ = CommonFields.TempActiveConditions;
-			FeatureActiveConditions_.Add(_1.FeatureActiveConditions_);
+			FeatureActiveConditions_.Add(p1.FeatureActiveConditions_);
 			if (FeatureActiveConditions_.Count != 0)
 			{
 				CommonFields.TempActiveConditions = new RepeatedField<ActiveCondition>();
@@ -488,60 +488,60 @@ public sealed class ConfigDataSBSectHuanShouCrystalPlateInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			FeatureActiveConditions_.Add(_1.FeatureActiveConditions_);
+			FeatureActiveConditions_.Add(p1.FeatureActiveConditions_);
 		}
-		if (_1.FeatureBuff != 0)
+		if (p1.FeatureBuff != 0)
 		{
-			FeatureBuff = _1.FeatureBuff;
+			FeatureBuff = p1.FeatureBuff;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.BigPrefab.Length != 0)
+		if (p1.BigPrefab.Length != 0)
 		{
-			BigPrefab = _1.BigPrefab;
+			BigPrefab = p1.BigPrefab;
 		}
-		if (_1.NameKey.Length != 0)
+		if (p1.NameKey.Length != 0)
 		{
-			NameKey = _1.NameKey;
+			NameKey = p1.NameKey;
 		}
-		if (_1.ActiveConditionStrKey.Length != 0)
+		if (p1.ActiveConditionStrKey.Length != 0)
 		{
-			ActiveConditionStrKey = _1.ActiveConditionStrKey;
+			ActiveConditionStrKey = p1.ActiveConditionStrKey;
 		}
-		if (_1.FeatureTermStrKey.Length != 0)
+		if (p1.FeatureTermStrKey.Length != 0)
 		{
-			FeatureTermStrKey = _1.FeatureTermStrKey;
+			FeatureTermStrKey = p1.FeatureTermStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 32u:
-				UnlockSectLevel = _1.ReadInt32();
+				UnlockSectLevel = p1.ReadInt32();
 				break;
 			case 42u:
 				if (FeatureActiveConditions_ == CommonFields.DefaultActiveConditions)
 				{
 					FeatureActiveConditions_ = CommonFields.TempActiveConditions;
-					FeatureActiveConditions_.AddEntriesFrom(_1, _repeated_FeatureActiveConditions_codec);
+					FeatureActiveConditions_.AddEntriesFrom(p1, _repeated_FeatureActiveConditions_codec);
 					if (FeatureActiveConditions_.Count != 0)
 					{
 						CommonFields.TempActiveConditions = new RepeatedField<ActiveCondition>();
@@ -553,26 +553,26 @@ public sealed class ConfigDataSBSectHuanShouCrystalPlateInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					FeatureActiveConditions_.AddEntriesFrom(_1, _repeated_FeatureActiveConditions_codec);
+					FeatureActiveConditions_.AddEntriesFrom(p1, _repeated_FeatureActiveConditions_codec);
 				}
 				break;
 			case 48u:
-				FeatureBuff = _1.ReadInt32();
+				FeatureBuff = p1.ReadInt32();
 				break;
 			case 58u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				BigPrefab = string.Intern(_1.ReadString());
+				BigPrefab = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				NameKey = string.Intern(_1.ReadString());
+				NameKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				ActiveConditionStrKey = string.Intern(_1.ReadString());
+				ActiveConditionStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				FeatureTermStrKey = string.Intern(_1.ReadString());
+				FeatureTermStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

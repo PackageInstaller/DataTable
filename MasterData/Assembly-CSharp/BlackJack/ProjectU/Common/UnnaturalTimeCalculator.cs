@@ -5,105 +5,105 @@ namespace BlackJack.ProjectU.Common;
 
 public static class UnnaturalTimeCalculator
 {
-	public static DateTime _0024UMb(DateTime _1)
+	public static DateTime _0024ANb(DateTime p1)
 	{
-		return TimeCaculate.GetInitialTimeInOneDay(_1).AddHours(5.0);
+		return TimeCaculate.GetInitialTimeInOneDay(p1).AddHours(5.0);
 	}
 
-	public static DateTime _0024vMb(DateTime _1)
+	public static DateTime _0024bNb(DateTime p1)
 	{
 		int num = 0;
-		if (_1.Hour < 5)
+		if (p1.Hour < 5)
 		{
 			num = -1;
 		}
-		return TimeCaculate.GetInitialTimeInOneDay(_1).AddHours(5.0).AddDays(num);
+		return TimeCaculate.GetInitialTimeInOneDay(p1).AddHours(5.0).AddDays(num);
 	}
 
-	public static DateTime _0024VMb(DateTime _1, int _1, int _1)
+	public static DateTime _0024BNb(DateTime p1, int p2, int p3)
 	{
-		if (_1 < 1)
+		if (p2 < 1)
 		{
-			_1 = 1;
+			p2 = 1;
 		}
-		if (_1 < 0 || _1 > 23)
+		if (p3 < 0 || p3 > 23)
 		{
-			_1 = 0;
+			p3 = 0;
 		}
-		if (_1.Hour < _1)
+		if (p1.Hour < p3)
 		{
-			_1--;
+			p2--;
 		}
-		return new DateTime(_1.Year, _1.Month, _1.Day, _1, 0, 0).AddDays(_1);
+		return new DateTime(p1.Year, p1.Month, p1.Day, p3, 0, 0).AddDays(p2);
 	}
 
-	public static int _0024wMb(DateTime _1)
+	public static int _0024cNb(DateTime p1)
 	{
-		DateTime dateTime = _0024vMb(_1);
-		return (int)(_1 - dateTime).TotalSeconds;
+		DateTime dateTime = _0024bNb(p1);
+		return (int)(p1 - dateTime).TotalSeconds;
 	}
 
-	public static DateTime _0024WMb(DateTime _1, DayOfWeek _1, int _1)
+	public static DateTime _0024CNb(DateTime p1, DayOfWeek p2, int p3)
 	{
-		int num = 7 - (_1.DayOfWeek - _1);
-		if ((_1.DayOfWeek == _1 && _1.Hour < _1) || _1.DayOfWeek < _1)
+		int num = 7 - (p1.DayOfWeek - p2);
+		if ((p1.DayOfWeek == p2 && p1.Hour < p3) || p1.DayOfWeek < p2)
 		{
-			num = _1 - _1.DayOfWeek;
+			num = p2 - p1.DayOfWeek;
 		}
-		return _1.Date.AddDays(num).AddHours(_1);
+		return p1.Date.AddDays(num).AddHours(p3);
 	}
 
-	public static DateTime _0024xMb(DateTime _1)
+	public static DateTime _0024dNb(DateTime p1)
 	{
 		DayOfWeek dayOfWeek = DayOfWeek.Monday;
 		int num = 5;
-		int num2 = 7 - (_1.DayOfWeek - dayOfWeek);
-		if ((_1.DayOfWeek == dayOfWeek && _1.Hour < num) || _1.DayOfWeek < dayOfWeek)
+		int num2 = 7 - (p1.DayOfWeek - dayOfWeek);
+		if ((p1.DayOfWeek == dayOfWeek && p1.Hour < num) || p1.DayOfWeek < dayOfWeek)
 		{
-			num2 = dayOfWeek - _1.DayOfWeek;
+			num2 = dayOfWeek - p1.DayOfWeek;
 		}
-		return _1.Date.AddDays(num2).AddHours(num);
+		return p1.Date.AddDays(num2).AddHours(num);
 	}
 
-	public static DateTime _0024XMb(DateTime _1)
+	public static DateTime _0024DNb(DateTime p1)
 	{
 		int num = 5;
-		if (_1.Hour < num && _1.Day == 1)
+		if (p1.Hour < num && p1.Day == 1)
 		{
-			return _1.Date.AddHours(num);
+			return p1.Date.AddHours(num);
 		}
-		return new DateTime(_1.Year, _1.Month, 1, num, 0, 0).AddMonths(1);
+		return new DateTime(p1.Year, p1.Month, 1, num, 0, 0).AddMonths(1);
 	}
 
-	public static DateTime _0024yMb(DateTime _1, int _1)
+	public static DateTime _0024eNb(DateTime p1, int p2)
 	{
 		int num = 0;
-		if (_1.Hour < 5)
+		if (p1.Hour < 5)
 		{
 			num = -1;
 		}
-		return TimeCaculate.GetLastTimeInOneDay(_1).AddDays(_1).AddHours(5.0)
+		return TimeCaculate.GetLastTimeInOneDay(p1).AddDays(p2).AddHours(5.0)
 			.AddDays(num);
 	}
 
-	public static DateTime _0024YMb(DateTime _1)
+	public static DateTime _0024ENb(DateTime p1)
 	{
-		if (_1.Hour >= 5)
+		if (p1.Hour >= 5)
 		{
-			return _1.Date.AddDays(1.0).AddHours(5.0);
+			return p1.Date.AddDays(1.0).AddHours(5.0);
 		}
-		return _1.Date.AddHours(5.0);
+		return p1.Date.AddHours(5.0);
 	}
 
-	public static DateTime _0024zMb(DateTime _1)
+	public static DateTime _0024fNb(DateTime p1)
 	{
 		DayOfWeek dayOfWeek = DayOfWeek.Wednesday;
 		int num = 5;
-		int num2 = 7 - (_1.DayOfWeek - dayOfWeek);
-		if ((_1.DayOfWeek == dayOfWeek && _1.Hour < num) || _1.DayOfWeek < dayOfWeek)
+		int num2 = 7 - (p1.DayOfWeek - dayOfWeek);
+		if ((p1.DayOfWeek == dayOfWeek && p1.Hour < num) || p1.DayOfWeek < dayOfWeek)
 		{
-			num2 = dayOfWeek - _1.DayOfWeek;
+			num2 = dayOfWeek - p1.DayOfWeek;
 		}
-		return _1.Date.AddDays(num2).AddHours(num);
+		return p1.Date.AddDays(num2).AddHours(num);
 	}
 }

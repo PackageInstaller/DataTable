@@ -18,7 +18,7 @@ public class FriendAidRewardInfo
 
 	public long HeadIcon;
 
-	public object _0024Uib()
+	public object _0024Ajb()
 	{
 		return new Dictionary<string, string>
 		{

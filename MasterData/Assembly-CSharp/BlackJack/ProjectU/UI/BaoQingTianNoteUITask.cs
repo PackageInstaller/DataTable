@@ -9,7 +9,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BaoQingTianNoteUITask(string _1) : UITask(_1)
+public class BaoQingTianNoteUITask(string p1) : UITask(p1)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -75,13 +75,13 @@ public class BaoQingTianNoteUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static UITaskBase StartUITask(UIIntent _1)
+	public static UITaskBase StartUITask(UIIntent p1)
 	{
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_BaoQingTianNote, _1: false))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_BaoQingTianNote, p2: false))
 		{
 			return null;
 		}
-		if (GameStaticVar.gamePlayer._0024niD() == 0)
+		if (GameStaticVar.gamePlayer._0024pjD() == 0)
 		{
 			return null;
 		}
@@ -91,8 +91,8 @@ public class BaoQingTianNoteUITask(string _1) : UITask(_1)
 			TipWindowUITask.ShowTipWindow(11000, TipWindowUITask.TipType.Normal);
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is BaoQingTianNoteUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, TaskName);
+		if (!(UIManager.Instance.StartUITask(p2, p2: true) is BaoQingTianNoteUITask result))
 		{
 			Debug.LogError("BaoQingTianNoteUITask.StartUITask start fail");
 			return null;
@@ -100,16 +100,16 @@ public class BaoQingTianNoteUITask(string _1) : UITask(_1)
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -179,7 +179,7 @@ public class BaoQingTianNoteUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		ConfigDataBaoQingTianActivityInfo configDataBaoQingTianActivityInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianActivityInfo(GameStaticVar.gamePlayer._0024niD());
+		ConfigDataBaoQingTianActivityInfo configDataBaoQingTianActivityInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianActivityInfo(GameStaticVar.gamePlayer._0024pjD());
 		m_caseIdList = configDataBaoQingTianActivityInfo.CaseList;
 		m_curCaseId = BaoQTUtilty.GetFistUnlockCase();
 		List<int> list = new List<int>();
@@ -192,7 +192,7 @@ public class BaoQingTianNoteUITask(string _1) : UITask(_1)
 		foreach (int item in list)
 		{
 			ConfigDataBaoQingTianCharacterInfo configDataBaoQingTianCharacterInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCharacterInfo(item);
-			if (GameStaticVar.gamePlayer._0024aPD(configDataBaoQingTianCharacterInfo.UnlockCond, out var _))
+			if (GameStaticVar.gamePlayer._0024cQD(configDataBaoQingTianCharacterInfo.UnlockCond, out var _))
 			{
 				m_characterIdList.Add(item);
 			}
@@ -221,7 +221,7 @@ public class BaoQingTianNoteUITask(string _1) : UITask(_1)
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.SetBookState(m_currMode == "PersonageMode");
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		else if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ChangeMode))
 		{
@@ -248,49 +248,49 @@ public class BaoQingTianNoteUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BaoQingTianNoteUITask.OnBackButtonClick");
 		ReturnPrevUITask();
 		Pause();
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BaoQingTianNoteUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_ClimbTowerTalent);
 	}
 
-	private void OnPersonageItemClick(int _1)
+	private void OnPersonageItemClick(int p1)
 	{
 		Debug.Log("BaoQingTianNoteUITask.OnPersonageItemClick");
-		m_characterId = _1;
+		m_characterId = p1;
 		StartUpdatePipeLine();
 	}
 
-	private void OnCaseItemClick(int _1)
+	private void OnCaseItemClick(int p1)
 	{
 		Debug.Log("BaoQingTianNoteUITask.OnCaseItemClick");
-		if (m_curCaseId != _1)
+		if (m_curCaseId != p1)
 		{
-			m_curCaseId = _1;
+			m_curCaseId = p1;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnCaseDescRecallButtonClick(int _1)
+	private void OnCaseDescRecallButtonClick(int p1)
 	{
 		Debug.Log("BaoQingTianNoteUITask.OnCaseDescRecallButtonClick");
-		ConfigDataBaoQingTianCaseDescriptInfo caseDescConfig = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCaseDescriptInfo(_1);
+		ConfigDataBaoQingTianCaseDescriptInfo caseDescConfig = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCaseDescriptInfo(p1);
 		int wayPointId = caseDescConfig.WayPointId;
 		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(wayPointId);
 		if (configDataWayPointEventInfo != null)
 		{
 			int wayPointId2 = configDataWayPointEventInfo.GetWayPointId();
-			WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(wayPointId2);
+			WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024eXD(wayPointId2);
 			WayPointEventInfo info = new WayPointEventInfo(wayPointId, wayPointInfo);
 			Singleton<HappeningManager>.Instance.Happening.InitWayPointInfo(BattleType.BattleType_WayPointEvent, info, wayPointInfo, null, info.m_battleSceneId);
-			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_EventReviewTip1), ConfigDataUtils._0024MGb(configDataWayPointEventInfo.NameStrKey)), () =>
+			MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_EventReviewTip1), ConfigDataUtils._0024Shb(configDataWayPointEventInfo.NameStrKey)), () =>
 			{
 				PlayVideo(caseDescConfig.VideoId, () =>
 				{
@@ -304,33 +304,33 @@ public class BaoQingTianNoteUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void PlayVideo(int _1, Action _1)
+	private void PlayVideo(int p1, Action p2)
 	{
-		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(_1);
+		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(p1);
 		if (configDataCutInVideo != null)
 		{
 			CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, () =>
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		}
-		else if (_1 != null)
+		else if (p2 != null)
 		{
-			_1();
+			p2();
 		}
 	}
 
-	private void OnGoToClueNoteButtonClick(UIControllerBase _1)
+	private void OnGoToClueNoteButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BaoQingTianNoteUITask.OnGoToClueNoteButtonClick");
 		BaoQingTianClueNoteUITask.StartUITask(m_currIntent);
 		Pause();
 	}
 
-	private void OnCasePanelButtonClick(UIControllerBase _1)
+	private void OnCasePanelButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BaoQingTianNoteUITask.OnCasePanelButtonClick");
 		if (!(m_currMode == "CaseMode"))
@@ -341,7 +341,7 @@ public class BaoQingTianNoteUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnPersonagePanelButtonClick(UIControllerBase _1)
+	private void OnPersonagePanelButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BaoQingTianNoteUITask.OnCasePanelButtonClick");
 		if (!(m_currMode == "PersonageMode"))
@@ -352,29 +352,29 @@ public class BaoQingTianNoteUITask(string _1) : UITask(_1)
 		}
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 		m_currMode = "CaseMode";
 		EnablePipelineStateMask(PipeLineStateMaskType.ChangeMode);
 	}
 
-	private void SwitchMode(string _1, bool _1 = false)
+	private void SwitchMode(string p1, bool p2 = false)
 	{
-		if (!(m_currMode == _1) || _1)
+		if (!(m_currMode == p1) || p2)
 		{
 			EnablePipelineStateMask(PipeLineStateMaskType.ChangeMode);
-			m_currMode = _1;
+			m_currMode = p1;
 			StartUpdatePipeLine();
 		}
 	}

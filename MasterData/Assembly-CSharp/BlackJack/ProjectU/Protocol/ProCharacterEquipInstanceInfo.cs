@@ -95,14 +95,14 @@ public sealed class ProCharacterEquipInstanceInfo : IMessage<ProCharacterEquipIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProCharacterEquipInstanceInfo(ProCharacterEquipInstanceInfo _1)
+	public ProCharacterEquipInstanceInfo(ProCharacterEquipInstanceInfo p1)
 		: this()
 	{
-		CharId_ = _1.CharId_;
-		EquipType_ = _1.EquipType_;
-		Section_ = _1.Section_;
-		ScrollInfo_ = ((_1.ScrollInfo_ != null) ? _1.ScrollInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharId_ = p1.CharId_;
+		EquipType_ = p1.EquipType_;
+		Section_ = p1.Section_;
+		ScrollInfo_ = ((p1.ScrollInfo_ != null) ? p1.ScrollInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProCharacterEquipInstanceInfo : IMessage<ProCharacterEquipIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCharacterEquipInstanceInfo);
+		return Equals(p1 as ProCharacterEquipInstanceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCharacterEquipInstanceInfo _1)
+	public bool Equals(ProCharacterEquipInstanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (EquipType != _1.EquipType)
+		if (EquipType != p1.EquipType)
 		{
 			return false;
 		}
-		if (Section != _1.Section)
+		if (Section != p1.Section)
 		{
 			return false;
 		}
-		if (!object.Equals(ScrollInfo, _1.ScrollInfo))
+		if (!object.Equals(ScrollInfo, p1.ScrollInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProCharacterEquipInstanceInfo : IMessage<ProCharacterEquipIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharId);
 		}
 		if (EquipType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EquipType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EquipType);
 		}
 		if (Section != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Section);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Section);
 		}
 		if (ScrollInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(ScrollInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(ScrollInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,61 +237,61 @@ public sealed class ProCharacterEquipInstanceInfo : IMessage<ProCharacterEquipIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCharacterEquipInstanceInfo _1)
+	public void MergeFrom(ProCharacterEquipInstanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		if (_1.EquipType != 0)
+		if (p1.EquipType != 0)
 		{
-			EquipType = _1.EquipType;
+			EquipType = p1.EquipType;
 		}
-		if (_1.Section != 0)
+		if (p1.Section != 0)
 		{
-			Section = _1.Section;
+			Section = p1.Section;
 		}
-		if (_1.ScrollInfo_ != null)
+		if (p1.ScrollInfo_ != null)
 		{
 			if (ScrollInfo_ == null)
 			{
 				ScrollInfo_ = new ProBagItemInfo();
 			}
-			ScrollInfo.MergeFrom(_1.ScrollInfo);
+			ScrollInfo.MergeFrom(p1.ScrollInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 16u:
-				EquipType = _1.ReadInt32();
+				EquipType = p1.ReadInt32();
 				break;
 			case 24u:
-				Section = _1.ReadInt32();
+				Section = p1.ReadInt32();
 				break;
 			case 34u:
 				if (ScrollInfo_ == null)
 				{
 					ScrollInfo_ = new ProBagItemInfo();
 				}
-				_1.ReadMessage(ScrollInfo_);
+				p1.ReadMessage(ScrollInfo_);
 				break;
 			}
 		}

@@ -11,7 +11,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEventSweepUITask).Name)
+public class AdventureEventSweepUITask(string p1) : UITask(typeof(AdventureEventSweepUITask).Name)
 {
 	private List<RandomEvent> m_randownEventList = new List<RandomEvent>();
 
@@ -59,10 +59,10 @@ public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEvent
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static AdventureEventSweepUITask StartUITask(UIIntent _1)
+	public static AdventureEventSweepUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(AdventureEventSweepUITask).Name);
-		AdventureEventSweepUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as AdventureEventSweepUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(AdventureEventSweepUITask).Name);
+		AdventureEventSweepUITask obj = UIManager.Instance.StartUITask(p2, p2: true) as AdventureEventSweepUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start AdventureEventSweepUITask failed.");
@@ -70,22 +70,22 @@ public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEvent
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -138,7 +138,7 @@ public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEvent
 	{
 		m_randownEventList.Clear();
 		m_randownEventList = AdventureEventSweepUtils.GetSweepList();
-		m_randownEventList.Sort((RandomEvent randomEvent, RandomEvent randomEvent2) => (int)(randomEvent.ExpiredTime - randomEvent2.ExpiredTime));
+		m_randownEventList.Sort((RandomEvent p1, RandomEvent p2) => (int)(p1.ExpiredTime - p2.ExpiredTime));
 		m_selectedRandomEventList.Clear();
 	}
 
@@ -152,7 +152,7 @@ public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEvent
 			}
 			else
 			{
-				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			}
 		}
 		m_selectedRandomEventList = m_mainCtrl.UpdateEvents(m_randownEventList);
@@ -164,9 +164,9 @@ public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEvent
 		}
 	}
 
-	private void OnCloseButtonClicked(UIControllerBase _1)
+	private void OnCloseButtonClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			StopUITask();
 		});
@@ -178,39 +178,39 @@ public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEvent
 		ReturnPrevUITask();
 	}
 
-	private void OnDescButtonClicked(UIControllerBase _1)
+	private void OnDescButtonClicked(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SweepFortuitousWayPoint);
 	}
 
-	private void OnEventItemClicked(AdventureEventSweepItemUIController _1)
+	private void OnEventItemClicked(AdventureEventSweepItemUIController p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (m_selectedRandomEventList.Contains(_1))
+			if (m_selectedRandomEventList.Contains(p1))
 			{
-				_1.SetSelected(_1: false);
-				m_selectedRandomEventList.Remove(_1);
+				p1.SetSelected(p1: false);
+				m_selectedRandomEventList.Remove(p1);
 			}
 			else
 			{
-				_1.SetSelected(_1: true);
-				m_selectedRandomEventList.Add(_1);
+				p1.SetSelected(p1: true);
+				m_selectedRandomEventList.Add(p1);
 			}
 			m_mainCtrl.UpdateEnegryCount(UpdateEnegryCount());
 			m_mainCtrl.UpdateButtons(m_selectedRandomEventList.Count > 0);
 		}
 	}
 
-	private void OnComfirmButtonClicked(UIControllerBase _1)
+	private void OnComfirmButtonClicked(UIControllerBase p1)
 	{
 		if (m_selectedRandomEventList == null || m_selectedRandomEventList.Count <= 0)
 		{
 			return;
 		}
-		int _2 = 0;
+		int p2 = 0;
 		Dictionary<int, int> param = AdventureEventSweepUtils.GetSweepAdventureNetParam(m_selectedRandomEventList);
-		if (GameStaticVar.gamePlayer._0024mWD(param, out _2))
+		if (GameStaticVar.gamePlayer._0024oXD(param, out p2))
 		{
 			string text = AdventureEventSweepUtils.CheckAdventureWayPointEventBagFull(m_selectedRandomEventList);
 			if (text != string.Empty)
@@ -218,26 +218,26 @@ public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEvent
 				MessageBox.Show(text, () =>
 				{
 					NiLunZhiHuangIsFull(param);
-				}, null, MessageBoxType.Normal, _1: true);
+				}, null, MessageBoxType.Normal, p5: true);
 			}
 			else
 			{
 				NiLunZhiHuangIsFull(param);
 			}
 		}
-		else if (_2 == 2005)
+		else if (p2 == 2005)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			BuyEnergyUITask.StartUITask();
 		}
 		else
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void NiLunZhiHuangIsFull(Dictionary<int, int> _1)
+	private void NiLunZhiHuangIsFull(Dictionary<int, int> p1)
 	{
 		if (AdventureEventSweepUtils.IsNiLunZhiHuangFull())
 		{
@@ -246,10 +246,10 @@ public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEvent
 			{
 				if (AdventureEventSweepUtils.isShiLunZhiYuTask(selectedRandomEvent.Config))
 				{
-					MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AdventureEventSweepItemFull), () =>
+					MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_AdventureEventSweepItemFull), () =>
 					{
-						SendNetTask(_1);
-					}, null, MessageBoxType.Normal, _1: true);
+						SendNetTask(p1);
+					}, null, MessageBoxType.Normal, p5: true);
 					flag = true;
 					break;
 				}
@@ -259,22 +259,22 @@ public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEvent
 				return;
 			}
 		}
-		SendNetTask(_1);
+		SendNetTask(p1);
 	}
 
-	private void SendNetTask(Dictionary<int, int> _1)
+	private void SendNetTask(Dictionary<int, int> p1)
 	{
-		AdventureEventSweepNetTask adventureEventSweepNetTask = new AdventureEventSweepNetTask(_1);
-		int preLevel = GameStaticVar.gamePlayer._0024uiD();
-		int preExp = GameStaticVar.gamePlayer._0024viD();
+		AdventureEventSweepNetTask adventureEventSweepNetTask = new AdventureEventSweepNetTask(p1);
+		int preLevel = GameStaticVar.gamePlayer._0024wjD();
+		int preExp = GameStaticVar.gamePlayer._0024xjD();
 		adventureEventSweepNetTask.EventOnStop += (Task task) =>
 		{
 			AdventureEventSweepNetTask adventureEventSweepNetTask2 = task as AdventureEventSweepNetTask;
 			if (adventureEventSweepNetTask2 != null && adventureEventSweepNetTask2.Result == 0)
 			{
-				int num = GameStaticVar.gamePlayer._0024uiD();
-				int num2 = GameStaticVar.gamePlayer._0024viD();
-				OnGetReward(adventureEventSweepNetTask2.Rewards, preLevel, preExp, num, num2);
+				int p2 = GameStaticVar.gamePlayer._0024wjD();
+				int p3 = GameStaticVar.gamePlayer._0024xjD();
+				OnGetReward(adventureEventSweepNetTask2.Rewards, preLevel, preExp, p2, p3);
 			}
 			else
 			{
@@ -284,51 +284,51 @@ public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEvent
 		adventureEventSweepNetTask.Start();
 	}
 
-	private void OnGetReward(List<BagItem> _1, int _1, int _1, int _1, int _1)
+	private void OnGetReward(List<BagItem> p1, int p2, int p3, int p4, int p5)
 	{
-		_1?.Sort(SortBagItems);
-		m_resultCtrl.UpdateRewards(_1, _1, _1, _1, _1);
+		p1?.Sort(SortBagItems);
+		m_resultCtrl.UpdateRewards(p1, p2, p3, p4, p5);
 		if (m_layerArray[1].State != SceneLayerBase.LayerState.InStack)
 		{
 			SceneManager.Instance.PushLayer(m_layerArray[1]);
 		}
-		PlayUIProcess(m_resultCtrl.GetShowOrCloseUIProcess(_1: true), _1: true, delegate
+		PlayUIProcess(m_resultCtrl.GetShowOrCloseUIProcess(p1: true), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
-			m_resultCtrl.UpdateLevelExp(_1, _1, _1, _1);
+			m_resultCtrl.UpdateLevelExp(p2, p3, p4, p5);
 		});
 	}
 
-	private void OnRewardCompletedButtonClicked(UIControllerBase _1)
+	private void OnRewardCompletedButtonClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_resultCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_resultCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_layerArray[1].State == SceneLayerBase.LayerState.InStack)
 			{
 				SceneManager.Instance.PopLayer(m_layerArray[1]);
 			}
 			OnCloseButtonClicked(null);
-			if (WorldMapTask.IsActive && GameStaticVar.gamePlayer._0024ODD().Count > 0)
+			if (WorldMapTask.IsActive && GameStaticVar.gamePlayer._0024QED().Count > 0)
 			{
 				WorldMapUITask.Instance.ShowAdventureEvtList();
 			}
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
 	}
 
-	private int SortBagItems(BagItem _1, BagItem _1)
+	private int SortBagItems(BagItem p1, BagItem p2)
 	{
-		Rarity itemRarity = UIUtility.GetItemRarity(_1.m_itemId, _1.m_type);
-		Rarity itemRarity2 = UIUtility.GetItemRarity(_1.m_itemId, _1.m_type);
-		int num = ((_1.ItemConfig != null) ? _1.ItemConfig.RewardSortIndex : 0);
-		int num2 = ((_1.ItemConfig != null) ? _1.ItemConfig.RewardSortIndex : 0);
+		Rarity itemRarity = UIUtility.GetItemRarity(p1.m_itemId, p1.m_type);
+		Rarity itemRarity2 = UIUtility.GetItemRarity(p2.m_itemId, p2.m_type);
+		int num = ((p1.ItemConfig != null) ? p1.ItemConfig.RewardSortIndex : 0);
+		int num2 = ((p2.ItemConfig != null) ? p2.ItemConfig.RewardSortIndex : 0);
 		int num3 = 0;
 		int num4 = 0;
 		int num5 = 0;
-		IRewardItem rewardItem = _1 as IRewardItem;
-		IRewardItem rewardItem2 = _1 as IRewardItem;
+		IRewardItem rewardItem = p1 as IRewardItem;
+		IRewardItem rewardItem2 = p2 as IRewardItem;
 		if (rewardItem != null && rewardItem.RwdState == RewardItemWithTagUIController.ERewardState.ExtraReward)
 		{
 			num4 = (int)rewardItem.RwdState;
@@ -339,7 +339,7 @@ public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEvent
 		}
 		int num6 = num2 - num;
 		int num7 = itemRarity2 - itemRarity;
-		int result = _1.m_itemId - _1.m_itemId;
+		int result = p1.m_itemId - p2.m_itemId;
 		num3 = num4 - num5;
 		int num8 = 0;
 		if (num3 != 0)

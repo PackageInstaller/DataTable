@@ -18,8 +18,8 @@ public class DramaTimeline : DramaTimelineTaskBase
 	{
 	}
 
-	protected DramaTimeline(ulong _1)
-		: base(_1)
+	protected DramaTimeline(ulong p1)
+		: base(p1)
 	{
 		m_dramaManager = MonoSingleton<DramaManager>.Instance;
 	}
@@ -29,9 +29,9 @@ public class DramaTimeline : DramaTimelineTaskBase
 		return new DramaTimeline(MonoSingleton<DramaManager>.Instance.GetValidID());
 	}
 
-	protected override bool OnStart(Action _1)
+	protected override bool OnStart(Action p1)
 	{
-		m_onTimelineEnd = _1;
+		m_onTimelineEnd = p1;
 		foreach (DramaSequence dramaSequence in m_dramaSequenceList)
 		{
 			dramaSequence.Start();
@@ -48,11 +48,11 @@ public class DramaTimeline : DramaTimelineTaskBase
 		return true;
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		foreach (DramaSequence dramaSequence in m_dramaSequenceList)
 		{
-			dramaSequence.Tick(_1);
+			dramaSequence.Tick(p1);
 		}
 		bool flag = true;
 		foreach (DramaSequence dramaSequence2 in m_dramaSequenceList)
@@ -95,11 +95,11 @@ public class DramaTimeline : DramaTimelineTaskBase
 		return true;
 	}
 
-	public void AddDramaSequence(DramaSequence _1)
+	public void AddDramaSequence(DramaSequence p1)
 	{
-		m_dramaSequenceList.Add(_1);
-		_1.TimelineId = Id;
-		_1.Timeline = this;
+		m_dramaSequenceList.Add(p1);
+		p1.TimelineId = Id;
+		p1.Timeline = this;
 	}
 
 	public void Release()
@@ -110,13 +110,13 @@ public class DramaTimeline : DramaTimelineTaskBase
 		}
 	}
 
-	public DramaBase FindDramaBase(string _1)
+	public DramaBase FindDramaBase(string p1)
 	{
 		foreach (DramaSequence dramaSequence in m_dramaSequenceList)
 		{
 			if (dramaSequence != null)
 			{
-				DramaBase dramaBase = dramaSequence.FindDramaBase(_1);
+				DramaBase dramaBase = dramaSequence.FindDramaBase(p1);
 				if (dramaBase != null)
 				{
 					return dramaBase;
@@ -126,9 +126,9 @@ public class DramaTimeline : DramaTimelineTaskBase
 		return null;
 	}
 
-	public List<T> FindDramaBaseList<T>(string _1) where T : DramaBase
+	public List<T> FindDramaBaseList<T>(string p1) where T : DramaBase
 	{
-		return FindDramas<T>().FindAll((T val) => val.Tag == _1);
+		return FindDramas<T>().FindAll((T val) => val.Tag == p1);
 	}
 
 	public T FindDrama<T>() where T : DramaBase
@@ -147,13 +147,13 @@ public class DramaTimeline : DramaTimelineTaskBase
 		return null;
 	}
 
-	public DramaParallel FindParallelContains(DramaBase _1)
+	public DramaParallel FindParallelContains(DramaBase p1)
 	{
 		foreach (DramaSequence dramaSequence in m_dramaSequenceList)
 		{
 			if (dramaSequence != null)
 			{
-				DramaParallel dramaParallel = dramaSequence.FindParallelContains(_1);
+				DramaParallel dramaParallel = dramaSequence.FindParallelContains(p1);
 				if (dramaParallel != null)
 				{
 					return dramaParallel;
@@ -163,14 +163,14 @@ public class DramaTimeline : DramaTimelineTaskBase
 		return null;
 	}
 
-	public void FindDramas<T>(ref List<T> _1) where T : DramaBase
+	public void FindDramas<T>(ref List<T> p1) where T : DramaBase
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("dramas==null");
 			return;
 		}
-		_1.Clear();
+		p1.Clear();
 		foreach (DramaSequence dramaSequence in m_dramaSequenceList)
 		{
 			if (dramaSequence == null)
@@ -180,11 +180,11 @@ public class DramaTimeline : DramaTimelineTaskBase
 			BattleObjectPool.BattleObjectPoolHandle battleObjectPoolHandle = Singleton<BattleObjectPool>.Instance.FetchWithHandle<List<T>>();
 			try
 			{
-				List<T> _2 = battleObjectPoolHandle.m_data as List<T>;
-				dramaSequence.FindDramas(ref _2);
-				if (_2.Count > 0)
+				List<T> p2 = battleObjectPoolHandle.m_data as List<T>;
+				dramaSequence.FindDramas(ref p2);
+				if (p2.Count > 0)
 				{
-					_1.AddRange(_2);
+					p1.AddRange(p2);
 				}
 			}
 			finally
@@ -228,11 +228,11 @@ public class DramaTimeline : DramaTimelineTaskBase
 		return list;
 	}
 
-	public void Through(Action<DramaBase> _1)
+	public void Through(Action<DramaBase> p1)
 	{
 		foreach (DramaSequence dramaSequence in m_dramaSequenceList)
 		{
-			dramaSequence?.Through(_1);
+			dramaSequence?.Through(p1);
 		}
 	}
 

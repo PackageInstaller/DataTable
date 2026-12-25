@@ -11,9 +11,9 @@ public class HotSpringGameStartGameReqNetTask : NetWorkTaskBase<HotSpringGameSta
 
 	public int m_startRandomSeed;
 
-	public HotSpringGameStartGameReqNetTask(int _1)
+	public HotSpringGameStartGameReqNetTask(int p1)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,11 +34,11 @@ public class HotSpringGameStartGameReqNetTask : NetWorkTaskBase<HotSpringGameSta
 		return GameStaticVar.playerContext.SendHotSpringStartGameReq(m_levelId);
 	}
 
-	protected void OnNetWorkAck(int _1, int _1, int _1, List<int> _1)
+	protected void OnNetWorkAck(int p1, int p2, int p3, List<int> p4)
 	{
-		Result = _1;
-		m_startRandomSeed = _1;
-		m_randomRoles = _1;
+		Result = p1;
+		m_startRandomSeed = p3;
+		m_randomRoles = p4;
 		OnTransactionComplete();
 	}
 }

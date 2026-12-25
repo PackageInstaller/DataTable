@@ -83,43 +83,43 @@ public class CookingMiniGameSelectMenuUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_foodOption.SetActiveSafely(_1: false);
+		m_foodOption.SetActiveSafely(p2: false);
 		m_foodOptionPool.Setup(m_foodOption.gameObject, m_foodOptionParent);
-		m_foodOption.SetActiveSafely(_1: false);
+		m_foodOption.SetActiveSafely(p2: false);
 		m_autoCookPanelCtrl = GameObjectUtility.AddControllerToGameObject<CookingGameFastTrackUIController>(m_fasttrackPanel);
 		m_autoCookPanelCtrl.EventOnConfirmAutoCookFood += OnAutoCookPanelConfirmClicked;
-		m_autoCookPanelCtrl.SetActiveSafely(_1: false);
+		m_autoCookPanelCtrl.SetActiveSafely(p2: false);
 		m_secretDishPanelCtrl = GameObjectUtility.AddControllerToGameObject<CookingGameSecretDishPanel>(m_keyTipsPanel);
 	}
 
-	public UIProcess CreateMainUIProcess(string _1)
+	public UIProcess CreateMainUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, p1);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public UIProcess CreateAutoCookUIProcess(string _1)
+	public UIProcess CreateAutoCookUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_autoCookPanelState, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_autoCookPanelState, p1);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<ConfigDataFoodInfo> _1, CookingHomeBuilding _1)
+	public void UpdateView(List<ConfigDataFoodInfo> p1, CookingHomeBuilding p2)
 	{
-		m_cookingInterface = _1;
+		m_cookingInterface = p2;
 		m_foodOptionPool.Deactive();
-		foreach (ConfigDataFoodInfo item in _1)
+		foreach (ConfigDataFoodInfo item in p1)
 		{
-			CookingGameMenuItemUIController cookingGameMenuItemUIController = m_foodOptionPool.Allocate(out var _2);
-			if (_2)
+			CookingGameMenuItemUIController cookingGameMenuItemUIController = m_foodOptionPool.Allocate(out var p3);
+			if (p3)
 			{
 				cookingGameMenuItemUIController.InitItemIconController(OnIngredientItemIconClicked);
 				cookingGameMenuItemUIController.EventOnItemClicked += OnFoodOptionClicked;
 				cookingGameMenuItemUIController.EventOnSecretRecipeIconClicked += OnSecretBtnClicked;
 			}
-			cookingGameMenuItemUIController.UpdateView(item, _1);
+			cookingGameMenuItemUIController.UpdateView(item, p2);
 		}
-		m_secretValue.text = _1.GetDailyCookingDeliciousCount().ToString();
+		m_secretValue.text = p2.GetDailyCookingDeliciousCount().ToString();
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_HomeCookingDelicousDailyLimit);
 		m_secretLimitValue.text = $"/{configDataConfigableConstInt}";
 		if (m_foodOptionPool.GetList().Count == 0)
@@ -129,8 +129,8 @@ public class CookingMiniGameSelectMenuUIController : UIControllerBase
 		}
 		if (m_curSelectedItem == null)
 		{
-			CookingGameMenuItemUIController cookingGameMenuItemUIController2 = m_foodOptionPool.GetList().get_Item(0);
-			Select(cookingGameMenuItemUIController2);
+			CookingGameMenuItemUIController p4 = m_foodOptionPool.GetList().get_Item(0);
+			Select(p4);
 		}
 		else
 		{
@@ -139,9 +139,9 @@ public class CookingMiniGameSelectMenuUIController : UIControllerBase
 		UpdateAchievementRedPoint();
 	}
 
-	public void UpdateStorageButton(bool _1)
+	public void UpdateStorageButton(bool p1)
 	{
-		m_storageButton.SetActiveSafely(_1);
+		m_storageButton.SetActiveSafely(p1);
 	}
 
 	public void UpdateAchievementRedPoint()
@@ -173,64 +173,64 @@ public class CookingMiniGameSelectMenuUIController : UIControllerBase
 		return m_curSelectedItem.m_foodCfg.ID;
 	}
 
-	private void OnAutoCookPanelConfirmClicked(int _1, int _1)
+	private void OnAutoCookPanelConfirmClicked(int p1, int p2)
 	{
 		if (EventOnAutoCookStart != null)
 		{
-			EventOnAutoCookStart(_1, _1);
+			EventOnAutoCookStart(p1, p2);
 		}
 	}
 
-	private void OnIngredientItemIconClicked(UIControllerBase _1)
+	private void OnIngredientItemIconClicked(UIControllerBase p1)
 	{
 		if (EventOnItemIconClicked != null)
 		{
-			EventOnItemIconClicked(_1);
+			EventOnItemIconClicked(p1);
 		}
 	}
 
-	private void OnSecretBtnClicked(CookingGameMenuItemUIController _1)
+	private void OnSecretBtnClicked(CookingGameMenuItemUIController p1)
 	{
-		ConfigDataFoodInfo foodCfg = _1.m_foodCfg;
+		ConfigDataFoodInfo foodCfg = p1.m_foodCfg;
 		m_secretDishPanelCtrl.UpdateView(foodCfg, m_cookingInterface);
 	}
 
-	private void OnFoodOptionClicked(CookingGameMenuItemUIController _1)
+	private void OnFoodOptionClicked(CookingGameMenuItemUIController p1)
 	{
-		Select(_1);
+		Select(p1);
 	}
 
-	private void Select(CookingGameMenuItemUIController _1)
+	private void Select(CookingGameMenuItemUIController p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		m_curSelectedItem = _1;
+		m_curSelectedItem = p1;
 		foreach (CookingGameMenuItemUIController item in m_foodOptionPool.GetList())
 		{
 			item.SetNormalState();
 		}
-		_1.SetSelectState();
-		UpdateAutoCookStatus(m_cookingInterface, _1.m_foodCfg);
-		UpdateAutoCookPanel(m_cookingInterface, _1.m_foodCfg);
+		p1.SetSelectState();
+		UpdateAutoCookStatus(m_cookingInterface, p1.m_foodCfg);
+		UpdateAutoCookPanel(m_cookingInterface, p1.m_foodCfg);
 	}
 
-	private void UpdateAutoCookStatus(CookingHomeBuilding _1, ConfigDataFoodInfo _1)
+	private void UpdateAutoCookStatus(CookingHomeBuilding p1, ConfigDataFoodInfo p2)
 	{
-		bool flag = _1.CanAutoCookFood(_1.ID);
+		bool flag = p1.CanAutoCookFood(p2.ID);
 		m_remindGroup.SetActiveSafely(flag);
 		m_autoCookButtonState.SetToUIStateExtra(flag ? "Normal" : "Grey");
-		bool flag2 = HomeUpgradeUtility.IsNeedMaterialSufficient(_1.Materials, out var _);
+		bool flag2 = HomeUpgradeUtility.IsNeedMaterialSufficient(p2.Materials, out var _);
 		if (!flag)
 		{
-			m_bubbleState.SetActiveSafely(_1: false);
+			m_bubbleState.SetActiveSafely(p2: false);
 		}
 		else
 		{
 			m_bubbleState.SetToUIStateExtra(flag2 ? "Normal" : "Lack");
 		}
-		m_remindText.text = MiniGameUtility.CalcMaxAutoCookableDish(_1, _1).ToString();
+		m_remindText.text = MiniGameUtility.CalcMaxAutoCookableDish(p2, p1).ToString();
 	}
 
 	public void UpdateAutoCookPanel()
@@ -238,8 +238,8 @@ public class CookingMiniGameSelectMenuUIController : UIControllerBase
 		UpdateAutoCookPanel(m_cookingInterface, m_curSelectedItem.m_foodCfg);
 	}
 
-	private void UpdateAutoCookPanel(CookingHomeBuilding _1, ConfigDataFoodInfo _1)
+	private void UpdateAutoCookPanel(CookingHomeBuilding p1, ConfigDataFoodInfo p2)
 	{
-		m_autoCookPanelCtrl.UpdateView(_1, _1);
+		m_autoCookPanelCtrl.UpdateView(p2, p1);
 	}
 }

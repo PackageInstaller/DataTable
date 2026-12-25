@@ -35,29 +35,29 @@ public class JiuRuTowerSelectButtonController : UIControllerBase
 		SetButtonClickListener("m_button", OnButtonClick);
 	}
 
-	public void Init(JiuruTowerType _1, Action<JiuruTowerType> _1)
+	public void Init(JiuruTowerType p1, Action<JiuruTowerType> p2)
 	{
-		Type = _1;
+		Type = p1;
 		EventOnButtonClick = null;
-		EventOnButtonClick += _1;
-		m_stateCtrl.SetToUIStateExtra("Grey", true);
+		EventOnButtonClick += p2;
+		m_stateCtrl.SetToUIStateExtra("Grey", p2: true);
 	}
 
-	public void UpdateItem(JiuruTowerType _1)
+	public void UpdateItem(JiuruTowerType p1)
 	{
 		if (JiuRuTowerUtil.CheckTowerTypeUnlock(Type))
 		{
 			CommonUIStateController stateCtrl = m_stateCtrl;
-			string text;
-			if (Type == _1)
+			string p2;
+			if (Type == p1)
 			{
-				text = "Normal";
+				p2 = "Normal";
 			}
 			else
 			{
-				text = (JiuRuTowerUtil.CheckTowerOpen(Type) ? "Grey" : "Lcok");
+				p2 = (JiuRuTowerUtil.CheckTowerOpen(Type) ? "Grey" : "Lcok");
 			}
-			stateCtrl.SetToUIStateExtra(text, false, false);
+			stateCtrl.SetToUIStateExtra(p2, p2: false, p3: false);
 		}
 		else
 		{
@@ -69,13 +69,13 @@ public class JiuRuTowerSelectButtonController : UIControllerBase
 			Debug.LogError($"JiuRuTowerUIController.Update TowerType without TowerInfo Type:{Type.ToString()}");
 			return;
 		}
-		m_nameText.text = ConfigDataUtils._0024MGb(towerInfoByTowerType.NameStrKey);
-		int num = PlayerContext.GamePlayer._0024gAe(Type);
+		m_nameText.text = ConfigDataUtils._0024Shb(towerInfoByTowerType.NameStrKey);
+		int num = PlayerContext.GamePlayer._0024iBe(Type);
 		m_levelValueText.SetActiveSafely(num > 0);
-		m_levelValueText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LayerUnit), num);
+		m_levelValueText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LayerUnit), num);
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (EventOnButtonClick != null)
 		{

@@ -5,27 +5,27 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufAttachBuf2SrcActorImm : ActorBufAttachBuf2SrcActor
 {
-	public ActorBufAttachBuf2SrcActorImm(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAttachBuf2SrcActorImm(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
-		_0024tkC();
+		base._0024glC(p1);
+		_0024QlC();
 	}
 
-	public override void _0024LkC()
+	public override void _0024jlC()
 	{
 		if (_0024zJ())
 		{
 			_0024ZJ();
 		}
-		base._0024LkC();
+		base._0024jlC();
 	}
 
-	protected override bool _0024OkC()
+	protected override bool _0024mlC()
 	{
 		return _0024zJ();
 	}
@@ -46,18 +46,18 @@ public class ActorBufAttachBuf2SrcActorImm : ActorBufAttachBuf2SrcActor
 		{
 			return;
 		}
-		List<ActorBufBase> list = battleActorChar._0024PgC();
+		List<ActorBufBase> list = battleActorChar._0024LhC();
 		List<ActorBufBase> list2 = new List<ActorBufBase>();
 		foreach (ActorBufBase item in list)
 		{
-			if (item._0024wK() == _0024NkC() && item._0024Cl() == this)
+			if (item._0024wK() == _0024llC() && item._0024Cl() == this)
 			{
 				list2.Add(item);
 			}
 		}
 		foreach (ActorBufBase item2 in list2)
 		{
-			battleActorChar._0024fGC(item2);
+			battleActorChar._0024bHC(item2);
 		}
 	}
 }

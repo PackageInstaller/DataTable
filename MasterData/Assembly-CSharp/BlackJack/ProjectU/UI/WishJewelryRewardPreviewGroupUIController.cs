@@ -23,41 +23,41 @@ public class WishJewelryRewardPreviewGroupUIController : UIControllerBase
 
 	public event Action<GameObject, int> EventOnRewardItemClick;
 
-	public void Init(GameObject _1)
+	public void Init(GameObject p1)
 	{
-		m_itemObj = _1;
+		m_itemObj = p1;
 		m_itemPool.Setup(m_itemObj, m_itemRoot);
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		m_text.SetTextSafely(UIUtility.GetComplexChineseNumber(_1 + 1));
+		m_text.SetTextSafely(UIUtility.GetComplexChineseNumber(p1 + 1));
 		m_itemPool.Deactive();
-		ConfigDataWishJewelryPoolInfo configDataWishJewelryPoolInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryPoolInfo(_1);
+		ConfigDataWishJewelryPoolInfo configDataWishJewelryPoolInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryPoolInfo(p2);
 		if (configDataWishJewelryPoolInfo == null)
 		{
 			return;
 		}
-		WishJewelryPoolInfo poolInfo = WishJewelryUIUtil.GetPoolInfo(_1);
+		WishJewelryPoolInfo poolInfo = WishJewelryUIUtil.GetPoolInfo(p2);
 		foreach (int item in ConfigDataLoader.Instance.GetConfigDataWishJewelryGroupInfo(configDataWishJewelryPoolInfo.CoreGroupID).Items)
 		{
-			bool _2 = false;
-			WishJewelrySelectItemUIController wishJewelrySelectItemUIController = m_itemPool.Allocate(out _2);
-			if (_2)
+			bool p3 = false;
+			WishJewelrySelectItemUIController wishJewelrySelectItemUIController = m_itemPool.Allocate(out p3);
+			if (p3)
 			{
 				wishJewelrySelectItemUIController.InitItem(OnRewardItemClick);
 			}
 			wishJewelrySelectItemUIController.UpdateItem(item);
-			wishJewelrySelectItemUIController.RefreshItem(_1: false, _1: false, poolInfo.SelectedCoreItemIds.Contains(item));
-			_1++;
+			wishJewelrySelectItemUIController.RefreshItem(p1: false, p2: false, poolInfo.SelectedCoreItemIds.Contains(item));
+			p1++;
 		}
 	}
 
-	private void OnRewardItemClick(GameObject _1, int _1)
+	private void OnRewardItemClick(GameObject p1, int p2)
 	{
 		if (EventOnRewardItemClick != null)
 		{
-			EventOnRewardItemClick(_1, _1);
+			EventOnRewardItemClick(p1, p2);
 		}
 	}
 }

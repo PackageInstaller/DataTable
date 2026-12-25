@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompCliqueChallenge : GamePlayerCompCliqueChallengeBase, IGamePlayerCompCliqueChallenge, IGamePlayerCompCliqueChallengeBase, IGamePlayerComp, IGamePlayerCliqueChallengeBase, IGamePlayerCliqueChallenge
 {
-	private IGamePlayerCompBag _0024ZCb;
+	private IGamePlayerCompBag _0024xdb;
 
-	public GamePlayerCompCliqueChallenge(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompCliqueChallenge(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -20,136 +20,136 @@ public class GamePlayerCompCliqueChallenge : GamePlayerCompCliqueChallengeBase, 
 		{
 			return false;
 		}
-		_0024ZCb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
+		_0024xdb = _0024NrB()._0024aQD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public override void _0024sUd(int _1, int _1, out bool _1, out List<BagItem> _1)
+	public override void _0024uVd(int p1, int p2, out bool p3, out List<BagItem> p4)
 	{
-		base._0024sUd(_1, _1, out _1, out _1);
-		bool flag = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(_1)?.IsAccumulateTimes ?? false;
-		m_cliqueChallenge.AfterSweep(flag);
+		base._0024uVd(p1, p2, out p3, out p4);
+		bool p5 = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(p1)?.IsAccumulateTimes ?? false;
+		m_cliqueChallenge.AfterSweep(p5);
 	}
 
-	public void _0024SUd(int _1, bool _1)
+	public void _0024UVd(int p1, bool p2)
 	{
-		_0024xPB(_1, _1);
+		_0024FQB(p1, p2);
 	}
 
-	public void _0024tUd(int _1, bool _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, out CliqueChallengeBattleFinishInterfaceInfo _1)
+	public void _0024vVd(int p1, bool p2, BattleRecord p3, bool p4, List<int> p5, List<BagItem> p6, out CliqueChallengeBattleFinishInterfaceInfo p7)
 	{
 		IGamePlayerCompBattle gamePlayerCompBattle = m_compBattleBase as IGamePlayerCompBattle;
-		BattleResultStatInfo battleResultStatInfo = gamePlayerCompBattle._0024OTd();
-		BattleType battleType = m_compBattleBase._0024iJd();
-		_1 = new CliqueChallengeBattleFinishInterfaceInfo();
-		_1.LevelId = _1;
-		_1.FirstPass = _1;
-		_1.IsWin = _1;
-		_1.GainAchievements.AddRange(_1);
-		if (_1 != null)
+		BattleResultStatInfo battleResultStatInfo = gamePlayerCompBattle._0024QUd();
+		BattleType p8 = m_compBattleBase._0024kKd();
+		p7 = new CliqueChallengeBattleFinishInterfaceInfo();
+		p7.LevelId = p1;
+		p7.FirstPass = p2;
+		p7.IsWin = p4;
+		p7.GainAchievements.AddRange(p5);
+		if (p6 != null)
 		{
-			_1.CompletedRewards.AddRange(_1);
+			p7.CompletedRewards.AddRange(p6);
 		}
-		if (_1 != null && _1.m_battleState > 4)
+		if (p3 != null && p3.m_battleState > 4)
 		{
-			string text = m_compBasicCtxBase._0024ojD();
+			string text = m_compBasicCtxBase._0024qkD();
 			List<int> value = null;
-			if ((battleResultStatInfo != null) & _1)
+			if ((battleResultStatInfo != null) & p4)
 			{
 				battleResultStatInfo.m_userId2FormationCharIds.TryGetValue(text, out value);
 			}
-			int num = battleResultStatInfo?.m_battleTurnCount ?? 0;
+			int p9 = battleResultStatInfo?.m_battleTurnCount ?? 0;
 			List<int> list = new List<int>();
 			if (battleResultStatInfo != null)
 			{
-				list.AddRange(battleResultStatInfo._0024LEb(text));
+				list.AddRange(battleResultStatInfo._0024Rfb(text));
 			}
-			_0024XPB(_1, _1, _1, _1, num, list);
-			if (_1 != null && _1.Count > 0)
+			_0024gQB(p1, p4, p2, p5, p9, list);
+			if (p6 != null && p6.Count > 0)
 			{
-				(m_compBagBase as IGamePlayerCompBag)._0024Ptd(_1);
+				(m_compBagBase as IGamePlayerCompBag)._0024Rud(p6);
 			}
-			if (_1 && battleResultStatInfo != null)
+			if (p4 && battleResultStatInfo != null)
 			{
-				gamePlayerCompBattle._0024Ckd(battleType, _1, battleResultStatInfo._0024MEb());
+				gamePlayerCompBattle._0024Eld(p8, p3, battleResultStatInfo._0024Sfb());
 			}
 		}
 	}
 
-	public void _0024TUd(CliqueChallengeEventInfo _1)
+	public void _0024VVd(CliqueChallengeEventInfo p1)
 	{
-		_0024yPB(_1);
+		_0024GQB(p1);
 	}
 
-	public void _0024uUd(List<CliqueChallengeEventInfo> _1)
+	public void _0024wVd(List<CliqueChallengeEventInfo> p1)
 	{
-		_0024YPB(_1);
+		_0024hQB(p1);
 	}
 
-	public void _0024UUd(List<CliqueChallengeCliqueType> _1, int _1, List<BagItem> _1)
+	public void _0024WVd(List<CliqueChallengeCliqueType> p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != null && _1.Count > 0)
+		if (p3 != null && p3.Count > 0)
 		{
-			(m_compBagBase as IGamePlayerCompBag)._0024Ptd(_1);
+			(m_compBagBase as IGamePlayerCompBag)._0024Rud(p3);
 		}
-		_0024EqB(_1, _1);
+		_0024nQB(p1, p2);
 	}
 
-	public void _0024vUd(List<BagItem> _1)
+	public void _0024xVd(List<BagItem> p1)
 	{
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
-			(m_compBagBase as IGamePlayerCompBag)._0024Ptd(_1);
+			(m_compBagBase as IGamePlayerCompBag)._0024Rud(p1);
 		}
-		_0024eqB();
+		_0024MQB();
 	}
 
-	public CliqueChallengeEventInfo _0024VUd(int _1)
+	public CliqueChallengeEventInfo _0024XVd(int p1)
 	{
-		return m_cliqueChallenge.GetCliqueChallengeEventInfo(_1);
+		return m_cliqueChallenge.GetCliqueChallengeEventInfo(p1);
 	}
 
-	public CliqueChallenge _0024wUd()
+	public CliqueChallenge _0024yVd()
 	{
 		return m_cliqueChallenge;
 	}
 
-	public int _0024WUd()
+	public int _0024YVd()
 	{
-		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CliqueChallengeSweepTimesDailyRecoverCount) + m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_CliqueChallengeSweepDailyRecoverTimes);
+		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CliqueChallengeSweepTimesDailyRecoverCount) + m_compResourceBase._0024dAe(MonthCardEffectType.MonthCardEffectType_CliqueChallengeSweepDailyRecoverTimes);
 	}
 
-	public int _0024xUd()
+	public int _0024zVd()
 	{
-		if (m_compFuncOpenBase._0024BUD(GameFunctionType.GameFunctionType_FuSangShu))
+		if (m_compFuncOpenBase._0024DVD(GameFunctionType.GameFunctionType_FuSangShu))
 		{
-			return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CliqueChallengeCollectTimesDailyRecoverCount) + m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_CliqueChallengeCollectDailyRecoverTimes) + _0024ROD();
+			return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CliqueChallengeCollectTimesDailyRecoverCount) + m_compResourceBase._0024dAe(MonthCardEffectType.MonthCardEffectType_CliqueChallengeCollectDailyRecoverTimes) + _0024TPD();
 		}
-		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CliqueChallengeCollectTimesDailyRecoverCount2) + m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_CliqueChallengeCollectDailyRecoverTimes) + _0024ROD();
+		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CliqueChallengeCollectTimesDailyRecoverCount2) + m_compResourceBase._0024dAe(MonthCardEffectType.MonthCardEffectType_CliqueChallengeCollectDailyRecoverTimes) + _0024TPD();
 	}
 
-	public CliqueChallengeCollectLimitOpenInfo _0024XUd(CliqueChallengeCliqueType _1)
+	public CliqueChallengeCollectLimitOpenInfo _0024ZVd(CliqueChallengeCliqueType p1)
 	{
-		return m_dc._0024XVe(_1);
+		return m_dc._0024Mxe(p1);
 	}
 
-	public void _0024yUd(int _1, List<BagItem> _1)
+	public void _0024awd(int p1, List<BagItem> p2)
 	{
-		_0024ZCb._0024Ptd(_1, GameFunctionType.GameFunctionType_CliqueChallenge);
-		ConfigDataCliqueChallengeSMatchInfo configDataCliqueChallengeSMatchInfo = _0024OOD();
+		_0024xdb._0024Rud(p2, GameFunctionType.GameFunctionType_CliqueChallenge);
+		ConfigDataCliqueChallengeSMatchInfo configDataCliqueChallengeSMatchInfo = _0024QPD();
 		if (configDataCliqueChallengeSMatchInfo != null)
 		{
-			m_dc._0024VVe(configDataCliqueChallengeSMatchInfo.ActivityId, _1);
+			m_dc._0024Kxe(configDataCliqueChallengeSMatchInfo.ActivityId, p1);
 		}
 	}
 
-	public void _0024YUd(int _1, int _1, List<BagItem> _1)
+	public void _0024Awd(int p1, int p2, List<BagItem> p3)
 	{
-		_0024ZCb._0024Ptd(_1, GameFunctionType.GameFunctionType_CliqueChallenge);
-		ConfigDataCliqueChallengeSMatchChallengeInfo configDataCliqueChallengeSMatchChallengeInfo = _0024QOD().Find((ConfigDataCliqueChallengeSMatchChallengeInfo configDataCliqueChallengeSMatchChallengeInfo2) => configDataCliqueChallengeSMatchChallengeInfo2.ID == _1);
+		_0024xdb._0024Rud(p3, GameFunctionType.GameFunctionType_CliqueChallenge);
+		ConfigDataCliqueChallengeSMatchChallengeInfo configDataCliqueChallengeSMatchChallengeInfo = _0024SPD().Find((ConfigDataCliqueChallengeSMatchChallengeInfo configDataCliqueChallengeSMatchChallengeInfo2) => configDataCliqueChallengeSMatchChallengeInfo2.ID == p1);
 		if (configDataCliqueChallengeSMatchChallengeInfo != null)
 		{
-			m_dc._0024WVe(configDataCliqueChallengeSMatchChallengeInfo.ActivityId, _1, _1);
+			m_dc._0024Lxe(configDataCliqueChallengeSMatchChallengeInfo.ActivityId, p1, p2);
 		}
 	}
 }

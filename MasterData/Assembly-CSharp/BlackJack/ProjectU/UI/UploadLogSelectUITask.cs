@@ -49,11 +49,11 @@ public sealed class UploadLogSelectUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static UploadLogSelectUITask StartUITask(Action<int> _1, Action<bool> _1 = null)
+	public static UploadLogSelectUITask StartUITask(Action<int> p1, Action<bool> p2 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(UploadLogSelectUITask).Name);
-		uIIntentCustom.SetParam("OnConfirmDays", _1);
-		UploadLogSelectUITask obj = UIManager.Instance.StartUITask(uIIntentCustom, _1: true, _1: false, null, _1) as UploadLogSelectUITask;
+		uIIntentCustom.SetParam("OnConfirmDays", p1);
+		UploadLogSelectUITask obj = UIManager.Instance.StartUITask(uIIntentCustom, p2: true, p3: false, null, p2) as UploadLogSelectUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start UploadLogSelectUITask failed.");
@@ -61,27 +61,27 @@ public sealed class UploadLogSelectUITask : UITask
 		return obj;
 	}
 
-	public UploadLogSelectUITask(string _1)
+	public UploadLogSelectUITask(string p1)
 		: base(typeof(UploadLogSelectUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnNewIntent(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -113,7 +113,7 @@ public sealed class UploadLogSelectUITask : UITask
 			m_mainCtrl.RefreshSelectedDays(m_selectedDays);
 			if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 			{
-				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			}
 		}
 	}
@@ -124,38 +124,38 @@ public sealed class UploadLogSelectUITask : UITask
 		base.ClearAllContextAndRes();
 	}
 
-	private void InitDataFromUIIntent(UIIntentCustom _1)
+	private void InitDataFromUIIntent(UIIntentCustom p1)
 	{
 		m_selectedDays = 3;
 		m_isClosing = false;
 		m_onConfirmDays = null;
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_onConfirmDays = _1.GetClassParam<Action<int>>("OnConfirmDays");
-			_1.SetParam("OnConfirmDays", null);
+			m_onConfirmDays = p1.GetClassParam<Action<int>>("OnConfirmDays");
+			p1.SetParam("OnConfirmDays", null);
 		}
 	}
 
-	private void OnThreeDaysClick(UIControllerBase _1)
+	private void OnThreeDaysClick(UIControllerBase p1)
 	{
 		SelectDays(3);
 	}
 
-	private void OnTenDaysClick(UIControllerBase _1)
+	private void OnTenDaysClick(UIControllerBase p1)
 	{
 		SelectDays(10);
 	}
 
-	private void SelectDays(int _1)
+	private void SelectDays(int p1)
 	{
-		if (!m_isClosing && m_selectedDays != _1)
+		if (!m_isClosing && m_selectedDays != p1)
 		{
-			m_selectedDays = _1;
+			m_selectedDays = p1;
 			m_mainCtrl?.RefreshSelectedDays(m_selectedDays);
 		}
 	}
 
-	private void OnConfirmClick(UIControllerBase _1)
+	private void OnConfirmClick(UIControllerBase p1)
 	{
 		if (m_isClosing)
 		{
@@ -178,7 +178,7 @@ public sealed class UploadLogSelectUITask : UITask
 		});
 	}
 
-	private void OnCancelClick(UIControllerBase _1)
+	private void OnCancelClick(UIControllerBase p1)
 	{
 		if (!m_isClosing)
 		{
@@ -187,28 +187,28 @@ public sealed class UploadLogSelectUITask : UITask
 		}
 	}
 
-	private void CloseAndPause(Action _1)
+	private void CloseAndPause(Action p1)
 	{
 		m_isClosing = true;
-		UIProcess uIProcess = ((m_mainCtrl != null) ? m_mainCtrl.GetShowOrCloseUIProcess(_1: false) : null);
+		UIProcess uIProcess = ((m_mainCtrl != null) ? m_mainCtrl.GetShowOrCloseUIProcess(p1: false) : null);
 		if (uIProcess == null)
 		{
 			Pause();
-			_1?.Invoke();
+			p1?.Invoke();
 			return;
 		}
-		PlayUIProcess(uIProcess, _1: true, delegate
+		PlayUIProcess(uIProcess, p2: true, (UIProcess uIProcess2, bool flag) =>
 		{
 			Pause();
-			_1?.Invoke();
+			p1?.Invoke();
 		});
 	}
 
-	private bool IsValidUploadDays(int _1)
+	private bool IsValidUploadDays(int p1)
 	{
-		if (_1 != 3)
+		if (p1 != 3)
 		{
-			return _1 == 10;
+			return p1 == 10;
 		}
 		return true;
 	}

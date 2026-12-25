@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class NoviceSpeedBuffInfo
 {
 	[CompilerGenerated]
-	private int _0024NKA;
+	private int _0024GlA;
 
 	[CompilerGenerated]
-	private DateTime _0024oKA;
+	private DateTime _0024hlA;
 
 	[CompilerGenerated]
-	private DateTime _0024OKA;
+	private DateTime _0024HlA;
 
 	public int SrcActivityId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024NKA;
+			return _0024GlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NKA = value;
+			_0024GlA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class NoviceSpeedBuffInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024oKA;
+			return _0024hlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oKA = value;
+			_0024hlA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class NoviceSpeedBuffInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OKA;
+			return _0024HlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OKA = value;
+			_0024HlA = value;
 		}
 	}
 }

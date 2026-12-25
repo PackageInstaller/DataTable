@@ -268,7 +268,7 @@ public sealed class ConfigDataSwordCompetitionPointInfo : IMessage<ConfigDataSwo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSwordCompetitionPointInfo()
@@ -276,25 +276,25 @@ public sealed class ConfigDataSwordCompetitionPointInfo : IMessage<ConfigDataSwo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSwordCompetitionPointInfo(ConfigDataSwordCompetitionPointInfo _1)
+	public ConfigDataSwordCompetitionPointInfo(ConfigDataSwordCompetitionPointInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		NameNums_ = _1.NameNums_.Clone();
-		UnlockPointIds_ = _1.UnlockPointIds_.Clone();
-		SwordCompetitionType_ = _1.SwordCompetitionType_;
-		HeadImage_ = _1.HeadImage_;
-		PointState_ = _1.PointState_;
-		SwordCompetitionBattleId_ = _1.SwordCompetitionBattleId_;
-		DialogPointId_ = _1.DialogPointId_;
-		DialogPointRewardDropId_ = _1.DialogPointRewardDropId_;
-		DialogBeforeId_ = _1.DialogBeforeId_;
-		DialogAfterId_ = _1.DialogAfterId_;
-		LoadInVideoId_ = _1.LoadInVideoId_;
-		LoadOutVideoId_ = _1.LoadOutVideoId_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		NameNums_ = p1.NameNums_.Clone();
+		UnlockPointIds_ = p1.UnlockPointIds_.Clone();
+		SwordCompetitionType_ = p1.SwordCompetitionType_;
+		HeadImage_ = p1.HeadImage_;
+		PointState_ = p1.PointState_;
+		SwordCompetitionBattleId_ = p1.SwordCompetitionBattleId_;
+		DialogPointId_ = p1.DialogPointId_;
+		DialogPointRewardDropId_ = p1.DialogPointRewardDropId_;
+		DialogBeforeId_ = p1.DialogBeforeId_;
+		DialogAfterId_ = p1.DialogAfterId_;
+		LoadInVideoId_ = p1.LoadInVideoId_;
+		LoadOutVideoId_ = p1.LoadOutVideoId_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -304,83 +304,83 @@ public sealed class ConfigDataSwordCompetitionPointInfo : IMessage<ConfigDataSwo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSwordCompetitionPointInfo);
+		return Equals(p1 as ConfigDataSwordCompetitionPointInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSwordCompetitionPointInfo _1)
+	public bool Equals(ConfigDataSwordCompetitionPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (!NameNums_.Equals(_1.NameNums_))
+		if (!NameNums_.Equals(p1.NameNums_))
 		{
 			return false;
 		}
-		if (!UnlockPointIds_.Equals(_1.UnlockPointIds_))
+		if (!UnlockPointIds_.Equals(p1.UnlockPointIds_))
 		{
 			return false;
 		}
-		if (SwordCompetitionType != _1.SwordCompetitionType)
+		if (SwordCompetitionType != p1.SwordCompetitionType)
 		{
 			return false;
 		}
-		if (HeadImage != _1.HeadImage)
+		if (HeadImage != p1.HeadImage)
 		{
 			return false;
 		}
-		if (PointState != _1.PointState)
+		if (PointState != p1.PointState)
 		{
 			return false;
 		}
-		if (SwordCompetitionBattleId != _1.SwordCompetitionBattleId)
+		if (SwordCompetitionBattleId != p1.SwordCompetitionBattleId)
 		{
 			return false;
 		}
-		if (DialogPointId != _1.DialogPointId)
+		if (DialogPointId != p1.DialogPointId)
 		{
 			return false;
 		}
-		if (DialogPointRewardDropId != _1.DialogPointRewardDropId)
+		if (DialogPointRewardDropId != p1.DialogPointRewardDropId)
 		{
 			return false;
 		}
-		if (DialogBeforeId != _1.DialogBeforeId)
+		if (DialogBeforeId != p1.DialogBeforeId)
 		{
 			return false;
 		}
-		if (DialogAfterId != _1.DialogAfterId)
+		if (DialogAfterId != p1.DialogAfterId)
 		{
 			return false;
 		}
-		if (LoadInVideoId != _1.LoadInVideoId)
+		if (LoadInVideoId != p1.LoadInVideoId)
 		{
 			return false;
 		}
-		if (LoadOutVideoId != _1.LoadOutVideoId)
+		if (LoadOutVideoId != p1.LoadOutVideoId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -455,78 +455,78 @@ public sealed class ConfigDataSwordCompetitionPointInfo : IMessage<ConfigDataSwo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
-		NameNums_.WriteTo(_1, _repeated_NameNums_codec);
-		UnlockPointIds_.WriteTo(_1, _repeated_UnlockPointIds_codec);
+		NameNums_.WriteTo(p1, _repeated_NameNums_codec);
+		UnlockPointIds_.WriteTo(p1, _repeated_UnlockPointIds_codec);
 		if (SwordCompetitionType != SwordCompetitionType.SwordCompetitionType_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)SwordCompetitionType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)SwordCompetitionType);
 		}
 		if (HeadImage.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(HeadImage);
+			p1.WriteRawTag(58);
+			p1.WriteString(HeadImage);
 		}
 		if (PointState.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(PointState);
+			p1.WriteRawTag(66);
+			p1.WriteString(PointState);
 		}
 		if (SwordCompetitionBattleId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SwordCompetitionBattleId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SwordCompetitionBattleId);
 		}
 		if (DialogPointId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(DialogPointId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(DialogPointId);
 		}
 		if (DialogPointRewardDropId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(DialogPointRewardDropId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(DialogPointRewardDropId);
 		}
 		if (DialogBeforeId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(DialogBeforeId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(DialogBeforeId);
 		}
 		if (DialogAfterId != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(DialogAfterId);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(DialogAfterId);
 		}
 		if (LoadInVideoId != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(LoadInVideoId);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(LoadInVideoId);
 		}
 		if (LoadOutVideoId != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(LoadOutVideoId);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(LoadOutVideoId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -596,24 +596,24 @@ public sealed class ConfigDataSwordCompetitionPointInfo : IMessage<ConfigDataSwo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSwordCompetitionPointInfo _1)
+	public void MergeFrom(ConfigDataSwordCompetitionPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
 		if (NameNums_ == CommonFields.DefaultInts)
 		{
 			NameNums_ = CommonFields.TempInts;
-			NameNums_.Add(_1.NameNums_);
+			NameNums_.Add(p1.NameNums_);
 			if (NameNums_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -625,12 +625,12 @@ public sealed class ConfigDataSwordCompetitionPointInfo : IMessage<ConfigDataSwo
 		}
 		else
 		{
-			NameNums_.Add(_1.NameNums_);
+			NameNums_.Add(p1.NameNums_);
 		}
 		if (UnlockPointIds_ == CommonFields.DefaultInts)
 		{
 			UnlockPointIds_ = CommonFields.TempInts;
-			UnlockPointIds_.Add(_1.UnlockPointIds_);
+			UnlockPointIds_.Add(p1.UnlockPointIds_);
 			if (UnlockPointIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -642,78 +642,78 @@ public sealed class ConfigDataSwordCompetitionPointInfo : IMessage<ConfigDataSwo
 		}
 		else
 		{
-			UnlockPointIds_.Add(_1.UnlockPointIds_);
+			UnlockPointIds_.Add(p1.UnlockPointIds_);
 		}
-		if (_1.SwordCompetitionType != SwordCompetitionType.SwordCompetitionType_None)
+		if (p1.SwordCompetitionType != SwordCompetitionType.SwordCompetitionType_None)
 		{
-			SwordCompetitionType = _1.SwordCompetitionType;
+			SwordCompetitionType = p1.SwordCompetitionType;
 		}
-		if (_1.HeadImage.Length != 0)
+		if (p1.HeadImage.Length != 0)
 		{
-			HeadImage = _1.HeadImage;
+			HeadImage = p1.HeadImage;
 		}
-		if (_1.PointState.Length != 0)
+		if (p1.PointState.Length != 0)
 		{
-			PointState = _1.PointState;
+			PointState = p1.PointState;
 		}
-		if (_1.SwordCompetitionBattleId != 0)
+		if (p1.SwordCompetitionBattleId != 0)
 		{
-			SwordCompetitionBattleId = _1.SwordCompetitionBattleId;
+			SwordCompetitionBattleId = p1.SwordCompetitionBattleId;
 		}
-		if (_1.DialogPointId != 0)
+		if (p1.DialogPointId != 0)
 		{
-			DialogPointId = _1.DialogPointId;
+			DialogPointId = p1.DialogPointId;
 		}
-		if (_1.DialogPointRewardDropId != 0)
+		if (p1.DialogPointRewardDropId != 0)
 		{
-			DialogPointRewardDropId = _1.DialogPointRewardDropId;
+			DialogPointRewardDropId = p1.DialogPointRewardDropId;
 		}
-		if (_1.DialogBeforeId != 0)
+		if (p1.DialogBeforeId != 0)
 		{
-			DialogBeforeId = _1.DialogBeforeId;
+			DialogBeforeId = p1.DialogBeforeId;
 		}
-		if (_1.DialogAfterId != 0)
+		if (p1.DialogAfterId != 0)
 		{
-			DialogAfterId = _1.DialogAfterId;
+			DialogAfterId = p1.DialogAfterId;
 		}
-		if (_1.LoadInVideoId != 0)
+		if (p1.LoadInVideoId != 0)
 		{
-			LoadInVideoId = _1.LoadInVideoId;
+			LoadInVideoId = p1.LoadInVideoId;
 		}
-		if (_1.LoadOutVideoId != 0)
+		if (p1.LoadOutVideoId != 0)
 		{
-			LoadOutVideoId = _1.LoadOutVideoId;
+			LoadOutVideoId = p1.LoadOutVideoId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (NameNums_ == CommonFields.DefaultInts)
 				{
 					NameNums_ = CommonFields.TempInts;
-					NameNums_.AddEntriesFrom(_1, _repeated_NameNums_codec);
+					NameNums_.AddEntriesFrom(p1, _repeated_NameNums_codec);
 					if (NameNums_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -725,7 +725,7 @@ public sealed class ConfigDataSwordCompetitionPointInfo : IMessage<ConfigDataSwo
 				}
 				else
 				{
-					NameNums_.AddEntriesFrom(_1, _repeated_NameNums_codec);
+					NameNums_.AddEntriesFrom(p1, _repeated_NameNums_codec);
 				}
 				break;
 			case 40u:
@@ -733,7 +733,7 @@ public sealed class ConfigDataSwordCompetitionPointInfo : IMessage<ConfigDataSwo
 				if (UnlockPointIds_ == CommonFields.DefaultInts)
 				{
 					UnlockPointIds_ = CommonFields.TempInts;
-					UnlockPointIds_.AddEntriesFrom(_1, _repeated_UnlockPointIds_codec);
+					UnlockPointIds_.AddEntriesFrom(p1, _repeated_UnlockPointIds_codec);
 					if (UnlockPointIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -745,41 +745,41 @@ public sealed class ConfigDataSwordCompetitionPointInfo : IMessage<ConfigDataSwo
 				}
 				else
 				{
-					UnlockPointIds_.AddEntriesFrom(_1, _repeated_UnlockPointIds_codec);
+					UnlockPointIds_.AddEntriesFrom(p1, _repeated_UnlockPointIds_codec);
 				}
 				break;
 			case 48u:
-				SwordCompetitionType_ = (SwordCompetitionType)_1.ReadEnum();
+				SwordCompetitionType_ = (SwordCompetitionType)p1.ReadEnum();
 				break;
 			case 58u:
-				HeadImage = string.Intern(_1.ReadString());
+				HeadImage = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				PointState = string.Intern(_1.ReadString());
+				PointState = string.Intern(p1.ReadString());
 				break;
 			case 72u:
-				SwordCompetitionBattleId = _1.ReadInt32();
+				SwordCompetitionBattleId = p1.ReadInt32();
 				break;
 			case 80u:
-				DialogPointId = _1.ReadInt32();
+				DialogPointId = p1.ReadInt32();
 				break;
 			case 88u:
-				DialogPointRewardDropId = _1.ReadInt32();
+				DialogPointRewardDropId = p1.ReadInt32();
 				break;
 			case 96u:
-				DialogBeforeId = _1.ReadInt32();
+				DialogBeforeId = p1.ReadInt32();
 				break;
 			case 104u:
-				DialogAfterId = _1.ReadInt32();
+				DialogAfterId = p1.ReadInt32();
 				break;
 			case 112u:
-				LoadInVideoId = _1.ReadInt32();
+				LoadInVideoId = p1.ReadInt32();
 				break;
 			case 120u:
-				LoadOutVideoId = _1.ReadInt32();
+				LoadOutVideoId = p1.ReadInt32();
 				break;
 			case 130u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

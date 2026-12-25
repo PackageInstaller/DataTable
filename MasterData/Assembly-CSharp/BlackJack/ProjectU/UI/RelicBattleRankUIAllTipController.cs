@@ -26,29 +26,29 @@ public class RelicBattleRankUIAllTipController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_heroPool.Setup(m_charGroupObj, m_charGroupRoot);
-		m_charGroupObj.SetActiveSafely(_1: false);
+		m_charGroupObj.SetActiveSafely(p2: false);
 		m_backButton.onClick.AddListener(() =>
 		{
-			ShowOrHidePanel(false, false);
+			ShowOrHidePanel(p1: false, p2: false);
 		});
 	}
 
-	public void ShowOrHidePanel(bool _1, bool _1)
+	public void ShowOrHidePanel(bool p1, bool p2)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1);
+		m_stateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2);
 	}
 
-	public void UpdatePanel(RelicBattleCompletedInfo _1, int _1)
+	public void UpdatePanel(RelicBattleCompletedInfo p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		int num = 0;
-		foreach (RelicBattleLevelRecordInfo recordInfo in _1.RecordInfos)
+		int p3 = 0;
+		foreach (RelicBattleLevelRecordInfo recordInfo in p1.RecordInfos)
 		{
-			m_heroPool.Refresh(num++, out var _).UpdatePanel(recordInfo, _1, recordInfo.Damage);
+			m_heroPool.Refresh(p3++, out var _).UpdatePanel(recordInfo, p2, recordInfo.Damage);
 		}
-		m_heroPool.DeactiveFrom(num);
+		m_heroPool.DeactiveFrom(p3);
 	}
 }

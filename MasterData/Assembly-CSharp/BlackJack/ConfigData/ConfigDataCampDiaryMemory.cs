@@ -90,16 +90,16 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCampDiaryMemory(ConfigDataCampDiaryMemory _1)
+	public ConfigDataCampDiaryMemory(ConfigDataCampDiaryMemory p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MainRoleIds_ = _1.MainRoleIds_.Clone();
-		HeroIds_ = _1.HeroIds_.Clone();
-		ScenarioIds_ = _1.ScenarioIds_.Clone();
-		PassengerIds_ = _1.PassengerIds_.Clone();
-		memoryIds_ = _1.memoryIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MainRoleIds_ = p1.MainRoleIds_.Clone();
+		HeroIds_ = p1.HeroIds_.Clone();
+		ScenarioIds_ = p1.ScenarioIds_.Clone();
+		PassengerIds_ = p1.PassengerIds_.Clone();
+		memoryIds_ = p1.memoryIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -109,47 +109,47 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCampDiaryMemory);
+		return Equals(p1 as ConfigDataCampDiaryMemory);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCampDiaryMemory _1)
+	public bool Equals(ConfigDataCampDiaryMemory p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!MainRoleIds_.Equals(_1.MainRoleIds_))
+		if (!MainRoleIds_.Equals(p1.MainRoleIds_))
 		{
 			return false;
 		}
-		if (!HeroIds_.Equals(_1.HeroIds_))
+		if (!HeroIds_.Equals(p1.HeroIds_))
 		{
 			return false;
 		}
-		if (!ScenarioIds_.Equals(_1.ScenarioIds_))
+		if (!ScenarioIds_.Equals(p1.ScenarioIds_))
 		{
 			return false;
 		}
-		if (!PassengerIds_.Equals(_1.PassengerIds_))
+		if (!PassengerIds_.Equals(p1.PassengerIds_))
 		{
 			return false;
 		}
-		if (!memoryIds_.Equals(_1.memoryIds_))
+		if (!memoryIds_.Equals(p1.memoryIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -179,21 +179,21 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		MainRoleIds_.WriteTo(_1, _repeated_MainRoleIds_codec);
-		HeroIds_.WriteTo(_1, _repeated_HeroIds_codec);
-		ScenarioIds_.WriteTo(_1, _repeated_ScenarioIds_codec);
-		PassengerIds_.WriteTo(_1, _repeated_PassengerIds_codec);
-		memoryIds_.WriteTo(_1, _repeated_memoryIds_codec);
+		MainRoleIds_.WriteTo(p1, _repeated_MainRoleIds_codec);
+		HeroIds_.WriteTo(p1, _repeated_HeroIds_codec);
+		ScenarioIds_.WriteTo(p1, _repeated_ScenarioIds_codec);
+		PassengerIds_.WriteTo(p1, _repeated_PassengerIds_codec);
+		memoryIds_.WriteTo(p1, _repeated_memoryIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -218,20 +218,20 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCampDiaryMemory _1)
+	public void MergeFrom(ConfigDataCampDiaryMemory p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (MainRoleIds_ == CommonFields.DefaultInts)
 		{
 			MainRoleIds_ = CommonFields.TempInts;
-			MainRoleIds_.Add(_1.MainRoleIds_);
+			MainRoleIds_.Add(p1.MainRoleIds_);
 			if (MainRoleIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -243,12 +243,12 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 		}
 		else
 		{
-			MainRoleIds_.Add(_1.MainRoleIds_);
+			MainRoleIds_.Add(p1.MainRoleIds_);
 		}
 		if (HeroIds_ == CommonFields.DefaultInts)
 		{
 			HeroIds_ = CommonFields.TempInts;
-			HeroIds_.Add(_1.HeroIds_);
+			HeroIds_.Add(p1.HeroIds_);
 			if (HeroIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -260,12 +260,12 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 		}
 		else
 		{
-			HeroIds_.Add(_1.HeroIds_);
+			HeroIds_.Add(p1.HeroIds_);
 		}
 		if (ScenarioIds_ == CommonFields.DefaultInts)
 		{
 			ScenarioIds_ = CommonFields.TempInts;
-			ScenarioIds_.Add(_1.ScenarioIds_);
+			ScenarioIds_.Add(p1.ScenarioIds_);
 			if (ScenarioIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -277,12 +277,12 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 		}
 		else
 		{
-			ScenarioIds_.Add(_1.ScenarioIds_);
+			ScenarioIds_.Add(p1.ScenarioIds_);
 		}
 		if (PassengerIds_ == CommonFields.DefaultInts)
 		{
 			PassengerIds_ = CommonFields.TempInts;
-			PassengerIds_.Add(_1.PassengerIds_);
+			PassengerIds_.Add(p1.PassengerIds_);
 			if (PassengerIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -294,12 +294,12 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 		}
 		else
 		{
-			PassengerIds_.Add(_1.PassengerIds_);
+			PassengerIds_.Add(p1.PassengerIds_);
 		}
 		if (memoryIds_ == CommonFields.DefaultInts)
 		{
 			memoryIds_ = CommonFields.TempInts;
-			memoryIds_.Add(_1.memoryIds_);
+			memoryIds_.Add(p1.memoryIds_);
 			if (memoryIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -311,31 +311,31 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 		}
 		else
 		{
-			memoryIds_.Add(_1.memoryIds_);
+			memoryIds_.Add(p1.memoryIds_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (MainRoleIds_ == CommonFields.DefaultInts)
 				{
 					MainRoleIds_ = CommonFields.TempInts;
-					MainRoleIds_.AddEntriesFrom(_1, _repeated_MainRoleIds_codec);
+					MainRoleIds_.AddEntriesFrom(p1, _repeated_MainRoleIds_codec);
 					if (MainRoleIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -347,7 +347,7 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 				}
 				else
 				{
-					MainRoleIds_.AddEntriesFrom(_1, _repeated_MainRoleIds_codec);
+					MainRoleIds_.AddEntriesFrom(p1, _repeated_MainRoleIds_codec);
 				}
 				break;
 			case 32u:
@@ -355,7 +355,7 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 				if (HeroIds_ == CommonFields.DefaultInts)
 				{
 					HeroIds_ = CommonFields.TempInts;
-					HeroIds_.AddEntriesFrom(_1, _repeated_HeroIds_codec);
+					HeroIds_.AddEntriesFrom(p1, _repeated_HeroIds_codec);
 					if (HeroIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -367,7 +367,7 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 				}
 				else
 				{
-					HeroIds_.AddEntriesFrom(_1, _repeated_HeroIds_codec);
+					HeroIds_.AddEntriesFrom(p1, _repeated_HeroIds_codec);
 				}
 				break;
 			case 40u:
@@ -375,7 +375,7 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 				if (ScenarioIds_ == CommonFields.DefaultInts)
 				{
 					ScenarioIds_ = CommonFields.TempInts;
-					ScenarioIds_.AddEntriesFrom(_1, _repeated_ScenarioIds_codec);
+					ScenarioIds_.AddEntriesFrom(p1, _repeated_ScenarioIds_codec);
 					if (ScenarioIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -387,7 +387,7 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 				}
 				else
 				{
-					ScenarioIds_.AddEntriesFrom(_1, _repeated_ScenarioIds_codec);
+					ScenarioIds_.AddEntriesFrom(p1, _repeated_ScenarioIds_codec);
 				}
 				break;
 			case 48u:
@@ -395,7 +395,7 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 				if (PassengerIds_ == CommonFields.DefaultInts)
 				{
 					PassengerIds_ = CommonFields.TempInts;
-					PassengerIds_.AddEntriesFrom(_1, _repeated_PassengerIds_codec);
+					PassengerIds_.AddEntriesFrom(p1, _repeated_PassengerIds_codec);
 					if (PassengerIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -407,7 +407,7 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 				}
 				else
 				{
-					PassengerIds_.AddEntriesFrom(_1, _repeated_PassengerIds_codec);
+					PassengerIds_.AddEntriesFrom(p1, _repeated_PassengerIds_codec);
 				}
 				break;
 			case 56u:
@@ -415,7 +415,7 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 				if (memoryIds_ == CommonFields.DefaultInts)
 				{
 					memoryIds_ = CommonFields.TempInts;
-					memoryIds_.AddEntriesFrom(_1, _repeated_memoryIds_codec);
+					memoryIds_.AddEntriesFrom(p1, _repeated_memoryIds_codec);
 					if (memoryIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -427,7 +427,7 @@ public sealed class ConfigDataCampDiaryMemory : IMessage<ConfigDataCampDiaryMemo
 				}
 				else
 				{
-					memoryIds_.AddEntriesFrom(_1, _repeated_memoryIds_codec);
+					memoryIds_.AddEntriesFrom(p1, _repeated_memoryIds_codec);
 				}
 				break;
 			}

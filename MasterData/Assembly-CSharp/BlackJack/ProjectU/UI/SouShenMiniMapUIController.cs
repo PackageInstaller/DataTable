@@ -19,9 +19,9 @@ public class SouShenMiniMapUIController : UIControllerBase
 	[AutoBind("./Root/PanelGroup/MapArea/LocationPoint", AutoBindAttribute.InitState.NotInit, false)]
 	public RectTransform m_heroPosDummy;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -30,10 +30,10 @@ public class SouShenMiniMapUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateView(Vector2 _1)
+	public void UpdateView(Vector2 p1)
 	{
-		m_heroPosDummy.anchorMin = _1;
-		m_heroPosDummy.anchorMax = _1;
+		m_heroPosDummy.anchorMin = p1;
+		m_heroPosDummy.anchorMax = p1;
 		m_heroPosDummy.anchoredPosition = Vector2.zero;
 	}
 }

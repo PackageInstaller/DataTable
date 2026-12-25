@@ -292,26 +292,26 @@ public sealed class ConfigDataSpineInfo : IMessage<ConfigDataSpineInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSpineInfo(ConfigDataSpineInfo _1)
+	public ConfigDataSpineInfo(ConfigDataSpineInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Spine_ = _1.Spine_;
-		Direction_ = _1.Direction_;
-		HeroDetailScale_ = _1.HeroDetailScale_;
-		HeroDetailYOffset_ = _1.HeroDetailYOffset_;
-		HeroFetterYOffset_ = _1.HeroFetterYOffset_;
-		HeroConfessionYOffset_ = _1.HeroConfessionYOffset_;
-		HeroConfessionEndingYOffset_ = _1.HeroConfessionEndingYOffset_;
-		HeroConfessionEndingScaleOffset_ = _1.HeroConfessionEndingScaleOffset_;
-		CombatScale_ = _1.CombatScale_;
-		CombatYOffset_ = _1.CombatYOffset_;
-		BattleDialogScale_ = _1.BattleDialogScale_;
-		BattleDialogYOffset_ = _1.BattleDialogYOffset_;
-		DialogScale_ = _1.DialogScale_;
-		DialogYOffset_ = _1.DialogYOffset_;
-		Performances_ = _1.Performances_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Spine_ = p1.Spine_;
+		Direction_ = p1.Direction_;
+		HeroDetailScale_ = p1.HeroDetailScale_;
+		HeroDetailYOffset_ = p1.HeroDetailYOffset_;
+		HeroFetterYOffset_ = p1.HeroFetterYOffset_;
+		HeroConfessionYOffset_ = p1.HeroConfessionYOffset_;
+		HeroConfessionEndingYOffset_ = p1.HeroConfessionEndingYOffset_;
+		HeroConfessionEndingScaleOffset_ = p1.HeroConfessionEndingScaleOffset_;
+		CombatScale_ = p1.CombatScale_;
+		CombatYOffset_ = p1.CombatYOffset_;
+		BattleDialogScale_ = p1.BattleDialogScale_;
+		BattleDialogYOffset_ = p1.BattleDialogYOffset_;
+		DialogScale_ = p1.DialogScale_;
+		DialogYOffset_ = p1.DialogYOffset_;
+		Performances_ = p1.Performances_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -321,87 +321,87 @@ public sealed class ConfigDataSpineInfo : IMessage<ConfigDataSpineInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSpineInfo);
+		return Equals(p1 as ConfigDataSpineInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSpineInfo _1)
+	public bool Equals(ConfigDataSpineInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Spine != _1.Spine)
+		if (Spine != p1.Spine)
 		{
 			return false;
 		}
-		if (Direction != _1.Direction)
+		if (Direction != p1.Direction)
 		{
 			return false;
 		}
-		if (HeroDetailScale != _1.HeroDetailScale)
+		if (HeroDetailScale != p1.HeroDetailScale)
 		{
 			return false;
 		}
-		if (HeroDetailYOffset != _1.HeroDetailYOffset)
+		if (HeroDetailYOffset != p1.HeroDetailYOffset)
 		{
 			return false;
 		}
-		if (HeroFetterYOffset != _1.HeroFetterYOffset)
+		if (HeroFetterYOffset != p1.HeroFetterYOffset)
 		{
 			return false;
 		}
-		if (HeroConfessionYOffset != _1.HeroConfessionYOffset)
+		if (HeroConfessionYOffset != p1.HeroConfessionYOffset)
 		{
 			return false;
 		}
-		if (HeroConfessionEndingYOffset != _1.HeroConfessionEndingYOffset)
+		if (HeroConfessionEndingYOffset != p1.HeroConfessionEndingYOffset)
 		{
 			return false;
 		}
-		if (HeroConfessionEndingScaleOffset != _1.HeroConfessionEndingScaleOffset)
+		if (HeroConfessionEndingScaleOffset != p1.HeroConfessionEndingScaleOffset)
 		{
 			return false;
 		}
-		if (CombatScale != _1.CombatScale)
+		if (CombatScale != p1.CombatScale)
 		{
 			return false;
 		}
-		if (CombatYOffset != _1.CombatYOffset)
+		if (CombatYOffset != p1.CombatYOffset)
 		{
 			return false;
 		}
-		if (BattleDialogScale != _1.BattleDialogScale)
+		if (BattleDialogScale != p1.BattleDialogScale)
 		{
 			return false;
 		}
-		if (BattleDialogYOffset != _1.BattleDialogYOffset)
+		if (BattleDialogYOffset != p1.BattleDialogYOffset)
 		{
 			return false;
 		}
-		if (DialogScale != _1.DialogScale)
+		if (DialogScale != p1.DialogScale)
 		{
 			return false;
 		}
-		if (DialogYOffset != _1.DialogYOffset)
+		if (DialogYOffset != p1.DialogYOffset)
 		{
 			return false;
 		}
-		if (!Performances_.Equals(_1.Performances_))
+		if (!Performances_.Equals(p1.Performances_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -483,87 +483,87 @@ public sealed class ConfigDataSpineInfo : IMessage<ConfigDataSpineInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Spine.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Spine);
+			p1.WriteRawTag(26);
+			p1.WriteString(Spine);
 		}
 		if (Direction != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Direction);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Direction);
 		}
 		if (HeroDetailScale != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(HeroDetailScale);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(HeroDetailScale);
 		}
 		if (HeroDetailYOffset != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(HeroDetailYOffset);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(HeroDetailYOffset);
 		}
 		if (HeroFetterYOffset != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(HeroFetterYOffset);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(HeroFetterYOffset);
 		}
 		if (HeroConfessionYOffset != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(HeroConfessionYOffset);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(HeroConfessionYOffset);
 		}
 		if (HeroConfessionEndingYOffset != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(HeroConfessionEndingYOffset);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(HeroConfessionEndingYOffset);
 		}
 		if (HeroConfessionEndingScaleOffset != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(HeroConfessionEndingScaleOffset);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(HeroConfessionEndingScaleOffset);
 		}
 		if (CombatScale != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(CombatScale);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(CombatScale);
 		}
 		if (CombatYOffset != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(CombatYOffset);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(CombatYOffset);
 		}
 		if (BattleDialogScale != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(BattleDialogScale);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(BattleDialogScale);
 		}
 		if (BattleDialogYOffset != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(BattleDialogYOffset);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(BattleDialogYOffset);
 		}
 		if (DialogScale != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(DialogScale);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(DialogScale);
 		}
 		if (DialogYOffset != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(DialogYOffset);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(DialogYOffset);
 		}
-		Performances_.WriteTo(_1, _repeated_Performances_codec);
+		Performances_.WriteTo(p1, _repeated_Performances_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -640,76 +640,76 @@ public sealed class ConfigDataSpineInfo : IMessage<ConfigDataSpineInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSpineInfo _1)
+	public void MergeFrom(ConfigDataSpineInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Spine.Length != 0)
+		if (p1.Spine.Length != 0)
 		{
-			Spine = _1.Spine;
+			Spine = p1.Spine;
 		}
-		if (_1.Direction != 0)
+		if (p1.Direction != 0)
 		{
-			Direction = _1.Direction;
+			Direction = p1.Direction;
 		}
-		if (_1.HeroDetailScale != 0)
+		if (p1.HeroDetailScale != 0)
 		{
-			HeroDetailScale = _1.HeroDetailScale;
+			HeroDetailScale = p1.HeroDetailScale;
 		}
-		if (_1.HeroDetailYOffset != 0)
+		if (p1.HeroDetailYOffset != 0)
 		{
-			HeroDetailYOffset = _1.HeroDetailYOffset;
+			HeroDetailYOffset = p1.HeroDetailYOffset;
 		}
-		if (_1.HeroFetterYOffset != 0)
+		if (p1.HeroFetterYOffset != 0)
 		{
-			HeroFetterYOffset = _1.HeroFetterYOffset;
+			HeroFetterYOffset = p1.HeroFetterYOffset;
 		}
-		if (_1.HeroConfessionYOffset != 0)
+		if (p1.HeroConfessionYOffset != 0)
 		{
-			HeroConfessionYOffset = _1.HeroConfessionYOffset;
+			HeroConfessionYOffset = p1.HeroConfessionYOffset;
 		}
-		if (_1.HeroConfessionEndingYOffset != 0)
+		if (p1.HeroConfessionEndingYOffset != 0)
 		{
-			HeroConfessionEndingYOffset = _1.HeroConfessionEndingYOffset;
+			HeroConfessionEndingYOffset = p1.HeroConfessionEndingYOffset;
 		}
-		if (_1.HeroConfessionEndingScaleOffset != 0)
+		if (p1.HeroConfessionEndingScaleOffset != 0)
 		{
-			HeroConfessionEndingScaleOffset = _1.HeroConfessionEndingScaleOffset;
+			HeroConfessionEndingScaleOffset = p1.HeroConfessionEndingScaleOffset;
 		}
-		if (_1.CombatScale != 0)
+		if (p1.CombatScale != 0)
 		{
-			CombatScale = _1.CombatScale;
+			CombatScale = p1.CombatScale;
 		}
-		if (_1.CombatYOffset != 0)
+		if (p1.CombatYOffset != 0)
 		{
-			CombatYOffset = _1.CombatYOffset;
+			CombatYOffset = p1.CombatYOffset;
 		}
-		if (_1.BattleDialogScale != 0)
+		if (p1.BattleDialogScale != 0)
 		{
-			BattleDialogScale = _1.BattleDialogScale;
+			BattleDialogScale = p1.BattleDialogScale;
 		}
-		if (_1.BattleDialogYOffset != 0)
+		if (p1.BattleDialogYOffset != 0)
 		{
-			BattleDialogYOffset = _1.BattleDialogYOffset;
+			BattleDialogYOffset = p1.BattleDialogYOffset;
 		}
-		if (_1.DialogScale != 0)
+		if (p1.DialogScale != 0)
 		{
-			DialogScale = _1.DialogScale;
+			DialogScale = p1.DialogScale;
 		}
-		if (_1.DialogYOffset != 0)
+		if (p1.DialogYOffset != 0)
 		{
-			DialogYOffset = _1.DialogYOffset;
+			DialogYOffset = p1.DialogYOffset;
 		}
 		if (Performances_ == CommonFields.DefaultInts)
 		{
 			Performances_ = CommonFields.TempInts;
-			Performances_.Add(_1.Performances_);
+			Performances_.Add(p1.Performances_);
 			if (Performances_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -721,73 +721,73 @@ public sealed class ConfigDataSpineInfo : IMessage<ConfigDataSpineInfo>, IMessag
 		}
 		else
 		{
-			Performances_.Add(_1.Performances_);
+			Performances_.Add(p1.Performances_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Spine = string.Intern(_1.ReadString());
+				Spine = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				Direction = _1.ReadInt32();
+				Direction = p1.ReadInt32();
 				break;
 			case 40u:
-				HeroDetailScale = _1.ReadInt32();
+				HeroDetailScale = p1.ReadInt32();
 				break;
 			case 48u:
-				HeroDetailYOffset = _1.ReadInt32();
+				HeroDetailYOffset = p1.ReadInt32();
 				break;
 			case 56u:
-				HeroFetterYOffset = _1.ReadInt32();
+				HeroFetterYOffset = p1.ReadInt32();
 				break;
 			case 64u:
-				HeroConfessionYOffset = _1.ReadInt32();
+				HeroConfessionYOffset = p1.ReadInt32();
 				break;
 			case 72u:
-				HeroConfessionEndingYOffset = _1.ReadInt32();
+				HeroConfessionEndingYOffset = p1.ReadInt32();
 				break;
 			case 80u:
-				HeroConfessionEndingScaleOffset = _1.ReadInt32();
+				HeroConfessionEndingScaleOffset = p1.ReadInt32();
 				break;
 			case 88u:
-				CombatScale = _1.ReadInt32();
+				CombatScale = p1.ReadInt32();
 				break;
 			case 96u:
-				CombatYOffset = _1.ReadInt32();
+				CombatYOffset = p1.ReadInt32();
 				break;
 			case 104u:
-				BattleDialogScale = _1.ReadInt32();
+				BattleDialogScale = p1.ReadInt32();
 				break;
 			case 112u:
-				BattleDialogYOffset = _1.ReadInt32();
+				BattleDialogYOffset = p1.ReadInt32();
 				break;
 			case 120u:
-				DialogScale = _1.ReadInt32();
+				DialogScale = p1.ReadInt32();
 				break;
 			case 128u:
-				DialogYOffset = _1.ReadInt32();
+				DialogYOffset = p1.ReadInt32();
 				break;
 			case 136u:
 			case 138u:
 				if (Performances_ == CommonFields.DefaultInts)
 				{
 					Performances_ = CommonFields.TempInts;
-					Performances_.AddEntriesFrom(_1, _repeated_Performances_codec);
+					Performances_.AddEntriesFrom(p1, _repeated_Performances_codec);
 					if (Performances_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -799,7 +799,7 @@ public sealed class ConfigDataSpineInfo : IMessage<ConfigDataSpineInfo>, IMessag
 				}
 				else
 				{
-					Performances_.AddEntriesFrom(_1, _repeated_Performances_codec);
+					Performances_.AddEntriesFrom(p1, _repeated_Performances_codec);
 				}
 				break;
 			}

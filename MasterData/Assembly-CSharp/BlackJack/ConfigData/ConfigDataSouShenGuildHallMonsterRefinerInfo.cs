@@ -163,17 +163,17 @@ public sealed class ConfigDataSouShenGuildHallMonsterRefinerInfo : IMessage<Conf
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
-	public static void RegistGuildHallRefiner(ConfigDataSouShenMonsterRefinerInfo _1)
+	public static void RegistGuildHallRefiner(ConfigDataSouShenMonsterRefinerInfo p1)
 	{
-		s_guildHallMonsterRefiners.set_Item(_1.ID, _1);
+		s_guildHallMonsterRefiners.set_Item(p1.ID, p1);
 	}
 
-	public static ConfigDataSouShenMonsterRefinerInfo GetGuildHallRefinerById(int _1)
+	public static ConfigDataSouShenMonsterRefinerInfo GetGuildHallRefinerById(int p1)
 	{
 		ConfigDataSouShenMonsterRefinerInfo value = null;
-		if (!s_guildHallMonsterRefiners.TryGetValue(_1, out value))
+		if (!s_guildHallMonsterRefiners.TryGetValue(p1, out value))
 		{
 			return null;
 		}
@@ -191,19 +191,19 @@ public sealed class ConfigDataSouShenGuildHallMonsterRefinerInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenGuildHallMonsterRefinerInfo(ConfigDataSouShenGuildHallMonsterRefinerInfo _1)
+	public ConfigDataSouShenGuildHallMonsterRefinerInfo(ConfigDataSouShenGuildHallMonsterRefinerInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockConds_ = _1.UnlockConds_.Clone();
-		GuildHallBaseRate_ = _1.GuildHallBaseRate_;
-		RewardCardNum_ = _1.RewardCardNum_;
-		RewardCardsInfo_ = _1.RewardCardsInfo_.Clone();
-		RewardYaoChen_ = _1.RewardYaoChen_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		DayPeriods_ = _1.DayPeriods_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockConds_ = p1.UnlockConds_.Clone();
+		GuildHallBaseRate_ = p1.GuildHallBaseRate_;
+		RewardCardNum_ = p1.RewardCardNum_;
+		RewardCardsInfo_ = p1.RewardCardsInfo_.Clone();
+		RewardYaoChen_ = p1.RewardYaoChen_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		DayPeriods_ = p1.DayPeriods_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -213,59 +213,59 @@ public sealed class ConfigDataSouShenGuildHallMonsterRefinerInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenGuildHallMonsterRefinerInfo);
+		return Equals(p1 as ConfigDataSouShenGuildHallMonsterRefinerInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenGuildHallMonsterRefinerInfo _1)
+	public bool Equals(ConfigDataSouShenGuildHallMonsterRefinerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UnlockConds_.Equals(_1.UnlockConds_))
+		if (!UnlockConds_.Equals(p1.UnlockConds_))
 		{
 			return false;
 		}
-		if (GuildHallBaseRate != _1.GuildHallBaseRate)
+		if (GuildHallBaseRate != p1.GuildHallBaseRate)
 		{
 			return false;
 		}
-		if (RewardCardNum != _1.RewardCardNum)
+		if (RewardCardNum != p1.RewardCardNum)
 		{
 			return false;
 		}
-		if (!RewardCardsInfo_.Equals(_1.RewardCardsInfo_))
+		if (!RewardCardsInfo_.Equals(p1.RewardCardsInfo_))
 		{
 			return false;
 		}
-		if (RewardYaoChen != _1.RewardYaoChen)
+		if (RewardYaoChen != p1.RewardYaoChen)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (DayPeriods != _1.DayPeriods)
+		if (DayPeriods != p1.DayPeriods)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -316,48 +316,48 @@ public sealed class ConfigDataSouShenGuildHallMonsterRefinerInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UnlockConds_.WriteTo(_1, _repeated_UnlockConds_codec);
+		UnlockConds_.WriteTo(p1, _repeated_UnlockConds_codec);
 		if (GuildHallBaseRate != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(GuildHallBaseRate);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(GuildHallBaseRate);
 		}
 		if (RewardCardNum != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(RewardCardNum);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(RewardCardNum);
 		}
-		RewardCardsInfo_.WriteTo(_1, _repeated_RewardCardsInfo_codec);
+		RewardCardsInfo_.WriteTo(p1, _repeated_RewardCardsInfo_codec);
 		if (RewardYaoChen != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(RewardYaoChen);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(RewardYaoChen);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (DayPeriods != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(DayPeriods);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(DayPeriods);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -403,20 +403,20 @@ public sealed class ConfigDataSouShenGuildHallMonsterRefinerInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenGuildHallMonsterRefinerInfo _1)
+	public void MergeFrom(ConfigDataSouShenGuildHallMonsterRefinerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UnlockConds_ == CommonFields.DefaultInts)
 		{
 			UnlockConds_ = CommonFields.TempInts;
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 			if (UnlockConds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -428,20 +428,20 @@ public sealed class ConfigDataSouShenGuildHallMonsterRefinerInfo : IMessage<Conf
 		}
 		else
 		{
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 		}
-		if (_1.GuildHallBaseRate != 0)
+		if (p1.GuildHallBaseRate != 0)
 		{
-			GuildHallBaseRate = _1.GuildHallBaseRate;
+			GuildHallBaseRate = p1.GuildHallBaseRate;
 		}
-		if (_1.RewardCardNum != 0)
+		if (p1.RewardCardNum != 0)
 		{
-			RewardCardNum = _1.RewardCardNum;
+			RewardCardNum = p1.RewardCardNum;
 		}
 		if (RewardCardsInfo_ == CommonFields.DefaultRewardCardInfos)
 		{
 			RewardCardsInfo_ = CommonFields.TempRewardCardInfos;
-			RewardCardsInfo_.Add(_1.RewardCardsInfo_);
+			RewardCardsInfo_.Add(p1.RewardCardsInfo_);
 			if (RewardCardsInfo_.Count != 0)
 			{
 				CommonFields.TempRewardCardInfos = new RepeatedField<RewardCardInfo>();
@@ -453,47 +453,47 @@ public sealed class ConfigDataSouShenGuildHallMonsterRefinerInfo : IMessage<Conf
 		}
 		else
 		{
-			RewardCardsInfo_.Add(_1.RewardCardsInfo_);
+			RewardCardsInfo_.Add(p1.RewardCardsInfo_);
 		}
-		if (_1.RewardYaoChen != 0)
+		if (p1.RewardYaoChen != 0)
 		{
-			RewardYaoChen = _1.RewardYaoChen;
+			RewardYaoChen = p1.RewardYaoChen;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.DayPeriods != 0)
+		if (p1.DayPeriods != 0)
 		{
-			DayPeriods = _1.DayPeriods;
+			DayPeriods = p1.DayPeriods;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (UnlockConds_ == CommonFields.DefaultInts)
 				{
 					UnlockConds_ = CommonFields.TempInts;
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 					if (UnlockConds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -505,20 +505,20 @@ public sealed class ConfigDataSouShenGuildHallMonsterRefinerInfo : IMessage<Conf
 				}
 				else
 				{
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 				}
 				break;
 			case 32u:
-				GuildHallBaseRate = _1.ReadInt32();
+				GuildHallBaseRate = p1.ReadInt32();
 				break;
 			case 40u:
-				RewardCardNum = _1.ReadInt32();
+				RewardCardNum = p1.ReadInt32();
 				break;
 			case 50u:
 				if (RewardCardsInfo_ == CommonFields.DefaultRewardCardInfos)
 				{
 					RewardCardsInfo_ = CommonFields.TempRewardCardInfos;
-					RewardCardsInfo_.AddEntriesFrom(_1, _repeated_RewardCardsInfo_codec);
+					RewardCardsInfo_.AddEntriesFrom(p1, _repeated_RewardCardsInfo_codec);
 					if (RewardCardsInfo_.Count != 0)
 					{
 						CommonFields.TempRewardCardInfos = new RepeatedField<RewardCardInfo>();
@@ -530,20 +530,20 @@ public sealed class ConfigDataSouShenGuildHallMonsterRefinerInfo : IMessage<Conf
 				}
 				else
 				{
-					RewardCardsInfo_.AddEntriesFrom(_1, _repeated_RewardCardsInfo_codec);
+					RewardCardsInfo_.AddEntriesFrom(p1, _repeated_RewardCardsInfo_codec);
 				}
 				break;
 			case 56u:
-				RewardYaoChen = _1.ReadInt32();
+				RewardYaoChen = p1.ReadInt32();
 				break;
 			case 64u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 72u:
-				DayPeriods = _1.ReadInt32();
+				DayPeriods = p1.ReadInt32();
 				break;
 			case 82u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

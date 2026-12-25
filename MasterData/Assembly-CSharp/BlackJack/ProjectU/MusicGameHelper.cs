@@ -15,49 +15,49 @@ public static class MusicGameHelper
 {
 	public static Dictionary<int, int> TheoreticalMaxScoreCache = new Dictionary<int, int>();
 
-	public static float GetSecondsPerBeat(int _1)
+	public static float GetSecondsPerBeat(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return 0f;
 		}
-		return 60f / (float)_1;
+		return 60f / (float)p1;
 	}
 
-	public static float GetSecondsPerSection(int _1, int _1 = 4)
+	public static float GetSecondsPerSection(int p1, int p2 = 4)
 	{
-		if (_1 <= 0)
+		if (p2 <= 0)
 		{
 			return 0f;
 		}
-		return (float)_1 * GetSecondsPerBeat(_1);
+		return (float)p2 * GetSecondsPerBeat(p1);
 	}
 
-	public static float GetSecondsBySectionAndBeat(int _1, int _1, float _1, int _1 = 4)
+	public static float GetSecondsBySectionAndBeat(int p1, int p2, float p3, int p4 = 4)
 	{
-		if (_1 <= 0 || _1 < 0f)
+		if (p2 <= 0 || p3 < 0f)
 		{
 			return 0f;
 		}
-		return ((float)((_1 - 1) * _1) + _1) * GetSecondsPerBeat(_1);
+		return ((float)((p2 - 1) * p4) + p3) * GetSecondsPerBeat(p1);
 	}
 
-	public static List<MusicGameMarkerData> GetMusicGameMarkerInfos(int _1)
+	public static List<MusicGameMarkerData> GetMusicGameMarkerInfos(int p1)
 	{
 		try
 		{
 			List<MusicGameMarkerData> list = new List<MusicGameMarkerData>();
-			ConfigDataMusicalSongInfo configDataMusicalSongInfo = ConfigDataLoader.Instance.GetConfigDataMusicalSongInfo(_1);
+			ConfigDataMusicalSongInfo configDataMusicalSongInfo = ConfigDataLoader.Instance.GetConfigDataMusicalSongInfo(p1);
 			RhythmData rhythmData = ResourceManager.Instance.LoadAssetSync<RhythmData>(configDataMusicalSongInfo.NotesRes);
 			if (rhythmData == null)
 			{
-				Debug.LogError($"请确保'曲目ID:{_1}'音符资源是否存在或是否配置正确！\n{configDataMusicalSongInfo.NotesRes}");
+				Debug.LogError($"请确保'曲目ID:{p1}'音符资源是否存在或是否配置正确！\n{configDataMusicalSongInfo.NotesRes}");
 				return list;
 			}
 			Track<MusicGameMarkerData> track = rhythmData.GetTrack<MusicGameMarkerData>();
 			if (track == null)
 			{
-				Debug.LogError($"请确保'曲目ID:{_1}'的音符资源'{configDataMusicalSongInfo.NotesRes}'中存在音游标记轨");
+				Debug.LogError($"请确保'曲目ID:{p1}'的音符资源'{configDataMusicalSongInfo.NotesRes}'中存在音游标记轨");
 				return list;
 			}
 			track.GetFeatures(list);
@@ -65,15 +65,15 @@ public static class MusicGameHelper
 		}
 		catch (Exception ex)
 		{
-			Debug.LogError($"请确保'曲目ID:{_1}'音符资源是否存在或是否配置正确！\n{ex.ToString()}");
+			Debug.LogError($"请确保'曲目ID:{p1}'音符资源是否存在或是否配置正确！\n{ex.ToString()}");
 			return new List<MusicGameMarkerData>();
 		}
 	}
 
 	[Obsolete]
-	public static MusicalNoteType ParseAkMarkerLabel(string _1)
+	public static MusicalNoteType ParseAkMarkerLabel(string p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			"L" => MusicalNoteType.MusicalNoteType_Left, 
 			"R" => MusicalNoteType.MusicalNoteType_Right, 
@@ -88,41 +88,41 @@ public static class MusicGameHelper
 		};
 	}
 
-	public static ConfigDataMusicalSongInfo GetEasySongInfo(MusicalSongType _1)
+	public static ConfigDataMusicalSongInfo GetEasySongInfo(MusicalSongType p1)
 	{
-		return ConfigDataLoader.Instance.GetMusicalSongInfoByTypeAndDifficulty(_1, MusicalDifficultyType.MusicalDifficultyType_Easy);
+		return ConfigDataLoader.Instance.GetMusicalSongInfoByTypeAndDifficulty(p1, MusicalDifficultyType.MusicalDifficultyType_Easy);
 	}
 
-	public static ConfigDataMusicalSongInfo GetHardSongInfo(MusicalSongType _1)
+	public static ConfigDataMusicalSongInfo GetHardSongInfo(MusicalSongType p1)
 	{
-		return ConfigDataLoader.Instance.GetMusicalSongInfoByTypeAndDifficulty(_1, MusicalDifficultyType.MusicalDifficultyType_Hard);
+		return ConfigDataLoader.Instance.GetMusicalSongInfoByTypeAndDifficulty(p1, MusicalDifficultyType.MusicalDifficultyType_Hard);
 	}
 
-	public static float GetEvaluateJudgeDistance(MusicalEvaluateType _1, float _1)
+	public static float GetEvaluateJudgeDistance(MusicalEvaluateType p1, float p2)
 	{
 		foreach (KeyValuePair<int, ConfigDataMusicalEvaluateJudge> item in ConfigDataLoader.Instance.GetAllConfigDataMusicalEvaluateJudge())
 		{
 			ConfigDataMusicalEvaluateJudge value = item.Value;
-			if (value.EvaluateType == _1)
+			if (value.EvaluateType == p1)
 			{
-				return value.GetNormalizedPercent() * _1;
+				return value.GetNormalizedPercent() * p2;
 			}
 		}
 		return 0f;
 	}
 
-	public static int GetScoreValue(MusicalNoteType _1, MusicalEvaluateType _1)
+	public static int GetScoreValue(MusicalNoteType p1, MusicalEvaluateType p2)
 	{
-		if (_1 == MusicalEvaluateType.MusicalEvaluateType_Miss)
+		if (p2 == MusicalEvaluateType.MusicalEvaluateType_Miss)
 		{
 			return 0;
 		}
 		foreach (KeyValuePair<int, ConfigDataMusicalNoteScoreInfo> item in ConfigDataLoader.Instance.GetAllConfigDataMusicalNoteScoreInfo())
 		{
 			ConfigDataMusicalNoteScoreInfo value = item.Value;
-			if (value.NoteType == _1)
+			if (value.NoteType == p1)
 			{
-				return _1 switch
+				return p2 switch
 				{
 					MusicalEvaluateType.MusicalEvaluateType_Excellent => value.ExcellentScore, 
 					MusicalEvaluateType.MusicalEvaluateType_Perfect => value.PerfectScore, 
@@ -134,17 +134,17 @@ public static class MusicGameHelper
 		return 0;
 	}
 
-	public static int GetComboScoreBaseValue(int _1)
+	public static int GetComboScoreBaseValue(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return 0;
 		}
-		List<ConfigDataComboScoreInfo> list = ConfigDataLoader.Instance.GetAllConfigDataComboScoreInfo().Values.OrderBy((ConfigDataComboScoreInfo configDataComboScoreInfo) => configDataComboScoreInfo.GetRangeMaxValue()).ToList();
+		List<ConfigDataComboScoreInfo> list = ConfigDataLoader.Instance.GetAllConfigDataComboScoreInfo().Values.OrderBy((ConfigDataComboScoreInfo p2) => p2.GetRangeMaxValue()).ToList();
 		foreach (ConfigDataComboScoreInfo item in list)
 		{
 			int rangeMaxValue = item.GetRangeMaxValue();
-			if (_1 <= rangeMaxValue)
+			if (p1 <= rangeMaxValue)
 			{
 				return item.BaseValue;
 			}
@@ -152,40 +152,40 @@ public static class MusicGameHelper
 		return list.LastOrDefault()?.BaseValue ?? 0;
 	}
 
-	public static int CalculateComboScore(int _1)
+	public static int CalculateComboScore(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return 0;
 		}
-		return GetComboScoreBaseValue(_1) * _1;
+		return GetComboScoreBaseValue(p1) * p1;
 	}
 
-	public static float CalculateHitScore(int _1, int _1)
+	public static float CalculateHitScore(int p1, int p2)
 	{
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MusicalHitBaseValue);
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_MusicalHitBaseValue);
 		if (num <= 0)
 		{
 			Debug.LogError("请策划检查 '常量.xlsx - 常量枚举' 的字段 'MusicalHitBaseValue' 值！");
 		}
-		return (float)(_1 * num) * (100f / (float)_1);
+		return (float)(p1 * num) * (100f / (float)p2);
 	}
 
-	public static float CalculateHitTheoreticalMaxScore(int _1)
+	public static float CalculateHitTheoreticalMaxScore(int p1)
 	{
-		return CalculateHitScore(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MusicalHitMaxClickCount), _1);
+		return CalculateHitScore(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_MusicalHitMaxClickCount), p1);
 	}
 
-	public static MusicalEvaluateType EvaluateSong(int _1, int _1)
+	public static MusicalEvaluateType EvaluateSong(int p1, int p2)
 	{
-		if (_1 <= 0)
+		if (p2 <= 0)
 		{
 			return MusicalEvaluateType.MusicalEvaluateType_Miss;
 		}
 		float num = 0f;
-		if (_1 > 0 && _1 >= 0)
+		if (p1 > 0 && p2 >= 0)
 		{
-			num = 1f * (float)_1 / (float)_1;
+			num = 1f * (float)p2 / (float)p1;
 		}
 		List<ConfigDataTrackEvaluateJudge> list = ConfigDataLoader.Instance.GetAllConfigDataTrackEvaluateJudge().Values.OrderByDescending((ConfigDataTrackEvaluateJudge configDataTrackEvaluateJudge2) => configDataTrackEvaluateJudge2.Percent).ToList();
 		foreach (ConfigDataTrackEvaluateJudge item in list)
@@ -204,23 +204,23 @@ public static class MusicGameHelper
 		return configDataTrackEvaluateJudge.EvaluateType;
 	}
 
-	public static MusicalEvaluateType CalculateSongEvaluate(int _1, int _1, List<MusicGameMarkerData> _1, int _1, out int _1)
+	public static MusicalEvaluateType CalculateSongEvaluate(int p1, int p2, List<MusicGameMarkerData> p3, int p4, out int p5)
 	{
-		_1 = CalculateSongTheoreticalMaxScore(_1, _1, _1);
-		return EvaluateSong(_1, _1);
+		p5 = CalculateSongTheoreticalMaxScore(p1, p3, p2);
+		return EvaluateSong(p5, p4);
 	}
 
-	public static int CalculateSongTheoreticalMaxScore(int _1, List<MusicGameMarkerData> _1, int _1)
+	public static int CalculateSongTheoreticalMaxScore(int p1, List<MusicGameMarkerData> p2, int p3)
 	{
-		if (TheoreticalMaxScoreCache.ContainsKey(_1))
+		if (TheoreticalMaxScoreCache.ContainsKey(p1))
 		{
-			return TheoreticalMaxScoreCache.get_Item(_1);
+			return TheoreticalMaxScoreCache.get_Item(p1);
 		}
-		int count = _1.Count;
+		int count = p2.Count;
 		int num = 0;
 		int num2 = 0;
 		int num3 = 0;
-		foreach (MusicGameMarkerData item in _1)
+		foreach (MusicGameMarkerData item in p2)
 		{
 			MusicalNoteType musicalNoteType = item.GetMusicalNoteType();
 			int scoreValue = GetScoreValue(musicalNoteType, MusicalEvaluateType.MusicalEvaluateType_Excellent);
@@ -240,41 +240,41 @@ public static class MusicGameHelper
 			}
 		}
 		int num4 = count * GetComboScoreBaseValue(num2);
-		int num5 = Mathf.CeilToInt(CalculateHitTheoreticalMaxScore(_1));
+		int num5 = Mathf.CeilToInt(CalculateHitTheoreticalMaxScore(p3));
 		int num6 = num3 * num5;
 		int num7 = num + num4 + num6;
-		TheoreticalMaxScoreCache.set_Item(_1, num7);
+		TheoreticalMaxScoreCache.set_Item(p1, num7);
 		return num7;
 	}
 
-	public static int GetEasySongHighestScore(MusicalSongType _1, out ConfigDataMusicalSongInfo _1)
+	public static int GetEasySongHighestScore(MusicalSongType p1, out ConfigDataMusicalSongInfo p2)
 	{
-		_1 = GetEasySongInfo(_1);
-		if (_1 == null)
+		p2 = GetEasySongInfo(p1);
+		if (p2 == null)
 		{
 			return 0;
 		}
-		return GameStaticVar.gamePlayer._0024hbe(_1.ID)?.HighestScore ?? 0;
+		return GameStaticVar.gamePlayer._0024jce(p2.ID)?.HighestScore ?? 0;
 	}
 
-	public static int GetHardSongHighestScore(MusicalSongType _1, out ConfigDataMusicalSongInfo _1)
+	public static int GetHardSongHighestScore(MusicalSongType p1, out ConfigDataMusicalSongInfo p2)
 	{
-		_1 = GetHardSongInfo(_1);
-		if (_1 == null)
+		p2 = GetHardSongInfo(p1);
+		if (p2 == null)
 		{
 			return 0;
 		}
-		return GameStaticVar.gamePlayer._0024hbe(_1.ID)?.HighestScore ?? 0;
+		return GameStaticVar.gamePlayer._0024jce(p2.ID)?.HighestScore ?? 0;
 	}
 
-	public static bool IsSongUnlock(int _1)
+	public static bool IsSongUnlock(int p1)
 	{
-		return GameStaticVar.gamePlayer._0024gbe().Contains(_1);
+		return GameStaticVar.gamePlayer._0024ice().Contains(p1);
 	}
 
 	public static bool HasHomeMusicGameRedPoint()
 	{
-		if (!MusicGameUITask.CheckOpen(_1: false))
+		if (!MusicGameUITask.CheckOpen(p1: false))
 		{
 			return false;
 		}
@@ -308,7 +308,7 @@ public static class MusicGameHelper
 		}
 		foreach (int item in list)
 		{
-			if (IsSongUnlock(item) && !gamePlayer._0024vzd(GameFunctionType.GameFunctionType_HomeMusicGame, item))
+			if (IsSongUnlock(item) && !gamePlayer._0024xaD(GameFunctionType.GameFunctionType_HomeMusicGame, item))
 			{
 				return true;
 			}
@@ -316,44 +316,44 @@ public static class MusicGameHelper
 		return false;
 	}
 
-	public static void MarkHomeMusicGameUnlockAsRead(List<int> _1)
+	public static void MarkHomeMusicGameUnlockAsRead(List<int> p1)
 	{
-		if (_1.IsNullOrEmpty())
+		if (p1.IsNullOrEmpty())
 		{
 			return;
 		}
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			MarkHomeMusicGameUnlockAsRead(item);
 		}
 	}
 
-	public static void MarkHomeMusicGameUnlockAsRead(int _1)
+	public static void MarkHomeMusicGameUnlockAsRead(int p1)
 	{
-		GameStaticVar.gamePlayer?._0024Xzd(GameFunctionType.GameFunctionType_HomeMusicGame, _1);
+		GameStaticVar.gamePlayer?._0024ZaD(GameFunctionType.GameFunctionType_HomeMusicGame, p1);
 	}
 
-	public static bool IsLongPressMusicalNote(MusicalNoteType _1)
+	public static bool IsLongPressMusicalNote(MusicalNoteType p1)
 	{
-		if (_1 != MusicalNoteType.MusicalNoteType_LeftLong)
+		if (p1 != MusicalNoteType.MusicalNoteType_LeftLong)
 		{
-			return _1 == MusicalNoteType.MusicalNoteType_RightLong;
+			return p1 == MusicalNoteType.MusicalNoteType_RightLong;
 		}
 		return true;
 	}
 
-	public static bool IsHitMusicalNote(MusicalNoteType _1)
+	public static bool IsHitMusicalNote(MusicalNoteType p1)
 	{
-		if (_1 != MusicalNoteType.MusicalNoteType_ComboLeft)
+		if (p1 != MusicalNoteType.MusicalNoteType_ComboLeft)
 		{
-			return _1 == MusicalNoteType.MusicalNoteType_ComboRight;
+			return p1 == MusicalNoteType.MusicalNoteType_ComboRight;
 		}
 		return true;
 	}
 
-	public static bool GetMusicalNoteLocation(MusicalNoteType _1)
+	public static bool GetMusicalNoteLocation(MusicalNoteType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case MusicalNoteType.MusicalNoteType_Left:
 		case MusicalNoteType.MusicalNoteType_LeftLong:
@@ -369,33 +369,33 @@ public static class MusicGameHelper
 		}
 	}
 
-	public static bool IsComboEvaluate(MusicalEvaluateType _1)
+	public static bool IsComboEvaluate(MusicalEvaluateType p1)
 	{
-		if (_1 != MusicalEvaluateType.MusicalEvaluateType_Excellent && _1 != MusicalEvaluateType.MusicalEvaluateType_Perfect)
+		if (p1 != MusicalEvaluateType.MusicalEvaluateType_Excellent && p1 != MusicalEvaluateType.MusicalEvaluateType_Perfect)
 		{
-			return _1 == MusicalEvaluateType.MusicalEvaluateType_Good;
+			return p1 == MusicalEvaluateType.MusicalEvaluateType_Good;
 		}
 		return true;
 	}
 
-	public static string NoteTypeToString(MusicalNoteType _1)
+	public static string NoteTypeToString(MusicalNoteType p1)
 	{
-		return _1.ToString().Replace("MusicalNoteType_", string.Empty);
+		return p1.ToString().Replace("MusicalNoteType_", string.Empty);
 	}
 
-	public static string EvaluateTypeToString(MusicalEvaluateType _1)
+	public static string EvaluateTypeToString(MusicalEvaluateType p1)
 	{
-		return _1.ToString().Replace("MusicalEvaluateType_", string.Empty);
+		return p1.ToString().Replace("MusicalEvaluateType_", string.Empty);
 	}
 
-	public static string AreaTypeToString(MusicalNoteSpawnAreaType _1)
+	public static string AreaTypeToString(MusicalNoteSpawnAreaType p1)
 	{
-		return _1.ToString().Replace("MusicalNoteSpawnAreaType_", string.Empty);
+		return p1.ToString().Replace("MusicalNoteSpawnAreaType_", string.Empty);
 	}
 
-	public static string DifficultyTypeToString(MusicalDifficultyType _1)
+	public static string DifficultyTypeToString(MusicalDifficultyType p1)
 	{
-		return _1.ToString().Replace("MusicalDifficultyType_", string.Empty);
+		return p1.ToString().Replace("MusicalDifficultyType_", string.Empty);
 	}
 
 	public static void ShowTip1()

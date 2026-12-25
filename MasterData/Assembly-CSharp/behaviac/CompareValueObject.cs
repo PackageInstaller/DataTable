@@ -2,32 +2,32 @@ namespace behaviac;
 
 public class CompareValueObject : ICompareValue<object>
 {
-	public override bool _0024Dyc(object _1, object _1)
+	public override bool _0024YYc(object p1, object p2)
 	{
-		return _1 == _1;
+		return p1 == p2;
 	}
 
-	public override bool _0024eyc(object _1, object _1)
+	public override bool _0024zYc(object p1, object p2)
 	{
-		return _1 != _1;
+		return p1 != p2;
 	}
 
-	public override bool _0024Eyc(object _1, object _1)
-	{
-		return false;
-	}
-
-	public override bool _0024fyc(object _1, object _1)
+	public override bool _0024ZYc(object p1, object p2)
 	{
 		return false;
 	}
 
-	public override bool _0024Fyc(object _1, object _1)
+	public override bool _0024azc(object p1, object p2)
 	{
 		return false;
 	}
 
-	public override bool _0024gyc(object _1, object _1)
+	public override bool _0024Azc(object p1, object p2)
+	{
+		return false;
+	}
+
+	public override bool _0024bzc(object p1, object p2)
 	{
 		return false;
 	}

@@ -29,21 +29,21 @@ public class ScoreRewardItemUIController : UIControllerBase
 	[AutoBind("./ScoreValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_scoreValueText;
 
-	public void RefreshUI(int _1, int _1, int _1)
+	public void RefreshUI(int p1, int p2, int p3)
 	{
-		m_scoreValueText.text = _1.ToString();
-		UIUtility.RefreshItemCtrlListByDropGroup(m_itemICtrlList, _1, true);
-		m_getStateCtrl.SetToUIStateExtra((_1 >= _1) ? "Got" : "Grey");
+		m_scoreValueText.text = p2.ToString();
+		UIUtility.RefreshItemCtrlListByDropGroup(m_itemICtrlList, p1, p3: true);
+		m_getStateCtrl.SetToUIStateExtra((p3 >= p2) ? "Got" : "Grey");
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		CommonItemIconUIController item = CommonItemIconUIController.CreateItemIcon(m_itemDummy1.transform, null, true, true);
+		CommonItemIconUIController item = CommonItemIconUIController.CreateItemIcon(m_itemDummy1.transform, null, p3: true, p4: true);
 		m_itemICtrlList.Add(item);
-		item = CommonItemIconUIController.CreateItemIcon(m_itemDummy2.transform, null, true, true);
+		item = CommonItemIconUIController.CreateItemIcon(m_itemDummy2.transform, null, p3: true, p4: true);
 		m_itemICtrlList.Add(item);
-		item = CommonItemIconUIController.CreateItemIcon(m_itemDummy3.transform, null, true, true);
+		item = CommonItemIconUIController.CreateItemIcon(m_itemDummy3.transform, null, p3: true, p4: true);
 		m_itemICtrlList.Add(item);
 	}
 }

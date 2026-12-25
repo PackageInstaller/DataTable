@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActionProcessActionEnd : ActionProcess
 {
-	public ActionProcessActionEnd(int _1)
-		: base(_1)
+	public ActionProcessActionEnd(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ActionEnd;
 	}

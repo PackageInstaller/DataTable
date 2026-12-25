@@ -6,111 +6,111 @@ namespace BlackJack.ProjectU.Common;
 
 public class CommonActorCompTalent : CommonActorCompBase, ICommonActorCompTalent, ICommonActorComp, ICommonActorTalent, IPropertiesProvider
 {
-	private CharacterCompPassiveSkillPropertiesProvider _0024mk;
+	private CharacterCompPassiveSkillPropertiesProvider _0024Mk;
 
-	private int _0024Mk;
+	private int _0024nk;
 
-	public CommonActorCompTalent(ICommonActorCompOwner _1)
-		: base(_1)
+	public CommonActorCompTalent(ICommonActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		_0024mk = new CharacterCompPassiveSkillPropertiesProvider(m_owner);
-		_0024Mk = _0024JOC();
-		_0024mk._0024xy(new int[1] { _0024Mk });
-		m_owner._0024SGd()._0024xMC(() =>
+		_0024Mk = new CharacterCompPassiveSkillPropertiesProvider(m_owner);
+		_0024nk = _0024iPC();
+		_0024Mk._0024AY(new int[1] { _0024nk });
+		m_owner._0024UHd()._0024VNC(() =>
 		{
-			_0024kOC();
+			_0024IPC();
 		});
-		m_owner._0024SGd()._0024yMC(() =>
+		m_owner._0024UHd()._0024WNC(() =>
 		{
-			_0024kOC();
+			_0024IPC();
 		});
-		m_owner._0024QGd()._0024VoC(this);
-		m_owner._0024hfC()._0024VoC(this);
+		m_owner._0024SHd()._0024upC(this);
+		m_owner._0024CgC()._0024upC(this);
 		return true;
 	}
 
-	protected void _0024iV()
+	protected void _0024JV()
 	{
-		_0024kOC();
+		_0024IPC();
 	}
 
-	public void _0024kOC()
+	public void _0024IPC()
 	{
-		int num = _0024JOC();
-		if (_0024Mk != num)
+		int num = _0024iPC();
+		if (_0024nk != num)
 		{
-			_0024Mk = num;
-			_0024mk._0024Yy();
-			_0024mk._0024Xy(_0024Mk);
+			_0024nk = num;
+			_0024Mk._0024cY();
+			_0024Mk._0024bY(_0024nk);
 		}
 	}
 
-	public int _0024JOC()
+	public int _0024iPC()
 	{
-		return m_owner._0024SGd()._0024vMC();
+		return m_owner._0024UHd()._0024TNC();
 	}
 
-	public bool _0024enC(int _1)
+	public bool _0024CoC(int p1)
 	{
-		return _0024mk._0024enC(_1);
+		return _0024Mk._0024CoC(p1);
 	}
 
-	public bool _0024EnC(PropertiesId _1)
+	public bool _0024doC(PropertiesId p1)
 	{
-		return _0024mk._0024EnC(_1);
+		return _0024Mk._0024doC(p1);
 	}
 
-	public int _0024fnC()
+	public int _0024DoC()
 	{
-		return _0024mk._0024fnC();
+		return _0024Mk._0024DoC();
 	}
 
-	public bool _0024FnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024eoC(PropertiesId p1, out Fix64 p2)
 	{
-		return _0024mk._0024FnC(_1, out _1);
+		return _0024Mk._0024eoC(p1, out p2);
 	}
 
-	public bool _0024gnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024EoC(PropertiesId p1, out Fix64 p2)
 	{
-		return _0024mk._0024gnC(_1, out _1);
+		return _0024Mk._0024EoC(p1, out p2);
 	}
 
-	public bool _0024GnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024foC(PropertiesId p1, out Fix64 p2)
 	{
-		return _0024mk._0024GnC(_1, out _1);
+		return _0024Mk._0024foC(p1, out p2);
 	}
 
-	public bool _0024hnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024FoC(PropertiesId p1, out Fix64 p2)
 	{
-		return _0024mk._0024hnC(_1, out _1);
+		return _0024Mk._0024FoC(p1, out p2);
 	}
 
-	public bool _0024HnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024goC(PropertiesId p1, out Fix64 p2)
 	{
-		return _0024mk._0024HnC(_1, out _1);
+		return _0024Mk._0024goC(p1, out p2);
 	}
 
-	public void _0024inC(Action<int> _1)
+	public void _0024GoC(Action<int> p1)
 	{
-		_0024mk._0024inC(_1);
+		_0024Mk._0024GoC(p1);
 	}
 
-	public void _0024InC(Action<int> _1)
+	public void _0024hoC(Action<int> p1)
 	{
-		_0024mk._0024InC(_1);
+		_0024Mk._0024hoC(p1);
 	}
 
-	public override void _0024LnC()
+	public override void _0024koC()
 	{
-		base._0024LnC();
-		_0024mk._0024LnC();
+		base._0024koC();
+		_0024Mk._0024koC();
 	}
 }

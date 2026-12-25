@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.Scene;
 
-public class WorldMapCamera(GameObject _1) : ManualCamera(_1)
+public class WorldMapCamera(GameObject p1) : ManualCamera(p1)
 {
 	private ConfigDataWorldMapInfo m_mapInfo;
 
@@ -27,7 +27,7 @@ public class WorldMapCamera(GameObject _1) : ManualCamera(_1)
 		{
 			m_cameraZoomDollyCart.m_PathPosition = m_currentZoomValue;
 		}
-		UpdateCameraRotationValue(0f, _1: true);
+		UpdateCameraRotationValue(0f, p2: true);
 		base.Enable();
 	}
 
@@ -44,30 +44,30 @@ public class WorldMapCamera(GameObject _1) : ManualCamera(_1)
 		m_audioHeightRange = ((waypoints.Length == 2) ? Math.Abs(waypoints[0].position.y - waypoints[1].position.y) : 1f);
 	}
 
-	public override void Tick(float _1)
+	public override void Tick(float p1)
 	{
 		if (m_cameraZoomDollyCart != null)
 		{
 			CinemachineSmoothPath cinemachineSmoothPath = (CinemachineSmoothPath)m_cameraZoomDollyCart.m_Path;
 			if (cinemachineSmoothPath != null && MainCamera != null)
 			{
-				float num = (MainCamera.transform.position.y - cinemachineSmoothPath.m_Waypoints[1].position.y) / m_audioHeightRange;
-				AudioPlayUtility.SetRTPC("RTPC_WorldMapListenerHeight", num);
+				float p2 = (MainCamera.transform.position.y - cinemachineSmoothPath.m_Waypoints[1].position.y) / m_audioHeightRange;
+				AudioPlayUtility.SetRTPC("RTPC_WorldMapListenerHeight", p2);
 			}
 		}
-		base.Tick(_1);
+		base.Tick(p1);
 	}
 
-	public void Initialize(ConfigDataWorldMapInfo _1)
+	public void Initialize(ConfigDataWorldMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("[WorldCamera] ConfigDataWorldMapInfo == null");
 			return;
 		}
 		base.Initialize();
 		InitializeDefaultValue();
-		m_mapInfo = _1;
+		m_mapInfo = p1;
 		m_mapWidth = m_mapInfo.BackgroundWidth;
 		m_mapHeight = m_mapInfo.BackgroundHeight;
 		m_mapOffsetX = m_mapInfo.BackgroundOffsetX;
@@ -79,14 +79,14 @@ public class WorldMapCamera(GameObject _1) : ManualCamera(_1)
 		Disable();
 	}
 
-	public float GetCameraDis(Vector3 _1)
+	public float GetCameraDis(Vector3 p1)
 	{
-		return Vector3.Distance(MainCamera.transform.position, _1);
+		return Vector3.Distance(MainCamera.transform.position, p1);
 	}
 
-	public float GetCameraDis2(Vector3 _1)
+	public float GetCameraDis2(Vector3 p1)
 	{
-		return Vector2.Distance(new Vector2(MainCamera.transform.position.y, MainCamera.transform.position.z), new Vector2(_1.y, _1.z));
+		return Vector2.Distance(new Vector2(MainCamera.transform.position.y, MainCamera.transform.position.z), new Vector2(p1.y, p1.z));
 	}
 
 	public float GetCurrentZoomValue()

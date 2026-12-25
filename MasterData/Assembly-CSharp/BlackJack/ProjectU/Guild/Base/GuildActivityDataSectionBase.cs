@@ -15,7 +15,7 @@ public class GuildActivityDataSectionBase : GuildSelfDataSectionBase
 		m_lastSuccessExpeditionLevelId = 0;
 	}
 
-	public override GuildDataSectionId _0024WdC()
+	public override GuildDataSectionId _0024ReC()
 	{
 		return GuildDataSectionId.ActivityDS;
 	}

@@ -7,10 +7,10 @@ public class GuildExpeditionTeamDataContainer : GuildExpeditionTeamDataContainer
 {
 	private GuildExpeditionTeamDataSection m_ds;
 
-	public override void Init(GuildExpeditionTeamDataSectionBase _1)
+	public override void Init(GuildExpeditionTeamDataSectionBase p1)
 	{
-		base.Init(_1);
-		m_ds = _1 as GuildExpeditionTeamDataSection;
+		base.Init(p1);
+		m_ds = p1 as GuildExpeditionTeamDataSection;
 	}
 
 	public GuildMemberExpeditionTeamInfo GetUserTeam()
@@ -18,15 +18,15 @@ public class GuildExpeditionTeamDataContainer : GuildExpeditionTeamDataContainer
 		return m_ds.m_userTeamInfo;
 	}
 
-	public void SetUserTeam(int _1, List<int> _1)
+	public void SetUserTeam(int p1, List<int> p2)
 	{
-		m_ds.m_userTeamInfo._0024Bh(_1, _1);
-		m_ds._0024uGd();
+		m_ds.m_userTeamInfo._0024Bh(p1, p2);
+		m_ds._0024wHd();
 	}
 
-	public void SetTeamCD(int _1)
+	public void SetTeamCD(int p1)
 	{
-		m_ds.m_userTeamInfo._0024ch(_1, _1: true);
-		m_ds._0024uGd();
+		m_ds.m_userTeamInfo._0024ch(p1, p2: true);
+		m_ds._0024wHd();
 	}
 }

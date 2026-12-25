@@ -95,39 +95,39 @@ public class XiYouRoundResultUICtrl : UIControllerBase
 		m_relicItemPool.Setup(m_relicPrefab, m_relicParent);
 	}
 
-	public UIProcess CreateUIProcess(bool _1, bool _1)
+	public UIProcess CreateUIProcess(bool p1, bool p2)
 	{
 		CommonUIStateController mainStateCtrl = m_mainStateCtrl;
-		string text;
-		if (_1)
+		string p3;
+		if (p1)
 		{
-			text = (_1 ? "Show" : "Show1");
+			p3 = (p2 ? "Show" : "Show1");
 		}
 		else
 		{
-			text = "Close";
+			p3 = "Close";
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(mainStateCtrl, text);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(mainStateCtrl, p3);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(bool _1, bool _1, XiyouGameInfo _1)
+	public void UpdateView(bool p1, bool p2, XiyouGameInfo p3)
 	{
-		InitInfo(_1);
-		m_conditionText.SetActiveSafely(_1);
-		m_difficultyConditionText.SetActiveSafely(_1);
-		m_buttonState.SetToUIStateExtra((_1 && !_1) ? "ConfirmAndSaveButtons" : "ConfirmButton");
+		InitInfo(p3);
+		m_conditionText.SetActiveSafely(p1);
+		m_difficultyConditionText.SetActiveSafely(p1);
+		m_buttonState.SetToUIStateExtra((p1 && !p2) ? "ConfirmAndSaveButtons" : "ConfirmButton");
 	}
 
-	public void RefreshUIState(bool _1)
+	public void RefreshUIState(bool p1)
 	{
-		m_buttonState.SetToUIStateExtra(_1 ? "SaveButton_01" : "ConfirmAndSaveButtons");
-		m_saveState.SetToUIStateExtra(_1 ? "Move" : "Back");
+		m_buttonState.SetToUIStateExtra(p1 ? "SaveButton_01" : "ConfirmAndSaveButtons");
+		m_saveState.SetToUIStateExtra(p1 ? "Move" : "Back");
 	}
 
-	private void InitInfo(XiyouGameInfo _1)
+	private void InitInfo(XiyouGameInfo p1)
 	{
-		ConfigDataXiyouDifficultyEffectInfo configDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouDifficultyEffectInfo(_1.DifficultyConfId);
+		ConfigDataXiyouDifficultyEffectInfo configDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouDifficultyEffectInfo(p1.DifficultyConfId);
 		m_difficultyNumText.text = configDataXiyouDifficultyEffectInfo.Name;
 		string empty = string.Empty;
 		foreach (KeyValuePair<int, ConfigDataXiyouDifficultyEffectInfo> item in ConfigDataLoader.Instance.GetAllConfigDataXiyouDifficultyEffectInfo())
@@ -138,10 +138,10 @@ public class XiYouRoundResultUICtrl : UIControllerBase
 			}
 		}
 		m_difficultyConditionText.text = empty;
-		SouShenCardGroupInfo cardGroupInfo = _1.CardGroupInfo;
-		int num = cardGroupInfo._0024QLb();
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(num);
-		m_heroImage.sprite = UIUtility.GetHeadIconWithSkin(configDataSouShenMonsterRefinerInfo.GetCharacterId(), _1: false);
+		SouShenCardGroupInfo cardGroupInfo = p1.CardGroupInfo;
+		int p2 = cardGroupInfo._0024Wmb();
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(p2);
+		m_heroImage.sprite = UIUtility.GetHeadIconWithSkin(configDataSouShenMonsterRefinerInfo.GetCharacterId(), p2: false);
 		m_skillImage.sprite = AssetUtility.GetSprite(configDataSouShenMonsterRefinerInfo.SepllIcon);
 		m_costNumText.text = configDataSouShenMonsterRefinerInfo.MonsterRefinerSpellCost.ToString();
 		bool flag = configDataSouShenMonsterRefinerInfo.SpellEffects.IsNullOrEmpty();
@@ -151,11 +151,11 @@ public class XiYouRoundResultUICtrl : UIControllerBase
 		m_costGroup.SetActiveSafely(!flag4 && !flag3);
 		m_passiveTag.SetActiveSafely(flag3);
 		m_relicItemPool.Deactive();
-		foreach (XiyouRelicInfo visibleRelic in _1.GetVisibleRelicList())
+		foreach (XiyouRelicInfo visibleRelic in p1.GetVisibleRelicList())
 		{
-			bool _2 = false;
-			XiYouRogueRelicItemUIController xiYouRogueRelicItemUIController = m_relicItemPool.Allocate(out _2);
-			if (_2)
+			bool p3 = false;
+			XiYouRogueRelicItemUIController xiYouRogueRelicItemUIController = m_relicItemPool.Allocate(out p3);
+			if (p3)
 			{
 				xiYouRogueRelicItemUIController.Init();
 				xiYouRogueRelicItemUIController.EventOnRelicItemClick += OnRelicItemClick;
@@ -163,35 +163,35 @@ public class XiYouRoundResultUICtrl : UIControllerBase
 			xiYouRogueRelicItemUIController.UpdateItem(visibleRelic);
 		}
 		m_heroCardNumText.text = cardGroupInfo.CharacterCards.Count.ToString();
-		int num2 = 0;
+		int num = 0;
 		foreach (KeyValuePair<int, int> monsterCardId in cardGroupInfo.MonsterCardIds)
 		{
-			num2 += monsterCardId.Value;
+			num += monsterCardId.Value;
 		}
-		m_monsterCardNumText.text = num2.ToString();
-		num2 = 0;
+		m_monsterCardNumText.text = num.ToString();
+		num = 0;
 		foreach (KeyValuePair<int, int> spellCardId in cardGroupInfo.SpellCardIds)
 		{
-			num2 += spellCardId.Value;
+			num += spellCardId.Value;
 		}
-		m_spiritCardNumText.text = num2.ToString();
-		m_roadNumText.text = _1.CompletedWayPointIdList.Count.ToString();
-		int num3 = 0;
-		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(_1.GameConfId);
-		if (configDataXiyouGameInfo.CompleteFacultyPoint.Count >= _1.Level && _1.Level > 0)
+		m_spiritCardNumText.text = num.ToString();
+		m_roadNumText.text = p1.CompletedWayPointIdList.Count.ToString();
+		int num2 = 0;
+		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(p1.GameConfId);
+		if (configDataXiyouGameInfo.CompleteFacultyPoint.Count >= p1.Level && p1.Level > 0)
 		{
-			int num4 = 26;
-			ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataLoader.Instance.GetConfigDataCurrencyInfo(num4);
-			long num5 = GameStaticVar.gamePlayer._0024MPD(StatisticalDataType.CurrencyGot, num4);
-			num3 = (int)Math.Min(val2: configDataXiyouGameInfo.CompleteFacultyPoint.get_Item(_1.Level - 1), val1: configDataCurrencyInfo.AccumulateGotMax - num5);
-			num3 = Math.Max(num3, 0);
+			int num3 = 26;
+			ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataLoader.Instance.GetConfigDataCurrencyInfo(num3);
+			long num4 = GameStaticVar.gamePlayer._0024OQD(StatisticalDataType.CurrencyGot, num3);
+			num2 = (int)Math.Min(val2: configDataXiyouGameInfo.CompleteFacultyPoint.get_Item(p1.Level - 1), val1: configDataCurrencyInfo.AccumulateGotMax - num4);
+			num2 = Math.Max(num2, 0);
 		}
-		m_talentNumText.text = num3.ToString();
+		m_talentNumText.text = num2.ToString();
 	}
 
-	private void OnRelicItemClick(XiYouRogueRelicItemUIController _1)
+	private void OnRelicItemClick(XiYouRogueRelicItemUIController p1)
 	{
-		_1.OnDefaultButtonClick(null);
+		p1.OnDefaultButtonClick(null);
 	}
 
 	private void OnSkillClick()

@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.Common;
 
 public class CharacterPresetPropertiesProvider : CommonPropertiesProvider
 {
-	public void _0024Bbb(Dictionary<PropertiesId, int> _1)
+	public void _0024GBb(Dictionary<PropertiesId, int> p1)
 	{
-		foreach (KeyValuePair<PropertiesId, int> item in _1)
+		foreach (KeyValuePair<PropertiesId, int> item in p1)
 		{
-			_0024Qbb(item.Key, item.Value);
+			_0024VBb(item.Key, item.Value);
 		}
-		_0024pbb();
+		_0024uBb();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);

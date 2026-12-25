@@ -14,10 +14,10 @@ public class SweepSpiritLightNetTask : ProjectUNetWorkTansactionTask
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public SweepSpiritLightNetTask(int _1, int _1)
+	public SweepSpiritLightNetTask(int p1, int p2)
 	{
-		m_spiritLightId = _1;
-		m_num = _1;
+		m_spiritLightId = p1;
+		m_num = p2;
 		m_autoRetry = false;
 	}
 
@@ -49,10 +49,10 @@ public class SweepSpiritLightNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnSecretsSpiritLightSweepAck(int _1, List<BagItem> _1)
+	private void OnSecretsSpiritLightSweepAck(int p1, List<BagItem> p2)
 	{
-		m_result = _1;
-		Rewards = _1;
+		m_result = p1;
+		Rewards = p2;
 		OnTransactionComplete();
 	}
 }

@@ -3609,23 +3609,6 @@
       499
     ],
     "Param2": [
-      75801431
-    ],
-    "Param4": [
-      0
-    ],
-    "Param6": [
-      1
-    ]
-  },
-  {
-    "ID": 273011074,
-    "VersionTag": 73,
-    "ActionType": "BattleSceneActionType_ChangeSkill",
-    "Param1": [
-      499
-    ],
-    "Param2": [
       624240030
     ],
     "Param4": [
@@ -3636,7 +3619,7 @@
     ]
   },
   {
-    "ID": 273011075,
+    "ID": 273011074,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_AttachBuff",
     "Param1": [
@@ -3647,11 +3630,22 @@
     ]
   },
   {
-    "ID": 273011076,
+    "ID": 273011075,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
     "Param1": [
       11
+    ],
+    "Param2": [
+      2
+    ]
+  },
+  {
+    "ID": 273011076,
+    "VersionTag": 73,
+    "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
+    "Param1": [
+      12
     ],
     "Param2": [
       2
@@ -3662,7 +3656,7 @@
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
     "Param1": [
-      12
+      13
     ],
     "Param2": [
       2
@@ -3673,7 +3667,7 @@
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
     "Param1": [
-      13
+      14
     ],
     "Param2": [
       2
@@ -3684,17 +3678,6 @@
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
     "Param1": [
-      14
-    ],
-    "Param2": [
-      2
-    ]
-  },
-  {
-    "ID": 273011080,
-    "VersionTag": 73,
-    "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
-    "Param1": [
       15
     ],
     "Param2": [
@@ -3702,7 +3685,7 @@
     ]
   },
   {
-    "ID": 273011081,
+    "ID": 273011080,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamAdd",
     "Param1": [
@@ -3713,7 +3696,7 @@
     ]
   },
   {
-    "ID": 273011082,
+    "ID": 273011081,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamAdd",
     "Param1": [
@@ -3724,7 +3707,7 @@
     ]
   },
   {
-    "ID": 273011083,
+    "ID": 273011082,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
     "Param1": [
@@ -3735,7 +3718,7 @@
     ]
   },
   {
-    "ID": 273011084,
+    "ID": 273011083,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamAdd",
     "Param1": [
@@ -3746,7 +3729,7 @@
     ]
   },
   {
-    "ID": 273011085,
+    "ID": 273011084,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamAdd",
     "Param1": [
@@ -3757,7 +3740,7 @@
     ]
   },
   {
-    "ID": 273011086,
+    "ID": 273011085,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
     "Param1": [
@@ -3768,7 +3751,7 @@
     ]
   },
   {
-    "ID": 273011087,
+    "ID": 273011086,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamAdd",
     "Param1": [
@@ -3779,7 +3762,7 @@
     ]
   },
   {
-    "ID": 273011088,
+    "ID": 273011087,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamAdd",
     "Param1": [
@@ -3790,7 +3773,7 @@
     ]
   },
   {
-    "ID": 273011089,
+    "ID": 273011088,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
     "Param1": [
@@ -3801,7 +3784,7 @@
     ]
   },
   {
-    "ID": 273011090,
+    "ID": 273011089,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamAdd",
     "Param1": [
@@ -3812,7 +3795,7 @@
     ]
   },
   {
-    "ID": 273011091,
+    "ID": 273011090,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamAdd",
     "Param1": [
@@ -3823,7 +3806,7 @@
     ]
   },
   {
-    "ID": 273011092,
+    "ID": 273011091,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
     "Param1": [
@@ -3834,7 +3817,7 @@
     ]
   },
   {
-    "ID": 273011093,
+    "ID": 273011092,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamAdd",
     "Param1": [
@@ -3845,7 +3828,7 @@
     ]
   },
   {
-    "ID": 273011094,
+    "ID": 273011093,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
     "Param1": [
@@ -3856,7 +3839,7 @@
     ]
   },
   {
-    "ID": 273011095,
+    "ID": 273011094,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_DetachBuff",
     "Param1": [
@@ -3870,7 +3853,7 @@
     ]
   },
   {
-    "ID": 273011096,
+    "ID": 273011095,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -3879,7 +3862,7 @@
     "SkipCondId": 27301105
   },
   {
-    "ID": 273011097,
+    "ID": 273011096,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -3888,7 +3871,7 @@
     "SkipCondId": 27301106
   },
   {
-    "ID": 273011098,
+    "ID": 273011097,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -3897,7 +3880,7 @@
     "SkipCondId": 27301107
   },
   {
-    "ID": 273011099,
+    "ID": 273011098,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -3906,7 +3889,7 @@
     "SkipCondId": 27301108
   },
   {
-    "ID": 273011100,
+    "ID": 273011099,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -3915,7 +3898,7 @@
     "SkipCondId": 27301109
   },
   {
-    "ID": 273011101,
+    "ID": 273011100,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SetTriggerStatus",
     "Param1": [
@@ -3927,7 +3910,7 @@
     "SkipCondId": 27301131
   },
   {
-    "ID": 273011102,
+    "ID": 273011101,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SetTriggerStatus",
     "Param1": [
@@ -3939,7 +3922,7 @@
     "SkipCondId": 27301131
   },
   {
-    "ID": 273011103,
+    "ID": 273011102,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SetTriggerStatus",
     "Param1": [
@@ -3951,7 +3934,7 @@
     "SkipCondId": 27301131
   },
   {
-    "ID": 273011104,
+    "ID": 273011103,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SetTriggerStatus",
     "Param1": [
@@ -3963,7 +3946,7 @@
     "SkipCondId": 27301131
   },
   {
-    "ID": 273011105,
+    "ID": 273011104,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SetTriggerStatus",
     "Param1": [
@@ -3975,7 +3958,7 @@
     "SkipCondId": 27301131
   },
   {
-    "ID": 273011106,
+    "ID": 273011105,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_AttachBuff",
     "Param1": [
@@ -3986,7 +3969,7 @@
     ]
   },
   {
-    "ID": 273011107,
+    "ID": 273011106,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_DetachBuff",
     "Param1": [
@@ -4000,7 +3983,7 @@
     ]
   },
   {
-    "ID": 273011108,
+    "ID": 273011107,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_DetachBuff",
     "Param1": [
@@ -4014,7 +3997,7 @@
     ]
   },
   {
-    "ID": 273011109,
+    "ID": 273011108,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_DetachBuff",
     "Param1": [
@@ -4028,7 +4011,7 @@
     ]
   },
   {
-    "ID": 273011110,
+    "ID": 273011109,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SceneActorBlood",
     "Param1": [
@@ -4037,7 +4020,7 @@
     "SkipCondId": 27301111
   },
   {
-    "ID": 273011111,
+    "ID": 273011110,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorRetreatByPos",
     "Param1": [
@@ -4045,6 +4028,56 @@
     ],
     "Param2": [
       0
+    ],
+    "Param3": [
+      {
+        "X": 10,
+        "Y": 13
+      },
+      {
+        "X": 11,
+        "Y": 13
+      },
+      {
+        "X": 12,
+        "Y": 13
+      },
+      {
+        "X": 10,
+        "Y": 14
+      },
+      {
+        "X": 11,
+        "Y": 14
+      },
+      {
+        "X": 12,
+        "Y": 14
+      },
+      {
+        "X": 10,
+        "Y": 15
+      },
+      {
+        "X": 11,
+        "Y": 15
+      },
+      {
+        "X": 12,
+        "Y": 15
+      }
+    ],
+    "SkipCondId": 27301111
+  },
+  {
+    "ID": 273011111,
+    "VersionTag": 73,
+    "ActionType": "BattleSceneActionType_AttachBuffByGridPosition",
+    "Param1": [
+      763207681
+    ],
+    "Param2": [
+      4
     ],
     "Param3": [
       {
@@ -4089,56 +4122,6 @@
   {
     "ID": 273011112,
     "VersionTag": 73,
-    "ActionType": "BattleSceneActionType_AttachBuffByGridPosition",
-    "Param1": [
-      763207681
-    ],
-    "Param2": [
-      4
-    ],
-    "Param3": [
-      {
-        "X": 10,
-        "Y": 13
-      },
-      {
-        "X": 11,
-        "Y": 13
-      },
-      {
-        "X": 12,
-        "Y": 13
-      },
-      {
-        "X": 10,
-        "Y": 14
-      },
-      {
-        "X": 11,
-        "Y": 14
-      },
-      {
-        "X": 12,
-        "Y": 14
-      },
-      {
-        "X": 10,
-        "Y": 15
-      },
-      {
-        "X": 11,
-        "Y": 15
-      },
-      {
-        "X": 12,
-        "Y": 15
-      }
-    ],
-    "SkipCondId": 27301111
-  },
-  {
-    "ID": 273011113,
-    "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
       499
@@ -4155,7 +4138,7 @@
     "SkipCondId": 27301111
   },
   {
-    "ID": 273011114,
+    "ID": 273011113,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -4164,7 +4147,7 @@
     "SkipCondId": 27301105
   },
   {
-    "ID": 273011115,
+    "ID": 273011114,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CameraFocusPositionByTime",
     "Param1": [
@@ -4179,7 +4162,7 @@
     "SkipCondId": 27301111
   },
   {
-    "ID": 273011116,
+    "ID": 273011115,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_Delay",
     "Param1": [
@@ -4188,7 +4171,7 @@
     "SkipCondId": 27301111
   },
   {
-    "ID": 273011117,
+    "ID": 273011116,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TerrainEffect",
     "Param1": [
@@ -4206,7 +4189,7 @@
     "SkipCondId": 27301111
   },
   {
-    "ID": 273011118,
+    "ID": 273011117,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorTurnDir",
     "Param1": [
@@ -4227,7 +4210,7 @@
     "SkipCondId": 27301111
   },
   {
-    "ID": 273011119,
+    "ID": 273011118,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -4236,7 +4219,7 @@
     "SkipCondId": 27301111
   },
   {
-    "ID": 273011120,
+    "ID": 273011119,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TerrainEffect",
     "Param1": [
@@ -4254,7 +4237,7 @@
     "SkipCondId": 27301111
   },
   {
-    "ID": 273011121,
+    "ID": 273011120,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SceneActorBlood",
     "Param1": [
@@ -4263,7 +4246,7 @@
     "SkipCondId": 27301111
   },
   {
-    "ID": 273011122,
+    "ID": 273011121,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
     "Param1": [
@@ -4275,7 +4258,7 @@
     "SkipCondId": 27301111
   },
   {
-    "ID": 273011123,
+    "ID": 273011122,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -4284,7 +4267,7 @@
     "SkipCondId": 27301110
   },
   {
-    "ID": 273011124,
+    "ID": 273011123,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SceneActorBlood",
     "Param1": [
@@ -4293,7 +4276,7 @@
     "SkipCondId": 27301115
   },
   {
-    "ID": 273011125,
+    "ID": 273011124,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorRetreatByPos",
     "Param1": [
@@ -4301,6 +4284,56 @@
     ],
     "Param2": [
       0
+    ],
+    "Param3": [
+      {
+        "X": 10,
+        "Y": 1
+      },
+      {
+        "X": 11,
+        "Y": 1
+      },
+      {
+        "X": 12,
+        "Y": 1
+      },
+      {
+        "X": 10,
+        "Y": 2
+      },
+      {
+        "X": 11,
+        "Y": 2
+      },
+      {
+        "X": 12,
+        "Y": 2
+      },
+      {
+        "X": 10,
+        "Y": 3
+      },
+      {
+        "X": 11,
+        "Y": 3
+      },
+      {
+        "X": 12,
+        "Y": 3
+      }
+    ],
+    "SkipCondId": 27301115
+  },
+  {
+    "ID": 273011125,
+    "VersionTag": 73,
+    "ActionType": "BattleSceneActionType_AttachBuffByGridPosition",
+    "Param1": [
+      763207681
+    ],
+    "Param2": [
+      4
     ],
     "Param3": [
       {
@@ -4345,56 +4378,6 @@
   {
     "ID": 273011126,
     "VersionTag": 73,
-    "ActionType": "BattleSceneActionType_AttachBuffByGridPosition",
-    "Param1": [
-      763207681
-    ],
-    "Param2": [
-      4
-    ],
-    "Param3": [
-      {
-        "X": 10,
-        "Y": 1
-      },
-      {
-        "X": 11,
-        "Y": 1
-      },
-      {
-        "X": 12,
-        "Y": 1
-      },
-      {
-        "X": 10,
-        "Y": 2
-      },
-      {
-        "X": 11,
-        "Y": 2
-      },
-      {
-        "X": 12,
-        "Y": 2
-      },
-      {
-        "X": 10,
-        "Y": 3
-      },
-      {
-        "X": 11,
-        "Y": 3
-      },
-      {
-        "X": 12,
-        "Y": 3
-      }
-    ],
-    "SkipCondId": 27301115
-  },
-  {
-    "ID": 273011127,
-    "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
       499
@@ -4411,7 +4394,7 @@
     "SkipCondId": 27301115
   },
   {
-    "ID": 273011128,
+    "ID": 273011127,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -4420,7 +4403,7 @@
     "SkipCondId": 27301106
   },
   {
-    "ID": 273011129,
+    "ID": 273011128,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CameraFocusPositionByTime",
     "Param1": [
@@ -4435,7 +4418,7 @@
     "SkipCondId": 27301115
   },
   {
-    "ID": 273011130,
+    "ID": 273011129,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_Delay",
     "Param1": [
@@ -4444,7 +4427,7 @@
     "SkipCondId": 27301115
   },
   {
-    "ID": 273011131,
+    "ID": 273011130,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TerrainEffect",
     "Param1": [
@@ -4462,7 +4445,7 @@
     "SkipCondId": 27301115
   },
   {
-    "ID": 273011132,
+    "ID": 273011131,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorTurnDir",
     "Param1": [
@@ -4483,7 +4466,7 @@
     "SkipCondId": 27301115
   },
   {
-    "ID": 273011133,
+    "ID": 273011132,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -4492,7 +4475,7 @@
     "SkipCondId": 27301115
   },
   {
-    "ID": 273011134,
+    "ID": 273011133,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TerrainEffect",
     "Param1": [
@@ -4510,7 +4493,7 @@
     "SkipCondId": 27301115
   },
   {
-    "ID": 273011135,
+    "ID": 273011134,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SceneActorBlood",
     "Param1": [
@@ -4519,7 +4502,7 @@
     "SkipCondId": 27301115
   },
   {
-    "ID": 273011136,
+    "ID": 273011135,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
     "Param1": [
@@ -4531,7 +4514,7 @@
     "SkipCondId": 27301115
   },
   {
-    "ID": 273011137,
+    "ID": 273011136,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -4540,7 +4523,7 @@
     "SkipCondId": 27301114
   },
   {
-    "ID": 273011138,
+    "ID": 273011137,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SceneActorBlood",
     "Param1": [
@@ -4549,7 +4532,7 @@
     "SkipCondId": 27301119
   },
   {
-    "ID": 273011139,
+    "ID": 273011138,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorRetreatByPos",
     "Param1": [
@@ -4557,6 +4540,56 @@
     ],
     "Param2": [
       0
+    ],
+    "Param3": [
+      {
+        "X": 4,
+        "Y": 9
+      },
+      {
+        "X": 4,
+        "Y": 8
+      },
+      {
+        "X": 4,
+        "Y": 7
+      },
+      {
+        "X": 5,
+        "Y": 9
+      },
+      {
+        "X": 5,
+        "Y": 8
+      },
+      {
+        "X": 5,
+        "Y": 7
+      },
+      {
+        "X": 6,
+        "Y": 9
+      },
+      {
+        "X": 6,
+        "Y": 8
+      },
+      {
+        "X": 6,
+        "Y": 7
+      }
+    ],
+    "SkipCondId": 27301119
+  },
+  {
+    "ID": 273011139,
+    "VersionTag": 73,
+    "ActionType": "BattleSceneActionType_AttachBuffByGridPosition",
+    "Param1": [
+      763207681
+    ],
+    "Param2": [
+      4
     ],
     "Param3": [
       {
@@ -4601,56 +4634,6 @@
   {
     "ID": 273011140,
     "VersionTag": 73,
-    "ActionType": "BattleSceneActionType_AttachBuffByGridPosition",
-    "Param1": [
-      763207681
-    ],
-    "Param2": [
-      4
-    ],
-    "Param3": [
-      {
-        "X": 4,
-        "Y": 9
-      },
-      {
-        "X": 4,
-        "Y": 8
-      },
-      {
-        "X": 4,
-        "Y": 7
-      },
-      {
-        "X": 5,
-        "Y": 9
-      },
-      {
-        "X": 5,
-        "Y": 8
-      },
-      {
-        "X": 5,
-        "Y": 7
-      },
-      {
-        "X": 6,
-        "Y": 9
-      },
-      {
-        "X": 6,
-        "Y": 8
-      },
-      {
-        "X": 6,
-        "Y": 7
-      }
-    ],
-    "SkipCondId": 27301119
-  },
-  {
-    "ID": 273011141,
-    "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
       499
@@ -4667,7 +4650,7 @@
     "SkipCondId": 27301119
   },
   {
-    "ID": 273011142,
+    "ID": 273011141,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -4676,7 +4659,7 @@
     "SkipCondId": 27301107
   },
   {
-    "ID": 273011143,
+    "ID": 273011142,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CameraFocusPositionByTime",
     "Param1": [
@@ -4691,7 +4674,7 @@
     "SkipCondId": 27301119
   },
   {
-    "ID": 273011144,
+    "ID": 273011143,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_Delay",
     "Param1": [
@@ -4700,7 +4683,7 @@
     "SkipCondId": 27301119
   },
   {
-    "ID": 273011145,
+    "ID": 273011144,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TerrainEffect",
     "Param1": [
@@ -4718,7 +4701,7 @@
     "SkipCondId": 27301119
   },
   {
-    "ID": 273011146,
+    "ID": 273011145,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorTurnDir",
     "Param1": [
@@ -4739,7 +4722,7 @@
     "SkipCondId": 27301119
   },
   {
-    "ID": 273011147,
+    "ID": 273011146,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -4748,7 +4731,7 @@
     "SkipCondId": 27301119
   },
   {
-    "ID": 273011148,
+    "ID": 273011147,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TerrainEffect",
     "Param1": [
@@ -4766,7 +4749,7 @@
     "SkipCondId": 27301119
   },
   {
-    "ID": 273011149,
+    "ID": 273011148,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SceneActorBlood",
     "Param1": [
@@ -4775,7 +4758,7 @@
     "SkipCondId": 27301119
   },
   {
-    "ID": 273011150,
+    "ID": 273011149,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
     "Param1": [
@@ -4787,7 +4770,7 @@
     "SkipCondId": 27301119
   },
   {
-    "ID": 273011151,
+    "ID": 273011150,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -4796,7 +4779,7 @@
     "SkipCondId": 27301118
   },
   {
-    "ID": 273011152,
+    "ID": 273011151,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SceneActorBlood",
     "Param1": [
@@ -4805,7 +4788,7 @@
     "SkipCondId": 27301123
   },
   {
-    "ID": 273011153,
+    "ID": 273011152,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorRetreatByPos",
     "Param1": [
@@ -4813,6 +4796,56 @@
     ],
     "Param2": [
       0
+    ],
+    "Param3": [
+      {
+        "X": 16,
+        "Y": 9
+      },
+      {
+        "X": 16,
+        "Y": 8
+      },
+      {
+        "X": 16,
+        "Y": 7
+      },
+      {
+        "X": 17,
+        "Y": 9
+      },
+      {
+        "X": 17,
+        "Y": 8
+      },
+      {
+        "X": 17,
+        "Y": 7
+      },
+      {
+        "X": 18,
+        "Y": 9
+      },
+      {
+        "X": 18,
+        "Y": 8
+      },
+      {
+        "X": 18,
+        "Y": 7
+      }
+    ],
+    "SkipCondId": 27301123
+  },
+  {
+    "ID": 273011153,
+    "VersionTag": 73,
+    "ActionType": "BattleSceneActionType_AttachBuffByGridPosition",
+    "Param1": [
+      763207681
+    ],
+    "Param2": [
+      4
     ],
     "Param3": [
       {
@@ -4857,56 +4890,6 @@
   {
     "ID": 273011154,
     "VersionTag": 73,
-    "ActionType": "BattleSceneActionType_AttachBuffByGridPosition",
-    "Param1": [
-      763207681
-    ],
-    "Param2": [
-      4
-    ],
-    "Param3": [
-      {
-        "X": 16,
-        "Y": 9
-      },
-      {
-        "X": 16,
-        "Y": 8
-      },
-      {
-        "X": 16,
-        "Y": 7
-      },
-      {
-        "X": 17,
-        "Y": 9
-      },
-      {
-        "X": 17,
-        "Y": 8
-      },
-      {
-        "X": 17,
-        "Y": 7
-      },
-      {
-        "X": 18,
-        "Y": 9
-      },
-      {
-        "X": 18,
-        "Y": 8
-      },
-      {
-        "X": 18,
-        "Y": 7
-      }
-    ],
-    "SkipCondId": 27301123
-  },
-  {
-    "ID": 273011155,
-    "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
       499
@@ -4923,7 +4906,7 @@
     "SkipCondId": 27301123
   },
   {
-    "ID": 273011156,
+    "ID": 273011155,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -4932,7 +4915,7 @@
     "SkipCondId": 27301108
   },
   {
-    "ID": 273011157,
+    "ID": 273011156,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CameraFocusPositionByTime",
     "Param1": [
@@ -4947,7 +4930,7 @@
     "SkipCondId": 27301123
   },
   {
-    "ID": 273011158,
+    "ID": 273011157,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_Delay",
     "Param1": [
@@ -4956,7 +4939,7 @@
     "SkipCondId": 27301123
   },
   {
-    "ID": 273011159,
+    "ID": 273011158,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TerrainEffect",
     "Param1": [
@@ -4974,7 +4957,7 @@
     "SkipCondId": 27301123
   },
   {
-    "ID": 273011160,
+    "ID": 273011159,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorTurnDir",
     "Param1": [
@@ -4994,7 +4977,7 @@
     "SkipCondId": 27301123
   },
   {
-    "ID": 273011161,
+    "ID": 273011160,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5003,7 +4986,7 @@
     "SkipCondId": 27301123
   },
   {
-    "ID": 273011162,
+    "ID": 273011161,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TerrainEffect",
     "Param1": [
@@ -5021,7 +5004,7 @@
     "SkipCondId": 27301123
   },
   {
-    "ID": 273011163,
+    "ID": 273011162,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SceneActorBlood",
     "Param1": [
@@ -5030,7 +5013,7 @@
     "SkipCondId": 27301123
   },
   {
-    "ID": 273011164,
+    "ID": 273011163,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
     "Param1": [
@@ -5042,7 +5025,7 @@
     "SkipCondId": 27301123
   },
   {
-    "ID": 273011165,
+    "ID": 273011164,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5051,7 +5034,7 @@
     "SkipCondId": 27301122
   },
   {
-    "ID": 273011166,
+    "ID": 273011165,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SceneActorBlood",
     "Param1": [
@@ -5060,7 +5043,7 @@
     "SkipCondId": 27301127
   },
   {
-    "ID": 273011167,
+    "ID": 273011166,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorRetreatByPos",
     "Param1": [
@@ -5110,7 +5093,7 @@
     "SkipCondId": 27301127
   },
   {
-    "ID": 273011168,
+    "ID": 273011167,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_AttachBuffByGridPosition",
     "Param1": [
@@ -5160,7 +5143,7 @@
     "SkipCondId": 27301127
   },
   {
-    "ID": 273011169,
+    "ID": 273011168,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
@@ -5178,7 +5161,7 @@
     "SkipCondId": 27301127
   },
   {
-    "ID": 273011170,
+    "ID": 273011169,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5187,7 +5170,7 @@
     "SkipCondId": 27301109
   },
   {
-    "ID": 273011171,
+    "ID": 273011170,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CameraFocusPositionByTime",
     "Param1": [
@@ -5202,7 +5185,7 @@
     "SkipCondId": 27301127
   },
   {
-    "ID": 273011172,
+    "ID": 273011171,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_Delay",
     "Param1": [
@@ -5211,7 +5194,7 @@
     "SkipCondId": 27301127
   },
   {
-    "ID": 273011173,
+    "ID": 273011172,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TerrainEffect",
     "Param1": [
@@ -5229,7 +5212,7 @@
     "SkipCondId": 27301127
   },
   {
-    "ID": 273011174,
+    "ID": 273011173,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorTurnDir",
     "Param1": [
@@ -5249,7 +5232,7 @@
     "SkipCondId": 27301127
   },
   {
-    "ID": 273011175,
+    "ID": 273011174,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5258,7 +5241,7 @@
     "SkipCondId": 27301127
   },
   {
-    "ID": 273011176,
+    "ID": 273011175,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TerrainEffect",
     "Param1": [
@@ -5276,7 +5259,7 @@
     "SkipCondId": 27301127
   },
   {
-    "ID": 273011177,
+    "ID": 273011176,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SceneActorBlood",
     "Param1": [
@@ -5285,7 +5268,7 @@
     "SkipCondId": 27301127
   },
   {
-    "ID": 273011178,
+    "ID": 273011177,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
     "Param1": [
@@ -5297,7 +5280,7 @@
     "SkipCondId": 27301127
   },
   {
-    "ID": 273011179,
+    "ID": 273011178,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5306,7 +5289,7 @@
     "SkipCondId": 27301126
   },
   {
-    "ID": 273011180,
+    "ID": 273011179,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TerrainEffect",
     "Param1": [
@@ -5324,7 +5307,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011181,
+    "ID": 273011180,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorAnimation",
     "Param1": [
@@ -5343,7 +5326,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011182,
+    "ID": 273011181,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_FadeOut",
     "Param1": [
@@ -5358,7 +5341,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011183,
+    "ID": 273011182,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorSemiTransparent",
     "Param1": [
@@ -5376,7 +5359,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011184,
+    "ID": 273011183,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5385,7 +5368,7 @@
     "SkipCondId": 27301101
   },
   {
-    "ID": 273011185,
+    "ID": 273011184,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5394,7 +5377,7 @@
     "SkipCondId": 27301104
   },
   {
-    "ID": 273011186,
+    "ID": 273011185,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5403,7 +5386,7 @@
     "SkipCondId": 27301103
   },
   {
-    "ID": 273011187,
+    "ID": 273011186,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5412,7 +5395,7 @@
     "SkipCondId": 27301102
   },
   {
-    "ID": 273011188,
+    "ID": 273011187,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5421,7 +5404,7 @@
     "SkipCondId": 27301143
   },
   {
-    "ID": 273011189,
+    "ID": 273011188,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorSemiTransparent",
     "Param1": [
@@ -5438,7 +5421,7 @@
     ]
   },
   {
-    "ID": 273011190,
+    "ID": 273011189,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_FadeIn",
     "Param1": [
@@ -5452,7 +5435,7 @@
     ]
   },
   {
-    "ID": 273011191,
+    "ID": 273011190,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TerrainEffect",
     "Param1": [
@@ -5470,7 +5453,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011192,
+    "ID": 273011191,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorAnimation",
     "Param1": [
@@ -5489,7 +5472,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011193,
+    "ID": 273011192,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_FadeOut",
     "Param1": [
@@ -5504,7 +5487,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011194,
+    "ID": 273011193,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorSemiTransparent",
     "Param1": [
@@ -5522,7 +5505,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011195,
+    "ID": 273011194,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5531,7 +5514,7 @@
     "SkipCondId": 27301102
   },
   {
-    "ID": 273011196,
+    "ID": 273011195,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5540,7 +5523,7 @@
     "SkipCondId": 27301104
   },
   {
-    "ID": 273011197,
+    "ID": 273011196,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5549,7 +5532,7 @@
     "SkipCondId": 27301103
   },
   {
-    "ID": 273011198,
+    "ID": 273011197,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5558,7 +5541,7 @@
     "SkipCondId": 27301101
   },
   {
-    "ID": 273011199,
+    "ID": 273011198,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5567,7 +5550,7 @@
     "SkipCondId": 27301143
   },
   {
-    "ID": 273011200,
+    "ID": 273011199,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorSemiTransparent",
     "Param1": [
@@ -5584,7 +5567,7 @@
     ]
   },
   {
-    "ID": 273011201,
+    "ID": 273011200,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_FadeIn",
     "Param1": [
@@ -5598,7 +5581,7 @@
     ]
   },
   {
-    "ID": 273011202,
+    "ID": 273011201,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TerrainEffect",
     "Param1": [
@@ -5616,7 +5599,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011203,
+    "ID": 273011202,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorAnimation",
     "Param1": [
@@ -5635,7 +5618,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011204,
+    "ID": 273011203,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_FadeOut",
     "Param1": [
@@ -5650,7 +5633,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011205,
+    "ID": 273011204,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorSemiTransparent",
     "Param1": [
@@ -5668,7 +5651,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011206,
+    "ID": 273011205,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5677,7 +5660,7 @@
     "SkipCondId": 27301102
   },
   {
-    "ID": 273011207,
+    "ID": 273011206,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5686,7 +5669,7 @@
     "SkipCondId": 27301103
   },
   {
-    "ID": 273011208,
+    "ID": 273011207,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5695,7 +5678,7 @@
     "SkipCondId": 27301101
   },
   {
-    "ID": 273011209,
+    "ID": 273011208,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5704,7 +5687,7 @@
     "SkipCondId": 27301104
   },
   {
-    "ID": 273011210,
+    "ID": 273011209,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5713,7 +5696,7 @@
     "SkipCondId": 27301143
   },
   {
-    "ID": 273011211,
+    "ID": 273011210,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorSemiTransparent",
     "Param1": [
@@ -5730,7 +5713,7 @@
     ]
   },
   {
-    "ID": 273011212,
+    "ID": 273011211,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_FadeIn",
     "Param1": [
@@ -5744,7 +5727,7 @@
     ]
   },
   {
-    "ID": 273011213,
+    "ID": 273011212,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TerrainEffect",
     "Param1": [
@@ -5762,7 +5745,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011214,
+    "ID": 273011213,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorAnimation",
     "Param1": [
@@ -5781,7 +5764,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011215,
+    "ID": 273011214,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_FadeOut",
     "Param1": [
@@ -5796,7 +5779,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011216,
+    "ID": 273011215,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorSemiTransparent",
     "Param1": [
@@ -5814,7 +5797,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011217,
+    "ID": 273011216,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5823,7 +5806,7 @@
     "SkipCondId": 27301102
   },
   {
-    "ID": 273011218,
+    "ID": 273011217,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5832,7 +5815,7 @@
     "SkipCondId": 27301104
   },
   {
-    "ID": 273011219,
+    "ID": 273011218,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5841,7 +5824,7 @@
     "SkipCondId": 27301101
   },
   {
-    "ID": 273011220,
+    "ID": 273011219,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5850,7 +5833,7 @@
     "SkipCondId": 27301103
   },
   {
-    "ID": 273011221,
+    "ID": 273011220,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5859,7 +5842,7 @@
     "SkipCondId": 27301143
   },
   {
-    "ID": 273011222,
+    "ID": 273011221,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorSemiTransparent",
     "Param1": [
@@ -5876,7 +5859,7 @@
     ]
   },
   {
-    "ID": 273011223,
+    "ID": 273011222,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_FadeIn",
     "Param1": [
@@ -5890,7 +5873,7 @@
     ]
   },
   {
-    "ID": 273011224,
+    "ID": 273011223,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TerrainEffect",
     "Param1": [
@@ -5908,7 +5891,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011225,
+    "ID": 273011224,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorAnimation",
     "Param1": [
@@ -5927,7 +5910,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011226,
+    "ID": 273011225,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_FadeOut",
     "Param1": [
@@ -5942,7 +5925,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011227,
+    "ID": 273011226,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorSemiTransparent",
     "Param1": [
@@ -5960,7 +5943,7 @@
     "SkipCondId": 27301142
   },
   {
-    "ID": 273011228,
+    "ID": 273011227,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5969,7 +5952,7 @@
     "SkipCondId": 27301102
   },
   {
-    "ID": 273011229,
+    "ID": 273011228,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5978,7 +5961,7 @@
     "SkipCondId": 27301101
   },
   {
-    "ID": 273011230,
+    "ID": 273011229,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5987,7 +5970,7 @@
     "SkipCondId": 27301104
   },
   {
-    "ID": 273011231,
+    "ID": 273011230,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -5996,7 +5979,7 @@
     "SkipCondId": 27301103
   },
   {
-    "ID": 273011232,
+    "ID": 273011231,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6005,7 +5988,7 @@
     "SkipCondId": 27301143
   },
   {
-    "ID": 273011233,
+    "ID": 273011232,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorSemiTransparent",
     "Param1": [
@@ -6022,7 +6005,7 @@
     ]
   },
   {
-    "ID": 273011234,
+    "ID": 273011233,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_FadeIn",
     "Param1": [
@@ -6036,7 +6019,7 @@
     ]
   },
   {
-    "ID": 273011235,
+    "ID": 273011234,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_AttachBuff",
     "Param1": [
@@ -6048,7 +6031,7 @@
     ]
   },
   {
-    "ID": 273011236,
+    "ID": 273011235,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_AttachBuff",
     "Param1": [
@@ -6060,7 +6043,7 @@
     ]
   },
   {
-    "ID": 273011237,
+    "ID": 273011236,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_AttachBuff",
     "Param1": [
@@ -6072,7 +6055,7 @@
     ]
   },
   {
-    "ID": 273011238,
+    "ID": 273011237,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_Delay",
     "Param1": [
@@ -6080,7 +6063,7 @@
     ]
   },
   {
-    "ID": 273011239,
+    "ID": 273011238,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_AttachBuff",
     "Param1": [
@@ -6092,7 +6075,7 @@
     "SkipCondId": 27301152
   },
   {
-    "ID": 273011240,
+    "ID": 273011239,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_AttachBuffByGridPosition",
     "Param1": [
@@ -6103,7 +6086,7 @@
     ]
   },
   {
-    "ID": 273011241,
+    "ID": 273011240,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SetMoralePoint",
     "Param1": [
@@ -6111,7 +6094,7 @@
     ]
   },
   {
-    "ID": 273011242,
+    "ID": 273011241,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SummonNear",
     "Param1": [
@@ -6157,7 +6140,7 @@
     ]
   },
   {
-    "ID": 273011243,
+    "ID": 273011242,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorAnimation",
     "Param1": [
@@ -6175,7 +6158,7 @@
     ]
   },
   {
-    "ID": 273011244,
+    "ID": 273011243,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_FadeOut",
     "Param1": [
@@ -6189,7 +6172,7 @@
     ]
   },
   {
-    "ID": 273011245,
+    "ID": 273011244,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
@@ -6207,7 +6190,7 @@
     "SkipCondId": 27301105
   },
   {
-    "ID": 273011246,
+    "ID": 273011245,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorTurnDir",
     "Param1": [
@@ -6227,7 +6210,7 @@
     "SkipCondId": 27301105
   },
   {
-    "ID": 273011247,
+    "ID": 273011246,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
@@ -6245,7 +6228,7 @@
     "SkipCondId": 27301106
   },
   {
-    "ID": 273011248,
+    "ID": 273011247,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorTurnDir",
     "Param1": [
@@ -6266,7 +6249,7 @@
     "SkipCondId": 27301106
   },
   {
-    "ID": 273011249,
+    "ID": 273011248,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
@@ -6280,33 +6263,33 @@
         "X": 5,
         "Y": 8
       }
+    ],
+    "SkipCondId": 27301107
+  },
+  {
+    "ID": 273011249,
+    "VersionTag": 73,
+    "ActionType": "BattleSceneActionType_ActorTurnDir",
+    "Param1": [
+      499
+    ],
+    "Param2": [
+      1
+    ],
+    "Param3": [
+      {
+        "X": 17,
+        "Y": 8
+      }
+    ],
+    "Param4": [
+      0
     ],
     "SkipCondId": 27301107
   },
   {
     "ID": 273011250,
     "VersionTag": 73,
-    "ActionType": "BattleSceneActionType_ActorTurnDir",
-    "Param1": [
-      499
-    ],
-    "Param2": [
-      1
-    ],
-    "Param3": [
-      {
-        "X": 17,
-        "Y": 8
-      }
-    ],
-    "Param4": [
-      0
-    ],
-    "SkipCondId": 27301107
-  },
-  {
-    "ID": 273011251,
-    "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
       499
@@ -6323,7 +6306,7 @@
     "SkipCondId": 27301108
   },
   {
-    "ID": 273011252,
+    "ID": 273011251,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorTurnDir",
     "Param1": [
@@ -6344,7 +6327,7 @@
     "SkipCondId": 27301108
   },
   {
-    "ID": 273011253,
+    "ID": 273011252,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
@@ -6362,7 +6345,7 @@
     "SkipCondId": 27301109
   },
   {
-    "ID": 273011254,
+    "ID": 273011253,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorTurnDir",
     "Param1": [
@@ -6382,7 +6365,7 @@
     "SkipCondId": 27301109
   },
   {
-    "ID": 273011255,
+    "ID": 273011254,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_FadeIn",
     "Param1": [
@@ -6396,7 +6379,7 @@
     ]
   },
   {
-    "ID": 273011256,
+    "ID": 273011255,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_AttachBuff",
     "Param1": [
@@ -6407,7 +6390,7 @@
     ]
   },
   {
-    "ID": 273011257,
+    "ID": 273011256,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ChangeMoraleBar",
     "Param1": [
@@ -6416,7 +6399,7 @@
     ]
   },
   {
-    "ID": 273011258,
+    "ID": 273011257,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_AttachBuff",
     "Param1": [
@@ -6427,7 +6410,7 @@
     ]
   },
   {
-    "ID": 273011259,
+    "ID": 273011258,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_AttachBuff",
     "Param1": [
@@ -6438,7 +6421,7 @@
     ]
   },
   {
-    "ID": 273011260,
+    "ID": 273011259,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_BattleCtxTempParamSet",
     "Param1": [
@@ -6449,7 +6432,7 @@
     ]
   },
   {
-    "ID": 273011261,
+    "ID": 273011260,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_AttachBuff",
     "Param1": [
@@ -6464,7 +6447,7 @@
     ]
   },
   {
-    "ID": 273011262,
+    "ID": 273011261,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_AttachBuff",
     "Param1": [
@@ -6476,7 +6459,7 @@
     "SkipCondId": 27301143
   },
   {
-    "ID": 273011263,
+    "ID": 273011262,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6485,7 +6468,7 @@
     "SkipCondId": 27301133
   },
   {
-    "ID": 273011264,
+    "ID": 273011263,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6494,7 +6477,7 @@
     "SkipCondId": 27301134
   },
   {
-    "ID": 273011265,
+    "ID": 273011264,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6503,7 +6486,7 @@
     "SkipCondId": 27301123
   },
   {
-    "ID": 273011266,
+    "ID": 273011265,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6512,7 +6495,7 @@
     "SkipCondId": 27301122
   },
   {
-    "ID": 273011267,
+    "ID": 273011266,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6521,7 +6504,7 @@
     "SkipCondId": 27301156
   },
   {
-    "ID": 273011268,
+    "ID": 273011267,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6530,7 +6513,7 @@
     "SkipCondId": 27301160
   },
   {
-    "ID": 273011269,
+    "ID": 273011268,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6539,7 +6522,7 @@
     "SkipCondId": 27301133
   },
   {
-    "ID": 273011270,
+    "ID": 273011269,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6548,7 +6531,7 @@
     "SkipCondId": 27301134
   },
   {
-    "ID": 273011271,
+    "ID": 273011270,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6557,7 +6540,7 @@
     "SkipCondId": 27301115
   },
   {
-    "ID": 273011272,
+    "ID": 273011271,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6566,7 +6549,7 @@
     "SkipCondId": 27301114
   },
   {
-    "ID": 273011273,
+    "ID": 273011272,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6575,7 +6558,7 @@
     "SkipCondId": 27301154
   },
   {
-    "ID": 273011274,
+    "ID": 273011273,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6584,7 +6567,7 @@
     "SkipCondId": 27301158
   },
   {
-    "ID": 273011275,
+    "ID": 273011274,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6593,7 +6576,7 @@
     "SkipCondId": 27301133
   },
   {
-    "ID": 273011276,
+    "ID": 273011275,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6602,7 +6585,7 @@
     "SkipCondId": 27301134
   },
   {
-    "ID": 273011277,
+    "ID": 273011276,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6611,7 +6594,7 @@
     "SkipCondId": 27301119
   },
   {
-    "ID": 273011278,
+    "ID": 273011277,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6620,7 +6603,7 @@
     "SkipCondId": 27301118
   },
   {
-    "ID": 273011279,
+    "ID": 273011278,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6629,7 +6612,7 @@
     "SkipCondId": 27301155
   },
   {
-    "ID": 273011280,
+    "ID": 273011279,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6638,7 +6621,7 @@
     "SkipCondId": 27301159
   },
   {
-    "ID": 273011281,
+    "ID": 273011280,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6647,7 +6630,7 @@
     "SkipCondId": 27301133
   },
   {
-    "ID": 273011282,
+    "ID": 273011281,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6656,7 +6639,7 @@
     "SkipCondId": 27301134
   },
   {
-    "ID": 273011283,
+    "ID": 273011282,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6665,7 +6648,7 @@
     "SkipCondId": 27301111
   },
   {
-    "ID": 273011284,
+    "ID": 273011283,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6674,7 +6657,7 @@
     "SkipCondId": 27301110
   },
   {
-    "ID": 273011285,
+    "ID": 273011284,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6683,7 +6666,7 @@
     "SkipCondId": 27301153
   },
   {
-    "ID": 273011286,
+    "ID": 273011285,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6692,7 +6675,7 @@
     "SkipCondId": 27301157
   },
   {
-    "ID": 273011287,
+    "ID": 273011286,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6701,7 +6684,7 @@
     "SkipCondId": 27301133
   },
   {
-    "ID": 273011288,
+    "ID": 273011287,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6710,7 +6693,7 @@
     "SkipCondId": 27301134
   },
   {
-    "ID": 273011289,
+    "ID": 273011288,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6719,7 +6702,7 @@
     "SkipCondId": 27301105
   },
   {
-    "ID": 273011290,
+    "ID": 273011289,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6728,7 +6711,7 @@
     "SkipCondId": 27301106
   },
   {
-    "ID": 273011291,
+    "ID": 273011290,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6737,7 +6720,7 @@
     "SkipCondId": 27301107
   },
   {
-    "ID": 273011292,
+    "ID": 273011291,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6746,7 +6729,7 @@
     "SkipCondId": 27301108
   },
   {
-    "ID": 273011293,
+    "ID": 273011292,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6755,7 +6738,7 @@
     "SkipCondId": 27301109
   },
   {
-    "ID": 273011294,
+    "ID": 273011293,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_FadeIn",
     "Param1": [
@@ -6769,7 +6752,7 @@
     ]
   },
   {
-    "ID": 273011295,
+    "ID": 273011294,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorAnimation",
     "Param1": [
@@ -6787,7 +6770,7 @@
     ]
   },
   {
-    "ID": 273011296,
+    "ID": 273011295,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorAnimation",
     "Param1": [
@@ -6805,7 +6788,7 @@
     ]
   },
   {
-    "ID": 273011297,
+    "ID": 273011296,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SceneActorBlood",
     "Param1": [
@@ -6813,7 +6796,7 @@
     ]
   },
   {
-    "ID": 273011298,
+    "ID": 273011297,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6822,13 +6805,22 @@
     "SkipCondId": 27301106
   },
   {
-    "ID": 273011299,
+    "ID": 273011298,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
       27301168
     ],
     "SkipCondId": 27301105
+  },
+  {
+    "ID": 273011299,
+    "VersionTag": 73,
+    "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
+    "Param1": [
+      27301159
+    ],
+    "SkipCondId": 27301107
   },
   {
     "ID": 273011300,
@@ -6837,7 +6829,7 @@
     "Param1": [
       27301159
     ],
-    "SkipCondId": 27301107
+    "SkipCondId": 27301108
   },
   {
     "ID": 273011301,
@@ -6846,19 +6838,10 @@
     "Param1": [
       27301159
     ],
-    "SkipCondId": 27301108
-  },
-  {
-    "ID": 273011302,
-    "VersionTag": 73,
-    "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
-    "Param1": [
-      27301159
-    ],
     "SkipCondId": 27301109
   },
   {
-    "ID": 273011303,
+    "ID": 273011302,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6867,13 +6850,22 @@
     "SkipCondId": 27301105
   },
   {
-    "ID": 273011304,
+    "ID": 273011303,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
       27301168
     ],
     "SkipCondId": 27301106
+  },
+  {
+    "ID": 273011304,
+    "VersionTag": 73,
+    "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
+    "Param1": [
+      27301156
+    ],
+    "SkipCondId": 27301107
   },
   {
     "ID": 273011305,
@@ -6882,7 +6874,7 @@
     "Param1": [
       27301156
     ],
-    "SkipCondId": 27301107
+    "SkipCondId": 27301108
   },
   {
     "ID": 273011306,
@@ -6891,19 +6883,10 @@
     "Param1": [
       27301156
     ],
-    "SkipCondId": 27301108
-  },
-  {
-    "ID": 273011307,
-    "VersionTag": 73,
-    "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
-    "Param1": [
-      27301156
-    ],
     "SkipCondId": 27301109
   },
   {
-    "ID": 273011308,
+    "ID": 273011307,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6912,13 +6895,22 @@
     "SkipCondId": 27301108
   },
   {
-    "ID": 273011309,
+    "ID": 273011308,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
       27301168
     ],
     "SkipCondId": 27301107
+  },
+  {
+    "ID": 273011309,
+    "VersionTag": 73,
+    "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
+    "Param1": [
+      27301165
+    ],
+    "SkipCondId": 27301105
   },
   {
     "ID": 273011310,
@@ -6927,7 +6919,7 @@
     "Param1": [
       27301165
     ],
-    "SkipCondId": 27301105
+    "SkipCondId": 27301106
   },
   {
     "ID": 273011311,
@@ -6936,19 +6928,10 @@
     "Param1": [
       27301165
     ],
-    "SkipCondId": 27301106
-  },
-  {
-    "ID": 273011312,
-    "VersionTag": 73,
-    "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
-    "Param1": [
-      27301165
-    ],
     "SkipCondId": 27301109
   },
   {
-    "ID": 273011313,
+    "ID": 273011312,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6957,7 +6940,7 @@
     "SkipCondId": 27301107
   },
   {
-    "ID": 273011314,
+    "ID": 273011313,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6966,7 +6949,7 @@
     "SkipCondId": 27301108
   },
   {
-    "ID": 273011315,
+    "ID": 273011314,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6975,7 +6958,7 @@
     "SkipCondId": 27301105
   },
   {
-    "ID": 273011316,
+    "ID": 273011315,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6984,7 +6967,7 @@
     "SkipCondId": 27301106
   },
   {
-    "ID": 273011317,
+    "ID": 273011316,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -6993,7 +6976,7 @@
     "SkipCondId": 27301109
   },
   {
-    "ID": 273011318,
+    "ID": 273011317,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7002,7 +6985,7 @@
     "SkipCondId": 27301111
   },
   {
-    "ID": 273011319,
+    "ID": 273011318,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7011,7 +6994,7 @@
     "SkipCondId": 27301110
   },
   {
-    "ID": 273011320,
+    "ID": 273011319,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7020,7 +7003,7 @@
     "SkipCondId": 27301133
   },
   {
-    "ID": 273011321,
+    "ID": 273011320,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7029,7 +7012,7 @@
     "SkipCondId": 27301111
   },
   {
-    "ID": 273011322,
+    "ID": 273011321,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7038,7 +7021,7 @@
     "SkipCondId": 27301110
   },
   {
-    "ID": 273011323,
+    "ID": 273011322,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7047,7 +7030,7 @@
     "SkipCondId": 27301115
   },
   {
-    "ID": 273011324,
+    "ID": 273011323,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7056,7 +7039,7 @@
     "SkipCondId": 27301114
   },
   {
-    "ID": 273011325,
+    "ID": 273011324,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7065,7 +7048,7 @@
     "SkipCondId": 27301133
   },
   {
-    "ID": 273011326,
+    "ID": 273011325,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7074,7 +7057,7 @@
     "SkipCondId": 27301115
   },
   {
-    "ID": 273011327,
+    "ID": 273011326,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7083,7 +7066,7 @@
     "SkipCondId": 27301114
   },
   {
-    "ID": 273011328,
+    "ID": 273011327,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7092,7 +7075,7 @@
     "SkipCondId": 27301119
   },
   {
-    "ID": 273011329,
+    "ID": 273011328,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7101,7 +7084,7 @@
     "SkipCondId": 27301118
   },
   {
-    "ID": 273011330,
+    "ID": 273011329,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7110,7 +7093,7 @@
     "SkipCondId": 27301133
   },
   {
-    "ID": 273011331,
+    "ID": 273011330,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7119,7 +7102,7 @@
     "SkipCondId": 27301119
   },
   {
-    "ID": 273011332,
+    "ID": 273011331,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7128,7 +7111,7 @@
     "SkipCondId": 27301118
   },
   {
-    "ID": 273011333,
+    "ID": 273011332,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7137,7 +7120,7 @@
     "SkipCondId": 27301123
   },
   {
-    "ID": 273011334,
+    "ID": 273011333,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7146,7 +7129,7 @@
     "SkipCondId": 27301122
   },
   {
-    "ID": 273011335,
+    "ID": 273011334,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7155,7 +7138,7 @@
     "SkipCondId": 27301133
   },
   {
-    "ID": 273011336,
+    "ID": 273011335,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7164,7 +7147,7 @@
     "SkipCondId": 27301123
   },
   {
-    "ID": 273011337,
+    "ID": 273011336,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7173,7 +7156,7 @@
     "SkipCondId": 27301122
   },
   {
-    "ID": 273011338,
+    "ID": 273011337,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7182,7 +7165,7 @@
     "SkipCondId": 27301127
   },
   {
-    "ID": 273011339,
+    "ID": 273011338,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7191,7 +7174,7 @@
     "SkipCondId": 27301126
   },
   {
-    "ID": 273011340,
+    "ID": 273011339,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorTurnDir",
     "Param1": [
@@ -7213,7 +7196,7 @@
     "SkipCondId": 27301136
   },
   {
-    "ID": 273011341,
+    "ID": 273011340,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7222,7 +7205,7 @@
     "SkipCondId": 27301105
   },
   {
-    "ID": 273011342,
+    "ID": 273011341,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorTurnDir",
     "Param1": [
@@ -7244,7 +7227,7 @@
     "SkipCondId": 27301137
   },
   {
-    "ID": 273011343,
+    "ID": 273011342,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7253,7 +7236,7 @@
     "SkipCondId": 27301106
   },
   {
-    "ID": 273011344,
+    "ID": 273011343,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorTurnDir",
     "Param1": [
@@ -7275,7 +7258,7 @@
     "SkipCondId": 27301138
   },
   {
-    "ID": 273011345,
+    "ID": 273011344,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7284,7 +7267,7 @@
     "SkipCondId": 27301107
   },
   {
-    "ID": 273011346,
+    "ID": 273011345,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorTurnDir",
     "Param1": [
@@ -7306,7 +7289,7 @@
     "SkipCondId": 27301139
   },
   {
-    "ID": 273011347,
+    "ID": 273011346,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7315,7 +7298,7 @@
     "SkipCondId": 27301108
   },
   {
-    "ID": 273011348,
+    "ID": 273011347,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorTurnDir",
     "Param1": [
@@ -7337,7 +7320,7 @@
     "SkipCondId": 27301140
   },
   {
-    "ID": 273011349,
+    "ID": 273011348,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7346,7 +7329,7 @@
     "SkipCondId": 27301109
   },
   {
-    "ID": 273011350,
+    "ID": 273011349,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7355,7 +7338,7 @@
     "SkipCondId": 27301105
   },
   {
-    "ID": 273011351,
+    "ID": 273011350,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7364,7 +7347,7 @@
     "SkipCondId": 27301106
   },
   {
-    "ID": 273011352,
+    "ID": 273011351,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7373,7 +7356,7 @@
     "SkipCondId": 27301107
   },
   {
-    "ID": 273011353,
+    "ID": 273011352,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7382,7 +7365,7 @@
     "SkipCondId": 27301108
   },
   {
-    "ID": 273011354,
+    "ID": 273011353,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
     "Param1": [
@@ -7391,7 +7374,7 @@
     "SkipCondId": 27301109
   },
   {
-    "ID": 273011355,
+    "ID": 273011354,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ActorEffect",
     "Param1": [
@@ -7402,7 +7385,7 @@
     ]
   },
   {
-    "ID": 273011356,
+    "ID": 273011355,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ChangeTerrain",
     "Param1": [
@@ -7451,7 +7434,7 @@
     ]
   },
   {
-    "ID": 273011357,
+    "ID": 273011356,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
@@ -7468,7 +7451,7 @@
     ]
   },
   {
-    "ID": 273011358,
+    "ID": 273011357,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
@@ -7485,11 +7468,60 @@
     ]
   },
   {
-    "ID": 273011359,
+    "ID": 273011358,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ChangeTerrain",
     "Param1": [
       5
+    ],
+    "Param2": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 18,
+        "Y": 20
+      },
+      {
+        "X": 19,
+        "Y": 20
+      },
+      {
+        "X": 20,
+        "Y": 20
+      },
+      {
+        "X": 18,
+        "Y": 19
+      },
+      {
+        "X": 19,
+        "Y": 19
+      },
+      {
+        "X": 20,
+        "Y": 19
+      },
+      {
+        "X": 18,
+        "Y": 18
+      },
+      {
+        "X": 19,
+        "Y": 18
+      },
+      {
+        "X": 20,
+        "Y": 18
+      }
+    ]
+  },
+  {
+    "ID": 273011359,
+    "VersionTag": 73,
+    "ActionType": "BattleSceneActionType_ChangeTerrain",
+    "Param1": [
+      1
     ],
     "Param2": [
       0
@@ -7536,55 +7568,6 @@
   {
     "ID": 273011360,
     "VersionTag": 73,
-    "ActionType": "BattleSceneActionType_ChangeTerrain",
-    "Param1": [
-      1
-    ],
-    "Param2": [
-      0
-    ],
-    "Param3": [
-      {
-        "X": 18,
-        "Y": 20
-      },
-      {
-        "X": 19,
-        "Y": 20
-      },
-      {
-        "X": 20,
-        "Y": 20
-      },
-      {
-        "X": 18,
-        "Y": 19
-      },
-      {
-        "X": 19,
-        "Y": 19
-      },
-      {
-        "X": 20,
-        "Y": 19
-      },
-      {
-        "X": 18,
-        "Y": 18
-      },
-      {
-        "X": 19,
-        "Y": 18
-      },
-      {
-        "X": 20,
-        "Y": 18
-      }
-    ]
-  },
-  {
-    "ID": 273011361,
-    "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
       499
@@ -7600,7 +7583,7 @@
     ]
   },
   {
-    "ID": 273011362,
+    "ID": 273011361,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
@@ -7617,11 +7600,60 @@
     ]
   },
   {
-    "ID": 273011363,
+    "ID": 273011362,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ChangeTerrain",
     "Param1": [
       5
+    ],
+    "Param2": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 18,
+        "Y": 20
+      },
+      {
+        "X": 19,
+        "Y": 20
+      },
+      {
+        "X": 20,
+        "Y": 20
+      },
+      {
+        "X": 18,
+        "Y": 19
+      },
+      {
+        "X": 19,
+        "Y": 19
+      },
+      {
+        "X": 20,
+        "Y": 19
+      },
+      {
+        "X": 18,
+        "Y": 18
+      },
+      {
+        "X": 19,
+        "Y": 18
+      },
+      {
+        "X": 20,
+        "Y": 18
+      }
+    ]
+  },
+  {
+    "ID": 273011363,
+    "VersionTag": 73,
+    "ActionType": "BattleSceneActionType_ChangeTerrain",
+    "Param1": [
+      1
     ],
     "Param2": [
       0
@@ -7668,55 +7700,6 @@
   {
     "ID": 273011364,
     "VersionTag": 73,
-    "ActionType": "BattleSceneActionType_ChangeTerrain",
-    "Param1": [
-      1
-    ],
-    "Param2": [
-      0
-    ],
-    "Param3": [
-      {
-        "X": 18,
-        "Y": 20
-      },
-      {
-        "X": 19,
-        "Y": 20
-      },
-      {
-        "X": 20,
-        "Y": 20
-      },
-      {
-        "X": 18,
-        "Y": 19
-      },
-      {
-        "X": 19,
-        "Y": 19
-      },
-      {
-        "X": 20,
-        "Y": 19
-      },
-      {
-        "X": 18,
-        "Y": 18
-      },
-      {
-        "X": 19,
-        "Y": 18
-      },
-      {
-        "X": 20,
-        "Y": 18
-      }
-    ]
-  },
-  {
-    "ID": 273011365,
-    "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
       499
@@ -7732,7 +7715,7 @@
     ]
   },
   {
-    "ID": 273011366,
+    "ID": 273011365,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
@@ -7749,11 +7732,60 @@
     ]
   },
   {
-    "ID": 273011367,
+    "ID": 273011366,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ChangeTerrain",
     "Param1": [
       5
+    ],
+    "Param2": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 18,
+        "Y": 20
+      },
+      {
+        "X": 19,
+        "Y": 20
+      },
+      {
+        "X": 20,
+        "Y": 20
+      },
+      {
+        "X": 18,
+        "Y": 19
+      },
+      {
+        "X": 19,
+        "Y": 19
+      },
+      {
+        "X": 20,
+        "Y": 19
+      },
+      {
+        "X": 18,
+        "Y": 18
+      },
+      {
+        "X": 19,
+        "Y": 18
+      },
+      {
+        "X": 20,
+        "Y": 18
+      }
+    ]
+  },
+  {
+    "ID": 273011367,
+    "VersionTag": 73,
+    "ActionType": "BattleSceneActionType_ChangeTerrain",
+    "Param1": [
+      1
     ],
     "Param2": [
       0
@@ -7800,55 +7832,6 @@
   {
     "ID": 273011368,
     "VersionTag": 73,
-    "ActionType": "BattleSceneActionType_ChangeTerrain",
-    "Param1": [
-      1
-    ],
-    "Param2": [
-      0
-    ],
-    "Param3": [
-      {
-        "X": 18,
-        "Y": 20
-      },
-      {
-        "X": 19,
-        "Y": 20
-      },
-      {
-        "X": 20,
-        "Y": 20
-      },
-      {
-        "X": 18,
-        "Y": 19
-      },
-      {
-        "X": 19,
-        "Y": 19
-      },
-      {
-        "X": 20,
-        "Y": 19
-      },
-      {
-        "X": 18,
-        "Y": 18
-      },
-      {
-        "X": 19,
-        "Y": 18
-      },
-      {
-        "X": 20,
-        "Y": 18
-      }
-    ]
-  },
-  {
-    "ID": 273011369,
-    "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
       499
@@ -7864,7 +7847,7 @@
     ]
   },
   {
-    "ID": 273011370,
+    "ID": 273011369,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
@@ -7881,11 +7864,60 @@
     ]
   },
   {
-    "ID": 273011371,
+    "ID": 273011370,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ChangeTerrain",
     "Param1": [
       5
+    ],
+    "Param2": [
+      0
+    ],
+    "Param3": [
+      {
+        "X": 18,
+        "Y": 20
+      },
+      {
+        "X": 19,
+        "Y": 20
+      },
+      {
+        "X": 20,
+        "Y": 20
+      },
+      {
+        "X": 18,
+        "Y": 19
+      },
+      {
+        "X": 19,
+        "Y": 19
+      },
+      {
+        "X": 20,
+        "Y": 19
+      },
+      {
+        "X": 18,
+        "Y": 18
+      },
+      {
+        "X": 19,
+        "Y": 18
+      },
+      {
+        "X": 20,
+        "Y": 18
+      }
+    ]
+  },
+  {
+    "ID": 273011371,
+    "VersionTag": 73,
+    "ActionType": "BattleSceneActionType_ChangeTerrain",
+    "Param1": [
+      1
     ],
     "Param2": [
       0
@@ -7932,55 +7964,6 @@
   {
     "ID": 273011372,
     "VersionTag": 73,
-    "ActionType": "BattleSceneActionType_ChangeTerrain",
-    "Param1": [
-      1
-    ],
-    "Param2": [
-      0
-    ],
-    "Param3": [
-      {
-        "X": 18,
-        "Y": 20
-      },
-      {
-        "X": 19,
-        "Y": 20
-      },
-      {
-        "X": 20,
-        "Y": 20
-      },
-      {
-        "X": 18,
-        "Y": 19
-      },
-      {
-        "X": 19,
-        "Y": 19
-      },
-      {
-        "X": 20,
-        "Y": 19
-      },
-      {
-        "X": 18,
-        "Y": 18
-      },
-      {
-        "X": 19,
-        "Y": 18
-      },
-      {
-        "X": 20,
-        "Y": 18
-      }
-    ]
-  },
-  {
-    "ID": 273011373,
-    "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
       499
@@ -7996,7 +7979,7 @@
     ]
   },
   {
-    "ID": 273011374,
+    "ID": 273011373,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_TeleportNear",
     "Param1": [
@@ -8013,7 +7996,7 @@
     ]
   },
   {
-    "ID": 273011375,
+    "ID": 273011374,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_ChangeTerrain",
     "Param1": [
@@ -8062,7 +8045,7 @@
     ]
   },
   {
-    "ID": 273011376,
+    "ID": 273011375,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_AttachBuff",
     "Param1": [
@@ -8074,7 +8057,7 @@
     "SkipCondId": 27301143
   },
   {
-    "ID": 273011377,
+    "ID": 273011376,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SetTriggerStatus",
     "Param1": [
@@ -8086,7 +8069,7 @@
     "SkipCondId": 27301131
   },
   {
-    "ID": 273011378,
+    "ID": 273011377,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SetTriggerStatus",
     "Param1": [
@@ -8098,7 +8081,7 @@
     "SkipCondId": 27301131
   },
   {
-    "ID": 273011379,
+    "ID": 273011378,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SetTriggerStatus",
     "Param1": [
@@ -8110,7 +8093,7 @@
     "SkipCondId": 27301131
   },
   {
-    "ID": 273011380,
+    "ID": 273011379,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SetTriggerStatus",
     "Param1": [
@@ -8122,7 +8105,7 @@
     "SkipCondId": 27301131
   },
   {
-    "ID": 273011381,
+    "ID": 273011380,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_SetTriggerStatus",
     "Param1": [
@@ -8134,7 +8117,7 @@
     "SkipCondId": 27301131
   },
   {
-    "ID": 273011382,
+    "ID": 273011381,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_AttachBuff",
     "Param1": [
@@ -8145,7 +8128,7 @@
     ]
   },
   {
-    "ID": 273011383,
+    "ID": 273011382,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_DetachBuff",
     "Param1": [
@@ -8159,7 +8142,7 @@
     ]
   },
   {
-    "ID": 273011384,
+    "ID": 273011383,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_DetachBuff",
     "Param1": [
@@ -8173,7 +8156,7 @@
     ]
   },
   {
-    "ID": 273011385,
+    "ID": 273011384,
     "VersionTag": 73,
     "ActionType": "BattleSceneActionType_DetachBuff",
     "Param1": [
@@ -8185,6 +8168,15 @@
     "Param4": [
       1
     ]
+  },
+  {
+    "ID": 273011385,
+    "VersionTag": 73,
+    "ActionType": "BattleSceneActionType_CreateTriggerAndTriggerImm",
+    "Param1": [
+      27301125
+    ],
+    "SkipCondId": 27301127
   },
   {
     "ID": 273011386,

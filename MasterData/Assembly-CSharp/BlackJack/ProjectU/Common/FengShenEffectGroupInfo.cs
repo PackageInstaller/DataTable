@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class FengShenEffectGroupInfo
 {
 	[CompilerGenerated]
-	private int _0024ufA;
+	private int _0024mFA;
 
 	[CompilerGenerated]
-	private int _0024UfA;
+	private int _0024MFA;
 
 	public int GroupId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ufA;
+			return _0024mFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ufA = value;
+			_0024mFA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class FengShenEffectGroupInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UfA;
+			return _0024MFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UfA = value;
+			_0024MFA = value;
 		}
 	}
 }

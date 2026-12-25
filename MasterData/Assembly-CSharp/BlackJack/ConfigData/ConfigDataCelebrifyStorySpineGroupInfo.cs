@@ -102,27 +102,27 @@ public sealed class ConfigDataCelebrifyStorySpineGroupInfo : IMessage<ConfigData
 	[DebuggerNonUserCode]
 	public RepeatedField<int> SpineIds => SpineIds_;
 
-	public static void RegistInfo(ConfigDataCelebrifyStorySpineGroupInfo _1)
+	public static void RegistInfo(ConfigDataCelebrifyStorySpineGroupInfo p1)
 	{
-		if (!s_groupInfos.TryGetValue(_1.EntryGroupId, out var value))
+		if (!s_groupInfos.TryGetValue(p1.EntryGroupId, out var value))
 		{
 			value = new List<ConfigDataCelebrifyStorySpineGroupInfo>();
-			s_groupInfos.set_Item(_1.EntryGroupId, value);
+			s_groupInfos.set_Item(p1.EntryGroupId, value);
 		}
-		value.Add(_1);
+		value.Add(p1);
 		value.Sort((ConfigDataCelebrifyStorySpineGroupInfo configDataCelebrifyStorySpineGroupInfo, ConfigDataCelebrifyStorySpineGroupInfo configDataCelebrifyStorySpineGroupInfo2) => configDataCelebrifyStorySpineGroupInfo.ID - configDataCelebrifyStorySpineGroupInfo2.ID);
 	}
 
-	public static List<ConfigDataCelebrifyStorySpineGroupInfo> GetAllByGroup(int _1, int _1)
+	public static List<ConfigDataCelebrifyStorySpineGroupInfo> GetAllByGroup(int p1, int p2)
 	{
 		List<ConfigDataCelebrifyStorySpineGroupInfo> list = new List<ConfigDataCelebrifyStorySpineGroupInfo>();
-		if (!s_groupInfos.TryGetValue(_1, out var value))
+		if (!s_groupInfos.TryGetValue(p1, out var value))
 		{
 			return list;
 		}
 		foreach (ConfigDataCelebrifyStorySpineGroupInfo item in value)
 		{
-			if (_1 >= item.StartAge && _1 <= item.EndAge)
+			if (p2 >= item.StartAge && p2 <= item.EndAge)
 			{
 				list.Add(item);
 			}
@@ -136,15 +136,15 @@ public sealed class ConfigDataCelebrifyStorySpineGroupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCelebrifyStorySpineGroupInfo(ConfigDataCelebrifyStorySpineGroupInfo _1)
+	public ConfigDataCelebrifyStorySpineGroupInfo(ConfigDataCelebrifyStorySpineGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EntryGroupId_ = _1.EntryGroupId_;
-		StartAge_ = _1.StartAge_;
-		EndAge_ = _1.EndAge_;
-		SpineIds_ = _1.SpineIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EntryGroupId_ = p1.EntryGroupId_;
+		StartAge_ = p1.StartAge_;
+		EndAge_ = p1.EndAge_;
+		SpineIds_ = p1.SpineIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -154,43 +154,43 @@ public sealed class ConfigDataCelebrifyStorySpineGroupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCelebrifyStorySpineGroupInfo);
+		return Equals(p1 as ConfigDataCelebrifyStorySpineGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCelebrifyStorySpineGroupInfo _1)
+	public bool Equals(ConfigDataCelebrifyStorySpineGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EntryGroupId != _1.EntryGroupId)
+		if (EntryGroupId != p1.EntryGroupId)
 		{
 			return false;
 		}
-		if (StartAge != _1.StartAge)
+		if (StartAge != p1.StartAge)
 		{
 			return false;
 		}
-		if (EndAge != _1.EndAge)
+		if (EndAge != p1.EndAge)
 		{
 			return false;
 		}
-		if (!SpineIds_.Equals(_1.SpineIds_))
+		if (!SpineIds_.Equals(p1.SpineIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -228,32 +228,32 @@ public sealed class ConfigDataCelebrifyStorySpineGroupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EntryGroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EntryGroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EntryGroupId);
 		}
 		if (StartAge != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StartAge);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StartAge);
 		}
 		if (EndAge != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EndAge);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EndAge);
 		}
-		SpineIds_.WriteTo(_1, _repeated_SpineIds_codec);
+		SpineIds_.WriteTo(p1, _repeated_SpineIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -286,32 +286,32 @@ public sealed class ConfigDataCelebrifyStorySpineGroupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCelebrifyStorySpineGroupInfo _1)
+	public void MergeFrom(ConfigDataCelebrifyStorySpineGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.EntryGroupId != 0)
+		if (p1.EntryGroupId != 0)
 		{
-			EntryGroupId = _1.EntryGroupId;
+			EntryGroupId = p1.EntryGroupId;
 		}
-		if (_1.StartAge != 0)
+		if (p1.StartAge != 0)
 		{
-			StartAge = _1.StartAge;
+			StartAge = p1.StartAge;
 		}
-		if (_1.EndAge != 0)
+		if (p1.EndAge != 0)
 		{
-			EndAge = _1.EndAge;
+			EndAge = p1.EndAge;
 		}
 		if (SpineIds_ == CommonFields.DefaultInts)
 		{
 			SpineIds_ = CommonFields.TempInts;
-			SpineIds_.Add(_1.SpineIds_);
+			SpineIds_.Add(p1.SpineIds_);
 			if (SpineIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -323,40 +323,40 @@ public sealed class ConfigDataCelebrifyStorySpineGroupInfo : IMessage<ConfigData
 		}
 		else
 		{
-			SpineIds_.Add(_1.SpineIds_);
+			SpineIds_.Add(p1.SpineIds_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EntryGroupId = _1.ReadInt32();
+				EntryGroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				StartAge = _1.ReadInt32();
+				StartAge = p1.ReadInt32();
 				break;
 			case 40u:
-				EndAge = _1.ReadInt32();
+				EndAge = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (SpineIds_ == CommonFields.DefaultInts)
 				{
 					SpineIds_ = CommonFields.TempInts;
-					SpineIds_.AddEntriesFrom(_1, _repeated_SpineIds_codec);
+					SpineIds_.AddEntriesFrom(p1, _repeated_SpineIds_codec);
 					if (SpineIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -368,7 +368,7 @@ public sealed class ConfigDataCelebrifyStorySpineGroupInfo : IMessage<ConfigData
 				}
 				else
 				{
-					SpineIds_.AddEntriesFrom(_1, _repeated_SpineIds_codec);
+					SpineIds_.AddEntriesFrom(p1, _repeated_SpineIds_codec);
 				}
 				break;
 			}

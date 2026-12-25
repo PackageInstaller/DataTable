@@ -2,47 +2,47 @@ namespace BlackJack.ProjectU.Common;
 
 public sealed class BattleTeamTypeRelationship
 {
-	public static bool _0024GyA(BattleActorBase _1)
+	public static bool _0024AYA(BattleActorBase p1)
 	{
-		if (!(_1 is BattleActorFacilitie) && !(_1 is BattleActorGroundBuf) && !(_1 is BattleActorWeatherBuf))
+		if (!(p1 is BattleActorFacilitie) && !(p1 is BattleActorGroundBuf) && !(p1 is BattleActorWeatherBuf))
 		{
-			return _1 is BattleActorEnclosureBuf;
+			return p1 is BattleActorEnclosureBuf;
 		}
 		return true;
 	}
 
-	public static bool _0024hyA(BattleActorBase _1, BattleActorBase _1)
+	public static bool _0024bYA(BattleActorBase p1, BattleActorBase p2)
 	{
-		return _0024HyA(_1._0024gFC(), _1._0024gFC());
+		return _0024BYA(p1._0024BGC(), p2._0024BGC());
 	}
 
-	public static bool _0024HyA(BattleTeamType _1, BattleTeamType _1)
+	public static bool _0024BYA(BattleTeamType p1, BattleTeamType p2)
 	{
-		if (_1 == _1)
+		if (p1 == p2)
 		{
 			return true;
 		}
-		if (_1 == BattleTeamType.TeamA && _1 == BattleTeamType.TeamANpc)
+		if (p1 == BattleTeamType.TeamA && p2 == BattleTeamType.TeamANpc)
 		{
 			return true;
 		}
-		if (_1 == BattleTeamType.TeamANpc && _1 == BattleTeamType.TeamA)
+		if (p1 == BattleTeamType.TeamANpc && p2 == BattleTeamType.TeamA)
 		{
 			return true;
 		}
-		if (_1 == BattleTeamType.TeamB && _1 == BattleTeamType.TeamBNpc)
+		if (p1 == BattleTeamType.TeamB && p2 == BattleTeamType.TeamBNpc)
 		{
 			return true;
 		}
-		if (_1 == BattleTeamType.TeamBNpc && _1 == BattleTeamType.TeamB)
+		if (p1 == BattleTeamType.TeamBNpc && p2 == BattleTeamType.TeamB)
 		{
 			return true;
 		}
-		if (_1 == BattleTeamType.TeamC && _1 == BattleTeamType.TeamCNpc)
+		if (p1 == BattleTeamType.TeamC && p2 == BattleTeamType.TeamCNpc)
 		{
 			return true;
 		}
-		if (_1 == BattleTeamType.TeamCNpc && _1 == BattleTeamType.TeamC)
+		if (p1 == BattleTeamType.TeamCNpc && p2 == BattleTeamType.TeamC)
 		{
 			return true;
 		}

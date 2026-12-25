@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public sealed class FreeTenSelectOperationalActivityInfo : OperationalActivityInfoBase
 {
 	[CompilerGenerated]
-	private DateTime _0024PlA;
+	private DateTime _0024ILA;
 
 	[CompilerGenerated]
-	private int _0024qlA;
+	private int _0024jLA;
 
 	public DateTime LastSelectDateTime
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024PlA;
+			return _0024ILA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PlA = value;
+			_0024ILA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public sealed class FreeTenSelectOperationalActivityInfo : OperationalActivityIn
 		[CompilerGenerated]
 		get
 		{
-			return _0024qlA;
+			return _0024jLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qlA = value;
+			_0024jLA = value;
 		}
 	}
 }

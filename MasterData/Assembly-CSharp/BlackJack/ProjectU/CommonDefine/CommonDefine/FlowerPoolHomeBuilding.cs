@@ -13,8 +13,8 @@ public sealed class FlowerPoolHomeBuilding : HomeBuilding, IFlowerPoolHomeBuildi
 
 	public DateTime ProcessingUnlockNodeEndTime { get; private set; }
 
-	public FlowerPoolHomeBuilding(int _1, int _1, DateTime _1)
-		: base(_1, _1, _1)
+	public FlowerPoolHomeBuilding(int p1, int p2, DateTime p3)
+		: base(p1, p2, p3)
 	{
 		InitDataMember();
 	}
@@ -33,15 +33,15 @@ public sealed class FlowerPoolHomeBuilding : HomeBuilding, IFlowerPoolHomeBuildi
 		return false;
 	}
 
-	public override void InitFromConfig(HomeBuildingType _1, params object[] _1)
+	public override void InitFromConfig(HomeBuildingType p1, params object[] p2)
 	{
-		base.InitFromConfig(_1);
+		base.InitFromConfig(p1);
 	}
 
 	public override IEnumerable<RectificationParam> GetRectificationParams()
 	{
-		List<RectificationParam>  = null;
-		List<int> _2 = new List<int>();
+		List<RectificationParam> p = null;
+		List<int> p2 = new List<int>();
 		foreach (int allUnlockedNodeId in GetAllUnlockedNodeIds())
 		{
 			ConfigDataFlowerPoolNodeInfo configDataFlowerPoolNodeInfo = ConfigDataLoader.Instance.GetConfigDataFlowerPoolNodeInfo(allUnlockedNodeId);
@@ -51,20 +51,20 @@ public sealed class FlowerPoolHomeBuilding : HomeBuilding, IFlowerPoolHomeBuildi
 			}
 			foreach (NodeInfo item in configDataFlowerPoolNodeInfo.NodeFunc)
 			{
-				LogicTools._0024pGb(ref );
-				GetNodeFunc(item, ref , ref _2);
+				LogicTools._0024vhb(ref p);
+				GetNodeFunc(item, ref p, ref p2);
 			}
 		}
-		if ( != null)
+		if (p != null)
 		{
-			return ;
+			return p;
 		}
 		return ComponentConstDefine.Home.EmptyRectificationParams;
 	}
 
-	public bool IsNodeUnlocked(int _1)
+	public bool IsNodeUnlocked(int p1)
 	{
-		return UnlockNodes.Contains(_1);
+		return UnlockNodes.Contains(p1);
 	}
 
 	public int GetProcessingUnlockNode()
@@ -86,8 +86,8 @@ public sealed class FlowerPoolHomeBuilding : HomeBuilding, IFlowerPoolHomeBuildi
 
 	public IList<int> GetUnlockedPlantSeedIds()
 	{
-		List<RectificationParam>  = new List<RectificationParam>();
-		List<int> _2 = new List<int>();
+		List<RectificationParam> p = new List<RectificationParam>();
+		List<int> p2 = new List<int>();
 		foreach (int allUnlockedNodeId in GetAllUnlockedNodeIds())
 		{
 			ConfigDataFlowerPoolNodeInfo configDataFlowerPoolNodeInfo = ConfigDataLoader.Instance.GetConfigDataFlowerPoolNodeInfo(allUnlockedNodeId);
@@ -97,38 +97,38 @@ public sealed class FlowerPoolHomeBuilding : HomeBuilding, IFlowerPoolHomeBuildi
 			}
 			foreach (NodeInfo item in configDataFlowerPoolNodeInfo.NodeFunc)
 			{
-				GetNodeFunc(item, ref , ref _2);
+				GetNodeFunc(item, ref p, ref p2);
 			}
 		}
-		return _2;
+		return p2;
 	}
 
-	public void InitSelfData(int _1, DateTime _1, IEnumerable<int> _1)
+	public void InitSelfData(int p1, DateTime p2, IEnumerable<int> p3)
 	{
-		ProcessingUnlockNode = _1;
-		ProcessingUnlockNodeEndTime = _1;
-		UnlockNodes.AddRange(_1);
+		ProcessingUnlockNode = p1;
+		ProcessingUnlockNodeEndTime = p2;
+		UnlockNodes.AddRange(p3);
 	}
 
-	public void GmSetNodeUnlockStatus(int _1, bool _1)
+	public void GmSetNodeUnlockStatus(int p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			UnlockNodes.Add(_1);
+			UnlockNodes.Add(p1);
 		}
 		else
 		{
-			UnlockNodes.Remove(_1);
+			UnlockNodes.Remove(p1);
 		}
 		ProcessingUnlockNode = -1;
 		ProcessingUnlockNodeEndTime = DateTime.MaxValue;
 		SetDirty();
 	}
 
-	public void UnlockFlowerPoolNodeStart(int _1, DateTime _1)
+	public void UnlockFlowerPoolNodeStart(int p1, DateTime p2)
 	{
-		ProcessingUnlockNode = _1;
-		ProcessingUnlockNodeEndTime = _1;
+		ProcessingUnlockNode = p1;
+		ProcessingUnlockNodeEndTime = p2;
 		SetDirty();
 	}
 
@@ -154,82 +154,82 @@ public sealed class FlowerPoolHomeBuilding : HomeBuilding, IFlowerPoolHomeBuildi
 		ProcessingUnlockNodeEndTime = DateTime.MaxValue;
 	}
 
-	private static void GetNodeFunc(NodeInfo _1, ref List<RectificationParam> _1, ref List<int> _1)
+	private static void GetNodeFunc(NodeInfo p1, ref List<RectificationParam> p2, ref List<int> p3)
 	{
-		switch (_1.FuncType)
+		switch (p1.FuncType)
 		{
 		case FlowerPoolNodeFuncType.FlowerPoolNodeFuncType_None:
 			break;
 		case FlowerPoolNodeFuncType.FlowerPoolNodeFuncType_AddPlantProductionQuantity:
-			_1.Add(new RectificationParam
+			p2.Add(new RectificationParam
 			{
 				Type = RectificationFunctionType.AddPlantProductionQuantity,
-				P1 = _1.P1,
-				P2 = _1.P2
+				P1 = p1.P1,
+				P2 = p1.P2
 			});
 			break;
 		case FlowerPoolNodeFuncType.FlowerPoolNodeFuncType_AddFoodConversionQuantity:
-			_1.Add(new RectificationParam
+			p2.Add(new RectificationParam
 			{
 				Type = RectificationFunctionType.AddFoodConversionQuantity,
-				P1 = _1.P1,
-				P2 = _1.P2
+				P1 = p1.P1,
+				P2 = p1.P2
 			});
 			break;
 		case FlowerPoolNodeFuncType.FlowerPoolNodeFuncType_AddTravelResourcesQuantity:
-			_1.Add(new RectificationParam
+			p2.Add(new RectificationParam
 			{
 				Type = RectificationFunctionType.AddTravelResourcesQuantity,
-				P1 = _1.P1,
-				P2 = _1.P2
+				P1 = p1.P1,
+				P2 = p1.P2
 			});
 			break;
 		case FlowerPoolNodeFuncType.FlowerPoolNodeFuncType_AddTravelCharacterExpQuantity:
-			_1.Add(new RectificationParam
+			p2.Add(new RectificationParam
 			{
 				Type = RectificationFunctionType.AddTravelCharacterExpQuantity,
-				P1 = _1.P1
+				P1 = p1.P1
 			});
 			break;
 		case FlowerPoolNodeFuncType.FlowerPoolNodeFuncType_AddTravelCharacterSpecialResourcesQuantity:
-			_1.Add(new RectificationParam
+			p2.Add(new RectificationParam
 			{
 				Type = RectificationFunctionType.AddTravelCharacterSpecialResourcesQuantity,
-				P1 = _1.P1
+				P1 = p1.P1
 			});
 			break;
 		case FlowerPoolNodeFuncType.FlowerPoolNodeFuncType_AddTravelCharacterQuantity:
-			_1.Add(new RectificationParam
+			p2.Add(new RectificationParam
 			{
 				Type = RectificationFunctionType.AddTravelCharacterQuantity,
-				P1 = _1.P1
+				P1 = p1.P1
 			});
 			break;
 		case FlowerPoolNodeFuncType.FlowerPoolNodeFuncType_AddLimitedResourcesQuantity:
-			_1.Add(new RectificationParam
+			p2.Add(new RectificationParam
 			{
 				Type = RectificationFunctionType.AddLimitedResourcesQuantity,
-				P1 = _1.P1,
-				P2 = _1.P2,
-				P3 = _1.P3
+				P1 = p1.P1,
+				P2 = p1.P2,
+				P3 = p1.P3
 			});
 			break;
 		case FlowerPoolNodeFuncType.FlowerPoolNodeFuncType_UnlockOneClickPlant:
-			_1.Add(new RectificationParam
+			p2.Add(new RectificationParam
 			{
 				Type = RectificationFunctionType.UnlockOneClickPlant,
-				P1 = _1.P1
+				P1 = p1.P1
 			});
 			break;
 		case FlowerPoolNodeFuncType.FlowerPoolNodeFuncType_UnlockOneClickGainPlant:
-			_1.Add(new RectificationParam
+			p2.Add(new RectificationParam
 			{
 				Type = RectificationFunctionType.UnlockOneClickGainPlant,
-				P1 = _1.P1
+				P1 = p1.P1
 			});
 			break;
 		case FlowerPoolNodeFuncType.FlowerPoolNodeFuncType_UnlockPlantSeed:
-			_1.Add(_1.P1);
+			p3.Add(p1.P1);
 			break;
 		}
 	}

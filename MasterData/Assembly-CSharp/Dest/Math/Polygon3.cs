@@ -17,15 +17,15 @@ public class Polygon3
 
 	public int VertexCount => _vertices.Length;
 
-	public Vector3D this[int _1]
+	public Vector3D this[int p1]
 	{
 		get
 		{
-			return _vertices[_1];
+			return _vertices[p1];
 		}
 		set
 		{
-			_vertices[_1] = value;
+			_vertices[p1] = value;
 		}
 	}
 
@@ -45,26 +45,26 @@ public class Polygon3
 	{
 	}
 
-	public Polygon3(Vector3D[] _1, Plane3 _1)
+	public Polygon3(Vector3D[] p1, Plane3 p2)
 	{
-		_vertices = new Vector3D[_1.Length];
-		_edges = new Edge3[_1.Length];
-		Array.Copy(_1, _vertices, _1.Length);
-		_plane = _1;
+		_vertices = new Vector3D[p1.Length];
+		_edges = new Edge3[p1.Length];
+		Array.Copy(p1, _vertices, p1.Length);
+		_plane = p2;
 		UpdateEdges();
 	}
 
-	public Polygon3(int _1, Plane3 _1)
+	public Polygon3(int p1, Plane3 p2)
 	{
-		_vertices = new Vector3D[_1];
-		_edges = new Edge3[_1];
-		_plane = _1;
+		_vertices = new Vector3D[p1];
+		_edges = new Edge3[p1];
+		_plane = p2;
 	}
 
-	public void SetVertexProjected(int _1, Vector3D _1)
+	public void SetVertexProjected(int p1, Vector3D p2)
 	{
-		double num = _plane.Normal.Dot(_1) - _plane.Constant;
-		_vertices[_1] = _1 - num * _plane.Normal;
+		double num = _plane.Normal.Dot(p2) - _plane.Constant;
+		_vertices[p1] = p2 - num * _plane.Normal;
 	}
 
 	public void ProjectVertices()
@@ -77,9 +77,9 @@ public class Polygon3
 		}
 	}
 
-	public Edge3 GetEdge(int _1)
+	public Edge3 GetEdge(int p1)
 	{
-		return _edges[_1];
+		return _edges[p1];
 	}
 
 	public void UpdateEdges()
@@ -88,20 +88,20 @@ public class Polygon3
 		int num2 = num - 1;
 		for (int i = 0; i < num; i++)
 		{
-			Vector3D  = (_edges[num2].Point1 = _vertices[i]) - (_edges[num2].Point0 = _vertices[num2]);
-			_edges[num2].Length = Vector3Dex.Normalize(ref );
-			_edges[num2].Direction = ;
-			_edges[num2].Normal = _plane.Normal.Cross();
+			Vector3D p = (_edges[num2].Point1 = _vertices[i]) - (_edges[num2].Point0 = _vertices[num2]);
+			_edges[num2].Length = Vector3Dex.Normalize(ref p);
+			_edges[num2].Direction = p;
+			_edges[num2].Normal = _plane.Normal.Cross(p);
 			num2 = i;
 		}
 	}
 
-	public void UpdateEdge(int _1)
+	public void UpdateEdge(int p1)
 	{
-		Vector3D _2 = (_edges[_1].Point1 = _vertices[(_1 + 1) % _vertices.Length]) - (_edges[_1].Point0 = _vertices[_1]);
-		_edges[_1].Length = Vector3Dex.Normalize(ref _2);
-		_edges[_1].Direction = _2;
-		_edges[_1].Normal = _plane.Normal.Cross(_2);
+		Vector3D p2 = (_edges[p1].Point1 = _vertices[(p1 + 1) % _vertices.Length]) - (_edges[p1].Point0 = _vertices[p1]);
+		_edges[p1].Length = Vector3Dex.Normalize(ref p2);
+		_edges[p1].Direction = p2;
+		_edges[p1].Normal = _plane.Normal.Cross(p2);
 	}
 
 	public Vector3D CalcCenter()
@@ -126,16 +126,16 @@ public class Polygon3
 		return num;
 	}
 
-	public bool HasZeroCorners(double _1 = 1E-05)
+	public bool HasZeroCorners(double p1 = 1E-05)
 	{
 		int num = _edges.Length;
-		double num2 = 1.0 - _1;
+		double num2 = 1.0 - p1;
 		int num3 = num - 1;
 		for (int i = 0; i < num; i++)
 		{
-			Vector3D vector3D = -_edges[num3].Direction;
+			Vector3D p2 = -_edges[num3].Direction;
 			Vector3D direction = _edges[i].Direction;
-			if (Vector3D.Dot(vector3D, direction) >= num2)
+			if (Vector3D.Dot(p2, direction) >= num2)
 			{
 				return true;
 			}

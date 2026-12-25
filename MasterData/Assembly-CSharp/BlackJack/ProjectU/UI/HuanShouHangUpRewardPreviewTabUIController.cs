@@ -22,20 +22,20 @@ public class HuanShouHangUpRewardPreviewTabUIController : UIControllerBase
 
 	private event Action<int> EventOnTabClick;
 
-	public void Init(Action<int> _1)
+	public void Init(Action<int> p1)
 	{
 		m_button.OnClick.RemoveListener(OnTabClick);
 		m_button.onClick.AddListener(OnTabClick);
 		EventOnTabClick = null;
-		EventOnTabClick += _1;
+		EventOnTabClick += p1;
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		m_resourcePointId = _1;
-		ConfigDataSBSectHuanShouResourcePointInfo configDataSBSectHuanShouResourcePointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouResourcePointInfo(_1);
-		m_text.text = ConfigDataUtils._0024MGb(configDataSBSectHuanShouResourcePointInfo.NameStrKey);
-		m_selectStateCtrl.SetToUIStateExtra((_1 == _1) ? "Selected" : "Common");
+		m_resourcePointId = p1;
+		ConfigDataSBSectHuanShouResourcePointInfo configDataSBSectHuanShouResourcePointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouResourcePointInfo(p1);
+		m_text.text = ConfigDataUtils._0024Shb(configDataSBSectHuanShouResourcePointInfo.NameStrKey);
+		m_selectStateCtrl.SetToUIStateExtra((p1 == p2) ? "Selected" : "Common");
 	}
 
 	private void OnTabClick()

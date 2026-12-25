@@ -25,10 +25,10 @@ public class BattleResultTianDiZhanJi : BattleResultLocal
 	protected override void OnInit()
 	{
 		base.OnInit();
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
-		m_battleSceneId = GameStaticVar.gamePlayer._0024IJd(1);
-		m_affixIds = GameStaticVar.gamePlayer._0024xBe().ToList();
-		TianDiZhanJiChallengeLevelInfo tianDiZhanJiChallengeLevelInfo = GameStaticVar.gamePlayer._0024WBe(m_levelId);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(0);
+		m_battleSceneId = GameStaticVar.gamePlayer._0024KKd(1);
+		m_affixIds = GameStaticVar.gamePlayer._0024zCe().ToList();
+		TianDiZhanJiChallengeLevelInfo tianDiZhanJiChallengeLevelInfo = GameStaticVar.gamePlayer._0024YCe(m_levelId);
 		if (tianDiZhanJiChallengeLevelInfo != null)
 		{
 			m_preFinalScore = tianDiZhanJiChallengeLevelInfo.Score;
@@ -53,16 +53,16 @@ public class BattleResultTianDiZhanJi : BattleResultLocal
 
 	protected override bool SendStartBattleNetTask()
 	{
-		int key = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiChallengeLevelInfo(m_levelId).Battle.Where((IntPair intPair) => intPair.Value == m_battleSceneId).First().Key;
+		int key = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiChallengeLevelInfo(m_levelId).Battle.Where((IntPair p1) => p1.Value == m_battleSceneId).First().Key;
 		TianDiZhanJiChallengeBattleStartNetTask tianDiZhanJiChallengeBattleStartNetTask = new TianDiZhanJiChallengeBattleStartNetTask(m_levelId, key, m_affixIds);
 		tianDiZhanJiChallengeBattleStartNetTask.EventOnStop += InternalOnStartBattleNetTaskStop;
 		tianDiZhanJiChallengeBattleStartNetTask.Start();
 		return true;
 	}
 
-	private void InternalOnStartBattleNetTaskStop(Task _1)
+	private void InternalOnStartBattleNetTaskStop(Task p1)
 	{
-		TianDiZhanJiChallengeBattleStartNetTask tianDiZhanJiChallengeBattleStartNetTask = _1 as TianDiZhanJiChallengeBattleStartNetTask;
+		TianDiZhanJiChallengeBattleStartNetTask tianDiZhanJiChallengeBattleStartNetTask = p1 as TianDiZhanJiChallengeBattleStartNetTask;
 		HandleRestartBattleNetTask(tianDiZhanJiChallengeBattleStartNetTask.IsNetworkError, tianDiZhanJiChallengeBattleStartNetTask.Result);
 	}
 
@@ -74,8 +74,8 @@ public class BattleResultTianDiZhanJi : BattleResultLocal
 		m_battleEndStepParamMap.Add("PrevIntent", m_prevIntent);
 	}
 
-	public static void RegisterPrevIntentUIOnBattleFinish(UIIntent _1)
+	public static void RegisterPrevIntentUIOnBattleFinish(UIIntent p1)
 	{
-		m_prevIntent = _1;
+		m_prevIntent = p1;
 	}
 }

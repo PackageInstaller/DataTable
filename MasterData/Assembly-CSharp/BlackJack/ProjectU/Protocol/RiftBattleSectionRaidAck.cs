@@ -97,15 +97,15 @@ public sealed class RiftBattleSectionRaidAck : IMessage<RiftBattleSectionRaidAck
 	}
 
 	[DebuggerNonUserCode]
-	public RiftBattleSectionRaidAck(RiftBattleSectionRaidAck _1)
+	public RiftBattleSectionRaidAck(RiftBattleSectionRaidAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		SectionId_ = _1.SectionId_;
-		Nums_ = _1.Nums_;
-		Rewards_ = _1.Rewards_.Clone();
-		NoviceSpeedRewards_ = _1.NoviceSpeedRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		SectionId_ = p1.SectionId_;
+		Nums_ = p1.Nums_;
+		Rewards_ = p1.Rewards_.Clone();
+		NoviceSpeedRewards_ = p1.NoviceSpeedRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class RiftBattleSectionRaidAck : IMessage<RiftBattleSectionRaidAck
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as RiftBattleSectionRaidAck);
+		return Equals(p1 as RiftBattleSectionRaidAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(RiftBattleSectionRaidAck _1)
+	public bool Equals(RiftBattleSectionRaidAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (SectionId != _1.SectionId)
+		if (SectionId != p1.SectionId)
 		{
 			return false;
 		}
-		if (Nums != _1.Nums)
+		if (Nums != p1.Nums)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		if (!NoviceSpeedRewards_.Equals(_1.NoviceSpeedRewards_))
+		if (!NoviceSpeedRewards_.Equals(p1.NoviceSpeedRewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class RiftBattleSectionRaidAck : IMessage<RiftBattleSectionRaidAck
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (SectionId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SectionId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SectionId);
 		}
 		if (Nums != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Nums);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Nums);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
-		NoviceSpeedRewards_.WriteTo(_1, _repeated_NoviceSpeedRewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
+		NoviceSpeedRewards_.WriteTo(p1, _repeated_NoviceSpeedRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,53 +237,53 @@ public sealed class RiftBattleSectionRaidAck : IMessage<RiftBattleSectionRaidAck
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(RiftBattleSectionRaidAck _1)
+	public void MergeFrom(RiftBattleSectionRaidAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.SectionId != 0)
+			if (p1.SectionId != 0)
 			{
-				SectionId = _1.SectionId;
+				SectionId = p1.SectionId;
 			}
-			if (_1.Nums != 0)
+			if (p1.Nums != 0)
 			{
-				Nums = _1.Nums;
+				Nums = p1.Nums;
 			}
-			Rewards_.Add(_1.Rewards_);
-			NoviceSpeedRewards_.Add(_1.NoviceSpeedRewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Rewards_.Add(p1.Rewards_);
+			NoviceSpeedRewards_.Add(p1.NoviceSpeedRewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				SectionId = _1.ReadInt32();
+				SectionId = p1.ReadInt32();
 				break;
 			case 24u:
-				Nums = _1.ReadInt32();
+				Nums = p1.ReadInt32();
 				break;
 			case 34u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			case 42u:
-				NoviceSpeedRewards_.AddEntriesFrom(_1, _repeated_NoviceSpeedRewards_codec);
+				NoviceSpeedRewards_.AddEntriesFrom(p1, _repeated_NoviceSpeedRewards_codec);
 				break;
 			}
 		}

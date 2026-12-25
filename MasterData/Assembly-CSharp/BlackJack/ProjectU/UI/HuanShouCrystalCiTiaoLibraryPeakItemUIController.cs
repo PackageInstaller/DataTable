@@ -54,48 +54,48 @@ public class HuanShouCrystalCiTiaoLibraryPeakItemUIController : UIControllerBase
 		EventOnItemClick = null;
 	}
 
-	public void RefreshView(HuanShouCiTiaoLibraryUIType _1, ConfigDataSBSectHuanShouCrystalTermInfo _1, bool _1, bool _1, bool _1, bool _1, bool _1)
+	public void RefreshView(HuanShouCiTiaoLibraryUIType p1, ConfigDataSBSectHuanShouCrystalTermInfo p2, bool p3, bool p4, bool p5, bool p6, bool p7)
 	{
-		SetSelect(_1);
-		if (_1)
+		SetSelect(p3);
+		if (p5)
 		{
-			m_rootStateCtrl.SetToUIStateExtra("Remove", true);
+			m_rootStateCtrl.SetToUIStateExtra("Remove", p2: true);
 		}
 		else
 		{
-			m_rootStateCtrl.SetToUIStateExtra("Normal", true);
+			m_rootStateCtrl.SetToUIStateExtra("Normal", p2: true);
 		}
-		m_gotObj.SetActiveSafely(_1);
-		if (_1 != null)
+		m_gotObj.SetActiveSafely(p4);
+		if (p2 != null)
 		{
-			m_contentTxt.text = _1.Desc;
+			m_contentTxt.text = p2.Desc;
 		}
 		else
 		{
 			m_contentTxt.text = "";
 		}
-		m_toggleObj.SetActiveSafely((((_1 == HuanShouCiTiaoLibraryUIType.Optional) & _1) && !_1) & _1);
+		m_toggleObj.SetActiveSafely((((p1 == HuanShouCiTiaoLibraryUIType.Optional) & p6) && !p5) & p7);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectStateCtrl.SetToUIStateExtra(_1 ? "Select" : "Unselect", true);
+		m_selectStateCtrl.SetToUIStateExtra(p1 ? "Select" : "Unselect", p2: true);
 	}
 
-	private void SetQuality(Rarity _1)
+	private void SetQuality(Rarity p1)
 	{
 	}
 
-	private void ScrollCellIndex(int _1)
+	private void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnItemUpdate != null)
 		{
 			EventOnItemUpdate(this);
 		}
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
 		if (EventOnItemClick != null)
 		{

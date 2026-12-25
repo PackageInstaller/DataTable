@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class PreviewLevelBattleResult
 {
 	[CompilerGenerated]
-	private int _0024FoA;
+	private int _0024YoA;
 
 	[CompilerGenerated]
-	private bool _0024goA;
+	private bool _0024zoA;
 
 	public List<int> GainAchievements = new List<int>();
 
@@ -22,12 +22,12 @@ public class PreviewLevelBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024FoA;
+			return _0024YoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FoA = value;
+			_0024YoA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class PreviewLevelBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024goA;
+			return _0024zoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024goA = value;
+			_0024zoA = value;
 		}
 	}
 }

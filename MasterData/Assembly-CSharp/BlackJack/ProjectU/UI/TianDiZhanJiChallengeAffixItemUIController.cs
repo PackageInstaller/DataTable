@@ -34,18 +34,18 @@ public class TianDiZhanJiChallengeAffixItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void RefreshView(int _1)
+	public void RefreshView(int p1)
 	{
-		ConfigDataAffixInfo configDataAffixInfo = ConfigDataLoader.Instance.GetConfigDataAffixInfo(_1);
-		m_affixId = _1;
+		ConfigDataAffixInfo configDataAffixInfo = ConfigDataLoader.Instance.GetConfigDataAffixInfo(p1);
+		m_affixId = p1;
 		m_selectedImg.sprite = AssetUtility.GetSprite(configDataAffixInfo.SelectedIcon);
 		m_unselectedImg.sprite = AssetUtility.GetSprite(configDataAffixInfo.Icon);
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
-		m_unselectBtn.SetActiveSafely(_1: false);
-		m_selectStateCtrl.SetToUIStateExtra(_1 ? "Selected" : "Unselected");
+		m_unselectBtn.SetActiveSafely(p2: false);
+		m_selectStateCtrl.SetToUIStateExtra(p1 ? "Selected" : "Unselected");
 	}
 
 	public int GetAffixId()

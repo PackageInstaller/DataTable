@@ -20,10 +20,10 @@ public class WeaponInfo
 
 	public ConfigDataCharacterWeaponInfo Config { get; private set; }
 
-	public static WeaponInfo BuildMaxed(int _1)
+	public static WeaponInfo BuildMaxed(int p1)
 	{
-		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1);
-		return new WeaponInfo(_1)
+		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(p1);
+		return new WeaponInfo(p1)
 		{
 			EnhanceLevel = ConfigDataWeaponEnhanceInfo.WeaponEnhanceMaxLv,
 			Grade = configDataCharacterBaseInfo.Weapon.GradeMax
@@ -34,39 +34,39 @@ public class WeaponInfo
 	{
 	}
 
-	public WeaponInfo(int _1, bool _1 = false)
+	public WeaponInfo(int p1, bool p2 = false)
 	{
-		CharacterId = _1;
+		CharacterId = p1;
 		EnhanceLevel = 1;
 		Grade = 0;
-		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1);
+		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(p1);
 		if (configDataCharacterBaseInfo != null)
 		{
 			WeaponId = configDataCharacterBaseInfo.WeaponId;
 			Config = ConfigDataLoader.Instance.GetConfigDataCharacterWeaponInfo(WeaponId);
 		}
-		else if (!_1)
+		else if (!p2)
 		{
-			throw new NullReferenceException($"can find character:{_1} CharacterBaseInfo");
+			throw new NullReferenceException($"can find character:{p1} CharacterBaseInfo");
 		}
 		SoulStoneInstanceIds = new long[3];
 		OutSideEnhance = null;
 	}
 
-	public WeaponInfo(WeaponInfo _1)
+	public WeaponInfo(WeaponInfo p1)
 	{
-		CharacterId = _1.CharacterId;
-		EnhanceLevel = _1.EnhanceLevel;
-		Grade = _1.Grade;
-		WeaponId = _1.WeaponId;
+		CharacterId = p1.CharacterId;
+		EnhanceLevel = p1.EnhanceLevel;
+		Grade = p1.Grade;
+		WeaponId = p1.WeaponId;
 		SoulStoneInstanceIds = new long[3];
-		for (int i = 0; i < _1.SoulStoneInstanceIds.Length; i++)
+		for (int i = 0; i < p1.SoulStoneInstanceIds.Length; i++)
 		{
-			SoulStoneInstanceIds[i] = _1.SoulStoneInstanceIds[i];
+			SoulStoneInstanceIds[i] = p1.SoulStoneInstanceIds[i];
 		}
-		if (_1.OutSideEnhance != null)
+		if (p1.OutSideEnhance != null)
 		{
-			OutSideEnhance = _1.OutSideEnhance.Copy();
+			OutSideEnhance = p1.OutSideEnhance.Copy();
 		}
 	}
 
@@ -86,23 +86,23 @@ public class WeaponInfo
 		return weaponInfo;
 	}
 
-	public static WeaponInfo BuildFromInstance(WeaponInstanceInfo _1)
+	public static WeaponInfo BuildFromInstance(WeaponInstanceInfo p1)
 	{
-		WeaponInfo weaponInfo = new WeaponInfo(_1.CharId);
-		weaponInfo.WeaponId = _1.WeaponId;
-		weaponInfo.EnhanceLevel = _1.EnhanceLevel;
-		weaponInfo.Grade = _1.Grade;
-		for (int i = 0; i < _1.SoulItemInfos.Length; i++)
+		WeaponInfo weaponInfo = new WeaponInfo(p1.CharId);
+		weaponInfo.WeaponId = p1.WeaponId;
+		weaponInfo.EnhanceLevel = p1.EnhanceLevel;
+		weaponInfo.Grade = p1.Grade;
+		for (int i = 0; i < p1.SoulItemInfos.Length; i++)
 		{
-			SoulItemInfo soulItemInfo = _1.SoulItemInfos[i];
+			SoulItemInfo soulItemInfo = p1.SoulItemInfos[i];
 			if (soulItemInfo != null)
 			{
 				weaponInfo.SoulStoneInstanceIds[i] = soulItemInfo.InstanceId;
 			}
 		}
-		if (_1.OutSideEnhance != null)
+		if (p1.OutSideEnhance != null)
 		{
-			weaponInfo.OutSideEnhance = WeaponOutSideEnhanceInfo.BuildFromInstance(_1.OutSideEnhance);
+			weaponInfo.OutSideEnhance = WeaponOutSideEnhanceInfo.BuildFromInstance(p1.OutSideEnhance);
 		}
 		return weaponInfo;
 	}

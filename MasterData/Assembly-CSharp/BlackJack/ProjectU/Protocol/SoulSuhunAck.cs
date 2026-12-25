@@ -123,17 +123,17 @@ public sealed class SoulSuhunAck : IMessage<SoulSuhunAck>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public SoulSuhunAck(SoulSuhunAck _1)
+	public SoulSuhunAck(SoulSuhunAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		SelectedSoulInstanceIds_ = _1.SelectedSoulInstanceIds_.Clone();
-		IsSlimMode_ = _1.IsSlimMode_;
-		UsedMaterials_ = _1.UsedMaterials_.Clone();
-		NewSoulItem_ = ((_1.NewSoulItem_ != null) ? _1.NewSoulItem_.Clone() : null);
-		lockedPropertyCount_ = _1.lockedPropertyCount_;
-		OtherProduct_ = _1.OtherProduct_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		SelectedSoulInstanceIds_ = p1.SelectedSoulInstanceIds_.Clone();
+		IsSlimMode_ = p1.IsSlimMode_;
+		UsedMaterials_ = p1.UsedMaterials_.Clone();
+		NewSoulItem_ = ((p1.NewSoulItem_ != null) ? p1.NewSoulItem_.Clone() : null);
+		lockedPropertyCount_ = p1.lockedPropertyCount_;
+		OtherProduct_ = p1.OtherProduct_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -143,51 +143,51 @@ public sealed class SoulSuhunAck : IMessage<SoulSuhunAck>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SoulSuhunAck);
+		return Equals(p1 as SoulSuhunAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SoulSuhunAck _1)
+	public bool Equals(SoulSuhunAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!SelectedSoulInstanceIds_.Equals(_1.SelectedSoulInstanceIds_))
+		if (!SelectedSoulInstanceIds_.Equals(p1.SelectedSoulInstanceIds_))
 		{
 			return false;
 		}
-		if (IsSlimMode != _1.IsSlimMode)
+		if (IsSlimMode != p1.IsSlimMode)
 		{
 			return false;
 		}
-		if (!UsedMaterials_.Equals(_1.UsedMaterials_))
+		if (!UsedMaterials_.Equals(p1.UsedMaterials_))
 		{
 			return false;
 		}
-		if (!object.Equals(NewSoulItem, _1.NewSoulItem))
+		if (!object.Equals(NewSoulItem, p1.NewSoulItem))
 		{
 			return false;
 		}
-		if (lockedPropertyCount != _1.lockedPropertyCount)
+		if (lockedPropertyCount != p1.lockedPropertyCount)
 		{
 			return false;
 		}
-		if (!OtherProduct_.Equals(_1.OtherProduct_))
+		if (!OtherProduct_.Equals(p1.OtherProduct_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -227,34 +227,34 @@ public sealed class SoulSuhunAck : IMessage<SoulSuhunAck>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
-		SelectedSoulInstanceIds_.WriteTo(_1, _repeated_SelectedSoulInstanceIds_codec);
+		SelectedSoulInstanceIds_.WriteTo(p1, _repeated_SelectedSoulInstanceIds_codec);
 		if (IsSlimMode)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsSlimMode);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsSlimMode);
 		}
-		UsedMaterials_.WriteTo(_1, _repeated_UsedMaterials_codec);
+		UsedMaterials_.WriteTo(p1, _repeated_UsedMaterials_codec);
 		if (NewSoulItem_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(NewSoulItem);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(NewSoulItem);
 		}
 		if (lockedPropertyCount != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(lockedPropertyCount);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(lockedPropertyCount);
 		}
-		OtherProduct_.WriteTo(_1, _repeated_OtherProduct_codec);
+		OtherProduct_.WriteTo(p1, _repeated_OtherProduct_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -289,74 +289,74 @@ public sealed class SoulSuhunAck : IMessage<SoulSuhunAck>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SoulSuhunAck _1)
+	public void MergeFrom(SoulSuhunAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		SelectedSoulInstanceIds_.Add(_1.SelectedSoulInstanceIds_);
-		if (_1.IsSlimMode)
+		SelectedSoulInstanceIds_.Add(p1.SelectedSoulInstanceIds_);
+		if (p1.IsSlimMode)
 		{
-			IsSlimMode = _1.IsSlimMode;
+			IsSlimMode = p1.IsSlimMode;
 		}
-		UsedMaterials_.Add(_1.UsedMaterials_);
-		if (_1.NewSoulItem_ != null)
+		UsedMaterials_.Add(p1.UsedMaterials_);
+		if (p1.NewSoulItem_ != null)
 		{
 			if (NewSoulItem_ == null)
 			{
 				NewSoulItem_ = new ProBagItemInfo();
 			}
-			NewSoulItem.MergeFrom(_1.NewSoulItem);
+			NewSoulItem.MergeFrom(p1.NewSoulItem);
 		}
-		if (_1.lockedPropertyCount != 0)
+		if (p1.lockedPropertyCount != 0)
 		{
-			lockedPropertyCount = _1.lockedPropertyCount;
+			lockedPropertyCount = p1.lockedPropertyCount;
 		}
-		OtherProduct_.Add(_1.OtherProduct_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		OtherProduct_.Add(p1.OtherProduct_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				SelectedSoulInstanceIds_.AddEntriesFrom(_1, _repeated_SelectedSoulInstanceIds_codec);
+				SelectedSoulInstanceIds_.AddEntriesFrom(p1, _repeated_SelectedSoulInstanceIds_codec);
 				break;
 			case 24u:
-				IsSlimMode = _1.ReadBool();
+				IsSlimMode = p1.ReadBool();
 				break;
 			case 34u:
-				UsedMaterials_.AddEntriesFrom(_1, _repeated_UsedMaterials_codec);
+				UsedMaterials_.AddEntriesFrom(p1, _repeated_UsedMaterials_codec);
 				break;
 			case 42u:
 				if (NewSoulItem_ == null)
 				{
 					NewSoulItem_ = new ProBagItemInfo();
 				}
-				_1.ReadMessage(NewSoulItem_);
+				p1.ReadMessage(NewSoulItem_);
 				break;
 			case 48u:
-				lockedPropertyCount = _1.ReadInt32();
+				lockedPropertyCount = p1.ReadInt32();
 				break;
 			case 58u:
-				OtherProduct_.AddEntriesFrom(_1, _repeated_OtherProduct_codec);
+				OtherProduct_.AddEntriesFrom(p1, _repeated_OtherProduct_codec);
 				break;
 			}
 		}

@@ -10,9 +10,9 @@ public class BattleResultRecordReplay : BattleResultLocal
 
 	protected override int sectionId => 0;
 
-	public BattleResultRecordReplay(BattleReplayContext _1)
+	public BattleResultRecordReplay(BattleReplayContext p1)
 	{
-		m_replayContext = _1;
+		m_replayContext = p1;
 		m_actionOnResultEnd = m_replayContext.actionOnBattleEndCustom;
 	}
 

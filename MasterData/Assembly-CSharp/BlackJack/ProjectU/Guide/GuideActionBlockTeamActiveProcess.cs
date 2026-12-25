@@ -10,7 +10,7 @@ public class GuideActionBlockTeamActiveProcess : GuideAction
 	protected override void OnHandle()
 	{
 		Debug.Log("StartGuide: BlockTeamActiveProcess");
-		Singleton<EventManager>.Instance._0024VNb(EventID.Battle_StartWaitAfterTeamActive, MainBattleState.ETurnBlockType.Guide);
+		Singleton<EventManager>.Instance._0024BOb(EventID.Battle_StartWaitAfterTeamActive, MainBattleState.ETurnBlockType.Guide);
 		End();
 	}
 }

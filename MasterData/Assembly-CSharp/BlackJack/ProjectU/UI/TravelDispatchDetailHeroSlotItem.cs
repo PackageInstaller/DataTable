@@ -15,8 +15,8 @@ public class TravelDispatchDetailHeroSlotItem : TravelHeroItem
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		Slot = _1;
+		Slot = p1;
 	}
 }

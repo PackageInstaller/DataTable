@@ -61,12 +61,12 @@ public sealed class DustOfTimeRecycleCharacterFragmentsReq : IMessage<DustOfTime
 	}
 
 	[DebuggerNonUserCode]
-	public DustOfTimeRecycleCharacterFragmentsReq(DustOfTimeRecycleCharacterFragmentsReq _1)
+	public DustOfTimeRecycleCharacterFragmentsReq(DustOfTimeRecycleCharacterFragmentsReq p1)
 		: this()
 	{
-		FragmentId_ = _1.FragmentId_;
-		BatchCount_ = _1.BatchCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		FragmentId_ = p1.FragmentId_;
+		BatchCount_ = p1.BatchCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class DustOfTimeRecycleCharacterFragmentsReq : IMessage<DustOfTime
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as DustOfTimeRecycleCharacterFragmentsReq);
+		return Equals(p1 as DustOfTimeRecycleCharacterFragmentsReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(DustOfTimeRecycleCharacterFragmentsReq _1)
+	public bool Equals(DustOfTimeRecycleCharacterFragmentsReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (FragmentId != _1.FragmentId)
+		if (FragmentId != p1.FragmentId)
 		{
 			return false;
 		}
-		if (BatchCount != _1.BatchCount)
+		if (BatchCount != p1.BatchCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class DustOfTimeRecycleCharacterFragmentsReq : IMessage<DustOfTime
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (FragmentId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(FragmentId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(FragmentId);
 		}
 		if (BatchCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BatchCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BatchCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class DustOfTimeRecycleCharacterFragmentsReq : IMessage<DustOfTime
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(DustOfTimeRecycleCharacterFragmentsReq _1)
+	public void MergeFrom(DustOfTimeRecycleCharacterFragmentsReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.FragmentId != 0)
+			if (p1.FragmentId != 0)
 			{
-				FragmentId = _1.FragmentId;
+				FragmentId = p1.FragmentId;
 			}
-			if (_1.BatchCount != 0)
+			if (p1.BatchCount != 0)
 			{
-				BatchCount = _1.BatchCount;
+				BatchCount = p1.BatchCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				FragmentId = _1.ReadInt32();
+				FragmentId = p1.ReadInt32();
 				break;
 			case 16u:
-				BatchCount = _1.ReadInt32();
+				BatchCount = p1.ReadInt32();
 				break;
 			}
 		}

@@ -7,9 +7,9 @@ public class ChangeHeadPetNetTask : NetWorkTaskBase
 {
 	private int m_headPetId;
 
-	public ChangeHeadPetNetTask(int _1)
+	public ChangeHeadPetNetTask(int p1)
 	{
-		m_headPetId = _1;
+		m_headPetId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public class ChangeHeadPetNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendPetSetReq(m_headPetId);
 	}
 
-	protected void OnPetSetAck(int _1)
+	protected void OnPetSetAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

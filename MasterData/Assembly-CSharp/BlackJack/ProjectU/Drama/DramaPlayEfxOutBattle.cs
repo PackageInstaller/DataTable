@@ -72,30 +72,30 @@ public class DramaPlayEfxOutBattle : DramaPlayEfx
 		return false;
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
-		m_duration -= _1;
+		m_duration -= p1;
 		if (m_duration <= 0f)
 		{
 			mbCheckEnd = true;
 		}
 	}
 
-	private void PlayActorEfxById(int _1)
+	private void PlayActorEfxById(int p1)
 	{
-		m_efx = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+		m_efx = Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 		{
-			EfxId = _1,
+			EfxId = p1,
 			Offset = Vector3.zero,
 			Parent = GetEfxParent()
 		});
 	}
 
-	private void PlayActorEfxByPath(string _1)
+	private void PlayActorEfxByPath(string p1)
 	{
-		m_efx = Singleton<ParticleManager>.Instance._0024cOb(new EfxOptions
+		m_efx = Singleton<ParticleManager>.Instance._0024ipb(new EfxOptions
 		{
-			EfxPath = _1,
+			EfxPath = p1,
 			Offset = Vector3.zero,
 			Parent = GetEfxParent()
 		});
@@ -116,8 +116,8 @@ public class DramaPlayEfxOutBattle : DramaPlayEfx
 		};
 	}
 
-	public void SetParent(Transform _1)
+	public void SetParent(Transform p1)
 	{
-		m_parent = _1;
+		m_parent = p1;
 	}
 }

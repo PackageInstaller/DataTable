@@ -112,15 +112,15 @@ public sealed class ProSBSectHuanShouPrefabInfo : IMessage<ProSBSectHuanShouPref
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectHuanShouPrefabInfo(ProSBSectHuanShouPrefabInfo _1)
+	public ProSBSectHuanShouPrefabInfo(ProSBSectHuanShouPrefabInfo p1)
 		: this()
 	{
-		PrefabIdx_ = _1.PrefabIdx_;
-		Name_ = _1.Name_;
-		HuanShouId_ = _1.HuanShouId_;
-		CrystalPlanIdx_ = _1.CrystalPlanIdx_;
-		IsSavedAsPrefab_ = _1.IsSavedAsPrefab_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PrefabIdx_ = p1.PrefabIdx_;
+		Name_ = p1.Name_;
+		HuanShouId_ = p1.HuanShouId_;
+		CrystalPlanIdx_ = p1.CrystalPlanIdx_;
+		IsSavedAsPrefab_ = p1.IsSavedAsPrefab_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProSBSectHuanShouPrefabInfo : IMessage<ProSBSectHuanShouPref
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectHuanShouPrefabInfo);
+		return Equals(p1 as ProSBSectHuanShouPrefabInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectHuanShouPrefabInfo _1)
+	public bool Equals(ProSBSectHuanShouPrefabInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PrefabIdx != _1.PrefabIdx)
+		if (PrefabIdx != p1.PrefabIdx)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (HuanShouId != _1.HuanShouId)
+		if (HuanShouId != p1.HuanShouId)
 		{
 			return false;
 		}
-		if (CrystalPlanIdx != _1.CrystalPlanIdx)
+		if (CrystalPlanIdx != p1.CrystalPlanIdx)
 		{
 			return false;
 		}
-		if (IsSavedAsPrefab != _1.IsSavedAsPrefab)
+		if (IsSavedAsPrefab != p1.IsSavedAsPrefab)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProSBSectHuanShouPrefabInfo : IMessage<ProSBSectHuanShouPref
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PrefabIdx != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PrefabIdx);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PrefabIdx);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(Name);
+			p1.WriteRawTag(18);
+			p1.WriteString(Name);
 		}
 		if (HuanShouId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(HuanShouId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(HuanShouId);
 		}
 		if (CrystalPlanIdx != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CrystalPlanIdx);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CrystalPlanIdx);
 		}
 		if (IsSavedAsPrefab)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsSavedAsPrefab);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsSavedAsPrefab);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ProSBSectHuanShouPrefabInfo : IMessage<ProSBSectHuanShouPref
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectHuanShouPrefabInfo _1)
+	public void MergeFrom(ProSBSectHuanShouPrefabInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PrefabIdx != 0)
+			if (p1.PrefabIdx != 0)
 			{
-				PrefabIdx = _1.PrefabIdx;
+				PrefabIdx = p1.PrefabIdx;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.HuanShouId != 0)
+			if (p1.HuanShouId != 0)
 			{
-				HuanShouId = _1.HuanShouId;
+				HuanShouId = p1.HuanShouId;
 			}
-			if (_1.CrystalPlanIdx != 0)
+			if (p1.CrystalPlanIdx != 0)
 			{
-				CrystalPlanIdx = _1.CrystalPlanIdx;
+				CrystalPlanIdx = p1.CrystalPlanIdx;
 			}
-			if (_1.IsSavedAsPrefab)
+			if (p1.IsSavedAsPrefab)
 			{
-				IsSavedAsPrefab = _1.IsSavedAsPrefab;
+				IsSavedAsPrefab = p1.IsSavedAsPrefab;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PrefabIdx = _1.ReadInt32();
+				PrefabIdx = p1.ReadInt32();
 				break;
 			case 18u:
-				Name = _1.ReadString();
+				Name = p1.ReadString();
 				break;
 			case 24u:
-				HuanShouId = _1.ReadInt32();
+				HuanShouId = p1.ReadInt32();
 				break;
 			case 32u:
-				CrystalPlanIdx = _1.ReadInt32();
+				CrystalPlanIdx = p1.ReadInt32();
 				break;
 			case 40u:
-				IsSavedAsPrefab = _1.ReadBool();
+				IsSavedAsPrefab = p1.ReadBool();
 				break;
 			}
 		}

@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class LockCliqueCharacter
 {
 	[CompilerGenerated]
-	private int _0024vDA;
+	private int _0024neA;
 
 	[CompilerGenerated]
-	private ConfigDataCliqueCharacter _0024VDA;
+	private ConfigDataCliqueCharacter _0024NeA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024vDA;
+			return _0024neA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vDA = value;
+			_0024neA = value;
 		}
 	}
 
@@ -30,18 +30,18 @@ public class LockCliqueCharacter
 		[CompilerGenerated]
 		get
 		{
-			return _0024VDA;
+			return _0024NeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VDA = value;
+			_0024NeA = value;
 		}
 	}
 
-	public LockCliqueCharacter(int _1, ConfigDataCliqueCharacter _1)
+	public LockCliqueCharacter(int p1, ConfigDataCliqueCharacter p2)
 	{
-		Id = _1;
-		Conf = _1;
+		Id = p1;
+		Conf = p2;
 	}
 }

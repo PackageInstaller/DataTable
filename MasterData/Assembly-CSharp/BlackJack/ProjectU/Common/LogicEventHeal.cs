@@ -5,26 +5,26 @@ namespace BlackJack.ProjectU.Common;
 public class LogicEventHeal : LogicEvent
 {
 	[CompilerGenerated]
-	private HealInfo _0024JK;
+	private HealInfo _0024kK;
 
 	public HealInfo HealInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024JK;
+			return _0024kK;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024JK = value;
+			_0024kK = value;
 		}
 	}
 
-	public LogicEventHeal(HealInfo _1)
+	public LogicEventHeal(HealInfo p1)
 	{
 		m_eventCategory = LogicEventCategory.LogicEventCategory_SkillAndBattle;
 		m_eventId = LogicEventIDDefine.LogicEventIDDefine_Heal;
-		HealInfo = _1._0024KyA();
+		HealInfo = p1._0024EYA();
 	}
 }

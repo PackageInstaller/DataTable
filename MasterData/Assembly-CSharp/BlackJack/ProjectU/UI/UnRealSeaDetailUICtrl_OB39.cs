@@ -58,48 +58,48 @@ public class UnRealSeaDetailUICtrl_OB39 : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_storyItemsCtrl.Create(m_goStoryRoot.gameObject, m_goStoryRoot.transform, m_goStory, 3);
-		m_noStoryItemsCtrl.Create(m_goStoryRoot.gameObject, m_goStoryRoot.transform, m_goNoneStory, 3, true);
+		m_noStoryItemsCtrl.Create(m_goStoryRoot.gameObject, m_goStoryRoot.transform, m_goNoneStory, 3, p5: true);
 		m_battleItemCtrl = GameObjectUtility.AddControllerToGameObject<UnRealSeaBattleLevelItemUICtrl>(m_goChallenge);
 		m_battleRepeatItemCtrl = GameObjectUtility.AddControllerToGameObject<UnRealSeaRepeatBattleLevelItemUICtrl>(m_goRepeat);
 		m_bagItemPool.Setup(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), gameObject);
 	}
 
-	public void SetRootControl(UnRealSeaUIController_OB39 _1)
+	public void SetRootControl(UnRealSeaUIController_OB39 p1)
 	{
-		m_RootCtrl = _1;
+		m_RootCtrl = p1;
 	}
 
-	public void Show(ConfigDataUnrealSeaInfo _1, ConfigDataUnrealSeaSetting _1)
+	public void Show(ConfigDataUnrealSeaInfo p1, ConfigDataUnrealSeaSetting p2)
 	{
-		m_Cfg = _1;
-		gameObject.SetActiveSafely(_1: true);
+		m_Cfg = p1;
+		gameObject.SetActiveSafely(p2: true);
 		m_bagItemPool.Deactive();
 		m_storyItemsCtrl.ClearItem();
 		m_noStoryItemsCtrl.ClearItem();
-		int activityID = _1.ActivityID;
+		int activityID = p2.ActivityID;
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(activityID);
-		bool flag = false;
+		bool p3 = false;
 		if (activityInfo != null)
 		{
 			DateTime currServerTime = PlayerContext.GetCurrServerTime();
-			if (!activityInfo._0024VIe(currServerTime) || activityInfo._0024uIe(currServerTime))
+			if (!activityInfo._0024Kke(currServerTime) || activityInfo._0024jke(currServerTime))
 			{
-				flag = true;
+				p3 = true;
 			}
 		}
-		m_battleItemCtrl.SetActiveSafely(_1: false);
-		m_battleRepeatItemCtrl.SetActiveSafely(_1: false);
-		m_goNoneStory.SetActiveSafely(_1: false);
-		m_goNoneChallenge.SetActiveSafely(_1: false);
-		int battleSectionId = _1.BattleSectionId;
+		m_battleItemCtrl.SetActiveSafely(p2: false);
+		m_battleRepeatItemCtrl.SetActiveSafely(p2: false);
+		m_goNoneStory.SetActiveSafely(p2: false);
+		m_goNoneChallenge.SetActiveSafely(p2: false);
+		int battleSectionId = p1.BattleSectionId;
 		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(battleSectionId);
 		if (configDataUnrealSeaBattleSectionInfo == null)
 		{
 			return;
 		}
-		bool flag2 = true;
+		bool flag = true;
 		int num = 0;
-		bool flag3 = true;
+		bool flag2 = true;
 		for (ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel); configDataUnrealSeaLevelInfo != null; configDataUnrealSeaLevelInfo = ((configDataUnrealSeaLevelInfo.Next > configDataUnrealSeaLevelInfo.ID) ? ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaLevelInfo.Next) : null))
 		{
 			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataUnrealSeaLevelInfo.BattleSceneId);
@@ -107,16 +107,16 @@ public class UnRealSeaDetailUICtrl_OB39 : UIControllerBase
 			{
 				break;
 			}
-			bool flag4 = configDataBattleSceneInfo.BattleAchievementIds.Count == 0 && !configDataUnrealSeaLevelInfo.LoopStage;
-			bool flag5 = configDataBattleSceneInfo.BattleAchievementIds.Count > 0 && !configDataUnrealSeaLevelInfo.LoopStage;
+			bool flag3 = configDataBattleSceneInfo.BattleAchievementIds.Count == 0 && !configDataUnrealSeaLevelInfo.LoopStage;
+			bool flag4 = configDataBattleSceneInfo.BattleAchievementIds.Count > 0 && !configDataUnrealSeaLevelInfo.LoopStage;
 			if (num == 0)
 			{
-				if (flag4)
+				if (flag3)
 				{
-					flag3 = true;
-					if (flag2)
+					flag2 = true;
+					if (flag)
 					{
-						m_storyItemsCtrl.CreateItem().ShowItem(activityID, configDataUnrealSeaBattleSectionInfo, configDataUnrealSeaLevelInfo, m_bagItemPool, flag);
+						m_storyItemsCtrl.CreateItem().ShowItem(activityID, configDataUnrealSeaBattleSectionInfo, configDataUnrealSeaLevelInfo, m_bagItemPool, p3);
 					}
 					else
 					{
@@ -130,17 +130,17 @@ public class UnRealSeaDetailUICtrl_OB39 : UIControllerBase
 			}
 			if (num == 1)
 			{
-				if (flag5)
+				if (flag4)
 				{
-					flag3 = false;
-					if (flag2)
+					flag2 = false;
+					if (flag)
 					{
-						m_battleItemCtrl.SetActiveSafely(_1: true);
-						m_battleItemCtrl.ShowItem(configDataUnrealSeaLevelInfo, activityID, _1: true, m_bagItemPool, flag);
+						m_battleItemCtrl.SetActiveSafely(p2: true);
+						m_battleItemCtrl.ShowItem(configDataUnrealSeaLevelInfo, activityID, p3: true, m_bagItemPool, p3);
 					}
 					else
 					{
-						m_goNoneStory.SetActiveSafely(_1: true);
+						m_goNoneStory.SetActiveSafely(p2: true);
 					}
 				}
 				else
@@ -154,25 +154,25 @@ public class UnRealSeaDetailUICtrl_OB39 : UIControllerBase
 				{
 					break;
 				}
-				if (flag2)
+				if (flag)
 				{
-					m_battleRepeatItemCtrl.SetActiveSafely(_1: true);
-					m_battleRepeatItemCtrl.ShowItem(configDataUnrealSeaLevelInfo, activityID, _1: true, m_bagItemPool, flag);
+					m_battleRepeatItemCtrl.SetActiveSafely(p2: true);
+					m_battleRepeatItemCtrl.ShowItem(configDataUnrealSeaLevelInfo, activityID, p3: true, m_bagItemPool, p3);
 				}
 				else
 				{
-					if (!flag3)
+					if (!flag2)
 					{
-						m_goNoneChallenge.SetActiveSafely(_1: true);
+						m_goNoneChallenge.SetActiveSafely(p2: true);
 					}
 					else
 					{
-						m_goNoneStory.SetActiveSafely(_1: true);
+						m_goNoneStory.SetActiveSafely(p2: true);
 					}
 					m_goNoneChallenge.transform.SetAsLastSibling();
 				}
 			}
-			flag2 = PlayerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID);
+			flag = PlayerContext.GamePlayer._0024qae(configDataUnrealSeaLevelInfo.ID);
 		}
 	}
 }

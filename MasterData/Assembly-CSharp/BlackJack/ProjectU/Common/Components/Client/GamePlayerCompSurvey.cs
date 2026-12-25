@@ -5,47 +5,47 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompSurvey : GamePlayerCompSurveyBase, IGamePlayerCompSurvey, IGamePlayerCompSurveyBase, IGamePlayerComp, IGamePlayerSurveyBase, IGamePlayerSurvey
 {
-	private ISurveyDataContainer _0024Sfb;
+	private ISurveyDataContainer _0024qFb;
 
-	public GamePlayerCompSurvey(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompSurvey(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		_0024Sfb = _0024fQB()._0024Hqd() as ISurveyDataContainer;
+		_0024qFb = _0024NrB()._0024Jrd() as ISurveyDataContainer;
 		return true;
 	}
 
-	public void _0024ycD(int _1)
+	public void _0024aDD(int p1)
 	{
-		_0024ujc(_1);
+		_0024ikc(p1);
 	}
 
-	public void _0024YcD(Survey _1)
+	public void _0024ADD(Survey p1)
 	{
-		_0024Sfb._0024UiE(_1);
+		_0024qFb._0024lJE(p1);
 	}
 
-	public void _0024zcD(Survey _1)
+	public void _0024bDD(Survey p1)
 	{
-		_0024Sfb._0024UiE(_1);
+		_0024qFb._0024lJE(p1);
 	}
 
-	public void _0024ZcD(int _1, bool _1)
+	public void _0024BDD(int p1, bool p2)
 	{
-		_0024Sfb._0024WiE(_1, _1);
+		_0024qFb._0024nJE(p1, p2);
 	}
 
-	public Survey _0024aCD()
+	public Survey _0024cDD()
 	{
-		List<Survey> list = _0024Sfb._0024uiE();
-		list.Sort((Survey survey, Survey survey2) => survey.Id.CompareTo(survey2.Id));
+		List<Survey> list = _0024qFb._0024KJE();
+		list.Sort((Survey p1, Survey p2) => p1.Id.CompareTo(p2.Id));
 		foreach (Survey item in list)
 		{
 			if (!item.IsHide && item.Status == SurveyStatus.WaitForGetReward)

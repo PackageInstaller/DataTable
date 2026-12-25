@@ -21,41 +21,41 @@ public class XuanYuanSwordTowerResultItemGroupUIController : UIControllerBase
 	[AutoBind("./ItemScrollView/Viewport/Content", AutoBindAttribute.InitState.NotInit, false)]
 	private GameObject m_content;
 
-	public void SetTitle(StringTableId _1)
+	public void SetTitle(StringTableId p1)
 	{
-		m_titleText.text = ConfigDataUtils._0024nGb(_1);
+		m_titleText.text = ConfigDataUtils._0024thb(p1);
 	}
 
-	public void UpdateViewByLimiterList(List<int> _1, GameObjectPool _1)
+	public void UpdateViewByLimiterList(List<int> p1, GameObjectPool p2)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			XuanYuanSwordTowerResultItemUIController xuanYuanSwordTowerResultItemUIController = _1.FetchComponent<XuanYuanSwordTowerResultItemUIController>(m_content);
+			XuanYuanSwordTowerResultItemUIController xuanYuanSwordTowerResultItemUIController = p2.FetchComponent<XuanYuanSwordTowerResultItemUIController>(m_content);
 			xuanYuanSwordTowerResultItemUIController.UpdateViewByLimiterId(item);
 			xuanYuanSwordTowerResultItemUIController.transform.localScale = Vector3.one;
 		}
 	}
 
-	public void UpdateViewByTreasureList(List<ClimbTowerTreasureCardInfo> _1, GameObjectPool _1)
+	public void UpdateViewByTreasureList(List<ClimbTowerTreasureCardInfo> p1, GameObjectPool p2)
 	{
-		foreach (ClimbTowerTreasureCardInfo item in _1)
+		foreach (ClimbTowerTreasureCardInfo item in p1)
 		{
-			XuanYuanSwordTowerResultItemUIController xuanYuanSwordTowerResultItemUIController = _1.FetchComponent<XuanYuanSwordTowerResultItemUIController>(m_content);
+			XuanYuanSwordTowerResultItemUIController xuanYuanSwordTowerResultItemUIController = p2.FetchComponent<XuanYuanSwordTowerResultItemUIController>(m_content);
 			xuanYuanSwordTowerResultItemUIController.UpdateViewByTreasure(item);
 			xuanYuanSwordTowerResultItemUIController.transform.localScale = Vector3.one;
 		}
 	}
 
-	public void UpdateViewByTalentChange(int _1, GameObjectPool _1)
+	public void UpdateViewByTalentChange(int p1, GameObjectPool p2)
 	{
-		XuanYuanSwordTowerResultItemUIController xuanYuanSwordTowerResultItemUIController = _1.FetchComponent<XuanYuanSwordTowerResultItemUIController>(m_content);
-		xuanYuanSwordTowerResultItemUIController.UpdateViewByTalent(_1);
+		XuanYuanSwordTowerResultItemUIController xuanYuanSwordTowerResultItemUIController = p2.FetchComponent<XuanYuanSwordTowerResultItemUIController>(m_content);
+		xuanYuanSwordTowerResultItemUIController.UpdateViewByTalent(p1);
 		xuanYuanSwordTowerResultItemUIController.transform.localScale = Vector3.one;
 	}
 
-	public void UpdateViewByItemCountMap(List<ItemInfo> _1, GameObjectPool _1)
+	public void UpdateViewByItemCountMap(List<ItemInfo> p1, GameObjectPool p2)
 	{
-		UIUtility.RefreshItemPool(_1, _1, _1: true, _1: true, (CommonItemIconUIController commonItemIconUIController, ItemInfo itemInfo) =>
+		UIUtility.RefreshItemPool(p2, p1, p3: true, p4: true, (CommonItemIconUIController commonItemIconUIController, ItemInfo itemInfo) =>
 		{
 			commonItemIconUIController.transform.localScale = Vector3.one;
 		}, m_content);

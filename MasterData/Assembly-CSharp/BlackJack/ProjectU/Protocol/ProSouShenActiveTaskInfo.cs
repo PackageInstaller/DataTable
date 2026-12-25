@@ -61,12 +61,12 @@ public sealed class ProSouShenActiveTaskInfo : IMessage<ProSouShenActiveTaskInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenActiveTaskInfo(ProSouShenActiveTaskInfo _1)
+	public ProSouShenActiveTaskInfo(ProSouShenActiveTaskInfo p1)
 		: this()
 	{
-		GetActiveTaskTime_ = _1.GetActiveTaskTime_;
-		ActiveNumWhenGetReward_ = _1.ActiveNumWhenGetReward_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GetActiveTaskTime_ = p1.GetActiveTaskTime_;
+		ActiveNumWhenGetReward_ = p1.ActiveNumWhenGetReward_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProSouShenActiveTaskInfo : IMessage<ProSouShenActiveTaskInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenActiveTaskInfo);
+		return Equals(p1 as ProSouShenActiveTaskInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenActiveTaskInfo _1)
+	public bool Equals(ProSouShenActiveTaskInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GetActiveTaskTime != _1.GetActiveTaskTime)
+		if (GetActiveTaskTime != p1.GetActiveTaskTime)
 		{
 			return false;
 		}
-		if (ActiveNumWhenGetReward != _1.ActiveNumWhenGetReward)
+		if (ActiveNumWhenGetReward != p1.ActiveNumWhenGetReward)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProSouShenActiveTaskInfo : IMessage<ProSouShenActiveTaskInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GetActiveTaskTime != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt64(GetActiveTaskTime);
+			p1.WriteRawTag(8);
+			p1.WriteInt64(GetActiveTaskTime);
 		}
 		if (ActiveNumWhenGetReward != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ActiveNumWhenGetReward);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ActiveNumWhenGetReward);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProSouShenActiveTaskInfo : IMessage<ProSouShenActiveTaskInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenActiveTaskInfo _1)
+	public void MergeFrom(ProSouShenActiveTaskInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GetActiveTaskTime != 0L)
+			if (p1.GetActiveTaskTime != 0L)
 			{
-				GetActiveTaskTime = _1.GetActiveTaskTime;
+				GetActiveTaskTime = p1.GetActiveTaskTime;
 			}
-			if (_1.ActiveNumWhenGetReward != 0)
+			if (p1.ActiveNumWhenGetReward != 0)
 			{
-				ActiveNumWhenGetReward = _1.ActiveNumWhenGetReward;
+				ActiveNumWhenGetReward = p1.ActiveNumWhenGetReward;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GetActiveTaskTime = _1.ReadInt64();
+				GetActiveTaskTime = p1.ReadInt64();
 				break;
 			case 16u:
-				ActiveNumWhenGetReward = _1.ReadInt32();
+				ActiveNumWhenGetReward = p1.ReadInt32();
 				break;
 			}
 		}

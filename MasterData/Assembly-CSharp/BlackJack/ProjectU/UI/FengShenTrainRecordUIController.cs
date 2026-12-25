@@ -82,72 +82,72 @@ public class FengShenTrainRecordUIController : UIControllerBase
 		FengShenEventUtil.InitPropCtrl(m_propRoot, m_propItemList);
 		m_moraleCtrl = GameObjectUtility.AddControllerToGameObject<FengShenTrainMoraleItemUIController>(m_moraleRoot);
 		m_eventItemPool.Setup(m_eventItemObj, m_eventItemRoot);
-		m_eventItemObj.SetActiveSafely(_1: false);
+		m_eventItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<FengShenTrainRecordCommandItemUIController>(m_commandItemObj);
 		m_commandItemPool.Setup(m_commandItemObj, m_commandItemRoot);
-		m_commandItemObj.SetActiveSafely(_1: false);
+		m_commandItemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void InitPanel(Dictionary<FengShenTrainingPropertyType, int> _1, FengShenRoundInfo _1)
+	public void InitPanel(Dictionary<FengShenTrainingPropertyType, int> p1, FengShenRoundInfo p2)
 	{
-		m_eventGroup.SetActiveSafely(_1: false);
-		m_backButtonStateCtrl.SetToUIStateExtra("Close", true);
+		m_eventGroup.SetActiveSafely(p2: false);
+		m_backButtonStateCtrl.SetToUIStateExtra("Close", p2: true);
 		m_properties.Clear();
-		foreach (KeyValuePair<FengShenTrainingPropertyType, int> item in _1)
+		foreach (KeyValuePair<FengShenTrainingPropertyType, int> item in p1)
 		{
 			m_properties.set_Item(item.Key, item.Value);
 		}
-		ConfigDataFengShenRoundChiefRelationInfo relationInfo = ConfigDataFengShenRoundChiefRelationInfo.GetRelationInfo(_1.Round, _1.ChiefId);
+		ConfigDataFengShenRoundChiefRelationInfo relationInfo = ConfigDataFengShenRoundChiefRelationInfo.GetRelationInfo(p2.Round, p2.ChiefId);
 		m_cheifImage.sprite = AssetUtility.GetSprite(relationInfo.RecordImage);
-		ConfigDataFengShenEffectGroupInfo configDataFengShenEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(_1.TrainingInfo.UsedTrainingSkillId);
+		ConfigDataFengShenEffectGroupInfo configDataFengShenEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(p2.TrainingInfo.UsedTrainingSkillId);
 		m_assistantRoot.SetActiveSafely(configDataFengShenEffectGroupInfo != null);
 		if (configDataFengShenEffectGroupInfo != null)
 		{
-			m_assistantImage.sprite = UIUtility.GetHeadIconWithSkin(_1.AssistId);
+			m_assistantImage.sprite = UIUtility.GetHeadIconWithSkin(p2.AssistId);
 			UIUtility.SetRareImg(m_assistantQuailtyImage, configDataFengShenEffectGroupInfo.Rarity);
 			m_assistantText.SetTextSafely(configDataFengShenEffectGroupInfo.EffectName);
 		}
 		for (int i = 0; i < m_propItemList.Count; i++)
 		{
 			FengShenTrainingPropertyType fengShenTrainingPropertyType = (FengShenTrainingPropertyType)(m_propItemList.Count - i);
-			m_propItemList.get_Item(i).Init(fengShenTrainingPropertyType, _1.get_Item(fengShenTrainingPropertyType));
+			m_propItemList.get_Item(i).Init(fengShenTrainingPropertyType, p1.get_Item(fengShenTrainingPropertyType));
 		}
-		m_moraleCtrl.InitItem(_1.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale));
+		m_moraleCtrl.InitItem(p1.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale));
 		m_commandItemPool.Deactive();
 		m_eventItemPool.Deactive();
 		m_skipButton.SetActiveSafely(FengShenTrainRecordUITask.CanSkipRecord());
 		StopAllCoroutines();
 	}
 
-	public void PlaySingleCommand(int _1, Dictionary<FengShenTrainingPropertyType, int> _1, Dictionary<FengShenTrainingPropertyType, int> _1)
+	public void PlaySingleCommand(int p1, Dictionary<FengShenTrainingPropertyType, int> p2, Dictionary<FengShenTrainingPropertyType, int> p3)
 	{
-		bool _2 = false;
-		FengShenTrainRecordCommandItemUIController fengShenTrainRecordCommandItemUIController = m_commandItemPool.Allocate(out _2);
-		if (_2)
+		bool p4 = false;
+		FengShenTrainRecordCommandItemUIController fengShenTrainRecordCommandItemUIController = m_commandItemPool.Allocate(out p4);
+		if (p4)
 		{
 			fengShenTrainRecordCommandItemUIController.Init();
 		}
-		fengShenTrainRecordCommandItemUIController.UpdatePropItem(_1, GetPropertyChangeList(_1, _1), _1: false);
+		fengShenTrainRecordCommandItemUIController.UpdatePropItem(p1, GetPropertyChangeList(p2, p3), p3: false);
 		for (int i = 0; i < m_propItemList.Count; i++)
 		{
-			m_propItemList.get_Item(i).UpdateItem(_1.get_Item(m_propItemList.get_Item(i).PropertyType), _1: true);
+			m_propItemList.get_Item(i).UpdateItem(p3.get_Item(m_propItemList.get_Item(i).PropertyType), p2: true);
 		}
-		m_moraleCtrl.UpdateItem(_1.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale), _1: false, null, _1: true);
+		m_moraleCtrl.UpdateItem(p3.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale), p2: false, null, p4: true);
 		MoveContentToEnd();
 	}
 
-	private void MoveContentToEnd(float _1 = 0f)
+	private void MoveContentToEnd(float p1 = 0f)
 	{
 		StopAllCoroutines();
-		StartCoroutine(DoMoveContentToEnd(_1));
+		StartCoroutine(DoMoveContentToEnd(p1));
 	}
 
-	private IEnumerator DoMoveContentToEnd(float _1 = 0f)
+	private IEnumerator DoMoveContentToEnd(float p1 = 0f)
 	{
 		yield return null;
 		while (!gameObject.activeSelf)
@@ -165,7 +165,7 @@ public class FengShenTrainRecordUIController : UIControllerBase
 		float startPosY = m_commandContent.anchoredPosition.y;
 		float entPosY = m_commandContent.rect.height - m_commandContentParent.rect.height;
 		float time = 0f;
-		while (time <= _1)
+		while (time <= p1)
 		{
 			time += Time.deltaTime;
 			yield return null;
@@ -184,23 +184,23 @@ public class FengShenTrainRecordUIController : UIControllerBase
 		}
 	}
 
-	public void CreateEventTip(int _1)
+	public void CreateEventTip(int p1)
 	{
-		m_eventGroup.SetActiveSafely(_1: true);
-		bool _2 = false;
-		Text componentInChildren = m_eventItemPool.Allocate(out _2).GetComponentInChildren<Text>();
+		m_eventGroup.SetActiveSafely(p2: true);
+		bool p2 = false;
+		Text componentInChildren = m_eventItemPool.Allocate(out p2).GetComponentInChildren<Text>();
 		if (componentInChildren != null)
 		{
-			ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(_1);
+			ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(p1);
 			componentInChildren.SetTextSafely(configDataFengShenTrainingInstructionInfo.Name);
 		}
 	}
 
 	public void PlayEnd()
 	{
-		bool  = false;
-		FengShenTrainRecordCommandItemUIController fengShenTrainRecordCommandItemUIController = m_commandItemPool.Allocate(out );
-		if ()
+		bool p = false;
+		FengShenTrainRecordCommandItemUIController fengShenTrainRecordCommandItemUIController = m_commandItemPool.Allocate(out p);
+		if (p)
 		{
 			fengShenTrainRecordCommandItemUIController.Init();
 		}
@@ -217,32 +217,32 @@ public class FengShenTrainRecordUIController : UIControllerBase
 		m_moraleCtrl.StopAllCoroutines();
 	}
 
-	public void CompRecord(FengShenTrainingInfo _1, List<Dictionary<FengShenTrainingPropertyType, int>> _1, float _1 = 0f)
+	public void CompRecord(FengShenTrainingInfo p1, List<Dictionary<FengShenTrainingPropertyType, int>> p2, float p3 = 0f)
 	{
-		m_eventGroup.SetActiveSafely(_1: false);
+		m_eventGroup.SetActiveSafely(p2: false);
 		m_commandItemPool.Deactive();
 		m_eventItemPool.Deactive();
 		for (int i = 0; i < m_propItemList.Count; i++)
 		{
-			m_propItemList.get_Item(i).UpdateItem(_1.Properties.get_Item(m_propItemList.get_Item(i).PropertyType));
+			m_propItemList.get_Item(i).UpdateItem(p1.Properties.get_Item(m_propItemList.get_Item(i).PropertyType));
 		}
-		m_moraleCtrl.UpdateItem(_1.Properties.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale), _1: false, null);
+		m_moraleCtrl.UpdateItem(p1.Properties.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale), p2: false, null);
 		int num = 1;
-		foreach (FengShenTrainingExecInstructionInfo execInstructionInfo in _1.ExecInstructionInfos)
+		foreach (FengShenTrainingExecInstructionInfo execInstructionInfo in p1.ExecInstructionInfos)
 		{
-			bool _2 = false;
-			FengShenTrainRecordCommandItemUIController fengShenTrainRecordCommandItemUIController = m_commandItemPool.Allocate(out _2);
-			if (_2)
+			bool p4 = false;
+			FengShenTrainRecordCommandItemUIController fengShenTrainRecordCommandItemUIController = m_commandItemPool.Allocate(out p4);
+			if (p4)
 			{
 				fengShenTrainRecordCommandItemUIController.Init();
 			}
-			fengShenTrainRecordCommandItemUIController.UpdatePropItem(execInstructionInfo.Id, (num < _1.Count) ? GetPropertyChangeList(_1.get_Item(num - 1), _1.get_Item(num)) : null);
+			fengShenTrainRecordCommandItemUIController.UpdatePropItem(execInstructionInfo.Id, (num < p2.Count) ? GetPropertyChangeList(p2.get_Item(num - 1), p2.get_Item(num)) : null);
 			num++;
 			if (execInstructionInfo.IsTrainingEvent)
 			{
-				m_eventGroup.SetActiveSafely(_1: true);
-				_2 = false;
-				Text componentInChildren = m_eventItemPool.Allocate(out _2).GetComponentInChildren<Text>();
+				m_eventGroup.SetActiveSafely(p2: true);
+				p4 = false;
+				Text componentInChildren = m_eventItemPool.Allocate(out p4).GetComponentInChildren<Text>();
 				if (componentInChildren != null)
 				{
 					ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(execInstructionInfo.Id);
@@ -250,29 +250,29 @@ public class FengShenTrainRecordUIController : UIControllerBase
 				}
 			}
 		}
-		bool _3 = false;
-		FengShenTrainRecordCommandItemUIController fengShenTrainRecordCommandItemUIController2 = m_commandItemPool.Allocate(out _3);
-		if (_3)
+		bool p5 = false;
+		FengShenTrainRecordCommandItemUIController fengShenTrainRecordCommandItemUIController2 = m_commandItemPool.Allocate(out p5);
+		if (p5)
 		{
 			fengShenTrainRecordCommandItemUIController2.Init();
 		}
 		fengShenTrainRecordCommandItemUIController2.UpdateEndItem();
 		SetEndState();
-		MoveContentToEnd(_1);
+		MoveContentToEnd(p3);
 	}
 
 	public void SetEndState()
 	{
-		m_skipButton.SetActiveSafely(_1: false);
+		m_skipButton.SetActiveSafely(p2: false);
 		m_backButtonStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	private List<FengShenTrainingPropertyInfo> GetPropertyChangeList(Dictionary<FengShenTrainingPropertyType, int> _1, Dictionary<FengShenTrainingPropertyType, int> _1)
+	private List<FengShenTrainingPropertyInfo> GetPropertyChangeList(Dictionary<FengShenTrainingPropertyType, int> p1, Dictionary<FengShenTrainingPropertyType, int> p2)
 	{
 		List<FengShenTrainingPropertyInfo> list = new List<FengShenTrainingPropertyInfo>();
-		foreach (KeyValuePair<FengShenTrainingPropertyType, int> item in _1)
+		foreach (KeyValuePair<FengShenTrainingPropertyType, int> item in p2)
 		{
-			if (!_1.ContainsKey(item.Key))
+			if (!p1.ContainsKey(item.Key))
 			{
 				list.Add(new FengShenTrainingPropertyInfo
 				{
@@ -280,12 +280,12 @@ public class FengShenTrainRecordUIController : UIControllerBase
 					Value = item.Value
 				});
 			}
-			else if (_1.get_Item(item.Key) != item.Value)
+			else if (p1.get_Item(item.Key) != item.Value)
 			{
 				list.Add(new FengShenTrainingPropertyInfo
 				{
 					Key = item.Key,
-					Value = item.Value - _1.get_Item(item.Key)
+					Value = item.Value - p1.get_Item(item.Key)
 				});
 			}
 		}

@@ -21,12 +21,12 @@ public class ChasmDotUIController : ChasmNodeBaseUIController
 	public override void UpdateNode()
 	{
 		IChasmNodeBase nodeInfo = ChasmUIUtil.GetNodeInfo((m_nodeConfig != null) ? m_nodeConfig.ID : 0);
-		m_stateCtrl.SetToUIStateExtra((nodeInfo != null && nodeInfo._0024Shd()) ? "Get" : "Normal", false, false);
+		m_stateCtrl.SetToUIStateExtra((nodeInfo != null && nodeInfo._0024Uid()) ? "Get" : "Normal", p2: false, p3: false);
 		if (nodeInfo != null)
 		{
 			ConfigDataChasmNodeInfo nodeConfig = ChasmUIUtil.GetNodeConfig(m_nodeType, m_nodeIndex - 1);
 			IChasmNodeBase chasmNodeBase = ((nodeConfig != null) ? ChasmUIUtil.GetNodeInfo(nodeConfig.ID) : null);
-			m_icon.SetActiveSafely(!nodeInfo._0024Shd() && (chasmNodeBase?._0024Shd() ?? true));
+			m_icon.SetActiveSafely(!nodeInfo._0024Uid() && (chasmNodeBase?._0024Uid() ?? true));
 			m_icon.sprite = AssetUtility.GetSprite(m_nodeConfig.ProgressIcon);
 		}
 	}

@@ -115,18 +115,18 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 		m_closeBtn.OnClick.AddListener(OnCloseBtnClick);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanelInfo(ENSoulFilterPlanManageUITaskView _1, SoulFilterPlanUIData _1, int _1)
+	public void UpdatePanelInfo(ENSoulFilterPlanManageUITaskView p1, SoulFilterPlanUIData p2, int p3)
 	{
 		m_view = ENSoulFilterPlanManageUITaskView.none;
-		m_editData = _1;
-		m_curSelectPlanIdx = _1;
-		ChangePanelByView(_1);
-		UpdateLeftScrollView(_1: true);
+		m_editData = p2;
+		m_curSelectPlanIdx = p3;
+		ChangePanelByView(p1);
+		UpdateLeftScrollView(p1: true);
 		m_planDataCtrl.CloseTongHunCtrl();
 	}
 
@@ -135,30 +135,30 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 		m_planDataCtrl.RefreshTongHunCtrlContent();
 	}
 
-	public void UpdatePanelInfo(ENSoulFilterPlanManageUITaskView _1)
+	public void UpdatePanelInfo(ENSoulFilterPlanManageUITaskView p1)
 	{
-		ChangePanelByView(_1);
-		UpdateLeftScrollView(_1: false);
+		ChangePanelByView(p1);
+		UpdateLeftScrollView(p1: false);
 	}
 
-	public void UpdatePanelInfo(ENSoulFilterPlanManageUITaskView _1, int _1)
+	public void UpdatePanelInfo(ENSoulFilterPlanManageUITaskView p1, int p2)
 	{
-		m_curSelectPlanIdx = _1;
-		UpdatePanelInfo(_1);
+		m_curSelectPlanIdx = p2;
+		UpdatePanelInfo(p1);
 	}
 
-	private void UpdateData(int _1)
+	private void UpdateData(int p1)
 	{
-		m_curSelectPlanIdx = _1;
+		m_curSelectPlanIdx = p1;
 		if (m_editData == null)
 		{
 			m_editData = new SoulFilterPlanUIData();
 		}
 		if (m_view != ENSoulFilterPlanManageUITaskView.createPlan && m_view != ENSoulFilterPlanManageUITaskView.savePlan)
 		{
-			IEnumerable<SoulFilterPlanInfo> enumerable = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024tcD() : null);
+			IEnumerable<SoulFilterPlanInfo> enumerable = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024vdD() : null);
 			int num = ((enumerable != null) ? enumerable.Count() : 0);
-			SoulFilterPlanInfo soulFilterPlanInfo = ((_1 >= 0 && _1 < num) ? enumerable.ElementAt(_1) : null);
+			SoulFilterPlanInfo soulFilterPlanInfo = ((p1 >= 0 && p1 < num) ? enumerable.ElementAt(p1) : null);
 			SetEditPlanName(soulFilterPlanInfo.GetNameEx());
 			Dictionary<uint, byte> filterValues = soulFilterPlanInfo?.FilterInfos;
 			List<int> soulTypeIds = soulFilterPlanInfo?.NameIds;
@@ -167,18 +167,18 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateLeftScrollView(bool _1)
+	private void UpdateLeftScrollView(bool p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		int num = projectUPlayerContext.GamePlayer._0024tcD().Count();
+		int num = projectUPlayerContext.GamePlayer._0024vdD().Count();
 		m_planScrollView.totalCount = num;
-		if (_1)
+		if (p1)
 		{
-			int num2 = Mathf.Clamp(m_curSelectPlanIdx - 4, 0, (num - 4 > 0) ? (num - 4) : 0);
-			m_planScrollView.RefillCells(num2);
+			int p2 = Mathf.Clamp(m_curSelectPlanIdx - 4, 0, (num - 4 > 0) ? (num - 4) : 0);
+			m_planScrollView.RefillCells(p2);
 			m_planScrollView.normalizedPosition = Vector2.one;
 		}
 		else
@@ -189,50 +189,50 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 			float height2 = m_planScrollView.GetComponent<RectTransform>().rect.height;
 			if (m_planScrollView.content.rect.height > height2)
 			{
-				int num3 = m_planScrollView.StartItemIndex;
+				int num2 = m_planScrollView.StartItemIndex;
 				for (int i = 0; i < m_planScrollView.content.childCount; i++)
 				{
 					RectTransform component = m_planScrollView.content.GetChild(i).GetComponent<RectTransform>();
-					float num4 = component.anchoredPosition.y + m_planScrollView.content.anchoredPosition.y;
-					if (num4 > 0f && num4 < height)
+					float num3 = component.anchoredPosition.y + m_planScrollView.content.anchoredPosition.y;
+					if (num3 > 0f && num3 < height)
 					{
-						num3 = component.GetComponent<ScrollItemBaseUIController>().ItemIndex;
+						num2 = component.GetComponent<ScrollItemBaseUIController>().ItemIndex;
 						break;
 					}
 				}
-				int num5 = Mathf.FloorToInt(height2 / height);
-				int num6 = num3 + num5;
-				if (m_curSelectPlanIdx < num3)
+				int num4 = Mathf.FloorToInt(height2 / height);
+				int num5 = num2 + num4;
+				if (m_curSelectPlanIdx < num2)
 				{
 					value = m_curSelectPlanIdx;
 					normalizedPosition = Vector2.one;
 				}
-				if (m_curSelectPlanIdx >= num6)
+				if (m_curSelectPlanIdx >= num5)
 				{
-					value = m_curSelectPlanIdx - num5;
+					value = m_curSelectPlanIdx - num4;
 					normalizedPosition = Vector2.zero;
 				}
 			}
 			value = Mathf.Clamp(value, 0, (num > 0) ? (num - 1) : 0);
-			m_planScrollView.RefillCells(value, _1: false);
+			m_planScrollView.RefillCells(value, p2: false);
 			m_planScrollView.normalizedPosition = normalizedPosition;
 		}
 		m_noneGroup.SetActiveSafely(num <= 0);
 	}
 
-	private void ChangePanelByView(ENSoulFilterPlanManageUITaskView _1)
+	private void ChangePanelByView(ENSoulFilterPlanManageUITaskView p1)
 	{
 		ENSoulFilterPlanManageUITaskView view = m_view;
-		m_view = _1;
+		m_view = p1;
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		int num = projectUPlayerContext.GamePlayer._0024tcD().Count();
-		m_redLeftBtnCtrl.SetToUIStateExtra((_1 == ENSoulFilterPlanManageUITaskView.plans) ? "Delete" : "Cancel");
-		m_rightBtnCtrl.SetToUIStateExtra((_1 == ENSoulFilterPlanManageUITaskView.plans) ? "Edit" : "Save");
+		int num = projectUPlayerContext.GamePlayer._0024vdD().Count();
+		m_redLeftBtnCtrl.SetToUIStateExtra((p1 == ENSoulFilterPlanManageUITaskView.plans) ? "Delete" : "Cancel");
+		m_rightBtnCtrl.SetToUIStateExtra((p1 == ENSoulFilterPlanManageUITaskView.plans) ? "Edit" : "Save");
 		int num2 = m_curSelectPlanIdx;
-		if (_1 == ENSoulFilterPlanManageUITaskView.plans)
+		if (p1 == ENSoulFilterPlanManageUITaskView.plans)
 		{
 			if (view == ENSoulFilterPlanManageUITaskView.createPlan)
 			{
@@ -251,29 +251,29 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 				num2 = num - 1;
 			}
 		}
-		if (_1 == ENSoulFilterPlanManageUITaskView.createPlan || _1 == ENSoulFilterPlanManageUITaskView.savePlan)
+		if (p1 == ENSoulFilterPlanManageUITaskView.createPlan || p1 == ENSoulFilterPlanManageUITaskView.savePlan)
 		{
 			num2 = -1;
 		}
-		if ((_1 == ENSoulFilterPlanManageUITaskView.createPlan || _1 == ENSoulFilterPlanManageUITaskView.savePlan) && view != _1)
+		if ((p1 == ENSoulFilterPlanManageUITaskView.createPlan || p1 == ENSoulFilterPlanManageUITaskView.savePlan) && view != p1)
 		{
 			m_planName.text = ((SoulFilterPlanInfo)null).GetNameEx();
 		}
 		UpdateData(num2);
-		string text = "plans";
-		if (_1 == ENSoulFilterPlanManageUITaskView.createPlan)
+		string p2 = "plans";
+		if (p1 == ENSoulFilterPlanManageUITaskView.createPlan)
 		{
-			text = "createPlan";
+			p2 = "createPlan";
 		}
-		if (_1 == ENSoulFilterPlanManageUITaskView.modifyPlan)
+		if (p1 == ENSoulFilterPlanManageUITaskView.modifyPlan)
 		{
-			text = "modifyPlan";
+			p2 = "modifyPlan";
 		}
-		if (_1 == ENSoulFilterPlanManageUITaskView.savePlan)
+		if (p1 == ENSoulFilterPlanManageUITaskView.savePlan)
 		{
-			text = "savePlan";
+			p2 = "savePlan";
 		}
-		m_panelStateCtrl.SetToUIStateExtra(text);
+		m_panelStateCtrl.SetToUIStateExtra(p2);
 		if (m_redLeftBtn.IsActive())
 		{
 			m_redLeftBtn.SetActiveSafely(num > 0);
@@ -290,46 +290,46 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 		UpdateRightFilterData();
 	}
 
-	private void UpdateLeftSimpleItemState(int _1)
+	private void UpdateLeftSimpleItemState(int p1)
 	{
-		UpdatePlanSimpleItemSelectState(_1);
-		UpdatePlanSimpleInterable(_1);
+		UpdatePlanSimpleItemSelectState(p1);
+		UpdatePlanSimpleInterable(p1);
 	}
 
 	private void UpdateRightFilterData()
 	{
-		bool flag = m_view == ENSoulFilterPlanManageUITaskView.modifyPlan || m_view == ENSoulFilterPlanManageUITaskView.createPlan;
-		m_planDataCtrl.UpdateView(m_editData, null, flag);
+		bool p = m_view == ENSoulFilterPlanManageUITaskView.modifyPlan || m_view == ENSoulFilterPlanManageUITaskView.createPlan;
+		m_planDataCtrl.UpdateView(m_editData, null, p);
 		m_planDataCtrl.SetAutoMaskInteractable(m_view != ENSoulFilterPlanManageUITaskView.plans);
 	}
 
-	private void OnPlanItemPoolObjectCreate(string _1, GameObject _1)
+	private void OnPlanItemPoolObjectCreate(string p1, GameObject p2)
 	{
-		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = GameObjectUtility.AddControllerToGameObject<SoulFilterPlanSimpleItemUIController>(_1);
+		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = GameObjectUtility.AddControllerToGameObject<SoulFilterPlanSimpleItemUIController>(p2);
 		soulFilterPlanSimpleItemUIController.Init(soulFilterPlanSimpleItemUIController);
 		soulFilterPlanSimpleItemUIController.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(soulFilterPlanSimpleItemUIController.EventOnUIItemClick, new Action<UIControllerBase>(OnPlanSimpleItemClick));
 		soulFilterPlanSimpleItemUIController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(soulFilterPlanSimpleItemUIController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnPlanSimpleItemFill));
 	}
 
-	private void OnPlanSimpleItemClick(UIControllerBase _1)
+	private void OnPlanSimpleItemClick(UIControllerBase p1)
 	{
-		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = _1 as SoulFilterPlanSimpleItemUIController;
+		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = p1 as SoulFilterPlanSimpleItemUIController;
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		SoulFilterPlanInfo soulFilterPlanInfo = projectUPlayerContext.GamePlayer._0024tcD().ElementAt(soulFilterPlanSimpleItemUIController.ItemIndex);
+		SoulFilterPlanInfo p2 = projectUPlayerContext.GamePlayer._0024vdD().ElementAt(soulFilterPlanSimpleItemUIController.ItemIndex);
 		if (m_view == ENSoulFilterPlanManageUITaskView.savePlan)
 		{
 			int idx = soulFilterPlanSimpleItemUIController.ItemIndex;
 			UpdatePlanSimpleItemSelectState(idx);
-			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulFilterPlanTip1), soulFilterPlanInfo.GetNameEx()), () =>
+			MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulFilterPlanTip1), p2.GetNameEx()), () =>
 			{
 				if (EventOnModifyPlan != null)
 				{
 					EventOnModifyPlan(m_editData, idx, m_planName.text);
 				}
-			}, null, MessageBoxType.Normal, _1: true);
+			}, null, MessageBoxType.Normal, p5: true);
 		}
 		else
 		{
@@ -338,42 +338,42 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 		}
 	}
 
-	private void OnPlanSimpleItemFill(UIControllerBase _1)
+	private void OnPlanSimpleItemFill(UIControllerBase p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024tcD();
-			SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = _1 as SoulFilterPlanSimpleItemUIController;
+			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024vdD();
+			SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = p1 as SoulFilterPlanSimpleItemUIController;
 			soulFilterPlanSimpleItemUIController.UpdateView(source.ElementAt(soulFilterPlanSimpleItemUIController.ItemIndex));
 			soulFilterPlanSimpleItemUIController.UpdateMSelectState(soulFilterPlanSimpleItemUIController.ItemIndex == m_curSelectPlanIdx);
 			soulFilterPlanSimpleItemUIController.UpdateGrayState(!GetLeftSimpleItemInterable(soulFilterPlanSimpleItemUIController.ItemIndex, m_curSelectPlanIdx));
 		}
 	}
 
-	private void UpdatePlanSimpleItemSelectState(int _1)
+	private void UpdatePlanSimpleItemSelectState(int p1)
 	{
 		int childCount = m_planScrollView.content.transform.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
 			SoulFilterPlanSimpleItemUIController component = m_planScrollView.content.GetChild(i).GetComponent<SoulFilterPlanSimpleItemUIController>();
-			component.UpdateMSelectState(component.ItemIndex == _1);
+			component.UpdateMSelectState(component.ItemIndex == p1);
 		}
 	}
 
-	private void UpdatePlanSimpleInterable(int _1)
+	private void UpdatePlanSimpleInterable(int p1)
 	{
 		int childCount = m_planScrollView.content.transform.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
 			SoulFilterPlanSimpleItemUIController component = m_planScrollView.content.GetChild(i).GetComponent<SoulFilterPlanSimpleItemUIController>();
-			bool leftSimpleItemInterable = GetLeftSimpleItemInterable(component.ItemIndex, _1);
+			bool leftSimpleItemInterable = GetLeftSimpleItemInterable(component.ItemIndex, p1);
 			component.UpdateGrayState(!leftSimpleItemInterable);
 		}
 	}
 
-	private bool GetLeftSimpleItemInterable(int _1, int _1)
+	private bool GetLeftSimpleItemInterable(int p1, int p2)
 	{
-		if (_1 == _1)
+		if (p1 == p2)
 		{
 			return m_view != ENSoulFilterPlanManageUITaskView.createPlan;
 		}
@@ -433,10 +433,10 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 			{
 				return;
 			}
-			SoulFilterPlanInfo soulFilterPlanInfo = projectUPlayerContext.GamePlayer._0024tcD().ElementAt(m_curSelectPlanIdx);
+			SoulFilterPlanInfo p = projectUPlayerContext.GamePlayer._0024vdD().ElementAt(m_curSelectPlanIdx);
 			if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.SoulFilterPlanDel))
 			{
-				MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulFilterPlanTip4), soulFilterPlanInfo.GetNameEx()), () =>
+				MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulFilterPlanTip4), p.GetNameEx()), () =>
 				{
 					if (EventOnDeletePlan != null)
 					{
@@ -445,7 +445,7 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 				}, null, (bool flag) =>
 				{
 					MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.SoulFilterPlanDel, !flag);
-				}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
+				}, ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerNotHint));
 			}
 			else if (EventOnDeletePlan != null)
 			{
@@ -473,33 +473,33 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 	{
 		if (null == m_renameCtrl)
 		{
-			GameObject gameObject = GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroPrefab_ABS/SoulStoneNameUIPrefab.prefab"), transform);
-			m_renameCtrl = GameObjectUtility.AddControllerToGameObject<SoulFilterPlanRenameUIController>(gameObject);
+			GameObject p = GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroPrefab_ABS/SoulStoneNameUIPrefab.prefab"), transform);
+			m_renameCtrl = GameObjectUtility.AddControllerToGameObject<SoulFilterPlanRenameUIController>(p);
 			m_renameCtrl.EventOnConfirm += OnRenameConfirm;
 		}
-		m_renameCtrl.ShowOrCloseEffect(_1: true);
+		m_renameCtrl.ShowOrCloseEffect(p1: true);
 		m_renameCtrl.UpdatePanelInfo(m_planName.text);
 	}
 
-	private void OnRenameConfirm(string _1)
+	private void OnRenameConfirm(string p1)
 	{
-		SetEditPlanName(_1);
+		SetEditPlanName(p1);
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } && m_view == ENSoulFilterPlanManageUITaskView.modifyPlan && EventOnRenamePlan != null)
 		{
-			EventOnRenamePlan(_1, m_curSelectPlanIdx);
+			EventOnRenamePlan(p1, m_curSelectPlanIdx);
 		}
 	}
 
-	private void SetEditPlanName(string _1)
+	private void SetEditPlanName(string p1)
 	{
-		m_planName.text = _1;
+		m_planName.text = p1;
 	}
 
-	private void OnDataCtrlWatchSoulGetApproach(ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
+	private void OnDataCtrlWatchSoulGetApproach(ConfigDataSoulSuitInfo p1, List<SoulItemInfo> p2)
 	{
 		if (EventOnWatchSoulGetApproach != null)
 		{
-			EventOnWatchSoulGetApproach(_1, _1);
+			EventOnWatchSoulGetApproach(p1, p2);
 		}
 	}
 }

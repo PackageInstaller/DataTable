@@ -9,10 +9,10 @@ public class BytesScripableObject : ScriptableObject
 	[SerializeField]
 	protected byte[] m_bytes;
 
-	public virtual void SetBytes(byte[] _1)
+	public virtual void SetBytes(byte[] p1)
 	{
-		m_bytes = _1;
-		m_size = _1.Length;
+		m_bytes = p1;
+		m_size = p1.Length;
 	}
 
 	public byte[] GetBytes()

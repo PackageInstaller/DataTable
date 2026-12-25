@@ -46,15 +46,15 @@ public class StoreNPC
 
 	public Text m_txtDlgContent;
 
-	public void Create(Transform _1, StoreId _1 = StoreId.StoreId_None)
+	public void Create(Transform p1, StoreId p2 = StoreId.StoreId_None)
 	{
-		GameObject asset = AssetUtility.GetAsset<GameObject>(GetNpcSpinePath(_1));
+		GameObject asset = AssetUtility.GetAsset<GameObject>(GetNpcSpinePath(p2));
 		if (asset != null)
 		{
 			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset);
 			if (gameObject != null)
 			{
-				gameObject.SetParent(_1.gameObject);
+				gameObject.SetParent(p1.gameObject);
 				gameObject.transform.localPosition = Vector3.zero;
 				gameObject.transform.localScale = Vector3.one;
 			}
@@ -84,7 +84,7 @@ public class StoreNPC
 			m_fVoiceAutoRefreshTime -= Time.deltaTime;
 			if (m_fVoiceAutoRefreshTime < 0f)
 			{
-				PlayVoice(_1: true);
+				PlayVoice(p1: true);
 			}
 		}
 	}
@@ -96,16 +96,16 @@ public class StoreNPC
 		m_bEnterVoicePlayed = false;
 	}
 
-	public void UpdateNPCPerformatceInfo(IStore _1, bool _1 = true)
+	public void UpdateNPCPerformatceInfo(IStore p1, bool p2 = true)
 	{
 		m_characterPerformanceInfoList.Clear();
 		foreach (KeyValuePair<int, ConfigDataStoreCatDialogs> allConfigDataStoreCatDialog in ConfigDataLoader.Instance.GetAllConfigDataStoreCatDialogs())
 		{
-			if (allConfigDataStoreCatDialog.Value.Recm == 9 && ((m_isUseBlackCatNpc && _1.GetStoreID() == StoreId.StoreId_None) || (!m_isUseBlackCatNpc && _1.GetStoreID() == allConfigDataStoreCatDialog.Value.StoreID)))
+			if (allConfigDataStoreCatDialog.Value.Recm == 9 && ((m_isUseBlackCatNpc && p1.GetStoreID() == StoreId.StoreId_None) || (!m_isUseBlackCatNpc && p1.GetStoreID() == allConfigDataStoreCatDialog.Value.StoreID)))
 			{
 				m_characterPerformanceSp = ConfigDataLoader.Instance.GetConfigDataCharacterPerformanceInfo(allConfigDataStoreCatDialog.Value.PerformanceID);
 			}
-			else if (allConfigDataStoreCatDialog.Value.StoreID == _1.GetStoreID())
+			else if (allConfigDataStoreCatDialog.Value.StoreID == p1.GetStoreID())
 			{
 				ConfigDataCharacterPerformanceInfo configDataCharacterPerformanceInfo = ConfigDataLoader.Instance.GetConfigDataCharacterPerformanceInfo(allConfigDataStoreCatDialog.Value.PerformanceID);
 				if (configDataCharacterPerformanceInfo == null)
@@ -114,13 +114,13 @@ public class StoreNPC
 				}
 				if (allConfigDataStoreCatDialog.Value.GoodsID.Count > 0)
 				{
-					string _2 = null;
+					string p3 = null;
 					List<string> list = new List<string>();
 					for (int i = 0; i < allConfigDataStoreCatDialog.Value.GoodsID.Count; i++)
 					{
-						if (_1.HasValidGoods(allConfigDataStoreCatDialog.Value.GoodsID.get_Item(i), ref _2))
+						if (p1.HasValidGoods(allConfigDataStoreCatDialog.Value.GoodsID.get_Item(i), ref p3))
 						{
-							list.Add(_2);
+							list.Add(p3);
 						}
 					}
 					if (list.Count > 0)
@@ -161,9 +161,9 @@ public class StoreNPC
 		m_iVoiceIdx = 0;
 		if (!m_bEnterVoicePlayed)
 		{
-			if (_1)
+			if (p2)
 			{
-				PlayFirstEnterVoice(_1);
+				PlayFirstEnterVoice(p1);
 			}
 			m_bEnterVoicePlayed = true;
 		}
@@ -173,17 +173,17 @@ public class StoreNPC
 	{
 		if (!(m_fVoiceCDTime >= 0f))
 		{
-			PlayVoice(_1: false);
+			PlayVoice(p1: false);
 		}
 	}
 
-	public void PlayFirstEnterVoice(IStore _1)
+	public void PlayFirstEnterVoice(IStore p1)
 	{
 		if (Singleton<GuideManager>.Instance.isGuiding)
 		{
 			return;
 		}
-		ConfigDataStoreCatDialogs firstDialogsConfig = GetFirstDialogsConfig(_1.GetStoreID());
+		ConfigDataStoreCatDialogs firstDialogsConfig = GetFirstDialogsConfig(p1.GetStoreID());
 		if (firstDialogsConfig == null)
 		{
 			return;
@@ -204,7 +204,7 @@ public class StoreNPC
 			});
 		}
 		m_uiStateDlg.SetToUIStateExtra("Show");
-		m_txtDlgContent.text = ConfigDataUtils._0024MGb(configDataCharacterPerformanceInfo.WordStrKey);
+		m_txtDlgContent.text = ConfigDataUtils._0024Shb(configDataCharacterPerformanceInfo.WordStrKey);
 	}
 
 	public void PlaySpVoice()
@@ -225,10 +225,10 @@ public class StoreNPC
 			});
 		}
 		m_uiStateDlg.SetToUIStateExtra("Show");
-		m_txtDlgContent.text = ConfigDataUtils._0024MGb(m_characterPerformanceSp.WordStrKey);
+		m_txtDlgContent.text = ConfigDataUtils._0024Shb(m_characterPerformanceSp.WordStrKey);
 	}
 
-	public void PlayVoice(bool _1)
+	public void PlayVoice(bool p1)
 	{
 		if (m_characterPerformanceInfoList.Count == 0 || Singleton<GuideManager>.Instance.isGuiding)
 		{
@@ -237,7 +237,7 @@ public class StoreNPC
 		int num = m_iVoiceIdx % m_characterPerformanceInfoList.Count;
 		m_fVoiceCDTime = 3f;
 		AudioPlayUtility.StopAudio(BlackJack.BJFramework.Runtime.AudioType.NpcSpeech);
-		if (!_1)
+		if (!p1)
 		{
 			string voice = m_characterPerformanceInfoList.get_Item(num).Cfg.Voice;
 			if (!string.IsNullOrEmpty(voice))
@@ -252,18 +252,18 @@ public class StoreNPC
 		m_uiStateDlg.SetToUIStateExtra("Show");
 		if (m_characterPerformanceInfoList.get_Item(num).FmtParam != null && m_characterPerformanceInfoList.get_Item(num).FmtParam.Count > 0)
 		{
-			m_txtDlgContent.text = string.Format(ConfigDataUtils._0024MGb(m_characterPerformanceInfoList.get_Item(num).Cfg.WordStrKey), m_characterPerformanceInfoList.get_Item(num).FmtParam.get_Item(Time.frameCount % m_characterPerformanceInfoList.get_Item(num).FmtParam.Count));
+			m_txtDlgContent.text = string.Format(ConfigDataUtils._0024Shb(m_characterPerformanceInfoList.get_Item(num).Cfg.WordStrKey), m_characterPerformanceInfoList.get_Item(num).FmtParam.get_Item(Time.frameCount % m_characterPerformanceInfoList.get_Item(num).FmtParam.Count));
 		}
 		else
 		{
-			m_txtDlgContent.text = ConfigDataUtils._0024MGb(m_characterPerformanceInfoList.get_Item(num).Cfg.WordStrKey);
+			m_txtDlgContent.text = ConfigDataUtils._0024Shb(m_characterPerformanceInfoList.get_Item(num).Cfg.WordStrKey);
 		}
 		m_iVoiceIdx = num + 1;
 	}
 
-	private ConfigDataStoreCatDialogs GetFirstDialogsConfig(StoreId _1)
+	private ConfigDataStoreCatDialogs GetFirstDialogsConfig(StoreId p1)
 	{
-		int num = ConfigDataLoader.Instance.GetConfigDataStoreInfo((int)_1)?.EnterDialogId ?? 0;
+		int num = ConfigDataLoader.Instance.GetConfigDataStoreInfo((int)p1)?.EnterDialogId ?? 0;
 		if (num <= 0)
 		{
 			num = ConfigDataLoader.Instance.GetConfigDataStoreCatConsts(3).Value;
@@ -271,9 +271,9 @@ public class StoreNPC
 		return ConfigDataLoader.Instance.GetConfigDataStoreCatDialogs(num);
 	}
 
-	private string GetNpcSpinePath(StoreId _1)
+	private string GetNpcSpinePath(StoreId p1)
 	{
-		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo((int)_1);
+		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo((int)p1);
 		string text = ((configDataStoreInfo == null) ? string.Empty : configDataStoreInfo.NpcPath);
 		if (string.IsNullOrEmpty(text))
 		{

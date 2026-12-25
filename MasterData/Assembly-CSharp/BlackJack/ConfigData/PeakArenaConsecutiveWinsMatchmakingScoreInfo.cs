@@ -24,7 +24,7 @@ public sealed class PeakArenaConsecutiveWinsMatchmakingScoreInfo : IMessage<Peak
 	public static MessageParser<PeakArenaConsecutiveWinsMatchmakingScoreInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(163);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(166);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class PeakArenaConsecutiveWinsMatchmakingScoreInfo : IMessage<Peak
 	}
 
 	[DebuggerNonUserCode]
-	public PeakArenaConsecutiveWinsMatchmakingScoreInfo(PeakArenaConsecutiveWinsMatchmakingScoreInfo _1)
+	public PeakArenaConsecutiveWinsMatchmakingScoreInfo(PeakArenaConsecutiveWinsMatchmakingScoreInfo p1)
 		: this()
 	{
-		Count_ = _1.Count_;
-		ScoreAdjust_ = _1.ScoreAdjust_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Count_ = p1.Count_;
+		ScoreAdjust_ = p1.ScoreAdjust_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class PeakArenaConsecutiveWinsMatchmakingScoreInfo : IMessage<Peak
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PeakArenaConsecutiveWinsMatchmakingScoreInfo);
+		return Equals(p1 as PeakArenaConsecutiveWinsMatchmakingScoreInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PeakArenaConsecutiveWinsMatchmakingScoreInfo _1)
+	public bool Equals(PeakArenaConsecutiveWinsMatchmakingScoreInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Count != _1.Count)
+		if (Count != p1.Count)
 		{
 			return false;
 		}
-		if (ScoreAdjust != _1.ScoreAdjust)
+		if (ScoreAdjust != p1.ScoreAdjust)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class PeakArenaConsecutiveWinsMatchmakingScoreInfo : IMessage<Peak
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Count != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Count);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Count);
 		}
 		if (ScoreAdjust != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ScoreAdjust);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ScoreAdjust);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class PeakArenaConsecutiveWinsMatchmakingScoreInfo : IMessage<Peak
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PeakArenaConsecutiveWinsMatchmakingScoreInfo _1)
+	public void MergeFrom(PeakArenaConsecutiveWinsMatchmakingScoreInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Count != 0)
+			if (p1.Count != 0)
 			{
-				Count = _1.Count;
+				Count = p1.Count;
 			}
-			if (_1.ScoreAdjust != 0)
+			if (p1.ScoreAdjust != 0)
 			{
-				ScoreAdjust = _1.ScoreAdjust;
+				ScoreAdjust = p1.ScoreAdjust;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Count = _1.ReadInt32();
+				Count = p1.ReadInt32();
 				break;
 			case 16u:
-				ScoreAdjust = _1.ReadInt32();
+				ScoreAdjust = p1.ReadInt32();
 				break;
 			}
 		}

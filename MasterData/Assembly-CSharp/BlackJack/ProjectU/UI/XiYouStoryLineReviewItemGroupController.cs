@@ -35,24 +35,24 @@ public class XiYouStoryLineReviewItemGroupController : UIControllerBase
 		m_unfoldBtn.AddClickListener(OnUnfoldBtnClick);
 	}
 
-	public void FillInfo(int _1, bool _1)
+	public void FillInfo(int p1, bool p2)
 	{
-		m_isAnySectionCompleted = _1;
-		m_currUnfold = _1;
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
+		m_isAnySectionCompleted = p2;
+		m_currUnfold = p2;
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p1);
 		m_chapterText.text = configDataUnrealSeaInfo.Name;
 		m_titleText.SetTextSafely(configDataUnrealSeaInfo.Scenario);
-		m_unlockState.SetToUIStateExtra(_1 ? "Normal" : "Locking", true);
-		if (_1)
+		m_unlockState.SetToUIStateExtra(p2 ? "Normal" : "Locking", p2: true);
+		if (p2)
 		{
 			m_arrowBtnState.SetToUIStateExtra(m_currUnfold ? "Normal" : "Shou");
 		}
 	}
 
-	public void SwitchUnfoldState(bool _1)
+	public void SwitchUnfoldState(bool p1)
 	{
-		m_currUnfold = _1;
-		m_arrowBtnState.SetToUIStateExtra(_1 ? "Normal" : "Shou");
+		m_currUnfold = p1;
+		m_arrowBtnState.SetToUIStateExtra(p1 ? "Normal" : "Shou");
 	}
 
 	private void OnUnfoldBtnClick()

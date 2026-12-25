@@ -14,9 +14,9 @@ public class ArenaKnockoutBuyTicketNetTask : NetWorkTaskBase
 		m_playerContext.EventOnPeakArenaBuyTicketAck -= OnBuyTicketAck;
 	}
 
-	private void OnBuyTicketAck(int _1)
+	private void OnBuyTicketAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

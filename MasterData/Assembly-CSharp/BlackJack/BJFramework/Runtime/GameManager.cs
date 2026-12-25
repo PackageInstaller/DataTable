@@ -119,20 +119,20 @@ public abstract class GameManager : ITickable
 		return (T)m_instance;
 	}
 
-	private Assembly OnAssemblyResolve(object _1, ResolveEventArgs _1)
+	private Assembly OnAssemblyResolve(object p1, ResolveEventArgs p2)
 	{
-		Debug.LogWarning($"{_1} {_1.Name}");
+		Debug.LogWarning($"{p1} {p2.Name}");
 		return null;
 	}
 
-	private void OnAssemblyLoad(object _1, AssemblyLoadEventArgs _1)
+	private void OnAssemblyLoad(object p1, AssemblyLoadEventArgs p2)
 	{
-		Debug.LogWarning($"{_1} {_1.LoadedAssembly}");
+		Debug.LogWarning($"{p1} {p2.LoadedAssembly}");
 	}
 
-	private void OnUnhandledException(object _1, UnhandledExceptionEventArgs _1)
+	private void OnUnhandledException(object p1, UnhandledExceptionEventArgs p2)
 	{
-		Debug.LogError($"OnUnhandledException  {_1} {_1}");
+		Debug.LogError($"OnUnhandledException  {p1} {p2}");
 	}
 
 	public virtual bool Initlize()
@@ -164,7 +164,7 @@ public abstract class GameManager : ITickable
 		Screen.sleepTimeout = -1;
 		Debug.m_mainThread = Thread.CurrentThread;
 		m_logManager = LogManager.CreateLogManager();
-		if (!m_logManager.Initlize(!m_gameClientSetting.DisableUnityEngineLog, _1: true, GetFileLogPath(), "Log"))
+		if (!m_logManager.Initlize(!m_gameClientSetting.DisableUnityEngineLog, p2: true, GetFileLogPath(), "Log"))
 		{
 			UnityEngine.Debug.LogError("GameManager.Initlize fail for m_logManager.Initlize");
 			return false;
@@ -210,9 +210,9 @@ public abstract class GameManager : ITickable
 		}
 		m_classLoader = ClassLoader.CreateClassLoader();
 		Assembly[] assemblies = AppDomain.CurrentDomain.GetAssemblies();
-		foreach (Assembly assembly in assemblies)
+		foreach (Assembly p in assemblies)
 		{
-			m_classLoader.AddAssembly(assembly);
+			m_classLoader.AddAssembly(p);
 		}
 		foreach (string dynamicAssembly in m_gameClientSetting.DynamicAssemblySetting.DynamicAssemblyList)
 		{
@@ -251,17 +251,17 @@ public abstract class GameManager : ITickable
 		m_instance = null;
 	}
 
-	public void OnApplicationFocus(bool _1)
+	public void OnApplicationFocus(bool p1)
 	{
-		if (!_1 && m_logManager != null && m_logManager.FileLogger != null)
+		if (!p1 && m_logManager != null && m_logManager.FileLogger != null)
 		{
 			m_logManager.FileLogger.FlushLogToStream();
 		}
 	}
 
-	protected virtual bool InitlizeGameSetting(string _1 = null)
+	protected virtual bool InitlizeGameSetting(string p1 = null)
 	{
-		Type systemTypeInstance = (string.IsNullOrEmpty(_1) ? typeof(GameClientSetting) : Type.GetType(_1));
+		Type systemTypeInstance = (string.IsNullOrEmpty(p1) ? typeof(GameClientSetting) : Type.GetType(p1));
 		m_gameClientSetting = Resources.Load("GameClientSetting", systemTypeInstance) as GameClientSetting;
 		if (m_gameClientSetting == null)
 		{
@@ -289,9 +289,9 @@ public abstract class GameManager : ITickable
 		return Singleton<ServerSettingManager>.Instance;
 	}
 
-	public virtual bool StartLoadConfigData(Action<bool> _1, out int _1)
+	public virtual bool StartLoadConfigData(Action<bool> p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 		if (m_state != GMState.Inited || m_resourceManager.State != ResourceManager.RMState.AssetBundleManifestLoadEnd)
 		{
 			Debug.LogError("StartLoadConfigData in wrong state");
@@ -321,33 +321,33 @@ public abstract class GameManager : ITickable
 								throw new ApplicationException("OnLoadConfigDataEnd !hasExtensionProcess but call OnEnd");
 							}
 							m_state = (flag3 ? GMState.ConfigDataLoadEnd : m_state);
-							_1(flag3);
+							p1(flag3);
 						});
 						if (!hasExtensionProcess)
 						{
 							m_state = GMState.ConfigDataLoadEnd;
-							_1(obj: true);
+							p1(obj: true);
 						}
 					}
 					else
 					{
-						_1(obj: false);
+						p1(obj: false);
 					}
 				});
 			}
 			else
 			{
-				_1(obj: false);
+				p1(obj: false);
 			}
-		}, out _1);
+		}, out p2);
 	}
 
-	protected virtual bool OnLoadConfigDataEnd(Action<bool> _1)
+	protected virtual bool OnLoadConfigDataEnd(Action<bool> p1)
 	{
 		return false;
 	}
 
-	protected virtual bool InitStringTableManager(Action<bool> _1)
+	protected virtual bool InitStringTableManager(Action<bool> p1)
 	{
 		m_stringTableManager = m_classLoader.CreateInstance(new TypeDNName(m_gameClientSetting.ConfigDataSetting.StringTableManagerTypeDNName), m_configDataLoader) as StringTableManagerBase;
 		if (m_stringTableManager == null)
@@ -357,11 +357,11 @@ public abstract class GameManager : ITickable
 		}
 		if (m_configDataLoader.InitLoadDataCount == 0)
 		{
-			_1(obj: true);
+			p1(obj: true);
 			return true;
 		}
 		m_stringTableManager.InitLocalization(m_gameClientSetting.StringTableSetting.LocalizationDefault);
-		_1?.Invoke(obj: true);
+		p1?.Invoke(obj: true);
 		return true;
 	}
 
@@ -370,7 +370,7 @@ public abstract class GameManager : ITickable
 		return m_configDataLoader as T;
 	}
 
-	public virtual bool StartAudioManager(Action<bool> _1)
+	public virtual bool StartAudioManager(Action<bool> p1)
 	{
 		if (m_state != GMState.ConfigDataLoadEnd || m_resourceManager.State != ResourceManager.RMState.AssetBundleManifestLoadEnd)
 		{
@@ -383,18 +383,18 @@ public abstract class GameManager : ITickable
 			if (!flag)
 			{
 				Debug.LogError("StartAudioManager m_audioManager.Start fail");
-				_1(obj: false);
+				p1(obj: false);
 			}
 			else
 			{
 				m_state = GMState.AudioManagerLoadEnd;
-				_1(obj: true);
+				p1(obj: true);
 			}
 		}, string.Empty, m_gameClientSetting.AudioSetting.CRIFilePrefix, GetAudioManagerInitConfigData()));
 		return true;
 	}
 
-	public virtual bool InitGraphSetting(Action<bool> _1)
+	public virtual bool InitGraphSetting(Action<bool> p1)
 	{
 		m_state = GMState.InitGraphSetting;
 		m_corutineHelper.StartCorutine(StartInitGraphSetting((bool flag) =>
@@ -402,31 +402,31 @@ public abstract class GameManager : ITickable
 			if (!flag)
 			{
 				Debug.LogError("GameManager InitGraphSetting.Start fail");
-				_1(obj: false);
+				p1(obj: false);
 			}
 			else
 			{
 				m_state = GMState.InitGraphSettingEnd;
-				_1(obj: true);
+				p1(obj: true);
 			}
 		}));
 		return true;
 	}
 
-	public virtual IEnumerator StartInitGraphSetting(Action<bool> _1)
+	public virtual IEnumerator StartInitGraphSetting(Action<bool> p1)
 	{
 		yield return null;
-		_1(obj: true);
+		p1(obj: true);
 	}
 
-	public virtual bool InitlizeBeforeGameAuthLogin(string _1)
+	public virtual bool InitlizeBeforeGameAuthLogin(string p1)
 	{
 		if (m_state != GMState.InitGraphSettingEnd)
 		{
 			Debug.LogError("InitlizeBeforeGameServerLogin in wrong state");
 			return false;
 		}
-		LoginUserId = _1;
+		LoginUserId = p1;
 		if (!InitPlayerContext())
 		{
 			Debug.LogError("InitPlayerContext fail");
@@ -456,27 +456,27 @@ public abstract class GameManager : ITickable
 		return m_playerContext as T;
 	}
 
-	public T GetGameManagerParam<T>(string _1) where T : class
+	public T GetGameManagerParam<T>(string p1) where T : class
 	{
-		if (m_gameManagerParamDict.TryGetValue(_1, out var value))
+		if (m_gameManagerParamDict.TryGetValue(p1, out var value))
 		{
 			return value as T;
 		}
 		return null;
 	}
 
-	public void SetGameManagerParam(string _1, object _1)
+	public void SetGameManagerParam(string p1, object p2)
 	{
-		m_gameManagerParamDict.set_Item(_1, _1);
+		m_gameManagerParamDict.set_Item(p1, p2);
 	}
 
-	public virtual void Return2Login(bool _1)
+	public virtual void Return2Login(bool p1)
 	{
 		m_uiManager.ReturnToLoginUI();
-		Clear4Return2Login(_1);
+		Clear4Return2Login(p1);
 	}
 
-	public virtual void Clear4Return2Login(bool _1)
+	public virtual void Clear4Return2Login(bool p1)
 	{
 		Debug.Log("GameManger::Clear4Return2Login Set playerCtx = null");
 		m_playerContext = null;
@@ -571,19 +571,19 @@ public abstract class GameManager : ITickable
 		}
 	}
 
-	public virtual IEnumerator UploadClientLogFile(Action<bool> _1, string _1 = "")
+	public virtual IEnumerator UploadClientLogFile(Action<bool> p1, string p2 = "")
 	{
 		if (m_gameClientSetting == null)
 		{
 			Debug.LogError("UploadClientLogFile::m_gameClientSetting == null");
-			_1?.Invoke(obj: false);
+			p1?.Invoke(obj: false);
 			yield break;
 		}
 		string uploadUrl = GetClientLogUploadUrl();
 		if (string.IsNullOrEmpty(uploadUrl))
 		{
 			Debug.LogError("UploadClientLogFile::uploadUrl == NullOrEmpty");
-			_1?.Invoke(obj: false);
+			p1?.Invoke(obj: false);
 			yield break;
 		}
 		DateTime currTime = DateTime.Now;
@@ -593,7 +593,7 @@ public abstract class GameManager : ITickable
 			dateTime = currTime.AddHours(0f - m_gameClientSetting.UpLoadSetting.LimintHours);
 		}
 		string logPath = GetFileLogPath();
-		Debug.Log(string.Format("上传日志: 日志路径-{0}，上传路径-{1}，上传时间段-{2}小时内,\n 额外上传描述-{3}", logPath, uploadUrl, (m_gameClientSetting.UpLoadSetting.LimintHours == 0f) ? "所有" : m_gameClientSetting.UpLoadSetting.LimintHours.ToString(), string.IsNullOrEmpty(_1) ? "无" : _1));
+		Debug.Log(string.Format("上传日志: 日志路径-{0}，上传路径-{1}，上传时间段-{2}小时内,\n 额外上传描述-{3}", logPath, uploadUrl, (m_gameClientSetting.UpLoadSetting.LimintHours == 0f) ? "所有" : m_gameClientSetting.UpLoadSetting.LimintHours.ToString(), string.IsNullOrEmpty(p2) ? "无" : p2));
 		string tempFilePath = Path.Combine(logPath, "temp");
 		if (File.Exists(tempFilePath))
 		{
@@ -631,11 +631,11 @@ public abstract class GameManager : ITickable
 				}
 			}
 		}
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p2))
 		{
 			string text = string.Format("BugDesc{0}.txt", currTime.ToString("yyyy_MMdd_HHmm_ss"));
 			string bugDescFilePath = Path.Combine(logPath, text);
-			File.WriteAllText(bugDescFilePath, _1);
+			File.WriteAllText(bugDescFilePath, p2);
 			bool result2;
 			yield return HttpUtil.UploadFileToHttp(bugDescFilePath, uploadUrl, GetUploadFileServerSaveName(text), (bool flag) =>
 			{
@@ -643,16 +643,16 @@ public abstract class GameManager : ITickable
 			});
 			File.Delete(bugDescFilePath);
 		}
-		_1?.Invoke(obj: true);
+		p1?.Invoke(obj: true);
 	}
 
-	protected virtual int FileInfoComparer(FileInfo _1, FileInfo _1)
+	protected virtual int FileInfoComparer(FileInfo p1, FileInfo p2)
 	{
-		if (_1.FullName == _1.FullName)
+		if (p1.FullName == p2.FullName)
 		{
 			return 0;
 		}
-		if (!(_1.LastWriteTime > _1.LastWriteTime))
+		if (!(p1.LastWriteTime > p2.LastWriteTime))
 		{
 			return 1;
 		}
@@ -670,7 +670,7 @@ public abstract class GameManager : ITickable
 		return $"{arg}/Log/";
 	}
 
-	protected virtual string GetUploadFileServerSaveName(string _1, bool _1 = false)
+	protected virtual string GetUploadFileServerSaveName(string p1, bool p2 = false)
 	{
 		throw new NotImplementedException();
 	}
@@ -680,14 +680,14 @@ public abstract class GameManager : ITickable
 		return null;
 	}
 
-	public void StartCorutine(Func<IEnumerator> _1)
+	public void StartCorutine(Func<IEnumerator> p1)
 	{
-		m_corutineHelper.StartCorutine(_1);
+		m_corutineHelper.StartCorutine(p1);
 	}
 
-	public void StartCorutine(IEnumerator _1)
+	public void StartCorutine(IEnumerator p1)
 	{
-		m_corutineHelper.StartCorutine(_1);
+		m_corutineHelper.StartCorutine(p1);
 	}
 
 	public bool IsMemoryRich()
@@ -716,15 +716,15 @@ public abstract class GameManager : ITickable
 		PlayerPrefs.Save();
 	}
 
-	public void SetLocalization(string _1, Action<bool> _1)
+	public void SetLocalization(string p1, Action<bool> p2)
 	{
-		m_currLocalization = _1;
+		m_currLocalization = p1;
 		PlayerPrefs.SetString("Localization", m_currLocalization);
 		PlayerPrefs.Save();
-		m_resourceManager.SetLocalization(_1, () =>
+		m_resourceManager.SetLocalization(p1, () =>
 		{
-			m_stringTableManager.SetLocalization(_1);
-			Return2Login(_1: false);
+			m_stringTableManager.SetLocalization(p1);
+			Return2Login(p1: false);
 		});
 	}
 
@@ -766,12 +766,12 @@ public abstract class GameManager : ITickable
 		return 0;
 	}
 
-	public static void LogDeviceMemory(string _1)
+	public static void LogDeviceMemory(string p1)
 	{
 		if (m_logEnable)
 		{
 			int deviceLimitMemory = GetDeviceLimitMemory();
-			Debug.Log($"[memory monitor]{_1} memory={deviceLimitMemory}, preMemory={m_deviceMemory}, diff={deviceLimitMemory - m_deviceMemory}");
+			Debug.Log($"[memory monitor]{p1} memory={deviceLimitMemory}, preMemory={m_deviceMemory}, diff={deviceLimitMemory - m_deviceMemory}");
 			m_deviceMemory = deviceLimitMemory;
 		}
 	}

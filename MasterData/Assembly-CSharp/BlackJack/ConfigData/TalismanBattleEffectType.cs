@@ -29,5 +29,7 @@ public enum TalismanBattleEffectType
 	[OriginalName("TalismanBattleEffectType_NextTurnInitAddDamageRate")]
 	TalismanBattleEffectType_NextTurnInitAddDamageRate,
 	[OriginalName("TalismanBattleEffectType_MaxDamageRate")]
-	TalismanBattleEffectType_MaxDamageRate
+	TalismanBattleEffectType_MaxDamageRate,
+	[OriginalName("TalismanBattleEffectType_NextGenderAddDamageRate")]
+	TalismanBattleEffectType_NextGenderAddDamageRate
 }

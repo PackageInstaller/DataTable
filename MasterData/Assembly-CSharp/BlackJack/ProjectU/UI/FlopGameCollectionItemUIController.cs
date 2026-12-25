@@ -148,38 +148,38 @@ public class FlopGameCollectionItemUIController : UIControllerBase
 		m_itemData = null;
 	}
 
-	public void RefreshForTitle(FlopGameCollectionSeriesData _1)
+	public void RefreshForTitle(FlopGameCollectionSeriesData p1)
 	{
 		isTitle = true;
-		m_seriesData = _1;
-		FlopGameRewardState flopGameRewardState = _1?.rewardState ?? FlopGameRewardState.CanNotGet;
-		m_rootStateCtrl.SetToUIStateExtra("TitleGroup", true, false);
-		m_redPointObj.SetActiveSafely(_1: false);
+		m_seriesData = p1;
+		FlopGameRewardState flopGameRewardState = p1?.rewardState ?? FlopGameRewardState.CanNotGet;
+		m_rootStateCtrl.SetToUIStateExtra("TitleGroup", p2: true, p3: false);
+		m_redPointObj.SetActiveSafely(p2: false);
 		switch (flopGameRewardState)
 		{
 		case FlopGameRewardState.CanGet:
-			m_boxStateCtrl.SetToUIStateExtra("CanOpen", true, false);
+			m_boxStateCtrl.SetToUIStateExtra("CanOpen", p2: true, p3: false);
 			break;
 		case FlopGameRewardState.HasGot:
-			m_boxStateCtrl.SetToUIStateExtra("Open", true, false);
+			m_boxStateCtrl.SetToUIStateExtra("Open", p2: true, p3: false);
 			break;
 		default:
-			m_boxStateCtrl.SetToUIStateExtra("Normal", true, false);
+			m_boxStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
 			break;
 		}
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_titleTxt.text = _1.seriesName;
-			transform.name = _1.id.ToString();
+			m_titleTxt.text = p1.seriesName;
+			transform.name = p1.id.ToString();
 			int num = 0;
-			for (int i = 0; i < _1.items.Count; i++)
+			for (int i = 0; i < p1.items.Count; i++)
 			{
-				if (_1.items.get_Item(i).isCollected)
+				if (p1.items.get_Item(i).isCollected)
 				{
 					num++;
 				}
 			}
-			m_numTxt.text = string.Format(s_titleNumFormat, num, _1.items.Count);
+			m_numTxt.text = string.Format(s_titleNumFormat, num, p1.items.Count);
 		}
 		else
 		{
@@ -188,26 +188,26 @@ public class FlopGameCollectionItemUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshForItem(FlopGameCollectionItemData _1)
+	public void RefreshForItem(FlopGameCollectionItemData p1)
 	{
 		isTitle = false;
-		m_itemData = _1;
-		FlopGameRewardState flopGameRewardState = _1?.rewardState ?? FlopGameRewardState.CanNotGet;
+		m_itemData = p1;
+		FlopGameRewardState flopGameRewardState = p1?.rewardState ?? FlopGameRewardState.CanNotGet;
 		m_redPointObj.SetActiveSafely(flopGameRewardState == FlopGameRewardState.CanGet);
-		if (_1 != null)
+		if (p1 != null)
 		{
-			transform.name = _1.id.ToString();
-			m_itemImg.sprite = AssetUtility.GetSprite(_1.iconRes);
-			m_rootStateCtrl.SetToUIStateExtra(_1.isCollected ? "Normal" : "Unknown", true, false);
+			transform.name = p1.id.ToString();
+			m_itemImg.sprite = AssetUtility.GetSprite(p1.iconRes);
+			m_rootStateCtrl.SetToUIStateExtra(p1.isCollected ? "Normal" : "Unknown", p2: true, p3: false);
 		}
 		else
 		{
 			m_itemImg.sprite = null;
-			m_rootStateCtrl.SetToUIStateExtra("Unknown", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("Unknown", p2: true, p3: false);
 		}
 	}
 
-	private void OnItemBtnClick(UIControllerBase _1)
+	private void OnItemBtnClick(UIControllerBase p1)
 	{
 		if (!isTitle && EventOnItemClick != null)
 		{
@@ -215,7 +215,7 @@ public class FlopGameCollectionItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnRewardBtnClick(UIControllerBase _1)
+	private void OnRewardBtnClick(UIControllerBase p1)
 	{
 		if (EventOnItemClick != null)
 		{

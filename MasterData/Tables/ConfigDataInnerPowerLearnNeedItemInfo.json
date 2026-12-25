@@ -77958,5 +77958,813 @@
         "Count": 10
       }
     ]
+  },
+  {
+    "ID": 2357,
+    "CharId": 100203600,
+    "NeedCharLevel": 3,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035001,
+        "Count": 1
+      }
+    ]
+  },
+  {
+    "ID": 2358,
+    "CharId": 100203600,
+    "NeedCharLevel": 10,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035001,
+        "Count": 2
+      }
+    ]
+  },
+  {
+    "ID": 2359,
+    "CharId": 100203600,
+    "NeedCharLevel": 15,
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033001,
+        "Count": 3
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033002,
+        "Count": 1
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031001,
+        "Count": 3
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031002,
+        "Count": 1
+      }
+    ]
+  },
+  {
+    "ID": 2360,
+    "CharId": 100203600,
+    "NeedCharLevel": 20,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035001,
+        "Count": 4
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035002,
+        "Count": 2
+      }
+    ],
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033001,
+        "Count": 4
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033002,
+        "Count": 2
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031001,
+        "Count": 4
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031002,
+        "Count": 2
+      }
+    ]
+  },
+  {
+    "ID": 2361,
+    "CharId": 100203600,
+    "NeedCharLevel": 25,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035002,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035003,
+        "Count": 3
+      }
+    ]
+  },
+  {
+    "ID": 2362,
+    "CharId": 100203600,
+    "NeedCharLevel": 30,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035002,
+        "Count": 6
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035003,
+        "Count": 4
+      }
+    ],
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033002,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033003,
+        "Count": 5
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031002,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031003,
+        "Count": 5
+      }
+    ]
+  },
+  {
+    "ID": 2363,
+    "CharId": 100203600,
+    "NeedCharLevel": 35,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035003,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035004,
+        "Count": 5
+      }
+    ],
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033003,
+        "Count": 6
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033004,
+        "Count": 4
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031003,
+        "Count": 6
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031004,
+        "Count": 4
+      }
+    ]
+  },
+  {
+    "ID": 2364,
+    "CharId": 100203600,
+    "NeedCharLevel": 40,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035003,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035004,
+        "Count": 6
+      }
+    ],
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033003,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033004,
+        "Count": 6
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031003,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031004,
+        "Count": 6
+      }
+    ]
+  },
+  {
+    "ID": 2365,
+    "CharId": 100203600,
+    "NeedCharLevel": 45,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035004,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035005,
+        "Count": 6
+      }
+    ],
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033004,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033005,
+        "Count": 5
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031004,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031005,
+        "Count": 5
+      }
+    ]
+  },
+  {
+    "ID": 2366,
+    "CharId": 100203600,
+    "NeedCharLevel": 50,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035004,
+        "Count": 12
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035005,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035006,
+        "Count": 5
+      }
+    ],
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033004,
+        "Count": 12
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033005,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033006,
+        "Count": 5
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031004,
+        "Count": 12
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031005,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031006,
+        "Count": 5
+      }
+    ]
+  },
+  {
+    "ID": 2367,
+    "CharId": 100203600,
+    "NeedCharLevel": 55,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035004,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035005,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035006,
+        "Count": 10
+      }
+    ]
+  },
+  {
+    "ID": 2368,
+    "CharId": 100203600,
+    "NeedCharLevel": 60,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035005,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403035006,
+        "Count": 15
+      }
+    ],
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033004,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033005,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033006,
+        "Count": 10
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031004,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031005,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403031006,
+        "Count": 10
+      }
+    ]
+  },
+  {
+    "ID": 2369,
+    "CharId": 100203400,
+    "NeedCharLevel": 3,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032001,
+        "Count": 1
+      }
+    ]
+  },
+  {
+    "ID": 2370,
+    "CharId": 100203400,
+    "NeedCharLevel": 10,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032001,
+        "Count": 2
+      }
+    ]
+  },
+  {
+    "ID": 2371,
+    "CharId": 100203400,
+    "NeedCharLevel": 15,
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034001,
+        "Count": 3
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034002,
+        "Count": 1
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033001,
+        "Count": 3
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033002,
+        "Count": 1
+      }
+    ]
+  },
+  {
+    "ID": 2372,
+    "CharId": 100203400,
+    "NeedCharLevel": 20,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032001,
+        "Count": 4
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032002,
+        "Count": 2
+      }
+    ],
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034001,
+        "Count": 4
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034002,
+        "Count": 2
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033001,
+        "Count": 4
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033002,
+        "Count": 2
+      }
+    ]
+  },
+  {
+    "ID": 2373,
+    "CharId": 100203400,
+    "NeedCharLevel": 25,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032002,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032003,
+        "Count": 3
+      }
+    ]
+  },
+  {
+    "ID": 2374,
+    "CharId": 100203400,
+    "NeedCharLevel": 30,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032002,
+        "Count": 6
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032003,
+        "Count": 4
+      }
+    ],
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034002,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034003,
+        "Count": 5
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033002,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033003,
+        "Count": 5
+      }
+    ]
+  },
+  {
+    "ID": 2375,
+    "CharId": 100203400,
+    "NeedCharLevel": 35,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032003,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032004,
+        "Count": 5
+      }
+    ],
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034003,
+        "Count": 6
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034004,
+        "Count": 4
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033003,
+        "Count": 6
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033004,
+        "Count": 4
+      }
+    ]
+  },
+  {
+    "ID": 2376,
+    "CharId": 100203400,
+    "NeedCharLevel": 40,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032003,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032004,
+        "Count": 6
+      }
+    ],
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034003,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034004,
+        "Count": 6
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033003,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033004,
+        "Count": 6
+      }
+    ]
+  },
+  {
+    "ID": 2377,
+    "CharId": 100203400,
+    "NeedCharLevel": 45,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032004,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032005,
+        "Count": 6
+      }
+    ],
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034004,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034005,
+        "Count": 5
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033004,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033005,
+        "Count": 5
+      }
+    ]
+  },
+  {
+    "ID": 2378,
+    "CharId": 100203400,
+    "NeedCharLevel": 50,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032004,
+        "Count": 12
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032005,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032006,
+        "Count": 5
+      }
+    ],
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034004,
+        "Count": 12
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034005,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034006,
+        "Count": 5
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033004,
+        "Count": 12
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033005,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033006,
+        "Count": 5
+      }
+    ]
+  },
+  {
+    "ID": 2379,
+    "CharId": 100203400,
+    "NeedCharLevel": 55,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032004,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032005,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032006,
+        "Count": 10
+      }
+    ]
+  },
+  {
+    "ID": 2380,
+    "CharId": 100203400,
+    "NeedCharLevel": 60,
+    "MainNeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032005,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403032006,
+        "Count": 15
+      }
+    ],
+    "Support1NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034004,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034005,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403034006,
+        "Count": 10
+      }
+    ],
+    "Support2NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033004,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033005,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403033006,
+        "Count": 10
+      }
+    ]
   }
 ]

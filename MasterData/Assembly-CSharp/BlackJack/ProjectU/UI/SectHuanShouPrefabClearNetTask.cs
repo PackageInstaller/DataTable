@@ -7,9 +7,9 @@ public sealed class SectHuanShouPrefabClearNetTask : NetWorkTaskBase
 {
 	private int m_prefabIdx;
 
-	public SectHuanShouPrefabClearNetTask(int _1)
+	public SectHuanShouPrefabClearNetTask(int p1)
 	{
-		m_prefabIdx = _1;
+		m_prefabIdx = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,9 +36,9 @@ public sealed class SectHuanShouPrefabClearNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendSBSectHuanShouPrefabClearReq(m_prefabIdx);
 	}
 
-	private void OnSBSectHuanShouPrefabClearAck(int _1, int _1)
+	private void OnSBSectHuanShouPrefabClearAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

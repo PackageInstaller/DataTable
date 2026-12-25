@@ -82,7 +82,7 @@ public class BattleReportWallUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemObj.SetActiveSafely(_1: false);
+		m_itemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_itemObj);
 		GameObjectUtility.AddControllerToGameObject<BattleReportWallItemUIController>(m_itemObj);
 		m_easyObjectPool.GetPoolInfoByName("ReportItem").prefab = m_itemObj;
@@ -90,74 +90,74 @@ public class BattleReportWallUIController : UIControllerBase
 		m_easyObjectPool.CreatePools();
 		GameObjectUtility.AddControllerToGameObject<BattleReportWallDateItemUIController>(m_dateItem);
 		m_dateItemPool.Setup(m_dateItem, m_dateItemRoot);
-		m_dateItem.SetActiveSafely(_1: false);
+		m_dateItem.SetActiveSafely(p2: false);
 		m_searchCtrl = GameObjectUtility.AddControllerToGameObject<PeakArenaBattleSearchReportUIController>(m_searchParent.gameObject);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1, int _1 = 0)
+	public UIProcess GetShowOrCloseUIProcess(bool p1, int p2 = 0)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_searchCtrl.Reset();
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(List<BattleReportWallShowInfo> _1, DateTime _1, int _1, ulong _1 = 0uL)
+	public void UpdatePanel(List<BattleReportWallShowInfo> p1, DateTime p2, int p3, ulong p4 = 0uL)
 	{
-		string text = _1 switch
+		string text = p3 switch
 		{
 			2 => "DailyReport", 
 			1 => "WeeklyFeatured", 
 			_ => "SearchReport", 
 		};
-		if (_1.Count < 1)
+		if (p1.Count < 1)
 		{
 			text += "None";
 		}
 		m_tabStateController.SetToUIStateExtra(text);
 		DateTime currServerTime = PlayerContext.GetCurrServerTime();
-		int num = PeakArenaHelper._0024BJb(currServerTime);
-		num = ((num > 0) ? num : PeakArenaHelper._0024CJb(currServerTime));
+		int num = PeakArenaHelper._0024Hkb(currServerTime);
+		num = ((num > 0) ? num : PeakArenaHelper._0024Ikb(currServerTime));
 		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(num);
 		int num2 = ((configDataPeakArenaSeasonInfo != null && configDataPeakArenaSeasonInfo.PlayOffSeasonNum > 0) ? configDataPeakArenaSeasonInfo.PlayOffSeasonNum : num);
 		m_seasonText.text = num2.ToString();
-		m_weeklyReportUpdateTimeText.text = _1.ToString(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), "MM", "dd"));
-		m_reportList = _1;
+		m_weeklyReportUpdateTimeText.text = p2.ToString(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), "MM", "dd"));
+		m_reportList = p1;
 		m_scrollRect.totalCount = m_reportList.Count;
 		m_scrollRect.RefillCells();
-		if (_1 == 3)
+		if (p3 == 3)
 		{
-			m_searchCtrl.UpdateView(PeakArenaBattleReportPlaybackSource.BattleReportWallSearch, _1);
+			m_searchCtrl.UpdateView(PeakArenaBattleReportPlaybackSource.BattleReportWallSearch, p4);
 		}
 	}
 
 	public void RefreshScrollView()
 	{
-		m_scrollRect.RefillCells(m_scrollRect.StartItemIndex, _1: false);
+		m_scrollRect.RefillCells(m_scrollRect.StartItemIndex, p2: false);
 	}
 
-	public void UpdateDailyTabPanel(List<DateTime> _1, DateTime _1)
+	public void UpdateDailyTabPanel(List<DateTime> p1, DateTime p2)
 	{
 		m_dateItemPool.Deactive();
-		foreach (DateTime item in _1)
+		foreach (DateTime item in p1)
 		{
-			bool _2 = false;
-			BattleReportWallDateItemUIController battleReportWallDateItemUIController = m_dateItemPool.Allocate(out _2);
-			if (_2)
+			bool p3 = false;
+			BattleReportWallDateItemUIController battleReportWallDateItemUIController = m_dateItemPool.Allocate(out p3);
+			if (p3)
 			{
 				battleReportWallDateItemUIController.Init();
 				battleReportWallDateItemUIController.EventOnButtonClick += OnDateItemButtonClick;
 			}
-			battleReportWallDateItemUIController.UpdateItem(item, _1 == item);
+			battleReportWallDateItemUIController.UpdateItem(item, p2 == item);
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("ReportItem" != _1))
+		if (!("ReportItem" != p1))
 		{
-			BattleReportWallItemUIController component = _1.GetComponent<BattleReportWallItemUIController>();
+			BattleReportWallItemUIController component = p2.GetComponent<BattleReportWallItemUIController>();
 			component.Init();
 			component.EventOnPlayBackButtonClick += OnPlayBackButtonClick;
 			component.EventOnLikeButtonClick += OnLikeButtonClick;
@@ -165,36 +165,36 @@ public class BattleReportWallUIController : UIControllerBase
 		}
 	}
 
-	private void OnReportItemFill(UIControllerBase _1)
+	private void OnReportItemFill(UIControllerBase p1)
 	{
-		BattleReportWallItemUIController battleReportWallItemUIController = _1 as BattleReportWallItemUIController;
+		BattleReportWallItemUIController battleReportWallItemUIController = p1 as BattleReportWallItemUIController;
 		if (!(battleReportWallItemUIController == null))
 		{
 			battleReportWallItemUIController.UpdateItem(m_reportList.get_Item(battleReportWallItemUIController.GetIndex()));
 		}
 	}
 
-	private void OnPlayBackButtonClick(BattleReportWallShowInfo _1)
+	private void OnPlayBackButtonClick(BattleReportWallShowInfo p1)
 	{
 		if (EventOnPlayBackButtonClick != null)
 		{
-			EventOnPlayBackButtonClick(_1);
+			EventOnPlayBackButtonClick(p1);
 		}
 	}
 
-	private void OnLikeButtonClick(BattleReportWallShowInfo _1)
+	private void OnLikeButtonClick(BattleReportWallShowInfo p1)
 	{
 		if (EventOnLikeButtonClick != null)
 		{
-			EventOnLikeButtonClick(_1);
+			EventOnLikeButtonClick(p1);
 		}
 	}
 
-	private void OnDateItemButtonClick(DateTime _1)
+	private void OnDateItemButtonClick(DateTime p1)
 	{
 		if (EventOnDateItemClick != null)
 		{
-			EventOnDateItemClick(_1);
+			EventOnDateItemClick(p1);
 		}
 	}
 }

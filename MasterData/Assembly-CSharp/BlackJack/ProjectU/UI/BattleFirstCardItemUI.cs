@@ -56,31 +56,31 @@ public class BattleFirstCardItemUI : UIControllerBase
 		simpleItemCtrl.EventOnDetailButtonClick = (Action<int>)Delegate.Combine(simpleItemCtrl.EventOnDetailButtonClick, new Action<int>(OnDetailButtonClick));
 	}
 
-	public void UpdateItem(int _1, int _1, bool _1, int _1 = 1, bool _1 = false, bool _1 = true, int _1 = 0)
+	public void UpdateItem(int p1, int p2, bool p3, int p4 = 1, bool p5 = false, bool p6 = true, int p7 = 0)
 	{
-		m_cardIndex = _1;
-		m_cardId = _1;
-		m_cardInstanceId = _1;
+		m_cardIndex = p1;
+		m_cardId = p2;
+		m_cardInstanceId = p7;
 		int num = 0;
-		if (_1 != 0)
+		if (p7 != 0)
 		{
 			ControllerId activeHandCardControllerId = Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId;
-			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024bVC(activeHandCardControllerId, _1);
-			num = BattleStaticVar.mainBattle._0024HVC(activeHandCardControllerId, battleSouShenCard);
+			BattleSouShenCard p8 = BattleStaticVar.mainBattle._0024BWC(activeHandCardControllerId, p7);
+			num = BattleStaticVar.mainBattle._0024iWC(activeHandCardControllerId, p8);
 		}
 		else
 		{
 			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(m_cardId);
 			num = ((configDataSouShenCardInfo != null) ? (configDataSouShenCardInfo.InitCost / 100) : 0);
 		}
-		m_simpleItemCtrl.UpdateItem(m_cardId, _1, _1, num);
+		m_simpleItemCtrl.UpdateItem(m_cardId, p5, p6, num);
 	}
 
-	private void OnDetailButtonClick(int _1)
+	private void OnDetailButtonClick(int p1)
 	{
 		if (EventOnDetailButtonClick != null)
 		{
-			EventOnDetailButtonClick(_1);
+			EventOnDetailButtonClick(p1);
 		}
 	}
 

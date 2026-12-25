@@ -687,53 +687,53 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAvgInfo(ConfigDataAvgInfo _1)
+	public ConfigDataAvgInfo(ConfigDataAvgInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		NextDialog_ID_ = _1.NextDialog_ID_;
-		FrameType_ = _1.FrameType_;
-		FrameEnterType_ = _1.FrameEnterType_;
-		PlaceName_ = _1.PlaceName_;
-		CharName_ = _1.CharName_;
-		CharImage_ID_ = _1.CharImage_ID_;
-		Position_ = _1.Position_;
-		EnterType_ = _1.EnterType_;
-		BGM_ = _1.BGM_;
-		LeaveType_ = _1.LeaveType_;
-		PreAnimation_ = _1.PreAnimation_;
-		PreFacialAnimation_ = _1.PreFacialAnimation_;
-		IdleAnimation_ = _1.IdleAnimation_;
-		IdleFacialAnimation_ = _1.IdleFacialAnimation_;
-		Background_ = _1.Background_;
-		BackgroundImage_ = _1.BackgroundImage_;
-		BackgroundX_ = _1.BackgroundX_;
-		BackgroundAnimationType_ = _1.BackgroundAnimationType_;
-		Voice_ = _1.Voice_;
-		Words_ = _1.Words_;
-		BeforeEnterEffectGroup1_ = _1.BeforeEnterEffectGroup1_.Clone();
-		BeforeEnterEffectGroup2_ = _1.BeforeEnterEffectGroup2_.Clone();
-		BeforeEnterEffectGroup3_ = _1.BeforeEnterEffectGroup3_.Clone();
-		BeforeEnterInsertEffect_ = _1.BeforeEnterInsertEffect_;
-		BeforeTalkEffectGroup1_ = _1.BeforeTalkEffectGroup1_.Clone();
-		BeforeTalkEffectGroup2_ = _1.BeforeTalkEffectGroup2_.Clone();
-		BeforeTalkEffectGroup3_ = _1.BeforeTalkEffectGroup3_.Clone();
-		BeforeTalkInsertEffect_ = _1.BeforeTalkInsertEffect_;
-		AfterTalkEffectGroup1_ = _1.AfterTalkEffectGroup1_.Clone();
-		AfterTalkEffectGroup2_ = _1.AfterTalkEffectGroup2_.Clone();
-		AfterTalkEffectGroup3_ = _1.AfterTalkEffectGroup3_.Clone();
-		AfterTalkInsertEffect_ = _1.AfterTalkInsertEffect_;
-		LeaveTime_ = _1.LeaveTime_;
-		TogetherLeave_ = _1.TogetherLeave_;
-		SelectAnswer1_ = _1.SelectAnswer1_;
-		SelectAnswer2_ = _1.SelectAnswer2_;
-		SelectAnswer3_ = _1.SelectAnswer3_;
-		SelectOne2Dialog_ = _1.SelectOne2Dialog_;
-		SelectTwo2Dialog_ = _1.SelectTwo2Dialog_;
-		SelectThree2Dialog_ = _1.SelectThree2Dialog_;
-		canSkip_ = _1.canSkip_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		NextDialog_ID_ = p1.NextDialog_ID_;
+		FrameType_ = p1.FrameType_;
+		FrameEnterType_ = p1.FrameEnterType_;
+		PlaceName_ = p1.PlaceName_;
+		CharName_ = p1.CharName_;
+		CharImage_ID_ = p1.CharImage_ID_;
+		Position_ = p1.Position_;
+		EnterType_ = p1.EnterType_;
+		BGM_ = p1.BGM_;
+		LeaveType_ = p1.LeaveType_;
+		PreAnimation_ = p1.PreAnimation_;
+		PreFacialAnimation_ = p1.PreFacialAnimation_;
+		IdleAnimation_ = p1.IdleAnimation_;
+		IdleFacialAnimation_ = p1.IdleFacialAnimation_;
+		Background_ = p1.Background_;
+		BackgroundImage_ = p1.BackgroundImage_;
+		BackgroundX_ = p1.BackgroundX_;
+		BackgroundAnimationType_ = p1.BackgroundAnimationType_;
+		Voice_ = p1.Voice_;
+		Words_ = p1.Words_;
+		BeforeEnterEffectGroup1_ = p1.BeforeEnterEffectGroup1_.Clone();
+		BeforeEnterEffectGroup2_ = p1.BeforeEnterEffectGroup2_.Clone();
+		BeforeEnterEffectGroup3_ = p1.BeforeEnterEffectGroup3_.Clone();
+		BeforeEnterInsertEffect_ = p1.BeforeEnterInsertEffect_;
+		BeforeTalkEffectGroup1_ = p1.BeforeTalkEffectGroup1_.Clone();
+		BeforeTalkEffectGroup2_ = p1.BeforeTalkEffectGroup2_.Clone();
+		BeforeTalkEffectGroup3_ = p1.BeforeTalkEffectGroup3_.Clone();
+		BeforeTalkInsertEffect_ = p1.BeforeTalkInsertEffect_;
+		AfterTalkEffectGroup1_ = p1.AfterTalkEffectGroup1_.Clone();
+		AfterTalkEffectGroup2_ = p1.AfterTalkEffectGroup2_.Clone();
+		AfterTalkEffectGroup3_ = p1.AfterTalkEffectGroup3_.Clone();
+		AfterTalkInsertEffect_ = p1.AfterTalkInsertEffect_;
+		LeaveTime_ = p1.LeaveTime_;
+		TogetherLeave_ = p1.TogetherLeave_;
+		SelectAnswer1_ = p1.SelectAnswer1_;
+		SelectAnswer2_ = p1.SelectAnswer2_;
+		SelectAnswer3_ = p1.SelectAnswer3_;
+		SelectOne2Dialog_ = p1.SelectOne2Dialog_;
+		SelectTwo2Dialog_ = p1.SelectTwo2Dialog_;
+		SelectThree2Dialog_ = p1.SelectThree2Dialog_;
+		canSkip_ = p1.canSkip_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -743,195 +743,195 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAvgInfo);
+		return Equals(p1 as ConfigDataAvgInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAvgInfo _1)
+	public bool Equals(ConfigDataAvgInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (NextDialog_ID != _1.NextDialog_ID)
+		if (NextDialog_ID != p1.NextDialog_ID)
 		{
 			return false;
 		}
-		if (FrameType != _1.FrameType)
+		if (FrameType != p1.FrameType)
 		{
 			return false;
 		}
-		if (FrameEnterType != _1.FrameEnterType)
+		if (FrameEnterType != p1.FrameEnterType)
 		{
 			return false;
 		}
-		if (PlaceName != _1.PlaceName)
+		if (PlaceName != p1.PlaceName)
 		{
 			return false;
 		}
-		if (CharName != _1.CharName)
+		if (CharName != p1.CharName)
 		{
 			return false;
 		}
-		if (CharImage_ID != _1.CharImage_ID)
+		if (CharImage_ID != p1.CharImage_ID)
 		{
 			return false;
 		}
-		if (Position != _1.Position)
+		if (Position != p1.Position)
 		{
 			return false;
 		}
-		if (EnterType != _1.EnterType)
+		if (EnterType != p1.EnterType)
 		{
 			return false;
 		}
-		if (BGM != _1.BGM)
+		if (BGM != p1.BGM)
 		{
 			return false;
 		}
-		if (LeaveType != _1.LeaveType)
+		if (LeaveType != p1.LeaveType)
 		{
 			return false;
 		}
-		if (PreAnimation != _1.PreAnimation)
+		if (PreAnimation != p1.PreAnimation)
 		{
 			return false;
 		}
-		if (PreFacialAnimation != _1.PreFacialAnimation)
+		if (PreFacialAnimation != p1.PreFacialAnimation)
 		{
 			return false;
 		}
-		if (IdleAnimation != _1.IdleAnimation)
+		if (IdleAnimation != p1.IdleAnimation)
 		{
 			return false;
 		}
-		if (IdleFacialAnimation != _1.IdleFacialAnimation)
+		if (IdleFacialAnimation != p1.IdleFacialAnimation)
 		{
 			return false;
 		}
-		if (Background != _1.Background)
+		if (Background != p1.Background)
 		{
 			return false;
 		}
-		if (BackgroundImage != _1.BackgroundImage)
+		if (BackgroundImage != p1.BackgroundImage)
 		{
 			return false;
 		}
-		if (BackgroundX != _1.BackgroundX)
+		if (BackgroundX != p1.BackgroundX)
 		{
 			return false;
 		}
-		if (BackgroundAnimationType != _1.BackgroundAnimationType)
+		if (BackgroundAnimationType != p1.BackgroundAnimationType)
 		{
 			return false;
 		}
-		if (Voice != _1.Voice)
+		if (Voice != p1.Voice)
 		{
 			return false;
 		}
-		if (Words != _1.Words)
+		if (Words != p1.Words)
 		{
 			return false;
 		}
-		if (!BeforeEnterEffectGroup1_.Equals(_1.BeforeEnterEffectGroup1_))
+		if (!BeforeEnterEffectGroup1_.Equals(p1.BeforeEnterEffectGroup1_))
 		{
 			return false;
 		}
-		if (!BeforeEnterEffectGroup2_.Equals(_1.BeforeEnterEffectGroup2_))
+		if (!BeforeEnterEffectGroup2_.Equals(p1.BeforeEnterEffectGroup2_))
 		{
 			return false;
 		}
-		if (!BeforeEnterEffectGroup3_.Equals(_1.BeforeEnterEffectGroup3_))
+		if (!BeforeEnterEffectGroup3_.Equals(p1.BeforeEnterEffectGroup3_))
 		{
 			return false;
 		}
-		if (BeforeEnterInsertEffect != _1.BeforeEnterInsertEffect)
+		if (BeforeEnterInsertEffect != p1.BeforeEnterInsertEffect)
 		{
 			return false;
 		}
-		if (!BeforeTalkEffectGroup1_.Equals(_1.BeforeTalkEffectGroup1_))
+		if (!BeforeTalkEffectGroup1_.Equals(p1.BeforeTalkEffectGroup1_))
 		{
 			return false;
 		}
-		if (!BeforeTalkEffectGroup2_.Equals(_1.BeforeTalkEffectGroup2_))
+		if (!BeforeTalkEffectGroup2_.Equals(p1.BeforeTalkEffectGroup2_))
 		{
 			return false;
 		}
-		if (!BeforeTalkEffectGroup3_.Equals(_1.BeforeTalkEffectGroup3_))
+		if (!BeforeTalkEffectGroup3_.Equals(p1.BeforeTalkEffectGroup3_))
 		{
 			return false;
 		}
-		if (BeforeTalkInsertEffect != _1.BeforeTalkInsertEffect)
+		if (BeforeTalkInsertEffect != p1.BeforeTalkInsertEffect)
 		{
 			return false;
 		}
-		if (!AfterTalkEffectGroup1_.Equals(_1.AfterTalkEffectGroup1_))
+		if (!AfterTalkEffectGroup1_.Equals(p1.AfterTalkEffectGroup1_))
 		{
 			return false;
 		}
-		if (!AfterTalkEffectGroup2_.Equals(_1.AfterTalkEffectGroup2_))
+		if (!AfterTalkEffectGroup2_.Equals(p1.AfterTalkEffectGroup2_))
 		{
 			return false;
 		}
-		if (!AfterTalkEffectGroup3_.Equals(_1.AfterTalkEffectGroup3_))
+		if (!AfterTalkEffectGroup3_.Equals(p1.AfterTalkEffectGroup3_))
 		{
 			return false;
 		}
-		if (AfterTalkInsertEffect != _1.AfterTalkInsertEffect)
+		if (AfterTalkInsertEffect != p1.AfterTalkInsertEffect)
 		{
 			return false;
 		}
-		if (LeaveTime != _1.LeaveTime)
+		if (LeaveTime != p1.LeaveTime)
 		{
 			return false;
 		}
-		if (TogetherLeave != _1.TogetherLeave)
+		if (TogetherLeave != p1.TogetherLeave)
 		{
 			return false;
 		}
-		if (SelectAnswer1 != _1.SelectAnswer1)
+		if (SelectAnswer1 != p1.SelectAnswer1)
 		{
 			return false;
 		}
-		if (SelectAnswer2 != _1.SelectAnswer2)
+		if (SelectAnswer2 != p1.SelectAnswer2)
 		{
 			return false;
 		}
-		if (SelectAnswer3 != _1.SelectAnswer3)
+		if (SelectAnswer3 != p1.SelectAnswer3)
 		{
 			return false;
 		}
-		if (SelectOne2Dialog != _1.SelectOne2Dialog)
+		if (SelectOne2Dialog != p1.SelectOne2Dialog)
 		{
 			return false;
 		}
-		if (SelectTwo2Dialog != _1.SelectTwo2Dialog)
+		if (SelectTwo2Dialog != p1.SelectTwo2Dialog)
 		{
 			return false;
 		}
-		if (SelectThree2Dialog != _1.SelectThree2Dialog)
+		if (SelectThree2Dialog != p1.SelectThree2Dialog)
 		{
 			return false;
 		}
-		if (canSkip != _1.canSkip)
+		if (canSkip != p1.canSkip)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -1097,190 +1097,190 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (NextDialog_ID != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(NextDialog_ID);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(NextDialog_ID);
 		}
 		if (FrameType != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FrameType);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FrameType);
 		}
 		if (FrameEnterType != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FrameEnterType);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FrameEnterType);
 		}
 		if (PlaceName.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(PlaceName);
+			p1.WriteRawTag(58);
+			p1.WriteString(PlaceName);
 		}
 		if (CharName.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(CharName);
+			p1.WriteRawTag(66);
+			p1.WriteString(CharName);
 		}
 		if (CharImage_ID != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(CharImage_ID);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(CharImage_ID);
 		}
 		if (Position != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Position);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Position);
 		}
 		if (EnterType != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(EnterType);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(EnterType);
 		}
 		if (BGM.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(BGM);
+			p1.WriteRawTag(98);
+			p1.WriteString(BGM);
 		}
 		if (LeaveType != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(LeaveType);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(LeaveType);
 		}
 		if (PreAnimation.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(PreAnimation);
+			p1.WriteRawTag(114);
+			p1.WriteString(PreAnimation);
 		}
 		if (PreFacialAnimation.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(PreFacialAnimation);
+			p1.WriteRawTag(122);
+			p1.WriteString(PreFacialAnimation);
 		}
 		if (IdleAnimation.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(IdleAnimation);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(IdleAnimation);
 		}
 		if (IdleFacialAnimation.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(IdleFacialAnimation);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(IdleFacialAnimation);
 		}
 		if (Background.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(Background);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(Background);
 		}
 		if (BackgroundImage.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(BackgroundImage);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(BackgroundImage);
 		}
 		if (BackgroundX != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(BackgroundX);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(BackgroundX);
 		}
 		if (BackgroundAnimationType.Length != 0)
 		{
-			_1.WriteRawTag(170, 1);
-			_1.WriteString(BackgroundAnimationType);
+			p1.WriteRawTag(170, 1);
+			p1.WriteString(BackgroundAnimationType);
 		}
 		if (Voice.Length != 0)
 		{
-			_1.WriteRawTag(178, 1);
-			_1.WriteString(Voice);
+			p1.WriteRawTag(178, 1);
+			p1.WriteString(Voice);
 		}
 		if (Words.Length != 0)
 		{
-			_1.WriteRawTag(186, 1);
-			_1.WriteString(Words);
+			p1.WriteRawTag(186, 1);
+			p1.WriteString(Words);
 		}
-		BeforeEnterEffectGroup1_.WriteTo(_1, _repeated_BeforeEnterEffectGroup1_codec);
-		BeforeEnterEffectGroup2_.WriteTo(_1, _repeated_BeforeEnterEffectGroup2_codec);
-		BeforeEnterEffectGroup3_.WriteTo(_1, _repeated_BeforeEnterEffectGroup3_codec);
+		BeforeEnterEffectGroup1_.WriteTo(p1, _repeated_BeforeEnterEffectGroup1_codec);
+		BeforeEnterEffectGroup2_.WriteTo(p1, _repeated_BeforeEnterEffectGroup2_codec);
+		BeforeEnterEffectGroup3_.WriteTo(p1, _repeated_BeforeEnterEffectGroup3_codec);
 		if (BeforeEnterInsertEffect != 0)
 		{
-			_1.WriteRawTag(216, 1);
-			_1.WriteInt32(BeforeEnterInsertEffect);
+			p1.WriteRawTag(216, 1);
+			p1.WriteInt32(BeforeEnterInsertEffect);
 		}
-		BeforeTalkEffectGroup1_.WriteTo(_1, _repeated_BeforeTalkEffectGroup1_codec);
-		BeforeTalkEffectGroup2_.WriteTo(_1, _repeated_BeforeTalkEffectGroup2_codec);
-		BeforeTalkEffectGroup3_.WriteTo(_1, _repeated_BeforeTalkEffectGroup3_codec);
+		BeforeTalkEffectGroup1_.WriteTo(p1, _repeated_BeforeTalkEffectGroup1_codec);
+		BeforeTalkEffectGroup2_.WriteTo(p1, _repeated_BeforeTalkEffectGroup2_codec);
+		BeforeTalkEffectGroup3_.WriteTo(p1, _repeated_BeforeTalkEffectGroup3_codec);
 		if (BeforeTalkInsertEffect != 0)
 		{
-			_1.WriteRawTag(248, 1);
-			_1.WriteInt32(BeforeTalkInsertEffect);
+			p1.WriteRawTag(248, 1);
+			p1.WriteInt32(BeforeTalkInsertEffect);
 		}
-		AfterTalkEffectGroup1_.WriteTo(_1, _repeated_AfterTalkEffectGroup1_codec);
-		AfterTalkEffectGroup2_.WriteTo(_1, _repeated_AfterTalkEffectGroup2_codec);
-		AfterTalkEffectGroup3_.WriteTo(_1, _repeated_AfterTalkEffectGroup3_codec);
+		AfterTalkEffectGroup1_.WriteTo(p1, _repeated_AfterTalkEffectGroup1_codec);
+		AfterTalkEffectGroup2_.WriteTo(p1, _repeated_AfterTalkEffectGroup2_codec);
+		AfterTalkEffectGroup3_.WriteTo(p1, _repeated_AfterTalkEffectGroup3_codec);
 		if (AfterTalkInsertEffect != 0)
 		{
-			_1.WriteRawTag(152, 2);
-			_1.WriteInt32(AfterTalkInsertEffect);
+			p1.WriteRawTag(152, 2);
+			p1.WriteInt32(AfterTalkInsertEffect);
 		}
 		if (LeaveTime != 0)
 		{
-			_1.WriteRawTag(160, 2);
-			_1.WriteInt32(LeaveTime);
+			p1.WriteRawTag(160, 2);
+			p1.WriteInt32(LeaveTime);
 		}
 		if (TogetherLeave)
 		{
-			_1.WriteRawTag(168, 2);
-			_1.WriteBool(TogetherLeave);
+			p1.WriteRawTag(168, 2);
+			p1.WriteBool(TogetherLeave);
 		}
 		if (SelectAnswer1.Length != 0)
 		{
-			_1.WriteRawTag(178, 2);
-			_1.WriteString(SelectAnswer1);
+			p1.WriteRawTag(178, 2);
+			p1.WriteString(SelectAnswer1);
 		}
 		if (SelectAnswer2.Length != 0)
 		{
-			_1.WriteRawTag(186, 2);
-			_1.WriteString(SelectAnswer2);
+			p1.WriteRawTag(186, 2);
+			p1.WriteString(SelectAnswer2);
 		}
 		if (SelectAnswer3.Length != 0)
 		{
-			_1.WriteRawTag(194, 2);
-			_1.WriteString(SelectAnswer3);
+			p1.WriteRawTag(194, 2);
+			p1.WriteString(SelectAnswer3);
 		}
 		if (SelectOne2Dialog != 0)
 		{
-			_1.WriteRawTag(200, 2);
-			_1.WriteInt32(SelectOne2Dialog);
+			p1.WriteRawTag(200, 2);
+			p1.WriteInt32(SelectOne2Dialog);
 		}
 		if (SelectTwo2Dialog != 0)
 		{
-			_1.WriteRawTag(208, 2);
-			_1.WriteInt32(SelectTwo2Dialog);
+			p1.WriteRawTag(208, 2);
+			p1.WriteInt32(SelectTwo2Dialog);
 		}
 		if (SelectThree2Dialog != 0)
 		{
-			_1.WriteRawTag(216, 2);
-			_1.WriteInt32(SelectThree2Dialog);
+			p1.WriteRawTag(216, 2);
+			p1.WriteInt32(SelectThree2Dialog);
 		}
 		if (canSkip)
 		{
-			_1.WriteRawTag(224, 2);
-			_1.WriteBool(canSkip);
+			p1.WriteRawTag(224, 2);
+			p1.WriteBool(canSkip);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -1441,104 +1441,104 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAvgInfo _1)
+	public void MergeFrom(ConfigDataAvgInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
-		if (_1.NextDialog_ID != 0)
+		if (p1.NextDialog_ID != 0)
 		{
-			NextDialog_ID = _1.NextDialog_ID;
+			NextDialog_ID = p1.NextDialog_ID;
 		}
-		if (_1.FrameType != 0)
+		if (p1.FrameType != 0)
 		{
-			FrameType = _1.FrameType;
+			FrameType = p1.FrameType;
 		}
-		if (_1.FrameEnterType != 0)
+		if (p1.FrameEnterType != 0)
 		{
-			FrameEnterType = _1.FrameEnterType;
+			FrameEnterType = p1.FrameEnterType;
 		}
-		if (_1.PlaceName.Length != 0)
+		if (p1.PlaceName.Length != 0)
 		{
-			PlaceName = _1.PlaceName;
+			PlaceName = p1.PlaceName;
 		}
-		if (_1.CharName.Length != 0)
+		if (p1.CharName.Length != 0)
 		{
-			CharName = _1.CharName;
+			CharName = p1.CharName;
 		}
-		if (_1.CharImage_ID != 0)
+		if (p1.CharImage_ID != 0)
 		{
-			CharImage_ID = _1.CharImage_ID;
+			CharImage_ID = p1.CharImage_ID;
 		}
-		if (_1.Position != 0)
+		if (p1.Position != 0)
 		{
-			Position = _1.Position;
+			Position = p1.Position;
 		}
-		if (_1.EnterType != 0)
+		if (p1.EnterType != 0)
 		{
-			EnterType = _1.EnterType;
+			EnterType = p1.EnterType;
 		}
-		if (_1.BGM.Length != 0)
+		if (p1.BGM.Length != 0)
 		{
-			BGM = _1.BGM;
+			BGM = p1.BGM;
 		}
-		if (_1.LeaveType != 0)
+		if (p1.LeaveType != 0)
 		{
-			LeaveType = _1.LeaveType;
+			LeaveType = p1.LeaveType;
 		}
-		if (_1.PreAnimation.Length != 0)
+		if (p1.PreAnimation.Length != 0)
 		{
-			PreAnimation = _1.PreAnimation;
+			PreAnimation = p1.PreAnimation;
 		}
-		if (_1.PreFacialAnimation.Length != 0)
+		if (p1.PreFacialAnimation.Length != 0)
 		{
-			PreFacialAnimation = _1.PreFacialAnimation;
+			PreFacialAnimation = p1.PreFacialAnimation;
 		}
-		if (_1.IdleAnimation.Length != 0)
+		if (p1.IdleAnimation.Length != 0)
 		{
-			IdleAnimation = _1.IdleAnimation;
+			IdleAnimation = p1.IdleAnimation;
 		}
-		if (_1.IdleFacialAnimation.Length != 0)
+		if (p1.IdleFacialAnimation.Length != 0)
 		{
-			IdleFacialAnimation = _1.IdleFacialAnimation;
+			IdleFacialAnimation = p1.IdleFacialAnimation;
 		}
-		if (_1.Background.Length != 0)
+		if (p1.Background.Length != 0)
 		{
-			Background = _1.Background;
+			Background = p1.Background;
 		}
-		if (_1.BackgroundImage.Length != 0)
+		if (p1.BackgroundImage.Length != 0)
 		{
-			BackgroundImage = _1.BackgroundImage;
+			BackgroundImage = p1.BackgroundImage;
 		}
-		if (_1.BackgroundX != 0)
+		if (p1.BackgroundX != 0)
 		{
-			BackgroundX = _1.BackgroundX;
+			BackgroundX = p1.BackgroundX;
 		}
-		if (_1.BackgroundAnimationType.Length != 0)
+		if (p1.BackgroundAnimationType.Length != 0)
 		{
-			BackgroundAnimationType = _1.BackgroundAnimationType;
+			BackgroundAnimationType = p1.BackgroundAnimationType;
 		}
-		if (_1.Voice.Length != 0)
+		if (p1.Voice.Length != 0)
 		{
-			Voice = _1.Voice;
+			Voice = p1.Voice;
 		}
-		if (_1.Words.Length != 0)
+		if (p1.Words.Length != 0)
 		{
-			Words = _1.Words;
+			Words = p1.Words;
 		}
 		if (BeforeEnterEffectGroup1_ == CommonFields.DefaultInts)
 		{
 			BeforeEnterEffectGroup1_ = CommonFields.TempInts;
-			BeforeEnterEffectGroup1_.Add(_1.BeforeEnterEffectGroup1_);
+			BeforeEnterEffectGroup1_.Add(p1.BeforeEnterEffectGroup1_);
 			if (BeforeEnterEffectGroup1_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1550,12 +1550,12 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 		}
 		else
 		{
-			BeforeEnterEffectGroup1_.Add(_1.BeforeEnterEffectGroup1_);
+			BeforeEnterEffectGroup1_.Add(p1.BeforeEnterEffectGroup1_);
 		}
 		if (BeforeEnterEffectGroup2_ == CommonFields.DefaultInts)
 		{
 			BeforeEnterEffectGroup2_ = CommonFields.TempInts;
-			BeforeEnterEffectGroup2_.Add(_1.BeforeEnterEffectGroup2_);
+			BeforeEnterEffectGroup2_.Add(p1.BeforeEnterEffectGroup2_);
 			if (BeforeEnterEffectGroup2_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1567,12 +1567,12 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 		}
 		else
 		{
-			BeforeEnterEffectGroup2_.Add(_1.BeforeEnterEffectGroup2_);
+			BeforeEnterEffectGroup2_.Add(p1.BeforeEnterEffectGroup2_);
 		}
 		if (BeforeEnterEffectGroup3_ == CommonFields.DefaultInts)
 		{
 			BeforeEnterEffectGroup3_ = CommonFields.TempInts;
-			BeforeEnterEffectGroup3_.Add(_1.BeforeEnterEffectGroup3_);
+			BeforeEnterEffectGroup3_.Add(p1.BeforeEnterEffectGroup3_);
 			if (BeforeEnterEffectGroup3_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1584,16 +1584,16 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 		}
 		else
 		{
-			BeforeEnterEffectGroup3_.Add(_1.BeforeEnterEffectGroup3_);
+			BeforeEnterEffectGroup3_.Add(p1.BeforeEnterEffectGroup3_);
 		}
-		if (_1.BeforeEnterInsertEffect != 0)
+		if (p1.BeforeEnterInsertEffect != 0)
 		{
-			BeforeEnterInsertEffect = _1.BeforeEnterInsertEffect;
+			BeforeEnterInsertEffect = p1.BeforeEnterInsertEffect;
 		}
 		if (BeforeTalkEffectGroup1_ == CommonFields.DefaultInts)
 		{
 			BeforeTalkEffectGroup1_ = CommonFields.TempInts;
-			BeforeTalkEffectGroup1_.Add(_1.BeforeTalkEffectGroup1_);
+			BeforeTalkEffectGroup1_.Add(p1.BeforeTalkEffectGroup1_);
 			if (BeforeTalkEffectGroup1_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1605,12 +1605,12 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 		}
 		else
 		{
-			BeforeTalkEffectGroup1_.Add(_1.BeforeTalkEffectGroup1_);
+			BeforeTalkEffectGroup1_.Add(p1.BeforeTalkEffectGroup1_);
 		}
 		if (BeforeTalkEffectGroup2_ == CommonFields.DefaultInts)
 		{
 			BeforeTalkEffectGroup2_ = CommonFields.TempInts;
-			BeforeTalkEffectGroup2_.Add(_1.BeforeTalkEffectGroup2_);
+			BeforeTalkEffectGroup2_.Add(p1.BeforeTalkEffectGroup2_);
 			if (BeforeTalkEffectGroup2_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1622,12 +1622,12 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 		}
 		else
 		{
-			BeforeTalkEffectGroup2_.Add(_1.BeforeTalkEffectGroup2_);
+			BeforeTalkEffectGroup2_.Add(p1.BeforeTalkEffectGroup2_);
 		}
 		if (BeforeTalkEffectGroup3_ == CommonFields.DefaultInts)
 		{
 			BeforeTalkEffectGroup3_ = CommonFields.TempInts;
-			BeforeTalkEffectGroup3_.Add(_1.BeforeTalkEffectGroup3_);
+			BeforeTalkEffectGroup3_.Add(p1.BeforeTalkEffectGroup3_);
 			if (BeforeTalkEffectGroup3_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1639,16 +1639,16 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 		}
 		else
 		{
-			BeforeTalkEffectGroup3_.Add(_1.BeforeTalkEffectGroup3_);
+			BeforeTalkEffectGroup3_.Add(p1.BeforeTalkEffectGroup3_);
 		}
-		if (_1.BeforeTalkInsertEffect != 0)
+		if (p1.BeforeTalkInsertEffect != 0)
 		{
-			BeforeTalkInsertEffect = _1.BeforeTalkInsertEffect;
+			BeforeTalkInsertEffect = p1.BeforeTalkInsertEffect;
 		}
 		if (AfterTalkEffectGroup1_ == CommonFields.DefaultInts)
 		{
 			AfterTalkEffectGroup1_ = CommonFields.TempInts;
-			AfterTalkEffectGroup1_.Add(_1.AfterTalkEffectGroup1_);
+			AfterTalkEffectGroup1_.Add(p1.AfterTalkEffectGroup1_);
 			if (AfterTalkEffectGroup1_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1660,12 +1660,12 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 		}
 		else
 		{
-			AfterTalkEffectGroup1_.Add(_1.AfterTalkEffectGroup1_);
+			AfterTalkEffectGroup1_.Add(p1.AfterTalkEffectGroup1_);
 		}
 		if (AfterTalkEffectGroup2_ == CommonFields.DefaultInts)
 		{
 			AfterTalkEffectGroup2_ = CommonFields.TempInts;
-			AfterTalkEffectGroup2_.Add(_1.AfterTalkEffectGroup2_);
+			AfterTalkEffectGroup2_.Add(p1.AfterTalkEffectGroup2_);
 			if (AfterTalkEffectGroup2_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1677,12 +1677,12 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 		}
 		else
 		{
-			AfterTalkEffectGroup2_.Add(_1.AfterTalkEffectGroup2_);
+			AfterTalkEffectGroup2_.Add(p1.AfterTalkEffectGroup2_);
 		}
 		if (AfterTalkEffectGroup3_ == CommonFields.DefaultInts)
 		{
 			AfterTalkEffectGroup3_ = CommonFields.TempInts;
-			AfterTalkEffectGroup3_.Add(_1.AfterTalkEffectGroup3_);
+			AfterTalkEffectGroup3_.Add(p1.AfterTalkEffectGroup3_);
 			if (AfterTalkEffectGroup3_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1694,134 +1694,134 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 		}
 		else
 		{
-			AfterTalkEffectGroup3_.Add(_1.AfterTalkEffectGroup3_);
+			AfterTalkEffectGroup3_.Add(p1.AfterTalkEffectGroup3_);
 		}
-		if (_1.AfterTalkInsertEffect != 0)
+		if (p1.AfterTalkInsertEffect != 0)
 		{
-			AfterTalkInsertEffect = _1.AfterTalkInsertEffect;
+			AfterTalkInsertEffect = p1.AfterTalkInsertEffect;
 		}
-		if (_1.LeaveTime != 0)
+		if (p1.LeaveTime != 0)
 		{
-			LeaveTime = _1.LeaveTime;
+			LeaveTime = p1.LeaveTime;
 		}
-		if (_1.TogetherLeave)
+		if (p1.TogetherLeave)
 		{
-			TogetherLeave = _1.TogetherLeave;
+			TogetherLeave = p1.TogetherLeave;
 		}
-		if (_1.SelectAnswer1.Length != 0)
+		if (p1.SelectAnswer1.Length != 0)
 		{
-			SelectAnswer1 = _1.SelectAnswer1;
+			SelectAnswer1 = p1.SelectAnswer1;
 		}
-		if (_1.SelectAnswer2.Length != 0)
+		if (p1.SelectAnswer2.Length != 0)
 		{
-			SelectAnswer2 = _1.SelectAnswer2;
+			SelectAnswer2 = p1.SelectAnswer2;
 		}
-		if (_1.SelectAnswer3.Length != 0)
+		if (p1.SelectAnswer3.Length != 0)
 		{
-			SelectAnswer3 = _1.SelectAnswer3;
+			SelectAnswer3 = p1.SelectAnswer3;
 		}
-		if (_1.SelectOne2Dialog != 0)
+		if (p1.SelectOne2Dialog != 0)
 		{
-			SelectOne2Dialog = _1.SelectOne2Dialog;
+			SelectOne2Dialog = p1.SelectOne2Dialog;
 		}
-		if (_1.SelectTwo2Dialog != 0)
+		if (p1.SelectTwo2Dialog != 0)
 		{
-			SelectTwo2Dialog = _1.SelectTwo2Dialog;
+			SelectTwo2Dialog = p1.SelectTwo2Dialog;
 		}
-		if (_1.SelectThree2Dialog != 0)
+		if (p1.SelectThree2Dialog != 0)
 		{
-			SelectThree2Dialog = _1.SelectThree2Dialog;
+			SelectThree2Dialog = p1.SelectThree2Dialog;
 		}
-		if (_1.canSkip)
+		if (p1.canSkip)
 		{
-			canSkip = _1.canSkip;
+			canSkip = p1.canSkip;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				NextDialog_ID = _1.ReadInt32();
+				NextDialog_ID = p1.ReadInt32();
 				break;
 			case 40u:
-				FrameType = _1.ReadInt32();
+				FrameType = p1.ReadInt32();
 				break;
 			case 48u:
-				FrameEnterType = _1.ReadInt32();
+				FrameEnterType = p1.ReadInt32();
 				break;
 			case 58u:
-				PlaceName = string.Intern(_1.ReadString());
+				PlaceName = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				CharName = string.Intern(_1.ReadString());
+				CharName = string.Intern(p1.ReadString());
 				break;
 			case 72u:
-				CharImage_ID = _1.ReadInt32();
+				CharImage_ID = p1.ReadInt32();
 				break;
 			case 80u:
-				Position = _1.ReadInt32();
+				Position = p1.ReadInt32();
 				break;
 			case 88u:
-				EnterType = _1.ReadInt32();
+				EnterType = p1.ReadInt32();
 				break;
 			case 98u:
-				BGM = string.Intern(_1.ReadString());
+				BGM = string.Intern(p1.ReadString());
 				break;
 			case 104u:
-				LeaveType = _1.ReadInt32();
+				LeaveType = p1.ReadInt32();
 				break;
 			case 114u:
-				PreAnimation = string.Intern(_1.ReadString());
+				PreAnimation = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				PreFacialAnimation = string.Intern(_1.ReadString());
+				PreFacialAnimation = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				IdleAnimation = string.Intern(_1.ReadString());
+				IdleAnimation = string.Intern(p1.ReadString());
 				break;
 			case 138u:
-				IdleFacialAnimation = string.Intern(_1.ReadString());
+				IdleFacialAnimation = string.Intern(p1.ReadString());
 				break;
 			case 146u:
-				Background = string.Intern(_1.ReadString());
+				Background = string.Intern(p1.ReadString());
 				break;
 			case 154u:
-				BackgroundImage = string.Intern(_1.ReadString());
+				BackgroundImage = string.Intern(p1.ReadString());
 				break;
 			case 160u:
-				BackgroundX = _1.ReadInt32();
+				BackgroundX = p1.ReadInt32();
 				break;
 			case 170u:
-				BackgroundAnimationType = string.Intern(_1.ReadString());
+				BackgroundAnimationType = string.Intern(p1.ReadString());
 				break;
 			case 178u:
-				Voice = string.Intern(_1.ReadString());
+				Voice = string.Intern(p1.ReadString());
 				break;
 			case 186u:
-				Words = string.Intern(_1.ReadString());
+				Words = string.Intern(p1.ReadString());
 				break;
 			case 192u:
 			case 194u:
 				if (BeforeEnterEffectGroup1_ == CommonFields.DefaultInts)
 				{
 					BeforeEnterEffectGroup1_ = CommonFields.TempInts;
-					BeforeEnterEffectGroup1_.AddEntriesFrom(_1, _repeated_BeforeEnterEffectGroup1_codec);
+					BeforeEnterEffectGroup1_.AddEntriesFrom(p1, _repeated_BeforeEnterEffectGroup1_codec);
 					if (BeforeEnterEffectGroup1_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1833,7 +1833,7 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 				}
 				else
 				{
-					BeforeEnterEffectGroup1_.AddEntriesFrom(_1, _repeated_BeforeEnterEffectGroup1_codec);
+					BeforeEnterEffectGroup1_.AddEntriesFrom(p1, _repeated_BeforeEnterEffectGroup1_codec);
 				}
 				break;
 			case 200u:
@@ -1841,7 +1841,7 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 				if (BeforeEnterEffectGroup2_ == CommonFields.DefaultInts)
 				{
 					BeforeEnterEffectGroup2_ = CommonFields.TempInts;
-					BeforeEnterEffectGroup2_.AddEntriesFrom(_1, _repeated_BeforeEnterEffectGroup2_codec);
+					BeforeEnterEffectGroup2_.AddEntriesFrom(p1, _repeated_BeforeEnterEffectGroup2_codec);
 					if (BeforeEnterEffectGroup2_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1853,7 +1853,7 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 				}
 				else
 				{
-					BeforeEnterEffectGroup2_.AddEntriesFrom(_1, _repeated_BeforeEnterEffectGroup2_codec);
+					BeforeEnterEffectGroup2_.AddEntriesFrom(p1, _repeated_BeforeEnterEffectGroup2_codec);
 				}
 				break;
 			case 208u:
@@ -1861,7 +1861,7 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 				if (BeforeEnterEffectGroup3_ == CommonFields.DefaultInts)
 				{
 					BeforeEnterEffectGroup3_ = CommonFields.TempInts;
-					BeforeEnterEffectGroup3_.AddEntriesFrom(_1, _repeated_BeforeEnterEffectGroup3_codec);
+					BeforeEnterEffectGroup3_.AddEntriesFrom(p1, _repeated_BeforeEnterEffectGroup3_codec);
 					if (BeforeEnterEffectGroup3_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1873,18 +1873,18 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 				}
 				else
 				{
-					BeforeEnterEffectGroup3_.AddEntriesFrom(_1, _repeated_BeforeEnterEffectGroup3_codec);
+					BeforeEnterEffectGroup3_.AddEntriesFrom(p1, _repeated_BeforeEnterEffectGroup3_codec);
 				}
 				break;
 			case 216u:
-				BeforeEnterInsertEffect = _1.ReadInt32();
+				BeforeEnterInsertEffect = p1.ReadInt32();
 				break;
 			case 224u:
 			case 226u:
 				if (BeforeTalkEffectGroup1_ == CommonFields.DefaultInts)
 				{
 					BeforeTalkEffectGroup1_ = CommonFields.TempInts;
-					BeforeTalkEffectGroup1_.AddEntriesFrom(_1, _repeated_BeforeTalkEffectGroup1_codec);
+					BeforeTalkEffectGroup1_.AddEntriesFrom(p1, _repeated_BeforeTalkEffectGroup1_codec);
 					if (BeforeTalkEffectGroup1_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1896,7 +1896,7 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 				}
 				else
 				{
-					BeforeTalkEffectGroup1_.AddEntriesFrom(_1, _repeated_BeforeTalkEffectGroup1_codec);
+					BeforeTalkEffectGroup1_.AddEntriesFrom(p1, _repeated_BeforeTalkEffectGroup1_codec);
 				}
 				break;
 			case 232u:
@@ -1904,7 +1904,7 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 				if (BeforeTalkEffectGroup2_ == CommonFields.DefaultInts)
 				{
 					BeforeTalkEffectGroup2_ = CommonFields.TempInts;
-					BeforeTalkEffectGroup2_.AddEntriesFrom(_1, _repeated_BeforeTalkEffectGroup2_codec);
+					BeforeTalkEffectGroup2_.AddEntriesFrom(p1, _repeated_BeforeTalkEffectGroup2_codec);
 					if (BeforeTalkEffectGroup2_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1916,7 +1916,7 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 				}
 				else
 				{
-					BeforeTalkEffectGroup2_.AddEntriesFrom(_1, _repeated_BeforeTalkEffectGroup2_codec);
+					BeforeTalkEffectGroup2_.AddEntriesFrom(p1, _repeated_BeforeTalkEffectGroup2_codec);
 				}
 				break;
 			case 240u:
@@ -1924,7 +1924,7 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 				if (BeforeTalkEffectGroup3_ == CommonFields.DefaultInts)
 				{
 					BeforeTalkEffectGroup3_ = CommonFields.TempInts;
-					BeforeTalkEffectGroup3_.AddEntriesFrom(_1, _repeated_BeforeTalkEffectGroup3_codec);
+					BeforeTalkEffectGroup3_.AddEntriesFrom(p1, _repeated_BeforeTalkEffectGroup3_codec);
 					if (BeforeTalkEffectGroup3_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1936,18 +1936,18 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 				}
 				else
 				{
-					BeforeTalkEffectGroup3_.AddEntriesFrom(_1, _repeated_BeforeTalkEffectGroup3_codec);
+					BeforeTalkEffectGroup3_.AddEntriesFrom(p1, _repeated_BeforeTalkEffectGroup3_codec);
 				}
 				break;
 			case 248u:
-				BeforeTalkInsertEffect = _1.ReadInt32();
+				BeforeTalkInsertEffect = p1.ReadInt32();
 				break;
 			case 256u:
 			case 258u:
 				if (AfterTalkEffectGroup1_ == CommonFields.DefaultInts)
 				{
 					AfterTalkEffectGroup1_ = CommonFields.TempInts;
-					AfterTalkEffectGroup1_.AddEntriesFrom(_1, _repeated_AfterTalkEffectGroup1_codec);
+					AfterTalkEffectGroup1_.AddEntriesFrom(p1, _repeated_AfterTalkEffectGroup1_codec);
 					if (AfterTalkEffectGroup1_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1959,7 +1959,7 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 				}
 				else
 				{
-					AfterTalkEffectGroup1_.AddEntriesFrom(_1, _repeated_AfterTalkEffectGroup1_codec);
+					AfterTalkEffectGroup1_.AddEntriesFrom(p1, _repeated_AfterTalkEffectGroup1_codec);
 				}
 				break;
 			case 264u:
@@ -1967,7 +1967,7 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 				if (AfterTalkEffectGroup2_ == CommonFields.DefaultInts)
 				{
 					AfterTalkEffectGroup2_ = CommonFields.TempInts;
-					AfterTalkEffectGroup2_.AddEntriesFrom(_1, _repeated_AfterTalkEffectGroup2_codec);
+					AfterTalkEffectGroup2_.AddEntriesFrom(p1, _repeated_AfterTalkEffectGroup2_codec);
 					if (AfterTalkEffectGroup2_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1979,7 +1979,7 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 				}
 				else
 				{
-					AfterTalkEffectGroup2_.AddEntriesFrom(_1, _repeated_AfterTalkEffectGroup2_codec);
+					AfterTalkEffectGroup2_.AddEntriesFrom(p1, _repeated_AfterTalkEffectGroup2_codec);
 				}
 				break;
 			case 272u:
@@ -1987,7 +1987,7 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 				if (AfterTalkEffectGroup3_ == CommonFields.DefaultInts)
 				{
 					AfterTalkEffectGroup3_ = CommonFields.TempInts;
-					AfterTalkEffectGroup3_.AddEntriesFrom(_1, _repeated_AfterTalkEffectGroup3_codec);
+					AfterTalkEffectGroup3_.AddEntriesFrom(p1, _repeated_AfterTalkEffectGroup3_codec);
 					if (AfterTalkEffectGroup3_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1999,38 +1999,38 @@ public sealed class ConfigDataAvgInfo : IMessage<ConfigDataAvgInfo>, IMessage, I
 				}
 				else
 				{
-					AfterTalkEffectGroup3_.AddEntriesFrom(_1, _repeated_AfterTalkEffectGroup3_codec);
+					AfterTalkEffectGroup3_.AddEntriesFrom(p1, _repeated_AfterTalkEffectGroup3_codec);
 				}
 				break;
 			case 280u:
-				AfterTalkInsertEffect = _1.ReadInt32();
+				AfterTalkInsertEffect = p1.ReadInt32();
 				break;
 			case 288u:
-				LeaveTime = _1.ReadInt32();
+				LeaveTime = p1.ReadInt32();
 				break;
 			case 296u:
-				TogetherLeave = _1.ReadBool();
+				TogetherLeave = p1.ReadBool();
 				break;
 			case 306u:
-				SelectAnswer1 = string.Intern(_1.ReadString());
+				SelectAnswer1 = string.Intern(p1.ReadString());
 				break;
 			case 314u:
-				SelectAnswer2 = string.Intern(_1.ReadString());
+				SelectAnswer2 = string.Intern(p1.ReadString());
 				break;
 			case 322u:
-				SelectAnswer3 = string.Intern(_1.ReadString());
+				SelectAnswer3 = string.Intern(p1.ReadString());
 				break;
 			case 328u:
-				SelectOne2Dialog = _1.ReadInt32();
+				SelectOne2Dialog = p1.ReadInt32();
 				break;
 			case 336u:
-				SelectTwo2Dialog = _1.ReadInt32();
+				SelectTwo2Dialog = p1.ReadInt32();
 				break;
 			case 344u:
-				SelectThree2Dialog = _1.ReadInt32();
+				SelectThree2Dialog = p1.ReadInt32();
 				break;
 			case 352u:
-				canSkip = _1.ReadBool();
+				canSkip = p1.ReadBool();
 				break;
 			}
 		}

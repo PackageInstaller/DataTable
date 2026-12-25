@@ -92,18 +92,18 @@ public class CampDiaryStoryDetailUIController : UIControllerBase
 
 	public event Action<ItemType, int, int> EventShowItemApproach;
 
-	public void ShowGroup(ConfigDataCampDiaryScenarioGroup _1)
+	public void ShowGroup(ConfigDataCampDiaryScenarioGroup p1)
 	{
 		m_panelState.SetToUIStateExtra("Plot");
 		m_curMode = DiaryUIMode.Scenario;
-		m_scenarioGroupConf = _1;
+		m_scenarioGroupConf = p1;
 		ShowScenarioGroupReward();
 		ShowScenarioGroupList();
 	}
 
-	public void SetLevelItemPrefab(GameObject _1)
+	public void SetLevelItemPrefab(GameObject p1)
 	{
-		m_scenarioGrouItemPool.Setup(_1, m_plotInfoContent);
+		m_scenarioGrouItemPool.Setup(p1, m_plotInfoContent);
 	}
 
 	public void ResetScrollViewToTop()
@@ -142,9 +142,9 @@ public class CampDiaryStoryDetailUIController : UIControllerBase
 		int num = 0;
 		foreach (GroupInfo item in repeatedField)
 		{
-			bool  = false;
-			CampDiaryLevelItemUIController campDiaryLevelItemUIController = m_scenarioGrouItemPool.Allocate(out );
-			if ()
+			bool p = false;
+			CampDiaryLevelItemUIController campDiaryLevelItemUIController = m_scenarioGrouItemPool.Allocate(out p);
+			if (p)
 			{
 				campDiaryLevelItemUIController.EventOnOperationCb += CtrlOnEventOnOperationCb;
 				campDiaryLevelItemUIController.EventShowItemApproach += CtrlOnEventShowItemApproach;
@@ -153,9 +153,9 @@ public class CampDiaryStoryDetailUIController : UIControllerBase
 		}
 		if (!m_scenarioGroupConf.CompleteEventGroup)
 		{
-			bool _2 = false;
-			CampDiaryLevelItemUIController campDiaryLevelItemUIController2 = m_scenarioGrouItemPool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			CampDiaryLevelItemUIController campDiaryLevelItemUIController2 = m_scenarioGrouItemPool.Allocate(out p2);
+			if (p2)
 			{
 				campDiaryLevelItemUIController2.EventOnOperationCb += CtrlOnEventOnOperationCb;
 				campDiaryLevelItemUIController2.EventShowItemApproach += CtrlOnEventShowItemApproach;
@@ -164,56 +164,56 @@ public class CampDiaryStoryDetailUIController : UIControllerBase
 		}
 	}
 
-	private void CtrlOnEventShowItemApproach(ItemType _1, int _1, int _1)
+	private void CtrlOnEventShowItemApproach(ItemType p1, int p2, int p3)
 	{
 		if (EventShowItemApproach != null)
 		{
-			EventShowItemApproach(ItemType.ItemType_Currency, _1, _1);
+			EventShowItemApproach(ItemType.ItemType_Currency, p2, p3);
 		}
 	}
 
-	private void CtrlOnEventOnOperationCb(ConfigDataOperationInCamp _1)
+	private void CtrlOnEventOnOperationCb(ConfigDataOperationInCamp p1)
 	{
 		if (EventOnOperationCb != null)
 		{
-			EventOnOperationCb(_1);
+			EventOnOperationCb(p1);
 		}
 	}
 
 	private void ShowScenarioGroupReward()
 	{
-		int  = 0;
-		bool flag = m_playerContext.GamePlayer._0024DLD(m_scenarioGroupConf.ID, out );
-		if (m_playerContext.GamePlayer._0024dLD(m_scenarioGroupConf.ID))
+		int p = 0;
+		bool flag = m_playerContext.GamePlayer._0024FMD(m_scenarioGroupConf.ID, out p);
+		if (m_playerContext.GamePlayer._0024fMD(m_scenarioGroupConf.ID))
 		{
-			m_rewardGroup.SetToUIStateExtra("PlotHaveGeted", true);
+			m_rewardGroup.SetToUIStateExtra("PlotHaveGeted", p2: true);
 		}
 		else
 		{
-			m_rewardGroup.SetToUIStateExtra(flag ? "PlotGet" : "Plot", true);
+			m_rewardGroup.SetToUIStateExtra(flag ? "PlotGet" : "Plot", p2: true);
 		}
-		m_endImage.SetActiveSafely(_1: false);
+		m_endImage.SetActiveSafely(p2: false);
 		m_rewardButton.SetActiveSafely(flag);
 		ShowItems(m_scenarioGroupConf.Reward);
 		m_titleGroup1.SetActiveSafely(m_scenarioGroupConf.CompleteEventGroup);
 		m_rewardGroup.SetActiveSafely(m_scenarioGroupConf.CompleteEventGroup);
 	}
 
-	private void ShowItems(int _1)
+	private void ShowItems(int p1)
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out var _2);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out var p2);
 		for (int i = 0; i < m_itemLst.Count; i++)
 		{
 			CommonItemIconUIController commonItemIconUIController = m_itemLst.get_Item(i);
-			if (i < _2.Count)
+			if (i < p2.Count)
 			{
-				commonItemIconUIController.SetActiveSafely(_1: true);
-				commonItemIconUIController.SetItemInfo(_2.get_Item(i));
+				commonItemIconUIController.SetActiveSafely(p2: true);
+				commonItemIconUIController.SetItemInfo(p2.get_Item(i));
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}
 			else
 			{
-				commonItemIconUIController.SetActiveSafely(_1: false);
+				commonItemIconUIController.SetActiveSafely(p2: false);
 			}
 		}
 	}

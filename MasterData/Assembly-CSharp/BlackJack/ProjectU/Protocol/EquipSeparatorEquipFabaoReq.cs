@@ -112,15 +112,15 @@ public sealed class EquipSeparatorEquipFabaoReq : IMessage<EquipSeparatorEquipFa
 	}
 
 	[DebuggerNonUserCode]
-	public EquipSeparatorEquipFabaoReq(EquipSeparatorEquipFabaoReq _1)
+	public EquipSeparatorEquipFabaoReq(EquipSeparatorEquipFabaoReq p1)
 		: this()
 	{
-		ESType_ = _1.ESType_;
-		CharId_ = _1.CharId_;
-		FabaoId_ = _1.FabaoId_;
-		EnhanceSlot_ = _1.EnhanceSlot_;
-		Equip_ = _1.Equip_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ESType_ = p1.ESType_;
+		CharId_ = p1.CharId_;
+		FabaoId_ = p1.FabaoId_;
+		EnhanceSlot_ = p1.EnhanceSlot_;
+		Equip_ = p1.Equip_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class EquipSeparatorEquipFabaoReq : IMessage<EquipSeparatorEquipFa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as EquipSeparatorEquipFabaoReq);
+		return Equals(p1 as EquipSeparatorEquipFabaoReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(EquipSeparatorEquipFabaoReq _1)
+	public bool Equals(EquipSeparatorEquipFabaoReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ESType != _1.ESType)
+		if (ESType != p1.ESType)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (FabaoId != _1.FabaoId)
+		if (FabaoId != p1.FabaoId)
 		{
 			return false;
 		}
-		if (EnhanceSlot != _1.EnhanceSlot)
+		if (EnhanceSlot != p1.EnhanceSlot)
 		{
 			return false;
 		}
-		if (Equip != _1.Equip)
+		if (Equip != p1.Equip)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class EquipSeparatorEquipFabaoReq : IMessage<EquipSeparatorEquipFa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ESType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ESType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ESType);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharId);
 		}
 		if (FabaoId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FabaoId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FabaoId);
 		}
 		if (EnhanceSlot != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EnhanceSlot);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EnhanceSlot);
 		}
 		if (Equip)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(Equip);
+			p1.WriteRawTag(48);
+			p1.WriteBool(Equip);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class EquipSeparatorEquipFabaoReq : IMessage<EquipSeparatorEquipFa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(EquipSeparatorEquipFabaoReq _1)
+	public void MergeFrom(EquipSeparatorEquipFabaoReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ESType != 0)
+			if (p1.ESType != 0)
 			{
-				ESType = _1.ESType;
+				ESType = p1.ESType;
 			}
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.FabaoId != 0)
+			if (p1.FabaoId != 0)
 			{
-				FabaoId = _1.FabaoId;
+				FabaoId = p1.FabaoId;
 			}
-			if (_1.EnhanceSlot != 0)
+			if (p1.EnhanceSlot != 0)
 			{
-				EnhanceSlot = _1.EnhanceSlot;
+				EnhanceSlot = p1.EnhanceSlot;
 			}
-			if (_1.Equip)
+			if (p1.Equip)
 			{
-				Equip = _1.Equip;
+				Equip = p1.Equip;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ESType = _1.ReadInt32();
+				ESType = p1.ReadInt32();
 				break;
 			case 24u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 32u:
-				FabaoId = _1.ReadInt32();
+				FabaoId = p1.ReadInt32();
 				break;
 			case 40u:
-				EnhanceSlot = _1.ReadInt32();
+				EnhanceSlot = p1.ReadInt32();
 				break;
 			case 48u:
-				Equip = _1.ReadBool();
+				Equip = p1.ReadBool();
 				break;
 			}
 		}

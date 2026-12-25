@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class RankQueryItem
 {
 	[CompilerGenerated]
-	private DateTime _0024ToA;
+	private DateTime _0024MOA;
 
 	[CompilerGenerated]
-	private int _0024uoA;
+	private int _0024nOA;
 
 	[CompilerGenerated]
-	private int _0024UoA;
+	private int _0024NOA;
 
 	public DateTime QueryTime
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ToA;
+			return _0024MOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ToA = value;
+			_0024MOA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class RankQueryItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024uoA;
+			return _0024nOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uoA = value;
+			_0024nOA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class RankQueryItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024UoA;
+			return _0024NOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UoA = value;
+			_0024NOA = value;
 		}
 	}
 }

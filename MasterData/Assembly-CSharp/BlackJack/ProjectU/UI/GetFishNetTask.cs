@@ -12,11 +12,11 @@ public class GetFishNetTask : NetWorkTaskBase
 
 	private int m_score;
 
-	public GetFishNetTask(int _1, int _1, List<int> _1)
+	public GetFishNetTask(int p1, int p2, List<int> p3)
 	{
-		m_levelId = _1;
-		m_score = _1;
-		m_fish = _1;
+		m_levelId = p1;
+		m_score = p2;
+		m_fish = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,9 +34,9 @@ public class GetFishNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnItemUserAck(int _1, int _1, int _1, List<int> _1)
+	protected void OnItemUserAck(int p1, int p2, int p3, List<int> p4)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

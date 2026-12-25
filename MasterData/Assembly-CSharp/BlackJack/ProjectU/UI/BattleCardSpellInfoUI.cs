@@ -58,9 +58,9 @@ public class BattleCardSpellInfoUI : BattleCardDetailInfoUIBase
 
 	public const string m_resPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/CampBattleCommon_ABS/SearchGodFormationActorInfoPrefab_03.prefab";
 
-	public static BattleCardSpellInfoUI Create(Transform _1)
+	public static BattleCardSpellInfoUI Create(Transform p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<BattleCardSpellInfoUI>(Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/CampBattleCommon_ABS/SearchGodFormationActorInfoPrefab_03.prefab"), _1));
+		return GameObjectUtility.AddControllerToGameObject<BattleCardSpellInfoUI>(Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/CampBattleCommon_ABS/SearchGodFormationActorInfoPrefab_03.prefab"), p1));
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -69,60 +69,60 @@ public class BattleCardSpellInfoUI : BattleCardDetailInfoUIBase
 		m_skillDesText.OnLinkClick.RemoveAllListeners();
 		m_skillDesText.OnLinkClick.AddListener(OnClickLinkText);
 		m_skillDetailUIController = BattleSkillDescItemUIController.Create(m_dummy1.transform);
-		m_skillDetailUIController.SetActiveSafely(_1: false);
+		m_skillDetailUIController.SetActiveSafely(p2: false);
 		m_buffDetailUIController = BuffDescItemUIController.Create(m_dummy1.transform);
-		m_buffDetailUIController.SetActiveSafely(_1: false);
+		m_buffDetailUIController.SetActiveSafely(p2: false);
 		m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_skillDetailUIController.gameObject);
 		m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_buffDetailUIController.gameObject);
 	}
 
-	public override void RefreshUI(BattleCardInstanceInfo _1, bool _1)
+	public override void RefreshUI(BattleCardInstanceInfo p1, bool p2)
 	{
-		base.RefreshUI(_1, _1);
+		base.RefreshUI(p1, p2);
 		m_skillDesScrollView.ScrollToTop();
-		m_skillNameText.text = _1.SpellCardConfig.EffectName;
-		m_skillDesText.text = _1.SpellCardConfig.EffectDesc;
-		SouShenUIUtility.ShowSkillDescByInfoTool(_1.CardConfigId, m_durationValue, m_CategoryValue, m_skillRangeValue, m_AttackRangeValue, m_durationRoot, m_CategoryRoot, m_skillRangeRoot, m_AttackRangeRoot);
-		if (SouShenUIUtility.IsCastSkillSpellCard(_1.CardConfigId))
+		m_skillNameText.text = p1.SpellCardConfig.EffectName;
+		m_skillDesText.text = p1.SpellCardConfig.EffectDesc;
+		SouShenUIUtility.ShowSkillDescByInfoTool(p1.CardConfigId, m_durationValue, m_CategoryValue, m_skillRangeValue, m_AttackRangeValue, m_durationRoot, m_CategoryRoot, m_skillRangeRoot, m_AttackRangeRoot);
+		if (SouShenUIUtility.IsCastSkillSpellCard(p1.CardConfigId))
 		{
-			m_durationRoot.SetActiveSafely(_1: true);
-			m_AttackRangeRoot.SetActiveSafely(_1: true);
+			m_durationRoot.SetActiveSafely(p2: true);
+			m_AttackRangeRoot.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_durationRoot.SetActiveSafely(_1: false);
-			m_AttackRangeRoot.SetActiveSafely(_1: false);
+			m_durationRoot.SetActiveSafely(p2: false);
+			m_AttackRangeRoot.SetActiveSafely(p2: false);
 		}
 		UpdateLinkUIDummy();
 	}
 
-	public void RefreshRefinerSkill(ControllerId _1)
+	public void RefreshRefinerSkill(ControllerId p1)
 	{
 		m_selfIsRight = true;
-		m_leftRightUiState.SetToUIStateExtra(m_selfIsRight ? "Right" : "Left", true);
-		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024eUC(_1);
-		m_nameText.text = battleActorSouShenMonsterRefiner._0024yhA().SpellEffectName;
-		m_skillDesText.text = battleActorSouShenMonsterRefiner._0024yhA().SpellEffectDesc;
-		m_manaCostText.text = battleActorSouShenMonsterRefiner._0024YhA().ToString();
-		bool flag = BattleCardGameHelper.GetPlayerRefiner()._0024yhA().SpellEffects.IsNullOrEmpty();
+		m_leftRightUiState.SetToUIStateExtra(m_selfIsRight ? "Right" : "Left", p2: true);
+		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024EVC(p1);
+		m_nameText.text = battleActorSouShenMonsterRefiner._0024MHA().SpellEffectName;
+		m_skillDesText.text = battleActorSouShenMonsterRefiner._0024MHA().SpellEffectDesc;
+		m_manaCostText.text = battleActorSouShenMonsterRefiner._0024nHA().ToString();
+		bool flag = BattleCardGameHelper.GetPlayerRefiner()._0024MHA().SpellEffects.IsNullOrEmpty();
 		m_manaCostText.SetActiveSafely(!flag);
 		m_skillNameText.text = StringTableId.StringTableId_SouShenSkillTitle.GetString();
-		m_cardIcon.sprite = AssetUtility.GetSprite(battleActorSouShenMonsterRefiner._0024yhA().SepllIcon);
-		SouShenUIUtility.ShowRefinerSkillDescByInfoTool(_1, m_durationValue, m_CategoryValue, m_skillRangeValue, m_AttackRangeValue, m_durationRoot, m_CategoryRoot, m_skillRangeRoot, m_AttackRangeRoot);
+		m_cardIcon.sprite = AssetUtility.GetSprite(battleActorSouShenMonsterRefiner._0024MHA().SepllIcon);
+		SouShenUIUtility.ShowRefinerSkillDescByInfoTool(p1, m_durationValue, m_CategoryValue, m_skillRangeValue, m_AttackRangeValue, m_durationRoot, m_CategoryRoot, m_skillRangeRoot, m_AttackRangeRoot);
 		m_skillDesScrollView.ScrollToTop();
 		m_passiveTag.SetActiveSafely(flag);
 		UpdateLinkUIDummy();
 	}
 
-	private void OnClickLinkText(string _1, string _1)
+	private void OnClickLinkText(string p1, string p2)
 	{
-		if (int.TryParse(_1, out var result))
+		if (int.TryParse(p2, out var result))
 		{
-			if (_1 == "skill")
+			if (p1 == "skill")
 			{
-				m_skillDetailUIController.UpdateSkillInfoWithId(result, SkillTypeEnum.PositiveSkill, _1: false);
+				m_skillDetailUIController.UpdateSkillInfoWithId(result, SkillTypeEnum.PositiveSkill, p3: false);
 			}
-			else if (_1 == "buff")
+			else if (p1 == "buff")
 			{
 				m_buffDetailUIController.UpdateAndShow(result);
 			}

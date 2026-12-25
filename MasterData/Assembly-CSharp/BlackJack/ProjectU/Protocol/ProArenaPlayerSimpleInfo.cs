@@ -78,13 +78,13 @@ public sealed class ProArenaPlayerSimpleInfo : IMessage<ProArenaPlayerSimpleInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProArenaPlayerSimpleInfo(ProArenaPlayerSimpleInfo _1)
+	public ProArenaPlayerSimpleInfo(ProArenaPlayerSimpleInfo p1)
 		: this()
 	{
-		SimpeInfo_ = ((_1.SimpeInfo_ != null) ? _1.SimpeInfo_.Clone() : null);
-		ArenaPoints_ = _1.ArenaPoints_;
-		DefensiveBattlePower_ = _1.DefensiveBattlePower_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SimpeInfo_ = ((p1.SimpeInfo_ != null) ? p1.SimpeInfo_.Clone() : null);
+		ArenaPoints_ = p1.ArenaPoints_;
+		DefensiveBattlePower_ = p1.DefensiveBattlePower_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProArenaPlayerSimpleInfo : IMessage<ProArenaPlayerSimpleInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProArenaPlayerSimpleInfo);
+		return Equals(p1 as ProArenaPlayerSimpleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProArenaPlayerSimpleInfo _1)
+	public bool Equals(ProArenaPlayerSimpleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(SimpeInfo, _1.SimpeInfo))
+		if (!object.Equals(SimpeInfo, p1.SimpeInfo))
 		{
 			return false;
 		}
-		if (ArenaPoints != _1.ArenaPoints)
+		if (ArenaPoints != p1.ArenaPoints)
 		{
 			return false;
 		}
-		if (DefensiveBattlePower != _1.DefensiveBattlePower)
+		if (DefensiveBattlePower != p1.DefensiveBattlePower)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProArenaPlayerSimpleInfo : IMessage<ProArenaPlayerSimpleInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SimpeInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(SimpeInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(SimpeInfo);
 		}
 		if (ArenaPoints != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteUInt32(ArenaPoints);
+			p1.WriteRawTag(16);
+			p1.WriteUInt32(ArenaPoints);
 		}
 		if (DefensiveBattlePower != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(DefensiveBattlePower);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(DefensiveBattlePower);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class ProArenaPlayerSimpleInfo : IMessage<ProArenaPlayerSimpleInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProArenaPlayerSimpleInfo _1)
+	public void MergeFrom(ProArenaPlayerSimpleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.SimpeInfo_ != null)
+		if (p1.SimpeInfo_ != null)
 		{
 			if (SimpeInfo_ == null)
 			{
 				SimpeInfo_ = new ProPlayerSimplestInfo();
 			}
-			SimpeInfo.MergeFrom(_1.SimpeInfo);
+			SimpeInfo.MergeFrom(p1.SimpeInfo);
 		}
-		if (_1.ArenaPoints != 0)
+		if (p1.ArenaPoints != 0)
 		{
-			ArenaPoints = _1.ArenaPoints;
+			ArenaPoints = p1.ArenaPoints;
 		}
-		if (_1.DefensiveBattlePower != 0)
+		if (p1.DefensiveBattlePower != 0)
 		{
-			DefensiveBattlePower = _1.DefensiveBattlePower;
+			DefensiveBattlePower = p1.DefensiveBattlePower;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (SimpeInfo_ == null)
 				{
 					SimpeInfo_ = new ProPlayerSimplestInfo();
 				}
-				_1.ReadMessage(SimpeInfo_);
+				p1.ReadMessage(SimpeInfo_);
 				break;
 			case 16u:
-				ArenaPoints = _1.ReadUInt32();
+				ArenaPoints = p1.ReadUInt32();
 				break;
 			case 24u:
-				DefensiveBattlePower = _1.ReadInt32();
+				DefensiveBattlePower = p1.ReadInt32();
 				break;
 			}
 		}

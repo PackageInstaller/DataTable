@@ -23,9 +23,9 @@ public class JiuRuProAffixTagItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_affixId = _1;
+		m_affixId = p1;
 		ConfigDataJiuRuProAffixInfo configDataJiuRuProAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuRuProAffixInfo(m_affixId);
 		if (configDataJiuRuProAffixInfo != null)
 		{

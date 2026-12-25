@@ -11,10 +11,10 @@ public sealed class CharacterSkinChangeNetTask : NetWorkTaskBase
 
 	public int CharId => m_charId;
 
-	public CharacterSkinChangeNetTask(int _1, int _1)
+	public CharacterSkinChangeNetTask(int p1, int p2)
 	{
-		m_charId = _1;
-		m_skinId = _1;
+		m_charId = p1;
+		m_skinId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -35,11 +35,11 @@ public sealed class CharacterSkinChangeNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCharSkinChange(int _1, int _1, int _1)
+	private void OnCharSkinChange(int p1, int p2, int p3)
 	{
-		Result = _1;
-		m_charId = _1;
-		m_skinId = _1;
+		Result = p1;
+		m_charId = p2;
+		m_skinId = p3;
 		Stop();
 	}
 

@@ -2,23 +2,23 @@ namespace behaviac;
 
 public class ComputeValueShort : IComputeValue<short>, IComputeValue
 {
-	public short _0024dYc(short _1, short _1)
+	public short _0024yzc(short p1, short p2)
 	{
-		return (short)(_1 + _1);
+		return (short)(p1 + p2);
 	}
 
-	public short _0024DYc(short _1, short _1)
+	public short _0024Yzc(short p1, short p2)
 	{
-		return (short)(_1 - _1);
+		return (short)(p1 - p2);
 	}
 
-	public short _0024eYc(short _1, short _1)
+	public short _0024zzc(short p1, short p2)
 	{
-		return (short)(_1 * _1);
+		return (short)(p1 * p2);
 	}
 
-	public short _0024EYc(short _1, short _1)
+	public short _0024Zzc(short p1, short p2)
 	{
-		return (short)(_1 / _1);
+		return (short)(p1 / p2);
 	}
 }

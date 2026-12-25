@@ -42,13 +42,13 @@ public class BattleResultChallengeRefreshUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BattleResultChallengeRefreshUITask StartTask(BattleResultDataCollection _1, int _1, Action<bool> _1)
+	public static BattleResultChallengeRefreshUITask StartTask(BattleResultDataCollection p1, int p2, Action<bool> p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BattleResultChallengeRefreshUITask).Name);
-		uIIntentCustom.SetParam("levelId", _1);
-		uIIntentCustom.SetParam("collection", _1);
-		uIIntentCustom.SetParam("actionOnEnd", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is BattleResultChallengeRefreshUITask result))
+		uIIntentCustom.SetParam("levelId", p2);
+		uIIntentCustom.SetParam("collection", p1);
+		uIIntentCustom.SetParam("actionOnEnd", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is BattleResultChallengeRefreshUITask result))
 		{
 			Debug.LogError("start BattleResultChallengeRefreshUITask error! ");
 			return null;
@@ -56,29 +56,29 @@ public class BattleResultChallengeRefreshUITask : UITask
 		return result;
 	}
 
-	public BattleResultChallengeRefreshUITask(string _1)
-		: base(_1)
+	public BattleResultChallengeRefreshUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_levelId = _1.GetStructParam<int>("levelId");
-		m_collection = _1.GetClassParam<BattleResultDataCollection>("collection");
-		m_actionOnEnd = _1.GetClassParam<Action<bool>>("actionOnEnd");
+		m_levelId = p1.GetStructParam<int>("levelId");
+		m_collection = p1.GetClassParam<BattleResultDataCollection>("collection");
+		m_actionOnEnd = p1.GetClassParam<Action<bool>>("actionOnEnd");
 	}
 
 	protected override void InitAllUIControllers()
@@ -130,7 +130,7 @@ public class BattleResultChallengeRefreshUITask : UITask
 		m_mainCtrl.PlayClose(() =>
 		{
 			Stop();
-			HandleEnd(_1: true);
+			HandleEnd(p1: true);
 		});
 	}
 
@@ -139,15 +139,15 @@ public class BattleResultChallengeRefreshUITask : UITask
 		m_mainCtrl.PlayClose(() =>
 		{
 			Stop();
-			HandleEnd(_1: false);
+			HandleEnd(p1: false);
 		});
 	}
 
-	private void HandleEnd(bool _1)
+	private void HandleEnd(bool p1)
 	{
 		if (m_actionOnEnd != null)
 		{
-			m_actionOnEnd(_1);
+			m_actionOnEnd(p1);
 		}
 	}
 }

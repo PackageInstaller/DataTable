@@ -134,28 +134,28 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
-	public int GetMaxLevel(int _1)
+	public int GetMaxLevel(int p1)
 	{
 		if (MaxLevel.Count == 0)
 		{
 			return 1;
 		}
-		if (_1 < MaxLevel.Count)
+		if (p1 < MaxLevel.Count)
 		{
-			return MaxLevel.get_Item(_1);
+			return MaxLevel.get_Item(p1);
 		}
 		return MaxLevel.get_Item(MaxLevel.Count - 1);
 	}
 
-	public ConfigDataSBSectHuanShouCrystalEvolutionInfo GetEvolutionDataByEvolveTimes(int _1)
+	public ConfigDataSBSectHuanShouCrystalEvolutionInfo GetEvolutionDataByEvolveTimes(int p1)
 	{
-		if (_1 - 1 >= m_huanshouCrystalEvolutionInfoList.Count)
+		if (p1 - 1 >= m_huanshouCrystalEvolutionInfoList.Count)
 		{
 			return null;
 		}
-		return m_huanshouCrystalEvolutionInfoList.get_Item(_1 - 1);
+		return m_huanshouCrystalEvolutionInfoList.get_Item(p1 - 1);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,18 +164,18 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSBSectHuanShouCrystalInfo(ConfigDataSBSectHuanShouCrystalInfo _1)
+	public ConfigDataSBSectHuanShouCrystalInfo(ConfigDataSBSectHuanShouCrystalInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Type_ = _1.Type_;
-		MaxLevel_ = _1.MaxLevel_.Clone();
-		InitialElemValue_ = _1.InitialElemValue_;
-		InitialStatus_ = _1.InitialStatus_.Clone();
-		StatusGrowthRate_ = _1.StatusGrowthRate_.Clone();
-		EvolutionData_ = _1.EvolutionData_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Type_ = p1.Type_;
+		MaxLevel_ = p1.MaxLevel_.Clone();
+		InitialElemValue_ = p1.InitialElemValue_;
+		InitialStatus_ = p1.InitialStatus_.Clone();
+		StatusGrowthRate_ = p1.StatusGrowthRate_.Clone();
+		EvolutionData_ = p1.EvolutionData_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -185,55 +185,55 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSBSectHuanShouCrystalInfo);
+		return Equals(p1 as ConfigDataSBSectHuanShouCrystalInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSBSectHuanShouCrystalInfo _1)
+	public bool Equals(ConfigDataSBSectHuanShouCrystalInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (!MaxLevel_.Equals(_1.MaxLevel_))
+		if (!MaxLevel_.Equals(p1.MaxLevel_))
 		{
 			return false;
 		}
-		if (InitialElemValue != _1.InitialElemValue)
+		if (InitialElemValue != p1.InitialElemValue)
 		{
 			return false;
 		}
-		if (!InitialStatus_.Equals(_1.InitialStatus_))
+		if (!InitialStatus_.Equals(p1.InitialStatus_))
 		{
 			return false;
 		}
-		if (!StatusGrowthRate_.Equals(_1.StatusGrowthRate_))
+		if (!StatusGrowthRate_.Equals(p1.StatusGrowthRate_))
 		{
 			return false;
 		}
-		if (!EvolutionData_.Equals(_1.EvolutionData_))
+		if (!EvolutionData_.Equals(p1.EvolutionData_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -274,35 +274,35 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Type != SBSectHuanShouCrystalType.SBSectHuanShouCrystalType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Type);
 		}
-		MaxLevel_.WriteTo(_1, _repeated_MaxLevel_codec);
+		MaxLevel_.WriteTo(p1, _repeated_MaxLevel_codec);
 		if (InitialElemValue != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(InitialElemValue);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(InitialElemValue);
 		}
-		InitialStatus_.WriteTo(_1, _repeated_InitialStatus_codec);
-		StatusGrowthRate_.WriteTo(_1, _repeated_StatusGrowthRate_codec);
-		EvolutionData_.WriteTo(_1, _repeated_EvolutionData_codec);
+		InitialStatus_.WriteTo(p1, _repeated_InitialStatus_codec);
+		StatusGrowthRate_.WriteTo(p1, _repeated_StatusGrowthRate_codec);
+		EvolutionData_.WriteTo(p1, _repeated_EvolutionData_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -338,24 +338,24 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSBSectHuanShouCrystalInfo _1)
+	public void MergeFrom(ConfigDataSBSectHuanShouCrystalInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Type != SBSectHuanShouCrystalType.SBSectHuanShouCrystalType_None)
+		if (p1.Type != SBSectHuanShouCrystalType.SBSectHuanShouCrystalType_None)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
 		if (MaxLevel_ == CommonFields.DefaultInts)
 		{
 			MaxLevel_ = CommonFields.TempInts;
-			MaxLevel_.Add(_1.MaxLevel_);
+			MaxLevel_.Add(p1.MaxLevel_);
 			if (MaxLevel_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -367,16 +367,16 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 		}
 		else
 		{
-			MaxLevel_.Add(_1.MaxLevel_);
+			MaxLevel_.Add(p1.MaxLevel_);
 		}
-		if (_1.InitialElemValue != 0)
+		if (p1.InitialElemValue != 0)
 		{
-			InitialElemValue = _1.InitialElemValue;
+			InitialElemValue = p1.InitialElemValue;
 		}
 		if (InitialStatus_ == CommonFields.DefaultInts)
 		{
 			InitialStatus_ = CommonFields.TempInts;
-			InitialStatus_.Add(_1.InitialStatus_);
+			InitialStatus_.Add(p1.InitialStatus_);
 			if (InitialStatus_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -388,12 +388,12 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 		}
 		else
 		{
-			InitialStatus_.Add(_1.InitialStatus_);
+			InitialStatus_.Add(p1.InitialStatus_);
 		}
 		if (StatusGrowthRate_ == CommonFields.DefaultInts)
 		{
 			StatusGrowthRate_ = CommonFields.TempInts;
-			StatusGrowthRate_.Add(_1.StatusGrowthRate_);
+			StatusGrowthRate_.Add(p1.StatusGrowthRate_);
 			if (StatusGrowthRate_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -405,12 +405,12 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 		}
 		else
 		{
-			StatusGrowthRate_.Add(_1.StatusGrowthRate_);
+			StatusGrowthRate_.Add(p1.StatusGrowthRate_);
 		}
 		if (EvolutionData_ == CommonFields.DefaultInts)
 		{
 			EvolutionData_ = CommonFields.TempInts;
-			EvolutionData_.Add(_1.EvolutionData_);
+			EvolutionData_.Add(p1.EvolutionData_);
 			if (EvolutionData_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -422,38 +422,38 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 		}
 		else
 		{
-			EvolutionData_.Add(_1.EvolutionData_);
+			EvolutionData_.Add(p1.EvolutionData_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Type_ = (SBSectHuanShouCrystalType)_1.ReadEnum();
+				Type_ = (SBSectHuanShouCrystalType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (MaxLevel_ == CommonFields.DefaultInts)
 				{
 					MaxLevel_ = CommonFields.TempInts;
-					MaxLevel_.AddEntriesFrom(_1, _repeated_MaxLevel_codec);
+					MaxLevel_.AddEntriesFrom(p1, _repeated_MaxLevel_codec);
 					if (MaxLevel_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -465,18 +465,18 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 				}
 				else
 				{
-					MaxLevel_.AddEntriesFrom(_1, _repeated_MaxLevel_codec);
+					MaxLevel_.AddEntriesFrom(p1, _repeated_MaxLevel_codec);
 				}
 				break;
 			case 40u:
-				InitialElemValue = _1.ReadInt32();
+				InitialElemValue = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (InitialStatus_ == CommonFields.DefaultInts)
 				{
 					InitialStatus_ = CommonFields.TempInts;
-					InitialStatus_.AddEntriesFrom(_1, _repeated_InitialStatus_codec);
+					InitialStatus_.AddEntriesFrom(p1, _repeated_InitialStatus_codec);
 					if (InitialStatus_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -488,7 +488,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 				}
 				else
 				{
-					InitialStatus_.AddEntriesFrom(_1, _repeated_InitialStatus_codec);
+					InitialStatus_.AddEntriesFrom(p1, _repeated_InitialStatus_codec);
 				}
 				break;
 			case 56u:
@@ -496,7 +496,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 				if (StatusGrowthRate_ == CommonFields.DefaultInts)
 				{
 					StatusGrowthRate_ = CommonFields.TempInts;
-					StatusGrowthRate_.AddEntriesFrom(_1, _repeated_StatusGrowthRate_codec);
+					StatusGrowthRate_.AddEntriesFrom(p1, _repeated_StatusGrowthRate_codec);
 					if (StatusGrowthRate_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -508,7 +508,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 				}
 				else
 				{
-					StatusGrowthRate_.AddEntriesFrom(_1, _repeated_StatusGrowthRate_codec);
+					StatusGrowthRate_.AddEntriesFrom(p1, _repeated_StatusGrowthRate_codec);
 				}
 				break;
 			case 64u:
@@ -516,7 +516,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 				if (EvolutionData_ == CommonFields.DefaultInts)
 				{
 					EvolutionData_ = CommonFields.TempInts;
-					EvolutionData_.AddEntriesFrom(_1, _repeated_EvolutionData_codec);
+					EvolutionData_.AddEntriesFrom(p1, _repeated_EvolutionData_codec);
 					if (EvolutionData_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -528,11 +528,11 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 				}
 				else
 				{
-					EvolutionData_.AddEntriesFrom(_1, _repeated_EvolutionData_codec);
+					EvolutionData_.AddEntriesFrom(p1, _repeated_EvolutionData_codec);
 				}
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

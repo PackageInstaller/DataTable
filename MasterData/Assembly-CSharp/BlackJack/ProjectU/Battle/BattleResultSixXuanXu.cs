@@ -28,8 +28,8 @@ public class BattleResultSixXuanXu : BattleResultLocal
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer != null)
 		{
-			m_levelId = gamePlayer._0024IJd(0);
-			m_entryId = gamePlayer._0024IJd(2);
+			m_levelId = gamePlayer._0024KKd(0);
+			m_entryId = gamePlayer._0024KKd(2);
 			m_levelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(m_levelId);
 			m_isChallengeLevel = SixXuanXuUtil.IsChallengeLevel(m_levelInfo);
 		}
@@ -48,10 +48,10 @@ public class BattleResultSixXuanXu : BattleResultLocal
 		return true;
 	}
 
-	protected override void OnBattleFinishNetTaskStop(Task _1)
+	protected override void OnBattleFinishNetTaskStop(Task p1)
 	{
-		base.OnBattleFinishNetTaskStop(_1);
-		if (_1 is SixXuanXuBattleFinishNetTask { Result: 0 } sixXuanXuBattleFinishNetTask && m_collection != null)
+		base.OnBattleFinishNetTaskStop(p1);
+		if (p1 is SixXuanXuBattleFinishNetTask { Result: 0 } sixXuanXuBattleFinishNetTask && m_collection != null)
 		{
 			m_collection.SetIntParam("sixXuanXuEntryId", m_entryId);
 			m_collection.SetIntParam("sixXuanXuLevelId", m_levelId);
@@ -80,9 +80,9 @@ public class BattleResultSixXuanXu : BattleResultLocal
 		}
 	}
 
-	private void OnNetTaskEnd(Task _1)
+	private void OnNetTaskEnd(Task p1)
 	{
-		if (_1 is SixXuanXuBattleStartNetTask sixXuanXuBattleStartNetTask)
+		if (p1 is SixXuanXuBattleStartNetTask sixXuanXuBattleStartNetTask)
 		{
 			HandleRestartBattleNetTask(sixXuanXuBattleStartNetTask.IsNetworkError, sixXuanXuBattleStartNetTask.Result);
 		}
@@ -94,11 +94,11 @@ public class BattleResultSixXuanXu : BattleResultLocal
 		{
 			return 0;
 		}
-		string text = ((GameStaticVar.gamePlayer == null) ? string.Empty : GameStaticVar.gamePlayer._0024ojD());
+		string p = ((GameStaticVar.gamePlayer == null) ? string.Empty : GameStaticVar.gamePlayer._0024qkD());
 		if (m_levelInfo != null && m_levelInfo.LevelType == SixXuanXuLevelType.SixXuanXuLevelType_ChallengeAOE)
 		{
-			return m_collection.statInfo._0024nEb(text);
+			return m_collection.statInfo._0024tfb(p);
 		}
-		return m_collection.statInfo._0024NEb(text);
+		return m_collection.statInfo._0024Tfb(p);
 	}
 }

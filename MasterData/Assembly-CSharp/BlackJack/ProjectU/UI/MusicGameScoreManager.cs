@@ -70,11 +70,11 @@ public class MusicGameScoreManager
 		}
 	}
 
-	public void SetComboMax(int _1)
+	public void SetComboMax(int p1)
 	{
-		if (_1 > m_comboMax.Value)
+		if (p1 > m_comboMax.Value)
 		{
-			m_comboMax.Value = _1;
+			m_comboMax.Value = p1;
 		}
 	}
 
@@ -97,12 +97,12 @@ public class MusicGameScoreManager
 		m_hitSum.Value++;
 	}
 
-	public void AddScore(int _1)
+	public void AddScore(int p1)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
 			int value = m_score.Value;
-			m_score.Value += _1;
+			m_score.Value += p1;
 			if (OnScoreChanged != null)
 			{
 				OnScoreChanged(m_score.Value, value);
@@ -110,18 +110,18 @@ public class MusicGameScoreManager
 		}
 	}
 
-	public void AddScore(float _1)
+	public void AddScore(float p1)
 	{
-		int num = Mathf.CeilToInt(_1);
-		AddScore(num);
+		int p2 = Mathf.CeilToInt(p1);
+		AddScore(p2);
 	}
 
-	public void AddScoreGeneral(MusicalNoteType _1, MusicalEvaluateType _1, int _1)
+	public void AddScoreGeneral(MusicalNoteType p1, MusicalEvaluateType p2, int p3)
 	{
-		int scoreValue = MusicGameHelper.GetScoreValue(_1, _1);
-		if (MusicGameHelper.IsHitMusicalNote(_1))
+		int scoreValue = MusicGameHelper.GetScoreValue(p1, p2);
+		if (MusicGameHelper.IsHitMusicalNote(p1))
 		{
-			if (_1 == 1)
+			if (p3 == 1)
 			{
 				AddScore(scoreValue);
 			}
@@ -132,32 +132,32 @@ public class MusicGameScoreManager
 		}
 	}
 
-	public void AddScoreForCombo(int _1)
+	public void AddScoreForCombo(int p1)
 	{
-		int num = MusicGameHelper.CalculateComboScore(_1);
-		AddScore(num);
+		int p2 = MusicGameHelper.CalculateComboScore(p1);
+		AddScore(p2);
 	}
 
-	public void AddScoreForHit(int _1, int _1)
+	public void AddScoreForHit(int p1, int p2)
 	{
-		float num = MusicGameHelper.CalculateHitScore(_1, _1);
-		AddScore(num);
+		float p3 = MusicGameHelper.CalculateHitScore(p1, p2);
+		AddScore(p3);
 	}
 
-	public void AddEvaluate(MusicalNoteType _1, MusicGamePointerEvt _1, int _1, MusicalEvaluateType _1, int _1 = 1)
+	public void AddEvaluate(MusicalNoteType p1, MusicGamePointerEvt p2, int p3, MusicalEvaluateType p4, int p5 = 1)
 	{
-		if (!m_evaluateDic.ContainsKey(_1))
+		if (!m_evaluateDic.ContainsKey(p4))
 		{
-			m_evaluateDic.Add(_1, new Dictionary<MusicalNoteType, int>(7));
+			m_evaluateDic.Add(p4, new Dictionary<MusicalNoteType, int>(7));
 		}
-		if (!m_evaluateDic.get_Item(_1).ContainsKey(_1))
+		if (!m_evaluateDic.get_Item(p4).ContainsKey(p1))
 		{
-			m_evaluateDic.get_Item(_1).Add(_1, 0);
+			m_evaluateDic.get_Item(p4).Add(p1, 0);
 		}
 		bool flag = false;
-		if (MusicGameHelper.IsHitMusicalNote(_1))
+		if (MusicGameHelper.IsHitMusicalNote(p1))
 		{
-			if ((_1 <= 0 && _1 == MusicalEvaluateType.MusicalEvaluateType_Miss) || _1 == 1)
+			if ((p3 <= 0 && p4 == MusicalEvaluateType.MusicalEvaluateType_Miss) || p3 == 1)
 			{
 				flag = true;
 			}
@@ -168,23 +168,23 @@ public class MusicGameScoreManager
 		}
 		if (flag)
 		{
-			int evaluateCount = GetEvaluateCount(_1);
-			m_evaluateDic.get_Item(_1).get_Item(_1) += _1;
-			int evaluateCount2 = GetEvaluateCount(_1);
+			int evaluateCount = GetEvaluateCount(p4);
+			m_evaluateDic.get_Item(p4).get_Item(p1) += p5;
+			int evaluateCount2 = GetEvaluateCount(p4);
 			if (OnEvaluateChanged != null)
 			{
-				OnEvaluateChanged(_1, _1, evaluateCount2, evaluateCount, _1);
+				OnEvaluateChanged(p4, p1, evaluateCount2, evaluateCount, p2);
 			}
 		}
 	}
 
-	public int GetEvaluateCount(MusicalEvaluateType _1)
+	public int GetEvaluateCount(MusicalEvaluateType p1)
 	{
-		if (!m_evaluateDic.ContainsKey(_1))
+		if (!m_evaluateDic.ContainsKey(p1))
 		{
 			return 0;
 		}
-		Dictionary<MusicalNoteType, int> dictionary = m_evaluateDic.get_Item(_1);
+		Dictionary<MusicalNoteType, int> dictionary = m_evaluateDic.get_Item(p1);
 		if (dictionary == null)
 		{
 			return 0;
@@ -197,18 +197,18 @@ public class MusicGameScoreManager
 		return num;
 	}
 
-	public int GetEvaluateCountByNote(MusicalEvaluateType _1, MusicalNoteType _1)
+	public int GetEvaluateCountByNote(MusicalEvaluateType p1, MusicalNoteType p2)
 	{
-		if (!m_evaluateDic.ContainsKey(_1))
+		if (!m_evaluateDic.ContainsKey(p1))
 		{
 			return 0;
 		}
-		Dictionary<MusicalNoteType, int> dictionary = m_evaluateDic.get_Item(_1);
-		if (dictionary == null || !dictionary.ContainsKey(_1))
+		Dictionary<MusicalNoteType, int> dictionary = m_evaluateDic.get_Item(p1);
+		if (dictionary == null || !dictionary.ContainsKey(p2))
 		{
 			return 0;
 		}
-		return dictionary.get_Item(_1);
+		return dictionary.get_Item(p2);
 	}
 
 	public void ResetAllEvaluates()

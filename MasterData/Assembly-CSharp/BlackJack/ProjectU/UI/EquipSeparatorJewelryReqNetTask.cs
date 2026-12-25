@@ -18,13 +18,13 @@ public class EquipSeparatorJewelryReqNetTask : NetWorkTaskBase<EquipSeparatorJew
 
 	public List<int> m_effectCharIds;
 
-	public EquipSeparatorJewelryReqNetTask(EquipSeparatorType _1, int _1, int _1, long _1, bool _1)
+	public EquipSeparatorJewelryReqNetTask(EquipSeparatorType p1, int p2, int p3, long p4, bool p5)
 	{
-		m_equipSeparatorType = _1;
-		m_charId = _1;
-		m_equipType = _1;
-		m_scrollInstanceId = _1;
-		m_isEquip = _1;
+		m_equipSeparatorType = p1;
+		m_charId = p2;
+		m_equipType = p3;
+		m_scrollInstanceId = p4;
+		m_isEquip = p5;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -45,10 +45,10 @@ public class EquipSeparatorJewelryReqNetTask : NetWorkTaskBase<EquipSeparatorJew
 		return GameStaticVar.playerContext.SendEquipSeparatorEquipScrollReq(m_equipSeparatorType, m_charId, m_equipType, m_scrollInstanceId, m_isEquip);
 	}
 
-	protected void OnEquipSkillAck(int _1, EquipSeparatorType _1, int _1, int _1, long _1, bool _1, List<int> _1)
+	protected void OnEquipSkillAck(int p1, EquipSeparatorType p2, int p3, int p4, long p5, bool p6, List<int> p7)
 	{
-		Result = _1;
-		m_effectCharIds = _1;
+		Result = p1;
+		m_effectCharIds = p7;
 		OnTransactionComplete();
 	}
 }

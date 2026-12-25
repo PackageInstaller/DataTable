@@ -22,7 +22,7 @@ public class SerializableDictionaryBase<TKey, TValue> : DrawableDictionary, IDic
 	[SerializeField]
 	private TValue[] _values;
 
-	public TValue this[TKey _1]
+	public TValue this[TKey p1]
 	{
 		get
 		{
@@ -30,7 +30,7 @@ public class SerializableDictionaryBase<TKey, TValue> : DrawableDictionary, IDic
 			{
 				throw new KeyNotFoundException();
 			}
-			return _dict.get_Item(_1);
+			return _dict.get_Item(p1);
 		}
 		set
 		{
@@ -38,7 +38,7 @@ public class SerializableDictionaryBase<TKey, TValue> : DrawableDictionary, IDic
 			{
 				_dict = new Dictionary<TKey, TValue>();
 			}
-			_dict.set_Item(_1, value);
+			_dict.set_Item(p1, value);
 		}
 	}
 
@@ -80,9 +80,9 @@ public class SerializableDictionaryBase<TKey, TValue> : DrawableDictionary, IDic
 
 	bool ICollection<KeyValuePair<TKey, TValue>>.IsReadOnly => false;
 
-	public void CopyFrom(IDictionary<TKey, TValue> _1)
+	public void CopyFrom(IDictionary<TKey, TValue> p1)
 	{
-		foreach (KeyValuePair<TKey, TValue> item in _1)
+		foreach (KeyValuePair<TKey, TValue> item in p1)
 		{
 			if (ContainsKey(item.Key))
 			{
@@ -95,27 +95,27 @@ public class SerializableDictionaryBase<TKey, TValue> : DrawableDictionary, IDic
 		}
 	}
 
-	public void CopyFrom(object _1)
+	public void CopyFrom(object p1)
 	{
-		if (_1 is Dictionary<TKey, TValue> dictionary)
+		if (p1 is Dictionary<TKey, TValue> p2)
 		{
-			CopyFrom(dictionary);
+			CopyFrom(p2);
 		}
 	}
 
-	public void CopyTo(IDictionary<TKey, TValue> _1)
+	public void CopyTo(IDictionary<TKey, TValue> p1)
 	{
 		using Dictionary<TKey, TValue>.Enumerator enumerator = GetEnumerator();
 		while (enumerator.MoveNext())
 		{
 			KeyValuePair<TKey, TValue> current = enumerator.Current;
-			if (_1.ContainsKey(current.Key))
+			if (p1.ContainsKey(current.Key))
 			{
-				_1.set_Item(current.Key, current.Value);
+				p1.set_Item(current.Key, current.Value);
 			}
 			else
 			{
-				_1.Add(current.Key, current.Value);
+				p1.Add(current.Key, current.Value);
 			}
 		}
 	}
@@ -132,16 +132,16 @@ public class SerializableDictionaryBase<TKey, TValue> : DrawableDictionary, IDic
 		return dictionary;
 	}
 
-	public bool ContainsValue(TValue _1)
+	public bool ContainsValue(TValue p1)
 	{
 		if (_dict == null)
 		{
 			return false;
 		}
-		return _dict.ContainsValue(_1);
+		return _dict.ContainsValue(p1);
 	}
 
-	public void Add(TKey _1, TValue _1)
+	public void Add(TKey p1, TValue p2)
 	{
 		if (_dict == null)
 		{
@@ -151,8 +151,8 @@ public class SerializableDictionaryBase<TKey, TValue> : DrawableDictionary, IDic
 		{
 			_keyValues = new List<TKey>();
 		}
-		_keyValues.Add(_1);
-		_dict.Add(_1, _1);
+		_keyValues.Add(p1);
+		_dict.Add(p1, p2);
 	}
 
 	public void Clear()
@@ -163,67 +163,67 @@ public class SerializableDictionaryBase<TKey, TValue> : DrawableDictionary, IDic
 		}
 	}
 
-	public bool ContainsKey(TKey _1)
+	public bool ContainsKey(TKey p1)
 	{
 		if (_dict == null)
 		{
 			return false;
 		}
-		return _dict.ContainsKey(_1);
+		return _dict.ContainsKey(p1);
 	}
 
-	public bool Remove(TKey _1)
+	public bool Remove(TKey p1)
 	{
 		if (_dict == null)
 		{
 			return false;
 		}
-		return _dict.Remove(_1);
+		return _dict.Remove(p1);
 	}
 
-	public bool TryGetValue(TKey _1, out TValue _1)
+	public bool TryGetValue(TKey p1, out TValue p2)
 	{
 		if (_dict == null)
 		{
-			_1 = default;
+			p2 = default;
 			return false;
 		}
-		return _dict.TryGetValue(_1, out _1);
+		return _dict.TryGetValue(p1, out p2);
 	}
 
-	void ICollection<KeyValuePair<TKey, TValue>>.Add(KeyValuePair<TKey, TValue> _1)
+	void ICollection<KeyValuePair<TKey, TValue>>.Add(KeyValuePair<TKey, TValue> p1)
 	{
 		if (_dict == null)
 		{
 			_dict = new Dictionary<TKey, TValue>();
 		}
-		((ICollection<KeyValuePair<TKey, TValue>>)_dict).Add(_1);
+		((ICollection<KeyValuePair<TKey, TValue>>)_dict).Add(p1);
 	}
 
-	bool ICollection<KeyValuePair<TKey, TValue>>.Contains(KeyValuePair<TKey, TValue> _1)
+	bool ICollection<KeyValuePair<TKey, TValue>>.Contains(KeyValuePair<TKey, TValue> p1)
 	{
 		if (_dict == null)
 		{
 			return false;
 		}
-		return ((ICollection<KeyValuePair<TKey, TValue>>)_dict).Contains(_1);
+		return ((ICollection<KeyValuePair<TKey, TValue>>)_dict).Contains(p1);
 	}
 
-	void ICollection<KeyValuePair<TKey, TValue>>.CopyTo(KeyValuePair<TKey, TValue>[] _1, int _1)
+	void ICollection<KeyValuePair<TKey, TValue>>.CopyTo(KeyValuePair<TKey, TValue>[] p1, int p2)
 	{
 		if (_dict != null)
 		{
-			((ICollection<KeyValuePair<TKey, TValue>>)_dict).CopyTo(_1, _1);
+			((ICollection<KeyValuePair<TKey, TValue>>)_dict).CopyTo(p1, p2);
 		}
 	}
 
-	bool ICollection<KeyValuePair<TKey, TValue>>.Remove(KeyValuePair<TKey, TValue> _1)
+	bool ICollection<KeyValuePair<TKey, TValue>>.Remove(KeyValuePair<TKey, TValue> p1)
 	{
 		if (_dict == null)
 		{
 			return false;
 		}
-		return ((ICollection<KeyValuePair<TKey, TValue>>)_dict).Remove(_1);
+		return ((ICollection<KeyValuePair<TKey, TValue>>)_dict).Remove(p1);
 	}
 
 	public Dictionary<TKey, TValue>.Enumerator GetEnumerator()

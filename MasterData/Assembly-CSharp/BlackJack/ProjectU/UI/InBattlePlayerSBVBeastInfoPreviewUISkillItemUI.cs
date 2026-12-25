@@ -20,33 +20,33 @@ public class InBattlePlayerSBVBeastInfoPreviewUISkillItemUI : UIControllerBase
 	[AutoBind("./NumGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_numGroup;
 
-	public void Refresh(int _1)
+	public void Refresh(int p1)
 	{
 		try
 		{
-			if (SBSectMechanismUIUtil.GetSkillType(_1) == SkillTypeEnum.PositiveSkill)
+			if (SBSectMechanismUIUtil.GetSkillType(p1) == SkillTypeEnum.PositiveSkill)
 			{
-				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
 				if (configDataSkillInfo == null)
 				{
-					this.SetActiveSafely(_1: false);
+					this.SetActiveSafely(p2: false);
 					return;
 				}
-				this.SetActiveSafely(_1: true);
+				this.SetActiveSafely(p2: true);
 				m_icon.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
-				SetCostActionPointUI(_1);
+				SetCostActionPointUI(p1);
 			}
 			else
 			{
-				ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
+				ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1);
 				if (configDataPassiveSkillInfo == null)
 				{
-					this.SetActiveSafely(_1: false);
+					this.SetActiveSafely(p2: false);
 					return;
 				}
-				this.SetActiveSafely(_1: true);
+				this.SetActiveSafely(p2: true);
 				m_icon.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
-				SetCostActionPointUI(_1);
+				SetCostActionPointUI(p1);
 			}
 		}
 		catch (Exception ex)
@@ -55,16 +55,16 @@ public class InBattlePlayerSBVBeastInfoPreviewUISkillItemUI : UIControllerBase
 		}
 	}
 
-	private void SetCostActionPointUI(int _1)
+	private void SetCostActionPointUI(int p1)
 	{
 		int num = 0;
-		num = ConfigDataLoader.Instance.GetConfigDataHuanShouSkillInfo(_1)?.SkillActionPoint ?? 0;
+		num = ConfigDataLoader.Instance.GetConfigDataHuanShouSkillInfo(p1)?.SkillActionPoint ?? 0;
 		if (num == 0)
 		{
-			m_numGroup.SetActiveSafely(_1: false);
+			m_numGroup.SetActiveSafely(p2: false);
 			return;
 		}
-		m_numGroup.SetActiveSafely(_1: true);
+		m_numGroup.SetActiveSafely(p2: true);
 		m_text.text = num.ToString();
 	}
 }

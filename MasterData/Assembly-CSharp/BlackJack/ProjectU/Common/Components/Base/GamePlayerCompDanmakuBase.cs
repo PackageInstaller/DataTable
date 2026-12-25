@@ -9,10 +9,10 @@ public abstract class GamePlayerCompDanmakuBase : GamePlayerCompBase, IGamePlaye
 {
 	protected IDanmakuDataContainerBase m_dcBase;
 
-	private IGamePlayerCompBasicCtxBase _0024zjb;
+	private IGamePlayerCompBasicCtxBase _0024WJb;
 
-	protected GamePlayerCompDanmakuBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompDanmakuBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -27,58 +27,58 @@ public abstract class GamePlayerCompDanmakuBase : GamePlayerCompBase, IGamePlaye
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024Iqd();
-		_0024zjb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_dcBase = _0024NrB()._0024Krd();
+		_0024WJb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
 		return true;
 	}
 
-	public bool _0024KPD()
+	public bool _0024MQD()
 	{
-		return m_dcBase._0024fWe(_0024zjb._0024NTd());
+		return m_dcBase._0024uXe(_0024WJb._0024PUd());
 	}
 
-	public bool _0024lPD(BattleType _1, int _1, out int _1)
+	public bool _0024nQD(BattleType p1, int p2, out int p3)
 	{
-		if (!Enum.IsDefined(typeof(BattleType), _1))
+		if (!Enum.IsDefined(typeof(BattleType), p1))
 		{
-			_1 = 5600;
+			p3 = 5600;
 			return false;
 		}
-		ConfigDataDanmuShowInfo value = ConfigDataLoader.Instance.GetAllConfigDataDanmuShowInfo().FirstOrDefault((KeyValuePair<int, ConfigDataDanmuShowInfo> keyValuePair) => keyValuePair.Value.BattleType == _1).Value;
+		ConfigDataDanmuShowInfo value = ConfigDataLoader.Instance.GetAllConfigDataDanmuShowInfo().FirstOrDefault((KeyValuePair<int, ConfigDataDanmuShowInfo> keyValuePair) => keyValuePair.Value.BattleType == p1).Value;
 		if (value == null || !value.IsEnable)
 		{
-			_1 = 5600;
+			p3 = 5600;
 			return false;
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p2) == null)
 		{
-			_1 = 5601;
+			p3 = 5601;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024LPD(BattleType _1, int _1, PostDanmakuEntry _1, out int _1)
+	public bool _0024NQD(BattleType p1, int p2, PostDanmakuEntry p3, out int p4)
 	{
-		if (!Enum.IsDefined(typeof(BattleType), _1))
+		if (!Enum.IsDefined(typeof(BattleType), p1))
 		{
-			_1 = 5600;
+			p4 = 5600;
 			return false;
 		}
-		ConfigDataDanmuShowInfo value = ConfigDataLoader.Instance.GetAllConfigDataDanmuShowInfo().FirstOrDefault((KeyValuePair<int, ConfigDataDanmuShowInfo> keyValuePair) => keyValuePair.Value.BattleType == _1).Value;
+		ConfigDataDanmuShowInfo value = ConfigDataLoader.Instance.GetAllConfigDataDanmuShowInfo().FirstOrDefault((KeyValuePair<int, ConfigDataDanmuShowInfo> keyValuePair) => keyValuePair.Value.BattleType == p1).Value;
 		if (value == null || !value.IsEnable)
 		{
-			_1 = 5600;
+			p4 = 5600;
 			return false;
 		}
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1);
-		if (_1.Turn > configDataBattleSceneInfo.TurnMax)
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p2);
+		if (p3.Turn > configDataBattleSceneInfo.TurnMax)
 		{
-			_1 = 5602;
+			p4 = 5602;
 			return false;
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 }

@@ -46,50 +46,50 @@ public class Connection
 
 	public event Action<string> EventOnLogPrint;
 
-	public Connection(IProtoProvider _1, Func<Stream, Type, int, object> _1 = null, bool _1 = false, bool _1 = true)
+	public Connection(IProtoProvider p1, Func<Stream, Type, int, object> p2 = null, bool p3 = false, bool p4 = true)
 	{
 		State = ConnectionState.None;
-		m_provider = _1;
-		m_messageDeserializeAction = _1;
-		m_needLog = _1;
-		m_decodeMsgOnGetMessage = _1;
+		m_provider = p1;
+		m_messageDeserializeAction = p2;
+		m_needLog = p3;
+		m_decodeMsgOnGetMessage = p4;
 	}
 
-	public bool Initialize(string _1, int _1, string _1 = "")
+	public bool Initialize(string p1, int p2, string p3 = "")
 	{
 		if (Application.platform == RuntimePlatform.IPhonePlayer)
 		{
-			string _2 = "";
-			AddressFamily _3 = AddressFamily.InterNetwork;
-			GetIpType(_1, _1.ToString(), out _2, out _3);
-			if (!string.IsNullOrEmpty(_2))
+			string p4 = "";
+			AddressFamily p5 = AddressFamily.InterNetwork;
+			GetIpType(p1, p2.ToString(), out p4, out p5);
+			if (!string.IsNullOrEmpty(p4))
 			{
-				_1 = _2;
-				Debug.Log($"Connection::Initialize, IPV6 remoteAddress = {_1}, remotePort = {_1} remoteDomain={_1}");
-				Debug.Log($"Connection::Initialize, IPV6 newServerIp = {_2}, newAddressFamily = {_3.ToString()}");
+				p1 = p4;
+				Debug.Log($"Connection::Initialize, IPV6 remoteAddress = {p1}, remotePort = {p2} remoteDomain={p3}");
+				Debug.Log($"Connection::Initialize, IPV6 newServerIp = {p4}, newAddressFamily = {p5.ToString()}");
 			}
 		}
 		IPAddress iPAddress = null;
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p3))
 		{
-			iPAddress = ParseServerAdressFromDomain(_1);
+			iPAddress = ParseServerAdressFromDomain(p3);
 			if (iPAddress == null)
 			{
-				UnityEngine.Debug.LogFormat("Client::Initialize remoteDomain={0}, ParseServerAdressFromDomain error.", _1);
+				UnityEngine.Debug.LogFormat("Client::Initialize remoteDomain={0}, ParseServerAdressFromDomain error.", p3);
 			}
 		}
 		if (iPAddress != null)
 		{
-			m_ipEndPoint = new IPEndPoint(iPAddress, _1);
-			UnityEngine.Debug.LogFormat("Client::Initialize remoteDomain={0}, domainRemoteAddress={1}", _1, m_ipEndPoint.Address.ToString());
+			m_ipEndPoint = new IPEndPoint(iPAddress, p2);
+			UnityEngine.Debug.LogFormat("Client::Initialize remoteDomain={0}, domainRemoteAddress={1}", p3, m_ipEndPoint.Address.ToString());
 		}
 		else
 		{
-			if (!IPAddress.TryParse(_1, out var address))
+			if (!IPAddress.TryParse(p1, out var address))
 			{
 				return false;
 			}
-			m_ipEndPoint = new IPEndPoint(address, _1);
+			m_ipEndPoint = new IPEndPoint(address, p2);
 		}
 		if (State != ConnectionState.None)
 		{
@@ -122,17 +122,17 @@ public class Connection
 		Socket oldSocket = m_socket;
 		if (m_disconnectTimer == null)
 		{
-			m_disconnectTimer = new Timer(delegate
+			m_disconnectTimer = new Timer((object obj) =>
 			{
 				if (oldSocket == m_socket && !m_socket.Connected && State == ConnectionState.Disconnecting)
 				{
 					FireEventOnLogPrint("Disconnect.Timerstate=" + State);
 					State = ConnectionState.Closed;
-					CCMSGConnectionBreak cCMSGConnectionBreak = new CCMSGConnectionBreak
+					CCMSGConnectionBreak p2 = new CCMSGConnectionBreak
 					{
 						MessageId = 9002
 					};
-					WriteMsg2RecvCache(cCMSGConnectionBreak);
+					WriteMsg2RecvCache(p2);
 				}
 			}, null, 500, 1000);
 			try
@@ -142,8 +142,8 @@ public class Connection
 			}
 			catch (Exception arg)
 			{
-				string text = $"{arg}";
-				FireEventOnLogPrint(text);
+				string p = $"{arg}";
+				FireEventOnLogPrint(p);
 			}
 		}
 		State = ConnectionState.Disconnecting;
@@ -206,23 +206,23 @@ public class Connection
 		return result;
 	}
 
-	public void SendMessage(object _1, ulong? _1 = null)
+	public void SendMessage(object p1, ulong? p2 = null)
 	{
 		if (State != ConnectionState.Established)
 		{
 			Debug.WriteLine($"SendMessage Error:in State {State}");
 			return;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.WriteLine("SendMessage Error:msg is null");
 			return;
 		}
-		ArraySegment<byte> arraySegment = ProtoHelper.EncodeMessage(_1, m_provider, _1);
+		ArraySegment<byte> arraySegment = ProtoHelper.EncodeMessage(p1, m_provider, p2);
 		SocketAsyncEventArgs e = new SocketAsyncEventArgs();
 		e.Completed += OnCompletedForSend;
 		e.SetBuffer(arraySegment.Array, arraySegment.Offset, arraySegment.Count);
-		Debug.WriteLine($"SendMessage Send {_1.GetType().Name}");
+		Debug.WriteLine($"SendMessage Send {p1.GetType().Name}");
 		if (!m_socket.SendAsync(e))
 		{
 			OnCompletedForSendImpl(e);
@@ -230,17 +230,17 @@ public class Connection
 		}
 	}
 
-	private void OnCompletedForSend(object _1, SocketAsyncEventArgs _1)
+	private void OnCompletedForSend(object p1, SocketAsyncEventArgs p2)
 	{
-		OnCompletedForSendImpl(_1);
-		_1.Dispose();
+		OnCompletedForSendImpl(p2);
+		p2.Dispose();
 	}
 
-	private void OnCompletedForSendImpl(SocketAsyncEventArgs _1)
+	private void OnCompletedForSendImpl(SocketAsyncEventArgs p1)
 	{
 		try
 		{
-			if (_1.SocketError == SocketError.Success)
+			if (p1.SocketError == SocketError.Success)
 			{
 				return;
 			}
@@ -248,46 +248,46 @@ public class Connection
 		}
 		catch (Exception ex)
 		{
-			CCMSGConnectionSendFailure cCMSGConnectionSendFailure = new CCMSGConnectionSendFailure
+			CCMSGConnectionSendFailure p2 = new CCMSGConnectionSendFailure
 			{
 				MessageId = 9004,
 				ExceptionInfo = ex.ToString()
 			};
-			WriteMsg2RecvCache(cCMSGConnectionSendFailure);
+			WriteMsg2RecvCache(p2);
 		}
 		if (State == ConnectionState.Established)
 		{
 			State = ConnectionState.Closed;
-			CCMSGConnectionBreak cCMSGConnectionBreak = new CCMSGConnectionBreak
+			CCMSGConnectionBreak p3 = new CCMSGConnectionBreak
 			{
 				MessageId = 9002
 			};
-			WriteMsg2RecvCache(cCMSGConnectionBreak);
+			WriteMsg2RecvCache(p3);
 			FireEventOnLogPrint("OnCompletedForSendImpl");
 		}
 	}
 
-	private void OnCompletedForConnect(object _1, SocketAsyncEventArgs _1)
+	private void OnCompletedForConnect(object p1, SocketAsyncEventArgs p2)
 	{
 		try
 		{
-			if (_1.SocketError != SocketError.Success)
+			if (p2.SocketError != SocketError.Success)
 			{
-				CCMSGConnectionFailure cCMSGConnectionFailure = new CCMSGConnectionFailure
+				CCMSGConnectionFailure p3 = new CCMSGConnectionFailure
 				{
 					MessageId = 9003
 				};
-				WriteMsg2RecvCache(cCMSGConnectionFailure);
+				WriteMsg2RecvCache(p3);
 				State = ConnectionState.Closed;
 				return;
 			}
 			State = ConnectionState.Established;
 			Debug.Log($"Connection::OnCompletedForConnect serverIp = {m_ipEndPoint.Address}, remotePort = {m_ipEndPoint.Port} ");
-			CCMSGConnectionReady cCMSGConnectionReady = new CCMSGConnectionReady
+			CCMSGConnectionReady p4 = new CCMSGConnectionReady
 			{
 				MessageId = 9001
 			};
-			WriteMsg2RecvCache(cCMSGConnectionReady);
+			WriteMsg2RecvCache(p4);
 			m_receiveEventArg = new SocketAsyncEventArgs();
 			m_receiveEventArg.Completed += OnCompletedForReceive;
 			m_receiveEventArg.SetBuffer(new byte[65536], 0, 65536);
@@ -301,20 +301,20 @@ public class Connection
 		}
 	}
 
-	private void OnCompletedForReceive(object _1, SocketAsyncEventArgs _1)
+	private void OnCompletedForReceive(object p1, SocketAsyncEventArgs p2)
 	{
 		try
 		{
-			if (_1.SocketError != SocketError.Success)
+			if (p2.SocketError != SocketError.Success)
 			{
-				FireEventOnLogPrint("Socket Error: " + _1.SocketError.ToString() + DateTime.Now.ToString("F"));
-				throw new Exception($"The result of ReceiveAsync is not correct, SocketError={_1.SocketError}");
+				FireEventOnLogPrint("Socket Error: " + p2.SocketError.ToString() + DateTime.Now.ToString("F"));
+				throw new Exception($"The result of ReceiveAsync is not correct, SocketError={p2.SocketError}");
 			}
-			if (_1.BytesTransferred != 0)
+			if (p2.BytesTransferred != 0)
 			{
 				lock (m_recvCache)
 				{
-					m_recvCache.Write(_1.Buffer, _1.BytesTransferred);
+					m_recvCache.Write(p2.Buffer, p2.BytesTransferred);
 				}
 				if (!m_decodeMsgOnGetMessage)
 				{
@@ -322,7 +322,7 @@ public class Connection
 				}
 				if (m_needLog)
 				{
-					Debug.Log($"OnCompletedForReceiveImpl Receive {_1.BytesTransferred} RecvCache.Length={m_recvCache.Length}");
+					Debug.Log($"OnCompletedForReceiveImpl Receive {p2.BytesTransferred} RecvCache.Length={m_recvCache.Length}");
 				}
 				if (m_receiveEventArg != null)
 				{
@@ -338,32 +338,32 @@ public class Connection
 		}
 		catch (Exception ex)
 		{
-			FireEventOnLogPrint("Socket Error Try Catch: " + _1.SocketError.ToString() + DateTime.Now.ToString("F"));
-			CCMSGConnectionRecvFailure cCMSGConnectionRecvFailure = new CCMSGConnectionRecvFailure
+			FireEventOnLogPrint("Socket Error Try Catch: " + p2.SocketError.ToString() + DateTime.Now.ToString("F"));
+			CCMSGConnectionRecvFailure p3 = new CCMSGConnectionRecvFailure
 			{
 				MessageId = 9005,
 				ExceptionInfo = ex.ToString()
 			};
-			WriteMsg2RecvCache(cCMSGConnectionRecvFailure);
+			WriteMsg2RecvCache(p3);
 		}
 		if (State == ConnectionState.Established || State == ConnectionState.Disconnecting)
 		{
 			FireEventOnLogPrint("eventArgs.BytesTransferred == 0 LB_CONNBREAK " + State.ToString() + DateTime.Now.ToString("F"));
 			FireEventOnLogPrint("OnCompletedForReceivestate=" + State);
 			State = ConnectionState.Closed;
-			CCMSGConnectionBreak cCMSGConnectionBreak = new CCMSGConnectionBreak
+			CCMSGConnectionBreak p4 = new CCMSGConnectionBreak
 			{
 				MessageId = 9002
 			};
-			WriteMsg2RecvCache(cCMSGConnectionBreak);
+			WriteMsg2RecvCache(p4);
 		}
 	}
 
-	private void WriteMsg2RecvCache(object _1)
+	private void WriteMsg2RecvCache(object p1)
 	{
 		lock (m_recvCache)
 		{
-			ArraySegment<byte> arraySegment = ProtoHelper.EncodeMessage(_1, m_provider);
+			ArraySegment<byte> arraySegment = ProtoHelper.EncodeMessage(p1, m_provider);
 			m_recvCache.Write(arraySegment.Array, arraySegment.Count);
 		}
 		if (!m_decodeMsgOnGetMessage)
@@ -382,16 +382,16 @@ public class Connection
 			}
 			do
 			{
-				object obj = ProtoHelper.DecodeMessage(m_recvCache, m_provider, out var , m_messageDeserializeAction, m_needLog);
+				object obj = ProtoHelper.DecodeMessage(m_recvCache, m_provider, out var p, m_messageDeserializeAction, m_needLog);
 				if (obj == null)
 				{
 					break;
 				}
 				if (m_needLog)
 				{
-					Debug.Log($"Connection::TryDecodeMsg, msgId = {}");
+					Debug.Log($"Connection::TryDecodeMsg, msgId = {p}");
 				}
-				KeyValuePair<int, object> item = new KeyValuePair<int, object>(, obj);
+				KeyValuePair<int, object> item = new KeyValuePair<int, object>(p, obj);
 				lock (m_recvQueue)
 				{
 					m_recvQueue.Enqueue(item);
@@ -407,26 +407,26 @@ public class Connection
 		}
 	}
 
-	public static string GetIPv6String(string _1, string _1)
+	public static string GetIPv6String(string p1, string p2)
 	{
-		return _1 + "&&ipv4";
+		return p1 + "&&ipv4";
 	}
 
-	private void GetIpType(string _1, string _1, out string _1, out AddressFamily _1)
+	private void GetIpType(string p1, string p2, out string p3, out AddressFamily p4)
 	{
-		_1 = AddressFamily.InterNetwork;
-		_1 = _1;
+		p4 = AddressFamily.InterNetwork;
+		p3 = p1;
 		try
 		{
-			string iPv6String = GetIPv6String(_1, _1);
-			Debug.Log($"Connection::GetIpType, IPV6 serverIp = {_1}, remotePort = {_1} mIPv6={iPv6String}");
+			string iPv6String = GetIPv6String(p1, p2);
+			Debug.Log($"Connection::GetIpType, IPV6 serverIp = {p1}, remotePort = {p2} mIPv6={iPv6String}");
 			if (!string.IsNullOrEmpty(iPv6String))
 			{
 				string[] array = Regex.Split(iPv6String, "&&");
 				if (array != null && array.Length >= 2 && array[1] == "ipv6")
 				{
-					_1 = array[0];
-					_1 = AddressFamily.InterNetworkV6;
+					p3 = array[0];
+					p4 = AddressFamily.InterNetworkV6;
 				}
 			}
 		}
@@ -436,11 +436,11 @@ public class Connection
 		}
 	}
 
-	public IPAddress ParseServerAdressFromDomain(string _1)
+	public IPAddress ParseServerAdressFromDomain(string p1)
 	{
 		try
 		{
-			IPHostEntry hostEntry = Dns.GetHostEntry(_1);
+			IPHostEntry hostEntry = Dns.GetHostEntry(p1);
 			if (hostEntry.AddressList.Length != 0)
 			{
 				return hostEntry.AddressList[0];
@@ -452,15 +452,15 @@ public class Connection
 		return null;
 	}
 
-	private void FireEventOnLogPrint(string _1, string _1 = "")
+	private void FireEventOnLogPrint(string p1, string p2 = "")
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p2))
 		{
-			_1 = $"m_ipEndPoint={m_ipEndPoint.Address.ToString()}:{m_ipEndPoint.Port} CCMSGConnectionBreak happen. callFun={_1}";
+			p2 = $"m_ipEndPoint={m_ipEndPoint.Address.ToString()}:{m_ipEndPoint.Port} CCMSGConnectionBreak happen. callFun={p1}";
 		}
 		if (EventOnLogPrint != null)
 		{
-			EventOnLogPrint(_1);
+			EventOnLogPrint(p2);
 		}
 	}
 

@@ -15,10 +15,10 @@ public class NewBossChallengeRankResultInfoNetTask : NetWorkTaskBase
 
 	public BossChallengeExResultInfo ResultInfo { get; set; }
 
-	public NewBossChallengeRankResultInfoNetTask(string _1, int _1)
+	public NewBossChallengeRankResultInfoNetTask(string p1, int p2)
 	{
-		m_userId = _1;
-		m_entryId = _1;
+		m_userId = p1;
+		m_entryId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -38,10 +38,10 @@ public class NewBossChallengeRankResultInfoNetTask : NetWorkTaskBase
 		m_playerContext.EventOnBossChallengeExRankResultInfoAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, string _1, int _1, BossChallengeExResultInfo _1)
+	private void OnNetAck(int p1, string p2, int p3, BossChallengeExResultInfo p4)
 	{
-		Result = _1;
-		ResultInfo = _1;
+		Result = p1;
+		ResultInfo = p4;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

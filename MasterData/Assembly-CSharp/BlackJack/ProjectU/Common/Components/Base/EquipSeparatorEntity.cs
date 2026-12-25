@@ -9,200 +9,200 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class EquipSeparatorEntity : IEquipSeparatorEntity
 {
-	private readonly IESEntityDataContainer _0024lJb;
+	private readonly IESEntityDataContainer _0024Ikb;
 
 	protected IEquipSeparatorEntityEnv m_env;
 
-	private Dictionary<long, int> _0024LJb = new Dictionary<long, int>();
+	private Dictionary<long, int> _0024jkb = new Dictionary<long, int>();
 
-	private Dictionary<long, int> _0024mJb = new Dictionary<long, int>();
+	private Dictionary<long, int> _0024Jkb = new Dictionary<long, int>();
 
-	private Dictionary<int, EquipSeparatorFabaoCache> _0024MJb = new Dictionary<int, EquipSeparatorFabaoCache>();
+	private Dictionary<int, EquipSeparatorFabaoCache> _0024kkb = new Dictionary<int, EquipSeparatorFabaoCache>();
 
-	private readonly Dictionary<int, int> _0024nJb = new Dictionary<int, int>();
+	private readonly Dictionary<int, int> _0024Kkb = new Dictionary<int, int>();
 
-	public static EquipSeparatorEntity _0024RRB(EquipSeparatorEntityInfo _1, Action<EquipSeparatorEntityInfo> _1, IEquipSeparatorEntityEnv _1)
+	public static EquipSeparatorEntity _0024aSB(EquipSeparatorEntityInfo p1, Action<EquipSeparatorEntityInfo> p2, IEquipSeparatorEntityEnv p3)
 	{
-		if (_1 == null || _1 == null || _1 == null)
+		if (p1 == null || p2 == null || p3 == null)
 		{
 			return null;
 		}
-		ESEntityDataContainer eSEntityDataContainer = new ESEntityDataContainer(_1);
-		eSEntityDataContainer.EventOnUpdateESEntity += _1;
+		ESEntityDataContainer eSEntityDataContainer = new ESEntityDataContainer(p1);
+		eSEntityDataContainer.EventOnUpdateESEntity += p2;
 		EquipSeparatorEntity equipSeparatorEntity = new EquipSeparatorEntity(eSEntityDataContainer);
-		equipSeparatorEntity.m_env = _1;
-		equipSeparatorEntity._0024sRB();
+		equipSeparatorEntity.m_env = p3;
+		equipSeparatorEntity._0024ASB();
 		return equipSeparatorEntity;
 	}
 
-	private EquipSeparatorEntity(IESEntityDataContainer _1)
+	private EquipSeparatorEntity(IESEntityDataContainer p1)
 	{
-		_0024lJb = _1;
+		_0024Ikb = p1;
 	}
 
-	private void _0024sRB()
+	private void _0024ASB()
 	{
-		_0024SRB();
-		_0024tRB();
+		_0024bSB();
+		_0024BSB();
 	}
 
-	private void _0024SRB()
+	private void _0024bSB()
 	{
 	}
 
-	private void _0024tRB()
+	private void _0024BSB()
 	{
-		_0024LJb.Clear();
-		_0024mJb.Clear();
-		_0024MJb.Clear();
-		foreach (EquipSeparatorCharacterInfo item in _0024lJb._0024zQD())
+		_0024jkb.Clear();
+		_0024Jkb.Clear();
+		_0024kkb.Clear();
+		foreach (EquipSeparatorCharacterInfo item in _0024Ikb._0024bsD())
 		{
-			_0024TRB(item._0024WGb());
+			_0024cSB(item._0024CHb());
 		}
-		_0024uRB();
+		_0024CSB();
 	}
 
-	private void _0024TRB(EquipSeparatorCharacterInfo _1)
+	private void _0024cSB(EquipSeparatorCharacterInfo p1)
 	{
-		for (int i = 0; i < _1.SoulInstanceIds.Length; i++)
+		for (int i = 0; i < p1.SoulInstanceIds.Length; i++)
 		{
-			long num = _1.SoulInstanceIds[i];
+			long num = p1.SoulInstanceIds[i];
 			if (num > 0)
 			{
-				if (m_env._0024nRD<SoulItemInfo>(num) == null)
+				if (m_env._0024pSD<SoulItemInfo>(num) == null)
 				{
-					_0024lJb._0024VQD(_1.CharId, 0L, i);
+					_0024Ikb._0024XRD(p1.CharId, 0L, i);
 				}
-				else if (_0024cRD(num) > 0)
+				else if (_0024eSD(num) > 0)
 				{
-					_0024lJb._0024VQD(_1.CharId, 0L, i);
+					_0024Ikb._0024XRD(p1.CharId, 0L, i);
 				}
 				else
 				{
-					_0024URB(num, _1.CharId);
+					_0024dSB(num, p1.CharId);
 				}
 			}
 		}
-		foreach (KeyValuePair<CharacterEquipType, long> equipInfo in _1.EquipInfos)
+		foreach (KeyValuePair<CharacterEquipType, long> equipInfo in p1.EquipInfos)
 		{
 			long value = equipInfo.Value;
 			if (value > 0)
 			{
-				if (m_env._0024nRD<InstanceBagItem>(value) == null)
+				if (m_env._0024pSD<InstanceBagItem>(value) == null)
 				{
-					_0024lJb._0024wQD(_1.CharId, equipInfo.Key, 0L);
+					_0024Ikb._0024yRD(p1.CharId, equipInfo.Key, 0L);
 				}
-				else if (_0024CRD(value) > 0)
+				else if (_0024ESD(value) > 0)
 				{
-					_0024lJb._0024wQD(_1.CharId, equipInfo.Key, 0L);
+					_0024Ikb._0024yRD(p1.CharId, equipInfo.Key, 0L);
 				}
 				else
 				{
-					_0024wRB(value, _1.CharId);
+					_0024ESB(value, p1.CharId);
 				}
 			}
 		}
-		if (_1.EnhanceFabaoId <= 0)
+		if (p1.EnhanceFabaoId <= 0)
 		{
 			return;
 		}
-		EquipSeparatorFabaoCache equipSeparatorFabaoCache = _0024WRB(_1.EnhanceFabaoId);
+		EquipSeparatorFabaoCache equipSeparatorFabaoCache = _0024fSB(p1.EnhanceFabaoId);
 		if (equipSeparatorFabaoCache == null)
 		{
-			_0024lJb._0024WQD(_1.CharId, _1.EnhanceFabaoId);
+			_0024Ikb._0024YRD(p1.CharId, p1.EnhanceFabaoId);
 			return;
 		}
-		FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = equipSeparatorFabaoCache._0024LsB(_1.EnhanceSlot);
+		FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = equipSeparatorFabaoCache._0024uSB(p1.EnhanceSlot);
 		if (faBaoEnchantSlotInfo == null)
 		{
-			_0024XRB(_1.CharId, _1.EnhanceFabaoId, _1.EnhanceSlot);
+			_0024gSB(p1.CharId, p1.EnhanceFabaoId, p1.EnhanceSlot);
 		}
-		else if (faBaoEnchantSlotInfo.CharacterId != _1.CharId)
+		else if (faBaoEnchantSlotInfo.CharacterId != p1.CharId)
 		{
-			_0024lJb._0024xQD(_1.CharId, 0, 0);
+			_0024Ikb._0024zRD(p1.CharId, 0, 0);
 		}
 	}
 
-	private void _0024uRB()
+	private void _0024CSB()
 	{
-		_0024nJb.Clear();
+		_0024Kkb.Clear();
 		new List<EquipSeparatorCharacterInfo>();
-		foreach (EquipSeparatorCharacterInfo item in _0024lJb._0024zQD())
+		foreach (EquipSeparatorCharacterInfo item in _0024Ikb._0024bsD())
 		{
-			if (!item._0024yGb())
+			if (!item._0024eHb())
 			{
 				continue;
 			}
-			foreach (int item2 in item._0024YGb())
+			foreach (int item2 in item._0024EHb())
 			{
-				if (_0024lJb._0024crD(item2) == null)
+				if (_0024Ikb._0024esD(item2) == null)
 				{
-					DebugUtility._0024rdb("[ES][GodDemon] esType:{2} godDemon:{0} joinCharId:{1} error, fix it", item.CharId, item2, _0024LrD());
-					_0024lJb._0024JrD(item.CharId, item2);
+					DebugUtility._0024WDb("[ES][GodDemon] esType:{2} godDemon:{0} joinCharId:{1} error, fix it", item.CharId, item2, _0024NsD());
+					_0024Ikb._0024LsD(item.CharId, item2);
 				}
 				else
 				{
-					_0024nJb.set_Item(item2, item.CharId);
+					_0024Kkb.set_Item(item2, item.CharId);
 				}
 			}
 		}
 	}
 
-	public int _0024cRD(long _1)
+	public int _0024eSD(long p1)
 	{
-		if (!_0024LJb.TryGetValue(_1, out var value))
+		if (!_0024jkb.TryGetValue(p1, out var value))
 		{
 			return 0;
 		}
 		return value;
 	}
 
-	protected void _0024URB(long _1, int _1)
+	protected void _0024dSB(long p1, int p2)
 	{
-		_0024LJb.set_Item(_1, _1);
+		_0024jkb.set_Item(p1, p2);
 	}
 
-	protected void _0024vRB(long _1)
+	protected void _0024DSB(long p1)
 	{
-		_0024LJb.Remove(_1);
+		_0024jkb.Remove(p1);
 	}
 
-	public int _0024CRD(long _1)
+	public int _0024ESD(long p1)
 	{
-		if (!_0024mJb.TryGetValue(_1, out var value))
+		if (!_0024Jkb.TryGetValue(p1, out var value))
 		{
 			return 0;
 		}
 		return value;
 	}
 
-	protected void _0024VRB(long _1)
+	protected void _0024eSB(long p1)
 	{
-		_0024mJb.Remove(_1);
+		_0024Jkb.Remove(p1);
 	}
 
-	protected void _0024wRB(long _1, int _1)
+	protected void _0024ESB(long p1, int p2)
 	{
-		_0024mJb.set_Item(_1, _1);
+		_0024Jkb.set_Item(p1, p2);
 	}
 
-	private EquipSeparatorFabaoCache _0024WRB(int _1)
+	private EquipSeparatorFabaoCache _0024fSB(int p1)
 	{
-		if (!_0024MJb.TryGetValue(_1, out var value))
+		if (!_0024kkb.TryGetValue(p1, out var value))
 		{
-			if (ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_1) == null)
+			if (ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(p1) == null)
 			{
 				return null;
 			}
-			value = new EquipSeparatorFabaoCache(_1);
-			_0024MJb.set_Item(value.FabaoId, value);
+			value = new EquipSeparatorFabaoCache(p1);
+			_0024kkb.set_Item(value.FabaoId, value);
 		}
 		return value;
 	}
 
-	private void _0024xRB(int _1, int _1)
+	private void _0024FSB(int p1, int p2)
 	{
-		EquipSeparatorFabaoCache equipSeparatorFabaoCache = _0024WRB(_1);
+		EquipSeparatorFabaoCache equipSeparatorFabaoCache = _0024fSB(p2);
 		if (equipSeparatorFabaoCache == null)
 		{
 			return;
@@ -210,7 +210,7 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 		int num = -1;
 		foreach (FaBaoEnchantSlotInfo value in equipSeparatorFabaoCache.EnchantSlotInfos.Values)
 		{
-			if (value.CharacterId == _1)
+			if (value.CharacterId == p1)
 			{
 				num = value.SlotId;
 				break;
@@ -218,48 +218,48 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 		}
 		if (num != -1)
 		{
-			equipSeparatorFabaoCache._0024MsB(num);
+			equipSeparatorFabaoCache._0024vSB(num);
 		}
 	}
 
-	private void _0024XRB(int _1, int _1, int _1)
+	private void _0024gSB(int p1, int p2, int p3)
 	{
-		EquipSeparatorFabaoCache equipSeparatorFabaoCache = _0024WRB(_1);
+		EquipSeparatorFabaoCache equipSeparatorFabaoCache = _0024fSB(p2);
 		if (equipSeparatorFabaoCache != null)
 		{
-			FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = equipSeparatorFabaoCache._0024LsB(_1);
+			FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = equipSeparatorFabaoCache._0024uSB(p3);
 			if (faBaoEnchantSlotInfo == null)
 			{
-				equipSeparatorFabaoCache._0024msB(_1, _1);
+				equipSeparatorFabaoCache._0024USB(p1, p3);
 			}
-			else if (faBaoEnchantSlotInfo.CharacterId != _1)
+			else if (faBaoEnchantSlotInfo.CharacterId != p1)
 			{
-				equipSeparatorFabaoCache._0024MsB(_1);
-				equipSeparatorFabaoCache._0024msB(_1, _1);
+				equipSeparatorFabaoCache._0024vSB(p3);
+				equipSeparatorFabaoCache._0024USB(p1, p3);
 			}
 		}
 	}
 
-	public int _0024dRD(int _1, int _1)
+	public int _0024fSD(int p1, int p2)
 	{
-		EquipSeparatorFabaoCache equipSeparatorFabaoCache = _0024WRB(_1);
+		EquipSeparatorFabaoCache equipSeparatorFabaoCache = _0024fSB(p1);
 		if (equipSeparatorFabaoCache == null)
 		{
 			return 0;
 		}
-		return equipSeparatorFabaoCache._0024LsB(_1)?.CharacterId ?? 0;
+		return equipSeparatorFabaoCache._0024uSB(p2)?.CharacterId ?? 0;
 	}
 
-	public int _0024DRD(int _1, out int _1)
+	public int _0024FSD(int p1, out int p2)
 	{
-		_1 = 0;
-		foreach (EquipSeparatorFabaoCache value in _0024MJb.Values)
+		p2 = 0;
+		foreach (EquipSeparatorFabaoCache value in _0024kkb.Values)
 		{
 			foreach (FaBaoEnchantSlotInfo value2 in value.EnchantSlotInfos.Values)
 			{
-				if (value2.CharacterId == _1)
+				if (value2.CharacterId == p1)
 				{
-					_1 = value2.SlotId;
+					p2 = value2.SlotId;
 					return value.FabaoId;
 				}
 			}
@@ -267,37 +267,37 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 		return 0;
 	}
 
-	public IStaticActor _0024kRD(int _1, int _1, int _1)
+	public IStaticActor _0024mSD(int p1, int p2, int p3)
 	{
-		IStaticActor staticActor = m_env._0024LRD(_1);
+		IStaticActor staticActor = m_env._0024NSD(p1);
 		if (staticActor == null)
 		{
 			return null;
 		}
-		if (_0024lJb._0024uQD().KongFuConfig == null)
+		if (_0024Ikb._0024wRD().KongFuConfig == null)
 		{
 			return null;
 		}
-		CharInstanceInfo _2 = staticActor._0024MLD();
-		StaticActorSourceFromType staticActorSourceFromType = StaticActorSourceFromType.ESKongFu;
-		if (_1 <= 0)
+		CharInstanceInfo p4 = staticActor._0024OMD();
+		StaticActorSourceFromType p5 = StaticActorSourceFromType.ESKongFu;
+		if (p2 <= 0)
 		{
-			_1 = m_env._0024lRD();
+			p2 = m_env._0024nSD();
 		}
-		if (!_0024yRB(ref _2, _1))
+		if (!_0024GSB(ref p4, p2))
 		{
 			return null;
 		}
-		if (_1 > 0)
+		if (p3 > 0)
 		{
-			_2.m_star = _1;
+			p4.m_star = p3;
 		}
-		return StaticActor.Builder._0024PoB(_2, null, staticActorSourceFromType);
+		return StaticActor.Builder._0024yOB(p4, null, p5);
 	}
 
-	public bool _0024ERD()
+	public bool _0024GSD()
 	{
-		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = _0024lJb._0024uQD();
+		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = _0024Ikb._0024wRD();
 		if (configDataEquipSeparatorTypeInfo.KongFuConfig == null)
 		{
 			return false;
@@ -305,9 +305,9 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 		return configDataEquipSeparatorTypeInfo.KongFuConfig.CharacterIds.Count > 0;
 	}
 
-	public IEnumerable<int> _0024FRD()
+	public IEnumerable<int> _0024HSD()
 	{
-		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = _0024lJb._0024uQD();
+		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = _0024Ikb._0024wRD();
 		if (configDataEquipSeparatorTypeInfo.KongFuConfig == null)
 		{
 			yield break;
@@ -318,21 +318,21 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 		}
 	}
 
-	public bool _0024fRD(int _1)
+	public bool _0024hSD(int p1)
 	{
-		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = _0024lJb._0024uQD();
+		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = _0024Ikb._0024wRD();
 		if (configDataEquipSeparatorTypeInfo.KongFuConfig == null)
 		{
 			return false;
 		}
-		return configDataEquipSeparatorTypeInfo.KongFuConfig.CharacterIds.Contains(_1);
+		return configDataEquipSeparatorTypeInfo.KongFuConfig.CharacterIds.Contains(p1);
 	}
 
-	private bool _0024yRB(ref CharInstanceInfo _1, int _1)
+	private bool _0024GSB(ref CharInstanceInfo p1, int p2)
 	{
-		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = _0024lJb._0024uQD();
-		int num = _1;
-		if (_1 < ConfigDataCharacterLevelInfo.CharLevelMax)
+		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = _0024Ikb._0024wRD();
+		int num = p2;
+		if (p2 < ConfigDataCharacterLevelInfo.CharLevelMax)
 		{
 			num++;
 		}
@@ -341,51 +341,51 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 		{
 			return false;
 		}
-		_0024YRB(_1, kongFuSetup);
+		_0024hSB(p1, kongFuSetup);
 		return true;
 	}
 
-	public ConfigDataEquipSeparatorKongFuSetupInfo _0024gRD(int _1)
+	public ConfigDataEquipSeparatorKongFuSetupInfo _0024iSD(int p1)
 	{
-		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = _0024lJb._0024uQD();
-		int num = _1;
-		if (_1 < ConfigDataCharacterLevelInfo.CharLevelMax)
+		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = _0024Ikb._0024wRD();
+		int num = p1;
+		if (p1 < ConfigDataCharacterLevelInfo.CharLevelMax)
 		{
 			num++;
 		}
 		return ConfigDataEquipSeparatorKongFuModuleInfo.GetKongFuSetup(configDataEquipSeparatorTypeInfo.KongFuConfig.KongFuGroupId, num);
 	}
 
-	private void _0024YRB(CharInstanceInfo _1, ConfigDataEquipSeparatorKongFuSetupInfo _1)
+	private void _0024hSB(CharInstanceInfo p1, ConfigDataEquipSeparatorKongFuSetupInfo p2)
 	{
-		if (_1 != null && _1 != null)
+		if (p1 != null && p2 != null)
 		{
-			int charId = _1.m_charId;
-			_0024zRB(_1, _1);
-			_0024ZRB(charId, _1, _1);
-			_0024asB(charId, _1, _1);
-			_0024AsB(charId, _1, _1);
-			_0024bsB(charId, _1, _1);
-			_0024BsB(charId, _1, _1);
-			_0024csB(charId, _1, _1);
-			_0024CsB(charId, _1, _1);
-			_1.m_selectedPassiveSkillIds.Clear();
-			_1.m_selectedSkillIds.Clear();
+			int charId = p1.m_charId;
+			_0024HSB(p1, p2);
+			_0024iSB(charId, p1, p2);
+			_0024ISB(charId, p1, p2);
+			_0024jSB(charId, p1, p2);
+			_0024JSB(charId, p1, p2);
+			_0024kSB(charId, p1, p2);
+			_0024KSB(charId, p1, p2);
+			_0024lSB(charId, p1, p2);
+			p1.m_selectedPassiveSkillIds.Clear();
+			p1.m_selectedSkillIds.Clear();
 		}
 	}
 
-	private void _0024zRB(CharInstanceInfo _1, ConfigDataEquipSeparatorKongFuSetupInfo _1)
+	private void _0024HSB(CharInstanceInfo p1, ConfigDataEquipSeparatorKongFuSetupInfo p2)
 	{
-		_1.m_level = _1.Level;
+		p1.m_level = p2.Level;
 	}
 
-	private void _0024ZRB(int _1, CharInstanceInfo _1, ConfigDataEquipSeparatorKongFuSetupInfo _1)
+	private void _0024iSB(int p1, CharInstanceInfo p2, ConfigDataEquipSeparatorKongFuSetupInfo p3)
 	{
-		if (_1.InnerLevel.Count != 2)
+		if (p3.InnerLevel.Count != 2)
 		{
 			return;
 		}
-		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_1);
+		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(p1);
 		if (configDataInnerPowerInfo == null)
 		{
 			return;
@@ -399,125 +399,125 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 				{
 					index = 1;
 				}
-				int num = _1.InnerLevel.get_Item(index);
+				int num = p3.InnerLevel.get_Item(index);
 				if (num > 0)
 				{
 					ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = null;
 					configDataInnerPowerUnitInfo = ((num < value.Count) ? value.get_Item(num - 1) : value.get_Item(value.Count - 1));
-					_1.m_innerPowerInfo.Branch2Level.set_Item(value2, configDataInnerPowerUnitInfo.NeedCharLevel);
+					p2.m_innerPowerInfo.Branch2Level.set_Item(value2, configDataInnerPowerUnitInfo.NeedCharLevel);
 				}
 				else
 				{
-					_1.m_innerPowerInfo.Branch2Level.set_Item(value2, 0);
+					p2.m_innerPowerInfo.Branch2Level.set_Item(value2, 0);
 				}
 			}
 		}
 		int num2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_InnerForcePointMax);
-		if (_1.InnerForcePoint < num2)
+		if (p3.InnerForcePoint < num2)
 		{
-			num2 = _1.InnerForcePoint;
+			num2 = p3.InnerForcePoint;
 		}
-		_1.m_innerPowerInfo.InnerForceInfo.Point = num2;
+		p2.m_innerPowerInfo.InnerForceInfo.Point = num2;
 	}
 
-	private void _0024asB(int _1, CharInstanceInfo _1, ConfigDataEquipSeparatorKongFuSetupInfo _1)
+	private void _0024ISB(int p1, CharInstanceInfo p2, ConfigDataEquipSeparatorKongFuSetupInfo p3)
 	{
-		ConfigDataCharacterBaseInfo charConf = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1);
+		ConfigDataCharacterBaseInfo charConf = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(p1);
 		int num = ConfigDataWeaponEnhanceInfo.WeaponEnhanceMaxLv;
-		if (_1.WeaponLevel < num)
+		if (p3.WeaponLevel < num)
 		{
-			num = _1.WeaponLevel;
+			num = p3.WeaponLevel;
 		}
-		_1.m_weapon.EnhanceLevel = num;
+		p2.m_weapon.EnhanceLevel = num;
 		int num2 = charConf.Weapon.GradeMax;
-		if (_1.WeaponGradeLevel < num2)
+		if (p3.WeaponGradeLevel < num2)
 		{
-			num2 = _1.WeaponGradeLevel;
+			num2 = p3.WeaponGradeLevel;
 		}
-		_1.m_weapon.Grade = num2;
-		for (int i = 0; i < _1.m_weapon.SoulItemInfos.Length; i++)
+		p2.m_weapon.Grade = num2;
+		for (int i = 0; i < p2.m_weapon.SoulItemInfos.Length; i++)
 		{
-			_1.m_weapon.SoulItemInfos[i] = null;
+			p2.m_weapon.SoulItemInfos[i] = null;
 		}
 		int num3 = Enumerable.Count(ConfigDataLoader.Instance.GetAllConfigDataCharacterEquipEnhanceInfo(), (KeyValuePair<int, ConfigDataCharacterEquipEnhanceInfo> keyValuePair) => keyValuePair.Value.EquipId == charConf.EquipIds.FirstOrDefault());
-		if (_1.EquipSectionLevel < num3)
+		if (p3.EquipSectionLevel < num3)
 		{
-			num3 = _1.EquipSectionLevel;
+			num3 = p3.EquipSectionLevel;
 		}
-		foreach (CharacterEquipInstanceInfo equip in _1.m_equips)
+		foreach (CharacterEquipInstanceInfo equip in p2.m_equips)
 		{
 			equip.m_section = num3;
 			equip.m_scrollInfo = null;
 		}
 	}
 
-	private void _0024AsB(int _1, CharInstanceInfo _1, ConfigDataEquipSeparatorKongFuSetupInfo _1)
+	private void _0024jSB(int p1, CharInstanceInfo p2, ConfigDataEquipSeparatorKongFuSetupInfo p3)
 	{
-		if (_1.SStargazingLevel.Count != 7 || _1.BStargazingLevel.Count != 6)
+		if (p3.SStargazingLevel.Count != 7 || p3.BStargazingLevel.Count != 6)
 		{
 			return;
 		}
-		ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(_1);
+		ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(p1);
 		if (configDataCharacterStargazingInfo == null || configDataCharacterStargazingInfo.StepKey.Count != 7 || configDataCharacterStargazingInfo.StarStepKey.Count != 6)
 		{
 			return;
 		}
-		_1.m_stargazingInfos.Clear();
-		_1.m_bigStarStepInfos.Clear();
-		_1.m_selectBigStarStepId = 0;
+		p2.m_stargazingInfos.Clear();
+		p2.m_bigStarStepInfos.Clear();
+		p2.m_selectBigStarStepId = 0;
 		for (int i = 0; i < configDataCharacterStargazingInfo.StepKey.Count; i++)
 		{
-			CharacterStargazingStepInfo characterStargazingStepInfo = CharacterStargazingStepInfo._0024rgb(configDataCharacterStargazingInfo.StepKey.get_Item(i));
-			if (characterStargazingStepInfo.Level > _1.SStargazingLevel.get_Item(i))
+			CharacterStargazingStepInfo characterStargazingStepInfo = CharacterStargazingStepInfo._0024xGb(configDataCharacterStargazingInfo.StepKey.get_Item(i));
+			if (characterStargazingStepInfo.Level > p3.SStargazingLevel.get_Item(i))
 			{
-				characterStargazingStepInfo.Level = _1.SStargazingLevel.get_Item(i);
+				characterStargazingStepInfo.Level = p3.SStargazingLevel.get_Item(i);
 			}
-			_1.m_stargazingInfos.Add(characterStargazingStepInfo);
+			p2.m_stargazingInfos.Add(characterStargazingStepInfo);
 		}
 		for (int j = 0; j < configDataCharacterStargazingInfo.StarStepKey.Count; j++)
 		{
-			CharacterStargazingStepInfo characterStargazingStepInfo2 = CharacterStargazingStepInfo._0024rgb(configDataCharacterStargazingInfo.StarStepKey.get_Item(j));
-			if (characterStargazingStepInfo2.Level > _1.BStargazingLevel.get_Item(j))
+			CharacterStargazingStepInfo characterStargazingStepInfo2 = CharacterStargazingStepInfo._0024xGb(configDataCharacterStargazingInfo.StarStepKey.get_Item(j));
+			if (characterStargazingStepInfo2.Level > p3.BStargazingLevel.get_Item(j))
 			{
-				characterStargazingStepInfo2.Level = _1.BStargazingLevel.get_Item(j);
+				characterStargazingStepInfo2.Level = p3.BStargazingLevel.get_Item(j);
 			}
-			_1.m_bigStarStepInfos.Add(characterStargazingStepInfo2);
+			p2.m_bigStarStepInfos.Add(characterStargazingStepInfo2);
 		}
-		if (_1.CurBigStar > -1 && _1.CurBigStar < 5)
+		if (p3.CurBigStar > -1 && p3.CurBigStar < 5)
 		{
-			_1.m_selectBigStarStepId = configDataCharacterStargazingInfo.StarStepKey.get_Item(_1.CurBigStar);
+			p2.m_selectBigStarStepId = configDataCharacterStargazingInfo.StarStepKey.get_Item(p3.CurBigStar);
 		}
 	}
 
-	private void _0024bsB(int _1, CharInstanceInfo _1, ConfigDataEquipSeparatorKongFuSetupInfo _1)
+	private void _0024JSB(int p1, CharInstanceInfo p2, ConfigDataEquipSeparatorKongFuSetupInfo p3)
 	{
-		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1).Weapon.DivineWeaponInfo;
+		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(p1).Weapon.DivineWeaponInfo;
 		if (divineWeaponInfo == null)
 		{
 			return;
 		}
-		_1.m_divineWeaponUnitInfo = new CharInstanceDivineWeaponInfo();
+		p2.m_divineWeaponUnitInfo = new CharInstanceDivineWeaponInfo();
 		Dictionary<int, CharacterDivineWeaponEnhanceUnitInfo> dictionary = new Dictionary<int, CharacterDivineWeaponEnhanceUnitInfo>();
 		foreach (KeyValuePair<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> item in divineWeaponInfo.EnhanceGroupInfoDic)
 		{
 			foreach (ConfigDataDivineWeaponEnhanceUnitInfo item2 in item.Value)
 			{
 				CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = new CharacterDivineWeaponEnhanceUnitInfo(item2.ID, 0);
-				_1.m_divineWeaponUnitInfo.UnitInfos.Add(characterDivineWeaponEnhanceUnitInfo);
+				p2.m_divineWeaponUnitInfo.UnitInfos.Add(characterDivineWeaponEnhanceUnitInfo);
 				dictionary.set_Item(characterDivineWeaponEnhanceUnitInfo.UnitId, characterDivineWeaponEnhanceUnitInfo);
 			}
 		}
 		if (divineWeaponInfo.SkillUnitInfo != null)
 		{
-			CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo2 = new CharacterDivineWeaponEnhanceUnitInfo(divineWeaponInfo.SkillUnitInfo.ID, _1.DivineWeaponLevel);
-			_1.m_divineWeaponUnitInfo.UnitInfos.Add(characterDivineWeaponEnhanceUnitInfo2);
+			CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo2 = new CharacterDivineWeaponEnhanceUnitInfo(divineWeaponInfo.SkillUnitInfo.ID, p3.DivineWeaponLevel);
+			p2.m_divineWeaponUnitInfo.UnitInfos.Add(characterDivineWeaponEnhanceUnitInfo2);
 			dictionary.set_Item(characterDivineWeaponEnhanceUnitInfo2.UnitId, characterDivineWeaponEnhanceUnitInfo2);
 		}
-		if (_1.DivineWeaponLevel <= 0 || _1.DivineWeapon.Count == 0)
+		if (p3.DivineWeaponLevel <= 0 || p3.DivineWeapon.Count == 0)
 		{
 			return;
 		}
-		foreach (DivineWeaponProcessInfo item3 in _1.DivineWeapon)
+		foreach (DivineWeaponProcessInfo item3 in p3.DivineWeapon)
 		{
 			int process = item3.Process;
 			if (process <= 0 || !divineWeaponInfo.EnhanceGroupInfoDic.TryGetValue(item3.EnhanceType, out var value))
@@ -541,15 +541,15 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 		}
 	}
 
-	private void _0024BsB(int _1, CharInstanceInfo _1, ConfigDataEquipSeparatorKongFuSetupInfo _1)
+	private void _0024kSB(int p1, CharInstanceInfo p2, ConfigDataEquipSeparatorKongFuSetupInfo p3)
 	{
-		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1).Weapon.DivineWeaponInfo;
+		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(p1).Weapon.DivineWeaponInfo;
 		if (divineWeaponInfo == null)
 		{
 			return;
 		}
-		_1.m_starCrystalInfo = new CharInstanceStarCrystalInfo(_1);
-		if (!_1.HasStarCrystals())
+		p2.m_starCrystalInfo = new CharInstanceStarCrystalInfo(p1);
+		if (!p3.HasStarCrystals())
 		{
 			return;
 		}
@@ -565,15 +565,15 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 			}
 		}
 		list.Sort((ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo2, ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo3) => configDataDivineWeaponEnhanceUnitInfo2.ID - configDataDivineWeaponEnhanceUnitInfo3.ID);
-		for (int num = 0; num < _1.StarCrystal.Count && num < list.Count; num++)
+		for (int num = 0; num < p3.StarCrystal.Count && num < list.Count; num++)
 		{
-			int num2 = _1.StarCrystal.get_Item(num);
+			int num2 = p3.StarCrystal.get_Item(num);
 			if (num2 <= 0)
 			{
 				continue;
 			}
 			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = list.get_Item(num);
-			if (!_1.m_starCrystalInfo.StarCrystalSlot.ContainsKey(configDataDivineWeaponEnhanceUnitInfo.ID))
+			if (!p2.m_starCrystalInfo.StarCrystalSlot.ContainsKey(configDataDivineWeaponEnhanceUnitInfo.ID))
 			{
 				continue;
 			}
@@ -583,15 +583,15 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 				int num3 = configDataSBSectStarCrystalFix.CrystalIds.get_Item(num2 - 1);
 				if (ConfigDataLoader.Instance.GetConfigDataStarCrystalInfo(num3) != null)
 				{
-					_1.m_starCrystalInfo.StarCrystalSlot.set_Item(configDataDivineWeaponEnhanceUnitInfo.ID, num3);
+					p2.m_starCrystalInfo.StarCrystalSlot.set_Item(configDataDivineWeaponEnhanceUnitInfo.ID, num3);
 				}
 			}
 		}
 	}
 
-	private void _0024csB(int _1, CharInstanceInfo _1, ConfigDataEquipSeparatorKongFuSetupInfo _1)
+	private void _0024KSB(int p1, CharInstanceInfo p2, ConfigDataEquipSeparatorKongFuSetupInfo p3)
 	{
-		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1);
+		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(p1);
 		if (configDataInnerForceCharacterInfo == null)
 		{
 			return;
@@ -601,33 +601,33 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 		{
 			return;
 		}
-		Dictionary<PropertiesId, int> totalProperties = _1.m_innerPowerInfo.InnerForceInfo.TotalProperties;
+		Dictionary<PropertiesId, int> totalProperties = p2.m_innerPowerInfo.InnerForceInfo.TotalProperties;
 		totalProperties.Clear();
 		foreach (CommonPropertyInfo totalProperty in configDataInnerForceRefinedTemplateInfo.TotalProperties)
 		{
-			totalProperties.set_Item(totalProperty.Id, totalProperty.Value * _1.InnerForceRefined / 100);
+			totalProperties.set_Item(totalProperty.Id, totalProperty.Value * p3.InnerForceRefined / 100);
 		}
 	}
 
-	private void _0024CsB(int _1, CharInstanceInfo _1, ConfigDataEquipSeparatorKongFuSetupInfo _1)
+	private void _0024lSB(int p1, CharInstanceInfo p2, ConfigDataEquipSeparatorKongFuSetupInfo p3)
 	{
-		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1);
+		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(p1);
 		if (configDataInnerForceCharacterInfo == null || configDataInnerForceCharacterInfo.ArcaneSkills.Count == 0)
 		{
 			return;
 		}
-		_1.m_innerPowerInfo.InnerForceInfo.ActiveArcaneSkillIds.Clear();
-		_1.m_innerPowerInfo.InnerForceInfo.PassiveArcaneSkillIds.Clear();
+		p2.m_innerPowerInfo.InnerForceInfo.ActiveArcaneSkillIds.Clear();
+		p2.m_innerPowerInfo.InnerForceInfo.PassiveArcaneSkillIds.Clear();
 		foreach (int arcaneSkill in configDataInnerForceCharacterInfo.ArcaneSkills)
 		{
-			ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(_1, arcaneSkill);
+			ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(p1, arcaneSkill);
 			if (configDataInnerForceArcaneSkillInfo == null)
 			{
 				continue;
 			}
 			int num = 0;
 			int num2 = 0;
-			if (_1.InnerArcaneSkills == 1)
+			if (p3.InnerArcaneSkills == 1)
 			{
 				if (configDataInnerForceArcaneSkillInfo.IsActive1)
 				{
@@ -638,7 +638,7 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 					num2 = configDataInnerForceArcaneSkillInfo.Skill1;
 				}
 			}
-			else if (_1.InnerArcaneSkills == 2)
+			else if (p3.InnerArcaneSkills == 2)
 			{
 				if (configDataInnerForceArcaneSkillInfo.IsActive2)
 				{
@@ -651,30 +651,30 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 			}
 			if (num > 0)
 			{
-				_1.m_innerPowerInfo.InnerForceInfo.ActiveArcaneSkillIds.Add(num);
+				p2.m_innerPowerInfo.InnerForceInfo.ActiveArcaneSkillIds.Add(num);
 			}
 			if (num2 > 0)
 			{
-				_1.m_innerPowerInfo.InnerForceInfo.PassiveArcaneSkillIds.Add(num2);
+				p2.m_innerPowerInfo.InnerForceInfo.PassiveArcaneSkillIds.Add(num2);
 			}
 		}
 	}
 
-	private EquipSeparatorCharacterInfo _0024dsB(int _1)
+	private EquipSeparatorCharacterInfo _0024LSB(int p1)
 	{
-		IStaticActor staticActor = m_env._0024LRD(_1);
+		IStaticActor staticActor = m_env._0024NSD(p1);
 		if (staticActor == null)
 		{
 			return null;
 		}
-		return _0024DsB(staticActor);
+		return _0024mSB(staticActor);
 	}
 
-	private EquipSeparatorCharacterInfo _0024DsB(IStaticActor _1)
+	private EquipSeparatorCharacterInfo _0024mSB(IStaticActor p1)
 	{
-		CharInstanceInfo charInstanceInfo = _1._0024MLD();
+		CharInstanceInfo charInstanceInfo = p1._0024OMD();
 		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = new EquipSeparatorCharacterInfo(charInstanceInfo.m_charId);
-		_0024HsB(charInstanceInfo.m_charId, charInstanceInfo.m_selectedSkillIds, charInstanceInfo.m_selectedPassiveSkillIds);
+		_0024qSB(charInstanceInfo.m_charId, charInstanceInfo.m_selectedSkillIds, charInstanceInfo.m_selectedPassiveSkillIds);
 		if (charInstanceInfo.m_selectedSkillIds.Count > 0)
 		{
 			equipSeparatorCharacterInfo.ActiveSkillIds.AddRange(charInstanceInfo.m_selectedSkillIds);
@@ -711,171 +711,171 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 			equipSeparatorCharacterInfo.EquipInfos.set_Item(equip.m_equipType, value3);
 		}
 		equipSeparatorCharacterInfo.BigStarStepId = charInstanceInfo.m_selectBigStarStepId;
-		equipSeparatorCharacterInfo.GodDemonInfo = InstanceTransformer._0024OSb(charInstanceInfo.GodDemonInfo);
+		equipSeparatorCharacterInfo.GodDemonInfo = InstanceTransformer._0024wtb(charInstanceInfo.GodDemonInfo);
 		return equipSeparatorCharacterInfo;
 	}
 
-	private void _0024esB(ref CharInstanceInfo _1, EquipSeparatorCharacterInfo _1)
+	private void _0024MSB(ref CharInstanceInfo p1, EquipSeparatorCharacterInfo p2)
 	{
-		_1.GodDemonInfo = InstanceTransformer._0024pSb(_1.GodDemonInfo);
+		p1.GodDemonInfo = InstanceTransformer._0024Wtb(p2.GodDemonInfo);
 	}
 
-	private void _0024EsB(ref CharInstanceInfo _1, EquipSeparatorCharacterInfo _1)
+	private void _0024nSB(ref CharInstanceInfo p1, EquipSeparatorCharacterInfo p2)
 	{
-		_1.m_selectedSkillIds.Clear();
-		if (_1.ActiveSkillIds.Count > 0)
+		p1.m_selectedSkillIds.Clear();
+		if (p2.ActiveSkillIds.Count > 0)
 		{
-			_1.m_selectedSkillIds.AddRange(_1.ActiveSkillIds);
+			p1.m_selectedSkillIds.AddRange(p2.ActiveSkillIds);
 		}
-		_1.m_selectedPassiveSkillIds.Clear();
-		if (_1.PassiveSkillIds.Count > 0)
+		p1.m_selectedPassiveSkillIds.Clear();
+		if (p2.PassiveSkillIds.Count > 0)
 		{
-			_1.m_selectedPassiveSkillIds.AddRange(_1.PassiveSkillIds);
+			p1.m_selectedPassiveSkillIds.AddRange(p2.PassiveSkillIds);
 		}
-		if (_1.m_weapon != null)
+		if (p1.m_weapon != null)
 		{
-			for (int i = 0; i < _1.m_weapon.SoulItemInfos.Length; i++)
+			for (int i = 0; i < p1.m_weapon.SoulItemInfos.Length; i++)
 			{
-				_1.m_weapon.SoulItemInfos[i] = null;
-				if (i >= _1.SoulInstanceIds.Length)
+				p1.m_weapon.SoulItemInfos[i] = null;
+				if (i >= p2.SoulInstanceIds.Length)
 				{
 					continue;
 				}
-				long num = _1.SoulInstanceIds[i];
+				long num = p2.SoulInstanceIds[i];
 				if (num > 0)
 				{
-					SoulItemInfo soulItemInfo = m_env._0024nRD<SoulItemInfo>(num);
+					SoulItemInfo soulItemInfo = m_env._0024pSD<SoulItemInfo>(num);
 					if (soulItemInfo != null)
 					{
-						SoulItemInfo soulItemInfo2 = (SoulItemInfo)soulItemInfo._0024dhd();
-						_1.m_weapon.SoulItemInfos[i] = soulItemInfo2;
+						SoulItemInfo soulItemInfo2 = (SoulItemInfo)soulItemInfo._0024fid();
+						p1.m_weapon.SoulItemInfos[i] = soulItemInfo2;
 					}
 				}
 			}
-			_1.m_weapon.OutSideEnhance = null;
-			if (_1.EnhanceFabaoId > 0)
+			p1.m_weapon.OutSideEnhance = null;
+			if (p2.EnhanceFabaoId > 0)
 			{
-				IFaBaoActor faBaoActor = m_env._0024MRD(_1.EnhanceFabaoId);
+				IFaBaoActor faBaoActor = m_env._0024OSD(p2.EnhanceFabaoId);
 				if (faBaoActor != null)
 				{
-					ConfigDataFaBaoLevelInfo levelInfo = faBaoActor._0024Dpd().GetLevelInfo(faBaoActor._0024sNC());
-					WeaponOutSideEnhanceInfo weaponOutSideEnhanceInfo = WeaponOutSideEnhanceInfo.BuildFromFaBao(_1.EnhanceFabaoId, faBaoActor._0024sNC(), _1.EnhanceSlot);
+					ConfigDataFaBaoLevelInfo levelInfo = faBaoActor._0024Fqd().GetLevelInfo(faBaoActor._0024QOC());
+					WeaponOutSideEnhanceInfo weaponOutSideEnhanceInfo = WeaponOutSideEnhanceInfo.BuildFromFaBao(p2.EnhanceFabaoId, faBaoActor._0024QOC(), p2.EnhanceSlot);
 					weaponOutSideEnhanceInfo.BufIds.AddRange(levelInfo.EnchantBufIds);
-					_1.m_weapon.OutSideEnhance = weaponOutSideEnhanceInfo.ToWeaponInstanceInfo();
+					p1.m_weapon.OutSideEnhance = weaponOutSideEnhanceInfo.ToWeaponInstanceInfo();
 				}
 			}
 		}
-		for (int j = 0; j < _1.m_equips.Count; j++)
+		for (int j = 0; j < p1.m_equips.Count; j++)
 		{
-			CharacterEquipInstanceInfo characterEquipInstanceInfo = _1.m_equips.get_Item(j);
+			CharacterEquipInstanceInfo characterEquipInstanceInfo = p1.m_equips.get_Item(j);
 			if (characterEquipInstanceInfo == null)
 			{
 				continue;
 			}
 			characterEquipInstanceInfo.m_scrollInfo = null;
-			if (_1.EquipInfos.TryGetValue(characterEquipInstanceInfo.m_equipType, out var value) && value > 0)
+			if (p2.EquipInfos.TryGetValue(characterEquipInstanceInfo.m_equipType, out var value) && value > 0)
 			{
-				InstanceBagItem instanceBagItem = m_env._0024nRD<InstanceBagItem>(value);
+				InstanceBagItem instanceBagItem = m_env._0024pSD<InstanceBagItem>(value);
 				if (instanceBagItem != null)
 				{
-					InstanceBagItem scrollInfo = (InstanceBagItem)instanceBagItem._0024dhd();
+					InstanceBagItem scrollInfo = (InstanceBagItem)instanceBagItem._0024fid();
 					characterEquipInstanceInfo.m_scrollInfo = scrollInfo;
 				}
 			}
 		}
-		_1.m_selectBigStarStepId = _1.BigStarStepId;
+		p1.m_selectBigStarStepId = p2.BigStarStepId;
 	}
 
-	private IStaticActor _0024fsB(EquipSeparatorCharacterInfo _1)
+	private IStaticActor _0024NSB(EquipSeparatorCharacterInfo p1)
 	{
-		IStaticActor staticActor = m_env._0024LRD(_1.CharId);
+		IStaticActor staticActor = m_env._0024NSD(p1.CharId);
 		if (staticActor == null)
 		{
 			return null;
 		}
-		CharInstanceInfo _2 = staticActor._0024MLD();
-		_0024esB(ref _2, _1);
-		StaticActorSourceFromType staticActorSourceFromType = StaticActorSourceFromType.ESCharacter;
-		if (_0024fRD(_1.CharId))
+		CharInstanceInfo p2 = staticActor._0024OMD();
+		_0024MSB(ref p2, p1);
+		StaticActorSourceFromType p3 = StaticActorSourceFromType.ESCharacter;
+		if (_0024hSD(p1.CharId))
 		{
-			staticActorSourceFromType = StaticActorSourceFromType.ESKongFu;
-			if (!_0024yRB(ref _2, m_env._0024lRD()))
+			p3 = StaticActorSourceFromType.ESKongFu;
+			if (!_0024GSB(ref p2, m_env._0024nSD()))
 			{
-				DebugUtility._0024rdb("[ES] BuildStaticActorFromESCharInfo - CharacterBeKongFu:{0} level:{1} failed", _1.CharId, m_env._0024lRD());
+				DebugUtility._0024WDb("[ES] BuildStaticActorFromESCharInfo - CharacterBeKongFu:{0} level:{1} failed", p1.CharId, m_env._0024nSD());
 				return null;
 			}
 		}
-		_0024EsB(ref _2, _1);
-		return StaticActor.Builder._0024PoB(_2, null, staticActorSourceFromType);
+		_0024nSB(ref p2, p1);
+		return StaticActor.Builder._0024yOB(p2, null, p3);
 	}
 
-	public EquipSeparatorType _0024LrD()
+	public EquipSeparatorType _0024NsD()
 	{
-		return _0024lJb._0024TQD();
+		return _0024Ikb._0024VRD();
 	}
 
-	public bool _0024mrD()
+	public bool _0024osD()
 	{
-		return _0024lJb._0024UQD();
+		return _0024Ikb._0024WRD();
 	}
 
-	public int _0024MrD()
+	public int _0024OsD()
 	{
-		return _0024lJb._0024vQD();
+		return _0024Ikb._0024xRD();
 	}
 
-	public int _0024nrD()
+	public int _0024psD()
 	{
-		return _0024lJb._0024uQD()?.GetBindActivityIdOfNoForeverSave() ?? 0;
+		return _0024Ikb._0024wRD()?.GetBindActivityIdOfNoForeverSave() ?? 0;
 	}
 
-	public void _0024NrD()
+	public void _0024PsD()
 	{
 		List<EquipSeparatorCharacterInfo> list = new List<EquipSeparatorCharacterInfo>();
-		foreach (IStaticActor item in m_env._0024mRD())
+		foreach (IStaticActor item in m_env._0024oSD())
 		{
-			EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024DsB(item);
+			EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024mSB(item);
 			if (equipSeparatorCharacterInfo != null)
 			{
 				list.Add(equipSeparatorCharacterInfo);
 			}
 		}
-		_0024lJb._0024XQD(list);
-		_0024tRB();
-		m_env._0024pRD(GameEventIdDefine.EquipSeparator_Reset, _0024LrD(), 0, 0);
+		_0024Ikb._0024ZRD(list);
+		_0024BSB();
+		m_env._0024rSD(GameEventIdDefine.EquipSeparator_Reset, _0024NsD(), 0, 0);
 	}
 
-	public bool _0024orD(int _1, out int _1)
+	public bool _0024qsD(int p1, out int p2)
 	{
-		_1 = 0;
-		if (!_0024lJb._0024brD(_1))
+		p2 = 0;
+		if (!_0024Ikb._0024dsD(p1))
 		{
-			_1 = 14623;
+			p2 = 14623;
 			return false;
 		}
 		return true;
 	}
 
-	public EquipSeparatorCharacterInfo _0024OrD(int _1, bool _1)
+	public EquipSeparatorCharacterInfo _0024QsD(int p1, bool p2)
 	{
-		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024dsB(_1);
-		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo2 = _0024lJb._0024crD(_1);
+		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024LSB(p1);
+		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo2 = _0024Ikb._0024esD(p1);
 		if (equipSeparatorCharacterInfo2 == null)
 		{
-			equipSeparatorCharacterInfo2 = equipSeparatorCharacterInfo._0024WGb();
-			equipSeparatorCharacterInfo2._0024xGb();
-			_0024lJb._0024BrD(equipSeparatorCharacterInfo2);
+			equipSeparatorCharacterInfo2 = equipSeparatorCharacterInfo._0024CHb();
+			equipSeparatorCharacterInfo2._0024dHb();
+			_0024Ikb._0024DsD(equipSeparatorCharacterInfo2);
 		}
-		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo3 = equipSeparatorCharacterInfo2._0024WGb();
-		_0024HsB(_1, equipSeparatorCharacterInfo.ActiveSkillIds, equipSeparatorCharacterInfo.PassiveSkillIds);
-		_0024lJb._0024frD(_1, equipSeparatorCharacterInfo.ActiveSkillIds, equipSeparatorCharacterInfo.PassiveSkillIds);
+		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo3 = equipSeparatorCharacterInfo2._0024CHb();
+		_0024qSB(p1, equipSeparatorCharacterInfo.ActiveSkillIds, equipSeparatorCharacterInfo.PassiveSkillIds);
+		_0024Ikb._0024hsD(p1, equipSeparatorCharacterInfo.ActiveSkillIds, equipSeparatorCharacterInfo.PassiveSkillIds);
 		foreach (KeyValuePair<CharacterEquipType, long> equipInfo in equipSeparatorCharacterInfo3.EquipInfos)
 		{
 			long value = equipInfo.Value;
 			if (value > 0)
 			{
-				_0024lJb._0024GrD(_1, value);
-				_0024VRB(value);
+				_0024Ikb._0024IsD(p1, value);
+				_0024eSB(value);
 			}
 		}
 		foreach (KeyValuePair<CharacterEquipType, long> equipInfo2 in equipSeparatorCharacterInfo.EquipInfos)
@@ -883,18 +883,18 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 			long value2 = equipInfo2.Value;
 			if (value2 > 0)
 			{
-				int num = _0024CRD(value2);
+				int num = _0024ESD(value2);
 				if (num == 0)
 				{
-					_0024lJb._0024hrD(_1, equipInfo2.Key, value2);
-					_0024wRB(value2, _1);
+					_0024Ikb._0024jsD(p1, equipInfo2.Key, value2);
+					_0024ESB(value2, p1);
 				}
-				else if (num != _1 && _1)
+				else if (num != p1 && p2)
 				{
-					_0024lJb._0024GrD(num, value2);
-					_0024VRB(value2);
-					_0024lJb._0024hrD(_1, equipInfo2.Key, value2);
-					_0024wRB(value2, _1);
+					_0024Ikb._0024IsD(num, value2);
+					_0024eSB(value2);
+					_0024Ikb._0024jsD(p1, equipInfo2.Key, value2);
+					_0024ESB(value2, p1);
 				}
 			}
 		}
@@ -903,8 +903,8 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 			long num2 = equipSeparatorCharacterInfo3.SoulInstanceIds[i];
 			if (num2 > 0)
 			{
-				_0024lJb._0024FrD(_1, num2);
-				_0024vRB(num2);
+				_0024Ikb._0024HsD(p1, num2);
+				_0024DSB(num2);
 			}
 		}
 		for (int j = 0; j < equipSeparatorCharacterInfo.SoulInstanceIds.Length; j++)
@@ -912,90 +912,90 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 			long num3 = equipSeparatorCharacterInfo.SoulInstanceIds[j];
 			if (num3 > 0)
 			{
-				int num4 = _0024cRD(num3);
+				int num4 = _0024eSD(num3);
 				if (num4 == 0)
 				{
-					_0024lJb._0024grD(_1, j, num3);
-					_0024URB(num3, _1);
+					_0024Ikb._0024isD(p1, j, num3);
+					_0024dSB(num3, p1);
 				}
-				else if (num4 != _1 && _1)
+				else if (num4 != p1 && p2)
 				{
-					_0024lJb._0024FrD(num4, num3);
-					_0024vRB(num3);
-					_0024lJb._0024grD(_1, j, num3);
-					_0024URB(num3, _1);
+					_0024Ikb._0024HsD(num4, num3);
+					_0024DSB(num3);
+					_0024Ikb._0024isD(p1, j, num3);
+					_0024dSB(num3, p1);
 				}
 			}
 		}
 		if (equipSeparatorCharacterInfo3.EnhanceFabaoId > 0)
 		{
-			_0024lJb._0024HrD(_1, equipSeparatorCharacterInfo3.EnhanceFabaoId);
-			_0024xRB(_1, equipSeparatorCharacterInfo3.EnhanceFabaoId);
+			_0024Ikb._0024JsD(p1, equipSeparatorCharacterInfo3.EnhanceFabaoId);
+			_0024FSB(p1, equipSeparatorCharacterInfo3.EnhanceFabaoId);
 		}
 		if (equipSeparatorCharacterInfo.EnhanceFabaoId > 0)
 		{
-			EquipSeparatorFabaoCache equipSeparatorFabaoCache = _0024WRB(equipSeparatorCharacterInfo.EnhanceFabaoId);
-			if (equipSeparatorFabaoCache == null || equipSeparatorFabaoCache._0024LsB(equipSeparatorCharacterInfo.EnhanceSlot) == null)
+			EquipSeparatorFabaoCache equipSeparatorFabaoCache = _0024fSB(equipSeparatorCharacterInfo.EnhanceFabaoId);
+			if (equipSeparatorFabaoCache == null || equipSeparatorFabaoCache._0024uSB(equipSeparatorCharacterInfo.EnhanceSlot) == null)
 			{
-				_0024lJb._0024irD(_1, equipSeparatorCharacterInfo.EnhanceFabaoId, equipSeparatorCharacterInfo.EnhanceSlot);
-				_0024XRB(_1, equipSeparatorCharacterInfo.EnhanceFabaoId, equipSeparatorCharacterInfo.EnhanceSlot);
+				_0024Ikb._0024ksD(p1, equipSeparatorCharacterInfo.EnhanceFabaoId, equipSeparatorCharacterInfo.EnhanceSlot);
+				_0024gSB(p1, equipSeparatorCharacterInfo.EnhanceFabaoId, equipSeparatorCharacterInfo.EnhanceSlot);
 			}
 			else
 			{
-				FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = equipSeparatorFabaoCache._0024LsB(equipSeparatorCharacterInfo.EnhanceSlot);
-				if (_1)
+				FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = equipSeparatorFabaoCache._0024uSB(equipSeparatorCharacterInfo.EnhanceSlot);
+				if (p2)
 				{
-					_0024lJb._0024HrD(faBaoEnchantSlotInfo.CharacterId, equipSeparatorCharacterInfo.EnhanceFabaoId);
-					_0024xRB(faBaoEnchantSlotInfo.CharacterId, equipSeparatorCharacterInfo.EnhanceFabaoId);
-					_0024lJb._0024irD(_1, equipSeparatorCharacterInfo.EnhanceFabaoId, equipSeparatorCharacterInfo.EnhanceSlot);
-					_0024XRB(_1, equipSeparatorCharacterInfo.EnhanceFabaoId, equipSeparatorCharacterInfo.EnhanceSlot);
+					_0024Ikb._0024JsD(faBaoEnchantSlotInfo.CharacterId, equipSeparatorCharacterInfo.EnhanceFabaoId);
+					_0024FSB(faBaoEnchantSlotInfo.CharacterId, equipSeparatorCharacterInfo.EnhanceFabaoId);
+					_0024Ikb._0024ksD(p1, equipSeparatorCharacterInfo.EnhanceFabaoId, equipSeparatorCharacterInfo.EnhanceSlot);
+					_0024gSB(p1, equipSeparatorCharacterInfo.EnhanceFabaoId, equipSeparatorCharacterInfo.EnhanceSlot);
 				}
 			}
 		}
-		_0024lJb._0024IrD(_1, equipSeparatorCharacterInfo3.BigStarStepId);
-		if (equipSeparatorCharacterInfo3._0024yGb())
+		_0024Ikb._0024KsD(p1, equipSeparatorCharacterInfo3.BigStarStepId);
+		if (equipSeparatorCharacterInfo3._0024eHb())
 		{
-			foreach (int item in equipSeparatorCharacterInfo3._0024YGb())
+			foreach (int item in equipSeparatorCharacterInfo3._0024EHb())
 			{
 				if (item > 0)
 				{
-					_0024lJb._0024JrD(equipSeparatorCharacterInfo3.CharId, item);
-					_0024nJb.Remove(item);
+					_0024Ikb._0024LsD(equipSeparatorCharacterInfo3.CharId, item);
+					_0024Kkb.Remove(item);
 				}
 			}
-			foreach (int item2 in equipSeparatorCharacterInfo._0024YGb())
+			foreach (int item2 in equipSeparatorCharacterInfo._0024EHb())
 			{
-				if (item2 > 0 && equipSeparatorCharacterInfo._0024zGb(item2, out var _2, out var _3))
+				if (item2 > 0 && equipSeparatorCharacterInfo._0024fHb(item2, out var p3, out var p4))
 				{
-					if (!_0024nJb.TryGetValue(item2, out var value3))
+					if (!_0024Kkb.TryGetValue(item2, out var value3))
 					{
 						value3 = 0;
 					}
 					if (value3 == 0)
 					{
-						_0024lJb._0024krD(equipSeparatorCharacterInfo3.CharId, _2, _3.SlotId, _3.JoinCharId, _3.SlotRatioId);
-						_0024nJb.set_Item(item2, equipSeparatorCharacterInfo3.CharId);
+						_0024Ikb._0024msD(equipSeparatorCharacterInfo3.CharId, p3, p4.SlotId, p4.JoinCharId, p4.SlotRatioId);
+						_0024Kkb.set_Item(item2, equipSeparatorCharacterInfo3.CharId);
 					}
-					else if (value3 != equipSeparatorCharacterInfo3.CharId && _1)
+					else if (value3 != equipSeparatorCharacterInfo3.CharId && p2)
 					{
-						_0024lJb._0024JrD(value3, item2);
-						_0024nJb.Remove(item2);
-						_0024lJb._0024krD(equipSeparatorCharacterInfo3.CharId, _2, _3.SlotId, _3.JoinCharId, _3.SlotRatioId);
-						_0024nJb.set_Item(item2, equipSeparatorCharacterInfo3.CharId);
+						_0024Ikb._0024LsD(value3, item2);
+						_0024Kkb.Remove(item2);
+						_0024Ikb._0024msD(equipSeparatorCharacterInfo3.CharId, p3, p4.SlotId, p4.JoinCharId, p4.SlotRatioId);
+						_0024Kkb.set_Item(item2, equipSeparatorCharacterInfo3.CharId);
 					}
 				}
 			}
 		}
-		m_env._0024pRD(GameEventIdDefine.EquipSeparator_CharChanged, _0024LrD(), _1, 0);
-		return _0024lJb._0024crD(_1);
+		m_env._0024rSD(GameEventIdDefine.EquipSeparator_CharChanged, _0024NsD(), p1, 0);
+		return _0024Ikb._0024esD(p1);
 	}
 
-	public IEnumerable<EquipSeparatorCharacterInfo> _0024prD()
+	public IEnumerable<EquipSeparatorCharacterInfo> _0024rsD()
 	{
 		List<EquipSeparatorCharacterInfo> list = null;
-		foreach (int item in _0024lJb._0024ZQD())
+		foreach (int item in _0024Ikb._0024BsD())
 		{
-			EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024OrD(item, _1: false);
+			EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024QsD(item, p2: false);
 			if (equipSeparatorCharacterInfo != null)
 			{
 				if (list == null)
@@ -1005,507 +1005,507 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 				list.Add(equipSeparatorCharacterInfo);
 			}
 		}
-		_0024lJb._0024ArD();
+		_0024Ikb._0024CsD();
 		return list;
 	}
 
-	public EquipSeparatorCharacterInfo _0024PrD(int _1)
+	public EquipSeparatorCharacterInfo _0024RsD(int p1)
 	{
-		return _0024lJb._0024crD(_1);
+		return _0024Ikb._0024esD(p1);
 	}
 
-	public bool _0024qrD(int _1, int _1, bool _1, bool _1, out int _1)
+	public bool _0024ssD(int p1, int p2, bool p3, bool p4, out int p5)
 	{
-		_1 = 0;
-		IStaticActor staticActor = _0024BRD(_1);
+		p5 = 0;
+		IStaticActor staticActor = _0024DSD(p1);
 		if (staticActor == null)
 		{
-			_1 = 14623;
+			p5 = 14623;
 			return false;
 		}
-		if (_1)
+		if (p4)
 		{
-			ICustomizedProviderForEquipSeparator customizedProviderForEquipSeparator = _0024FsB(_1);
+			ICustomizedProviderForEquipSeparator customizedProviderForEquipSeparator = _0024oSB(p1);
 			if (customizedProviderForEquipSeparator != null)
 			{
-				return _0024gsB(customizedProviderForEquipSeparator, staticActor, _1, _1, out _1);
+				return _0024OSB(customizedProviderForEquipSeparator, staticActor, p3, p2, out p5);
 			}
-			return staticActor._0024Mmd(_1, _1, out _1);
+			return staticActor._0024Ond(p3, p2, out p5);
 		}
-		return staticActor._0024omd(_1, _1, out _1);
+		return staticActor._0024qnd(p3, p2, out p5);
 	}
 
-	public bool _0024rrD(IStaticActor _1, int _1, bool _1, bool _1, out int _1)
+	public bool _0024tsD(IStaticActor p1, int p2, bool p3, bool p4, out int p5)
 	{
-		_1 = 0;
-		if (_1 == null)
+		p5 = 0;
+		if (p1 == null)
 		{
-			_1 = 14623;
+			p5 = 14623;
 			return false;
 		}
-		if (_1)
+		if (p4)
 		{
-			ICustomizedProviderForEquipSeparator customizedProviderForEquipSeparator = _0024FsB(_1._0024MIC());
+			ICustomizedProviderForEquipSeparator customizedProviderForEquipSeparator = _0024oSB(p1._0024IJC());
 			if (customizedProviderForEquipSeparator != null)
 			{
-				return _0024gsB(customizedProviderForEquipSeparator, _1, _1, _1, out _1);
+				return _0024OSB(customizedProviderForEquipSeparator, p1, p3, p2, out p5);
 			}
-			return _1._0024Mmd(_1, _1, out _1);
+			return p1._0024Ond(p3, p2, out p5);
 		}
-		return _1._0024omd(_1, _1, out _1);
+		return p1._0024qnd(p3, p2, out p5);
 	}
 
-	public bool _0024srD(int _1, out int _1, out int _1, out List<int> _1, out List<int> _1)
+	public bool _0024usD(int p1, out int p2, out int p3, out List<int> p4, out List<int> p5)
 	{
-		ICustomizedProviderForEquipSeparator customizedProviderForEquipSeparator = _0024FsB(_1);
+		ICustomizedProviderForEquipSeparator customizedProviderForEquipSeparator = _0024oSB(p1);
 		if (customizedProviderForEquipSeparator == null)
 		{
-			_1 = 0;
-			_1 = 0;
-			_1 = new List<int>();
-			_1 = new List<int>();
+			p2 = 0;
+			p3 = 0;
+			p4 = new List<int>();
+			p5 = new List<int>();
 			return false;
 		}
-		_1 = customizedProviderForEquipSeparator._0024NsD(_0024MrD());
-		_1 = customizedProviderForEquipSeparator._0024osD(_0024MrD(), _1);
-		customizedProviderForEquipSeparator._0024OsD(_0024MrD(), _1, out _1, out _1);
+		p2 = customizedProviderForEquipSeparator._0024PtD(_0024OsD());
+		p3 = customizedProviderForEquipSeparator._0024qtD(_0024OsD(), p1);
+		customizedProviderForEquipSeparator._0024QtD(_0024OsD(), p1, out p4, out p5);
 		return true;
 	}
 
-	public bool _0024SrD(int _1)
+	public bool _0024UsD(int p1)
 	{
-		return _0024FsB(_1)?._0024nsD(_0024MrD(), _1) ?? false;
+		return _0024oSB(p1)?._0024ptD(_0024OsD(), p1) ?? false;
 	}
 
-	public void _0024trD(int _1)
+	public void _0024vsD(int p1)
 	{
-		ICustomizedProviderForEquipSeparator customizedProviderForEquipSeparator = _0024FsB(_1);
-		if (customizedProviderForEquipSeparator != null && customizedProviderForEquipSeparator._0024nsD(_0024MrD(), _1) && _0024BRD(_1) != null)
+		ICustomizedProviderForEquipSeparator customizedProviderForEquipSeparator = _0024oSB(p1);
+		if (customizedProviderForEquipSeparator != null && customizedProviderForEquipSeparator._0024ptD(_0024OsD(), p1) && _0024DSD(p1) != null)
 		{
-			List<int> list = new List<int>();
-			List<int> list2 = new List<int>();
-			_0024lJb._0024frD(_1, list, list2);
-			m_env._0024pRD(GameEventIdDefine.EquipSeparator_CharChanged, _0024LrD(), _1, 0);
+			List<int> p2 = new List<int>();
+			List<int> p3 = new List<int>();
+			_0024Ikb._0024hsD(p1, p2, p3);
+			m_env._0024rSD(GameEventIdDefine.EquipSeparator_CharChanged, _0024NsD(), p1, 0);
 		}
 	}
 
-	private ICustomizedProviderForEquipSeparator _0024FsB(int _1)
+	private ICustomizedProviderForEquipSeparator _0024oSB(int p1)
 	{
-		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorTypeInfo((int)_0024LrD());
+		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorTypeInfo((int)_0024NsD());
 		if (configDataEquipSeparatorTypeInfo == null || configDataEquipSeparatorTypeInfo.CustomizedFunType == GameFunctionType.GameFunctionType_None)
 		{
 			return null;
 		}
 		GameFunctionType customizedFunType = configDataEquipSeparatorTypeInfo.CustomizedFunType;
-		ICustomizedProviderForEquipSeparator customizedProviderForEquipSeparator = m_env._0024KRD(customizedFunType);
-		if (customizedProviderForEquipSeparator == null || !customizedProviderForEquipSeparator._0024nsD(_0024MrD(), _1))
+		ICustomizedProviderForEquipSeparator customizedProviderForEquipSeparator = m_env._0024MSD(customizedFunType);
+		if (customizedProviderForEquipSeparator == null || !customizedProviderForEquipSeparator._0024ptD(_0024OsD(), p1))
 		{
 			return null;
 		}
 		return customizedProviderForEquipSeparator;
 	}
 
-	private bool _0024gsB(ICustomizedProviderForEquipSeparator _1, IStaticActor _1, bool _1, int _1, out int _1)
+	private bool _0024OSB(ICustomizedProviderForEquipSeparator p1, IStaticActor p2, bool p3, int p4, out int p5)
 	{
-		_1 = 0;
-		if (_1 == null || _1 == null)
+		p5 = 0;
+		if (p1 == null || p2 == null)
 		{
-			_1 = 14628;
+			p5 = 14628;
 			return false;
 		}
-		List<int> list = new List<int>(_1._0024khC());
-		List<int> list2 = new List<int>(_1._0024NhC());
-		if (_1)
+		List<int> list = new List<int>(p2._0024giC());
+		List<int> list2 = new List<int>(p2._0024JiC());
+		if (p3)
 		{
-			if (list.Contains(_1))
+			if (list.Contains(p4))
 			{
-				_1 = 3206;
+				p5 = 3206;
 				return false;
 			}
 		}
-		else if (list2.Contains(_1))
+		else if (list2.Contains(p4))
 		{
-			_1 = 3206;
+			p5 = 3206;
 			return false;
 		}
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CanEquipSkillCountMax);
 		if (list.Count + list2.Count >= configDataConfigableConstInt)
 		{
-			_1 = 3210;
+			p5 = 3210;
 			return false;
 		}
 		List<int> list3 = new List<int>(list);
 		list3.AddRange(list2);
-		if (_0024QrD(_1._0024MIC(), _1, list3, out _1))
+		if (_0024SsD(p2._0024IJC(), p4, list3, out p5))
 		{
 			return false;
 		}
-		List<int> list4 = new List<int>(_1._0024MhC());
-		List<int> list5 = new List<int>(_1._0024QhC());
-		_1._0024OsD(_0024MrD(), _1._0024MIC(), out var _2, out var _3);
-		if (_2 != null && _2.Count > 0)
+		List<int> list4 = new List<int>(p2._0024IiC());
+		List<int> list5 = new List<int>(p2._0024MiC());
+		p1._0024QtD(_0024OsD(), p2._0024IJC(), out var p6, out var p7);
+		if (p6 != null && p6.Count > 0)
 		{
-			foreach (int item in _2)
+			foreach (int item in p6)
 			{
 				list4.AddUnique(item);
 			}
-			_0024isB(list4, _2);
+			_0024QSB(list4, p6);
 		}
-		if (_3 != null && _3.Count > 0)
+		if (p7 != null && p7.Count > 0)
 		{
-			foreach (int item2 in _3)
+			foreach (int item2 in p7)
 			{
 				list5.AddUnique(item2);
 			}
-			_0024isB(list5, _3);
+			_0024QSB(list5, p7);
 		}
-		if (_1)
+		if (p3)
 		{
-			if (!list4.Contains(_1))
+			if (!list4.Contains(p4))
 			{
-				_1 = 1025;
+				p5 = 1025;
 				return false;
 			}
 		}
-		else if (!list5.Contains(_1))
+		else if (!list5.Contains(p4))
 		{
-			_1 = 1025;
+			p5 = 1025;
 			return false;
 		}
-		int num = _1._0024osD(_0024MrD(), _1._0024MIC());
-		int num2 = _1._0024RhC() + num;
-		int num3 = _0024GsB(list, list2);
-		if (_0024hsB(_1, _1) + num3 > num2)
+		int num = p1._0024qtD(_0024OsD(), p2._0024IJC());
+		int num2 = p2._0024NiC() + num;
+		int num3 = _0024pSB(list, list2);
+		if (_0024PSB(p3, p4) + num3 > num2)
 		{
-			_1 = 3208;
+			p5 = 3208;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024QrD(int _1, int _1, List<int> _1, out int _1)
+	public bool _0024SsD(int p1, int p2, List<int> p3, out int p4)
 	{
-		_1 = 0;
-		if (_1.Count == 0)
+		p4 = 0;
+		if (p3.Count == 0)
 		{
 			return false;
 		}
-		_1 = 0;
-		ConfigDataInnerForceArcaneSkillInfo innerForceArcaneSkillConf = ConfigDataLoader.Instance.GetInnerForceArcaneSkillConf(_1, _1);
+		p4 = 0;
+		ConfigDataInnerForceArcaneSkillInfo innerForceArcaneSkillConf = ConfigDataLoader.Instance.GetInnerForceArcaneSkillConf(p1, p2);
 		if (innerForceArcaneSkillConf == null)
 		{
 			return false;
 		}
-		if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(_1))
+		if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(p2))
 		{
-			if (_1.Contains(innerForceArcaneSkillConf.OriginalSkillId))
+			if (p3.Contains(innerForceArcaneSkillConf.OriginalSkillId))
 			{
-				_1 = 11114;
+				p4 = 11114;
 				return true;
 			}
-			if (_1 == innerForceArcaneSkillConf.Skill1)
+			if (p2 == innerForceArcaneSkillConf.Skill1)
 			{
-				if (_1.Contains(innerForceArcaneSkillConf.Skill2))
+				if (p3.Contains(innerForceArcaneSkillConf.Skill2))
 				{
-					_1 = 11116;
+					p4 = 11116;
 					return true;
 				}
 			}
-			else if (_1 == innerForceArcaneSkillConf.Skill2 && _1.Contains(innerForceArcaneSkillConf.Skill1))
+			else if (p2 == innerForceArcaneSkillConf.Skill2 && p3.Contains(innerForceArcaneSkillConf.Skill1))
 			{
-				_1 = 11116;
+				p4 = 11116;
 				return true;
 			}
 		}
-		else if (_1.Contains(innerForceArcaneSkillConf.Skill1) || _1.Contains(innerForceArcaneSkillConf.Skill2))
+		else if (p3.Contains(innerForceArcaneSkillConf.Skill1) || p3.Contains(innerForceArcaneSkillConf.Skill2))
 		{
-			_1 = 11116;
+			p4 = 11116;
 			return true;
 		}
 		return false;
 	}
 
-	private int _0024GsB(List<int> _1, List<int> _1)
+	private int _0024pSB(List<int> p1, List<int> p2)
 	{
 		int num = 0;
-		if (_1 != null)
+		if (p1 != null)
 		{
-			foreach (int item in _1)
+			foreach (int item in p1)
 			{
-				num += _0024hsB(_1: true, item);
+				num += _0024PSB(p1: true, item);
 			}
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			foreach (int item2 in _1)
+			foreach (int item2 in p2)
 			{
-				num += _0024hsB(_1: false, item2);
+				num += _0024PSB(p1: false, item2);
 			}
 		}
 		return num;
 	}
 
-	private int _0024hsB(bool _1, int _1)
+	private int _0024PSB(bool p1, int p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p2);
 			if (configDataSkillInfo == null)
 			{
-				DebugUtility._0024rdb("GetConfigDataSkillInfo Err skillId:" + _1);
+				DebugUtility._0024WDb("GetConfigDataSkillInfo Err skillId:" + p2);
 			}
 			return configDataSkillInfo.SkillPointsCost;
 		}
-		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
+		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p2);
 		if (configDataPassiveSkillInfo == null)
 		{
-			DebugUtility._0024rdb("GetConfigDataPassiveSkillInfo Err skillId:" + _1);
+			DebugUtility._0024WDb("GetConfigDataPassiveSkillInfo Err skillId:" + p2);
 		}
 		return configDataPassiveSkillInfo.SkillPointsCost;
 	}
 
-	public void _0024RrD(int _1, int _1, bool _1, bool _1)
+	public void _0024TsD(int p1, int p2, bool p3, bool p4)
 	{
-		_0024lJb._0024CrD(_1, _1, _1, _1);
-		m_env._0024pRD(GameEventIdDefine.EquipSeparator_CharChanged, _0024LrD(), _1, 0);
+		_0024Ikb._0024EsD(p1, p2, p3, p4);
+		m_env._0024rSD(GameEventIdDefine.EquipSeparator_CharChanged, _0024NsD(), p1, 0);
 	}
 
-	public bool _0024TrD(int _1, int _1, long _1, bool _1, out int _1)
+	public bool _0024VsD(int p1, int p2, long p3, bool p4, out int p5)
 	{
-		_1 = 0;
-		IStaticActor staticActor = _0024BRD(_1);
+		p5 = 0;
+		IStaticActor staticActor = _0024DSD(p1);
 		if (staticActor == null)
 		{
-			_1 = 14623;
+			p5 = 14623;
 			return false;
 		}
-		if (_1)
+		if (p4)
 		{
-			InstanceBagItem instanceBagItem = m_env._0024nRD<InstanceBagItem>(_1);
-			return staticActor._0024CLd(instanceBagItem, out _1);
+			InstanceBagItem p6 = m_env._0024pSD<InstanceBagItem>(p3);
+			return staticActor._0024EMd(p6, out p5);
 		}
-		return staticActor._0024iLd((CharacterEquipType)_1, out _1);
+		return staticActor._0024kMd((CharacterEquipType)p2, out p5);
 	}
 
-	public void _0024urD(int _1, int _1, long _1, bool _1, out List<int> _1)
+	public void _0024wsD(int p1, int p2, long p3, bool p4, out List<int> p5)
 	{
-		_1 = new List<int>();
-		if (_1)
+		p5 = new List<int>();
+		if (p4)
 		{
-			InstanceBagItem instanceBagItem = m_env._0024nRD<InstanceBagItem>(_1);
+			InstanceBagItem instanceBagItem = m_env._0024pSD<InstanceBagItem>(p3);
 			ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(instanceBagItem.m_itemId);
-			int num = _0024CRD(_1);
+			int num = _0024ESD(p3);
 			if (num > 0)
 			{
-				_0024lJb._0024DrD(num, configDataEnchantmentScrollInfo.Equip, 0L, _1: false);
-				_0024VRB(_1);
-				if (num != _1)
+				_0024Ikb._0024FsD(num, configDataEnchantmentScrollInfo.Equip, 0L, p4: false);
+				_0024eSB(p3);
+				if (num != p1)
 				{
-					_1.AddUnique(num);
+					p5.AddUnique(num);
 				}
 			}
-			long num2 = _0024lJb._0024drD(_1, configDataEnchantmentScrollInfo.Equip);
+			long num2 = _0024Ikb._0024fsD(p1, configDataEnchantmentScrollInfo.Equip);
 			if (num2 > 0)
 			{
-				_0024lJb._0024DrD(_1, configDataEnchantmentScrollInfo.Equip, 0L, _1: false);
-				_0024VRB(num2);
+				_0024Ikb._0024FsD(p1, configDataEnchantmentScrollInfo.Equip, 0L, p4: false);
+				_0024eSB(num2);
 			}
-			_0024lJb._0024DrD(_1, configDataEnchantmentScrollInfo.Equip, _1, _1: true);
-			_0024wRB(_1, _1);
+			_0024Ikb._0024FsD(p1, configDataEnchantmentScrollInfo.Equip, p3, p4: true);
+			_0024ESB(p3, p1);
 		}
 		else
 		{
-			long num3 = _0024lJb._0024drD(_1, (CharacterEquipType)_1);
-			_0024VRB(num3);
-			_0024lJb._0024DrD(_1, (CharacterEquipType)_1, 0L, _1: false);
+			long p6 = _0024Ikb._0024fsD(p1, (CharacterEquipType)p2);
+			_0024eSB(p6);
+			_0024Ikb._0024FsD(p1, (CharacterEquipType)p2, 0L, p4: false);
 		}
-		m_env._0024pRD(GameEventIdDefine.EquipSeparator_CharChanged, _0024LrD(), _1, 0);
+		m_env._0024rSD(GameEventIdDefine.EquipSeparator_CharChanged, _0024NsD(), p1, 0);
 	}
 
-	public bool _0024UrD(int _1, long _1, int _1, bool _1, out int _1)
+	public bool _0024WsD(int p1, long p2, int p3, bool p4, out int p5)
 	{
-		_1 = 0;
-		IStaticActor staticActor = _0024BRD(_1);
+		p5 = 0;
+		IStaticActor staticActor = _0024DSD(p1);
 		if (staticActor == null)
 		{
-			_1 = 14623;
+			p5 = 14623;
 			return false;
 		}
-		if (_1)
+		if (p4)
 		{
-			long num = staticActor._0024GMd(_1);
+			long num = staticActor._0024INd(p3);
 			if (num == int.MinValue)
 			{
-				_1 = 14624;
+				p5 = 14624;
 				return false;
 			}
-			if (_1 == num)
+			if (p2 == num)
 			{
-				_1 = 3715;
+				p5 = 3715;
 				return false;
 			}
-			SoulItemInfo soulItemInfo = m_env._0024nRD<SoulItemInfo>(_1);
-			if (!staticActor._0024eMd(soulItemInfo, _1, out _1))
+			SoulItemInfo p6 = m_env._0024pSD<SoulItemInfo>(p2);
+			if (!staticActor._0024gNd(p6, p3, out p5))
 			{
 				return false;
 			}
-			if (!staticActor._0024DMd(soulItemInfo, _1, out _1))
+			if (!staticActor._0024FNd(p6, p3, out p5))
 			{
 				return false;
 			}
 			return true;
 		}
-		return staticActor._0024fMd(_1, out _1);
+		return staticActor._0024hNd(p2, out p5);
 	}
 
-	public void _0024vrD(int _1, long _1, int _1, bool _1, out List<int> _1)
+	public void _0024xsD(int p1, long p2, int p3, bool p4, out List<int> p5)
 	{
-		_1 = new List<int>();
-		if (_1)
+		p5 = new List<int>();
+		if (p4)
 		{
-			int num = _0024cRD(_1);
+			int num = _0024eSD(p2);
 			if (num > 0)
 			{
-				_0024lJb._0024ErD(num, _1, 0, _1: false);
-				_0024vRB(_1);
-				if (num != _1)
+				_0024Ikb._0024GsD(num, p2, 0, p4: false);
+				_0024DSB(p2);
+				if (num != p1)
 				{
-					_1.AddUnique(num);
+					p5.AddUnique(num);
 				}
 			}
-			long num2 = _0024lJb._0024erD(_1, _1);
+			long num2 = _0024Ikb._0024gsD(p1, p3);
 			if (num2 > 0)
 			{
-				_0024lJb._0024ErD(_1, num2, 0, _1: false);
-				_0024vRB(num2);
+				_0024Ikb._0024GsD(p1, num2, 0, p4: false);
+				_0024DSB(num2);
 			}
-			_0024lJb._0024ErD(_1, _1, _1, _1: true);
-			_0024URB(_1, _1);
+			_0024Ikb._0024GsD(p1, p2, p3, p4: true);
+			_0024dSB(p2, p1);
 		}
 		else
 		{
-			_0024lJb._0024ErD(_1, _1, 0, _1: false);
-			_0024vRB(_1);
+			_0024Ikb._0024GsD(p1, p2, 0, p4: false);
+			_0024DSB(p2);
 		}
-		m_env._0024pRD(GameEventIdDefine.EquipSeparator_CharChanged, _0024LrD(), _1, 0);
+		m_env._0024rSD(GameEventIdDefine.EquipSeparator_CharChanged, _0024NsD(), p1, 0);
 	}
 
-	public bool _0024VrD(int _1, int _1, int _1, bool _1, out int _1)
+	public bool _0024XsD(int p1, int p2, int p3, bool p4, out int p5)
 	{
-		_1 = 0;
-		IStaticActor staticActor = _0024BRD(_1);
+		p5 = 0;
+		IStaticActor staticActor = _0024DSD(p1);
 		if (staticActor == null)
 		{
-			_1 = 14623;
+			p5 = 14623;
 			return false;
 		}
-		if (!staticActor._0024Rld())
+		if (!staticActor._0024Tmd())
 		{
-			_1 = 13036;
+			p5 = 13036;
 			return false;
 		}
-		if (staticActor._0024HMd().EnhanceLevel < ConfigDataLoader.Instance.GetConfigDataFaBaoEnchantDivineWeaponLevel())
+		if (staticActor._0024JNd().EnhanceLevel < ConfigDataLoader.Instance.GetConfigDataFaBaoEnchantDivineWeaponLevel())
 		{
-			_1 = 13036;
+			p5 = 13036;
 			return false;
 		}
-		IFaBaoActor faBaoActor = m_env._0024MRD(_1);
-		CareerType item = staticActor._0024eFC();
-		if (!faBaoActor._0024Dpd().CareerTypes.Contains(item))
+		IFaBaoActor faBaoActor = m_env._0024OSD(p2);
+		CareerType item = staticActor._0024ZgC();
+		if (!faBaoActor._0024Fqd().CareerTypes.Contains(item))
 		{
-			_1 = 3222;
+			p5 = 3222;
 			return false;
 		}
-		int num = _0024dRD(_1, _1);
-		if (_1)
+		int num = _0024fSD(p2, p3);
+		if (p4)
 		{
-			if (num == _1)
+			if (num == p1)
 			{
-				_1 = 14627;
+				p5 = 14627;
 				return false;
 			}
 		}
-		else if (num != _1)
+		else if (num != p1)
 		{
-			_1 = 14626;
+			p5 = 14626;
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024wrD(int _1, int _1, int _1, bool _1)
+	public void _0024ysD(int p1, int p2, int p3, bool p4)
 	{
-		if (_1)
+		if (p4)
 		{
-			int num = _0024DRD(_1, out var _);
+			int num = _0024FSD(p1, out var _);
 			if (num > 0)
 			{
-				_0024lJb._0024HrD(_1, num);
-				_0024xRB(_1, num);
+				_0024Ikb._0024JsD(p1, num);
+				_0024FSB(p1, num);
 			}
-			int num2 = _0024dRD(_1, _1);
+			int num2 = _0024fSD(p2, p3);
 			if (num2 > 0)
 			{
-				_0024lJb._0024HrD(num2, _1);
-				_0024xRB(num2, _1);
+				_0024Ikb._0024JsD(num2, p2);
+				_0024FSB(num2, p2);
 			}
-			_0024lJb._0024irD(_1, _1, _1);
-			_0024XRB(_1, _1, _1);
+			_0024Ikb._0024ksD(p1, p2, p3);
+			_0024gSB(p1, p2, p3);
 		}
 		else
 		{
-			_0024lJb._0024HrD(_1, _1);
-			_0024xRB(_1, _1);
+			_0024Ikb._0024JsD(p1, p2);
+			_0024FSB(p1, p2);
 		}
-		m_env._0024pRD(GameEventIdDefine.EquipSeparator_CharChanged, _0024LrD(), _1, 0);
+		m_env._0024rSD(GameEventIdDefine.EquipSeparator_CharChanged, _0024NsD(), p1, 0);
 	}
 
-	public bool _0024WrD(int _1, int _1, out int _1)
+	public bool _0024YsD(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		IStaticActor staticActor = _0024BRD(_1);
+		p3 = 0;
+		IStaticActor staticActor = _0024DSD(p1);
 		if (staticActor == null)
 		{
-			_1 = 14623;
+			p3 = 14623;
 			return false;
 		}
-		CharacterStargazingStepInfo characterStargazingStepInfo = staticActor._0024fNC(_1);
+		CharacterStargazingStepInfo characterStargazingStepInfo = staticActor._0024DOC(p2);
 		if (characterStargazingStepInfo == null || characterStargazingStepInfo.Level < 0)
 		{
-			_1 = 14625;
+			p3 = 14625;
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024xrD(int _1, int _1)
+	public void _0024zsD(int p1, int p2)
 	{
-		_0024lJb._0024IrD(_1, _1);
-		m_env._0024pRD(GameEventIdDefine.EquipSeparator_CharChanged, _0024LrD(), _1, 0);
+		_0024Ikb._0024KsD(p1, p2);
+		m_env._0024rSD(GameEventIdDefine.EquipSeparator_CharChanged, _0024NsD(), p1, 0);
 	}
 
-	public bool _0024XrD(int _1, int _1, out int _1)
+	public bool _0024ZsD(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		IStaticActor staticActor = _0024BRD(_1);
+		p3 = 0;
+		IStaticActor staticActor = _0024DSD(p1);
 		if (staticActor == null)
 		{
-			_1 = 14623;
+			p3 = 14623;
 			return false;
 		}
-		SoulPlanInfo soulPlanInfo = m_env._0024oRD(_1);
+		SoulPlanInfo soulPlanInfo = m_env._0024qSD(p2);
 		for (int i = 0; i < soulPlanInfo.m_soulInstanceIds.Length; i++)
 		{
 			long num = soulPlanInfo.m_soulInstanceIds[i];
 			if (num > 0)
 			{
-				SoulItemInfo soulItemInfo = m_env._0024nRD<SoulItemInfo>(num);
+				SoulItemInfo soulItemInfo = m_env._0024pSD<SoulItemInfo>(num);
 				if (soulItemInfo == null)
 				{
-					_1 = 3003;
+					p3 = 3003;
 					return false;
 				}
-				if (!staticActor._0024eMd(soulItemInfo, i, out _1))
+				if (!staticActor._0024gNd(soulItemInfo, i, out p3))
 				{
 					return false;
 				}
@@ -1514,20 +1514,20 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 		return true;
 	}
 
-	public void _0024yrD(int _1, int _1, out List<int> _1)
+	public void _0024aSD(int p1, int p2, out List<int> p3)
 	{
-		_1 = new List<int>();
-		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024lJb._0024crD(_1);
+		p3 = new List<int>();
+		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024Ikb._0024esD(p1);
 		for (int i = 0; i < equipSeparatorCharacterInfo.SoulInstanceIds.Length; i++)
 		{
 			long num = equipSeparatorCharacterInfo.SoulInstanceIds[i];
 			if (num > 0)
 			{
-				_0024lJb._0024FrD(_1, num);
-				_0024vRB(num);
+				_0024Ikb._0024HsD(p1, num);
+				_0024DSB(num);
 			}
 		}
-		SoulPlanInfo soulPlanInfo = m_env._0024oRD(_1);
+		SoulPlanInfo soulPlanInfo = m_env._0024qSD(p2);
 		for (int j = 0; j < soulPlanInfo.m_soulInstanceIds.Length; j++)
 		{
 			long num2 = soulPlanInfo.m_soulInstanceIds[j];
@@ -1535,50 +1535,50 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 			{
 				continue;
 			}
-			int num3 = _0024cRD(num2);
+			int num3 = _0024eSD(num2);
 			if (num3 > 0)
 			{
-				_0024lJb._0024FrD(num3, num2);
-				_0024vRB(num2);
-				if (num3 != _1)
+				_0024Ikb._0024HsD(num3, num2);
+				_0024DSB(num2);
+				if (num3 != p1)
 				{
-					_1.AddUnique(num3);
+					p3.AddUnique(num3);
 				}
 			}
-			_0024lJb._0024grD(_1, j, num2);
-			_0024URB(num2, _1);
+			_0024Ikb._0024isD(p1, j, num2);
+			_0024dSB(num2, p1);
 		}
-		m_env._0024pRD(GameEventIdDefine.EquipSeparator_CharChanged, _0024LrD(), _1, 0);
+		m_env._0024rSD(GameEventIdDefine.EquipSeparator_CharChanged, _0024NsD(), p1, 0);
 	}
 
-	public bool _0024YrD(int _1, int _1, out int _1)
+	public bool _0024ASD(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		IStaticActor staticActor = _0024BRD(_1);
+		p3 = 0;
+		IStaticActor staticActor = _0024DSD(p1);
 		if (staticActor == null)
 		{
-			_1 = 14623;
+			p3 = 14623;
 			return false;
 		}
-		JewelryPlanInfo jewelryPlanInfo = m_env._0024ORD(_1, _1);
+		JewelryPlanInfo jewelryPlanInfo = m_env._0024QSD(p1, p2);
 		for (int i = 0; i < jewelryPlanInfo.m_jewelryIds.Length; i++)
 		{
 			if (jewelryPlanInfo.m_jewelryIds[i] > 0)
 			{
-				List<InstanceBagItem> list = m_env._0024NRD<InstanceBagItem>(ItemType.ItemType_EnchantmentScroll, jewelryPlanInfo.m_jewelryIds[i]).ToList();
+				List<InstanceBagItem> list = m_env._0024PSD<InstanceBagItem>(ItemType.ItemType_EnchantmentScroll, jewelryPlanInfo.m_jewelryIds[i]).ToList();
 				if (list.Count == 0)
 				{
-					_1 = 3502;
+					p3 = 3502;
 					return false;
 				}
-				if (!staticActor._0024CLd(list.get_Item(0), out _1))
+				if (!staticActor._0024EMd(list.get_Item(0), out p3))
 				{
 					return false;
 				}
 			}
 		}
 		List<int> list2 = new List<int>();
-		foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item in staticActor._0024fLd())
+		foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item in staticActor._0024hMd())
 		{
 			if (item.Value != null)
 			{
@@ -1594,33 +1594,33 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 				list3.Add(num);
 			}
 		}
-		if (list2.Equal(list3, _1: false))
+		if (list2.Equal(list3, p3: false))
 		{
-			_1 = 12510;
+			p3 = 12510;
 			return false;
 		}
 		return true;
 	}
 
-	public InstanceBagItem _0024zrD(List<InstanceBagItem> _1)
+	public InstanceBagItem _0024bSD(List<InstanceBagItem> p1)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return null;
 		}
-		_1.Sort((InstanceBagItem instanceBagItem, InstanceBagItem instanceBagItem2) => (int)(instanceBagItem.InstanceId - instanceBagItem2.InstanceId));
-		InstanceBagItem result = _1.get_Item(0);
+		p1.Sort((InstanceBagItem instanceBagItem, InstanceBagItem instanceBagItem2) => (int)(instanceBagItem.InstanceId - instanceBagItem2.InstanceId));
+		InstanceBagItem result = p1.get_Item(0);
 		int num = int.MaxValue;
-		foreach (InstanceBagItem item in _1)
+		foreach (InstanceBagItem item in p1)
 		{
-			int num2 = _0024CRD(item.InstanceId);
-			IStaticActor staticActor = _0024BRD(num2);
+			int p2 = _0024ESD(item.InstanceId);
+			IStaticActor staticActor = _0024DSD(p2);
 			if (staticActor != null)
 			{
-				int num3 = staticActor._0024dJC();
-				if (num3 < num)
+				int num2 = staticActor._0024AKC();
+				if (num2 < num)
 				{
-					num = num3;
+					num = num2;
 					result = item;
 				}
 			}
@@ -1628,10 +1628,10 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 		return result;
 	}
 
-	public void _0024ZrD(int _1, int _1, out List<int> _1)
+	public void _0024BSD(int p1, int p2, out List<int> p3)
 	{
-		_1 = new List<int>();
-		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024lJb._0024crD(_1);
+		p3 = new List<int>();
+		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024Ikb._0024esD(p1);
 		if (equipSeparatorCharacterInfo.EquipInfos.Count > 0)
 		{
 			long[] array = new long[equipSeparatorCharacterInfo.EquipInfos.Count];
@@ -1641,12 +1641,12 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 			{
 				if (num > 0)
 				{
-					_0024lJb._0024GrD(_1, num);
-					_0024VRB(num);
+					_0024Ikb._0024IsD(p1, num);
+					_0024eSB(num);
 				}
 			}
 		}
-		JewelryPlanInfo jewelryPlanInfo = m_env._0024ORD(_1, _1);
+		JewelryPlanInfo jewelryPlanInfo = m_env._0024QSD(p1, p2);
 		for (int j = 0; j < jewelryPlanInfo.m_jewelryIds.Length; j++)
 		{
 			int num2 = jewelryPlanInfo.m_jewelryIds[j];
@@ -1654,11 +1654,11 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 			{
 				continue;
 			}
-			List<InstanceBagItem> list = m_env._0024NRD<InstanceBagItem>(ItemType.ItemType_EnchantmentScroll, num2).ToList();
+			List<InstanceBagItem> list = m_env._0024PSD<InstanceBagItem>(ItemType.ItemType_EnchantmentScroll, num2).ToList();
 			InstanceBagItem instanceBagItem = null;
 			foreach (InstanceBagItem item in list)
 			{
-				if (_0024CRD(item.InstanceId) == 0)
+				if (_0024ESD(item.InstanceId) == 0)
 				{
 					instanceBagItem = item;
 					break;
@@ -1666,7 +1666,7 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 			}
 			if (instanceBagItem == null)
 			{
-				instanceBagItem = _0024zrD(list);
+				instanceBagItem = _0024bSD(list);
 			}
 			if (instanceBagItem == null)
 			{
@@ -1678,72 +1678,72 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 				continue;
 			}
 			long instanceId = instanceBagItem.InstanceId;
-			int num3 = _0024CRD(instanceId);
+			int num3 = _0024ESD(instanceId);
 			if (num3 > 0)
 			{
-				_0024lJb._0024GrD(num3, instanceId);
-				_0024VRB(instanceId);
-				if (num3 != _1)
+				_0024Ikb._0024IsD(num3, instanceId);
+				_0024eSB(instanceId);
+				if (num3 != p1)
 				{
-					_1.AddUnique(num3);
+					p3.AddUnique(num3);
 				}
 			}
-			_0024lJb._0024hrD(_1, configDataEnchantmentScrollInfo.Equip, instanceId);
-			_0024wRB(instanceId, _1);
+			_0024Ikb._0024jsD(p1, configDataEnchantmentScrollInfo.Equip, instanceId);
+			_0024ESB(instanceId, p1);
 		}
-		m_env._0024pRD(GameEventIdDefine.EquipSeparator_CharChanged, _0024LrD(), _1, 0);
+		m_env._0024rSD(GameEventIdDefine.EquipSeparator_CharChanged, _0024NsD(), p1, 0);
 	}
 
-	public bool _0024aRD(int _1, bool _1, ref int _1, int _1, out int _1)
+	public bool _0024cSD(int p1, bool p2, ref int p3, int p4, out int p5)
 	{
-		_1 = 0;
-		IStaticActor staticActor = _0024BRD(_1);
-		if (staticActor == null || !staticActor._0024UiC())
+		p5 = 0;
+		IStaticActor staticActor = _0024DSD(p1);
+		if (staticActor == null || !staticActor._0024QjC())
 		{
-			_1 = 15151;
+			p5 = 15151;
 			return false;
 		}
-		int num = 0;
-		if (_1 > 0)
+		int p6 = 0;
+		if (p4 > 0)
 		{
-			IStaticActor staticActor2 = _0024BRD(_1);
-			if (staticActor2 == null || staticActor2._0024UiC())
+			IStaticActor staticActor2 = _0024DSD(p4);
+			if (staticActor2 == null || staticActor2._0024QjC())
 			{
-				_1 = 15157;
+				p5 = 15157;
 				return false;
 			}
-			num = staticActor2._0024BFC();
-			if (_0024nJb.TryGetValue(_1, out var value) && value == _1)
+			p6 = staticActor2._0024xgC();
+			if (_0024Kkb.TryGetValue(p4, out var value) && value == p1)
 			{
-				_1 = 15159;
+				p5 = 15159;
 				return false;
 			}
-			List<int> list = staticActor._0024ziC(_1);
+			List<int> list = staticActor._0024vjC(p2);
 			if (list.Count == 0)
 			{
-				_1 = 15152;
+				p5 = 15152;
 				return false;
 			}
-			_1 = list.get_Item(0);
+			p3 = list.get_Item(0);
 		}
-		if (!staticActor._0024aIC(_1, _1, _1, num, out _1))
+		if (!staticActor._0024wjC(p2, p3, p4, p6, out p5))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024ARD(int _1, bool _1, int _1, int _1, out int _1)
+	public void _0024CSD(int p1, bool p2, int p3, int p4, out int p5)
 	{
-		_0024lJb._0024crD(_1);
-		_1 = 0;
+		_0024Ikb._0024esD(p1);
+		p5 = 0;
 		int num = 0;
 		int num2 = 0;
-		if (_1 > 0)
+		if (p4 > 0)
 		{
-			num = _0024BRD(_1)._0024BFC();
-			ConfigDataCharGodDemonLinkSlotInfo configDataCharGodDemonLinkSlotInfo = ConfigDataLoader.Instance.GetConfigDataCharGodDemonLinkSlotInfo(_1);
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			num = _0024DSD(p4)._0024xgC();
+			ConfigDataCharGodDemonLinkSlotInfo configDataCharGodDemonLinkSlotInfo = ConfigDataLoader.Instance.GetConfigDataCharGodDemonLinkSlotInfo(p3);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p4);
 			if (configDataCharacterInfo != null && configDataCharGodDemonLinkSlotInfo != null)
 			{
 				ConfigDataGodDemonLinkSlotRatioInfo ratioByParam = configDataCharGodDemonLinkSlotInfo.GetRatioByParam(configDataCharacterInfo.GetRarity(num), num);
@@ -1754,139 +1754,139 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 			}
 			if (num2 == 0)
 			{
-				DebugUtility._0024rdb("[ES][GodDemon] CharacterGodDemonCharJoinSlot esType:{5} goddemon:{0} bAttackOrDefend:{1} slotId:{2} charId:{3} charStar:{4} not get ratioConf", _1, _1, _1, _1, num, _0024LrD());
+				DebugUtility._0024WDb("[ES][GodDemon] CharacterGodDemonCharJoinSlot esType:{5} goddemon:{0} bAttackOrDefend:{1} slotId:{2} charId:{3} charStar:{4} not get ratioConf", p1, p2, p3, p4, num, _0024NsD());
 			}
-			if (_0024nJb.TryGetValue(_1, out _1) && _1 > 0)
+			if (_0024Kkb.TryGetValue(p4, out p5) && p5 > 0)
 			{
-				EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024lJb._0024crD(_1);
+				EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024Ikb._0024esD(p5);
 				if (equipSeparatorCharacterInfo != null)
 				{
-					_0024lJb._0024JrD(equipSeparatorCharacterInfo.CharId, _1);
+					_0024Ikb._0024LsD(equipSeparatorCharacterInfo.CharId, p4);
 				}
 				else
 				{
-					DebugUtility._0024rdb("[ES][GodDemon] CharacterGodDemonCharJoinSlot esType:{0} joinCharId:{1} oldOwnerGodDemonL{2} not find", _0024LrD(), _1, _1);
+					DebugUtility._0024WDb("[ES][GodDemon] CharacterGodDemonCharJoinSlot esType:{0} joinCharId:{1} oldOwnerGodDemonL{2} not find", _0024NsD(), p4, p5);
 				}
-				_0024nJb.Remove(_1);
+				_0024Kkb.Remove(p4);
 			}
 		}
-		int num3 = _0024lJb._0024krD(_1, _1, _1, _1, num2);
+		int num3 = _0024Ikb._0024msD(p1, p2, p3, p4, num2);
 		if (num3 > 0)
 		{
-			_0024nJb.Remove(num3);
-			m_env._0024pRD(GameEventIdDefine.EquipSeparator_CharChanged, _0024LrD(), num3, 0);
+			_0024Kkb.Remove(num3);
+			m_env._0024rSD(GameEventIdDefine.EquipSeparator_CharChanged, _0024NsD(), num3, 0);
 		}
-		if (_1 > 0)
+		if (p4 > 0)
 		{
-			_0024nJb.set_Item(_1, _1);
-			m_env._0024pRD(GameEventIdDefine.EquipSeparator_CharChanged, _0024LrD(), _1, 0);
+			_0024Kkb.set_Item(p4, p1);
+			m_env._0024rSD(GameEventIdDefine.EquipSeparator_CharChanged, _0024NsD(), p4, 0);
 		}
-		DebugUtility._0024qdb("[ES][GodDemon] esType:{7} GodDemonId:{0} bAttackOrDefend:{1} slotId:{2} joinCharId:{3} joinCharStar:{4} oldGodDemonId:{5} oldJoinCharId:{6}", _1, _1, _1, _1, num, _1, num3, _0024LrD());
+		DebugUtility._0024VDb("[ES][GodDemon] esType:{7} GodDemonId:{0} bAttackOrDefend:{1} slotId:{2} joinCharId:{3} joinCharStar:{4} oldGodDemonId:{5} oldJoinCharId:{6}", p1, p2, p3, p4, num, p5, num3, _0024NsD());
 	}
 
-	public int _0024bRD(int _1)
+	public int _0024dSD(int p1)
 	{
-		if (_0024nJb.TryGetValue(_1, out var value))
+		if (_0024Kkb.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
 		return 0;
 	}
 
-	public IStaticActor _0024BRD(int _1)
+	public IStaticActor _0024DSD(int p1)
 	{
-		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024lJb._0024crD(_1);
+		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024Ikb._0024esD(p1);
 		if (equipSeparatorCharacterInfo == null)
 		{
 			return null;
 		}
-		return _0024fsB(equipSeparatorCharacterInfo);
+		return _0024NSB(equipSeparatorCharacterInfo);
 	}
 
-	public IEnumerable<int> _0024eRD()
+	public IEnumerable<int> _0024gSD()
 	{
-		foreach (EquipSeparatorCharacterInfo item in _0024lJb._0024zQD())
+		foreach (EquipSeparatorCharacterInfo item in _0024Ikb._0024bsD())
 		{
 			yield return item.CharId;
 		}
 	}
 
-	public bool _0024GRD(int _1, out int _1, out int _1, out int _1)
+	public bool _0024ISD(int p1, out int p2, out int p3, out int p4)
 	{
-		_1 = 0;
-		_1 = 0;
-		_1 = 0;
-		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024lJb._0024crD(_1);
+		p2 = 0;
+		p3 = 0;
+		p4 = 0;
+		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024Ikb._0024esD(p1);
 		if (equipSeparatorCharacterInfo == null)
 		{
 			return false;
 		}
-		_1 = equipSeparatorCharacterInfo._0024XGb();
+		p2 = equipSeparatorCharacterInfo._0024DHb();
 		long[] soulInstanceIds = equipSeparatorCharacterInfo.SoulInstanceIds;
 		for (int i = 0; i < soulInstanceIds.Length; i++)
 		{
 			if (soulInstanceIds[i] > 0)
 			{
-				_1++;
+				p3++;
 			}
 		}
 		foreach (KeyValuePair<CharacterEquipType, long> equipInfo in equipSeparatorCharacterInfo.EquipInfos)
 		{
 			if (equipInfo.Value > 0)
 			{
-				_1++;
+				p4++;
 			}
 		}
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CanEquipSkillCountMax);
-		if (_1 < configDataConfigableConstInt || _1 < equipSeparatorCharacterInfo.SoulInstanceIds.Length || _1 < equipSeparatorCharacterInfo.EquipInfos.Count)
+		if (p2 < configDataConfigableConstInt || p3 < equipSeparatorCharacterInfo.SoulInstanceIds.Length || p4 < equipSeparatorCharacterInfo.EquipInfos.Count)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	private void _0024HsB(int _1, List<int> _1, List<int> _1)
+	private void _0024qSB(int p1, List<int> p2, List<int> p3)
 	{
-		ICustomizedProviderForEquipSeparator customizedProviderForEquipSeparator = _0024FsB(_1);
+		ICustomizedProviderForEquipSeparator customizedProviderForEquipSeparator = _0024oSB(p1);
 		if (customizedProviderForEquipSeparator != null)
 		{
-			customizedProviderForEquipSeparator._0024OsD(_0024MrD(), _1, out var _2, out var _3);
-			if (_1 != null && _2 != null && _1.Count > 0 && _2.Count > 0)
+			customizedProviderForEquipSeparator._0024QtD(_0024OsD(), p1, out var p4, out var p5);
+			if (p2 != null && p4 != null && p2.Count > 0 && p4.Count > 0)
 			{
-				_0024isB(_1, _2);
+				_0024QSB(p2, p4);
 			}
-			if (_1 != null && _3 != null && _1.Count > 0 && _3.Count > 0)
+			if (p3 != null && p5 != null && p3.Count > 0 && p5.Count > 0)
 			{
-				_0024isB(_1, _3);
+				_0024QSB(p3, p5);
 			}
 		}
 	}
 
-	private void _0024isB(List<int> _1, List<int> _1)
+	private void _0024QSB(List<int> p1, List<int> p2)
 	{
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			if (!_1.Contains(item) && ConfigDataLoader.Instance.IsInnerForceArcaneSkill(item))
+			if (!p1.Contains(item) && ConfigDataLoader.Instance.IsInnerForceArcaneSkill(item))
 			{
 				int innerForceArcaneSkillPreSkill = ConfigDataLoader.Instance.GetInnerForceArcaneSkillPreSkill(item);
 				if (!ConfigDataLoader.Instance.IsInnerForceArcaneSkill(innerForceArcaneSkillPreSkill))
 				{
 					break;
 				}
-				if (_1.Contains(innerForceArcaneSkillPreSkill))
+				if (p1.Contains(innerForceArcaneSkillPreSkill))
 				{
-					_1.Remove(innerForceArcaneSkillPreSkill);
-					_1.Add(item);
+					p1.Remove(innerForceArcaneSkillPreSkill);
+					p1.Add(item);
 				}
 			}
 		}
 	}
 
-	public IEnumerable<IStaticActor> _0024hRD()
+	public IEnumerable<IStaticActor> _0024jSD()
 	{
-		foreach (EquipSeparatorCharacterInfo item in _0024lJb._0024zQD())
+		foreach (EquipSeparatorCharacterInfo item in _0024Ikb._0024bsD())
 		{
-			IStaticActor staticActor = _0024fsB(item);
+			IStaticActor staticActor = _0024NSB(item);
 			if (staticActor != null)
 			{
 				yield return staticActor;
@@ -1894,62 +1894,62 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 		}
 	}
 
-	public void _0024HRD(int _1)
+	public void _0024JSD(int p1)
 	{
-		_0024lJb._0024yQD(_1);
+		_0024Ikb._0024asD(p1);
 	}
 
-	public void _0024iRD(long _1)
+	public void _0024kSD(long p1)
 	{
-		int num = _0024cRD(_1);
+		int num = _0024eSD(p1);
 		if (num > 0)
 		{
-			_0024lJb._0024FrD(num, _1);
-			_0024vRB(_1);
+			_0024Ikb._0024HsD(num, p1);
+			_0024DSB(p1);
 		}
 	}
 
-	public void _0024IRD(long _1)
+	public void _0024KSD(long p1)
 	{
-		int num = _0024CRD(_1);
+		int num = _0024ESD(p1);
 		if (num > 0)
 		{
-			_0024lJb._0024GrD(num, _1);
-			_0024VRB(_1);
+			_0024Ikb._0024IsD(num, p1);
+			_0024eSB(p1);
 		}
 	}
 
-	public void _0024jRD(int _1, int _1, int _1, bool _1)
+	public void _0024lSD(int p1, int p2, int p3, bool p4)
 	{
-		_0024lJb._0024jrD(_1, _1, _1, _1);
+		_0024Ikb._0024lsD(p1, p2, p3, p4);
 	}
 
-	public void _0024JRD(int _1, int _1)
+	public void _0024LSD(int p1, int p2)
 	{
-		if (_0024lJb._0024crD(_1) == null)
+		if (_0024Ikb._0024esD(p1) == null)
 		{
 			return;
 		}
 		int value = 0;
-		if (!_0024nJb.TryGetValue(_1, out value) || value <= 0)
+		if (!_0024Kkb.TryGetValue(p1, out value) || value <= 0)
 		{
 			return;
 		}
-		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024lJb._0024crD(value);
-		if (equipSeparatorCharacterInfo == null || !equipSeparatorCharacterInfo._0024yGb())
+		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024Ikb._0024esD(value);
+		if (equipSeparatorCharacterInfo == null || !equipSeparatorCharacterInfo._0024eHb())
 		{
-			DebugUtility._0024rdb("[ES][GodDemon] OnCharacterStarUp esType:{0} godDemon:{1} is null or isnot goddemon", _0024LrD(), value);
+			DebugUtility._0024WDb("[ES][GodDemon] OnCharacterStarUp esType:{0} godDemon:{1} is null or isnot goddemon", _0024NsD(), value);
 			return;
 		}
 		int num = 0;
 		int num2 = 0;
-		if (_0024lJb._0024KrD(value, _1, out var _2, out var _3, out var _))
+		if (_0024Ikb._0024MsD(value, p1, out var p3, out var p4, out var _))
 		{
-			ConfigDataCharGodDemonLinkSlotInfo configDataCharGodDemonLinkSlotInfo = ConfigDataLoader.Instance.GetConfigDataCharGodDemonLinkSlotInfo(_3);
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			ConfigDataCharGodDemonLinkSlotInfo configDataCharGodDemonLinkSlotInfo = ConfigDataLoader.Instance.GetConfigDataCharGodDemonLinkSlotInfo(p4);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 			if (configDataCharacterInfo != null && configDataCharGodDemonLinkSlotInfo != null)
 			{
-				ConfigDataGodDemonLinkSlotRatioInfo ratioByParam = configDataCharGodDemonLinkSlotInfo.GetRatioByParam(configDataCharacterInfo.GetRarity(_1), _1);
+				ConfigDataGodDemonLinkSlotRatioInfo ratioByParam = configDataCharGodDemonLinkSlotInfo.GetRatioByParam(configDataCharacterInfo.GetRarity(p2), p2);
 				if (ratioByParam != null)
 				{
 					num2 = ratioByParam.ID;
@@ -1963,12 +1963,12 @@ public class EquipSeparatorEntity : IEquipSeparatorEntity
 			{
 				num = 3101;
 			}
-			_0024lJb._0024lrD(value, _2, _3, num2);
+			_0024Ikb._0024nsD(value, p3, p4, num2);
 		}
 		else
 		{
 			num = 15161;
 		}
-		DebugUtility._0024qdb("[ES][GodDemon] esType:{4} charId:{0} starup trigger godDemonId:{1} update ratio:{2} result:{3}", _1, value, num2, num, _0024LrD());
+		DebugUtility._0024VDb("[ES][GodDemon] esType:{4} charId:{0} starup trigger godDemonId:{1} update ratio:{2} result:{3}", p1, value, num2, num, _0024NsD());
 	}
 }

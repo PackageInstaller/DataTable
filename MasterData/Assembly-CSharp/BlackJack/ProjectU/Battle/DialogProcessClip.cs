@@ -38,7 +38,7 @@ public class DialogProcessClip : ProcessClip
 		DialogUITask.StartDialogUITask(DialogId, DialogCallType.Normal, OnDialogEnd);
 	}
 
-	protected void OnDialogEnd(int _1)
+	protected void OnDialogEnd(int p1)
 	{
 		End();
 	}
@@ -46,9 +46,9 @@ public class DialogProcessClip : ProcessClip
 	private BattleRecord GetReplayRecord()
 	{
 		BattleBase curBattle = Singleton<BattleManager>.Instance.curBattle;
-		if (curBattle != null && curBattle._0024xCd() != null)
+		if (curBattle != null && curBattle._0024zDd() != null)
 		{
-			return curBattle._0024xCd()._0024zBd();
+			return curBattle._0024zDd()._0024add();
 		}
 		return null;
 	}
@@ -70,9 +70,9 @@ public class DialogProcessClip : ProcessClip
 		return num;
 	}
 
-	private bool IsSelectionDialog(int _1)
+	private bool IsSelectionDialog(int p1)
 	{
-		ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(_1);
+		ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(p1);
 		while (configDataDialogueInfo != null && !m_dialogIdList.Contains(configDataDialogueInfo.ID))
 		{
 			m_dialogIdList.Add(configDataDialogueInfo.ID);

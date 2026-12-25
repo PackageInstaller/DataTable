@@ -14,8 +14,8 @@ public class OpenSceneSkipController : MonoBehaviour
 	{
 	}
 
-	public void OnSkipButtonClick(int _1)
+	public void OnSkipButtonClick(int p1)
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.CommonSkipButtonClick);
+		Singleton<EventManager>.Instance._0024bOb(EventID.CommonSkipButtonClick);
 	}
 }

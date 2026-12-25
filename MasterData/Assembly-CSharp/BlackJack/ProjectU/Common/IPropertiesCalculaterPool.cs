@@ -2,13 +2,13 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IPropertiesCalculaterPool
 {
-	PropertiesCalculaterType _0024opC();
+	PropertiesCalculaterType _0024MqC();
 
-	bool _0024OpC();
+	bool _0024nqC();
 
-	IPooledPropertiesCalculater _0024ppC();
+	IPooledPropertiesCalculater _0024NqC();
 
-	void _0024PpC(IPooledPropertiesCalculater _1);
+	void _0024oqC(IPooledPropertiesCalculater p1);
 
-	void _0024qpC();
+	void _0024OqC();
 }

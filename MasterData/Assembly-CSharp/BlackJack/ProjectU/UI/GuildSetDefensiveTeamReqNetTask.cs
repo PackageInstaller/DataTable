@@ -9,10 +9,10 @@ public class GuildSetDefensiveTeamReqNetTask : ArenaNetTask
 
 	private readonly GuildBattleSetDefFormationInfo m_formationInfo;
 
-	public GuildSetDefensiveTeamReqNetTask(int _1, GuildBattleSetDefFormationInfo _1)
+	public GuildSetDefensiveTeamReqNetTask(int p1, GuildBattleSetDefFormationInfo p2)
 	{
-		m_index = _1;
-		m_formationInfo = _1;
+		m_index = p1;
+		m_formationInfo = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -33,9 +33,9 @@ public class GuildSetDefensiveTeamReqNetTask : ArenaNetTask
 		m_playerContext.EventOnGuildBattleSetDefFormationInfoAck -= OnSetDefendFormationAck;
 	}
 
-	protected void OnSetDefendFormationAck(int _1, int _1, GuildBattleDefFormationSimpleInfo _1)
+	protected void OnSetDefendFormationAck(int p1, int p2, GuildBattleDefFormationSimpleInfo p3)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

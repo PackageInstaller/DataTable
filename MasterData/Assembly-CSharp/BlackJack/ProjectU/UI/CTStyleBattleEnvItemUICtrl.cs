@@ -17,9 +17,9 @@ public class CTStyleBattleEnvItemUICtrl : UIControllerBase
 	[AutoBind("./DescText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_descText;
 
-	public void UpdateInfo(int _1)
+	public void UpdateInfo(int p1)
 	{
-		ConfigDataCTriditionalStyleExtInitEnvInfo configDataCTriditionalStyleExtInitEnvInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExtInitEnvInfo(_1);
+		ConfigDataCTriditionalStyleExtInitEnvInfo configDataCTriditionalStyleExtInitEnvInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExtInitEnvInfo(p1);
 		m_image.sprite = AssetUtility.GetSprite(configDataCTriditionalStyleExtInitEnvInfo.Icon);
 		m_nameText.SetTextSafely(configDataCTriditionalStyleExtInitEnvInfo.Name);
 		m_descText.SetTextSafely(configDataCTriditionalStyleExtInitEnvInfo.Desc);

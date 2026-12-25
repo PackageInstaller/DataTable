@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SouShenReviewUITask(string _1) : UITask(typeof(SouShenReviewUITask).Name)
+public class SouShenReviewUITask(string p1) : UITask(typeof(SouShenReviewUITask).Name)
 {
 	private List<int> m_areaList = new List<int>();
 
@@ -44,11 +44,11 @@ public class SouShenReviewUITask(string _1) : UITask(typeof(SouShenReviewUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool IsReviewOpen(bool _1 = false)
+	public static bool IsReviewOpen(bool p1 = false)
 	{
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SouShenReveiw, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_SouShenReveiw, out var _))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SouShenReveiw);
 			}
@@ -69,15 +69,15 @@ public class SouShenReviewUITask(string _1) : UITask(typeof(SouShenReviewUITask)
 		return true;
 	}
 
-	public static SouShenReviewUITask StartUITask(UIIntent _1)
+	public static SouShenReviewUITask StartUITask(UIIntent p1)
 	{
-		if (!IsReviewOpen(_1: true))
+		if (!IsReviewOpen(p1: true))
 		{
 			Debug.LogWarning("start SouShenReviewUITask failed.not event ");
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SouShenReviewUITask).Name);
-		SouShenReviewUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as SouShenReviewUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(SouShenReviewUITask).Name);
+		SouShenReviewUITask obj = UIManager.Instance.StartUITask(p2, p2: true) as SouShenReviewUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start SouShenReviewUITask failed.");
@@ -85,22 +85,22 @@ public class SouShenReviewUITask(string _1) : UITask(typeof(SouShenReviewUITask)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -148,7 +148,7 @@ public class SouShenReviewUITask(string _1) : UITask(typeof(SouShenReviewUITask)
 		m_allLevelList.Clear();
 		foreach (ConfigDataSouShenExploreEventInfo value in ConfigDataLoader.Instance.GetAllConfigDataSouShenExploreEventInfo().Values)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024MEe(value.ID);
+			bool flag = GameStaticVar.gamePlayer._0024vFe(value.ID);
 			if (value.IsMaster)
 			{
 				m_allLevelList.Add(value.ID);
@@ -162,10 +162,10 @@ public class SouShenReviewUITask(string _1) : UITask(typeof(SouShenReviewUITask)
 		m_allLevelList.Sort(SortLevelId);
 	}
 
-	private int SortLevelId(int _1, int _1)
+	private int SortLevelId(int p1, int p2)
 	{
-		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1);
-		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo2 = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1);
+		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(p1);
+		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo2 = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(p2);
 		return configDataSouShenExploreEventInfo.SortId - configDataSouShenExploreEventInfo2.SortId;
 	}
 
@@ -174,14 +174,14 @@ public class SouShenReviewUITask(string _1) : UITask(typeof(SouShenReviewUITask)
 		m_mainCtrl.UpdatePanel(m_levelList, m_allLevelList);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenReviewUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -190,32 +190,32 @@ public class SouShenReviewUITask(string _1) : UITask(typeof(SouShenReviewUITask)
 		});
 	}
 
-	private void OnAreaButtonClick(int _1)
+	private void OnAreaButtonClick(int p1)
 	{
 		Debug.Log("SouShenReviewUITask.OnAreaButtonClick");
 	}
 
-	private void OnReviewButtonClick(int _1)
+	private void OnReviewButtonClick(int p1)
 	{
 		Debug.Log("SouShenReviewUITask.OnReviewButtonClick");
-		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1);
+		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(p1);
 		if (configDataSouShenExploreEventInfo != null && configDataSouShenExploreEventInfo.Param1 > 0)
 		{
 			if (configDataSouShenExploreEventInfo.TriggerType == SouShenExploreEventTriggerType.SouShenExploreEventTriggerType_BattleNormal || configDataSouShenExploreEventInfo.TriggerType == SouShenExploreEventTriggerType.SouShenExploreEventTriggerType_BattleBoss || configDataSouShenExploreEventInfo.TriggerType == SouShenExploreEventTriggerType.SouShenExploreEventTriggerType_BattleMonsterRefiner)
 			{
-				ConfigDataDialogueInfo configDataDialogueInfo = ((configDataSouShenExploreEventInfo.DialogBeforeId > 0) ? ConfigDataLoader.Instance.GetConfigDataDialogueInfo(configDataSouShenExploreEventInfo.DialogBeforeId) : null);
-				BattleType _2 = BattleType.BattleType_None;
-				int _3 = 0;
+				ConfigDataDialogueInfo p2 = ((configDataSouShenExploreEventInfo.DialogBeforeId > 0) ? ConfigDataLoader.Instance.GetConfigDataDialogueInfo(configDataSouShenExploreEventInfo.DialogBeforeId) : null);
+				BattleType p3 = BattleType.BattleType_None;
+				int p4 = 0;
 				int num = 2;
 				int num2 = 0;
-				int _4 = 0;
-				int _5 = 0;
-				GameStaticVar.gamePlayer._0024NEe(_1, out _2, out _3, out _4, out _5);
-				GameStaticVar.gamePlayer._0024JJd(_2, _3, num, _1, num2, _4, _5);
+				int p5 = 0;
+				int p6 = 0;
+				GameStaticVar.gamePlayer._0024wFe(p1, out p3, out p4, out p5, out p6);
+				GameStaticVar.gamePlayer._0024LKd(p3, p4, num, p1, num2, p5, p6);
 				Random random = new Random();
-				GameStaticVar.gamePlayer._0024KJd(random.Next());
+				GameStaticVar.gamePlayer._0024MKd(random.Next());
 				BattleStaticVar.SetReviewBattle();
-				BattleCardGameHelper.StartSouShenBattleHappening(_2, _3, configDataDialogueInfo);
+				BattleCardGameHelper.StartSouShenBattleHappening(p3, p4, p2);
 			}
 			else if (configDataSouShenExploreEventInfo.TriggerType == SouShenExploreEventTriggerType.SouShenExploreEventTriggerType_Dialogue)
 			{
@@ -228,9 +228,9 @@ public class SouShenReviewUITask(string _1) : UITask(typeof(SouShenReviewUITask)
 		}
 	}
 
-	private void OnPvButtonClick(int _1)
+	private void OnPvButtonClick(int p1)
 	{
-		ConfigDataYunShanAreaInfo configDataYunShanAreaInfo = ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(_1);
+		ConfigDataYunShanAreaInfo configDataYunShanAreaInfo = ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(p1);
 		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(configDataYunShanAreaInfo.CutInVideoID);
 		ConfigDataCutInVideo configDataCutInVideo2 = ConfigDataLoader.Instance.GetConfigDataCutInVideo(configDataYunShanAreaInfo.OutVideoID);
 		if (configDataCutInVideo != null || configDataCutInVideo2 != null)
@@ -239,9 +239,9 @@ public class SouShenReviewUITask(string _1) : UITask(typeof(SouShenReviewUITask)
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()

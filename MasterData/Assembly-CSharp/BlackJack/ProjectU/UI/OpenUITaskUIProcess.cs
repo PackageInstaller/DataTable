@@ -5,8 +5,8 @@ namespace BlackJack.ProjectU.UI;
 
 public sealed class OpenUITaskUIProcess : UITaskOpenUIProcessBase
 {
-	public OpenUITaskUIProcess(Type _1, Action _1, ProcessExecMode _1)
-		: base(_1, _1, _1)
+	public OpenUITaskUIProcess(Type p1, Action p2, ProcessExecMode p3)
+		: base(p1, p2, p3)
 	{
 	}
 
@@ -15,21 +15,21 @@ public sealed class OpenUITaskUIProcess : UITaskOpenUIProcessBase
 		base.OnStart();
 		if (!IsValid())
 		{
-			CompleteProcess(_1: false);
+			CompleteProcess(p1: false);
 			return;
 		}
-		UITask  = FindTargetTask();
-		if ( != null && .TryReturnFromAllResReadyRedirect())
+		UITask p = FindTargetTask();
+		if (p != null && p.TryReturnFromAllResReadyRedirect())
 		{
-			CompleteProcess(_1: true);
+			CompleteProcess(p1: true);
 		}
-		else if (UITaskOpenUIProcessBase.IsTargetRunning())
+		else if (UITaskOpenUIProcessBase.IsTargetRunning(p))
 		{
-			CompleteProcess(_1: true);
+			CompleteProcess(p1: true);
 		}
 		else
 		{
-			CompleteProcess(TryStartTargetTask(out ));
+			CompleteProcess(TryStartTargetTask(out p));
 		}
 	}
 }

@@ -29,16 +29,16 @@ public class TimerMap
 		onTimeUp = null;
 	}
 
-	public bool HasTimer(int _1)
+	public bool HasTimer(int p1)
 	{
-		return GetTimer(_1) != null;
+		return GetTimer(p1) != null;
 	}
 
-	public Timer GetTimer(int _1)
+	public Timer GetTimer(int p1)
 	{
 		for (int i = 0; i < m_timerList.Count; i++)
 		{
-			if (m_timerList.get_Item(i).id == _1)
+			if (m_timerList.get_Item(i).id == p1)
 			{
 				return m_timerList.get_Item(i);
 			}
@@ -46,32 +46,32 @@ public class TimerMap
 		return null;
 	}
 
-	public Timer GetTimerForce(int _1)
+	public Timer GetTimerForce(int p1)
 	{
-		Timer timer = GetTimer(_1);
+		Timer timer = GetTimer(p1);
 		if (timer == null)
 		{
 			timer = Singleton<ClassPoolManager>.Instance.Fetch<Timer>();
-			timer.id = _1;
+			timer.id = p1;
 			m_timerList.Add(timer);
 			if (onAddTimer != null)
 			{
-				onAddTimer(_1);
+				onAddTimer(p1);
 			}
 		}
 		return timer;
 	}
 
-	private void RemoveTimer(int _1)
+	private void RemoveTimer(int p1)
 	{
 		for (int i = 0; i < m_timerList.Count; i++)
 		{
 			Timer timer = m_timerList.get_Item(i);
-			if (timer.id == _1)
+			if (timer.id == p1)
 			{
 				if (onRemoveTimer != null)
 				{
-					onRemoveTimer(_1);
+					onRemoveTimer(p1);
 				}
 				timer.Release();
 				m_timerList.RemoveAt(i);
@@ -79,64 +79,64 @@ public class TimerMap
 		}
 	}
 
-	public void Start(int _1, float _1, Action _1 = null)
+	public void Start(int p1, float p2, Action p3 = null)
 	{
-		GetTimerForce(_1).Start(_1, _1);
+		GetTimerForce(p1).Start(p2, p3);
 	}
 
-	public void Stop(int _1)
+	public void Stop(int p1)
 	{
-		Timer timer = GetTimer(_1);
+		Timer timer = GetTimer(p1);
 		if (timer != null)
 		{
 			timer.Stop();
-			RemoveTimer(_1);
+			RemoveTimer(p1);
 		}
 	}
 
-	public void Pause(int _1)
+	public void Pause(int p1)
 	{
-		GetTimer(_1)?.Pause();
+		GetTimer(p1)?.Pause();
 	}
 
-	public void Resume(int _1)
+	public void Resume(int p1)
 	{
-		GetTimer(_1)?.Resume();
+		GetTimer(p1)?.Resume();
 	}
 
-	public void Finish(int _1)
+	public void Finish(int p1)
 	{
-		GetTimer(_1)?.Finish();
+		GetTimer(p1)?.Finish();
 	}
 
-	public bool IsActive(int _1)
+	public bool IsActive(int p1)
 	{
-		return GetTimer(_1)?.isActive ?? false;
+		return GetTimer(p1)?.isActive ?? false;
 	}
 
-	public float CurTime(int _1)
+	public float CurTime(int p1)
 	{
-		return GetTimer(_1)?.curTime ?? 0f;
+		return GetTimer(p1)?.curTime ?? 0f;
 	}
 
-	public float TarTime(int _1)
+	public float TarTime(int p1)
 	{
-		return GetTimer(_1)?.targetTime ?? 0f;
+		return GetTimer(p1)?.targetTime ?? 0f;
 	}
 
-	public float LeftTime(int _1)
+	public float LeftTime(int p1)
 	{
-		return GetTimer(_1)?.leftTime ?? 0f;
+		return GetTimer(p1)?.leftTime ?? 0f;
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		m_tempList.AddRange(m_timerList);
 		foreach (Timer temp in m_tempList)
 		{
 			if (temp != null)
 			{
-				temp.Tick(_1);
+				temp.Tick(p1);
 				if (temp.isFinished && !m_finishList.Contains(temp.id))
 				{
 					m_finishList.Add(temp.id);

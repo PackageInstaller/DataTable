@@ -40,12 +40,12 @@ public class CaveRaidRewardFlyUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CaveRaidRewardFlyUITask StartTask(List<BagItem> _1, Action _1)
+	public static CaveRaidRewardFlyUITask StartTask(List<BagItem> p1, Action p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CaveRaidRewardFlyUITask).Name);
-		uIIntentCustom.SetParam("itemList", _1);
-		uIIntentCustom.SetParam("actionOnAllEnd", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is CaveRaidRewardFlyUITask result))
+		uIIntentCustom.SetParam("itemList", p1);
+		uIIntentCustom.SetParam("actionOnAllEnd", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is CaveRaidRewardFlyUITask result))
 		{
 			Debug.LogError("start CaveRaidRewardFlyUITask error! ");
 			return null;
@@ -53,28 +53,28 @@ public class CaveRaidRewardFlyUITask : UITask
 		return result;
 	}
 
-	public CaveRaidRewardFlyUITask(string _1)
-		: base(_1)
+	public CaveRaidRewardFlyUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_itemList = _1.GetClassParam<List<BagItem>>("itemList");
-		m_actionOnAllEnd = _1.GetClassParam<Action>("actionOnAllEnd");
+		m_itemList = p1.GetClassParam<List<BagItem>>("itemList");
+		m_actionOnAllEnd = p1.GetClassParam<Action>("actionOnAllEnd");
 	}
 
 	protected override void InitAllUIControllers()

@@ -88,14 +88,14 @@ public sealed class ConfigDataLostExpRetrievalInfo : IMessage<ConfigDataLostExpR
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataLostExpRetrievalInfo(ConfigDataLostExpRetrievalInfo _1)
+	public ConfigDataLostExpRetrievalInfo(ConfigDataLostExpRetrievalInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MinLevel_ = _1.MinLevel_;
-		MaxLevel_ = _1.MaxLevel_;
-		EachLostDayExpRewardDropId_ = _1.EachLostDayExpRewardDropId_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MinLevel_ = p1.MinLevel_;
+		MaxLevel_ = p1.MaxLevel_;
+		EachLostDayExpRewardDropId_ = p1.EachLostDayExpRewardDropId_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataLostExpRetrievalInfo : IMessage<ConfigDataLostExpR
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataLostExpRetrievalInfo);
+		return Equals(p1 as ConfigDataLostExpRetrievalInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataLostExpRetrievalInfo _1)
+	public bool Equals(ConfigDataLostExpRetrievalInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MinLevel != _1.MinLevel)
+		if (MinLevel != p1.MinLevel)
 		{
 			return false;
 		}
-		if (MaxLevel != _1.MaxLevel)
+		if (MaxLevel != p1.MaxLevel)
 		{
 			return false;
 		}
-		if (!EachLostDayExpRewardDropId_.Equals(_1.EachLostDayExpRewardDropId_))
+		if (!EachLostDayExpRewardDropId_.Equals(p1.EachLostDayExpRewardDropId_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataLostExpRetrievalInfo : IMessage<ConfigDataLostExpR
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MinLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MinLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MinLevel);
 		}
 		if (MaxLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MaxLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MaxLevel);
 		}
-		EachLostDayExpRewardDropId_.WriteTo(_1, _repeated_EachLostDayExpRewardDropId_codec);
+		EachLostDayExpRewardDropId_.WriteTo(p1, _repeated_EachLostDayExpRewardDropId_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,28 +220,28 @@ public sealed class ConfigDataLostExpRetrievalInfo : IMessage<ConfigDataLostExpR
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataLostExpRetrievalInfo _1)
+	public void MergeFrom(ConfigDataLostExpRetrievalInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.MinLevel != 0)
+		if (p1.MinLevel != 0)
 		{
-			MinLevel = _1.MinLevel;
+			MinLevel = p1.MinLevel;
 		}
-		if (_1.MaxLevel != 0)
+		if (p1.MaxLevel != 0)
 		{
-			MaxLevel = _1.MaxLevel;
+			MaxLevel = p1.MaxLevel;
 		}
 		if (EachLostDayExpRewardDropId_ == CommonFields.DefaultInts)
 		{
 			EachLostDayExpRewardDropId_ = CommonFields.TempInts;
-			EachLostDayExpRewardDropId_.Add(_1.EachLostDayExpRewardDropId_);
+			EachLostDayExpRewardDropId_.Add(p1.EachLostDayExpRewardDropId_);
 			if (EachLostDayExpRewardDropId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -253,37 +253,37 @@ public sealed class ConfigDataLostExpRetrievalInfo : IMessage<ConfigDataLostExpR
 		}
 		else
 		{
-			EachLostDayExpRewardDropId_.Add(_1.EachLostDayExpRewardDropId_);
+			EachLostDayExpRewardDropId_.Add(p1.EachLostDayExpRewardDropId_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MinLevel = _1.ReadInt32();
+				MinLevel = p1.ReadInt32();
 				break;
 			case 32u:
-				MaxLevel = _1.ReadInt32();
+				MaxLevel = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (EachLostDayExpRewardDropId_ == CommonFields.DefaultInts)
 				{
 					EachLostDayExpRewardDropId_ = CommonFields.TempInts;
-					EachLostDayExpRewardDropId_.AddEntriesFrom(_1, _repeated_EachLostDayExpRewardDropId_codec);
+					EachLostDayExpRewardDropId_.AddEntriesFrom(p1, _repeated_EachLostDayExpRewardDropId_codec);
 					if (EachLostDayExpRewardDropId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -295,7 +295,7 @@ public sealed class ConfigDataLostExpRetrievalInfo : IMessage<ConfigDataLostExpR
 				}
 				else
 				{
-					EachLostDayExpRewardDropId_.AddEntriesFrom(_1, _repeated_EachLostDayExpRewardDropId_codec);
+					EachLostDayExpRewardDropId_.AddEntriesFrom(p1, _repeated_EachLostDayExpRewardDropId_codec);
 				}
 				break;
 			}

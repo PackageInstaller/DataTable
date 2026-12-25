@@ -4,17 +4,17 @@ namespace BlackJack.ProjectU.Common;
 
 public class CommonActorCompInnerPowerFakeForSixSkillPoint : CommonActorCompInnerPowerFake
 {
-	private readonly ICommonActorInnerPowerDataContainer _0024ck;
+	private readonly ICommonActorInnerPowerDataContainer _0024Ck;
 
-	public CommonActorCompInnerPowerFakeForSixSkillPoint(ICommonActorCompOwner _1, ICommonActorInnerPowerDataContainer _1)
-		: base(_1)
+	public CommonActorCompInnerPowerFakeForSixSkillPoint(ICommonActorCompOwner p1, ICommonActorInnerPowerDataContainer p2)
+		: base(p1)
 	{
-		_0024ck = _1;
+		_0024Ck = p2;
 	}
 
-	public override bool _0024XJC()
+	public override bool _0024vKC()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_InnerForcePointMax);
-		return _0024ck._0024qRC() >= configDataConfigableConstInt;
+		return _0024Ck._0024OSC() >= configDataConfigableConstInt;
 	}
 }

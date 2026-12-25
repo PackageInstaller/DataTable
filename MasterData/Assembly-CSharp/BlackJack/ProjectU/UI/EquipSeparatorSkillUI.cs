@@ -58,53 +58,53 @@ public class EquipSeparatorSkillUI : UIControllerBase
 		{
 			if (!m_skillDescCtrl)
 			{
-				GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillDescResPath), m_skillDesDummy);
-				m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(gameObject);
+				GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillDescResPath), m_skillDesDummy);
+				m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(p);
 			}
-			m_skillDescCtrl.ShowSkillDesc(m_staticActor._0024YoC(), SkillTypeEnum.PassiveSkill, true, true);
+			m_skillDescCtrl.ShowSkillDesc(m_staticActor._0024xpC(), SkillTypeEnum.PassiveSkill, p3: true, p4: true);
 		});
 	}
 
-	public void RefreshUI(IStaticActor _1, Transform _1)
+	public void RefreshUI(IStaticActor p1, Transform p2)
 	{
 		try
 		{
-			m_staticActor = _1;
-			m_skillDesDummy = _1;
+			m_staticActor = p1;
+			m_skillDesDummy = p2;
 			int num = 0;
-			int num2 = _1._0024YoC();
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(num2);
+			int p3 = p1._0024xpC();
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(p3);
 			if (configDataPassiveSkillInfo != null)
 			{
 				m_talentImage.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
 			}
-			int num3 = 0;
-			foreach (int item in _1._0024khC())
+			int num2 = 0;
+			foreach (int item in p1._0024giC())
 			{
-				if (num3 <= 2)
+				if (num2 <= 2)
 				{
-					m_sillList.get_Item(num3).RefreshUI(item, SkillTypeEnum.PositiveSkill, _1: false, m_staticActor);
-					num += m_sillList.get_Item(num3).m_skillItemUIController.SkillCost;
-					num3++;
+					m_sillList.get_Item(num2).RefreshUI(item, SkillTypeEnum.PositiveSkill, p3: false, m_staticActor);
+					num += m_sillList.get_Item(num2).m_skillItemUIController.SkillCost;
+					num2++;
 					continue;
 				}
 				break;
 			}
-			foreach (int item2 in _1._0024NhC())
+			foreach (int item2 in p1._0024JiC())
 			{
-				if (num3 > 2)
+				if (num2 > 2)
 				{
 					return;
 				}
-				m_sillList.get_Item(num3).RefreshUI(item2, SkillTypeEnum.PassiveSkill, _1: false, m_staticActor);
-				num += m_sillList.get_Item(num3).m_skillItemUIController.SkillCost;
-				num3++;
+				m_sillList.get_Item(num2).RefreshUI(item2, SkillTypeEnum.PassiveSkill, p3: false, m_staticActor);
+				num += m_sillList.get_Item(num2).m_skillItemUIController.SkillCost;
+				num2++;
 			}
-			if (num3 < 3)
+			if (num2 < 3)
 			{
-				for (int i = num3; i <= 2; i++)
+				for (int i = num2; i <= 2; i++)
 				{
-					m_sillList.get_Item(i).RefreshUI(0, SkillTypeEnum.PositiveSkill, _1: false, m_staticActor);
+					m_sillList.get_Item(i).RefreshUI(0, SkillTypeEnum.PositiveSkill, p3: false, m_staticActor);
 				}
 			}
 			UIUtility.SetGameObjectChildrenActive(m_costGroup, num);
@@ -115,18 +115,18 @@ public class EquipSeparatorSkillUI : UIControllerBase
 		}
 	}
 
-	private void OnEventSkillClick(CharacterSkillItemUIController _1, IStaticActor _1)
+	private void OnEventSkillClick(CharacterSkillItemUIController p1, IStaticActor p2)
 	{
-		if ((bool)_1 && _1.SkillId != 0)
+		if ((bool)p1 && p1.SkillId != 0)
 		{
 			if (!m_skillDescCtrl)
 			{
-				GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillDescResPath), m_skillDesDummy);
-				m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(gameObject);
+				GameObject p3 = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillDescResPath), m_skillDesDummy);
+				m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(p3);
 			}
 			if ((bool)m_skillDescCtrl)
 			{
-				m_skillDescCtrl.ShowSkillDesc(_1.SkillId, _1.SkillType);
+				m_skillDescCtrl.ShowSkillDesc(p1.SkillId, p1.SkillType);
 			}
 		}
 	}

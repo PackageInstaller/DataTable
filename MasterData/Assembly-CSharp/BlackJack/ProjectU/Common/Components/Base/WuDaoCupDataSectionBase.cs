@@ -11,25 +11,25 @@ public abstract class WuDaoCupDataSectionBase : DataSection
 		m_entryInfos.Clear();
 	}
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_WuDaoCup;
 	}
 
-	public void _0024iwc(int _1)
+	public void _0024dxc(int p1)
 	{
-		if (m_entryInfos.Remove(_1))
+		if (m_entryInfos.Remove(p1))
 		{
-			_0024uGd();
+			_0024wHd();
 		}
 	}
 
-	public void _0024Iwc()
+	public void _0024Dxc()
 	{
 		if (m_entryInfos.Count != 0)
 		{
 			m_entryInfos.Clear();
-			_0024uGd();
+			_0024wHd();
 		}
 	}
 }

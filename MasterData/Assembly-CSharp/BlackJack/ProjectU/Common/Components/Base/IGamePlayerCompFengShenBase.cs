@@ -4,23 +4,23 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompFengShenBase : IGamePlayerComp, IGamePlayerFengShenBase
 {
-	void _0024qtD();
+	void _0024suD();
 
-	bool _0024QtD(int _1, out int _1);
+	bool _0024SuD(int p1, out int p2);
 
-	bool _0024rtD(int _1, out int _1);
+	bool _0024tuD(int p1, out int p2);
 
-	bool _0024RtD(int _1, int _1, out int _1);
+	bool _0024TuD(int p1, int p2, out int p3);
 
-	bool _0024stD(FengShenTrainingPropertyType _1, int _1, out int _1);
+	bool _0024uuD(FengShenTrainingPropertyType p1, int p2, out int p3);
 
-	void _0024StD(int _1);
+	void _0024UuD(int p1);
 
-	void _0024ttD(bool _1, int _1, int _1);
+	void _0024vuD(bool p1, int p2, int p3);
 
-	void _0024TtD(bool _1, int _1, int _1);
+	void _0024VuD(bool p1, int p2, int p3);
 
-	void _0024utD(bool _1, int _1);
+	void _0024wuD(bool p1, int p2);
 
-	void _0024UtD(int _1, int _1);
+	void _0024WuD(int p1, int p2);
 }

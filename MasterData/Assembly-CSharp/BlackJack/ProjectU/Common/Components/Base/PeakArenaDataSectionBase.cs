@@ -24,7 +24,7 @@ public class PeakArenaDataSectionBase : DataSection
 	public PeakArenaAchieveInfo m_achieveInfo = new PeakArenaAchieveInfo();
 
 	[CompilerGenerated]
-	private int _0024Rtb;
+	private int _0024oTb;
 
 	public GSPVPLobbyInfo m_pvpLobbyInfo = new GSPVPLobbyInfo();
 
@@ -35,19 +35,19 @@ public class PeakArenaDataSectionBase : DataSection
 	public Dictionary<ulong, int> m_pvpLobbyInstanceId2CacheIndex = new Dictionary<ulong, int>();
 
 	[CompilerGenerated]
-	private int _0024stb;
+	private int _0024OTb;
 
 	public int SelectedPeakArenaIndex
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Rtb;
+			return _0024oTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Rtb = value;
+			_0024oTb = value;
 		}
 	}
 
@@ -56,16 +56,16 @@ public class PeakArenaDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024stb;
+			return _0024OTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024stb = value;
+			_0024OTb = value;
 		}
 	}
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_PeakArena;
 	}
@@ -74,13 +74,13 @@ public class PeakArenaDataSectionBase : DataSection
 	{
 		base.ClearInitedData();
 		m_instanceId2CacheIndex.Clear();
-		m_report._0024Enb();
+		m_report._0024KNb();
 		m_peakArenaInfos.Clear();
 		m_peakArenaHisInfos.Clear();
 		m_charTotalInfos.Clear();
 		m_achieveInfo = new PeakArenaAchieveInfo();
 		m_pvpLobbyInfo = new GSPVPLobbyInfo();
-		m_pvpLobbyReport._0024Enb();
+		m_pvpLobbyReport._0024KNb();
 		m_pvpLobbyInstanceId2CacheIndex.Clear();
 	}
 }

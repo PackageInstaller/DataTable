@@ -79,10 +79,10 @@ public class GDTribulationMapPathPointUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public virtual void Init(int _1, JianghuStoryMapPathPointParam _1, GameObject _1, Vector3 _1)
+	public virtual void Init(int p1, JianghuStoryMapPathPointParam p2, GameObject p3, Vector3 p4)
 	{
-		m_param = _1;
-		m_param.NormalBattleId = _1;
+		m_param = p2;
+		m_param.NormalBattleId = p1;
 		m_button = gameObject.GetComponent<ButtonEx>();
 		if (m_button == null)
 		{
@@ -90,19 +90,19 @@ public class GDTribulationMapPathPointUIController : UIControllerBase
 			m_button = gameObject.AddComponent<Button>();
 		}
 		m_button.onClick.AddListener(OnButtonClick);
-		m_signStateCtrl = _1.GetComponent<CommonUIStateController>();
+		m_signStateCtrl = p3.GetComponent<CommonUIStateController>();
 		m_signStateCtrl.gameObject.transform.localPosition = gameObject.transform.localPosition;
-		gameObject.transform.localPosition = _1;
-		_1.gameObject.transform.localPosition = _1;
-		foreach (GameObject child in _1.GetChildren())
+		gameObject.transform.localPosition = p4;
+		p3.gameObject.transform.localPosition = p4;
+		foreach (GameObject child in p3.GetChildren())
 		{
-			child.SetActiveSafely(_1: false);
+			child.SetActiveSafely(p2: false);
 		}
 		foreach (GameObject child2 in m_pathStateCtrl.gameObject.GetChildren())
 		{
-			child2.SetActiveSafely(_1: false);
+			child2.SetActiveSafely(p2: false);
 		}
-		m_playerDummy.SetActiveSafely(_1: false);
+		m_playerDummy.SetActiveSafely(p2: false);
 		InitScale();
 	}
 
@@ -121,11 +121,11 @@ public class GDTribulationMapPathPointUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		m_entryId = _1;
+		m_entryId = p1;
 		IsTimeLock = false;
-		m_nextLevelId = _1;
+		m_nextLevelId = p2;
 		m_clockTime = 0.001f;
 		UpdatePathPointState();
 	}
@@ -161,16 +161,16 @@ public class GDTribulationMapPathPointUIController : UIControllerBase
 		if (isUnlock)
 		{
 			CommonUIStateController pathStateCtrl = m_pathStateCtrl;
-			string text;
+			string p;
 			if (flag)
 			{
-				text = (isBigPoint ? "BigActive" : "SmallActive");
+				p = (isBigPoint ? "BigActive" : "SmallActive");
 			}
 			else
 			{
-				text = (isBigPoint ? "BigInactive" : "SmallInactive");
+				p = (isBigPoint ? "BigInactive" : "SmallInactive");
 			}
-			pathStateCtrl.SetToUIStateExtra(text);
+			pathStateCtrl.SetToUIStateExtra(p);
 		}
 		m_signStateCtrl.SetToUIStateExtra("None");
 	}
@@ -184,17 +184,17 @@ public class GDTribulationMapPathPointUIController : UIControllerBase
 		return gameObject.transform.localPosition + m_playerDummy.transform.localPosition;
 	}
 
-	public bool IsContainLevel(int _1)
+	public bool IsContainLevel(int p1)
 	{
 		if (m_param == null)
 		{
 			return false;
 		}
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return false;
 		}
-		if (m_param.NormalEventId == _1 || m_param.NormalBattleId == _1)
+		if (m_param.NormalEventId == p1 || m_param.NormalBattleId == p1)
 		{
 			return true;
 		}

@@ -54,12 +54,12 @@ public class JianghuPracticeStoryExUIController : JianghuPracticeStoryUIControll
 
 		public event Action<int> EventOnStoryToggleClick;
 
-		public void Init(GameObject _1, GameObject _1, GameObject _1, GameObject _1)
+		public void Init(GameObject p1, GameObject p2, GameObject p3, GameObject p4)
 		{
-			m_lightLineObj = GameObjectInstanteUtil.Instantiate(_1, _1.transform);
-			m_toggleObj = GameObjectInstanteUtil.Instantiate(_1, _1.transform);
-			m_lightLineObj.SetActiveSafely(_1: true);
-			m_toggleObj.SetActiveSafely(_1: true);
+			m_lightLineObj = GameObjectInstanteUtil.Instantiate(p3, p1.transform);
+			m_toggleObj = GameObjectInstanteUtil.Instantiate(p4, p2.transform);
+			m_lightLineObj.SetActiveSafely(p2: true);
+			m_toggleObj.SetActiveSafely(p2: true);
 			m_lightLineStateCtrl = m_lightLineObj.GetComponent<CommonUIStateController>();
 			m_toggleStateCtrl = m_toggleObj.GetComponent<CommonUIStateController>();
 			m_firstWordNameText = m_toggleObj.FindChildComponent<Text>("TextLight/TextTian/Text1");
@@ -68,13 +68,13 @@ public class JianghuPracticeStoryExUIController : JianghuPracticeStoryUIControll
 			m_grayNameText = m_toggleObj.FindChildComponent<Text>("TextGray/TextTian/Text");
 			m_rewardRoot = m_toggleObj.transform.Find("LayoutGroup").gameObject;
 			m_rewardDummy = m_toggleObj.transform.Find("LayoutGroup/Dummy1").gameObject;
-			m_rewardDummy.SetActiveSafely(_1: false);
+			m_rewardDummy.SetActiveSafely(p2: false);
 			m_faBaoEnergyRoot = m_toggleObj.transform.Find("FaBaoEnergy").gameObject;
-			m_faBaoEnergyRoot.SetActiveSafely(_1: false);
+			m_faBaoEnergyRoot.SetActiveSafely(p2: false);
 			m_sMatchGroup = m_toggleObj.transform.Find("SMatchGroup").gameObject;
-			m_sMatchGroup.SetActiveSafely(_1: false);
+			m_sMatchGroup.SetActiveSafely(p2: false);
 			m_sMatchChallengeGroup = m_toggleObj.transform.Find("SMatchChallengeGroup").gameObject;
-			m_sMatchChallengeGroup.SetActiveSafely(_1: false);
+			m_sMatchChallengeGroup.SetActiveSafely(p2: false);
 			m_button = m_toggleObj.GetComponent<Button>();
 			if (m_button == null)
 			{
@@ -84,11 +84,11 @@ public class JianghuPracticeStoryExUIController : JianghuPracticeStoryUIControll
 			m_button.onClick.AddListener(OnButtonClick);
 		}
 
-		public void UpdateItem(int _1)
+		public void UpdateItem(int p1)
 		{
-			m_storyId = _1;
-			ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(_1);
-			string text = ConfigDataUtils._0024MGb(configDataCliqueChallengeCliqueInfo.NameStrKey);
+			m_storyId = p1;
+			ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(p1);
+			string text = ConfigDataUtils._0024Shb(configDataCliqueChallengeCliqueInfo.NameStrKey);
 			if (m_firstWordNameText != null)
 			{
 				m_firstWordNameText.text = ((!text.IsNullOrWhitespace()) ? text.get_Chars(0).ToString() : "");
@@ -129,51 +129,51 @@ public class JianghuPracticeStoryExUIController : JianghuPracticeStoryUIControll
 			{
 				if (j < list.Count)
 				{
-					m_rewardItemList.get_Item(j).SetItemInfo(list.get_Item(j), _1: false);
-					m_rewardItemList.get_Item(j).transform.parent.gameObject.SetActiveSafely(_1: true);
+					m_rewardItemList.get_Item(j).SetItemInfo(list.get_Item(j), p2: false);
+					m_rewardItemList.get_Item(j).transform.parent.gameObject.SetActiveSafely(p2: true);
 				}
 				else
 				{
-					m_rewardItemList.get_Item(j).transform.parent.gameObject.SetActiveSafely(_1: true);
+					m_rewardItemList.get_Item(j).transform.parent.gameObject.SetActiveSafely(p2: true);
 				}
 			}
 		}
 
-		public void RefreshItem(CliqueChallengeMode _1, int _1)
+		public void RefreshItem(CliqueChallengeMode p1, int p2)
 		{
-			bool flag = _1 == m_storyId;
+			bool flag = p2 == m_storyId;
 			CommonUIStateController lightLineStateCtrl = m_lightLineStateCtrl;
-			string text;
+			string p3;
 			if (flag)
 			{
-				text = ((_1 == CliqueChallengeMode.CliqueChallengeMode_Normal) ? "Light" : "Red");
+				p3 = ((p1 == CliqueChallengeMode.CliqueChallengeMode_Normal) ? "Light" : "Red");
 			}
 			else
 			{
-				text = ((_1 == CliqueChallengeMode.CliqueChallengeMode_Normal) ? "LightGray" : "RedGray");
+				p3 = ((p1 == CliqueChallengeMode.CliqueChallengeMode_Normal) ? "LightGray" : "RedGray");
 			}
-			lightLineStateCtrl.SetToUIStateExtra(text);
+			lightLineStateCtrl.SetToUIStateExtra(p3);
 			CommonUIStateController toggleStateCtrl = m_toggleStateCtrl;
-			string text2;
+			string p4;
 			if (flag)
 			{
-				text2 = ((_1 == CliqueChallengeMode.CliqueChallengeMode_Normal) ? "Light" : "Red");
+				p4 = ((p1 == CliqueChallengeMode.CliqueChallengeMode_Normal) ? "Light" : "Red");
 			}
 			else
 			{
-				text2 = "Gray";
+				p4 = "Gray";
 			}
-			toggleStateCtrl.SetToUIStateExtra(text2);
+			toggleStateCtrl.SetToUIStateExtra(p4);
 			m_faBaoEnergyRoot.SetActiveSafely(JianghuPracticeUtil.GetFaBaoEnergyActivityId(CliqueChallengeMode.CliqueChallengeMode_Unknow, m_storyId) != 0);
 			m_sMatchGroup.SetActiveSafely(JianghuPracticeUtil.GetSMatchActivityId(m_storyId) != 0);
 			m_sMatchChallengeGroup.SetActiveSafely(JianghuPracticeUtil.GetSMatchChallengeActivityId(m_storyId) != 0);
 		}
 
-		public void SetActiveSafely(bool _1)
+		public void SetActiveSafely(bool p1)
 		{
-			IsActive = _1;
-			m_lightLineObj.SetActiveSafely(_1);
-			m_toggleObj.SetActiveSafely(_1);
+			IsActive = p1;
+			m_lightLineObj.SetActiveSafely(p1);
+			m_toggleObj.SetActiveSafely(p1);
 		}
 
 		private void OnButtonClick()
@@ -302,11 +302,11 @@ public class JianghuPracticeStoryExUIController : JianghuPracticeStoryUIControll
 		m_mapChangeStateCtrl.SetToUIStateExtra((m_bgIndex % 2 == 0) ? "2To1" : "1To2");
 	}
 
-	public void InitStoryList(List<int> _1)
+	public void InitStoryList(List<int> p1)
 	{
-		if (m_storyToggleList.Count < _1.Count)
+		if (m_storyToggleList.Count < p1.Count)
 		{
-			int num = _1.Count - m_storyToggleList.Count;
+			int num = p1.Count - m_storyToggleList.Count;
 			for (int i = 0; i < num; i++)
 			{
 				JianghuPracticeStoryExToggleUIController jianghuPracticeStoryExToggleUIController = new JianghuPracticeStoryExToggleUIController();
@@ -317,30 +317,30 @@ public class JianghuPracticeStoryExUIController : JianghuPracticeStoryUIControll
 		}
 		for (int j = 0; j < m_storyToggleList.Count; j++)
 		{
-			if (j < _1.Count)
+			if (j < p1.Count)
 			{
-				m_storyToggleList.get_Item(j).UpdateItem(_1.get_Item(j));
-				m_storyToggleList.get_Item(j).SetActiveSafely(_1: true);
+				m_storyToggleList.get_Item(j).UpdateItem(p1.get_Item(j));
+				m_storyToggleList.get_Item(j).SetActiveSafely(p1: true);
 			}
 			else
 			{
-				m_storyToggleList.get_Item(j).SetActiveSafely(_1: false);
+				m_storyToggleList.get_Item(j).SetActiveSafely(p1: false);
 			}
 		}
-		m_lightLineObj.SetActiveSafely(_1: false);
-		m_toggleObj.SetActiveSafely(_1: false);
+		m_lightLineObj.SetActiveSafely(p2: false);
+		m_toggleObj.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateStoryList(CliqueChallengeMode _1, int _1)
+	public void UpdateStoryList(CliqueChallengeMode p1, int p2)
 	{
-		m_toggleChallengeStateCtrl.SetToUIStateExtra((_1 == CliqueChallengeMode.CliqueChallengeMode_Normal) ? "Common" : "Challenge");
+		m_toggleChallengeStateCtrl.SetToUIStateExtra((p1 == CliqueChallengeMode.CliqueChallengeMode_Normal) ? "Common" : "Challenge");
 		int num = 0;
 		foreach (JianghuPracticeStoryExToggleUIController storyToggle in m_storyToggleList)
 		{
 			if (storyToggle.IsActive)
 			{
-				storyToggle.RefreshItem(_1, _1);
-				if (storyToggle.StroyId == _1 && m_peiZhuangStateCtrl != null)
+				storyToggle.RefreshItem(p1, p2);
+				if (storyToggle.StroyId == p2 && m_peiZhuangStateCtrl != null)
 				{
 					m_peiZhuangStateCtrl.SetToUIStateExtra(num.ToString());
 				}
@@ -360,11 +360,11 @@ public class JianghuPracticeStoryExUIController : JianghuPracticeStoryUIControll
 		m_bgIndex = 0;
 	}
 
-	private void OnStoryToggleClick(int _1)
+	private void OnStoryToggleClick(int p1)
 	{
 		if (EventOnStoryToggleClick != null)
 		{
-			EventOnStoryToggleClick(_1);
+			EventOnStoryToggleClick(p1);
 		}
 	}
 }

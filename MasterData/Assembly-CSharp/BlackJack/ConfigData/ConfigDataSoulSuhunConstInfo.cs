@@ -212,9 +212,9 @@ public sealed class ConfigDataSoulSuhunConstInfo : IMessage<ConfigDataSoulSuhunC
 		}
 	}
 
-	public static void SetConstInfo(ConfigDataSoulSuhunConstInfo _1)
+	public static void SetConstInfo(ConfigDataSoulSuhunConstInfo p1)
 	{
-		m_const = _1;
+		m_const = p1;
 	}
 
 	public static ConfigDataSoulSuhunConstInfo GetConstInfo()
@@ -235,21 +235,21 @@ public sealed class ConfigDataSoulSuhunConstInfo : IMessage<ConfigDataSoulSuhunC
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSoulSuhunConstInfo(ConfigDataSoulSuhunConstInfo _1)
+	public ConfigDataSoulSuhunConstInfo(ConfigDataSoulSuhunConstInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MinConsumeCount_ = _1.MinConsumeCount_;
-		MaxConsumeCount_ = _1.MaxConsumeCount_;
-		CanLockPropertyCount_ = _1.CanLockPropertyCount_;
-		MaxLockCount_ = _1.MaxLockCount_;
-		AutoPutPropertyMaxCount_ = _1.AutoPutPropertyMaxCount_;
-		CanLockPropertyCountInSlimMode_ = _1.CanLockPropertyCountInSlimMode_;
-		MinLockCountInSlimMode_ = _1.MinLockCountInSlimMode_;
-		MaxLockCountInSlimMode_ = _1.MaxLockCountInSlimMode_;
-		AutoPutPropertyMinCountInSlimMode_ = _1.AutoPutPropertyMinCountInSlimMode_;
-		AutoPutPropertyMaxCountInSlimMode_ = _1.AutoPutPropertyMaxCountInSlimMode_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MinConsumeCount_ = p1.MinConsumeCount_;
+		MaxConsumeCount_ = p1.MaxConsumeCount_;
+		CanLockPropertyCount_ = p1.CanLockPropertyCount_;
+		MaxLockCount_ = p1.MaxLockCount_;
+		AutoPutPropertyMaxCount_ = p1.AutoPutPropertyMaxCount_;
+		CanLockPropertyCountInSlimMode_ = p1.CanLockPropertyCountInSlimMode_;
+		MinLockCountInSlimMode_ = p1.MinLockCountInSlimMode_;
+		MaxLockCountInSlimMode_ = p1.MaxLockCountInSlimMode_;
+		AutoPutPropertyMinCountInSlimMode_ = p1.AutoPutPropertyMinCountInSlimMode_;
+		AutoPutPropertyMaxCountInSlimMode_ = p1.AutoPutPropertyMaxCountInSlimMode_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,67 +259,67 @@ public sealed class ConfigDataSoulSuhunConstInfo : IMessage<ConfigDataSoulSuhunC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSoulSuhunConstInfo);
+		return Equals(p1 as ConfigDataSoulSuhunConstInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSoulSuhunConstInfo _1)
+	public bool Equals(ConfigDataSoulSuhunConstInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MinConsumeCount != _1.MinConsumeCount)
+		if (MinConsumeCount != p1.MinConsumeCount)
 		{
 			return false;
 		}
-		if (MaxConsumeCount != _1.MaxConsumeCount)
+		if (MaxConsumeCount != p1.MaxConsumeCount)
 		{
 			return false;
 		}
-		if (CanLockPropertyCount != _1.CanLockPropertyCount)
+		if (CanLockPropertyCount != p1.CanLockPropertyCount)
 		{
 			return false;
 		}
-		if (MaxLockCount != _1.MaxLockCount)
+		if (MaxLockCount != p1.MaxLockCount)
 		{
 			return false;
 		}
-		if (AutoPutPropertyMaxCount != _1.AutoPutPropertyMaxCount)
+		if (AutoPutPropertyMaxCount != p1.AutoPutPropertyMaxCount)
 		{
 			return false;
 		}
-		if (CanLockPropertyCountInSlimMode != _1.CanLockPropertyCountInSlimMode)
+		if (CanLockPropertyCountInSlimMode != p1.CanLockPropertyCountInSlimMode)
 		{
 			return false;
 		}
-		if (MinLockCountInSlimMode != _1.MinLockCountInSlimMode)
+		if (MinLockCountInSlimMode != p1.MinLockCountInSlimMode)
 		{
 			return false;
 		}
-		if (MaxLockCountInSlimMode != _1.MaxLockCountInSlimMode)
+		if (MaxLockCountInSlimMode != p1.MaxLockCountInSlimMode)
 		{
 			return false;
 		}
-		if (AutoPutPropertyMinCountInSlimMode != _1.AutoPutPropertyMinCountInSlimMode)
+		if (AutoPutPropertyMinCountInSlimMode != p1.AutoPutPropertyMinCountInSlimMode)
 		{
 			return false;
 		}
-		if (AutoPutPropertyMaxCountInSlimMode != _1.AutoPutPropertyMaxCountInSlimMode)
+		if (AutoPutPropertyMaxCountInSlimMode != p1.AutoPutPropertyMaxCountInSlimMode)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -384,66 +384,66 @@ public sealed class ConfigDataSoulSuhunConstInfo : IMessage<ConfigDataSoulSuhunC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MinConsumeCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MinConsumeCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MinConsumeCount);
 		}
 		if (MaxConsumeCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MaxConsumeCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MaxConsumeCount);
 		}
 		if (CanLockPropertyCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CanLockPropertyCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CanLockPropertyCount);
 		}
 		if (MaxLockCount != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MaxLockCount);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MaxLockCount);
 		}
 		if (AutoPutPropertyMaxCount != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(AutoPutPropertyMaxCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(AutoPutPropertyMaxCount);
 		}
 		if (CanLockPropertyCountInSlimMode != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CanLockPropertyCountInSlimMode);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CanLockPropertyCountInSlimMode);
 		}
 		if (MinLockCountInSlimMode != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(MinLockCountInSlimMode);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(MinLockCountInSlimMode);
 		}
 		if (MaxLockCountInSlimMode != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(MaxLockCountInSlimMode);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(MaxLockCountInSlimMode);
 		}
 		if (AutoPutPropertyMinCountInSlimMode != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(AutoPutPropertyMinCountInSlimMode);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(AutoPutPropertyMinCountInSlimMode);
 		}
 		if (AutoPutPropertyMaxCountInSlimMode != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(AutoPutPropertyMaxCountInSlimMode);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(AutoPutPropertyMaxCountInSlimMode);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -503,101 +503,101 @@ public sealed class ConfigDataSoulSuhunConstInfo : IMessage<ConfigDataSoulSuhunC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSoulSuhunConstInfo _1)
+	public void MergeFrom(ConfigDataSoulSuhunConstInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.MinConsumeCount != 0)
+			if (p1.MinConsumeCount != 0)
 			{
-				MinConsumeCount = _1.MinConsumeCount;
+				MinConsumeCount = p1.MinConsumeCount;
 			}
-			if (_1.MaxConsumeCount != 0)
+			if (p1.MaxConsumeCount != 0)
 			{
-				MaxConsumeCount = _1.MaxConsumeCount;
+				MaxConsumeCount = p1.MaxConsumeCount;
 			}
-			if (_1.CanLockPropertyCount != 0)
+			if (p1.CanLockPropertyCount != 0)
 			{
-				CanLockPropertyCount = _1.CanLockPropertyCount;
+				CanLockPropertyCount = p1.CanLockPropertyCount;
 			}
-			if (_1.MaxLockCount != 0)
+			if (p1.MaxLockCount != 0)
 			{
-				MaxLockCount = _1.MaxLockCount;
+				MaxLockCount = p1.MaxLockCount;
 			}
-			if (_1.AutoPutPropertyMaxCount != 0)
+			if (p1.AutoPutPropertyMaxCount != 0)
 			{
-				AutoPutPropertyMaxCount = _1.AutoPutPropertyMaxCount;
+				AutoPutPropertyMaxCount = p1.AutoPutPropertyMaxCount;
 			}
-			if (_1.CanLockPropertyCountInSlimMode != 0)
+			if (p1.CanLockPropertyCountInSlimMode != 0)
 			{
-				CanLockPropertyCountInSlimMode = _1.CanLockPropertyCountInSlimMode;
+				CanLockPropertyCountInSlimMode = p1.CanLockPropertyCountInSlimMode;
 			}
-			if (_1.MinLockCountInSlimMode != 0)
+			if (p1.MinLockCountInSlimMode != 0)
 			{
-				MinLockCountInSlimMode = _1.MinLockCountInSlimMode;
+				MinLockCountInSlimMode = p1.MinLockCountInSlimMode;
 			}
-			if (_1.MaxLockCountInSlimMode != 0)
+			if (p1.MaxLockCountInSlimMode != 0)
 			{
-				MaxLockCountInSlimMode = _1.MaxLockCountInSlimMode;
+				MaxLockCountInSlimMode = p1.MaxLockCountInSlimMode;
 			}
-			if (_1.AutoPutPropertyMinCountInSlimMode != 0)
+			if (p1.AutoPutPropertyMinCountInSlimMode != 0)
 			{
-				AutoPutPropertyMinCountInSlimMode = _1.AutoPutPropertyMinCountInSlimMode;
+				AutoPutPropertyMinCountInSlimMode = p1.AutoPutPropertyMinCountInSlimMode;
 			}
-			if (_1.AutoPutPropertyMaxCountInSlimMode != 0)
+			if (p1.AutoPutPropertyMaxCountInSlimMode != 0)
 			{
-				AutoPutPropertyMaxCountInSlimMode = _1.AutoPutPropertyMaxCountInSlimMode;
+				AutoPutPropertyMaxCountInSlimMode = p1.AutoPutPropertyMaxCountInSlimMode;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MinConsumeCount = _1.ReadInt32();
+				MinConsumeCount = p1.ReadInt32();
 				break;
 			case 32u:
-				MaxConsumeCount = _1.ReadInt32();
+				MaxConsumeCount = p1.ReadInt32();
 				break;
 			case 40u:
-				CanLockPropertyCount = _1.ReadInt32();
+				CanLockPropertyCount = p1.ReadInt32();
 				break;
 			case 48u:
-				MaxLockCount = _1.ReadInt32();
+				MaxLockCount = p1.ReadInt32();
 				break;
 			case 56u:
-				AutoPutPropertyMaxCount = _1.ReadInt32();
+				AutoPutPropertyMaxCount = p1.ReadInt32();
 				break;
 			case 64u:
-				CanLockPropertyCountInSlimMode = _1.ReadInt32();
+				CanLockPropertyCountInSlimMode = p1.ReadInt32();
 				break;
 			case 72u:
-				MinLockCountInSlimMode = _1.ReadInt32();
+				MinLockCountInSlimMode = p1.ReadInt32();
 				break;
 			case 80u:
-				MaxLockCountInSlimMode = _1.ReadInt32();
+				MaxLockCountInSlimMode = p1.ReadInt32();
 				break;
 			case 88u:
-				AutoPutPropertyMinCountInSlimMode = _1.ReadInt32();
+				AutoPutPropertyMinCountInSlimMode = p1.ReadInt32();
 				break;
 			case 96u:
-				AutoPutPropertyMaxCountInSlimMode = _1.ReadInt32();
+				AutoPutPropertyMaxCountInSlimMode = p1.ReadInt32();
 				break;
 			}
 		}

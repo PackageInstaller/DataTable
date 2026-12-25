@@ -4,7 +4,7 @@ namespace BlackJack.BJFramework.Runtime;
 
 public interface IGameManagerLogicExtension
 {
-	void OnLoadConfigDataEnd(Action<bool> _1);
+	void OnLoadConfigDataEnd(Action<bool> p1);
 
 	void OnLoadDynamicAssemblyEnd();
 

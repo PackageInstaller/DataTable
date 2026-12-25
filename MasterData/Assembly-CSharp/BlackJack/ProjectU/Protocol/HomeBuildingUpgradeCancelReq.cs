@@ -44,11 +44,11 @@ public sealed class HomeBuildingUpgradeCancelReq : IMessage<HomeBuildingUpgradeC
 	}
 
 	[DebuggerNonUserCode]
-	public HomeBuildingUpgradeCancelReq(HomeBuildingUpgradeCancelReq _1)
+	public HomeBuildingUpgradeCancelReq(HomeBuildingUpgradeCancelReq p1)
 		: this()
 	{
-		BuildingId_ = _1.BuildingId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BuildingId_ = p1.BuildingId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class HomeBuildingUpgradeCancelReq : IMessage<HomeBuildingUpgradeC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as HomeBuildingUpgradeCancelReq);
+		return Equals(p1 as HomeBuildingUpgradeCancelReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(HomeBuildingUpgradeCancelReq _1)
+	public bool Equals(HomeBuildingUpgradeCancelReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (BuildingId != _1.BuildingId)
+		if (BuildingId != p1.BuildingId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class HomeBuildingUpgradeCancelReq : IMessage<HomeBuildingUpgradeC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BuildingId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(BuildingId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(BuildingId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class HomeBuildingUpgradeCancelReq : IMessage<HomeBuildingUpgradeC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(HomeBuildingUpgradeCancelReq _1)
+	public void MergeFrom(HomeBuildingUpgradeCancelReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.BuildingId != 0)
+			if (p1.BuildingId != 0)
 			{
-				BuildingId = _1.BuildingId;
+				BuildingId = p1.BuildingId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				BuildingId = _1.ReadInt32();
+				BuildingId = p1.ReadInt32();
 			}
 		}
 	}

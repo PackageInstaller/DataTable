@@ -10,10 +10,10 @@ public class SixXuanXuRankDetailQueryNetTask : NetWorkTaskBase<SixXuanXuRankDeta
 
 	public SixXuanXuRankDetailInfo DetailInfo { get; private set; }
 
-	public SixXuanXuRankDetailQueryNetTask(int _1, string _1)
+	public SixXuanXuRankDetailQueryNetTask(int p1, string p2)
 	{
-		m_entryId = _1;
-		m_userId = _1;
+		m_entryId = p1;
+		m_userId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,12 +34,12 @@ public class SixXuanXuRankDetailQueryNetTask : NetWorkTaskBase<SixXuanXuRankDeta
 		return GameStaticVar.playerContext.SendSixXuanXuRankDetailQueryReq(m_entryId, m_userId) & flag;
 	}
 
-	private void OnSixXuanXuRankDetailQueryAck(int _1, int _1, string _1, SixXuanXuRankDetailInfo _1)
+	private void OnSixXuanXuRankDetailQueryAck(int p1, int p2, string p3, SixXuanXuRankDetailInfo p4)
 	{
-		if (_1 == m_entryId && !(_1 != m_userId))
+		if (p2 == m_entryId && !(p3 != m_userId))
 		{
-			Result = _1;
-			DetailInfo = _1;
+			Result = p1;
+			DetailInfo = p4;
 			OnTransactionComplete();
 		}
 	}

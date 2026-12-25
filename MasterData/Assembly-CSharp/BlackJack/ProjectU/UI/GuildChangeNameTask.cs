@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildChangeNameTask(string _1) : UITask(typeof(GuildChangeNameTask).Name)
+public class GuildChangeNameTask(string p1) : UITask(typeof(GuildChangeNameTask).Name)
 {
 	private GuildChangeNameUIController m_mainCtrl;
 
@@ -36,10 +36,10 @@ public class GuildChangeNameTask(string _1) : UITask(typeof(GuildChangeNameTask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrls;
 
-	public static void StartTask(UIIntent _1)
+	public static void StartTask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GuildChangeNameTask).Name);
-		UIManager.Instance.StartUITask(uIIntentReturnable);
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(GuildChangeNameTask).Name);
+		UIManager.Instance.StartUITask(p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -59,12 +59,12 @@ public class GuildChangeNameTask(string _1) : UITask(typeof(GuildChangeNameTask)
 		m_mainCtrl.UpdateView();
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Pause();
 	}
 
-	private void OnConfirmBtnClick(UIControllerBase _1)
+	private void OnConfirmBtnClick(UIControllerBase p1)
 	{
 		string text = m_mainCtrl.m_nameTxt.text;
 		int num = GuildUIUtil.NameCharacterLimit();
@@ -74,7 +74,7 @@ public class GuildChangeNameTask(string _1) : UITask(typeof(GuildChangeNameTask)
 		m_mainCtrl.m_nameTxt.text = text;
 		if (string.IsNullOrEmpty(text))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildSearchGuildNameNull));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildSearchGuildNameNull));
 		}
 		else
 		{
@@ -85,9 +85,9 @@ public class GuildChangeNameTask(string _1) : UITask(typeof(GuildChangeNameTask)
 	private void SendChangeNameMsg()
 	{
 		GuildChangeNameNetTask guildChangeNameNetTask = new GuildChangeNameNetTask(m_mainCtrl.m_nameTxt.text);
-		guildChangeNameNetTask.EventOnStop += (Task task) =>
+		guildChangeNameNetTask.EventOnStop += (Task p1) =>
 		{
-			GuildChangeNameNetTask guildChangeNameNetTask2 = task as GuildChangeNameNetTask;
+			GuildChangeNameNetTask guildChangeNameNetTask2 = p1 as GuildChangeNameNetTask;
 			if (guildChangeNameNetTask2.Result == 0)
 			{
 				Pause();

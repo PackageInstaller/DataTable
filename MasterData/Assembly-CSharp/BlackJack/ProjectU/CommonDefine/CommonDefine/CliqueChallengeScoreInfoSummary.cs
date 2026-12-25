@@ -6,8 +6,8 @@ public class CliqueChallengeScoreInfoSummary
 
 	public int AccumulateRoundCount { get; set; }
 
-	public int Score(int _1)
+	public int Score(int p1)
 	{
-		return (_1 << 16) | (65535 - (ushort)AccumulateRoundCount);
+		return (p1 << 16) | (65535 - (ushort)AccumulateRoundCount);
 	}
 }

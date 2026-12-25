@@ -7,29 +7,29 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerAppoint : IGamePlayerAppointBase
 {
-	void _0024WSd(int _1, int _1, List<int> _1, DateTime _1, int _1);
+	void _0024YTd(int p1, int p2, List<int> p3, DateTime p4, int p5);
 
-	void _0024xSd();
+	void _0024zTd();
 
-	void _0024XSd(GameFunctionType _1, bool _1);
+	void _0024ZTd(GameFunctionType p1, bool p2);
 
-	void _0024ySd(GameFunctionType _1);
+	void _0024aud(GameFunctionType p1);
 
-	void _0024YSd(int _1);
+	void _0024Aud(int p1);
 
-	void _0024zSd(int _1);
+	void _0024bud(int p1);
 
-	void _0024ZSd();
+	void _0024Bud();
 
-	void _0024atd(AppointCompleteInfo _1);
+	void _0024cud(AppointCompleteInfo p1);
 
-	AppointInfo _0024Atd();
+	AppointInfo _0024Cud();
 
-	int _0024btd();
+	int _0024dud();
 
-	int _0024Btd();
+	int _0024Dud();
 
-	List<GameFunctionType> _0024ctd();
+	List<GameFunctionType> _0024eud();
 
-	GameFunctionType _0024Ctd();
+	GameFunctionType _0024Eud();
 }

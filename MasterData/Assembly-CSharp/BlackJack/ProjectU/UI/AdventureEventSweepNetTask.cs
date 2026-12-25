@@ -11,9 +11,9 @@ public class AdventureEventSweepNetTask : NetWorkTaskBase
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public AdventureEventSweepNetTask(Dictionary<int, int> _1)
+	public AdventureEventSweepNetTask(Dictionary<int, int> p1)
 	{
-		m_wayPointIdAndEventIds = _1;
+		m_wayPointIdAndEventIds = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -41,10 +41,10 @@ public class AdventureEventSweepNetTask : NetWorkTaskBase
 		return GameStaticVar.playerContext.SendSweepFortuitousWayPointsReq(m_wayPointIdAndEventIds);
 	}
 
-	protected void OnSweepFinishAck(int _1, List<BagItem> _1)
+	protected void OnSweepFinishAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p2;
 		OnTransactionComplete();
 	}
 }

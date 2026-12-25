@@ -98,12 +98,12 @@ public sealed class MailDetailUIController : UIControllerBase
 		m_attachmentUICtrlPool.Setup(m_rewardInfoItem, m_rewardInfoItemGroup);
 	}
 
-	private void OnContentEmojiLinkTextClick(string _1)
+	private void OnContentEmojiLinkTextClick(string p1)
 	{
-		string[] array = _1.Split(new string[1] { "_|_" }, StringSplitOptions.RemoveEmptyEntries);
+		string[] array = p1.Split(new string[1] { "_|_" }, StringSplitOptions.RemoveEmptyEntries);
 		if (array.Length != 2)
 		{
-			Debug.LogError($"MailDetailUIController.OnLinktextClick commands count is not 2: {_1}");
+			Debug.LogError($"MailDetailUIController.OnLinktextClick commands count is not 2: {p1}");
 		}
 		else if (array[0].ToLower() == "openweb")
 		{
@@ -116,58 +116,58 @@ public sealed class MailDetailUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateMailDetail(Mail _1, bool _1)
+	public void UpdateMailDetail(Mail p1, bool p2)
 	{
-		m_currentMailInfo = _1;
-		m_norInfoPanel.SetActiveSafely(_1: false);
-		m_rewardInfoPanel.SetActiveSafely(_1: false);
-		m_noMailPanelState.SetActiveSafely(_1: false);
-		if ((m_currentMailInfo != null) & _1)
+		m_currentMailInfo = p1;
+		m_norInfoPanel.SetActiveSafely(p2: false);
+		m_rewardInfoPanel.SetActiveSafely(p2: false);
+		m_noMailPanelState.SetActiveSafely(p2: false);
+		if ((m_currentMailInfo != null) & p2)
 		{
-			m_titleText.SetActiveSafely(_1: true);
-			m_titleText.text = _1._0024rHd();
-			bool flag = _1._0024ljb();
-			if (_1._0024QHd())
+			m_titleText.SetActiveSafely(p2: true);
+			m_titleText.text = p1._0024tId();
+			bool flag = p1._0024rJb();
+			if (p1._0024SId())
 			{
-				m_rewardInfoPanel.SetActiveSafely(_1: true);
+				m_rewardInfoPanel.SetActiveSafely(p2: true);
 				m_rewardInfoReadImage.SetActiveSafely(flag);
-				ShowAttachmentsUI(_1);
-				m_rewardInfoTimeText.text = UIUtility.TimeSpanToString(_1._0024RHd(m_playerContext.GetCurrServerTime()));
-				if (_1._0024njb(m_playerContext.GetCurrServerTime()))
+				ShowAttachmentsUI(p1);
+				m_rewardInfoTimeText.text = UIUtility.TimeSpanToString(p1._0024TId(m_playerContext.GetCurrServerTime()));
+				if (p1._0024tJb(m_playerContext.GetCurrServerTime()))
 				{
-					m_rewardInfoTimeText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FriendTip1);
+					m_rewardInfoTimeText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_FriendTip1);
 				}
 				m_rewardInfoGetBtn.SetActiveSafely(!flag);
-				m_rewardInfDescText.text = _1._0024SHd();
-				m_rewardGoToButton.SetActiveSafely(flag && _1._0024uHd() != GameFunctionType.GameFunctionType_None);
+				m_rewardInfDescText.text = p1._0024UId();
+				m_rewardGoToButton.SetActiveSafely(flag && p1._0024wId() != GameFunctionType.GameFunctionType_None);
 			}
 			else
 			{
-				m_norInfoPanel.SetActiveSafely(_1: true);
-				m_norInfReadImage.SetActiveSafely(_1._0024mjb());
-				m_noRewardInfoTimeText.text = UIUtility.TimeSpanToString(_1._0024RHd(m_playerContext.GetCurrServerTime()));
-				if (_1._0024njb(m_playerContext.GetCurrServerTime()))
+				m_norInfoPanel.SetActiveSafely(p2: true);
+				m_norInfReadImage.SetActiveSafely(p1._0024sJb());
+				m_noRewardInfoTimeText.text = UIUtility.TimeSpanToString(p1._0024TId(m_playerContext.GetCurrServerTime()));
+				if (p1._0024tJb(m_playerContext.GetCurrServerTime()))
 				{
-					m_noRewardInfoTimeText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FriendTip3);
+					m_noRewardInfoTimeText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_FriendTip3);
 				}
-				m_norInfDescText.text = _1._0024SHd();
-				m_norToToButton.SetActiveSafely(_1._0024uHd() != GameFunctionType.GameFunctionType_None);
+				m_norInfDescText.text = p1._0024UId();
+				m_norToToButton.SetActiveSafely(p1._0024wId() != GameFunctionType.GameFunctionType_None);
 			}
 			ShowAttachmentsUI(m_currentMailInfo);
 		}
 		else
 		{
-			m_titleText.SetActiveSafely(_1: false);
-			m_noMailPanelState.SetActiveSafely(_1: true);
-			m_noMailPanelState.SetToUIStateExtra(_1 ? "Choose" : "NoMail");
-			m_chooseTextGo.SetActive(_1);
-			m_noneTextGo.SetActive(!_1);
+			m_titleText.SetActiveSafely(p2: false);
+			m_noMailPanelState.SetActiveSafely(p2: true);
+			m_noMailPanelState.SetToUIStateExtra(p2 ? "Choose" : "NoMail");
+			m_chooseTextGo.SetActive(p2);
+			m_noneTextGo.SetActive(!p2);
 		}
 	}
 
-	private void ShowAttachmentsUI(Mail _1)
+	private void ShowAttachmentsUI(Mail p1)
 	{
-		List<ItemInfo> list = _1._0024sHd();
+		List<ItemInfo> list = p1._0024uId();
 		m_attachmentUICtrlPool.Deactive();
 		if (list == null)
 		{
@@ -175,9 +175,9 @@ public sealed class MailDetailUIController : UIControllerBase
 		}
 		for (int i = 0; i < list.Count; i++)
 		{
-			GameObject gameObject = m_attachmentUICtrlPool.Allocate(out var _2);
+			GameObject gameObject = m_attachmentUICtrlPool.Allocate(out var p2);
 			CommonItemIconUIController commonItemIconUIController = gameObject.GetComponentInChildren<CommonItemIconUIController>();
-			if (_2)
+			if (p2)
 			{
 				Transform child = gameObject.transform.GetChild(2);
 				GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath));

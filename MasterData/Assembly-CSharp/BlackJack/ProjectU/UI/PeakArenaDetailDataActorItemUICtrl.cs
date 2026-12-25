@@ -52,55 +52,55 @@ public class PeakArenaDetailDataActorItemUICtrl : UIControllerBase
 	[AutoBind("./ValueGroup/DamageTaken/ProgressBar", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_hurtProgress;
 
-	public void UpdateView(PeakArenaSideCharInfo _1, int _1, int _1, int _1)
+	public void UpdateView(PeakArenaSideCharInfo p1, int p2, int p3, int p4)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			gameObject.SetActive(value: false);
 			return;
 		}
 		gameObject.SetActive(value: true);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharId);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.CharId);
 		if (configDataCharacterInfo != null)
 		{
 			m_nameText.SetTextSafely(configDataCharacterInfo.Name);
-			m_levelText.SetTextSafely((_1.Level > 0) ? _1.Level.ToString() : string.Empty);
-			m_headIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterShowInfo(_1.SkinId).EyesImage);
-			ActorSignCareerCtrl.SetInfo(_1.CharId, m_careerDummy);
+			m_levelText.SetTextSafely((p1.Level > 0) ? p1.Level.ToString() : string.Empty);
+			m_headIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterShowInfo(p1.SkinId).EyesImage);
+			ActorSignCareerCtrl.SetInfo(p1.CharId, m_careerDummy);
 			m_rarityState.SetToUIStateExtra(UIUtility.GetRarityStateName(configDataCharacterInfo.Rarity));
-			SetStar(_1.Star);
-			m_damageText.SetTextSafely(_1.Damage);
-			m_hurtText.SetTextSafely(_1.DefendDamage);
-			m_healText.SetTextSafely(_1.Heal);
-			bool flag = _1.KillNum > 0;
-			m_killValueText.SetTextSafely(_1.KillNum);
+			SetStar(p1.Star);
+			m_damageText.SetTextSafely(p1.Damage);
+			m_hurtText.SetTextSafely(p1.DefendDamage);
+			m_healText.SetTextSafely(p1.Heal);
+			bool flag = p1.KillNum > 0;
+			m_killValueText.SetTextSafely(p1.KillNum);
 			m_killState.SetToUIStateExtra(flag ? "Count" : "None");
-			SetProgressBar(m_damageProgress, _1.Damage, _1);
-			SetProgressBar(m_healProgress, _1.Heal, _1);
-			SetProgressBar(m_hurtProgress, _1.DefendDamage, _1);
+			SetProgressBar(m_damageProgress, p1.Damage, p2);
+			SetProgressBar(m_healProgress, p1.Heal, p4);
+			SetProgressBar(m_hurtProgress, p1.DefendDamage, p3);
 		}
 	}
 
-	private void SetStar(int _1)
+	private void SetStar(int p1)
 	{
 		int childCount = m_starGroup.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
-			m_starGroup.GetChild(i).SetActiveSafely(i < _1);
+			m_starGroup.GetChild(i).SetActiveSafely(i < p1);
 		}
 	}
 
-	private static void SetProgressBar(Image _1, int _1, int _1)
+	private static void SetProgressBar(Image p1, int p2, int p3)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			if (_1 <= 0)
+			if (p3 <= 0)
 			{
-				_1.fillAmount = 0f;
+				p1.fillAmount = 0f;
 			}
 			else
 			{
-				_1.fillAmount = Mathf.Clamp01((float)_1 / (float)_1);
+				p1.fillAmount = Mathf.Clamp01((float)p2 / (float)p3);
 			}
 		}
 	}

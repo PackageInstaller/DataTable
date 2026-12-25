@@ -23,11 +23,11 @@ public class UnrealSeaShenMoSceneController : MonoBehaviour
 
 		public GameObjectPoolIns Pool { get; private set; }
 
-		public DelayReleaseItem(float _1, GameObject _1, GameObjectPoolIns _1)
+		public DelayReleaseItem(float p1, GameObject p2, GameObjectPoolIns p3)
 		{
-			Time = _1;
-			ReleaseItem = _1;
-			Pool = _1;
+			Time = p1;
+			ReleaseItem = p2;
+			Pool = p3;
 		}
 
 		public void Clear()
@@ -85,9 +85,9 @@ public class UnrealSeaShenMoSceneController : MonoBehaviour
 
 	private AnimationClipContainer m_clipContainer;
 
-	public void SetSceneLayer(UnitySceneLayer _1, string _1, string _1)
+	public void SetSceneLayer(UnitySceneLayer p1, string p2, string p3)
 	{
-		m_sceneLayer = _1;
+		m_sceneLayer = p1;
 		foreach (GameObject unitySceneRootObj in m_sceneLayer.UnitySceneRootObjs)
 		{
 			if (unitySceneRootObj.GetComponent<ScreenSpaceDissolveManager>() != null)
@@ -125,35 +125,35 @@ public class UnrealSeaShenMoSceneController : MonoBehaviour
 		{
 			foreach (GameObject child2 in m_titleRoot.GetChildren())
 			{
-				child2.SetActiveSafely(_1: false);
+				child2.SetActiveSafely(p2: false);
 				m_titleRootDic.Add(child2.transform.name, child2);
 			}
 		}
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(_1), m_actorRoot.transform);
-		m_actorAppearFxPool.Setup(gameObject, m_actorRoot);
-		gameObject.SetActiveSafely(_1: false);
-		if (gameObject.FindChild("Efx").GetComponent<ParticleSystem>() != null)
+		GameObject p4 = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(p2), m_actorRoot.transform);
+		m_actorAppearFxPool.Setup(p4, m_actorRoot);
+		p4.SetActiveSafely(p2: false);
+		if (p4.FindChild("Efx").GetComponent<ParticleSystem>() != null)
 		{
 			m_actorAppearFxTime = 1.7f;
 		}
-		GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(_1), m_actorRoot.transform);
-		m_actorDisappearFxPool.Setup(gameObject2, m_actorRoot);
-		gameObject2.SetActiveSafely(_1: false);
-		if (gameObject2.FindChild("Efx").GetComponent<ParticleSystem>() != null)
+		GameObject p5 = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(p3), m_actorRoot.transform);
+		m_actorDisappearFxPool.Setup(p5, m_actorRoot);
+		p5.SetActiveSafely(p2: false);
+		if (p5.FindChild("Efx").GetComponent<ParticleSystem>() != null)
 		{
 			m_actorDisappearFxTime = 1.5f;
 		}
 		m_clipContainer = AssetUtility.GetAsset<AnimationClipContainer>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/LinkagePrefab/AybssOfSoul_ABS/YiYiClip.asset");
 	}
 
-	public void SwitchScene(int _1, int _1, Action _1)
+	public void SwitchScene(int p1, int p2, Action p3)
 	{
-		m_unrealSeaId = _1;
+		m_unrealSeaId = p2;
 		StopAllCoroutines();
-		ConfigDataUnrealSeaShenMoUIComplement extraInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaShenMoUIComplement(_1);
+		ConfigDataUnrealSeaShenMoUIComplement extraInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaShenMoUIComplement(p2);
 		if (extraInfo == null)
 		{
-			_1?.Invoke();
+			p3?.Invoke();
 			return;
 		}
 		float num = 0f;
@@ -205,96 +205,96 @@ public class UnrealSeaShenMoSceneController : MonoBehaviour
 		{
 			num = num2;
 		}
-		bool flag = _1 != 0;
+		bool flag = p1 != 0;
 		foreach (int key2 in m_titleAppearFxObjDic.Keys)
 		{
 			if (m_titleAppearFxObjDic.ContainsKey(key2) && m_titleAppearFxObjDic.get_Item(key2) != null && m_titleAppearFxObjDic.get_Item(key2).activeSelf)
 			{
-				m_titleAppearFxObjDic.get_Item(key2).SetActiveSafely(_1: false);
+				m_titleAppearFxObjDic.get_Item(key2).SetActiveSafely(p2: false);
 			}
 		}
-		ConfigDataUnrealSeaShenMoUIComplement configDataUnrealSeaShenMoUIComplement = ConfigDataLoader.Instance.GetConfigDataUnrealSeaShenMoUIComplement(_1);
+		ConfigDataUnrealSeaShenMoUIComplement configDataUnrealSeaShenMoUIComplement = ConfigDataLoader.Instance.GetConfigDataUnrealSeaShenMoUIComplement(p1);
 		if (configDataUnrealSeaShenMoUIComplement != null)
 		{
-			ShowTitleFx(_1, configDataUnrealSeaShenMoUIComplement.CharpterDescDisappearFxPath, configDataUnrealSeaShenMoUIComplement.CharpterDescName, m_titleDisappearFxObjDic);
+			ShowTitleFx(p1, configDataUnrealSeaShenMoUIComplement.CharpterDescDisappearFxPath, configDataUnrealSeaShenMoUIComplement.CharpterDescName, m_titleDisappearFxObjDic);
 		}
 		if (flag)
 		{
 			StartCoroutine(ExtActionAfterTime(m_chapterDisappearFxTime, () =>
 			{
-				ShowTitleFx(_1, extraInfo.CharpterDescAppearFxPath, extraInfo.CharpterDescName, m_titleAppearFxObjDic);
+				ShowTitleFx(p2, extraInfo.CharpterDescAppearFxPath, extraInfo.CharpterDescName, m_titleAppearFxObjDic);
 			}));
 		}
 		else
 		{
-			ShowTitleFx(_1, extraInfo.CharpterDescAppearFxPath, extraInfo.CharpterDescName, m_titleAppearFxObjDic);
+			ShowTitleFx(p2, extraInfo.CharpterDescAppearFxPath, extraInfo.CharpterDescName, m_titleAppearFxObjDic);
 		}
-		StartCoroutine(ExtActionAfterTime(num, _1));
+		StartCoroutine(ExtActionAfterTime(num, p3));
 	}
 
-	private void ShowTitleFx(int _1, string _1, string _1, Dictionary<int, GameObject> _1)
+	private void ShowTitleFx(int p1, string p2, string p3, Dictionary<int, GameObject> p4)
 	{
-		if (m_titleRootDic.ContainsKey(_1))
+		if (m_titleRootDic.ContainsKey(p3))
 		{
-			m_titleRootDic.get_Item(_1).SetActiveSafely(_1: true);
-			GameObject gameObject = CreateTitleFxObj(_1, _1, _1, _1);
-			PlayFx(gameObject);
+			m_titleRootDic.get_Item(p3).SetActiveSafely(p2: true);
+			GameObject p5 = CreateTitleFxObj(p1, p2, p3, p4);
+			PlayFx(p5);
 		}
 	}
 
-	private GameObject CreateTitleFxObj(int _1, string _1, string _1, Dictionary<int, GameObject> _1)
+	private GameObject CreateTitleFxObj(int p1, string p2, string p3, Dictionary<int, GameObject> p4)
 	{
-		if (_1.ContainsKey(_1) && _1.get_Item(_1) != null)
+		if (p4.ContainsKey(p1) && p4.get_Item(p1) != null)
 		{
-			_1.get_Item(_1).SetActiveSafely(_1: true);
-			return _1.get_Item(_1);
+			p4.get_Item(p1).SetActiveSafely(p2: true);
+			return p4.get_Item(p1);
 		}
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(_1), m_titleRootDic.get_Item(_1).transform);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(p2), m_titleRootDic.get_Item(p3).transform);
 		gameObject.transform.localPosition = Vector3.zero;
-		_1.set_Item(_1, gameObject);
-		gameObject.SetActiveSafely(_1: true);
+		p4.set_Item(p1, gameObject);
+		gameObject.SetActiveSafely(p2: true);
 		return gameObject;
 	}
 
-	private IEnumerator ExtActionAfterTime(float _1, Action _1)
+	private IEnumerator ExtActionAfterTime(float p1, Action p2)
 	{
 		float time = 0f;
-		if (_1 > float.Epsilon)
+		if (p1 > float.Epsilon)
 		{
-			while (time < _1)
+			while (time < p1)
 			{
 				time += Time.deltaTime;
 				yield return null;
 			}
-			_1?.Invoke();
+			p2?.Invoke();
 		}
 		else
 		{
-			_1?.Invoke();
+			p2?.Invoke();
 		}
 	}
 
-	private IEnumerator SetFxAlpha(bool _1, float _1, Action<float> _1)
+	private IEnumerator SetFxAlpha(bool p1, float p2, Action<float> p3)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
 			yield break;
 		}
 		float time = 0f;
-		if (_1 > float.Epsilon)
+		if (p2 > float.Epsilon)
 		{
-			while (time < _1)
+			while (time < p2)
 			{
 				time += Time.deltaTime;
-				float time2 = Mathf.Clamp01(time / _1);
+				float time2 = Mathf.Clamp01(time / p2);
 				time2 = m_parabolaCurve.Evaluate(time2);
-				_1(_1 ? time2 : (1f - time2));
+				p3(p1 ? time2 : (1f - time2));
 				yield return null;
 			}
 		}
 		else
 		{
-			_1(_1 ? 1f : 0f);
+			p3(p1 ? 1f : 0f);
 		}
 	}
 
@@ -341,7 +341,7 @@ public class UnrealSeaShenMoSceneController : MonoBehaviour
 		List<UnrealSeaShenMoSceneActorController> list2 = new List<UnrealSeaShenMoSceneActorController>();
 		foreach (UnrealSeaShenMoSceneActorController actor in m_actorObjList)
 		{
-			if (configDataUnrealSeaShenMoUIComplement.ActorList.Find((ShenMoActorInfo shenMoActorInfo) => shenMoActorInfo.ActorId == actor.ActorId && shenMoActorInfo.Animation == actor.Animation && shenMoActorInfo.PosName == actor.PosName) == null)
+			if (configDataUnrealSeaShenMoUIComplement.ActorList.Find((ShenMoActorInfo p1) => p1.ActorId == actor.ActorId && p1.Animation == actor.Animation && p1.PosName == actor.PosName) == null)
 			{
 				list.Add(actor);
 			}
@@ -361,32 +361,32 @@ public class UnrealSeaShenMoSceneController : MonoBehaviour
 		return m_actorAppearFxTime + m_actorDisappearFxTime;
 	}
 
-	private void HideActors(List<UnrealSeaShenMoSceneActorController> _1)
+	private void HideActors(List<UnrealSeaShenMoSceneActorController> p1)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return;
 		}
-		foreach (UnrealSeaShenMoSceneActorController item in _1)
+		foreach (UnrealSeaShenMoSceneActorController item in p1)
 		{
-			bool _2 = false;
-			GameObject gameObject = m_actorDisappearFxPool.Allocate(out _2);
+			bool p2 = false;
+			GameObject gameObject = m_actorDisappearFxPool.Allocate(out p2);
 			gameObject.SetParent(m_actorRootDic.get_Item(item.PosName));
-			float num = PlayFx(gameObject);
+			float p3 = PlayFx(gameObject);
 			HideActor(item);
-			m_delayReleaseItems.Add(new DelayReleaseItem(num, gameObject, m_actorDisappearFxPool));
+			m_delayReleaseItems.Add(new DelayReleaseItem(p3, gameObject, m_actorDisappearFxPool));
 		}
 	}
 
-	private void HideActor(UnrealSeaShenMoSceneActorController _1)
+	private void HideActor(UnrealSeaShenMoSceneActorController p1)
 	{
-		BattleSceneActorChangeMaterial[] componentsInChildren = _1.Actor.GetComponentsInChildren<BattleSceneActorChangeMaterial>();
-		StartCoroutine(SetFxAlpha(_1: false, 1f, _1.SetFxAlphaValue));
+		BattleSceneActorChangeMaterial[] componentsInChildren = p1.Actor.GetComponentsInChildren<BattleSceneActorChangeMaterial>();
+		StartCoroutine(SetFxAlpha(p1: false, 1f, p1.SetFxAlphaValue));
 		BattleSceneActorChangeMaterial[] array = componentsInChildren;
 		foreach (BattleSceneActorChangeMaterial obj in array)
 		{
-			UnrealSeaShenMoSceneActorController actor1 = _1;
-			obj.SetTransparentAlpha(0f, _1: true, 1f, () =>
+			UnrealSeaShenMoSceneActorController actor1 = p1;
+			obj.SetTransparentAlpha(0f, p2: true, 1f, () =>
 			{
 				actor1.Reset();
 				SceneActorUtility.DespawnTransform(actor1.Actor.transform);
@@ -400,34 +400,34 @@ public class UnrealSeaShenMoSceneController : MonoBehaviour
 		{
 			if (m_actorRootDic.ContainsKey(actorInfo.PosName) && m_actorObjList.Find((UnrealSeaShenMoSceneActorController unrealSeaShenMoSceneActorController) => unrealSeaShenMoSceneActorController.ActorId == actorInfo.ActorId && unrealSeaShenMoSceneActorController.Animation == actorInfo.Animation && unrealSeaShenMoSceneActorController.PosName == actorInfo.PosName) == null)
 			{
-				bool  = false;
-				GameObject gameObject = m_actorAppearFxPool.Allocate(out );
+				bool p = false;
+				GameObject gameObject = m_actorAppearFxPool.Allocate(out p);
 				gameObject.SetParent(m_actorRootDic.get_Item(actorInfo.PosName));
-				float num = PlayFx(gameObject);
-				ShenMoActorInfo shenMoActorInfo = actorInfo;
-				CreateActor(shenMoActorInfo);
-				m_delayReleaseItems.Add(new DelayReleaseItem(num, gameObject, m_actorAppearFxPool));
+				float p2 = PlayFx(gameObject);
+				ShenMoActorInfo p3 = actorInfo;
+				CreateActor(p3);
+				m_delayReleaseItems.Add(new DelayReleaseItem(p2, gameObject, m_actorAppearFxPool));
 			}
 		}
 	}
 
-	private void CreateActor(ShenMoActorInfo _1)
+	private void CreateActor(ShenMoActorInfo p1)
 	{
-		NormalSceneActor normalSceneActor = CreateActor(_1.ActorId, m_actorRootDic.get_Item(_1.PosName).transform);
-		UnrealSeaShenMoSceneActorController unrealSeaShenMoSceneActorController = new UnrealSeaShenMoSceneActorController(_1, normalSceneActor);
+		NormalSceneActor normalSceneActor = CreateActor(p1.ActorId, m_actorRootDic.get_Item(p1.PosName).transform);
+		UnrealSeaShenMoSceneActorController unrealSeaShenMoSceneActorController = new UnrealSeaShenMoSceneActorController(p1, normalSceneActor);
 		m_actorObjList.Add(unrealSeaShenMoSceneActorController);
 		normalSceneActor.GetComponent<Animator>();
-		unrealSeaShenMoSceneActorController.Play(GetAnimationClip(_1));
-		StartCoroutine(SetFxAlpha(_1: true, 1f, unrealSeaShenMoSceneActorController.SetFxAlphaValue));
+		unrealSeaShenMoSceneActorController.Play(GetAnimationClip(p1));
+		StartCoroutine(SetFxAlpha(p1: true, 1f, unrealSeaShenMoSceneActorController.SetFxAlphaValue));
 		BattleSceneActorChangeMaterial[] componentsInChildren = normalSceneActor.GetComponentsInChildren<BattleSceneActorChangeMaterial>();
 		foreach (BattleSceneActorChangeMaterial obj in componentsInChildren)
 		{
-			obj.SetTransparentAlpha(0f, true);
-			obj.SetTransparentAlpha(1f, _1: true, 1f);
+			obj.SetTransparentAlpha(0f, p2: true);
+			obj.SetTransparentAlpha(1f, p2: true, 1f);
 		}
 	}
 
-	private AnimationClip GetAnimationClip(ShenMoActorInfo _1)
+	private AnimationClip GetAnimationClip(ShenMoActorInfo p1)
 	{
 		if (m_clipContainer == null)
 		{
@@ -435,7 +435,7 @@ public class UnrealSeaShenMoSceneController : MonoBehaviour
 		}
 		foreach (AnimationClipContainerParam motion in m_clipContainer.m_motions)
 		{
-			if (motion.Param1 == _1.ActorId.ToString() && motion.Param2 == _1.Animation)
+			if (motion.Param1 == p1.ActorId.ToString() && motion.Param2 == p1.Animation)
 			{
 				return motion.m_clip;
 			}
@@ -453,21 +453,21 @@ public class UnrealSeaShenMoSceneController : MonoBehaviour
 		m_actorObjList.Clear();
 	}
 
-	private NormalSceneActor CreateActor(int _1, Transform _1)
+	private NormalSceneActor CreateActor(int p1, Transform p2)
 	{
-		int ownerCharId = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(_1).OwnerCharId;
-		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(ownerCharId, _1, _1, _1: false);
+		int ownerCharId = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(p1).OwnerCharId;
+		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(ownerCharId, p1, p2, p4: false);
 		transform.name = transform.name.Replace("(Clone)", "");
 		NormalSceneActor normalSceneActor = transform.gameObject.AddComponent<NormalSceneActor>();
-		normalSceneActor.Initialize(ownerCharId, GameStaticVar.playerContext.GetWeaponGrade(ownerCharId), _1);
+		normalSceneActor.Initialize(ownerCharId, GameStaticVar.playerContext.GetWeaponGrade(ownerCharId), p1);
 		normalSceneActor.transform.localPosition = Vector3.zero;
 		return normalSceneActor;
 	}
 
-	private float PlayFx(GameObject _1)
+	private float PlayFx(GameObject p1)
 	{
-		_1.transform.localPosition = Vector3.zero;
-		ParticleSystem component = _1.FindChild("Efx").GetComponent<ParticleSystem>();
+		p1.transform.localPosition = Vector3.zero;
+		ParticleSystem component = p1.FindChild("Efx").GetComponent<ParticleSystem>();
 		if (component != null)
 		{
 			component.Play(withChildren: true);

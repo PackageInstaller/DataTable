@@ -4,28 +4,28 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufAddTempSkill : ActorBufTriggerable
 {
-	public ActorBufAddTempSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAddTempSkill(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		m_owner._0024fHC(_0024VJ(), _0024wJ(), _0024WJ(), _0024XJ());
+		m_owner._0024bIC(_0024VJ(), _0024wJ(), _0024WJ(), _0024XJ());
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
-		_0024tkC();
+		base._0024glC(p1);
+		_0024QlC();
 	}
 
-	public override void _0024LkC()
+	public override void _0024jlC()
 	{
-		base._0024LkC();
+		base._0024jlC();
 		if (_0024xJ())
 		{
-			m_owner._0024GHC(_0024WJ());
+			m_owner._0024CIC(_0024WJ());
 		}
 	}
 

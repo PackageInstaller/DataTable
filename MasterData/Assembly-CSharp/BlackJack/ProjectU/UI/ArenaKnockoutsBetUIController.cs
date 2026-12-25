@@ -52,10 +52,10 @@ public class ArenaKnockoutsBetUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		Init();
-		m_inputField.onEndEdit.AddListener((string s) =>
+		m_inputField.onEndEdit.AddListener((string p1) =>
 		{
 			int result = 1;
-			if (int.TryParse(s, out result))
+			if (int.TryParse(p1, out result))
 			{
 				int num = Mathf.Min(ArenaKnockoutsHelper.GetMaxBetTicketCountOneDay() - ArenaKnockoutsHelper.GetUsedTicketCountToday(), ArenaKnockoutsHelper.GetPlayerTotalTicketCount());
 				if (result <= 0)
@@ -72,10 +72,10 @@ public class ArenaKnockoutsBetUIController : UIControllerBase
 		});
 	}
 
-	public void SetInfoOnOpen(int _1, string _1)
+	public void SetInfoOnOpen(int p1, string p2)
 	{
-		m_matchUpId = _1;
-		m_userId = _1;
+		m_matchUpId = p1;
+		m_userId = p2;
 	}
 
 	public void RefreshUI()
@@ -87,10 +87,10 @@ public class ArenaKnockoutsBetUIController : UIControllerBase
 		m_inputField.text = m_currentBetCount.ToString();
 	}
 
-	private void SetTicketInfo(int _1, int _1, int _1)
+	private void SetTicketInfo(int p1, int p2, int p3)
 	{
-		m_totalTicketNumText.text = _1.ToString();
-		m_todayTicketNumText.text = $"<color=#D8953FFF>{_1.ToString()}/</color>{_1.ToString()}";
+		m_totalTicketNumText.text = p1.ToString();
+		m_todayTicketNumText.text = $"<color=#D8953FFF>{p2.ToString()}/</color>{p3.ToString()}";
 	}
 
 	private void Init()

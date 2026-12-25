@@ -44,23 +44,23 @@ public class SeasonDataAchievementProgressUIController : UIControllerBase
 		m_unlockBtn.AddClickListener(OnUnlockBtnClick);
 	}
 
-	public void UpdateInfo(ConfigDataPeakArenaAchieveInfo _1)
+	public void UpdateInfo(ConfigDataPeakArenaAchieveInfo p1)
 	{
-		m_missionId = _1.RelatedMissionId;
+		m_missionId = p1.RelatedMissionId;
 		int num = 0;
 		int num2 = 0;
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(m_missionId);
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(m_missionId);
-		bool flag = GameStaticVar.gamePlayer._0024RxD(m_missionId);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024oyD(m_missionId);
+		bool flag = GameStaticVar.gamePlayer._0024TyD(m_missionId);
 		if (flag)
 		{
-			num = (num2 = configDataMissionInfo._0024tjb(0));
+			num = (num2 = configDataMissionInfo._0024zJb(0));
 			Debug.Log($"mission {m_missionId} is completed!");
 		}
 		else if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			num = iLBGamePlayerProcessingMissionBase._0024THe();
-			num2 = iLBGamePlayerProcessingMissionBase._0024uHe();
+			num = iLBGamePlayerProcessingMissionBase._0024Ije();
+			num2 = iLBGamePlayerProcessingMissionBase._0024jje();
 		}
 		else
 		{
@@ -69,8 +69,8 @@ public class SeasonDataAchievementProgressUIController : UIControllerBase
 		}
 		m_progressText.SetTextSafely(string.Format(m_progresssFormatStr, num, num2));
 		m_progressImg.fillAmount = ((num2 == 0) ? 0f : ((float)num / (float)num2));
-		m_achieveDesc.SetTextSafely(_1.Descript);
-		ConfigDataPeakArenaAchieveTagInfo configDataPeakArenaAchieveTagInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaAchieveTagInfo(_1.TagId);
+		m_achieveDesc.SetTextSafely(p1.Descript);
+		ConfigDataPeakArenaAchieveTagInfo configDataPeakArenaAchieveTagInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaAchieveTagInfo(p1.TagId);
 		m_tagText.SetTextSafely(configDataPeakArenaAchieveTagInfo.TagContent);
 		m_tagText.SetOutlinesColor(configDataPeakArenaAchieveTagInfo.OutlineColor);
 		if (!string.IsNullOrEmpty(configDataPeakArenaAchieveTagInfo.TagImage))

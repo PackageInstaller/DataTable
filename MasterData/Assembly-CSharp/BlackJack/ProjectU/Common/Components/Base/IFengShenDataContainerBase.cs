@@ -4,89 +4,89 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IFengShenDataContainerBase
 {
-	void _0024gye();
+	void _0024vze();
 
-	void _0024Gye(int _1, int _1, int _1);
+	void _0024Vze(int p1, int p2, int p3);
 
-	void _0024hye();
+	void _0024wze();
 
-	FengShenRoundInfo _0024Hye();
+	FengShenRoundInfo _0024Wze();
 
-	int _0024iye();
+	int _0024xze();
 
-	void _0024Iye(int _1);
+	void _0024Xze(int p1);
 
-	void _0024jye(int _1);
+	void _0024yze(int p1);
 
-	void _0024Jye(int _1);
+	void _0024Yze(int p1);
 
-	void _0024kye();
+	void _0024zze();
 
-	int _0024Kye();
+	int _0024Zze();
 
-	void _0024lye(out int _1, out int _1);
+	void _0024aZe(out int p1, out int p2);
 
-	void _0024Lye(int _1, int _1);
+	void _0024AZe(int p1, int p2);
 
-	void _0024mye(bool _1);
+	void _0024bZe(bool p1);
 
-	bool _0024Mye(int _1);
+	bool _0024BZe(int p1);
 
-	FengShenActorInfo _0024nye(int _1);
+	FengShenActorInfo _0024cZe(int p1);
 
-	IEnumerable<int> _0024Nye();
+	IEnumerable<int> _0024CZe();
 
-	void _0024oye(FengShenActorInfo _1);
+	void _0024dZe(FengShenActorInfo p1);
 
-	void _0024Oye(int _1);
+	void _0024DZe(int p1);
 
-	void _0024pye(int _1, int _1, bool _1);
+	void _0024eZe(int p1, int p2, bool p3);
 
-	void _0024Pye(int _1, int _1, bool _1);
+	void _0024EZe(int p1, int p2, bool p3);
 
-	IEnumerable<int> _0024qye();
+	IEnumerable<int> _0024fZe();
 
-	void _0024Qye(List<int> _1);
+	void _0024FZe(List<int> p1);
 
-	void _0024rye(int _1, int _1);
+	void _0024gZe(int p1, int p2);
 
-	IEnumerable<int> _0024Rye();
+	IEnumerable<int> _0024GZe();
 
-	bool _0024sye(int _1);
+	bool _0024hZe(int p1);
 
-	void _0024Sye(int _1);
+	void _0024HZe(int p1);
 
-	void _0024tye(int _1);
+	void _0024iZe(int p1);
 
-	void _0024Tye(FengShenDailyExtraAddGoldEffectInfo _1);
+	void _0024IZe(FengShenDailyExtraAddGoldEffectInfo p1);
 
-	void _0024uye();
+	void _0024jZe();
 
-	FengShenTrainingInfo _0024Uye();
+	FengShenTrainingInfo _0024JZe();
 
-	void _0024vye(FengShenTrainingInfo _1);
+	void _0024kZe(FengShenTrainingInfo p1);
 
-	void _0024Vye(int _1, int _1);
+	void _0024KZe(int p1, int p2);
 
-	void _0024wye(FengShenTrainingInstructionInfo _1);
+	void _0024lZe(FengShenTrainingInstructionInfo p1);
 
-	void _0024Wye(FengShenTrainingInstructionInfo _1);
+	void _0024LZe(FengShenTrainingInstructionInfo p1);
 
-	int _0024xye(int _1);
+	int _0024mZe(int p1);
 
-	void _0024Xye(int _1, int _1);
+	void _0024MZe(int p1, int p2);
 
-	void _0024yye(FengShenMapEventInfo _1);
+	void _0024nZe(FengShenMapEventInfo p1);
 
-	void _0024Yye(int _1, int _1, bool _1);
+	void _0024NZe(int p1, int p2, bool p3);
 
-	void _0024zye(IEnumerable<FengShenMapEventInfo> _1);
+	void _0024oZe(IEnumerable<FengShenMapEventInfo> p1);
 
-	void _0024Zye();
+	void _0024OZe();
 
-	void _0024aYe(int _1, int _1);
+	void _0024pZe(int p1, int p2);
 
-	void _0024AYe();
+	void _0024PZe();
 
-	IEnumerable<FengShenBattleScheduleInfo> _0024bYe();
+	IEnumerable<FengShenBattleScheduleInfo> _0024qZe();
 }

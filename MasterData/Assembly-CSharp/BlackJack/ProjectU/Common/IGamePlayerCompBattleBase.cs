@@ -6,47 +6,49 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IGamePlayerCompBattleBase : IGamePlayerComp, IGamePlayerBattleBase
 {
-	void _0024WJd(int _1);
+	void _0024YKd(int p1);
 
-	void _0024xJd(int _1);
+	void _0024zKd(int p1);
 
-	void _0024XJd(int _1, bool _1);
+	void _0024ZKd(int p1, bool p2);
 
-	void _0024zJd(int _1);
+	void _0024bld(int p1);
 
-	void _0024ZJd(int _1);
+	void _0024Bld(int p1);
 
-	bool _0024Akd();
+	bool _0024cld(BattleType p1, out int p2, params int[] p3);
 
-	void _0024Bkd(bool _1);
+	bool _0024Cld();
 
-	bool _0024ckd();
+	void _0024Dld(bool p1);
 
-	void _0024pJd();
+	bool _0024eld();
 
-	List<int> _0024yJd(int _1);
+	void _0024rKd();
 
-	List<int> _0024bkd(int _1);
+	List<int> _0024ald(int p1);
 
-	void _0024Ckd(BattleType _1, BattleRecord _1, BattleStatisticsInfo _1, BattleResultExtraInfo _1 = null);
+	List<int> _0024dld(int p1);
 
-	FriendAidRewardInfo _0024Dkd();
+	void _0024Eld(BattleType p1, BattleRecord p2, BattleStatisticsInfo p3, BattleResultExtraInfo p4 = null);
 
-	FriendAidBattleInfo _0024nJd();
+	FriendAidRewardInfo _0024Fld();
 
-	void _0024NJd();
+	FriendAidBattleInfo _0024pKd();
 
-	void _0024oJd();
+	void _0024PKd();
 
-	void _0024Ikd(ICustomizedProviderForBattle _1);
+	void _0024qKd();
 
-	ICustomizedProviderForBattle _0024jkd(BattleType _1);
+	void _0024Kld(ICustomizedProviderForBattle p1);
 
-	void _0024Jkd(ISouShenProviderForBattle _1);
+	ICustomizedProviderForBattle _0024lld(BattleType p1);
 
-	void _0024Kkd(ICustomizedFaBaoProviderForBattle _1);
+	void _0024Lld(ISouShenProviderForBattle p1);
 
-	List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024Hkd(BattleRecord _1);
+	void _0024Mld(ICustomizedFaBaoProviderForBattle p1);
 
-	void _0024ikd(BattleResultStatInfo _1, int _1);
+	List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024Jld(BattleRecord p1);
+
+	void _0024kld(BattleResultStatInfo p1, int p2);
 }

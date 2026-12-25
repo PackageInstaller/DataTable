@@ -6,9 +6,9 @@ namespace BlackJack.ProjectU.UI;
 
 public class XiYouShopUtil
 {
-	public static ENSouShenCardGroupCardType GetCardShowType(int _1)
+	public static ENSouShenCardGroupCardType GetCardShowType(int p1)
 	{
-		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
+		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
 		ENSouShenCardGroupCardType result = ENSouShenCardGroupCardType.Character;
 		switch (configDataSouShenCardInfo.CardType)
 		{
@@ -25,14 +25,14 @@ public class XiYouShopUtil
 		return result;
 	}
 
-	public static int GetCardCost(int _1, SouShenCardGroupInfo _1, int _1 = int.MaxValue)
+	public static int GetCardCost(int p1, SouShenCardGroupInfo p2, int p3 = int.MaxValue)
 	{
-		return Mathf.Clamp(ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1).CardType switch
+		return Mathf.Clamp(ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1).CardType switch
 		{
-			SouShenCardType.SouShenCardType_Character => SouShenCardGroupEditUtil.GetCardCost(_1, ENSouShenCardGroupCardType.Character, _1), 
-			SouShenCardType.SouShenCardType_Monster => SouShenCardGroupEditUtil.GetCardCost(_1, ENSouShenCardGroupCardType.Monster, _1), 
-			SouShenCardType.SouShenCardType_Spell => SouShenCardGroupEditUtil.GetCardCost(_1, ENSouShenCardGroupCardType.Spell, _1), 
+			SouShenCardType.SouShenCardType_Character => SouShenCardGroupEditUtil.GetCardCost(p1, ENSouShenCardGroupCardType.Character, p2), 
+			SouShenCardType.SouShenCardType_Monster => SouShenCardGroupEditUtil.GetCardCost(p1, ENSouShenCardGroupCardType.Monster, p2), 
+			SouShenCardType.SouShenCardType_Spell => SouShenCardGroupEditUtil.GetCardCost(p1, ENSouShenCardGroupCardType.Spell, p2), 
 			_ => 0, 
-		}, 0, _1);
+		}, 0, p3);
 	}
 }

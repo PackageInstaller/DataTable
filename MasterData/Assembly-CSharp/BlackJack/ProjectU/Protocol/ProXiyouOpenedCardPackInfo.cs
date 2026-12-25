@@ -88,14 +88,14 @@ public sealed class ProXiyouOpenedCardPackInfo : IMessage<ProXiyouOpenedCardPack
 	}
 
 	[DebuggerNonUserCode]
-	public ProXiyouOpenedCardPackInfo(ProXiyouOpenedCardPackInfo _1)
+	public ProXiyouOpenedCardPackInfo(ProXiyouOpenedCardPackInfo p1)
 		: this()
 	{
-		PackId_ = _1.PackId_;
-		SelectCount_ = _1.SelectCount_;
-		PackCards_ = _1.PackCards_.Clone();
-		IsLucky_ = _1.IsLucky_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PackId_ = p1.PackId_;
+		SelectCount_ = p1.SelectCount_;
+		PackCards_ = p1.PackCards_.Clone();
+		IsLucky_ = p1.IsLucky_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProXiyouOpenedCardPackInfo : IMessage<ProXiyouOpenedCardPack
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProXiyouOpenedCardPackInfo);
+		return Equals(p1 as ProXiyouOpenedCardPackInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProXiyouOpenedCardPackInfo _1)
+	public bool Equals(ProXiyouOpenedCardPackInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PackId != _1.PackId)
+		if (PackId != p1.PackId)
 		{
 			return false;
 		}
-		if (SelectCount != _1.SelectCount)
+		if (SelectCount != p1.SelectCount)
 		{
 			return false;
 		}
-		if (!PackCards_.Equals(_1.PackCards_))
+		if (!PackCards_.Equals(p1.PackCards_))
 		{
 			return false;
 		}
-		if (IsLucky != _1.IsLucky)
+		if (IsLucky != p1.IsLucky)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProXiyouOpenedCardPackInfo : IMessage<ProXiyouOpenedCardPack
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PackId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PackId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PackId);
 		}
 		if (SelectCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SelectCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SelectCount);
 		}
-		PackCards_.WriteTo(_1, _repeated_PackCards_codec);
+		PackCards_.WriteTo(p1, _repeated_PackCards_codec);
 		if (IsLucky)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsLucky);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsLucky);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,50 +220,50 @@ public sealed class ProXiyouOpenedCardPackInfo : IMessage<ProXiyouOpenedCardPack
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProXiyouOpenedCardPackInfo _1)
+	public void MergeFrom(ProXiyouOpenedCardPackInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PackId != 0)
+			if (p1.PackId != 0)
 			{
-				PackId = _1.PackId;
+				PackId = p1.PackId;
 			}
-			if (_1.SelectCount != 0)
+			if (p1.SelectCount != 0)
 			{
-				SelectCount = _1.SelectCount;
+				SelectCount = p1.SelectCount;
 			}
-			PackCards_.Add(_1.PackCards_);
-			if (_1.IsLucky)
+			PackCards_.Add(p1.PackCards_);
+			if (p1.IsLucky)
 			{
-				IsLucky = _1.IsLucky;
+				IsLucky = p1.IsLucky;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PackId = _1.ReadInt32();
+				PackId = p1.ReadInt32();
 				break;
 			case 16u:
-				SelectCount = _1.ReadInt32();
+				SelectCount = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				PackCards_.AddEntriesFrom(_1, _repeated_PackCards_codec);
+				PackCards_.AddEntriesFrom(p1, _repeated_PackCards_codec);
 				break;
 			case 32u:
-				IsLucky = _1.ReadBool();
+				IsLucky = p1.ReadBool();
 				break;
 			}
 		}

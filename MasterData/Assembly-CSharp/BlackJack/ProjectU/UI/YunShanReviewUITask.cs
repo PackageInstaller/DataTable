@@ -8,7 +8,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class YunShanReviewUITask(string _1) : UITask(typeof(YunShanReviewUITask).Name)
+public class YunShanReviewUITask(string p1) : UITask(typeof(YunShanReviewUITask).Name)
 {
 	private static string ParamKey_AreaId = "AreaId";
 
@@ -47,16 +47,16 @@ public class YunShanReviewUITask(string _1) : UITask(typeof(YunShanReviewUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static YunShanReviewUITask StartUITask(UIIntent _1, int _1 = 0)
+	public static YunShanReviewUITask StartUITask(UIIntent p1, int p2 = 0)
 	{
-		List<int> curActivityAreaList = YunShanBigMapUIUtil.GetCurActivityAreaList(_1: true);
+		List<int> curActivityAreaList = YunShanBigMapUIUtil.GetCurActivityAreaList(p1: true);
 		if (!YunShanBigMapUIUtil.HasAreaAnyEventPass(YunShanBigMapUIUtil.GetCurActivityEntryId(), curActivityAreaList.get_Item(0)))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(YunShanReviewUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_AreaId, _1);
-		YunShanReviewUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as YunShanReviewUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(YunShanReviewUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_AreaId, p2);
+		YunShanReviewUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as YunShanReviewUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start YunShanReviewUITask failed.");
@@ -64,22 +64,22 @@ public class YunShanReviewUITask(string _1) : UITask(typeof(YunShanReviewUITask)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -120,7 +120,7 @@ public class YunShanReviewUITask(string _1) : UITask(typeof(YunShanReviewUITask)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_areaList = YunShanBigMapUIUtil.GetCurActivityAreaList(_1: true);
+			m_areaList = YunShanBigMapUIUtil.GetCurActivityAreaList(p1: true);
 			if (!m_areaList.Contains(m_curAreaId))
 			{
 				m_curAreaId = m_areaList.get_Item(0);
@@ -130,7 +130,7 @@ public class YunShanReviewUITask(string _1) : UITask(typeof(YunShanReviewUITask)
 		m_levelList.Clear();
 		foreach (ConfigDataYunShanEventInfo value in ConfigDataLoader.Instance.GetAllConfigDataYunShanEventInfo().Values)
 		{
-			if (value.Area == m_curAreaId && value.IsMaster && GameStaticVar.gamePlayer._0024DFD(entryId, value.ID))
+			if (value.Area == m_curAreaId && value.IsMaster && GameStaticVar.gamePlayer._0024FGD(entryId, value.ID))
 			{
 				m_levelList.Add(value.ID);
 			}
@@ -144,14 +144,14 @@ public class YunShanReviewUITask(string _1) : UITask(typeof(YunShanReviewUITask)
 		m_mainCtrl.UpdatePanel(m_curAreaId, m_curAreaIndex, m_levelList);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("YunShanReviewUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -160,25 +160,25 @@ public class YunShanReviewUITask(string _1) : UITask(typeof(YunShanReviewUITask)
 		});
 	}
 
-	private void OnAreaButtonClick(int _1)
+	private void OnAreaButtonClick(int p1)
 	{
 		Debug.Log("YunShanReviewUITask.OnAreaButtonClick");
-		if (m_curAreaId != _1 && YunShanBigMapUIUtil.HasAreaAnyEventPass(GetEntryId(), _1))
+		if (m_curAreaId != p1 && YunShanBigMapUIUtil.HasAreaAnyEventPass(GetEntryId(), p1))
 		{
-			m_curAreaId = _1;
+			m_curAreaId = p1;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnReviewButtonClick(int _1)
+	private void OnReviewButtonClick(int p1)
 	{
 		Debug.Log("YunShanReviewUITask.OnReviewButtonClick");
-		ConfigDataYunShanEventInfo configDataYunShanEventInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEventInfo(_1);
+		ConfigDataYunShanEventInfo configDataYunShanEventInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEventInfo(p1);
 		ConfigDataYunShanAreaInfo configDataYunShanAreaInfo = ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(configDataYunShanEventInfo.Area);
 		if (configDataYunShanEventInfo.TriggerType == YunShanEventTriggerType.YunShanEventTriggerType_Battle)
 		{
 			Singleton<HappeningManager>.Instance.StartHappening(BattleType.BattleType_YunShanReview, configDataYunShanEventInfo.Param, ConfigDataLoader.Instance.GetConfigDataDialogueInfo(configDataYunShanEventInfo.DialogBeforeId));
-			GameStaticVar.gamePlayer._0024JJd(BattleType.BattleType_YunShanReview, configDataYunShanAreaInfo.EntryId, _1, configDataYunShanEventInfo.Param);
+			GameStaticVar.gamePlayer._0024LKd(BattleType.BattleType_YunShanReview, configDataYunShanAreaInfo.EntryId, p1, configDataYunShanEventInfo.Param);
 		}
 		else if (configDataYunShanEventInfo.TriggerType == YunShanEventTriggerType.YunShanEventTriggerType_Dialogue)
 		{
@@ -190,9 +190,9 @@ public class YunShanReviewUITask(string _1) : UITask(typeof(YunShanReviewUITask)
 		}
 	}
 
-	private void OnPvButtonClick(int _1)
+	private void OnPvButtonClick(int p1)
 	{
-		ConfigDataYunShanAreaInfo configDataYunShanAreaInfo = ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(_1);
+		ConfigDataYunShanAreaInfo configDataYunShanAreaInfo = ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(p1);
 		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(configDataYunShanAreaInfo.CutInVideoID);
 		ConfigDataCutInVideo configDataCutInVideo2 = ConfigDataLoader.Instance.GetConfigDataCutInVideo(configDataYunShanAreaInfo.OutVideoID);
 		if (configDataCutInVideo != null || configDataCutInVideo2 != null)
@@ -201,9 +201,9 @@ public class YunShanReviewUITask(string _1) : UITask(typeof(YunShanReviewUITask)
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_curAreaId = uIIntentCustom.GetStructParam<int>(ParamKey_AreaId);
 		}

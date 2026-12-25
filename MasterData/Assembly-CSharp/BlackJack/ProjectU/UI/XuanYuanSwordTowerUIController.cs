@@ -130,8 +130,8 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 			{
 				return null;
 			}
-			GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/LinkagePrefab/XuanYuanSword_ABS/Wangzuo.prefab"), m_wangzuo.transform);
-			m_wangzuoCtrl = GameObjectUtility.AddControllerToGameObject<XuanYuanSwordTowerWangzuoUIController>(gameObject);
+			GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/LinkagePrefab/XuanYuanSword_ABS/Wangzuo.prefab"), m_wangzuo.transform);
+			m_wangzuoCtrl = GameObjectUtility.AddControllerToGameObject<XuanYuanSwordTowerWangzuoUIController>(p);
 			m_wangzuoCtrl.SetButtonClickListener("m_clickBtn", OnWaypointClickEvent);
 			return m_wangzuoCtrl;
 		}
@@ -168,11 +168,11 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		m_difficultContentRect.GetChild(0).gameObject.AddComponent<XuanYuanSelectDifficultyItemUIController>();
 	}
 
-	public void UpdateWaypointInfo(int _1)
+	public void UpdateWaypointInfo(int p1)
 	{
-		m_towerId = _1;
+		m_towerId = p1;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IClimbTowerGame climbTowerGame = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
+		IClimbTowerGame climbTowerGame = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024GpD(p1) : null);
 		if (climbTowerGame == null)
 		{
 			return;
@@ -191,10 +191,10 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		else
 		{
 			IEnumerable<ClimbTowerWayPointInitInfo> nextFloorWayPointInitInfos = climbTowerGame.GetNextFloorWayPointInitInfos();
-			int _2 = 0;
+			int p2 = 0;
 			foreach (ClimbTowerWayPointInitInfo item in nextFloorWayPointInitInfos)
 			{
-				bool flag = projectUPlayerContext.GamePlayer._0024ioD(_1, item.WayPointId, out _2);
+				bool flag = projectUPlayerContext.GamePlayer._0024kpD(p1, item.WayPointId, out p2);
 				ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(item.InitEventId);
 				if (flag || !configDataClimbTowerEventInfo.IsHideWayPoint)
 				{
@@ -205,10 +205,10 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		climbTowerWayPointInitInfo = ((m_tmpWaypointIds.Count > 0) ? m_tmpWaypointIds.get_Item(0) : null);
 		if (XuanYuanSwordTowerEvents.IsInLastWaypoint(m_towerId) && null != wangzuoCtrl)
 		{
-			int _3 = 0;
+			int p3 = 0;
 			foreach (ClimbTowerWayPointInitInfo tmpWaypointId in m_tmpWaypointIds)
 			{
-				if (projectUPlayerContext.GamePlayer._0024ioD(_1, tmpWaypointId.WayPointId, out _3))
+				if (projectUPlayerContext.GamePlayer._0024kpD(p1, tmpWaypointId.WayPointId, out p3))
 				{
 					climbTowerWayPointInitInfo = tmpWaypointId;
 					break;
@@ -234,12 +234,12 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 			3 => "Hard", 
 			2 => "Normal", 
 			_ => "Easy", 
-		}, false, false);
+		}, p2: false, p3: false);
 		m_reviveBtn.SetActiveSafely(XuanYuanSwordTowerEvents.CanReviveChar(m_towerId));
 		m_diffcultText.text = climbTowerGame.GetDifficulty().ToString();
 	}
 
-	public CommonUIStateEffectProcess PlayEnterWayPointDisappearState(int _1)
+	public CommonUIStateEffectProcess PlayEnterWayPointDisappearState(int p1)
 	{
 		if (XuanYuanSwordTowerEvents.IsInLastWaypoint(m_towerId))
 		{
@@ -249,7 +249,7 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		XuanYuanSwordTowerStepUIController xuanYuanSwordTowerStepUIController2 = null;
 		for (int i = 0; i < m_waypointCtrls.Count; i++)
 		{
-			if (m_waypointCtrls.get_Item(i).gameObject.activeInHierarchy && m_waypointCtrls.get_Item(i).m_waypointInfo.WayPointId != _1)
+			if (m_waypointCtrls.get_Item(i).gameObject.activeInHierarchy && m_waypointCtrls.get_Item(i).m_waypointInfo.WayPointId != p1)
 			{
 				if (null == xuanYuanSwordTowerStepUIController)
 				{
@@ -273,15 +273,15 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		return result;
 	}
 
-	public void UpdateAreaStep(int _1, int _1, int _1)
+	public void UpdateAreaStep(int p1, int p2, int p3)
 	{
-		m_stepText.text = $"{_1}/{_1}";
-		m_areaText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanTowerArea), UIUtility.GetChineseNumbers(_1));
+		m_stepText.text = $"{p2}/{p3}";
+		m_areaText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanTowerArea), UIUtility.GetChineseNumbers(p1));
 	}
 
-	public void UpdateBgStoneColor(int _1, int _1)
+	public void UpdateBgStoneColor(int p1, int p2)
 	{
-		float bgScrollNormalPos = XuanYuanSwordTowerEvents.GetBgScrollNormalPos(_1, _1);
+		float bgScrollNormalPos = XuanYuanSwordTowerEvents.GetBgScrollNormalPos(p1, p2);
 		m_stoneColorCtrl.SetToUIStateExtra((bgScrollNormalPos > 0.85f) ? "Dark" : "Normal");
 		for (int i = 0; i < m_waypointCtrls.Count; i++)
 		{
@@ -289,21 +289,21 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		}
 	}
 
-	public void ShowAreaUIState(int _1)
+	public void ShowAreaUIState(int p1)
 	{
 		Transform transform = ((null != m_floorCtrl) ? m_floorCtrl.transform.Find("Text") : null);
 		Text text = ((null != transform) ? transform.GetComponent<Text>() : null);
 		if (null != text)
 		{
-			text.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanEnterAreaTip), UIUtility.GetChineseNumbers(_1));
+			text.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanEnterAreaTip), UIUtility.GetChineseNumbers(p1));
 		}
 		m_floorCtrl.SetToUIStateExtra("ShowWithoutItem");
 	}
 
-	public void ShowEnterTowerResource(int _1)
+	public void ShowEnterTowerResource(int p1)
 	{
 		m_floorCtrl.SetToUIStateExtra("Show");
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024GpD(p1) : null);
 		if (climbTowerGame == null)
 		{
 			return;
@@ -312,19 +312,19 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		Text text = ((null != transform) ? transform.GetComponent<Text>() : null);
 		if (null != text)
 		{
-			text.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordDifficulty), UIUtility.GetChineseNumbers(climbTowerGame.GetDifficulty()));
+			text.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanSwordDifficulty), UIUtility.GetChineseNumbers(climbTowerGame.GetDifficulty()));
 		}
 		Transform transform2 = m_floorCtrl.transform.Find("ItemGroup/Item1/Text");
 		Transform transform3 = m_floorCtrl.transform.Find("ItemGroup/Item2");
 		if (null != transform2)
 		{
-			CurrencyType currencyType = CurrencyType.CurrencyType_ClimbTowerCoin2;
-			int gameCurrencyCount = climbTowerGame.GetGameCurrencyCount(currencyType);
+			CurrencyType p2 = CurrencyType.CurrencyType_ClimbTowerCoin2;
+			int gameCurrencyCount = climbTowerGame.GetGameCurrencyCount(p2);
 			transform2.parent.SetActiveSafely(gameCurrencyCount > 0);
 			if (gameCurrencyCount > 0)
 			{
-				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)currencyType);
-				transform2.GetComponent<Text>().text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey) + "+" + gameCurrencyCount;
+				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)p2);
+				transform2.GetComponent<Text>().text = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey) + "+" + gameCurrencyCount;
 			}
 		}
 		if (!(null != transform3))
@@ -340,7 +340,7 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 			Transform transform5 = transform3.Find("ImageIcon");
 			if (null != transform4 && configDataClimbTowerTreasureCardInfo != null)
 			{
-				transform4.GetComponent<Text>().text = ConfigDataUtils._0024MGb(configDataClimbTowerTreasureCardInfo.NameStrKey);
+				transform4.GetComponent<Text>().text = ConfigDataUtils._0024Shb(configDataClimbTowerTreasureCardInfo.NameStrKey);
 			}
 			if (null != transform5 && configDataClimbTowerTreasureCardInfo != null)
 			{
@@ -349,13 +349,13 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateCurrency(bool _1 = false)
+	public void UpdateCurrency(bool p1 = false)
 	{
 		m_energyCtrl.UpdatePlayerResource();
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(m_towerId) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024GpD(m_towerId) : null);
 		if (climbTowerGame != null)
 		{
-			if (_1)
+			if (p1)
 			{
 				m_currencyReduceCtrl.SetToUIStateExtra("MinusOne");
 			}
@@ -371,29 +371,29 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		{
 			if (null != wangzuoCtrl && wangzuoCtrl.m_waypointInfo != null && !XuanYuanSwordTowerEvents.IsEventType(wangzuoCtrl.m_waypointInfo.InitEventId, ClimbTowerEventType.ClimbTowerEventType_Dialog))
 			{
-				result = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(wangzuoCtrl.m_stateCtrl, "Entry", false, true));
+				result = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(wangzuoCtrl.m_stateCtrl, "Entry", p3: false, p4: true));
 			}
 		}
 		else
 		{
-			result = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_advanceCtrl, "Before", false, true));
+			result = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_advanceCtrl, "Before", p3: false, p4: true));
 		}
 		return result;
 	}
 
-	public void PlayEnterWayPointAfterState(bool _1)
+	public void PlayEnterWayPointAfterState(bool p1)
 	{
 		string text = ((m_advanceCtrl.GetCurrentUIState() != null) ? m_advanceCtrl.GetCurrentUIState().StateName : string.Empty);
 		if (XuanYuanSwordTowerEvents.IsInLastWaypoint(m_towerId))
 		{
 			if (text == "Before")
 			{
-				m_advanceCtrl.SetToUIStateExtra("After", true, false);
+				m_advanceCtrl.SetToUIStateExtra("After", p2: true, p3: false);
 			}
 			if (null != wangzuoCtrl)
 			{
-				wangzuoCtrl.SetActiveSafely(_1: true);
-				wangzuoCtrl.m_stateCtrl.SetToUIStateExtra("Show", false, false);
+				wangzuoCtrl.SetActiveSafely(p2: true);
+				wangzuoCtrl.m_stateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
 			}
 		}
 		else
@@ -402,9 +402,9 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 			{
 				wangzuoCtrl.Hide();
 			}
-			if ((text == "Before") | _1)
+			if ((text == "Before") | p1)
 			{
-				m_advanceCtrl.SetToUIStateExtra("After", _1: false, _1);
+				m_advanceCtrl.SetToUIStateExtra("After", p2: false, p1);
 			}
 		}
 	}
@@ -414,21 +414,21 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		if (XuanYuanSwordTowerEvents.IsInLastWaypoint(m_towerId) && null != wangzuoCtrl)
 		{
 			wangzuoCtrl.Hide();
-			m_advanceCtrl.SetToUIStateExtra("Before", true, false);
+			m_advanceCtrl.SetToUIStateExtra("Before", p2: true, p3: false);
 		}
 	}
 
-	public void GetCenterWaypointInfo(out Vector3 _1, out Vector2 _1)
+	public void GetCenterWaypointInfo(out Vector3 p1, out Vector2 p2)
 	{
-		_1 = new Vector2(575f, 0f);
-		_1 = m_waypointCtrls.get_Item(0).transform.position;
+		p2 = new Vector2(575f, 0f);
+		p1 = m_waypointCtrls.get_Item(0).transform.position;
 	}
 
-	private void OnWaypointClickEvent(UIControllerBase _1)
+	private void OnWaypointClickEvent(UIControllerBase p1)
 	{
 		ClimbTowerWayPointInitInfo climbTowerWayPointInitInfo = null;
-		XuanYuanSwordTowerStepUIController xuanYuanSwordTowerStepUIController = _1 as XuanYuanSwordTowerStepUIController;
-		XuanYuanSwordTowerWangzuoUIController xuanYuanSwordTowerWangzuoUIController = _1 as XuanYuanSwordTowerWangzuoUIController;
+		XuanYuanSwordTowerStepUIController xuanYuanSwordTowerStepUIController = p1 as XuanYuanSwordTowerStepUIController;
+		XuanYuanSwordTowerWangzuoUIController xuanYuanSwordTowerWangzuoUIController = p1 as XuanYuanSwordTowerWangzuoUIController;
 		if (null != xuanYuanSwordTowerStepUIController)
 		{
 			climbTowerWayPointInitInfo = xuanYuanSwordTowerStepUIController.m_waypointInfo;
@@ -439,10 +439,10 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		}
 		if (eventOnWaypointClick != null)
 		{
-			bool flag = ((null == xuanYuanSwordTowerStepUIController) ? _1.transform.position : _1.transform.parent.parent.worldToLocalMatrix.MultiplyPoint3x4(_1.transform.position)).x >= 20f;
-			float num = Mathf.Min(b: _1.GetComponent<RectTransform>().localScale.x, a: _1.transform.parent.GetComponent<RectTransform>().localScale.x);
+			bool flag = ((null == xuanYuanSwordTowerStepUIController) ? p1.transform.position : p1.transform.parent.parent.worldToLocalMatrix.MultiplyPoint3x4(p1.transform.position)).x >= 20f;
+			float num = Mathf.Min(b: p1.GetComponent<RectTransform>().localScale.x, a: p1.transform.parent.GetComponent<RectTransform>().localScale.x);
 			Vector2 arg = (flag ? new Vector2(0f - (220f * num + 355f), 0f) : new Vector2(220f * num + 355f, 0f));
-			eventOnWaypointClick(climbTowerWayPointInitInfo, _1.transform.position, arg);
+			eventOnWaypointClick(climbTowerWayPointInitInfo, p1.transform.position, arg);
 		}
 		if (null == xuanYuanSwordTowerStepUIController)
 		{
@@ -450,13 +450,13 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		}
 		for (int i = 0; i < m_waypointCtrls.Count; i++)
 		{
-			if (m_waypointCtrls.get_Item(i) != _1 && m_waypointCtrls.get_Item(i).gameObject.activeInHierarchy)
+			if (m_waypointCtrls.get_Item(i) != p1 && m_waypointCtrls.get_Item(i).gameObject.activeInHierarchy)
 			{
-				m_waypointCtrls.get_Item(i).SetSelectState(_1: false);
+				m_waypointCtrls.get_Item(i).SetSelectState(p1: false);
 			}
-			else if (m_waypointCtrls.get_Item(i) == _1 && m_waypointCtrls.get_Item(i).gameObject.activeInHierarchy)
+			else if (m_waypointCtrls.get_Item(i) == p1 && m_waypointCtrls.get_Item(i).gameObject.activeInHierarchy)
 			{
-				m_waypointCtrls.get_Item(i).SetSelectState(_1: true);
+				m_waypointCtrls.get_Item(i).SetSelectState(p1: true);
 			}
 		}
 	}
@@ -471,9 +471,9 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		CommonItemIconUIController.ShowDefaultItemClickDesc(ItemType.ItemType_Currency, 14, m_currency14BtnTip.gameObject);
 	}
 
-	private void OnDifficultyBtnClick(UIControllerBase _1)
+	private void OnDifficultyBtnClick(UIControllerBase p1)
 	{
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(m_towerId) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024GpD(m_towerId) : null);
 		if (climbTowerGame == null)
 		{
 			return;
@@ -490,12 +490,12 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		{
 			for (int i = num; i < m_difficultContentRect.childCount; i++)
 			{
-				m_difficultContentRect.GetChild(i).SetActiveSafely(_1: false);
+				m_difficultContentRect.GetChild(i).SetActiveSafely(p2: false);
 			}
 		}
 		for (int j = 0; j < m_difficultContentRect.childCount && j < num; j++)
 		{
-			m_difficultContentRect.GetChild(j).SetActiveSafely(_1: true);
+			m_difficultContentRect.GetChild(j).SetActiveSafely(p2: true);
 		}
 		Transform child = m_difficultContentRect.GetChild(0);
 		int num2 = num - m_difficultContentRect.childCount;
@@ -509,7 +509,7 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		}
 	}
 
-	private void OnDifficultyCloseBtnClick(UIControllerBase _1)
+	private void OnDifficultyCloseBtnClick(UIControllerBase p1)
 	{
 		m_diffcultBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra("Close");
 	}

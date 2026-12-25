@@ -31,19 +31,19 @@ public class CommonRankingSubToggleUIController : UIControllerBase
 		m_toggle.onValueChanged.AddListener(OnToggleSelect);
 	}
 
-	public void UpdateItem(RankingListType _1, int _1 = 0)
+	public void UpdateItem(RankingListType p1, int p2 = 0)
 	{
-		m_type = _1;
-		m_param = _1;
-		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
-		string text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024MGb(configDataRankingListInfo.NameStrKey) : string.Empty);
+		m_type = p1;
+		m_param = p2;
+		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)p1);
+		string text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024Shb(configDataRankingListInfo.NameStrKey) : string.Empty);
 		m_toggleNameText.text = text;
 		m_toggleSelectedNameText.text = text;
 	}
 
-	private void OnToggleSelect(bool _1)
+	private void OnToggleSelect(bool p1)
 	{
-		if (_1 && EventOnToggleClick != null)
+		if (p1 && EventOnToggleClick != null)
 		{
 			EventOnToggleClick(m_type, m_param);
 		}

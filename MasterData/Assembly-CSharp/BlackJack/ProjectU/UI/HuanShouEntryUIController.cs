@@ -31,9 +31,9 @@ public class HuanShouEntryUIController : UIControllerBase
 	[AutoBind("./Root/ExplainButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_explainButton;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_ctrlState, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_ctrlState, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdatePanel()
@@ -48,12 +48,12 @@ public class HuanShouEntryUIController : UIControllerBase
 		UpdateBtnState(m_crystalButton, flag);
 	}
 
-	public void UpdateBtnState(Button _1, bool _1)
+	public void UpdateBtnState(Button p1, bool p2)
 	{
-		CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
+		CommonUIStateController component = p1.GetComponent<CommonUIStateController>();
 		if (component != null)
 		{
-			component.SetToUIStateExtra(_1 ? "Normal" : "Lock");
+			component.SetToUIStateExtra(p2 ? "Normal" : "Lock");
 		}
 	}
 

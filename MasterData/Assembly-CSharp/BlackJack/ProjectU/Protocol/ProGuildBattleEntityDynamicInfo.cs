@@ -163,18 +163,18 @@ public sealed class ProGuildBattleEntityDynamicInfo : IMessage<ProGuildBattleEnt
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleEntityDynamicInfo(ProGuildBattleEntityDynamicInfo _1)
+	public ProGuildBattleEntityDynamicInfo(ProGuildBattleEntityDynamicInfo p1)
 		: this()
 	{
-		SeasonInfo_ = ((_1.SeasonInfo_ != null) ? _1.SeasonInfo_.Clone() : null);
-		ScoreInfo_ = ((_1.ScoreInfo_ != null) ? _1.ScoreInfo_.Clone() : null);
-		GroupInfo_ = ((_1.GroupInfo_ != null) ? _1.GroupInfo_.Clone() : null);
-		FormationInfo_ = ((_1.FormationInfo_ != null) ? _1.FormationInfo_.Clone() : null);
-		AttackInfo_ = ((_1.AttackInfo_ != null) ? _1.AttackInfo_.Clone() : null);
-		PveGlobalInfo_ = ((_1.PveGlobalInfo_ != null) ? _1.PveGlobalInfo_.Clone() : null);
-		PveUserInfo_ = ((_1.PveUserInfo_ != null) ? _1.PveUserInfo_.Clone() : null);
-		AttackInstructionInfo_ = ((_1.AttackInstructionInfo_ != null) ? _1.AttackInstructionInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SeasonInfo_ = ((p1.SeasonInfo_ != null) ? p1.SeasonInfo_.Clone() : null);
+		ScoreInfo_ = ((p1.ScoreInfo_ != null) ? p1.ScoreInfo_.Clone() : null);
+		GroupInfo_ = ((p1.GroupInfo_ != null) ? p1.GroupInfo_.Clone() : null);
+		FormationInfo_ = ((p1.FormationInfo_ != null) ? p1.FormationInfo_.Clone() : null);
+		AttackInfo_ = ((p1.AttackInfo_ != null) ? p1.AttackInfo_.Clone() : null);
+		PveGlobalInfo_ = ((p1.PveGlobalInfo_ != null) ? p1.PveGlobalInfo_.Clone() : null);
+		PveUserInfo_ = ((p1.PveUserInfo_ != null) ? p1.PveUserInfo_.Clone() : null);
+		AttackInstructionInfo_ = ((p1.AttackInstructionInfo_ != null) ? p1.AttackInstructionInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ProGuildBattleEntityDynamicInfo : IMessage<ProGuildBattleEnt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleEntityDynamicInfo);
+		return Equals(p1 as ProGuildBattleEntityDynamicInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleEntityDynamicInfo _1)
+	public bool Equals(ProGuildBattleEntityDynamicInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(SeasonInfo, _1.SeasonInfo))
+		if (!object.Equals(SeasonInfo, p1.SeasonInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ScoreInfo, _1.ScoreInfo))
+		if (!object.Equals(ScoreInfo, p1.ScoreInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(GroupInfo, _1.GroupInfo))
+		if (!object.Equals(GroupInfo, p1.GroupInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(FormationInfo, _1.FormationInfo))
+		if (!object.Equals(FormationInfo, p1.FormationInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(AttackInfo, _1.AttackInfo))
+		if (!object.Equals(AttackInfo, p1.AttackInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(PveGlobalInfo, _1.PveGlobalInfo))
+		if (!object.Equals(PveGlobalInfo, p1.PveGlobalInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(PveUserInfo, _1.PveUserInfo))
+		if (!object.Equals(PveUserInfo, p1.PveUserInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(AttackInstructionInfo, _1.AttackInstructionInfo))
+		if (!object.Equals(AttackInstructionInfo, p1.AttackInstructionInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ProGuildBattleEntityDynamicInfo : IMessage<ProGuildBattleEnt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SeasonInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(SeasonInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(SeasonInfo);
 		}
 		if (ScoreInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(ScoreInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(ScoreInfo);
 		}
 		if (GroupInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(GroupInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(GroupInfo);
 		}
 		if (FormationInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(FormationInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(FormationInfo);
 		}
 		if (AttackInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(AttackInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(AttackInfo);
 		}
 		if (PveGlobalInfo_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(PveGlobalInfo);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(PveGlobalInfo);
 		}
 		if (PveUserInfo_ != null)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteMessage(PveUserInfo);
+			p1.WriteRawTag(58);
+			p1.WriteMessage(PveUserInfo);
 		}
 		if (AttackInstructionInfo_ != null)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteMessage(AttackInstructionInfo);
+			p1.WriteRawTag(66);
+			p1.WriteMessage(AttackInstructionInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,145 +377,145 @@ public sealed class ProGuildBattleEntityDynamicInfo : IMessage<ProGuildBattleEnt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleEntityDynamicInfo _1)
+	public void MergeFrom(ProGuildBattleEntityDynamicInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.SeasonInfo_ != null)
+		if (p1.SeasonInfo_ != null)
 		{
 			if (SeasonInfo_ == null)
 			{
 				SeasonInfo_ = new ProGuildBattleEntitySeasonInfo();
 			}
-			SeasonInfo.MergeFrom(_1.SeasonInfo);
+			SeasonInfo.MergeFrom(p1.SeasonInfo);
 		}
-		if (_1.ScoreInfo_ != null)
+		if (p1.ScoreInfo_ != null)
 		{
 			if (ScoreInfo_ == null)
 			{
 				ScoreInfo_ = new ProGuildBattleEntityScoreInfo();
 			}
-			ScoreInfo.MergeFrom(_1.ScoreInfo);
+			ScoreInfo.MergeFrom(p1.ScoreInfo);
 		}
-		if (_1.GroupInfo_ != null)
+		if (p1.GroupInfo_ != null)
 		{
 			if (GroupInfo_ == null)
 			{
 				GroupInfo_ = new ProGuildBattleEntityGroupInfo();
 			}
-			GroupInfo.MergeFrom(_1.GroupInfo);
+			GroupInfo.MergeFrom(p1.GroupInfo);
 		}
-		if (_1.FormationInfo_ != null)
+		if (p1.FormationInfo_ != null)
 		{
 			if (FormationInfo_ == null)
 			{
 				FormationInfo_ = new ProGuildBattleEntityDefFormationInfo();
 			}
-			FormationInfo.MergeFrom(_1.FormationInfo);
+			FormationInfo.MergeFrom(p1.FormationInfo);
 		}
-		if (_1.AttackInfo_ != null)
+		if (p1.AttackInfo_ != null)
 		{
 			if (AttackInfo_ == null)
 			{
 				AttackInfo_ = new ProGuildBattleEntityAttackInfo();
 			}
-			AttackInfo.MergeFrom(_1.AttackInfo);
+			AttackInfo.MergeFrom(p1.AttackInfo);
 		}
-		if (_1.PveGlobalInfo_ != null)
+		if (p1.PveGlobalInfo_ != null)
 		{
 			if (PveGlobalInfo_ == null)
 			{
 				PveGlobalInfo_ = new ProGuildBattlePveGlobalInfo();
 			}
-			PveGlobalInfo.MergeFrom(_1.PveGlobalInfo);
+			PveGlobalInfo.MergeFrom(p1.PveGlobalInfo);
 		}
-		if (_1.PveUserInfo_ != null)
+		if (p1.PveUserInfo_ != null)
 		{
 			if (PveUserInfo_ == null)
 			{
 				PveUserInfo_ = new ProGuildBattlePveUserInfo();
 			}
-			PveUserInfo.MergeFrom(_1.PveUserInfo);
+			PveUserInfo.MergeFrom(p1.PveUserInfo);
 		}
-		if (_1.AttackInstructionInfo_ != null)
+		if (p1.AttackInstructionInfo_ != null)
 		{
 			if (AttackInstructionInfo_ == null)
 			{
 				AttackInstructionInfo_ = new ProGuildBattleEntityAttackInstructionInfo();
 			}
-			AttackInstructionInfo.MergeFrom(_1.AttackInstructionInfo);
+			AttackInstructionInfo.MergeFrom(p1.AttackInstructionInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (SeasonInfo_ == null)
 				{
 					SeasonInfo_ = new ProGuildBattleEntitySeasonInfo();
 				}
-				_1.ReadMessage(SeasonInfo_);
+				p1.ReadMessage(SeasonInfo_);
 				break;
 			case 18u:
 				if (ScoreInfo_ == null)
 				{
 					ScoreInfo_ = new ProGuildBattleEntityScoreInfo();
 				}
-				_1.ReadMessage(ScoreInfo_);
+				p1.ReadMessage(ScoreInfo_);
 				break;
 			case 26u:
 				if (GroupInfo_ == null)
 				{
 					GroupInfo_ = new ProGuildBattleEntityGroupInfo();
 				}
-				_1.ReadMessage(GroupInfo_);
+				p1.ReadMessage(GroupInfo_);
 				break;
 			case 34u:
 				if (FormationInfo_ == null)
 				{
 					FormationInfo_ = new ProGuildBattleEntityDefFormationInfo();
 				}
-				_1.ReadMessage(FormationInfo_);
+				p1.ReadMessage(FormationInfo_);
 				break;
 			case 42u:
 				if (AttackInfo_ == null)
 				{
 					AttackInfo_ = new ProGuildBattleEntityAttackInfo();
 				}
-				_1.ReadMessage(AttackInfo_);
+				p1.ReadMessage(AttackInfo_);
 				break;
 			case 50u:
 				if (PveGlobalInfo_ == null)
 				{
 					PveGlobalInfo_ = new ProGuildBattlePveGlobalInfo();
 				}
-				_1.ReadMessage(PveGlobalInfo_);
+				p1.ReadMessage(PveGlobalInfo_);
 				break;
 			case 58u:
 				if (PveUserInfo_ == null)
 				{
 					PveUserInfo_ = new ProGuildBattlePveUserInfo();
 				}
-				_1.ReadMessage(PveUserInfo_);
+				p1.ReadMessage(PveUserInfo_);
 				break;
 			case 66u:
 				if (AttackInstructionInfo_ == null)
 				{
 					AttackInstructionInfo_ = new ProGuildBattleEntityAttackInstructionInfo();
 				}
-				_1.ReadMessage(AttackInstructionInfo_);
+				p1.ReadMessage(AttackInstructionInfo_);
 				break;
 			}
 		}

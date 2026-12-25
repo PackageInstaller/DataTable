@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class HeroSelectUITask(string _1) : UITask(typeof(HeroSelectUITask).Name)
+public sealed class HeroSelectUITask(string p1) : UITask(typeof(HeroSelectUITask).Name)
 {
 	public List<int> CharIds = new List<int>();
 
@@ -44,23 +44,23 @@ public sealed class HeroSelectUITask(string _1) : UITask(typeof(HeroSelectUITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HeroSelectUITask StartUITask(UIIntent _1, List<int> _1, Action<List<int>> _1)
+	public static HeroSelectUITask StartUITask(UIIntent p1, List<int> p2, Action<List<int>> p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HeroSelectUITask).Name);
-		uIIntentReturnable.SetParam("Chars", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is HeroSelectUITask heroSelectUITask))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(HeroSelectUITask).Name);
+		uIIntentReturnable.SetParam("Chars", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is HeroSelectUITask heroSelectUITask))
 		{
 			Debug.LogError("start HeroSelectUITask error! ");
 			return null;
 		}
-		heroSelectUITask.OnReturn = _1;
+		heroSelectUITask.OnReturn = p3;
 		return heroSelectUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitDataFromIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -73,10 +73,10 @@ public sealed class HeroSelectUITask(string _1) : UITask(typeof(HeroSelectUITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitDataFromIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -102,9 +102,9 @@ public sealed class HeroSelectUITask(string _1) : UITask(typeof(HeroSelectUITask
 
 	private void CollectNameImage()
 	{
-		foreach (IStaticActor item in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024QmD())
+		foreach (IStaticActor item in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024SnD())
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item._0024MIC());
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item._0024IJC());
 			if (configDataCharacterInfo != null)
 			{
 				m_assets.Add(configDataCharacterInfo.GetCharacterHeadIconPath(configDataCharacterInfo.CharacterShowId));
@@ -143,7 +143,7 @@ public sealed class HeroSelectUITask(string _1) : UITask(typeof(HeroSelectUITask
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: true));
 		}
 		m_mainCtrl.Show(CharIds);
 	}
@@ -172,18 +172,18 @@ public sealed class HeroSelectUITask(string _1) : UITask(typeof(HeroSelectUITask
 		ReturnPrevUITask();
 	}
 
-	private void HeroSelectUIController_OnClsoe(UIControllerBase _1)
+	private void HeroSelectUIController_OnClsoe(UIControllerBase p1)
 	{
 		Stop();
 		ReturnPrevUITask();
 	}
 
-	private void InitDataFromIntent(UIIntentCustom _1)
+	private void InitDataFromIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			CharIds.Clear();
-			CharIds.AddRange(_1.GetClassParam<List<int>>("Chars"));
+			CharIds.AddRange(p1.GetClassParam<List<int>>("Chars"));
 		}
 	}
 }

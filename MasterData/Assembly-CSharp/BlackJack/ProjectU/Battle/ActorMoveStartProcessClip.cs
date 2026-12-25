@@ -22,7 +22,7 @@ public class ActorMoveStartProcessClip : ProcessClip
 			End();
 			return;
 		}
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024oub("MoveStart");
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024VUb("MoveStart");
 		if (dramaSequenceAnimationWrap == null)
 		{
 			End();
@@ -39,15 +39,15 @@ public class ActorMoveStartProcessClip : ProcessClip
 		{
 			DramaPlayEfx dramaPlayEfx = list.get_Item(i);
 			dramaPlayEfx.isScenePerformance = true;
-			DramaAttachType  = DramaAttachType.Self;
-			dramaPlayEfx.TryGet("attachType", ref );
-			if ( == DramaAttachType.Self)
+			DramaAttachType p = DramaAttachType.Self;
+			dramaPlayEfx.TryGet("attachType", ref p);
+			if (p == DramaAttachType.Self)
 			{
 				dramaPlayEfx.AddActorId(actorId);
 			}
 			else
 			{
-				dramaPlayEfx.Set("mute", _1: true);
+				dramaPlayEfx.Set("mute", p2: true);
 			}
 			dramaPlayEfx.ParseData();
 		}
@@ -55,9 +55,9 @@ public class ActorMoveStartProcessClip : ProcessClip
 		for (int j = 0; j < list2.Count; j++)
 		{
 			DramaPlayPhantom dramaPlayPhantom = list2.get_Item(j);
-			GameObject _2 = null;
-			dramaPlayPhantom.TryGet("root", ref _2);
-			if (_2 == null)
+			GameObject p2 = null;
+			dramaPlayPhantom.TryGet("root", ref p2);
+			if (p2 == null)
 			{
 				PhantomSpawner componentInChildren = sceneActor.transform.GetComponentInChildren<PhantomSpawner>();
 				if (componentInChildren != null)

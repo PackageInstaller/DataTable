@@ -105,43 +105,43 @@ public class SouShenPvpSelectCardGroupDetailPanelUIController : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<SouShenPvPCardGroupEditLeftItemUIController>(m_cardItemObj);
 		m_cardPool.Setup(m_cardItemObj, m_selectCardScroll.content.gameObject);
 		m_leftEmptyPool.Setup(m_emptyItemObj, m_selectCardScroll.content.gameObject);
-		m_emptyItemObj.SetActiveSafely(_1: true);
-		m_cardItemObj.SetActiveSafely(_1: true);
-		m_prefabRoot.SetActiveSafely(_1: false);
+		m_emptyItemObj.SetActiveSafely(p2: true);
+		m_cardItemObj.SetActiveSafely(p2: true);
+		m_prefabRoot.SetActiveSafely(p2: false);
 		SetButtonClickListener("m_previewPanelCloseButton", OnPreviewPanelCloseButtonClick);
 		m_previewPanelCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardGroupCostPreviewController>(m_previewPanelRoot);
 		m_previewPanelCtrl.Init(m_cardBarParent.transform, m_costBarParent.transform);
 	}
 
-	public void ShowOrHidePanel(bool _1, bool _1)
+	public void ShowOrHidePanel(bool p1, bool p2)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1, false);
+		m_stateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3: false);
 	}
 
-	public void UpdatePanel(SouShenPVPCardGroupSelectType _1, int _1, bool _1)
+	public void UpdatePanel(SouShenPVPCardGroupSelectType p1, int p2, bool p3)
 	{
-		m_groupType = _1;
-		m_param = _1;
-		UpdateGroupData(_1, _1);
+		m_groupType = p1;
+		m_param = p2;
+		UpdateGroupData(p1, p2);
 		UpdateGroupInfo();
 		m_previewPanelCtrl.UpdateView(m_cardDic, m_cardCostDic);
-		ShowOrHidePreviewPanel(false, true);
-		m_editButton.SetActiveSafely(_1 == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup && !_1);
-		m_preCardGroupTip.SetActiveSafely(_1 != SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup);
+		ShowOrHidePreviewPanel(p1: false, p2: true);
+		m_editButton.SetActiveSafely(p1 == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup && !p3);
+		m_preCardGroupTip.SetActiveSafely(p1 != SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup);
 	}
 
-	public void ShowOrHidePreviewPanel(bool _1, bool _1)
+	public void ShowOrHidePreviewPanel(bool p1, bool p2)
 	{
-		m_previewPanelStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Out", _1);
+		m_previewPanelStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Out", p2);
 	}
 
-	private void UpdateGroupData(SouShenPVPCardGroupSelectType _1, int _1)
+	private void UpdateGroupData(SouShenPVPCardGroupSelectType p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup:
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo = GameStaticVar.gamePlayer._0024aEe(_1);
+			SouShenCardGroupInfo souShenCardGroupInfo = GameStaticVar.gamePlayer._0024IFe(p2);
 			m_groupName = SouShenCardGroupEditUtil.GetGroupName(souShenCardGroupInfo);
 			m_monsterRefinerId = souShenCardGroupInfo.MonsterRefinerId;
 			m_cardCount = SouShenCardGroupEditUtil.GetGroupCardCount(souShenCardGroupInfo);
@@ -152,10 +152,10 @@ public class SouShenPvpSelectCardGroupDetailPanelUIController : UIControllerBase
 			{
 				m_cardDic.Add(value.Id, 1);
 				m_charCardCount++;
-				SouShenCharacterCard souShenCharacterCard = GameStaticVar.gamePlayer._0024lbD(m_param, value.Id);
+				SouShenCharacterCard souShenCharacterCard = GameStaticVar.gamePlayer._0024ncD(m_param, value.Id);
 				if (souShenCharacterCard != null)
 				{
-					m_cardCostDic.Add(value.Id, souShenCharacterCard._0024QcD() / 100);
+					m_cardCostDic.Add(value.Id, souShenCharacterCard._0024SdD() / 100);
 					continue;
 				}
 				ConfigDataSouShenCardInfo configDataSouShenCardInfo3 = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(value.Id);
@@ -180,7 +180,7 @@ public class SouShenPvpSelectCardGroupDetailPanelUIController : UIControllerBase
 		case SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ServerSelectPreCardGroup:
 		case SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPreCardGroup:
 		{
-			ConfigDataSouShenMonsterRefinerNPCInfo configDataSouShenMonsterRefinerNPCInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerNPCInfo(_1);
+			ConfigDataSouShenMonsterRefinerNPCInfo configDataSouShenMonsterRefinerNPCInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerNPCInfo(p2);
 			m_groupName = configDataSouShenMonsterRefinerNPCInfo.Name;
 			m_monsterRefinerId = configDataSouShenMonsterRefinerNPCInfo.MonsterRefiner;
 			m_cardCount = 0;
@@ -231,19 +231,19 @@ public class SouShenPvpSelectCardGroupDetailPanelUIController : UIControllerBase
 		m_skillDescText.SetContentText((configDataSouShenMonsterRefinerInfo != null) ? configDataSouShenMonsterRefinerInfo.SpellEffectDesc : string.Empty);
 		if (configDataSouShenMonsterRefinerInfo != null)
 		{
-			m_image.sprite = UIUtility.GetHeadIconWithSkin((configDataSouShenMonsterRefinerInfo.CharacterId != 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId, _1: false);
+			m_image.sprite = UIUtility.GetHeadIconWithSkin((configDataSouShenMonsterRefinerInfo.CharacterId != 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId, p2: false);
 		}
 		m_image.SetActiveSafely(configDataSouShenMonsterRefinerInfo != null);
 		m_leftEmptyPool.Deactive();
 		m_cardPool.Deactive();
-		bool  = false;
+		bool p = false;
 		List<int> list = new List<int>(m_cardDic.Keys);
 		SortLeftPanelCardIds(list);
 		for (int i = 0; i < list.Count; i++)
 		{
 			int num = list.get_Item(i);
-			SouShenPvPCardGroupEditLeftItemUIController souShenPvPCardGroupEditLeftItemUIController = m_cardPool.Allocate(out );
-			if ( && null != souShenPvPCardGroupEditLeftItemUIController)
+			SouShenPvPCardGroupEditLeftItemUIController souShenPvPCardGroupEditLeftItemUIController = m_cardPool.Allocate(out p);
+			if (p && null != souShenPvPCardGroupEditLeftItemUIController)
 			{
 				souShenPvPCardGroupEditLeftItemUIController.Init();
 				souShenPvPCardGroupEditLeftItemUIController.EventOnDetailButtonClick = (Action<int>)Delegate.Combine(souShenPvPCardGroupEditLeftItemUIController.EventOnDetailButtonClick, new Action<int>(OnDetailButtonClick));
@@ -254,17 +254,17 @@ public class SouShenPvpSelectCardGroupDetailPanelUIController : UIControllerBase
 		int num2 = ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum - m_cardCount;
 		for (int j = 0; j < num2; j++)
 		{
-			m_leftEmptyPool.Allocate(out ).transform.SetAsLastSibling();
+			m_leftEmptyPool.Allocate(out p).transform.SetAsLastSibling();
 		}
 	}
 
-	private void SortLeftPanelCardIds(List<int> _1)
+	private void SortLeftPanelCardIds(List<int> p1)
 	{
-		if (_1 == null || _1.Count < 2)
+		if (p1 == null || p1.Count < 2)
 		{
 			return;
 		}
-		_1.Sort((int num, int num2) =>
+		p1.Sort((int num, int num2) =>
 		{
 			int cardCost = GetCardCost(num);
 			int cardCost2 = GetCardCost(num2);
@@ -284,23 +284,23 @@ public class SouShenPvpSelectCardGroupDetailPanelUIController : UIControllerBase
 		});
 	}
 
-	private int GetCardCost(int _1)
+	private int GetCardCost(int p1)
 	{
-		if (m_cardCostDic.ContainsKey(_1))
+		if (m_cardCostDic.ContainsKey(p1))
 		{
-			return m_cardCostDic.get_Item(_1);
+			return m_cardCostDic.get_Item(p1);
 		}
 		return 0;
 	}
 
-	private bool HaveCard(int _1)
+	private bool HaveCard(int p1)
 	{
 		bool result = true;
 		if (m_groupType == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup)
 		{
-			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
-			ENSouShenCardGroupCardType eNSouShenCardGroupCardType = ((configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character) ? ENSouShenCardGroupCardType.Character : ((configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Monster) ? ENSouShenCardGroupCardType.Monster : ((configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Spell) ? ENSouShenCardGroupCardType.Spell : ENSouShenCardGroupCardType.Refiner)));
-			result = SouShenCardGroupEditUtil.HaveCard(_1, eNSouShenCardGroupCardType);
+			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
+			ENSouShenCardGroupCardType p2 = ((configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character) ? ENSouShenCardGroupCardType.Character : ((configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Monster) ? ENSouShenCardGroupCardType.Monster : ((configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Spell) ? ENSouShenCardGroupCardType.Spell : ENSouShenCardGroupCardType.Refiner)));
+			result = SouShenCardGroupEditUtil.HaveCard(p1, p2);
 		}
 		return result;
 	}
@@ -310,10 +310,10 @@ public class SouShenPvpSelectCardGroupDetailPanelUIController : UIControllerBase
 		return true;
 	}
 
-	private int GetSkillCost(int _1)
+	private int GetSkillCost(int p1)
 	{
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
-		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
+		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1);
 		if (configDataSkillInfo != null)
 		{
 			return configDataSkillInfo.SkillPointsCost * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost;
@@ -325,24 +325,24 @@ public class SouShenPvpSelectCardGroupDetailPanelUIController : UIControllerBase
 		return 0;
 	}
 
-	private void OnDetailButtonClick(int _1)
+	private void OnDetailButtonClick(int p1)
 	{
 		if (EventOnDetailButtonClick != null)
 		{
-			EventOnDetailButtonClick(_1);
+			EventOnDetailButtonClick(p1);
 		}
 	}
 
-	private void OnCardItemClick(int _1)
+	private void OnCardItemClick(int p1)
 	{
 		if (EventOnCardItemClick != null)
 		{
-			EventOnCardItemClick(_1);
+			EventOnCardItemClick(p1);
 		}
 	}
 
-	private void OnPreviewPanelCloseButtonClick(UIControllerBase _1)
+	private void OnPreviewPanelCloseButtonClick(UIControllerBase p1)
 	{
-		ShowOrHidePreviewPanel(false, false);
+		ShowOrHidePreviewPanel(p1: false, p2: false);
 	}
 }

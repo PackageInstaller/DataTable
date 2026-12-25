@@ -25,26 +25,26 @@ public class WorldMapStepActionDialogBefore : WorldMapStepActionBase
 			int num = 0;
 			foreach (int item in option)
 			{
-				if (m_playerContext.GamePlayer._0024dWD(classParam2.m_eventConfInfo.ID, num + 1) && item - 1 >= 0)
+				if (m_playerContext.GamePlayer._0024fXD(classParam2.m_eventConfInfo.ID, num + 1) && item - 1 >= 0)
 				{
 					list.Add(num);
 				}
 				num++;
 			}
 		}
-		DialogUITask.StartDialogUITask(classParam.ID, DialogCallType.WorldMapWayPonit, DialogEnd, _1: true, list);
+		DialogUITask.StartDialogUITask(classParam.ID, DialogCallType.WorldMapWayPonit, DialogEnd, p4: true, list);
 		if (WorldMapUtil.GetCurMapInfo() != null && WorldMapUITask.Instance != null)
 		{
 			WorldMapType type = WorldMapUtil.GetCurMapInfo().Type;
 			if (type == WorldMapType.WorldMapType_Maze || type == WorldMapType.WorldMapType_Maze2)
 			{
-				WorldMapUITask.Instance.ShowOrHideMazeUI(_1: false);
+				WorldMapUITask.Instance.ShowOrHideMazeUI(p1: false);
 			}
 		}
-		Singleton<EventManager>.Instance._0024vNb(EventID.WorldMapStepDialogBeforeStart);
+		Singleton<EventManager>.Instance._0024bOb(EventID.WorldMapStepDialogBeforeStart);
 	}
 
-	protected void DialogEnd(int _1)
+	protected void DialogEnd(int p1)
 	{
 		if (HappeningManager.IsOncePerformanceEnable())
 		{
@@ -59,22 +59,22 @@ public class WorldMapStepActionDialogBefore : WorldMapStepActionBase
 			WorldMapType type = WorldMapUtil.GetCurMapInfo().Type;
 			if (type == WorldMapType.WorldMapType_Maze || type == WorldMapType.WorldMapType_Maze2)
 			{
-				WorldMapUITask.Instance.ShowOrHideMazeUI(_1: true);
+				WorldMapUITask.Instance.ShowOrHideMazeUI(p1: true);
 			}
 		}
 		if ((m_happeningManager != null && m_happeningManager.Happening.m_battleType == BattleType.BattleType_WayPointEvent) || m_happeningManager.Happening.m_battleType == BattleType.BattleType_WayPointRandomEvent)
 		{
 			m_happeningManager.Happening.m_dialogBeforeIndex = 0;
-			if (_1 >= 0)
+			if (p1 >= 0)
 			{
-				m_happeningManager.Happening.m_dialogBeforeIndex = _1 + 1;
+				m_happeningManager.Happening.m_dialogBeforeIndex = p1 + 1;
 			}
 		}
 		if (m_happeningManager != null)
 		{
 			m_happeningManager.NextHappeningStep();
 		}
-		Singleton<EventManager>.Instance._0024vNb(EventID.WorldMapStepDialogBeforeEnd);
+		Singleton<EventManager>.Instance._0024bOb(EventID.WorldMapStepDialogBeforeEnd);
 		End();
 	}
 }

@@ -7,9 +7,9 @@ public class EquipSeparatorEntitySyncReqNetTask : NetWorkTaskBase<EquipSeparator
 {
 	public EquipSeparatorType m_equipSeparatorType;
 
-	public EquipSeparatorEntitySyncReqNetTask(EquipSeparatorType _1)
+	public EquipSeparatorEntitySyncReqNetTask(EquipSeparatorType p1)
 	{
-		m_equipSeparatorType = _1;
+		m_equipSeparatorType = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -30,9 +30,9 @@ public class EquipSeparatorEntitySyncReqNetTask : NetWorkTaskBase<EquipSeparator
 		return GameStaticVar.playerContext.SendEquipSeparatorEntitySyncReq(m_equipSeparatorType);
 	}
 
-	protected void OnEquipSkillAck(int _1, EquipSeparatorType _1)
+	protected void OnEquipSkillAck(int p1, EquipSeparatorType p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

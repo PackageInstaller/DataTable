@@ -5,51 +5,51 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufRemainMovepointTransfer2MovepointMax : ActorBufTriggerable
 {
-	private Fix64 _0024zI;
-
 	private Fix64 _0024ZI;
 
-	public ActorBufRemainMovepointTransfer2MovepointMax(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	private Fix64 _0024aj;
+
+	public ActorBufRemainMovepointTransfer2MovepointMax(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
-		_0024zI = Fix64.Zero;
-		_0024ZI = new Fix64(m_confInfo.FuncParams.get_Item(0));
+		_0024ZI = Fix64.Zero;
+		_0024aj = new Fix64(m_confInfo.FuncParams.get_Item(0));
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		_0024zI = new Fix64(m_owner._0024zIC());
+		_0024ZI = new Fix64(m_owner._0024vJC());
 	}
 
-	protected override void _0024cKC()
+	protected override void _0024ZlC()
 	{
-		m_propertiesGroupIdMin = PropertiesCalculater._0024qw(PropertiesId.PropertiesId_MovePointBonus_D);
+		m_propertiesGroupIdMin = PropertiesCalculater._0024Rw(PropertiesId.PropertiesId_MovePointBonus_D);
 	}
 
-	protected override bool _0024GKC(PropertiesId _1)
+	protected override bool _0024eLC(PropertiesId p1)
 	{
-		return _1 == PropertiesId.PropertiesId_MovePointBonus_D;
+		return p1 == PropertiesId.PropertiesId_MovePointBonus_D;
 	}
 
-	protected override int _0024HKC()
+	protected override int _0024fLC()
 	{
-		return PropertiesCalculater._0024Pw(PropertiesId.PropertiesId_MovePointBonus_D);
+		return PropertiesCalculater._0024rw(PropertiesId.PropertiesId_MovePointBonus_D);
 	}
 
-	protected override bool _0024lKC(PropertiesId _1, out Fix64 _1)
+	protected override bool _0024ILC(PropertiesId p1, out Fix64 p2)
 	{
-		_1 = Fix64.Zero;
-		if (_1 != PropertiesId.PropertiesId_MovePointBonus_D)
+		p2 = Fix64.Zero;
+		if (p1 != PropertiesId.PropertiesId_MovePointBonus_D)
 		{
 			return false;
 		}
 		Fix64 fix = new Fix64(m_owner._0024nI());
-		if (fix >= _0024ZI)
+		if (fix >= _0024aj)
 		{
 			return true;
 		}
-		Fix64 fix2 = _0024ZI - fix;
-		_1 = ((_0024zI <= fix2) ? _0024zI : fix2);
+		Fix64 fix2 = _0024aj - fix;
+		p2 = ((_0024ZI <= fix2) ? _0024ZI : fix2);
 		return true;
 	}
 }

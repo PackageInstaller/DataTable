@@ -11,7 +11,7 @@ using UnityEngine.EventSystems;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask).Name)
+public sealed class SoulStoneDesTask(string p1) : UITask(typeof(SoulStoneDesTask).Name)
 {
 	public enum ItemForgeMode
 	{
@@ -100,18 +100,18 @@ public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SoulStoneDesTask StartTask(WeaponInfo _1, int _1, UIIntent _1, ItemForgeMode _1, Action _1 = null, CharacterDetailDataType _1 = CharacterDetailDataType.Normal, EquipSeparatorType _1 = EquipSeparatorType.EquipSeparatorType_Unknow)
+	public static SoulStoneDesTask StartTask(WeaponInfo p1, int p2, UIIntent p3, ItemForgeMode p4, Action p5 = null, CharacterDetailDataType p6 = CharacterDetailDataType.Normal, EquipSeparatorType p7 = EquipSeparatorType.EquipSeparatorType_Unknow)
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_JingHunInfo_Open");
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SoulStoneDesTask).Name);
-		uIIntentCustom.SetParam("WeaponInfo", _1);
-		uIIntentCustom.SetParam("SlotIndex", _1);
-		uIIntentCustom.SetParam("ReturnIntent", _1);
-		uIIntentCustom.SetParam("ParamGotoAction", _1);
-		uIIntentCustom.SetParam("ForgeInfoMode", _1);
-		uIIntentCustom.SetParam("ParamCharDataType", _1);
-		uIIntentCustom.SetParam("equipType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is SoulStoneDesTask soulStoneDesTask))
+		uIIntentCustom.SetParam("WeaponInfo", p1);
+		uIIntentCustom.SetParam("SlotIndex", p2);
+		uIIntentCustom.SetParam("ReturnIntent", p3);
+		uIIntentCustom.SetParam("ParamGotoAction", p5);
+		uIIntentCustom.SetParam("ForgeInfoMode", p4);
+		uIIntentCustom.SetParam("ParamCharDataType", p6);
+		uIIntentCustom.SetParam("equipType", p7);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is SoulStoneDesTask soulStoneDesTask))
 		{
 			Debug.LogError("start CharacterEquipForgeUITask error! ");
 			return null;
@@ -122,19 +122,19 @@ public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask
 		return soulStoneDesTask;
 	}
 
-	public static SoulStoneDesTask StartTask(WeaponInfo _1, int _1, SoulItemInfo _1, UIIntent _1, Action _1 = null, CharacterDetailDataType _1 = CharacterDetailDataType.Normal, EquipSeparatorType _1 = EquipSeparatorType.EquipSeparatorType_Unknow)
+	public static SoulStoneDesTask StartTask(WeaponInfo p1, int p2, SoulItemInfo p3, UIIntent p4, Action p5 = null, CharacterDetailDataType p6 = CharacterDetailDataType.Normal, EquipSeparatorType p7 = EquipSeparatorType.EquipSeparatorType_Unknow)
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_JingHunInfo_Open");
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SoulStoneDesTask).Name);
-		uIIntentCustom.SetParam("WeaponInfo", _1);
-		uIIntentCustom.SetParam("SlotIndex", _1);
-		uIIntentCustom.SetParam("ReturnIntent", _1);
-		uIIntentCustom.SetParam("ParamItemInfo", _1);
+		uIIntentCustom.SetParam("WeaponInfo", p1);
+		uIIntentCustom.SetParam("SlotIndex", p2);
+		uIIntentCustom.SetParam("ReturnIntent", p4);
+		uIIntentCustom.SetParam("ParamItemInfo", p3);
 		uIIntentCustom.SetParam("ForgeInfoMode", ItemForgeMode.WeaponSoulInsertMode);
-		uIIntentCustom.SetParam("ParamGotoAction", _1);
-		uIIntentCustom.SetParam("ParamCharDataType", _1);
-		uIIntentCustom.SetParam("equipType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is SoulStoneDesTask soulStoneDesTask))
+		uIIntentCustom.SetParam("ParamGotoAction", p5);
+		uIIntentCustom.SetParam("ParamCharDataType", p6);
+		uIIntentCustom.SetParam("equipType", p7);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is SoulStoneDesTask soulStoneDesTask))
 		{
 			Debug.LogError("start CharacterEquipForgeUITask error! ");
 			return null;
@@ -145,19 +145,19 @@ public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask
 		return soulStoneDesTask;
 	}
 
-	public static SoulStoneDesTask StartTask(WeaponInstanceInfo _1, int _1, UIIntent _1, GameObject _1, ItemForgeMode _1, Action _1 = null, CharacterDetailDataType _1 = CharacterDetailDataType.Normal, EquipSeparatorType _1 = EquipSeparatorType.EquipSeparatorType_Unknow)
+	public static SoulStoneDesTask StartTask(WeaponInstanceInfo p1, int p2, UIIntent p3, GameObject p4, ItemForgeMode p5, Action p6 = null, CharacterDetailDataType p7 = CharacterDetailDataType.Normal, EquipSeparatorType p8 = EquipSeparatorType.EquipSeparatorType_Unknow)
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_JingHunInfo_Open");
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SoulStoneDesTask).Name);
-		uIIntentCustom.SetParam("WeaponInsInfo", _1);
-		uIIntentCustom.SetParam("SlotIndex", _1);
-		uIIntentCustom.SetParam("ReturnIntent", _1);
-		uIIntentCustom.SetParam("ParamGotoAction", _1);
-		uIIntentCustom.SetParam("ForgeInfoMode", _1);
-		uIIntentCustom.SetParam("ParamPosObj", _1);
-		uIIntentCustom.SetParam("ParamCharDataType", _1);
-		uIIntentCustom.SetParam("equipType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is SoulStoneDesTask soulStoneDesTask))
+		uIIntentCustom.SetParam("WeaponInsInfo", p1);
+		uIIntentCustom.SetParam("SlotIndex", p2);
+		uIIntentCustom.SetParam("ReturnIntent", p3);
+		uIIntentCustom.SetParam("ParamGotoAction", p6);
+		uIIntentCustom.SetParam("ForgeInfoMode", p5);
+		uIIntentCustom.SetParam("ParamPosObj", p4);
+		uIIntentCustom.SetParam("ParamCharDataType", p7);
+		uIIntentCustom.SetParam("equipType", p8);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is SoulStoneDesTask soulStoneDesTask))
 		{
 			Debug.LogError("start CharacterEquipForgeUITask error! ");
 			return null;
@@ -168,17 +168,17 @@ public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask
 		return soulStoneDesTask;
 	}
 
-	public static SoulStoneDesTask StartTaskPlanInsertCompare(SoulPlanInfo _1, int _1, SoulItemInfo _1, UIIntent _1, ItemForgeMode _1, Action _1 = null, CharacterDetailDataType _1 = CharacterDetailDataType.Normal, EquipSeparatorType _1 = EquipSeparatorType.EquipSeparatorType_Unknow)
+	public static SoulStoneDesTask StartTaskPlanInsertCompare(SoulPlanInfo p1, int p2, SoulItemInfo p3, UIIntent p4, ItemForgeMode p5, Action p6 = null, CharacterDetailDataType p7 = CharacterDetailDataType.Normal, EquipSeparatorType p8 = EquipSeparatorType.EquipSeparatorType_Unknow)
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_JingHunInfo_Open");
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SoulStoneDesTask).Name);
-		uIIntentCustom.SetParam("PlanInfo", _1);
-		uIIntentCustom.SetParam("SlotIndex", _1);
-		uIIntentCustom.SetParam("ParamItemInfo", _1);
-		uIIntentCustom.SetParam("ForgeInfoMode", _1);
-		uIIntentCustom.SetParam("ParamCharDataType", _1);
-		uIIntentCustom.SetParam("equipType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is SoulStoneDesTask soulStoneDesTask))
+		uIIntentCustom.SetParam("PlanInfo", p1);
+		uIIntentCustom.SetParam("SlotIndex", p2);
+		uIIntentCustom.SetParam("ParamItemInfo", p3);
+		uIIntentCustom.SetParam("ForgeInfoMode", p5);
+		uIIntentCustom.SetParam("ParamCharDataType", p7);
+		uIIntentCustom.SetParam("equipType", p8);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is SoulStoneDesTask soulStoneDesTask))
 		{
 			Debug.LogError("start CharacterEquipForgeUITask error! ");
 			return null;
@@ -189,17 +189,17 @@ public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask
 		return soulStoneDesTask;
 	}
 
-	public static SoulStoneDesTask StartTaskPlanWeaponCompare(SoulPlanInfo _1, int _1, WeaponInfo _1, UIIntent _1, ItemForgeMode _1, Action _1 = null, CharacterDetailDataType _1 = CharacterDetailDataType.Normal, EquipSeparatorType _1 = EquipSeparatorType.EquipSeparatorType_Unknow)
+	public static SoulStoneDesTask StartTaskPlanWeaponCompare(SoulPlanInfo p1, int p2, WeaponInfo p3, UIIntent p4, ItemForgeMode p5, Action p6 = null, CharacterDetailDataType p7 = CharacterDetailDataType.Normal, EquipSeparatorType p8 = EquipSeparatorType.EquipSeparatorType_Unknow)
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_JingHunInfo_Open");
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SoulStoneDesTask).Name);
-		uIIntentCustom.SetParam("PlanInfo", _1);
-		uIIntentCustom.SetParam("SlotIndex", _1);
-		uIIntentCustom.SetParam("WeaponInfo", _1);
-		uIIntentCustom.SetParam("ForgeInfoMode", _1);
-		uIIntentCustom.SetParam("ParamCharDataType", _1);
-		uIIntentCustom.SetParam("equipType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is SoulStoneDesTask soulStoneDesTask))
+		uIIntentCustom.SetParam("PlanInfo", p1);
+		uIIntentCustom.SetParam("SlotIndex", p2);
+		uIIntentCustom.SetParam("WeaponInfo", p3);
+		uIIntentCustom.SetParam("ForgeInfoMode", p5);
+		uIIntentCustom.SetParam("ParamCharDataType", p7);
+		uIIntentCustom.SetParam("equipType", p8);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is SoulStoneDesTask soulStoneDesTask))
 		{
 			Debug.LogError("start CharacterEquipForgeUITask error! ");
 			return null;
@@ -210,16 +210,16 @@ public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask
 		return soulStoneDesTask;
 	}
 
-	public static SoulStoneDesTask StartTask(SoulItemInfo _1, SoulItemInfo _1, UIIntent _1, ItemForgeMode _1, CharacterDetailDataType _1 = CharacterDetailDataType.Normal, EquipSeparatorType _1 = EquipSeparatorType.EquipSeparatorType_Unknow)
+	public static SoulStoneDesTask StartTask(SoulItemInfo p1, SoulItemInfo p2, UIIntent p3, ItemForgeMode p4, CharacterDetailDataType p5 = CharacterDetailDataType.Normal, EquipSeparatorType p6 = EquipSeparatorType.EquipSeparatorType_Unknow)
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_JingHunInfo_Open");
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SoulStoneDesTask).Name);
-		uIIntentCustom.SetParam("ParamItemInfoL", _1);
-		uIIntentCustom.SetParam("ParamItemInfoR", _1);
-		uIIntentCustom.SetParam("ForgeInfoMode", _1);
-		uIIntentCustom.SetParam("ParamCharDataType", _1);
-		uIIntentCustom.SetParam("equipType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is SoulStoneDesTask soulStoneDesTask))
+		uIIntentCustom.SetParam("ParamItemInfoL", p1);
+		uIIntentCustom.SetParam("ParamItemInfoR", p2);
+		uIIntentCustom.SetParam("ForgeInfoMode", p4);
+		uIIntentCustom.SetParam("ParamCharDataType", p5);
+		uIIntentCustom.SetParam("equipType", p6);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is SoulStoneDesTask soulStoneDesTask))
 		{
 			Debug.LogError("start CharacterEquipForgeUITask error! ");
 			return null;
@@ -230,17 +230,17 @@ public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask
 		return soulStoneDesTask;
 	}
 
-	public static SoulStoneDesTask StartTask(SoulItemInfo _1, GameObject _1, ItemForgeMode _1 = ItemForgeMode.SoulTipMode, UIIntent _1 = null, CharacterDetailDataType _1 = CharacterDetailDataType.Normal, EquipSeparatorType _1 = EquipSeparatorType.EquipSeparatorType_Unknow)
+	public static SoulStoneDesTask StartTask(SoulItemInfo p1, GameObject p2, ItemForgeMode p3 = ItemForgeMode.SoulTipMode, UIIntent p4 = null, CharacterDetailDataType p5 = CharacterDetailDataType.Normal, EquipSeparatorType p6 = EquipSeparatorType.EquipSeparatorType_Unknow)
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_JingHunInfo_Open");
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SoulStoneDesTask).Name);
-		uIIntentCustom.SetParam("ParamItemInfo", _1);
-		uIIntentCustom.SetParam("ParamPosObj", _1);
-		uIIntentCustom.SetParam("ForgeInfoMode", _1);
-		uIIntentCustom.SetParam("ReturnIntent", _1);
-		uIIntentCustom.SetParam("ParamCharDataType", _1);
-		uIIntentCustom.SetParam("equipType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is SoulStoneDesTask soulStoneDesTask))
+		uIIntentCustom.SetParam("ParamItemInfo", p1);
+		uIIntentCustom.SetParam("ParamPosObj", p2);
+		uIIntentCustom.SetParam("ForgeInfoMode", p3);
+		uIIntentCustom.SetParam("ReturnIntent", p4);
+		uIIntentCustom.SetParam("ParamCharDataType", p5);
+		uIIntentCustom.SetParam("equipType", p6);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is SoulStoneDesTask soulStoneDesTask))
 		{
 			Debug.LogError("start CharacterEquipForgeUITask error! ");
 			return null;
@@ -251,18 +251,18 @@ public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask
 		return soulStoneDesTask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1 as UIIntentCustom);
+		InitDataFromIntent(p1 as UIIntentCustom);
 		GetPipeLineCtx().m_blockGlobalUIInput = false;
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1 as UIIntentCustom);
+		InitDataFromIntent(p1 as UIIntentCustom);
 		GetPipeLineCtx().m_blockGlobalUIInput = false;
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -277,14 +277,14 @@ public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask
 		return list;
 	}
 
-	private void CollectSoulMat(List<string> _1)
+	private void CollectSoulMat(List<string> p1)
 	{
 		if (m_weaponInfo != null)
 		{
 			SoulItemInfo soulItemInfoBySlotIndex = CharacterUtil.GetSoulItemInfoBySlotIndex(m_weaponInfo, m_slotIndex);
 			if (soulItemInfoBySlotIndex != null)
 			{
-				CollectSprite(_1, soulItemInfoBySlotIndex.Config.Icon);
+				CollectSprite(p1, soulItemInfoBySlotIndex.Config.Icon);
 			}
 		}
 		else if (m_currIntent is UIIntentCustom uIIntentCustom)
@@ -292,7 +292,7 @@ public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask
 			SoulItemInfo classParam = uIIntentCustom.GetClassParam<SoulItemInfo>("ParamItemInfo");
 			if (classParam != null)
 			{
-				CollectSprite(_1, classParam.Config.Icon);
+				CollectSprite(p1, classParam.Config.Icon);
 			}
 		}
 	}
@@ -337,32 +337,32 @@ public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask
 		}
 	}
 
-	public void OnBackPenetratorClick(PointerEventData _1)
+	public void OnBackPenetratorClick(PointerEventData p1)
 	{
-		OnClose(null, _1);
+		OnClose(null, p1);
 	}
 
-	public void OnBackPenetratorDragStep(PointerEventData _1, int _1)
+	public void OnBackPenetratorDragStep(PointerEventData p1, int p2)
 	{
 		if (OnDragStep != null)
 		{
-			OnDragStep(_1, _1);
+			OnDragStep(p1, p2);
 		}
 	}
 
-	private void OnClose(UIControllerBase _1, PointerEventData _1)
+	private void OnClose(UIControllerBase p1, PointerEventData p2)
 	{
 		CleanCache();
 		Pause();
 		if (OnCloseUI != null)
 		{
-			OnCloseUI(_1);
+			OnCloseUI(p2);
 		}
 	}
 
 	protected override void UpdateView()
 	{
-		if (m_currIntent is UIIntentCustom uIIntentCustom)
+		if (m_currIntent is UIIntentCustom p)
 		{
 			if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 			{
@@ -370,11 +370,11 @@ public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask
 			}
 			m_mainCtrl.CharDetailType = m_charDetailType;
 			m_mainCtrl.EquipType = m_equipType;
-			Show(uIIntentCustom);
+			Show(p);
 		}
 	}
 
-	public void Show(UIIntentCustom _1)
+	public void Show(UIIntentCustom p1)
 	{
 		if (m_curMode == ItemForgeMode.WeaponSoulMode)
 		{
@@ -387,36 +387,36 @@ public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask
 				m_mainCtrl.ShowSoulViewTipInWeaponMode(m_weaponInfo, m_slotIndex);
 				return;
 			}
-			SoulItemInfo classParam = _1.GetClassParam<SoulItemInfo>("ParamItemInfo");
-			GameObject classParam2 = _1.GetClassParam<GameObject>("ParamPosObj");
-			m_mainCtrl.ShowSoulTipDesc(classParam, classParam2, _1: true, classParam.InstanceId > 0);
+			SoulItemInfo classParam = p1.GetClassParam<SoulItemInfo>("ParamItemInfo");
+			GameObject classParam2 = p1.GetClassParam<GameObject>("ParamPosObj");
+			m_mainCtrl.ShowSoulTipDesc(classParam, classParam2, p3: true, classParam.InstanceId > 0);
 		}
 		else if (m_curMode == ItemForgeMode.WeaponSoulInsertMode)
 		{
-			SoulItemInfo classParam3 = _1.GetClassParam<SoulItemInfo>("ParamItemInfo");
+			SoulItemInfo classParam3 = p1.GetClassParam<SoulItemInfo>("ParamItemInfo");
 			m_mainCtrl.ShowSoulViewInsertMode(m_weaponInfo, m_slotIndex, classParam3, m_charDetailType);
 		}
 		else if (m_curMode == ItemForgeMode.SoulTipRwdMode)
 		{
-			SoulItemInfo classParam4 = _1.GetClassParam<SoulItemInfo>("ParamItemInfo");
-			GameObject classParam5 = _1.GetClassParam<GameObject>("ParamPosObj");
-			m_mainCtrl.ShowSoulTipDesc(classParam4, classParam5, _1: false, classParam4.InstanceId > 0);
+			SoulItemInfo classParam4 = p1.GetClassParam<SoulItemInfo>("ParamItemInfo");
+			GameObject classParam5 = p1.GetClassParam<GameObject>("ParamPosObj");
+			m_mainCtrl.ShowSoulTipDesc(classParam4, classParam5, p3: false, classParam4.InstanceId > 0);
 		}
 		else if (m_curMode == ItemForgeMode.WeaponSoulModeNoOp)
 		{
 			if (m_weaponInsInfo != null)
 			{
-				GameObject classParam6 = _1.GetClassParam<GameObject>("ParamPosObj");
+				GameObject classParam6 = p1.GetClassParam<GameObject>("ParamPosObj");
 				m_mainCtrl.ShowSoulViewInWeaponInstanceMode(m_weaponInsInfo, m_slotIndex, classParam6);
 			}
 			else
 			{
-				m_mainCtrl.ShowSoulViewInWeaponMode(m_weaponInfo, m_slotIndex, m_charDetailType, _1: false);
+				m_mainCtrl.ShowSoulViewInWeaponMode(m_weaponInfo, m_slotIndex, m_charDetailType, p4: false);
 			}
 		}
 		else if (m_curMode == ItemForgeMode.SoulPlanCompare)
 		{
-			SoulPlanInfo classParam7 = _1.GetClassParam<SoulPlanInfo>("PlanInfo");
+			SoulPlanInfo classParam7 = p1.GetClassParam<SoulPlanInfo>("PlanInfo");
 			if (classParam7 != null)
 			{
 				if (m_weaponInfo != null)
@@ -424,20 +424,20 @@ public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask
 					m_mainCtrl.ShowSoulViewPlanCompareMode(classParam7, m_slotIndex, m_weaponInfo);
 					return;
 				}
-				SoulItemInfo classParam8 = _1.GetClassParam<SoulItemInfo>("ParamItemInfo");
+				SoulItemInfo classParam8 = p1.GetClassParam<SoulItemInfo>("ParamItemInfo");
 				m_mainCtrl.ShowSoulViewPlanInsertMode(classParam7, m_slotIndex, classParam8);
 			}
 		}
 		else if (m_curMode == ItemForgeMode.SoulMergeMode)
 		{
-			SoulItemInfo classParam9 = _1.GetClassParam<SoulItemInfo>("ParamItemInfoL");
-			SoulItemInfo classParam10 = _1.GetClassParam<SoulItemInfo>("ParamItemInfoR");
+			SoulItemInfo classParam9 = p1.GetClassParam<SoulItemInfo>("ParamItemInfoL");
+			SoulItemInfo classParam10 = p1.GetClassParam<SoulItemInfo>("ParamItemInfoR");
 			m_mainCtrl.ShowSoulViewCompareMerge(classParam9, classParam10);
 		}
 		else if (m_curMode == ItemForgeMode.SoulArrangeMode)
 		{
-			SoulItemInfo classParam11 = _1.GetClassParam<SoulItemInfo>("ParamItemInfo");
-			GameObject classParam12 = _1.GetClassParam<GameObject>("ParamPosObj");
+			SoulItemInfo classParam11 = p1.GetClassParam<SoulItemInfo>("ParamItemInfo");
+			GameObject classParam12 = p1.GetClassParam<GameObject>("ParamPosObj");
 			m_mainCtrl.ShowSoulViewArrangeMode(classParam11, classParam12);
 		}
 	}
@@ -496,54 +496,54 @@ public sealed class SoulStoneDesTask(string _1) : UITask(typeof(SoulStoneDesTask
 		classParam2?.Invoke();
 	}
 
-	private void EquipmentDescTipsUIController_OnRefine(SoulItemInfo _1)
+	private void EquipmentDescTipsUIController_OnRefine(SoulItemInfo p1)
 	{
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
 			Pause();
 			UIIntent classParam = uIIntentCustom.GetClassParam<UIIntent>("ReturnIntent");
 			Action classParam2 = uIIntentCustom.GetClassParam<Action>("ParamGotoAction");
-			SoulPropRefineUITask.StartTask(_1.InstanceId, classParam);
+			SoulPropRefineUITask.StartTask(p1.InstanceId, classParam);
 			classParam2?.Invoke();
 		}
 	}
 
-	private void EquipmentDescTipsUIController_OnSoul(SoulItemInfo _1)
+	private void EquipmentDescTipsUIController_OnSoul(SoulItemInfo p1)
 	{
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
 			Pause();
 			UIIntent classParam = uIIntentCustom.GetClassParam<UIIntent>("ReturnIntent");
 			Action classParam2 = uIIntentCustom.GetClassParam<Action>("ParamGotoAction");
-			SoulIntensifyUITask.StartTask(_1, classParam);
+			SoulIntensifyUITask.StartTask(p1, classParam);
 			classParam2?.Invoke();
 		}
 	}
 
-	private void InitDataFromIntent(UIIntentCustom _1)
+	private void InitDataFromIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			m_weaponInsInfo = null;
 			m_weaponInfo = null;
-			if (_1.TryGetParam("WeaponInfo", out var _2))
+			if (p1.TryGetParam("WeaponInfo", out var p2))
 			{
-				m_weaponInfo = _2 as WeaponInfo;
+				m_weaponInfo = p2 as WeaponInfo;
 			}
-			if (_1.TryGetParam("WeaponInsInfo", out _2))
+			if (p1.TryGetParam("WeaponInsInfo", out p2))
 			{
-				m_weaponInsInfo = _2 as WeaponInstanceInfo;
+				m_weaponInsInfo = p2 as WeaponInstanceInfo;
 			}
-			if (_1.TryGetParam("SlotIndex", out _2))
+			if (p1.TryGetParam("SlotIndex", out p2))
 			{
-				m_slotIndex = (int)_2;
+				m_slotIndex = (int)p2;
 			}
-			if (_1.TryGetParam("ForgeInfoMode", out _2))
+			if (p1.TryGetParam("ForgeInfoMode", out p2))
 			{
-				m_curMode = (ItemForgeMode)_2;
+				m_curMode = (ItemForgeMode)p2;
 			}
-			m_charDetailType = _1.GetStructParam<CharacterDetailDataType>("ParamCharDataType");
-			m_equipType = _1.GetStructParam<EquipSeparatorType>("equipType");
+			m_charDetailType = p1.GetStructParam<CharacterDetailDataType>("ParamCharDataType");
+			m_equipType = p1.GetStructParam<EquipSeparatorType>("equipType");
 			if (m_equipType != EquipSeparatorType.EquipSeparatorType_Unknow)
 			{
 				EquipSeparatorWrapper.EnterEquipSeparator(Name, m_equipType);

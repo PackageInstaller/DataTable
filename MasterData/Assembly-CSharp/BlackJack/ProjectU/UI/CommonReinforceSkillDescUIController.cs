@@ -91,7 +91,7 @@ public class CommonReinforceSkillDescUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_postDescCtrl = GameObjectUtility.AddControllerToGameObject<PointDescComponent>(gameObject);
-		m_postDescCtrl.SetGameObject(gameObject, _1: true, null, m_checkGameObject);
+		m_postDescCtrl.SetGameObject(gameObject, p2: true, null, m_checkGameObject);
 		m_postDescCtrl.EventOnClose += OnPointDescCloseClick;
 		m_equipBtn.onClick.AddListener(OnEquipBtnCb);
 		m_removeBtn.onClick.AddListener(OnRemoveBtnCb);
@@ -100,12 +100,12 @@ public class CommonReinforceSkillDescUIController : UIControllerBase
 		m_mainSkillDescCtrl.EventOnBufLinkCb = OnEventBufLinkCb;
 		m_bufDescCtrl = GameObjectUtility.AddControllerToGameObject<BufDescInternalUIController>(m_buffDescPanel);
 		m_bufDescCtrl.m_descText = m_buffDescText;
-		m_bufDescCtrl.SetActiveSafely(_1: false);
+		m_bufDescCtrl.SetActiveSafely(p2: false);
 	}
 
-	public void SetNeedExecuteEvent(bool _1)
+	public void SetNeedExecuteEvent(bool p1)
 	{
-		gameObject.GetComponent<PointDescComponent>().IsNeedExcuteEvent = _1;
+		gameObject.GetComponent<PointDescComponent>().IsNeedExcuteEvent = p1;
 	}
 
 	public void AdjustPosition()
@@ -118,7 +118,7 @@ public class CommonReinforceSkillDescUIController : UIControllerBase
 		m_posAdjustComp.AdjustPositionByCamera(m_detail.gameObject);
 	}
 
-	public void AdjustPosByParent(Vector2 _1)
+	public void AdjustPosByParent(Vector2 p1)
 	{
 		if (m_parentRectTransform == null)
 		{
@@ -130,84 +130,84 @@ public class CommonReinforceSkillDescUIController : UIControllerBase
 			float num = m_parentRectTransform.rect.yMax;
 			if (rectTransform != null)
 			{
-				_1 = m_parentRectTransform.InverseTransformPoint(rectTransform.TransformPoint(_1));
+				p1 = m_parentRectTransform.InverseTransformPoint(rectTransform.TransformPoint(p1));
 				num = m_parentRectTransform.InverseTransformPoint(rectTransform.TransformPoint(new Vector2(0f, rectTransform.rect.yMax))).y;
 			}
-			float num2 = num - _1.y - m_rectTransform.sizeDelta.y;
+			float num2 = num - p1.y - m_rectTransform.sizeDelta.y;
 			if (num2 < 0f)
 			{
-				_1.y += num2;
+				p1.y += num2;
 			}
-			_1.y += m_rectTransform.rect.height / 2f;
-			_1.x -= m_rectTransform.rect.width / 2f;
+			p1.y += m_rectTransform.rect.height / 2f;
+			p1.x -= m_rectTransform.rect.width / 2f;
 			LayoutRebuilder.ForceRebuildLayoutImmediate(m_rectTransform);
-			m_rectTransform.anchoredPosition = _1;
+			m_rectTransform.anchoredPosition = p1;
 		}
 	}
 
-	public void ShowSkillDesc(int _1, int _1, int _1, int _1, GameObject _1, ISkill _1 = null)
+	public void ShowSkillDesc(int p1, int p2, int p3, int p4, GameObject p5, ISkill p6 = null)
 	{
-		m_skillId = _1;
-		m_charId = _1;
-		m_outParent = _1;
-		m_skinId = _1;
-		m_star = _1;
-		m_mainSkillDescCtrl.ShowSkillDesc(_1, _1);
-		m_mainSkillDescCtrl.SetActiveSafely(_1: true);
-		m_bufDescCtrl.SetActiveSafely(_1: false);
-		ShowOrHidePanel(_1: true, null, _1: false);
-		gameObject.SetActiveSafely(_1: true);
-		ShowEquipOrRemoveBtn(false, false);
+		m_skillId = p1;
+		m_charId = p2;
+		m_outParent = p5;
+		m_skinId = p3;
+		m_star = p4;
+		m_mainSkillDescCtrl.ShowSkillDesc(p1, p6);
+		m_mainSkillDescCtrl.SetActiveSafely(p2: true);
+		m_bufDescCtrl.SetActiveSafely(p2: false);
+		ShowOrHidePanel(p1: true);
+		gameObject.SetActiveSafely(p2: true);
+		ShowEquipOrRemoveBtn(p1: false, p2: false);
 		UpdateCharInfo();
 		UpdateDetailPos();
 	}
 
-	public void ShowEquipBtnGroup(bool _1)
+	public void ShowEquipBtnGroup(bool p1)
 	{
-		ShowEquipOrRemoveBtn(!_1, _1);
+		ShowEquipOrRemoveBtn(!p1, p1);
 	}
 
-	public void ShowNotLearnedGroup(bool _1)
+	public void ShowNotLearnedGroup(bool p1)
 	{
-		m_notLearnedGo.SetActiveSafely(!_1);
+		m_notLearnedGo.SetActiveSafely(!p1);
 	}
 
-	public void DisablePointClose(bool _1)
+	public void DisablePointClose(bool p1)
 	{
-		m_postDescCtrl.ShowReturnBgImage(!_1);
+		m_postDescCtrl.ShowReturnBgImage(!p1);
 	}
 
 	private void UpdateCharInfo()
 	{
 		m_charIcon.sprite = AssetUtility.GetSprite(UIUtility.GetPlayerHeadIconImageName(m_charId, m_skinId));
 		ActorSignCareerCtrl.SetInfo(m_charId, m_propertyDummy.transform);
-		int num = ReinforceHelper._0024mvb(m_charId, m_skillId);
+		int num = ReinforceHelper._0024TVb(m_charId, m_skillId);
 		num = ((m_star > num) ? m_star : num);
 		m_star5.SetActiveSafely(num > 4);
 		m_star6.SetActiveSafely(num > 5);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_charId);
 		m_nameText.SetTextSafely(configDataCharacterInfo.Name);
-		m_actorSign.sprite = AssetUtility.GetSprite(ReinforceHelper._0024Nvb(configDataCharacterInfo.ActorSign, 2));
+		m_actorSign.sprite = AssetUtility.GetSprite(ReinforceHelper._0024vVb(configDataCharacterInfo.ActorSign, 2));
 	}
 
-	private void ShowEquipOrRemoveBtn(bool _1, bool _1)
+	private void ShowEquipOrRemoveBtn(bool p1, bool p2)
 	{
-		m_equipBtn.SetActiveSafely(_1);
-		m_removeBtn.SetActiveSafely(_1);
+		m_equipBtn.SetActiveSafely(p1);
+		m_removeBtn.SetActiveSafely(p2);
 	}
 
-	private void OnEventMainLinkCb(string _1)
+	private void OnEventMainLinkCb(string p1)
 	{
-		if (int.TryParse(_1, out var _))
+		if (int.TryParse(p1, out var _))
 		{
-			m_bufDescCtrl.SetActiveSafely(_1: false);
+			m_bufDescCtrl.SetActiveSafely(p2: false);
 			UpdateDetailPos();
 		}
 	}
 
-	private void OnEventBufLinkCb(string _1)
+	private void OnEventBufLinkCb(string p1)
 	{
-		if (int.TryParse(_1, out var result))
+		if (int.TryParse(p1, out var result))
 		{
 			m_bufDescCtrl.ShowView(result);
 			UpdateDetailPos();
@@ -226,13 +226,13 @@ public class CommonReinforceSkillDescUIController : UIControllerBase
 		}
 	}
 
-	private void AdjustLinkPanelPos(GameObject _1)
+	private void AdjustLinkPanelPos(GameObject p1)
 	{
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
 		Transform transform = m_skillDescPanelLeft.transform;
 		Vector3 vector = uiSceneGroup1Camera.WorldToScreenPoint(transform.position);
 		float num = (float)uiSceneGroup1Camera.pixelWidth / 2f;
-		RectTransform rectTransform = _1.transform as RectTransform;
+		RectTransform rectTransform = p1.transform as RectTransform;
 		float num2 = Mathf.Abs(rectTransform.anchoredPosition.x);
 		if (vector.x - 3f > num)
 		{
@@ -248,14 +248,14 @@ public class CommonReinforceSkillDescUIController : UIControllerBase
 		}
 	}
 
-	public void ShowOrHidePanel(bool _1, Action _1 = null, bool _1 = false)
+	public void ShowOrHidePanel(bool p1, Action p2 = null, bool p3 = false)
 	{
-		m_mainState.SetToUIStateExtra(_1 ? "show" : "close", _1, _1: false, (bool flag) =>
+		m_mainState.SetToUIStateExtra(p1 ? "show" : "close", p3, p3: false, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
-				gameObject.SetActiveSafely(_1);
+				p2?.Invoke();
+				gameObject.SetActiveSafely(p1);
 			}
 		});
 	}
@@ -280,13 +280,13 @@ public class CommonReinforceSkillDescUIController : UIControllerBase
 	{
 		if (m_bufDescCtrl.gameObject.activeSelf)
 		{
-			m_bufDescCtrl.SetActiveSafely(_1: false);
+			m_bufDescCtrl.SetActiveSafely(p2: false);
 			return;
 		}
 		if (EventOnClose != null)
 		{
 			EventOnClose();
 		}
-		ShowOrHidePanel(_1: false, null, _1: false);
+		ShowOrHidePanel(p1: false);
 	}
 }

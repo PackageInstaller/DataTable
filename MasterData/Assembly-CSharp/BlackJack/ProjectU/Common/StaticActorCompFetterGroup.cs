@@ -4,32 +4,32 @@ namespace BlackJack.ProjectU.Common;
 
 public class StaticActorCompFetterGroup : StaticActorCompBase, IStaticActorCompFetterGroup, ICommonActorComp, IStaticActorFetterGroup
 {
-	private ICommonActorCompFetterGroup _0024ozA;
+	private ICommonActorCompFetterGroup _0024LZA;
 
-	private IStaticActorFetterGroupDataContainer _0024OzA;
+	private IStaticActorFetterGroupDataContainer _0024mZA;
 
-	public StaticActorCompFetterGroup(IStaticActorCompOwner _1, IStaticActorFetterGroupDataContainer _1)
-		: base(_1)
+	public StaticActorCompFetterGroup(IStaticActorCompOwner p1, IStaticActorFetterGroupDataContainer p2)
+		: base(p1)
 	{
-		_0024OzA = _1;
+		_0024mZA = p2;
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		_0024ozA = m_owner._0024ffC();
+		_0024LZA = m_owner._0024AgC();
 		return true;
 	}
 
-	public void _0024ULd(int _1, FettersConditionType _1, int _1)
+	public void _0024WMd(int p1, FettersConditionType p2, int p3)
 	{
-		if (!_0024OzA._0024Bnd(_1, _1, _1))
+		if (!_0024mZA._0024Dod(p1, p2, p3))
 		{
-			_0024OzA._0024cnd(_1, _1, _1);
-			_0024ozA._0024FoC(_1, _1, _1);
+			_0024mZA._0024eod(p1, p2, p3);
+			_0024LZA._0024epC(p1, p2, p3);
 		}
 	}
 }

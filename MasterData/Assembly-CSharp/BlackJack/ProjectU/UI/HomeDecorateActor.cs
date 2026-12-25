@@ -19,21 +19,21 @@ public class HomeDecorateActor : HomeSceneActorBase, IPointerClickHandler, IEven
 
 	public DecorateType DecorateType { get; set; }
 
-	public static HomeDecorateActor Create(BagItem _1, HomeCustomizeSlotSetting _1)
+	public static HomeDecorateActor Create(BagItem p1, HomeCustomizeSlotSetting p2)
 	{
-		ConfigDataHomeSceneCustsomizeObjectInfo configDataHomeSceneCustsomizeObjectInfo = ConfigDataLoader.Instance.GetConfigDataHomeSceneCustsomizeObjectInfo(_1.m_itemId);
-		if (configDataHomeSceneCustsomizeObjectInfo == null || _1 == null)
+		ConfigDataHomeSceneCustsomizeObjectInfo configDataHomeSceneCustsomizeObjectInfo = ConfigDataLoader.Instance.GetConfigDataHomeSceneCustsomizeObjectInfo(p1.m_itemId);
+		if (configDataHomeSceneCustsomizeObjectInfo == null || p2 == null)
 		{
 			return null;
 		}
 		GameObject asset = AssetUtility.GetAsset<GameObject>(configDataHomeSceneCustsomizeObjectInfo.ObjectModel);
 		if ((bool)asset)
 		{
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, _1.transform, _1: false);
+			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, p2.transform, p3: false);
 			gameObject.name = gameObject.name.Replace("(Clone)", "");
 			HomeDecorateActor homeDecorateActor = GameObjectUtility.AddControllerToGameObject<HomeDecorateActor>(gameObject);
-			homeDecorateActor.ConfHomeSceneCustsomizeObjectInfo = ConfigDataLoader.Instance.GetConfigDataHomeSceneCustsomizeObjectInfo(_1.m_itemId);
-			homeDecorateActor.Init(_1.InstanceId, _1);
+			homeDecorateActor.ConfHomeSceneCustsomizeObjectInfo = ConfigDataLoader.Instance.GetConfigDataHomeSceneCustsomizeObjectInfo(p1.m_itemId);
+			homeDecorateActor.Init(p1.InstanceId, p2);
 			return homeDecorateActor;
 		}
 		return null;
@@ -44,9 +44,9 @@ public class HomeDecorateActor : HomeSceneActorBase, IPointerClickHandler, IEven
 		base.OnInit();
 	}
 
-	protected override void Init(long _1, HomeCustomizeSlotSetting _1)
+	protected override void Init(long p1, HomeCustomizeSlotSetting p2)
 	{
-		base.Init(_1, _1);
+		base.Init(p1, p2);
 		m_animator = gameObject.GetComponent<Animator>();
 		DefaultAni();
 	}
@@ -71,27 +71,27 @@ public class HomeDecorateActor : HomeSceneActorBase, IPointerClickHandler, IEven
 		PlayRandAnimation(actionList);
 	}
 
-	private float PlayRandAnimation(List<string> _1)
+	private float PlayRandAnimation(List<string> p1)
 	{
 		float result = 0f;
-		if (_1.Count > 0)
+		if (p1.Count > 0)
 		{
-			int index = new System.Random().Next(_1.Count);
-			string text = _1.get_Item(index);
-			result = PlayAnimation(text);
+			int index = new System.Random().Next(p1.Count);
+			string p2 = p1.get_Item(index);
+			result = PlayAnimation(p2);
 		}
 		return result;
 	}
 
-	public void PlayStepSound(AnimationEvent _1)
+	public void PlayStepSound(AnimationEvent p1)
 	{
 	}
 
-	public void PlaySound(AnimationEvent _1)
+	public void PlaySound(AnimationEvent p1)
 	{
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		PointClick();
 	}
@@ -113,7 +113,7 @@ public class HomeDecorateActor : HomeSceneActorBase, IPointerClickHandler, IEven
 	protected override void OnUnIt()
 	{
 		HomeCustomizeSlotSetting.mIsInUse = false;
-		HomeCustomizeSlotSetting.EnableCollider(_1: true);
+		HomeCustomizeSlotSetting.EnableCollider(p1: true);
 		UnityEngine.Object.DestroyImmediate(gameObject);
 		base.OnUnIt();
 	}

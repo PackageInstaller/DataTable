@@ -161,13 +161,13 @@ public class UIShadow : BaseMeshEffect, IParameterTexture
 		}
 	}
 
-	public override void ModifyMesh(VertexHelper _1, Graphic _1)
+	public override void ModifyMesh(VertexHelper p1, Graphic p2)
 	{
-		if (!isActiveAndEnabled || _1.currentVertCount <= 0 || m_Style == ShadowStyle.None)
+		if (!isActiveAndEnabled || p1.currentVertCount <= 0 || m_Style == ShadowStyle.None)
 		{
 			return;
 		}
-		_1.GetUIVertexStream(s_Verts);
+		p1.GetUIVertexStream(s_Verts);
 		GetComponents(tmpShadows);
 		foreach (UIShadow tmpShadow in tmpShadows)
 		{
@@ -187,86 +187,86 @@ public class UIShadow : BaseMeshEffect, IParameterTexture
 		}
 		tmpShadows.Clear();
 		_uiEffect = (_uiEffect ? _uiEffect : GetComponent<UIEffect>());
-		int _2 = s_Verts.Count - _graphicVertexCount;
-		int _3 = s_Verts.Count;
+		int p3 = s_Verts.Count - _graphicVertexCount;
+		int p4 = s_Verts.Count;
 		if (paramTex != null && (bool)_uiEffect && _uiEffect.isActiveAndEnabled)
 		{
 			paramTex.SetData(this, 0, _uiEffect.effectFactor);
 			paramTex.SetData(this, 1, byte.MaxValue);
 			paramTex.SetData(this, 2, m_BlurFactor);
 		}
-		ApplyShadow(s_Verts, effectColor, ref _2, ref _3, effectDistance, style, useGraphicAlpha);
-		_1.Clear();
-		_1.AddUIVertexTriangleStream(s_Verts);
+		ApplyShadow(s_Verts, effectColor, ref p3, ref p4, effectDistance, style, useGraphicAlpha);
+		p1.Clear();
+		p1.AddUIVertexTriangleStream(s_Verts);
 		s_Verts.Clear();
 	}
 
-	private void ApplyShadow(List<UIVertex> _1, Color _1, ref int _1, ref int _1, Vector2 _1, ShadowStyle _1, bool _1)
+	private void ApplyShadow(List<UIVertex> p1, Color p2, ref int p3, ref int p4, Vector2 p5, ShadowStyle p6, bool p7)
 	{
-		if (_1 != ShadowStyle.None && !(_1.a <= 0f))
+		if (p6 != ShadowStyle.None && !(p2.a <= 0f))
 		{
-			float x = _1.x;
-			float y = _1.y;
-			ApplyShadowZeroAlloc(_1, _1, ref _1, ref _1, x, y, _1);
-			switch (_1)
+			float x = p5.x;
+			float y = p5.y;
+			ApplyShadowZeroAlloc(p1, p2, ref p3, ref p4, x, y, p7);
+			switch (p6)
 			{
 			case ShadowStyle.Shadow3:
-				ApplyShadowZeroAlloc(_1, _1, ref _1, ref _1, x, 0f, _1);
-				ApplyShadowZeroAlloc(_1, _1, ref _1, ref _1, 0f, y, _1);
+				ApplyShadowZeroAlloc(p1, p2, ref p3, ref p4, x, 0f, p7);
+				ApplyShadowZeroAlloc(p1, p2, ref p3, ref p4, 0f, y, p7);
 				break;
 			case ShadowStyle.Outline:
-				ApplyShadowZeroAlloc(_1, _1, ref _1, ref _1, x, 0f - y, _1);
-				ApplyShadowZeroAlloc(_1, _1, ref _1, ref _1, 0f - x, y, _1);
-				ApplyShadowZeroAlloc(_1, _1, ref _1, ref _1, 0f - x, 0f - y, _1);
+				ApplyShadowZeroAlloc(p1, p2, ref p3, ref p4, x, 0f - y, p7);
+				ApplyShadowZeroAlloc(p1, p2, ref p3, ref p4, 0f - x, y, p7);
+				ApplyShadowZeroAlloc(p1, p2, ref p3, ref p4, 0f - x, 0f - y, p7);
 				break;
 			case ShadowStyle.Outline8:
-				ApplyShadowZeroAlloc(_1, _1, ref _1, ref _1, x, 0f - y, _1);
-				ApplyShadowZeroAlloc(_1, _1, ref _1, ref _1, 0f - x, y, _1);
-				ApplyShadowZeroAlloc(_1, _1, ref _1, ref _1, 0f - x, 0f - y, _1);
-				ApplyShadowZeroAlloc(_1, _1, ref _1, ref _1, 0f - x, 0f, _1);
-				ApplyShadowZeroAlloc(_1, _1, ref _1, ref _1, 0f, 0f - y, _1);
-				ApplyShadowZeroAlloc(_1, _1, ref _1, ref _1, x, 0f, _1);
-				ApplyShadowZeroAlloc(_1, _1, ref _1, ref _1, 0f, y, _1);
+				ApplyShadowZeroAlloc(p1, p2, ref p3, ref p4, x, 0f - y, p7);
+				ApplyShadowZeroAlloc(p1, p2, ref p3, ref p4, 0f - x, y, p7);
+				ApplyShadowZeroAlloc(p1, p2, ref p3, ref p4, 0f - x, 0f - y, p7);
+				ApplyShadowZeroAlloc(p1, p2, ref p3, ref p4, 0f - x, 0f, p7);
+				ApplyShadowZeroAlloc(p1, p2, ref p3, ref p4, 0f, 0f - y, p7);
+				ApplyShadowZeroAlloc(p1, p2, ref p3, ref p4, x, 0f, p7);
+				ApplyShadowZeroAlloc(p1, p2, ref p3, ref p4, 0f, y, p7);
 				break;
 			}
 		}
 	}
 
-	private void ApplyShadowZeroAlloc(List<UIVertex> _1, Color _1, ref int _1, ref int _1, float _1, float _1, bool _1)
+	private void ApplyShadowZeroAlloc(List<UIVertex> p1, Color p2, ref int p3, ref int p4, float p5, float p6, bool p7)
 	{
-		int num = _1 - _1;
-		int num2 = _1.Count + num;
-		if (_1.Capacity < num2)
+		int num = p4 - p3;
+		int num2 = p1.Count + num;
+		if (p1.Capacity < num2)
 		{
-			_1.Capacity *= 2;
+			p1.Capacity *= 2;
 		}
 		float num3 = ((paramTex != null && (bool)_uiEffect && _uiEffect.isActiveAndEnabled) ? paramTex.GetNormalizedIndex(this) : (-1f));
 		UIVertex item = default;
 		for (int i = 0; i < num; i++)
 		{
-			_1.Add(item);
+			p1.Add(item);
 		}
-		int num4 = _1.Count - 1;
+		int num4 = p1.Count - 1;
 		while (num <= num4)
 		{
-			_1.set_Item(num4, _1.get_Item(num4 - num));
+			p1.set_Item(num4, p1.get_Item(num4 - num));
 			num4--;
 		}
 		for (int j = 0; j < num; j++)
 		{
-			item = _1.get_Item(j + _1 + num);
+			item = p1.get_Item(j + p3 + num);
 			Vector3 position = item.position;
-			item.position.Set(position.x + _1, position.y + _1, position.z);
+			item.position.Set(position.x + p5, position.y + p6, position.z);
 			Color color = effectColor;
-			color.a = (_1 ? (_1.a * (float)(int)item.color.a / 255f) : _1.a);
+			color.a = (p7 ? (p2.a * (float)(int)item.color.a / 255f) : p2.a);
 			item.color = color;
 			if (0f <= num3)
 			{
 				item.uv0 = new Vector2(item.uv0.x, num3);
 			}
-			_1.set_Item(j, item);
+			p1.set_Item(j, item);
 		}
-		_1 = _1;
-		_1 = _1.Count;
+		p3 = p4;
+		p4 = p1.Count;
 	}
 }

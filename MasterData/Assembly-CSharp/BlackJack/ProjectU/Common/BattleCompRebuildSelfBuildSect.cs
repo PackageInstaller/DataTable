@@ -2,8 +2,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompRebuildSelfBuildSect : BattleCompRebuildMultiPlayerPVE
 {
-	public BattleCompRebuildSelfBuildSect(IBattleCompOwner _1, BattleRecord _1, bool _1, bool _1, bool _1, bool _1)
-		: base(_1: false, _1, _1, _1, _1, _1, _1)
+	public BattleCompRebuildSelfBuildSect(IBattleCompOwner p1, BattleRecord p2, bool p3, bool p4, bool p5, bool p6)
+		: base(p1: false, p1, p2, p3, p4, p5, p6)
 	{
 	}
 }

@@ -58,11 +58,11 @@ public class BaoQingTianClueItemUIController : UIControllerBase
 
 	private event Action<int> EventOnButtonClick;
 
-	public void Init(BaoQingTianClueItemParam _1, Action<int> _1)
+	public void Init(BaoQingTianClueItemParam p1, Action<int> p2)
 	{
-		m_param = _1;
+		m_param = p1;
 		EventOnButtonClick = null;
-		EventOnButtonClick += _1;
+		EventOnButtonClick += p2;
 		m_mainStateCtrl = gameObject.GetComponent<CommonUIStateController>();
 		m_buttonEx = gameObject.GetComponent<ButtonEx>();
 		if (m_buttonEx == null)
@@ -99,17 +99,17 @@ public class BaoQingTianClueItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
 		ConfigDataBaoQingTianNoteInfo configDataBaoQingTianNoteInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianNoteInfo(ConfigId);
-		if (configDataBaoQingTianNoteInfo == null || _1 != configDataBaoQingTianNoteInfo.CaseId || _1 != PageIndex)
+		if (configDataBaoQingTianNoteInfo == null || p1 != configDataBaoQingTianNoteInfo.CaseId || p2 != PageIndex)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		}
 		else if (m_mainStateCtrl != null)
 		{
-			gameObject.SetActiveSafely(_1: true);
-			m_mainStateCtrl.SetToUIStateExtra((!IsUnlock) ? "Lock" : "Show", !IsNeedPlayUnlockAni(_1, _1));
+			gameObject.SetActiveSafely(p2: true);
+			m_mainStateCtrl.SetToUIStateExtra((!IsUnlock) ? "Lock" : "Show", !IsNeedPlayUnlockAni(p1, p2));
 		}
 		else
 		{
@@ -125,15 +125,15 @@ public class BaoQingTianClueItemUIController : UIControllerBase
 		}
 		else
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 		}
 	}
 
-	public bool IsNeedPlayUnlockAni(int _1, int _1)
+	public bool IsNeedPlayUnlockAni(int p1, int p2)
 	{
-		if (!BaoQTUtilty.GetClueReadList().Contains(ConfigId) && IsUnlock && _1 == PageIndex)
+		if (!BaoQTUtilty.GetClueReadList().Contains(ConfigId) && IsUnlock && p2 == PageIndex)
 		{
-			return _1 == CaseId;
+			return p1 == CaseId;
 		}
 		return false;
 	}

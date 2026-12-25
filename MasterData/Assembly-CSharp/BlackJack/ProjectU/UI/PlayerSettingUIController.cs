@@ -434,9 +434,9 @@ public sealed class PlayerSettingUIController : UIControllerBase
 
 	protected ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public UIProcess CreateShowUIProcess(bool _1)
+	public UIProcess CreateShowUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -448,11 +448,11 @@ public sealed class PlayerSettingUIController : UIControllerBase
 		UpdateRedPointSetting();
 	}
 
-	public void SetPanelChg(SettingPanelType _1)
+	public void SetPanelChg(SettingPanelType p1)
 	{
-		if (m_settingPanelType != _1)
+		if (m_settingPanelType != p1)
 		{
-			m_settingPanelType = _1;
+			m_settingPanelType = p1;
 			UpdatePanelType();
 			UpdateView();
 		}
@@ -495,12 +495,12 @@ public sealed class PlayerSettingUIController : UIControllerBase
 			}, null);
 		});
 		string channelID = Singleton<SDKProxy>.Instance.GetChannelID();
-		string text = StringTableId.StringTableId_SettingNoticeTitle0.GetString();
+		string p = StringTableId.StringTableId_SettingNoticeTitle0.GetString();
 		if (channelID == "2010571001")
 		{
-			text = StringTableId.StringTableId_SettingNoticeTitle1.GetString();
+			p = StringTableId.StringTableId_SettingNoticeTitle1.GetString();
 		}
-		m_noticeTitleTxt.SetTextSafely(text);
+		m_noticeTitleTxt.SetTextSafely(p);
 	}
 
 	private void UpdatePanelType()
@@ -532,45 +532,45 @@ public sealed class PlayerSettingUIController : UIControllerBase
 		m_musicSlider.value = LocalConfig.Instance.Data.MusicVolume;
 		m_soundSlider.value = LocalConfig.Instance.Data.SoundVolumn;
 		m_voiceSlider.value = LocalConfig.Instance.Data.VoiceVolume;
-		SetBtnSel(m_qualityToggleHigh, _1: false);
-		SetBtnSel(m_qualityToggleMiddle, _1: false);
-		SetBtnSel(m_qualityToggleLow, _1: false);
+		SetBtnSel(m_qualityToggleHigh, p2: false);
+		SetBtnSel(m_qualityToggleMiddle, p2: false);
+		SetBtnSel(m_qualityToggleLow, p2: false);
 		switch (Singleton<QualityManager>.Instance.CurrentQuality)
 		{
 		case QualityManager.EQuality.ELow:
-			SetBtnSel(m_qualityToggleLow, _1: true);
+			SetBtnSel(m_qualityToggleLow, p2: true);
 			break;
 		case QualityManager.EQuality.EMiddle:
-			SetBtnSel(m_qualityToggleMiddle, _1: true);
+			SetBtnSel(m_qualityToggleMiddle, p2: true);
 			break;
 		case QualityManager.EQuality.EHigh:
-			SetBtnSel(m_qualityToggleHigh, _1: true);
+			SetBtnSel(m_qualityToggleHigh, p2: true);
 			break;
 		}
-		SetBtnSel(m_fpsClose, _1: false);
-		SetBtnSel(m_fpsOpen, _1: false);
-		SetBtnSel(m_fpsBattleOpen, _1: false);
+		SetBtnSel(m_fpsClose, p2: false);
+		SetBtnSel(m_fpsOpen, p2: false);
+		SetBtnSel(m_fpsBattleOpen, p2: false);
 		switch (Singleton<QualityManager>.Instance.CurrentFps)
 		{
 		case QualityManager.EFps.ENormal:
-			SetBtnSel(m_fpsClose, _1: true);
+			SetBtnSel(m_fpsClose, p2: true);
 			break;
 		case QualityManager.EFps.EHigh:
-			SetBtnSel(m_fpsOpen, _1: true);
+			SetBtnSel(m_fpsOpen, p2: true);
 			break;
 		case QualityManager.EFps.EBattleHigh:
-			SetBtnSel(m_fpsBattleOpen, _1: true);
+			SetBtnSel(m_fpsBattleOpen, p2: true);
 			break;
 		}
-		SetBtnSel(m_resolutionHigh, _1: false);
-		SetBtnSel(m_resolutionNormal, _1: false);
+		SetBtnSel(m_resolutionHigh, p2: false);
+		SetBtnSel(m_resolutionNormal, p2: false);
 		switch (Singleton<QualityManager>.Instance.CurrentResolution)
 		{
 		case QualityManager.EResolution.ENormal:
-			SetBtnSel(m_resolutionNormal, _1: true);
+			SetBtnSel(m_resolutionNormal, p2: true);
 			break;
 		case QualityManager.EResolution.EHigh:
-			SetBtnSel(m_resolutionHigh, _1: true);
+			SetBtnSel(m_resolutionHigh, p2: true);
 			break;
 		}
 		SetBtnSel(m_colorWeakCloseToggle, !LocalConfig.Instance.Data.GetColorWeakness());
@@ -581,53 +581,53 @@ public sealed class PlayerSettingUIController : UIControllerBase
 	{
 		m_battleToggle.SetActiveSafely(IsPlayerInfoInit);
 		m_BattleToggleBG.SetActiveSafely(IsPlayerInfoInit);
-		SetBtnSel(m_speed1ToggleEx, _1: false);
-		SetBtnSel(m_speed2ToggleEx, _1: false);
-		SetBtnSel(m_speed3ToggleEx, _1: false);
-		SetBtnSel(m_battleMineButton, _1: false);
-		SetBtnSel(m_battleCloseButton, _1: false);
-		SetBtnSel(m_battleOpenBUtton, _1: false);
-		SetBtnSel(m_specialAniMineButton, _1: false);
-		SetBtnSel(m_specialAniCloseButton, _1: false);
-		SetBtnSel(m_specialAniOpenButton, _1: false);
-		SetBtnSel(m_times1Toggle, _1: false);
-		SetBtnSel(m_times2Toggle, _1: false);
+		SetBtnSel(m_speed1ToggleEx, p2: false);
+		SetBtnSel(m_speed2ToggleEx, p2: false);
+		SetBtnSel(m_speed3ToggleEx, p2: false);
+		SetBtnSel(m_battleMineButton, p2: false);
+		SetBtnSel(m_battleCloseButton, p2: false);
+		SetBtnSel(m_battleOpenBUtton, p2: false);
+		SetBtnSel(m_specialAniMineButton, p2: false);
+		SetBtnSel(m_specialAniCloseButton, p2: false);
+		SetBtnSel(m_specialAniOpenButton, p2: false);
+		SetBtnSel(m_times1Toggle, p2: false);
+		SetBtnSel(m_times2Toggle, p2: false);
 		if (LocalUserConfig.Instance != null && LocalUserConfig.Instance.Data != null)
 		{
 			if (LocalUserConfig.Instance.Data.CombatSpeed == 1)
 			{
-				SetBtnSel(m_speed1ToggleEx, _1: true);
+				SetBtnSel(m_speed1ToggleEx, p2: true);
 			}
 			else if (LocalUserConfig.Instance.Data.CombatSpeed == 2)
 			{
-				SetBtnSel(m_speed2ToggleEx, _1: true);
+				SetBtnSel(m_speed2ToggleEx, p2: true);
 			}
 			else
 			{
-				SetBtnSel(m_speed3ToggleEx, _1: true);
+				SetBtnSel(m_speed3ToggleEx, p2: true);
 			}
 			switch (LocalUserConfig.Instance.Data.CombatAniMode)
 			{
 			case 0:
-				SetBtnSel(m_battleOpenBUtton, _1: true);
+				SetBtnSel(m_battleOpenBUtton, p2: true);
 				break;
 			case 1:
-				SetBtnSel(m_battleCloseButton, _1: true);
+				SetBtnSel(m_battleCloseButton, p2: true);
 				break;
 			case 2:
-				SetBtnSel(m_battleMineButton, _1: true);
+				SetBtnSel(m_battleMineButton, p2: true);
 				break;
 			}
 			switch (LocalUserConfig.Instance.Data.CombatSpecialAniMode)
 			{
 			case 0:
-				SetBtnSel(m_specialAniOpenButton, _1: true);
+				SetBtnSel(m_specialAniOpenButton, p2: true);
 				break;
 			case 1:
-				SetBtnSel(m_specialAniCloseButton, _1: true);
+				SetBtnSel(m_specialAniCloseButton, p2: true);
 				break;
 			case 2:
-				SetBtnSel(m_specialAniMineButton, _1: true);
+				SetBtnSel(m_specialAniMineButton, p2: true);
 				break;
 			}
 			SetBtnSel(m_predictOpenToggle, LocalUserConfig.Instance.Data.CombatPredict == 1);
@@ -640,7 +640,7 @@ public sealed class PlayerSettingUIController : UIControllerBase
 		bool flag = true;
 		if (m_playerContext != null && m_playerContext.GamePlayer != null)
 		{
-			flag = m_playerContext.GamePlayer._0024fjD();
+			flag = m_playerContext.GamePlayer._0024hkD();
 		}
 		SetBtnSel(m_pvpOpenToggle, flag);
 		SetBtnSel(m_pvpCloseToggle, !flag);
@@ -654,7 +654,7 @@ public sealed class PlayerSettingUIController : UIControllerBase
 		m_propellingToggleBG.SetActiveSafely(PlayerPushSettingUITask.IsShowPushBtn());
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			IEnumerable<SystemPushType> enumerable = projectUPlayerContext.GamePlayer._0024Gzd();
+			IEnumerable<SystemPushType> enumerable = projectUPlayerContext.GamePlayer._0024IaD();
 			SetGroupSelect(m_completedGroup, enumerable != null && enumerable.Contains(SystemPushType.SystemPushType_DelegateMissionCompleted));
 			SetGroupSelect(m_openGroup, enumerable != null && enumerable.Contains(SystemPushType.SystemPushType_GuildOptionalMission));
 			SetGroupSelect(m_roastFishGroup, enumerable != null && enumerable.Contains(SystemPushType.SystemPushType_FoodEnergy));
@@ -669,107 +669,107 @@ public sealed class PlayerSettingUIController : UIControllerBase
 		m_redPointToggleBG.SetActiveSafely(IsRedPointInfoInit);
 		if (IsRedPointInfoInit)
 		{
-			SetBtnSel(m_dailyOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Mission));
-			SetBtnSel(m_dailyCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Mission));
-			SetBtnSel(m_mailOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Mail));
-			SetBtnSel(m_mailCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Mail));
-			SetBtnSel(m_guildOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Guild));
-			SetBtnSel(m_guildCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Guild));
-			SetBtnSel(m_shanHeZhiOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Travel));
-			SetBtnSel(m_shanHeZhiCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Travel));
-			SetBtnSel(m_wangDingOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Mix));
-			SetBtnSel(m_wangDingCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Mix));
-			SetBtnSel(m_lieXingOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Star));
-			SetBtnSel(m_lieXingCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Star));
-			SetBtnSel(m_storeOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Trend));
-			SetBtnSel(m_storeCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Trend));
-			SetBtnSel(m_zhaoHuanOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Gacha));
-			SetBtnSel(m_zhaoHuanCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Gacha));
-			SetBtnSel(m_bagOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Bag));
-			SetBtnSel(m_bagCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Bag));
-			SetBtnSel(m_characterOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Character));
-			SetBtnSel(m_characterCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Character));
-			SetBtnSel(m_activityOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Activity));
-			SetBtnSel(m_activityRewardToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_ActivityReward) && !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Activity));
-			SetBtnSel(m_activityCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Activity) && !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_ActivityReward));
-			SetBtnSel(m_shiZhiXiOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_ShiStory));
-			SetBtnSel(m_shiZhiXiCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_ShiStory));
-			SetBtnSel(m_yiWenOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_UnnormalStory));
-			SetBtnSel(m_yiWenCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_UnnormalStory));
-			SetBtnSel(m_jiangHuOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Society));
-			SetBtnSel(m_jiangHuRewardToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_SocietyReward) && !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Society));
-			SetBtnSel(m_jiangHuCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Society) && !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_SocietyReward));
-			SetBtnSel(m_zhuLuOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_PVP));
-			SetBtnSel(m_zhuLuCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_PVP));
-			SetBtnSel(m_boXunOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_FakePVP));
-			SetBtnSel(m_boXunCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_FakePVP));
-			SetBtnSel(m_souShenOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Card));
-			SetBtnSel(m_souShenCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Card));
-			SetBtnSel(m_ziXunOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Info));
-			SetBtnSel(m_ziXunCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Info));
-			SetBtnSel(m_duoChangOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_PVPbutton));
-			SetBtnSel(m_duoChangCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_PVPbutton));
-			SetBtnSel(m_qiYuOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Speical));
-			SetBtnSel(m_qiYuCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Speical));
-			SetBtnSel(m_banBenOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Versionpage));
-			SetBtnSel(m_banBenCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Versionpage));
-			SetBtnSel(m_homeOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Home));
-			SetBtnSel(m_homeCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Home));
-			SetBtnSel(m_friendOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Friend));
-			SetBtnSel(m_friendCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Friend));
-			SetBtnSel(m_chatOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Talk));
-			SetBtnSel(m_chatCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Talk));
-			SetBtnSel(m_zhanBaoOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Report));
-			SetBtnSel(m_zhanBaoCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Report));
-			SetBtnSel(m_bookOpenToggle, m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Book));
-			SetBtnSel(m_bookCloseToggle, !m_playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Book));
+			SetBtnSel(m_dailyOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Mission));
+			SetBtnSel(m_dailyCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Mission));
+			SetBtnSel(m_mailOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Mail));
+			SetBtnSel(m_mailCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Mail));
+			SetBtnSel(m_guildOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Guild));
+			SetBtnSel(m_guildCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Guild));
+			SetBtnSel(m_shanHeZhiOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Travel));
+			SetBtnSel(m_shanHeZhiCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Travel));
+			SetBtnSel(m_wangDingOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Mix));
+			SetBtnSel(m_wangDingCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Mix));
+			SetBtnSel(m_lieXingOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Star));
+			SetBtnSel(m_lieXingCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Star));
+			SetBtnSel(m_storeOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Trend));
+			SetBtnSel(m_storeCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Trend));
+			SetBtnSel(m_zhaoHuanOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Gacha));
+			SetBtnSel(m_zhaoHuanCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Gacha));
+			SetBtnSel(m_bagOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Bag));
+			SetBtnSel(m_bagCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Bag));
+			SetBtnSel(m_characterOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Character));
+			SetBtnSel(m_characterCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Character));
+			SetBtnSel(m_activityOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Activity));
+			SetBtnSel(m_activityRewardToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_ActivityReward) && !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Activity));
+			SetBtnSel(m_activityCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Activity) && !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_ActivityReward));
+			SetBtnSel(m_shiZhiXiOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_ShiStory));
+			SetBtnSel(m_shiZhiXiCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_ShiStory));
+			SetBtnSel(m_yiWenOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_UnnormalStory));
+			SetBtnSel(m_yiWenCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_UnnormalStory));
+			SetBtnSel(m_jiangHuOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Society));
+			SetBtnSel(m_jiangHuRewardToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_SocietyReward) && !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Society));
+			SetBtnSel(m_jiangHuCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Society) && !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_SocietyReward));
+			SetBtnSel(m_zhuLuOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_PVP));
+			SetBtnSel(m_zhuLuCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_PVP));
+			SetBtnSel(m_boXunOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_FakePVP));
+			SetBtnSel(m_boXunCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_FakePVP));
+			SetBtnSel(m_souShenOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Card));
+			SetBtnSel(m_souShenCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Card));
+			SetBtnSel(m_ziXunOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Info));
+			SetBtnSel(m_ziXunCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Info));
+			SetBtnSel(m_duoChangOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_PVPbutton));
+			SetBtnSel(m_duoChangCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_PVPbutton));
+			SetBtnSel(m_qiYuOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Speical));
+			SetBtnSel(m_qiYuCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Speical));
+			SetBtnSel(m_banBenOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Versionpage));
+			SetBtnSel(m_banBenCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Versionpage));
+			SetBtnSel(m_homeOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Home));
+			SetBtnSel(m_homeCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Home));
+			SetBtnSel(m_friendOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Friend));
+			SetBtnSel(m_friendCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Friend));
+			SetBtnSel(m_chatOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Talk));
+			SetBtnSel(m_chatCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Talk));
+			SetBtnSel(m_zhanBaoOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Report));
+			SetBtnSel(m_zhanBaoCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Report));
+			SetBtnSel(m_bookOpenToggle, m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Book));
+			SetBtnSel(m_bookCloseToggle, !m_playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Book));
 			if (m_playerBasicRedPointInfo.RedPoints.IsSupersetOf(PlayerSettingUITask.m_allRedPointList))
 			{
-				SetBtnSel(m_allOpenToggle, _1: true);
-				SetBtnSel(m_onlyRewardToggle, _1: false);
-				SetBtnSel(m_customizeToggle, _1: false);
-				m_customizeToggle.SetActiveSafely(_1: false);
+				SetBtnSel(m_allOpenToggle, p2: true);
+				SetBtnSel(m_onlyRewardToggle, p2: false);
+				SetBtnSel(m_customizeToggle, p2: false);
+				m_customizeToggle.SetActiveSafely(p2: false);
 			}
 			else if (m_playerBasicRedPointInfo.RedPoints.SetEquals(PlayerSettingUITask.m_onlyRewardRedPointList))
 			{
-				SetBtnSel(m_allOpenToggle, _1: false);
-				SetBtnSel(m_onlyRewardToggle, _1: true);
-				SetBtnSel(m_customizeToggle, _1: false);
-				m_customizeToggle.SetActiveSafely(_1: false);
+				SetBtnSel(m_allOpenToggle, p2: false);
+				SetBtnSel(m_onlyRewardToggle, p2: true);
+				SetBtnSel(m_customizeToggle, p2: false);
+				m_customizeToggle.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				SetBtnSel(m_allOpenToggle, _1: false);
-				SetBtnSel(m_onlyRewardToggle, _1: false);
-				SetBtnSel(m_customizeToggle, _1: true);
-				m_customizeToggle.SetActiveSafely(_1: true);
+				SetBtnSel(m_allOpenToggle, p2: false);
+				SetBtnSel(m_onlyRewardToggle, p2: false);
+				SetBtnSel(m_customizeToggle, p2: true);
+				m_customizeToggle.SetActiveSafely(p2: true);
 			}
 		}
 	}
 
-	private void SetGroupSelect(GameObject _1, bool _1)
+	private void SetGroupSelect(GameObject p1, bool p2)
 	{
-		GameObject gameObject = GameObjectUtility.FindChildGameObject_R(_1, "OpenToggle");
-		GameObject gameObject2 = GameObjectUtility.FindChildGameObject_R(_1, "CloseToggle");
-		SetBtnSel(gameObject, _1);
-		SetBtnSel(gameObject2, !_1);
+		GameObject p3 = GameObjectUtility.FindChildGameObject_R(p1, "OpenToggle");
+		GameObject p4 = GameObjectUtility.FindChildGameObject_R(p1, "CloseToggle");
+		SetBtnSel(p3, p2);
+		SetBtnSel(p4, !p2);
 	}
 
-	private void SetBtnSel(Button _1, bool _1)
+	private void SetBtnSel(Button p1, bool p2)
 	{
-		CommonUIStateController componentInChildren = _1.GetComponentInChildren<CommonUIStateController>();
+		CommonUIStateController componentInChildren = p1.GetComponentInChildren<CommonUIStateController>();
 		if ((bool)componentInChildren)
 		{
-			componentInChildren.SetToUIStateExtra(_1 ? "Select" : "Unselect", true);
+			componentInChildren.SetToUIStateExtra(p2 ? "Select" : "Unselect", p2: true);
 		}
 	}
 
-	private void SetBtnSel(GameObject _1, bool _1)
+	private void SetBtnSel(GameObject p1, bool p2)
 	{
-		CommonUIStateController componentInChildren = _1.GetComponentInChildren<CommonUIStateController>();
+		CommonUIStateController componentInChildren = p1.GetComponentInChildren<CommonUIStateController>();
 		if ((bool)componentInChildren)
 		{
-			componentInChildren.SetToUIStateExtra(_1 ? "Select" : "Unselect", true);
+			componentInChildren.SetToUIStateExtra(p2 ? "Select" : "Unselect", p2: true);
 		}
 	}
 

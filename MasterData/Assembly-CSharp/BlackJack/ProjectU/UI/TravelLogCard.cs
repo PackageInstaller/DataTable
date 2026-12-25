@@ -39,63 +39,63 @@ public class TravelLogCard : UIControllerBase
 		m_achievementItem = GameObjectUtility.AddControllerToGameObject<TravelLogAchievementItem>(m_achievementRoot);
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
-	public void SetLogText(ConfigDataHomeTravelEventTextInfo _1, int _1)
+	public void SetLogText(ConfigDataHomeTravelEventTextInfo p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_txt.SetTextSafely(string.Empty);
 			return;
 		}
-		string text = _1.GetLocText();
+		string text = p1.GetLocText();
 		if (text.Contains("{NAME}"))
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-			string newValue = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey) : string.Empty);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2);
+			string newValue = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey) : string.Empty);
 			text = text.Replace("{NAME}", newValue);
 		}
 		m_txt.SetTextSafely(text);
 	}
 
-	public void SetLogIcon(ConfigDataHomeTravelEventTextInfo _1)
+	public void SetLogIcon(ConfigDataHomeTravelEventTextInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_icon.SetActiveSafely(_1: false);
+			m_icon.SetActiveSafely(p2: false);
 			m_icon.sprite = null;
 			return;
 		}
-		ConfigDataHomeTravelEventTextIcon configDataHomeTravelEventTextIcon = ConfigDataLoader.Instance.GetConfigDataHomeTravelEventTextIcon(_1.IconID);
+		ConfigDataHomeTravelEventTextIcon configDataHomeTravelEventTextIcon = ConfigDataLoader.Instance.GetConfigDataHomeTravelEventTextIcon(p1.IconID);
 		if (configDataHomeTravelEventTextIcon == null)
 		{
-			m_icon.SetActiveSafely(_1: false);
+			m_icon.SetActiveSafely(p2: false);
 			m_icon.sprite = null;
 		}
 		else
 		{
 			m_icon.SetSpriteSafely(AssetUtility.GetSprite(configDataHomeTravelEventTextIcon.IconRes));
-			m_icon.SetActiveSafely(_1: true);
+			m_icon.SetActiveSafely(p2: true);
 		}
 	}
 
-	public CommonItemIconUIController GetOrCreateItemIcon(int _1)
+	public CommonItemIconUIController GetOrCreateItemIcon(int p1)
 	{
 		CommonItemIconUIController commonItemIconUIController = null;
-		if (m_itemIcons.IsIndexValid(_1))
+		if (m_itemIcons.IsIndexValid(p1))
 		{
-			commonItemIconUIController = m_itemIcons.get_Item(_1);
+			commonItemIconUIController = m_itemIcons.get_Item(p1);
 		}
-		else if (_1 >= 0 && _1 < 2)
+		else if (p1 >= 0 && p1 < 2)
 		{
-			if (_1 == 0)
+			if (p1 == 0)
 			{
 				commonItemIconUIController = CommonItemIconUIController.CreateItemIcon(m_rewardDummy1, null);
 			}
-			if (_1 == 1)
+			if (p1 == 1)
 			{
 				commonItemIconUIController = CommonItemIconUIController.CreateItemIcon(m_rewardDummy2, null);
 			}
@@ -104,37 +104,37 @@ public class TravelLogCard : UIControllerBase
 		return commonItemIconUIController;
 	}
 
-	public void ShowItemIcons(List<BagItem> _1)
+	public void ShowItemIcons(List<BagItem> p1)
 	{
 		HideAllItemIcons();
-		_1?.RemoveAll((BagItem bagItem2) => bagItem2.m_count <= 0);
-		int num = _1?.Count ?? 0;
+		p1?.RemoveAll((BagItem bagItem) => bagItem.m_count <= 0);
+		int num = p1?.Count ?? 0;
 		for (int num2 = 0; num2 < 2 && num2 < num; num2++)
 		{
 			CommonItemIconUIController orCreateItemIcon = GetOrCreateItemIcon(num2);
 			if (orCreateItemIcon != null)
 			{
-				BagItem bagItem = _1.get_Item(num2);
-				orCreateItemIcon.SetActiveSafely(_1: true);
-				orCreateItemIcon.SetItemInfo(bagItem);
+				BagItem p2 = p1.get_Item(num2);
+				orCreateItemIcon.SetActiveSafely(p2: true);
+				orCreateItemIcon.SetItemInfo(p2);
 				orCreateItemIcon.RegisterDefaultItemClick();
 			}
 		}
 	}
 
-	public void ShowItemIcons(List<ItemInfo> _1)
+	public void ShowItemIcons(List<ItemInfo> p1)
 	{
 		HideAllItemIcons();
-		_1?.RemoveAll((ItemInfo itemInfo2) => itemInfo2.Count <= 0);
-		int num = _1?.Count ?? 0;
+		p1?.RemoveAll((ItemInfo itemInfo) => itemInfo.Count <= 0);
+		int num = p1?.Count ?? 0;
 		for (int num2 = 0; num2 < 2 && num2 < num; num2++)
 		{
 			CommonItemIconUIController orCreateItemIcon = GetOrCreateItemIcon(num2);
 			if (orCreateItemIcon != null)
 			{
-				ItemInfo itemInfo = _1.get_Item(num2);
-				orCreateItemIcon.SetActiveSafely(_1: true);
-				orCreateItemIcon.SetItemInfo(itemInfo);
+				ItemInfo p2 = p1.get_Item(num2);
+				orCreateItemIcon.SetActiveSafely(p2: true);
+				orCreateItemIcon.SetItemInfo(p2);
 				orCreateItemIcon.RegisterDefaultItemClick();
 			}
 		}
@@ -148,18 +148,18 @@ public class TravelLogCard : UIControllerBase
 		}
 		foreach (CommonItemIconUIController itemIcon in m_itemIcons)
 		{
-			itemIcon.SetActiveSafely(_1: false);
+			itemIcon.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void SetAchievementView(ConfigDataHomeTravelAchievementInfo _1)
+	public void SetAchievementView(ConfigDataHomeTravelAchievementInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_achievementItem.SetActive(_1: false);
+			m_achievementItem.SetActive(p1: false);
 			return;
 		}
-		m_achievementItem.SetActive(_1: true);
-		m_achievementItem.Inflate(_1.GetLocTitle(), _1: false);
+		m_achievementItem.SetActive(p1: true);
+		m_achievementItem.Inflate(p1.GetLocTitle(), p2: false);
 	}
 }

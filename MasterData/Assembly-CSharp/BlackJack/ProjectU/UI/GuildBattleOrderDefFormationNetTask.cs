@@ -35,9 +35,9 @@ public class GuildBattleOrderDefFormationNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	private void OnNetTaskAck(int _1, List<GuildBattleDefFormationSimpleInfo> _1)
+	private void OnNetTaskAck(int p1, List<GuildBattleDefFormationSimpleInfo> p2)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 }

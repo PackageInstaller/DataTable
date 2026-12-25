@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerRelicBattleBase
 {
-	ConfigDataRelicBattleEntryInfo _0024yCe();
+	ConfigDataRelicBattleEntryInfo _0024Gee();
 
-	RelicBattleEntryInfo _0024XCe(int _1);
+	RelicBattleEntryInfo _0024gee(int p1);
 
-	bool _0024YCe(int _1, int _1, out int _1);
+	bool _0024hee(int p1, int p2, out int p3);
 
-	bool _0024zCe(int _1, int _1, out int _1);
+	bool _0024Hee(int p1, int p2, out int p3);
 
-	void _0024ZCe(List<RelicBattleEntryRankInfo> _1);
+	void _0024iee(List<RelicBattleEntryRankInfo> p1);
 }

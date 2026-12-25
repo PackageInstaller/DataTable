@@ -66,13 +66,13 @@ public class HomeXianLianCurrencyUIController : UIControllerBase
 	[SerializeField]
 	private List<XianLianResourceInfo> m_infoList = new List<XianLianResourceInfo>();
 
-	public void SetHomeList(GameObject _1)
+	public void SetHomeList(GameObject p1)
 	{
 		List<int> list = new List<int> { 402081001, 402081002, 402081003, 402081004, 402081005, 402081006 };
 		List<XianLianResourceInfo> list2 = new List<XianLianResourceInfo>();
 		for (int i = 0; i < list.Count; i++)
 		{
-			GameObject gameObject = UIUtility.FindChildGameObject(_1, "MaterialGroup" + (i + 1));
+			GameObject gameObject = UIUtility.FindChildGameObject(p1, "MaterialGroup" + (i + 1));
 			if (!(gameObject == null))
 			{
 				XianLianResourceInfo xianLianResourceInfo = new XianLianResourceInfo();
@@ -84,9 +84,9 @@ public class HomeXianLianCurrencyUIController : UIControllerBase
 		SetInfoList(list2);
 	}
 
-	public void SetInfoList(List<XianLianResourceInfo> _1)
+	public void SetInfoList(List<XianLianResourceInfo> p1)
 	{
-		m_infoList = _1;
+		m_infoList = p1;
 		for (int i = 0; i < m_infoList.Count; i++)
 		{
 			if (m_infoList.get_Item(i) != null)
@@ -98,22 +98,22 @@ public class HomeXianLianCurrencyUIController : UIControllerBase
 		Refresh();
 	}
 
-	public void SetBelongTask(UITask _1)
+	public void SetBelongTask(UITask p1)
 	{
-		m_task = _1;
+		m_task = p1;
 	}
 
 	public void Refresh()
 	{
 		m_itemInfo.Clear();
-		m_itemInfo.AddRange(GameStaticVar.gamePlayer._0024AXd());
+		m_itemInfo.AddRange(GameStaticVar.gamePlayer._0024CYd());
 		RefreshItems();
 	}
 
-	public void RefreshAddItems(List<ItemInfo> _1)
+	public void RefreshAddItems(List<ItemInfo> p1)
 	{
 		m_itemInfo.Clear();
-		m_itemInfo.AddRange(_1);
+		m_itemInfo.AddRange(p1);
 		RefreshItems();
 	}
 
@@ -128,44 +128,44 @@ public class HomeXianLianCurrencyUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateItem(XianLianResourceInfo _1)
+	private void UpdateItem(XianLianResourceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.m_itemId);
-		int num = GameStaticVar.gamePlayer._0024rtd(configDataItemInfo.ItemType, _1.m_itemId);
-		int num2 = GameStaticVar.gamePlayer._0024GHD(configDataItemInfo.ItemType, _1.m_itemId);
-		_1.m_curText.text = num.ToString();
-		_1.m_curText.color = Color.white;
-		_1.m_curMax.text = num2.ToString();
-		_1.m_itemIcon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.m_itemId);
+		int num = GameStaticVar.gamePlayer._0024tud(configDataItemInfo.ItemType, p1.m_itemId);
+		int num2 = GameStaticVar.gamePlayer._0024IID(configDataItemInfo.ItemType, p1.m_itemId);
+		p1.m_curText.text = num.ToString();
+		p1.m_curText.color = Color.white;
+		p1.m_curMax.text = num2.ToString();
+		p1.m_itemIcon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		if (num >= num2)
 		{
-			_1.m_curText.text = string.Format("<color={0}>{1}</color>", "#FF0000FF", num);
+			p1.m_curText.text = string.Format("<color={0}>{1}</color>", "#FF0000FF", num);
 		}
-		ItemInfo itemInfo = m_itemInfo.Find((ItemInfo itemInfo2) => itemInfo2.ItemId == _1.m_itemId);
-		if (itemInfo != null && GameStaticVar.gamePlayer._0024lbe().IsAuto)
+		ItemInfo itemInfo = m_itemInfo.Find((ItemInfo itemInfo2) => itemInfo2.ItemId == p1.m_itemId);
+		if (itemInfo != null && GameStaticVar.gamePlayer._0024nce().IsAuto)
 		{
-			_1.m_outGroup.SetActiveSafely(_1: true);
+			p1.m_outGroup.SetActiveSafely(p2: true);
 			if (itemInfo.Count < 0)
 			{
-				_1.m_valText.text = string.Format("<color={0}>{1}</color>", "#FF0000FF", itemInfo.Count);
+				p1.m_valText.text = string.Format("<color={0}>{1}</color>", "#FF0000FF", itemInfo.Count);
 			}
 			else
 			{
-				_1.m_valText.text = string.Format("<color={0}>{1}</color>", "#D5CEA9FF", itemInfo.Count);
+				p1.m_valText.text = string.Format("<color={0}>{1}</color>", "#D5CEA9FF", itemInfo.Count);
 			}
 		}
 		else
 		{
-			_1.m_outGroup.SetActiveSafely(_1: false);
+			p1.m_outGroup.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnAddBtnClick(XianLianResourceInfo _1)
+	private void OnAddBtnClick(XianLianResourceInfo p1)
 	{
-		ItemGetApproachUITask.StartFromCurrency(ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.m_itemId).ItemType, _1.m_itemId, (m_task != null) ? m_task.CurrentIntent : null);
+		ItemGetApproachUITask.StartFromCurrency(ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.m_itemId).ItemType, p1.m_itemId, (m_task != null) ? m_task.CurrentIntent : null);
 	}
 }

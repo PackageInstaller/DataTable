@@ -79,9 +79,9 @@ public class PeakArenaBanPickEndUIController : UIControllerBase
 	[AutoBind("./RightBottomGroup/RightPlaque", AutoBindAttribute.InitState.NotInit, false)]
 	public Transform m_rightPlayerPlaqueRoot;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -95,7 +95,7 @@ public class PeakArenaBanPickEndUIController : UIControllerBase
 		for (int i = 0; i < m_leftPlayerPlaqueRoot.childCount; i++)
 		{
 			Transform child = m_leftPlayerPlaqueRoot.GetChild(i);
-			child.SetActiveSafely(_1: false);
+			child.SetActiveSafely(p2: false);
 			SeasonDataAchievementTag4LoadingUIController item = child.gameObject.AddPrefabController<SeasonDataAchievementTag4LoadingUIController>();
 			m_leftTagList.Add(item);
 		}
@@ -103,7 +103,7 @@ public class PeakArenaBanPickEndUIController : UIControllerBase
 		for (int j = 0; j < m_rightPlayerPlaqueRoot.childCount; j++)
 		{
 			Transform child2 = m_rightPlayerPlaqueRoot.GetChild(j);
-			child2.SetActiveSafely(_1: false);
+			child2.SetActiveSafely(p2: false);
 			SeasonDataAchievementTag4LoadingUIController item2 = child2.gameObject.AddPrefabController<SeasonDataAchievementTag4LoadingUIController>();
 			m_rightTagList.Add(item2);
 		}
@@ -118,7 +118,7 @@ public class PeakArenaBanPickEndUIController : UIControllerBase
 
 	public void UpdateView()
 	{
-		string text = GameStaticVar.gamePlayer._0024ojD();
+		string text = GameStaticVar.gamePlayer._0024qkD();
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		bool flag = currentProcess.m_redPlayer.playerId != text;
 		bool flag2 = currentProcess.firstHandPlayer == PeakArenaPlayerType.Blue;
@@ -150,10 +150,10 @@ public class PeakArenaBanPickEndUIController : UIControllerBase
 			}
 			if (peakArenaPlayerData.playerInfo.AchieveTagIds != null && peakArenaPlayerData.playerInfo.AchieveTagIds.Count > 0)
 			{
-				m_leftPlayerPlaqueRoot.SetActiveSafely(_1: true);
-				m_leftTagList.ForEach((SeasonDataAchievementTag4LoadingUIController seasonDataAchievementTag4LoadingUIController) =>
+				m_leftPlayerPlaqueRoot.SetActiveSafely(p2: true);
+				m_leftTagList.ForEach((SeasonDataAchievementTag4LoadingUIController p1) =>
 				{
-					seasonDataAchievementTag4LoadingUIController.gameObject.SetActiveSafely(_1: false);
+					p1.gameObject.SetActiveSafely(p2: false);
 				});
 				for (int num = 0; num < peakArenaPlayerData.playerInfo.AchieveTagIds.Count && num < m_leftTagList.Count; num++)
 				{
@@ -187,10 +187,10 @@ public class PeakArenaBanPickEndUIController : UIControllerBase
 		}
 		if (peakArenaPlayerData2.playerInfo.AchieveTagIds != null && peakArenaPlayerData2.playerInfo.AchieveTagIds.Count > 0)
 		{
-			m_rightPlayerPlaqueRoot.SetActiveSafely(_1: true);
-			m_rightTagList.ForEach((SeasonDataAchievementTag4LoadingUIController seasonDataAchievementTag4LoadingUIController) =>
+			m_rightPlayerPlaqueRoot.SetActiveSafely(p2: true);
+			m_rightTagList.ForEach((SeasonDataAchievementTag4LoadingUIController p1) =>
 			{
-				seasonDataAchievementTag4LoadingUIController.gameObject.SetActiveSafely(_1: false);
+				p1.gameObject.SetActiveSafely(p2: false);
 			});
 			for (int num2 = 0; num2 < peakArenaPlayerData2.playerInfo.AchieveTagIds.Count && num2 < m_rightTagList.Count; num2++)
 			{
@@ -199,46 +199,46 @@ public class PeakArenaBanPickEndUIController : UIControllerBase
 		}
 	}
 
-	private void SetStarScore(Transform _1, int _1, int _1, Text _1, int _1)
+	private void SetStarScore(Transform p1, int p2, int p3, Text p4, int p5)
 	{
-		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(_1);
-		int num = configDataPeakArenaDanInfo?.BaselineStar ?? _1;
+		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(p2);
+		int num = configDataPeakArenaDanInfo?.BaselineStar ?? p3;
 		if (configDataPeakArenaDanInfo != null && configDataPeakArenaDanInfo.DanGroup >= PeakArenaUITask.TopDanRank)
 		{
 			num = 0;
-			_1.SetActiveSafely(_1: true);
-			_1.text = _1.ToString();
+			p4.SetActiveSafely(p2: true);
+			p4.text = p5.ToString();
 		}
 		else
 		{
-			_1.SetActiveSafely(_1: false);
+			p4.SetActiveSafely(p2: false);
 		}
-		int num2 = num - _1.childCount;
-		Transform child = _1.GetChild(0);
+		int num2 = num - p1.childCount;
+		Transform child = p1.GetChild(0);
 		if (child != null)
 		{
 			for (int i = 0; i < num2; i++)
 			{
-				GameObjectInstanteUtil.Instantiate(child.gameObject, _1);
+				GameObjectInstanteUtil.Instantiate(child.gameObject, p1);
 			}
 		}
-		for (int j = 0; j < _1.childCount; j++)
+		for (int j = 0; j < p1.childCount; j++)
 		{
-			Transform child2 = _1.GetChild(j);
+			Transform child2 = p1.GetChild(j);
 			child2.SetActiveSafely(j < num);
 			if (j < num)
 			{
 				CommonUIStateController component = child2.GetComponent<CommonUIStateController>();
 				if (component != null)
 				{
-					component.SetToUIStateExtra((j < _1) ? "Normal" : "Grey", true);
+					component.SetToUIStateExtra((j < p3) ? "Normal" : "Grey", p2: true);
 				}
 			}
 		}
 	}
 
-	private void CreateCharacterItem(int _1, Transform _1)
+	private void CreateCharacterItem(int p1, Transform p2)
 	{
-		m_charItemPool.Allocate(out var _, _1.gameObject).UpdateView(_1);
+		m_charItemPool.Allocate(out var _, p2.gameObject).UpdateView(p1);
 	}
 }

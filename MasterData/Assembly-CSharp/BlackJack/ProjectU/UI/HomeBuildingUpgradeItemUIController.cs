@@ -44,21 +44,21 @@ public class HomeBuildingUpgradeItemUIController : UIControllerBase
 
 	public bool IsShow { get; private set; }
 
-	public void ShowView(HomeBuildingType _1, GameObject _1, HomeMainUITask _1)
+	public void ShowView(HomeBuildingType p1, GameObject p2, HomeMainUITask p3)
 	{
-		m_buildingType = _1;
-		m_bindObj = _1;
-		MainUITask = _1;
-		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(_1);
+		m_buildingType = p1;
+		m_bindObj = p2;
+		MainUITask = p3;
+		m_homeBuilding = GameStaticVar.gamePlayer._0024bce<HomeBuilding>(p1);
 		RectTransform rectTransform = gameObject.transform.parent.transform as RectTransform;
 		m_halfWidth = rectTransform.rect.width / 2f - (gameObject.transform as RectTransform).rect.width / 2f;
 		m_halfHeight = rectTransform.rect.height / 2f - (gameObject.transform as RectTransform).rect.height * 0.4f;
 		ShowInternal();
 	}
 
-	public void Tick(float _1, Camera _1)
+	public void Tick(float p1, Camera p2)
 	{
-		UpdateStatus(_1);
+		UpdateStatus(p2);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -70,12 +70,12 @@ public class HomeBuildingUpgradeItemUIController : UIControllerBase
 	private void ShowInternal()
 	{
 		m_isMatchCondition = HomeUtility.CanFirstUpgrade(m_homeBuilding);
-		string text = ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_HomeTipBubbleDefault);
-		m_imageIcon.sprite = AssetUtility.GetSprite(text);
+		string p = ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_HomeTipBubbleDefault);
+		m_imageIcon.sprite = AssetUtility.GetSprite(p);
 		UpdateStatus(MainUITask.HomeSceneController.CampCamera);
 	}
 
-	private void CheckBubblePos(Camera _1)
+	private void CheckBubblePos(Camera p1)
 	{
 		IsShow = false;
 		m_pos = Vector3.zero;
@@ -83,9 +83,9 @@ public class HomeBuildingUpgradeItemUIController : UIControllerBase
 		{
 			return;
 		}
-		Vector2 _2 = Vector2.zero;
-		bool bindPos = GetBindPos(_1, ref _2);
-		Vector2 vector = _2 - new Vector2(0f, 100f);
+		Vector2 p2 = Vector2.zero;
+		bool bindPos = GetBindPos(p1, ref p2);
+		Vector2 vector = p2 - new Vector2(0f, 100f);
 		if (bindPos || (!(Mathf.Abs(vector.x) > m_halfWidth) && !(Mathf.Abs(vector.y) > m_halfHeight)))
 		{
 			return;
@@ -117,29 +117,29 @@ public class HomeBuildingUpgradeItemUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateStatus(Camera _1)
+	private void UpdateStatus(Camera p1)
 	{
-		CheckBubblePos(_1);
+		CheckBubblePos(p1);
 		if (IsShow)
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 			SetAnchorPos(m_pos);
 			UpdateUICtrl(m_uiCtrl, m_posDir);
 		}
 		else
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	public bool GetBindPos(Camera _1, ref Vector2 _1)
+	public bool GetBindPos(Camera p1, ref Vector2 p2)
 	{
 		if (m_bindObj == null)
 		{
 			return false;
 		}
 		Vector3 vector = m_bindObj.gameObject.transform.position + new Vector3(0f, 1.2f, 0f);
-		Vector3 vector2 = _1.WorldToScreenPoint(vector);
+		Vector3 vector2 = p1.WorldToScreenPoint(vector);
 		if (m_parentTransform == null)
 		{
 			m_parentTransform = gameObject.transform.parent.transform as RectTransform;
@@ -150,7 +150,7 @@ public class HomeBuildingUpgradeItemUIController : UIControllerBase
 		}
 		bool flag = RectTransformUtility.RectangleContainsScreenPoint(m_parentTransform, vector2);
 		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, vector2, m_canvasCamera, out var localPoint);
-		_1 = localPoint;
+		p2 = localPoint;
 		if (!flag)
 		{
 			HomeMainUITask mainUITask = MainUITask;
@@ -161,44 +161,44 @@ public class HomeBuildingUpgradeItemUIController : UIControllerBase
 			}
 			Vector3 vector3 = mainUITask.HomeSceneController.mCameraCtrl.GetPosition() + new Vector3(0f, 1f, 0f);
 			Vector3 vector4 = vector - vector3;
-			if (vector4.z < -9f && _1.y > m_halfHeight)
+			if (vector4.z < -9f && p2.y > m_halfHeight)
 			{
-				_1.y = 0f - m_halfHeight;
+				p2.y = 0f - m_halfHeight;
 			}
-			if (vector4.z > 10f && _1.y < 0f - m_halfHeight)
+			if (vector4.z > 10f && p2.y < 0f - m_halfHeight)
 			{
-				_1.y = m_halfHeight;
+				p2.y = m_halfHeight;
 			}
 		}
 		return flag;
 	}
 
-	private void SetAnchorPos(Vector3 _1)
+	private void SetAnchorPos(Vector3 p1)
 	{
-		(gameObject.transform as RectTransform).anchoredPosition = _1;
+		(gameObject.transform as RectTransform).anchoredPosition = p1;
 	}
 
-	private void UpdateUICtrl(CommonUIStateController _1, BindPosDirEnum _1)
+	private void UpdateUICtrl(CommonUIStateController p1, BindPosDirEnum p2)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case BindPosDirEnum.up:
-			_1.SetToUIStateExtra("Up", false, false);
+			p1.SetToUIStateExtra("Up", p2: false, p3: false);
 			break;
 		case BindPosDirEnum.down:
-			_1.SetToUIStateExtra("Down", false, false);
+			p1.SetToUIStateExtra("Down", p2: false, p3: false);
 			break;
 		case BindPosDirEnum.left:
-			_1.SetToUIStateExtra("Left", false, false);
+			p1.SetToUIStateExtra("Left", p2: false, p3: false);
 			break;
 		case BindPosDirEnum.right:
-			_1.SetToUIStateExtra("Right", false, false);
+			p1.SetToUIStateExtra("Right", p2: false, p3: false);
 			break;
 		}
 	}
 
 	private void OnBubbleClick()
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_BubbleTipClick, m_buildingType);
+		Singleton<EventManager>.Instance._0024BOb(EventID.HomeBuilding_BubbleTipClick, m_buildingType);
 	}
 }

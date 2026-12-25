@@ -13,7 +13,7 @@ using Newtonsoft.Json;
 
 namespace BlackJack.ProjectU.UI;
 
-public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITask).Name)
+public class TravelDispatchUITask(string p1) : UITask(typeof(TravelDispatchUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -81,16 +81,16 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool StartTask(TravelDispatchUIParam _1)
+	public static bool StartTask(TravelDispatchUIParam p1)
 	{
-		if (_1 == null || _1.WayPoint == null)
+		if (p1 == null || p1.WayPoint == null)
 		{
 			return false;
 		}
 		string name = typeof(TravelDispatchUITask).Name;
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(name);
-		uIIntentCustom.SetParam("data", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is TravelDispatchUITask))
+		uIIntentCustom.SetParam("data", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is TravelDispatchUITask))
 		{
 			Debug.LogError($"start {name} error!");
 			return false;
@@ -98,35 +98,35 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		return true;
 	}
 
-	public static void Log(string _1)
+	public static void Log(string p1)
 	{
-		Debug.Log($"[TravelDispatchUITask] {_1}");
+		Debug.Log($"[TravelDispatchUITask] {p1}");
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[TravelDispatchUITask] {_1}");
+		Debug.LogWarning($"[TravelDispatchUITask] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[TravelDispatchUITask] {_1}");
+		Debug.LogError($"[TravelDispatchUITask] {p1}");
 	}
 
-	public static void LogException(Exception _1, string _1 = "")
+	public static void LogException(Exception p1, string p2 = "")
 	{
-		Debug.LogError($"[TravelDispatchUITask] {_1}{_1.Message}");
+		Debug.LogError($"[TravelDispatchUITask] {p2}{p1.Message}");
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitData(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -191,11 +191,11 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 			foreach (int num in array)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
-				m_playerContext.GamePlayer._0024kOd(OnEventGetBagItemHomeMaterial, configDataItemInfo.ItemType, num);
+				m_playerContext.GamePlayer._0024mPd(OnEventGetBagItemHomeMaterial, configDataItemInfo.ItemType, num);
 			}
 		}
-		m_playerContext.GamePlayer._0024wOd(OnEventHomeTravelComplete);
-		Singleton<EventManager>.Instance._0024qNb(EventID.HomeTravel_RefreshCityMap, OnEventRefreshCityMap);
+		m_playerContext.GamePlayer._0024yPd(OnEventHomeTravelComplete);
+		Singleton<EventManager>.Instance._0024wob(EventID.HomeTravel_RefreshCityMap, OnEventRefreshCityMap);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -222,11 +222,11 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 			foreach (int num in array)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
-				m_playerContext.GamePlayer._0024KOd(OnEventGetBagItemHomeMaterial, configDataItemInfo.ItemType, num);
+				m_playerContext.GamePlayer._0024MPd(OnEventGetBagItemHomeMaterial, configDataItemInfo.ItemType, num);
 			}
 		}
-		m_playerContext.GamePlayer._0024WOd(OnEventHomeTravelComplete);
-		Singleton<EventManager>.Instance._0024SNb(EventID.HomeTravel_RefreshCityMap, OnEventRefreshCityMap);
+		m_playerContext.GamePlayer._0024YPd(OnEventHomeTravelComplete);
+		Singleton<EventManager>.Instance._0024Yob(EventID.HomeTravel_RefreshCityMap, OnEventRefreshCityMap);
 		base.ClearAllContextAndRes();
 	}
 
@@ -242,101 +242,101 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 	{
 	}
 
-	public void LoadAndApplyTravelSnapshot(int _1)
+	public void LoadAndApplyTravelSnapshot(int p1)
 	{
-		TravelSnapshot travelSnapshot = Singleton<TravelLocalSaveManager>.Instance.GetTravelSnapshot(_1);
+		TravelSnapshot travelSnapshot = Singleton<TravelLocalSaveManager>.Instance.GetTravelSnapshot(p1);
 		if (travelSnapshot == null)
 		{
 			Log("LoadAndApplyTravelSnapshot: none travelSnapshot");
 			return;
 		}
 		Log("LoadAndApplyTravelSnapshot");
-		ApplyTravelSnapshotChars(_1, travelSnapshot.Chars);
-		ApplyTravelSnapshotFoods(_1, travelSnapshot.Foods);
+		ApplyTravelSnapshotChars(p1, travelSnapshot.Chars);
+		ApplyTravelSnapshotFoods(p1, travelSnapshot.Foods);
 	}
 
-	private void ApplyTravelSnapshotChars(int _1, int[] _1)
+	private void ApplyTravelSnapshotChars(int p1, int[] p2)
 	{
-		if (_1.IsNullOrEmpty())
+		if (p2.IsNullOrEmpty())
 		{
 			return;
 		}
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p2.Length; i++)
 		{
-			int num = _1[i];
+			int num = p2[i];
 			if (num != -1)
 			{
-				if (m_playerContext.GamePlayer._0024omD(num) == null)
+				if (m_playerContext.GamePlayer._0024qnD(num) == null)
 				{
-					_1[i] = -1;
+					p2[i] = -1;
 				}
 				if (m_travelBuilding.IsCharacterInTravel(num))
 				{
-					_1[i] = -1;
+					p2[i] = -1;
 				}
 			}
 		}
-		int num2 = _1.Count((int num9) => num9 != -1);
-		int num3 = m_playerContext.GamePlayer._0024MBe(_1);
+		int num2 = p2.Count((int num9) => num9 != -1);
+		int num3 = m_playerContext.GamePlayer._0024OCe(p1);
 		if (num2 > num3)
 		{
 			int num4 = num2 - num3;
-			int num5 = _1.Length - 1;
+			int num5 = p2.Length - 1;
 			while (num5 >= 0 && num4 > 0)
 			{
-				if (_1[num5] != -1)
+				if (p2[num5] != -1)
 				{
-					_1[num5] = -1;
+					p2[num5] = -1;
 					num4--;
 				}
 				num5--;
 			}
-			num2 = _1.Count((int num9) => num9 != -1);
+			num2 = p2.Count((int num9) => num9 != -1);
 		}
 		int currTravelCharacterCount = m_travelBuilding.GetCurrTravelCharacterCount();
-		int num6 = m_playerContext.GamePlayer._0024lBe();
+		int num6 = m_playerContext.GamePlayer._0024nCe();
 		if (currTravelCharacterCount + num2 > num6)
 		{
 			int num7 = currTravelCharacterCount + num2 - num6;
-			int num8 = _1.Length - 1;
+			int num8 = p2.Length - 1;
 			while (num8 >= 0 && num7 > 0)
 			{
-				if (_1[num8] != -1)
+				if (p2[num8] != -1)
 				{
-					_1[num8] = -1;
+					p2[num8] = -1;
 					num7--;
 				}
 				num8--;
 			}
-			num2 = _1.Count((int num9) => num9 != -1);
+			num2 = p2.Count((int num9) => num9 != -1);
 		}
 		if (num2 == 0)
 		{
 			LogWarning("ApplyTravelSnapshotChars: No available chars after check");
 		}
-		m_allSelected = ConvertHeroIdsWithEmptySlotToDict(_1);
+		m_allSelected = ConvertHeroIdsWithEmptySlotToDict(p2);
 	}
 
-	private void ApplyTravelSnapshotFoods(int _1, int[] _1)
+	private void ApplyTravelSnapshotFoods(int p1, int[] p2)
 	{
-		if (_1.IsNullOrEmpty())
+		if (p2.IsNullOrEmpty())
 		{
 			return;
 		}
 		List<ConfigDataHomeTravelFoodFixInfo> foodCfgsToShow = TravelUIUtility.GetFoodCfgsToShow();
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p2.Length; i++)
 		{
-			int foodId = _1[i];
+			int foodId = p2[i];
 			if (foodId != -1 && !foodCfgsToShow.Exists((ConfigDataHomeTravelFoodFixInfo configDataHomeTravelFoodFixInfo) => configDataHomeTravelFoodFixInfo.ID == foodId))
 			{
-				_1[i] = -1;
+				p2[i] = -1;
 			}
 		}
-		for (int num = 0; num < _1.Length; num++)
+		for (int num = 0; num < p2.Length; num++)
 		{
 			if (m_allFoods.IsIndexValid(num))
 			{
-				m_allFoods.set_Item(num, _1[num]);
+				m_allFoods.set_Item(num, p2[num]);
 			}
 		}
 		CheckFoodSlotsMatched();
@@ -361,13 +361,13 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 			{
 				dictionary.Add(num3, 1);
 			}
-			ItemInfo itemInfo = new ItemInfo
+			ItemInfo p3 = new ItemInfo
 			{
 				ItemType = ItemType.ItemType_HomeFood,
 				ItemId = num3,
 				Count = dictionary.get_Item(num3)
 			};
-			if (!m_playerContext.GamePlayer._0024thD(itemInfo))
+			if (!m_playerContext.GamePlayer._0024viD(p3))
 			{
 				if (list == null)
 				{
@@ -387,12 +387,12 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		}
 	}
 
-	public void OnCloseButtonClick(UIControllerBase _1)
+	public void OnCloseButtonClick(UIControllerBase p1)
 	{
 		Quit();
 	}
 
-	public void OnOpenPageIIClick(UIControllerBase _1)
+	public void OnOpenPageIIClick(UIControllerBase p1)
 	{
 		m_allSelected.Clear();
 		m_allFoods.Clear();
@@ -404,24 +404,24 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		m_detailUICtrl.SetDetailPageState(TravelDispatchDetailUIController.DetailPageState.ShowSecond);
 		m_detailUICtrl.SetDetailFirstPageState(TravelDispatchDetailUIController.DetailFirstPageState.Choose);
 		m_detailUICtrl.AdjustDetailPanelPosForHeroSelection(m_data.ViewSetting);
-		m_heroSelectUICtrl.SetSelectHeroPanelActive(true, true);
+		m_heroSelectUICtrl.SetSelectHeroPanelActive(p1: true, p2: true);
 		RefreshDetailPageII();
 	}
 
-	public void OnGoButtonClick(UIControllerBase _1)
+	public void OnGoButtonClick(UIControllerBase p1)
 	{
-		if (TravelUITask.CheckOpen(_1: true) && IsAllSelectedValid(_1: true))
+		if (TravelUITask.CheckOpen(p1: true) && IsAllSelectedValid(p1: true))
 		{
 			List<int> allSelectedHeroIds = GetAllSelectedHeroIds();
 			List<int> allSelectedFoodIds = GetAllSelectedFoodIds();
 			List<int> allSelectedHeroIdsWithEmptySlot = GetAllSelectedHeroIdsWithEmptySlot();
 			List<int> allSelectedFoodIdsWithEmptySlot = GetAllSelectedFoodIdsWithEmptySlot();
 			int iD = m_data.CityVO.ID;
-			m_playerContext.GamePlayer._0024gBe(iD, allSelectedHeroIds, allSelectedFoodIds, out var _2);
-			Debug.Log("OnGoButtonClick CanStartTravel is " + _2);
-			if (_2 != 0)
+			m_playerContext.GamePlayer._0024iCe(iD, allSelectedHeroIds, allSelectedFoodIds, out var p2);
+			Debug.Log("OnGoButtonClick CanStartTravel is " + p2);
+			if (p2 != 0)
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p2);
 				return;
 			}
 			HomeTravelStartNetTask homeTravelStartNetTask = new HomeTravelStartNetTask(iD, allSelectedHeroIds, allSelectedFoodIds, allSelectedHeroIdsWithEmptySlot, allSelectedFoodIdsWithEmptySlot);
@@ -430,9 +430,9 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		}
 	}
 
-	public void OnHeroCardSelect(UIControllerBase _1)
+	public void OnHeroCardSelect(UIControllerBase p1)
 	{
-		TravelDispatchHeroCard travelDispatchHeroCard = _1 as TravelDispatchHeroCard;
+		TravelDispatchHeroCard travelDispatchHeroCard = p1 as TravelDispatchHeroCard;
 		int num = -1;
 		foreach (KeyValuePair<int, int> item in m_allSelected)
 		{
@@ -448,7 +448,7 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		}
 		else
 		{
-			int num2 = m_playerContext.GamePlayer._0024MBe(m_data.CityVO.ID);
+			int num2 = m_playerContext.GamePlayer._0024OCe(m_data.CityVO.ID);
 			if (num2 > 3 || num2 <= 0)
 			{
 				LogWarning($"Only {3} slots in TravelDispatchDetailUIController, but config max limit is {num2}");
@@ -466,11 +466,11 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 			List<int> allSelectedHeroIds = GetAllSelectedHeroIds();
 			allSelectedHeroIds.Add(travelDispatchHeroCard.CharId);
 			List<int> allSelectedFoodIds = GetAllSelectedFoodIds();
-			int _2 = 0;
-			m_playerContext.GamePlayer._0024gBe(m_data.CityVO.ID, allSelectedHeroIds, allSelectedFoodIds, out _2);
-			if (_2 == 10851)
+			int p2 = 0;
+			m_playerContext.GamePlayer._0024iCe(m_data.CityVO.ID, allSelectedHeroIds, allSelectedFoodIds, out p2);
+			if (p2 == 10851)
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p2);
 				return;
 			}
 			for (int i = 0; i < 3; i++)
@@ -486,18 +486,18 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		RefreshDetailPageII();
 	}
 
-	public void OnHeroSlotItemClicked(int _1)
+	public void OnHeroSlotItemClicked(int p1)
 	{
-		if (RemoveSelectedCard(_1))
+		if (RemoveSelectedCard(p1))
 		{
-			m_detailUICtrl.HideSelectedHeroItem(_1);
+			m_detailUICtrl.HideSelectedHeroItem(p1);
 		}
 		RefreshDetailPageII();
 	}
 
-	public void OnFoodCardClicked(TravelDispatchFoodCard _1)
+	public void OnFoodCardClicked(TravelDispatchFoodCard p1)
 	{
-		if (_1.m_foodCount <= 0)
+		if (p1.m_foodCount <= 0)
 		{
 			return;
 		}
@@ -508,27 +508,27 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 			{
 				LogError("m_allFoods index invalid at " + i);
 			}
-			else if (m_allFoods.get_Item(i) == -1 && _1.ModifyFoodCount(-1))
+			else if (m_allFoods.get_Item(i) == -1 && p1.ModifyFoodCount(-1))
 			{
-				m_allFoods.set_Item(i, _1.m_foodId);
+				m_allFoods.set_Item(i, p1.m_foodId);
 				RefreshDetailPageII();
 				break;
 			}
 		}
 	}
 
-	public void OnFoodTinyCardClicked(TravelDispatchFoodTinyCard _1)
+	public void OnFoodTinyCardClicked(TravelDispatchFoodTinyCard p1)
 	{
-		switch (_1.m_state)
+		switch (p1.m_state)
 		{
 		case TravelDispatchFoodTinyCard.State.add:
 			m_foodSelectUICtrl.Show(m_detailUICtrl.m_detailPanel.transform.position.y);
 			break;
 		case TravelDispatchFoodTinyCard.State.dish:
-			if (m_allFoods.IsIndexValid(_1.m_slot) && m_allFoods.get_Item(_1.m_slot) != -1)
+			if (m_allFoods.IsIndexValid(p1.m_slot) && m_allFoods.get_Item(p1.m_slot) != -1)
 			{
-				m_allFoods.set_Item(_1.m_slot, -1);
-				_1.SetState(TravelDispatchFoodTinyCard.State.add);
+				m_allFoods.set_Item(p1.m_slot, -1);
+				p1.SetState(TravelDispatchFoodTinyCard.State.add);
 				RefreshDetailPageII();
 			}
 			break;
@@ -537,9 +537,9 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		}
 	}
 
-	public void OnFakeFoodTinyCardClicked(TravelDispatchFoodTinyFakeCard _1)
+	public void OnFakeFoodTinyCardClicked(TravelDispatchFoodTinyFakeCard p1)
 	{
-		int slot = _1.m_slot;
+		int slot = p1.m_slot;
 		if (!m_allFoods.IsIndexValid(slot))
 		{
 			return;
@@ -549,9 +549,9 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 			m_foodSelectUICtrl.Hide();
 			return;
 		}
-		int num = m_allFoods.get_Item(slot);
+		int p2 = m_allFoods.get_Item(slot);
 		m_allFoods.set_Item(slot, -1);
-		TravelDispatchFoodCard travelDispatchFoodCard = m_foodSelectUICtrl.FindCardById(num);
+		TravelDispatchFoodCard travelDispatchFoodCard = m_foodSelectUICtrl.FindCardById(p2);
 		if (travelDispatchFoodCard != null)
 		{
 			travelDispatchFoodCard.ModifyFoodCount(1);
@@ -559,15 +559,15 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		RefreshDetailPageII();
 	}
 
-	public void OnCurrencyCardClicked(TravelCurrencyCard _1, int _1)
+	public void OnCurrencyCardClicked(TravelCurrencyCard p1, int p2)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
-		CommonUITask.Instance.ShowItemDescView(configDataItemInfo.ItemType, _1, _1.gameObject);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
+		CommonUITask.Instance.ShowItemDescView(configDataItemInfo.ItemType, p2, p1.gameObject);
 	}
 
-	public void OnEventGetBagItemHomeMaterial(BagItem _1)
+	public void OnEventGetBagItemHomeMaterial(BagItem p1)
 	{
-		m_uiCtrl.RefreshCurrencyCard(_1.m_itemId);
+		m_uiCtrl.RefreshCurrencyCard(p1.m_itemId);
 	}
 
 	public void OnEventRefreshCityMap()
@@ -579,28 +579,28 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		}
 	}
 
-	public void OnEventHomeTravelComplete(int _1)
+	public void OnEventHomeTravelComplete(int p1)
 	{
-		if (_1 == m_data.CityVO.ID)
+		if (p1 == m_data.CityVO.ID)
 		{
-			Log("※ OnEventHomeTravelComplete! cityId " + _1);
+			Log("※ OnEventHomeTravelComplete! cityId " + p1);
 			Quit();
 		}
 	}
 
-	public void OnHomeTravelStartResp(Task _1)
+	public void OnHomeTravelStartResp(Task p1)
 	{
-		if (_1 is HomeTravelStartNetTask { IsNetworkError: false } homeTravelStartNetTask)
+		if (p1 is HomeTravelStartNetTask { IsNetworkError: false } homeTravelStartNetTask)
 		{
 			int cityId = m_data.CityVO.ID;
 			int result = homeTravelStartNetTask.Result;
 			if (result == 0)
 			{
-				TravelSnapshot travelSnapshot = new TravelSnapshot(cityId, homeTravelStartNetTask.CharacterRawIds, homeTravelStartNetTask.FoodRawIds);
-				Singleton<TravelLocalSaveManager>.Instance.SaveTravelSnapshot(travelSnapshot);
+				TravelSnapshot p2 = new TravelSnapshot(cityId, homeTravelStartNetTask.CharacterRawIds, homeTravelStartNetTask.FoodRawIds);
+				Singleton<TravelLocalSaveManager>.Instance.SaveTravelSnapshot(p2);
 				Singleton<TimerManager>.Instance.Start(0.1f, () =>
 				{
-					Singleton<EventManager>.Instance._0024VNb(EventID.HomeTravel_RefreshCityMapByCityId, cityId);
+					Singleton<EventManager>.Instance._0024BOb(EventID.HomeTravel_RefreshCityMapByCityId, cityId);
 				});
 				RefreshCurrencyCards();
 				Quit();
@@ -634,18 +634,18 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 			foreach (int num in array)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
-				m_playerContext.GamePlayer._0024KOd(OnEventGetBagItemHomeMaterial, configDataItemInfo.ItemType, num);
-				m_playerContext.GamePlayer._0024kOd(OnEventGetBagItemHomeMaterial, configDataItemInfo.ItemType, num);
+				m_playerContext.GamePlayer._0024MPd(OnEventGetBagItemHomeMaterial, configDataItemInfo.ItemType, num);
+				m_playerContext.GamePlayer._0024mPd(OnEventGetBagItemHomeMaterial, configDataItemInfo.ItemType, num);
 			}
 		}
-		m_playerContext.GamePlayer._0024WOd(OnEventHomeTravelComplete);
-		m_playerContext.GamePlayer._0024wOd(OnEventHomeTravelComplete);
+		m_playerContext.GamePlayer._0024YPd(OnEventHomeTravelComplete);
+		m_playerContext.GamePlayer._0024yPd(OnEventHomeTravelComplete);
 	}
 
-	private void InitData(UIIntentCustom _1)
+	private void InitData(UIIntentCustom p1)
 	{
-		m_data = _1.GetClassParam<TravelDispatchUIParam>("data");
-		m_travelBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		m_data = p1.GetClassParam<TravelDispatchUIParam>("data");
+		m_travelBuilding = m_playerContext.GamePlayer._0024bce<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		m_allSelected.Clear();
 		m_allFoods.Clear();
 	}
@@ -653,7 +653,7 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 	public void Quit()
 	{
 		m_detailUICtrl.HideDetail(Stop);
-		m_heroSelectUICtrl.SetSelectHeroPanelActive(false, true);
+		m_heroSelectUICtrl.SetSelectHeroPanelActive(p1: false, p2: true);
 	}
 
 	public void InitCurrencyCards()
@@ -678,9 +678,9 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		if (currencyItemIds != null)
 		{
 			int[] array = currencyItemIds;
-			foreach (int num in array)
+			foreach (int p in array)
 			{
-				m_uiCtrl.RefreshCurrencyCard(num);
+				m_uiCtrl.RefreshCurrencyCard(p);
 			}
 		}
 	}
@@ -733,10 +733,10 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		int iD = cityVO.ID;
 		HomeTravelCityInfo cityInfo = m_travelBuilding.GetCityInfo(iD);
 		ConfigDataHomeTravelCityLevelInfo homeTravelCityLevelConf = ConfigDataLoader.Instance.GetHomeTravelCityLevelConf(iD, cityInfo.Level);
-		int  = 0;
-		string _2 = string.Empty;
-		TravelUIUtility.GetSpecialtyHourRateAndIcon(iD, cityInfo.Level, out , out _2);
-		TravelUIUtility.SetSpecialtyHourRateTextAndIcon(m_detailUICtrl.m_txtCitySpecialtySpeed, , m_detailUICtrl.m_imgCitySpecialtyIcon, _2);
+		int p = 0;
+		string p2 = string.Empty;
+		TravelUIUtility.GetSpecialtyHourRateAndIcon(iD, cityInfo.Level, out p, out p2);
+		TravelUIUtility.SetSpecialtyHourRateTextAndIcon(m_detailUICtrl.m_txtCitySpecialtySpeed, p, m_detailUICtrl.m_imgCitySpecialtyIcon, p2);
 		if (cityVO.IsCityUnlock())
 		{
 			m_detailUICtrl.SetCityLevelView(cityInfo.Level);
@@ -752,18 +752,18 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		}
 		else
 		{
-			m_detailUICtrl.m_txtCitySpecialtySpeed.SetTextSafely("? ? ? /" + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour));
+			m_detailUICtrl.m_txtCitySpecialtySpeed.SetTextSafely("? ? ? /" + ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Hour));
 		}
-		List<BagItem> _3 = null;
+		List<BagItem> p3 = null;
 		if (homeTravelCityLevelConf != null)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(homeTravelCityLevelConf.Preview, out _3);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(homeTravelCityLevelConf.Preview, out p3);
 		}
 		else
 		{
-			_3 = new List<BagItem>();
+			p3 = new List<BagItem>();
 		}
-		m_detailUICtrl.ShowPreviewItems(_3);
+		m_detailUICtrl.ShowPreviewItems(p3);
 		RefreshCurrencyCards();
 	}
 
@@ -776,36 +776,36 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		Log("travel foods: " + JsonConvert.SerializeObject(m_allFoods));
 		List<int> allSelectedHeroIdsWithEmptySlot = GetAllSelectedHeroIdsWithEmptySlot();
 		Log("travel heros: " + JsonConvert.SerializeObject(allSelectedHeroIdsWithEmptySlot));
-		int num = m_playerContext.GamePlayer._0024kBe(allSelectedHeroIdsWithEmptySlot, allSelectedFoodIds);
+		int num = m_playerContext.GamePlayer._0024mCe(allSelectedHeroIdsWithEmptySlot, allSelectedFoodIds);
 		m_detailUICtrl.SetTravelTimeText(num);
+		int p = 0;
+		int p2 = 0;
+		string p3 = string.Empty;
 		int num2 = 0;
-		int num3 = 0;
-		string text = string.Empty;
-		int num4 = 0;
 		ConfigDataHomeTravelCityLevelInfo homeTravelCityLevelConf = ConfigDataLoader.Instance.GetHomeTravelCityLevelConf(iD, level);
 		if (homeTravelCityLevelConf != null)
 		{
-			num3 = homeTravelCityLevelConf.ProductIntervalTime;
+			p2 = homeTravelCityLevelConf.ProductIntervalTime;
 			if (homeTravelCityLevelConf.Product.IsIndexValid(0))
 			{
 				ItemInfo itemInfo = homeTravelCityLevelConf.Product.get_Item(0);
-				num2 = itemInfo.Count;
+				p = itemInfo.Count;
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
 				if (configDataItemInfo != null)
 				{
-					text = configDataItemInfo.ItemIcon;
+					p3 = configDataItemInfo.ItemIcon;
 				}
 			}
 		}
-		double num5 = m_playerContext.GamePlayer._0024mBe(iD, allSelectedHeroIdsWithEmptySlot, allSelectedFoodIds);
-		num4 = TravelUIUtility.CalcSpecialtyHourRateByIntervalTimeAndFixValue(num3, num2, num5);
-		TravelUIUtility.SetSpecialtyHourRateTextAndIcon(m_detailUICtrl.m_txtSpecialtySpeed, num4, m_detailUICtrl.m_imgSpecialtySpeed, text);
+		double p4 = m_playerContext.GamePlayer._0024oCe(iD, allSelectedHeroIdsWithEmptySlot, allSelectedFoodIds);
+		num2 = TravelUIUtility.CalcSpecialtyHourRateByIntervalTimeAndFixValue(p2, p, p4);
+		TravelUIUtility.SetSpecialtyHourRateTextAndIcon(m_detailUICtrl.m_txtSpecialtySpeed, num2, m_detailUICtrl.m_imgSpecialtySpeed, p3);
 		ItemInfo cityConsumeFood = TravelUIUtility.GetCityConsumeFood(iD, level);
 		m_detailUICtrl.SetConsumeIcon(cityConsumeFood);
-		List<ItemInfo> list = m_playerContext.GamePlayer._0024KBe(iD, num, allSelectedHeroIdsWithEmptySlot);
-		int num6 = ((!list.IsNullOrEmpty()) ? list.get_Item(0).Count : 0);
-		int num7 = ((cityConsumeFood != null) ? m_playerContext.GamePlayer._0024Qtd(cityConsumeFood.ItemId, cityConsumeFood.ItemType) : 0);
-		m_detailUICtrl.SetConsumeText(num6, num7);
+		List<ItemInfo> list = m_playerContext.GamePlayer._0024MCe(iD, num, allSelectedHeroIdsWithEmptySlot);
+		int p5 = ((!list.IsNullOrEmpty()) ? list.get_Item(0).Count : 0);
+		int p6 = ((cityConsumeFood != null) ? m_playerContext.GamePlayer._0024Sud(cityConsumeFood.ItemId, cityConsumeFood.ItemType) : 0);
+		m_detailUICtrl.SetConsumeText(p5, p6);
 		m_detailUICtrl.ShowSelectedHeroItems(m_allSelected);
 		m_detailUICtrl.RefreshSelectedHeroLeaderTags(m_allSelected);
 		RefreshFoodSlots();
@@ -856,35 +856,35 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 				travelDispatchFoodTinyCard.SetState(TravelDispatchFoodTinyCard.State.Lock);
 			}
 			travelDispatchFoodTinyCard.m_slot = i;
-			travelDispatchFoodTinyCard.SetCardClickListener((UIControllerBase uIControllerBase) =>
+			travelDispatchFoodTinyCard.SetCardClickListener((UIControllerBase p1) =>
 			{
-				OnFoodTinyCardClicked(uIControllerBase as TravelDispatchFoodTinyCard);
+				OnFoodTinyCardClicked(p1 as TravelDispatchFoodTinyCard);
 			});
-			travelDispatchFoodTinyCard.SetActive(_1: true);
+			travelDispatchFoodTinyCard.SetActive(p1: true);
 		}
 	}
 
-	public bool RemoveSelectedCard(int _1)
+	public bool RemoveSelectedCard(int p1)
 	{
-		if (m_allSelected.ContainsKey(_1))
+		if (m_allSelected.ContainsKey(p1))
 		{
-			int num = m_allSelected.get_Item(_1);
-			m_allSelected.Remove(_1);
-			TravelDispatchHeroCard travelDispatchHeroCard = m_heroSelectUICtrl.FindHeroCard(num);
+			int p2 = m_allSelected.get_Item(p1);
+			m_allSelected.Remove(p1);
+			TravelDispatchHeroCard travelDispatchHeroCard = m_heroSelectUICtrl.FindHeroCard(p2);
 			if (travelDispatchHeroCard != null)
 			{
-				travelDispatchHeroCard.SetCardState(TravelDispatchHeroCard.CardState.Unselect, _1: true);
+				travelDispatchHeroCard.SetCardState(TravelDispatchHeroCard.CardState.Unselect, p2: true);
 			}
 			return true;
 		}
 		return false;
 	}
 
-	public bool IsAllSelectedValid(bool _1)
+	public bool IsAllSelectedValid(bool p1)
 	{
 		if (m_allSelected.Count == 0)
 		{
-			if (_1)
+			if (p1)
 			{
 				TravelUIUtility.ShowTip2();
 			}
@@ -892,7 +892,7 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		}
 		if (!m_allSelected.ContainsKey(0))
 		{
-			if (_1)
+			if (p1)
 			{
 				TravelUIUtility.ShowTip3();
 			}
@@ -901,19 +901,19 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		return true;
 	}
 
-	public static List<int> GetAllSelectedHeroIds(List<int> _1)
+	public static List<int> GetAllSelectedHeroIds(List<int> p1)
 	{
-		return _1.FindAll((int num) => num != -1);
+		return p1.FindAll((int num) => num != -1);
 	}
 
-	public static List<int> GetAllSelectedHeroIds(Dictionary<int, int> _1)
+	public static List<int> GetAllSelectedHeroIds(Dictionary<int, int> p1)
 	{
 		List<int> list = new List<int>();
 		for (int i = 0; i < 3; i++)
 		{
-			if (_1.ContainsKey(i))
+			if (p1.ContainsKey(i))
 			{
-				list.Add(_1.get_Item(i));
+				list.Add(p1.get_Item(i));
 			}
 		}
 		return list;
@@ -924,14 +924,14 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		return GetAllSelectedHeroIds(m_allSelected);
 	}
 
-	public static List<int> GetAllSelectedHeroIdsWithEmptySlot(Dictionary<int, int> _1)
+	public static List<int> GetAllSelectedHeroIdsWithEmptySlot(Dictionary<int, int> p1)
 	{
 		List<int> list = new List<int>();
 		for (int i = 0; i < 3; i++)
 		{
-			if (_1.ContainsKey(i))
+			if (p1.ContainsKey(i))
 			{
-				list.Add(_1.get_Item(i));
+				list.Add(p1.get_Item(i));
 			}
 			else
 			{
@@ -946,16 +946,16 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		return GetAllSelectedHeroIdsWithEmptySlot(m_allSelected);
 	}
 
-	public static Dictionary<int, int> ConvertHeroIdsWithEmptySlotToDict(int[] _1)
+	public static Dictionary<int, int> ConvertHeroIdsWithEmptySlotToDict(int[] p1)
 	{
-		if (_1.IsNullOrEmpty())
+		if (p1.IsNullOrEmpty())
 		{
 			return new Dictionary<int, int>(0);
 		}
-		Dictionary<int, int> dictionary = new Dictionary<int, int>(_1.Length);
-		for (int i = 0; i < _1.Length; i++)
+		Dictionary<int, int> dictionary = new Dictionary<int, int>(p1.Length);
+		for (int i = 0; i < p1.Length; i++)
 		{
-			int num = _1[i];
+			int num = p1[i];
 			if (num != -1)
 			{
 				dictionary.set_Item(i, num);
@@ -971,8 +971,8 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		{
 			if (m_allSelected.ContainsKey(i))
 			{
-				int num2 = m_allSelected.get_Item(i);
-				HomeTravelCharacterInfo characterInfo = m_travelBuilding.GetCharacterInfo(num2);
+				int p = m_allSelected.get_Item(i);
+				HomeTravelCharacterInfo characterInfo = m_travelBuilding.GetCharacterInfo(p);
 				if (characterInfo != null)
 				{
 					num += characterInfo.Level;
@@ -982,9 +982,9 @@ public class TravelDispatchUITask(string _1) : UITask(typeof(TravelDispatchUITas
 		return num;
 	}
 
-	public static List<int> GetAllSelectedFoodIds(List<int> _1)
+	public static List<int> GetAllSelectedFoodIds(List<int> p1)
 	{
-		return _1.FindAll((int num) => num != -1);
+		return p1.FindAll((int num) => num != -1);
 	}
 
 	public List<int> GetAllSelectedFoodIds()

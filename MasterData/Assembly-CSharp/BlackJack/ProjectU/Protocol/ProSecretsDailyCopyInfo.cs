@@ -122,16 +122,16 @@ public sealed class ProSecretsDailyCopyInfo : IMessage<ProSecretsDailyCopyInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProSecretsDailyCopyInfo(ProSecretsDailyCopyInfo _1)
+	public ProSecretsDailyCopyInfo(ProSecretsDailyCopyInfo p1)
 		: this()
 	{
-		CopyType_ = _1.CopyType_;
-		CompletedSections_ = _1.CompletedSections_.Clone();
-		DailyCompletedTimes_ = _1.DailyCompletedTimes_;
-		DailyChallengeTimes_ = _1.DailyChallengeTimes_;
-		ArrestWarrantInfo_ = ((_1.ArrestWarrantInfo_ != null) ? _1.ArrestWarrantInfo_.Clone() : null);
-		DailyRewardTimesNeverExpires_ = _1.DailyRewardTimesNeverExpires_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CopyType_ = p1.CopyType_;
+		CompletedSections_ = p1.CompletedSections_.Clone();
+		DailyCompletedTimes_ = p1.DailyCompletedTimes_;
+		DailyChallengeTimes_ = p1.DailyChallengeTimes_;
+		ArrestWarrantInfo_ = ((p1.ArrestWarrantInfo_ != null) ? p1.ArrestWarrantInfo_.Clone() : null);
+		DailyRewardTimesNeverExpires_ = p1.DailyRewardTimesNeverExpires_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ProSecretsDailyCopyInfo : IMessage<ProSecretsDailyCopyInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSecretsDailyCopyInfo);
+		return Equals(p1 as ProSecretsDailyCopyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSecretsDailyCopyInfo _1)
+	public bool Equals(ProSecretsDailyCopyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CopyType != _1.CopyType)
+		if (CopyType != p1.CopyType)
 		{
 			return false;
 		}
-		if (!CompletedSections_.Equals(_1.CompletedSections_))
+		if (!CompletedSections_.Equals(p1.CompletedSections_))
 		{
 			return false;
 		}
-		if (DailyCompletedTimes != _1.DailyCompletedTimes)
+		if (DailyCompletedTimes != p1.DailyCompletedTimes)
 		{
 			return false;
 		}
-		if (DailyChallengeTimes != _1.DailyChallengeTimes)
+		if (DailyChallengeTimes != p1.DailyChallengeTimes)
 		{
 			return false;
 		}
-		if (!object.Equals(ArrestWarrantInfo, _1.ArrestWarrantInfo))
+		if (!object.Equals(ArrestWarrantInfo, p1.ArrestWarrantInfo))
 		{
 			return false;
 		}
-		if (DailyRewardTimesNeverExpires != _1.DailyRewardTimesNeverExpires)
+		if (DailyRewardTimesNeverExpires != p1.DailyRewardTimesNeverExpires)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ProSecretsDailyCopyInfo : IMessage<ProSecretsDailyCopyInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CopyType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CopyType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CopyType);
 		}
-		CompletedSections_.WriteTo(_1, _repeated_CompletedSections_codec);
+		CompletedSections_.WriteTo(p1, _repeated_CompletedSections_codec);
 		if (DailyCompletedTimes != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(DailyCompletedTimes);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(DailyCompletedTimes);
 		}
 		if (DailyChallengeTimes != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DailyChallengeTimes);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DailyChallengeTimes);
 		}
 		if (ArrestWarrantInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(ArrestWarrantInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(ArrestWarrantInfo);
 		}
 		if (DailyRewardTimesNeverExpires != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DailyRewardTimesNeverExpires);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DailyRewardTimesNeverExpires);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,73 +290,73 @@ public sealed class ProSecretsDailyCopyInfo : IMessage<ProSecretsDailyCopyInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSecretsDailyCopyInfo _1)
+	public void MergeFrom(ProSecretsDailyCopyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.CopyType != 0)
+		if (p1.CopyType != 0)
 		{
-			CopyType = _1.CopyType;
+			CopyType = p1.CopyType;
 		}
-		CompletedSections_.Add(_1.CompletedSections_);
-		if (_1.DailyCompletedTimes != 0)
+		CompletedSections_.Add(p1.CompletedSections_);
+		if (p1.DailyCompletedTimes != 0)
 		{
-			DailyCompletedTimes = _1.DailyCompletedTimes;
+			DailyCompletedTimes = p1.DailyCompletedTimes;
 		}
-		if (_1.DailyChallengeTimes != 0)
+		if (p1.DailyChallengeTimes != 0)
 		{
-			DailyChallengeTimes = _1.DailyChallengeTimes;
+			DailyChallengeTimes = p1.DailyChallengeTimes;
 		}
-		if (_1.ArrestWarrantInfo_ != null)
+		if (p1.ArrestWarrantInfo_ != null)
 		{
 			if (ArrestWarrantInfo_ == null)
 			{
 				ArrestWarrantInfo_ = new ProArrestWarrantInfo();
 			}
-			ArrestWarrantInfo.MergeFrom(_1.ArrestWarrantInfo);
+			ArrestWarrantInfo.MergeFrom(p1.ArrestWarrantInfo);
 		}
-		if (_1.DailyRewardTimesNeverExpires != 0)
+		if (p1.DailyRewardTimesNeverExpires != 0)
 		{
-			DailyRewardTimesNeverExpires = _1.DailyRewardTimesNeverExpires;
+			DailyRewardTimesNeverExpires = p1.DailyRewardTimesNeverExpires;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CopyType = _1.ReadInt32();
+				CopyType = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				CompletedSections_.AddEntriesFrom(_1, _repeated_CompletedSections_codec);
+				CompletedSections_.AddEntriesFrom(p1, _repeated_CompletedSections_codec);
 				break;
 			case 24u:
-				DailyCompletedTimes = _1.ReadInt32();
+				DailyCompletedTimes = p1.ReadInt32();
 				break;
 			case 32u:
-				DailyChallengeTimes = _1.ReadInt32();
+				DailyChallengeTimes = p1.ReadInt32();
 				break;
 			case 42u:
 				if (ArrestWarrantInfo_ == null)
 				{
 					ArrestWarrantInfo_ = new ProArrestWarrantInfo();
 				}
-				_1.ReadMessage(ArrestWarrantInfo_);
+				p1.ReadMessage(ArrestWarrantInfo_);
 				break;
 			case 48u:
-				DailyRewardTimesNeverExpires = _1.ReadInt32();
+				DailyRewardTimesNeverExpires = p1.ReadInt32();
 				break;
 			}
 		}

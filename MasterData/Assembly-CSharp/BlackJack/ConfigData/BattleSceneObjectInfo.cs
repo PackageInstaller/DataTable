@@ -181,19 +181,19 @@ public sealed class BattleSceneObjectInfo : IMessage<BattleSceneObjectInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public BattleSceneObjectInfo(BattleSceneObjectInfo _1)
+	public BattleSceneObjectInfo(BattleSceneObjectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SceneObjectID_ = _1.SceneObjectID_;
-		PosX_ = _1.PosX_;
-		PosY_ = _1.PosY_;
-		PosZ_ = _1.PosZ_;
-		DirX_ = _1.DirX_;
-		DirY_ = _1.DirY_;
-		DirZ_ = _1.DirZ_;
-		Scale_ = _1.Scale_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SceneObjectID_ = p1.SceneObjectID_;
+		PosX_ = p1.PosX_;
+		PosY_ = p1.PosY_;
+		PosZ_ = p1.PosZ_;
+		DirX_ = p1.DirX_;
+		DirY_ = p1.DirY_;
+		DirZ_ = p1.DirZ_;
+		Scale_ = p1.Scale_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -203,59 +203,59 @@ public sealed class BattleSceneObjectInfo : IMessage<BattleSceneObjectInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BattleSceneObjectInfo);
+		return Equals(p1 as BattleSceneObjectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BattleSceneObjectInfo _1)
+	public bool Equals(BattleSceneObjectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SceneObjectID != _1.SceneObjectID)
+		if (SceneObjectID != p1.SceneObjectID)
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(PosX, _1.PosX))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(PosX, p1.PosX))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(PosY, _1.PosY))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(PosY, p1.PosY))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(PosZ, _1.PosZ))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(PosZ, p1.PosZ))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(DirX, _1.DirX))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(DirX, p1.DirX))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(DirY, _1.DirY))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(DirY, p1.DirY))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(DirZ, _1.DirZ))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(DirZ, p1.DirZ))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Scale, _1.Scale))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Scale, p1.Scale))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -312,56 +312,56 @@ public sealed class BattleSceneObjectInfo : IMessage<BattleSceneObjectInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ID);
 		}
 		if (SceneObjectID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SceneObjectID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SceneObjectID);
 		}
 		if (PosX != 0f)
 		{
-			_1.WriteRawTag(29);
-			_1.WriteFloat(PosX);
+			p1.WriteRawTag(29);
+			p1.WriteFloat(PosX);
 		}
 		if (PosY != 0f)
 		{
-			_1.WriteRawTag(37);
-			_1.WriteFloat(PosY);
+			p1.WriteRawTag(37);
+			p1.WriteFloat(PosY);
 		}
 		if (PosZ != 0f)
 		{
-			_1.WriteRawTag(45);
-			_1.WriteFloat(PosZ);
+			p1.WriteRawTag(45);
+			p1.WriteFloat(PosZ);
 		}
 		if (DirX != 0f)
 		{
-			_1.WriteRawTag(53);
-			_1.WriteFloat(DirX);
+			p1.WriteRawTag(53);
+			p1.WriteFloat(DirX);
 		}
 		if (DirY != 0f)
 		{
-			_1.WriteRawTag(61);
-			_1.WriteFloat(DirY);
+			p1.WriteRawTag(61);
+			p1.WriteFloat(DirY);
 		}
 		if (DirZ != 0f)
 		{
-			_1.WriteRawTag(69);
-			_1.WriteFloat(DirZ);
+			p1.WriteRawTag(69);
+			p1.WriteFloat(DirZ);
 		}
 		if (Scale != 0f)
 		{
-			_1.WriteRawTag(77);
-			_1.WriteFloat(Scale);
+			p1.WriteRawTag(77);
+			p1.WriteFloat(Scale);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -413,87 +413,87 @@ public sealed class BattleSceneObjectInfo : IMessage<BattleSceneObjectInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BattleSceneObjectInfo _1)
+	public void MergeFrom(BattleSceneObjectInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.SceneObjectID != 0)
+			if (p1.SceneObjectID != 0)
 			{
-				SceneObjectID = _1.SceneObjectID;
+				SceneObjectID = p1.SceneObjectID;
 			}
-			if (_1.PosX != 0f)
+			if (p1.PosX != 0f)
 			{
-				PosX = _1.PosX;
+				PosX = p1.PosX;
 			}
-			if (_1.PosY != 0f)
+			if (p1.PosY != 0f)
 			{
-				PosY = _1.PosY;
+				PosY = p1.PosY;
 			}
-			if (_1.PosZ != 0f)
+			if (p1.PosZ != 0f)
 			{
-				PosZ = _1.PosZ;
+				PosZ = p1.PosZ;
 			}
-			if (_1.DirX != 0f)
+			if (p1.DirX != 0f)
 			{
-				DirX = _1.DirX;
+				DirX = p1.DirX;
 			}
-			if (_1.DirY != 0f)
+			if (p1.DirY != 0f)
 			{
-				DirY = _1.DirY;
+				DirY = p1.DirY;
 			}
-			if (_1.DirZ != 0f)
+			if (p1.DirZ != 0f)
 			{
-				DirZ = _1.DirZ;
+				DirZ = p1.DirZ;
 			}
-			if (_1.Scale != 0f)
+			if (p1.Scale != 0f)
 			{
-				Scale = _1.Scale;
+				Scale = p1.Scale;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 16u:
-				SceneObjectID = _1.ReadInt32();
+				SceneObjectID = p1.ReadInt32();
 				break;
 			case 29u:
-				PosX = _1.ReadFloat();
+				PosX = p1.ReadFloat();
 				break;
 			case 37u:
-				PosY = _1.ReadFloat();
+				PosY = p1.ReadFloat();
 				break;
 			case 45u:
-				PosZ = _1.ReadFloat();
+				PosZ = p1.ReadFloat();
 				break;
 			case 53u:
-				DirX = _1.ReadFloat();
+				DirX = p1.ReadFloat();
 				break;
 			case 61u:
-				DirY = _1.ReadFloat();
+				DirY = p1.ReadFloat();
 				break;
 			case 69u:
-				DirZ = _1.ReadFloat();
+				DirZ = p1.ReadFloat();
 				break;
 			case 77u:
-				Scale = _1.ReadFloat();
+				Scale = p1.ReadFloat();
 				break;
 			}
 		}

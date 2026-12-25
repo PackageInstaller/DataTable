@@ -14,11 +14,11 @@ public class ActionProcessBattleActorPropSnapshot : ActionProcess
 
 		public List<KeyValuePair<PropertiesId, Fix64>> m_props = new List<KeyValuePair<PropertiesId, Fix64>>();
 
-		public Fix64 _0024nZA(PropertiesId _1)
+		public Fix64 _0024Rab(PropertiesId p1)
 		{
 			foreach (KeyValuePair<PropertiesId, Fix64> prop in m_props)
 			{
-				if (prop.Key == _1)
+				if (prop.Key == p1)
 				{
 					return prop.Value;
 				}
@@ -31,8 +31,8 @@ public class ActionProcessBattleActorPropSnapshot : ActionProcess
 
 	public List<BattleActorPropSnapshot> m_actorPropSnapshots;
 
-	public ActionProcessBattleActorPropSnapshot(int _1)
-		: base(_1)
+	public ActionProcessBattleActorPropSnapshot(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_BattleActorPropSnapshot;
 	}

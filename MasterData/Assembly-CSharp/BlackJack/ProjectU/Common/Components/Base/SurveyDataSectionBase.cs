@@ -8,7 +8,7 @@ public class SurveyDataSectionBase : DataSection
 
 	public HashSet<int> FinishedSurveyIds = new HashSet<int>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Survey;
 	}

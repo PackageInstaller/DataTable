@@ -24,15 +24,15 @@ public class RelicBattleBattleDetailRewardUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_difficulty.SetToUIStateExtra("None", true);
+		m_difficulty.SetToUIStateExtra("None", p2: true);
 		GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath);
 		m_itemCtrl = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(asset, m_itemDummy));
 		m_itemCtrl.RegisterDefaultItemClick();
 	}
 
-	public void UpdateView(ItemInfo _1)
+	public void UpdateView(ItemInfo p1)
 	{
-		m_numText.SetTextSafely(_1.Count);
-		m_itemCtrl.SetItemInfo(_1, _1: false);
+		m_numText.SetTextSafely(p1.Count);
+		m_itemCtrl.SetItemInfo(p1, p2: false);
 	}
 }

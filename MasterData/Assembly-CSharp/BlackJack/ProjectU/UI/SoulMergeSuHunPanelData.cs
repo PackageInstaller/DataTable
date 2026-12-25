@@ -95,28 +95,28 @@ public class SoulMergeSuHunPanelData
 		return soulMergeSuHunPanelData;
 	}
 
-	public void QuickInputMaterialAndProp(List<SoulItemInfo> _1, List<PropertiesId> _1)
+	public void QuickInputMaterialAndProp(List<SoulItemInfo> p1, List<PropertiesId> p2)
 	{
 		MaterialList.Clear();
-		int num = _1?.Count ?? 0;
+		int num = p1?.Count ?? 0;
 		for (int i = 0; i < num; i++)
 		{
-			AddMaterial(_1.get_Item(i).InstanceId, _1: false);
+			AddMaterial(p1.get_Item(i).InstanceId, p2: false);
 		}
 		MarkPropList.Clear();
 		m_lockPropIdList.Clear();
 		UpdateMaterialProp();
-		int num2 = ((_1 != null && num > 0) ? _1.Count : 0);
+		int num2 = ((p2 != null && num > 0) ? p2.Count : 0);
 		for (int j = 0; j < num2; j++)
 		{
-			AddMarkProp(_1.get_Item(j));
-			AddLockProp(_1.get_Item(j));
+			AddMarkProp(p2.get_Item(j));
+			AddLockProp(p2.get_Item(j));
 		}
 	}
 
-	public void ChangMode(bool _1)
+	public void ChangMode(bool p1)
 	{
-		IsSlimMode = _1;
+		IsSlimMode = p1;
 		m_lockPropIdList.Clear();
 	}
 
@@ -127,7 +127,7 @@ public class SoulMergeSuHunPanelData
 		{
 			if (!IsInItemBag(MaterialList.get_Item(num)))
 			{
-				flag |= DelMaterial(MaterialList.get_Item(num), _1: false);
+				flag |= DelMaterial(MaterialList.get_Item(num), p2: false);
 			}
 		}
 		if (flag)
@@ -137,9 +137,9 @@ public class SoulMergeSuHunPanelData
 		return flag;
 	}
 
-	public bool AddMaterial(long _1, bool _1 = true)
+	public bool AddMaterial(long p1, bool p2 = true)
 	{
-		if (MaterialList.Contains(_1))
+		if (MaterialList.Contains(p1))
 		{
 			return false;
 		}
@@ -147,30 +147,30 @@ public class SoulMergeSuHunPanelData
 		{
 			return false;
 		}
-		if (!IsInItemBag(_1))
+		if (!IsInItemBag(p1))
 		{
 			return false;
 		}
-		MaterialList.Add(_1);
-		if (_1)
+		MaterialList.Add(p1);
+		if (p2)
 		{
 			UpdateMaterialProp();
 		}
 		return true;
 	}
 
-	public bool DelMaterial(long _1, bool _1 = true)
+	public bool DelMaterial(long p1, bool p2 = true)
 	{
-		if (!MaterialList.Contains(_1))
+		if (!MaterialList.Contains(p1))
 		{
 			return false;
 		}
-		MaterialList.Remove(_1);
+		MaterialList.Remove(p1);
 		if (MaterialList.Count == 0)
 		{
 			Init();
 		}
-		if (_1)
+		if (p2)
 		{
 			UpdateMaterialProp();
 		}
@@ -195,25 +195,25 @@ public class SoulMergeSuHunPanelData
 		return false;
 	}
 
-	public bool AddLockProp(PropertiesId _1)
+	public bool AddLockProp(PropertiesId p1)
 	{
-		if (!CanPropLock(_1) || IsPropLock(_1) || IsPropLockFull())
+		if (!CanPropLock(p1) || IsPropLock(p1) || IsPropLockFull())
 		{
 			return false;
 		}
-		m_lockPropIdList.Add((int)_1);
-		AddMarkProp(_1);
+		m_lockPropIdList.Add((int)p1);
+		AddMarkProp(p1);
 		return true;
 	}
 
-	public bool DelLockProp(PropertiesId _1)
+	public bool DelLockProp(PropertiesId p1)
 	{
-		if (!IsPropLock(_1))
+		if (!IsPropLock(p1))
 		{
 			return false;
 		}
-		m_lockPropIdList.Remove((int)_1);
-		MarkPropList.Remove((int)_1);
+		m_lockPropIdList.Remove((int)p1);
+		MarkPropList.Remove((int)p1);
 		return true;
 	}
 
@@ -226,9 +226,9 @@ public class SoulMergeSuHunPanelData
 		return MaterialList.Count;
 	}
 
-	public bool HaveMaterial(long _1)
+	public bool HaveMaterial(long p1)
 	{
-		return MaterialList.Contains(_1);
+		return MaterialList.Contains(p1);
 	}
 
 	public List<int> LockPropList()
@@ -257,31 +257,31 @@ public class SoulMergeSuHunPanelData
 		return list;
 	}
 
-	public bool IsPropMark(PropertiesId _1)
+	public bool IsPropMark(PropertiesId p1)
 	{
-		return MarkPropList.Contains((int)_1);
+		return MarkPropList.Contains((int)p1);
 	}
 
-	public bool IsPropLock(PropertiesId _1)
+	public bool IsPropLock(PropertiesId p1)
 	{
-		return m_lockPropIdList.Contains((int)_1);
+		return m_lockPropIdList.Contains((int)p1);
 	}
 
-	public bool CanPropLock(PropertiesId _1)
+	public bool CanPropLock(PropertiesId p1)
 	{
-		if (!PropDic.ContainsKey((int)_1))
+		if (!PropDic.ContainsKey((int)p1))
 		{
 			return false;
 		}
 		int canLockPropCount = GetCanLockPropCount();
-		return PropDic.get_Item((int)_1) >= canLockPropCount;
+		return PropDic.get_Item((int)p1) >= canLockPropCount;
 	}
 
-	public int GetPropNum(PropertiesId _1)
+	public int GetPropNum(PropertiesId p1)
 	{
-		if (PropDic.ContainsKey((int)_1))
+		if (PropDic.ContainsKey((int)p1))
 		{
-			return PropDic.get_Item((int)_1);
+			return PropDic.get_Item((int)p1);
 		}
 		return 0;
 	}
@@ -316,13 +316,13 @@ public class SoulMergeSuHunPanelData
 		return constInfo.MinLockCountInSlimMode;
 	}
 
-	public int GetPropNum(int _1)
+	public int GetPropNum(int p1)
 	{
-		if (!Enum.IsDefined(typeof(PropertiesId), _1))
+		if (!Enum.IsDefined(typeof(PropertiesId), p1))
 		{
 			return 0;
 		}
-		return GetPropNum((PropertiesId)_1);
+		return GetPropNum((PropertiesId)p1);
 	}
 
 	public List<long> GetSuhunLabelInsIdList()
@@ -335,7 +335,7 @@ public class SoulMergeSuHunPanelData
 		for (int i = 0; i < MaterialList.Count; i++)
 		{
 			long num = MaterialList.get_Item(i);
-			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(num);
+			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024LiD<SoulItemInfo>(num);
 			if (soulItemInfo != null && soulItemInfo.Label == 6)
 			{
 				m_labelMaterialIdList.Add(num);
@@ -344,9 +344,9 @@ public class SoulMergeSuHunPanelData
 		return m_labelMaterialIdList;
 	}
 
-	public void SetUseMaterialList(List<ItemInfo> _1)
+	public void SetUseMaterialList(List<ItemInfo> p1)
 	{
-		m_useMaterialList = _1;
+		m_useMaterialList = p1;
 	}
 
 	public string GetUseMaterialStr()
@@ -370,11 +370,11 @@ public class SoulMergeSuHunPanelData
 		return stringBuilder.ToString();
 	}
 
-	private void AddMarkProp(PropertiesId _1)
+	private void AddMarkProp(PropertiesId p1)
 	{
-		if (!IsPropMark(_1))
+		if (!IsPropMark(p1))
 		{
-			MarkPropList.Add((int)_1);
+			MarkPropList.Add((int)p1);
 		}
 	}
 
@@ -383,7 +383,7 @@ public class SoulMergeSuHunPanelData
 		PropDic.Clear();
 		for (int i = 0; i < MaterialList.Count; i++)
 		{
-			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(MaterialList.get_Item(i));
+			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024LiD<SoulItemInfo>(MaterialList.get_Item(i));
 			if (soulItemInfo == null)
 			{
 				continue;
@@ -412,20 +412,20 @@ public class SoulMergeSuHunPanelData
 	{
 		for (int num = m_lockPropIdList.Count - 1; num >= 0; num--)
 		{
-			PropertiesId propertiesId = (PropertiesId)m_lockPropIdList.get_Item(num);
-			if (!CanPropLock(propertiesId))
+			PropertiesId p = (PropertiesId)m_lockPropIdList.get_Item(num);
+			if (!CanPropLock(p))
 			{
 				m_lockPropIdList.RemoveAt(num);
 			}
 		}
 	}
 
-	private bool IsInItemBag(long _1)
+	private bool IsInItemBag(long p1)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(_1) != null;
+		bool flag = GameStaticVar.gamePlayer._0024LiD<SoulItemInfo>(p1) != null;
 		if (!flag)
 		{
-			Debug.LogError("ERROR: suhun prop material not in itembag:" + _1);
+			Debug.LogError("ERROR: suhun prop material not in itembag:" + p1);
 		}
 		return flag;
 	}

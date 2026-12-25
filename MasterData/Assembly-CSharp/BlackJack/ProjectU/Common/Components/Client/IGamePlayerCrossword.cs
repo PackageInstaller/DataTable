@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerCrossword : IGamePlayerCrosswordBase
 {
-	bool _0024Jvd(int _1);
+	bool _0024Lwd(int p1);
 
-	int _0024kvd();
+	int _0024mwd();
 }

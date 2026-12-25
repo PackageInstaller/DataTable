@@ -13,12 +13,12 @@ public class GuildExpeditionTeamDataSection : GuildExpeditionTeamDataSectionBase
 		m_userTeamInfo._0024Dh();
 	}
 
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		foreach (ProGuildMemberExpeditionTeamInfo teamInfo in (_1 as ProGuildExpeditionTeamDSInfo).TeamInfos)
+		foreach (ProGuildMemberExpeditionTeamInfo teamInfo in (p1 as ProGuildExpeditionTeamDSInfo).TeamInfos)
 		{
-			m_userTeamInfo._0024ZG(PBTransformer._0024DAB(teamInfo));
+			m_userTeamInfo._0024ZG(PBTransformer._0024lbB(teamInfo));
 		}
 	}
 }

@@ -58,39 +58,39 @@ public class MoziRoadRewardItemUIController : UIControllerBase
 		InitItemCtrl(m_itemDummy3);
 	}
 
-	public void UpdateView(MoziRoadRewardItemData _1, int _1)
+	public void UpdateView(MoziRoadRewardItemData p1, int p2)
 	{
-		m_data = _1;
-		if (_1 != null && _1.RewardConfig != null)
+		m_data = p1;
+		if (p1 != null && p1.RewardConfig != null)
 		{
 			m_stateCtrl.SetToUIStateExtra((m_itemIndex % 2 == 0) ? "White" : "Normal");
 			CommonUIStateController gotStateCtrl = m_gotStateCtrl;
-			string text;
-			if (_1.IsGot)
+			string p3;
+			if (p1.IsGot)
 			{
-				text = "Got";
+				p3 = "Got";
 			}
 			else
 			{
-				text = ((_1 >= _1.RewardConfig.Score) ? "Normal" : "Grey");
+				p3 = ((p2 >= p1.RewardConfig.Score) ? "Normal" : "Grey");
 			}
-			gotStateCtrl.SetToUIStateExtra(text);
-			m_getBtn.interactable = !_1.IsGot && _1 >= _1.RewardConfig.Score;
-			m_scoreValueText.text = _1.RewardConfig.Score.ToString();
-			UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrlList, _1.RewardConfig.Reward, true);
+			gotStateCtrl.SetToUIStateExtra(p3);
+			m_getBtn.interactable = !p1.IsGot && p2 >= p1.RewardConfig.Score;
+			m_scoreValueText.text = p1.RewardConfig.Score.ToString();
+			UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrlList, p1.RewardConfig.Reward, p3: true);
 		}
 	}
 
-	private void ScrollCellIndex(int _1)
+	private void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnUIItemUpdate != null)
 		{
 			EventOnUIItemUpdate(this);
 		}
 	}
 
-	private void OnGetBtnClick(UIControllerBase _1)
+	private void OnGetBtnClick(UIControllerBase p1)
 	{
 		if (UIControllerBase.CheckAndUpdateCurrFrameButtonClickStateInfo() && EventOnGetBtnClick != null)
 		{
@@ -98,8 +98,8 @@ public class MoziRoadRewardItemUIController : UIControllerBase
 		}
 	}
 
-	private void InitItemCtrl(GameObject _1)
+	private void InitItemCtrl(GameObject p1)
 	{
-		m_itemCtrlList.Add(UIUtility.AttachCommonItemIconCtrl(_1.transform, true, false));
+		m_itemCtrlList.Add(UIUtility.AttachCommonItemIconCtrl(p1.transform, p2: true, p3: false));
 	}
 }

@@ -4769,7 +4769,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 1000,
-    "WordsStrKey": "ST:272576"
+    "WordsStrKey": "ST:272624"
   },
   {
     "ID": 201202582,
@@ -4780,7 +4780,51 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 1000,
-    "WordsStrKey": "ST:272577"
+    "WordsStrKey": "ST:272625"
+  },
+  {
+    "ID": 201202583,
+    "VersionTag": 75,
+    "FrameType": "FrameType_Aside",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Normal",
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 1000,
+    "WordsStrKey": "ST:274802"
+  },
+  {
+    "ID": 201202584,
+    "VersionTag": 75,
+    "FrameType": "FrameType_Aside",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Normal",
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 1000,
+    "WordsStrKey": "ST:274803"
+  },
+  {
+    "ID": 201202585,
+    "VersionTag": 75,
+    "FrameType": "FrameType_Aside",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Normal",
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 1000,
+    "WordsStrKey": "ST:274804"
+  },
+  {
+    "ID": 201202586,
+    "VersionTag": 75,
+    "FrameType": "FrameType_Aside",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Normal",
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 1000,
+    "WordsStrKey": "ST:274805"
   },
   {
     "ID": 201300101,
@@ -8165,60 +8209,5 @@
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
     "WordsStrKey": "ST:121463"
-  },
-  {
-    "ID": 201603102,
-    "NextID": 201603103,
-    "LeftCharImageId": 102402,
-    "Position": "PositionType_Left",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 1,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:141502"
-  },
-  {
-    "ID": 201603103,
-    "NextID": 201603104,
-    "LeftCharImageId": 102402,
-    "RightCharImageId": 100001,
-    "Position": "PositionType_Right",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 1,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:141503"
-  },
-  {
-    "ID": 201603104,
-    "NextID": 201603105,
-    "LeftCharImageId": 102402,
-    "RightCharImageId": 100001,
-    "Position": "PositionType_Left",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 1,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:141504"
-  },
-  {
-    "ID": 201603105,
-    "NextID": 201603106,
-    "LeftCharImageId": 102402,
-    "RightCharImageId": 100001,
-    "Position": "PositionType_Left",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 1,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:141505"
   }
 ]

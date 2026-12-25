@@ -112,15 +112,15 @@ public sealed class SouShenSaveCardGroupAck : IMessage<SouShenSaveCardGroupAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public SouShenSaveCardGroupAck(SouShenSaveCardGroupAck _1)
+	public SouShenSaveCardGroupAck(SouShenSaveCardGroupAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		GroupId_ = _1.GroupId_;
-		CardId_ = _1.CardId_;
-		AddCard_ = _1.AddCard_;
-		IsMonsterRefiner_ = _1.IsMonsterRefiner_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		GroupId_ = p1.GroupId_;
+		CardId_ = p1.CardId_;
+		AddCard_ = p1.AddCard_;
+		IsMonsterRefiner_ = p1.IsMonsterRefiner_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class SouShenSaveCardGroupAck : IMessage<SouShenSaveCardGroupAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SouShenSaveCardGroupAck);
+		return Equals(p1 as SouShenSaveCardGroupAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SouShenSaveCardGroupAck _1)
+	public bool Equals(SouShenSaveCardGroupAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (CardId != _1.CardId)
+		if (CardId != p1.CardId)
 		{
 			return false;
 		}
-		if (AddCard != _1.AddCard)
+		if (AddCard != p1.AddCard)
 		{
 			return false;
 		}
-		if (IsMonsterRefiner != _1.IsMonsterRefiner)
+		if (IsMonsterRefiner != p1.IsMonsterRefiner)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class SouShenSaveCardGroupAck : IMessage<SouShenSaveCardGroupAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(GroupId);
 		}
 		if (CardId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CardId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CardId);
 		}
 		if (AddCard)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(AddCard);
+			p1.WriteRawTag(32);
+			p1.WriteBool(AddCard);
 		}
 		if (IsMonsterRefiner)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsMonsterRefiner);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsMonsterRefiner);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class SouShenSaveCardGroupAck : IMessage<SouShenSaveCardGroupAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SouShenSaveCardGroupAck _1)
+	public void MergeFrom(SouShenSaveCardGroupAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.GroupId != 0)
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			if (_1.CardId != 0)
+			if (p1.CardId != 0)
 			{
-				CardId = _1.CardId;
+				CardId = p1.CardId;
 			}
-			if (_1.AddCard)
+			if (p1.AddCard)
 			{
-				AddCard = _1.AddCard;
+				AddCard = p1.AddCard;
 			}
-			if (_1.IsMonsterRefiner)
+			if (p1.IsMonsterRefiner)
 			{
-				IsMonsterRefiner = _1.IsMonsterRefiner;
+				IsMonsterRefiner = p1.IsMonsterRefiner;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 24u:
-				CardId = _1.ReadInt32();
+				CardId = p1.ReadInt32();
 				break;
 			case 32u:
-				AddCard = _1.ReadBool();
+				AddCard = p1.ReadBool();
 				break;
 			case 40u:
-				IsMonsterRefiner = _1.ReadBool();
+				IsMonsterRefiner = p1.ReadBool();
 				break;
 			}
 		}

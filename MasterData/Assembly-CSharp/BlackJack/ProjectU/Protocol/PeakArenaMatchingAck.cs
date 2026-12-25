@@ -122,16 +122,16 @@ public sealed class PeakArenaMatchingAck : IMessage<PeakArenaMatchingAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public PeakArenaMatchingAck(PeakArenaMatchingAck _1)
+	public PeakArenaMatchingAck(PeakArenaMatchingAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		UnbannedMinutes_ = _1.UnbannedMinutes_;
-		UseProtectItemType_ = _1.UseProtectItemType_;
-		BattleType_ = _1.BattleType_;
-		BattleTypeExt_ = _1.BattleTypeExt_;
-		MatchInfos_ = _1.MatchInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		UnbannedMinutes_ = p1.UnbannedMinutes_;
+		UseProtectItemType_ = p1.UseProtectItemType_;
+		BattleType_ = p1.BattleType_;
+		BattleTypeExt_ = p1.BattleTypeExt_;
+		MatchInfos_ = p1.MatchInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class PeakArenaMatchingAck : IMessage<PeakArenaMatchingAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PeakArenaMatchingAck);
+		return Equals(p1 as PeakArenaMatchingAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PeakArenaMatchingAck _1)
+	public bool Equals(PeakArenaMatchingAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (UnbannedMinutes != _1.UnbannedMinutes)
+		if (UnbannedMinutes != p1.UnbannedMinutes)
 		{
 			return false;
 		}
-		if (UseProtectItemType != _1.UseProtectItemType)
+		if (UseProtectItemType != p1.UseProtectItemType)
 		{
 			return false;
 		}
-		if (BattleType != _1.BattleType)
+		if (BattleType != p1.BattleType)
 		{
 			return false;
 		}
-		if (BattleTypeExt != _1.BattleTypeExt)
+		if (BattleTypeExt != p1.BattleTypeExt)
 		{
 			return false;
 		}
-		if (!MatchInfos_.Equals(_1.MatchInfos_))
+		if (!MatchInfos_.Equals(p1.MatchInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class PeakArenaMatchingAck : IMessage<PeakArenaMatchingAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (UnbannedMinutes != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UnbannedMinutes);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UnbannedMinutes);
 		}
 		if (UseProtectItemType != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(UseProtectItemType);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(UseProtectItemType);
 		}
 		if (BattleType != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BattleType);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BattleType);
 		}
 		if (BattleTypeExt != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(BattleTypeExt);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(BattleTypeExt);
 		}
-		MatchInfos_.WriteTo(_1, _repeated_MatchInfos_codec);
+		MatchInfos_.WriteTo(p1, _repeated_MatchInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,63 +290,63 @@ public sealed class PeakArenaMatchingAck : IMessage<PeakArenaMatchingAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PeakArenaMatchingAck _1)
+	public void MergeFrom(PeakArenaMatchingAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.UnbannedMinutes != 0)
+			if (p1.UnbannedMinutes != 0)
 			{
-				UnbannedMinutes = _1.UnbannedMinutes;
+				UnbannedMinutes = p1.UnbannedMinutes;
 			}
-			if (_1.UseProtectItemType != 0)
+			if (p1.UseProtectItemType != 0)
 			{
-				UseProtectItemType = _1.UseProtectItemType;
+				UseProtectItemType = p1.UseProtectItemType;
 			}
-			if (_1.BattleType != 0)
+			if (p1.BattleType != 0)
 			{
-				BattleType = _1.BattleType;
+				BattleType = p1.BattleType;
 			}
-			if (_1.BattleTypeExt != 0)
+			if (p1.BattleTypeExt != 0)
 			{
-				BattleTypeExt = _1.BattleTypeExt;
+				BattleTypeExt = p1.BattleTypeExt;
 			}
-			MatchInfos_.Add(_1.MatchInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			MatchInfos_.Add(p1.MatchInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 32u:
-				UnbannedMinutes = _1.ReadInt32();
+				UnbannedMinutes = p1.ReadInt32();
 				break;
 			case 40u:
-				UseProtectItemType = _1.ReadInt32();
+				UseProtectItemType = p1.ReadInt32();
 				break;
 			case 48u:
-				BattleType = _1.ReadInt32();
+				BattleType = p1.ReadInt32();
 				break;
 			case 56u:
-				BattleTypeExt = _1.ReadInt32();
+				BattleTypeExt = p1.ReadInt32();
 				break;
 			case 66u:
-				MatchInfos_.AddEntriesFrom(_1, _repeated_MatchInfos_codec);
+				MatchInfos_.AddEntriesFrom(p1, _repeated_MatchInfos_codec);
 				break;
 			}
 		}

@@ -54,29 +54,29 @@ public class RelicBattleMissionUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static RelicBattleMissionUITask StartTask(RelicBattleLevelInfo _1, ConfigDataRelicBattleLevelInfo _1)
+	public static RelicBattleMissionUITask StartTask(RelicBattleLevelInfo p1, ConfigDataRelicBattleLevelInfo p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("RelicBattleMissionUITask");
-		uIIntentCustom.SetParam(m_levelInfoParamKey, _1);
-		uIIntentCustom.SetParam(m_configParamKey, _1);
+		uIIntentCustom.SetParam(m_levelInfoParamKey, p1);
+		uIIntentCustom.SetParam(m_configParamKey, p2);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as RelicBattleMissionUITask;
 	}
 
-	public RelicBattleMissionUITask(string _1)
+	public RelicBattleMissionUITask(string p1)
 		: base("RelicBattleMissionUITask")
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -114,26 +114,26 @@ public class RelicBattleMissionUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_relicLevelInfo, m_config);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_relicLevelInfo = _1.GetClassParam<RelicBattleLevelInfo>(m_levelInfoParamKey);
-		m_config = _1.GetClassParam<ConfigDataRelicBattleLevelInfo>(m_configParamKey);
+		m_relicLevelInfo = p1.GetClassParam<RelicBattleLevelInfo>(m_levelInfoParamKey);
+		m_config = p1.GetClassParam<ConfigDataRelicBattleLevelInfo>(m_configParamKey);
 	}
 
-	private void OnItemClick(int _1, GameObject _1)
+	private void OnItemClick(int p1, GameObject p2)
 	{
-		m_detailCtrl.UpdateView(_1);
+		m_detailCtrl.UpdateView(p1);
 		Vector3 position = m_detailCtrl.transform.position;
-		float y = _1.transform.position.y;
+		float y = p2.transform.position.y;
 		position.y = y;
 		m_detailCtrl.transform.position = position;
 		RectTransform rectTransform = m_detailCtrl.transform as RectTransform;
-		RectTransform rectTransform2 = _1.transform as RectTransform;
+		RectTransform rectTransform2 = p2.transform as RectTransform;
 		if (rectTransform != null && rectTransform2 != null)
 		{
 			position = rectTransform.anchoredPosition;
@@ -142,14 +142,14 @@ public class RelicBattleMissionUITask : UITask
 		}
 	}
 
-	private void OnCloseDetailClick(UIControllerBase _1)
+	private void OnCloseDetailClick(UIControllerBase p1)
 	{
 		m_detailCtrl.CloseUI();
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

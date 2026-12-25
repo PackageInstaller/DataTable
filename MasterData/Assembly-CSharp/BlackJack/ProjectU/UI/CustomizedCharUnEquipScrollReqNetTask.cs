@@ -8,10 +8,10 @@ public class CustomizedCharUnEquipScrollReqNetTask : PeakArenaNetTaskBase<Custom
 
 	public CharacterEquipType equipType { get; private set; }
 
-	public CustomizedCharUnEquipScrollReqNetTask(int _1, CharacterEquipType _1)
+	public CustomizedCharUnEquipScrollReqNetTask(int p1, CharacterEquipType p2)
 	{
-		charId = _1;
-		equipType = _1;
+		charId = p1;
+		equipType = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,11 +31,11 @@ public class CustomizedCharUnEquipScrollReqNetTask : PeakArenaNetTaskBase<Custom
 		m_playerContext.EventOnCustomizedCharUnEquipScrollAck -= OnReqCustomizedCharUnEquipScrollAck;
 	}
 
-	private void OnReqCustomizedCharUnEquipScrollAck(int _1, int _1, CharacterEquipType _1)
+	private void OnReqCustomizedCharUnEquipScrollAck(int p1, int p2, CharacterEquipType p3)
 	{
-		if (_1 == charId && _1 == equipType)
+		if (p2 == charId && p3 == equipType)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

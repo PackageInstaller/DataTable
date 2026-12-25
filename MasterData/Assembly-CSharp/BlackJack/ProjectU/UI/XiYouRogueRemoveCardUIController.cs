@@ -89,15 +89,15 @@ public class XiYouRogueRemoveCardUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_loopScrollRect.prefabPool.EventOnPoolObjectCreated += OnActorItemCreate;
 		m_loopScrollRect.prefabPool.CreatePools();
-		m_itemProto.SetActiveSafely(_1: false);
+		m_itemProto.SetActiveSafely(p2: false);
 		m_refinerPreviewCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardGroupCostPreviewController>(m_countBarSliderRoot);
 		m_refinerPreviewCtrl.Init(m_cardType, m_cardCost);
 		m_removeBtn.AddClickListener(OnRemoveBtnClick);
 	}
 
-	private void OnActorItemCreate(string _1, GameObject _1)
+	private void OnActorItemCreate(string p1, GameObject p2)
 	{
-		XiYouRogueRemoveCardItem xiYouRogueRemoveCardItem = GameObjectUtility.AddControllerToGameObject<XiYouRogueRemoveCardItem>(_1);
+		XiYouRogueRemoveCardItem xiYouRogueRemoveCardItem = GameObjectUtility.AddControllerToGameObject<XiYouRogueRemoveCardItem>(p2);
 		xiYouRogueRemoveCardItem.Init(xiYouRogueRemoveCardItem);
 		xiYouRogueRemoveCardItem.EventOnUIItemNeedFill = OnItemNeedFill;
 		xiYouRogueRemoveCardItem.ActionOnCardBtnClick = OnCardItemClick;
@@ -110,45 +110,45 @@ public class XiYouRogueRemoveCardUIController : UIControllerBase
 		};
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		XiYouRogueRemoveCardItem xiYouRogueRemoveCardItem = _1 as XiYouRogueRemoveCardItem;
+		XiYouRogueRemoveCardItem xiYouRogueRemoveCardItem = p1 as XiYouRogueRemoveCardItem;
 		if (xiYouRogueRemoveCardItem == null || xiYouRogueRemoveCardItem.ItemIndex >= m_cardIds.Count)
 		{
 			Debug.LogError("removeCardItemCtrl == null || removeCardItemCtrl.ItemIndex >= m_cardGroups.Count");
 			return;
 		}
 		int num = m_cardIds.get_Item(xiYouRogueRemoveCardItem.ItemIndex);
-		bool flag = m_selectCardIds4Fill.Contains(num);
+		bool p2 = m_selectCardIds4Fill.Contains(num);
 		int cardCost = XiYouShopUtil.GetCardCost(num, m_groupInfo);
-		xiYouRogueRemoveCardItem.FillInfo(num, cardCost, 1, flag);
+		xiYouRogueRemoveCardItem.FillInfo(num, cardCost, 1, p2);
 		m_selectCardIds4Fill.Remove(num);
 	}
 
-	public void ShowRemoveCardUI(SouShenCardGroupInfo _1, int _1, int _1 = 1, bool _1 = true, int _1 = 1)
+	public void ShowRemoveCardUI(SouShenCardGroupInfo p1, int p2, int p3 = 1, bool p4 = true, int p5 = 1)
 	{
-		m_groupInfo = _1;
+		m_groupInfo = p1;
 		m_cardIds.Clear();
-		m_cardIds.AddRange(_1.CharacterCards.Keys);
-		m_cardIds.AddRange(_1.MonsterCardIds.SelectMany((KeyValuePair<int, int> keyValuePair) => Enumerable.Repeat(keyValuePair.Key, keyValuePair.Value)));
-		m_cardIds.AddRange(_1.SpellCardIds.SelectMany((KeyValuePair<int, int> keyValuePair) => Enumerable.Repeat(keyValuePair.Key, keyValuePair.Value)));
+		m_cardIds.AddRange(p1.CharacterCards.Keys);
+		m_cardIds.AddRange(p1.MonsterCardIds.SelectMany((KeyValuePair<int, int> keyValuePair) => Enumerable.Repeat(keyValuePair.Key, keyValuePair.Value)));
+		m_cardIds.AddRange(p1.SpellCardIds.SelectMany((KeyValuePair<int, int> keyValuePair) => Enumerable.Repeat(keyValuePair.Key, keyValuePair.Value)));
 		m_cardIds.Sort(SortComparer);
-		m_maxSelectCount = _1;
-		m_showOwnedCount = _1;
-		m_useTimesText.SetTextSafely(_1);
-		bool flag = !SouShenUIUtility.IsRefinerHasSpellEffect(_1._0024QLb());
+		m_maxSelectCount = p3;
+		m_showOwnedCount = p4;
+		m_useTimesText.SetTextSafely(p5);
+		bool flag = !SouShenUIUtility.IsRefinerHasSpellEffect(p1._0024Wmb());
 		m_costGroup.SetActiveSafely(!flag);
 		m_passiveGroup.SetActiveSafely(flag);
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1._0024QLb());
-		int num = ((configDataSouShenMonsterRefinerInfo.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId);
-		m_heroImg.SetSpriteSafely(UIUtility.GetHeadIconWithSkin(num, _1: false));
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(p1._0024Wmb());
+		int p6 = ((configDataSouShenMonsterRefinerInfo.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId);
+		m_heroImg.SetSpriteSafely(UIUtility.GetHeadIconWithSkin(p6, p2: false));
 		m_heroName.SetTextSafely(configDataSouShenMonsterRefinerInfo.Name);
 		m_costNum.text = configDataSouShenMonsterRefinerInfo.MonsterRefinerSpellCost.ToString();
 		m_skillIconImg.sprite = AssetUtility.GetSprite(configDataSouShenMonsterRefinerInfo.SepllIcon);
 		m_skillDesc.SetTextSafely(configDataSouShenMonsterRefinerInfo.SpellEffectDesc);
-		m_refinerPreviewCtrl.UpdateView(_1);
-		m_priceShowState.SetToUIStateExtra((_1 > 0) ? "Other" : "Normal");
-		m_priceText.SetTextSafely(_1);
+		m_refinerPreviewCtrl.UpdateView(p1);
+		m_priceShowState.SetToUIStateExtra((p2 > 0) ? "Other" : "Normal");
+		m_priceText.SetTextSafely(p2);
 		ConfigDataXiyouConstInfo value = ConfigDataLoader.Instance.GetAllConfigDataXiyouConstInfo().LastOrDefault().Value;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(value.GoldItemId);
 		if (configDataItemInfo != null)
@@ -161,15 +161,15 @@ public class XiYouRogueRemoveCardUIController : UIControllerBase
 		m_loopScrollRect.RefillCells();
 	}
 
-	private void OnCardItemClick(UIControllerBase _1)
+	private void OnCardItemClick(UIControllerBase p1)
 	{
-		XiYouRogueRemoveCardItem xiYouRogueRemoveCardItem = _1 as XiYouRogueRemoveCardItem;
+		XiYouRogueRemoveCardItem xiYouRogueRemoveCardItem = p1 as XiYouRogueRemoveCardItem;
 		if (!(xiYouRogueRemoveCardItem == null))
 		{
 			if (xiYouRogueRemoveCardItem.IsSelect && m_selectCardIds.Contains(xiYouRogueRemoveCardItem.CardId))
 			{
 				m_selectCardIds.Remove(xiYouRogueRemoveCardItem.CardId);
-				xiYouRogueRemoveCardItem.SetSelect(_1: false);
+				xiYouRogueRemoveCardItem.SetSelect(p1: false);
 			}
 			else if (m_selectCardIds.Count >= m_maxSelectCount)
 			{
@@ -178,7 +178,7 @@ public class XiYouRogueRemoveCardUIController : UIControllerBase
 			else
 			{
 				m_selectCardIds.Add(xiYouRogueRemoveCardItem.CardId);
-				xiYouRogueRemoveCardItem.SetSelect(_1: true);
+				xiYouRogueRemoveCardItem.SetSelect(p1: true);
 			}
 		}
 	}
@@ -191,20 +191,20 @@ public class XiYouRogueRemoveCardUIController : UIControllerBase
 		}
 	}
 
-	private int SortComparer(int _1, int _1)
+	private int SortComparer(int p1, int p2)
 	{
-		int cardCost = XiYouShopUtil.GetCardCost(_1, m_groupInfo);
-		int cardCost2 = XiYouShopUtil.GetCardCost(_1, m_groupInfo);
+		int cardCost = XiYouShopUtil.GetCardCost(p1, m_groupInfo);
+		int cardCost2 = XiYouShopUtil.GetCardCost(p2, m_groupInfo);
 		if (cardCost != cardCost2)
 		{
 			return cardCost - cardCost2;
 		}
-		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
-		ConfigDataSouShenCardInfo configDataSouShenCardInfo2 = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
+		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
+		ConfigDataSouShenCardInfo configDataSouShenCardInfo2 = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p2);
 		if (configDataSouShenCardInfo.CardType != configDataSouShenCardInfo2.CardType)
 		{
 			return configDataSouShenCardInfo.CardType - configDataSouShenCardInfo2.CardType;
 		}
-		return _1 - _1;
+		return p1 - p2;
 	}
 }

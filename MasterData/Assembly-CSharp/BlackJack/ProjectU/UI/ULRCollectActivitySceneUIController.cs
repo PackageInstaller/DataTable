@@ -55,22 +55,22 @@ public class ULRCollectActivitySceneUIController : UIControllerBase
 		m_bookRotationList.Add(m_book3.rotation);
 	}
 
-	public void InitScene(string _1)
+	public void InitScene(string p1)
 	{
-		GameObject asset = AssetUtility.GetAsset<GameObject>(_1);
+		GameObject asset = AssetUtility.GetAsset<GameObject>(p1);
 		if (asset != null)
 		{
 			m_treeEfxObj = GameObjectInstanteUtil.Instantiate(asset, m_treeEffectRoot.transform);
 			m_treeEfx = m_treeEfxObj.GetComponentInChildren<ParticleSystem>();
 		}
-		m_treeEfxObj.SetActiveSafely(_1: false);
+		m_treeEfxObj.SetActiveSafely(p2: false);
 	}
 
-	public void PlayTreeEfx(int _1, int _1)
+	public void PlayTreeEfx(int p1, int p2)
 	{
-		if (_1 == _1)
+		if (p1 == p2)
 		{
-			m_treeEfxObj.SetActiveSafely(_1: true);
+			m_treeEfxObj.SetActiveSafely(p2: true);
 			if (m_treeEfx != null)
 			{
 				m_treeEfx.Play(withChildren: true);
@@ -78,10 +78,10 @@ public class ULRCollectActivitySceneUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
-		ConfigDataULRCollectUIComplement configDataULRCollectUIComplement = ConfigDataLoader.Instance.GetConfigDataULRCollectUIComplement(_1);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p1);
+		ConfigDataULRCollectUIComplement configDataULRCollectUIComplement = ConfigDataLoader.Instance.GetConfigDataULRCollectUIComplement(p1);
 		StringBuilder stringBuilder = new StringBuilder();
 		string characterStoryName = configDataULRCollectUIComplement.CharacterStoryName;
 		for (int i = 0; i < characterStoryName.Length; i++)

@@ -167,9 +167,6 @@ public class WorldMapUIController : UIControllerBase
 	[AutoBind("./MapRoot/Margin/MainButton", AutoBindAttribute.InitState.NotInit, false)]
 	private Button m_mainButton;
 
-	[AutoBind("./MapRoot/PlayerInfoPanel/ActivityButtonGroup/BaoQingTianButton", AutoBindAttribute.InitState.NotInit, false)]
-	public Button m_baoQingTianButton;
-
 	[AutoBind("./MapRoot/PlayerInfoPanel/ActivityButtonGroup/BossChallengeButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_bossChallengeButton;
 
@@ -232,9 +229,6 @@ public class WorldMapUIController : UIControllerBase
 
 	[AutoBind("./MapRoot/PlayerInfoPanel/ActivityButtonGroup/JieyougeButton/RedMark", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_lostRewardRetrievalRedPoint;
-
-	[AutoBind("./MapRoot/PlayerInfoPanel/ActivityButtonGroup/FuYunZhaoLuButton", AutoBindAttribute.InitState.NotInit, false)]
-	public Button m_fuYunZhaoLuActivityButton;
 
 	[AutoBind("./MapRoot/PlayerInfoPanel/ActivityButtonGroup/YunNiButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_yunNiButton;
@@ -469,32 +463,32 @@ public class WorldMapUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		InitializeAdventureUI();
 		InitEnterScenarioUI();
-		m_customerServiceButton.SetActiveSafely(_1: false);
+		m_customerServiceButton.SetActiveSafely(p2: false);
 		mShortCutBtnList = GetComponentsInChildren<ShortCutBtn>(includeInactive: true).ToList();
 		m_unchartMultiDropViewCtrl = GameObjectUtility.AddControllerToGameObject<MultiDropViewCtrl>(m_unchartDoubleGroup);
 		m_riftMultiDropViewCtrl = GameObjectUtility.AddControllerToGameObject<MultiDropViewCtrl>(m_timeRiftDoubleGroup);
 	}
 
-	public UIProcess CreateWorldShowState(WorldUIShowState _1, bool _1 = false, bool _1 = false)
+	public UIProcess CreateWorldShowState(WorldUIShowState p1, bool p2 = false, bool p3 = false)
 	{
-		string text = "WorldMap";
-		switch (_1)
+		string p4 = "WorldMap";
+		switch (p1)
 		{
 		case WorldUIShowState.WorldMap:
-			text = "WorldMap";
+			p4 = "WorldMap";
 			break;
 		case WorldUIShowState.Camp:
-			text = "Camp";
+			p4 = "Camp";
 			break;
 		case WorldUIShowState.WorldMapOut:
-			text = "WorldMapOut";
+			p4 = "WorldMapOut";
 			break;
 		case WorldUIShowState.WorldMapIn:
-			text = ((!CampMapTask.IsActive) ? "WorldMapIn" : "Camp");
+			p4 = ((!CampMapTask.IsActive) ? "WorldMapIn" : "Camp");
 			break;
 		}
-		WorldUIShowState = _1;
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, text, _1, _1);
+		WorldUIShowState = p1;
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p4, p2, p3);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
@@ -507,11 +501,11 @@ public class WorldMapUIController : UIControllerBase
 			gameObject.transform.SetParent(m_wpEventRoot, worldPositionStays: false);
 			m_advevtLstCtrl = GameObjectUtility.AddControllerToGameObject<AdventureEventLstUIControl>(gameObject);
 			m_advevtLstCtrl.SetButtonClickListener("m_backButton", CloseAdventureLstUI);
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void CloseAdventureLstUI(UIControllerBase _1)
+	private void CloseAdventureLstUI(UIControllerBase p1)
 	{
 		CommonUtility.FireWorldMapEnterEnd();
 		m_advevtLstCtrl.Hide();
@@ -519,31 +513,31 @@ public class WorldMapUIController : UIControllerBase
 
 	public void UpdateWayPointEvent()
 	{
-		int num = m_playerContext.GamePlayer._0024LDD();
-		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(num);
-		bool flag = m_playerContext.GamePlayer._0024dWD(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MirrorWayPointEventId1));
-		bool flag2 = m_playerContext.GamePlayer._0024dWD(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MirrorWayPointEventId2));
-		bool flag3 = m_playerContext.GamePlayer._0024dWD(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_Mirror2WayPointEventId1));
-		bool flag4 = m_playerContext.GamePlayer._0024dWD(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_Mirror2WayPointEventId2));
+		int p = m_playerContext.GamePlayer._0024NED();
+		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(p);
+		bool flag = m_playerContext.GamePlayer._0024fXD(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_MirrorWayPointEventId1));
+		bool flag2 = m_playerContext.GamePlayer._0024fXD(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_MirrorWayPointEventId2));
+		bool flag3 = m_playerContext.GamePlayer._0024fXD(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_Mirror2WayPointEventId1));
+		bool flag4 = m_playerContext.GamePlayer._0024fXD(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_Mirror2WayPointEventId2));
 		if (configDataWayPointChapterInfo != null)
 		{
-			string text = ConfigDataUtils._0024MGb(configDataWayPointChapterInfo.NameStrKey) + " " + ConfigDataUtils._0024MGb(configDataWayPointChapterInfo.DescStrKey);
+			string text = ConfigDataUtils._0024Shb(configDataWayPointChapterInfo.NameStrKey) + " " + ConfigDataUtils._0024Shb(configDataWayPointChapterInfo.DescStrKey);
 			List<ConfigDataWayPointEventInfo> events = configDataWayPointChapterInfo.Events;
-			List<ConfigDataWayPointEventInfo> list = events.FindAll((ConfigDataWayPointEventInfo configDataWayPointEventInfo) => m_playerContext.GamePlayer._0024dWD(configDataWayPointEventInfo.ID));
+			List<ConfigDataWayPointEventInfo> list = events.FindAll((ConfigDataWayPointEventInfo configDataWayPointEventInfo) => m_playerContext.GamePlayer._0024fXD(configDataWayPointEventInfo.ID));
 			text = text + " (" + list.Count + "/" + events.Count + ")";
 			m_curScenarioText.text = text;
 		}
 		else if (!flag || !flag2)
 		{
-			m_curScenarioText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MirrorTip1);
+			m_curScenarioText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MirrorTip1);
 		}
-		else if ((!flag3 || !flag4) && m_playerContext.GamePlayer._0024cLD(30))
+		else if ((!flag3 || !flag4) && m_playerContext.GamePlayer._0024eMD(30))
 		{
-			m_curScenarioText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MirrorTip2);
+			m_curScenarioText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MirrorTip2);
 		}
 		else
 		{
-			m_curScenarioText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CompleteScenario);
+			m_curScenarioText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CompleteScenario);
 		}
 	}
 
@@ -551,17 +545,17 @@ public class WorldMapUIController : UIControllerBase
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			string text = projectUPlayerContext.GamePlayer._0024uiD().ToString();
+			string text = projectUPlayerContext.GamePlayer._0024wjD().ToString();
 			m_levelText.text = text;
-			UIUtility.SetSelfPlayerHeadIcon(projectUPlayerContext.GamePlayer._0024wiD(), m_playerHeadImage, m_imageQuality, m_headFrameDummy.transform);
+			UIUtility.SetSelfPlayerHeadIcon(projectUPlayerContext.GamePlayer._0024yjD(), m_playerHeadImage, m_imageQuality, m_headFrameDummy.transform);
 			string text2 = (CampMapTask.IsActive ? "4th" : "NoneBrown");
-			m_newPlayer.SetToUIStateExtra((projectUPlayerContext.GamePlayer._0024xiD() != 1) ? "NormalFrame" : text2);
-			if (FestivalUtility.IsOpen() && projectUPlayerContext.GamePlayer._0024xiD() == 1)
+			m_newPlayer.SetToUIStateExtra((projectUPlayerContext.GamePlayer._0024zjD() != 1) ? "NormalFrame" : text2);
+			if (FestivalUtility.IsOpen() && projectUPlayerContext.GamePlayer._0024zjD() == 1)
 			{
 				m_newPlayer.SetToUIStateExtra("Spring2024");
 			}
-			int num = projectUPlayerContext.GamePlayer._0024viD();
-			int num2 = ((projectUPlayerContext.GamePlayer._0024ViD() > 0) ? projectUPlayerContext.GamePlayer._0024ViD() : 0);
+			int num = projectUPlayerContext.GamePlayer._0024xjD();
+			int num2 = ((projectUPlayerContext.GamePlayer._0024XjD() > 0) ? projectUPlayerContext.GamePlayer._0024XjD() : 0);
 			float fillAmount = (float)num / (float)num2;
 			m_levelBar.fillAmount = fillAmount;
 		}
@@ -569,7 +563,7 @@ public class WorldMapUIController : UIControllerBase
 
 	public void ShowAdventureEvtList()
 	{
-		if (m_playerContext.GamePlayer._0024ODD().Count == 0)
+		if (m_playerContext.GamePlayer._0024QED().Count == 0)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_NoAdventureEvent);
 		}
@@ -590,38 +584,38 @@ public class WorldMapUIController : UIControllerBase
 			RedPointComponent component = m_advevtBtn.GetComponent<RedPointComponent>();
 			if (component != null)
 			{
-				component._0024Fpb();
+				component._0024nPb();
 			}
 		}
 	}
 
-	public void SetBelongTask(UITask _1)
+	public void SetBelongTask(UITask p1)
 	{
 		for (int i = 0; i < mShortCutBtnList.Count; i++)
 		{
-			mShortCutBtnList.get_Item(i).BelongTask = _1;
+			mShortCutBtnList.get_Item(i).BelongTask = p1;
 		}
 	}
 
-	public void UpdateAllRedPoint(bool _1 = false)
+	public void UpdateAllRedPoint(bool p1 = false)
 	{
-		if (m_playerContext.GamePlayer._0024qXD())
+		if (m_playerContext.GamePlayer._0024sYD())
 		{
-			m_activityButton.SetActiveSafely(_1: false);
+			m_activityButton.SetActiveSafely(p2: false);
 		}
 		DestinyUIUtility.UpdateAllRedPoint();
 		FreshActivityUITask.UpdateFreshActivityRedPoint();
 		if (WorldMapTask.Instance() != null)
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ADVEVENT, AdventureEventSweepUtils.UsedRandomEventCnt());
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_ADVEVENT, AdventureEventSweepUtils.UsedRandomEventCnt());
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024jUd(ChatChannelType.Guild));
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024lVd(ChatChannelType.Guild));
 		UpdateDailyMissionRedPoint();
 		UpdateMailRed();
 		UpdateFriendRedPoint();
-		m_btn_shz_redmark._0024Fpb();
-		UpdateCharacterRedPoint(_1);
+		m_btn_shz_redmark._0024nPb();
+		UpdateCharacterRedPoint(p1);
 		UpdateUnchartRedPoint();
 		ChasmUIUtil.UpdateRedPoint();
 		UpdateGuildRedPoint();
@@ -634,7 +628,7 @@ public class WorldMapUIController : UIControllerBase
 		BagUtilty.UpdateRedPoint();
 		UpdateCampTipRed();
 		m_arenaRedPoint.UpdateRedPoint();
-		Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_UpdateRedPoint);
+		Singleton<EventManager>.Instance._0024bOb(EventID.WorldMap_UpdateRedPoint);
 		UpdateStoreRedPoint();
 		UpdatePriviledgeBtnState();
 		MiniGameShiLiPoHelper.UpdateXianJianShiLiPoChallengeRedPoint();
@@ -647,7 +641,7 @@ public class WorldMapUIController : UIControllerBase
 		RedPointComponent component = m_bossChallengeButton.GetComponent<RedPointComponent>();
 		if (component != null)
 		{
-			component._0024Fpb();
+			component._0024nPb();
 		}
 		UpdateJiangHuRedMark();
 		GreenSnakeUtils.UpdateRedPoint();
@@ -683,11 +677,11 @@ public class WorldMapUIController : UIControllerBase
 
 	private void UpdateBattleReportRedPoint()
 	{
-		if (GameStaticVar.gamePlayer._0024UjD()._0024skb(RedPointType.RedPointType_Report))
+		if (GameStaticVar.gamePlayer._0024WkD()._0024yKb(RedPointType.RedPointType_Report))
 		{
-			BattleReportWallUtil.IsShowBattleReportRedPoint((bool flag) =>
+			BattleReportWallUtil.IsShowBattleReportRedPoint((bool p1) =>
 			{
-				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_BATTLEREPORTWALL, flag ? 1 : 0);
+				Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_BATTLEREPORTWALL, p1 ? 1 : 0);
 			});
 		}
 	}
@@ -695,35 +689,35 @@ public class WorldMapUIController : UIControllerBase
 	private void UpdateDailyMissionRedPoint()
 	{
 		MissionUITask.UpdateRedPoint();
-		m_dailyTaskButton.GetComponent<RedPointComponent>()._0024Fpb();
+		m_dailyTaskButton.GetComponent<RedPointComponent>()._0024nPb();
 	}
 
 	private void UpdateMailRed()
 	{
-		List<Mail> list = m_playerContext.GamePlayer._0024fxD();
+		List<Mail> list = m_playerContext.GamePlayer._0024hyD();
 		int num = 0;
 		foreach (Mail item in list)
 		{
-			if (!item._0024ljb() && item._0024QHd())
+			if (!item._0024rJb() && item._0024SId())
 			{
 				num++;
 				break;
 			}
-			if (item.SendTime > LocalUserConfig.Instance.Data.MailEnterTime && !item._0024mjb())
+			if (item.SendTime > LocalUserConfig.Instance.Data.MailEnterTime && !item._0024sJb())
 			{
 				num++;
 				break;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MAIL, num);
-		m_mailButton.GetComponent<RedPointComponent>()._0024Fpb();
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_MAIL, num);
+		m_mailButton.GetComponent<RedPointComponent>()._0024nPb();
 	}
 
 	public void ShowCampTip()
 	{
 		if (m_campButton != null)
 		{
-			m_campButton.GetComponent<RedPointComponent>()._0024Fpb();
+			m_campButton.GetComponent<RedPointComponent>()._0024nPb();
 		}
 		if (!(m_campTipObj != null))
 		{
@@ -732,14 +726,14 @@ public class WorldMapUIController : UIControllerBase
 		CommonUIStateController uiState = m_campTipObj.GetComponent<CommonUIStateController>();
 		if (uiState != null)
 		{
-			uiState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+			uiState.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 			{
 				uiState.SetToUIStateExtra("Standby");
 			});
 		}
 		else
 		{
-			m_campTipObj.SetActiveSafely(_1: true);
+			m_campTipObj.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -748,12 +742,12 @@ public class WorldMapUIController : UIControllerBase
 		CampDiaryUtils.UpdateRedPoint();
 		if (m_diaryButton.GetComponent<RedPointComponent>() != null)
 		{
-			m_diaryButton.GetComponent<RedPointComponent>()._0024Fpb();
+			m_diaryButton.GetComponent<RedPointComponent>()._0024nPb();
 		}
-		int  = 0;
-		if (m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Diary, out ) && CampMapTask.IsActive)
+		int p = 0;
+		if (m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_Diary, out p) && CampMapTask.IsActive)
 		{
-			bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_BambooRoom, _1: false) || UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ShareBook, _1: false) || UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_YiJianLu, _1: false);
+			bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_BambooRoom, p2: false) || UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ShareBook, p2: false) || UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_YiJianLu, p2: false);
 			m_diaryUIState.SetToUIStateExtra(flag ? "BookCourt" : "Daliy");
 			m_spring2024Dummy.SetActiveSafely(FestivalUtility.IsOpen());
 		}
@@ -776,7 +770,7 @@ public class WorldMapUIController : UIControllerBase
 
 	public void UpdateUnchartRedPoint()
 	{
-		bool flag = GameStaticVar.gamePlayer._0024UjD()._0024skb(RedPointType.RedPointType_UnnormalStory);
+		bool flag = GameStaticVar.gamePlayer._0024WkD()._0024yKb(RedPointType.RedPointType_UnnormalStory);
 		m_unchartedBtnRedMark.SetActiveSafely(UnchartedUIUtility.NeedShowRootRedMark() & flag);
 	}
 
@@ -800,12 +794,12 @@ public class WorldMapUIController : UIControllerBase
 		m_campTipObj = null;
 		if (m_campTipsRoot != null)
 		{
-			bool  = false;
-			bool _2 = false;
-			DialogueShowTypeEnum tipType = CampMapTask.GetTipType(ref , ref _2);
+			bool p = false;
+			bool p2 = false;
+			DialogueShowTypeEnum tipType = CampMapTask.GetTipType(ref p, ref p2);
 			for (int i = 0; i < m_campTipsRoot.transform.childCount; i++)
 			{
-				m_campTipsRoot.transform.GetChild(i).SetActiveSafely(_1: false);
+				m_campTipsRoot.transform.GetChild(i).SetActiveSafely(p2: false);
 			}
 			Transform campTipObj = null;
 			switch (tipType)
@@ -817,12 +811,12 @@ public class WorldMapUIController : UIControllerBase
 				campTipObj = m_campTipsRoot.transform.Find("Branch");
 				break;
 			default:
-				if ()
+				if (p)
 				{
 					campTipObj = m_campTipsRoot.transform.Find("Food");
 					break;
 				}
-				if (_2)
+				if (p2)
 				{
 					campTipObj = m_campTipsRoot.transform.Find("Shrine_1");
 					break;
@@ -845,18 +839,18 @@ public class WorldMapUIController : UIControllerBase
 		}
 		if (m_campTipObj == null)
 		{
-			if ((Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_DELEGATE)) > 0 && m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_DelegateMission, out var _3)) || (Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_COMPOSE)) > 0 && m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ItemCompose, out _3)) || (Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_DESTINY)) > 0 && m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterStargazingUI, out _3)) || Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL)) > 0 || (Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_DIARY)) > 0 && m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Diary, out _3)) || (Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_STORE)) > 0 && m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_FixedStore, out _3)) || (Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_SELECTCARD)) > 0 && m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterSelect, out _3)) || (Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_GUILDNEW)) > 0 && m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Guild, out _3)) || Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_BAG)) > 0 || Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_OLDWORLDCLASSIC)) > 0)
+			if ((Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_DELEGATE)) > 0 && m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_DelegateMission, out var p3)) || (Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_COMPOSE)) > 0 && m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_ItemCompose, out p3)) || (Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_DESTINY)) > 0 && m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_CharacterStargazingUI, out p3)) || Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL)) > 0 || (Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_DIARY)) > 0 && m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_Diary, out p3)) || (Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_STORE)) > 0 && m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_FixedStore, out p3)) || (Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_SELECTCARD)) > 0 && m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_CharacterSelect, out p3)) || (Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_GUILDNEW)) > 0 && m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_Guild, out p3)) || Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_BAG)) > 0 || Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_OLDWORLDCLASSIC)) > 0)
 			{
-				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ENTERCAMP, 1);
+				Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_ENTERCAMP, 1);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ENTERCAMP, 0);
+				Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_ENTERCAMP, 0);
 			}
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ENTERCAMP, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_ENTERCAMP, 0);
 		}
 	}
 
@@ -865,47 +859,47 @@ public class WorldMapUIController : UIControllerBase
 		ComposeUtils.UpdateComposeWorldRedPoint();
 		if (m_btn_compose.GetComponent<RedPointComponent>() != null)
 		{
-			m_btn_compose.GetComponent<RedPointComponent>()._0024Fpb();
-			int num = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_SELECTRECIPE);
-			int num2 = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_RECEIPT);
-			int num3 = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_Speical);
+			m_btn_compose.GetComponent<RedPointComponent>()._0024nPb();
+			int num = Singleton<RedPointSystem>.Instance._0024XPb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_SELECTRECIPE);
+			int num2 = Singleton<RedPointSystem>.Instance._0024XPb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_RECEIPT);
+			int num3 = Singleton<RedPointSystem>.Instance._0024XPb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_Speical);
 			if (num + (num2 + num3) == 0)
 			{
-				m_composeRedMark.SetActiveSafely(_1: false);
+				m_composeRedMark.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private void UpdateCharacterRedPoint(bool _1 = false)
+	private void UpdateCharacterRedPoint(bool p1 = false)
 	{
 		CharacterUtil.InitCharGameFuncSel();
-		if (_1)
+		if (p1)
 		{
 			CharacterUtil.UpdateRedPointOfAllChars();
 		}
 		if ((bool)m_btn_hero.GetComponent<RedPointComponent>())
 		{
-			m_btn_hero.GetComponent<RedPointComponent>()._0024Fpb();
+			m_btn_hero.GetComponent<RedPointComponent>()._0024nPb();
 		}
 	}
 
 	public void UpdateFriendRedPoint()
 	{
-		int num = m_playerContext.GamePlayer._0024bWd().Count;
+		int num = m_playerContext.GamePlayer._0024dXd().Count;
 		if (num <= 0 && FriendUITask.IsFriendshipGivingFunctionOpen())
 		{
-			int _2;
-			if (m_playerContext.GamePlayer._0024nWd(out var _))
+			int p2;
+			if (m_playerContext.GamePlayer._0024pXd(out var _))
 			{
 				num = 1;
 			}
-			else if (m_playerContext.GamePlayer._0024muD(out _2))
+			else if (m_playerContext.GamePlayer._0024ovD(out p2))
 			{
 				num = 1;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_FRIEND, num);
-		m_friendButton.GetComponent<RedPointComponent>()._0024Fpb();
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_FRIEND, num);
+		m_friendButton.GetComponent<RedPointComponent>()._0024nPb();
 	}
 
 	private void UpdateJiangHuRedMark()
@@ -913,12 +907,12 @@ public class WorldMapUIController : UIControllerBase
 		JianghuPracticeUtil.UpdateRedMask();
 		FlopGameUtils.UpdateRedPoint();
 		FaBaoUtility.UpdateRedPoint();
-		m_jianghuButton.GetComponent<RedPointComponent>()._0024Fpb();
+		m_jianghuButton.GetComponent<RedPointComponent>()._0024nPb();
 	}
 
 	public void UpdateWebInfoBtn()
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_WorldMapFold, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_WorldMapFold, p2: false))
 		{
 			m_webInfoButton.SetActiveSafely(WebInfoUIUtil.HaveWebInfo());
 			m_webInfoButton.transform.Find("RedMark").SetActiveSafely(WebInfoUIUtil.HaveRedPoint());
@@ -934,45 +928,45 @@ public class WorldMapUIController : UIControllerBase
 	{
 		int num = 0;
 		int num2 = 0;
-		PlayerBasicRedPointInfo playerBasicRedPointInfo = GameStaticVar.gamePlayer._0024UjD();
-		if (playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Info))
+		PlayerBasicRedPointInfo playerBasicRedPointInfo = GameStaticVar.gamePlayer._0024WkD();
+		if (playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Info))
 		{
 			num2 = (WebInfoUIUtil.HaveRedPoint() ? 1 : 0);
 			num += num2;
 		}
-		if (playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Report))
+		if (playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Report))
 		{
-			BattleReportWallUtil.IsShowBattleReportRedPoint((bool flag) =>
+			BattleReportWallUtil.IsShowBattleReportRedPoint((bool p1) =>
 			{
-				if (flag)
+				if (p1)
 				{
 					num2++;
-					m_arrowDownRedMark.SetActiveSafely(_1: true);
+					m_arrowDownRedMark.SetActiveSafely(p2: true);
 				}
 			});
 		}
 		int num3 = 0;
-		if (playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Mission))
+		if (playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Mission))
 		{
 			num2 = GetMainRedNum(RedPointSystem.E_UIList.E_MAIN_MISSION);
 			num3 += num2;
 		}
-		if (playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Mail))
+		if (playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Mail))
 		{
 			num2 = GetMainRedNum(RedPointSystem.E_UIList.E_MAIN_MAIL);
 			num3 += num2;
 		}
-		if (playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Friend))
+		if (playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Friend))
 		{
 			num2 = GetMainRedNum(RedPointSystem.E_UIList.E_MAIN_FRIEND);
 			num3 += num2;
 		}
-		if (playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Talk))
+		if (playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Talk))
 		{
 			num2 = GetMainRedNum(RedPointSystem.E_UIList.E_MAIN_CHAT);
 			num3 += num2;
 		}
-		if (playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_ActivityReward) || playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Activity))
+		if (playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_ActivityReward) || playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Activity))
 		{
 			num2 = GetMainRedNum(RedPointSystem.E_UIList.E_MAIN_OPERATEACTIVITY);
 			num3 += num2;
@@ -981,10 +975,10 @@ public class WorldMapUIController : UIControllerBase
 		m_arrowDownRedMark.SetActiveSafely(num > 0);
 	}
 
-	private int GetMainRedNum(RedPointSystem.E_UIList _1)
+	private int GetMainRedNum(RedPointSystem.E_UIList p1)
 	{
-		string text = Singleton<RedPointSystem>.Instance._0024Rpb(_1);
-		return Singleton<RedPointSystem>.Instance._0024Ppb(text);
+		string p2 = Singleton<RedPointSystem>.Instance._0024zPb(p1);
+		return Singleton<RedPointSystem>.Instance._0024xPb(p2);
 	}
 
 	public void OnWorldUIOpenTip()
@@ -1010,29 +1004,29 @@ public class WorldMapUIController : UIControllerBase
 			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset);
 			gameObject.transform.SetParent(m_scenarioDummy.transform, worldPositionStays: false);
 			m_eventTipCtrl = GameObjectUtility.AddControllerToGameObject<NewEventTipUIController>(gameObject);
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void ShowNewEvent(int _1, Action _1 = null)
+	public void ShowNewEvent(int p1, Action p2 = null)
 	{
-		m_eventTipCtrl.ShowEvent(_1, _1);
+		m_eventTipCtrl.ShowEvent(p1, p2);
 	}
 
-	public void ShowUnlockCampOpe(int _1, Action _1 = null)
+	public void ShowUnlockCampOpe(int p1, Action p2 = null)
 	{
-		m_eventTipCtrl.ShowUnlockCampOpeSubTask(_1, _1);
+		m_eventTipCtrl.ShowUnlockCampOpeSubTask(p1, p2);
 	}
 
-	public void ShowSurveyButton(int _1)
+	public void ShowSurveyButton(int p1)
 	{
-		m_surveyButton.gameObject.SetActiveSafely(_1 > 0);
+		m_surveyButton.gameObject.SetActiveSafely(p1 > 0);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		bool flag = _1 > 0 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && !projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_Survey, _1);
-		m_surveyButtonRedMark.SetActiveSafely(flag);
-		if (_1 <= 0 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024Vzd(GameFunctionType.GameFunctionType_Survey))
+		bool p2 = p1 > 0 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && !projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_Survey, p1);
+		m_surveyButtonRedMark.SetActiveSafely(p2);
+		if (p1 <= 0 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024XaD(GameFunctionType.GameFunctionType_Survey))
 		{
-			projectUPlayerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_Survey);
+			projectUPlayerContext.GamePlayer._0024yaD(GameFunctionType.GameFunctionType_Survey);
 		}
 	}
 
@@ -1048,7 +1042,7 @@ public class WorldMapUIController : UIControllerBase
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		foreach (KeyValuePair<int, ConfigDataMonthCardInfo> item in allConfigDataMonthCardInfo)
 		{
-			MonthCard monthCard = projectUPlayerContext.GamePlayer._0024aZD(item.Key);
+			MonthCard monthCard = projectUPlayerContext.GamePlayer._0024cAe(item.Key);
 			if (monthCard != null)
 			{
 				flag = true;
@@ -1060,7 +1054,7 @@ public class WorldMapUIController : UIControllerBase
 		}
 		if (flag)
 		{
-			m_priviledgeButton.SetActiveSafely(_1: true);
+			m_priviledgeButton.SetActiveSafely(p2: true);
 			UIGraphicGrayComponent component = m_priviledgeButton.GetComponent<UIGraphicGrayComponent>();
 			if (component != null)
 			{
@@ -1069,29 +1063,29 @@ public class WorldMapUIController : UIControllerBase
 		}
 		else
 		{
-			m_priviledgeButton.SetActiveSafely(_1: false);
+			m_priviledgeButton.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void UpdateChangeBtn(bool _1)
+	public void UpdateChangeBtn(bool p1)
 	{
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_WorldMapChange, _1: false))
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_WorldMapChange, p2: false))
 		{
-			m_changeButton.SetActiveSafely(_1: true);
-			m_changeCtrl.SetToUIStateExtra(_1 ? "Ming" : "Di", true);
+			m_changeButton.SetActiveSafely(p2: true);
+			m_changeCtrl.SetToUIStateExtra(p1 ? "Ming" : "Di", p2: true);
 			ConfigDataWorldMapInfo curMapInfo = WorldMapUtil.GetCurMapInfo();
 			m_changeCtrl.SetActiveSafely(curMapInfo.Type != WorldMapType.WorldMapType_NewNormal);
 			m_changeButton.SetActiveSafely(curMapInfo.Type != WorldMapType.WorldMapType_NewNormal);
 		}
 		else
 		{
-			m_changeButton.SetActiveSafely(_1: false);
+			m_changeButton.SetActiveSafely(p2: false);
 		}
 	}
 
 	public void UpdateArenaBtnState()
 	{
-		bool flag = PeakArenaUtils.IsFuncOpen(_1: false);
+		bool flag = PeakArenaUtils.IsFuncOpen(p1: false);
 		m_arenaTxt.SetActiveSafely(!flag);
 		m_topArenaTxt.SetActiveSafely(flag);
 		PeakArenaUtils.RefreshCountDownTagState(m_countDownTag);
@@ -1099,96 +1093,96 @@ public class WorldMapUIController : UIControllerBase
 
 	public void UpdateBagBtnState()
 	{
-		if (SpecificMaterialUtility.HaveTimeLimitItemInBag(out var ) && !string.IsNullOrEmpty() &&  != SpecificMaterialUtility.TimeLimitStateGreen)
+		if (SpecificMaterialUtility.HaveTimeLimitItemInBag(out var p) && !string.IsNullOrEmpty(p) && p != SpecificMaterialUtility.TimeLimitStateGreen)
 		{
-			m_bagBtnState.SetActiveSafely(_1: true);
-			m_bagBtnState.SetToUIStateExtra();
+			m_bagBtnState.SetActiveSafely(p2: true);
+			m_bagBtnState.SetToUIStateExtra(p);
 		}
 		else
 		{
-			m_bagBtnState.SetActiveSafely(_1: false);
+			m_bagBtnState.SetActiveSafely(p2: false);
 		}
 	}
 
 	public void UpdateActivtyCampBtnState()
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_QianNv, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_QianNv, p2: false))
 		{
-			m_xianjianButton.SetActiveSafely(_1: false);
+			m_xianjianButton.SetActiveSafely(p2: false);
 			return;
 		}
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_QianNv);
 		if (activityInfo == null)
 		{
-			m_xianjianButton.SetActiveSafely(_1: false);
+			m_xianjianButton.SetActiveSafely(p2: false);
 			return;
 		}
-		if (OperateActivityUIUtil.IsPastActivity(activityInfo._0024pIe()))
+		if (OperateActivityUIUtil.IsPastActivity(activityInfo._0024eke()))
 		{
-			m_xianjianButton.SetActiveSafely(_1: false);
+			m_xianjianButton.SetActiveSafely(p2: false);
 			return;
 		}
 		if (!OperateActivityUIUtil.IsActivityOpen(activityInfo))
 		{
-			m_xianjianButton.SetActiveSafely(_1: false);
+			m_xianjianButton.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_xianjianButton.SetActiveSafely(_1: true);
+			m_xianjianButton.SetActiveSafely(p2: true);
 		}
 		m_xianJianredMark.SetActiveSafely(ActivityCampMapTask.IsActivityQiannvShowRedPoint());
 	}
 
 	public void UpdateXuanYuanJianBtnState()
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, p2: false))
 		{
-			m_xuanyuanjianButton.SetActiveSafely(_1: false);
+			m_xuanyuanjianButton.SetActiveSafely(p2: false);
 			return;
 		}
-		int num = 22140;
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(num);
-		if (activityInfo == null || !activityInfo._0024vIe(m_playerContext.GetCurrServerTime()))
+		int p = 22140;
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p);
+		if (activityInfo == null || !activityInfo._0024kke(m_playerContext.GetCurrServerTime()))
 		{
-			m_xuanyuanjianButton.SetActiveSafely(_1: false);
+			m_xuanyuanjianButton.SetActiveSafely(p2: false);
 			return;
 		}
 		GameObject gameObject = m_xuanyuanjianButton.gameObject.FindChild("RedMark");
 		if (gameObject != null)
 		{
-			gameObject.SetActiveSafely(UnRealSeaManualUITask_V2.HasCanStartLevel(num));
+			gameObject.SetActiveSafely(UnRealSeaManualUITask_V2.HasCanStartLevel(p));
 		}
-		m_xuanyuanjianButton.SetActiveSafely(_1: true);
+		m_xuanyuanjianButton.SetActiveSafely(p2: true);
 	}
 
 	public void UpdateBattlePassBtnState()
 	{
 		if (BattlePassUtil.IsBattlePassOpen())
 		{
-			m_battlePassButton.SetActiveSafely(_1: true);
+			m_battlePassButton.SetActiveSafely(p2: true);
 			BattlePassUITask.UpdateRedPoint();
 		}
 		else
 		{
-			m_battlePassButton.SetActiveSafely(_1: false);
+			m_battlePassButton.SetActiveSafely(p2: false);
 		}
 	}
 
 	public void UpdateXuanYuanSwordBtnState()
 	{
 		ILBOperationalActivityBase activityInfo = XuanYuanSwordMainUtil.GetActivityInfo();
-		if (activityInfo != null && OperateActivityUIUtil.IsPastActivity(activityInfo._0024pIe()))
+		if (activityInfo != null && OperateActivityUIUtil.IsPastActivity(activityInfo._0024eke()))
 		{
-			m_xuanYuanSwordButton.SetActiveSafely(_1: false);
+			m_xuanYuanSwordButton.SetActiveSafely(p2: false);
 		}
 		else if (XuanYuanSwordMainUtil.IsXuanYuanSwordOpen())
 		{
 			XuanYuanSwordMainUtil.RefreshRedPoint();
-			m_xuanYuanSwordButton.SetActiveSafely(_1: true);
+			m_xuanYuanSwordButton.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_xuanYuanSwordButton.SetActiveSafely(_1: false);
+			m_xuanYuanSwordButton.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -1197,18 +1191,18 @@ public class WorldMapUIController : UIControllerBase
 		if (!(m_yuanShanActivityButton == null))
 		{
 			ILBOperationalActivityBase activityInfo = YunShanBigMapUIUtil.GetActivityInfo();
-			if (activityInfo != null && OperateActivityUIUtil.IsPastActivity(activityInfo._0024pIe()))
+			if (activityInfo != null && OperateActivityUIUtil.IsPastActivity(activityInfo._0024eke()))
 			{
-				m_yuanShanActivityButton.SetActiveSafely(_1: false);
+				m_yuanShanActivityButton.SetActiveSafely(p2: false);
 			}
 			else if (YunShanBigMapUIUtil.IsYunShanOpen())
 			{
 				YunShanBigMapUIUtil.RefreshRedPoint();
-				m_yuanShanActivityButton.SetActiveSafely(_1: true);
+				m_yuanShanActivityButton.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_yuanShanActivityButton.SetActiveSafely(_1: false);
+				m_yuanShanActivityButton.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -1220,33 +1214,33 @@ public class WorldMapUIController : UIControllerBase
 			if (SouShenUIUtility.IsSouShenActivityOpen())
 			{
 				SouShenUIUtility.UpdateRedPoint();
-				m_souShenActivityButton.SetActiveSafely(_1: true);
+				m_souShenActivityButton.SetActiveSafely(p2: true);
 				m_souShenActivityButtonNewChapterTag.SetActiveSafely(SouShenUIUtility.ShowNewChapterTag());
 			}
 			else
 			{
-				m_souShenActivityButton.SetActiveSafely(_1: false);
+				m_souShenActivityButton.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
 	public void UpdateActivityIntegrationEntryBtnState()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault();
-		if (iLBOperationalActivityBase == null || !GameStaticVar.gamePlayer._0024KAe(iLBOperationalActivityBase._0024pIe(), out var _, ActivtyOpenLimitFlag.InOperation) || iLBOperationalActivityBase._0024QIe().ShowPlayerLevel > GameStaticVar.gamePlayer._0024uiD())
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VZD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault();
+		if (iLBOperationalActivityBase == null || !GameStaticVar.gamePlayer._0024MBe(iLBOperationalActivityBase._0024eke(), out var _, ActivtyOpenLimitFlag.InOperation) || iLBOperationalActivityBase._0024Fke().ShowPlayerLevel > GameStaticVar.gamePlayer._0024wjD())
 		{
-			m_activityIntegrationEntryDummy.SetActiveSafely(_1: false);
+			m_activityIntegrationEntryDummy.SetActiveSafely(p2: false);
 			return;
 		}
-		int p = iLBOperationalActivityBase._0024QIe().OperationalActivityParms.get_Item(0).P2;
-		if (m_activityIntegrationEntryDummy.transform.childCount > 0 && m_lastActivityIntegrationEntryId != p)
+		int p2 = iLBOperationalActivityBase._0024Fke().OperationalActivityParms.get_Item(0).P2;
+		if (m_activityIntegrationEntryDummy.transform.childCount > 0 && m_lastActivityIntegrationEntryId != p2)
 		{
 			UnityEngine.Object.DestroyImmediate(m_activityIntegrationEntryDummy.transform.GetChild(0).gameObject);
 		}
 		if (m_activityIntegrationEntryDummy.transform.childCount == 0)
 		{
-			GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(ConfigDataLoader.Instance.GetConfigDataIntegrationActivityJump(p).EntrySmallImage), m_activityIntegrationEntryDummy.transform);
-			gameObject.name = p.ToString();
+			GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(ConfigDataLoader.Instance.GetConfigDataIntegrationActivityJump(p2).EntrySmallImage), m_activityIntegrationEntryDummy.transform);
+			gameObject.name = p2.ToString();
 			gameObject.transform.SetSiblingIndex(0);
 			m_activityIntegrationEntryBtn = gameObject.GetComponent<ButtonEx>();
 			m_activityIntegrationEntryBtn.onClick.RemoveAllListeners();
@@ -1257,44 +1251,44 @@ public class WorldMapUIController : UIControllerBase
 					ActionOnActivityEntryBtnClick();
 				}
 			});
-			m_lastActivityIntegrationEntryId = p;
+			m_lastActivityIntegrationEntryId = p2;
 		}
-		m_activityIntegrationEntryDummy.SetActiveSafely(_1: true);
+		m_activityIntegrationEntryDummy.SetActiveSafely(p2: true);
 		ActivityIntegrationEntryUtility.UpdateRedPoint();
 	}
 
 	public void UpdateYunNiActivityBtnState()
 	{
 		int activityId = MoziRoadUtils.GetActivityId(MoziType.MoziType_YunNi);
-		if (activityId != 0 && MoziRoadUtils.IsActivityOpen(activityId, _1: false))
+		if (activityId != 0 && MoziRoadUtils.IsActivityOpen(activityId, p2: false))
 		{
-			m_yunNiButton.SetActiveSafely(_1: true);
+			m_yunNiButton.SetActiveSafely(p2: true);
 			m_yunNiRedPoint.SetActiveSafely(MoziRoadUtils.IsMoziRoadShowRedPoint(activityId));
 		}
 		else
 		{
-			m_yunNiButton.SetActiveSafely(_1: false);
+			m_yunNiButton.SetActiveSafely(p2: false);
 		}
 	}
 
 	public void UpdateJiuRuCompanionActivityBtnState()
 	{
-		m_jiuRuCompanionButton.SetActiveSafely(_1: false);
+		m_jiuRuCompanionButton.SetActiveSafely(p2: false);
 	}
 
 	public void UpdateBuddhaBtnState()
 	{
-		m_buddhaButton.SetActiveSafely(_1: false);
+		m_buddhaButton.SetActiveSafely(p2: false);
 	}
 
 	public void UpdateFreshLevelBtnState()
 	{
 		if (!FreshLevelActivityUITask.IsFreshLevelActivityOpen4Worldmap())
 		{
-			m_freshLevelButton.SetActiveSafely(_1: false);
+			m_freshLevelButton.SetActiveSafely(p2: false);
 			return;
 		}
-		m_freshLevelButton.SetActiveSafely(_1: true);
+		m_freshLevelButton.SetActiveSafely(p2: true);
 		m_freshLevelRed.SetActiveSafely(FreshLevelActivityUITask.HaveRedMark());
 	}
 
@@ -1302,12 +1296,12 @@ public class WorldMapUIController : UIControllerBase
 	{
 		if (QuShuiLiuShangUIHelper.CheckOpen())
 		{
-			m_QuShuiLiuShangButton.SetActiveSafely(_1: true);
+			m_QuShuiLiuShangButton.SetActiveSafely(p2: true);
 			m_QuShuiLiuShangRedMark.SetActiveSafely(QuShuiLiuShangUIHelper.HasRedPoint());
 		}
 		else
 		{
-			m_QuShuiLiuShangButton.SetActiveSafely(_1: false);
+			m_QuShuiLiuShangButton.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -1319,79 +1313,79 @@ public class WorldMapUIController : UIControllerBase
 
 	public void UpdateSpeedUpBtnState()
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_NoviceSpeed, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_NoviceSpeed, p2: false))
 		{
-			m_speedGrowButton.SetActiveSafely(_1: false);
+			m_speedGrowButton.SetActiveSafely(p2: false);
 			return;
 		}
-		bool flag = m_playerContext.GamePlayer._0024IjD() != null;
-		m_speedGrowButton.SetActiveSafely(flag);
+		bool p = m_playerContext.GamePlayer._0024KkD() != null;
+		m_speedGrowButton.SetActiveSafely(p);
 	}
 
 	public void UpdateGoldWeaponBtnState()
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, p2: false))
 		{
-			m_goldweaponButton.SetActiveSafely(_1: false);
+			m_goldweaponButton.SetActiveSafely(p2: false);
 			return;
 		}
-		int num = 210710;
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(num);
-		if (activityInfo == null || !activityInfo._0024vIe(m_playerContext.GetCurrServerTime()))
+		int p = 210710;
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p);
+		if (activityInfo == null || !activityInfo._0024kke(m_playerContext.GetCurrServerTime()))
 		{
-			m_goldweaponButton.SetActiveSafely(_1: false);
+			m_goldweaponButton.SetActiveSafely(p2: false);
 			return;
 		}
 		GameObject gameObject = m_goldweaponButton.gameObject.FindChild("RedMark");
 		if (gameObject != null)
 		{
-			gameObject.SetActiveSafely(UnRealSeaManualUITask_V2.HasCanStartLevel(num));
+			gameObject.SetActiveSafely(UnRealSeaManualUITask_V2.HasCanStartLevel(p));
 		}
-		m_goldweaponButton.SetActiveSafely(_1: true);
+		m_goldweaponButton.SetActiveSafely(p2: true);
 	}
 
 	public void Update3cPreHeatBtnState()
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, p2: false))
 		{
-			m_3cPreHeatBtn.SetActiveSafely(_1: false);
+			m_3cPreHeatBtn.SetActiveSafely(p2: false);
 			return;
 		}
-		int num = 222012;
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(num);
-		if (activityInfo == null || !activityInfo._0024vIe(m_playerContext.GetCurrServerTime()))
+		int p = 222012;
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p);
+		if (activityInfo == null || !activityInfo._0024kke(m_playerContext.GetCurrServerTime()))
 		{
-			m_3cPreHeatBtn.SetActiveSafely(_1: false);
+			m_3cPreHeatBtn.SetActiveSafely(p2: false);
 			return;
 		}
 		GameObject gameObject = m_3cPreHeatBtn.gameObject.FindChild("RedMark");
 		if (gameObject != null)
 		{
-			gameObject.SetActiveSafely(UnRealSeaManualUITask_3CPreHeat.HasCanStartLevel(num));
+			gameObject.SetActiveSafely(UnRealSeaManualUITask_3CPreHeat.HasCanStartLevel(p));
 		}
-		m_3cPreHeatBtn.SetActiveSafely(_1: true);
+		m_3cPreHeatBtn.SetActiveSafely(p2: true);
 	}
 
 	public void UpdateDouJiangBtnState()
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, p2: false))
 		{
-			m_douJiangBtn.SetActiveSafely(_1: false);
+			m_douJiangBtn.SetActiveSafely(p2: false);
 			return;
 		}
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DouJiangYuReActivityId);
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(num);
-		if (activityInfo == null || !activityInfo._0024vIe(m_playerContext.GetCurrServerTime()))
+		int p = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_DouJiangYuReActivityId);
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p);
+		if (activityInfo == null || !activityInfo._0024kke(m_playerContext.GetCurrServerTime()))
 		{
-			m_douJiangBtn.SetActiveSafely(_1: false);
+			m_douJiangBtn.SetActiveSafely(p2: false);
 			return;
 		}
 		GameObject gameObject = m_douJiangBtn.gameObject.FindChild("RedMark");
 		if (gameObject != null)
 		{
-			gameObject.SetActiveSafely(UnRealSeaManualUITask_V2.HasCanStartLevel(num));
+			gameObject.SetActiveSafely(UnRealSeaManualUITask_V2.HasCanStartLevel(p));
 		}
-		m_douJiangBtn.SetActiveSafely(_1: true);
+		m_douJiangBtn.SetActiveSafely(p2: true);
 	}
 
 	public void UpdateShenYunBtnState()
@@ -1401,66 +1395,66 @@ public class WorldMapUIController : UIControllerBase
 
 	public void UpdateXunTianJiBtnState()
 	{
-		UpdateUnrealSeaButtonState(m_xunTianJiBtn.gameObject, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_XunTianJiActivityId));
+		UpdateUnrealSeaButtonState(m_xunTianJiBtn.gameObject, ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_XunTianJiActivityId));
 	}
 
 	public void UpdateQuHaiBtnState()
 	{
-		UpdateUnrealSeaButtonState(m_quHaiJiBtn.gameObject, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_QuHaiActivityId));
+		UpdateUnrealSeaButtonState(m_quHaiJiBtn.gameObject, ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_QuHaiActivityId));
 	}
 
 	public void UpdateDianCangUnrealSeaBtnState()
 	{
-		m_dianCangUnrealSeaBtn.SetActiveSafely(_1: false);
+		m_dianCangUnrealSeaBtn.SetActiveSafely(p2: false);
 	}
 
-	private void UpdateUnrealSeaButtonState(GameObject _1, int _1)
+	private void UpdateUnrealSeaButtonState(GameObject p1, int p2)
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, p2: false))
 		{
-			_1.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 			return;
 		}
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(_1);
-		if (activityInfo == null || !activityInfo._0024vIe(m_playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p2);
+		if (activityInfo == null || !activityInfo._0024kke(m_playerContext.GetCurrServerTime()))
 		{
-			_1.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 			return;
 		}
-		GameObject gameObject = _1.gameObject.FindChild("RedMark");
+		GameObject gameObject = p1.gameObject.FindChild("RedMark");
 		if (gameObject != null)
 		{
-			gameObject.SetActiveSafely(UnRealSeaManualUITask.HasCanStartLevel(_1));
+			gameObject.SetActiveSafely(UnRealSeaManualUITask.HasCanStartLevel(p2));
 		}
-		_1.SetActiveSafely(_1: true);
+		p1.SetActiveSafely(p2: true);
 	}
 
 	public void UpdateShenQueBtnState()
 	{
 		NewPlayerGiftUITask.UpdateRedPoint();
-		bool flag = NewPlayerGiftUITask.NeedShowForCurrentUser();
-		m_shenQueBtn.SetActiveSafely(flag);
+		bool p = NewPlayerGiftUITask.NeedShowForCurrentUser();
+		m_shenQueBtn.SetActiveSafely(p);
 	}
 
 	public void UpdateXiYouBtnState()
 	{
-		m_xiyouBtn.SetActiveSafely(_1: false);
+		m_xiyouBtn.SetActiveSafely(p2: false);
 	}
 
 	public void UpdateSouShenPvPBtnState()
 	{
-		m_souShenPvPBtn.SetActiveSafely(_1: false);
+		m_souShenPvPBtn.SetActiveSafely(p2: false);
 	}
 
 	public void UpdateSBSectBtnState()
 	{
-		if (SBSectHomeUIUtil.CheckFunctionIsOff(GameFunctionType.GameFunctionType_SelfBuildSect, _1: false))
+		if (SBSectHomeUIUtil.CheckFunctionIsOff(GameFunctionType.GameFunctionType_SelfBuildSect, p2: false))
 		{
-			m_sbSectBtn.SetActiveSafely(_1: false);
+			m_sbSectBtn.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_sbSectBtn.SetActiveSafely(_1: true);
+			m_sbSectBtn.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -1479,13 +1473,13 @@ public class WorldMapUIController : UIControllerBase
 
 	public void UpdateArrowState()
 	{
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_WorldMapFold, _1: false))
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_WorldMapFold, p2: false))
 		{
-			m_leftButtonGroup.SetToUIStateExtra(m_isArrDown ? "Second" : "First", true);
+			m_leftButtonGroup.SetToUIStateExtra(m_isArrDown ? "Second" : "First", p2: true);
 		}
 		else
 		{
-			m_leftButtonGroup.SetToUIStateExtra("Normal", true);
+			m_leftButtonGroup.SetToUIStateExtra("Normal", p2: true);
 			Singleton<FunctionOpenManager>.Instance.RefreshGroup(m_leftButtonGroup.gameObject);
 		}
 		UpdateWebInfoBtn();
@@ -1493,7 +1487,7 @@ public class WorldMapUIController : UIControllerBase
 
 	public void UpdateFaBaoLimitOpenBtn()
 	{
-		bool flag = GameStaticVar.gamePlayer._0024fSD().Any();
+		bool flag = GameStaticVar.gamePlayer._0024hTD().Any();
 		m_faBaoLimitOpenButton.SetActiveSafely(flag);
 		if (flag)
 		{
@@ -1504,26 +1498,26 @@ public class WorldMapUIController : UIControllerBase
 	public void UpdateBotGameAssistButton()
 	{
 		BotGameAssistUIUtil.UpdateRedPoint(m_botGameAssistLogBtn.gameObject.activeSelf);
-		bool flag = BotGameAssistUIUtil.IsFuncOpen();
-		m_botGameAssistButton.SetActiveSafely(flag);
+		bool p = BotGameAssistUIUtil.IsFuncOpen();
+		m_botGameAssistButton.SetActiveSafely(p);
 	}
 
-	public void UpdateBotGameAssistLogRedPoint(bool _1 = false)
+	public void UpdateBotGameAssistLogRedPoint(bool p1 = false)
 	{
-		if (!BotGameAssistUIUtil.IsFuncOpen() | _1)
+		if (!BotGameAssistUIUtil.IsFuncOpen() | p1)
 		{
-			m_botGameAssistLogBtn.SetActiveSafely(_1: false);
+			m_botGameAssistLogBtn.SetActiveSafely(p2: false);
 		}
 		else if (LocalUserConfig.Instance.Data.BotGameAssistLogRecord.isNotShowTip)
 		{
-			m_botGameAssistLogBtn.SetActiveSafely(_1: false);
+			m_botGameAssistLogBtn.SetActiveSafely(p2: false);
 		}
 		else if (m_isBotGameAssistLogUser != int.MinValue)
 		{
 			m_botGameAssistLogBtn.SetActiveSafely(m_isBotGameAssistLogUser >= 0 && BotGameAssistHasNewLog());
 			if (m_botGameAssistLogBtn.gameObject.activeSelf)
 			{
-				m_botGameAssistBtnRed.SetActiveSafely(_1: false);
+				m_botGameAssistBtnRed.SetActiveSafely(p2: false);
 			}
 		}
 		else
@@ -1534,28 +1528,28 @@ public class WorldMapUIController : UIControllerBase
 		}
 	}
 
-	private void BotGameAssistGetUserEnd(Task _1)
+	private void BotGameAssistGetUserEnd(Task p1)
 	{
-		if (!(_1 is BotGameAssistGetUserListNetTask { Result: 0 } botGameAssistGetUserListNetTask))
+		if (!(p1 is BotGameAssistGetUserListNetTask { Result: 0 } botGameAssistGetUserListNetTask))
 		{
 			return;
 		}
-		string selfUserId = GameStaticVar.gamePlayer._0024ojD();
-		m_isBotGameAssistLogUser = botGameAssistGetUserListNetTask.UserList.FindIndex((BotGameAssistUserInfo botGameAssistUserInfo) => botGameAssistUserInfo._0024yfb() == selfUserId);
-		m_botGameAssistLogBtn.SetActiveSafely(_1: false);
+		string selfUserId = GameStaticVar.gamePlayer._0024qkD();
+		m_isBotGameAssistLogUser = botGameAssistGetUserListNetTask.UserList.FindIndex((BotGameAssistUserInfo botGameAssistUserInfo) => botGameAssistUserInfo._0024egb() == selfUserId);
+		m_botGameAssistLogBtn.SetActiveSafely(p2: false);
 		if (m_isBotGameAssistLogUser >= 0)
 		{
 			m_botGameAssistLogBtn.SetActiveSafely(BotGameAssistHasNewLog());
 			if (m_botGameAssistLogBtn.gameObject.activeSelf)
 			{
-				m_botGameAssistBtnRed.SetActiveSafely(_1: false);
+				m_botGameAssistBtnRed.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
 	private bool BotGameAssistHasNewLog()
 	{
-		List<BotGameAidLogInfo> list = GameStaticVar.gamePlayer._0024aKD();
+		List<BotGameAidLogInfo> list = GameStaticVar.gamePlayer._0024cLD();
 		LocalUserConfigData data = LocalUserConfig.Instance.Data;
 		if (!list.IsNullOrEmpty() && data.BotGameAssistLogRecord.lastId <= list.get_Item(0).Id)
 		{
@@ -1567,70 +1561,70 @@ public class WorldMapUIController : UIControllerBase
 	private void UpdateOldWorldRedPoint()
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		if (gamePlayer._0024KCe(GameFunctionType.GameFunctionType_WorldMapFortuitous, out var ))
+		if (gamePlayer._0024tDe(GameFunctionType.GameFunctionType_WorldMapFortuitous, out var p))
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_OLDWORLDCLASSIC, 1);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_OLDWORLDCLASSIC, 1);
 			return;
 		}
-		if (gamePlayer._0024KCe(GameFunctionType.GameFunctionType_Mountain, out ))
+		if (gamePlayer._0024tDe(GameFunctionType.GameFunctionType_Mountain, out p))
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_OLDWORLDCLASSIC, 1);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_OLDWORLDCLASSIC, 1);
 			return;
 		}
-		if (gamePlayer._0024KCe(GameFunctionType.GameFunctionType_CliqueChallenge, out ))
+		if (gamePlayer._0024tDe(GameFunctionType.GameFunctionType_CliqueChallenge, out p))
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_OLDWORLDCLASSIC, 1);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_OLDWORLDCLASSIC, 1);
 			return;
 		}
-		gamePlayer._0024kCe(out var _, out var _3, out var _);
-		if (_3 > 0)
+		gamePlayer._0024SDe(out var _, out var p3, out var _);
+		if (p3 > 0)
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_OLDWORLDCLASSIC, 1);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_OLDWORLDCLASSIC, 1);
 			return;
 		}
-		int num = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_OldWORLDCLASSIC);
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_OLDWORLDCLASSIC, num);
+		int p5 = Singleton<RedPointSystem>.Instance._0024XPb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_OldWORLDCLASSIC);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_OLDWORLDCLASSIC, p5);
 	}
 
 	public void UpdateDoubleRechargeBtnState()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024tYD().LastOrDefault((ILBOperationalActivityBase iLBOperationalActivityBase2) => iLBOperationalActivityBase2._0024QIe().ActivityClientType == OperationalActivityType.OperationalActivityType_DoubleRecharge);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024vZD().LastOrDefault((ILBOperationalActivityBase iLBOperationalActivityBase2) => iLBOperationalActivityBase2._0024Fke().ActivityClientType == OperationalActivityType.OperationalActivityType_DoubleRecharge);
 		if (iLBOperationalActivityBase == null || !OperateActivityUIUtil.IsValidActivity(iLBOperationalActivityBase))
 		{
-			m_activityDoubleRechargeBtn.SetActiveSafely(_1: false);
+			m_activityDoubleRechargeBtn.SetActiveSafely(p2: false);
 			return;
 		}
-		StoreGiftUtility.GetValidGiftWareItems(StoreId.StoreId_RechargeActivity, out var );
-		List<int> second = iLBOperationalActivityBase._0024QIe().OperationalActivityParms.Select((ActivityParam activityParam) => activityParam.P1).ToList();
-		if ( == null)
+		StoreGiftUtility.GetValidGiftWareItems(StoreId.StoreId_RechargeActivity, out var p);
+		List<int> second = iLBOperationalActivityBase._0024Fke().OperationalActivityParms.Select((ActivityParam activityParam) => activityParam.P1).ToList();
+		if (p == null)
 		{
-			m_activityDoubleRechargeBtn.SetActiveSafely(_1: false);
+			m_activityDoubleRechargeBtn.SetActiveSafely(p2: false);
 			return;
 		}
-		if (!.Select((GiftWareItemData giftWareItemData) => (giftWareItemData.ItemCfg != null) ? giftWareItemData.ItemCfg.ID : 0).ToList().Intersect(second)
+		if (!p.Select((GiftWareItemData giftWareItemData) => (giftWareItemData.ItemCfg != null) ? giftWareItemData.ItemCfg.ID : 0).ToList().Intersect(second)
 			.Any())
 		{
-			m_activityDoubleRechargeBtn.SetActiveSafely(_1: false);
+			m_activityDoubleRechargeBtn.SetActiveSafely(p2: false);
 			return;
 		}
-		m_activityDoubleRechargeBtn.SetActiveSafely(_1: true);
-		string text = UIUtility.TimeSpanToString(iLBOperationalActivityBase._0024sIe() - GameStaticVar.playerContext.GetCurrServerTime());
-		m_activityDoubleRechargeRemainTime.SetTextSafely(text);
-		m_activityDoubleRedPoint.SetActiveSafely(!GameStaticVar.gamePlayer._0024Vzd(GameFunctionType.GameFunctionType_DoubleRechargeEntry));
+		m_activityDoubleRechargeBtn.SetActiveSafely(p2: true);
+		string p2 = UIUtility.TimeSpanToString(iLBOperationalActivityBase._0024hke() - GameStaticVar.playerContext.GetCurrServerTime());
+		m_activityDoubleRechargeRemainTime.SetTextSafely(p2);
+		m_activityDoubleRedPoint.SetActiveSafely(!GameStaticVar.gamePlayer._0024XaD(GameFunctionType.GameFunctionType_DoubleRechargeEntry));
 	}
 
 	public void UpdateDelegateMissionBtnState()
 	{
 		ILBOperationalActivityBase shanHeYiDongActivity = QuShuiLiuShangUIHelper.GetShanHeYiDongActivity();
-		bool flag = shanHeYiDongActivity != null && QuShuiLiuShangUIHelper.CheckAndHintEntryActivityOpenCommonLogic(shanHeYiDongActivity, _1: false);
+		bool flag = shanHeYiDongActivity != null && QuShuiLiuShangUIHelper.CheckAndHintEntryActivityOpenCommonLogic(shanHeYiDongActivity, p2: false);
 		m_yidongTag.SetActiveSafely(flag);
 		if (flag)
 		{
-			int num = ((shanHeYiDongActivity._0024QIe().OperationalActivityParms.Count > 0) ? shanHeYiDongActivity._0024QIe().OperationalActivityParms.get_Item(0).P1 : 0);
-			ConfigDataStringTable configDataStringTable = ConfigDataHelper.ConfigDataLoader.GetConfigDataStringTable(num);
+			int p = ((shanHeYiDongActivity._0024Fke().OperationalActivityParms.Count > 0) ? shanHeYiDongActivity._0024Fke().OperationalActivityParms.get_Item(0).P1 : 0);
+			ConfigDataStringTable configDataStringTable = ConfigDataHelper.ConfigDataLoader.GetConfigDataStringTable(p);
 			if (configDataStringTable != null)
 			{
-				m_yidongText.SetTextSafely(ConfigDataUtils._0024MGb(configDataStringTable.ValueStrKey));
+				m_yidongText.SetTextSafely(ConfigDataUtils._0024Shb(configDataStringTable.ValueStrKey));
 			}
 		}
 	}
@@ -1638,7 +1632,7 @@ public class WorldMapUIController : UIControllerBase
 	public void UpdateHeroBtnState()
 	{
 		ConfigDataHelper.ConfigDataLoader.GetAllConfigDataCharacterStarGrowInfo();
-		foreach (BagItem item in GameStaticVar.gamePlayer._0024khD<BagItem>(ItemType.ItemType_CharacterFragment))
+		foreach (BagItem item in GameStaticVar.gamePlayer._0024miD<BagItem>(ItemType.ItemType_CharacterFragment))
 		{
 			if (!ConfigDataCharacterStarGrowInfo.frag2CharIds.TryGetValue(item.m_itemId, out var value))
 			{
@@ -1646,14 +1640,14 @@ public class WorldMapUIController : UIControllerBase
 			}
 			foreach (int item2 in value)
 			{
-				if (GameStaticVar.gamePlayer._0024LMD(item2, out var _))
+				if (GameStaticVar.gamePlayer._0024NND(item2, out var _))
 				{
-					m_canSummonTag.SetActiveSafely(_1: true);
+					m_canSummonTag.SetActiveSafely(p2: true);
 					return;
 				}
 			}
 		}
-		m_canSummonTag.SetActiveSafely(_1: false);
+		m_canSummonTag.SetActiveSafely(p2: false);
 	}
 
 	public void UpdateFestivalState()
@@ -1663,29 +1657,29 @@ public class WorldMapUIController : UIControllerBase
 		Button[] array = new Button[10] { m_dailyTaskButton, m_mailButton, m_friendButton, m_chatButton, m_operateActivityButton, m_arrowDownButton, m_arrowUpButton, m_battleReportButton, m_rankingListButton, m_webInfoButton };
 		SetBtnState(m_goldweaponButton, flag, "Spring2024", "New");
 		SetBtnState(m_goWorldMapButton, flag, "Spring2025", "4th");
-		string text = (WorldMapTask.IsActive ? "NormalBrown" : "4th");
+		string p = (WorldMapTask.IsActive ? "NormalBrown" : "4th");
 		bool flag2 = flag && !WorldMapTask.IsActive;
 		Button[] array2 = array;
-		foreach (Button button in array2)
+		foreach (Button p2 in array2)
 		{
-			SetBtnState(button, flag2, "Spring2024", text);
+			SetBtnState(p2, flag2, "Spring2024", p);
 		}
-		SetBtnState(m_arrowDownButton, flag2, "SpringFest", text);
-		SetBtnState(m_arrowUpButton, flag2, "SpringFest", text);
+		SetBtnState(m_arrowDownButton, flag2, "SpringFest", p);
+		SetBtnState(m_arrowUpButton, flag2, "SpringFest", p);
 		if (m_upGroup.gameObject.activeInHierarchy && m_upGroup.GetUIStateDescByName("SpringFest") != null)
 		{
 			m_upGroup.SetToUIStateExtra(flag2 ? "SpringFest" : "Normal");
 		}
 	}
 
-	private void SetBtnState(Button _1, bool _1, string _1, string _1)
+	private void SetBtnState(Button p1, bool p2, string p3, string p4)
 	{
-		if (_1.gameObject.activeInHierarchy)
+		if (p1.gameObject.activeInHierarchy)
 		{
-			CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
+			CommonUIStateController component = p1.GetComponent<CommonUIStateController>();
 			if ((bool)component)
 			{
-				component.SetToUIStateExtra((_1 && component.GetUIStateDescByName(_1) != null) ? _1 : _1);
+				component.SetToUIStateExtra((p2 && component.GetUIStateDescByName(p3) != null) ? p3 : p4);
 			}
 		}
 	}
@@ -1694,18 +1688,18 @@ public class WorldMapUIController : UIControllerBase
 	{
 		if (!WorldMapTask.IsActive)
 		{
-			m_eraObj.SetActiveSafely(_1: false);
+			m_eraObj.SetActiveSafely(p2: false);
 			return;
 		}
-		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_WorldmapTime, _1: false);
+		bool p = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_WorldmapTime, p2: false);
 		ConfigDataWorldMapInfo curMapInfo = WorldMapUtil.GetCurMapInfo();
 		int groupId = curMapInfo.GroupId;
 		ConfigDataWorldGroupInfo configDataWorldGroupInfo = ConfigDataLoader.Instance.GetConfigDataWorldGroupInfo(groupId);
-		m_eraObj.SetActiveSafely(_1: true);
-		m_eraButton.SetActiveSafely(flag);
-		bool flag2 = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_WorldMapChange, _1: false);
-		m_changeCtrl.SetActiveSafely((curMapInfo.Type != WorldMapType.WorldMapType_NewNormal) & flag2);
-		m_changeButton.SetActiveSafely((curMapInfo.Type != WorldMapType.WorldMapType_NewNormal) & flag2);
+		m_eraObj.SetActiveSafely(p2: true);
+		m_eraButton.SetActiveSafely(p);
+		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_WorldMapChange, p2: false);
+		m_changeCtrl.SetActiveSafely((curMapInfo.Type != WorldMapType.WorldMapType_NewNormal) & flag);
+		m_changeButton.SetActiveSafely((curMapInfo.Type != WorldMapType.WorldMapType_NewNormal) & flag);
 		if (configDataWorldGroupInfo != null)
 		{
 			m_eraText.text = configDataWorldGroupInfo.Name;
@@ -1714,7 +1708,7 @@ public class WorldMapUIController : UIControllerBase
 
 	public void UpdateHomeBtn()
 	{
-		m_homeButton.SetActiveSafely(_1: false);
+		m_homeButton.SetActiveSafely(p2: false);
 	}
 
 	private void UpdateActiveEntryDummyRedPoitn()
@@ -1722,11 +1716,11 @@ public class WorldMapUIController : UIControllerBase
 		ActivityIntegrationEntryUtility.UpdateRedPoint();
 		if (m_activityDummyRedPoint == null)
 		{
-			m_activityDummyRedPoint = m_activityIntegrationEntryDummy.GetComponentsInChildren<Transform>(includeInactive: true).FirstOrDefault((Transform transform) => transform.name == "RedMark");
+			m_activityDummyRedPoint = m_activityIntegrationEntryDummy.GetComponentsInChildren<Transform>(includeInactive: true).FirstOrDefault((Transform p1) => p1.name == "RedMark");
 		}
-		if (!GameStaticVar.gamePlayer._0024UjD()._0024skb(RedPointType.RedPointType_Versionpage))
+		if (!GameStaticVar.gamePlayer._0024WkD()._0024yKb(RedPointType.RedPointType_Versionpage))
 		{
-			m_activityDummyRedPoint.SetActiveSafely(_1: false);
+			m_activityDummyRedPoint.SetActiveSafely(p2: false);
 		}
 		else
 		{
@@ -1736,7 +1730,7 @@ public class WorldMapUIController : UIControllerBase
 
 	private bool IsHomeBtnShow()
 	{
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Home, _1: false))
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Home, p2: false))
 		{
 			return CampMapTask.IsActive;
 		}

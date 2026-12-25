@@ -12,11 +12,11 @@ public sealed class TaiWuXiShuaiCaptureCommitNetTask : NetWorkTaskBase<TaiWuXiSh
 
 	public TaiWuXiShuaiCaptureCommitResult CommitResult { get; private set; }
 
-	public TaiWuXiShuaiCaptureCommitNetTask(int _1, long _1, int _1)
+	public TaiWuXiShuaiCaptureCommitNetTask(int p1, long p2, int p3)
 	{
-		m_entryId = _1;
-		m_sessionId = _1;
-		m_gridIndex = _1;
+		m_entryId = p1;
+		m_sessionId = p2;
+		m_gridIndex = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -36,12 +36,12 @@ public sealed class TaiWuXiShuaiCaptureCommitNetTask : NetWorkTaskBase<TaiWuXiSh
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnAck(int _1, TaiWuXiShuaiCaptureCommitResult _1)
+	private void OnAck(int p1, TaiWuXiShuaiCaptureCommitResult p2)
 	{
-		if (_1 == null || (_1.EntryId == m_entryId && _1.SessionId == m_sessionId && _1.GridIndex == m_gridIndex))
+		if (p2 == null || (p2.EntryId == m_entryId && p2.SessionId == m_sessionId && p2.GridIndex == m_gridIndex))
 		{
-			Result = _1;
-			CommitResult = _1;
+			Result = p1;
+			CommitResult = p2;
 			OnTransactionComplete();
 		}
 	}

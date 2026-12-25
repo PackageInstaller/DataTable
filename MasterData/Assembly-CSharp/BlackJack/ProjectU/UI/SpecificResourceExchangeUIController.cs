@@ -56,17 +56,16 @@ public class SpecificResourceExchangeUIController : UIControllerBase
 		});
 	}
 
-	public void ShowUI(List<UTuple<ItemInfo, ItemInfo>> _1, int _1, List<int> _1)
+	public void ShowUI(List<UTuple<ItemInfo, ItemInfo>> p1, int p2, List<int> p3)
 	{
-		m_charId = _1;
+		m_charId = p2;
 		m_exchangeItemPool.Deactive();
-		_1.Sort(ExchangeItemsSort);
-		foreach (UTuple<ItemInfo, ItemInfo> item in _1)
+		p1.Sort(ExchangeItemsSort);
+		foreach (UTuple<ItemInfo, ItemInfo> item in p1)
 		{
 			SpecificResourceExchangeItemUIController specificResourceExchangeItemUIController = m_exchangeItemPool.Allocate();
-			GameStaticVar.gamePlayer._0024oMD(_1, item.Item1.ItemId, _1: false, out var _2, out var _3, out var _);
-			bool flag = _3 == 0 && _1 != null && _1.Contains(item.Item1.ItemId);
-			specificResourceExchangeItemUIController.FillItem(item.Item1.ItemId, item.Item1.Count, item.Item2.ItemId, _2, _3, flag);
+			GameStaticVar.gamePlayer._0024qND(p2, item.Item1.ItemId, p3: false, out var p4, out var p5, out var _);
+			specificResourceExchangeItemUIController.FillItem(p6: p5 == 0 && p3 != null && p3.Contains(item.Item1.ItemId), p1: item.Item1.ItemId, p2: item.Item1.Count, p3: item.Item2.ItemId, p4: p4, p5: p5);
 			UTuple<ItemInfo, ItemInfo> exchangeInfoCopy = item;
 			specificResourceExchangeItemUIController.ActionOnExchange = () =>
 			{
@@ -80,29 +79,29 @@ public class SpecificResourceExchangeUIController : UIControllerBase
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private int ExchangeItemsSort(UTuple<ItemInfo, ItemInfo> _1, UTuple<ItemInfo, ItemInfo> _1)
+	private int ExchangeItemsSort(UTuple<ItemInfo, ItemInfo> p1, UTuple<ItemInfo, ItemInfo> p2)
 	{
-		GameStaticVar.gamePlayer._0024oMD(m_charId, _1.Item1.ItemId, _1: false, out var _2, out var _3, out var _4);
-		GameStaticVar.gamePlayer._0024oMD(m_charId, _1.Item1.ItemId, _1: false, out var _5, out var _6, out _4);
-		if (_3 == 0 && _6 == 0)
+		GameStaticVar.gamePlayer._0024qND(m_charId, p1.Item1.ItemId, p3: false, out var p3, out var p4, out var p5);
+		GameStaticVar.gamePlayer._0024qND(m_charId, p2.Item1.ItemId, p3: false, out var p6, out var p7, out p5);
+		if (p4 == 0 && p7 == 0)
 		{
-			return _1.Item2.ItemId.CompareTo(_1.Item2.ItemId);
+			return p1.Item2.ItemId.CompareTo(p2.Item2.ItemId);
 		}
-		if (_2 == _5)
+		if (p3 == p6)
 		{
-			return _6.CompareTo(_3);
+			return p7.CompareTo(p4);
 		}
-		return _5.CompareTo(_2);
+		return p6.CompareTo(p3);
 	}
 }

@@ -114,16 +114,16 @@ public sealed class ConfigDataMountainItemInfo : IMessage<ConfigDataMountainItem
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMountainItemInfo(ConfigDataMountainItemInfo _1)
+	public ConfigDataMountainItemInfo(ConfigDataMountainItemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Type_ = _1.Type_;
-		FuncParam1_ = _1.FuncParam1_;
-		FuncParam2_ = _1.FuncParam2_;
-		FuncParam3_ = _1.FuncParam3_.Clone();
-		Price_ = _1.Price_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Type_ = p1.Type_;
+		FuncParam1_ = p1.FuncParam1_;
+		FuncParam2_ = p1.FuncParam2_;
+		FuncParam3_ = p1.FuncParam3_.Clone();
+		Price_ = p1.Price_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class ConfigDataMountainItemInfo : IMessage<ConfigDataMountainItem
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMountainItemInfo);
+		return Equals(p1 as ConfigDataMountainItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMountainItemInfo _1)
+	public bool Equals(ConfigDataMountainItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (FuncParam1 != _1.FuncParam1)
+		if (FuncParam1 != p1.FuncParam1)
 		{
 			return false;
 		}
-		if (FuncParam2 != _1.FuncParam2)
+		if (FuncParam2 != p1.FuncParam2)
 		{
 			return false;
 		}
-		if (!FuncParam3_.Equals(_1.FuncParam3_))
+		if (!FuncParam3_.Equals(p1.FuncParam3_))
 		{
 			return false;
 		}
-		if (!Price_.Equals(_1.Price_))
+		if (!Price_.Equals(p1.Price_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class ConfigDataMountainItemInfo : IMessage<ConfigDataMountainItem
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Type != MountainItemType.MountainItemType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Type);
 		}
 		if (FuncParam1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FuncParam1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FuncParam1);
 		}
 		if (FuncParam2)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(FuncParam2);
+			p1.WriteRawTag(40);
+			p1.WriteBool(FuncParam2);
 		}
-		FuncParam3_.WriteTo(_1, _repeated_FuncParam3_codec);
-		Price_.WriteTo(_1, _repeated_Price_codec);
+		FuncParam3_.WriteTo(p1, _repeated_FuncParam3_codec);
+		Price_.WriteTo(p1, _repeated_Price_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,32 +272,32 @@ public sealed class ConfigDataMountainItemInfo : IMessage<ConfigDataMountainItem
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMountainItemInfo _1)
+	public void MergeFrom(ConfigDataMountainItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Type != MountainItemType.MountainItemType_None)
+		if (p1.Type != MountainItemType.MountainItemType_None)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
-		if (_1.FuncParam1 != 0)
+		if (p1.FuncParam1 != 0)
 		{
-			FuncParam1 = _1.FuncParam1;
+			FuncParam1 = p1.FuncParam1;
 		}
-		if (_1.FuncParam2)
+		if (p1.FuncParam2)
 		{
-			FuncParam2 = _1.FuncParam2;
+			FuncParam2 = p1.FuncParam2;
 		}
 		if (FuncParam3_ == CommonFields.DefaultIntPairs)
 		{
 			FuncParam3_ = CommonFields.TempIntPairs;
-			FuncParam3_.Add(_1.FuncParam3_);
+			FuncParam3_.Add(p1.FuncParam3_);
 			if (FuncParam3_.Count != 0)
 			{
 				CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -309,12 +309,12 @@ public sealed class ConfigDataMountainItemInfo : IMessage<ConfigDataMountainItem
 		}
 		else
 		{
-			FuncParam3_.Add(_1.FuncParam3_);
+			FuncParam3_.Add(p1.FuncParam3_);
 		}
 		if (Price_ == CommonFields.DefaultItemInfos)
 		{
 			Price_ = CommonFields.TempItemInfos;
-			Price_.Add(_1.Price_);
+			Price_.Add(p1.Price_);
 			if (Price_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -326,39 +326,39 @@ public sealed class ConfigDataMountainItemInfo : IMessage<ConfigDataMountainItem
 		}
 		else
 		{
-			Price_.Add(_1.Price_);
+			Price_.Add(p1.Price_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Type_ = (MountainItemType)_1.ReadEnum();
+				Type_ = (MountainItemType)p1.ReadEnum();
 				break;
 			case 32u:
-				FuncParam1 = _1.ReadInt32();
+				FuncParam1 = p1.ReadInt32();
 				break;
 			case 40u:
-				FuncParam2 = _1.ReadBool();
+				FuncParam2 = p1.ReadBool();
 				break;
 			case 50u:
 				if (FuncParam3_ == CommonFields.DefaultIntPairs)
 				{
 					FuncParam3_ = CommonFields.TempIntPairs;
-					FuncParam3_.AddEntriesFrom(_1, _repeated_FuncParam3_codec);
+					FuncParam3_.AddEntriesFrom(p1, _repeated_FuncParam3_codec);
 					if (FuncParam3_.Count != 0)
 					{
 						CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -370,14 +370,14 @@ public sealed class ConfigDataMountainItemInfo : IMessage<ConfigDataMountainItem
 				}
 				else
 				{
-					FuncParam3_.AddEntriesFrom(_1, _repeated_FuncParam3_codec);
+					FuncParam3_.AddEntriesFrom(p1, _repeated_FuncParam3_codec);
 				}
 				break;
 			case 58u:
 				if (Price_ == CommonFields.DefaultItemInfos)
 				{
 					Price_ = CommonFields.TempItemInfos;
-					Price_.AddEntriesFrom(_1, _repeated_Price_codec);
+					Price_.AddEntriesFrom(p1, _repeated_Price_codec);
 					if (Price_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -389,7 +389,7 @@ public sealed class ConfigDataMountainItemInfo : IMessage<ConfigDataMountainItem
 				}
 				else
 				{
-					Price_.AddEntriesFrom(_1, _repeated_Price_codec);
+					Price_.AddEntriesFrom(p1, _repeated_Price_codec);
 				}
 				break;
 			}

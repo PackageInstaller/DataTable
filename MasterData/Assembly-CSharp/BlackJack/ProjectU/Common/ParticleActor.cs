@@ -15,17 +15,17 @@ public class ParticleActor : MonoBehaviour
 
 	public void Awake()
 	{
-		_0024Vob();
+		_0024Bpb();
 	}
 
-	public void _0024uob(ActorBase _1)
+	public void _0024apb(ActorBase p1)
 	{
-		_0024Vob();
-		m_actor = _1;
+		_0024Bpb();
+		m_actor = p1;
 		m_actor.ActorParticleContainer.AddParticle(this);
 	}
 
-	public void _0024Uob()
+	public void _0024Apb()
 	{
 		if (m_actor != null)
 		{
@@ -37,36 +37,36 @@ public class ParticleActor : MonoBehaviour
 		}
 	}
 
-	public void _0024vob(Vector3 _1)
+	public void _0024bpb(Vector3 p1)
 	{
 		foreach (ParticleSystem mEfx in mEfxs)
 		{
 			if (!(mEfx == null))
 			{
-				mEfx.transform.localScale = _1;
+				mEfx.transform.localScale = p1;
 			}
 		}
 	}
 
-	private void _0024Vob()
+	private void _0024Bpb()
 	{
 		mEfxs.Clear();
 		mEfxs.AddRange(GetComponentsInChildren<ParticleSystem>());
 	}
 
-	public void _0024wob()
+	public void _0024cpb()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
-	public void _0024Wob()
+	public void _0024Cpb()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 	}
 
-	public void _0024xob()
+	public void _0024dpb()
 	{
-		_0024Uob();
+		_0024Apb();
 		EZ_PoolManager.Despawn(transform);
 	}
 }

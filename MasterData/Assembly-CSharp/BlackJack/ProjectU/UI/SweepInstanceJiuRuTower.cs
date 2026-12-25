@@ -13,21 +13,21 @@ public class SweepInstanceJiuRuTower : SweepInstanceBase
 
 	private int m_materialIndex;
 
-	public SweepInstanceJiuRuTower(JiuruTowerType _1, int _1, ItemGetApproachData _1)
-		: base(_1)
+	public SweepInstanceJiuRuTower(JiuruTowerType p1, int p2, ItemGetApproachData p3)
+		: base(p3)
 	{
-		m_towerType = _1;
-		m_materialIndex = _1;
+		m_towerType = p1;
+		m_materialIndex = p2;
 	}
 
-	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
+	protected override void SendSingleSweepNetTask(BattleResultDataCollection p1, Action<int> p2)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024fAe(m_towerType, m_materialIndex, out _2))
+		int p3 = 0;
+		if (!GameStaticVar.gamePlayer._0024hBe(m_towerType, m_materialIndex, out p3))
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(_2);
+				p2(p3);
 			}
 			return;
 		}
@@ -35,34 +35,34 @@ public class SweepInstanceJiuRuTower : SweepInstanceBase
 		jiuRuTowerSweepNetTask.EventOnStop += (Task task) =>
 		{
 			JiuRuTowerSweepNetTask jiuRuTowerSweepNetTask2 = task as JiuRuTowerSweepNetTask;
-			if (jiuRuTowerSweepNetTask2.Result == 0 && _1 != null)
+			if (jiuRuTowerSweepNetTask2.Result == 0 && p1 != null)
 			{
-				_1.CollectFromTaskAfterReceive(jiuRuTowerSweepNetTask2);
-				_1.AddGoldItem();
+				p1.CollectFromTaskAfterReceive(jiuRuTowerSweepNetTask2);
+				p1.AddGoldItem();
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(jiuRuTowerSweepNetTask2.Result);
+				p2(jiuRuTowerSweepNetTask2.Result);
 			}
 		};
 		jiuRuTowerSweepNetTask.Start();
 	}
 
-	protected override bool CanSweepSpecifiedTimes(int _1, out int _1, out string _1)
+	protected override bool CanSweepSpecifiedTimes(int p1, out int p2, out string p3)
 	{
-		_1 = string.Empty;
-		_1 = 0;
+		p3 = string.Empty;
+		p2 = 0;
 		return true;
 	}
 
-	protected override void SupplementSweepTimes(int _1, Action<bool> _1)
+	protected override void SupplementSweepTimes(int p1, Action<bool> p2)
 	{
 		ConfigDataItemInfo itemInfo = JiuRuTowerUtil.GetAddChallengeTimeItem(m_towerType == JiuruTowerType.JiuruTowerType_Main);
 		if (itemInfo != null)
 		{
-			base.SupplementSweepTimes(_1, _1);
+			base.SupplementSweepTimes(p1, p2);
 		}
-		ItemUseNetTask itemUseNetTask = new ItemUseNetTask(itemInfo.ID, itemInfo.ItemType, _1);
+		ItemUseNetTask itemUseNetTask = new ItemUseNetTask(itemInfo.ID, itemInfo.ItemType, p1);
 		itemUseNetTask.EventOnStop += (Task task) =>
 		{
 			ItemUseNetTask itemUseNetTask2 = task as ItemUseNetTask;
@@ -70,21 +70,21 @@ public class SweepInstanceJiuRuTower : SweepInstanceBase
 			{
 				CommonUtility.ShowErrorCodeStringInfo(itemUseNetTask2.Result);
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(itemUseNetTask2.Result == 0);
+				p2(itemUseNetTask2.Result == 0);
 			}
 			if (itemUseNetTask2.Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024wNb(EventID.Bag_ItemUseSuccess, itemInfo.ID, itemInfo.ItemType);
+				Singleton<EventManager>.Instance._0024cOb(EventID.Bag_ItemUseSuccess, itemInfo.ID, itemInfo.ItemType);
 			}
 		};
 		itemUseNetTask.Start();
 	}
 
-	public override int GetTotalEnergyNeeded(int _1)
+	public override int GetTotalEnergyNeeded(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_JiuruTowerSweepEnergyCost) * _1;
+		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_JiuruTowerSweepEnergyCost) * p1;
 	}
 
 	protected override string GetSweepSupplementItemName()
@@ -94,6 +94,6 @@ public class SweepInstanceJiuRuTower : SweepInstanceBase
 		{
 			base.GetSweepSupplementItemName();
 		}
-		return ConfigDataUtils._0024MGb(addChallengeTimeItem.ItemNameStrKey);
+		return ConfigDataUtils._0024Shb(addChallengeTimeItem.ItemNameStrKey);
 	}
 }

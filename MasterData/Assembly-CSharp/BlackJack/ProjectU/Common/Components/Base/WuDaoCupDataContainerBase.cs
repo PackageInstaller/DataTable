@@ -6,154 +6,154 @@ public class WuDaoCupDataContainerBase : IWuDaoCupDataContainerBase
 {
 	protected WuDaoCupDataSectionBase m_dsBase;
 
-	public virtual void _0024RfD(WuDaoCupDataSectionBase _1)
+	public virtual void _0024TgD(WuDaoCupDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public WuDaoCupEntryInfo _0024vKE(int _1)
+	public WuDaoCupEntryInfo _0024MmE(int p1)
 	{
-		m_dsBase.m_entryInfos.TryGetValue(_1, out var value);
+		m_dsBase.m_entryInfos.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public bool _0024VKE(int _1, int _1)
+	public bool _0024nmE(int p1, int p2)
 	{
-		return _0024vKE(_1)?.FinishedLevels.Contains(_1) ?? false;
+		return _0024MmE(p1)?.FinishedLevels.Contains(p2) ?? false;
 	}
 
-	public WuDaoCupSectPassRecord _0024wKE(int _1, int _1)
+	public WuDaoCupSectPassRecord _0024NmE(int p1, int p2)
 	{
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024vKE(_1);
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024MmE(p1);
 		if (wuDaoCupEntryInfo == null)
 		{
 			return null;
 		}
-		wuDaoCupEntryInfo.PassedSectMax.TryGetValue(_1, out var value);
+		wuDaoCupEntryInfo.PassedSectMax.TryGetValue(p2, out var value);
 		return value;
 	}
 
-	public bool _0024WKE(int _1, int _1, int _1)
+	public bool _0024omE(int p1, int p2, int p3)
 	{
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024vKE(_1);
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024MmE(p1);
 		if (wuDaoCupEntryInfo == null)
 		{
 			return false;
 		}
 		RewardSlotKey item = new RewardSlotKey
 		{
-			Difficulty = _1,
-			ProsperityId = _1
+			Difficulty = p2,
+			ProsperityId = p3
 		};
 		return wuDaoCupEntryInfo.RewardedSlots.Contains(item);
 	}
 
-	public int _0024xKE(int _1, int _1)
+	public int _0024OmE(int p1, int p2)
 	{
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024vKE(_1);
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024MmE(p1);
 		if (wuDaoCupEntryInfo == null)
 		{
 			return 0;
 		}
-		wuDaoCupEntryInfo.ChampionBySect.TryGetValue(_1, out var value);
+		wuDaoCupEntryInfo.ChampionBySect.TryGetValue(p2, out var value);
 		return value;
 	}
 
-	public int _0024XKE(int _1)
+	public int _0024pmE(int p1)
 	{
-		return _0024vKE(_1)?.CurrentDifficulty ?? 0;
+		return _0024MmE(p1)?.CurrentDifficulty ?? 0;
 	}
 
-	public int _0024yKE(int _1)
+	public int _0024PmE(int p1)
 	{
-		return _0024vKE(_1)?.ProsperityLevel ?? 1;
+		return _0024MmE(p1)?.ProsperityLevel ?? 1;
 	}
 
-	public void _0024YKE(int _1, int _1)
+	public void _0024qmE(int p1, int p2)
 	{
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024huc(_1);
-		if (wuDaoCupEntryInfo.CurrentDifficulty != _1)
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024cvc(p1);
+		if (wuDaoCupEntryInfo.CurrentDifficulty != p2)
 		{
-			wuDaoCupEntryInfo.CurrentDifficulty = _1;
-			m_dsBase._0024uGd();
+			wuDaoCupEntryInfo.CurrentDifficulty = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024zKE(int _1)
+	public void _0024QmE(int p1)
 	{
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024vKE(_1);
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024MmE(p1);
 		if (wuDaoCupEntryInfo != null)
 		{
-			wuDaoCupEntryInfo._0024Knb();
-			m_dsBase._0024uGd();
+			wuDaoCupEntryInfo._0024QNb();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024ZKE(int _1, int _1, int _1, int _1, int _1, int _1, List<RewardSlotKey> _1)
+	public void _0024rmE(int p1, int p2, int p3, int p4, int p5, int p6, List<RewardSlotKey> p7)
 	{
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024huc(_1);
-		wuDaoCupEntryInfo.FinishedLevels.Add(_1);
-		wuDaoCupEntryInfo.ProsperityLevel = _1;
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024cvc(p1);
+		wuDaoCupEntryInfo.FinishedLevels.Add(p2);
+		wuDaoCupEntryInfo.ProsperityLevel = p6;
 		WuDaoCupSectPassRecord wuDaoCupSectPassRecord = new WuDaoCupSectPassRecord
 		{
-			SectId = _1,
-			Difficulty = _1,
-			ProsperityLevel = _1
+			SectId = p3,
+			Difficulty = p4,
+			ProsperityLevel = p5
 		};
-		if (!wuDaoCupEntryInfo.PassedSectMax.TryGetValue(_1, out var value) || WuDaoCupSectPassRecord._0024Lnb(value, wuDaoCupSectPassRecord))
+		if (!wuDaoCupEntryInfo.PassedSectMax.TryGetValue(p3, out var value) || WuDaoCupSectPassRecord._0024RNb(value, wuDaoCupSectPassRecord))
 		{
-			wuDaoCupEntryInfo.PassedSectMax.set_Item(_1, wuDaoCupSectPassRecord);
+			wuDaoCupEntryInfo.PassedSectMax.set_Item(p3, wuDaoCupSectPassRecord);
 		}
-		if (_1 != null)
+		if (p7 != null)
 		{
-			foreach (RewardSlotKey item in _1)
+			foreach (RewardSlotKey item in p7)
 			{
 				wuDaoCupEntryInfo.RewardedSlots.Add(item);
 			}
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024alE(int _1, int _1, int _1)
+	public void _0024RmE(int p1, int p2, int p3)
 	{
-		_0024huc(_1).ChampionBySect.set_Item(_1, _1);
-		m_dsBase._0024uGd();
+		_0024cvc(p1).ChampionBySect.set_Item(p2, p3);
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024AlE(int _1, int _1)
+	public void _0024smE(int p1, int p2)
 	{
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024vKE(_1);
-		if (wuDaoCupEntryInfo != null && wuDaoCupEntryInfo.ChampionBySect.Remove(_1))
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024MmE(p1);
+		if (wuDaoCupEntryInfo != null && wuDaoCupEntryInfo.ChampionBySect.Remove(p2))
 		{
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024blE(int _1)
+	public void _0024SmE(int p1)
 	{
-		m_dsBase._0024iwc(_1);
+		m_dsBase._0024dxc(p1);
 	}
 
-	public void _0024BlE()
+	public void _0024tmE()
 	{
-		m_dsBase._0024Iwc();
+		m_dsBase._0024Dxc();
 	}
 
-	public void _0024clE(int _1)
+	public void _0024TmE(int p1)
 	{
-		_0024huc(_1);
+		_0024cvc(p1);
 	}
 
-	protected WuDaoCupEntryInfo _0024huc(int _1)
+	protected WuDaoCupEntryInfo _0024cvc(int p1)
 	{
-		if (!m_dsBase.m_entryInfos.TryGetValue(_1, out var value))
+		if (!m_dsBase.m_entryInfos.TryGetValue(p1, out var value))
 		{
 			value = new WuDaoCupEntryInfo
 			{
-				EntryId = _1
+				EntryId = p1
 			};
-			m_dsBase.m_entryInfos.set_Item(_1, value);
-			m_dsBase._0024uGd();
+			m_dsBase.m_entryInfos.set_Item(p1, value);
+			m_dsBase._0024wHd();
 		}
 		return value;
 	}

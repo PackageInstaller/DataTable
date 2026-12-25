@@ -114,16 +114,16 @@ public sealed class ProBotGameBottedInfo : IMessage<ProBotGameBottedInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProBotGameBottedInfo(ProBotGameBottedInfo _1)
+	public ProBotGameBottedInfo(ProBotGameBottedInfo p1)
 		: this()
 	{
-		BotUserInfos_ = _1.BotUserInfos_.Clone();
-		BottedUserInfos_ = _1.BottedUserInfos_.Clone();
-		BeBottedPointTotal_ = _1.BeBottedPointTotal_;
-		BeBottedScoreMaxUserId_ = _1.BeBottedScoreMaxUserId_;
-		BeBottedScoreMax_ = _1.BeBottedScoreMax_;
-		MyReportId_ = _1.MyReportId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BotUserInfos_ = p1.BotUserInfos_.Clone();
+		BottedUserInfos_ = p1.BottedUserInfos_.Clone();
+		BeBottedPointTotal_ = p1.BeBottedPointTotal_;
+		BeBottedScoreMaxUserId_ = p1.BeBottedScoreMaxUserId_;
+		BeBottedScoreMax_ = p1.BeBottedScoreMax_;
+		MyReportId_ = p1.MyReportId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class ProBotGameBottedInfo : IMessage<ProBotGameBottedInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBotGameBottedInfo);
+		return Equals(p1 as ProBotGameBottedInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBotGameBottedInfo _1)
+	public bool Equals(ProBotGameBottedInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!BotUserInfos.Equals(_1.BotUserInfos))
+		if (!BotUserInfos.Equals(p1.BotUserInfos))
 		{
 			return false;
 		}
-		if (!BottedUserInfos.Equals(_1.BottedUserInfos))
+		if (!BottedUserInfos.Equals(p1.BottedUserInfos))
 		{
 			return false;
 		}
-		if (BeBottedPointTotal != _1.BeBottedPointTotal)
+		if (BeBottedPointTotal != p1.BeBottedPointTotal)
 		{
 			return false;
 		}
-		if (BeBottedScoreMaxUserId != _1.BeBottedScoreMaxUserId)
+		if (BeBottedScoreMaxUserId != p1.BeBottedScoreMaxUserId)
 		{
 			return false;
 		}
-		if (BeBottedScoreMax != _1.BeBottedScoreMax)
+		if (BeBottedScoreMax != p1.BeBottedScoreMax)
 		{
 			return false;
 		}
-		if (MyReportId != _1.MyReportId)
+		if (MyReportId != p1.MyReportId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class ProBotGameBottedInfo : IMessage<ProBotGameBottedInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		BotUserInfos_.WriteTo(_1, _map_BotUserInfos_codec);
-		BottedUserInfos_.WriteTo(_1, _map_BottedUserInfos_codec);
+		BotUserInfos_.WriteTo(p1, _map_BotUserInfos_codec);
+		BottedUserInfos_.WriteTo(p1, _map_BottedUserInfos_codec);
 		if (BeBottedPointTotal != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BeBottedPointTotal);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BeBottedPointTotal);
 		}
 		if (BeBottedScoreMaxUserId.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(BeBottedScoreMaxUserId);
+			p1.WriteRawTag(34);
+			p1.WriteString(BeBottedScoreMaxUserId);
 		}
 		if (BeBottedScoreMax != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(BeBottedScoreMax);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(BeBottedScoreMax);
 		}
 		if (MyReportId != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteUInt64(MyReportId);
+			p1.WriteRawTag(48);
+			p1.WriteUInt64(MyReportId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,60 +272,60 @@ public sealed class ProBotGameBottedInfo : IMessage<ProBotGameBottedInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBotGameBottedInfo _1)
+	public void MergeFrom(ProBotGameBottedInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			BotUserInfos_.Add(_1.BotUserInfos_);
-			BottedUserInfos_.Add(_1.BottedUserInfos_);
-			if (_1.BeBottedPointTotal != 0)
+			BotUserInfos_.Add(p1.BotUserInfos_);
+			BottedUserInfos_.Add(p1.BottedUserInfos_);
+			if (p1.BeBottedPointTotal != 0)
 			{
-				BeBottedPointTotal = _1.BeBottedPointTotal;
+				BeBottedPointTotal = p1.BeBottedPointTotal;
 			}
-			if (_1.BeBottedScoreMaxUserId.Length != 0)
+			if (p1.BeBottedScoreMaxUserId.Length != 0)
 			{
-				BeBottedScoreMaxUserId = _1.BeBottedScoreMaxUserId;
+				BeBottedScoreMaxUserId = p1.BeBottedScoreMaxUserId;
 			}
-			if (_1.BeBottedScoreMax != 0)
+			if (p1.BeBottedScoreMax != 0)
 			{
-				BeBottedScoreMax = _1.BeBottedScoreMax;
+				BeBottedScoreMax = p1.BeBottedScoreMax;
 			}
-			if (_1.MyReportId != 0L)
+			if (p1.MyReportId != 0L)
 			{
-				MyReportId = _1.MyReportId;
+				MyReportId = p1.MyReportId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				BotUserInfos_.AddEntriesFrom(_1, _map_BotUserInfos_codec);
+				BotUserInfos_.AddEntriesFrom(p1, _map_BotUserInfos_codec);
 				break;
 			case 18u:
-				BottedUserInfos_.AddEntriesFrom(_1, _map_BottedUserInfos_codec);
+				BottedUserInfos_.AddEntriesFrom(p1, _map_BottedUserInfos_codec);
 				break;
 			case 24u:
-				BeBottedPointTotal = _1.ReadInt32();
+				BeBottedPointTotal = p1.ReadInt32();
 				break;
 			case 34u:
-				BeBottedScoreMaxUserId = _1.ReadString();
+				BeBottedScoreMaxUserId = p1.ReadString();
 				break;
 			case 40u:
-				BeBottedScoreMax = _1.ReadInt32();
+				BeBottedScoreMax = p1.ReadInt32();
 				break;
 			case 48u:
-				MyReportId = _1.ReadUInt64();
+				MyReportId = p1.ReadUInt64();
 				break;
 			}
 		}

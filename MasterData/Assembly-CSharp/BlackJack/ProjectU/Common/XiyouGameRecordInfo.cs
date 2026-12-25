@@ -7,16 +7,16 @@ namespace BlackJack.ProjectU.Common;
 public class XiyouGameRecordInfo
 {
 	[CompilerGenerated]
-	private int _0024EWA;
+	private int _0024axA;
 
 	[CompilerGenerated]
-	private int _0024fWA;
+	private int _0024AxA;
 
 	[CompilerGenerated]
-	private SouShenCardGroupInfo _0024FWA;
+	private SouShenCardGroupInfo _0024bxA;
 
 	[CompilerGenerated]
-	private List<XiyouRelicInfo> _0024gWA;
+	private List<XiyouRelicInfo> _0024BxA;
 
 	public int RecordId
 	{
@@ -35,12 +35,12 @@ public class XiyouGameRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EWA;
+			return _0024axA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EWA = value;
+			_0024axA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class XiyouGameRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fWA;
+			return _0024AxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fWA = value;
+			_0024AxA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class XiyouGameRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FWA;
+			return _0024bxA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024FWA = value;
+			_0024bxA = value;
 		}
 	}
 
@@ -77,22 +77,22 @@ public class XiyouGameRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gWA;
+			return _0024BxA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024gWA = value;
+			_0024BxA = value;
 		}
 	}
 
-	public XiyouGameRecordInfo(SouShenCardGroupInfo _1)
+	public XiyouGameRecordInfo(SouShenCardGroupInfo p1)
 	{
-		CardGroupInfo = _1;
+		CardGroupInfo = p1;
 		RelicInfos = new List<XiyouRelicInfo>();
 	}
 
-	public bool _0024onb()
+	public bool _0024uNb()
 	{
 		if (CardGroupInfo == null)
 		{
@@ -101,12 +101,12 @@ public class XiyouGameRecordInfo
 		return true;
 	}
 
-	public List<XiyouRelicInfo> _0024Onb()
+	public List<XiyouRelicInfo> _0024UNb()
 	{
 		List<XiyouRelicInfo> list = new List<XiyouRelicInfo>();
 		foreach (XiyouRelicInfo relicInfo in RelicInfos)
 		{
-			if (XiyouGameInfo._0024nnb(relicInfo) && relicInfo._0024snb() != XiyouRelicsFuncType.XiyouRelicsFuncType_GoodLuckCharmByHp && relicInfo._0024snb() != XiyouRelicsFuncType.XiyouRelicsFuncType_BufToMonsterRefinerByCoin)
+			if (XiyouGameInfo._0024tNb(relicInfo) && relicInfo._0024yNb() != XiyouRelicsFuncType.XiyouRelicsFuncType_GoodLuckCharmByHp && relicInfo._0024yNb() != XiyouRelicsFuncType.XiyouRelicsFuncType_BufToMonsterRefinerByCoin)
 			{
 				list.Add(relicInfo);
 			}

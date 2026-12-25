@@ -173,7 +173,7 @@ public class JiuRuTowerUIController : UIControllerBase
 			JiuRuTowerSelectButtonController item = GameObjectUtility.AddControllerToGameObject<JiuRuTowerSelectButtonController>(child);
 			m_selectButtonCtrlList.Add(item);
 		}
-		m_layerObj.SetActiveSafely(_1: false);
+		m_layerObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_layerObj);
 		GameObjectUtility.AddControllerToGameObject<JiuRuTowerLayerController>(m_layerObj);
 		m_easyObjectPool.GetPoolInfoByName("JiuRuTowerLayerItem").prefab = m_layerObj;
@@ -189,7 +189,7 @@ public class JiuRuTowerUIController : UIControllerBase
 		m_currencySlot = GameObjectUtility.AddControllerToGameObject<PlayerCurrencyUIController>(m_currencyRoot);
 		m_currencySlot.InitCurrencyInfo(ShowCurrencyType.Energy);
 		m_buffPanelCtrl = GameObjectUtility.AddControllerToGameObject<JiuRuTowerBuffPanelController>(m_buffPanelRoot);
-		m_buffPanelCtrl.SetActiveSafely(_1: false);
+		m_buffPanelCtrl.SetActiveSafely(p2: false);
 		if (m_layerParamComp == null)
 		{
 			m_layerParamComp = m_scrollRect.gameObject.AddComponent<LayerParamComp>();
@@ -198,14 +198,14 @@ public class JiuRuTowerUIController : UIControllerBase
 		component.anchorMax = new Vector2(1f, 0f);
 		component.anchorMin = Vector2.zero;
 		component.pivot = new Vector2(0.5f, 0f);
-		m_frontBgObj.SetActiveSafely(_1: false);
+		m_frontBgObj.SetActiveSafely(p2: false);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("JiuRuTowerLayerItem" != _1))
+		if (!("JiuRuTowerLayerItem" != p1))
 		{
-			JiuRuTowerLayerController component = _1.GetComponent<JiuRuTowerLayerController>();
+			JiuRuTowerLayerController component = p2.GetComponent<JiuRuTowerLayerController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnRewardItemFill);
 			component.EventOnRewardPreviewButtonClick += OnRewardPreviewButtonClick;
@@ -213,14 +213,14 @@ public class JiuRuTowerUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return GetUIProcess(m_mainStateController, _1 ? "Show" : "Close");
+		return GetUIProcess(m_mainStateController, p1 ? "Show" : "Close");
 	}
 
-	public UIProcess GetChangeTowerUIProcess(bool _1)
+	public UIProcess GetChangeTowerUIProcess(bool p1)
 	{
-		return GetUIProcess(m_changeStateCtrl, _1 ? "Show" : "Close");
+		return GetUIProcess(m_changeStateCtrl, p1 ? "Show" : "Close");
 	}
 
 	public bool CanChangeTowerType()
@@ -234,57 +234,57 @@ public class JiuRuTowerUIController : UIControllerBase
 		return false;
 	}
 
-	private UIProcess GetUIProcess(CommonUIStateController _1, string _1)
+	private UIProcess GetUIProcess(CommonUIStateController p1, string p2)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(_1, _1, false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(p1, p2, p3: false, p4: true));
 	}
 
-	public void InitTowerSelectButton(List<JiuruTowerType> _1)
+	public void InitTowerSelectButton(List<JiuruTowerType> p1)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
 			if (i < m_selectButtonCtrlList.Count)
 			{
-				m_selectButtonCtrlList.get_Item(i).Init(_1.get_Item(i), OnSelectButtonClick);
+				m_selectButtonCtrlList.get_Item(i).Init(p1.get_Item(i), OnSelectButtonClick);
 			}
 		}
 	}
 
 	public void InitPanelState()
 	{
-		m_buffPanelCtrl.ShowOrHidePanel(false, true);
+		m_buffPanelCtrl.ShowOrHidePanel(p1: false, p2: true);
 	}
 
-	public void UpdateMiddleTower(int _1, List<ConfigDataJiuruTowerLevelInfo> _1, bool _1, int _1)
+	public void UpdateMiddleTower(int p1, List<ConfigDataJiuruTowerLevelInfo> p2, bool p3, int p4)
 	{
-		m_curLevel = _1;
-		m_isLockCurLevel = _1;
-		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = _1.Find((ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo3) => configDataJiuruTowerLevelInfo3.Level == _1);
-		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo2 = _1.Find((ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo3) => configDataJiuruTowerLevelInfo3.ID == _1);
+		m_curLevel = p1;
+		m_isLockCurLevel = p3;
+		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = p2.Find((ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo3) => configDataJiuruTowerLevelInfo3.Level == p1);
+		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo2 = p2.Find((ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo3) => configDataJiuruTowerLevelInfo3.ID == p4);
 		m_curLevelId = configDataJiuruTowerLevelInfo.ID;
-		m_levelInfoList = new List<ConfigDataJiuruTowerLevelInfo>(_1);
+		m_levelInfoList = new List<ConfigDataJiuruTowerLevelInfo>(p2);
 		m_levelInfoList.AddRange(new List<ConfigDataJiuruTowerLevelInfo> { null });
 		int num = m_levelInfoList.IndexOf(configDataJiuruTowerLevelInfo);
 		int num2 = m_levelInfoList.IndexOf(configDataJiuruTowerLevelInfo2);
-		int num3;
-		if (_1)
+		int p5;
+		if (p3)
 		{
-			num3 = num - 1;
+			p5 = num - 1;
 		}
 		else
 		{
-			num3 = ((configDataJiuruTowerLevelInfo2 != null) ? num2 : num);
+			p5 = ((configDataJiuruTowerLevelInfo2 != null) ? num2 : num);
 		}
 		ResetScrollView();
 		m_scrollRect.totalCount = m_levelInfoList.Count;
-		m_scrollRect.RefillCells(num3);
+		m_scrollRect.RefillCells(p5);
 	}
 
-	public void UpdateTowerSelectButton(JiuruTowerType _1)
+	public void UpdateTowerSelectButton(JiuruTowerType p1)
 	{
 		foreach (JiuRuTowerSelectButtonController selectButtonCtrl in m_selectButtonCtrlList)
 		{
-			selectButtonCtrl.UpdateItem(_1);
+			selectButtonCtrl.UpdateItem(p1);
 		}
 	}
 
@@ -293,27 +293,27 @@ public class JiuRuTowerUIController : UIControllerBase
 		m_currencySlot.UpdatePlayerResource();
 	}
 
-	public void SetKeyLevelInfo(HashSet<int> _1)
+	public void SetKeyLevelInfo(HashSet<int> p1)
 	{
-		m_keyLevelIdHashSet = _1;
+		m_keyLevelIdHashSet = p1;
 	}
 
-	public void UpdateBuffPanel(JiuruTowerType _1, int _1, Dictionary<int, int> _1)
+	public void UpdateBuffPanel(JiuruTowerType p1, int p2, Dictionary<int, int> p3)
 	{
-		m_buffButtonStateCtrl.SetToUIStateExtra((m_buffButtonStateCtrl.GetUIStateDescByName(_1.ToString()) == null) ? "1" : _1.ToString());
-		m_buffButton.SetActiveSafely(_1 != JiuruTowerType.JiuruTowerType_Main);
-		m_buttonStateCtrl.SetToUIStateExtra((_1 != JiuruTowerType.JiuruTowerType_Main) ? "FetterButtonShow" : "FetterButtonClose");
-		m_buffLevelText.text = _1.ToString();
-		m_buffNameText.text = ConfigDataUtils._0024MGb(JiuRuTowerUtil.GetTowerInfoByTowerType(_1).BuffNameStrKey);
-		m_buffPanelCtrl.UpdatePanel(_1, _1, _1, _1);
+		m_buffButtonStateCtrl.SetToUIStateExtra((m_buffButtonStateCtrl.GetUIStateDescByName(p2.ToString()) == null) ? "1" : p2.ToString());
+		m_buffButton.SetActiveSafely(p1 != JiuruTowerType.JiuruTowerType_Main);
+		m_buttonStateCtrl.SetToUIStateExtra((p1 != JiuruTowerType.JiuruTowerType_Main) ? "FetterButtonShow" : "FetterButtonClose");
+		m_buffLevelText.text = p2.ToString();
+		m_buffNameText.text = ConfigDataUtils._0024Shb(JiuRuTowerUtil.GetTowerInfoByTowerType(p1).BuffNameStrKey);
+		m_buffPanelCtrl.UpdatePanel(p1, p2, p3, p2);
 	}
 
-	public GameObject GetRewardPreviewPanelRoot(int _1)
+	public GameObject GetRewardPreviewPanelRoot(int p1)
 	{
 		JiuRuTowerLayerController[] componentsInChildren = m_scrollContent.GetComponentsInChildren<JiuRuTowerLayerController>();
 		foreach (JiuRuTowerLayerController jiuRuTowerLayerController in componentsInChildren)
 		{
-			if (jiuRuTowerLayerController.LevelId == _1)
+			if (jiuRuTowerLayerController.LevelId == p1)
 			{
 				return jiuRuTowerLayerController.m_rewardDummy;
 			}
@@ -331,7 +331,7 @@ public class JiuRuTowerUIController : UIControllerBase
 		m_isLockCurLevel = false;
 	}
 
-	private void OnScrollViewChanged(Vector2 _1)
+	private void OnScrollViewChanged(Vector2 p1)
 	{
 		List<GameObject> list = new List<GameObject>(m_scrollContent.gameObject.GetChildren());
 		if (list.Any())
@@ -364,14 +364,14 @@ public class JiuRuTowerUIController : UIControllerBase
 		return m_scrollContent.GetComponent<VerticalLayoutGroup>().padding.bottom;
 	}
 
-	public void OnBuffButtonClick(UIControllerBase _1)
+	public void OnBuffButtonClick(UIControllerBase p1)
 	{
-		m_buffPanelCtrl.ShowOrHidePanel(true);
+		m_buffPanelCtrl.ShowOrHidePanel(p1: true);
 	}
 
-	private void OnRewardItemFill(UIControllerBase _1)
+	private void OnRewardItemFill(UIControllerBase p1)
 	{
-		JiuRuTowerLayerController jiuRuTowerLayerController = _1 as JiuRuTowerLayerController;
+		JiuRuTowerLayerController jiuRuTowerLayerController = p1 as JiuRuTowerLayerController;
 		if (!(jiuRuTowerLayerController == null))
 		{
 			int level = m_levelInfoList.get_Item(0).Level;
@@ -390,33 +390,33 @@ public class JiuRuTowerUIController : UIControllerBase
 		}
 	}
 
-	private void OnSelectButtonClick(JiuruTowerType _1)
+	private void OnSelectButtonClick(JiuruTowerType p1)
 	{
 		if (EventOnSelectButtonClick != null)
 		{
-			EventOnSelectButtonClick(_1);
+			EventOnSelectButtonClick(p1);
 		}
 	}
 
-	private void OnRewardPreviewButtonClick(UIControllerBase _1)
+	private void OnRewardPreviewButtonClick(UIControllerBase p1)
 	{
-		JiuRuTowerLayerController jiuRuTowerLayerController = _1 as JiuRuTowerLayerController;
+		JiuRuTowerLayerController jiuRuTowerLayerController = p1 as JiuRuTowerLayerController;
 		if (!(jiuRuTowerLayerController == null) && EventOnRewardPreviewButtonClick != null)
 		{
 			EventOnRewardPreviewButtonClick(jiuRuTowerLayerController.LevelId);
 		}
 	}
 
-	private void OnBattleButtonClick(UIControllerBase _1)
+	private void OnBattleButtonClick(UIControllerBase p1)
 	{
-		JiuRuTowerLayerController jiuRuTowerLayerController = _1 as JiuRuTowerLayerController;
+		JiuRuTowerLayerController jiuRuTowerLayerController = p1 as JiuRuTowerLayerController;
 		if (!(jiuRuTowerLayerController == null) && EventOnBattleButtonClick != null)
 		{
 			EventOnBattleButtonClick(jiuRuTowerLayerController.LevelId);
 		}
 	}
 
-	private void OnMainTowerAddChallengeTimeButtonClick(UIControllerBase _1)
+	private void OnMainTowerAddChallengeTimeButtonClick(UIControllerBase p1)
 	{
 		if (EventOnAddChallengeButtonClick != null)
 		{
@@ -424,13 +424,13 @@ public class JiuRuTowerUIController : UIControllerBase
 		}
 	}
 
-	public void ShowLayerMoveAni(int _1 = 0)
+	public void ShowLayerMoveAni(int p1 = 0)
 	{
 		if (m_layerParamComp == null)
 		{
 			return;
 		}
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			m_layerTotalProcess = m_itemHeight;
 		}
@@ -442,8 +442,8 @@ public class JiuRuTowerUIController : UIControllerBase
 			{
 				return;
 			}
-			m_layerTotalProcess = (float)(_1 - jiuRuTowerLayerController.Level) * m_itemHeight + m_scrollContent.anchoredPosition.y;
-			float num = (float)(m_levelInfoList.get_Item(m_levelInfoList.Count - 2).Level + 2 - _1) * m_itemHeight + GetContentButtomLength();
+			m_layerTotalProcess = (float)(p1 - jiuRuTowerLayerController.Level) * m_itemHeight + m_scrollContent.anchoredPosition.y;
+			float num = (float)(m_levelInfoList.get_Item(m_levelInfoList.Count - 2).Level + 2 - p1) * m_itemHeight + GetContentButtomLength();
 			if (num < m_scrollRect.viewport.rect.height)
 			{
 				m_layerTotalProcess -= m_scrollRect.viewport.rect.height - num;
@@ -498,8 +498,8 @@ public class JiuRuTowerUIController : UIControllerBase
 		JiuRuTowerLayerController[] componentsInChildren = m_scrollContent.GetComponentsInChildren<JiuRuTowerLayerController>();
 		if (componentsInChildren == null || componentsInChildren.Length == 0)
 		{
-			m_towerUpResetButton.SetActiveSafely(_1: false);
-			m_towerDownResetButton.SetActiveSafely(_1: false);
+			m_towerUpResetButton.SetActiveSafely(p2: false);
+			m_towerDownResetButton.SetActiveSafely(p2: false);
 			return;
 		}
 		int num = int.MaxValue;
@@ -518,18 +518,18 @@ public class JiuRuTowerUIController : UIControllerBase
 		}
 		if (m_curLevel - num2 > 5)
 		{
-			m_towerUpResetButton.SetActiveSafely(_1: true);
-			m_towerDownResetButton.SetActiveSafely(_1: false);
+			m_towerUpResetButton.SetActiveSafely(p2: true);
+			m_towerDownResetButton.SetActiveSafely(p2: false);
 		}
 		else if (num - m_curLevel > 5)
 		{
-			m_towerUpResetButton.SetActiveSafely(_1: false);
-			m_towerDownResetButton.SetActiveSafely(_1: true);
+			m_towerUpResetButton.SetActiveSafely(p2: false);
+			m_towerDownResetButton.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_towerUpResetButton.SetActiveSafely(_1: false);
-			m_towerDownResetButton.SetActiveSafely(_1: false);
+			m_towerUpResetButton.SetActiveSafely(p2: false);
+			m_towerDownResetButton.SetActiveSafely(p2: false);
 		}
 	}
 }

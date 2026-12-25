@@ -2,16 +2,16 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateBufTriggerEventByBuyOpenGridCountOnStage : TearlessGateBufTriggerable
 {
-	public TearlessGateBufTriggerEventByBuyOpenGridCountOnStage(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	public TearlessGateBufTriggerEventByBuyOpenGridCountOnStage(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	protected override void _0024cpe()
+	protected override void _0024rqe()
 	{
-		for (int num = m_env._0024zNe() / Config.P1; num > 0; num--)
+		for (int num = m_env._0024ope() / Config.P1; num > 0; num--)
 		{
-			m_env._0024Foe(_0024Zmc(), Config.P2);
+			m_env._0024Upe(_0024Nnc(), Config.P2);
 		}
 	}
 }

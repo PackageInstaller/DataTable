@@ -28,21 +28,21 @@ public class SBSectRankRewardItemUIController : UIControllerBase
 	[AutoBind("./ItemGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public Transform m_itemParent;
 
-	public void UpdateView(ConfigDataSelfBuildSectSeasonRankRewardInfo _1, int _1)
+	public void UpdateView(ConfigDataSelfBuildSectSeasonRankRewardInfo p1, int p2)
 	{
-		m_styleCtrl.SetToUIStateExtra((_1 % 2 == 0) ? "White" : "Empty");
+		m_styleCtrl.SetToUIStateExtra((p2 % 2 == 0) ? "White" : "Empty");
 		string text = "Num";
-		if (_1.RankRange.Count == 1)
+		if (p1.RankRange.Count == 1)
 		{
-			if (_1.RankRange.get_Item(0) == 1)
+			if (p1.RankRange.get_Item(0) == 1)
 			{
 				text = "one";
 			}
-			if (_1.RankRange.get_Item(0) == 2)
+			if (p1.RankRange.get_Item(0) == 2)
 			{
 				text = "two";
 			}
-			if (_1.RankRange.get_Item(0) == 3)
+			if (p1.RankRange.get_Item(0) == 3)
 			{
 				text = "three";
 			}
@@ -50,25 +50,25 @@ public class SBSectRankRewardItemUIController : UIControllerBase
 		if (text == "Num")
 		{
 			string empty = string.Empty;
-			empty = ((_1.RankRange.Count <= 1 || _1.RankRange.Contains(-1)) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotInRank) : (_1.RankRange.get_Item(0) + "-" + _1.RankRange.get_Item(1)));
+			empty = ((p1.RankRange.Count <= 1 || p1.RankRange.Contains(-1)) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_NotInRank) : (p1.RankRange.get_Item(0) + "-" + p1.RankRange.get_Item(1)));
 			m_numTxt.text = empty;
 		}
 		m_numCtrl.SetToUIStateExtra(text);
-		UpdateRewardItems(_1.RewardMailTemplateId);
+		UpdateRewardItems(p1.RewardMailTemplateId);
 	}
 
-	public void UpdateView(ConfigDataSelfBuildSectWeekRankRewardInfo _1, int _1)
+	public void UpdateView(ConfigDataSelfBuildSectWeekRankRewardInfo p1, int p2)
 	{
-		m_styleCtrl.SetToUIStateExtra((_1 % 2 == 0) ? "White" : "Empty");
+		m_styleCtrl.SetToUIStateExtra((p2 % 2 == 0) ? "White" : "Empty");
 		m_numCtrl.SetToUIStateExtra("ForceNum");
-		m_forceTxt.text = _1.ForceShow;
-		UpdateRewardItems(_1.RewardMailTemplateId);
+		m_forceTxt.text = p1.ForceShow;
+		UpdateRewardItems(p1.RewardMailTemplateId);
 	}
 
-	private void UpdateRewardItems(int _1)
+	private void UpdateRewardItems(int p1)
 	{
 		m_tempList.Clear();
-		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(_1);
+		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(p1);
 		if (configDataMailInfo != null && configDataMailInfo.Attachments != null && configDataMailInfo.Attachments.Count > 0)
 		{
 			m_tempList.AddRange(configDataMailInfo.Attachments);

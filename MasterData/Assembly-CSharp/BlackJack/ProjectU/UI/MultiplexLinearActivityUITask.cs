@@ -9,7 +9,7 @@ using BlackJack.ProjectU.MLActivity;
 
 namespace BlackJack.ProjectU.UI;
 
-public class MultiplexLinearActivityUITask(string _1) : UITask(_1)
+public class MultiplexLinearActivityUITask(string p1) : UITask(p1)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -40,10 +40,10 @@ public class MultiplexLinearActivityUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static MultiplexLinearActivityUITask StartTask(UIIntent _1)
+	public static MultiplexLinearActivityUITask StartTask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(MultiplexLinearActivityUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable) as MultiplexLinearActivityUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(MultiplexLinearActivityUITask).Name);
+		return UIManager.Instance.StartUITask(p2) as MultiplexLinearActivityUITask;
 	}
 
 	protected override void InitAllUIControllers()
@@ -59,13 +59,13 @@ public class MultiplexLinearActivityUITask(string _1) : UITask(_1)
 		base.OnLoadAllResCompleted();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.UnrealSea);
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -77,13 +77,13 @@ public class MultiplexLinearActivityUITask(string _1) : UITask(_1)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.UnrealSea);
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void UpdateView()
@@ -91,15 +91,15 @@ public class MultiplexLinearActivityUITask(string _1) : UITask(_1)
 		m_ctrl.Show();
 	}
 
-	private void PlayUIProcessSafe(UIProcess _1, Action<UIProcess, bool> _1 = null)
+	private void PlayUIProcessSafe(UIProcess p1, Action<UIProcess, bool> p2 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlayUIProcess(_1, _1: true, _1);
+			PlayUIProcess(p1, p2: true, p2);
 		}
 	}
 
-	private void OnClose(UIControllerBase _1)
+	private void OnClose(UIControllerBase p1)
 	{
 		MapTask.Close(() =>
 		{

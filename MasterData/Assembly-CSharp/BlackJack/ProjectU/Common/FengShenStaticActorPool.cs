@@ -6,20 +6,20 @@ namespace BlackJack.ProjectU.Common;
 
 public class FengShenStaticActorPool : StaticActorPoolBase
 {
-	private readonly IGamePlayerCompFengShenBase _0024qZA;
+	private readonly IGamePlayerCompFengShenBase _0024Nab;
 
-	public FengShenStaticActorPool(IGamePlayerCompFengShenBase _1)
+	public FengShenStaticActorPool(IGamePlayerCompFengShenBase p1)
 	{
-		_0024qZA = _1;
+		_0024Nab = p1;
 	}
 
-	public override IEnumerable<IStaticActor> _0024OPd()
+	public override IEnumerable<IStaticActor> _0024QQd()
 	{
-		return _0024qZA._0024ptD();
+		return _0024Nab._0024ruD();
 	}
 
-	public override bool _0024pPd(StaticActorPoolType _1)
+	public override bool _0024rQd(StaticActorPoolType p1)
 	{
-		return _1 == StaticActorPoolType.StaticActorPoolType_FengShen;
+		return p1 == StaticActorPoolType.StaticActorPoolType_FengShen;
 	}
 }

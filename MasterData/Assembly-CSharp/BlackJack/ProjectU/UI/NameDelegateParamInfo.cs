@@ -7,17 +7,17 @@ public class NameDelegateParamInfo : DelegateConditionParamInfo
 {
 	private Dictionary<int, string> m_nameMap = new Dictionary<int, string>();
 
-	public override string GetString(int _1)
+	public override string GetString(int p1)
 	{
-		if (!m_nameMap.TryGetValue(_1, out var value))
+		if (!m_nameMap.TryGetValue(p1, out var value))
 		{
 			value = string.Empty;
 		}
-		return ConfigDataUtils._0024MGb(value);
+		return ConfigDataUtils._0024Shb(value);
 	}
 
-	public void Add(int _1, string _1)
+	public void Add(int p1, string p2)
 	{
-		m_nameMap.set_Item(_1, _1);
+		m_nameMap.set_Item(p1, p2);
 	}
 }

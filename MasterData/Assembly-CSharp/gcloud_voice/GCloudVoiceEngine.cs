@@ -175,19 +175,19 @@ public class GCloudVoiceEngine : IGCloudVoice
 	private static extern int GCloudVoice_CreateInstance();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetServerInfo([MarshalAs(UnmanagedType.LPArray)] string _1, [MarshalAs(UnmanagedType.LPArray)] string _1);
+	private static extern int GCloudVoice_SetServerInfo([MarshalAs(UnmanagedType.LPArray)] string p1, [MarshalAs(UnmanagedType.LPArray)] string p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetAppInfo([MarshalAs(UnmanagedType.LPArray)] string _1, [MarshalAs(UnmanagedType.LPArray)] string _1, [MarshalAs(UnmanagedType.LPArray)] string _1);
+	private static extern int GCloudVoice_SetAppInfo([MarshalAs(UnmanagedType.LPArray)] string p1, [MarshalAs(UnmanagedType.LPArray)] string p2, [MarshalAs(UnmanagedType.LPArray)] string p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_Init();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetMode(int _1);
+	private static extern int GCloudVoice_SetMode(int p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_Poll(byte[] _1, int _1);
+	private static extern int GCloudVoice_Poll(byte[] p1, int p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_Pause();
@@ -196,31 +196,31 @@ public class GCloudVoiceEngine : IGCloudVoice
 	private static extern int GCloudVoice_Resume();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_JoinTeamRoom([MarshalAs(UnmanagedType.LPArray)] string _1, int _1);
+	private static extern int GCloudVoice_JoinTeamRoom([MarshalAs(UnmanagedType.LPArray)] string p1, int p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_JoinRangeRoom([MarshalAs(UnmanagedType.LPArray)] string _1, int _1);
+	private static extern int GCloudVoice_JoinRangeRoom([MarshalAs(UnmanagedType.LPArray)] string p1, int p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_JoinNationalRoom([MarshalAs(UnmanagedType.LPArray)] string _1, int _1, int _1);
+	private static extern int GCloudVoice_JoinNationalRoom([MarshalAs(UnmanagedType.LPArray)] string p1, int p2, int p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_ChangeRole(int _1, [MarshalAs(UnmanagedType.LPArray)] string _1);
+	private static extern int GCloudVoice_ChangeRole(int p1, [MarshalAs(UnmanagedType.LPArray)] string p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_QuitRoom([MarshalAs(UnmanagedType.LPArray)] string _1, int _1);
+	private static extern int GCloudVoice_QuitRoom([MarshalAs(UnmanagedType.LPArray)] string p1, int p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_JoinTeamRoom_Scenes([MarshalAs(UnmanagedType.LPArray)] string _1, [MarshalAs(UnmanagedType.LPArray)] string _1, int _1);
+	private static extern int GCloudVoice_JoinTeamRoom_Scenes([MarshalAs(UnmanagedType.LPArray)] string p1, [MarshalAs(UnmanagedType.LPArray)] string p2, int p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_JoinRangeRoom_Scenes([MarshalAs(UnmanagedType.LPArray)] string _1, [MarshalAs(UnmanagedType.LPArray)] string _1, int _1);
+	private static extern int GCloudVoice_JoinRangeRoom_Scenes([MarshalAs(UnmanagedType.LPArray)] string p1, [MarshalAs(UnmanagedType.LPArray)] string p2, int p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_JoinNationalRoom_Scenes([MarshalAs(UnmanagedType.LPArray)] string _1, [MarshalAs(UnmanagedType.LPArray)] string _1, int _1, int _1);
+	private static extern int GCloudVoice_JoinNationalRoom_Scenes([MarshalAs(UnmanagedType.LPArray)] string p1, [MarshalAs(UnmanagedType.LPArray)] string p2, int p3, int p4);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_QuitRoom_Scenes([MarshalAs(UnmanagedType.LPArray)] string _1, int _1);
+	private static extern int GCloudVoice_QuitRoom_Scenes([MarshalAs(UnmanagedType.LPArray)] string p1, int p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_OpenMic();
@@ -235,106 +235,106 @@ public class GCloudVoiceEngine : IGCloudVoice
 	private static extern int GCloudVoice_CloseSpeaker();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_EnableRoomMicrophone([MarshalAs(UnmanagedType.LPArray)] string _1, bool _1);
+	private static extern int GCloudVoice_EnableRoomMicrophone([MarshalAs(UnmanagedType.LPArray)] string p1, bool p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_EnableRoomSpeaker([MarshalAs(UnmanagedType.LPArray)] string _1, bool _1);
+	private static extern int GCloudVoice_EnableRoomSpeaker([MarshalAs(UnmanagedType.LPArray)] string p1, bool p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_EnableMultiRoom(bool _1);
+	private static extern int GCloudVoice_EnableMultiRoom(bool p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_UpdateCoordinate([MarshalAs(UnmanagedType.LPArray)] string _1, long _1, long _1, long _1, long _1);
+	private static extern int GCloudVoice_UpdateCoordinate([MarshalAs(UnmanagedType.LPArray)] string p1, long p2, long p3, long p4, long p5);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_ApplyMessageKey(int _1);
+	private static extern int GCloudVoice_ApplyMessageKey(int p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_StartRecording([MarshalAs(UnmanagedType.LPArray)] string _1, bool _1);
+	private static extern int GCloudVoice_StartRecording([MarshalAs(UnmanagedType.LPArray)] string p1, bool p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_StopRecording();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_UploadRecordedFile([MarshalAs(UnmanagedType.LPArray)] string _1, int _1, bool _1);
+	private static extern int GCloudVoice_UploadRecordedFile([MarshalAs(UnmanagedType.LPArray)] string p1, int p2, bool p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_DownloadRecordedFile([MarshalAs(UnmanagedType.LPArray)] string _1, [MarshalAs(UnmanagedType.LPArray)] string _1, int _1, bool _1);
+	private static extern int GCloudVoice_DownloadRecordedFile([MarshalAs(UnmanagedType.LPArray)] string p1, [MarshalAs(UnmanagedType.LPArray)] string p2, int p3, bool p4);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_PlayRecordedFile([MarshalAs(UnmanagedType.LPArray)] string _1);
+	private static extern int GCloudVoice_PlayRecordedFile([MarshalAs(UnmanagedType.LPArray)] string p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_StopPlayFile();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SpeechToText([MarshalAs(UnmanagedType.LPArray)] string _1, int _1, int _1);
+	private static extern int GCloudVoice_SpeechToText([MarshalAs(UnmanagedType.LPArray)] string p1, int p2, int p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_ForbidMemberVoice(int _1, bool _1, [MarshalAs(UnmanagedType.LPArray)] string _1);
+	private static extern int GCloudVoice_ForbidMemberVoice(int p1, bool p2, [MarshalAs(UnmanagedType.LPArray)] string p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_EnableLog(bool _1);
+	private static extern int GCloudVoice_EnableLog(bool p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetDataFree(bool _1);
+	private static extern int GCloudVoice_SetDataFree(bool p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_GetMicLevel(bool _1);
+	private static extern int GCloudVoice_GetMicLevel(bool p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_GetSpeakerLevel();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetSpeakerVolume(int _1);
+	private static extern int GCloudVoice_SetSpeakerVolume(int p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_TestMic();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_GetFileParam([MarshalAs(UnmanagedType.LPArray)] string _1, int[] _1, float[] _1);
+	private static extern int GCloudVoice_GetFileParam([MarshalAs(UnmanagedType.LPArray)] string p1, int[] p2, float[] p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_invoke(uint _1, uint _1, uint _1, [MarshalAs(UnmanagedType.LPArray)] uint[] _1);
+	private static extern int GCloudVoice_invoke(uint p1, uint p2, uint p3, [MarshalAs(UnmanagedType.LPArray)] uint[] p4);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_JoinNationalRoom_Token([MarshalAs(UnmanagedType.LPArray)] string _1, int _1, [MarshalAs(UnmanagedType.LPArray)] string _1, int _1, int _1);
+	private static extern int GCloudVoice_JoinNationalRoom_Token([MarshalAs(UnmanagedType.LPArray)] string p1, int p2, [MarshalAs(UnmanagedType.LPArray)] string p3, int p4, int p5);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_JoinTeamRoom_Token([MarshalAs(UnmanagedType.LPArray)] string _1, [MarshalAs(UnmanagedType.LPArray)] string _1, int _1, int _1);
+	private static extern int GCloudVoice_JoinTeamRoom_Token([MarshalAs(UnmanagedType.LPArray)] string p1, [MarshalAs(UnmanagedType.LPArray)] string p2, int p3, int p4);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_ApplyMessageKey_Token([MarshalAs(UnmanagedType.LPArray)] string _1, int _1, int _1);
+	private static extern int GCloudVoice_ApplyMessageKey_Token([MarshalAs(UnmanagedType.LPArray)] string p1, int p2, int p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SpeechToText_Token([MarshalAs(UnmanagedType.LPArray)] string _1, [MarshalAs(UnmanagedType.LPArray)] string _1, int _1, int _1, int _1);
+	private static extern int GCloudVoice_SpeechToText_Token([MarshalAs(UnmanagedType.LPArray)] string p1, [MarshalAs(UnmanagedType.LPArray)] string p2, int p3, int p4, int p5);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_EnableSpeakerOn(bool _1);
+	private static extern int GCloudVoice_EnableSpeakerOn(bool p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetMicVol(int _1);
+	private static extern int GCloudVoice_SetMicVol(int p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern IntPtr GCloudVoice_GetInstance();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetVoiceEffects(int _1);
+	private static extern int GCloudVoice_SetVoiceEffects(int p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_IsSpeaking();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_EnableReverb(bool _1);
+	private static extern int GCloudVoice_EnableReverb(bool p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetReverbMode(int _1);
+	private static extern int GCloudVoice_SetReverbMode(int p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_GetVoiceIdentify();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetBGMPath([MarshalAs(UnmanagedType.LPArray)] string _1);
+	private static extern int GCloudVoice_SetBGMPath([MarshalAs(UnmanagedType.LPArray)] string p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_StartBGMPlay();
@@ -352,25 +352,25 @@ public class GCloudVoiceEngine : IGCloudVoice
 	private static extern int GCloudVoice_GetBGMPlayState();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetBGMVol(int _1);
+	private static extern int GCloudVoice_SetBGMVol(int p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_EnableNativeBGMPlay(bool _1);
+	private static extern int GCloudVoice_EnableNativeBGMPlay(bool p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetBitRate(int _1);
+	private static extern int GCloudVoice_SetBitRate(int p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_GetAudioDeviceConnectionState();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_EnableBluetoothSCO(bool _1);
+	private static extern int GCloudVoice_EnableBluetoothSCO(bool p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_CheckDeviceMuteState();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetAudience([MarshalAs(UnmanagedType.LPArray)] int[] _1, int _1, [MarshalAs(UnmanagedType.LPArray)] string _1);
+	private static extern int GCloudVoice_SetAudience([MarshalAs(UnmanagedType.LPArray)] int[] p1, int p2, [MarshalAs(UnmanagedType.LPArray)] string p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_GetMicState();
@@ -382,16 +382,16 @@ public class GCloudVoiceEngine : IGCloudVoice
 	private static extern int GCloudVoice_GetMuteResult();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetReportBufferTime(int _1);
+	private static extern int GCloudVoice_SetReportBufferTime(int p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetReportedPlayerInfo([MarshalAs(UnmanagedType.LPArray, ArraySubType = UnmanagedType.LPStr)] string[] _1, int[] _1, int _1);
+	private static extern int GCloudVoice_SetReportedPlayerInfo([MarshalAs(UnmanagedType.LPArray, ArraySubType = UnmanagedType.LPStr)] string[] p1, int[] p2, int p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_ReportPlayer([MarshalAs(UnmanagedType.LPArray, ArraySubType = UnmanagedType.LPStr)] string[] _1, int _1, [MarshalAs(UnmanagedType.LPArray)] string _1);
+	private static extern int GCloudVoice_ReportPlayer([MarshalAs(UnmanagedType.LPArray, ArraySubType = UnmanagedType.LPStr)] string[] p1, int p2, [MarshalAs(UnmanagedType.LPArray)] string p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_EnableCivilVoice(bool _1);
+	private static extern int GCloudVoice_EnableCivilVoice(bool p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_StartSaveVoice();
@@ -400,76 +400,76 @@ public class GCloudVoiceEngine : IGCloudVoice
 	private static extern int GCloudVoice_StopSaveVoice();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetRecSaveTs(int _1);
+	private static extern int GCloudVoice_SetRecSaveTs(int p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetPlayFileIndex([MarshalAs(UnmanagedType.LPArray)] string _1, int _1);
+	private static extern int GCloudVoice_SetPlayFileIndex([MarshalAs(UnmanagedType.LPArray)] string p1, int p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_StartPlaySaveVoiceTs(int _1);
+	private static extern int GCloudVoice_StartPlaySaveVoiceTs(int p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_StopPlaySaveVoice();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_DelAllSaveVoiceFile([MarshalAs(UnmanagedType.LPArray)] string _1, int _1);
+	private static extern int GCloudVoice_DelAllSaveVoiceFile([MarshalAs(UnmanagedType.LPArray)] string p1, int p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_GetRoomMembers([MarshalAs(UnmanagedType.LPArray)] string _1, byte[] _1, int _1);
+	private static extern int GCloudVoice_GetRoomMembers([MarshalAs(UnmanagedType.LPArray)] string p1, byte[] p2, int p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SpeechTranslate([MarshalAs(UnmanagedType.LPArray)] string _1, int _1, int _1, int _1, int _1);
+	private static extern int GCloudVoice_SpeechTranslate([MarshalAs(UnmanagedType.LPArray)] string p1, int p2, int p3, int p4, int p5);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_TextTranslate([MarshalAs(UnmanagedType.LPArray)] string _1, int _1, int _1, int _1);
+	private static extern int GCloudVoice_TextTranslate([MarshalAs(UnmanagedType.LPArray)] string p1, int p2, int p3, int p4);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_TextToSpeech([MarshalAs(UnmanagedType.LPArray)] string _1, int _1, int _1, int _1);
+	private static extern int GCloudVoice_TextToSpeech([MarshalAs(UnmanagedType.LPArray)] string p1, int p2, int p3, int p4);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_RSTSStartRecording(int _1, int[] _1, int _1, int _1, int _1);
+	private static extern int GCloudVoice_RSTSStartRecording(int p1, int[] p2, int p3, int p4, int p5);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_RSTSStopRecording();
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_EnableWXMiniApp([MarshalAs(UnmanagedType.LPArray)] string _1, bool _1);
+	private static extern int GCloudVoice_EnableWXMiniApp([MarshalAs(UnmanagedType.LPArray)] string p1, bool p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_QueryWXMembers([MarshalAs(UnmanagedType.LPArray)] string _1);
+	private static extern int GCloudVoice_QueryWXMembers([MarshalAs(UnmanagedType.LPArray)] string p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_QueryUserInfo([MarshalAs(UnmanagedType.LPArray)] string _1, int _1, [MarshalAs(UnmanagedType.LPArray)] string _1);
+	private static extern int GCloudVoice_QueryUserInfo([MarshalAs(UnmanagedType.LPArray)] string p1, int p2, [MarshalAs(UnmanagedType.LPArray)] string p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_UpdateSelfInfo([MarshalAs(UnmanagedType.LPArray)] string _1, string _1);
+	private static extern int GCloudVoice_UpdateSelfInfo([MarshalAs(UnmanagedType.LPArray)] string p1, string p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetCivilBinPath([MarshalAs(UnmanagedType.LPArray)] string _1);
+	private static extern int GCloudVoice_SetCivilBinPath([MarshalAs(UnmanagedType.LPArray)] string p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetPlayerVolume([MarshalAs(UnmanagedType.LPArray)] string _1, uint _1);
+	private static extern int GCloudVoice_SetPlayerVolume([MarshalAs(UnmanagedType.LPArray)] string p1, uint p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_GetPlayerVolume([MarshalAs(UnmanagedType.LPArray)] string _1);
+	private static extern int GCloudVoice_GetPlayerVolume([MarshalAs(UnmanagedType.LPArray)] string p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_EnableKeyWordsDetect(bool _1);
+	private static extern int GCloudVoice_EnableKeyWordsDetect(bool p1);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_EnableTranslate([MarshalAs(UnmanagedType.LPArray)] string _1, bool _1, int _1, int _1);
+	private static extern int GCloudVoice_EnableTranslate([MarshalAs(UnmanagedType.LPArray)] string p1, bool p2, int p3, int p4);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_EnableMagicVoice([MarshalAs(UnmanagedType.LPArray)] string _1, [MarshalAs(UnmanagedType.LPArray)] string _1, bool _1);
+	private static extern int GCloudVoice_EnableMagicVoice([MarshalAs(UnmanagedType.LPArray)] string p1, [MarshalAs(UnmanagedType.LPArray)] string p2, bool p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_EnableRecvMagicVoice([MarshalAs(UnmanagedType.LPArray)] string _1, bool _1);
+	private static extern int GCloudVoice_EnableRecvMagicVoice([MarshalAs(UnmanagedType.LPArray)] string p1, bool p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_SetReporterInfoForAbord([MarshalAs(UnmanagedType.LPArray)] int[] _1, int _1);
+	private static extern int GCloudVoice_SetReporterInfoForAbord([MarshalAs(UnmanagedType.LPArray)] int[] p1, int p2);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
-	private static extern int GCloudVoice_TextToStreamSpeechStart([MarshalAs(UnmanagedType.LPArray)] string _1, [MarshalAs(UnmanagedType.LPArray)] string _1, int _1);
+	private static extern int GCloudVoice_TextToStreamSpeechStart([MarshalAs(UnmanagedType.LPArray)] string p1, [MarshalAs(UnmanagedType.LPArray)] string p2, int p3);
 
 	[DllImport("GCloudVoice", CallingConvention = CallingConvention.Cdecl)]
 	private static extern int GCloudVoice_TextToStreamSpeechStop();
@@ -487,17 +487,17 @@ public class GCloudVoiceEngine : IGCloudVoice
 		membersBuf = new byte[membersBufLen];
 	}
 
-	public static void PrintLog(object _1)
+	public static void PrintLog(object p1)
 	{
-		if (_1 != null && bPrintLog)
+		if (p1 != null && bPrintLog)
 		{
-			Debug.Log(_1);
+			Debug.Log(p1);
 		}
 	}
 
-	public override int SetAppInfo(string _1, string _1, string _1)
+	public override int SetAppInfo(string p1, string p2, string p3)
 	{
-		int num = GCloudVoice_SetAppInfo(_1, _1, _1);
+		int num = GCloudVoice_SetAppInfo(p1, p2, p3);
 		if (num == 0)
 		{
 			bIsSetAppInfo = true;
@@ -505,9 +505,9 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return num;
 	}
 
-	public override int SetServerInfo(string _1, string _1 = "")
+	public override int SetServerInfo(string p1, string p2 = "")
 	{
-		return GCloudVoice_SetServerInfo(_1, _1);
+		return GCloudVoice_SetServerInfo(p1, p2);
 	}
 
 	public override int Init()
@@ -530,31 +530,31 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return 0;
 	}
 
-	public override int SetMode(GCloudVoiceMode _1)
+	public override int SetMode(GCloudVoiceMode p1)
 	{
 		PrintLog("GCloudVoice_C# API: _SetMode");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_SetMode((int)_1);
+		return GCloudVoice_SetMode((int)p1);
 	}
 
-	public NoticeMessage NoticeMessage_ParseFrom(byte[] _1, int _1)
+	public NoticeMessage NoticeMessage_ParseFrom(byte[] p1, int p2)
 	{
 		int num = 0;
-		if (_1 - num < 4)
+		if (p2 - num < 4)
 		{
 			PrintLog("notifymsg,parse error, buf small then sizeof(int)");
 			return null;
 		}
-		pollMsg.what = BitConverter.ToInt32(_1, num);
+		pollMsg.what = BitConverter.ToInt32(p1, num);
 		num += 4;
-		pollMsg.intArg1 = BitConverter.ToInt32(_1, num);
+		pollMsg.intArg1 = BitConverter.ToInt32(p1, num);
 		num += 4;
-		pollMsg.intArg2 = BitConverter.ToInt32(_1, num);
+		pollMsg.intArg2 = BitConverter.ToInt32(p1, num);
 		num += 4;
-		int num2 = BitConverter.ToInt32(_1, num);
+		int num2 = BitConverter.ToInt32(p1, num);
 		num += 4;
 		if (num2 == 0)
 		{
@@ -563,15 +563,15 @@ public class GCloudVoiceEngine : IGCloudVoice
 		else
 		{
 			byte[] array = new byte[num2];
-			Array.Copy(_1, num, array, 0, num2);
+			Array.Copy(p1, num, array, 0, num2);
 			pollMsg.strArg = Encoding.Default.GetString(array);
 		}
 		num += num2;
-		pollMsg.datalen = BitConverter.ToInt32(_1, num);
+		pollMsg.datalen = BitConverter.ToInt32(p1, num);
 		num += 4;
 		if (pollMsg.datalen > 0)
 		{
-			Array.Copy(_1, num, pollMsg.custom, 0, pollMsg.datalen);
+			Array.Copy(p1, num, pollMsg.custom, 0, pollMsg.datalen);
 		}
 		return pollMsg;
 	}
@@ -685,20 +685,20 @@ public class GCloudVoiceEngine : IGCloudVoice
 					{
 						break;
 					}
-					string[] array8 = pollMsg.strArg.Split('$');
-					int num6 = 0;
-					for (int k = 0; k < array8.Length / 2; k++)
+					string[] array7 = pollMsg.strArg.Split('$');
+					int num2 = 0;
+					for (int k = 0; k < array7.Length / 2; k++)
 					{
-						string text10 = array8[2 * k];
-						int num7 = Convert.ToInt32(array8[2 * k + 1]);
-						for (int l = 0; l < num7; l++)
+						string p20 = array7[2 * k];
+						int num3 = Convert.ToInt32(array7[2 * k + 1]);
+						for (int l = 0; l < num3; l++)
 						{
-							int num8 = BitConverter.ToInt32(pollMsg.custom, 2 * num6 * 4);
-							int num9 = BitConverter.ToInt32(pollMsg.custom, (2 * num6 + 1) * 4);
-							num6++;
+							int p21 = BitConverter.ToInt32(pollMsg.custom, 2 * num2 * 4);
+							int p22 = BitConverter.ToInt32(pollMsg.custom, (2 * num2 + 1) * 4);
+							num2++;
 							if (OnRoomMemberVoice != null)
 							{
-								OnRoomMemberVoice(text10, num8, num9);
+								OnRoomMemberVoice(p20, p21, p22);
 							}
 						}
 					}
@@ -767,20 +767,20 @@ public class GCloudVoiceEngine : IGCloudVoice
 				{
 					break;
 				}
-				string text = "";
-				string text2 = "";
-				int num2 = 0;
+				string p = "";
+				string p2 = "";
+				int p3 = 0;
 				if (noticeMessage.custom != null)
 				{
 					string[] array = Encoding.UTF8.GetString(noticeMessage.custom, 0, noticeMessage.datalen).Split('|');
 					if (array.Length >= 3)
 					{
-						num2 = Convert.ToInt32(array[0]);
-						text2 = array[1];
-						text = array[2];
+						p3 = Convert.ToInt32(array[0]);
+						p2 = array[1];
+						p = array[2];
 					}
 				}
-				OnSpeechTranslate((GCloudVoiceCompleteCode)noticeMessage.intArg1, noticeMessage.strArg, text, text2, num2);
+				OnSpeechTranslate((GCloudVoiceCompleteCode)noticeMessage.intArg1, noticeMessage.strArg, p, p2, p3);
 				break;
 			}
 			case 21:
@@ -789,18 +789,18 @@ public class GCloudVoiceEngine : IGCloudVoice
 				{
 					break;
 				}
-				string text8 = "";
-				SpeechLanguageType speechLanguageType5 = SpeechLanguageType.SPEECH_LANGUAGE_ZH;
+				string p16 = "";
+				SpeechLanguageType p17 = SpeechLanguageType.SPEECH_LANGUAGE_ZH;
 				if (noticeMessage.custom != null)
 				{
 					string[] array6 = Encoding.UTF8.GetString(noticeMessage.custom, 0, noticeMessage.datalen).Split('|');
 					if (array6.Length >= 2)
 					{
-						speechLanguageType5 = (SpeechLanguageType)Convert.ToInt32(array6[0]);
-						text8 = array6[1];
+						p17 = (SpeechLanguageType)Convert.ToInt32(array6[0]);
+						p16 = array6[1];
 					}
 				}
-				OnTextToSpeech((GCloudVoiceCompleteCode)noticeMessage.intArg1, noticeMessage.strArg, speechLanguageType5, text8);
+				OnTextToSpeech((GCloudVoiceCompleteCode)noticeMessage.intArg1, noticeMessage.strArg, p17, p16);
 				break;
 			}
 			case 33:
@@ -815,21 +815,21 @@ public class GCloudVoiceEngine : IGCloudVoice
 				{
 					break;
 				}
-				SpeechLanguageType speechLanguageType3 = SpeechLanguageType.SPEECH_LANGUAGE_ZH;
-				SpeechLanguageType speechLanguageType4 = SpeechLanguageType.SPEECH_LANGUAGE_ZH;
+				SpeechLanguageType p13 = SpeechLanguageType.SPEECH_LANGUAGE_ZH;
+				SpeechLanguageType p14 = SpeechLanguageType.SPEECH_LANGUAGE_ZH;
 				string strArg2 = noticeMessage.strArg;
-				string text7 = "";
+				string p15 = "";
 				if (noticeMessage.custom != null)
 				{
 					string[] array4 = Encoding.UTF8.GetString(noticeMessage.custom, 0, noticeMessage.datalen).Split('|');
 					if (array4.Length >= 3)
 					{
-						speechLanguageType3 = (SpeechLanguageType)Convert.ToInt32(array4[0]);
-						speechLanguageType4 = (SpeechLanguageType)Convert.ToInt32(array4[1]);
-						text7 = array4[2];
+						p13 = (SpeechLanguageType)Convert.ToInt32(array4[0]);
+						p14 = (SpeechLanguageType)Convert.ToInt32(array4[1]);
+						p15 = array4[2];
 					}
 				}
-				OnTextTranslate((GCloudVoiceCompleteCode)noticeMessage.intArg1, speechLanguageType3, strArg2, speechLanguageType4, text7);
+				OnTextTranslate((GCloudVoiceCompleteCode)noticeMessage.intArg1, p13, strArg2, p14, p15);
 				break;
 			}
 			case 20:
@@ -838,42 +838,42 @@ public class GCloudVoiceEngine : IGCloudVoice
 				{
 					break;
 				}
-				string text3 = "";
-				string text4 = "";
-				int num3 = 0;
-				SpeechLanguageType speechLanguageType = SpeechLanguageType.SPEECH_LANGUAGE_ZH;
-				SpeechLanguageType speechLanguageType2 = SpeechLanguageType.SPEECH_LANGUAGE_ZH;
+				string p4 = "";
+				string p5 = "";
+				int p6 = 0;
+				SpeechLanguageType p7 = SpeechLanguageType.SPEECH_LANGUAGE_ZH;
+				SpeechLanguageType p8 = SpeechLanguageType.SPEECH_LANGUAGE_ZH;
 				if (noticeMessage.custom != null)
 				{
 					string[] array2 = Encoding.UTF8.GetString(noticeMessage.custom, 0, noticeMessage.datalen).Split('|');
 					if (array2.Length >= 5)
 					{
-						speechLanguageType = (SpeechLanguageType)Convert.ToInt32(array2[0]);
-						speechLanguageType2 = (SpeechLanguageType)Convert.ToInt32(array2[1]);
-						num3 = Convert.ToInt32(array2[2]);
-						text4 = array2[3];
-						text3 = array2[4];
+						p7 = (SpeechLanguageType)Convert.ToInt32(array2[0]);
+						p8 = (SpeechLanguageType)Convert.ToInt32(array2[1]);
+						p6 = Convert.ToInt32(array2[2]);
+						p5 = array2[3];
+						p4 = array2[4];
 					}
 				}
-				OnRSTS((GCloudVoiceCompleteCode)noticeMessage.intArg1, speechLanguageType, speechLanguageType2, noticeMessage.strArg, text3, text4, num3);
+				OnRSTS((GCloudVoiceCompleteCode)noticeMessage.intArg1, p7, p8, noticeMessage.strArg, p4, p5, p6);
 				break;
 			}
 			case 24:
 				if (OnQueryUserInfo != null)
 				{
 					int intArg6 = noticeMessage.intArg1;
-					string text11 = ((noticeMessage.custom != null) ? Encoding.UTF8.GetString(noticeMessage.custom, 0, noticeMessage.datalen) : "");
-					WXMemberInfo wXMemberInfo = Parse2MemberInfo(noticeMessage.strArg);
-					OnQueryUserInfo((GCloudVoiceCompleteCode)intArg6, text11, wXMemberInfo);
+					string p23 = ((noticeMessage.custom != null) ? Encoding.UTF8.GetString(noticeMessage.custom, 0, noticeMessage.datalen) : "");
+					WXMemberInfo p24 = Parse2MemberInfo(noticeMessage.strArg);
+					OnQueryUserInfo((GCloudVoiceCompleteCode)intArg6, p23, p24);
 				}
 				break;
 			case 23:
 				if (OnQueryWXMembers != null)
 				{
 					int intArg4 = noticeMessage.intArg1;
-					WXMemberInfo[] array7 = Parse2MemberInfos(noticeMessage.strArg);
-					string text9 = ((noticeMessage.custom != null) ? Encoding.UTF8.GetString(noticeMessage.custom, 0, noticeMessage.datalen) : "");
-					OnQueryWXMembers((GCloudVoiceCompleteCode)intArg4, text9, array7);
+					WXMemberInfo[] p18 = Parse2MemberInfos(noticeMessage.strArg);
+					string p19 = ((noticeMessage.custom != null) ? Encoding.UTF8.GetString(noticeMessage.custom, 0, noticeMessage.datalen) : "");
+					OnQueryWXMembers((GCloudVoiceCompleteCode)intArg4, p19, p18);
 				}
 				break;
 			case 26:
@@ -930,23 +930,23 @@ public class GCloudVoiceEngine : IGCloudVoice
 				{
 					break;
 				}
-				string text5 = "";
-				string text6 = "";
+				string p9 = "";
+				string p10 = "";
 				string strArg = noticeMessage.strArg;
-				int num4 = 0;
-				int num5 = 0;
+				int p11 = 0;
+				int p12 = 0;
 				if (noticeMessage.custom != null)
 				{
 					string[] array3 = Encoding.UTF8.GetString(noticeMessage.custom, 0, noticeMessage.datalen).Split('|');
 					if (array3.Length >= 4)
 					{
-						num4 = Convert.ToInt32(array3[0]);
-						num5 = Convert.ToInt32(array3[1]);
-						text6 = array3[2];
-						text5 = array3[3];
+						p11 = Convert.ToInt32(array3[0]);
+						p12 = Convert.ToInt32(array3[1]);
+						p10 = array3[2];
+						p9 = array3[3];
 					}
 				}
-				OnRealTimeTranslateText(text5, num5, text6, num4, strArg);
+				OnRealTimeTranslateText(p9, p12, p10, p11, strArg);
 				break;
 			}
 			case 31:
@@ -991,134 +991,134 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return result;
 	}
 
-	public override int JoinTeamRoom(string _1, int _1)
+	public override int JoinTeamRoom(string p1, int p2)
 	{
 		PrintLog("GCloudVoice_C# API: JoinTeamRoom");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_JoinTeamRoom(_1, _1);
+		int result = GCloudVoice_JoinTeamRoom(p1, p2);
 		PrintLog("GCloudVoice_C# API: JoinTeamRoom  nRet=" + result);
 		return result;
 	}
 
-	public override int JoinRangeRoom(string _1, int _1)
+	public override int JoinRangeRoom(string p1, int p2)
 	{
 		PrintLog("GCloudVoice_C# API: JoinRangeRoom");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_JoinRangeRoom(_1, _1);
+		int result = GCloudVoice_JoinRangeRoom(p1, p2);
 		PrintLog("GCloudVoice_C# API: JoinRangeRoom  nRet=" + result);
 		return result;
 	}
 
-	public override int JoinTeamRoom(string _1, string _1, int _1, int _1)
+	public override int JoinTeamRoom(string p1, string p2, int p3, int p4)
 	{
-		PrintLog("GCloudVoice_C# API: JoinTeamRoom mstimeout:" + _1);
+		PrintLog("GCloudVoice_C# API: JoinTeamRoom mstimeout:" + p4);
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_JoinTeamRoom_Token(_1, _1, _1, _1);
+		int result = GCloudVoice_JoinTeamRoom_Token(p1, p2, p3, p4);
 		PrintLog("GCloudVoice_C# API: JoinTeamRoom  nRet=" + result);
 		return result;
 	}
 
-	public override int JoinNationalRoom(string _1, GCloudVoiceRole _1, int _1)
+	public override int JoinNationalRoom(string p1, GCloudVoiceRole p2, int p3)
 	{
 		PrintLog("GCloudVoice_C# API: JoinNationalRoom");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_JoinNationalRoom(_1, (int)_1, _1);
+		int result = GCloudVoice_JoinNationalRoom(p1, (int)p2, p3);
 		PrintLog("GCloudVoice_C# API: JoinNationalRoom  nRet=" + result);
 		return result;
 	}
 
-	public override int ChangeRole(GCloudVoiceRole _1, string _1 = "")
+	public override int ChangeRole(GCloudVoiceRole p1, string p2 = "")
 	{
 		PrintLog("GCloudVoice_C# API: ChangeRole");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_ChangeRole((int)_1, _1);
+		int result = GCloudVoice_ChangeRole((int)p1, p2);
 		PrintLog("GCloudVoice_C# API: GCloudVoice_ChangeRole  nRet=" + result);
 		return result;
 	}
 
-	public override int JoinNationalRoom(string _1, string _1, int _1, GCloudVoiceRole _1, int _1)
+	public override int JoinNationalRoom(string p1, string p2, int p3, GCloudVoiceRole p4, int p5)
 	{
 		PrintLog("GCloudVoice_C# API: JoinNationalRoom");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_JoinNationalRoom_Token(_1, (int)_1, _1, _1, _1);
+		int result = GCloudVoice_JoinNationalRoom_Token(p1, (int)p4, p2, p3, p5);
 		PrintLog("GCloudVoice_C# API: JoinNationalRoom  nRet=" + result);
 		return result;
 	}
 
-	public override int QuitRoom(string _1, int _1)
+	public override int QuitRoom(string p1, int p2)
 	{
 		PrintLog("GCloudVoice_C# API: QuitRoom");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_QuitRoom(_1, _1);
+		int result = GCloudVoice_QuitRoom(p1, p2);
 		PrintLog("GCloudVoice_C# API: QuitRoom  nRet=" + result);
 		return result;
 	}
 
-	public override int JoinTeamRoom_Scenes(string _1, string _1, int _1)
+	public override int JoinTeamRoom_Scenes(string p1, string p2, int p3)
 	{
-		PrintLog("GCloudVoice_C# API: JoinTeamRoom_Scenes mstimeout:" + _1);
+		PrintLog("GCloudVoice_C# API: JoinTeamRoom_Scenes mstimeout:" + p3);
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_JoinTeamRoom_Scenes(_1, _1, _1);
+		int result = GCloudVoice_JoinTeamRoom_Scenes(p1, p2, p3);
 		PrintLog("GCloudVoice_C# API: JoinTeamRoom_Scenes  nRet=" + result);
 		return result;
 	}
 
-	public override int JoinRangeRoom_Scenes(string _1, string _1, int _1)
+	public override int JoinRangeRoom_Scenes(string p1, string p2, int p3)
 	{
-		PrintLog("GCloudVoice_C# API: JoinRangeRoom_Scenes mstimeout:" + _1);
+		PrintLog("GCloudVoice_C# API: JoinRangeRoom_Scenes mstimeout:" + p3);
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_JoinRangeRoom_Scenes(_1, _1, _1);
+		int result = GCloudVoice_JoinRangeRoom_Scenes(p1, p2, p3);
 		PrintLog("GCloudVoice_C# API: JoinRangeRoom_Scenes  nRet=" + result);
 		return result;
 	}
 
-	public override int JoinNationalRoom_Scenes(string _1, string _1, GCloudVoiceRole _1, int _1)
+	public override int JoinNationalRoom_Scenes(string p1, string p2, GCloudVoiceRole p3, int p4)
 	{
 		PrintLog("GCloudVoice_C# API: JoinNationalRoom_Scenes");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_JoinNationalRoom_Scenes(_1, _1, (int)_1, _1);
+		int result = GCloudVoice_JoinNationalRoom_Scenes(p1, p2, (int)p3, p4);
 		PrintLog("GCloudVoice_C# API: JoinNationalRoom_Scenes  nRet=" + result);
 		return result;
 	}
 
-	public override int QuitRoom_Scenes(string _1, int _1)
+	public override int QuitRoom_Scenes(string p1, int p2)
 	{
 		PrintLog("GCloudVoice_C# API: QuitRoom_Scenes");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_QuitRoom_Scenes(_1, _1);
+		int result = GCloudVoice_QuitRoom_Scenes(p1, p2);
 		PrintLog("GCloudVoice_C# API: QuitRoom_Scenes  nRet=" + result);
 		return result;
 	}
@@ -1171,86 +1171,86 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return result;
 	}
 
-	public override int EnableRoomMicrophone(string _1, bool _1)
+	public override int EnableRoomMicrophone(string p1, bool p2)
 	{
 		PrintLog("GCloudVoice_C# API: EnableRoomMicrophone");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_EnableRoomMicrophone(_1, _1);
+		int result = GCloudVoice_EnableRoomMicrophone(p1, p2);
 		PrintLog("GCloudVoice_C# API: EnableRoomMicrophone  nRet=" + result);
 		return result;
 	}
 
-	public override int EnableRoomSpeaker(string _1, bool _1)
+	public override int EnableRoomSpeaker(string p1, bool p2)
 	{
 		PrintLog("GCloudVoice_C# API: EnableRoomSpeaker");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_EnableRoomSpeaker(_1, _1);
+		int result = GCloudVoice_EnableRoomSpeaker(p1, p2);
 		PrintLog("GCloudVoice_C# API: EnableRoomSpeaker  nRet=" + result);
 		return result;
 	}
 
-	public override int EnableMultiRoom(bool _1)
+	public override int EnableMultiRoom(bool p1)
 	{
 		PrintLog("GCloudVoice_C# API: EnableMultiRoom");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_EnableMultiRoom(_1);
+		int result = GCloudVoice_EnableMultiRoom(p1);
 		PrintLog("GCloudVoice_C# API: EnableMultiRoom  nRet=" + result);
 		return result;
 	}
 
-	public override int UpdateCoordinate(string _1, long _1, long _1, long _1, long _1)
+	public override int UpdateCoordinate(string p1, long p2, long p3, long p4, long p5)
 	{
 		PrintLog("GCloudVoice_C# API: UpdateCoordinate");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_UpdateCoordinate(_1, _1, _1, _1, _1);
+		int result = GCloudVoice_UpdateCoordinate(p1, p2, p3, p4, p5);
 		PrintLog("GCloudVoice_C# API: UpdateCoordinate  nRet=" + result);
 		return result;
 	}
 
-	public override int ApplyMessageKey(int _1)
+	public override int ApplyMessageKey(int p1)
 	{
 		PrintLog("GCloudVoice_C# API: ApplyMessageKey");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_ApplyMessageKey(_1);
+		int result = GCloudVoice_ApplyMessageKey(p1);
 		PrintLog("GCloudVoice_C# API: ApplyMessageKey  nRet=" + result);
 		return result;
 	}
 
-	public override int ApplyMessageKey(string _1, int _1, int _1)
+	public override int ApplyMessageKey(string p1, int p2, int p3)
 	{
 		PrintLog("GCloudVoice_C# API: ApplyMessageKey");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_ApplyMessageKey_Token(_1, _1, _1);
+		int result = GCloudVoice_ApplyMessageKey_Token(p1, p2, p3);
 		PrintLog("GCloudVoice_C# API: ApplyMessageKey  nRet=" + result);
 		return result;
 	}
 
-	public override int StartRecording(string _1)
+	public override int StartRecording(string p1)
 	{
 		PrintLog("GCloudVoice_C# API: StartRecording");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_StartRecording(_1, _1: false);
+		int result = GCloudVoice_StartRecording(p1, p2: false);
 		PrintLog("GCloudVoice_C# API: StartRecording  nRet=" + result);
 		return result;
 	}
@@ -1267,62 +1267,62 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return result;
 	}
 
-	public override int UploadRecordedFile(string _1, int _1)
+	public override int UploadRecordedFile(string p1, int p2)
 	{
 		PrintLog("GCloudVoice_C# API: UploadRecordedFile");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_UploadRecordedFile(_1, _1, _1: false);
+		int result = GCloudVoice_UploadRecordedFile(p1, p2, p3: false);
 		PrintLog("GCloudVoice_C# API: UploadRecordedFile  nRet=" + result);
 		return result;
 	}
 
-	public override int DownloadRecordedFile(string _1, string _1, int _1)
+	public override int DownloadRecordedFile(string p1, string p2, int p3)
 	{
 		PrintLog("GCloudVoice_C# API: DownloadRecordedFile");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_DownloadRecordedFile(_1, _1, _1, _1: false);
+		int result = GCloudVoice_DownloadRecordedFile(p1, p2, p3, p4: false);
 		PrintLog("GCloudVoice_C# API: DownloadRecordedFile  nRet=" + result);
 		return result;
 	}
 
-	public override int UploadRecordedFile(string _1, int _1, bool _1)
+	public override int UploadRecordedFile(string p1, int p2, bool p3)
 	{
 		PrintLog("GCloudVoice_C# API: UploadRecordedFile");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_UploadRecordedFile(_1, _1, _1);
+		int result = GCloudVoice_UploadRecordedFile(p1, p2, p3);
 		PrintLog("GCloudVoice_C# API: UploadRecordedFile  nRet=" + result);
 		return result;
 	}
 
-	public override int DownloadRecordedFile(string _1, string _1, int _1, bool _1)
+	public override int DownloadRecordedFile(string p1, string p2, int p3, bool p4)
 	{
 		PrintLog("GCloudVoice_C# API: DownloadRecordedFile");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_DownloadRecordedFile(_1, _1, _1, _1);
+		int result = GCloudVoice_DownloadRecordedFile(p1, p2, p3, p4);
 		PrintLog("GCloudVoice_C# API: DownloadRecordedFile  nRet=" + result);
 		return result;
 	}
 
-	public override int PlayRecordedFile(string _1)
+	public override int PlayRecordedFile(string p1)
 	{
 		PrintLog("GCloudVoice_C# API: PlayRecordedFile");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_PlayRecordedFile(_1);
+		int result = GCloudVoice_PlayRecordedFile(p1);
 		PrintLog("GCloudVoice_C# API: PlayRecordedFile  nRet=" + result);
 		return result;
 	}
@@ -1339,63 +1339,63 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return result;
 	}
 
-	public override int SpeechToText(string _1, int _1 = 0, int _1 = 6000)
+	public override int SpeechToText(string p1, int p2 = 0, int p3 = 6000)
 	{
 		PrintLog("GCloudVoice_C# API: SpeechToText");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_SpeechToText(_1, _1, _1);
+		int result = GCloudVoice_SpeechToText(p1, p2, p3);
 		PrintLog("GCloudVoice_C# API: SpeechToText  nRet=" + result);
 		return result;
 	}
 
-	public override int SpeechToText(string _1, string _1, int _1, int _1 = 0, int _1 = 6000)
+	public override int SpeechToText(string p1, string p2, int p3, int p4 = 0, int p5 = 6000)
 	{
 		PrintLog("GCloudVoice_C# API: SpeechToText");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_SpeechToText_Token(_1, _1, _1, _1, _1);
+		int result = GCloudVoice_SpeechToText_Token(p1, p2, p3, p4, p5);
 		PrintLog("GCloudVoice_C# API: SpeechToText  nRet=" + result);
 		return result;
 	}
 
-	public override int ForbidMemberVoice(int _1, bool _1, string _1 = "")
+	public override int ForbidMemberVoice(int p1, bool p2, string p3 = "")
 	{
 		PrintLog("GCloudVoice_C# API: ForbidMemberVoice");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_ForbidMemberVoice(_1, _1, _1);
+		int result = GCloudVoice_ForbidMemberVoice(p1, p2, p3);
 		PrintLog("GCloudVoice_C# API: ForbidMemberVoice  nRet=" + result);
 		return result;
 	}
 
-	public override int EnableLog(bool _1)
+	public override int EnableLog(bool p1)
 	{
 		PrintLog("GCloudVoice_C# API: EnableLog");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_EnableLog(_1);
-		bPrintLog = _1;
+		int result = GCloudVoice_EnableLog(p1);
+		bPrintLog = p1;
 		PrintLog("GCloudVoice_C# API: EnableLog  nRet=" + result);
 		return result;
 	}
 
-	public override int SetDataFree(bool _1)
+	public override int SetDataFree(bool p1)
 	{
 		PrintLog("GCloudVoice_C# API: SetDataFree");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_SetDataFree(_1);
+		int result = GCloudVoice_SetDataFree(p1);
 		PrintLog("GCloudVoice_C# API: SetDataFree  nRet=" + result);
 		return result;
 	}
@@ -1407,19 +1407,19 @@ public class GCloudVoiceEngine : IGCloudVoice
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_GetMicLevel(_1: true);
+		int result = GCloudVoice_GetMicLevel(p1: true);
 		PrintLog("GCloudVoice_C# API: GetMicLevel  nRet=" + result);
 		return result;
 	}
 
-	public override int GetMicLevel(bool _1)
+	public override int GetMicLevel(bool p1)
 	{
 		PrintLog("GCloudVoice_C# API: GetMicLevel");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_GetMicLevel(_1);
+		int result = GCloudVoice_GetMicLevel(p1);
 		PrintLog("GCloudVoice_C# API: GetMicLevel  nRet=" + result);
 		return result;
 	}
@@ -1436,14 +1436,14 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return result;
 	}
 
-	public override int SetSpeakerVolume(int _1)
+	public override int SetSpeakerVolume(int p1)
 	{
 		PrintLog("GCloudVoice_C# API: SetSpeakerVolume");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_SetSpeakerVolume(_1);
+		int result = GCloudVoice_SetSpeakerVolume(p1);
 		PrintLog("GCloudVoice_C# API: SetSpeakerVolume  nRet=" + result);
 		return result;
 	}
@@ -1460,62 +1460,62 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return result;
 	}
 
-	public override int GetFileParam(string _1, int[] _1, float[] _1)
+	public override int GetFileParam(string p1, int[] p2, float[] p3)
 	{
 		PrintLog("GCloudVoice_C# API: GetFileParam");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_GetFileParam(_1, _1, _1);
+		int result = GCloudVoice_GetFileParam(p1, p2, p3);
 		PrintLog("GCloudVoice_C# API: GetFileParam  nRet=" + result);
 		return result;
 	}
 
-	public override int invoke(uint _1, uint _1, uint _1, uint[] _1)
+	public override int invoke(uint p1, uint p2, uint p3, uint[] p4)
 	{
 		PrintLog("GCloudVoice_C# API: invoke");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_invoke(_1, _1, _1, _1);
+		int result = GCloudVoice_invoke(p1, p2, p3, p4);
 		PrintLog("GCloudVoice_C# API: invoke  nRet=" + result);
 		return result;
 	}
 
-	public override int EnableSpeakerOn(bool _1)
+	public override int EnableSpeakerOn(bool p1)
 	{
 		PrintLog("GCloudVoice_C# API: EnableSpeakerOn");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_EnableSpeakerOn(_1);
+		int result = GCloudVoice_EnableSpeakerOn(p1);
 		PrintLog("GCloudVoice_C# API: GCloudVoice_EnableSpeakerOn  nRet=" + result);
 		return result;
 	}
 
-	public override int SetMicVolume(int _1)
+	public override int SetMicVolume(int p1)
 	{
 		PrintLog("GCloudVoice_C# API: SetMicVol");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_SetMicVol(_1);
+		int result = GCloudVoice_SetMicVol(p1);
 		PrintLog("GCloudVoice_C# API: GCloudVoice_SetMicVol  nRet=" + result);
 		return result;
 	}
 
-	public override int SetVoiceEffects(SoundEffects _1)
+	public override int SetVoiceEffects(SoundEffects p1)
 	{
 		PrintLog("GCloudVoice_C# API: SetVoiceEffects");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_SetVoiceEffects((int)_1);
+		int result = GCloudVoice_SetVoiceEffects((int)p1);
 		PrintLog("GCloudVoice_C# API: SetVoiceEffects  nRet=" + result);
 		return result;
 	}
@@ -1529,14 +1529,14 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return GCloudVoice_IsSpeaking();
 	}
 
-	public override int EnableReverb(bool _1)
+	public override int EnableReverb(bool p1)
 	{
 		PrintLog("GCloudVoice_C# API: EnableReverb");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_EnableReverb(_1);
+		int result = GCloudVoice_EnableReverb(p1);
 		PrintLog("GCloudVoice_C# API: GCloudVoice_EnableReverb  nRet=" + result);
 		return result;
 	}
@@ -1546,14 +1546,14 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return GCloudVoice_GetInstance();
 	}
 
-	public override int SetReverbMode(int _1)
+	public override int SetReverbMode(int p1)
 	{
 		PrintLog("GCloudVoice_C# API: SetReverbMode");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_SetReverbMode(_1);
+		int result = GCloudVoice_SetReverbMode(p1);
 		PrintLog("GCloudVoice_C# API: GCloudVoice_SetReverbMode  nRet=" + result);
 		return result;
 	}
@@ -1570,14 +1570,14 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return result;
 	}
 
-	public override int SetBGMPath(string _1)
+	public override int SetBGMPath(string p1)
 	{
 		PrintLog("GCloudVoice_C# API: SetBGMPath");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_SetBGMPath(_1);
+		int result = GCloudVoice_SetBGMPath(p1);
 		PrintLog("GCloudVoice_C# API: GCloudVoice_SetBGMPath nRet = " + result);
 		return result;
 	}
@@ -1630,14 +1630,14 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return result;
 	}
 
-	public override int SetBGMVol(int _1)
+	public override int SetBGMVol(int p1)
 	{
 		PrintLog("GCloudVoice_C# API: SetBGMVol");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_SetBGMVol(_1);
+		int result = GCloudVoice_SetBGMVol(p1);
 		PrintLog("GCloudVoice_C# API: GCloudVoice_SetBGMVol nRet = " + result);
 		return result;
 	}
@@ -1651,26 +1651,26 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return GCloudVoice_GetBGMPlayState();
 	}
 
-	public override int EnableNativeBGMPlay(bool _1)
+	public override int EnableNativeBGMPlay(bool p1)
 	{
 		PrintLog("GCloudVoice_C# API: GetVoiceIdentify");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_EnableNativeBGMPlay(_1);
+		int result = GCloudVoice_EnableNativeBGMPlay(p1);
 		PrintLog("GCloudVoice_C# API: GCloudVoice_EnableNativeBGMPlay nRet = " + result);
 		return result;
 	}
 
-	public override int SetBitRate(int _1)
+	public override int SetBitRate(int p1)
 	{
 		PrintLog("GCloudVoice_C# API: SetBitRate");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_SetBitRate(_1);
+		int result = GCloudVoice_SetBitRate(p1);
 		PrintLog("GCloudVoice_C# API: GCloudVoice_SetBitRate nRet = " + result);
 		return result;
 	}
@@ -1687,12 +1687,12 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return result;
 	}
 
-	public override void EnableBluetoothSCO(bool _1)
+	public override void EnableBluetoothSCO(bool p1)
 	{
 		PrintLog("GCloudVoice_C# API: EnableBluetoothSCO");
 		if (bInit)
 		{
-			GCloudVoice_EnableBluetoothSCO(_1);
+			GCloudVoice_EnableBluetoothSCO(p1);
 		}
 	}
 
@@ -1706,13 +1706,13 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return GCloudVoice_CheckDeviceMuteState();
 	}
 
-	public override int SetAudience(int[] _1, string _1 = "")
+	public override int SetAudience(int[] p1, string p2 = "")
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_SetAudience(_1, _1.Length, _1);
+		return GCloudVoice_SetAudience(p1, p1.Length, p2);
 	}
 
 	public override int GetMicState()
@@ -1742,99 +1742,99 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return GCloudVoice_GetMuteResult();
 	}
 
-	public override int JoinTeamRoom_Token(string _1, string _1, int _1, int _1)
+	public override int JoinTeamRoom_Token(string p1, string p2, int p3, int p4)
 	{
-		PrintLog("GCloudVoice_C# API: JoinTeamRoom_Token mstimeout:" + _1);
+		PrintLog("GCloudVoice_C# API: JoinTeamRoom_Token mstimeout:" + p4);
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_JoinTeamRoom_Token(_1, _1, _1, _1);
+		int result = GCloudVoice_JoinTeamRoom_Token(p1, p2, p3, p4);
 		PrintLog("GCloudVoice_C# API: JoinTeamRoom_Token  nRet=" + result);
 		return result;
 	}
 
-	public override int JoinNationalRoom_Token(string _1, string _1, int _1, GCloudVoiceRole _1, int _1)
+	public override int JoinNationalRoom_Token(string p1, string p2, int p3, GCloudVoiceRole p4, int p5)
 	{
 		PrintLog("GCloudVoice_C# API: JoinNationalRoom_Token");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_JoinNationalRoom_Token(_1, (int)_1, _1, _1, _1);
+		int result = GCloudVoice_JoinNationalRoom_Token(p1, (int)p4, p2, p3, p5);
 		PrintLog("GCloudVoice_C# API: JoinNationalRoom_Token  nRet=" + result);
 		return result;
 	}
 
-	public override int ApplyMessageKey_Token(string _1, int _1, int _1)
+	public override int ApplyMessageKey_Token(string p1, int p2, int p3)
 	{
 		PrintLog("GCloudVoice_C# API: ApplyMessageKey_Token");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_ApplyMessageKey_Token(_1, _1, _1);
+		int result = GCloudVoice_ApplyMessageKey_Token(p1, p2, p3);
 		PrintLog("GCloudVoice_C# API: ApplyMessageKey_Token  nRet=" + result);
 		return result;
 	}
 
-	public override int SpeechToText_Token(string _1, string _1, int _1, int _1 = 0, int _1 = 6000)
+	public override int SpeechToText_Token(string p1, string p2, int p3, int p4 = 0, int p5 = 6000)
 	{
 		PrintLog("GCloudVoice_C# API: SpeechToText_Token");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_SpeechToText_Token(_1, _1, _1, _1, _1);
+		int result = GCloudVoice_SpeechToText_Token(p1, p2, p3, p4, p5);
 		PrintLog("GCloudVoice_C# API: SpeechToText_Token  nRet=" + result);
 		return result;
 	}
 
-	public override int SetReportBufferTime(int _1)
+	public override int SetReportBufferTime(int p1)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		GCloudVoice_SetReportBufferTime(_1);
+		GCloudVoice_SetReportBufferTime(p1);
 		return 0;
 	}
 
-	public override int SetReportedPlayerInfo(string[] _1, int[] _1, int _1)
+	public override int SetReportedPlayerInfo(string[] p1, int[] p2, int p3)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_SetReportedPlayerInfo(_1, _1, _1);
+		return GCloudVoice_SetReportedPlayerInfo(p1, p2, p3);
 	}
 
-	public override int ReportPlayer(string[] _1, int _1, string _1)
+	public override int ReportPlayer(string[] p1, int p2, string p3)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_ReportPlayer(_1, _1, _1);
+		return GCloudVoice_ReportPlayer(p1, p2, p3);
 	}
 
-	public override int GetRoomMembers(string _1, RoomMembers[] _1, int _1)
+	public override int GetRoomMembers(string p1, RoomMembers[] p2, int p3)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		if (_1 == null || _1 == -1)
+		if (p2 == null || p3 == -1)
 		{
-			return GCloudVoice_GetRoomMembers(_1, null, -1);
+			return GCloudVoice_GetRoomMembers(p1, null, -1);
 		}
-		int num = GCloudVoice_GetRoomMembers(_1, membersBuf, membersBufLen);
+		int num = GCloudVoice_GetRoomMembers(p1, membersBuf, membersBufLen);
 		int num2 = 0;
 		int num3 = 0;
 		int num4 = 0;
 		num2 = BitConverter.ToInt32(membersBuf, num3);
 		num3 += 4;
-		for (int i = 0; i < num && i < _1; i++)
+		for (int i = 0; i < num && i < p3; i++)
 		{
 			if (num3 >= membersBufLen)
 			{
@@ -1844,23 +1844,23 @@ public class GCloudVoiceEngine : IGCloudVoice
 			{
 				break;
 			}
-			_1[i].memberid = BitConverter.ToInt32(membersBuf, num3);
+			p2[i].memberid = BitConverter.ToInt32(membersBuf, num3);
 			num3 += 4;
 			num4 = BitConverter.ToInt32(membersBuf, num3);
 			num3 += 4;
-			_1[i].openid = Encoding.Default.GetString(membersBuf, num3, num4);
+			p2[i].openid = Encoding.Default.GetString(membersBuf, num3, num4);
 			num3 += num4;
 		}
 		return num;
 	}
 
-	public override int EnableCivilVoice(bool _1)
+	public override int EnableCivilVoice(bool p1)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_EnableCivilVoice(_1);
+		return GCloudVoice_EnableCivilVoice(p1);
 	}
 
 	public override int StartSaveVoice()
@@ -1881,31 +1881,31 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return GCloudVoice_StopSaveVoice();
 	}
 
-	public override int SetRecSaveTs(int _1)
+	public override int SetRecSaveTs(int p1)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_SetRecSaveTs(_1);
+		return GCloudVoice_SetRecSaveTs(p1);
 	}
 
-	public override int SetPlayFileIndex(string _1, int _1)
+	public override int SetPlayFileIndex(string p1, int p2)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_SetPlayFileIndex(_1, _1);
+		return GCloudVoice_SetPlayFileIndex(p1, p2);
 	}
 
-	public override int StartPlaySaveVoiceTs(int _1)
+	public override int StartPlaySaveVoiceTs(int p1)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_StartPlaySaveVoiceTs(_1);
+		return GCloudVoice_StartPlaySaveVoiceTs(p1);
 	}
 
 	public override int StopPlaySaveVoice()
@@ -1917,50 +1917,50 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return GCloudVoice_StopPlaySaveVoice();
 	}
 
-	public override int DelAllSaveVoiceFile(string _1, int _1)
+	public override int DelAllSaveVoiceFile(string p1, int p2)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_DelAllSaveVoiceFile(_1, _1);
+		return GCloudVoice_DelAllSaveVoiceFile(p1, p2);
 	}
 
-	public override int SpeechTranslate(string _1, SpeechLanguageType _1, SpeechLanguageType _1, SpeechTranslateType _1, int _1)
+	public override int SpeechTranslate(string p1, SpeechLanguageType p2, SpeechLanguageType p3, SpeechTranslateType p4, int p5)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_SpeechTranslate(_1, (int)_1, (int)_1, (int)_1, _1);
+		return GCloudVoice_SpeechTranslate(p1, (int)p2, (int)p3, (int)p4, p5);
 	}
 
-	public override int TextToSpeech(string _1, SpeechLanguageType _1, STTVoiceType _1, int _1)
+	public override int TextToSpeech(string p1, SpeechLanguageType p2, STTVoiceType p3, int p4)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_TextToSpeech(_1, (int)_1, (int)_1, _1);
+		return GCloudVoice_TextToSpeech(p1, (int)p2, (int)p3, p4);
 	}
 
-	public override int TextTranslate(string _1, SpeechLanguageType _1, SpeechLanguageType _1, int _1)
+	public override int TextTranslate(string p1, SpeechLanguageType p2, SpeechLanguageType p3, int p4)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_TextTranslate(_1, (int)_1, (int)_1, _1);
+		return GCloudVoice_TextTranslate(p1, (int)p2, (int)p3, p4);
 	}
 
-	public override int RSTSStartRecording(SpeechLanguageType _1, SpeechLanguageType[] _1, int _1, SpeechTranslateType _1, int _1)
+	public override int RSTSStartRecording(SpeechLanguageType p1, SpeechLanguageType[] p2, int p3, SpeechTranslateType p4, int p5)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int[] array = Array.ConvertAll(_1, (SpeechLanguageType result) => (int)result);
-		return GCloudVoice_RSTSStartRecording((int)_1, array, _1, (int)_1, _1);
+		int[] p6 = Array.ConvertAll(p2, (SpeechLanguageType result) => (int)result);
+		return GCloudVoice_RSTSStartRecording((int)p1, p6, p3, (int)p4, p5);
 	}
 
 	public override int RSTSStopRecording()
@@ -1972,77 +1972,77 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return GCloudVoice_RSTSStopRecording();
 	}
 
-	public override int EnableTranslate(string _1, bool _1, SpeechLanguageType _1, RealTimeTranslateType _1)
+	public override int EnableTranslate(string p1, bool p2, SpeechLanguageType p3, RealTimeTranslateType p4)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_EnableTranslate(_1, _1, (int)_1, (int)_1);
+		return GCloudVoice_EnableTranslate(p1, p2, (int)p3, (int)p4);
 	}
 
-	public override int EnableWXMiniApp(string _1, bool _1)
+	public override int EnableWXMiniApp(string p1, bool p2)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_EnableWXMiniApp(_1, _1);
+		return GCloudVoice_EnableWXMiniApp(p1, p2);
 	}
 
-	public override int UpdateSelfInfo(string _1, string _1)
+	public override int UpdateSelfInfo(string p1, string p2)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_UpdateSelfInfo(_1, _1);
+		return GCloudVoice_UpdateSelfInfo(p1, p2);
 	}
 
-	public override int QueryWXMembers(string _1)
+	public override int QueryWXMembers(string p1)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_QueryWXMembers(_1);
+		return GCloudVoice_QueryWXMembers(p1);
 	}
 
-	public override int QueryUserInfo(string _1, int _1, string _1)
+	public override int QueryUserInfo(string p1, int p2, string p3)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_QueryUserInfo(_1, _1, _1);
+		return GCloudVoice_QueryUserInfo(p1, p2, p3);
 	}
 
-	public string ToBase64String(string _1)
+	public string ToBase64String(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return "";
 		}
-		return Convert.ToBase64String(Encoding.UTF8.GetBytes(_1));
+		return Convert.ToBase64String(Encoding.UTF8.GetBytes(p1));
 	}
 
-	public string UnBase64String(string _1)
+	public string UnBase64String(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return "";
 		}
-		byte[] bytes = Convert.FromBase64String(_1);
+		byte[] bytes = Convert.FromBase64String(p1);
 		return Encoding.UTF8.GetString(bytes);
 	}
 
-	public WXMemberInfo[] Parse2MemberInfos(string _1)
+	public WXMemberInfo[] Parse2MemberInfos(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return null;
 		}
-		string[] array = _1.Split('$');
+		string[] array = p1.Split('$');
 		int num = array.Length / 3;
 		WXMemberInfo[] array2 = new WXMemberInfo[num];
 		for (int i = 0; i < num; i++)
@@ -2056,13 +2056,13 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return array2;
 	}
 
-	public WXMemberInfo Parse2MemberInfo(string _1)
+	public WXMemberInfo Parse2MemberInfo(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return null;
 		}
-		string[] array = _1.Split('$');
+		string[] array = p1.Split('$');
 		return new WXMemberInfo
 		{
 			memberID = Convert.ToInt32(UnBase64String(array[0])),
@@ -2071,98 +2071,98 @@ public class GCloudVoiceEngine : IGCloudVoice
 		};
 	}
 
-	public override int SetCivilBinPath(string _1)
+	public override int SetCivilBinPath(string p1)
 	{
 		PrintLog("GCloudVoice_C# API: SetCivilBinPath");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_SetCivilBinPath(_1);
+		int result = GCloudVoice_SetCivilBinPath(p1);
 		PrintLog("GCloudVoice_C# API: SetCivilBinPath nRet = " + result);
 		return result;
 	}
 
-	public override int SetPlayerVolume(string _1, uint _1)
+	public override int SetPlayerVolume(string p1, uint p2)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_SetPlayerVolume(_1, _1);
+		return GCloudVoice_SetPlayerVolume(p1, p2);
 	}
 
-	public override int GetPlayerVolume(string _1)
+	public override int GetPlayerVolume(string p1)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_GetPlayerVolume(_1);
+		return GCloudVoice_GetPlayerVolume(p1);
 	}
 
-	public override int EnableKeyWordsDetect(bool _1)
+	public override int EnableKeyWordsDetect(bool p1)
 	{
 		PrintLog("GCloudVoice_C# API: EnableKeyWordsDetect");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		int result = GCloudVoice_EnableKeyWordsDetect(_1);
+		int result = GCloudVoice_EnableKeyWordsDetect(p1);
 		Debug.Log("GCloudVoice_C# API: EnableKeyWordsDetect nRet = " + result);
 		return result;
 	}
 
-	public override int EnableMagicVoice(string _1, string _1, bool _1)
+	public override int EnableMagicVoice(string p1, string p2, bool p3)
 	{
 		PrintLog("GCloudVoice_C# API: EnableMagicVoice");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		if (string.IsNullOrEmpty(_1) || string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1) || string.IsNullOrEmpty(p2))
 		{
 			PrintLog("The parameter roomName or magicType is Null or empty.");
 			return 4097;
 		}
-		int num = GCloudVoice_EnableMagicVoice(_1, _1, _1);
-		PrintLog($"EnableMagicVoice roomName: {_1} enable: {_1} magicType: {_1} ret: {num}");
+		int num = GCloudVoice_EnableMagicVoice(p1, p2, p3);
+		PrintLog($"EnableMagicVoice roomName: {p1} enable: {p3} magicType: {p2} ret: {num}");
 		return num;
 	}
 
-	public override int EnableRecvMagicVoice(string _1, bool _1)
+	public override int EnableRecvMagicVoice(string p1, bool p2)
 	{
 		PrintLog("GCloudVoice_C# API: EnableRecvMagicVoice");
 		if (!bInit)
 		{
 			return 4105;
 		}
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			PrintLog("The parameter roomName or magicType is Null or empty.");
 			return 4097;
 		}
-		int num = GCloudVoice_EnableRecvMagicVoice(_1, _1);
-		PrintLog($"EnableRecvMagicVoice roomName: {_1} enable: {_1}ret: {num}");
+		int num = GCloudVoice_EnableRecvMagicVoice(p1, p2);
+		PrintLog($"EnableRecvMagicVoice roomName: {p1} enable: {p2}ret: {num}");
 		return num;
 	}
 
-	public override int SetReporterInfoForAbord(int[] _1, int _1)
+	public override int SetReporterInfoForAbord(int[] p1, int p2)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_SetReporterInfoForAbord(_1, _1);
+		return GCloudVoice_SetReporterInfoForAbord(p1, p2);
 	}
 
-	public override int TextToStreamSpeechStart(string _1, string _1, int _1)
+	public override int TextToStreamSpeechStart(string p1, string p2, int p3)
 	{
 		if (!bInit)
 		{
 			return 4105;
 		}
-		return GCloudVoice_TextToStreamSpeechStart(_1, _1, _1);
+		return GCloudVoice_TextToStreamSpeechStart(p1, p2, p3);
 	}
 
 	public override int TextToStreamSpeechStop()
@@ -2189,13 +2189,13 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return num;
 	}
 
-	public override int CloseMic_Count(bool _1 = false)
+	public override int CloseMic_Count(bool p1 = false)
 	{
 		lock (lockObj)
 		{
 		}
 		int result = 0;
-		if (_1)
+		if (p1)
 		{
 			micCount = 0;
 			result = CloseMic();
@@ -2229,13 +2229,13 @@ public class GCloudVoiceEngine : IGCloudVoice
 		return num;
 	}
 
-	public override int CloseSpeaker_Count(bool _1 = false)
+	public override int CloseSpeaker_Count(bool p1 = false)
 	{
 		lock (lockObj)
 		{
 		}
 		int result = 0;
-		if (_1)
+		if (p1)
 		{
 			spkCount = 0;
 			result = CloseSpeaker();

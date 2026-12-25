@@ -26,15 +26,15 @@ public sealed class PreviewRewardWithCondItemUIController : UIControllerBase
 	[AutoBind("./ExpiredState", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_expiredState;
 
-	public void ShowView(BagItemWithGotState _1, string _1, bool _1 = true, bool _1 = false)
+	public void ShowView(BagItemWithGotState p1, string p2, bool p3 = true, bool p4 = false)
 	{
 		if (m_itemCtrl == null)
 		{
 			m_itemCtrl = CommonItemIconUIController.CreateItemIcon(m_itemDummyObj.transform, null);
 			m_itemCtrl.RegisterDefaultItemClick();
 		}
-		m_itemCtrl.SetItemInfo(_1, _1);
-		if (_1.IsGot)
+		m_itemCtrl.SetItemInfo(p1, p3);
+		if (p1.IsGot)
 		{
 			m_itemCtrl.ShowTakenState();
 		}
@@ -42,10 +42,10 @@ public sealed class PreviewRewardWithCondItemUIController : UIControllerBase
 		{
 			m_itemCtrl.ShowNorState();
 		}
-		m_itemNameText.text = UIUtility.GetItemName(_1.m_itemId, _1.m_type);
-		m_conditionText.SetTextSafely(_1);
+		m_itemNameText.text = UIUtility.GetItemName(p1.m_itemId, p1.m_type);
+		m_conditionText.SetTextSafely(p2);
 		m_itemStateCtrl.SetToUIStateExtra("Normal");
-		m_expiredState.SetToUIStateExtra(_1 ? "Expired" : "Normal");
+		m_expiredState.SetToUIStateExtra(p4 ? "Expired" : "Normal");
 	}
 
 	protected override void OnBindFiledsCompleted()

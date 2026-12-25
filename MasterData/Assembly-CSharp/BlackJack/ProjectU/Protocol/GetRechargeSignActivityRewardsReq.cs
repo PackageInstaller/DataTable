@@ -78,13 +78,13 @@ public sealed class GetRechargeSignActivityRewardsReq : IMessage<GetRechargeSign
 	}
 
 	[DebuggerNonUserCode]
-	public GetRechargeSignActivityRewardsReq(GetRechargeSignActivityRewardsReq _1)
+	public GetRechargeSignActivityRewardsReq(GetRechargeSignActivityRewardsReq p1)
 		: this()
 	{
-		InstanceId_ = _1.InstanceId_;
-		Id_ = _1.Id_;
-		Day_ = _1.Day_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceId_ = p1.InstanceId_;
+		Id_ = p1.Id_;
+		Day_ = p1.Day_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class GetRechargeSignActivityRewardsReq : IMessage<GetRechargeSign
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GetRechargeSignActivityRewardsReq);
+		return Equals(p1 as GetRechargeSignActivityRewardsReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GetRechargeSignActivityRewardsReq _1)
+	public bool Equals(GetRechargeSignActivityRewardsReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (Day != _1.Day)
+		if (Day != p1.Day)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class GetRechargeSignActivityRewardsReq : IMessage<GetRechargeSign
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(InstanceId);
 		}
 		if (Id != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Id);
 		}
 		if (Day != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Day);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Day);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class GetRechargeSignActivityRewardsReq : IMessage<GetRechargeSign
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GetRechargeSignActivityRewardsReq _1)
+	public void MergeFrom(GetRechargeSignActivityRewardsReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.InstanceId != 0L)
+			if (p1.InstanceId != 0L)
 			{
-				InstanceId = _1.InstanceId;
+				InstanceId = p1.InstanceId;
 			}
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.Day != 0)
+			if (p1.Day != 0)
 			{
-				Day = _1.Day;
+				Day = p1.Day;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			case 16u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 24u:
-				Day = _1.ReadInt32();
+				Day = p1.ReadInt32();
 				break;
 			}
 		}

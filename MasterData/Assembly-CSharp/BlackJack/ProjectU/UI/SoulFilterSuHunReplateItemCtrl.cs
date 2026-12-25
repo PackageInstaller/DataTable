@@ -27,12 +27,12 @@ public class SoulFilterSuHunReplateItemCtrl : UIControllerBase
 		m_suHunItemTipBtn.onClick.AddListener(TipButtonClick);
 	}
 
-	public void Show(int _1, ItemType _1, int _1)
+	public void Show(int p1, ItemType p2, int p3)
 	{
-		m_itemId = _1;
-		m_itemType = _1;
-		m_suHunItemIcon.sprite = AssetUtility.GetSprite(UIUtility.GetItemIcon(_1, _1));
-		m_suHunItemNum.text = _1.ToString();
+		m_itemId = p1;
+		m_itemType = p2;
+		m_suHunItemIcon.sprite = AssetUtility.GetSprite(UIUtility.GetItemIcon(p1, p2));
+		m_suHunItemNum.text = p3.ToString();
 	}
 
 	private void TipButtonClick()

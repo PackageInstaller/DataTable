@@ -5,45 +5,45 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillExtraActive : ActorSkillNonNormalAttackBase
 {
-	public ActorSkillExtraActive(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillExtraActive(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024eTC(BattleGrid p1, bool p2 = false, List<int> p3 = null)
 	{
 		List<BattleActorBase> list = new List<BattleActorBase>();
 		foreach (BattleActorBase skillPipeTarget in m_skillPipeTargetList)
 		{
-			if (skillPipeTarget is BattleActorChar battleActorChar && battleActorChar._0024lIC())
+			if (skillPipeTarget is BattleActorChar battleActorChar && battleActorChar._0024hJC())
 			{
-				if (battleActorChar._0024bGC(FightLogicFlag.FightLogicFlag_BanBeExtraActive))
+				if (battleActorChar._0024xhC(FightLogicFlag.FightLogicFlag_BanBeExtraActive))
 				{
-					_0024rdA()._0024Jab(battleActorChar, ProcessImmuneType.ExtraActive);
+					_0024wdA()._0024oAb(battleActorChar, ProcessImmuneType.ExtraActive);
 					return;
 				}
 				list.Add(skillPipeTarget);
-				battleActorChar._0024qI(_1: false, m_owner);
+				battleActorChar._0024qI(p1: false, m_owner);
 			}
 		}
-		ActionProcessAttackBase actionProcessAttackBase = _0024TtC();
+		ActionProcessAttackBase actionProcessAttackBase = _0024TuC();
 		if (actionProcessAttackBase != null)
 		{
 			foreach (BattleActorBase item in list)
 			{
-				actionProcessAttackBase._0024mZA(item._0024AFC());
+				actionProcessAttackBase._0024Qab(item._0024wgC());
 			}
 		}
-		int num = actionProcessAttackBase?.m_id ?? 0;
+		int p4 = actionProcessAttackBase?.m_id ?? 0;
 		foreach (BattleActorBase item2 in list)
 		{
-			_0024WfA(item2 as BattleActorChar, num);
+			_0024cFA(item2 as BattleActorChar, p4);
 		}
-		m_owner._0024Cab();
+		m_owner._0024hAb();
 	}
 
-	private void _0024WfA(BattleActorChar _1, int _1)
+	private void _0024cFA(BattleActorChar p1, int p2)
 	{
-		m_owner._0024zZA(m_owner, _1, _1, 0);
+		m_owner._0024DAb(m_owner, p1, p2, 0);
 	}
 }

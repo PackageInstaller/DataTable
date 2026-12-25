@@ -122,16 +122,16 @@ public sealed class ProMakeMoneyInfo : IMessage<ProMakeMoneyInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public ProMakeMoneyInfo(ProMakeMoneyInfo _1)
+	public ProMakeMoneyInfo(ProMakeMoneyInfo p1)
 		: this()
 	{
-		Exp_ = _1.Exp_;
-		Level_ = _1.Level_;
-		HighScore_ = _1.HighScore_;
-		TodayPlayTimes_ = _1.TodayPlayTimes_;
-		AccumulateCompletedCount_ = _1.AccumulateCompletedCount_;
-		AccumulateKillMonsterCount_ = _1.AccumulateKillMonsterCount_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Exp_ = p1.Exp_;
+		Level_ = p1.Level_;
+		HighScore_ = p1.HighScore_;
+		TodayPlayTimes_ = p1.TodayPlayTimes_;
+		AccumulateCompletedCount_ = p1.AccumulateCompletedCount_;
+		AccumulateKillMonsterCount_ = p1.AccumulateKillMonsterCount_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ProMakeMoneyInfo : IMessage<ProMakeMoneyInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProMakeMoneyInfo);
+		return Equals(p1 as ProMakeMoneyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProMakeMoneyInfo _1)
+	public bool Equals(ProMakeMoneyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Exp != _1.Exp)
+		if (Exp != p1.Exp)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (HighScore != _1.HighScore)
+		if (HighScore != p1.HighScore)
 		{
 			return false;
 		}
-		if (TodayPlayTimes != _1.TodayPlayTimes)
+		if (TodayPlayTimes != p1.TodayPlayTimes)
 		{
 			return false;
 		}
-		if (AccumulateCompletedCount != _1.AccumulateCompletedCount)
+		if (AccumulateCompletedCount != p1.AccumulateCompletedCount)
 		{
 			return false;
 		}
-		if (!AccumulateKillMonsterCount.Equals(_1.AccumulateKillMonsterCount))
+		if (!AccumulateKillMonsterCount.Equals(p1.AccumulateKillMonsterCount))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ProMakeMoneyInfo : IMessage<ProMakeMoneyInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Exp != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Exp);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Exp);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Level);
 		}
 		if (HighScore != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(HighScore);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(HighScore);
 		}
 		if (TodayPlayTimes != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TodayPlayTimes);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TodayPlayTimes);
 		}
 		if (AccumulateCompletedCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(AccumulateCompletedCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(AccumulateCompletedCount);
 		}
-		AccumulateKillMonsterCount_.WriteTo(_1, _map_AccumulateKillMonsterCount_codec);
+		AccumulateKillMonsterCount_.WriteTo(p1, _map_AccumulateKillMonsterCount_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,63 +290,63 @@ public sealed class ProMakeMoneyInfo : IMessage<ProMakeMoneyInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProMakeMoneyInfo _1)
+	public void MergeFrom(ProMakeMoneyInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Exp != 0)
+			if (p1.Exp != 0)
 			{
-				Exp = _1.Exp;
+				Exp = p1.Exp;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.HighScore != 0)
+			if (p1.HighScore != 0)
 			{
-				HighScore = _1.HighScore;
+				HighScore = p1.HighScore;
 			}
-			if (_1.TodayPlayTimes != 0)
+			if (p1.TodayPlayTimes != 0)
 			{
-				TodayPlayTimes = _1.TodayPlayTimes;
+				TodayPlayTimes = p1.TodayPlayTimes;
 			}
-			if (_1.AccumulateCompletedCount != 0)
+			if (p1.AccumulateCompletedCount != 0)
 			{
-				AccumulateCompletedCount = _1.AccumulateCompletedCount;
+				AccumulateCompletedCount = p1.AccumulateCompletedCount;
 			}
-			AccumulateKillMonsterCount_.Add(_1.AccumulateKillMonsterCount_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			AccumulateKillMonsterCount_.Add(p1.AccumulateKillMonsterCount_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Exp = _1.ReadInt32();
+				Exp = p1.ReadInt32();
 				break;
 			case 16u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 24u:
-				HighScore = _1.ReadInt32();
+				HighScore = p1.ReadInt32();
 				break;
 			case 32u:
-				TodayPlayTimes = _1.ReadInt32();
+				TodayPlayTimes = p1.ReadInt32();
 				break;
 			case 40u:
-				AccumulateCompletedCount = _1.ReadInt32();
+				AccumulateCompletedCount = p1.ReadInt32();
 				break;
 			case 50u:
-				AccumulateKillMonsterCount_.AddEntriesFrom(_1, _map_AccumulateKillMonsterCount_codec);
+				AccumulateKillMonsterCount_.AddEntriesFrom(p1, _map_AccumulateKillMonsterCount_codec);
 				break;
 			}
 		}

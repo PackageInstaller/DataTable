@@ -40,39 +40,39 @@ public sealed class MailItemUIController : UIControllerBase
 		m_mailItemButton.onClick.AddListener(OnMailItemClick);
 	}
 
-	public void UpdateMailInfo(Mail _1, bool _1 = false)
+	public void UpdateMailInfo(Mail p1, bool p2 = false)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		CurrentMailInfo = _1;
-		IsSelect = _1;
-		if (_1 != null)
+		gameObject.SetActiveSafely(p2: true);
+		CurrentMailInfo = p1;
+		IsSelect = p2;
+		if (p1 != null)
 		{
-			m_mailTitleText.text = _1._0024rHd();
-			m_sendTimeText.text = UIUtility.DateTimeToString(_1.SendTime);
-			SetStateIconSpriteByMailState(_1);
-			m_selectedImage.SetActiveSafely(_1);
+			m_mailTitleText.text = p1._0024tId();
+			m_sendTimeText.text = UIUtility.DateTimeToString(p1.SendTime);
+			SetStateIconSpriteByMailState(p1);
+			m_selectedImage.SetActiveSafely(p2);
 		}
 		else
 		{
 			m_uiStateCtrl.SetToUIStateExtra("NoLetter");
-			m_selectedImage.SetActiveSafely(_1: false);
+			m_selectedImage.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void SetStateIconSpriteByMailState(Mail _1)
+	private void SetStateIconSpriteByMailState(Mail p1)
 	{
-		if (_1._0024QHd())
+		if (p1._0024SId())
 		{
-			if (_1._0024mjb())
+			if (p1._0024sJb())
 			{
-				m_uiStateCtrl.SetToUIStateExtra(_1._0024ljb() ? "Open" : "HaveItemOpen");
+				m_uiStateCtrl.SetToUIStateExtra(p1._0024rJb() ? "Open" : "HaveItemOpen");
 			}
 			else
 			{
-				m_uiStateCtrl.SetToUIStateExtra(_1._0024ljb() ? "UnRead" : "HaveItem");
+				m_uiStateCtrl.SetToUIStateExtra(p1._0024rJb() ? "UnRead" : "HaveItem");
 			}
 		}
-		else if (_1._0024mjb())
+		else if (p1._0024sJb())
 		{
 			m_uiStateCtrl.SetToUIStateExtra("Open");
 		}

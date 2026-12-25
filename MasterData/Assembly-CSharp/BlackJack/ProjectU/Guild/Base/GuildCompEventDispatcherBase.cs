@@ -13,8 +13,8 @@ public abstract class GuildCompEventDispatcherBase : GuildCompBase, IGuildCompEv
 
 	protected GuildCompMomentBase m_compMomentBase;
 
-	protected GuildCompEventDispatcherBase(IGuildCompOwner _1)
-		: base(_1)
+	protected GuildCompEventDispatcherBase(IGuildCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -24,60 +24,60 @@ public abstract class GuildCompEventDispatcherBase : GuildCompBase, IGuildCompEv
 		{
 			return false;
 		}
-		m_compBasicBase = m_owner._0024hcC() as GuildCompBasicBase;
-		m_compMembersBase = m_owner._0024HcC() as GuildCompMembersBase;
-		m_compBattleBase = m_owner._0024NcC() as GuildCompGuildBattleBase;
-		m_compMomentBase = m_owner._0024IcC() as GuildCompMomentBase;
+		m_compBasicBase = m_owner._0024cdC() as GuildCompBasicBase;
+		m_compMembersBase = m_owner._0024CdC() as GuildCompMembersBase;
+		m_compBattleBase = m_owner._0024IdC() as GuildCompGuildBattleBase;
+		m_compMomentBase = m_owner._0024DdC() as GuildCompMomentBase;
 		return true;
 	}
 
-	public void _0024lbC(Action _1)
+	public void _0024gcC(Action p1)
 	{
-		m_compBasicBase.EventOnDailyRefresh += _1;
+		m_compBasicBase.EventOnDailyRefresh += p1;
 	}
 
-	public void _0024LbC(Action _1)
+	public void _0024GcC(Action p1)
 	{
-		m_compBasicBase.EvenOnWeeklyRefresh += _1;
+		m_compBasicBase.EvenOnWeeklyRefresh += p1;
 	}
 
-	public void _0024mbC(Action<GuildMemberInfo> _1)
+	public void _0024hcC(Action<GuildMemberInfo> p1)
 	{
-		m_compMembersBase.EventOnGuildMemberJoin += _1;
+		m_compMembersBase.EventOnGuildMemberJoin += p1;
 	}
 
-	public void _0024MbC(Action<GuildMemberInfo, GuildMemberQuitReasonType> _1)
+	public void _0024HcC(Action<GuildMemberInfo, GuildMemberQuitReasonType> p1)
 	{
-		m_compMembersBase.EventOnGuildMemberQuit += _1;
+		m_compMembersBase.EventOnGuildMemberQuit += p1;
 	}
 
-	public void _0024nbC(Action _1)
+	public void _0024icC(Action p1)
 	{
-		m_compBattleBase.EventOnBattleSwitchStage += _1;
+		m_compBattleBase.EventOnBattleSwitchStage += p1;
 	}
 
-	public void _0024NbC(Action _1)
+	public void _0024IcC(Action p1)
 	{
-		m_compBattleBase.EventOnBattleSwitchSeason += _1;
+		m_compBattleBase.EventOnBattleSwitchSeason += p1;
 	}
 
-	public void _0024obC(Action<string, MomentOfAssistDelegateMission> _1)
+	public void _0024jcC(Action<string, MomentOfAssistDelegateMission> p1)
 	{
-		m_compMomentBase.EventOnAssistSharedDelegateMission += _1;
+		m_compMomentBase.EventOnAssistSharedDelegateMission += p1;
 	}
 
-	public void _0024ObC(Action<string, MomentOfCooperateDelegateMission> _1)
+	public void _0024JcC(Action<string, MomentOfCooperateDelegateMission> p1)
 	{
-		m_compMomentBase.EventOnAssistCooperateDelegateMission += _1;
+		m_compMomentBase.EventOnAssistCooperateDelegateMission += p1;
 	}
 
-	public void _0024pbC(Action<GuildMemberInfo> _1)
+	public void _0024kcC(Action<GuildMemberInfo> p1)
 	{
-		m_compMembersBase.EventOnGuildMemberSummaryUpdate += _1;
+		m_compMembersBase.EventOnGuildMemberSummaryUpdate += p1;
 	}
 
-	public void _0024PbC(Action<string> _1)
+	public void _0024KcC(Action<string> p1)
 	{
-		m_compBasicBase.EventOnGuildNameModify += _1;
+		m_compBasicBase.EventOnGuildNameModify += p1;
 	}
 }

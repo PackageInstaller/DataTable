@@ -62,9 +62,9 @@ internal sealed class NetSocket
 		IPv6Support = Socket.OSSupportsIPv6;
 	}
 
-	public NetSocket(NetManager _1)
+	public NetSocket(NetManager p1)
 	{
-		_listener = _1;
+		_listener = p1;
 	}
 
 	private bool IsActive()
@@ -72,16 +72,16 @@ internal sealed class NetSocket
 		return IsRunning;
 	}
 
-	private bool ProcessError(SocketException _1, EndPoint _1)
+	private bool ProcessError(SocketException p1, EndPoint p2)
 	{
-		switch (_1.SocketErrorCode)
+		switch (p1.SocketErrorCode)
 		{
 		case SocketError.Interrupted:
 		case SocketError.NotSocket:
 			return true;
 		default:
-			NetDebug.WriteError("[R]Error code: {0} - {1}", (int)_1.SocketErrorCode, _1.ToString());
-			_listener.OnMessageReceived(null, _1.SocketErrorCode, (IPEndPoint)_1);
+			NetDebug.WriteError("[R]Error code: {0} - {1}", (int)p1.SocketErrorCode, p1.ToString());
+			_listener.OnMessageReceived(null, p1.SocketErrorCode, (IPEndPoint)p2);
 			break;
 		case SocketError.MessageSize:
 		case SocketError.ConnectionReset:
@@ -100,11 +100,11 @@ internal sealed class NetSocket
 		}
 	}
 
-	private bool ManualReceive(Socket _1, EndPoint _1)
+	private bool ManualReceive(Socket p1, EndPoint p2)
 	{
 		try
 		{
-			int num = _1.Available;
+			int num = p1.Available;
 			if (num == 0)
 			{
 				return false;
@@ -112,14 +112,14 @@ internal sealed class NetSocket
 			while (num > 0)
 			{
 				NetPacket packet = _listener.NetPacketPool.GetPacket(NetConstants.MaxPacketSize);
-				packet.Size = _1.ReceiveFrom(packet.RawData, 0, NetConstants.MaxPacketSize, SocketFlags.None, ref _1);
-				_listener.OnMessageReceived(packet, SocketError.Success, (IPEndPoint)_1);
+				packet.Size = p1.ReceiveFrom(packet.RawData, 0, NetConstants.MaxPacketSize, SocketFlags.None, ref p2);
+				_listener.OnMessageReceived(packet, SocketError.Success, (IPEndPoint)p2);
 				num -= packet.Size;
 			}
 		}
-		catch (SocketException ex)
+		catch (SocketException p3)
 		{
-			return ProcessError(ex, _1);
+			return ProcessError(p3, p2);
 		}
 		catch (ObjectDisposedException)
 		{
@@ -128,9 +128,9 @@ internal sealed class NetSocket
 		return false;
 	}
 
-	private void ReceiveLogic(object _1)
+	private void ReceiveLogic(object p1)
 	{
-		Socket socket = (Socket)_1;
+		Socket socket = (Socket)p1;
 		EndPoint remoteEP = new IPEndPoint((socket.AddressFamily == AddressFamily.InterNetwork) ? IPAddress.Any : IPAddress.IPv6Any, 0);
 		while (IsActive())
 		{
@@ -145,9 +145,9 @@ internal sealed class NetSocket
 				packet.Size = socket.ReceiveFrom(packet.RawData, 0, NetConstants.MaxPacketSize, SocketFlags.None, ref remoteEP);
 				goto IL_0083;
 			}
-			catch (SocketException ex)
+			catch (SocketException p2)
 			{
-				if (ProcessError(ex, remoteEP))
+				if (ProcessError(p2, remoteEP))
 				{
 					break;
 				}
@@ -162,15 +162,15 @@ internal sealed class NetSocket
 		}
 	}
 
-	public bool Bind(IPAddress _1, IPAddress _1, int _1, bool _1, IPv6Mode _1, bool _1)
+	public bool Bind(IPAddress p1, IPAddress p2, int p3, bool p4, IPv6Mode p5, bool p6)
 	{
 		if (IsActive())
 		{
 			return false;
 		}
-		bool flag = _1 == IPv6Mode.DualMode && IPv6Support;
+		bool flag = p5 == IPv6Mode.DualMode && IPv6Support;
 		_udpSocketv4 = new Socket(flag ? AddressFamily.InterNetworkV6 : AddressFamily.InterNetwork, SocketType.Dgram, ProtocolType.Udp);
-		if (!BindSocket(_udpSocketv4, new IPEndPoint(flag ? _1 : _1, _1), _1, _1))
+		if (!BindSocket(_udpSocketv4, new IPEndPoint(flag ? p2 : p1, p3), p4, p5))
 		{
 			return false;
 		}
@@ -180,7 +180,7 @@ internal sealed class NetSocket
 			_udpSocketv6 = _udpSocketv4;
 		}
 		IsRunning = true;
-		if (!_1)
+		if (!p6)
 		{
 			_threadv4 = new Thread(ReceiveLogic)
 			{
@@ -193,14 +193,14 @@ internal sealed class NetSocket
 		{
 			_bufferEndPointv4 = new IPEndPoint(IPAddress.Any, 0);
 		}
-		if (!IPv6Support || _1 != IPv6Mode.SeparateSocket)
+		if (!IPv6Support || p5 != IPv6Mode.SeparateSocket)
 		{
 			return true;
 		}
 		_udpSocketv6 = new Socket(AddressFamily.InterNetworkV6, SocketType.Dgram, ProtocolType.Udp);
-		if (BindSocket(_udpSocketv6, new IPEndPoint(_1, LocalPort), _1, _1))
+		if (BindSocket(_udpSocketv6, new IPEndPoint(p2, LocalPort), p4, p5))
 		{
-			if (_1)
+			if (p6)
 			{
 				_bufferEndPointv6 = new IPEndPoint(IPAddress.IPv6Any, 0);
 			}
@@ -217,33 +217,33 @@ internal sealed class NetSocket
 		return true;
 	}
 
-	private bool BindSocket(Socket _1, IPEndPoint _1, bool _1, IPv6Mode _1)
+	private bool BindSocket(Socket p1, IPEndPoint p2, bool p3, IPv6Mode p4)
 	{
-		_1.ReceiveTimeout = 500;
-		_1.SendTimeout = 500;
-		_1.ReceiveBufferSize = 1048576;
-		_1.SendBufferSize = 1048576;
+		p1.ReceiveTimeout = 500;
+		p1.SendTimeout = 500;
+		p1.ReceiveBufferSize = 1048576;
+		p1.SendBufferSize = 1048576;
 		try
 		{
-			_1.IOControl(-1744830452, new byte[1], null);
+			p1.IOControl(-1744830452, new byte[1], null);
 		}
 		catch
 		{
 		}
 		try
 		{
-			_1.ExclusiveAddressUse = !_1;
-			_1.SetSocketOption(SocketOptionLevel.Socket, SocketOptionName.ReuseAddress, _1);
+			p1.ExclusiveAddressUse = !p3;
+			p1.SetSocketOption(SocketOptionLevel.Socket, SocketOptionName.ReuseAddress, p3);
 		}
 		catch
 		{
 		}
-		if (_1.AddressFamily == AddressFamily.InterNetwork)
+		if (p1.AddressFamily == AddressFamily.InterNetwork)
 		{
 			Ttl = 255;
 			try
 			{
-				_1.DontFragment = true;
+				p1.DontFragment = true;
 			}
 			catch (SocketException ex)
 			{
@@ -251,18 +251,18 @@ internal sealed class NetSocket
 			}
 			try
 			{
-				_1.EnableBroadcast = true;
+				p1.EnableBroadcast = true;
 			}
 			catch (SocketException ex2)
 			{
 				NetDebug.WriteError("[B]Broadcast error: {0}", ex2.SocketErrorCode);
 			}
 		}
-		else if (_1 == IPv6Mode.DualMode)
+		else if (p4 == IPv6Mode.DualMode)
 		{
 			try
 			{
-				_1.SetSocketOption(SocketOptionLevel.IPv6, SocketOptionName.IPv6Only, optionValue: false);
+				p1.SetSocketOption(SocketOptionLevel.IPv6, SocketOptionName.IPv6Only, optionValue: false);
 			}
 			catch (Exception ex3)
 			{
@@ -271,8 +271,8 @@ internal sealed class NetSocket
 		}
 		try
 		{
-			_1.Bind(_1);
-			_ = _1.AddressFamily;
+			p1.Bind(p2);
+			_ = p1.AddressFamily;
 			_ = 23;
 		}
 		catch (SocketException ex4)
@@ -280,12 +280,12 @@ internal sealed class NetSocket
 			switch (ex4.SocketErrorCode)
 			{
 			case SocketError.AddressAlreadyInUse:
-				if (_1.AddressFamily == AddressFamily.InterNetworkV6 && _1 != IPv6Mode.DualMode)
+				if (p1.AddressFamily == AddressFamily.InterNetworkV6 && p4 != IPv6Mode.DualMode)
 				{
 					try
 					{
-						_1.SetSocketOption(SocketOptionLevel.IPv6, SocketOptionName.IPv6Only, optionValue: true);
-						_1.Bind(_1);
+						p1.SetSocketOption(SocketOptionLevel.IPv6, SocketOptionName.IPv6Only, optionValue: true);
+						p1.Bind(p2);
 					}
 					catch (SocketException ex5)
 					{
@@ -304,7 +304,7 @@ internal sealed class NetSocket
 		return true;
 	}
 
-	public bool SendBroadcast(byte[] _1, int _1, int _1, int _1)
+	public bool SendBroadcast(byte[] p1, int p2, int p3, int p4)
 	{
 		if (!IsActive())
 		{
@@ -314,10 +314,10 @@ internal sealed class NetSocket
 		bool flag2 = false;
 		try
 		{
-			flag = _udpSocketv4.SendTo(_1, _1, _1, SocketFlags.None, new IPEndPoint(IPAddress.Broadcast, _1)) > 0;
+			flag = _udpSocketv4.SendTo(p1, p2, p3, SocketFlags.None, new IPEndPoint(IPAddress.Broadcast, p4)) > 0;
 			if (_udpSocketv6 != null)
 			{
-				flag2 = _udpSocketv6.SendTo(_1, _1, _1, SocketFlags.None, new IPEndPoint(MulticastAddressV6, _1)) > 0;
+				flag2 = _udpSocketv6.SendTo(p1, p2, p3, SocketFlags.None, new IPEndPoint(MulticastAddressV6, p4)) > 0;
 			}
 		}
 		catch (Exception ex)
@@ -328,7 +328,7 @@ internal sealed class NetSocket
 		return flag | flag2;
 	}
 
-	public int SendTo(byte[] _1, int _1, int _1, IPEndPoint _1, ref SocketError _1)
+	public int SendTo(byte[] p1, int p2, int p3, IPEndPoint p4, ref SocketError p5)
 	{
 		if (!IsActive())
 		{
@@ -337,11 +337,11 @@ internal sealed class NetSocket
 		try
 		{
 			Socket socket = _udpSocketv4;
-			if (_1.AddressFamily == AddressFamily.InterNetworkV6 && IPv6Support)
+			if (p4.AddressFamily == AddressFamily.InterNetworkV6 && IPv6Support)
 			{
 				socket = _udpSocketv6;
 			}
-			return socket.SendTo(_1, _1, _1, SocketFlags.None, _1);
+			return socket.SendTo(p1, p2, p3, SocketFlags.None, p4);
 		}
 		catch (SocketException ex)
 		{
@@ -356,7 +356,7 @@ internal sealed class NetSocket
 			case SocketError.MessageSize:
 				break;
 			}
-			_1 = ex.SocketErrorCode;
+			p5 = ex.SocketErrorCode;
 			return -1;
 		}
 		catch (Exception ex2)
@@ -366,9 +366,9 @@ internal sealed class NetSocket
 		}
 	}
 
-	public void Close(bool _1)
+	public void Close(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			IsRunning = false;
 		}

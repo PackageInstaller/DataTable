@@ -293,11 +293,11 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 		}
 	}
 
-	public string SearchKey => ConfigDataUtils._0024MGb(SearchKeyStrKey);
+	public string SearchKey => ConfigDataUtils._0024Shb(SearchKeyStrKey);
 
-	public ConfigDataCharacterEquipEnhanceInfo GetEquipEnhanceInfo(CharacterEquipType _1, int _1)
+	public ConfigDataCharacterEquipEnhanceInfo GetEquipEnhanceInfo(CharacterEquipType p1, int p2)
 	{
-		return EquipType2Infos.get_Item(_1).GetEquipEnhanceInfo(_1);
+		return EquipType2Infos.get_Item(p1).GetEquipEnhanceInfo(p2);
 	}
 
 	[DebuggerNonUserCode]
@@ -306,29 +306,29 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterBaseInfo(ConfigDataCharacterBaseInfo _1)
+	public ConfigDataCharacterBaseInfo(ConfigDataCharacterBaseInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		InitStar_ = _1.InitStar_;
-		EquipIds_ = _1.EquipIds_.Clone();
-		EquipSuitIds_ = _1.EquipSuitIds_.Clone();
-		WeaponId_ = _1.WeaponId_;
-		DropGroup_ = _1.DropGroup_.Clone();
-		DualDrop_ = _1.DualDrop_;
-		Src_ = _1.Src_.Clone();
-		FragmentItem_ID_ = _1.FragmentItem_ID_;
-		BattlePowerRatio_ = _1.BattlePowerRatio_;
-		Skins_ = _1.Skins_.Clone();
-		DefaultShowId_ = _1.DefaultShowId_;
-		RecommendSoul_ = _1.RecommendSoul_.Clone();
-		CharacterPropertyQua_ = _1.CharacterPropertyQua_.Clone();
-		AtlasPriority_ = _1.AtlasPriority_;
-		IsCollection_ = _1.IsCollection_;
-		Locations_ = _1.Locations_.Clone();
-		SearchKeyStrKey_ = _1.SearchKeyStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		InitStar_ = p1.InitStar_;
+		EquipIds_ = p1.EquipIds_.Clone();
+		EquipSuitIds_ = p1.EquipSuitIds_.Clone();
+		WeaponId_ = p1.WeaponId_;
+		DropGroup_ = p1.DropGroup_.Clone();
+		DualDrop_ = p1.DualDrop_;
+		Src_ = p1.Src_.Clone();
+		FragmentItem_ID_ = p1.FragmentItem_ID_;
+		BattlePowerRatio_ = p1.BattlePowerRatio_;
+		Skins_ = p1.Skins_.Clone();
+		DefaultShowId_ = p1.DefaultShowId_;
+		RecommendSoul_ = p1.RecommendSoul_.Clone();
+		CharacterPropertyQua_ = p1.CharacterPropertyQua_.Clone();
+		AtlasPriority_ = p1.AtlasPriority_;
+		IsCollection_ = p1.IsCollection_;
+		Locations_ = p1.Locations_.Clone();
+		SearchKeyStrKey_ = p1.SearchKeyStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -338,99 +338,99 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterBaseInfo);
+		return Equals(p1 as ConfigDataCharacterBaseInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterBaseInfo _1)
+	public bool Equals(ConfigDataCharacterBaseInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (InitStar != _1.InitStar)
+		if (InitStar != p1.InitStar)
 		{
 			return false;
 		}
-		if (!EquipIds_.Equals(_1.EquipIds_))
+		if (!EquipIds_.Equals(p1.EquipIds_))
 		{
 			return false;
 		}
-		if (!EquipSuitIds_.Equals(_1.EquipSuitIds_))
+		if (!EquipSuitIds_.Equals(p1.EquipSuitIds_))
 		{
 			return false;
 		}
-		if (WeaponId != _1.WeaponId)
+		if (WeaponId != p1.WeaponId)
 		{
 			return false;
 		}
-		if (!DropGroup_.Equals(_1.DropGroup_))
+		if (!DropGroup_.Equals(p1.DropGroup_))
 		{
 			return false;
 		}
-		if (DualDrop != _1.DualDrop)
+		if (DualDrop != p1.DualDrop)
 		{
 			return false;
 		}
-		if (!Src_.Equals(_1.Src_))
+		if (!Src_.Equals(p1.Src_))
 		{
 			return false;
 		}
-		if (FragmentItem_ID != _1.FragmentItem_ID)
+		if (FragmentItem_ID != p1.FragmentItem_ID)
 		{
 			return false;
 		}
-		if (BattlePowerRatio != _1.BattlePowerRatio)
+		if (BattlePowerRatio != p1.BattlePowerRatio)
 		{
 			return false;
 		}
-		if (!Skins_.Equals(_1.Skins_))
+		if (!Skins_.Equals(p1.Skins_))
 		{
 			return false;
 		}
-		if (DefaultShowId != _1.DefaultShowId)
+		if (DefaultShowId != p1.DefaultShowId)
 		{
 			return false;
 		}
-		if (!RecommendSoul_.Equals(_1.RecommendSoul_))
+		if (!RecommendSoul_.Equals(p1.RecommendSoul_))
 		{
 			return false;
 		}
-		if (!CharacterPropertyQua_.Equals(_1.CharacterPropertyQua_))
+		if (!CharacterPropertyQua_.Equals(p1.CharacterPropertyQua_))
 		{
 			return false;
 		}
-		if (AtlasPriority != _1.AtlasPriority)
+		if (AtlasPriority != p1.AtlasPriority)
 		{
 			return false;
 		}
-		if (IsCollection != _1.IsCollection)
+		if (IsCollection != p1.IsCollection)
 		{
 			return false;
 		}
-		if (!Locations_.Equals(_1.Locations_))
+		if (!Locations_.Equals(p1.Locations_))
 		{
 			return false;
 		}
-		if (SearchKeyStrKey != _1.SearchKeyStrKey)
+		if (SearchKeyStrKey != p1.SearchKeyStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -503,74 +503,74 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (InitStar != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(InitStar);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(InitStar);
 		}
-		EquipIds_.WriteTo(_1, _repeated_EquipIds_codec);
-		EquipSuitIds_.WriteTo(_1, _repeated_EquipSuitIds_codec);
+		EquipIds_.WriteTo(p1, _repeated_EquipIds_codec);
+		EquipSuitIds_.WriteTo(p1, _repeated_EquipSuitIds_codec);
 		if (WeaponId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(WeaponId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(WeaponId);
 		}
-		DropGroup_.WriteTo(_1, _repeated_DropGroup_codec);
+		DropGroup_.WriteTo(p1, _repeated_DropGroup_codec);
 		if (DualDrop != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(DualDrop);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(DualDrop);
 		}
-		Src_.WriteTo(_1, _repeated_Src_codec);
+		Src_.WriteTo(p1, _repeated_Src_codec);
 		if (FragmentItem_ID != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(FragmentItem_ID);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(FragmentItem_ID);
 		}
 		if (BattlePowerRatio != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(BattlePowerRatio);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(BattlePowerRatio);
 		}
-		Skins_.WriteTo(_1, _repeated_Skins_codec);
+		Skins_.WriteTo(p1, _repeated_Skins_codec);
 		if (DefaultShowId != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(DefaultShowId);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(DefaultShowId);
 		}
-		RecommendSoul_.WriteTo(_1, _repeated_RecommendSoul_codec);
-		CharacterPropertyQua_.WriteTo(_1, _repeated_CharacterPropertyQua_codec);
+		RecommendSoul_.WriteTo(p1, _repeated_RecommendSoul_codec);
+		CharacterPropertyQua_.WriteTo(p1, _repeated_CharacterPropertyQua_codec);
 		if (AtlasPriority != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(AtlasPriority);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(AtlasPriority);
 		}
 		if (IsCollection)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteBool(IsCollection);
+			p1.WriteRawTag(144, 1);
+			p1.WriteBool(IsCollection);
 		}
-		Locations_.WriteTo(_1, _repeated_Locations_codec);
+		Locations_.WriteTo(p1, _repeated_Locations_codec);
 		if (SearchKeyStrKey.Length != 0)
 		{
-			_1.WriteRawTag(162, 1);
-			_1.WriteString(SearchKeyStrKey);
+			p1.WriteRawTag(162, 1);
+			p1.WriteString(SearchKeyStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -638,28 +638,28 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterBaseInfo _1)
+	public void MergeFrom(ConfigDataCharacterBaseInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.InitStar != 0)
+		if (p1.InitStar != 0)
 		{
-			InitStar = _1.InitStar;
+			InitStar = p1.InitStar;
 		}
 		if (EquipIds_ == CommonFields.DefaultInts)
 		{
 			EquipIds_ = CommonFields.TempInts;
-			EquipIds_.Add(_1.EquipIds_);
+			EquipIds_.Add(p1.EquipIds_);
 			if (EquipIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -671,12 +671,12 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 		}
 		else
 		{
-			EquipIds_.Add(_1.EquipIds_);
+			EquipIds_.Add(p1.EquipIds_);
 		}
 		if (EquipSuitIds_ == CommonFields.DefaultInts)
 		{
 			EquipSuitIds_ = CommonFields.TempInts;
-			EquipSuitIds_.Add(_1.EquipSuitIds_);
+			EquipSuitIds_.Add(p1.EquipSuitIds_);
 			if (EquipSuitIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -688,16 +688,16 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 		}
 		else
 		{
-			EquipSuitIds_.Add(_1.EquipSuitIds_);
+			EquipSuitIds_.Add(p1.EquipSuitIds_);
 		}
-		if (_1.WeaponId != 0)
+		if (p1.WeaponId != 0)
 		{
-			WeaponId = _1.WeaponId;
+			WeaponId = p1.WeaponId;
 		}
 		if (DropGroup_ == CommonFields.DefaultInts)
 		{
 			DropGroup_ = CommonFields.TempInts;
-			DropGroup_.Add(_1.DropGroup_);
+			DropGroup_.Add(p1.DropGroup_);
 			if (DropGroup_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -709,16 +709,16 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 		}
 		else
 		{
-			DropGroup_.Add(_1.DropGroup_);
+			DropGroup_.Add(p1.DropGroup_);
 		}
-		if (_1.DualDrop != 0)
+		if (p1.DualDrop != 0)
 		{
-			DualDrop = _1.DualDrop;
+			DualDrop = p1.DualDrop;
 		}
 		if (Src_ == CommonFields.DefaultInts)
 		{
 			Src_ = CommonFields.TempInts;
-			Src_.Add(_1.Src_);
+			Src_.Add(p1.Src_);
 			if (Src_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -730,20 +730,20 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 		}
 		else
 		{
-			Src_.Add(_1.Src_);
+			Src_.Add(p1.Src_);
 		}
-		if (_1.FragmentItem_ID != 0)
+		if (p1.FragmentItem_ID != 0)
 		{
-			FragmentItem_ID = _1.FragmentItem_ID;
+			FragmentItem_ID = p1.FragmentItem_ID;
 		}
-		if (_1.BattlePowerRatio != 0)
+		if (p1.BattlePowerRatio != 0)
 		{
-			BattlePowerRatio = _1.BattlePowerRatio;
+			BattlePowerRatio = p1.BattlePowerRatio;
 		}
 		if (Skins_ == CommonFields.DefaultInts)
 		{
 			Skins_ = CommonFields.TempInts;
-			Skins_.Add(_1.Skins_);
+			Skins_.Add(p1.Skins_);
 			if (Skins_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -755,16 +755,16 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 		}
 		else
 		{
-			Skins_.Add(_1.Skins_);
+			Skins_.Add(p1.Skins_);
 		}
-		if (_1.DefaultShowId != 0)
+		if (p1.DefaultShowId != 0)
 		{
-			DefaultShowId = _1.DefaultShowId;
+			DefaultShowId = p1.DefaultShowId;
 		}
 		if (RecommendSoul_ == CommonFields.DefaultInts)
 		{
 			RecommendSoul_ = CommonFields.TempInts;
-			RecommendSoul_.Add(_1.RecommendSoul_);
+			RecommendSoul_.Add(p1.RecommendSoul_);
 			if (RecommendSoul_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -776,12 +776,12 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 		}
 		else
 		{
-			RecommendSoul_.Add(_1.RecommendSoul_);
+			RecommendSoul_.Add(p1.RecommendSoul_);
 		}
 		if (CharacterPropertyQua_ == CommonFields.DefaultCharacterPropertyInfos)
 		{
 			CharacterPropertyQua_ = CommonFields.TempCharacterPropertyInfos;
-			CharacterPropertyQua_.Add(_1.CharacterPropertyQua_);
+			CharacterPropertyQua_.Add(p1.CharacterPropertyQua_);
 			if (CharacterPropertyQua_.Count != 0)
 			{
 				CommonFields.TempCharacterPropertyInfos = new RepeatedField<CharacterPropertyInfo>();
@@ -793,20 +793,20 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 		}
 		else
 		{
-			CharacterPropertyQua_.Add(_1.CharacterPropertyQua_);
+			CharacterPropertyQua_.Add(p1.CharacterPropertyQua_);
 		}
-		if (_1.AtlasPriority != 0)
+		if (p1.AtlasPriority != 0)
 		{
-			AtlasPriority = _1.AtlasPriority;
+			AtlasPriority = p1.AtlasPriority;
 		}
-		if (_1.IsCollection)
+		if (p1.IsCollection)
 		{
-			IsCollection = _1.IsCollection;
+			IsCollection = p1.IsCollection;
 		}
 		if (Locations_ == CommonFields.DefaultInts)
 		{
 			Locations_ = CommonFields.TempInts;
-			Locations_.Add(_1.Locations_);
+			Locations_.Add(p1.Locations_);
 			if (Locations_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -818,41 +818,41 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 		}
 		else
 		{
-			Locations_.Add(_1.Locations_);
+			Locations_.Add(p1.Locations_);
 		}
-		if (_1.SearchKeyStrKey.Length != 0)
+		if (p1.SearchKeyStrKey.Length != 0)
 		{
-			SearchKeyStrKey = _1.SearchKeyStrKey;
+			SearchKeyStrKey = p1.SearchKeyStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				InitStar = _1.ReadInt32();
+				InitStar = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (EquipIds_ == CommonFields.DefaultInts)
 				{
 					EquipIds_ = CommonFields.TempInts;
-					EquipIds_.AddEntriesFrom(_1, _repeated_EquipIds_codec);
+					EquipIds_.AddEntriesFrom(p1, _repeated_EquipIds_codec);
 					if (EquipIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -864,7 +864,7 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 				}
 				else
 				{
-					EquipIds_.AddEntriesFrom(_1, _repeated_EquipIds_codec);
+					EquipIds_.AddEntriesFrom(p1, _repeated_EquipIds_codec);
 				}
 				break;
 			case 48u:
@@ -872,7 +872,7 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 				if (EquipSuitIds_ == CommonFields.DefaultInts)
 				{
 					EquipSuitIds_ = CommonFields.TempInts;
-					EquipSuitIds_.AddEntriesFrom(_1, _repeated_EquipSuitIds_codec);
+					EquipSuitIds_.AddEntriesFrom(p1, _repeated_EquipSuitIds_codec);
 					if (EquipSuitIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -884,18 +884,18 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 				}
 				else
 				{
-					EquipSuitIds_.AddEntriesFrom(_1, _repeated_EquipSuitIds_codec);
+					EquipSuitIds_.AddEntriesFrom(p1, _repeated_EquipSuitIds_codec);
 				}
 				break;
 			case 56u:
-				WeaponId = _1.ReadInt32();
+				WeaponId = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (DropGroup_ == CommonFields.DefaultInts)
 				{
 					DropGroup_ = CommonFields.TempInts;
-					DropGroup_.AddEntriesFrom(_1, _repeated_DropGroup_codec);
+					DropGroup_.AddEntriesFrom(p1, _repeated_DropGroup_codec);
 					if (DropGroup_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -907,18 +907,18 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 				}
 				else
 				{
-					DropGroup_.AddEntriesFrom(_1, _repeated_DropGroup_codec);
+					DropGroup_.AddEntriesFrom(p1, _repeated_DropGroup_codec);
 				}
 				break;
 			case 72u:
-				DualDrop = _1.ReadInt32();
+				DualDrop = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
 				if (Src_ == CommonFields.DefaultInts)
 				{
 					Src_ = CommonFields.TempInts;
-					Src_.AddEntriesFrom(_1, _repeated_Src_codec);
+					Src_.AddEntriesFrom(p1, _repeated_Src_codec);
 					if (Src_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -930,21 +930,21 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 				}
 				else
 				{
-					Src_.AddEntriesFrom(_1, _repeated_Src_codec);
+					Src_.AddEntriesFrom(p1, _repeated_Src_codec);
 				}
 				break;
 			case 88u:
-				FragmentItem_ID = _1.ReadInt32();
+				FragmentItem_ID = p1.ReadInt32();
 				break;
 			case 96u:
-				BattlePowerRatio = _1.ReadInt32();
+				BattlePowerRatio = p1.ReadInt32();
 				break;
 			case 104u:
 			case 106u:
 				if (Skins_ == CommonFields.DefaultInts)
 				{
 					Skins_ = CommonFields.TempInts;
-					Skins_.AddEntriesFrom(_1, _repeated_Skins_codec);
+					Skins_.AddEntriesFrom(p1, _repeated_Skins_codec);
 					if (Skins_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -956,18 +956,18 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 				}
 				else
 				{
-					Skins_.AddEntriesFrom(_1, _repeated_Skins_codec);
+					Skins_.AddEntriesFrom(p1, _repeated_Skins_codec);
 				}
 				break;
 			case 112u:
-				DefaultShowId = _1.ReadInt32();
+				DefaultShowId = p1.ReadInt32();
 				break;
 			case 120u:
 			case 122u:
 				if (RecommendSoul_ == CommonFields.DefaultInts)
 				{
 					RecommendSoul_ = CommonFields.TempInts;
-					RecommendSoul_.AddEntriesFrom(_1, _repeated_RecommendSoul_codec);
+					RecommendSoul_.AddEntriesFrom(p1, _repeated_RecommendSoul_codec);
 					if (RecommendSoul_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -979,14 +979,14 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 				}
 				else
 				{
-					RecommendSoul_.AddEntriesFrom(_1, _repeated_RecommendSoul_codec);
+					RecommendSoul_.AddEntriesFrom(p1, _repeated_RecommendSoul_codec);
 				}
 				break;
 			case 130u:
 				if (CharacterPropertyQua_ == CommonFields.DefaultCharacterPropertyInfos)
 				{
 					CharacterPropertyQua_ = CommonFields.TempCharacterPropertyInfos;
-					CharacterPropertyQua_.AddEntriesFrom(_1, _repeated_CharacterPropertyQua_codec);
+					CharacterPropertyQua_.AddEntriesFrom(p1, _repeated_CharacterPropertyQua_codec);
 					if (CharacterPropertyQua_.Count != 0)
 					{
 						CommonFields.TempCharacterPropertyInfos = new RepeatedField<CharacterPropertyInfo>();
@@ -998,21 +998,21 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 				}
 				else
 				{
-					CharacterPropertyQua_.AddEntriesFrom(_1, _repeated_CharacterPropertyQua_codec);
+					CharacterPropertyQua_.AddEntriesFrom(p1, _repeated_CharacterPropertyQua_codec);
 				}
 				break;
 			case 136u:
-				AtlasPriority = _1.ReadInt32();
+				AtlasPriority = p1.ReadInt32();
 				break;
 			case 144u:
-				IsCollection = _1.ReadBool();
+				IsCollection = p1.ReadBool();
 				break;
 			case 152u:
 			case 154u:
 				if (Locations_ == CommonFields.DefaultInts)
 				{
 					Locations_ = CommonFields.TempInts;
-					Locations_.AddEntriesFrom(_1, _repeated_Locations_codec);
+					Locations_.AddEntriesFrom(p1, _repeated_Locations_codec);
 					if (Locations_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1024,11 +1024,11 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 				}
 				else
 				{
-					Locations_.AddEntriesFrom(_1, _repeated_Locations_codec);
+					Locations_.AddEntriesFrom(p1, _repeated_Locations_codec);
 				}
 				break;
 			case 162u:
-				SearchKeyStrKey = string.Intern(_1.ReadString());
+				SearchKeyStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

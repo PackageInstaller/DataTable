@@ -4,8 +4,8 @@ public class GuildBattlePveDataContainerBase : IGuildBattlePveDataContainerBase
 {
 	protected GuildBattlePveDataSectionBase m_dsBase;
 
-	public virtual void Init(GuildBattlePveDataSectionBase _1)
+	public virtual void Init(GuildBattlePveDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 }

@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class TurnTableGetRewardUITask(string _1) : UITask(_1)
+public class TurnTableGetRewardUITask(string p1) : UITask(p1)
 {
 	protected const string m_keyInstance = "UIState";
 
@@ -47,26 +47,26 @@ public class TurnTableGetRewardUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlDess;
 
-	public static void StartTask(string _1, List<BagItem> _1, Action _1 = null)
+	public static void StartTask(string p1, List<BagItem> p2, Action p3 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(TurnTableGetRewardUITask).Name);
-		uIIntentCustom.SetParam("UIState", _1);
-		uIIntentCustom.SetParam("ItemList", _1);
-		uIIntentCustom.SetParam("OnClose", _1);
+		uIIntentCustom.SetParam("UIState", p1);
+		uIIntentCustom.SetParam("ItemList", p2);
+		uIIntentCustom.SetParam("OnClose", p3);
 		UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		GetPipeLineCtx();
-		InitPipeline(_1);
-		return base.OnStart(_1, _1);
+		InitPipeline(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeline(_1);
-		return base.OnResume(_1, _1);
+		InitPipeline(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -84,9 +84,9 @@ public class TurnTableGetRewardUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void InitPipeline(UIIntent _1)
+	private void InitPipeline(UIIntent p1)
 	{
-		if (_1 != null && _1 is UIIntentCustom uIIntentCustom)
+		if (p1 != null && p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_uistate = uIIntentCustom.GetClassParam<string>("UIState");
 			m_itemList = uIIntentCustom.GetClassParam<List<BagItem>>("ItemList");
@@ -94,9 +94,9 @@ public class TurnTableGetRewardUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void ClosePanel(UIControllerBase _1)
+	private void ClosePanel(UIControllerBase p1)
 	{
 		Stop();
-		ShowRewardUITask.StartUITask(m_itemList, _1: false, m_onclose);
+		ShowRewardUITask.StartUITask(m_itemList, p2: false, m_onclose);
 	}
 }

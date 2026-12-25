@@ -88,14 +88,14 @@ public sealed class WorldMapPlayerWayPointMoveAck : IMessage<WorldMapPlayerWayPo
 	}
 
 	[DebuggerNonUserCode]
-	public WorldMapPlayerWayPointMoveAck(WorldMapPlayerWayPointMoveAck _1)
+	public WorldMapPlayerWayPointMoveAck(WorldMapPlayerWayPointMoveAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Destination_ = _1.Destination_;
-		BattleBeginInfo_ = ((_1.BattleBeginInfo_ != null) ? _1.BattleBeginInfo_.Clone() : null);
-		Rewards_ = _1.Rewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Destination_ = p1.Destination_;
+		BattleBeginInfo_ = ((p1.BattleBeginInfo_ != null) ? p1.BattleBeginInfo_.Clone() : null);
+		Rewards_ = p1.Rewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class WorldMapPlayerWayPointMoveAck : IMessage<WorldMapPlayerWayPo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as WorldMapPlayerWayPointMoveAck);
+		return Equals(p1 as WorldMapPlayerWayPointMoveAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(WorldMapPlayerWayPointMoveAck _1)
+	public bool Equals(WorldMapPlayerWayPointMoveAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (Destination != _1.Destination)
+		if (Destination != p1.Destination)
 		{
 			return false;
 		}
-		if (!object.Equals(BattleBeginInfo, _1.BattleBeginInfo))
+		if (!object.Equals(BattleBeginInfo, p1.BattleBeginInfo))
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class WorldMapPlayerWayPointMoveAck : IMessage<WorldMapPlayerWayPo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Result);
 		}
 		if (Destination != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Destination);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Destination);
 		}
 		if (BattleBeginInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(BattleBeginInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(BattleBeginInfo);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,58 +220,58 @@ public sealed class WorldMapPlayerWayPointMoveAck : IMessage<WorldMapPlayerWayPo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(WorldMapPlayerWayPointMoveAck _1)
+	public void MergeFrom(WorldMapPlayerWayPointMoveAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.Destination != 0)
+		if (p1.Destination != 0)
 		{
-			Destination = _1.Destination;
+			Destination = p1.Destination;
 		}
-		if (_1.BattleBeginInfo_ != null)
+		if (p1.BattleBeginInfo_ != null)
 		{
 			if (BattleBeginInfo_ == null)
 			{
 				BattleBeginInfo_ = new ProBattleBeginInfo();
 			}
-			BattleBeginInfo.MergeFrom(_1.BattleBeginInfo);
+			BattleBeginInfo.MergeFrom(p1.BattleBeginInfo);
 		}
-		Rewards_.Add(_1.Rewards_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		Rewards_.Add(p1.Rewards_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadUInt32();
+				Result = p1.ReadUInt32();
 				break;
 			case 16u:
-				Destination = _1.ReadInt32();
+				Destination = p1.ReadInt32();
 				break;
 			case 26u:
 				if (BattleBeginInfo_ == null)
 				{
 					BattleBeginInfo_ = new ProBattleBeginInfo();
 				}
-				_1.ReadMessage(BattleBeginInfo_);
+				p1.ReadMessage(BattleBeginInfo_);
 				break;
 			case 34u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			}
 		}

@@ -16,9 +16,9 @@ public class GiftStoreTabBtnController : UIControllerBase
 
 	public StoreId SubStoreId { get; set; }
 
-	public void UpdateFilterBubble(bool _1, int _1 = 0)
+	public void UpdateFilterBubble(bool p1, int p2 = 0)
 	{
-		m_bubbleText.SetTextSafely(_1);
-		m_bubbleGo.SetActiveSafely(_1);
+		m_bubbleText.SetTextSafely(p2);
+		m_bubbleGo.SetActiveSafely(p1);
 	}
 }

@@ -51,59 +51,59 @@ public class CaveRaidDialogUIController : UIControllerBase
 		m_itemPool.Init(OnItemInit);
 	}
 
-	public void UpdateView(CaveRaidEventNodeInfo _1, MountainEventInfo _1)
+	public void UpdateView(CaveRaidEventNodeInfo p1, MountainEventInfo p2)
 	{
 		m_canClick = true;
-		ConfigDataMountainDialogEventInfo configDataMountainDialogEventInfo = ConfigDataLoader.Instance.GetConfigDataMountainDialogEventInfo(_1.EventId);
-		if (string.IsNullOrEmpty(ConfigDataUtils._0024MGb(configDataMountainDialogEventInfo.TextStrKey)))
+		ConfigDataMountainDialogEventInfo configDataMountainDialogEventInfo = ConfigDataLoader.Instance.GetConfigDataMountainDialogEventInfo(p2.EventId);
+		if (string.IsNullOrEmpty(ConfigDataUtils._0024Shb(configDataMountainDialogEventInfo.TextStrKey)))
 		{
-			m_boxStateCtrl.SetActiveSafely(_1: false);
+			m_boxStateCtrl.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_boxStateCtrl.SetActiveSafely(_1: true);
+			m_boxStateCtrl.SetActiveSafely(p2: true);
 			m_boxStateCtrl.SetToUIStateExtra("Show");
-			m_text.text = ConfigDataUtils._0024MGb(configDataMountainDialogEventInfo.TextStrKey);
+			m_text.text = ConfigDataUtils._0024Shb(configDataMountainDialogEventInfo.TextStrKey);
 		}
 		m_itemStateCtrl.SetToUIStateExtra("Show");
 		m_itemPool.ReleaseAll();
-		List<ItemInfo> dialogRewardList = GetDialogRewardList(_1, _1);
+		List<ItemInfo> dialogRewardList = GetDialogRewardList(p1, p2);
 		for (int i = 0; i < configDataMountainDialogEventInfo.Dialogs.Count; i++)
 		{
 			if (CheckItemShow(configDataMountainDialogEventInfo.Dialogs.get_Item(i)))
 			{
-				m_itemPool.FetchComponent<CaveRaidDialogSelectionUIController>().UpdateView(i, configDataMountainDialogEventInfo.Dialogs.get_Item(i), dialogRewardList.GetValueSafely(_1.DialogRewardIndexes.get_Item(i)));
+				m_itemPool.FetchComponent<CaveRaidDialogSelectionUIController>().UpdateView(i, configDataMountainDialogEventInfo.Dialogs.get_Item(i), dialogRewardList.GetValueSafely(p2.DialogRewardIndexes.get_Item(i)));
 			}
 		}
-		this.SetActiveSafely(_1: true);
+		this.SetActiveSafely(p2: true);
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
 		m_canClick = false;
-		m_boxStateCtrl.SetToUIStateExtra("Close", false, false);
-		m_itemStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_boxStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+		m_itemStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		CaveRaidDialogSelectionUIController caveRaidDialogSelectionUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidDialogSelectionUIController>(_1.obj);
+		CaveRaidDialogSelectionUIController caveRaidDialogSelectionUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidDialogSelectionUIController>(p1.obj);
 		caveRaidDialogSelectionUIController.actionOnClicked = OnSelectionClicked;
-		_1.AddComponent(caveRaidDialogSelectionUIController);
+		p1.AddComponent(caveRaidDialogSelectionUIController);
 	}
 
-	private void OnSelectionClicked(int _1)
+	private void OnSelectionClicked(int p1)
 	{
 		if (m_canClick && actionOnSelectionClicked != null)
 		{
-			actionOnSelectionClicked(_1);
+			actionOnSelectionClicked(p1);
 		}
 	}
 
@@ -115,18 +115,18 @@ public class CaveRaidDialogUIController : UIControllerBase
 		}
 	}
 
-	private bool CheckItemShow(MountainDialogInfo _1)
+	private bool CheckItemShow(MountainDialogInfo p1)
 	{
-		if (_1.MountainItemId > 0)
+		if (p1.MountainItemId > 0)
 		{
-			return (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024jhD<BagItem>(ItemType.ItemType_MountainArtifact, _1.MountainItemId) != null;
+			return (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024liD<BagItem>(ItemType.ItemType_MountainArtifact, p1.MountainItemId) != null;
 		}
 		return true;
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.Show => "Show", 
 			EState.Close => "Close", 
@@ -134,13 +134,13 @@ public class CaveRaidDialogUIController : UIControllerBase
 		};
 	}
 
-	private List<ItemInfo> GetDialogRewardList(CaveRaidEventNodeInfo _1, MountainEventInfo _1)
+	private List<ItemInfo> GetDialogRewardList(CaveRaidEventNodeInfo p1, MountainEventInfo p2)
 	{
-		return _1.EventType switch
+		return p2.EventType switch
 		{
-			MountainEventNodeType.MountainEventNodeType_Normal => (List<ItemInfo>)_1.config.NormalDialogRewards, 
-			MountainEventNodeType.MountainEventNodeType_Better => _1.config.BetterDialogRewards, 
-			MountainEventNodeType.MountainEventNodeType_Best => _1.config.BestDialogRewards, 
+			MountainEventNodeType.MountainEventNodeType_Normal => (List<ItemInfo>)p1.config.NormalDialogRewards, 
+			MountainEventNodeType.MountainEventNodeType_Better => p1.config.BetterDialogRewards, 
+			MountainEventNodeType.MountainEventNodeType_Best => p1.config.BestDialogRewards, 
 			_ => null, 
 		};
 	}

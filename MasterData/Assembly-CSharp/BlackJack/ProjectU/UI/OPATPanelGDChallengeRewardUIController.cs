@@ -37,19 +37,19 @@ public class OPATPanelGDChallengeRewardUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemDummy, false, false);
+		m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemDummy, p2: false, p3: false);
 		m_clickBtn.AddClickListener(OnItemClick);
 	}
 
-	public void UpdateInfo(GDCRewardItem _1, GDCRewardState _1)
+	public void UpdateInfo(GDCRewardItem p1, GDCRewardState p2)
 	{
-		m_gotState = _1;
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.DropId, out var _2);
-		m_bagItem = _2.get_Item(0);
-		m_itemCtrl.SetItemInfo(m_bagItem, _1: false, CharacterDetailDataType.Normal);
+		m_gotState = p2;
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1.DropId, out var p3);
+		m_bagItem = p3.get_Item(0);
+		m_itemCtrl.SetItemInfo(m_bagItem, p2: false);
 		m_rewardNumTxt.text = m_bagItem.m_count.ToString();
-		m_progressTxt.text = _1.UserNum.ToString();
-		m_stateCtrl.SetToUIStateExtra(_1.ToString());
+		m_progressTxt.text = p1.UserNum.ToString();
+		m_stateCtrl.SetToUIStateExtra(p2.ToString());
 	}
 
 	private void OnItemClick()

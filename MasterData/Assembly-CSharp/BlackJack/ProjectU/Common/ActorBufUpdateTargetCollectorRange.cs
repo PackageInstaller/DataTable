@@ -3,29 +3,29 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorBufUpdateTargetCollectorRange(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufBase(_1, _1, _1, _1), IActorBufChangeableRange
+public class ActorBufUpdateTargetCollectorRange(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufBase(p1, p2, p3, p4), IActorBufChangeableRange
 {
-	private readonly Dictionary<ActorBufActiveCondBase, int> _0024Qj = new Dictionary<ActorBufActiveCondBase, int>();
+	private readonly Dictionary<ActorBufActiveCondBase, int> _0024rj = new Dictionary<ActorBufActiveCondBase, int>();
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		base._0024HkC();
+		base._0024flC();
 		for (int i = 0; i < m_confInfo.FuncParams.Count; i += 2)
 		{
-			int num = m_confInfo.FuncParams.get_Item(i);
-			ConfigDataActorBufActiveCondInfo configDataActorBufActiveCondInfo = ConfigDataLoader.Instance.GetConfigDataActorBufActiveCondInfo(num);
+			int p = m_confInfo.FuncParams.get_Item(i);
+			ConfigDataActorBufActiveCondInfo configDataActorBufActiveCondInfo = ConfigDataLoader.Instance.GetConfigDataActorBufActiveCondInfo(p);
 			if (configDataActorBufActiveCondInfo != null)
 			{
 				ActorBufActiveCondBase key = ActorBufActiveCondFactory._0024pj(configDataActorBufActiveCondInfo);
 				int value = m_confInfo.FuncParams.get_Item(i + 1);
-				_0024Qj.Add(key, value);
+				_0024rj.Add(key, value);
 			}
 		}
 	}
 
-	public int _0024uMC()
+	public int _0024SNC()
 	{
-		foreach (KeyValuePair<ActorBufActiveCondBase, int> item in _0024Qj)
+		foreach (KeyValuePair<ActorBufActiveCondBase, int> item in _0024rj)
 		{
 			if (item.Key._0024vj(this))
 			{

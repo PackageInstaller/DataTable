@@ -11,9 +11,9 @@ public class GDTribulationSpScrollRect : ScrollRect
 
 	private Tweener m_defaultTweener;
 
-	public override void OnEndDrag(PointerEventData _1)
+	public override void OnEndDrag(PointerEventData p1)
 	{
-		base.OnEndDrag(_1);
+		base.OnEndDrag(p1);
 		if (EmptyItemTotalWidth < float.Epsilon)
 		{
 			return;
@@ -32,17 +32,17 @@ public class GDTribulationSpScrollRect : ScrollRect
 		}
 	}
 
-	public override void OnBeginDrag(PointerEventData _1)
+	public override void OnBeginDrag(PointerEventData p1)
 	{
 		ResetTweener(m_defaultTweener);
-		base.OnBeginDrag(_1);
+		base.OnBeginDrag(p1);
 	}
 
-	private void ResetTweener(Tweener _1, bool _1 = false)
+	private void ResetTweener(Tweener p1, bool p2 = false)
 	{
-		if (_1 != null && _1.active && _1.IsPlaying())
+		if (p1 != null && p1.active && p1.IsPlaying())
 		{
-			_1.Kill(_1);
+			p1.Kill(p2);
 		}
 	}
 }

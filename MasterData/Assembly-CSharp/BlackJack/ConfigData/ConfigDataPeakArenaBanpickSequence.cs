@@ -128,9 +128,9 @@ public sealed class ConfigDataPeakArenaBanpickSequence : IMessage<ConfigDataPeak
 		}
 	}
 
-	public static IEnumerable<ConfigDataPeakArenaBanpickSequence> GetSequences(int _1)
+	public static IEnumerable<ConfigDataPeakArenaBanpickSequence> GetSequences(int p1)
 	{
-		if (!s_sequenceByGroup.TryGetValue(_1, out var value))
+		if (!s_sequenceByGroup.TryGetValue(p1, out var value))
 		{
 			yield break;
 		}
@@ -140,11 +140,11 @@ public sealed class ConfigDataPeakArenaBanpickSequence : IMessage<ConfigDataPeak
 		}
 	}
 
-	public static IEnumerable<ConfigDataPeakArenaBanpickSequence> GetSequences(BattleType _1, int _1 = 0)
+	public static IEnumerable<ConfigDataPeakArenaBanpickSequence> GetSequences(BattleType p1, int p2 = 0)
 	{
-		if (!s_battleType2Group.TryGetValue(_1, out var value))
+		if (!s_battleType2Group.TryGetValue(p1, out var value))
 		{
-			value = _1;
+			value = p2;
 		}
 		if (!s_sequenceByGroup.TryGetValue(value, out var value2))
 		{
@@ -156,9 +156,9 @@ public sealed class ConfigDataPeakArenaBanpickSequence : IMessage<ConfigDataPeak
 		}
 	}
 
-	public static ConfigDataPeakArenaBanpickSequence GetSequence(BattleType _1, int _1)
+	public static ConfigDataPeakArenaBanpickSequence GetSequence(BattleType p1, int p2)
 	{
-		if (!s_battleType2Group.TryGetValue(_1, out var value))
+		if (!s_battleType2Group.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
@@ -168,7 +168,7 @@ public sealed class ConfigDataPeakArenaBanpickSequence : IMessage<ConfigDataPeak
 		}
 		foreach (ConfigDataPeakArenaBanpickSequence item in value2)
 		{
-			if (item.Sequence == _1)
+			if (item.Sequence == p2)
 			{
 				return item;
 			}
@@ -176,15 +176,15 @@ public sealed class ConfigDataPeakArenaBanpickSequence : IMessage<ConfigDataPeak
 		return null;
 	}
 
-	public static ConfigDataPeakArenaBanpickSequence GetSequenceByGroupId(int _1, int _1)
+	public static ConfigDataPeakArenaBanpickSequence GetSequenceByGroupId(int p1, int p2)
 	{
-		if (!s_sequenceByGroup.TryGetValue(_1, out var value))
+		if (!s_sequenceByGroup.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
 		foreach (ConfigDataPeakArenaBanpickSequence item in value)
 		{
-			if (item.Sequence == _1)
+			if (item.Sequence == p2)
 			{
 				return item;
 			}
@@ -192,24 +192,24 @@ public sealed class ConfigDataPeakArenaBanpickSequence : IMessage<ConfigDataPeak
 		return null;
 	}
 
-	public static void BindBattleTypeAndGroup(BattleType _1, int _1)
+	public static void BindBattleTypeAndGroup(BattleType p1, int p2)
 	{
-		if (s_sequenceByGroup.ContainsKey(_1))
+		if (s_sequenceByGroup.ContainsKey(p2))
 		{
-			s_battleType2Group.set_Item(_1, _1);
+			s_battleType2Group.set_Item(p1, p2);
 		}
 	}
 
-	public static void Regist2Group(ConfigDataPeakArenaBanpickSequence _1)
+	public static void Regist2Group(ConfigDataPeakArenaBanpickSequence p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (!s_sequenceByGroup.TryGetValue(_1.Group, out var value))
+			if (!s_sequenceByGroup.TryGetValue(p1.Group, out var value))
 			{
 				value = new List<ConfigDataPeakArenaBanpickSequence>();
-				s_sequenceByGroup.set_Item(_1.Group, value);
+				s_sequenceByGroup.set_Item(p1.Group, value);
 			}
-			value.Add(_1);
+			value.Add(p1);
 			value.Sort((ConfigDataPeakArenaBanpickSequence configDataPeakArenaBanpickSequence, ConfigDataPeakArenaBanpickSequence configDataPeakArenaBanpickSequence2) => configDataPeakArenaBanpickSequence.Sequence - configDataPeakArenaBanpickSequence2.Sequence);
 		}
 	}
@@ -220,16 +220,16 @@ public sealed class ConfigDataPeakArenaBanpickSequence : IMessage<ConfigDataPeak
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPeakArenaBanpickSequence(ConfigDataPeakArenaBanpickSequence _1)
+	public ConfigDataPeakArenaBanpickSequence(ConfigDataPeakArenaBanpickSequence p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Group_ = _1.Group_;
-		Sequence_ = _1.Sequence_;
-		BanpickOperator_ = _1.BanpickOperator_;
-		BanpickType_ = _1.BanpickType_;
-		BanpickCount_ = _1.BanpickCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Group_ = p1.Group_;
+		Sequence_ = p1.Sequence_;
+		BanpickOperator_ = p1.BanpickOperator_;
+		BanpickType_ = p1.BanpickType_;
+		BanpickCount_ = p1.BanpickCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -239,47 +239,47 @@ public sealed class ConfigDataPeakArenaBanpickSequence : IMessage<ConfigDataPeak
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPeakArenaBanpickSequence);
+		return Equals(p1 as ConfigDataPeakArenaBanpickSequence);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPeakArenaBanpickSequence _1)
+	public bool Equals(ConfigDataPeakArenaBanpickSequence p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		if (Sequence != _1.Sequence)
+		if (Sequence != p1.Sequence)
 		{
 			return false;
 		}
-		if (BanpickOperator != _1.BanpickOperator)
+		if (BanpickOperator != p1.BanpickOperator)
 		{
 			return false;
 		}
-		if (BanpickType != _1.BanpickType)
+		if (BanpickType != p1.BanpickType)
 		{
 			return false;
 		}
-		if (BanpickCount != _1.BanpickCount)
+		if (BanpickCount != p1.BanpickCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -324,41 +324,41 @@ public sealed class ConfigDataPeakArenaBanpickSequence : IMessage<ConfigDataPeak
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Group);
 		}
 		if (Sequence != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Sequence);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Sequence);
 		}
 		if (BanpickOperator != BanpickOperatorType.BanpickOperatorType_FirstHand)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)BanpickOperator);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)BanpickOperator);
 		}
 		if (BanpickType != BanpickType.BanpickType_Ban)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)BanpickType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)BanpickType);
 		}
 		if (BanpickCount != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(BanpickCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(BanpickCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -398,66 +398,66 @@ public sealed class ConfigDataPeakArenaBanpickSequence : IMessage<ConfigDataPeak
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPeakArenaBanpickSequence _1)
+	public void MergeFrom(ConfigDataPeakArenaBanpickSequence p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Group != 0)
+			if (p1.Group != 0)
 			{
-				Group = _1.Group;
+				Group = p1.Group;
 			}
-			if (_1.Sequence != 0)
+			if (p1.Sequence != 0)
 			{
-				Sequence = _1.Sequence;
+				Sequence = p1.Sequence;
 			}
-			if (_1.BanpickOperator != BanpickOperatorType.BanpickOperatorType_FirstHand)
+			if (p1.BanpickOperator != BanpickOperatorType.BanpickOperatorType_FirstHand)
 			{
-				BanpickOperator = _1.BanpickOperator;
+				BanpickOperator = p1.BanpickOperator;
 			}
-			if (_1.BanpickType != BanpickType.BanpickType_Ban)
+			if (p1.BanpickType != BanpickType.BanpickType_Ban)
 			{
-				BanpickType = _1.BanpickType;
+				BanpickType = p1.BanpickType;
 			}
-			if (_1.BanpickCount != 0)
+			if (p1.BanpickCount != 0)
 			{
-				BanpickCount = _1.BanpickCount;
+				BanpickCount = p1.BanpickCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			case 32u:
-				Sequence = _1.ReadInt32();
+				Sequence = p1.ReadInt32();
 				break;
 			case 40u:
-				BanpickOperator_ = (BanpickOperatorType)_1.ReadEnum();
+				BanpickOperator_ = (BanpickOperatorType)p1.ReadEnum();
 				break;
 			case 48u:
-				BanpickType_ = (BanpickType)_1.ReadEnum();
+				BanpickType_ = (BanpickType)p1.ReadEnum();
 				break;
 			case 56u:
-				BanpickCount = _1.ReadInt32();
+				BanpickCount = p1.ReadInt32();
 				break;
 			}
 		}

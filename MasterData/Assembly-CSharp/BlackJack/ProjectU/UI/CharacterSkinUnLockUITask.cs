@@ -37,11 +37,11 @@ public sealed class CharacterSkinUnLockUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CharacterSkinUnLockUITask StartTask(ConfigDataCharacterSkinInfo _1)
+	public static CharacterSkinUnLockUITask StartTask(ConfigDataCharacterSkinInfo p1)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, typeof(CharacterSkinUnLockUITask).Name);
-		uIIntentReturnable.SetParam("ConfigDataCharacterSkinInfo", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is CharacterSkinUnLockUITask result))
+		uIIntentReturnable.SetParam("ConfigDataCharacterSkinInfo", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is CharacterSkinUnLockUITask result))
 		{
 			Debug.LogError("start CharacterSkinUnLockUITask error! ");
 			return null;
@@ -49,15 +49,15 @@ public sealed class CharacterSkinUnLockUITask : UITask
 		return result;
 	}
 
-	public CharacterSkinUnLockUITask(string _1)
+	public CharacterSkinUnLockUITask(string p1)
 		: base(typeof(CharacterSkinUnLockUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -70,10 +70,10 @@ public sealed class CharacterSkinUnLockUITask : UITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -128,20 +128,20 @@ public sealed class CharacterSkinUnLockUITask : UITask
 	{
 	}
 
-	private void OnCloseCb(UIControllerBase _1)
+	private void OnCloseCb(UIControllerBase p1)
 	{
-		PlayUIProcess(m_skinUnLockCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_skinUnLockCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_skinConf = uIIntentCustom.GetClassParam<ConfigDataCharacterSkinInfo>("ConfigDataCharacterSkinInfo");
 		}
-		m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_CharacterGrowSetUp);
+		m_playerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_CharacterGrowSetUp);
 	}
 }

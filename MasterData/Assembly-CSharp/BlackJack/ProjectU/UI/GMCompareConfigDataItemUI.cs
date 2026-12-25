@@ -45,31 +45,31 @@ public class GMCompareConfigDataItemUI : ScrollItemBaseUIController
 	[AutoBind("./text11", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_newTotalConfigNumText;
 
-	public void SetItemData(GMCompareConfigInfo _1)
+	public void SetItemData(GMCompareConfigInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			this.SetActiveSafely(_1: false);
+			this.SetActiveSafely(p2: false);
 			return;
 		}
-		this.SetActiveSafely(_1: true);
+		this.SetActiveSafely(p2: true);
 		m_image.SetAlpha((m_itemIndex % 2 == 0) ? 0.5f : 0.25f);
 		m_indexText.text = m_itemIndex.ToString();
-		m_configNametext.text = _1.OldInfo.ConfigName;
-		m_oldAllLoadedConfigNumText.text = _1.OldInfo.AllLoadedConfigNum.ToString();
-		m_oldUsedConfigNumText.text = _1.OldInfo.UsedConfigNum.ToString();
-		m_oldLoadedAssetNumText.text = _1.OldInfo.LoadedAssetNum.ToString();
-		m_oldAllAssetNumText.text = _1.OldInfo.AllAssetNum.ToString();
-		m_oldTotalConfigNumText.text = _1.OldInfo.AllConfigNum.ToString();
-		m_newAllLoadedConfigNumText.text = _1.NewInfo.AllLoadedConfigNum.ToString();
-		m_newUsedConfigNumText.text = _1.NewInfo.UsedConfigNum.ToString();
-		m_newLoadedAssetNumText.text = _1.NewInfo.LoadedAssetNum.ToString();
-		m_newAllAssetNumText.text = _1.NewInfo.AllAssetNum.ToString();
-		m_newTotalConfigNumText.text = _1.NewInfo.AllConfigNum.ToString();
-		m_newAllLoadedConfigNumText.color = ((_1.OldInfo.AllLoadedConfigNum == _1.NewInfo.AllLoadedConfigNum) ? Color.black : Color.red);
-		m_newUsedConfigNumText.color = ((_1.OldInfo.UsedConfigNum == _1.NewInfo.UsedConfigNum) ? Color.black : Color.red);
-		m_newLoadedAssetNumText.color = ((_1.OldInfo.LoadedAssetNum == _1.NewInfo.LoadedAssetNum) ? Color.black : Color.red);
-		m_newAllAssetNumText.color = ((_1.OldInfo.AllAssetNum == _1.NewInfo.AllAssetNum) ? Color.black : Color.red);
-		m_newTotalConfigNumText.color = ((_1.OldInfo.AllConfigNum == _1.NewInfo.AllConfigNum) ? Color.black : Color.red);
+		m_configNametext.text = p1.OldInfo.ConfigName;
+		m_oldAllLoadedConfigNumText.text = p1.OldInfo.AllLoadedConfigNum.ToString();
+		m_oldUsedConfigNumText.text = p1.OldInfo.UsedConfigNum.ToString();
+		m_oldLoadedAssetNumText.text = p1.OldInfo.LoadedAssetNum.ToString();
+		m_oldAllAssetNumText.text = p1.OldInfo.AllAssetNum.ToString();
+		m_oldTotalConfigNumText.text = p1.OldInfo.AllConfigNum.ToString();
+		m_newAllLoadedConfigNumText.text = p1.NewInfo.AllLoadedConfigNum.ToString();
+		m_newUsedConfigNumText.text = p1.NewInfo.UsedConfigNum.ToString();
+		m_newLoadedAssetNumText.text = p1.NewInfo.LoadedAssetNum.ToString();
+		m_newAllAssetNumText.text = p1.NewInfo.AllAssetNum.ToString();
+		m_newTotalConfigNumText.text = p1.NewInfo.AllConfigNum.ToString();
+		m_newAllLoadedConfigNumText.color = ((p1.OldInfo.AllLoadedConfigNum == p1.NewInfo.AllLoadedConfigNum) ? Color.black : Color.red);
+		m_newUsedConfigNumText.color = ((p1.OldInfo.UsedConfigNum == p1.NewInfo.UsedConfigNum) ? Color.black : Color.red);
+		m_newLoadedAssetNumText.color = ((p1.OldInfo.LoadedAssetNum == p1.NewInfo.LoadedAssetNum) ? Color.black : Color.red);
+		m_newAllAssetNumText.color = ((p1.OldInfo.AllAssetNum == p1.NewInfo.AllAssetNum) ? Color.black : Color.red);
+		m_newTotalConfigNumText.color = ((p1.OldInfo.AllConfigNum == p1.NewInfo.AllConfigNum) ? Color.black : Color.red);
 	}
 }

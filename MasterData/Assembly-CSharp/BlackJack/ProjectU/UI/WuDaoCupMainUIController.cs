@@ -75,50 +75,50 @@ public class WuDaoCupMainUIController : UIControllerBase
 		BuildSectItemControllersFromChildren();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
 		if (m_mainStateCtrl == null)
 		{
 			return null;
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdatePanel(WuDaoCupMainViewData _1)
+	public void UpdatePanel(WuDaoCupMainViewData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			UpdateSectItems(null);
-			m_challengeButton.SetActiveSafely(_1: false);
-			m_resetButton.SetActiveSafely(_1: false);
+			m_challengeButton.SetActiveSafely(p2: false);
+			m_resetButton.SetActiveSafely(p2: false);
 			return;
 		}
-		m_data = _1;
-		m_difficultyText.SetTextSafely((_1.CurrentDifficulty > 0) ? _1.CurrentDifficulty.ToString() : "-");
-		m_timeText.SetTextSafely(_1.ActivityTimeText);
-		SetStateSafely(m_difficultyStateCtrl, GetDifficultyState(_1));
-		SetStateSafely(m_progressStateCtrl, GetProgressState(_1.ProsperityLevel));
-		SetStateSafely(m_titleGroupStateCtrl, GetTitleState(_1.ProsperityLevel));
-		m_resetButton.SetActiveSafely(_1.HasAnyFinishedLevel);
-		UpdateSectItems(_1.SectItems);
-		UpdateChallengeItem(_1.ChallengeItem);
+		m_data = p1;
+		m_difficultyText.SetTextSafely((p1.CurrentDifficulty > 0) ? p1.CurrentDifficulty.ToString() : "-");
+		m_timeText.SetTextSafely(p1.ActivityTimeText);
+		SetStateSafely(m_difficultyStateCtrl, GetDifficultyState(p1));
+		SetStateSafely(m_progressStateCtrl, GetProgressState(p1.ProsperityLevel));
+		SetStateSafely(m_titleGroupStateCtrl, GetTitleState(p1.ProsperityLevel));
+		m_resetButton.SetActiveSafely(p1.HasAnyFinishedLevel);
+		UpdateSectItems(p1.SectItems);
+		UpdateChallengeItem(p1.ChallengeItem);
 	}
 
-	public void PlayLevelUpEffect(bool _1 = false)
+	public void PlayLevelUpEffect(bool p1 = false)
 	{
 		foreach (WuDaoCupSectItemUIController sectItemCtrl in m_sectItemCtrlList)
 		{
 			if (sectItemCtrl.gameObject.activeSelf)
 			{
-				sectItemCtrl.PlayLevelUpEffect(_1);
+				sectItemCtrl.PlayLevelUpEffect(p1);
 			}
 		}
 		if (m_data != null && m_data.ChallengeItem != null && !m_data.ChallengeItem.IsLocked)
 		{
-			m_challengeEffect.SetActiveSafely(!_1);
+			m_challengeEffect.SetActiveSafely(!p1);
 		}
-		if (!_1)
+		if (!p1)
 		{
 			CancelInvoke("ResetLevelUpEffect");
 			Invoke("ResetLevelUpEffect", 1.5f);
@@ -127,31 +127,31 @@ public class WuDaoCupMainUIController : UIControllerBase
 
 	private void ResetLevelUpEffect()
 	{
-		PlayLevelUpEffect(_1: true);
+		PlayLevelUpEffect(p1: true);
 	}
 
-	private void UpdateSectItems(List<WuDaoCupSectItemData> _1)
+	private void UpdateSectItems(List<WuDaoCupSectItemData> p1)
 	{
-		int num = _1?.Count ?? 0;
+		int num = p1?.Count ?? 0;
 		for (int i = 0; i < m_sectItemCtrlList.Count; i++)
 		{
 			bool flag = i < num;
 			m_sectItemCtrlList.get_Item(i).SetActiveSafely(flag);
 			if (flag)
 			{
-				m_sectItemCtrlList.get_Item(i).UpdateItem(_1.get_Item(i));
+				m_sectItemCtrlList.get_Item(i).UpdateItem(p1.get_Item(i));
 			}
 		}
 	}
 
-	private void UpdateChallengeItem(WuDaoCupSectItemData _1)
+	private void UpdateChallengeItem(WuDaoCupSectItemData p1)
 	{
-		bool flag = _1 != null;
+		bool flag = p1 != null;
 		m_challengeButton.SetActiveSafely(flag);
 		if (flag)
 		{
-			m_challengeNameText.SetTextSafely((_1.SectConfig != null) ? _1.SectConfig.Name : string.Empty);
-			SetStateSafely(m_challengeStateCtrl, _1.IsLocked ? "Locked" : "Unlock");
+			m_challengeNameText.SetTextSafely((p1.SectConfig != null) ? p1.SectConfig.Name : string.Empty);
+			SetStateSafely(m_challengeStateCtrl, p1.IsLocked ? "Locked" : "Unlock");
 		}
 	}
 
@@ -174,28 +174,28 @@ public class WuDaoCupMainUIController : UIControllerBase
 		}
 	}
 
-	private void OnSectItemClick(WuDaoCupSectItemData _1)
+	private void OnSectItemClick(WuDaoCupSectItemData p1)
 	{
 		if (EventOnSectItemClick != null)
 		{
-			EventOnSectItemClick(_1);
+			EventOnSectItemClick(p1);
 		}
 	}
 
-	private string GetDifficultyState(WuDaoCupMainViewData _1)
+	private string GetDifficultyState(WuDaoCupMainViewData p1)
 	{
-		if (_1 == null || _1.EntryConfig == null || _1.EntryConfig.Difficulties == null || _1.EntryConfig.Difficulties.Count == 0 || _1.CurrentDifficulty <= 0)
+		if (p1 == null || p1.EntryConfig == null || p1.EntryConfig.Difficulties == null || p1.EntryConfig.Difficulties.Count == 0 || p1.CurrentDifficulty <= 0)
 		{
 			return "Normal";
 		}
-		int num = _1.EntryConfig.Difficulties.IndexOf(_1.CurrentDifficulty);
+		int num = p1.EntryConfig.Difficulties.IndexOf(p1.CurrentDifficulty);
 		if (num < 0)
 		{
-			if (_1.CurrentDifficulty >= 70)
+			if (p1.CurrentDifficulty >= 70)
 			{
 				return "Challenge";
 			}
-			if (_1.CurrentDifficulty < 50)
+			if (p1.CurrentDifficulty < 50)
 			{
 				return "Normal";
 			}
@@ -205,16 +205,16 @@ public class WuDaoCupMainUIController : UIControllerBase
 		{
 			return "Normal";
 		}
-		if (_1.EntryConfig.Difficulties.Count > 2 && num >= _1.EntryConfig.Difficulties.Count - 1)
+		if (p1.EntryConfig.Difficulties.Count > 2 && num >= p1.EntryConfig.Difficulties.Count - 1)
 		{
 			return "Challenge";
 		}
 		return "Hard";
 	}
 
-	private string GetProgressState(int _1)
+	private string GetProgressState(int p1)
 	{
-		int num = Mathf.Clamp(_1, 0, 6);
+		int num = Mathf.Clamp(p1, 0, 6);
 		if (num > 0)
 		{
 			return $"Grid_{num:00}";
@@ -222,17 +222,17 @@ public class WuDaoCupMainUIController : UIControllerBase
 		return "Grid_None";
 	}
 
-	private string GetTitleState(int _1)
+	private string GetTitleState(int p1)
 	{
-		int num = Mathf.Clamp(_1, 1, 6);
+		int num = Mathf.Clamp(p1, 1, 6);
 		return $"Title_{num:00}";
 	}
 
-	private void SetStateSafely(CommonUIStateController _1, string _1)
+	private void SetStateSafely(CommonUIStateController p1, string p2)
 	{
-		if (_1 != null && !string.IsNullOrEmpty(_1))
+		if (p1 != null && !string.IsNullOrEmpty(p2))
 		{
-			_1.SetToUIStateExtra(_1);
+			p1.SetToUIStateExtra(p2);
 		}
 	}
 

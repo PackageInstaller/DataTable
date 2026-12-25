@@ -88,14 +88,14 @@ public sealed class ProHomeTravelEventTextHistoryInfo : IMessage<ProHomeTravelEv
 	}
 
 	[DebuggerNonUserCode]
-	public ProHomeTravelEventTextHistoryInfo(ProHomeTravelEventTextHistoryInfo _1)
+	public ProHomeTravelEventTextHistoryInfo(ProHomeTravelEventTextHistoryInfo p1)
 		: this()
 	{
-		TextId_ = _1.TextId_;
-		Reward_ = _1.Reward_.Clone();
-		AchievementId_ = _1.AchievementId_;
-		IsNewAchievement_ = _1.IsNewAchievement_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TextId_ = p1.TextId_;
+		Reward_ = p1.Reward_.Clone();
+		AchievementId_ = p1.AchievementId_;
+		IsNewAchievement_ = p1.IsNewAchievement_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProHomeTravelEventTextHistoryInfo : IMessage<ProHomeTravelEv
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProHomeTravelEventTextHistoryInfo);
+		return Equals(p1 as ProHomeTravelEventTextHistoryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProHomeTravelEventTextHistoryInfo _1)
+	public bool Equals(ProHomeTravelEventTextHistoryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TextId != _1.TextId)
+		if (TextId != p1.TextId)
 		{
 			return false;
 		}
-		if (!Reward_.Equals(_1.Reward_))
+		if (!Reward_.Equals(p1.Reward_))
 		{
 			return false;
 		}
-		if (AchievementId != _1.AchievementId)
+		if (AchievementId != p1.AchievementId)
 		{
 			return false;
 		}
-		if (IsNewAchievement != _1.IsNewAchievement)
+		if (IsNewAchievement != p1.IsNewAchievement)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProHomeTravelEventTextHistoryInfo : IMessage<ProHomeTravelEv
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TextId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TextId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TextId);
 		}
-		Reward_.WriteTo(_1, _repeated_Reward_codec);
+		Reward_.WriteTo(p1, _repeated_Reward_codec);
 		if (AchievementId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(AchievementId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(AchievementId);
 		}
 		if (IsNewAchievement)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsNewAchievement);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsNewAchievement);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class ProHomeTravelEventTextHistoryInfo : IMessage<ProHomeTravelEv
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProHomeTravelEventTextHistoryInfo _1)
+	public void MergeFrom(ProHomeTravelEventTextHistoryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TextId != 0)
+			if (p1.TextId != 0)
 			{
-				TextId = _1.TextId;
+				TextId = p1.TextId;
 			}
-			Reward_.Add(_1.Reward_);
-			if (_1.AchievementId != 0)
+			Reward_.Add(p1.Reward_);
+			if (p1.AchievementId != 0)
 			{
-				AchievementId = _1.AchievementId;
+				AchievementId = p1.AchievementId;
 			}
-			if (_1.IsNewAchievement)
+			if (p1.IsNewAchievement)
 			{
-				IsNewAchievement = _1.IsNewAchievement;
+				IsNewAchievement = p1.IsNewAchievement;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TextId = _1.ReadInt32();
+				TextId = p1.ReadInt32();
 				break;
 			case 18u:
-				Reward_.AddEntriesFrom(_1, _repeated_Reward_codec);
+				Reward_.AddEntriesFrom(p1, _repeated_Reward_codec);
 				break;
 			case 24u:
-				AchievementId = _1.ReadInt32();
+				AchievementId = p1.ReadInt32();
 				break;
 			case 32u:
-				IsNewAchievement = _1.ReadBool();
+				IsNewAchievement = p1.ReadBool();
 				break;
 			}
 		}

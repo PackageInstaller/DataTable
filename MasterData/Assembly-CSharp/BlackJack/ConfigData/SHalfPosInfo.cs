@@ -24,7 +24,7 @@ public sealed class SHalfPosInfo : IMessage<SHalfPosInfo>, IMessage, IEquatable<
 	public static MessageParser<SHalfPosInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(185);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(188);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class SHalfPosInfo : IMessage<SHalfPosInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public SHalfPosInfo(SHalfPosInfo _1)
+	public SHalfPosInfo(SHalfPosInfo p1)
 		: this()
 	{
-		Sign_ = _1.Sign_;
-		Career_ = _1.Career_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Sign_ = p1.Sign_;
+		Career_ = p1.Career_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class SHalfPosInfo : IMessage<SHalfPosInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SHalfPosInfo);
+		return Equals(p1 as SHalfPosInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SHalfPosInfo _1)
+	public bool Equals(SHalfPosInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Sign != _1.Sign)
+		if (Sign != p1.Sign)
 		{
 			return false;
 		}
-		if (Career != _1.Career)
+		if (Career != p1.Career)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class SHalfPosInfo : IMessage<SHalfPosInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Sign != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)Sign);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)Sign);
 		}
 		if (Career != CareerType.CareerType_Swordsman)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteEnum((int)Career);
+			p1.WriteRawTag(16);
+			p1.WriteEnum((int)Career);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class SHalfPosInfo : IMessage<SHalfPosInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SHalfPosInfo _1)
+	public void MergeFrom(SHalfPosInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Sign != ActorSign.ActorSign_Unknow)
+			if (p1.Sign != ActorSign.ActorSign_Unknow)
 			{
-				Sign = _1.Sign;
+				Sign = p1.Sign;
 			}
-			if (_1.Career != CareerType.CareerType_Swordsman)
+			if (p1.Career != CareerType.CareerType_Swordsman)
 			{
-				Career = _1.Career;
+				Career = p1.Career;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Sign_ = (ActorSign)_1.ReadEnum();
+				Sign_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 16u:
-				Career_ = (CareerType)_1.ReadEnum();
+				Career_ = (CareerType)p1.ReadEnum();
 				break;
 			}
 		}

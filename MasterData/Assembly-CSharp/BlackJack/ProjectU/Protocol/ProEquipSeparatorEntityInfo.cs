@@ -29,6 +29,12 @@ public sealed class ProEquipSeparatorEntityInfo : IMessage<ProEquipSeparatorEnti
 
 	private readonly RepeatedField<int> NewCharacterIds_ = new RepeatedField<int>();
 
+	public const int ReInforceItemsFieldNumber = 4;
+
+	private static readonly FieldCodec<ProPlayerTeamBattleFormationReInforceItem> _repeated_ReInforceItems_codec = FieldCodec.ForMessage(34u, ProPlayerTeamBattleFormationReInforceItem.Parser);
+
+	private readonly RepeatedField<ProPlayerTeamBattleFormationReInforceItem> ReInforceItems_ = new RepeatedField<ProPlayerTeamBattleFormationReInforceItem>();
+
 	[DebuggerNonUserCode]
 	public static MessageParser<ProEquipSeparatorEntityInfo> Parser => _parser;
 
@@ -58,18 +64,22 @@ public sealed class ProEquipSeparatorEntityInfo : IMessage<ProEquipSeparatorEnti
 	public RepeatedField<int> NewCharacterIds => NewCharacterIds_;
 
 	[DebuggerNonUserCode]
+	public RepeatedField<ProPlayerTeamBattleFormationReInforceItem> ReInforceItems => ReInforceItems_;
+
+	[DebuggerNonUserCode]
 	public ProEquipSeparatorEntityInfo()
 	{
 	}
 
 	[DebuggerNonUserCode]
-	public ProEquipSeparatorEntityInfo(ProEquipSeparatorEntityInfo _1)
+	public ProEquipSeparatorEntityInfo(ProEquipSeparatorEntityInfo p1)
 		: this()
 	{
-		ESType_ = _1.ESType_;
-		AllCharacters_ = _1.AllCharacters_.Clone();
-		NewCharacterIds_ = _1.NewCharacterIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ESType_ = p1.ESType_;
+		AllCharacters_ = p1.AllCharacters_.Clone();
+		NewCharacterIds_ = p1.NewCharacterIds_.Clone();
+		ReInforceItems_ = p1.ReInforceItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +89,39 @@ public sealed class ProEquipSeparatorEntityInfo : IMessage<ProEquipSeparatorEnti
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProEquipSeparatorEntityInfo);
+		return Equals(p1 as ProEquipSeparatorEntityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProEquipSeparatorEntityInfo _1)
+	public bool Equals(ProEquipSeparatorEntityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ESType != _1.ESType)
+		if (ESType != p1.ESType)
 		{
 			return false;
 		}
-		if (!AllCharacters_.Equals(_1.AllCharacters_))
+		if (!AllCharacters_.Equals(p1.AllCharacters_))
 		{
 			return false;
 		}
-		if (!NewCharacterIds_.Equals(_1.NewCharacterIds_))
+		if (!NewCharacterIds_.Equals(p1.NewCharacterIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		if (!ReInforceItems_.Equals(p1.ReInforceItems_))
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -120,6 +134,7 @@ public sealed class ProEquipSeparatorEntityInfo : IMessage<ProEquipSeparatorEnti
 		}
 		num ^= AllCharacters_.GetHashCode();
 		num ^= NewCharacterIds_.GetHashCode();
+		num ^= ReInforceItems_.GetHashCode();
 		if (_unknownFields != null)
 		{
 			num ^= _unknownFields.GetHashCode();
@@ -134,18 +149,19 @@ public sealed class ProEquipSeparatorEntityInfo : IMessage<ProEquipSeparatorEnti
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ESType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ESType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ESType);
 		}
-		AllCharacters_.WriteTo(_1, _repeated_AllCharacters_codec);
-		NewCharacterIds_.WriteTo(_1, _repeated_NewCharacterIds_codec);
+		AllCharacters_.WriteTo(p1, _repeated_AllCharacters_codec);
+		NewCharacterIds_.WriteTo(p1, _repeated_NewCharacterIds_codec);
+		ReInforceItems_.WriteTo(p1, _repeated_ReInforceItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -159,6 +175,7 @@ public sealed class ProEquipSeparatorEntityInfo : IMessage<ProEquipSeparatorEnti
 		}
 		num += AllCharacters_.CalculateSize(_repeated_AllCharacters_codec);
 		num += NewCharacterIds_.CalculateSize(_repeated_NewCharacterIds_codec);
+		num += ReInforceItems_.CalculateSize(_repeated_ReInforceItems_codec);
 		if (_unknownFields != null)
 		{
 			num += _unknownFields.CalculateSize();
@@ -167,40 +184,44 @@ public sealed class ProEquipSeparatorEntityInfo : IMessage<ProEquipSeparatorEnti
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProEquipSeparatorEntityInfo _1)
+	public void MergeFrom(ProEquipSeparatorEntityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ESType != 0)
+			if (p1.ESType != 0)
 			{
-				ESType = _1.ESType;
+				ESType = p1.ESType;
 			}
-			AllCharacters_.Add(_1.AllCharacters_);
-			NewCharacterIds_.Add(_1.NewCharacterIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			AllCharacters_.Add(p1.AllCharacters_);
+			NewCharacterIds_.Add(p1.NewCharacterIds_);
+			ReInforceItems_.Add(p1.ReInforceItems_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ESType = _1.ReadInt32();
+				ESType = p1.ReadInt32();
 				break;
 			case 18u:
-				AllCharacters_.AddEntriesFrom(_1, _repeated_AllCharacters_codec);
+				AllCharacters_.AddEntriesFrom(p1, _repeated_AllCharacters_codec);
 				break;
 			case 24u:
 			case 26u:
-				NewCharacterIds_.AddEntriesFrom(_1, _repeated_NewCharacterIds_codec);
+				NewCharacterIds_.AddEntriesFrom(p1, _repeated_NewCharacterIds_codec);
+				break;
+			case 34u:
+				ReInforceItems_.AddEntriesFrom(p1, _repeated_ReInforceItems_codec);
 				break;
 			}
 		}

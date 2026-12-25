@@ -6,10 +6,10 @@ public class BattleEventGetHandCard : BattleEvent
 
 	public BattleSouShenCard Card => (BattleSouShenCard)m_params[1];
 
-	public BattleEventGetHandCard(ControllerId _1, BattleSouShenCard _1)
+	public BattleEventGetHandCard(ControllerId p1, BattleSouShenCard p2)
 	{
 		m_type = BattleEventType.BattleEventType_SouShen_GetHandCard;
-		m_params[0] = _1;
-		m_params[1] = _1;
+		m_params[0] = p1;
+		m_params[1] = p2;
 	}
 }

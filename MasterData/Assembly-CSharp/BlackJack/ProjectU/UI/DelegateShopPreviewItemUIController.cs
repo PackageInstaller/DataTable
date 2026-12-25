@@ -20,12 +20,12 @@ public class DelegateShopPreviewItemUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemDummy.transform, true, false);
+		m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemDummy.transform, p2: true, p3: false);
 	}
 
-	public void UpdateView(ItemInfo _1)
+	public void UpdateView(ItemInfo p1)
 	{
-		m_itemCtrl.SetItemInfo(_1, _1: false);
-		m_text.text = UIUtility.GetItemName(_1.ItemId, _1.ItemType);
+		m_itemCtrl.SetItemInfo(p1, p2: false);
+		m_text.text = UIUtility.GetItemName(p1.ItemId, p1.ItemType);
 	}
 }

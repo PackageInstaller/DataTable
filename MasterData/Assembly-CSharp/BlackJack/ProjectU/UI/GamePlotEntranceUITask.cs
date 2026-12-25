@@ -10,7 +10,7 @@ using IngameDebugConsole;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class GamePlotEntranceUITask(string _1) : UITask(typeof(GamePlotEntranceUITask).Name)
+public sealed class GamePlotEntranceUITask(string p1) : UITask(typeof(GamePlotEntranceUITask).Name)
 {
 	private GamePlotEntranceUIController m_mainCtrl;
 
@@ -42,23 +42,23 @@ public sealed class GamePlotEntranceUITask(string _1) : UITask(typeof(GamePlotEn
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
 	[ConsoleMethod("gameplot", "机剧情汇总入口UITask", new string[] { "prevIntent" })]
-	public static GamePlotEntranceUITask StartUITaskGM(UIIntent _1)
+	public static GamePlotEntranceUITask StartUITaskGM(UIIntent p1)
 	{
-		_1 = WorldMapUITask.Instance.CurrentIntent;
+		p1 = WorldMapUITask.Instance.CurrentIntent;
 		WorldMapUITask.Instance.Pause();
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "GamePlotEntranceUITask");
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as GamePlotEntranceUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, "GamePlotEntranceUITask");
+		return UIManager.Instance.StartUITask(p2, p2: true) as GamePlotEntranceUITask;
 	}
 
-	public static GamePlotEntranceUITask StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static GamePlotEntranceUITask StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "GamePlotEntranceUITask");
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as GamePlotEntranceUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, "GamePlotEntranceUITask");
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2) as GamePlotEntranceUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -71,9 +71,9 @@ public sealed class GamePlotEntranceUITask(string _1) : UITask(typeof(GamePlotEn
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -125,7 +125,7 @@ public sealed class GamePlotEntranceUITask(string _1) : UITask(typeof(GamePlotEn
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateProcess(p1: true));
 		}
 		if (m_mainCtrl != null)
 		{
@@ -141,7 +141,7 @@ public sealed class GamePlotEntranceUITask(string _1) : UITask(typeof(GamePlotEn
 	private void OnBackBtnClick()
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.CreateProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 		});
@@ -152,44 +152,44 @@ public sealed class GamePlotEntranceUITask(string _1) : UITask(typeof(GamePlotEn
 		QuickEnterUITask.SetBelongUITask(this);
 	}
 
-	private void OnSubEntryClick(int _1)
+	private void OnSubEntryClick(int p1)
 	{
-		ConfigDataStorySumCatalogInfo configDataStorySumCatalogInfo = ConfigDataLoader.Instance.GetConfigDataStorySumCatalogInfo(_1);
+		ConfigDataStorySumCatalogInfo configDataStorySumCatalogInfo = ConfigDataLoader.Instance.GetConfigDataStorySumCatalogInfo(p1);
 		if (configDataStorySumCatalogInfo == null)
 		{
 			return;
 		}
 		int tabCatalogInfoIdByTabIdx = GamePlotUtil.GetTabCatalogInfoIdByTabIdx(m_currentTabIdx);
-		if (_1 == 10300 && configDataStorySumCatalogInfo.ChildIds.Count > 0)
+		if (p1 == 10300 && configDataStorySumCatalogInfo.ChildIds.Count > 0)
 		{
-			GamePlotSubEntryShenMoUITask.StartUITask(CurrentIntent, _1, tabCatalogInfoIdByTabIdx);
+			GamePlotSubEntryShenMoUITask.StartUITask(CurrentIntent, p1, tabCatalogInfoIdByTabIdx);
 			Pause();
 			return;
 		}
-		if ((_1 == 40100 || _1 == 40200 || _1 == 40300) && configDataStorySumCatalogInfo.ChildIds.Count > 0)
+		if ((p1 == 40100 || p1 == 40200 || p1 == 40300) && configDataStorySumCatalogInfo.ChildIds.Count > 0)
 		{
-			GamePlotSubEntryYiWenUITask.StartUITask(CurrentIntent, _1, tabCatalogInfoIdByTabIdx);
+			GamePlotSubEntryYiWenUITask.StartUITask(CurrentIntent, p1, tabCatalogInfoIdByTabIdx);
 			Pause();
 			return;
 		}
-		int num = configDataStorySumCatalogInfo.ItemIds.FirstOrDefault();
-		GamePlotDetailUITask.StartUITask(CurrentIntent, num);
+		int p2 = configDataStorySumCatalogInfo.ItemIds.FirstOrDefault();
+		GamePlotDetailUITask.StartUITask(CurrentIntent, p2);
 		if (configDataStorySumCatalogInfo.IsNewCollection)
 		{
 			IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-			GameFunctionType gameFunctionType = GameFunctionType.GameFunctionType_StorySummaryEntrance;
-			if (!gamePlayer._0024vzd(gameFunctionType, num))
+			GameFunctionType p3 = GameFunctionType.GameFunctionType_StorySummaryEntrance;
+			if (!gamePlayer._0024xaD(p3, p2))
 			{
-				gamePlayer._0024Xzd(gameFunctionType, num);
+				gamePlayer._0024ZaD(p3, p2);
 				ActivityIntegrationEntryUtility.UpdateStorySummaryRedPoint();
 			}
 		}
 		Pause();
 	}
 
-	private void OnSubTabClicked(int _1)
+	private void OnSubTabClicked(int p1)
 	{
-		m_currentTabIdx = _1;
+		m_currentTabIdx = p1;
 		if (m_mainCtrl != null)
 		{
 			m_mainCtrl.UpdateProgress();

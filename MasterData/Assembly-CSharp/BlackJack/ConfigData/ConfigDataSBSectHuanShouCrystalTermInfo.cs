@@ -145,7 +145,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescForNumStrKey
@@ -160,13 +160,13 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string DescForNum => ConfigDataUtils._0024MGb(DescForNumStrKey);
+	public string DescForNum => ConfigDataUtils._0024Shb(DescForNumStrKey);
 
-	public ConfigDataSBSectHuanShouCrystalTermEffectInfo GetEffectInfoByRarity(SBSectHuanShouCrystalTermRarity _1)
+	public ConfigDataSBSectHuanShouCrystalTermEffectInfo GetEffectInfoByRarity(SBSectHuanShouCrystalTermRarity p1)
 	{
-		if (m_rarity2EffectDict.ContainsKey(_1))
+		if (m_rarity2EffectDict.ContainsKey(p1))
 		{
-			return m_rarity2EffectDict.get_Item(_1);
+			return m_rarity2EffectDict.get_Item(p1);
 		}
 		return null;
 	}
@@ -177,18 +177,18 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSBSectHuanShouCrystalTermInfo(ConfigDataSBSectHuanShouCrystalTermInfo _1)
+	public ConfigDataSBSectHuanShouCrystalTermInfo(ConfigDataSBSectHuanShouCrystalTermInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TermGroup_ = _1.TermGroup_;
-		TermFuncType_ = _1.TermFuncType_;
-		SpecificCrystalType_ = _1.SpecificCrystalType_;
-		RandomWeight_ = _1.RandomWeight_;
-		LevelEffectList_ = _1.LevelEffectList_.Clone();
-		DescStrKey_ = _1.DescStrKey_;
-		DescForNumStrKey_ = _1.DescForNumStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TermGroup_ = p1.TermGroup_;
+		TermFuncType_ = p1.TermFuncType_;
+		SpecificCrystalType_ = p1.SpecificCrystalType_;
+		RandomWeight_ = p1.RandomWeight_;
+		LevelEffectList_ = p1.LevelEffectList_.Clone();
+		DescStrKey_ = p1.DescStrKey_;
+		DescForNumStrKey_ = p1.DescForNumStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -198,55 +198,55 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSBSectHuanShouCrystalTermInfo);
+		return Equals(p1 as ConfigDataSBSectHuanShouCrystalTermInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSBSectHuanShouCrystalTermInfo _1)
+	public bool Equals(ConfigDataSBSectHuanShouCrystalTermInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TermGroup != _1.TermGroup)
+		if (TermGroup != p1.TermGroup)
 		{
 			return false;
 		}
-		if (TermFuncType != _1.TermFuncType)
+		if (TermFuncType != p1.TermFuncType)
 		{
 			return false;
 		}
-		if (SpecificCrystalType != _1.SpecificCrystalType)
+		if (SpecificCrystalType != p1.SpecificCrystalType)
 		{
 			return false;
 		}
-		if (RandomWeight != _1.RandomWeight)
+		if (RandomWeight != p1.RandomWeight)
 		{
 			return false;
 		}
-		if (!LevelEffectList_.Equals(_1.LevelEffectList_))
+		if (!LevelEffectList_.Equals(p1.LevelEffectList_))
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (DescForNumStrKey != _1.DescForNumStrKey)
+		if (DescForNumStrKey != p1.DescForNumStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -296,47 +296,47 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TermGroup != SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Basic)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)TermGroup);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)TermGroup);
 		}
 		if (TermFuncType != SBSectHuanShouCrystalTermFuncType.SBSectHuanShouCrystalTermFuncType_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)TermFuncType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)TermFuncType);
 		}
 		if (SpecificCrystalType != SBSectHuanShouCrystalType.SBSectHuanShouCrystalType_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)SpecificCrystalType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)SpecificCrystalType);
 		}
 		if (RandomWeight != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(RandomWeight);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(RandomWeight);
 		}
-		LevelEffectList_.WriteTo(_1, _repeated_LevelEffectList_codec);
+		LevelEffectList_.WriteTo(p1, _repeated_LevelEffectList_codec);
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(DescStrKey);
 		}
 		if (DescForNumStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(DescForNumStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(DescForNumStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -381,36 +381,36 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSBSectHuanShouCrystalTermInfo _1)
+	public void MergeFrom(ConfigDataSBSectHuanShouCrystalTermInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.TermGroup != SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Basic)
+		if (p1.TermGroup != SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Basic)
 		{
-			TermGroup = _1.TermGroup;
+			TermGroup = p1.TermGroup;
 		}
-		if (_1.TermFuncType != SBSectHuanShouCrystalTermFuncType.SBSectHuanShouCrystalTermFuncType_None)
+		if (p1.TermFuncType != SBSectHuanShouCrystalTermFuncType.SBSectHuanShouCrystalTermFuncType_None)
 		{
-			TermFuncType = _1.TermFuncType;
+			TermFuncType = p1.TermFuncType;
 		}
-		if (_1.SpecificCrystalType != SBSectHuanShouCrystalType.SBSectHuanShouCrystalType_None)
+		if (p1.SpecificCrystalType != SBSectHuanShouCrystalType.SBSectHuanShouCrystalType_None)
 		{
-			SpecificCrystalType = _1.SpecificCrystalType;
+			SpecificCrystalType = p1.SpecificCrystalType;
 		}
-		if (_1.RandomWeight != 0)
+		if (p1.RandomWeight != 0)
 		{
-			RandomWeight = _1.RandomWeight;
+			RandomWeight = p1.RandomWeight;
 		}
 		if (LevelEffectList_ == CommonFields.DefaultInts)
 		{
 			LevelEffectList_ = CommonFields.TempInts;
-			LevelEffectList_.Add(_1.LevelEffectList_);
+			LevelEffectList_.Add(p1.LevelEffectList_);
 			if (LevelEffectList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -422,51 +422,51 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			LevelEffectList_.Add(_1.LevelEffectList_);
+			LevelEffectList_.Add(p1.LevelEffectList_);
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.DescForNumStrKey.Length != 0)
+		if (p1.DescForNumStrKey.Length != 0)
 		{
-			DescForNumStrKey = _1.DescForNumStrKey;
+			DescForNumStrKey = p1.DescForNumStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TermGroup_ = (SBSectHuanShouCrystalTermGroupType)_1.ReadEnum();
+				TermGroup_ = (SBSectHuanShouCrystalTermGroupType)p1.ReadEnum();
 				break;
 			case 32u:
-				TermFuncType_ = (SBSectHuanShouCrystalTermFuncType)_1.ReadEnum();
+				TermFuncType_ = (SBSectHuanShouCrystalTermFuncType)p1.ReadEnum();
 				break;
 			case 40u:
-				SpecificCrystalType_ = (SBSectHuanShouCrystalType)_1.ReadEnum();
+				SpecificCrystalType_ = (SBSectHuanShouCrystalType)p1.ReadEnum();
 				break;
 			case 48u:
-				RandomWeight = _1.ReadInt32();
+				RandomWeight = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (LevelEffectList_ == CommonFields.DefaultInts)
 				{
 					LevelEffectList_ = CommonFields.TempInts;
-					LevelEffectList_.AddEntriesFrom(_1, _repeated_LevelEffectList_codec);
+					LevelEffectList_.AddEntriesFrom(p1, _repeated_LevelEffectList_codec);
 					if (LevelEffectList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -478,14 +478,14 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					LevelEffectList_.AddEntriesFrom(_1, _repeated_LevelEffectList_codec);
+					LevelEffectList_.AddEntriesFrom(p1, _repeated_LevelEffectList_codec);
 				}
 				break;
 			case 66u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				DescForNumStrKey = string.Intern(_1.ReadString());
+				DescForNumStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

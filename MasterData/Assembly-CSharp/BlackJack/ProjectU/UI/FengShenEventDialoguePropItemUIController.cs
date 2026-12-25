@@ -23,9 +23,9 @@ public class FengShenEventDialoguePropItemUIController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_stateCtrl;
 
-	public void Init(FengShenTrainingPropertyType _1)
+	public void Init(FengShenTrainingPropertyType p1)
 	{
-		m_propertyType = _1;
+		m_propertyType = p1;
 	}
 
 	public void UpdateItem()
@@ -37,16 +37,16 @@ public class FengShenEventDialoguePropItemUIController : UIControllerBase
 		m_titleText.SetTextSafely(FengShenEventUtil.GetPropStringByPropType(m_propertyType));
 	}
 
-	public void PlayIncreaseEffect(int _1)
+	public void PlayIncreaseEffect(int p1)
 	{
-		if (m_value != _1)
+		if (m_value != p1)
 		{
 			StopAllCoroutines();
-			StartCoroutine(DoPlayIncreaseEffect(_1));
+			StartCoroutine(DoPlayIncreaseEffect(p1));
 		}
 	}
 
-	private IEnumerator DoPlayIncreaseEffect(int _1)
+	private IEnumerator DoPlayIncreaseEffect(int p1)
 	{
 		m_stateCtrl.SetToUIStateExtra("Increase");
 		float totalTime = 0.8f;
@@ -55,11 +55,11 @@ public class FengShenEventDialoguePropItemUIController : UIControllerBase
 		{
 			time += Time.deltaTime;
 			float num = Mathf.Clamp01(time / totalTime);
-			int num2 = (int)Mathf.Lerp(m_value, _1, num);
-			m_valueText.SetTextSafely(num2);
+			int p2 = (int)Mathf.Lerp(m_value, p1, num);
+			m_valueText.SetTextSafely(p2);
 			yield return null;
 		}
-		m_valueText.SetTextSafely(_1);
-		m_value = _1;
+		m_valueText.SetTextSafely(p1);
+		m_value = p1;
 	}
 }

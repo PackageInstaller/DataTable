@@ -20364,7 +20364,7 @@
       14,
       15
     ],
-    "NameDescStrKey": "ST:272616"
+    "NameDescStrKey": "ST:272486"
   },
   {
     "ID": 1825,
@@ -20411,7 +20411,7 @@
       15
     ],
     "NameDescStrKey": "ST:48999",
-    "BuffDescStrKey": "ST:273800"
+    "BuffDescStrKey": "ST:273784"
   },
   {
     "ID": 1827,
@@ -20434,8 +20434,8 @@
       14,
       15
     ],
-    "NameDescStrKey": "ST:272777",
-    "BuffDescStrKey": "ST:273801"
+    "NameDescStrKey": "ST:272487",
+    "BuffDescStrKey": "ST:273785"
   },
   {
     "ID": 1828,
@@ -20447,7 +20447,7 @@
     "SizeX": 1,
     "SizeY": 1,
     "CharacterID": 100184,
-    "NameDescStrKey": "ST:273856"
+    "NameDescStrKey": "ST:273967"
   },
   {
     "ID": 1830,
@@ -20470,7 +20470,7 @@
       14,
       15
     ],
-    "NameDescStrKey": "ST:273247"
+    "NameDescStrKey": "ST:273179"
   },
   {
     "ID": 1831,
@@ -20493,7 +20493,7 @@
       14,
       15
     ],
-    "NameDescStrKey": "ST:273247"
+    "NameDescStrKey": "ST:273179"
   },
   {
     "ID": 1832,
@@ -20506,7 +20506,7 @@
     "SizeY": 3,
     "GenerateAnchorType": 1,
     "CharacterID": 111407,
-    "NameDescStrKey": "ST:273320"
+    "NameDescStrKey": "ST:273180"
   },
   {
     "ID": 1833,
@@ -20518,7 +20518,7 @@
     "SizeX": 1,
     "SizeY": 1,
     "CharacterID": 100319,
-    "NameDescStrKey": "ST:273340"
+    "NameDescStrKey": "ST:273181"
   },
   {
     "ID": 1834,
@@ -20530,7 +20530,7 @@
     "SizeX": 1,
     "SizeY": 1,
     "CharacterID": 999999,
-    "NameDescStrKey": "ST:273340"
+    "NameDescStrKey": "ST:273181"
   },
   {
     "ID": 1835,
@@ -20544,7 +20544,7 @@
     "SizeY": 3,
     "GenerateAnchorType": 1,
     "CharacterID": 111552,
-    "NameDescStrKey": "ST:273895"
+    "NameDescStrKey": "ST:274052"
   },
   {
     "ID": 1836,
@@ -20558,7 +20558,7 @@
     "SizeY": 3,
     "GenerateAnchorType": 1,
     "CharacterID": 111552,
-    "NameDescStrKey": "ST:273896"
+    "NameDescStrKey": "ST:274053"
   },
   {
     "ID": 1837,
@@ -20572,7 +20572,7 @@
     "SizeY": 3,
     "GenerateAnchorType": 1,
     "CharacterID": 111552,
-    "NameDescStrKey": "ST:273897"
+    "NameDescStrKey": "ST:274054"
   },
   {
     "ID": 1838,
@@ -20586,7 +20586,7 @@
     "SizeY": 3,
     "GenerateAnchorType": 1,
     "CharacterID": 111552,
-    "NameDescStrKey": "ST:273898"
+    "NameDescStrKey": "ST:274055"
   },
   {
     "ID": 1840,
@@ -20598,8 +20598,8 @@
     "SizeX": 1,
     "SizeY": 1,
     "CharacterID": 999999,
-    "NameDescStrKey": "ST:273247",
-    "BuffDescStrKey": "ST:273410"
+    "NameDescStrKey": "ST:273179",
+    "BuffDescStrKey": "ST:273191"
   },
   {
     "ID": 1841,
@@ -20611,8 +20611,8 @@
     "SizeX": 1,
     "SizeY": 1,
     "CharacterID": 999999,
-    "NameDescStrKey": "ST:273409",
-    "BuffDescStrKey": "ST:273411"
+    "NameDescStrKey": "ST:273186",
+    "BuffDescStrKey": "ST:273192"
   },
   {
     "ID": 1842,
@@ -20624,8 +20624,8 @@
     "SizeX": 1,
     "SizeY": 1,
     "CharacterID": 999999,
-    "NameDescStrKey": "ST:273756",
-    "BuffDescStrKey": "ST:273758"
+    "NameDescStrKey": "ST:273187",
+    "BuffDescStrKey": "ST:273193"
   },
   {
     "ID": 1843,
@@ -20637,8 +20637,8 @@
     "SizeX": 1,
     "SizeY": 1,
     "CharacterID": 999999,
-    "NameDescStrKey": "ST:273757",
-    "BuffDescStrKey": "ST:273759"
+    "NameDescStrKey": "ST:273188",
+    "BuffDescStrKey": "ST:273194"
   },
   {
     "ID": 1845,
@@ -20650,7 +20650,61 @@
     "SizeX": 1,
     "SizeY": 1,
     "CharacterID": 100293,
-    "NameDescStrKey": "ST:273719"
+    "NameDescStrKey": "ST:273189"
+  },
+  {
+    "ID": 1846,
+    "States": [
+      184601
+    ],
+    "Priority": 4,
+    "ElapseTurn": -1,
+    "SizeX": 1,
+    "SizeY": 1,
+    "CharacterID": 100300,
+    "ValidGridTypes": [
+      1,
+      2,
+      3,
+      4,
+      8,
+      11,
+      13,
+      14,
+      15
+    ],
+    "CanNotOverrite": 1,
+    "CanNotGrowAtTheFootOfChar": 1,
+    "NameDescStrKey": "ST:274068",
+    "BuffDescStrKey": "ST:275987"
+  },
+  {
+    "ID": 1847,
+    "States": [
+      184701
+    ],
+    "Priority": 1,
+    "ElapseTurn": 2,
+    "SizeX": 1,
+    "SizeY": 1,
+    "CharacterID": 110033,
+    "ValidGridTypes": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      11,
+      13,
+      14,
+      15,
+      20
+    ],
+    "CanNotGrowAtTheFootOfChar": 1,
+    "NameDescStrKey": "ST:274069",
+    "BuffDescStrKey": "ST:276893"
   },
   {
     "ID": 1848,
@@ -20663,8 +20717,102 @@
     "SizeY": 1,
     "CharacterID": 111553,
     "CanDeleteByBufCamp": 1,
-    "NameDescStrKey": "ST:273938",
-    "BuffDescStrKey": "ST:273939"
+    "NameDescStrKey": "ST:274070",
+    "BuffDescStrKey": "ST:274073"
+  },
+  {
+    "ID": 1849,
+    "States": [
+      184901,
+      184902
+    ],
+    "Priority": 4,
+    "ElapseTurn": -1,
+    "SizeX": 1,
+    "SizeY": 1,
+    "CharacterID": 100530,
+    "NameDescStrKey": "ST:274265"
+  },
+  {
+    "ID": 1850,
+    "States": [
+      185001
+    ],
+    "Priority": 4,
+    "ElapseTurn": -1,
+    "SizeX": 2,
+    "SizeY": 2,
+    "CharacterID": 999999,
+    "NameDescStrKey": "ST:274389"
+  },
+  {
+    "ID": 1851,
+    "States": [
+      185101,
+      185102,
+      185103,
+      185104,
+      185105,
+      185106,
+      185107
+    ],
+    "Priority": 4,
+    "ElapseTurn": -1,
+    "SizeX": 1,
+    "SizeY": 1,
+    "CharacterID": 100528,
+    "NameDescStrKey": "ST:84696"
+  },
+  {
+    "ID": 1852,
+    "States": [
+      185201
+    ],
+    "Priority": 4,
+    "ElapseTurn": -1,
+    "SizeX": 1,
+    "SizeY": 1,
+    "CharacterID": 100529,
+    "NameDescStrKey": "ST:274575"
+  },
+  {
+    "ID": 1853,
+    "States": [
+      185301
+    ],
+    "Priority": 6,
+    "ElapseTurn": -1,
+    "SizeX": 3,
+    "SizeY": 5,
+    "CharacterID": 100069,
+    "DisableOtherSkillStageBufs": true,
+    "NameDescStrKey": "ST:11755"
+  },
+  {
+    "ID": 1854,
+    "States": [
+      185401
+    ],
+    "Priority": 4,
+    "ElapseTurn": -1,
+    "SizeX": 1,
+    "SizeY": 1,
+    "CharacterID": 999999,
+    "ValidGridTypes": [
+      1,
+      2,
+      3,
+      4,
+      8,
+      11,
+      13,
+      14,
+      15
+    ],
+    "CanNotOverrite": 1,
+    "CanNotGrowAtTheFootOfChar": 1,
+    "NameDescStrKey": "ST:274068",
+    "BuffDescStrKey": "ST:275987"
   },
   {
     "ID": 109501,
@@ -20688,7 +20836,7 @@
       15
     ],
     "NameDescStrKey": "ST:271524",
-    "BuffDescStrKey": "ST:273341"
+    "BuffDescStrKey": "ST:273190"
   },
   {
     "ID": 109502,
@@ -21299,6 +21447,56 @@
     "BuffDescStrKey": "ST:261381"
   },
   {
+    "ID": 203402,
+    "States": [
+      20340201
+    ],
+    "Priority": 1,
+    "ElapseTurn": 2,
+    "SizeX": 1,
+    "SizeY": 1,
+    "CharacterID": 100203492,
+    "ValidGridTypes": [
+      1,
+      2,
+      3,
+      4,
+      8,
+      11,
+      13,
+      14,
+      15
+    ],
+    "CanNotGrowAtTheFootOfChar": 1,
+    "NameDescStrKey": "ST:273695",
+    "BuffDescStrKey": "ST:274214"
+  },
+  {
+    "ID": 203403,
+    "States": [
+      20340301
+    ],
+    "Priority": 1,
+    "ElapseTurn": 2,
+    "SizeX": 1,
+    "SizeY": 1,
+    "CharacterID": 100203493,
+    "ValidGridTypes": [
+      1,
+      2,
+      3,
+      4,
+      8,
+      11,
+      13,
+      14,
+      15
+    ],
+    "CanNotGrowAtTheFootOfChar": 1,
+    "NameDescStrKey": "ST:273695",
+    "BuffDescStrKey": "ST:274214"
+  },
+  {
     "ID": 250401,
     "States": [
       2504011
@@ -21473,5 +21671,31 @@
     "CanNotGrowAtTheFootOfChar": 1,
     "DisableOtherSkillStageBufs": true,
     "NameDescStrKey": "ST:261379"
+  },
+  {
+    "ID": 763250701,
+    "States": [
+      763250711
+    ],
+    "Priority": 3,
+    "ElapseTurn": -1,
+    "SizeX": 1,
+    "SizeY": 1,
+    "CharacterID": 111209,
+    "NameDescStrKey": "ST:274522",
+    "BuffDescStrKey": "ST:274523"
+  },
+  {
+    "ID": 763250702,
+    "States": [
+      763250721
+    ],
+    "Priority": 3,
+    "ElapseTurn": -1,
+    "SizeX": 1,
+    "SizeY": 1,
+    "CharacterID": 110016,
+    "NameDescStrKey": "ST:174887",
+    "BuffDescStrKey": "ST:274524"
   }
 ]

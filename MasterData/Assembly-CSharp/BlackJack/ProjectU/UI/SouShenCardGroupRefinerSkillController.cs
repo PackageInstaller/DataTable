@@ -27,11 +27,11 @@ public class SouShenCardGroupRefinerSkillController : UIControllerBase
 
 	public Image m_refinerHead;
 
-	public void Init(Transform _1, UnderscoreLinkText _1, Image _1)
+	public void Init(Transform p1, UnderscoreLinkText p2, Image p3)
 	{
-		m_skillIconDummy = _1;
-		m_skillDesc = _1;
-		m_refinerHead = _1;
+		m_skillIconDummy = p1;
+		m_skillDesc = p2;
+		m_refinerHead = p3;
 		if (null != m_skillDesc)
 		{
 			m_skillDesc.OnLinkClick.AddListener(OnContentLinkTextClick);
@@ -39,27 +39,27 @@ public class SouShenCardGroupRefinerSkillController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		UpdateSkillView(_1);
+		UpdateSkillView(p1);
 	}
 
-	public void SetGreyState(bool _1)
+	public void SetGreyState(bool p1)
 	{
 		if (null != m_stateCtrl)
 		{
-			m_stateCtrl.SetToUIStateExtra(_1 ? "Grey" : "Common");
+			m_stateCtrl.SetToUIStateExtra(p1 ? "Grey" : "Common");
 		}
 	}
 
-	private void UpdateSkillView(int _1)
+	private void UpdateSkillView(int p1)
 	{
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1);
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(p1);
 		if (configDataSouShenMonsterRefinerInfo == null)
 		{
 			return;
 		}
-		int num = ((configDataSouShenMonsterRefinerInfo.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId);
+		int p2 = ((configDataSouShenMonsterRefinerInfo.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId);
 		if (null != m_skillIconDummy)
 		{
 			if (m_skillIconDummy.childCount < 1)
@@ -71,7 +71,7 @@ public class SouShenCardGroupRefinerSkillController : UIControllerBase
 				m_skillFireNumText = gameObject.transform.Find("FireGroup/Text").GetComponent<Text>();
 				m_stateCtrl = gameObject.GetComponent<CommonUIStateController>();
 			}
-			bool flag = SouShenUIUtility.IsRefinerHasSpellEffect(_1);
+			bool flag = SouShenUIUtility.IsRefinerHasSpellEffect(p1);
 			m_skillFireTag.SetActiveSafely(flag);
 			m_skillPassiveTag.SetActiveSafely(!flag);
 			m_skillFireNumText.text = configDataSouShenMonsterRefinerInfo.MonsterRefinerSpellCost.ToString();
@@ -83,11 +83,11 @@ public class SouShenCardGroupRefinerSkillController : UIControllerBase
 		}
 		if (null != m_refinerHead)
 		{
-			m_refinerHead.sprite = UIUtility.GetHeadIconWithSkin(num, _1: false);
+			m_refinerHead.sprite = UIUtility.GetHeadIconWithSkin(p2, p2: false);
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
 		if (null == m_rootLayer)
 		{
@@ -96,14 +96,14 @@ public class SouShenCardGroupRefinerSkillController : UIControllerBase
 		RectTransform component = m_skillDesc.GetComponent<RectTransform>();
 		Vector3 vector = m_rootLayer.transform.worldToLocalMatrix.MultiplyPoint3x4(component.position);
 		_ = m_rootLayer.transform.GetComponent<RectTransform>().rect.width;
-		Vector2 vector2 = ((vector.x < 0f) ? new Vector2(vector.x + 450f, 0f) : new Vector2(vector.x - 450f, 0f));
-		if (_1.Equals("skill"))
+		Vector2 p3 = ((vector.x < 0f) ? new Vector2(vector.x + 450f, 0f) : new Vector2(vector.x - 450f, 0f));
+		if (p1.Equals("skill"))
 		{
-			CommonSkillSimpleDescUIController.ShowSkillDesc(_1, m_rootLayer.transform, vector2);
+			CommonSkillSimpleDescUIController.ShowSkillDesc(p2, m_rootLayer.transform, p3);
 		}
-		else if (_1.Equals("buff"))
+		else if (p1.Equals("buff"))
 		{
-			CommonSkillSimpleDescUIController.ShowBuffDesc(_1, m_rootLayer.transform, vector2);
+			CommonSkillSimpleDescUIController.ShowBuffDesc(p2, m_rootLayer.transform, p3);
 		}
 	}
 }

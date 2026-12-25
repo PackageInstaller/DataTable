@@ -8,11 +8,11 @@ public sealed class TaiWuXiShuaiToolBuyNetTask : NetWorkTaskBase<TaiWuXiShuaiToo
 
 	private readonly int m_count;
 
-	public TaiWuXiShuaiToolBuyNetTask(int _1, int _1, int _1)
+	public TaiWuXiShuaiToolBuyNetTask(int p1, int p2, int p3)
 	{
-		m_entryId = _1;
-		m_toolId = _1;
-		m_count = _1;
+		m_entryId = p1;
+		m_toolId = p2;
+		m_count = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,11 +32,11 @@ public sealed class TaiWuXiShuaiToolBuyNetTask : NetWorkTaskBase<TaiWuXiShuaiToo
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnAck(int _1, int _1, int _1, int _1)
+	private void OnAck(int p1, int p2, int p3, int p4)
 	{
-		if (_1 == m_entryId && _1 == m_toolId && _1 == m_count)
+		if (p2 == m_entryId && p3 == m_toolId && p4 == m_count)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

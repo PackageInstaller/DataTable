@@ -156,18 +156,18 @@ public sealed class ConfigDataYunShanEntryInfo : IMessage<ConfigDataYunShanEntry
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataYunShanEntryInfo(ConfigDataYunShanEntryInfo _1)
+	public ConfigDataYunShanEntryInfo(ConfigDataYunShanEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		InitActors_ = _1.InitActors_.Clone();
-		UnlockGuardEventId_ = _1.UnlockGuardEventId_;
-		UnlockRefineDemonEventId_ = _1.UnlockRefineDemonEventId_;
-		CutInVideoID_ = _1.CutInVideoID_;
-		SpBackgroundMusic_ = _1.SpBackgroundMusic_;
-		SpBGUnlockEventId_ = _1.SpBGUnlockEventId_;
-		FirstEventId_ = _1.FirstEventId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		InitActors_ = p1.InitActors_.Clone();
+		UnlockGuardEventId_ = p1.UnlockGuardEventId_;
+		UnlockRefineDemonEventId_ = p1.UnlockRefineDemonEventId_;
+		CutInVideoID_ = p1.CutInVideoID_;
+		SpBackgroundMusic_ = p1.SpBackgroundMusic_;
+		SpBGUnlockEventId_ = p1.SpBGUnlockEventId_;
+		FirstEventId_ = p1.FirstEventId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -177,55 +177,55 @@ public sealed class ConfigDataYunShanEntryInfo : IMessage<ConfigDataYunShanEntry
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataYunShanEntryInfo);
+		return Equals(p1 as ConfigDataYunShanEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataYunShanEntryInfo _1)
+	public bool Equals(ConfigDataYunShanEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!InitActors_.Equals(_1.InitActors_))
+		if (!InitActors_.Equals(p1.InitActors_))
 		{
 			return false;
 		}
-		if (UnlockGuardEventId != _1.UnlockGuardEventId)
+		if (UnlockGuardEventId != p1.UnlockGuardEventId)
 		{
 			return false;
 		}
-		if (UnlockRefineDemonEventId != _1.UnlockRefineDemonEventId)
+		if (UnlockRefineDemonEventId != p1.UnlockRefineDemonEventId)
 		{
 			return false;
 		}
-		if (CutInVideoID != _1.CutInVideoID)
+		if (CutInVideoID != p1.CutInVideoID)
 		{
 			return false;
 		}
-		if (SpBackgroundMusic != _1.SpBackgroundMusic)
+		if (SpBackgroundMusic != p1.SpBackgroundMusic)
 		{
 			return false;
 		}
-		if (SpBGUnlockEventId != _1.SpBGUnlockEventId)
+		if (SpBGUnlockEventId != p1.SpBGUnlockEventId)
 		{
 			return false;
 		}
-		if (FirstEventId != _1.FirstEventId)
+		if (FirstEventId != p1.FirstEventId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -275,47 +275,47 @@ public sealed class ConfigDataYunShanEntryInfo : IMessage<ConfigDataYunShanEntry
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		InitActors_.WriteTo(_1, _repeated_InitActors_codec);
+		InitActors_.WriteTo(p1, _repeated_InitActors_codec);
 		if (UnlockGuardEventId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UnlockGuardEventId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UnlockGuardEventId);
 		}
 		if (UnlockRefineDemonEventId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(UnlockRefineDemonEventId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(UnlockRefineDemonEventId);
 		}
 		if (CutInVideoID != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(CutInVideoID);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(CutInVideoID);
 		}
 		if (SpBackgroundMusic.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(SpBackgroundMusic);
+			p1.WriteRawTag(58);
+			p1.WriteString(SpBackgroundMusic);
 		}
 		if (SpBGUnlockEventId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SpBGUnlockEventId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SpBGUnlockEventId);
 		}
 		if (FirstEventId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(FirstEventId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(FirstEventId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -360,20 +360,20 @@ public sealed class ConfigDataYunShanEntryInfo : IMessage<ConfigDataYunShanEntry
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataYunShanEntryInfo _1)
+	public void MergeFrom(ConfigDataYunShanEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (InitActors_ == CommonFields.DefaultInts)
 		{
 			InitActors_ = CommonFields.TempInts;
-			InitActors_.Add(_1.InitActors_);
+			InitActors_.Add(p1.InitActors_);
 			if (InitActors_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -385,55 +385,55 @@ public sealed class ConfigDataYunShanEntryInfo : IMessage<ConfigDataYunShanEntry
 		}
 		else
 		{
-			InitActors_.Add(_1.InitActors_);
+			InitActors_.Add(p1.InitActors_);
 		}
-		if (_1.UnlockGuardEventId != 0)
+		if (p1.UnlockGuardEventId != 0)
 		{
-			UnlockGuardEventId = _1.UnlockGuardEventId;
+			UnlockGuardEventId = p1.UnlockGuardEventId;
 		}
-		if (_1.UnlockRefineDemonEventId != 0)
+		if (p1.UnlockRefineDemonEventId != 0)
 		{
-			UnlockRefineDemonEventId = _1.UnlockRefineDemonEventId;
+			UnlockRefineDemonEventId = p1.UnlockRefineDemonEventId;
 		}
-		if (_1.CutInVideoID != 0)
+		if (p1.CutInVideoID != 0)
 		{
-			CutInVideoID = _1.CutInVideoID;
+			CutInVideoID = p1.CutInVideoID;
 		}
-		if (_1.SpBackgroundMusic.Length != 0)
+		if (p1.SpBackgroundMusic.Length != 0)
 		{
-			SpBackgroundMusic = _1.SpBackgroundMusic;
+			SpBackgroundMusic = p1.SpBackgroundMusic;
 		}
-		if (_1.SpBGUnlockEventId != 0)
+		if (p1.SpBGUnlockEventId != 0)
 		{
-			SpBGUnlockEventId = _1.SpBGUnlockEventId;
+			SpBGUnlockEventId = p1.SpBGUnlockEventId;
 		}
-		if (_1.FirstEventId != 0)
+		if (p1.FirstEventId != 0)
 		{
-			FirstEventId = _1.FirstEventId;
+			FirstEventId = p1.FirstEventId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (InitActors_ == CommonFields.DefaultInts)
 				{
 					InitActors_ = CommonFields.TempInts;
-					InitActors_.AddEntriesFrom(_1, _repeated_InitActors_codec);
+					InitActors_.AddEntriesFrom(p1, _repeated_InitActors_codec);
 					if (InitActors_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -445,26 +445,26 @@ public sealed class ConfigDataYunShanEntryInfo : IMessage<ConfigDataYunShanEntry
 				}
 				else
 				{
-					InitActors_.AddEntriesFrom(_1, _repeated_InitActors_codec);
+					InitActors_.AddEntriesFrom(p1, _repeated_InitActors_codec);
 				}
 				break;
 			case 32u:
-				UnlockGuardEventId = _1.ReadInt32();
+				UnlockGuardEventId = p1.ReadInt32();
 				break;
 			case 40u:
-				UnlockRefineDemonEventId = _1.ReadInt32();
+				UnlockRefineDemonEventId = p1.ReadInt32();
 				break;
 			case 48u:
-				CutInVideoID = _1.ReadInt32();
+				CutInVideoID = p1.ReadInt32();
 				break;
 			case 58u:
-				SpBackgroundMusic = string.Intern(_1.ReadString());
+				SpBackgroundMusic = string.Intern(p1.ReadString());
 				break;
 			case 64u:
-				SpBGUnlockEventId = _1.ReadInt32();
+				SpBGUnlockEventId = p1.ReadInt32();
 				break;
 			case 72u:
-				FirstEventId = _1.ReadInt32();
+				FirstEventId = p1.ReadInt32();
 				break;
 			}
 		}

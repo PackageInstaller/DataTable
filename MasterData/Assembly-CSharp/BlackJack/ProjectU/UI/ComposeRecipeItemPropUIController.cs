@@ -14,11 +14,11 @@ public class ComposeRecipeItemPropUIController : UIControllerBase
 	[AutoBind("./ValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_valueText;
 
-	public void ShowView(int _1, int _1)
+	public void ShowView(int p1, int p2)
 	{
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo(_1);
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ExtraAddition);
-		m_titleText.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey) + text + ":";
-		m_valueText.text = CharacterUtil.GetPropertyValueById(_1, _1);
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo(p1);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ExtraAddition);
+		m_titleText.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey) + text + ":";
+		m_valueText.text = CharacterUtil.GetPropertyValueById(p1, p2);
 	}
 }

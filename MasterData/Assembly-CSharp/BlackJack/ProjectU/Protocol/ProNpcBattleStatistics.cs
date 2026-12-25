@@ -37,11 +37,11 @@ public sealed class ProNpcBattleStatistics : IMessage<ProNpcBattleStatistics>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProNpcBattleStatistics(ProNpcBattleStatistics _1)
+	public ProNpcBattleStatistics(ProNpcBattleStatistics p1)
 		: this()
 	{
-		CharStatisticsInfos_ = _1.CharStatisticsInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharStatisticsInfos_ = p1.CharStatisticsInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class ProNpcBattleStatistics : IMessage<ProNpcBattleStatistics>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProNpcBattleStatistics);
+		return Equals(p1 as ProNpcBattleStatistics);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProNpcBattleStatistics _1)
+	public bool Equals(ProNpcBattleStatistics p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!CharStatisticsInfos_.Equals(_1.CharStatisticsInfos_))
+		if (!CharStatisticsInfos_.Equals(p1.CharStatisticsInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class ProNpcBattleStatistics : IMessage<ProNpcBattleStatistics>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		CharStatisticsInfos_.WriteTo(_1, _repeated_CharStatisticsInfos_codec);
+		CharStatisticsInfos_.WriteTo(p1, _repeated_CharStatisticsInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class ProNpcBattleStatistics : IMessage<ProNpcBattleStatistics>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProNpcBattleStatistics _1)
+	public void MergeFrom(ProNpcBattleStatistics p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			CharStatisticsInfos_.Add(_1.CharStatisticsInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CharStatisticsInfos_.Add(p1.CharStatisticsInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				CharStatisticsInfos_.AddEntriesFrom(_1, _repeated_CharStatisticsInfos_codec);
+				CharStatisticsInfos_.AddEntriesFrom(p1, _repeated_CharStatisticsInfos_codec);
 			}
 		}
 	}

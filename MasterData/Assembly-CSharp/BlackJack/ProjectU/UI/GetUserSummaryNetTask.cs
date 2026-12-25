@@ -11,9 +11,9 @@ public sealed class GetUserSummaryNetTask : NetWorkTaskBase<GetUserSummaryNetTas
 
 	public List<UserSummary> m_summaries;
 
-	public GetUserSummaryNetTask(List<string> _1)
+	public GetUserSummaryNetTask(List<string> p1)
 	{
-		m_idList = _1;
+		m_idList = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,10 +40,10 @@ public sealed class GetUserSummaryNetTask : NetWorkTaskBase<GetUserSummaryNetTas
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendUserSummaryGetReq(m_idList);
 	}
 
-	private void OnUserSummaryGetAck(int _1, List<UserSummary> _1)
+	private void OnUserSummaryGetAck(int p1, List<UserSummary> p2)
 	{
-		Result = _1;
-		m_summaries = _1;
+		Result = p1;
+		m_summaries = p2;
 		OnTransactionComplete();
 	}
 }

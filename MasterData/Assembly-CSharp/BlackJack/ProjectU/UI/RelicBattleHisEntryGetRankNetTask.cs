@@ -6,9 +6,9 @@ public class RelicBattleHisEntryGetRankNetTask : NetWorkTaskBase<RelicBattleHisE
 {
 	private List<int> m_entryIdList;
 
-	public RelicBattleHisEntryGetRankNetTask(List<int> _1)
+	public RelicBattleHisEntryGetRankNetTask(List<int> p1)
 	{
-		m_entryIdList = _1;
+		m_entryIdList = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -28,12 +28,12 @@ public class RelicBattleHisEntryGetRankNetTask : NetWorkTaskBase<RelicBattleHisE
 		m_playerContext.EventOnRelicBattleHisEntryGetRankAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
-		if (_1 != 0)
+		Result = p1;
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 		}
 		OnTransactionComplete();
 	}

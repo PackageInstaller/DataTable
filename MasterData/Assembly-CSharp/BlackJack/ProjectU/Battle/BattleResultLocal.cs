@@ -18,12 +18,12 @@ public abstract class BattleResultLocal : BattleResultBase
 
 	protected override bool canRetry => true;
 
-	public void SendRetry(Action<bool> _1)
+	public void SendRetry(Action<bool> p1)
 	{
-		m_actionOnRetry = _1;
+		m_actionOnRetry = p1;
 		if (!SendStartBattleNetTask())
 		{
-			NotifyRetry(_1: true);
+			NotifyRetry(p1: true);
 		}
 	}
 
@@ -32,27 +32,27 @@ public abstract class BattleResultLocal : BattleResultBase
 		return false;
 	}
 
-	private void OnNetTaskStop(Task _1)
+	private void OnNetTaskStop(Task p1)
 	{
-		if (_1 is NetWorkTransactionTask netWorkTransactionTask)
+		if (p1 is NetWorkTransactionTask netWorkTransactionTask)
 		{
 			if (netWorkTransactionTask.IsNetworkError)
 			{
 				Debug.LogError("recordTask.IsNetworkError");
 				return;
 			}
-			OnBattleFinishNetTaskStop(_1);
-			m_collection.CollectFromTaskAfterReceive(_1);
+			OnBattleFinishNetTaskStop(p1);
+			m_collection.CollectFromTaskAfterReceive(p1);
 			HandleResult();
 		}
 	}
 
-	protected void NotifyRetry(bool _1)
+	protected void NotifyRetry(bool p1)
 	{
 		m_collection = null;
 		if (m_actionOnRetry != null)
 		{
-			m_actionOnRetry(_1);
+			m_actionOnRetry(p1);
 		}
 	}
 
@@ -61,34 +61,34 @@ public abstract class BattleResultLocal : BattleResultBase
 		return null;
 	}
 
-	protected void HandleRestartBattleNetTask(bool _1, int _1)
+	protected void HandleRestartBattleNetTask(bool p1, int p2)
 	{
-		Debug.Log($"HandleRestartBattleNetTask, isNetworkError: {_1}, result: {_1}");
+		Debug.Log($"HandleRestartBattleNetTask, isNetworkError: {p1}, result: {p2}");
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			Debug.Log("BattleResultLocal Restart RandomSeed Log:  " + Singleton<BattleManager>.Instance.mainBattle._0024Ied());
+			Debug.Log("BattleResultLocal Restart RandomSeed Log:  " + Singleton<BattleManager>.Instance.mainBattle._0024Kfd());
 		}
-		if (_1)
+		if (p1)
 		{
 			HandleReturn();
 			return;
 		}
-		if (_1 != 0)
+		if (p2 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(_1));
-			if (_1 == 2005 || _1 == 5105)
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(p2));
+			if (p2 == 2005 || p2 == 5105)
 			{
 				BuyEnergyUITask.StartUITask();
 			}
 		}
-		NotifyRetry(_1 == 0);
+		NotifyRetry(p2 == 0);
 	}
 
 	protected override void OnStartResult()
 	{
-		BattleResultStatInfo battleResultStatInfo = BattleStaticVar.mainBattle._0024gCd();
-		m_battleStatisticsInfo = battleResultStatInfo._0024MEb();
-		GameStaticVar.gamePlayer._0024PTd(battleResultStatInfo);
+		BattleResultStatInfo battleResultStatInfo = BattleStaticVar.mainBattle._0024iDd();
+		m_battleStatisticsInfo = battleResultStatInfo._0024Sfb();
+		GameStaticVar.gamePlayer._0024RUd(battleResultStatInfo);
 		bool flag = m_collection.isWin || (needSendNetTaskOnLose && ((m_collection.record != null && m_collection.record.m_battleState != 4) || (needSendNetTaskOnFormation ? true : false)));
 		NetWorkTransactionTask netWorkTransactionTask = CreateFinishNetTask();
 		if (netWorkTransactionTask != null)
@@ -119,17 +119,17 @@ public abstract class BattleResultLocal : BattleResultBase
 		if (m_collection != null && m_collection.battleType != BattleType.BattleType_None && m_record != null && m_battleStatisticsInfo != null)
 		{
 			string canWithdrawTimes = Singleton<WithdrawLocalHandler>.Instance.GetCanWithdrawTimes();
-			DateTime dateTime = DateTime.Now;
+			DateTime p = DateTime.Now;
 			if (GameStaticVar.playerContext != null)
 			{
-				dateTime = GameStaticVar.playerContext.GetCurrServerTime();
+				p = GameStaticVar.playerContext.GetCurrServerTime();
 			}
-			string text = BattleOperateLog.OutputFightOperateLog(m_collection.battleType, sectionId, m_record, m_battleStatisticsInfo, m_battleStatisticsInfo.BattleTurnCount, canWithdrawTimes, dateTime);
-			Singleton<SDKProxy>.Instance.UploadBattleLog(text);
+			string p2 = BattleOperateLog.OutputFightOperateLog(m_collection.battleType, sectionId, m_record, m_battleStatisticsInfo, m_battleStatisticsInfo.BattleTurnCount, canWithdrawTimes, p);
+			Singleton<SDKProxy>.Instance.UploadBattleLog(p2);
 		}
 	}
 
-	protected virtual void OnBattleFinishNetTaskStop(Task _1)
+	protected virtual void OnBattleFinishNetTaskStop(Task p1)
 	{
 	}
 }

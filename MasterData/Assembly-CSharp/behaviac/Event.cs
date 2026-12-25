@@ -21,12 +21,12 @@ public class Event : ConditionBase
 		m_triggerMode = TriggerMode.TM_Transfer;
 	}
 
-	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
+	protected override void _0024gZc(int p1, string p2, List<property_t> p3)
 	{
-		base._0024lYc(_1, _1, _1);
-		for (int i = 0; i < _1.Count; i++)
+		base._0024gZc(p1, p2, p3);
+		for (int i = 0; i < p3.Count; i++)
 		{
-			property_t property_t2 = _1.get_Item(i);
+			property_t property_t2 = p3.get_Item(i);
 			if (property_t2.name == "Task")
 			{
 				m_event = AgentMeta._0024VB(property_t2.value, ref m_eventName);
@@ -72,27 +72,27 @@ public class Event : ConditionBase
 		return m_triggerMode;
 	}
 
-	public void _0024jd(Agent _1, Dictionary<uint, IInstantiatedVariable> _1)
+	public void _0024jd(Agent p1, Dictionary<uint, IInstantiatedVariable> p2)
 	{
-		if (!string.IsNullOrEmpty(m_referencedBehaviorPath) && _1 != null)
+		if (!string.IsNullOrEmpty(m_referencedBehaviorPath) && p1 != null)
 		{
-			TriggerMode triggerMode = _0024Id();
-			_1.bteventtree(_1, m_referencedBehaviorPath, triggerMode);
-			_1.CurrentTreeTask._0024ae(_1);
-			_1.btexec();
+			TriggerMode p3 = _0024Id();
+			p1.bteventtree(p1, m_referencedBehaviorPath, p3);
+			p1.CurrentTreeTask._0024ae(p2);
+			p1.btexec();
 		}
 	}
 
-	public override bool _0024NYc(Agent _1, BehaviorTask _1)
+	public override bool _0024IZc(Agent p1, BehaviorTask p2)
 	{
-		if (!(_1._0024rD() is Event))
+		if (!(p2._0024rD() is Event))
 		{
 			return false;
 		}
-		return base._0024NYc(_1, _1);
+		return base._0024IZc(p1, p2);
 	}
 
-	protected override BehaviorTask _0024MYc()
+	protected override BehaviorTask _0024HZc()
 	{
 		return null;
 	}

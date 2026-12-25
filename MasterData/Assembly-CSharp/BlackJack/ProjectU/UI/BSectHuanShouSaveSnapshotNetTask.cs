@@ -8,10 +8,10 @@ public sealed class BSectHuanShouSaveSnapshotNetTask : NetWorkTaskBase
 {
 	private List<KeyValuePair<int, int>> m_chgIds = new List<KeyValuePair<int, int>>();
 
-	public BSectHuanShouSaveSnapshotNetTask(List<KeyValuePair<int, int>> _1)
+	public BSectHuanShouSaveSnapshotNetTask(List<KeyValuePair<int, int>> p1)
 	{
 		m_chgIds.Clear();
-		m_chgIds.AddRange(_1);
+		m_chgIds.AddRange(p1);
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -38,9 +38,9 @@ public sealed class BSectHuanShouSaveSnapshotNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendSBSectHuanShouSaveSnapshotReq(m_chgIds);
 	}
 
-	private void OnSBSectHuanShouSaveSnapshotAck(int _1)
+	private void OnSBSectHuanShouSaveSnapshotAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

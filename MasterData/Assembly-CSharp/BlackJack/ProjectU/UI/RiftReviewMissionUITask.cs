@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class RiftReviewMissionUITask(string _1) : UITask("RiftReviewMissionUITask")
+public class RiftReviewMissionUITask(string p1) : UITask("RiftReviewMissionUITask")
 {
 	private RiftReviewMissionUIController m_mainUICtrl;
 
@@ -53,13 +53,13 @@ public class RiftReviewMissionUITask(string _1) : UITask("RiftReviewMissionUITas
 		}
 	};
 
-	public static RiftReviewMissionUITask StartUITask(MissionType _1, UIIntent _1 = null, Action _1 = null, Action<bool> _1 = null, Action _1 = null, bool _1 = false)
+	public static RiftReviewMissionUITask StartUITask(MissionType p1, UIIntent p2 = null, Action p3 = null, Action<bool> p4 = null, Action p5 = null, bool p6 = false)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("RiftReviewMissionUITask");
-		uIIntentCustom.SetParam("MissionType", _1);
-		uIIntentCustom.SetParam("OnClose", _1);
-		uIIntentCustom.SetParam("ShowOnceTaskButton", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is RiftReviewMissionUITask result))
+		uIIntentCustom.SetParam("MissionType", p1);
+		uIIntentCustom.SetParam("OnClose", p5);
+		uIIntentCustom.SetParam("ShowOnceTaskButton", p6);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is RiftReviewMissionUITask result))
 		{
 			Debug.LogError("start RiftReviewMissionUITask failure");
 			return null;
@@ -67,10 +67,10 @@ public class RiftReviewMissionUITask(string _1) : UITask("RiftReviewMissionUITas
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -79,11 +79,11 @@ public class RiftReviewMissionUITask(string _1) : UITask("RiftReviewMissionUITas
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -111,22 +111,22 @@ public class RiftReviewMissionUITask(string _1) : UITask("RiftReviewMissionUITas
 	{
 		m_missionList.Clear();
 		m_waiting4ConfirmMissionCount = 0;
-		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024lxD(m_missionType))
+		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024nyD(m_missionType))
 		{
-			ConfigDataMissionInfo configDataMissionInfo = item._0024RHe();
-			MissionStateEnum missionStateEnum = ((!item._0024tHe()) ? MissionStateEnum.IsProcessing : MissionStateEnum.CompletedWaitConfirm);
+			ConfigDataMissionInfo p = item._0024Gje();
+			MissionStateEnum missionStateEnum = ((!item._0024ije()) ? MissionStateEnum.IsProcessing : MissionStateEnum.CompletedWaitConfirm);
 			if (missionStateEnum == MissionStateEnum.CompletedWaitConfirm)
 			{
 				m_waiting4ConfirmMissionCount++;
 			}
-			m_missionList.Add(new ConfigDataMissionInfo(configDataMissionInfo)
+			m_missionList.Add(new ConfigDataMissionInfo(p)
 			{
 				m_missionState = missionStateEnum,
-				m_currentProgress = item._0024THe(),
-				m_maxProgress = item._0024uHe()
+				m_currentProgress = item._0024Ije(),
+				m_maxProgress = item._0024jje()
 			});
 		}
-		List<ConfigDataMissionInfo> receivedMissionInfosByType = CommonLogicUtil.GetReceivedMissionInfosByType(GameStaticVar.gamePlayer._0024LxD(), m_missionType);
+		List<ConfigDataMissionInfo> receivedMissionInfosByType = CommonLogicUtil.GetReceivedMissionInfosByType(GameStaticVar.gamePlayer._0024NyD(), m_missionType);
 		m_missionList.AddRange(receivedMissionInfosByType);
 	}
 
@@ -143,14 +143,14 @@ public class RiftReviewMissionUITask(string _1) : UITask("RiftReviewMissionUITas
 		}
 		else
 		{
-			m_mainUICtrl.ShowOnceTakeButton(_1: false);
+			m_mainUICtrl.ShowOnceTakeButton(p1: false);
 		}
 		RiftReviewUtils.UpdateRedPoint();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_missionType = uIIntentCustom.GetStructParam<MissionType>("MissionType");
 			m_onClose = uIIntentCustom.GetClassParam<Action>("OnClose");
@@ -178,9 +178,9 @@ public class RiftReviewMissionUITask(string _1) : UITask("RiftReviewMissionUITas
 		}
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Action onClose = m_onClose;
 			if (onClose != null)
@@ -192,9 +192,9 @@ public class RiftReviewMissionUITask(string _1) : UITask("RiftReviewMissionUITas
 		});
 	}
 
-	private void OnRewardBtnClicked(int _1)
+	private void OnRewardBtnClicked(int p1)
 	{
-		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(_1);
+		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(p1);
 		missionCompletedConfirmReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2))
@@ -218,16 +218,16 @@ public class RiftReviewMissionUITask(string _1) : UITask("RiftReviewMissionUITas
 		missionCompletedConfirmReqNetTask.Start();
 	}
 
-	private void OnOnceTaskButtonClick(UIControllerBase _1)
+	private void OnOnceTaskButtonClick(UIControllerBase p1)
 	{
-		MissionCompletedAllConfirmReqNetTask missionCompletedAllConfirmReqNetTask = new MissionCompletedAllConfirmReqNetTask((_1 as RiftReviewMissionUIController).MissionType);
+		MissionCompletedAllConfirmReqNetTask missionCompletedAllConfirmReqNetTask = new MissionCompletedAllConfirmReqNetTask((p1 as RiftReviewMissionUIController).MissionType);
 		missionCompletedAllConfirmReqNetTask.EventOnStop += OnMissionCompletedAllConfirmAck;
 		missionCompletedAllConfirmReqNetTask.Start();
 	}
 
-	private void OnMissionCompletedAllConfirmAck(Task _1)
+	private void OnMissionCompletedAllConfirmAck(Task p1)
 	{
-		if (!(_1 is MissionCompletedAllConfirmReqNetTask missionCompletedAllConfirmReqNetTask))
+		if (!(p1 is MissionCompletedAllConfirmReqNetTask missionCompletedAllConfirmReqNetTask))
 		{
 			Debug.LogError("MissionCompletedAllConfirmReqNetTask == null");
 			return;
@@ -244,7 +244,7 @@ public class RiftReviewMissionUITask(string _1) : UITask("RiftReviewMissionUITas
 			{
 				list.Add(UIUtility.ConvertBagItemToRewardItem(reward, RewardItemWithTagUIController.ERewardState.None));
 			}
-			if (GameStaticVar.gamePlayer._0024jjD())
+			if (GameStaticVar.gamePlayer._0024lkD())
 			{
 				foreach (BagItem noviceSpeedReward in missionCompletedAllConfirmReqNetTask.NoviceSpeedRewards)
 				{

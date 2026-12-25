@@ -61,12 +61,12 @@ public sealed class PVPLobbyRoomKickOffReq : IMessage<PVPLobbyRoomKickOffReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public PVPLobbyRoomKickOffReq(PVPLobbyRoomKickOffReq _1)
+	public PVPLobbyRoomKickOffReq(PVPLobbyRoomKickOffReq p1)
 		: this()
 	{
-		RoomId_ = _1.RoomId_;
-		KickUserId_ = _1.KickUserId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RoomId_ = p1.RoomId_;
+		KickUserId_ = p1.KickUserId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class PVPLobbyRoomKickOffReq : IMessage<PVPLobbyRoomKickOffReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PVPLobbyRoomKickOffReq);
+		return Equals(p1 as PVPLobbyRoomKickOffReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PVPLobbyRoomKickOffReq _1)
+	public bool Equals(PVPLobbyRoomKickOffReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (RoomId != _1.RoomId)
+		if (RoomId != p1.RoomId)
 		{
 			return false;
 		}
-		if (KickUserId != _1.KickUserId)
+		if (KickUserId != p1.KickUserId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class PVPLobbyRoomKickOffReq : IMessage<PVPLobbyRoomKickOffReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RoomId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RoomId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RoomId);
 		}
 		if (KickUserId.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(KickUserId);
+			p1.WriteRawTag(42);
+			p1.WriteString(KickUserId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class PVPLobbyRoomKickOffReq : IMessage<PVPLobbyRoomKickOffReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PVPLobbyRoomKickOffReq _1)
+	public void MergeFrom(PVPLobbyRoomKickOffReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.RoomId != 0)
+			if (p1.RoomId != 0)
 			{
-				RoomId = _1.RoomId;
+				RoomId = p1.RoomId;
 			}
-			if (_1.KickUserId.Length != 0)
+			if (p1.KickUserId.Length != 0)
 			{
-				KickUserId = _1.KickUserId;
+				KickUserId = p1.KickUserId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 32u:
-				RoomId = _1.ReadInt32();
+				RoomId = p1.ReadInt32();
 				break;
 			case 42u:
-				KickUserId = _1.ReadString();
+				KickUserId = p1.ReadString();
 				break;
 			}
 		}

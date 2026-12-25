@@ -8,8 +8,8 @@ public class ActionProcessSkillStageBegin : ActionProcess
 
 	public int m_stage;
 
-	public ActionProcessSkillStageBegin(int _1)
-		: base(_1)
+	public ActionProcessSkillStageBegin(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SkillStageBegin;
 	}

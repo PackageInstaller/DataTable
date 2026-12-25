@@ -5,33 +5,33 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompWorldMapBase : IGamePlayerWorldMapBase, IGamePlayerComp
 {
-	void _0024Lqe(int _1, int _1, bool _1);
+	void _0024ARe(int p1, int p2, bool p3);
 
-	void _0024mqe();
+	void _0024bRe();
 
-	void _0024UPe();
+	void _0024Jre();
 
-	void _0024zPe(int _1);
+	void _0024ore(int p1);
 
-	void _0024YPe(int _1);
+	void _0024Nre(int p1);
 
-	void _0024yPe();
+	void _0024nre();
 
-	bool _0024SDD(int _1, int _1, int _1, out int _1, List<BagItem> _1, out int _1);
+	bool _0024UED(int p1, int p2, int p3, out int p4, List<BagItem> p5, out int p6);
 
-	IEnumerable<int> _0024XPe(int _1);
+	IEnumerable<int> _0024Mre(int p1);
 
-	bool _0024lqe(int _1, out int _1);
+	bool _0024aRe(int p1, out int p2);
 
-	WayPointNode _0024Mqe(int _1);
+	WayPointNode _0024BRe(int p1);
 
-	int _0024Gqe(int _1);
+	int _0024Vre(int p1);
 
-	bool _0024VPe(int _1, int _1 = 0);
+	bool _0024Kre(int p1, int p2 = 0);
 
-	List<int> _0024xPe();
+	List<int> _0024mre();
 
-	bool _0024wPe(int _1, int _1, OperationalActivityType _1);
+	bool _0024lre(int p1, int p2, OperationalActivityType p3);
 
-	IEnumerable<WayPointChapterInfo> _0024WPe();
+	IEnumerable<WayPointChapterInfo> _0024Lre();
 }

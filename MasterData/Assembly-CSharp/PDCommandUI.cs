@@ -95,15 +95,15 @@ public class PDCommandUI : MonoBehaviour
 				int num2 = 0;
 				if (num2 < PDSDK.goodlistjson.Count)
 				{
-					string text = PDSDK.goodlistjson[num2]["goods_id"].ToString();
+					string p = PDSDK.goodlistjson[num2]["goods_id"].ToString();
 					PDSDK.goodlistjson[num2]["goods_icon"].ToString();
-					int num3 = int.Parse(PDSDK.goodlistjson[num2]["goods_number"].ToString());
-					string text2 = PDSDK.goodlistjson[num2]["goods_describe"].ToString();
-					double num4 = double.Parse(PDSDK.goodlistjson[num2]["goods_price"].ToString());
+					int p2 = int.Parse(PDSDK.goodlistjson[num2]["goods_number"].ToString());
+					string p3 = PDSDK.goodlistjson[num2]["goods_describe"].ToString();
+					double p4 = double.Parse(PDSDK.goodlistjson[num2]["goods_price"].ToString());
 					int.Parse(PDSDK.goodlistjson[num2]["type"].ToString());
-					string text3 = PDSDK.goodlistjson[num2]["goods_register_id"].ToString();
-					string text4 = PDSDK.goodlistjson[num2]["goods_name"].ToString();
-					PDSDK.Instance.DoPay(text4, num3, text, text3, num4, "我是透传", text2);
+					string p5 = PDSDK.goodlistjson[num2]["goods_register_id"].ToString();
+					string p6 = PDSDK.goodlistjson[num2]["goods_name"].ToString();
+					PDSDK.Instance.DoPay(p6, p2, p, p5, p4, "我是透传", p3);
 				}
 			}
 		});
@@ -171,7 +171,7 @@ public class PDCommandUI : MonoBehaviour
 		});
 	}
 
-	private void ConstructCommandBtn(string _1, UnityAction _1)
+	private void ConstructCommandBtn(string p1, UnityAction p2)
 	{
 		if (!(null == CommandBtnPrefab))
 		{
@@ -180,21 +180,21 @@ public class PDCommandUI : MonoBehaviour
 			Button component = gameObject.GetComponent<Button>();
 			if ((bool)component)
 			{
-				component.GetComponentInChildren<Text>().text = _1;
-				component.onClick.AddListener(_1);
+				component.GetComponentInChildren<Text>().text = p1;
+				component.onClick.AddListener(p2);
 			}
 		}
 	}
 
-	private void ConstructCommandInput(string _1, out InputField _1)
+	private void ConstructCommandInput(string p1, out InputField p2)
 	{
-		_1 = null;
+		p2 = null;
 		if (!(null == CommandInputPrefab))
 		{
 			GameObject gameObject = Object.Instantiate(CommandInputPrefab);
 			gameObject.transform.parent = Grid.transform;
-			_1 = gameObject.GetComponent<InputField>();
-			_1.text = _1;
+			p2 = gameObject.GetComponent<InputField>();
+			p2.text = p1;
 		}
 	}
 }

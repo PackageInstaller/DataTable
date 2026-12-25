@@ -29,17 +29,17 @@ public class NankeDreamLimitedHeroItemController : UIControllerBase
 		m_heroImageButton.onClick.AddListener(OnLimitedHeroBtnClick);
 	}
 
-	public void ShowInfo(int _1)
+	public void ShowInfo(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			m_mainUIStateController.SetToUIStateExtra("Empty", true);
+			m_mainUIStateController.SetToUIStateExtra("Empty", p2: true);
 			return;
 		}
 		m_mainUIStateController.SetToUIStateExtra("Normal");
-		UIUtility.SetSmallHeadIconWithoutSkin(m_charImage, m_rarityImage, _1);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-		UIUtility.SetCircleRarityImgByCharId(_1, configDataCharacterInfo.Rarity, m_rarityImage);
+		UIUtility.SetSmallHeadIconWithoutSkin(m_charImage, m_rarityImage, p1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
+		UIUtility.SetCircleRarityImgByCharId(p1, configDataCharacterInfo.Rarity, m_rarityImage);
 	}
 
 	private void OnLimitedHeroBtnClick()

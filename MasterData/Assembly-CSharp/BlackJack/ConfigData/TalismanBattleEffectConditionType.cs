@@ -37,5 +37,9 @@ public enum TalismanBattleEffectConditionType
 	[OriginalName("TalismanBattleEffectConditionType_IsSkillGroup")]
 	TalismanBattleEffectConditionType_IsSkillGroup,
 	[OriginalName("TalismanBattleEffectConditionType_BattleTurnCompare")]
-	TalismanBattleEffectConditionType_BattleTurnCompare
+	TalismanBattleEffectConditionType_BattleTurnCompare,
+	[OriginalName("TalismanBattleEffectConditionType_Gender")]
+	TalismanBattleEffectConditionType_Gender,
+	[OriginalName("TalismanBattleEffectConditionType_SingleActionCompare")]
+	TalismanBattleEffectConditionType_SingleActionCompare
 }

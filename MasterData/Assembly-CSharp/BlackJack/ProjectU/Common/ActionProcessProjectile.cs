@@ -12,8 +12,8 @@ public class ActionProcessProjectile : ActionProcess
 
 	public float m_delayTime;
 
-	public ActionProcessProjectile(int _1)
-		: base(_1)
+	public ActionProcessProjectile(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_Projectile;
 	}

@@ -31,15 +31,15 @@ public class PeakArenaPlusBpBannedBannerUIController : UIControllerBase
 		m_bannerCharPool.Setup(m_bannerCharProto, m_bannerCharRoot);
 	}
 
-	public void ShowBanner(PeakArenaPlayerType _1, List<int> _1)
+	public void ShowBanner(PeakArenaPlayerType p1, List<int> p2)
 	{
-		m_bannedBannerTitle.SetTextSafely((_1 == PeakArenaPlayerType.Blue) ? StringTableId.StringTableId_PeakArenaPlusBanTip1.GetString() : StringTableId.StringTableId_PeakArenaPlusBanTip2.GetString());
+		m_bannedBannerTitle.SetTextSafely((p1 == PeakArenaPlayerType.Blue) ? StringTableId.StringTableId_PeakArenaPlusBanTip1.GetString() : StringTableId.StringTableId_PeakArenaPlusBanTip2.GetString());
 		m_bannerCharPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			m_bannerCharPool.Allocate().FillInfo(item);
 		}
-		m_bannerCtrl.SetToUIStateExtra("Show", _1: false, _1: true, (bool flag) =>
+		m_bannerCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{

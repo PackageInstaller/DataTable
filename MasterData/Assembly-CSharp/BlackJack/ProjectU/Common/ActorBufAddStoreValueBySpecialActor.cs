@@ -7,40 +7,40 @@ public class ActorBufAddStoreValueBySpecialActor : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	public ActorBufAddStoreValueBySpecialActor(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAddStoreValueBySpecialActor(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySpecialActor(this, _0024TJ(), 0);
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override List<Grid2D> _0024kkC()
+	protected override List<Grid2D> _0024HlC()
 	{
-		return m_bufEffectTargetsCollector._0024ZkC();
+		return m_bufEffectTargetsCollector._0024xlC();
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		foreach (BattleActorBase item in _0024JkC())
+		foreach (BattleActorBase item in _0024hlC())
 		{
-			ActorBufBase actorBufBase = item._0024mgC(_0024uJ());
+			ActorBufBase actorBufBase = item._0024ihC(_0024uJ());
 			if (actorBufBase != null && actorBufBase is ActorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent actorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent)
 			{
-				actorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent._0024KS(_0024UJ(), _0024vJ());
+				actorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent._0024LS(_0024UJ(), _0024vJ());
 			}
 		}
 	}

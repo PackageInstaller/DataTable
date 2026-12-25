@@ -33,14 +33,14 @@ public class CommandLineModuleObjects : CommandLineModule
 		CommandLineCore.Print(stringBuilder.ToString());
 	}
 
-	public void CallAll(string[] _1)
+	public void CallAll(string[] p1)
 	{
 		GameObject[] array = UnityEngine.Object.FindObjectsOfType<GameObject>();
 		for (int i = 0; i < array.Length; i++)
 		{
 			try
 			{
-				array[i].SendMessage(_1[2]);
+				array[i].SendMessage(p1[2]);
 			}
 			catch (Exception)
 			{
@@ -48,98 +48,98 @@ public class CommandLineModuleObjects : CommandLineModule
 		}
 	}
 
-	public void Call(string[] _1)
+	public void Call(string[] p1)
 	{
-		GameObject.Find(CommandLineCore.StringWithSpaces(_1, 3)).SendMessage(_1[2]);
+		GameObject.Find(CommandLineCore.StringWithSpaces(p1, 3)).SendMessage(p1[2]);
 	}
 
-	public void CallTag(string[] _1)
+	public void CallTag(string[] p1)
 	{
-		GameObject.FindGameObjectWithTag(CommandLineCore.StringWithSpaces(_1, 3)).SendMessage(_1[2]);
+		GameObject.FindGameObjectWithTag(CommandLineCore.StringWithSpaces(p1, 3)).SendMessage(p1[2]);
 	}
 
-	public void DestroyObj(string[] _1)
+	public void DestroyObj(string[] p1)
 	{
-		UnityEngine.Object.Destroy(GameObject.Find(CommandLineCore.StringWithSpaces(_1, 2)));
+		UnityEngine.Object.Destroy(GameObject.Find(CommandLineCore.StringWithSpaces(p1, 2)));
 	}
 
-	public void DestroyTag(string[] _1)
+	public void DestroyTag(string[] p1)
 	{
-		GameObject[] array = GameObject.FindGameObjectsWithTag(CommandLineCore.StringWithSpaces(_1, 2));
+		GameObject[] array = GameObject.FindGameObjectsWithTag(CommandLineCore.StringWithSpaces(p1, 2));
 		for (int i = 0; i < array.Length; i++)
 		{
 			UnityEngine.Object.Destroy(array[i]);
 		}
 	}
 
-	public void InstantiateObj(string[] _1)
+	public void InstantiateObj(string[] p1)
 	{
-		UnityEngine.Object.Instantiate(Resources.Load(CommandLineCore.StringWithSpaces(_1, 2)));
+		UnityEngine.Object.Instantiate(Resources.Load(CommandLineCore.StringWithSpaces(p1, 2)));
 	}
 
-	public void ShowCharacterProperties(string[] _1)
+	public void ShowCharacterProperties(string[] p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			CommandLineCore.Print("ShowCharacterProperties args is null");
 			return;
 		}
 		string text = string.Empty;
-		foreach (string text2 in _1)
+		foreach (string text2 in p1)
 		{
 			text += text2;
 			text += "|";
 		}
-		if (_1.Length < 3)
+		if (p1.Length < 3)
 		{
 			CommandLineCore.Print($"ShowCharacterProperties args:{text}");
 			return;
 		}
-		if (!int.TryParse(_1[2], out var result))
+		if (!int.TryParse(p1[2], out var result))
 		{
 			CommandLineCore.Print($"ShowCharacterProperties args{text} is not number");
 			return;
 		}
-		IStaticActor staticActor = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024qmD(result);
+		IStaticActor staticActor = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024snD(result);
 		if (staticActor == null)
 		{
 			CommandLineCore.Print("ShowCharacterProperties can't find actor id:" + result);
 			return;
 		}
-		staticActor._0024OLD();
+		staticActor._0024QMD();
 		CommandLineCore.Print($"ShowCharacterProperties:{result} OK, check unity console!");
 	}
 
-	private void ShowCharacterBattlePower(string[] _1)
+	private void ShowCharacterBattlePower(string[] p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			CommandLineCore.Print("ShowCharacterBattlePower args is null");
 			return;
 		}
 		string text = string.Empty;
-		foreach (string text2 in _1)
+		foreach (string text2 in p1)
 		{
 			text += text2;
 			text += "|";
 		}
-		if (_1.Length < 3)
+		if (p1.Length < 3)
 		{
 			CommandLineCore.Print($"ShowCharacterBattlePower args:{text}");
 			return;
 		}
-		if (!int.TryParse(_1[2], out var result))
+		if (!int.TryParse(p1[2], out var result))
 		{
 			CommandLineCore.Print($"ShowCharacterBattlePower args{text} is not number");
 			return;
 		}
-		IStaticActor staticActor = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024qmD(result);
+		IStaticActor staticActor = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024snD(result);
 		if (staticActor == null)
 		{
 			CommandLineCore.Print("ShowCharacterBattlePower can't find actor id:" + result);
 			return;
 		}
-		staticActor._0024DJC();
+		staticActor._0024bKC();
 		CommandLineCore.Print($"ShowCharacterBattlePower:{result} OK, check unity console!");
 	}
 }

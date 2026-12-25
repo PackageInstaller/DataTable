@@ -45,93 +45,93 @@ public class BattleActorSBSectTrapDetailUIController : UIControllerBase
 		[AutoBind("./AngerPointRoot/SkillEnergyGroup4", AutoBindAttribute.InitState.NotInit, false)]
 		protected CommonUIStateController m_skillEnergyGroup4;
 
-		public void UpdateInfo(SkillWrap _1, ConfigDataSkillInfo _1)
+		public void UpdateInfo(SkillWrap p1, ConfigDataSkillInfo p2)
 		{
 			m_mainRoot.SetToUIStateExtra("PositiveSkill");
-			m_activeSkill1Image.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(_1.Icon);
-			if (_1.SkillCd > 0)
+			m_activeSkill1Image.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(p2.Icon);
+			if (p1.SkillCd > 0)
 			{
 				m_skillStateUIState.SetToUIStateExtra("CD1");
-				m_positiveCdText.text = _1.SkillCd.ToString();
+				m_positiveCdText.text = p1.SkillCd.ToString();
 			}
 			else
 			{
 				m_skillStateUIState.SetToUIStateExtra("Normal");
 			}
-			UpdateSkillEnergyState(_1);
-			UpdateSkillSwapInfo(_1.SkillSwap);
+			UpdateSkillEnergyState(p1);
+			UpdateSkillSwapInfo(p2.SkillSwap);
 		}
 
-		public void UpdateInfo(SkillWrap _1, ConfigDataPassiveSkillInfo _1)
+		public void UpdateInfo(SkillWrap p1, ConfigDataPassiveSkillInfo p2)
 		{
 			m_mainRoot.SetToUIStateExtra("PassiveSkill");
-			m_activeSkill1Image.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(_1.Icon);
-			if (_1.SkillCd > 0)
+			m_activeSkill1Image.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(p2.Icon);
+			if (p1.SkillCd > 0)
 			{
 				m_skillStateUIState.SetToUIStateExtra("CD2");
-				m_passiveCdTest.text = _1.SkillCd.ToString();
+				m_passiveCdTest.text = p1.SkillCd.ToString();
 			}
 			else
 			{
 				m_skillStateUIState.SetToUIStateExtra("Normal");
 			}
-			UpdateSkillEnergyState(_1);
-			UpdateSkillSwapInfo(_1.SkillSwap);
+			UpdateSkillEnergyState(p1);
+			UpdateSkillSwapInfo(p2.SkillSwap);
 		}
 
 		public void Hide()
 		{
-			m_mainRoot.SetActiveSafely(_1: false);
+			m_mainRoot.SetActiveSafely(p2: false);
 		}
 
-		private void UpdateSkillEnergyState(SkillWrap _1)
+		private void UpdateSkillEnergyState(SkillWrap p1)
 		{
-			if (_1 != null && _1._0024Hub())
+			if (p1 != null && p1._0024pUb())
 			{
-				int num = _1.Skill._0024VGA();
-				switch (_1.Skill._0024wGA())
+				int num = p1.Skill._0024khA();
+				switch (p1.Skill._0024KhA())
 				{
 				case 2:
-					m_skillEnergyGroup3.SetToUIStateExtra("None", true, false);
-					m_skillEnergyGroup4.SetToUIStateExtra("None", true, false);
-					m_skillEnergyGroup2.SetToUIStateExtra(num.ToString(), true, false);
+					m_skillEnergyGroup3.SetToUIStateExtra("None", p2: true, p3: false);
+					m_skillEnergyGroup4.SetToUIStateExtra("None", p2: true, p3: false);
+					m_skillEnergyGroup2.SetToUIStateExtra(num.ToString(), p2: true, p3: false);
 					break;
 				case 3:
-					m_skillEnergyGroup2.SetToUIStateExtra("None", true, false);
-					m_skillEnergyGroup4.SetToUIStateExtra("None", true, false);
-					m_skillEnergyGroup3.SetToUIStateExtra(num.ToString(), true, false);
+					m_skillEnergyGroup2.SetToUIStateExtra("None", p2: true, p3: false);
+					m_skillEnergyGroup4.SetToUIStateExtra("None", p2: true, p3: false);
+					m_skillEnergyGroup3.SetToUIStateExtra(num.ToString(), p2: true, p3: false);
 					break;
 				case 4:
-					m_skillEnergyGroup2.SetToUIStateExtra("None", true, false);
-					m_skillEnergyGroup3.SetToUIStateExtra("None", true, false);
-					m_skillEnergyGroup4.SetToUIStateExtra(num.ToString(), true, false);
+					m_skillEnergyGroup2.SetToUIStateExtra("None", p2: true, p3: false);
+					m_skillEnergyGroup3.SetToUIStateExtra("None", p2: true, p3: false);
+					m_skillEnergyGroup4.SetToUIStateExtra(num.ToString(), p2: true, p3: false);
 					break;
 				default:
-					m_skillEnergyGroup2.SetToUIStateExtra("None", true, false);
-					m_skillEnergyGroup3.SetToUIStateExtra("None", true, false);
-					m_skillEnergyGroup4.SetToUIStateExtra("None", true, false);
+					m_skillEnergyGroup2.SetToUIStateExtra("None", p2: true, p3: false);
+					m_skillEnergyGroup3.SetToUIStateExtra("None", p2: true, p3: false);
+					m_skillEnergyGroup4.SetToUIStateExtra("None", p2: true, p3: false);
 					break;
 				}
 			}
 			else
 			{
-				m_skillEnergyGroup2.SetToUIStateExtra("None", true, false);
-				m_skillEnergyGroup3.SetToUIStateExtra("None", true, false);
-				m_skillEnergyGroup4.SetToUIStateExtra("None", true, false);
+				m_skillEnergyGroup2.SetToUIStateExtra("None", p2: true, p3: false);
+				m_skillEnergyGroup3.SetToUIStateExtra("None", p2: true, p3: false);
+				m_skillEnergyGroup4.SetToUIStateExtra("None", p2: true, p3: false);
 			}
 		}
 
-		private void UpdateSkillSwapInfo(int _1)
+		private void UpdateSkillSwapInfo(int p1)
 		{
-			ConfigDataSkillSwapInfo configDataSkillSwapInfo = ConfigDataLoader.Instance.GetConfigDataSkillSwapInfo(_1);
+			ConfigDataSkillSwapInfo configDataSkillSwapInfo = ConfigDataLoader.Instance.GetConfigDataSkillSwapInfo(p1);
 			if (configDataSkillSwapInfo != null && configDataSkillSwapInfo.SkillSignIndex > 0)
 			{
-				m_times.SetActiveSafely(_1: true);
+				m_times.SetActiveSafely(p2: true);
 				m_timesText.text = configDataSkillSwapInfo.SkillSignIndex.ToString();
 			}
 			else
 			{
-				m_times.SetActiveSafely(_1: false);
+				m_times.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -238,9 +238,9 @@ public class BattleActorSBSectTrapDetailUIController : UIControllerBase
 
 	public const string m_resPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleSBVBeastPrefab/SBVBattleActorDetailUIPrefab.prefab";
 
-	public static BattleActorSBSectTrapDetailUIController CreateUIController(Transform _1)
+	public static BattleActorSBSectTrapDetailUIController CreateUIController(Transform p1)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleSBVBeastPrefab/SBVBattleActorDetailUIPrefab.prefab"), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleSBVBeastPrefab/SBVBattleActorDetailUIPrefab.prefab"), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		return GameObjectUtility.AddControllerToGameObject<BattleActorSBSectTrapDetailUIController>(gameObject);
@@ -254,7 +254,7 @@ public class BattleActorSBSectTrapDetailUIController : UIControllerBase
 		m_skillItems.Add(GameObjectUtility.AddControllerToGameObject<SimpleSkillUIItem>(m_skill3));
 		SetButtonClickListener("m_buffDescButton", OnClickBuffDetailButton);
 		SetButtonClickListener("m_skillDescButton", OnClickSkillDetailButton);
-		ShowOrHideBattleActorDetailPanel(false, true, false);
+		ShowOrHideBattleActorDetailPanel(p1: false, p2: true, p3: false);
 	}
 
 	public override void Clear()
@@ -271,43 +271,43 @@ public class BattleActorSBSectTrapDetailUIController : UIControllerBase
 		}
 	}
 
-	public void HideActorDetailUI(bool _1 = false)
+	public void HideActorDetailUI(bool p1 = false)
 	{
-		ShowOrHideBattleActorDetailPanel(_1: false, _1, _1: false);
+		ShowOrHideBattleActorDetailPanel(p1: false, p1, p3: false);
 	}
 
-	public virtual void UpdateAndShowActorDetailUI(BattleActorInfo _1)
+	public virtual void UpdateAndShowActorDetailUI(BattleActorInfo p1)
 	{
-		UpdateAndShowActorDetailUIInternal(_1, 8);
+		UpdateAndShowActorDetailUIInternal(p1, 8);
 	}
 
-	protected void UpdateAndShowActorDetailUIInternal(BattleActorInfo _1, int _1)
+	protected void UpdateAndShowActorDetailUIInternal(BattleActorInfo p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			HideActorDetailUI();
 			return;
 		}
-		m_battleActorInfo = _1;
-		int num = m_battleActorInfo.BattleActor._0024akC();
-		int num2 = m_battleActorInfo.BattleActor._0024AkC();
-		m_organInfoConfig = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(num);
-		m_organLevelInfo = ConfigDataSelfBuildSectOrganLevelInfo.GetOrganLevelInfoByIdLevel(num, num2);
-		ShowOrHideBattleActorDetailPanel(true, false, false);
+		m_battleActorInfo = p1;
+		int p3 = m_battleActorInfo.BattleActor._0024XKC();
+		int p4 = m_battleActorInfo.BattleActor._0024yKC();
+		m_organInfoConfig = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(p3);
+		m_organLevelInfo = ConfigDataSelfBuildSectOrganLevelInfo.GetOrganLevelInfoByIdLevel(p3, p4);
+		ShowOrHideBattleActorDetailPanel(p1: true, p2: false, p3: false);
 		UpdateBaseInfo();
 		UpdatePropInfo();
-		UpdateBuffInfo(_1);
+		UpdateBuffInfo(p2);
 		UpdateSkillInfo();
 	}
 
-	private void ShowOrHideBattleActorDetailPanel(bool _1, bool _1, bool _1)
+	private void ShowOrHideBattleActorDetailPanel(bool p1, bool p2, bool p3)
 	{
-		m_mainUIState.SetToUIStateExtra(_1 ? "Show" : "Close", _1, _1, delegate
+		m_mainUIState.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3, (bool flag) =>
 		{
-			m_mainUIState.SetActiveSafely(_1);
+			m_mainUIState.SetActiveSafely(p1);
 			if (m_descUIController != null)
 			{
-				m_descUIController.SetActiveSafely(_1: false);
+				m_descUIController.SetActiveSafely(p2: false);
 			}
 		});
 	}
@@ -318,26 +318,26 @@ public class BattleActorSBSectTrapDetailUIController : UIControllerBase
 		m_name.text = m_battleActorInfo.Name;
 		m_levelText.text = m_battleActorInfo.Level.ToString();
 		CommonUIStateController headGroupState = m_headGroupState;
-		string text;
+		string p;
 		if (TeamUtility.IsHostTeamActorId(m_battleActorInfo.ActorId))
 		{
-			text = "We";
+			p = "We";
 		}
 		else
 		{
-			text = (TeamUtility.IsFriendTeamActorId(m_battleActorInfo.ActorId) ? "Friend" : "Enemy");
+			p = (TeamUtility.IsFriendTeamActorId(m_battleActorInfo.ActorId) ? "Friend" : "Enemy");
 		}
-		headGroupState.SetToUIStateExtra(text);
+		headGroupState.SetToUIStateExtra(p);
 		m_bloodBar.value = (float)m_battleActorInfo.Hp * 1f / (float)m_battleActorInfo.MaxHp;
 		m_bloodText.text = $"{m_battleActorInfo.Hp}/{m_battleActorInfo.MaxHp}";
 		UpdateBloodPercent();
-		m_shieldBar.SetActiveSafely(m_battleActorInfo._0024rtb());
+		m_shieldBar.SetActiveSafely(m_battleActorInfo._0024YTb());
 		m_shieldBar.value = ((m_battleActorInfo.MaxShield == 0) ? 0f : ((float)m_battleActorInfo.Shield * 1f / (float)m_battleActorInfo.MaxShield));
 		BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, m_battleActorInfo.Shield, m_battleActorInfo.ShieldLifeTime);
 		m_shieldTextValue.text = $"{m_battleActorInfo.Shield}/{m_battleActorInfo.MaxShield}";
-		if (m_battleActorInfo._0024oTb())
+		if (m_battleActorInfo._0024Vub())
 		{
-			m_invokeRangeValueText.text = m_battleActorInfo._0024OTb();
+			m_invokeRangeValueText.text = m_battleActorInfo._0024wub();
 		}
 		else
 		{
@@ -348,32 +348,32 @@ public class BattleActorSBSectTrapDetailUIController : UIControllerBase
 
 	private void UpdatePropInfo()
 	{
-		Fix64 fix = m_battleActorInfo.BattleActor._0024lHC();
+		Fix64 p = m_battleActorInfo.BattleActor._0024hIC();
 		Fix64 attack = m_battleActorInfo.BattleActor.GetAttack();
-		m_physicalAttackValue.text = string.Format(GetPropertyFormatColor(fix, attack), attack);
-		Fix64 fix2 = m_battleActorInfo.BattleActor._0024nHC();
-		Fix64 fix3 = m_battleActorInfo.BattleActor._0024SfC();
-		m_physicalArmorValue.text = string.Format(GetPropertyFormatColor(fix2, fix3), fix3);
-		m_battleActorInfo.BattleActor._0024qHC();
-		m_battleActorInfo.BattleActor._0024VfC();
-		m_battleActorInfo.BattleActor._0024QHC();
-		m_battleActorInfo.BattleActor._0024WfC();
-		Fix64 fix4 = m_battleActorInfo.BattleActor._0024LHC();
+		m_physicalAttackValue.text = string.Format(GetPropertyFormatColor(p, attack), attack);
+		Fix64 p2 = m_battleActorInfo.BattleActor._0024jIC();
+		Fix64 fix = m_battleActorInfo.BattleActor._0024ogC();
+		m_physicalArmorValue.text = string.Format(GetPropertyFormatColor(p2, fix), fix);
+		m_battleActorInfo.BattleActor._0024mIC();
+		m_battleActorInfo.BattleActor._0024rgC();
+		m_battleActorInfo.BattleActor._0024MIC();
+		m_battleActorInfo.BattleActor._0024sgC();
+		Fix64 p3 = m_battleActorInfo.BattleActor._0024HIC();
 		Fix64 spirit = m_battleActorInfo.BattleActor.GetSpirit();
-		m_magicAttackValue.text = string.Format(GetPropertyFormatColor(fix4, spirit), spirit);
-		Fix64 fix5 = m_battleActorInfo.BattleActor._0024oHC();
-		Fix64 fix6 = m_battleActorInfo.BattleActor._0024TfC();
-		m_magicArmorValue.text = string.Format(GetPropertyFormatColor(fix5, fix6), fix6);
+		m_magicAttackValue.text = string.Format(GetPropertyFormatColor(p3, spirit), spirit);
+		Fix64 p4 = m_battleActorInfo.BattleActor._0024kIC();
+		Fix64 fix2 = m_battleActorInfo.BattleActor._0024pgC();
+		m_magicArmorValue.text = string.Format(GetPropertyFormatColor(p4, fix2), fix2);
 	}
 
-	private void UpdateBuffInfo(int _1)
+	private void UpdateBuffInfo(int p1)
 	{
 		m_buffs.Clear();
 		foreach (BattleBuffItemUIController buffItem in m_buffItems)
 		{
-			buffItem.SetActiveSafely(_1: false);
+			buffItem.SetActiveSafely(p2: false);
 		}
-		m_buffNum.SetActiveSafely(_1: false);
+		m_buffNum.SetActiveSafely(p2: false);
 		if (m_battleActorInfo.Bufs == null || m_battleActorInfo.Bufs.Count == 0)
 		{
 			return;
@@ -391,9 +391,9 @@ public class BattleActorSBSectTrapDetailUIController : UIControllerBase
 		}
 		for (int i = 0; i < m_buffs.Count; i++)
 		{
-			if (i >= _1)
+			if (i >= p1)
 			{
-				m_buffNum.SetActiveSafely(_1: true);
+				m_buffNum.SetActiveSafely(p2: true);
 				break;
 			}
 			BattleBuffItemUIController battleBuffItemUIController;
@@ -407,7 +407,7 @@ public class BattleActorSBSectTrapDetailUIController : UIControllerBase
 				battleBuffItemUIController = m_buffItems.get_Item(i);
 			}
 			battleBuffItemUIController.SetInfo(m_buffs.get_Item(i));
-			battleBuffItemUIController.SetActiveSafely(_1: true);
+			battleBuffItemUIController.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -439,23 +439,23 @@ public class BattleActorSBSectTrapDetailUIController : UIControllerBase
 		}
 	}
 
-	private string GetPropertyFormatColor(Fix64 _1, Fix64 _1)
+	private string GetPropertyFormatColor(Fix64 p1, Fix64 p2)
 	{
 		string result = "<color=#ff0000>{0}</color>";
 		string result2 = "<color=#00ff00>{0}</color>";
 		string result3 = "{0}";
-		if (_1 > _1)
+		if (p1 > p2)
 		{
 			return result;
 		}
-		if (_1 < _1)
+		if (p1 < p2)
 		{
 			return result2;
 		}
 		return result3;
 	}
 
-	private void OnClickSkillDetailButton(UIControllerBase _1)
+	private void OnClickSkillDetailButton(UIControllerBase p1)
 	{
 		if (!m_battleActorInfo.IsHaveSkill)
 		{
@@ -463,19 +463,19 @@ public class BattleActorSBSectTrapDetailUIController : UIControllerBase
 		}
 		if (m_descUIController == null)
 		{
-			GameObject asset = base.gameObject.GetComponent<PrefabResourceContainer>().GetAsset<GameObject>("SkillDescUIPrefab");
+			GameObject asset = gameObject.GetComponent<PrefabResourceContainer>().GetAsset<GameObject>("SkillDescUIPrefab");
 			if (asset == null)
 			{
 				Debug.LogError("对象获取失败: SkillDescUIPrefab");
 				return;
 			}
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, transform);
-			m_descUIController = GameObjectUtility.AddControllerToGameObject<SkillDescUIController>(gameObject);
+			GameObject p2 = GameObjectInstanteUtil.Instantiate(asset, transform);
+			m_descUIController = GameObjectUtility.AddControllerToGameObject<SkillDescUIController>(p2);
 		}
-		m_descUIController.ShowOrganSkillDesc(m_organLevelInfo, false, true);
+		m_descUIController.ShowOrganSkillDesc(m_organLevelInfo, p2: false, p3: true);
 	}
 
-	private void OnClickBuffDetailButton(UIControllerBase _1)
+	private void OnClickBuffDetailButton(UIControllerBase p1)
 	{
 		if (m_buffs != null && m_buffs.Count > 0)
 		{
@@ -498,6 +498,6 @@ public class BattleActorSBSectTrapDetailUIController : UIControllerBase
 		}
 		int num2 = Mathf.FloorToInt(num);
 		m_bloodPercentValueText.text = $"{num2}%";
-		m_bloodPercentValueText.SetActiveSafely(_1: true);
+		m_bloodPercentValueText.SetActiveSafely(p2: true);
 	}
 }

@@ -22,13 +22,13 @@ public class FaBaoMainItemLockCtrl : UIControllerBase
 
 	public event Action<ItemInfo> EventOnUnClick;
 
-	public void ShowView(ItemInfo _1)
+	public void ShowView(ItemInfo p1)
 	{
-		m_itemInfo = _1;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
+		m_itemInfo = p1;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.ItemId);
 		m_imageIcon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		int count = _1.Count;
-		long itemNum = BagUtilty.GetItemNum(_1.ItemId, _1.ItemType);
+		int count = p1.Count;
+		long itemNum = BagUtilty.GetItemNum(p1.ItemId, p1.ItemType);
 		UIUtility.SetNumberTextColor(m_text, (int)itemNum, count);
 	}
 

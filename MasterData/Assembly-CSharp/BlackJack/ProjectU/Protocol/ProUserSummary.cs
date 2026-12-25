@@ -284,26 +284,26 @@ public sealed class ProUserSummary : IMessage<ProUserSummary>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public ProUserSummary(ProUserSummary _1)
+	public ProUserSummary(ProUserSummary p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		Name_ = _1.Name_;
-		Level_ = _1.Level_;
-		Online_ = _1.Online_;
-		HeadIcon_ = _1.HeadIcon_;
-		LogoutTime_ = _1.LogoutTime_;
-		ChampionCharId_ = _1.ChampionCharId_;
-		AllCharBattlePower_ = _1.AllCharBattlePower_;
-		CurrChannelId_ = _1.CurrChannelId_;
-		GuildName_ = _1.GuildName_;
-		PeakArenaPlayOffRank_ = _1.PeakArenaPlayOffRank_;
-		PeakArenaFlag_ = _1.PeakArenaFlag_.Clone();
-		EquipTitleId_ = _1.EquipTitleId_;
-		CharacterShowSwitchStates_ = _1.CharacterShowSwitchStates_.Clone();
-		SBSectPlaqueStyleId_ = _1.SBSectPlaqueStyleId_;
-		BattleShowIcon_ = _1.BattleShowIcon_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		Name_ = p1.Name_;
+		Level_ = p1.Level_;
+		Online_ = p1.Online_;
+		HeadIcon_ = p1.HeadIcon_;
+		LogoutTime_ = p1.LogoutTime_;
+		ChampionCharId_ = p1.ChampionCharId_;
+		AllCharBattlePower_ = p1.AllCharBattlePower_;
+		CurrChannelId_ = p1.CurrChannelId_;
+		GuildName_ = p1.GuildName_;
+		PeakArenaPlayOffRank_ = p1.PeakArenaPlayOffRank_;
+		PeakArenaFlag_ = p1.PeakArenaFlag_.Clone();
+		EquipTitleId_ = p1.EquipTitleId_;
+		CharacterShowSwitchStates_ = p1.CharacterShowSwitchStates_.Clone();
+		SBSectPlaqueStyleId_ = p1.SBSectPlaqueStyleId_;
+		BattleShowIcon_ = p1.BattleShowIcon_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -313,87 +313,87 @@ public sealed class ProUserSummary : IMessage<ProUserSummary>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProUserSummary);
+		return Equals(p1 as ProUserSummary);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProUserSummary _1)
+	public bool Equals(ProUserSummary p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Online != _1.Online)
+		if (Online != p1.Online)
 		{
 			return false;
 		}
-		if (HeadIcon != _1.HeadIcon)
+		if (HeadIcon != p1.HeadIcon)
 		{
 			return false;
 		}
-		if (LogoutTime != _1.LogoutTime)
+		if (LogoutTime != p1.LogoutTime)
 		{
 			return false;
 		}
-		if (ChampionCharId != _1.ChampionCharId)
+		if (ChampionCharId != p1.ChampionCharId)
 		{
 			return false;
 		}
-		if (AllCharBattlePower != _1.AllCharBattlePower)
+		if (AllCharBattlePower != p1.AllCharBattlePower)
 		{
 			return false;
 		}
-		if (CurrChannelId != _1.CurrChannelId)
+		if (CurrChannelId != p1.CurrChannelId)
 		{
 			return false;
 		}
-		if (GuildName != _1.GuildName)
+		if (GuildName != p1.GuildName)
 		{
 			return false;
 		}
-		if (PeakArenaPlayOffRank != _1.PeakArenaPlayOffRank)
+		if (PeakArenaPlayOffRank != p1.PeakArenaPlayOffRank)
 		{
 			return false;
 		}
-		if (!PeakArenaFlag_.Equals(_1.PeakArenaFlag_))
+		if (!PeakArenaFlag_.Equals(p1.PeakArenaFlag_))
 		{
 			return false;
 		}
-		if (EquipTitleId != _1.EquipTitleId)
+		if (EquipTitleId != p1.EquipTitleId)
 		{
 			return false;
 		}
-		if (!CharacterShowSwitchStates_.Equals(_1.CharacterShowSwitchStates_))
+		if (!CharacterShowSwitchStates_.Equals(p1.CharacterShowSwitchStates_))
 		{
 			return false;
 		}
-		if (SBSectPlaqueStyleId != _1.SBSectPlaqueStyleId)
+		if (SBSectPlaqueStyleId != p1.SBSectPlaqueStyleId)
 		{
 			return false;
 		}
-		if (BattleShowIcon != _1.BattleShowIcon)
+		if (BattleShowIcon != p1.BattleShowIcon)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -472,83 +472,83 @@ public sealed class ProUserSummary : IMessage<ProUserSummary>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(Name);
+			p1.WriteRawTag(18);
+			p1.WriteString(Name);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Level);
 		}
 		if (Online)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(Online);
+			p1.WriteRawTag(32);
+			p1.WriteBool(Online);
 		}
 		if (HeadIcon != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt64(HeadIcon);
+			p1.WriteRawTag(40);
+			p1.WriteInt64(HeadIcon);
 		}
 		if (LogoutTime != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(LogoutTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(LogoutTime);
 		}
 		if (ChampionCharId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ChampionCharId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ChampionCharId);
 		}
 		if (AllCharBattlePower != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(AllCharBattlePower);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(AllCharBattlePower);
 		}
 		if (CurrChannelId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(CurrChannelId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(CurrChannelId);
 		}
 		if (GuildName.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(GuildName);
+			p1.WriteRawTag(90);
+			p1.WriteString(GuildName);
 		}
 		if (PeakArenaPlayOffRank != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(PeakArenaPlayOffRank);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(PeakArenaPlayOffRank);
 		}
-		PeakArenaFlag_.WriteTo(_1, _repeated_PeakArenaFlag_codec);
+		PeakArenaFlag_.WriteTo(p1, _repeated_PeakArenaFlag_codec);
 		if (EquipTitleId != 0)
 		{
-			_1.WriteRawTag(208, 1);
-			_1.WriteInt32(EquipTitleId);
+			p1.WriteRawTag(208, 1);
+			p1.WriteInt32(EquipTitleId);
 		}
-		CharacterShowSwitchStates_.WriteTo(_1, _repeated_CharacterShowSwitchStates_codec);
+		CharacterShowSwitchStates_.WriteTo(p1, _repeated_CharacterShowSwitchStates_codec);
 		if (SBSectPlaqueStyleId != 0)
 		{
-			_1.WriteRawTag(224, 1);
-			_1.WriteInt32(SBSectPlaqueStyleId);
+			p1.WriteRawTag(224, 1);
+			p1.WriteInt32(SBSectPlaqueStyleId);
 		}
 		if (BattleShowIcon != 0L)
 		{
-			_1.WriteRawTag(232, 1);
-			_1.WriteInt64(BattleShowIcon);
+			p1.WriteRawTag(232, 1);
+			p1.WriteInt64(BattleShowIcon);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -622,131 +622,131 @@ public sealed class ProUserSummary : IMessage<ProUserSummary>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProUserSummary _1)
+	public void MergeFrom(ProUserSummary p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.Online)
+			if (p1.Online)
 			{
-				Online = _1.Online;
+				Online = p1.Online;
 			}
-			if (_1.HeadIcon != 0L)
+			if (p1.HeadIcon != 0L)
 			{
-				HeadIcon = _1.HeadIcon;
+				HeadIcon = p1.HeadIcon;
 			}
-			if (_1.LogoutTime != 0L)
+			if (p1.LogoutTime != 0L)
 			{
-				LogoutTime = _1.LogoutTime;
+				LogoutTime = p1.LogoutTime;
 			}
-			if (_1.ChampionCharId != 0)
+			if (p1.ChampionCharId != 0)
 			{
-				ChampionCharId = _1.ChampionCharId;
+				ChampionCharId = p1.ChampionCharId;
 			}
-			if (_1.AllCharBattlePower != 0)
+			if (p1.AllCharBattlePower != 0)
 			{
-				AllCharBattlePower = _1.AllCharBattlePower;
+				AllCharBattlePower = p1.AllCharBattlePower;
 			}
-			if (_1.CurrChannelId != 0)
+			if (p1.CurrChannelId != 0)
 			{
-				CurrChannelId = _1.CurrChannelId;
+				CurrChannelId = p1.CurrChannelId;
 			}
-			if (_1.GuildName.Length != 0)
+			if (p1.GuildName.Length != 0)
 			{
-				GuildName = _1.GuildName;
+				GuildName = p1.GuildName;
 			}
-			if (_1.PeakArenaPlayOffRank != 0)
+			if (p1.PeakArenaPlayOffRank != 0)
 			{
-				PeakArenaPlayOffRank = _1.PeakArenaPlayOffRank;
+				PeakArenaPlayOffRank = p1.PeakArenaPlayOffRank;
 			}
-			PeakArenaFlag_.Add(_1.PeakArenaFlag_);
-			if (_1.EquipTitleId != 0)
+			PeakArenaFlag_.Add(p1.PeakArenaFlag_);
+			if (p1.EquipTitleId != 0)
 			{
-				EquipTitleId = _1.EquipTitleId;
+				EquipTitleId = p1.EquipTitleId;
 			}
-			CharacterShowSwitchStates_.Add(_1.CharacterShowSwitchStates_);
-			if (_1.SBSectPlaqueStyleId != 0)
+			CharacterShowSwitchStates_.Add(p1.CharacterShowSwitchStates_);
+			if (p1.SBSectPlaqueStyleId != 0)
 			{
-				SBSectPlaqueStyleId = _1.SBSectPlaqueStyleId;
+				SBSectPlaqueStyleId = p1.SBSectPlaqueStyleId;
 			}
-			if (_1.BattleShowIcon != 0L)
+			if (p1.BattleShowIcon != 0L)
 			{
-				BattleShowIcon = _1.BattleShowIcon;
+				BattleShowIcon = p1.BattleShowIcon;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 18u:
-				Name = _1.ReadString();
+				Name = p1.ReadString();
 				break;
 			case 24u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 32u:
-				Online = _1.ReadBool();
+				Online = p1.ReadBool();
 				break;
 			case 40u:
-				HeadIcon = _1.ReadInt64();
+				HeadIcon = p1.ReadInt64();
 				break;
 			case 48u:
-				LogoutTime = _1.ReadInt64();
+				LogoutTime = p1.ReadInt64();
 				break;
 			case 64u:
-				ChampionCharId = _1.ReadInt32();
+				ChampionCharId = p1.ReadInt32();
 				break;
 			case 72u:
-				AllCharBattlePower = _1.ReadInt32();
+				AllCharBattlePower = p1.ReadInt32();
 				break;
 			case 80u:
-				CurrChannelId = _1.ReadInt32();
+				CurrChannelId = p1.ReadInt32();
 				break;
 			case 90u:
-				GuildName = _1.ReadString();
+				GuildName = p1.ReadString();
 				break;
 			case 96u:
-				PeakArenaPlayOffRank = _1.ReadInt32();
+				PeakArenaPlayOffRank = p1.ReadInt32();
 				break;
 			case 200u:
 			case 202u:
-				PeakArenaFlag_.AddEntriesFrom(_1, _repeated_PeakArenaFlag_codec);
+				PeakArenaFlag_.AddEntriesFrom(p1, _repeated_PeakArenaFlag_codec);
 				break;
 			case 208u:
-				EquipTitleId = _1.ReadInt32();
+				EquipTitleId = p1.ReadInt32();
 				break;
 			case 218u:
-				CharacterShowSwitchStates_.AddEntriesFrom(_1, _repeated_CharacterShowSwitchStates_codec);
+				CharacterShowSwitchStates_.AddEntriesFrom(p1, _repeated_CharacterShowSwitchStates_codec);
 				break;
 			case 224u:
-				SBSectPlaqueStyleId = _1.ReadInt32();
+				SBSectPlaqueStyleId = p1.ReadInt32();
 				break;
 			case 232u:
-				BattleShowIcon = _1.ReadInt64();
+				BattleShowIcon = p1.ReadInt64();
 				break;
 			}
 		}

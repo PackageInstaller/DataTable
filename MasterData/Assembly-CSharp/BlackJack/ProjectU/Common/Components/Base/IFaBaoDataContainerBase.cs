@@ -5,43 +5,43 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IFaBaoDataContainerBase
 {
-	FaBaoInfo _0024wXe(int _1);
+	FaBaoInfo _0024lze(int p1);
 
-	bool _0024WXe(FaBaoInfo _1);
+	bool _0024Lze(FaBaoInfo p1);
 
-	bool _0024xXe(FaBaoInfo _1);
+	bool _0024mze(FaBaoInfo p1);
 
-	bool _0024XXe(int _1);
+	bool _0024Mze(int p1);
 
-	IEnumerable<FaBaoInfo> _0024yXe();
+	IEnumerable<FaBaoInfo> _0024nze();
 
-	IEnumerable<FaBaoLinbaoHandBookInfo> _0024YXe();
+	IEnumerable<FaBaoLinbaoHandBookInfo> _0024Nze();
 
-	FaBaoLinbaoHandBookInfo _0024zXe(int _1);
+	FaBaoLinbaoHandBookInfo _0024oze(int p1);
 
-	void _0024ZXe(int _1, int _1);
+	void _0024Oze(int p1, int p2);
 
-	void _0024aye(int _1, int _1);
+	void _0024pze(int p1, int p2);
 
-	void _0024Aye(int _1, int _1);
+	void _0024Pze(int p1, int p2);
 
-	ConfigDataFaBaoCarry _0024bye();
+	ConfigDataFaBaoCarry _0024qze();
 
-	void _0024Bye(ConfigDataFaBaoCarry _1);
+	void _0024Qze(ConfigDataFaBaoCarry p1);
 
-	int _0024cye(int _1);
+	int _0024rze(int p1);
 
-	void _0024Cye(int _1, int _1);
+	void _0024Rze(int p1, int p2);
 
-	IEnumerable<FaBaoModeLimitOpenInfo> _0024dye();
+	IEnumerable<FaBaoModeLimitOpenInfo> _0024sze();
 
-	void _0024Dye(FaBaoModeLimitOpenInfo _1);
+	void _0024Sze(FaBaoModeLimitOpenInfo p1);
 
-	FaBaoModeLimitOpenInfo _0024eye(FaBaoActivityModeType _1);
+	FaBaoModeLimitOpenInfo _0024tze(FaBaoActivityModeType p1);
 
-	void _0024Eye(FaBaoActivityModeType _1);
+	void _0024Tze(FaBaoActivityModeType p1);
 
-	void _0024fye();
+	void _0024uze();
 
-	void _0024Fye(int _1, ConfigDataFaBaoSoulSlotInfo _1);
+	void _0024Uze(int p1, ConfigDataFaBaoSoulSlotInfo p2);
 }

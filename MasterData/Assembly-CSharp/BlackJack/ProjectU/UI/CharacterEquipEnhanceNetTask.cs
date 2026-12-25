@@ -10,10 +10,10 @@ public sealed class CharacterEquipEnhanceNetTask : NetWorkTaskBase
 
 	private CharacterEquipType m_equipType;
 
-	public CharacterEquipEnhanceNetTask(int _1, CharacterEquipType _1)
+	public CharacterEquipEnhanceNetTask(int p1, CharacterEquipType p2)
 	{
-		m_charId = _1;
-		m_equipType = _1;
+		m_charId = p1;
+		m_equipType = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,11 +34,11 @@ public sealed class CharacterEquipEnhanceNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCharacterEquipEnhanceAck(int _1, int _1, CharacterEquipType _1)
+	private void OnCharacterEquipEnhanceAck(int p1, int p2, CharacterEquipType p3)
 	{
-		Result = _1;
-		m_charId = _1;
-		m_equipType = _1;
+		Result = p1;
+		m_charId = p2;
+		m_equipType = p3;
 		Stop();
 	}
 

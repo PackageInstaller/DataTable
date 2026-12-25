@@ -64,22 +64,22 @@ public class SBSectPreparePVPMatchUIController : UIControllerBase
 		m_matchBtn.AddClickListener(OnMatchBtnClick);
 	}
 
-	public void ShowUI(int _1, bool _1 = false)
+	public void ShowUI(int p1, bool p2 = false)
 	{
-		m_matchBtn.SetActiveSafely(_1: true);
-		m_coolDownObj.SetActiveSafely(_1: false);
-		m_selfCurRank = _1;
-		m_rankText.SetTextSafely(_1);
-		int num = GameStaticVar.gamePlayer._0024PDe();
-		m_forceText.SetTextSafely(num);
-		int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectChallengeMax);
-		int num3 = GameStaticVar.gamePlayer._0024TDe();
-		m_matchCountText.SetTextSafely($"{num3}/{num2}");
+		m_matchBtn.SetActiveSafely(p2: true);
+		m_coolDownObj.SetActiveSafely(p2: false);
+		m_selfCurRank = p1;
+		m_rankText.SetTextSafely(p1);
+		int p3 = GameStaticVar.gamePlayer._0024yEe();
+		m_forceText.SetTextSafely(p3);
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SBSectChallengeMax);
+		int num2 = GameStaticVar.gamePlayer._0024cfe();
+		m_matchCountText.SetTextSafely($"{num2}/{num}");
 		if (m_hallDummy.transform.childCount > 0)
 		{
 			UnityEngine.Object.Destroy(m_hallDummy.transform.GetChild(0).gameObject);
 		}
-		SBSectDefenceInfo sBSectDefenceInfo = GameStaticVar.gamePlayer._0024TaD();
+		SBSectDefenceInfo sBSectDefenceInfo = GameStaticVar.gamePlayer._0024VbD();
 		if (sBSectDefenceInfo != null && sBSectDefenceInfo.CityDefenceInfos.ContainsKey(1))
 		{
 			int level = sBSectDefenceInfo.CityDefenceInfos.get_Item(1).Level;
@@ -97,8 +97,8 @@ public class SBSectPreparePVPMatchUIController : UIControllerBase
 		{
 			UnityEngine.Object.Destroy(m_plaqueDummy.transform.GetChild(0).gameObject);
 		}
-		int num4 = GameStaticVar.gamePlayer._0024iDe();
-		ConfigDataSelfBuildSectPlaqueStyleInfo configDataSelfBuildSectPlaqueStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectPlaqueStyleInfo(num4);
+		int p4 = GameStaticVar.gamePlayer._0024QEe();
+		ConfigDataSelfBuildSectPlaqueStyleInfo configDataSelfBuildSectPlaqueStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectPlaqueStyleInfo(p4);
 		if (configDataSelfBuildSectPlaqueStyleInfo != null)
 		{
 			GameObject asset2 = AssetUtility.GetAsset<GameObject>(configDataSelfBuildSectPlaqueStyleInfo.PlaquePath);
@@ -107,18 +107,18 @@ public class SBSectPreparePVPMatchUIController : UIControllerBase
 				GameObjectUtility.CreateObject(asset2, m_plaqueDummy.transform);
 			}
 		}
-		if (!GameStaticVar.gamePlayer._0024rDe(out var _2, out var _))
+		if (!GameStaticVar.gamePlayer._0024ZEe(out var p5, out var _))
 		{
-			if (_2 == 13527)
+			if (p5 == 13527)
 			{
-				m_matchBtn.SetActiveSafely(_1: false);
-				m_coolDownObj.SetActiveSafely(_1: true);
+				m_matchBtn.SetActiveSafely(p2: false);
+				m_coolDownObj.SetActiveSafely(p2: true);
 				if (m_cooldownCoroutine != null)
 				{
 					StopCoroutine(m_cooldownCoroutine);
 				}
-				DateTime dateTime = GameStaticVar.gamePlayer._0024tDe();
-				m_cooldownCoroutine = StartCoroutine(CoolDownEnumerator(dateTime));
+				DateTime p7 = GameStaticVar.gamePlayer._0024Bfe();
+				m_cooldownCoroutine = StartCoroutine(CoolDownEnumerator(p7));
 			}
 			else
 			{
@@ -129,35 +129,35 @@ public class SBSectPreparePVPMatchUIController : UIControllerBase
 		{
 			m_matchBtnState.SetToUIStateExtra("Normal");
 		}
-		if (!_1)
+		if (!p2)
 		{
 			m_mainState.SetToUIStateExtra("Show");
 		}
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private IEnumerator CoolDownEnumerator(DateTime _1)
+	private IEnumerator CoolDownEnumerator(DateTime p1)
 	{
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		while (currServerTime < _1)
+		while (currServerTime < p1)
 		{
-			string arg = UIUtility.TimeSpanToStringMS(_1 - currServerTime);
-			string text = string.Format(StringTableId.StringTableId_SBSectMatchCooldownTip.GetString(), arg);
-			m_cooldownText.SetTextSafely(text);
+			string arg = UIUtility.TimeSpanToStringMS(p1 - currServerTime);
+			string p2 = string.Format(StringTableId.StringTableId_SBSectMatchCooldownTip.GetString(), arg);
+			m_cooldownText.SetTextSafely(p2);
 			yield return new WaitSeconds(1f);
 			currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		}
-		ShowUI(m_selfCurRank, _1: true);
+		ShowUI(m_selfCurRank, p2: true);
 	}
 
 	private void OnMatchBtnClick()

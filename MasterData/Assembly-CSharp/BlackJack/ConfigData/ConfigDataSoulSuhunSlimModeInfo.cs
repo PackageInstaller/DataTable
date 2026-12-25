@@ -88,14 +88,14 @@ public sealed class ConfigDataSoulSuhunSlimModeInfo : IMessage<ConfigDataSoulSuh
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSoulSuhunSlimModeInfo(ConfigDataSoulSuhunSlimModeInfo _1)
+	public ConfigDataSoulSuhunSlimModeInfo(ConfigDataSoulSuhunSlimModeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Material_ = _1.Material_.Clone();
-		DropItemId_ = _1.DropItemId_;
-		DropItemCountRatio_ = _1.DropItemCountRatio_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Material_ = p1.Material_.Clone();
+		DropItemId_ = p1.DropItemId_;
+		DropItemCountRatio_ = p1.DropItemCountRatio_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataSoulSuhunSlimModeInfo : IMessage<ConfigDataSoulSuh
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSoulSuhunSlimModeInfo);
+		return Equals(p1 as ConfigDataSoulSuhunSlimModeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSoulSuhunSlimModeInfo _1)
+	public bool Equals(ConfigDataSoulSuhunSlimModeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Material_.Equals(_1.Material_))
+		if (!Material_.Equals(p1.Material_))
 		{
 			return false;
 		}
-		if (DropItemId != _1.DropItemId)
+		if (DropItemId != p1.DropItemId)
 		{
 			return false;
 		}
-		if (DropItemCountRatio != _1.DropItemCountRatio)
+		if (DropItemCountRatio != p1.DropItemCountRatio)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataSoulSuhunSlimModeInfo : IMessage<ConfigDataSoulSuh
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Material_.WriteTo(_1, _repeated_Material_codec);
+		Material_.WriteTo(p1, _repeated_Material_codec);
 		if (DropItemId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DropItemId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DropItemId);
 		}
 		if (DropItemCountRatio != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DropItemCountRatio);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DropItemCountRatio);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,20 +220,20 @@ public sealed class ConfigDataSoulSuhunSlimModeInfo : IMessage<ConfigDataSoulSuh
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSoulSuhunSlimModeInfo _1)
+	public void MergeFrom(ConfigDataSoulSuhunSlimModeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Material_ == CommonFields.DefaultItemInfos)
 		{
 			Material_ = CommonFields.TempItemInfos;
-			Material_.Add(_1.Material_);
+			Material_.Add(p1.Material_);
 			if (Material_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -245,38 +245,38 @@ public sealed class ConfigDataSoulSuhunSlimModeInfo : IMessage<ConfigDataSoulSuh
 		}
 		else
 		{
-			Material_.Add(_1.Material_);
+			Material_.Add(p1.Material_);
 		}
-		if (_1.DropItemId != 0)
+		if (p1.DropItemId != 0)
 		{
-			DropItemId = _1.DropItemId;
+			DropItemId = p1.DropItemId;
 		}
-		if (_1.DropItemCountRatio != 0)
+		if (p1.DropItemCountRatio != 0)
 		{
-			DropItemCountRatio = _1.DropItemCountRatio;
+			DropItemCountRatio = p1.DropItemCountRatio;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (Material_ == CommonFields.DefaultItemInfos)
 				{
 					Material_ = CommonFields.TempItemInfos;
-					Material_.AddEntriesFrom(_1, _repeated_Material_codec);
+					Material_.AddEntriesFrom(p1, _repeated_Material_codec);
 					if (Material_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -288,14 +288,14 @@ public sealed class ConfigDataSoulSuhunSlimModeInfo : IMessage<ConfigDataSoulSuh
 				}
 				else
 				{
-					Material_.AddEntriesFrom(_1, _repeated_Material_codec);
+					Material_.AddEntriesFrom(p1, _repeated_Material_codec);
 				}
 				break;
 			case 32u:
-				DropItemId = _1.ReadInt32();
+				DropItemId = p1.ReadInt32();
 				break;
 			case 40u:
-				DropItemCountRatio = _1.ReadInt32();
+				DropItemCountRatio = p1.ReadInt32();
 				break;
 			}
 		}

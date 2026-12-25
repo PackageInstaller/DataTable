@@ -4,19 +4,19 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IBossChallengeDataContainerBase
 {
-	bool _0024UTe(int _1);
+	bool _0024Jve(int p1);
 
-	void _0024vTe(int _1);
+	void _0024kve(int p1);
 
-	void _0024VTe(int _1, int _1);
+	void _0024Kve(int p1, int p2);
 
-	bool _0024wTe(int _1, int _1, int _1, HashSet<int> _1);
+	bool _0024lve(int p1, int p2, int p3, HashSet<int> p4);
 
-	HashSet<int> _0024WTe(int _1, int _1);
+	HashSet<int> _0024Lve(int p1, int p2);
 
-	int _0024xTe(int _1);
+	int _0024mve(int p1);
 
-	int _0024XTe(int _1);
+	int _0024Mve(int p1);
 
-	void _0024yTe(int _1, int _1);
+	void _0024nve(int p1, int p2);
 }

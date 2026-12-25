@@ -13,28 +13,28 @@ public class ActorBufDamageShareByOtherAfterCastSkill : ActorBufTriggerable, IAc
 
 	protected int m_cachedMaxHp;
 
-	public ActorBufDamageShareByOtherAfterCastSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufDamageShareByOtherAfterCastSkill(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024oN(), _0024ON(), _0024pN());
 	}
 
-	public int _0024JlC(int _1)
+	public int _0024hmC(int p1)
 	{
-		m_cachedMaxHp = m_owner._0024zFC();
+		m_cachedMaxHp = m_owner._0024UGC();
 		if (!m_cachedDamageValue.HasValue)
 		{
-			m_cachedDamageValue = _1;
+			m_cachedDamageValue = p1;
 		}
 		else
 		{
-			m_cachedDamageValue += _1;
+			m_cachedDamageValue += p1;
 		}
-		Fix64 fix = new Fix64(_1) * (new Fix64(_0024MN()) / Formula.Fix64_10000);
+		Fix64 fix = new Fix64(p1) * (new Fix64(_0024MN()) / Formula.Fix64_10000);
 		if (fix < Fix64.One)
 		{
 			fix = Fix64.One;
@@ -42,7 +42,7 @@ public class ActorBufDamageShareByOtherAfterCastSkill : ActorBufTriggerable, IAc
 		return (int)(long)fix;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		int num;
 		if (m_cachedDamageValue.HasValue)
@@ -64,40 +64,40 @@ public class ActorBufDamageShareByOtherAfterCastSkill : ActorBufTriggerable, IAc
 			int num2 = (int)(long)fix;
 			if (m_cachedMaxHp == 0)
 			{
-				m_cachedMaxHp = m_owner._0024zFC();
+				m_cachedMaxHp = m_owner._0024UGC();
 			}
 			if (num2 > m_cachedMaxHp)
 			{
 				num2 = m_cachedMaxHp;
 			}
 			m_cachedMaxHp = 0;
-			ActorBufTriggerHelper._0024cU(m_owner, _0024JkC(), m_srcSkill, num2);
+			ActorBufTriggerHelper._0024DU(m_owner, _0024hlC(), m_srcSkill, num2);
 		}
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		if (_0024JkC().Count > 0)
+		if (_0024hlC().Count > 0)
 		{
 			return _0024nN() > 0;
 		}
 		return false;
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override List<Grid2D> _0024kkC()
+	protected override List<Grid2D> _0024HlC()
 	{
-		return m_bufEffectTargetsCollector._0024ZkC();
+		return m_bufEffectTargetsCollector._0024xlC();
 	}
 
 	private int _0024MN()
@@ -107,7 +107,7 @@ public class ActorBufDamageShareByOtherAfterCastSkill : ActorBufTriggerable, IAc
 
 	private int _0024nN()
 	{
-		return ActorBufTriggerHelper._0024eU(m_owner);
+		return ActorBufTriggerHelper._0024FU(m_owner);
 	}
 
 	private int _0024NN()

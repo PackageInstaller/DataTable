@@ -95,14 +95,14 @@ public sealed class ProGuildBattleSeasonRecordGuildInfo : IMessage<ProGuildBattl
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleSeasonRecordGuildInfo(ProGuildBattleSeasonRecordGuildInfo _1)
+	public ProGuildBattleSeasonRecordGuildInfo(ProGuildBattleSeasonRecordGuildInfo p1)
 		: this()
 	{
-		GuildId_ = _1.GuildId_;
-		GuildName_ = _1.GuildName_;
-		Distance_ = _1.Distance_;
-		Chairman_ = ((_1.Chairman_ != null) ? _1.Chairman_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GuildId_ = p1.GuildId_;
+		GuildName_ = p1.GuildName_;
+		Distance_ = p1.Distance_;
+		Chairman_ = ((p1.Chairman_ != null) ? p1.Chairman_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProGuildBattleSeasonRecordGuildInfo : IMessage<ProGuildBattl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleSeasonRecordGuildInfo);
+		return Equals(p1 as ProGuildBattleSeasonRecordGuildInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleSeasonRecordGuildInfo _1)
+	public bool Equals(ProGuildBattleSeasonRecordGuildInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GuildId != _1.GuildId)
+		if (GuildId != p1.GuildId)
 		{
 			return false;
 		}
-		if (GuildName != _1.GuildName)
+		if (GuildName != p1.GuildName)
 		{
 			return false;
 		}
-		if (Distance != _1.Distance)
+		if (Distance != p1.Distance)
 		{
 			return false;
 		}
-		if (!object.Equals(Chairman, _1.Chairman))
+		if (!object.Equals(Chairman, p1.Chairman))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProGuildBattleSeasonRecordGuildInfo : IMessage<ProGuildBattl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GuildId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(GuildId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(GuildId);
 		}
 		if (GuildName.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(GuildName);
+			p1.WriteRawTag(18);
+			p1.WriteString(GuildName);
 		}
 		if (Distance != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Distance);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Distance);
 		}
 		if (Chairman_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(Chairman);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(Chairman);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,61 +237,61 @@ public sealed class ProGuildBattleSeasonRecordGuildInfo : IMessage<ProGuildBattl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleSeasonRecordGuildInfo _1)
+	public void MergeFrom(ProGuildBattleSeasonRecordGuildInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.GuildId != 0L)
+		if (p1.GuildId != 0L)
 		{
-			GuildId = _1.GuildId;
+			GuildId = p1.GuildId;
 		}
-		if (_1.GuildName.Length != 0)
+		if (p1.GuildName.Length != 0)
 		{
-			GuildName = _1.GuildName;
+			GuildName = p1.GuildName;
 		}
-		if (_1.Distance != 0)
+		if (p1.Distance != 0)
 		{
-			Distance = _1.Distance;
+			Distance = p1.Distance;
 		}
-		if (_1.Chairman_ != null)
+		if (p1.Chairman_ != null)
 		{
 			if (Chairman_ == null)
 			{
 				Chairman_ = new ProPlayerSimplestInfo();
 			}
-			Chairman.MergeFrom(_1.Chairman);
+			Chairman.MergeFrom(p1.Chairman);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GuildId = _1.ReadUInt64();
+				GuildId = p1.ReadUInt64();
 				break;
 			case 18u:
-				GuildName = _1.ReadString();
+				GuildName = p1.ReadString();
 				break;
 			case 24u:
-				Distance = _1.ReadInt32();
+				Distance = p1.ReadInt32();
 				break;
 			case 34u:
 				if (Chairman_ == null)
 				{
 					Chairman_ = new ProPlayerSimplestInfo();
 				}
-				_1.ReadMessage(Chairman_);
+				p1.ReadMessage(Chairman_);
 				break;
 			}
 		}

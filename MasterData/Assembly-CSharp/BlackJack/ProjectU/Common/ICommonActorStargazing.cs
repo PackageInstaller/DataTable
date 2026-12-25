@@ -4,17 +4,17 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorStargazing
 {
-	IEnumerable<CharacterStargazingStepInfo> _0024DNC();
+	IEnumerable<CharacterStargazingStepInfo> _0024cOC();
 
-	CharacterStargazingStepInfo _0024eNC(int _1);
+	CharacterStargazingStepInfo _0024COC(int p1);
 
-	IEnumerable<CharacterStargazingStepInfo> _0024ENC();
+	IEnumerable<CharacterStargazingStepInfo> _0024dOC();
 
-	CharacterStargazingStepInfo _0024fNC(int _1);
+	CharacterStargazingStepInfo _0024DOC(int p1);
 
-	CharacterStargazingStepInfo _0024FNC();
+	CharacterStargazingStepInfo _0024eOC();
 
-	int _0024gNC();
+	int _0024EOC();
 
-	int _0024GNC();
+	int _0024fOC();
 }

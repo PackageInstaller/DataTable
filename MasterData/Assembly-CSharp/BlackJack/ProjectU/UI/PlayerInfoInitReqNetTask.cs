@@ -53,9 +53,9 @@ public class PlayerInfoInitReqNetTask : NetWorkTransactionTask
 		return false;
 	}
 
-	private void OnPlayerInfoInitAck(object _1)
+	private void OnPlayerInfoInitAck(object p1)
 	{
-		if (_1 is PlayerInfoInitAck { NeedCreateCharacter: not false })
+		if (p1 is PlayerInfoInitAck { NeedCreateCharacter: not false })
 		{
 			m_state = ResultState.CreateCharacter;
 			OnTransactionComplete();

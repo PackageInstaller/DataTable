@@ -10,21 +10,21 @@ public class DigitFormatUtil
 
 	private abstract class DigitFormatExecutor
 	{
-		public abstract string ExecuteDigitFormat(ref int _1);
+		public abstract string ExecuteDigitFormat(ref int p1);
 
-		public abstract string ExecuteDigitFormat(ref uint _1);
+		public abstract string ExecuteDigitFormat(ref uint p1);
 
-		public abstract string ExecuteDigitFormat(ref short _1);
+		public abstract string ExecuteDigitFormat(ref short p1);
 
-		public abstract string ExecuteDigitFormat(ref ushort _1);
+		public abstract string ExecuteDigitFormat(ref ushort p1);
 
-		public abstract string ExecuteDigitFormat(ref long _1);
+		public abstract string ExecuteDigitFormat(ref long p1);
 
-		public abstract string ExecuteDigitFormat(ref ulong _1);
+		public abstract string ExecuteDigitFormat(ref ulong p1);
 
-		public abstract string ExecuteDigitFormat(ref float _1);
+		public abstract string ExecuteDigitFormat(ref float p1);
 
-		public abstract string ExecuteDigitFormat(ref double _1);
+		public abstract string ExecuteDigitFormat(ref double p1);
 
 		public abstract DigitFormatType GetDigitFormatType();
 	}
@@ -37,138 +37,138 @@ public class DigitFormatUtil
 
 		private const string m_postfixB = "B";
 
-		public override string ExecuteDigitFormat(ref short _1)
+		public override string ExecuteDigitFormat(ref short p1)
 		{
-			if (_1 >= 1000)
+			if (p1 >= 1000)
 			{
-				float num = (float)_1 / 1000f - 0.05f;
+				float num = (float)p1 / 1000f - 0.05f;
 				return string.Format("{0:0.#}{1}", num, "K");
 			}
-			return _1.ToString();
+			return p1.ToString();
 		}
 
-		public override string ExecuteDigitFormat(ref ushort _1)
+		public override string ExecuteDigitFormat(ref ushort p1)
 		{
-			if (_1 >= 1000)
+			if (p1 >= 1000)
 			{
-				float num = (float)(int)_1 / 1000f - 0.05f;
+				float num = (float)(int)p1 / 1000f - 0.05f;
 				return string.Format("{0:0.#}{1}", num, "K");
 			}
-			return _1.ToString();
+			return p1.ToString();
 		}
 
-		public override string ExecuteDigitFormat(ref int _1)
+		public override string ExecuteDigitFormat(ref int p1)
 		{
-			if (_1 < 1000)
+			if (p1 < 1000)
 			{
-				return _1.ToString();
+				return p1.ToString();
 			}
-			if (_1 < 1000000)
+			if (p1 < 1000000)
 			{
-				double num = (double)_1 / 1000.0 - 0.05;
+				double num = (double)p1 / 1000.0 - 0.05;
 				return string.Format("{0:0.#}{1}", num, "K");
 			}
-			if (_1 < 1000000000)
+			if (p1 < 1000000000)
 			{
-				double num2 = (double)_1 / 1000000.0 - 0.05;
+				double num2 = (double)p1 / 1000000.0 - 0.05;
 				return string.Format("{0:0.#}{1}", num2, "M");
 			}
-			double num3 = (double)(_1 / 1000000000) - 0.05;
+			double num3 = (double)(p1 / 1000000000) - 0.05;
 			return string.Format("{0:0.#}{1}", num3, "B");
 		}
 
-		public override string ExecuteDigitFormat(ref uint _1)
+		public override string ExecuteDigitFormat(ref uint p1)
 		{
-			if (_1 < 1000)
+			if (p1 < 1000)
 			{
-				return _1.ToString();
+				return p1.ToString();
 			}
-			if (_1 < 1000000)
+			if (p1 < 1000000)
 			{
-				double num = (double)_1 / 1000.0 - 0.05;
+				double num = (double)p1 / 1000.0 - 0.05;
 				return string.Format("{0:0.#}{1}", num, "K");
 			}
-			double num2 = (double)_1 / 1000000.0 - 0.05;
+			double num2 = (double)p1 / 1000000.0 - 0.05;
 			return string.Format("{0:0.#}{1}", num2, "M");
 		}
 
-		public override string ExecuteDigitFormat(ref long _1)
+		public override string ExecuteDigitFormat(ref long p1)
 		{
-			if (_1 < 1000)
+			if (p1 < 1000)
 			{
-				return _1.ToString();
+				return p1.ToString();
 			}
-			if (_1 < 1000000)
+			if (p1 < 1000000)
 			{
-				double num = (double)_1 / 1000.0 - 0.05;
+				double num = (double)p1 / 1000.0 - 0.05;
 				return string.Format("{0:0.#}{1}", num, "K");
 			}
-			if (_1 < 1000000000)
+			if (p1 < 1000000000)
 			{
-				double num2 = (double)_1 / 1000000.0 - 0.05;
+				double num2 = (double)p1 / 1000000.0 - 0.05;
 				return string.Format("{0:0.#}{1}", num2, "M");
 			}
-			double num3 = (double)(_1 / 1000000000) - 0.05;
+			double num3 = (double)(p1 / 1000000000) - 0.05;
 			return string.Format("{0:0.#}{1}", num3, "B");
 		}
 
-		public override string ExecuteDigitFormat(ref ulong _1)
+		public override string ExecuteDigitFormat(ref ulong p1)
 		{
-			if (_1 < 1000)
+			if (p1 < 1000)
 			{
-				return _1.ToString();
+				return p1.ToString();
 			}
-			if (_1 < 1000000)
+			if (p1 < 1000000)
 			{
-				double num = (double)_1 / 1000.0 - 0.05;
+				double num = (double)p1 / 1000.0 - 0.05;
 				return string.Format("{0:0.#}{1}", num, "K");
 			}
-			if (_1 < 1000000000)
+			if (p1 < 1000000000)
 			{
-				double num2 = (double)_1 / 1000000.0 - 0.05;
+				double num2 = (double)p1 / 1000000.0 - 0.05;
 				return string.Format("{0:0.#}{1}", num2, "M");
 			}
-			double num3 = (double)(_1 / 1000000000) - 0.05;
+			double num3 = (double)(p1 / 1000000000) - 0.05;
 			return string.Format("{0:0.#}{1}", num3, "B");
 		}
 
-		public override string ExecuteDigitFormat(ref float _1)
+		public override string ExecuteDigitFormat(ref float p1)
 		{
-			if (_1 < 1000f)
+			if (p1 < 1000f)
 			{
-				return _1.ToString();
+				return p1.ToString();
 			}
-			if (_1 < 1000000f)
+			if (p1 < 1000000f)
 			{
-				double num = (double)_1 / 1000.0 - 0.05;
+				double num = (double)p1 / 1000.0 - 0.05;
 				return string.Format("{0:0.#}{1}", num, "K");
 			}
-			if (_1 < 1E+09f)
+			if (p1 < 1E+09f)
 			{
-				double num2 = (double)_1 / 1000000.0 - 0.05;
+				double num2 = (double)p1 / 1000000.0 - 0.05;
 				return string.Format("{0:0.#}{1}", num2, "M");
 			}
-			double num3 = (double)(_1 / 1E+09f) - 0.05;
+			double num3 = (double)(p1 / 1E+09f) - 0.05;
 			return string.Format("{0:0.#}{1}", num3, "B");
 		}
 
-		public override string ExecuteDigitFormat(ref double _1)
+		public override string ExecuteDigitFormat(ref double p1)
 		{
-			if (_1 < 1000.0)
+			if (p1 < 1000.0)
 			{
-				return _1.ToString();
+				return p1.ToString();
 			}
-			if (_1 < 1000000.0)
+			if (p1 < 1000000.0)
 			{
-				double num = _1 / 1000.0 - 0.05;
+				double num = p1 / 1000.0 - 0.05;
 				return string.Format("{0:0.#}{1}", num, "K");
 			}
-			if (_1 < 1000000000.0)
+			if (p1 < 1000000000.0)
 			{
-				double num2 = _1 / 1000000.0 - 0.05;
+				double num2 = p1 / 1000000.0 - 0.05;
 				return string.Format("{0:0.#}{1}", num2, "M");
 			}
-			double num3 = _1 / 1000000000.0 - 0.05;
+			double num3 = p1 / 1000000000.0 - 0.05;
 			return string.Format("{0:0.#}{1}", num3, "B");
 		}
 
@@ -192,75 +192,75 @@ public class DigitFormatUtil
 		}
 	}
 
-	public static string GetDigitFormatResult(DigitFormatType _1, ref int _1)
+	public static string GetDigitFormatResult(DigitFormatType p1, ref int p2)
 	{
-		if (_1 == DigitFormatType.Abbreviation)
+		if (p1 == DigitFormatType.Abbreviation)
 		{
-			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref _1);
+			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref p2);
 		}
-		return _1.ToString();
+		return p2.ToString();
 	}
 
-	public static string GetDigitFormatResult(DigitFormatType _1, ref uint _1)
+	public static string GetDigitFormatResult(DigitFormatType p1, ref uint p2)
 	{
-		if (_1 == DigitFormatType.Abbreviation)
+		if (p1 == DigitFormatType.Abbreviation)
 		{
-			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref _1);
+			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref p2);
 		}
-		return _1.ToString();
+		return p2.ToString();
 	}
 
-	public static string GetDigitFormatResult(DigitFormatType _1, ref short _1)
+	public static string GetDigitFormatResult(DigitFormatType p1, ref short p2)
 	{
-		if (_1 == DigitFormatType.Abbreviation)
+		if (p1 == DigitFormatType.Abbreviation)
 		{
-			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref _1);
+			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref p2);
 		}
-		return _1.ToString();
+		return p2.ToString();
 	}
 
-	public static string GetDigitFormatResult(DigitFormatType _1, ref ushort _1)
+	public static string GetDigitFormatResult(DigitFormatType p1, ref ushort p2)
 	{
-		if (_1 == DigitFormatType.Abbreviation)
+		if (p1 == DigitFormatType.Abbreviation)
 		{
-			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref _1);
+			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref p2);
 		}
-		return _1.ToString();
+		return p2.ToString();
 	}
 
-	public static string GetDigitFormatResult(DigitFormatType _1, ref long _1)
+	public static string GetDigitFormatResult(DigitFormatType p1, ref long p2)
 	{
-		if (_1 == DigitFormatType.Abbreviation)
+		if (p1 == DigitFormatType.Abbreviation)
 		{
-			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref _1);
+			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref p2);
 		}
-		return _1.ToString();
+		return p2.ToString();
 	}
 
-	public static string GetDigitFormatResult(DigitFormatType _1, ref ulong _1)
+	public static string GetDigitFormatResult(DigitFormatType p1, ref ulong p2)
 	{
-		if (_1 == DigitFormatType.Abbreviation)
+		if (p1 == DigitFormatType.Abbreviation)
 		{
-			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref _1);
+			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref p2);
 		}
-		return _1.ToString();
+		return p2.ToString();
 	}
 
-	public static string GetDigitFormatResult(DigitFormatType _1, ref float _1)
+	public static string GetDigitFormatResult(DigitFormatType p1, ref float p2)
 	{
-		if (_1 == DigitFormatType.Abbreviation)
+		if (p1 == DigitFormatType.Abbreviation)
 		{
-			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref _1);
+			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref p2);
 		}
-		return _1.ToString("0.#");
+		return p2.ToString("0.#");
 	}
 
-	public static string GetDigitFormatResult(DigitFormatType _1, ref double _1)
+	public static string GetDigitFormatResult(DigitFormatType p1, ref double p2)
 	{
-		if (_1 == DigitFormatType.Abbreviation)
+		if (p1 == DigitFormatType.Abbreviation)
 		{
-			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref _1);
+			return AbbreviationExecutorInstance.ExecuteDigitFormat(ref p2);
 		}
-		return _1.ToString("0.#");
+		return p2.ToString("0.#");
 	}
 }

@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CharacterBreakUITask(string _1) : UITask(typeof(CharacterBreakUITask).Name)
+public sealed class CharacterBreakUITask(string p1) : UITask(typeof(CharacterBreakUITask).Name)
 {
 	private CharacterBreakUIController m_mainCtrl;
 
@@ -38,14 +38,14 @@ public sealed class CharacterBreakUITask(string _1) : UITask(typeof(CharacterBre
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CharacterBreakUITask StartTask(UIIntent _1, CharacterInfo _1, int _1, List<PropertyShow> _1, Rarity _1)
+	public static CharacterBreakUITask StartTask(UIIntent p1, CharacterInfo p2, int p3, List<PropertyShow> p4, Rarity p5)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CharacterBreakUITask).Name);
-		uIIntentReturnable.SetParam("CharacterInfo", _1);
-		uIIntentReturnable.SetParam("PreTalentSkillId", _1);
-		uIIntentReturnable.SetParam("PropertyShow", _1);
-		uIIntentReturnable.SetParam("Rarity", (int)_1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is CharacterBreakUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CharacterBreakUITask).Name);
+		uIIntentReturnable.SetParam("CharacterInfo", p2);
+		uIIntentReturnable.SetParam("PreTalentSkillId", p3);
+		uIIntentReturnable.SetParam("PropertyShow", p4);
+		uIIntentReturnable.SetParam("Rarity", (int)p5);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is CharacterBreakUITask result))
 		{
 			Debug.LogError("start CharacterBreakUITask error! ");
 			return null;
@@ -53,9 +53,9 @@ public sealed class CharacterBreakUITask(string _1) : UITask(typeof(CharacterBre
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -68,9 +68,9 @@ public sealed class CharacterBreakUITask(string _1) : UITask(typeof(CharacterBre
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -139,21 +139,21 @@ public sealed class CharacterBreakUITask(string _1) : UITask(typeof(CharacterBre
 			Debug.LogError("in CharacterBreakUITask, Character is null ");
 			return;
 		}
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(classParam.CharId);
-		Rarity rarity = staticActor._0024EFC();
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024snD(classParam.CharId);
+		Rarity rarity = staticActor._0024aGC();
 		List<PropertyShow> classParam2 = uIIntentCustom.GetClassParam<List<PropertyShow>>("PropertyShow");
 		int structParam = uIIntentCustom.GetStructParam<int>("Rarity");
 		int structParam2 = uIIntentCustom.GetStructParam<int>("PreTalentSkillId");
-		int num = ((staticActor._0024BFC() > 1) ? staticActor._0024BFC() : 2);
+		int p = ((staticActor._0024xgC() > 1) ? staticActor._0024xgC() : 2);
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
 			UIUtility.SetGameObjectChildrenActive(m_mainCtrl.m_qualityGroup, 0);
-			UIProcess uIProcess = m_mainCtrl.CreateShowPanelState(num, rarity, (int)rarity > structParam);
-			PlayUIProcess(uIProcess, _1: true, delegate
+			UIProcess p2 = m_mainCtrl.CreateShowPanelState(p, rarity, (int)rarity > structParam);
+			PlayUIProcess(p2, p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				m_mainCtrl.UpdateDialog();
 			});
-			PlayUIProcess(m_mainCtrl.CreateStarUIProcess(num), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateStarUIProcess(p), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 			});
 			PlayUIProcess(m_mainCtrl.CreateRaraProcess(rarity, (int)rarity > structParam));

@@ -31,7 +31,7 @@ public class SceneObj
 		Init(view.transform.position, view.transform.eulerAngles, view.transform.localScale, view.gameObject.activeSelf);
 	}
 
-	public void Init(Vector3 _1, Vector3 _1, Vector3 _1, bool _1)
+	public void Init(Vector3 p1, Vector3 p2, Vector3 p3, bool p4)
 	{
 		if (!m_isInitialized)
 		{
@@ -40,11 +40,11 @@ public class SceneObj
 			{
 				view.Init();
 			}
-			isActive = _1;
-			m_initActive = _1;
-			initPos = _1;
-			initRot = _1;
-			initScale = _1;
+			isActive = p4;
+			m_initActive = p4;
+			initPos = p1;
+			initRot = p2;
+			initScale = p3;
 		}
 	}
 
@@ -52,7 +52,7 @@ public class SceneObj
 	{
 		if (view != null)
 		{
-			view.SetActive(_1: false);
+			view.SetActive(p1: false);
 			view.transform.position = initPos;
 			view.transform.eulerAngles = initRot;
 			view.transform.localScale = initScale;
@@ -62,13 +62,13 @@ public class SceneObj
 		}
 	}
 
-	public void UpdateState(Vector3 _1, Vector3 _1, Vector3 _1)
+	public void UpdateState(Vector3 p1, Vector3 p2, Vector3 p3)
 	{
 		if (view != null)
 		{
-			view.transform.position = _1;
-			view.transform.eulerAngles = _1;
-			view.transform.localScale = _1;
+			view.transform.position = p1;
+			view.transform.eulerAngles = p2;
+			view.transform.localScale = p3;
 		}
 	}
 }

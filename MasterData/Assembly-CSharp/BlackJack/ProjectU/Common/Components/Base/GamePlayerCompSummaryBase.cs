@@ -5,11 +5,11 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common.Components.Base;
 
-public abstract class GamePlayerCompSummaryBase(IGamePlayerCompOwner _1) : GamePlayerCompBase(_1), IGamePlayerCompSummaryBase, IGamePlayerComp, IGamePlayerSummaryBase, IGameEventPipeListener
+public abstract class GamePlayerCompSummaryBase(IGamePlayerCompOwner p1) : GamePlayerCompBase(p1), IGamePlayerCompSummaryBase, IGamePlayerComp, IGamePlayerSummaryBase, IGameEventPipeListener
 {
-	private BusinessCard _0024Upb = new BusinessCard();
+	private BusinessCard _0024sPb = new BusinessCard();
 
-	private IGamePlayerCompEventPipeBase _0024vpb;
+	private IGamePlayerCompEventPipeBase _0024SPb;
 
 	protected IGamePlayerCompBasicCtxBase m_compBasicCtxBase;
 
@@ -33,7 +33,7 @@ public abstract class GamePlayerCompSummaryBase(IGamePlayerCompOwner _1) : GameP
 
 	protected IGamePlayerContextEnv m_env;
 
-	private static readonly HashSet<GameEventIdDefine> _0024Vpb = new HashSet<GameEventIdDefine>
+	private static readonly HashSet<GameEventIdDefine> _0024tPb = new HashSet<GameEventIdDefine>
 	{
 		GameEventIdDefine.PlayerLevelUp,
 		GameEventIdDefine.HeadIconUpdate,
@@ -74,152 +74,152 @@ public abstract class GamePlayerCompSummaryBase(IGamePlayerCompOwner _1) : GameP
 		{
 			return false;
 		}
-		m_env = _0024fQB()._0024zpD();
-		m_summaryDCBase = _0024fQB()._0024fqd();
-		m_businessCardDCBase = _0024fQB()._0024Fqd();
-		m_userSimpleInfoDCBase = _0024fQB()._0024gqd();
-		_0024vpb = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compFriendBase = _0024fQB()._0024ypD<IGamePlayerCompFriendBase>("Friend");
-		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		m_compRiftBase = _0024fQB()._0024ypD<IGamePlayerCompRiftBase>("Rift");
-		m_compMissionBase = _0024fQB()._0024ypD<IGamePlayerCompMissionBase>("Mission");
-		m_compPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		m_compSelfBuildSectBase = _0024fQB()._0024ypD<IGamePlayerCompSelfBuildSectBase>("SelfBuildSect");
+		m_env = _0024NrB()._0024bQD();
+		m_summaryDCBase = _0024NrB()._0024hrd();
+		m_businessCardDCBase = _0024NrB()._0024Hrd();
+		m_userSimpleInfoDCBase = _0024NrB()._0024ird();
+		_0024SPb = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compFriendBase = _0024NrB()._0024aQD<IGamePlayerCompFriendBase>("Friend");
+		m_compCharacterBase = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		m_compRiftBase = _0024NrB()._0024aQD<IGamePlayerCompRiftBase>("Rift");
+		m_compMissionBase = _0024NrB()._0024aQD<IGamePlayerCompMissionBase>("Mission");
+		m_compPeakArenaBase = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		m_compSelfBuildSectBase = _0024NrB()._0024aQD<IGamePlayerCompSelfBuildSectBase>("SelfBuildSect");
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		_0024Pjc();
-		_0024nNe();
-		_0024NNe();
-		_0024vpb._0024PsD(this);
+		_0024Dkc();
+		_0024cpe();
+		_0024Cpe();
+		_0024SPb._0024RtD(this);
 		return true;
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
 	{
-		return _0024Vpb.ToList();
+		return _0024tPb.ToList();
 	}
 
-	public void OnEvent(GameEvent _1)
+	public void OnEvent(GameEvent p1)
 	{
-		if (!_0024qjc(_1.m_eventId))
+		if (!_0024ekc(p1.m_eventId))
 		{
 			return;
 		}
 		bool flag = false;
 		bool arg = false;
-		switch (_1.m_eventId)
+		switch (p1.m_eventId)
 		{
 		case GameEventIdDefine.PlayerLevelUp:
-			if (!(_1 is GameEventDefault { m_p1: var p4 }))
+			if (!(p1 is GameEventDefault { m_p1: var p7 }))
 			{
 				return;
 			}
-			m_summaryDCBase._0024vZe(p4);
-			m_userSimpleInfoDCBase._0024FaE(p4);
+			m_summaryDCBase._0024kbE(p7);
+			m_userSimpleInfoDCBase._0024UbE(p7);
 			flag = true;
 			break;
 		case GameEventIdDefine.HeadIconUpdate:
 		{
-			if (!(_1 is ObjectGameEvent objectGameEvent2))
+			if (!(p1 is ObjectGameEvent objectGameEvent))
 			{
 				return;
 			}
-			long num = objectGameEvent2._0024Bhb<long>(0);
-			long num2 = objectGameEvent2._0024Bhb<long>(1);
-			m_summaryDCBase._0024VZe(num);
-			m_summaryDCBase._0024wZe(num2);
+			long p10 = objectGameEvent._0024HHb<long>(0);
+			long p11 = objectGameEvent._0024HHb<long>(1);
+			m_summaryDCBase._0024KbE(p10);
+			m_summaryDCBase._0024lbE(p11);
 			flag = true;
 			break;
 		}
 		case GameEventIdDefine.ChangeName:
-			if (!(_1 is ObjectGameEvent objectGameEvent))
+			if (!(p1 is ObjectGameEvent p2))
 			{
 				return;
 			}
-			_0024LNe(objectGameEvent);
+			_0024Ape(p2);
 			flag = true;
 			break;
 		case GameEventIdDefine.PlayerLogout:
-			m_summaryDCBase._0024WZe(m_compBasicCtxBase._0024TID());
+			m_summaryDCBase._0024LbE(m_compBasicCtxBase._0024VJD());
 			flag = true;
 			break;
 		case GameEventIdDefine.CharacterBattlePowerUp:
-			_0024Mjc(_1 as GameEventDefault);
+			_0024Akc(p1 as GameEventDefault);
 			flag = true;
 			break;
 		case GameEventIdDefine.CompleteMission:
-			_0024njc(_1 as GameEventDefault);
+			_0024bkc(p1 as GameEventDefault);
 			break;
 		case GameEventIdDefine.RiftSectionPass:
-			_0024Njc(_1 as EnumableGameEvent);
+			_0024Bkc(p1 as EnumableGameEvent);
 			break;
 		case GameEventIdDefine.BusinessCardSet:
-			_0024Ojc();
+			_0024Ckc();
 			break;
 		case GameEventIdDefine.CharSkinChange:
-			if (_1 is GameEventDefault { m_p1: var p5, m_p2: var p6 })
+			if (p1 is GameEventDefault { m_p1: var p8, m_p2: var p9 })
 			{
-				_0024ojc(p5, p6);
+				_0024ckc(p8, p9);
 			}
 			break;
 		case GameEventIdDefine.PlayerRecharge:
-			if (_1 is GameEventDefault gameEventDefault2)
+			if (p1 is GameEventDefault gameEventDefault2)
 			{
-				_0024mNe(gameEventDefault2.m_p2);
+				_0024bpe(gameEventDefault2.m_p2);
 			}
 			break;
 		case GameEventIdDefine.QuitGuild:
 		case GameEventIdDefine.GuildDisband:
 		case GameEventIdDefine.KickOutGuild:
-			m_summaryDCBase._0024XZe(null);
+			m_summaryDCBase._0024MbE(null);
 			flag = true;
 			break;
 		case GameEventIdDefine.PeakArenaFlagSet:
 		{
-			PeakArenaFlag p3 = (PeakArenaFlag)(_1 as GameEventDefault).m_p1;
-			m_summaryDCBase._0024aaE(p3);
+			PeakArenaFlag p6 = (PeakArenaFlag)(p1 as GameEventDefault).m_p1;
+			m_summaryDCBase._0024pbE(p6);
 			break;
 		}
 		case GameEventIdDefine.PeakArenaFlagClear:
 		{
-			PeakArenaFlag p2 = (PeakArenaFlag)(_1 as GameEventDefault).m_p1;
-			m_summaryDCBase._0024AaE(p2);
+			PeakArenaFlag p5 = (PeakArenaFlag)(p1 as GameEventDefault).m_p1;
+			m_summaryDCBase._0024PbE(p5);
 			break;
 		}
 		case GameEventIdDefine.PeakArenaInfoUpdate:
 		{
-			PeakArenaInfo peakArenaInfo = (_1 as ObjectGameEvent)._0024Bhb<PeakArenaInfo>(0);
-			_0024mjc(peakArenaInfo);
+			PeakArenaInfo p4 = (p1 as ObjectGameEvent)._0024HHb<PeakArenaInfo>(0);
+			_0024akc(p4);
 			break;
 		}
 		case GameEventIdDefine.PeakArenaIndexUpdate:
 		{
-			int p = (_1 as GameEventDefault).m_p1;
-			_0024pjc(p);
+			int p3 = (p1 as GameEventDefault).m_p1;
+			_0024dkc(p3);
 			break;
 		}
 		case GameEventIdDefine.EquipBadge:
-			_0024Qjc();
+			_0024Ekc();
 			break;
 		case GameEventIdDefine.TrophyAdd:
-			_0024Rjc();
+			_0024Fkc();
 			break;
 		case GameEventIdDefine.AddBadge:
 		{
-			if (!(_1 is GameEventDefault gameEventDefault))
+			if (!(p1 is GameEventDefault gameEventDefault))
 			{
 				return;
 			}
@@ -228,16 +228,16 @@ public abstract class GamePlayerCompSummaryBase(IGamePlayerCompOwner _1) : GameP
 			{
 				return;
 			}
-			_0024rjc();
+			_0024fkc();
 			break;
 		}
 		case GameEventIdDefine.SetCharacterShowSwitch:
-			_0024sjc();
+			_0024gkc();
 			flag = true;
 			arg = true;
 			break;
 		case GameEventIdDefine.SBSectPlaqueStyleChange:
-			_0024Sjc();
+			_0024Gkc();
 			flag = true;
 			arg = true;
 			break;
@@ -249,17 +249,17 @@ public abstract class GamePlayerCompSummaryBase(IGamePlayerCompOwner _1) : GameP
 		}
 		if (flag && EventOnUserSummaryUpdate != null)
 		{
-			EventOnUserSummaryUpdate(_0024gyD(), arg);
+			EventOnUserSummaryUpdate(_0024izD(), arg);
 		}
 	}
 
-	private void _0024mjc(PeakArenaInfo _1)
+	private void _0024akc(PeakArenaInfo p1)
 	{
-		PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024pZe();
+		PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024ebE();
 		PeakArenaInfo peakArenaInfo = null;
 		foreach (PeakArenaInfo peakArenaInfo2 in playerBusinessCardInfo.PeakArenaInfos)
 		{
-			if (_1.SeasonId == peakArenaInfo2.SeasonId)
+			if (p1.SeasonId == peakArenaInfo2.SeasonId)
 			{
 				peakArenaInfo = peakArenaInfo2;
 			}
@@ -268,71 +268,71 @@ public abstract class GamePlayerCompSummaryBase(IGamePlayerCompOwner _1) : GameP
 		{
 			playerBusinessCardInfo.PeakArenaInfos.Remove(peakArenaInfo);
 		}
-		playerBusinessCardInfo.PeakArenaInfos.Add(_1);
-		m_businessCardDCBase._0024PZe(playerBusinessCardInfo);
+		playerBusinessCardInfo.PeakArenaInfos.Add(p1);
+		m_businessCardDCBase._0024EbE(playerBusinessCardInfo);
 	}
 
-	protected virtual void _0024LNe(ObjectGameEvent _1)
+	protected virtual void _0024Ape(ObjectGameEvent p1)
 	{
-		string text = _1._0024Bhb<string>(0);
-		m_summaryDCBase._0024UZe(text);
-		m_userSimpleInfoDCBase._0024gaE(text);
+		string p2 = p1._0024HHb<string>(0);
+		m_summaryDCBase._0024JbE(p2);
+		m_userSimpleInfoDCBase._0024vbE(p2);
 	}
 
-	protected void _0024Mjc(GameEventDefault _1)
+	protected void _0024Akc(GameEventDefault p1)
 	{
-		int p = _1.m_p1;
-		int battlePower = m_compCharacterBase._0024gMD();
-		PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024pZe();
+		int p2 = p1.m_p1;
+		int battlePower = m_compCharacterBase._0024iND();
+		PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024ebE();
 		playerBusinessCardInfo.BattlePower = battlePower;
-		List<IStaticActor> list = m_compCharacterBase._0024IMD(5);
+		List<IStaticActor> list = m_compCharacterBase._0024KND(5);
 		playerBusinessCardInfo.Characters.Clear();
 		foreach (IStaticActor item2 in list)
 		{
-			CharSimplestInfo item = item2._0024NLD();
+			CharSimplestInfo item = item2._0024PMD();
 			playerBusinessCardInfo.Characters.Add(item);
 		}
 		foreach (KeyValuePair<BusinessCardDisPlayCharacterSite, CharSimplestInfo> item3 in new Dictionary<BusinessCardDisPlayCharacterSite, CharSimplestInfo>(playerBusinessCardInfo.DisplayCharacterDic))
 		{
-			if (item3.Value.CharId == p)
+			if (item3.Value.CharId == p2)
 			{
-				IStaticActor staticActor = m_compCharacterBase._0024qmD(p);
-				playerBusinessCardInfo.DisplayCharacterDic.set_Item(item3.Key, staticActor._0024NLD());
+				IStaticActor staticActor = m_compCharacterBase._0024snD(p2);
+				playerBusinessCardInfo.DisplayCharacterDic.set_Item(item3.Key, staticActor._0024PMD());
 			}
 		}
-		m_businessCardDCBase._0024PZe(playerBusinessCardInfo);
-		int num = m_compCharacterBase._0024HMD();
-		if (num != m_summaryDCBase._0024baE().ChampionCharId)
+		m_businessCardDCBase._0024EbE(playerBusinessCardInfo);
+		int num = m_compCharacterBase._0024JND();
+		if (num != m_summaryDCBase._0024qbE().ChampionCharId)
 		{
-			m_summaryDCBase._0024YZe(num);
+			m_summaryDCBase._0024NbE(num);
 		}
-		int num2 = m_compCharacterBase._0024gMD();
-		m_summaryDCBase._0024zZe(num2);
-		int num3 = m_compCharacterBase._0024FMD(p);
-		m_summaryDCBase._0024CaE(p, num3);
+		int p3 = m_compCharacterBase._0024iND();
+		m_summaryDCBase._0024obE(p3);
+		int p4 = m_compCharacterBase._0024HND(p2);
+		m_summaryDCBase._0024RbE(p2, p4);
 	}
 
-	protected void _0024njc(GameEventDefault _1)
+	protected void _0024bkc(GameEventDefault p1)
 	{
-		int p = _1.m_p1;
-		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p);
+		int p2 = p1.m_p1;
+		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p2);
 		if (configDataMissionInfo == null)
 		{
-			_0024HQB("Invalid MissionId={0}", p);
+			_0024qrB("Invalid MissionId={0}", p2);
 		}
-		else if (MissionHelper._0024Rjb(configDataMissionInfo.MissionType))
+		else if (MissionHelper._0024XJb(configDataMissionInfo.MissionType))
 		{
-			PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024pZe();
-			playerBusinessCardInfo.MissionAchievementCount = m_compMissionBase._0024RXD();
-			m_businessCardDCBase._0024PZe(playerBusinessCardInfo);
+			PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024ebE();
+			playerBusinessCardInfo.MissionAchievementCount = m_compMissionBase._0024TYD();
+			m_businessCardDCBase._0024EbE(playerBusinessCardInfo);
 		}
 	}
 
-	protected void _0024Njc(EnumableGameEvent _1)
+	protected void _0024Bkc(EnumableGameEvent p1)
 	{
-		PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024pZe();
-		int num = m_compRiftBase._0024tWD();
-		int num2 = m_compRiftBase._0024sWD();
+		PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024ebE();
+		int num = m_compRiftBase._0024vXD();
+		int num2 = m_compRiftBase._0024uXD();
 		bool flag = false;
 		if (playerBusinessCardInfo.RiftAchievementCount != num)
 		{
@@ -346,148 +346,148 @@ public abstract class GamePlayerCompSummaryBase(IGamePlayerCompOwner _1) : GameP
 		}
 		if (flag)
 		{
-			m_businessCardDCBase._0024PZe(playerBusinessCardInfo);
+			m_businessCardDCBase._0024EbE(playerBusinessCardInfo);
 		}
 	}
 
-	private void _0024ojc(int _1, int _1)
+	private void _0024ckc(int p1, int p2)
 	{
-		PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024pZe();
+		PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024ebE();
 		foreach (CharSimplestInfo character in playerBusinessCardInfo.Characters)
 		{
-			if (character.CharId == _1)
+			if (character.CharId == p1)
 			{
-				character.SkinId = _1;
-				m_businessCardDCBase._0024PZe(playerBusinessCardInfo);
+				character.SkinId = p2;
+				m_businessCardDCBase._0024EbE(playerBusinessCardInfo);
 			}
 		}
 		foreach (KeyValuePair<BusinessCardDisPlayCharacterSite, CharSimplestInfo> item in new Dictionary<BusinessCardDisPlayCharacterSite, CharSimplestInfo>(playerBusinessCardInfo.DisplayCharacterDic))
 		{
-			if (item.Value.CharId == _1)
+			if (item.Value.CharId == p1)
 			{
-				playerBusinessCardInfo.DisplayCharacterDic.get_Item(item.Key).SkinId = _1;
-				m_businessCardDCBase._0024PZe(playerBusinessCardInfo);
+				playerBusinessCardInfo.DisplayCharacterDic.get_Item(item.Key).SkinId = p2;
+				m_businessCardDCBase._0024EbE(playerBusinessCardInfo);
 			}
 		}
 	}
 
-	private void _0024Ojc()
+	private void _0024Ckc()
 	{
-		PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024pZe();
-		playerBusinessCardInfo.CardInfoSet = m_compFriendBase._0024IuD();
+		PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024ebE();
+		playerBusinessCardInfo.CardInfoSet = m_compFriendBase._0024KvD();
 		playerBusinessCardInfo.DisplayCharacterDic.Clear();
 		foreach (KeyValuePair<BusinessCardDisPlayCharacterSite, int> item in playerBusinessCardInfo.CardInfoSet.DisplayCharacterIdDic)
 		{
 			playerBusinessCardInfo.DisplayCharacterDic.set_Item(item.Key, new CharSimplestInfo());
-			IStaticActor staticActor = m_compCharacterBase._0024qmD(item.Value);
+			IStaticActor staticActor = m_compCharacterBase._0024snD(item.Value);
 			if (staticActor != null)
 			{
-				playerBusinessCardInfo.DisplayCharacterDic.set_Item(item.Key, staticActor._0024NLD());
+				playerBusinessCardInfo.DisplayCharacterDic.set_Item(item.Key, staticActor._0024PMD());
 			}
 		}
-		m_businessCardDCBase._0024PZe(playerBusinessCardInfo);
+		m_businessCardDCBase._0024EbE(playerBusinessCardInfo);
 	}
 
-	protected virtual void _0024mNe(int _1)
+	protected virtual void _0024bpe(int p1)
 	{
 	}
 
-	public BusinessCard _0024FyD()
+	public BusinessCard _0024HzD()
 	{
-		_0024Upb.Summary = _0024gyD();
-		_0024Upb.CardInfo = _0024GyD();
-		return _0024Upb;
+		_0024sPb.Summary = _0024izD();
+		_0024sPb.CardInfo = _0024IzD();
+		return _0024sPb;
 	}
 
-	public UserSummary _0024gyD()
+	public UserSummary _0024izD()
 	{
-		return m_summaryDCBase._0024baE();
+		return m_summaryDCBase._0024qbE();
 	}
 
-	public PlayerBusinessCardInfo _0024GyD()
+	public PlayerBusinessCardInfo _0024IzD()
 	{
-		return m_businessCardDCBase._0024pZe();
+		return m_businessCardDCBase._0024ebE();
 	}
 
-	public void _0024hyD(string _1)
+	public void _0024jzD(string p1)
 	{
-		m_summaryDCBase._0024XZe(_1);
+		m_summaryDCBase._0024MbE(p1);
 		if (EventOnUserSummaryUpdate != null)
 		{
-			EventOnUserSummaryUpdate(_0024gyD(), arg2: false);
+			EventOnUserSummaryUpdate(_0024izD(), arg2: false);
 		}
 	}
 
-	public void _0024HyD(List<int> _1)
+	public void _0024JzD(List<int> p1)
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			CharacterInfo characterInfo = m_compCharacterBase._0024omD(item);
+			CharacterInfo characterInfo = m_compCharacterBase._0024qnD(item);
 			if (characterInfo != null)
 			{
 				dictionary.Add(item, characterInfo.BattlePower);
 			}
 		}
-		m_summaryDCBase._0024caE(dictionary);
+		m_summaryDCBase._0024rbE(dictionary);
 	}
 
-	public void _0024MNe(int _1)
+	public void _0024Bpe(int p1)
 	{
-		m_summaryDCBase._0024daE(_1);
+		m_summaryDCBase._0024sbE(p1);
 	}
 
-	public int _0024iyD()
+	public int _0024kzD()
 	{
-		return m_summaryDCBase._0024DaE();
+		return m_summaryDCBase._0024SbE();
 	}
 
-	public void _0024IyD(IList<KeyValuePair<int, DateTime>> _1)
+	public void _0024KzD(IList<KeyValuePair<int, DateTime>> p1)
 	{
-		m_businessCardDCBase._0024qZe(_1);
+		m_businessCardDCBase._0024fbE(p1);
 	}
 
-	public void _0024jyD(IDictionary<Rarity, int> _1)
+	public void _0024lzD(IDictionary<Rarity, int> p1)
 	{
-		m_businessCardDCBase._0024sZe(_1);
+		m_businessCardDCBase._0024hbE(p1);
 	}
 
-	public void _0024JyD(BusinessCard _1)
+	public void _0024LzD(BusinessCard p1)
 	{
-		m_businessCardDCBase._0024PZe(_1.CardInfo);
-		m_summaryDCBase._0024jfD(_1.Summary);
+		m_businessCardDCBase._0024EbE(p1.CardInfo);
+		m_summaryDCBase._0024lgD(p1.Summary);
 		if (EventOnUserSummaryUpdate != null)
 		{
-			EventOnUserSummaryUpdate(_1.Summary, arg2: false);
+			EventOnUserSummaryUpdate(p1.Summary, arg2: false);
 		}
 	}
 
-	public void _0024pjc(int _1)
+	public void _0024dkc(int p1)
 	{
-		PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024pZe();
-		playerBusinessCardInfo.SelectedPeakArenaIndex = _1;
-		m_businessCardDCBase._0024PZe(playerBusinessCardInfo);
+		PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024ebE();
+		playerBusinessCardInfo.SelectedPeakArenaIndex = p1;
+		m_businessCardDCBase._0024EbE(playerBusinessCardInfo);
 	}
 
-	protected void _0024Pjc()
+	protected void _0024Dkc()
 	{
-		PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024pZe();
-		playerBusinessCardInfo.RiftStars = m_compRiftBase._0024sWD();
-		playerBusinessCardInfo.RiftAchievementCount = m_compRiftBase._0024tWD();
-		playerBusinessCardInfo.BattlePower = m_compCharacterBase._0024gMD();
-		playerBusinessCardInfo.CardInfoSet = m_compFriendBase._0024IuD();
-		playerBusinessCardInfo.MissionAchievementCount = m_compMissionBase._0024RXD();
+		PlayerBusinessCardInfo playerBusinessCardInfo = m_businessCardDCBase._0024ebE();
+		playerBusinessCardInfo.RiftStars = m_compRiftBase._0024uXD();
+		playerBusinessCardInfo.RiftAchievementCount = m_compRiftBase._0024vXD();
+		playerBusinessCardInfo.BattlePower = m_compCharacterBase._0024iND();
+		playerBusinessCardInfo.CardInfoSet = m_compFriendBase._0024KvD();
+		playerBusinessCardInfo.MissionAchievementCount = m_compMissionBase._0024TYD();
 		playerBusinessCardInfo.PeakArenaInfos.Clear();
-		foreach (PeakArenaInfo item2 in m_compPeakArenaBase._0024fae())
+		foreach (PeakArenaInfo item2 in m_compPeakArenaBase._0024hbe())
 		{
 			playerBusinessCardInfo.PeakArenaInfos.Add(item2);
 		}
-		playerBusinessCardInfo.SelectedPeakArenaIndex = m_compPeakArenaBase._0024gae();
-		List<IStaticActor> list = m_compCharacterBase._0024IMD(5);
+		playerBusinessCardInfo.SelectedPeakArenaIndex = m_compPeakArenaBase._0024ibe();
+		List<IStaticActor> list = m_compCharacterBase._0024KND(5);
 		playerBusinessCardInfo.Characters.Clear();
 		foreach (IStaticActor item3 in list)
 		{
-			CharSimplestInfo item = item3._0024NLD();
+			CharSimplestInfo item = item3._0024PMD();
 			playerBusinessCardInfo.Characters.Add(item);
 		}
 		playerBusinessCardInfo.DisplayCharacterDic.Clear();
@@ -498,7 +498,7 @@ public abstract class GamePlayerCompSummaryBase(IGamePlayerCompOwner _1) : GameP
 			{
 				if (num < list.Count)
 				{
-					playerBusinessCardInfo.DisplayCharacterDic.set_Item(value, list.get_Item(num)._0024NLD());
+					playerBusinessCardInfo.DisplayCharacterDic.set_Item(value, list.get_Item(num)._0024PMD());
 				}
 				else
 				{
@@ -511,10 +511,10 @@ public abstract class GamePlayerCompSummaryBase(IGamePlayerCompOwner _1) : GameP
 		{
 			foreach (KeyValuePair<BusinessCardDisPlayCharacterSite, int> item4 in playerBusinessCardInfo.CardInfoSet.DisplayCharacterIdDic)
 			{
-				IStaticActor staticActor = m_compCharacterBase._0024qmD(item4.Value);
+				IStaticActor staticActor = m_compCharacterBase._0024snD(item4.Value);
 				if (staticActor != null)
 				{
-					playerBusinessCardInfo.DisplayCharacterDic.set_Item(item4.Key, staticActor._0024NLD());
+					playerBusinessCardInfo.DisplayCharacterDic.set_Item(item4.Key, staticActor._0024PMD());
 				}
 				else
 				{
@@ -523,29 +523,29 @@ public abstract class GamePlayerCompSummaryBase(IGamePlayerCompOwner _1) : GameP
 			}
 		}
 		playerBusinessCardInfo.UnlockTrophiesRarityAndCount.Clear();
-		playerBusinessCardInfo.UnlockTrophiesRarityAndCount = m_compBasicCtxBase._0024YjD().ToDictionary((KeyValuePair<Rarity, int> keyValuePair) => keyValuePair.Key, (KeyValuePair<Rarity, int> keyValuePair) => keyValuePair.Value);
+		playerBusinessCardInfo.UnlockTrophiesRarityAndCount = m_compBasicCtxBase._0024AKD().ToDictionary((KeyValuePair<Rarity, int> p1) => p1.Key, (KeyValuePair<Rarity, int> p1) => p1.Value);
 		playerBusinessCardInfo.EquipBadges.Clear();
-		playerBusinessCardInfo.EquipBadges.AddRange(m_compBasicCtxBase._0024zjD());
-		playerBusinessCardInfo.UnlockBadgeCount = m_compBasicCtxBase._0024QjD().Count;
+		playerBusinessCardInfo.EquipBadges.AddRange(m_compBasicCtxBase._0024bKD());
+		playerBusinessCardInfo.UnlockBadgeCount = m_compBasicCtxBase._0024SkD().Count;
 	}
 
-	protected virtual void _0024nNe()
+	protected virtual void _0024cpe()
 	{
-		UserSummary userSummary = m_summaryDCBase._0024baE();
+		UserSummary userSummary = m_summaryDCBase._0024qbE();
 		if (userSummary == null)
 		{
 			userSummary = new UserSummary();
 		}
-		m_compBasicCtxBase._0024pjD();
-		DateTime logoutTime = m_compBasicCtxBase._0024TID();
-		string text = m_compBasicCtxBase._0024ojD();
-		int level = m_compBasicCtxBase._0024uiD();
-		string name = m_compBasicCtxBase._0024tiD();
-		long headIcon = m_compBasicCtxBase._0024wiD();
-		int championCharId = m_compCharacterBase._0024HMD();
-		int allCharBattlePower = m_compCharacterBase._0024gMD();
-		int sBSectPlaqueStyleId = m_compSelfBuildSectBase._0024iDe();
-		long battleShowIcon = m_compBasicCtxBase._0024XiD();
+		m_compBasicCtxBase._0024rkD();
+		DateTime logoutTime = m_compBasicCtxBase._0024VJD();
+		string text = m_compBasicCtxBase._0024qkD();
+		int level = m_compBasicCtxBase._0024wjD();
+		string name = m_compBasicCtxBase._0024vjD();
+		long headIcon = m_compBasicCtxBase._0024yjD();
+		int championCharId = m_compCharacterBase._0024JND();
+		int allCharBattlePower = m_compCharacterBase._0024iND();
+		int sBSectPlaqueStyleId = m_compSelfBuildSectBase._0024QEe();
+		long battleShowIcon = m_compBasicCtxBase._0024ZjD();
 		userSummary.UserId = text;
 		userSummary.Name = name;
 		userSummary.AllCharBattlePower = allCharBattlePower;
@@ -558,76 +558,76 @@ public abstract class GamePlayerCompSummaryBase(IGamePlayerCompOwner _1) : GameP
 		userSummary.CurrChannelId = m_env.GetCurrChannelIdFromUserId(text);
 		userSummary.GuildName = m_env.GetGuildName();
 		userSummary.PeakArenaFlag.Clear();
-		userSummary.PeakArenaFlag.SetBits(m_compBasicCtxBase._0024ljD().ToList());
+		userSummary.PeakArenaFlag.SetBits(m_compBasicCtxBase._0024nkD().ToList());
 		userSummary.SBSectPlaqueStyleId = sBSectPlaqueStyleId;
 		userSummary.FriendAidCharInfos.Clear();
-		foreach (int item in m_compFriendBase._0024wuD())
+		foreach (int item in m_compFriendBase._0024yvD())
 		{
-			CharacterInfo characterInfo = m_compCharacterBase._0024omD(item);
+			CharacterInfo characterInfo = m_compCharacterBase._0024qnD(item);
 			if (characterInfo != null)
 			{
 				userSummary.FriendAidCharInfos.Add(item, characterInfo.BattlePower);
 			}
 		}
-		if (userSummary._0024Sib())
+		if (userSummary._0024YIb())
 		{
-			int num = userSummary._0024tib();
-			userSummary.PeakArenaPlayOffRank = m_compPeakArenaBase._0024Eae(num)?.PlayOffRank ?? 0;
+			int p = userSummary._0024zIb();
+			userSummary.PeakArenaPlayOffRank = m_compPeakArenaBase._0024Gbe(p)?.PlayOffRank ?? 0;
 		}
-		if (m_compBasicCtxBase._0024SjD() == 0)
+		if (m_compBasicCtxBase._0024UkD() == 0)
 		{
 			userSummary.EquipTitleId = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DefaultNameplate);
 		}
 		else
 		{
-			userSummary.EquipTitleId = m_compBasicCtxBase._0024SjD();
+			userSummary.EquipTitleId = m_compBasicCtxBase._0024UkD();
 		}
 		foreach (CharacterShowSwitchType value in Enum.GetValues(typeof(CharacterShowSwitchType)))
 		{
-			userSummary.CharacterShowSwitchState.set_Item(value, m_compBasicCtxBase._0024yjD(value));
+			userSummary.CharacterShowSwitchState.set_Item(value, m_compBasicCtxBase._0024aKD(value));
 		}
-		m_summaryDCBase._0024BaE(userSummary);
+		m_summaryDCBase._0024QbE(userSummary);
 	}
 
-	protected virtual void _0024NNe()
+	protected virtual void _0024Cpe()
 	{
 	}
 
-	private bool _0024qjc(GameEventIdDefine _1)
+	private bool _0024ekc(GameEventIdDefine p1)
 	{
-		return _0024Vpb.Contains(_1);
+		return _0024tPb.Contains(p1);
 	}
 
-	private void _0024Qjc()
+	private void _0024Ekc()
 	{
-		IList<KeyValuePair<int, DateTime>> list = m_compBasicCtxBase._0024zjD();
-		m_businessCardDCBase._0024qZe(list);
+		IList<KeyValuePair<int, DateTime>> p = m_compBasicCtxBase._0024bKD();
+		m_businessCardDCBase._0024fbE(p);
 	}
 
-	private void _0024rjc()
+	private void _0024fkc()
 	{
-		int count = m_compBasicCtxBase._0024QjD().Count;
-		m_businessCardDCBase._0024QZe(count);
+		int count = m_compBasicCtxBase._0024SkD().Count;
+		m_businessCardDCBase._0024FbE(count);
 	}
 
-	private void _0024Rjc()
+	private void _0024Fkc()
 	{
-		IDictionary<Rarity, int> dictionary = m_compBasicCtxBase._0024YjD();
-		m_businessCardDCBase._0024sZe(dictionary);
+		IDictionary<Rarity, int> p = m_compBasicCtxBase._0024AKD();
+		m_businessCardDCBase._0024hbE(p);
 	}
 
-	private void _0024sjc()
+	private void _0024gkc()
 	{
 		foreach (CharacterShowSwitchType value in Enum.GetValues(typeof(CharacterShowSwitchType)))
 		{
-			bool flag = m_compBasicCtxBase._0024yjD(value);
-			m_summaryDCBase._0024eaE(value, flag);
+			bool p2 = m_compBasicCtxBase._0024aKD(value);
+			m_summaryDCBase._0024tbE(value, p2);
 		}
 	}
 
-	private void _0024Sjc()
+	private void _0024Gkc()
 	{
-		int num = m_compSelfBuildSectBase._0024iDe();
-		m_summaryDCBase._0024ZZe(num);
+		int p = m_compSelfBuildSectBase._0024QEe();
+		m_summaryDCBase._0024ObE(p);
 	}
 }

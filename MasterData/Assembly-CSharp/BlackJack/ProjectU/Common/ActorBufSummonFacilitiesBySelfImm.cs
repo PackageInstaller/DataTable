@@ -2,16 +2,16 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorBufSummonFacilitiesBySelfImm : ActorBufSummonFacilityBySelf
+public class ActorBufSummonFacilitiesBySelfImm : ActorBufSummonFacilityBySelfOnStageBase
 {
-	public ActorBufSummonFacilitiesBySelfImm(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufSummonFacilitiesBySelfImm(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
-		_0024tkC();
+		base._0024glC(p1);
+		_0024QlC();
 	}
 }

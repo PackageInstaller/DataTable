@@ -221,22 +221,22 @@ public sealed class ConfigDataWayPointInfo : IMessage<ConfigDataWayPointInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWayPointInfo(ConfigDataWayPointInfo _1)
+	public ConfigDataWayPointInfo(ConfigDataWayPointInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		WayPointRes_ = _1.WayPointRes_;
-		LinkedPoints_ = _1.LinkedPoints_.Clone();
-		Chapter_ = _1.Chapter_;
-		Fog_ = _1.Fog_;
-		StopPoint_ = _1.StopPoint_;
-		WayPointType_ = _1.WayPointType_;
-		AppearCondition_ = _1.AppearCondition_.Clone();
-		CampId_ = _1.CampId_;
-		StageId_ = _1.StageId_;
-		HideShowStateId_ = _1.HideShowStateId_;
-		IsTele_ = _1.IsTele_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		WayPointRes_ = p1.WayPointRes_;
+		LinkedPoints_ = p1.LinkedPoints_.Clone();
+		Chapter_ = p1.Chapter_;
+		Fog_ = p1.Fog_;
+		StopPoint_ = p1.StopPoint_;
+		WayPointType_ = p1.WayPointType_;
+		AppearCondition_ = p1.AppearCondition_.Clone();
+		CampId_ = p1.CampId_;
+		StageId_ = p1.StageId_;
+		HideShowStateId_ = p1.HideShowStateId_;
+		IsTele_ = p1.IsTele_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -246,71 +246,71 @@ public sealed class ConfigDataWayPointInfo : IMessage<ConfigDataWayPointInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWayPointInfo);
+		return Equals(p1 as ConfigDataWayPointInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWayPointInfo _1)
+	public bool Equals(ConfigDataWayPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (WayPointRes != _1.WayPointRes)
+		if (WayPointRes != p1.WayPointRes)
 		{
 			return false;
 		}
-		if (!LinkedPoints_.Equals(_1.LinkedPoints_))
+		if (!LinkedPoints_.Equals(p1.LinkedPoints_))
 		{
 			return false;
 		}
-		if (Chapter != _1.Chapter)
+		if (Chapter != p1.Chapter)
 		{
 			return false;
 		}
-		if (Fog != _1.Fog)
+		if (Fog != p1.Fog)
 		{
 			return false;
 		}
-		if (StopPoint != _1.StopPoint)
+		if (StopPoint != p1.StopPoint)
 		{
 			return false;
 		}
-		if (WayPointType != _1.WayPointType)
+		if (WayPointType != p1.WayPointType)
 		{
 			return false;
 		}
-		if (!AppearCondition_.Equals(_1.AppearCondition_))
+		if (!AppearCondition_.Equals(p1.AppearCondition_))
 		{
 			return false;
 		}
-		if (CampId != _1.CampId)
+		if (CampId != p1.CampId)
 		{
 			return false;
 		}
-		if (StageId != _1.StageId)
+		if (StageId != p1.StageId)
 		{
 			return false;
 		}
-		if (HideShowStateId != _1.HideShowStateId)
+		if (HideShowStateId != p1.HideShowStateId)
 		{
 			return false;
 		}
-		if (IsTele != _1.IsTele)
+		if (IsTele != p1.IsTele)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -373,63 +373,63 @@ public sealed class ConfigDataWayPointInfo : IMessage<ConfigDataWayPointInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (WayPointRes.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(WayPointRes);
+			p1.WriteRawTag(26);
+			p1.WriteString(WayPointRes);
 		}
-		LinkedPoints_.WriteTo(_1, _repeated_LinkedPoints_codec);
+		LinkedPoints_.WriteTo(p1, _repeated_LinkedPoints_codec);
 		if (Chapter != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Chapter);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Chapter);
 		}
 		if (Fog.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Fog);
+			p1.WriteRawTag(50);
+			p1.WriteString(Fog);
 		}
 		if (StopPoint != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(StopPoint);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(StopPoint);
 		}
 		if (WayPointType != WayPointType.WayPointType_Unknow)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)WayPointType);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)WayPointType);
 		}
-		AppearCondition_.WriteTo(_1, _repeated_AppearCondition_codec);
+		AppearCondition_.WriteTo(p1, _repeated_AppearCondition_codec);
 		if (CampId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(CampId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(CampId);
 		}
 		if (StageId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(StageId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(StageId);
 		}
 		if (HideShowStateId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(HideShowStateId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(HideShowStateId);
 		}
 		if (IsTele)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteBool(IsTele);
+			p1.WriteRawTag(104);
+			p1.WriteBool(IsTele);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -487,24 +487,24 @@ public sealed class ConfigDataWayPointInfo : IMessage<ConfigDataWayPointInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWayPointInfo _1)
+	public void MergeFrom(ConfigDataWayPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.WayPointRes.Length != 0)
+		if (p1.WayPointRes.Length != 0)
 		{
-			WayPointRes = _1.WayPointRes;
+			WayPointRes = p1.WayPointRes;
 		}
 		if (LinkedPoints_ == CommonFields.DefaultInts)
 		{
 			LinkedPoints_ = CommonFields.TempInts;
-			LinkedPoints_.Add(_1.LinkedPoints_);
+			LinkedPoints_.Add(p1.LinkedPoints_);
 			if (LinkedPoints_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -516,28 +516,28 @@ public sealed class ConfigDataWayPointInfo : IMessage<ConfigDataWayPointInfo>, I
 		}
 		else
 		{
-			LinkedPoints_.Add(_1.LinkedPoints_);
+			LinkedPoints_.Add(p1.LinkedPoints_);
 		}
-		if (_1.Chapter != 0)
+		if (p1.Chapter != 0)
 		{
-			Chapter = _1.Chapter;
+			Chapter = p1.Chapter;
 		}
-		if (_1.Fog.Length != 0)
+		if (p1.Fog.Length != 0)
 		{
-			Fog = _1.Fog;
+			Fog = p1.Fog;
 		}
-		if (_1.StopPoint != 0)
+		if (p1.StopPoint != 0)
 		{
-			StopPoint = _1.StopPoint;
+			StopPoint = p1.StopPoint;
 		}
-		if (_1.WayPointType != WayPointType.WayPointType_Unknow)
+		if (p1.WayPointType != WayPointType.WayPointType_Unknow)
 		{
-			WayPointType = _1.WayPointType;
+			WayPointType = p1.WayPointType;
 		}
 		if (AppearCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			AppearCondition_ = CommonFields.TempConditionInfos;
-			AppearCondition_.Add(_1.AppearCondition_);
+			AppearCondition_.Add(p1.AppearCondition_);
 			if (AppearCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -549,50 +549,50 @@ public sealed class ConfigDataWayPointInfo : IMessage<ConfigDataWayPointInfo>, I
 		}
 		else
 		{
-			AppearCondition_.Add(_1.AppearCondition_);
+			AppearCondition_.Add(p1.AppearCondition_);
 		}
-		if (_1.CampId != 0)
+		if (p1.CampId != 0)
 		{
-			CampId = _1.CampId;
+			CampId = p1.CampId;
 		}
-		if (_1.StageId != 0)
+		if (p1.StageId != 0)
 		{
-			StageId = _1.StageId;
+			StageId = p1.StageId;
 		}
-		if (_1.HideShowStateId != 0)
+		if (p1.HideShowStateId != 0)
 		{
-			HideShowStateId = _1.HideShowStateId;
+			HideShowStateId = p1.HideShowStateId;
 		}
-		if (_1.IsTele)
+		if (p1.IsTele)
 		{
-			IsTele = _1.IsTele;
+			IsTele = p1.IsTele;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				WayPointRes = string.Intern(_1.ReadString());
+				WayPointRes = string.Intern(p1.ReadString());
 				break;
 			case 32u:
 			case 34u:
 				if (LinkedPoints_ == CommonFields.DefaultInts)
 				{
 					LinkedPoints_ = CommonFields.TempInts;
-					LinkedPoints_.AddEntriesFrom(_1, _repeated_LinkedPoints_codec);
+					LinkedPoints_.AddEntriesFrom(p1, _repeated_LinkedPoints_codec);
 					if (LinkedPoints_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -604,26 +604,26 @@ public sealed class ConfigDataWayPointInfo : IMessage<ConfigDataWayPointInfo>, I
 				}
 				else
 				{
-					LinkedPoints_.AddEntriesFrom(_1, _repeated_LinkedPoints_codec);
+					LinkedPoints_.AddEntriesFrom(p1, _repeated_LinkedPoints_codec);
 				}
 				break;
 			case 40u:
-				Chapter = _1.ReadInt32();
+				Chapter = p1.ReadInt32();
 				break;
 			case 50u:
-				Fog = string.Intern(_1.ReadString());
+				Fog = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				StopPoint = _1.ReadInt32();
+				StopPoint = p1.ReadInt32();
 				break;
 			case 64u:
-				WayPointType_ = (WayPointType)_1.ReadEnum();
+				WayPointType_ = (WayPointType)p1.ReadEnum();
 				break;
 			case 74u:
 				if (AppearCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					AppearCondition_ = CommonFields.TempConditionInfos;
-					AppearCondition_.AddEntriesFrom(_1, _repeated_AppearCondition_codec);
+					AppearCondition_.AddEntriesFrom(p1, _repeated_AppearCondition_codec);
 					if (AppearCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -635,20 +635,20 @@ public sealed class ConfigDataWayPointInfo : IMessage<ConfigDataWayPointInfo>, I
 				}
 				else
 				{
-					AppearCondition_.AddEntriesFrom(_1, _repeated_AppearCondition_codec);
+					AppearCondition_.AddEntriesFrom(p1, _repeated_AppearCondition_codec);
 				}
 				break;
 			case 80u:
-				CampId = _1.ReadInt32();
+				CampId = p1.ReadInt32();
 				break;
 			case 88u:
-				StageId = _1.ReadInt32();
+				StageId = p1.ReadInt32();
 				break;
 			case 96u:
-				HideShowStateId = _1.ReadInt32();
+				HideShowStateId = p1.ReadInt32();
 				break;
 			case 104u:
-				IsTele = _1.ReadBool();
+				IsTele = p1.ReadBool();
 				break;
 			}
 		}

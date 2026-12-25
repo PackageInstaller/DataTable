@@ -17,9 +17,9 @@ public class SpineSkeletonFlipMixerBehaviour : PlayableBehaviour
 
 	private bool m_FirstFrameHappened;
 
-	public override void ProcessFrame(Playable _1, FrameData _1, object _1)
+	public override void ProcessFrame(Playable p1, FrameData p2, object p3)
 	{
-		playableHandle = _1 as SpinePlayableHandleBase;
+		playableHandle = p3 as SpinePlayableHandleBase;
 		if (playableHandle == null)
 		{
 			return;
@@ -33,14 +33,14 @@ public class SpineSkeletonFlipMixerBehaviour : PlayableBehaviour
 			baseScaleY = Mathf.Abs(originalScaleY);
 			m_FirstFrameHappened = true;
 		}
-		int inputCount = _1.GetInputCount();
+		int inputCount = p1.GetInputCount();
 		float num = 0f;
 		float num2 = 0f;
 		int num3 = 0;
 		for (int i = 0; i < inputCount; i++)
 		{
-			float inputWeight = _1.GetInputWeight(i);
-			SpineSkeletonFlipBehaviour behaviour = ((ScriptPlayable<SpineSkeletonFlipBehaviour>)_1.GetInput(i)).GetBehaviour();
+			float inputWeight = p1.GetInputWeight(i);
+			SpineSkeletonFlipBehaviour behaviour = ((ScriptPlayable<SpineSkeletonFlipBehaviour>)p1.GetInput(i)).GetBehaviour();
 			num += inputWeight;
 			if (inputWeight > num2)
 			{
@@ -59,13 +59,13 @@ public class SpineSkeletonFlipMixerBehaviour : PlayableBehaviour
 		}
 	}
 
-	public void SetSkeletonScaleFromFlip(Skeleton _1, bool _1, bool _1)
+	public void SetSkeletonScaleFromFlip(Skeleton p1, bool p2, bool p3)
 	{
-		_1.ScaleX = (_1 ? (0f - baseScaleX) : baseScaleX);
-		_1.ScaleY = (_1 ? (0f - baseScaleY) : baseScaleY);
+		p1.ScaleX = (p2 ? (0f - baseScaleX) : baseScaleX);
+		p1.ScaleY = (p3 ? (0f - baseScaleY) : baseScaleY);
 	}
 
-	public override void OnGraphStop(Playable _1)
+	public override void OnGraphStop(Playable p1)
 	{
 		m_FirstFrameHappened = false;
 		if (!(playableHandle == null))

@@ -9,10 +9,10 @@ public class FriendKickChatGroupNetTask : NetWorkTaskBase
 
 	private string m_userID;
 
-	public FriendKickChatGroupNetTask(string _1, string _1)
+	public FriendKickChatGroupNetTask(string p1, string p2)
 	{
-		m_chatGroupID = _1;
-		m_userID = _1;
+		m_chatGroupID = p1;
+		m_userID = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,9 +34,9 @@ public class FriendKickChatGroupNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	protected void OnKickUserFromGroupAck(int _1)
+	protected void OnKickUserFromGroupAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

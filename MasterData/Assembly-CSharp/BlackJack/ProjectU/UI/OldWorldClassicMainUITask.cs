@@ -38,27 +38,27 @@ public class OldWorldClassicMainUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static OldWorldClassicMainUITask StartTask(UIIntent _1 = null, Action _1 = null)
+	public static OldWorldClassicMainUITask StartTask(UIIntent p1 = null, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "OldWorldClassicMainUITask");
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as OldWorldClassicMainUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, "OldWorldClassicMainUITask");
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) as OldWorldClassicMainUITask;
 	}
 
-	public OldWorldClassicMainUITask(string _1)
+	public OldWorldClassicMainUITask(string p1)
 		: base("OldWorldClassicMainUITask")
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -94,93 +94,93 @@ public class OldWorldClassicMainUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView();
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, PlayCloseAniEnd);
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, PlayCloseAniEnd);
 	}
 
-	private void PlayCloseAniEnd(UIProcess _1, bool _1)
+	private void PlayCloseAniEnd(UIProcess p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			ReturnPrevUITask((Action<bool>)delegate
+			ReturnPrevUITask((bool flag) =>
 			{
 				Pause();
 			});
 		}
 	}
 
-	private void OnDescClick(UIControllerBase _1)
+	private void OnDescClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_OldWorldClassicTruly);
 	}
 
-	private void OnShopClick(UIControllerBase _1)
+	private void OnShopClick(UIControllerBase p1)
 	{
 		WindowJump.JumpToStore(StoreId.StoreId_OldWorldClassic, 0, m_currIntent);
 	}
 
-	private void OnRewardClick(UIControllerBase _1)
+	private void OnRewardClick(UIControllerBase p1)
 	{
 		IGamePlayer gamePlayer = m_playerContext.GamePlayer;
-		gamePlayer._0024kCe(out var _, out var _3, out var _);
-		int num = gamePlayer._0024YiD();
-		int _5;
-		if (_3 > num)
+		gamePlayer._0024SDe(out var _, out var p3, out var _);
+		int num = gamePlayer._0024AJD();
+		int p5;
+		if (p3 > num)
 		{
-			BuyEnergyUITask.StartUITask(_3 - num);
+			BuyEnergyUITask.StartUITask(p3 - num);
 		}
-		else if (gamePlayer._0024lCe(out _5))
+		else if (gamePlayer._0024TDe(out p5))
 		{
 			new OldWorldClassicWeeklyCurrencyGetNetTask().Send(GetWeeklyCurrencyEnd);
 		}
 	}
 
-	private void GetWeeklyCurrencyEnd(OldWorldClassicWeeklyCurrencyGetNetTask _1)
+	private void GetWeeklyCurrencyEnd(OldWorldClassicWeeklyCurrencyGetNetTask p1)
 	{
-		if (_1.Result == 0)
+		if (p1.Result == 0)
 		{
-			ShowRewardUITask.StartUITask(_1.Reward, _1: false, UpdateView);
+			ShowRewardUITask.StartUITask(p1.Reward, p2: false, UpdateView);
 		}
 	}
 
-	private void OnItemRewardClick(GameFunctionType _1)
+	private void OnItemRewardClick(GameFunctionType p1)
 	{
-		if (_1 == GameFunctionType.GameFunctionType_Mountain)
+		if (p1 == GameFunctionType.GameFunctionType_Mountain)
 		{
-			CaveRaidSweepTipUITask.StartTask((int)_1, null, CaveRaidSweepTipUITask.Mode.Reward, SendNetGetReward);
+			CaveRaidSweepTipUITask.StartTask((int)p1, null, CaveRaidSweepTipUITask.Mode.Reward, SendNetGetReward);
 		}
 		else
 		{
-			SendNetGetReward((int)_1);
+			SendNetGetReward((int)p1);
 		}
 	}
 
-	private void SendNetGetReward(int _1)
+	private void SendNetGetReward(int p1)
 	{
-		new OldWorldClassicWeeklyTreasureBoxGetNetTask((GameFunctionType)_1).Send(GetWeeklyRewardEnd);
+		new OldWorldClassicWeeklyTreasureBoxGetNetTask((GameFunctionType)p1).Send(GetWeeklyRewardEnd);
 	}
 
-	private void GetWeeklyRewardEnd(OldWorldClassicWeeklyTreasureBoxGetNetTask _1)
+	private void GetWeeklyRewardEnd(OldWorldClassicWeeklyTreasureBoxGetNetTask p1)
 	{
-		if (_1.Result == 0)
+		if (p1.Result == 0)
 		{
-			ShowRewardUITask.StartUITask(_1.Reward, _1: false, UpdateView);
+			ShowRewardUITask.StartUITask(p1.Reward, p2: false, UpdateView);
 		}
 	}
 
-	private void OnItemClick(GameFunctionType _1)
+	private void OnItemClick(GameFunctionType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case GameFunctionType.GameFunctionType_WorldMapFortuitous:
 			OnFortuitousClick();
@@ -192,11 +192,11 @@ public class OldWorldClassicMainUITask : UITask
 			OnHomeAutoClick();
 			return;
 		}
-		WindowJumpIntent windowJumpIntent = new WindowJumpIntent
+		WindowJumpIntent p2 = new WindowJumpIntent
 		{
 			m_prevIntent = CurrentIntent
 		};
-		WindowJump.JumpTo(_1, windowJumpIntent, _1: false, Pause);
+		WindowJump.JumpTo(p1, p2, p3: false, Pause);
 	}
 
 	private void OnFortuitousClick()

@@ -181,19 +181,19 @@ public sealed class ConfigDataCardHeroPreview : IMessage<ConfigDataCardHeroPrevi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCardHeroPreview(ConfigDataCardHeroPreview _1)
+	public ConfigDataCardHeroPreview(ConfigDataCardHeroPreview p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		HeroID_ = _1.HeroID_;
-		AdsImage_ = _1.AdsImage_;
-		HeroCardVideo_ = _1.HeroCardVideo_;
-		PreviewScene_ = _1.PreviewScene_;
-		MirrorReversal_ = _1.MirrorReversal_;
-		CardSpineScale_ = _1.CardSpineScale_;
-		CardSpineBiasX_ = _1.CardSpineBiasX_;
-		CardSpineBiasY_ = _1.CardSpineBiasY_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		HeroID_ = p1.HeroID_;
+		AdsImage_ = p1.AdsImage_;
+		HeroCardVideo_ = p1.HeroCardVideo_;
+		PreviewScene_ = p1.PreviewScene_;
+		MirrorReversal_ = p1.MirrorReversal_;
+		CardSpineScale_ = p1.CardSpineScale_;
+		CardSpineBiasX_ = p1.CardSpineBiasX_;
+		CardSpineBiasY_ = p1.CardSpineBiasY_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -203,59 +203,59 @@ public sealed class ConfigDataCardHeroPreview : IMessage<ConfigDataCardHeroPrevi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCardHeroPreview);
+		return Equals(p1 as ConfigDataCardHeroPreview);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCardHeroPreview _1)
+	public bool Equals(ConfigDataCardHeroPreview p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (HeroID != _1.HeroID)
+		if (HeroID != p1.HeroID)
 		{
 			return false;
 		}
-		if (AdsImage != _1.AdsImage)
+		if (AdsImage != p1.AdsImage)
 		{
 			return false;
 		}
-		if (HeroCardVideo != _1.HeroCardVideo)
+		if (HeroCardVideo != p1.HeroCardVideo)
 		{
 			return false;
 		}
-		if (PreviewScene != _1.PreviewScene)
+		if (PreviewScene != p1.PreviewScene)
 		{
 			return false;
 		}
-		if (MirrorReversal != _1.MirrorReversal)
+		if (MirrorReversal != p1.MirrorReversal)
 		{
 			return false;
 		}
-		if (CardSpineScale != _1.CardSpineScale)
+		if (CardSpineScale != p1.CardSpineScale)
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(CardSpineBiasX, _1.CardSpineBiasX))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(CardSpineBiasX, p1.CardSpineBiasX))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(CardSpineBiasY, _1.CardSpineBiasY))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(CardSpineBiasY, p1.CardSpineBiasY))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -312,56 +312,56 @@ public sealed class ConfigDataCardHeroPreview : IMessage<ConfigDataCardHeroPrevi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (HeroID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(HeroID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(HeroID);
 		}
 		if (AdsImage.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(AdsImage);
+			p1.WriteRawTag(34);
+			p1.WriteString(AdsImage);
 		}
 		if (HeroCardVideo != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(HeroCardVideo);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(HeroCardVideo);
 		}
 		if (PreviewScene != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(PreviewScene);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(PreviewScene);
 		}
 		if (MirrorReversal)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(MirrorReversal);
+			p1.WriteRawTag(56);
+			p1.WriteBool(MirrorReversal);
 		}
 		if (CardSpineScale != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CardSpineScale);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CardSpineScale);
 		}
 		if (CardSpineBiasX != 0f)
 		{
-			_1.WriteRawTag(77);
-			_1.WriteFloat(CardSpineBiasX);
+			p1.WriteRawTag(77);
+			p1.WriteFloat(CardSpineBiasX);
 		}
 		if (CardSpineBiasY != 0f)
 		{
-			_1.WriteRawTag(85);
-			_1.WriteFloat(CardSpineBiasY);
+			p1.WriteRawTag(85);
+			p1.WriteFloat(CardSpineBiasY);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -413,87 +413,87 @@ public sealed class ConfigDataCardHeroPreview : IMessage<ConfigDataCardHeroPrevi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCardHeroPreview _1)
+	public void MergeFrom(ConfigDataCardHeroPreview p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.HeroID != 0)
+			if (p1.HeroID != 0)
 			{
-				HeroID = _1.HeroID;
+				HeroID = p1.HeroID;
 			}
-			if (_1.AdsImage.Length != 0)
+			if (p1.AdsImage.Length != 0)
 			{
-				AdsImage = _1.AdsImage;
+				AdsImage = p1.AdsImage;
 			}
-			if (_1.HeroCardVideo != 0)
+			if (p1.HeroCardVideo != 0)
 			{
-				HeroCardVideo = _1.HeroCardVideo;
+				HeroCardVideo = p1.HeroCardVideo;
 			}
-			if (_1.PreviewScene != 0)
+			if (p1.PreviewScene != 0)
 			{
-				PreviewScene = _1.PreviewScene;
+				PreviewScene = p1.PreviewScene;
 			}
-			if (_1.MirrorReversal)
+			if (p1.MirrorReversal)
 			{
-				MirrorReversal = _1.MirrorReversal;
+				MirrorReversal = p1.MirrorReversal;
 			}
-			if (_1.CardSpineScale != 0)
+			if (p1.CardSpineScale != 0)
 			{
-				CardSpineScale = _1.CardSpineScale;
+				CardSpineScale = p1.CardSpineScale;
 			}
-			if (_1.CardSpineBiasX != 0f)
+			if (p1.CardSpineBiasX != 0f)
 			{
-				CardSpineBiasX = _1.CardSpineBiasX;
+				CardSpineBiasX = p1.CardSpineBiasX;
 			}
-			if (_1.CardSpineBiasY != 0f)
+			if (p1.CardSpineBiasY != 0f)
 			{
-				CardSpineBiasY = _1.CardSpineBiasY;
+				CardSpineBiasY = p1.CardSpineBiasY;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				HeroID = _1.ReadInt32();
+				HeroID = p1.ReadInt32();
 				break;
 			case 34u:
-				AdsImage = string.Intern(_1.ReadString());
+				AdsImage = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				HeroCardVideo = _1.ReadInt32();
+				HeroCardVideo = p1.ReadInt32();
 				break;
 			case 48u:
-				PreviewScene = _1.ReadInt32();
+				PreviewScene = p1.ReadInt32();
 				break;
 			case 56u:
-				MirrorReversal = _1.ReadBool();
+				MirrorReversal = p1.ReadBool();
 				break;
 			case 64u:
-				CardSpineScale = _1.ReadInt32();
+				CardSpineScale = p1.ReadInt32();
 				break;
 			case 77u:
-				CardSpineBiasX = _1.ReadFloat();
+				CardSpineBiasX = p1.ReadFloat();
 				break;
 			case 85u:
-				CardSpineBiasY = _1.ReadFloat();
+				CardSpineBiasY = p1.ReadFloat();
 				break;
 			}
 		}

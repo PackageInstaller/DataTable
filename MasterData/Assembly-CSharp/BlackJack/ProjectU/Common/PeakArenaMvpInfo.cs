@@ -6,61 +6,61 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaMvpInfo
 {
 	[CompilerGenerated]
-	private string _0024iMA;
+	private string _0024bnA;
 
 	[CompilerGenerated]
-	private int _0024IMA;
+	private int _0024BnA;
 
 	[CompilerGenerated]
-	private int _0024jMA;
+	private int _0024cnA;
 
 	[CompilerGenerated]
-	private PeakArenaMvpType _0024JMA;
+	private PeakArenaMvpType _0024CnA;
 
 	[CompilerGenerated]
-	private int _0024kMA;
+	private int _0024dnA;
 
 	[CompilerGenerated]
-	private int _0024KMA;
+	private int _0024DnA;
 
 	[CompilerGenerated]
-	private int _0024lMA;
+	private int _0024enA;
 
 	[CompilerGenerated]
-	private int _0024LMA;
+	private int _0024EnA;
 
 	[CompilerGenerated]
-	private List<int> _0024mMA;
+	private List<int> _0024fnA;
 
 	[CompilerGenerated]
-	private int _0024MMA;
+	private int _0024FnA;
 
 	[CompilerGenerated]
-	private string _0024nMA;
+	private string _0024gnA;
 
 	[CompilerGenerated]
-	private long _0024NMA;
+	private long _0024GnA;
 
 	[CompilerGenerated]
-	private int _0024oMA;
+	private int _0024hnA;
 
 	[CompilerGenerated]
-	private int _0024OMA;
+	private int _0024HnA;
 
 	[CompilerGenerated]
-	private List<int> _0024pMA;
+	private List<int> _0024inA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024iMA;
+			return _0024bnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iMA = value;
+			_0024bnA = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class PeakArenaMvpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024IMA;
+			return _0024BnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IMA = value;
+			_0024BnA = value;
 		}
 	}
 
@@ -83,12 +83,12 @@ public class PeakArenaMvpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jMA;
+			return _0024cnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jMA = value;
+			_0024cnA = value;
 		}
 	}
 
@@ -97,12 +97,12 @@ public class PeakArenaMvpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JMA;
+			return _0024CnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JMA = value;
+			_0024CnA = value;
 		}
 	}
 
@@ -111,12 +111,12 @@ public class PeakArenaMvpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kMA;
+			return _0024dnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kMA = value;
+			_0024dnA = value;
 		}
 	}
 
@@ -125,12 +125,12 @@ public class PeakArenaMvpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KMA;
+			return _0024DnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KMA = value;
+			_0024DnA = value;
 		}
 	}
 
@@ -139,12 +139,12 @@ public class PeakArenaMvpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lMA;
+			return _0024enA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lMA = value;
+			_0024enA = value;
 		}
 	}
 
@@ -153,12 +153,12 @@ public class PeakArenaMvpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LMA;
+			return _0024EnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LMA = value;
+			_0024EnA = value;
 		}
 	}
 
@@ -167,12 +167,12 @@ public class PeakArenaMvpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mMA;
+			return _0024fnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mMA = value;
+			_0024fnA = value;
 		}
 	}
 
@@ -181,12 +181,12 @@ public class PeakArenaMvpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MMA;
+			return _0024FnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MMA = value;
+			_0024FnA = value;
 		}
 	}
 
@@ -195,12 +195,12 @@ public class PeakArenaMvpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nMA;
+			return _0024gnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nMA = value;
+			_0024gnA = value;
 		}
 	}
 
@@ -209,12 +209,12 @@ public class PeakArenaMvpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NMA;
+			return _0024GnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NMA = value;
+			_0024GnA = value;
 		}
 	}
 
@@ -223,12 +223,12 @@ public class PeakArenaMvpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024oMA;
+			return _0024hnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oMA = value;
+			_0024hnA = value;
 		}
 	}
 
@@ -237,12 +237,12 @@ public class PeakArenaMvpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OMA;
+			return _0024HnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OMA = value;
+			_0024HnA = value;
 		}
 	}
 
@@ -251,12 +251,12 @@ public class PeakArenaMvpInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pMA;
+			return _0024inA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pMA = value;
+			_0024inA = value;
 		}
 	}
 

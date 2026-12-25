@@ -28,8 +28,8 @@ public class CreateLifeInfo : UnchartedDailyGroupItemInfo
 
 	public override int raidBuffId => config.Buff.GetValueSafely(0, 0);
 
-	public void Init(ConfigDataCreateLifeLevelInfo _1)
+	public void Init(ConfigDataCreateLifeLevelInfo p1)
 	{
-		config = _1;
+		config = p1;
 	}
 }

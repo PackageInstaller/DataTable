@@ -4,21 +4,21 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufAttachBuf4SelfAfterAttack : ActorBufAttachBuf4Self
 {
-	public ActorBufAttachBuf4SelfAfterAttack(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAttachBuf4SelfAfterAttack(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
 		if (m_confInfo.FuncParams.Count > 2 && m_confInfo.FuncParams.get_Item(2) == 1)
 		{
-			ActorSkillBase currentContextSkill = m_owner._0024kgC().CurrentContextSkill;
-			if (currentContextSkill != null && currentContextSkill._0024TCA())
+			ActorSkillBase currentContextSkill = m_owner._0024ghC().CurrentContextSkill;
+			if (currentContextSkill != null && currentContextSkill._0024YCA())
 			{
 				return false;
 			}
 		}
-		return base._0024jkC();
+		return base._0024GlC();
 	}
 }

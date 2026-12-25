@@ -4,12 +4,12 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompEventPipe : GamePlayerCompEventPipeBase
 {
-	public GamePlayerCompEventPipe(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompEventPipe(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	protected override GameEventPipe _0024WVd()
+	protected override GameEventPipe _0024YWd()
 	{
 		return new GameEventPipeLarge();
 	}

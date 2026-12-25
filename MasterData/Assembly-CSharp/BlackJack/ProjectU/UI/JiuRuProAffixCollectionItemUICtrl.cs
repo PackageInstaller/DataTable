@@ -29,12 +29,12 @@ public class JiuRuProAffixCollectionItemUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateAffixItem(List<int> _1, List<int> _1)
+	public void UpdateAffixItem(List<int> p1, List<int> p2)
 	{
 		m_affixTabPool.Setup(m_affixItemPrefab, m_affixParent);
-		m_affixItemPrefab.SetActiveSafely(_1: false);
+		m_affixItemPrefab.SetActiveSafely(p2: false);
 		m_affixTabPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataJiuRuProAffixInfo configDataJiuRuProAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuRuProAffixInfo(item);
 			if (configDataJiuRuProAffixInfo == null)
@@ -48,21 +48,21 @@ public class JiuRuProAffixCollectionItemUICtrl : UIControllerBase
 				jiuRuTowerAffixTabUIController.EventOnDescButtonClick += OnDescButtonClick;
 			}
 		}
-		if (_1.Count == 2)
+		if (p2.Count == 2)
 		{
-			m_affixNameText.SetTextSafely(string.Format(StringTableId.StringTableId_JiuRuProAffixLevel1.GetString(), _1.get_Item(0), _1.get_Item(1)));
+			m_affixNameText.SetTextSafely(string.Format(StringTableId.StringTableId_JiuRuProAffixLevel1.GetString(), p2.get_Item(0), p2.get_Item(1)));
 		}
-		else if (_1.Count == 1)
+		else if (p2.Count == 1)
 		{
-			m_affixNameText.SetTextSafely(string.Format(StringTableId.StringTableId_JiuRuProAffixLevel2.GetString(), _1.get_Item(0)));
+			m_affixNameText.SetTextSafely(string.Format(StringTableId.StringTableId_JiuRuProAffixLevel2.GetString(), p2.get_Item(0)));
 		}
 	}
 
-	private void OnDescButtonClick(int _1)
+	private void OnDescButtonClick(int p1)
 	{
 		if (EventOnAffixDecsBtnClick != null)
 		{
-			EventOnAffixDecsBtnClick(_1);
+			EventOnAffixDecsBtnClick(p1);
 		}
 	}
 }

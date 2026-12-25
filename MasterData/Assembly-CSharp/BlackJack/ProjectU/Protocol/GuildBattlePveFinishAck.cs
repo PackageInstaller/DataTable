@@ -191,21 +191,21 @@ public sealed class GuildBattlePveFinishAck : IMessage<GuildBattlePveFinishAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public GuildBattlePveFinishAck(GuildBattlePveFinishAck _1)
+	public GuildBattlePveFinishAck(GuildBattlePveFinishAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		LibraryId_ = _1.LibraryId_;
-		LevelGroupId_ = _1.LevelGroupId_;
-		TeamIdx_ = _1.TeamIdx_;
-		TeamCharIdList_ = _1.TeamCharIdList_.Clone();
-		AchievementIds_ = _1.AchievementIds_.Clone();
-		CompletedRewards_ = _1.CompletedRewards_.Clone();
-		Score_ = _1.Score_;
-		IsWin_ = _1.IsWin_;
-		IsUseTeam_ = _1.IsUseTeam_;
-		AddSweepStorageCount_ = _1.AddSweepStorageCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		LibraryId_ = p1.LibraryId_;
+		LevelGroupId_ = p1.LevelGroupId_;
+		TeamIdx_ = p1.TeamIdx_;
+		TeamCharIdList_ = p1.TeamCharIdList_.Clone();
+		AchievementIds_ = p1.AchievementIds_.Clone();
+		CompletedRewards_ = p1.CompletedRewards_.Clone();
+		Score_ = p1.Score_;
+		IsWin_ = p1.IsWin_;
+		IsUseTeam_ = p1.IsUseTeam_;
+		AddSweepStorageCount_ = p1.AddSweepStorageCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -215,67 +215,67 @@ public sealed class GuildBattlePveFinishAck : IMessage<GuildBattlePveFinishAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildBattlePveFinishAck);
+		return Equals(p1 as GuildBattlePveFinishAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildBattlePveFinishAck _1)
+	public bool Equals(GuildBattlePveFinishAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (LibraryId != _1.LibraryId)
+		if (LibraryId != p1.LibraryId)
 		{
 			return false;
 		}
-		if (LevelGroupId != _1.LevelGroupId)
+		if (LevelGroupId != p1.LevelGroupId)
 		{
 			return false;
 		}
-		if (TeamIdx != _1.TeamIdx)
+		if (TeamIdx != p1.TeamIdx)
 		{
 			return false;
 		}
-		if (!TeamCharIdList_.Equals(_1.TeamCharIdList_))
+		if (!TeamCharIdList_.Equals(p1.TeamCharIdList_))
 		{
 			return false;
 		}
-		if (!AchievementIds_.Equals(_1.AchievementIds_))
+		if (!AchievementIds_.Equals(p1.AchievementIds_))
 		{
 			return false;
 		}
-		if (!CompletedRewards_.Equals(_1.CompletedRewards_))
+		if (!CompletedRewards_.Equals(p1.CompletedRewards_))
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (IsUseTeam != _1.IsUseTeam)
+		if (IsUseTeam != p1.IsUseTeam)
 		{
 			return false;
 		}
-		if (AddSweepStorageCount != _1.AddSweepStorageCount)
+		if (AddSweepStorageCount != p1.AddSweepStorageCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -331,54 +331,54 @@ public sealed class GuildBattlePveFinishAck : IMessage<GuildBattlePveFinishAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (LibraryId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LibraryId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LibraryId);
 		}
 		if (LevelGroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LevelGroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LevelGroupId);
 		}
 		if (TeamIdx != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TeamIdx);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TeamIdx);
 		}
-		TeamCharIdList_.WriteTo(_1, _repeated_TeamCharIdList_codec);
-		AchievementIds_.WriteTo(_1, _repeated_AchievementIds_codec);
-		CompletedRewards_.WriteTo(_1, _repeated_CompletedRewards_codec);
+		TeamCharIdList_.WriteTo(p1, _repeated_TeamCharIdList_codec);
+		AchievementIds_.WriteTo(p1, _repeated_AchievementIds_codec);
+		CompletedRewards_.WriteTo(p1, _repeated_CompletedRewards_codec);
 		if (Score != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(Score);
 		}
 		if (IsWin)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(72);
+			p1.WriteBool(IsWin);
 		}
 		if (IsUseTeam)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteBool(IsUseTeam);
+			p1.WriteRawTag(80);
+			p1.WriteBool(IsUseTeam);
 		}
 		if (AddSweepStorageCount != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(AddSweepStorageCount);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(AddSweepStorageCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -429,94 +429,94 @@ public sealed class GuildBattlePveFinishAck : IMessage<GuildBattlePveFinishAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildBattlePveFinishAck _1)
+	public void MergeFrom(GuildBattlePveFinishAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.LibraryId != 0)
+			if (p1.LibraryId != 0)
 			{
-				LibraryId = _1.LibraryId;
+				LibraryId = p1.LibraryId;
 			}
-			if (_1.LevelGroupId != 0)
+			if (p1.LevelGroupId != 0)
 			{
-				LevelGroupId = _1.LevelGroupId;
+				LevelGroupId = p1.LevelGroupId;
 			}
-			if (_1.TeamIdx != 0)
+			if (p1.TeamIdx != 0)
 			{
-				TeamIdx = _1.TeamIdx;
+				TeamIdx = p1.TeamIdx;
 			}
-			TeamCharIdList_.Add(_1.TeamCharIdList_);
-			AchievementIds_.Add(_1.AchievementIds_);
-			CompletedRewards_.Add(_1.CompletedRewards_);
-			if (_1.Score != 0)
+			TeamCharIdList_.Add(p1.TeamCharIdList_);
+			AchievementIds_.Add(p1.AchievementIds_);
+			CompletedRewards_.Add(p1.CompletedRewards_);
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			if (_1.IsWin)
+			if (p1.IsWin)
 			{
-				IsWin = _1.IsWin;
+				IsWin = p1.IsWin;
 			}
-			if (_1.IsUseTeam)
+			if (p1.IsUseTeam)
 			{
-				IsUseTeam = _1.IsUseTeam;
+				IsUseTeam = p1.IsUseTeam;
 			}
-			if (_1.AddSweepStorageCount != 0)
+			if (p1.AddSweepStorageCount != 0)
 			{
-				AddSweepStorageCount = _1.AddSweepStorageCount;
+				AddSweepStorageCount = p1.AddSweepStorageCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				LibraryId = _1.ReadInt32();
+				LibraryId = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelGroupId = _1.ReadInt32();
+				LevelGroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				TeamIdx = _1.ReadInt32();
+				TeamIdx = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
-				TeamCharIdList_.AddEntriesFrom(_1, _repeated_TeamCharIdList_codec);
+				TeamCharIdList_.AddEntriesFrom(p1, _repeated_TeamCharIdList_codec);
 				break;
 			case 48u:
 			case 50u:
-				AchievementIds_.AddEntriesFrom(_1, _repeated_AchievementIds_codec);
+				AchievementIds_.AddEntriesFrom(p1, _repeated_AchievementIds_codec);
 				break;
 			case 58u:
-				CompletedRewards_.AddEntriesFrom(_1, _repeated_CompletedRewards_codec);
+				CompletedRewards_.AddEntriesFrom(p1, _repeated_CompletedRewards_codec);
 				break;
 			case 64u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 72u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 80u:
-				IsUseTeam = _1.ReadBool();
+				IsUseTeam = p1.ReadBool();
 				break;
 			case 88u:
-				AddSweepStorageCount = _1.ReadInt32();
+				AddSweepStorageCount = p1.ReadInt32();
 				break;
 			}
 		}

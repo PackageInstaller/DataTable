@@ -72,52 +72,52 @@ public class WangZhiYuanRankUIController : AbyssChallengeRankingListUIController
 		m_selfItemCtrl.EventOnPlayerStrongCharClick = OnSelfStrongCharBtnClick;
 	}
 
-	public void Close(Action _1 = null)
+	public void Close(Action p1 = null)
 	{
-		StateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		StateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	public void ShowRankingList(RankingListInfo _1, AbyssReappearLevelInfo _1, RankingListType _1 = RankingListType.RankingListType_AbyssReappearDamage, bool _1 = true)
+	public void ShowRankingList(RankingListInfo p1, AbyssReappearLevelInfo p2, RankingListType p3 = RankingListType.RankingListType_AbyssReappearDamage, bool p4 = true)
 	{
-		ShowRankingList(_1, _1);
-		UpdateRankTabState(_1.LevelId, new List<int> { _1.LevelId });
-		if (_1 == null)
+		ShowRankingList(p1, p3);
+		UpdateRankTabState(p2.LevelId, new List<int> { p2.LevelId });
+		if (p1 == null)
 		{
 			AbyssChallengeRankingListItemController abyssChallengeRankingListItemController = m_selfItemCtrl as AbyssChallengeRankingListItemController;
 			if (abyssChallengeRankingListItemController != null)
 			{
-				int topDamage = _1.TopDamage;
+				int topDamage = p2.TopDamage;
 				abyssChallengeRankingListItemController.SetSelfDefaultScore(SoulAbyssUtility.GetFormatDamageNum(topDamage));
 			}
 		}
-		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
-		string text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024MGb(configDataRankingListInfo.NameStrKey) : string.Empty);
-		m_rankTitle.SetTextSafely(text);
-		if (_1)
+		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)p3);
+		string p5 = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024Shb(configDataRankingListInfo.NameStrKey) : string.Empty);
+		m_rankTitle.SetTextSafely(p5);
+		if (p4)
 		{
 			StateCtrl.SetToUIStateExtra("Open");
 		}
 	}
 
-	private void OnToggleChange(int _1)
+	private void OnToggleChange(int p1)
 	{
-		if (m_levelToggles.TryGetValue(_1, out var value) && value.isOn && m_selectedLevelId != _1)
+		if (m_levelToggles.TryGetValue(p1, out var value) && value.isOn && m_selectedLevelId != p1)
 		{
-			ActionOnRankLevelChange(_1);
+			ActionOnRankLevelChange(p1);
 		}
 	}
 
-	private void UpdateRankTabState(int _1, List<int> _1)
+	private void UpdateRankTabState(int p1, List<int> p2)
 	{
 		if (m_levelToggles == null || m_levelToggles.Count == 0)
 		{
-			BuildToggles(_1);
+			BuildToggles(p2);
 		}
 		foreach (KeyValuePair<int, UTuple<Text, Text>> levelToggleText in m_levelToggleTexts)
 		{
@@ -130,36 +130,36 @@ public class WangZhiYuanRankUIController : AbyssChallengeRankingListUIController
 			levelToggleText.Value.Item1.SetTextSafely(configDataAbyssReappearLevelInfo.Name);
 			levelToggleText.Value.Item2.SetTextSafely(configDataAbyssReappearLevelInfo.Name);
 		}
-		if (!m_levelToggles.TryGetValue(_1, out var _))
+		if (!m_levelToggles.TryGetValue(p1, out var _))
 		{
-			Debug.LogError("toggleEx not found: " + _1);
+			Debug.LogError("toggleEx not found: " + p1);
 			return;
 		}
-		bool flag = m_selectedLevelId != _1;
-		m_selectedLevelId = _1;
+		bool flag = m_selectedLevelId != p1;
+		m_selectedLevelId = p1;
 		foreach (KeyValuePair<int, LevelToggleEx> levelToggle in m_levelToggles)
 		{
 			m_rankToggleGroup.RegisterToggle(levelToggle.Value.m_toggleEx);
 		}
-		if (flag && m_levelToggles.TryGetValue(_1, out var value2))
+		if (flag && m_levelToggles.TryGetValue(p1, out var value2))
 		{
 			m_rankToggleGroup.SetAllTogglesOff();
 			value2.isOn = true;
 		}
 	}
 
-	private void BuildToggles(List<int> _1)
+	private void BuildToggles(List<int> p1)
 	{
 		m_levelToggles = new Dictionary<int, LevelToggleEx>();
 		m_levelToggleTexts = new Dictionary<int, UTuple<Text, Text>>();
 		m_ToggleBtnPool.Deactive();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			int bossBattleId = _1.get_Item(i);
+			int bossBattleId = p1.get_Item(i);
 			LevelToggleEx levelToggleEx = m_ToggleBtnPool.Allocate();
 			m_levelToggles.Add(bossBattleId, levelToggleEx);
 			m_levelToggleTexts.Add(bossBattleId, new UTuple<Text, Text>(levelToggleEx.m_levelNameText, levelToggleEx.m_lightLevelNameText));
-			levelToggleEx.m_toggleEx.onValueChanged.AddListener(delegate
+			levelToggleEx.m_toggleEx.onValueChanged.AddListener((bool flag) =>
 			{
 				OnToggleChange(bossBattleId);
 			});
@@ -168,27 +168,27 @@ public class WangZhiYuanRankUIController : AbyssChallengeRankingListUIController
 		m_rankToggleGroup.SetAllTogglesOff();
 	}
 
-	public void ShowCompletedLevelInfo(AbyssReappearLevelCompletedInfo _1)
+	public void ShowCompletedLevelInfo(AbyssReappearLevelCompletedInfo p1)
 	{
-		AbysslChallengeLevelCompletedInfo abysslChallengeLevelCompletedInfo = new AbysslChallengeLevelCompletedInfo
+		AbysslChallengeLevelCompletedInfo p2 = new AbysslChallengeLevelCompletedInfo
 		{
-			CompletedCharSimpleInfos = _1.CompletedTopDamageCharInfos
+			CompletedCharSimpleInfos = p1.CompletedTopDamageCharInfos
 		};
-		m_LevelPassInfoCtrl.Show(abysslChallengeLevelCompletedInfo);
+		m_LevelPassInfoCtrl.Show(p2);
 	}
 
-	private new void OnSelfStrongCharBtnClick(UIControllerBase _1)
+	private new void OnSelfStrongCharBtnClick(UIControllerBase p1)
 	{
 		if (m_rankingListInfo != null && m_rankingListInfo.PlayerList != null)
 		{
-			RankingListPlayerInfo rankingListPlayerInfo = m_rankingListInfo.PlayerList.FirstOrDefault((RankingListPlayerInfo rankingListPlayerInfo2) => rankingListPlayerInfo2.UserSummary != null && rankingListPlayerInfo2.UserSummary.UserId == GameStaticVar.gamePlayer._0024ojD());
+			RankingListPlayerInfo rankingListPlayerInfo = m_rankingListInfo.PlayerList.FirstOrDefault((RankingListPlayerInfo rankingListPlayerInfo2) => rankingListPlayerInfo2.UserSummary != null && rankingListPlayerInfo2.UserSummary.UserId == GameStaticVar.gamePlayer._0024qkD());
 			if (rankingListPlayerInfo == null)
 			{
 				rankingListPlayerInfo = new RankingListPlayerInfo
 				{
 					UserSummary = new UserSummary
 					{
-						UserId = GameStaticVar.gamePlayer._0024ojD()
+						UserId = GameStaticVar.gamePlayer._0024qkD()
 					}
 				};
 			}
@@ -196,24 +196,24 @@ public class WangZhiYuanRankUIController : AbyssChallengeRankingListUIController
 		}
 	}
 
-	private void OnStrongCharClick(RankingListPlayerInfo _1)
+	private void OnStrongCharClick(RankingListPlayerInfo p1)
 	{
-		if (_1 == m_showingPlayerInfo && m_LevelPassInfoCtrl.IsShow())
+		if (p1 == m_showingPlayerInfo && m_LevelPassInfoCtrl.IsShow())
 		{
 			m_LevelPassInfoCtrl.Hide();
 		}
 		else if (ActionOnQueryLevelPassInfo != null)
 		{
-			ActionOnQueryLevelPassInfo(_1, m_selectedLevelId);
-			m_showingPlayerInfo = _1;
+			ActionOnQueryLevelPassInfo(p1, m_selectedLevelId);
+			m_showingPlayerInfo = p1;
 		}
 	}
 
-	private void OnPassHeroIconClick(int _1)
+	private void OnPassHeroIconClick(int p1)
 	{
 		if (ActionOnPassHeroIconClick != null && m_showingPlayerInfo != null && m_showingPlayerInfo.UserSummary != null)
 		{
-			ActionOnPassHeroIconClick(m_showingPlayerInfo.UserSummary.UserId, _1);
+			ActionOnPassHeroIconClick(m_showingPlayerInfo.UserSummary.UserId, p1);
 		}
 	}
 
@@ -225,14 +225,14 @@ public class WangZhiYuanRankUIController : AbyssChallengeRankingListUIController
 		}
 	}
 
-	private void OnPlayerItemClick(int _1)
+	private void OnPlayerItemClick(int p1)
 	{
-		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(RankingListType.RankingListType_AbyssReappearDamage, _1, m_selectedLevelId);
+		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(RankingListType.RankingListType_AbyssReappearDamage, p1, m_selectedLevelId);
 		if (playerSummaryInfo == null)
 		{
-			Debug.LogWarning($"WangZhiYuanRankUIController {RankingListType.RankingListType_AbyssReappearDamage} PlayerClick userSummary Error index={_1}");
+			Debug.LogWarning($"WangZhiYuanRankUIController {RankingListType.RankingListType_AbyssReappearDamage} PlayerClick userSummary Error index={p1}");
 		}
-		else if (!(playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024ojD()))
+		else if (!(playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024qkD()))
 		{
 			GuildBattleMainUIUtil.ShowPlayerSimpleInfoUITask(playerSummaryInfo.UserId);
 		}

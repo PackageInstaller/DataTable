@@ -132,75 +132,75 @@ public class GuildExpeditUIControllerNew : UIControllerBase
 		m_heroWrap.Init(m_staticHeroWrap);
 	}
 
-	public void UpdateBossInfo(ConfigDataGuildExpeditionBossInfo _1)
+	public void UpdateBossInfo(ConfigDataGuildExpeditionBossInfo p1)
 	{
-		if (m_bossInfo != _1 && _1 != null)
+		if (m_bossInfo != p1 && p1 != null)
 		{
-			m_heroWrap.SetActor(_1.Spine, EFlatActorRootType.GuildExpeditUI, EFlatActorResourceType.Picture);
+			m_heroWrap.SetActor(p1.Spine, EFlatActorRootType.GuildExpeditUI, EFlatActorResourceType.Picture);
 			m_heroWrap.SetNormalColor();
 		}
-		m_bossInfo = _1;
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, true, true);
+		m_bossInfo = p1;
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: true);
 		m_stateCtrl.SetToUIStateExtra("Show");
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024mxd() != null)
+		if (p1 != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024oyd() != null)
 		{
-			ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC()?._0024AAC(_1.ID);
-			GuildExpeditBossState expeditBossState = GuildUIUtilExpedit.GetExpeditBossState(_1.ID);
+			ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024oyd()._0024mBC()?._0024VbC(p1.ID);
+			GuildExpeditBossState expeditBossState = GuildUIUtilExpedit.GetExpeditBossState(p1.ID);
 			m_lbBoss = iLBExpeditionBossBase;
 			m_combatStage.SetActiveSafely(expeditBossState == GuildExpeditBossState.waitFight);
 			m_stateTxt.text = expeditBossState switch
 			{
-				GuildExpeditBossState.fighting => ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditUnderway), 
-				GuildExpeditBossState.waitFight => ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditPrepared), 
-				_ => ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditEnd), 
+				GuildExpeditBossState.fighting => ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditUnderway), 
+				GuildExpeditBossState.waitFight => ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditPrepared), 
+				_ => ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditEnd), 
 			};
 			UpdateTime();
 			InvokeRepeating("UpdateTime", 0f, 1f);
-			string text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-			m_bossBattle.text = _1.Fight.ToString();
+			string text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+			m_bossBattle.text = p1.Fight.ToString();
 			m_bossNametxt.text = text;
-			m_bossValuetxt.text = ConfigDataUtils._0024MGb(_1.LevelDescStrKey);
-			int num = iLBExpeditionBossBase?._0024taC() ?? 0;
+			m_bossValuetxt.text = ConfigDataUtils._0024Shb(p1.LevelDescStrKey);
+			int num = iLBExpeditionBossBase?._0024obC() ?? 0;
 			m_teamBattle.text = num.ToString();
-			m_bossBattleTarget.text = _1.Fight.ToString();
-			m_bossSlider.value = (float)num / ((float)_1.Fight * 1f);
+			m_bossBattleTarget.text = p1.Fight.ToString();
+			m_bossSlider.value = (float)num / ((float)p1.Fight * 1f);
 			m_underGroup.SetToUIStateExtra((expeditBossState == GuildExpeditBossState.waitFight) ? "Team" : "Battle");
 			if (expeditBossState == GuildExpeditBossState.waitFight)
 			{
-				m_underTeam.UpdateBossCrusadeInfo(_1, iLBExpeditionBossBase, expeditBossState);
+				m_underTeam.UpdateBossCrusadeInfo(p1, iLBExpeditionBossBase, expeditBossState);
 			}
 			else
 			{
-				m_underBattle.UpdateBossCrusadeInfo(_1, iLBExpeditionBossBase, expeditBossState);
+				m_underBattle.UpdateBossCrusadeInfo(p1, iLBExpeditionBossBase, expeditBossState);
 			}
-			m_playerPanel.ShowPlayers(_1);
+			m_playerPanel.ShowPlayers(p1);
 		}
 	}
 
-	public void ShowRewardPanel(List<BagItem> _1)
+	public void ShowRewardPanel(List<BagItem> p1)
 	{
-		m_complete.GetComponent<GuildExpeditCompletePanel>().ShowCompleteInfo(m_bossInfo, _1);
+		m_complete.GetComponent<GuildExpeditCompletePanel>().ShowCompleteInfo(m_bossInfo, p1);
 	}
 
 	public void Close()
 	{
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, false, true);
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: false);
 		CancelInvoke();
 	}
 
 	private void UpdateTime()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (m_bossInfo != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024mxd() != null && projectUPlayerContext.GamePlayer._0024mxd()._0024rAC() != null)
+		if (m_bossInfo != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024oyd() != null && projectUPlayerContext.GamePlayer._0024oyd()._0024mBC() != null)
 		{
-			ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC()._0024AAC(m_bossInfo.ID);
+			ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024oyd()._0024mBC()._0024VbC(m_bossInfo.ID);
 			if (iLBExpeditionBossBase != null)
 			{
-				string text = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024VaC() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
-				string text2 = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024waC() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
+				string text = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024QbC() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
+				string p = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024rbC() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
 				m_combatTimeTxt.text = text;
-				m_underBattle.UpdateTime(text2);
+				m_underBattle.UpdateTime(p);
 			}
 		}
 	}
@@ -239,21 +239,21 @@ public class GuildExpeditUIControllerNew : UIControllerBase
 
 	private void OnBossItemPreviewBtnClick()
 	{
-		m_bossItemPreview.gameObject.SetActiveSafely(_1: true);
+		m_bossItemPreview.gameObject.SetActiveSafely(p2: true);
 		m_bossItemPreview.ShowRewardPreview(m_bossInfo);
 	}
 
 	private void OnFightInfoBtnClick()
 	{
-		m_fightInfoPanel.SetActiveSafely(_1: true);
+		m_fightInfoPanel.SetActiveSafely(p2: true);
 		m_fightInfoPanel.UpdateDynamicInfo(m_bossInfo);
 	}
 
-	private void OnPlayerItemClick(GuildMemberInfo _1)
+	private void OnPlayerItemClick(GuildMemberInfo p1)
 	{
 		if (EventOnItemClick != null)
 		{
-			EventOnItemClick(_1);
+			EventOnItemClick(p1);
 		}
 	}
 }

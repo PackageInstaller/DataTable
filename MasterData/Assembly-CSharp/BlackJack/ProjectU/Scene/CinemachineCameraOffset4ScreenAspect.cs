@@ -27,14 +27,14 @@ public class CinemachineCameraOffset4ScreenAspect : CinemachineExtension
 		ConnectToVcam(connect: true);
 	}
 
-	protected override void PostPipelineStageCallback(CinemachineVirtualCameraBase _1, CinemachineCore.Stage _1, ref CameraState _1, float _1)
+	protected override void PostPipelineStageCallback(CinemachineVirtualCameraBase p1, CinemachineCore.Stage p2, ref CameraState p3, float p4)
 	{
-		if (!(CinemachineVirtualCamera == null) && !(CinemachineVirtualCamera.m_Lens.Aspect > m_enableAspectValue) && _1 == CinemachineCore.Stage.Aim)
+		if (!(CinemachineVirtualCamera == null) && !(CinemachineVirtualCamera.m_Lens.Aspect > m_enableAspectValue) && p2 == CinemachineCore.Stage.Aim)
 		{
-			Vector3 vector = _1.FinalOrientation * m_positionOffset;
-			_1.ReferenceLookAt += vector;
-			_1.PositionCorrection += vector;
-			_1.OrientationCorrection = Quaternion.Euler(_1.OrientationCorrection.eulerAngles + m_rotationOffset);
+			Vector3 vector = p3.FinalOrientation * m_positionOffset;
+			p3.ReferenceLookAt += vector;
+			p3.PositionCorrection += vector;
+			p3.OrientationCorrection = Quaternion.Euler(p3.OrientationCorrection.eulerAngles + m_rotationOffset);
 		}
 	}
 }

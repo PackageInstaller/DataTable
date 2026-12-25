@@ -58,67 +58,67 @@ public class AudioPlayUtility
 		return GameManager.Instance == null || GameManager.Instance.AudioManager == null;
 	}
 
-	public static uint PlaySoundIndependently(string _1)
+	public static uint PlaySoundIndependently(string p1)
 	{
-		if (IsEmpty() || string.IsNullOrEmpty(_1))
+		if (IsEmpty() || string.IsNullOrEmpty(p1))
 		{
 			return 0u;
 		}
-		return WwiseAudioManager.PlaySound(_1, (GameObject)null, 0, 0u, (Action)null);
+		return WwiseAudioManager.PlaySound(p1, (GameObject)null, 0, 0u, (Action)null);
 	}
 
-	public static uint PlayUISound(string _1, GameObject _1 = null)
+	public static uint PlayUISound(string p1, GameObject p2 = null)
 	{
 		if (IsEmpty())
 		{
 			return 0u;
 		}
-		return WwiseAudioManager.PlayUISound(_1, _1);
+		return WwiseAudioManager.PlayUISound(p1, p2);
 	}
 
-	public static uint PlaySpeechSound(string _1, Action _1 = null)
+	public static uint PlaySpeechSound(string p1, Action p2 = null)
 	{
 		if (IsEmpty())
 		{
 			return 0u;
 		}
-		return WwiseAudioManager.PlayVoice(_1, null, _1);
+		return WwiseAudioManager.PlayVoice(p1, null, p2);
 	}
 
-	public static void PlayBackGroundMusic(string _1, bool _1 = true, bool _1 = true)
+	public static void PlayBackGroundMusic(string p1, bool p2 = true, bool p3 = true)
 	{
-		if (string.IsNullOrEmpty(_1) || IsEmpty() || _1 == GameManager.Instance.GameClientSetting.AudioSetting.WwiseBgmEnterEventName)
+		if (string.IsNullOrEmpty(p1) || IsEmpty() || p1 == GameManager.Instance.GameClientSetting.AudioSetting.WwiseBgmEnterEventName)
 		{
 			return;
 		}
-		if (_1 && m_backgroundMusicStack.Count > 0)
+		if (p2 && m_backgroundMusicStack.Count > 0)
 		{
 			m_backgroundMusicStack.Pop();
 		}
-		if (_1)
+		if (p3)
 		{
 			if (m_backgroundMusicStack.Count > 0)
 			{
-				if (_1 != m_backgroundMusicStack.Peek())
+				if (p1 != m_backgroundMusicStack.Peek())
 				{
-					m_backgroundMusicStack.Push(_1);
+					m_backgroundMusicStack.Push(p1);
 				}
 			}
 			else
 			{
-				m_backgroundMusicStack.Push(_1);
+				m_backgroundMusicStack.Push(p1);
 			}
 		}
-		WwiseAudioManager.PlayBackGroundMusic(_1);
-		Debug.Log("Audio: PlayMusic: " + _1 + "; MusicStack: " + string.Join("; ", m_backgroundMusicStack.ToArray()));
+		WwiseAudioManager.PlayBackGroundMusic(p1);
+		Debug.Log("Audio: PlayMusic: " + p1 + "; MusicStack: " + string.Join("; ", m_backgroundMusicStack.ToArray()));
 	}
 
-	public static void PlayUIMusic(string _1)
+	public static void PlayUIMusic(string p1)
 	{
-		if (!(_1 == GameManager.Instance.GameClientSetting.AudioSetting.WwiseBgmEnterEventName))
+		if (!(p1 == GameManager.Instance.GameClientSetting.AudioSetting.WwiseBgmEnterEventName))
 		{
-			m_backgroundMusicStack.Push(_1);
-			PlayBackGroundMusic(_1, false, false);
+			m_backgroundMusicStack.Push(p1);
+			PlayBackGroundMusic(p1, p2: false, p3: false);
 		}
 	}
 
@@ -136,9 +136,9 @@ public class AudioPlayUtility
 		}
 	}
 
-	public static void PlayDialogMusic(string _1)
+	public static void PlayDialogMusic(string p1)
 	{
-		PlayBackGroundMusic(_1, false, false);
+		PlayBackGroundMusic(p1, p2: false, p3: false);
 	}
 
 	public static void ExitCurrentDialogAndPlayLastMusic()
@@ -218,21 +218,21 @@ public class AudioPlayUtility
 		}
 	}
 
-	public static void Play3DSound(string _1, GameObject _1, List<AudioState> _1 = null)
+	public static void Play3DSound(string p1, GameObject p2, List<AudioState> p3 = null)
 	{
 		if (IsEmpty())
 		{
 			return;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
-			PlaySoundIndependently(_1);
+			PlaySoundIndependently(p1);
 			return;
 		}
-		WwiseAudioHelper orAddComponent = _1.GetOrAddComponent<WwiseAudioHelper>();
-		if (_1 != null)
+		WwiseAudioHelper orAddComponent = p2.GetOrAddComponent<WwiseAudioHelper>();
+		if (p3 != null)
 		{
-			foreach (AudioState item in _1)
+			foreach (AudioState item in p3)
 			{
 				if (item.IsValid)
 				{
@@ -240,26 +240,26 @@ public class AudioPlayUtility
 				}
 			}
 		}
-		orAddComponent.PlaySoundEvent(_1);
+		orAddComponent.PlaySoundEvent(p1);
 	}
 
-	public static void StopAudio(BlackJack.BJFramework.Runtime.AudioType _1, string _1 = "")
+	public static void StopAudio(BlackJack.BJFramework.Runtime.AudioType p1, string p2 = "")
 	{
 		if (!IsEmpty())
 		{
-			WwiseAudioManager.StopAudio(_1, _1);
+			WwiseAudioManager.StopAudio(p1, p2);
 		}
 	}
 
-	public static void Stop3DSound(string _1 = "", GameObject _1 = null, int _1 = 0)
+	public static void Stop3DSound(string p1 = "", GameObject p2 = null, int p3 = 0)
 	{
 		if (!IsEmpty())
 		{
-			WwiseAudioManager.StopSound(_1, _1, _1);
+			WwiseAudioManager.StopSound(p1, p2, p3);
 		}
 	}
 
-	public static uint PlayMusicGameMusic(string _1, AkCallbackManager.EventCallback _1)
+	public static uint PlayMusicGameMusic(string p1, AkCallbackManager.EventCallback p2)
 	{
 		if (IsEmpty())
 		{
@@ -269,14 +269,14 @@ public class AudioPlayUtility
 		{
 			WwiseAudioManager.StopPlayingID(m_musicGameMusicPlayingID);
 		}
-		AkCallbackManager.EventCallback eventCallback = (object in_cookie, AkCallbackType akCallbackType, AkCallbackInfo akCallbackInfo) =>
+		AkCallbackManager.EventCallback p3 = (object in_cookie, AkCallbackType akCallbackType, AkCallbackInfo akCallbackInfo) =>
 		{
 			switch (akCallbackType)
 			{
 			case AkCallbackType.AK_Marker:
-				if (akCallbackInfo is AkMarkerCallbackInfo in_info && _1 != null)
+				if (akCallbackInfo is AkMarkerCallbackInfo in_info && p2 != null)
 				{
-					_1(in_cookie, AkCallbackType.AK_Marker, in_info);
+					p2(in_cookie, AkCallbackType.AK_Marker, in_info);
 				}
 				break;
 			case AkCallbackType.AK_EndOfEvent:
@@ -288,7 +288,7 @@ public class AudioPlayUtility
 			}
 		};
 		PlayBackGroundMusic(WwiseBGMNoneEvent);
-		m_musicGameMusicPlayingID = WwiseAudioManager.PlaySound(_1, null, 0, 5u, eventCallback);
+		m_musicGameMusicPlayingID = WwiseAudioManager.PlaySound(p1, null, 0, 5u, p3);
 		return m_musicGameMusicPlayingID;
 	}
 
@@ -316,61 +316,61 @@ public class AudioPlayUtility
 		}
 	}
 
-	public static void SetMuteState(bool _1, bool _1, bool _1, bool _1)
+	public static void SetMuteState(bool p1, bool p2, bool p3, bool p4)
 	{
 		if (!IsEmpty())
 		{
-			WwiseAudioManager.SetMuteState(_1, _1, _1, _1);
+			WwiseAudioManager.SetMuteState(p1, p2, p3, p4);
 		}
 	}
 
-	public static void SetVolume(BlackJack.BJFramework.Runtime.AudioType _1, float _1)
+	public static void SetVolume(BlackJack.BJFramework.Runtime.AudioType p1, float p2)
 	{
 		if (!IsEmpty())
 		{
-			WwiseAudioManager.SetVolume(_1, _1);
+			WwiseAudioManager.SetVolume(p1, p2);
 		}
 	}
 
-	public static void SetRTPC(string _1, float _1, GameObject _1 = null)
+	public static void SetRTPC(string p1, float p2, GameObject p3 = null)
 	{
 		if (AudioManager4Wwise.Instance != null)
 		{
-			AudioManager4Wwise.Instance.SetSoundParameter(_1, _1, _1);
+			AudioManager4Wwise.Instance.SetSoundParameter(p1, p2, p3);
 		}
 	}
 
-	public static bool ExecuteActionOnPlayingID(AkActionOnEventType _1, uint _1, int _1 = 0)
+	public static bool ExecuteActionOnPlayingID(AkActionOnEventType p1, uint p2, int p3 = 0)
 	{
 		if (IsEmpty())
 		{
 			return false;
 		}
-		WwiseAudioManager.ExecuteActionOnPlayingID(_1, _1, _1);
+		WwiseAudioManager.ExecuteActionOnPlayingID(p1, p2, p3);
 		return true;
 	}
 
-	public static void Set3DListener(Vector3 _1, Quaternion _1)
+	public static void Set3DListener(Vector3 p1, Quaternion p2)
 	{
 		if (!IsEmpty())
 		{
-			WwiseAudioManager.UpdateAudioListenerLocation(_1, _1);
+			WwiseAudioManager.UpdateAudioListenerLocation(p1, p2);
 		}
 	}
 
-	public static float GetEventLength(string _1)
+	public static float GetEventLength(string p1)
 	{
 		if (IsEmpty())
 		{
 			return 0f;
 		}
-		return WwiseAudioManager.GetEventLength(_1);
+		return WwiseAudioManager.GetEventLength(p1);
 	}
 
-	public static AudioState GetAudioState4ActorSign(ActorSign _1)
+	public static AudioState GetAudioState4ActorSign(ActorSign p1)
 	{
 		AudioState result = default;
-		switch (_1)
+		switch (p1)
 		{
 		case ActorSign.ActorSign_Fire:
 			result.Group = "attribute";
@@ -404,10 +404,10 @@ public class AudioPlayUtility
 		return result;
 	}
 
-	public static AudioState GetAudioState4ActorBody(CharBodyType _1)
+	public static AudioState GetAudioState4ActorBody(CharBodyType p1)
 	{
 		AudioState result = default;
-		switch (_1)
+		switch (p1)
 		{
 		case CharBodyType.CharBodyType_Light:
 			result.Group = "strength";
@@ -429,10 +429,10 @@ public class AudioPlayUtility
 		return result;
 	}
 
-	public static AudioState GetAudioState4ActorFoot(CharFootType _1)
+	public static AudioState GetAudioState4ActorFoot(CharFootType p1)
 	{
 		AudioState result = default;
-		switch (_1)
+		switch (p1)
 		{
 		case CharFootType.CharFootType_Fabric:
 			result.Group = "shoes";
@@ -452,10 +452,10 @@ public class AudioPlayUtility
 		return result;
 	}
 
-	public static AudioState GetAudioState4ActorAction(int _1)
+	public static AudioState GetAudioState4ActorAction(int p1)
 	{
 		AudioState result = default;
-		switch (_1)
+		switch (p1)
 		{
 		case 1:
 			result.Group = "action";
@@ -485,10 +485,10 @@ public class AudioPlayUtility
 		return result;
 	}
 
-	public static AudioState GetAudioState4GridType(GridType _1)
+	public static AudioState GetAudioState4GridType(GridType p1)
 	{
 		AudioState result = default;
-		if (_1 == GridType.GridType_Grass)
+		if (p1 == GridType.GridType_Grass)
 		{
 			result.Name = "grass";
 			result.Group = "texture";
@@ -501,31 +501,31 @@ public class AudioPlayUtility
 		return result;
 	}
 
-	public static AudioState GetAudioState4ActorSignRelation(int _1)
+	public static AudioState GetAudioState4ActorSignRelation(int p1)
 	{
 		AudioState result = new AudioState
 		{
 			Group = "atk_status",
 			Name = "draw"
 		};
-		if (_1 > 0)
+		if (p1 > 0)
 		{
 			result.Name = "suppress";
 		}
-		else if (_1 < 0)
+		else if (p1 < 0)
 		{
 			result.Name = "block";
 		}
 		return result;
 	}
 
-	public static AudioState GetAudioState4ActorAttackAngle(AttackAngleType _1)
+	public static AudioState GetAudioState4ActorAttackAngle(AttackAngleType p1)
 	{
 		AudioState result = new AudioState
 		{
 			Group = "atk_angle"
 		};
-		switch (_1)
+		switch (p1)
 		{
 		case AttackAngleType.AttackAngleType_Slash:
 			result.Name = "slash";
@@ -537,13 +537,13 @@ public class AudioPlayUtility
 		return result;
 	}
 
-	public static AudioState GetAudioState4ActorAttackStrength(AttackStrengthType _1)
+	public static AudioState GetAudioState4ActorAttackStrength(AttackStrengthType p1)
 	{
 		AudioState result = new AudioState
 		{
 			Group = "strength"
 		};
-		switch (_1)
+		switch (p1)
 		{
 		case AttackStrengthType.AttackStrengthType_Lit:
 			result.Name = "lit";
@@ -558,9 +558,9 @@ public class AudioPlayUtility
 		return result;
 	}
 
-	public static AudioState GetAudioState4ActorWeapon(WeaponType _1)
+	public static AudioState GetAudioState4ActorWeapon(WeaponType p1)
 	{
-		string text = _1.ToString().ToLower();
+		string text = p1.ToString().ToLower();
 		return new AudioState
 		{
 			Group = "type_weapon",

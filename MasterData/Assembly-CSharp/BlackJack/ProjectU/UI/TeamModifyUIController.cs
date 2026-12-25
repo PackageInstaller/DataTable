@@ -101,7 +101,7 @@ public class TeamModifyUIController : UIControllerBase
 		}
 		m_rangeMinCtrl.UpdateView(m_levelStrList);
 		m_rangeMaxCtrl.UpdateView(m_levelStrList);
-		m_rangeMaxCtrl.SnapLast(_1: false);
+		m_rangeMaxCtrl.SnapLast(p1: false);
 		m_allToggle.Initlize();
 		m_friendToggle.Initlize();
 		m_inviteToggle.Initlize();
@@ -109,7 +109,7 @@ public class TeamModifyUIController : UIControllerBase
 		m_rightToggleGroup.UpdateToggleList(new CommonStateToggleUIController[3] { m_allToggle, m_friendToggle, m_inviteToggle });
 	}
 
-	public void UpdateView(UnchartedGroupInfo _1, UnchartedGroupItemInfo _1)
+	public void UpdateView(UnchartedGroupInfo p1, UnchartedGroupItemInfo p2)
 	{
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 		m_groupInfoList.Clear();
@@ -124,7 +124,7 @@ public class TeamModifyUIController : UIControllerBase
 				}
 			}
 		}
-		int num = m_groupInfoList.IndexOf(_1);
+		int num = m_groupInfoList.IndexOf(p1);
 		if (num < 0)
 		{
 			num = 0;
@@ -134,15 +134,15 @@ public class TeamModifyUIController : UIControllerBase
 			m_groupStrList.Add(groupInfo.name);
 		}
 		m_levelGroupCtrl.UpdateView(m_groupStrList);
-		m_levelGroupCtrl.Snap(num, _1: false);
+		m_levelGroupCtrl.Snap(num, p2: false);
 		m_groupStrList.Clear();
-		m_rightToggleGroup.Select(0, _1: true);
-		int num2 = m_groupItemInfoList.IndexOf(_1);
+		m_rightToggleGroup.Select(0, p2: true);
+		int num2 = m_groupItemInfoList.IndexOf(p2);
 		if (num2 < 0)
 		{
 			num2 = 0;
 		}
-		m_levelGroupItemCtrl.Snap(num2, _1: true);
+		m_levelGroupItemCtrl.Snap(num2, p2: true);
 	}
 
 	private void OnCloseBtnClicked()
@@ -178,9 +178,9 @@ public class TeamModifyUIController : UIControllerBase
 		}
 	}
 
-	private void OnGroupIndexChanged(int _1)
+	private void OnGroupIndexChanged(int p1)
 	{
-		m_selectedGroupInfo = m_groupInfoList.GetValueSafely(_1);
+		m_selectedGroupInfo = m_groupInfoList.GetValueSafely(p1);
 		m_groupItemInfoList.Clear();
 		foreach (UnchartedGroupItemInfo itemInfo in m_selectedGroupInfo.itemInfoList)
 		{
@@ -194,37 +194,37 @@ public class TeamModifyUIController : UIControllerBase
 			m_itemStrList.Add(groupItemInfo.level.ToString());
 		}
 		m_levelGroupItemCtrl.UpdateView(m_itemStrList);
-		m_levelGroupItemCtrl.SnapFirst(_1: true);
+		m_levelGroupItemCtrl.SnapFirst(p1: true);
 		m_itemStrList.Clear();
 	}
 
-	private void OnGroupItemIndexChanged(int _1)
+	private void OnGroupItemIndexChanged(int p1)
 	{
 		m_selectedGroupItemInfo = null;
 		if (m_selectedGroupInfo != null)
 		{
-			m_selectedGroupItemInfo = m_selectedGroupInfo.itemInfoList.GetValueSafely(_1);
+			m_selectedGroupItemInfo = m_selectedGroupInfo.itemInfoList.GetValueSafely(p1);
 		}
 	}
 
-	private void OnRangeMinIndexChanged(int _1)
+	private void OnRangeMinIndexChanged(int p1)
 	{
-		m_selectedMinLevel = _1 + LevelExpUtility.minPlayerLevel;
+		m_selectedMinLevel = p1 + LevelExpUtility.minPlayerLevel;
 	}
 
-	private void OnRangeMaxIndexChanged(int _1)
+	private void OnRangeMaxIndexChanged(int p1)
 	{
-		m_selectedMaxLevel = _1 + LevelExpUtility.minPlayerLevel;
+		m_selectedMaxLevel = p1 + LevelExpUtility.minPlayerLevel;
 	}
 
-	private void OnSelectionChanged(int _1)
+	private void OnSelectionChanged(int p1)
 	{
-		m_selectedToggleIndex = (EToggleIndex)_1;
+		m_selectedToggleIndex = (EToggleIndex)p1;
 	}
 
 	private void HandleClose()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			if (actionOnCloseEnd != null)
 			{

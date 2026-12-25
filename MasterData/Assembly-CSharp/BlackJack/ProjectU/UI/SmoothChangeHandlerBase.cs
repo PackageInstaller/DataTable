@@ -9,11 +9,11 @@ public abstract class SmoothChangeHandlerBase : MonoBehaviour
 	[Range(0f, 1f)]
 	public float m_progress;
 
-	public void SetProgress(float _1)
+	public void SetProgress(float p1)
 	{
-		m_progress = _1;
+		m_progress = p1;
 		OnChangeProgress(m_changeCurve.Evaluate(Mathf.Clamp01(m_progress)));
 	}
 
-	protected abstract void OnChangeProgress(float _1);
+	protected abstract void OnChangeProgress(float p1);
 }

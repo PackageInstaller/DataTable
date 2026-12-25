@@ -8,9 +8,9 @@ public class FengShenSelectFaBaoNetTask : NetWorkTaskBase<FengShenSelectFaBaoNet
 {
 	private List<int> m_selectedFaBaoList;
 
-	public FengShenSelectFaBaoNetTask(List<int> _1)
+	public FengShenSelectFaBaoNetTask(List<int> p1)
 	{
-		m_selectedFaBaoList = _1;
+		m_selectedFaBaoList = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -40,9 +40,9 @@ public class FengShenSelectFaBaoNetTask : NetWorkTaskBase<FengShenSelectFaBaoNet
 		}
 	}
 
-	private void OnFengShenSelectFaBao(int _1)
+	private void OnFengShenSelectFaBao(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -55,17 +55,17 @@ public class ProjectUGameLauncher : MonoBehaviour
 		CommonUIController.StaticLateUpdate();
 	}
 
-	private void OnApplicationFocus(bool _1)
+	private void OnApplicationFocus(bool p1)
 	{
-		Debug.Log($"ProjectUGameLauncher.OnApplicationFocus {_1}");
+		Debug.Log($"ProjectUGameLauncher.OnApplicationFocus {p1}");
 		if (GameManager.Instance != null)
 		{
 			if (m_gameManager != null)
 			{
-				m_gameManager.OnApplicationFocus(_1);
+				m_gameManager.OnApplicationFocus(p1);
 			}
 			ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-			if (_1)
+			if (p1)
 			{
 				projectUPlayerContext?.OnApplicationFocusNtf();
 				return;
@@ -75,15 +75,15 @@ public class ProjectUGameLauncher : MonoBehaviour
 		}
 	}
 
-	private void OnApplicationPause(bool _1)
+	private void OnApplicationPause(bool p1)
 	{
-		Debug.Log($"ProjectUGameLauncher.OnApplicationPause {_1}");
+		Debug.Log($"ProjectUGameLauncher.OnApplicationPause {p1}");
 		if (GameManager.Instance == null)
 		{
 			return;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1)
+		if (p1)
 		{
 			m_pauseTime = DateTime.Now;
 			if (projectUPlayerContext != null)

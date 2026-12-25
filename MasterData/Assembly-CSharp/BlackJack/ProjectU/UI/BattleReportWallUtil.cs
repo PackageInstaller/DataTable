@@ -30,60 +30,60 @@ public static class BattleReportWallUtil
 
 	private static ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public static bool IsBattleReportOpen(bool _1 = false)
+	public static bool IsBattleReportOpen(bool p1 = false)
 	{
 		bool result = true;
-		if (!PlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_BattleReportWall, out var _))
+		if (!PlayerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_BattleReportWall, out var _))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_BattleReportWall);
 			}
 			result = false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_BattleReport, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_BattleReport, p1))
 		{
 			result = false;
 		}
 		return result;
 	}
 
-	public static void IsShowBattleReportRedPoint(Action<bool> _1)
+	public static void IsShowBattleReportRedPoint(Action<bool> p1)
 	{
 		if (!IsBattleReportOpen())
 		{
-			_1(obj: false);
+			p1(obj: false);
 			return;
 		}
-		DateTime thisWeekTime = UnnaturalTimeCalculator._0024xMb(DateTime.Now).AddDays(-7.0);
-		int _2 = 0;
-		int _3 = 0;
-		int _4 = 0;
-		PlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BattleReportWall, 0, out _2);
-		PlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BattleReportWall, 1, out _3);
-		PlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BattleReportWall, 2, out _4);
-		if (thisWeekTime.Year <= _2 || thisWeekTime.Month <= _3 || thisWeekTime.Day <= _4)
+		DateTime thisWeekTime = UnnaturalTimeCalculator._0024dNb(DateTime.Now).AddDays(-7.0);
+		int p2 = 0;
+		int p3 = 0;
+		int p4 = 0;
+		PlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BattleReportWall, 0, out p2);
+		PlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BattleReportWall, 1, out p3);
+		PlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BattleReportWall, 2, out p4);
+		if (thisWeekTime.Year <= p2 || thisWeekTime.Month <= p3 || thisWeekTime.Day <= p4)
 		{
-			_1(obj: false);
+			p1(obj: false);
 			return;
 		}
 		if (m_lastWeeklyUpdateTime != DateTime.MinValue && m_lastRefreshWeekTime == thisWeekTime)
 		{
-			int _5 = 0;
-			int _6 = 0;
-			int _7 = 0;
-			PlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BattleReportWall, 3, out _5);
-			PlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BattleReportWall, 4, out _6);
-			PlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BattleReportWall, 5, out _7);
-			if (m_lastWeeklyUpdateTime.Year != _5 || m_lastWeeklyUpdateTime.Month != _6 || m_lastWeeklyUpdateTime.Day != _7)
+			int p5 = 0;
+			int p6 = 0;
+			int p7 = 0;
+			PlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BattleReportWall, 3, out p5);
+			PlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BattleReportWall, 4, out p6);
+			PlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BattleReportWall, 5, out p7);
+			if (m_lastWeeklyUpdateTime.Year != p5 || m_lastWeeklyUpdateTime.Month != p6 || m_lastWeeklyUpdateTime.Day != p7)
 			{
-				_1(obj: true);
+				p1(obj: true);
 				return;
 			}
 		}
 		else
 		{
-			BattleReportWallNetTask netTask = new BattleReportWallNetTask(_1: false);
+			BattleReportWallNetTask netTask = new BattleReportWallNetTask(p1: false);
 			bool result = true;
 			netTask.EventOnStop += (Task task) =>
 			{
@@ -96,53 +96,53 @@ public static class BattleReportWallUtil
 				{
 					m_lastWeeklyUpdateTime = netTask.WeeklyReportUpdateTime;
 					m_lastRefreshWeekTime = thisWeekTime;
-					int _8 = 0;
-					int _9 = 0;
-					int _10 = 0;
-					PlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BattleReportWall, 3, out _8);
-					PlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BattleReportWall, 4, out _9);
-					PlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BattleReportWall, 5, out _10);
-					if (m_lastWeeklyUpdateTime.Year != _8 || m_lastWeeklyUpdateTime.Month != _9 || m_lastWeeklyUpdateTime.Day != _10)
+					int p8 = 0;
+					int p9 = 0;
+					int p10 = 0;
+					PlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BattleReportWall, 3, out p8);
+					PlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BattleReportWall, 4, out p9);
+					PlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BattleReportWall, 5, out p10);
+					if (m_lastWeeklyUpdateTime.Year != p8 || m_lastWeeklyUpdateTime.Month != p9 || m_lastWeeklyUpdateTime.Day != p10)
 					{
 						result = true;
 					}
 				}
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1(result);
+					p1(result);
 				}
 			};
 			netTask.Start();
 		}
-		_1(obj: false);
+		p1(obj: false);
 	}
 
-	public static void SetBattleReportView(DateTime _1)
+	public static void SetBattleReportView(DateTime p1)
 	{
-		DateTime dateTime = UnnaturalTimeCalculator._0024xMb(DateTime.Now).AddDays(-7.0);
-		PlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_BattleReportWall, 0);
-		PlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_BattleReportWall, 1);
-		PlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_BattleReportWall, 2);
-		PlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BattleReportWall, 0, dateTime.Year);
-		PlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BattleReportWall, 1, dateTime.Month);
-		PlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BattleReportWall, 2, dateTime.Day);
-		PlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_BattleReportWall, 3);
-		PlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_BattleReportWall, 4);
-		PlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_BattleReportWall, 5);
-		PlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BattleReportWall, 3, _1.Year);
-		PlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BattleReportWall, 4, _1.Month);
-		PlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BattleReportWall, 5, _1.Day);
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_BATTLEREPORTWALL, 0);
+		DateTime dateTime = UnnaturalTimeCalculator._0024dNb(DateTime.Now).AddDays(-7.0);
+		PlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_BattleReportWall, 0);
+		PlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_BattleReportWall, 1);
+		PlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_BattleReportWall, 2);
+		PlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_BattleReportWall, 0, dateTime.Year);
+		PlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_BattleReportWall, 1, dateTime.Month);
+		PlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_BattleReportWall, 2, dateTime.Day);
+		PlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_BattleReportWall, 3);
+		PlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_BattleReportWall, 4);
+		PlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_BattleReportWall, 5);
+		PlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_BattleReportWall, 3, p1.Year);
+		PlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_BattleReportWall, 4, p1.Month);
+		PlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_BattleReportWall, 5, p1.Day);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_BATTLEREPORTWALL, 0);
 	}
 
-	public static void GetPlayerName(ulong _1, ref string _1, ref string _1)
+	public static void GetPlayerName(ulong p1, ref string p2, ref string p3)
 	{
-		Random random = new Random((int)_1);
+		Random random = new Random((int)p1);
 		Dictionary<int, ConfigDataBattleReportWallPlayerName> allConfigDataBattleReportWallPlayerName = ConfigDataLoader.Instance.GetAllConfigDataBattleReportWallPlayerName();
 		if (allConfigDataBattleReportWallPlayerName == null || allConfigDataBattleReportWallPlayerName.Count <= 0)
 		{
-			_1 = string.Empty;
-			_1 = string.Empty;
+			p2 = string.Empty;
+			p3 = string.Empty;
 			return;
 		}
 		int num = random.Next(0, allConfigDataBattleReportWallPlayerName.Count - 1);
@@ -151,7 +151,7 @@ public static class BattleReportWallUtil
 		{
 			num2 = random.Next(0, allConfigDataBattleReportWallPlayerName.Count - 1);
 		}
-		_1 = ConfigDataUtils._0024MGb(allConfigDataBattleReportWallPlayerName.get_Item(num).NameStrKey);
-		_1 = ConfigDataUtils._0024MGb(allConfigDataBattleReportWallPlayerName.get_Item(num2).NameStrKey);
+		p2 = ConfigDataUtils._0024Shb(allConfigDataBattleReportWallPlayerName.get_Item(num).NameStrKey);
+		p3 = ConfigDataUtils._0024Shb(allConfigDataBattleReportWallPlayerName.get_Item(num2).NameStrKey);
 	}
 }

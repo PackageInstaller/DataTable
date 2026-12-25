@@ -18,12 +18,12 @@ public class PlayerCardReportItem2UIController : PlayerCardReportItemUIControlle
 		m_showButton.onClick.AddListener(OnShowClick);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
 		CommonUIStateController component = m_showButton.GetComponent<CommonUIStateController>();
 		if (component != null)
 		{
-			component.SetToUIStateExtra(_1 ? "Activate" : "Inactivate");
+			component.SetToUIStateExtra(p1 ? "Activate" : "Inactivate");
 		}
 	}
 

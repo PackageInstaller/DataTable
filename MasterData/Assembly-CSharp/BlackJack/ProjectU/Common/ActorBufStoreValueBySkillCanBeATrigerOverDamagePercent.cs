@@ -4,11 +4,11 @@ using ProjectU.LogicBase.Common;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorBufStoreValueBySkillCanBeATrigerOverDamagePercent(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufBase(_1, _1, _1, _1), IActorBufStoreValue, IActorBufOverDamage
+public class ActorBufStoreValueBySkillCanBeATrigerOverDamagePercent(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufBase(p1, p2, p3, p4), IActorBufStoreValue, IActorBufOverDamage
 {
 	protected readonly ActorBufStoreValue m_bufStoreValue = new ActorBufStoreValue();
 
-	private int _0024Ij;
+	private int _0024jj;
 
 	protected int StoreCurrent
 	{
@@ -22,101 +22,101 @@ public class ActorBufStoreValueBySkillCanBeATrigerOverDamagePercent(int _1, Conf
 		}
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		base._0024HkC();
-		_0024Zs();
+		base._0024flC();
+		_0024AS();
 	}
 
-	public override void _0024SkC(ActorBufBase _1)
+	public override void _0024qlC(ActorBufBase p1)
 	{
-		base._0024SkC(_1);
-		if (_1 is ActorBufStoreValueBySkillCanBeATrigerOverDamagePercent actorBufStoreValueBySkillCanBeATrigerOverDamagePercent)
+		base._0024qlC(p1);
+		if (p1 is ActorBufStoreValueBySkillCanBeATrigerOverDamagePercent actorBufStoreValueBySkillCanBeATrigerOverDamagePercent)
 		{
-			m_bufStoreValue._0024Ys(actorBufStoreValueBySkillCanBeATrigerOverDamagePercent.m_bufStoreValue);
+			m_bufStoreValue._0024Zs(actorBufStoreValueBySkillCanBeATrigerOverDamagePercent.m_bufStoreValue);
 		}
-		int num = _0024BS();
-		this._0024hU(num);
+		int p2 = _0024CS();
+		this._0024IU(p2);
 	}
 
-	public override void _0024CKC(BattleActorChar _1)
+	public override void _0024aLC(BattleActorChar p1)
 	{
-		base._0024CKC(_1);
-		_0024cS();
+		base._0024aLC(p1);
+		_0024dS();
 	}
 
-	protected void _0024Zs()
+	protected void _0024AS()
 	{
-		switch (_0024AS())
+		switch (_0024BS())
 		{
 		case 0:
-			_0024Ij = (int)(long)(new Fix64(_0024bS()) / Formula.Fix64_10000 * new Fix64(m_owner._0024zFC()));
+			_0024jj = (int)(long)(new Fix64(_0024cS()) / Formula.Fix64_10000 * new Fix64(m_owner._0024UGC()));
 			break;
 		case -1:
-			_0024Ij = int.MaxValue;
+			_0024jj = int.MaxValue;
 			break;
 		default:
-			_0024Ij = 0;
+			_0024jj = 0;
 			break;
 		}
-	}
-
-	protected int _0024aS()
-	{
-		return m_confInfo.FuncParams.get_Item(0);
-	}
-
-	protected int _0024AS()
-	{
-		return m_confInfo.FuncParams.get_Item(1);
 	}
 
 	protected int _0024bS()
 	{
-		return m_confInfo.FuncParams.get_Item(2);
+		return m_confInfo.FuncParams.get_Item(0);
 	}
 
 	protected int _0024BS()
 	{
+		return m_confInfo.FuncParams.get_Item(1);
+	}
+
+	protected int _0024cS()
+	{
+		return m_confInfo.FuncParams.get_Item(2);
+	}
+
+	protected int _0024CS()
+	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected void _0024cS()
+	protected void _0024dS()
 	{
-		ActorBufBase actorBufBase = m_owner._0024mgC(_0024BS());
+		ActorBufBase actorBufBase = m_owner._0024ihC(_0024CS());
 		if (actorBufBase != null)
 		{
-			m_owner._0024rab(m_owner, actorBufBase, _0024NmC());
+			m_owner._0024VAb(m_owner, actorBufBase, _0024lnC());
 		}
 	}
 
-	public ActorBufStoreValue _0024NmC()
+	public ActorBufStoreValue _0024lnC()
 	{
 		return m_bufStoreValue;
 	}
 
-	public void _0024BMC(int _1, DamageInfo _1)
+	public void _0024znC(int p1, DamageInfo p2)
 	{
-		if (_1 <= 0 || StoreCurrent > _0024Ij)
+		if (p1 <= 0 || StoreCurrent > _0024jj)
 		{
 			return;
 		}
-		if (_1 != null && _1.m_sourceInfo != null && _1.m_sourceInfo.m_srcType == DamageSourceType.Skill)
+		if (p2 != null && p2.m_sourceInfo != null && p2.m_sourceInfo.m_srcType == DamageSourceType.Skill)
 		{
-			int srcParam = _1.m_sourceInfo.m_srcParam1;
+			int srcParam = p2.m_sourceInfo.m_srcParam1;
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(srcParam);
 			if (configDataSkillInfo == null || !configDataSkillInfo.CanBeATrigerSrc)
 			{
 				return;
 			}
 		}
-		Fix64 fix = new Fix64(_1) * (new Fix64(_0024aS()) / Formula.Fix64_10000);
+		Fix64 fix = new Fix64(p1) * (new Fix64(_0024bS()) / Formula.Fix64_10000);
 		if (fix < Fix64.One)
 		{
 			fix = Fix64.One;
 		}
 		StoreCurrent += (int)(long)fix;
-		StoreCurrent = ((StoreCurrent > _0024Ij) ? _0024Ij : StoreCurrent);
-		_0024cS();
+		StoreCurrent = ((StoreCurrent > _0024jj) ? _0024jj : StoreCurrent);
+		_0024dS();
 	}
 }

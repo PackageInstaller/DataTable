@@ -226,24 +226,24 @@ public sealed class ProTearlessGateGameInfo : IMessage<ProTearlessGateGameInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateGameInfo(ProTearlessGateGameInfo _1)
+	public ProTearlessGateGameInfo(ProTearlessGateGameInfo p1)
 		: this()
 	{
-		GameConfId_ = _1.GameConfId_;
-		CurLevelIndex_ = _1.CurLevelIndex_;
-		LevelInfos_ = _1.LevelInfos_.Clone();
-		Level_ = _1.Level_;
-		TotalLevel_ = _1.TotalLevel_;
-		FatigueValue_ = _1.FatigueValue_;
-		MaxFatigueValue_ = _1.MaxFatigueValue_;
-		DeadCharIds_ = _1.DeadCharIds_.Clone();
-		UsedBattleActiveItems_ = _1.UsedBattleActiveItems_.Clone();
-		StatInfo_ = ((_1.StatInfo_ != null) ? _1.StatInfo_.Clone() : null);
-		LevelStatInfo_ = _1.LevelStatInfo_.Clone();
-		ResidentShopInfo_ = ((_1.ResidentShopInfo_ != null) ? _1.ResidentShopInfo_.Clone() : null);
-		UsedFaBaoList_ = _1.UsedFaBaoList_.Clone();
-		FabaoEnergy_ = _1.FabaoEnergy_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GameConfId_ = p1.GameConfId_;
+		CurLevelIndex_ = p1.CurLevelIndex_;
+		LevelInfos_ = p1.LevelInfos_.Clone();
+		Level_ = p1.Level_;
+		TotalLevel_ = p1.TotalLevel_;
+		FatigueValue_ = p1.FatigueValue_;
+		MaxFatigueValue_ = p1.MaxFatigueValue_;
+		DeadCharIds_ = p1.DeadCharIds_.Clone();
+		UsedBattleActiveItems_ = p1.UsedBattleActiveItems_.Clone();
+		StatInfo_ = ((p1.StatInfo_ != null) ? p1.StatInfo_.Clone() : null);
+		LevelStatInfo_ = p1.LevelStatInfo_.Clone();
+		ResidentShopInfo_ = ((p1.ResidentShopInfo_ != null) ? p1.ResidentShopInfo_.Clone() : null);
+		UsedFaBaoList_ = p1.UsedFaBaoList_.Clone();
+		FabaoEnergy_ = p1.FabaoEnergy_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -253,79 +253,79 @@ public sealed class ProTearlessGateGameInfo : IMessage<ProTearlessGateGameInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateGameInfo);
+		return Equals(p1 as ProTearlessGateGameInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateGameInfo _1)
+	public bool Equals(ProTearlessGateGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GameConfId != _1.GameConfId)
+		if (GameConfId != p1.GameConfId)
 		{
 			return false;
 		}
-		if (CurLevelIndex != _1.CurLevelIndex)
+		if (CurLevelIndex != p1.CurLevelIndex)
 		{
 			return false;
 		}
-		if (!LevelInfos_.Equals(_1.LevelInfos_))
+		if (!LevelInfos_.Equals(p1.LevelInfos_))
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (TotalLevel != _1.TotalLevel)
+		if (TotalLevel != p1.TotalLevel)
 		{
 			return false;
 		}
-		if (FatigueValue != _1.FatigueValue)
+		if (FatigueValue != p1.FatigueValue)
 		{
 			return false;
 		}
-		if (MaxFatigueValue != _1.MaxFatigueValue)
+		if (MaxFatigueValue != p1.MaxFatigueValue)
 		{
 			return false;
 		}
-		if (!DeadCharIds_.Equals(_1.DeadCharIds_))
+		if (!DeadCharIds_.Equals(p1.DeadCharIds_))
 		{
 			return false;
 		}
-		if (!UsedBattleActiveItems_.Equals(_1.UsedBattleActiveItems_))
+		if (!UsedBattleActiveItems_.Equals(p1.UsedBattleActiveItems_))
 		{
 			return false;
 		}
-		if (!object.Equals(StatInfo, _1.StatInfo))
+		if (!object.Equals(StatInfo, p1.StatInfo))
 		{
 			return false;
 		}
-		if (!LevelStatInfo.Equals(_1.LevelStatInfo))
+		if (!LevelStatInfo.Equals(p1.LevelStatInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ResidentShopInfo, _1.ResidentShopInfo))
+		if (!object.Equals(ResidentShopInfo, p1.ResidentShopInfo))
 		{
 			return false;
 		}
-		if (!UsedFaBaoList_.Equals(_1.UsedFaBaoList_))
+		if (!UsedFaBaoList_.Equals(p1.UsedFaBaoList_))
 		{
 			return false;
 		}
-		if (FabaoEnergy != _1.FabaoEnergy)
+		if (FabaoEnergy != p1.FabaoEnergy)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -387,61 +387,61 @@ public sealed class ProTearlessGateGameInfo : IMessage<ProTearlessGateGameInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GameConfId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GameConfId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GameConfId);
 		}
 		if (CurLevelIndex != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CurLevelIndex);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CurLevelIndex);
 		}
-		LevelInfos_.WriteTo(_1, _repeated_LevelInfos_codec);
+		LevelInfos_.WriteTo(p1, _repeated_LevelInfos_codec);
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (TotalLevel != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(TotalLevel);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(TotalLevel);
 		}
 		if (FatigueValue != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FatigueValue);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FatigueValue);
 		}
 		if (MaxFatigueValue != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(MaxFatigueValue);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MaxFatigueValue);
 		}
-		DeadCharIds_.WriteTo(_1, _repeated_DeadCharIds_codec);
-		UsedBattleActiveItems_.WriteTo(_1, _repeated_UsedBattleActiveItems_codec);
+		DeadCharIds_.WriteTo(p1, _repeated_DeadCharIds_codec);
+		UsedBattleActiveItems_.WriteTo(p1, _repeated_UsedBattleActiveItems_codec);
 		if (StatInfo_ != null)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteMessage(StatInfo);
+			p1.WriteRawTag(82);
+			p1.WriteMessage(StatInfo);
 		}
-		LevelStatInfo_.WriteTo(_1, _map_LevelStatInfo_codec);
+		LevelStatInfo_.WriteTo(p1, _map_LevelStatInfo_codec);
 		if (ResidentShopInfo_ != null)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteMessage(ResidentShopInfo);
+			p1.WriteRawTag(98);
+			p1.WriteMessage(ResidentShopInfo);
 		}
-		UsedFaBaoList_.WriteTo(_1, _repeated_UsedFaBaoList_codec);
+		UsedFaBaoList_.WriteTo(p1, _repeated_UsedFaBaoList_codec);
 		if (FabaoEnergy != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(FabaoEnergy);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(FabaoEnergy);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -498,127 +498,127 @@ public sealed class ProTearlessGateGameInfo : IMessage<ProTearlessGateGameInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateGameInfo _1)
+	public void MergeFrom(ProTearlessGateGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.GameConfId != 0)
+		if (p1.GameConfId != 0)
 		{
-			GameConfId = _1.GameConfId;
+			GameConfId = p1.GameConfId;
 		}
-		if (_1.CurLevelIndex != 0)
+		if (p1.CurLevelIndex != 0)
 		{
-			CurLevelIndex = _1.CurLevelIndex;
+			CurLevelIndex = p1.CurLevelIndex;
 		}
-		LevelInfos_.Add(_1.LevelInfos_);
-		if (_1.Level != 0)
+		LevelInfos_.Add(p1.LevelInfos_);
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.TotalLevel != 0)
+		if (p1.TotalLevel != 0)
 		{
-			TotalLevel = _1.TotalLevel;
+			TotalLevel = p1.TotalLevel;
 		}
-		if (_1.FatigueValue != 0)
+		if (p1.FatigueValue != 0)
 		{
-			FatigueValue = _1.FatigueValue;
+			FatigueValue = p1.FatigueValue;
 		}
-		if (_1.MaxFatigueValue != 0)
+		if (p1.MaxFatigueValue != 0)
 		{
-			MaxFatigueValue = _1.MaxFatigueValue;
+			MaxFatigueValue = p1.MaxFatigueValue;
 		}
-		DeadCharIds_.Add(_1.DeadCharIds_);
-		UsedBattleActiveItems_.Add(_1.UsedBattleActiveItems_);
-		if (_1.StatInfo_ != null)
+		DeadCharIds_.Add(p1.DeadCharIds_);
+		UsedBattleActiveItems_.Add(p1.UsedBattleActiveItems_);
+		if (p1.StatInfo_ != null)
 		{
 			if (StatInfo_ == null)
 			{
 				StatInfo_ = new ProTearlessGateStatInfo();
 			}
-			StatInfo.MergeFrom(_1.StatInfo);
+			StatInfo.MergeFrom(p1.StatInfo);
 		}
-		LevelStatInfo_.Add(_1.LevelStatInfo_);
-		if (_1.ResidentShopInfo_ != null)
+		LevelStatInfo_.Add(p1.LevelStatInfo_);
+		if (p1.ResidentShopInfo_ != null)
 		{
 			if (ResidentShopInfo_ == null)
 			{
 				ResidentShopInfo_ = new ProTearlessGateResidentShopInfo();
 			}
-			ResidentShopInfo.MergeFrom(_1.ResidentShopInfo);
+			ResidentShopInfo.MergeFrom(p1.ResidentShopInfo);
 		}
-		UsedFaBaoList_.Add(_1.UsedFaBaoList_);
-		if (_1.FabaoEnergy != 0)
+		UsedFaBaoList_.Add(p1.UsedFaBaoList_);
+		if (p1.FabaoEnergy != 0)
 		{
-			FabaoEnergy = _1.FabaoEnergy;
+			FabaoEnergy = p1.FabaoEnergy;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GameConfId = _1.ReadInt32();
+				GameConfId = p1.ReadInt32();
 				break;
 			case 16u:
-				CurLevelIndex = _1.ReadInt32();
+				CurLevelIndex = p1.ReadInt32();
 				break;
 			case 26u:
-				LevelInfos_.AddEntriesFrom(_1, _repeated_LevelInfos_codec);
+				LevelInfos_.AddEntriesFrom(p1, _repeated_LevelInfos_codec);
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				TotalLevel = _1.ReadInt32();
+				TotalLevel = p1.ReadInt32();
 				break;
 			case 48u:
-				FatigueValue = _1.ReadInt32();
+				FatigueValue = p1.ReadInt32();
 				break;
 			case 56u:
-				MaxFatigueValue = _1.ReadInt32();
+				MaxFatigueValue = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
-				DeadCharIds_.AddEntriesFrom(_1, _repeated_DeadCharIds_codec);
+				DeadCharIds_.AddEntriesFrom(p1, _repeated_DeadCharIds_codec);
 				break;
 			case 72u:
 			case 74u:
-				UsedBattleActiveItems_.AddEntriesFrom(_1, _repeated_UsedBattleActiveItems_codec);
+				UsedBattleActiveItems_.AddEntriesFrom(p1, _repeated_UsedBattleActiveItems_codec);
 				break;
 			case 82u:
 				if (StatInfo_ == null)
 				{
 					StatInfo_ = new ProTearlessGateStatInfo();
 				}
-				_1.ReadMessage(StatInfo_);
+				p1.ReadMessage(StatInfo_);
 				break;
 			case 90u:
-				LevelStatInfo_.AddEntriesFrom(_1, _map_LevelStatInfo_codec);
+				LevelStatInfo_.AddEntriesFrom(p1, _map_LevelStatInfo_codec);
 				break;
 			case 98u:
 				if (ResidentShopInfo_ == null)
 				{
 					ResidentShopInfo_ = new ProTearlessGateResidentShopInfo();
 				}
-				_1.ReadMessage(ResidentShopInfo_);
+				p1.ReadMessage(ResidentShopInfo_);
 				break;
 			case 104u:
 			case 106u:
-				UsedFaBaoList_.AddEntriesFrom(_1, _repeated_UsedFaBaoList_codec);
+				UsedFaBaoList_.AddEntriesFrom(p1, _repeated_UsedFaBaoList_codec);
 				break;
 			case 112u:
-				FabaoEnergy = _1.ReadInt32();
+				FabaoEnergy = p1.ReadInt32();
 				break;
 			}
 		}

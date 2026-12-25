@@ -70,16 +70,16 @@ public class WorldMapHappenStateBase : EasyState
 		m_state = E_WorldMap_STATE.E_PLAYER_None;
 	}
 
-	public virtual void Initlize(WorldMapStateMachine _1, WorldMapTaskBase _1)
+	public virtual void Initlize(WorldMapStateMachine p1, WorldMapTaskBase p2)
 	{
-		m_stateMachine = _1;
-		m_mapTask = _1;
+		m_stateMachine = p1;
+		m_mapTask = p2;
 	}
 
-	public void SetWayPointInfo(WayPointInfo _1, WayPointInfo _1)
+	public void SetWayPointInfo(WayPointInfo p1, WayPointInfo p2)
 	{
-		m_wayPointInfo = _1;
-		m_preWayPointInfo = _1;
+		m_wayPointInfo = p1;
+		m_preWayPointInfo = p2;
 	}
 
 	public override void OnUpdate()

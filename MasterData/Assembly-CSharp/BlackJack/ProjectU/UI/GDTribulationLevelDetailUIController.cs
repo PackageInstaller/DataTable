@@ -42,32 +42,32 @@ public class GDTribulationLevelDetailUIController : UIControllerBase
 	[AutoBind("./Root/Detail/ScrollView/Viewport/Content/Item", AutoBindAttribute.InitState.Inactive, false)]
 	public GameObject m_rewardItemProto;
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
 		if (m_mainStateCtrl == null)
 		{
 			return null;
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdateView(ConfigDataGDTribulationLevelInfo _1, ConfigDataBattleSceneInfo _1)
+	public void UpdateView(ConfigDataGDTribulationLevelInfo p1, ConfigDataBattleSceneInfo p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.NormalBattleInfo != null)
+			if (p1.NormalBattleInfo != null)
 			{
-				m_descText.SetTextSafely(_1.NormalBattleInfo.SceneDesc);
-				UpdateRewardInfo(_1.NormalBattleInfo);
+				m_descText.SetTextSafely(p1.NormalBattleInfo.SceneDesc);
+				UpdateRewardInfo(p1.NormalBattleInfo);
 			}
 			else
 			{
 				UpdateRewardInfo(null);
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				m_levelValueText.SetTextSafely(_1.DefaultNpcLevel);
-				UpdateAchievementInfo(_1);
+				m_levelValueText.SetTextSafely(p2.DefaultNpcLevel);
+				UpdateAchievementInfo(p2);
 			}
 		}
 	}
@@ -76,35 +76,35 @@ public class GDTribulationLevelDetailUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_rewardItemPool.Setup(m_rewardItemProto, m_rewardItemRoot);
-		m_rewardItemProto.SetActiveSafely(_1: false);
+		m_rewardItemProto.SetActiveSafely(p2: false);
 	}
 
-	private void UpdateRewardInfo(ConfigDataGDTribulationNormalBattleInfo _1)
+	private void UpdateRewardInfo(ConfigDataGDTribulationNormalBattleInfo p1)
 	{
 		m_rewardItemPool.Deactive();
 		m_rewardItemInfos.Clear();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		UIUtility.AddItemInfoToListByDropGroup(_1.FirstPassDropId, m_rewardItemInfos);
+		UIUtility.AddItemInfoToListByDropGroup(p1.FirstPassDropId, m_rewardItemInfos);
 		m_rewardItemInfos.Sort(UIUtility.OnBagItemSort);
-		bool flag = GDTribulationMainUtil.GetGDTribulationLevelInfo(_1.ID)?.FirstPass ?? false;
+		bool p2 = GDTribulationMainUtil.GetGDTribulationLevelInfo(p1.ID)?.FirstPass ?? false;
 		foreach (ItemInfo rewardItemInfo in m_rewardItemInfos)
 		{
-			bool _2 = false;
-			GDTribulationLevelDetailRewardItemUIController gDTribulationLevelDetailRewardItemUIController = m_rewardItemPool.Allocate(out _2);
+			bool p3 = false;
+			GDTribulationLevelDetailRewardItemUIController gDTribulationLevelDetailRewardItemUIController = m_rewardItemPool.Allocate(out p3);
 			if (gDTribulationLevelDetailRewardItemUIController != null)
 			{
-				gDTribulationLevelDetailRewardItemUIController.UpdateItem(rewardItemInfo, flag);
+				gDTribulationLevelDetailRewardItemUIController.UpdateItem(rewardItemInfo, p2);
 			}
 		}
 		m_rewardItemInfos.Clear();
 	}
 
-	private void UpdateAchievementInfo(ConfigDataBattleSceneInfo _1)
+	private void UpdateAchievementInfo(ConfigDataBattleSceneInfo p1)
 	{
-		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024avb(_1, BattleType.BattleType_None);
+		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024HVb(p1, BattleType.BattleType_None);
 		int num = 0;
 		int num2 = 0;
 		foreach (ConfigDataBattleAchievementInfo item in list)

@@ -13,11 +13,11 @@ public class CelebrityStoryStartReqNetTask : NetWorkTaskBase<CelebrityStoryStart
 
 	public CelebrityStoryEventInfo DoEventInfo;
 
-	public CelebrityStoryStartReqNetTask(int _1, List<int> _1, Dictionary<int, int> _1)
+	public CelebrityStoryStartReqNetTask(int p1, List<int> p2, Dictionary<int, int> p3)
 	{
-		EntryId = _1;
-		OriginIds = _1;
-		Props = _1;
+		EntryId = p1;
+		OriginIds = p2;
+		Props = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -37,10 +37,10 @@ public class CelebrityStoryStartReqNetTask : NetWorkTaskBase<CelebrityStoryStart
 		m_playerContext.EventOnCelebrityStoryStartAck -= OnAck;
 	}
 
-	private void OnAck(int _1, CelebrityStoryEventInfo _1)
+	private void OnAck(int p1, CelebrityStoryEventInfo p2)
 	{
-		Result = _1;
-		DoEventInfo = _1;
+		Result = p1;
+		DoEventInfo = p2;
 		OnTransactionComplete();
 	}
 }

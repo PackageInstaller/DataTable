@@ -5,21 +5,21 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufActiveCondBufCategoryLevel : ActorBufActiveCondBase
 {
-	public ActorBufActiveCondBufCategoryLevel(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondBufCategoryLevel(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		foreach (ActorBufBase item in _1._0024al()._0024UgC((BufCategory)m_conf.CondParam1))
+		foreach (ActorBufBase item in p1._0024al()._0024QhC((BufCategory)m_conf.CondParam1))
 		{
-			int num = 0;
+			int p2 = 0;
 			if (item != null)
 			{
-				num = item._0024xK();
+				p2 = item._0024xK();
 			}
-			if (PropertyCompare._0024Mf((PropertyCompare.CompareOperator)m_conf.CondParam2, num, m_conf.CondParam3))
+			if (PropertyCompare._0024Mf((PropertyCompare.CompareOperator)m_conf.CondParam2, p2, m_conf.CondParam3))
 			{
 				return true;
 			}

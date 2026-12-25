@@ -15,7 +15,7 @@ using UnityEngine.SceneManagement;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
+public class HallUITask(string p1) : UITask(typeof(HallUITask).Name)
 {
 	private enum PipeLineStateMaskType
 	{
@@ -65,26 +65,26 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartMapTask(UIIntent _1, Action _1 = null)
+	public static void StartMapTask(UIIntent p1, Action p2 = null)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			StartUITask(_1, () =>
+			StartUITask(p1, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(HallUITask));
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		});
 	}
 
-	public static HallUITask StartUITask(UIIntent _1, Action _1 = null, bool _1 = true)
+	public static HallUITask StartUITask(UIIntent p1, Action p2 = null, bool p3 = true)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HallUITask).Name);
-		uIIntentReturnable.SetParam("AutoCheckCard", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is HallUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(HallUITask).Name);
+		uIIntentReturnable.SetParam("AutoCheckCard", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p2) is HallUITask result))
 		{
 			Debug.LogError("start HallUITask error! ");
 			return null;
@@ -92,37 +92,37 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 		return result;
 	}
 
-	public HallCharSlotSetting GetHallSlot(E_HallCharPosType _1, int _1)
+	public HallCharSlotSetting GetHallSlot(E_HallCharPosType p1, int p2)
 	{
 		if (m_sceneCtrl != null)
 		{
-			return m_sceneCtrl.GetHallSlot(_1, _1);
+			return m_sceneCtrl.GetHallSlot(p1, p2);
 		}
 		return null;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.ActivityEntryBase);
 		}
 		PlayBGM();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		PlayBGM();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		PlayBGM();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected void PlayBGM()
@@ -139,16 +139,16 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 		base.OnStop();
 	}
 
-	public void ShowScene(bool _1)
+	public void ShowScene(bool p1)
 	{
 		if (m_unitySceneLayer != null)
 		{
 			foreach (GameObject unitySceneRootObj in m_unitySceneLayer.UnitySceneRootObjs)
 			{
-				unitySceneRootObj.SetActiveSafely(_1);
+				unitySceneRootObj.SetActiveSafely(p1);
 			}
 		}
-		if (_1)
+		if (p1)
 		{
 			UnityEngine.SceneManagement.SceneManager.SetActiveScene(m_unitySceneLayer.Scene);
 		}
@@ -171,7 +171,7 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 
 	protected override void UpdateDataCache()
 	{
-		m_souShenGuildHallInfo = m_playerContext.GamePlayer._0024vee();
+		m_souShenGuildHallInfo = m_playerContext.GamePlayer._0024DFe();
 	}
 
 	protected override void StartLoadStaticRes()
@@ -217,11 +217,11 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 				m_unitySceneLayer = m_layerArray[1] as UnitySceneLayer;
 				m_sceneCtrl = GameObjectUtility.AddControllerToGameObject<HallSceneController>(m_unitySceneLayer.gameObject);
 				m_sceneCtrl.Init(m_unitySceneLayer, m_souShenGuildHallInfo);
-				ShowScene(_1: true);
+				ShowScene(p1: true);
 			}
-			Singleton<EventManager>.Instance._0024QNb<HallCharSlotSetting>(EventID.Hall_MonsterCharClick, OnActorClick);
-			Singleton<EventManager>.Instance._0024qNb(EventID.Hall_Rest, OnCharRefresh);
-			Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChg);
+			Singleton<EventManager>.Instance._0024Wob<HallCharSlotSetting>(EventID.Hall_MonsterCharClick, OnActorClick);
+			Singleton<EventManager>.Instance._0024wob(EventID.Hall_Rest, OnCharRefresh);
+			Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChg);
 			m_playerContext.EventShenGuildHallMonsterRefinerFres += OnShenGuildHallMonsterRefinerFres;
 			m_playerContext.EventOnSouShenExploreNormalEventFinishAck += PlayerContextOnEventOnSouShenExploreNormalEventFinishAck;
 			m_mainCtrl.UpdateTitle();
@@ -229,7 +229,7 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 		}
 	}
 
-	private void PlayerContextOnEventOnSouShenExploreNormalEventFinishAck(int _1, int _1, List<BagItem> _1)
+	private void PlayerContextOnEventOnSouShenExploreNormalEventFinishAck(int p1, int p2, List<BagItem> p3)
 	{
 		Singleton<TimerManager>.Instance.Start(0.2f, () =>
 		{
@@ -248,9 +248,9 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 			m_playerContext.EventShenGuildHallMonsterRefinerFres -= OnShenGuildHallMonsterRefinerFres;
 			m_playerContext.EventOnSouShenExploreNormalEventFinishAck -= PlayerContextOnEventOnSouShenExploreNormalEventFinishAck;
 		}
-		Singleton<EventManager>.Instance._0024tNb<HallCharSlotSetting>(EventID.Hall_MonsterCharClick, OnActorClick);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Hall_Rest, OnCharRefresh);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChg);
+		Singleton<EventManager>.Instance._0024zob<HallCharSlotSetting>(EventID.Hall_MonsterCharClick, OnActorClick);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Hall_Rest, OnCharRefresh);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChg);
 	}
 
 	protected override void UpdateView()
@@ -258,7 +258,7 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			WorldMapUtil.HideScene();
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			if (m_autoCheckCard)
 			{
 				SouShenResolveCardUITask.StartUITask(m_currIntent);
@@ -291,25 +291,25 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 		Singleton<SouShenLocalDataManager>.Instance.InHall = false;
 	}
 
-	protected void InitIntent(UIIntentCustom _1)
+	protected void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_autoCheckCard = _1.GetStructParam<bool>("AutoCheckCard");
+			m_autoCheckCard = p1.GetStructParam<bool>("AutoCheckCard");
 		}
 	}
 
-	public void UpdateTitlePos(float _1)
+	public void UpdateTitlePos(float p1)
 	{
 		if (!(m_sceneCtrl == null) && !(m_sceneCtrl.CampCamera == null))
 		{
-			m_mainCtrl.UpdateTitle(_1, m_sceneCtrl.CampCamera);
+			m_mainCtrl.UpdateTitle(p1, m_sceneCtrl.CampCamera);
 		}
 	}
 
-	private void OnActorClick(HallCharSlotSetting _1)
+	private void OnActorClick(HallCharSlotSetting p1)
 	{
-		switch (_1.SlotType)
+		switch (p1.SlotType)
 		{
 		case E_HallCharPosType.Rest:
 			HallRestUITask.StartUITask(m_currIntent);
@@ -318,10 +318,10 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 			HallBossUITask.StartUITask(m_currIntent);
 			break;
 		case E_HallCharPosType.FengYaoLu:
-			OnFenYangActorClick(_1);
+			OnFenYangActorClick(p1);
 			break;
 		case E_HallCharPosType.NPC:
-			OnNpcClick(_1);
+			OnNpcClick(p1);
 			break;
 		case E_HallCharPosType.DrawCard:
 			OnDrawCard();
@@ -338,7 +338,7 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 		}
 	}
 
-	private void OnShenGuildHallMonsterRefinerFres(List<int> _1)
+	private void OnShenGuildHallMonsterRefinerFres(List<int> p1)
 	{
 		if (State == TaskState.Running)
 		{
@@ -358,32 +358,32 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 
 	private void OnDrawCard()
 	{
-		if (HallUtils.IsDrawCardOpen(_1: true))
+		if (HallUtils.IsDrawCardOpen(p1: true))
 		{
 			AudioPlayUtility.PlaySoundIndependently("UI_General_EmptyClick_0");
 			SouShenDrawCardUITask.StartTask();
 		}
 	}
 
-	private void OnFenYangActorClick(HallCharSlotSetting _1)
+	private void OnFenYangActorClick(HallCharSlotSetting p1)
 	{
-		HallCharActor hallCharActor = _1.HallChrActor as HallCharActor;
+		HallCharActor hallCharActor = p1.HallChrActor as HallCharActor;
 		if (!(hallCharActor == null))
 		{
 			MentorBattlePrepareUITask.StartUITask(hallCharActor.m_refinerInfo.ID, m_currIntent);
 		}
 	}
 
-	private void OnNpcClick(HallCharSlotSetting _1)
+	private void OnNpcClick(HallCharSlotSetting p1)
 	{
-		HallNpcCharActor hallNpcCharActor = _1.HallChrActor as HallNpcCharActor;
+		HallNpcCharActor hallNpcCharActor = p1.HallChrActor as HallNpcCharActor;
 		if (!(hallNpcCharActor == null))
 		{
 			StartMissionNpc(hallNpcCharActor.m_npcInfo.ID);
 		}
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
 		OnReturn();
 	}
@@ -395,18 +395,18 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 			SouShenMapUITask.StopUITask();
 			Stop();
 			WorldMapUtil.ShowScene();
-			ReturnPrevUITask((Action<bool>)delegate
+			ReturnPrevUITask((bool p1) =>
 			{
 				CommonUITask.Instance.HideFadeOutLoadingFadeIn();
 			});
 		});
 	}
 
-	private void OnEditorCb(UIControllerBase _1)
+	private void OnEditorCb(UIControllerBase p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024uee(out var _2))
+		if (!GameStaticVar.gamePlayer._0024CFe(out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 		}
 		else
 		{
@@ -414,14 +414,14 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 		}
 	}
 
-	protected void OnStoreCb(UIControllerBase _1)
+	protected void OnStoreCb(UIControllerBase p1)
 	{
 		if (!HallUtils.IsStoreOpen())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			if (m_mainCtrl != null)
 			{
-				m_mainCtrl.SetBtnEnable(m_mainCtrl.m_catStoreButton, _1: false);
+				m_mainCtrl.SetBtnEnable(m_mainCtrl.m_catStoreButton, p2: false);
 			}
 		}
 		else
@@ -429,19 +429,19 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 			int storeId = HallUtils.GetConstConf().StoreId;
 			ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(storeId);
 			ActivityStoreExchangeUITask.StartTask(storeId, m_currIntent);
-			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_SouShenGuildHall, 0);
-			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_SouShenGuildHall, 0, configDataStoreInfo.ActivityID);
+			GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_SouShenGuildHall, 0);
+			GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_SouShenGuildHall, 0, configDataStoreInfo.ActivityID);
 		}
 	}
 
-	protected void OnAchCb(UIControllerBase _1)
+	protected void OnAchCb(UIControllerBase p1)
 	{
 		SouShenAchievementUITask.StartUITask(m_currIntent);
 	}
 
-	protected void OnReviewCb(UIControllerBase _1)
+	protected void OnReviewCb(UIControllerBase p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SouShen, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_SouShen, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SouShen);
 		}
@@ -451,29 +451,29 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 		}
 	}
 
-	protected void OnChuCb(UIControllerBase _1)
+	protected void OnChuCb(UIControllerBase p1)
 	{
-		if (SouShenUIUtility.IsSouShenOpen(_1: true))
+		if (SouShenUIUtility.IsSouShenOpen(p1: true))
 		{
-			UIIntent uIIntent = CurrentIntent;
+			UIIntent p2 = CurrentIntent;
 			if (CurrentIntent is UIIntentReturnable)
 			{
-				uIIntent = (CurrentIntent as UIIntentReturnable).PrevTaskIntent;
+				p2 = (CurrentIntent as UIIntentReturnable).PrevTaskIntent;
 			}
-			SouShenUIUtility.EnterLastSouMap(uIIntent, Stop);
+			SouShenUIUtility.EnterLastSouMap(p2, Stop);
 		}
 	}
 
-	protected void OnPvpCb(UIControllerBase _1)
+	protected void OnPvpCb(UIControllerBase p1)
 	{
 		SouShenPvPUITask.StartUITask(CurrentIntent);
 	}
 
-	protected void OnBookCb(UIControllerBase _1)
+	protected void OnBookCb(UIControllerBase p1)
 	{
-		if (SouShenUIUtility.IsSouShenOpen(_1: true))
+		if (SouShenUIUtility.IsSouShenOpen(p1: true))
 		{
-			if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SouShenMentorVolume, out var _))
+			if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_SouShenMentorVolume, out var _))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SouShenMentorVolume);
 			}
@@ -484,17 +484,17 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 		}
 	}
 
-	public void StartMissionNpc(int _1)
+	public void StartMissionNpc(int p1)
 	{
-		SouShenMissionNPCCompleteNetTask souShenMissionNPCCompleteNetTask = new SouShenMissionNPCCompleteNetTask(_1);
+		SouShenMissionNPCCompleteNetTask souShenMissionNPCCompleteNetTask = new SouShenMissionNPCCompleteNetTask(p1);
 		souShenMissionNPCCompleteNetTask.EventOnStop += (Task task) =>
 		{
 			if ((task as SouShenMissionNPCCompleteNetTask).Result == 0)
 			{
-				ConfigDataSouShenMissionRefinerInfo configDataSouShenMissionRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMissionRefinerInfo(_1);
+				ConfigDataSouShenMissionRefinerInfo configDataSouShenMissionRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMissionRefinerInfo(p1);
 				if (configDataSouShenMissionRefinerInfo != null && configDataSouShenMissionRefinerInfo.DialogueId != 0)
 				{
-					DialogUITask.StartDialogUITask(configDataSouShenMissionRefinerInfo.DialogueId, DialogCallType.Normal, delegate
+					DialogUITask.StartDialogUITask(configDataSouShenMissionRefinerInfo.DialogueId, DialogCallType.Normal, (int num) =>
 					{
 						EnablePipelineStateMask(PipeLineStateMaskType.Refresh_Actor);
 						StartUpdatePipeLine();
@@ -510,14 +510,14 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 		souShenMissionNPCCompleteNetTask.Start();
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 
 	public HallSceneController SceneController()

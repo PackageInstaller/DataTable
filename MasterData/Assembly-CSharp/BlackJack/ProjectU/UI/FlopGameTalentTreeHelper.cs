@@ -8,24 +8,24 @@ namespace BlackJack.ProjectU.UI;
 
 public static class FlopGameTalentTreeHelper
 {
-	public static bool CheckOpen(bool _1)
+	public static bool CheckOpen(bool p1)
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_TearlessGateTalentTree, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_TearlessGateTalentTree, p1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static void CheckNodeViewsCfg(Transform _1)
+	public static void CheckNodeViewsCfg(Transform p1)
 	{
-		for (int i = 0; i < _1.childCount; i++)
+		for (int i = 0; i < p1.childCount; i++)
 		{
-			Transform child = _1.GetChild(i);
+			Transform child = p1.GetChild(i);
 			string name = child.name;
 			if (name.StartsWith("Group"))
 			{
-				child.Find("Line").SetActiveSafely(_1: true);
+				child.Find("Line").SetActiveSafely(p2: true);
 				CheckNodeViewsCfg(child);
 			}
 			else
@@ -42,7 +42,7 @@ public static class FlopGameTalentTreeHelper
 					Transform transform = child.parent.Find("Line");
 					if (!flag)
 					{
-						transform.SetActiveSafely(_1: false);
+						transform.SetActiveSafely(p2: false);
 					}
 					if (name == "ItemButton2" && (bool)component)
 					{
@@ -53,10 +53,10 @@ public static class FlopGameTalentTreeHelper
 		}
 	}
 
-	public static bool UpdateTalentTreeEntryRedPoint(GameObject _1)
+	public static bool UpdateTalentTreeEntryRedPoint(GameObject p1)
 	{
 		bool flag = HasTalentTreeEntryRedPoint();
-		_1.SetActiveSafely(flag);
+		p1.SetActiveSafely(flag);
 		return flag;
 	}
 
@@ -72,62 +72,62 @@ public static class FlopGameTalentTreeHelper
 		return false;
 	}
 
-	public static bool HasTalentTreeNodeRedPoint(ConfigDataTearlessGateFacultyInfo _1)
+	public static bool HasTalentTreeNodeRedPoint(ConfigDataTearlessGateFacultyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		int iD = _1.ID;
-		if (string.IsNullOrEmpty(_1.UIPath))
+		int iD = p1.ID;
+		if (string.IsNullOrEmpty(p1.UIPath))
 		{
 			return false;
 		}
-		if (GameStaticVar.gamePlayer._0024Ice(iD))
+		if (GameStaticVar.gamePlayer._0024Kde(iD))
 		{
 			return false;
 		}
-		ConfigDataTearlessGateFacultyLevelInfo configDataTearlessGateFacultyLevelInfo = GameStaticVar.gamePlayer._0024KdD(iD, out var _);
+		ConfigDataTearlessGateFacultyLevelInfo configDataTearlessGateFacultyLevelInfo = GameStaticVar.gamePlayer._0024MeD(iD, out var _);
 		if (configDataTearlessGateFacultyLevelInfo == null)
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024mdD(configDataTearlessGateFacultyLevelInfo))
+		if (!GameStaticVar.gamePlayer._0024oeD(configDataTearlessGateFacultyLevelInfo))
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024ShD(configDataTearlessGateFacultyLevelInfo.NeedItems))
+		if (!GameStaticVar.gamePlayer._0024UiD(configDataTearlessGateFacultyLevelInfo.NeedItems))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static string GetLocName(this ConfigDataTearlessGateFacultyInfo _1, string _1 = "")
+	public static string GetLocName(this ConfigDataTearlessGateFacultyInfo p1, string p2 = "")
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return ConfigDataUtils._0024MGb(_1.NameStrKey);
+			return ConfigDataUtils._0024Shb(p1.NameStrKey);
 		}
-		return _1;
+		return p2;
 	}
 
-	public static string GetLocDesc(this ConfigDataTearlessGateFacultyLevelInfo _1)
+	public static string GetLocDesc(this ConfigDataTearlessGateFacultyLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return ConfigDataUtils._0024MGb(_1.DescStrKey);
+			return ConfigDataUtils._0024Shb(p1.DescStrKey);
 		}
 		return string.Empty;
 	}
 
-	public static string GetUnlockTips1(int _1)
+	public static string GetUnlockTips1(int p1)
 	{
-		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateTalentTree1), _1);
+		return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_TearlessGateTalentTree1), p1);
 	}
 
-	public static string GetUnlockTips2(string _1, int _1)
+	public static string GetUnlockTips2(string p1, int p2)
 	{
-		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateTalentTree2), _1, _1);
+		return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_TearlessGateTalentTree2), p1, p2);
 	}
 }

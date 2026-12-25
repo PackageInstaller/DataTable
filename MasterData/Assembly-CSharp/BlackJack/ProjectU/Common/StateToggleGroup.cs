@@ -7,59 +7,59 @@ public class StateToggleGroup
 {
 	public bool canClickSame;
 
-	private List<ToggleStateBtnUIController> _0024Hbb = new List<ToggleStateBtnUIController>();
+	private List<ToggleStateBtnUIController> _0024fBb = new List<ToggleStateBtnUIController>();
 
-	private ToggleStateBtnUIController _0024ibb;
+	private ToggleStateBtnUIController _0024FBb;
 
 	public Action<ToggleStateBtnUIController> actionOnSelectionChanged;
 
-	public void _0024sSb(ToggleStateBtnUIController _1)
+	public void _0024Ztb(ToggleStateBtnUIController p1)
 	{
-		_0024tSb(_1);
+		_0024ATb(p1);
 	}
 
-	public void _0024SSb(int _1, bool _1 = false, bool _1 = true)
+	public void _0024aTb(int p1, bool p2 = false, bool p3 = true)
 	{
-		ToggleStateBtnUIController valueSafely = _0024Hbb.GetValueSafely(_1);
+		ToggleStateBtnUIController valueSafely = _0024fBb.GetValueSafely(p1);
 		if (!(valueSafely == null))
 		{
-			_0024tSb(valueSafely, _1, _1);
+			_0024ATb(valueSafely, p2, p3);
 		}
 	}
 
-	public void _0024tSb(ToggleStateBtnUIController _1, bool _1 = false, bool _1 = true)
+	public void _0024ATb(ToggleStateBtnUIController p1, bool p2 = false, bool p3 = true)
 	{
-		if (!(_1 == _0024ibb) || canClickSame || _1)
+		if (!(p1 == _0024FBb) || canClickSame || p2)
 		{
-			_0024ibb = _1;
-			_0024uSb();
-			if ((actionOnSelectionChanged != null) & _1)
+			_0024FBb = p1;
+			_0024BTb();
+			if ((actionOnSelectionChanged != null) & p3)
 			{
-				actionOnSelectionChanged(_1);
+				actionOnSelectionChanged(p1);
 			}
 		}
 	}
 
-	public void _0024TSb(ToggleStateBtnUIController _1)
+	public void _0024bTb(ToggleStateBtnUIController p1)
 	{
-		_0024ibb = _1;
+		_0024FBb = p1;
 	}
 
-	private void _0024uSb()
+	private void _0024BTb()
 	{
-		foreach (ToggleStateBtnUIController item in _0024Hbb)
+		foreach (ToggleStateBtnUIController item in _0024fBb)
 		{
 			if (item.gameObject.activeSelf)
 			{
-				item._0024wSb(item == _0024ibb);
+				item._0024DTb(item == _0024FBb);
 			}
 		}
 	}
 
-	public void _0024USb(ToggleStateBtnUIController _1)
+	public void _0024cTb(ToggleStateBtnUIController p1)
 	{
-		_1._0024VSb(this);
-		_1._0024vSb();
-		_0024Hbb.Add(_1);
+		p1._0024dTb(this);
+		p1._0024CTb();
+		_0024fBb.Add(p1);
 	}
 }

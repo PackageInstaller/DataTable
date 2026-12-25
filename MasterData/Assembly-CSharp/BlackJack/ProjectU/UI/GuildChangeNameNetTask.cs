@@ -7,9 +7,9 @@ public class GuildChangeNameNetTask : NetWorkTaskBase
 {
 	private string m_name;
 
-	public GuildChangeNameNetTask(string _1)
+	public GuildChangeNameNetTask(string p1)
 	{
-		m_name = _1;
+		m_name = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,9 +40,9 @@ public class GuildChangeNameNetTask : NetWorkTaskBase
 		return result;
 	}
 
-	private void OnGuildNameModifyAck(int _1)
+	private void OnGuildNameModifyAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

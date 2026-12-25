@@ -156,7 +156,7 @@ public sealed class ConfigDataFengShenEffectInfo : IMessage<ConfigDataFengShenEf
 		}
 	}
 
-	public string EffectName => ConfigDataUtils._0024MGb(EffectNameStrKey);
+	public string EffectName => ConfigDataUtils._0024Shb(EffectNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string EffectDescStrKey
@@ -171,7 +171,7 @@ public sealed class ConfigDataFengShenEffectInfo : IMessage<ConfigDataFengShenEf
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024Shb(EffectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFengShenEffectInfo()
@@ -179,20 +179,20 @@ public sealed class ConfigDataFengShenEffectInfo : IMessage<ConfigDataFengShenEf
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFengShenEffectInfo(ConfigDataFengShenEffectInfo _1)
+	public ConfigDataFengShenEffectInfo(ConfigDataFengShenEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FuncType_ = _1.FuncType_;
-		P1_ = _1.P1_;
-		P2_ = _1.P2_;
-		P3_ = _1.P3_;
-		P4_ = _1.P4_.Clone();
-		P5_ = _1.P5_.Clone();
-		PropertyValueList_ = _1.PropertyValueList_.Clone();
-		EffectNameStrKey_ = _1.EffectNameStrKey_;
-		EffectDescStrKey_ = _1.EffectDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FuncType_ = p1.FuncType_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		P3_ = p1.P3_;
+		P4_ = p1.P4_.Clone();
+		P5_ = p1.P5_.Clone();
+		PropertyValueList_ = p1.PropertyValueList_.Clone();
+		EffectNameStrKey_ = p1.EffectNameStrKey_;
+		EffectDescStrKey_ = p1.EffectDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,63 +202,63 @@ public sealed class ConfigDataFengShenEffectInfo : IMessage<ConfigDataFengShenEf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFengShenEffectInfo);
+		return Equals(p1 as ConfigDataFengShenEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFengShenEffectInfo _1)
+	public bool Equals(ConfigDataFengShenEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FuncType != _1.FuncType)
+		if (FuncType != p1.FuncType)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (P2 != _1.P2)
+		if (P2 != p1.P2)
 		{
 			return false;
 		}
-		if (P3 != _1.P3)
+		if (P3 != p1.P3)
 		{
 			return false;
 		}
-		if (!P4_.Equals(_1.P4_))
+		if (!P4_.Equals(p1.P4_))
 		{
 			return false;
 		}
-		if (!P5_.Equals(_1.P5_))
+		if (!P5_.Equals(p1.P5_))
 		{
 			return false;
 		}
-		if (!PropertyValueList_.Equals(_1.PropertyValueList_))
+		if (!PropertyValueList_.Equals(p1.PropertyValueList_))
 		{
 			return false;
 		}
-		if (EffectNameStrKey != _1.EffectNameStrKey)
+		if (EffectNameStrKey != p1.EffectNameStrKey)
 		{
 			return false;
 		}
-		if (EffectDescStrKey != _1.EffectDescStrKey)
+		if (EffectDescStrKey != p1.EffectDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -310,49 +310,49 @@ public sealed class ConfigDataFengShenEffectInfo : IMessage<ConfigDataFengShenEf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FuncType != FengShenEffectType.FengShenEffectType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)FuncType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)FuncType);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(P1);
 		}
 		if (P2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(P2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(P2);
 		}
 		if (P3 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(P3);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(P3);
 		}
-		P4_.WriteTo(_1, _repeated_P4_codec);
-		P5_.WriteTo(_1, _repeated_P5_codec);
-		PropertyValueList_.WriteTo(_1, _repeated_PropertyValueList_codec);
+		P4_.WriteTo(p1, _repeated_P4_codec);
+		P5_.WriteTo(p1, _repeated_P5_codec);
+		PropertyValueList_.WriteTo(p1, _repeated_PropertyValueList_codec);
 		if (EffectNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(EffectNameStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(EffectNameStrKey);
 		}
 		if (EffectDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(EffectDescStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(EffectDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -399,36 +399,36 @@ public sealed class ConfigDataFengShenEffectInfo : IMessage<ConfigDataFengShenEf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFengShenEffectInfo _1)
+	public void MergeFrom(ConfigDataFengShenEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.FuncType != FengShenEffectType.FengShenEffectType_None)
+		if (p1.FuncType != FengShenEffectType.FengShenEffectType_None)
 		{
-			FuncType = _1.FuncType;
+			FuncType = p1.FuncType;
 		}
-		if (_1.P1 != 0)
+		if (p1.P1 != 0)
 		{
-			P1 = _1.P1;
+			P1 = p1.P1;
 		}
-		if (_1.P2 != 0)
+		if (p1.P2 != 0)
 		{
-			P2 = _1.P2;
+			P2 = p1.P2;
 		}
-		if (_1.P3 != 0)
+		if (p1.P3 != 0)
 		{
-			P3 = _1.P3;
+			P3 = p1.P3;
 		}
 		if (P4_ == CommonFields.DefaultInts)
 		{
 			P4_ = CommonFields.TempInts;
-			P4_.Add(_1.P4_);
+			P4_.Add(p1.P4_);
 			if (P4_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -440,12 +440,12 @@ public sealed class ConfigDataFengShenEffectInfo : IMessage<ConfigDataFengShenEf
 		}
 		else
 		{
-			P4_.Add(_1.P4_);
+			P4_.Add(p1.P4_);
 		}
 		if (P5_ == CommonFields.DefaultInts)
 		{
 			P5_ = CommonFields.TempInts;
-			P5_.Add(_1.P5_);
+			P5_.Add(p1.P5_);
 			if (P5_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -457,12 +457,12 @@ public sealed class ConfigDataFengShenEffectInfo : IMessage<ConfigDataFengShenEf
 		}
 		else
 		{
-			P5_.Add(_1.P5_);
+			P5_.Add(p1.P5_);
 		}
 		if (PropertyValueList_ == CommonFields.DefaultFengShenTrainingPropertyInfos)
 		{
 			PropertyValueList_ = CommonFields.TempFengShenTrainingPropertyInfos;
-			PropertyValueList_.Add(_1.PropertyValueList_);
+			PropertyValueList_.Add(p1.PropertyValueList_);
 			if (PropertyValueList_.Count != 0)
 			{
 				CommonFields.TempFengShenTrainingPropertyInfos = new RepeatedField<FengShenTrainingPropertyInfo>();
@@ -474,51 +474,51 @@ public sealed class ConfigDataFengShenEffectInfo : IMessage<ConfigDataFengShenEf
 		}
 		else
 		{
-			PropertyValueList_.Add(_1.PropertyValueList_);
+			PropertyValueList_.Add(p1.PropertyValueList_);
 		}
-		if (_1.EffectNameStrKey.Length != 0)
+		if (p1.EffectNameStrKey.Length != 0)
 		{
-			EffectNameStrKey = _1.EffectNameStrKey;
+			EffectNameStrKey = p1.EffectNameStrKey;
 		}
-		if (_1.EffectDescStrKey.Length != 0)
+		if (p1.EffectDescStrKey.Length != 0)
 		{
-			EffectDescStrKey = _1.EffectDescStrKey;
+			EffectDescStrKey = p1.EffectDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FuncType_ = (FengShenEffectType)_1.ReadEnum();
+				FuncType_ = (FengShenEffectType)p1.ReadEnum();
 				break;
 			case 32u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 40u:
-				P2 = _1.ReadInt32();
+				P2 = p1.ReadInt32();
 				break;
 			case 48u:
-				P3 = _1.ReadInt32();
+				P3 = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (P4_ == CommonFields.DefaultInts)
 				{
 					P4_ = CommonFields.TempInts;
-					P4_.AddEntriesFrom(_1, _repeated_P4_codec);
+					P4_.AddEntriesFrom(p1, _repeated_P4_codec);
 					if (P4_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -530,7 +530,7 @@ public sealed class ConfigDataFengShenEffectInfo : IMessage<ConfigDataFengShenEf
 				}
 				else
 				{
-					P4_.AddEntriesFrom(_1, _repeated_P4_codec);
+					P4_.AddEntriesFrom(p1, _repeated_P4_codec);
 				}
 				break;
 			case 64u:
@@ -538,7 +538,7 @@ public sealed class ConfigDataFengShenEffectInfo : IMessage<ConfigDataFengShenEf
 				if (P5_ == CommonFields.DefaultInts)
 				{
 					P5_ = CommonFields.TempInts;
-					P5_.AddEntriesFrom(_1, _repeated_P5_codec);
+					P5_.AddEntriesFrom(p1, _repeated_P5_codec);
 					if (P5_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -550,14 +550,14 @@ public sealed class ConfigDataFengShenEffectInfo : IMessage<ConfigDataFengShenEf
 				}
 				else
 				{
-					P5_.AddEntriesFrom(_1, _repeated_P5_codec);
+					P5_.AddEntriesFrom(p1, _repeated_P5_codec);
 				}
 				break;
 			case 74u:
 				if (PropertyValueList_ == CommonFields.DefaultFengShenTrainingPropertyInfos)
 				{
 					PropertyValueList_ = CommonFields.TempFengShenTrainingPropertyInfos;
-					PropertyValueList_.AddEntriesFrom(_1, _repeated_PropertyValueList_codec);
+					PropertyValueList_.AddEntriesFrom(p1, _repeated_PropertyValueList_codec);
 					if (PropertyValueList_.Count != 0)
 					{
 						CommonFields.TempFengShenTrainingPropertyInfos = new RepeatedField<FengShenTrainingPropertyInfo>();
@@ -569,14 +569,14 @@ public sealed class ConfigDataFengShenEffectInfo : IMessage<ConfigDataFengShenEf
 				}
 				else
 				{
-					PropertyValueList_.AddEntriesFrom(_1, _repeated_PropertyValueList_codec);
+					PropertyValueList_.AddEntriesFrom(p1, _repeated_PropertyValueList_codec);
 				}
 				break;
 			case 82u:
-				EffectNameStrKey = string.Intern(_1.ReadString());
+				EffectNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				EffectDescStrKey = string.Intern(_1.ReadString());
+				EffectDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -12,10 +12,10 @@ public sealed class CharacterLearnInnerPowerNetTask : NetWorkTaskBase
 
 	public int CharId => m_charId;
 
-	public CharacterLearnInnerPowerNetTask(int _1, InnerPowerBranch _1)
+	public CharacterLearnInnerPowerNetTask(int p1, InnerPowerBranch p2)
 	{
-		m_charId = _1;
-		m_branch = _1;
+		m_charId = p1;
+		m_branch = p2;
 		m_autoRetry = false;
 	}
 
@@ -37,11 +37,11 @@ public sealed class CharacterLearnInnerPowerNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnLearnInnerPower(int _1, int _1, InnerPowerBranch _1)
+	private void OnLearnInnerPower(int p1, int p2, InnerPowerBranch p3)
 	{
-		Result = _1;
-		m_charId = _1;
-		m_branch = _1;
+		Result = p1;
+		m_charId = p2;
+		m_branch = p3;
 		Stop();
 	}
 

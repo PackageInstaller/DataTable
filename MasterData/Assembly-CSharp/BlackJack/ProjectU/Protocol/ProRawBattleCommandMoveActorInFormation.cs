@@ -78,13 +78,13 @@ public sealed class ProRawBattleCommandMoveActorInFormation : IMessage<ProRawBat
 	}
 
 	[DebuggerNonUserCode]
-	public ProRawBattleCommandMoveActorInFormation(ProRawBattleCommandMoveActorInFormation _1)
+	public ProRawBattleCommandMoveActorInFormation(ProRawBattleCommandMoveActorInFormation p1)
 		: this()
 	{
-		ControllerId_ = _1.ControllerId_;
-		ActorId_ = _1.ActorId_;
-		Location_ = ((_1.Location_ != null) ? _1.Location_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ControllerId_ = p1.ControllerId_;
+		ActorId_ = p1.ActorId_;
+		Location_ = ((p1.Location_ != null) ? p1.Location_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProRawBattleCommandMoveActorInFormation : IMessage<ProRawBat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRawBattleCommandMoveActorInFormation);
+		return Equals(p1 as ProRawBattleCommandMoveActorInFormation);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRawBattleCommandMoveActorInFormation _1)
+	public bool Equals(ProRawBattleCommandMoveActorInFormation p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ControllerId != _1.ControllerId)
+		if (ControllerId != p1.ControllerId)
 		{
 			return false;
 		}
-		if (ActorId != _1.ActorId)
+		if (ActorId != p1.ActorId)
 		{
 			return false;
 		}
-		if (!object.Equals(Location, _1.Location))
+		if (!object.Equals(Location, p1.Location))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProRawBattleCommandMoveActorInFormation : IMessage<ProRawBat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ControllerId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ControllerId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ControllerId);
 		}
 		if (ActorId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ActorId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ActorId);
 		}
 		if (Location_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(Location);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(Location);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class ProRawBattleCommandMoveActorInFormation : IMessage<ProRawBat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRawBattleCommandMoveActorInFormation _1)
+	public void MergeFrom(ProRawBattleCommandMoveActorInFormation p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ControllerId != 0)
+		if (p1.ControllerId != 0)
 		{
-			ControllerId = _1.ControllerId;
+			ControllerId = p1.ControllerId;
 		}
-		if (_1.ActorId != 0)
+		if (p1.ActorId != 0)
 		{
-			ActorId = _1.ActorId;
+			ActorId = p1.ActorId;
 		}
-		if (_1.Location_ != null)
+		if (p1.Location_ != null)
 		{
 			if (Location_ == null)
 			{
 				Location_ = new ProGrid2D();
 			}
-			Location.MergeFrom(_1.Location);
+			Location.MergeFrom(p1.Location);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ControllerId = _1.ReadInt32();
+				ControllerId = p1.ReadInt32();
 				break;
 			case 16u:
-				ActorId = _1.ReadInt32();
+				ActorId = p1.ReadInt32();
 				break;
 			case 26u:
 				if (Location_ == null)
 				{
 					Location_ = new ProGrid2D();
 				}
-				_1.ReadMessage(Location_);
+				p1.ReadMessage(Location_);
 				break;
 			}
 		}

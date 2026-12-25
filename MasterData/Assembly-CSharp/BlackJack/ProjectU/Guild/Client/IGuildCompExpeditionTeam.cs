@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Guild.Client;
 
 public interface IGuildCompExpeditionTeam : IGuildCompExpeditionTeamBase, IGuildCompBase, IGuildExpeditionTeamBase, IGuildExpeditionTeam
 {
-	void UseExpeditionTeamBySweep(int _1, string _1);
+	void UseExpeditionTeamBySweep(int p1, string p2);
 }

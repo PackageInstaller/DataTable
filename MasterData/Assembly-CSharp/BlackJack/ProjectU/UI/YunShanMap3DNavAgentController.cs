@@ -11,28 +11,28 @@ public class YunShanMap3DNavAgentController : YunShanMapNavAgentController
 
 	protected Animator m_actorAnimator;
 
-	public static YunShanMap3DNavAgentController CreateActorController(NavMeshAgent _1)
+	public static YunShanMap3DNavAgentController CreateActorController(NavMeshAgent p1)
 	{
-		YunShanMap3DNavAgentController orAddComponent = _1.gameObject.GetOrAddComponent<YunShanMap3DNavAgentController>();
-		orAddComponent.Init(_1);
+		YunShanMap3DNavAgentController orAddComponent = p1.gameObject.GetOrAddComponent<YunShanMap3DNavAgentController>();
+		orAddComponent.Init(p1);
 		return orAddComponent;
 	}
 
-	public void SetActorRoot(GameObject _1)
+	public void SetActorRoot(GameObject p1)
 	{
-		m_actorRoot = _1;
-		if (!(_1 == null))
+		m_actorRoot = p1;
+		if (!(p1 == null))
 		{
 			if (m_rotateRoot == null)
 			{
 				GameObject gameObject = new GameObject("RotateRoot");
 				m_rotateRoot = gameObject.transform;
-				m_rotateRoot.SetParent(_1.transform.parent, worldPositionStays: false);
+				m_rotateRoot.SetParent(p1.transform.parent, worldPositionStays: false);
 				m_rotateRoot.localScale = Vector3.one;
 				m_rotateRoot.localPosition = Vector3.zero;
 			}
 			m_actorRoot.transform.SetParent(m_rotateRoot, worldPositionStays: false);
-			m_actorAnimator = _1.GetComponent<Animator>();
+			m_actorAnimator = p1.GetComponent<Animator>();
 			if (m_actorAnimator != null)
 			{
 				m_actorAnimator.updateMode = AnimatorUpdateMode.UnscaledTime;

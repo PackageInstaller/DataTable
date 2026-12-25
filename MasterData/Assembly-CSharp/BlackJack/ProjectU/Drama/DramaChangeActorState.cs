@@ -30,39 +30,39 @@ public class DramaChangeActorState : DramaBase
 
 	private List<SceneActorBase> m_actorList = new List<SceneActorBase>();
 
-	public override bool TryGet(string _1, ref int _1)
+	public override bool TryGet(string p1, ref int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "characterId":
-			_1 = m_characterId;
+			p2 = m_characterId;
 			return true;
 		case "characterType":
-			_1 = (int)m_characterType;
+			p2 = (int)m_characterType;
 			return true;
 		case "stateType":
-			_1 = (int)m_stateType;
+			p2 = (int)m_stateType;
 			return true;
 		default:
-			return base.TryGet(_1, ref _1);
+			return base.TryGet(p1, ref p2);
 		}
 	}
 
-	public override void Set(string _1, int _1)
+	public override void Set(string p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "characterId":
-			m_characterId = _1;
+			m_characterId = p2;
 			break;
 		case "characterType":
-			m_characterType = (ECharType)_1;
+			m_characterType = (ECharType)p2;
 			break;
 		case "stateType":
-			m_stateType = (EStateType)_1;
+			m_stateType = (EStateType)p2;
 			break;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -75,20 +75,20 @@ public class DramaChangeActorState : DramaBase
 
 	protected override void OnStart()
 	{
-		ActorType actorType = ActorType.Actor;
+		ActorType p = ActorType.Actor;
 		switch (m_characterType)
 		{
 		case ECharType.Actor:
-			actorType = ActorType.Actor;
+			p = ActorType.Actor;
 			break;
 		case ECharType.Facilitie:
-			actorType = ActorType.Facilitie;
+			p = ActorType.Facilitie;
 			break;
 		case ECharType.GroundBuf:
-			actorType = ActorType.GroundBuf;
+			p = ActorType.GroundBuf;
 			break;
 		}
-		BattleSceneActorManager.Instance.GetSceneActors(gridPos, actorType, m_actorList);
+		BattleSceneActorManager.Instance.GetSceneActors(gridPos, p, m_actorList);
 		foreach (SceneActorBase actor in m_actorList)
 		{
 			if (!actor.IsDead && actor.CharacterId == m_characterId)
@@ -96,10 +96,10 @@ public class DramaChangeActorState : DramaBase
 				switch (m_stateType)
 				{
 				case EStateType.Show:
-					actor.SetActiveSafely(_1: true);
+					actor.SetActiveSafely(p2: true);
 					break;
 				case EStateType.Hide:
-					actor.SetActiveSafely(_1: false);
+					actor.SetActiveSafely(p2: false);
 					break;
 				case EStateType.Dead:
 					actor.IsDead = true;

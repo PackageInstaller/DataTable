@@ -5,26 +5,12 @@ namespace BlackJack.ProjectU.Common;
 public class LogicEventSwapSkill : LogicEvent
 {
 	[CompilerGenerated]
-	private int _0024PK;
-
-	[CompilerGenerated]
 	private int _0024qK;
 
-	public int SrcSkillId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024PK;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024PK = value;
-		}
-	}
+	[CompilerGenerated]
+	private int _0024QK;
 
-	public int SwapSkillId
+	public int SrcSkillId
 	{
 		[CompilerGenerated]
 		get
@@ -38,11 +24,25 @@ public class LogicEventSwapSkill : LogicEvent
 		}
 	}
 
-	public LogicEventSwapSkill(int _1, int _1)
+	public int SwapSkillId
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024QK;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024QK = value;
+		}
+	}
+
+	public LogicEventSwapSkill(int p1, int p2)
 	{
 		m_eventCategory = LogicEventCategory.LogicEventCategory_Skill;
 		m_eventId = LogicEventIDDefine.LogicEventIDDefine_SwapSkill;
-		SrcSkillId = _1;
-		SwapSkillId = _1;
+		SrcSkillId = p1;
+		SwapSkillId = p2;
 	}
 }

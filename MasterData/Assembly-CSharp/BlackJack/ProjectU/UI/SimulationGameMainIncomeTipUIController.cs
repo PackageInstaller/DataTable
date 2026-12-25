@@ -33,21 +33,21 @@ public sealed class SimulationGameMainIncomeTipUIController : UIControllerBase
 
 	public event Action EventOnPerformanceEnd;
 
-	public void ShowIncomeTip(SimulationGameUtil.EmotionSpawnInfo _1)
+	public void ShowIncomeTip(SimulationGameUtil.EmotionSpawnInfo p1)
 	{
 		IncomeTipInfo item = new IncomeTipInfo
 		{
-			Info = _1,
+			Info = p1,
 			DelayTime = 0.2f,
 			ShowTime = 2f
 		};
 		m_pendingTips.Enqueue(item);
 	}
 
-	public void OnUpdate(float _1)
+	public void OnUpdate(float p1)
 	{
-		UpdatePendingTips(_1);
-		UpdateActiveTips(_1);
+		UpdatePendingTips(p1);
+		UpdateActiveTips(p1);
 	}
 
 	public void ClearAllTips()
@@ -96,11 +96,11 @@ public sealed class SimulationGameMainIncomeTipUIController : UIControllerBase
 		}
 	}
 
-	private void UpdatePendingTips(float _1)
+	private void UpdatePendingTips(float p1)
 	{
 		foreach (IncomeTipInfo pendingTip in m_pendingTips)
 		{
-			pendingTip.DelayTime -= _1;
+			pendingTip.DelayTime -= p1;
 		}
 		int num = 0;
 		int count = m_tipControllers.Count;
@@ -116,25 +116,25 @@ public sealed class SimulationGameMainIncomeTipUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateActiveTips(float _1)
+	private void UpdateActiveTips(float p1)
 	{
 		foreach (SimulationGameMainIncomeTipItemUIController tipController in m_tipControllers)
 		{
 			if (tipController.IsActive)
 			{
-				tipController.OnUpdate(_1);
+				tipController.OnUpdate(p1);
 			}
 		}
 	}
 
-	private void ShowTipNow(IncomeTipInfo _1)
+	private void ShowTipNow(IncomeTipInfo p1)
 	{
 		SimulationGameMainIncomeTipItemUIController availableTipController = GetAvailableTipController();
 		if (availableTipController != null)
 		{
 			availableTipController.gameObject.SetActive(value: true);
 			availableTipController.transform.SetAsLastSibling();
-			availableTipController.Show(_1.Info, _1.ShowTime);
+			availableTipController.Show(p1.Info, p1.ShowTime);
 		}
 	}
 
@@ -150,8 +150,8 @@ public sealed class SimulationGameMainIncomeTipUIController : UIControllerBase
 		return null;
 	}
 
-	private void OnTipHide(SimulationGameMainIncomeTipItemUIController _1)
+	private void OnTipHide(SimulationGameMainIncomeTipItemUIController p1)
 	{
-		_1.gameObject.SetActive(value: false);
+		p1.gameObject.SetActive(value: false);
 	}
 }

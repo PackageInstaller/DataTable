@@ -85,7 +85,7 @@ public class GDBattlePushInfoUICtrl : UIControllerBase
 			CommonItemIconUIController component = gameObject.GetComponent<CommonItemIconUIController>();
 			component.RegisterDefaultItemClick();
 			m_itemCtrls.Add(component);
-			m_itemCtrls.get_Item(i).SetActiveSafely(_1: false);
+			m_itemCtrls.get_Item(i).SetActiveSafely(p2: false);
 		}
 	}
 
@@ -96,30 +96,30 @@ public class GDBattlePushInfoUICtrl : UIControllerBase
 		m_itemCtrls = null;
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataGDTribulationNormalBattleInfo _1, ConfigDataBattleSceneInfo _1)
+	public void UpdateView(ConfigDataGDTribulationNormalBattleInfo p1, ConfigDataBattleSceneInfo p2)
 	{
-		m_titleText.SetTextSafely(_1.SceneName);
-		m_descText.SetTextSafely(_1.SceneDesc);
-		m_levelValueText.SetTextSafely(_1.DefaultNpcLevel);
-		UpdateRewardInfo(_1);
-		UpdateAchieveInfo(_1);
+		m_titleText.SetTextSafely(p2.SceneName);
+		m_descText.SetTextSafely(p1.SceneDesc);
+		m_levelValueText.SetTextSafely(p2.DefaultNpcLevel);
+		UpdateRewardInfo(p1);
+		UpdateAchieveInfo(p2);
 	}
 
-	private void UpdateRewardInfo(ConfigDataGDTribulationNormalBattleInfo _1)
+	private void UpdateRewardInfo(ConfigDataGDTribulationNormalBattleInfo p1)
 	{
 		for (int i = 0; i < 5; i++)
 		{
-			m_itemCtrls.get_Item(i).SetActiveSafely(_1: false);
-			m_gotObjects[i].SetActiveSafely(_1: false);
+			m_itemCtrls.get_Item(i).SetActiveSafely(p2: false);
+			m_gotObjects[i].SetActiveSafely(p2: false);
 		}
-		UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrls, _1.FirstPassDropId, true);
-		GDTribulationLevelInfo gDTribulationLevelInfo = GDTribulationMainUtil.GetGDTribulationLevelInfo(_1.ID);
+		UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrls, p1.FirstPassDropId, p3: true);
+		GDTribulationLevelInfo gDTribulationLevelInfo = GDTribulationMainUtil.GetGDTribulationLevelInfo(p1.ID);
 		if (gDTribulationLevelInfo == null || !gDTribulationLevelInfo.FirstPass)
 		{
 			return;
@@ -129,14 +129,14 @@ public class GDBattlePushInfoUICtrl : UIControllerBase
 			if (m_itemCtrls.get_Item(j).gameObject.activeSelf)
 			{
 				m_itemCtrls.get_Item(j).ShowGreyState();
-				m_gotObjects[j].SetActiveSafely(_1: true);
+				m_gotObjects[j].SetActiveSafely(p2: true);
 			}
 		}
 	}
 
-	private void UpdateAchieveInfo(ConfigDataBattleSceneInfo _1)
+	private void UpdateAchieveInfo(ConfigDataBattleSceneInfo p1)
 	{
-		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024avb(_1, BattleType.BattleType_None);
+		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024HVb(p1, BattleType.BattleType_None);
 		int num = 0;
 		int num2 = 0;
 		foreach (ConfigDataBattleAchievementInfo item in list)

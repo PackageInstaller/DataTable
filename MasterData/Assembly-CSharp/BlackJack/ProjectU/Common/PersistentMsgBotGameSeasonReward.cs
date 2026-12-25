@@ -6,40 +6,40 @@ namespace BlackJack.ProjectU.Common;
 public class PersistentMsgBotGameSeasonReward : PersistentMsgBase
 {
 	[CompilerGenerated]
-	private int _0024JNA;
+	private int _0024CoA;
 
 	[CompilerGenerated]
-	private int _0024kNA;
+	private int _0024doA;
 
 	[CompilerGenerated]
-	private int _0024KNA;
+	private int _0024DoA;
 
 	[CompilerGenerated]
-	private int _0024lNA;
+	private int _0024eoA;
 
 	[CompilerGenerated]
-	private int _0024LNA;
+	private int _0024EoA;
 
 	[CompilerGenerated]
-	private int _0024mNA;
+	private int _0024foA;
 
 	[CompilerGenerated]
-	private DateTime _0024MNA;
+	private DateTime _0024FoA;
 
 	[CompilerGenerated]
-	private DateTime _0024nNA;
+	private DateTime _0024goA;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024JNA;
+			return _0024CoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JNA = value;
+			_0024CoA = value;
 		}
 	}
 
@@ -48,12 +48,12 @@ public class PersistentMsgBotGameSeasonReward : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024kNA;
+			return _0024doA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kNA = value;
+			_0024doA = value;
 		}
 	}
 
@@ -62,12 +62,12 @@ public class PersistentMsgBotGameSeasonReward : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024KNA;
+			return _0024DoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KNA = value;
+			_0024DoA = value;
 		}
 	}
 
@@ -76,12 +76,12 @@ public class PersistentMsgBotGameSeasonReward : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024lNA;
+			return _0024eoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lNA = value;
+			_0024eoA = value;
 		}
 	}
 
@@ -90,12 +90,12 @@ public class PersistentMsgBotGameSeasonReward : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024LNA;
+			return _0024EoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LNA = value;
+			_0024EoA = value;
 		}
 	}
 
@@ -104,12 +104,12 @@ public class PersistentMsgBotGameSeasonReward : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024mNA;
+			return _0024foA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mNA = value;
+			_0024foA = value;
 		}
 	}
 
@@ -118,12 +118,12 @@ public class PersistentMsgBotGameSeasonReward : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024MNA;
+			return _0024FoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MNA = value;
+			_0024FoA = value;
 		}
 	}
 
@@ -132,12 +132,12 @@ public class PersistentMsgBotGameSeasonReward : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024nNA;
+			return _0024goA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nNA = value;
+			_0024goA = value;
 		}
 	}
 

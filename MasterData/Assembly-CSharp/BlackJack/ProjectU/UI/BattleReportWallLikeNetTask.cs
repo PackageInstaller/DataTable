@@ -10,10 +10,10 @@ public class BattleReportWallLikeNetTask : NetWorkTaskBase
 
 	private bool m_isLike;
 
-	public BattleReportWallLikeNetTask(ulong _1, bool _1)
+	public BattleReportWallLikeNetTask(ulong p1, bool p2)
 	{
-		m_instanceId = _1;
-		m_isLike = _1;
+		m_instanceId = p1;
+		m_isLike = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,9 +44,9 @@ public class BattleReportWallLikeNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	private void OnNetAck(int _1, ulong _1, bool _1)
+	private void OnNetAck(int p1, ulong p2, bool p3)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

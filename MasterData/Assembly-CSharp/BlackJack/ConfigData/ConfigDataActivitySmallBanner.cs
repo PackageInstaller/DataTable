@@ -78,13 +78,13 @@ public sealed class ConfigDataActivitySmallBanner : IMessage<ConfigDataActivityS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataActivitySmallBanner(ConfigDataActivitySmallBanner _1)
+	public ConfigDataActivitySmallBanner(ConfigDataActivitySmallBanner p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Image_ = _1.Image_;
-		ActivityId_ = _1.ActivityId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Image_ = p1.Image_;
+		ActivityId_ = p1.ActivityId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ConfigDataActivitySmallBanner : IMessage<ConfigDataActivityS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataActivitySmallBanner);
+		return Equals(p1 as ConfigDataActivitySmallBanner);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataActivitySmallBanner _1)
+	public bool Equals(ConfigDataActivitySmallBanner p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Image != _1.Image)
+		if (Image != p1.Image)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ConfigDataActivitySmallBanner : IMessage<ConfigDataActivityS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Image.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Image);
+			p1.WriteRawTag(26);
+			p1.WriteString(Image);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ActivityId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ConfigDataActivitySmallBanner : IMessage<ConfigDataActivityS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataActivitySmallBanner _1)
+	public void MergeFrom(ConfigDataActivitySmallBanner p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Image.Length != 0)
+			if (p1.Image.Length != 0)
 			{
-				Image = _1.Image;
+				Image = p1.Image;
 			}
-			if (_1.ActivityId != 0)
+			if (p1.ActivityId != 0)
 			{
-				ActivityId = _1.ActivityId;
+				ActivityId = p1.ActivityId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Image = string.Intern(_1.ReadString());
+				Image = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			}
 		}

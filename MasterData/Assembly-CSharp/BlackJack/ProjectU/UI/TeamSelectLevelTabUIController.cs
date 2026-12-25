@@ -42,18 +42,18 @@ public class TeamSelectLevelTabUIController : UIControllerBase
 		m_toggleGroup.actionOnSelectionChanged = OnSelectionChanged;
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		TeamSelectLevelTabItemUIController teamSelectLevelTabItemUIController = GameObjectUtility.AddControllerToGameObject<TeamSelectLevelTabItemUIController>(_1.obj);
-		_1.AddComponent(teamSelectLevelTabItemUIController);
+		TeamSelectLevelTabItemUIController p2 = GameObjectUtility.AddControllerToGameObject<TeamSelectLevelTabItemUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
-	private void OnSelectionChanged(int _1)
+	private void OnSelectionChanged(int p1)
 	{
 		UnchartedGroupItemInfo unchartedGroupItemInfo = null;
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			unchartedGroupItemInfo = m_itemInfoList.GetValueSafely(_1 - 1);
+			unchartedGroupItemInfo = m_itemInfoList.GetValueSafely(p1 - 1);
 		}
 		if (unchartedGroupItemInfo == null || (unchartedGroupItemInfo.isOpened && unchartedGroupItemInfo.isUnlocked))
 		{
@@ -65,13 +65,13 @@ public class TeamSelectLevelTabUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(UnchartedGroupInfo _1)
+	public void UpdateView(UnchartedGroupInfo p1)
 	{
-		CollectGroupInfo(_1);
+		CollectGroupInfo(p1);
 		m_itemPool.ReleaseAll();
 		m_itemCtrlList.Clear();
 		TeamSelectLevelTabItemUIController teamSelectLevelTabItemUIController = m_itemPool.FetchComponent<TeamSelectLevelTabItemUIController>();
-		teamSelectLevelTabItemUIController.UpdateView(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_All), false, false);
+		teamSelectLevelTabItemUIController.UpdateView(ConfigDataUtils._0024thb(StringTableId.StringTableId_Character_All), p2: false, p3: false);
 		m_itemCtrlList.Add(teamSelectLevelTabItemUIController);
 		for (int i = 0; i < m_itemInfoList.Count; i++)
 		{
@@ -79,27 +79,27 @@ public class TeamSelectLevelTabUIController : UIControllerBase
 			if (unchartedGroupItemInfo.isOpened)
 			{
 				teamSelectLevelTabItemUIController = m_itemPool.FetchComponent<TeamSelectLevelTabItemUIController>();
-				teamSelectLevelTabItemUIController.UpdateView(unchartedGroupItemInfo.level.ToString(), _1: true, !unchartedGroupItemInfo.isUnlocked);
+				teamSelectLevelTabItemUIController.UpdateView(unchartedGroupItemInfo.level.ToString(), p2: true, !unchartedGroupItemInfo.isUnlocked);
 				m_itemCtrlList.Add(teamSelectLevelTabItemUIController);
 			}
 		}
 		m_toggleGroup.UpdateToggleList(m_itemCtrlList);
-		m_toggleGroup.Select(0, _1: true);
+		m_toggleGroup.Select(0, p2: true);
 	}
 
 	public void FocusSelected()
 	{
-		int num = ((m_selectedGroupItemInfo != null) ? (1 + m_itemInfoList.IndexOf(m_selectedGroupItemInfo)) : 0);
-		UIUtility.SetNormalizeOfScrollIndex(m_scrollRect, num, 1 + m_itemInfoList.Count);
+		int p = ((m_selectedGroupItemInfo != null) ? (1 + m_itemInfoList.IndexOf(m_selectedGroupItemInfo)) : 0);
+		UIUtility.SetNormalizeOfScrollIndex(m_scrollRect, p, 1 + m_itemInfoList.Count);
 	}
 
-	private void CollectGroupInfo(UnchartedGroupInfo _1)
+	private void CollectGroupInfo(UnchartedGroupInfo p1)
 	{
 		m_itemInfoList.Clear();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.UpdateState();
-			m_itemInfoList.AddRange(_1.itemInfoList);
+			p1.UpdateState();
+			m_itemInfoList.AddRange(p1.itemInfoList);
 		}
 	}
 }

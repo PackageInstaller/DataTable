@@ -45,31 +45,31 @@ public class QuShuiEntryView : UIControllerBase
 	[AutoBind("./RemindGroup/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_txtRemindValue;
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[QuShuiEntryView] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[QuShuiEntryView] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[QuShuiEntryView] {_1}");
+			Debug.Log($"[QuShuiEntryView] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[QuShuiEntryView] {_1}");
+		Debug.LogWarning($"[QuShuiEntryView] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[QuShuiEntryView] {_1}");
+		Debug.LogError($"[QuShuiEntryView] {p1}");
 	}
 
-	public static void LogException(Exception _1, string _1 = "")
+	public static void LogException(Exception p1, string p2 = "")
 	{
-		Debug.LogError($"[QuShuiEntryView] {_1}{_1.Message}");
+		Debug.LogError($"[QuShuiEntryView] {p2}{p1.Message}");
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -84,101 +84,101 @@ public class QuShuiEntryView : UIControllerBase
 		SetValueText(string.Empty);
 	}
 
-	public void InitData(GameFunctionType _1, OperationalActivityType _1)
+	public void InitData(GameFunctionType p1, OperationalActivityType p2)
 	{
-		GameFuncType = _1;
-		ActivityType = _1;
+		GameFuncType = p1;
+		ActivityType = p2;
 	}
 
-	public void SetQuShuiLiuShangActivityId(int _1)
+	public void SetQuShuiLiuShangActivityId(int p1)
 	{
-		QuShuiLiuShangActivityId = _1;
-		MissionId = QuShuiLiuShangUIHelper.GetEntryMissionIdByQuShuiLiuShangActivity(_1, ActivityType);
+		QuShuiLiuShangActivityId = p1;
+		MissionId = QuShuiLiuShangUIHelper.GetEntryMissionIdByQuShuiLiuShangActivity(p1, ActivityType);
 	}
 
-	public QuShuiEntryView SetActive(bool _1)
+	public QuShuiEntryView SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 		return this;
 	}
 
-	public void SetEntryClickListener(Action<UIControllerBase> _1)
+	public void SetEntryClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btnEntry", _1);
+		SetButtonClickListener("m_btnEntry", p1);
 	}
 
-	public void SetRemindClickListener(Action<UIControllerBase> _1)
+	public void SetRemindClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btnRemind", _1);
+		SetButtonClickListener("m_btnRemind", p1);
 	}
 
-	public void SetValueText(string _1)
+	public void SetValueText(string p1)
 	{
-		m_txtRemindValue.SetTextSafely(_1);
+		m_txtRemindValue.SetTextSafely(p1);
 	}
 
-	public void SetTimeText(string _1)
+	public void SetTimeText(string p1)
 	{
-		m_txtTime.SetTextSafely(_1);
-		m_txtTime.SetActiveSafely(!string.IsNullOrEmpty(_1));
+		m_txtTime.SetTextSafely(p1);
+		m_txtTime.SetActiveSafely(!string.IsNullOrEmpty(p1));
 	}
 
-	public void SetTimeText(DateTime _1, DateTime _1)
+	public void SetTimeText(DateTime p1, DateTime p2)
 	{
-		float num = (float)(_1 - _1).TotalDays;
+		float num = (float)(p2 - p1).TotalDays;
 		if (num <= 0f)
 		{
 			SetTimeText(string.Empty);
-			m_characterSpine.SetActiveSafely(_1: true);
+			m_characterSpine.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			int num2 = Mathf.CeilToInt(num);
-			SetTimeText(QuShuiLiuShangUIHelper.GetTips1(num2));
-			m_characterSpine.SetActiveSafely(_1: false);
+			int p3 = Mathf.CeilToInt(num);
+			SetTimeText(QuShuiLiuShangUIHelper.GetTips1(p3));
+			m_characterSpine.SetActiveSafely(p2: false);
 		}
 	}
 
 	public void Refresh()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = ((ActivityType != OperationalActivityType.OperationalActivityType_Delegate) ? GameStaticVar.gamePlayer._0024xYD(ActivityType) : QuShuiLiuShangUIHelper.GetShanHeYiDongActivity());
-		RefreshDays(iLBOperationalActivityBase);
-		RefreshCupRewardAndRedPoint(iLBOperationalActivityBase);
-		RefreshTitleRedPoint(iLBOperationalActivityBase);
+		ILBOperationalActivityBase p = ((ActivityType != OperationalActivityType.OperationalActivityType_Delegate) ? GameStaticVar.gamePlayer._0024zZD(ActivityType) : QuShuiLiuShangUIHelper.GetShanHeYiDongActivity());
+		RefreshDays(p);
+		RefreshCupRewardAndRedPoint(p);
+		RefreshTitleRedPoint(p);
 	}
 
-	public void RefreshDays(ILBOperationalActivityBase _1)
+	public void RefreshDays(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			SetTimeText(string.Empty);
-			m_characterSpine.SetActiveSafely(_1: false);
+			m_characterSpine.SetActiveSafely(p2: false);
 		}
 		else
 		{
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-			DateTime dateTime = _1._0024RIe();
-			SetTimeText(currServerTime, dateTime);
+			DateTime p2 = p1._0024Gke();
+			SetTimeText(currServerTime, p2);
 		}
 	}
 
-	public void RefreshCupRewardAndRedPoint(ILBOperationalActivityBase _1)
+	public void RefreshCupRewardAndRedPoint(ILBOperationalActivityBase p1)
 	{
 		if (MissionId == 0)
 		{
-			m_remindGroup.SetActiveSafely(_1: false);
+			m_remindGroup.SetActiveSafely(p2: false);
 			return;
 		}
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(MissionId);
 		if (configDataMissionInfo == null)
 		{
-			m_remindGroup.SetActiveSafely(_1: false);
+			m_remindGroup.SetActiveSafely(p2: false);
 			return;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		if (_1 == null || !_1._0024tIe(currServerTime))
+		if (p1 == null || !p1._0024ike(currServerTime))
 		{
-			m_remindGroup.SetActiveSafely(_1: false);
+			m_remindGroup.SetActiveSafely(p2: false);
 			return;
 		}
 		int num = 0;
@@ -191,30 +191,30 @@ public class QuShuiEntryView : UIControllerBase
 			}
 		}
 		SetValueText(num.ToString());
-		bool flag = GameStaticVar.gamePlayer._0024mxD(MissionId)?._0024tHe() ?? false;
-		bool flag2 = GameStaticVar.gamePlayer._0024rxD(MissionId);
+		bool flag = GameStaticVar.gamePlayer._0024oyD(MissionId)?._0024ije() ?? false;
+		bool flag2 = GameStaticVar.gamePlayer._0024tyD(MissionId);
 		m_remindGroup.SetActiveSafely(flag || !flag2);
 		m_redPointOfRemind.SetActiveSafely(flag);
 	}
 
-	public void RefreshTitleRedPoint(ILBOperationalActivityBase _1)
+	public void RefreshTitleRedPoint(ILBOperationalActivityBase p1)
 	{
-		bool flag = false;
+		bool p2 = false;
 		switch (ActivityType)
 		{
 		case OperationalActivityType.OperationalActivityType_FeiHuaLing:
-			flag = FeiHuaLingUIHelper.HasRedPoint();
+			p2 = FeiHuaLingUIHelper.HasRedPoint();
 			break;
 		case OperationalActivityType.OperationalActivityType_PinBallMachine:
-			flag = QuShuiLiuShangUIHelper.HasLaoMaoMangHeRedPoint(_1: false);
+			p2 = QuShuiLiuShangUIHelper.HasLaoMaoMangHeRedPoint(p1: false);
 			break;
 		case OperationalActivityType.OperationalActivityType_FreeTenSelect:
-			flag = QuShuiLiuShangUIHelper.HasMianFeiZhaoHuanRedPoint(_1: false);
+			p2 = QuShuiLiuShangUIHelper.HasMianFeiZhaoHuanRedPoint(p1: false);
 			break;
 		case OperationalActivityType.OperationalActivityType_Delegate:
-			flag = QuShuiLiuShangUIHelper.HasShanHeYiDongRedPoint(_1: false);
+			p2 = QuShuiLiuShangUIHelper.HasShanHeYiDongRedPoint(p1: false);
 			break;
 		}
-		m_redPointOfTitle.SetActiveSafely(flag);
+		m_redPointOfTitle.SetActiveSafely(p2);
 	}
 }

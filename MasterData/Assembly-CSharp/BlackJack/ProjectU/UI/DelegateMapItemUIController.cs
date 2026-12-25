@@ -68,41 +68,41 @@ public class DelegateMapItemUIController : UIControllerBase
 		m_mainBtn.onClick.AddListener(OnClicked);
 	}
 
-	public void UpdateView(DelegateDistrictInfo _1)
+	public void UpdateView(DelegateDistrictInfo p1)
 	{
-		m_districtInfo = _1;
-		m_bgImage.sprite = AssetUtility.GetSprite(_1.configInfo.IconPath);
+		m_districtInfo = p1;
+		m_bgImage.sprite = AssetUtility.GetSprite(p1.configInfo.IconPath);
 		if (m_nameObj != null)
 		{
 			EZ_PoolManager.Despawn(m_nameObj.transform);
 		}
-		m_nameObj = GetNameObject(_1.configInfo.NamePath);
+		m_nameObj = GetNameObject(p1.configInfo.NamePath);
 		SetMainStateCtrlNameObj();
-		if (_1.isLocked)
+		if (p1.isLocked)
 		{
-			m_mainStateCtrl.SetToUIStateExtra("Gray", true);
+			m_mainStateCtrl.SetToUIStateExtra("Gray", p2: true);
 			m_typeStateCtrl.SetToUIStateExtra("NoPres");
-			string[] array = _1.configInfo.Desc.Split('|');
+			string[] array = p1.configInfo.Desc.Split('|');
 			m_maskNumText.text = ((array.Length != 0) ? array[0] : string.Empty);
 			m_maskNameText.text = ((array.Length > 1) ? array[1] : string.Empty);
-			m_assistObj.SetActiveSafely(_1: false);
-			m_dailyObj.SetActiveSafely(_1: false);
-			m_redMarkObj.SetActiveSafely(_1: false);
+			m_assistObj.SetActiveSafely(p2: false);
+			m_dailyObj.SetActiveSafely(p2: false);
+			m_redMarkObj.SetActiveSafely(p2: false);
 			return;
 		}
-		m_mainStateCtrl.SetToUIStateExtra("Normal", true);
-		int prestigeValue = _1.prestigeValue;
-		int num = ((_1.prestigeInfo != null) ? _1.prestigeInfo.MaxValue : 0);
+		m_mainStateCtrl.SetToUIStateExtra("Normal", p2: true);
+		int prestigeValue = p1.prestigeValue;
+		int num = ((p1.prestigeInfo != null) ? p1.prestigeInfo.MaxValue : 0);
 		m_curPrestigeText.text = prestigeValue.ToString();
 		m_maxPrestigeText.text = num.ToString();
-		if (_1.prestigeInfo != null)
+		if (p1.prestigeInfo != null)
 		{
 			m_repNameText.enabled = true;
 			m_repBgImage.enabled = true;
-			m_repNameText.text = _1.prestigeInfo.Name;
-			float r = (float)_1.prestigeInfo.ColorR / 255f;
-			float g = (float)_1.prestigeInfo.ColorG / 255f;
-			float b = (float)_1.prestigeInfo.ColorB / 255f;
+			m_repNameText.text = p1.prestigeInfo.Name;
+			float r = (float)p1.prestigeInfo.ColorR / 255f;
+			float g = (float)p1.prestigeInfo.ColorG / 255f;
+			float b = (float)p1.prestigeInfo.ColorB / 255f;
 			Color color = new Color(r, g, b);
 			m_repNameText.color = color;
 			m_repBgImage.color = color;
@@ -113,25 +113,25 @@ public class DelegateMapItemUIController : UIControllerBase
 			m_repBgImage.enabled = false;
 		}
 		CommonUIStateController typeStateCtrl = m_typeStateCtrl;
-		string text;
-		if (_1.HasLimitTime)
+		string p2;
+		if (p1.HasLimitTime)
 		{
-			text = "LimitTime";
+			p2 = "LimitTime";
 		}
 		else
 		{
-			text = (_1.hasPrestige ? "Normal" : "NoPres");
+			p2 = (p1.hasPrestige ? "Normal" : "NoPres");
 		}
-		typeStateCtrl.SetToUIStateExtra(text);
-		GetMissionState(out var _2, out var _3);
-		m_assistObj.SetActiveSafely(_2);
-		m_dailyObj.SetActiveSafely(_3);
+		typeStateCtrl.SetToUIStateExtra(p2);
+		GetMissionState(out var p3, out var p4);
+		m_assistObj.SetActiveSafely(p3);
+		m_dailyObj.SetActiveSafely(p4);
 		RefreshRedPointState();
 	}
 
-	private GameObject GetNameObject(string _1)
+	private GameObject GetNameObject(string p1)
 	{
-		GameObject asset = AssetUtility.GetAsset<GameObject>(_1);
+		GameObject asset = AssetUtility.GetAsset<GameObject>(p1);
 		if (asset != null)
 		{
 			Transform transform = EZ_PoolManager.Spawn(asset.transform, m_nameRoot.transform);
@@ -177,8 +177,8 @@ public class DelegateMapItemUIController : UIControllerBase
 
 	public void RefreshRedPointState()
 	{
-		bool flag = NeedShowRedMark();
-		m_redMarkObj.SetActiveSafely(flag);
+		bool p = NeedShowRedMark();
+		m_redMarkObj.SetActiveSafely(p);
 	}
 
 	private bool NeedShowRedMark()
@@ -190,7 +190,7 @@ public class DelegateMapItemUIController : UIControllerBase
 		foreach (ConfigDataDelegateMissionInfo mission in districtInfo.missionList)
 		{
 			int iD = mission.ID;
-			if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MountainRiverMission, iD, false) && GameStaticVar.gamePlayer._0024dqD(iD, out var _) && GameStaticVar.gamePlayer._0024WPD(iD) == null && GameStaticVar.gamePlayer._0024gqD(iD) == null && (!GameStaticVar.gamePlayer._0024ZPD(iD) || !mission.IsDisposable) && GameStaticVar.gamePlayer._0024AqD(iD) && GameStaticVar.gamePlayer._0024vzd(GameFunctionType.GameFunctionType_DelegateMission, (int)districtInfo.type, iD))
+			if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MountainRiverMission, iD, p3: false) && GameStaticVar.gamePlayer._0024frD(iD, out var _) && GameStaticVar.gamePlayer._0024YQD(iD) == null && GameStaticVar.gamePlayer._0024irD(iD) == null && (!GameStaticVar.gamePlayer._0024BrD(iD) || !mission.IsDisposable) && GameStaticVar.gamePlayer._0024CrD(iD) && GameStaticVar.gamePlayer._0024xaD(GameFunctionType.GameFunctionType_DelegateMission, (int)districtInfo.type, iD))
 			{
 				return true;
 			}
@@ -198,25 +198,25 @@ public class DelegateMapItemUIController : UIControllerBase
 		return false;
 	}
 
-	private void GetMissionState(out bool _1, out bool _1)
+	private void GetMissionState(out bool p1, out bool p2)
 	{
-		_1 = false;
-		_1 = false;
+		p1 = false;
+		p2 = false;
 		foreach (ConfigDataDelegateMissionInfo mission in districtInfo.missionList)
 		{
 			bool flag = DelegateUIUtility.IsMissionAssist(mission);
 			bool flag2 = DelegateUIUtility.IsMissionDaily(mission);
-			if (GameStaticVar.gamePlayer._0024dqD(mission.ID, out var _))
+			if (GameStaticVar.gamePlayer._0024frD(mission.ID, out var _))
 			{
 				if (flag)
 				{
-					_1 = true;
+					p1 = true;
 				}
 				else if (flag2)
 				{
-					_1 = true;
+					p2 = true;
 				}
-				if (_1 & _1)
+				if (p1 & p2)
 				{
 					break;
 				}

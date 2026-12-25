@@ -8,15 +8,15 @@ public class EmptyImage : Graphic
 {
 	public bool m_visible;
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
 		if (m_visible)
 		{
-			base.OnPopulateMesh(_1);
+			base.OnPopulateMesh(p1);
 		}
 		else
 		{
-			_1.Clear();
+			p1.Clear();
 		}
 	}
 }

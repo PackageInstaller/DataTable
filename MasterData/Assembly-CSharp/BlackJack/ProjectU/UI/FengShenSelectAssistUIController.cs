@@ -43,7 +43,7 @@ public class FengShenSelectAssistUIController : UIControllerBase
 		private set
 		{
 			m_assistCharId = value;
-			m_tipTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTip1), (m_assistCharId > 0) ? "1/1" : "0/1");
+			m_tipTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_FengShenTip1), (m_assistCharId > 0) ? "1/1" : "0/1");
 		}
 	}
 
@@ -53,15 +53,15 @@ public class FengShenSelectAssistUIController : UIControllerBase
 		m_heroPool.Setup(m_item, m_content);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdatePanel()
 	{
 		AssistCharId = 0;
-		m_selectBtn.GetComponent<UIGraphicGrayComponent>().SetGrayState(_1: true);
+		m_selectBtn.GetComponent<UIGraphicGrayComponent>().SetGrayState(p1: true);
 		m_selectBtn.interactable = false;
 		FengShenRoundInfo roundInfo = FengShenGameUtil.GetRoundInfo();
 		ConfigDataFengShenAssistListInfo assistListConfig = FengShenGameUtil.GetAssistListConfig();
@@ -69,31 +69,31 @@ public class FengShenSelectAssistUIController : UIControllerBase
 		{
 			return;
 		}
-		bool  = false;
+		bool p = false;
 		for (int i = 0; i < assistListConfig.SelectList.Count; i++)
 		{
-			FengShenSelectAssistItemUIController fengShenSelectAssistItemUIController = m_heroPool.Refresh(i, out );
-			if ()
+			FengShenSelectAssistItemUIController fengShenSelectAssistItemUIController = m_heroPool.Refresh(i, out p);
+			if (p)
 			{
 				fengShenSelectAssistItemUIController.EventOnClick += SelectHero;
 			}
-			StaticActor staticActor = GameStaticVar.gamePlayer._0024Jwd(assistListConfig.SelectList.get_Item(i), roundInfo.Round, roundInfo.TeamLevel) as StaticActor;
-			fengShenSelectAssistItemUIController.SetHeroInfo(new CharacterShowInfo(staticActor, _1: true));
+			StaticActor p2 = GameStaticVar.gamePlayer._0024Lxd(assistListConfig.SelectList.get_Item(i), roundInfo.Round, roundInfo.TeamLevel) as StaticActor;
+			fengShenSelectAssistItemUIController.SetHeroInfo(new CharacterShowInfo(p2, p2: true));
 			fengShenSelectAssistItemUIController.SelectHeroInfo(null);
 		}
 		m_heroPool.DeactiveFrom(assistListConfig.SelectList.Count);
-		m_titleTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTip2), UIUtility.GetSingleChineseNumber(roundInfo.Loop + 1));
+		m_titleTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_FengShenTip2), UIUtility.GetSingleChineseNumber(roundInfo.Loop + 1));
 	}
 
-	private void SelectHero(CharacterShowInfo _1)
+	private void SelectHero(CharacterShowInfo p1)
 	{
-		AssistCharId = _1.m_confInfo.ID;
+		AssistCharId = p1.m_confInfo.ID;
 		List<FengShenSelectAssistItemUIController> list = m_heroPool.GetList();
 		for (int i = 0; i < list.Count; i++)
 		{
-			list.get_Item(i).SelectHeroInfo(_1);
+			list.get_Item(i).SelectHeroInfo(p1);
 		}
-		m_selectBtn.GetComponent<UIGraphicGrayComponent>().SetGrayState(_1: false);
+		m_selectBtn.GetComponent<UIGraphicGrayComponent>().SetGrayState(p1: false);
 		m_selectBtn.interactable = true;
 	}
 }

@@ -33,7 +33,7 @@ public sealed class ConfigDataJiuRuProRefreshRuleInfo : IMessage<ConfigDataJiuRu
 
 	public const int NewCharacterRefreshInfosFieldNumber = 6;
 
-	private static readonly FieldCodec<JiuRuProCharacterGroupType> _repeated_NewCharacterRefreshInfos_codec = FieldCodec.ForEnum(50u, (JiuRuProCharacterGroupType result) => (int)result, (int result) => (JiuRuProCharacterGroupType)result);
+	private static readonly FieldCodec<JiuRuProCharacterGroupType> _repeated_NewCharacterRefreshInfos_codec = FieldCodec.ForEnum(50u, (JiuRuProCharacterGroupType p1) => (int)p1, (int p1) => (JiuRuProCharacterGroupType)p1);
 
 	private RepeatedField<JiuRuProCharacterGroupType> NewCharacterRefreshInfos_ = CommonFields.DefaultJiuRuProCharacterGroupTypes;
 
@@ -97,15 +97,15 @@ public sealed class ConfigDataJiuRuProRefreshRuleInfo : IMessage<ConfigDataJiuRu
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataJiuRuProRefreshRuleInfo(ConfigDataJiuRuProRefreshRuleInfo _1)
+	public ConfigDataJiuRuProRefreshRuleInfo(ConfigDataJiuRuProRefreshRuleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Wave_ = _1.Wave_;
-		AreaCount_ = _1.AreaCount_;
-		CharacterRefreshInfos_ = _1.CharacterRefreshInfos_.Clone();
-		NewCharacterRefreshInfos_ = _1.NewCharacterRefreshInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Wave_ = p1.Wave_;
+		AreaCount_ = p1.AreaCount_;
+		CharacterRefreshInfos_ = p1.CharacterRefreshInfos_.Clone();
+		NewCharacterRefreshInfos_ = p1.NewCharacterRefreshInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ConfigDataJiuRuProRefreshRuleInfo : IMessage<ConfigDataJiuRu
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataJiuRuProRefreshRuleInfo);
+		return Equals(p1 as ConfigDataJiuRuProRefreshRuleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataJiuRuProRefreshRuleInfo _1)
+	public bool Equals(ConfigDataJiuRuProRefreshRuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Wave != _1.Wave)
+		if (Wave != p1.Wave)
 		{
 			return false;
 		}
-		if (AreaCount != _1.AreaCount)
+		if (AreaCount != p1.AreaCount)
 		{
 			return false;
 		}
-		if (!CharacterRefreshInfos_.Equals(_1.CharacterRefreshInfos_))
+		if (!CharacterRefreshInfos_.Equals(p1.CharacterRefreshInfos_))
 		{
 			return false;
 		}
-		if (!NewCharacterRefreshInfos_.Equals(_1.NewCharacterRefreshInfos_))
+		if (!NewCharacterRefreshInfos_.Equals(p1.NewCharacterRefreshInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ConfigDataJiuRuProRefreshRuleInfo : IMessage<ConfigDataJiuRu
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Wave != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Wave);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Wave);
 		}
 		if (AreaCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(AreaCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(AreaCount);
 		}
-		CharacterRefreshInfos_.WriteTo(_1, _repeated_CharacterRefreshInfos_codec);
-		NewCharacterRefreshInfos_.WriteTo(_1, _repeated_NewCharacterRefreshInfos_codec);
+		CharacterRefreshInfos_.WriteTo(p1, _repeated_CharacterRefreshInfos_codec);
+		NewCharacterRefreshInfos_.WriteTo(p1, _repeated_NewCharacterRefreshInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,28 +237,28 @@ public sealed class ConfigDataJiuRuProRefreshRuleInfo : IMessage<ConfigDataJiuRu
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataJiuRuProRefreshRuleInfo _1)
+	public void MergeFrom(ConfigDataJiuRuProRefreshRuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Wave != 0)
+		if (p1.Wave != 0)
 		{
-			Wave = _1.Wave;
+			Wave = p1.Wave;
 		}
-		if (_1.AreaCount != 0)
+		if (p1.AreaCount != 0)
 		{
-			AreaCount = _1.AreaCount;
+			AreaCount = p1.AreaCount;
 		}
 		if (CharacterRefreshInfos_ == CommonFields.DefaultRefreshInfos)
 		{
 			CharacterRefreshInfos_ = CommonFields.TempRefreshInfos;
-			CharacterRefreshInfos_.Add(_1.CharacterRefreshInfos_);
+			CharacterRefreshInfos_.Add(p1.CharacterRefreshInfos_);
 			if (CharacterRefreshInfos_.Count != 0)
 			{
 				CommonFields.TempRefreshInfos = new RepeatedField<RefreshInfo>();
@@ -270,12 +270,12 @@ public sealed class ConfigDataJiuRuProRefreshRuleInfo : IMessage<ConfigDataJiuRu
 		}
 		else
 		{
-			CharacterRefreshInfos_.Add(_1.CharacterRefreshInfos_);
+			CharacterRefreshInfos_.Add(p1.CharacterRefreshInfos_);
 		}
 		if (NewCharacterRefreshInfos_ == CommonFields.DefaultJiuRuProCharacterGroupTypes)
 		{
 			NewCharacterRefreshInfos_ = CommonFields.TempJiuRuProCharacterGroupTypes;
-			NewCharacterRefreshInfos_.Add(_1.NewCharacterRefreshInfos_);
+			NewCharacterRefreshInfos_.Add(p1.NewCharacterRefreshInfos_);
 			if (NewCharacterRefreshInfos_.Count != 0)
 			{
 				CommonFields.TempJiuRuProCharacterGroupTypes = new RepeatedField<JiuRuProCharacterGroupType>();
@@ -287,36 +287,36 @@ public sealed class ConfigDataJiuRuProRefreshRuleInfo : IMessage<ConfigDataJiuRu
 		}
 		else
 		{
-			NewCharacterRefreshInfos_.Add(_1.NewCharacterRefreshInfos_);
+			NewCharacterRefreshInfos_.Add(p1.NewCharacterRefreshInfos_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Wave = _1.ReadInt32();
+				Wave = p1.ReadInt32();
 				break;
 			case 32u:
-				AreaCount = _1.ReadInt32();
+				AreaCount = p1.ReadInt32();
 				break;
 			case 42u:
 				if (CharacterRefreshInfos_ == CommonFields.DefaultRefreshInfos)
 				{
 					CharacterRefreshInfos_ = CommonFields.TempRefreshInfos;
-					CharacterRefreshInfos_.AddEntriesFrom(_1, _repeated_CharacterRefreshInfos_codec);
+					CharacterRefreshInfos_.AddEntriesFrom(p1, _repeated_CharacterRefreshInfos_codec);
 					if (CharacterRefreshInfos_.Count != 0)
 					{
 						CommonFields.TempRefreshInfos = new RepeatedField<RefreshInfo>();
@@ -328,7 +328,7 @@ public sealed class ConfigDataJiuRuProRefreshRuleInfo : IMessage<ConfigDataJiuRu
 				}
 				else
 				{
-					CharacterRefreshInfos_.AddEntriesFrom(_1, _repeated_CharacterRefreshInfos_codec);
+					CharacterRefreshInfos_.AddEntriesFrom(p1, _repeated_CharacterRefreshInfos_codec);
 				}
 				break;
 			case 48u:
@@ -336,7 +336,7 @@ public sealed class ConfigDataJiuRuProRefreshRuleInfo : IMessage<ConfigDataJiuRu
 				if (NewCharacterRefreshInfos_ == CommonFields.DefaultJiuRuProCharacterGroupTypes)
 				{
 					NewCharacterRefreshInfos_ = CommonFields.TempJiuRuProCharacterGroupTypes;
-					NewCharacterRefreshInfos_.AddEntriesFrom(_1, _repeated_NewCharacterRefreshInfos_codec);
+					NewCharacterRefreshInfos_.AddEntriesFrom(p1, _repeated_NewCharacterRefreshInfos_codec);
 					if (NewCharacterRefreshInfos_.Count != 0)
 					{
 						CommonFields.TempJiuRuProCharacterGroupTypes = new RepeatedField<JiuRuProCharacterGroupType>();
@@ -348,7 +348,7 @@ public sealed class ConfigDataJiuRuProRefreshRuleInfo : IMessage<ConfigDataJiuRu
 				}
 				else
 				{
-					NewCharacterRefreshInfos_.AddEntriesFrom(_1, _repeated_NewCharacterRefreshInfos_codec);
+					NewCharacterRefreshInfos_.AddEntriesFrom(p1, _repeated_NewCharacterRefreshInfos_codec);
 				}
 				break;
 			}

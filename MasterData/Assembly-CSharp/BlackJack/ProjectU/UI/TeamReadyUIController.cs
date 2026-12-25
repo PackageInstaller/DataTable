@@ -103,9 +103,9 @@ public class TeamReadyUIController : UIControllerBase
 		InitSlot(m_playerSlot2, 1);
 		InitSlot(m_playerSlot3, 2);
 		SetButtonClickListener("m_chatButton", OnChatButtonClick);
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_playerPrefab, m_topCanvas.transform);
-		m_topCtrl = GameObjectUtility.AddControllerToGameObject<TeamReadyPlayerUIController>(gameObject);
-		m_topCtrl.SetActiveSafely(_1: false);
+		GameObject p = GameObjectInstanteUtil.Instantiate(m_playerPrefab, m_topCanvas.transform);
+		m_topCtrl = GameObjectUtility.AddControllerToGameObject<TeamReadyPlayerUIController>(p);
+		m_topCtrl.SetActiveSafely(p2: false);
 		m_playerPrefab.SetActive(value: false);
 	}
 
@@ -120,32 +120,32 @@ public class TeamReadyUIController : UIControllerBase
 		TickTimeLeft();
 	}
 
-	public void UpdateView(ISectionTeam _1)
+	public void UpdateView(ISectionTeam p1)
 	{
-		m_team = _1;
-		UnchartedGroupItemInfo groupItem = Singleton<UnchartedManager>.Instance.GetGroupItem(_1.FunctionType, _1.SectionId);
+		m_team = p1;
+		UnchartedGroupItemInfo groupItem = Singleton<UnchartedManager>.Instance.GetGroupItem(p1.FunctionType, p1.SectionId);
 		m_nameText.text = groupItem.groupInfo.name;
 		m_levelText.text = groupItem.level.ToString();
-		m_limitText.text = $"{_1.Setting.JoinMinLevel}-{_1.Setting.JoinMaxLevel}";
+		m_limitText.text = $"{p1.Setting.JoinMinLevel}-{p1.Setting.JoinMaxLevel}";
 		UpdateViewInternal();
 		TickTimeLeft();
 	}
 
-	public void RefreshPlayer(ISectionTeamMember _1)
+	public void RefreshPlayer(ISectionTeamMember p1)
 	{
-		TeamReadyPlayerSlotUIController valueSafely = m_slotList.GetValueSafely(_1.Position);
+		TeamReadyPlayerSlotUIController valueSafely = m_slotList.GetValueSafely(p1.Position);
 		if (valueSafely != null)
 		{
 			TeamPlayerContext context = valueSafely.context;
-			context.Adapt(m_team, _1);
+			context.Adapt(m_team, p1);
 			valueSafely.SetPlayer(context);
 		}
 	}
 
-	public void SetStartBtnState(EStartBtnState _1)
+	public void SetStartBtnState(EStartBtnState p1)
 	{
 		string text = string.Empty;
-		switch (_1)
+		switch (p1)
 		{
 		case EStartBtnState.Start:
 			text = "Start";
@@ -163,31 +163,31 @@ public class TeamReadyUIController : UIControllerBase
 		}
 	}
 
-	public void SetStartBtnInteractable(bool _1)
+	public void SetStartBtnInteractable(bool p1)
 	{
-		m_startBtn.interactable = _1;
+		m_startBtn.interactable = p1;
 	}
 
 	public void ResetCtrl()
 	{
-		m_topCtrl.SetActiveSafely(_1: false);
+		m_topCtrl.SetActiveSafely(p2: false);
 	}
 
-	public void HandleTeamChatMessage(ChatInfo _1)
+	public void HandleTeamChatMessage(ChatInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		string text = string.Empty;
-		if (_1.m_contentType == ChatContentType.Text)
+		if (p1.m_contentType == ChatContentType.Text)
 		{
-			if (_1 is ChatContentText chatContentText)
+			if (p1 is ChatContentText chatContentText)
 			{
 				text = chatContentText.m_text;
 			}
 		}
-		else if (_1.m_contentType == ChatContentType.VoiceFile && _1 is ChatContentVoiceFile chatContentVoiceFile)
+		else if (p1.m_contentType == ChatContentType.VoiceFile && p1 is ChatContentVoiceFile chatContentVoiceFile)
 		{
 			text = chatContentVoiceFile.m_text;
 		}
@@ -197,7 +197,7 @@ public class TeamReadyUIController : UIControllerBase
 		}
 		foreach (TeamReadyPlayerSlotUIController slot in m_slotList)
 		{
-			if (!slot.context.isEmpty && slot.context.userId == _1.m_playerInfo.UserId)
+			if (!slot.context.isEmpty && slot.context.userId == p1.m_playerInfo.UserId)
 			{
 				slot.ShowChatBubble(text);
 				break;
@@ -205,24 +205,24 @@ public class TeamReadyUIController : UIControllerBase
 		}
 	}
 
-	public void AddPlayer(ISectionTeamMember _1)
+	public void AddPlayer(ISectionTeamMember p1)
 	{
 		UpdateViewInternal();
 	}
 
-	public void RemovePlayer(ISectionTeamMember _1)
+	public void RemovePlayer(ISectionTeamMember p1)
 	{
-		if (m_topCtrl.context.userId == _1.UserId)
+		if (m_topCtrl.context.userId == p1.UserId)
 		{
-			m_topCtrl.SetActiveSafely(_1: false);
-			Singleton<EventManager>.Instance._0024vNb(EventID.TeamCamp_HideHighlight);
+			m_topCtrl.SetActiveSafely(p2: false);
+			Singleton<EventManager>.Instance._0024bOb(EventID.TeamCamp_HideHighlight);
 		}
 		UpdateViewInternal();
 	}
 
-	public void SetStayInTeamToggle(bool _1)
+	public void SetStayInTeamToggle(bool p1)
 	{
-		m_selectImage.enabled = _1;
+		m_selectImage.enabled = p1;
 	}
 
 	private void OnReturnBtnClicked()
@@ -249,55 +249,55 @@ public class TeamReadyUIController : UIControllerBase
 		}
 	}
 
-	private void InitSlot(GameObject _1, int _1)
+	private void InitSlot(GameObject p1, int p2)
 	{
-		TeamReadyPlayerSlotUIController teamReadyPlayerSlotUIController = GameObjectUtility.AddControllerToGameObject<TeamReadyPlayerSlotUIController>(_1);
-		teamReadyPlayerSlotUIController.Init(m_playerPrefab, _1);
+		TeamReadyPlayerSlotUIController teamReadyPlayerSlotUIController = GameObjectUtility.AddControllerToGameObject<TeamReadyPlayerSlotUIController>(p1);
+		teamReadyPlayerSlotUIController.Init(m_playerPrefab, p2);
 		teamReadyPlayerSlotUIController.playerCtrl.actionOnBeginDrag = OnPlayerBeginDrag;
 		teamReadyPlayerSlotUIController.playerCtrl.actionOnEndDrag = OnPlayerEndDrag;
 		teamReadyPlayerSlotUIController.playerCtrl.actionOnDrag = OnPlayerDrag;
 		m_slotList.Add(teamReadyPlayerSlotUIController);
 	}
 
-	private void OnPlayerBeginDrag(PointerEventData _1, TeamReadyPlayerUIController _1)
+	private void OnPlayerBeginDrag(PointerEventData p1, TeamReadyPlayerUIController p2)
 	{
 		if (m_isHostPlayerLeader)
 		{
-			m_topCtrl.SetActiveSafely(_1: true);
-			SetTopCtrlPos(_1.position);
-			m_topCtrl.SetPlayer(_1.context);
-			m_topCtrl.SetIndex(_1.slotId);
+			m_topCtrl.SetActiveSafely(p2: true);
+			SetTopCtrlPos(p1.position);
+			m_topCtrl.SetPlayer(p2.context);
+			m_topCtrl.SetIndex(p2.slotId);
 		}
 	}
 
-	private void OnPlayerEndDrag(PointerEventData _1, TeamReadyPlayerUIController _1)
+	private void OnPlayerEndDrag(PointerEventData p1, TeamReadyPlayerUIController p2)
 	{
 		if (m_isHostPlayerLeader)
 		{
-			int num = funcOnGetSlotIndex(_1.position);
-			if (num != _1.slotId)
+			int num = funcOnGetSlotIndex(p1.position);
+			if (num != p2.slotId)
 			{
-				actionOnChangeSlotIndex(_1.slotId, num);
+				actionOnChangeSlotIndex(p2.slotId, num);
 			}
-			Singleton<EventManager>.Instance._0024vNb(EventID.TeamCamp_HideHighlight);
-			m_topCtrl.SetActiveSafely(_1: false);
+			Singleton<EventManager>.Instance._0024bOb(EventID.TeamCamp_HideHighlight);
+			m_topCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnPlayerDrag(PointerEventData _1, TeamReadyPlayerUIController _1)
+	private void OnPlayerDrag(PointerEventData p1, TeamReadyPlayerUIController p2)
 	{
 		if (m_isHostPlayerLeader)
 		{
-			int num = funcOnGetSlotIndex(_1.position);
-			Singleton<EventManager>.Instance._0024wNb(EventID.TeamCamp_ShowHighlight, num, _1.slotId);
-			SetTopCtrlPos(_1.position);
+			int p3 = funcOnGetSlotIndex(p1.position);
+			Singleton<EventManager>.Instance._0024cOb(EventID.TeamCamp_ShowHighlight, p3, p2.slotId);
+			SetTopCtrlPos(p1.position);
 		}
 	}
 
-	private void SetTopCtrlPos(Vector2 _1)
+	private void SetTopCtrlPos(Vector2 p1)
 	{
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_topCanvas.transform as RectTransform, _1, uiSceneGroup1Camera, out var localPoint);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_topCanvas.transform as RectTransform, p1, uiSceneGroup1Camera, out var localPoint);
 		(m_topCtrl.transform as RectTransform).anchoredPosition = localPoint;
 	}
 
@@ -312,13 +312,13 @@ public class TeamReadyUIController : UIControllerBase
 		m_isHostPlayerLeader = false;
 		bool flag = false;
 		m_targetTime = m_team.LeaderKickOutTime;
-		IEnumerator<ISectionTeamMember> enumerator = m_team._0024Bid().GetEnumerator();
+		IEnumerator<ISectionTeamMember> enumerator = m_team._0024Djd().GetEnumerator();
 		while (enumerator.MoveNext())
 		{
 			ISectionTeamMember current = enumerator.Current;
-			if (current.UserId == projectUPlayerContext.GamePlayer._0024ojD())
+			if (current.UserId == projectUPlayerContext.GamePlayer._0024qkD())
 			{
-				m_isHostPlayerLeader = m_team._0024Iid(current.UserId);
+				m_isHostPlayerLeader = m_team._0024Kjd(current.UserId);
 				flag = current.IsReady;
 			}
 			TeamPlayerContext teamPlayerContext = default;
@@ -346,7 +346,7 @@ public class TeamReadyUIController : UIControllerBase
 
 	private void TickTimeLeft()
 	{
-		int num = (int)(m_targetTime - GameStaticVar.gamePlayer._0024NTd()).TotalSeconds;
+		int num = (int)(m_targetTime - GameStaticVar.gamePlayer._0024PUd()).TotalSeconds;
 		if (num != m_lastSec)
 		{
 			m_lastSec = num;
@@ -356,7 +356,7 @@ public class TeamReadyUIController : UIControllerBase
 		}
 	}
 
-	private void OnChatButtonClick(UIControllerBase _1)
+	private void OnChatButtonClick(UIControllerBase p1)
 	{
 		ChatUITask.StartTask(ChatChannelType.Team);
 	}

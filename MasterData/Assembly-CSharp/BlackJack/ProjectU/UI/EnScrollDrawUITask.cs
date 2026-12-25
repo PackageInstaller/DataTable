@@ -40,11 +40,11 @@ public class EnScrollDrawUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static EnScrollDrawUITask StartTask(UIIntent _1, int _1, Action _1 = null)
+	public static EnScrollDrawUITask StartTask(UIIntent p1, int p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(EnScrollDrawUITask).Name);
-		uIIntentReturnable.SetParam("ActivityID", _1);
-		EnScrollDrawUITask enScrollDrawUITask = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as EnScrollDrawUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(EnScrollDrawUITask).Name);
+		uIIntentReturnable.SetParam("ActivityID", p2);
+		EnScrollDrawUITask enScrollDrawUITask = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) as EnScrollDrawUITask;
 		if (enScrollDrawUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(EnScrollDrawUITask).Name);
@@ -52,37 +52,37 @@ public class EnScrollDrawUITask : UITask
 		return enScrollDrawUITask;
 	}
 
-	public EnScrollDrawUITask(string _1)
-		: base(_1)
+	public EnScrollDrawUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom && uIIntentCustom.TryGetParam("ActivityID", out var _2))
+		if (p1 is UIIntentCustom uIIntentCustom && uIIntentCustom.TryGetParam("ActivityID", out var p2))
 		{
-			m_iActivityID = (int)_2;
+			m_iActivityID = (int)p2;
 			uIIntentCustom.RemoveParam("ActivityID");
 		}
 	}
@@ -137,23 +137,23 @@ public class EnScrollDrawUITask : UITask
 		}
 	}
 
-	private void OnDrawOnce(UIControllerBase _1)
+	private void OnDrawOnce(UIControllerBase p1)
 	{
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024czD(out _2))
+		int p2 = 0;
+		if (!m_playerContext.GamePlayer._0024eae(out p2))
 		{
-			if (_2 == 3002)
+			if (p2 == 3002)
 			{
-				ConfigDataEnchantmentScrollSelectInfo configDataEnchantmentScrollSelectInfo = GameStaticVar.gamePlayer._0024WYD<ILBEnchantmentScrollSelectOperationalActivityBase>(OperationalActivityType.OperationalActivityType_EnchantmentScrollSelect)._0024HIe();
+				ConfigDataEnchantmentScrollSelectInfo configDataEnchantmentScrollSelectInfo = GameStaticVar.gamePlayer._0024YZD<ILBEnchantmentScrollSelectOperationalActivityBase>(OperationalActivityType.OperationalActivityType_EnchantmentScrollSelect)._0024WJe();
 				OnItemApproachClick(configDataEnchantmentScrollSelectInfo.NeedItems.get_Item(0).ItemType, configDataEnchantmentScrollSelectInfo.NeedItems.get_Item(0).ItemId);
 			}
 			else
 			{
-				TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+				TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			}
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.CreateDrawUIProcess(), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateDrawUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (State == TaskState.Running)
 			{
@@ -165,10 +165,10 @@ public class EnScrollDrawUITask : UITask
 						EnScrollDrawOnceNetTask enScrollDrawOnceNetTask2 = task as EnScrollDrawOnceNetTask;
 						if (enScrollDrawOnceNetTask2.Result == 0)
 						{
-							m_mainCtrl.HideTrail(_1: true);
-							ShowRewardUITask.StartUITask(enScrollDrawOnceNetTask2.rewardItems, _1: false, () =>
+							m_mainCtrl.HideTrail(p1: true);
+							ShowRewardUITask.StartUITask(enScrollDrawOnceNetTask2.rewardItems, p2: false, () =>
 							{
-								m_mainCtrl.HideTrail(_1: false);
+								m_mainCtrl.HideTrail(p1: false);
 							});
 							UpdateView();
 						}
@@ -190,12 +190,12 @@ public class EnScrollDrawUITask : UITask
 
 	private void AddLogicEventListener()
 	{
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 	}
 
 	private void RemoveLogicEventListener()
 	{
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 	}
 
 	protected override void UpdateView()
@@ -207,23 +207,23 @@ public class EnScrollDrawUITask : UITask
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Pause();
 		ReturnPrevUITask();
 	}
 
-	private void OnUITaskStopOrPause(string _1)
+	private void OnUITaskStopOrPause(string p1)
 	{
-		if (_1 == typeof(ItemGetApproachUITask).Name && State == TaskState.Running)
+		if (p1 == typeof(ItemGetApproachUITask).Name && State == TaskState.Running)
 		{
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnItemApproachClick(ItemType _1, int _1)
+	private void OnItemApproachClick(ItemType p1, int p2)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, m_currIntent);
+		ItemGetApproachUITask.StartUITask(p1, p2, m_currIntent);
 	}
 
 	private void UpdatePlayerCurrency()

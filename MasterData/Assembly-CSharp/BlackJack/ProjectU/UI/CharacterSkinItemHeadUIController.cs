@@ -50,54 +50,54 @@ public class CharacterSkinItemHeadUIController : UIControllerBase
 
 	protected ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public void ShowItem(ConfigDataCharacterSkinInfo _1, bool _1, bool _1)
+	public void ShowItem(ConfigDataCharacterSkinInfo p1, bool p2, bool p3)
 	{
-		m_skinConf = _1;
-		SetItemInternal(_1, _1, _1);
+		m_skinConf = p1;
+		SetItemInternal(p1, p2, p3);
 	}
 
-	public void SetForbidden(bool _1)
+	public void SetForbidden(bool p1)
 	{
-		IsForbidden = _1;
-		m_skinMask.SetActiveSafely(_1);
+		IsForbidden = p1;
+		m_skinMask.SetActiveSafely(p1);
 	}
 
-	private void SetItemInternal(ConfigDataCharacterSkinInfo _1, bool _1, bool _1)
+	private void SetItemInternal(ConfigDataCharacterSkinInfo p1, bool p2, bool p3)
 	{
-		m_skinConf = _1;
-		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		int ownerCharId = _1.OwnCharShowInfo.OwnerCharId;
+		m_skinConf = p1;
+		m_nameText.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		int ownerCharId = p1.OwnCharShowInfo.OwnerCharId;
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(ownerCharId);
-		m_heroNameText.text = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey) : "");
-		string text = _1.Icon;
-		if (CharacterUtil.IsSkinNotHX(_1.ID) && !string.IsNullOrEmpty(_1.IconNHX))
+		m_heroNameText.text = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey) : "");
+		string p4 = p1.Icon;
+		if (CharacterUtil.IsSkinNotHX(p1.ID) && !string.IsNullOrEmpty(p1.IconNHX))
 		{
-			text = _1.IconNHX;
+			p4 = p1.IconNHX;
 		}
-		m_cardImage.sprite = AssetUtility.GetSprite(text);
-		m_skinMask.SetActiveSafely(_1: false);
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Darken" : "Normal");
+		m_cardImage.sprite = AssetUtility.GetSprite(p4);
+		m_skinMask.SetActiveSafely(p2: false);
+		m_stateCtrl.SetToUIStateExtra(p3 ? "Darken" : "Normal");
 		SetAllSelectFalse();
-		SetSign(_1);
+		SetSign(p2);
 	}
 
 	public void SetAllSelectFalse()
 	{
 		IsSelect = false;
-		m_selectImage1.SetActiveSafely(_1: false);
-		m_selectImage2.SetActiveSafely(_1: false);
+		m_selectImage1.SetActiveSafely(p2: false);
+		m_selectImage2.SetActiveSafely(p2: false);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		IsSelect = _1;
-		m_selectImage1.SetActiveSafely(_1);
+		IsSelect = p1;
+		m_selectImage1.SetActiveSafely(p1);
 	}
 
-	public void SetSelect2(bool _1)
+	public void SetSelect2(bool p1)
 	{
-		IsSelect = _1;
-		m_selectImage2.SetActiveSafely(_1);
+		IsSelect = p1;
+		m_selectImage2.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -105,17 +105,17 @@ public class CharacterSkinItemHeadUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	private void SetSign(bool _1)
+	private void SetSign(bool p1)
 	{
 		if (m_signObj != null)
 		{
 			Object.Destroy(m_signObj);
 		}
-		if (!_1)
+		if (!p1)
 		{
 			return;
 		}
-		if (string.IsNullOrEmpty(ConfigDataUtils._0024MGb(m_skinConf.HeadSignNameStrKey)))
+		if (string.IsNullOrEmpty(ConfigDataUtils._0024Shb(m_skinConf.HeadSignNameStrKey)))
 		{
 			Debug.Log("m_skinConf.HeadSignName  is null,skin Id is " + m_skinConf.ID);
 			return;
@@ -130,7 +130,7 @@ public class CharacterSkinItemHeadUIController : UIControllerBase
 		Text text = GameObjectUtility.FindChildComponent<Text>(m_signObj, "Text");
 		if (text != null)
 		{
-			text.text = ConfigDataUtils._0024MGb(m_skinConf.HeadSignNameStrKey);
+			text.text = ConfigDataUtils._0024Shb(m_skinConf.HeadSignNameStrKey);
 		}
 		CommonUIStateController component = m_signObj.GetComponent<CommonUIStateController>();
 		if (component != null)

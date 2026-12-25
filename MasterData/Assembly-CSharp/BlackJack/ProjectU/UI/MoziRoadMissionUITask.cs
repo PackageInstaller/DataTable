@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class MoziRoadMissionUITask(string _1) : UITask(_1)
+public class MoziRoadMissionUITask(string p1) : UITask(p1)
 {
 	public enum MoziMissionType
 	{
@@ -81,10 +81,10 @@ public class MoziRoadMissionUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static MoziRoadMissionUITask StartTask(UIIntent _1)
+	public static MoziRoadMissionUITask StartTask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(MoziRoadMissionUITask).Name);
-		MoziRoadMissionUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as MoziRoadMissionUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(MoziRoadMissionUITask).Name);
+		MoziRoadMissionUITask obj = UIManager.Instance.StartUITask(p2, p2: true) as MoziRoadMissionUITask;
 		if (obj == null)
 		{
 			Debug.LogError("MoziRoadMissionUITask start failed!");
@@ -92,24 +92,24 @@ public class MoziRoadMissionUITask(string _1) : UITask(_1)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseParam(_1);
+		AnalyseParam(p1);
 		m_missionType = MoziMissionType.Weekily;
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseParam(_1);
+		AnalyseParam(p1);
 		m_missionType = MoziMissionType.Weekily;
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseParam(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseParam(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -168,11 +168,11 @@ public class MoziRoadMissionUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void AnalyseParam(UIIntent _1)
+	private void AnalyseParam(UIIntent p1)
 	{
-		if (_1 is UIIntentReturnable { PrevTaskIntent: not null } uIIntentReturnable)
+		if (p1 is UIIntentReturnable { PrevTaskIntent: not null } uIIntentReturnable)
 		{
-			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(uIIntentReturnable.PrevTaskIntent.TargetTaskName, _1: false);
+			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(uIIntentReturnable.PrevTaskIntent.TargetTaskName, p2: false);
 			if (uITaskBase == null || uITaskBase.State != TaskState.Running)
 			{
 				UIManager.Instance.StartUITask(uIIntentReturnable.PrevTaskIntent);
@@ -182,13 +182,13 @@ public class MoziRoadMissionUITask(string _1) : UITask(_1)
 
 	private void AddLogicEventListener()
 	{
-		m_playerContext.GamePlayer._0024xod(OnMissionUpdate);
+		m_playerContext.GamePlayer._0024zpd(OnMissionUpdate);
 		m_playerContext.EventOnDailyRefreshNtf += OnDailyMissionRefreshNtf;
 	}
 
 	private void RemoveLogicEventListener()
 	{
-		m_playerContext.GamePlayer._0024Xod(OnMissionUpdate);
+		m_playerContext.GamePlayer._0024Zpd(OnMissionUpdate);
 		m_playerContext.EventOnDailyRefreshNtf -= OnDailyMissionRefreshNtf;
 	}
 
@@ -221,22 +221,22 @@ public class MoziRoadMissionUITask(string _1) : UITask(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume || !m_mainCtrl.IsInShowState())
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
 			m_mainCtrl.InitMissionTab(m_hasWeeklyMission, m_hasChallengeMission);
 		}
 		m_mainCtrl.UpdateView(m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume, m_missionType);
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			UIManager.Instance.RemoveIntentFromStack(m_currIntent);
 		});
 	}
 
-	private void OnChallegeToggleClick(UIControllerBase _1)
+	private void OnChallegeToggleClick(UIControllerBase p1)
 	{
 		if (m_hasChallengeMission)
 		{
@@ -245,7 +245,7 @@ public class MoziRoadMissionUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnWeeklyToggleClick(UIControllerBase _1)
+	private void OnWeeklyToggleClick(UIControllerBase p1)
 	{
 		if (m_hasWeeklyMission)
 		{
@@ -254,42 +254,42 @@ public class MoziRoadMissionUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnRewardGetBtnClick(int _1)
+	private void OnRewardGetBtnClick(int p1)
 	{
-		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MissionLock, _1, false))
+		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MissionLock, p1, p3: false))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_GMTMissionLockTip);
 		}
 		else if (MoziRoadUtils.IsActivityOpen(MoziRoadUITask.s_moziActivityId))
 		{
-			SendMissionCompleteConfirmReq(_1);
+			SendMissionCompleteConfirmReq(p1);
 		}
 	}
 
-	private void OnMissionGotoBtnClick(int _1)
+	private void OnMissionGotoBtnClick(int p1)
 	{
-		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
-		if (configDataMissionInfo != null && configDataMissionInfo.GoToFunction != GameFunctionType.GameFunctionType_DailyMission && configDataMissionInfo.GoToFunction != GameFunctionType.GameFunctionType_None && WindowJump.CanOpenJumpFunction(configDataMissionInfo.GoToFunction, MoziRoadUITask.s_moziActivityId, 0, _1: true))
+		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p1);
+		if (configDataMissionInfo != null && configDataMissionInfo.GoToFunction != GameFunctionType.GameFunctionType_DailyMission && configDataMissionInfo.GoToFunction != GameFunctionType.GameFunctionType_None && WindowJump.CanOpenJumpFunction(configDataMissionInfo.GoToFunction, MoziRoadUITask.s_moziActivityId, 0, p4: true))
 		{
 			Pause();
 			UIManager.Instance.PauseUITask(GetPrevTaskName(m_currIntent));
-			WindowJumpIntent windowJumpIntent = new WindowJumpIntent
+			WindowJumpIntent p2 = new WindowJumpIntent
 			{
 				m_prevIntent = m_currIntent
 			};
-			WindowJump.JumpTo(configDataMissionInfo.GoToFunction, windowJumpIntent, true);
+			WindowJump.JumpTo(configDataMissionInfo.GoToFunction, p2, p3: true);
 		}
 	}
 
-	private void OnMissionScoreRewardGetBtnClick(int _1)
+	private void OnMissionScoreRewardGetBtnClick(int p1)
 	{
 		if (MoziRoadUtils.IsActivityOpen(MoziRoadUITask.s_moziActivityId))
 		{
-			SendMissionScoreRewardReceiveReq(_1);
+			SendMissionScoreRewardReceiveReq(p1);
 		}
 	}
 
-	private void OnMissionUpdate(ILBGamePlayerProcessingMissionBase _1)
+	private void OnMissionUpdate(ILBGamePlayerProcessingMissionBase p1)
 	{
 		StartUpdatePipeLine();
 	}
@@ -299,18 +299,18 @@ public class MoziRoadMissionUITask(string _1) : UITask(_1)
 		StartUpdatePipeLine();
 	}
 
-	private string GetPrevTaskName(UIIntent _1)
+	private string GetPrevTaskName(UIIntent p1)
 	{
-		if (!(_1 is UIIntentReturnable { PrevTaskIntent: not null } uIIntentReturnable))
+		if (!(p1 is UIIntentReturnable { PrevTaskIntent: not null } uIIntentReturnable))
 		{
 			return string.Empty;
 		}
 		return uIIntentReturnable.PrevTaskIntent.TargetTaskName;
 	}
 
-	private void SendMissionCompleteConfirmReq(int _1)
+	private void SendMissionCompleteConfirmReq(int p1)
 	{
-		new MoziRoadMissionCompleteConfirmReqNetTask(_1).Send((MoziRoadMissionCompleteConfirmReqNetTask moziRoadMissionCompleteConfirmReqNetTask) =>
+		new MoziRoadMissionCompleteConfirmReqNetTask(p1).Send((MoziRoadMissionCompleteConfirmReqNetTask moziRoadMissionCompleteConfirmReqNetTask) =>
 		{
 			if (moziRoadMissionCompleteConfirmReqNetTask.Result == 0)
 			{
@@ -319,20 +319,20 @@ public class MoziRoadMissionUITask(string _1) : UITask(_1)
 					ShowRewardUITask.StartUITask(moziRoadMissionCompleteConfirmReqNetTask.Rewards);
 				}
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024vNb(EventID.MoziRoad_RefreshRedPoint);
+				Singleton<EventManager>.Instance._0024bOb(EventID.MoziRoad_RefreshRedPoint);
 			}
 		});
 	}
 
-	private void SendMissionScoreRewardReceiveReq(int _1)
+	private void SendMissionScoreRewardReceiveReq(int p1)
 	{
-		new MoziRoadReceiveMissionScoreRewardNetTask(_1).Send((MoziRoadReceiveMissionScoreRewardNetTask moziRoadReceiveMissionScoreRewardNetTask) =>
+		new MoziRoadReceiveMissionScoreRewardNetTask(p1).Send((MoziRoadReceiveMissionScoreRewardNetTask moziRoadReceiveMissionScoreRewardNetTask) =>
 		{
 			if (moziRoadReceiveMissionScoreRewardNetTask.Result == 0)
 			{
 				ShowRewardUITask.StartUITask(moziRoadReceiveMissionScoreRewardNetTask.Rewards);
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024vNb(EventID.MoziRoad_RefreshRedPoint);
+				Singleton<EventManager>.Instance._0024bOb(EventID.MoziRoad_RefreshRedPoint);
 			}
 		});
 	}

@@ -24,7 +24,7 @@ public sealed class PeakArenaScoreDiff : IMessage<PeakArenaScoreDiff>, IMessage,
 	public static MessageParser<PeakArenaScoreDiff> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(164);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(167);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class PeakArenaScoreDiff : IMessage<PeakArenaScoreDiff>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public PeakArenaScoreDiff(PeakArenaScoreDiff _1)
+	public PeakArenaScoreDiff(PeakArenaScoreDiff p1)
 		: this()
 	{
-		ScoreDiff_ = _1.ScoreDiff_;
-		ScoreBonus_ = _1.ScoreBonus_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ScoreDiff_ = p1.ScoreDiff_;
+		ScoreBonus_ = p1.ScoreBonus_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class PeakArenaScoreDiff : IMessage<PeakArenaScoreDiff>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PeakArenaScoreDiff);
+		return Equals(p1 as PeakArenaScoreDiff);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PeakArenaScoreDiff _1)
+	public bool Equals(PeakArenaScoreDiff p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ScoreDiff != _1.ScoreDiff)
+		if (ScoreDiff != p1.ScoreDiff)
 		{
 			return false;
 		}
-		if (ScoreBonus != _1.ScoreBonus)
+		if (ScoreBonus != p1.ScoreBonus)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class PeakArenaScoreDiff : IMessage<PeakArenaScoreDiff>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ScoreDiff != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ScoreDiff);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ScoreDiff);
 		}
 		if (ScoreBonus != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ScoreBonus);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ScoreBonus);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class PeakArenaScoreDiff : IMessage<PeakArenaScoreDiff>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PeakArenaScoreDiff _1)
+	public void MergeFrom(PeakArenaScoreDiff p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ScoreDiff != 0)
+			if (p1.ScoreDiff != 0)
 			{
-				ScoreDiff = _1.ScoreDiff;
+				ScoreDiff = p1.ScoreDiff;
 			}
-			if (_1.ScoreBonus != 0)
+			if (p1.ScoreBonus != 0)
 			{
-				ScoreBonus = _1.ScoreBonus;
+				ScoreBonus = p1.ScoreBonus;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ScoreDiff = _1.ReadInt32();
+				ScoreDiff = p1.ReadInt32();
 				break;
 			case 16u:
-				ScoreBonus = _1.ReadInt32();
+				ScoreBonus = p1.ReadInt32();
 				break;
 			}
 		}

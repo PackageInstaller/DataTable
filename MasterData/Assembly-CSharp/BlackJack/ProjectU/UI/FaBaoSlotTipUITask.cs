@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).Name)
+public class FaBaoSlotTipUITask(string p1) : UITask(typeof(FaBaoSlotTipUITask).Name)
 {
 	private FaBaoSlotTipUIController m_mainCtrl;
 
@@ -44,8 +44,8 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 	{
 		get
 		{
-			FaBaoSoulType ;
-			return m_faBaoActor._0024wNC(m_soulSlotId, out );
+			FaBaoSoulType p;
+			return m_faBaoActor._0024UOC(m_soulSlotId, out p);
 		}
 	}
 
@@ -53,25 +53,25 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FaBaoSlotTipUITask StartUITask(int _1, FaBaoActor _1, GameObject _1, UIIntent _1)
+	public static FaBaoSlotTipUITask StartUITask(int p1, FaBaoActor p2, GameObject p3, UIIntent p4)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FaBaoSlotTipUITask).Name);
-		uIIntentReturnable.SetParam("SlotId", _1);
-		uIIntentReturnable.SetParam("FaBaoActor", _1);
-		uIIntentReturnable.SetParam("ObjPos", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p4, typeof(FaBaoSlotTipUITask).Name);
+		uIIntentReturnable.SetParam("SlotId", p1);
+		uIIntentReturnable.SetParam("FaBaoActor", p2);
+		uIIntentReturnable.SetParam("ObjPos", p3);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as FaBaoSlotTipUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -92,7 +92,7 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 			m_mainCtrl.SetButtonClickListener("m_buttonImage", OnUnderBtnCb);
 			m_mainCtrl.SetButtonClickListener("m_unLockBtn", OnUnderBtnCb);
 			m_mainCtrl.EventWeaponShowMat += MainCtrl_OnPathCb;
-			Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+			Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
 		}
 	}
 
@@ -102,7 +102,7 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 		if (m_mainCtrl != null)
 		{
 			m_mainCtrl.EventWeaponShowMat -= MainCtrl_OnPathCb;
-			Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+			Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
 		}
 	}
 
@@ -127,7 +127,7 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
 				m_mainCtrl.ResetScrollRect();
 			});
@@ -137,21 +137,21 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 		m_mainCtrl.UpdatePanel(m_soulSlotId, m_faBaoActor);
 	}
 
-	private void OnCloseCb(UIControllerBase _1)
+	private void OnCloseCb(UIControllerBase p1)
 	{
 		Stop();
 		ReturnPrevUITask();
 	}
 
-	private void OnUnderBtnCb(UIControllerBase _1)
+	private void OnUnderBtnCb(UIControllerBase p1)
 	{
 		switch (m_mainCtrl.CurUIState)
 		{
 		case FaBaoSlotTipUIController.UIState.UnLock:
-			StartUnlockNetTask(m_faBaoActor._0024RNC(), m_soulSlotId);
+			StartUnlockNetTask(m_faBaoActor._0024qOC(), m_soulSlotId);
 			break;
 		case FaBaoSlotTipUIController.UIState.LevelUp:
-			StartLevelUpNetTask(m_faBaoActor._0024RNC(), m_soulSlotId);
+			StartLevelUpNetTask(m_faBaoActor._0024qOC(), m_soulSlotId);
 			break;
 		case FaBaoSlotTipUIController.UIState.Add:
 		case FaBaoSlotTipUIController.UIState.Change:
@@ -166,10 +166,10 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 		FaBaoSoulChangeUITask.StartUITask(SoulSlotInfo, m_faBaoActor, m_currIntent);
 	}
 
-	private void MainCtrl_OnPathCb(ItemType _1, int _1, int _1)
+	private void MainCtrl_OnPathCb(ItemType p1, int p2, int p3)
 	{
-		UIIntent uIIntent = ((m_currIntent is UIIntentReturnable uIIntentReturnable) ? uIIntentReturnable.PrevTaskIntent : null);
-		ItemGetApproachUITask.StartUITask(_1, _1, uIIntent, _1, OnPathGotoCb);
+		UIIntent p4 = ((m_currIntent is UIIntentReturnable uIIntentReturnable) ? uIIntentReturnable.PrevTaskIntent : null);
+		ItemGetApproachUITask.StartUITask(p1, p2, p4, p3, OnPathGotoCb);
 	}
 
 	private void OnPathGotoCb()
@@ -182,9 +182,9 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_faBaoActor = uIIntentCustom.GetClassParam<FaBaoActor>("FaBaoActor");
 			m_soulSlotId = uIIntentCustom.GetStructParam<int>("SlotId");
@@ -192,28 +192,28 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 		}
 	}
 
-	private void StartUnlockNetTask(int _1, int _1)
+	private void StartUnlockNetTask(int p1, int p2)
 	{
-		int _2 = 0;
-		bool flag = m_playerContext.GamePlayer._0024YsD(_1, _1, out _2);
-		if (_2 == 13013)
+		int p3 = 0;
+		bool flag = m_playerContext.GamePlayer._0024ATD(p1, p2, out p3);
+		if (p3 == 13013)
 		{
 			ShowLackItem();
 			return;
 		}
 		if (!flag)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 			return;
 		}
-		FaBaoSoulSlotUnlockNetTask faBaoSoulSlotUnlockNetTask = new FaBaoSoulSlotUnlockNetTask(_1, _1);
+		FaBaoSoulSlotUnlockNetTask faBaoSoulSlotUnlockNetTask = new FaBaoSoulSlotUnlockNetTask(p1, p2);
 		faBaoSoulSlotUnlockNetTask.EventOnStop += (Task task) =>
 		{
 			FaBaoSoulSlotUnlockNetTask faBaoSoulSlotUnlockNetTask2 = task as FaBaoSoulSlotUnlockNetTask;
 			if (faBaoSoulSlotUnlockNetTask2.Result == 0)
 			{
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024wNb(EventID.FaBao_SlotUnLock, _1, _1);
+				Singleton<EventManager>.Instance._0024cOb(EventID.FaBao_SlotUnLock, p1, p2);
 			}
 			else
 			{
@@ -233,7 +233,7 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 		}
 		foreach (ItemInfo unlockNeedItem in getUnlockSlotExtInfo.UnlockNeedItems)
 		{
-			if (m_playerContext.GamePlayer._0024rtd(unlockNeedItem.ItemType, unlockNeedItem.ItemId) < unlockNeedItem.Count)
+			if (m_playerContext.GamePlayer._0024tud(unlockNeedItem.ItemType, unlockNeedItem.ItemId) < unlockNeedItem.Count)
 			{
 				MainCtrl_OnPathCb(unlockNeedItem.ItemType, unlockNeedItem.ItemId, unlockNeedItem.Count);
 				return true;
@@ -242,21 +242,21 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 		return false;
 	}
 
-	private void StartLevelUpNetTask(int _1, int _1)
+	private void StartLevelUpNetTask(int p1, int p2)
 	{
-		int _2 = 0;
-		bool flag = m_playerContext.GamePlayer._0024zsD(_1, _1, out _2);
-		if (_2 == 13013)
+		int p3 = 0;
+		bool flag = m_playerContext.GamePlayer._0024bTD(p1, p2, out p3);
+		if (p3 == 13013)
 		{
 			ShowLackItem();
 			return;
 		}
 		if (!flag)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 			return;
 		}
-		FaBaoSoulSlotLevelUpNetTask faBaoSoulSlotLevelUpNetTask = new FaBaoSoulSlotLevelUpNetTask(_1, _1);
+		FaBaoSoulSlotLevelUpNetTask faBaoSoulSlotLevelUpNetTask = new FaBaoSoulSlotLevelUpNetTask(p1, p2);
 		faBaoSoulSlotLevelUpNetTask.EventOnStop += (Task task) =>
 		{
 			FaBaoSoulSlotLevelUpNetTask faBaoSoulSlotLevelUpNetTask2 = task as FaBaoSoulSlotLevelUpNetTask;
@@ -270,7 +270,7 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 				{
 					Stop();
 				}
-				Singleton<EventManager>.Instance._0024wNb(EventID.FaBao_SlotUnLock, _1, _1);
+				Singleton<EventManager>.Instance._0024cOb(EventID.FaBao_SlotUnLock, p1, p2);
 			}
 			else
 			{

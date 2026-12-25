@@ -14,7 +14,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
+public class XuanYuanSwordMainUITask(string p1) : UITask(p1)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -77,7 +77,7 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, bool _1 = false)
+	public static void StartUITask(UIIntent p1, bool p2 = false)
 	{
 		if (!XuanYuanSwordMainUtil.IsXuanYuanSwordOpen())
 		{
@@ -91,12 +91,12 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 			Debug.LogError("XuanYuanSwordMainUITask.StartUITask not valid ConfigData");
 			return;
 		}
-		ConfigDataClimbTowerActivityInfo configDataClimbTowerActivityInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerActivityInfo(activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P1);
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
+		ConfigDataClimbTowerActivityInfo configDataClimbTowerActivityInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerActivityInfo(activityInfo._0024Fke().OperationalActivityParms.get_Item(0).P1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
 		uIIntentReturnable.SetParam(ParamKey_ClimbTowerGameId, curClimbTowerGameInfo.ID);
 		uIIntentReturnable.SetParam(ParamKey_ClimbTowerActivityId, configDataClimbTowerActivityInfo.ID);
-		uIIntentReturnable.SetParam(ParamKey_IsNeedCloseScene, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is XuanYuanSwordMainUITask))
+		uIIntentReturnable.SetParam(ParamKey_IsNeedCloseScene, p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is XuanYuanSwordMainUITask))
 		{
 			Debug.LogError("XuanYuanSwordMainUITask.StartUITask start fail");
 		}
@@ -111,15 +111,15 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 		return false;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.XuanYuanSword);
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -128,8 +128,8 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 		{
 			CommonUITask.Instance.UnLockTeamInvite(ETeamInviteLockType.XuanYuanSword);
 		}
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		if (m_mainCtrl != null)
 		{
 			m_mainCtrl.SetButtonClickListener("m_backButton", null);
@@ -154,8 +154,8 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 		{
 			CommonUITask.Instance.UnLockTeamInvite(ETeamInviteLockType.XuanYuanSword);
 		}
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		base.OnPause();
 		if (m_sceneTask != null)
 		{
@@ -163,21 +163,21 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 		}
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.XuanYuanSword);
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -228,12 +228,12 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 		m_endingUnlockState.Clear();
 		foreach (int unlockInterfaceEventId in ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(m_climbTowerGameId).UnlockInterfaceEventIds)
 		{
-			m_endingUnlockState.set_Item(unlockInterfaceEventId, m_playerContext.GamePlayer._0024moD(m_climbTowerGameId, unlockInterfaceEventId));
+			m_endingUnlockState.set_Item(unlockInterfaceEventId, m_playerContext.GamePlayer._0024opD(m_climbTowerGameId, unlockInterfaceEventId));
 		}
 		m_needUnlockEndingIdList.Clear();
 		foreach (int key in m_endingUnlockState.Keys)
 		{
-			if (!m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_ClimbTower, key) && m_endingUnlockState.get_Item(key))
+			if (!m_playerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_ClimbTower, key) && m_endingUnlockState.get_Item(key))
 			{
 				m_needUnlockEndingIdList.Add(key);
 				EnablePipelineStateMask(PipeLineStateMaskType.ChainBreak);
@@ -253,7 +253,7 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 		HandleCampOrWorldMapTask();
 		OpenBGSceneTask();
 		ConfigDataClimbTowerGameInfo configDataClimbTowerGameInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(m_climbTowerGameId);
-		m_mainCtrl.UpdateRemainChallengeTime(m_playerContext.GamePlayer._0024NoD(m_climbTowerGameId), configDataClimbTowerGameInfo.DailyChallengeCout);
+		m_mainCtrl.UpdateRemainChallengeTime(m_playerContext.GamePlayer._0024PpD(m_climbTowerGameId), configDataClimbTowerGameInfo.DailyChallengeCout);
 		m_mainCtrl.UpdateButtonState(m_climbTowerGameId);
 		if (m_sceneTask == null || !m_sceneTask.IsLoadComplete || m_waitLoadScene || m_waitPlayPv || !m_isNeedPlayShowProcess)
 		{
@@ -262,9 +262,9 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 		m_isNeedPlayShowProcess = false;
 		CommonUITask.Instance.HideFadeOutLoadingFadeIn();
 		LoadingUITask.StopLoadingUITask();
-		PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(_1: true), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnShowProcessEnd();
 			}
@@ -275,7 +275,7 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 	{
 		if (m_sceneTask != null && m_sceneTask.IsLoadComplete && m_waitLoadScene)
 		{
-			m_sceneTask.SetActive(_1: true);
+			m_sceneTask.SetActive(p1: true);
 			m_sceneTask.InitScene(m_climbTowerGameId, m_endingUnlockState);
 			m_waitLoadScene = false;
 			if (State == TaskState.Running)
@@ -302,9 +302,9 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 		{
 			return false;
 		}
-		if (!m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_ClimbTower, m_climbTowerActitvityId))
+		if (!m_playerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_ClimbTower, m_climbTowerActitvityId))
 		{
-			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_ClimbTower, m_climbTowerActitvityId);
+			m_playerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_ClimbTower, m_climbTowerActitvityId);
 			if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 			{
 				ConfigDataClimbTowerActivityInfo configDataClimbTowerActivityInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerActivityInfo(m_climbTowerActitvityId);
@@ -332,26 +332,26 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 	private void UpdateRedPoint()
 	{
 		int dayOfYear = m_playerContext.GetCurrServerTime().DayOfYear;
-		m_playerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_ClimbTower, 0);
-		m_playerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_ClimbTower, 0, dayOfYear);
+		m_playerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_ClimbTower, 0);
+		m_playerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_ClimbTower, 0, dayOfYear);
 		XuanYuanSwordMainUtil.RefreshRedPoint();
 		bool flag = false;
-		bool  = false;
-		DateTime _2 = DateTime.MaxValue;
-		XianJianChallengeUtils.GetBossChallegneOpen(ref , ref _2);
-		int num = 0;
-		int _3 = 0;
-		if (!)
+		bool p = false;
+		DateTime p2 = DateTime.MaxValue;
+		XianJianChallengeUtils.GetBossChallegneOpen(ref p, ref p2);
+		int p3 = 0;
+		int p4 = 0;
+		if (!p)
 		{
 			flag = false;
 		}
-		else if (m_playerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BossChallengeBattle, num, out _3))
+		else if (m_playerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BossChallengeBattle, p3, out p4))
 		{
-			if (_3 == 0)
+			if (p4 == 0)
 			{
 				flag = true;
 			}
-			flag = _3 != dayOfYear;
+			flag = p4 != dayOfYear;
 		}
 		else
 		{
@@ -409,7 +409,7 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 
 	private void OnShowProcessEnd()
 	{
-		if (XuanYuanSwordTowerClimbData.Instance.LastGameInfo != null && !XuanYuanSwordTowerClimbData.Instance.OpenedTowerResultUITask && m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_ClimbTower, m_climbTowerActitvityId))
+		if (XuanYuanSwordTowerClimbData.Instance.LastGameInfo != null && !XuanYuanSwordTowerClimbData.Instance.OpenedTowerResultUITask && m_playerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_ClimbTower, m_climbTowerActitvityId))
 		{
 			XuanYuanSwordTowerResultUITask.StartTask(null);
 			if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ChainBreak))
@@ -423,9 +423,9 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnUITaskStopOrPause(string _1)
+	private void OnUITaskStopOrPause(string p1)
 	{
-		if (_1 == typeof(XuanYuanSwordTowerResultUITask).Name)
+		if (p1 == typeof(XuanYuanSwordTowerResultUITask).Name)
 		{
 			PlayEndUnlockAnim();
 		}
@@ -456,9 +456,9 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_climbTowerGameId = uIIntentCustom.GetStructParam<int>(ParamKey_ClimbTowerGameId);
 			m_climbTowerActitvityId = uIIntentCustom.GetStructParam<int>(ParamKey_ClimbTowerActivityId);
@@ -469,18 +469,18 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 			uIIntentCustom.SetParam(ParamKey_IsNeedCloseScene, false);
 			XuanYuanSwordTowerClimbData.Instance.TowerId = m_climbTowerGameId;
 		}
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
 	private void HandleUIAudio()
@@ -490,26 +490,26 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 		AudioPlayUtility.PlayBackGroundMusic("BGM_XuanYuanJian_TianZhiHen");
 	}
 
-	private void OnTalentTreeButtonClick(UIControllerBase _1)
+	private void OnTalentTreeButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XuanYuanSwordMainUITask.OnTalentTreeButtonClick");
 		XuanYuanSwordTalentTreeUITask.StartUITask(m_currIntent, m_climbTowerGameId);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XuanYuanSwordMainUITask.OnBackButtonClick");
 		if (!m_needReturnCamp)
 		{
 			WorldMapUtil.ShowScene();
-			m_sceneTask.SetActive(_1: false);
+			m_sceneTask.SetActive(p1: false);
 			Pause();
 			ReturnPrevUITask();
 		}
 		else
 		{
 			WorldMapUtil.ShowScene();
-			m_sceneTask.SetActive(_1: false);
+			m_sceneTask.SetActive(p1: false);
 			Pause();
 			ReturnPrevUITask();
 		}
@@ -518,9 +518,9 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 	private void OnMainStoryButtonClick()
 	{
 		Debug.Log("XuanYuanSwordMainUITask.OnMainStoryButtonClick");
-		XuanYuanSwordTowerEvents.CheckTeamAndOpenTower(m_climbTowerGameId, m_currIntent, (bool flag) =>
+		XuanYuanSwordTowerEvents.CheckTeamAndOpenTower(m_climbTowerGameId, m_currIntent, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				Pause();
 			}
@@ -530,7 +530,7 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 	private void OnBossChallengeButtonClick()
 	{
 		Debug.Log("XuanYuanSwordMainUITask.OnBossChallengeButtonClick");
-		if (!XianJianChallengeUtils.CheckXianJianChallenge(_1: true))
+		if (!XianJianChallengeUtils.CheckXianJianChallenge(p1: true))
 		{
 			AudioPlayUtility.PlayUISound("UI_General_ButtonClick_6");
 			return;
@@ -541,7 +541,7 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 		Debug.Log("XuanYuanSwordMainUITask.OnBossChallengeButtonClick");
 	}
 
-	private void OnStoreButtonClick(UIControllerBase _1)
+	private void OnStoreButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XuanYuanSwordMainUITask.OnStoreButtonClick");
 		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(XuanYuanSwordMainUtil.GetActivityId());
@@ -550,7 +550,7 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 			Debug.LogError("ActivityCampUICtrl storeId is null !");
 			return;
 		}
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Axd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null)
 		{
 			int? num = recycleStoreInstanceId;
@@ -562,20 +562,20 @@ public class XuanYuanSwordMainUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnChallengeRewardButtonClick(UIControllerBase _1)
+	private void OnChallengeRewardButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XuanYuanSwordMainUITask.OnChallengeRewardButtonClick");
 		CommonActivityAchievementUITask.StartUITask(m_currIntent, MissionType.MissionType_ClimbTower, UpdateRedPoint);
 	}
 
-	private void OnIllustratedBookButtonClick(UIControllerBase _1)
+	private void OnIllustratedBookButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XuanYuanSwordMainUITask.OnIllustratedBookButtonClick");
 		XYSTreasureCardUITask.StartUITask(new UIIntentReturnable(m_currIntent, typeof(XYSTreasureCardUITask).Name));
 		Pause();
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XuanYuanSwordMainUITask.OnDescButtonClick");
 	}

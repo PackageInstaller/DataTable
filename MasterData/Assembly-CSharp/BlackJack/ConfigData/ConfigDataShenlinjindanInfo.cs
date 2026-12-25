@@ -96,7 +96,7 @@ public sealed class ConfigDataShenlinjindanInfo : IMessage<ConfigDataShenlinjind
 		return UseConditions.Count == 0;
 	}
 
-	public bool IsSpecificForCharacter(int _1)
+	public bool IsSpecificForCharacter(int p1)
 	{
 		if (UseConditions.Count == 0)
 		{
@@ -104,7 +104,7 @@ public sealed class ConfigDataShenlinjindanInfo : IMessage<ConfigDataShenlinjind
 		}
 		foreach (ShenlinjindanUseCondInfo useCondition in UseConditions)
 		{
-			if (useCondition.CondType == ShenlinjindanUseCondType.ShenlinjindanUseCondType_Character && useCondition.P1 == _1)
+			if (useCondition.CondType == ShenlinjindanUseCondType.ShenlinjindanUseCondType_Character && useCondition.P1 == p1)
 			{
 				return true;
 			}
@@ -128,7 +128,7 @@ public sealed class ConfigDataShenlinjindanInfo : IMessage<ConfigDataShenlinjind
 		return 0;
 	}
 
-	public bool IsSpecificForActorSign(ActorSign _1)
+	public bool IsSpecificForActorSign(ActorSign p1)
 	{
 		if (UseConditions.Count == 0)
 		{
@@ -136,7 +136,7 @@ public sealed class ConfigDataShenlinjindanInfo : IMessage<ConfigDataShenlinjind
 		}
 		foreach (ShenlinjindanUseCondInfo useCondition in UseConditions)
 		{
-			if (useCondition.CondType == ShenlinjindanUseCondType.ShenlinjindanUseCondType_ActorSign && useCondition.P1 == (int)_1)
+			if (useCondition.CondType == ShenlinjindanUseCondType.ShenlinjindanUseCondType_ActorSign && useCondition.P1 == (int)p1)
 			{
 				return true;
 			}
@@ -166,14 +166,14 @@ public sealed class ConfigDataShenlinjindanInfo : IMessage<ConfigDataShenlinjind
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataShenlinjindanInfo(ConfigDataShenlinjindanInfo _1)
+	public ConfigDataShenlinjindanInfo(ConfigDataShenlinjindanInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UseConditions_ = _1.UseConditions_.Clone();
-		TemplateId_ = _1.TemplateId_;
-		StoreItemId_ = _1.StoreItemId_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UseConditions_ = p1.UseConditions_.Clone();
+		TemplateId_ = p1.TemplateId_;
+		StoreItemId_ = p1.StoreItemId_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -183,39 +183,39 @@ public sealed class ConfigDataShenlinjindanInfo : IMessage<ConfigDataShenlinjind
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataShenlinjindanInfo);
+		return Equals(p1 as ConfigDataShenlinjindanInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataShenlinjindanInfo _1)
+	public bool Equals(ConfigDataShenlinjindanInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UseConditions_.Equals(_1.UseConditions_))
+		if (!UseConditions_.Equals(p1.UseConditions_))
 		{
 			return false;
 		}
-		if (TemplateId != _1.TemplateId)
+		if (TemplateId != p1.TemplateId)
 		{
 			return false;
 		}
-		if (!StoreItemId_.Equals(_1.StoreItemId_))
+		if (!StoreItemId_.Equals(p1.StoreItemId_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -246,23 +246,23 @@ public sealed class ConfigDataShenlinjindanInfo : IMessage<ConfigDataShenlinjind
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UseConditions_.WriteTo(_1, _repeated_UseConditions_codec);
+		UseConditions_.WriteTo(p1, _repeated_UseConditions_codec);
 		if (TemplateId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TemplateId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TemplateId);
 		}
-		StoreItemId_.WriteTo(_1, _repeated_StoreItemId_codec);
+		StoreItemId_.WriteTo(p1, _repeated_StoreItemId_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -288,20 +288,20 @@ public sealed class ConfigDataShenlinjindanInfo : IMessage<ConfigDataShenlinjind
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataShenlinjindanInfo _1)
+	public void MergeFrom(ConfigDataShenlinjindanInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UseConditions_ == CommonFields.DefaultShenlinjindanUseCondInfos)
 		{
 			UseConditions_ = CommonFields.TempShenlinjindanUseCondInfos;
-			UseConditions_.Add(_1.UseConditions_);
+			UseConditions_.Add(p1.UseConditions_);
 			if (UseConditions_.Count != 0)
 			{
 				CommonFields.TempShenlinjindanUseCondInfos = new RepeatedField<ShenlinjindanUseCondInfo>();
@@ -313,16 +313,16 @@ public sealed class ConfigDataShenlinjindanInfo : IMessage<ConfigDataShenlinjind
 		}
 		else
 		{
-			UseConditions_.Add(_1.UseConditions_);
+			UseConditions_.Add(p1.UseConditions_);
 		}
-		if (_1.TemplateId != 0)
+		if (p1.TemplateId != 0)
 		{
-			TemplateId = _1.TemplateId;
+			TemplateId = p1.TemplateId;
 		}
 		if (StoreItemId_ == CommonFields.DefaultInts)
 		{
 			StoreItemId_ = CommonFields.TempInts;
-			StoreItemId_.Add(_1.StoreItemId_);
+			StoreItemId_.Add(p1.StoreItemId_);
 			if (StoreItemId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -334,30 +334,30 @@ public sealed class ConfigDataShenlinjindanInfo : IMessage<ConfigDataShenlinjind
 		}
 		else
 		{
-			StoreItemId_.Add(_1.StoreItemId_);
+			StoreItemId_.Add(p1.StoreItemId_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (UseConditions_ == CommonFields.DefaultShenlinjindanUseCondInfos)
 				{
 					UseConditions_ = CommonFields.TempShenlinjindanUseCondInfos;
-					UseConditions_.AddEntriesFrom(_1, _repeated_UseConditions_codec);
+					UseConditions_.AddEntriesFrom(p1, _repeated_UseConditions_codec);
 					if (UseConditions_.Count != 0)
 					{
 						CommonFields.TempShenlinjindanUseCondInfos = new RepeatedField<ShenlinjindanUseCondInfo>();
@@ -369,18 +369,18 @@ public sealed class ConfigDataShenlinjindanInfo : IMessage<ConfigDataShenlinjind
 				}
 				else
 				{
-					UseConditions_.AddEntriesFrom(_1, _repeated_UseConditions_codec);
+					UseConditions_.AddEntriesFrom(p1, _repeated_UseConditions_codec);
 				}
 				break;
 			case 32u:
-				TemplateId = _1.ReadInt32();
+				TemplateId = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (StoreItemId_ == CommonFields.DefaultInts)
 				{
 					StoreItemId_ = CommonFields.TempInts;
-					StoreItemId_.AddEntriesFrom(_1, _repeated_StoreItemId_codec);
+					StoreItemId_.AddEntriesFrom(p1, _repeated_StoreItemId_codec);
 					if (StoreItemId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -392,7 +392,7 @@ public sealed class ConfigDataShenlinjindanInfo : IMessage<ConfigDataShenlinjind
 				}
 				else
 				{
-					StoreItemId_.AddEntriesFrom(_1, _repeated_StoreItemId_codec);
+					StoreItemId_.AddEntriesFrom(p1, _repeated_StoreItemId_codec);
 				}
 				break;
 			}

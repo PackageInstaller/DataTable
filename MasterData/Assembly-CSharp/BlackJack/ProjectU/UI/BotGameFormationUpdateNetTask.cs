@@ -9,16 +9,19 @@ public class BotGameFormationUpdateNetTask : NetWorkTaskBase
 {
 	private List<int> m_charIdList;
 
+	private List<int> m_hiddenCharIds;
+
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public BotGameFormationUpdateNetTask(List<int> _1)
+	public BotGameFormationUpdateNetTask(List<int> p1, List<int> p2 = null)
 	{
-		m_charIdList = _1;
+		m_charIdList = p1;
+		m_hiddenCharIds = ((p2 == null) ? null : new List<int>(p2));
 	}
 
 	protected override bool StartNetWorking()
 	{
-		return m_playerContext.SendBotGameFormationUpdateReq(m_charIdList);
+		return m_playerContext.SendBotGameFormationUpdateReq(m_charIdList, m_hiddenCharIds);
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +36,9 @@ public class BotGameFormationUpdateNetTask : NetWorkTaskBase
 		m_playerContext.EventOnBotGameFormationUpdateAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1)
+	private void OnNetAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

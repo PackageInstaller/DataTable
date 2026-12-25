@@ -7,21 +7,21 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class LBSpringFestivalLionDanceOperationalActivityBase : LBOperationalActivityBase, ILBSpringFestivalLionDanceOperationalActivityBase, ILBOperationalActivityBase
 {
-	private readonly LionDanceInfo _0024FNb;
+	private readonly LionDanceInfo _0024dob;
 
-	public LBSpringFestivalLionDanceOperationalActivityBase(OperationalActivityInfoBase _1, ILBOperationalActivityEnv _1)
-		: base(_1, _1)
+	public LBSpringFestivalLionDanceOperationalActivityBase(OperationalActivityInfoBase p1, ILBOperationalActivityEnv p2)
+		: base(p1, p2)
 	{
-		_0024FNb = (LionDanceInfo)_1;
+		_0024dob = (LionDanceInfo)p1;
 	}
 
-	public override void _0024YIe()
+	public override void _0024Nke()
 	{
-		base._0024YIe();
-		m_env._0024eke(this);
+		base._0024Nke();
+		m_env._0024tle(this);
 	}
 
-	public int _0024Jje()
+	public int _0024Yke()
 	{
 		if (m_config.OperationalActivityParms.Count > 0)
 		{
@@ -30,27 +30,27 @@ public class LBSpringFestivalLionDanceOperationalActivityBase : LBOperationalAct
 		return 0;
 	}
 
-	public int _0024kje(int _1)
+	public int _0024zke(int p1)
 	{
-		return _0024FNb.LionDanceSongInfos.Find((LionDanceSongInfo lionDanceSongInfo) => lionDanceSongInfo.SongConfId == _1)?.HighestScore ?? 0;
+		return _0024dob.LionDanceSongInfos.Find((LionDanceSongInfo lionDanceSongInfo) => lionDanceSongInfo.SongConfId == p1)?.HighestScore ?? 0;
 	}
 
-	public int _0024Kje()
+	public int _0024Zke()
 	{
-		return _0024FNb.TodayLionDanceTimes;
+		return _0024dob.TodayLionDanceTimes;
 	}
 
-	public IEnumerable<int> _0024lje()
+	public IEnumerable<int> _0024aKe()
 	{
-		return _0024FNb.LionDanceSongInfos.Select((LionDanceSongInfo lionDanceSongInfo) => lionDanceSongInfo.SongConfId);
+		return _0024dob.LionDanceSongInfos.Select((LionDanceSongInfo p1) => p1.SongConfId);
 	}
 
-	public int _0024Lje()
+	public int _0024AKe()
 	{
-		return _0024FNb.AccumulateCompletedCount;
+		return _0024dob.AccumulateCompletedCount;
 	}
 
-	public IEnumerable<int> _0024mje()
+	public IEnumerable<int> _0024bKe()
 	{
 		Dictionary<int, ConfigDataSpringFestivalLionDanceInfo> allConfigDataSpringFestivalLionDanceInfo = ConfigDataLoader.Instance.GetAllConfigDataSpringFestivalLionDanceInfo();
 		if (allConfigDataSpringFestivalLionDanceInfo == null)
@@ -59,26 +59,26 @@ public class LBSpringFestivalLionDanceOperationalActivityBase : LBOperationalAct
 		}
 		foreach (KeyValuePair<int, ConfigDataSpringFestivalLionDanceInfo> item in allConfigDataSpringFestivalLionDanceInfo)
 		{
-			if (m_env._0024ake() > _0024RIe().AddSeconds(item.Value.UnlockTime))
+			if (m_env._0024ple() > _0024Gke().AddSeconds(item.Value.UnlockTime))
 			{
 				yield return item.Value.ID;
 			}
 		}
 	}
 
-	public DateTime _0024Mje(int _1)
+	public DateTime _0024BKe(int p1)
 	{
-		ConfigDataSpringFestivalLionDanceInfo configDataSpringFestivalLionDanceInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalLionDanceInfo(_1);
+		ConfigDataSpringFestivalLionDanceInfo configDataSpringFestivalLionDanceInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalLionDanceInfo(p1);
 		if (configDataSpringFestivalLionDanceInfo == null)
 		{
 			return DateTime.MaxValue;
 		}
-		return _0024RIe().AddSeconds(configDataSpringFestivalLionDanceInfo.UnlockTime);
+		return _0024Gke().AddSeconds(configDataSpringFestivalLionDanceInfo.UnlockTime);
 	}
 
-	public IEnumerable<int> _0024nje()
+	public IEnumerable<int> _0024cKe()
 	{
-		foreach (LionDanceSongInfo lionDanceSongInfo in _0024FNb.LionDanceSongInfos)
+		foreach (LionDanceSongInfo lionDanceSongInfo in _0024dob.LionDanceSongInfos)
 		{
 			yield return lionDanceSongInfo.SongConfId;
 		}

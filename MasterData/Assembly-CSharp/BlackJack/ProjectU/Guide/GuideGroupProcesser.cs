@@ -44,23 +44,23 @@ public class GuideGroupProcesser
 
 	public GuideAction curAction => m_action;
 
-	public void Start(GuideGroupInfo _1, Action<GuideGroupProcesser> _1)
+	public void Start(GuideGroupInfo p1, Action<GuideGroupProcesser> p2)
 	{
-		m_groupInfo = _1;
+		m_groupInfo = p1;
 		m_index = 0;
-		m_actionOnEnd = _1;
+		m_actionOnEnd = p2;
 		m_isRunning = true;
-		HandleAction(_1.firstStep);
-		m_isSuberBranch = _1.isSuperBranch;
+		HandleAction(p1.firstStep);
+		m_isSuberBranch = p1.isSuperBranch;
 	}
 
-	public void Start(GuideGroupInfo _1, GuideStepInfo _1, Action<GuideGroupProcesser> _1)
+	public void Start(GuideGroupInfo p1, GuideStepInfo p2, Action<GuideGroupProcesser> p3)
 	{
-		m_groupInfo = _1;
+		m_groupInfo = p1;
 		m_index = 0;
-		m_actionOnEnd = _1;
+		m_actionOnEnd = p3;
 		m_isRunning = true;
-		m_index = m_groupInfo.stepList.IndexOf(_1);
+		m_index = m_groupInfo.stepList.IndexOf(p2);
 		RegisterCurStepTrigger();
 	}
 
@@ -70,19 +70,19 @@ public class GuideGroupProcesser
 		if (m_guideTrigger != null)
 		{
 			m_guideTrigger.UnInit();
-			m_guideTrigger.Release(_1: false);
+			m_guideTrigger.Release(p2: false);
 		}
 		m_guideTrigger = null;
 		if (m_action != null)
 		{
 			m_action.Abort();
-			m_action.Release(_1: false);
+			m_action.Release(p2: false);
 		}
 		m_action = null;
 		for (int i = 0; i < m_extraTriggerList.Count; i++)
 		{
 			m_extraTriggerList.get_Item(i).UnInit();
-			m_extraTriggerList.get_Item(i).Release(_1: false);
+			m_extraTriggerList.get_Item(i).Release(p2: false);
 		}
 		m_extraTriggerList.Clear();
 		for (int j = 0; j < m_extraProcesserList.Count; j++)
@@ -92,23 +92,23 @@ public class GuideGroupProcesser
 		m_extraProcesserList.Clear();
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (m_guideTrigger != null)
 		{
-			m_guideTrigger.Tick(_1);
+			m_guideTrigger.Tick(p1);
 		}
 		if (m_action != null)
 		{
-			m_action.Tick(_1);
+			m_action.Tick(p1);
 		}
 		for (int num = m_extraTriggerList.Count - 1; num >= 0; num--)
 		{
-			m_extraTriggerList.get_Item(num).Tick(_1);
+			m_extraTriggerList.get_Item(num).Tick(p1);
 		}
 		for (int num2 = m_extraProcesserList.Count - 1; num2 >= 0; num2--)
 		{
-			m_extraProcesserList.get_Item(num2).Tick(_1);
+			m_extraProcesserList.get_Item(num2).Tick(p1);
 		}
 	}
 
@@ -117,23 +117,23 @@ public class GuideGroupProcesser
 		m_index++;
 	}
 
-	private void HandleAction(GuideStepInfo _1)
+	private void HandleAction(GuideStepInfo p1)
 	{
 		if (m_action != null)
 		{
-			m_action.Release(_1: false);
+			m_action.Release(p2: false);
 		}
 		m_isRunningAction = true;
-		_1.SendStartCheckEventIdList();
-		m_action = GuideFactory.CreateGuideAction(_1.config.TriggerActionType);
-		m_action.Handle(m_groupInfo.id, _1.id, _1.config.TriggerActionParamList, OnActionEnd);
+		p1.SendStartCheckEventIdList();
+		m_action = GuideFactory.CreateGuideAction(p1.config.TriggerActionType);
+		m_action.Handle(m_groupInfo.id, p1.id, p1.config.TriggerActionParamList, OnActionEnd);
 	}
 
 	public void LogRunningGuideId()
 	{
 		if (curStep != null)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_NoviceGuideIsExecutingID_X_Executing_Y), curStep.id, m_action != null && m_action.isHandling));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_NoviceGuideIsExecutingID_X_Executing_Y), curStep.id, m_action != null && m_action.isHandling));
 		}
 		for (int i = 0; i < m_extraProcesserList.Count; i++)
 		{
@@ -141,21 +141,21 @@ public class GuideGroupProcesser
 		}
 	}
 
-	private void OnActionEnd(int _1)
+	private void OnActionEnd(int p1)
 	{
-		if (_1 != curStep.id)
+		if (p1 != curStep.id)
 		{
 			Debug.LogError("Cannot End Guide Action Except Current!");
 			return;
 		}
 		if (m_action != null)
 		{
-			m_action.Release(_1: false);
+			m_action.Release(p2: false);
 			m_action = null;
 		}
 		if (groupInfo.needSendSdkEvent)
 		{
-			int num = 100000 + _1;
+			int num = 100000 + p1;
 			Debug.Log($"[Guide] Send SDK GuideStep End {num}");
 			Singleton<SDKProxy>.Instance.Event(num);
 		}
@@ -166,7 +166,7 @@ public class GuideGroupProcesser
 		}
 		m_extraProcesserList.Clear();
 		curStep.SendEndCheckEventIdList();
-		Singleton<EventManager>.Instance._0024VNb(EventID.GuideStepFinished, _1);
+		Singleton<EventManager>.Instance._0024BOb(EventID.GuideStepFinished, p1);
 		StepNext();
 		RegisterCurStepTrigger();
 	}
@@ -198,8 +198,8 @@ public class GuideGroupProcesser
 			m_guideTrigger.SetTrigger(config.ID, config, OnTriggered);
 			for (int i = 0; i < config.BranchGroupIdList.Count; i++)
 			{
-				int num = config.BranchGroupIdList.get_Item(i);
-				GuideGroupInfo guideGroupInfo = Singleton<GuideManager>.Instance.GetGroupInfo(num);
+				int p = config.BranchGroupIdList.get_Item(i);
+				GuideGroupInfo guideGroupInfo = Singleton<GuideManager>.Instance.GetGroupInfo(p);
 				if (guideGroupInfo != null && guideGroupInfo.firstStep != null)
 				{
 					ConfigDataUserGuideStep config2 = guideGroupInfo.firstStep.config;
@@ -212,10 +212,10 @@ public class GuideGroupProcesser
 			{
 				for (int j = 0; j < Singleton<GuideManager>.Instance.superBranchIdList.Count; j++)
 				{
-					int num2 = Singleton<GuideManager>.Instance.superBranchIdList.get_Item(j);
-					if (!Singleton<GuideManager>.Instance.CheckStepGroupComplete(num2, _1: false))
+					int p2 = Singleton<GuideManager>.Instance.superBranchIdList.get_Item(j);
+					if (!Singleton<GuideManager>.Instance.CheckStepGroupComplete(p2, p2: false))
 					{
-						GuideGroupInfo guideGroupInfo2 = Singleton<GuideManager>.Instance.GetGroupInfo(num2);
+						GuideGroupInfo guideGroupInfo2 = Singleton<GuideManager>.Instance.GetGroupInfo(p2);
 						if (guideGroupInfo2 != null && guideGroupInfo2.firstStep != null)
 						{
 							ConfigDataUserGuideStep config3 = guideGroupInfo2.firstStep.config;
@@ -233,36 +233,36 @@ public class GuideGroupProcesser
 		}
 	}
 
-	private void OnTriggered(int _1)
+	private void OnTriggered(int p1)
 	{
-		if (_1 != curStep.id)
+		if (p1 != curStep.id)
 		{
 			Debug.LogError("Cannot End Guide Action Except Current!");
 			return;
 		}
-		Debug.Log($"[Guide] GuideStep {_1} Triggered\r\n{new StackTrace()}");
+		Debug.Log($"[Guide] GuideStep {p1} Triggered\r\n{new StackTrace()}");
 		if (m_guideTrigger != null)
 		{
 			m_guideTrigger.UnInit();
-			m_guideTrigger.Release(_1: false);
+			m_guideTrigger.Release(p2: false);
 			m_guideTrigger = null;
 		}
 		for (int i = 0; i < m_extraTriggerList.Count; i++)
 		{
 			m_extraTriggerList.get_Item(i).UnInit();
-			m_extraTriggerList.get_Item(i).Release(_1: false);
+			m_extraTriggerList.get_Item(i).Release(p2: false);
 		}
 		m_extraTriggerList.Clear();
 		HandleAction(curStep);
 	}
 
-	private void OnExtraTriggered(int _1)
+	private void OnExtraTriggered(int p1)
 	{
-		Debug.Log($"[Guide] ExtraGuideGroup {_1} Triggered\r\n{new StackTrace()}");
+		Debug.Log($"[Guide] ExtraGuideGroup {p1} Triggered\r\n{new StackTrace()}");
 		GuideTrigger guideTrigger = null;
 		for (int i = 0; i < m_extraTriggerList.Count; i++)
 		{
-			if (m_extraTriggerList.get_Item(i).id == _1)
+			if (m_extraTriggerList.get_Item(i).id == p1)
 			{
 				guideTrigger = m_extraTriggerList.get_Item(i);
 				break;
@@ -270,17 +270,17 @@ public class GuideGroupProcesser
 		}
 		if (guideTrigger == null)
 		{
-			Debug.LogError($"[Guide] ExtraGroup {_1} Is Not Valid");
+			Debug.LogError($"[Guide] ExtraGroup {p1} Is Not Valid");
 			return;
 		}
 		guideTrigger.UnInit();
-		guideTrigger.Release(_1: false);
-		if (!curStep.config.BranchGroupIdList.Contains(_1) && !Singleton<GuideManager>.Instance.superBranchIdList.Contains(_1))
+		guideTrigger.Release(p2: false);
+		if (!curStep.config.BranchGroupIdList.Contains(p1) && !Singleton<GuideManager>.Instance.superBranchIdList.Contains(p1))
 		{
-			Debug.LogError($"[Guide] ExtraGroup {_1} Is Not Branch");
+			Debug.LogError($"[Guide] ExtraGroup {p1} Is Not Branch");
 			return;
 		}
-		GuideGroupInfo guideGroupInfo = Singleton<GuideManager>.Instance.GetGroupInfo(_1);
+		GuideGroupInfo guideGroupInfo = Singleton<GuideManager>.Instance.GetGroupInfo(p1);
 		if (guideGroupInfo != null)
 		{
 			GuideGroupProcesser guideGroupProcesser = new GuideGroupProcesser();
@@ -292,21 +292,21 @@ public class GuideGroupProcesser
 		}
 	}
 
-	private void OnExtraProcesserEnd(GuideGroupProcesser _1)
+	private void OnExtraProcesserEnd(GuideGroupProcesser p1)
 	{
-		Debug.Log($"[Guide] Guide Group Extra {_1.groupInfo.id} Finished");
-		Singleton<GuideManager>.Instance.SetEnableInput(EGuideEnableInputType.All, _1: true);
-		m_extraProcesserList.Remove(_1);
+		Debug.Log($"[Guide] Guide Group Extra {p1.groupInfo.id} Finished");
+		Singleton<GuideManager>.Instance.SetEnableInput(EGuideEnableInputType.All, p2: true);
+		m_extraProcesserList.Remove(p1);
 	}
 
-	public bool TryGetStepState(int _1, out int _1)
+	public bool TryGetStepState(int p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 		for (int i = 0; i < m_groupInfo.stepList.Count; i++)
 		{
-			if (m_groupInfo.stepList.get_Item(i).id == _1)
+			if (m_groupInfo.stepList.get_Item(i).id == p1)
 			{
-				_1 = i.CompareTo(m_index);
+				p2 = i.CompareTo(m_index);
 				return true;
 			}
 		}

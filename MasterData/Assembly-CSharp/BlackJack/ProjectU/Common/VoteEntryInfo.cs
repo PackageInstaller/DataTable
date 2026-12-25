@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class VoteEntryInfo
 {
 	[CompilerGenerated]
-	private int _0024uVA;
+	private int _0024PwA;
 
 	[CompilerGenerated]
-	private bool _0024UVA;
+	private bool _0024qwA;
 
 	[CompilerGenerated]
-	private int _0024vVA;
+	private int _0024QwA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024uVA;
+			return _0024PwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uVA = value;
+			_0024PwA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class VoteEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UVA;
+			return _0024qwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UVA = value;
+			_0024qwA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class VoteEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vVA;
+			return _0024QwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vVA = value;
+			_0024QwA = value;
 		}
 	}
 }

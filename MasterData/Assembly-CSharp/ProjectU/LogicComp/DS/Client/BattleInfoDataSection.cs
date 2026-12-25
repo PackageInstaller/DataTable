@@ -8,17 +8,17 @@ namespace ProjectU.LogicComp.DS.Client;
 
 public class BattleInfoDataSection : BattleInfoDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		BattleInfoDataSectionNtf battleInfoDataSectionNtf = _1 as BattleInfoDataSectionNtf;
-		_0024Lcb((ushort)battleInfoDataSectionNtf.Version);
-		m_battleInfo.m_battleProcessInfo = PBTransformer._0024ywb(battleInfoDataSectionNtf.BattleProcessInfo);
+		BattleInfoDataSectionNtf battleInfoDataSectionNtf = p1 as BattleInfoDataSectionNtf;
+		_0024QCb((ushort)battleInfoDataSectionNtf.Version);
+		m_battleInfo.m_battleProcessInfo = PBTransformer._0024Fxb(battleInfoDataSectionNtf.BattleProcessInfo);
 		m_battleInfo.m_completedAchievementIds.AddRange(battleInfoDataSectionNtf.CompletedAchievementIds);
 		m_battleInfo.m_gainedTreasureBoxIds.AddRange(battleInfoDataSectionNtf.GainedTreasureBoxIds);
 		foreach (ProBattleFormationArchiveInfo item in battleInfoDataSectionNtf.FormationArchiveInfo)
 		{
-			BattleFormationArchiveInfo battleFormationArchiveInfo = PBTransformer._0024aWb(item);
+			BattleFormationArchiveInfo battleFormationArchiveInfo = PBTransformer._0024Hxb(item);
 			m_battleInfo.m_archType2Info.Add(battleFormationArchiveInfo.m_archiveType, battleFormationArchiveInfo);
 		}
 		m_battleInfo.GameSessionId = battleInfoDataSectionNtf.GameSessionId;

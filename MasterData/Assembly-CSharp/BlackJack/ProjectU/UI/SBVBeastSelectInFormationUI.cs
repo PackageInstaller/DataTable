@@ -23,9 +23,9 @@ public class SBVBeastSelectInFormationUI : UIControllerBase
 	{
 	}
 
-	public void OnSelectPlan(int _1)
+	public void OnSelectPlan(int p1)
 	{
-		m_selectedPlanIndex = _1;
+		m_selectedPlanIndex = p1;
 		RefreshUI();
 	}
 

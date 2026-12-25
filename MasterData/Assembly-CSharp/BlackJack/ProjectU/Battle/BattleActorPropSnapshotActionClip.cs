@@ -12,7 +12,7 @@ public class BattleActorPropSnapshotActionClip : ActionProcessClip
 			End();
 			return;
 		}
-		Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, m_actionProcess, null);
+		Singleton<EventManager>.Instance._0024cOb<ActionProcess, Action>(EventID.CombatUIShowDetail, m_actionProcess, null);
 		End();
 	}
 }

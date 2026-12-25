@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Battle;
 
 public class ModeOfWithdraw : ModeBase
 {
-	public override void Process(BattleModeHandler _1, Grid2D _1)
+	public override void Process(BattleModeHandler p1, Grid2D p2)
 	{
-		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1, _1: true);
-		_1.SetUIState2Withdraw(actor);
+		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(p2, p2: true);
+		p1.SetUIState2Withdraw(actor);
 	}
 }

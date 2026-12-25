@@ -7,13 +7,13 @@ namespace BlackJack.ProjectU.Common;
 public class ULRBoxInfo
 {
 	[CompilerGenerated]
-	private DateTime _0024NVA;
+	private DateTime _0024jwA;
 
 	[CompilerGenerated]
-	private bool _0024oVA;
+	private bool _0024JwA;
 
 	[CompilerGenerated]
-	private ConfigDataULRBoxInfo _0024OVA;
+	private ConfigDataULRBoxInfo _0024kwA;
 
 	public int BoxId => BoxConf.ID;
 
@@ -22,12 +22,12 @@ public class ULRBoxInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NVA;
+			return _0024jwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NVA = value;
+			_0024jwA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class ULRBoxInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024oVA;
+			return _0024JwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oVA = value;
+			_0024JwA = value;
 		}
 	}
 
@@ -50,30 +50,30 @@ public class ULRBoxInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OVA;
+			return _0024kwA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024OVA = value;
+			_0024kwA = value;
 		}
 	}
 
-	public ULRBoxInfo(int _1, DateTime _1, bool _1 = false)
+	public ULRBoxInfo(int p1, DateTime p2, bool p3 = false)
 	{
-		BoxConf = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(_1);
-		UnlockDate = _1;
-		ULRVersion = _1;
+		BoxConf = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(p1);
+		UnlockDate = p2;
+		ULRVersion = p3;
 	}
 
-	public int _0024tMb()
+	public int _0024znb()
 	{
 		return BoxConf.GetRelatedUnrealSeaSetting();
 	}
 
-	public int _0024TMb()
+	public int _0024Znb()
 	{
-		int num = _0024tMb();
+		int num = _0024znb();
 		if (num <= 0)
 		{
 			return 0;
@@ -81,13 +81,13 @@ public class ULRBoxInfo
 		return ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(num)?.ActivityID ?? 0;
 	}
 
-	public ConfigDataULRBoxOtherInfo _0024uMb()
+	public ConfigDataULRBoxOtherInfo _0024aNb()
 	{
 		if (BoxConf.OtherIds.Count != 2)
 		{
 			return null;
 		}
-		int num = BoxConf.OtherIds.get_Item(ULRVersion ? 1 : 0);
-		return ConfigDataLoader.Instance.GetConfigDataULRBoxOtherInfo(num);
+		int p = BoxConf.OtherIds.get_Item(ULRVersion ? 1 : 0);
+		return ConfigDataLoader.Instance.GetConfigDataULRBoxOtherInfo(p);
 	}
 }

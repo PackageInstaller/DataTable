@@ -6,31 +6,31 @@ public class Assignment : BehaviorNode
 {
 	private class AssignmentTask : LeafTask
 	{
-		public override void _0024TYc(BehaviorTask _1)
+		public override void _0024OZc(BehaviorTask p1)
 		{
-			base._0024TYc(_1);
+			base._0024OZc(p1);
 		}
 
-		public override void _0024uYc(ISerializableNode _1)
+		public override void _0024pZc(ISerializableNode p1)
 		{
-			base._0024uYc(_1);
+			base._0024pZc(p1);
 		}
 
-		public override void _0024UYc(ISerializableNode _1)
+		public override void _0024PZc(ISerializableNode p1)
 		{
-			base._0024UYc(_1);
+			base._0024PZc(p1);
 		}
 
-		protected override bool _0024YYc(Agent _1)
+		protected override bool _0024TZc(Agent p1)
 		{
 			return true;
 		}
 
-		protected override void _0024zYc(Agent _1, EBTStatus _1)
+		protected override void _0024uZc(Agent p1, EBTStatus p2)
 		{
 		}
 
-		protected override EBTStatus _0024yYc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024tZc(Agent p1, EBTStatus p2)
 		{
 			Assignment assignment = (Assignment)_0024rD();
 			EBTStatus result = EBTStatus.BT_SUCCESS;
@@ -38,16 +38,16 @@ public class Assignment : BehaviorNode
 			{
 				if (assignment.m_bCast)
 				{
-					assignment.m_opl._0024pyc(_1, assignment.m_opr);
+					assignment.m_opl._0024kzc(p1, assignment.m_opr);
 				}
 				else
 				{
-					assignment.m_opl._0024Oyc(_1, assignment.m_opr);
+					assignment.m_opl._0024Jzc(p1, assignment.m_opr);
 				}
 			}
 			else
 			{
-				result = assignment._0024QYc(_1, _1);
+				result = assignment._0024LZc(p1, p2);
 			}
 			return result;
 		}
@@ -59,12 +59,12 @@ public class Assignment : BehaviorNode
 
 	protected bool m_bCast;
 
-	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
+	protected override void _0024gZc(int p1, string p2, List<property_t> p3)
 	{
-		base._0024lYc(_1, _1, _1);
-		for (int i = 0; i < _1.Count; i++)
+		base._0024gZc(p1, p2, p3);
+		for (int i = 0; i < p3.Count; i++)
 		{
-			property_t property_t2 = _1.get_Item(i);
+			property_t property_t2 = p3.get_Item(i);
 			if (property_t2.name == "CastRight")
 			{
 				m_bCast = property_t2.value == "true";
@@ -87,16 +87,16 @@ public class Assignment : BehaviorNode
 		}
 	}
 
-	public override bool _0024NYc(Agent _1, BehaviorTask _1)
+	public override bool _0024IZc(Agent p1, BehaviorTask p2)
 	{
-		if (!(_1._0024rD() is Assignment))
+		if (!(p2._0024rD() is Assignment))
 		{
 			return false;
 		}
-		return base._0024NYc(_1, _1);
+		return base._0024IZc(p1, p2);
 	}
 
-	protected override BehaviorTask _0024MYc()
+	protected override BehaviorTask _0024HZc()
 	{
 		return new AssignmentTask();
 	}

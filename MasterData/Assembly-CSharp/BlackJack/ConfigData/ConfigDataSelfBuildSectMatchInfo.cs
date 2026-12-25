@@ -161,7 +161,7 @@ public sealed class ConfigDataSelfBuildSectMatchInfo : IMessage<ConfigDataSelfBu
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectMatchInfo()
@@ -169,20 +169,20 @@ public sealed class ConfigDataSelfBuildSectMatchInfo : IMessage<ConfigDataSelfBu
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectMatchInfo(ConfigDataSelfBuildSectMatchInfo _1)
+	public ConfigDataSelfBuildSectMatchInfo(ConfigDataSelfBuildSectMatchInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ForceRange_ = _1.ForceRange_.Clone();
-		TargetNum_ = _1.TargetNum_;
-		MatchForceRange_ = _1.MatchForceRange_.Clone();
-		MatchLevelRange_ = _1.MatchLevelRange_.Clone();
-		MatchExtends_ = _1.MatchExtends_.Clone();
-		FirstMatchRobotTimes_ = _1.FirstMatchRobotTimes_;
-		BattleFailTimes_ = _1.BattleFailTimes_;
-		UseRobotFill_ = _1.UseRobotFill_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ForceRange_ = p1.ForceRange_.Clone();
+		TargetNum_ = p1.TargetNum_;
+		MatchForceRange_ = p1.MatchForceRange_.Clone();
+		MatchLevelRange_ = p1.MatchLevelRange_.Clone();
+		MatchExtends_ = p1.MatchExtends_.Clone();
+		FirstMatchRobotTimes_ = p1.FirstMatchRobotTimes_;
+		BattleFailTimes_ = p1.BattleFailTimes_;
+		UseRobotFill_ = p1.UseRobotFill_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -192,63 +192,63 @@ public sealed class ConfigDataSelfBuildSectMatchInfo : IMessage<ConfigDataSelfBu
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectMatchInfo);
+		return Equals(p1 as ConfigDataSelfBuildSectMatchInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectMatchInfo _1)
+	public bool Equals(ConfigDataSelfBuildSectMatchInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ForceRange_.Equals(_1.ForceRange_))
+		if (!ForceRange_.Equals(p1.ForceRange_))
 		{
 			return false;
 		}
-		if (TargetNum != _1.TargetNum)
+		if (TargetNum != p1.TargetNum)
 		{
 			return false;
 		}
-		if (!MatchForceRange_.Equals(_1.MatchForceRange_))
+		if (!MatchForceRange_.Equals(p1.MatchForceRange_))
 		{
 			return false;
 		}
-		if (!MatchLevelRange_.Equals(_1.MatchLevelRange_))
+		if (!MatchLevelRange_.Equals(p1.MatchLevelRange_))
 		{
 			return false;
 		}
-		if (!MatchExtends_.Equals(_1.MatchExtends_))
+		if (!MatchExtends_.Equals(p1.MatchExtends_))
 		{
 			return false;
 		}
-		if (FirstMatchRobotTimes != _1.FirstMatchRobotTimes)
+		if (FirstMatchRobotTimes != p1.FirstMatchRobotTimes)
 		{
 			return false;
 		}
-		if (BattleFailTimes != _1.BattleFailTimes)
+		if (BattleFailTimes != p1.BattleFailTimes)
 		{
 			return false;
 		}
-		if (UseRobotFill != _1.UseRobotFill)
+		if (UseRobotFill != p1.UseRobotFill)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -297,45 +297,45 @@ public sealed class ConfigDataSelfBuildSectMatchInfo : IMessage<ConfigDataSelfBu
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ForceRange_.WriteTo(_1, _repeated_ForceRange_codec);
+		ForceRange_.WriteTo(p1, _repeated_ForceRange_codec);
 		if (TargetNum != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TargetNum);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TargetNum);
 		}
-		MatchForceRange_.WriteTo(_1, _repeated_MatchForceRange_codec);
-		MatchLevelRange_.WriteTo(_1, _repeated_MatchLevelRange_codec);
-		MatchExtends_.WriteTo(_1, _repeated_MatchExtends_codec);
+		MatchForceRange_.WriteTo(p1, _repeated_MatchForceRange_codec);
+		MatchLevelRange_.WriteTo(p1, _repeated_MatchLevelRange_codec);
+		MatchExtends_.WriteTo(p1, _repeated_MatchExtends_codec);
 		if (FirstMatchRobotTimes != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(FirstMatchRobotTimes);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(FirstMatchRobotTimes);
 		}
 		if (BattleFailTimes != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(BattleFailTimes);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(BattleFailTimes);
 		}
 		if (UseRobotFill != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(UseRobotFill);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(UseRobotFill);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -379,20 +379,20 @@ public sealed class ConfigDataSelfBuildSectMatchInfo : IMessage<ConfigDataSelfBu
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectMatchInfo _1)
+	public void MergeFrom(ConfigDataSelfBuildSectMatchInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ForceRange_ == CommonFields.DefaultInts)
 		{
 			ForceRange_ = CommonFields.TempInts;
-			ForceRange_.Add(_1.ForceRange_);
+			ForceRange_.Add(p1.ForceRange_);
 			if (ForceRange_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -404,16 +404,16 @@ public sealed class ConfigDataSelfBuildSectMatchInfo : IMessage<ConfigDataSelfBu
 		}
 		else
 		{
-			ForceRange_.Add(_1.ForceRange_);
+			ForceRange_.Add(p1.ForceRange_);
 		}
-		if (_1.TargetNum != 0)
+		if (p1.TargetNum != 0)
 		{
-			TargetNum = _1.TargetNum;
+			TargetNum = p1.TargetNum;
 		}
 		if (MatchForceRange_ == CommonFields.DefaultInts)
 		{
 			MatchForceRange_ = CommonFields.TempInts;
-			MatchForceRange_.Add(_1.MatchForceRange_);
+			MatchForceRange_.Add(p1.MatchForceRange_);
 			if (MatchForceRange_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -425,12 +425,12 @@ public sealed class ConfigDataSelfBuildSectMatchInfo : IMessage<ConfigDataSelfBu
 		}
 		else
 		{
-			MatchForceRange_.Add(_1.MatchForceRange_);
+			MatchForceRange_.Add(p1.MatchForceRange_);
 		}
 		if (MatchLevelRange_ == CommonFields.DefaultInts)
 		{
 			MatchLevelRange_ = CommonFields.TempInts;
-			MatchLevelRange_.Add(_1.MatchLevelRange_);
+			MatchLevelRange_.Add(p1.MatchLevelRange_);
 			if (MatchLevelRange_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -442,12 +442,12 @@ public sealed class ConfigDataSelfBuildSectMatchInfo : IMessage<ConfigDataSelfBu
 		}
 		else
 		{
-			MatchLevelRange_.Add(_1.MatchLevelRange_);
+			MatchLevelRange_.Add(p1.MatchLevelRange_);
 		}
 		if (MatchExtends_ == CommonFields.DefaultMatchExtendRules)
 		{
 			MatchExtends_ = CommonFields.TempMatchExtendRules;
-			MatchExtends_.Add(_1.MatchExtends_);
+			MatchExtends_.Add(p1.MatchExtends_);
 			if (MatchExtends_.Count != 0)
 			{
 				CommonFields.TempMatchExtendRules = new RepeatedField<MatchExtendRule>();
@@ -459,47 +459,47 @@ public sealed class ConfigDataSelfBuildSectMatchInfo : IMessage<ConfigDataSelfBu
 		}
 		else
 		{
-			MatchExtends_.Add(_1.MatchExtends_);
+			MatchExtends_.Add(p1.MatchExtends_);
 		}
-		if (_1.FirstMatchRobotTimes != 0)
+		if (p1.FirstMatchRobotTimes != 0)
 		{
-			FirstMatchRobotTimes = _1.FirstMatchRobotTimes;
+			FirstMatchRobotTimes = p1.FirstMatchRobotTimes;
 		}
-		if (_1.BattleFailTimes != 0)
+		if (p1.BattleFailTimes != 0)
 		{
-			BattleFailTimes = _1.BattleFailTimes;
+			BattleFailTimes = p1.BattleFailTimes;
 		}
-		if (_1.UseRobotFill != 0)
+		if (p1.UseRobotFill != 0)
 		{
-			UseRobotFill = _1.UseRobotFill;
+			UseRobotFill = p1.UseRobotFill;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (ForceRange_ == CommonFields.DefaultInts)
 				{
 					ForceRange_ = CommonFields.TempInts;
-					ForceRange_.AddEntriesFrom(_1, _repeated_ForceRange_codec);
+					ForceRange_.AddEntriesFrom(p1, _repeated_ForceRange_codec);
 					if (ForceRange_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -511,18 +511,18 @@ public sealed class ConfigDataSelfBuildSectMatchInfo : IMessage<ConfigDataSelfBu
 				}
 				else
 				{
-					ForceRange_.AddEntriesFrom(_1, _repeated_ForceRange_codec);
+					ForceRange_.AddEntriesFrom(p1, _repeated_ForceRange_codec);
 				}
 				break;
 			case 32u:
-				TargetNum = _1.ReadInt32();
+				TargetNum = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (MatchForceRange_ == CommonFields.DefaultInts)
 				{
 					MatchForceRange_ = CommonFields.TempInts;
-					MatchForceRange_.AddEntriesFrom(_1, _repeated_MatchForceRange_codec);
+					MatchForceRange_.AddEntriesFrom(p1, _repeated_MatchForceRange_codec);
 					if (MatchForceRange_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -534,7 +534,7 @@ public sealed class ConfigDataSelfBuildSectMatchInfo : IMessage<ConfigDataSelfBu
 				}
 				else
 				{
-					MatchForceRange_.AddEntriesFrom(_1, _repeated_MatchForceRange_codec);
+					MatchForceRange_.AddEntriesFrom(p1, _repeated_MatchForceRange_codec);
 				}
 				break;
 			case 48u:
@@ -542,7 +542,7 @@ public sealed class ConfigDataSelfBuildSectMatchInfo : IMessage<ConfigDataSelfBu
 				if (MatchLevelRange_ == CommonFields.DefaultInts)
 				{
 					MatchLevelRange_ = CommonFields.TempInts;
-					MatchLevelRange_.AddEntriesFrom(_1, _repeated_MatchLevelRange_codec);
+					MatchLevelRange_.AddEntriesFrom(p1, _repeated_MatchLevelRange_codec);
 					if (MatchLevelRange_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -554,14 +554,14 @@ public sealed class ConfigDataSelfBuildSectMatchInfo : IMessage<ConfigDataSelfBu
 				}
 				else
 				{
-					MatchLevelRange_.AddEntriesFrom(_1, _repeated_MatchLevelRange_codec);
+					MatchLevelRange_.AddEntriesFrom(p1, _repeated_MatchLevelRange_codec);
 				}
 				break;
 			case 58u:
 				if (MatchExtends_ == CommonFields.DefaultMatchExtendRules)
 				{
 					MatchExtends_ = CommonFields.TempMatchExtendRules;
-					MatchExtends_.AddEntriesFrom(_1, _repeated_MatchExtends_codec);
+					MatchExtends_.AddEntriesFrom(p1, _repeated_MatchExtends_codec);
 					if (MatchExtends_.Count != 0)
 					{
 						CommonFields.TempMatchExtendRules = new RepeatedField<MatchExtendRule>();
@@ -573,20 +573,20 @@ public sealed class ConfigDataSelfBuildSectMatchInfo : IMessage<ConfigDataSelfBu
 				}
 				else
 				{
-					MatchExtends_.AddEntriesFrom(_1, _repeated_MatchExtends_codec);
+					MatchExtends_.AddEntriesFrom(p1, _repeated_MatchExtends_codec);
 				}
 				break;
 			case 64u:
-				FirstMatchRobotTimes = _1.ReadInt32();
+				FirstMatchRobotTimes = p1.ReadInt32();
 				break;
 			case 72u:
-				BattleFailTimes = _1.ReadInt32();
+				BattleFailTimes = p1.ReadInt32();
 				break;
 			case 80u:
-				UseRobotFill = _1.ReadInt32();
+				UseRobotFill = p1.ReadInt32();
 				break;
 			case 90u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

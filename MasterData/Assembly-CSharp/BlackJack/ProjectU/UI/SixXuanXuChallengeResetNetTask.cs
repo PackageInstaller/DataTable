@@ -6,10 +6,10 @@ public class SixXuanXuChallengeResetNetTask : NetWorkTaskBase<SixXuanXuChallenge
 
 	private readonly int m_levelId;
 
-	public SixXuanXuChallengeResetNetTask(int _1, int _1)
+	public SixXuanXuChallengeResetNetTask(int p1, int p2)
 	{
-		m_entryId = _1;
-		m_levelId = _1;
+		m_entryId = p1;
+		m_levelId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -29,9 +29,9 @@ public class SixXuanXuChallengeResetNetTask : NetWorkTaskBase<SixXuanXuChallenge
 		return m_playerContext.SendSixXuanXuChallengeResetReq(m_entryId, m_levelId);
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

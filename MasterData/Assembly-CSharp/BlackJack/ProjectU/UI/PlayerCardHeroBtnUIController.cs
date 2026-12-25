@@ -23,12 +23,12 @@ public class PlayerCardHeroBtnUIController : UIControllerBase
 
 	public event Action<CharSimplestInfo, int> EventOnShowSimpleInfo;
 
-	public void UpdateView(CharSimplestInfo _1, int _1, bool _1)
+	public void UpdateView(CharSimplestInfo p1, int p2, bool p3)
 	{
-		m_charSimplestInfo = _1;
-		Index = _1;
-		IsMySelf = _1;
-		m_noHero.SetActiveSafely((m_charSimplestInfo == null) & _1);
+		m_charSimplestInfo = p1;
+		Index = p2;
+		IsMySelf = p3;
+		m_noHero.SetActiveSafely((m_charSimplestInfo == null) & p3);
 	}
 
 	protected override void OnBindFiledsCompleted()

@@ -70,24 +70,24 @@ public class ChangeCampUIController : UIControllerBase
 
 	public event Action<ChangeCampUIItemController> EventOnClick;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(bool _1)
+	public void UpdatePanel(bool p1)
 	{
 		UpdateList();
-		if (_1)
+		if (p1)
 		{
 			SwitchTab(m_curTabType);
 		}
 	}
 
-	public void SwitchTab(eTabType _1)
+	public void SwitchTab(eTabType p1)
 	{
-		m_curTabType = _1;
-		bool flag = _1 == eTabType.ChangeCamp;
+		m_curTabType = p1;
+		bool flag = p1 == eTabType.ChangeCamp;
 		m_changeCampTabState.SetToUIStateExtra(flag ? "Select" : "Unselect");
 		m_campMusicTabState.SetToUIStateExtra(flag ? "Unselect" : "Select");
 		m_campDetailPanel.SetActiveSafely(flag);
@@ -103,14 +103,14 @@ public class ChangeCampUIController : UIControllerBase
 		int curCampId = CommonLogicUtil.GetCurCampId();
 		foreach (ConfigDataCampInfo item in m_confLst)
 		{
-			bool  = false;
-			ChangeCampUIItemController changeCampUIItemController = m_itemPool.Allocate(out );
-			if ()
+			bool p = false;
+			ChangeCampUIItemController changeCampUIItemController = m_itemPool.Allocate(out p);
+			if (p)
 			{
 				changeCampUIItemController.EventOnClick += OnItemClick;
 			}
-			bool flag = gamePlayer._0024ylD(item.ID, out var _);
-			changeCampUIItemController.ShowView(item, flag);
+			bool p2 = gamePlayer._0024aMD(item.ID, out var _);
+			changeCampUIItemController.ShowView(item, p2);
 			if (m_itemCtrl == null && item.ID == curCampId)
 			{
 				m_itemCtrl = changeCampUIItemController;
@@ -118,20 +118,20 @@ public class ChangeCampUIController : UIControllerBase
 		}
 		if (m_itemCtrl != null)
 		{
-			m_itemCtrl.SetSelect(_1: true);
+			m_itemCtrl.SetSelect(p1: true);
 		}
 	}
 
-	private void OnItemClick(ChangeCampUIItemController _1)
+	private void OnItemClick(ChangeCampUIItemController p1)
 	{
-		if (!(m_itemCtrl != null) || !m_itemCtrl.Equals(_1))
+		if (!(m_itemCtrl != null) || !m_itemCtrl.Equals(p1))
 		{
 			if (m_itemCtrl != null)
 			{
-				m_itemCtrl.SetSelect(_1: false);
+				m_itemCtrl.SetSelect(p1: false);
 			}
-			m_itemCtrl = _1;
-			_1.SetSelect(_1: true);
+			m_itemCtrl = p1;
+			p1.SetSelect(p1: true);
 		}
 	}
 
@@ -139,7 +139,7 @@ public class ChangeCampUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_itemPool.Setup(m_sceneItem.gameObject, m_content);
-		m_sceneItem.SetActiveSafely(_1: false);
+		m_sceneItem.SetActiveSafely(p2: false);
 		foreach (KeyValuePair<int, ConfigDataCampInfo> item in ConfigDataLoader.Instance.GetAllConfigDataCampInfo())
 		{
 			if (item.Value.Type == CampType.CampType_Normal && item.Value.CanChange)

@@ -128,24 +128,24 @@ public class CookingMiniGameUIController : UIControllerBase
 		m_seasonIcons.Add(m_seasonItem5);
 	}
 
-	public void InitObjectPool(List<ConfigDataIngredientInfo> _1, List<ConfigDataIngredientInfo> _1, List<HomeCookingSeasoningType> _1)
+	public void InitObjectPool(List<ConfigDataIngredientInfo> p1, List<ConfigDataIngredientInfo> p2, List<HomeCookingSeasoningType> p3)
 	{
 		Dictionary<int, GameObjectPool> dictionary = new Dictionary<int, GameObjectPool>();
 		Dictionary<int, GameObjectPool> dictionary2 = new Dictionary<int, GameObjectPool>();
 		Dictionary<int, GameObjectPool> dictionary3 = new Dictionary<int, GameObjectPool>();
-		foreach (ConfigDataIngredientInfo item in _1)
+		foreach (ConfigDataIngredientInfo item in p1)
 		{
 			GameObjectPool gameObjectPool = gameObject.AddComponent<GameObjectPool>();
 			gameObjectPool.Init(ResourceManager.Instance.LoadAssetSync<GameObject>(item.SpinePath));
 			dictionary.Add(item.ID, gameObjectPool);
 		}
-		foreach (ConfigDataIngredientInfo item2 in _1)
+		foreach (ConfigDataIngredientInfo item2 in p2)
 		{
 			GameObjectPool gameObjectPool2 = gameObject.AddComponent<GameObjectPool>();
 			gameObjectPool2.Init(ResourceManager.Instance.LoadAssetSync<GameObject>(item2.SpinePath));
 			dictionary2.Add(item2.ID, gameObjectPool2);
 		}
-		foreach (HomeCookingSeasoningType item3 in _1)
+		foreach (HomeCookingSeasoningType item3 in p3)
 		{
 			GameObjectPool gameObjectPool3 = gameObject.AddComponent<GameObjectPool>();
 			ConfigDataCookingSeasoningInfo configDataCookingSeasoningInfo = ConfigDataLoader.Instance.GetConfigDataCookingSeasoningInfo((int)item3);
@@ -161,7 +161,7 @@ public class CookingMiniGameUIController : UIControllerBase
 		m_ingredientGenerator = new IngredientGenerator(dictionary, dictionary2, dictionary3, gameObjectPool4);
 	}
 
-	public void InitSeasonComponent(int _1)
+	public void InitSeasonComponent(int p1)
 	{
 		List<SeasoningItemUIController> list = new List<SeasoningItemUIController>();
 		foreach (GameObject seasonIcon in m_seasonIcons)
@@ -171,8 +171,8 @@ public class CookingMiniGameUIController : UIControllerBase
 		}
 		m_iconCtrls = list;
 		m_loopSeasonIcons = new SeasonIconManager(list);
-		long num = long.Parse(GameStaticVar.gamePlayer._0024ojD());
-		m_seasonKeyGenerator = new SeasonPlayerCacheKeyGenerator(num, _1);
+		long p2 = long.Parse(GameStaticVar.gamePlayer._0024qkD());
+		m_seasonKeyGenerator = new SeasonPlayerCacheKeyGenerator(p2, p1);
 	}
 
 	public UIProcess CreateRoundProcess()
@@ -205,80 +205,80 @@ public class CookingMiniGameUIController : UIControllerBase
 		return CreateUIProcess(m_uiStateController, "Close");
 	}
 
-	public void SetDishImage(string _1)
+	public void SetDishImage(string p1)
 	{
-		m_dishIcon.sprite = AssetUtility.GetSprite(_1);
+		m_dishIcon.sprite = AssetUtility.GetSprite(p1);
 	}
 
-	public void SetKnackCountText(int _1)
+	public void SetKnackCountText(int p1)
 	{
-		m_proficiencyLevelText.text = _1.ToString();
+		m_proficiencyLevelText.text = p1.ToString();
 	}
 
-	public void SetIngredientsBoard(List<ConfigDataIngredientInfo> _1)
+	public void SetIngredientsBoard(List<ConfigDataIngredientInfo> p1)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
 			IngredientItemUIController ingredientItemUIController = m_recipeIngredientIcons.Allocate();
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.get_Item(i).ID);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.get_Item(i).ID);
 			ingredientItemUIController.SetBg(configDataItemInfo.ItemIcon);
 		}
 	}
 
-	public void SetCountDownTime(int _1)
+	public void SetCountDownTime(int p1)
 	{
-		m_countDownNumText.text = _1.ToString();
+		m_countDownNumText.text = p1.ToString();
 	}
 
-	public void SetProgressCount(int _1, int _1)
+	public void SetProgressCount(int p1, int p2)
 	{
-		m_progressText.text = $"{_1}/{_1}份";
+		m_progressText.text = $"{p1}/{p2}份";
 	}
 
-	public void SetIngredientsBoardStatus(List<bool> _1)
+	public void SetIngredientsBoardStatus(List<bool> p1)
 	{
 		List<IngredientItemUIController> list = m_recipeIngredientIcons.GetList();
 		for (int i = 0; i < list.Count; i++)
 		{
-			list.get_Item(i).SetState(_1.get_Item(i));
+			list.get_Item(i).SetState(p1.get_Item(i));
 		}
 	}
 
-	public void SetSpecialDishReminder(string _1)
+	public void SetSpecialDishReminder(string p1)
 	{
-		m_specialDishDescText.text = _1;
+		m_specialDishDescText.text = p1;
 	}
 
-	public void BeginCoroutine(IEnumerator _1)
+	public void BeginCoroutine(IEnumerator p1)
 	{
-		StartCoroutine(_1);
+		StartCoroutine(p1);
 	}
 
-	public void SetSelectedSeasoning(int _1, int _1)
+	public void SetSelectedSeasoning(int p1, int p2)
 	{
-		m_loopSeasonIcons.SetNextSeasonIcon(_1, _1);
+		m_loopSeasonIcons.SetNextSeasonIcon(p1, p2);
 	}
 
-	public void InitializeAllSeasonings(IEnumerable<HomeCookingSeasoningType> _1)
+	public void InitializeAllSeasonings(IEnumerable<HomeCookingSeasoningType> p1)
 	{
-		for (int i = 0; i < _1.Count(); i++)
+		for (int i = 0; i < p1.Count(); i++)
 		{
-			if (_1.ElementAt(i) != HomeCookingSeasoningType.HomeCookingSeasoningType_NONE)
+			if (p1.ElementAt(i) != HomeCookingSeasoningType.HomeCookingSeasoningType_NONE)
 			{
-				ConfigDataCookingSeasoningInfo configDataCookingSeasoningInfo = ConfigDataLoader.Instance.GetConfigDataCookingSeasoningInfo((int)_1.ElementAt(i));
+				ConfigDataCookingSeasoningInfo configDataCookingSeasoningInfo = ConfigDataLoader.Instance.GetConfigDataCookingSeasoningInfo((int)p1.ElementAt(i));
 				m_iconCtrls.get_Item(i).UpdateSilhouetteSeasoning(configDataCookingSeasoningInfo);
 			}
 		}
 	}
 
-	public void SetSeasoningObjectState(bool _1)
+	public void SetSeasoningObjectState(bool p1)
 	{
-		m_spicesGroup.SetActiveSafely(_1);
+		m_spicesGroup.SetActiveSafely(p1);
 	}
 
-	public void SetHandState(bool _1)
+	public void SetHandState(bool p1)
 	{
-		m_handState.SetToUIStateExtra(_1 ? "Hands" : "None");
+		m_handState.SetToUIStateExtra(p1 ? "Hands" : "None");
 	}
 
 	public int GetCurSeasonIndex()
@@ -286,47 +286,47 @@ public class CookingMiniGameUIController : UIControllerBase
 		return m_loopSeasonIcons.GetCurIndex();
 	}
 
-	public void Tick(int _1)
+	public void Tick(int p1)
 	{
 		MoveAllDropItem();
-		if (_1 % s_sortDropFrameInterval == 0)
+		if (p1 % s_sortDropFrameInterval == 0)
 		{
 			m_allIngredientsOnUI.SortGameObjectsLayer();
 		}
 		UpdateDropItemAfterMove();
 	}
 
-	public void CollectIngredient(Vector3 _1, int _1)
+	public void CollectIngredient(Vector3 p1, int p2)
 	{
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_ingredientLayer.transform as RectTransform, _1, uiSceneGroup1Camera, out var localPoint);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_ingredientLayer.transform as RectTransform, p1, uiSceneGroup1Camera, out var localPoint);
 		foreach (CookingGameIngredientUIController item in m_allIngredientsOnUI)
 		{
 			Vector3 localPosition = item.transform.localPosition;
 			if (Vector2.Distance(localPoint, localPosition) <= 75f)
 			{
-				item.TappedByPlayer(_1);
+				item.TappedByPlayer(p2);
 			}
 		}
 	}
 
-	public void SpawnIngredients(ConfigDataIngredientInfo _1, int _1)
+	public void SpawnIngredients(ConfigDataIngredientInfo p1, int p2)
 	{
-		if (_1 < 0 || _1 >= m_ingredientstartPoints.Count)
+		if (p2 < 0 || p2 >= m_ingredientstartPoints.Count)
 		{
-			Debug.LogErrorFormat("CookingMiniGameUIController :: startPosIdx {0} is out of bound ", _1);
+			Debug.LogErrorFormat("CookingMiniGameUIController :: startPosIdx {0} is out of bound ", p2);
 			return;
 		}
-		GameObject gameObject = m_ingredientstartPoints.get_Item(_1);
-		CookingGameIngredientUIController cookingGameIngredientUIController = CreateIngredientInstance(_1);
-		cookingGameIngredientUIController.InitCtrl(_1.ID, _1.SpeedCoefficient, IngredientType.Food, m_ingredientLayer, gameObject.transform.localPosition, (Location)_1);
+		GameObject gameObject = m_ingredientstartPoints.get_Item(p2);
+		CookingGameIngredientUIController cookingGameIngredientUIController = CreateIngredientInstance(p1);
+		cookingGameIngredientUIController.InitCtrl(p1.ID, p1.SpeedCoefficient, IngredientType.Food, m_ingredientLayer, gameObject.transform.localPosition, (Location)p2);
 		m_allIngredientsOnUI.Add(cookingGameIngredientUIController);
 	}
 
-	public void SpawnSeasoning(ConfigDataCookingSeasoningInfo _1)
+	public void SpawnSeasoning(ConfigDataCookingSeasoningInfo p1)
 	{
-		CookingGameIngredientUIController cookingGameIngredientUIController = CreateSeasonInstance(_1);
-		cookingGameIngredientUIController.InitCtrl(_1.ID, _1.InitialSpeed, IngredientType.Season, m_ingredientLayer, m_seasonStartPoint.transform.localPosition, Location.Down);
+		CookingGameIngredientUIController cookingGameIngredientUIController = CreateSeasonInstance(p1);
+		cookingGameIngredientUIController.InitCtrl(p1.ID, p1.InitialSpeed, IngredientType.Season, m_ingredientLayer, m_seasonStartPoint.transform.localPosition, Location.Down);
 		m_allIngredientsOnUI.Add(cookingGameIngredientUIController);
 	}
 
@@ -356,67 +356,67 @@ public class CookingMiniGameUIController : UIControllerBase
 			}
 			else if (ingredient.IsCollected())
 			{
-				bool flag = OnIngredientCollceted(ingredient);
+				bool p = OnIngredientCollceted(ingredient);
 				ingredient.OnCollceted(() =>
 				{
 					FreeIngredient(ingredient);
-				}, flag, m_dropPosition.transform.localPosition);
+				}, p, m_dropPosition.transform.localPosition);
 				m_allIngredientsOnUI.Remove(ingredient);
 			}
 		}
 	}
 
-	public void PlayWokAnime(string _1, Action _1)
+	public void PlayWokAnime(string p1, Action p2)
 	{
-		m_guo_Graphic_Prefab.Play(_1, 0f, _1: false, _1);
+		m_guo_Graphic_Prefab.Play(p1, 0f, p3: false, p2);
 	}
 
-	public void PlayMenuWiggle(Action<bool> _1)
+	public void PlayMenuWiggle(Action<bool> p1)
 	{
-		m_menuGroupState.SetToUIStateExtra("ItemWiggle", _1: false, _1: true, _1);
+		m_menuGroupState.SetToUIStateExtra("ItemWiggle", p2: false, p3: true, p1);
 	}
 
-	private void FreeIngredient(CookingGameIngredientUIController _1)
+	private void FreeIngredient(CookingGameIngredientUIController p1)
 	{
-		m_ingredientGenerator.ReleaseFunctionNode(_1.gameObject);
-		switch (_1.GetIngredientType())
+		m_ingredientGenerator.ReleaseFunctionNode(p1.gameObject);
+		switch (p1.GetIngredientType())
 		{
 		case IngredientType.Food:
-			m_ingredientGenerator.ReleaseIngredientToCorrespondingPool(_1.GetIngredientId(), _1.GetSpineGo());
+			m_ingredientGenerator.ReleaseIngredientToCorrespondingPool(p1.GetIngredientId(), p1.GetSpineGo());
 			break;
 		case IngredientType.Season:
-			m_ingredientGenerator.ReleaseSeasoningNode(_1.GetIngredientId(), _1.GetSpineGo());
+			m_ingredientGenerator.ReleaseSeasoningNode(p1.GetIngredientId(), p1.GetSpineGo());
 			break;
 		}
 	}
 
-	private UIProcess CreateUIProcess(CommonUIStateController _1, string _1)
+	private UIProcess CreateUIProcess(CommonUIStateController p1, string p2)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(_1, _1, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(p1, p2, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	private CookingGameIngredientUIController CreateIngredientInstance(ConfigDataIngredientInfo _1)
+	private CookingGameIngredientUIController CreateIngredientInstance(ConfigDataIngredientInfo p1)
 	{
-		GameObjectPool.PoolObjHolder spineObj = m_ingredientGenerator.FetchIngredientFromCorrespondingPool(_1.ID);
+		GameObjectPool.PoolObjHolder spineObj = m_ingredientGenerator.FetchIngredientFromCorrespondingPool(p1.ID);
 		CookingGameIngredientUIController component = m_ingredientGenerator.FetchFuncNode().GetComponent<CookingGameIngredientUIController>();
 		component.SetSpineObj(spineObj);
 		return component;
 	}
 
-	private CookingGameIngredientUIController CreateSeasonInstance(ConfigDataCookingSeasoningInfo _1)
+	private CookingGameIngredientUIController CreateSeasonInstance(ConfigDataCookingSeasoningInfo p1)
 	{
-		GameObjectPool.PoolObjHolder spineObj = m_ingredientGenerator.FectchSeasoningCorrespondingPool(_1.ID);
+		GameObjectPool.PoolObjHolder spineObj = m_ingredientGenerator.FectchSeasoningCorrespondingPool(p1.ID);
 		CookingGameIngredientUIController component = m_ingredientGenerator.FetchFuncNode().GetComponent<CookingGameIngredientUIController>();
 		component.SetSpineObj(spineObj);
 		return component;
 	}
 
-	private bool OnIngredientCollceted(CookingGameIngredientUIController _1)
+	private bool OnIngredientCollceted(CookingGameIngredientUIController p1)
 	{
 		if (EventOnIngredientCollected != null)
 		{
-			return EventOnIngredientCollected(_1);
+			return EventOnIngredientCollected(p1);
 		}
 		return false;
 	}

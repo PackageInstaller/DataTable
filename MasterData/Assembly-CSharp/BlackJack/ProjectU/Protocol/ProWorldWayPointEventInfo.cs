@@ -129,16 +129,16 @@ public sealed class ProWorldWayPointEventInfo : IMessage<ProWorldWayPointEventIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProWorldWayPointEventInfo(ProWorldWayPointEventInfo _1)
+	public ProWorldWayPointEventInfo(ProWorldWayPointEventInfo p1)
 		: this()
 	{
-		EventId_ = _1.EventId_;
-		LastSelectIndex_ = _1.LastSelectIndex_;
-		SelectIndexMask_ = _1.SelectIndexMask_;
-		TotalCompletedTimes_ = _1.TotalCompletedTimes_;
-		DailyCompletesTimes_ = _1.DailyCompletesTimes_;
-		LastCompleteTime_ = _1.LastCompleteTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EventId_ = p1.EventId_;
+		LastSelectIndex_ = p1.LastSelectIndex_;
+		SelectIndexMask_ = p1.SelectIndexMask_;
+		TotalCompletedTimes_ = p1.TotalCompletedTimes_;
+		DailyCompletesTimes_ = p1.DailyCompletesTimes_;
+		LastCompleteTime_ = p1.LastCompleteTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ProWorldWayPointEventInfo : IMessage<ProWorldWayPointEventIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProWorldWayPointEventInfo);
+		return Equals(p1 as ProWorldWayPointEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProWorldWayPointEventInfo _1)
+	public bool Equals(ProWorldWayPointEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EventId != _1.EventId)
+		if (EventId != p1.EventId)
 		{
 			return false;
 		}
-		if (LastSelectIndex != _1.LastSelectIndex)
+		if (LastSelectIndex != p1.LastSelectIndex)
 		{
 			return false;
 		}
-		if (SelectIndexMask != _1.SelectIndexMask)
+		if (SelectIndexMask != p1.SelectIndexMask)
 		{
 			return false;
 		}
-		if (TotalCompletedTimes != _1.TotalCompletedTimes)
+		if (TotalCompletedTimes != p1.TotalCompletedTimes)
 		{
 			return false;
 		}
-		if (DailyCompletesTimes != _1.DailyCompletesTimes)
+		if (DailyCompletesTimes != p1.DailyCompletesTimes)
 		{
 			return false;
 		}
-		if (LastCompleteTime != _1.LastCompleteTime)
+		if (LastCompleteTime != p1.LastCompleteTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ProWorldWayPointEventInfo : IMessage<ProWorldWayPointEventIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EventId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EventId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EventId);
 		}
 		if (LastSelectIndex != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LastSelectIndex);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LastSelectIndex);
 		}
 		if (SelectIndexMask != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SelectIndexMask);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SelectIndexMask);
 		}
 		if (TotalCompletedTimes != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TotalCompletedTimes);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TotalCompletedTimes);
 		}
 		if (DailyCompletesTimes != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DailyCompletesTimes);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DailyCompletesTimes);
 		}
 		if (LastCompleteTime != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(LastCompleteTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(LastCompleteTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ProWorldWayPointEventInfo : IMessage<ProWorldWayPointEventIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProWorldWayPointEventInfo _1)
+	public void MergeFrom(ProWorldWayPointEventInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EventId != 0)
+			if (p1.EventId != 0)
 			{
-				EventId = _1.EventId;
+				EventId = p1.EventId;
 			}
-			if (_1.LastSelectIndex != 0)
+			if (p1.LastSelectIndex != 0)
 			{
-				LastSelectIndex = _1.LastSelectIndex;
+				LastSelectIndex = p1.LastSelectIndex;
 			}
-			if (_1.SelectIndexMask != 0)
+			if (p1.SelectIndexMask != 0)
 			{
-				SelectIndexMask = _1.SelectIndexMask;
+				SelectIndexMask = p1.SelectIndexMask;
 			}
-			if (_1.TotalCompletedTimes != 0)
+			if (p1.TotalCompletedTimes != 0)
 			{
-				TotalCompletedTimes = _1.TotalCompletedTimes;
+				TotalCompletedTimes = p1.TotalCompletedTimes;
 			}
-			if (_1.DailyCompletesTimes != 0)
+			if (p1.DailyCompletesTimes != 0)
 			{
-				DailyCompletesTimes = _1.DailyCompletesTimes;
+				DailyCompletesTimes = p1.DailyCompletesTimes;
 			}
-			if (_1.LastCompleteTime != 0L)
+			if (p1.LastCompleteTime != 0L)
 			{
-				LastCompleteTime = _1.LastCompleteTime;
+				LastCompleteTime = p1.LastCompleteTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EventId = _1.ReadInt32();
+				EventId = p1.ReadInt32();
 				break;
 			case 16u:
-				LastSelectIndex = _1.ReadInt32();
+				LastSelectIndex = p1.ReadInt32();
 				break;
 			case 24u:
-				SelectIndexMask = _1.ReadInt32();
+				SelectIndexMask = p1.ReadInt32();
 				break;
 			case 32u:
-				TotalCompletedTimes = _1.ReadInt32();
+				TotalCompletedTimes = p1.ReadInt32();
 				break;
 			case 40u:
-				DailyCompletesTimes = _1.ReadInt32();
+				DailyCompletesTimes = p1.ReadInt32();
 				break;
 			case 48u:
-				LastCompleteTime = _1.ReadInt64();
+				LastCompleteTime = p1.ReadInt64();
 				break;
 			}
 		}

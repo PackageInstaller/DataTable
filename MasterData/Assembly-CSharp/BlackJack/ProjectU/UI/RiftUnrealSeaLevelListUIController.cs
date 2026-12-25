@@ -62,49 +62,49 @@ public class RiftUnrealSeaLevelListUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_levelItemObj.GetComponent<RectTransform>().pivot = new Vector2(0f, 1f);
 		GameObjectUtility.AddControllerToGameObject<RiftUnrealSeaLevelItemUIController>(m_levelItemObj);
-		m_levelItemObj.SetActiveSafely(_1: false);
+		m_levelItemObj.SetActiveSafely(p2: false);
 		m_levelItemPool.Setup(m_levelItemObj, m_detailPanelRoot);
 	}
 
-	public void UpdateRedPoint(bool _1)
+	public void UpdateRedPoint(bool p1)
 	{
 	}
 
-	public void ShowOrHidePanel(bool _1, bool _1)
+	public void ShowOrHidePanel(bool p1, bool p2)
 	{
-		m_stateController.SetToUIStateExtra(_1 ? "Show" : "Close", _1, _1: true, delegate
+		m_stateController.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3: true, (bool flag) =>
 		{
-			gameObject.SetActiveSafely(_1);
+			gameObject.SetActiveSafely(p1);
 		});
 	}
 
-	public void UpdateLevelList(int _1, int _1, int _1, int _1, List<int> _1)
+	public void UpdateLevelList(int p1, int p2, int p3, int p4, List<int> p5)
 	{
-		m_activityId = _1;
-		m_chapterId = _1;
-		m_riftUnrealSeaId = _1;
-		m_levelIdList = _1;
-		m_detailPanelRoot.SetActiveSafely(_1: true);
-		m_dialogueDetailRoot.SetActiveSafely(_1: false);
+		m_activityId = p1;
+		m_chapterId = p3;
+		m_riftUnrealSeaId = p2;
+		m_levelIdList = p5;
+		m_detailPanelRoot.SetActiveSafely(p2: true);
+		m_dialogueDetailRoot.SetActiveSafely(p2: false);
 		m_levelItemPool.Deactive();
 		RiftUnrealSeaLevelItemUIController riftUnrealSeaLevelItemUIController = null;
 		ConfigDataRiftUnrealSeaChapterInfo configDataRiftUnrealSeaChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftUnrealSeaChapterInfo(m_chapterId);
-		foreach (int item in _1)
+		foreach (int item in p5)
 		{
-			bool _2 = false;
-			RiftUnrealSeaLevelItemUIController riftUnrealSeaLevelItemUIController2 = m_levelItemPool.Allocate(out _2);
-			if (_2)
+			bool p6 = false;
+			RiftUnrealSeaLevelItemUIController riftUnrealSeaLevelItemUIController2 = m_levelItemPool.Allocate(out p6);
+			if (p6)
 			{
 				riftUnrealSeaLevelItemUIController2.Init();
 				riftUnrealSeaLevelItemUIController2.EventOnFightButtonClick = (Action<int, int, int>)Delegate.Combine(riftUnrealSeaLevelItemUIController2.EventOnFightButtonClick, new Action<int, int, int>(OnLevelItemClick));
 			}
-			riftUnrealSeaLevelItemUIController2.UpdateLevelItem(m_activityId, m_riftUnrealSeaId, _1, item);
-			if (item == _1)
+			riftUnrealSeaLevelItemUIController2.UpdateLevelItem(m_activityId, m_riftUnrealSeaId, p3, item);
+			if (item == p4)
 			{
 				riftUnrealSeaLevelItemUIController = riftUnrealSeaLevelItemUIController2;
 			}
 		}
-		bool flag = RiftUnrealSeaUtil.IsChapterPass(_1);
+		bool flag = RiftUnrealSeaUtil.IsChapterPass(p3);
 		m_scenarioLockGroup.transform.SetAsLastSibling();
 		m_scenarioGroup.transform.SetAsLastSibling();
 		m_scenarioLockGroup.SetActiveSafely(!flag);
@@ -112,7 +112,7 @@ public class RiftUnrealSeaLevelListUIController : UIControllerBase
 		m_scenarioText.SetTextSafely(configDataRiftUnrealSeaChapterInfo.Scenario);
 		if (riftUnrealSeaLevelItemUIController != null)
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 			RectTransform component = m_detailPanelRoot.GetComponent<RectTransform>();
 			RectTransform component2 = riftUnrealSeaLevelItemUIController.GetComponent<RectTransform>();
 			LayoutRebuilder.ForceRebuildLayoutImmediate(m_contentRect);
@@ -133,11 +133,11 @@ public class RiftUnrealSeaLevelListUIController : UIControllerBase
 		}
 	}
 
-	private void OnLevelItemClick(int _1, int _1, int _1)
+	private void OnLevelItemClick(int p1, int p2, int p3)
 	{
 		if (EventOnLevelItemClick != null)
 		{
-			EventOnLevelItemClick(_1, _1, _1);
+			EventOnLevelItemClick(p1, p2, p3);
 		}
 	}
 }

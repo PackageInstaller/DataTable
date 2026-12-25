@@ -18,14 +18,14 @@ public class XiYouRogueEnter3DController : UIControllerBase
 	[AutoBind("./XiYouJiSeries_Rukou_TL", AutoBindAttribute.InitState.NotInit, false)]
 	public PlayableDirector m_timeline;
 
-	public void PlayOpenTimeLine(Action _1 = null)
+	public void PlayOpenTimeLine(Action p1 = null)
 	{
 		if (null == m_timeline)
 		{
-			_1?.Invoke();
+			p1?.Invoke();
 			return;
 		}
-		m_openAniEndCallBack = _1;
+		m_openAniEndCallBack = p1;
 		if (m_isOpened)
 		{
 			if (m_openAniEndCallBack != null)
@@ -37,7 +37,7 @@ public class XiYouRogueEnter3DController : UIControllerBase
 		{
 			m_isOpened = true;
 			m_timelineTime = 0f;
-			m_timeline.SetActiveSafely(_1: true);
+			m_timeline.SetActiveSafely(p2: true);
 			StopAllCoroutines();
 			StartCoroutine(PlayOpenAnimationTiming());
 		}
@@ -45,7 +45,7 @@ public class XiYouRogueEnter3DController : UIControllerBase
 
 	public void HideOpenTimeLine()
 	{
-		m_timeline.SetActiveSafely(_1: false);
+		m_timeline.SetActiveSafely(p2: false);
 	}
 
 	private IEnumerator PlayOpenAnimationTiming()

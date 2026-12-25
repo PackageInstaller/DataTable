@@ -7,20 +7,20 @@ namespace BlackJack.ProjectU.Common;
 
 public class ClimbTowerStaticActorPool : StaticActorPoolBase
 {
-	private IClimbTowerGame _0024mZA;
+	private IClimbTowerGame _0024Jab;
 
-	public ClimbTowerStaticActorPool(IClimbTowerGame _1)
+	public ClimbTowerStaticActorPool(IClimbTowerGame p1)
 	{
-		_0024mZA = _1;
+		_0024Jab = p1;
 	}
 
-	public override IEnumerable<IStaticActor> _0024OPd()
+	public override IEnumerable<IStaticActor> _0024QQd()
 	{
-		return _0024mZA.GetStaticActors();
+		return _0024Jab.GetStaticActors();
 	}
 
-	public override bool _0024pPd(StaticActorPoolType _1)
+	public override bool _0024rQd(StaticActorPoolType p1)
 	{
-		return _1 == StaticActorPoolType.StaticActorPoolType_ClimbTower;
+		return p1 == StaticActorPoolType.StaticActorPoolType_ClimbTower;
 	}
 }

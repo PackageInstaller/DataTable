@@ -31,22 +31,22 @@ public class XianJianMapUIController : UIControllerBase
 	[AutoBind("./MapRoot/Margin/CampButton/CampTips", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_campTipsRoot;
 
-	public UIProcess CreateWorldShowState(WorldUIShowState _1, bool _1 = false, bool _1 = false)
+	public UIProcess CreateWorldShowState(WorldUIShowState p1, bool p2 = false, bool p3 = false)
 	{
-		string text = "Show";
-		switch (_1)
+		string p4 = "Show";
+		switch (p1)
 		{
 		case WorldUIShowState.WorldMap:
-			text = "Show";
+			p4 = "Show";
 			break;
 		case WorldUIShowState.WorldMapOut:
-			text = "Show";
+			p4 = "Show";
 			break;
 		case WorldUIShowState.WorldMapIn:
-			text = "Show";
+			p4 = "Show";
 			break;
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, text, _1, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p4, p2, p3);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -64,7 +64,7 @@ public class XianJianMapUIController : UIControllerBase
 			DialogueShowTypeEnum tipType = ActivityCampMapTask.GetTipType();
 			for (int i = 0; i < m_campTipsRoot.transform.childCount; i++)
 			{
-				m_campTipsRoot.transform.GetChild(i).SetActiveSafely(_1: false);
+				m_campTipsRoot.transform.GetChild(i).SetActiveSafely(p2: false);
 			}
 			Transform campTipObj = null;
 			switch (tipType)
@@ -103,14 +103,14 @@ public class XianJianMapUIController : UIControllerBase
 		CommonUIStateController uiState = m_campTipObj.GetComponent<CommonUIStateController>();
 		if (uiState != null)
 		{
-			uiState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+			uiState.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 			{
 				uiState.SetToUIStateExtra("Standby");
 			});
 		}
 		else
 		{
-			m_campTipObj.SetActiveSafely(_1: true);
+			m_campTipObj.SetActiveSafely(p2: true);
 		}
 	}
 

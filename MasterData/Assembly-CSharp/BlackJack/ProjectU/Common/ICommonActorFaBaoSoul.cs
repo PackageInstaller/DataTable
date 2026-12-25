@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorFaBaoSoul
 {
-	bool _0024vNC(int _1);
+	bool _0024TOC(int p1);
 
-	bool _0024VNC(int _1, out FaBaoSoulType _1);
+	bool _0024uOC(int p1, out FaBaoSoulType p2);
 
-	bool _0024WNC(int _1, out int _1);
+	bool _0024vOC(int p1, out int p2);
 
-	FaBaoSoulSlotInfo _0024wNC(int _1, out FaBaoSoulType _1);
+	FaBaoSoulSlotInfo _0024UOC(int p1, out FaBaoSoulType p2);
 }

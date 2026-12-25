@@ -57,18 +57,18 @@ public class PeakArenaPRFirstRewardItem : UIControllerBase
 	public void CreateItem()
 	{
 		ClearItem();
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_cfg.FirstDanRewardDropId, out var );
-		for (int i = 0; i < .Count; i++)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_cfg.FirstDanRewardDropId, out var p);
+		for (int i = 0; i < p.Count; i++)
 		{
-			m_BonusItemLst.CreateItem().Create(.get_Item(i));
+			m_BonusItemLst.CreateItem().Create(p.get_Item(i));
 		}
 	}
 
-	public void Create(ConfigDataPeakArenaDanInfo _1)
+	public void Create(ConfigDataPeakArenaDanInfo p1)
 	{
-		this.SetActiveSafely(_1: true);
-		m_cfg = _1;
-		PeakArenaUtils.AttachGradeIcon(_1.ID, m_goIconRoot.transform, _1: true);
+		this.SetActiveSafely(p2: true);
+		m_cfg = p1;
+		PeakArenaUtils.AttachGradeIcon(p1.ID, m_goIconRoot.transform, p3: true);
 	}
 
 	public void OnClickGet()
@@ -79,17 +79,17 @@ public class PeakArenaPRFirstRewardItem : UIControllerBase
 		}
 	}
 
-	public void SetNormal(bool _1)
+	public void SetNormal(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_panelState.SetToUIStateExtra("HighLight", true);
+			m_panelState.SetToUIStateExtra("HighLight", p2: true);
 		}
 		else
 		{
-			m_panelState.SetToUIStateExtra("Normal", true);
+			m_panelState.SetToUIStateExtra("Normal", p2: true);
 		}
-		m_goIconRoot.SetActiveSafely(_1: true);
+		m_goIconRoot.SetActiveSafely(p2: true);
 	}
 
 	public void SetItemCanGet()
@@ -97,11 +97,11 @@ public class PeakArenaPRFirstRewardItem : UIControllerBase
 		CanGet = true;
 		if (m_itemBonusState != null)
 		{
-			m_itemBonusState.SetToUIStateExtra("CanGet", true);
+			m_itemBonusState.SetToUIStateExtra("CanGet", p2: true);
 		}
 		for (int i = 0; i < m_BonusItemLst.m_ItemList.Count; i++)
 		{
-			m_BonusItemLst.m_ItemList.get_Item(i).Show(_1: true);
+			m_BonusItemLst.m_ItemList.get_Item(i).Show(p1: true);
 		}
 	}
 
@@ -110,11 +110,11 @@ public class PeakArenaPRFirstRewardItem : UIControllerBase
 		CanGet = false;
 		if (m_itemBonusState != null)
 		{
-			m_itemBonusState.SetToUIStateExtra("Normal", true);
+			m_itemBonusState.SetToUIStateExtra("Normal", p2: true);
 		}
 		for (int i = 0; i < m_BonusItemLst.m_ItemList.Count; i++)
 		{
-			m_BonusItemLst.m_ItemList.get_Item(i).Show(_1: false);
+			m_BonusItemLst.m_ItemList.get_Item(i).Show(p1: false);
 		}
 	}
 
@@ -123,22 +123,22 @@ public class PeakArenaPRFirstRewardItem : UIControllerBase
 		CanGet = false;
 		if (m_itemBonusState != null)
 		{
-			m_itemBonusState.SetToUIStateExtra("Gotten", true);
+			m_itemBonusState.SetToUIStateExtra("Gotten", p2: true);
 		}
 		for (int i = 0; i < m_BonusItemLst.m_ItemList.Count; i++)
 		{
-			m_BonusItemLst.m_ItemList.get_Item(i).Show(_1: false);
+			m_BonusItemLst.m_ItemList.get_Item(i).Show(p1: false);
 		}
 		switch (Time.frameCount % 3)
 		{
 		case 0:
-			m_getImgState.SetToUIStateExtra("1", true);
+			m_getImgState.SetToUIStateExtra("1", p2: true);
 			break;
 		case 1:
-			m_getImgState.SetToUIStateExtra("2", true);
+			m_getImgState.SetToUIStateExtra("2", p2: true);
 			break;
 		default:
-			m_getImgState.SetToUIStateExtra("3", true);
+			m_getImgState.SetToUIStateExtra("3", p2: true);
 			break;
 		}
 	}

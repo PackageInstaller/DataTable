@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerEveryDaySignBase
 {
-	DateTime _0024rsD();
+	DateTime _0024ttD();
 
-	int _0024RsD();
+	int _0024TtD();
 
-	bool _0024ssD();
+	bool _0024utD();
 }

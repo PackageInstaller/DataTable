@@ -10,9 +10,9 @@ public class BotGameGetChampionsReqNetTask : NetWorkTaskBase<BotGameGetChampions
 
 	public List<BotGameChampionRedisInfo> ChampionList { get; private set; }
 
-	public BotGameGetChampionsReqNetTask(int _1)
+	public BotGameGetChampionsReqNetTask(int p1)
 	{
-		m_gameModeType = _1;
+		m_gameModeType = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,10 +32,10 @@ public class BotGameGetChampionsReqNetTask : NetWorkTaskBase<BotGameGetChampions
 		m_playerContext.EventOnBotGameGetChampionsAck -= OnBotGameGetChampionsNetAck;
 	}
 
-	private void OnBotGameGetChampionsNetAck(int _1, List<BotGameChampionRedisInfo> _1)
+	private void OnBotGameGetChampionsNetAck(int p1, List<BotGameChampionRedisInfo> p2)
 	{
-		Result = _1;
-		ChampionList = _1;
+		Result = p1;
+		ChampionList = p2;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
@@ -10,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SoulAbyssRankUITask(string _1) : UITask(_1)
+public class SoulAbyssRankUITask(string p1) : UITask(p1)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -62,12 +63,12 @@ public class SoulAbyssRankUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, int _1, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, int p2, Action<bool> p3 = null, Action<bool> p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SoulAbyssRankUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SoulAbyssRankUITask).Name);
 		uIIntentReturnable.SetParam(ParamKey_RankingType, GetNewRankType());
-		uIIntentReturnable.SetParam(ParamKey_RankingParam, _1);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+		uIIntentReturnable.SetParam(ParamKey_RankingParam, p2);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p3, p3: true, p4);
 	}
 
 	public static RankingListType GetNewRankType()
@@ -79,35 +80,35 @@ public class SoulAbyssRankUITask(string _1) : UITask(_1)
 		return ConfigDataLoader.Instance.GetConfigDataAbysslChallengeRankInfo(ConfigDataAbysslChallengeInfo.Default.RankLS.get_Item(ConfigDataAbysslChallengeInfo.Default.RankLS.Count - 1))?.NewRankType ?? RankingListType.RankingListType_AbysslChallengeDamage;
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			RankingListType structParam = uIIntentCustom.GetStructParam<RankingListType>(ParamKey_RankingType);
 			int structParam2 = uIIntentCustom.GetStructParam<int>(ParamKey_RankingParam);
-			if (_1 != null)
+			if (p2 != null)
 			{
-				CommonActivityRankUITask.SendRankingListReq(structParam, structParam2, _1);
+				CommonActivityRankUITask.SendRankingListReq(structParam, structParam2, p2);
 			}
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -154,18 +155,18 @@ public class SoulAbyssRankUITask(string _1) : UITask(_1)
 		{
 			m_rankKeyList.Clear();
 			m_rankInfoDic.Clear();
-			IAbysslChallengeLevel[] array = (from abysslChallengeLevel2 in GameStaticVar.gamePlayer._0024sFD<IAbysslChallengeLevel>()
-				where abysslChallengeLevel2._0024yLE() == AbysslChallengeType.AbysslChallengeType_Normal
+			IAbysslChallengeLevel[] array = (from abysslChallengeLevel2 in GameStaticVar.gamePlayer._0024uGD<IAbysslChallengeLevel>()
+				where abysslChallengeLevel2._0024PnE() == AbysslChallengeType.AbysslChallengeType_Normal
 				select abysslChallengeLevel2).ToArray();
 			foreach (IAbysslChallengeLevel abysslChallengeLevel in array)
 			{
-				m_rankKeyList.Add(abysslChallengeLevel._0024YLE());
-				m_rankInfoDic.set_Item(abysslChallengeLevel._0024YLE(), new List<RankingListType>());
+				m_rankKeyList.Add(abysslChallengeLevel._0024qnE());
+				m_rankInfoDic.set_Item(abysslChallengeLevel._0024qnE(), new List<RankingListType>());
 				for (int num2 = ConfigDataAbysslChallengeInfo.Default.RankLS.Count - 1; num2 >= 0; num2--)
 				{
-					int num3 = ConfigDataAbysslChallengeInfo.Default.RankLS.get_Item(num2);
-					ConfigDataAbysslChallengeRankInfo configDataAbysslChallengeRankInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeRankInfo(num3);
-					m_rankInfoDic.get_Item(abysslChallengeLevel._0024YLE()).Add(configDataAbysslChallengeRankInfo.NewRankType);
+					int p = ConfigDataAbysslChallengeInfo.Default.RankLS.get_Item(num2);
+					ConfigDataAbysslChallengeRankInfo configDataAbysslChallengeRankInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeRankInfo(p);
+					m_rankInfoDic.get_Item(abysslChallengeLevel._0024qnE()).Add(configDataAbysslChallengeRankInfo.NewRankType);
 				}
 			}
 			m_index = 0;
@@ -179,8 +180,8 @@ public class SoulAbyssRankUITask(string _1) : UITask(_1)
 				m_rankingListType = m_rankInfoDic.get_Item(m_levelId).get_Item(0);
 			}
 		}
-		string text = RankingListHelper._0024Ykb(m_rankingListType, m_levelId);
-		m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+		string p2 = RankingListHelper._0024Elb(m_rankingListType, m_levelId);
+		m_rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p2);
 	}
 
 	protected override void UpdateView()
@@ -197,11 +198,11 @@ public class SoulAbyssRankUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnRankTabClick(RankingListType _1)
+	private void OnRankTabClick(RankingListType p1)
 	{
-		if (m_rankingListType != _1)
+		if (m_rankingListType != p1)
 		{
-			m_rankingListType = _1;
+			m_rankingListType = p1;
 			RefreshPanel();
 		}
 	}
@@ -215,25 +216,25 @@ public class SoulAbyssRankUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnRankLevelChange(int _1)
+	private void OnRankLevelChange(int p1)
 	{
-		if (m_index != _1)
+		if (m_index != p1)
 		{
-			m_index = _1;
+			m_index = p1;
 			m_levelId = m_rankKeyList.get_Item(m_index);
 			m_rankingListType = m_rankInfoDic.get_Item(m_levelId).get_Item(0);
 			RefreshPanel();
 		}
 	}
 
-	private void OnQueryCompletedInfo(RankingListPlayerInfo _1)
+	private void OnQueryCompletedInfo(RankingListPlayerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_AbyssChallengeCompletedInfoQueryNullTip);
 			return;
 		}
-		if (_1.Score == 0)
+		if (p1.Score == 0)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_AbyssChallengeCompletedInfoQueryNullTip);
 			return;
@@ -241,8 +242,8 @@ public class SoulAbyssRankUITask(string _1) : UITask(_1)
 		if (m_rankingListType != RankingListType.RankingListType_AbysslChallengeNewHard)
 		{
 			bool isOldRank = m_rankInfoDic.get_Item(m_levelId).IndexOf(m_rankingListType) != 0;
-			AbyssChallengeCompletedInfoQueryNetTask queryNetTask = new AbyssChallengeCompletedInfoQueryNetTask(_1.UserSummary.UserId, m_levelId, isOldRank);
-			queryNetTask.EventOnStop += delegate
+			AbyssChallengeCompletedInfoQueryNetTask queryNetTask = new AbyssChallengeCompletedInfoQueryNetTask(p1.UserSummary.UserId, m_levelId, isOldRank);
+			queryNetTask.EventOnStop += (Task task) =>
 			{
 				if (queryNetTask.Result != 0)
 				{
@@ -257,25 +258,25 @@ public class SoulAbyssRankUITask(string _1) : UITask(_1)
 					}
 					else
 					{
-						List<CharSimpleInfo> list = (isOldRank ? queryNetTask.CompletedInfo.OldCompletedCharSimpleInfos.get_Item(rankIndex) : queryNetTask.CompletedInfo.CompletedCharSimpleInfos);
-						List<PlayerTeamBattleFormationInfo.ReInforceItem> list2 = null;
+						List<CharSimpleInfo> p2 = (isOldRank ? queryNetTask.CompletedInfo.OldCompletedCharSimpleInfos.get_Item(rankIndex) : queryNetTask.CompletedInfo.CompletedCharSimpleInfos);
+						List<PlayerTeamBattleFormationInfo.ReInforceItem> p3 = null;
 						if (isOldRank)
 						{
 							queryNetTask.CompletedInfo.OldReInforceSkills.TryGetValue(rankIndex, out var _);
 						}
 						else
 						{
-							list2 = queryNetTask.CompletedInfo.ReInforceSkills;
+							p3 = queryNetTask.CompletedInfo.ReInforceSkills;
 						}
-						m_mainCtrl.ShowCompletedLevelInfo(list, list2);
+						m_mainCtrl.ShowCompletedLevelInfo(p2, p3);
 					}
 				}
 			};
 			queryNetTask.Start();
 			return;
 		}
-		AbyssChallengeNewHardCompletedInfoQueryNetTask queryNetTask2 = new AbyssChallengeNewHardCompletedInfoQueryNetTask(_1.UserSummary.UserId, m_levelId);
-		queryNetTask2.EventOnStop += delegate
+		AbyssChallengeNewHardCompletedInfoQueryNetTask queryNetTask2 = new AbyssChallengeNewHardCompletedInfoQueryNetTask(p1.UserSummary.UserId, m_levelId);
+		queryNetTask2.EventOnStop += (Task task) =>
 		{
 			if (queryNetTask2.Result != 0)
 			{
@@ -289,21 +290,21 @@ public class SoulAbyssRankUITask(string _1) : UITask(_1)
 		queryNetTask2.Start();
 	}
 
-	private void OnPassHeroIconClick(string _1, int _1)
+	private void OnPassHeroIconClick(string p1, int p2)
 	{
-		CharacterSinlgeDetailUITask.ShowCharacterSingleDetailInfo(_1, _1);
+		CharacterSinlgeDetailUITask.ShowCharacterSingleDetailInfo(p1, p2);
 	}
 
-	private void OnRankItemPlayerImgBtnClick(int _1)
+	private void OnRankItemPlayerImgBtnClick(int p1)
 	{
-		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(m_rankingListType, _1, m_levelId);
+		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(m_rankingListType, p1, m_levelId);
 		if (playerSummaryInfo == null)
 		{
-			Debug.LogError($"SoulAbyssRankUIController {RankingListType.RankingListType_AbysslChallengeDamage} PlayerClick userSummary Error index={_1}");
+			Debug.LogError($"SoulAbyssRankUIController {RankingListType.RankingListType_AbysslChallengeDamage} PlayerClick userSummary Error index={p1}");
 		}
 		else
 		{
-			if (playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024ojD())
+			if (playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024qkD())
 			{
 				return;
 			}
@@ -318,25 +319,25 @@ public class SoulAbyssRankUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
-		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, p2.UserId);
 	}
 
 	private void RefreshPanel()
 	{
-		CommonActivityRankUITask.SendRankingListReq(m_rankingListType, m_levelId, (bool flag) =>
+		CommonActivityRankUITask.SendRankingListReq(m_rankingListType, m_levelId, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				StartUpdatePipeLine();
 			}
@@ -358,9 +359,9 @@ public class SoulAbyssRankUITask(string _1) : UITask(_1)
 		return list;
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_levelId = uIIntentCustom.GetStructParam<int>(ParamKey_RankingParam);
 			m_rankingListType = uIIntentCustom.GetStructParam<RankingListType>(ParamKey_RankingType);
@@ -381,13 +382,13 @@ public class SoulAbyssRankUITask(string _1) : UITask(_1)
 	{
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

@@ -8,25 +8,25 @@ public class BotGameBattleDisplayInfo
 	public List<BotGameBattleDisplayCharInfo> CharInfos = new List<BotGameBattleDisplayCharInfo>();
 
 	[CompilerGenerated]
-	private int _0024nAA;
+	private int _0024fbA;
 
 	[CompilerGenerated]
-	private int _0024NAA;
+	private int _0024FbA;
 
 	[CompilerGenerated]
-	private int _0024oAA;
+	private int _0024gbA;
 
 	public int TotalDamage
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024nAA;
+			return _0024fbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nAA = value;
+			_0024fbA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class BotGameBattleDisplayInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NAA;
+			return _0024FbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NAA = value;
+			_0024FbA = value;
 		}
 	}
 
@@ -49,22 +49,22 @@ public class BotGameBattleDisplayInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024oAA;
+			return _0024gbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oAA = value;
+			_0024gbA = value;
 		}
 	}
 
-	public static BotGameBattleDisplayInfo _0024Qfb(BattleResultStatInfo _1, string _1)
+	public static BotGameBattleDisplayInfo _0024WFb(BattleResultStatInfo p1, string p2)
 	{
-		if (_1 == null || string.IsNullOrEmpty(_1))
+		if (p1 == null || string.IsNullOrEmpty(p2))
 		{
 			return null;
 		}
-		if (!_1.m_userId2FormationCharIds.TryGetValue(_1, out var value) || value == null || value.Count == 0)
+		if (!p1.m_userId2FormationCharIds.TryGetValue(p2, out var value) || value == null || value.Count == 0)
 		{
 			return null;
 		}
@@ -80,7 +80,7 @@ public class BotGameBattleDisplayInfo
 				CharId = item
 			});
 		}
-		if (_1.m_userId2BattleStatistics.TryGetValue(_1, out var value2) && value2 != null && value2.ChacterBattleStatisticsInfos != null)
+		if (p1.m_userId2BattleStatistics.TryGetValue(p2, out var value2) && value2 != null && value2.ChacterBattleStatisticsInfos != null)
 		{
 			foreach (CharacterBattleStatistics chacterBattleStatisticsInfo in value2.ChacterBattleStatisticsInfos)
 			{
@@ -118,7 +118,7 @@ public class BotGameBattleDisplayInfo
 		return botGameBattleDisplayInfo;
 	}
 
-	public bool _0024rfb()
+	public bool _0024xFb()
 	{
 		if (CharInfos == null || CharInfos.Count == 0)
 		{
@@ -145,7 +145,7 @@ public class BotGameBattleDisplayInfo
 		return false;
 	}
 
-	public BotGameBattleDisplayInfo _0024Rfb()
+	public BotGameBattleDisplayInfo _0024XFb()
 	{
 		BotGameBattleDisplayInfo botGameBattleDisplayInfo = new BotGameBattleDisplayInfo
 		{
@@ -159,7 +159,7 @@ public class BotGameBattleDisplayInfo
 			{
 				if (charInfo != null)
 				{
-					botGameBattleDisplayInfo.CharInfos.Add(charInfo._0024qfb());
+					botGameBattleDisplayInfo.CharInfos.Add(charInfo._0024wFb());
 				}
 			}
 		}

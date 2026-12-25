@@ -48,37 +48,37 @@ public class HomeXianLinDishItemController : UIControllerBase
 	[AutoBind("./RedMark", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_redMark;
 
-	public void UpdateInfo(HomeXianLinDishUIController.AutoDishInfo _1)
+	public void UpdateInfo(HomeXianLinDishUIController.AutoDishInfo p1)
 	{
-		m_dishID = _1.m_dishID;
-		m_dishName.text = _1.m_dishName;
-		m_dishDesc.text = _1.m_dishDesc;
-		m_dishImage.sprite = _1.m_sprite;
-		SetRedPoint(_1: false);
+		m_dishID = p1.m_dishID;
+		m_dishName.text = p1.m_dishName;
+		m_dishDesc.text = p1.m_dishDesc;
+		m_dishImage.sprite = p1.m_sprite;
+		SetRedPoint(p1: false);
 	}
 
-	public void SetUIState(UIState _1)
+	public void SetUIState(UIState p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case UIState.NormalState:
 			m_currState = UIState.NormalState;
-			m_stateController.SetToUIStateExtra("Normal", true);
+			m_stateController.SetToUIStateExtra("Normal", p2: true);
 			break;
 		case UIState.InuseState:
 			m_currState = UIState.InuseState;
-			m_stateController.SetToUIStateExtra("Inuse", true);
+			m_stateController.SetToUIStateExtra("Inuse", p2: true);
 			break;
 		case UIState.LockState:
 			m_currState = UIState.LockState;
-			m_stateController.SetToUIStateExtra("Lock", true);
+			m_stateController.SetToUIStateExtra("Lock", p2: true);
 			break;
 		}
 	}
 
-	public void SetLockInitState(bool _1)
+	public void SetLockInitState(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			SetUIState(UIState.NormalState);
 		}
@@ -98,13 +98,13 @@ public class HomeXianLinDishItemController : UIControllerBase
 		return m_dishID;
 	}
 
-	public void RegisterDishItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterDishItemClickEvent(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_button", _1);
+		SetButtonClickListener("m_button", p1);
 	}
 
-	public void SetRedPoint(bool _1)
+	public void SetRedPoint(bool p1)
 	{
-		m_redMark.SetActiveSafely(_1);
+		m_redMark.SetActiveSafely(p1);
 	}
 }

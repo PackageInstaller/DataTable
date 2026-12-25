@@ -107,7 +107,7 @@ public sealed class ConfigDataSelfBuildSectBattleInfo : IMessage<ConfigDataSelfB
 		}
 	}
 
-	public string DefendWinDesc => ConfigDataUtils._0024MGb(DefendWinDescStrKey);
+	public string DefendWinDesc => ConfigDataUtils._0024Shb(DefendWinDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectBattleInfo()
@@ -115,15 +115,15 @@ public sealed class ConfigDataSelfBuildSectBattleInfo : IMessage<ConfigDataSelfB
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectBattleInfo(ConfigDataSelfBuildSectBattleInfo _1)
+	public ConfigDataSelfBuildSectBattleInfo(ConfigDataSelfBuildSectBattleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		DefendCameraX_ = _1.DefendCameraX_;
-		DefendCameraY_ = _1.DefendCameraY_;
-		DefendCameraZoomValue_ = _1.DefendCameraZoomValue_;
-		DefendWinDescStrKey_ = _1.DefendWinDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		DefendCameraX_ = p1.DefendCameraX_;
+		DefendCameraY_ = p1.DefendCameraY_;
+		DefendCameraZoomValue_ = p1.DefendCameraZoomValue_;
+		DefendWinDescStrKey_ = p1.DefendWinDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,43 +133,43 @@ public sealed class ConfigDataSelfBuildSectBattleInfo : IMessage<ConfigDataSelfB
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectBattleInfo);
+		return Equals(p1 as ConfigDataSelfBuildSectBattleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectBattleInfo _1)
+	public bool Equals(ConfigDataSelfBuildSectBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (DefendCameraX != _1.DefendCameraX)
+		if (DefendCameraX != p1.DefendCameraX)
 		{
 			return false;
 		}
-		if (DefendCameraY != _1.DefendCameraY)
+		if (DefendCameraY != p1.DefendCameraY)
 		{
 			return false;
 		}
-		if (DefendCameraZoomValue != _1.DefendCameraZoomValue)
+		if (DefendCameraZoomValue != p1.DefendCameraZoomValue)
 		{
 			return false;
 		}
-		if (DefendWinDescStrKey != _1.DefendWinDescStrKey)
+		if (DefendWinDescStrKey != p1.DefendWinDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -210,36 +210,36 @@ public sealed class ConfigDataSelfBuildSectBattleInfo : IMessage<ConfigDataSelfB
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (DefendCameraX != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(DefendCameraX);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(DefendCameraX);
 		}
 		if (DefendCameraY != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DefendCameraY);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DefendCameraY);
 		}
 		if (DefendCameraZoomValue != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DefendCameraZoomValue);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DefendCameraZoomValue);
 		}
 		if (DefendWinDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(DefendWinDescStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(DefendWinDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -275,59 +275,59 @@ public sealed class ConfigDataSelfBuildSectBattleInfo : IMessage<ConfigDataSelfB
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectBattleInfo _1)
+	public void MergeFrom(ConfigDataSelfBuildSectBattleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.DefendCameraX != 0)
+			if (p1.DefendCameraX != 0)
 			{
-				DefendCameraX = _1.DefendCameraX;
+				DefendCameraX = p1.DefendCameraX;
 			}
-			if (_1.DefendCameraY != 0)
+			if (p1.DefendCameraY != 0)
 			{
-				DefendCameraY = _1.DefendCameraY;
+				DefendCameraY = p1.DefendCameraY;
 			}
-			if (_1.DefendCameraZoomValue != 0)
+			if (p1.DefendCameraZoomValue != 0)
 			{
-				DefendCameraZoomValue = _1.DefendCameraZoomValue;
+				DefendCameraZoomValue = p1.DefendCameraZoomValue;
 			}
-			if (_1.DefendWinDescStrKey.Length != 0)
+			if (p1.DefendWinDescStrKey.Length != 0)
 			{
-				DefendWinDescStrKey = _1.DefendWinDescStrKey;
+				DefendWinDescStrKey = p1.DefendWinDescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				DefendCameraX = _1.ReadInt32();
+				DefendCameraX = p1.ReadInt32();
 				break;
 			case 32u:
-				DefendCameraY = _1.ReadInt32();
+				DefendCameraY = p1.ReadInt32();
 				break;
 			case 40u:
-				DefendCameraZoomValue = _1.ReadInt32();
+				DefendCameraZoomValue = p1.ReadInt32();
 				break;
 			case 50u:
-				DefendWinDescStrKey = string.Intern(_1.ReadString());
+				DefendWinDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -71,13 +71,13 @@ public sealed class BotGameRankQueryReq : IMessage<BotGameRankQueryReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public BotGameRankQueryReq(BotGameRankQueryReq _1)
+	public BotGameRankQueryReq(BotGameRankQueryReq p1)
 		: this()
 	{
-		RankType_ = _1.RankType_;
-		P0_ = _1.P0_;
-		UserIds_ = _1.UserIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RankType_ = p1.RankType_;
+		P0_ = p1.P0_;
+		UserIds_ = p1.UserIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class BotGameRankQueryReq : IMessage<BotGameRankQueryReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BotGameRankQueryReq);
+		return Equals(p1 as BotGameRankQueryReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BotGameRankQueryReq _1)
+	public bool Equals(BotGameRankQueryReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (RankType != _1.RankType)
+		if (RankType != p1.RankType)
 		{
 			return false;
 		}
-		if (P0 != _1.P0)
+		if (P0 != p1.P0)
 		{
 			return false;
 		}
-		if (!UserIds_.Equals(_1.UserIds_))
+		if (!UserIds_.Equals(p1.UserIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class BotGameRankQueryReq : IMessage<BotGameRankQueryReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RankType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(RankType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(RankType);
 		}
 		if (P0 != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(P0);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(P0);
 		}
-		UserIds_.WriteTo(_1, _repeated_UserIds_codec);
+		UserIds_.WriteTo(p1, _repeated_UserIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class BotGameRankQueryReq : IMessage<BotGameRankQueryReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BotGameRankQueryReq _1)
+	public void MergeFrom(BotGameRankQueryReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.RankType != 0)
+			if (p1.RankType != 0)
 			{
-				RankType = _1.RankType;
+				RankType = p1.RankType;
 			}
-			if (_1.P0 != 0)
+			if (p1.P0 != 0)
 			{
-				P0 = _1.P0;
+				P0 = p1.P0;
 			}
-			UserIds_.Add(_1.UserIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			UserIds_.Add(p1.UserIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				RankType = _1.ReadInt32();
+				RankType = p1.ReadInt32();
 				break;
 			case 24u:
-				P0 = _1.ReadInt32();
+				P0 = p1.ReadInt32();
 				break;
 			case 34u:
-				UserIds_.AddEntriesFrom(_1, _repeated_UserIds_codec);
+				UserIds_.AddEntriesFrom(p1, _repeated_UserIds_codec);
 				break;
 			}
 		}

@@ -73,19 +73,19 @@ public class XiYouMainUIItemController : UIControllerBase, IPointerDownHandler, 
 
 	public event Action<ConfigDataUnrealSeaXiYouItem> EventOnClick;
 
-	public void ShowItem(ConfigDataUnrealSeaXiYouItem _1, bool _1 = false)
+	public void ShowItem(ConfigDataUnrealSeaXiYouItem p1, bool p2 = false)
 	{
-		m_itemConf = _1;
-		m_isIn = _1;
+		m_itemConf = p1;
+		m_isIn = p2;
 		ShowInternal();
 	}
 
-	public void InitDragEvent(Action<int, Vector2> _1, Action<Vector2> _1, Action<Vector2> _1, Action<ConfigDataUnrealSeaXiYouItem> _1)
+	public void InitDragEvent(Action<int, Vector2> p1, Action<Vector2> p2, Action<Vector2> p3, Action<ConfigDataUnrealSeaXiYouItem> p4)
 	{
-		EventOnDragBegin += _1;
-		EventOnDraging += _1;
-		EventOnDragEnd += _1;
-		EventOnClick += _1;
+		EventOnDragBegin += p1;
+		EventOnDraging += p2;
+		EventOnDragEnd += p3;
+		EventOnClick += p4;
 	}
 
 	public void DisableUpdate()
@@ -93,7 +93,7 @@ public class XiYouMainUIItemController : UIControllerBase, IPointerDownHandler, 
 		m_isDisableUpdate = true;
 	}
 
-	public void SetRectPosition(Vector2 _1)
+	public void SetRectPosition(Vector2 p1)
 	{
 		if (m_isDisableUpdate)
 		{
@@ -105,7 +105,7 @@ public class XiYouMainUIItemController : UIControllerBase, IPointerDownHandler, 
 			{
 				m_canvasCamera = gameObject.GetComponentInParent<Camera>();
 			}
-			if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, _1, m_canvasCamera, out var localPoint))
+			if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, p1, m_canvasCamera, out var localPoint))
 			{
 				m_transform.anchoredPosition = localPoint;
 			}
@@ -152,7 +152,7 @@ public class XiYouMainUIItemController : UIControllerBase, IPointerDownHandler, 
 		m_itemIcon.sprite = AssetUtility.GetSprite(m_itemConf.Icon);
 	}
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
 		if (m_pointerId == int.MaxValue)
 		{
@@ -161,23 +161,23 @@ public class XiYouMainUIItemController : UIControllerBase, IPointerDownHandler, 
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeTip9);
 				return;
 			}
-			m_pointerId = _1.pointerId;
+			m_pointerId = p1.pointerId;
 			m_isPointDown = true;
 			m_isCheckDragState = true;
 			m_isDrag4Formation = false;
-			m_pointDownPos = _1.position;
+			m_pointDownPos = p1.position;
 			EventSystem.current.pixelDragThreshold = 10000;
 		}
 	}
 
-	public void OnPointerUp(PointerEventData _1)
+	public void OnPointerUp(PointerEventData p1)
 	{
-		if (m_pointerId == _1.pointerId)
+		if (m_pointerId == p1.pointerId)
 		{
 			m_isPointDown = false;
 			if (m_isDrag4Formation)
 			{
-				OnDragEnd(_1.position);
+				OnDragEnd(p1.position);
 			}
 			m_isDrag4Formation = false;
 			m_pointerId = int.MaxValue;
@@ -188,44 +188,44 @@ public class XiYouMainUIItemController : UIControllerBase, IPointerDownHandler, 
 		}
 	}
 
-	private void OnDragEnd(Vector3 _1)
+	private void OnDragEnd(Vector3 p1)
 	{
 		if (!m_isLocked)
 		{
 			SetIconColor(Color.white);
 			if (EventOnDragEnd != null)
 			{
-				EventOnDragEnd(_1);
+				EventOnDragEnd(p1);
 			}
 		}
 	}
 
-	private void OnDragBegin(Vector3 _1)
+	private void OnDragBegin(Vector3 p1)
 	{
 		if (!m_isLocked)
 		{
 			if (EventOnDragBegin != null)
 			{
-				EventOnDragBegin(m_itemConf.ID, _1);
+				EventOnDragBegin(m_itemConf.ID, p1);
 			}
 			SetIconColor(Color.gray);
 		}
 	}
 
-	private void OnDrag(Vector3 _1)
+	private void OnDrag(Vector3 p1)
 	{
 		if (!m_isLocked && EventOnDraging != null)
 		{
-			EventOnDraging(_1);
+			EventOnDraging(p1);
 		}
 	}
 
-	private void SetIconColor(Color _1)
+	private void SetIconColor(Color p1)
 	{
-		m_itemIcon.color = _1;
+		m_itemIcon.color = p1;
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if (!m_isDrag4Formation && EventOnClick != null)
 		{

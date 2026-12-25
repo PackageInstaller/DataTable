@@ -13,10 +13,10 @@ public class HotSpringGetRoleFeelingRewardNetwork : NetWorkTaskBase<HotSpringGet
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public HotSpringGetRoleFeelingRewardNetwork(int _1, int _1)
+	public HotSpringGetRoleFeelingRewardNetwork(int p1, int p2)
 	{
-		m_roleID = _1;
-		m_index = _1;
+		m_roleID = p1;
+		m_index = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -47,10 +47,10 @@ public class HotSpringGetRoleFeelingRewardNetwork : NetWorkTaskBase<HotSpringGet
 		return false;
 	}
 
-	private void OnHotSpringGetRoleFeelingRewardAck(int _1, List<BagItem> _1)
+	private void OnHotSpringGetRoleFeelingRewardAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p2;
 		OnTransactionComplete();
 	}
 }

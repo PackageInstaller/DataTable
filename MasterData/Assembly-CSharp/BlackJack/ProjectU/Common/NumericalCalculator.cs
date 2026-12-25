@@ -6,39 +6,39 @@ namespace BlackJack.ProjectU.Common;
 
 public class NumericalCalculator
 {
-	private readonly Dictionary<NumericalId, NumericalCalcAgent> _0024Zr = new Dictionary<NumericalId, NumericalCalcAgent>();
+	private readonly Dictionary<NumericalId, NumericalCalcAgent> _0024JR = new Dictionary<NumericalId, NumericalCalcAgent>();
 
-	public void _0024dmA(NumericalId _1, Fix64 _1)
+	public void _0024tmA(NumericalId p1, Fix64 p2)
 	{
-		_0024fmA(_1, _1: true)._0024FmA(_1);
+		_0024vmA(p1, p2: true)._0024VmA(p2);
 	}
 
-	public void _0024DmA()
+	public void _0024TmA()
 	{
-		_0024Zr.Clear();
+		_0024JR.Clear();
 	}
 
-	public Fix64 _0024emA(NumericalId _1)
+	public Fix64 _0024umA(NumericalId p1)
 	{
-		return _0024fmA(_1)?._0024gmA() ?? Fix64.Zero;
+		return _0024vmA(p1)?._0024wmA() ?? Fix64.Zero;
 	}
 
-	public void _0024EmA(NumericalId _1, NumericalALG _1, Fix64 _1)
+	public void _0024UmA(NumericalId p1, NumericalALG p2, Fix64 p3)
 	{
-		_0024fmA(_1, _1: true)._0024GmA(_1, _1);
+		_0024vmA(p1, p2: true)._0024WmA(p2, p3);
 	}
 
-	private NumericalCalcAgent _0024fmA(NumericalId _1, bool _1 = false)
+	private NumericalCalcAgent _0024vmA(NumericalId p1, bool p2 = false)
 	{
 		NumericalCalcAgent value = null;
-		if (_0024Zr.TryGetValue(_1, out value))
+		if (_0024JR.TryGetValue(p1, out value))
 		{
 			return value;
 		}
-		if (_1)
+		if (p2)
 		{
-			value = new NumericalCalcAgent(_1);
-			_0024Zr.Add(_1, value);
+			value = new NumericalCalcAgent(p1);
+			_0024JR.Add(p1, value);
 		}
 		return value;
 	}

@@ -19,11 +19,11 @@ public class GuildBattleFetterPreviewItemUIController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_button;
 
-	public void UpdateItem(ConfigDataGuildBattleFetterInfo _1)
+	public void UpdateItem(ConfigDataGuildBattleFetterInfo p1)
 	{
-		m_fetterInfo = _1;
+		m_fetterInfo = p1;
 		ConfigDataGuildFetterInfo configDataGuildFetterInfo = ConfigDataLoader.Instance.GetConfigDataGuildFetterInfo((int)m_fetterInfo.FetterAttrType);
-		m_charCount.text = _1.UnlockActorCount.ToString();
+		m_charCount.text = p1.UnlockActorCount.ToString();
 		m_fetterIcon.sprite = AssetUtility.GetSprite(configDataGuildFetterInfo.FetterIcon);
 	}
 

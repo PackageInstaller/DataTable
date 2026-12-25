@@ -8,9 +8,9 @@ public class HalloweenBattleStartNetTask : ProjectUNetWorkTansactionTask
 
 	public int levelId => m_levelId;
 
-	public HalloweenBattleStartNetTask(int _1)
+	public HalloweenBattleStartNetTask(int p1)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -41,10 +41,10 @@ public class HalloweenBattleStartNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnHalloweenBattleStart(int _1, int _1)
+	private void OnHalloweenBattleStart(int p1, int p2)
 	{
-		m_result = _1;
-		m_levelId = _1;
+		m_result = p1;
+		m_levelId = p2;
 		OnTransactionComplete();
 	}
 }

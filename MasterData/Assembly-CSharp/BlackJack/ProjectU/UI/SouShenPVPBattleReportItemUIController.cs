@@ -28,14 +28,14 @@ public class SouShenPVPBattleReportItemUIController : ScrollItemBaseUIController
 		itemCtrl2.EventOnShareBtnClick = (Action)Delegate.Combine(itemCtrl2.EventOnShareBtnClick, new Action(OnShareBtnClick));
 	}
 
-	public void UpdateItem(SouShenPVPBattleReportInfo _1)
+	public void UpdateItem(SouShenPVPBattleReportInfo p1)
 	{
-		m_data = _1;
+		m_data = p1;
 		if (m_data != null)
 		{
 			m_itemCtrl.RefreshUI(m_data.InstanceId, m_data.AttackerInfo, m_data.DefenderInfo, m_data.CreateTime, m_data.WinUserId);
-			m_itemCtrl.SetModeText(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenPvpBattleReportModeName));
-			m_itemCtrl.SetIDActive(_1: false);
+			m_itemCtrl.SetModeText(ConfigDataUtils._0024thb(StringTableId.StringTableId_SouShenPvpBattleReportModeName));
+			m_itemCtrl.SetIDActive(p1: false);
 		}
 	}
 

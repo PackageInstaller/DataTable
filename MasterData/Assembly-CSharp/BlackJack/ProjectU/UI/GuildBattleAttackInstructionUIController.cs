@@ -79,24 +79,24 @@ public class GuildBattleAttackInstructionUIController : UIControllerBase
 		for (int j = 0; j < list.Count; j++)
 		{
 			int idx = j + 1;
-			EventTriggerDragListener.Get(list.get_Item(j)).onDown = (GameObject gameObject, PointerEventData pointerEventData) =>
+			EventTriggerDragListener.Get(list.get_Item(j)).onDown = (GameObject p1, PointerEventData p2) =>
 			{
-				OnInstructionItemClick(0uL, gameObject, pointerEventData, idx);
+				OnInstructionItemClick(0uL, p1, p2, idx);
 			};
-			EventTriggerDragListener.Get(list.get_Item(j)).onDrag = (GameObject gameObject, PointerEventData pointerEventData) =>
+			EventTriggerDragListener.Get(list.get_Item(j)).onDrag = (GameObject p1, PointerEventData p2) =>
 			{
-				OnInstructionItemDraging(gameObject, pointerEventData);
+				OnInstructionItemDraging(p1, p2);
 			};
-			EventTriggerDragListener.Get(list.get_Item(j)).onEndDrag = (GameObject gameObject, PointerEventData pointerEventData) =>
+			EventTriggerDragListener.Get(list.get_Item(j)).onEndDrag = (GameObject p1, PointerEventData p2) =>
 			{
-				OnInstructionItemDragEnd(gameObject, pointerEventData);
+				OnInstructionItemDragEnd(p1, p2);
 			};
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdateView()
@@ -104,7 +104,7 @@ public class GuildBattleAttackInstructionUIController : UIControllerBase
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer != null)
 		{
-			List<GuildBattleEntityGroupInfo.EntitySummary> clientEntityList = gamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList;
+			List<GuildBattleEntityGroupInfo.EntitySummary> clientEntityList = gamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList;
 			for (int i = 0; i < clientEntityList.Count && i < m_itemCtrlLst.Count; i++)
 			{
 				m_itemCtrlLst.get_Item(i).UpdateView(clientEntityList.get_Item(i));
@@ -112,82 +112,82 @@ public class GuildBattleAttackInstructionUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(ulong _1)
+	public void UpdateView(ulong p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer == null)
 		{
 			return;
 		}
-		List<GuildBattleEntityGroupInfo.EntitySummary> clientEntityList = gamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList;
+		List<GuildBattleEntityGroupInfo.EntitySummary> clientEntityList = gamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList;
 		for (int i = 0; i < clientEntityList.Count && i < m_itemCtrlLst.Count; i++)
 		{
-			if (m_itemCtrlLst.get_Item(i).GuildId == _1)
+			if (m_itemCtrlLst.get_Item(i).GuildId == p1)
 			{
 				m_itemCtrlLst.get_Item(i).UpdateView(clientEntityList.get_Item(i));
 			}
 		}
 	}
 
-	private void OnInstructionItemClick(ulong _1, GameObject _1, PointerEventData _1, int _1)
+	private void OnInstructionItemClick(ulong p1, GameObject p2, PointerEventData p3, int p4)
 	{
-		int guildAttackInstruction = GuildBattleMainUIUtil.GetGuildAttackInstruction(_1);
-		if (_1 != 0 && guildAttackInstruction <= 0)
+		int guildAttackInstruction = GuildBattleMainUIUtil.GetGuildAttackInstruction(p1);
+		if (p1 != 0 && guildAttackInstruction <= 0)
 		{
 			m_validDrag = false;
 			return;
 		}
 		m_validDrag = true;
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			_1 = guildAttackInstruction;
-			GetItemCtrlByGuildId(_1).UpdateInstructionState("None");
+			p4 = guildAttackInstruction;
+			GetItemCtrlByGuildId(p1).UpdateInstructionState("None");
 		}
-		m_switchGuildId = _1;
-		m_dragInstruction = _1;
+		m_switchGuildId = p1;
+		m_dragInstruction = p4;
 		string guildAttackInstructionStateName = GuildBattleMainUIUtil.GetGuildAttackInstructionStateName(m_dragInstruction);
-		Vector3 vector = m_dragRectTrans.transform.parent.InverseTransformPoint(_1.transform.position);
+		Vector3 vector = m_dragRectTrans.transform.parent.InverseTransformPoint(p2.transform.position);
 		m_dragRectTrans.anchoredPosition = new Vector2(vector.x, vector.y);
 		foreach (GuildBattleAttackInstructionUIItemCtrller item in m_itemCtrlLst)
 		{
-			item.ShowHighLightState(_1: true);
+			item.ShowHighLightState(p1: true);
 		}
 		m_dragRectTrans.GetComponent<CommonUIStateController>().SetToUIStateExtra(guildAttackInstructionStateName);
 	}
 
-	private void OnInstructionItemDraging(GameObject _1, PointerEventData _1)
+	private void OnInstructionItemDraging(GameObject p1, PointerEventData p2)
 	{
 		if (m_validDrag)
 		{
-			RectTransformUtility.ScreenPointToLocalPointInRectangle(m_dragRectTrans.parent.GetComponent<RectTransform>(), _1.position, _1.pressEventCamera, out var localPoint);
+			RectTransformUtility.ScreenPointToLocalPointInRectangle(m_dragRectTrans.parent.GetComponent<RectTransform>(), p2.position, p2.pressEventCamera, out var localPoint);
 			m_dragRectTrans.anchoredPosition = localPoint;
 		}
 	}
 
-	private void OnInstructionItemDragEnd(GameObject _1, PointerEventData _1)
+	private void OnInstructionItemDragEnd(GameObject p1, PointerEventData p2)
 	{
 		if (!m_validDrag)
 		{
 			return;
 		}
 		m_validDrag = false;
-		m_dragRectTrans.SetActiveSafely(_1: false);
+		m_dragRectTrans.SetActiveSafely(p2: false);
 		foreach (GuildBattleAttackInstructionUIItemCtrller item in m_itemCtrlLst)
 		{
-			item.ShowHighLightState(_1: false);
+			item.ShowHighLightState(p1: false);
 		}
 		GuildBattleMainUIUtil.GetGuildAttackInstructionStateName(m_dragInstruction);
-		ulong num = 0uL;
+		ulong p3 = 0uL;
 		foreach (GuildBattleAttackInstructionUIItemCtrller item2 in m_itemCtrlLst)
 		{
-			if (_1.pointerCurrentRaycast.gameObject.transform.IsChildOf(item2.transform))
+			if (p2.pointerCurrentRaycast.gameObject.transform.IsChildOf(item2.transform))
 			{
-				num = item2.GuildId;
+				p3 = item2.GuildId;
 				break;
 			}
 		}
-		int guildAttackInstruction = GuildBattleMainUIUtil.GetGuildAttackInstruction(num);
-		GuildBattleAttackInstructionUIItemCtrller itemCtrlByGuildId = GetItemCtrlByGuildId(num);
+		int guildAttackInstruction = GuildBattleMainUIUtil.GetGuildAttackInstruction(p3);
+		GuildBattleAttackInstructionUIItemCtrller itemCtrlByGuildId = GetItemCtrlByGuildId(p3);
 		if (null != itemCtrlByGuildId && EventOnSetInstruction != null)
 		{
 			EventOnSetInstruction(itemCtrlByGuildId.GuildId, m_dragInstruction);
@@ -199,11 +199,11 @@ public class GuildBattleAttackInstructionUIController : UIControllerBase
 		}
 	}
 
-	private GuildBattleAttackInstructionUIItemCtrller GetItemCtrlByGuildId(ulong _1)
+	private GuildBattleAttackInstructionUIItemCtrller GetItemCtrlByGuildId(ulong p1)
 	{
 		foreach (GuildBattleAttackInstructionUIItemCtrller item in m_itemCtrlLst)
 		{
-			if (item.GuildId == _1)
+			if (item.GuildId == p1)
 			{
 				return item;
 			}

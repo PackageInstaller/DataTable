@@ -107,7 +107,7 @@ public sealed class ConfigDataFengShenBattleSceneInfo : IMessage<ConfigDataFengS
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFengShenBattleSceneInfo()
@@ -115,15 +115,15 @@ public sealed class ConfigDataFengShenBattleSceneInfo : IMessage<ConfigDataFengS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFengShenBattleSceneInfo(ConfigDataFengShenBattleSceneInfo _1)
+	public ConfigDataFengShenBattleSceneInfo(ConfigDataFengShenBattleSceneInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Monster_ = _1.Monster_;
-		MonsterLevel_ = _1.MonsterLevel_;
-		DialogId_ = _1.DialogId_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Monster_ = p1.Monster_;
+		MonsterLevel_ = p1.MonsterLevel_;
+		DialogId_ = p1.DialogId_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,43 +133,43 @@ public sealed class ConfigDataFengShenBattleSceneInfo : IMessage<ConfigDataFengS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFengShenBattleSceneInfo);
+		return Equals(p1 as ConfigDataFengShenBattleSceneInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFengShenBattleSceneInfo _1)
+	public bool Equals(ConfigDataFengShenBattleSceneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Monster != _1.Monster)
+		if (Monster != p1.Monster)
 		{
 			return false;
 		}
-		if (MonsterLevel != _1.MonsterLevel)
+		if (MonsterLevel != p1.MonsterLevel)
 		{
 			return false;
 		}
-		if (DialogId != _1.DialogId)
+		if (DialogId != p1.DialogId)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -210,36 +210,36 @@ public sealed class ConfigDataFengShenBattleSceneInfo : IMessage<ConfigDataFengS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Monster != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Monster);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Monster);
 		}
 		if (MonsterLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MonsterLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MonsterLevel);
 		}
 		if (DialogId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DialogId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DialogId);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -275,59 +275,59 @@ public sealed class ConfigDataFengShenBattleSceneInfo : IMessage<ConfigDataFengS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFengShenBattleSceneInfo _1)
+	public void MergeFrom(ConfigDataFengShenBattleSceneInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Monster != 0)
+			if (p1.Monster != 0)
 			{
-				Monster = _1.Monster;
+				Monster = p1.Monster;
 			}
-			if (_1.MonsterLevel != 0)
+			if (p1.MonsterLevel != 0)
 			{
-				MonsterLevel = _1.MonsterLevel;
+				MonsterLevel = p1.MonsterLevel;
 			}
-			if (_1.DialogId != 0)
+			if (p1.DialogId != 0)
 			{
-				DialogId = _1.DialogId;
+				DialogId = p1.DialogId;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Monster = _1.ReadInt32();
+				Monster = p1.ReadInt32();
 				break;
 			case 32u:
-				MonsterLevel = _1.ReadInt32();
+				MonsterLevel = p1.ReadInt32();
 				break;
 			case 40u:
-				DialogId = _1.ReadInt32();
+				DialogId = p1.ReadInt32();
 				break;
 			case 50u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -53,20 +53,20 @@ public class DefenderUICtrl : UIControllerBase
 		m_defaultQualityImg = m_playerQualityImg.sprite;
 	}
 
-	public void UpdateDefenderUI(SBSectMatchUserSummary _1, bool _1 = false)
+	public void UpdateDefenderUI(SBSectMatchUserSummary p1, bool p2 = false)
 	{
-		if (_1 == null || _1.DefencePlayerInfo == null)
+		if (p1 == null || p1.DefencePlayerInfo == null)
 		{
 			Debug.LogError("matchedPlayer == null || matchedPlayer.DefencePlayerInfo == null");
 			return;
 		}
-		if (!_1.DefencePlayerInfo.IsRobot && _1.DefencePlayerSummaryInfo == null)
+		if (!p1.DefencePlayerInfo.IsRobot && p1.DefencePlayerSummaryInfo == null)
 		{
 			Debug.LogError("matchedPlayer.BaseUserSummary == null");
 			return;
 		}
 		ConfigDataSelfBuildSectRobotDefenceInfo configDataSelfBuildSectRobotDefenceInfo = null;
-		if (_1.DefencePlayerInfo.IsRobot && int.TryParse(_1.DefencePlayerInfo.UserId, out var result))
+		if (p1.DefencePlayerInfo.IsRobot && int.TryParse(p1.DefencePlayerInfo.UserId, out var result))
 		{
 			configDataSelfBuildSectRobotDefenceInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectRobotDefenceInfo(result);
 		}
@@ -78,7 +78,7 @@ public class DefenderUICtrl : UIControllerBase
 		{
 			Object.Destroy(m_nameplateObj);
 		}
-		if (_1.DefencePlayerInfo.IsRobot && configDataSelfBuildSectRobotDefenceInfo != null)
+		if (p1.DefencePlayerInfo.IsRobot && configDataSelfBuildSectRobotDefenceInfo != null)
 		{
 			GameObject asset = AssetUtility.GetAsset<GameObject>(UIUtility.GetPlayerHeadFrameName(configDataSelfBuildSectRobotDefenceInfo.HeadFrameInfo));
 			if (asset != null)
@@ -101,29 +101,29 @@ public class DefenderUICtrl : UIControllerBase
 			}
 			m_playerName.SetTextSafely(configDataSelfBuildSectRobotDefenceInfo.Name);
 		}
-		else if (_1.DefencePlayerSummaryInfo != null)
+		else if (p1.DefencePlayerSummaryInfo != null)
 		{
-			GameObject asset3 = AssetUtility.GetAsset<GameObject>(UIUtility.GetPlayerHeadFrameName(HeadIconTools.GetHeadFrame(_1.DefencePlayerSummaryInfo.HeadIcon)));
+			GameObject asset3 = AssetUtility.GetAsset<GameObject>(UIUtility.GetPlayerHeadFrameName(HeadIconTools.GetHeadFrame(p1.DefencePlayerSummaryInfo.HeadIcon)));
 			if (asset3 != null)
 			{
 				m_headFrameObj = GameObjectInstanteUtil.Instantiate(asset3, m_playerHeadDummy.transform);
 				m_headFrameObj.transform.SetSiblingIndex(1);
-				string headRarityPathByHeadIcon = UIUtility.GetHeadRarityPathByHeadIcon(_1.DefencePlayerSummaryInfo.HeadIcon);
+				string headRarityPathByHeadIcon = UIUtility.GetHeadRarityPathByHeadIcon(p1.DefencePlayerSummaryInfo.HeadIcon);
 				m_playerQualityImg.SetSpriteSafely(AssetUtility.GetSprite(headRarityPathByHeadIcon));
 			}
 			else
 			{
 				m_playerQualityImg.SetSpriteSafely(m_defaultQualityImg);
 			}
-			string headSmallIconNameByHeadIcon = UIUtility.GetHeadSmallIconNameByHeadIcon(_1.DefencePlayerSummaryInfo.HeadIcon);
+			string headSmallIconNameByHeadIcon = UIUtility.GetHeadSmallIconNameByHeadIcon(p1.DefencePlayerSummaryInfo.HeadIcon);
 			m_playerAvatarImg.SetSpriteSafely(AssetUtility.GetSprite(headSmallIconNameByHeadIcon));
-			GameObject asset4 = AssetUtility.GetAsset<GameObject>(UIUtility.GetPlayerNameplate(_1.DefencePlayerSummaryInfo.EquipTitleId));
+			GameObject asset4 = AssetUtility.GetAsset<GameObject>(UIUtility.GetPlayerNameplate(p1.DefencePlayerSummaryInfo.EquipTitleId));
 			if (asset4 != null)
 			{
 				m_nameplateObj = GameObjectInstanteUtil.Instantiate(asset4, m_playerNameDummy.transform);
 				m_nameplateObj.transform.SetAsFirstSibling();
 			}
-			m_playerName.SetTextSafely(_1.DefencePlayerSummaryInfo.Name);
+			m_playerName.SetTextSafely(p1.DefencePlayerSummaryInfo.Name);
 		}
 		else
 		{
@@ -135,29 +135,29 @@ public class DefenderUICtrl : UIControllerBase
 		}
 		if (m_plaqueDummy != null)
 		{
-			GameObject asset5 = AssetUtility.GetAsset<GameObject>(SBSectHomeUIUtil.GetPlaquePrefabPath(_1.DefencePlayerInfo.PlaqueStyleId));
+			GameObject asset5 = AssetUtility.GetAsset<GameObject>(SBSectHomeUIUtil.GetPlaquePrefabPath(p1.DefencePlayerInfo.PlaqueStyleId));
 			if (asset5 != null)
 			{
 				m_plaqueObj = GameObjectInstanteUtil.Instantiate(asset5, m_plaqueDummy.transform);
 			}
 		}
-		int num = ((_1.DefencePlayerSummaryInfo == null) ? GameStaticVar.gamePlayer._0024uiD() : _1.DefencePlayerSummaryInfo.Level);
-		m_playerLevelText.SetTextSafely(num);
-		m_playerForce.SetTextSafely(_1.DefencePlayerInfo.Force);
-		if (_1)
+		int p3 = ((p1.DefencePlayerSummaryInfo == null) ? GameStaticVar.gamePlayer._0024wjD() : p1.DefencePlayerSummaryInfo.Level);
+		m_playerLevelText.SetTextSafely(p3);
+		m_playerForce.SetTextSafely(p1.DefencePlayerInfo.Force);
+		if (p2)
 		{
-			m_playerTotalPower.SetTextSafely((_1.CurRank <= 0) ? StringTableId.StringTableId_SBSectNotInRank.GetString() : _1.CurRank.ToString());
+			m_playerTotalPower.SetTextSafely((p1.CurRank <= 0) ? StringTableId.StringTableId_SBSectNotInRank.GetString() : p1.CurRank.ToString());
 			return;
 		}
-		int num2 = 0;
-		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
+		int num = 0;
+		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ife();
 		if (sBSectChallengeInfo != null)
 		{
 			foreach (KeyValuePair<int, SBSectCityDefenceInfo> cityDefenceInfo in sBSectChallengeInfo.DefenderInfo.CityDefenceInfos)
 			{
-				num2 += sBSectChallengeInfo.DefenderInfo._0024Tlb(cityDefenceInfo.Key, num);
+				num += sBSectChallengeInfo.DefenderInfo._0024ZLb(cityDefenceInfo.Key, p3);
 			}
 		}
-		m_playerTotalPower.SetTextSafely(num2);
+		m_playerTotalPower.SetTextSafely(num);
 	}
 }

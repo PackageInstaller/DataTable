@@ -389,7 +389,7 @@ public sealed class ConfigDataRiftSectionInfo : IMessage<ConfigDataRiftSectionIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameNumStrKey
@@ -404,7 +404,7 @@ public sealed class ConfigDataRiftSectionInfo : IMessage<ConfigDataRiftSectionIn
 		}
 	}
 
-	public string NameNum => ConfigDataUtils._0024MGb(NameNumStrKey);
+	public string NameNum => ConfigDataUtils._0024Shb(NameNumStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -419,7 +419,7 @@ public sealed class ConfigDataRiftSectionInfo : IMessage<ConfigDataRiftSectionIn
 		}
 	}
 
-	public string SectionDesc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string SectionDesc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	public bool IsSupportMercenary()
 	{
@@ -448,33 +448,33 @@ public sealed class ConfigDataRiftSectionInfo : IMessage<ConfigDataRiftSectionIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRiftSectionInfo(ConfigDataRiftSectionInfo _1)
+	public ConfigDataRiftSectionInfo(ConfigDataRiftSectionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		SectionContentType_ = _1.SectionContentType_;
-		SectionBehavieType_ = _1.SectionBehavieType_;
-		RiftLevelId_ = _1.RiftLevelId_;
-		DialogBeforeId_ = _1.DialogBeforeId_;
-		DialogBeforeId2_ = _1.DialogBeforeId2_;
-		DialogAfterId_ = _1.DialogAfterId_;
-		DialogId_ = _1.DialogId_;
-		CutInVideoId_ = _1.CutInVideoId_;
-		PreSectionId_ = _1.PreSectionId_;
-		UnlockConditions_ = _1.UnlockConditions_.Clone();
-		FirstPlayerExpReward_ = _1.FirstPlayerExpReward_;
-		PlayerExpReward_ = _1.PlayerExpReward_;
-		FirstRewardDropId_ = _1.FirstRewardDropId_;
-		OperationalActivityDropID_ = _1.OperationalActivityDropID_;
-		Image_ = _1.Image_;
-		SectionMapName_ = _1.SectionMapName_;
-		Strategy_ = _1.Strategy_;
-		SortId_ = _1.SortId_;
-		NameStrKey_ = _1.NameStrKey_;
-		NameNumStrKey_ = _1.NameNumStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		SectionContentType_ = p1.SectionContentType_;
+		SectionBehavieType_ = p1.SectionBehavieType_;
+		RiftLevelId_ = p1.RiftLevelId_;
+		DialogBeforeId_ = p1.DialogBeforeId_;
+		DialogBeforeId2_ = p1.DialogBeforeId2_;
+		DialogAfterId_ = p1.DialogAfterId_;
+		DialogId_ = p1.DialogId_;
+		CutInVideoId_ = p1.CutInVideoId_;
+		PreSectionId_ = p1.PreSectionId_;
+		UnlockConditions_ = p1.UnlockConditions_.Clone();
+		FirstPlayerExpReward_ = p1.FirstPlayerExpReward_;
+		PlayerExpReward_ = p1.PlayerExpReward_;
+		FirstRewardDropId_ = p1.FirstRewardDropId_;
+		OperationalActivityDropID_ = p1.OperationalActivityDropID_;
+		Image_ = p1.Image_;
+		SectionMapName_ = p1.SectionMapName_;
+		Strategy_ = p1.Strategy_;
+		SortId_ = p1.SortId_;
+		NameStrKey_ = p1.NameStrKey_;
+		NameNumStrKey_ = p1.NameNumStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -484,115 +484,115 @@ public sealed class ConfigDataRiftSectionInfo : IMessage<ConfigDataRiftSectionIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRiftSectionInfo);
+		return Equals(p1 as ConfigDataRiftSectionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRiftSectionInfo _1)
+	public bool Equals(ConfigDataRiftSectionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (SectionContentType != _1.SectionContentType)
+		if (SectionContentType != p1.SectionContentType)
 		{
 			return false;
 		}
-		if (SectionBehavieType != _1.SectionBehavieType)
+		if (SectionBehavieType != p1.SectionBehavieType)
 		{
 			return false;
 		}
-		if (RiftLevelId != _1.RiftLevelId)
+		if (RiftLevelId != p1.RiftLevelId)
 		{
 			return false;
 		}
-		if (DialogBeforeId != _1.DialogBeforeId)
+		if (DialogBeforeId != p1.DialogBeforeId)
 		{
 			return false;
 		}
-		if (DialogBeforeId2 != _1.DialogBeforeId2)
+		if (DialogBeforeId2 != p1.DialogBeforeId2)
 		{
 			return false;
 		}
-		if (DialogAfterId != _1.DialogAfterId)
+		if (DialogAfterId != p1.DialogAfterId)
 		{
 			return false;
 		}
-		if (DialogId != _1.DialogId)
+		if (DialogId != p1.DialogId)
 		{
 			return false;
 		}
-		if (CutInVideoId != _1.CutInVideoId)
+		if (CutInVideoId != p1.CutInVideoId)
 		{
 			return false;
 		}
-		if (PreSectionId != _1.PreSectionId)
+		if (PreSectionId != p1.PreSectionId)
 		{
 			return false;
 		}
-		if (!UnlockConditions_.Equals(_1.UnlockConditions_))
+		if (!UnlockConditions_.Equals(p1.UnlockConditions_))
 		{
 			return false;
 		}
-		if (FirstPlayerExpReward != _1.FirstPlayerExpReward)
+		if (FirstPlayerExpReward != p1.FirstPlayerExpReward)
 		{
 			return false;
 		}
-		if (PlayerExpReward != _1.PlayerExpReward)
+		if (PlayerExpReward != p1.PlayerExpReward)
 		{
 			return false;
 		}
-		if (FirstRewardDropId != _1.FirstRewardDropId)
+		if (FirstRewardDropId != p1.FirstRewardDropId)
 		{
 			return false;
 		}
-		if (OperationalActivityDropID != _1.OperationalActivityDropID)
+		if (OperationalActivityDropID != p1.OperationalActivityDropID)
 		{
 			return false;
 		}
-		if (Image != _1.Image)
+		if (Image != p1.Image)
 		{
 			return false;
 		}
-		if (SectionMapName != _1.SectionMapName)
+		if (SectionMapName != p1.SectionMapName)
 		{
 			return false;
 		}
-		if (Strategy != _1.Strategy)
+		if (Strategy != p1.Strategy)
 		{
 			return false;
 		}
-		if (SortId != _1.SortId)
+		if (SortId != p1.SortId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (NameNumStrKey != _1.NameNumStrKey)
+		if (NameNumStrKey != p1.NameNumStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -702,122 +702,122 @@ public sealed class ConfigDataRiftSectionInfo : IMessage<ConfigDataRiftSectionIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (SectionContentType != RiftSectionContentType.RiftSectionContentType_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)SectionContentType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)SectionContentType);
 		}
 		if (SectionBehavieType != RiftSectionBehavieType.RiftSectionBehavieType_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)SectionBehavieType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)SectionBehavieType);
 		}
 		if (RiftLevelId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(RiftLevelId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(RiftLevelId);
 		}
 		if (DialogBeforeId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(DialogBeforeId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(DialogBeforeId);
 		}
 		if (DialogBeforeId2 != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(DialogBeforeId2);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(DialogBeforeId2);
 		}
 		if (DialogAfterId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(DialogAfterId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(DialogAfterId);
 		}
 		if (DialogId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(DialogId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(DialogId);
 		}
 		if (CutInVideoId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(CutInVideoId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(CutInVideoId);
 		}
 		if (PreSectionId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(PreSectionId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(PreSectionId);
 		}
-		UnlockConditions_.WriteTo(_1, _repeated_UnlockConditions_codec);
+		UnlockConditions_.WriteTo(p1, _repeated_UnlockConditions_codec);
 		if (FirstPlayerExpReward != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(FirstPlayerExpReward);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(FirstPlayerExpReward);
 		}
 		if (PlayerExpReward != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(PlayerExpReward);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(PlayerExpReward);
 		}
 		if (FirstRewardDropId != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(FirstRewardDropId);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(FirstRewardDropId);
 		}
 		if (OperationalActivityDropID != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(OperationalActivityDropID);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(OperationalActivityDropID);
 		}
 		if (Image.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(Image);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(Image);
 		}
 		if (SectionMapName.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(SectionMapName);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(SectionMapName);
 		}
 		if (Strategy.Length != 0)
 		{
-			_1.WriteRawTag(162, 1);
-			_1.WriteString(Strategy);
+			p1.WriteRawTag(162, 1);
+			p1.WriteString(Strategy);
 		}
 		if (SortId != 0)
 		{
-			_1.WriteRawTag(168, 1);
-			_1.WriteInt32(SortId);
+			p1.WriteRawTag(168, 1);
+			p1.WriteInt32(SortId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(178, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(178, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (NameNumStrKey.Length != 0)
 		{
-			_1.WriteRawTag(186, 1);
-			_1.WriteString(NameNumStrKey);
+			p1.WriteRawTag(186, 1);
+			p1.WriteString(NameNumStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(194, 1);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(194, 1);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -922,60 +922,60 @@ public sealed class ConfigDataRiftSectionInfo : IMessage<ConfigDataRiftSectionIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRiftSectionInfo _1)
+	public void MergeFrom(ConfigDataRiftSectionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.SectionContentType != RiftSectionContentType.RiftSectionContentType_None)
+		if (p1.SectionContentType != RiftSectionContentType.RiftSectionContentType_None)
 		{
-			SectionContentType = _1.SectionContentType;
+			SectionContentType = p1.SectionContentType;
 		}
-		if (_1.SectionBehavieType != RiftSectionBehavieType.RiftSectionBehavieType_None)
+		if (p1.SectionBehavieType != RiftSectionBehavieType.RiftSectionBehavieType_None)
 		{
-			SectionBehavieType = _1.SectionBehavieType;
+			SectionBehavieType = p1.SectionBehavieType;
 		}
-		if (_1.RiftLevelId != 0)
+		if (p1.RiftLevelId != 0)
 		{
-			RiftLevelId = _1.RiftLevelId;
+			RiftLevelId = p1.RiftLevelId;
 		}
-		if (_1.DialogBeforeId != 0)
+		if (p1.DialogBeforeId != 0)
 		{
-			DialogBeforeId = _1.DialogBeforeId;
+			DialogBeforeId = p1.DialogBeforeId;
 		}
-		if (_1.DialogBeforeId2 != 0)
+		if (p1.DialogBeforeId2 != 0)
 		{
-			DialogBeforeId2 = _1.DialogBeforeId2;
+			DialogBeforeId2 = p1.DialogBeforeId2;
 		}
-		if (_1.DialogAfterId != 0)
+		if (p1.DialogAfterId != 0)
 		{
-			DialogAfterId = _1.DialogAfterId;
+			DialogAfterId = p1.DialogAfterId;
 		}
-		if (_1.DialogId != 0)
+		if (p1.DialogId != 0)
 		{
-			DialogId = _1.DialogId;
+			DialogId = p1.DialogId;
 		}
-		if (_1.CutInVideoId != 0)
+		if (p1.CutInVideoId != 0)
 		{
-			CutInVideoId = _1.CutInVideoId;
+			CutInVideoId = p1.CutInVideoId;
 		}
-		if (_1.PreSectionId != 0)
+		if (p1.PreSectionId != 0)
 		{
-			PreSectionId = _1.PreSectionId;
+			PreSectionId = p1.PreSectionId;
 		}
 		if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockConditions_ = CommonFields.TempConditionInfos;
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 			if (UnlockConditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -987,104 +987,104 @@ public sealed class ConfigDataRiftSectionInfo : IMessage<ConfigDataRiftSectionIn
 		}
 		else
 		{
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 		}
-		if (_1.FirstPlayerExpReward != 0)
+		if (p1.FirstPlayerExpReward != 0)
 		{
-			FirstPlayerExpReward = _1.FirstPlayerExpReward;
+			FirstPlayerExpReward = p1.FirstPlayerExpReward;
 		}
-		if (_1.PlayerExpReward != 0)
+		if (p1.PlayerExpReward != 0)
 		{
-			PlayerExpReward = _1.PlayerExpReward;
+			PlayerExpReward = p1.PlayerExpReward;
 		}
-		if (_1.FirstRewardDropId != 0)
+		if (p1.FirstRewardDropId != 0)
 		{
-			FirstRewardDropId = _1.FirstRewardDropId;
+			FirstRewardDropId = p1.FirstRewardDropId;
 		}
-		if (_1.OperationalActivityDropID != 0)
+		if (p1.OperationalActivityDropID != 0)
 		{
-			OperationalActivityDropID = _1.OperationalActivityDropID;
+			OperationalActivityDropID = p1.OperationalActivityDropID;
 		}
-		if (_1.Image.Length != 0)
+		if (p1.Image.Length != 0)
 		{
-			Image = _1.Image;
+			Image = p1.Image;
 		}
-		if (_1.SectionMapName.Length != 0)
+		if (p1.SectionMapName.Length != 0)
 		{
-			SectionMapName = _1.SectionMapName;
+			SectionMapName = p1.SectionMapName;
 		}
-		if (_1.Strategy.Length != 0)
+		if (p1.Strategy.Length != 0)
 		{
-			Strategy = _1.Strategy;
+			Strategy = p1.Strategy;
 		}
-		if (_1.SortId != 0)
+		if (p1.SortId != 0)
 		{
-			SortId = _1.SortId;
+			SortId = p1.SortId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.NameNumStrKey.Length != 0)
+		if (p1.NameNumStrKey.Length != 0)
 		{
-			NameNumStrKey = _1.NameNumStrKey;
+			NameNumStrKey = p1.NameNumStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				SectionContentType_ = (RiftSectionContentType)_1.ReadEnum();
+				SectionContentType_ = (RiftSectionContentType)p1.ReadEnum();
 				break;
 			case 40u:
-				SectionBehavieType_ = (RiftSectionBehavieType)_1.ReadEnum();
+				SectionBehavieType_ = (RiftSectionBehavieType)p1.ReadEnum();
 				break;
 			case 48u:
-				RiftLevelId = _1.ReadInt32();
+				RiftLevelId = p1.ReadInt32();
 				break;
 			case 56u:
-				DialogBeforeId = _1.ReadInt32();
+				DialogBeforeId = p1.ReadInt32();
 				break;
 			case 64u:
-				DialogBeforeId2 = _1.ReadInt32();
+				DialogBeforeId2 = p1.ReadInt32();
 				break;
 			case 72u:
-				DialogAfterId = _1.ReadInt32();
+				DialogAfterId = p1.ReadInt32();
 				break;
 			case 80u:
-				DialogId = _1.ReadInt32();
+				DialogId = p1.ReadInt32();
 				break;
 			case 88u:
-				CutInVideoId = _1.ReadInt32();
+				CutInVideoId = p1.ReadInt32();
 				break;
 			case 96u:
-				PreSectionId = _1.ReadInt32();
+				PreSectionId = p1.ReadInt32();
 				break;
 			case 106u:
 				if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockConditions_ = CommonFields.TempConditionInfos;
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 					if (UnlockConditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1096,41 +1096,41 @@ public sealed class ConfigDataRiftSectionInfo : IMessage<ConfigDataRiftSectionIn
 				}
 				else
 				{
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 				}
 				break;
 			case 112u:
-				FirstPlayerExpReward = _1.ReadInt32();
+				FirstPlayerExpReward = p1.ReadInt32();
 				break;
 			case 120u:
-				PlayerExpReward = _1.ReadInt32();
+				PlayerExpReward = p1.ReadInt32();
 				break;
 			case 128u:
-				FirstRewardDropId = _1.ReadInt32();
+				FirstRewardDropId = p1.ReadInt32();
 				break;
 			case 136u:
-				OperationalActivityDropID = _1.ReadInt32();
+				OperationalActivityDropID = p1.ReadInt32();
 				break;
 			case 146u:
-				Image = string.Intern(_1.ReadString());
+				Image = string.Intern(p1.ReadString());
 				break;
 			case 154u:
-				SectionMapName = string.Intern(_1.ReadString());
+				SectionMapName = string.Intern(p1.ReadString());
 				break;
 			case 162u:
-				Strategy = string.Intern(_1.ReadString());
+				Strategy = string.Intern(p1.ReadString());
 				break;
 			case 168u:
-				SortId = _1.ReadInt32();
+				SortId = p1.ReadInt32();
 				break;
 			case 178u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 186u:
-				NameNumStrKey = string.Intern(_1.ReadString());
+				NameNumStrKey = string.Intern(p1.ReadString());
 				break;
 			case 194u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

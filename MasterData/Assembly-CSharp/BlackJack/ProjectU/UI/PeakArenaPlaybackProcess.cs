@@ -13,9 +13,9 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 	{
 		protected PeakArenaPlaybackProcess m_processContext;
 
-		public CommandBase(PeakArenaPlaybackProcess _1)
+		public CommandBase(PeakArenaPlaybackProcess p1)
 		{
-			m_processContext = _1;
+			m_processContext = p1;
 		}
 
 		public abstract void OnStart();
@@ -37,8 +37,8 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 
 	private class EmptyCommand : CommandBase
 	{
-		public EmptyCommand(PeakArenaPlaybackProcess _1)
-			: base(_1)
+		public EmptyCommand(PeakArenaPlaybackProcess p1)
+			: base(p1)
 		{
 		}
 
@@ -65,8 +65,8 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 
 		private PeakArenaPlayerType lastFirstHandPlayer;
 
-		public DecideFirstHandCommand(PeakArenaPlaybackProcess _1)
-			: base(_1)
+		public DecideFirstHandCommand(PeakArenaPlaybackProcess p1)
+			: base(p1)
 		{
 		}
 
@@ -84,11 +84,11 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				IBattleCompRule battleCompRule = mainBattle._0024uCd();
+				IBattleCompRule battleCompRule = mainBattle._0024wDd();
 				if (battleCompRule != null)
 				{
-					BattleCamp battleCamp = ((resultFirstHandPlayer != PeakArenaPlayerType.Blue) ? BattleCamp.Defend : BattleCamp.Attack);
-					battleCompRule._0024uad(battleCamp);
+					BattleCamp p = ((resultFirstHandPlayer != PeakArenaPlayerType.Blue) ? BattleCamp.Defend : BattleCamp.Attack);
+					battleCompRule._0024vbd(p);
 				}
 			}
 			return true;
@@ -115,7 +115,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		}
 	}
 
-	private class AdjustHeroCommand(PeakArenaPlaybackProcess _1) : CommandBase(_1)
+	private class AdjustHeroCommand(PeakArenaPlaybackProcess p1) : CommandBase(p1)
 	{
 		public long timestamp;
 
@@ -139,14 +139,14 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 			PeakArenaPlayerData bluePlayer = m_processContext.m_bluePlayer;
 			PeakArenaPlayerData redPlayer = m_processContext.m_redPlayer;
 			m_lastBlueHeros.Clear();
-			bluePlayer.presentHeros.ForEach((PeakArenaHeroData peakArenaHeroData) =>
+			bluePlayer.presentHeros.ForEach((PeakArenaHeroData p1) =>
 			{
-				m_lastBlueHeros.Add(peakArenaHeroData.heroHashKey);
+				m_lastBlueHeros.Add(p1.heroHashKey);
 			});
 			m_lastRedHeros.Clear();
-			redPlayer.presentHeros.ForEach((PeakArenaHeroData peakArenaHeroData) =>
+			redPlayer.presentHeros.ForEach((PeakArenaHeroData p1) =>
 			{
-				m_lastRedHeros.Add(peakArenaHeroData.heroHashKey);
+				m_lastRedHeros.Add(p1.heroHashKey);
 			});
 			bluePlayer.changeInHeros.Clear();
 			bluePlayer.changeOutHeros.Clear();
@@ -166,9 +166,9 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 				if (flag)
 				{
 					bluePlayer.changeInHeros.AddRange(newBlueHeros);
-					bluePlayer.presentHeros.ForEach((PeakArenaHeroData peakArenaHeroData) =>
+					bluePlayer.presentHeros.ForEach((PeakArenaHeroData p1) =>
 					{
-						bluePlayer.changeOutHeros.Add(peakArenaHeroData.heroHashKey);
+						bluePlayer.changeOutHeros.Add(p1.heroHashKey);
 					});
 					for (int num2 = bluePlayer.changeInHeros.Count - 1; num2 >= 0; num2--)
 					{
@@ -210,9 +210,9 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 				if (flag2)
 				{
 					redPlayer.changeInHeros.AddRange(newRedHeros);
-					redPlayer.presentHeros.ForEach((PeakArenaHeroData peakArenaHeroData) =>
+					redPlayer.presentHeros.ForEach((PeakArenaHeroData p1) =>
 					{
-						redPlayer.changeOutHeros.Add(peakArenaHeroData.heroHashKey);
+						redPlayer.changeOutHeros.Add(p1.heroHashKey);
 					});
 					for (int num6 = redPlayer.changeInHeros.Count - 1; num6 >= 0; num6--)
 					{
@@ -314,7 +314,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		}
 	}
 
-	private class BlueBanCommand(PeakArenaPlaybackProcess _1) : CommandBase(_1)
+	private class BlueBanCommand(PeakArenaPlaybackProcess p1) : CommandBase(p1)
 	{
 		public long timestamp;
 
@@ -373,7 +373,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		}
 	}
 
-	private class BluePickCommand(PeakArenaPlaybackProcess _1) : CommandBase(_1)
+	private class BluePickCommand(PeakArenaPlaybackProcess p1) : CommandBase(p1)
 	{
 		public long timestamp;
 
@@ -432,7 +432,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		}
 	}
 
-	private class RedBanCommand(PeakArenaPlaybackProcess _1) : CommandBase(_1)
+	private class RedBanCommand(PeakArenaPlaybackProcess p1) : CommandBase(p1)
 	{
 		public long timestamp;
 
@@ -491,7 +491,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		}
 	}
 
-	private class RedPickCommand(PeakArenaPlaybackProcess _1) : CommandBase(_1)
+	private class RedPickCommand(PeakArenaPlaybackProcess p1) : CommandBase(p1)
 	{
 		public long timestamp;
 
@@ -552,8 +552,8 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 
 	private class BattleReadyCommand : CommandBase
 	{
-		public BattleReadyCommand(PeakArenaPlaybackProcess _1)
-			: base(_1)
+		public BattleReadyCommand(PeakArenaPlaybackProcess p1)
+			: base(p1)
 		{
 		}
 
@@ -632,7 +632,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 			};
 			if (m_commandQueue != null && m_currentCmdIdx < m_commandQueue.Count && filterCmdType.Contains(m_commandQueue.get_Item(m_currentCmdIdx).GetType()))
 			{
-				int num = m_commandQueue.FindIndex((CommandBase commandBase) => filterCmdType.Contains(commandBase.GetType()));
+				int num = m_commandQueue.FindIndex((CommandBase p1) => filterCmdType.Contains(p1.GetType()));
 				if (num >= 0 && m_currentCmdIdx >= num && m_currentCmdIdx - num < m_currentBanPickStep)
 				{
 					m_currentBanPickStep = m_currentCmdIdx - num;
@@ -680,9 +680,9 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 
 	private void InitConfigParam()
 	{
-		Time_DecideFirstHand = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_Time_DecideFirstHand);
-		Time_AdjustHero = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_Time_AdjustHero);
-		Time_BanPick = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_Time_BanPick);
+		Time_DecideFirstHand = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_Time_DecideFirstHand);
+		Time_AdjustHero = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_Time_AdjustHero);
+		Time_BanPick = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_Time_BanPick);
 	}
 
 	public override void Clear()
@@ -691,11 +691,11 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		m_redPlayer.Clear();
 	}
 
-	public void LoadRecord(PeakArenaBanPickRecord _1)
+	public void LoadRecord(PeakArenaBanPickRecord p1)
 	{
 		Debug.Log("[PlaybackCtrl]load record.");
-		m_record = _1;
-		if (_1 != null)
+		m_record = p1;
+		if (p1 != null)
 		{
 			battleSceneID = m_record.mapID;
 			winRule = m_record.winRule;
@@ -705,19 +705,19 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		{
 			Debug.LogError("[PlaybackCtrl]battle record == null.");
 		}
-		BuildCommands(_1, currentRound - 1);
+		BuildCommands(p1, currentRound - 1);
 		Start();
 	}
 
-	public void LoadRecord(BattleRecord _1)
+	public void LoadRecord(BattleRecord p1)
 	{
 		Debug.Log("[PlaybackCtrl]load record.");
-		m_battleRecord = _1;
-		if (_1 == null)
+		m_battleRecord = p1;
+		if (p1 == null)
 		{
 			Debug.LogError("[PlaybackCtrl]battle record == null.");
 		}
-		BuildCommands(_1);
+		BuildCommands(p1);
 		InitBanPickSteps();
 		Start();
 	}
@@ -807,13 +807,13 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		}
 	}
 
-	public void GoFromZeroTo(int _1)
+	public void GoFromZeroTo(int p1)
 	{
-		Debug.Log("[PlaybackCtrl]GoFromZeroTo cmdIndex " + _1);
+		Debug.Log("[PlaybackCtrl]GoFromZeroTo cmdIndex " + p1);
 		OnStart();
-		if (_1 < m_commandQueue.Count)
+		if (p1 < m_commandQueue.Count)
 		{
-			while (m_currentCmdIndex < _1)
+			while (m_currentCmdIndex < p1)
 			{
 				m_commandQueue.get_Item(m_currentCmdIndex++).Do();
 			}
@@ -845,23 +845,23 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		}
 	}
 
-	public void Update(float _1)
+	public void Update(float p1)
 	{
-		TickTimer(_1, _1: true);
+		TickTimer(p1, p2: true);
 	}
 
-	private void TickTimer(float _1, bool _1)
+	private void TickTimer(float p1, bool p2)
 	{
 		if (isTimerOn)
 		{
-			if (timer > _1)
+			if (timer > p1)
 			{
-				timer -= _1;
+				timer -= p1;
 			}
 			else
 			{
 				timer = 0f;
-				TimeOut(_1);
+				TimeOut(p2);
 			}
 			if (onTimerTick != null)
 			{
@@ -870,9 +870,9 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		}
 	}
 
-	private void TimeOut(bool _1)
+	private void TimeOut(bool p1)
 	{
-		if (_1 && onTimeOut != null)
+		if (p1 && onTimeOut != null)
 		{
 			onTimeOut(currentStage);
 		}
@@ -903,10 +903,10 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		}
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		Battle4PeakArenaReplay battle4PeakArenaReplay = mainBattle as Battle4PeakArenaReplay;
-		FormationPlayerInfo formationPlayerInfo = mainBattle?._0024UxC(ControllerId.ControllerId_AttackPlayer0);
-		FormationPlayerInfo formationPlayerInfo2 = mainBattle?._0024UxC(ControllerId.ControllerId_DefendPlayer0);
-		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024QTd();
-		GameSessionControllerInfo gameSessionControllerInfo = clientGameSession?._0024Ajd(formationPlayerInfo?.UserId)._0024cjd();
+		FormationPlayerInfo formationPlayerInfo = mainBattle?._0024vyC(ControllerId.ControllerId_AttackPlayer0);
+		FormationPlayerInfo formationPlayerInfo2 = mainBattle?._0024vyC(ControllerId.ControllerId_DefendPlayer0);
+		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024SUd();
+		GameSessionControllerInfo gameSessionControllerInfo = clientGameSession?._0024Ckd(formationPlayerInfo?.UserId)._0024ekd();
 		if (formationPlayerInfo != null)
 		{
 			if (gameSessionControllerInfo?.ExtraInfo is RawPeakArenaExtraInfo rawPeakArenaExtraInfo)
@@ -918,7 +918,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 				formationPlayerInfo.AchieveTagIds = rawPeakArenaLobbyExtraInfo.AchieveTagIds;
 			}
 		}
-		GameSessionControllerInfo gameSessionControllerInfo2 = clientGameSession?._0024Ajd(formationPlayerInfo2?.UserId)._0024cjd();
+		GameSessionControllerInfo gameSessionControllerInfo2 = clientGameSession?._0024Ckd(formationPlayerInfo2?.UserId)._0024ekd();
 		if (formationPlayerInfo2 != null)
 		{
 			if (gameSessionControllerInfo2?.ExtraInfo is RawPeakArenaExtraInfo rawPeakArenaExtraInfo2)
@@ -937,7 +937,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		m_bluePlayer.Clear();
 		m_bluePlayer.playerId = ((formationPlayerInfo != null) ? formationPlayerInfo.UserId : "blue");
 		m_bluePlayer.playerInfo = formationPlayerInfo;
-		m_bluePlayer.winNum = ((battle4PeakArenaReplay != null && battle4PeakArenaReplay._0024sXA()) ? battle4PeakArenaReplay._0024dzA(ControllerId.ControllerId_AttackPlayer0) : 0);
+		m_bluePlayer.winNum = ((battle4PeakArenaReplay != null && battle4PeakArenaReplay._0024myA()) ? battle4PeakArenaReplay._0024HZA(ControllerId.ControllerId_AttackPlayer0) : 0);
 		if (battleRecordBanPickExtraInfo.m_playerCharInfos.TryGetValue(ControllerId.ControllerId_AttackPlayer0, out var value))
 		{
 			for (int i = 0; i < value.Count; i++)
@@ -961,7 +961,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		m_redPlayer.Clear();
 		m_redPlayer.playerId = ((formationPlayerInfo2 != null) ? formationPlayerInfo2.UserId : "red");
 		m_redPlayer.playerInfo = formationPlayerInfo2;
-		m_redPlayer.winNum = ((battle4PeakArenaReplay != null && battle4PeakArenaReplay._0024sXA()) ? battle4PeakArenaReplay._0024dzA(ControllerId.ControllerId_DefendPlayer0) : 0);
+		m_redPlayer.winNum = ((battle4PeakArenaReplay != null && battle4PeakArenaReplay._0024myA()) ? battle4PeakArenaReplay._0024HZA(ControllerId.ControllerId_DefendPlayer0) : 0);
 		if (battleRecordBanPickExtraInfo.m_playerCharInfos.TryGetValue(ControllerId.ControllerId_DefendPlayer0, out var value2))
 		{
 			for (int j = 0; j < value2.Count; j++)
@@ -982,7 +982,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 				}
 			}
 		}
-		string text = ((mainBattle != null) ? mainBattle._0024VXA() : string.Empty);
+		string text = ((mainBattle != null) ? mainBattle._0024PyA() : string.Empty);
 		Debug.Log("[PlaybackCtrl]FirstHandInBattle=" + text);
 		firstHandPlayer = ((!(text == m_bluePlayer.playerId)) ? PeakArenaPlayerType.Red : PeakArenaPlayerType.Blue);
 		Debug.Log($"[PlaybackCtrl]blue={m_bluePlayer.playerId},red={m_redPlayer.playerId},firstHand={firstHandPlayer},blueWin={m_bluePlayer.winNum},redWin={m_redPlayer.winNum},blueHeroCount={m_bluePlayer.allHeroDic.Count},redHeroCount={m_redPlayer.allHeroDic.Count}");
@@ -1000,7 +1000,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		}
 		if (winRule == PeakArenaWinRule.ThreeRound && currentRound > 1)
 		{
-			string text2 = ((mainBattle != null) ? mainBattle._0024gxC() : string.Empty);
+			string text2 = ((mainBattle != null) ? mainBattle._0024GyC() : string.Empty);
 			if (m_bluePlayer.playerId == text2)
 			{
 				whoDecideFirstHand = PeakArenaPlayerType.Blue;
@@ -1042,38 +1042,38 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		ChangeStageTo(PeakArenaStage.Battling);
 	}
 
-	private void ChangeStageTo(PeakArenaStage _1)
+	private void ChangeStageTo(PeakArenaStage p1)
 	{
-		Debug.Log("[PlaybackCtrl]切换阶段至：" + _1);
+		Debug.Log("[PlaybackCtrl]切换阶段至：" + p1);
 		isActionDone = false;
 		m_prevStage = currentStage;
-		m_currentStage = _1;
+		m_currentStage = p1;
 		if (onStageChangeTo != null)
 		{
-			onStageChangeTo(_1);
+			onStageChangeTo(p1);
 		}
 	}
 
-	private void ActionDone(PeakArenaStage _1)
+	private void ActionDone(PeakArenaStage p1)
 	{
-		if (_1 == currentStage)
+		if (p1 == currentStage)
 		{
 			isActionDone = true;
 			if (onLocalActionDone != null)
 			{
-				onLocalActionDone(_1);
+				onLocalActionDone(p1);
 			}
 		}
-		Debug.Log($"[PlaybackCtrl]行动完成：{_1}, currentStage={currentStage}, isDone={isActionDone}");
+		Debug.Log($"[PlaybackCtrl]行动完成：{p1}, currentStage={currentStage}, isDone={isActionDone}");
 	}
 
-	private FormationPlayerInfo GetFormationPlayerInfo(ControllerId _1)
+	private FormationPlayerInfo GetFormationPlayerInfo(ControllerId p1)
 	{
 		if (m_battleRecord != null)
 		{
 			foreach (PlayerTeamBattleFormationInfo playerFormation in m_battleRecord.m_playerFormationList)
 			{
-				if (playerFormation.m_controllerId == _1)
+				if (playerFormation.m_controllerId == p1)
 				{
 					return playerFormation.m_playerInfo;
 				}
@@ -1082,29 +1082,29 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		return null;
 	}
 
-	private long GetHeroHashKey(Dictionary<ControllerId, List<BanPickSimpleCharInfo>> _1, ControllerId _1, int _1)
+	private long GetHeroHashKey(Dictionary<ControllerId, List<BanPickSimpleCharInfo>> p1, ControllerId p2, int p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			return PeakArenaHeroData.GetHeroHashKey(_1, _1: false);
+			return PeakArenaHeroData.GetHeroHashKey(p3, p2: false);
 		}
-		if (_1.TryGetValue(_1, out var value))
+		if (p1.TryGetValue(p2, out var value))
 		{
 			for (int i = 0; i < value.Count; i++)
 			{
-				if (value.get_Item(i).m_charId == _1)
+				if (value.get_Item(i).m_charId == p3)
 				{
-					return PeakArenaHeroData.GetHeroHashKey(_1, value.get_Item(i).m_charType == CharInstanceInfoType.CharInstanceInfoType_PublicBox);
+					return PeakArenaHeroData.GetHeroHashKey(p3, value.get_Item(i).m_charType == CharInstanceInfoType.CharInstanceInfoType_PublicBox);
 				}
 			}
 		}
-		return PeakArenaHeroData.GetHeroHashKey(_1, _1: false);
+		return PeakArenaHeroData.GetHeroHashKey(p3, p2: false);
 	}
 
-	private void BuildCommands(PeakArenaBanPickRecord _1, int _1 = 0)
+	private void BuildCommands(PeakArenaBanPickRecord p1, int p2 = 0)
 	{
 		m_commandQueue.Clear();
-		if (_1 == null || _1.rounds == null || _1.rounds.Length <= _1 || _1 < 0 || _1.rounds[_1] == null || _1.rounds[_1].instructions == null)
+		if (p1 == null || p1.rounds == null || p1.rounds.Length <= p2 || p2 < 0 || p1.rounds[p2] == null || p1.rounds[p2].instructions == null)
 		{
 			return;
 		}
@@ -1114,7 +1114,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		int num4 = 0;
 		int num5 = -1;
 		AdjustHeroCommand adjustHeroCommand = null;
-		PeakArenaBanPickRecord.Instruction[] instructions = _1.rounds[_1].instructions;
+		PeakArenaBanPickRecord.Instruction[] instructions = p1.rounds[p2].instructions;
 		for (int i = 0; i < instructions.Length; i++)
 		{
 			PeakArenaBanPickRecord.Instruction instruction = instructions[i];
@@ -1239,10 +1239,10 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		}
 	}
 
-	private void BuildCommands(BattleRecord _1)
+	private void BuildCommands(BattleRecord p1)
 	{
 		m_commandQueue.Clear();
-		if (_1 == null || !(m_battleRecord.m_extraInfo is BattleRecordBanPickExtraInfo { m_banPickCmdList: not null } battleRecordBanPickExtraInfo) || battleRecordBanPickExtraInfo.m_banPickCmdList.Count < 1)
+		if (p1 == null || !(m_battleRecord.m_extraInfo is BattleRecordBanPickExtraInfo { m_banPickCmdList: not null } battleRecordBanPickExtraInfo) || battleRecordBanPickExtraInfo.m_banPickCmdList.Count < 1)
 		{
 			return;
 		}
@@ -1405,35 +1405,35 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 			typeof(RedPickCommand),
 			typeof(RedBanCommand)
 		};
-		List<CommandBase> list = m_commandQueue.Where((CommandBase commandBase) => filterCmdType.Contains(commandBase.GetType())).ToList();
+		List<CommandBase> list = m_commandQueue.Where((CommandBase p1) => filterCmdType.Contains(p1.GetType())).ToList();
 		PeakArenaPlayerType firstHand = ((!(list.get_Item(0).GetType() == typeof(BluePickCommand)) && !(list.get_Item(0).GetType() == typeof(BlueBanCommand))) ? PeakArenaPlayerType.Red : PeakArenaPlayerType.Blue);
-		m_banPickSteps = list.Select((CommandBase commandBase) =>
+		m_banPickSteps = list.Select((CommandBase p1) =>
 		{
 			PeakArenaBanPickData result = default;
-			switch (commandBase.GetType().ToString())
+			switch (p1.GetType().ToString())
 			{
 			case "BluePickCommand":
-				if (commandBase is BluePickCommand bluePickCommand)
+				if (p1 is BluePickCommand bluePickCommand)
 				{
-					result = new PeakArenaBanPickData(firstHand == PeakArenaPlayerType.Blue, _1: true, bluePickCommand.blueNeedPickNum);
+					result = new PeakArenaBanPickData(firstHand == PeakArenaPlayerType.Blue, p2: true, bluePickCommand.blueNeedPickNum);
 				}
 				break;
 			case "BlueBanCommand":
-				if (commandBase is BlueBanCommand blueBanCommand)
+				if (p1 is BlueBanCommand blueBanCommand)
 				{
-					result = new PeakArenaBanPickData(firstHand == PeakArenaPlayerType.Blue, _1: false, blueBanCommand.blueNeedBanNum);
+					result = new PeakArenaBanPickData(firstHand == PeakArenaPlayerType.Blue, p2: false, blueBanCommand.blueNeedBanNum);
 				}
 				break;
 			case "RedPickCommand":
-				if (commandBase is RedPickCommand redPickCommand)
+				if (p1 is RedPickCommand redPickCommand)
 				{
-					result = new PeakArenaBanPickData(firstHand != PeakArenaPlayerType.Blue, _1: true, redPickCommand.redNeedPickNum);
+					result = new PeakArenaBanPickData(firstHand != PeakArenaPlayerType.Blue, p2: true, redPickCommand.redNeedPickNum);
 				}
 				break;
 			case "RedBanCommand":
-				if (commandBase is RedBanCommand redBanCommand)
+				if (p1 is RedBanCommand redBanCommand)
 				{
-					result = new PeakArenaBanPickData(firstHand != PeakArenaPlayerType.Blue, _1: false, redBanCommand.redNeedBanNum);
+					result = new PeakArenaBanPickData(firstHand != PeakArenaPlayerType.Blue, p2: false, redBanCommand.redNeedBanNum);
 				}
 				break;
 			}

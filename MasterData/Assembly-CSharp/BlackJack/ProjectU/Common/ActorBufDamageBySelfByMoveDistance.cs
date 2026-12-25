@@ -6,14 +6,14 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufDamageBySelfByMoveDistance : ActorBufDamageBySelfBase
 {
-	public ActorBufDamageBySelfByMoveDistance(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufDamageBySelfByMoveDistance(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
 	private int _0024An()
 	{
-		return m_owner._0024CjC();
+		return m_owner._0024YJC();
 	}
 
 	private int _0024bn()
@@ -36,12 +36,12 @@ public class ActorBufDamageBySelfByMoveDistance : ActorBufDamageBySelfBase
 		return m_confInfo.FuncParams.get_Item(18);
 	}
 
-	protected override bool _0024clC()
+	protected override bool _0024ZLC()
 	{
 		return false;
 	}
 
-	protected override Fix64 _0024ClC()
+	protected override Fix64 _0024amC()
 	{
 		int num = ((_0024An() >= _0024bn()) ? _0024bn() : _0024An());
 		if (num < _0024Bn())

@@ -33,27 +33,27 @@ public class BattleStoreRecipeListUI : UIControllerBase
 		m_recipeItemPool.Setup(m_shopItem, m_content);
 	}
 
-	public void RefreshUI(List<int> _1, bool _1, Action<int> _1)
+	public void RefreshUI(List<int> p1, bool p2, Action<int> p3)
 	{
 		m_recipeItemPool.Deactive();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
 			int index = i;
-			int num = _1.get_Item(i);
-			BattleStoreRecipeItemUI battleStoreRecipeItemUI = m_recipeItemPool.Allocate(out var _2);
-			if (_2)
+			int p4 = p1.get_Item(i);
+			BattleStoreRecipeItemUI battleStoreRecipeItemUI = m_recipeItemPool.Allocate(out var p5);
+			if (p5)
 			{
 				battleStoreRecipeItemUI.m_btn.OnClick.AddListener(() =>
 				{
-					if (_1 != null)
+					if (p3 != null)
 					{
-						_1(index);
+						p3(index);
 					}
 				});
 			}
-			battleStoreRecipeItemUI.RefreshUI(num, i);
+			battleStoreRecipeItemUI.RefreshUI(p4, i);
 		}
-		if (_1)
+		if (p2)
 		{
 			m_scrollRect.ScrollToTop();
 		}

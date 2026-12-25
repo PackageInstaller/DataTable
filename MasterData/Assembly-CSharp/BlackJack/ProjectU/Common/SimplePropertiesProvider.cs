@@ -5,17 +5,17 @@ namespace BlackJack.ProjectU.Common;
 
 public sealed class SimplePropertiesProvider : CommonPropertiesProvider
 {
-	public SimplePropertiesProvider(IEnumerable<CommonPropertyInfo> _1)
+	public SimplePropertiesProvider(IEnumerable<CommonPropertyInfo> p1)
 	{
-		_0024Vbb(_1);
+		_0024Acb(p1);
 	}
 
-	public void _0024Vbb(IEnumerable<CommonPropertyInfo> _1)
+	public void _0024Acb(IEnumerable<CommonPropertyInfo> p1)
 	{
-		foreach (CommonPropertyInfo item in _1)
+		foreach (CommonPropertyInfo item in p1)
 		{
-			_0024Pbb(item);
+			_0024UBb(item);
 		}
-		_0024pbb();
+		_0024uBb();
 	}
 }

@@ -4,11 +4,11 @@ namespace BlackJack.BJFramework.Runtime.Tools;
 
 public class FrameworkUnityUtil
 {
-	public static void SetGameObjectActive(GameObject _1, bool _1)
+	public static void SetGameObjectActive(GameObject p1, bool p2)
 	{
-		if (_1.activeSelf != _1)
+		if (p1.activeSelf != p2)
 		{
-			_1.SetActive(_1);
+			p1.SetActive(p2);
 		}
 	}
 }

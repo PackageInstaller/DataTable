@@ -7,38 +7,38 @@ public class BattleCompBasicCtx4CutScene : BattleCompBasicCtx
 {
 	private readonly IBattleParamCtx _0024kF;
 
-	public BattleCompBasicCtx4CutScene(IBattleCompOwner _1, ConfigDataBattleSceneInfo _1, IBattleParamCtx _1, BattleBeginInfo _1, uint _1, Dictionary<GameInitParamType, int> _1)
-		: base(_1, _1, _1, _1, null, _1, true)
+	public BattleCompBasicCtx4CutScene(IBattleCompOwner p1, ConfigDataBattleSceneInfo p2, IBattleParamCtx p3, BattleBeginInfo p4, uint p5, Dictionary<GameInitParamType, int> p6)
+		: base(p1, p2, p4, p5, null, p6, p7: true)
 	{
-		_0024kF = _1;
+		_0024kF = p3;
 	}
 
-	public override void _0024CDC(uint _1)
+	public override void _0024XeC(uint p1)
 	{
 	}
 
-	public override void _0024oDC(int _1, int _1)
+	public override void _0024jEC(int p1, int p2)
 	{
-		_0024kF._0024oDC(_1, _1);
+		_0024kF._0024jEC(p1, p2);
 	}
 
-	public override int _0024ODC(int _1)
+	public override int _0024JEC(int p1)
 	{
-		return _0024kF._0024ODC(_1);
+		return _0024kF._0024JEC(p1);
 	}
 
-	public override void _0024pDC(int _1, int _1)
+	public override void _0024kEC(int p1, int p2)
 	{
-		_0024kF._0024pDC(_1, _1);
+		_0024kF._0024kEC(p1, p2);
 	}
 
-	public override int _0024PDC(int _1)
+	public override int _0024KEC(int p1)
 	{
-		return _0024kF._0024PDC(_1);
+		return _0024kF._0024KEC(p1);
 	}
 
-	public override void _0024qDC(int _1, int _1)
+	public override void _0024lEC(int p1, int p2)
 	{
-		_0024kF._0024qDC(_1, _1);
+		_0024kF._0024lEC(p1, p2);
 	}
 }

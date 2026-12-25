@@ -1,5 +1,53 @@
 [
   {
+    "ID": 61202540,
+    "VersionTag": 49,
+    "CanBeATrigerSrc": true,
+    "SkillFuncType": "SkillFuncType_NonNormalWithDistanceDampedDamage",
+    "FuncParams": [
+      1500
+    ],
+    "SkillDamageType": "SkillDamageType_Physic",
+    "DefendSubSrc": 1,
+    "DefendSubConvertRatio": 10000,
+    "ActorSign": "ActorSign_Fire",
+    "PropertiesList": [
+      {
+        "Id": "PropertiesId_SkillDamagePropAddParam1",
+        "Value": 10000
+      }
+    ],
+    "BufIds4SelfBeforeCastSkillAndBuffTrigger": [
+      742025121,
+      742025126
+    ],
+    "GridSelectFormType": "SkillFormType_Dir",
+    "GridSelectCond": [
+      "SkillTargetGridSelectCondType_Dir"
+    ],
+    "CastAreaFormType": "SkillFormType_Line5",
+    "CastTargetFilterType": "SkillCastTargetFilterType_NotFriendly",
+    "SkillTargetMax": -1,
+    "DisperseTargetMax": -1,
+    "CastWeight": 40,
+    "AISkillCastType": "AISkillCastType_Normal",
+    "CameraFocusType": "CameraFocusType_Target",
+    "CastSkillBehaviorIds": [
+      612025012
+    ],
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/EXSkill_1713.png@EXSkill_1713",
+    "SkillEffectType": "SkillEffectType_DirDamage",
+    "SkillCD": 2,
+    "SkillPointsCost": 2,
+    "SkillFlag": 160,
+    "SkillGroupSet": 411,
+    "BattlePower": 401,
+    "SkillTypeDescStrKey": "ST:99932",
+    "NameStrKey": "ST:225001",
+    "SkillDescStrKey": "ST:228592"
+  },
+  {
     "ID": 61202541,
     "VersionTag": 49,
     "CanBeATrigerSrc": true,
@@ -3101,7 +3149,7 @@
     "GridSelectCond": [
       "SkillTargetGridSelectCondType_Dir"
     ],
-    "CastAreaFormType": "SkillFormType_Line5by3",
+    "CastAreaFormType": "SkillFormType_Line5by3ExtraLogicLine5by1",
     "CastTargetFilterType": "SkillCastTargetFilterType_NotFriendly",
     "SkillTargetMax": -1,
     "DisperseTargetMax": -1,
@@ -3155,7 +3203,7 @@
     "GridSelectCond": [
       "SkillTargetGridSelectCondType_Dir"
     ],
-    "CastAreaFormType": "SkillFormType_Line5by3",
+    "CastAreaFormType": "SkillFormType_Line5by3ExtraLogicLine5by1",
     "CastTargetFilterType": "SkillCastTargetFilterType_NotFriendly",
     "SkillTargetMax": -1,
     "DisperseTargetMax": -1,
@@ -3210,7 +3258,7 @@
     "GridSelectCond": [
       "SkillTargetGridSelectCondType_Dir"
     ],
-    "CastAreaFormType": "SkillFormType_Line5by3",
+    "CastAreaFormType": "SkillFormType_Line5by3ExtraLogicLine5by1",
     "CastTargetFilterType": "SkillCastTargetFilterType_NotFriendly",
     "SkillTargetMax": -1,
     "DisperseTargetMax": -1,
@@ -4566,7 +4614,7 @@
     "BattlePower": 401,
     "SkillTypeDescStrKey": "ST:99933",
     "NameStrKey": "ST:259815",
-    "SkillDescStrKey": "ST:260549"
+    "SkillDescStrKey": "ST:276826"
   },
   {
     "ID": 61203021,
@@ -4953,35 +5001,5 @@
     "SkillTypeDescStrKey": "ST:99931",
     "NameStrKey": "ST:234678",
     "SkillDescStrKey": "ST:234810"
-  },
-  {
-    "ID": 61203130,
-    "VersionTag": 68,
-    "CanBeATrigerSrc": true,
-    "SkillFuncType": "SkillFuncType_HomologySkillAsParentShow",
-    "FuncParams": [
-      61203131,
-      61203132,
-      61203133
-    ],
-    "DefendSubSrc": 1,
-    "DefendSubConvertRatio": 10000,
-    "ActorSign": "ActorSign_None",
-    "SkillTargetMax": -1,
-    "DisperseTargetMax": -1,
-    "CastWeight": 25,
-    "AISkillCastType": "AISkillCastType_Normal",
-    "CameraFocusType": "CameraFocusType_Target",
-    "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/EXSkill_1948.png@EXSkill_1948",
-    "DimIcon": "Assets/GameProject/RuntimeAssets/UI/DynamicUIAtlas/SkillIconAtlas/Skill_0012_2.png@Skill_0012_2",
-    "SkillCD": 3,
-    "SkillPointsCost": 2,
-    "SkillFlag": 2055,
-    "SkillGroupSet": 212,
-    "BattlePower": 401,
-    "SkillTypeDescStrKey": "ST:99934",
-    "NameStrKey": "ST:259820",
-    "SkillDescStrKey": "ST:260107"
   }
 ]

@@ -14,10 +14,10 @@ public class DestinyCharacterGetTotalRwdNetTask : NetWorkTaskBase
 
 	private int m_RwdTotalLvID;
 
-	public DestinyCharacterGetTotalRwdNetTask(int _1, int _1)
+	public DestinyCharacterGetTotalRwdNetTask(int p1, int p2)
 	{
-		m_ChrID = _1;
-		m_RwdTotalLvID = _1;
+		m_ChrID = p1;
+		m_RwdTotalLvID = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -35,11 +35,11 @@ public class DestinyCharacterGetTotalRwdNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCharacterTotalLevelRewardAck(int _1, int _1, int _1, List<BagItem> _1)
+	private void OnCharacterTotalLevelRewardAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
 		if (EventOnGetCharacterRwdTotalLvRewardAck != null)
 		{
-			EventOnGetCharacterRwdTotalLvRewardAck(_1, _1, _1, _1);
+			EventOnGetCharacterRwdTotalLvRewardAck(p1, p2, p3, p4);
 		}
 		Stop();
 	}

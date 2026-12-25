@@ -61,12 +61,12 @@ public sealed class ProAddCurrencyRule : IMessage<ProAddCurrencyRule>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProAddCurrencyRule(ProAddCurrencyRule _1)
+	public ProAddCurrencyRule(ProAddCurrencyRule p1)
 		: this()
 	{
-		Currency_ = _1.Currency_;
-		CanExceedDailyLimit_ = _1.CanExceedDailyLimit_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Currency_ = p1.Currency_;
+		CanExceedDailyLimit_ = p1.CanExceedDailyLimit_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProAddCurrencyRule : IMessage<ProAddCurrencyRule>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProAddCurrencyRule);
+		return Equals(p1 as ProAddCurrencyRule);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProAddCurrencyRule _1)
+	public bool Equals(ProAddCurrencyRule p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Currency != _1.Currency)
+		if (Currency != p1.Currency)
 		{
 			return false;
 		}
-		if (CanExceedDailyLimit != _1.CanExceedDailyLimit)
+		if (CanExceedDailyLimit != p1.CanExceedDailyLimit)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProAddCurrencyRule : IMessage<ProAddCurrencyRule>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Currency != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Currency);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Currency);
 		}
 		if (CanExceedDailyLimit)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(CanExceedDailyLimit);
+			p1.WriteRawTag(16);
+			p1.WriteBool(CanExceedDailyLimit);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProAddCurrencyRule : IMessage<ProAddCurrencyRule>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProAddCurrencyRule _1)
+	public void MergeFrom(ProAddCurrencyRule p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Currency != 0)
+			if (p1.Currency != 0)
 			{
-				Currency = _1.Currency;
+				Currency = p1.Currency;
 			}
-			if (_1.CanExceedDailyLimit)
+			if (p1.CanExceedDailyLimit)
 			{
-				CanExceedDailyLimit = _1.CanExceedDailyLimit;
+				CanExceedDailyLimit = p1.CanExceedDailyLimit;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Currency = _1.ReadInt32();
+				Currency = p1.ReadInt32();
 				break;
 			case 16u:
-				CanExceedDailyLimit = _1.ReadBool();
+				CanExceedDailyLimit = p1.ReadBool();
 				break;
 			}
 		}

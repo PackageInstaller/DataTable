@@ -63,13 +63,13 @@ public sealed class ProFengShenActorInfo : IMessage<ProFengShenActorInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProFengShenActorInfo(ProFengShenActorInfo _1)
+	public ProFengShenActorInfo(ProFengShenActorInfo p1)
 		: this()
 	{
-		CharId_ = _1.CharId_;
-		Skills_ = _1.Skills_.Clone();
-		PassiveSkills_ = _1.PassiveSkills_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharId_ = p1.CharId_;
+		Skills_ = p1.Skills_.Clone();
+		PassiveSkills_ = p1.PassiveSkills_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ProFengShenActorInfo : IMessage<ProFengShenActorInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFengShenActorInfo);
+		return Equals(p1 as ProFengShenActorInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFengShenActorInfo _1)
+	public bool Equals(ProFengShenActorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (!Skills_.Equals(_1.Skills_))
+		if (!Skills_.Equals(p1.Skills_))
 		{
 			return false;
 		}
-		if (!PassiveSkills_.Equals(_1.PassiveSkills_))
+		if (!PassiveSkills_.Equals(p1.PassiveSkills_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ProFengShenActorInfo : IMessage<ProFengShenActorInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharId);
 		}
-		Skills_.WriteTo(_1, _repeated_Skills_codec);
-		PassiveSkills_.WriteTo(_1, _repeated_PassiveSkills_codec);
+		Skills_.WriteTo(p1, _repeated_Skills_codec);
+		PassiveSkills_.WriteTo(p1, _repeated_PassiveSkills_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,41 +167,41 @@ public sealed class ProFengShenActorInfo : IMessage<ProFengShenActorInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFengShenActorInfo _1)
+	public void MergeFrom(ProFengShenActorInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			Skills_.Add(_1.Skills_);
-			PassiveSkills_.Add(_1.PassiveSkills_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Skills_.Add(p1.Skills_);
+			PassiveSkills_.Add(p1.PassiveSkills_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				Skills_.AddEntriesFrom(_1, _repeated_Skills_codec);
+				Skills_.AddEntriesFrom(p1, _repeated_Skills_codec);
 				break;
 			case 24u:
 			case 26u:
-				PassiveSkills_.AddEntriesFrom(_1, _repeated_PassiveSkills_codec);
+				PassiveSkills_.AddEntriesFrom(p1, _repeated_PassiveSkills_codec);
 				break;
 			}
 		}

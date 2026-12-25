@@ -42,19 +42,19 @@ public class BotGameBattleDamageRewardPreviewUIController : UIControllerBase
 		});
 	}
 
-	public void ShowUI(List<BotBattleRewardInfo> _1, long _1 = 0L)
+	public void ShowUI(List<BotBattleRewardInfo> p1, long p2 = 0L)
 	{
-		m_damageAchievementCtrl.FillItems(_1, _1);
+		m_damageAchievementCtrl.FillItems(p1, p2);
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void Close(Action _1 = null)
+	public void Close(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}

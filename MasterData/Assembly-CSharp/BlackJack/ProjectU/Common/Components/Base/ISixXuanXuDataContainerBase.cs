@@ -4,51 +4,51 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ISixXuanXuDataContainerBase
 {
-	SixXuanXuEntryInfo _0024whE(int _1);
+	SixXuanXuEntryInfo _0024MIE(int p1);
 
-	bool _0024WhE(int _1);
+	bool _0024nIE(int p1);
 
-	IEnumerable<SixXuanXuEntryInfo> _0024xhE();
+	IEnumerable<SixXuanXuEntryInfo> _0024NIE();
 
-	bool _0024XhE(int _1);
+	bool _0024oIE(int p1);
 
-	SixXuanXuLevelRecordInfo _0024yhE(int _1, int _1);
+	SixXuanXuLevelRecordInfo _0024OIE(int p1, int p2);
 
-	bool _0024YhE(int _1, int _1);
+	bool _0024pIE(int p1, int p2);
 
-	bool _0024zhE(int _1, int _1);
+	bool _0024PIE(int p1, int p2);
 
-	void _0024ZhE(int _1, int _1);
+	void _0024qIE(int p1, int p2);
 
-	void _0024aHE(int _1, int _1, SixXuanXuChallengeRecordInfo _1);
+	void _0024QIE(int p1, int p2, SixXuanXuChallengeRecordInfo p3);
 
-	void _0024AHE(int _1, int _1);
+	void _0024rIE(int p1, int p2);
 
-	void _0024bHE(int _1, SixXuanXuLevelRecordInfo _1);
+	void _0024RIE(int p1, SixXuanXuLevelRecordInfo p2);
 
-	void _0024BHE(int _1, IEnumerable<int> _1);
+	void _0024sIE(int p1, IEnumerable<int> p2);
 
-	bool _0024cHE(int _1, int _1);
+	bool _0024SIE(int p1, int p2);
 
-	List<int> _0024CHE(int _1);
+	List<int> _0024tIE(int p1);
 
-	void _0024dHE(int _1, IEnumerable<int> _1);
+	void _0024TIE(int p1, IEnumerable<int> p2);
 
-	bool _0024DHE(IEnumerable<int> _1);
+	bool _0024uIE(IEnumerable<int> p1);
 
-	void _0024eHE(int _1, IEnumerable<int> _1);
+	void _0024UIE(int p1, IEnumerable<int> p2);
 
-	void _0024EHE(int _1, int _1);
+	void _0024vIE(int p1, int p2);
 
-	int _0024fHE(int _1);
+	int _0024VIE(int p1);
 
-	int _0024FHE(int _1);
+	int _0024wIE(int p1);
 
-	IEnumerable<int> _0024gHE(int _1);
+	IEnumerable<int> _0024WIE(int p1);
 
-	HashSet<int> _0024GHE(int _1, int _1);
+	HashSet<int> _0024xIE(int p1, int p2);
 
-	Dictionary<int, SixXuanXuChallengeRecordInfo> _0024hHE(int _1);
+	Dictionary<int, SixXuanXuChallengeRecordInfo> _0024XIE(int p1);
 
-	void _0024HHE(int _1);
+	void _0024yIE(int p1);
 }

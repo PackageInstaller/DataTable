@@ -89,52 +89,52 @@ public sealed class ConfigDataSoulSuhunMaterialReplaceInfo : IMessage<ConfigData
 		}
 	}
 
-	public static void Init(ConfigDataSoulSuhunMaterialReplaceInfo _1)
+	public static void Init(ConfigDataSoulSuhunMaterialReplaceInfo p1)
 	{
 		if (m_templateDic == null)
 		{
 			m_templateDic = new Dictionary<int, Dictionary<int, List<ConfigDataSoulSuhunMaterialReplaceInfo>>>();
 		}
-		foreach (int templateId in _1.TemplateIdList)
+		foreach (int templateId in p1.TemplateIdList)
 		{
 			if (!m_templateDic.TryGetValue(templateId, out var value))
 			{
 				value = new Dictionary<int, List<ConfigDataSoulSuhunMaterialReplaceInfo>>();
 				m_templateDic.Add(templateId, value);
 			}
-			if (!value.TryGetValue(_1.ReplaceItemId, out var value2))
+			if (!value.TryGetValue(p1.ReplaceItemId, out var value2))
 			{
 				value2 = new List<ConfigDataSoulSuhunMaterialReplaceInfo>();
-				value.Add(_1.ReplaceItemId, value2);
+				value.Add(p1.ReplaceItemId, value2);
 			}
-			value2.Add(_1);
+			value2.Add(p1);
 			value2.Sort((ConfigDataSoulSuhunMaterialReplaceInfo configDataSoulSuhunMaterialReplaceInfo2, ConfigDataSoulSuhunMaterialReplaceInfo configDataSoulSuhunMaterialReplaceInfo) => configDataSoulSuhunMaterialReplaceInfo.Priority - configDataSoulSuhunMaterialReplaceInfo2.Priority);
 		}
 	}
 
-	public static IEnumerable<ConfigDataSoulSuhunMaterialReplaceInfo> GetAllMaterialReplaceInfos(int _1, int _1)
+	public static IEnumerable<ConfigDataSoulSuhunMaterialReplaceInfo> GetAllMaterialReplaceInfos(int p1, int p2)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataSoulSuhunMaterialReplaceInfo();
 		if (m_templateDic == null)
 		{
 			return null;
 		}
-		if (!m_templateDic.TryGetValue(_1, out var value))
+		if (!m_templateDic.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
-		value.TryGetValue(_1, out var value2);
+		value.TryGetValue(p2, out var value2);
 		return value2;
 	}
 
-	public static Dictionary<int, List<ConfigDataSoulSuhunMaterialReplaceInfo>> GetAllMaterialReplaceInfos(int _1)
+	public static Dictionary<int, List<ConfigDataSoulSuhunMaterialReplaceInfo>> GetAllMaterialReplaceInfos(int p1)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataSoulSuhunMaterialReplaceInfo();
 		if (m_templateDic == null)
 		{
 			return null;
 		}
-		if (!m_templateDic.TryGetValue(_1, out var value))
+		if (!m_templateDic.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
@@ -153,14 +153,14 @@ public sealed class ConfigDataSoulSuhunMaterialReplaceInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSoulSuhunMaterialReplaceInfo(ConfigDataSoulSuhunMaterialReplaceInfo _1)
+	public ConfigDataSoulSuhunMaterialReplaceInfo(ConfigDataSoulSuhunMaterialReplaceInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TemplateIdList_ = _1.TemplateIdList_.Clone();
-		ReplaceItemId_ = _1.ReplaceItemId_;
-		Priority_ = _1.Priority_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TemplateIdList_ = p1.TemplateIdList_.Clone();
+		ReplaceItemId_ = p1.ReplaceItemId_;
+		Priority_ = p1.Priority_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -170,39 +170,39 @@ public sealed class ConfigDataSoulSuhunMaterialReplaceInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSoulSuhunMaterialReplaceInfo);
+		return Equals(p1 as ConfigDataSoulSuhunMaterialReplaceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSoulSuhunMaterialReplaceInfo _1)
+	public bool Equals(ConfigDataSoulSuhunMaterialReplaceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!TemplateIdList_.Equals(_1.TemplateIdList_))
+		if (!TemplateIdList_.Equals(p1.TemplateIdList_))
 		{
 			return false;
 		}
-		if (ReplaceItemId != _1.ReplaceItemId)
+		if (ReplaceItemId != p1.ReplaceItemId)
 		{
 			return false;
 		}
-		if (Priority != _1.Priority)
+		if (Priority != p1.Priority)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -236,27 +236,27 @@ public sealed class ConfigDataSoulSuhunMaterialReplaceInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		TemplateIdList_.WriteTo(_1, _repeated_TemplateIdList_codec);
+		TemplateIdList_.WriteTo(p1, _repeated_TemplateIdList_codec);
 		if (ReplaceItemId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ReplaceItemId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ReplaceItemId);
 		}
 		if (Priority != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Priority);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Priority);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -285,20 +285,20 @@ public sealed class ConfigDataSoulSuhunMaterialReplaceInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSoulSuhunMaterialReplaceInfo _1)
+	public void MergeFrom(ConfigDataSoulSuhunMaterialReplaceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (TemplateIdList_ == CommonFields.DefaultInts)
 		{
 			TemplateIdList_ = CommonFields.TempInts;
-			TemplateIdList_.Add(_1.TemplateIdList_);
+			TemplateIdList_.Add(p1.TemplateIdList_);
 			if (TemplateIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -310,39 +310,39 @@ public sealed class ConfigDataSoulSuhunMaterialReplaceInfo : IMessage<ConfigData
 		}
 		else
 		{
-			TemplateIdList_.Add(_1.TemplateIdList_);
+			TemplateIdList_.Add(p1.TemplateIdList_);
 		}
-		if (_1.ReplaceItemId != 0)
+		if (p1.ReplaceItemId != 0)
 		{
-			ReplaceItemId = _1.ReplaceItemId;
+			ReplaceItemId = p1.ReplaceItemId;
 		}
-		if (_1.Priority != 0)
+		if (p1.Priority != 0)
 		{
-			Priority = _1.Priority;
+			Priority = p1.Priority;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (TemplateIdList_ == CommonFields.DefaultInts)
 				{
 					TemplateIdList_ = CommonFields.TempInts;
-					TemplateIdList_.AddEntriesFrom(_1, _repeated_TemplateIdList_codec);
+					TemplateIdList_.AddEntriesFrom(p1, _repeated_TemplateIdList_codec);
 					if (TemplateIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -354,14 +354,14 @@ public sealed class ConfigDataSoulSuhunMaterialReplaceInfo : IMessage<ConfigData
 				}
 				else
 				{
-					TemplateIdList_.AddEntriesFrom(_1, _repeated_TemplateIdList_codec);
+					TemplateIdList_.AddEntriesFrom(p1, _repeated_TemplateIdList_codec);
 				}
 				break;
 			case 32u:
-				ReplaceItemId = _1.ReadInt32();
+				ReplaceItemId = p1.ReadInt32();
 				break;
 			case 40u:
-				Priority = _1.ReadInt32();
+				Priority = p1.ReadInt32();
 				break;
 			}
 		}

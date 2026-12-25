@@ -41,17 +41,17 @@ public sealed class SoulMergeResItem : UIControllerBase
 	[AutoBind("./Item/PropItem", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_itemProtype;
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_goSel.SetActiveSafely(_1);
+		m_goSel.SetActiveSafely(p1);
 	}
 
-	public void ShowSoul(SoulItemInfo _1, SoulItemInfo _1)
+	public void ShowSoul(SoulItemInfo p1, SoulItemInfo p2)
 	{
 		m_stateCtrl.SetToUIStateExtra("Show");
-		bool flag = _1 == _1;
+		bool flag = p1 == p2;
 		m_stateItemCtrl.SetToUIStateExtra(flag ? "New" : "Old");
-		soulInstanceID = _1.InstanceId;
+		soulInstanceID = p1.InstanceId;
 		CommonItemIconUIController commonItemIconUIController = null;
 		if (m_goSoulIconRoot.transform.childCount == 0)
 		{
@@ -65,23 +65,23 @@ public sealed class SoulMergeResItem : UIControllerBase
 		}
 		if (commonItemIconUIController != null)
 		{
-			commonItemIconUIController.SetItemInfo(_1, false);
+			commonItemIconUIController.SetItemInfo(p1, p2: false);
 		}
 		m_propItems.ClearItem();
-		if (_1.AdvanceProperties != null)
+		if (p1.AdvanceProperties != null)
 		{
 			int i;
-			for (i = 0; i < _1.AdvanceProperties.Count; i++)
+			for (i = 0; i < p1.AdvanceProperties.Count; i++)
 			{
 				PropertyItemMergeCtrl propertyItemMergeCtrl = m_propItems.CreateItem();
-				propertyItemMergeCtrl.ShowProp(_1.AdvanceProperties.get_Item(i).Id, 0);
-				if (!flag && _1.AdvanceProperties.Find((CommonPropertyInfo commonPropertyInfo) => commonPropertyInfo.Id == _1.AdvanceProperties.get_Item(i).Id) == null)
+				propertyItemMergeCtrl.ShowProp(p1.AdvanceProperties.get_Item(i).Id, 0);
+				if (!flag && p2.AdvanceProperties.Find((CommonPropertyInfo commonPropertyInfo) => commonPropertyInfo.Id == p1.AdvanceProperties.get_Item(i).Id) == null)
 				{
 					propertyItemMergeCtrl.SetGreyState();
 				}
 			}
 		}
-		m_txtName.SetTextSafely(ConfigDataUtils._0024MGb(_1.ItemConfig.ItemNameStrKey));
+		m_txtName.SetTextSafely(ConfigDataUtils._0024Shb(p1.ItemConfig.ItemNameStrKey));
 	}
 
 	protected override void OnBindFiledsCompleted()

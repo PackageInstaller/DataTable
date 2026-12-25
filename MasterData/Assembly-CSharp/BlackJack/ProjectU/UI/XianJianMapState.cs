@@ -20,10 +20,10 @@ public class XianJianMapState : MapBaseState
 		m_state = WorldMapOrEnterBattleState.XianJianMap;
 	}
 
-	public void SetEnterMapParam(bool _1, Action _1)
+	public void SetEnterMapParam(bool p1, Action p2)
 	{
-		m_stopLoading = _1;
-		m_enterEndAction = _1;
+		m_stopLoading = p1;
+		m_enterEndAction = p2;
 	}
 
 	public override void OnEnter()
@@ -36,7 +36,7 @@ public class XianJianMapState : MapBaseState
 			return;
 		}
 		StopPreScene();
-		Singleton<HappeningManager>.Instance.ChangeWorldMap(num, WorldMapPipeType.MapChange, delegate
+		Singleton<HappeningManager>.Instance.ChangeWorldMap(num, WorldMapPipeType.MapChange, (WorldMapPipeType p1) =>
 		{
 			StopPreScene();
 			m_corutineHelper.StartCorutine(OnLoadWorldMapCortine());
@@ -71,11 +71,11 @@ public class XianJianMapState : MapBaseState
 
 	private IEnumerator LoadPreUI()
 	{
-		LoadingUITask loadingUITask = LoadingUITask.StartLoadingUITask(LoadingType.Normal);
-		yield return WaitUITask._0024Etb(loadingUITask, WaitUITaskNtfType.LoadComplete);
+		LoadingUITask p = LoadingUITask.StartLoadingUITask(LoadingType.Normal);
+		yield return WaitUITask._0024mTb(p, WaitUITaskNtfType.LoadComplete);
 		yield return new WaitSeconds(1.1f);
-		GuideUITask guideUITask = GuideUITask.StartTask(null);
-		yield return WaitUITask._0024Etb(guideUITask, WaitUITaskNtfType.LoadComplete);
+		GuideUITask p2 = GuideUITask.StartTask(null);
+		yield return WaitUITask._0024mTb(p2, WaitUITaskNtfType.LoadComplete);
 	}
 
 	private IEnumerator LoadXianJianScene()
@@ -84,15 +84,15 @@ public class XianJianMapState : MapBaseState
 		if (XianJianMapTask.Instance() == null)
 		{
 			sceMapTask = XianJianMapTask.StartTask();
-			yield return WaitSceneTask._0024itb(sceMapTask, WaitUITaskNtfType.LoadComplete);
+			yield return WaitSceneTask._0024PTb(sceMapTask, WaitUITaskNtfType.LoadComplete);
 		}
 		else
 		{
 			sceMapTask = XianJianMapTask.StartTask();
 		}
 		yield return 1;
-		XianJianMapUITask xianJianMapUITask = sceMapTask.StartXianJianMapUITask();
-		yield return WaitUITask._0024Etb(xianJianMapUITask, WaitUITaskNtfType.LoadComplete);
+		XianJianMapUITask p = sceMapTask.StartXianJianMapUITask();
+		yield return WaitUITask._0024mTb(p, WaitUITaskNtfType.LoadComplete);
 		sceMapTask.EnterWorldMapNextStep();
 		yield return 1;
 		if (m_stopLoading)

@@ -56,17 +56,17 @@ public class CampCharacterDreamSeal : CampCharacter
 		{
 			componentInChildren.enabled = false;
 		}
-		RefreshState(_1: true);
+		RefreshState(p1: true);
 		m_fShowUITimer = 0f;
-		PlayerContext.GamePlayer._0024kOd(OnItemGet, ItemType.ItemType_Material, 0);
-		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMap_OnPetChg, WorldPetChg);
+		PlayerContext.GamePlayer._0024mPd(OnItemGet, ItemType.ItemType_Material, 0);
+		Singleton<EventManager>.Instance._0024wob(EventID.WorldMap_OnPetChg, WorldPetChg);
 	}
 
 	public override void Destroy()
 	{
 		base.Destroy();
-		PlayerContext.GamePlayer._0024KOd(OnItemGet, ItemType.ItemType_Material, 0);
-		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMap_OnPetChg, WorldPetChg);
+		PlayerContext.GamePlayer._0024MPd(OnItemGet, ItemType.ItemType_Material, 0);
+		Singleton<EventManager>.Instance._0024Yob(EventID.WorldMap_OnPetChg, WorldPetChg);
 		DestroyPetModel();
 	}
 
@@ -89,16 +89,16 @@ public class CampCharacterDreamSeal : CampCharacter
 		}
 	}
 
-	public override bool CreateCharacter(ConfigDataCharacterRefreshInCamp _1, ConfigDataCharacterInCamp _1, bool _1)
+	public override bool CreateCharacter(ConfigDataCharacterRefreshInCamp p1, ConfigDataCharacterInCamp p2, bool p3)
 	{
-		bool result = base.CreateCharacter(_1, _1, _1);
+		bool result = base.CreateCharacter(p1, p2, p3);
 		CreateModelByPet();
 		return result;
 	}
 
 	public void CreateModelByPet()
 	{
-		int num = PlayerContext.GamePlayer._0024JID();
+		int num = PlayerContext.GamePlayer._0024LJD();
 		if (num > 0 && num != ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DefaultPetId))
 		{
 			ConfigDataPetInfo configDataPetInfo = ConfigDataLoader.Instance.GetConfigDataPetInfo(num);
@@ -133,10 +133,10 @@ public class CampCharacterDreamSeal : CampCharacter
 		}
 		if (ChrObj != null)
 		{
-			ChrObj.SetActiveSafely(_1: true);
+			ChrObj.SetActiveSafely(p2: true);
 		}
 		m_bcharState = true;
-		if (!SwitchModel(false, false))
+		if (!SwitchModel(p1: false))
 		{
 			RefreshModelHudRoot();
 		}
@@ -185,23 +185,23 @@ public class CampCharacterDreamSeal : CampCharacter
 		}
 	}
 
-	public override void Show(bool _1)
+	public override void Show(bool p1)
 	{
 		if (m_replaceModel == null)
 		{
-			base.Show(_1);
+			base.Show(p1);
 			return;
 		}
-		ChrObj.SetActiveSafely(_1: false);
+		ChrObj.SetActiveSafely(p2: false);
 		bool activeSelf = m_replaceModel.gameObject.activeSelf;
-		m_replaceModel.SetActiveSafely(_1);
-		if ((activeSelf != _1) & _1)
+		m_replaceModel.SetActiveSafely(p1);
+		if ((activeSelf != p1) & p1)
 		{
-			PlayAnimation(m_chrParent.StayAnimation, _1: false);
+			PlayAnimation(m_chrParent.StayAnimation, p2: false);
 		}
 		if (Hud != null)
 		{
-			Hud.SetActiveSafely(_1);
+			Hud.SetActiveSafely(p1);
 		}
 	}
 
@@ -214,18 +214,18 @@ public class CampCharacterDreamSeal : CampCharacter
 		return m_replaceModel.GetComponent<Animator>();
 	}
 
-	private void OnItemGet(BagItem _1)
+	private void OnItemGet(BagItem p1)
 	{
-		RefreshState(_1: false);
+		RefreshState(p1: false);
 	}
 
 	public override void OnInteraction()
 	{
-		if (!CampMapTask.Instance.CanInteractionWithScene(_1: true))
+		if (!CampMapTask.Instance.CanInteractionWithScene(p1: true))
 		{
 			return;
 		}
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Halloween, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Halloween, p2: false))
 		{
 			base.OnInteraction();
 			return;
@@ -247,10 +247,10 @@ public class CampCharacterDreamSeal : CampCharacter
 	{
 		if (m_replaceModel != null)
 		{
-			CampMapTask.Instance.LockInteraction(_1: true);
-			UIManager.Instance.GlobalUIInputEnable(s_strUILockName, _1: false);
+			CampMapTask.Instance.LockInteraction(p1: true);
+			UIManager.Instance.GlobalUIInputEnable(s_strUILockName, p2: false);
 			m_fShowUITimer = 0.5f;
-			SwitchModel(true, true);
+			SwitchModel(p1: true, p2: true);
 			m_ActionOnEndChangeMdl = OpenDlgListTask;
 		}
 		else
@@ -259,44 +259,44 @@ public class CampCharacterDreamSeal : CampCharacter
 		}
 	}
 
-	public override void OnDlgSelectRet(int _1)
+	public override void OnDlgSelectRet(int p1)
 	{
 		m_icharStateSwitch = 0;
-		OnSelectOpe(_1);
+		OnSelectOpe(p1);
 		if (m_icharStateSwitch >= 0)
 		{
 			SwitchModel(m_icharStateSwitch != 0);
 		}
 	}
 
-	public override void StartOpeDialog(int _1)
+	public override void StartOpeDialog(int p1)
 	{
-		if (SwitchModel(true, true))
+		if (SwitchModel(p1: true, p2: true))
 		{
-			CampMapTask.Instance.LockInteraction(_1: true);
-			UIManager.Instance.GlobalUIInputEnable(s_strUILockName, _1: false);
+			CampMapTask.Instance.LockInteraction(p1: true);
+			UIManager.Instance.GlobalUIInputEnable(s_strUILockName, p2: false);
 			m_fShowUITimer = 0.5f;
 			m_ActionOnEndChangeMdl = () =>
 			{
-				OpenDlg(_1);
+				OpenDlg(p1);
 			};
 		}
 		else
 		{
-			OpenDlg(_1);
+			OpenDlg(p1);
 		}
 		m_icharStateSwitch = -1;
 	}
 
-	public void OpenDlg(int _1)
+	public void OpenDlg(int p1)
 	{
-		DialogUITask.StartDialogUITask(_1, DialogCallType.Normal, OnDlgEnd);
+		DialogUITask.StartDialogUITask(p1, DialogCallType.Normal, OnDlgEnd);
 	}
 
-	public void OnDlgEnd(int _1)
+	public void OnDlgEnd(int p1)
 	{
-		SwitchModel(false, true);
-		OnOperationEnd(_1);
+		SwitchModel(p1: false, p2: true);
+		OnOperationEnd(p1);
 	}
 
 	public void OpenDlgListTask()
@@ -308,10 +308,10 @@ public class CampCharacterDreamSeal : CampCharacter
 	{
 		if (m_replaceModel != null)
 		{
-			CampMapTask.Instance.LockInteraction(_1: true);
-			UIManager.Instance.GlobalUIInputEnable(s_strUILockName, _1: false);
+			CampMapTask.Instance.LockInteraction(p1: true);
+			UIManager.Instance.GlobalUIInputEnable(s_strUILockName, p2: false);
 			m_fShowUITimer = 0.5f;
-			SwitchModel(true, true);
+			SwitchModel(p1: true, p2: true);
 			m_ActionOnEndChangeMdl = OpenDreamSealUI;
 		}
 		else
@@ -329,46 +329,46 @@ public class CampCharacterDreamSeal : CampCharacter
 			{
 				componentInChildren.enabled = false;
 			}
-			SwitchModel(false, true);
+			SwitchModel(p1: false, p2: true);
 		});
 	}
 
-	public bool SwitchModel(bool _1, bool _1 = false)
+	public bool SwitchModel(bool p1, bool p2 = false)
 	{
 		if (m_replaceModel == null)
 		{
 			return false;
 		}
-		if (m_bcharState == _1)
+		if (m_bcharState == p1)
 		{
 			return false;
 		}
-		m_bcharState = _1;
-		if (_1)
+		m_bcharState = p1;
+		if (p2)
 		{
-			m_goSfx.SetActiveSafely(_1: false);
-			m_chrParent.StartCoroutine(CoSwitchModle(_1));
+			m_goSfx.SetActiveSafely(p2: false);
+			m_chrParent.StartCoroutine(CoSwitchModle(p1));
 		}
 		else
 		{
-			m_goSfx.SetActiveSafely(_1: false);
+			m_goSfx.SetActiveSafely(p2: false);
 			if (ChrObj != null)
 			{
-				ChrObj.SetActiveSafely(_1);
+				ChrObj.SetActiveSafely(p1);
 			}
 			if (m_replaceModel != null)
 			{
-				m_replaceModel.SetActive(!_1);
+				m_replaceModel.SetActive(!p1);
 			}
-			PlayAnimation(null, _1: false);
+			PlayAnimation(null, p2: false);
 			RefreshModelHudRoot();
 		}
 		return true;
 	}
 
-	private IEnumerator CoSwitchModle(bool _1)
+	private IEnumerator CoSwitchModle(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			if (m_replaceModel != null)
 			{
@@ -377,14 +377,14 @@ public class CampCharacterDreamSeal : CampCharacter
 		}
 		else if (ChrObj != null)
 		{
-			ChrObj.SetActiveSafely(_1: false);
+			ChrObj.SetActiveSafely(p2: false);
 		}
 		if (m_goSfx != null)
 		{
-			m_goSfx.SetActiveSafely(_1: true);
+			m_goSfx.SetActiveSafely(p2: true);
 		}
 		yield return new WaitForSeconds(0.3f);
-		if (!_1)
+		if (!p1)
 		{
 			if (m_replaceModel != null)
 			{
@@ -393,9 +393,9 @@ public class CampCharacterDreamSeal : CampCharacter
 		}
 		else if (ChrObj != null)
 		{
-			ChrObj.SetActiveSafely(_1: true);
+			ChrObj.SetActiveSafely(p2: true);
 		}
-		PlayAnimation(null, _1: false);
+		PlayAnimation(null, p2: false);
 		RefreshModelHudRoot();
 	}
 
@@ -421,7 +421,7 @@ public class CampCharacterDreamSeal : CampCharacter
 		}
 		foreach (KeyValuePair<int, ConfigDataHalloweenLevel> item in ConfigDataLoader.Instance.GetAllConfigDataHalloweenLevel())
 		{
-			if (!PlayerContext.GamePlayer._0024uxd().Contains(item.Value.ID) && PlayerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_Material, item.Value.NeedItemId) != null)
+			if (!PlayerContext.GamePlayer._0024wyd().Contains(item.Value.ID) && PlayerContext.GamePlayer._0024liD<BagItem>(ItemType.ItemType_Material, item.Value.NeedItemId) != null)
 			{
 				return true;
 			}
@@ -429,24 +429,24 @@ public class CampCharacterDreamSeal : CampCharacter
 		return false;
 	}
 
-	public override void Update(float _1)
+	public override void Update(float p1)
 	{
-		base.Update(_1);
-		m_fRefreshTimer += _1;
+		base.Update(p1);
+		m_fRefreshTimer += p1;
 		if (m_fRefreshTimer > 5f)
 		{
-			RefreshState(_1: false);
+			RefreshState(p1: false);
 			m_fRefreshTimer = 0f;
 		}
 		if (!(m_fShowUITimer > 0f))
 		{
 			return;
 		}
-		m_fShowUITimer -= _1;
+		m_fShowUITimer -= p1;
 		if (m_fShowUITimer <= 0f)
 		{
-			UIManager.Instance.GlobalUIInputEnable(s_strUILockName, _1: true);
-			CampMapTask.Instance.LockInteraction(_1: false);
+			UIManager.Instance.GlobalUIInputEnable(s_strUILockName, p2: true);
+			CampMapTask.Instance.LockInteraction(p1: false);
 			if (m_ActionOnEndChangeMdl != null)
 			{
 				m_ActionOnEndChangeMdl();
@@ -454,10 +454,10 @@ public class CampCharacterDreamSeal : CampCharacter
 		}
 	}
 
-	public void RefreshState(bool _1)
+	public void RefreshState(bool p1)
 	{
 		bool flag = CheckHasActiveDreamLevel();
-		if (_1 || flag != m_bcurActiveState)
+		if (p1 || flag != m_bcurActiveState)
 		{
 			if (flag)
 			{
@@ -470,7 +470,7 @@ public class CampCharacterDreamSeal : CampCharacter
 			if (m_hudUI != null)
 			{
 				m_hudUI.UpdateDialogHud();
-				m_hudUI.StartShow(_1: false);
+				m_hudUI.StartShow(p1: false);
 			}
 		}
 	}

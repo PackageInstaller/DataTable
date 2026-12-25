@@ -9,43 +9,43 @@ namespace BlackJack.ProjectU.Common;
 public class PVPLobbyRoomBaseInfo
 {
 	[CompilerGenerated]
-	private int _0024qnA;
+	private int _0024jNA;
 
 	[CompilerGenerated]
-	private ulong _0024QnA;
+	private ulong _0024JNA;
 
 	[CompilerGenerated]
-	private ulong _0024rnA;
+	private ulong _0024kNA;
 
 	[CompilerGenerated]
-	private PVPLobbyRoomInitInfo _0024RnA;
+	private PVPLobbyRoomInitInfo _0024KNA;
 
 	[CompilerGenerated]
-	private PVPLobbyRoomState _0024snA;
+	private PVPLobbyRoomState _0024lNA;
 
 	public Dictionary<string, PVPLobbyRoomPlayerBaseInfo> PlayerInfos = new Dictionary<string, PVPLobbyRoomPlayerBaseInfo>();
 
 	[CompilerGenerated]
-	private string _0024SnA;
+	private string _0024LNA;
 
 	public Dictionary<string, bool> PlayerState = new Dictionary<string, bool>();
 
 	public List<string> DisconnectUserIds = new List<string>();
 
 	[CompilerGenerated]
-	private DateTime _0024tnA;
+	private DateTime _0024mNA;
 
 	public int RoomId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024qnA;
+			return _0024jNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qnA = value;
+			_0024jNA = value;
 		}
 	}
 
@@ -54,12 +54,12 @@ public class PVPLobbyRoomBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QnA;
+			return _0024JNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QnA = value;
+			_0024JNA = value;
 		}
 	}
 
@@ -68,12 +68,12 @@ public class PVPLobbyRoomBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rnA;
+			return _0024kNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rnA = value;
+			_0024kNA = value;
 		}
 	}
 
@@ -82,12 +82,12 @@ public class PVPLobbyRoomBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RnA;
+			return _0024KNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RnA = value;
+			_0024KNA = value;
 		}
 	}
 
@@ -96,12 +96,12 @@ public class PVPLobbyRoomBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024snA;
+			return _0024lNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024snA = value;
+			_0024lNA = value;
 		}
 	}
 
@@ -110,12 +110,12 @@ public class PVPLobbyRoomBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SnA;
+			return _0024LNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SnA = value;
+			_0024LNA = value;
 		}
 	}
 
@@ -124,12 +124,12 @@ public class PVPLobbyRoomBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tnA;
+			return _0024mNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tnA = value;
+			_0024mNA = value;
 		}
 	}
 
@@ -141,11 +141,11 @@ public class PVPLobbyRoomBaseInfo
 		HostUserId = "";
 	}
 
-	public Dictionary<string, object> _0024jkb(string _1)
+	public Dictionary<string, object> _0024pKb(string p1)
 	{
 		Dictionary<string, object> dictionary = new Dictionary<string, object>();
 		dictionary.set_Item("rank", (object)InitInfo.DanAtLeast);
-		switch (InitInfo._0024ikb())
+		switch (InitInfo._0024oKb())
 		{
 		case PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus:
 			dictionary.set_Item("mode", (object)2);
@@ -172,33 +172,33 @@ public class PVPLobbyRoomBaseInfo
 		value = 0;
 		InitInfo.GameInitParams.TryGetValue(GameInitParamType.PVPLobby_RoundNumMax, out value);
 		dictionary.set_Item("rounds", (object)value);
-		dictionary.set_Item("chanllenger", (object)((HostUserId == _1) ? 1 : 0));
+		dictionary.set_Item("chanllenger", (object)((HostUserId == p1) ? 1 : 0));
 		dictionary.set_Item("ignorecharids", (object)InitInfo.IgnoreCharIds.ToList());
 		return dictionary;
 	}
 
-	public void _0024Jkb(PVPLobbyRoomPlayerBaseInfo _1, bool _1)
+	public void _0024PKb(PVPLobbyRoomPlayerBaseInfo p1, bool p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlayerInfos.set_Item(_1._0024pkb(), _1);
-			PlayerState.set_Item(_1._0024pkb(), false);
-			if (_1)
+			PlayerInfos.set_Item(p1._0024vKb(), p1);
+			PlayerState.set_Item(p1._0024vKb(), false);
+			if (p2)
 			{
-				HostUserId = _1._0024pkb();
+				HostUserId = p1._0024vKb();
 			}
 		}
 	}
 
-	public void _0024kkb(string _1)
+	public void _0024qKb(string p1)
 	{
-		if (!PlayerInfos.ContainsKey(_1))
+		if (!PlayerInfos.ContainsKey(p1))
 		{
 			return;
 		}
-		PlayerInfos.Remove(_1);
-		PlayerState.Remove(_1);
-		if (!(HostUserId == _1))
+		PlayerInfos.Remove(p1);
+		PlayerState.Remove(p1);
+		if (!(HostUserId == p1))
 		{
 			return;
 		}
@@ -217,16 +217,16 @@ public class PVPLobbyRoomBaseInfo
 		}
 	}
 
-	public bool _0024Kkb(int _1)
+	public bool _0024QKb(int p1)
 	{
 		if (InitInfo.IgnoreCharIds == null)
 		{
 			return false;
 		}
-		return InitInfo.IgnoreCharIds.Contains(_1);
+		return InitInfo.IgnoreCharIds.Contains(p1);
 	}
 
-	public List<int> _0024lkb()
+	public List<int> _0024rKb()
 	{
 		if (InitInfo.IgnoreCharIds == null)
 		{
@@ -235,7 +235,7 @@ public class PVPLobbyRoomBaseInfo
 		return InitInfo.IgnoreCharIds.ToList();
 	}
 
-	public bool _0024Lkb()
+	public bool _0024RKb()
 	{
 		if (RoomState != PVPLobbyRoomState.Opening && RoomState != PVPLobbyRoomState.Matched)
 		{
@@ -244,35 +244,35 @@ public class PVPLobbyRoomBaseInfo
 		return true;
 	}
 
-	public bool _0024mkb()
+	public bool _0024sKb()
 	{
 		return RoomState == PVPLobbyRoomState.CanBattle;
 	}
 
-	public bool _0024Mkb()
+	public bool _0024SKb()
 	{
 		return RoomState == PVPLobbyRoomState.Battle;
 	}
 
-	public bool _0024nkb()
+	public bool _0024tKb()
 	{
 		return PlayerState.Count == ConfigDataPVPLobbySetupInfo.Default.RoomUserNum;
 	}
 
-	public bool _0024Nkb(string _1)
+	public bool _0024TKb(string p1)
 	{
-		if (!PlayerState.TryGetValue(_1, out var value))
+		if (!PlayerState.TryGetValue(p1, out var value))
 		{
 			return false;
 		}
 		return value;
 	}
 
-	public bool _0024okb(string _1)
+	public bool _0024uKb(string p1)
 	{
 		foreach (KeyValuePair<string, bool> item in PlayerState)
 		{
-			if ((string.IsNullOrEmpty(_1) || !(item.Key == _1)) && !item.Value)
+			if ((string.IsNullOrEmpty(p1) || !(item.Key == p1)) && !item.Value)
 			{
 				return false;
 			}
@@ -280,8 +280,8 @@ public class PVPLobbyRoomBaseInfo
 		return true;
 	}
 
-	public PVPLobbyBattleModeType _0024Okb()
+	public PVPLobbyBattleModeType _0024UKb()
 	{
-		return InitInfo._0024ikb();
+		return InitInfo._0024oKb();
 	}
 }

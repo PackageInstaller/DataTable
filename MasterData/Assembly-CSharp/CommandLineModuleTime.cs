@@ -28,32 +28,32 @@ public class CommandLineModuleTime : CommandLineModule
 		CommandLineCore.Print(stringBuilder.ToString());
 	}
 
-	private void TimeScale(string[] _1)
+	private void TimeScale(string[] p1)
 	{
-		Time.timeScale = float.Parse(_1[2]);
+		Time.timeScale = float.Parse(p1[2]);
 		CommandLineCore.Print("TimeScale set to " + Time.timeScale);
 	}
 
-	private void SlowMo(string[] _1)
+	private void SlowMo(string[] p1)
 	{
-		string s = _1[2];
-		string s2 = _1[3];
+		string s = p1[2];
+		string s2 = p1[3];
 		StartCoroutine(ActivateSlowMo(float.Parse(s), float.Parse(s2)));
 	}
 
-	private IEnumerator ActivateSlowMo(float _1, float _1)
+	private IEnumerator ActivateSlowMo(float p1, float p2)
 	{
-		Singleton<TimeScaleManager>.Instance.SetOverrideTimeScale(EOverrideTimeScaleStackId.CommandLineModuleTime, _1);
-		yield return new WaitForSecondsRealtime(_1);
+		Singleton<TimeScaleManager>.Instance.SetOverrideTimeScale(EOverrideTimeScaleStackId.CommandLineModuleTime, p1);
+		yield return new WaitForSecondsRealtime(p2);
 		Singleton<TimeScaleManager>.Instance.ResetOverrideTimeScale(EOverrideTimeScaleStackId.CommandLineModuleTime);
 	}
 
-	private void DeviceTime(string[] _1)
+	private void DeviceTime(string[] p1)
 	{
 		CommandLineCore.Print(DateTime.Now.ToString());
 	}
 
-	private void CurrentTimeScale(string[] _1)
+	private void CurrentTimeScale(string[] p1)
 	{
 		CommandLineCore.Print("Current TimeScale: " + Time.timeScale);
 	}

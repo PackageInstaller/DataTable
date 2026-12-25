@@ -32,20 +32,20 @@ public class SweepRewardPartUIController : UIControllerBase
 		m_poolSweep.Init(m_sweepRewardSlot, OnItemInit, null, null);
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		SweepRewardItemUICtrl sweepRewardItemUICtrl = GameObjectUtility.AddControllerToGameObject<SweepRewardItemUICtrl>(_1.obj);
+		SweepRewardItemUICtrl sweepRewardItemUICtrl = GameObjectUtility.AddControllerToGameObject<SweepRewardItemUICtrl>(p1.obj);
 		sweepRewardItemUICtrl.Init();
-		_1.AddComponent(sweepRewardItemUICtrl);
+		p1.AddComponent(sweepRewardItemUICtrl);
 	}
 
-	public void UpdateRewardItemsInfo(List<SweepRewardItem> _1, int _1, int _1)
+	public void UpdateRewardItemsInfo(List<SweepRewardItem> p1, int p2, int p3)
 	{
-		string text = string.Format(StringTableId.StringTableId_BatchSweepIndexTitle.GetString(), UIUtility.GetChineseNumbers(_1));
-		m_partIndexTitle.SetTextSafely(text);
-		m_expAddText.SetTextSafely(" +" + _1);
+		string p4 = string.Format(StringTableId.StringTableId_BatchSweepIndexTitle.GetString(), UIUtility.GetChineseNumbers(p3));
+		m_partIndexTitle.SetTextSafely(p4);
+		m_expAddText.SetTextSafely(" +" + p2);
 		m_poolSweep.ReleaseAll();
-		foreach (SweepRewardItem item in _1)
+		foreach (SweepRewardItem item in p1)
 		{
 			m_poolSweep.FetchComponent<SweepRewardItemUICtrl>().UpdateItemInfo(item.RewardBagItem, item.RewardState, item.HighlightCount);
 		}

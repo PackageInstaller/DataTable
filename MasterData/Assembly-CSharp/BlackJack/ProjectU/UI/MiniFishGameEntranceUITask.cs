@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class MiniFishGameEntranceUITask(string _1) : UITask(typeof(MiniFishGameEntranceUITask).Name)
+public class MiniFishGameEntranceUITask(string p1) : UITask(typeof(MiniFishGameEntranceUITask).Name)
 {
 	private int m_pageType;
 
@@ -43,47 +43,47 @@ public class MiniFishGameEntranceUITask(string _1) : UITask(typeof(MiniFishGameE
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_contrllers;
 
-	public static void StartUITask(UIIntent _1, int _1 = 0, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, int p2 = 0, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(MiniFishGameEntranceUITask).Name);
-		uIIntentReturnable.SetParam("pagetype", _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(MiniFishGameEntranceUITask).Name);
+		uIIntentReturnable.SetParam("pagetype", p2);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3);
 	}
 
-	private void UpdatePopMsgQueue(Action<bool> _1)
+	private void UpdatePopMsgQueue(Action<bool> p1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && !projectUPlayerContext.GamePlayer._0024xwd())
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && !projectUPlayerContext.GamePlayer._0024zxd())
 		{
 			FishGetScoreInfoNetwork fishGetScoreInfoNetwork = new FishGetScoreInfoNetwork();
 			fishGetScoreInfoNetwork.Start();
 			fishGetScoreInfoNetwork.EventOnStop += (Task task) =>
 			{
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1((task as FishGetScoreInfoNetwork).Result == 0);
+					p1((task as FishGetScoreInfoNetwork).Result == 0);
 				}
 			};
 		}
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1(obj: true);
+			p1(obj: true);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeline(_1);
+		InitPipeline(p1);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Emotion_Pleasure_1");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeline(_1);
+		InitPipeline(p1);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Emotion_Pleasure_1");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -119,7 +119,7 @@ public class MiniFishGameEntranceUITask(string _1) : UITask(typeof(MiniFishGameE
 		m_controller.UpdateView();
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Pause();
 		ReturnPrevUITask();
@@ -127,12 +127,12 @@ public class MiniFishGameEntranceUITask(string _1) : UITask(typeof(MiniFishGameE
 		AudioPlayUtility.ExitCurrentUIAndUnmuteEnvSound();
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Fish);
 	}
 
-	private void OnStartBtnClick(UIControllerBase _1)
+	private void OnStartBtnClick(UIControllerBase p1)
 	{
 		PlayUIProcess(m_controller.CreateListProcess());
 		m_controller.UpdateView();
@@ -140,43 +140,43 @@ public class MiniFishGameEntranceUITask(string _1) : UITask(typeof(MiniFishGameE
 		(m_currIntent as UIIntentCustom).SetParam("pagetype", m_pageType);
 	}
 
-	private void OnAchieveBtnClick(UIControllerBase _1)
+	private void OnAchieveBtnClick(UIControllerBase p1)
 	{
-		List<int> list = ConfigDataLoader.Instance.GetConfigDataFishGameInfo(FishGameUtils.GetCurrentGameId())?.TaskList;
-		MiniFishGameAchivementUITask.StartUITask(m_currIntent, list, () =>
+		List<int> p2 = ConfigDataLoader.Instance.GetConfigDataFishGameInfo(FishGameUtils.GetCurrentGameId())?.TaskList;
+		MiniFishGameAchivementUITask.StartUITask(m_currIntent, p2, () =>
 		{
 			m_controller.UpdateRedPoint();
 		});
 	}
 
-	private void OnAtlasBtnClick(UIControllerBase _1)
+	private void OnAtlasBtnClick(UIControllerBase p1)
 	{
 		MiniFishGameAtlasUITask.StartUITask(m_currIntent);
 	}
 
 	private void OnUpdatePopMsg()
 	{
-		UpdatePopMsgQueue(delegate
+		UpdatePopMsgQueue((bool p1) =>
 		{
 			m_controller.StartPopMsg();
 		});
 	}
 
-	private void OnLevelBtnClick(int _1)
+	private void OnLevelBtnClick(int p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		int _2 = 0;
-		bool flag = projectUPlayerContext.GamePlayer._0024auD(_1, 0, EnumerableEmptyRefs.EmptyListInts, out _2);
-		Debug.Log("FishGameEntranceUITask OnLevelBtnClick id=" + _1 + " errcode=" + _2);
+		int p2 = 0;
+		bool flag = projectUPlayerContext.GamePlayer._0024cvD(p1, 0, EnumerableEmptyRefs.EmptyListInts, out p2);
+		Debug.Log("FishGameEntranceUITask OnLevelBtnClick id=" + p1 + " errcode=" + p2);
 		if (!flag)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
-		MiniFishMainUITask.StartUITask(_1, m_currIntent, (bool flag2) =>
+		MiniFishMainUITask.StartUITask(p1, m_currIntent, (bool flag2) =>
 		{
 			if (flag2)
 			{
@@ -185,9 +185,9 @@ public class MiniFishGameEntranceUITask(string _1) : UITask(typeof(MiniFishGameE
 		});
 	}
 
-	private void InitPipeline(UIIntent _1)
+	private void InitPipeline(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = _1 as UIIntentReturnable;
+		UIIntentReturnable uIIntentReturnable = p1 as UIIntentReturnable;
 		if (uIIntentReturnable != null && uIIntentReturnable.PrevTaskIntent != null)
 		{
 			PrevIntentUITask = uIIntentReturnable.PrevTaskIntent.TargetTaskName;

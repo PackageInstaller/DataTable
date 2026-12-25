@@ -9,9 +9,9 @@ public class JianghuStartBattleNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public JianghuStartBattleNetTask(int _1)
+	public JianghuStartBattleNetTask(int p1)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,9 +31,9 @@ public class JianghuStartBattleNetTask : NetWorkTaskBase
 		m_playerContext.EventOnCliqueChallengeBattleStartAck -= OnBattleStartAck;
 	}
 
-	private void OnBattleStartAck(int _1, int _1, bool _1)
+	private void OnBattleStartAck(int p1, int p2, bool p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

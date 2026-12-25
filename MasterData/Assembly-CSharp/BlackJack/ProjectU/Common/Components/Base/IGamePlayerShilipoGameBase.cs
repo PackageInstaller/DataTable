@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerShilipoGameBase
 {
-	int _0024aAe();
+	int _0024cBe();
 
-	int _0024AAe();
+	int _0024CBe();
 
-	int _0024bAe();
+	int _0024dBe();
 
-	int _0024BAe();
+	int _0024DBe();
 
-	int _0024cAe();
+	int _0024eBe();
 
-	bool _0024CAe(Dictionary<int, int> _1, out int _1);
+	bool _0024EBe(Dictionary<int, int> p1, out int p2);
 }

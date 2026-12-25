@@ -37,9 +37,9 @@ public class BattleCharacterPopupUIController : UIControllerBase
 	[AutoBind("./DetailGroup/ConditionListGroup", AutoBindAttribute.InitState.NotInit, false)]
 	protected Transform m_descContainer;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -59,9 +59,9 @@ public class BattleCharacterPopupUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		ConfigDataBattleCharacterPopupInfo configDataBattleCharacterPopupInfo = ConfigDataLoader.Instance.GetConfigDataBattleCharacterPopupInfo(_1);
+		ConfigDataBattleCharacterPopupInfo configDataBattleCharacterPopupInfo = ConfigDataLoader.Instance.GetConfigDataBattleCharacterPopupInfo(p1);
 		if (configDataBattleCharacterPopupInfo != null)
 		{
 			m_descList.Clear();
@@ -84,12 +84,12 @@ public class BattleCharacterPopupUIController : UIControllerBase
 			{
 				if (i < m_descList.Count)
 				{
-					m_descObjectList.get_Item(i).SetActiveSafely(_1: true);
+					m_descObjectList.get_Item(i).SetActiveSafely(p2: true);
 					m_descTextList.get_Item(i).text = m_descList.get_Item(i);
 				}
 				else
 				{
-					m_descObjectList.get_Item(i).SetActiveSafely(_1: false);
+					m_descObjectList.get_Item(i).SetActiveSafely(p2: false);
 				}
 			}
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataBattleCharacterPopupInfo.CharacterId);
@@ -98,18 +98,18 @@ public class BattleCharacterPopupUIController : UIControllerBase
 				m_nameText.text = configDataCharacterInfo.Name;
 				m_heroIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath());
 				ActorSignCareerCtrl.SetInfo(configDataBattleCharacterPopupInfo.CharacterId, m_propertyDummy);
-				m_detailStateCtrl.SetToUIStateExtra("Normal", true);
+				m_detailStateCtrl.SetToUIStateExtra("Normal", p2: true);
 			}
 			else
 			{
-				m_detailStateCtrl.SetToUIStateExtra("WithoutHero", true);
+				m_detailStateCtrl.SetToUIStateExtra("WithoutHero", p2: true);
 			}
 			return;
 		}
 		foreach (GameObject descObject in m_descObjectList)
 		{
-			descObject.SetActiveSafely(_1: false);
+			descObject.SetActiveSafely(p2: false);
 		}
-		m_detailStateCtrl.SetToUIStateExtra("WithoutHero", true);
+		m_detailStateCtrl.SetToUIStateExtra("WithoutHero", p2: true);
 	}
 }

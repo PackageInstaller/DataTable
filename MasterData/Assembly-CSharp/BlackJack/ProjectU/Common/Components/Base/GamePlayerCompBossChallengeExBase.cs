@@ -7,24 +7,24 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompBossChallengeExBase : GamePlayerCompBase, IGamePlayerCompBossChallengeExBase, IGamePlayerComp, IGamePlayerBossChallengeExBase, ICustomizedProviderForBattle
 {
-	private IGamePlayerCompBattleBase _0024mib;
+	private IGamePlayerCompBattleBase _0024JIb;
 
-	private IGamePlayerCompBasicCtxBase _0024Mib;
+	private IGamePlayerCompBasicCtxBase _0024kIb;
 
-	private IGamePlayerCompBagBase _0024nib;
+	private IGamePlayerCompBagBase _0024KIb;
 
-	private IGamePlayerCompFuncOpenBase _0024Nib;
+	private IGamePlayerCompFuncOpenBase _0024lIb;
 
-	private IGamePlayerCompCharacterBase _0024oib;
+	private IGamePlayerCompCharacterBase _0024LIb;
 
-	private IBossChallengeExDataContainerBase _0024Oib;
+	private IBossChallengeExDataContainerBase _0024mIb;
 
-	private IGamePlayerCompEventPipeBase _0024pib;
+	private IGamePlayerCompEventPipeBase _0024MIb;
 
 	protected IOperateLog m_operateLog;
 
-	protected GamePlayerCompBossChallengeExBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompBossChallengeExBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -39,182 +39,182 @@ public abstract class GamePlayerCompBossChallengeExBase : GamePlayerCompBase, IG
 		{
 			return false;
 		}
-		_0024Nib = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		_0024mib = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
-		_0024Mib = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		_0024pib = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		_0024oib = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		_0024nib = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
-		_0024Oib = _0024fQB()._0024Yqd();
+		_0024lIb = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		_0024JIb = _0024NrB()._0024aQD<IGamePlayerCompBattleBase>("Battle");
+		_0024kIb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		_0024MIb = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		_0024LIb = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		_0024KIb = _0024NrB()._0024aQD<IGamePlayerCompBagBase>("Bag");
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
+		_0024mIb = _0024NrB()._0024ARd();
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		_0024mib._0024Ikd(this);
-		_0024Mib.EventOnDailyRefresh += () =>
+		_0024JIb._0024Kld(this);
+		_0024kIb.EventOnDailyRefresh += () =>
 		{
-			_0024Oib._0024due();
+			_0024mIb._0024sve();
 		};
 		return true;
 	}
 
-	private void _0024fnB()
+	private void _0024NNB()
 	{
-		_0024Oib._0024due();
+		_0024mIb._0024sve();
 	}
 
-	public bool _0024dkD(int _1, out int _1)
+	public bool _0024flD(int p1, out int p2)
 	{
-		if (!_0024Nib._0024bUD(GameFunctionType.GameFunctionType_BossChallengeExBattle, out _1))
+		if (!_0024lIb._0024dVD(GameFunctionType.GameFunctionType_BossChallengeExBattle, out p2))
 		{
 			return false;
 		}
-		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
+		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p1);
 		if (configDataBossChallengeExLevelInfo == null)
 		{
-			_1 = 12000;
+			p2 = 12000;
 			return false;
 		}
 		int entryId = configDataBossChallengeExLevelInfo.EntryId;
 		ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(entryId);
 		if (configDataBossChallengeExEntryInfo == null)
 		{
-			_1 = 12001;
+			p2 = 12001;
 			return false;
 		}
 		if (configDataBossChallengeExLevelInfo.IsChallengeLevel)
 		{
-			BossChallengeExLevelInfo bossChallengeExLevelInfo = _0024Oib._0024aue(entryId, configDataBossChallengeExEntryInfo.ChallengeUnlockLevelID);
+			BossChallengeExLevelInfo bossChallengeExLevelInfo = _0024mIb._0024pve(entryId, configDataBossChallengeExEntryInfo.ChallengeUnlockLevelID);
 			if (bossChallengeExLevelInfo != null && bossChallengeExLevelInfo.State == BossChallengeExLevelSate.New)
 			{
-				_1 = 12006;
+				p2 = 12006;
 				return false;
 			}
 		}
-		DateTime dateTime = _0024Mib._0024NTd();
+		DateTime dateTime = _0024kIb._0024PUd();
 		if (dateTime < configDataBossChallengeExEntryInfo.StartTime || dateTime >= configDataBossChallengeExEntryInfo.EndTime)
 		{
-			_1 = 12002;
+			p2 = 12002;
 			return false;
 		}
-		if (_0024Oib._0024aue(entryId, _1).State == BossChallengeExLevelSate.New)
+		if (_0024mIb._0024pve(entryId, p1).State == BossChallengeExLevelSate.New)
 		{
 			foreach (ConfigDataBossChallengeExLevelInfo item in configDataBossChallengeExLevelInfo.IsChallengeLevel ? configDataBossChallengeExEntryInfo.ChallengeLevelInfos : configDataBossChallengeExEntryInfo.NormalLevelInfos)
 			{
-				if (item.ID == _1)
+				if (item.ID == p1)
 				{
 					break;
 				}
-				if (_0024Oib._0024aue(entryId, item.ID).State != BossChallengeExLevelSate.Cleared)
+				if (_0024mIb._0024pve(entryId, item.ID).State != BossChallengeExLevelSate.Cleared)
 				{
-					_1 = 12003;
+					p2 = 12003;
 					return false;
 				}
 			}
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024cbe())
 		{
-			_1 = 8946;
+			p2 = 8946;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public void _0024DkD(int _1)
+	public void _0024FlD(int p1)
 	{
-		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
-		_0024mib._0024JJd(BattleType.BattleType_BossChallengeEx, _1, configDataBossChallengeExLevelInfo.BattleSceneID);
-		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_BossChallengeEx, BattleControlType.BattleControlType_Mone, BattleResult.Start);
+		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p1);
+		_0024JIb._0024LKd(BattleType.BattleType_BossChallengeEx, p1, configDataBossChallengeExLevelInfo.BattleSceneID);
+		m_operateLog.OutputFightOperateLog(p1, BattleType.BattleType_BossChallengeEx, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 	}
 
-	public bool _0024ekD(int _1, out int _1)
+	public bool _0024glD(int p1, out int p2)
 	{
-		if (!_0024Nib._0024bUD(GameFunctionType.GameFunctionType_BossChallengeExBattle, out _1))
+		if (!_0024lIb._0024dVD(GameFunctionType.GameFunctionType_BossChallengeExBattle, out p2))
 		{
 			return false;
 		}
-		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
+		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p1);
 		if (configDataBossChallengeExLevelInfo == null)
 		{
-			_1 = 12000;
+			p2 = 12000;
 			return false;
 		}
 		if (!configDataBossChallengeExLevelInfo.LoopStage)
 		{
-			_1 = 12007;
+			p2 = 12007;
 			return false;
 		}
 		int entryId = configDataBossChallengeExLevelInfo.EntryId;
 		ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(entryId);
 		if (configDataBossChallengeExEntryInfo == null)
 		{
-			_1 = 12001;
+			p2 = 12001;
 			return false;
 		}
-		DateTime dateTime = _0024Mib._0024NTd();
+		DateTime dateTime = _0024kIb._0024PUd();
 		if (dateTime < configDataBossChallengeExEntryInfo.StartTime || dateTime >= configDataBossChallengeExEntryInfo.EndTime)
 		{
-			_1 = 12002;
+			p2 = 12002;
 			return false;
 		}
-		if (_0024Oib._0024aue(entryId, _1).State == BossChallengeExLevelSate.New)
+		if (_0024mIb._0024pve(entryId, p1).State == BossChallengeExLevelSate.New)
 		{
-			_1 = 12008;
+			p2 = 12008;
 			return false;
 		}
-		if (!_0024Mib._0024ZiD(configDataBossChallengeExLevelInfo.EnergySuccess))
+		if (!_0024kIb._0024BJD(configDataBossChallengeExLevelInfo.EnergySuccess))
 		{
-			_1 = 2005;
+			p2 = 2005;
 			return false;
 		}
-		if (_0024nib._0024QhD(BagType.BagType_EnchantmentScroll))
+		if (_0024KIb._0024SiD(BagType.BagType_EnchantmentScroll))
 		{
-			_1 = 3018;
+			p2 = 3018;
 			return false;
 		}
-		if (configDataBossChallengeExEntryInfo.DailySweepTime != -1 && _0024Oib._0024YTe(entryId).SweepTimes >= configDataBossChallengeExEntryInfo.DailySweepTime)
+		if (configDataBossChallengeExEntryInfo.DailySweepTime != -1 && _0024mIb._0024Nve(entryId).SweepTimes >= configDataBossChallengeExEntryInfo.DailySweepTime)
 		{
-			_1 = 12009;
+			p2 = 12009;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public void _0024EkD(int _1)
+	public void _0024GlD(int p1)
 	{
-		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
-		_0024Oib._0024Cue(configDataBossChallengeExLevelInfo.EntryId);
-		_0024Mib._0024BjD(-configDataBossChallengeExLevelInfo.EnergySuccess, GameFunctionType.GameFunctionType_BossChallengeExSweep, _1: true, _1.ToString());
-		_0024Mib._0024bjD(configDataBossChallengeExLevelInfo.PlayerExp, GameFunctionType.GameFunctionType_BossChallengeExSweep, _1.ToString());
+		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p1);
+		_0024mIb._0024Rve(configDataBossChallengeExLevelInfo.EntryId);
+		_0024kIb._0024DkD(-configDataBossChallengeExLevelInfo.EnergySuccess, GameFunctionType.GameFunctionType_BossChallengeExSweep, p3: true, p1.ToString());
+		_0024kIb._0024dkD(configDataBossChallengeExLevelInfo.PlayerExp, GameFunctionType.GameFunctionType_BossChallengeExSweep, p1.ToString());
 	}
 
-	private IEnumerable<CharSimpleInfo> _0024FnB(BattleResultStatInfo _1)
+	private IEnumerable<CharSimpleInfo> _0024oNB(BattleResultStatInfo p1)
 	{
 		List<CharSimpleInfo> list = new List<CharSimpleInfo>();
-		foreach (int item in _1._0024LEb(_0024Mib._0024ojD()))
+		foreach (int item in p1._0024Rfb(_0024kIb._0024qkD()))
 		{
-			IStaticActor staticActor = _0024oib._0024qmD(item);
-			list.Add(staticActor._0024nLD());
+			IStaticActor staticActor = _0024LIb._0024snD(item);
+			list.Add(staticActor._0024pMD());
 		}
 		return list;
 	}
 
-	public BossChallengeExResultScoreInfo _0024fkD(int _1, bool _1)
+	public BossChallengeExResultScoreInfo _0024hlD(int p1, bool p2)
 	{
 		BossChallengeExResultScoreInfo bossChallengeExResultScoreInfo = new BossChallengeExResultScoreInfo();
-		ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(_1);
-		foreach (ConfigDataBossChallengeExLevelInfo item in _1 ? configDataBossChallengeExEntryInfo.ChallengeLevelInfos : configDataBossChallengeExEntryInfo.NormalLevelInfos)
+		ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(p1);
+		foreach (ConfigDataBossChallengeExLevelInfo item in p2 ? configDataBossChallengeExEntryInfo.ChallengeLevelInfos : configDataBossChallengeExEntryInfo.NormalLevelInfos)
 		{
-			BossChallengeExLevelInfo bossChallengeExLevelInfo = _0024Oib._0024aue(_1, item.ID);
+			BossChallengeExLevelInfo bossChallengeExLevelInfo = _0024mIb._0024pve(p1, item.ID);
 			if (bossChallengeExLevelInfo.State != BossChallengeExLevelSate.Cleared)
 			{
 				break;
@@ -225,13 +225,13 @@ public abstract class GamePlayerCompBossChallengeExBase : GamePlayerCompBase, IG
 		return bossChallengeExResultScoreInfo;
 	}
 
-	private List<BossChallengeExResultLevelInfo> _0024gnB(int _1, bool _1)
+	private List<BossChallengeExResultLevelInfo> _0024ONB(int p1, bool p2)
 	{
 		List<BossChallengeExResultLevelInfo> list = new List<BossChallengeExResultLevelInfo>();
-		ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(_1);
-		foreach (ConfigDataBossChallengeExLevelInfo item in _1 ? configDataBossChallengeExEntryInfo.ChallengeLevelInfos : configDataBossChallengeExEntryInfo.NormalLevelInfos)
+		ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(p1);
+		foreach (ConfigDataBossChallengeExLevelInfo item in p2 ? configDataBossChallengeExEntryInfo.ChallengeLevelInfos : configDataBossChallengeExEntryInfo.NormalLevelInfos)
 		{
-			BossChallengeExLevelInfo bossChallengeExLevelInfo = _0024Oib._0024aue(_1, item.ID);
+			BossChallengeExLevelInfo bossChallengeExLevelInfo = _0024mIb._0024pve(p1, item.ID);
 			if (bossChallengeExLevelInfo.State != BossChallengeExLevelSate.Cleared)
 			{
 				break;
@@ -250,58 +250,58 @@ public abstract class GamePlayerCompBossChallengeExBase : GamePlayerCompBase, IG
 		return list;
 	}
 
-	private void _0024GnB(int _1, bool _1)
+	private void _0024pNB(int p1, bool p2)
 	{
-		BossChallengeExResultScoreInfo bossChallengeExResultScoreInfo = _0024fkD(_1, _1);
-		BossChallengeExResultScoreInfo scoreInfo = _0024Oib._0024YTe(_1).ChallengeBestResult.ScoreInfo;
-		_0024gQB("TryUpdateBestResult battleSceneId:{0} currScore:{1} historyScore={2}", _1, bossChallengeExResultScoreInfo.Score, scoreInfo.Score);
+		BossChallengeExResultScoreInfo bossChallengeExResultScoreInfo = _0024hlD(p1, p2);
+		BossChallengeExResultScoreInfo scoreInfo = _0024mIb._0024Nve(p1).ChallengeBestResult.ScoreInfo;
+		_0024OrB("TryUpdateBestResult battleSceneId:{0} currScore:{1} historyScore={2}", p1, bossChallengeExResultScoreInfo.Score, scoreInfo.Score);
 		if (bossChallengeExResultScoreInfo.Score > scoreInfo.Score)
 		{
 			BossChallengeExResultInfo bossChallengeExResultInfo = new BossChallengeExResultInfo();
 			bossChallengeExResultInfo.ScoreInfo = bossChallengeExResultScoreInfo;
-			bossChallengeExResultInfo.LevelInfos = _0024gnB(_1, _1);
-			_0024Oib._0024ZTe(_1, bossChallengeExResultInfo, _1);
-			GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.BossChallengeExBestResult, _1, bossChallengeExResultScoreInfo.Score, _1 ? 1 : 0);
-			_0024pib._0024QsD(gameEventDefault);
+			bossChallengeExResultInfo.LevelInfos = _0024ONB(p1, p2);
+			_0024mIb._0024Ove(p1, bossChallengeExResultInfo, p2);
+			GameEventDefault p3 = new GameEventDefault(GameEventIdDefine.BossChallengeExBestResult, p1, bossChallengeExResultScoreInfo.Score, p2 ? 1 : 0);
+			_0024MIb._0024StD(p3);
 		}
 	}
 
-	public virtual void _0024XTd(bool _1, int _1, bool _1, BattleResultStatInfo _1)
+	public virtual void _0024ZUd(bool p1, int p2, bool p3, BattleResultStatInfo p4)
 	{
-		_0024mib._0024pJd();
-		if (_1)
+		_0024JIb._0024rKd();
+		if (p1)
 		{
-			ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
-			bool flag = _0024Oib._0024Aue(configDataBossChallengeExLevelInfo.EntryId, _1);
-			_0024gQB("OnBossChallengeExBattleFinish battleSceneId:{0} isOverwrite:{1} isFirstClear={2} battleTurnCount={3}", _1.m_battleSceneId, _1, flag, _1.m_battleTurnCount);
-			if (_1 | flag)
+			ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p2);
+			bool flag = _0024mIb._0024Pve(configDataBossChallengeExLevelInfo.EntryId, p2);
+			_0024OrB("OnBossChallengeExBattleFinish battleSceneId:{0} isOverwrite:{1} isFirstClear={2} battleTurnCount={3}", p4.m_battleSceneId, p3, flag, p4.m_battleTurnCount);
+			if (p3 | flag)
 			{
-				IEnumerable<CharSimpleInfo> enumerable = _0024FnB(_1);
-				_0024Oib._0024bue(configDataBossChallengeExLevelInfo.EntryId, _1, _1.m_battleTurnCount, enumerable);
-				_0024InB(_1, enumerable);
+				IEnumerable<CharSimpleInfo> enumerable = _0024oNB(p4);
+				_0024mIb._0024qve(configDataBossChallengeExLevelInfo.EntryId, p2, p4.m_battleTurnCount, enumerable);
+				_0024rNB(p2, enumerable);
 			}
 			else
 			{
-				_0024Oib._0024bue(configDataBossChallengeExLevelInfo.EntryId, _1);
+				_0024mIb._0024qve(configDataBossChallengeExLevelInfo.EntryId, p2);
 			}
-			_0024GnB(configDataBossChallengeExLevelInfo.EntryId, configDataBossChallengeExLevelInfo.IsChallengeLevel);
-			GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.BossChallengeExClearLevel, flag ? 1 : 0, _1);
-			_0024pib._0024QsD(gameEventDefault);
+			_0024pNB(configDataBossChallengeExLevelInfo.EntryId, configDataBossChallengeExLevelInfo.IsChallengeLevel);
+			GameEventDefault p5 = new GameEventDefault(GameEventIdDefine.BossChallengeExClearLevel, flag ? 1 : 0, p2);
+			_0024MIb._0024StD(p5);
 		}
 	}
 
-	public void _0024FkD(int _1)
+	public void _0024HlD(int p1)
 	{
-		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
-		_0024Oib._0024Bue(configDataBossChallengeExLevelInfo.EntryId, _1);
-		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_BossChallengeEx, BattleControlType.BattleControlType_Reset, BattleResult.Fail);
+		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p1);
+		_0024mIb._0024Qve(configDataBossChallengeExLevelInfo.EntryId, p1);
+		m_operateLog.OutputFightOperateLog(p1, BattleType.BattleType_BossChallengeEx, BattleControlType.BattleControlType_Reset, BattleResult.Fail);
 	}
 
-	private List<int> _0024hnB(int _1, int _1)
+	private List<int> _0024PNB(int p1, int p2)
 	{
-		ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(_1);
-		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
-		List<int> list = new List<int> { _1 };
+		ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(p1);
+		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p2);
+		List<int> list = new List<int> { p2 };
 		if (configDataBossChallengeExLevelInfo.IsChallengeLevel)
 		{
 			list.AddRange(configDataBossChallengeExEntryInfo.NormalLevelList);
@@ -310,110 +310,110 @@ public abstract class GamePlayerCompBossChallengeExBase : GamePlayerCompBase, IG
 		{
 			list.AddRange(configDataBossChallengeExEntryInfo.LevelList);
 		}
-		return _0024Oib._0024cue(_1, list);
+		return _0024mIb._0024rve(p1, list);
 	}
 
-	public BossChallengeExEntryInfo _0024gkD(int _1)
+	public BossChallengeExEntryInfo _0024ilD(int p1)
 	{
-		return _0024Oib._0024YTe(_1);
+		return _0024mIb._0024Nve(p1);
 	}
 
-	public bool _0024GkD(int _1, bool _1, bool _1, List<int> _1, out int _1)
+	public bool _0024IlD(int p1, bool p2, bool p3, List<int> p4, out int p5)
 	{
-		_1 = 0;
-		if (!_0024Nib._0024bUD(GameFunctionType.GameFunctionType_BossChallengeExBattle, out _1))
+		p5 = 0;
+		if (!_0024lIb._0024dVD(GameFunctionType.GameFunctionType_BossChallengeExBattle, out p5))
 		{
 			return false;
 		}
-		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
+		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p1);
 		if (configDataBossChallengeExLevelInfo == null)
 		{
-			_1 = 12000;
+			p5 = 12000;
 			return false;
 		}
 		int entryId = configDataBossChallengeExLevelInfo.EntryId;
 		ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(entryId);
 		if (configDataBossChallengeExEntryInfo == null)
 		{
-			_1 = 12001;
+			p5 = 12001;
 			return false;
 		}
-		DateTime dateTime = _0024Mib._0024NTd();
+		DateTime dateTime = _0024kIb._0024PUd();
 		if (dateTime < configDataBossChallengeExEntryInfo.StartTime || dateTime >= configDataBossChallengeExEntryInfo.EndTime)
 		{
-			_1 = 12002;
+			p5 = 12002;
 			return false;
 		}
-		int num = configDataBossChallengeExEntryInfo.LevelId2Index(_1);
+		int num = configDataBossChallengeExEntryInfo.LevelId2Index(p1);
 		if (num == -1)
 		{
-			_1 = 12010;
+			p5 = 12010;
 			return false;
 		}
-		if (_1 == null || (!_1 && _1.Count == 0))
+		if (p4 == null || (!p3 && p4.Count == 0))
 		{
-			_1 = -33;
+			p5 = -33;
 			return false;
 		}
-		if (_1.Count > 0 && new HashSet<int>(_1).Count != _1.Count)
+		if (p4.Count > 0 && new HashSet<int>(p4).Count != p4.Count)
 		{
-			_1 = -33;
+			p5 = -33;
 			return false;
 		}
 		if (configDataBossChallengeExEntryInfo.EntrySign == ActorSign.ActorSign_None)
 		{
-			_1 = 12010;
+			p5 = 12010;
 			return false;
 		}
-		BossChallengeExLevelInfo bossChallengeExLevelInfo = _0024Oib._0024aue(entryId, _1);
+		BossChallengeExLevelInfo bossChallengeExLevelInfo = _0024mIb._0024pve(entryId, p1);
 		if (bossChallengeExLevelInfo != null && bossChallengeExLevelInfo.State == BossChallengeExLevelSate.Cleared)
 		{
-			_1 = 12011;
+			p5 = 12011;
 			return false;
 		}
-		if (_1)
+		if (p2)
 		{
-			List<int> list = _0024Oib._0024cue(entryId, configDataBossChallengeExEntryInfo.NormalLevelList);
-			int num2 = (_1 ? num : (-1));
-			List<int> list2 = _0024Oib._0024Due(configDataBossChallengeExEntryInfo.EntrySign, num2);
-			foreach (int item in _1)
+			List<int> list = _0024mIb._0024rve(entryId, configDataBossChallengeExEntryInfo.NormalLevelList);
+			int p6 = (p3 ? num : (-1));
+			List<int> list2 = _0024mIb._0024Sve(configDataBossChallengeExEntryInfo.EntrySign, p6);
+			foreach (int item in p4)
 			{
 				if (list.Contains(item))
 				{
-					_1 = 12012;
+					p5 = 12012;
 					return false;
 				}
-				if (_0024oib._0024qmD(item) == null)
+				if (_0024LIb._0024snD(item) == null)
 				{
-					_1 = 3200;
+					p5 = 3200;
 					return false;
 				}
 				if (list2.Contains(item))
 				{
-					_1 = 12013;
+					p5 = 12013;
 					return false;
 				}
 			}
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_BossChallengeExtFormationMax);
-			int num3 = _1.Count;
-			if (!_1)
+			int num2 = p4.Count;
+			if (!p3)
 			{
-				num3 += _0024Oib._0024eue(configDataBossChallengeExEntryInfo.EntrySign, num).Count;
+				num2 += _0024mIb._0024tve(configDataBossChallengeExEntryInfo.EntrySign, num).Count;
 			}
-			if (num3 > configDataConfigableConstInt)
+			if (num2 > configDataConfigableConstInt)
 			{
-				_1 = 12014;
+				p5 = 12014;
 				return false;
 			}
 		}
 		else
 		{
-			List<int> list3 = _0024Oib._0024eue(configDataBossChallengeExEntryInfo.EntrySign, num);
-			foreach (int item2 in _1)
+			List<int> list3 = _0024mIb._0024tve(configDataBossChallengeExEntryInfo.EntrySign, num);
+			foreach (int item2 in p4)
 			{
 				if (!list3.Contains(item2))
 				{
-					_1 = 12015;
+					p5 = 12015;
 					return false;
 				}
 			}
@@ -421,21 +421,21 @@ public abstract class GamePlayerCompBossChallengeExBase : GamePlayerCompBase, IG
 		return true;
 	}
 
-	protected void _0024HnB(int _1, bool _1, bool _1, List<int> _1)
+	protected void _0024qNB(int p1, bool p2, bool p3, List<int> p4)
 	{
-		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
+		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p1);
 		ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(configDataBossChallengeExLevelInfo.EntryId);
-		int num = configDataBossChallengeExEntryInfo.LevelId2Index(_1);
-		_0024Oib._0024Eue(configDataBossChallengeExEntryInfo.EntrySign, num, _1, _1, _1);
+		int p5 = configDataBossChallengeExEntryInfo.LevelId2Index(p1);
+		_0024mIb._0024Tve(configDataBossChallengeExEntryInfo.EntrySign, p5, p2, p3, p4);
 	}
 
-	protected void _0024inB(int _1)
+	protected void _0024QNB(int p1)
 	{
-		ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(_1);
+		ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(p1);
 		List<int> list = new List<int>();
 		foreach (int level in configDataBossChallengeExEntryInfo.LevelList)
 		{
-			BossChallengeExLevelInfo bossChallengeExLevelInfo = _0024Oib._0024aue(_1, level);
+			BossChallengeExLevelInfo bossChallengeExLevelInfo = _0024mIb._0024pve(p1, level);
 			if (bossChallengeExLevelInfo != null && bossChallengeExLevelInfo.State != BossChallengeExLevelSate.Cleared)
 			{
 				int num = configDataBossChallengeExEntryInfo.LevelId2Index(level);
@@ -445,12 +445,12 @@ public abstract class GamePlayerCompBossChallengeExBase : GamePlayerCompBase, IG
 				}
 			}
 		}
-		_0024Oib._0024Fue(configDataBossChallengeExEntryInfo.EntrySign, list);
+		_0024mIb._0024Uve(configDataBossChallengeExEntryInfo.EntrySign, list);
 	}
 
-	public IEnumerable<int> _0024hkD(int _1)
+	public IEnumerable<int> _0024jlD(int p1)
 	{
-		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
+		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p1);
 		if (configDataBossChallengeExLevelInfo == null)
 		{
 			yield break;
@@ -461,33 +461,33 @@ public abstract class GamePlayerCompBossChallengeExBase : GamePlayerCompBase, IG
 		{
 			yield break;
 		}
-		DateTime dateTime = _0024Mib._0024NTd();
+		DateTime dateTime = _0024kIb._0024PUd();
 		if (dateTime < configDataBossChallengeExEntryInfo.StartTime || dateTime >= configDataBossChallengeExEntryInfo.EndTime)
 		{
 			yield break;
 		}
-		int num = configDataBossChallengeExEntryInfo.LevelId2Index(_1);
+		int num = configDataBossChallengeExEntryInfo.LevelId2Index(p1);
 		if (num == -1)
 		{
 			yield break;
 		}
-		List<int> list = _0024Oib._0024eue(configDataBossChallengeExEntryInfo.EntrySign, num);
+		List<int> list = _0024mIb._0024tve(configDataBossChallengeExEntryInfo.EntrySign, num);
 		foreach (int item in list)
 		{
 			yield return item;
 		}
 	}
 
-	private void _0024InB(int _1, IEnumerable<CharSimpleInfo> _1)
+	private void _0024rNB(int p1, IEnumerable<CharSimpleInfo> p2)
 	{
 		List<int> list = new List<int>();
 		int num = -1;
 		ActorSign actorSign = ActorSign.ActorSign_None;
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
+		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p1);
 		if (configDataBossChallengeExLevelInfo == null)
 		{
 			return;
@@ -502,182 +502,182 @@ public abstract class GamePlayerCompBossChallengeExBase : GamePlayerCompBase, IG
 		{
 			return;
 		}
-		num = configDataBossChallengeExEntryInfo.LevelId2Index(_1);
+		num = configDataBossChallengeExEntryInfo.LevelId2Index(p1);
 		if (num == -1)
 		{
 			return;
 		}
-		foreach (CharSimpleInfo item in _1)
+		foreach (CharSimpleInfo item in p2)
 		{
 			list.Add(item.CharId);
 		}
 		if (list.Count != 0)
 		{
-			_0024Oib._0024fue(actorSign, num, list);
+			_0024mIb._0024uve(actorSign, num, list);
 		}
 	}
 
-	private IEnumerable<BattleType> _0024HkD()
+	private IEnumerable<BattleType> _0024JlD()
 	{
 		return new List<BattleType> { BattleType.BattleType_BossChallengeEx };
 	}
 
-	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Pkd()
+	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Rld()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $HkD
-		return this._0024HkD();
+		//ILSpy generated this explicit interface implementation from .override directive in $JlD
+		return this._0024JlD();
 	}
 
-	private bool _0024ikD(BattleType _1, out int _1)
+	private bool _0024klD(BattleType p1, out int p2)
 	{
-		_1 = 4181;
+		p2 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024sld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ikD
-		return this._0024ikD(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $klD
+		return this._0024klD(p1, out p2);
 	}
 
-	private IEnumerable<int> _0024IkD(BattleType _1)
+	private IEnumerable<int> _0024KlD(BattleType p1)
 	{
-		int num = _0024mib._0024IJd(0);
+		int num = _0024JIb._0024KKd(0);
 		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(num);
 		if (configDataBossChallengeExLevelInfo != null)
 		{
-			return _0024hnB(configDataBossChallengeExLevelInfo.EntryId, num);
+			return _0024PNB(configDataBossChallengeExLevelInfo.EntryId, num);
 		}
 		return null;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Sld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $IkD
-		return this._0024IkD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $KlD
+		return this._0024KlD(p1);
 	}
 
-	private BattleBase _0024jkD(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024llD(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		return new Battle4SinglePlayer(_1);
+		return new Battle4SinglePlayer(p2);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024tld(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $jkD
-		return this._0024jkD(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $llD
+		return this._0024llD(p1, p2);
 	}
 
-	private void _0024JkD(BattleType _1)
+	private void _0024LlD(BattleType p1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Tld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $JkD
-		this._0024JkD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $LlD
+		this._0024LlD(p1);
 	}
 
-	private void _0024kkD(BattleType _1, out int _1)
+	private void _0024mlD(BattleType p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024uld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $kkD
-		this._0024kkD(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $mlD
+		this._0024mlD(p1, out p2);
 	}
 
-	private BattleCamp _0024KkD(BattleType _1)
+	private BattleCamp _0024MlD(BattleType p1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Uld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $KkD
-		return this._0024KkD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $MlD
+		return this._0024MlD(p1);
 	}
 
-	private bool _0024lkD(BattleType _1)
+	private bool _0024nlD(BattleType p1)
 	{
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
+	bool ICustomizedProviderForBattle._0024vld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $lkD
-		return this._0024lkD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $nlD
+		return this._0024nlD(p1);
 	}
 
-	private bool _0024LkD(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	private bool _0024NlD(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	bool ICustomizedProviderForBattle._0024Vld(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $LkD
-		return this._0024LkD(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $NlD
+		return this._0024NlD(p1, p2, out p3);
 	}
 
-	public bool _0024wjd(BattleType _1)
+	public bool _0024ykd(BattleType p1)
 	{
 		return false;
 	}
 
-	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	public bool _0024Ykd(BattleType p1, int p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024mkD(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	private void _0024olD(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024wld(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $mkD
-		this._0024mkD(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $olD
+		this._0024olD(p1, ref p2, ref p3, ref p4, ref p5);
 	}
 
-	private void _0024MkD(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
-	{
-	}
-
-	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $MkD
-		this._0024MkD(_1, ref _1, ref _1, _1);
-	}
-
-	private void _0024nkD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	private void _0024OlD(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	void ICustomizedProviderForBattle._0024Wld(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $nkD
-		this._0024nkD(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $OlD
+		this._0024OlD(p1, ref p2, ref p3, p4);
 	}
 
-	private void _0024NkD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024plD(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
-		int num = _0024mib._0024IJd(0);
-		List<int> affixIdList = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(num).AffixIdList;
-		_0024jnB(affixIdList, _1, _1);
 	}
 
-	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $NkD
-		this._0024NkD(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $plD
+		this._0024plD(p1, p2, ref p3, ref p4);
 	}
 
-	private void _0024jnB(IEnumerable<int> _1, List<int> _1, List<int> _1)
+	private void _0024PlD(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
 	{
-		foreach (int item in _1)
+		int p5 = _0024JIb._0024KKd(0);
+		List<int> affixIdList = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p5).AffixIdList;
+		_0024RNB(affixIdList, p3, p4);
+	}
+
+	void ICustomizedProviderForBattle._0024Xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $PlD
+		this._0024PlD(p1, p2, ref p3, ref p4);
+	}
+
+	private void _0024RNB(IEnumerable<int> p1, List<int> p2, List<int> p3)
+	{
+		foreach (int item in p1)
 		{
 			ConfigDataAffixInfo configDataAffixInfo = ConfigDataLoader.Instance.GetConfigDataAffixInfo(item);
 			if (configDataAffixInfo.Type == AffixType.AffixType_Buff)
@@ -685,49 +685,49 @@ public abstract class GamePlayerCompBossChallengeExBase : GamePlayerCompBase, IG
 				switch (configDataAffixInfo.EffectTarget)
 				{
 				case AffixEffectTarget.AffixEffectTarget_Side:
-					_1.AddRange(configDataAffixInfo.ParamList);
+					p2.AddRange(configDataAffixInfo.ParamList);
 					break;
 				case AffixEffectTarget.AffixEffectTarget_Enemy:
-					_1.AddRange(configDataAffixInfo.ParamList);
+					p3.AddRange(configDataAffixInfo.ParamList);
 					break;
 				case AffixEffectTarget.AffixEffectTarget_Both:
-					_1.AddRange(configDataAffixInfo.ParamList);
-					_1.AddRange(configDataAffixInfo.ParamList);
+					p2.AddRange(configDataAffixInfo.ParamList);
+					p3.AddRange(configDataAffixInfo.ParamList);
 					break;
 				}
 			}
 		}
 	}
 
-	private IEnumerable<int> _0024okD(BattleType _1)
+	private IEnumerable<int> _0024qlD(BattleType p1)
 	{
-		int num = _0024mib._0024jJd()[0];
-		List<int> affixIdList = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(num).AffixIdList;
-		return _0024JnB(affixIdList);
+		int p2 = _0024JIb._0024lKd()[0];
+		List<int> affixIdList = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p2).AffixIdList;
+		return _0024sNB(affixIdList);
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024yld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $okD
-		return this._0024okD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $qlD
+		return this._0024qlD(p1);
 	}
 
-	private IEnumerable<int> _0024JnB(IEnumerable<int> _1)
+	private IEnumerable<int> _0024sNB(IEnumerable<int> p1)
 	{
-		List<int> _2 = null;
-		foreach (int item in _1)
+		List<int> p2 = null;
+		foreach (int item in p1)
 		{
 			ConfigDataAffixInfo configDataAffixInfo = ConfigDataLoader.Instance.GetConfigDataAffixInfo(item);
 			if (configDataAffixInfo.Type == AffixType.AffixType_EventTrigger)
 			{
-				LogicTools._0024pGb(ref _2);
-				_2.AddRange(configDataAffixInfo.ParamList);
+				LogicTools._0024vhb(ref p2);
+				p2.AddRange(configDataAffixInfo.ParamList);
 			}
 		}
-		if (_2 == null)
+		if (p2 == null)
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
 		}
-		return _2;
+		return p2;
 	}
 }

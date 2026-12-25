@@ -64,7 +64,7 @@ public class GDTribulationMainType3SceneItemController : UIControllerBase
 		PauseTimelineAtTime(0f);
 	}
 
-	private void OnClick(GameObject _1)
+	private void OnClick(GameObject p1)
 	{
 		if (EventOnClick != null)
 		{
@@ -72,58 +72,58 @@ public class GDTribulationMainType3SceneItemController : UIControllerBase
 		}
 	}
 
-	public void PlayActiveState(string _1, Action _1)
+	public void PlayActiveState(string p1, Action p2)
 	{
-		if (!string.IsNullOrEmpty(_1) && null != m_activeStateCtrl)
+		if (!string.IsNullOrEmpty(p1) && null != m_activeStateCtrl)
 		{
-			UpdateSceneStableStateItem(false, false);
-			m_activeStateCtrl.SetToUIStateExtra(_1, _1: false, _1: true, delegate
+			UpdateSceneStableStateItem(p1: false, p2: false);
+			m_activeStateCtrl.SetToUIStateExtra(p1, p2: false, p3: true, (bool flag) =>
 			{
 				m_activeStateCtrl.gameObject.SetActive(value: false);
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		}
 		else if (null != m_timelinePlayer)
 		{
-			PlayTimeLine(_1);
+			PlayTimeLine(p2);
 		}
-		else if (_1 != null)
+		else if (p2 != null)
 		{
-			_1();
+			p2();
 		}
 	}
 
-	public void PlayTimeLine(Action _1)
+	public void PlayTimeLine(Action p1)
 	{
 		if (null != m_timelinePlayer)
 		{
-			StartCoroutine(WaitTimelinePlayEnd(_1));
+			StartCoroutine(WaitTimelinePlayEnd(p1));
 		}
 		else
 		{
-			_1?.Invoke();
+			p1?.Invoke();
 		}
 	}
 
-	public void SetTimeLineVisible(bool _1)
+	public void SetTimeLineVisible(bool p1)
 	{
 		if (!(null == m_timelinePlayer))
 		{
-			if (_1)
+			if (p1)
 			{
 				m_timelinePlayer.gameObject.SetActive(value: true);
 			}
 			else if (!(m_timelinePlayer.time < 0.2))
 			{
-				m_timelinePlayer.gameObject.SetActive(_1);
+				m_timelinePlayer.gameObject.SetActive(p1);
 			}
 		}
 	}
 
-	private IEnumerator WaitTimelinePlayEnd(Action _1)
+	private IEnumerator WaitTimelinePlayEnd(Action p1)
 	{
 		m_timelinePlayer.time = 0.0;
 		m_timelinePlayer.Play();
@@ -133,39 +133,39 @@ public class GDTribulationMainType3SceneItemController : UIControllerBase
 			yield return null;
 		}
 		m_timelinePlayer.Pause();
-		_1?.Invoke();
+		p1?.Invoke();
 	}
 
-	public void UpdateSceneItem(GDTribulationSceneItemData _1)
+	public void UpdateSceneItem(GDTribulationSceneItemData p1)
 	{
-		Data = _1;
-		UpdateSceneStableStateItem(_1.IsComplete, _1.IsUnlock);
+		Data = p1;
+		UpdateSceneStableStateItem(p1.IsComplete, p1.IsUnlock);
 	}
 
-	public void UpdateSceneStableStateItem(bool _1, bool _1)
+	public void UpdateSceneStableStateItem(bool p1, bool p2)
 	{
-		string text;
-		if (_1)
+		string p3;
+		if (p1)
 		{
-			text = completeState;
+			p3 = completeState;
 		}
 		else
 		{
-			text = (_1 ? unlockState : lockState);
+			p3 = (p2 ? unlockState : lockState);
 		}
 		if (null != m_stableStateCtrl)
 		{
-			m_stableStateCtrl.SetToUIStateExtra(text);
+			m_stableStateCtrl.SetToUIStateExtra(p3);
 		}
-		float num = ((_1 && !IsBossTL) ? 1 : 0);
-		PauseTimelineAtTime(num);
+		float p4 = ((p2 && !IsBossTL) ? 1 : 0);
+		PauseTimelineAtTime(p4);
 	}
 
-	public void PauseTimelineAtTime(float _1)
+	public void PauseTimelineAtTime(float p1)
 	{
 		if (null != m_timelinePlayer)
 		{
-			double num = (double)_1 * m_timelinePlayer.duration - 0.019999999552965164;
+			double num = (double)p1 * m_timelinePlayer.duration - 0.019999999552965164;
 			m_timelinePlayer.time = ((num < 0.0) ? 0.0 : num);
 			m_timelinePlayer.Evaluate();
 			m_timelinePlayer.Pause();

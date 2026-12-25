@@ -110,21 +110,21 @@ public class FengShenYanYiPlotUnitySceneController : UIControllerBase
 		Init();
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_currentChapterNum = _1;
+		m_currentChapterNum = p1;
 		m_unrealSeaInfo = FengShenYanYiPlotUtil.GetAllUnrealSeaInfos().get_Item(m_currentChapterNum - 1);
-		m_activeCamera = GetChapterCamera(_1);
-		m_activeCamera.SetActiveSafely(_1: true);
+		m_activeCamera = GetChapterCamera(p1);
+		m_activeCamera.SetActiveSafely(p2: true);
 		UpdateDingFx();
 		SwitchFX();
 	}
 
-	public void SwitchChapter(int _1)
+	public void SwitchChapter(int p1)
 	{
-		if (m_currentChapterNum != _1)
+		if (m_currentChapterNum != p1)
 		{
-			m_currentChapterNum = _1;
+			m_currentChapterNum = p1;
 			m_unrealSeaInfo = FengShenYanYiPlotUtil.GetAllUnrealSeaInfos().get_Item(m_currentChapterNum - 1);
 			SwitchCamera();
 			SwitchFX();
@@ -147,7 +147,7 @@ public class FengShenYanYiPlotUnitySceneController : UIControllerBase
 		{
 			eventID = EventTriggerType.PointerClick
 		};
-		entry.callback.AddListener(delegate
+		entry.callback.AddListener((BaseEventData p1) =>
 		{
 			if (EventOnDingClick != null)
 			{
@@ -169,15 +169,15 @@ public class FengShenYanYiPlotUnitySceneController : UIControllerBase
 		GameObject chapterCamera = GetChapterCamera(m_currentChapterNum);
 		if (m_activeCamera != chapterCamera)
 		{
-			chapterCamera.SetActiveSafely(_1: true);
-			m_activeCamera.SetActiveSafely(_1: false);
+			chapterCamera.SetActiveSafely(p2: true);
+			m_activeCamera.SetActiveSafely(p2: false);
 			m_activeCamera = chapterCamera;
 		}
 	}
 
-	private GameObject GetChapterCamera(int _1)
+	private GameObject GetChapterCamera(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 1:
 		case 2:
@@ -187,15 +187,15 @@ public class FengShenYanYiPlotUnitySceneController : UIControllerBase
 		case 5:
 			return m_nearFrontCamera;
 		default:
-			if (_1 >= 6 && _1 <= 7)
+			if (p1 >= 6 && p1 <= 7)
 			{
 				return m_rightCamera;
 			}
-			if (_1 >= 8 && _1 <= 10)
+			if (p1 >= 8 && p1 <= 10)
 			{
 				return m_rearCamera;
 			}
-			if (_1 >= 11 && _1 <= 12)
+			if (p1 >= 11 && p1 <= 12)
 			{
 				return m_leftCamera;
 			}
@@ -211,10 +211,10 @@ public class FengShenYanYiPlotUnitySceneController : UIControllerBase
 			ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = allUnrealSeaInfos.get_Item(i - 1);
 			bool flag = FengShenYanYiPlotUtil.IsUnlockedSectionVisited(configDataUnrealSeaInfo.ID);
 			ConfigDataUnrealSeaLevelInfo unrealSeaLevelInfo = FengShenYanYiPlotUtil.GetUnrealSeaLevelInfo(configDataUnrealSeaInfo.ID);
-			bool flag2 = GameStaticVar.gamePlayer._0024ozD(unrealSeaLevelInfo.ID);
+			bool flag2 = GameStaticVar.gamePlayer._0024qae(unrealSeaLevelInfo.ID);
 			if (flag | flag2)
 			{
-				PlayDingFx(i, _1: true);
+				PlayDingFx(i, p2: true);
 			}
 		}
 	}
@@ -223,12 +223,12 @@ public class FengShenYanYiPlotUnitySceneController : UIControllerBase
 	{
 		ClearFx();
 		ConfigDataUnrealSeaLevelInfo unrealSeaLevelInfo = FengShenYanYiPlotUtil.GetUnrealSeaLevelInfo(m_unrealSeaInfo.ID);
-		bool flag = GameStaticVar.gamePlayer._0024ozD(unrealSeaLevelInfo.ID);
+		bool flag = GameStaticVar.gamePlayer._0024qae(unrealSeaLevelInfo.ID);
 		bool flag2 = FengShenYanYiPlotUtil.IsUnlockedSectionVisited(m_unrealSeaInfo.ID);
 		switch (m_currentChapterNum)
 		{
 		case 14:
-			m_boneGO.SetActiveSafely(_1: true);
+			m_boneGO.SetActiveSafely(p2: true);
 			break;
 		case 15:
 			if (!flag)
@@ -236,8 +236,8 @@ public class FengShenYanYiPlotUnitySceneController : UIControllerBase
 				m_fireEfxLoop.Play();
 				break;
 			}
-			m_greyGO.SetActiveSafely(_1: true);
-			m_heartGO.SetActiveSafely(_1: true);
+			m_greyGO.SetActiveSafely(p2: true);
+			m_heartGO.SetActiveSafely(p2: true);
 			break;
 		default:
 			if (!flag2 && !flag)
@@ -251,27 +251,27 @@ public class FengShenYanYiPlotUnitySceneController : UIControllerBase
 		FengShenYanYiPlotUtil.SetUnlockedSectionVisited(m_unrealSeaInfo.ID);
 	}
 
-	private void PlayDingFx(int _1, bool _1 = false)
+	private void PlayDingFx(int p1, bool p2 = false)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 4:
-			PlayAndStopConflictFx(m_frontEfxBirth01, m_frontEfxLoop01, m_frontEfxBirth02, m_frontEfxLoop02, _1);
+			PlayAndStopConflictFx(m_frontEfxBirth01, m_frontEfxLoop01, m_frontEfxBirth02, m_frontEfxLoop02, p2);
 			break;
 		case 5:
-			PlayAndStopConflictFx(m_frontEfxBirth02, m_frontEfxLoop02, m_frontEfxBirth01, m_frontEfxLoop01, _1);
+			PlayAndStopConflictFx(m_frontEfxBirth02, m_frontEfxLoop02, m_frontEfxBirth01, m_frontEfxLoop01, p2);
 			break;
 		case 7:
-			PlayAndStopConflictFx(m_rightEfxBirth, m_rightEfxLoop, null, null, _1);
+			PlayAndStopConflictFx(m_rightEfxBirth, m_rightEfxLoop, null, null, p2);
 			break;
 		case 9:
-			PlayAndStopConflictFx(m_rearEfxBirth01, m_rearEfxLoop01, m_rearEfxBirth02, m_rearEfxLoop02, _1);
+			PlayAndStopConflictFx(m_rearEfxBirth01, m_rearEfxLoop01, m_rearEfxBirth02, m_rearEfxLoop02, p2);
 			break;
 		case 10:
-			PlayAndStopConflictFx(m_rearEfxBirth02, m_rearEfxLoop02, m_rearEfxBirth01, m_rearEfxLoop01, _1);
+			PlayAndStopConflictFx(m_rearEfxBirth02, m_rearEfxLoop02, m_rearEfxBirth01, m_rearEfxLoop01, p2);
 			break;
 		case 12:
-			PlayAndStopConflictFx(m_leftEfxBirth, m_leftEfxLoop, null, null, _1);
+			PlayAndStopConflictFx(m_leftEfxBirth, m_leftEfxLoop, null, null, p2);
 			break;
 		case 1:
 		case 2:
@@ -283,38 +283,38 @@ public class FengShenYanYiPlotUnitySceneController : UIControllerBase
 		}
 	}
 
-	private void PlayAndStopConflictFx(ParticleSystem _1, ParticleSystem _1, ParticleSystem _1 = null, ParticleSystem _1 = null, bool _1 = false)
+	private void PlayAndStopConflictFx(ParticleSystem p1, ParticleSystem p2, ParticleSystem p3 = null, ParticleSystem p4 = null, bool p5 = false)
 	{
-		if (_1)
+		if (p5)
 		{
-			if ((bool)_1)
+			if ((bool)p4)
 			{
-				_1.Stop(withChildren: true, ParticleSystemStopBehavior.StopEmittingAndClear);
+				p4.Stop(withChildren: true, ParticleSystemStopBehavior.StopEmittingAndClear);
 			}
-			_1.Play(withChildren: true);
+			p2.Play(withChildren: true);
 		}
 		else
 		{
-			if (_1.isPlaying)
+			if (p2.isPlaying)
 			{
 				return;
 			}
-			if ((bool)_1)
+			if ((bool)p3)
 			{
-				_1.Stop(withChildren: true, ParticleSystemStopBehavior.StopEmittingAndClear);
+				p3.Stop(withChildren: true, ParticleSystemStopBehavior.StopEmittingAndClear);
 			}
-			if (_1.isPlaying)
+			if (p1.isPlaying)
 			{
 				return;
 			}
-			_1.Play(withChildren: true);
-			StartCoroutine(WaitBirthFx(_1, () =>
+			p1.Play(withChildren: true);
+			StartCoroutine(WaitBirthFx(p1, () =>
 			{
-				if ((bool)_1)
+				if ((bool)p4)
 				{
-					_1.Stop(withChildren: true, ParticleSystemStopBehavior.StopEmittingAndClear);
+					p4.Stop(withChildren: true, ParticleSystemStopBehavior.StopEmittingAndClear);
 				}
-				_1.Play(withChildren: true);
+				p2.Play(withChildren: true);
 			}));
 		}
 	}
@@ -322,15 +322,15 @@ public class FengShenYanYiPlotUnitySceneController : UIControllerBase
 	private void ClearFx()
 	{
 		m_fireEfxLoop.Stop(withChildren: true, ParticleSystemStopBehavior.StopEmittingAndClear);
-		m_heartGO.SetActiveSafely(_1: false);
-		m_greyGO.SetActiveSafely(_1: false);
-		m_boneGO.SetActiveSafely(_1: false);
+		m_heartGO.SetActiveSafely(p2: false);
+		m_greyGO.SetActiveSafely(p2: false);
+		m_boneGO.SetActiveSafely(p2: false);
 	}
 
-	private IEnumerator WaitBirthFx(ParticleSystem _1, Action _1)
+	private IEnumerator WaitBirthFx(ParticleSystem p1, Action p2)
 	{
 		yield return new WaitForSeconds(2.5f);
-		_1?.Invoke();
+		p2?.Invoke();
 	}
 
 	private void AdjustScreen()

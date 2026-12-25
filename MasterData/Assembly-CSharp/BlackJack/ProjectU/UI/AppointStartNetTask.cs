@@ -24,13 +24,13 @@ public class AppointStartNetTask : NetWorkTaskBase
 
 	public int m_completeTimeSec;
 
-	public AppointStartNetTask(int _1, int _1, int _1, List<int> _1)
+	public AppointStartNetTask(int p1, int p2, int p3, List<int> p4)
 	{
-		m_appointId = _1;
-		m_round = _1;
-		m_energyFinishCount = _1;
+		m_appointId = p1;
+		m_round = p2;
+		m_energyFinishCount = p3;
 		m_charId.Clear();
-		m_charId.AddRange(_1);
+		m_charId.AddRange(p4);
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -58,11 +58,11 @@ public class AppointStartNetTask : NetWorkTaskBase
 		return GameStaticVar.playerContext.SendAppointStartReq(m_appointId, m_round, m_charId);
 	}
 
-	protected void OnAppointStartAck(int _1, int _1, int _1, List<int> _1, DateTime _1, int _1)
+	protected void OnAppointStartAck(int p1, int p2, int p3, List<int> p4, DateTime p5, int p6)
 	{
-		Result = _1;
-		m_startTime = _1;
-		m_completeTimeSec = _1;
+		Result = p1;
+		m_startTime = p5;
+		m_completeTimeSec = p6;
 		OnTransactionComplete();
 	}
 }

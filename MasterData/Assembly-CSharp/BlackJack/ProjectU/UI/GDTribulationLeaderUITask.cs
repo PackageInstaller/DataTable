@@ -48,37 +48,37 @@ public class GDTribulationLeaderUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GDTribulationLeaderUITask StartUITask(UIIntent _1, int _1, Action<bool> _1 = null)
+	public static GDTribulationLeaderUITask StartUITask(UIIntent p1, int p2, Action<bool> p3 = null)
 	{
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p2);
 		if (configDataGDTribulationEntryInfo == null || !configDataGDTribulationEntryInfo.IsSupportLeader())
 		{
 			return null;
 		}
-		if (!GDTribulationMainUtil.IsFuncOpen(_1, _1: true))
+		if (!GDTribulationMainUtil.IsFuncOpen(p2, p2: true))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GDTribulationLeaderUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as GDTribulationLeaderUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(GDTribulationLeaderUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_EntryId, p2);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) as GDTribulationLeaderUITask;
 	}
 
-	public GDTribulationLeaderUITask(string _1)
+	public GDTribulationLeaderUITask(string p1)
 		: base(typeof(GDTribulationLeaderUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -99,11 +99,11 @@ public class GDTribulationLeaderUITask : UITask
 		}
 		if (!(m_mainCtrl == null))
 		{
-			m_mainCtrl.SetButtonClickListener("m_closeButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_closeButton", (UIControllerBase p1) =>
 			{
 				OnBackClick();
 			});
-			m_mainCtrl.SetButtonClickListener("m_changeButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_changeButton", (UIControllerBase p1) =>
 			{
 				OnChangeClick();
 			});
@@ -136,7 +136,7 @@ public class GDTribulationLeaderUITask : UITask
 		m_mainCtrl?.UpdatePanel(m_entryId, m_leaderIds, m_currentLeaderId, m_selectedLeaderId);
 		if (m_mainCtrl != null && (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume))
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateShowPanelState(_1: true);
+			UIProcess uIProcess = m_mainCtrl.CreateShowPanelState(p1: true);
 			if (uIProcess != null)
 			{
 				PlayUIProcess(uIProcess);
@@ -144,26 +144,26 @@ public class GDTribulationLeaderUITask : UITask
 		}
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_entryId = _1.GetStructParam<int>(ParamKey_EntryId);
+			m_entryId = p1.GetStructParam<int>(ParamKey_EntryId);
 		}
 	}
 
-	private void OnLeaderClick(int _1)
+	private void OnLeaderClick(int p1)
 	{
-		m_selectedLeaderId = _1;
-		GDTribulationLeaderUtil.SetNewUnlockSkillMarkRead(m_entryId, _1);
+		m_selectedLeaderId = p1;
+		GDTribulationLeaderUtil.SetNewUnlockSkillMarkRead(m_entryId, p1);
 		m_mainCtrl?.UpdatePanel(m_entryId, m_leaderIds, m_currentLeaderId, m_selectedLeaderId);
 	}
 
 	private void OnChangeClick()
 	{
-		if (!GameStaticVar.gamePlayer._0024EUD(m_entryId, m_selectedLeaderId, out var ))
+		if (!GameStaticVar.gamePlayer._0024GVD(m_entryId, m_selectedLeaderId, out var p))
 		{
-			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		new GDTribulationLeaderChangeNetTask(m_entryId, m_selectedLeaderId).Send((GDTribulationLeaderChangeNetTask gDTribulationLeaderChangeNetTask) =>
@@ -186,8 +186,8 @@ public class GDTribulationLeaderUITask : UITask
 
 	private void OnBackClick()
 	{
-		UIProcess uIProcess = m_mainCtrl?.CreateShowPanelState(_1: false);
-		PlayUIProcess(uIProcess, _1: true, delegate
+		UIProcess p = m_mainCtrl?.CreateShowPanelState(p1: false);
+		PlayUIProcess(p, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
@@ -196,7 +196,7 @@ public class GDTribulationLeaderUITask : UITask
 
 	private int GetCurrentLeaderId()
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(m_entryId);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024zXd(m_entryId);
 		if (gDTribulationEntryInfo != null && gDTribulationEntryInfo.LeaderCharId > 0)
 		{
 			return gDTribulationEntryInfo.LeaderCharId;

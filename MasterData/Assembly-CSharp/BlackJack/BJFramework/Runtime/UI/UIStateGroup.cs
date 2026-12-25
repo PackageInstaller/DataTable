@@ -17,23 +17,23 @@ public class UIStateGroup
 
 	private Action<bool> m_onEndAction;
 
-	public void Play(Action<bool> _1)
+	public void Play(Action<bool> p1)
 	{
-		m_onEndAction = _1;
+		m_onEndAction = p1;
 		switch (m_executeMode)
 		{
 		case UIStateExecuteMode.Single:
 			if (m_uiStateController == null)
 			{
-				SinglePlayOnEnd(_1: true);
+				SinglePlayOnEnd(p1: true);
 			}
 			else
 			{
-				m_uiStateController.SetToUIStateExtra(m_stateName, _1: false, _1: true, SinglePlayOnEnd);
+				m_uiStateController.SetToUIStateExtra(m_stateName, p2: false, p3: true, SinglePlayOnEnd);
 			}
 			break;
 		case UIStateExecuteMode.Serial:
-			SerialPlayOnEnd(_1: true);
+			SerialPlayOnEnd(p1: true);
 			break;
 		case UIStateExecuteMode.Parallel:
 		{
@@ -48,16 +48,16 @@ public class UIStateGroup
 		m_playCompletedCount = 0;
 	}
 
-	public void SinglePlayOnEnd(bool _1)
+	public void SinglePlayOnEnd(bool p1)
 	{
-		FireOnEndAction(_1);
+		FireOnEndAction(p1);
 	}
 
-	public void SerialPlayOnEnd(bool _1)
+	public void SerialPlayOnEnd(bool p1)
 	{
 		if (m_playCompletedCount == m_childList.Length)
 		{
-			FireOnEndAction(_1);
+			FireOnEndAction(p1);
 			Debug.LogError("SerialPlayOnEnd");
 		}
 		else
@@ -67,11 +67,11 @@ public class UIStateGroup
 		}
 	}
 
-	public void ParallelPlayOnEnd(bool _1)
+	public void ParallelPlayOnEnd(bool p1)
 	{
 		if (m_playCompletedCount == m_childList.Length)
 		{
-			FireOnEndAction(_1);
+			FireOnEndAction(p1);
 			Debug.LogError("ParallelPlayOnEnd");
 		}
 		else
@@ -80,13 +80,13 @@ public class UIStateGroup
 		}
 	}
 
-	private void FireOnEndAction(bool _1)
+	private void FireOnEndAction(bool p1)
 	{
 		if (m_onEndAction != null)
 		{
 			Action<bool> onEndAction = m_onEndAction;
 			m_onEndAction = null;
-			onEndAction(_1);
+			onEndAction(p1);
 		}
 	}
 }

@@ -5,7 +5,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JiangHuEventRsltPopUpUITask(string _1) : UITask(_1)
+public class JiangHuEventRsltPopUpUITask(string p1) : UITask(p1)
 {
 	private LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -42,24 +42,24 @@ public class JiangHuEventRsltPopUpUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlDescArray;
 
-	public static void StartUITask(bool _1, CliqueChallengeEventType _1)
+	public static void StartUITask(bool p1, CliqueChallengeEventType p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(JiangHuEventRsltPopUpUITask).Name);
-		uIIntentCustom.SetParam(isAchievedKey, _1);
-		uIIntentCustom.SetParam(EventTypeKey, _1);
+		uIIntentCustom.SetParam(isAchievedKey, p1);
+		uIIntentCustom.SetParam(EventTypeKey, p2);
 		UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		OnAnalyzeParam(_1);
-		return base.OnStart(_1, _1);
+		OnAnalyzeParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		OnAnalyzeParam(_1);
-		return base.OnResume(_1, _1);
+		OnAnalyzeParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -68,9 +68,9 @@ public class JiangHuEventRsltPopUpUITask(string _1) : UITask(_1)
 		m_mainCtrl = m_uiCtrlArray[0] as JiangHuEventRsltPopupUIController;
 	}
 
-	private void OnAnalyzeParam(UIIntent _1)
+	private void OnAnalyzeParam(UIIntent p1)
 	{
-		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
+		UIIntentCustom uIIntentCustom = p1 as UIIntentCustom;
 		m_isAchieved = uIIntentCustom.GetStructParam<bool>(isAchievedKey);
 		m_challengeType = uIIntentCustom.GetStructParam<CliqueChallengeEventType>(EventTypeKey);
 	}
@@ -78,7 +78,7 @@ public class JiangHuEventRsltPopUpUITask(string _1) : UITask(_1)
 	protected override void UpdateView()
 	{
 		m_mainCtrl.SwitchState(m_isAchieved, m_challengeType);
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(m_isAchieved), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(m_isAchieved), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 		});

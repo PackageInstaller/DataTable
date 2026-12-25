@@ -63,13 +63,13 @@ public sealed class ConfigDataHomeCharReplaceAni : IMessage<ConfigDataHomeCharRe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeCharReplaceAni(ConfigDataHomeCharReplaceAni _1)
+	public ConfigDataHomeCharReplaceAni(ConfigDataHomeCharReplaceAni p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		OriginAction_ = _1.OriginAction_.Clone();
-		ReplaceAction_ = _1.ReplaceAction_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		OriginAction_ = p1.OriginAction_.Clone();
+		ReplaceAction_ = p1.ReplaceAction_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ConfigDataHomeCharReplaceAni : IMessage<ConfigDataHomeCharRe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeCharReplaceAni);
+		return Equals(p1 as ConfigDataHomeCharReplaceAni);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeCharReplaceAni _1)
+	public bool Equals(ConfigDataHomeCharReplaceAni p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!OriginAction_.Equals(_1.OriginAction_))
+		if (!OriginAction_.Equals(p1.OriginAction_))
 		{
 			return false;
 		}
-		if (!ReplaceAction_.Equals(_1.ReplaceAction_))
+		if (!ReplaceAction_.Equals(p1.ReplaceAction_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ConfigDataHomeCharReplaceAni : IMessage<ConfigDataHomeCharRe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		OriginAction_.WriteTo(_1, _repeated_OriginAction_codec);
-		ReplaceAction_.WriteTo(_1, _repeated_ReplaceAction_codec);
+		OriginAction_.WriteTo(p1, _repeated_OriginAction_codec);
+		ReplaceAction_.WriteTo(p1, _repeated_ReplaceAction_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,20 +167,20 @@ public sealed class ConfigDataHomeCharReplaceAni : IMessage<ConfigDataHomeCharRe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeCharReplaceAni _1)
+	public void MergeFrom(ConfigDataHomeCharReplaceAni p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (OriginAction_ == CommonFields.DefaultStrings)
 		{
 			OriginAction_ = CommonFields.TempStrings;
-			OriginAction_.Add(_1.OriginAction_);
+			OriginAction_.Add(p1.OriginAction_);
 			if (OriginAction_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -192,12 +192,12 @@ public sealed class ConfigDataHomeCharReplaceAni : IMessage<ConfigDataHomeCharRe
 		}
 		else
 		{
-			OriginAction_.Add(_1.OriginAction_);
+			OriginAction_.Add(p1.OriginAction_);
 		}
 		if (ReplaceAction_ == CommonFields.DefaultStrings)
 		{
 			ReplaceAction_ = CommonFields.TempStrings;
-			ReplaceAction_.Add(_1.ReplaceAction_);
+			ReplaceAction_.Add(p1.ReplaceAction_);
 			if (ReplaceAction_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -209,30 +209,30 @@ public sealed class ConfigDataHomeCharReplaceAni : IMessage<ConfigDataHomeCharRe
 		}
 		else
 		{
-			ReplaceAction_.Add(_1.ReplaceAction_);
+			ReplaceAction_.Add(p1.ReplaceAction_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (OriginAction_ == CommonFields.DefaultStrings)
 				{
 					OriginAction_ = CommonFields.TempStrings;
-					OriginAction_.AddEntriesFrom(_1, _repeated_OriginAction_codec);
+					OriginAction_.AddEntriesFrom(p1, _repeated_OriginAction_codec);
 					if (OriginAction_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -244,14 +244,14 @@ public sealed class ConfigDataHomeCharReplaceAni : IMessage<ConfigDataHomeCharRe
 				}
 				else
 				{
-					OriginAction_.AddEntriesFrom(_1, _repeated_OriginAction_codec);
+					OriginAction_.AddEntriesFrom(p1, _repeated_OriginAction_codec);
 				}
 				break;
 			case 34u:
 				if (ReplaceAction_ == CommonFields.DefaultStrings)
 				{
 					ReplaceAction_ = CommonFields.TempStrings;
-					ReplaceAction_.AddEntriesFrom(_1, _repeated_ReplaceAction_codec);
+					ReplaceAction_.AddEntriesFrom(p1, _repeated_ReplaceAction_codec);
 					if (ReplaceAction_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -263,7 +263,7 @@ public sealed class ConfigDataHomeCharReplaceAni : IMessage<ConfigDataHomeCharRe
 				}
 				else
 				{
-					ReplaceAction_.AddEntriesFrom(_1, _repeated_ReplaceAction_codec);
+					ReplaceAction_.AddEntriesFrom(p1, _repeated_ReplaceAction_codec);
 				}
 				break;
 			}

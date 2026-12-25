@@ -53,20 +53,20 @@ public class HallRestUIController : UIControllerBase
 
 	public SouShenDayPeriod DayPeriod => m_souShenPerioid;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdatePanel()
 	{
-		if (GameStaticVar.gamePlayer._0024vee() == null)
+		if (GameStaticVar.gamePlayer._0024DFe() == null)
 		{
 			Debug.LogError("In UpdatePanel, get conf error ~~~~!!!");
 		}
-		if (m_souShenPerioid == SouShenDayPeriod.SouShenDayPeriod_Unknow && GameStaticVar.gamePlayer._0024vee() != null)
+		if (m_souShenPerioid == SouShenDayPeriod.SouShenDayPeriod_Unknow && GameStaticVar.gamePlayer._0024DFe() != null)
 		{
-			m_souShenPerioid = GameStaticVar.gamePlayer._0024vee().DLCTime.DayPeriod;
+			m_souShenPerioid = GameStaticVar.gamePlayer._0024DFe().DLCTime.DayPeriod;
 		}
 		ShowList();
 		m_pointerRoot.SetToUIStateExtra("Common");
@@ -77,32 +77,32 @@ public class HallRestUIController : UIControllerBase
 	private void UpdateConfirmState()
 	{
 		SouShenDayPeriod souShenDayPeriod = m_souShenPerioid;
-		if (GameStaticVar.gamePlayer._0024vee() != null)
+		if (GameStaticVar.gamePlayer._0024DFe() != null)
 		{
-			souShenDayPeriod = GameStaticVar.gamePlayer._0024vee().DLCTime.DayPeriod;
+			souShenDayPeriod = GameStaticVar.gamePlayer._0024DFe().DLCTime.DayPeriod;
 		}
 		m_confirmCtrl.SetToUIStateExtra((m_souShenPerioid == souShenDayPeriod) ? "Grey" : "Normal");
 	}
 
-	private void SetChooseGroup(SouShenDayPeriod _1)
+	private void SetChooseGroup(SouShenDayPeriod p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case SouShenDayPeriod.SouShenDayPeriod_Morning:
 			m_chooseGroup.SetToUIStateExtra("ChooseMorning");
-			m_middleText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShouShenTip1);
+			m_middleText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ShouShenTip1);
 			break;
 		case SouShenDayPeriod.SouShenDayPeriod_Noon:
 			m_chooseGroup.SetToUIStateExtra("ChooseNoon");
-			m_middleText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShouShenTip2);
+			m_middleText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ShouShenTip2);
 			break;
 		case SouShenDayPeriod.SouShenDayPeriod_Evening:
 			m_chooseGroup.SetToUIStateExtra("ChooseEvening");
-			m_middleText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShouShenTip3);
+			m_middleText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ShouShenTip3);
 			break;
 		case SouShenDayPeriod.SouShenDayPeriod_MidNight:
 			m_chooseGroup.SetToUIStateExtra("ChooseMidnight");
-			m_middleText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShouShenTip4);
+			m_middleText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ShouShenTip4);
 			break;
 		}
 	}
@@ -121,9 +121,9 @@ public class HallRestUIController : UIControllerBase
 		AddCtrl(m_midnight.gameObject);
 	}
 
-	private void AddCtrl(GameObject _1)
+	private void AddCtrl(GameObject p1)
 	{
-		HallRestUIItemController hallRestUIItemController = GameObjectUtility.AddControllerToGameObject<HallRestUIItemController>(_1);
+		HallRestUIItemController hallRestUIItemController = GameObjectUtility.AddControllerToGameObject<HallRestUIItemController>(p1);
 		hallRestUIItemController.EventOnClick += CtrlOnEventOnClick;
 		m_restCtrls.Add(hallRestUIItemController);
 	}
@@ -143,9 +143,9 @@ public class HallRestUIController : UIControllerBase
 		}
 	}
 
-	private void CtrlOnEventOnClick(SouShenDayPeriod _1)
+	private void CtrlOnEventOnClick(SouShenDayPeriod p1)
 	{
-		m_souShenPerioid = _1;
+		m_souShenPerioid = p1;
 		m_pointerRoot.SetToUIStateExtra("Choose");
 		SetChooseGroup(m_souShenPerioid);
 		UpdateConfirmState();

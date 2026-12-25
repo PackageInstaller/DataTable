@@ -8,30 +8,30 @@ namespace BlackJack.ProjectU.UI;
 
 public class BattleSouShenRefinerSKillItemUI : UIControllerBase, IDragHandler, IEventSystemHandler, IBeginDragHandler, IEndDragHandler
 {
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 		if (CanUse())
 		{
-			Vector2 vector = BattleCardGameHelper.GetCurrentTouchPosition();
-			Singleton<EventManager>.Instance._0024wNb(EventID.SouShenBattleRefinerSKillOnDrag, this, vector);
+			Vector2 p2 = BattleCardGameHelper.GetCurrentTouchPosition();
+			Singleton<EventManager>.Instance._0024cOb(EventID.SouShenBattleRefinerSKillOnDrag, this, p2);
 		}
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
 		if (CanUse())
 		{
-			Vector2 vector = BattleCardGameHelper.GetCurrentTouchPosition();
-			Singleton<EventManager>.Instance._0024wNb(EventID.SouShenBattleRefinerSKillDragBegin, this, vector);
+			Vector2 p2 = BattleCardGameHelper.GetCurrentTouchPosition();
+			Singleton<EventManager>.Instance._0024cOb(EventID.SouShenBattleRefinerSKillDragBegin, this, p2);
 		}
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		if (CanUse())
 		{
-			Vector2 vector = BattleCardGameHelper.GetCurrentTouchPosition();
-			Singleton<EventManager>.Instance._0024wNb(EventID.SouShenBattleRefinerSKillDragEnd, this, vector);
+			Vector2 p2 = BattleCardGameHelper.GetCurrentTouchPosition();
+			Singleton<EventManager>.Instance._0024cOb(EventID.SouShenBattleRefinerSKillDragEnd, this, p2);
 		}
 	}
 
@@ -45,7 +45,7 @@ public class BattleSouShenRefinerSKillItemUI : UIControllerBase, IDragHandler, I
 		{
 			return false;
 		}
-		if (!BattleCardGameHelper.GetPlayerRefiner()._0024whA(out var _))
+		if (!BattleCardGameHelper.GetPlayerRefiner()._0024KHA(out var _))
 		{
 			return false;
 		}

@@ -27,29 +27,29 @@ public class RefineDemonGameInstance
 	public bool m_isServerCheckInstance;
 
 	[CompilerGenerated]
-	private Action<RefineDemonOrder> _0024Wrb;
+	private Action<RefineDemonOrder> _0024tRb;
 
 	[CompilerGenerated]
-	private Action<RefineDemonOrder> _0024xrb;
+	private Action<RefineDemonOrder> _0024TRb;
 
 	[CompilerGenerated]
-	private Action<DemonRefiningFurnace> _0024Xrb;
+	private Action<DemonRefiningFurnace> _0024uRb;
 
 	[CompilerGenerated]
-	private Action<DemonRefiningFurnace> _0024yrb;
+	private Action<DemonRefiningFurnace> _0024URb;
 
 	[CompilerGenerated]
-	private Action<int> _0024Yrb;
+	private Action<int> _0024vRb;
 
 	[CompilerGenerated]
-	private Action<int, int, RefineDemonOrder> _0024zrb;
+	private Action<int, int, RefineDemonOrder> _0024VRb;
 
 	[CompilerGenerated]
-	private Action _0024Zrb;
+	private Action _0024wRb;
 
 	public DemonRefineServerAgent m_serverAgent;
 
-	private List<int> _0024aRb;
+	private List<int> _0024WRb;
 
 	public static int MaxFurnaceCount = 3;
 
@@ -58,26 +58,26 @@ public class RefineDemonGameInstance
 		[CompilerGenerated]
 		add
 		{
-			Action<RefineDemonOrder> action = _0024Wrb;
+			Action<RefineDemonOrder> action = _0024tRb;
 			Action<RefineDemonOrder> action2;
 			do
 			{
 				action2 = action;
 				Action<RefineDemonOrder> value2 = (Action<RefineDemonOrder>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Wrb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024tRb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<RefineDemonOrder> action = _0024Wrb;
+			Action<RefineDemonOrder> action = _0024tRb;
 			Action<RefineDemonOrder> action2;
 			do
 			{
 				action2 = action;
 				Action<RefineDemonOrder> value2 = (Action<RefineDemonOrder>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Wrb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024tRb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -88,26 +88,26 @@ public class RefineDemonGameInstance
 		[CompilerGenerated]
 		add
 		{
-			Action<RefineDemonOrder> action = _0024xrb;
+			Action<RefineDemonOrder> action = _0024TRb;
 			Action<RefineDemonOrder> action2;
 			do
 			{
 				action2 = action;
 				Action<RefineDemonOrder> value2 = (Action<RefineDemonOrder>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024xrb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024TRb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<RefineDemonOrder> action = _0024xrb;
+			Action<RefineDemonOrder> action = _0024TRb;
 			Action<RefineDemonOrder> action2;
 			do
 			{
 				action2 = action;
 				Action<RefineDemonOrder> value2 = (Action<RefineDemonOrder>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024xrb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024TRb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -118,26 +118,26 @@ public class RefineDemonGameInstance
 		[CompilerGenerated]
 		add
 		{
-			Action<DemonRefiningFurnace> action = _0024Xrb;
+			Action<DemonRefiningFurnace> action = _0024uRb;
 			Action<DemonRefiningFurnace> action2;
 			do
 			{
 				action2 = action;
 				Action<DemonRefiningFurnace> value2 = (Action<DemonRefiningFurnace>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Xrb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024uRb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<DemonRefiningFurnace> action = _0024Xrb;
+			Action<DemonRefiningFurnace> action = _0024uRb;
 			Action<DemonRefiningFurnace> action2;
 			do
 			{
 				action2 = action;
 				Action<DemonRefiningFurnace> value2 = (Action<DemonRefiningFurnace>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Xrb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024uRb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -148,26 +148,26 @@ public class RefineDemonGameInstance
 		[CompilerGenerated]
 		add
 		{
-			Action<DemonRefiningFurnace> action = _0024yrb;
+			Action<DemonRefiningFurnace> action = _0024URb;
 			Action<DemonRefiningFurnace> action2;
 			do
 			{
 				action2 = action;
 				Action<DemonRefiningFurnace> value2 = (Action<DemonRefiningFurnace>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024yrb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024URb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<DemonRefiningFurnace> action = _0024yrb;
+			Action<DemonRefiningFurnace> action = _0024URb;
 			Action<DemonRefiningFurnace> action2;
 			do
 			{
 				action2 = action;
 				Action<DemonRefiningFurnace> value2 = (Action<DemonRefiningFurnace>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024yrb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024URb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -178,26 +178,26 @@ public class RefineDemonGameInstance
 		[CompilerGenerated]
 		add
 		{
-			Action<int> action = _0024Yrb;
+			Action<int> action = _0024vRb;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Yrb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024vRb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int> action = _0024Yrb;
+			Action<int> action = _0024vRb;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Yrb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024vRb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -208,26 +208,26 @@ public class RefineDemonGameInstance
 		[CompilerGenerated]
 		add
 		{
-			Action<int, int, RefineDemonOrder> action = _0024zrb;
+			Action<int, int, RefineDemonOrder> action = _0024VRb;
 			Action<int, int, RefineDemonOrder> action2;
 			do
 			{
 				action2 = action;
 				Action<int, int, RefineDemonOrder> value2 = (Action<int, int, RefineDemonOrder>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024zrb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024VRb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int, int, RefineDemonOrder> action = _0024zrb;
+			Action<int, int, RefineDemonOrder> action = _0024VRb;
 			Action<int, int, RefineDemonOrder> action2;
 			do
 			{
 				action2 = action;
 				Action<int, int, RefineDemonOrder> value2 = (Action<int, int, RefineDemonOrder>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024zrb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024VRb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -238,160 +238,160 @@ public class RefineDemonGameInstance
 		[CompilerGenerated]
 		add
 		{
-			Action action = _0024Zrb;
+			Action action = _0024wRb;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Zrb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024wRb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action action = _0024Zrb;
+			Action action = _0024wRb;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Zrb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024wRb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	public static RefineDemonGameInstance _0024asc(IGamePlayerYunShanBase _1, int _1, RandomFix64 _1, bool _1)
+	public static RefineDemonGameInstance _0024uSc(IGamePlayerYunShanBase p1, int p2, RandomFix64 p3, bool p4)
 	{
 		RefineDemonGameInstance refineDemonGameInstance = new RefineDemonGameInstance();
-		refineDemonGameInstance.m_context = RefineDemonGameContext._0024ZRc(_1, _1, _1);
+		refineDemonGameInstance.m_context = RefineDemonGameContext._0024TSc(p1, p2, p3);
 		refineDemonGameInstance.m_state = State.BeforeStart;
-		refineDemonGameInstance.m_isServerCheckInstance = _1;
+		refineDemonGameInstance.m_isServerCheckInstance = p4;
 		if (refineDemonGameInstance.m_isServerCheckInstance)
 		{
-			refineDemonGameInstance.m_serverAgent = DemonRefineServerAgent._0024RRc(refineDemonGameInstance);
+			refineDemonGameInstance.m_serverAgent = DemonRefineServerAgent._0024LSc(refineDemonGameInstance);
 		}
-		refineDemonGameInstance._0024aRb = new List<int>();
+		refineDemonGameInstance._0024WRb = new List<int>();
 		return refineDemonGameInstance;
 	}
 
-	private bool _0024Asc(int _1)
+	private bool _0024USc(int p1)
 	{
-		if (_1 < 0 || _1 >= m_context.m_furnaces.Count)
+		if (p1 < 0 || p1 >= m_context.m_furnaces.Count)
 		{
-			DebugUtility._0024rdb("炉子序号错误");
+			DebugUtility._0024WDb("炉子序号错误");
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024bsc(int _1, RefineDemonFireLevel _1)
+	public bool _0024vSc(int p1, RefineDemonFireLevel p2)
 	{
-		if (!_0024Asc(_1))
+		if (!_0024USc(p1))
 		{
 			return false;
 		}
-		DemonRefiningFurnace demonRefiningFurnace = m_context.m_furnaces.get_Item(_1);
+		DemonRefiningFurnace demonRefiningFurnace = m_context.m_furnaces.get_Item(p1);
 		if (demonRefiningFurnace.m_state != DemonRefiningFurnace.State.Idle)
 		{
-			DebugUtility._0024rdb("只能在炉子idle状态改变火力");
+			DebugUtility._0024WDb("只能在炉子idle状态改变火力");
 			return false;
 		}
-		if (demonRefiningFurnace.m_fireLevel == _1)
+		if (demonRefiningFurnace.m_fireLevel == p2)
 		{
 			return false;
 		}
-		if (_1 == RefineDemonFireLevel.RefineDemonFireLevel_HighFire && !m_context.m_canUseHighFireLevel)
+		if (p2 == RefineDemonFireLevel.RefineDemonFireLevel_HighFire && !m_context.m_canUseHighFireLevel)
 		{
 			return false;
 		}
-		demonRefiningFurnace.m_fireLevel = _1;
-		if (_0024yrb != null)
+		demonRefiningFurnace.m_fireLevel = p2;
+		if (_0024URb != null)
 		{
-			_0024yrb(demonRefiningFurnace);
+			_0024URb(demonRefiningFurnace);
 		}
 		return true;
 	}
 
-	public void _0024Bsc(int _1)
+	public void _0024VSc(int p1)
 	{
-		if (!this._0024Msc(_1, _0024aRb))
+		if (!this._0024Gtc(p1, _0024WRb))
 		{
-			DebugUtility._0024qdb($"TryGetNewRecipes currentSeconds:{_1} 无新派单 ");
+			DebugUtility._0024VDb($"TryGetNewRecipes currentSeconds:{p1} 无新派单 ");
 			return;
 		}
-		DebugUtility._0024qdb($"TryGetNewRecipes currentSeconds:{_1} 拉取新派单数:{_0024aRb.Count}");
-		foreach (int item in _0024aRb)
+		DebugUtility._0024VDb($"TryGetNewRecipes currentSeconds:{p1} 拉取新派单数:{_0024WRb.Count}");
+		foreach (int item in _0024WRb)
 		{
-			_0024Isc(_0024isc(item, _1: false));
+			_0024Ctc(_0024ctc(item, p2: false));
 		}
-		_0024aRb.Clear();
+		_0024WRb.Clear();
 	}
 
-	public float _0024csc()
+	public float _0024wSc()
 	{
 		return m_context.m_totalMillSeconds - m_context.m_usedMillSeconds;
 	}
 
-	public int _0024Csc()
+	public int _0024WSc()
 	{
 		return m_context.m_currentScore;
 	}
 
-	public int _0024dsc(int _1, int _1)
+	public int _0024xSc(int p1, int p2)
 	{
-		if (!_0024Asc(_1))
+		if (!_0024USc(p1))
 		{
 			return -1;
 		}
-		ConfigDataRefineDemonMaterialInfo configDataRefineDemonMaterialInfo = ConfigDataLoader.Instance.GetConfigDataRefineDemonMaterialInfo(_1);
-		DemonRefiningFurnace demonRefiningFurnace = m_context.m_furnaces.get_Item(_1);
+		ConfigDataRefineDemonMaterialInfo configDataRefineDemonMaterialInfo = ConfigDataLoader.Instance.GetConfigDataRefineDemonMaterialInfo(p2);
+		DemonRefiningFurnace demonRefiningFurnace = m_context.m_furnaces.get_Item(p1);
 		switch (configDataRefineDemonMaterialInfo.Type)
 		{
 		case RefineDemonMaterialType.RefineDemonMaterialType_Armor:
-			demonRefiningFurnace.m_weaponId = ((demonRefiningFurnace.m_weaponId != _1) ? _1 : 0);
+			demonRefiningFurnace.m_weaponId = ((demonRefiningFurnace.m_weaponId != p2) ? p2 : 0);
 			break;
 		case RefineDemonMaterialType.RefineDemonMaterialType_Color:
-			if (demonRefiningFurnace.m_gemIds.Contains(_1))
+			if (demonRefiningFurnace.m_gemIds.Contains(p2))
 			{
-				demonRefiningFurnace.m_gemIds.Remove(_1);
+				demonRefiningFurnace.m_gemIds.Remove(p2);
 				break;
 			}
 			if (demonRefiningFurnace.m_gemIds.Count < 3)
 			{
-				demonRefiningFurnace.m_gemIds.Add(_1);
+				demonRefiningFurnace.m_gemIds.Add(p2);
 				break;
 			}
 			return 6;
 		case RefineDemonMaterialType.RefineDemonMaterialType_Demon:
-			demonRefiningFurnace.m_demonId = ((demonRefiningFurnace.m_demonId != _1) ? _1 : 0);
+			demonRefiningFurnace.m_demonId = ((demonRefiningFurnace.m_demonId != p2) ? p2 : 0);
 			break;
 		}
-		if (_0024Xrb != null)
+		if (_0024uRb != null)
 		{
-			_0024Xrb(demonRefiningFurnace);
+			_0024uRb(demonRefiningFurnace);
 		}
 		return 0;
 	}
 
-	public int _0024Dsc(int _1)
+	public int _0024XSc(int p1)
 	{
-		if (!_0024Asc(_1))
+		if (!_0024USc(p1))
 		{
 			return -1;
 		}
-		return m_context.m_furnaces.get_Item(_1)._0024vRc();
+		return m_context.m_furnaces.get_Item(p1)._0024pSc();
 	}
 
-	public int _0024esc(int _1)
+	public int _0024ySc(int p1)
 	{
-		if (!_0024Asc(_1))
+		if (!_0024USc(p1))
 		{
 			return -1;
 		}
-		RefineDemonOrder refineDemonOrder = m_context.m_furnaces.get_Item(_1)._0024VRc();
+		RefineDemonOrder refineDemonOrder = m_context.m_furnaces.get_Item(p1)._0024PSc();
 		if (refineDemonOrder == null)
 		{
 			return 5;
@@ -408,75 +408,75 @@ public class RefineDemonGameInstance
 		{
 			m_context.m_completedRandomOrderCount++;
 		}
-		_0024Esc(refineDemonOrder, _1);
-		_0024Fsc(_1);
-		_0024Jsc(refineDemonOrder);
+		_0024YSc(refineDemonOrder, p1);
+		_0024ZSc(p1);
+		_0024Dtc(refineDemonOrder);
 		return 0;
 	}
 
-	private void _0024Esc(RefineDemonOrder _1, int _1)
+	private void _0024YSc(RefineDemonOrder p1, int p2)
 	{
-		int num = _0024fsc(_1);
+		int num = _0024zSc(p1);
 		m_context.m_currentScore += num;
-		if (_0024Yrb != null)
+		if (_0024vRb != null)
 		{
-			_0024Yrb(m_context.m_currentScore);
+			_0024vRb(m_context.m_currentScore);
 		}
-		if (_0024zrb != null)
+		if (_0024VRb != null)
 		{
-			_0024zrb(_1, num, _1);
+			_0024VRb(p2, num, p1);
 		}
 	}
 
-	private int _0024fsc(RefineDemonOrder _1)
+	private int _0024zSc(RefineDemonOrder p1)
 	{
 		int num = 0;
-		RepeatedField<LeftTime2ScoreRate> leftTimeRewards = _1.m_orderInfoConfig.LeftTimeRewards;
+		RepeatedField<LeftTime2ScoreRate> leftTimeRewards = p1.m_orderInfoConfig.LeftTimeRewards;
 		for (int i = 0; i < leftTimeRewards.Count; i++)
 		{
-			if (_1.m_leftTimeMillSeconds >= leftTimeRewards.get_Item(i).Time)
+			if (p1.m_leftTimeMillSeconds >= leftTimeRewards.get_Item(i).Time)
 			{
 				num = leftTimeRewards.get_Item(i).Score;
 				break;
 			}
 		}
-		if (_1.m_isBonusOrder)
+		if (p1.m_isBonusOrder)
 		{
-			num = num * _1.m_refineDemonGameContext.m_orderDispatchInfo.BonusOrderRate / 100;
+			num = num * p1.m_refineDemonGameContext.m_orderDispatchInfo.BonusOrderRate / 100;
 		}
-		return _1.m_orderInfoConfig.FinishScore * num / 100;
+		return p1.m_orderInfoConfig.FinishScore * num / 100;
 	}
 
-	public bool _0024Fsc(int _1)
+	public bool _0024ZSc(int p1)
 	{
-		if (!_0024Asc(_1))
+		if (!_0024USc(p1))
 		{
 			return false;
 		}
-		bool result = m_context.m_furnaces.get_Item(_1)._0024URc();
-		if (_0024Xrb != null)
+		bool result = m_context.m_furnaces.get_Item(p1)._0024OSc();
+		if (_0024uRb != null)
 		{
-			_0024Xrb(m_context.m_furnaces.get_Item(_1));
+			_0024uRb(m_context.m_furnaces.get_Item(p1));
 		}
 		return result;
 	}
 
-	public void _0024gsc()
+	public void _0024atc()
 	{
 		if (m_state != State.BeforeStart)
 		{
-			DebugUtility._0024rdb($"开始游戏错误 当前状态 {m_state}");
+			DebugUtility._0024WDb($"开始游戏错误 当前状态 {m_state}");
 			return;
 		}
 		m_state = State.Running;
-		_0024Bsc(0);
+		_0024VSc(0);
 		if (m_isServerCheckInstance)
 		{
-			_0024ksc();
+			_0024etc();
 		}
 	}
 
-	public bool _0024Gsc()
+	public bool _0024Atc()
 	{
 		if (m_state == State.Finish)
 		{
@@ -484,75 +484,75 @@ public class RefineDemonGameInstance
 		}
 		if (m_state != State.Running && m_state != State.Pause)
 		{
-			DebugUtility._0024rdb($"结束游戏错误 当前状态 {m_state}");
+			DebugUtility._0024WDb($"结束游戏错误 当前状态 {m_state}");
 			return false;
 		}
 		m_state = State.Finish;
-		if (_0024Zrb != null)
+		if (_0024wRb != null)
 		{
-			_0024Zrb();
+			_0024wRb();
 		}
 		return true;
 	}
 
-	public bool _0024hsc(int _1)
+	public bool _0024btc(int p1)
 	{
 		if (m_state != State.Running)
 		{
-			DebugUtility._0024rdb($"逻辑层运行一秒错误 当前状态 {m_state}");
+			DebugUtility._0024WDb($"逻辑层运行一秒错误 当前状态 {m_state}");
 			return false;
 		}
 		int usedMillSeconds = m_context.m_usedMillSeconds;
-		int num = Math.Min(usedMillSeconds + _1, m_context.m_totalMillSeconds);
+		int num = Math.Min(usedMillSeconds + p1, m_context.m_totalMillSeconds);
 		if (num / 1000 == usedMillSeconds / 1000)
 		{
-			_0024Ksc(_1);
-			m_context.m_usedMillSeconds += _1;
+			_0024Etc(p1);
+			m_context.m_usedMillSeconds += p1;
 			return true;
 		}
 		while (m_context.m_usedMillSeconds / 1000 < num / 1000)
 		{
 			int num2 = m_context.m_usedMillSeconds / 1000 + 1;
-			int num3 = num2 * 1000 - m_context.m_usedMillSeconds;
-			_0024Hsc(num3, num2);
+			int p2 = num2 * 1000 - m_context.m_usedMillSeconds;
+			_0024Btc(p2, num2);
 			m_context.m_usedMillSeconds = num2 * 1000;
 		}
 		if (num > m_context.m_usedMillSeconds)
 		{
-			_0024Ksc(num - m_context.m_usedMillSeconds);
+			_0024Etc(num - m_context.m_usedMillSeconds);
 			m_context.m_usedMillSeconds = num;
 		}
-		if (_0024csc() == 0f)
+		if (_0024wSc() == 0f)
 		{
-			_0024Gsc();
+			_0024Atc();
 		}
 		return true;
 	}
 
-	private void _0024Hsc(int _1, int _1)
+	private void _0024Btc(int p1, int p2)
 	{
-		_0024Ksc(_1);
-		_0024Bsc(_1);
+		_0024Etc(p1);
+		_0024VSc(p2);
 		if (m_isServerCheckInstance)
 		{
-			_0024ksc();
+			_0024etc();
 		}
-		if (_0024csc() < 0f)
+		if (_0024wSc() < 0f)
 		{
-			DebugUtility._0024rdb("已结束 不能继续运行");
+			DebugUtility._0024WDb("已结束 不能继续运行");
 		}
 	}
 
-	private RefineDemonOrder _0024isc(int _1, bool _1)
+	private RefineDemonOrder _0024ctc(int p1, bool p2)
 	{
-		return RefineDemonOrder._0024Qsc(_1, _1, this);
+		return RefineDemonOrder._0024Ktc(p1, p2, this);
 	}
 
-	private void _0024Isc(RefineDemonOrder _1)
+	private void _0024Ctc(RefineDemonOrder p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			DebugUtility._0024rdb("炼妖订单为空");
+			DebugUtility._0024WDb("炼妖订单为空");
 			return;
 		}
 		int maxOrder = m_context.m_orderDispatchInfo.MaxOrder;
@@ -560,77 +560,77 @@ public class RefineDemonGameInstance
 		{
 			if (m_context.m_prepareOrder == null || m_context.m_prepareOrder.m_orderConfigId == 0)
 			{
-				m_context.m_prepareOrder = _1;
+				m_context.m_prepareOrder = p1;
 			}
 		}
 		else
 		{
-			_0024jsc(_1);
+			_0024dtc(p1);
 		}
 	}
 
-	private void _0024jsc(RefineDemonOrder _1)
+	private void _0024dtc(RefineDemonOrder p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			DebugUtility._0024rdb("炼妖订单为空");
+			DebugUtility._0024WDb("炼妖订单为空");
 			return;
 		}
-		m_context.m_receivedOrders.Add(_1);
-		if (_0024Wrb != null)
+		m_context.m_receivedOrders.Add(p1);
+		if (_0024tRb != null)
 		{
-			_0024Wrb(_1);
+			_0024tRb(p1);
 		}
 	}
 
-	private void _0024Jsc(RefineDemonOrder _1)
+	private void _0024Dtc(RefineDemonOrder p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			DebugUtility._0024rdb("炼妖订单为空");
+			DebugUtility._0024WDb("炼妖订单为空");
 		}
 		else if (m_context.m_receivedOrders.Count == 0)
 		{
-			DebugUtility._0024rdb("已领取订单为空 无法移除");
+			DebugUtility._0024WDb("已领取订单为空 无法移除");
 		}
-		else if (!m_context.m_receivedOrders.Remove(_1))
+		else if (!m_context.m_receivedOrders.Remove(p1))
 		{
-			DebugUtility._0024rdb("订单不存在 无法移除");
+			DebugUtility._0024WDb("订单不存在 无法移除");
 		}
-		else if (_0024xrb != null)
+		else if (_0024TRb != null)
 		{
-			_0024xrb(_1);
+			_0024TRb(p1);
 		}
 	}
 
-	public void _0024ksc()
+	public void _0024etc()
 	{
-		m_serverAgent._0024sRc();
+		m_serverAgent._0024mSc();
 	}
 
-	private void _0024Ksc(int _1)
+	private void _0024Etc(int p1)
 	{
-		_0024Lsc(_1);
-		_0024lsc(_1);
+		_0024Ftc(p1);
+		_0024ftc(p1);
 	}
 
-	private void _0024lsc(int _1)
+	private void _0024ftc(int p1)
 	{
 		for (int i = 0; i < m_context.m_furnaces.Count; i++)
 		{
-			m_context.m_furnaces.get_Item(i)._0024uRc(_1);
+			m_context.m_furnaces.get_Item(i)._0024oSc(p1);
 		}
 	}
 
-	private void _0024Lsc(int _1)
+	private void _0024Ftc(int p1)
 	{
 		for (int num = m_context.m_receivedOrders.Count - 1; num >= 0; num--)
 		{
 			RefineDemonOrder refineDemonOrder = m_context.m_receivedOrders.get_Item(num);
-			refineDemonOrder._0024rsc(_1);
+			refineDemonOrder._0024ltc(p1);
 			if (refineDemonOrder.m_leftTimeMillSeconds == 0)
 			{
-				_0024Jsc(refineDemonOrder);
+				_0024Dtc(refineDemonOrder);
 			}
 		}
 		if (m_context.m_receivedOrders.Count != 0)
@@ -641,17 +641,17 @@ public class RefineDemonGameInstance
 		{
 			RefineDemonOrder prepareOrder = m_context.m_prepareOrder;
 			m_context.m_prepareOrder = null;
-			_0024jsc(prepareOrder);
+			_0024dtc(prepareOrder);
 			return;
 		}
 		for (int i = 0; i < m_context.m_orderDispatchInfo.BonusOrderCount; i++)
 		{
-			int num2 = this._0024osc(_1: true);
-			_0024Isc(_0024isc(num2, _1: true));
+			int p2 = this._0024itc(p2: true);
+			_0024Ctc(_0024ctc(p2, p2: true));
 		}
 	}
 
-	public YunShanRefineDemonSingleGameStatistic _0024msc()
+	public YunShanRefineDemonSingleGameStatistic _0024gtc()
 	{
 		return new YunShanRefineDemonSingleGameStatistic
 		{

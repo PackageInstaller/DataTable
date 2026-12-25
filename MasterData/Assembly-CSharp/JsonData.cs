@@ -99,67 +99,67 @@ public class JsonData : IJsonWrapper, IList, ICollection, IEnumerable, IOrderedD
 	bool IList.IsReadOnly => EnsureList().IsReadOnly;
 
 	// C# has no syntax for parameterized property 'System.Collections.IDictionary.Item'.
-	object IDictionary.get_Item(object _1)
+	object IDictionary.get_Item(object p1)
 	{
-		return EnsureDictionary().get_Item(_1);
+		return EnsureDictionary().get_Item(p1);
 	}
 
-	void IDictionary.set_Item(object _1, object _1)
+	void IDictionary.set_Item(object p1, object p2)
 	{
-		if (!(_1 is string))
+		if (!(p1 is string))
 		{
 			throw new ArgumentException("The key has to be a string");
 		}
-		JsonData jsonData = ToJsonData(value);
-		this[(string)_1] = jsonData;
+		JsonData p2 = ToJsonData(value);
+		this[(string)p1] = p2;
 	}
 
 	// C# has no syntax for parameterized property 'System.Collections.Specialized.IOrderedDictionary.Item'.
-	object IOrderedDictionary.get_Item(int _1)
+	object IOrderedDictionary.get_Item(int p1)
 	{
 		EnsureDictionary();
-		return object_list.get_Item(_1).Value;
+		return object_list.get_Item(p1).Value;
 	}
 
-	void IOrderedDictionary.set_Item(int _1, object _1)
+	void IOrderedDictionary.set_Item(int p1, object p2)
 	{
 		EnsureDictionary();
 		JsonData value2 = ToJsonData(value);
-		KeyValuePair<string, JsonData> keyValuePair = object_list.get_Item(_1);
+		KeyValuePair<string, JsonData> keyValuePair = object_list.get_Item(p1);
 		inst_object.set_Item(keyValuePair.Key, value2);
 		KeyValuePair<string, JsonData> value3 = new KeyValuePair<string, JsonData>(keyValuePair.Key, value2);
-		object_list.set_Item(_1, value3);
+		object_list.set_Item(p1, value3);
 	}
 
 	// C# has no syntax for parameterized property 'System.Collections.IList.Item'.
-	object IList.get_Item(int _1)
+	object IList.get_Item(int p1)
 	{
-		return EnsureList().get_Item(_1);
+		return EnsureList().get_Item(p1);
 	}
 
-	void IList.set_Item(int _1, object _1)
+	void IList.set_Item(int p1, object p2)
 	{
 		EnsureList();
-		JsonData jsonData = ToJsonData(value);
-		this[_1] = jsonData;
+		JsonData p2 = ToJsonData(value);
+		this[p1] = p2;
 	}
 
-	public JsonData this[string _1]
+	public JsonData this[string p1]
 	{
 		get
 		{
 			EnsureDictionary();
-			return inst_object.get_Item(_1);
+			return inst_object.get_Item(p1);
 		}
 		set
 		{
 			EnsureDictionary();
-			KeyValuePair<string, JsonData> keyValuePair = new KeyValuePair<string, JsonData>(_1, value);
-			if (inst_object.ContainsKey(_1))
+			KeyValuePair<string, JsonData> keyValuePair = new KeyValuePair<string, JsonData>(p1, value);
+			if (inst_object.ContainsKey(p1))
 			{
 				for (int i = 0; i < object_list.Count; i++)
 				{
-					if (object_list.get_Item(i).Key == _1)
+					if (object_list.get_Item(i).Key == p1)
 					{
 						object_list.set_Item(i, keyValuePair);
 						break;
@@ -170,34 +170,34 @@ public class JsonData : IJsonWrapper, IList, ICollection, IEnumerable, IOrderedD
 			{
 				object_list.Add(keyValuePair);
 			}
-			inst_object.set_Item(_1, value);
+			inst_object.set_Item(p1, value);
 			json = null;
 		}
 	}
 
-	public JsonData this[int _1]
+	public JsonData this[int p1]
 	{
 		get
 		{
 			EnsureCollection();
 			if (type == JsonType.Array)
 			{
-				return inst_array.get_Item(_1);
+				return inst_array.get_Item(p1);
 			}
-			return object_list.get_Item(_1).Value;
+			return object_list.get_Item(p1).Value;
 		}
 		set
 		{
 			EnsureCollection();
 			if (type == JsonType.Array)
 			{
-				inst_array.set_Item(_1, value);
+				inst_array.set_Item(p1, value);
 			}
 			else
 			{
-				KeyValuePair<string, JsonData> keyValuePair = object_list.get_Item(_1);
+				KeyValuePair<string, JsonData> keyValuePair = object_list.get_Item(p1);
 				KeyValuePair<string, JsonData> value2 = new KeyValuePair<string, JsonData>(keyValuePair.Key, value);
-				object_list.set_Item(_1, value2);
+				object_list.set_Item(p1, value2);
 				inst_object.set_Item(keyValuePair.Key, value);
 			}
 			json = null;
@@ -208,151 +208,151 @@ public class JsonData : IJsonWrapper, IList, ICollection, IEnumerable, IOrderedD
 	{
 	}
 
-	public JsonData(bool _1)
+	public JsonData(bool p1)
 	{
 		type = JsonType.Boolean;
-		inst_boolean = _1;
+		inst_boolean = p1;
 	}
 
-	public JsonData(double _1)
+	public JsonData(double p1)
 	{
 		type = JsonType.Double;
-		inst_double = _1;
+		inst_double = p1;
 	}
 
-	public JsonData(int _1)
+	public JsonData(int p1)
 	{
 		type = JsonType.Int;
-		inst_int = _1;
+		inst_int = p1;
 	}
 
-	public JsonData(long _1)
+	public JsonData(long p1)
 	{
 		type = JsonType.Long;
-		inst_long = _1;
+		inst_long = p1;
 	}
 
-	public JsonData(object _1)
+	public JsonData(object p1)
 	{
-		if (_1 is bool)
+		if (p1 is bool)
 		{
 			type = JsonType.Boolean;
-			inst_boolean = (bool)_1;
+			inst_boolean = (bool)p1;
 			return;
 		}
-		if (_1 is double)
+		if (p1 is double)
 		{
 			type = JsonType.Double;
-			inst_double = (double)_1;
+			inst_double = (double)p1;
 			return;
 		}
-		if (_1 is int)
+		if (p1 is int)
 		{
 			type = JsonType.Int;
-			inst_int = (int)_1;
+			inst_int = (int)p1;
 			return;
 		}
-		if (_1 is long)
+		if (p1 is long)
 		{
 			type = JsonType.Long;
-			inst_long = (long)_1;
+			inst_long = (long)p1;
 			return;
 		}
-		if (_1 is string)
+		if (p1 is string)
 		{
 			type = JsonType.String;
-			inst_string = (string)_1;
+			inst_string = (string)p1;
 			return;
 		}
 		throw new ArgumentException("Unable to wrap the given object with JsonData");
 	}
 
-	public JsonData(string _1)
+	public JsonData(string p1)
 	{
 		type = JsonType.String;
-		inst_string = _1;
+		inst_string = p1;
 	}
 
-	public static implicit operator JsonData(bool _1)
+	public static implicit operator JsonData(bool p1)
 	{
-		return new JsonData(_1);
+		return new JsonData(p1);
 	}
 
-	public static implicit operator JsonData(double _1)
+	public static implicit operator JsonData(double p1)
 	{
-		return new JsonData(_1);
+		return new JsonData(p1);
 	}
 
-	public static implicit operator JsonData(int _1)
+	public static implicit operator JsonData(int p1)
 	{
-		return new JsonData(_1);
+		return new JsonData(p1);
 	}
 
-	public static implicit operator JsonData(long _1)
+	public static implicit operator JsonData(long p1)
 	{
-		return new JsonData(_1);
+		return new JsonData(p1);
 	}
 
-	public static implicit operator JsonData(string _1)
+	public static implicit operator JsonData(string p1)
 	{
-		return new JsonData(_1);
+		return new JsonData(p1);
 	}
 
-	public static explicit operator bool(JsonData _1)
+	public static explicit operator bool(JsonData p1)
 	{
-		if (_1.type != JsonType.Boolean)
+		if (p1.type != JsonType.Boolean)
 		{
 			throw new InvalidCastException("Instance of JsonData doesn't hold a double");
 		}
-		return _1.inst_boolean;
+		return p1.inst_boolean;
 	}
 
-	public static explicit operator double(JsonData _1)
+	public static explicit operator double(JsonData p1)
 	{
-		if (_1.type != JsonType.Double)
+		if (p1.type != JsonType.Double)
 		{
 			throw new InvalidCastException("Instance of JsonData doesn't hold a double");
 		}
-		return _1.inst_double;
+		return p1.inst_double;
 	}
 
-	public static explicit operator int(JsonData _1)
+	public static explicit operator int(JsonData p1)
 	{
-		if (_1.type != JsonType.Int)
+		if (p1.type != JsonType.Int)
 		{
 			throw new InvalidCastException("Instance of JsonData doesn't hold an int");
 		}
-		return _1.inst_int;
+		return p1.inst_int;
 	}
 
-	public static explicit operator long(JsonData _1)
+	public static explicit operator long(JsonData p1)
 	{
-		if (_1.type != JsonType.Long)
+		if (p1.type != JsonType.Long)
 		{
 			throw new InvalidCastException("Instance of JsonData doesn't hold an int");
 		}
-		return _1.inst_long;
+		return p1.inst_long;
 	}
 
-	public static explicit operator string(JsonData _1)
+	public static explicit operator string(JsonData p1)
 	{
-		if (_1.type != JsonType.String)
+		if (p1.type != JsonType.String)
 		{
 			throw new InvalidCastException("Instance of JsonData doesn't hold a string");
 		}
-		return _1.inst_string;
+		return p1.inst_string;
 	}
 
-	void ICollection.CopyTo(Array _1, int _1)
+	void ICollection.CopyTo(Array p1, int p2)
 	{
-		EnsureCollection().CopyTo(_1, _1);
+		EnsureCollection().CopyTo(p1, p2);
 	}
 
-	void IDictionary.Add(object _1, object _1)
+	void IDictionary.Add(object p1, object p2)
 	{
-		JsonData value = ToJsonData(_1);
-		EnsureDictionary().Add(_1, value);
-		KeyValuePair<string, JsonData> item = new KeyValuePair<string, JsonData>((string)_1, value);
+		JsonData value = ToJsonData(p2);
+		EnsureDictionary().Add(p1, value);
+		KeyValuePair<string, JsonData> item = new KeyValuePair<string, JsonData>((string)p1, value);
 		object_list.Add(item);
 		json = null;
 	}
@@ -364,9 +364,9 @@ public class JsonData : IJsonWrapper, IList, ICollection, IEnumerable, IOrderedD
 		json = null;
 	}
 
-	bool IDictionary.Contains(object _1)
+	bool IDictionary.Contains(object p1)
 	{
-		return EnsureDictionary().Contains(_1);
+		return EnsureDictionary().Contains(p1);
 	}
 
 	IDictionaryEnumerator IDictionary.GetEnumerator()
@@ -374,12 +374,12 @@ public class JsonData : IJsonWrapper, IList, ICollection, IEnumerable, IOrderedD
 		return ((IOrderedDictionary)this).GetEnumerator();
 	}
 
-	void IDictionary.Remove(object _1)
+	void IDictionary.Remove(object p1)
 	{
-		EnsureDictionary().Remove(_1);
+		EnsureDictionary().Remove(p1);
 		for (int i = 0; i < object_list.Count; i++)
 		{
-			if (object_list.get_Item(i).Key == (string)_1)
+			if (object_list.get_Item(i).Key == (string)p1)
 			{
 				object_list.RemoveAt(i);
 				break;
@@ -438,38 +438,38 @@ public class JsonData : IJsonWrapper, IList, ICollection, IEnumerable, IOrderedD
 		return inst_string;
 	}
 
-	void IJsonWrapper.SetBoolean(bool _1)
+	void IJsonWrapper.SetBoolean(bool p1)
 	{
 		type = JsonType.Boolean;
-		inst_boolean = _1;
+		inst_boolean = p1;
 		json = null;
 	}
 
-	void IJsonWrapper.SetDouble(double _1)
+	void IJsonWrapper.SetDouble(double p1)
 	{
 		type = JsonType.Double;
-		inst_double = _1;
+		inst_double = p1;
 		json = null;
 	}
 
-	void IJsonWrapper.SetInt(int _1)
+	void IJsonWrapper.SetInt(int p1)
 	{
 		type = JsonType.Int;
-		inst_int = _1;
+		inst_int = p1;
 		json = null;
 	}
 
-	void IJsonWrapper.SetLong(long _1)
+	void IJsonWrapper.SetLong(long p1)
 	{
 		type = JsonType.Long;
-		inst_long = _1;
+		inst_long = p1;
 		json = null;
 	}
 
-	void IJsonWrapper.SetString(string _1)
+	void IJsonWrapper.SetString(string p1)
 	{
 		type = JsonType.String;
-		inst_string = _1;
+		inst_string = p1;
 		json = null;
 	}
 
@@ -478,14 +478,14 @@ public class JsonData : IJsonWrapper, IList, ICollection, IEnumerable, IOrderedD
 		return ToJson();
 	}
 
-	void IJsonWrapper.ToJson(JsonWriter _1)
+	void IJsonWrapper.ToJson(JsonWriter p1)
 	{
-		ToJson(_1);
+		ToJson(p1);
 	}
 
-	int IList.Add(object _1)
+	int IList.Add(object p1)
 	{
-		return Add(_1);
+		return Add(p1);
 	}
 
 	void IList.Clear()
@@ -494,31 +494,31 @@ public class JsonData : IJsonWrapper, IList, ICollection, IEnumerable, IOrderedD
 		json = null;
 	}
 
-	bool IList.Contains(object _1)
+	bool IList.Contains(object p1)
 	{
-		return EnsureList().Contains(_1);
+		return EnsureList().Contains(p1);
 	}
 
-	int IList.IndexOf(object _1)
+	int IList.IndexOf(object p1)
 	{
-		return EnsureList().IndexOf(_1);
+		return EnsureList().IndexOf(p1);
 	}
 
-	void IList.Insert(int _1, object _1)
+	void IList.Insert(int p1, object p2)
 	{
-		EnsureList().Insert(_1, _1);
+		EnsureList().Insert(p1, p2);
 		json = null;
 	}
 
-	void IList.Remove(object _1)
+	void IList.Remove(object p1)
 	{
-		EnsureList().Remove(_1);
+		EnsureList().Remove(p1);
 		json = null;
 	}
 
-	void IList.RemoveAt(int _1)
+	void IList.RemoveAt(int p1)
 	{
-		EnsureList().RemoveAt(_1);
+		EnsureList().RemoveAt(p1);
 		json = null;
 	}
 
@@ -528,19 +528,19 @@ public class JsonData : IJsonWrapper, IList, ICollection, IEnumerable, IOrderedD
 		return new OrderedDictionaryEnumerator(object_list.GetEnumerator());
 	}
 
-	void IOrderedDictionary.Insert(int _1, object _1, object _1)
+	void IOrderedDictionary.Insert(int p1, object p2, object p3)
 	{
-		string text = (string)_1;
-		JsonData value = (this[text] = ToJsonData(_1));
+		string text = (string)p2;
+		JsonData value = (this[text] = ToJsonData(p3));
 		KeyValuePair<string, JsonData> item = new KeyValuePair<string, JsonData>(text, value);
-		object_list.Insert(_1, item);
+		object_list.Insert(p1, item);
 	}
 
-	void IOrderedDictionary.RemoveAt(int _1)
+	void IOrderedDictionary.RemoveAt(int p1)
 	{
 		EnsureDictionary();
-		inst_object.Remove(object_list.get_Item(_1).Key);
-		object_list.RemoveAt(_1);
+		inst_object.Remove(object_list.get_Item(p1).Key);
+		object_list.RemoveAt(p1);
 	}
 
 	private ICollection EnsureCollection()
@@ -587,69 +587,69 @@ public class JsonData : IJsonWrapper, IList, ICollection, IEnumerable, IOrderedD
 		return (IList)inst_array;
 	}
 
-	private JsonData ToJsonData(object _1)
+	private JsonData ToJsonData(object p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		if (_1 is JsonData)
+		if (p1 is JsonData)
 		{
-			return (JsonData)_1;
+			return (JsonData)p1;
 		}
-		return new JsonData(_1);
+		return new JsonData(p1);
 	}
 
-	private static void WriteJson(IJsonWrapper _1, JsonWriter _1)
+	private static void WriteJson(IJsonWrapper p1, JsonWriter p2)
 	{
-		if (_1.IsString)
+		if (p1.IsString)
 		{
-			_1.Write(_1.GetString());
+			p2.Write(p1.GetString());
 		}
-		else if (_1.IsBoolean)
+		else if (p1.IsBoolean)
 		{
-			_1.Write(_1.GetBoolean());
+			p2.Write(p1.GetBoolean());
 		}
-		else if (_1.IsDouble)
+		else if (p1.IsDouble)
 		{
-			_1.Write(_1.GetDouble());
+			p2.Write(p1.GetDouble());
 		}
-		else if (_1.IsInt)
+		else if (p1.IsInt)
 		{
-			_1.Write(_1.GetInt());
+			p2.Write(p1.GetInt());
 		}
-		else if (_1.IsLong)
+		else if (p1.IsLong)
 		{
-			_1.Write(_1.GetLong());
+			p2.Write(p1.GetLong());
 		}
-		else if (_1.IsArray)
+		else if (p1.IsArray)
 		{
-			_1.WriteArrayStart();
-			foreach (JsonData item in (IEnumerable)_1)
+			p2.WriteArrayStart();
+			foreach (JsonData item in (IEnumerable)p1)
 			{
-				WriteJson(item, _1);
+				WriteJson(item, p2);
 			}
-			_1.WriteArrayEnd();
+			p2.WriteArrayEnd();
 		}
 		else
 		{
-			if (!_1.IsObject)
+			if (!p1.IsObject)
 			{
 				return;
 			}
-			_1.WriteObjectStart();
-			foreach (DictionaryEntry item2 in (IDictionary)_1)
+			p2.WriteObjectStart();
+			foreach (DictionaryEntry item2 in (IDictionary)p1)
 			{
-				_1.WritePropertyName((string)item2.Key);
-				WriteJson((JsonData)item2.Value, _1);
+				p2.WritePropertyName((string)item2.Key);
+				WriteJson((JsonData)item2.Value, p2);
 			}
-			_1.WriteObjectEnd();
+			p2.WriteObjectEnd();
 		}
 	}
 
-	public int Add(object _1)
+	public int Add(object p1)
 	{
-		JsonData value = ToJsonData(_1);
+		JsonData value = ToJsonData(p1);
 		json = null;
 		return EnsureList().Add(value);
 	}
@@ -666,26 +666,26 @@ public class JsonData : IJsonWrapper, IList, ICollection, IEnumerable, IOrderedD
 		}
 	}
 
-	public bool Equals(JsonData _1)
+	public bool Equals(JsonData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1.type != type)
+		if (p1.type != type)
 		{
 			return false;
 		}
 		return type switch
 		{
 			JsonType.None => true, 
-			JsonType.Object => inst_object.Equals(_1.inst_object), 
-			JsonType.Array => inst_array.Equals(_1.inst_array), 
-			JsonType.String => inst_string.Equals(_1.inst_string), 
-			JsonType.Int => inst_int.Equals(_1.inst_int), 
-			JsonType.Long => inst_long.Equals(_1.inst_long), 
-			JsonType.Double => inst_double.Equals(_1.inst_double), 
-			JsonType.Boolean => inst_boolean.Equals(_1.inst_boolean), 
+			JsonType.Object => inst_object.Equals(p1.inst_object), 
+			JsonType.Array => inst_array.Equals(p1.inst_array), 
+			JsonType.String => inst_string.Equals(p1.inst_string), 
+			JsonType.Int => inst_int.Equals(p1.inst_int), 
+			JsonType.Long => inst_long.Equals(p1.inst_long), 
+			JsonType.Double => inst_double.Equals(p1.inst_double), 
+			JsonType.Boolean => inst_boolean.Equals(p1.inst_boolean), 
 			_ => false, 
 		};
 	}
@@ -695,11 +695,11 @@ public class JsonData : IJsonWrapper, IList, ICollection, IEnumerable, IOrderedD
 		return type;
 	}
 
-	public void SetJsonType(JsonType _1)
+	public void SetJsonType(JsonType p1)
 	{
-		if (type != _1)
+		if (type != p1)
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case JsonType.Object:
 				inst_object = new Dictionary<string, JsonData>();
@@ -724,7 +724,7 @@ public class JsonData : IJsonWrapper, IList, ICollection, IEnumerable, IOrderedD
 				inst_boolean = false;
 				break;
 			}
-			type = _1;
+			type = p1;
 		}
 	}
 
@@ -742,12 +742,12 @@ public class JsonData : IJsonWrapper, IList, ICollection, IEnumerable, IOrderedD
 		return json;
 	}
 
-	public void ToJson(JsonWriter _1)
+	public void ToJson(JsonWriter p1)
 	{
-		bool validate = _1.Validate;
-		_1.Validate = false;
-		WriteJson(this, _1);
-		_1.Validate = validate;
+		bool validate = p1.Validate;
+		p1.Validate = false;
+		WriteJson(this, p1);
+		p1.Validate = validate;
 	}
 
 	public override string ToString()

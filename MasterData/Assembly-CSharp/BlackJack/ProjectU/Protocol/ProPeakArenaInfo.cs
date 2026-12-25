@@ -112,15 +112,15 @@ public sealed class ProPeakArenaInfo : IMessage<ProPeakArenaInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaInfo(ProPeakArenaInfo _1)
+	public ProPeakArenaInfo(ProPeakArenaInfo p1)
 		: this()
 	{
-		SeasonId_ = _1.SeasonId_;
-		Grade_ = _1.Grade_;
-		Score_ = _1.Score_;
-		Wins_ = _1.Wins_;
-		PlayOffRank_ = _1.PlayOffRank_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SeasonId_ = p1.SeasonId_;
+		Grade_ = p1.Grade_;
+		Score_ = p1.Score_;
+		Wins_ = p1.Wins_;
+		PlayOffRank_ = p1.PlayOffRank_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProPeakArenaInfo : IMessage<ProPeakArenaInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaInfo);
+		return Equals(p1 as ProPeakArenaInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaInfo _1)
+	public bool Equals(ProPeakArenaInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (Wins != _1.Wins)
+		if (Wins != p1.Wins)
 		{
 			return false;
 		}
-		if (PlayOffRank != _1.PlayOffRank)
+		if (PlayOffRank != p1.PlayOffRank)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProPeakArenaInfo : IMessage<ProPeakArenaInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SeasonId);
 		}
 		if (Grade != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Grade);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Grade);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Score);
 		}
 		if (Wins != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Wins);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Wins);
 		}
 		if (PlayOffRank != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PlayOffRank);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PlayOffRank);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ProPeakArenaInfo : IMessage<ProPeakArenaInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaInfo _1)
+	public void MergeFrom(ProPeakArenaInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SeasonId != 0)
+			if (p1.SeasonId != 0)
 			{
-				SeasonId = _1.SeasonId;
+				SeasonId = p1.SeasonId;
 			}
-			if (_1.Grade != 0)
+			if (p1.Grade != 0)
 			{
-				Grade = _1.Grade;
+				Grade = p1.Grade;
 			}
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			if (_1.Wins != 0)
+			if (p1.Wins != 0)
 			{
-				Wins = _1.Wins;
+				Wins = p1.Wins;
 			}
-			if (_1.PlayOffRank != 0)
+			if (p1.PlayOffRank != 0)
 			{
-				PlayOffRank = _1.PlayOffRank;
+				PlayOffRank = p1.PlayOffRank;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 16u:
-				Grade = _1.ReadInt32();
+				Grade = p1.ReadInt32();
 				break;
 			case 24u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 32u:
-				Wins = _1.ReadInt32();
+				Wins = p1.ReadInt32();
 				break;
 			case 40u:
-				PlayOffRank = _1.ReadInt32();
+				PlayOffRank = p1.ReadInt32();
 				break;
 			}
 		}

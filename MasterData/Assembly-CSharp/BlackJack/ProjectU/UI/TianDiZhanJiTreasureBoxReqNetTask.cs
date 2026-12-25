@@ -11,10 +11,10 @@ public class TianDiZhanJiTreasureBoxReqNetTask : TianDiZhanJiNetTaskBase<TianDiZ
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public TianDiZhanJiTreasureBoxReqNetTask(int _1, int _1)
+	public TianDiZhanJiTreasureBoxReqNetTask(int p1, int p2)
 	{
-		ActivityId = _1;
-		TreasureBoxSectionId = _1;
+		ActivityId = p1;
+		TreasureBoxSectionId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,12 +40,12 @@ public class TianDiZhanJiTreasureBoxReqNetTask : TianDiZhanJiNetTaskBase<TianDiZ
 		return playerContext.SendUnrealSeaTreasureBoxReq(ActivityId, TreasureBoxSectionId);
 	}
 
-	private void OnTreasureBoxSectionAck(int _1, int _1, int _1, List<BagItem> _1)
+	private void OnTreasureBoxSectionAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		Result = _1;
-		ActivityId = _1;
-		TreasureBoxSectionId = _1;
-		Rewards = _1;
+		Result = p1;
+		ActivityId = p2;
+		TreasureBoxSectionId = p3;
+		Rewards = p4;
 		OnTransactionComplete();
 	}
 }

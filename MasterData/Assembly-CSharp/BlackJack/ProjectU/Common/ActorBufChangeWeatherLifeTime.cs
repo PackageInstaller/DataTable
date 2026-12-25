@@ -4,23 +4,23 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufChangeWeatherLifeTime : ActorBufTriggerable
 {
-	public ActorBufChangeWeatherLifeTime(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufChangeWeatherLifeTime(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		BattleActorWeatherBuf battleActorWeatherBuf = ((IBattleActorCompOwner)m_owner)._0024qsC()._0024Vdd();
+		BattleActorWeatherBuf battleActorWeatherBuf = ((IBattleActorCompOwner)m_owner)._0024OtC()._0024Xed();
 		if (battleActorWeatherBuf == null)
 		{
-			DebugUtility._0024qdb("ActorBufChangeWeatherLifeTime, no weather");
+			DebugUtility._0024VDb("ActorBufChangeWeatherLifeTime, no weather");
 			return;
 		}
-		bool flag = BattleTeamTypeRelationship._0024hyA(m_owner, battleActorWeatherBuf);
+		bool flag = BattleTeamTypeRelationship._0024bYA(m_owner, battleActorWeatherBuf);
 		if (!(_0024Pm() ^ flag))
 		{
-			battleActorWeatherBuf._0024jcA(_0024qm(), _1: true);
+			battleActorWeatherBuf._0024ocA(_0024qm(), p2: true);
 		}
 	}
 

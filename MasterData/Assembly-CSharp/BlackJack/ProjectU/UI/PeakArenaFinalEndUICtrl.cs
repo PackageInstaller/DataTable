@@ -34,24 +34,24 @@ public class PeakArenaFinalEndUICtrl : UIControllerBase
 
 	public void PlayShow()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 			m_canClick = true;
 		});
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		int curPeakArenaRank = _1.peakArenaResultFeatureData.curPeakArenaRank;
+		int curPeakArenaRank = p1.peakArenaResultFeatureData.curPeakArenaRank;
 		if (curPeakArenaRank == 2)
 		{
-			m_rankText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOSecond);
-			m_descText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaRankLoseCongrate_2);
+			m_rankText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKOSecond);
+			m_descText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaRankLoseCongrate_2);
 		}
 		else
 		{
-			m_rankText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOGrade), curPeakArenaRank);
-			m_descText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaRankLoseCongrateFormat), curPeakArenaRank);
+			m_rankText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKOGrade), curPeakArenaRank);
+			m_descText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaRankLoseCongrateFormat), curPeakArenaRank);
 		}
 	}
 
@@ -60,7 +60,7 @@ public class PeakArenaFinalEndUICtrl : UIControllerBase
 		if (m_canClick)
 		{
 			m_canClick = false;
-			m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 			{
 				actionOnClose?.Invoke();
 			});

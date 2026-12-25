@@ -168,7 +168,7 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -183,27 +183,27 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
-	public static List<ConfigDataSouShenPVPAlterEffectInfo> GetAlterEffectOfGroupId(int _1)
+	public static List<ConfigDataSouShenPVPAlterEffectInfo> GetAlterEffectOfGroupId(int p1)
 	{
-		if (!s_effectOfGroup.TryGetValue(_1, out var value) || value == null)
+		if (!s_effectOfGroup.TryGetValue(p1, out var value) || value == null)
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public static void RegistAlterEffectInfo(ConfigDataSouShenPVPAlterEffectInfo _1)
+	public static void RegistAlterEffectInfo(ConfigDataSouShenPVPAlterEffectInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (!s_effectOfGroup.TryGetValue(_1.groupId, out var value))
+			if (!s_effectOfGroup.TryGetValue(p1.groupId, out var value))
 			{
 				value = new List<ConfigDataSouShenPVPAlterEffectInfo>();
-				s_effectOfGroup.set_Item(_1.groupId, value);
+				s_effectOfGroup.set_Item(p1.groupId, value);
 			}
-			value.Add(_1);
+			value.Add(p1);
 			value.Sort((ConfigDataSouShenPVPAlterEffectInfo configDataSouShenPVPAlterEffectInfo, ConfigDataSouShenPVPAlterEffectInfo configDataSouShenPVPAlterEffectInfo2) => configDataSouShenPVPAlterEffectInfo.ID - configDataSouShenPVPAlterEffectInfo2.ID);
 		}
 	}
@@ -219,21 +219,21 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenPVPAlterEffectInfo(ConfigDataSouShenPVPAlterEffectInfo _1)
+	public ConfigDataSouShenPVPAlterEffectInfo(ConfigDataSouShenPVPAlterEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		groupId_ = _1.groupId_;
-		ValidPeriod_ = _1.ValidPeriod_;
-		CardGroupSelectType_ = _1.CardGroupSelectType_;
-		PreCardGroupIds_ = _1.PreCardGroupIds_.Clone();
-		attackBattleAssertIds_ = _1.attackBattleAssertIds_.Clone();
-		defendBattleAssertIds_ = _1.defendBattleAssertIds_.Clone();
-		CardCustomBufIds_ = _1.CardCustomBufIds_.Clone();
-		Icon_ = _1.Icon_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		groupId_ = p1.groupId_;
+		ValidPeriod_ = p1.ValidPeriod_;
+		CardGroupSelectType_ = p1.CardGroupSelectType_;
+		PreCardGroupIds_ = p1.PreCardGroupIds_.Clone();
+		attackBattleAssertIds_ = p1.attackBattleAssertIds_.Clone();
+		defendBattleAssertIds_ = p1.defendBattleAssertIds_.Clone();
+		CardCustomBufIds_ = p1.CardCustomBufIds_.Clone();
+		Icon_ = p1.Icon_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -243,67 +243,67 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenPVPAlterEffectInfo);
+		return Equals(p1 as ConfigDataSouShenPVPAlterEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenPVPAlterEffectInfo _1)
+	public bool Equals(ConfigDataSouShenPVPAlterEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (groupId != _1.groupId)
+		if (groupId != p1.groupId)
 		{
 			return false;
 		}
-		if (ValidPeriod != _1.ValidPeriod)
+		if (ValidPeriod != p1.ValidPeriod)
 		{
 			return false;
 		}
-		if (CardGroupSelectType != _1.CardGroupSelectType)
+		if (CardGroupSelectType != p1.CardGroupSelectType)
 		{
 			return false;
 		}
-		if (!PreCardGroupIds_.Equals(_1.PreCardGroupIds_))
+		if (!PreCardGroupIds_.Equals(p1.PreCardGroupIds_))
 		{
 			return false;
 		}
-		if (!attackBattleAssertIds_.Equals(_1.attackBattleAssertIds_))
+		if (!attackBattleAssertIds_.Equals(p1.attackBattleAssertIds_))
 		{
 			return false;
 		}
-		if (!defendBattleAssertIds_.Equals(_1.defendBattleAssertIds_))
+		if (!defendBattleAssertIds_.Equals(p1.defendBattleAssertIds_))
 		{
 			return false;
 		}
-		if (!CardCustomBufIds_.Equals(_1.CardCustomBufIds_))
+		if (!CardCustomBufIds_.Equals(p1.CardCustomBufIds_))
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -356,50 +356,50 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (groupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(groupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(groupId);
 		}
 		if (ValidPeriod != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ValidPeriod);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ValidPeriod);
 		}
 		if (CardGroupSelectType != SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)CardGroupSelectType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)CardGroupSelectType);
 		}
-		PreCardGroupIds_.WriteTo(_1, _repeated_PreCardGroupIds_codec);
-		attackBattleAssertIds_.WriteTo(_1, _repeated_attackBattleAssertIds_codec);
-		defendBattleAssertIds_.WriteTo(_1, _repeated_defendBattleAssertIds_codec);
-		CardCustomBufIds_.WriteTo(_1, _repeated_CardCustomBufIds_codec);
+		PreCardGroupIds_.WriteTo(p1, _repeated_PreCardGroupIds_codec);
+		attackBattleAssertIds_.WriteTo(p1, _repeated_attackBattleAssertIds_codec);
+		defendBattleAssertIds_.WriteTo(p1, _repeated_defendBattleAssertIds_codec);
+		CardCustomBufIds_.WriteTo(p1, _repeated_CardCustomBufIds_codec);
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(82);
+			p1.WriteString(Icon);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -447,32 +447,32 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenPVPAlterEffectInfo _1)
+	public void MergeFrom(ConfigDataSouShenPVPAlterEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.groupId != 0)
+		if (p1.groupId != 0)
 		{
-			groupId = _1.groupId;
+			groupId = p1.groupId;
 		}
-		if (_1.ValidPeriod != 0)
+		if (p1.ValidPeriod != 0)
 		{
-			ValidPeriod = _1.ValidPeriod;
+			ValidPeriod = p1.ValidPeriod;
 		}
-		if (_1.CardGroupSelectType != SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_Unknow)
+		if (p1.CardGroupSelectType != SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_Unknow)
 		{
-			CardGroupSelectType = _1.CardGroupSelectType;
+			CardGroupSelectType = p1.CardGroupSelectType;
 		}
 		if (PreCardGroupIds_ == CommonFields.DefaultInts)
 		{
 			PreCardGroupIds_ = CommonFields.TempInts;
-			PreCardGroupIds_.Add(_1.PreCardGroupIds_);
+			PreCardGroupIds_.Add(p1.PreCardGroupIds_);
 			if (PreCardGroupIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -484,12 +484,12 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 		}
 		else
 		{
-			PreCardGroupIds_.Add(_1.PreCardGroupIds_);
+			PreCardGroupIds_.Add(p1.PreCardGroupIds_);
 		}
 		if (attackBattleAssertIds_ == CommonFields.DefaultInts)
 		{
 			attackBattleAssertIds_ = CommonFields.TempInts;
-			attackBattleAssertIds_.Add(_1.attackBattleAssertIds_);
+			attackBattleAssertIds_.Add(p1.attackBattleAssertIds_);
 			if (attackBattleAssertIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -501,12 +501,12 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 		}
 		else
 		{
-			attackBattleAssertIds_.Add(_1.attackBattleAssertIds_);
+			attackBattleAssertIds_.Add(p1.attackBattleAssertIds_);
 		}
 		if (defendBattleAssertIds_ == CommonFields.DefaultInts)
 		{
 			defendBattleAssertIds_ = CommonFields.TempInts;
-			defendBattleAssertIds_.Add(_1.defendBattleAssertIds_);
+			defendBattleAssertIds_.Add(p1.defendBattleAssertIds_);
 			if (defendBattleAssertIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -518,12 +518,12 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 		}
 		else
 		{
-			defendBattleAssertIds_.Add(_1.defendBattleAssertIds_);
+			defendBattleAssertIds_.Add(p1.defendBattleAssertIds_);
 		}
 		if (CardCustomBufIds_ == CommonFields.DefaultInts)
 		{
 			CardCustomBufIds_ = CommonFields.TempInts;
-			CardCustomBufIds_.Add(_1.CardCustomBufIds_);
+			CardCustomBufIds_.Add(p1.CardCustomBufIds_);
 			if (CardCustomBufIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -535,52 +535,52 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 		}
 		else
 		{
-			CardCustomBufIds_.Add(_1.CardCustomBufIds_);
+			CardCustomBufIds_.Add(p1.CardCustomBufIds_);
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescriptionStrKey.Length != 0)
+		if (p1.DescriptionStrKey.Length != 0)
 		{
-			DescriptionStrKey = _1.DescriptionStrKey;
+			DescriptionStrKey = p1.DescriptionStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				groupId = _1.ReadInt32();
+				groupId = p1.ReadInt32();
 				break;
 			case 32u:
-				ValidPeriod = _1.ReadInt32();
+				ValidPeriod = p1.ReadInt32();
 				break;
 			case 40u:
-				CardGroupSelectType_ = (SouShenPVPCardGroupSelectType)_1.ReadEnum();
+				CardGroupSelectType_ = (SouShenPVPCardGroupSelectType)p1.ReadEnum();
 				break;
 			case 48u:
 			case 50u:
 				if (PreCardGroupIds_ == CommonFields.DefaultInts)
 				{
 					PreCardGroupIds_ = CommonFields.TempInts;
-					PreCardGroupIds_.AddEntriesFrom(_1, _repeated_PreCardGroupIds_codec);
+					PreCardGroupIds_.AddEntriesFrom(p1, _repeated_PreCardGroupIds_codec);
 					if (PreCardGroupIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -592,7 +592,7 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 				}
 				else
 				{
-					PreCardGroupIds_.AddEntriesFrom(_1, _repeated_PreCardGroupIds_codec);
+					PreCardGroupIds_.AddEntriesFrom(p1, _repeated_PreCardGroupIds_codec);
 				}
 				break;
 			case 56u:
@@ -600,7 +600,7 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 				if (attackBattleAssertIds_ == CommonFields.DefaultInts)
 				{
 					attackBattleAssertIds_ = CommonFields.TempInts;
-					attackBattleAssertIds_.AddEntriesFrom(_1, _repeated_attackBattleAssertIds_codec);
+					attackBattleAssertIds_.AddEntriesFrom(p1, _repeated_attackBattleAssertIds_codec);
 					if (attackBattleAssertIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -612,7 +612,7 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 				}
 				else
 				{
-					attackBattleAssertIds_.AddEntriesFrom(_1, _repeated_attackBattleAssertIds_codec);
+					attackBattleAssertIds_.AddEntriesFrom(p1, _repeated_attackBattleAssertIds_codec);
 				}
 				break;
 			case 64u:
@@ -620,7 +620,7 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 				if (defendBattleAssertIds_ == CommonFields.DefaultInts)
 				{
 					defendBattleAssertIds_ = CommonFields.TempInts;
-					defendBattleAssertIds_.AddEntriesFrom(_1, _repeated_defendBattleAssertIds_codec);
+					defendBattleAssertIds_.AddEntriesFrom(p1, _repeated_defendBattleAssertIds_codec);
 					if (defendBattleAssertIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -632,7 +632,7 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 				}
 				else
 				{
-					defendBattleAssertIds_.AddEntriesFrom(_1, _repeated_defendBattleAssertIds_codec);
+					defendBattleAssertIds_.AddEntriesFrom(p1, _repeated_defendBattleAssertIds_codec);
 				}
 				break;
 			case 72u:
@@ -640,7 +640,7 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 				if (CardCustomBufIds_ == CommonFields.DefaultInts)
 				{
 					CardCustomBufIds_ = CommonFields.TempInts;
-					CardCustomBufIds_.AddEntriesFrom(_1, _repeated_CardCustomBufIds_codec);
+					CardCustomBufIds_.AddEntriesFrom(p1, _repeated_CardCustomBufIds_codec);
 					if (CardCustomBufIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -652,17 +652,17 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 				}
 				else
 				{
-					CardCustomBufIds_.AddEntriesFrom(_1, _repeated_CardCustomBufIds_codec);
+					CardCustomBufIds_.AddEntriesFrom(p1, _repeated_CardCustomBufIds_codec);
 				}
 				break;
 			case 82u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

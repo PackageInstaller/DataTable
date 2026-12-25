@@ -50,25 +50,25 @@ public class MusicGameFireworksUIController : UIControllerBase
 		InitFireworksII();
 	}
 
-	public void TryShowComboTips(int _1, int _1)
+	public void TryShowComboTips(int p1, int p2)
 	{
 		int conditionForShowFireworksII = m_conditionForShowFireworksII;
-		if (_1 >= conditionForShowFireworksII)
+		if (p1 >= conditionForShowFireworksII)
 		{
 			ShowFloorFireworksII();
 			ShowFireworksII();
 		}
-		else if (_1 >= conditionForShowFireworksII && _1 == 0)
+		else if (p2 >= conditionForShowFireworksII && p1 == 0)
 		{
-			HideFloorFireworksII(_1: true);
-			HideFireworksII(_1: true);
+			HideFloorFireworksII(p1: true);
+			HideFireworksII(p1: true);
 		}
 	}
 
-	public void ShowFireworksI(eMusicGamePanelType _1)
+	public void ShowFireworksI(eMusicGamePanelType p1)
 	{
 		HideFireworksI();
-		switch (_1)
+		switch (p1)
 		{
 		case eMusicGamePanelType.SelectionPanel:
 			StartCoroutine("ShowFireworksForSelectionPanel");
@@ -95,7 +95,7 @@ public class MusicGameFireworksUIController : UIControllerBase
 			}
 			else
 			{
-				child.gameObject.SetActiveSafely(_1: false);
+				child.gameObject.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -116,7 +116,7 @@ public class MusicGameFireworksUIController : UIControllerBase
 			}
 			else
 			{
-				child.gameObject.SetActiveSafely(_1: false);
+				child.gameObject.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -158,7 +158,7 @@ public class MusicGameFireworksUIController : UIControllerBase
 		}
 	}
 
-	public void HideFireworksII(bool _1)
+	public void HideFireworksII(bool p1)
 	{
 		if (m_doFireworksII != null)
 		{
@@ -169,11 +169,11 @@ public class MusicGameFireworksUIController : UIControllerBase
 		{
 			Transform firework = m_fireworksIIRoot.GetChild(i);
 			float originalAlpha = (m_fireworksIIAlphas.IsIndexValid(i) ? m_fireworksIIAlphas.get_Item(i) : 1f);
-			if (_1)
+			if (p1)
 			{
 				TweenCGAlpha tweenCGAlpha = TweenCGAlpha.Tween(firework.gameObject, 0.25f, originalAlpha, 0f, () =>
 				{
-					firework.gameObject.SetActiveSafely(_1: false);
+					firework.gameObject.SetActiveSafely(p2: false);
 					firework.gameObject.GetComponent<CanvasGroup>().alpha = originalAlpha;
 				});
 				tweenCGAlpha.ResetToBeginning();
@@ -181,7 +181,7 @@ public class MusicGameFireworksUIController : UIControllerBase
 			}
 			else
 			{
-				firework.gameObject.SetActiveSafely(_1: false);
+				firework.gameObject.SetActiveSafely(p2: false);
 				firework.gameObject.GetComponent<CanvasGroup>().alpha = originalAlpha;
 			}
 		}
@@ -200,37 +200,37 @@ public class MusicGameFireworksUIController : UIControllerBase
 				canvasGroup.alpha = 1f;
 			}
 			m_fireworksIIAlphas.Add(canvasGroup.alpha);
-			child.gameObject.SetActiveSafely(_1: false);
+			child.gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
 	public void ShowFloorFireworksI()
 	{
-		m_floorFireworksIRoot.SetToUIStateExtra("Show", false, false);
-		m_floorFireworksIRoot.gameObject.SetActiveSafely(_1: true);
+		m_floorFireworksIRoot.SetToUIStateExtra("Show", p2: false, p3: false);
+		m_floorFireworksIRoot.gameObject.SetActiveSafely(p2: true);
 	}
 
-	public void HideFloorFireworksI(bool _1)
+	public void HideFloorFireworksI(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_floorFireworksIRoot.SetToUIStateExtra("Close");
 		}
-		m_floorFireworksIRoot.gameObject.SetActiveSafely(_1: false);
+		m_floorFireworksIRoot.gameObject.SetActiveSafely(p2: false);
 	}
 
 	public void ShowFloorFireworksII()
 	{
-		m_floorFireworksIIRoot.SetToUIStateExtra("Show", false, false);
-		m_floorFireworksIIRoot.gameObject.SetActiveSafely(_1: true);
+		m_floorFireworksIIRoot.SetToUIStateExtra("Show", p2: false, p3: false);
+		m_floorFireworksIIRoot.gameObject.SetActiveSafely(p2: true);
 	}
 
-	public void HideFloorFireworksII(bool _1)
+	public void HideFloorFireworksII(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_floorFireworksIIRoot.SetToUIStateExtra("Close");
 		}
-		m_floorFireworksIIRoot.gameObject.SetActiveSafely(_1: false);
+		m_floorFireworksIIRoot.gameObject.SetActiveSafely(p2: false);
 	}
 }

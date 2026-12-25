@@ -42,21 +42,21 @@ public sealed class FlopGameHeroUIController : UIControllerBase
 	[AutoBind("./LeftPanelGroup/HeroListPanel/OrderButton/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_downImage;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "ShowDetail" : "ShowEvent", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "ShowDetail" : "ShowEvent", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateCloseProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<CharacterShowInfo> _1, int _1)
+	public void UpdateView(List<CharacterShowInfo> p1, int p2)
 	{
-		m_unlockedList = _1;
+		m_unlockedList = p1;
 		ShowHeroList();
 		ShowDetailUI();
 		UpdateSortInfo();
@@ -72,7 +72,7 @@ public sealed class FlopGameHeroUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_itemInsPool.Setup(m_item.gameObject, m_itemContent);
-		m_item.SetActiveSafely(_1: false);
+		m_item.SetActiveSafely(p2: false);
 		m_detailCtrl = GameObjectUtility.AddControllerToGameObject<FlopGameHeroDetailUIController>(m_rightPanelGroup);
 	}
 
@@ -81,11 +81,11 @@ public sealed class FlopGameHeroUIController : UIControllerBase
 		m_itemInsPool.Deactive();
 		for (int i = 0; i < m_unlockedList.Count; i++)
 		{
-			FlopGameHeroItemUIController flopGameHeroItemUIController = m_itemInsPool.Allocate(out var );
+			FlopGameHeroItemUIController flopGameHeroItemUIController = m_itemInsPool.Allocate(out var p);
 			if (flopGameHeroItemUIController != null)
 			{
 				flopGameHeroItemUIController.ShowView(m_unlockedList.get_Item(i), i);
-				if ()
+				if (p)
 				{
 					flopGameHeroItemUIController.EventOnHeroItemClick += HeroIconClick;
 				}
@@ -94,16 +94,16 @@ public sealed class FlopGameHeroUIController : UIControllerBase
 		}
 	}
 
-	private void HeroIconClick(FlopGameHeroItemUIController _1)
+	private void HeroIconClick(FlopGameHeroItemUIController p1)
 	{
 		List<FlopGameHeroItemUIController> list = m_itemInsPool.GetList();
 		if (m_curHeroIndex < list.Count)
 		{
-			list.get_Item(m_curHeroIndex).SetSelect(_1: false);
+			list.get_Item(m_curHeroIndex).SetSelect(p1: false);
 		}
-		_ = _1.m_chr;
-		m_curHeroIndex = _1.IndexCtrl;
-		_1.SetSelect(_1: true);
+		_ = p1.m_chr;
+		m_curHeroIndex = p1.IndexCtrl;
+		p1.SetSelect(p1: true);
 		ShowDetailUI();
 	}
 
@@ -112,7 +112,7 @@ public sealed class FlopGameHeroUIController : UIControllerBase
 		List<FlopGameHeroItemUIController> list = m_itemInsPool.GetList();
 		if (m_curHeroIndex < list.Count)
 		{
-			return list.get_Item(m_curHeroIndex).m_chr.m_info._0024MIC();
+			return list.get_Item(m_curHeroIndex).m_chr.m_info._0024IJC();
 		}
 		return 0;
 	}

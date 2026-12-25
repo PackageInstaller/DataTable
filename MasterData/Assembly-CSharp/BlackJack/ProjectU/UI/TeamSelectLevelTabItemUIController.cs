@@ -55,15 +55,15 @@ public class TeamSelectLevelTabItemUIController : ToggleUIController
 		m_btn.onClick.AddListener(OnClicked);
 	}
 
-	public void UpdateView(string _1, bool _1, bool _1)
+	public void UpdateView(string p1, bool p2, bool p3)
 	{
-		m_isNum = _1;
-		m_isLocked = _1;
+		m_isNum = p2;
+		m_isLocked = p3;
 		foreach (Text text in m_textList)
 		{
 			if (text != null)
 			{
-				text.text = _1;
+				text.text = p1;
 			}
 		}
 	}
@@ -73,7 +73,7 @@ public class TeamSelectLevelTabItemUIController : ToggleUIController
 		UnchartedUIUtility.CheckAutoMatchAndCancel(base.OnClicked);
 	}
 
-	protected override void OnToggleViewChanged(bool _1)
+	protected override void OnToggleViewChanged(bool p1)
 	{
 		EState state;
 		if (m_isNum)
@@ -84,24 +84,24 @@ public class TeamSelectLevelTabItemUIController : ToggleUIController
 			}
 			else
 			{
-				state = ((!_1) ? EState.NumNormal : EState.NumSelected);
+				state = ((!p1) ? EState.NumNormal : EState.NumSelected);
 			}
 		}
 		else
 		{
-			state = (m_isLocked ? EState.WordLocked : (_1 ? EState.WordSelected : EState.WordNormal));
+			state = (m_isLocked ? EState.WordLocked : (p1 ? EState.WordSelected : EState.WordNormal));
 		}
 		SetState(state);
 	}
 
-	private void SetState(EState _1)
+	private void SetState(EState p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(GetStateName(_1));
+		m_mainStateCtrl.SetToUIStateExtra(GetStateName(p1));
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.WordNormal => "WordNormal", 
 			EState.WordLocked => "WordLocked", 

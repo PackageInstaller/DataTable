@@ -80,7 +80,7 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 		}
 	}
 
-	public string StartTitleWord => ConfigDataUtils._0024MGb(StartTitleWordStrKey);
+	public string StartTitleWord => ConfigDataUtils._0024Shb(StartTitleWordStrKey);
 
 	[DebuggerNonUserCode]
 	public string StartOption1WordStrKey
@@ -95,7 +95,7 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 		}
 	}
 
-	public string StartOption1 => ConfigDataUtils._0024MGb(StartOption1WordStrKey);
+	public string StartOption1 => ConfigDataUtils._0024Shb(StartOption1WordStrKey);
 
 	[DebuggerNonUserCode]
 	public string StartOption2WordStrKey
@@ -110,7 +110,7 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 		}
 	}
 
-	public string StartOption2 => ConfigDataUtils._0024MGb(StartOption2WordStrKey);
+	public string StartOption2 => ConfigDataUtils._0024Shb(StartOption2WordStrKey);
 
 	[DebuggerNonUserCode]
 	public string StartEndTitleWordWordStrKey
@@ -125,7 +125,7 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 		}
 	}
 
-	public string StartEndTitleWord => ConfigDataUtils._0024MGb(StartEndTitleWordWordStrKey);
+	public string StartEndTitleWord => ConfigDataUtils._0024Shb(StartEndTitleWordWordStrKey);
 
 	[DebuggerNonUserCode]
 	public string StartEndConfirmWordWordStrKey
@@ -140,7 +140,7 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 		}
 	}
 
-	public string StartEndConfirmWord => ConfigDataUtils._0024MGb(StartEndConfirmWordWordStrKey);
+	public string StartEndConfirmWord => ConfigDataUtils._0024Shb(StartEndConfirmWordWordStrKey);
 
 	[DebuggerNonUserCode]
 	public string WorkTitleWordWordStrKey
@@ -155,7 +155,7 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 		}
 	}
 
-	public string WorkTitleWord => ConfigDataUtils._0024MGb(WorkTitleWordWordStrKey);
+	public string WorkTitleWord => ConfigDataUtils._0024Shb(WorkTitleWordWordStrKey);
 
 	[DebuggerNonUserCode]
 	public string GetRewardTitleWordWordStrKey
@@ -170,7 +170,7 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 		}
 	}
 
-	public string GetRewardTitleWord => ConfigDataUtils._0024MGb(GetRewardTitleWordWordStrKey);
+	public string GetRewardTitleWord => ConfigDataUtils._0024Shb(GetRewardTitleWordWordStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataShrineWords()
@@ -178,18 +178,18 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataShrineWords(ConfigDataShrineWords _1)
+	public ConfigDataShrineWords(ConfigDataShrineWords p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		StartTitleWordStrKey_ = _1.StartTitleWordStrKey_;
-		StartOption1WordStrKey_ = _1.StartOption1WordStrKey_;
-		StartOption2WordStrKey_ = _1.StartOption2WordStrKey_;
-		StartEndTitleWordWordStrKey_ = _1.StartEndTitleWordWordStrKey_;
-		StartEndConfirmWordWordStrKey_ = _1.StartEndConfirmWordWordStrKey_;
-		WorkTitleWordWordStrKey_ = _1.WorkTitleWordWordStrKey_;
-		GetRewardTitleWordWordStrKey_ = _1.GetRewardTitleWordWordStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		StartTitleWordStrKey_ = p1.StartTitleWordStrKey_;
+		StartOption1WordStrKey_ = p1.StartOption1WordStrKey_;
+		StartOption2WordStrKey_ = p1.StartOption2WordStrKey_;
+		StartEndTitleWordWordStrKey_ = p1.StartEndTitleWordWordStrKey_;
+		StartEndConfirmWordWordStrKey_ = p1.StartEndConfirmWordWordStrKey_;
+		WorkTitleWordWordStrKey_ = p1.WorkTitleWordWordStrKey_;
+		GetRewardTitleWordWordStrKey_ = p1.GetRewardTitleWordWordStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -199,55 +199,55 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataShrineWords);
+		return Equals(p1 as ConfigDataShrineWords);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataShrineWords _1)
+	public bool Equals(ConfigDataShrineWords p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (StartTitleWordStrKey != _1.StartTitleWordStrKey)
+		if (StartTitleWordStrKey != p1.StartTitleWordStrKey)
 		{
 			return false;
 		}
-		if (StartOption1WordStrKey != _1.StartOption1WordStrKey)
+		if (StartOption1WordStrKey != p1.StartOption1WordStrKey)
 		{
 			return false;
 		}
-		if (StartOption2WordStrKey != _1.StartOption2WordStrKey)
+		if (StartOption2WordStrKey != p1.StartOption2WordStrKey)
 		{
 			return false;
 		}
-		if (StartEndTitleWordWordStrKey != _1.StartEndTitleWordWordStrKey)
+		if (StartEndTitleWordWordStrKey != p1.StartEndTitleWordWordStrKey)
 		{
 			return false;
 		}
-		if (StartEndConfirmWordWordStrKey != _1.StartEndConfirmWordWordStrKey)
+		if (StartEndConfirmWordWordStrKey != p1.StartEndConfirmWordWordStrKey)
 		{
 			return false;
 		}
-		if (WorkTitleWordWordStrKey != _1.WorkTitleWordWordStrKey)
+		if (WorkTitleWordWordStrKey != p1.WorkTitleWordWordStrKey)
 		{
 			return false;
 		}
-		if (GetRewardTitleWordWordStrKey != _1.GetRewardTitleWordWordStrKey)
+		if (GetRewardTitleWordWordStrKey != p1.GetRewardTitleWordWordStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -300,51 +300,51 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (StartTitleWordStrKey.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(StartTitleWordStrKey);
+			p1.WriteRawTag(26);
+			p1.WriteString(StartTitleWordStrKey);
 		}
 		if (StartOption1WordStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(StartOption1WordStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(StartOption1WordStrKey);
 		}
 		if (StartOption2WordStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(StartOption2WordStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(StartOption2WordStrKey);
 		}
 		if (StartEndTitleWordWordStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(StartEndTitleWordWordStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(StartEndTitleWordWordStrKey);
 		}
 		if (StartEndConfirmWordWordStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(StartEndConfirmWordWordStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(StartEndConfirmWordWordStrKey);
 		}
 		if (WorkTitleWordWordStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(WorkTitleWordWordStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(WorkTitleWordWordStrKey);
 		}
 		if (GetRewardTitleWordWordStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(GetRewardTitleWordWordStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(GetRewardTitleWordWordStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -392,80 +392,80 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataShrineWords _1)
+	public void MergeFrom(ConfigDataShrineWords p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.StartTitleWordStrKey.Length != 0)
+			if (p1.StartTitleWordStrKey.Length != 0)
 			{
-				StartTitleWordStrKey = _1.StartTitleWordStrKey;
+				StartTitleWordStrKey = p1.StartTitleWordStrKey;
 			}
-			if (_1.StartOption1WordStrKey.Length != 0)
+			if (p1.StartOption1WordStrKey.Length != 0)
 			{
-				StartOption1WordStrKey = _1.StartOption1WordStrKey;
+				StartOption1WordStrKey = p1.StartOption1WordStrKey;
 			}
-			if (_1.StartOption2WordStrKey.Length != 0)
+			if (p1.StartOption2WordStrKey.Length != 0)
 			{
-				StartOption2WordStrKey = _1.StartOption2WordStrKey;
+				StartOption2WordStrKey = p1.StartOption2WordStrKey;
 			}
-			if (_1.StartEndTitleWordWordStrKey.Length != 0)
+			if (p1.StartEndTitleWordWordStrKey.Length != 0)
 			{
-				StartEndTitleWordWordStrKey = _1.StartEndTitleWordWordStrKey;
+				StartEndTitleWordWordStrKey = p1.StartEndTitleWordWordStrKey;
 			}
-			if (_1.StartEndConfirmWordWordStrKey.Length != 0)
+			if (p1.StartEndConfirmWordWordStrKey.Length != 0)
 			{
-				StartEndConfirmWordWordStrKey = _1.StartEndConfirmWordWordStrKey;
+				StartEndConfirmWordWordStrKey = p1.StartEndConfirmWordWordStrKey;
 			}
-			if (_1.WorkTitleWordWordStrKey.Length != 0)
+			if (p1.WorkTitleWordWordStrKey.Length != 0)
 			{
-				WorkTitleWordWordStrKey = _1.WorkTitleWordWordStrKey;
+				WorkTitleWordWordStrKey = p1.WorkTitleWordWordStrKey;
 			}
-			if (_1.GetRewardTitleWordWordStrKey.Length != 0)
+			if (p1.GetRewardTitleWordWordStrKey.Length != 0)
 			{
-				GetRewardTitleWordWordStrKey = _1.GetRewardTitleWordWordStrKey;
+				GetRewardTitleWordWordStrKey = p1.GetRewardTitleWordWordStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				StartTitleWordStrKey = string.Intern(_1.ReadString());
+				StartTitleWordStrKey = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				StartOption1WordStrKey = string.Intern(_1.ReadString());
+				StartOption1WordStrKey = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				StartOption2WordStrKey = string.Intern(_1.ReadString());
+				StartOption2WordStrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				StartEndTitleWordWordStrKey = string.Intern(_1.ReadString());
+				StartEndTitleWordWordStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				StartEndConfirmWordWordStrKey = string.Intern(_1.ReadString());
+				StartEndConfirmWordWordStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				WorkTitleWordWordStrKey = string.Intern(_1.ReadString());
+				WorkTitleWordWordStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				GetRewardTitleWordWordStrKey = string.Intern(_1.ReadString());
+				GetRewardTitleWordWordStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

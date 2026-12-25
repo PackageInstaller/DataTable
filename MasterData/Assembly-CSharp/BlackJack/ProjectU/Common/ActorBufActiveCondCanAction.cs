@@ -6,18 +6,18 @@ public class ActorBufActiveCondCanAction : ActorBufActiveCondWithActionCtx
 {
 	private readonly bool _0024yg;
 
-	public ActorBufActiveCondCanAction(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondCanAction(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024yg = _1.CondParam1 > 0;
+		_0024yg = p1.CondParam1 > 0;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
-		return !_1._0024al()._0024BGC(!_0024yg);
+		return !p1._0024al()._0024XhC(!_0024yg);
 	}
 }

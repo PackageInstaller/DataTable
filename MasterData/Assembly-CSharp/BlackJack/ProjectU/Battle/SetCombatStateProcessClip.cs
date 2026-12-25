@@ -21,19 +21,19 @@ public class SetCombatStateProcessClip : ProcessClip
 		m_actors.Clear();
 	}
 
-	public static SetCombatStateProcessClip Create(SceneActorMaterialHandle.Switch2CombatState _1, params int[] _1)
+	public static SetCombatStateProcessClip Create(SceneActorMaterialHandle.Switch2CombatState p1, params int[] p2)
 	{
 		SetCombatStateProcessClip setCombatStateProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<SetCombatStateProcessClip>();
-		setCombatStateProcessClip.m_switch2CombatState = _1;
-		setCombatStateProcessClip.m_actors.AddRange(_1);
+		setCombatStateProcessClip.m_switch2CombatState = p1;
+		setCombatStateProcessClip.m_actors.AddRange(p2);
 		return setCombatStateProcessClip;
 	}
 
-	public static SetCombatStateProcessClip Create(SceneActorMaterialHandle.Switch2CombatState _1, List<int> _1)
+	public static SetCombatStateProcessClip Create(SceneActorMaterialHandle.Switch2CombatState p1, List<int> p2)
 	{
 		SetCombatStateProcessClip setCombatStateProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<SetCombatStateProcessClip>();
-		setCombatStateProcessClip.m_switch2CombatState = _1;
-		setCombatStateProcessClip.m_actors.AddRange(_1);
+		setCombatStateProcessClip.m_switch2CombatState = p1;
+		setCombatStateProcessClip.m_actors.AddRange(p2);
 		return setCombatStateProcessClip;
 	}
 
@@ -47,7 +47,7 @@ public class SetCombatStateProcessClip : ProcessClip
 				sceneActor.SceneActorMaterialHandle.IsSwitch2Combat = m_switch2CombatState;
 			}
 		}
-		Singleton<EventManager>.Instance._0024VNb<BattleActorInfo>(EventID.BattleFocusActor, null);
+		Singleton<EventManager>.Instance._0024BOb<BattleActorInfo>(EventID.BattleFocusActor, null);
 		End();
 	}
 }

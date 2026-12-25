@@ -41,7 +41,7 @@ public class CampCharacterFood : CampCharacter
 
 	public override void OnInteraction()
 	{
-		if (!CampMapTask.Instance.IsTimelineEnd() || !CampMapTask.Instance.IsShow || !UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_DailyMission, _1: false))
+		if (!CampMapTask.Instance.IsTimelineEnd() || !CampMapTask.Instance.IsShow || !UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_DailyMission, p2: false))
 		{
 			return;
 		}
@@ -51,11 +51,11 @@ public class CampCharacterFood : CampCharacter
 			m_fishMissionRewardLst.Clear();
 			m_fishMissionSendCount = 0;
 			{
-				foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024lxD(MissionType.MissionType_DailyMission))
+				foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024nyD(MissionType.MissionType_DailyMission))
 				{
-					if ((item._0024SHe() == 1001 || item._0024SHe() == 1002 || item._0024SHe() == 1003) && item._0024tHe())
+					if ((item._0024Hje() == 1001 || item._0024Hje() == 1002 || item._0024Hje() == 1003) && item._0024ije())
 					{
-						MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(item._0024SHe());
+						MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(item._0024Hje());
 						missionCompletedConfirmReqNetTask.EventOnStop += OnFoodNetTaskEnd;
 						missionCompletedConfirmReqNetTask.Start();
 						m_fishMissionSendCount++;
@@ -64,7 +64,7 @@ public class CampCharacterFood : CampCharacter
 				return;
 			}
 		}
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Appoint, _1: false))
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Appoint, p2: false))
 		{
 			AppointUtils.EnterAppointUI(WorldMapUITask.Instance.CurrentIntent);
 		}
@@ -74,7 +74,7 @@ public class CampCharacterFood : CampCharacter
 	{
 		base.Initial();
 		m_fRefreshTimer = 0f;
-		RefreshState(_1: true);
+		RefreshState(p1: true);
 		RegisterEvent();
 	}
 
@@ -90,7 +90,7 @@ public class CampCharacterFood : CampCharacter
 		{
 			m_playerContext.EventOnAppointCompleteNtf += PlayerContextOnEventOnAppointCompleteNtf;
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.Appoint_StateChg, OnStateChg);
+		Singleton<EventManager>.Instance._0024wob(EventID.Appoint_StateChg, OnStateChg);
 	}
 
 	private void UnRegisterEvent()
@@ -99,38 +99,38 @@ public class CampCharacterFood : CampCharacter
 		{
 			m_playerContext.EventOnAppointCompleteNtf -= PlayerContextOnEventOnAppointCompleteNtf;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Appoint_StateChg, OnStateChg);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Appoint_StateChg, OnStateChg);
 	}
 
 	protected void OnStateChg()
 	{
 		AppointUtils.UpdateRedPoint();
-		RefreshState(_1: true);
+		RefreshState(p1: true);
 	}
 
-	private void PlayerContextOnEventOnAppointCompleteNtf(AppointCompleteInfo _1)
+	private void PlayerContextOnEventOnAppointCompleteNtf(AppointCompleteInfo p1)
 	{
-		RefreshState(_1: true);
+		RefreshState(p1: true);
 	}
 
-	protected static int DailyMissionRemainSeconds(DateTime _1, MissionCompleteCondInfo _1)
+	protected static int DailyMissionRemainSeconds(DateTime p1, MissionCompleteCondInfo p2)
 	{
-		int num = UnnaturalTimeCalculator._0024wMb(_1);
-		if (_1.P1 <= num && _1.P2 > num)
+		int num = UnnaturalTimeCalculator._0024cNb(p1);
+		if (p2.P1 <= num && p2.P2 > num)
 		{
 			return 0;
 		}
-		if (num < _1.P1)
+		if (num < p2.P1)
 		{
-			return _1.P1 - num;
+			return p2.P1 - num;
 		}
-		return 86400 - num + _1.P1;
+		return 86400 - num + p2.P1;
 	}
 
-	public void OnFoodNetTaskEnd(Task _1)
+	public void OnFoodNetTaskEnd(Task p1)
 	{
 		m_fishMissionSendCount--;
-		if (!(_1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
+		if (!(p1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
 		{
 			Debug.LogError("ArenaOpponentAttackReqNetTask == null");
 			return;
@@ -147,11 +147,11 @@ public class CampCharacterFood : CampCharacter
 				m_fishMissionRewardLst.AddRange(missionCompletedConfirmReqNetTask.Rewards);
 			}
 			MissionUITask.UpdateRedPoint();
-			RefreshState(_1: true);
+			RefreshState(p1: true);
 		}
 		if (m_fishMissionSendCount == 0)
 		{
-			m_fishMissionRewardLst = BagItemHelper._0024MLB(m_fishMissionRewardLst);
+			m_fishMissionRewardLst = BagItemHelper._0024vmB(m_fishMissionRewardLst);
 			if (m_fishMissionRewardLst.Count > 0)
 			{
 				ShowRewardUITask.StartUITask(m_fishMissionRewardLst);
@@ -159,11 +159,11 @@ public class CampCharacterFood : CampCharacter
 		}
 	}
 
-	public void RefreshState(bool _1)
+	public void RefreshState(bool p1)
 	{
 		m_fRefreshTimer = 0f;
 		bool hasFoodToEat = CampMapTask.HasFoodToEat;
-		if (!_1 && hasFoodToEat == m_bLastRefreshHastoEat)
+		if (!p1 && hasFoodToEat == m_bLastRefreshHastoEat)
 		{
 			return;
 		}
@@ -172,17 +172,17 @@ public class CampCharacterFood : CampCharacter
 		{
 			if (hasFoodToEat)
 			{
-				transform.SetActiveSafely(_1: true);
+				transform.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				transform.SetActiveSafely(_1: false);
+				transform.SetActiveSafely(p2: false);
 			}
 		}
 		if (Hud != null)
 		{
 			Hud.UpdateDialogHud();
-			Hud.StartShow(_1: false);
+			Hud.StartShow(p1: false);
 			Hud.UpdateFoodHud();
 		}
 		m_bLastRefreshHastoEat = hasFoodToEat;
@@ -201,26 +201,26 @@ public class CampCharacterFood : CampCharacter
 			return;
 		}
 		int index = UnityEngine.Random.Range(0, Config.DefRandomDialogueID.Count);
-		List<ILBGamePlayerProcessingMissionBase> list = playerContext.GamePlayer._0024KxD().ToList();
+		List<ILBGamePlayerProcessingMissionBase> list = playerContext.GamePlayer._0024MyD().ToList();
 		if (list == null)
 		{
 			return;
 		}
-		DateTime dateTime = playerContext.GamePlayer._0024NTd();
+		DateTime p = playerContext.GamePlayer._0024PUd();
 		Dictionary<string, string> dictionary = new Dictionary<string, string>();
 		int num = int.MaxValue;
 		bool flag = false;
 		foreach (ILBGamePlayerProcessingMissionBase item in list)
 		{
-			if (item == null || (item._0024SHe() != 1002 && item._0024SHe() != 1003 && item._0024SHe() != 1004))
+			if (item == null || (item._0024Hje() != 1002 && item._0024Hje() != 1003 && item._0024Hje() != 1004))
 			{
 				continue;
 			}
-			foreach (MissionCompleteCondInfo completeCond in item._0024RHe().CompleteCondList)
+			foreach (MissionCompleteCondInfo completeCond in item._0024Gje().CompleteCondList)
 			{
 				if (completeCond.CondType == MissionCompleteCondType.MissionCompleteCondType_TimeSection)
 				{
-					int num2 = DailyMissionRemainSeconds(dateTime, completeCond);
+					int num2 = DailyMissionRemainSeconds(p, completeCond);
 					if (num2 < num && num2 > 0)
 					{
 						num = num2;
@@ -236,16 +236,16 @@ public class CampCharacterFood : CampCharacter
 		}
 	}
 
-	public override void Update(float _1)
+	public override void Update(float p1)
 	{
-		base.Update(_1);
+		base.Update(p1);
 		if (!(ChrObj == null))
 		{
-			m_fRefreshTimer += _1;
-			m_fRefreshAppoint += _1;
+			m_fRefreshTimer += p1;
+			m_fRefreshAppoint += p1;
 			if (m_fRefreshTimer > 5f)
 			{
-				RefreshState(_1: false);
+				RefreshState(p1: false);
 			}
 			if (m_fRefreshAppoint > 1f && Hud != null)
 			{

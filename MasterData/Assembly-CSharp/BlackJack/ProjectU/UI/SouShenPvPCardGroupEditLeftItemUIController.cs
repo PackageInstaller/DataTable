@@ -50,37 +50,37 @@ public class SouShenPvPCardGroupEditLeftItemUIController : UIControllerBase
 		cardCtrl2.EventOnButtonClick = (Action<int>)Delegate.Combine(cardCtrl2.EventOnButtonClick, new Action<int>(OnButtonClick));
 	}
 
-	public void UpdateView(int _1, int _1, int _1, bool _1, bool _1 = false)
+	public void UpdateView(int p1, int p2, int p3, bool p4, bool p5 = false)
 	{
-		CardId = _1;
+		CardId = p1;
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null })
 		{
 			if (null != m_cardRoot)
 			{
-				m_cardCtrl.UpdateItem(_1, _1: false, _1: true, _1, _1);
+				m_cardCtrl.UpdateItem(p1, p2: false, p3: true, p4, p5);
 			}
-			m_cardNumParent.SetActiveSafely(_1 > 1);
+			m_cardNumParent.SetActiveSafely(p3 > 1);
 			if (null != m_cardNum)
 			{
-				m_cardNum.text = _1.ToString();
+				m_cardNum.text = p3.ToString();
 			}
-			m_iconNumTxt.text = _1.ToString();
+			m_iconNumTxt.text = p2.ToString();
 		}
 	}
 
-	private void OnDetailButtonClick(int _1)
+	private void OnDetailButtonClick(int p1)
 	{
 		if (EventOnDetailButtonClick != null)
 		{
-			EventOnDetailButtonClick(_1);
+			EventOnDetailButtonClick(p1);
 		}
 	}
 
-	private void OnButtonClick(int _1)
+	private void OnButtonClick(int p1)
 	{
 		if (EventOnButtonClick != null)
 		{
-			EventOnButtonClick(_1);
+			EventOnButtonClick(p1);
 		}
 	}
 }

@@ -22,7 +22,7 @@ public class BattleResultSBSectDefenceTest : BattleResultLocal
 	protected override void OnInit()
 	{
 		base.OnInit();
-		m_cityId = GameStaticVar.gamePlayer._0024IJd(1);
+		m_cityId = GameStaticVar.gamePlayer._0024KKd(1);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -38,9 +38,9 @@ public class BattleResultSBSectDefenceTest : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		SBSectDefenceTestStartNetTask sBSectDefenceTestStartNetTask = _1 as SBSectDefenceTestStartNetTask;
+		SBSectDefenceTestStartNetTask sBSectDefenceTestStartNetTask = p1 as SBSectDefenceTestStartNetTask;
 		HandleRestartBattleNetTask(sBSectDefenceTestStartNetTask.IsNetworkError, sBSectDefenceTestStartNetTask.Result);
 	}
 

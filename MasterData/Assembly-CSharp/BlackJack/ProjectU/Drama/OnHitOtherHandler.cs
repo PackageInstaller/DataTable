@@ -15,8 +15,8 @@ public class OnHitOtherHandler : OnHitBaseHandler
 
 	public int hitEffect;
 
-	public OnHitOtherHandler(DramaBase _1)
-		: base(_1)
+	public OnHitOtherHandler(DramaBase p1)
+		: base(p1)
 	{
 	}
 
@@ -46,38 +46,38 @@ public class OnHitOtherHandler : OnHitBaseHandler
 		}
 	}
 
-	private void HandleChangeTeam(ActionProcessChangeTeam _1)
+	private void HandleChangeTeam(ActionProcessChangeTeam p1)
 	{
-		if (_1 != null && _1.m_owner != null)
+		if (p1 != null && p1.m_owner != null)
 		{
-			int num = _1.m_owner._0024AFC();
-			BattleActorInfoManager.Instance.GetActor(num)?._0024ktb(_1: false);
-			Singleton<EventManager>.Instance._0024VNb(EventID.BattleEvent_TeamChanged, num);
+			int num = p1.m_owner._0024wgC();
+			BattleActorInfoManager.Instance.GetActor(num)?._0024RTb(p1: false);
+			Singleton<EventManager>.Instance._0024BOb(EventID.BattleEvent_TeamChanged, num);
 		}
 		IsEnd = true;
 	}
 
-	private void HandleSummon(ActionProcessSummon _1)
+	private void HandleSummon(ActionProcessSummon p1)
 	{
-		BattleHelper._0024cUb(_1, overrideSummonEffect, _1: false, () =>
+		BattleHelper._0024Jvb(p1, overrideSummonEffect, p3: false, () =>
 		{
-			SummonHelper.OnSummonEnd(_1);
+			SummonHelper.OnSummonEnd(p1);
 			IsEnd = true;
 		});
 	}
 
-	private void HandleTeleport(ActionProcessTeleport _1)
+	private void HandleTeleport(ActionProcessTeleport p1)
 	{
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1.m_owner._0024AFC());
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p1.m_owner._0024wgC());
 		if (sceneActor != null)
 		{
-			sceneActor.BattleActorInfo.RawLocation = _1.m_destLocation;
-			sceneActor.BattleActorInfo._0024Ntb(sceneActor.BattleActorInfo.RawLocation);
-			sceneActor.SetActorPosition(_1.m_destLocation, _1: true);
+			sceneActor.BattleActorInfo.RawLocation = p1.m_destLocation;
+			sceneActor.BattleActorInfo._0024vTb(sceneActor.BattleActorInfo.RawLocation);
+			sceneActor.SetActorPosition(p1.m_destLocation, p2: true);
 			Singleton<BattleSceneEffectManager>.Instance.UpdateChainEffectById(sceneActor.ActorId);
-			if (_1.m_cameraFocus)
+			if (p1.m_cameraFocus)
 			{
-				MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(_1.m_destLocation, _1: false, _1: false, () =>
+				MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(p1.m_destLocation, p2: false, p3: false, () =>
 				{
 					IsEnd = true;
 				});
@@ -94,7 +94,7 @@ public class OnHitOtherHandler : OnHitBaseHandler
 		}
 	}
 
-	private void HandleAttackBuff(ActionProcessAttachBuf _1)
+	private void HandleAttackBuff(ActionProcessAttachBuf p1)
 	{
 		SceneActorBase target = BattleSceneActorManager.Instance.GetSceneActor(targetId);
 		if (target == null)
@@ -103,7 +103,7 @@ public class OnHitOtherHandler : OnHitBaseHandler
 			IsEnd = true;
 			return;
 		}
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = target.DramaContainer._0024oub(ConstDefine.m_hitAnimationClipName);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = target.DramaContainer._0024VUb(ConstDefine.m_hitAnimationClipName);
 		if (dramaSequenceAnimationWrap == null)
 		{
 			Debug.LogError($"{target.name} Drama Dont Exist");
@@ -117,13 +117,13 @@ public class OnHitOtherHandler : OnHitBaseHandler
 			{
 				dramaPlayEfx.isScenePerformance = isScenePerformance;
 				dramaPlayEfx.Set("efxId", hitEffect);
-				dramaPlayEfx.Set("isCleanInEnd", _1: false);
+				dramaPlayEfx.Set("isCleanInEnd", p2: false);
 				dramaPlayEfx.AddActorId(target.ActorId);
 				dramaPlayEfx.ParseData();
 			}
 			else
 			{
-				dramaBase.Set("mute", _1: true);
+				dramaBase.Set("mute", p2: true);
 				dramaBase.ParseData();
 			}
 		});
@@ -133,30 +133,30 @@ public class OnHitOtherHandler : OnHitBaseHandler
 		});
 	}
 
-	private void HandleExchangePosition(ActionProcessExchangePosition _1)
+	private void HandleExchangePosition(ActionProcessExchangePosition p1)
 	{
-		Grid2D location = _1.Location;
-		Grid2D targetActorLocation = _1.TargetActorLocation;
-		bool canInteraction = _1.CanInteraction1;
+		Grid2D location = p1.Location;
+		Grid2D targetActorLocation = p1.TargetActorLocation;
+		bool canInteraction = p1.CanInteraction1;
 		BattleActorInfo actorWithRawLocation = BattleActorInfoManager.Instance.GetActorWithRawLocation(location, canInteraction);
-		BattleActorInfo actorWithRawLocation2 = BattleActorInfoManager.Instance.GetActorWithRawLocation(targetActorLocation, _1: true);
+		BattleActorInfo actorWithRawLocation2 = BattleActorInfoManager.Instance.GetActorWithRawLocation(targetActorLocation, p2: true);
 		if (actorWithRawLocation != null)
 		{
-			BattleHelper._0024FUb(actorWithRawLocation.ActorId, targetActorLocation, _1: false);
+			BattleHelper._0024nvb(actorWithRawLocation.ActorId, targetActorLocation, p3: false);
 		}
 		if (actorWithRawLocation2 != null)
 		{
-			BattleHelper._0024FUb(actorWithRawLocation2.ActorId, location, _1: false);
+			BattleHelper._0024nvb(actorWithRawLocation2.ActorId, location, p3: false);
 		}
 		IsEnd = true;
 	}
 
-	private void HandleMetamorphosis(ActionProcessMetamorphosis _1)
+	private void HandleMetamorphosis(ActionProcessMetamorphosis p1)
 	{
-		BattleSceneActorMultiForm battleSceneActorMultiForm = BattleSceneActorManager.Instance.GetSceneActor(_1.m_owner._0024AFC()) as BattleSceneActorMultiForm;
+		BattleSceneActorMultiForm battleSceneActorMultiForm = BattleSceneActorManager.Instance.GetSceneActor(p1.m_owner._0024wgC()) as BattleSceneActorMultiForm;
 		if (battleSceneActorMultiForm != null)
 		{
-			battleSceneActorMultiForm.ChangeForm(_1.Morph);
+			battleSceneActorMultiForm.ChangeForm(p1.Morph);
 		}
 		IsEnd = true;
 	}

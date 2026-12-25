@@ -47,31 +47,31 @@ public abstract class FlopGameGridItemUIBaseController : UIControllerBase
 		}
 	}
 
-	public void ShowView(TearlessGateGridInfo _1)
+	public void ShowView(TearlessGateGridInfo p1)
 	{
-		m_gridInfo = _1;
+		m_gridInfo = p1;
 		m_gateEventInfoConf = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(m_gridInfo.EventId);
 		if (m_gridInfo is TearlessGateBattleGridInfo)
 		{
-			m_confBattleEvent = (m_gridInfo as TearlessGateBattleGridInfo)._0024DMb();
+			m_confBattleEvent = (m_gridInfo as TearlessGateBattleGridInfo)._0024Jnb();
 		}
 		m_gateState = m_gridInfo.GridState;
 		ShowInternal();
 	}
 
-	public virtual void ShowOpenAni(Action _1 = null)
+	public virtual void ShowOpenAni(Action p1 = null)
 	{
 		m_isShowOpenAni = true;
-		m_panelState.SetToUIStateExtra("OpenAni", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("OpenAni", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	public virtual void ShowGridChooseSel(bool _1, bool _1)
+	public virtual void ShowGridChooseSel(bool p1, bool p2)
 	{
 	}
 
@@ -81,13 +81,13 @@ public abstract class FlopGameGridItemUIBaseController : UIControllerBase
 		m_btn.onClick.AddListener(OnClickCb);
 	}
 
-	public void OnPlayEfx(int _1)
+	public void OnPlayEfx(int p1)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			m_effTransform = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+			m_effTransform = Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 			{
-				EfxId = _1,
+				EfxId = p1,
 				Offset = gameObject.transform.position,
 				AutoRelease = true
 			});

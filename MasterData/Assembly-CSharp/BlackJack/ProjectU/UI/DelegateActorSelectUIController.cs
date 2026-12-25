@@ -94,24 +94,24 @@ public class DelegateActorSelectUIController : UIControllerBase
 		m_leaderCtrl = leaderCtrl;
 		m_leaderCtrl.AddClickCbToIcon(ActorSlotClickCb);
 		m_shareToggle.Initlize();
-		m_shareToggle.SetToggle(true, false);
-		m_shareToggle.SetActiveSafely(_1: false);
+		m_shareToggle.SetToggle(p1: true, p2: false);
+		m_shareToggle.SetActiveSafely(p2: false);
 		m_memberPool.Init(OnMemberItemInit);
 		m_dispatchBtn.onClick.AddListener(OnDispatchBtnClicked);
 		m_progressBarCtrl = GameObjectUtility.AddControllerToGameObject<DelegateProgressBarUIController>(m_progressBarObj);
 		m_filterButton.OnClick.AddListener(OnFilterBtnClick);
 	}
 
-	private void OnMemberItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnMemberItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		DelegateActorSlotUIController delegateActorSlotUIController = GameObjectUtility.AddControllerToGameObject<DelegateActorSlotUIController>(_1.obj);
+		DelegateActorSlotUIController delegateActorSlotUIController = GameObjectUtility.AddControllerToGameObject<DelegateActorSlotUIController>(p1.obj);
 		delegateActorSlotUIController.AddClickCbToIcon(ActorSlotClickCb);
-		_1.AddComponent(delegateActorSlotUIController);
+		p1.AddComponent(delegateActorSlotUIController);
 	}
 
-	private void ActorSlotClickCb(int _1)
+	private void ActorSlotClickCb(int p1)
 	{
-		OnHandleActorClick(_1, _1: true);
+		OnHandleActorClick(p1, p2: true);
 	}
 
 	private void OnDispatchBtnClicked()
@@ -128,11 +128,11 @@ public class DelegateActorSelectUIController : UIControllerBase
 			return;
 		}
 		List<int> list = new List<int>(m_memberIdList) { leaderId };
-		int num = GameStaticVar.gamePlayer._0024QqD(m_missionConfig, list);
+		int num = GameStaticVar.gamePlayer._0024SrD(m_missionConfig, list);
 		foreach (int item in list)
 		{
 			ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(item);
-			int num2 = GameStaticVar.gamePlayer._0024Qtd(configDataCharacterBaseInfo.FragmentItem_ID, ItemType.ItemType_CharacterFragment);
+			int num2 = GameStaticVar.gamePlayer._0024Sud(configDataCharacterBaseInfo.FragmentItem_ID, ItemType.ItemType_CharacterFragment);
 			if (num > 0 && num2 + num > 180)
 			{
 				MessageBox.Show(StringTableId.StringTableId_DelegateFragmentOverstepTip, DoDispatch, null);
@@ -150,14 +150,14 @@ public class DelegateActorSelectUIController : UIControllerBase
 		}
 	}
 
-	private void OnHandleActorClick(int _1, bool _1)
+	private void OnHandleActorClick(int p1, bool p2)
 	{
 		bool flag = false;
 		foreach (DelegateActorSlotUIController slot in m_slotList)
 		{
-			if (_1)
+			if (p2)
 			{
-				if (!slot.isEmpty && slot.actorId == _1)
+				if (!slot.isEmpty && slot.actorId == p1)
 				{
 					slot.SetEmpty();
 					flag = true;
@@ -166,14 +166,14 @@ public class DelegateActorSelectUIController : UIControllerBase
 			}
 			else if (!slot.isCooperate && slot.isEmpty)
 			{
-				slot.SetActor(_1);
+				slot.SetActor(p1);
 				flag = true;
 				break;
 			}
 		}
 		if (flag)
 		{
-			m_listCtrl.SelectActor(_1, !_1);
+			m_listCtrl.SelectActor(p1, !p2);
 			CollectSelections();
 			if (actionOnOnSelectChange != null)
 			{
@@ -182,18 +182,18 @@ public class DelegateActorSelectUIController : UIControllerBase
 		}
 	}
 
-	private int OnCalcActorConditionFit(int _1, bool _1)
+	private int OnCalcActorConditionFit(int p1, bool p2)
 	{
 		if (funcOnCalcActorConditionFit != null)
 		{
-			return funcOnCalcActorConditionFit(_1, _1);
+			return funcOnCalcActorConditionFit(p1, p2);
 		}
 		return 0;
 	}
 
-	public void UpdateView(int _1, List<int> _1, List<int> _1, bool _1)
+	public void UpdateView(int p1, List<int> p2, List<int> p3, bool p4)
 	{
-		m_missionConfig = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1);
+		m_missionConfig = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1);
 		m_memberPool.ReleaseAll();
 		m_slotList.Clear();
 		m_slotList.Add(m_leaderCtrl);
@@ -202,48 +202,48 @@ public class DelegateActorSelectUIController : UIControllerBase
 		for (int i = 0; i < m_missionConfig.CharacterCountLimit - 1; i++)
 		{
 			DelegateActorSlotUIController delegateActorSlotUIController = m_memberPool.FetchComponent<DelegateActorSlotUIController>();
-			delegateActorSlotUIController.SetCooperateSlot(_1: false);
+			delegateActorSlotUIController.SetCooperateSlot(p1: false);
 			m_slotList.Add(delegateActorSlotUIController);
 		}
 		if (DelegateUIUtility.IsMissionAssist(m_missionConfig))
 		{
 			DelegateActorSlotUIController delegateActorSlotUIController2 = m_memberPool.FetchComponent<DelegateActorSlotUIController>();
-			delegateActorSlotUIController2.SetCooperateSlot(_1: true);
+			delegateActorSlotUIController2.SetCooperateSlot(p1: true);
 			m_slotList.Add(delegateActorSlotUIController2);
 		}
-		UpdateActorListView(_1, _1, _1, _1);
+		UpdateActorListView(p1, p2, p3, p4);
 		CollectSelections();
 		UpdateDispatchBtnState();
 		if (actionOnOnSelectChange != null)
 		{
 			actionOnOnSelectChange(m_leaderId, m_memberIdList);
 		}
-		m_canShare = GameStaticVar.gamePlayer._0024EqD(_1, out var _);
+		m_canShare = GameStaticVar.gamePlayer._0024GrD(p1, out var _);
 		m_shareToggle.SetActiveSafely(m_canShare && m_missionConfig.Type != DelegateType.DelegateType_Assist);
 		m_progressBarCtrl.UpdateView();
 	}
 
-	public void UpdateActorListView(int _1, List<int> _1, List<int> _1, bool _1)
+	public void UpdateActorListView(int p1, List<int> p2, List<int> p3, bool p4)
 	{
-		m_listCtrl.UpdateView(_1, _1, _1);
+		m_listCtrl.UpdateView(p1, p2, p3);
 		for (int i = 0; i < m_slotList.Count; i++)
 		{
-			if (!_1.IsNullOrEmpty() && i < _1.Count)
+			if (!p3.IsNullOrEmpty() && i < p3.Count)
 			{
-				m_slotList.get_Item(i).SetActor(_1.GetValueSafely(i, 0));
+				m_slotList.get_Item(i).SetActor(p3.GetValueSafely(i, 0));
 			}
 			else
 			{
 				m_slotList.get_Item(i).SetEmpty();
 			}
 		}
-		m_filterBtnState.SetToUIStateExtra(_1 ? "Orange" : "Blue");
-		m_actorEmptyGo.SetActiveSafely(_1.IsNullOrEmpty());
+		m_filterBtnState.SetToUIStateExtra(p4 ? "Orange" : "Blue");
+		m_actorEmptyGo.SetActiveSafely(p2.IsNullOrEmpty());
 	}
 
-	public void SetConditionState(bool _1)
+	public void SetConditionState(bool p1)
 	{
-		m_conditionState = _1;
+		m_conditionState = p1;
 		UpdateDispatchBtnState();
 	}
 
@@ -258,7 +258,7 @@ public class DelegateActorSelectUIController : UIControllerBase
 		{
 			m_dispatchBtnStateCtrl.SetToUIStateExtra("Grey");
 		}
-		if (DelegateUIUtility.GetStashMissionSlotCount() > 0 && DelegateUIUtility.GetProcessingMissionCount(_1: true) >= GameStaticVar.gamePlayer._0024UPD() && m_missionConfig != null && !DelegateUIUtility.IsMissionAssist(m_missionConfig))
+		if (DelegateUIUtility.GetStashMissionSlotCount() > 0 && DelegateUIUtility.GetProcessingMissionCount(p1: true) >= GameStaticVar.gamePlayer._0024WQD() && m_missionConfig != null && !DelegateUIUtility.IsMissionAssist(m_missionConfig))
 		{
 			m_dispatchBtnStateCtrl2.SetToUIStateExtra("Join");
 		}

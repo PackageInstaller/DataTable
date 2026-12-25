@@ -14,10 +14,10 @@ public abstract class GamePlayerCompPreviewLevelBase : GamePlayerCompBase, IGame
 
 	protected IOperateLog m_operateLog;
 
-	private IPreviewLevelDataContainerBase _0024aob;
+	private IPreviewLevelDataContainerBase _0024Xob;
 
-	protected GamePlayerCompPreviewLevelBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompPreviewLevelBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -32,89 +32,89 @@ public abstract class GamePlayerCompPreviewLevelBase : GamePlayerCompBase, IGame
 		{
 			return false;
 		}
-		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
-		_0024aob = _0024fQB()._0024hQd();
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
+		m_compOperationalActivityBase = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compBattleBase = _0024NrB()._0024aQD<IGamePlayerCompBattleBase>("Battle");
+		_0024Xob = _0024NrB()._0024jRd();
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
 		return true;
 	}
 
-	public bool _0024mce(int _1, int _1, out int _1)
+	public bool _0024ode(int p1, int p2, out int p3)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataPreviewLevelInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataPreviewLevelInfo(p2) == null)
 		{
-			_1 = 3101;
+			p3 = 3101;
 			return false;
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024cbe())
 		{
-			_1 = 8946;
+			p3 = 8946;
 			return false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024Yae(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024ABe(p1);
 		if (iLBOperationalActivityBase == null)
 		{
-			_1 = 3604;
+			p3 = 3604;
 			return false;
 		}
-		if (!iLBOperationalActivityBase._0024tIe(m_compBasicCtxBase._0024NTd()))
+		if (!iLBOperationalActivityBase._0024ike(m_compBasicCtxBase._0024PUd()))
 		{
-			_1 = 3604;
+			p3 = 3604;
 			return false;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024QIe();
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024Fke();
 		if (configDataOperationalActivityInfo == null || configDataOperationalActivityInfo.OperationalActivityParms.Count == 0)
 		{
-			_1 = 3101;
+			p3 = 3101;
 			return false;
 		}
 		ConfigDataPreviewLevelGroupInfo configDataPreviewLevelGroupInfo = ConfigDataLoader.Instance.GetConfigDataPreviewLevelGroupInfo(configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P2);
-		if (configDataPreviewLevelGroupInfo == null || !configDataPreviewLevelGroupInfo.LevelIdList.Contains(_1))
+		if (configDataPreviewLevelGroupInfo == null || !configDataPreviewLevelGroupInfo.LevelIdList.Contains(p2))
 		{
-			_1 = 13450;
+			p3 = 13450;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024Mce(int _1)
+	public bool _0024Ode(int p1)
 	{
-		return _0024aob._0024DEE(_1);
+		return _0024Xob._0024uFE(p1);
 	}
 
-	protected void _0024Vec(int _1, int _1)
+	protected void _0024Jfc(int p1, int p2)
 	{
-		ConfigDataPreviewLevelInfo configDataPreviewLevelInfo = ConfigDataLoader.Instance.GetConfigDataPreviewLevelInfo(_1);
-		m_compBattleBase._0024JJd(BattleType.BattleType_PreviewLevel, _1, _1, configDataPreviewLevelInfo.BattleSceneId);
-		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_PreviewLevel, BattleControlType.BattleControlType_Mone, BattleResult.Start);
+		ConfigDataPreviewLevelInfo configDataPreviewLevelInfo = ConfigDataLoader.Instance.GetConfigDataPreviewLevelInfo(p2);
+		m_compBattleBase._0024LKd(BattleType.BattleType_PreviewLevel, p1, p2, configDataPreviewLevelInfo.BattleSceneId);
+		m_operateLog.OutputFightOperateLog(p2, BattleType.BattleType_PreviewLevel, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 	}
 
-	protected void _0024wec(int _1, int _1, bool _1, List<int> _1, BattleRecord _1, BattleStatisticsInfo _1)
+	protected void _0024kfc(int p1, int p2, bool p3, List<int> p4, BattleRecord p5, BattleStatisticsInfo p6)
 	{
-		if (!_1)
+		if (!p3)
 		{
-			m_compBattleBase._0024pJd();
+			m_compBattleBase._0024rKd();
 		}
 		else
 		{
-			if (ConfigDataLoader.Instance.GetConfigDataPreviewLevelInfo(_1) == null)
+			if (ConfigDataLoader.Instance.GetConfigDataPreviewLevelInfo(p2) == null)
 			{
 				return;
 			}
-			foreach (int item in _1)
+			foreach (int item in p4)
 			{
-				m_compBattleBase._0024WJd(item);
+				m_compBattleBase._0024YKd(item);
 			}
-			if (!_0024aob._0024DEE(_1))
+			if (!_0024Xob._0024uFE(p2))
 			{
-				_0024aob._0024dEE(_1);
+				_0024Xob._0024TFE(p2);
 			}
-			m_compBattleBase._0024Ckd(BattleType.BattleType_PreviewLevel, _1, _1);
-			_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new GameEventDefault(GameEventIdDefine.PreviewLevelBattleVictory, _1, _1));
-			m_compBattleBase._0024pJd();
+			m_compBattleBase._0024Eld(BattleType.BattleType_PreviewLevel, p5, p6);
+			_0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe")._0024StD(new GameEventDefault(GameEventIdDefine.PreviewLevelBattleVictory, p2, p1));
+			m_compBattleBase._0024rKd();
 		}
 	}
 }

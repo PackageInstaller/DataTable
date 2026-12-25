@@ -14,7 +14,7 @@ public class ArenaDataSectionBase : DataSection
 
 	public byte m_nextBattleReportIndex;
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Arena;
 	}

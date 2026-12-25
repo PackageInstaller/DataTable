@@ -2696,24 +2696,38 @@
     "ID": 69,
     "SrcSkillFromType": "SkillFormType_Line4by3ExtraLogicLine4by1",
     "SkillFormTypeTransformByAdditionalSkillSelectRange": [
-      "SkillFormType_Line5by3ExtraLogicLine5by1"
+      "SkillFormType_Line5by3ExtraLogicLine5by1",
+      "SkillFormType_Line6by3ExtraLogicLine6by1",
+      "SkillFormType_Line7by3ExtraLogicLine7by1"
     ],
     "SkillFormTypeTransformByAdditionalSkillEffectRange": [
-      "SkillFormType_Line5by3ExtraLogicLine5by1"
+      "SkillFormType_Line5by3ExtraLogicLine5by1",
+      "SkillFormType_Line6by3ExtraLogicLine6by1",
+      "SkillFormType_Line7by3ExtraLogicLine7by1"
     ],
     "SkillFormTypeTransformByAdditionalCommonSkillSelectRange": [
-      "SkillFormType_Line5by3ExtraLogicLine5by1"
+      "SkillFormType_Line5by3ExtraLogicLine5by1",
+      "SkillFormType_Line6by3ExtraLogicLine6by1",
+      "SkillFormType_Line7by3ExtraLogicLine7by1"
     ],
     "SkillFormTypeTransformByLessSkillSelectRange": [
-      "SkillFormType_Line3by3ExtraLogicLine3by1"
+      "SkillFormType_Line3by3ExtraLogicLine3by1",
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
+      "SkillFormType_Line1by3ExtraLogicLine1by1"
     ],
     "SkillFormTypeTransformByLessSkillEffectRange": [
-      "SkillFormType_Line3by3ExtraLogicLine3by1"
+      "SkillFormType_Line3by3ExtraLogicLine3by1",
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
+      "SkillFormType_Line1by3ExtraLogicLine1by1"
     ],
     "SkillFormTypeTransformByLessCommonSkillSelectRange": [
-      "SkillFormType_Line3by3ExtraLogicLine3by1"
+      "SkillFormType_Line3by3ExtraLogicLine3by1",
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
+      "SkillFormType_Line1by3ExtraLogicLine1by1"
     ],
     "SkillFormTypeTransformByFixedSelectRange": [
+      "SkillFormType_Line1by3ExtraLogicLine1by1",
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
       "SkillFormType_Line3by3ExtraLogicLine3by1"
     ],
     "AttackTypeNameStrKey": "ST:6231",
@@ -2756,28 +2770,35 @@
     "ID": 71,
     "SrcSkillFromType": "SkillFormType_Line5by3ExtraLogicLine5by1",
     "SkillFormTypeTransformByAdditionalSkillSelectRange": [
-      "SkillFormType_Line5by3ExtraLogicLine5by1"
+      "SkillFormType_Line6by3ExtraLogicLine6by1",
+      "SkillFormType_Line7by3ExtraLogicLine7by1"
     ],
     "SkillFormTypeTransformByAdditionalSkillEffectRange": [
-      "SkillFormType_Line5by3ExtraLogicLine5by1"
+      "SkillFormType_Line6by3ExtraLogicLine6by1",
+      "SkillFormType_Line7by3ExtraLogicLine7by1"
     ],
     "SkillFormTypeTransformByAdditionalCommonSkillSelectRange": [
-      "SkillFormType_Line5by3ExtraLogicLine5by1"
+      "SkillFormType_Line6by3ExtraLogicLine6by1",
+      "SkillFormType_Line7by3ExtraLogicLine7by1"
     ],
     "SkillFormTypeTransformByLessSkillSelectRange": [
       "SkillFormType_Line4by3ExtraLogicLine4by1",
-      "SkillFormType_Line3by3ExtraLogicLine3by1"
+      "SkillFormType_Line3by3ExtraLogicLine3by1",
+      "SkillFormType_Line2by3ExtraLogicLine2by1"
     ],
     "SkillFormTypeTransformByLessSkillEffectRange": [
       "SkillFormType_Line4by3ExtraLogicLine4by1",
-      "SkillFormType_Line3by3ExtraLogicLine3by1"
+      "SkillFormType_Line3by3ExtraLogicLine3by1",
+      "SkillFormType_Line2by3ExtraLogicLine2by1"
     ],
     "SkillFormTypeTransformByLessCommonSkillSelectRange": [
       "SkillFormType_Line4by3ExtraLogicLine4by1",
-      "SkillFormType_Line3by3ExtraLogicLine3by1"
+      "SkillFormType_Line3by3ExtraLogicLine3by1",
+      "SkillFormType_Line2by3ExtraLogicLine2by1"
     ],
     "SkillFormTypeTransformByFixedSelectRange": [
-      "SkillFormType_Line4by3ExtraLogicLine4by1",
+      "SkillFormType_Line1by3ExtraLogicLine1by1",
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
       "SkillFormType_Line3by3ExtraLogicLine3by1"
     ],
     "AttackTypeNameStrKey": "ST:6231",
@@ -2823,26 +2844,34 @@
     "SrcSkillFromType": "SkillFormType_Line3by3ExtraLogicLine3by1",
     "SkillFormTypeTransformByAdditionalSkillSelectRange": [
       "SkillFormType_Line4by3ExtraLogicLine4by1",
-      "SkillFormType_Line5by3ExtraLogicLine5by1"
+      "SkillFormType_Line5by3ExtraLogicLine5by1",
+      "SkillFormType_Line6by3ExtraLogicLine6by1"
     ],
     "SkillFormTypeTransformByAdditionalSkillEffectRange": [
       "SkillFormType_Line4by3ExtraLogicLine4by1",
-      "SkillFormType_Line5by3ExtraLogicLine5by1"
+      "SkillFormType_Line5by3ExtraLogicLine5by1",
+      "SkillFormType_Line6by3ExtraLogicLine6by1"
     ],
     "SkillFormTypeTransformByAdditionalCommonSkillSelectRange": [
       "SkillFormType_Line4by3ExtraLogicLine4by1",
-      "SkillFormType_Line5by3ExtraLogicLine5by1"
+      "SkillFormType_Line5by3ExtraLogicLine5by1",
+      "SkillFormType_Line6by3ExtraLogicLine6by1"
     ],
     "SkillFormTypeTransformByLessSkillSelectRange": [
-      "SkillFormType_Line3by3ExtraLogicLine3by1"
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
+      "SkillFormType_Line1by3ExtraLogicLine1by1"
     ],
     "SkillFormTypeTransformByLessSkillEffectRange": [
-      "SkillFormType_Line3by3ExtraLogicLine3by1"
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
+      "SkillFormType_Line1by3ExtraLogicLine1by1"
     ],
     "SkillFormTypeTransformByLessCommonSkillSelectRange": [
-      "SkillFormType_Line3by3ExtraLogicLine3by1"
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
+      "SkillFormType_Line1by3ExtraLogicLine1by1"
     ],
     "SkillFormTypeTransformByFixedSelectRange": [
+      "SkillFormType_Line1by3ExtraLogicLine1by1",
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
       "SkillFormType_Line3by3ExtraLogicLine3by1"
     ],
     "AttackTypeNameStrKey": "ST:6231",
@@ -3215,6 +3244,30 @@
     ],
     "SkillEffectRangeStrKey": "ST:180672",
     "BossSkillEffectRangeStrKey": "ST:180672"
+  },
+  {
+    "ID": 84,
+    "SrcSkillFromType": "SkillFormType_Line4by5",
+    "SkillFormTypeTransformByAdditionalSkillEffectRange": [
+      "SkillFormType_Line5by5"
+    ],
+    "SkillFormTypeTransformByAdditionalCommonSkillSelectRange": [
+      "SkillFormType_Line5by5"
+    ],
+    "SkillFormTypeTransformByLessSkillSelectRange": [
+      "SkillFormType_Line3by5"
+    ],
+    "SkillFormTypeTransformByLessSkillEffectRange": [
+      "SkillFormType_Line3by5"
+    ],
+    "SkillFormTypeTransformByLessCommonSkillSelectRange": [
+      "SkillFormType_Line3by5"
+    ],
+    "SkillFormTypeTransformByFixedSelectRange": [
+      "SkillFormType_Line3by5"
+    ],
+    "SkillEffectRangeStrKey": "ST:274913",
+    "BossSkillEffectRangeStrKey": "ST:274913"
   },
   {
     "ID": 91,
@@ -5835,6 +5888,10 @@
     "BossSkillEffectRangeStrKey": "ST:271228"
   },
   {
+    "ID": 167,
+    "SrcSkillFromType": "SkillFormType_TargetDirFullLine"
+  },
+  {
     "ID": 168,
     "SrcSkillFromType": "SkillFormType_Trident6",
     "SkillFormTypeTransformByAdditionalSkillSelectRange": [
@@ -5876,8 +5933,8 @@
       "SkillFormType_Trident3",
       "SkillFormType_Trident4"
     ],
-    "SkillEffectRangeStrKey": "ST:273872",
-    "BossSkillEffectRangeStrKey": "ST:273872"
+    "SkillEffectRangeStrKey": "ST:274037",
+    "BossSkillEffectRangeStrKey": "ST:274037"
   },
   {
     "ID": 169,
@@ -5918,8 +5975,8 @@
       "SkillFormType_Trident3",
       "SkillFormType_Trident4"
     ],
-    "SkillEffectRangeStrKey": "ST:273873",
-    "BossSkillEffectRangeStrKey": "ST:273873"
+    "SkillEffectRangeStrKey": "ST:274038",
+    "BossSkillEffectRangeStrKey": "ST:274038"
   },
   {
     "ID": 170,
@@ -5957,8 +6014,8 @@
       "SkillFormType_Trident3",
       "SkillFormType_Trident4"
     ],
-    "SkillEffectRangeStrKey": "ST:273874",
-    "BossSkillEffectRangeStrKey": "ST:273874"
+    "SkillEffectRangeStrKey": "ST:274039",
+    "BossSkillEffectRangeStrKey": "ST:274039"
   },
   {
     "ID": 171,
@@ -5996,8 +6053,8 @@
       "SkillFormType_Trident3",
       "SkillFormType_Trident4"
     ],
-    "SkillEffectRangeStrKey": "ST:273875",
-    "BossSkillEffectRangeStrKey": "ST:273875"
+    "SkillEffectRangeStrKey": "ST:274040",
+    "BossSkillEffectRangeStrKey": "ST:274040"
   },
   {
     "ID": 172,
@@ -6041,8 +6098,8 @@
       "SkillFormType_Diagonal3",
       "SkillFormType_Diagonal4"
     ],
-    "SkillEffectRangeStrKey": "ST:273923",
-    "BossSkillEffectRangeStrKey": "ST:273923"
+    "SkillEffectRangeStrKey": "ST:274164",
+    "BossSkillEffectRangeStrKey": "ST:274164"
   },
   {
     "ID": 173,
@@ -6083,8 +6140,8 @@
       "SkillFormType_Diagonal3",
       "SkillFormType_Diagonal4"
     ],
-    "SkillEffectRangeStrKey": "ST:273924",
-    "BossSkillEffectRangeStrKey": "ST:273924"
+    "SkillEffectRangeStrKey": "ST:274165",
+    "BossSkillEffectRangeStrKey": "ST:274165"
   },
   {
     "ID": 174,
@@ -6122,8 +6179,8 @@
       "SkillFormType_Diagonal3",
       "SkillFormType_Diagonal4"
     ],
-    "SkillEffectRangeStrKey": "ST:273925",
-    "BossSkillEffectRangeStrKey": "ST:273925"
+    "SkillEffectRangeStrKey": "ST:274166",
+    "BossSkillEffectRangeStrKey": "ST:274166"
   },
   {
     "ID": 175,
@@ -6161,7 +6218,408 @@
       "SkillFormType_Diagonal3",
       "SkillFormType_Diagonal4"
     ],
-    "SkillEffectRangeStrKey": "ST:273926",
-    "BossSkillEffectRangeStrKey": "ST:273926"
+    "SkillEffectRangeStrKey": "ST:274167",
+    "BossSkillEffectRangeStrKey": "ST:274167"
+  },
+  {
+    "ID": 176,
+    "SrcSkillFromType": "SkillFormType_Line1by5Include",
+    "SkillFormTypeTransformByAdditionalSkillSelectRange": [
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line3by5Include",
+      "SkillFormType_Line4by5Include"
+    ],
+    "SkillFormTypeTransformByAdditionalSkillEffectRange": [
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line3by5Include",
+      "SkillFormType_Line4by5Include"
+    ],
+    "SkillFormTypeTransformByAdditionalCommonSkillSelectRange": [
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line3by5Include",
+      "SkillFormType_Line4by5Include"
+    ],
+    "SkillFormTypeTransformByLessSkillSelectRange": [
+      "SkillFormType_Line1by5Include"
+    ],
+    "SkillFormTypeTransformByLessSkillEffectRange": [
+      "SkillFormType_Line1by5Include"
+    ],
+    "SkillFormTypeTransformByLessCommonSkillSelectRange": [
+      "SkillFormType_Line1by5Include"
+    ],
+    "SkillFormTypeTransformByFixedSelectRange": [
+      "SkillFormType_Line1by5Include",
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line3by5Include"
+    ],
+    "SkillEffectRangeStrKey": "ST:274485",
+    "BossSkillEffectRangeStrKey": "ST:274485"
+  },
+  {
+    "ID": 177,
+    "SrcSkillFromType": "SkillFormType_Line2by5Include",
+    "SkillFormTypeTransformByAdditionalSkillSelectRange": [
+      "SkillFormType_Line3by5Include",
+      "SkillFormType_Line4by5Include",
+      "SkillFormType_Line5by5Include"
+    ],
+    "SkillFormTypeTransformByAdditionalSkillEffectRange": [
+      "SkillFormType_Line3by5Include",
+      "SkillFormType_Line4by5Include",
+      "SkillFormType_Line5by5Include"
+    ],
+    "SkillFormTypeTransformByAdditionalCommonSkillSelectRange": [
+      "SkillFormType_Line3by5Include",
+      "SkillFormType_Line4by5Include",
+      "SkillFormType_Line5by5Include"
+    ],
+    "SkillFormTypeTransformByLessSkillSelectRange": [
+      "SkillFormType_Line1by5Include"
+    ],
+    "SkillFormTypeTransformByLessSkillEffectRange": [
+      "SkillFormType_Line1by5Include"
+    ],
+    "SkillFormTypeTransformByLessCommonSkillSelectRange": [
+      "SkillFormType_Line1by5Include"
+    ],
+    "SkillFormTypeTransformByFixedSelectRange": [
+      "SkillFormType_Line1by5Include",
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line3by5Include"
+    ],
+    "SkillEffectRangeStrKey": "ST:274486",
+    "BossSkillEffectRangeStrKey": "ST:274486"
+  },
+  {
+    "ID": 178,
+    "SrcSkillFromType": "SkillFormType_Line3by5Include",
+    "SkillFormTypeTransformByAdditionalSkillSelectRange": [
+      "SkillFormType_Line4by5Include",
+      "SkillFormType_Line5by5Include",
+      "SkillFormType_Line6by5Include"
+    ],
+    "SkillFormTypeTransformByAdditionalSkillEffectRange": [
+      "SkillFormType_Line4by5Include",
+      "SkillFormType_Line5by5Include",
+      "SkillFormType_Line6by5Include"
+    ],
+    "SkillFormTypeTransformByAdditionalCommonSkillSelectRange": [
+      "SkillFormType_Line4by5Include",
+      "SkillFormType_Line5by5Include",
+      "SkillFormType_Line6by5Include"
+    ],
+    "SkillFormTypeTransformByLessSkillSelectRange": [
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line1by5Include"
+    ],
+    "SkillFormTypeTransformByLessSkillEffectRange": [
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line1by5Include"
+    ],
+    "SkillFormTypeTransformByLessCommonSkillSelectRange": [
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line1by5Include"
+    ],
+    "SkillFormTypeTransformByFixedSelectRange": [
+      "SkillFormType_Line1by5Include",
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line3by5Include"
+    ],
+    "SkillEffectRangeStrKey": "ST:274487",
+    "BossSkillEffectRangeStrKey": "ST:274487"
+  },
+  {
+    "ID": 179,
+    "SrcSkillFromType": "SkillFormType_Line4by5Include",
+    "SkillFormTypeTransformByAdditionalSkillSelectRange": [
+      "SkillFormType_Line5by5Include",
+      "SkillFormType_Line6by5Include",
+      "SkillFormType_Line7by5Include"
+    ],
+    "SkillFormTypeTransformByAdditionalSkillEffectRange": [
+      "SkillFormType_Line5by5Include",
+      "SkillFormType_Line6by5Include",
+      "SkillFormType_Line7by5Include"
+    ],
+    "SkillFormTypeTransformByAdditionalCommonSkillSelectRange": [
+      "SkillFormType_Line5by5Include",
+      "SkillFormType_Line6by5Include",
+      "SkillFormType_Line7by5Include"
+    ],
+    "SkillFormTypeTransformByLessSkillSelectRange": [
+      "SkillFormType_Line3by5Include",
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line1by5Include"
+    ],
+    "SkillFormTypeTransformByLessSkillEffectRange": [
+      "SkillFormType_Line3by5Include",
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line1by5Include"
+    ],
+    "SkillFormTypeTransformByLessCommonSkillSelectRange": [
+      "SkillFormType_Line3by5Include",
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line1by5Include"
+    ],
+    "SkillFormTypeTransformByFixedSelectRange": [
+      "SkillFormType_Line1by5Include",
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line3by5Include"
+    ],
+    "SkillEffectRangeStrKey": "ST:274488",
+    "BossSkillEffectRangeStrKey": "ST:274488"
+  },
+  {
+    "ID": 180,
+    "SrcSkillFromType": "SkillFormType_Line5by5Include",
+    "SkillFormTypeTransformByAdditionalSkillSelectRange": [
+      "SkillFormType_Line6by5Include",
+      "SkillFormType_Line7by5Include"
+    ],
+    "SkillFormTypeTransformByAdditionalSkillEffectRange": [
+      "SkillFormType_Line6by5Include",
+      "SkillFormType_Line7by5Include"
+    ],
+    "SkillFormTypeTransformByAdditionalCommonSkillSelectRange": [
+      "SkillFormType_Line6by5Include",
+      "SkillFormType_Line7by5Include"
+    ],
+    "SkillFormTypeTransformByLessSkillSelectRange": [
+      "SkillFormType_Line4by5Include",
+      "SkillFormType_Line3by5Include",
+      "SkillFormType_Line2by5Include"
+    ],
+    "SkillFormTypeTransformByLessSkillEffectRange": [
+      "SkillFormType_Line4by5Include",
+      "SkillFormType_Line3by5Include",
+      "SkillFormType_Line2by5Include"
+    ],
+    "SkillFormTypeTransformByLessCommonSkillSelectRange": [
+      "SkillFormType_Line4by5Include",
+      "SkillFormType_Line3by5Include",
+      "SkillFormType_Line2by5Include"
+    ],
+    "SkillFormTypeTransformByFixedSelectRange": [
+      "SkillFormType_Line1by5Include",
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line3by5Include"
+    ],
+    "SkillEffectRangeStrKey": "ST:274489",
+    "BossSkillEffectRangeStrKey": "ST:274489"
+  },
+  {
+    "ID": 181,
+    "SrcSkillFromType": "SkillFormType_Line6by5Include",
+    "SkillFormTypeTransformByAdditionalSkillSelectRange": [
+      "SkillFormType_Line7by5Include"
+    ],
+    "SkillFormTypeTransformByAdditionalSkillEffectRange": [
+      "SkillFormType_Line7by5Include"
+    ],
+    "SkillFormTypeTransformByAdditionalCommonSkillSelectRange": [
+      "SkillFormType_Line7by5Include"
+    ],
+    "SkillFormTypeTransformByLessSkillSelectRange": [
+      "SkillFormType_Line5by5Include",
+      "SkillFormType_Line4by5Include",
+      "SkillFormType_Line3by5Include"
+    ],
+    "SkillFormTypeTransformByLessSkillEffectRange": [
+      "SkillFormType_Line5by5Include",
+      "SkillFormType_Line4by5Include",
+      "SkillFormType_Line3by5Include"
+    ],
+    "SkillFormTypeTransformByLessCommonSkillSelectRange": [
+      "SkillFormType_Line5by5Include",
+      "SkillFormType_Line4by5Include",
+      "SkillFormType_Line3by5Include"
+    ],
+    "SkillFormTypeTransformByFixedSelectRange": [
+      "SkillFormType_Line1by5Include",
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line3by5Include"
+    ],
+    "SkillEffectRangeStrKey": "ST:274490",
+    "BossSkillEffectRangeStrKey": "ST:274490"
+  },
+  {
+    "ID": 182,
+    "SrcSkillFromType": "SkillFormType_Line7by5Include",
+    "SkillFormTypeTransformByAdditionalSkillSelectRange": [
+      "SkillFormType_Line7by5Include"
+    ],
+    "SkillFormTypeTransformByAdditionalSkillEffectRange": [
+      "SkillFormType_Line7by5Include"
+    ],
+    "SkillFormTypeTransformByAdditionalCommonSkillSelectRange": [
+      "SkillFormType_Line7by5Include"
+    ],
+    "SkillFormTypeTransformByLessSkillSelectRange": [
+      "SkillFormType_Line6by5Include",
+      "SkillFormType_Line5by5Include",
+      "SkillFormType_Line4by5Include"
+    ],
+    "SkillFormTypeTransformByLessSkillEffectRange": [
+      "SkillFormType_Line6by5Include",
+      "SkillFormType_Line5by5Include",
+      "SkillFormType_Line4by5Include"
+    ],
+    "SkillFormTypeTransformByLessCommonSkillSelectRange": [
+      "SkillFormType_Line6by5Include",
+      "SkillFormType_Line5by5Include",
+      "SkillFormType_Line4by5Include"
+    ],
+    "SkillFormTypeTransformByFixedSelectRange": [
+      "SkillFormType_Line1by5Include",
+      "SkillFormType_Line2by5Include",
+      "SkillFormType_Line3by5Include"
+    ],
+    "SkillEffectRangeStrKey": "ST:274491",
+    "BossSkillEffectRangeStrKey": "ST:274491"
+  },
+  {
+    "ID": 183,
+    "SrcSkillFromType": "SkillFormType_Line1by3ExtraLogicLine1by1",
+    "SkillFormTypeTransformByAdditionalSkillSelectRange": [
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
+      "SkillFormType_Line3by3ExtraLogicLine3by1",
+      "SkillFormType_Line4by3ExtraLogicLine4by1"
+    ],
+    "SkillFormTypeTransformByAdditionalSkillEffectRange": [
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
+      "SkillFormType_Line3by3ExtraLogicLine3by1",
+      "SkillFormType_Line4by3ExtraLogicLine4by1"
+    ],
+    "SkillFormTypeTransformByAdditionalCommonSkillSelectRange": [
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
+      "SkillFormType_Line3by3ExtraLogicLine3by1",
+      "SkillFormType_Line4by3ExtraLogicLine4by1"
+    ],
+    "SkillFormTypeTransformByLessSkillSelectRange": [
+      "SkillFormType_Line1by3ExtraLogicLine1by1"
+    ],
+    "SkillFormTypeTransformByLessSkillEffectRange": [
+      "SkillFormType_Line1by3ExtraLogicLine1by1"
+    ],
+    "SkillFormTypeTransformByLessCommonSkillSelectRange": [
+      "SkillFormType_Line1by3ExtraLogicLine1by1"
+    ],
+    "SkillFormTypeTransformByFixedSelectRange": [
+      "SkillFormType_Line1by3ExtraLogicLine1by1",
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
+      "SkillFormType_Line3by3ExtraLogicLine3by1"
+    ],
+    "AttackTypeNameStrKey": "ST:6231",
+    "SkillEffectRangeStrKey": "ST:260313",
+    "BossSkillEffectRangeStrKey": "ST:276572"
+  },
+  {
+    "ID": 184,
+    "SrcSkillFromType": "SkillFormType_Line2by3ExtraLogicLine2by1",
+    "SkillFormTypeTransformByAdditionalSkillSelectRange": [
+      "SkillFormType_Line3by3ExtraLogicLine3by1",
+      "SkillFormType_Line4by3ExtraLogicLine4by1",
+      "SkillFormType_Line5by3ExtraLogicLine5by1"
+    ],
+    "SkillFormTypeTransformByAdditionalSkillEffectRange": [
+      "SkillFormType_Line3by3ExtraLogicLine3by1",
+      "SkillFormType_Line4by3ExtraLogicLine4by1",
+      "SkillFormType_Line5by3ExtraLogicLine5by1"
+    ],
+    "SkillFormTypeTransformByAdditionalCommonSkillSelectRange": [
+      "SkillFormType_Line3by3ExtraLogicLine3by1",
+      "SkillFormType_Line4by3ExtraLogicLine4by1",
+      "SkillFormType_Line5by3ExtraLogicLine5by1"
+    ],
+    "SkillFormTypeTransformByLessSkillSelectRange": [
+      "SkillFormType_Line1by3ExtraLogicLine1by1"
+    ],
+    "SkillFormTypeTransformByLessSkillEffectRange": [
+      "SkillFormType_Line1by3ExtraLogicLine1by1"
+    ],
+    "SkillFormTypeTransformByLessCommonSkillSelectRange": [
+      "SkillFormType_Line1by3ExtraLogicLine1by1"
+    ],
+    "SkillFormTypeTransformByFixedSelectRange": [
+      "SkillFormType_Line1by3ExtraLogicLine1by1",
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
+      "SkillFormType_Line3by3ExtraLogicLine3by1"
+    ],
+    "AttackTypeNameStrKey": "ST:6231",
+    "SkillEffectRangeStrKey": "ST:18324",
+    "BossSkillEffectRangeStrKey": "ST:276573"
+  },
+  {
+    "ID": 185,
+    "SrcSkillFromType": "SkillFormType_Line6by3ExtraLogicLine6by1",
+    "SkillFormTypeTransformByAdditionalSkillSelectRange": [
+      "SkillFormType_Line7by3ExtraLogicLine7by1"
+    ],
+    "SkillFormTypeTransformByAdditionalSkillEffectRange": [
+      "SkillFormType_Line7by3ExtraLogicLine7by1"
+    ],
+    "SkillFormTypeTransformByAdditionalCommonSkillSelectRange": [
+      "SkillFormType_Line7by3ExtraLogicLine7by1"
+    ],
+    "SkillFormTypeTransformByLessSkillSelectRange": [
+      "SkillFormType_Line5by3ExtraLogicLine5by1",
+      "SkillFormType_Line4by3ExtraLogicLine4by1",
+      "SkillFormType_Line3by3ExtraLogicLine3by1"
+    ],
+    "SkillFormTypeTransformByLessSkillEffectRange": [
+      "SkillFormType_Line5by3ExtraLogicLine5by1",
+      "SkillFormType_Line4by3ExtraLogicLine4by1",
+      "SkillFormType_Line3by3ExtraLogicLine3by1"
+    ],
+    "SkillFormTypeTransformByLessCommonSkillSelectRange": [
+      "SkillFormType_Line5by3ExtraLogicLine5by1",
+      "SkillFormType_Line4by3ExtraLogicLine4by1",
+      "SkillFormType_Line3by3ExtraLogicLine3by1"
+    ],
+    "SkillFormTypeTransformByFixedSelectRange": [
+      "SkillFormType_Line1by3ExtraLogicLine1by1",
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
+      "SkillFormType_Line3by3ExtraLogicLine3by1"
+    ],
+    "AttackTypeNameStrKey": "ST:6231",
+    "SkillEffectRangeStrKey": "ST:147943",
+    "BossSkillEffectRangeStrKey": "ST:276570"
+  },
+  {
+    "ID": 186,
+    "SrcSkillFromType": "SkillFormType_Line7by3ExtraLogicLine7by1",
+    "SkillFormTypeTransformByAdditionalSkillSelectRange": [
+      "SkillFormType_Line7by3ExtraLogicLine7by1"
+    ],
+    "SkillFormTypeTransformByAdditionalSkillEffectRange": [
+      "SkillFormType_Line7by3ExtraLogicLine7by1"
+    ],
+    "SkillFormTypeTransformByAdditionalCommonSkillSelectRange": [
+      "SkillFormType_Line7by3ExtraLogicLine7by1"
+    ],
+    "SkillFormTypeTransformByLessSkillSelectRange": [
+      "SkillFormType_Line6by3ExtraLogicLine6by1",
+      "SkillFormType_Line5by3ExtraLogicLine5by1",
+      "SkillFormType_Line4by3ExtraLogicLine4by1"
+    ],
+    "SkillFormTypeTransformByLessSkillEffectRange": [
+      "SkillFormType_Line6by3ExtraLogicLine6by1",
+      "SkillFormType_Line5by3ExtraLogicLine5by1",
+      "SkillFormType_Line4by3ExtraLogicLine4by1"
+    ],
+    "SkillFormTypeTransformByLessCommonSkillSelectRange": [
+      "SkillFormType_Line6by3ExtraLogicLine6by1",
+      "SkillFormType_Line5by3ExtraLogicLine5by1",
+      "SkillFormType_Line4by3ExtraLogicLine4by1"
+    ],
+    "SkillFormTypeTransformByFixedSelectRange": [
+      "SkillFormType_Line1by3ExtraLogicLine1by1",
+      "SkillFormType_Line2by3ExtraLogicLine2by1",
+      "SkillFormType_Line3by3ExtraLogicLine3by1"
+    ],
+    "AttackTypeNameStrKey": "ST:6231",
+    "SkillEffectRangeStrKey": "ST:147946",
+    "BossSkillEffectRangeStrKey": "ST:276571"
   }
 ]

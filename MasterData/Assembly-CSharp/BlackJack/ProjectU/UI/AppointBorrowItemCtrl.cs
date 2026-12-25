@@ -50,19 +50,19 @@ public class AppointBorrowItemCtrl : UIControllerBase
 
 	public ConfigDataSecretsInfo SecretConf => m_info;
 
-	public void ShowItem(ConfigDataAppointInfo _1)
+	public void ShowItem(ConfigDataAppointInfo p1)
 	{
-		m_appointInfoConf = _1;
+		m_appointInfoConf = p1;
 		if (m_info != null)
 		{
-			m_isUnlocked = GameStaticVar.gamePlayer._0024bUD(UnchartedUIUtility.AdaptGameFunctionType(m_info.CopyType), out m_errorCode);
+			m_isUnlocked = GameStaticVar.gamePlayer._0024dVD(UnchartedUIUtility.AdaptGameFunctionType(m_info.CopyType), out m_errorCode);
 		}
 		ShowInternal();
 	}
 
-	public void SetCopyInfo(ConfigDataSecretsInfo _1)
+	public void SetCopyInfo(ConfigDataSecretsInfo p1)
 	{
-		m_info = _1;
+		m_info = p1;
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -76,9 +76,9 @@ public class AppointBorrowItemCtrl : UIControllerBase
 	{
 		UpdateRewardCountText();
 		m_stateCtrl.SetToUIStateExtra(m_isUnlocked ? "Normal" : "Grey");
-		List<GameFunctionType> list = GameStaticVar.gamePlayer._0024ctd();
+		List<GameFunctionType> list = GameStaticVar.gamePlayer._0024eud();
 		m_borrowCtrl.SetToUIStateExtra(list.Contains(m_appointInfoConf.FunctionType) ? "Borrow" : "Borrowing");
-		bool flag = GameStaticVar.gamePlayer._0024Ctd() == m_appointInfoConf.FunctionType;
+		bool flag = GameStaticVar.gamePlayer._0024Eud() == m_appointInfoConf.FunctionType;
 		m_doubleGroup.SetActiveSafely(flag);
 		m_frameImageLight.SetActiveSafely(list.Contains(m_appointInfoConf.FunctionType) & flag);
 	}
@@ -90,7 +90,7 @@ public class AppointBorrowItemCtrl : UIControllerBase
 		{
 			if (m_info.CopyType == SecretsCopyType.SecretsCopyType_ArrestWarrant)
 			{
-				val = GameStaticVar.gamePlayer._0024ByD(m_info.CopyType);
+				val = GameStaticVar.gamePlayer._0024DzD(m_info.CopyType);
 			}
 			else if (m_info.CopyType == SecretsCopyType.SecretsCopyType_CaveRaid)
 			{
@@ -102,16 +102,16 @@ public class AppointBorrowItemCtrl : UIControllerBase
 			}
 			else if (m_info.CopyType == SecretsCopyType.SecretsCopyType_AbyssChallenge)
 			{
-				val = GameStaticVar.gamePlayer._0024tFD();
+				val = GameStaticVar.gamePlayer._0024vGD();
 			}
 			else if (m_info.CopyType == SecretsCopyType.SecretsCopyType_AbyssChallengeNewHard)
 			{
-				AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
+				AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024EhD();
 				val = ((abyssChallengeRoundInfo != null) ? (ConfigDataAbysslChallengeExtInfo.Default.NewHardSweepNum - abyssChallengeRoundInfo.WeekSweepTimes) : 0);
 			}
 			else
 			{
-				val = GameStaticVar.gamePlayer._0024ZXD(m_info.CopyType);
+				val = GameStaticVar.gamePlayer._0024BzD(m_info.CopyType);
 			}
 		}
 		if (m_rewardCountText != null)
@@ -124,12 +124,12 @@ public class AppointBorrowItemCtrl : UIControllerBase
 	{
 		if (!m_isUnlocked)
 		{
-			GameFunctionType gameFunctionType = GameFunctionType.GameFunctionType_None;
+			GameFunctionType p = GameFunctionType.GameFunctionType_None;
 			if (m_info != null)
 			{
-				gameFunctionType = UnchartedUIUtility.AdaptGameFunctionType(m_info.CopyType);
+				p = UnchartedUIUtility.AdaptGameFunctionType(m_info.CopyType);
 			}
-			CommonUtility.ShoGameFunctionOpenMessage(gameFunctionType);
+			CommonUtility.ShoGameFunctionOpenMessage(p);
 		}
 		else if (EventOnItemClick != null)
 		{

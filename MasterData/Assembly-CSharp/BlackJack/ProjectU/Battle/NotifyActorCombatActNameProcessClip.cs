@@ -9,17 +9,17 @@ public class NotifyActorCombatActNameProcessClip : ProcessClip
 
 	public CombatActType type;
 
-	public static NotifyActorCombatActNameProcessClip Create(CombatActType _1, bool _1)
+	public static NotifyActorCombatActNameProcessClip Create(CombatActType p1, bool p2)
 	{
 		NotifyActorCombatActNameProcessClip notifyActorCombatActNameProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<NotifyActorCombatActNameProcessClip>();
-		notifyActorCombatActNameProcessClip.isFriendTeam = _1;
-		notifyActorCombatActNameProcessClip.type = _1;
+		notifyActorCombatActNameProcessClip.isFriendTeam = p2;
+		notifyActorCombatActNameProcessClip.type = p1;
 		return notifyActorCombatActNameProcessClip;
 	}
 
 	protected override void OnStartClip()
 	{
-		Singleton<EventManager>.Instance._0024wNb(EventID.ActorInfo_OnCombatActName, type, isFriendTeam);
+		Singleton<EventManager>.Instance._0024cOb(EventID.ActorInfo_OnCombatActName, type, isFriendTeam);
 		End();
 	}
 }

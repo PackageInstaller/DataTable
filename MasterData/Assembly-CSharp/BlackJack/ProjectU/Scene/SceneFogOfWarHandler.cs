@@ -32,19 +32,19 @@ public class SceneFogOfWarHandler
 
 	public FogOfWarPass FogOfWarPass => m_fogOfWarPass;
 
-	public void Initialize(FogOfWarPass _1, Camera _1, int _1, int _1)
+	public void Initialize(FogOfWarPass p1, Camera p2, int p3, int p4)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_width = _1;
-			m_height = _1;
+			m_width = p3;
+			m_height = p4;
 			CinemachineCore.CameraUpdatedEvent.RemoveListener(CameraUpdatedCallback);
 			CinemachineCore.CameraUpdatedEvent.AddListener(CameraUpdatedCallback);
-			m_fogOfWarPass = _1;
-			m_fogOfWarPass.SetMainCamera(_1 ?? Camera.main);
+			m_fogOfWarPass = p1;
+			m_fogOfWarPass.SetMainCamera(p2 ?? Camera.main);
 			m_fogOfWarPass.SetCheckboardInfo(0f, 0f, 1f);
 			m_fogOfWarPass.OffsetCoordFactorInSample = 1f;
-			m_fogOfWarPass.SetCheckboardSize(_1, _1);
+			m_fogOfWarPass.SetCheckboardSize(p3, p4);
 			m_fogOfWarPass.Init();
 		}
 	}
@@ -60,33 +60,33 @@ public class SceneFogOfWarHandler
 		DrawFogProcess();
 	}
 
-	public void UpdateFogOfWar(List<BattleGrid> _1, bool _1 = false)
+	public void UpdateFogOfWar(List<BattleGrid> p1, bool p2 = false)
 	{
-		List<Grid2D> list = Convert2Grid2D(_1);
-		UpdateFogOfWarInternal(list, Grid2D.Zero, _1);
+		List<Grid2D> p3 = Convert2Grid2D(p1);
+		UpdateFogOfWarInternal(p3, Grid2D.Zero, p2);
 	}
 
-	public void UpdateFogOfWarWithGrid2D(List<Grid2D> _1, bool _1 = false)
+	public void UpdateFogOfWarWithGrid2D(List<Grid2D> p1, bool p2 = false)
 	{
-		List<Grid2D> list = RemoveRepeatGrid(_1);
-		UpdateFogOfWarInternal(list, Grid2D.Zero, _1);
+		List<Grid2D> p3 = RemoveRepeatGrid(p1);
+		UpdateFogOfWarInternal(p3, Grid2D.Zero, p2);
 	}
 
-	public void ShowOrHideFogOfWar(bool _1)
+	public void ShowOrHideFogOfWar(bool p1)
 	{
 		if (m_fogOfWarPass != null)
 		{
-			m_fogOfWarPass.enabled = _1;
-			m_fogOfWarPass.EnableFogOfWar = _1;
+			m_fogOfWarPass.enabled = p1;
+			m_fogOfWarPass.EnableFogOfWar = p1;
 		}
 	}
 
-	public static List<Grid2D> RemoveRepeatGrid(List<Grid2D> _1)
+	public static List<Grid2D> RemoveRepeatGrid(List<Grid2D> p1)
 	{
 		HashSet<Grid2D> hashSet = new HashSet<Grid2D>();
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
-			foreach (Grid2D item in _1)
+			foreach (Grid2D item in p1)
 			{
 				hashSet.Add(item);
 			}
@@ -94,12 +94,12 @@ public class SceneFogOfWarHandler
 		return hashSet.ToList();
 	}
 
-	public static List<Grid2D> Convert2Grid2D(List<BattleGrid> _1)
+	public static List<Grid2D> Convert2Grid2D(List<BattleGrid> p1)
 	{
 		List<Grid2D> list = new List<Grid2D>();
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
-			foreach (BattleGrid item in _1)
+			foreach (BattleGrid item in p1)
 			{
 				if (!list.Contains(item._0024DH()))
 				{
@@ -115,7 +115,7 @@ public class SceneFogOfWarHandler
 		return new List<Grid2D>(m_historyHideFogGrid);
 	}
 
-	private void CameraUpdatedCallback(CinemachineBrain _1)
+	private void CameraUpdatedCallback(CinemachineBrain p1)
 	{
 		if (m_fogOfWarPass != null)
 		{
@@ -123,16 +123,16 @@ public class SceneFogOfWarHandler
 		}
 	}
 
-	private void UpdateFogOfWarInternal(List<Grid2D> _1, Grid2D _1, bool _1 = false)
+	private void UpdateFogOfWarInternal(List<Grid2D> p1, Grid2D p2, bool p3 = false)
 	{
 		if (m_fogOfWarPass == null)
 		{
 			return;
 		}
-		FilterGridValidRange(ref _1);
+		FilterGridValidRange(ref p1);
 		m_tempHidingFogGrids.Clear();
 		m_tempShowingFogGrids.Clear();
-		foreach (Grid2D item in _1)
+		foreach (Grid2D item in p1)
 		{
 			if (m_historyHideFogGrid.Contains(item))
 			{
@@ -141,14 +141,14 @@ public class SceneFogOfWarHandler
 			}
 			else
 			{
-				float delayTime = GetDelayTime(_1, item);
+				float delayTime = GetDelayTime(p2, item);
 				m_tempHidingFogGrids.Add(FogGrid.CreateShowFogGrid(item.m_x, item.m_y, delayTime));
 			}
 		}
 		float num = 0f;
 		foreach (Grid2D item2 in m_historyHideFogGrid)
 		{
-			float delayTime2 = GetDelayTime(_1, item2);
+			float delayTime2 = GetDelayTime(p2, item2);
 			num = Mathf.Max(num, delayTime2);
 			m_tempShowingFogGrids.Add(FogGrid.CreateHideFogGrid(item2.m_x, item2.m_y, delayTime2));
 		}
@@ -159,7 +159,7 @@ public class SceneFogOfWarHandler
 			m_tempShowingFogGrids.set_Item(i, value);
 		}
 		m_historyHideFogGrid.Clear();
-		m_historyHideFogGrid.AddRange(_1);
+		m_historyHideFogGrid.AddRange(p1);
 		if (m_tempHidingFogGrids.Count <= 0 && m_tempShowingFogGrids.Count <= 0)
 		{
 			return;
@@ -201,21 +201,21 @@ public class SceneFogOfWarHandler
 			m_showingFogGrids.AddRange(m_tempShowingFogGrids);
 		}
 		m_dirty = true;
-		m_immediately = _1;
+		m_immediately = p3;
 	}
 
-	private void FilterGridValidRange(ref List<Grid2D> _1)
+	private void FilterGridValidRange(ref List<Grid2D> p1)
 	{
-		if (_1 == null || _1.Count <= 0)
+		if (p1 == null || p1.Count <= 0)
 		{
 			return;
 		}
 		int num = 0;
-		while (num < _1.Count)
+		while (num < p1.Count)
 		{
-			if (_1.get_Item(num).m_x >= m_width || _1.get_Item(num).m_y >= m_height)
+			if (p1.get_Item(num).m_x >= m_width || p1.get_Item(num).m_y >= m_height)
 			{
-				_1.RemoveAt(num);
+				p1.RemoveAt(num);
 			}
 			else
 			{
@@ -224,12 +224,12 @@ public class SceneFogOfWarHandler
 		}
 	}
 
-	private float GetDelayTime(Grid2D _1, Grid2D _1)
+	private float GetDelayTime(Grid2D p1, Grid2D p2)
 	{
 		float result = 0f;
-		if (Grid2D._0024Bfb(_1, Grid2D.Zero))
+		if (Grid2D._0024HFb(p1, Grid2D.Zero))
 		{
-			result = Mathf.Sqrt(Mathf.Pow(_1.m_x - _1.m_x, 2f) + Mathf.Pow(_1.m_y - _1.m_y, 2f)) * 0.2f;
+			result = Mathf.Sqrt(Mathf.Pow(p1.m_x - p2.m_x, 2f) + Mathf.Pow(p1.m_y - p2.m_y, 2f)) * 0.2f;
 		}
 		return result;
 	}

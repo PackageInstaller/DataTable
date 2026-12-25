@@ -7,9 +7,9 @@ internal class SouShenDelCardGroupReqNetWork : NetWorkTaskBase
 {
 	private int m_groupId;
 
-	public SouShenDelCardGroupReqNetWork(int _1)
+	public SouShenDelCardGroupReqNetWork(int p1)
 	{
-		m_groupId = _1;
+		m_groupId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -40,9 +40,9 @@ internal class SouShenDelCardGroupReqNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

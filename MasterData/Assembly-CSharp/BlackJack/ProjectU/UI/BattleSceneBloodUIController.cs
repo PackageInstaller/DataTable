@@ -44,60 +44,60 @@ public class BattleSceneBloodUIController : UIControllerBase
 		m_bossBloodPool.Init(OnBossBloodInit);
 		m_curMainBattle = BattleStaticVar.mainBattle;
 		m_curMainBattle.EventBigBloodBossChanged += RefreshBigBloodBoss;
-		Singleton<EventManager>.Instance._0024rNb<int, bool>(EventID.BattleMessage_BattleStarted, OnBattleStarted);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.AddSceneActorBlood, AddSceneBlood);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.RemoveSceneActorBlood, RemoveSceneBlood);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.ShowSceneActorBlood, ShowSceneBlood);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.HideSceneActorBlood, HideSceneBlood);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UpdateSceneActorBloodState, UpdateSceneBloodState);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UpdateSceneActorBloodValue, UpdateSceneBloodValue);
-		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.PreviewSceneActorBlood, EventOnPreviewSceneActorBlood);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.CancelPreviewSceneActorBlood, EventOnCancelPreviewSceneActorBlood);
-		Singleton<EventManager>.Instance._0024RNb<bool, int, int>(EventID.PreviewSceneActorBloodPercentValue, EventOnShowBloodPercentValue);
-		Singleton<EventManager>.Instance._0024qNb(EventID.BattleMessage_MainBattleStart, EventOnBattleStart);
-		Singleton<EventManager>.Instance._0024RNb<int, int, Action>(EventID.SceneActorImmune, EventOnSceneActorImmune);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.BattleEvent_TeamChanged, EventOnActorTeamChange);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.CombatFlow_OnMoveSectionEnd, EventOnMoveSectionEnd);
-		Singleton<EventManager>.Instance._0024QNb<bool>(EventID.BaseSceneCameraSwitch, EventOnBaseCameraSwitch);
-		Singleton<EventManager>.Instance._0024rNb<GameObjectType, bool>(EventID.Timeline_GameObjectHide, EventOnSceneObjectHide);
-		Singleton<EventManager>.Instance._0024rNb<int, bool>(EventID.PreviewSceneActorCooperateSign, ShowOrHideActorCooperateSymbol);
-		Singleton<EventManager>.Instance._0024rNb<bool, BloodShowBit>(EventID.Battle_ShowOrHideSceneBloodUI, EventOnShowOrHideBloodUI);
-		Singleton<EventManager>.Instance._0024qNb(EventID.WithDrawTurnEnd, RefreshAllBufGroupUI);
-		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.PreviewSceneActorRideShiChange, EventOnPreviewRiderShi);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.ResetPreviewSceneActorRideShiChange, EventOnResetPreviewRiderShi);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.SceneActorRiderShiChange, EventOnRiderShiChange);
+		Singleton<EventManager>.Instance._0024xob<int, bool>(EventID.BattleMessage_BattleStarted, OnBattleStarted);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.AddSceneActorBlood, AddSceneBlood);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.RemoveSceneActorBlood, RemoveSceneBlood);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.ShowSceneActorBlood, ShowSceneBlood);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.HideSceneActorBlood, HideSceneBlood);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.UpdateSceneActorBloodState, UpdateSceneBloodState);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.UpdateSceneActorBloodValue, UpdateSceneBloodValue);
+		Singleton<EventManager>.Instance._0024xob<int, int>(EventID.PreviewSceneActorBlood, EventOnPreviewSceneActorBlood);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.CancelPreviewSceneActorBlood, EventOnCancelPreviewSceneActorBlood);
+		Singleton<EventManager>.Instance._0024Xob<bool, int, int>(EventID.PreviewSceneActorBloodPercentValue, EventOnShowBloodPercentValue);
+		Singleton<EventManager>.Instance._0024wob(EventID.BattleMessage_MainBattleStart, EventOnBattleStart);
+		Singleton<EventManager>.Instance._0024Xob<int, int, Action>(EventID.SceneActorImmune, EventOnSceneActorImmune);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.BattleEvent_TeamChanged, EventOnActorTeamChange);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.CombatFlow_OnMoveSectionEnd, EventOnMoveSectionEnd);
+		Singleton<EventManager>.Instance._0024Wob<bool>(EventID.BaseSceneCameraSwitch, EventOnBaseCameraSwitch);
+		Singleton<EventManager>.Instance._0024xob<GameObjectType, bool>(EventID.Timeline_GameObjectHide, EventOnSceneObjectHide);
+		Singleton<EventManager>.Instance._0024xob<int, bool>(EventID.PreviewSceneActorCooperateSign, ShowOrHideActorCooperateSymbol);
+		Singleton<EventManager>.Instance._0024xob<bool, BloodShowBit>(EventID.Battle_ShowOrHideSceneBloodUI, EventOnShowOrHideBloodUI);
+		Singleton<EventManager>.Instance._0024wob(EventID.WithDrawTurnEnd, RefreshAllBufGroupUI);
+		Singleton<EventManager>.Instance._0024xob<int, int>(EventID.PreviewSceneActorRideShiChange, EventOnPreviewRiderShi);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.ResetPreviewSceneActorRideShiChange, EventOnResetPreviewRiderShi);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.SceneActorRiderShiChange, EventOnRiderShiChange);
 	}
 
 	public override void Clear()
 	{
-		Singleton<EventManager>.Instance._0024TNb<int, bool>(EventID.BattleMessage_BattleStarted, OnBattleStarted);
+		Singleton<EventManager>.Instance._0024Zob<int, bool>(EventID.BattleMessage_BattleStarted, OnBattleStarted);
 		if (m_curMainBattle != null)
 		{
 			m_curMainBattle.EventBigBloodBossChanged -= RefreshBigBloodBoss;
 			m_curMainBattle = null;
 		}
 		base.Clear();
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.AddSceneActorBlood, AddSceneBlood);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.RemoveSceneActorBlood, RemoveSceneBlood);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.ShowSceneActorBlood, ShowSceneBlood);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.HideSceneActorBlood, HideSceneBlood);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UpdateSceneActorBloodState, UpdateSceneBloodState);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UpdateSceneActorBloodValue, UpdateSceneBloodValue);
-		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.PreviewSceneActorBlood, EventOnPreviewSceneActorBlood);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.CancelPreviewSceneActorBlood, EventOnCancelPreviewSceneActorBlood);
-		Singleton<EventManager>.Instance._0024uNb<bool, int, int>(EventID.PreviewSceneActorBloodPercentValue, EventOnShowBloodPercentValue);
-		Singleton<EventManager>.Instance._0024SNb(EventID.BattleMessage_MainBattleStart, EventOnBattleStart);
-		Singleton<EventManager>.Instance._0024uNb<int, int, Action>(EventID.SceneActorImmune, EventOnSceneActorImmune);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.BattleEvent_TeamChanged, EventOnActorTeamChange);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.CombatFlow_OnMoveSectionEnd, EventOnMoveSectionEnd);
-		Singleton<EventManager>.Instance._0024tNb<bool>(EventID.BaseSceneCameraSwitch, EventOnBaseCameraSwitch);
-		Singleton<EventManager>.Instance._0024TNb<GameObjectType, bool>(EventID.Timeline_GameObjectHide, EventOnSceneObjectHide);
-		Singleton<EventManager>.Instance._0024TNb<int, bool>(EventID.PreviewSceneActorCooperateSign, ShowOrHideActorCooperateSymbol);
-		Singleton<EventManager>.Instance._0024TNb<bool, BloodShowBit>(EventID.Battle_ShowOrHideSceneBloodUI, EventOnShowOrHideBloodUI);
-		Singleton<EventManager>.Instance._0024SNb(EventID.WithDrawTurnEnd, RefreshAllBufGroupUI);
-		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.PreviewSceneActorRideShiChange, EventOnPreviewRiderShi);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.ResetPreviewSceneActorRideShiChange, EventOnResetPreviewRiderShi);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.SceneActorRiderShiChange, EventOnRiderShiChange);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.AddSceneActorBlood, AddSceneBlood);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.RemoveSceneActorBlood, RemoveSceneBlood);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.ShowSceneActorBlood, ShowSceneBlood);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.HideSceneActorBlood, HideSceneBlood);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.UpdateSceneActorBloodState, UpdateSceneBloodState);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.UpdateSceneActorBloodValue, UpdateSceneBloodValue);
+		Singleton<EventManager>.Instance._0024Zob<int, int>(EventID.PreviewSceneActorBlood, EventOnPreviewSceneActorBlood);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.CancelPreviewSceneActorBlood, EventOnCancelPreviewSceneActorBlood);
+		Singleton<EventManager>.Instance._0024aOb<bool, int, int>(EventID.PreviewSceneActorBloodPercentValue, EventOnShowBloodPercentValue);
+		Singleton<EventManager>.Instance._0024Yob(EventID.BattleMessage_MainBattleStart, EventOnBattleStart);
+		Singleton<EventManager>.Instance._0024aOb<int, int, Action>(EventID.SceneActorImmune, EventOnSceneActorImmune);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.BattleEvent_TeamChanged, EventOnActorTeamChange);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.CombatFlow_OnMoveSectionEnd, EventOnMoveSectionEnd);
+		Singleton<EventManager>.Instance._0024zob<bool>(EventID.BaseSceneCameraSwitch, EventOnBaseCameraSwitch);
+		Singleton<EventManager>.Instance._0024Zob<GameObjectType, bool>(EventID.Timeline_GameObjectHide, EventOnSceneObjectHide);
+		Singleton<EventManager>.Instance._0024Zob<int, bool>(EventID.PreviewSceneActorCooperateSign, ShowOrHideActorCooperateSymbol);
+		Singleton<EventManager>.Instance._0024Zob<bool, BloodShowBit>(EventID.Battle_ShowOrHideSceneBloodUI, EventOnShowOrHideBloodUI);
+		Singleton<EventManager>.Instance._0024Yob(EventID.WithDrawTurnEnd, RefreshAllBufGroupUI);
+		Singleton<EventManager>.Instance._0024Zob<int, int>(EventID.PreviewSceneActorRideShiChange, EventOnPreviewRiderShi);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.ResetPreviewSceneActorRideShiChange, EventOnResetPreviewRiderShi);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.SceneActorRiderShiChange, EventOnRiderShiChange);
 		foreach (KeyValuePair<int, BloodUIController> bloodCtrl in m_bloodCtrls)
 		{
 			bloodCtrl.Value.Clear();
@@ -105,48 +105,48 @@ public class BattleSceneBloodUIController : UIControllerBase
 		m_bloodCtrls.Clear();
 	}
 
-	public void ShowOrHideActorSignState(bool _1, BattleActorInfo _1 = null, List<BattleGridInfo4Select> _1 = null, int _1 = -1)
+	public void ShowOrHideActorSignState(bool p1, BattleActorInfo p2 = null, List<BattleGridInfo4Select> p3 = null, int p4 = -1)
 	{
-		if (_1)
+		if (p1)
 		{
 			foreach (KeyValuePair<int, BloodUIController> bloodCtrl in m_bloodCtrls)
 			{
-				bloodCtrl.Value.UpdatePropertyRelationSymbol(_1, _1, _1);
+				bloodCtrl.Value.UpdatePropertyRelationSymbol(p2, p3, p4);
 			}
 			return;
 		}
 		foreach (KeyValuePair<int, BloodUIController> bloodCtrl2 in m_bloodCtrls)
 		{
 			bloodCtrl2.Value.HidePropertyRelationSymbol();
-			bloodCtrl2.Value.UpdateCooperateSymbol(_1: false);
+			bloodCtrl2.Value.UpdateCooperateSymbol(p1: false);
 		}
 	}
 
-	public void ShowOrHideActorCooperateSymbol(int _1, bool _1)
+	public void ShowOrHideActorCooperateSymbol(int p1, bool p2)
 	{
 		foreach (KeyValuePair<int, BloodUIController> bloodCtrl in m_bloodCtrls)
 		{
-			if (bloodCtrl.Key == _1)
+			if (bloodCtrl.Key == p1)
 			{
-				bloodCtrl.Value.UpdateCooperateSymbol(_1);
+				bloodCtrl.Value.UpdateCooperateSymbol(p2);
 				break;
 			}
 		}
 	}
 
-	public void ShowOrHideSceneBloodWithBattleEvent(bool _1, List<int> _1 = null)
+	public void ShowOrHideSceneBloodWithBattleEvent(bool p1, List<int> p2 = null)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
-			m_showAllBloodFlag = _1;
+			m_showAllBloodFlag = p1;
 		}
 		foreach (KeyValuePair<int, BloodUIController> bloodCtrl in m_bloodCtrls)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				if (_1.Contains(bloodCtrl.Key))
+				if (p2.Contains(bloodCtrl.Key))
 				{
-					if (_1)
+					if (p1)
 					{
 						bloodCtrl.Value.RemoveBloodMask(BloodShowBit.BattleEventHide);
 					}
@@ -156,7 +156,7 @@ public class BattleSceneBloodUIController : UIControllerBase
 					}
 				}
 			}
-			else if (_1)
+			else if (p1)
 			{
 				bloodCtrl.Value.RemoveBloodMask(BloodShowBit.BattleEventHide);
 			}
@@ -167,9 +167,9 @@ public class BattleSceneBloodUIController : UIControllerBase
 		}
 	}
 
-	public bool GetBloodSceneActorShowState(int _1)
+	public bool GetBloodSceneActorShowState(int p1)
 	{
-		if (BattleStaticVar.mainBattle._0024UwA() > 0 && _1 == m_botBossActId)
+		if (BattleStaticVar.mainBattle._0024OWA() > 0 && p1 == m_botBossActId)
 		{
 			if (BattleUITask.GetUITask() != null)
 			{
@@ -177,7 +177,7 @@ public class BattleSceneBloodUIController : UIControllerBase
 			}
 			return true;
 		}
-		if (m_bloodCtrls.TryGetValue(_1, out var value))
+		if (m_bloodCtrls.TryGetValue(p1, out var value))
 		{
 			value.UpdateBlood();
 			return value.BloodShowState;
@@ -196,7 +196,7 @@ public class BattleSceneBloodUIController : UIControllerBase
 		}
 	}
 
-	private void OnBattleStarted(int _1, bool _1)
+	private void OnBattleStarted(int p1, bool p2)
 	{
 		if (m_curMainBattle != BattleStaticVar.mainBattle)
 		{
@@ -219,7 +219,7 @@ public class BattleSceneBloodUIController : UIControllerBase
 		{
 			AddSceneBlood(botBossActId);
 		}
-		int num = BattleStaticVar.mainBattle._0024UwA();
+		int num = BattleStaticVar.mainBattle._0024OWA();
 		BattleActorInfo battleActorInfo = ((num > 0) ? BattleActorInfoManager.Instance.GetActor(ControllerId.ControllerId_AI, num, CharInstanceSourceFrom.SourceFrom_None) : null);
 		if (battleActorInfo != null)
 		{
@@ -228,39 +228,39 @@ public class BattleSceneBloodUIController : UIControllerBase
 		}
 	}
 
-	private void AddOrRemoveSceneBlood(bool _1, int _1)
+	private void AddOrRemoveSceneBlood(bool p1, int p2)
 	{
-		if (m_botBossActId == _1)
+		if (m_botBossActId == p2)
 		{
-			if (!_1)
+			if (!p1)
 			{
 				m_botBossActId = 0;
 			}
-			if (_1)
+			if (p1)
 			{
 				return;
 			}
 		}
-		if (_1)
+		if (p1)
 		{
-			int num = BattleStaticVar.mainBattle._0024UwA();
+			int num = BattleStaticVar.mainBattle._0024OWA();
 			if (num > 0 && m_botBossActId == 0)
 			{
 				BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(ControllerId.ControllerId_AI, num, CharInstanceSourceFrom.SourceFrom_None);
-				if (actor != null && actor.ActorId == _1)
+				if (actor != null && actor.ActorId == p2)
 				{
 					m_botBossActId = actor.ActorId;
 					return;
 				}
 			}
-			BattleSceneActor battleSceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1) as BattleSceneActor;
+			BattleSceneActor battleSceneActor = BattleSceneActorManager.Instance.GetSceneActor(p2) as BattleSceneActor;
 			if (battleSceneActor == null)
 			{
 				return;
 			}
 			bool flag = false;
 			bool flag2 = false;
-			BattleActorInfo actor2 = BattleActorInfoManager.Instance.GetActor(_1);
+			BattleActorInfo actor2 = BattleActorInfoManager.Instance.GetActor(p2);
 			if (actor2 != null)
 			{
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(actor2.CharacterId);
@@ -268,56 +268,56 @@ public class BattleSceneBloodUIController : UIControllerBase
 				{
 					flag = true;
 				}
-				flag2 = actor2._0024aTb();
+				flag2 = actor2._0024Hub();
 			}
-			if (!m_bloodCtrls.ContainsKey(_1))
+			if (!m_bloodCtrls.ContainsKey(p2))
 			{
 				if (flag | flag2)
 				{
-					m_bloodCtrls.set_Item(_1, m_bossBloodPool.FetchComponent<BloodUIController>());
+					m_bloodCtrls.set_Item(p2, m_bossBloodPool.FetchComponent<BloodUIController>());
 				}
 				else
 				{
-					m_bloodCtrls.set_Item(_1, m_actorBloodPool.FetchComponent<BloodUIController>());
+					m_bloodCtrls.set_Item(p2, m_actorBloodPool.FetchComponent<BloodUIController>());
 				}
-				m_bloodCtrls.get_Item(_1).Initialize(battleSceneActor);
+				m_bloodCtrls.get_Item(p2).Initialize(battleSceneActor);
 				SortSceneBlood();
 				if (BattleStaticVar.isInCutSceneState || BattleStaticVar.isPerformanceBattle || !m_showAllBloodFlag)
 				{
-					m_bloodCtrls.get_Item(_1).AddBloodMask(BloodShowBit.BattleEventHide);
+					m_bloodCtrls.get_Item(p2).AddBloodMask(BloodShowBit.BattleEventHide);
 				}
 			}
 		}
-		else if (m_bloodCtrls.ContainsKey(_1))
+		else if (m_bloodCtrls.ContainsKey(p2))
 		{
-			BloodUIController bloodUIController = m_bloodCtrls.get_Item(_1);
-			m_bloodCtrls.Remove(_1);
-			m_actorBloodPool.Release(bloodUIController.gameObject, false, true);
-			m_bossBloodPool.Release(bloodUIController.gameObject, false, true);
+			BloodUIController bloodUIController = m_bloodCtrls.get_Item(p2);
+			m_bloodCtrls.Remove(p2);
+			m_actorBloodPool.Release(bloodUIController.gameObject, p2: false, p3: true);
+			m_bossBloodPool.Release(bloodUIController.gameObject, p2: false, p3: true);
 			bloodUIController.Disable();
 		}
 	}
 
-	private void AddSceneBlood(int _1)
+	private void AddSceneBlood(int p1)
 	{
-		AddOrRemoveSceneBlood(_1: true, _1);
+		AddOrRemoveSceneBlood(p1: true, p1);
 	}
 
-	private void RemoveSceneBlood(int _1)
+	private void RemoveSceneBlood(int p1)
 	{
-		AddOrRemoveSceneBlood(_1: false, _1);
+		AddOrRemoveSceneBlood(p1: false, p1);
 	}
 
-	private void OnActorBloodInit(GameObjectPool.PoolObjHolder _1)
+	private void OnActorBloodInit(GameObjectPool.PoolObjHolder p1)
 	{
-		BloodUIController bloodUIController = GameObjectUtility.AddControllerToGameObject<BloodUIController>(_1.obj);
-		_1.AddComponent(bloodUIController);
+		BloodUIController p2 = GameObjectUtility.AddControllerToGameObject<BloodUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
-	private void OnBossBloodInit(GameObjectPool.PoolObjHolder _1)
+	private void OnBossBloodInit(GameObjectPool.PoolObjHolder p1)
 	{
-		BloodUIController bloodUIController = GameObjectUtility.AddControllerToGameObject<BloodUIController>(_1.obj);
-		_1.AddComponent(bloodUIController);
+		BloodUIController p2 = GameObjectUtility.AddControllerToGameObject<BloodUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
 	private void SortSceneBlood()
@@ -327,53 +327,53 @@ public class BattleSceneBloodUIController : UIControllerBase
 		{
 			m_bloods.Add(bloodCtrl.Value);
 		}
-		m_bloods.Sort((BloodUIController bloodUIController, BloodUIController bloodUIController2) => (bloodUIController.BloodSortValue != bloodUIController2.BloodSortValue) ? ((bloodUIController.BloodSortValue > bloodUIController2.BloodSortValue) ? 1 : (-1)) : 0);
+		m_bloods.Sort((BloodUIController p1, BloodUIController p2) => (p1.BloodSortValue != p2.BloodSortValue) ? ((p1.BloodSortValue > p2.BloodSortValue) ? 1 : (-1)) : 0);
 		foreach (BloodUIController blood in m_bloods)
 		{
 			blood.transform.SetAsFirstSibling();
 		}
 	}
 
-	private void ShowSceneBlood(int _1)
+	private void ShowSceneBlood(int p1)
 	{
-		int num = BattleStaticVar.mainBattle._0024UwA();
+		int num = BattleStaticVar.mainBattle._0024OWA();
 		if (num > 0)
 		{
-			SceneActorBase sceneActorByType = BattleSceneActorManager.Instance.GetSceneActorByType(_1, ActorType.Actor);
+			SceneActorBase sceneActorByType = BattleSceneActorManager.Instance.GetSceneActorByType(p1, ActorType.Actor);
 			if (sceneActorByType != null && sceneActorByType.BattleActorInfo.CharacterId == num)
 			{
-				m_botBossActId = _1;
+				m_botBossActId = p1;
 			}
 		}
-		if (m_bloodCtrls.TryGetValue(_1, out var value))
+		if (m_bloodCtrls.TryGetValue(p1, out var value))
 		{
 			value.RemoveBloodMask(BloodShowBit.CastSkillHide);
 		}
 		else
 		{
-			AddSceneBlood(_1);
+			AddSceneBlood(p1);
 		}
 	}
 
-	private void HideSceneBlood(int _1)
+	private void HideSceneBlood(int p1)
 	{
-		if (m_bloodCtrls.TryGetValue(_1, out var value))
+		if (m_bloodCtrls.TryGetValue(p1, out var value))
 		{
 			value.AddBloodMask(BloodShowBit.CastSkillHide);
 		}
 	}
 
-	private void UpdateSceneBloodState(int _1)
+	private void UpdateSceneBloodState(int p1)
 	{
-		if (m_bloodCtrls.TryGetValue(_1, out var value))
+		if (m_bloodCtrls.TryGetValue(p1, out var value))
 		{
 			value.UpdateBloodState();
 		}
 	}
 
-	private void UpdateSceneBloodValue(int _1)
+	private void UpdateSceneBloodValue(int p1)
 	{
-		if (m_bloodCtrls.TryGetValue(_1, out var value))
+		if (m_bloodCtrls.TryGetValue(p1, out var value))
 		{
 			value.UpdateBlood();
 		}
@@ -387,105 +387,105 @@ public class BattleSceneBloodUIController : UIControllerBase
 		}
 	}
 
-	private void EventOnMoveSectionEnd(int _1)
+	private void EventOnMoveSectionEnd(int p1)
 	{
 		SortSceneBlood();
 	}
 
-	private void EventOnSceneActorImmune(int _1, int _1, Action _1)
+	private void EventOnSceneActorImmune(int p1, int p2, Action p3)
 	{
-		if (m_bloodCtrls.TryGetValue(_1, out var value) && value.BloodShowState)
+		if (m_bloodCtrls.TryGetValue(p1, out var value) && value.BloodShowState)
 		{
-			value.ShowImmune(_1, _1);
+			value.ShowImmune(p3, p2);
 		}
 		else
 		{
-			_1?.Invoke();
+			p3?.Invoke();
 		}
 	}
 
-	private void EventOnActorTeamChange(int _1)
+	private void EventOnActorTeamChange(int p1)
 	{
-		if (m_bloodCtrls.TryGetValue(_1, out var value))
+		if (m_bloodCtrls.TryGetValue(p1, out var value))
 		{
 			value.UpdateBloodState();
 		}
 	}
 
-	private void EventOnBaseCameraSwitch(bool _1)
+	private void EventOnBaseCameraSwitch(bool p1)
 	{
 		foreach (KeyValuePair<int, BloodUIController> bloodCtrl in m_bloodCtrls)
 		{
-			bloodCtrl.Value.OnBaseCameraSwitch(_1);
+			bloodCtrl.Value.OnBaseCameraSwitch(p1);
 		}
 	}
 
-	private void EventOnSceneObjectHide(GameObjectType _1, bool _1)
+	private void EventOnSceneObjectHide(GameObjectType p1, bool p2)
 	{
-		if (_1 == GameObjectType.SceneActorBlood)
+		if (p1 == GameObjectType.SceneActorBlood)
 		{
-			EventOnShowOrHideBloodUI(!_1, BloodShowBit.TimelineHide);
+			EventOnShowOrHideBloodUI(!p2, BloodShowBit.TimelineHide);
 		}
 	}
 
-	private void EventOnShowOrHideBloodUI(bool _1, BloodShowBit _1)
+	private void EventOnShowOrHideBloodUI(bool p1, BloodShowBit p2)
 	{
 		foreach (KeyValuePair<int, BloodUIController> bloodCtrl in m_bloodCtrls)
 		{
-			if (_1)
+			if (p1)
 			{
-				bloodCtrl.Value.RemoveBloodMask(_1);
+				bloodCtrl.Value.RemoveBloodMask(p2);
 			}
 			else
 			{
-				bloodCtrl.Value.AddBloodMask(_1);
+				bloodCtrl.Value.AddBloodMask(p2);
 			}
 		}
 	}
 
-	private void EventOnPreviewSceneActorBlood(int _1, int _1)
+	private void EventOnPreviewSceneActorBlood(int p1, int p2)
 	{
-		if (m_bloodCtrls.TryGetValue(_1, out var value))
+		if (m_bloodCtrls.TryGetValue(p1, out var value))
 		{
-			value.PreviewSceneBloodChange(_1);
+			value.PreviewSceneBloodChange(p2);
 		}
 	}
 
-	private void EventOnCancelPreviewSceneActorBlood(int _1)
+	private void EventOnCancelPreviewSceneActorBlood(int p1)
 	{
-		if (m_bloodCtrls.TryGetValue(_1, out var value))
+		if (m_bloodCtrls.TryGetValue(p1, out var value))
 		{
 			value.CancelPreviewSceneActorBlood();
 		}
 	}
 
-	private void EventOnShowBloodPercentValue(bool _1, int _1, int _1)
+	private void EventOnShowBloodPercentValue(bool p1, int p2, int p3)
 	{
-		if (m_bloodCtrls.TryGetValue(_1, out var value))
+		if (m_bloodCtrls.TryGetValue(p2, out var value))
 		{
-			value.ShowOrHideBloodPercentText(_1, _1);
+			value.ShowOrHideBloodPercentText(p1, p3);
 		}
 	}
 
-	private void EventOnRiderShiChange(int _1)
+	private void EventOnRiderShiChange(int p1)
 	{
-		if (m_bloodCtrls.TryGetValue(_1, out var value))
+		if (m_bloodCtrls.TryGetValue(p1, out var value))
 		{
-			value.UpdateShi(_1: true);
+			value.UpdateShi(p1: true);
 		}
 	}
 
-	private void EventOnPreviewRiderShi(int _1, int _1)
+	private void EventOnPreviewRiderShi(int p1, int p2)
 	{
-		if (m_bloodCtrls.TryGetValue(_1, out var value))
+		if (m_bloodCtrls.TryGetValue(p1, out var value))
 		{
-			value.PreviewRiderShi(_1);
+			value.PreviewRiderShi(p2);
 		}
 	}
 
-	private void EventOnResetPreviewRiderShi(int _1)
+	private void EventOnResetPreviewRiderShi(int p1)
 	{
-		if (m_bloodCtrls.TryGetValue(_1, out var value))
+		if (m_bloodCtrls.TryGetValue(p1, out var value))
 		{
 			value.ResetPreviewRiderShi();
 		}

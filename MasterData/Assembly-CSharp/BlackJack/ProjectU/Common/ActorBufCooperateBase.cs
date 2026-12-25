@@ -6,67 +6,67 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufCooperateBase : ActorBufTriggerable, IBattleMapChangeObserver
 {
-	private IList<BattleGrid> _0024uH;
+	private IList<BattleGrid> _0024UH;
 
-	private Grid2D? _0024UH;
+	private Grid2D? _0024vH;
 
-	private int? _0024vH;
+	private int? _0024VH;
 
-	private readonly int _0024VH;
+	private readonly int _0024wH;
 
-	protected ActorBufCooperateBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufCooperateBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
-		_0024VH = m_confInfo.FuncParams.get_Item(0);
+		_0024wH = m_confInfo.FuncParams.get_Item(0);
 	}
 
-	public virtual bool _0024vKC()
+	public virtual bool _0024SLC()
 	{
-		BattleActorChar battleActorChar = _0024VKC();
+		BattleActorChar battleActorChar = _0024tLC();
 		if (battleActorChar == null)
 		{
 			return false;
 		}
-		if (battleActorChar._0024MFC() || battleActorChar._0024di() || battleActorChar._0024ojC())
+		if (battleActorChar._0024iGC() || battleActorChar._0024di() || battleActorChar._0024kkC())
 		{
 			return false;
 		}
-		if (!battleActorChar._0024bGC(FightLogicFlag.FightLogicFlag_MoveDisable) && !battleActorChar._0024BGC(false, true))
+		if (!battleActorChar._0024xhC(FightLogicFlag.FightLogicFlag_MoveDisable) && !battleActorChar._0024XhC(p1: false))
 		{
-			return _0024sMC();
+			return _0024QNC();
 		}
 		return false;
 	}
 
-	protected virtual BattleActorChar _0024VKC()
+	protected virtual BattleActorChar _0024tLC()
 	{
 		return m_owner;
 	}
 
-	protected virtual int _0024wKC()
+	protected virtual int _0024TLC()
 	{
-		return _0024VH;
+		return _0024wH;
 	}
 
-	protected virtual bool _0024WKC(int _1)
+	protected virtual bool _0024uLC(int p1)
 	{
 		return true;
 	}
 
-	public bool _0024Xm(BattleGrid _1)
+	public bool _0024Xm(BattleGrid p1)
 	{
-		int num = _0024wKC();
-		if (!_0024WKC(num))
+		int num = _0024TLC();
+		if (!_0024uLC(num))
 		{
 			return false;
 		}
-		BattleGrid battleGrid = _1;
-		if (_1._0024kH())
+		BattleGrid battleGrid = p1;
+		if (p1._0024kH())
 		{
-			battleGrid = _1._0024KH();
+			battleGrid = p1._0024KH();
 		}
-		BattleGrid battleGrid2 = m_owner._0024SFC();
-		int num2 = Grid2D._0024afb(battleGrid2._0024DH(), battleGrid._0024DH());
+		BattleGrid battleGrid2 = m_owner._0024oGC();
+		int num2 = Grid2D._0024gFb(battleGrid2._0024DH(), battleGrid._0024DH());
 		if (battleGrid._0024NH())
 		{
 			if (battleGrid._0024DH().m_x == battleGrid2._0024DH().m_x || battleGrid._0024DH().m_y == battleGrid2._0024DH().m_y)
@@ -80,65 +80,65 @@ public abstract class ActorBufCooperateBase : ActorBufTriggerable, IBattleMapCha
 
 	public IEnumerable<BattleGrid> _0024ym()
 	{
-		int num = _0024wKC();
-		if (_0024UH.HasValue && Grid2D._0024bfb(_0024UH.Value, m_owner._0024lFC()) && _0024vH == num)
+		int num = _0024TLC();
+		if (_0024vH.HasValue && Grid2D._0024hFb(_0024vH.Value, m_owner._0024GGC()) && _0024VH == num)
 		{
-			return _0024uH;
+			return _0024UH;
 		}
-		_0024UH = m_owner._0024lFC();
-		_0024vH = num;
-		if (_0024uH == null)
+		_0024vH = m_owner._0024GGC();
+		_0024VH = num;
+		if (_0024UH == null)
 		{
-			_0024uH = new List<BattleGrid>();
+			_0024UH = new List<BattleGrid>();
 		}
 		else
 		{
-			_0024uH.Clear();
+			_0024UH.Clear();
 		}
-		if (!_0024WKC(num))
+		if (!_0024uLC(num))
 		{
-			return _0024uH;
+			return _0024UH;
 		}
-		int x = m_owner._0024SFC()._0024DH().m_x;
-		int y = m_owner._0024SFC()._0024DH().m_y;
+		int x = m_owner._0024oGC()._0024DH().m_x;
+		int y = m_owner._0024oGC()._0024DH().m_y;
 		for (int i = -num; i <= num; i++)
 		{
 			for (int j = -num; j <= num; j++)
 			{
 				if (Math.Abs(i) + Math.Abs(j) <= num && (i != 0 || j != 0))
 				{
-					BattleGrid battleGrid = _0024El()._0024jzc(x + i, y + j);
+					BattleGrid battleGrid = _0024El()._0024eaC(x + i, y + j);
 					if (battleGrid != null)
 					{
-						_0024uH.Add(battleGrid);
+						_0024UH.Add(battleGrid);
 					}
 				}
 			}
 		}
-		return _0024uH;
+		return _0024UH;
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		base._0024HkC();
-		_0024El()._0024uEd(this);
+		base._0024flC();
+		_0024El()._0024wFd(this);
 	}
 
-	public override void _0024LkC()
+	public override void _0024jlC()
 	{
-		base._0024LkC();
-		_0024El()._0024UEd(this);
+		base._0024jlC();
+		_0024El()._0024WFd(this);
 	}
 
-	public void _0024dEC(int _1)
+	public void _0024YfC(int p1)
 	{
-		if (m_owner._0024MFC())
+		if (m_owner._0024iGC())
 		{
-			_0024El()._0024UEd(this);
+			_0024El()._0024WFd(this);
 		}
 		else
 		{
-			_0024UH = null;
+			_0024vH = null;
 		}
 	}
 }

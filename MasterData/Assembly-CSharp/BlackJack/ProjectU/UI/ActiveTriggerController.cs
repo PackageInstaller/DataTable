@@ -69,35 +69,35 @@ public class ActiveTriggerController : MonoBehaviour
 		Ready(0f);
 	}
 
-	public void Ready(float _1)
+	public void Ready(float p1)
 	{
-		m_time = _1;
+		m_time = p1;
 		m_isPlaying = false;
 		TickInternal();
 	}
 
-	public void Play(Action<int> _1, Action _1, bool _1 = false)
+	public void Play(Action<int> p1, Action p2, bool p3 = false)
 	{
-		Play(0f, _1, _1);
+		Play(0f, p1, p2);
 	}
 
-	public void Play(float _1, Action<int> _1, Action _1, bool _1 = false)
+	public void Play(float p1, Action<int> p2, Action p3, bool p4 = false)
 	{
-		m_time = _1;
+		m_time = p1;
 		m_preTime = m_time;
-		m_actionOnEnd = _1;
-		m_actionOnTrigger = _1;
+		m_actionOnEnd = p3;
+		m_actionOnTrigger = p2;
 		m_isPlaying = true;
 		CalcLastTime();
 		foreach (ActiveConfig active in m_activeList)
 		{
-			active.go.SetActiveSafely(_1: false);
+			active.go.SetActiveSafely(p2: false);
 		}
 		foreach (ReadyConfig ready in m_readyList)
 		{
-			ready.ctrl.SetActiveSafely(_1: false);
+			ready.ctrl.SetActiveSafely(p2: false);
 		}
-		if (_1)
+		if (p4)
 		{
 			while (m_isPlaying)
 			{
@@ -120,12 +120,12 @@ public class ActiveTriggerController : MonoBehaviour
 		m_isPlaying = true;
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (m_isPlaying)
 		{
 			m_preTime = m_time;
-			m_time += _1;
+			m_time += p1;
 			TickInternal();
 		}
 	}
@@ -152,27 +152,27 @@ public class ActiveTriggerController : MonoBehaviour
 			{
 				if (active.duration < 0f)
 				{
-					active.go.SetActiveSafely(_1: true);
+					active.go.SetActiveSafely(p2: true);
 				}
 				else if (m_time < num + active.duration)
 				{
-					active.go.SetActiveSafely(_1: true);
+					active.go.SetActiveSafely(p2: true);
 				}
 				else
 				{
-					active.go.SetActiveSafely(_1: false);
+					active.go.SetActiveSafely(p2: false);
 				}
 			}
 			else
 			{
-				active.go.SetActiveSafely(_1: false);
+				active.go.SetActiveSafely(p2: false);
 			}
 		}
 		foreach (ReadyConfig ready in m_readyList)
 		{
 			if (!(ready.ctrl == null) && ((IsFloatEqual(m_time, m_preTime) && IsFloatEqual(m_time, ready.readyTime)) || (m_time >= ready.readyTime && m_preTime < ready.readyTime)))
 			{
-				ready.ctrl.SetActiveSafely(_1: true);
+				ready.ctrl.SetActiveSafely(p2: true);
 				ready.ctrl.Ready();
 			}
 		}
@@ -216,8 +216,8 @@ public class ActiveTriggerController : MonoBehaviour
 		}
 	}
 
-	private bool IsFloatEqual(float _1, float _1)
+	private bool IsFloatEqual(float p1, float p2)
 	{
-		return (double)Mathf.Abs(_1 - _1) < 0.0001;
+		return (double)Mathf.Abs(p1 - p2) < 0.0001;
 	}
 }

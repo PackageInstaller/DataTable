@@ -19,9 +19,9 @@ public class CustomizedCharacterPlanCopyReqNetTask : PeakArenaNetTaskBase<Custom
 		m_playerContext.EventOnCustomizedCharacterPlanCopyAck -= OnCustomizedCharacterPlanCopyAck;
 	}
 
-	private void OnCustomizedCharacterPlanCopyAck(int _1)
+	private void OnCustomizedCharacterPlanCopyAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

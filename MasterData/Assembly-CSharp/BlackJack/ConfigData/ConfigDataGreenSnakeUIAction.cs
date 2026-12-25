@@ -112,15 +112,15 @@ public sealed class ConfigDataGreenSnakeUIAction : IMessage<ConfigDataGreenSnake
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGreenSnakeUIAction(ConfigDataGreenSnakeUIAction _1)
+	public ConfigDataGreenSnakeUIAction(ConfigDataGreenSnakeUIAction p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BgAnimation_ = _1.BgAnimation_;
-		FontAnimation_ = _1.FontAnimation_;
-		LeftActorRes_ = _1.LeftActorRes_;
-		RightActorRes_ = _1.RightActorRes_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BgAnimation_ = p1.BgAnimation_;
+		FontAnimation_ = p1.FontAnimation_;
+		LeftActorRes_ = p1.LeftActorRes_;
+		RightActorRes_ = p1.RightActorRes_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataGreenSnakeUIAction : IMessage<ConfigDataGreenSnake
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGreenSnakeUIAction);
+		return Equals(p1 as ConfigDataGreenSnakeUIAction);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGreenSnakeUIAction _1)
+	public bool Equals(ConfigDataGreenSnakeUIAction p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BgAnimation != _1.BgAnimation)
+		if (BgAnimation != p1.BgAnimation)
 		{
 			return false;
 		}
-		if (FontAnimation != _1.FontAnimation)
+		if (FontAnimation != p1.FontAnimation)
 		{
 			return false;
 		}
-		if (LeftActorRes != _1.LeftActorRes)
+		if (LeftActorRes != p1.LeftActorRes)
 		{
 			return false;
 		}
-		if (RightActorRes != _1.RightActorRes)
+		if (RightActorRes != p1.RightActorRes)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataGreenSnakeUIAction : IMessage<ConfigDataGreenSnake
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BgAnimation.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(BgAnimation);
+			p1.WriteRawTag(26);
+			p1.WriteString(BgAnimation);
 		}
 		if (FontAnimation.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(FontAnimation);
+			p1.WriteRawTag(34);
+			p1.WriteString(FontAnimation);
 		}
 		if (LeftActorRes.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(LeftActorRes);
+			p1.WriteRawTag(42);
+			p1.WriteString(LeftActorRes);
 		}
 		if (RightActorRes.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(RightActorRes);
+			p1.WriteRawTag(50);
+			p1.WriteString(RightActorRes);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataGreenSnakeUIAction : IMessage<ConfigDataGreenSnake
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGreenSnakeUIAction _1)
+	public void MergeFrom(ConfigDataGreenSnakeUIAction p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BgAnimation.Length != 0)
+			if (p1.BgAnimation.Length != 0)
 			{
-				BgAnimation = _1.BgAnimation;
+				BgAnimation = p1.BgAnimation;
 			}
-			if (_1.FontAnimation.Length != 0)
+			if (p1.FontAnimation.Length != 0)
 			{
-				FontAnimation = _1.FontAnimation;
+				FontAnimation = p1.FontAnimation;
 			}
-			if (_1.LeftActorRes.Length != 0)
+			if (p1.LeftActorRes.Length != 0)
 			{
-				LeftActorRes = _1.LeftActorRes;
+				LeftActorRes = p1.LeftActorRes;
 			}
-			if (_1.RightActorRes.Length != 0)
+			if (p1.RightActorRes.Length != 0)
 			{
-				RightActorRes = _1.RightActorRes;
+				RightActorRes = p1.RightActorRes;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				BgAnimation = string.Intern(_1.ReadString());
+				BgAnimation = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				FontAnimation = string.Intern(_1.ReadString());
+				FontAnimation = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				LeftActorRes = string.Intern(_1.ReadString());
+				LeftActorRes = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				RightActorRes = string.Intern(_1.ReadString());
+				RightActorRes = string.Intern(p1.ReadString());
 				break;
 			}
 		}

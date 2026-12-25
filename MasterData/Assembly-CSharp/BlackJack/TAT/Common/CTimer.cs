@@ -4,7 +4,7 @@ public class CTimer
 {
 	public class CCallback
 	{
-		public delegate void Callback(CTimer _1, ref object _1);
+		public delegate void Callback(CTimer p1, ref object p2);
 
 		public delegate object UserData();
 
@@ -18,15 +18,15 @@ public class CTimer
 
 		public object m_userData;
 
-		public CCallback(Callback _1, Callback _1, Callback _1, Callback _1, UserData _1)
+		public CCallback(Callback p1, Callback p2, Callback p3, Callback p4, UserData p5)
 		{
-			m_onInitialize = _1;
-			m_onUpdate = _1;
-			m_onFinish = _1;
-			m_onCancel = _1;
-			if (_1 != null)
+			m_onInitialize = p1;
+			m_onUpdate = p2;
+			m_onFinish = p3;
+			m_onCancel = p4;
+			if (p5 != null)
 			{
-				m_userData = _1();
+				m_userData = p5();
 			}
 		}
 	}
@@ -45,11 +45,11 @@ public class CTimer
 
 	public float TotalTime => m_totalTime;
 
-	public void Initialize(CCallback _1, float _1 = 0f, float _1 = 0f)
+	public void Initialize(CCallback p1, float p2 = 0f, float p3 = 0f)
 	{
-		m_callback = _1;
-		m_interval = _1;
-		m_length = _1;
+		m_callback = p1;
+		m_interval = p2;
+		m_length = p3;
 		m_deltaTime = 0f;
 		m_totalTime = 0f;
 		if (m_callback != null && m_callback.m_onInitialize != null)
@@ -58,13 +58,13 @@ public class CTimer
 		}
 	}
 
-	public void Update(float _1)
+	public void Update(float p1)
 	{
 		if (m_callback != null && m_callback.m_onUpdate != null)
 		{
 			if (m_interval > 0f)
 			{
-				m_deltaTime += _1;
+				m_deltaTime += p1;
 				while (m_deltaTime >= m_interval)
 				{
 					m_callback.m_onUpdate(this, ref m_callback.m_userData);
@@ -76,7 +76,7 @@ public class CTimer
 				m_callback.m_onUpdate(this, ref m_callback.m_userData);
 			}
 		}
-		m_totalTime += _1;
+		m_totalTime += p1;
 		if (m_length > 0f && m_totalTime >= m_length)
 		{
 			Cancel();

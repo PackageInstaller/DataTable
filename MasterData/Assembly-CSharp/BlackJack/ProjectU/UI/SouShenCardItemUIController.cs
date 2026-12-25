@@ -99,55 +99,55 @@ public class SouShenCardItemUIController : UIControllerBase
 		simpleItemCtrl2.EventOnButtonClick = (Action<int>)Delegate.Combine(simpleItemCtrl2.EventOnButtonClick, new Action<int>(OnSimpleCardItemClick));
 	}
 
-	public void UpdateItem(int _1, int _1, bool _1, int _1 = 1, bool _1 = false, bool _1 = true, int _1 = 0)
+	public void UpdateItem(int p1, int p2, bool p3, int p4 = 1, bool p5 = false, bool p6 = true, int p7 = 0)
 	{
-		CardIndex = _1;
-		CardId = _1;
-		m_cardInstanceId = _1;
-		m_isFront = _1;
-		m_count = _1;
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Front" : "Back");
-		m_simpleItemCtrl.UpdateItem(CardId, _1, _1);
-		m_fragmentStateCtrl.SetActiveSafely(_1: false);
+		CardIndex = p1;
+		CardId = p2;
+		m_cardInstanceId = p7;
+		m_isFront = p3;
+		m_count = p4;
+		m_stateCtrl.SetToUIStateExtra(p3 ? "Front" : "Back");
+		m_simpleItemCtrl.UpdateItem(CardId, p5, p6);
+		m_fragmentStateCtrl.SetActiveSafely(p2: false);
 	}
 
-	public void SetTurn(bool _1, bool _1 = false, bool _1 = false, Action _1 = null)
+	public void SetTurn(bool p1, bool p2 = false, bool p3 = false, Action p4 = null)
 	{
-		if (!_1 && m_isFront == _1)
+		if (!p2 && m_isFront == p1)
 		{
-			_1?.Invoke();
+			p4?.Invoke();
 			return;
 		}
-		m_isFront = _1;
-		ActionOnTurnStateFinish = _1;
-		if (!_1)
+		m_isFront = p1;
+		ActionOnTurnStateFinish = p4;
+		if (!p1)
 		{
-			m_stateCtrl.SetToUIStateExtra(_1 ? "Back" : "Rot", _1: false, _1: true, OnTurnStateFinish);
+			m_stateCtrl.SetToUIStateExtra(p3 ? "Back" : "Rot", p2: false, p3: true, OnTurnStateFinish);
 			return;
 		}
 		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(CardId);
-		m_stateCtrl.SetToUIStateExtra((configDataSouShenCardInfo.Rarity == Rarity.Rarity_SSR) ? "SSRFx" : "OtherFx", _1: false, _1: true, OnTurnStateFinish);
+		m_stateCtrl.SetToUIStateExtra((configDataSouShenCardInfo.Rarity == Rarity.Rarity_SSR) ? "SSRFx" : "OtherFx", p2: false, p3: true, OnTurnStateFinish);
 	}
 
-	public void SetTurn2(bool _1, bool _1 = false, bool _1 = false, Action _1 = null)
+	public void SetTurn2(bool p1, bool p2 = false, bool p3 = false, Action p4 = null)
 	{
-		if (!_1 && m_isFront == _1)
+		if (!p2 && m_isFront == p1)
 		{
-			_1?.Invoke();
+			p4?.Invoke();
 			return;
 		}
-		m_isFront = _1;
-		ActionOnTurnStateFinish = _1;
-		if (!_1)
+		m_isFront = p1;
+		ActionOnTurnStateFinish = p4;
+		if (!p1)
 		{
-			m_stateCtrl.SetToUIStateExtra(_1 ? "Back" : "Rot", _1: false, _1: true, OnTurnStateFinish);
+			m_stateCtrl.SetToUIStateExtra(p3 ? "Back" : "Rot", p2: false, p3: true, OnTurnStateFinish);
 			return;
 		}
 		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(CardId);
-		m_stateCtrl.SetToUIStateExtra((configDataSouShenCardInfo.Rarity == Rarity.Rarity_SSR) ? "SSRFx2" : "OtherFx2", _1, _1: true, OnTurnStateFinish);
+		m_stateCtrl.SetToUIStateExtra((configDataSouShenCardInfo.Rarity == Rarity.Rarity_SSR) ? "SSRFx2" : "OtherFx2", p3, p3: true, OnTurnStateFinish);
 	}
 
-	public void ShowItemFragmentAni(Action _1 = null)
+	public void ShowItemFragmentAni(Action p1 = null)
 	{
 		ConfigDataSouShenConstInfo constValue = ConfigDataSouShenConstInfo.ConstValue;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(constValue.YaoChenItemId);
@@ -168,32 +168,32 @@ public class SouShenCardItemUIController : UIControllerBase
 		m_fragmentImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		m_fragmentCount.text = num.ToString();
 		m_simpleItemCtrl.SetDarkState();
-		m_fragmentStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, (bool flag) =>
+		m_fragmentStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	public void ShowFixedFragmentAni(int _1, bool _1 = false, Action _1 = null)
+	public void ShowFixedFragmentAni(int p1, bool p2 = false, Action p3 = null)
 	{
 		ConfigDataSouShenConstInfo constValue = ConfigDataSouShenConstInfo.ConstValue;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(constValue.DecomposeItemId);
 		m_fragmentImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_fragmentCount.text = _1.ToString();
+		m_fragmentCount.text = p1.ToString();
 		m_simpleItemCtrl.SetDarkState();
-		m_fragmentStateCtrl.SetToUIStateExtra("Show", _1, _1: true, (bool flag) =>
+		m_fragmentStateCtrl.SetToUIStateExtra("Show", p2, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p3 != null)
 			{
-				_1();
+				p3();
 			}
 		});
 	}
 
-	private void OnTurnStateFinish(bool _1)
+	private void OnTurnStateFinish(bool p1)
 	{
 		if (ActionOnTurnStateFinish != null)
 		{
@@ -203,22 +203,22 @@ public class SouShenCardItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnDetailButtonClick(int _1)
+	private void OnDetailButtonClick(int p1)
 	{
 		if (EventOnDetailButtonClick != null)
 		{
-			EventOnDetailButtonClick(_1);
+			EventOnDetailButtonClick(p1);
 		}
 	}
 
-	private void OnSimpleCardItemClick(int _1)
+	private void OnSimpleCardItemClick(int p1)
 	{
 		OnButtonClick();
 	}
 
-	public void SetGuideState(bool _1 = false)
+	public void SetGuideState(bool p1 = false)
 	{
-		m_stateCtrl.SetToUIStateExtra("Guide", _1);
+		m_stateCtrl.SetToUIStateExtra("Guide", p1);
 	}
 
 	public void SetReplaceState()
@@ -226,14 +226,14 @@ public class SouShenCardItemUIController : UIControllerBase
 		m_simpleItemCtrl.SetReplaceState();
 	}
 
-	public void SetGotState(bool _1)
+	public void SetGotState(bool p1)
 	{
-		m_simpleItemCtrl.SetGotState(_1);
+		m_simpleItemCtrl.SetGotState(p1);
 	}
 
 	public void ShowCardSelf()
 	{
-		m_cardSelf.SetActiveSafely(_1: true);
+		m_cardSelf.SetActiveSafely(p2: true);
 	}
 
 	private void OnButtonClick()

@@ -5,78 +5,78 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class BattleCompRuleRotationBase : BattleCompRuleBase
 {
-	private readonly List<BattleTeamBase> _0024tu = new List<BattleTeamBase>();
+	private readonly List<BattleTeamBase> _0024eU = new List<BattleTeamBase>();
 
-	private bool _0024Tu;
+	private bool _0024EU;
 
-	private bool _0024uu;
+	private bool _0024fU;
 
-	public BattleCompRuleRotationBase(IBattleCompOwner _1)
-		: base(_1)
+	public BattleCompRuleRotationBase(IBattleCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
-		m_compActorContainer = m_owner._0024rCd();
-		m_compEventPipe = m_owner._0024tCd();
+		m_compActorContainer = m_owner._0024tDd();
+		m_compEventPipe = m_owner._0024vDd();
 		return true;
 	}
 
-	public override IEnumerator _0024Sad()
+	public override IEnumerator _0024Tbd()
 	{
-		BattleActorChar battleActorChar = _0024SRA();
+		BattleActorChar battleActorChar = _0024LsA();
 		if (battleActorChar != null)
 		{
-			if (m_curActionCamp != battleActorChar._0024GFC()._0024NHA())
+			if (m_curActionCamp != battleActorChar._0024cGC()._0024ciA())
 			{
-				m_curActionCamp = battleActorChar._0024GFC()._0024NHA();
-				if ((m_curActionCamp == BattleCamp.Attack && !_0024Tu) || (m_curActionCamp == BattleCamp.Defend && !_0024uu))
+				m_curActionCamp = battleActorChar._0024cGC()._0024ciA();
+				if ((m_curActionCamp == BattleCamp.Attack && !_0024EU) || (m_curActionCamp == BattleCamp.Defend && !_0024fU))
 				{
-					yield return _0024oRA(m_curActionCamp.Value);
+					yield return _0024hsA(m_curActionCamp.Value);
 				}
 			}
-			BattleTeamBase battleTeamBase = battleActorChar._0024GFC();
-			if (battleTeamBase._0024IHA() != 0 && !battleActorChar._0024ojC())
+			BattleTeamBase battleTeamBase = battleActorChar._0024cGC();
+			if (battleTeamBase._0024xHA() != 0 && !battleActorChar._0024kkC())
 			{
-				yield return _0024xad(battleTeamBase);
+				yield return _0024ybd(battleTeamBase);
 				m_nextDefaultActionActor = battleActorChar;
-				yield return _0024ORA(m_nextDefaultActionActor);
+				yield return _0024HsA(m_nextDefaultActionActor);
 			}
 		}
 		else
 		{
-			yield return _0024Xad();
+			yield return _0024Ybd();
 		}
 	}
 
-	protected override IEnumerator _0024Xad()
+	protected override IEnumerator _0024Ybd()
 	{
-		BattleEventAllActorActionEnd battleEventAllActorActionEnd = new BattleEventAllActorActionEnd();
-		_0024gyA(battleEventAllActorActionEnd);
+		BattleEventAllActorActionEnd p = new BattleEventAllActorActionEnd();
+		_0024aYA(p);
 		yield return null;
 	}
 
-	private BattleCamp _0024rRA()
+	private BattleCamp _0024ksA()
 	{
 		return m_firstActionCamp;
 	}
 
-	private BattleCamp? _0024RRA()
+	private BattleCamp? _0024KsA()
 	{
-		if (_0024mRA())
+		if (_0024fsA())
 		{
-			return m_nextDefaultActionActor._0024GFC()._0024NHA();
+			return m_nextDefaultActionActor._0024cGC()._0024ciA();
 		}
 		BattleCamp? result = null;
 		BattleCamp? curActionCamp = m_curActionCamp;
 		if (!curActionCamp.HasValue)
 		{
-			return _0024rRA();
+			return _0024ksA();
 		}
 		if (curActionCamp == BattleCamp.Attack)
 		{
@@ -86,22 +86,22 @@ public abstract class BattleCompRuleRotationBase : BattleCompRuleBase
 		{
 			result = BattleCamp.Attack;
 		}
-		if (result.HasValue && _0024sRA(result.Value))
+		if (result.HasValue && _0024lsA(result.Value))
 		{
 			return result;
 		}
-		if (_0024sRA(curActionCamp.Value))
+		if (_0024lsA(curActionCamp.Value))
 		{
 			return curActionCamp;
 		}
 		return null;
 	}
 
-	private bool _0024sRA(BattleCamp _1)
+	private bool _0024lsA(BattleCamp p1)
 	{
-		foreach (BattleTeamBase item in m_compActorContainer._0024JUC())
+		foreach (BattleTeamBase item in m_compActorContainer._0024kVC())
 		{
-			if (item._0024NHA() == _1 && item._0024zHA())
+			if (item._0024ciA() == p1 && item._0024NiA())
 			{
 				return true;
 			}
@@ -109,30 +109,30 @@ public abstract class BattleCompRuleRotationBase : BattleCompRuleBase
 		return false;
 	}
 
-	protected override BattleTeamBase _0024Vad()
+	protected override BattleTeamBase _0024Wbd()
 	{
-		BattleTeamBase battleTeamBase = base._0024Vad();
+		BattleTeamBase battleTeamBase = base._0024Wbd();
 		if (battleTeamBase != null)
 		{
 			return battleTeamBase;
 		}
-		BattleCamp? battleCamp = _0024RRA();
+		BattleCamp? battleCamp = _0024KsA();
 		if (!battleCamp.HasValue)
 		{
 			return null;
 		}
-		_0024tu.Clear();
-		foreach (BattleTeamBase item in m_compActorContainer._0024JUC())
+		_0024eU.Clear();
+		foreach (BattleTeamBase item in m_compActorContainer._0024kVC())
 		{
-			if (item._0024NHA() == battleCamp)
+			if (item._0024ciA() == battleCamp)
 			{
-				_0024tu.Add(item);
+				_0024eU.Add(item);
 			}
 		}
-		_0024tu.Sort(TeamActionComparison);
-		foreach (BattleTeamBase item2 in _0024tu)
+		_0024eU.Sort(TeamActionComparison);
+		foreach (BattleTeamBase item2 in _0024eU)
 		{
-			if (item2._0024zHA())
+			if (item2._0024NiA())
 			{
 				return item2;
 			}
@@ -140,25 +140,25 @@ public abstract class BattleCompRuleRotationBase : BattleCompRuleBase
 		return null;
 	}
 
-	public override void _0024KUC(BattleEvent _1)
+	public override void _0024lVC(BattleEvent p1)
 	{
-		if (_1._0024GYA() == BattleEventType.BattleEventType_OnBattleTurnStart)
+		if (p1._0024bzA() == BattleEventType.BattleEventType_OnBattleTurnStart)
 		{
-			_0024Tu = false;
-			_0024uu = false;
+			_0024EU = false;
+			_0024fU = false;
 		}
 		else
 		{
-			base._0024KUC(_1);
+			base._0024lVC(p1);
 		}
 	}
 
-	private BattleActorChar _0024SRA()
+	private BattleActorChar _0024LsA()
 	{
-		BattleTeamBase battleTeamBase = _0024Vad();
+		BattleTeamBase battleTeamBase = _0024Wbd();
 		if (battleTeamBase != null)
 		{
-			return battleTeamBase._0024kHA() as BattleActorChar;
+			return battleTeamBase._0024YHA() as BattleActorChar;
 		}
 		return null;
 	}

@@ -81,92 +81,92 @@ public class BattleActorUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		SetCommonUIState(m_mainUIState, false, true, false);
+		SetCommonUIState(m_mainUIState, p2: false, p3: true, p4: false);
 		m_buffDetailButton.onClick.AddListener(OnBufDetailClick);
 	}
 
 	public void HideActorBaseUI()
 	{
-		SetCommonUIState(m_mainUIState, false, false, false);
+		SetCommonUIState(m_mainUIState, p2: false, p3: false, p4: false);
 	}
 
-	public void UpdateAndShowActorBaseUI(BattleActorInfo _1)
+	public void UpdateAndShowActorBaseUI(BattleActorInfo p1)
 	{
-		if (BattleStaticVar.mainBattle._0024UwA() <= 0)
+		if (BattleStaticVar.mainBattle._0024OWA() <= 0)
 		{
-			m_actorInfo = _1;
+			m_actorInfo = p1;
 			if (m_actorInfo == null)
 			{
-				SetCommonUIState(m_mainUIState, false, false, false);
+				SetCommonUIState(m_mainUIState, p2: false, p3: false, p4: false);
 				return;
 			}
-			SetCommonUIState(m_mainUIState, true, false, false);
+			SetCommonUIState(m_mainUIState, p2: true, p3: false, p4: false);
 			UpdateInfo(m_actorInfo);
 			UpdateBufView();
 		}
 	}
 
-	private void SetCommonUIState(CommonUIStateController _1, bool _1, bool _1, bool _1)
+	private void SetCommonUIState(CommonUIStateController p1, bool p2, bool p3, bool p4)
 	{
-		if (!((BattleStaticVar.mainBattle._0024UwA() > 0) & _1))
+		if (!((BattleStaticVar.mainBattle._0024OWA() > 0) & p2))
 		{
-			m_actorHeadButton.interactable = _1;
-			_1.SetToUIStateExtra(_1 ? "Show" : "Close", _1, _1, delegate
+			m_actorHeadButton.interactable = p2;
+			p1.SetToUIStateExtra(p2 ? "Show" : "Close", p3, p4, (bool flag) =>
 			{
-				_1.SetActiveSafely(_1);
+				p1.SetActiveSafely(p2);
 			});
 		}
 	}
 
-	private void UpdateInfo(BattleActorInfo _1)
+	private void UpdateInfo(BattleActorInfo p1)
 	{
-		m_headIcon.sprite = Singleton<LoaderManager>.Instance.GetResource(_1.CharacterShowInfo.Head) as Sprite;
-		m_name.text = _1.Name;
-		m_levelText.text = _1.Level.ToString();
-		string text;
-		if (CharacterUtil.IsURLCollectionChr(_1.CharacterId))
+		m_headIcon.sprite = Singleton<LoaderManager>.Instance.GetResource(p1.CharacterShowInfo.Head) as Sprite;
+		m_name.text = p1.Name;
+		m_levelText.text = p1.Level.ToString();
+		string p2;
+		if (CharacterUtil.IsURLCollectionChr(p1.CharacterId))
 		{
-			text = "DianCang";
+			p2 = "DianCang";
 		}
-		else if (TeamUtility.IsHostTeamActorId(_1.ActorId))
+		else if (TeamUtility.IsHostTeamActorId(p1.ActorId))
 		{
-			text = "We";
+			p2 = "We";
 		}
 		else
 		{
-			text = (TeamUtility.IsFriendTeamActorId(_1.ActorId) ? "Friend" : "Enemy");
+			p2 = (TeamUtility.IsFriendTeamActorId(p1.ActorId) ? "Friend" : "Enemy");
 		}
-		m_headGroupState.SetToUIStateExtra(text);
-		m_bloodBar.value = (float)_1.Hp * 1f / (float)_1.MaxHp;
-		m_bloodText.text = $"{_1.Hp}/{_1.MaxHp}";
-		m_shieldBar.SetActiveSafely(_1._0024Rtb());
-		m_shieldBar.value = ((_1.MaxShield == 0) ? 0f : ((float)_1.Shield * 1f / (float)_1.MaxShield));
-		BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, _1.Shield, _1.ShieldLifeTime);
-		m_shieldTextValue.text = $"{_1.Shield}/{_1.MaxShield}";
-		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
+		m_headGroupState.SetToUIStateExtra(p2);
+		m_bloodBar.value = (float)p1.Hp * 1f / (float)p1.MaxHp;
+		m_bloodText.text = $"{p1.Hp}/{p1.MaxHp}";
+		m_shieldBar.SetActiveSafely(p1._0024zTb());
+		m_shieldBar.value = ((p1.MaxShield == 0) ? 0f : ((float)p1.Shield * 1f / (float)p1.MaxShield));
+		BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, p1.Shield, p1.ShieldLifeTime);
+		m_shieldTextValue.text = $"{p1.Shield}/{p1.MaxShield}";
+		ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
 		if (m_shiBar != null)
 		{
-			m_shiBar.SetActiveSafely(_1.CareerType == CareerType.CareerType_Rider);
+			m_shiBar.SetActiveSafely(p1.CareerType == CareerType.CareerType_Rider);
 			if (m_shiBar.gameObject.activeSelf)
 			{
-				m_shiBar.value = (float)_1.RiderShi * 1f / (float)ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(_1.CharacterId);
+				m_shiBar.value = (float)p1.RiderShi * 1f / (float)ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(p1.CharacterId);
 			}
 		}
-		if (!_1._0024Ztb())
+		if (!p1._0024hub())
 		{
-			m_beastActionPointBar.SetActiveSafely(_1: false);
+			m_beastActionPointBar.SetActiveSafely(p2: false);
 			return;
 		}
-		m_beastActionPointBar.SetActiveSafely(_1: true);
-		m_beastActionPointBar.value = (float)_1._0024zTb() * 1f / (float)_1._0024ZTb();
-		m_beastActionPointText.text = $"{_1._0024zTb()}/{_1._0024ZTb()}";
+		m_beastActionPointBar.SetActiveSafely(p2: true);
+		m_beastActionPointBar.value = (float)p1._0024GUb() * 1f / (float)p1._0024hUb();
+		m_beastActionPointText.text = $"{p1._0024GUb()}/{p1._0024hUb()}";
 	}
 
 	private void OnBufDetailClick()
 	{
 		if (m_buffs.Count > 0)
 		{
-			BattleBuffInfoGroupUITask.ShowBuffList(m_buffs, _1: false);
+			BattleBuffInfoGroupUITask.ShowBuffList(m_buffs, p2: false);
 		}
 	}
 
@@ -175,7 +175,7 @@ public class BattleActorUIController : UIControllerBase
 		m_buffs.Clear();
 		foreach (BattleBuffItemUIController bufItem in m_bufItems)
 		{
-			bufItem.SetActiveSafely(_1: false);
+			bufItem.SetActiveSafely(p2: false);
 		}
 		if (m_actorInfo.Bufs == null || m_actorInfo.Bufs.Count == 0)
 		{
@@ -214,7 +214,7 @@ public class BattleActorUIController : UIControllerBase
 				battleBuffItemUIController = m_bufItems.get_Item(i);
 			}
 			battleBuffItemUIController.SetInfo(m_buffs.get_Item(i));
-			battleBuffItemUIController.SetActiveSafely(_1: true);
+			battleBuffItemUIController.SetActiveSafely(p2: true);
 		}
 	}
 }

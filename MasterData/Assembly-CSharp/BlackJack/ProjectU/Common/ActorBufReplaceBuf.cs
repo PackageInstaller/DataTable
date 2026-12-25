@@ -22,143 +22,143 @@ public abstract class ActorBufReplaceBuf : ActorBufTriggerable
 		}
 	}
 
-	protected ActorBufReplaceBuf(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufReplaceBuf(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		if (_0024Or() == 0)
+		if (_0024Pr() == 0)
 		{
 			m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner);
 		}
 		else
 		{
-			m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollector(this, _0024pr(), _0024Pr());
+			m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollector(this, _0024qr(), _0024Qr());
 		}
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		_0024Nr();
+		m_bufEffectTargetsCollector._0024plC();
+		_0024Or();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024qr());
+		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024rr());
 		if (configDataBufCategorySetInfo == null)
 		{
-			DebugUtility._0024rdb($"UnValid BuffCategory:ID:{m_confInfo.ID} Cat:{_0024qr()}");
+			DebugUtility._0024WDb($"UnValid BuffCategory:ID:{m_confInfo.ID} Cat:{_0024rr()}");
 			return;
 		}
-		ConfigDataBufRandomGroupInfo bufRandomGroup = ConfigDataLoader.Instance.GetConfigDataBufRandomGroupInfo(_0024rr());
+		ConfigDataBufRandomGroupInfo bufRandomGroup = ConfigDataLoader.Instance.GetConfigDataBufRandomGroupInfo(_0024sr());
 		if (bufRandomGroup == null)
 		{
-			DebugUtility._0024rdb($"UnValid BuffRandomSet:ID:{m_confInfo.ID} Cat:{_0024rr()}");
+			DebugUtility._0024WDb($"UnValid BuffRandomSet:ID:{m_confInfo.ID} Cat:{_0024sr()}");
 		}
-		int num = _0024Qr();
-		if (_0024tr())
+		int num = _0024Rr();
+		if (_0024ur())
 		{
 			num *= _0024xK();
 		}
-		foreach (BattleActorBase item in _0024JkC())
+		foreach (BattleActorBase item in _0024hlC())
 		{
-			m_owner._0024Cab();
-			int num2 = ActorBufTriggerHelper._0024zu(item, configDataBufCategorySetInfo.Categories, num, _1: false, null, _1: true);
+			m_owner._0024hAb();
+			int num2 = ActorBufTriggerHelper._0024AU(item, configDataBufCategorySetInfo.Categories, num, p4: false, null, p6: true);
 			if (num2 > 0 && bufRandomGroup != null)
 			{
 				if (ReplaceCanDuplicate)
 				{
 					for (int i = 0; i < num2; i++)
 					{
-						int num3 = SelectByWeight._0024uf((int num6) => (bufRandomGroup.BufRandomItemList.Count > num6) ? bufRandomGroup.BufRandomItemList.get_Item(num6).Value : (-1), (int num6) => ((IBattleActorCompOwner)m_owner)._0024qsC()._0024Pfd(num6));
+						int num3 = SelectByWeight._0024uf((int p1) => (bufRandomGroup.BufRandomItemList.Count > p1) ? bufRandomGroup.BufRandomItemList.get_Item(p1).Value : (-1), (int p1) => ((IBattleActorCompOwner)m_owner)._0024OtC()._0024Rgd(p1));
 						if (num3 < 0)
 						{
 							break;
 						}
-						item._0024EGC(bufRandomGroup.BufRandomItemList.get_Item(num3).Id, 1, -1, BufSrcType.BuffApply, _0024Rr(), null, null, null);
+						item._0024AHC(bufRandomGroup.BufRandomItemList.get_Item(num3).Id, 1, -1, BufSrcType.BuffApply, _0024Sr(), null, null, null);
 					}
 				}
 				else
 				{
 					List<int> list = new List<int>();
-					SelectByWeight._0024Uf((int num6) => (bufRandomGroup.BufRandomItemList.Count > num6) ? bufRandomGroup.BufRandomItemList.get_Item(num6).Value : (-1), num2, (int num6) => ((IBattleActorCompOwner)m_owner)._0024qsC()._0024Pfd(num6), list);
+					SelectByWeight._0024Uf((int p1) => (bufRandomGroup.BufRandomItemList.Count > p1) ? bufRandomGroup.BufRandomItemList.get_Item(p1).Value : (-1), num2, (int p1) => ((IBattleActorCompOwner)m_owner)._0024OtC()._0024Rgd(p1), list);
 					for (int num4 = 0; num4 < list.Count; num4++)
 					{
-						item._0024EGC(bufRandomGroup.BufRandomItemList.get_Item(list.get_Item(num4)).Id, 1, -1, BufSrcType.BuffApply, _0024Rr(), null, null, null);
-						m_owner._0024Cab();
+						item._0024AHC(bufRandomGroup.BufRandomItemList.get_Item(list.get_Item(num4)).Id, 1, -1, BufSrcType.BuffApply, _0024Sr(), null, null, null);
+						m_owner._0024hAb();
 					}
 				}
-				_0024or(item, num2);
+				_0024pr(item, num2);
 			}
 			if (num2 > 0 && BuffIdToMe > 0)
 			{
 				for (int num5 = 0; num5 < num2; num5++)
 				{
-					m_owner._0024EGC(BuffIdToMe, 1, -1, BufSrcType.BuffApply, m_owner, null, null, null);
+					m_owner._0024AHC(BuffIdToMe, 1, -1, BufSrcType.BuffApply, m_owner, null, null, null);
 				}
 			}
-			m_owner._0024Cab();
+			m_owner._0024hAb();
 		}
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected void _0024Nr()
+	protected void _0024Or()
 	{
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected void _0024or(BattleActorBase _1, int _1)
+	protected void _0024pr(BattleActorBase p1, int p2)
 	{
-		int num = _0024Qr();
-		if (_1 >= num && _0024sr() != 0)
+		int num = _0024Rr();
+		if (p2 >= num && _0024tr() != 0)
 		{
-			_1._0024EGC(_0024sr(), _0024Sr(), -1, BufSrcType.BuffApply, _0024al(), null, null, null);
+			p1._0024AHC(_0024tr(), _0024Tr(), -1, BufSrcType.BuffApply, _0024al(), null, null, null);
 		}
-	}
-
-	protected int _0024Or()
-	{
-		return m_confInfo.FuncParams.get_Item(0);
-	}
-
-	protected int _0024pr()
-	{
-		return m_confInfo.FuncParams.get_Item(1);
 	}
 
 	protected int _0024Pr()
 	{
-		return m_confInfo.FuncParams.get_Item(2);
+		return m_confInfo.FuncParams.get_Item(0);
 	}
 
 	protected int _0024qr()
 	{
-		return m_confInfo.FuncParams.get_Item(3);
+		return m_confInfo.FuncParams.get_Item(1);
 	}
 
 	protected int _0024Qr()
 	{
-		return m_confInfo.FuncParams.get_Item(4);
+		return m_confInfo.FuncParams.get_Item(2);
 	}
 
 	protected int _0024rr()
 	{
+		return m_confInfo.FuncParams.get_Item(3);
+	}
+
+	protected int _0024Rr()
+	{
+		return m_confInfo.FuncParams.get_Item(4);
+	}
+
+	protected int _0024sr()
+	{
 		return m_confInfo.FuncParams.get_Item(5);
 	}
 
-	protected BattleActorChar _0024Rr()
+	protected BattleActorChar _0024Sr()
 	{
 		if (m_confInfo.FuncParams.Count > 8 && m_confInfo.FuncParams.get_Item(8) != 0)
 		{
@@ -167,7 +167,7 @@ public abstract class ActorBufReplaceBuf : ActorBufTriggerable
 		return m_owner;
 	}
 
-	protected int _0024sr()
+	protected int _0024tr()
 	{
 		if (m_confInfo.FuncParams.Count <= 9)
 		{
@@ -176,7 +176,7 @@ public abstract class ActorBufReplaceBuf : ActorBufTriggerable
 		return m_confInfo.FuncParams.get_Item(9);
 	}
 
-	protected int _0024Sr()
+	protected int _0024Tr()
 	{
 		if (m_confInfo.FuncParams.Count <= 10)
 		{
@@ -185,7 +185,7 @@ public abstract class ActorBufReplaceBuf : ActorBufTriggerable
 		return m_confInfo.FuncParams.get_Item(10);
 	}
 
-	protected bool _0024tr()
+	protected bool _0024ur()
 	{
 		if (m_confInfo.FuncParams.Count > 11)
 		{

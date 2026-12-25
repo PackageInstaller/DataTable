@@ -12,14 +12,14 @@ public class DramaBreak : DramaBase
 
 	private bool mbBreakTimeline;
 
-	public void SetBreakCB(Action<DramaBreak> _1)
+	public void SetBreakCB(Action<DramaBreak> p1)
 	{
-		mBreakCB = _1;
+		mBreakCB = p1;
 	}
 
-	public void SetContinueCB(Action<DramaBreak> _1)
+	public void SetContinueCB(Action<DramaBreak> p1)
 	{
-		mContinueCB = _1;
+		mContinueCB = p1;
 	}
 
 	public void Continue()
@@ -36,23 +36,23 @@ public class DramaBreak : DramaBase
 		}
 	}
 
-	public override bool TryGet(string _1, ref bool _1)
+	public override bool TryGet(string p1, ref bool p2)
 	{
-		if (_1 != null && _1 == "breakTimeline")
+		if (p1 != null && p1 == "breakTimeline")
 		{
-			_1 = mbBreakTimeline;
+			p2 = mbBreakTimeline;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, bool _1)
+	public override void Set(string p1, bool p2)
 	{
-		if (_1 != null && _1 == "breakTimeline")
+		if (p1 != null && p1 == "breakTimeline")
 		{
-			mbBreakTimeline = _1;
+			mbBreakTimeline = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()

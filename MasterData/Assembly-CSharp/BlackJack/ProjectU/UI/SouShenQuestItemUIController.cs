@@ -25,11 +25,11 @@ public class SouShenQuestItemUIController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_titleText;
 
-	public void UpdateView(ConfigDataSouShenQuestInfo _1, int _1, DateTime _1)
+	public void UpdateView(ConfigDataSouShenQuestInfo p1, int p2, DateTime p3)
 	{
-		m_info = _1;
-		m_finishedCount = _1;
-		m_startTime = _1;
+		m_info = p1;
+		m_finishedCount = p2;
+		m_startTime = p3;
 		if (m_refreshCoroutine != null)
 		{
 			StopCoroutine(m_refreshCoroutine);

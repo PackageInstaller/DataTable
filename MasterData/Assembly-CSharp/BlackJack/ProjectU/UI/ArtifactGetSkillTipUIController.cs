@@ -33,25 +33,25 @@ public sealed class ArtifactGetSkillTipUIController : UIControllerBase
 	[AutoBind("./Detail/TextScroll/ViewPort/Content/DscribeText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_dscribeText;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1, int _1)
+	public void UpdateView(int p1, int p2)
 	{
-		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024snD(p1) is StaticActor staticActor))
 		{
 			Debug.LogError("in ShowItem, staticActor is null!");
 			return;
 		}
-		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = staticActor._0024Tld(_1);
-		int num = ((staticActor._0024coC() <= 0) ? 1 : staticActor._0024coC());
-		ConfigDataDivineWeaponEnhanceUnitLevelInfo levelConf = characterDivineWeaponEnhanceUnitInfo.GetLevelConf(num);
-		m_nameText.text = ConfigDataUtils._0024MGb(levelConf.NameStrKey);
-		m_dscribeText.text = ConfigDataUtils._0024MGb(levelConf.DescStrKey);
-		m_valueText.text = UIUtility.GetChineseNumbers(num);
+		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = staticActor._0024Vmd(p2);
+		int p3 = ((staticActor._0024ApC() <= 0) ? 1 : staticActor._0024ApC());
+		ConfigDataDivineWeaponEnhanceUnitLevelInfo levelConf = characterDivineWeaponEnhanceUnitInfo.GetLevelConf(p3);
+		m_nameText.text = ConfigDataUtils._0024Shb(levelConf.NameStrKey);
+		m_dscribeText.text = ConfigDataUtils._0024Shb(levelConf.DescStrKey);
+		m_valueText.text = UIUtility.GetChineseNumbers(p3);
 		m_soulImage.sprite = AssetUtility.GetSprite(levelConf.Icon);
 	}
 

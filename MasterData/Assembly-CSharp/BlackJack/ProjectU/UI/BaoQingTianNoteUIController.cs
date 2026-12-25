@@ -40,26 +40,26 @@ public class BaoQingTianNoteUIController : UIControllerBase
 	{
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public UIProcess GetModeChangeUIProcess(bool _1)
+	public UIProcess GetModeChangeUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_bookStateCtrl, _1 ? "2TO1" : "1TO2", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_bookStateCtrl, p1 ? "2TO1" : "1TO2", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(bool _1)
+	public void UpdatePanel(bool p1)
 	{
-		m_casePanelButtonStateCtrl.SetToUIStateExtra((!_1) ? "Normal" : "Gray");
-		m_personagePanelButtonStateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Gray");
+		m_casePanelButtonStateCtrl.SetToUIStateExtra((!p1) ? "Normal" : "Gray");
+		m_personagePanelButtonStateCtrl.SetToUIStateExtra(p1 ? "Normal" : "Gray");
 		m_casePanelButtonRedPoint.SetActiveSafely(BaoQTUtilty.HasCaseDescRedPoint());
 		m_personagePanelButtonRedPoint.SetActiveSafely(BaoQTUtilty.HasCharacterRedPoint());
 	}
 
-	public void SetBookState(bool _1)
+	public void SetBookState(bool p1)
 	{
-		m_bookStateCtrl.SetToUIStateExtra(_1 ? "Detail1Stay" : "Detail2Stay");
+		m_bookStateCtrl.SetToUIStateExtra(p1 ? "Detail1Stay" : "Detail2Stay");
 	}
 }

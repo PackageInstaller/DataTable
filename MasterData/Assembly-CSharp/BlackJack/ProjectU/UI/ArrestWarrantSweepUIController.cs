@@ -44,12 +44,12 @@ public class ArrestWarrantSweepUIController : UIControllerBase
 		m_cancelBtn.onClick.AddListener(OnCancelBtnClicked);
 	}
 
-	public void UpdateView(ArrestWarrantInfo _1, int _1, int _1)
+	public void UpdateView(ArrestWarrantInfo p1, int p2, int p3)
 	{
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArrestSweepNameFormat);
-		m_titleText.text = string.Format(format, _1.config.TargetName, _1.level);
-		m_lastCountText.text = _1.ToString();
-		m_fullCountText.text = _1.ToString();
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_ArrestSweepNameFormat);
+		m_titleText.text = string.Format(format, p1.config.TargetName, p1.level);
+		m_lastCountText.text = p2.ToString();
+		m_fullCountText.text = p3.ToString();
 	}
 
 	public void PlayShow()
@@ -57,13 +57,13 @@ public class ArrestWarrantSweepUIController : UIControllerBase
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

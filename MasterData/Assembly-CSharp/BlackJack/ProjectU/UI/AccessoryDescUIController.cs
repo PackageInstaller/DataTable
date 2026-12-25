@@ -54,28 +54,28 @@ public class AccessoryDescUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_itemCtrl = CommonItemIconUIController.CreateItemIcon(m_itemDummy.transform, null);
-		m_bGBlackImage.SetActiveSafely(_1: false);
+		m_bGBlackImage.SetActiveSafely(p2: false);
 		m_confirmButton.onClick.AddListener(OnConfirmBtnClick);
 	}
 
-	public void ShowView(InstanceBagItem _1, bool _1, bool _1 = true)
+	public void ShowView(InstanceBagItem p1, bool p2, bool p3 = true)
 	{
-		m_accessoryIns = _1;
-		m_mainStateCtrl.SetToUIStateExtra("Show", false, false);
-		m_stateCtrl.SetToUIStateExtra(_1 ? "ConfirmButton" : "Equiped");
-		if (_1)
+		m_accessoryIns = p1;
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
+		m_stateCtrl.SetToUIStateExtra(p2 ? "ConfirmButton" : "Equiped");
+		if (p2)
 		{
-			m_confirmButtonStateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Gray");
+			m_confirmButtonStateCtrl.SetToUIStateExtra(p3 ? "Normal" : "Gray");
 		}
-		m_recommendButton.SetActiveSafely(_1: false);
-		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataEnchantmentScrollInfo(_1.m_itemId);
+		m_recommendButton.SetActiveSafely(p2: false);
+		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataEnchantmentScrollInfo(p1.m_itemId);
 		if (configDataEnchantmentScrollInfo == null)
 		{
 			return;
 		}
-		m_itemCtrl.SetItemInfo(ItemType.ItemType_EnchantmentScroll, _1.m_itemId, "", _1: false);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.DescStrKey);
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.NameStrKey);
+		m_itemCtrl.SetItemInfo(ItemType.ItemType_EnchantmentScroll, p1.m_itemId, "", p4: false);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataEnchantmentScrollInfo.DescStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataEnchantmentScrollInfo.NameStrKey);
 		if (configDataEnchantmentScrollInfo.Careers.Count > m_iconGroup.childCount)
 		{
 			m_equipGroup.SetToUIStateExtra("All");
@@ -87,10 +87,10 @@ public class AccessoryDescUIController : UIControllerBase
 			Transform child = m_iconGroup.GetChild(i);
 			if (i >= configDataEnchantmentScrollInfo.Careers.Count)
 			{
-				child.SetActiveSafely(_1: false);
+				child.SetActiveSafely(p2: false);
 				continue;
 			}
-			child.SetActiveSafely(_1: true);
+			child.SetActiveSafely(p2: true);
 			Transform child2 = child.GetChild(0);
 			if (child2 == null)
 			{
@@ -108,11 +108,11 @@ public class AccessoryDescUIController : UIControllerBase
 		}
 	}
 
-	public void HideView(bool _1 = true)
+	public void HideView(bool p1 = true)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1, _1: false, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p1, p3: false, (bool flag) =>
 		{
-			m_mainStateCtrl.SetActiveSafely(_1: false);
+			m_mainStateCtrl.SetActiveSafely(p2: false);
 		});
 	}
 

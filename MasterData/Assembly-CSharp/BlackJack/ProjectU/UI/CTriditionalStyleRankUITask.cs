@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CTriditionalStyleRankUITask(string _1) : UITask(typeof(CTriditionalStyleRankUITask).Name)
+public class CTriditionalStyleRankUITask(string p1) : UITask(typeof(CTriditionalStyleRankUITask).Name)
 {
 	public static string ParamKey_EntryId = "EntryId";
 
@@ -56,49 +56,49 @@ public class CTriditionalStyleRankUITask(string _1) : UITask(typeof(CTriditional
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, int _1, int _1 = 1, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, int p2, int p3 = 1, Action<bool> p4 = null, Action<bool> p5 = null)
 	{
-		if (!m_heroCountList.Contains(_1))
+		if (!m_heroCountList.Contains(p3))
 		{
-			_1 = m_heroCountList.get_Item(0);
+			p3 = m_heroCountList.get_Item(0);
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CTriditionalStyleRankUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CTriditionalStyleRankUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_EntryId, p2);
 		uIIntentReturnable.SetParam(ParamKey_RankingType, RankingListType.RankingListType_CTriditionalStyleExt);
-		uIIntentReturnable.SetParam(ParamKey_RankingParam, _1);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+		uIIntentReturnable.SetParam(ParamKey_RankingParam, p3);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p4, p3: true, p5);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			int structParam = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 			RankingListType structParam2 = uIIntentCustom.GetStructParam<RankingListType>(ParamKey_RankingType);
 			int extRankParam = CTriditionalStyleUtil.GetExtRankParam(structParam, uIIntentCustom.GetStructParam<int>(ParamKey_RankingParam));
-			if (_1 != null)
+			if (p2 != null)
 			{
-				CommonActivityRankUITask.SendRankingListReq(structParam2, extRankParam, _1);
+				CommonActivityRankUITask.SendRankingListReq(structParam2, extRankParam, p2);
 			}
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -155,8 +155,8 @@ public class CTriditionalStyleRankUITask(string _1) : UITask(typeof(CTriditional
 				m_index = 0;
 			}
 		}
-		string text = RankingListHelper._0024Ykb(m_rankingListType, m_rankKeyList.get_Item(m_index));
-		m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+		string p = RankingListHelper._0024Elb(m_rankingListType, m_rankKeyList.get_Item(m_index));
+		m_rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p);
 	}
 
 	protected override void UpdateView()
@@ -172,7 +172,7 @@ public class CTriditionalStyleRankUITask(string _1) : UITask(typeof(CTriditional
 		}
 	}
 
-	private void OnRewardButtonClick(UIControllerBase _1)
+	private void OnRewardButtonClick(UIControllerBase p1)
 	{
 		ConfigDataCTriditionalStyleEntryExtInfo configDataCTriditionalStyleEntryExtInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleEntryExtInfo(m_entryId);
 		if (configDataCTriditionalStyleEntryExtInfo != null)
@@ -190,19 +190,19 @@ public class CTriditionalStyleRankUITask(string _1) : UITask(typeof(CTriditional
 		});
 	}
 
-	private void OnRankLevelChange(int _1)
+	private void OnRankLevelChange(int p1)
 	{
-		if (m_index != _1)
+		if (m_index != p1)
 		{
-			m_index = _1;
+			m_index = p1;
 			RefreshPanel();
 		}
 	}
 
-	private void OnFormationButtonClick(UserSummary _1, GameObject _1)
+	private void OnFormationButtonClick(UserSummary p1, GameObject p2)
 	{
-		CTriditionalStyleExtCompletedInfoQueryNetTask queryNetTask = new CTriditionalStyleExtCompletedInfoQueryNetTask(_1.UserId, m_entryId, CTriditionalStyleUtil.GetExtRankHeroCountFormParam(m_entryId, m_rankKeyList.get_Item(m_index)));
-		queryNetTask.Send(delegate
+		CTriditionalStyleExtCompletedInfoQueryNetTask queryNetTask = new CTriditionalStyleExtCompletedInfoQueryNetTask(p1.UserId, m_entryId, CTriditionalStyleUtil.GetExtRankHeroCountFormParam(m_entryId, m_rankKeyList.get_Item(m_index)));
+		queryNetTask.Send((CTriditionalStyleExtCompletedInfoQueryNetTask cTriditionalStyleExtCompletedInfoQueryNetTask) =>
 		{
 			if (queryNetTask.Result != 0)
 			{
@@ -210,7 +210,7 @@ public class CTriditionalStyleRankUITask(string _1) : UITask(typeof(CTriditional
 			}
 			else if (queryNetTask.CompletedInfo != null && queryNetTask.CompletedInfo.CharInfos != null)
 			{
-				m_mainCtrl.ShowLevelPass(_1, queryNetTask.CompletedInfo.CharInfos, _1);
+				m_mainCtrl.ShowLevelPass(p1, queryNetTask.CompletedInfo.CharInfos, p2);
 			}
 			else
 			{
@@ -219,17 +219,17 @@ public class CTriditionalStyleRankUITask(string _1) : UITask(typeof(CTriditional
 		});
 	}
 
-	private void OnPassHeroIconClick(UserSummary _1, CharSimpleInfo _1)
+	private void OnPassHeroIconClick(UserSummary p1, CharSimpleInfo p2)
 	{
-		CharacterSinlgeDetailUITask.StartUITask(_1, _1.CharacterShowSwitchState, false);
+		CharacterSinlgeDetailUITask.StartUITask(p2, p1.CharacterShowSwitchState, p3: false);
 	}
 
-	private void OnRankingListItemClick(UserSummary _1, GameObject _1)
+	private void OnRankingListItemClick(UserSummary p1, GameObject p2)
 	{
 		Debug.Log("CTriditionalStyleRankUITask.OnRankingListItemClick");
-		if (_1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
+		if (p1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && p1 != null && !(p1.UserId == projectUPlayerContext.GamePlayer._0024qkD()))
 		{
-			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, _1.transform.position, PostionType.Left, m_currIntent);
+			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(p1, p2.transform.position, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)
 			{
 				playerSimpleInfoUITask.EventOnClose += PlayerSimpleInfoUITask_OnClose;
@@ -238,34 +238,34 @@ public class CTriditionalStyleRankUITask(string _1) : UITask(typeof(CTriditional
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
-		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, p2.UserId);
 	}
 
 	private void RefreshPanel()
 	{
-		CommonActivityRankUITask.SendRankingListReq(m_rankingListType, m_rankKeyList.get_Item(m_index), (bool flag) =>
+		CommonActivityRankUITask.SendRankingListReq(m_rankingListType, m_rankKeyList.get_Item(m_index), (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				StartUpdatePipeLine();
 			}
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 			m_rankingListType = uIIntentCustom.GetStructParam<RankingListType>(ParamKey_RankingType);

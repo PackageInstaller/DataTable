@@ -6,31 +6,31 @@ namespace BlackJack.ProjectU.Common;
 public class AbysslChallengeBattleResult
 {
 	[CompilerGenerated]
-	private int _0024jX;
+	private int _0024ZX;
 
 	[CompilerGenerated]
-	private bool _0024JX;
+	private bool _0024ay;
 
 	[CompilerGenerated]
-	private List<BagItem> _0024kX;
+	private List<BagItem> _0024Ay;
 
 	[CompilerGenerated]
-	private long _0024KX;
+	private long _0024by;
 
 	[CompilerGenerated]
-	private BattleResultStatInfo _0024lX;
+	private BattleResultStatInfo _0024By;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024jX;
+			return _0024ZX;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jX = value;
+			_0024ZX = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class AbysslChallengeBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024JX;
+			return _0024ay;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JX = value;
+			_0024ay = value;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class AbysslChallengeBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024kX;
+			return _0024Ay;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kX = value;
+			_0024Ay = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class AbysslChallengeBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024KX;
+			return _0024by;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KX = value;
+			_0024by = value;
 		}
 	}
 
@@ -81,12 +81,12 @@ public class AbysslChallengeBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024lX;
+			return _0024By;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lX = value;
+			_0024By = value;
 		}
 	}
 }

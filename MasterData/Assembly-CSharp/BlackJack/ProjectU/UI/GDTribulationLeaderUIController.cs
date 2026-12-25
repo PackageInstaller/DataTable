@@ -50,25 +50,25 @@ public class GDTribulationLeaderUIController : UIControllerBase
 
 	public event Action<int> EventOnLeaderClick;
 
-	public void UpdatePanel(int _1, List<int> _1, int _1, int _1)
+	public void UpdatePanel(int p1, List<int> p2, int p3, int p4)
 	{
-		m_entryId = _1;
-		m_currentLeaderId = _1;
-		m_selectedLeaderId = _1;
-		UpdateLeaderList(_1);
+		m_entryId = p1;
+		m_currentLeaderId = p3;
+		m_selectedLeaderId = p4;
+		UpdateLeaderList(p2);
 		UpdateSelectedLeader();
-		bool grayState = !GameStaticVar.gamePlayer._0024EUD(m_entryId, m_selectedLeaderId, out var _);
+		bool grayState = !GameStaticVar.gamePlayer._0024GVD(m_entryId, m_selectedLeaderId, out var _);
 		m_changeButtonGray.SetGrayState(grayState);
 	}
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
 		if (m_mainStateCtrl == null)
 		{
 			return null;
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true);
-		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_windowStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
+		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_windowStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo, uIPlayingEffectInfo2);
 	}
 
@@ -77,7 +77,7 @@ public class GDTribulationLeaderUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		if (m_leaderItemTemplate != null)
 		{
-			m_leaderItemTemplate.SetActiveSafely(_1: false);
+			m_leaderItemTemplate.SetActiveSafely(p2: false);
 			m_leaderItemPool.Setup(m_leaderItemTemplate, (m_leaderContent != null) ? m_leaderContent : gameObject);
 		}
 		m_skillItemCtrls.Clear();
@@ -87,47 +87,47 @@ public class GDTribulationLeaderUIController : UIControllerBase
 		m_skillItemCtrls.Add(item2);
 	}
 
-	private void UpdateLeaderList(List<int> _1)
+	private void UpdateLeaderList(List<int> p1)
 	{
-		if (_1 == null || m_leaderItemTemplate == null)
+		if (p1 == null || m_leaderItemTemplate == null)
 		{
 			m_leaderItemPool.DeactiveFrom(0);
 			return;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
 			GDTribulationLeaderListItemUIController gDTribulationLeaderListItemUIController = m_leaderItemPool.Refresh(i, out var _, m_leaderContent);
 			if (!(gDTribulationLeaderListItemUIController == null))
 			{
 				gDTribulationLeaderListItemUIController.EventOnClick = OnLeaderItemClick;
-				gDTribulationLeaderListItemUIController.UpdateItem(m_entryId, _1.get_Item(i), _1.get_Item(i) == m_selectedLeaderId, _1.get_Item(i) == m_currentLeaderId);
+				gDTribulationLeaderListItemUIController.UpdateItem(m_entryId, p1.get_Item(i), p1.get_Item(i) == m_selectedLeaderId, p1.get_Item(i) == m_currentLeaderId);
 			}
 		}
-		m_leaderItemPool.DeactiveFrom(_1.Count);
+		m_leaderItemPool.DeactiveFrom(p1.Count);
 	}
 
 	private void UpdateSelectedLeader()
 	{
 		ConfigDataGDTribulationLeaderInfo configDataGDTribulationLeaderInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLeaderInfo(m_selectedLeaderId);
-		int num = ((configDataGDTribulationLeaderInfo != null && configDataGDTribulationLeaderInfo.CharId > 0) ? configDataGDTribulationLeaderInfo.CharId : m_selectedLeaderId);
-		ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
+		int p = ((configDataGDTribulationLeaderInfo != null && configDataGDTribulationLeaderInfo.CharId > 0) ? configDataGDTribulationLeaderInfo.CharId : m_selectedLeaderId);
+		ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p);
 		UpdateSkillList(configDataGDTribulationLeaderInfo);
 	}
 
-	private void UpdateSkillList(ConfigDataGDTribulationLeaderInfo _1)
+	private void UpdateSkillList(ConfigDataGDTribulationLeaderInfo p1)
 	{
-		for (int i = 0; i < _1.SkillIds.Count && i < m_skillItemCtrls.Count; i++)
+		for (int i = 0; i < p1.SkillIds.Count && i < m_skillItemCtrls.Count; i++)
 		{
-			m_skillItemCtrls.get_Item(i).UpdateItem(_1.SkillIds.get_Item(i));
+			m_skillItemCtrls.get_Item(i).UpdateItem(p1.SkillIds.get_Item(i));
 		}
-		for (int j = _1.SkillIds.Count; j < m_skillItemCtrls.Count; j++)
+		for (int j = p1.SkillIds.Count; j < m_skillItemCtrls.Count; j++)
 		{
 			m_skillItemCtrls.get_Item(j).UpdateItem(0);
 		}
 	}
 
-	private void OnLeaderItemClick(int _1)
+	private void OnLeaderItemClick(int p1)
 	{
-		EventOnLeaderClick?.Invoke(_1);
+		EventOnLeaderClick?.Invoke(p1);
 	}
 }

@@ -11,11 +11,11 @@ public class SBSectHuanShouCrystalStrengthenReqNetTask : PeakArenaNetTaskBase<SB
 
 	public List<ItemInfo> useItems { get; private set; }
 
-	public SBSectHuanShouCrystalStrengthenReqNetTask(long _1, int _1, List<ItemInfo> _1)
+	public SBSectHuanShouCrystalStrengthenReqNetTask(long p1, int p2, List<ItemInfo> p3)
 	{
-		crystalInstanceId = _1;
-		currExp = _1;
-		useItems = _1;
+		crystalInstanceId = p1;
+		currExp = p2;
+		useItems = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -35,9 +35,9 @@ public class SBSectHuanShouCrystalStrengthenReqNetTask : PeakArenaNetTaskBase<SB
 		m_playerContext.EventOnSBSectHuanShouCrystalStrengthenAck -= OnReqStrengthenAck;
 	}
 
-	private void OnReqStrengthenAck(int _1, long _1, int _1)
+	private void OnReqStrengthenAck(int p1, long p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

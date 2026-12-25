@@ -245,7 +245,7 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 		}
 	}
 
-	public string EventDesc => ConfigDataUtils._0024MGb(EventDescStrKey);
+	public string EventDesc => ConfigDataUtils._0024Shb(EventDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string EffectDescStrKey
@@ -260,22 +260,22 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024Shb(EffectDescStrKey);
 
-	public static void RegistInfo(ConfigDataCelebrifyStoryEventInfo _1)
+	public static void RegistInfo(ConfigDataCelebrifyStoryEventInfo p1)
 	{
-		if (!s_groupInfos.TryGetValue(_1.EntryGroupId, out var value))
+		if (!s_groupInfos.TryGetValue(p1.EntryGroupId, out var value))
 		{
 			value = new List<ConfigDataCelebrifyStoryEventInfo>();
-			s_groupInfos.set_Item(_1.EntryGroupId, value);
+			s_groupInfos.set_Item(p1.EntryGroupId, value);
 		}
-		value.Add(_1);
+		value.Add(p1);
 		value.Sort((ConfigDataCelebrifyStoryEventInfo configDataCelebrifyStoryEventInfo, ConfigDataCelebrifyStoryEventInfo configDataCelebrifyStoryEventInfo2) => configDataCelebrifyStoryEventInfo.ID - configDataCelebrifyStoryEventInfo2.ID);
 	}
 
-	public static List<ConfigDataCelebrifyStoryEventInfo> GetAllByGroup(int _1)
+	public static List<ConfigDataCelebrifyStoryEventInfo> GetAllByGroup(int p1)
 	{
-		if (!s_groupInfos.TryGetValue(_1, out var value))
+		if (!s_groupInfos.TryGetValue(p1, out var value))
 		{
 			return new List<ConfigDataCelebrifyStoryEventInfo>();
 		}
@@ -288,26 +288,26 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCelebrifyStoryEventInfo(ConfigDataCelebrifyStoryEventInfo _1)
+	public ConfigDataCelebrifyStoryEventInfo(ConfigDataCelebrifyStoryEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EntryGroupId_ = _1.EntryGroupId_;
-		RateGroupIds_ = _1.RateGroupIds_.Clone();
-		TriggeOnce_ = _1.TriggeOnce_;
-		PreConditionIds_ = _1.PreConditionIds_.Clone();
-		AgeRanges_ = _1.AgeRanges_.Clone();
-		EventRateBase_ = _1.EventRateBase_;
-		KeepAge_ = _1.KeepAge_;
-		IsEffectOr_ = _1.IsEffectOr_;
-		EffectIds_ = _1.EffectIds_.Clone();
-		ShowAtResult_ = _1.ShowAtResult_;
-		Rarity_ = _1.Rarity_;
-		Params_ = _1.Params_.Clone();
-		Sound_ = _1.Sound_;
-		EventDescStrKey_ = _1.EventDescStrKey_;
-		EffectDescStrKey_ = _1.EffectDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EntryGroupId_ = p1.EntryGroupId_;
+		RateGroupIds_ = p1.RateGroupIds_.Clone();
+		TriggeOnce_ = p1.TriggeOnce_;
+		PreConditionIds_ = p1.PreConditionIds_.Clone();
+		AgeRanges_ = p1.AgeRanges_.Clone();
+		EventRateBase_ = p1.EventRateBase_;
+		KeepAge_ = p1.KeepAge_;
+		IsEffectOr_ = p1.IsEffectOr_;
+		EffectIds_ = p1.EffectIds_.Clone();
+		ShowAtResult_ = p1.ShowAtResult_;
+		Rarity_ = p1.Rarity_;
+		Params_ = p1.Params_.Clone();
+		Sound_ = p1.Sound_;
+		EventDescStrKey_ = p1.EventDescStrKey_;
+		EffectDescStrKey_ = p1.EffectDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -317,87 +317,87 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCelebrifyStoryEventInfo);
+		return Equals(p1 as ConfigDataCelebrifyStoryEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCelebrifyStoryEventInfo _1)
+	public bool Equals(ConfigDataCelebrifyStoryEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EntryGroupId != _1.EntryGroupId)
+		if (EntryGroupId != p1.EntryGroupId)
 		{
 			return false;
 		}
-		if (!RateGroupIds_.Equals(_1.RateGroupIds_))
+		if (!RateGroupIds_.Equals(p1.RateGroupIds_))
 		{
 			return false;
 		}
-		if (TriggeOnce != _1.TriggeOnce)
+		if (TriggeOnce != p1.TriggeOnce)
 		{
 			return false;
 		}
-		if (!PreConditionIds_.Equals(_1.PreConditionIds_))
+		if (!PreConditionIds_.Equals(p1.PreConditionIds_))
 		{
 			return false;
 		}
-		if (!AgeRanges_.Equals(_1.AgeRanges_))
+		if (!AgeRanges_.Equals(p1.AgeRanges_))
 		{
 			return false;
 		}
-		if (EventRateBase != _1.EventRateBase)
+		if (EventRateBase != p1.EventRateBase)
 		{
 			return false;
 		}
-		if (KeepAge != _1.KeepAge)
+		if (KeepAge != p1.KeepAge)
 		{
 			return false;
 		}
-		if (IsEffectOr != _1.IsEffectOr)
+		if (IsEffectOr != p1.IsEffectOr)
 		{
 			return false;
 		}
-		if (!EffectIds_.Equals(_1.EffectIds_))
+		if (!EffectIds_.Equals(p1.EffectIds_))
 		{
 			return false;
 		}
-		if (ShowAtResult != _1.ShowAtResult)
+		if (ShowAtResult != p1.ShowAtResult)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (!Params_.Equals(_1.Params_))
+		if (!Params_.Equals(p1.Params_))
 		{
 			return false;
 		}
-		if (Sound != _1.Sound)
+		if (Sound != p1.Sound)
 		{
 			return false;
 		}
-		if (EventDescStrKey != _1.EventDescStrKey)
+		if (EventDescStrKey != p1.EventDescStrKey)
 		{
 			return false;
 		}
-		if (EffectDescStrKey != _1.EffectDescStrKey)
+		if (EffectDescStrKey != p1.EffectDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -467,71 +467,71 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EntryGroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EntryGroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EntryGroupId);
 		}
-		RateGroupIds_.WriteTo(_1, _repeated_RateGroupIds_codec);
+		RateGroupIds_.WriteTo(p1, _repeated_RateGroupIds_codec);
 		if (TriggeOnce)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(TriggeOnce);
+			p1.WriteRawTag(40);
+			p1.WriteBool(TriggeOnce);
 		}
-		PreConditionIds_.WriteTo(_1, _repeated_PreConditionIds_codec);
-		AgeRanges_.WriteTo(_1, _repeated_AgeRanges_codec);
+		PreConditionIds_.WriteTo(p1, _repeated_PreConditionIds_codec);
+		AgeRanges_.WriteTo(p1, _repeated_AgeRanges_codec);
 		if (EventRateBase != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(EventRateBase);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(EventRateBase);
 		}
 		if (KeepAge != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(KeepAge);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(KeepAge);
 		}
 		if (IsEffectOr)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteBool(IsEffectOr);
+			p1.WriteRawTag(80);
+			p1.WriteBool(IsEffectOr);
 		}
-		EffectIds_.WriteTo(_1, _repeated_EffectIds_codec);
+		EffectIds_.WriteTo(p1, _repeated_EffectIds_codec);
 		if (ShowAtResult)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteBool(ShowAtResult);
+			p1.WriteRawTag(96);
+			p1.WriteBool(ShowAtResult);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(104);
+			p1.WriteEnum((int)Rarity);
 		}
-		Params_.WriteTo(_1, _repeated_Params_codec);
+		Params_.WriteTo(p1, _repeated_Params_codec);
 		if (Sound != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(Sound);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(Sound);
 		}
 		if (EventDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(EventDescStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(EventDescStrKey);
 		}
 		if (EffectDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(EffectDescStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(EffectDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -596,24 +596,24 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCelebrifyStoryEventInfo _1)
+	public void MergeFrom(ConfigDataCelebrifyStoryEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.EntryGroupId != 0)
+		if (p1.EntryGroupId != 0)
 		{
-			EntryGroupId = _1.EntryGroupId;
+			EntryGroupId = p1.EntryGroupId;
 		}
 		if (RateGroupIds_ == CommonFields.DefaultInts)
 		{
 			RateGroupIds_ = CommonFields.TempInts;
-			RateGroupIds_.Add(_1.RateGroupIds_);
+			RateGroupIds_.Add(p1.RateGroupIds_);
 			if (RateGroupIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -625,16 +625,16 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 		}
 		else
 		{
-			RateGroupIds_.Add(_1.RateGroupIds_);
+			RateGroupIds_.Add(p1.RateGroupIds_);
 		}
-		if (_1.TriggeOnce)
+		if (p1.TriggeOnce)
 		{
-			TriggeOnce = _1.TriggeOnce;
+			TriggeOnce = p1.TriggeOnce;
 		}
 		if (PreConditionIds_ == CommonFields.DefaultInts)
 		{
 			PreConditionIds_ = CommonFields.TempInts;
-			PreConditionIds_.Add(_1.PreConditionIds_);
+			PreConditionIds_.Add(p1.PreConditionIds_);
 			if (PreConditionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -646,12 +646,12 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 		}
 		else
 		{
-			PreConditionIds_.Add(_1.PreConditionIds_);
+			PreConditionIds_.Add(p1.PreConditionIds_);
 		}
 		if (AgeRanges_ == CommonFields.DefaultCStoryAgeRangeInfos)
 		{
 			AgeRanges_ = CommonFields.TempCStoryAgeRangeInfos;
-			AgeRanges_.Add(_1.AgeRanges_);
+			AgeRanges_.Add(p1.AgeRanges_);
 			if (AgeRanges_.Count != 0)
 			{
 				CommonFields.TempCStoryAgeRangeInfos = new RepeatedField<CStoryAgeRangeInfo>();
@@ -663,24 +663,24 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 		}
 		else
 		{
-			AgeRanges_.Add(_1.AgeRanges_);
+			AgeRanges_.Add(p1.AgeRanges_);
 		}
-		if (_1.EventRateBase != 0)
+		if (p1.EventRateBase != 0)
 		{
-			EventRateBase = _1.EventRateBase;
+			EventRateBase = p1.EventRateBase;
 		}
-		if (_1.KeepAge != 0)
+		if (p1.KeepAge != 0)
 		{
-			KeepAge = _1.KeepAge;
+			KeepAge = p1.KeepAge;
 		}
-		if (_1.IsEffectOr)
+		if (p1.IsEffectOr)
 		{
-			IsEffectOr = _1.IsEffectOr;
+			IsEffectOr = p1.IsEffectOr;
 		}
 		if (EffectIds_ == CommonFields.DefaultInts)
 		{
 			EffectIds_ = CommonFields.TempInts;
-			EffectIds_.Add(_1.EffectIds_);
+			EffectIds_.Add(p1.EffectIds_);
 			if (EffectIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -692,20 +692,20 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 		}
 		else
 		{
-			EffectIds_.Add(_1.EffectIds_);
+			EffectIds_.Add(p1.EffectIds_);
 		}
-		if (_1.ShowAtResult)
+		if (p1.ShowAtResult)
 		{
-			ShowAtResult = _1.ShowAtResult;
+			ShowAtResult = p1.ShowAtResult;
 		}
-		if (_1.Rarity != Rarity.Rarity_None)
+		if (p1.Rarity != Rarity.Rarity_None)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
 		if (Params_ == CommonFields.DefaultInts)
 		{
 			Params_ = CommonFields.TempInts;
-			Params_.Add(_1.Params_);
+			Params_.Add(p1.Params_);
 			if (Params_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -717,46 +717,46 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 		}
 		else
 		{
-			Params_.Add(_1.Params_);
+			Params_.Add(p1.Params_);
 		}
-		if (_1.Sound != 0)
+		if (p1.Sound != 0)
 		{
-			Sound = _1.Sound;
+			Sound = p1.Sound;
 		}
-		if (_1.EventDescStrKey.Length != 0)
+		if (p1.EventDescStrKey.Length != 0)
 		{
-			EventDescStrKey = _1.EventDescStrKey;
+			EventDescStrKey = p1.EventDescStrKey;
 		}
-		if (_1.EffectDescStrKey.Length != 0)
+		if (p1.EffectDescStrKey.Length != 0)
 		{
-			EffectDescStrKey = _1.EffectDescStrKey;
+			EffectDescStrKey = p1.EffectDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EntryGroupId = _1.ReadInt32();
+				EntryGroupId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (RateGroupIds_ == CommonFields.DefaultInts)
 				{
 					RateGroupIds_ = CommonFields.TempInts;
-					RateGroupIds_.AddEntriesFrom(_1, _repeated_RateGroupIds_codec);
+					RateGroupIds_.AddEntriesFrom(p1, _repeated_RateGroupIds_codec);
 					if (RateGroupIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -768,18 +768,18 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 				}
 				else
 				{
-					RateGroupIds_.AddEntriesFrom(_1, _repeated_RateGroupIds_codec);
+					RateGroupIds_.AddEntriesFrom(p1, _repeated_RateGroupIds_codec);
 				}
 				break;
 			case 40u:
-				TriggeOnce = _1.ReadBool();
+				TriggeOnce = p1.ReadBool();
 				break;
 			case 48u:
 			case 50u:
 				if (PreConditionIds_ == CommonFields.DefaultInts)
 				{
 					PreConditionIds_ = CommonFields.TempInts;
-					PreConditionIds_.AddEntriesFrom(_1, _repeated_PreConditionIds_codec);
+					PreConditionIds_.AddEntriesFrom(p1, _repeated_PreConditionIds_codec);
 					if (PreConditionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -791,14 +791,14 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 				}
 				else
 				{
-					PreConditionIds_.AddEntriesFrom(_1, _repeated_PreConditionIds_codec);
+					PreConditionIds_.AddEntriesFrom(p1, _repeated_PreConditionIds_codec);
 				}
 				break;
 			case 58u:
 				if (AgeRanges_ == CommonFields.DefaultCStoryAgeRangeInfos)
 				{
 					AgeRanges_ = CommonFields.TempCStoryAgeRangeInfos;
-					AgeRanges_.AddEntriesFrom(_1, _repeated_AgeRanges_codec);
+					AgeRanges_.AddEntriesFrom(p1, _repeated_AgeRanges_codec);
 					if (AgeRanges_.Count != 0)
 					{
 						CommonFields.TempCStoryAgeRangeInfos = new RepeatedField<CStoryAgeRangeInfo>();
@@ -810,24 +810,24 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 				}
 				else
 				{
-					AgeRanges_.AddEntriesFrom(_1, _repeated_AgeRanges_codec);
+					AgeRanges_.AddEntriesFrom(p1, _repeated_AgeRanges_codec);
 				}
 				break;
 			case 64u:
-				EventRateBase = _1.ReadInt32();
+				EventRateBase = p1.ReadInt32();
 				break;
 			case 72u:
-				KeepAge = _1.ReadInt32();
+				KeepAge = p1.ReadInt32();
 				break;
 			case 80u:
-				IsEffectOr = _1.ReadBool();
+				IsEffectOr = p1.ReadBool();
 				break;
 			case 88u:
 			case 90u:
 				if (EffectIds_ == CommonFields.DefaultInts)
 				{
 					EffectIds_ = CommonFields.TempInts;
-					EffectIds_.AddEntriesFrom(_1, _repeated_EffectIds_codec);
+					EffectIds_.AddEntriesFrom(p1, _repeated_EffectIds_codec);
 					if (EffectIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -839,21 +839,21 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 				}
 				else
 				{
-					EffectIds_.AddEntriesFrom(_1, _repeated_EffectIds_codec);
+					EffectIds_.AddEntriesFrom(p1, _repeated_EffectIds_codec);
 				}
 				break;
 			case 96u:
-				ShowAtResult = _1.ReadBool();
+				ShowAtResult = p1.ReadBool();
 				break;
 			case 104u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 112u:
 			case 114u:
 				if (Params_ == CommonFields.DefaultInts)
 				{
 					Params_ = CommonFields.TempInts;
-					Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+					Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 					if (Params_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -865,17 +865,17 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 				}
 				else
 				{
-					Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+					Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 				}
 				break;
 			case 120u:
-				Sound = _1.ReadInt32();
+				Sound = p1.ReadInt32();
 				break;
 			case 130u:
-				EventDescStrKey = string.Intern(_1.ReadString());
+				EventDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 138u:
-				EffectDescStrKey = string.Intern(_1.ReadString());
+				EffectDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -8,18 +8,18 @@ public class PeakArenaMvpResultSceneCtrl : PeakArenaResultSceneCtrlBase
 {
 	private PeakArenaResultRoleCtrl m_roleCtrl;
 
-	protected override void OnInit(BattleResultDataCollection _1)
+	protected override void OnInit(BattleResultDataCollection p1)
 	{
-		base.OnInit(_1);
-		m_mvpCampRoot.SetActiveSafely(_1: true);
-		m_mvpCameraRoot.SetActiveSafely(_1: true);
-		m_teamCampRoot.SetActiveSafely(_1: false);
-		m_teamCameraRoot.SetActiveSafely(_1: false);
+		base.OnInit(p1);
+		m_mvpCampRoot.SetActiveSafely(p2: true);
+		m_mvpCameraRoot.SetActiveSafely(p2: true);
+		m_teamCampRoot.SetActiveSafely(p2: false);
+		m_teamCameraRoot.SetActiveSafely(p2: false);
 		PeakArenaResultRoleCtrl orCreateMvpRoleCtrl = GetOrCreateMvpRoleCtrl();
 		if (!(orCreateMvpRoleCtrl == null))
 		{
-			PeakArenaMvpInfo peakArenaMvpInfo = _1.peakArenaResultFeatureData.peakArenaMvpInfo;
-			orCreateMvpRoleCtrl.UpdateRole(peakArenaMvpInfo.MvpCharId, peakArenaMvpInfo.MvpSkinId, _1: true);
+			PeakArenaMvpInfo peakArenaMvpInfo = p1.peakArenaResultFeatureData.peakArenaMvpInfo;
+			orCreateMvpRoleCtrl.UpdateRole(peakArenaMvpInfo.MvpCharId, peakArenaMvpInfo.MvpSkinId, p3: true);
 		}
 	}
 
@@ -54,8 +54,8 @@ public class PeakArenaMvpResultSceneCtrl : PeakArenaResultSceneCtrlBase
 		{
 			return null;
 		}
-		GameObject gameObject = ((m_mvpCampRoot.transform.childCount > 0) ? m_mvpCampRoot.transform.GetChild(0).gameObject : m_mvpCampRoot);
-		m_roleCtrl = gameObject.GetOrAddComponent<PeakArenaResultRoleCtrl>();
+		GameObject p = ((m_mvpCampRoot.transform.childCount > 0) ? m_mvpCampRoot.transform.GetChild(0).gameObject : m_mvpCampRoot);
+		m_roleCtrl = p.GetOrAddComponent<PeakArenaResultRoleCtrl>();
 		return m_roleCtrl;
 	}
 }

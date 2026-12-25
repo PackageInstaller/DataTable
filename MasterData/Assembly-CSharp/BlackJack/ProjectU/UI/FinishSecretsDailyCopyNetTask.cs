@@ -31,13 +31,13 @@ public class FinishSecretsDailyCopyNetTask : BattleFinishedNetTask
 
 	public int id => m_id;
 
-	public FinishSecretsDailyCopyNetTask(SecretsCopyType _1, int _1, int _1, BattleRecord _1)
+	public FinishSecretsDailyCopyNetTask(SecretsCopyType p1, int p2, int p3, BattleRecord p4)
 	{
 		m_playerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		m_battleRecord = _1;
-		m_copyType = _1;
-		m_id = _1;
-		m_entrustId = _1;
+		m_battleRecord = p4;
+		m_copyType = p1;
+		m_id = p2;
+		m_entrustId = p3;
 		m_autoRetry = true;
 	}
 
@@ -69,11 +69,11 @@ public class FinishSecretsDailyCopyNetTask : BattleFinishedNetTask
 		return flag;
 	}
 
-	private void OnSecretsDailyCopyFinishedAck(int _1, SecretsDailyCopyFinishedInterfaceInfo _1, ProFriendAidRewardInfo _1)
+	private void OnSecretsDailyCopyFinishedAck(int p1, SecretsDailyCopyFinishedInterfaceInfo p2, ProFriendAidRewardInfo p3)
 	{
-		m_result = _1;
-		m_info = _1;
-		m_friendAidRewardInfo = _1;
+		m_result = p1;
+		m_info = p2;
+		m_friendAidRewardInfo = p3;
 		OnTransactionComplete();
 	}
 }

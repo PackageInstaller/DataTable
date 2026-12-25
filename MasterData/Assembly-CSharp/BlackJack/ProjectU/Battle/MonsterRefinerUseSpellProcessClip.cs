@@ -57,18 +57,18 @@ public class MonsterRefinerUseSpellProcessClip : ActionProcessClip
 		}
 	}
 
-	private void PlayRefinerSkillAnnounceDrama(ControllerId _1)
+	private void PlayRefinerSkillAnnounceDrama(ControllerId p1)
 	{
-		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024eUC(_1);
-		if (battleActorSouShenMonsterRefiner._0024dHA() != null)
+		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024EVC(p1);
+		if (battleActorSouShenMonsterRefiner._0024RHA() != null)
 		{
 			End();
 			return;
 		}
-		int num = battleActorSouShenMonsterRefiner._0024AFC();
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
+		int p2 = battleActorSouShenMonsterRefiner._0024wgC();
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p2);
 		DramaTimeline dramaTimeline = null;
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024oub("SkillAnnounce");
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024VUb("SkillAnnounce");
 		if (dramaSequenceAnimationWrap != null)
 		{
 			dramaTimeline = dramaSequenceAnimationWrap.Register(sceneActor);
@@ -91,15 +91,15 @@ public class MonsterRefinerUseSpellProcessClip : ActionProcessClip
 		{
 			DramaPlayEfx dramaPlayEfx = list.get_Item(i);
 			dramaPlayEfx.isScenePerformance = true;
-			DramaAttachType _2 = DramaAttachType.Self;
-			dramaPlayEfx.TryGet("attachType", ref _2);
-			if (_2 == DramaAttachType.Self)
+			DramaAttachType p3 = DramaAttachType.Self;
+			dramaPlayEfx.TryGet("attachType", ref p3);
+			if (p3 == DramaAttachType.Self)
 			{
 				dramaPlayEfx.AddActorId(sceneActor.ActorId);
 			}
 			else
 			{
-				dramaPlayEfx.Set("mute", _1: true);
+				dramaPlayEfx.Set("mute", p2: true);
 			}
 			dramaPlayEfx.ParseData();
 		}
@@ -107,7 +107,7 @@ public class MonsterRefinerUseSpellProcessClip : ActionProcessClip
 		dramaPlayAnimation.path = ConstDefine.m_dummyStateName;
 		dramaTimeline.Start(() =>
 		{
-			sceneActor.PlayAnimation("Idle.NormalIdle", _1: false, isInstant ? 0f : 0.2f);
+			sceneActor.PlayAnimation("Idle.NormalIdle", p2: false, isInstant ? 0f : 0.2f);
 		});
 		DelayEnd(1f);
 	}

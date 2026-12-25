@@ -73,7 +73,7 @@ public sealed class ConfigDataBotGameResidentRewardInfo : IMessage<ConfigDataBot
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBotGameResidentRewardInfo()
@@ -81,13 +81,13 @@ public sealed class ConfigDataBotGameResidentRewardInfo : IMessage<ConfigDataBot
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBotGameResidentRewardInfo(ConfigDataBotGameResidentRewardInfo _1)
+	public ConfigDataBotGameResidentRewardInfo(ConfigDataBotGameResidentRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RewardItemId_ = _1.RewardItemId_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RewardItemId_ = p1.RewardItemId_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,35 +97,35 @@ public sealed class ConfigDataBotGameResidentRewardInfo : IMessage<ConfigDataBot
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBotGameResidentRewardInfo);
+		return Equals(p1 as ConfigDataBotGameResidentRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBotGameResidentRewardInfo _1)
+	public bool Equals(ConfigDataBotGameResidentRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (RewardItemId != _1.RewardItemId)
+		if (RewardItemId != p1.RewardItemId)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -158,26 +158,26 @@ public sealed class ConfigDataBotGameResidentRewardInfo : IMessage<ConfigDataBot
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (RewardItemId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RewardItemId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RewardItemId);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -205,45 +205,45 @@ public sealed class ConfigDataBotGameResidentRewardInfo : IMessage<ConfigDataBot
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBotGameResidentRewardInfo _1)
+	public void MergeFrom(ConfigDataBotGameResidentRewardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.RewardItemId != 0)
+			if (p1.RewardItemId != 0)
 			{
-				RewardItemId = _1.RewardItemId;
+				RewardItemId = p1.RewardItemId;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				RewardItemId = _1.ReadInt32();
+				RewardItemId = p1.ReadInt32();
 				break;
 			case 34u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -31,7 +31,7 @@ public sealed class DescriptionUICtrl : UIControllerBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 
-	public void UpdateView(int _1 = 0)
+	public void UpdateView(int p1 = 0)
 	{
 	}
 
@@ -39,13 +39,13 @@ public sealed class DescriptionUICtrl : UIControllerBase
 	{
 		if (m_commonUIState != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: true);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
@@ -53,26 +53,26 @@ public sealed class DescriptionUICtrl : UIControllerBase
 	{
 		if (m_commonUIState != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Close", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Close", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: false);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
-	public void ShowDesc(List<string> _1)
+	public void ShowDesc(List<string> p1)
 	{
 		ClearItem();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			string[] array = _1.get_Item(i).Split('|');
+			string[] array = p1.get_Item(i).Split('|');
 			if (array.Length != 0)
 			{
 				DescriptionItemCtrl descriptionItemCtrl = GameObjectUtility.AddControllerToGameObject<DescriptionItemCtrl>(m_itemPool.GetObjectFromPool("item"));
@@ -115,6 +115,6 @@ public sealed class DescriptionUICtrl : UIControllerBase
 		{
 			m_itemPool.CreatePools();
 		}
-		m_itemProtype.SetActiveSafely(_1: false);
+		m_itemProtype.SetActiveSafely(p2: false);
 	}
 }

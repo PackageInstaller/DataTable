@@ -43,13 +43,13 @@ public class CharacterWeaponUseFaBaoUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CharacterWeaponUseFaBaoUITask StartTask(UIIntent _1, int _1, Action _1 = null, EquipSeparatorType _1 = EquipSeparatorType.EquipSeparatorType_Unknow, CharacterDetailDataType _1 = CharacterDetailDataType.Normal)
+	public static CharacterWeaponUseFaBaoUITask StartTask(UIIntent p1, int p2, Action p3 = null, EquipSeparatorType p4 = EquipSeparatorType.EquipSeparatorType_Unknow, CharacterDetailDataType p5 = CharacterDetailDataType.Normal)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CharacterWeaponUseFaBaoUITask).Name);
-		uIIntentReturnable.SetParam("CharId", _1);
-		uIIntentReturnable.SetParam("equipType", _1);
-		uIIntentReturnable.SetParam("charType", _1);
-		CharacterWeaponUseFaBaoUITask characterWeaponUseFaBaoUITask = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as CharacterWeaponUseFaBaoUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CharacterWeaponUseFaBaoUITask).Name);
+		uIIntentReturnable.SetParam("CharId", p2);
+		uIIntentReturnable.SetParam("equipType", p4);
+		uIIntentReturnable.SetParam("charType", p5);
+		CharacterWeaponUseFaBaoUITask characterWeaponUseFaBaoUITask = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) as CharacterWeaponUseFaBaoUITask;
 		if (characterWeaponUseFaBaoUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(CharacterWeaponUseFaBaoUITask).Name);
@@ -57,41 +57,41 @@ public class CharacterWeaponUseFaBaoUITask : UITask
 		return characterWeaponUseFaBaoUITask;
 	}
 
-	public CharacterWeaponUseFaBaoUITask(string _1)
-		: base(_1)
+	public CharacterWeaponUseFaBaoUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_charId = uIIntentCustom.GetStructParam<int>("CharId");
 			m_charDataType = uIIntentCustom.GetStructParam<CharacterDetailDataType>("charType");
 			EquipSeparatorType equipSeparatorType = EquipSeparatorType.EquipSeparatorType_Unknow;
-			if (uIIntentCustom.TryGetParam("equipType", out var _2))
+			if (uIIntentCustom.TryGetParam("equipType", out var p2))
 			{
-				equipSeparatorType = (EquipSeparatorType)_2;
+				equipSeparatorType = (EquipSeparatorType)p2;
 			}
 			if (equipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow)
 			{
@@ -170,19 +170,19 @@ public class CharacterWeaponUseFaBaoUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
-			m_mainCtrl.RefreshView(m_sActor, _1: true, m_charDataType);
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
+			m_mainCtrl.RefreshView(m_sActor, p2: true, m_charDataType);
 		}
 		else
 		{
-			m_mainCtrl.RefreshView(m_sActor, _1: false, m_charDataType);
+			m_mainCtrl.RefreshView(m_sActor, p2: false, m_charDataType);
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		m_mainCtrl.CloseFaBaoTip();
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();

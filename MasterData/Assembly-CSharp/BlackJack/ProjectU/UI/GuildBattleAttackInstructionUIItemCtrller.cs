@@ -47,61 +47,61 @@ public class GuildBattleAttackInstructionUIItemCtrller : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		EventTriggerDragListener.Get(m_instructionStateCtrl.gameObject).onDown = (GameObject arg, PointerEventData arg2) =>
+		EventTriggerDragListener.Get(m_instructionStateCtrl.gameObject).onDown = (GameObject p1, PointerEventData p2) =>
 		{
 			if (EventOnAttackInstructionClickDown != null)
 			{
-				EventOnAttackInstructionClickDown(GuildId, arg, arg2, 0);
+				EventOnAttackInstructionClickDown(GuildId, p1, p2, 0);
 			}
 		};
-		EventTriggerDragListener.Get(m_instructionStateCtrl.gameObject).onDrag = (GameObject arg, PointerEventData arg2) =>
+		EventTriggerDragListener.Get(m_instructionStateCtrl.gameObject).onDrag = (GameObject p1, PointerEventData p2) =>
 		{
 			if (EventOnAttackInstructionDraging != null)
 			{
-				EventOnAttackInstructionDraging(arg, arg2);
+				EventOnAttackInstructionDraging(p1, p2);
 			}
 		};
-		EventTriggerDragListener.Get(m_instructionStateCtrl.gameObject).onEndDrag = (GameObject arg, PointerEventData arg2) =>
+		EventTriggerDragListener.Get(m_instructionStateCtrl.gameObject).onEndDrag = (GameObject p1, PointerEventData p2) =>
 		{
 			if (EventOnAttackInstructionDragEnd != null)
 			{
-				EventOnAttackInstructionDragEnd(arg, arg2);
+				EventOnAttackInstructionDragEnd(p1, p2);
 			}
 		};
 	}
 
-	public void UpdateView(GuildBattleEntityGroupInfo.EntitySummary _1)
+	public void UpdateView(GuildBattleEntityGroupInfo.EntitySummary p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			GuildId = _1.GuildId;
-			GuildBattleMainUIUtil.ShowGuildBattleGrade(m_starParent.gameObject, m_symbolImage, null, _1.GradeScore);
-			m_titleTxt.text = _1.GuildInfo.GuildName;
+			GuildId = p1.GuildId;
+			GuildBattleMainUIUtil.ShowGuildBattleGrade(m_starParent.gameObject, m_symbolImage, null, p1.GradeScore);
+			m_titleTxt.text = p1.GuildInfo.GuildName;
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildBattleDefFormationCount);
-			m_defendTxt.text = configDataConfigableConstInt - _1.DefFormationIndexBreakCount + "/" + configDataConfigableConstInt;
-			int guildDefentRank = GuildBattleMainUIUtil.GetGuildDefentRank(_1.GuildId);
+			m_defendTxt.text = configDataConfigableConstInt - p1.DefFormationIndexBreakCount + "/" + configDataConfigableConstInt;
+			int guildDefentRank = GuildBattleMainUIUtil.GetGuildDefentRank(p1.GuildId);
 			m_stateCtrl.SetToUIStateExtra((guildDefentRank >= 3) ? "AlreadyBreached" : "Normal");
 			m_stateImg.sprite = AssetUtility.GetSprite(GetShenjiCheIconPath(guildDefentRank));
-			UpdateInstructionState(GuildBattleMainUIUtil.GetGuildAttackInstructionStateName(GuildBattleMainUIUtil.GetGuildAttackInstruction(_1.GuildId)));
+			UpdateInstructionState(GuildBattleMainUIUtil.GetGuildAttackInstructionStateName(GuildBattleMainUIUtil.GetGuildAttackInstruction(p1.GuildId)));
 		}
 	}
 
-	private string GetShenjiCheIconPath(int _1)
+	private string GetShenjiCheIconPath(int p1)
 	{
-		if (_1 > 1)
+		if (p1 > 1)
 		{
 			return "Assets/GameProject/RuntimeAssets/UI/UIImage/UnionBattleImage_ABS/shenjiche_02.png@shenjiche_03";
 		}
 		return "Assets/GameProject/RuntimeAssets/UI/UIImage/UnionBattleImage_ABS/shenjiche_02.png@shenjiche_02";
 	}
 
-	public void ShowHighLightState(bool _1)
+	public void ShowHighLightState(bool p1)
 	{
-		m_lightStateCtrl.SetToUIStateExtra(_1 ? "HighLight" : "None");
+		m_lightStateCtrl.SetToUIStateExtra(p1 ? "HighLight" : "None");
 	}
 
-	public void UpdateInstructionState(string _1)
+	public void UpdateInstructionState(string p1)
 	{
-		m_instructionStateCtrl.SetToUIStateExtra(_1);
+		m_instructionStateCtrl.SetToUIStateExtra(p1);
 	}
 }

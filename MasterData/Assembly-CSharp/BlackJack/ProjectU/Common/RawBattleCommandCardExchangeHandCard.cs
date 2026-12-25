@@ -7,22 +7,22 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandCardExchangeHandCard : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private List<int> _0024QGA;
+	private List<int> _0024IhA;
 
 	[CompilerGenerated]
-	private long _0024rGA;
+	private long _0024jhA;
 
 	public List<int> InstanceCardIds
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024QGA;
+			return _0024IhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QGA = value;
+			_0024IhA = value;
 		}
 	}
 
@@ -31,29 +31,29 @@ public class RawBattleCommandCardExchangeHandCard : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024rGA;
+			return _0024jhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rGA = value;
+			_0024jhA = value;
 		}
 	}
 
-	public RawBattleCommandCardExchangeHandCard(ControllerId _1, List<int> _1)
-		: base(_1, BattleCommandType.CardExchangeHandCard)
+	public RawBattleCommandCardExchangeHandCard(ControllerId p1, List<int> p2)
+		: base(p1, BattleCommandType.CardExchangeHandCard)
 	{
 		InstanceCardIds = new List<int>();
-		if (_1 != null && _1.Count > 0)
+		if (p2 != null && p2.Count > 0)
 		{
-			InstanceCardIds.AddRange(_1);
+			InstanceCardIds.AddRange(p2);
 		}
 		ExecuteTime = 0L;
 	}
 
 	public override string ToString()
 	{
-		string text = $"CommandType:{_0024pHd()}, ControllerId:{_0024OHd()}, TargetCharIds:";
-		return CommonReportLog.CollectionReportLog(InstanceCardIds, text, ",");
+		string p = $"CommandType:{_0024rId()}, ControllerId:{_0024QId()}, TargetCharIds:";
+		return CommonReportLog.CollectionReportLog(InstanceCardIds, p, ",");
 	}
 }

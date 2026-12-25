@@ -63,13 +63,13 @@ public sealed class EightDiagramDataSectionNtf : IMessage<EightDiagramDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public EightDiagramDataSectionNtf(EightDiagramDataSectionNtf _1)
+	public EightDiagramDataSectionNtf(EightDiagramDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		FightRecords_ = _1.FightRecords_.Clone();
-		RewardInfos_ = _1.RewardInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		FightRecords_ = p1.FightRecords_.Clone();
+		RewardInfos_ = p1.RewardInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class EightDiagramDataSectionNtf : IMessage<EightDiagramDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as EightDiagramDataSectionNtf);
+		return Equals(p1 as EightDiagramDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(EightDiagramDataSectionNtf _1)
+	public bool Equals(EightDiagramDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!FightRecords_.Equals(_1.FightRecords_))
+		if (!FightRecords_.Equals(p1.FightRecords_))
 		{
 			return false;
 		}
-		if (!RewardInfos_.Equals(_1.RewardInfos_))
+		if (!RewardInfos_.Equals(p1.RewardInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class EightDiagramDataSectionNtf : IMessage<EightDiagramDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		FightRecords_.WriteTo(_1, _repeated_FightRecords_codec);
-		RewardInfos_.WriteTo(_1, _repeated_RewardInfos_codec);
+		FightRecords_.WriteTo(p1, _repeated_FightRecords_codec);
+		RewardInfos_.WriteTo(p1, _repeated_RewardInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,39 +167,39 @@ public sealed class EightDiagramDataSectionNtf : IMessage<EightDiagramDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(EightDiagramDataSectionNtf _1)
+	public void MergeFrom(EightDiagramDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			FightRecords_.Add(_1.FightRecords_);
-			RewardInfos_.Add(_1.RewardInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			FightRecords_.Add(p1.FightRecords_);
+			RewardInfos_.Add(p1.RewardInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				FightRecords_.AddEntriesFrom(_1, _repeated_FightRecords_codec);
+				FightRecords_.AddEntriesFrom(p1, _repeated_FightRecords_codec);
 				break;
 			case 26u:
-				RewardInfos_.AddEntriesFrom(_1, _repeated_RewardInfos_codec);
+				RewardInfos_.AddEntriesFrom(p1, _repeated_RewardInfos_codec);
 				break;
 			}
 		}

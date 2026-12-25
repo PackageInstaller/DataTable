@@ -37,11 +37,11 @@ public sealed class RelicBattleHisEntryGetRankReq : IMessage<RelicBattleHisEntry
 	}
 
 	[DebuggerNonUserCode]
-	public RelicBattleHisEntryGetRankReq(RelicBattleHisEntryGetRankReq _1)
+	public RelicBattleHisEntryGetRankReq(RelicBattleHisEntryGetRankReq p1)
 		: this()
 	{
-		EntryIds_ = _1.EntryIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EntryIds_ = p1.EntryIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class RelicBattleHisEntryGetRankReq : IMessage<RelicBattleHisEntry
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as RelicBattleHisEntryGetRankReq);
+		return Equals(p1 as RelicBattleHisEntryGetRankReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(RelicBattleHisEntryGetRankReq _1)
+	public bool Equals(RelicBattleHisEntryGetRankReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!EntryIds_.Equals(_1.EntryIds_))
+		if (!EntryIds_.Equals(p1.EntryIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class RelicBattleHisEntryGetRankReq : IMessage<RelicBattleHisEntry
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		EntryIds_.WriteTo(_1, _repeated_EntryIds_codec);
+		EntryIds_.WriteTo(p1, _repeated_EntryIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class RelicBattleHisEntryGetRankReq : IMessage<RelicBattleHisEntry
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(RelicBattleHisEntryGetRankReq _1)
+	public void MergeFrom(RelicBattleHisEntryGetRankReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			EntryIds_.Add(_1.EntryIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			EntryIds_.Add(p1.EntryIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 16 && num != 18)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				EntryIds_.AddEntriesFrom(_1, _repeated_EntryIds_codec);
+				EntryIds_.AddEntriesFrom(p1, _repeated_EntryIds_codec);
 			}
 		}
 	}

@@ -16,17 +16,17 @@ public class ActorBufTriggerSrcFacilitieImm : ActorBufTriggerable
 		}
 	}
 
-	public ActorBufTriggerSrcFacilitieImm(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufTriggerSrcFacilitieImm(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		BattleActorChar battleActorChar = _0024bl();
 		if (battleActorChar != null && battleActorChar is BattleActorFacilitie { CurrentState: not null } battleActorFacilitie)
 		{
-			battleActorFacilitie.CurrentState._0024RcA(_0024al(), !_0024a);
+			battleActorFacilitie.CurrentState._0024WcA(_0024al(), !_0024a);
 		}
 	}
 }

@@ -75,25 +75,25 @@ public class RankingListUIController : UIControllerBase
 		m_selfItemCtrl = GameObjectUtility.AddControllerToGameObject<RankingListItemController>(SelfItem);
 	}
 
-	public void ShowRankingList(RankingListInfo _1, RankingListType _1)
+	public void ShowRankingList(RankingListInfo p1, RankingListType p2)
 	{
-		m_rankingListInfo = _1;
-		LeadboardName.text = RankingListUIUtil.RankingListType2Str(_1, _1?.P1 ?? 0);
-		RankCharImageTxt.text = RankingListUIUtil.RankingListType2CharImageTxt(_1);
-		RankCharNameTxt.text = RankingListUIUtil.RankingListType2CharNameTxt(_1);
+		m_rankingListInfo = p1;
+		LeadboardName.text = RankingListUIUtil.RankingListType2Str(p2, p1?.P1 ?? 0);
+		RankCharImageTxt.text = RankingListUIUtil.RankingListType2CharImageTxt(p2);
+		RankCharNameTxt.text = RankingListUIUtil.RankingListType2CharNameTxt(p2);
 		int rankingListCount = RankingListUIUtil.GetRankingListCount(m_rankingListInfo);
 		RankingListUIUtil.ModifyMyRank(m_rankingListInfo);
 		ScrollView.totalCount = rankingListCount;
 		ScrollView.RefillCells();
-		RankStateCtrl.SetToUIStateExtra(RankingListUIUtil.HaveRank(_1) ? "Rank" : "Nothing");
+		RankStateCtrl.SetToUIStateExtra(RankingListUIUtil.HaveRank(p1) ? "Rank" : "Nothing");
 		m_selfItemCtrl.m_curRankCharId = m_curRankCharId;
-		m_selfItemCtrl.ShowSelfInfo(_1, _1);
-		bool flag = RankingListUIUtil.HaveRank(_1) && RankingListUIUtil.IsMeInRank(_1);
+		m_selfItemCtrl.ShowSelfInfo(p2, p1);
+		bool flag = RankingListUIUtil.HaveRank(p1) && RankingListUIUtil.IsMeInRank(p1);
 		Text selfText = SelfText;
 		string text;
 		if (flag)
 		{
-			text = (RankingListUIUtil.IsMeFirstInRank(_1) ? "0" : Mathf.Abs(_1.CurrRank - _1.LastRank).ToString());
+			text = (RankingListUIUtil.IsMeFirstInRank(p1) ? "0" : Mathf.Abs(p1.CurrRank - p1.LastRank).ToString());
 		}
 		else
 		{
@@ -102,8 +102,8 @@ public class RankingListUIController : UIControllerBase
 		selfText.text = text;
 		if (flag)
 		{
-			SelfArrowState.SetToUIStateExtra((!RankingListUIUtil.IsMeFirstInRank(_1) && _1.CurrRank > _1.LastRank) ? "Down" : "Up");
-			SelfTextState.SetToUIStateExtra((!RankingListUIUtil.IsMeFirstInRank(_1) && _1.CurrRank > _1.LastRank) ? "Red" : "Yello");
+			SelfArrowState.SetToUIStateExtra((!RankingListUIUtil.IsMeFirstInRank(p1) && p1.CurrRank > p1.LastRank) ? "Down" : "Up");
+			SelfTextState.SetToUIStateExtra((!RankingListUIUtil.IsMeFirstInRank(p1) && p1.CurrRank > p1.LastRank) ? "Red" : "Yello");
 		}
 		SelfArrowState.SetActiveSafely(flag);
 		SelfTextState.SetActiveSafely(flag);
@@ -116,7 +116,7 @@ public class RankingListUIController : UIControllerBase
 
 	public UIProcess CreateUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(StateCtrl, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(StateCtrl, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -125,34 +125,34 @@ public class RankingListUIController : UIControllerBase
 		ScrollContent.anchoredPosition = new Vector2(ScrollContent.anchoredPosition.x, 0f);
 	}
 
-	protected virtual void OnPoolObjectCreated(string _1, GameObject _1)
+	protected virtual void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		RankingListItemController component = _1.GetComponent<RankingListItemController>();
+		RankingListItemController component = p2.GetComponent<RankingListItemController>();
 		component.Init(component);
 		component.EventOnUIItemNeedFill = OnUIItemNeedFill;
 		component.EventOnUIItemClick = OnUIItemClick;
 		component.EventOnPlayerStrongCharClick = OnUIItemStrongCharBtnClick;
 	}
 
-	protected virtual void OnUIItemNeedFill(UIControllerBase _1)
+	protected virtual void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		RankingListItemController obj = _1 as RankingListItemController;
+		RankingListItemController obj = p1 as RankingListItemController;
 		obj.m_curRankCharId = m_curRankCharId;
 		obj.ShowPlayerInfo(m_rankingListInfo);
 	}
 
-	protected void OnUIItemClick(UIControllerBase _1)
+	protected void OnUIItemClick(UIControllerBase p1)
 	{
-		RankingListItemController rankingListItemController = _1 as RankingListItemController;
+		RankingListItemController rankingListItemController = p1 as RankingListItemController;
 		if (EventOnPlayerItemClick != null)
 		{
 			EventOnPlayerItemClick(rankingListItemController.ItemIndex);
 		}
 	}
 
-	protected void OnUIItemStrongCharBtnClick(UIControllerBase _1)
+	protected void OnUIItemStrongCharBtnClick(UIControllerBase p1)
 	{
-		RankingListItemController rankingListItemController = _1 as RankingListItemController;
+		RankingListItemController rankingListItemController = p1 as RankingListItemController;
 		RankingListPlayerInfo obj = ((m_rankingListInfo != null && m_rankingListInfo.PlayerList.Count > rankingListItemController.ItemIndex) ? m_rankingListInfo.PlayerList.get_Item(rankingListItemController.ItemIndex) : null);
 		if (EventOnPlayerStrongCharClick != null)
 		{

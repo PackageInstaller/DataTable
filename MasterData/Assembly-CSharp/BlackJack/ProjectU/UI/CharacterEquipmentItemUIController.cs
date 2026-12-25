@@ -37,19 +37,19 @@ public sealed class CharacterEquipmentItemUIController : UIControllerBase
 
 	public event Action<CharacterEquipmentItemUIController> EventOnEquiptIconClick;
 
-	public void ShowInfo(ConfigDataCharacterEquipRarityInfo _1, int _1, int _1 = 6)
+	public void ShowInfo(ConfigDataCharacterEquipRarityInfo p1, int p2, int p3 = 6)
 	{
-		ShowFrame(_1: false);
-		m_iconImage.sprite = AssetUtility.GetSprite(_1.Icon);
-		ShowStarGroup(_1: false);
+		ShowFrame(p1: false);
+		m_iconImage.sprite = AssetUtility.GetSprite(p1.Icon);
+		ShowStarGroup(p1: false);
 	}
 
-	public void ShowScrollInfo(CharacterEquipInfo _1)
+	public void ShowScrollInfo(CharacterEquipInfo p1)
 	{
-		m_info = _1;
-		ShowFrame(_1: false);
+		m_info = p1;
+		ShowFrame(p1: false);
 		CommonUIStateController component = m_qualityImage.GetComponent<CommonUIStateController>();
-		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<InstanceBagItem>(_1.ScrollInstanceId);
+		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LiD<InstanceBagItem>(p1.ScrollInstanceId);
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = null;
 		if (instanceBagItem != null)
 		{
@@ -57,7 +57,7 @@ public sealed class CharacterEquipmentItemUIController : UIControllerBase
 		}
 		if (configDataEnchantmentScrollInfo == null)
 		{
-			m_iconImage.SetActiveSafely(_1: false);
+			m_iconImage.SetActiveSafely(p2: false);
 			if (component != null)
 			{
 				component.SetToUIStateExtra("N");
@@ -70,28 +70,28 @@ public sealed class CharacterEquipmentItemUIController : UIControllerBase
 		}
 		else
 		{
-			m_iconImage.SetActiveSafely(_1: true);
+			m_iconImage.SetActiveSafely(p2: true);
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataEnchantmentScrollInfo.Icon);
 			if (component != null)
 			{
-				string text = "N";
+				string p2 = "N";
 				if (configDataEnchantmentScrollInfo.Rarity == Rarity.Rarity_N)
 				{
-					text = "N";
+					p2 = "N";
 				}
 				else if (configDataEnchantmentScrollInfo.Rarity == Rarity.Rarity_R)
 				{
-					text = "R";
+					p2 = "R";
 				}
 				else if (configDataEnchantmentScrollInfo.Rarity == Rarity.Rarity_SR)
 				{
-					text = "SR";
+					p2 = "SR";
 				}
 				else if (configDataEnchantmentScrollInfo.Rarity == Rarity.Rarity_SSR)
 				{
-					text = "SSR";
+					p2 = "SSR";
 				}
-				component.SetToUIStateExtra(text);
+				component.SetToUIStateExtra(p2);
 			}
 			else
 			{
@@ -99,14 +99,14 @@ public sealed class CharacterEquipmentItemUIController : UIControllerBase
 				m_qualityImage.sprite = AssetUtility.GetSprite(itemFrame2);
 			}
 		}
-		ShowStarGroup(_1: false);
+		ShowStarGroup(p1: false);
 	}
 
-	public void ShowAccessoryInfo(long _1)
+	public void ShowAccessoryInfo(long p1)
 	{
-		ShowFrame(_1: false);
+		ShowFrame(p1: false);
 		CommonUIStateController component = m_qualityImage.GetComponent<CommonUIStateController>();
-		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<InstanceBagItem>(_1);
+		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LiD<InstanceBagItem>(p1);
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = null;
 		if (instanceBagItem != null)
 		{
@@ -114,7 +114,7 @@ public sealed class CharacterEquipmentItemUIController : UIControllerBase
 		}
 		if (configDataEnchantmentScrollInfo == null)
 		{
-			m_iconImage.SetActiveSafely(_1: false);
+			m_iconImage.SetActiveSafely(p2: false);
 			if (component != null)
 			{
 				component.SetToUIStateExtra("N");
@@ -127,28 +127,28 @@ public sealed class CharacterEquipmentItemUIController : UIControllerBase
 		}
 		else
 		{
-			m_iconImage.SetActiveSafely(_1: true);
+			m_iconImage.SetActiveSafely(p2: true);
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataEnchantmentScrollInfo.Icon);
 			if (component != null)
 			{
-				string text = "N";
+				string p2 = "N";
 				if (configDataEnchantmentScrollInfo.Rarity == Rarity.Rarity_N)
 				{
-					text = "N";
+					p2 = "N";
 				}
 				else if (configDataEnchantmentScrollInfo.Rarity == Rarity.Rarity_R)
 				{
-					text = "R";
+					p2 = "R";
 				}
 				else if (configDataEnchantmentScrollInfo.Rarity == Rarity.Rarity_SR)
 				{
-					text = "SR";
+					p2 = "SR";
 				}
 				else if (configDataEnchantmentScrollInfo.Rarity == Rarity.Rarity_SSR)
 				{
-					text = "SSR";
+					p2 = "SSR";
 				}
-				component.SetToUIStateExtra(text);
+				component.SetToUIStateExtra(p2);
 			}
 			else
 			{
@@ -156,33 +156,33 @@ public sealed class CharacterEquipmentItemUIController : UIControllerBase
 				m_qualityImage.sprite = AssetUtility.GetSprite(itemFrame2);
 			}
 		}
-		ShowStarGroup(_1: false);
+		ShowStarGroup(p1: false);
 	}
 
-	public void ShowFrame(bool _1)
+	public void ShowFrame(bool p1)
 	{
-		m_maskImage.gameObject.SetActiveSafely(_1);
+		m_maskImage.gameObject.SetActiveSafely(p1);
 	}
 
-	public void ShowStarGroup(bool _1)
+	public void ShowStarGroup(bool p1)
 	{
-		m_itemStarGroup.SetActiveSafely(_1);
+		m_itemStarGroup.SetActiveSafely(p1);
 	}
 
-	private void ShowStarGroup(int _1, int _1 = 6)
+	private void ShowStarGroup(int p1, int p2 = 6)
 	{
-		m_itemStarGroup.SetActiveSafely(_1: true);
+		m_itemStarGroup.SetActiveSafely(p2: true);
 		int childCount = m_itemStarGroup.transform.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
 			CommonUIStateController componentInChildren = m_itemStarGroup.transform.GetChild(i).gameObject.GetComponentInChildren<CommonUIStateController>();
 			if (componentInChildren != null)
 			{
-				if (i < _1)
+				if (i < p1)
 				{
 					componentInChildren.SetToUIStateExtra("Light");
 				}
-				else if (i < _1)
+				else if (i < p2)
 				{
 					componentInChildren.SetToUIStateExtra("Empty");
 				}
@@ -200,7 +200,7 @@ public sealed class CharacterEquipmentItemUIController : UIControllerBase
 		SetButtonClickListener("m_stateBtn", OnIconItemCb);
 	}
 
-	private void OnIconItemCb(UIControllerBase _1)
+	private void OnIconItemCb(UIControllerBase p1)
 	{
 		if (EventOnEquiptIconClick != null)
 		{

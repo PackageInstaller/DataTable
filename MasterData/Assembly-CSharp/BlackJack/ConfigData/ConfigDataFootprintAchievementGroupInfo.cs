@@ -88,14 +88,14 @@ public sealed class ConfigDataFootprintAchievementGroupInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFootprintAchievementGroupInfo(ConfigDataFootprintAchievementGroupInfo _1)
+	public ConfigDataFootprintAchievementGroupInfo(ConfigDataFootprintAchievementGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		Achievements_ = _1.Achievements_.Clone();
-		CharacterLevel_ = _1.CharacterLevel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		Achievements_ = p1.Achievements_.Clone();
+		CharacterLevel_ = p1.CharacterLevel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataFootprintAchievementGroupInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFootprintAchievementGroupInfo);
+		return Equals(p1 as ConfigDataFootprintAchievementGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFootprintAchievementGroupInfo _1)
+	public bool Equals(ConfigDataFootprintAchievementGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (!Achievements_.Equals(_1.Achievements_))
+		if (!Achievements_.Equals(p1.Achievements_))
 		{
 			return false;
 		}
-		if (CharacterLevel != _1.CharacterLevel)
+		if (CharacterLevel != p1.CharacterLevel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataFootprintAchievementGroupInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
-		Achievements_.WriteTo(_1, _repeated_Achievements_codec);
+		Achievements_.WriteTo(p1, _repeated_Achievements_codec);
 		if (CharacterLevel != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CharacterLevel);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CharacterLevel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,24 +220,24 @@ public sealed class ConfigDataFootprintAchievementGroupInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFootprintAchievementGroupInfo _1)
+	public void MergeFrom(ConfigDataFootprintAchievementGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
 		if (Achievements_ == CommonFields.DefaultInts)
 		{
 			Achievements_ = CommonFields.TempInts;
-			Achievements_.Add(_1.Achievements_);
+			Achievements_.Add(p1.Achievements_);
 			if (Achievements_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -249,38 +249,38 @@ public sealed class ConfigDataFootprintAchievementGroupInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			Achievements_.Add(_1.Achievements_);
+			Achievements_.Add(p1.Achievements_);
 		}
-		if (_1.CharacterLevel != 0)
+		if (p1.CharacterLevel != 0)
 		{
-			CharacterLevel = _1.CharacterLevel;
+			CharacterLevel = p1.CharacterLevel;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 32u:
 			case 34u:
 				if (Achievements_ == CommonFields.DefaultInts)
 				{
 					Achievements_ = CommonFields.TempInts;
-					Achievements_.AddEntriesFrom(_1, _repeated_Achievements_codec);
+					Achievements_.AddEntriesFrom(p1, _repeated_Achievements_codec);
 					if (Achievements_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -292,11 +292,11 @@ public sealed class ConfigDataFootprintAchievementGroupInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					Achievements_.AddEntriesFrom(_1, _repeated_Achievements_codec);
+					Achievements_.AddEntriesFrom(p1, _repeated_Achievements_codec);
 				}
 				break;
 			case 40u:
-				CharacterLevel = _1.ReadInt32();
+				CharacterLevel = p1.ReadInt32();
 				break;
 			}
 		}

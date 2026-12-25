@@ -106,16 +106,16 @@ public sealed class DrawFromPinBallSlotMachineAck : IMessage<DrawFromPinBallSlot
 	}
 
 	[DebuggerNonUserCode]
-	public DrawFromPinBallSlotMachineAck(DrawFromPinBallSlotMachineAck _1)
+	public DrawFromPinBallSlotMachineAck(DrawFromPinBallSlotMachineAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		PinBallSlotMachineId_ = _1.PinBallSlotMachineId_;
-		DrawResult_ = _1.DrawResult_.Clone();
-		ProBagItemInfoList_ = _1.ProBagItemInfoList_.Clone();
-		PrizeRecords_ = _1.PrizeRecords_.Clone();
-		PrizePoolId_ = _1.PrizePoolId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		PinBallSlotMachineId_ = p1.PinBallSlotMachineId_;
+		DrawResult_ = p1.DrawResult_.Clone();
+		ProBagItemInfoList_ = p1.ProBagItemInfoList_.Clone();
+		PrizeRecords_ = p1.PrizeRecords_.Clone();
+		PrizePoolId_ = p1.PrizePoolId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,47 +125,47 @@ public sealed class DrawFromPinBallSlotMachineAck : IMessage<DrawFromPinBallSlot
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as DrawFromPinBallSlotMachineAck);
+		return Equals(p1 as DrawFromPinBallSlotMachineAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(DrawFromPinBallSlotMachineAck _1)
+	public bool Equals(DrawFromPinBallSlotMachineAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (PinBallSlotMachineId != _1.PinBallSlotMachineId)
+		if (PinBallSlotMachineId != p1.PinBallSlotMachineId)
 		{
 			return false;
 		}
-		if (!DrawResult.Equals(_1.DrawResult))
+		if (!DrawResult.Equals(p1.DrawResult))
 		{
 			return false;
 		}
-		if (!ProBagItemInfoList_.Equals(_1.ProBagItemInfoList_))
+		if (!ProBagItemInfoList_.Equals(p1.ProBagItemInfoList_))
 		{
 			return false;
 		}
-		if (!PrizeRecords_.Equals(_1.PrizeRecords_))
+		if (!PrizeRecords_.Equals(p1.PrizeRecords_))
 		{
 			return false;
 		}
-		if (PrizePoolId != _1.PrizePoolId)
+		if (PrizePoolId != p1.PrizePoolId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,29 +201,29 @@ public sealed class DrawFromPinBallSlotMachineAck : IMessage<DrawFromPinBallSlot
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (PinBallSlotMachineId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(PinBallSlotMachineId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(PinBallSlotMachineId);
 		}
-		DrawResult_.WriteTo(_1, _map_DrawResult_codec);
-		ProBagItemInfoList_.WriteTo(_1, _repeated_ProBagItemInfoList_codec);
-		PrizeRecords_.WriteTo(_1, _repeated_PrizeRecords_codec);
+		DrawResult_.WriteTo(p1, _map_DrawResult_codec);
+		ProBagItemInfoList_.WriteTo(p1, _repeated_ProBagItemInfoList_codec);
+		PrizeRecords_.WriteTo(p1, _repeated_PrizeRecords_codec);
 		if (PrizePoolId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(PrizePoolId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(PrizePoolId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -254,57 +254,57 @@ public sealed class DrawFromPinBallSlotMachineAck : IMessage<DrawFromPinBallSlot
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(DrawFromPinBallSlotMachineAck _1)
+	public void MergeFrom(DrawFromPinBallSlotMachineAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.PinBallSlotMachineId != 0)
+			if (p1.PinBallSlotMachineId != 0)
 			{
-				PinBallSlotMachineId = _1.PinBallSlotMachineId;
+				PinBallSlotMachineId = p1.PinBallSlotMachineId;
 			}
-			DrawResult_.Add(_1.DrawResult_);
-			ProBagItemInfoList_.Add(_1.ProBagItemInfoList_);
-			PrizeRecords_.Add(_1.PrizeRecords_);
-			if (_1.PrizePoolId != 0)
+			DrawResult_.Add(p1.DrawResult_);
+			ProBagItemInfoList_.Add(p1.ProBagItemInfoList_);
+			PrizeRecords_.Add(p1.PrizeRecords_);
+			if (p1.PrizePoolId != 0)
 			{
-				PrizePoolId = _1.PrizePoolId;
+				PrizePoolId = p1.PrizePoolId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				PinBallSlotMachineId = _1.ReadInt32();
+				PinBallSlotMachineId = p1.ReadInt32();
 				break;
 			case 26u:
-				DrawResult_.AddEntriesFrom(_1, _map_DrawResult_codec);
+				DrawResult_.AddEntriesFrom(p1, _map_DrawResult_codec);
 				break;
 			case 34u:
-				ProBagItemInfoList_.AddEntriesFrom(_1, _repeated_ProBagItemInfoList_codec);
+				ProBagItemInfoList_.AddEntriesFrom(p1, _repeated_ProBagItemInfoList_codec);
 				break;
 			case 42u:
-				PrizeRecords_.AddEntriesFrom(_1, _repeated_PrizeRecords_codec);
+				PrizeRecords_.AddEntriesFrom(p1, _repeated_PrizeRecords_codec);
 				break;
 			case 48u:
-				PrizePoolId = _1.ReadInt32();
+				PrizePoolId = p1.ReadInt32();
 				break;
 			}
 		}

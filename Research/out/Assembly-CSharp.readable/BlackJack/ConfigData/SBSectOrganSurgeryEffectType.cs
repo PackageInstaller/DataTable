@@ -1,0 +1,25 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum SBSectOrganSurgeryEffectType
+{
+	[OriginalName("SBSectOrganSurgeryEffectType_None")]
+	SBSectOrganSurgeryEffectType_None,
+	[OriginalName("SBSectOrganSurgeryEffectType_UpgradeCityLevel")]
+	SBSectOrganSurgeryEffectType_UpgradeCityLevel,
+	[OriginalName("SBSectOrganSurgeryEffectType_UnlockOrgan")]
+	SBSectOrganSurgeryEffectType_UnlockOrgan,
+	[OriginalName("SBSectOrganSurgeryEffectType_UpgradeOrganLevelMax")]
+	SBSectOrganSurgeryEffectType_UpgradeOrganLevelMax,
+	[OriginalName("SBSectOrganSurgeryEffectType_UpgradeOrganDefenceCount")]
+	SBSectOrganSurgeryEffectType_UpgradeOrganDefenceCount,
+	[OriginalName("SBSectOrganSurgeryEffectType_BattleAssist")]
+	SBSectOrganSurgeryEffectType_BattleAssist,
+	[OriginalName("SBSectOrganSurgeryEffectType_AssistByOrganCount")]
+	SBSectOrganSurgeryEffectType_AssistByOrganCount,
+	[OriginalName("SBSectOrganSurgeryEffectType_BufByOrganRangeContainOtherOrgan")]
+	SBSectOrganSurgeryEffectType_BufByOrganRangeContainOtherOrgan,
+	[OriginalName("SBSectOrganSurgeryEffectType_BufByOrganRangeContainCharacter")]
+	SBSectOrganSurgeryEffectType_BufByOrganRangeContainCharacter
+}

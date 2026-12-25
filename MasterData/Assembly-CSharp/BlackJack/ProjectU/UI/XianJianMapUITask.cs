@@ -8,7 +8,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class XianJianMapUITask(string _1) : UITask(typeof(XianJianMapUITask).Name)
+public sealed class XianJianMapUITask(string p1) : UITask(typeof(XianJianMapUITask).Name)
 {
 	public enum XianJianUIActiveType
 	{
@@ -47,8 +47,8 @@ public sealed class XianJianMapUITask(string _1) : UITask(typeof(XianJianMapUITa
 
 	public static XianJianMapUITask StartUITask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(XianJianMapUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is XianJianMapUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(XianJianMapUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is XianJianMapUITask result))
 		{
 			Debug.LogError("start XianJianMapUITask error! ");
 			return null;
@@ -56,10 +56,10 @@ public sealed class XianJianMapUITask(string _1) : UITask(typeof(XianJianMapUITa
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -72,10 +72,10 @@ public sealed class XianJianMapUITask(string _1) : UITask(typeof(XianJianMapUITa
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -143,39 +143,39 @@ public sealed class XianJianMapUITask(string _1) : UITask(typeof(XianJianMapUITa
 	{
 	}
 
-	private void OnCampBtnCb(UIControllerBase _1)
+	private void OnCampBtnCb(UIControllerBase p1)
 	{
 		CommonUITask.Instance.EnterActivityCamp();
 	}
 
-	public void ShowUIState(WorldUIShowState _1, Action<UIProcess, bool> _1 = null, bool _1 = true, bool _1 = true)
+	public void ShowUIState(WorldUIShowState p1, Action<UIProcess, bool> p2 = null, bool p3 = true, bool p4 = true)
 	{
 		if (MainLayer.State != SceneLayerBase.LayerState.InStack || State != TaskState.Running)
 		{
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.CreateWorldShowState(_1, _1: false, _1), _1, (UIProcess arg, bool arg2) =>
+		PlayUIProcess(m_mainCtrl.CreateWorldShowState(p1, p2: false, p3), p4, (UIProcess arg, bool arg2) =>
 		{
 			m_mainCtrl.OnEnterWorldUIStateEnd();
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(arg, arg2);
+				p2(arg, arg2);
 			}
 		});
 	}
 
-	public void SetMapUIActive(XianJianUIActiveType _1, bool _1)
+	public void SetMapUIActive(XianJianUIActiveType p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			if (m_activeTypes.Contains(_1))
+			if (m_activeTypes.Contains(p1))
 			{
-				m_activeTypes.Remove(_1);
+				m_activeTypes.Remove(p1);
 			}
 		}
-		else if (!m_activeTypes.Contains(_1))
+		else if (!m_activeTypes.Contains(p1))
 		{
-			m_activeTypes.Add(_1);
+			m_activeTypes.Add(p1);
 		}
 		m_mainCtrl.m_mapRoot.SetActiveSafely(m_activeTypes.Count == 0);
 	}
@@ -185,7 +185,7 @@ public sealed class XianJianMapUITask(string _1) : UITask(typeof(XianJianMapUITa
 		m_mainCtrl.UpdateView();
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
 	}
 }

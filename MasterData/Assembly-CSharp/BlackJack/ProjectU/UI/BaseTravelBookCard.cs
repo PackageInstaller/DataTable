@@ -30,43 +30,43 @@ public abstract class BaseTravelBookCard : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
-	public void SetCardClickListener(Action<UIControllerBase> _1)
+	public void SetCardClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btnBook", _1);
+		SetButtonClickListener("m_btnBook", p1);
 	}
 
-	public void PlayShow(bool _1, float _1 = 0f)
+	public void PlayShow(bool p1, float p2 = 0f)
 	{
-		if (!_1 || _1 <= 0f)
+		if (!p1 || p2 <= 0f)
 		{
-			m_stateCtrl.SetToUIStateExtra(ShowStateName, true);
+			m_stateCtrl.SetToUIStateExtra(ShowStateName, p2: true);
 			gameObject.GetComponent<CanvasGroup>().SetAlpha(1f);
 		}
 		else
 		{
 			gameObject.GetComponent<CanvasGroup>().SetAlpha(0f);
-			PlayShowDelay(_1);
+			PlayShowDelay(p2);
 		}
 	}
 
-	private void PlayShowDelay(float _1)
+	private void PlayShowDelay(float p1)
 	{
 		if (m_doPlayShowDelay != null)
 		{
 			StopCoroutine(m_doPlayShowDelay);
 		}
-		m_doPlayShowDelay = DoPlayShowDelay(Mathf.Max(0f, _1));
+		m_doPlayShowDelay = DoPlayShowDelay(Mathf.Max(0f, p1));
 		StartCoroutine(m_doPlayShowDelay);
 	}
 
-	private IEnumerator DoPlayShowDelay(float _1)
+	private IEnumerator DoPlayShowDelay(float p1)
 	{
-		yield return new WaitForSeconds(_1);
+		yield return new WaitForSeconds(p1);
 		m_stateCtrl.SetToUIStateExtra(ShowStateName);
 	}
 }

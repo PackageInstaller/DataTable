@@ -54,12 +54,12 @@ public sealed class ProOrderReward : IMessage<ProOrderReward>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public ProOrderReward(ProOrderReward _1)
+	public ProOrderReward(ProOrderReward p1)
 		: this()
 	{
-		OrderId_ = _1.OrderId_;
-		Rewards_ = _1.Rewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		OrderId_ = p1.OrderId_;
+		Rewards_ = p1.Rewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProOrderReward : IMessage<ProOrderReward>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProOrderReward);
+		return Equals(p1 as ProOrderReward);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProOrderReward _1)
+	public bool Equals(ProOrderReward p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (OrderId != _1.OrderId)
+		if (OrderId != p1.OrderId)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProOrderReward : IMessage<ProOrderReward>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (OrderId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(OrderId);
+			p1.WriteRawTag(10);
+			p1.WriteString(OrderId);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProOrderReward : IMessage<ProOrderReward>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProOrderReward _1)
+	public void MergeFrom(ProOrderReward p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.OrderId.Length != 0)
+			if (p1.OrderId.Length != 0)
 			{
-				OrderId = _1.OrderId;
+				OrderId = p1.OrderId;
 			}
-			Rewards_.Add(_1.Rewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Rewards_.Add(p1.Rewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				OrderId = _1.ReadString();
+				OrderId = p1.ReadString();
 				break;
 			case 18u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			}
 		}

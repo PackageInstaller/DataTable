@@ -9,7 +9,7 @@ using BlackJack.UtilityTools;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SpecificResourceExchangeUITask(string _1) : UITask(typeof(SpecificResourceExchangeUITask).Name)
+public sealed class SpecificResourceExchangeUITask(string p1) : UITask(typeof(SpecificResourceExchangeUITask).Name)
 {
 	private int m_charId;
 
@@ -42,25 +42,25 @@ public sealed class SpecificResourceExchangeUITask(string _1) : UITask(typeof(Sp
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SpecificResourceExchangeUITask StartUITask(int _1, UIIntent _1, Action<bool> _1 = null)
+	public static SpecificResourceExchangeUITask StartUITask(int p1, UIIntent p2, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SpecificResourceExchangeUITask).Name);
-		uIIntentReturnable.SetParam("charId", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: false, _1: false, null, _1) as SpecificResourceExchangeUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(SpecificResourceExchangeUITask).Name);
+		uIIntentReturnable.SetParam("charId", p1);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: false, p3: false, null, p3) as SpecificResourceExchangeUITask;
 	}
 
-	private void ExtractParams(UIIntent _1)
+	private void ExtractParams(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom)
+		if (p1 is UIIntentCustom)
 		{
-			m_charId = ((UIIntentCustom)_1).GetStructParam<int>("charId");
+			m_charId = ((UIIntentCustom)p1).GetStructParam<int>("charId");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParams(_1);
-		return base.OnStart(_1, _1);
+		ExtractParams(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -73,10 +73,10 @@ public sealed class SpecificResourceExchangeUITask(string _1) : UITask(typeof(Sp
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParams(_1);
-		return base.OnResume(_1, _1);
+		ExtractParams(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -105,13 +105,13 @@ public sealed class SpecificResourceExchangeUITask(string _1) : UITask(typeof(Sp
 		foreach (int num in array)
 		{
 			ItemType itemType = ((num == keyValuePair.Value.InnerPowerMaterialId) ? ItemType.ItemType_Item : ItemType.ItemType_Material);
-			SpecificMaterialUtility.HaveCorrespondingExclusiveMaterial(m_charId, num, out var _, out var _2);
-			if (_2 != null)
+			SpecificMaterialUtility.HaveCorrespondingExclusiveMaterial(m_charId, num, out var _, out var p2);
+			if (p2 != null)
 			{
-				int[] array2 = _2;
+				int[] array2 = p2;
 				foreach (int num2 in array2)
 				{
-					int count = GameStaticVar.gamePlayer._0024Qtd(num2, ItemType.ItemType_Material);
+					int count = GameStaticVar.gamePlayer._0024Sud(num2, ItemType.ItemType_Material);
 					m_exchangeInfos.Add(new UTuple<ItemInfo, ItemInfo>(new ItemInfo
 					{
 						ItemId = num2,
@@ -161,12 +161,12 @@ public sealed class SpecificResourceExchangeUITask(string _1) : UITask(typeof(Sp
 
 	protected override void UpdateView()
 	{
-		List<int> list = null;
+		List<int> p = null;
 		if (CurrentIntent is UIIntentCustom)
 		{
-			list = ((UIIntentCustom)CurrentIntent).GetClassParam<List<int>>("ExchangeHistory");
+			p = ((UIIntentCustom)CurrentIntent).GetClassParam<List<int>>("ExchangeHistory");
 		}
-		m_specificResourceExchangeUICtrl.ShowUI(m_exchangeInfos, m_charId, list);
+		m_specificResourceExchangeUICtrl.ShowUI(m_exchangeInfos, m_charId, p);
 	}
 
 	protected override void PostUpdateView()
@@ -179,20 +179,20 @@ public sealed class SpecificResourceExchangeUITask(string _1) : UITask(typeof(Sp
 		m_specificResourceExchangeUICtrl.CloseUI(Pause);
 	}
 
-	private void OnExchange(int _1)
+	private void OnExchange(int p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024oMD(m_charId, _1, _1: true, out var _, out var _, out var _4))
+		if (!GameStaticVar.gamePlayer._0024qND(m_charId, p1, p3: true, out var _, out var _, out var p4))
 		{
-			TipWindowUITask.ShowTipWindow(_4, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p4, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		new SpecificMaterialNetTask(m_charId, _1).Send((SpecificMaterialNetTask specificMaterialNetTask) =>
+		new SpecificMaterialNetTask(m_charId, p1).Send((SpecificMaterialNetTask specificMaterialNetTask) =>
 		{
 			if (specificMaterialNetTask.Result == 0)
 			{
 				if (specificMaterialNetTask.TargetItems != null)
 				{
-					ShowRewardUITask.StartUITask(specificMaterialNetTask.TargetItems, _1: false, () =>
+					ShowRewardUITask.StartUITask(specificMaterialNetTask.TargetItems, p2: false, () =>
 					{
 						if (CurrentIntent is UIIntentCustom)
 						{
@@ -201,7 +201,7 @@ public sealed class SpecificResourceExchangeUITask(string _1) : UITask(typeof(Sp
 							{
 								list = new List<int>();
 							}
-							list.Add(_1);
+							list.Add(p1);
 							((UIIntentCustom)CurrentIntent).SetParam("ExchangeHistory", list);
 						}
 						StartUpdatePipeLine(CurrentIntent);

@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ILBLinearGiftOperationalActivityBase : ILBOperationalActivityBase
 {
-	List<LinearGiftItem> _0024dje();
+	List<LinearGiftItem> _0024ske();
 
-	bool _0024Dje(int _1, bool _1);
+	bool _0024Ske(int p1, bool p2);
 }

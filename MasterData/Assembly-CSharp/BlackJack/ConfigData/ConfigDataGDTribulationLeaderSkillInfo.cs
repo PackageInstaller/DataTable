@@ -108,7 +108,7 @@ public sealed class ConfigDataGDTribulationLeaderSkillInfo : IMessage<ConfigData
 		}
 	}
 
-	public string SkillName => ConfigDataUtils._0024MGb(SkillNameStrKey);
+	public string SkillName => ConfigDataUtils._0024Shb(SkillNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SkillDescStrKey
@@ -123,7 +123,7 @@ public sealed class ConfigDataGDTribulationLeaderSkillInfo : IMessage<ConfigData
 		}
 	}
 
-	public string SkillDesc => ConfigDataUtils._0024MGb(SkillDescStrKey);
+	public string SkillDesc => ConfigDataUtils._0024Shb(SkillDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescStrKey
@@ -138,7 +138,7 @@ public sealed class ConfigDataGDTribulationLeaderSkillInfo : IMessage<ConfigData
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024Shb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulationLeaderSkillInfo()
@@ -146,17 +146,17 @@ public sealed class ConfigDataGDTribulationLeaderSkillInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGDTribulationLeaderSkillInfo(ConfigDataGDTribulationLeaderSkillInfo _1)
+	public ConfigDataGDTribulationLeaderSkillInfo(ConfigDataGDTribulationLeaderSkillInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockCond_ = _1.UnlockCond_.Clone();
-		BufId_ = _1.BufId_;
-		SkillIcon_ = _1.SkillIcon_;
-		SkillNameStrKey_ = _1.SkillNameStrKey_;
-		SkillDescStrKey_ = _1.SkillDescStrKey_;
-		UnlockDescStrKey_ = _1.UnlockDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockCond_ = p1.UnlockCond_.Clone();
+		BufId_ = p1.BufId_;
+		SkillIcon_ = p1.SkillIcon_;
+		SkillNameStrKey_ = p1.SkillNameStrKey_;
+		SkillDescStrKey_ = p1.SkillDescStrKey_;
+		UnlockDescStrKey_ = p1.UnlockDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ConfigDataGDTribulationLeaderSkillInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGDTribulationLeaderSkillInfo);
+		return Equals(p1 as ConfigDataGDTribulationLeaderSkillInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGDTribulationLeaderSkillInfo _1)
+	public bool Equals(ConfigDataGDTribulationLeaderSkillInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UnlockCond_.Equals(_1.UnlockCond_))
+		if (!UnlockCond_.Equals(p1.UnlockCond_))
 		{
 			return false;
 		}
-		if (BufId != _1.BufId)
+		if (BufId != p1.BufId)
 		{
 			return false;
 		}
-		if (SkillIcon != _1.SkillIcon)
+		if (SkillIcon != p1.SkillIcon)
 		{
 			return false;
 		}
-		if (SkillNameStrKey != _1.SkillNameStrKey)
+		if (SkillNameStrKey != p1.SkillNameStrKey)
 		{
 			return false;
 		}
-		if (SkillDescStrKey != _1.SkillDescStrKey)
+		if (SkillDescStrKey != p1.SkillDescStrKey)
 		{
 			return false;
 		}
-		if (UnlockDescStrKey != _1.UnlockDescStrKey)
+		if (UnlockDescStrKey != p1.UnlockDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -256,42 +256,42 @@ public sealed class ConfigDataGDTribulationLeaderSkillInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UnlockCond_.WriteTo(_1, _repeated_UnlockCond_codec);
+		UnlockCond_.WriteTo(p1, _repeated_UnlockCond_codec);
 		if (BufId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BufId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BufId);
 		}
 		if (SkillIcon.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(SkillIcon);
+			p1.WriteRawTag(42);
+			p1.WriteString(SkillIcon);
 		}
 		if (SkillNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(SkillNameStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(SkillNameStrKey);
 		}
 		if (SkillDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(SkillDescStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(SkillDescStrKey);
 		}
 		if (UnlockDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(UnlockDescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(UnlockDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -332,20 +332,20 @@ public sealed class ConfigDataGDTribulationLeaderSkillInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGDTribulationLeaderSkillInfo _1)
+	public void MergeFrom(ConfigDataGDTribulationLeaderSkillInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockCond_ = CommonFields.TempConditionInfos;
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 			if (UnlockCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -357,50 +357,50 @@ public sealed class ConfigDataGDTribulationLeaderSkillInfo : IMessage<ConfigData
 		}
 		else
 		{
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 		}
-		if (_1.BufId != 0)
+		if (p1.BufId != 0)
 		{
-			BufId = _1.BufId;
+			BufId = p1.BufId;
 		}
-		if (_1.SkillIcon.Length != 0)
+		if (p1.SkillIcon.Length != 0)
 		{
-			SkillIcon = _1.SkillIcon;
+			SkillIcon = p1.SkillIcon;
 		}
-		if (_1.SkillNameStrKey.Length != 0)
+		if (p1.SkillNameStrKey.Length != 0)
 		{
-			SkillNameStrKey = _1.SkillNameStrKey;
+			SkillNameStrKey = p1.SkillNameStrKey;
 		}
-		if (_1.SkillDescStrKey.Length != 0)
+		if (p1.SkillDescStrKey.Length != 0)
 		{
-			SkillDescStrKey = _1.SkillDescStrKey;
+			SkillDescStrKey = p1.SkillDescStrKey;
 		}
-		if (_1.UnlockDescStrKey.Length != 0)
+		if (p1.UnlockDescStrKey.Length != 0)
 		{
-			UnlockDescStrKey = _1.UnlockDescStrKey;
+			UnlockDescStrKey = p1.UnlockDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockCond_ = CommonFields.TempConditionInfos;
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 					if (UnlockCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -412,23 +412,23 @@ public sealed class ConfigDataGDTribulationLeaderSkillInfo : IMessage<ConfigData
 				}
 				else
 				{
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 				}
 				break;
 			case 32u:
-				BufId = _1.ReadInt32();
+				BufId = p1.ReadInt32();
 				break;
 			case 42u:
-				SkillIcon = string.Intern(_1.ReadString());
+				SkillIcon = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				SkillNameStrKey = string.Intern(_1.ReadString());
+				SkillNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				SkillDescStrKey = string.Intern(_1.ReadString());
+				SkillDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				UnlockDescStrKey = string.Intern(_1.ReadString());
+				UnlockDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

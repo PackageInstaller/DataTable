@@ -50,9 +50,9 @@ public class BaoQIngTianJudgeYIYI3DController : UIControllerBase
 		m_morphAnimator = GetComponentInChildren<ActorMorphAnimator>();
 	}
 
-	public void SetPosition(Vector2 _1)
+	public void SetPosition(Vector2 p1)
 	{
-		Vector3 vector = m_camera.ScreenToWorldPoint(_1);
+		Vector3 vector = m_camera.ScreenToWorldPoint(p1);
 		_ = m_animator.transform.position;
 		m_dummy.transform.position = new Vector3(vector.x, vector.y, 3f);
 		float num = (float)Screen.width / (float)Screen.height;
@@ -61,9 +61,9 @@ public class BaoQIngTianJudgeYIYI3DController : UIControllerBase
 		m_dummy.transform.localScale = new Vector3(num2, num2, num2);
 	}
 
-	public void SetYIYIState(BaoQingTianJudgeUIController.YIYIPlayState _1)
+	public void SetYIYIState(BaoQingTianJudgeUIController.YIYIPlayState p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case BaoQingTianJudgeUIController.YIYIPlayState.Normal:
 			Idle();

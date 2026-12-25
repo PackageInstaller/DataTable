@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SimulationGameBuildingUpgradeUITask(string _1) : UITask("SimulationGameBuildingUpgradeUITask")
+public sealed class SimulationGameBuildingUpgradeUITask(string p1) : UITask("SimulationGameBuildingUpgradeUITask")
 {
 	private SimulationGameBuildingUpgradeUIController m_mainCtrl;
 
@@ -40,10 +40,10 @@ public sealed class SimulationGameBuildingUpgradeUITask(string _1) : UITask("Sim
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SimulationGameBuildingUpgradeUITask StartUITask(UIIntent _1)
+	public static SimulationGameBuildingUpgradeUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "SimulationGameBuildingUpgradeUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable) is SimulationGameBuildingUpgradeUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, "SimulationGameBuildingUpgradeUITask");
+		if (!(UIManager.Instance.StartUITask(p2) is SimulationGameBuildingUpgradeUITask result))
 		{
 			Debug.LogError("start SimulationGameBuildingUpgradeUITask error! ");
 			return null;
@@ -62,8 +62,8 @@ public sealed class SimulationGameBuildingUpgradeUITask(string _1) : UITask("Sim
 
 	protected override void UpdateDataCache()
 	{
-		m_entryId = SimulationGameUtility.GetSimulationGameEntryId(_1: true);
-		m_gameInfo = GameStaticVar.gamePlayer._0024Eee(m_entryId);
+		m_entryId = SimulationGameUtility.GetSimulationGameEntryId(p1: true);
+		m_gameInfo = GameStaticVar.gamePlayer._0024nfe(m_entryId);
 	}
 
 	protected override void InitAllUIControllers()
@@ -98,9 +98,9 @@ public sealed class SimulationGameBuildingUpgradeUITask(string _1) : UITask("Sim
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: true));
 		}
-		m_gameInfo = GameStaticVar.gamePlayer._0024Eee(m_entryId);
+		m_gameInfo = GameStaticVar.gamePlayer._0024nfe(m_entryId);
 		m_mainCtrl.UpdateView(m_gameInfo, m_entryId);
 	}
 
@@ -112,33 +112,33 @@ public sealed class SimulationGameBuildingUpgradeUITask(string _1) : UITask("Sim
 		}
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnUpgradeClick(int _1)
+	private void OnUpgradeClick(int p1)
 	{
 		if (m_gameInfo == null)
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024Dee(m_entryId, _1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024mfe(m_entryId, p1, out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
-		new SimulationGameUpgradeTechNetTask(m_entryId, _1).Send((SimulationGameUpgradeTechNetTask simulationGameUpgradeTechNetTask) =>
+		new SimulationGameUpgradeTechNetTask(m_entryId, p1).Send((SimulationGameUpgradeTechNetTask simulationGameUpgradeTechNetTask) =>
 		{
 			if (simulationGameUpgradeTechNetTask != null)
 			{
 				if (simulationGameUpgradeTechNetTask.Result == 0)
 				{
-					m_mainCtrl.CurUpgradeHallId = _1;
+					m_mainCtrl.CurUpgradeHallId = p1;
 					StartUpdatePipeLine();
 				}
 				else

@@ -80,14 +80,14 @@ public sealed class ConfigDataBackFlowBlessItemInfo : IMessage<ConfigDataBackFlo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBackFlowBlessItemInfo(ConfigDataBackFlowBlessItemInfo _1)
+	public ConfigDataBackFlowBlessItemInfo(ConfigDataBackFlowBlessItemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockConds_ = _1.UnlockConds_.Clone();
-		FunBless_ = _1.FunBless_.Clone();
-		BG_ = _1.BG_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockConds_ = p1.UnlockConds_.Clone();
+		FunBless_ = p1.FunBless_.Clone();
+		BG_ = p1.BG_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class ConfigDataBackFlowBlessItemInfo : IMessage<ConfigDataBackFlo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBackFlowBlessItemInfo);
+		return Equals(p1 as ConfigDataBackFlowBlessItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBackFlowBlessItemInfo _1)
+	public bool Equals(ConfigDataBackFlowBlessItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UnlockConds_.Equals(_1.UnlockConds_))
+		if (!UnlockConds_.Equals(p1.UnlockConds_))
 		{
 			return false;
 		}
-		if (!FunBless_.Equals(_1.FunBless_))
+		if (!FunBless_.Equals(p1.FunBless_))
 		{
 			return false;
 		}
-		if (BG != _1.BG)
+		if (BG != p1.BG)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class ConfigDataBackFlowBlessItemInfo : IMessage<ConfigDataBackFlo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UnlockConds_.WriteTo(_1, _repeated_UnlockConds_codec);
-		FunBless_.WriteTo(_1, _repeated_FunBless_codec);
+		UnlockConds_.WriteTo(p1, _repeated_UnlockConds_codec);
+		FunBless_.WriteTo(p1, _repeated_FunBless_codec);
 		if (BG.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(BG);
+			p1.WriteRawTag(42);
+			p1.WriteString(BG);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,20 +202,20 @@ public sealed class ConfigDataBackFlowBlessItemInfo : IMessage<ConfigDataBackFlo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBackFlowBlessItemInfo _1)
+	public void MergeFrom(ConfigDataBackFlowBlessItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UnlockConds_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockConds_ = CommonFields.TempConditionInfos;
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 			if (UnlockConds_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -227,12 +227,12 @@ public sealed class ConfigDataBackFlowBlessItemInfo : IMessage<ConfigDataBackFlo
 		}
 		else
 		{
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 		}
 		if (FunBless_ == CommonFields.DefaultInts)
 		{
 			FunBless_ = CommonFields.TempInts;
-			FunBless_.Add(_1.FunBless_);
+			FunBless_.Add(p1.FunBless_);
 			if (FunBless_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -244,34 +244,34 @@ public sealed class ConfigDataBackFlowBlessItemInfo : IMessage<ConfigDataBackFlo
 		}
 		else
 		{
-			FunBless_.Add(_1.FunBless_);
+			FunBless_.Add(p1.FunBless_);
 		}
-		if (_1.BG.Length != 0)
+		if (p1.BG.Length != 0)
 		{
-			BG = _1.BG;
+			BG = p1.BG;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (UnlockConds_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockConds_ = CommonFields.TempConditionInfos;
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 					if (UnlockConds_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -283,7 +283,7 @@ public sealed class ConfigDataBackFlowBlessItemInfo : IMessage<ConfigDataBackFlo
 				}
 				else
 				{
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 				}
 				break;
 			case 32u:
@@ -291,7 +291,7 @@ public sealed class ConfigDataBackFlowBlessItemInfo : IMessage<ConfigDataBackFlo
 				if (FunBless_ == CommonFields.DefaultInts)
 				{
 					FunBless_ = CommonFields.TempInts;
-					FunBless_.AddEntriesFrom(_1, _repeated_FunBless_codec);
+					FunBless_.AddEntriesFrom(p1, _repeated_FunBless_codec);
 					if (FunBless_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -303,11 +303,11 @@ public sealed class ConfigDataBackFlowBlessItemInfo : IMessage<ConfigDataBackFlo
 				}
 				else
 				{
-					FunBless_.AddEntriesFrom(_1, _repeated_FunBless_codec);
+					FunBless_.AddEntriesFrom(p1, _repeated_FunBless_codec);
 				}
 				break;
 			case 42u:
-				BG = string.Intern(_1.ReadString());
+				BG = string.Intern(p1.ReadString());
 				break;
 			}
 		}

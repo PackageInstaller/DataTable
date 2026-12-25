@@ -95,14 +95,14 @@ public sealed class ConfigDataPreviewLevelInfo : IMessage<ConfigDataPreviewLevel
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPreviewLevelInfo(ConfigDataPreviewLevelInfo _1)
+	public ConfigDataPreviewLevelInfo(ConfigDataPreviewLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		FirstDropId_ = _1.FirstDropId_;
-		CharacterId_ = _1.CharacterId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		FirstDropId_ = p1.FirstDropId_;
+		CharacterId_ = p1.CharacterId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataPreviewLevelInfo : IMessage<ConfigDataPreviewLevel
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPreviewLevelInfo);
+		return Equals(p1 as ConfigDataPreviewLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPreviewLevelInfo _1)
+	public bool Equals(ConfigDataPreviewLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (FirstDropId != _1.FirstDropId)
+		if (FirstDropId != p1.FirstDropId)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataPreviewLevelInfo : IMessage<ConfigDataPreviewLevel
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (FirstDropId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FirstDropId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FirstDropId);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CharacterId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataPreviewLevelInfo : IMessage<ConfigDataPreviewLevel
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPreviewLevelInfo _1)
+	public void MergeFrom(ConfigDataPreviewLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BattleSceneId != 0)
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			if (_1.FirstDropId != 0)
+			if (p1.FirstDropId != 0)
 			{
-				FirstDropId = _1.FirstDropId;
+				FirstDropId = p1.FirstDropId;
 			}
-			if (_1.CharacterId != 0)
+			if (p1.CharacterId != 0)
 			{
-				CharacterId = _1.CharacterId;
+				CharacterId = p1.CharacterId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 32u:
-				FirstDropId = _1.ReadInt32();
+				FirstDropId = p1.ReadInt32();
 				break;
 			case 40u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			}
 		}

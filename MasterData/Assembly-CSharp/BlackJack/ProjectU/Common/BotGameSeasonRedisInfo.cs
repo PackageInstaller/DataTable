@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameSeasonRedisInfo
 {
 	[CompilerGenerated]
-	private int _0024XAA;
+	private int _0024PbA;
 
 	[CompilerGenerated]
-	private int _0024yAA;
+	private int _0024qbA;
 
 	public Dictionary<int, BotGameMissionRedisInfo> GlobalMissionInfs = new Dictionary<int, BotGameMissionRedisInfo>();
 
@@ -20,12 +20,12 @@ public class BotGameSeasonRedisInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XAA;
+			return _0024PbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XAA = value;
+			_0024PbA = value;
 		}
 	}
 
@@ -34,12 +34,12 @@ public class BotGameSeasonRedisInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yAA;
+			return _0024qbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yAA = value;
+			_0024qbA = value;
 		}
 	}
 }

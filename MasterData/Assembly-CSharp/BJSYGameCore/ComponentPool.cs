@@ -19,12 +19,12 @@ public class ComponentPool<T> where T : Component
 	[SerializeField]
 	private List<T> _poolList = new List<T>();
 
-	public T this[int _1]
+	public T this[int p1]
 	{
 		get
 		{
 			cleanNull();
-			return _itemList.get_Item(_1);
+			return _itemList.get_Item(p1);
 		}
 	}
 
@@ -41,32 +41,32 @@ public class ComponentPool<T> where T : Component
 
 	public event Action<T> onRemove;
 
-	public ComponentPool(Transform _1, T _1)
+	public ComponentPool(Transform p1, T p2)
 	{
-		_root = _1;
-		_origin = _1;
+		_root = p1;
+		_origin = p2;
 	}
 
-	public void add(T _1)
+	public void add(T p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("component");
 		}
-		cleanNullAndRepeat(_1);
-		_itemList.Add(_1);
-		_1.transform.parent = _root;
+		cleanNullAndRepeat(p1);
+		_itemList.Add(p1);
+		p1.transform.parent = _root;
 	}
 
-	public void insert(T _1, int _1)
+	public void insert(T p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("component");
 		}
-		cleanNullAndRepeat(_1);
-		_itemList.Insert(_1, _1);
-		_1.transform.parent = _root;
+		cleanNullAndRepeat(p1);
+		_itemList.Insert(p2, p1);
+		p1.transform.parent = _root;
 	}
 
 	public virtual T create()
@@ -97,7 +97,7 @@ public class ComponentPool<T> where T : Component
 		return val;
 	}
 
-	public virtual bool remove(T _1)
+	public virtual bool remove(T p1)
 	{
 		for (int i = 0; i < _itemList.Count; i++)
 		{
@@ -106,7 +106,7 @@ public class ComponentPool<T> where T : Component
 				_itemList.RemoveAt(i);
 				i--;
 			}
-			else if (_itemList.get_Item(i) == _1)
+			else if (_itemList.get_Item(i) == p1)
 			{
 				removeAt(i);
 				return true;
@@ -115,10 +115,10 @@ public class ComponentPool<T> where T : Component
 		return false;
 	}
 
-	public virtual void removeAt(int _1)
+	public virtual void removeAt(int p1)
 	{
-		T val = _itemList.get_Item(_1);
-		_itemList.RemoveAt(_1);
+		T val = _itemList.get_Item(p1);
+		_itemList.RemoveAt(p1);
 		if (!(val == null))
 		{
 			if (onRemove != null)
@@ -130,18 +130,18 @@ public class ComponentPool<T> where T : Component
 		}
 	}
 
-	public int indexOf(T _1)
+	public int indexOf(T p1)
 	{
-		return _itemList.IndexOf(_1);
+		return _itemList.IndexOf(p1);
 	}
 
-	public void setCount(int _1)
+	public void setCount(int p1)
 	{
-		while (_itemList.Count < _1)
+		while (_itemList.Count < p1)
 		{
 			create();
 		}
-		while (_itemList.Count > _1)
+		while (_itemList.Count > p1)
 		{
 			removeAt(_itemList.Count - 1);
 		}
@@ -159,7 +159,7 @@ public class ComponentPool<T> where T : Component
 		}
 	}
 
-	private void cleanNullAndRepeat(T _1)
+	private void cleanNullAndRepeat(T p1)
 	{
 		for (int i = 0; i < _itemList.Count; i++)
 		{
@@ -168,9 +168,9 @@ public class ComponentPool<T> where T : Component
 				_itemList.RemoveAt(i);
 				i--;
 			}
-			else if (_itemList.get_Item(i) == _1)
+			else if (_itemList.get_Item(i) == p1)
 			{
-				throw new InvalidOperationException(this?.ToString() + "中已经存在" + _1);
+				throw new InvalidOperationException(this?.ToString() + "中已经存在" + p1);
 			}
 		}
 	}

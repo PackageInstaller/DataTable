@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IJiuruTowerDataContainerBase
 {
-	int _0024zbE(JiuruTowerType _1);
+	int _0024oCE(JiuruTowerType p1);
 
-	void _0024ZbE(JiuruTowerType _1, int _1);
+	void _0024OCE(JiuruTowerType p1, int p2);
 
-	int _0024aBE(JiuruTowerType _1);
+	int _0024pCE(JiuruTowerType p1);
 
-	void _0024ABE(JiuruTowerType _1, int _1);
+	void _0024PCE(JiuruTowerType p1, int p2);
 
-	void _0024bBE();
+	void _0024qCE();
 
-	int _0024BBE(JiuruTowerType _1);
+	int _0024QCE(JiuruTowerType p1);
 
-	int _0024cBE();
+	int _0024rCE();
 
-	void _0024CBE(JiuruTowerType _1);
+	void _0024RCE(JiuruTowerType p1);
 
-	void _0024dBE(int _1, List<int> _1);
+	void _0024sCE(int p1, List<int> p2);
 
-	void _0024DBE(int _1);
+	void _0024SCE(int p1);
 
-	bool _0024eBE(int _1 = 0);
+	bool _0024tCE(int p1 = 0);
 
-	IEnumerable<int> _0024EBE(int _1);
+	IEnumerable<int> _0024TCE(int p1);
 
-	Dictionary<int, JiuruTowerFormationInfo> _0024fBE();
+	Dictionary<int, JiuruTowerFormationInfo> _0024uCE();
 
-	int _0024FBE();
+	int _0024UCE();
 }

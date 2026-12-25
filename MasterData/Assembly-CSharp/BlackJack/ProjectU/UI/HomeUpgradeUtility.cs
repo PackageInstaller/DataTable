@@ -7,11 +7,11 @@ namespace BlackJack.ProjectU.UI;
 
 public static class HomeUpgradeUtility
 {
-	public static bool IsMaterialOverLimitAfterCancelUpgrade(List<ItemInfo> _1)
+	public static bool IsMaterialOverLimitAfterCancelUpgrade(List<ItemInfo> p1)
 	{
-		foreach (ItemInfo item in _1)
+		foreach (ItemInfo item in p1)
 		{
-			if (GameStaticVar.gamePlayer._0024FHD(item.ItemType, item.ItemId, item.Count))
+			if (GameStaticVar.gamePlayer._0024HID(item.ItemType, item.ItemId, item.Count))
 			{
 				return true;
 			}
@@ -19,26 +19,26 @@ public static class HomeUpgradeUtility
 		return false;
 	}
 
-	public static bool IsNeedMaterialSufficient(List<ItemInfo> _1, out ItemInfo _1)
+	public static bool IsNeedMaterialSufficient(List<ItemInfo> p1, out ItemInfo p2)
 	{
-		_1 = null;
-		foreach (ItemInfo item in _1)
+		p2 = null;
+		foreach (ItemInfo item in p1)
 		{
-			if (GameStaticVar.gamePlayer._0024rtd(item.ItemType, item.ItemId) < item.Count)
+			if (GameStaticVar.gamePlayer._0024tud(item.ItemType, item.ItemId) < item.Count)
 			{
-				_1 = item;
+				p2 = item;
 				return false;
 			}
 		}
 		return true;
 	}
 
-	public static ConfigDataHomeBuildingInfo FindBuildingCfgByType(HomeBuildingType _1)
+	public static ConfigDataHomeBuildingInfo FindBuildingCfgByType(HomeBuildingType p1)
 	{
 		Dictionary<int, ConfigDataHomeBuildingInfo> allConfigDataHomeBuildingInfo = ConfigDataLoader.Instance.GetAllConfigDataHomeBuildingInfo();
 		foreach (KeyValuePair<int, ConfigDataHomeBuildingInfo> item in allConfigDataHomeBuildingInfo)
 		{
-			if (item.Value.BuildingType == _1)
+			if (item.Value.BuildingType == p1)
 			{
 				return item.Value;
 			}

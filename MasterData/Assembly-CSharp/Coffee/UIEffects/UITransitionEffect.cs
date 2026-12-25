@@ -215,61 +215,61 @@ public class UITransitionEffect : BaseMaterialEffect
 
 	public EffectPlayer effectPlayer => m_Player ?? (m_Player = new EffectPlayer());
 
-	public void Show(bool _1 = true)
+	public void Show(bool p1 = true)
 	{
 		effectPlayer.loop = false;
-		effectPlayer.Play(_1, (float num) =>
+		effectPlayer.Play(p1, (float num) =>
 		{
 			effectFactor = num;
 		});
 	}
 
-	public void Hide(bool _1 = true)
+	public void Hide(bool p1 = true)
 	{
 		effectPlayer.loop = false;
-		effectPlayer.Play(_1, (float num) =>
+		effectPlayer.Play(p1, (float num) =>
 		{
 			effectFactor = 1f - num;
 		});
 	}
 
-	public override Hash128 GetMaterialHash(Material _1)
+	public override Hash128 GetMaterialHash(Material p1)
 	{
-		if (!isActiveAndEnabled || !_1 || !_1.shader)
+		if (!isActiveAndEnabled || !p1 || !p1.shader)
 		{
 			return BaseMaterialEffect.k_InvalidHash;
 		}
 		uint num = (uint)((int)m_EffectMode << 6);
 		uint instanceID = (uint)transitionTexture.GetInstanceID();
-		return new Hash128((uint)_1.GetInstanceID(), 40 + num, instanceID, 0u);
+		return new Hash128((uint)p1.GetInstanceID(), 40 + num, instanceID, 0u);
 	}
 
-	public override void ModifyMaterial(Material _1, Graphic _1)
+	public override void ModifyMaterial(Material p1, Graphic p2)
 	{
-		GraphicConnector.FindConnector(_1);
-		string text = "UITtransition.shader";
-		_1.shader = GetShader(text);
-		SetShaderVariants(_1, m_EffectMode);
-		_1.SetTexture(k_TransitionTexId, transitionTexture);
-		paramTex.RegisterMaterial(_1);
+		GraphicConnector.FindConnector(p2);
+		string p3 = "UITtransition.shader";
+		p1.shader = GetShader(p3);
+		SetShaderVariants(p1, m_EffectMode);
+		p1.SetTexture(k_TransitionTexId, transitionTexture);
+		paramTex.RegisterMaterial(p1);
 	}
 
-	public override void ModifyMesh(VertexHelper _1, Graphic _1)
+	public override void ModifyMesh(VertexHelper p1, Graphic p2)
 	{
 		if (isActiveAndEnabled)
 		{
 			float normalizedIndex = paramTex.GetNormalizedIndex(this);
 			Texture texture = transitionTexture;
-			float num = ((m_KeepAspectRatio && (bool)texture) ? ((float)texture.width / (float)texture.height) : (-1f));
-			Rect effectArea = m_EffectArea.GetEffectArea(_1, rectTransform.rect, num);
+			float p3 = ((m_KeepAspectRatio && (bool)texture) ? ((float)texture.width / (float)texture.height) : (-1f));
+			Rect effectArea = m_EffectArea.GetEffectArea(p1, rectTransform.rect, p3);
 			UIVertex vertex = default;
-			int currentVertCount = _1.currentVertCount;
+			int currentVertCount = p1.currentVertCount;
 			for (int i = 0; i < currentVertCount; i++)
 			{
-				_1.PopulateUIVertex(ref vertex, i);
-				connector.GetPositionFactor(m_EffectArea, i, effectArea, vertex.position, out var _2, out var _3);
-				vertex.uv0 = new Vector2(UIEffectPacker.ToFloat(vertex.uv0.x, vertex.uv0.y), UIEffectPacker.ToFloat(_2, _3, normalizedIndex));
-				_1.SetUIVertex(vertex, i);
+				p1.PopulateUIVertex(ref vertex, i);
+				connector.GetPositionFactor(m_EffectArea, i, effectArea, vertex.position, out var p4, out var p5);
+				vertex.uv0 = new Vector2(UIEffectPacker.ToFloat(vertex.uv0.x, vertex.uv0.y), UIEffectPacker.ToFloat(p4, p5, normalizedIndex));
+				p1.SetUIVertex(vertex, i);
 			}
 		}
 	}

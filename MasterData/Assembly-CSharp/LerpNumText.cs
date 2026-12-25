@@ -24,35 +24,35 @@ public class LerpNumText : MonoBehaviour
 
 	private bool m_isStart;
 
-	public void Ready(int _1)
+	public void Ready(int p1)
 	{
-		m_startNum = _1;
+		m_startNum = p1;
 		m_isStart = false;
-		SetNumText(_1, _1: false);
+		SetNumText(p1, p2: false);
 	}
 
-	public void Play(int _1, float _1)
+	public void Play(int p1, float p2)
 	{
-		m_lerpTime = _1;
-		Play(_1);
+		m_lerpTime = p2;
+		Play(p1);
 	}
 
-	public void Play(int _1)
+	public void Play(int p1)
 	{
 		m_curTime = 0f;
 		m_isStart = true;
-		m_endNum = _1;
+		m_endNum = p1;
 	}
 
-	public void SetNumText(int _1, bool _1 = true)
+	public void SetNumText(int p1, bool p2 = true)
 	{
-		if (!((_1 == m_showNum) & _1))
+		if (!((p1 == m_showNum) & p2))
 		{
-			m_showNum = _1;
+			m_showNum = p1;
 			TryGetText();
 			if (m_text != null)
 			{
-				m_text.text = _1.ToString();
+				m_text.text = p1.ToString();
 			}
 		}
 	}
@@ -62,13 +62,13 @@ public class LerpNumText : MonoBehaviour
 		Tick(Time.deltaTime);
 	}
 
-	private void Tick(float _1)
+	private void Tick(float p1)
 	{
 		if (!m_isStart)
 		{
 			return;
 		}
-		m_curTime += _1;
+		m_curTime += p1;
 		if (m_curTime > m_lerpTime)
 		{
 			m_isStart = false;

@@ -54,12 +54,12 @@ public sealed class ProCliqueChallengeScoreInfoFacade : IMessage<ProCliqueChalle
 	}
 
 	[DebuggerNonUserCode]
-	public ProCliqueChallengeScoreInfoFacade(ProCliqueChallengeScoreInfoFacade _1)
+	public ProCliqueChallengeScoreInfoFacade(ProCliqueChallengeScoreInfoFacade p1)
 		: this()
 	{
-		SummaryScoreInfo_ = ((_1.SummaryScoreInfo_ != null) ? _1.SummaryScoreInfo_.Clone() : null);
-		LevelInfos_ = _1.LevelInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SummaryScoreInfo_ = ((p1.SummaryScoreInfo_ != null) ? p1.SummaryScoreInfo_.Clone() : null);
+		LevelInfos_ = p1.LevelInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProCliqueChallengeScoreInfoFacade : IMessage<ProCliqueChalle
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCliqueChallengeScoreInfoFacade);
+		return Equals(p1 as ProCliqueChallengeScoreInfoFacade);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCliqueChallengeScoreInfoFacade _1)
+	public bool Equals(ProCliqueChallengeScoreInfoFacade p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(SummaryScoreInfo, _1.SummaryScoreInfo))
+		if (!object.Equals(SummaryScoreInfo, p1.SummaryScoreInfo))
 		{
 			return false;
 		}
-		if (!LevelInfos_.Equals(_1.LevelInfos_))
+		if (!LevelInfos_.Equals(p1.LevelInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProCliqueChallengeScoreInfoFacade : IMessage<ProCliqueChalle
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SummaryScoreInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(SummaryScoreInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(SummaryScoreInfo);
 		}
-		LevelInfos_.WriteTo(_1, _repeated_LevelInfos_codec);
+		LevelInfos_.WriteTo(p1, _repeated_LevelInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,44 +150,44 @@ public sealed class ProCliqueChallengeScoreInfoFacade : IMessage<ProCliqueChalle
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCliqueChallengeScoreInfoFacade _1)
+	public void MergeFrom(ProCliqueChallengeScoreInfoFacade p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.SummaryScoreInfo_ != null)
+		if (p1.SummaryScoreInfo_ != null)
 		{
 			if (SummaryScoreInfo_ == null)
 			{
 				SummaryScoreInfo_ = new ProCliqueChallengeScoreInfoSummary();
 			}
-			SummaryScoreInfo.MergeFrom(_1.SummaryScoreInfo);
+			SummaryScoreInfo.MergeFrom(p1.SummaryScoreInfo);
 		}
-		LevelInfos_.Add(_1.LevelInfos_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		LevelInfos_.Add(p1.LevelInfos_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (SummaryScoreInfo_ == null)
 				{
 					SummaryScoreInfo_ = new ProCliqueChallengeScoreInfoSummary();
 				}
-				_1.ReadMessage(SummaryScoreInfo_);
+				p1.ReadMessage(SummaryScoreInfo_);
 				break;
 			case 18u:
-				LevelInfos_.AddEntriesFrom(_1, _repeated_LevelInfos_codec);
+				LevelInfos_.AddEntriesFrom(p1, _repeated_LevelInfos_codec);
 				break;
 			}
 		}

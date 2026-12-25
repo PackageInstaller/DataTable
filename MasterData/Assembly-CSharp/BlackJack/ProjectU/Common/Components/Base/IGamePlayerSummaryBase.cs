@@ -6,21 +6,21 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerSummaryBase
 {
-	BusinessCard _0024FyD();
+	BusinessCard _0024HzD();
 
-	UserSummary _0024gyD();
+	UserSummary _0024izD();
 
-	PlayerBusinessCardInfo _0024GyD();
+	PlayerBusinessCardInfo _0024IzD();
 
-	void _0024hyD(string _1);
+	void _0024jzD(string p1);
 
-	void _0024HyD(List<int> _1);
+	void _0024JzD(List<int> p1);
 
-	int _0024iyD();
+	int _0024kzD();
 
-	void _0024IyD(IList<KeyValuePair<int, DateTime>> _1);
+	void _0024KzD(IList<KeyValuePair<int, DateTime>> p1);
 
-	void _0024jyD(IDictionary<Rarity, int> _1);
+	void _0024lzD(IDictionary<Rarity, int> p1);
 
-	void _0024JyD(BusinessCard _1);
+	void _0024LzD(BusinessCard p1);
 }

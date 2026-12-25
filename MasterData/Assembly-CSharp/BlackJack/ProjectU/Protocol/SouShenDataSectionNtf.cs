@@ -132,18 +132,18 @@ public sealed class SouShenDataSectionNtf : IMessage<SouShenDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public SouShenDataSectionNtf(SouShenDataSectionNtf _1)
+	public SouShenDataSectionNtf(SouShenDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		GuildHall_ = ((_1.GuildHall_ != null) ? _1.GuildHall_.Clone() : null);
-		AchieveTypeInfos_ = _1.AchieveTypeInfos_.Clone();
-		FinishedExploreEvents_ = _1.FinishedExploreEvents_.Clone();
-		ExploreEventStartTimes_ = _1.ExploreEventStartTimes_.Clone();
-		ExploreClientData_ = _1.ExploreClientData_.Clone();
-		SelectCardInfo_ = ((_1.SelectCardInfo_ != null) ? _1.SelectCardInfo_.Clone() : null);
-		ActiveTaskInfo_ = ((_1.ActiveTaskInfo_ != null) ? _1.ActiveTaskInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		GuildHall_ = ((p1.GuildHall_ != null) ? p1.GuildHall_.Clone() : null);
+		AchieveTypeInfos_ = p1.AchieveTypeInfos_.Clone();
+		FinishedExploreEvents_ = p1.FinishedExploreEvents_.Clone();
+		ExploreEventStartTimes_ = p1.ExploreEventStartTimes_.Clone();
+		ExploreClientData_ = p1.ExploreClientData_.Clone();
+		SelectCardInfo_ = ((p1.SelectCardInfo_ != null) ? p1.SelectCardInfo_.Clone() : null);
+		ActiveTaskInfo_ = ((p1.ActiveTaskInfo_ != null) ? p1.ActiveTaskInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -153,55 +153,55 @@ public sealed class SouShenDataSectionNtf : IMessage<SouShenDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SouShenDataSectionNtf);
+		return Equals(p1 as SouShenDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SouShenDataSectionNtf _1)
+	public bool Equals(SouShenDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!object.Equals(GuildHall, _1.GuildHall))
+		if (!object.Equals(GuildHall, p1.GuildHall))
 		{
 			return false;
 		}
-		if (!AchieveTypeInfos_.Equals(_1.AchieveTypeInfos_))
+		if (!AchieveTypeInfos_.Equals(p1.AchieveTypeInfos_))
 		{
 			return false;
 		}
-		if (!FinishedExploreEvents_.Equals(_1.FinishedExploreEvents_))
+		if (!FinishedExploreEvents_.Equals(p1.FinishedExploreEvents_))
 		{
 			return false;
 		}
-		if (!ExploreEventStartTimes_.Equals(_1.ExploreEventStartTimes_))
+		if (!ExploreEventStartTimes_.Equals(p1.ExploreEventStartTimes_))
 		{
 			return false;
 		}
-		if (!ExploreClientData_.Equals(_1.ExploreClientData_))
+		if (!ExploreClientData_.Equals(p1.ExploreClientData_))
 		{
 			return false;
 		}
-		if (!object.Equals(SelectCardInfo, _1.SelectCardInfo))
+		if (!object.Equals(SelectCardInfo, p1.SelectCardInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ActiveTaskInfo, _1.ActiveTaskInfo))
+		if (!object.Equals(ActiveTaskInfo, p1.ActiveTaskInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -242,35 +242,35 @@ public sealed class SouShenDataSectionNtf : IMessage<SouShenDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (GuildHall_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(GuildHall);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(GuildHall);
 		}
-		AchieveTypeInfos_.WriteTo(_1, _repeated_AchieveTypeInfos_codec);
-		FinishedExploreEvents_.WriteTo(_1, _repeated_FinishedExploreEvents_codec);
-		ExploreEventStartTimes_.WriteTo(_1, _repeated_ExploreEventStartTimes_codec);
-		ExploreClientData_.WriteTo(_1, _repeated_ExploreClientData_codec);
+		AchieveTypeInfos_.WriteTo(p1, _repeated_AchieveTypeInfos_codec);
+		FinishedExploreEvents_.WriteTo(p1, _repeated_FinishedExploreEvents_codec);
+		ExploreEventStartTimes_.WriteTo(p1, _repeated_ExploreEventStartTimes_codec);
+		ExploreClientData_.WriteTo(p1, _repeated_ExploreClientData_codec);
 		if (SelectCardInfo_ != null)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteMessage(SelectCardInfo);
+			p1.WriteRawTag(58);
+			p1.WriteMessage(SelectCardInfo);
 		}
 		if (ActiveTaskInfo_ != null)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteMessage(ActiveTaskInfo);
+			p1.WriteRawTag(66);
+			p1.WriteMessage(ActiveTaskInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -306,94 +306,94 @@ public sealed class SouShenDataSectionNtf : IMessage<SouShenDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SouShenDataSectionNtf _1)
+	public void MergeFrom(SouShenDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		if (_1.GuildHall_ != null)
+		if (p1.GuildHall_ != null)
 		{
 			if (GuildHall_ == null)
 			{
 				GuildHall_ = new ProSouShenGuildHallInfo();
 			}
-			GuildHall.MergeFrom(_1.GuildHall);
+			GuildHall.MergeFrom(p1.GuildHall);
 		}
-		AchieveTypeInfos_.Add(_1.AchieveTypeInfos_);
-		FinishedExploreEvents_.Add(_1.FinishedExploreEvents_);
-		ExploreEventStartTimes_.Add(_1.ExploreEventStartTimes_);
-		ExploreClientData_.Add(_1.ExploreClientData_);
-		if (_1.SelectCardInfo_ != null)
+		AchieveTypeInfos_.Add(p1.AchieveTypeInfos_);
+		FinishedExploreEvents_.Add(p1.FinishedExploreEvents_);
+		ExploreEventStartTimes_.Add(p1.ExploreEventStartTimes_);
+		ExploreClientData_.Add(p1.ExploreClientData_);
+		if (p1.SelectCardInfo_ != null)
 		{
 			if (SelectCardInfo_ == null)
 			{
 				SelectCardInfo_ = new ProSouShenSelectCardInfo();
 			}
-			SelectCardInfo.MergeFrom(_1.SelectCardInfo);
+			SelectCardInfo.MergeFrom(p1.SelectCardInfo);
 		}
-		if (_1.ActiveTaskInfo_ != null)
+		if (p1.ActiveTaskInfo_ != null)
 		{
 			if (ActiveTaskInfo_ == null)
 			{
 				ActiveTaskInfo_ = new ProSouShenActiveTaskInfo();
 			}
-			ActiveTaskInfo.MergeFrom(_1.ActiveTaskInfo);
+			ActiveTaskInfo.MergeFrom(p1.ActiveTaskInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
 				if (GuildHall_ == null)
 				{
 					GuildHall_ = new ProSouShenGuildHallInfo();
 				}
-				_1.ReadMessage(GuildHall_);
+				p1.ReadMessage(GuildHall_);
 				break;
 			case 26u:
-				AchieveTypeInfos_.AddEntriesFrom(_1, _repeated_AchieveTypeInfos_codec);
+				AchieveTypeInfos_.AddEntriesFrom(p1, _repeated_AchieveTypeInfos_codec);
 				break;
 			case 32u:
 			case 34u:
-				FinishedExploreEvents_.AddEntriesFrom(_1, _repeated_FinishedExploreEvents_codec);
+				FinishedExploreEvents_.AddEntriesFrom(p1, _repeated_FinishedExploreEvents_codec);
 				break;
 			case 42u:
-				ExploreEventStartTimes_.AddEntriesFrom(_1, _repeated_ExploreEventStartTimes_codec);
+				ExploreEventStartTimes_.AddEntriesFrom(p1, _repeated_ExploreEventStartTimes_codec);
 				break;
 			case 50u:
-				ExploreClientData_.AddEntriesFrom(_1, _repeated_ExploreClientData_codec);
+				ExploreClientData_.AddEntriesFrom(p1, _repeated_ExploreClientData_codec);
 				break;
 			case 58u:
 				if (SelectCardInfo_ == null)
 				{
 					SelectCardInfo_ = new ProSouShenSelectCardInfo();
 				}
-				_1.ReadMessage(SelectCardInfo_);
+				p1.ReadMessage(SelectCardInfo_);
 				break;
 			case 66u:
 				if (ActiveTaskInfo_ == null)
 				{
 					ActiveTaskInfo_ = new ProSouShenActiveTaskInfo();
 				}
-				_1.ReadMessage(ActiveTaskInfo_);
+				p1.ReadMessage(ActiveTaskInfo_);
 				break;
 			}
 		}

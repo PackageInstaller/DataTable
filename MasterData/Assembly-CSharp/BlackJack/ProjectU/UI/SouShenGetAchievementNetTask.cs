@@ -11,9 +11,9 @@ public class SouShenGetAchievementNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public SouShenGetAchievementNetTask(SouShenAchieveType _1)
+	public SouShenGetAchievementNetTask(SouShenAchieveType p1)
 	{
-		m_achieveType = _1;
+		m_achieveType = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -33,9 +33,9 @@ public class SouShenGetAchievementNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSouShenAchievementGainRewardAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

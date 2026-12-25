@@ -16,45 +16,45 @@ public class HttpRequest
 
 	public UnityWebRequest mWebRequest;
 
-	private int _0024nXA;
+	private int _0024IyA;
 
-	public void _0024Rob(RequestType _1, string _1, int _1, List<IMultipartFormSection> _1 = null)
+	public void _0024XOb(RequestType p1, string p2, int p3, List<IMultipartFormSection> p4 = null)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case RequestType.TEXT_GET:
-			mWebRequest = UnityWebRequest.Get(_1);
+			mWebRequest = UnityWebRequest.Get(p2);
 			break;
 		case RequestType.TEXTURE_GET:
-			mWebRequest = UnityWebRequestTexture.GetTexture(_1);
+			mWebRequest = UnityWebRequestTexture.GetTexture(p2);
 			break;
 		case RequestType.POST:
-			mWebRequest = UnityWebRequest.Post(_1, _1);
+			mWebRequest = UnityWebRequest.Post(p2, p4);
 			break;
 		}
-		_0024nXA = _1;
+		_0024IyA = p3;
 	}
 
-	public IEnumerator _0024sob(Action<UnityWebRequest> _1, Action<UnityWebRequest> _1 = null)
+	public IEnumerator _0024yOb(Action<UnityWebRequest> p1, Action<UnityWebRequest> p2 = null)
 	{
 		if (mWebRequest == null)
 		{
 			Debug.Log("WebRequest initialise error, should CreateRequest first!");
 			yield break;
 		}
-		mWebRequest.timeout = _0024nXA;
+		mWebRequest.timeout = _0024IyA;
 		yield return mWebRequest.SendWebRequest();
 		if (mWebRequest.isNetworkError || mWebRequest.isHttpError || !string.IsNullOrEmpty(mWebRequest.error))
 		{
 			Debug.LogErrorFormat("[Http]: {0} Error {1}", mWebRequest.url, mWebRequest.error);
-			_1?.Invoke(mWebRequest);
+			p2?.Invoke(mWebRequest);
 		}
 		else
 		{
-			_1?.Invoke(mWebRequest);
+			p1?.Invoke(mWebRequest);
 		}
 		mWebRequest.Dispose();
 		mWebRequest = null;
-		MonoSingleton<HttpManager>.Instance._0024Qob(this);
+		MonoSingleton<HttpManager>.Instance._0024WOb(this);
 	}
 }

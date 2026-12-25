@@ -32,24 +32,24 @@ public class CurrencyItemUIController : UIControllerBase
 
 	private event Action<int, ItemType> EventOnItemClick;
 
-	public void ShowItem(int _1, bool _1 = false, Action<int, ItemType> _1 = null)
+	public void ShowItem(int p1, bool p2 = false, Action<int, ItemType> p3 = null)
 	{
-		ShowItem(_1, null, _1, _1);
+		ShowItem(p1, null, p2, p3);
 	}
 
-	public void ShowItem(int _1, long? _1, bool _1 = false, Action<int, ItemType> _1 = null)
+	public void ShowItem(int p1, long? p2, bool p3 = false, Action<int, ItemType> p4 = null)
 	{
-		EventOnItemClick = _1;
-		m_isShowMaxCount = _1;
-		ItemId = _1;
-		ItemType = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1)?.ItemType ?? ItemType.ItemType_Unknow;
+		EventOnItemClick = p4;
+		m_isShowMaxCount = p3;
+		ItemId = p1;
+		ItemType = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1)?.ItemType ?? ItemType.ItemType_Unknow;
 		CurrencyItemType = CurrencyItemType.Item;
-		ShowImpl(_1);
+		ShowImpl(p2);
 	}
 
 	public void InitEnergy()
 	{
-		ButtonEx buttonEx = UIUtility.FindChildComponent<ButtonEx>(gameObject, "ClickAreaButton", _1: false);
+		ButtonEx buttonEx = UIUtility.FindChildComponent<ButtonEx>(gameObject, "ClickAreaButton", p3: false);
 		if (null != buttonEx)
 		{
 			buttonEx.onClick.RemoveAllListeners();
@@ -62,17 +62,17 @@ public class CurrencyItemUIController : UIControllerBase
 		CurrencyItemType = CurrencyItemType.Energy;
 		if ((bool)m_text)
 		{
-			m_text.text = GameStaticVar.gamePlayer._0024YiD() + "/" + GameStaticVar.gamePlayer._0024aID();
+			m_text.text = GameStaticVar.gamePlayer._0024AJD() + "/" + GameStaticVar.gamePlayer._0024cJD();
 		}
 	}
 
-	private void ShowImpl(long? _1)
+	private void ShowImpl(long? p1)
 	{
 		UIUtility.SetItemIcon(m_icon, ItemId, ItemType);
-		ItemCount = _1 ?? BagUtilty.GetItemNum(ItemId, ItemType);
+		ItemCount = p1 ?? BagUtilty.GetItemNum(ItemId, ItemType);
 		if ((bool)m_text)
 		{
-			m_text.text = (m_isShowMaxCount ? $"{ItemCount}/{GameStaticVar.gamePlayer._0024GHD(ItemType, ItemId)}" : ItemCount.ToString());
+			m_text.text = (m_isShowMaxCount ? $"{ItemCount}/{GameStaticVar.gamePlayer._0024IID(ItemType, ItemId)}" : ItemCount.ToString());
 		}
 	}
 
@@ -102,7 +102,7 @@ public class CurrencyItemUIController : UIControllerBase
 				m_clickArea.onClick.AddListener(OnButtonClick);
 			}
 		}
-		m_addButton = UIUtility.FindChildComponent<Button>(base.transform.gameObject, "AddButton", _1: false);
+		m_addButton = UIUtility.FindChildComponent<Button>(base.transform.gameObject, "AddButton", p3: false);
 		if (m_addButton != null)
 		{
 			m_addButton.onClick.AddListener(OnButtonClick);
@@ -133,16 +133,16 @@ public class CurrencyItemUIController : UIControllerBase
 				EventOnItemClick(ItemId, ItemType);
 				return;
 			}
-			GameObject gameObject = base.gameObject;
+			GameObject p = gameObject;
 			if ((bool)m_button)
 			{
-				gameObject = m_button.gameObject;
+				p = m_button.gameObject;
 			}
 			else if ((bool)m_clickArea)
 			{
-				gameObject = m_clickArea.gameObject;
+				p = m_clickArea.gameObject;
 			}
-			CommonItemIconUIController.ShowDefaultItemClickDesc(ItemType, ItemId, gameObject);
+			CommonItemIconUIController.ShowDefaultItemClickDesc(ItemType, ItemId, p);
 		}
 	}
 }

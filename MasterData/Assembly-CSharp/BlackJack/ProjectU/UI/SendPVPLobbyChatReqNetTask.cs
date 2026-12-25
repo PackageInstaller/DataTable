@@ -6,9 +6,9 @@ public class SendPVPLobbyChatReqNetTask : NetWorkTaskBase<SendPVPLobbyChatReqNet
 {
 	public ChatInfo ChatInfo { get; private set; }
 
-	public SendPVPLobbyChatReqNetTask(ChatInfo _1)
+	public SendPVPLobbyChatReqNetTask(ChatInfo p1)
 	{
-		ChatInfo = _1;
+		ChatInfo = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -28,9 +28,9 @@ public class SendPVPLobbyChatReqNetTask : NetWorkTaskBase<SendPVPLobbyChatReqNet
 		m_playerContext.EventOnPVPLobbyChatAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

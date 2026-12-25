@@ -41,9 +41,9 @@ public class MapStateMachine
 
 	public MapBaseState PreState { get; set; }
 
-	public void Init(CommonUITask _1)
+	public void Init(CommonUITask p1)
 	{
-		m_commonUITask = _1;
+		m_commonUITask = p1;
 		m_worldMapState = CreateState(WorldMapOrEnterBattleState.WorldMap) as WorldMapState;
 		m_worldMapLoadState = CreateState(WorldMapOrEnterBattleState.WorldMapLoad) as WorldMapLoadState;
 		m_enterBattleState = CreateState(WorldMapOrEnterBattleState.EnterBattle) as EnterBattleState;
@@ -55,25 +55,25 @@ public class MapStateMachine
 		m_mlSceneMapState = CreateState(WorldMapOrEnterBattleState.MLSceneMap) as MLSceneMapState;
 		m_activityCampMapState = CreateState(WorldMapOrEnterBattleState.ActivityCampMap) as ActivityCampMapState;
 		m_strangeMazeMapState = CreateState(WorldMapOrEnterBattleState.NewStrangeMaze) as StrangeMazeMapState;
-		Singleton<EventManager>.Instance._0024qNb(EventID.Common_WorldMap_OnloadComplete, WorldMapLoadComplete);
+		Singleton<EventManager>.Instance._0024wob(EventID.Common_WorldMap_OnloadComplete, WorldMapLoadComplete);
 	}
 
 	public void UnInit()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.Common_WorldMap_OnloadComplete, WorldMapLoadComplete);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Common_WorldMap_OnloadComplete, WorldMapLoadComplete);
 	}
 
-	public void ChangeStateTo(MapBaseState _1)
+	public void ChangeStateTo(MapBaseState p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			PreState = CurrentState;
 			if (PreState != null)
 			{
 				PreState.OnExit();
 			}
-			Debug.Log($"[MapStateMachine] ChangeStateTo {_1.state}");
-			CurrentState = _1;
+			Debug.Log($"[MapStateMachine] ChangeStateTo {p1.state}");
+			CurrentState = p1;
 			CurrentState.OnEnter();
 		}
 	}
@@ -87,16 +87,16 @@ public class MapStateMachine
 		}
 	}
 
-	public void EnterWorldMap(int _1, int _1, bool _1 = true, Action _1 = null)
+	public void EnterWorldMap(int p1, int p2, bool p3 = true, Action p4 = null)
 	{
-		m_worldMapLoadState.SetEnterMapParam(_1, _1, _1);
-		m_worldMapState.SetEnterMapParam(_1, _1);
+		m_worldMapLoadState.SetEnterMapParam(p1, p2, p3);
+		m_worldMapState.SetEnterMapParam(p1, p4);
 		ChangeStateTo(m_worldMapLoadState);
 	}
 
-	public void EnterCamp(Func<bool> _1 = null)
+	public void EnterCamp(Func<bool> p1 = null)
 	{
-		m_campMapState.SetParam("onenterend", _1);
+		m_campMapState.SetParam("onenterend", p1);
 		ChangeStateTo(m_campMapState);
 	}
 
@@ -110,62 +110,62 @@ public class MapStateMachine
 		ChangeStateTo(m_pvpBattleAgainState);
 	}
 
-	public void EnterMLSceneMap(int _1, UIIntent _1 = null)
+	public void EnterMLSceneMap(int p1, UIIntent p2 = null)
 	{
-		m_mlSceneMapState.SetParam("activityID", _1);
-		m_mlSceneMapState.SetParam("prevIntent", _1);
+		m_mlSceneMapState.SetParam("activityID", p1);
+		m_mlSceneMapState.SetParam("prevIntent", p2);
 		ChangeStateTo(m_mlSceneMapState);
 	}
 
-	public void EnterActivityCampMap(int _1 = 0, Func<bool> _1 = null, UIIntent _1 = null)
+	public void EnterActivityCampMap(int p1 = 0, Func<bool> p2 = null, UIIntent p3 = null)
 	{
-		m_activityCampMapState.SetParam("activityID", _1);
-		m_activityCampMapState.SetParam("onenterend", _1);
-		m_activityCampMapState.SetParam("prevIntent", _1);
+		m_activityCampMapState.SetParam("activityID", p1);
+		m_activityCampMapState.SetParam("onenterend", p2);
+		m_activityCampMapState.SetParam("prevIntent", p3);
 		ChangeStateTo(m_activityCampMapState);
 	}
 
-	public void EnterXianJianMap(bool _1 = true, Action _1 = null)
+	public void EnterXianJianMap(bool p1 = true, Action p2 = null)
 	{
-		m_xianJianMapState.SetEnterMapParam(_1, _1);
+		m_xianJianMapState.SetEnterMapParam(p1, p2);
 		ChangeStateTo(m_xianJianMapState);
 	}
 
-	public void EnterBaoQingTianMap(bool _1 = true, Action _1 = null)
+	public void EnterBaoQingTianMap(bool p1 = true, Action p2 = null)
 	{
-		m_baoQTMapState.SetEnterMapParam(_1, _1);
+		m_baoQTMapState.SetEnterMapParam(p1, p2);
 		ChangeStateTo(m_baoQTMapState);
 	}
 
-	public void EnterMidAutumnMap(int _1, int _1 = 1, Action _1 = null)
+	public void EnterMidAutumnMap(int p1, int p2 = 1, Action p3 = null)
 	{
-		m_midAutumnMapState.SetParam(_1, _1, _1);
+		m_midAutumnMapState.SetParam(p1, p2, p3);
 		ChangeStateTo(m_midAutumnMapState);
 	}
 
-	public void EnterStrangeMazeMap(bool _1 = true, Action _1 = null)
+	public void EnterStrangeMazeMap(bool p1 = true, Action p2 = null)
 	{
-		m_strangeMazeMapState.SetEnterMapParam(_1, _1);
+		m_strangeMazeMapState.SetEnterMapParam(p1, p2);
 		ChangeStateTo(m_strangeMazeMapState);
 	}
 
-	public void SetWorldMapLoadStateLoading(bool _1)
+	public void SetWorldMapLoadStateLoading(bool p1)
 	{
 		if (m_worldMapLoadState != null)
 		{
-			m_worldMapLoadState.SetStopLoading(_1);
+			m_worldMapLoadState.SetStopLoading(p1);
 		}
 	}
 
-	public void WaitPrevStateIsDone(Action _1)
+	public void WaitPrevStateIsDone(Action p1)
 	{
-		m_corutineHelper.StartCorutine(WaitCoroutine(8f, _1));
+		m_corutineHelper.StartCorutine(WaitCoroutine(8f, p1));
 	}
 
-	private MapBaseState CreateState(WorldMapOrEnterBattleState _1)
+	private MapBaseState CreateState(WorldMapOrEnterBattleState p1)
 	{
 		MapBaseState mapBaseState = null;
-		switch (_1)
+		switch (p1)
 		{
 		case WorldMapOrEnterBattleState.WorldMapLoad:
 			mapBaseState = new WorldMapLoadState();
@@ -188,7 +188,7 @@ public class MapStateMachine
 			mapBaseState.Init(this);
 			break;
 		default:
-			switch (_1)
+			switch (p1)
 			{
 			case WorldMapOrEnterBattleState.CampMap:
 				mapBaseState = new CampMapState();
@@ -233,7 +233,7 @@ public class MapStateMachine
 		ChangeStateTo(m_worldMapState);
 	}
 
-	private IEnumerator WaitCoroutine(float _1, Action _1)
+	private IEnumerator WaitCoroutine(float p1, Action p2)
 	{
 		if (CurrentState != null)
 		{
@@ -248,8 +248,8 @@ public class MapStateMachine
 			Debug.Log("[CommonUITask]start waiting prev state loading finish");
 			while (CurrentState.m_corutineHelper.GetCount() > 0)
 			{
-				_1 -= Time.unscaledDeltaTime;
-				if (_1 < 0f)
+				p1 -= Time.unscaledDeltaTime;
+				if (p1 < 0f)
 				{
 					Debug.LogErrorFormat("[CommonUITask]waiting state({0}) loading finish expired!!", CurrentState.ToString());
 					break;
@@ -257,12 +257,12 @@ public class MapStateMachine
 				yield return null;
 			}
 			Debug.Log("[CommonUITask]end waiting prev state loading finish");
-			_1?.Invoke();
+			p2?.Invoke();
 			m_isSomeOneWaiting = false;
 		}
 		else
 		{
-			_1?.Invoke();
+			p2?.Invoke();
 		}
 	}
 }

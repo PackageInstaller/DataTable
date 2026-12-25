@@ -95,14 +95,14 @@ public sealed class ProPlayerLostRewardRetrievalInfo : IMessage<ProPlayerLostRew
 	}
 
 	[DebuggerNonUserCode]
-	public ProPlayerLostRewardRetrievalInfo(ProPlayerLostRewardRetrievalInfo _1)
+	public ProPlayerLostRewardRetrievalInfo(ProPlayerLostRewardRetrievalInfo p1)
 		: this()
 	{
-		TriggerTime_ = _1.TriggerTime_;
-		LostDayCount_ = _1.LostDayCount_;
-		CommonRetrieval_ = _1.CommonRetrieval_;
-		PaidRetrieval_ = _1.PaidRetrieval_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TriggerTime_ = p1.TriggerTime_;
+		LostDayCount_ = p1.LostDayCount_;
+		CommonRetrieval_ = p1.CommonRetrieval_;
+		PaidRetrieval_ = p1.PaidRetrieval_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProPlayerLostRewardRetrievalInfo : IMessage<ProPlayerLostRew
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPlayerLostRewardRetrievalInfo);
+		return Equals(p1 as ProPlayerLostRewardRetrievalInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPlayerLostRewardRetrievalInfo _1)
+	public bool Equals(ProPlayerLostRewardRetrievalInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TriggerTime != _1.TriggerTime)
+		if (TriggerTime != p1.TriggerTime)
 		{
 			return false;
 		}
-		if (LostDayCount != _1.LostDayCount)
+		if (LostDayCount != p1.LostDayCount)
 		{
 			return false;
 		}
-		if (CommonRetrieval != _1.CommonRetrieval)
+		if (CommonRetrieval != p1.CommonRetrieval)
 		{
 			return false;
 		}
-		if (PaidRetrieval != _1.PaidRetrieval)
+		if (PaidRetrieval != p1.PaidRetrieval)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProPlayerLostRewardRetrievalInfo : IMessage<ProPlayerLostRew
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TriggerTime != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt64(TriggerTime);
+			p1.WriteRawTag(8);
+			p1.WriteInt64(TriggerTime);
 		}
 		if (LostDayCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LostDayCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LostDayCount);
 		}
 		if (CommonRetrieval)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(CommonRetrieval);
+			p1.WriteRawTag(24);
+			p1.WriteBool(CommonRetrieval);
 		}
 		if (PaidRetrieval)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(PaidRetrieval);
+			p1.WriteRawTag(32);
+			p1.WriteBool(PaidRetrieval);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProPlayerLostRewardRetrievalInfo : IMessage<ProPlayerLostRew
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPlayerLostRewardRetrievalInfo _1)
+	public void MergeFrom(ProPlayerLostRewardRetrievalInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TriggerTime != 0L)
+			if (p1.TriggerTime != 0L)
 			{
-				TriggerTime = _1.TriggerTime;
+				TriggerTime = p1.TriggerTime;
 			}
-			if (_1.LostDayCount != 0)
+			if (p1.LostDayCount != 0)
 			{
-				LostDayCount = _1.LostDayCount;
+				LostDayCount = p1.LostDayCount;
 			}
-			if (_1.CommonRetrieval)
+			if (p1.CommonRetrieval)
 			{
-				CommonRetrieval = _1.CommonRetrieval;
+				CommonRetrieval = p1.CommonRetrieval;
 			}
-			if (_1.PaidRetrieval)
+			if (p1.PaidRetrieval)
 			{
-				PaidRetrieval = _1.PaidRetrieval;
+				PaidRetrieval = p1.PaidRetrieval;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TriggerTime = _1.ReadInt64();
+				TriggerTime = p1.ReadInt64();
 				break;
 			case 16u:
-				LostDayCount = _1.ReadInt32();
+				LostDayCount = p1.ReadInt32();
 				break;
 			case 24u:
-				CommonRetrieval = _1.ReadBool();
+				CommonRetrieval = p1.ReadBool();
 				break;
 			case 32u:
-				PaidRetrieval = _1.ReadBool();
+				PaidRetrieval = p1.ReadBool();
 				break;
 			}
 		}

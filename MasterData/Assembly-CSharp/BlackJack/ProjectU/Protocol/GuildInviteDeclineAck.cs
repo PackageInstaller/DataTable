@@ -61,12 +61,12 @@ public sealed class GuildInviteDeclineAck : IMessage<GuildInviteDeclineAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public GuildInviteDeclineAck(GuildInviteDeclineAck _1)
+	public GuildInviteDeclineAck(GuildInviteDeclineAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		GuildId_ = _1.GuildId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		GuildId_ = p1.GuildId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class GuildInviteDeclineAck : IMessage<GuildInviteDeclineAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildInviteDeclineAck);
+		return Equals(p1 as GuildInviteDeclineAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildInviteDeclineAck _1)
+	public bool Equals(GuildInviteDeclineAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (GuildId != _1.GuildId)
+		if (GuildId != p1.GuildId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class GuildInviteDeclineAck : IMessage<GuildInviteDeclineAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (GuildId != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteUInt64(GuildId);
+			p1.WriteRawTag(16);
+			p1.WriteUInt64(GuildId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class GuildInviteDeclineAck : IMessage<GuildInviteDeclineAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildInviteDeclineAck _1)
+	public void MergeFrom(GuildInviteDeclineAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.GuildId != 0L)
+			if (p1.GuildId != 0L)
 			{
-				GuildId = _1.GuildId;
+				GuildId = p1.GuildId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				GuildId = _1.ReadUInt64();
+				GuildId = p1.ReadUInt64();
 				break;
 			}
 		}

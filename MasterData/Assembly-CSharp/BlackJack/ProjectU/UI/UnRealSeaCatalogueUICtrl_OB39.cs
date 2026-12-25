@@ -74,7 +74,7 @@ public class UnRealSeaCatalogueUICtrl_OB39 : UIControllerBase
 		if (m_itemPool != null)
 		{
 			m_itemPool.CreatePools();
-			m_PrefabItem.SetActiveSafely(_1: false);
+			m_PrefabItem.SetActiveSafely(p2: false);
 			m_PrefabItem.SetParent(m_itemPool.gameObject);
 		}
 		GameObjectUtility.AddControllerToGameObject<UnRealSeaItemContainer_OB39>(m_PrefabItem);
@@ -85,9 +85,9 @@ public class UnRealSeaCatalogueUICtrl_OB39 : UIControllerBase
 		StopAllCoroutines();
 	}
 
-	public void SetRootControl(UnRealSeaUIController_OB39 _1)
+	public void SetRootControl(UnRealSeaUIController_OB39 p1)
 	{
-		m_RootCtrl = _1;
+		m_RootCtrl = p1;
 	}
 
 	public void ClearItem()
@@ -100,7 +100,7 @@ public class UnRealSeaCatalogueUICtrl_OB39 : UIControllerBase
 		m_cfgItem = null;
 	}
 
-	public void Show(int _1 = 0)
+	public void Show(int p1 = 0)
 	{
 		ClearItem();
 		List<ConfigDataUnrealSeaInfo> list = new List<ConfigDataUnrealSeaInfo>();
@@ -108,11 +108,11 @@ public class UnRealSeaCatalogueUICtrl_OB39 : UIControllerBase
 		{
 			list.Add(ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(i));
 		}
-		int _2 = 0;
+		int p2 = 0;
 		int num = -1;
 		foreach (ConfigDataUnrealSeaInfo item in list)
 		{
-			if (PlayerContext.GamePlayer._0024PzD(m_RootCtrl.m_belongtask.m_Cfg.ActivityID, item.ID, out _2))
+			if (PlayerContext.GamePlayer._0024Rae(m_RootCtrl.m_belongtask.m_Cfg.ActivityID, item.ID, out p2))
 			{
 				num = item.ID;
 				continue;
@@ -136,13 +136,13 @@ public class UnRealSeaCatalogueUICtrl_OB39 : UIControllerBase
 			unRealSeaItemContainer_OB2.SetRootControl(m_RootCtrl);
 			unRealSeaItemContainer_OB2.m_ItemCtrl.onSelect = OnSelectItem;
 			mItems.Add(unRealSeaItemContainer_OB2);
-			bool flag = item2.ID != _1;
-			bool flag2 = PlayerContext.GamePlayer._0024PzD(m_RootCtrl.m_belongtask.m_Cfg.ActivityID, item2.ID, out _2);
-			bool flag3 = false;
-			bool flag4 = true;
+			bool flag = item2.ID != p1;
+			bool flag2 = PlayerContext.GamePlayer._0024Rae(m_RootCtrl.m_belongtask.m_Cfg.ActivityID, item2.ID, out p2);
+			bool p3 = false;
+			bool flag3 = true;
 			if (item2.DialogSectionId > 0)
 			{
-				flag3 = (flag4 = PlayerContext.GamePlayer._0024OzD(item2.ID));
+				p3 = (flag3 = PlayerContext.GamePlayer._0024Qae(item2.ID));
 			}
 			else
 			{
@@ -159,14 +159,14 @@ public class UnRealSeaCatalogueUICtrl_OB39 : UIControllerBase
 						{
 							break;
 						}
-						bool flag5 = PlayerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID);
-						bool flag6 = configDataBattleSceneInfo.BattleAchievementIds.Count == 0 && !configDataUnrealSeaLevelInfo.LoopStage;
-						bool flag7 = configDataBattleSceneInfo.BattleAchievementIds.Count > 0 && !configDataUnrealSeaLevelInfo.LoopStage;
+						bool flag4 = PlayerContext.GamePlayer._0024qae(configDataUnrealSeaLevelInfo.ID);
+						bool flag5 = configDataBattleSceneInfo.BattleAchievementIds.Count == 0 && !configDataUnrealSeaLevelInfo.LoopStage;
+						bool flag6 = configDataBattleSceneInfo.BattleAchievementIds.Count > 0 && !configDataUnrealSeaLevelInfo.LoopStage;
 						if (num4 == 0)
 						{
-							if (flag6)
+							if (flag5)
 							{
-								flag4 &= flag5;
+								flag3 &= flag4;
 							}
 							else
 							{
@@ -175,15 +175,15 @@ public class UnRealSeaCatalogueUICtrl_OB39 : UIControllerBase
 						}
 						if (num4 == 1)
 						{
-							if (!flag7)
+							if (!flag6)
 							{
 								break;
 							}
-							flag4 &= flag5;
+							flag3 &= flag4;
 							num5 += configDataBattleSceneInfo.BattleAchievementIds.Count;
-							if (flag5)
+							if (flag4)
 							{
-								IEnumerable<int> enumerable = PlayerContext.GamePlayer._0024rzD(configDataUnrealSeaLevelInfo.ID);
+								IEnumerable<int> enumerable = PlayerContext.GamePlayer._0024tae(configDataUnrealSeaLevelInfo.ID);
 								if (enumerable != null)
 								{
 									num6 += enumerable.Count();
@@ -191,12 +191,12 @@ public class UnRealSeaCatalogueUICtrl_OB39 : UIControllerBase
 							}
 						}
 					}
-					flag3 = flag4 && num6 >= num5;
+					p3 = flag3 && num6 >= num5;
 				}
 			}
 			if (num == item2.ID)
 			{
-				if (flag4)
+				if (flag3)
 				{
 					num = -1;
 				}
@@ -206,7 +206,7 @@ public class UnRealSeaCatalogueUICtrl_OB39 : UIControllerBase
 				num = item2.ID;
 			}
 			int activityID = m_RootCtrl.m_belongtask.m_Cfg.ActivityID;
-			unRealSeaItemContainer_OB2.m_ItemCtrl.Show(activityID, item2, mItems.Count - 1, !flag2, flag3, flag4, num == item2.ID);
+			unRealSeaItemContainer_OB2.m_ItemCtrl.Show(activityID, item2, mItems.Count - 1, !flag2, p3, flag3, num == item2.ID);
 			if (!flag)
 			{
 				unRealSeaItemContainer_OB2.mDetailCtrl.Show(item2, m_RootCtrl.m_belongtask.m_Cfg);
@@ -217,18 +217,18 @@ public class UnRealSeaCatalogueUICtrl_OB39 : UIControllerBase
 			}
 			else
 			{
-				unRealSeaItemContainer_OB2.SetExpand(_1: false);
+				unRealSeaItemContainer_OB2.SetExpand(p1: false);
 				num3 += unRealSeaItemContainer_OB2.m_fCollapseWidth;
 			}
 		}
 		m_RootCtrl.m_detailAnimator.Rebind();
 		if (unRealSeaItemContainer_OB != null)
 		{
-			unRealSeaItemContainer_OB.SetExpand(_1: true);
+			unRealSeaItemContainer_OB.SetExpand(p1: true);
 		}
 		num3 -= (m_ListScroll.transform as RectTransform).rect.width;
-		float num7 = ((num2 == 0f || num3 == 0f) ? 0f : Mathf.Clamp01(num2 / num3));
-		StartCoroutine(StartScrollFit(num7));
+		float p4 = ((num2 == 0f || num3 == 0f) ? 0f : Mathf.Clamp01(num2 / num3));
+		StartCoroutine(StartScrollFit(p4));
 	}
 
 	public void PlayShowUIState()
@@ -244,19 +244,19 @@ public class UnRealSeaCatalogueUICtrl_OB39 : UIControllerBase
 		Show((m_cfgItem != null) ? m_cfgItem.ID : 0);
 	}
 
-	public void OnSelectItem(ConfigDataUnrealSeaInfo _1)
+	public void OnSelectItem(ConfigDataUnrealSeaInfo p1)
 	{
-		if (!CheckWhenItemSelect(_1))
+		if (!CheckWhenItemSelect(p1))
 		{
 			return;
 		}
-		if (m_cfgItem == _1)
+		if (m_cfgItem == p1)
 		{
 			m_cfgItem = null;
 		}
 		else
 		{
-			m_cfgItem = _1;
+			m_cfgItem = p1;
 		}
 		float num = 0f;
 		float num2 = 0f;
@@ -272,48 +272,48 @@ public class UnRealSeaCatalogueUICtrl_OB39 : UIControllerBase
 			}
 			else
 			{
-				mItems.get_Item(i).SetExpand(_1: false);
+				mItems.get_Item(i).SetExpand(p1: false);
 				num2 += mItems.get_Item(i).m_fCollapseWidth;
 			}
 		}
 		num2 -= (m_ListScroll.transform as RectTransform).rect.width;
 		if (unRealSeaItemContainer_OB != null)
 		{
-			unRealSeaItemContainer_OB.SetExpand(_1: true);
-			float num3 = ((num == 0f || num2 == 0f) ? 0f : Mathf.Clamp01(num / num2));
-			StartCoroutine(StartScrollFit(num3));
+			unRealSeaItemContainer_OB.SetExpand(p1: true);
+			float p2 = ((num == 0f || num2 == 0f) ? 0f : Mathf.Clamp01(num / num2));
+			StartCoroutine(StartScrollFit(p2));
 		}
 	}
 
-	private IEnumerator StartScrollFit(float _1)
+	private IEnumerator StartScrollFit(float p1)
 	{
 		yield return null;
 		DOTween.To(() => m_ListScroll.horizontalNormalizedPosition, (float horizontalNormalizedPosition) =>
 		{
 			m_ListScroll.horizontalNormalizedPosition = horizontalNormalizedPosition;
-		}, _1, 0.4f);
+		}, p1, 0.4f);
 	}
 
-	private bool CheckWhenItemSelect(ConfigDataUnrealSeaInfo _1)
+	private bool CheckWhenItemSelect(ConfigDataUnrealSeaInfo p1)
 	{
 		int activityID = m_RootCtrl.m_belongtask.m_Cfg.ActivityID;
-		if (!PlayerContext.GamePlayer._0024PzD(activityID, _1.ID, out var _2))
+		if (!PlayerContext.GamePlayer._0024Rae(activityID, p1.ID, out var p2))
 		{
-			if (_2 == 7310 && _1.DaysSinceFuncOpen > 0)
+			if (p2 == 7310 && p1.DaysSinceFuncOpen > 0)
 			{
-				ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024VYD(activityID);
+				ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024XZD(activityID);
 				if (iLBOperationalActivityBase != null)
 				{
 					DateTime currServerTime = PlayerContext.GetCurrServerTime();
-					int days = (iLBOperationalActivityBase._0024RIe().AddDays(_1.DaysSinceFuncOpen).Date - currServerTime.Date).Days;
+					int days = (iLBOperationalActivityBase._0024Gke().AddDays(p1.DaysSinceFuncOpen).Date - currServerTime.Date).Days;
 					if (days > 0)
 					{
-						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days));
+						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityUnLockAfterDays), days));
 						return false;
 					}
 				}
 			}
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return false;
 		}
 		return true;

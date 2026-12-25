@@ -7,7 +7,7 @@ public abstract class GuildLogDataSectionBase : GuildSelfDataSectionBase
 {
 	public readonly Queue<GuildLogInfo> m_guildLogs = new Queue<GuildLogInfo>();
 
-	public override GuildDataSectionId _0024WdC()
+	public override GuildDataSectionId _0024ReC()
 	{
 		return GuildDataSectionId.LogDS;
 	}
@@ -17,15 +17,15 @@ public abstract class GuildLogDataSectionBase : GuildSelfDataSectionBase
 		m_guildLogs.Clear();
 	}
 
-	public void _0024fh(GuildLogInfo _1)
+	public void _0024fh(GuildLogInfo p1)
 	{
-		m_guildLogs.Enqueue(_1);
-		_0024uGd();
+		m_guildLogs.Enqueue(p1);
+		_0024wHd();
 	}
 
 	public void _0024Fh()
 	{
 		m_guildLogs.Dequeue();
-		_0024uGd();
+		_0024wHd();
 	}
 }

@@ -9,9 +9,9 @@ public class BotGameGetMissionRewardNetTask : NetWorkTaskBase<BotGameGetMissionR
 
 	public List<BagItem> RewardItems { get; private set; }
 
-	public BotGameGetMissionRewardNetTask(int _1)
+	public BotGameGetMissionRewardNetTask(int p1)
 	{
-		m_missionId = _1;
+		m_missionId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,10 +31,10 @@ public class BotGameGetMissionRewardNetTask : NetWorkTaskBase<BotGameGetMissionR
 		m_playerContext.EventOnBotGameGetMissionRewardAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, List<BagItem> _1)
+	private void OnNetAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		RewardItems = _1 ?? new List<BagItem>();
+		Result = p1;
+		RewardItems = p2 ?? new List<BagItem>();
 		OnTransactionComplete();
 	}
 }

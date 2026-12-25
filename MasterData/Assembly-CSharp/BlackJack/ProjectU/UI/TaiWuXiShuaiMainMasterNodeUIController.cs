@@ -14,25 +14,25 @@ internal sealed class TaiWuXiShuaiMainMasterNodeUIController : TaiWuXiShuaiMainN
 	[AutoBind("./Role", AutoBindAttribute.InitState.NotInit, true)]
 	public Image m_roleImage;
 
-	protected override void RefreshInternal(TaiWuXiShuaiMainNodeViewData _1, TaiWuXiShuaiMainNodeDisplayState _1, bool _1)
+	protected override void RefreshInternal(TaiWuXiShuaiMainNodeViewData p1, TaiWuXiShuaiMainNodeDisplayState p2, bool p3)
 	{
 		if (m_selectCircle != null)
 		{
-			m_selectCircle.SetActiveSafely(_1);
+			m_selectCircle.SetActiveSafely(p3);
 		}
-		RefreshRoleImage(_1);
+		RefreshRoleImage(p1);
 	}
 
-	protected override bool IsVisible(TaiWuXiShuaiMainNodeViewData _1, TaiWuXiShuaiMainNodeDisplayState _1)
+	protected override bool IsVisible(TaiWuXiShuaiMainNodeViewData p1, TaiWuXiShuaiMainNodeDisplayState p2)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case TaiWuXiShuaiMainNodeDisplayState.Locked:
 			return false;
 		case TaiWuXiShuaiMainNodeDisplayState.Completed:
-			if (_1 != null && _1.GetNodeConfig() != null)
+			if (p1 != null && p1.GetNodeConfig() != null)
 			{
-				return _1.GetNodeConfig().isOnce != 1;
+				return p1.GetNodeConfig().isOnce != 1;
 			}
 			return false;
 		default:
@@ -40,16 +40,16 @@ internal sealed class TaiWuXiShuaiMainMasterNodeUIController : TaiWuXiShuaiMainN
 		}
 	}
 
-	private static ConfigDataTaiWuXiShuaiMasterNodeInfo GetMasterConfig(TaiWuXiShuaiMainNodeViewData _1)
+	private static ConfigDataTaiWuXiShuaiMasterNodeInfo GetMasterConfig(TaiWuXiShuaiMainNodeViewData p1)
 	{
-		return _1?.GetMasterConfig();
+		return p1?.GetMasterConfig();
 	}
 
-	private void RefreshRoleImage(TaiWuXiShuaiMainNodeViewData _1)
+	private void RefreshRoleImage(TaiWuXiShuaiMainNodeViewData p1)
 	{
 		if (!(m_roleImage == null))
 		{
-			ConfigDataTaiWuXiShuaiMasterNodeInfo masterConfig = GetMasterConfig(_1);
+			ConfigDataTaiWuXiShuaiMasterNodeInfo masterConfig = GetMasterConfig(p1);
 			m_roleImage.SetSpriteSafely((masterConfig == null || string.IsNullOrEmpty(masterConfig.MasterPortrait)) ? null : AssetUtility.GetSprite(masterConfig.MasterPortrait));
 		}
 	}

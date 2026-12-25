@@ -124,12 +124,12 @@ public class SouShenEntryUIController : UIControllerBase
 		});
 	}
 
-	public void ShowUI(bool _1)
+	public void ShowUI(bool p1)
 	{
 		new List<int>
 		{
-			ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SouShenCardCurrency),
-			ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SouShenDustCurrency)
+			ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SouShenCardCurrency),
+			ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SouShenDustCurrency)
 		};
 		ConfigDataSouShenPVPConstInfo value = ConfigDataLoader.Instance.GetAllConfigDataSouShenPVPConstInfo().LastOrDefault().Value;
 		if (value != null)
@@ -138,7 +138,7 @@ public class SouShenEntryUIController : UIControllerBase
 		}
 		bool flag = SouShenPvPUITask.IsPvPFuncOpen() && SouShenPvPUITask.CanPvPMatch();
 		m_pvpBtnState.SetToUIStateExtra(flag ? "Normal" : "Grey");
-		SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024vee();
+		SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024DFe();
 		if (souShenGuildHallInfo == null || souShenGuildHallInfo.PVPInfo == null)
 		{
 			m_rewardState.SetToUIStateExtra("Normal");
@@ -149,35 +149,35 @@ public class SouShenEntryUIController : UIControllerBase
 			DateTime weekFirstWinDate = souShenGuildHallInfo.PVPInfo.WeekFirstWinDate;
 			bool flag2 = SouShenUIUtility.IsCrossWeek(weekFirstWinDate, GameStaticVar.playerContext.GetCurrServerTime());
 			CommonUIStateController rewardState = m_rewardState;
-			string text;
+			string p2;
 			if (weekFirstWinState == 1)
 			{
-				text = "CanGet";
+				p2 = "CanGet";
 			}
 			else
 			{
-				text = ((weekFirstWinDate != DateTime.MinValue && !flag2) ? "Open" : "Normal");
+				p2 = ((weekFirstWinDate != DateTime.MinValue && !flag2) ? "Open" : "Normal");
 			}
-			rewardState.SetToUIStateExtra(text);
+			rewardState.SetToUIStateExtra(p2);
 		}
 		m_newMapState.SetActiveSafely(SouShenUIUtility.ShowNewChapterTag());
 		m_roguelikeRedMark.SetActiveSafely(XiYouRogueEnterUIUtil.IsMissionComplete());
-		bool flag3 = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall) > 0;
-		bool flag4 = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_MENTORVOLUME) > 0;
+		bool flag3 = Singleton<RedPointSystem>.Instance._0024XPb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall) > 0;
+		bool flag4 = Singleton<RedPointSystem>.Instance._0024XPb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_MENTORVOLUME) > 0;
 		m_soushenMapRedMark.SetActiveSafely(flag3 | flag4);
-		if (_1)
+		if (p1)
 		{
 			m_mainState.SetToUIStateExtra("Show");
 		}
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

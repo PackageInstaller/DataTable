@@ -115,17 +115,17 @@ public sealed class ProCharacterListStarInfo : IMessage<ProCharacterListStarInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProCharacterListStarInfo(ProCharacterListStarInfo _1)
+	public ProCharacterListStarInfo(ProCharacterListStarInfo p1)
 		: this()
 	{
-		StargazingInfos_ = _1.StargazingInfos_.Clone();
-		AchievementInfos_ = _1.AchievementInfos_.Clone();
-		CollectionReward_ = _1.CollectionReward_;
-		Footprint_ = _1.Footprint_;
-		StargazingLevelRewardStatus_ = _1.StargazingLevelRewardStatus_.Clone();
-		BigStarStepInfos_ = _1.BigStarStepInfos_.Clone();
-		SelectBigStarStepId_ = _1.SelectBigStarStepId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		StargazingInfos_ = p1.StargazingInfos_.Clone();
+		AchievementInfos_ = p1.AchievementInfos_.Clone();
+		CollectionReward_ = p1.CollectionReward_;
+		Footprint_ = p1.Footprint_;
+		StargazingLevelRewardStatus_ = p1.StargazingLevelRewardStatus_.Clone();
+		BigStarStepInfos_ = p1.BigStarStepInfos_.Clone();
+		SelectBigStarStepId_ = p1.SelectBigStarStepId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -135,51 +135,51 @@ public sealed class ProCharacterListStarInfo : IMessage<ProCharacterListStarInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCharacterListStarInfo);
+		return Equals(p1 as ProCharacterListStarInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCharacterListStarInfo _1)
+	public bool Equals(ProCharacterListStarInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!StargazingInfos_.Equals(_1.StargazingInfos_))
+		if (!StargazingInfos_.Equals(p1.StargazingInfos_))
 		{
 			return false;
 		}
-		if (!AchievementInfos_.Equals(_1.AchievementInfos_))
+		if (!AchievementInfos_.Equals(p1.AchievementInfos_))
 		{
 			return false;
 		}
-		if (CollectionReward != _1.CollectionReward)
+		if (CollectionReward != p1.CollectionReward)
 		{
 			return false;
 		}
-		if (Footprint != _1.Footprint)
+		if (Footprint != p1.Footprint)
 		{
 			return false;
 		}
-		if (!StargazingLevelRewardStatus_.Equals(_1.StargazingLevelRewardStatus_))
+		if (!StargazingLevelRewardStatus_.Equals(p1.StargazingLevelRewardStatus_))
 		{
 			return false;
 		}
-		if (!BigStarStepInfos_.Equals(_1.BigStarStepInfos_))
+		if (!BigStarStepInfos_.Equals(p1.BigStarStepInfos_))
 		{
 			return false;
 		}
-		if (SelectBigStarStepId != _1.SelectBigStarStepId)
+		if (SelectBigStarStepId != p1.SelectBigStarStepId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -216,30 +216,30 @@ public sealed class ProCharacterListStarInfo : IMessage<ProCharacterListStarInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		StargazingInfos_.WriteTo(_1, _repeated_StargazingInfos_codec);
-		AchievementInfos_.WriteTo(_1, _repeated_AchievementInfos_codec);
+		StargazingInfos_.WriteTo(p1, _repeated_StargazingInfos_codec);
+		AchievementInfos_.WriteTo(p1, _repeated_AchievementInfos_codec);
 		if (CollectionReward)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(CollectionReward);
+			p1.WriteRawTag(32);
+			p1.WriteBool(CollectionReward);
 		}
 		if (Footprint != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Footprint);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Footprint);
 		}
-		StargazingLevelRewardStatus_.WriteTo(_1, _repeated_StargazingLevelRewardStatus_codec);
-		BigStarStepInfos_.WriteTo(_1, _repeated_BigStarStepInfos_codec);
+		StargazingLevelRewardStatus_.WriteTo(p1, _repeated_StargazingLevelRewardStatus_codec);
+		BigStarStepInfos_.WriteTo(p1, _repeated_BigStarStepInfos_codec);
 		if (SelectBigStarStepId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SelectBigStarStepId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SelectBigStarStepId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -271,61 +271,61 @@ public sealed class ProCharacterListStarInfo : IMessage<ProCharacterListStarInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCharacterListStarInfo _1)
+	public void MergeFrom(ProCharacterListStarInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			StargazingInfos_.Add(_1.StargazingInfos_);
-			AchievementInfos_.Add(_1.AchievementInfos_);
-			if (_1.CollectionReward)
+			StargazingInfos_.Add(p1.StargazingInfos_);
+			AchievementInfos_.Add(p1.AchievementInfos_);
+			if (p1.CollectionReward)
 			{
-				CollectionReward = _1.CollectionReward;
+				CollectionReward = p1.CollectionReward;
 			}
-			if (_1.Footprint != 0)
+			if (p1.Footprint != 0)
 			{
-				Footprint = _1.Footprint;
+				Footprint = p1.Footprint;
 			}
-			StargazingLevelRewardStatus_.Add(_1.StargazingLevelRewardStatus_);
-			BigStarStepInfos_.Add(_1.BigStarStepInfos_);
-			if (_1.SelectBigStarStepId != 0)
+			StargazingLevelRewardStatus_.Add(p1.StargazingLevelRewardStatus_);
+			BigStarStepInfos_.Add(p1.BigStarStepInfos_);
+			if (p1.SelectBigStarStepId != 0)
 			{
-				SelectBigStarStepId = _1.SelectBigStarStepId;
+				SelectBigStarStepId = p1.SelectBigStarStepId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				StargazingInfos_.AddEntriesFrom(_1, _repeated_StargazingInfos_codec);
+				StargazingInfos_.AddEntriesFrom(p1, _repeated_StargazingInfos_codec);
 				break;
 			case 18u:
-				AchievementInfos_.AddEntriesFrom(_1, _repeated_AchievementInfos_codec);
+				AchievementInfos_.AddEntriesFrom(p1, _repeated_AchievementInfos_codec);
 				break;
 			case 32u:
-				CollectionReward = _1.ReadBool();
+				CollectionReward = p1.ReadBool();
 				break;
 			case 40u:
-				Footprint = _1.ReadInt32();
+				Footprint = p1.ReadInt32();
 				break;
 			case 50u:
-				StargazingLevelRewardStatus_.AddEntriesFrom(_1, _repeated_StargazingLevelRewardStatus_codec);
+				StargazingLevelRewardStatus_.AddEntriesFrom(p1, _repeated_StargazingLevelRewardStatus_codec);
 				break;
 			case 58u:
-				BigStarStepInfos_.AddEntriesFrom(_1, _repeated_BigStarStepInfos_codec);
+				BigStarStepInfos_.AddEntriesFrom(p1, _repeated_BigStarStepInfos_codec);
 				break;
 			case 64u:
-				SelectBigStarStepId = _1.ReadInt32();
+				SelectBigStarStepId = p1.ReadInt32();
 				break;
 			}
 		}

@@ -12,7 +12,7 @@ using IngameDebugConsole;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianChallengeUITask).Name)
+public sealed class XianJianChallengeUITask(string p1) : UITask(typeof(XianJianChallengeUITask).Name)
 {
 	public enum ChallengeUIMode
 	{
@@ -100,13 +100,13 @@ public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianC
 	}
 
 	[ConsoleMethod("xianjianchallenge", "打开仙剑首领挑战UITask", new string[] { })]
-	public static XianJianChallengeUITask StartUITask(UIIntent _1, ChallengeUIMode _1 = ChallengeUIMode.Infos, int _1 = 0, int _1 = 0)
+	public static XianJianChallengeUITask StartUITask(UIIntent p1, ChallengeUIMode p2 = ChallengeUIMode.Infos, int p3 = 0, int p4 = 0)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XianJianChallengeUITask).Name);
-		uIIntentReturnable.SetParam("NodeId", _1);
-		uIIntentReturnable.SetParam("ChallengeUIMode", _1);
-		uIIntentReturnable.SetParam("p1", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is XianJianChallengeUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(XianJianChallengeUITask).Name);
+		uIIntentReturnable.SetParam("NodeId", p3);
+		uIIntentReturnable.SetParam("ChallengeUIMode", p2);
+		uIIntentReturnable.SetParam("p1", p4);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is XianJianChallengeUITask result))
 		{
 			Debug.LogError("start XianJianChallengeUITask error!");
 			return null;
@@ -119,11 +119,11 @@ public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianC
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -136,11 +136,11 @@ public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianC
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -160,9 +160,9 @@ public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianC
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		m_assets.Clear();
-		List<ConfigDataBossChallengeInfo>  = new List<ConfigDataBossChallengeInfo>();
-		XianJianChallengeUtils.GetChallengeInfo(ref );
-		foreach (ConfigDataBossChallengeInfo item in )
+		List<ConfigDataBossChallengeInfo> p = new List<ConfigDataBossChallengeInfo>();
+		XianJianChallengeUtils.GetChallengeInfo(ref p);
+		foreach (ConfigDataBossChallengeInfo item in p)
 		{
 			CollectSprite(m_assets, item.BgImageStr);
 		}
@@ -233,7 +233,7 @@ public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianC
 		}
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		if (m_mainCtrl.m_curMode == ChallengeUIMode.Infos)
 		{
@@ -249,7 +249,7 @@ public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianC
 		}
 	}
 
-	private void OnRankCb(UIControllerBase _1)
+	private void OnRankCb(UIControllerBase p1)
 	{
 		int entryId = XianJianChallengeUtils.GetEntryId();
 		if (entryId == 0)
@@ -267,7 +267,7 @@ public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianC
 		});
 	}
 
-	private void OnStoreCb(UIControllerBase _1)
+	private void OnStoreCb(UIControllerBase p1)
 	{
 		int entryId = XianJianChallengeUtils.GetEntryId();
 		ConfigDataBossChallengeEntryInfo configDataBossChallengeEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeEntryInfo(entryId);
@@ -282,23 +282,23 @@ public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianC
 		{
 			Debug.LogError("in OnStoreCb, storeId is error !!");
 		}
-		else if (configDataStoreInfo.ActivityID <= 0 || OperateActivityUIUtil.IsActivityOpen(configDataStoreInfo.ActivityID, _1: true))
+		else if (configDataStoreInfo.ActivityID <= 0 || OperateActivityUIUtil.IsActivityOpen(configDataStoreInfo.ActivityID, p2: true))
 		{
 			ActivityStoreExchangeUITask.StartTask(storeID, m_currIntent);
 		}
 	}
 
-	private void OnRewardCb(UIControllerBase _1)
+	private void OnRewardCb(UIControllerBase p1)
 	{
 		XianJianChallengeRewardUITask.StartUITask(m_currIntent);
 	}
 
-	private void OnExplainCb(UIControllerBase _1)
+	private void OnExplainCb(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_BossChallengeBattle);
 	}
 
-	private void OnEquipSeparatorBtnClick(UIControllerBase _1)
+	private void OnEquipSeparatorBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("XianJianChallengeUITask.OnEquipSeparatorBtnClick");
 		EquipSeparatorType curEntryEquipSeparatorType = XianJianChallengeUtils.GetCurEntryEquipSeparatorType();
@@ -315,14 +315,14 @@ public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianC
 		});
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_nodeId = _1.GetStructParam<int>("NodeId");
-			m_uiMode = _1.GetStructParam<ChallengeUIMode>("ChallengeUIMode");
-			m_afterDialogId = _1.GetStructParam<int>("p1");
-			_1.RemoveParam("p1");
+			m_nodeId = p1.GetStructParam<int>("NodeId");
+			m_uiMode = p1.GetStructParam<ChallengeUIMode>("ChallengeUIMode");
+			m_afterDialogId = p1.GetStructParam<int>("p1");
+			p1.RemoveParam("p1");
 		}
 	}
 
@@ -337,15 +337,15 @@ public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianC
 		uIIntentCustom.SetParam("ChallengeUIMode", ChallengeUIMode.Infos);
 	}
 
-	private void OnEventEnter(ConfigDataBossChallengeLevelInfo _1)
+	private void OnEventEnter(ConfigDataBossChallengeLevelInfo p1)
 	{
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024TJD(_1.ID, out _2))
+		int p2 = 0;
+		if (!m_playerContext.GamePlayer._0024VKD(p1.ID, out p2))
 		{
-			WorldMapUtil.HanleEnterLevelError(_2);
+			WorldMapUtil.HanleEnterLevelError(p2);
 			return;
 		}
-		BossChallengeBattleStartNetTask bossChallengeBattleStartNetTask = new BossChallengeBattleStartNetTask(_1.ID);
+		BossChallengeBattleStartNetTask bossChallengeBattleStartNetTask = new BossChallengeBattleStartNetTask(p1.ID);
 		bossChallengeBattleStartNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is BossChallengeBattleStartNetTask bossChallengeBattleStartNetTask2)
@@ -357,19 +357,19 @@ public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianC
 				else
 				{
 					BattleStaticVar.PreIntent = ((m_currIntent is UIIntentReturnable uIIntentReturnable) ? uIIntentReturnable.PrevTaskIntent : null);
-					ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.BattleSceneID);
+					ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.BattleSceneID);
 					bool flag = XianJianChallengeUtils.IsDialogOrScenePlayed(configDataBattleSceneInfo.PreBattleSceneId, BossPerformanceEnum.Before_Scene);
 					bool flag2 = XianJianChallengeUtils.IsDialogOrScenePlayed(configDataBattleSceneInfo.PreBattleSceneId, BossPerformanceEnum.After_Scene);
-					if (!XianJianChallengeUtils.IsDialogOrScenePlayed(_1.DeforeDialogueId, BossPerformanceEnum.Before_Dialog))
+					if (!XianJianChallengeUtils.IsDialogOrScenePlayed(p1.DeforeDialogueId, BossPerformanceEnum.Before_Dialog))
 					{
-						ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(_1.DeforeDialogueId);
-						BattleType battleType = GameStaticVar.gamePlayer._0024iJd();
-						Singleton<HappeningManager>.Instance.StartHappening(battleType, _1.BattleSceneID, configDataDialogueInfo, 0, flag, flag2);
-						XianJianChallengeUtils.SetDialogOrSceneIsPlayed(_1.DeforeDialogueId, BossPerformanceEnum.Before_Dialog);
+						ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(p1.DeforeDialogueId);
+						BattleType p3 = GameStaticVar.gamePlayer._0024kKd();
+						Singleton<HappeningManager>.Instance.StartHappening(p3, p1.BattleSceneID, configDataDialogueInfo, 0, flag, flag2);
+						XianJianChallengeUtils.SetDialogOrSceneIsPlayed(p1.DeforeDialogueId, BossPerformanceEnum.Before_Dialog);
 					}
 					else
 					{
-						Singleton<BattleManager>.Instance.StartBattle(_1.BattleSceneID, flag, _1: true, flag2);
+						Singleton<BattleManager>.Instance.StartBattle(p1.BattleSceneID, flag, p3: true, flag2);
 					}
 				}
 			}
@@ -377,17 +377,17 @@ public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianC
 		bossChallengeBattleStartNetTask.Start();
 	}
 
-	private void OnResetCb(ConfigDataBossChallengeInfo _1)
+	private void OnResetCb(ConfigDataBossChallengeInfo p1)
 	{
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BossChallengeTip1), () =>
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_BossChallengeTip1), () =>
 		{
-			StartResetNetTask(_1);
+			StartResetNetTask(p1);
 		}, null);
 	}
 
-	private void StartResetNetTask(ConfigDataBossChallengeInfo _1)
+	private void StartResetNetTask(ConfigDataBossChallengeInfo p1)
 	{
-		BossChallengeResetNetTask bossChallengeResetNetTask = new BossChallengeResetNetTask(_1.ID);
+		BossChallengeResetNetTask bossChallengeResetNetTask = new BossChallengeResetNetTask(p1.ID);
 		bossChallengeResetNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is BossChallengeResetNetTask bossChallengeResetNetTask2)

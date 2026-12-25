@@ -7,18 +7,18 @@ namespace BlackJack.ProjectU.Common;
 
 public static class TearlessGateHelper
 {
-	private static List<Func<int, int, IEnumerable<int>>> _0024PTA = new List<Func<int, int, IEnumerable<int>>>
+	private static List<Func<int, int, IEnumerable<int>>> _0024IuA = new List<Func<int, int, IEnumerable<int>>>
 	{
-		(int num, int count) => Enumerable.Range(0, count),
-		(int num, int num2) => Enumerable.Range((num - 1) * num2, num2),
-		(int count, int num) => from num2 in Enumerable.Range(0, count)
-			select num2 * num,
-		(int count, int num) => from num2 in Enumerable.Range(0, count)
-			select num2 * num + num - 1,
-		(int num, int num2) => _0024iMb(num, num2).Concat(_0024IMb(num, num2)).Concat(_0024jMb(num, num2)).Concat(_0024JMb(num, num2))
+		(int p1, int p2) => Enumerable.Range(0, p2),
+		(int p1, int p2) => Enumerable.Range((p1 - 1) * p2, p2),
+		(int p1, int p2) => from num in Enumerable.Range(0, p1)
+			select num * p2,
+		(int p1, int p2) => from num in Enumerable.Range(0, p1)
+			select num * p2 + p2 - 1,
+		(int p1, int p2) => _0024onb(p1, p2).Concat(_0024Onb(p1, p2)).Concat(_0024pnb(p1, p2)).Concat(_0024Pnb(p1, p2))
 	};
 
-	private static Dictionary<TearlessGateEventType, TearlessGateGridType> _0024qTA = new Dictionary<TearlessGateEventType, TearlessGateGridType>
+	private static Dictionary<TearlessGateEventType, TearlessGateGridType> _0024juA = new Dictionary<TearlessGateEventType, TearlessGateGridType>
 	{
 		{
 			TearlessGateEventType.TearlessGateEventType_Invalid,
@@ -114,20 +114,20 @@ public static class TearlessGateHelper
 		}
 	};
 
-	public static int _0024eMb(int _1, int _1)
+	public static int _0024knb(int p1, int p2)
 	{
-		ConfigDataTearlessGateGameInfo configDataTearlessGateGameInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateGameInfo(_1);
-		if (configDataTearlessGateGameInfo == null || configDataTearlessGateGameInfo.EnergyCostList.Count == 0 || _1 < 0)
+		ConfigDataTearlessGateGameInfo configDataTearlessGateGameInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateGameInfo(p1);
+		if (configDataTearlessGateGameInfo == null || configDataTearlessGateGameInfo.EnergyCostList.Count == 0 || p2 < 0)
 		{
 			return 0;
 		}
-		_1 = Math.Min(configDataTearlessGateGameInfo.EnergyCostList.Count - 1, _1);
-		return configDataTearlessGateGameInfo.EnergyCostList.get_Item(_1);
+		p2 = Math.Min(configDataTearlessGateGameInfo.EnergyCostList.Count - 1, p2);
+		return configDataTearlessGateGameInfo.EnergyCostList.get_Item(p2);
 	}
 
-	public static int _0024EMb(int _1)
+	public static int _0024Knb(int p1)
 	{
-		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1);
+		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1);
 		if (configDataTearlessGateEventInfo == null)
 		{
 			return -1;
@@ -140,9 +140,9 @@ public static class TearlessGateHelper
 		return configDataTearlessGateEventInfo2.ID;
 	}
 
-	public static int _0024fMb(int _1)
+	public static int _0024lnb(int p1)
 	{
-		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1);
+		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1);
 		if (configDataTearlessGateEventInfo == null)
 		{
 			return -1;
@@ -155,106 +155,106 @@ public static class TearlessGateHelper
 		return configDataTearlessGateEventInfo?.ID ?? (-1);
 	}
 
-	public static bool _0024FMb(TearlessGateGridType _1)
+	public static bool _0024Lnb(TearlessGateGridType p1)
 	{
-		if (_1 != TearlessGateGridType.Invalid && _1 != TearlessGateGridType.Empty && _1 != TearlessGateGridType.Block && _1 != TearlessGateGridType.StartPoint && _1 != TearlessGateGridType.Shop && _1 != TearlessGateGridType.EnterHiddenLevel)
+		if (p1 != TearlessGateGridType.Invalid && p1 != TearlessGateGridType.Empty && p1 != TearlessGateGridType.Block && p1 != TearlessGateGridType.StartPoint && p1 != TearlessGateGridType.Shop && p1 != TearlessGateGridType.EnterHiddenLevel)
 		{
-			return _1 != TearlessGateGridType.ExitHiddenLevel;
+			return p1 != TearlessGateGridType.ExitHiddenLevel;
 		}
 		return false;
 	}
 
-	public static Grid2D _0024gMb(int _1, int _1)
+	public static Grid2D _0024mnb(int p1, int p2)
 	{
-		return new Grid2D(_1 / _1, _1 % _1);
+		return new Grid2D(p1 / p2, p1 % p2);
 	}
 
-	public static int _0024GMb(Grid2D _1, int _1)
+	public static int _0024Mnb(Grid2D p1, int p2)
 	{
-		return _1.X * _1 + _1.Y;
+		return p1.X * p2 + p1.Y;
 	}
 
-	public static TearlessGateGridInfo _0024hMb(Grid2D _1)
+	public static TearlessGateGridInfo _0024nnb(Grid2D p1)
 	{
 		return new TearlessGateGridInfo
 		{
-			Pos = _1,
+			Pos = p1,
 			EventId = -1,
 			GridType = TearlessGateGridType.Empty
 		};
 	}
 
-	public static Func<int, int, IEnumerable<int>> _0024HMb(int _1)
+	public static Func<int, int, IEnumerable<int>> _0024Nnb(int p1)
 	{
-		return _0024PTA.get_Item(_1 - 1);
+		return _0024IuA.get_Item(p1 - 1);
 	}
 
-	private static IEnumerable<int> _0024iMb(int _1, int _1)
+	private static IEnumerable<int> _0024onb(int p1, int p2)
 	{
-		return Enumerable.Range(0, _1);
+		return Enumerable.Range(0, p2);
 	}
 
-	private static IEnumerable<int> _0024IMb(int _1, int _1)
+	private static IEnumerable<int> _0024Onb(int p1, int p2)
 	{
-		return Enumerable.Range((_1 - 1) * _1, _1);
+		return Enumerable.Range((p1 - 1) * p2, p2);
 	}
 
-	private static IEnumerable<int> _0024jMb(int _1, int _1)
+	private static IEnumerable<int> _0024pnb(int p1, int p2)
 	{
-		return from num in Enumerable.Range(0, _1)
-			select num * _1;
+		return from num in Enumerable.Range(0, p1)
+			select num * p2;
 	}
 
-	private static IEnumerable<int> _0024JMb(int _1, int _1)
+	private static IEnumerable<int> _0024Pnb(int p1, int p2)
 	{
-		return from num in Enumerable.Range(0, _1)
-			select num * _1 + _1 - 1;
+		return from num in Enumerable.Range(0, p1)
+			select num * p2 + p2 - 1;
 	}
 
-	private static IEnumerable<int> _0024kMb(int _1, int _1)
+	private static IEnumerable<int> _0024qnb(int p1, int p2)
 	{
-		return _0024iMb(_1, _1).Concat(_0024IMb(_1, _1)).Concat(_0024jMb(_1, _1)).Concat(_0024JMb(_1, _1));
+		return _0024onb(p1, p2).Concat(_0024Onb(p1, p2)).Concat(_0024pnb(p1, p2)).Concat(_0024Pnb(p1, p2));
 	}
 
-	public static TearlessGateGridType _0024KMb(TearlessGateEventType _1)
+	public static TearlessGateGridType _0024Qnb(TearlessGateEventType p1)
 	{
-		if (!_0024qTA.TryGetValue(_1, out var value))
+		if (!_0024juA.TryGetValue(p1, out var value))
 		{
-			DebugUtility._0024rdb("TearlessGateConst.GetGridType invalid eventType={0}", _1);
+			DebugUtility._0024WDb("TearlessGateConst.GetGridType invalid eventType={0}", p1);
 			return TearlessGateGridType.Empty;
 		}
 		return value;
 	}
 
-	public static bool _0024lMb(int _1, TearlessGateDamageResultFlag _1)
+	public static bool _0024rnb(int p1, TearlessGateDamageResultFlag p2)
 	{
-		return ((uint)_1 & (uint)_1) != 0;
+		return ((uint)p1 & (uint)p2) != 0;
 	}
 
-	public static TearlessGateDamageViewInfo _0024LMb(TearlessGateDamageInfo _1, TearlessGateBattleGridInfo _1)
+	public static TearlessGateDamageViewInfo _0024Rnb(TearlessGateDamageInfo p1, TearlessGateBattleGridInfo p2)
 	{
 		return new TearlessGateDamageViewInfo
 		{
-			Damage = _1,
-			CurrHp = _1.Hp,
-			MaxHp = _1.MaxHp
+			Damage = p1,
+			CurrHp = p2.Hp,
+			MaxHp = p2.MaxHp
 		};
 	}
 
-	public static TearlessGateHealViewInfo _0024mMb(TearlessGateHealInfo _1, TearlessGateBattleGridInfo _1)
+	public static TearlessGateHealViewInfo _0024snb(TearlessGateHealInfo p1, TearlessGateBattleGridInfo p2)
 	{
 		return new TearlessGateHealViewInfo
 		{
-			HealInfo = _1,
-			Hp = _1.Hp,
-			MaxHp = _1.MaxHp
+			HealInfo = p1,
+			Hp = p2.Hp,
+			MaxHp = p2.MaxHp
 		};
 	}
 
-	public static Dictionary<int, int> _0024MMb(int _1)
+	public static Dictionary<int, int> _0024Snb(int p1)
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		ConfigDataTearlessGateEventGroupInfo configDataTearlessGateEventGroupInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventGroupInfo(_1);
+		ConfigDataTearlessGateEventGroupInfo configDataTearlessGateEventGroupInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventGroupInfo(p1);
 		if (configDataTearlessGateEventGroupInfo == null)
 		{
 			return dictionary;

@@ -16,13 +16,13 @@ public class PrefabControllerBase : MonoBehaviour
 
 	public string CtrlName => m_ctrlName;
 
-	public virtual void Initlize(string _1, bool _1)
+	public virtual void Initlize(string p1, bool p2)
 	{
 		if (!m_inited)
 		{
 			m_inited = true;
-			m_ctrlName = _1;
-			if (_1)
+			m_ctrlName = p1;
+			if (p2)
 			{
 				BindFields();
 			}
@@ -30,18 +30,18 @@ public class PrefabControllerBase : MonoBehaviour
 		}
 	}
 
-	public T GetAssetInContainer<T>(string _1) where T : UnityEngine.Object
+	public T GetAssetInContainer<T>(string p1) where T : UnityEngine.Object
 	{
 		if (m_resContainer == null)
 		{
 			return null;
 		}
-		return m_resContainer.GetAsset(_1) as T;
+		return m_resContainer.GetAsset(p1) as T;
 	}
 
-	public UnityEngine.Object GetAssetInContainer(string _1)
+	public UnityEngine.Object GetAssetInContainer(string p1)
 	{
-		return GetAssetInContainer<UnityEngine.Object>(_1);
+		return GetAssetInContainer<UnityEngine.Object>(p1);
 	}
 
 	public void BindResContainer()
@@ -93,49 +93,49 @@ public class PrefabControllerBase : MonoBehaviour
 	{
 	}
 
-	protected virtual UnityEngine.Object BindFieldImpl(Type _1, string _1, AutoBindAttribute.InitState _1, string _1, string _1 = null, bool _1 = false)
+	protected virtual UnityEngine.Object BindFieldImpl(Type p1, string p2, AutoBindAttribute.InitState p3, string p4, string p5 = null, bool p6 = false)
 	{
 		UnityEngine.Object result = null;
-		GameObject childByPath = GetChildByPath(_1);
+		GameObject childByPath = GetChildByPath(p2);
 		if (childByPath == null)
 		{
-			if (!_1)
+			if (!p6)
 			{
-				Debug.LogError($"BindFields fail can not found child {_1} in {gameObject} {GetType().Name}");
+				Debug.LogError($"BindFields fail can not found child {p2} in {gameObject} {GetType().Name}");
 			}
 			return null;
 		}
-		if (_1 == typeof(GameObject))
+		if (p1 == typeof(GameObject))
 		{
 			result = childByPath;
 		}
-		else if (_1.IsSubclassOf(typeof(PrefabControllerBase)))
+		else if (p1.IsSubclassOf(typeof(PrefabControllerBase)))
 		{
-			PrefabControllerBase prefabControllerBase = childByPath.GetComponent(_1) as PrefabControllerBase;
+			PrefabControllerBase prefabControllerBase = childByPath.GetComponent(p1) as PrefabControllerBase;
 			if (prefabControllerBase == null)
 			{
-				if (!_1)
+				if (!p6)
 				{
-					Debug.LogError($"BindFields fail can not found comp in child {_1} {_1.Name}");
+					Debug.LogError($"BindFields fail can not found comp in child {p2} {p1.Name}");
 				}
 				return null;
 			}
 			result = prefabControllerBase;
 		}
-		else if (_1.IsSubclassOf(typeof(Component)))
+		else if (p1.IsSubclassOf(typeof(Component)))
 		{
-			Component component = childByPath.GetComponent(_1);
+			Component component = childByPath.GetComponent(p1);
 			if (component == null)
 			{
-				if (!_1)
+				if (!p6)
 				{
-					Debug.LogError($"BindFields fail can not found comp in child {_1} {_1.Name}");
+					Debug.LogError($"BindFields fail can not found comp in child {p2} {p1.Name}");
 				}
 				return null;
 			}
 			result = component;
 		}
-		switch (_1)
+		switch (p3)
 		{
 		case AutoBindAttribute.InitState.Active:
 			childByPath.SetActive(value: true);
@@ -147,18 +147,18 @@ public class PrefabControllerBase : MonoBehaviour
 		return result;
 	}
 
-	public GameObject GetChildByPath(string _1)
+	public GameObject GetChildByPath(string p1)
 	{
-		int num = _1.LastIndexOf("../");
+		int num = p1.LastIndexOf("../");
 		Transform transform = null;
 		if (num == -1)
 		{
-			num = _1.IndexOf('/');
+			num = p1.IndexOf('/');
 			if (num == -1)
 			{
 				return gameObject;
 			}
-			string n = _1.Substring(num + 1);
+			string n = p1.Substring(num + 1);
 			transform = base.transform.Find(n);
 		}
 		else
@@ -170,7 +170,7 @@ public class PrefabControllerBase : MonoBehaviour
 				num2--;
 				parent = parent.parent;
 			}
-			string n2 = _1.Substring(num + 3);
+			string n2 = p1.Substring(num + 3);
 			transform = parent.Find(n2);
 		}
 		if (transform == null)
@@ -180,40 +180,40 @@ public class PrefabControllerBase : MonoBehaviour
 		return transform.gameObject;
 	}
 
-	public static PrefabControllerBase AddControllerToGameObject(GameObject _1, string _1, TypeDNName _1, string _1, string _1 = null, bool _1 = false)
+	public static PrefabControllerBase AddControllerToGameObject(GameObject p1, string p2, TypeDNName p3, string p4, string p5 = null, bool p6 = false)
 	{
-		Type type = ClassLoader.Instance.LoadType(_1);
+		Type type = ClassLoader.Instance.LoadType(p3);
 		if (type == null)
 		{
-			Debug.LogError($"AddControllerToGameObject fail for {_1.m_typeFullName}");
+			Debug.LogError($"AddControllerToGameObject fail for {p3.m_typeFullName}");
 			return null;
 		}
-		int num = _1.IndexOf('/');
+		int num = p2.IndexOf('/');
 		PrefabControllerBase prefabControllerBase;
 		if (num == -1)
 		{
-			if (_1.name.Contains(_1))
+			if (p1.name.Contains(p2))
 			{
-				prefabControllerBase = _1.GetComponent(type) as PrefabControllerBase;
+				prefabControllerBase = p1.GetComponent(type) as PrefabControllerBase;
 				if (prefabControllerBase != null)
 				{
 					return prefabControllerBase;
 				}
-				prefabControllerBase = _1.AddComponent(type) as PrefabControllerBase;
+				prefabControllerBase = p1.AddComponent(type) as PrefabControllerBase;
 				if (prefabControllerBase != null)
 				{
-					prefabControllerBase.Initlize(_1, _1);
+					prefabControllerBase.Initlize(p4, p6);
 				}
 				return prefabControllerBase;
 			}
-			Debug.LogError($"AddControllerToGameObject fail path error {_1}");
+			Debug.LogError($"AddControllerToGameObject fail path error {p2}");
 			return null;
 		}
-		string n = _1.Substring(num + 1);
-		Transform transform = _1.transform.Find(n);
+		string n = p2.Substring(num + 1);
+		Transform transform = p1.transform.Find(n);
 		if (transform == null)
 		{
-			Debug.LogError($"AddControllerToGameObject fail path error {_1}");
+			Debug.LogError($"AddControllerToGameObject fail path error {p2}");
 			return null;
 		}
 		GameObject gameObject = transform.gameObject;
@@ -225,7 +225,7 @@ public class PrefabControllerBase : MonoBehaviour
 		prefabControllerBase = gameObject.AddComponent(type) as PrefabControllerBase;
 		if (prefabControllerBase != null)
 		{
-			prefabControllerBase.Initlize(_1, _1);
+			prefabControllerBase.Initlize(p4, p6);
 		}
 		return prefabControllerBase;
 	}

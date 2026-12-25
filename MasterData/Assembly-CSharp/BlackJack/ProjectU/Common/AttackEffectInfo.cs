@@ -14,18 +14,18 @@ public class AttackEffectInfo
 	{
 	}
 
-	public AttackEffectInfo(BattleActorBase _1, DamageInfo _1, HealInfo _1)
+	public AttackEffectInfo(BattleActorBase p1, DamageInfo p2, HealInfo p3)
 	{
-		m_destActor = _1;
-		m_damageInfo = _1;
-		m_healInfo = _1;
+		m_destActor = p1;
+		m_damageInfo = p2;
+		m_healInfo = p3;
 		m_dmgCount = 0;
 	}
 
-	public AttackEffectInfo _0024yyA()
+	public AttackEffectInfo _0024sYA()
 	{
-		DamageInfo damageInfo = ((m_damageInfo != null) ? m_damageInfo._0024JyA() : null);
-		HealInfo healInfo = ((m_healInfo != null) ? m_healInfo._0024KyA() : null);
-		return new AttackEffectInfo(m_destActor, damageInfo, healInfo);
+		DamageInfo p = ((m_damageInfo != null) ? m_damageInfo._0024DYA() : null);
+		HealInfo p2 = ((m_healInfo != null) ? m_healInfo._0024EYA() : null);
+		return new AttackEffectInfo(m_destActor, p, p2);
 	}
 }

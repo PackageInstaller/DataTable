@@ -219,7 +219,7 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ItemDescriptStrKey
@@ -234,7 +234,7 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 		}
 	}
 
-	public string ItemDescript => ConfigDataUtils._0024MGb(ItemDescriptStrKey);
+	public string ItemDescript => ConfigDataUtils._0024Shb(ItemDescriptStrKey);
 
 	[DebuggerNonUserCode]
 	public string StoryDescriptStrKey
@@ -249,7 +249,7 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 		}
 	}
 
-	public string StoryDescript => ConfigDataUtils._0024MGb(StoryDescriptStrKey);
+	public string StoryDescript => ConfigDataUtils._0024Shb(StoryDescriptStrKey);
 
 	[DebuggerNonUserCode]
 	public string ItemDescriptTitleStrKey
@@ -264,7 +264,7 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 		}
 	}
 
-	public string ItemDescriptTitle => ConfigDataUtils._0024MGb(ItemDescriptTitleStrKey);
+	public string ItemDescriptTitle => ConfigDataUtils._0024Shb(ItemDescriptTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string ItemDescriptDetailStrKey
@@ -279,7 +279,7 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 		}
 	}
 
-	public string ItemDescriptDetail => ConfigDataUtils._0024MGb(ItemDescriptDetailStrKey);
+	public string ItemDescriptDetail => ConfigDataUtils._0024Shb(ItemDescriptDetailStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataClimbTowerTreasureCardInfo()
@@ -287,26 +287,26 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataClimbTowerTreasureCardInfo(ConfigDataClimbTowerTreasureCardInfo _1)
+	public ConfigDataClimbTowerTreasureCardInfo(ConfigDataClimbTowerTreasureCardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityId_ = _1.ActivityId_;
-		TreasureCardType_ = _1.TreasureCardType_;
-		CharId_ = _1.CharId_.Clone();
-		P1_ = _1.P1_;
-		P2_ = _1.P2_;
-		PropertiesList_ = _1.PropertiesList_.Clone();
-		UnlockConds_ = _1.UnlockConds_.Clone();
-		StackLimitCount_ = _1.StackLimitCount_;
-		Rarity_ = _1.Rarity_;
-		Icon_ = _1.Icon_;
-		NameStrKey_ = _1.NameStrKey_;
-		ItemDescriptStrKey_ = _1.ItemDescriptStrKey_;
-		StoryDescriptStrKey_ = _1.StoryDescriptStrKey_;
-		ItemDescriptTitleStrKey_ = _1.ItemDescriptTitleStrKey_;
-		ItemDescriptDetailStrKey_ = _1.ItemDescriptDetailStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityId_ = p1.ActivityId_;
+		TreasureCardType_ = p1.TreasureCardType_;
+		CharId_ = p1.CharId_.Clone();
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		PropertiesList_ = p1.PropertiesList_.Clone();
+		UnlockConds_ = p1.UnlockConds_.Clone();
+		StackLimitCount_ = p1.StackLimitCount_;
+		Rarity_ = p1.Rarity_;
+		Icon_ = p1.Icon_;
+		NameStrKey_ = p1.NameStrKey_;
+		ItemDescriptStrKey_ = p1.ItemDescriptStrKey_;
+		StoryDescriptStrKey_ = p1.StoryDescriptStrKey_;
+		ItemDescriptTitleStrKey_ = p1.ItemDescriptTitleStrKey_;
+		ItemDescriptDetailStrKey_ = p1.ItemDescriptDetailStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -316,87 +316,87 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataClimbTowerTreasureCardInfo);
+		return Equals(p1 as ConfigDataClimbTowerTreasureCardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataClimbTowerTreasureCardInfo _1)
+	public bool Equals(ConfigDataClimbTowerTreasureCardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (TreasureCardType != _1.TreasureCardType)
+		if (TreasureCardType != p1.TreasureCardType)
 		{
 			return false;
 		}
-		if (!CharId_.Equals(_1.CharId_))
+		if (!CharId_.Equals(p1.CharId_))
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (P2 != _1.P2)
+		if (P2 != p1.P2)
 		{
 			return false;
 		}
-		if (!PropertiesList_.Equals(_1.PropertiesList_))
+		if (!PropertiesList_.Equals(p1.PropertiesList_))
 		{
 			return false;
 		}
-		if (!UnlockConds_.Equals(_1.UnlockConds_))
+		if (!UnlockConds_.Equals(p1.UnlockConds_))
 		{
 			return false;
 		}
-		if (StackLimitCount != _1.StackLimitCount)
+		if (StackLimitCount != p1.StackLimitCount)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (ItemDescriptStrKey != _1.ItemDescriptStrKey)
+		if (ItemDescriptStrKey != p1.ItemDescriptStrKey)
 		{
 			return false;
 		}
-		if (StoryDescriptStrKey != _1.StoryDescriptStrKey)
+		if (StoryDescriptStrKey != p1.StoryDescriptStrKey)
 		{
 			return false;
 		}
-		if (ItemDescriptTitleStrKey != _1.ItemDescriptTitleStrKey)
+		if (ItemDescriptTitleStrKey != p1.ItemDescriptTitleStrKey)
 		{
 			return false;
 		}
-		if (ItemDescriptDetailStrKey != _1.ItemDescriptDetailStrKey)
+		if (ItemDescriptDetailStrKey != p1.ItemDescriptDetailStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -472,79 +472,79 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityId);
 		}
 		if (TreasureCardType != ClimbTowerTreasureCardType.ClimbTowerTreasureCardType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)TreasureCardType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)TreasureCardType);
 		}
-		CharId_.WriteTo(_1, _repeated_CharId_codec);
+		CharId_.WriteTo(p1, _repeated_CharId_codec);
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(P1);
 		}
 		if (P2 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(P2);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(P2);
 		}
-		PropertiesList_.WriteTo(_1, _repeated_PropertiesList_codec);
-		UnlockConds_.WriteTo(_1, _repeated_UnlockConds_codec);
+		PropertiesList_.WriteTo(p1, _repeated_PropertiesList_codec);
+		UnlockConds_.WriteTo(p1, _repeated_UnlockConds_codec);
 		if (StackLimitCount != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(StackLimitCount);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(StackLimitCount);
 		}
 		if (Rarity != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(Rarity);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(Rarity);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(98);
+			p1.WriteString(Icon);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameStrKey);
 		}
 		if (ItemDescriptStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(ItemDescriptStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(ItemDescriptStrKey);
 		}
 		if (StoryDescriptStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(StoryDescriptStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(StoryDescriptStrKey);
 		}
 		if (ItemDescriptTitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(ItemDescriptTitleStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(ItemDescriptTitleStrKey);
 		}
 		if (ItemDescriptDetailStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(ItemDescriptDetailStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(ItemDescriptDetailStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -615,28 +615,28 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataClimbTowerTreasureCardInfo _1)
+	public void MergeFrom(ConfigDataClimbTowerTreasureCardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
-		if (_1.TreasureCardType != ClimbTowerTreasureCardType.ClimbTowerTreasureCardType_Unknow)
+		if (p1.TreasureCardType != ClimbTowerTreasureCardType.ClimbTowerTreasureCardType_Unknow)
 		{
-			TreasureCardType = _1.TreasureCardType;
+			TreasureCardType = p1.TreasureCardType;
 		}
 		if (CharId_ == CommonFields.DefaultInts)
 		{
 			CharId_ = CommonFields.TempInts;
-			CharId_.Add(_1.CharId_);
+			CharId_.Add(p1.CharId_);
 			if (CharId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -648,20 +648,20 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 		}
 		else
 		{
-			CharId_.Add(_1.CharId_);
+			CharId_.Add(p1.CharId_);
 		}
-		if (_1.P1 != 0)
+		if (p1.P1 != 0)
 		{
-			P1 = _1.P1;
+			P1 = p1.P1;
 		}
-		if (_1.P2 != 0)
+		if (p1.P2 != 0)
 		{
-			P2 = _1.P2;
+			P2 = p1.P2;
 		}
 		if (PropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			PropertiesList_ = CommonFields.TempCommonPropertyInfos;
-			PropertiesList_.Add(_1.PropertiesList_);
+			PropertiesList_.Add(p1.PropertiesList_);
 			if (PropertiesList_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -673,12 +673,12 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 		}
 		else
 		{
-			PropertiesList_.Add(_1.PropertiesList_);
+			PropertiesList_.Add(p1.PropertiesList_);
 		}
 		if (UnlockConds_ == CommonFields.DefaultInts)
 		{
 			UnlockConds_ = CommonFields.TempInts;
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 			if (UnlockConds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -690,69 +690,69 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 		}
 		else
 		{
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 		}
-		if (_1.StackLimitCount != 0)
+		if (p1.StackLimitCount != 0)
 		{
-			StackLimitCount = _1.StackLimitCount;
+			StackLimitCount = p1.StackLimitCount;
 		}
-		if (_1.Rarity != 0)
+		if (p1.Rarity != 0)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.ItemDescriptStrKey.Length != 0)
+		if (p1.ItemDescriptStrKey.Length != 0)
 		{
-			ItemDescriptStrKey = _1.ItemDescriptStrKey;
+			ItemDescriptStrKey = p1.ItemDescriptStrKey;
 		}
-		if (_1.StoryDescriptStrKey.Length != 0)
+		if (p1.StoryDescriptStrKey.Length != 0)
 		{
-			StoryDescriptStrKey = _1.StoryDescriptStrKey;
+			StoryDescriptStrKey = p1.StoryDescriptStrKey;
 		}
-		if (_1.ItemDescriptTitleStrKey.Length != 0)
+		if (p1.ItemDescriptTitleStrKey.Length != 0)
 		{
-			ItemDescriptTitleStrKey = _1.ItemDescriptTitleStrKey;
+			ItemDescriptTitleStrKey = p1.ItemDescriptTitleStrKey;
 		}
-		if (_1.ItemDescriptDetailStrKey.Length != 0)
+		if (p1.ItemDescriptDetailStrKey.Length != 0)
 		{
-			ItemDescriptDetailStrKey = _1.ItemDescriptDetailStrKey;
+			ItemDescriptDetailStrKey = p1.ItemDescriptDetailStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 32u:
-				TreasureCardType_ = (ClimbTowerTreasureCardType)_1.ReadEnum();
+				TreasureCardType_ = (ClimbTowerTreasureCardType)p1.ReadEnum();
 				break;
 			case 40u:
 			case 42u:
 				if (CharId_ == CommonFields.DefaultInts)
 				{
 					CharId_ = CommonFields.TempInts;
-					CharId_.AddEntriesFrom(_1, _repeated_CharId_codec);
+					CharId_.AddEntriesFrom(p1, _repeated_CharId_codec);
 					if (CharId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -764,20 +764,20 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 				}
 				else
 				{
-					CharId_.AddEntriesFrom(_1, _repeated_CharId_codec);
+					CharId_.AddEntriesFrom(p1, _repeated_CharId_codec);
 				}
 				break;
 			case 48u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 56u:
-				P2 = _1.ReadInt32();
+				P2 = p1.ReadInt32();
 				break;
 			case 66u:
 				if (PropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					PropertiesList_ = CommonFields.TempCommonPropertyInfos;
-					PropertiesList_.AddEntriesFrom(_1, _repeated_PropertiesList_codec);
+					PropertiesList_.AddEntriesFrom(p1, _repeated_PropertiesList_codec);
 					if (PropertiesList_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -789,7 +789,7 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 				}
 				else
 				{
-					PropertiesList_.AddEntriesFrom(_1, _repeated_PropertiesList_codec);
+					PropertiesList_.AddEntriesFrom(p1, _repeated_PropertiesList_codec);
 				}
 				break;
 			case 72u:
@@ -797,7 +797,7 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 				if (UnlockConds_ == CommonFields.DefaultInts)
 				{
 					UnlockConds_ = CommonFields.TempInts;
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 					if (UnlockConds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -809,32 +809,32 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 				}
 				else
 				{
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 				}
 				break;
 			case 80u:
-				StackLimitCount = _1.ReadInt32();
+				StackLimitCount = p1.ReadInt32();
 				break;
 			case 88u:
-				Rarity = _1.ReadInt32();
+				Rarity = p1.ReadInt32();
 				break;
 			case 98u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				ItemDescriptStrKey = string.Intern(_1.ReadString());
+				ItemDescriptStrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				StoryDescriptStrKey = string.Intern(_1.ReadString());
+				StoryDescriptStrKey = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				ItemDescriptTitleStrKey = string.Intern(_1.ReadString());
+				ItemDescriptTitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 138u:
-				ItemDescriptDetailStrKey = string.Intern(_1.ReadString());
+				ItemDescriptDetailStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -112,15 +112,15 @@ public sealed class ConfigDataCTriditionalStyleBufDropInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCTriditionalStyleBufDropInfo(ConfigDataCTriditionalStyleBufDropInfo _1)
+	public ConfigDataCTriditionalStyleBufDropInfo(ConfigDataCTriditionalStyleBufDropInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BasicWeight_ = _1.BasicWeight_;
-		ExtraWeight_ = _1.ExtraWeight_;
-		HighLevelWeight_ = _1.HighLevelWeight_;
-		RelatedWeight_ = _1.RelatedWeight_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BasicWeight_ = p1.BasicWeight_;
+		ExtraWeight_ = p1.ExtraWeight_;
+		HighLevelWeight_ = p1.HighLevelWeight_;
+		RelatedWeight_ = p1.RelatedWeight_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataCTriditionalStyleBufDropInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCTriditionalStyleBufDropInfo);
+		return Equals(p1 as ConfigDataCTriditionalStyleBufDropInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCTriditionalStyleBufDropInfo _1)
+	public bool Equals(ConfigDataCTriditionalStyleBufDropInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BasicWeight != _1.BasicWeight)
+		if (BasicWeight != p1.BasicWeight)
 		{
 			return false;
 		}
-		if (ExtraWeight != _1.ExtraWeight)
+		if (ExtraWeight != p1.ExtraWeight)
 		{
 			return false;
 		}
-		if (HighLevelWeight != _1.HighLevelWeight)
+		if (HighLevelWeight != p1.HighLevelWeight)
 		{
 			return false;
 		}
-		if (RelatedWeight != _1.RelatedWeight)
+		if (RelatedWeight != p1.RelatedWeight)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataCTriditionalStyleBufDropInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BasicWeight != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BasicWeight);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BasicWeight);
 		}
 		if (ExtraWeight != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ExtraWeight);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ExtraWeight);
 		}
 		if (HighLevelWeight != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(HighLevelWeight);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(HighLevelWeight);
 		}
 		if (RelatedWeight != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(RelatedWeight);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(RelatedWeight);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataCTriditionalStyleBufDropInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCTriditionalStyleBufDropInfo _1)
+	public void MergeFrom(ConfigDataCTriditionalStyleBufDropInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BasicWeight != 0)
+			if (p1.BasicWeight != 0)
 			{
-				BasicWeight = _1.BasicWeight;
+				BasicWeight = p1.BasicWeight;
 			}
-			if (_1.ExtraWeight != 0)
+			if (p1.ExtraWeight != 0)
 			{
-				ExtraWeight = _1.ExtraWeight;
+				ExtraWeight = p1.ExtraWeight;
 			}
-			if (_1.HighLevelWeight != 0)
+			if (p1.HighLevelWeight != 0)
 			{
-				HighLevelWeight = _1.HighLevelWeight;
+				HighLevelWeight = p1.HighLevelWeight;
 			}
-			if (_1.RelatedWeight != 0)
+			if (p1.RelatedWeight != 0)
 			{
-				RelatedWeight = _1.RelatedWeight;
+				RelatedWeight = p1.RelatedWeight;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BasicWeight = _1.ReadInt32();
+				BasicWeight = p1.ReadInt32();
 				break;
 			case 32u:
-				ExtraWeight = _1.ReadInt32();
+				ExtraWeight = p1.ReadInt32();
 				break;
 			case 40u:
-				HighLevelWeight = _1.ReadInt32();
+				HighLevelWeight = p1.ReadInt32();
 				break;
 			case 48u:
-				RelatedWeight = _1.ReadInt32();
+				RelatedWeight = p1.ReadInt32();
 				break;
 			}
 		}

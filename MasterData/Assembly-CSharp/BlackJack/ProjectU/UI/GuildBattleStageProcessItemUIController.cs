@@ -29,25 +29,25 @@ public class GuildBattleStageProcessItemUIController : UIControllerBase
 	[AutoBind("./TimeText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_dayText;
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		m_stage = (GuildBattleClientStageProcessState)_1;
+		m_stage = (GuildBattleClientStageProcessState)p1;
 	}
 
 	public void UpdateItem()
 	{
 		GuildBattleClientStageProcessState curClientState = GetCurClientState();
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p;
 		if (m_stage == curClientState)
 		{
-			text = "Now";
+			p = "Now";
 		}
 		else
 		{
-			text = ((m_stage > curClientState) ? "Empty" : "Passed");
+			p = ((m_stage > curClientState) ? "Empty" : "Passed");
 		}
-		stateCtrl.SetToUIStateExtra(text);
+		stateCtrl.SetToUIStateExtra(p);
 		if (m_stage == curClientState)
 		{
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
@@ -70,7 +70,7 @@ public class GuildBattleStageProcessItemUIController : UIControllerBase
 				dateTime = GuildBattleUtil.GetStageStartTime(GuildBattleStage.Battle_4);
 				break;
 			}
-			m_dayText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TheDayth), (currServerTime - dateTime).Days + 1);
+			m_dayText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_TheDayth), (currServerTime - dateTime).Days + 1);
 		}
 	}
 

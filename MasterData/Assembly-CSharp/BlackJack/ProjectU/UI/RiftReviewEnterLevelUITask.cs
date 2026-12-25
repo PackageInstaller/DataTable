@@ -7,7 +7,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class RiftReviewEnterLevelUITask(string _1) : UITask(typeof(RiftReviewEnterLevelUITask).Name)
+public class RiftReviewEnterLevelUITask(string p1) : UITask(typeof(RiftReviewEnterLevelUITask).Name)
 {
 	private RiftReviewEnterLevelUIController m_mainCtrl;
 
@@ -40,23 +40,23 @@ public class RiftReviewEnterLevelUITask(string _1) : UITask(typeof(RiftReviewEnt
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static RiftReviewEnterLevelUITask StartUITask(UIIntent _1, ConfigDataRiftReviewSectionInfo _1)
+	public static RiftReviewEnterLevelUITask StartUITask(UIIntent p1, ConfigDataRiftReviewSectionInfo p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(RiftReviewEnterLevelUITask).Name);
-		uIIntentReturnable.SetParam("ConfigDataRiftReviewSectionInfo", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(RiftReviewEnterLevelUITask).Name);
+		uIIntentReturnable.SetParam("ConfigDataRiftReviewSectionInfo", p2);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as RiftReviewEnterLevelUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -99,20 +99,20 @@ public class RiftReviewEnterLevelUITask(string _1) : UITask(typeof(RiftReviewEnt
 		}
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnEnterSection(UIControllerBase _1)
+	private void OnEnterSection(UIControllerBase p1)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024nce(m_confSection.ID, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024pde(m_confSection.ID, out p2))
 		{
-			WorldMapUtil.HanleEnterLevelError(_2);
+			WorldMapUtil.HanleEnterLevelError(p2);
 		}
 		else
 		{
@@ -120,9 +120,9 @@ public class RiftReviewEnterLevelUITask(string _1) : UITask(typeof(RiftReviewEnt
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_confSection = uIIntentCustom.GetClassParam<ConfigDataRiftReviewSectionInfo>("ConfigDataRiftReviewSectionInfo");
 			m_confLvConf = ConfigDataLoader.Instance.GetConfigDataRiftReviewLevelInfo(m_confSection.RiftLevelId);

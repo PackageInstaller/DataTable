@@ -2,40 +2,40 @@ namespace BlackJack.ProjectU.Common;
 
 public class FaBaoActorDCProvider : IFaBaoActorDCProvider
 {
-	private readonly IFaBaoActorDataContainer _0024GZA;
+	private readonly IFaBaoActorDataContainer _0024eab;
 
-	public FaBaoActorDCProvider(IFaBaoActorDataContainer _1)
+	public FaBaoActorDCProvider(IFaBaoActorDataContainer p1)
 	{
-		_0024GZA = _1;
+		_0024eab = p1;
 	}
 
-	public ICommonActorFaBaoDataContainer _0024qpd()
+	public ICommonActorFaBaoDataContainer _0024sqd()
 	{
-		return _0024GZA;
+		return _0024eab;
 	}
 
-	public IFaBaoActorBasicDataContainer _0024Qpd()
+	public IFaBaoActorBasicDataContainer _0024Sqd()
 	{
-		return _0024GZA;
+		return _0024eab;
 	}
 
-	public IFaBaoActorForgeDataContainer _0024rpd()
+	public IFaBaoActorForgeDataContainer _0024tqd()
 	{
-		return _0024GZA;
+		return _0024eab;
 	}
 
-	public IFaBaoActorSoulDataContainer _0024Rpd()
+	public IFaBaoActorSoulDataContainer _0024Tqd()
 	{
-		return _0024GZA;
+		return _0024eab;
 	}
 
-	public IFaBaoActorEnchantDataContainer _0024spd()
+	public IFaBaoActorEnchantDataContainer _0024uqd()
 	{
-		return _0024GZA;
+		return _0024eab;
 	}
 
-	public IFaBaoActorDataContainer _0024Spd()
+	public IFaBaoActorDataContainer _0024Uqd()
 	{
-		return _0024GZA;
+		return _0024eab;
 	}
 }

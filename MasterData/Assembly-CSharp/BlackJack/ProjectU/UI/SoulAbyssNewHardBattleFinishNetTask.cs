@@ -24,11 +24,11 @@ public class SoulAbyssNewHardBattleFinishNetTask : NetWorkTaskBase
 
 	public List<BagItem> CompletedRewards => m_completedRewards;
 
-	public SoulAbyssNewHardBattleFinishNetTask(int _1, bool _1, BattleRecord _1)
+	public SoulAbyssNewHardBattleFinishNetTask(int p1, bool p2, BattleRecord p3)
 	{
-		m_round = _1;
-		m_isFirstHalf = _1;
-		m_record = _1;
+		m_round = p1;
+		m_isFirstHalf = p2;
+		m_record = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -48,18 +48,18 @@ public class SoulAbyssNewHardBattleFinishNetTask : NetWorkTaskBase
 		m_playerContext.EventOnAbysslChallengeNewHardBattleFinishAck -= OnBattleFinishAck;
 	}
 
-	private void OnBattleFinishAck(int _1, List<BagItem> _1)
+	private void OnBattleFinishAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			m_completedRewards.AddRange(_1);
+			m_completedRewards.AddRange(p2);
 		}
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024EhD();
 		m_achievementIds.Clear();
 		if (abyssChallengeRoundInfo != null)
 		{

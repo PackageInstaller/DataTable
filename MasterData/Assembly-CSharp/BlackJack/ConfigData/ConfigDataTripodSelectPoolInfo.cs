@@ -105,15 +105,15 @@ public sealed class ConfigDataTripodSelectPoolInfo : IMessage<ConfigDataTripodSe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTripodSelectPoolInfo(ConfigDataTripodSelectPoolInfo _1)
+	public ConfigDataTripodSelectPoolInfo(ConfigDataTripodSelectPoolInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		CostItemId_ = _1.CostItemId_;
-		CostItemPrice_ = _1.CostItemPrice_;
-		Groups_ = _1.Groups_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		CostItemId_ = p1.CostItemId_;
+		CostItemPrice_ = p1.CostItemPrice_;
+		Groups_ = p1.Groups_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ConfigDataTripodSelectPoolInfo : IMessage<ConfigDataTripodSe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTripodSelectPoolInfo);
+		return Equals(p1 as ConfigDataTripodSelectPoolInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTripodSelectPoolInfo _1)
+	public bool Equals(ConfigDataTripodSelectPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (CostItemId != _1.CostItemId)
+		if (CostItemId != p1.CostItemId)
 		{
 			return false;
 		}
-		if (CostItemPrice != _1.CostItemPrice)
+		if (CostItemPrice != p1.CostItemPrice)
 		{
 			return false;
 		}
-		if (!Groups_.Equals(_1.Groups_))
+		if (!Groups_.Equals(p1.Groups_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ConfigDataTripodSelectPoolInfo : IMessage<ConfigDataTripodSe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (CostItemId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CostItemId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CostItemId);
 		}
 		if (CostItemPrice != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CostItemPrice);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CostItemPrice);
 		}
-		Groups_.WriteTo(_1, _repeated_Groups_codec);
+		Groups_.WriteTo(p1, _repeated_Groups_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,32 +255,32 @@ public sealed class ConfigDataTripodSelectPoolInfo : IMessage<ConfigDataTripodSe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTripodSelectPoolInfo _1)
+	public void MergeFrom(ConfigDataTripodSelectPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
-		if (_1.CostItemId != 0)
+		if (p1.CostItemId != 0)
 		{
-			CostItemId = _1.CostItemId;
+			CostItemId = p1.CostItemId;
 		}
-		if (_1.CostItemPrice != 0)
+		if (p1.CostItemPrice != 0)
 		{
-			CostItemPrice = _1.CostItemPrice;
+			CostItemPrice = p1.CostItemPrice;
 		}
 		if (Groups_ == CommonFields.DefaultTripodGroupLevelInfos)
 		{
 			Groups_ = CommonFields.TempTripodGroupLevelInfos;
-			Groups_.Add(_1.Groups_);
+			Groups_.Add(p1.Groups_);
 			if (Groups_.Count != 0)
 			{
 				CommonFields.TempTripodGroupLevelInfos = new RepeatedField<TripodGroupLevelInfo>();
@@ -292,39 +292,39 @@ public sealed class ConfigDataTripodSelectPoolInfo : IMessage<ConfigDataTripodSe
 		}
 		else
 		{
-			Groups_.Add(_1.Groups_);
+			Groups_.Add(p1.Groups_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				CostItemId = _1.ReadInt32();
+				CostItemId = p1.ReadInt32();
 				break;
 			case 40u:
-				CostItemPrice = _1.ReadInt32();
+				CostItemPrice = p1.ReadInt32();
 				break;
 			case 50u:
 				if (Groups_ == CommonFields.DefaultTripodGroupLevelInfos)
 				{
 					Groups_ = CommonFields.TempTripodGroupLevelInfos;
-					Groups_.AddEntriesFrom(_1, _repeated_Groups_codec);
+					Groups_.AddEntriesFrom(p1, _repeated_Groups_codec);
 					if (Groups_.Count != 0)
 					{
 						CommonFields.TempTripodGroupLevelInfos = new RepeatedField<TripodGroupLevelInfo>();
@@ -336,7 +336,7 @@ public sealed class ConfigDataTripodSelectPoolInfo : IMessage<ConfigDataTripodSe
 				}
 				else
 				{
-					Groups_.AddEntriesFrom(_1, _repeated_Groups_codec);
+					Groups_.AddEntriesFrom(p1, _repeated_Groups_codec);
 				}
 				break;
 			}

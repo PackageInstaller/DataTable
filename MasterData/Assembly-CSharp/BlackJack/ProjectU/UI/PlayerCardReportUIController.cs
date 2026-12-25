@@ -84,52 +84,52 @@ public sealed class PlayerCardReportUIController : UIControllerBase
 
 	public event Action<PlayerCardReportItem2UIController, bool> EventOnSelect;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SetData(BusinessCard _1)
+	public void SetData(BusinessCard p1)
 	{
-		m_cardInfo = _1;
-		m_isMyself = m_cardInfo.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024ojD());
+		m_cardInfo = p1;
+		m_isMyself = m_cardInfo.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024qkD());
 	}
 
 	public void SwitchAndUpdateReportUI()
 	{
-		m_switchState.SetToUIStateExtra("Zhulu", true);
-		SetSelectToggle(_1: true);
+		m_switchState.SetToUIStateExtra("Zhulu", p2: true);
+		SetSelectToggle(p1: true);
 		ShowList();
 		ShowContent();
 	}
 
 	public void SwitchAndUpdateCharSettingUI()
 	{
-		SetSelectToggle(_1: false);
+		SetSelectToggle(p1: false);
 		RefreshCharSettingUI();
-		m_switchState.SetToUIStateExtra("Hero", true);
+		m_switchState.SetToUIStateExtra("Hero", p2: true);
 	}
 
 	public void CleanCache()
 	{
 	}
 
-	public void ShowZhuLuToggle(bool _1)
+	public void ShowZhuLuToggle(bool p1)
 	{
-		m_zhuluToggle.SetActiveSafely(_1);
-		m_headToggleZhulu.SetActiveSafely(_1);
+		m_zhuluToggle.SetActiveSafely(p1);
+		m_headToggleZhulu.SetActiveSafely(p1);
 	}
 
-	public void ShowHeroToggle(bool _1)
+	public void ShowHeroToggle(bool p1)
 	{
-		m_heroToggle.SetActiveSafely(_1);
-		m_headToggleHero.SetActiveSafely(_1);
+		m_heroToggle.SetActiveSafely(p1);
+		m_headToggleHero.SetActiveSafely(p1);
 	}
 
-	public void SetSelectToggle(bool _1)
+	public void SetSelectToggle(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_zhuluToggle.GetComponent<CommonUIStateController>().SetToUIStateExtra("Select");
 			if (m_heroToggle.gameObject.activeSelf)
@@ -152,8 +152,8 @@ public sealed class PlayerCardReportUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_itemPool.Setup(m_battleRemindItem2.gameObject, m_content);
 		m_item2Pool.Setup(m_battleRemindItem1.gameObject, m_content);
-		m_battleRemindItem2.SetActiveSafely(_1: false);
-		m_battleRemindItem1.SetActiveSafely(_1: false);
+		m_battleRemindItem2.SetActiveSafely(p2: false);
+		m_battleRemindItem1.SetActiveSafely(p2: false);
 		InitCharShowSettingUIs();
 	}
 
@@ -167,11 +167,11 @@ public sealed class PlayerCardReportUIController : UIControllerBase
 		InitCharShowSettingUI(m_starGroup, CharacterShowSwitchType.StarCrystal);
 	}
 
-	private void InitCharShowSettingUI(GameObject _1, CharacterShowSwitchType _1)
+	private void InitCharShowSettingUI(GameObject p1, CharacterShowSwitchType p2)
 	{
-		PlayerCardHeroSettingItemUI playerCardHeroSettingItemUI = GameObjectUtility.AddControllerToGameObject<PlayerCardHeroSettingItemUI>(_1);
+		PlayerCardHeroSettingItemUI playerCardHeroSettingItemUI = GameObjectUtility.AddControllerToGameObject<PlayerCardHeroSettingItemUI>(p1);
 		m_charSettingItemUIList.Add(playerCardHeroSettingItemUI);
-		playerCardHeroSettingItemUI.SetShowSwitchType(_1);
+		playerCardHeroSettingItemUI.SetShowSwitchType(p2);
 		playerCardHeroSettingItemUI.EventOnToggleClick += (PlayerCardHeroSettingItemUI arg, bool arg2) =>
 		{
 			if (EventOnCharShowSettingClick != null)
@@ -183,18 +183,18 @@ public sealed class PlayerCardReportUIController : UIControllerBase
 
 	private void ShowList()
 	{
-		m_titleGroup1.SetActiveSafely(_1: false);
-		m_titleGroup2.SetActiveSafely(_1: false);
+		m_titleGroup1.SetActiveSafely(p2: false);
+		m_titleGroup2.SetActiveSafely(p2: false);
 		m_itemPool.Deactive();
 		m_item2Pool.Deactive();
 		if (m_isMyself)
 		{
-			m_titleGroup1.SetActiveSafely(_1: true);
+			m_titleGroup1.SetActiveSafely(p2: true);
 			ShowItem2List();
 		}
 		else
 		{
-			m_titleGroup2.SetActiveSafely(_1: true);
+			m_titleGroup2.SetActiveSafely(p2: true);
 			ShowItemList();
 		}
 	}
@@ -215,8 +215,8 @@ public sealed class PlayerCardReportUIController : UIControllerBase
 		m_peakArenaInfos.AddRange(m_cardInfo.CardInfo.PeakArenaInfos);
 		for (int num = m_peakArenaInfos.Count - 1; num >= 0; num--)
 		{
-			PlayerCardReportItem2UIController playerCardReportItem2UIController = m_item2Pool.Allocate(out var );
-			if ()
+			PlayerCardReportItem2UIController playerCardReportItem2UIController = m_item2Pool.Allocate(out var p);
+			if (p)
 			{
 				playerCardReportItem2UIController.EventOnShowCb += OnEventOnShowCb;
 			}
@@ -225,17 +225,17 @@ public sealed class PlayerCardReportUIController : UIControllerBase
 		}
 	}
 
-	public int BagItemRareCompare(PeakArenaInfo _1, PeakArenaInfo _1)
+	public int BagItemRareCompare(PeakArenaInfo p1, PeakArenaInfo p2)
 	{
-		return _1.SeasonId - _1.SeasonId;
+		return p2.SeasonId - p1.SeasonId;
 	}
 
-	private void OnEventOnShowCb(PlayerCardReportItem2UIController _1)
+	private void OnEventOnShowCb(PlayerCardReportItem2UIController p1)
 	{
-		bool arg = _1.m_index == m_cardInfo.CardInfo.SelectedPeakArenaIndex;
+		bool arg = p1.m_index == m_cardInfo.CardInfo.SelectedPeakArenaIndex;
 		if (EventOnSelect != null)
 		{
-			EventOnSelect(_1, arg);
+			EventOnSelect(p1, arg);
 		}
 	}
 
@@ -244,7 +244,7 @@ public sealed class PlayerCardReportUIController : UIControllerBase
 		m_bottomTipGroup.SetActiveSafely(m_isMyself);
 		if (m_isMyself)
 		{
-			bool flag = m_cardInfo.Summary._0024Tib(PeakArenaFlag.HistoryRecord);
+			bool flag = m_cardInfo.Summary._0024ZIb(PeakArenaFlag.HistoryRecord);
 			CommonUIStateController component = m_button.GetComponent<CommonUIStateController>();
 			if (component != null)
 			{

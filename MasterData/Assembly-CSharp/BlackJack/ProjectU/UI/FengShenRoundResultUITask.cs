@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FengShenRoundResultUITask(string _1) : UITask(_1)
+public class FengShenRoundResultUITask(string p1) : UITask(p1)
 {
 	private FengShenRoundResultUIController m_mainCtrl;
 
@@ -34,23 +34,23 @@ public class FengShenRoundResultUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, FengShenFinalStatisticsInfo _1, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, FengShenFinalStatisticsInfo p2, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FengShenRoundResultUITask).Name);
-		uIIntentReturnable.SetParam("info", _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FengShenRoundResultUITask).Name);
+		uIIntentReturnable.SetParam("info", p2);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -85,19 +85,19 @@ public class FengShenRoundResultUITask(string _1) : UITask(_1)
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			FengShenFinalStatisticsInfo classParam = (m_currIntent as UIIntentCustom).GetClassParam<FengShenFinalStatisticsInfo>("info");
-			bool flag = classParam?.IsWin ?? false;
-			PlayUIProcess(m_mainCtrl.GetShowUIProcess(flag));
+			bool p = classParam?.IsWin ?? false;
+			PlayUIProcess(m_mainCtrl.GetShowUIProcess(p));
 			m_mainCtrl.UpdatePanel(classParam);
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		if (FengShenGameUtil.CanOpen())
 		{
-			FengShenGameMainUITask.StartUITask((m_currIntent as UIIntentReturnable).PrevTaskIntent, delegate
+			FengShenGameMainUITask.StartUITask((m_currIntent as UIIntentReturnable).PrevTaskIntent, (bool flag) =>
 			{
-				PlayUIProcess(m_mainCtrl.GetCloseUIProcess(), _1: true, delegate
+				PlayUIProcess(m_mainCtrl.GetCloseUIProcess(), p2: true, (UIProcess uIProcess, bool flag2) =>
 				{
 					Pause();
 				});
@@ -106,15 +106,15 @@ public class FengShenRoundResultUITask(string _1) : UITask(_1)
 		else
 		{
 			ReturnPrevUITask();
-			PlayUIProcess(m_mainCtrl.GetCloseUIProcess(), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetCloseUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				Pause();
 			});
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

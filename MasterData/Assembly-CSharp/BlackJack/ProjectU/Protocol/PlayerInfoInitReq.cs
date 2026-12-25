@@ -46,12 +46,12 @@ public sealed class PlayerInfoInitReq : IMessage<PlayerInfoInitReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public PlayerInfoInitReq(PlayerInfoInitReq _1)
+	public PlayerInfoInitReq(PlayerInfoInitReq p1)
 		: this()
 	{
-		DataSectionIds_ = _1.DataSectionIds_.Clone();
-		DataSectionVersions_ = _1.DataSectionVersions_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		DataSectionIds_ = p1.DataSectionIds_.Clone();
+		DataSectionVersions_ = p1.DataSectionVersions_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -61,31 +61,31 @@ public sealed class PlayerInfoInitReq : IMessage<PlayerInfoInitReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PlayerInfoInitReq);
+		return Equals(p1 as PlayerInfoInitReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PlayerInfoInitReq _1)
+	public bool Equals(PlayerInfoInitReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!DataSectionIds_.Equals(_1.DataSectionIds_))
+		if (!DataSectionIds_.Equals(p1.DataSectionIds_))
 		{
 			return false;
 		}
-		if (!DataSectionVersions_.Equals(_1.DataSectionVersions_))
+		if (!DataSectionVersions_.Equals(p1.DataSectionVersions_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -108,13 +108,13 @@ public sealed class PlayerInfoInitReq : IMessage<PlayerInfoInitReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		DataSectionIds_.WriteTo(_1, _repeated_DataSectionIds_codec);
-		DataSectionVersions_.WriteTo(_1, _repeated_DataSectionVersions_codec);
+		DataSectionIds_.WriteTo(p1, _repeated_DataSectionIds_codec);
+		DataSectionVersions_.WriteTo(p1, _repeated_DataSectionVersions_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,34 +132,34 @@ public sealed class PlayerInfoInitReq : IMessage<PlayerInfoInitReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PlayerInfoInitReq _1)
+	public void MergeFrom(PlayerInfoInitReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			DataSectionIds_.Add(_1.DataSectionIds_);
-			DataSectionVersions_.Add(_1.DataSectionVersions_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			DataSectionIds_.Add(p1.DataSectionIds_);
+			DataSectionVersions_.Add(p1.DataSectionVersions_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
 			case 10u:
-				DataSectionIds_.AddEntriesFrom(_1, _repeated_DataSectionIds_codec);
+				DataSectionIds_.AddEntriesFrom(p1, _repeated_DataSectionIds_codec);
 				break;
 			case 16u:
 			case 18u:
-				DataSectionVersions_.AddEntriesFrom(_1, _repeated_DataSectionVersions_codec);
+				DataSectionVersions_.AddEntriesFrom(p1, _repeated_DataSectionVersions_codec);
 				break;
 			}
 		}

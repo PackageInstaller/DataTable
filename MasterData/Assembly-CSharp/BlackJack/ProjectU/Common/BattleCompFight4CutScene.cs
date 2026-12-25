@@ -2,23 +2,23 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompFight4CutScene : BattleCompFightBase
 {
-	public BattleCompFight4CutScene(IBattleCompOwner _1)
-		: base(_1, 0u)
+	public BattleCompFight4CutScene(IBattleCompOwner p1)
+		: base(p1, 0u)
 	{
 	}
 
-	public override void _0024cDC()
+	public override void _0024xeC()
 	{
-		_0024OQA((BattleTeamBase battleTeamBase) =>
+		_0024HrA((BattleTeamBase p1) =>
 		{
-			battleTeamBase._0024wHA();
+			p1._0024KiA();
 		});
 	}
 
-	public override void _0024CDC(uint _1)
+	public override void _0024XeC(uint p1)
 	{
-		m_currTime += _1;
-		if (!_0024eQA())
+		m_currTime += p1;
+		if (!_0024xQA())
 		{
 			m_state = BattleFightState.BattleEnd;
 		}

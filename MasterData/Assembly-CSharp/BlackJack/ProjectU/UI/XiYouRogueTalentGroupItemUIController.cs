@@ -37,16 +37,16 @@ public class XiYouRogueTalentGroupItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItem(int _1, List<int> _1)
+	public void UpdateItem(int p1, List<int> p2)
 	{
-		ConfigDataXiyouFacultyGroupInfo configDataXiyouFacultyGroupInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyGroupInfo(_1);
+		ConfigDataXiyouFacultyGroupInfo configDataXiyouFacultyGroupInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyGroupInfo(p1);
 		m_image.sprite = AssetUtility.GetSprite(configDataXiyouFacultyGroupInfo.Icon);
 		m_nameText.text = configDataXiyouFacultyGroupInfo.Name;
 		for (int i = 0; i < m_talentItemList.Count; i++)
 		{
-			if (i < _1.Count)
+			if (i < p2.Count)
 			{
-				m_talentItemList.get_Item(i).UpdateItem(_1.get_Item(i));
+				m_talentItemList.get_Item(i).UpdateItem(p2.get_Item(i));
 			}
 		}
 	}
@@ -59,11 +59,11 @@ public class XiYouRogueTalentGroupItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnTalentItemClick(int _1)
+	private void OnTalentItemClick(int p1)
 	{
 		if (EventOnTalentItemClick != null)
 		{
-			EventOnTalentItemClick(_1);
+			EventOnTalentItemClick(p1);
 		}
 	}
 }

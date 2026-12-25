@@ -9,7 +9,7 @@ using BlackJack.ProjectU.CommonDefine.CommonDefine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CTriditionalStyleType2BufExplainUITask(string _1) : UITask(typeof(CTriditionalStyleType2BufExplainUITask).Name)
+public class CTriditionalStyleType2BufExplainUITask(string p1) : UITask(typeof(CTriditionalStyleType2BufExplainUITask).Name)
 {
 	private static string ParamKey_EntryId = "EntryId";
 
@@ -46,10 +46,10 @@ public class CTriditionalStyleType2BufExplainUITask(string _1) : UITask(typeof(C
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CTriditionalStyleType2BufExplainUITask StartUITask(int _1)
+	public static CTriditionalStyleType2BufExplainUITask StartUITask(int p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CTriditionalStyleType2BufExplainUITask).Name);
-		uIIntentCustom.SetParam(ParamKey_EntryId, _1);
+		uIIntentCustom.SetParam(ParamKey_EntryId, p1);
 		CTriditionalStyleType2BufExplainUITask obj = UIManager.Instance.StartUITask(uIIntentCustom) as CTriditionalStyleType2BufExplainUITask;
 		if (obj == null)
 		{
@@ -58,22 +58,22 @@ public class CTriditionalStyleType2BufExplainUITask(string _1) : UITask(typeof(C
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -143,7 +143,7 @@ public class CTriditionalStyleType2BufExplainUITask(string _1) : UITask(typeof(C
 				}
 			}
 		}
-		List<int> list = ((Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null) ? Singleton<BattleManager>.Instance.mainBattle._0024SxC(BattleStaticVar.hostTeamControllerId) : null);
+		List<int> list = ((Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null) ? Singleton<BattleManager>.Instance.mainBattle._0024tyC(BattleStaticVar.hostTeamControllerId) : null);
 		ConfigDataCTriditionalStyleEntryExtInfo configDataCTriditionalStyleEntryExtInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleEntryExtInfo(configDataCTriditionalStyleEntryInfo.ID);
 		List<ConfigDataCTriditionalStyleExtCharsInfo> list2 = new List<ConfigDataCTriditionalStyleExtCharsInfo>();
 		if (list != null)
@@ -166,13 +166,13 @@ public class CTriditionalStyleType2BufExplainUITask(string _1) : UITask(typeof(C
 		{
 			return;
 		}
-		List<ConfigDataCTriditionalStyleBufInfo> list3 = ((Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null) ? Singleton<BattleManager>.Instance.mainBattle._0024HEd() : null);
+		List<ConfigDataCTriditionalStyleBufInfo> list3 = ((Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null) ? Singleton<BattleManager>.Instance.mainBattle._0024JFd() : null);
 		List<ConfigDataCTriditionalStyleBufInfo> list4 = new List<ConfigDataCTriditionalStyleBufInfo>();
 		if (list3 != null)
 		{
 			foreach (ConfigDataCTriditionalStyleBufInfo buf in list3)
 			{
-				if (list2.Find((ConfigDataCTriditionalStyleExtCharsInfo configDataCTriditionalStyleExtCharsInfo) => configDataCTriditionalStyleExtCharsInfo.CharBufGroupList.Contains(buf.BufGroupId)) != null)
+				if (list2.Find((ConfigDataCTriditionalStyleExtCharsInfo p1) => p1.CharBufGroupList.Contains(buf.BufGroupId)) != null)
 				{
 					list4.Add(buf);
 				}
@@ -193,7 +193,7 @@ public class CTriditionalStyleType2BufExplainUITask(string _1) : UITask(typeof(C
 					{
 						if (!list5.Contains(bufGroupId))
 						{
-							ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo2 = list4.Find((ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo3) => configDataCTriditionalStyleBufInfo3.BufGroupId == bufGroupId);
+							ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo2 = list4.Find((ConfigDataCTriditionalStyleBufInfo p1) => p1.BufGroupId == bufGroupId);
 							if (configDataCTriditionalStyleBufInfo2 != null)
 							{
 								AddCharBuf(item2.CharId, configDataCTriditionalStyleBufInfo2.ID);
@@ -217,14 +217,14 @@ public class CTriditionalStyleType2BufExplainUITask(string _1) : UITask(typeof(C
 		}
 	}
 
-	private void AddCharBuf(int _1, int _1)
+	private void AddCharBuf(int p1, int p2)
 	{
-		if (m_charBufIdDic.ContainsKey(_1))
+		if (m_charBufIdDic.ContainsKey(p1))
 		{
-			m_charBufIdDic.get_Item(_1).Add(_1);
+			m_charBufIdDic.get_Item(p1).Add(p2);
 			return;
 		}
-		m_charBufIdDic.set_Item(_1, new List<int> { _1 });
+		m_charBufIdDic.set_Item(p1, new List<int> { p2 });
 	}
 
 	protected override void UpdateView()
@@ -232,22 +232,22 @@ public class CTriditionalStyleType2BufExplainUITask(string _1) : UITask(typeof(C
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.UpdatePanel(m_charBufIdDic, m_commonBufIds);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CTriditionalStyleType2CharListUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 		}

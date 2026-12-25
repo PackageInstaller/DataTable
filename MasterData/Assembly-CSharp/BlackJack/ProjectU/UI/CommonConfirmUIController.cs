@@ -48,7 +48,7 @@ public class CommonConfirmUIController : UIControllerBase
 
 	private void OnCloseBtnClick()
 	{
-		ShowOrCloseEffect(_1: false);
+		ShowOrCloseEffect(p1: false);
 	}
 
 	private void OnConfirmBtnClick()
@@ -60,13 +60,13 @@ public class CommonConfirmUIController : UIControllerBase
 		}
 	}
 
-	public static CommonConfirmUIController CreateCtrl(Transform _1, string _1 = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/FengShenPrefab_ABS/FengshenDialogUIPrefab.prefab")
+	public static CommonConfirmUIController CreateCtrl(Transform p1, string p2 = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/FengShenPrefab_ABS/FengshenDialogUIPrefab.prefab")
 	{
-		return GameObjectUtility.AddControllerToGameObject<CommonConfirmUIController>(GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>(_1), _1));
+		return GameObjectUtility.AddControllerToGameObject<CommonConfirmUIController>(GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>(p2), p1));
 	}
 
-	public void ShowOrCloseEffect(bool _1)
+	public void ShowOrCloseEffect(bool p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close");
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close");
 	}
 }

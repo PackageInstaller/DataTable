@@ -7,45 +7,45 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompFaBaoEquip : BattleActorCompBase, IBattleActorCompFaBaoEquip, IBattleActorComp, ICommonActorComp, IBattleActorFaBaoEquip, IBattleActorEquipByEnv
 {
-	private Dictionary<PropertiesId, PropertiesId> _0024nk = new Dictionary<PropertiesId, PropertiesId>(EqualityComparer.m_propertiesIdComparer);
+	private Dictionary<PropertiesId, PropertiesId> _0024Nk = new Dictionary<PropertiesId, PropertiesId>(EqualityComparer.m_propertiesIdComparer);
 
-	private Dictionary<BattleActorFaBao, ConfigDataFaBaoCarryInfo> _0024Nk = new Dictionary<BattleActorFaBao, ConfigDataFaBaoCarryInfo>();
+	private Dictionary<BattleActorFaBao, ConfigDataFaBaoCarryInfo> _0024ok = new Dictionary<BattleActorFaBao, ConfigDataFaBaoCarryInfo>();
 
-	private ConfigDataFaBaoCarry _0024ok;
+	private ConfigDataFaBaoCarry _0024Ok;
 
 	protected IBattleActorCompPropertiesCalc m_limitedpropertiesCalculater;
 
-	public BattleActorCompFaBaoEquip(IBattleActorCompOwner _1)
-		: base(_1)
+	public BattleActorCompFaBaoEquip(IBattleActorCompOwner p1)
+		: base(p1)
 	{
-		m_limitedpropertiesCalculater = _1._0024RsC();
-		_0024IV();
+		m_limitedpropertiesCalculater = p1._0024qtC();
+		_0024kV();
 	}
 
-	private void _0024IV()
+	private void _0024kV()
 	{
-		_0024nk.Add(PropertiesId.PropertiesId_HpAdditional_D, PropertiesId.PropertiesId_HpMax_F);
-		_0024nk.Add(PropertiesId.PropertiesId_AttackAdditional_D, PropertiesId.PropertiesId_Attack_F);
-		_0024nk.Add(PropertiesId.PropertiesId_PhysicDefendAdditional_D, PropertiesId.PropertiesId_PhysicDefend_F);
-		_0024nk.Add(PropertiesId.PropertiesId_SpiritAdditional_D, PropertiesId.PropertiesId_Spirit_F);
-		_0024nk.Add(PropertiesId.PropertiesId_MagicDefendAdditional_D, PropertiesId.PropertiesId_MagicDefend_F);
-		_0024nk.Add(PropertiesId.PropertiesId_CriticalRateAdditional_D, PropertiesId.PropertiesId_CriticalRate_F);
+		_0024Nk.Add(PropertiesId.PropertiesId_HpAdditional_D, PropertiesId.PropertiesId_HpMax_F);
+		_0024Nk.Add(PropertiesId.PropertiesId_AttackAdditional_D, PropertiesId.PropertiesId_Attack_F);
+		_0024Nk.Add(PropertiesId.PropertiesId_PhysicDefendAdditional_D, PropertiesId.PropertiesId_PhysicDefend_F);
+		_0024Nk.Add(PropertiesId.PropertiesId_SpiritAdditional_D, PropertiesId.PropertiesId_Spirit_F);
+		_0024Nk.Add(PropertiesId.PropertiesId_MagicDefendAdditional_D, PropertiesId.PropertiesId_MagicDefend_F);
+		_0024Nk.Add(PropertiesId.PropertiesId_CriticalRateAdditional_D, PropertiesId.PropertiesId_CriticalRate_F);
 	}
 
-	protected bool _0024jV(PropertiesId _1, out Fix64 _1)
+	protected bool _0024KV(PropertiesId p1, out Fix64 p2)
 	{
-		_1 = Fix64.Zero;
-		if (!_0024nk.ContainsKey(_1))
+		p2 = Fix64.Zero;
+		if (!_0024Nk.ContainsKey(p1))
 		{
 			return false;
 		}
 		ConfigDataFaBaoAttachEnergyInfo configDataFaBaoAttachEnergyInfo = null;
-		BattleTeamBase battleTeamBase = m_owner._0024rsC()._0024GFC();
+		BattleTeamBase battleTeamBase = m_owner._0024PtC()._0024cGC();
 		if (battleTeamBase != null)
 		{
 			configDataFaBaoAttachEnergyInfo = battleTeamBase.FabaoAttachEnergeConf;
 		}
-		foreach (KeyValuePair<BattleActorFaBao, ConfigDataFaBaoCarryInfo> item in _0024Nk)
+		foreach (KeyValuePair<BattleActorFaBao, ConfigDataFaBaoCarryInfo> item in _0024ok)
 		{
 			ConfigDataFaBaoCarryInfo value = item.Value;
 			BattleActorFaBao key = item.Key;
@@ -62,42 +62,42 @@ public class BattleActorCompFaBaoEquip : BattleActorCompBase, IBattleActorCompFa
 					fix += new Fix64(key._0024ij());
 				}
 			}
-			PropertiesId propertiesId = _0024nk.get_Item(_1);
-			Fix64 fix2 = key._0024qFC(propertiesId);
+			PropertiesId p3 = _0024Nk.get_Item(p1);
+			Fix64 fix2 = key._0024LGC(p3);
 			fix2 *= fix / Formula.Fix64_10000;
-			_1 += fix2;
+			p2 += fix2;
 		}
 		return true;
 	}
 
-	public void _0024KOC(int _1, IEnumerable<BattleActorFaBao> _1)
+	public void _0024jPC(int p1, IEnumerable<BattleActorFaBao> p2)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return;
 		}
-		BattleTeamBase battleTeamBase = m_owner._0024rsC()._0024GFC();
+		BattleTeamBase battleTeamBase = m_owner._0024PtC()._0024cGC();
 		if (battleTeamBase == null)
 		{
 			return;
 		}
-		_0024ok = ConfigDataLoader.Instance.GetConfigDataFaBaoCarry(_1);
-		foreach (BattleActorFaBao item in _1)
+		_0024Ok = ConfigDataLoader.Instance.GetConfigDataFaBaoCarry(p1);
+		foreach (BattleActorFaBao item in p2)
 		{
-			int num = battleTeamBase._0024PiA(item._0024Hj());
-			ConfigDataFaBaoCarryInfo slotInfoOfCarry = _0024ok.GetSlotInfoOfCarry(num);
-			_0024Nk.Add(item, slotInfoOfCarry);
+			int p3 = battleTeamBase._0024EIA(item._0024Hj());
+			ConfigDataFaBaoCarryInfo slotInfoOfCarry = _0024Ok.GetSlotInfoOfCarry(p3);
+			_0024ok.Add(item, slotInfoOfCarry);
 		}
 		List<CommonPropertyInfo> list = new List<CommonPropertyInfo>();
-		foreach (PropertiesId key in _0024nk.Keys)
+		foreach (PropertiesId key in _0024Nk.Keys)
 		{
-			if (_0024jV(key, out var _2))
+			if (_0024KV(key, out var p4))
 			{
-				int num2 = (int)(long)_2;
-				list.Add(new CommonPropertyInfo(key, num2));
+				int p5 = (int)(long)p4;
+				list.Add(new CommonPropertyInfo(key, p5));
 			}
 		}
-		SimplePropertiesProvider simplePropertiesProvider = new SimplePropertiesProvider(list);
-		m_limitedpropertiesCalculater._0024VoC(simplePropertiesProvider);
+		SimplePropertiesProvider p6 = new SimplePropertiesProvider(list);
+		m_limitedpropertiesCalculater._0024upC(p6);
 	}
 }

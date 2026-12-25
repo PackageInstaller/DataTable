@@ -29,20 +29,20 @@ public class GMCaptureFileInfoItemUI : ScrollItemBaseUIController
 	[AutoBind("./text3", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_isCurrentText;
 
-	public void SetItemData(GMCaptureFileInfo _1)
+	public void SetItemData(GMCaptureFileInfo p1)
 	{
-		m_itemData = _1;
-		if (_1 == null)
+		m_itemData = p1;
+		if (p1 == null)
 		{
-			this.SetActiveSafely(_1: false);
+			this.SetActiveSafely(p2: false);
 			return;
 		}
-		this.SetActiveSafely(_1: true);
-		m_image.SetColorSafely(_1.IsSelected ? Color.red : Color.white);
+		this.SetActiveSafely(p2: true);
+		m_image.SetColorSafely(p1.IsSelected ? Color.red : Color.white);
 		m_image.SetAlpha((m_itemIndex % 2 == 0) ? 0.5f : 0.25f);
 		m_indexText.text = m_itemIndex.ToString();
-		m_dirNametext.text = _1.DirName;
-		m_fileNameText.text = _1.FileName;
-		m_isCurrentText.SetActiveSafely(_1.IsCurrentGame);
+		m_dirNametext.text = p1.DirName;
+		m_fileNameText.text = p1.FileName;
+		m_isCurrentText.SetActiveSafely(p1.IsCurrentGame);
 	}
 }

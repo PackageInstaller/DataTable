@@ -97,7 +97,7 @@ public class ActivityBannerUIController : UIControllerBase, LoopScrollPrefabSour
 		{
 			if (string.IsNullOrEmpty(m_saveKey))
 			{
-				string text = GameStaticVar.gamePlayer._0024ojD();
+				string text = GameStaticVar.gamePlayer._0024qkD();
 				m_saveKey = text + "_actBannerKey";
 			}
 			return m_saveKey;
@@ -113,25 +113,25 @@ public class ActivityBannerUIController : UIControllerBase, LoopScrollPrefabSour
 		m_activityBannerLeftBtn.onClick.AddListener(OnArrowClick);
 	}
 
-	public void UpdateView(List<ConfigDataActivitySmallBanner> _1, bool _1)
+	public void UpdateView(List<ConfigDataActivitySmallBanner> p1, bool p2)
 	{
-		if (!_1 || _1.Count == 0)
+		if (!p2 || p1.Count == 0)
 		{
-			m_root.SetActiveSafely(_1: false);
+			m_root.SetActiveSafely(p2: false);
 			return;
 		}
-		m_root.SetActiveSafely(_1: true);
-		m_configs = _1;
+		m_root.SetActiveSafely(p2: true);
+		m_configs = p1;
 		SetScrollState();
 		m_pointGroup.SetActiveSafely(IsMaskEnabled(ScrollState.Multiple));
 		RefillCells();
 		UpdateBannerView();
 	}
 
-	public void UpdateToggleState(bool _1)
+	public void UpdateToggleState(bool p1)
 	{
 		int value = ((PlayerPrefs.GetInt(BannerKey, 1) == 0) ? 1 : 0);
-		if (_1)
+		if (p1)
 		{
 			value = 1;
 		}
@@ -144,8 +144,8 @@ public class ActivityBannerUIController : UIControllerBase, LoopScrollPrefabSour
 		if (!m_configs.IsNullOrEmpty())
 		{
 			int num = PlayerPrefs.GetInt(BannerKey, 1);
-			UpdateToggleState(_1: false);
-			m_mainCtrl.SetToUIStateExtra((num == 1) ? "Hide" : "Appear", _1: false, _1: true, UpdateBannerView);
+			UpdateToggleState(p1: false);
+			m_mainCtrl.SetToUIStateExtra((num == 1) ? "Hide" : "Appear", p2: false, p3: true, UpdateBannerView);
 			UpdateLeftArrowVisible();
 		}
 	}
@@ -155,16 +155,16 @@ public class ActivityBannerUIController : UIControllerBase, LoopScrollPrefabSour
 		m_activityBannerLeftBtn.SetActiveSafely(!m_activityBannerRightBtn.gameObject.activeSelf);
 		if (PlayerPrefs.GetInt(BannerKey, 1) == 0 && LocalConfig.Instance.Data.AdvertiseMode == 1)
 		{
-			m_activityBannerLeftBtn.SetActiveSafely(_1: false);
+			m_activityBannerLeftBtn.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void UpdateBannerView(bool _1 = true)
+	private void UpdateBannerView(bool p1 = true)
 	{
-		if (_1)
+		if (p1)
 		{
 			int num = PlayerPrefs.GetInt(BannerKey, 1);
-			m_mainCtrl.SetToUIStateExtra((num == 1) ? "KeepAppear" : "KeepHide", true);
+			m_mainCtrl.SetToUIStateExtra((num == 1) ? "KeepAppear" : "KeepHide", p2: true);
 			UpdateLeftArrowVisible();
 		}
 	}
@@ -172,7 +172,7 @@ public class ActivityBannerUIController : UIControllerBase, LoopScrollPrefabSour
 	private void InitScrollView()
 	{
 		m_objectPool = m_poolRoot.GetOrAddComponent<EasyObjectPool>();
-		m_prefab.SetActiveSafely(_1: false);
+		m_prefab.SetActiveSafely(p2: false);
 		m_prefab.AddPrefabController<ScrollItemBaseUIController>();
 		m_prefab.AddPrefabController<ActivityBannerItemUIController>();
 		m_objectPool.poolInfo = new PoolInfo[1]
@@ -243,16 +243,16 @@ public class ActivityBannerUIController : UIControllerBase, LoopScrollPrefabSour
 
 	private void LoadPlayConfig()
 	{
-		Interval = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SmallBannerInterval);
-		Duration = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SmallBannerDuration);
+		Interval = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SmallBannerInterval);
+		Duration = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SmallBannerDuration);
 		Total = Interval + Duration;
 	}
 
-	private void OnItemStartChanged(int _1)
+	private void OnItemStartChanged(int p1)
 	{
 		if (IsMaskEnabled(ScrollState.Multiple))
 		{
-			m_pageIndicator.SetOn(ScrollIndex2ConfigIndex(_1));
+			m_pageIndicator.SetOn(ScrollIndex2ConfigIndex(p1));
 		}
 	}
 
@@ -280,21 +280,21 @@ public class ActivityBannerUIController : UIControllerBase, LoopScrollPrefabSour
 		}
 	}
 
-	private void OnPoolItemCreated(string _1, GameObject _1)
+	private void OnPoolItemCreated(string p1, GameObject p2)
 	{
-		if (_1 == "Pool")
+		if (p1 == "Pool")
 		{
-			ActivityBannerItemUIController component = _1.GetComponent<ActivityBannerItemUIController>();
+			ActivityBannerItemUIController component = p2.GetComponent<ActivityBannerItemUIController>();
 			component.Init();
 			component.EventOnBannerClicked += OnBannerClick;
 		}
 	}
 
-	private void OnBannerClick(ConfigDataActivitySmallBanner _1)
+	private void OnBannerClick(ConfigDataActivitySmallBanner p1)
 	{
 		if (EventOnBannerClicked != null)
 		{
-			EventOnBannerClicked(_1);
+			EventOnBannerClicked(p1);
 		}
 	}
 
@@ -316,9 +316,9 @@ public class ActivityBannerUIController : UIControllerBase, LoopScrollPrefabSour
 		m_scrollView.RefillCells();
 	}
 
-	private int ScrollIndex2ConfigIndex(int _1)
+	private int ScrollIndex2ConfigIndex(int p1)
 	{
-		int num = _1 % m_configs.Count;
+		int num = p1 % m_configs.Count;
 		if (num < 0)
 		{
 			num += m_configs.Count;
@@ -326,7 +326,7 @@ public class ActivityBannerUIController : UIControllerBase, LoopScrollPrefabSour
 		return num;
 	}
 
-	public GameObject GetObject(int _1)
+	public GameObject GetObject(int p1)
 	{
 		RectTransform rectTransform = m_objectPool.GetObjectFromPool("Pool").transform as RectTransform;
 		if (rectTransform == null)
@@ -336,19 +336,19 @@ public class ActivityBannerUIController : UIControllerBase, LoopScrollPrefabSour
 		return rectTransform.gameObject;
 	}
 
-	public void ReturnObject(Transform _1)
+	public void ReturnObject(Transform p1)
 	{
-		m_objectPool.ReturnObjectToPool(_1.gameObject);
+		m_objectPool.ReturnObjectToPool(p1.gameObject);
 	}
 
-	public void ProvideData(Transform _1, int _1)
+	public void ProvideData(Transform p1, int p2)
 	{
-		_1.GetComponent<ActivityBannerItemUIController>().UpdateView(m_configs.get_Item(ScrollIndex2ConfigIndex(_1)));
+		p1.GetComponent<ActivityBannerItemUIController>().UpdateView(m_configs.get_Item(ScrollIndex2ConfigIndex(p2)));
 	}
 
-	private bool IsMaskEnabled(ScrollState _1)
+	private bool IsMaskEnabled(ScrollState p1)
 	{
-		return (m_scrollState & _1) != 0;
+		return (m_scrollState & p1) != 0;
 	}
 
 	private void SetScrollState()

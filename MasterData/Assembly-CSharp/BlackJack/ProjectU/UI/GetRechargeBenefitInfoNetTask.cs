@@ -7,9 +7,9 @@ public class GetRechargeBenefitInfoNetTask : NetWorkTaskBase
 {
 	public ulong m_instanceId { get; private set; }
 
-	public GetRechargeBenefitInfoNetTask(ulong _1)
+	public GetRechargeBenefitInfoNetTask(ulong p1)
 	{
-		m_instanceId = _1;
+		m_instanceId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,9 +40,9 @@ public class GetRechargeBenefitInfoNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnTurntableOperationalActivityLotteryAck(int _1, ulong _1)
+	private void OnTurntableOperationalActivityLotteryAck(int p1, ulong p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

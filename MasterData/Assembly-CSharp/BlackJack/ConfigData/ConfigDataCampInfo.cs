@@ -206,7 +206,7 @@ public sealed class ConfigDataCampInfo : IMessage<ConfigDataCampInfo>, IMessage,
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockInfoStrKey
@@ -221,7 +221,7 @@ public sealed class ConfigDataCampInfo : IMessage<ConfigDataCampInfo>, IMessage,
 		}
 	}
 
-	public string UnlockInfo => ConfigDataUtils._0024MGb(UnlockInfoStrKey);
+	public string UnlockInfo => ConfigDataUtils._0024Shb(UnlockInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCampInfo()
@@ -229,22 +229,22 @@ public sealed class ConfigDataCampInfo : IMessage<ConfigDataCampInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCampInfo(ConfigDataCampInfo _1)
+	public ConfigDataCampInfo(ConfigDataCampInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Type_ = _1.Type_;
-		Scene_ = _1.Scene_;
-		MimImage_ = _1.MimImage_;
-		CanChange_ = _1.CanChange_;
-		StartTimeLine_ = _1.StartTimeLine_;
-		Bgm_ = _1.Bgm_;
-		WPBGMSetting_ = _1.WPBGMSetting_.Clone();
-		NeedUnlock_ = _1.NeedUnlock_;
-		IsInDoor_ = _1.IsInDoor_;
-		NameStrKey_ = _1.NameStrKey_;
-		UnlockInfoStrKey_ = _1.UnlockInfoStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Type_ = p1.Type_;
+		Scene_ = p1.Scene_;
+		MimImage_ = p1.MimImage_;
+		CanChange_ = p1.CanChange_;
+		StartTimeLine_ = p1.StartTimeLine_;
+		Bgm_ = p1.Bgm_;
+		WPBGMSetting_ = p1.WPBGMSetting_.Clone();
+		NeedUnlock_ = p1.NeedUnlock_;
+		IsInDoor_ = p1.IsInDoor_;
+		NameStrKey_ = p1.NameStrKey_;
+		UnlockInfoStrKey_ = p1.UnlockInfoStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -254,71 +254,71 @@ public sealed class ConfigDataCampInfo : IMessage<ConfigDataCampInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCampInfo);
+		return Equals(p1 as ConfigDataCampInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCampInfo _1)
+	public bool Equals(ConfigDataCampInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (Scene != _1.Scene)
+		if (Scene != p1.Scene)
 		{
 			return false;
 		}
-		if (MimImage != _1.MimImage)
+		if (MimImage != p1.MimImage)
 		{
 			return false;
 		}
-		if (CanChange != _1.CanChange)
+		if (CanChange != p1.CanChange)
 		{
 			return false;
 		}
-		if (StartTimeLine != _1.StartTimeLine)
+		if (StartTimeLine != p1.StartTimeLine)
 		{
 			return false;
 		}
-		if (Bgm != _1.Bgm)
+		if (Bgm != p1.Bgm)
 		{
 			return false;
 		}
-		if (!WPBGMSetting_.Equals(_1.WPBGMSetting_))
+		if (!WPBGMSetting_.Equals(p1.WPBGMSetting_))
 		{
 			return false;
 		}
-		if (NeedUnlock != _1.NeedUnlock)
+		if (NeedUnlock != p1.NeedUnlock)
 		{
 			return false;
 		}
-		if (IsInDoor != _1.IsInDoor)
+		if (IsInDoor != p1.IsInDoor)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (UnlockInfoStrKey != _1.UnlockInfoStrKey)
+		if (UnlockInfoStrKey != p1.UnlockInfoStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -384,67 +384,67 @@ public sealed class ConfigDataCampInfo : IMessage<ConfigDataCampInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Type != CampType.CampType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Type);
 		}
 		if (Scene.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Scene);
+			p1.WriteRawTag(34);
+			p1.WriteString(Scene);
 		}
 		if (MimImage.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(MimImage);
+			p1.WriteRawTag(42);
+			p1.WriteString(MimImage);
 		}
 		if (CanChange)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(CanChange);
+			p1.WriteRawTag(48);
+			p1.WriteBool(CanChange);
 		}
 		if (StartTimeLine != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(StartTimeLine);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(StartTimeLine);
 		}
 		if (Bgm.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(Bgm);
+			p1.WriteRawTag(66);
+			p1.WriteString(Bgm);
 		}
-		WPBGMSetting_.WriteTo(_1, _repeated_WPBGMSetting_codec);
+		WPBGMSetting_.WriteTo(p1, _repeated_WPBGMSetting_codec);
 		if (NeedUnlock)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteBool(NeedUnlock);
+			p1.WriteRawTag(80);
+			p1.WriteBool(NeedUnlock);
 		}
 		if (IsInDoor)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteBool(IsInDoor);
+			p1.WriteRawTag(88);
+			p1.WriteBool(IsInDoor);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(NameStrKey);
 		}
 		if (UnlockInfoStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(UnlockInfoStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(UnlockInfoStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -505,44 +505,44 @@ public sealed class ConfigDataCampInfo : IMessage<ConfigDataCampInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCampInfo _1)
+	public void MergeFrom(ConfigDataCampInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Type != CampType.CampType_Unknow)
+		if (p1.Type != CampType.CampType_Unknow)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
-		if (_1.Scene.Length != 0)
+		if (p1.Scene.Length != 0)
 		{
-			Scene = _1.Scene;
+			Scene = p1.Scene;
 		}
-		if (_1.MimImage.Length != 0)
+		if (p1.MimImage.Length != 0)
 		{
-			MimImage = _1.MimImage;
+			MimImage = p1.MimImage;
 		}
-		if (_1.CanChange)
+		if (p1.CanChange)
 		{
-			CanChange = _1.CanChange;
+			CanChange = p1.CanChange;
 		}
-		if (_1.StartTimeLine != 0)
+		if (p1.StartTimeLine != 0)
 		{
-			StartTimeLine = _1.StartTimeLine;
+			StartTimeLine = p1.StartTimeLine;
 		}
-		if (_1.Bgm.Length != 0)
+		if (p1.Bgm.Length != 0)
 		{
-			Bgm = _1.Bgm;
+			Bgm = p1.Bgm;
 		}
 		if (WPBGMSetting_ == CommonFields.DefaultWPBGMs)
 		{
 			WPBGMSetting_ = CommonFields.TempWPBGMs;
-			WPBGMSetting_.Add(_1.WPBGMSetting_);
+			WPBGMSetting_.Add(p1.WPBGMSetting_);
 			if (WPBGMSetting_.Count != 0)
 			{
 				CommonFields.TempWPBGMs = new RepeatedField<WPBGM>();
@@ -554,64 +554,64 @@ public sealed class ConfigDataCampInfo : IMessage<ConfigDataCampInfo>, IMessage,
 		}
 		else
 		{
-			WPBGMSetting_.Add(_1.WPBGMSetting_);
+			WPBGMSetting_.Add(p1.WPBGMSetting_);
 		}
-		if (_1.NeedUnlock)
+		if (p1.NeedUnlock)
 		{
-			NeedUnlock = _1.NeedUnlock;
+			NeedUnlock = p1.NeedUnlock;
 		}
-		if (_1.IsInDoor)
+		if (p1.IsInDoor)
 		{
-			IsInDoor = _1.IsInDoor;
+			IsInDoor = p1.IsInDoor;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.UnlockInfoStrKey.Length != 0)
+		if (p1.UnlockInfoStrKey.Length != 0)
 		{
-			UnlockInfoStrKey = _1.UnlockInfoStrKey;
+			UnlockInfoStrKey = p1.UnlockInfoStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Type_ = (CampType)_1.ReadEnum();
+				Type_ = (CampType)p1.ReadEnum();
 				break;
 			case 34u:
-				Scene = string.Intern(_1.ReadString());
+				Scene = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				MimImage = string.Intern(_1.ReadString());
+				MimImage = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				CanChange = _1.ReadBool();
+				CanChange = p1.ReadBool();
 				break;
 			case 56u:
-				StartTimeLine = _1.ReadInt32();
+				StartTimeLine = p1.ReadInt32();
 				break;
 			case 66u:
-				Bgm = string.Intern(_1.ReadString());
+				Bgm = string.Intern(p1.ReadString());
 				break;
 			case 74u:
 				if (WPBGMSetting_ == CommonFields.DefaultWPBGMs)
 				{
 					WPBGMSetting_ = CommonFields.TempWPBGMs;
-					WPBGMSetting_.AddEntriesFrom(_1, _repeated_WPBGMSetting_codec);
+					WPBGMSetting_.AddEntriesFrom(p1, _repeated_WPBGMSetting_codec);
 					if (WPBGMSetting_.Count != 0)
 					{
 						CommonFields.TempWPBGMs = new RepeatedField<WPBGM>();
@@ -623,20 +623,20 @@ public sealed class ConfigDataCampInfo : IMessage<ConfigDataCampInfo>, IMessage,
 				}
 				else
 				{
-					WPBGMSetting_.AddEntriesFrom(_1, _repeated_WPBGMSetting_codec);
+					WPBGMSetting_.AddEntriesFrom(p1, _repeated_WPBGMSetting_codec);
 				}
 				break;
 			case 80u:
-				NeedUnlock = _1.ReadBool();
+				NeedUnlock = p1.ReadBool();
 				break;
 			case 88u:
-				IsInDoor = _1.ReadBool();
+				IsInDoor = p1.ReadBool();
 				break;
 			case 98u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				UnlockInfoStrKey = string.Intern(_1.ReadString());
+				UnlockInfoStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

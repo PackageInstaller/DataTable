@@ -220,7 +220,7 @@ public sealed class ConfigDataAbyssReappearLevelInfo : IMessage<ConfigDataAbyssR
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataAbyssReappearLevelInfo()
@@ -228,23 +228,23 @@ public sealed class ConfigDataAbyssReappearLevelInfo : IMessage<ConfigDataAbyssR
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAbyssReappearLevelInfo(ConfigDataAbyssReappearLevelInfo _1)
+	public ConfigDataAbyssReappearLevelInfo(ConfigDataAbyssReappearLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LevelType_ = _1.LevelType_;
-		BossLevel_ = _1.BossLevel_;
-		Conditions_ = _1.Conditions_.Clone();
-		BattleSceneId_ = _1.BattleSceneId_;
-		BossId_ = _1.BossId_;
-		YiHuaSkills_ = _1.YiHuaSkills_.Clone();
-		DamageRewards_ = _1.DamageRewards_.Clone();
-		TitleImage_ = _1.TitleImage_;
-		Boss3DPath_ = _1.Boss3DPath_;
-		BossSpineOffsetX_ = _1.BossSpineOffsetX_;
-		BossSpineOffsetY_ = _1.BossSpineOffsetY_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LevelType_ = p1.LevelType_;
+		BossLevel_ = p1.BossLevel_;
+		Conditions_ = p1.Conditions_.Clone();
+		BattleSceneId_ = p1.BattleSceneId_;
+		BossId_ = p1.BossId_;
+		YiHuaSkills_ = p1.YiHuaSkills_.Clone();
+		DamageRewards_ = p1.DamageRewards_.Clone();
+		TitleImage_ = p1.TitleImage_;
+		Boss3DPath_ = p1.Boss3DPath_;
+		BossSpineOffsetX_ = p1.BossSpineOffsetX_;
+		BossSpineOffsetY_ = p1.BossSpineOffsetY_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -254,75 +254,75 @@ public sealed class ConfigDataAbyssReappearLevelInfo : IMessage<ConfigDataAbyssR
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAbyssReappearLevelInfo);
+		return Equals(p1 as ConfigDataAbyssReappearLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAbyssReappearLevelInfo _1)
+	public bool Equals(ConfigDataAbyssReappearLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (LevelType != _1.LevelType)
+		if (LevelType != p1.LevelType)
 		{
 			return false;
 		}
-		if (BossLevel != _1.BossLevel)
+		if (BossLevel != p1.BossLevel)
 		{
 			return false;
 		}
-		if (!Conditions_.Equals(_1.Conditions_))
+		if (!Conditions_.Equals(p1.Conditions_))
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (BossId != _1.BossId)
+		if (BossId != p1.BossId)
 		{
 			return false;
 		}
-		if (!YiHuaSkills_.Equals(_1.YiHuaSkills_))
+		if (!YiHuaSkills_.Equals(p1.YiHuaSkills_))
 		{
 			return false;
 		}
-		if (!DamageRewards_.Equals(_1.DamageRewards_))
+		if (!DamageRewards_.Equals(p1.DamageRewards_))
 		{
 			return false;
 		}
-		if (TitleImage != _1.TitleImage)
+		if (TitleImage != p1.TitleImage)
 		{
 			return false;
 		}
-		if (Boss3DPath != _1.Boss3DPath)
+		if (Boss3DPath != p1.Boss3DPath)
 		{
 			return false;
 		}
-		if (BossSpineOffsetX != _1.BossSpineOffsetX)
+		if (BossSpineOffsetX != p1.BossSpineOffsetX)
 		{
 			return false;
 		}
-		if (BossSpineOffsetY != _1.BossSpineOffsetY)
+		if (BossSpineOffsetY != p1.BossSpineOffsetY)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -386,64 +386,64 @@ public sealed class ConfigDataAbyssReappearLevelInfo : IMessage<ConfigDataAbyssR
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LevelType != AbyssReappearLevelType.AbyssReappearLevelType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)LevelType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)LevelType);
 		}
 		if (BossLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BossLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BossLevel);
 		}
-		Conditions_.WriteTo(_1, _repeated_Conditions_codec);
+		Conditions_.WriteTo(p1, _repeated_Conditions_codec);
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (BossId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(BossId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(BossId);
 		}
-		YiHuaSkills_.WriteTo(_1, _repeated_YiHuaSkills_codec);
-		DamageRewards_.WriteTo(_1, _repeated_DamageRewards_codec);
+		YiHuaSkills_.WriteTo(p1, _repeated_YiHuaSkills_codec);
+		DamageRewards_.WriteTo(p1, _repeated_DamageRewards_codec);
 		if (TitleImage.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(TitleImage);
+			p1.WriteRawTag(82);
+			p1.WriteString(TitleImage);
 		}
 		if (Boss3DPath.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(Boss3DPath);
+			p1.WriteRawTag(90);
+			p1.WriteString(Boss3DPath);
 		}
 		if (BossSpineOffsetX != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(BossSpineOffsetX);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(BossSpineOffsetX);
 		}
 		if (BossSpineOffsetY != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(BossSpineOffsetY);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(BossSpineOffsetY);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -502,28 +502,28 @@ public sealed class ConfigDataAbyssReappearLevelInfo : IMessage<ConfigDataAbyssR
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAbyssReappearLevelInfo _1)
+	public void MergeFrom(ConfigDataAbyssReappearLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.LevelType != AbyssReappearLevelType.AbyssReappearLevelType_Unknow)
+		if (p1.LevelType != AbyssReappearLevelType.AbyssReappearLevelType_Unknow)
 		{
-			LevelType = _1.LevelType;
+			LevelType = p1.LevelType;
 		}
-		if (_1.BossLevel != 0)
+		if (p1.BossLevel != 0)
 		{
-			BossLevel = _1.BossLevel;
+			BossLevel = p1.BossLevel;
 		}
 		if (Conditions_ == CommonFields.DefaultAbyssReappearCondInfos)
 		{
 			Conditions_ = CommonFields.TempAbyssReappearCondInfos;
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 			if (Conditions_.Count != 0)
 			{
 				CommonFields.TempAbyssReappearCondInfos = new RepeatedField<AbyssReappearCondInfo>();
@@ -535,20 +535,20 @@ public sealed class ConfigDataAbyssReappearLevelInfo : IMessage<ConfigDataAbyssR
 		}
 		else
 		{
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.BossId != 0)
+		if (p1.BossId != 0)
 		{
-			BossId = _1.BossId;
+			BossId = p1.BossId;
 		}
 		if (YiHuaSkills_ == CommonFields.DefaultInts)
 		{
 			YiHuaSkills_ = CommonFields.TempInts;
-			YiHuaSkills_.Add(_1.YiHuaSkills_);
+			YiHuaSkills_.Add(p1.YiHuaSkills_);
 			if (YiHuaSkills_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -560,12 +560,12 @@ public sealed class ConfigDataAbyssReappearLevelInfo : IMessage<ConfigDataAbyssR
 		}
 		else
 		{
-			YiHuaSkills_.Add(_1.YiHuaSkills_);
+			YiHuaSkills_.Add(p1.YiHuaSkills_);
 		}
 		if (DamageRewards_ == CommonFields.DefaultAbyssReappearDamageRewards)
 		{
 			DamageRewards_ = CommonFields.TempAbyssReappearDamageRewards;
-			DamageRewards_.Add(_1.DamageRewards_);
+			DamageRewards_.Add(p1.DamageRewards_);
 			if (DamageRewards_.Count != 0)
 			{
 				CommonFields.TempAbyssReappearDamageRewards = new RepeatedField<AbyssReappearDamageReward>();
@@ -577,56 +577,56 @@ public sealed class ConfigDataAbyssReappearLevelInfo : IMessage<ConfigDataAbyssR
 		}
 		else
 		{
-			DamageRewards_.Add(_1.DamageRewards_);
+			DamageRewards_.Add(p1.DamageRewards_);
 		}
-		if (_1.TitleImage.Length != 0)
+		if (p1.TitleImage.Length != 0)
 		{
-			TitleImage = _1.TitleImage;
+			TitleImage = p1.TitleImage;
 		}
-		if (_1.Boss3DPath.Length != 0)
+		if (p1.Boss3DPath.Length != 0)
 		{
-			Boss3DPath = _1.Boss3DPath;
+			Boss3DPath = p1.Boss3DPath;
 		}
-		if (_1.BossSpineOffsetX != 0)
+		if (p1.BossSpineOffsetX != 0)
 		{
-			BossSpineOffsetX = _1.BossSpineOffsetX;
+			BossSpineOffsetX = p1.BossSpineOffsetX;
 		}
-		if (_1.BossSpineOffsetY != 0)
+		if (p1.BossSpineOffsetY != 0)
 		{
-			BossSpineOffsetY = _1.BossSpineOffsetY;
+			BossSpineOffsetY = p1.BossSpineOffsetY;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelType_ = (AbyssReappearLevelType)_1.ReadEnum();
+				LevelType_ = (AbyssReappearLevelType)p1.ReadEnum();
 				break;
 			case 32u:
-				BossLevel = _1.ReadInt32();
+				BossLevel = p1.ReadInt32();
 				break;
 			case 42u:
 				if (Conditions_ == CommonFields.DefaultAbyssReappearCondInfos)
 				{
 					Conditions_ = CommonFields.TempAbyssReappearCondInfos;
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 					if (Conditions_.Count != 0)
 					{
 						CommonFields.TempAbyssReappearCondInfos = new RepeatedField<AbyssReappearCondInfo>();
@@ -638,21 +638,21 @@ public sealed class ConfigDataAbyssReappearLevelInfo : IMessage<ConfigDataAbyssR
 				}
 				else
 				{
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 				}
 				break;
 			case 48u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 56u:
-				BossId = _1.ReadInt32();
+				BossId = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (YiHuaSkills_ == CommonFields.DefaultInts)
 				{
 					YiHuaSkills_ = CommonFields.TempInts;
-					YiHuaSkills_.AddEntriesFrom(_1, _repeated_YiHuaSkills_codec);
+					YiHuaSkills_.AddEntriesFrom(p1, _repeated_YiHuaSkills_codec);
 					if (YiHuaSkills_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -664,14 +664,14 @@ public sealed class ConfigDataAbyssReappearLevelInfo : IMessage<ConfigDataAbyssR
 				}
 				else
 				{
-					YiHuaSkills_.AddEntriesFrom(_1, _repeated_YiHuaSkills_codec);
+					YiHuaSkills_.AddEntriesFrom(p1, _repeated_YiHuaSkills_codec);
 				}
 				break;
 			case 74u:
 				if (DamageRewards_ == CommonFields.DefaultAbyssReappearDamageRewards)
 				{
 					DamageRewards_ = CommonFields.TempAbyssReappearDamageRewards;
-					DamageRewards_.AddEntriesFrom(_1, _repeated_DamageRewards_codec);
+					DamageRewards_.AddEntriesFrom(p1, _repeated_DamageRewards_codec);
 					if (DamageRewards_.Count != 0)
 					{
 						CommonFields.TempAbyssReappearDamageRewards = new RepeatedField<AbyssReappearDamageReward>();
@@ -683,23 +683,23 @@ public sealed class ConfigDataAbyssReappearLevelInfo : IMessage<ConfigDataAbyssR
 				}
 				else
 				{
-					DamageRewards_.AddEntriesFrom(_1, _repeated_DamageRewards_codec);
+					DamageRewards_.AddEntriesFrom(p1, _repeated_DamageRewards_codec);
 				}
 				break;
 			case 82u:
-				TitleImage = string.Intern(_1.ReadString());
+				TitleImage = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				Boss3DPath = string.Intern(_1.ReadString());
+				Boss3DPath = string.Intern(p1.ReadString());
 				break;
 			case 96u:
-				BossSpineOffsetX = _1.ReadInt32();
+				BossSpineOffsetX = p1.ReadInt32();
 				break;
 			case 104u:
-				BossSpineOffsetY = _1.ReadInt32();
+				BossSpineOffsetY = p1.ReadInt32();
 				break;
 			case 114u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

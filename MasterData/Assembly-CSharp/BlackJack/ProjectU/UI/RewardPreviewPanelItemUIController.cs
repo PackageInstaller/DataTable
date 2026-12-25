@@ -18,11 +18,11 @@ public class RewardPreviewPanelItemUIController : UIControllerBase
 		m_itemIconCtrl = gameObject.GetComponent<CommonItemIconUIController>();
 	}
 
-	public void SetItemInfo(ItemInfo _1, bool _1 = true)
+	public void SetItemInfo(ItemInfo p1, bool p2 = true)
 	{
 		if (m_itemIconCtrl != null)
 		{
-			m_itemIconCtrl.SetItemInfo(_1, _1);
+			m_itemIconCtrl.SetItemInfo(p1, p2);
 		}
 	}
 

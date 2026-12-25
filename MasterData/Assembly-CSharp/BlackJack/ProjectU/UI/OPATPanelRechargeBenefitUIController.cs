@@ -26,10 +26,10 @@ public class OPATPanelRechargeBenefitUIController : OPATPanelBaseUIController
 
 	private List<ItemInfo> m_tempList = new List<ItemInfo>();
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		if (_1 != null && _1 is LBRechargeBenefitOperationalActivityBase lBRechargeBenefitOperationalActivityBase && lBRechargeBenefitOperationalActivityBase._0024ydc() is RechargeBenefitOperationActivityInfo { LinkInfo: not null } rechargeBenefitOperationActivityInfo)
+		base.UpdateInfo(p1);
+		if (p1 != null && p1 is LBRechargeBenefitOperationalActivityBase lBRechargeBenefitOperationalActivityBase && lBRechargeBenefitOperationalActivityBase._0024mec() is RechargeBenefitOperationActivityInfo { LinkInfo: not null } rechargeBenefitOperationActivityInfo)
 		{
 			m_moneyTxt.text = rechargeBenefitOperationActivityInfo.LinkInfo.RechargeMoneyCount.ToString();
 			m_voucherTxt.text = GetVoucherCount(rechargeBenefitOperationActivityInfo.LinkInfo.Rewards).ToString();
@@ -56,27 +56,27 @@ public class OPATPanelRechargeBenefitUIController : OPATPanelBaseUIController
 		m_toggle.onValueChanged.AddListener(UpdateBtn);
 	}
 
-	private void UpdateBtn(bool _1)
+	private void UpdateBtn(bool p1)
 	{
 		LBRechargeBenefitOperationalActivityBase lBRechargeBenefitOperationalActivityBase = ((ActivityInfo != null) ? (ActivityInfo as LBRechargeBenefitOperationalActivityBase) : null);
-		RechargeBenefitOperationActivityInfo rechargeBenefitOperationActivityInfo = ((lBRechargeBenefitOperationalActivityBase != null && lBRechargeBenefitOperationalActivityBase._0024ydc() != null) ? (lBRechargeBenefitOperationalActivityBase._0024ydc() as RechargeBenefitOperationActivityInfo) : null);
+		RechargeBenefitOperationActivityInfo rechargeBenefitOperationActivityInfo = ((lBRechargeBenefitOperationalActivityBase != null && lBRechargeBenefitOperationalActivityBase._0024mec() != null) ? (lBRechargeBenefitOperationalActivityBase._0024mec() as RechargeBenefitOperationActivityInfo) : null);
 		bool flag = rechargeBenefitOperationActivityInfo != null && rechargeBenefitOperationActivityInfo.LinkInfo != null && rechargeBenefitOperationActivityInfo.LinkInfo.IsCanGet;
 		m_getBtn.interactable = m_toggle.isOn & flag;
 		m_getGrey.SetGrayState(!m_getBtn.interactable);
 		Transform transform = m_getBtn.transform.Find("Text");
 		if (null != transform)
 		{
-			transform.GetComponent<Text>().text = (flag ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GetBtnText) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_GotBtnText));
+			transform.GetComponent<Text>().text = (flag ? ConfigDataUtils._0024thb(StringTableId.StringTableId_GetBtnText) : ConfigDataUtils._0024thb(StringTableId.StringTableId_GotBtnText));
 		}
 	}
 
-	private void SortItems(List<ItemInfo> _1)
+	private void SortItems(List<ItemInfo> p1)
 	{
-		if (_1 == null || _1.Count < 2)
+		if (p1 == null || p1.Count < 2)
 		{
 			return;
 		}
-		_1.Sort((ItemInfo itemInfo, ItemInfo itemInfo2) =>
+		p1.Sort((ItemInfo itemInfo, ItemInfo itemInfo2) =>
 		{
 			if (itemInfo.ItemType == itemInfo2.ItemType)
 			{
@@ -94,14 +94,14 @@ public class OPATPanelRechargeBenefitUIController : OPATPanelBaseUIController
 		});
 	}
 
-	private int GetVoucherCount(List<ItemInfo> _1)
+	private int GetVoucherCount(List<ItemInfo> p1)
 	{
 		int num = 0;
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return num;
 		}
-		foreach (ItemInfo item in _1)
+		foreach (ItemInfo item in p1)
 		{
 			if (item.ItemType == ItemType.ItemType_Voucher)
 			{
@@ -112,14 +112,14 @@ public class OPATPanelRechargeBenefitUIController : OPATPanelBaseUIController
 		return num;
 	}
 
-	private int GetCrystalCount(List<ItemInfo> _1)
+	private int GetCrystalCount(List<ItemInfo> p1)
 	{
 		int num = 0;
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return num;
 		}
-		foreach (ItemInfo item in _1)
+		foreach (ItemInfo item in p1)
 		{
 			if (item.ItemType == ItemType.ItemType_Currency && item.ItemId == 2)
 			{

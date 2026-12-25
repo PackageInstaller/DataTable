@@ -16,20 +16,20 @@ public struct Matrix2x3
 
 	public float m12;
 
-	public Matrix2x3(Rect _1, float _1, float _1)
+	public Matrix2x3(Rect p1, float p2, float p3)
 	{
-		float num = (0f - _1.xMin) / _1.width - 0.5f;
-		float num2 = (0f - _1.yMin) / _1.height - 0.5f;
-		m00 = _1 / _1.width;
-		m01 = (0f - _1) / _1.height;
-		m02 = num * _1 - num2 * _1 + 0.5f;
-		m10 = _1 / _1.width;
-		m11 = _1 / _1.height;
-		m12 = num * _1 + num2 * _1 + 0.5f;
+		float num = (0f - p1.xMin) / p1.width - 0.5f;
+		float num2 = (0f - p1.yMin) / p1.height - 0.5f;
+		m00 = p2 / p1.width;
+		m01 = (0f - p3) / p1.height;
+		m02 = num * p2 - num2 * p3 + 0.5f;
+		m10 = p3 / p1.width;
+		m11 = p2 / p1.height;
+		m12 = num * p3 + num2 * p2 + 0.5f;
 	}
 
-	public static Vector2 operator *(Matrix2x3 _1, Vector2 _1)
+	public static Vector2 operator *(Matrix2x3 p1, Vector2 p2)
 	{
-		return new Vector2(_1.m00 * _1.x + _1.m01 * _1.y + _1.m02, _1.m10 * _1.x + _1.m11 * _1.y + _1.m12);
+		return new Vector2(p1.m00 * p2.x + p1.m01 * p2.y + p1.m02, p1.m10 * p2.x + p1.m11 * p2.y + p1.m12);
 	}
 }

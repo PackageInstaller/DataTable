@@ -6,45 +6,45 @@ namespace BlackJack.ProjectU.Common;
 
 public class DramaContainer : MonoBehaviour
 {
-	private List<DramaSequenceAnimationWrap> _0024nBb;
+	private List<DramaSequenceAnimationWrap> _0024Kcb;
 
-	public void _0024nub(DramaSequenceAnimationWrap[] _1)
+	public void _0024UUb(DramaSequenceAnimationWrap[] p1)
 	{
-		if (_0024nBb == null)
+		if (_0024Kcb == null)
 		{
-			_0024nBb = new List<DramaSequenceAnimationWrap>();
+			_0024Kcb = new List<DramaSequenceAnimationWrap>();
 		}
-		_0024nBb.Clear();
-		foreach (DramaSequenceAnimationWrap item in _1)
+		_0024Kcb.Clear();
+		foreach (DramaSequenceAnimationWrap item in p1)
 		{
-			_0024nBb.Add(item);
-		}
-	}
-
-	public void _0024Nub()
-	{
-		if (_0024nBb != null)
-		{
-			_0024nBb.Clear();
-			_0024nBb = null;
+			_0024Kcb.Add(item);
 		}
 	}
 
-	public DramaSequenceAnimationWrap _0024oub(string _1)
+	public void _0024vUb()
 	{
-		return _0024nBb.Find((DramaSequenceAnimationWrap dramaSequenceAnimationWrap) => dramaSequenceAnimationWrap != null && dramaSequenceAnimationWrap.gameObject.name == _1);
+		if (_0024Kcb != null)
+		{
+			_0024Kcb.Clear();
+			_0024Kcb = null;
+		}
 	}
 
-	public void _0024Oub(string _1, DramaSequenceAnimationWrap _1)
+	public DramaSequenceAnimationWrap _0024VUb(string p1)
 	{
-		if (!(_1 == null))
+		return _0024Kcb.Find((DramaSequenceAnimationWrap dramaSequenceAnimationWrap) => dramaSequenceAnimationWrap != null && dramaSequenceAnimationWrap.gameObject.name == p1);
+	}
+
+	public void _0024wUb(string p1, DramaSequenceAnimationWrap p2)
+	{
+		if (!(p2 == null))
 		{
-			_0024nBb.Add(_1);
+			_0024Kcb.Add(p2);
 		}
 	}
 
 	private void OnDestroy()
 	{
-		_0024Nub();
+		_0024vUb();
 	}
 }

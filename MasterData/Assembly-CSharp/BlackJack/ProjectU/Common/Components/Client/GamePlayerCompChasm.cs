@@ -8,10 +8,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompChasm : GamePlayerCompChasmBase, IGamePlayerCompChasm, IGamePlayerCompChasmBase, IGamePlayerComp, IGamePlayerChasmBase, IGamePlayerChasm
 {
-	private GlobalEventOfChasm _0024uCb;
+	private GlobalEventOfChasm _0024Rdb;
 
-	public GamePlayerCompChasm(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompChasm(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -21,82 +21,82 @@ public class GamePlayerCompChasm : GamePlayerCompChasmBase, IGamePlayerCompChasm
 		{
 			return false;
 		}
-		_0024uCb = null;
+		_0024Rdb = null;
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public IGlobalEventOfChasm _0024wud()
+	public IGlobalEventOfChasm _0024yvd()
 	{
-		return _0024uCb;
+		return _0024Rdb;
 	}
 
-	public void _0024Wud(ProChasmInfo _1)
+	public void _0024Yvd(ProChasmInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_0024uCb = null;
+			_0024Rdb = null;
 			return;
 		}
-		if (_0024uCb == null)
+		if (_0024Rdb == null)
 		{
-			_0024uCb = new GlobalEventOfChasm();
+			_0024Rdb = new GlobalEventOfChasm();
 		}
-		_0024uCb.UpdateGlobalEventOfChasm(_1);
+		_0024Rdb.UpdateGlobalEventOfChasm(p1);
 	}
 
-	public void _0024xud(ProChasmInfo _1)
+	public void _0024zvd(ProChasmInfo p1)
 	{
-		if (_0024uCb == null)
+		if (_0024Rdb == null)
 		{
-			_0024uCb = new GlobalEventOfChasm();
+			_0024Rdb = new GlobalEventOfChasm();
 		}
-		_0024uCb.UpdateGlobalEventOfChasm(_1);
-		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ChasmGlobalEventListUpdate, _0024uCb._0024eHd()));
+		_0024Rdb.UpdateGlobalEventOfChasm(p1);
+		m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.ChasmGlobalEventListUpdate, _0024Rdb._0024gId()));
 	}
 
-	public override IEnumerable<int> _0024Xud()
+	public override IEnumerable<int> _0024Zvd()
 	{
-		if (_0024uCb != null)
+		if (_0024Rdb != null)
 		{
-			return _0024uCb._0024cHd();
+			return _0024Rdb._0024eId();
 		}
 		return EnumerableEmptyRefs.EmptyChasmGlobalEffectList;
 	}
 
-	public override void _0024yud(int _1, int _1, bool _1, DateTime _1)
+	public override void _0024aVd(int p1, int p2, bool p3, DateTime p4)
 	{
-		if (_0024uCb != null && _0024uCb._0024eHd() == _1)
+		if (_0024Rdb != null && _0024Rdb._0024gId() == p1)
 		{
-			_0024uCb._0024zhd(_1)?._0024thd(_1, _1);
+			_0024Rdb._0024bId(p2)?._0024vid(p3, p4);
 		}
-		base._0024yud(_1, _1, _1, _1);
+		base._0024aVd(p1, p2, p3, p4);
 	}
 
-	public override void _0024Yud(ProChasmInfo _1)
+	public override void _0024AVd(ProChasmInfo p1)
 	{
-		if (_0024uCb == null)
+		if (_0024Rdb == null)
 		{
-			_0024uCb = new GlobalEventOfChasm();
+			_0024Rdb = new GlobalEventOfChasm();
 		}
-		_0024uCb.UpdateGlobalEventOfChasm(_1);
-		base._0024Yud(_1);
+		_0024Rdb.UpdateGlobalEventOfChasm(p1);
+		base._0024AVd(p1);
 	}
 
-	public override bool _0024zud()
+	public override bool _0024bVd()
 	{
-		if (_0024uCb != null)
+		if (_0024Rdb != null)
 		{
-			DateTime dateTime = m_compBasicCtxBase._0024NTd();
-			return _0024uCb._0024dHd(dateTime);
+			DateTime p = m_compBasicCtxBase._0024PUd();
+			return _0024Rdb._0024fId(p);
 		}
 		return false;
 	}

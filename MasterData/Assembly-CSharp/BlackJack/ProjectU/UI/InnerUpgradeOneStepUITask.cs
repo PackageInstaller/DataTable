@@ -11,7 +11,7 @@ using BlackJack.UtilityTools;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class InnerUpgradeOneStepUITask(string _1) : UITask(typeof(InnerUpgradeOneStepUITask).Name)
+public sealed class InnerUpgradeOneStepUITask(string p1) : UITask(typeof(InnerUpgradeOneStepUITask).Name)
 {
 	private int m_charId;
 
@@ -44,17 +44,17 @@ public sealed class InnerUpgradeOneStepUITask(string _1) : UITask(typeof(InnerUp
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static InnerUpgradeOneStepUITask StartUITask(UIIntent _1, int _1, Action _1 = null)
+	public static InnerUpgradeOneStepUITask StartUITask(UIIntent p1, int p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(InnerUpgradeOneStepUITask).Name);
-		uIIntentReturnable.SetParam("charId", _1);
-		uIIntentReturnable.SetParam("onUpgradeFinished", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(InnerUpgradeOneStepUITask).Name);
+		uIIntentReturnable.SetParam("charId", p2);
+		uIIntentReturnable.SetParam("onUpgradeFinished", p3);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as InnerUpgradeOneStepUITask;
 	}
 
-	private void ExtractParams(UIIntent _1)
+	private void ExtractParams(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_charId = uIIntentCustom.GetStructParam<int>("charId");
 			m_onUpgradeFinished = uIIntentCustom.GetClassParam<Action>("onUpgradeFinished");
@@ -64,19 +64,19 @@ public sealed class InnerUpgradeOneStepUITask(string _1) : UITask(typeof(InnerUp
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		GameStaticVar.gamePlayer._0024kOd(OnMaterialCountChange, ItemType.ItemType_Material, 0);
+		GameStaticVar.gamePlayer._0024mPd(OnMaterialCountChange, ItemType.ItemType_Material, 0);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		GameStaticVar.gamePlayer._0024KOd(OnMaterialCountChange, ItemType.ItemType_Material, 0);
+		GameStaticVar.gamePlayer._0024MPd(OnMaterialCountChange, ItemType.ItemType_Material, 0);
 		base.UnregisterPlayerContextEvents();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParams(_1);
-		return base.OnStart(_1, _1);
+		ExtractParams(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -89,10 +89,10 @@ public sealed class InnerUpgradeOneStepUITask(string _1) : UITask(typeof(InnerUp
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParams(_1);
-		return base.OnResume(_1, _1);
+		ExtractParams(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -147,68 +147,68 @@ public sealed class InnerUpgradeOneStepUITask(string _1) : UITask(typeof(InnerUp
 		base.PostUpdateView();
 	}
 
-	private void OnMaterialItemClick(ItemInfo _1)
+	private void OnMaterialItemClick(ItemInfo p1)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.ItemId);
 		if (configDataItemInfo != null)
 		{
-			SpecificMaterialType _2 = SpecificMaterialType.UnKnow;
-			if (configDataItemInfo.FunType == ItemFunType.ItemFunType_InnerPowerPoint || SpecificMaterialUtility.CanBeReplacedByExclusiveMaterial(_1.ItemId, out _2))
+			SpecificMaterialType p2 = SpecificMaterialType.UnKnow;
+			if (configDataItemInfo.FunType == ItemFunType.ItemFunType_InnerPowerPoint || SpecificMaterialUtility.CanBeReplacedByExclusiveMaterial(p1.ItemId, out p2))
 			{
-				SpecificMaterialListUITask.StartUITask(m_charId, _2, CurrentIntent);
+				SpecificMaterialListUITask.StartUITask(m_charId, p2, CurrentIntent);
 			}
 			else
 			{
-				ItemGetApproachUITask.StartUITask(_1.ItemType, _1.ItemId, m_currIntent, _1.Count);
+				ItemGetApproachUITask.StartUITask(p1.ItemType, p1.ItemId, m_currIntent, p1.Count);
 			}
 		}
 	}
 
-	private void BatchExchangeMaterial(List<UTuple<int, int>> _1)
+	private void BatchExchangeMaterial(List<UTuple<int, int>> p1)
 	{
-		List<int> list = _1.Select((UTuple<int, int> uTuple) => uTuple.Item1).ToList();
-		Queue<UTuple<int, int>> queue = new Queue<UTuple<int, int>>(_1);
-		List<BagItem> list2 = new List<BagItem>();
-		DoExchangeMaterial(queue, list, list2);
+		List<int> p2 = p1.Select((UTuple<int, int> uTuple) => uTuple.Item1).ToList();
+		Queue<UTuple<int, int>> p3 = new Queue<UTuple<int, int>>(p1);
+		List<BagItem> p4 = new List<BagItem>();
+		DoExchangeMaterial(p3, p2, p4);
 	}
 
-	private void DoExchangeMaterial(Queue<UTuple<int, int>> _1, List<int> _1, List<BagItem> _1)
+	private void DoExchangeMaterial(Queue<UTuple<int, int>> p1, List<int> p2, List<BagItem> p3)
 	{
-		UTuple<int, int> exchangeItem = _1.Dequeue();
+		UTuple<int, int> exchangeItem = p1.Dequeue();
 		new ActivityItemExchangeNetTask(9901, exchangeItem.Item1, exchangeItem.Item2).Send((ActivityItemExchangeNetTask activityItemExchangeNetTask) =>
 		{
-			_1.Remove(exchangeItem.Item1);
+			p2.Remove(exchangeItem.Item1);
 			if (activityItemExchangeNetTask.Result == 0)
 			{
-				_1.AddRange(activityItemExchangeNetTask.m_bagItems);
-				if (_1.Count == 0)
+				p3.AddRange(activityItemExchangeNetTask.m_bagItems);
+				if (p2.Count == 0)
 				{
-					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
-					ShowRewardUITask.StartUITask(_1, _1: false, () =>
+					Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
+					ShowRewardUITask.StartUITask(p3, p2: false, () =>
 					{
 						m_oneStepUpgradeUICtrl.ShowUI(m_charId);
 					});
 				}
-				else if (_1.Count > 0)
+				else if (p1.Count > 0)
 				{
-					DoExchangeMaterial(_1, _1, _1);
+					DoExchangeMaterial(p1, p2, p3);
 				}
 			}
 		});
 	}
 
-	private void OnStartUpgrade(int _1, int _1)
+	private void OnStartUpgrade(int p1, int p2)
 	{
-		if (!GameStaticVar.gamePlayer._0024HnD(_1, _1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024JoD(p1, p2, out var p3))
 		{
-			if (_2 == 3002)
+			if (p3 == 3002)
 			{
-				ItemInfo firstLackMaterial = GetFirstLackMaterial(_1);
+				ItemInfo firstLackMaterial = GetFirstLackMaterial(p2);
 				OnMaterialItemClick(firstLackMaterial);
 			}
 			else
 			{
-				TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+				TipWindowUITask.ShowTipWindow(p3, TipWindowUITask.TipType.Normal);
 			}
 		}
 		else if (m_oneStepUpgradeUICtrl.MaxedPropertiesIds.Count > 0)
@@ -224,28 +224,28 @@ public sealed class InnerUpgradeOneStepUITask(string _1) : UITask(typeof(InnerUp
 			}
 			MessageBox.Show(string.Format(StringTableId.StringTableId_InnerUpgradePropertyReachLimitTip.GetString(), text), () =>
 			{
-				SendReq(_1, _1);
+				SendReq(p1, p2);
 			}, null);
 		}
 		else
 		{
-			SendReq(_1, _1);
+			SendReq(p1, p2);
 		}
 	}
 
-	private void SendReq(int _1, int _1)
+	private void SendReq(int p1, int p2)
 	{
-		IStaticActor actor = InnerFakeStaticActorHelper.GetStaticActor(_1);
-		CharacterInnerForceInfo characterInnerForceInfo = actor._0024Amd();
+		IStaticActor actor = InnerFakeStaticActorHelper.GetStaticActor(p1);
+		CharacterInnerForceInfo characterInnerForceInfo = actor._0024Cnd();
 		List<CommonPropertyInfo> propertiesSnap = characterInnerForceInfo.TotalProperties.Select((KeyValuePair<PropertiesId, int> keyValuePair) => new CommonPropertyInfo(keyValuePair.Key, keyValuePair.Value)).ToList();
 		int pointSnap = characterInnerForceInfo.Point;
-		new CharacterInnerForceRefinedOneClickStartNetTask(_1, _1).Send((CharacterInnerForceRefinedOneClickStartNetTask characterInnerForceRefinedOneClickStartNetTask) =>
+		new CharacterInnerForceRefinedOneClickStartNetTask(p1, p2).Send((CharacterInnerForceRefinedOneClickStartNetTask characterInnerForceRefinedOneClickStartNetTask) =>
 		{
 			if (characterInnerForceRefinedOneClickStartNetTask.Result == 0)
 			{
 				InnerUpgradeForceCompleteUITask.StartTask(m_charId, propertiesSnap, pointSnap, m_currIntent, () =>
 				{
-					if (!actor._0024emd(1, out var _2) && _2 == 11119)
+					if (!actor._0024gnd(1, out var p3) && p3 == 11119)
 					{
 						Stop();
 					}
@@ -262,21 +262,21 @@ public sealed class InnerUpgradeOneStepUITask(string _1) : UITask(typeof(InnerUp
 		});
 	}
 
-	private ItemInfo GetFirstLackMaterial(int _1)
+	private ItemInfo GetFirstLackMaterial(int p1)
 	{
-		int num = GameStaticVar.gamePlayer._0024kTd();
-		foreach (ItemInfo item in InnerFakeStaticActorHelper.GetStaticActor(m_charId)._0024Emd(_1))
+		int num = GameStaticVar.gamePlayer._0024mUd();
+		foreach (ItemInfo item in InnerFakeStaticActorHelper.GetStaticActor(m_charId)._0024Gnd(p1))
 		{
 			if (item.ItemId != num)
 			{
-				if (!GameStaticVar.gamePlayer._0024thD(item))
+				if (!GameStaticVar.gamePlayer._0024viD(item))
 				{
 					return item;
 				}
 				continue;
 			}
-			int num2 = GameStaticVar.gamePlayer._0024KTd(m_charId);
-			BagItem bagItem = GameStaticVar.gamePlayer._0024jhD<BagItem>(item.ItemType, item.ItemId);
+			int num2 = GameStaticVar.gamePlayer._0024MUd(m_charId);
+			BagItem bagItem = GameStaticVar.gamePlayer._0024liD<BagItem>(item.ItemType, item.ItemId);
 			int num3 = bagItem?.m_count ?? 0;
 			if (num2 + num3 < item.Count)
 			{
@@ -296,7 +296,7 @@ public sealed class InnerUpgradeOneStepUITask(string _1) : UITask(typeof(InnerUp
 		m_oneStepUpgradeUICtrl.CloseUI(Pause);
 	}
 
-	private void OnMaterialCountChange(BagItem _1)
+	private void OnMaterialCountChange(BagItem p1)
 	{
 		m_oneStepUpgradeUICtrl.RefreshMaterials();
 	}

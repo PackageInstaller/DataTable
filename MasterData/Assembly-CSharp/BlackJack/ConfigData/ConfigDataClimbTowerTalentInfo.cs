@@ -145,21 +145,21 @@ public sealed class ConfigDataClimbTowerTalentInfo : IMessage<ConfigDataClimbTow
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024Shb(EffectDescStrKey);
 
-	public static void AddId2Type(ClimbTowerTalentType _1, ConfigDataClimbTowerTalentInfo _1)
+	public static void AddId2Type(ClimbTowerTalentType p1, ConfigDataClimbTowerTalentInfo p2)
 	{
-		if (!m_talentType2Config.TryGetValue(_1, out var value))
+		if (!m_talentType2Config.TryGetValue(p1, out var value))
 		{
 			value = new List<ConfigDataClimbTowerTalentInfo>();
-			m_talentType2Config.Add(_1, value);
+			m_talentType2Config.Add(p1, value);
 		}
-		value.Add(_1);
+		value.Add(p2);
 	}
 
-	public static List<ConfigDataClimbTowerTalentInfo> GetTalentByType(ClimbTowerTalentType _1)
+	public static List<ConfigDataClimbTowerTalentInfo> GetTalentByType(ClimbTowerTalentType p1)
 	{
-		m_talentType2Config.TryGetValue(_1, out var value);
+		m_talentType2Config.TryGetValue(p1, out var value);
 		return value;
 	}
 
@@ -169,17 +169,17 @@ public sealed class ConfigDataClimbTowerTalentInfo : IMessage<ConfigDataClimbTow
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataClimbTowerTalentInfo(ConfigDataClimbTowerTalentInfo _1)
+	public ConfigDataClimbTowerTalentInfo(ConfigDataClimbTowerTalentInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NextID_ = _1.NextID_;
-		UsedTalentPoints_ = _1.UsedTalentPoints_;
-		NeedTalentPoints_ = _1.NeedTalentPoints_;
-		EffectType_ = _1.EffectType_;
-		EffectParam_ = _1.EffectParam_.Clone();
-		EffectDescStrKey_ = _1.EffectDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NextID_ = p1.NextID_;
+		UsedTalentPoints_ = p1.UsedTalentPoints_;
+		NeedTalentPoints_ = p1.NeedTalentPoints_;
+		EffectType_ = p1.EffectType_;
+		EffectParam_ = p1.EffectParam_.Clone();
+		EffectDescStrKey_ = p1.EffectDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -189,51 +189,51 @@ public sealed class ConfigDataClimbTowerTalentInfo : IMessage<ConfigDataClimbTow
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataClimbTowerTalentInfo);
+		return Equals(p1 as ConfigDataClimbTowerTalentInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataClimbTowerTalentInfo _1)
+	public bool Equals(ConfigDataClimbTowerTalentInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NextID != _1.NextID)
+		if (NextID != p1.NextID)
 		{
 			return false;
 		}
-		if (UsedTalentPoints != _1.UsedTalentPoints)
+		if (UsedTalentPoints != p1.UsedTalentPoints)
 		{
 			return false;
 		}
-		if (NeedTalentPoints != _1.NeedTalentPoints)
+		if (NeedTalentPoints != p1.NeedTalentPoints)
 		{
 			return false;
 		}
-		if (EffectType != _1.EffectType)
+		if (EffectType != p1.EffectType)
 		{
 			return false;
 		}
-		if (!EffectParam_.Equals(_1.EffectParam_))
+		if (!EffectParam_.Equals(p1.EffectParam_))
 		{
 			return false;
 		}
-		if (EffectDescStrKey != _1.EffectDescStrKey)
+		if (EffectDescStrKey != p1.EffectDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -279,42 +279,42 @@ public sealed class ConfigDataClimbTowerTalentInfo : IMessage<ConfigDataClimbTow
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NextID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(NextID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(NextID);
 		}
 		if (UsedTalentPoints != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UsedTalentPoints);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UsedTalentPoints);
 		}
 		if (NeedTalentPoints != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(NeedTalentPoints);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(NeedTalentPoints);
 		}
 		if (EffectType != ClimbTowerTalentType.ClimbTowerTalentType_Unknow)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)EffectType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)EffectType);
 		}
-		EffectParam_.WriteTo(_1, _repeated_EffectParam_codec);
+		EffectParam_.WriteTo(p1, _repeated_EffectParam_codec);
 		if (EffectDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(EffectDescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(EffectDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -355,36 +355,36 @@ public sealed class ConfigDataClimbTowerTalentInfo : IMessage<ConfigDataClimbTow
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataClimbTowerTalentInfo _1)
+	public void MergeFrom(ConfigDataClimbTowerTalentInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.NextID != 0)
+		if (p1.NextID != 0)
 		{
-			NextID = _1.NextID;
+			NextID = p1.NextID;
 		}
-		if (_1.UsedTalentPoints != 0)
+		if (p1.UsedTalentPoints != 0)
 		{
-			UsedTalentPoints = _1.UsedTalentPoints;
+			UsedTalentPoints = p1.UsedTalentPoints;
 		}
-		if (_1.NeedTalentPoints != 0)
+		if (p1.NeedTalentPoints != 0)
 		{
-			NeedTalentPoints = _1.NeedTalentPoints;
+			NeedTalentPoints = p1.NeedTalentPoints;
 		}
-		if (_1.EffectType != ClimbTowerTalentType.ClimbTowerTalentType_Unknow)
+		if (p1.EffectType != ClimbTowerTalentType.ClimbTowerTalentType_Unknow)
 		{
-			EffectType = _1.EffectType;
+			EffectType = p1.EffectType;
 		}
 		if (EffectParam_ == CommonFields.DefaultClimbTowerTalentEffectParams)
 		{
 			EffectParam_ = CommonFields.TempClimbTowerTalentEffectParams;
-			EffectParam_.Add(_1.EffectParam_);
+			EffectParam_.Add(p1.EffectParam_);
 			if (EffectParam_.Count != 0)
 			{
 				CommonFields.TempClimbTowerTalentEffectParams = new RepeatedField<ClimbTowerTalentEffectParam>();
@@ -396,46 +396,46 @@ public sealed class ConfigDataClimbTowerTalentInfo : IMessage<ConfigDataClimbTow
 		}
 		else
 		{
-			EffectParam_.Add(_1.EffectParam_);
+			EffectParam_.Add(p1.EffectParam_);
 		}
-		if (_1.EffectDescStrKey.Length != 0)
+		if (p1.EffectDescStrKey.Length != 0)
 		{
-			EffectDescStrKey = _1.EffectDescStrKey;
+			EffectDescStrKey = p1.EffectDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				NextID = _1.ReadInt32();
+				NextID = p1.ReadInt32();
 				break;
 			case 32u:
-				UsedTalentPoints = _1.ReadInt32();
+				UsedTalentPoints = p1.ReadInt32();
 				break;
 			case 40u:
-				NeedTalentPoints = _1.ReadInt32();
+				NeedTalentPoints = p1.ReadInt32();
 				break;
 			case 48u:
-				EffectType_ = (ClimbTowerTalentType)_1.ReadEnum();
+				EffectType_ = (ClimbTowerTalentType)p1.ReadEnum();
 				break;
 			case 58u:
 				if (EffectParam_ == CommonFields.DefaultClimbTowerTalentEffectParams)
 				{
 					EffectParam_ = CommonFields.TempClimbTowerTalentEffectParams;
-					EffectParam_.AddEntriesFrom(_1, _repeated_EffectParam_codec);
+					EffectParam_.AddEntriesFrom(p1, _repeated_EffectParam_codec);
 					if (EffectParam_.Count != 0)
 					{
 						CommonFields.TempClimbTowerTalentEffectParams = new RepeatedField<ClimbTowerTalentEffectParam>();
@@ -447,11 +447,11 @@ public sealed class ConfigDataClimbTowerTalentInfo : IMessage<ConfigDataClimbTow
 				}
 				else
 				{
-					EffectParam_.AddEntriesFrom(_1, _repeated_EffectParam_codec);
+					EffectParam_.AddEntriesFrom(p1, _repeated_EffectParam_codec);
 				}
 				break;
 			case 66u:
-				EffectDescStrKey = string.Intern(_1.ReadString());
+				EffectDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

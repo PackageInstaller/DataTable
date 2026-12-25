@@ -60,12 +60,12 @@ public class CTriditionalStyleStoryLevelItemUIController : UIControllerBase
 		}
 	}
 
-	public void Init(Action<int, int> _1)
+	public void Init(Action<int, int> p1)
 	{
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
 		EventOnButtonClick = null;
-		EventOnButtonClick += _1;
+		EventOnButtonClick += p1;
 		m_rewardItemList.Clear();
 		m_rewardStateCtrlList.Clear();
 		foreach (GameObject child in m_rewardRoot.GetChildren())
@@ -81,27 +81,27 @@ public class CTriditionalStyleStoryLevelItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItem(int _1, int _1, int _1)
+	public void UpdateItem(int p1, int p2, int p3)
 	{
-		m_mapPointId = _1;
-		m_levelId = _1;
-		m_activityId = _1;
-		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
+		m_mapPointId = p1;
+		m_levelId = p2;
+		m_activityId = p3;
+		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p2);
 		m_levelNameText.SetTextSafely(configDataUnrealSeaLevelInfo.Desc);
-		int _2 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024ozD(_1);
-		bool flag2 = GameStaticVar.gamePlayer._0024PzD(m_activityId, configDataUnrealSeaLevelInfo.Belong.Belong.ID, out _2) && (configDataUnrealSeaLevelInfo.PreLevel == null || GameStaticVar.gamePlayer._0024ozD(configDataUnrealSeaLevelInfo.PreLevel.ID));
+		int p4 = 0;
+		bool flag = GameStaticVar.gamePlayer._0024qae(p2);
+		bool flag2 = GameStaticVar.gamePlayer._0024Rae(m_activityId, configDataUnrealSeaLevelInfo.Belong.Belong.ID, out p4) && (configDataUnrealSeaLevelInfo.PreLevel == null || GameStaticVar.gamePlayer._0024qae(configDataUnrealSeaLevelInfo.PreLevel.ID));
 		CommonUIStateController levelStateCtrl = m_levelStateCtrl;
-		string text;
+		string p5;
 		if (flag2)
 		{
-			text = (flag ? "Complete" : "Normal");
+			p5 = (flag ? "Complete" : "Normal");
 		}
 		else
 		{
-			text = "Lock";
+			p5 = "Lock";
 		}
-		levelStateCtrl.SetToUIStateExtra(text);
+		levelStateCtrl.SetToUIStateExtra(p5);
 		List<ItemInfo> list = new List<ItemInfo>();
 		if (configDataUnrealSeaLevelInfo != null)
 		{
@@ -113,12 +113,12 @@ public class CTriditionalStyleStoryLevelItemUIController : UIControllerBase
 			if (num < list.Count)
 			{
 				rewardItem.SetItemInfo(list.get_Item(num));
-				rewardItem.SetActiveSafely(_1: true);
+				rewardItem.SetActiveSafely(p2: true);
 				m_rewardStateCtrlList.get_Item(num).SetToUIStateExtra(flag ? "Got" : "Normal");
 			}
 			else
 			{
-				rewardItem.SetActiveSafely(_1: false);
+				rewardItem.SetActiveSafely(p2: false);
 				m_rewardStateCtrlList.get_Item(num).SetToUIStateExtra("Normal");
 			}
 			num++;
@@ -130,9 +130,9 @@ public class CTriditionalStyleStoryLevelItemUIController : UIControllerBase
 		UpdateItem(m_mapPointId, m_levelId, m_activityId);
 	}
 
-	public void ShowOrHideLevelDetail(bool _1, bool _1)
+	public void ShowOrHideLevelDetail(bool p1, bool p2)
 	{
-		m_levelRewardStateCtrl.SetToUIStateExtra(_1 ? "Select" : "Normal", _1, false);
+		m_levelRewardStateCtrl.SetToUIStateExtra(p1 ? "Select" : "Normal", p2, p3: false);
 	}
 
 	private void OnButtonClick()

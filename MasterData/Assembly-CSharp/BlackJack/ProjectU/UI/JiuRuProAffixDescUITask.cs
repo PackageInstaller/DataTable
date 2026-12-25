@@ -5,7 +5,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JiuRuProAffixDescUITask(string _1) : UITask(typeof(JiuRuProAffixDescUITask).Name)
+public class JiuRuProAffixDescUITask(string p1) : UITask(typeof(JiuRuProAffixDescUITask).Name)
 {
 	private static string ParamKey_AffixId = "AffixId";
 
@@ -42,12 +42,12 @@ public class JiuRuProAffixDescUITask(string _1) : UITask(typeof(JiuRuProAffixDes
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static JiuRuProAffixDescUITask StartUITask(int _1, GameObject _1)
+	public static JiuRuProAffixDescUITask StartUITask(int p1, GameObject p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(JiuRuProAffixDescUITask).Name);
-		uIIntentCustom.SetParam(ParamKey_AffixId, _1);
-		uIIntentCustom.SetParam(ParamKey_PosObj, _1);
-		JiuRuProAffixDescUITask obj = UIManager.Instance.StartUITask(uIIntentCustom, true) as JiuRuProAffixDescUITask;
+		uIIntentCustom.SetParam(ParamKey_AffixId, p1);
+		uIIntentCustom.SetParam(ParamKey_PosObj, p2);
+		JiuRuProAffixDescUITask obj = UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as JiuRuProAffixDescUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start JiuRuProAffixDescUITask failed.");
@@ -55,22 +55,22 @@ public class JiuRuProAffixDescUITask(string _1) : UITask(typeof(JiuRuProAffixDes
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -114,22 +114,22 @@ public class JiuRuProAffixDescUITask(string _1) : UITask(typeof(JiuRuProAffixDes
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.UpdatePanel(m_affixId, m_posObj);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuProAffixDescUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_affixId = uIIntentCustom.GetStructParam<int>(ParamKey_AffixId);
 			m_posObj = uIIntentCustom.GetClassParam<GameObject>(ParamKey_PosObj);

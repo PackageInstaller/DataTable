@@ -62,15 +62,15 @@ public class BotGameChallengeSummaryRankItemUICtrl : UIControllerBase
 		});
 	}
 
-	public void FillInfo(int _1, int _1, UserSummary _1)
+	public void FillInfo(int p1, int p2, UserSummary p3)
 	{
-		m_userSummary = _1;
-		UIUtility.SetPlayerHead(_1, m_headImg, m_rarityImg, m_frameDummy, _1: false);
-		m_name.SetTextSafely(_1.Name);
-		m_level.SetTextSafely(_1.Level);
-		m_score.SetTextSafely(SoulAbyssUtility.FormatDamage(_1));
-		m_rank.SetTextSafely(_1);
-		m_rankState.SetToUIStateExtra(_1 switch
+		m_userSummary = p3;
+		UIUtility.SetPlayerHead(p3, m_headImg, m_rarityImg, m_frameDummy, p5: false);
+		m_name.SetTextSafely(p3.Name);
+		m_level.SetTextSafely(p3.Level);
+		m_score.SetTextSafely(SoulAbyssUtility.FormatDamage(p2));
+		m_rank.SetTextSafely(p1);
+		m_rankState.SetToUIStateExtra(p1 switch
 		{
 			3 => "three", 
 			2 => "two", 
@@ -79,7 +79,7 @@ public class BotGameChallengeSummaryRankItemUICtrl : UIControllerBase
 		});
 		if (m_nameTag != null)
 		{
-			UIUtility.SetPlayerNameplate(m_nameTag.transform, _1.EquipTitleId);
+			UIUtility.SetPlayerNameplate(m_nameTag.transform, p3.EquipTitleId);
 		}
 	}
 }

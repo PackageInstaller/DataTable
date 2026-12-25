@@ -22,14 +22,14 @@ public class HuanShouJieJinPanUnlockCtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Show(bool _1)
+	public void Show(bool p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close");
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close");
 	}
 
-	public void UpdateInfo(ConfigDataSBSectHuanShouCrystalPlateInfo _1)
+	public void UpdateInfo(ConfigDataSBSectHuanShouCrystalPlateInfo p1)
 	{
-		string seasonLvName = HuanShouUtils.GetSeasonLvName(_1.UnlockSectLevel);
-		m_unlockText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg9), seasonLvName);
+		string seasonLvName = HuanShouUtils.GetSeasonLvName(p1.UnlockSectLevel);
+		m_unlockText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectMsg9), seasonLvName);
 	}
 }

@@ -97,15 +97,15 @@ public sealed class ConfigDataEnchantmentScrollSelectInfo : IMessage<ConfigDataE
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataEnchantmentScrollSelectInfo(ConfigDataEnchantmentScrollSelectInfo _1)
+	public ConfigDataEnchantmentScrollSelectInfo(ConfigDataEnchantmentScrollSelectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NeedItems_ = _1.NeedItems_.Clone();
-		SelectTimesRewardInfos_ = _1.SelectTimesRewardInfos_.Clone();
-		Reward_ = _1.Reward_;
-		FreeTimes_ = _1.FreeTimes_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NeedItems_ = p1.NeedItems_.Clone();
+		SelectTimesRewardInfos_ = p1.SelectTimesRewardInfos_.Clone();
+		Reward_ = p1.Reward_;
+		FreeTimes_ = p1.FreeTimes_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ConfigDataEnchantmentScrollSelectInfo : IMessage<ConfigDataE
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataEnchantmentScrollSelectInfo);
+		return Equals(p1 as ConfigDataEnchantmentScrollSelectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataEnchantmentScrollSelectInfo _1)
+	public bool Equals(ConfigDataEnchantmentScrollSelectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!NeedItems_.Equals(_1.NeedItems_))
+		if (!NeedItems_.Equals(p1.NeedItems_))
 		{
 			return false;
 		}
-		if (!SelectTimesRewardInfos_.Equals(_1.SelectTimesRewardInfos_))
+		if (!SelectTimesRewardInfos_.Equals(p1.SelectTimesRewardInfos_))
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (FreeTimes != _1.FreeTimes)
+		if (FreeTimes != p1.FreeTimes)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ConfigDataEnchantmentScrollSelectInfo : IMessage<ConfigDataE
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		NeedItems_.WriteTo(_1, _repeated_NeedItems_codec);
-		SelectTimesRewardInfos_.WriteTo(_1, _repeated_SelectTimesRewardInfos_codec);
+		NeedItems_.WriteTo(p1, _repeated_NeedItems_codec);
+		SelectTimesRewardInfos_.WriteTo(p1, _repeated_SelectTimesRewardInfos_codec);
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Reward);
 		}
 		if (FreeTimes != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FreeTimes);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FreeTimes);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,20 +237,20 @@ public sealed class ConfigDataEnchantmentScrollSelectInfo : IMessage<ConfigDataE
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataEnchantmentScrollSelectInfo _1)
+	public void MergeFrom(ConfigDataEnchantmentScrollSelectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (NeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			NeedItems_ = CommonFields.TempItemInfos;
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 			if (NeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -262,12 +262,12 @@ public sealed class ConfigDataEnchantmentScrollSelectInfo : IMessage<ConfigDataE
 		}
 		else
 		{
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 		}
 		if (SelectTimesRewardInfos_ == CommonFields.DefaultSelectTimesRewardInfos)
 		{
 			SelectTimesRewardInfos_ = CommonFields.TempSelectTimesRewardInfos;
-			SelectTimesRewardInfos_.Add(_1.SelectTimesRewardInfos_);
+			SelectTimesRewardInfos_.Add(p1.SelectTimesRewardInfos_);
 			if (SelectTimesRewardInfos_.Count != 0)
 			{
 				CommonFields.TempSelectTimesRewardInfos = new RepeatedField<SelectTimesRewardInfo>();
@@ -279,38 +279,38 @@ public sealed class ConfigDataEnchantmentScrollSelectInfo : IMessage<ConfigDataE
 		}
 		else
 		{
-			SelectTimesRewardInfos_.Add(_1.SelectTimesRewardInfos_);
+			SelectTimesRewardInfos_.Add(p1.SelectTimesRewardInfos_);
 		}
-		if (_1.Reward != 0)
+		if (p1.Reward != 0)
 		{
-			Reward = _1.Reward;
+			Reward = p1.Reward;
 		}
-		if (_1.FreeTimes != 0)
+		if (p1.FreeTimes != 0)
 		{
-			FreeTimes = _1.FreeTimes;
+			FreeTimes = p1.FreeTimes;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (NeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					NeedItems_ = CommonFields.TempItemInfos;
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 					if (NeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -322,14 +322,14 @@ public sealed class ConfigDataEnchantmentScrollSelectInfo : IMessage<ConfigDataE
 				}
 				else
 				{
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 				}
 				break;
 			case 34u:
 				if (SelectTimesRewardInfos_ == CommonFields.DefaultSelectTimesRewardInfos)
 				{
 					SelectTimesRewardInfos_ = CommonFields.TempSelectTimesRewardInfos;
-					SelectTimesRewardInfos_.AddEntriesFrom(_1, _repeated_SelectTimesRewardInfos_codec);
+					SelectTimesRewardInfos_.AddEntriesFrom(p1, _repeated_SelectTimesRewardInfos_codec);
 					if (SelectTimesRewardInfos_.Count != 0)
 					{
 						CommonFields.TempSelectTimesRewardInfos = new RepeatedField<SelectTimesRewardInfo>();
@@ -341,14 +341,14 @@ public sealed class ConfigDataEnchantmentScrollSelectInfo : IMessage<ConfigDataE
 				}
 				else
 				{
-					SelectTimesRewardInfos_.AddEntriesFrom(_1, _repeated_SelectTimesRewardInfos_codec);
+					SelectTimesRewardInfos_.AddEntriesFrom(p1, _repeated_SelectTimesRewardInfos_codec);
 				}
 				break;
 			case 40u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 48u:
-				FreeTimes = _1.ReadInt32();
+				FreeTimes = p1.ReadInt32();
 				break;
 			}
 		}

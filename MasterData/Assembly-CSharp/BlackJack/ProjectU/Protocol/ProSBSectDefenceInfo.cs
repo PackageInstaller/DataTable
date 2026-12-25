@@ -54,12 +54,12 @@ public sealed class ProSBSectDefenceInfo : IMessage<ProSBSectDefenceInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectDefenceInfo(ProSBSectDefenceInfo _1)
+	public ProSBSectDefenceInfo(ProSBSectDefenceInfo p1)
 		: this()
 	{
-		PlayerInfo_ = ((_1.PlayerInfo_ != null) ? _1.PlayerInfo_.Clone() : null);
-		CityDefenceInfos_ = _1.CityDefenceInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PlayerInfo_ = ((p1.PlayerInfo_ != null) ? p1.PlayerInfo_.Clone() : null);
+		CityDefenceInfos_ = p1.CityDefenceInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProSBSectDefenceInfo : IMessage<ProSBSectDefenceInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectDefenceInfo);
+		return Equals(p1 as ProSBSectDefenceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectDefenceInfo _1)
+	public bool Equals(ProSBSectDefenceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(PlayerInfo, _1.PlayerInfo))
+		if (!object.Equals(PlayerInfo, p1.PlayerInfo))
 		{
 			return false;
 		}
-		if (!CityDefenceInfos_.Equals(_1.CityDefenceInfos_))
+		if (!CityDefenceInfos_.Equals(p1.CityDefenceInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProSBSectDefenceInfo : IMessage<ProSBSectDefenceInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PlayerInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(PlayerInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(PlayerInfo);
 		}
-		CityDefenceInfos_.WriteTo(_1, _repeated_CityDefenceInfos_codec);
+		CityDefenceInfos_.WriteTo(p1, _repeated_CityDefenceInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,44 +150,44 @@ public sealed class ProSBSectDefenceInfo : IMessage<ProSBSectDefenceInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectDefenceInfo _1)
+	public void MergeFrom(ProSBSectDefenceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.PlayerInfo_ != null)
+		if (p1.PlayerInfo_ != null)
 		{
 			if (PlayerInfo_ == null)
 			{
 				PlayerInfo_ = new ProSBSectDefencePlayerInfo();
 			}
-			PlayerInfo.MergeFrom(_1.PlayerInfo);
+			PlayerInfo.MergeFrom(p1.PlayerInfo);
 		}
-		CityDefenceInfos_.Add(_1.CityDefenceInfos_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		CityDefenceInfos_.Add(p1.CityDefenceInfos_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (PlayerInfo_ == null)
 				{
 					PlayerInfo_ = new ProSBSectDefencePlayerInfo();
 				}
-				_1.ReadMessage(PlayerInfo_);
+				p1.ReadMessage(PlayerInfo_);
 				break;
 			case 18u:
-				CityDefenceInfos_.AddEntriesFrom(_1, _repeated_CityDefenceInfos_codec);
+				CityDefenceInfos_.AddEntriesFrom(p1, _repeated_CityDefenceInfos_codec);
 				break;
 			}
 		}

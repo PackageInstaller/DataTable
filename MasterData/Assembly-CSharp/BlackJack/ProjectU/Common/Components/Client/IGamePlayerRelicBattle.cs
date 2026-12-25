@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerRelicBattle : IGamePlayerRelicBattleBase
 {
-	void _0024dZd(int _1, int _1);
+	void _0024fAD(int p1, int p2);
 
-	void _0024DZd(int _1, int _1, List<int> _1, List<BagItem> _1, BattleRecord _1, BattleResultStatInfo _1);
+	void _0024FAD(int p1, int p2, List<int> p3, List<BagItem> p4, BattleRecord p5, BattleResultStatInfo p6);
 
-	void _0024eZd(int _1, int _1);
+	void _0024gAD(int p1, int p2);
 
-	IEnumerable<RelicBattleEntryInfo> _0024EZd();
+	IEnumerable<RelicBattleEntryInfo> _0024GAD();
 
-	IEnumerable<int> _0024fZd();
+	IEnumerable<int> _0024hAD();
 
-	int _0024FZd();
+	int _0024HAD();
 
-	int _0024gZd();
+	int _0024iAD();
 
-	int _0024GZd();
+	int _0024IAD();
 }

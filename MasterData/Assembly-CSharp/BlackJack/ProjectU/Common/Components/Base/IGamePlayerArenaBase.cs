@@ -6,77 +6,77 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerArenaBase
 {
-	bool _0024lGD(out int _1);
+	bool _0024nHD(out int p1);
 
-	ArenaPlayerInfo _0024jGD();
+	ArenaPlayerInfo _0024lHD();
 
-	ArenaBattleInfo _0024qGD();
+	ArenaBattleInfo _0024sHD();
 
-	ArenaBattleInfo _0024fGD();
+	ArenaBattleInfo _0024hHD();
 
-	bool _0024QGD();
+	bool _0024SHD();
 
-	bool _0024JGD(out int _1);
+	bool _0024LHD(out int p1);
 
-	int _0024kGD();
+	int _0024mHD();
 
-	void _0024KGD(int _1);
+	void _0024MHD(int p1);
 
-	void _0024eGD(int _1);
+	void _0024gHD(int p1);
 
-	bool _0024bGD(ArenaDefensiveInfo _1, out int _1);
+	bool _0024dHD(ArenaDefensiveInfo p1, out int p2);
 
-	List<ArenaBattleReportInfo> _0024BGD();
+	List<ArenaBattleReportInfo> _0024DHD();
 
-	int _0024cGD();
+	int _0024eHD();
 
-	DateTime _0024CGD();
+	DateTime _0024EHD();
 
-	void _0024mGD(ArenaDefensiveInfo _1);
+	void _0024oHD(ArenaDefensiveInfo p1);
 
-	int _0024MGD();
+	int _0024OHD();
 
-	int _0024rGD();
+	int _0024tHD();
 
-	int _0024RGD();
+	int _0024THD();
 
-	bool _0024sGD(out int _1);
+	bool _0024uHD(out int p1);
 
-	ConfigDataArenaTicketPriceInfo _0024TGD();
+	ConfigDataArenaTicketPriceInfo _0024VHD();
 
-	bool _0024gGD();
+	bool _0024iHD();
 
-	void _0024uGD(int _1, int _1, List<int> _1);
+	void _0024wHD(int p1, int p2, List<int> p3);
 
-	void _0024UGD();
+	void _0024WHD();
 
-	ArenaDefensiveInfo _0024tGD();
+	ArenaDefensiveInfo _0024vHD();
 
-	void _0024GGD(int _1);
+	void _0024IHD(int p1);
 
-	void _0024VGD(int _1);
+	void _0024XHD(int p1);
 
-	void _0024wGD(int _1);
+	void _0024yHD(int p1);
 
-	int _0024nGD();
+	int _0024pHD();
 
-	bool _0024NGD(ulong _1, out int _1);
+	bool _0024PHD(ulong p1, out int p2);
 
-	void _0024oGD(ulong _1);
+	void _0024qHD(ulong p1);
 
-	int _0024vGD();
+	int _0024xHD();
 
-	void _0024ZGD(ArenaBattleReportInfo _1, int _1, ushort _1);
+	void _0024BiD(ArenaBattleReportInfo p1, int p2, ushort p3);
 
-	ArenaBattleReportInfo _0024hGD(ulong _1);
+	ArenaBattleReportInfo _0024jHD(ulong p1);
 
-	bool _0024ahD(ulong _1, out int _1);
+	bool _0024ciD(ulong p1, out int p2);
 
-	void _0024AhD(ulong _1);
+	void _0024CiD(ulong p1);
 
-	DateTime _0024iGD();
+	DateTime _0024kHD();
 
-	DateTime _0024dGD();
+	DateTime _0024fHD();
 
-	bool _0024HGD();
+	bool _0024JHD();
 }

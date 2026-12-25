@@ -7,69 +7,69 @@ public class JiuruTowerDataContainerBase : IJiuruTowerDataContainerBase
 {
 	protected JiuruTowerDataSectionBase m_dsBase;
 
-	public virtual void _0024gBE(JiuruTowerDataSectionBase _1)
+	public virtual void _0024vCE(JiuruTowerDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public int _0024zbE(JiuruTowerType _1)
+	public int _0024oCE(JiuruTowerType p1)
 	{
-		if (_1 != JiuruTowerType.JiuruTowerType_Main)
+		if (p1 != JiuruTowerType.JiuruTowerType_Main)
 		{
 			return m_dsBase.m_propertyChallengeTimes;
 		}
 		return m_dsBase.m_mainChallengeTimes;
 	}
 
-	public void _0024ZbE(JiuruTowerType _1, int _1)
+	public void _0024OCE(JiuruTowerType p1, int p2)
 	{
-		if (_1 == JiuruTowerType.JiuruTowerType_Main)
+		if (p1 == JiuruTowerType.JiuruTowerType_Main)
 		{
-			m_dsBase.m_mainChallengeTimes = _1;
+			m_dsBase.m_mainChallengeTimes = p2;
 		}
 		else
 		{
-			m_dsBase.m_propertyChallengeTimes = _1;
+			m_dsBase.m_propertyChallengeTimes = p2;
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public int _0024aBE(JiuruTowerType _1)
+	public int _0024pCE(JiuruTowerType p1)
 	{
-		if (_1 != JiuruTowerType.JiuruTowerType_Main)
+		if (p1 != JiuruTowerType.JiuruTowerType_Main)
 		{
 			return m_dsBase.m_propertyLeftChallengeTimes;
 		}
 		return m_dsBase.m_mainLeftChallengeTimes;
 	}
 
-	public void _0024ABE(JiuruTowerType _1, int _1)
+	public void _0024PCE(JiuruTowerType p1, int p2)
 	{
-		if (_1 == JiuruTowerType.JiuruTowerType_Main)
+		if (p1 == JiuruTowerType.JiuruTowerType_Main)
 		{
-			m_dsBase.m_mainLeftChallengeTimes = _1;
+			m_dsBase.m_mainLeftChallengeTimes = p2;
 		}
 		else
 		{
-			m_dsBase.m_propertyLeftChallengeTimes = _1;
+			m_dsBase.m_propertyLeftChallengeTimes = p2;
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024bBE()
+	public void _0024qCE()
 	{
 		m_dsBase.m_formations.Clear();
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public int _0024BBE(JiuruTowerType _1)
+	public int _0024QCE(JiuruTowerType p1)
 	{
 		int value = 0;
-		m_dsBase.m_towerLevels.TryGetValue(_1, out value);
+		m_dsBase.m_towerLevels.TryGetValue(p1, out value);
 		return value;
 	}
 
-	public int _0024cBE()
+	public int _0024rCE()
 	{
 		int num = 0;
 		foreach (KeyValuePair<JiuruTowerType, int> towerLevel in m_dsBase.m_towerLevels)
@@ -82,46 +82,46 @@ public class JiuruTowerDataContainerBase : IJiuruTowerDataContainerBase
 		return num;
 	}
 
-	public void _0024CBE(JiuruTowerType _1)
+	public void _0024RCE(JiuruTowerType p1)
 	{
 		int value = 0;
-		if (!m_dsBase.m_towerLevels.TryGetValue(_1, out value))
+		if (!m_dsBase.m_towerLevels.TryGetValue(p1, out value))
 		{
-			m_dsBase.m_towerLevels.set_Item(_1, 1);
+			m_dsBase.m_towerLevels.set_Item(p1, 1);
 		}
 		else
 		{
-			m_dsBase.m_towerLevels.set_Item(_1, value + 1);
+			m_dsBase.m_towerLevels.set_Item(p1, value + 1);
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024dBE(int _1, List<int> _1)
+	public void _0024sCE(int p1, List<int> p2)
 	{
 		JiuruTowerFormationInfo value = null;
-		if (!m_dsBase.m_formations.TryGetValue(_1, out value))
+		if (!m_dsBase.m_formations.TryGetValue(p1, out value))
 		{
-			value = new JiuruTowerFormationInfo(_1);
-			m_dsBase.m_formations.set_Item(_1, value);
+			value = new JiuruTowerFormationInfo(p1);
+			m_dsBase.m_formations.set_Item(p1, value);
 		}
 		else
 		{
 			value.Formations.Clear();
 		}
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			value.Formations.Add(item);
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024DBE(int _1)
+	public void _0024SCE(int p1)
 	{
-		m_dsBase.m_formations.Remove(_1);
-		m_dsBase._0024uGd();
+		m_dsBase.m_formations.Remove(p1);
+		m_dsBase._0024wHd();
 	}
 
-	public bool _0024eBE(int _1 = 0)
+	public bool _0024tCE(int p1 = 0)
 	{
 		int value = 0;
 		if (!m_dsBase.m_towerLevels.TryGetValue(JiuruTowerType.JiuruTowerType_Main, out value))
@@ -133,19 +133,19 @@ public class JiuruTowerDataContainerBase : IJiuruTowerDataContainerBase
 		{
 			return false;
 		}
-		if (m_dsBase.m_formations.ContainsKey(_1))
+		if (m_dsBase.m_formations.ContainsKey(p1))
 		{
 			return false;
 		}
 		return m_dsBase.m_formations.Count + 1 == jiuruTowerLevelInfo.SubLevelList.Count;
 	}
 
-	public IEnumerable<int> _0024EBE(int _1)
+	public IEnumerable<int> _0024TCE(int p1)
 	{
 		List<int> list = new List<int>();
 		foreach (KeyValuePair<int, JiuruTowerFormationInfo> formation in m_dsBase.m_formations)
 		{
-			if (formation.Key != _1)
+			if (formation.Key != p1)
 			{
 				list.AddRange(formation.Value.Formations);
 			}
@@ -153,12 +153,12 @@ public class JiuruTowerDataContainerBase : IJiuruTowerDataContainerBase
 		return list;
 	}
 
-	public Dictionary<int, JiuruTowerFormationInfo> _0024fBE()
+	public Dictionary<int, JiuruTowerFormationInfo> _0024uCE()
 	{
 		return m_dsBase.m_formations;
 	}
 
-	public int _0024FBE()
+	public int _0024UCE()
 	{
 		int num = 0;
 		foreach (KeyValuePair<JiuruTowerType, int> towerLevel in m_dsBase.m_towerLevels)

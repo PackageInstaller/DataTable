@@ -26,7 +26,7 @@ public class BattleSouShenDragRefinerSKillItemUI : UIControllerBase
 		m_skillImage.sprite = AssetUtility.GetSprite(BattleCardGameHelper.PlayerRefinerSkillIcon());
 	}
 
-	public void SetRectPosition(Vector2 _1)
+	public void SetRectPosition(Vector2 p1)
 	{
 		if (m_parentTransform == null)
 		{
@@ -36,7 +36,7 @@ public class BattleSouShenDragRefinerSKillItemUI : UIControllerBase
 		{
 			m_canvasCamera = transform.GetComponentInParent<Camera>();
 		}
-		if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, _1, m_canvasCamera, out var localPoint))
+		if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, p1, m_canvasCamera, out var localPoint))
 		{
 			m_transform.anchoredPosition = localPoint;
 		}
@@ -44,7 +44,7 @@ public class BattleSouShenDragRefinerSKillItemUI : UIControllerBase
 
 	private bool CanUse()
 	{
-		if (!BattleCardGameHelper.GetPlayerRefiner()._0024whA(out var _))
+		if (!BattleCardGameHelper.GetPlayerRefiner()._0024KHA(out var _))
 		{
 			return false;
 		}

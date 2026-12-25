@@ -8,11 +8,11 @@ public class CharacterFastUpgradeNetTask : NetWorkTaskBase<CharacterFastUpgradeN
 
 	private int m_level;
 
-	public CharacterFastUpgradeNetTask(int _1, int _1)
+	public CharacterFastUpgradeNetTask(int p1, int p2)
 	{
 		m_autoRetry = false;
-		m_charId = _1;
-		m_level = _1;
+		m_charId = p1;
+		m_level = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public class CharacterFastUpgradeNetTask : NetWorkTaskBase<CharacterFastUpgradeN
 		return GameStaticVar.playerContext.SendCharacterFastUpgradeReq(m_charId, m_level);
 	}
 
-	protected void OnCharacterFastUpgradeAck(int _1)
+	protected void OnCharacterFastUpgradeAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -107,15 +107,15 @@ public sealed class ConfigDataCustomPeakArenaPublicHeroPoolInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCustomPeakArenaPublicHeroPoolInfo(ConfigDataCustomPeakArenaPublicHeroPoolInfo _1)
+	public ConfigDataCustomPeakArenaPublicHeroPoolInfo(ConfigDataCustomPeakArenaPublicHeroPoolInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SelectTime_ = _1.SelectTime_;
-		SeasonId_ = _1.SeasonId_;
-		OffsetDay_ = _1.OffsetDay_;
-		SelectedCharIds_ = _1.SelectedCharIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SelectTime_ = p1.SelectTime_;
+		SeasonId_ = p1.SeasonId_;
+		OffsetDay_ = p1.OffsetDay_;
+		SelectedCharIds_ = p1.SelectedCharIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,43 +125,43 @@ public sealed class ConfigDataCustomPeakArenaPublicHeroPoolInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCustomPeakArenaPublicHeroPoolInfo);
+		return Equals(p1 as ConfigDataCustomPeakArenaPublicHeroPoolInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCustomPeakArenaPublicHeroPoolInfo _1)
+	public bool Equals(ConfigDataCustomPeakArenaPublicHeroPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SelectTime != _1.SelectTime)
+		if (SelectTime != p1.SelectTime)
 		{
 			return false;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (OffsetDay != _1.OffsetDay)
+		if (OffsetDay != p1.OffsetDay)
 		{
 			return false;
 		}
-		if (!SelectedCharIds_.Equals(_1.SelectedCharIds_))
+		if (!SelectedCharIds_.Equals(p1.SelectedCharIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -199,32 +199,32 @@ public sealed class ConfigDataCustomPeakArenaPublicHeroPoolInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SelectTime.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(SelectTime);
+			p1.WriteRawTag(26);
+			p1.WriteString(SelectTime);
 		}
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SeasonId);
 		}
 		if (OffsetDay != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(OffsetDay);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(OffsetDay);
 		}
-		SelectedCharIds_.WriteTo(_1, _repeated_SelectedCharIds_codec);
+		SelectedCharIds_.WriteTo(p1, _repeated_SelectedCharIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -257,32 +257,32 @@ public sealed class ConfigDataCustomPeakArenaPublicHeroPoolInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCustomPeakArenaPublicHeroPoolInfo _1)
+	public void MergeFrom(ConfigDataCustomPeakArenaPublicHeroPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SelectTime.Length != 0)
+		if (p1.SelectTime.Length != 0)
 		{
-			SelectTime = _1.SelectTime;
+			SelectTime = p1.SelectTime;
 		}
-		if (_1.SeasonId != 0)
+		if (p1.SeasonId != 0)
 		{
-			SeasonId = _1.SeasonId;
+			SeasonId = p1.SeasonId;
 		}
-		if (_1.OffsetDay != 0)
+		if (p1.OffsetDay != 0)
 		{
-			OffsetDay = _1.OffsetDay;
+			OffsetDay = p1.OffsetDay;
 		}
 		if (SelectedCharIds_ == CommonFields.DefaultInts)
 		{
 			SelectedCharIds_ = CommonFields.TempInts;
-			SelectedCharIds_.Add(_1.SelectedCharIds_);
+			SelectedCharIds_.Add(p1.SelectedCharIds_);
 			if (SelectedCharIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -294,40 +294,40 @@ public sealed class ConfigDataCustomPeakArenaPublicHeroPoolInfo : IMessage<Confi
 		}
 		else
 		{
-			SelectedCharIds_.Add(_1.SelectedCharIds_);
+			SelectedCharIds_.Add(p1.SelectedCharIds_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				SelectTime = string.Intern(_1.ReadString());
+				SelectTime = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 40u:
-				OffsetDay = _1.ReadInt32();
+				OffsetDay = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (SelectedCharIds_ == CommonFields.DefaultInts)
 				{
 					SelectedCharIds_ = CommonFields.TempInts;
-					SelectedCharIds_.AddEntriesFrom(_1, _repeated_SelectedCharIds_codec);
+					SelectedCharIds_.AddEntriesFrom(p1, _repeated_SelectedCharIds_codec);
 					if (SelectedCharIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -339,7 +339,7 @@ public sealed class ConfigDataCustomPeakArenaPublicHeroPoolInfo : IMessage<Confi
 				}
 				else
 				{
-					SelectedCharIds_.AddEntriesFrom(_1, _repeated_SelectedCharIds_codec);
+					SelectedCharIds_.AddEntriesFrom(p1, _repeated_SelectedCharIds_codec);
 				}
 				break;
 			}

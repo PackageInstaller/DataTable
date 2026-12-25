@@ -10,10 +10,10 @@ public class SBSectHuanShouCrystalSmeltReqNetTask : PeakArenaNetTaskBase<SBSectH
 
 	public SBSectHuanShouCrystalTermInfo termInfo { get; private set; }
 
-	public SBSectHuanShouCrystalSmeltReqNetTask(long _1, int _1)
+	public SBSectHuanShouCrystalSmeltReqNetTask(long p1, int p2)
 	{
-		crystalInstanceId = _1;
-		slotIndex = _1;
+		crystalInstanceId = p1;
+		slotIndex = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -33,10 +33,10 @@ public class SBSectHuanShouCrystalSmeltReqNetTask : PeakArenaNetTaskBase<SBSectH
 		m_playerContext.EventOnSBSectHuanShouCrystalReforgeAck -= OnReqSmeltAck;
 	}
 
-	private void OnReqSmeltAck(int _1, long _1, SBSectHuanShouCrystalTermInfo _1)
+	private void OnReqSmeltAck(int p1, long p2, SBSectHuanShouCrystalTermInfo p3)
 	{
-		Result = _1;
-		termInfo = _1;
+		Result = p1;
+		termInfo = p3;
 		OnTransactionComplete();
 	}
 }

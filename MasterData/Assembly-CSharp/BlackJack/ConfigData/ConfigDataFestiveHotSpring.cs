@@ -131,17 +131,17 @@ public sealed class ConfigDataFestiveHotSpring : IMessage<ConfigDataFestiveHotSp
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFestiveHotSpring(ConfigDataFestiveHotSpring _1)
+	public ConfigDataFestiveHotSpring(ConfigDataFestiveHotSpring p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NeedFestiveLevel_ = _1.NeedFestiveLevel_;
-		SwimChar_ = _1.SwimChar_.Clone();
-		SwimCharMax_ = _1.SwimCharMax_;
-		WalkChar_ = _1.WalkChar_.Clone();
-		WalkCharMax_ = _1.WalkCharMax_;
-		RefreshTime_ = _1.RefreshTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NeedFestiveLevel_ = p1.NeedFestiveLevel_;
+		SwimChar_ = p1.SwimChar_.Clone();
+		SwimCharMax_ = p1.SwimCharMax_;
+		WalkChar_ = p1.WalkChar_.Clone();
+		WalkCharMax_ = p1.WalkCharMax_;
+		RefreshTime_ = p1.RefreshTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,51 +151,51 @@ public sealed class ConfigDataFestiveHotSpring : IMessage<ConfigDataFestiveHotSp
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFestiveHotSpring);
+		return Equals(p1 as ConfigDataFestiveHotSpring);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFestiveHotSpring _1)
+	public bool Equals(ConfigDataFestiveHotSpring p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NeedFestiveLevel != _1.NeedFestiveLevel)
+		if (NeedFestiveLevel != p1.NeedFestiveLevel)
 		{
 			return false;
 		}
-		if (!SwimChar_.Equals(_1.SwimChar_))
+		if (!SwimChar_.Equals(p1.SwimChar_))
 		{
 			return false;
 		}
-		if (SwimCharMax != _1.SwimCharMax)
+		if (SwimCharMax != p1.SwimCharMax)
 		{
 			return false;
 		}
-		if (!WalkChar_.Equals(_1.WalkChar_))
+		if (!WalkChar_.Equals(p1.WalkChar_))
 		{
 			return false;
 		}
-		if (WalkCharMax != _1.WalkCharMax)
+		if (WalkCharMax != p1.WalkCharMax)
 		{
 			return false;
 		}
-		if (RefreshTime != _1.RefreshTime)
+		if (RefreshTime != p1.RefreshTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,38 +238,38 @@ public sealed class ConfigDataFestiveHotSpring : IMessage<ConfigDataFestiveHotSp
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NeedFestiveLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(NeedFestiveLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(NeedFestiveLevel);
 		}
-		SwimChar_.WriteTo(_1, _repeated_SwimChar_codec);
+		SwimChar_.WriteTo(p1, _repeated_SwimChar_codec);
 		if (SwimCharMax != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SwimCharMax);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SwimCharMax);
 		}
-		WalkChar_.WriteTo(_1, _repeated_WalkChar_codec);
+		WalkChar_.WriteTo(p1, _repeated_WalkChar_codec);
 		if (WalkCharMax != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(WalkCharMax);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(WalkCharMax);
 		}
 		if (RefreshTime != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(RefreshTime);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(RefreshTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,24 +307,24 @@ public sealed class ConfigDataFestiveHotSpring : IMessage<ConfigDataFestiveHotSp
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFestiveHotSpring _1)
+	public void MergeFrom(ConfigDataFestiveHotSpring p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.NeedFestiveLevel != 0)
+		if (p1.NeedFestiveLevel != 0)
 		{
-			NeedFestiveLevel = _1.NeedFestiveLevel;
+			NeedFestiveLevel = p1.NeedFestiveLevel;
 		}
 		if (SwimChar_ == CommonFields.DefaultId2Chars)
 		{
 			SwimChar_ = CommonFields.TempId2Chars;
-			SwimChar_.Add(_1.SwimChar_);
+			SwimChar_.Add(p1.SwimChar_);
 			if (SwimChar_.Count != 0)
 			{
 				CommonFields.TempId2Chars = new RepeatedField<Id2Char>();
@@ -336,16 +336,16 @@ public sealed class ConfigDataFestiveHotSpring : IMessage<ConfigDataFestiveHotSp
 		}
 		else
 		{
-			SwimChar_.Add(_1.SwimChar_);
+			SwimChar_.Add(p1.SwimChar_);
 		}
-		if (_1.SwimCharMax != 0)
+		if (p1.SwimCharMax != 0)
 		{
-			SwimCharMax = _1.SwimCharMax;
+			SwimCharMax = p1.SwimCharMax;
 		}
 		if (WalkChar_ == CommonFields.DefaultId2Chars)
 		{
 			WalkChar_ = CommonFields.TempId2Chars;
-			WalkChar_.Add(_1.WalkChar_);
+			WalkChar_.Add(p1.WalkChar_);
 			if (WalkChar_.Count != 0)
 			{
 				CommonFields.TempId2Chars = new RepeatedField<Id2Char>();
@@ -357,41 +357,41 @@ public sealed class ConfigDataFestiveHotSpring : IMessage<ConfigDataFestiveHotSp
 		}
 		else
 		{
-			WalkChar_.Add(_1.WalkChar_);
+			WalkChar_.Add(p1.WalkChar_);
 		}
-		if (_1.WalkCharMax != 0)
+		if (p1.WalkCharMax != 0)
 		{
-			WalkCharMax = _1.WalkCharMax;
+			WalkCharMax = p1.WalkCharMax;
 		}
-		if (_1.RefreshTime != 0)
+		if (p1.RefreshTime != 0)
 		{
-			RefreshTime = _1.RefreshTime;
+			RefreshTime = p1.RefreshTime;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				NeedFestiveLevel = _1.ReadInt32();
+				NeedFestiveLevel = p1.ReadInt32();
 				break;
 			case 34u:
 				if (SwimChar_ == CommonFields.DefaultId2Chars)
 				{
 					SwimChar_ = CommonFields.TempId2Chars;
-					SwimChar_.AddEntriesFrom(_1, _repeated_SwimChar_codec);
+					SwimChar_.AddEntriesFrom(p1, _repeated_SwimChar_codec);
 					if (SwimChar_.Count != 0)
 					{
 						CommonFields.TempId2Chars = new RepeatedField<Id2Char>();
@@ -403,17 +403,17 @@ public sealed class ConfigDataFestiveHotSpring : IMessage<ConfigDataFestiveHotSp
 				}
 				else
 				{
-					SwimChar_.AddEntriesFrom(_1, _repeated_SwimChar_codec);
+					SwimChar_.AddEntriesFrom(p1, _repeated_SwimChar_codec);
 				}
 				break;
 			case 40u:
-				SwimCharMax = _1.ReadInt32();
+				SwimCharMax = p1.ReadInt32();
 				break;
 			case 50u:
 				if (WalkChar_ == CommonFields.DefaultId2Chars)
 				{
 					WalkChar_ = CommonFields.TempId2Chars;
-					WalkChar_.AddEntriesFrom(_1, _repeated_WalkChar_codec);
+					WalkChar_.AddEntriesFrom(p1, _repeated_WalkChar_codec);
 					if (WalkChar_.Count != 0)
 					{
 						CommonFields.TempId2Chars = new RepeatedField<Id2Char>();
@@ -425,14 +425,14 @@ public sealed class ConfigDataFestiveHotSpring : IMessage<ConfigDataFestiveHotSp
 				}
 				else
 				{
-					WalkChar_.AddEntriesFrom(_1, _repeated_WalkChar_codec);
+					WalkChar_.AddEntriesFrom(p1, _repeated_WalkChar_codec);
 				}
 				break;
 			case 56u:
-				WalkCharMax = _1.ReadInt32();
+				WalkCharMax = p1.ReadInt32();
 				break;
 			case 64u:
-				RefreshTime = _1.ReadInt32();
+				RefreshTime = p1.ReadInt32();
 				break;
 			}
 		}

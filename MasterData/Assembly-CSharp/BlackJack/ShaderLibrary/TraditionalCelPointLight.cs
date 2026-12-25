@@ -89,12 +89,12 @@ public class TraditionalCelPointLight : MonoBehaviour
 
 	public Texture2D FaceDarkGradientTex => faceDarkGradientTex;
 
-	public void SetParam(float _1, float _1, float _1, float _1)
+	public void SetParam(float p1, float p2, float p3, float p4)
 	{
-		attenuationMax = _1;
-		dynamicIntensityMax = _1;
-		dynamicIntensityMin = _1;
-		extraSaturate = _1;
+		attenuationMax = p1;
+		dynamicIntensityMax = p2;
+		dynamicIntensityMin = p3;
+		extraSaturate = p4;
 	}
 
 	private void Update()
@@ -102,7 +102,7 @@ public class TraditionalCelPointLight : MonoBehaviour
 		dynamicIntensityMin = Mathf.Min(dynamicIntensityMin, dynamicIntensityMax);
 	}
 
-	public static TraditionalCelPointLight GetMostSignificantAt(Vector3 _1)
+	public static TraditionalCelPointLight GetMostSignificantAt(Vector3 p1)
 	{
 		TraditionalCelPointLight result = null;
 		if (mInstances.Count > 0)
@@ -110,7 +110,7 @@ public class TraditionalCelPointLight : MonoBehaviour
 			float num = float.MaxValue;
 			foreach (TraditionalCelPointLight mInstance in mInstances)
 			{
-				float num2 = Vector3.SqrMagnitude(mInstance.mCachedTransform.position - _1);
+				float num2 = Vector3.SqrMagnitude(mInstance.mCachedTransform.position - p1);
 				if (num2 < num && mInstance.IsLegal())
 				{
 					num = num2;
@@ -123,7 +123,7 @@ public class TraditionalCelPointLight : MonoBehaviour
 
 	private void OnEnable()
 	{
-		mInstances.RemoveAll((TraditionalCelPointLight traditionalCelPointLight) => !traditionalCelPointLight);
+		mInstances.RemoveAll((TraditionalCelPointLight p1) => !p1);
 		mCachedTransform = transform;
 		mInstances.Add(this);
 		lightData = gameObject.GetComponent<Light>();
@@ -174,20 +174,20 @@ public class TraditionalCelPointLight : MonoBehaviour
 		return true;
 	}
 
-	private int GetLegalTextureWidth(Gradient _1)
+	private int GetLegalTextureWidth(Gradient p1)
 	{
-		return _1.colorKeys.Length * 8;
+		return p1.colorKeys.Length * 8;
 	}
 
-	public void UpdateGradientTexture(TraditionalCelPointLightGradientType _1)
+	public void UpdateGradientTexture(TraditionalCelPointLightGradientType p1)
 	{
-		Gradient gradient = _1 switch
+		Gradient gradient = p1 switch
 		{
 			TraditionalCelPointLightGradientType.Dark => darkGradient, 
 			TraditionalCelPointLightGradientType.Default => this.gradient, 
 			_ => faceDarkGradient, 
 		};
-		Texture2D texture2D = _1 switch
+		Texture2D texture2D = p1 switch
 		{
 			TraditionalCelPointLightGradientType.Dark => darkGradientTex, 
 			TraditionalCelPointLightGradientType.Default => gradientTex, 
@@ -208,9 +208,9 @@ public class TraditionalCelPointLight : MonoBehaviour
 		texture2D.Apply();
 	}
 
-	public Texture2D CreateGradientTexture(TraditionalCelPointLightGradientType _1)
+	public Texture2D CreateGradientTexture(TraditionalCelPointLightGradientType p1)
 	{
-		Gradient gradient = _1 switch
+		Gradient gradient = p1 switch
 		{
 			TraditionalCelPointLightGradientType.Dark => darkGradient, 
 			TraditionalCelPointLightGradientType.Default => this.gradient, 
@@ -218,7 +218,7 @@ public class TraditionalCelPointLight : MonoBehaviour
 		};
 		int legalTextureWidth = GetLegalTextureWidth(gradient);
 		Texture2D texture2D = new Texture2D(legalTextureWidth, 1, TextureFormat.ARGB32, mipChain: false);
-		texture2D.name = _1.ToString();
+		texture2D.name = p1.ToString();
 		texture2D.wrapMode = TextureWrapMode.Clamp;
 		Color[] array = new Color[legalTextureWidth];
 		for (int i = 0; i < legalTextureWidth; i++)

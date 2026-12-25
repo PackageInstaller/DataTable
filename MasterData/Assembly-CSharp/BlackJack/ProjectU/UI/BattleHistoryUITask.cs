@@ -56,48 +56,48 @@ public class BattleHistoryUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void ReqAndStartTask(UIIntent _1, BattleType _1, int _1, List<int> _1, Action _1 = null)
+	public static void ReqAndStartTask(UIIntent p1, BattleType p2, int p3, List<int> p4, Action p5 = null)
 	{
-		UIIntentReturnable intent = new UIIntentReturnable(_1, typeof(BattleHistoryUITask).Name);
-		if (m_battleHistoryParam == null || m_battleHistoryParam.battleSceneId != _1 || m_battleHistoryParam.battleType != _1)
+		UIIntentReturnable intent = new UIIntentReturnable(p1, typeof(BattleHistoryUITask).Name);
+		if (m_battleHistoryParam == null || m_battleHistoryParam.battleSceneId != p3 || m_battleHistoryParam.battleType != p2)
 		{
-			new BattleHistoryReqNetTask(_1, _1).Send((BattleHistoryReqNetTask battleHistoryReqNetTask) =>
+			new BattleHistoryReqNetTask(p2, p3).Send((BattleHistoryReqNetTask battleHistoryReqNetTask) =>
 			{
 				if (battleHistoryReqNetTask.Result == 0)
 				{
 					m_battleHistoryParam = new BattleHistoryParam
 					{
-						m_myTeamCharIds = _1,
+						m_myTeamCharIds = p4,
 						battleSceneId = battleHistoryReqNetTask.battleSceneId,
 						battleType = battleHistoryReqNetTask.battleType,
 						recordSummaryInfos = battleHistoryReqNetTask.recordSummaryInfos
 					};
-					if (!(UIManager.Instance.StartUITask(intent, _1: true, _1: false, _1) is BattleHistoryUITask))
+					if (!(UIManager.Instance.StartUITask(intent, p2: true, p3: false, p5) is BattleHistoryUITask))
 					{
 						Debug.LogErrorFormat("{0} start failed!", typeof(BattleHistoryUITask).Name);
 					}
 				}
-				else if (_1 != null)
+				else if (p5 != null)
 				{
-					_1();
+					p5();
 				}
 			});
 		}
-		else if (!(UIManager.Instance.StartUITask(intent, _1: true, _1: false, _1) is BattleHistoryUITask))
+		else if (!(UIManager.Instance.StartUITask(intent, p2: true, p3: false, p5) is BattleHistoryUITask))
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(BattleHistoryUITask).Name);
 		}
 	}
 
-	public BattleHistoryUITask(string _1)
-		: base(_1)
+	public BattleHistoryUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnStart(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -106,19 +106,19 @@ public class BattleHistoryUITask : UITask
 		base.OnStop();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnResume(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
 		m_myTeamCharIds = m_battleHistoryParam.m_myTeamCharIds;
 		m_battleType = m_battleHistoryParam.battleType;
@@ -176,12 +176,12 @@ public class BattleHistoryUITask : UITask
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.m_rootCanvasGroup.alpha = 0f;
-			m_mainCtrl.RefreshView(m_recordDatas, _1: true);
+			m_mainCtrl.RefreshView(m_recordDatas, p2: true);
 			ExecAfterTicks(() =>
 			{
 				m_mainCtrl.m_rootCanvasGroup.alpha = 1f;
 				m_mainCtrl.m_scrollRect.enabled = false;
-				PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true), _1: true, delegate
+				PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 				{
 					m_mainCtrl.m_scrollRect.enabled = true;
 				});
@@ -189,26 +189,26 @@ public class BattleHistoryUITask : UITask
 		}
 		else
 		{
-			m_mainCtrl.RefreshView(m_recordDatas, _1: false);
+			m_mainCtrl.RefreshView(m_recordDatas, p2: false);
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnEventReplayRecord(PassLevelRecordSummaryInfo _1)
+	private void OnEventReplayRecord(PassLevelRecordSummaryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		ulong instanceId = _1.InstanceId;
+		ulong instanceId = p1.InstanceId;
 		Debug.Log($"点击回放：{instanceId}");
 		new BattleHistoryBattleRecordReqNetTask(m_battleType, m_battleSceneId, instanceId).Send((BattleHistoryBattleRecordReqNetTask battleHistoryBattleRecordReqNetTask) =>
 		{
@@ -245,7 +245,7 @@ public class BattleHistoryUITask : UITask
 						UIManager.Instance.StopUITask(typeof(BattleResultUITask).Name);
 						Stop();
 						ReplayReportUITask.StartTask(null);
-						Singleton<BattleManager>.Instance.StartBattle(context, _1: false);
+						Singleton<BattleManager>.Instance.StartBattle(context, p2: false);
 					});
 				};
 				ConfigDataVersionInfo configDataVersionInfo = ConfigDataLoader.Instance.GetConfigDataVersionInfo(3);
@@ -261,18 +261,18 @@ public class BattleHistoryUITask : UITask
 		});
 	}
 
-	private void EventOnReplayEnd(BattleReplayContext _1)
+	private void EventOnReplayEnd(BattleReplayContext p1)
 	{
 		Singleton<BattleWithdrawManager>.Instance.EndWithdraw();
 		UIManager.Instance.StopUITask(typeof(ReplayReportUITask).Name);
-		if (_1.customParamDict == null)
+		if (p1.customParamDict == null)
 		{
 			return;
 		}
-		BattleResultDataCollection collection = _1.customParamDict.get_Item("Collection") as BattleResultDataCollection;
-		Action action = _1.customParamDict.get_Item("actionOnEnd") as Action;
-		BattleResultBase battleResultBase = _1.customParamDict.get_Item("battleResult") as BattleResultBase;
-		BattleResultUITask.Show(collection, action, (bool flag) =>
+		BattleResultDataCollection collection = p1.customParamDict.get_Item("Collection") as BattleResultDataCollection;
+		Action p2 = p1.customParamDict.get_Item("actionOnEnd") as Action;
+		BattleResultBase p3 = p1.customParamDict.get_Item("battleResult") as BattleResultBase;
+		BattleResultUITask.Show(collection, p2, (bool flag) =>
 		{
 			if (flag)
 			{
@@ -283,7 +283,7 @@ public class BattleHistoryUITask : UITask
 				});
 				ReqAndStartTask(null, collection.battleType, collection.battleConfigId, charIdList);
 			}
-		}, battleResultBase);
+		}, p3);
 	}
 
 	private void UpdateDatas()
@@ -309,34 +309,34 @@ public class BattleHistoryUITask : UITask
 		}
 	}
 
-	private int RecordDataSorter(RecordUIData _1, RecordUIData _1)
+	private int RecordDataSorter(RecordUIData p1, RecordUIData p2)
 	{
-		if (_1 == null || _1.info == null)
+		if (p2 == null || p2.info == null)
 		{
 			return -1;
 		}
-		if (_1 == null || _1.info == null)
+		if (p1 == null || p1.info == null)
 		{
 			return 1;
 		}
-		if (_1.heroMatchNum != _1.heroMatchNum)
+		if (p1.heroMatchNum != p2.heroMatchNum)
 		{
-			return _1.heroMatchNum - _1.heroMatchNum;
+			return p2.heroMatchNum - p1.heroMatchNum;
 		}
-		if (_1.info.BattlePower != _1.info.BattlePower)
+		if (p1.info.BattlePower != p2.info.BattlePower)
 		{
-			return _1.info.BattlePower - _1.info.BattlePower;
+			return p2.info.BattlePower - p1.info.BattlePower;
 		}
-		if (_1.info.TurnCount != _1.info.TurnCount)
+		if (p1.info.TurnCount != p2.info.TurnCount)
 		{
-			return _1.info.TurnCount - _1.info.TurnCount;
+			return p1.info.TurnCount - p2.info.TurnCount;
 		}
-		return (int)(_1.info.InstanceId - _1.info.InstanceId);
+		return (int)(p2.info.InstanceId - p1.info.InstanceId);
 	}
 
-	private int GetHeroMatchNum(List<PassLevelRecordCharInfo> _1)
+	private int GetHeroMatchNum(List<PassLevelRecordCharInfo> p1)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return 0;
 		}
@@ -345,9 +345,9 @@ public class BattleHistoryUITask : UITask
 			return 0;
 		}
 		int num = 0;
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (m_myTeamCharIds.Contains(_1.get_Item(i).CharId))
+			if (m_myTeamCharIds.Contains(p1.get_Item(i).CharId))
 			{
 				num++;
 			}

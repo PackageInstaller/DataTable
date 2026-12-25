@@ -35,34 +35,34 @@ public class CommonSelectItemCountUIController : UIControllerBase
 		m_inputField.onEndEdit.AddListener(OnUserFieldTextChange);
 	}
 
-	public virtual UIProcess GetShowOrCloseUIProcess(bool _1)
+	public virtual UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdateCountText(int _1, int _1)
+	public void UpdateCountText(int p1, int p2)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
-			_1 = 1;
+			p1 = 1;
 		}
-		if (_1 > _1)
+		if (p1 > p2)
 		{
-			_1 = _1;
+			p1 = p2;
 		}
-		m_inputField.text = _1.ToString();
+		m_inputField.text = p1.ToString();
 	}
 
-	private void OnUserFieldTextChange(string _1)
+	private void OnUserFieldTextChange(string p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = m_inputField.text;
+			p1 = m_inputField.text;
 		}
-		if (_1 != "")
+		if (p1 != "")
 		{
 			int result = 0;
-			int.TryParse(_1, out result);
+			int.TryParse(p1, out result);
 			if (EventOnFieldTextChange != null)
 			{
 				EventOnFieldTextChange(result);

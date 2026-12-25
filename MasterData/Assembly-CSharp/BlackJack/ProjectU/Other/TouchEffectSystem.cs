@@ -66,28 +66,28 @@ public class TouchEffectSystem : Singleton<TouchEffectSystem>
 		Singleton<TickManager>.Instance.UnregisterGlobalTick(Tick);
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		m_clickPool.SetActiveSafely(_1);
-		m_touchPool.SetActiveSafely(_1);
+		m_clickPool.SetActiveSafely(p1);
+		m_touchPool.SetActiveSafely(p1);
 	}
 
-	private TouchInfo GetTouchInfo(int _1)
+	private TouchInfo GetTouchInfo(int p1)
 	{
 		for (int i = 0; i < m_touchInfoList.Count; i++)
 		{
-			if (m_touchInfoList.get_Item(i).fingerId == _1)
+			if (m_touchInfoList.get_Item(i).fingerId == p1)
 			{
 				return m_touchInfoList.get_Item(i);
 			}
 		}
 		TouchInfo touchInfo = new TouchInfo();
-		touchInfo.fingerId = _1;
+		touchInfo.fingerId = p1;
 		m_touchInfoList.Add(touchInfo);
 		return touchInfo;
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (m_camera == null)
 		{
@@ -156,7 +156,7 @@ public class TouchEffectSystem : Singleton<TouchEffectSystem>
 		}
 		for (int num2 = m_clickTimeList.Count - 1; num2 >= 0; num2--)
 		{
-			m_clickTimeList.get_Item(num2) -= _1;
+			m_clickTimeList.get_Item(num2) -= p1;
 			if (m_clickTimeList.get_Item(num2) < 0f)
 			{
 				m_clickPool.Release(m_clickObjList.get_Item(num2));
@@ -166,13 +166,13 @@ public class TouchEffectSystem : Singleton<TouchEffectSystem>
 		}
 	}
 
-	private void CreateClickEffect(Vector3 _1)
+	private void CreateClickEffect(Vector3 p1)
 	{
 		GameObject obj = m_clickPool.Fetch().obj;
-		obj.transform.position = _1;
+		obj.transform.position = p1;
 		m_clickObjList.Add(obj);
 		m_clickTimeList.Add(1f);
-		Singleton<EventManager>.Instance._0024vNb(EventID.GlobalFingerClick);
+		Singleton<EventManager>.Instance._0024bOb(EventID.GlobalFingerClick);
 	}
 
 	public void LogOutStartingTouches()

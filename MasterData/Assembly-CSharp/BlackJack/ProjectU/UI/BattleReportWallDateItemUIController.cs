@@ -33,14 +33,14 @@ public class BattleReportWallDateItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(DateTime _1, bool _1)
+	public void UpdateItem(DateTime p1, bool p2)
 	{
-		m_time = _1;
-		string text = _1.ToString(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), "MM", "dd"));
+		m_time = p1;
+		string text = p1.ToString(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), "MM", "dd"));
 		m_inactiveText.text = text;
 		m_activeText.text = text;
-		m_widthCtrl.ExpendItem(_1);
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Active" : "Inactive");
+		m_widthCtrl.ExpendItem(p2);
+		m_stateCtrl.SetToUIStateExtra(p2 ? "Active" : "Inactive");
 	}
 
 	private void OnButtonClick()

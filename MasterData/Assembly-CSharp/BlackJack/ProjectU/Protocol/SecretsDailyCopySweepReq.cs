@@ -78,13 +78,13 @@ public sealed class SecretsDailyCopySweepReq : IMessage<SecretsDailyCopySweepReq
 	}
 
 	[DebuggerNonUserCode]
-	public SecretsDailyCopySweepReq(SecretsDailyCopySweepReq _1)
+	public SecretsDailyCopySweepReq(SecretsDailyCopySweepReq p1)
 		: this()
 	{
-		CopyType_ = _1.CopyType_;
-		SectionId_ = _1.SectionId_;
-		UseSweepItem_ = _1.UseSweepItem_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CopyType_ = p1.CopyType_;
+		SectionId_ = p1.SectionId_;
+		UseSweepItem_ = p1.UseSweepItem_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class SecretsDailyCopySweepReq : IMessage<SecretsDailyCopySweepReq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SecretsDailyCopySweepReq);
+		return Equals(p1 as SecretsDailyCopySweepReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SecretsDailyCopySweepReq _1)
+	public bool Equals(SecretsDailyCopySweepReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CopyType != _1.CopyType)
+		if (CopyType != p1.CopyType)
 		{
 			return false;
 		}
-		if (SectionId != _1.SectionId)
+		if (SectionId != p1.SectionId)
 		{
 			return false;
 		}
-		if (UseSweepItem != _1.UseSweepItem)
+		if (UseSweepItem != p1.UseSweepItem)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class SecretsDailyCopySweepReq : IMessage<SecretsDailyCopySweepReq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CopyType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CopyType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CopyType);
 		}
 		if (SectionId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SectionId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SectionId);
 		}
 		if (UseSweepItem)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(UseSweepItem);
+			p1.WriteRawTag(24);
+			p1.WriteBool(UseSweepItem);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class SecretsDailyCopySweepReq : IMessage<SecretsDailyCopySweepReq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SecretsDailyCopySweepReq _1)
+	public void MergeFrom(SecretsDailyCopySweepReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CopyType != 0)
+			if (p1.CopyType != 0)
 			{
-				CopyType = _1.CopyType;
+				CopyType = p1.CopyType;
 			}
-			if (_1.SectionId != 0)
+			if (p1.SectionId != 0)
 			{
-				SectionId = _1.SectionId;
+				SectionId = p1.SectionId;
 			}
-			if (_1.UseSweepItem)
+			if (p1.UseSweepItem)
 			{
-				UseSweepItem = _1.UseSweepItem;
+				UseSweepItem = p1.UseSweepItem;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CopyType = _1.ReadInt32();
+				CopyType = p1.ReadInt32();
 				break;
 			case 16u:
-				SectionId = _1.ReadInt32();
+				SectionId = p1.ReadInt32();
 				break;
 			case 24u:
-				UseSweepItem = _1.ReadBool();
+				UseSweepItem = p1.ReadBool();
 				break;
 			}
 		}

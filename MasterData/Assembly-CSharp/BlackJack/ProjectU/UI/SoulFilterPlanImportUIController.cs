@@ -78,102 +78,102 @@ public class SoulFilterPlanImportUIController : UIControllerBase
 		m_planItemPool.EventOnPoolObjectCreated += OnPlanItemPoolObjectCreate;
 		m_planDataCtrl = GameObjectUtility.AddControllerToGameObject<SoulFilterPlanManagerDataUIController>(m_rightRootPrefab.gameObject);
 		SelectPlans = new List<SoulFilterPlanInfo>();
-		m_toggleAll.onValueChanged.AddListener((bool flag) =>
+		m_toggleAll.onValueChanged.AddListener((bool p1) =>
 		{
-			OnToggleAllStateChange(flag);
+			OnToggleAllStateChange(p1);
 		});
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanelInfo(bool _1, List<SoulFilterPlanInfo> _1, PlayerSimpleInfo _1)
+	public void UpdatePanelInfo(bool p1, List<SoulFilterPlanInfo> p2, PlayerSimpleInfo p3)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_allPlans = _1;
+			m_allPlans = p2;
 			SelectPlans.Clear();
-			m_curSelectIdx = ((_1 == null || _1.Count <= 0) ? (-1) : 0);
+			m_curSelectIdx = ((p2 == null || p2.Count <= 0) ? (-1) : 0);
 			m_toggleAll.isOn = false;
 		}
-		if (_1 != null)
+		if (p3 != null)
 		{
-			UIUtility.SetPlayerHeadIcon(_1.HeadIcon, m_headIcon, m_rarityImage, m_heroFrameDummy);
-			UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.EquipTitle);
-			m_nameValue.text = _1.Name;
-			m_levelValue.text = _1.Level.ToString();
+			UIUtility.SetPlayerHeadIcon(p3.HeadIcon, m_headIcon, m_rarityImage, m_heroFrameDummy);
+			UIUtility.SetPlayerNameplate(m_nameTagDummy, p3.EquipTitle);
+			m_nameValue.text = p3.Name;
+			m_levelValue.text = p3.Level.ToString();
 		}
-		UpdateLeftScrollView(_1);
+		UpdateLeftScrollView(p1);
 		UpdateRightFilterData();
 	}
 
-	private void UpdateLeftScrollView(bool _1)
+	private void UpdateLeftScrollView(bool p1)
 	{
 		int totalCount = ((m_allPlans != null) ? m_allPlans.Count : 0);
 		m_planScrollView.totalCount = totalCount;
-		if (_1)
+		if (p1)
 		{
 			m_planScrollView.RefillCells();
 			m_planScrollView.normalizedPosition = Vector2.one;
 			return;
 		}
 		Vector2 normalizedPosition = m_planScrollView.normalizedPosition;
-		int num = ((m_planScrollView.StartItemIndex < m_planScrollView.totalCount) ? m_planScrollView.StartItemIndex : 0);
-		m_planScrollView.RefillCells(num, _1: false);
+		int p2 = ((m_planScrollView.StartItemIndex < m_planScrollView.totalCount) ? m_planScrollView.StartItemIndex : 0);
+		m_planScrollView.RefillCells(p2, p2: false);
 		m_planScrollView.normalizedPosition = normalizedPosition;
 	}
 
-	private void OnPlanItemPoolObjectCreate(string _1, GameObject _1)
+	private void OnPlanItemPoolObjectCreate(string p1, GameObject p2)
 	{
-		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = GameObjectUtility.AddControllerToGameObject<SoulFilterPlanSimpleItemUIController>(_1);
+		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = GameObjectUtility.AddControllerToGameObject<SoulFilterPlanSimpleItemUIController>(p2);
 		soulFilterPlanSimpleItemUIController.Init(soulFilterPlanSimpleItemUIController);
 		soulFilterPlanSimpleItemUIController.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(soulFilterPlanSimpleItemUIController.EventOnUIItemClick, new Action<UIControllerBase>(OnPlanSimpleItemClick));
 		soulFilterPlanSimpleItemUIController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(soulFilterPlanSimpleItemUIController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnPlanSimpleItemFill));
 		soulFilterPlanSimpleItemUIController.EventOnToggleClick += OnPlanSimpleItemToggleClick;
 	}
 
-	private void OnPlanSimpleItemClick(UIControllerBase _1)
+	private void OnPlanSimpleItemClick(UIControllerBase p1)
 	{
-		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = _1 as SoulFilterPlanSimpleItemUIController;
+		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = p1 as SoulFilterPlanSimpleItemUIController;
 		m_allPlans.get_Item(soulFilterPlanSimpleItemUIController.ItemIndex);
 		m_curSelectIdx = soulFilterPlanSimpleItemUIController.ItemIndex;
 		UpdatePlanSimpleItemSelectState(m_curSelectIdx);
 		UpdateRightFilterData();
 	}
 
-	private void OnPlanSimpleItemToggleClick(bool _1, UIControllerBase _1)
+	private void OnPlanSimpleItemToggleClick(bool p1, UIControllerBase p2)
 	{
-		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = _1 as SoulFilterPlanSimpleItemUIController;
+		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = p2 as SoulFilterPlanSimpleItemUIController;
 		SoulFilterPlanInfo item = m_allPlans.get_Item(soulFilterPlanSimpleItemUIController.ItemIndex);
-		if (_1 && !SelectPlans.Contains(item))
+		if (p1 && !SelectPlans.Contains(item))
 		{
 			SelectPlans.Add(item);
 		}
-		if (!_1 && SelectPlans.Contains(item))
+		if (!p1 && SelectPlans.Contains(item))
 		{
 			SelectPlans.Remove(item);
 		}
-		soulFilterPlanSimpleItemUIController.UpdateToggleState(SelectPlans.Contains(item), _1: true);
+		soulFilterPlanSimpleItemUIController.UpdateToggleState(SelectPlans.Contains(item), p2: true);
 	}
 
-	private void OnPlanSimpleItemFill(UIControllerBase _1)
+	private void OnPlanSimpleItemFill(UIControllerBase p1)
 	{
-		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = _1 as SoulFilterPlanSimpleItemUIController;
+		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = p1 as SoulFilterPlanSimpleItemUIController;
 		SoulFilterPlanInfo soulFilterPlanInfo = m_allPlans.get_Item(soulFilterPlanSimpleItemUIController.ItemIndex);
 		soulFilterPlanSimpleItemUIController.UpdateView(soulFilterPlanInfo);
 		soulFilterPlanSimpleItemUIController.UpdateMSelectState(soulFilterPlanSimpleItemUIController.ItemIndex == m_curSelectIdx);
-		soulFilterPlanSimpleItemUIController.UpdateToggleState(SelectPlans.Contains(soulFilterPlanInfo), _1: true);
+		soulFilterPlanSimpleItemUIController.UpdateToggleState(SelectPlans.Contains(soulFilterPlanInfo), p2: true);
 	}
 
-	private void UpdatePlanSimpleItemSelectState(int _1)
+	private void UpdatePlanSimpleItemSelectState(int p1)
 	{
 		int childCount = m_planScrollView.content.transform.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
 			SoulFilterPlanSimpleItemUIController component = m_planScrollView.content.GetChild(i).GetComponent<SoulFilterPlanSimpleItemUIController>();
-			component.UpdateMSelectState(component.ItemIndex == _1);
+			component.UpdateMSelectState(component.ItemIndex == p1);
 		}
 	}
 
@@ -185,18 +185,18 @@ public class SoulFilterPlanImportUIController : UIControllerBase
 			m_editData.SetFilterValues(soulFilterPlanInfo.FilterInfos);
 			m_editData.SetSoulTypeIds(soulFilterPlanInfo.NameIds);
 		}
-		m_planDataCtrl.UpdateView(m_editData, null, _1: false);
-		m_planDataCtrl.SetAutoMaskInteractable(_1: false);
+		m_planDataCtrl.UpdateView(m_editData, null, p3: false);
+		m_planDataCtrl.SetAutoMaskInteractable(p1: false);
 	}
 
-	private void OnToggleAllStateChange(bool _1)
+	private void OnToggleAllStateChange(bool p1)
 	{
 		int num = ((m_allPlans != null) ? Enumerable.Count(m_allPlans) : 0);
-		if ((_1 && SelectPlans.Count >= num) || (!_1 && SelectPlans.Count == 0))
+		if ((p1 && SelectPlans.Count >= num) || (!p1 && SelectPlans.Count == 0))
 		{
 			return;
 		}
-		if (!_1)
+		if (!p1)
 		{
 			SelectPlans.Clear();
 		}
@@ -212,7 +212,7 @@ public class SoulFilterPlanImportUIController : UIControllerBase
 		for (int j = 0; j < childCount; j++)
 		{
 			SoulFilterPlanSimpleItemUIController component = m_planScrollView.content.GetChild(j).GetComponent<SoulFilterPlanSimpleItemUIController>();
-			component.UpdateToggleState(SelectPlans.Contains(m_allPlans.get_Item(component.ItemIndex)), _1: true);
+			component.UpdateToggleState(SelectPlans.Contains(m_allPlans.get_Item(component.ItemIndex)), p2: true);
 		}
 	}
 }

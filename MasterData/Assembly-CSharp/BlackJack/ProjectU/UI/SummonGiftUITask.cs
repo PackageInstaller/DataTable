@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SummonGiftUITask(string _1) : UITask(typeof(SummonGiftUITask).Name)
+public sealed class SummonGiftUITask(string p1) : UITask(typeof(SummonGiftUITask).Name)
 {
 	private int m_cardPoolId;
 
@@ -40,10 +40,10 @@ public sealed class SummonGiftUITask(string _1) : UITask(typeof(SummonGiftUITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SummonGiftUITask StartUITask(int _1)
+	public static SummonGiftUITask StartUITask(int p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SummonGiftUITask).Name);
-		uIIntentCustom.SetParam("cardPoolId", _1);
+		uIIntentCustom.SetParam("cardPoolId", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as SummonGiftUITask;
 	}
 
@@ -90,7 +90,7 @@ public sealed class SummonGiftUITask(string _1) : UITask(typeof(SummonGiftUITask
 
 	protected override void UpdateView()
 	{
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(m_cardPoolId);
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024cyD(m_cardPoolId);
 		List<SummonDropItem> summonDropRewards = GetSummonDropRewards(m_cardPoolId);
 		m_mainCtrl.Show(summonDropRewards, SelectCardUIUtil.GetAllSelectedCountWithShare(m_cardPoolId), cardPoolInfo.Config.PresentShareGroupId);
 	}
@@ -104,10 +104,10 @@ public sealed class SummonGiftUITask(string _1) : UITask(typeof(SummonGiftUITask
 		}
 	}
 
-	public static List<SummonDropItem> GetSummonDropRewards(int _1)
+	public static List<SummonDropItem> GetSummonDropRewards(int p1)
 	{
 		List<SummonDropItem> list = new List<SummonDropItem>();
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(_1);
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024cyD(p1);
 		if (cardPoolInfo == null)
 		{
 			return list;
@@ -117,24 +117,24 @@ public sealed class SummonGiftUITask(string _1) : UITask(typeof(SummonGiftUITask
 		{
 			return list;
 		}
-		int allSelectedCountWithShare = SelectCardUIUtil.GetAllSelectedCountWithShare(_1);
+		int allSelectedCountWithShare = SelectCardUIUtil.GetAllSelectedCountWithShare(p1);
 		foreach (PresentFormRewardInfo item in configDataPresentFormInfo.SelectTimes2RewardDropId)
 		{
 			int rewardDropId = item.RewardDropId;
 			ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(rewardDropId);
-			List<BagItem> _2 = null;
+			List<BagItem> p2 = null;
 			if (configDataDropGroupInfo != null)
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(rewardDropId, out _2);
+				CommonLogicUtil.ConvertDropIdToBagItemBase(rewardDropId, out p2);
 			}
-			if (_2 == null || _2.Count < 1)
+			if (p2 == null || p2.Count < 1)
 			{
 				Debug.LogError("rewardItems count < 1, dropId: ", rewardDropId);
 			}
 			else
 			{
-				bool flag = item.SelectCount <= allSelectedCountWithShare;
-				list.Add(new SummonDropItem(item.SelectCount, _2.get_Item(0), flag));
+				bool p3 = item.SelectCount <= allSelectedCountWithShare;
+				list.Add(new SummonDropItem(item.SelectCount, p2.get_Item(0), p3));
 			}
 		}
 		return list;

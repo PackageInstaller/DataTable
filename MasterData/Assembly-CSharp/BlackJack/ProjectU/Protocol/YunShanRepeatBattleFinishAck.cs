@@ -88,14 +88,14 @@ public sealed class YunShanRepeatBattleFinishAck : IMessage<YunShanRepeatBattleF
 	}
 
 	[DebuggerNonUserCode]
-	public YunShanRepeatBattleFinishAck(YunShanRepeatBattleFinishAck _1)
+	public YunShanRepeatBattleFinishAck(YunShanRepeatBattleFinishAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		RepeatId_ = _1.RepeatId_;
-		IsWin_ = _1.IsWin_;
-		Rewards_ = _1.Rewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		RepeatId_ = p1.RepeatId_;
+		IsWin_ = p1.IsWin_;
+		Rewards_ = p1.Rewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class YunShanRepeatBattleFinishAck : IMessage<YunShanRepeatBattleF
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as YunShanRepeatBattleFinishAck);
+		return Equals(p1 as YunShanRepeatBattleFinishAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(YunShanRepeatBattleFinishAck _1)
+	public bool Equals(YunShanRepeatBattleFinishAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (RepeatId != _1.RepeatId)
+		if (RepeatId != p1.RepeatId)
 		{
 			return false;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class YunShanRepeatBattleFinishAck : IMessage<YunShanRepeatBattleF
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (RepeatId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(RepeatId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(RepeatId);
 		}
 		if (IsWin)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsWin);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class YunShanRepeatBattleFinishAck : IMessage<YunShanRepeatBattleF
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(YunShanRepeatBattleFinishAck _1)
+	public void MergeFrom(YunShanRepeatBattleFinishAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.RepeatId != 0)
+			if (p1.RepeatId != 0)
 			{
-				RepeatId = _1.RepeatId;
+				RepeatId = p1.RepeatId;
 			}
-			if (_1.IsWin)
+			if (p1.IsWin)
 			{
-				IsWin = _1.IsWin;
+				IsWin = p1.IsWin;
 			}
-			Rewards_.Add(_1.Rewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Rewards_.Add(p1.Rewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				RepeatId = _1.ReadInt32();
+				RepeatId = p1.ReadInt32();
 				break;
 			case 24u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 34u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			}
 		}

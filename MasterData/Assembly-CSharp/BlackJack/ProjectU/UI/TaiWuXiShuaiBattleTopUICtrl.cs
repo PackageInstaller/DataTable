@@ -64,15 +64,15 @@ public sealed class TaiWuXiShuaiBattleTopUICtrl : UIControllerBase
 		m_state.SetToUIStateExtra("In");
 	}
 
-	public void RefreshFighterNames(string _1, string _1)
+	public void RefreshFighterNames(string p1, string p2)
 	{
-		m_leftNameText.text = _1;
-		m_rightNameText.text = _1;
+		m_leftNameText.text = p1;
+		m_rightNameText.text = p2;
 	}
 
-	public void AddScore(bool _1)
+	public void AddScore(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_leftScore++;
 		}
@@ -83,9 +83,9 @@ public sealed class TaiWuXiShuaiBattleTopUICtrl : UIControllerBase
 		RefreshScore();
 	}
 
-	public void RefreshProcess(bool _1, int _1, int _1, int _1, int _1, int _1, int _1, int _1)
+	public void RefreshProcess(bool p1, int p2, int p3, int p4, int p5, int p6, int p7, int p8)
 	{
-		(_1 ? m_leftProcessCtrl : m_rightProcessCtrl)?.Refresh(_1, _1, _1, _1, _1, _1, _1);
+		(p1 ? m_leftProcessCtrl : m_rightProcessCtrl)?.Refresh(p2, p3, p4, p5, p6, p7, p8);
 	}
 
 	private void Reset()

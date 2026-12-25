@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class ParticularBufInfo
 {
 	[CompilerGenerated]
-	private int _0024GaA;
+	private int _0024YaA;
 
 	[CompilerGenerated]
-	private BufSrcType _0024haA;
+	private BufSrcType _0024zaA;
 
 	[CompilerGenerated]
-	private int _0024HaA;
+	private int _0024ZaA;
 
 	[CompilerGenerated]
-	private Grid2D _0024iaA;
+	private Grid2D _0024aAA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024GaA;
+			return _0024YaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GaA = value;
+			_0024YaA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class ParticularBufInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024haA;
+			return _0024zaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024haA = value;
+			_0024zaA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class ParticularBufInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HaA;
+			return _0024ZaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HaA = value;
+			_0024ZaA = value;
 		}
 	}
 
@@ -63,22 +63,22 @@ public class ParticularBufInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024iaA;
+			return _0024aAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iaA = value;
+			_0024aAA = value;
 		}
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is ParticularBufInfo particularBufInfo))
+		if (!(p1 is ParticularBufInfo particularBufInfo))
 		{
 			return false;
 		}
-		if (CharId == particularBufInfo.CharId && BufId == particularBufInfo.BufId && BufSrcType == particularBufInfo.BufSrcType && Grid2D._0024bfb(Pos, particularBufInfo.Pos))
+		if (CharId == particularBufInfo.CharId && BufId == particularBufInfo.BufId && BufSrcType == particularBufInfo.BufSrcType && Grid2D._0024hFb(Pos, particularBufInfo.Pos))
 		{
 			return true;
 		}

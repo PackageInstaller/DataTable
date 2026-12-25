@@ -8,34 +8,34 @@ namespace BlackJack.ProjectU.Common;
 public class CTriditionalStyleEntryInfo
 {
 	[CompilerGenerated]
-	private readonly int _0024CBA;
+	private readonly int _0024UBA;
 
 	[CompilerGenerated]
-	private readonly Dictionary<int, CTriditionalStyleLevelInfo> _0024dBA;
+	private readonly Dictionary<int, CTriditionalStyleLevelInfo> _0024vBA;
 
 	[CompilerGenerated]
-	private int _0024DBA;
+	private int _0024VBA;
 
 	public Dictionary<int, int> ExtInfTopDamage = new Dictionary<int, int>();
 
 	[CompilerGenerated]
-	private int _0024eBA;
+	private int _0024wBA;
 
 	[CompilerGenerated]
-	private readonly Dictionary<int, int> _0024EBA;
+	private readonly Dictionary<int, int> _0024WBA;
 
 	[CompilerGenerated]
-	private DateTime _0024fBA;
+	private DateTime _0024xBA;
 
 	[CompilerGenerated]
-	private readonly ConfigDataCTriditionalStyleEntryInfo _0024FBA;
+	private readonly ConfigDataCTriditionalStyleEntryInfo _0024XBA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024CBA;
+			return _0024UBA;
 		}
 	}
 
@@ -44,7 +44,7 @@ public class CTriditionalStyleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dBA;
+			return _0024vBA;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class CTriditionalStyleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DBA;
+			return _0024VBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DBA = value;
+			_0024VBA = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class CTriditionalStyleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024eBA;
+			return _0024wBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eBA = value;
+			_0024wBA = value;
 		}
 	}
 
@@ -81,7 +81,7 @@ public class CTriditionalStyleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EBA;
+			return _0024WBA;
 		}
 	}
 
@@ -90,12 +90,12 @@ public class CTriditionalStyleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fBA;
+			return _0024xBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fBA = value;
+			_0024xBA = value;
 		}
 	}
 
@@ -104,17 +104,17 @@ public class CTriditionalStyleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FBA;
+			return _0024XBA;
 		}
 	}
 
-	public CTriditionalStyleEntryInfo(int _1)
+	public CTriditionalStyleEntryInfo(int p1)
 	{
-		_0024CBA = _1;
-		_0024dBA = new Dictionary<int, CTriditionalStyleLevelInfo>();
+		_0024UBA = p1;
+		_0024vBA = new Dictionary<int, CTriditionalStyleLevelInfo>();
 		StartTime = DateTime.MinValue;
-		_0024EBA = new Dictionary<int, int>();
-		_0024FBA = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleEntryInfo(_1);
+		_0024WBA = new Dictionary<int, int>();
+		_0024XBA = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleEntryInfo(p1);
 		ExtRewardRank = -1;
 	}
 }

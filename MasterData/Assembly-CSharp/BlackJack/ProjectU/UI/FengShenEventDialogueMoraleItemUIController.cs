@@ -33,25 +33,25 @@ public class FengShenEventDialogueMoraleItemUIController : UIControllerBase
 
 	public void UpdateItem()
 	{
-		m_moraleIncreaseValueImage.SetActiveSafely(_1: false);
-		m_moraleDecreaseValueImage.SetActiveSafely(_1: false);
+		m_moraleIncreaseValueImage.SetActiveSafely(p2: false);
+		m_moraleDecreaseValueImage.SetActiveSafely(p2: false);
 		int num = FengShenEventUtil.GetTrainingInfo().Properties.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale);
 		m_valueText.SetTextSafely(num);
 		m_value = num;
 		m_moraleValueImage.fillAmount = (float)num * 1f / (float)m_maxValue;
 	}
 
-	public void PlayChangeEffect(int _1)
+	public void PlayChangeEffect(int p1)
 	{
-		_1 = Mathf.Min(_1, m_maxValue);
-		if (m_value != _1)
+		p1 = Mathf.Min(p1, m_maxValue);
+		if (m_value != p1)
 		{
 			StopAllCoroutines();
-			StartCoroutine(DoPlayIncreaseEffect(_1));
+			StartCoroutine(DoPlayIncreaseEffect(p1));
 		}
 	}
 
-	private IEnumerator DoPlayIncreaseEffect(int _1)
+	private IEnumerator DoPlayIncreaseEffect(int p1)
 	{
 		float totalTime = 0.8f;
 		float time = 0f;
@@ -59,29 +59,29 @@ public class FengShenEventDialogueMoraleItemUIController : UIControllerBase
 		{
 			time += Time.deltaTime;
 			float num = Mathf.Clamp01(time / totalTime);
-			float num2 = (int)Mathf.Lerp(m_value, _1, num);
+			float num2 = (int)Mathf.Lerp(m_value, p1, num);
 			m_valueText.SetTextSafely((int)num2);
 			if ((int)num2 == m_value)
 			{
-				m_moraleIncreaseValueImage.SetActiveSafely(_1: false);
-				m_moraleDecreaseValueImage.SetActiveSafely(_1: false);
+				m_moraleIncreaseValueImage.SetActiveSafely(p2: false);
+				m_moraleDecreaseValueImage.SetActiveSafely(p2: false);
 			}
 			else if ((int)num2 > m_value)
 			{
-				m_moraleIncreaseValueImage.SetActiveSafely(_1: true);
-				m_moraleDecreaseValueImage.SetActiveSafely(_1: false);
+				m_moraleIncreaseValueImage.SetActiveSafely(p2: true);
+				m_moraleDecreaseValueImage.SetActiveSafely(p2: false);
 				m_moraleIncreaseValueImage.fillAmount = num2 / (float)m_maxValue;
 				m_moraleValueImage.fillAmount = (float)m_value * 1f / (float)m_maxValue;
 			}
 			else
 			{
-				m_moraleIncreaseValueImage.SetActiveSafely(_1: false);
-				m_moraleDecreaseValueImage.SetActiveSafely(_1: true);
+				m_moraleIncreaseValueImage.SetActiveSafely(p2: false);
+				m_moraleDecreaseValueImage.SetActiveSafely(p2: true);
 				m_moraleValueImage.fillAmount = num2 / (float)m_maxValue;
 				m_moraleDecreaseValueImage.fillAmount = (float)m_value * 1f / (float)m_maxValue;
 			}
 			yield return null;
 		}
-		m_valueText.SetTextSafely(_1);
+		m_valueText.SetTextSafely(p1);
 	}
 }

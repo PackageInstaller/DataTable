@@ -518,6 +518,22 @@
     "PlayerExp": 20,
     "CharExp": 120,
     "NameStrKey": "ST:272230",
-    "UnlockTipStrKey": "ST:272710"
+    "UnlockTipStrKey": "ST:272461"
+  },
+  {
+    "ID": 180,
+    "OpenCondition": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7802
+      }
+    ],
+    "GameFunType": "GameFunctionType_UnrealSea",
+    "UseEnergy": 20,
+    "DropId": 351757000,
+    "PlayerExp": 20,
+    "CharExp": 120,
+    "NameStrKey": "ST:274788",
+    "UnlockTipStrKey": "ST:276452"
   }
 ]

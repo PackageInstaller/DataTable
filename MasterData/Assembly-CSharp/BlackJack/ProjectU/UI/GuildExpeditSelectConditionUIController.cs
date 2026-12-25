@@ -20,9 +20,9 @@ public class GuildExpeditSelectConditionUIController : MonoBehaviour
 		m_numTxt.text = string.Empty;
 	}
 
-	public void UpdateText(string _1, bool _1 = false)
+	public void UpdateText(string p1, bool p2 = false)
 	{
-		m_contentTxt.text = _1;
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Grey");
+		m_contentTxt.text = p1;
+		m_stateCtrl.SetToUIStateExtra(p2 ? "Normal" : "Grey");
 	}
 }

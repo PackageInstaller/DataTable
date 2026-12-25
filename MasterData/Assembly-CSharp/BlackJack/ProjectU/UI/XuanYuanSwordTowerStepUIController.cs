@@ -51,21 +51,21 @@ public class XuanYuanSwordTowerStepUIController : UIControllerBase
 
 	public ClimbTowerWayPointInitInfo m_waypointInfo { get; private set; }
 
-	public void UpdateWaypointInfo(ClimbTowerWayPointInitInfo _1)
+	public void UpdateWaypointInfo(ClimbTowerWayPointInitInfo p1)
 	{
-		m_waypointInfo = _1;
+		m_waypointInfo = p1;
 		m_stateRandom = ((Random.Range(0, 100) >= 50) ? 1 : 0);
-		SetSelectState(_1: false);
-		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ((m_waypointInfo != null) ? ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(_1.InitEventId) : null);
+		SetSelectState(p1: false);
+		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ((m_waypointInfo != null) ? ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(p1.InitEventId) : null);
 		if (configDataClimbTowerEventInfo != null)
 		{
 			ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo2 = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(configDataClimbTowerEventInfo.HardMysteryShow);
-			ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo3 = (XuanYuanSwordTowerClimbData.Instance.NeedHideEventDesc(_1.InitEventId) ? configDataClimbTowerEventInfo2 : configDataClimbTowerEventInfo);
-			m_doorDummy.SetActiveSafely(_1: false);
-			m_shopDummy.SetActiveSafely(_1: false);
-			m_bossDummy.SetActiveSafely(_1: false);
-			m_yanDummy.SetActiveSafely(_1: false);
-			m_treasureDummy.SetActiveSafely(_1: false);
+			ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo3 = (XuanYuanSwordTowerClimbData.Instance.NeedHideEventDesc(p1.InitEventId) ? configDataClimbTowerEventInfo2 : configDataClimbTowerEventInfo);
+			m_doorDummy.SetActiveSafely(p2: false);
+			m_shopDummy.SetActiveSafely(p2: false);
+			m_bossDummy.SetActiveSafely(p2: false);
+			m_yanDummy.SetActiveSafely(p2: false);
+			m_treasureDummy.SetActiveSafely(p2: false);
 			switch (configDataClimbTowerEventInfo3.WayPointEffect)
 			{
 			case ClimbTowerEventShow.ClimbTowerEventShow_Boss:
@@ -94,9 +94,9 @@ public class XuanYuanSwordTowerStepUIController : UIControllerBase
 		}
 	}
 
-	public void SetSelectState(bool _1)
+	public void SetSelectState(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			string text = ((m_stateRandom == 0) ? "Normal1" : "Normal2");
 			string text2 = ((m_stateCtrl.GetCurrentUIState() == null) ? string.Empty : m_stateCtrl.GetCurrentUIState().StateName);
@@ -113,23 +113,23 @@ public class XuanYuanSwordTowerStepUIController : UIControllerBase
 		{
 			return;
 		}
-		m_stateCtrl.SetToUIStateExtra(text3, _1: false, _1: false, (bool flag) =>
+		m_stateCtrl.SetToUIStateExtra(text3, p2: false, p3: false, (bool flag) =>
 		{
 			if (flag)
 			{
-				m_stateCtrl.SetToUIStateExtra(stateName2, false, false);
+				m_stateCtrl.SetToUIStateExtra(stateName2, p2: false, p3: false);
 			}
 		});
 	}
 
-	private void ShowSubPrefab(GameObject _1, string _1)
+	private void ShowSubPrefab(GameObject p1, string p2)
 	{
-		if (_1.transform.childCount > 0)
+		if (p1.transform.childCount > 0)
 		{
-			_1.SetActiveSafely(_1: true);
+			p1.SetActiveSafely(p2: true);
 			return;
 		}
-		GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(_1), _1.transform);
-		_1.SetActiveSafely(_1: true);
+		GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(p2), p1.transform);
+		p1.SetActiveSafely(p2: true);
 	}
 }

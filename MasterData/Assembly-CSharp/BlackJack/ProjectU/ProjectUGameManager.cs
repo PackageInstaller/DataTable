@@ -81,27 +81,27 @@ public class ProjectUGameManager : GameManager
 
 	public override bool InitGameNetworkClient()
 	{
-		TypeDNName typeDNName = new TypeDNName("Assembly-CSharp@BlackJack.ProjectU.PlayerContext.ProjectUPlayerContextWrapper");
-		object obj = ClassLoader.Instance.CreateInstance(typeDNName, GameManager.Instance.PlayerContext);
-		TypeDNName typeDNName2 = new TypeDNName("Assembly-CSharp@BlackJack.ProjectU.LibClient.ClientFactory");
-		object obj2 = ClassLoader.Instance.LoadType(typeDNName2).InvokeMember("CreateClient", BindingFlags.Static | BindingFlags.Public | BindingFlags.InvokeMethod, null, null, new object[2]
+		TypeDNName p = new TypeDNName("Assembly-CSharp@BlackJack.ProjectU.PlayerContext.ProjectUPlayerContextWrapper");
+		object obj = ClassLoader.Instance.CreateInstance(p, GameManager.Instance.PlayerContext);
+		TypeDNName p2 = new TypeDNName("Assembly-CSharp@BlackJack.ProjectU.LibClient.ClientFactory");
+		object obj2 = ClassLoader.Instance.LoadType(p2).InvokeMember("CreateClient", BindingFlags.Static | BindingFlags.Public | BindingFlags.InvokeMethod, null, null, new object[2]
 		{
 			obj,
 			new Func<Stream, Type, int, object>(DeserializeProtoBufMessage)
 		});
-		TypeDNName typeDNName3 = new TypeDNName("Assembly-CSharp@BlackJack.ProjectU.PlayerContext.NetWorkClient");
-		m_networkClient = ClassLoader.Instance.CreateInstance(typeDNName3, obj2) as IPlayerContextNetworkClient;
+		TypeDNName p3 = new TypeDNName("Assembly-CSharp@BlackJack.ProjectU.PlayerContext.NetWorkClient");
+		m_networkClient = ClassLoader.Instance.CreateInstance(p3, obj2) as IPlayerContextNetworkClient;
 		return true;
 	}
 
 	public override bool InitPlayerContext()
 	{
-		TypeDNName typeDNName = new TypeDNName("Assembly-CSharp@BlackJack.ProjectU.PlayerContext.ProjectUPlayerContext");
-		m_playerContext = ClassLoader.Instance.CreateInstance(typeDNName) as PlayerContextBase;
+		TypeDNName p = new TypeDNName("Assembly-CSharp@BlackJack.ProjectU.PlayerContext.ProjectUPlayerContext");
+		m_playerContext = ClassLoader.Instance.CreateInstance(p) as PlayerContextBase;
 		return true;
 	}
 
-	public override void Return2Login(bool _1)
+	public override void Return2Login(bool p1)
 	{
 		if (CommonUITask.Instance != null)
 		{
@@ -123,29 +123,29 @@ public class ProjectUGameManager : GameManager
 		Singleton<TimeScaleManager>.Instance.ResetStaticTimeScale(ETimeScaleId.Global);
 		MonoSingleton<CharacterPrefabPoolManager>.DestroyInstance();
 		LoadingUITask.StopLoadingUITask();
-		base.Return2Login(_1);
+		base.Return2Login(p1);
 		ResourceManager.Instance.UnloadAllBundle("ProjectuGameManager.Return2Login");
 		ResourceManager.Instance.UnloadUnusedResourceAll();
 	}
 
-	public override void Clear4Return2Login(bool _1)
+	public override void Clear4Return2Login(bool p1)
 	{
 		if (GameStaticVar.gamePlayer != null)
 		{
 			GameStaticVar.playerContext.FlushPlayerContextPersistenceData();
 		}
-		base.Clear4Return2Login(_1);
+		base.Clear4Return2Login(p1);
 	}
 
-	protected override bool OnLoadConfigDataEnd(Action<bool> _1)
+	protected override bool OnLoadConfigDataEnd(Action<bool> p1)
 	{
-		InitializeLoadedConfigData(_1: false);
+		InitializeLoadedConfigData(p1: false);
 		return false;
 	}
 
-	public bool ReloadConfigDataForGM(Action<bool> _1, out int _1)
+	public bool ReloadConfigDataForGM(Action<bool> p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 		if (m_isReloadingConfigDataForGM)
 		{
 			Debug.LogWarning("ReloadConfigDataForGM is already running");
@@ -175,7 +175,7 @@ public class ProjectUGameManager : GameManager
 		{
 			if (!flag2)
 			{
-				FinishReloadConfigDataForGM(_1, _1: false);
+				FinishReloadConfigDataForGM(p1, p2: false);
 			}
 			else
 			{
@@ -185,27 +185,27 @@ public class ProjectUGameManager : GameManager
 					if (!flag3)
 					{
 						RestoreConfigDataForGM(oldConfigDataLoader, oldStringTableManager);
-						FinishReloadConfigDataForGM(_1, _1: false);
+						FinishReloadConfigDataForGM(p1, p2: false);
 						return;
 					}
 					try
 					{
-						InitializeLoadedConfigData(_1: true);
-						FinishReloadConfigDataForGM(_1, _1: true);
+						InitializeLoadedConfigData(p1: true);
+						FinishReloadConfigDataForGM(p1, p2: true);
 					}
 					catch (Exception ex)
 					{
 						Debug.LogError(ex);
 						RestoreConfigDataForGM(oldConfigDataLoader, oldStringTableManager);
-						FinishReloadConfigDataForGM(_1, _1: false);
+						FinishReloadConfigDataForGM(p1, p2: false);
 					}
 				}))
 				{
 					RestoreConfigDataForGM(oldConfigDataLoader, oldStringTableManager);
-					FinishReloadConfigDataForGM(_1, _1: false);
+					FinishReloadConfigDataForGM(p1, p2: false);
 				}
 			}
-		}, out _1);
+		}, out p2);
 		if (!flag)
 		{
 			m_isReloadingConfigDataForGM = false;
@@ -213,9 +213,9 @@ public class ProjectUGameManager : GameManager
 		return flag;
 	}
 
-	private void InitializeLoadedConfigData(bool _1)
+	private void InitializeLoadedConfigData(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			BlackJack.ConfigData.ConfigDataLoader.ReplaceForDebug((IConfigDataLoader)ConfigDataLoader);
 			ClearConfigDataCacheForGM();
@@ -224,7 +224,7 @@ public class ProjectUGameManager : GameManager
 		{
 			BlackJack.ConfigData.ConfigDataLoader.Init((IConfigDataLoader)ConfigDataLoader);
 		}
-		ConfigDataHelper._0024mGb(GameManager.Instance.ConfigDataLoader as IConfigDataLoader, GameManager.Instance.StringTableManager as IStringTableProvider);
+		ConfigDataHelper._0024shb(GameManager.Instance.ConfigDataLoader as IConfigDataLoader, GameManager.Instance.StringTableManager as IStringTableProvider);
 		((ClientConfigDataLoader)ConfigDataLoader).UtilityInitialize();
 		ConfigDataBattleMapLoader.Init(m_gameClientSetting.ConfigDataSetting.ConfigDataAssetTargeRoot + "/Bin");
 	}
@@ -239,22 +239,22 @@ public class ProjectUGameManager : GameManager
 		SystemUtility.ClearConfigDataCacheForGM();
 	}
 
-	private void RestoreConfigDataForGM(ClientConfigDataLoaderBase _1, StringTableManagerBase _1)
+	private void RestoreConfigDataForGM(ClientConfigDataLoaderBase p1, StringTableManagerBase p2)
 	{
-		m_configDataLoader = _1;
-		m_stringTableManager = _1;
-		if (_1 != null)
+		m_configDataLoader = p1;
+		m_stringTableManager = p2;
+		if (p1 != null)
 		{
-			BlackJack.ConfigData.ConfigDataLoader.ReplaceForDebug((IConfigDataLoader)_1);
-			ConfigDataHelper._0024mGb(_1 as IConfigDataLoader, _1 as IStringTableProvider);
+			BlackJack.ConfigData.ConfigDataLoader.ReplaceForDebug((IConfigDataLoader)p1);
+			ConfigDataHelper._0024shb(p1 as IConfigDataLoader, p2 as IStringTableProvider);
 			ConfigDataBattleMapLoader.Init(m_gameClientSetting.ConfigDataSetting.ConfigDataAssetTargeRoot + "/Bin");
 		}
 	}
 
-	private void FinishReloadConfigDataForGM(Action<bool> _1, bool _1)
+	private void FinishReloadConfigDataForGM(Action<bool> p1, bool p2)
 	{
 		m_isReloadingConfigDataForGM = false;
-		_1?.Invoke(_1);
+		p1?.Invoke(p2);
 	}
 
 	public override void Tick()
@@ -269,18 +269,18 @@ public class ProjectUGameManager : GameManager
 		Debug.Log("ProjectUGameManager -- Clear4Relogin");
 	}
 
-	private object DeserializeProtoBufMessage(Stream _1, Type _1, int _1)
+	private object DeserializeProtoBufMessage(Stream p1, Type p2, int p3)
 	{
 		TimerHelper.Start();
-		object obj = Activator.CreateInstance(_1);
-		((IMessage)obj).MergeFrom(_1);
-		TimerHelper.Stop("@@@DeserializeProtoBufMessage", _1: true, 50.0);
+		object obj = Activator.CreateInstance(p2);
+		((IMessage)obj).MergeFrom(p1);
+		TimerHelper.Stop("@@@DeserializeProtoBufMessage", p2: true, 50.0);
 		return obj;
 	}
 
-	public override bool InitGraphSetting(Action<bool> _1)
+	public override bool InitGraphSetting(Action<bool> p1)
 	{
-		return base.InitGraphSetting(_1);
+		return base.InitGraphSetting(p1);
 	}
 
 	private bool InitializeResourceSetting()
@@ -288,27 +288,27 @@ public class ProjectUGameManager : GameManager
 		return true;
 	}
 
-	protected override string GetUploadFileServerSaveName(string _1, bool _1 = false)
+	protected override string GetUploadFileServerSaveName(string p1, bool p2 = false)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		string text = null;
+		string p3 = null;
 		if (projectUPlayerContext != null)
 		{
-			if (!_1)
+			if (!p2)
 			{
-				text = projectUPlayerContext.GamePlayer._0024ojD();
+				p3 = projectUPlayerContext.GamePlayer._0024qkD();
 			}
-			return HttpUtil.GetUploadFileServerSaveName(Application.platform, Application.version, projectUPlayerContext.GetClientVersion(), "", projectUPlayerContext.ServerId, "", text, _1);
+			return HttpUtil.GetUploadFileServerSaveName(Application.platform, Application.version, projectUPlayerContext.GetClientVersion(), "", projectUPlayerContext.ServerId, "", p3, p1);
 		}
 		if (Singleton<SDKProxy>.Instance.IsInit)
 		{
-			if (!_1)
+			if (!p2)
 			{
-				text = Singleton<SDKProxy>.Instance.UserId;
+				p3 = Singleton<SDKProxy>.Instance.UserId;
 			}
-			return HttpUtil.GetUploadFileServerSaveName(Application.platform, Application.version, "-1", "", "login", "", text, _1);
+			return HttpUtil.GetUploadFileServerSaveName(Application.platform, Application.version, "-1", "", "login", "", p3, p1);
 		}
-		return HttpUtil.GetUploadFileServerSaveName(Application.platform, Application.version, "-1", "", "-1", "", "-1", _1);
+		return HttpUtil.GetUploadFileServerSaveName(Application.platform, Application.version, "-1", "", "-1", "", "-1", p1);
 	}
 
 	protected override string GetClientLogUploadUrl()
@@ -329,46 +329,46 @@ public class ProjectUGameManager : GameManager
 		Debug.Log($"Android Memory:  {SystemInfo.systemMemorySize}");
 	}
 
-	public override IEnumerator UploadClientLogFile(Action<bool> _1, string _1 = "")
+	public override IEnumerator UploadClientLogFile(Action<bool> p1, string p2 = "")
 	{
-		yield return UploadClientLogFileWithLimitHours(_1, _1, m_gameClientSetting.UpLoadSetting.LimintHours, _1: false);
+		yield return UploadClientLogFileWithLimitHours(p1, p2, m_gameClientSetting.UpLoadSetting.LimintHours, p4: false);
 	}
 
-	public IEnumerator UploadClientLogFileByDays(Action<bool> _1, int _1, string _1 = "")
+	public IEnumerator UploadClientLogFileByDays(Action<bool> p1, int p2, string p3 = "")
 	{
-		if (!TryGetUploadLogLimitHours(_1, out var _2))
+		if (!TryGetUploadLogLimitHours(p2, out var p4))
 		{
-			_1?.Invoke(obj: false);
+			p1?.Invoke(obj: false);
 		}
 		else
 		{
-			yield return UploadClientLogFileWithLimitHours(_1, _1, _2, _1: true);
+			yield return UploadClientLogFileWithLimitHours(p1, p3, p4, p4: true);
 		}
 	}
 
-	private IEnumerator UploadClientLogFileWithLimitHours(Action<bool> _1, string _1, float _1, bool _1)
+	private IEnumerator UploadClientLogFileWithLimitHours(Action<bool> p1, string p2, float p3, bool p4)
 	{
 		if (m_gameClientSetting == null)
 		{
 			Debug.LogError("UploadClientLogFile::m_gameClientSetting == null");
-			_1?.Invoke(obj: false);
+			p1?.Invoke(obj: false);
 			yield break;
 		}
 		string uploadUrl = GetClientLogUploadUrl();
 		if (string.IsNullOrEmpty(uploadUrl))
 		{
 			Debug.LogError("UploadClientLogFile::uploadUrl == NullOrEmpty");
-			_1?.Invoke(obj: false);
+			p1?.Invoke(obj: false);
 			yield break;
 		}
 		DateTime currTime = DateTime.Now;
 		DateTime minLogTime = DateTime.MinValue;
-		if (_1 != 0f)
+		if (p3 != 0f)
 		{
-			minLogTime = currTime.AddHours(0f - _1);
+			minLogTime = currTime.AddHours(0f - p3);
 		}
 		string logPath = GetFileLogPath();
-		Debug.Log(string.Format("上传日志: 日志路径-{0}，上传路径-{1}，上传时间段-{2}小时内,\n 额外上传描述-{3}", logPath, uploadUrl, (_1 == 0f) ? "所有" : _1.ToString(), string.IsNullOrEmpty(_1) ? "无" : _1));
+		Debug.Log(string.Format("上传日志: 日志路径-{0}，上传路径-{1}，上传时间段-{2}小时内,\n 额外上传描述-{3}", logPath, uploadUrl, (p3 == 0f) ? "所有" : p3.ToString(), string.IsNullOrEmpty(p2) ? "无" : p2));
 		string tempFilePath = Path.Combine(logPath, "temp");
 		if (File.Exists(tempFilePath))
 		{
@@ -406,47 +406,47 @@ public class ProjectUGameManager : GameManager
 				}
 			}
 		}
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p2))
 		{
 			string text = string.Format("BugDesc{0}.txt", currTime.ToString("yyyy_MMdd_HHmm_ss"));
 			string bugDescFilePath = Path.Combine(logPath, text);
-			File.WriteAllText(bugDescFilePath, _1);
-			yield return HttpUtil.UploadFileToHttp(bugDescFilePath, uploadUrl, GetUploadFileServerSaveName(text), delegate
+			File.WriteAllText(bugDescFilePath, p2);
+			yield return HttpUtil.UploadFileToHttp(bugDescFilePath, uploadUrl, GetUploadFileServerSaveName(text), (bool flag) =>
 			{
 			});
 			File.Delete(bugDescFilePath);
 		}
 		bool result = true;
 		new Dictionary<string, string>();
-		Dictionary<string, string> dictionary = ((!_1) ? BattleLocalManager.Instance.GetNearestFilePathList(10) : BattleLocalManager.Instance.GetFilePathListByMinTime(minLogTime));
+		Dictionary<string, string> dictionary = ((!p4) ? BattleLocalManager.Instance.GetNearestFilePathList(10) : BattleLocalManager.Instance.GetFilePathListByMinTime(minLogTime));
 		foreach (KeyValuePair<string, string> item2 in dictionary)
 		{
-			yield return HttpUtil.UploadFileToHttp(item2.Value, uploadUrl, GetUploadFileServerSaveName(item2.Key, _1: true), (bool flag) =>
+			yield return HttpUtil.UploadFileToHttp(item2.Value, uploadUrl, GetUploadFileServerSaveName(item2.Key, p2: true), (bool flag) =>
 			{
 				result &= flag;
 			});
 			Debug.Log(string.Format("{0} : {1}", "GameManager.UploadBattleLocalFile", item2.Key));
 		}
-		if (BattleLogManager.Instance.TryGetNearestLogPath(out var _2, out var _3))
+		if (BattleLogManager.Instance.TryGetNearestLogPath(out var p5, out var p6))
 		{
-			string text2 = _2;
-			yield return HttpUtil.UploadFileToHttp(_3, uploadUrl, GetUploadFileServerSaveName(text2, _1: true), (bool flag) =>
+			string p7 = p5;
+			yield return HttpUtil.UploadFileToHttp(p6, uploadUrl, GetUploadFileServerSaveName(p7, p2: true), (bool flag) =>
 			{
 				result &= flag;
 			});
 		}
-		_1?.Invoke(result);
+		p1?.Invoke(result);
 	}
 
-	private bool TryGetUploadLogLimitHours(int _1, out float _1)
+	private bool TryGetUploadLogLimitHours(int p1, out float p2)
 	{
-		if (_1 == 3 || _1 == 10)
+		if (p1 == 3 || p1 == 10)
 		{
-			_1 = (float)_1 * 24f;
+			p2 = (float)p1 * 24f;
 			return true;
 		}
-		Debug.LogError($"UploadClientLogFileByDays invalid uploadDays: {_1}");
-		_1 = 0f;
+		Debug.LogError($"UploadClientLogFileByDays invalid uploadDays: {p1}");
+		p2 = 0f;
 		return false;
 	}
 }

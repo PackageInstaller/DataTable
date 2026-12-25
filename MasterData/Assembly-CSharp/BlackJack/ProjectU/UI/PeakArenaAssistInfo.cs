@@ -54,10 +54,10 @@ public class PeakArenaAssistInfo
 		}
 	}
 
-	public PeakArenaAssistInfo(int _1, int _1)
+	public PeakArenaAssistInfo(int p1, int p2)
 	{
-		m_configId = _1;
-		m_eyeHeroId = _1;
+		m_configId = p1;
+		m_eyeHeroId = p2;
 		if (m_configId == 0)
 		{
 			return;

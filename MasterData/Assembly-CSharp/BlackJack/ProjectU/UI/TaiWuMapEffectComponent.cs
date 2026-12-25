@@ -16,26 +16,26 @@ public class TaiWuMapEffectComponent : TaiWuMapComponentBase
 		}
 	}
 
-	public void RefreshEffects(int _1)
+	public void RefreshEffects(int p1)
 	{
-		if (!(Owner == null) && _1 > 0)
+		if (!(Owner == null) && p1 > 0)
 		{
-			RefreshEffects(Owner.GetMapComponent<TaiWuMapLoaderComponent>()?.GetLoadedRuntime(_1));
+			RefreshEffects(Owner.GetMapComponent<TaiWuMapLoaderComponent>()?.GetLoadedRuntime(p1));
 		}
 	}
 
-	private static void RefreshEffects(TaiWuMapLoadedRuntime _1)
+	private static void RefreshEffects(TaiWuMapLoadedRuntime p1)
 	{
-		if (_1 == null || _1.LoadedRoot == null || _1.MapConfig == null)
+		if (p1 == null || p1.LoadedRoot == null || p1.MapConfig == null)
 		{
 			return;
 		}
-		for (int i = 0; i < _1.MapConfig.EffectIds.Count; i++)
+		for (int i = 0; i < p1.MapConfig.EffectIds.Count; i++)
 		{
-			ConfigDataTaiWuLinkageMapEffectClientInfo configDataTaiWuLinkageMapEffectClientInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuLinkageMapEffectClientInfo(_1.MapConfig.EffectIds.get_Item(i));
+			ConfigDataTaiWuLinkageMapEffectClientInfo configDataTaiWuLinkageMapEffectClientInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuLinkageMapEffectClientInfo(p1.MapConfig.EffectIds.get_Item(i));
 			if (configDataTaiWuLinkageMapEffectClientInfo != null && !string.IsNullOrEmpty(configDataTaiWuLinkageMapEffectClientInfo.EffectNodePath))
 			{
-				Transform transform = TaiWuUnrealSeaUIUtility.FindChildByPath(_1.LoadedRoot.transform, configDataTaiWuLinkageMapEffectClientInfo.EffectNodePath);
+				Transform transform = TaiWuUnrealSeaUIUtility.FindChildByPath(p1.LoadedRoot.transform, configDataTaiWuLinkageMapEffectClientInfo.EffectNodePath);
 				if (!(transform == null))
 				{
 					bool flag = configDataTaiWuLinkageMapEffectClientInfo.ShowCond == null || configDataTaiWuLinkageMapEffectClientInfo.ShowCond.Count == 0 || IsConditionsMatch(configDataTaiWuLinkageMapEffectClientInfo.ShowCond);
@@ -46,34 +46,34 @@ public class TaiWuMapEffectComponent : TaiWuMapComponentBase
 		}
 	}
 
-	private static bool IsConditionsMatch(RepeatedField<ConditionInfo> _1)
+	private static bool IsConditionsMatch(RepeatedField<ConditionInfo> p1)
 	{
 		if (GameStaticVar.gamePlayer == null)
 		{
 			return false;
 		}
-		int _2;
-		return GameStaticVar.gamePlayer._0024aPD(_1, out _2);
+		int p2;
+		return GameStaticVar.gamePlayer._0024cQD(p1, out p2);
 	}
 
-	private static void SetEffectVisible(GameObject _1, bool _1)
+	private static void SetEffectVisible(GameObject p1, bool p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
-			if (_1)
+			CommonUIStateController component = p1.GetComponent<CommonUIStateController>();
+			if (p2)
 			{
-				_1.SetActiveSafely(_1: true);
+				p1.SetActiveSafely(p2: true);
 				TaiWuUnrealSeaUIUtility.SetState(component, "Show");
 			}
 			else if (component != null && component.GetUIStateDescByName("Hide") != null)
 			{
-				_1.SetActiveSafely(_1: true);
+				p1.SetActiveSafely(p2: true);
 				component.SetToUIStateExtra("Hide");
 			}
 			else
 			{
-				_1.SetActiveSafely(_1: false);
+				p1.SetActiveSafely(p2: false);
 			}
 		}
 	}

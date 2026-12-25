@@ -7,25 +7,25 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class XiyouDataSection : XiyouDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		XiyouDataSectionNtf xiyouDataSectionNtf = _1 as XiyouDataSectionNtf;
-		_0024Kcb((ushort)xiyouDataSectionNtf.Version, (ushort)xiyouDataSectionNtf.Version);
+		XiyouDataSectionNtf xiyouDataSectionNtf = p1 as XiyouDataSectionNtf;
+		_0024PCb((ushort)xiyouDataSectionNtf.Version, (ushort)xiyouDataSectionNtf.Version);
 		foreach (ProXiyouGameRecordSaveInfo gameRecordInfo in xiyouDataSectionNtf.GameRecordInfos)
 		{
-			XiyouGameRecordInfo xiyouGameRecordInfo = PBTransformer._0024ahB(gameRecordInfo);
+			XiyouGameRecordInfo xiyouGameRecordInfo = PBTransformer._0024HHB(gameRecordInfo);
 			if (xiyouGameRecordInfo != null)
 			{
 				GameRecordInfos.set_Item(xiyouGameRecordInfo.RecordId, xiyouGameRecordInfo);
 			}
 		}
-		BossInfo = PBTransformer._0024zGB(xiyouDataSectionNtf.BossInfo);
+		BossInfo = PBTransformer._0024GHB(xiyouDataSectionNtf.BossInfo);
 		FacultyIds.AddRange(xiyouDataSectionNtf.FacultyIds);
-		GameInfo = PBTransformer._0024TGB(xiyouDataSectionNtf.GameInfo);
+		GameInfo = PBTransformer._0024bHB(xiyouDataSectionNtf.GameInfo);
 		foreach (KeyValuePair<int, ProXiyouGlobalInfo> item in xiyouDataSectionNtf.GameConfId2GlobalInfo)
 		{
-			GameConfId2GlobalInfo.Add(item.Key, PBTransformer._0024BhB(item.Value));
+			GameConfId2GlobalInfo.Add(item.Key, PBTransformer._0024jHB(item.Value));
 		}
 	}
 }

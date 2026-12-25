@@ -91,11 +91,11 @@ public class CommonResourceGroupUIController : MonoBehaviour
 			}
 		}
 
-		public void UpdateCountText(string _1)
+		public void UpdateCountText(string p1)
 		{
 			if (countText != null)
 			{
-				countText.text = _1;
+				countText.text = p1;
 			}
 		}
 	}
@@ -109,14 +109,14 @@ public class CommonResourceGroupUIController : MonoBehaviour
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024lod(OnEnergyChange);
+			projectUPlayerContext.GamePlayer._0024npd(OnEnergyChange);
 		}
 		InitInfoList();
 	}
 
-	public void SetInfoList(List<ResourceInfo> _1)
+	public void SetInfoList(List<ResourceInfo> p1)
 	{
-		m_infoList = _1.ToArray();
+		m_infoList = p1.ToArray();
 		InitInfoList();
 	}
 
@@ -141,40 +141,40 @@ public class CommonResourceGroupUIController : MonoBehaviour
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024Lod(OnEnergyChange);
+			projectUPlayerContext.GamePlayer._0024Npd(OnEnergyChange);
 		}
 	}
 
-	private void OnEnergyChange(int _1, int _1)
+	private void OnEnergyChange(int p1, int p2)
 	{
 		UpdateAllCountText();
 	}
 
-	private void InitResourceInfo(ResourceInfo _1)
+	private void InitResourceInfo(ResourceInfo p1)
 	{
-		switch (_1.type)
+		switch (p1.type)
 		{
 		case EType.SpiritLight:
 		case EType.ArrestWarrant:
 		case EType.CreateLife:
 		case EType.ExpInstance:
-			_1.actionOnAddBtnClick = OnUnchartedCountAddClicked;
+			p1.actionOnAddBtnClick = OnUnchartedCountAddClicked;
 			break;
 		case EType.Energy:
-			_1.actionOnAddBtnClick = OnEnergyAddClicked;
-			_1.actionOnDescBtnClick = OnEnergyDescClicked;
+			p1.actionOnAddBtnClick = OnEnergyAddClicked;
+			p1.actionOnDescBtnClick = OnEnergyDescClicked;
 			break;
 		case EType.AbyssSweepTimes:
-			_1.actionOnAddBtnClick = OnAbyssChallengeTimesAddClicked;
+			p1.actionOnAddBtnClick = OnAbyssChallengeTimesAddClicked;
 			break;
 		}
-		_1.Init();
+		p1.Init();
 	}
 
-	private void OnUnchartedCountAddClicked(ResourceInfo _1)
+	private void OnUnchartedCountAddClicked(ResourceInfo p1)
 	{
 		SecretsCopyType secretsCopyType = SecretsCopyType.SecretsCopyType_None;
-		switch (_1.type)
+		switch (p1.type)
 		{
 		case EType.CreateLife:
 			secretsCopyType = SecretsCopyType.SecretsCopyType_CreateLife;
@@ -202,7 +202,7 @@ public class CommonResourceGroupUIController : MonoBehaviour
 		}
 		if (num2 != 0)
 		{
-			BagItem bagItem = GameStaticVar.gamePlayer._0024jhD<BagItem>(ItemType.ItemType_Item, num);
+			BagItem bagItem = GameStaticVar.gamePlayer._0024liD<BagItem>(ItemType.ItemType_Item, num);
 			AddTicketUITask.StartTask(new AddTicketContext
 			{
 				secretsType = secretsCopyType,
@@ -214,19 +214,19 @@ public class CommonResourceGroupUIController : MonoBehaviour
 		}
 	}
 
-	private void OnEnergyAddClicked(ResourceInfo _1)
+	private void OnEnergyAddClicked(ResourceInfo p1)
 	{
 		BuyEnergyUITask.StartUITask();
 	}
 
-	private void OnEnergyDescClicked(ResourceInfo _1)
+	private void OnEnergyDescClicked(ResourceInfo p1)
 	{
 		Vector3[] array = new Vector3[4];
-		(_1.root.transform as RectTransform).GetWorldCorners(array);
+		(p1.root.transform as RectTransform).GetWorldCorners(array);
 		EnergyDescUITask.StartTask(array);
 	}
 
-	private void OnAbyssChallengeTimesAddClicked(ResourceInfo _1)
+	private void OnAbyssChallengeTimesAddClicked(ResourceInfo p1)
 	{
 		if (ActionOnSweepAddBtnClick != null)
 		{
@@ -245,171 +245,171 @@ public class CommonResourceGroupUIController : MonoBehaviour
 		}
 	}
 
-	private void UpdateCountText(ResourceInfo _1)
+	private void UpdateCountText(ResourceInfo p1)
 	{
-		string text = string.Empty;
+		string p2 = string.Empty;
 		if (!((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer is GamePlayer gamePlayer))
 		{
 			return;
 		}
-		switch (_1.type)
+		switch (p1.type)
 		{
 		case EType.Gold:
 		{
-			long num = gamePlayer._0024ajD(CurrencyType.CurrencyType_Gold);
-			text = GetResourceCountText(num);
+			long p3 = gamePlayer._0024ckD(CurrencyType.CurrencyType_Gold);
+			p2 = GetResourceCountText(p3);
 			break;
 		}
 		case EType.Crystal:
 		{
-			long num = gamePlayer._0024ajD(CurrencyType.CurrencyType_Crystal);
-			text = GetResourceCountText(num);
+			long p3 = gamePlayer._0024ckD(CurrencyType.CurrencyType_Crystal);
+			p2 = GetResourceCountText(p3);
 			break;
 		}
 		case EType.Energy:
 		{
-			long num = gamePlayer._0024YiD();
-			long num2 = gamePlayer._0024aID();
-			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
+			long p3 = gamePlayer._0024AJD();
+			long p4 = gamePlayer._0024cJD();
+			p2 = (p1.showMax ? GetResourceCountText(p3, p4) : GetResourceCountText(p3));
 			break;
 		}
 		case EType.CreateLife:
 		{
-			long num = gamePlayer._0024ZXD(SecretsCopyType.SecretsCopyType_CreateLife);
-			long num2 = gamePlayer._0024zXD(SecretsCopyType.SecretsCopyType_CreateLife);
-			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
+			long p3 = gamePlayer._0024BzD(SecretsCopyType.SecretsCopyType_CreateLife);
+			long p4 = gamePlayer._0024bzD(SecretsCopyType.SecretsCopyType_CreateLife);
+			p2 = (p1.showMax ? GetResourceCountText(p3, p4) : GetResourceCountText(p3));
 			break;
 		}
 		case EType.ExpInstance:
 		{
-			long num = gamePlayer._0024ZXD(SecretsCopyType.SecretsCopyType_ExpInstance);
-			long num2 = gamePlayer._0024zXD(SecretsCopyType.SecretsCopyType_ExpInstance);
-			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
+			long p3 = gamePlayer._0024BzD(SecretsCopyType.SecretsCopyType_ExpInstance);
+			long p4 = gamePlayer._0024bzD(SecretsCopyType.SecretsCopyType_ExpInstance);
+			p2 = (p1.showMax ? GetResourceCountText(p3, p4) : GetResourceCountText(p3));
 			break;
 		}
 		case EType.SpiritLight:
 		{
-			long num = gamePlayer._0024ZXD(SecretsCopyType.SecretsCopyType_SpiritLight);
-			long num2 = gamePlayer._0024zXD(SecretsCopyType.SecretsCopyType_SpiritLight);
-			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
+			long p3 = gamePlayer._0024BzD(SecretsCopyType.SecretsCopyType_SpiritLight);
+			long p4 = gamePlayer._0024bzD(SecretsCopyType.SecretsCopyType_SpiritLight);
+			p2 = (p1.showMax ? GetResourceCountText(p3, p4) : GetResourceCountText(p3));
 			break;
 		}
 		case EType.ArrestWarrant:
 		{
-			long num = gamePlayer._0024ByD(SecretsCopyType.SecretsCopyType_ArrestWarrant);
-			long num2 = Singleton<UnchartedManager>.Instance.GetArrestWarrantMaxCount();
-			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
+			long p3 = gamePlayer._0024DzD(SecretsCopyType.SecretsCopyType_ArrestWarrant);
+			long p4 = Singleton<UnchartedManager>.Instance.GetArrestWarrantMaxCount();
+			p2 = (p1.showMax ? GetResourceCountText(p3, p4) : GetResourceCountText(p3));
 			break;
 		}
 		case EType.SecretsSweep:
 		{
-			long num = gamePlayer._0024AyD();
-			long num2 = gamePlayer._0024ayD();
-			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
+			long p3 = gamePlayer._0024CzD();
+			long p4 = gamePlayer._0024czD();
+			p2 = (p1.showMax ? GetResourceCountText(p3, p4) : GetResourceCountText(p3));
 			break;
 		}
 		case EType.CaveRaid:
 		{
-			long num = UnchartedUIUtility.GetCaveRaidLeftCount();
-			long num2 = 1L;
-			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
+			long p3 = UnchartedUIUtility.GetCaveRaidLeftCount();
+			long p4 = 1L;
+			p2 = (p1.showMax ? GetResourceCountText(p3, p4) : GetResourceCountText(p3));
 			break;
 		}
 		case EType.AbyssSweepTimes:
 		{
-			long num = gamePlayer._0024tFD();
-			long num2 = gamePlayer._0024SFD();
-			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
+			long p3 = gamePlayer._0024vGD();
+			long p4 = gamePlayer._0024UGD();
+			p2 = (p1.showMax ? GetResourceCountText(p3, p4) : GetResourceCountText(p3));
 			break;
 		}
 		case EType.JiuruTowerMainTower:
 		{
-			long num = gamePlayer._0024GAe(JiuruTowerType.JiuruTowerType_Main);
-			long num2 = gamePlayer._0024HAe(JiuruTowerType.JiuruTowerType_Main);
-			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
+			long p3 = gamePlayer._0024IBe(JiuruTowerType.JiuruTowerType_Main);
+			long p4 = gamePlayer._0024JBe(JiuruTowerType.JiuruTowerType_Main);
+			p2 = (p1.showMax ? GetResourceCountText(p3, p4) : GetResourceCountText(p3));
 			break;
 		}
 		case EType.JiuruTowerPropertyTower:
 		{
-			long num = gamePlayer._0024GAe(JiuruTowerType.JiuruTowerType_Electricity);
-			long num2 = gamePlayer._0024HAe(JiuruTowerType.JiuruTowerType_Electricity);
-			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
+			long p3 = gamePlayer._0024IBe(JiuruTowerType.JiuruTowerType_Electricity);
+			long p4 = gamePlayer._0024JBe(JiuruTowerType.JiuruTowerType_Electricity);
+			p2 = (p1.showMax ? GetResourceCountText(p3, p4) : GetResourceCountText(p3));
 			break;
 		}
 		case EType.JianghuSweep:
 		{
-			long num = JianghuPracticeUtil.GetSweepTime();
-			long num2 = JianghuPracticeUtil.GetMaxSweepTime();
-			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
+			long p3 = JianghuPracticeUtil.GetSweepTime();
+			long p4 = JianghuPracticeUtil.GetMaxSweepTime();
+			p2 = (p1.showMax ? GetResourceCountText(p3, p4) : GetResourceCountText(p3));
 			break;
 		}
 		case EType.JianghuCollect:
 		{
-			long num = JianghuPracticeUtil.GetCollectTime();
-			long num2 = JianghuPracticeUtil.GetMaxCollectTime();
-			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
+			long p3 = JianghuPracticeUtil.GetCollectTime();
+			long p4 = JianghuPracticeUtil.GetMaxCollectTime();
+			p2 = (p1.showMax ? GetResourceCountText(p3, p4) : GetResourceCountText(p3));
 			break;
 		}
 		case EType.JianghuPreCollect:
 		{
-			long num = JianghuPracticeUtil.GetCollectTime();
-			long num2 = JianghuPracticeUtil.GetMaxCollectTime();
-			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
+			long p3 = JianghuPracticeUtil.GetCollectTime();
+			long p4 = JianghuPracticeUtil.GetMaxCollectTime();
+			p2 = (p1.showMax ? GetResourceCountText(p3, p4) : GetResourceCountText(p3));
 			break;
 		}
 		case EType.OldWorldCoin1:
 		{
-			long num = gamePlayer._0024ajD(CurrencyType.CurrencyType_OldWorldCoin1);
-			text = GetResourceCountText(num);
+			long p3 = gamePlayer._0024ckD(CurrencyType.CurrencyType_OldWorldCoin1);
+			p2 = GetResourceCountText(p3);
 			break;
 		}
 		case EType.OldWorldCoin2:
 		{
-			long num = gamePlayer._0024ajD(CurrencyType.CurrencyType_OldWorldCoin2);
-			text = GetResourceCountText(num);
+			long p3 = gamePlayer._0024ckD(CurrencyType.CurrencyType_OldWorldCoin2);
+			p2 = GetResourceCountText(p3);
 			break;
 		}
 		}
-		_1.UpdateCountText(text);
-		if (_1.monthCardObj != null)
+		p1.UpdateCountText(p2);
+		if (p1.monthCardObj != null)
 		{
-			MonthCard monthCard = GameStaticVar.gamePlayer._0024aZD(2);
+			MonthCard monthCard = GameStaticVar.gamePlayer._0024cAe(2);
 			if (monthCard != null)
 			{
-				_1.monthCardObj.SetActiveSafely(monthCard.ExpiredTime >= GameStaticVar.playerContext.GetCurrServerTime());
+				p1.monthCardObj.SetActiveSafely(monthCard.ExpiredTime >= GameStaticVar.playerContext.GetCurrServerTime());
 			}
 			else
 			{
-				_1.monthCardObj.SetActiveSafely(_1: false);
+				p1.monthCardObj.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	public void UpdateCountText(EType _1)
+	public void UpdateCountText(EType p1)
 	{
-		ResourceInfo info = GetInfo(_1);
+		ResourceInfo info = GetInfo(p1);
 		if (info != null)
 		{
 			UpdateCountText(info);
 		}
 	}
 
-	private string GetResourceCountText(long _1)
+	private string GetResourceCountText(long p1)
 	{
-		return string.Format((_1 == 0L) ? "<color=#F39800FF>{0}</color>" : "{0}", _1);
+		return string.Format((p1 == 0L) ? "<color=#F39800FF>{0}</color>" : "{0}", p1);
 	}
 
-	private string GetResourceCountText(long _1, long _1)
+	private string GetResourceCountText(long p1, long p2)
 	{
-		return string.Format((_1 == 0L) ? "<color=#F39800FF>{0}</color>/{1}" : "{0}/{1}", _1, _1);
+		return string.Format((p1 == 0L) ? "<color=#F39800FF>{0}</color>/{1}" : "{0}/{1}", p1, p2);
 	}
 
-	private ResourceInfo GetInfo(EType _1)
+	private ResourceInfo GetInfo(EType p1)
 	{
 		for (int i = 0; i < m_infoList.Length; i++)
 		{
 			ResourceInfo resourceInfo = m_infoList[i];
-			if (resourceInfo != null && resourceInfo.type == _1)
+			if (resourceInfo != null && resourceInfo.type == p1)
 			{
 				return resourceInfo;
 			}

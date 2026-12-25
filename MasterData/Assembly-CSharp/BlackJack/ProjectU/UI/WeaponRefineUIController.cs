@@ -105,12 +105,12 @@ public class WeaponRefineUIController : UIControllerBase
 		m_explainBtn.AddClickListener(OnExplainBtnClick);
 	}
 
-	public void ShowUI(WeaponInfo _1, bool _1 = true)
+	public void ShowUI(WeaponInfo p1, bool p2 = true)
 	{
-		m_weaponIcon.SetSpriteSafely(AssetUtility.GetSprite(_1.Config.GradeInfos.get_Item(_1.Grade).Icon));
-		m_storyText.SetTextSafely(_1.Config.GradeInfos.get_Item(_1.Grade).Desc);
-		UIUtility.SetRareImg(m_qualityImg, _1.Config.GradeInfos.get_Item(_1.Grade).Rarity);
-		m_weaponName.SetTextSafely(_1.Config.GradeInfos.get_Item(_1.Grade).Name);
+		m_weaponIcon.SetSpriteSafely(AssetUtility.GetSprite(p1.Config.GradeInfos.get_Item(p1.Grade).Icon));
+		m_storyText.SetTextSafely(p1.Config.GradeInfos.get_Item(p1.Grade).Desc);
+		UIUtility.SetRareImg(m_qualityImg, p1.Config.GradeInfos.get_Item(p1.Grade).Rarity);
+		m_weaponName.SetTextSafely(p1.Config.GradeInfos.get_Item(p1.Grade).Name);
 		m_weaponLevel1Before.text = StringTableId.StringTableId_DivineWeaponLevel1.GetString();
 		Text weaponLevel1After = m_weaponLevel1After;
 		string text = (m_weaponLevel2Before.text = StringTableId.StringTableId_DivineWeaponLevel2.GetString());
@@ -124,32 +124,32 @@ public class WeaponRefineUIController : UIControllerBase
 		Text weaponLevel4After = m_weaponLevel4After;
 		text = (m_weaponLevel5Before.text = StringTableId.StringTableId_DivineWeaponLevel5.GetString());
 		weaponLevel4After.text = text;
-		int num = Math.Min(_1.Grade + 1, _1.Config.GradeInfos.Count - 1);
-		string text6 = (_1.Grade + 1).ToString();
-		m_weaponLevelCircleState.SetToUIStateExtra(text6);
-		m_weaponLevelTitleState.SetToUIStateExtra(text6);
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1.Config.GradeInfos.get_Item(num);
-		m_weaponDetailsCtrl.ShowView(configDataWeaponGradeInfo, num, _1, configDataWeaponGradeInfo.NeedRecipeId);
-		if (_1)
+		int num = Math.Min(p1.Grade + 1, p1.Config.GradeInfos.Count - 1);
+		string p3 = (p1.Grade + 1).ToString();
+		m_weaponLevelCircleState.SetToUIStateExtra(p3);
+		m_weaponLevelTitleState.SetToUIStateExtra(p3);
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = p1.Config.GradeInfos.get_Item(num);
+		m_weaponDetailsCtrl.ShowView(configDataWeaponGradeInfo, num, p1, configDataWeaponGradeInfo.NeedRecipeId);
+		if (p2)
 		{
 			m_mainState.SetToUIStateExtra("Show");
 		}
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	public void ShowWeaponSuccess(int _1)
+	public void ShowWeaponSuccess(int p1)
 	{
-		StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
+		StaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1) as StaticActor;
 		if (staticActor != null)
 		{
 			m_refineSuccessCtrl.ShowWeaponSuccess(staticActor, () =>
@@ -167,21 +167,21 @@ public class WeaponRefineUIController : UIControllerBase
 		}
 	}
 
-	private void OnRefineBtnCb(WeaponInfo _1, BagItem _1)
+	private void OnRefineBtnCb(WeaponInfo p1, BagItem p2)
 	{
 		if (ActionOnRefineBtnClick != null)
 		{
-			ActionOnRefineBtnClick(_1);
+			ActionOnRefineBtnClick(p1);
 		}
 	}
 
-	public void ShowRefineAnim(Action _1)
+	public void ShowRefineAnim(Action p1)
 	{
-		m_refineAnimState.SetToUIStateExtra("Show", _1: false, _1: true, (bool flag) =>
+		m_refineAnimState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -191,11 +191,11 @@ public class WeaponRefineUIController : UIControllerBase
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_DivineWeaponRefine);
 	}
 
-	private void OnItemApproach(ItemType _1, int _1, int _1)
+	private void OnItemApproach(ItemType p1, int p2, int p3)
 	{
 		if (ActionOnItemApproach != null)
 		{
-			ActionOnItemApproach(_1, _1, _1);
+			ActionOnItemApproach(p1, p2, p3);
 		}
 	}
 }

@@ -8,9 +8,9 @@ public class SBSectUserRankNetTask : NetWorkTaskBase
 
 	public int CurRank { get; private set; }
 
-	public SBSectUserRankNetTask(string _1)
+	public SBSectUserRankNetTask(string p1)
 	{
-		m_userId = _1;
+		m_userId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -30,15 +30,15 @@ public class SBSectUserRankNetTask : NetWorkTaskBase
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnSBSectUserRankAck(int _1, string _1, int _1)
+	private void OnSBSectUserRankAck(int p1, string p2, int p3)
 	{
-		Result = _1;
-		if (_1 != m_userId)
+		Result = p1;
+		if (p2 != m_userId)
 		{
-			Debug.LogError("userId != m_userId: " + _1 + " - " + m_userId);
+			Debug.LogError("userId != m_userId: " + p2 + " - " + m_userId);
 			Result = int.MinValue;
 		}
-		CurRank = _1;
+		CurRank = p3;
 		OnTransactionComplete();
 	}
 }

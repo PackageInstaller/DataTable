@@ -49,10 +49,10 @@ public class CampTimeLinePlayer
 		}
 	}
 
-	private void BindTriggerActor(GameObject _1, CampMapTask _1)
+	private void BindTriggerActor(GameObject p1, CampMapTask p2)
 	{
 		mTriggerActor = null;
-		Transform transform = _1.transform.Find("ActorRoot");
+		Transform transform = p1.transform.Find("ActorRoot");
 		if (!(transform != null))
 		{
 			return;
@@ -63,7 +63,7 @@ public class CampTimeLinePlayer
 			Transform child = transform.GetChild(i);
 			if (int.TryParse(child.name, out result))
 			{
-				CampCharacter campCharacter = _1.FindCharacter(result);
+				CampCharacter campCharacter = p2.FindCharacter(result);
 				if (campCharacter != null)
 				{
 					child.position = campCharacter.ChrObj.transform.position;
@@ -77,9 +77,9 @@ public class CampTimeLinePlayer
 		}
 	}
 
-	private void BindCamera(GameObject _1)
+	private void BindCamera(GameObject p1)
 	{
-		Transform transform = _1.transform.Find("CameraPos");
+		Transform transform = p1.transform.Find("CameraPos");
 		if (transform != null && transform.childCount > 0)
 		{
 			mCameraPosition = transform.GetChild(0);
@@ -91,10 +91,10 @@ public class CampTimeLinePlayer
 		}
 	}
 
-	private void BindCameraBrain(GameObject _1, CinemachineBrain _1)
+	private void BindCameraBrain(GameObject p1, CinemachineBrain p2)
 	{
-		mDirector = _1.GetComponent<PlayableDirector>();
-		mCameraBrain = _1;
+		mDirector = p1.GetComponent<PlayableDirector>();
+		mCameraBrain = p2;
 		foreach (PlayableBinding output in mDirector.playableAsset.outputs)
 		{
 			if (output.outputTargetType != null && output.outputTargetType == typeof(CinemachineBrain))
@@ -104,17 +104,17 @@ public class CampTimeLinePlayer
 		}
 	}
 
-	public void PlayTimeLine(GameObject _1, bool _1, CampMapTask _1, Action _1, Action _1)
+	public void PlayTimeLine(GameObject p1, bool p2, CampMapTask p3, Action p4, Action p5)
 	{
-		Debug.Log("PlayTimeline:" + _1.name + ":" + Time.frameCount);
+		Debug.Log("PlayTimeline:" + p1.name + ":" + Time.frameCount);
 		ForceStop();
-		BindTriggerActor(_1, _1);
-		BindCamera(_1);
-		BindCameraBrain(_1, _1.CampCamera.GetComponent<CinemachineBrain>());
-		onTimeLineEnd = _1;
-		onTimeLineDestroy = _1;
+		BindTriggerActor(p1, p3);
+		BindCamera(p1);
+		BindCameraBrain(p1, p3.CampCamera.GetComponent<CinemachineBrain>());
+		onTimeLineEnd = p4;
+		onTimeLineDestroy = p5;
 		mRestoreBlend = false;
-		if (!_1 && mCameraBrain != null)
+		if (!p2 && mCameraBrain != null)
 		{
 			mRestoreBlend = true;
 			mSaveBlend = mCameraBrain.m_DefaultBlend;
@@ -122,19 +122,19 @@ public class CampTimeLinePlayer
 		}
 		mHasStarted = true;
 		mDirector.Play();
-		SetRootObject(_1);
+		SetRootObject(p1);
 		ServerReturn = true;
 	}
 
-	public void PlayTimeLine(GameObject _1, bool _1, CinemachineBrain _1, Action _1, Action _1)
+	public void PlayTimeLine(GameObject p1, bool p2, CinemachineBrain p3, Action p4, Action p5)
 	{
-		Debug.Log("PlayTimeline:" + _1.name + ":" + Time.frameCount);
+		Debug.Log("PlayTimeline:" + p1.name + ":" + Time.frameCount);
 		ForceStop();
-		BindCameraBrain(_1, _1);
-		onTimeLineEnd = _1;
-		onTimeLineDestroy = _1;
+		BindCameraBrain(p1, p3);
+		onTimeLineEnd = p4;
+		onTimeLineDestroy = p5;
 		mRestoreBlend = false;
-		if (!_1 && mCameraBrain != null)
+		if (!p2 && mCameraBrain != null)
 		{
 			mRestoreBlend = true;
 			mSaveBlend = mCameraBrain.m_DefaultBlend;
@@ -142,19 +142,19 @@ public class CampTimeLinePlayer
 		}
 		mHasStarted = true;
 		mDirector.Play();
-		SetRootObject(_1);
+		SetRootObject(p1);
 		ServerReturn = true;
 	}
 
-	public void Update(CharacterSlotSetting _1)
+	public void Update(CharacterSlotSetting p1)
 	{
 		if (!mHasStarted)
 		{
 			return;
 		}
-		if (mTriggerActor != null && _1 != null && _1.Character.ChrObj != null)
+		if (mTriggerActor != null && p1 != null && p1.Character.ChrObj != null)
 		{
-			mTriggerActor.position = _1.Character.ChrObj.transform.position;
+			mTriggerActor.position = p1.Character.ChrObj.transform.position;
 		}
 		if (IsEnd)
 		{
@@ -188,7 +188,7 @@ public class CampTimeLinePlayer
 		if (mRoot != null)
 		{
 			mDirector.Stop();
-			mRoot.SetActiveSafely(_1: false);
+			mRoot.SetActiveSafely(p2: false);
 			mDirector = null;
 			if (onTimeLineDestroy != null)
 			{
@@ -202,12 +202,12 @@ public class CampTimeLinePlayer
 		mHasStarted = false;
 	}
 
-	private void SetRootObject(GameObject _1)
+	private void SetRootObject(GameObject p1)
 	{
 		if (mRoot != null)
 		{
 			UnityEngine.Object.DestroyImmediate(mRoot);
 		}
-		mRoot = _1;
+		mRoot = p1;
 	}
 }

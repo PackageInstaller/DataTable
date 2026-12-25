@@ -83,7 +83,7 @@ public sealed class ConfigDataTearlessGateCollectionSeries : IMessage<ConfigData
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateCollectionSeries()
@@ -91,14 +91,14 @@ public sealed class ConfigDataTearlessGateCollectionSeries : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateCollectionSeries(ConfigDataTearlessGateCollectionSeries _1)
+	public ConfigDataTearlessGateCollectionSeries(ConfigDataTearlessGateCollectionSeries p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CompleteCondition_ = _1.CompleteCondition_;
-		ItemList_ = _1.ItemList_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CompleteCondition_ = p1.CompleteCondition_;
+		ItemList_ = p1.ItemList_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -108,39 +108,39 @@ public sealed class ConfigDataTearlessGateCollectionSeries : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateCollectionSeries);
+		return Equals(p1 as ConfigDataTearlessGateCollectionSeries);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateCollectionSeries _1)
+	public bool Equals(ConfigDataTearlessGateCollectionSeries p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CompleteCondition != _1.CompleteCondition)
+		if (CompleteCondition != p1.CompleteCondition)
 		{
 			return false;
 		}
-		if (!ItemList_.Equals(_1.ItemList_))
+		if (!ItemList_.Equals(p1.ItemList_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -174,27 +174,27 @@ public sealed class ConfigDataTearlessGateCollectionSeries : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CompleteCondition != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CompleteCondition);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CompleteCondition);
 		}
-		ItemList_.WriteTo(_1, _repeated_ItemList_codec);
+		ItemList_.WriteTo(p1, _repeated_ItemList_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -223,24 +223,24 @@ public sealed class ConfigDataTearlessGateCollectionSeries : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateCollectionSeries _1)
+	public void MergeFrom(ConfigDataTearlessGateCollectionSeries p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CompleteCondition != 0)
+		if (p1.CompleteCondition != 0)
 		{
-			CompleteCondition = _1.CompleteCondition;
+			CompleteCondition = p1.CompleteCondition;
 		}
 		if (ItemList_ == CommonFields.DefaultInts)
 		{
 			ItemList_ = CommonFields.TempInts;
-			ItemList_.Add(_1.ItemList_);
+			ItemList_.Add(p1.ItemList_);
 			if (ItemList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -252,38 +252,38 @@ public sealed class ConfigDataTearlessGateCollectionSeries : IMessage<ConfigData
 		}
 		else
 		{
-			ItemList_.Add(_1.ItemList_);
+			ItemList_.Add(p1.ItemList_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CompleteCondition = _1.ReadInt32();
+				CompleteCondition = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (ItemList_ == CommonFields.DefaultInts)
 				{
 					ItemList_ = CommonFields.TempInts;
-					ItemList_.AddEntriesFrom(_1, _repeated_ItemList_codec);
+					ItemList_.AddEntriesFrom(p1, _repeated_ItemList_codec);
 					if (ItemList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -295,11 +295,11 @@ public sealed class ConfigDataTearlessGateCollectionSeries : IMessage<ConfigData
 				}
 				else
 				{
-					ItemList_.AddEntriesFrom(_1, _repeated_ItemList_codec);
+					ItemList_.AddEntriesFrom(p1, _repeated_ItemList_codec);
 				}
 				break;
 			case 42u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

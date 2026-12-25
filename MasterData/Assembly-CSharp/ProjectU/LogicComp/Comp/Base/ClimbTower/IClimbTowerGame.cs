@@ -13,21 +13,21 @@ public interface IClimbTowerGame
 
 	ClimbTowerSingleGameInfo GetGameInfo();
 
-	ClimbTowerWayPointInitInfo GetNextFloorWayPointInitInfo(int _1);
+	ClimbTowerWayPointInitInfo GetNextFloorWayPointInitInfo(int p1);
 
 	IEnumerable<ClimbTowerWayPointInitInfo> GetNextFloorWayPointInitInfos();
 
-	void SetNextFloorWayPointInitInfos(IEnumerable<ClimbTowerWayPointInitInfo> _1);
+	void SetNextFloorWayPointInitInfos(IEnumerable<ClimbTowerWayPointInitInfo> p1);
 
-	bool SetClimbTowerWayPointInitEvent(int _1, int _1);
+	bool SetClimbTowerWayPointInitEvent(int p1, int p2);
 
-	bool CanMoveToNextWayPoint(int _1, out int _1);
+	bool CanMoveToNextWayPoint(int p1, out int p2);
 
 	IEnumerable<int> GetDeadCharIds();
 
-	void AddDeadCharIds(IEnumerable<int> _1);
+	void AddDeadCharIds(IEnumerable<int> p1);
 
-	void ReviveDeadCharId(int _1, bool _1);
+	void ReviveDeadCharId(int p1, bool p2);
 
 	IEnumerable<int> GetFormationCharIds();
 
@@ -35,29 +35,29 @@ public interface IClimbTowerGame
 
 	ClimbTowerEventInfo GetCurrEventInfo();
 
-	void SetCurrEventInfo(ClimbTowerEventInfo _1);
+	void SetCurrEventInfo(ClimbTowerEventInfo p1);
 
 	void OnCompletedWayPointEvent();
 
-	void OnBuyTreasureCardStoreItem(int _1);
+	void OnBuyTreasureCardStoreItem(int p1);
 
-	bool IsEventCompleted(int _1);
+	bool IsEventCompleted(int p1);
 
-	void OnEnterWayPoint(int _1, ClimbTowerEventInfo _1);
+	void OnEnterWayPoint(int p1, ClimbTowerEventInfo p2);
 
-	int GetGameCurrencyCount(CurrencyType _1);
+	int GetGameCurrencyCount(CurrencyType p1);
 
-	void AddGameCurrencyCount(CurrencyType _1, int _1);
+	void AddGameCurrencyCount(CurrencyType p1, int p2);
 
 	IEnumerable<KeyValuePair<int, int>> GetGameTreasureCards();
 
-	int GetGameTreasureCardCount(int _1);
+	int GetGameTreasureCardCount(int p1);
 
-	void AddGameTreasureCard(int _1);
+	void AddGameTreasureCard(int p1);
 
-	void OnAddGameTreasureCard(int _1, int _1);
+	void OnAddGameTreasureCard(int p1, int p2);
 
-	bool CanGetTreasureCard(ConfigDataClimbTowerTreasureCardInfo _1, out int _1);
+	bool CanGetTreasureCard(ConfigDataClimbTowerTreasureCardInfo p1, out int p2);
 
 	IEnumerable<int> GetNoDuplicateCompletedEventIds();
 
@@ -65,9 +65,9 @@ public interface IClimbTowerGame
 
 	IEnumerable<IStaticActor> GetStaticActors();
 
-	IStaticActor GetStaticActor(int _1);
+	IStaticActor GetStaticActor(int p1);
 
-	void AddStaticActor(IStaticActor _1);
+	void AddStaticActor(IStaticActor p1);
 
 	int GetDifficulty();
 

@@ -37,44 +37,44 @@ public class MoziRoadGotUnitUIController : UIControllerBase
 		SetButtonClickListener("m_iconBtn", OnIconBtnClick);
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(MoziBossUnitType _1, int _1)
+	public void UpdateView(MoziBossUnitType p1, int p2)
 	{
-		m_unitType = _1;
-		m_unitId = _1;
-		switch (_1)
+		m_unitType = p1;
+		m_unitId = p2;
+		switch (p1)
 		{
 		case MoziBossUnitType.MoziBossUnitType_Core:
 		{
-			ConfigDataMoziCoreUnit configDataMoziCoreUnit = ConfigDataLoader.Instance.GetConfigDataMoziCoreUnit(_1);
+			ConfigDataMoziCoreUnit configDataMoziCoreUnit = ConfigDataLoader.Instance.GetConfigDataMoziCoreUnit(p2);
 			if (configDataMoziCoreUnit != null)
 			{
 				m_iconImage.sprite = AssetUtility.GetSprite(configDataMoziCoreUnit.Icon);
-				m_nameText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziUnlockTipsInfo), ConfigDataUtils._0024MGb(configDataMoziCoreUnit.NameStrKey));
-				m_descText.text = ConfigDataUtils._0024MGb(configDataMoziCoreUnit.CoreTipsInfoStrKey);
+				m_nameText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziUnlockTipsInfo), ConfigDataUtils._0024Shb(configDataMoziCoreUnit.NameStrKey));
+				m_descText.text = ConfigDataUtils._0024Shb(configDataMoziCoreUnit.CoreTipsInfoStrKey);
 			}
 			break;
 		}
 		case MoziBossUnitType.MoziBossUnitType_Skill:
 		{
-			ConfigDataMoziSkillUnit configDataMoziSkillUnit = ConfigDataLoader.Instance.GetConfigDataMoziSkillUnit(_1);
+			ConfigDataMoziSkillUnit configDataMoziSkillUnit = ConfigDataLoader.Instance.GetConfigDataMoziSkillUnit(p2);
 			if (configDataMoziSkillUnit != null)
 			{
 				m_iconImage.sprite = AssetUtility.GetSprite(configDataMoziSkillUnit.Icon);
-				m_nameText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziUnlockTipsInfo), ConfigDataUtils._0024MGb(configDataMoziSkillUnit.NameStrKey));
-				m_descText.text = ConfigDataUtils._0024MGb(configDataMoziSkillUnit.SkillTipsInfoStrKey);
+				m_nameText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziUnlockTipsInfo), ConfigDataUtils._0024Shb(configDataMoziSkillUnit.NameStrKey));
+				m_descText.text = ConfigDataUtils._0024Shb(configDataMoziSkillUnit.SkillTipsInfoStrKey);
 			}
 			break;
 		}
 		}
 	}
 
-	private void OnIconBtnClick(UIControllerBase _1)
+	private void OnIconBtnClick(UIControllerBase p1)
 	{
 		if (m_unitType != MoziBossUnitType.MoziBossUnitType_None && m_unitId != 0)
 		{

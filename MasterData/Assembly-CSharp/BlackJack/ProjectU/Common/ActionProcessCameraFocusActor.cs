@@ -10,8 +10,8 @@ public class ActionProcessCameraFocusActor : ActionProcess
 
 	public bool m_immediatelyEnd;
 
-	public ActionProcessCameraFocusActor(int _1)
-		: base(_1)
+	public ActionProcessCameraFocusActor(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_CameraFocusActor;
 	}

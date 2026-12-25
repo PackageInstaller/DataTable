@@ -32,9 +32,9 @@ public class JiuRuProRankListItemController : RankingListItemController
 	{
 	}
 
-	public override void Init(UIControllerBase _1, bool _1 = true)
+	public override void Init(UIControllerBase p1, bool p2 = true)
 	{
-		base.Init(_1, _1);
+		base.Init(p1, p2);
 		StrongCharBtn.onClick.RemoveAllListeners();
 		m_formationButton.onClick.AddListener(OnFormationButtonClick);
 		m_charRoot.gameObject.GetOrAddComponent<EmptyImage>();
@@ -42,28 +42,28 @@ public class JiuRuProRankListItemController : RankingListItemController
 		m_charButton.onClick.AddListener(OnStrongCharBtnClick);
 	}
 
-	protected override void ShowPlayerInfoImp(UserSummary _1, RankingListType _1, int _1, string _1)
+	protected override void ShowPlayerInfoImp(UserSummary p1, RankingListType p2, int p3, string p4)
 	{
-		m_userSummary = _1;
-		base.ShowPlayerInfoImp(_1, _1, _1, _1);
+		m_userSummary = p1;
+		base.ShowPlayerInfoImp(p1, p2, p3, p4);
 		TextState.SetToUIStateExtra("RankSelf");
-		int _2 = 0;
-		int _3 = 0;
-		JiuRuProEntryInfo._0024hjb(_1, ref _2, ref _3);
-		m_difficultlyText.SetTextSafely(_2);
-		m_roundText.SetTextSafely(_3);
+		int p5 = 0;
+		int p6 = 0;
+		JiuRuProEntryInfo._0024nJb(p3, ref p5, ref p6);
+		m_difficultlyText.SetTextSafely(p5);
+		m_roundText.SetTextSafely(p6);
 	}
 
-	public override void ShowSelfInfo(RankingListType _1, RankingListInfo _1)
+	public override void ShowSelfInfo(RankingListType p1, RankingListInfo p2)
 	{
-		base.ShowSelfInfo(_1, _1);
+		base.ShowSelfInfo(p1, p2);
 		TextState.SetToUIStateExtra("RankSelf");
-		int _2 = 0;
-		int _3 = 0;
-		bool flag = RankingListUIUtil.IsMeInRank(_1);
-		JiuRuProEntryInfo._0024hjb(flag ? _1.Score : 0, ref _2, ref _3);
-		m_difficultlyText.SetTextSafely(flag ? _2.ToString() : "-");
-		m_roundText.SetTextSafely(flag ? _3.ToString() : "-");
+		int p3 = 0;
+		int p4 = 0;
+		bool flag = RankingListUIUtil.IsMeInRank(p2);
+		JiuRuProEntryInfo._0024nJb(flag ? p2.Score : 0, ref p3, ref p4);
+		m_difficultlyText.SetTextSafely(flag ? p3.ToString() : "-");
+		m_roundText.SetTextSafely(flag ? p4.ToString() : "-");
 	}
 
 	private void OnFormationButtonClick()

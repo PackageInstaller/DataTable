@@ -4,27 +4,27 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorBasicDataContainer
 {
-	int _0024PMd();
+	int _0024RNd();
 
-	void _0024qMd(int _1);
+	void _0024sNd(int p1);
 
-	void _0024RMd();
+	void _0024TNd();
 
-	void _0024sMd(int _1);
+	void _0024uNd(int p1);
 
-	void _0024SMd(int _1);
+	void _0024UNd(int p1);
 
-	HashSet<int> _0024tMd();
+	HashSet<int> _0024vNd();
 
-	void _0024TMd(int _1);
+	void _0024VNd(int p1);
 
-	void _0024uMd(int _1);
+	void _0024wNd(int p1);
 
-	HashSet<int> _0024UMd();
+	HashSet<int> _0024WNd();
 
-	CharacterInfo _0024vMd();
+	CharacterInfo _0024xNd();
 
-	void _0024QMd(int _1);
+	void _0024SNd(int p1);
 
-	void _0024rMd();
+	void _0024tNd();
 }

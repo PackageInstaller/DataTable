@@ -59,28 +59,28 @@ public class BattleResultPeakArenaLevelUIController : UIControllerBase
 		m_scoreCtrl.actionOnEnd = OnScoreEnd;
 	}
 
-	public void Ready(int _1, int _1, int _1)
+	public void Ready(int p1, int p2, int p3)
 	{
 		m_needSkipScoreProcess = false;
-		m_curGrade = _1;
-		m_curStarCount = _1;
-		m_curScore = _1;
-		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(_1);
+		m_curGrade = p1;
+		m_curStarCount = p2;
+		m_curScore = p3;
+		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(p1);
 		if (configDataPeakArenaDanInfo != null)
 		{
-			m_starGroupCtrl.Ready(_1, configDataPeakArenaDanInfo.BaselineStar);
+			m_starGroupCtrl.Ready(p2, configDataPeakArenaDanInfo.BaselineStar);
 			m_nameText.text = configDataPeakArenaDanInfo.Name;
-			SetGradeObj(_1);
+			SetGradeObj(p1);
 			RefreshScoreState(m_curGrade);
 		}
-		m_scoreCtrl.Ready(_1);
+		m_scoreCtrl.Ready(p3);
 	}
 
-	public void Play(int _1, int _1, int _1)
+	public void Play(int p1, int p2, int p3)
 	{
-		m_tarGrade = _1;
-		m_tarStarCount = _1;
-		m_tarScore = _1;
+		m_tarGrade = p1;
+		m_tarStarCount = p2;
+		m_tarScore = p3;
 		PlayInternal();
 	}
 
@@ -121,9 +121,9 @@ public class BattleResultPeakArenaLevelUIController : UIControllerBase
 		}
 	}
 
-	private void SetGradeObj(int _1)
+	private void SetGradeObj(int p1)
 	{
-		PeakArenaUtils.AttachGradeIcon(_1, m_attachRoot.transform);
+		PeakArenaUtils.AttachGradeIcon(p1, m_attachRoot.transform);
 	}
 
 	private void NotifyEnd()
@@ -134,11 +134,11 @@ public class BattleResultPeakArenaLevelUIController : UIControllerBase
 		}
 	}
 
-	private void NotifyGradeChange(int _1, int _1)
+	private void NotifyGradeChange(int p1, int p2)
 	{
 		if (actionOnGradeChange != null)
 		{
-			actionOnGradeChange(_1, _1);
+			actionOnGradeChange(p1, p2);
 		}
 	}
 
@@ -212,18 +212,18 @@ public class BattleResultPeakArenaLevelUIController : UIControllerBase
 		NotifyEnd();
 	}
 
-	private void RefreshScoreState(int _1)
+	private void RefreshScoreState(int p1)
 	{
-		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(_1);
+		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(p1);
 		if (configDataPeakArenaDanInfo != null)
 		{
-			string text = (configDataPeakArenaDanInfo.NeedShowStars() ? "Level" : "Score");
-			m_switchStateCtrl.SetToUIStateExtra(text, false, false);
+			string p2 = (configDataPeakArenaDanInfo.NeedShowStars() ? "Level" : "Score");
+			m_switchStateCtrl.SetToUIStateExtra(p2, p2: false, p3: false);
 		}
 	}
 
-	private bool NeedShowStars(int _1)
+	private bool NeedShowStars(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(_1)?.NeedShowStars() ?? false;
+		return ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(p1)?.NeedShowStars() ?? false;
 	}
 }

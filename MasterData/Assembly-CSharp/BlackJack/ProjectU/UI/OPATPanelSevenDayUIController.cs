@@ -20,36 +20,36 @@ public class OPATPanelSevenDayUIController : OPATPanelBaseUIController
 
 	public Transform m_itemGroup;
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		if (_1 == null)
+		base.UpdateInfo(p1);
+		if (p1 == null)
 		{
 			return;
 		}
 		ActivityParam activityParam = null;
-		RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
+		RepeatedField<ActivityParam> operationalActivityParms = p1._0024Fke().OperationalActivityParms;
 		for (int i = 0; i < operationalActivityParms.Count; i++)
 		{
 			if (i < m_dayItems.Length)
 			{
-				m_dayItems[i].GetComponent<OPATItemSevenDayUIController>().SetInfo(_1, operationalActivityParms.get_Item(i));
+				m_dayItems[i].GetComponent<OPATItemSevenDayUIController>().SetInfo(p1, operationalActivityParms.get_Item(i));
 			}
-			if (activityParam == null && CanGetReward(_1, operationalActivityParms.get_Item(i)))
+			if (activityParam == null && CanGetReward(p1, operationalActivityParms.get_Item(i)))
 			{
 				activityParam = operationalActivityParms.get_Item(i);
 			}
 		}
-		ActivityParam activityParam2;
+		ActivityParam p2;
 		if (m_selectMissionItem != null)
 		{
-			activityParam2 = m_selectMissionItem;
+			p2 = m_selectMissionItem;
 		}
 		else
 		{
-			activityParam2 = ((activityParam != null) ? activityParam : _1._0024QIe().OperationalActivityParms.get_Item(0));
+			p2 = ((activityParam != null) ? activityParam : p1._0024Fke().OperationalActivityParms.get_Item(0));
 		}
-		OnSelectDay(activityParam2);
+		OnSelectDay(p2);
 	}
 
 	public override void CloseInfo()
@@ -78,41 +78,41 @@ public class OPATPanelSevenDayUIController : OPATPanelBaseUIController
 		}
 	}
 
-	private void OnSelectDay(ActivityParam _1)
+	private void OnSelectDay(ActivityParam p1)
 	{
 		OPATItemSevenDayUIController itemCtrler = GetItemCtrler(m_selectMissionItem);
-		OPATItemSevenDayUIController itemCtrler2 = GetItemCtrler(_1);
+		OPATItemSevenDayUIController itemCtrler2 = GetItemCtrler(p1);
 		if (itemCtrler != null)
 		{
-			itemCtrler.SetSelect(_1: false);
+			itemCtrler.SetSelect(p1: false);
 		}
 		if (itemCtrler2 != null)
 		{
-			itemCtrler2.SetSelect(_1: true);
+			itemCtrler2.SetSelect(p1: true);
 		}
-		m_selectMissionItem = _1;
+		m_selectMissionItem = p1;
 		if (m_selectMissionItem != null)
 		{
 			OperateActivityUIUtil.SetItemGroup(m_itemGroup, ActivityInfo, m_selectMissionItem);
-			m_loginDayTxt.text = (OperateActivityUIUtil.GetMissionIndex(ActivityInfo, _1) + 1).ToString();
-			bool flag = OperateActivityUIUtil.CanMissionGetReward(ActivityInfo, _1);
-			string text;
-			if (OperateActivityUIUtil.GetMissionStatus(ActivityInfo, _1) == OperationalActivityMissionStatus.GetReward)
+			m_loginDayTxt.text = (OperateActivityUIUtil.GetMissionIndex(ActivityInfo, p1) + 1).ToString();
+			bool flag = OperateActivityUIUtil.CanMissionGetReward(ActivityInfo, p1);
+			string p2;
+			if (OperateActivityUIUtil.GetMissionStatus(ActivityInfo, p1) == OperationalActivityMissionStatus.GetReward)
 			{
-				text = "Got";
+				p2 = "Got";
 			}
 			else
 			{
-				text = (flag ? "Normal" : "Grey");
+				p2 = (flag ? "Normal" : "Grey");
 			}
 			m_getBtn.interactable = flag;
-			m_getBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(text);
+			m_getBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(p2);
 		}
 	}
 
-	private OPATItemSevenDayUIController GetItemCtrler(ActivityParam _1)
+	private OPATItemSevenDayUIController GetItemCtrler(ActivityParam p1)
 	{
-		int missionIndex = OperateActivityUIUtil.GetMissionIndex(ActivityInfo, _1);
+		int missionIndex = OperateActivityUIUtil.GetMissionIndex(ActivityInfo, p1);
 		if (missionIndex < 0 || missionIndex >= m_dayItems.Length)
 		{
 			return null;
@@ -141,9 +141,9 @@ public class OPATPanelSevenDayUIController : OPATPanelBaseUIController
 		}
 	}
 
-	private bool CanGetReward(ILBOperationalActivityBase _1, ActivityParam _1)
+	private bool CanGetReward(ILBOperationalActivityBase p1, ActivityParam p2)
 	{
-		bool flag = OperateActivityUIUtil.CanMissionGetReward(_1, _1);
-		return (OperateActivityUIUtil.GetMissionStatus(_1, _1) != OperationalActivityMissionStatus.GetReward) & flag;
+		bool flag = OperateActivityUIUtil.CanMissionGetReward(p1, p2);
+		return (OperateActivityUIUtil.GetMissionStatus(p1, p2) != OperationalActivityMissionStatus.GetReward) & flag;
 	}
 }

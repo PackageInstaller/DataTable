@@ -55,24 +55,24 @@ public class XiYouGuardChallengeItemUIController : UIControllerBase
 		m_startBattleBtn.AddClickListener(OnStartBattleBtnClick);
 	}
 
-	public void FillInfo(XiyouBossBattleInfo _1)
+	public void FillInfo(XiyouBossBattleInfo p1)
 	{
-		m_bossInfo = _1;
-		bool flag = GameStaticVar.gamePlayer._0024kFe(_1.Id);
+		m_bossInfo = p1;
+		bool flag = GameStaticVar.gamePlayer._0024UGe(p1.Id);
 		m_unlockState.SetToUIStateExtra(flag ? "Normal" : "Gray");
 		if (!flag)
 		{
-			TimeSpan timeSpan = ((GamePlayer)GameStaticVar.gamePlayer)._0024heD(_1.Id) - GameStaticVar.playerContext.GetCurrServerTime();
-			string text = string.Format(StringTableId.StringTableId_XiYouBossChallengeUnlockTip.GetString(), Mathf.CeilToInt((float)timeSpan.TotalDays));
-			m_unlockTimeTip.SetTextSafely(text);
+			TimeSpan timeSpan = ((GamePlayer)GameStaticVar.gamePlayer)._0024jfD(p1.Id) - GameStaticVar.playerContext.GetCurrServerTime();
+			string p2 = string.Format(StringTableId.StringTableId_XiYouBossChallengeUnlockTip.GetString(), Mathf.CeilToInt((float)timeSpan.TotalDays));
+			m_unlockTimeTip.SetTextSafely(p2);
 		}
-		string formatDamageNum = SoulAbyssUtility.GetFormatDamageNum(_1.DamageMax);
+		string formatDamageNum = SoulAbyssUtility.GetFormatDamageNum(p1.DamageMax);
 		m_highestDamage.SetTextSafely(formatDamageNum);
 		DamageRewardInfo damageRewardInfo = null;
 		int num = 0;
-		foreach (DamageRewardInfo damageReward in _1.BossConf.DamageRewards)
+		foreach (DamageRewardInfo damageReward in p1.BossConf.DamageRewards)
 		{
-			if (damageReward.Damage <= _1.DamageMax)
+			if (damageReward.Damage <= p1.DamageMax)
 			{
 				damageRewardInfo = damageReward;
 				num++;
@@ -80,15 +80,15 @@ public class XiYouGuardChallengeItemUIController : UIControllerBase
 			}
 			break;
 		}
-		m_damageLevelState.SetToUIStateExtra("None", true);
+		m_damageLevelState.SetToUIStateExtra("None", p2: true);
 		if (damageRewardInfo != null)
 		{
 			string rarityStateName = UIUtility.GetRarityStateName((Rarity)damageRewardInfo.Rarity);
 			m_damageLevelState.SetToUIStateExtra(rarityStateName);
 		}
-		string text2 = $"{num}/{_1.BossConf.DamageRewards.Count}";
-		m_gotRewardCount.SetTextSafely(text2);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.BossConf.ShowBossId);
+		string p3 = $"{num}/{p1.BossConf.DamageRewards.Count}";
+		m_gotRewardCount.SetTextSafely(p3);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.BossConf.ShowBossId);
 		if (configDataCharacterInfo != null)
 		{
 			m_bossName.text = configDataCharacterInfo.Name;

@@ -10,16 +10,16 @@ public class SweepInstanceBossChallengeEx : SweepInstanceBase
 {
 	private int m_levelId;
 
-	public SweepInstanceBossChallengeEx(int _1, ItemGetApproachData _1)
-		: base(_1)
+	public SweepInstanceBossChallengeEx(int p1, ItemGetApproachData p2)
+		: base(p2)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
-	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
+	protected override void SendSingleSweepNetTask(BattleResultDataCollection p1, Action<int> p2)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024ekD(m_levelId, out _2))
+		int p3 = 0;
+		if (!GameStaticVar.gamePlayer._0024glD(m_levelId, out p3))
 		{
 			return;
 		}
@@ -27,14 +27,14 @@ public class SweepInstanceBossChallengeEx : SweepInstanceBase
 		newBossChallengeSweepNetTask.EventOnStop += (Task task) =>
 		{
 			NewBossChallengeSweepNetTask newBossChallengeSweepNetTask2 = task as NewBossChallengeSweepNetTask;
-			if (newBossChallengeSweepNetTask2.Result == 0 && _1 != null)
+			if (newBossChallengeSweepNetTask2.Result == 0 && p1 != null)
 			{
-				_1.CollectFromTaskAfterReceive(newBossChallengeSweepNetTask2);
-				_1.AddGoldItem();
+				p1.CollectFromTaskAfterReceive(newBossChallengeSweepNetTask2);
+				p1.AddGoldItem();
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(newBossChallengeSweepNetTask2.Result);
+				p2(newBossChallengeSweepNetTask2.Result);
 			}
 		};
 		newBossChallengeSweepNetTask.Start();
@@ -55,19 +55,19 @@ public class SweepInstanceBossChallengeEx : SweepInstanceBase
 		}
 		if (configDataBossChallengeExEntryInfo.DailySweepTime != -1)
 		{
-			BossChallengeExEntryInfo bossChallengeExEntryInfo = GameStaticVar.gamePlayer._0024gkD(entryId);
+			BossChallengeExEntryInfo bossChallengeExEntryInfo = GameStaticVar.gamePlayer._0024ilD(entryId);
 			return configDataBossChallengeExEntryInfo.DailySweepTime - bossChallengeExEntryInfo.SweepTimes;
 		}
 		return base.GetSweepDailyLimitLeft();
 	}
 
-	public override int GetTotalEnergyNeeded(int _1)
+	public override int GetTotalEnergyNeeded(int p1)
 	{
 		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(m_levelId);
 		if (configDataBossChallengeExLevelInfo == null)
 		{
 			return int.MaxValue;
 		}
-		return configDataBossChallengeExLevelInfo.EnergySuccess * _1;
+		return configDataBossChallengeExLevelInfo.EnergySuccess * p1;
 	}
 }

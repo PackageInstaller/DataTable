@@ -15,13 +15,13 @@ public class EquipSeparatorEquipSoulReqNetTask : NetWorkTaskBase<EquipSeparatorE
 
 	public bool m_equip;
 
-	public EquipSeparatorEquipSoulReqNetTask(EquipSeparatorType _1, int _1, int _1, long _1, bool _1)
+	public EquipSeparatorEquipSoulReqNetTask(EquipSeparatorType p1, int p2, int p3, long p4, bool p5)
 	{
-		m_equipSeparatorType = _1;
-		m_charId = _1;
-		m_slotIndex = _1;
-		m_soulInstanceId = _1;
-		m_equip = _1;
+		m_equipSeparatorType = p1;
+		m_charId = p2;
+		m_slotIndex = p3;
+		m_soulInstanceId = p4;
+		m_equip = p5;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -42,9 +42,9 @@ public class EquipSeparatorEquipSoulReqNetTask : NetWorkTaskBase<EquipSeparatorE
 		return GameStaticVar.playerContext.SendEquipSeparatorEquipSoulReq(m_equipSeparatorType, m_charId, m_slotIndex, m_soulInstanceId, m_equip);
 	}
 
-	protected void OnEquipSkillAck(int _1, EquipSeparatorType _1, int _1, int _1, long _1, bool _1)
+	protected void OnEquipSkillAck(int p1, EquipSeparatorType p2, int p3, int p4, long p5, bool p6)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

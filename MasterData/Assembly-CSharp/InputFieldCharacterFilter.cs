@@ -16,13 +16,13 @@ public class InputFieldCharacterFilter : MonoBehaviour
 		}
 	}
 
-	private char CharacterFilterFunc(string _1, int _1, char _1)
+	private char CharacterFilterFunc(string p1, int p2, char p3)
 	{
-		if (Regex.IsMatch($"{_1}", "\\p{Cs}|\\u200d"))
+		if (Regex.IsMatch($"{p3}", "\\p{Cs}|\\u200d"))
 		{
 			return '\0';
 		}
-		return _1;
+		return p3;
 	}
 
 	private void OnDestroy()

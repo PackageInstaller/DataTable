@@ -13,7 +13,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BotGameChallengeSummaryUITask(string _1) : UITask(typeof(BotGameChallengeSummaryUITask).Name)
+public class BotGameChallengeSummaryUITask(string p1) : UITask(typeof(BotGameChallengeSummaryUITask).Name)
 {
 	private Action<BotGameCompeteInfo> ActionOnUpdateCompeteInfo;
 
@@ -61,15 +61,15 @@ public class BotGameChallengeSummaryUITask(string _1) : UITask(typeof(BotGameCha
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
 	[ConsoleMethod("botgamechallentgesummary", "下注玩法挑战总结", new string[] { })]
-	public static BotGameChallengeSummaryUITask StartUITask(UIIntent _1 = null, Action _1 = null)
+	public static BotGameChallengeSummaryUITask StartUITask(UIIntent p1 = null, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "BotGameChallengeSummaryUITask");
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as BotGameChallengeSummaryUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, "BotGameChallengeSummaryUITask");
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) as BotGameChallengeSummaryUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -82,9 +82,9 @@ public class BotGameChallengeSummaryUITask(string _1) : UITask(typeof(BotGameCha
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -99,23 +99,23 @@ public class BotGameChallengeSummaryUITask(string _1) : UITask(typeof(BotGameCha
 			return;
 		}
 		m_formationPosDic.Clear();
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
 		for (int i = 0; i < 8; i++)
 		{
 			m_formationPosDic.set_Item(i, (botGameGSEntryInfo.DisplayInfo.FormationPosInfos.Count > i) ? botGameGSEntryInfo.DisplayInfo.FormationPosInfos.get_Item(i).CharId : 0);
 		}
-		UserSummary showUserSummaryInfo = GameStaticVar.gamePlayer._0024gyD();
-		new BotGameRankQueryNetTask(botGameGSEntryInfo.EntryId, new List<string> { showUserSummaryInfo.UserId }).Send((BotGameRankQueryNetTask botGameRankQueryNetTask) =>
+		UserSummary showUserSummaryInfo = GameStaticVar.gamePlayer._0024izD();
+		new BotGameRankQueryNetTask(botGameGSEntryInfo.EntryId, new List<string> { showUserSummaryInfo.UserId }).Send((BotGameRankQueryNetTask p1) =>
 		{
 			new BotGameGetCompeteUserNetTask().Send((BotGameGetCompeteUserNetTask botGameGetCompeteUserNetTask) =>
 			{
 				if (botGameGetCompeteUserNetTask.Result == 0)
 				{
 					m_competeInfo = botGameGetCompeteUserNetTask.CompeteUserInfo;
-					if (botGameRankQueryNetTask.Result == 0 && botGameRankQueryNetTask != null && botGameRankQueryNetTask.UserRanks.ContainsKey(showUserSummaryInfo.UserId))
+					if (p1.Result == 0 && p1 != null && p1.UserRanks.ContainsKey(showUserSummaryInfo.UserId))
 					{
-						m_competeInfo.UserScores.set_Item(showUserSummaryInfo.UserId, botGameRankQueryNetTask.UserScores.get_Item(showUserSummaryInfo.UserId));
-						m_competeInfo.UserRanks.set_Item(showUserSummaryInfo.UserId, botGameRankQueryNetTask.UserRanks.get_Item(showUserSummaryInfo.UserId));
+						m_competeInfo.UserScores.set_Item(showUserSummaryInfo.UserId, p1.UserScores.get_Item(showUserSummaryInfo.UserId));
+						m_competeInfo.UserRanks.set_Item(showUserSummaryInfo.UserId, p1.UserRanks.get_Item(showUserSummaryInfo.UserId));
 					}
 					ActionOnUpdateCompeteInfo?.Invoke(m_competeInfo);
 				}
@@ -160,7 +160,7 @@ public class BotGameChallengeSummaryUITask(string _1) : UITask(typeof(BotGameCha
 		{
 			return;
 		}
-		GameObject gameObject = unitySceneLayer.UnitySceneRootObjs.Find((GameObject gameObject2) => gameObject2.name == "CampConfig");
+		GameObject gameObject = unitySceneLayer.UnitySceneRootObjs.Find((GameObject p1) => p1.name == "CampConfig");
 		if (!(gameObject == null))
 		{
 			m_sceneCtrl = GameObjectUtility.AddControllerToGameObject<BotGameFormationSceneController>(gameObject);
@@ -177,9 +177,9 @@ public class BotGameChallengeSummaryUITask(string _1) : UITask(typeof(BotGameCha
 		m_challengeSummaryCtrl.ShowUI(m_competeInfo, m_formationPosDic.Values.ToList());
 		if (m_competeInfo == null)
 		{
-			ActionOnUpdateCompeteInfo = (BotGameCompeteInfo botGameCompeteInfo) =>
+			ActionOnUpdateCompeteInfo = (BotGameCompeteInfo p1) =>
 			{
-				m_challengeSummaryCtrl.FillInfo(botGameCompeteInfo, m_formationPosDic.Values.ToList());
+				m_challengeSummaryCtrl.FillInfo(p1, m_formationPosDic.Values.ToList());
 			};
 		}
 	}
@@ -205,17 +205,17 @@ public class BotGameChallengeSummaryUITask(string _1) : UITask(typeof(BotGameCha
 		});
 	}
 
-	private void OnRecorderBtnClick(string _1)
+	private void OnRecorderBtnClick(string p1)
 	{
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildArenaBattleShared), () =>
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildArenaBattleShared), () =>
 		{
-			GetReportId(_1, (ulong num) =>
+			GetReportId(p1, (ulong p2) =>
 			{
-				new BotGameBattleRecordReqNetTask(num).Send((BotGameBattleRecordReqNetTask botGameBattleRecordReqNetTask) =>
+				new BotGameBattleRecordReqNetTask(p2).Send((BotGameBattleRecordReqNetTask botGameBattleRecordReqNetTask) =>
 				{
 					if (botGameBattleRecordReqNetTask.Result == 0)
 					{
-						BotGameUtility.PlayBackReport(botGameBattleRecordReqNetTask.Record, false);
+						BotGameUtility.PlayBackReport(botGameBattleRecordReqNetTask.Record, p2: false);
 						BattleStaticVar.PreIntent = CurrentIntent;
 					}
 				});
@@ -223,28 +223,28 @@ public class BotGameChallengeSummaryUITask(string _1) : UITask(typeof(BotGameCha
 		}, null);
 	}
 
-	private void GetReportId(string _1, Action<ulong> _1)
+	private void GetReportId(string p1, Action<ulong> p2)
 	{
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
-		if (_1 == GameStaticVar.gamePlayer._0024ojD())
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
+		if (p1 == GameStaticVar.gamePlayer._0024qkD())
 		{
-			_1?.Invoke(botGameGSEntryInfo.HisReportId);
+			p2?.Invoke(botGameGSEntryInfo.HisReportId);
 			return;
 		}
 		List<string> list = new List<string>();
-		list.Add(_1);
+		list.Add(p1);
 		new BotGameGetPlayerInfoNetTask(list).Send((BotGameGetPlayerInfoNetTask botGameGetPlayerInfoNetTask) =>
 		{
-			if (botGameGetPlayerInfoNetTask.Result == 0 && botGameGetPlayerInfoNetTask.UserReportIds.TryGetValue(_1, out var value))
+			if (botGameGetPlayerInfoNetTask.Result == 0 && botGameGetPlayerInfoNetTask.UserReportIds.TryGetValue(p1, out var value))
 			{
-				_1?.Invoke(value);
+				p2?.Invoke(value);
 			}
 		});
 	}
 
-	private void OnRankItemClick(UserSummary _1)
+	private void OnRankItemClick(UserSummary p1)
 	{
-		BotGameRecordFormationUITask.StartUITask(CurrentIntent, _1, (bool flag) =>
+		BotGameRecordFormationUITask.StartUITask(CurrentIntent, p1, (bool flag) =>
 		{
 			if (flag)
 			{
@@ -257,12 +257,12 @@ public class BotGameChallengeSummaryUITask(string _1) : UITask(typeof(BotGameCha
 	{
 		MessageBox.Show(StringTableId.StringTableId_BotGameReBattleTip1, () =>
 		{
-			new BotGameReBattleStartNetTask().Send((BotGameReBattleStartNetTask botGameReBattleStartNetTask) =>
+			new BotGameReBattleStartNetTask().Send((BotGameReBattleStartNetTask p1) =>
 			{
-				if (botGameReBattleStartNetTask.Result == 0)
+				if (p1.Result == 0)
 				{
-					int num = GameStaticVar.gamePlayer._0024RkD();
-					ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(num);
+					int p2 = GameStaticVar.gamePlayer._0024TlD();
+					ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(p2);
 					Singleton<BattleManager>.Instance.StartBattle(configDataBotGameEntryInfo.RewardBattleSceneId);
 					BattleStaticVar.PreIntent = CurrentIntent;
 				}

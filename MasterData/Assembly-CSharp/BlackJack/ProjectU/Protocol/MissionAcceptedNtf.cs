@@ -44,11 +44,11 @@ public sealed class MissionAcceptedNtf : IMessage<MissionAcceptedNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public MissionAcceptedNtf(MissionAcceptedNtf _1)
+	public MissionAcceptedNtf(MissionAcceptedNtf p1)
 		: this()
 	{
-		mission_ = ((_1.mission_ != null) ? _1.mission_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		mission_ = ((p1.mission_ != null) ? p1.mission_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class MissionAcceptedNtf : IMessage<MissionAcceptedNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as MissionAcceptedNtf);
+		return Equals(p1 as MissionAcceptedNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(MissionAcceptedNtf _1)
+	public bool Equals(MissionAcceptedNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(mission, _1.mission))
+		if (!object.Equals(mission, p1.mission))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class MissionAcceptedNtf : IMessage<MissionAcceptedNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (mission_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(mission);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(mission);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class MissionAcceptedNtf : IMessage<MissionAcceptedNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(MissionAcceptedNtf _1)
+	public void MergeFrom(MissionAcceptedNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.mission_ != null)
+		if (p1.mission_ != null)
 		{
 			if (mission_ == null)
 			{
 				mission_ = new ProProcessingMissionInfo();
 			}
-			mission.MergeFrom(_1.mission);
+			mission.MergeFrom(p1.mission);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (mission_ == null)
 			{
 				mission_ = new ProProcessingMissionInfo();
 			}
-			_1.ReadMessage(mission_);
+			p1.ReadMessage(mission_);
 		}
 	}
 }

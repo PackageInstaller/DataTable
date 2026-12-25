@@ -5,128 +5,128 @@ using ProjectU.LogicBase.Utility;
 
 namespace BlackJack.ProjectU.Common;
 
-public abstract class ActorBufPassiveMoveBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufTriggerable(_1, _1, _1, _1)
+public abstract class ActorBufPassiveMoveBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufTriggerable(p1, p2, p3, p4)
 {
-	private readonly List<BattleActorBase> _0024PI = new List<BattleActorBase>();
+	private readonly List<BattleActorBase> _0024qI = new List<BattleActorBase>();
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		_0024Dq();
+		_0024eq();
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		_0024XP();
-		_0024YP();
+		_0024yP();
 		_0024zP();
+		_0024ZP();
 	}
 
-	private void _0024XP()
+	private void _0024yP()
 	{
-		if (_0024EmC() != PositveMoveType.PositveMoveType_None)
+		if (_0024cnC() != PositveMoveType.PositveMoveType_None)
 		{
-			if (_0024EmC() == PositveMoveType.PositveMoveType_TeleportToRandomFriendInRange)
+			if (_0024cnC() == PositveMoveType.PositveMoveType_TeleportToRandomFriendInRange)
 			{
-				_0024yP(_0024El(), m_owner);
+				_0024YP(_0024El(), m_owner);
 				return;
 			}
-			ActorSkillBase activeSkill = _0024El()._0024Udd().ActiveSkill;
-			_0024cq(_0024El(), _0024EmC(), _0024fmC(), activeSkill._0024pCA(), m_owner, activeSkill);
+			ActorSkillBase activeSkill = _0024El()._0024Wed().ActiveSkill;
+			_0024Cq(_0024El(), _0024cnC(), _0024CnC(), activeSkill._0024uCA(), m_owner, activeSkill);
 		}
 	}
 
-	private void _0024yP(IBattleActorEnv _1, BattleActorChar _1)
+	private void _0024YP(IBattleActorEnv p1, BattleActorChar p2)
 	{
-		List<BattleActorChar> _2 = new List<BattleActorChar>();
-		BattleActorCollector._0024Tcb(_1, _1, _0024fmC(), _1: false, ref _2);
-		_2.RemoveAll((BattleActorChar battleActorChar2) => !BattleTeamTypeRelationship._0024hyA(_1, battleActorChar2));
-		int index = _1._0024Pfd(_2.Count);
-		BattleActorChar battleActorChar = _2.get_Item(index);
-		BattlePassiveMoveHelper._0024ACb(_1, _1, battleActorChar);
-	}
-
-	private void _0024YP()
-	{
-		if (_0024uKC() != PassiveMoveType.PassiveMoveType_None && _0024PI.Count != 0)
-		{
-			_0024ZP(_0024El(), m_owner, _0024eq(), _0024uKC(), _0024emC());
-		}
-	}
-
-	protected override bool _0024jkC()
-	{
-		if (_0024PI.Count == 1)
-		{
-			BattleActorBase battleActorBase = _0024PI.get_Item(0);
-			if (battleActorBase._0024MFC() && !_0024GmC())
-			{
-				return false;
-			}
-			if (!_0024DmC() && battleActorBase == _0024El()._0024Jfd())
-			{
-				return false;
-			}
-		}
-		return _0024PI.Count > 0;
-	}
-
-	protected virtual bool _0024DmC()
-	{
-		return false;
+		List<BattleActorChar> p3 = new List<BattleActorChar>();
+		BattleActorCollector._0024YCb(p1, p2, _0024CnC(), p4: false, ref p3);
+		p3.RemoveAll((BattleActorChar p5) => !BattleTeamTypeRelationship._0024bYA(p2, p5));
+		int index = p1._0024Rgd(p3.Count);
+		BattleActorChar p4 = p3.get_Item(index);
+		BattlePassiveMoveHelper._0024Fdb(p1, p2, p4);
 	}
 
 	private void _0024zP()
 	{
-		if (_0024PI.Count != 0)
+		if (_0024RLC() != PassiveMoveType.PassiveMoveType_None && _0024qI.Count != 0)
 		{
-			_0024dq(_0024El(), m_owner, _0024PI.get_Item(0) as BattleActorChar);
+			_0024aq(_0024El(), m_owner, _0024Eq(), _0024RLC(), _0024BnC());
 		}
 	}
 
-	protected void _0024ZP(IBattleActorEnv _1, BattleActorChar _1, IEnumerable<BattleActorChar> _1, PassiveMoveType _1, int _1)
+	protected override bool _0024GlC()
 	{
-		if (_1._0024MFC() && IsBreakWhenOwnerIsDead)
+		if (_0024qI.Count == 1)
+		{
+			BattleActorBase battleActorBase = _0024qI.get_Item(0);
+			if (battleActorBase._0024iGC() && !_0024enC())
+			{
+				return false;
+			}
+			if (!_0024bnC() && battleActorBase == _0024El()._0024Lgd())
+			{
+				return false;
+			}
+		}
+		return _0024qI.Count > 0;
+	}
+
+	protected virtual bool _0024bnC()
+	{
+		return false;
+	}
+
+	private void _0024ZP()
+	{
+		if (_0024qI.Count != 0)
+		{
+			_0024Dq(_0024El(), m_owner, _0024qI.get_Item(0) as BattleActorChar);
+		}
+	}
+
+	protected void _0024aq(IBattleActorEnv p1, BattleActorChar p2, IEnumerable<BattleActorChar> p3, PassiveMoveType p4, int p5)
+	{
+		if (p2._0024iGC() && IsBreakWhenOwnerIsDead)
 		{
 			return;
 		}
-		switch (_1)
+		switch (p4)
 		{
 		case PassiveMoveType.PassiveMoveType_PushByRemainedDistance:
 		{
-			ActorSkillBase activeSkill = _1._0024Udd().ActiveSkill;
-			if (activeSkill != null && activeSkill._0024ysC() == _1)
+			ActorSkillBase activeSkill = p1._0024Wed().ActiveSkill;
+			if (activeSkill != null && activeSkill._0024WtC() == p2)
 			{
-				ConfigDataSkillRangeInfo skillRangeInfoBySkillFormType = SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(activeSkill._0024dEA());
+				ConfigDataSkillRangeInfo skillRangeInfoBySkillFormType = SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(activeSkill._0024HEA());
 				if (skillRangeInfoBySkillFormType != null && skillRangeInfoBySkillFormType.MaxSelectRange > 0)
 				{
-					BattlePassiveMoveHelper._0024QCb(_1, _1, _1, _1, skillRangeInfoBySkillFormType.MaxSelectRange, _0024UKC(), null, null, this, _1: true, _0024hmC());
+					BattlePassiveMoveHelper._0024Vdb(p1, p2, p3, p4, skillRangeInfoBySkillFormType.MaxSelectRange, _0024sLC(), null, null, this, p10: true, _0024EnC());
 				}
 			}
 			break;
 		}
 		case PassiveMoveType.PassiveMoveType_Push:
 		case PassiveMoveType.PassiveMoveType_Draw:
-			BattlePassiveMoveHelper._0024QCb(_1, _1, _1, _1, _1, _0024UKC(), null, null, this, _1: true, _0024hmC());
+			BattlePassiveMoveHelper._0024Vdb(p1, p2, p3, p4, p5, _0024sLC(), null, null, this, p10: true, _0024EnC());
 			break;
 		case PassiveMoveType.PassiveMoveType_AttractNearby:
 		{
-			foreach (BattleActorChar item in _1)
+			foreach (BattleActorChar item in p3)
 			{
-				if (item._0024lIC() && !item._0024MFC())
+				if (item._0024hJC() && !item._0024iGC())
 				{
-					Grid2D? grid2D = _0024aq(_1, _1, item, _1, _1, out var _2, out var _3);
+					Grid2D? grid2D = _0024Aq(p1, p2, item, p4, p5, out var p6, out var p7);
 					if (grid2D.HasValue)
 					{
-						_1._0024Aab(item, grid2D.Value, _1: false, 0, 0);
-						_1._0024IiC(item);
+						p2._0024fAb(item, grid2D.Value, p4: false, 0, 0);
+						p2._0024EjC(item);
 					}
-					if (_0024UKC().HasValue & _2)
+					if (_0024sLC().HasValue & p6)
 					{
-						item._0024EGC(_0024UKC().GetValueOrDefault(), 1, -1, BufSrcType.BuffApply, _1, null, null, this);
+						item._0024AHC(_0024sLC().GetValueOrDefault(), 1, -1, BufSrcType.BuffApply, p2, null, null, this);
 					}
-					if (_0024hmC().HasValue & _3)
+					if (_0024EnC().HasValue & p7)
 					{
-						item._0024EGC(_0024hmC().GetValueOrDefault(), 1, -1, BufSrcType.BuffApply, _1, null, null, this);
+						item._0024AHC(_0024EnC().GetValueOrDefault(), 1, -1, BufSrcType.BuffApply, p2, null, null, this);
 					}
 				}
 			}
@@ -135,116 +135,116 @@ public abstract class ActorBufPassiveMoveBase(int _1, ConfigDataActorBufInfo _1,
 		case PassiveMoveType.PassiveMoveType_RepulseDirectionShift:
 		case PassiveMoveType.PassiveMoveType_AttractDirectionShift:
 		case PassiveMoveType.PassiveMoveType_ReverseDirectionRepulseShift:
-			BattlePassiveMoveHelper._0024wCb(_1, _1, _1, _1, _1, null, null, null, this);
+			BattlePassiveMoveHelper._0024bDb(p1, p2, p3, p4, p5, null, null, null, this);
 			break;
 		}
 	}
 
-	public Grid2D? _0024aq(IBattleActorEnv _1, BattleActorChar _1, BattleActorChar _1, PassiveMoveType _1, int _1, out bool _1, out bool _1)
+	public Grid2D? _0024Aq(IBattleActorEnv p1, BattleActorChar p2, BattleActorChar p3, PassiveMoveType p4, int p5, out bool p6, out bool p7)
 	{
-		_1 = false;
-		_1 = false;
+		p6 = false;
+		p7 = false;
 		Grid2D? grid2D = null;
-		if (_1 == _1._0024Jfd())
+		if (p3 == p1._0024Lgd())
 		{
 			return null;
 		}
-		Grid2D grid2D2 = _1._0024lFC();
-		switch (_1)
+		Grid2D grid2D2 = p3._0024GGC();
+		switch (p4)
 		{
 		case PassiveMoveType.PassiveMoveType_Push:
-			grid2D = _0024Aq(_1, _1, _1, _1, out _1, out _1);
+			grid2D = _0024bq(p1, p2, p3, p5, out p6, out p7);
 			break;
 		case PassiveMoveType.PassiveMoveType_Draw:
-			grid2D = _0024bq(_1, _1, _1, _1, out _1, out _1);
+			grid2D = _0024Bq(p1, p2, p3, p5, out p6, out p7);
 			break;
 		case PassiveMoveType.PassiveMoveType_AttractNearby:
-			grid2D = _0024Bq(_1, _1, _1);
+			grid2D = _0024cq(p1, p2, p3);
 			break;
 		}
 		if (grid2D.HasValue)
 		{
 			Grid2D? grid2D3 = grid2D;
-			Grid2D grid2D4 = grid2D2;
-			if (!grid2D3.HasValue || (grid2D3.HasValue && Grid2D._0024Bfb(grid2D3.GetValueOrDefault(), grid2D4)))
+			Grid2D p8 = grid2D2;
+			if (!grid2D3.HasValue || (grid2D3.HasValue && Grid2D._0024HFb(grid2D3.GetValueOrDefault(), p8)))
 			{
-				BattlePassiveMoveHelper._0024ECb(_1, _1, grid2D.Value);
+				BattlePassiveMoveHelper._0024Jdb(p1, p3, grid2D.Value);
 			}
 		}
 		return grid2D;
 	}
 
-	public Grid2D? _0024Aq(IBattleActorEnv _1, BattleActorChar _1, BattleActorChar _1, int _1, out bool _1, out bool _1)
+	public Grid2D? _0024bq(IBattleActorEnv p1, BattleActorChar p2, BattleActorChar p3, int p4, out bool p5, out bool p6)
 	{
-		_1 = false;
-		_1 = false;
-		if (_1._0024bGC(FightLogicFlag.FightLogicFlag_PassiveMoveImmune))
+		p5 = false;
+		p6 = false;
+		if (p3._0024xhC(FightLogicFlag.FightLogicFlag_PassiveMoveImmune))
 		{
-			_1 = true;
+			p6 = true;
 			return null;
 		}
-		if (_1._0024lFC().m_x != _1._0024lFC().m_x && _1._0024lFC().m_y != _1._0024lFC().m_y)
+		if (p2._0024GGC().m_x != p3._0024GGC().m_x && p2._0024GGC().m_y != p3._0024GGC().m_y)
 		{
 			return null;
 		}
 		Grid2D? result = null;
 		List<Grid2D> list = new List<Grid2D>();
 		List<BattleGrid> list2 = new List<BattleGrid>();
-		if (_1._0024lFC().m_x == _1._0024lFC().m_x)
+		if (p2._0024GGC().m_x == p3._0024GGC().m_x)
 		{
-			BattleDir battleDir = ((_1._0024lFC().m_y <= _1._0024lFC().m_y) ? BattleDir.BattleDir_Down : BattleDir.BattleDir_Up);
+			BattleDir battleDir = ((p2._0024GGC().m_y <= p3._0024GGC().m_y) ? BattleDir.BattleDir_Down : BattleDir.BattleDir_Up);
 			bool flag = battleDir != BattleDir.BattleDir_Up;
-			for (int i = 1; i <= _1; i++)
+			for (int i = 1; i <= p4; i++)
 			{
 				if (flag)
 				{
-					Grid2D item = new Grid2D(_1._0024lFC().m_x, _1._0024lFC().m_y + i);
+					Grid2D item = new Grid2D(p3._0024GGC().m_x, p3._0024GGC().m_y + i);
 					list.Add(item);
 				}
 				else
 				{
-					Grid2D item2 = new Grid2D(_1._0024lFC().m_x, _1._0024lFC().m_y - i);
+					Grid2D item2 = new Grid2D(p3._0024GGC().m_x, p3._0024GGC().m_y - i);
 					list.Add(item2);
 				}
 			}
 		}
 		else
 		{
-			BattleDir battleDir = ((_1._0024lFC().m_x > _1._0024lFC().m_x) ? BattleDir.BattleDir_Right : BattleDir.BattleDir_Left);
+			BattleDir battleDir = ((p2._0024GGC().m_x > p3._0024GGC().m_x) ? BattleDir.BattleDir_Right : BattleDir.BattleDir_Left);
 			bool flag2 = battleDir != BattleDir.BattleDir_Right;
-			for (int j = 1; j <= _1; j++)
+			for (int j = 1; j <= p4; j++)
 			{
 				if (flag2)
 				{
-					Grid2D item3 = new Grid2D(_1._0024lFC().m_x + j, _1._0024lFC().m_y);
+					Grid2D item3 = new Grid2D(p3._0024GGC().m_x + j, p3._0024GGC().m_y);
 					list.Add(item3);
 				}
 				else
 				{
-					Grid2D item4 = new Grid2D(_1._0024lFC().m_x - j, _1._0024lFC().m_y);
+					Grid2D item4 = new Grid2D(p3._0024GGC().m_x - j, p3._0024GGC().m_y);
 					list.Add(item4);
 				}
 			}
 		}
-		BattleGrid item5 = _1._0024SFC();
+		BattleGrid item5 = p3._0024oGC();
 		list2.Add(item5);
 		foreach (Grid2D item6 in list)
 		{
-			BattleGrid battleGrid = _1._0024tEd(item6);
+			BattleGrid battleGrid = p1._0024vFd(item6);
 			if (battleGrid == null)
 			{
-				_1 = true;
+				p5 = true;
 				break;
 			}
 			BattleActorChar battleActorChar = battleGrid._0024JH();
-			if (battleActorChar != null && !battleActorChar._0024MFC() && !battleActorChar._0024ojC())
+			if (battleActorChar != null && !battleActorChar._0024iGC() && !battleActorChar._0024kkC())
 			{
-				_1 = true;
+				p5 = true;
 				break;
 			}
-			if (!battleGrid._0024FH(_1))
+			if (!battleGrid._0024FH(p3))
 			{
-				_1 = true;
+				p5 = true;
 				break;
 			}
 			list2.Add(battleGrid);
@@ -252,85 +252,85 @@ public abstract class ActorBufPassiveMoveBase(int _1, ConfigDataActorBufInfo _1,
 		}
 		if (result.HasValue)
 		{
-			((IBattleActorCompOwner)_1)._0024qsC()._0024Gfd(_1, list2);
-			_1._0024uFC();
-			_1._0024vFC();
-			_1._0024UFC();
+			((IBattleActorCompOwner)p3)._0024OtC()._0024Igd(p3, list2);
+			p3._0024PGC();
+			p3._0024QGC();
+			p3._0024qGC();
 		}
 		return result;
 	}
 
-	public Grid2D? _0024bq(IBattleActorEnv _1, BattleActorChar _1, BattleActorChar _1, int _1, out bool _1, out bool _1)
+	public Grid2D? _0024Bq(IBattleActorEnv p1, BattleActorChar p2, BattleActorChar p3, int p4, out bool p5, out bool p6)
 	{
-		_1 = false;
-		_1 = false;
-		if (_1._0024bGC(FightLogicFlag.FightLogicFlag_PassiveMoveImmune))
+		p5 = false;
+		p6 = false;
+		if (p3._0024xhC(FightLogicFlag.FightLogicFlag_PassiveMoveImmune))
 		{
-			_1 = true;
+			p6 = true;
 			return null;
 		}
-		if (_1._0024lFC().m_x != _1._0024lFC().m_x && _1._0024lFC().m_y != _1._0024lFC().m_y)
+		if (p2._0024GGC().m_x != p3._0024GGC().m_x && p2._0024GGC().m_y != p3._0024GGC().m_y)
 		{
 			return null;
 		}
 		Grid2D? result = null;
 		List<Grid2D> list = new List<Grid2D>();
 		List<BattleGrid> list2 = new List<BattleGrid>();
-		if (_1._0024lFC().m_x == _1._0024lFC().m_x)
+		if (p2._0024GGC().m_x == p3._0024GGC().m_x)
 		{
-			BattleDir battleDir = ((_1._0024lFC().m_y <= _1._0024lFC().m_y) ? BattleDir.BattleDir_Down : BattleDir.BattleDir_Up);
+			BattleDir battleDir = ((p2._0024GGC().m_y <= p3._0024GGC().m_y) ? BattleDir.BattleDir_Down : BattleDir.BattleDir_Up);
 			bool flag = battleDir == BattleDir.BattleDir_Up;
-			for (int i = 1; i <= _1; i++)
+			for (int i = 1; i <= p4; i++)
 			{
 				if (flag)
 				{
-					Grid2D item = new Grid2D(_1._0024lFC().m_x, _1._0024lFC().m_y + i);
+					Grid2D item = new Grid2D(p3._0024GGC().m_x, p3._0024GGC().m_y + i);
 					list.Add(item);
 				}
 				else
 				{
-					Grid2D item2 = new Grid2D(_1._0024lFC().m_x, _1._0024lFC().m_y - i);
+					Grid2D item2 = new Grid2D(p3._0024GGC().m_x, p3._0024GGC().m_y - i);
 					list.Add(item2);
 				}
 			}
 		}
 		else
 		{
-			BattleDir battleDir = ((_1._0024lFC().m_x > _1._0024lFC().m_x) ? BattleDir.BattleDir_Right : BattleDir.BattleDir_Left);
+			BattleDir battleDir = ((p2._0024GGC().m_x > p3._0024GGC().m_x) ? BattleDir.BattleDir_Right : BattleDir.BattleDir_Left);
 			bool flag2 = battleDir == BattleDir.BattleDir_Right;
-			for (int j = 1; j <= _1; j++)
+			for (int j = 1; j <= p4; j++)
 			{
 				if (flag2)
 				{
-					Grid2D item3 = new Grid2D(_1._0024lFC().m_x + j, _1._0024lFC().m_y);
+					Grid2D item3 = new Grid2D(p3._0024GGC().m_x + j, p3._0024GGC().m_y);
 					list.Add(item3);
 				}
 				else
 				{
-					Grid2D item4 = new Grid2D(_1._0024lFC().m_x - j, _1._0024lFC().m_y);
+					Grid2D item4 = new Grid2D(p3._0024GGC().m_x - j, p3._0024GGC().m_y);
 					list.Add(item4);
 				}
 			}
 		}
-		BattleGrid item5 = _1._0024SFC();
+		BattleGrid item5 = p3._0024oGC();
 		list2.Add(item5);
 		foreach (Grid2D item6 in list)
 		{
-			BattleGrid battleGrid = _1._0024tEd(item6);
+			BattleGrid battleGrid = p1._0024vFd(item6);
 			if (battleGrid == null)
 			{
-				_1 = true;
+				p5 = true;
 				break;
 			}
 			BattleActorChar battleActorChar = battleGrid._0024JH();
-			if (battleActorChar != null && !battleActorChar._0024MFC() && !battleActorChar._0024ojC())
+			if (battleActorChar != null && !battleActorChar._0024iGC() && !battleActorChar._0024kkC())
 			{
-				_1 = true;
+				p5 = true;
 				break;
 			}
-			if (!battleGrid._0024FH(_1))
+			if (!battleGrid._0024FH(p3))
 			{
-				_1 = true;
+				p5 = true;
 				break;
 			}
 			list2.Add(battleGrid);
@@ -338,72 +338,72 @@ public abstract class ActorBufPassiveMoveBase(int _1, ConfigDataActorBufInfo _1,
 		}
 		if (result.HasValue)
 		{
-			((IBattleActorCompOwner)_1)._0024qsC()._0024Gfd(_1, list2);
-			_1._0024uFC();
-			_1._0024vFC();
-			_1._0024UFC();
+			((IBattleActorCompOwner)p3)._0024OtC()._0024Igd(p3, list2);
+			p3._0024PGC();
+			p3._0024QGC();
+			p3._0024qGC();
 		}
 		return result;
 	}
 
-	public Grid2D? _0024Bq(IBattleActorEnv _1, BattleActorChar _1, BattleActorChar _1)
+	public Grid2D? _0024cq(IBattleActorEnv p1, BattleActorChar p2, BattleActorChar p3)
 	{
-		if (_1._0024bGC(FightLogicFlag.FightLogicFlag_BanTeleportNegative))
+		if (p3._0024xhC(FightLogicFlag.FightLogicFlag_BanTeleportNegative))
 		{
 			return null;
 		}
-		if (!BattleTeamTypeRelationship._0024hyA(_1, _1) && _1._0024bGC(FightLogicFlag.FightLogicFlag_BanEnemyTeleport))
+		if (!BattleTeamTypeRelationship._0024bYA(p2, p3) && p3._0024xhC(FightLogicFlag.FightLogicFlag_BanEnemyTeleport))
 		{
 			return null;
 		}
-		BattleGrid[,] array = _1._0024idd();
-		Grid2D grid2D = _1._0024lFC();
-		Grid2D? result = GridUtility._0024Ef(array, grid2D, (BattleGrid battleGrid) => _1._0024NI(battleGrid), _1._0024lFC());
+		BattleGrid[,] p4 = p1._0024ked();
+		Grid2D p5 = p2._0024GGC();
+		Grid2D? result = GridUtility._0024Ef(p4, p5, (BattleGrid p6) => p3._0024NI(p6), p2._0024GGC());
 		if (result.HasValue)
 		{
-			ActorSkillBase currentContextSkill = _1._0024Udd().CurrentContextSkill;
+			ActorSkillBase currentContextSkill = p1._0024Wed().CurrentContextSkill;
 			if (currentContextSkill != null)
 			{
-				_1._0024fed(_1, result.Value);
-				currentContextSkill._0024IeA(_1);
+				p1._0024hfd(p3, result.Value);
+				currentContextSkill._0024neA(p3);
 			}
 			else
 			{
-				_1._0024fed(_1, result.Value, null, _1: true);
+				p1._0024hfd(p3, result.Value, null, p4: true);
 			}
 		}
 		return result;
 	}
 
-	protected void _0024cq(IBattleActorEnv _1, PositveMoveType _1, int _1, bool _1, BattleActorChar _1, ActorSkillBase _1)
+	protected void _0024Cq(IBattleActorEnv p1, PositveMoveType p2, int p3, bool p4, BattleActorChar p5, ActorSkillBase p6)
 	{
-		if (_1._0024MFC())
+		if (p5._0024iGC())
 		{
 			return;
 		}
-		BattleGrid battleGrid = _1._0024yeA();
-		List<BattleGrid> list = _1._0024aEA();
+		BattleGrid battleGrid = p6._0024CEA();
+		List<BattleGrid> list = p6._0024EEA();
 		BattleGrid battleGrid2 = null;
-		switch (_1)
+		switch (p2)
 		{
 		case PositveMoveType.PositveMoveType_TeleportToFar:
-			BattlePassiveMoveHelper._0024WCb(_1, _1, _1, _1, false);
+			BattlePassiveMoveHelper._0024BDb(p1, p5, p6, p4, p5: false);
 			break;
 		case PositveMoveType.PositveMoveType_TeleportToFarWithSelect:
-			BattlePassiveMoveHelper._0024Cdb(_1, _1, _1);
+			BattlePassiveMoveHelper._0024iDb(p1, p5, p6);
 			break;
 		case PositveMoveType.PositveMoveType_MoveToFar:
 		{
-			if (!_1)
+			if (!p4)
 			{
 				break;
 			}
-			Grid2D grid2D = Grid2D._0024Efb(battleGrid._0024DH(), m_owner._0024lFC());
+			Grid2D grid2D = Grid2D._0024KFb(battleGrid._0024DH(), m_owner._0024GGC());
 			int num = int.MaxValue;
 			BattleGrid battleGrid3 = null;
 			for (int i = 0; i < list.Count; i++)
 			{
-				Grid2D grid2D2 = Grid2D._0024Efb(list.get_Item(i)._0024DH(), m_owner._0024lFC());
+				Grid2D grid2D2 = Grid2D._0024KFb(list.get_Item(i)._0024DH(), m_owner._0024GGC());
 				if (grid2D.m_x == 0)
 				{
 					if (grid2D2.m_x != 0 || grid2D.m_y * grid2D2.m_y <= 0)
@@ -415,7 +415,7 @@ public abstract class ActorBufPassiveMoveBase(int _1, ConfigDataActorBufInfo _1,
 				{
 					continue;
 				}
-				if (!list.get_Item(i)._0024FH(_1))
+				if (!list.get_Item(i)._0024FH(p5))
 				{
 					int num2 = Math.Abs(grid2D2.m_y) + Math.Abs(grid2D2.m_x);
 					if (num2 < num)
@@ -429,39 +429,39 @@ public abstract class ActorBufPassiveMoveBase(int _1, ConfigDataActorBufInfo _1,
 			{
 				break;
 			}
-			Grid2D grid2D3 = Grid2D._0024Efb(battleGrid3._0024DH(), _1._0024lFC());
+			Grid2D grid2D3 = Grid2D._0024KFb(battleGrid3._0024DH(), p5._0024GGC());
 			if (grid2D.m_x == 0)
 			{
 				if (grid2D.m_y > 0 && grid2D3.m_y > 1)
 				{
-					battleGrid2 = _1._0024jzc(_1._0024lFC().m_x, _1._0024lFC().m_y + grid2D3.m_y - 1);
+					battleGrid2 = p1._0024eaC(p5._0024GGC().m_x, p5._0024GGC().m_y + grid2D3.m_y - 1);
 				}
 				else if (grid2D.m_y < 0 && grid2D3.m_y < -1)
 				{
-					battleGrid2 = _1._0024jzc(_1._0024lFC().m_x, _1._0024lFC().m_y + grid2D3.m_y + 1);
+					battleGrid2 = p1._0024eaC(p5._0024GGC().m_x, p5._0024GGC().m_y + grid2D3.m_y + 1);
 				}
 			}
 			else if (grid2D.m_y == 0)
 			{
 				if (grid2D.m_x > 0 && grid2D3.m_x > 1)
 				{
-					battleGrid2 = _1._0024jzc(_1._0024lFC().m_x + grid2D3.m_x - 1, _1._0024lFC().m_y);
+					battleGrid2 = p1._0024eaC(p5._0024GGC().m_x + grid2D3.m_x - 1, p5._0024GGC().m_y);
 				}
 				else if (grid2D.m_x < 0 && grid2D3.m_x < -1)
 				{
-					battleGrid2 = _1._0024jzc(_1._0024lFC().m_x + grid2D3.m_x + 1, _1._0024lFC().m_y);
+					battleGrid2 = p1._0024eaC(p5._0024GGC().m_x + grid2D3.m_x + 1, p5._0024GGC().m_y);
 				}
 			}
 			if (battleGrid2 != null)
 			{
-				_1._0024fed(_1, battleGrid2._0024DH());
-				_1._0024XZA(_1, battleGrid2._0024DH(), _1: true, 0, 0);
-				_1._0024IiC(_1);
+				p1._0024hfd(p5, battleGrid2._0024DH());
+				p5._0024cAb(p5, battleGrid2._0024DH(), p4: true, 0, 0);
+				p5._0024EjC(p5);
 			}
 			break;
 		}
 		case PositveMoveType.PositveMoveType_ReversePush:
-			_0024Cq(_1, _1);
+			_0024dq(p3, p6);
 			break;
 		case PositveMoveType.PositveMoveType_TeleportToRandomFriendInRange:
 		case PositveMoveType.PositveMoveType_TeleportToSelectGrid:
@@ -469,38 +469,38 @@ public abstract class ActorBufPassiveMoveBase(int _1, ConfigDataActorBufInfo _1,
 		}
 	}
 
-	protected void _0024Cq(int _1, ActorSkillBase _1)
+	protected void _0024dq(int p1, ActorSkillBase p2)
 	{
-		if (_0024PI.Count == 0)
+		if (_0024qI.Count == 0)
 		{
 			return;
 		}
-		BattleActorChar battleActorChar = _0024PI.get_Item(0) as BattleActorChar;
-		if (_0024DmC() && battleActorChar == _0024El()._0024Jfd())
+		BattleActorChar battleActorChar = _0024qI.get_Item(0) as BattleActorChar;
+		if (_0024bnC() && battleActorChar == _0024El()._0024Lgd())
 		{
-			BattleGrid battleGrid = _1._0024yeA();
+			BattleGrid battleGrid = p2._0024CEA();
 			if (battleGrid != null && battleGrid._0024JH() != null)
 			{
 				battleActorChar = battleGrid._0024JH();
 			}
 		}
-		List<BattleActorChar> list = new List<BattleActorChar> { m_owner };
-		BattlePassiveMoveHelper._0024QCb(_0024El(), battleActorChar, list, PassiveMoveType.PassiveMoveType_Push, _1, _0024gmC(), _1, null, this, _1: false, 0);
+		List<BattleActorChar> p3 = new List<BattleActorChar> { m_owner };
+		BattlePassiveMoveHelper._0024Vdb(_0024El(), battleActorChar, p3, PassiveMoveType.PassiveMoveType_Push, p1, _0024DnC(), p2, null, this, p10: false, 0);
 	}
 
-	public void _0024dq(IBattleActorEnv _1, BattleActorChar _1, BattleActorChar _1)
+	public void _0024Dq(IBattleActorEnv p1, BattleActorChar p2, BattleActorChar p3)
 	{
-		BattleGrid battleGrid = _1._0024SFC();
-		BattleGrid battleGrid2 = _1._0024SFC();
-		if (!battleGrid._0024gH(_1._0024jI()) || !battleGrid2._0024gH(_1._0024jI()))
+		BattleGrid battleGrid = p2._0024oGC();
+		BattleGrid battleGrid2 = p3._0024oGC();
+		if (!battleGrid._0024gH(p3._0024jI()) || !battleGrid2._0024gH(p2._0024jI()))
 		{
 			return;
 		}
-		List<ActorBufTriggerable> list = _1._0024RgC<ActorBufTriggerable>(BufFuncType.BufFuncType_ExchangePosition);
+		List<ActorBufTriggerable> list = p2._0024NhC<ActorBufTriggerable>(BufFuncType.BufFuncType_ExchangePosition);
 		bool flag = false;
 		foreach (ActorBufTriggerable item in list)
 		{
-			if (item._0024tkC())
+			if (item._0024QlC())
 			{
 				flag = true;
 				break;
@@ -508,48 +508,48 @@ public abstract class ActorBufPassiveMoveBase(int _1, ConfigDataActorBufInfo _1,
 		}
 		if (flag)
 		{
-			_1._0024fed(_1, Grid2D.Null);
-			_1._0024fed(_1, Grid2D.Null);
-			_1._0024fed(_1, battleGrid2._0024DH());
-			ActorSkillBase currentContextSkill = _1._0024Udd().CurrentContextSkill;
+			p1._0024hfd(p2, Grid2D.Null);
+			p1._0024hfd(p3, Grid2D.Null);
+			p1._0024hfd(p2, battleGrid2._0024DH());
+			ActorSkillBase currentContextSkill = p1._0024Wed().CurrentContextSkill;
 			if (currentContextSkill != null)
 			{
-				_1._0024fed(_1, battleGrid._0024DH());
-				currentContextSkill._0024IeA(_1);
+				p1._0024hfd(p3, battleGrid._0024DH());
+				currentContextSkill._0024neA(p2);
 			}
 			else
 			{
-				_1._0024fed(_1, battleGrid._0024DH(), null, _1: true);
+				p1._0024hfd(p3, battleGrid._0024DH(), null, p4: true);
 			}
-			_1._0024sZA(_1, battleGrid2._0024DH());
-			_1._0024sZA(_1, battleGrid._0024DH());
-			_1._0024Cab();
+			p1._0024Wab(p2, battleGrid2._0024DH());
+			p1._0024Wab(p3, battleGrid._0024DH());
+			p1._0024hAb();
 		}
 	}
 
-	private void _0024Dq()
+	private void _0024eq()
 	{
-		_0024PI.Clear();
-		ActorSkillBase activeSkill = _0024El()._0024Udd().ActiveSkill;
-		if (activeSkill == null || activeSkill._0024ysC() != m_owner)
+		_0024qI.Clear();
+		ActorSkillBase activeSkill = _0024El()._0024Wed().ActiveSkill;
+		if (activeSkill == null || activeSkill._0024WtC() != m_owner)
 		{
 			return;
 		}
-		foreach (BattleActorBase item in activeSkill._0024XeA())
+		foreach (BattleActorBase item in activeSkill._0024cEA())
 		{
-			_0024PI.Add(item);
+			_0024qI.Add(item);
 		}
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return _0024PI;
+		return _0024qI;
 	}
 
-	protected IEnumerable<BattleActorChar> _0024eq()
+	protected IEnumerable<BattleActorChar> _0024Eq()
 	{
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (BattleActorBase item2 in _0024JkC())
+		foreach (BattleActorBase item2 in _0024hlC())
 		{
 			if (item2 is BattleActorChar item)
 			{
@@ -559,35 +559,35 @@ public abstract class ActorBufPassiveMoveBase(int _1, ConfigDataActorBufInfo _1,
 		return list;
 	}
 
-	protected int? _0024Eq(int _1)
+	protected int? _0024fq(int p1)
 	{
-		if (m_confInfo.FuncParams.Count <= _1 || m_confInfo.FuncParams.get_Item(_1) == -1 || m_confInfo.FuncParams.get_Item(_1) == 0)
+		if (m_confInfo.FuncParams.Count <= p1 || m_confInfo.FuncParams.get_Item(p1) == -1 || m_confInfo.FuncParams.get_Item(p1) == 0)
 		{
 			return null;
 		}
-		return m_confInfo.FuncParams.get_Item(_1);
+		return m_confInfo.FuncParams.get_Item(p1);
 	}
 
-	protected abstract PassiveMoveType _0024uKC();
+	protected abstract PassiveMoveType _0024RLC();
 
-	protected abstract int _0024emC();
+	protected abstract int _0024BnC();
 
-	protected abstract int? _0024UKC();
+	protected abstract int? _0024sLC();
 
-	protected abstract int? _0024hmC();
+	protected abstract int? _0024EnC();
 
-	protected abstract PositveMoveType _0024EmC();
+	protected abstract PositveMoveType _0024cnC();
 
-	protected abstract int _0024fmC();
+	protected abstract int _0024CnC();
 
-	protected abstract bool _0024FmC();
+	protected abstract bool _0024dnC();
 
-	protected virtual int? _0024gmC()
+	protected virtual int? _0024DnC()
 	{
 		return null;
 	}
 
-	protected virtual bool _0024GmC()
+	protected virtual bool _0024enC()
 	{
 		return false;
 	}

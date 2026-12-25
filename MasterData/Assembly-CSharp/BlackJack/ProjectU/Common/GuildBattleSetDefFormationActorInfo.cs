@@ -6,13 +6,13 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBattleSetDefFormationActorInfo
 {
 	[CompilerGenerated]
-	private int _0024ziA;
+	private int _0024rIA;
 
 	[CompilerGenerated]
-	private int _0024ZiA;
+	private int _0024RIA;
 
 	[CompilerGenerated]
-	private int _0024aIA;
+	private int _0024sIA;
 
 	public List<int> SelectActiveSkills = new List<int>();
 
@@ -23,12 +23,12 @@ public class GuildBattleSetDefFormationActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ziA;
+			return _0024rIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ziA = value;
+			_0024rIA = value;
 		}
 	}
 
@@ -37,12 +37,12 @@ public class GuildBattleSetDefFormationActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZiA;
+			return _0024RIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZiA = value;
+			_0024RIA = value;
 		}
 	}
 
@@ -51,12 +51,12 @@ public class GuildBattleSetDefFormationActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aIA;
+			return _0024sIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aIA = value;
+			_0024sIA = value;
 		}
 	}
 }

@@ -10,8 +10,8 @@ public class ActionProcessOnHit : ActionProcess
 
 	public bool m_skipOnHit;
 
-	public ActionProcessOnHit(int _1)
-		: base(_1)
+	public ActionProcessOnHit(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_OnHit;
 	}

@@ -5,97 +5,97 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IXiyouDataContainerBase
 {
-	XiyouGameInfo _0024ClE();
+	XiyouGameInfo _0024umE();
 
-	XiyouGlobalInfo _0024dlE(int _1);
+	XiyouGlobalInfo _0024UmE(int p1);
 
-	void _0024DlE(int _1, int _1);
+	void _0024vmE(int p1, int p2);
 
-	void _0024elE(int _1, int _1);
+	void _0024VmE(int p1, int p2);
 
-	void _0024ElE(int _1, int _1);
+	void _0024wmE(int p1, int p2);
 
-	void _0024flE(int _1, int _1);
+	void _0024WmE(int p1, int p2);
 
-	void _0024FlE(XiyouGameInfo _1);
+	void _0024xmE(XiyouGameInfo p1);
 
-	void _0024glE(int _1);
+	void _0024XmE(int p1);
 
-	void _0024GlE(XiyouWayPointInfo _1);
+	void _0024ymE(XiyouWayPointInfo p1);
 
-	void _0024hlE();
+	void _0024YmE();
 
-	void _0024HlE(XiyouEventInfo _1);
+	void _0024zmE(XiyouEventInfo p1);
 
-	bool _0024ilE();
+	bool _0024ZmE();
 
-	void _0024IlE();
+	void _0024aME();
 
-	void _0024jlE(XiyouOpenedCardPackInfo _1);
+	void _0024AME(XiyouOpenedCardPackInfo p1);
 
-	int _0024JlE();
+	int _0024bME();
 
-	void _0024klE(int _1);
+	void _0024BME(int p1);
 
-	void _0024KlE(int _1, int _1);
+	void _0024cME(int p1, int p2);
 
-	void _0024llE(int _1);
+	void _0024CME(int p1);
 
-	void _0024LlE(int _1);
+	void _0024dME(int p1);
 
-	void _0024mlE();
+	void _0024DME();
 
-	void _0024MlE(int _1);
+	void _0024eME(int p1);
 
-	void _0024nlE(int _1);
+	void _0024EME(int p1);
 
-	void _0024NlE(List<XiyouGetRewardReqParam> _1);
+	void _0024fME(List<XiyouGetRewardReqParam> p1);
 
-	void _0024olE(int _1);
+	void _0024FME(int p1);
 
-	void _0024OlE(int _1);
+	void _0024gME(int p1);
 
-	void _0024plE(int _1);
+	void _0024GME(int p1);
 
-	void _0024PlE();
+	void _0024hME();
 
-	void _0024qlE(int _1);
+	void _0024HME(int p1);
 
-	void _0024QlE(XiyouRelicInfo _1);
+	void _0024iME(XiyouRelicInfo p1);
 
-	void _0024rlE(XiyouRelicInfo _1);
+	void _0024IME(XiyouRelicInfo p1);
 
-	void _0024RlE(ulong _1);
+	void _0024jME(ulong p1);
 
-	void _0024slE(int _1);
+	void _0024JME(int p1);
 
-	List<int> _0024SlE();
+	List<int> _0024kME();
 
-	void _0024tlE();
+	void _0024KME();
 
-	IEnumerable<XiyouGameRecordInfo> _0024TlE();
+	IEnumerable<XiyouGameRecordInfo> _0024lME();
 
-	XiyouGameRecordInfo _0024ulE(int _1);
+	XiyouGameRecordInfo _0024LME(int p1);
 
-	void _0024UlE(XiyouGameRecordInfo _1);
+	void _0024mME(XiyouGameRecordInfo p1);
 
-	void _0024vlE(XiyouGameRecordInfo _1);
+	void _0024MME(XiyouGameRecordInfo p1);
 
-	void _0024VlE(int _1);
+	void _0024nME(int p1);
 
-	void _0024wlE();
+	void _0024NME();
 
-	XiyouBossInfo _0024WlE();
+	XiyouBossInfo _0024oME();
 
-	void _0024xlE(DateTime _1);
+	void _0024OME(DateTime p1);
 
-	void _0024XlE(int _1, int _1);
+	void _0024pME(int p1, int p2);
 
-	void _0024ylE(DateTime _1);
+	void _0024PME(DateTime p1);
 
-	void _0024YlE(int _1, List<int> _1, List<int> _1);
+	void _0024qME(int p1, List<int> p2, List<int> p3);
 
-	void _0024zlE();
+	void _0024QME();
 
-	void _0024ZlE(int _1);
+	void _0024rME(int p1);
 }

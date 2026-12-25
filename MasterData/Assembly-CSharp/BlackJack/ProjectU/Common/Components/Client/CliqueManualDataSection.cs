@@ -6,11 +6,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class CliqueManualDataSection : CliqueManualDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		CliqueManualDataSectionNtf cliqueManualDataSectionNtf = _1 as CliqueManualDataSectionNtf;
-		_0024Kcb((ushort)cliqueManualDataSectionNtf.Version, (ushort)cliqueManualDataSectionNtf.Version);
+		CliqueManualDataSectionNtf cliqueManualDataSectionNtf = p1 as CliqueManualDataSectionNtf;
+		_0024PCb((ushort)cliqueManualDataSectionNtf.Version, (ushort)cliqueManualDataSectionNtf.Version);
 		foreach (int unlockMnaualId in cliqueManualDataSectionNtf.UnlockMnaualIds)
 		{
 			m_unlockCliqueManualIds.Add(unlockMnaualId);
@@ -21,7 +21,7 @@ public class CliqueManualDataSection : CliqueManualDataSectionBase, IClientDataS
 		}
 		foreach (ProCliqueMissionInfo unlockMissionInfo in cliqueManualDataSectionNtf.UnlockMissionInfos)
 		{
-			m_unlockCliqueMissionInfos.Add(unlockMissionInfo.Id, PBTransformer._0024LYb(unlockMissionInfo));
+			m_unlockCliqueMissionInfos.Add(unlockMissionInfo.Id, PBTransformer._0024tzb(unlockMissionInfo));
 		}
 	}
 }

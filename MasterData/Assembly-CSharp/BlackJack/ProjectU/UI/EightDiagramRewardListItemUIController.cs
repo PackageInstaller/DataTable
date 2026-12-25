@@ -38,14 +38,14 @@ public class EightDiagramRewardListItemUIController : UIControllerBase
 		m_rewardItemPool.Setup(m_rewardItemProto, m_rewardItemRoot);
 	}
 
-	public void UpdateView(ConfigDataEightDiagramLevelInfo _1, bool _1 = false)
+	public void UpdateView(ConfigDataEightDiagramLevelInfo p1, bool p2 = false)
 	{
-		m_levelInfo = _1;
+		m_levelInfo = p1;
 		if (m_levelNameText != null)
 		{
-			m_levelNameText.text = ConfigDataUtils._0024MGb(m_levelInfo.NameStrKey);
+			m_levelNameText.text = ConfigDataUtils._0024Shb(m_levelInfo.NameStrKey);
 		}
-		if (_1)
+		if (p2)
 		{
 			UpdateBossInfo();
 		}
@@ -54,27 +54,27 @@ public class EightDiagramRewardListItemUIController : UIControllerBase
 
 	private void UpdateDropItemInfo()
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_levelInfo.NormalDropId, out var );
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_levelInfo.HardDropId, out var _2);
-		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024bVd(m_levelInfo.ID);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_levelInfo.NormalDropId, out var p);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_levelInfo.HardDropId, out var p2);
+		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024dWd(m_levelInfo.ID);
 		if (eightDiagramRewardInfo == null)
 		{
 			eightDiagramRewardInfo = new EightDiagramRewardInfo();
 		}
 		m_rewardItemPool.Deactive();
-		foreach (BagItem item in )
+		foreach (BagItem item in p)
 		{
-			m_rewardItemPool.Allocate().FillInfo(item, _1: true, eightDiagramRewardInfo.GotNormalReward);
+			m_rewardItemPool.Allocate().FillInfo(item, p2: true, eightDiagramRewardInfo.GotNormalReward);
 		}
-		foreach (BagItem item2 in _2)
+		foreach (BagItem item2 in p2)
 		{
-			m_rewardItemPool.Allocate().FillInfo(item2, _1: false, eightDiagramRewardInfo.GotHardReward);
+			m_rewardItemPool.Allocate().FillInfo(item2, p2: false, eightDiagramRewardInfo.GotHardReward);
 		}
 	}
 
 	private void UpdateBossInfo()
 	{
-		m_bossLevelNameText.text = ConfigDataUtils._0024MGb(m_levelInfo.NameStrKey);
+		m_bossLevelNameText.text = ConfigDataUtils._0024Shb(m_levelInfo.NameStrKey);
 		string rewardBossImage = m_levelInfo.RewardBossImage;
 		if (!string.IsNullOrEmpty(rewardBossImage))
 		{

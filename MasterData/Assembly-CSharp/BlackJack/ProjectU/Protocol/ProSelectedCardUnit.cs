@@ -148,18 +148,18 @@ public sealed class ProSelectedCardUnit : IMessage<ProSelectedCardUnit>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ProSelectedCardUnit(ProSelectedCardUnit _1)
+	public ProSelectedCardUnit(ProSelectedCardUnit p1)
 		: this()
 	{
-		PoolId_ = _1.PoolId_;
-		Times_ = _1.Times_;
-		TenGuarantee_ = _1.TenGuarantee_;
-		IsSingle_ = _1.IsSingle_;
-		SelectedGroupId_ = _1.SelectedGroupId_;
-		SelectCardItemsId_ = _1.SelectCardItemsId_;
-		GroupId2Rates_ = _1.GroupId2Rates_.Clone();
-		CardItemsId2Rates_ = _1.CardItemsId2Rates_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PoolId_ = p1.PoolId_;
+		Times_ = p1.Times_;
+		TenGuarantee_ = p1.TenGuarantee_;
+		IsSingle_ = p1.IsSingle_;
+		SelectedGroupId_ = p1.SelectedGroupId_;
+		SelectCardItemsId_ = p1.SelectCardItemsId_;
+		GroupId2Rates_ = p1.GroupId2Rates_.Clone();
+		CardItemsId2Rates_ = p1.CardItemsId2Rates_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -169,55 +169,55 @@ public sealed class ProSelectedCardUnit : IMessage<ProSelectedCardUnit>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSelectedCardUnit);
+		return Equals(p1 as ProSelectedCardUnit);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSelectedCardUnit _1)
+	public bool Equals(ProSelectedCardUnit p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PoolId != _1.PoolId)
+		if (PoolId != p1.PoolId)
 		{
 			return false;
 		}
-		if (Times != _1.Times)
+		if (Times != p1.Times)
 		{
 			return false;
 		}
-		if (TenGuarantee != _1.TenGuarantee)
+		if (TenGuarantee != p1.TenGuarantee)
 		{
 			return false;
 		}
-		if (IsSingle != _1.IsSingle)
+		if (IsSingle != p1.IsSingle)
 		{
 			return false;
 		}
-		if (SelectedGroupId != _1.SelectedGroupId)
+		if (SelectedGroupId != p1.SelectedGroupId)
 		{
 			return false;
 		}
-		if (SelectCardItemsId != _1.SelectCardItemsId)
+		if (SelectCardItemsId != p1.SelectCardItemsId)
 		{
 			return false;
 		}
-		if (!GroupId2Rates_.Equals(_1.GroupId2Rates_))
+		if (!GroupId2Rates_.Equals(p1.GroupId2Rates_))
 		{
 			return false;
 		}
-		if (!CardItemsId2Rates_.Equals(_1.CardItemsId2Rates_))
+		if (!CardItemsId2Rates_.Equals(p1.CardItemsId2Rates_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,43 +264,43 @@ public sealed class ProSelectedCardUnit : IMessage<ProSelectedCardUnit>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PoolId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PoolId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PoolId);
 		}
 		if (Times != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Times);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Times);
 		}
 		if (TenGuarantee)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(TenGuarantee);
+			p1.WriteRawTag(24);
+			p1.WriteBool(TenGuarantee);
 		}
 		if (IsSingle)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsSingle);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsSingle);
 		}
 		if (SelectedGroupId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SelectedGroupId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SelectedGroupId);
 		}
 		if (SelectCardItemsId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SelectCardItemsId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SelectCardItemsId);
 		}
-		GroupId2Rates_.WriteTo(_1, _repeated_GroupId2Rates_codec);
-		CardItemsId2Rates_.WriteTo(_1, _repeated_CardItemsId2Rates_codec);
+		GroupId2Rates_.WriteTo(p1, _repeated_GroupId2Rates_codec);
+		CardItemsId2Rates_.WriteTo(p1, _repeated_CardItemsId2Rates_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,76 +342,76 @@ public sealed class ProSelectedCardUnit : IMessage<ProSelectedCardUnit>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSelectedCardUnit _1)
+	public void MergeFrom(ProSelectedCardUnit p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PoolId != 0)
+			if (p1.PoolId != 0)
 			{
-				PoolId = _1.PoolId;
+				PoolId = p1.PoolId;
 			}
-			if (_1.Times != 0)
+			if (p1.Times != 0)
 			{
-				Times = _1.Times;
+				Times = p1.Times;
 			}
-			if (_1.TenGuarantee)
+			if (p1.TenGuarantee)
 			{
-				TenGuarantee = _1.TenGuarantee;
+				TenGuarantee = p1.TenGuarantee;
 			}
-			if (_1.IsSingle)
+			if (p1.IsSingle)
 			{
-				IsSingle = _1.IsSingle;
+				IsSingle = p1.IsSingle;
 			}
-			if (_1.SelectedGroupId != 0)
+			if (p1.SelectedGroupId != 0)
 			{
-				SelectedGroupId = _1.SelectedGroupId;
+				SelectedGroupId = p1.SelectedGroupId;
 			}
-			if (_1.SelectCardItemsId != 0)
+			if (p1.SelectCardItemsId != 0)
 			{
-				SelectCardItemsId = _1.SelectCardItemsId;
+				SelectCardItemsId = p1.SelectCardItemsId;
 			}
-			GroupId2Rates_.Add(_1.GroupId2Rates_);
-			CardItemsId2Rates_.Add(_1.CardItemsId2Rates_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			GroupId2Rates_.Add(p1.GroupId2Rates_);
+			CardItemsId2Rates_.Add(p1.CardItemsId2Rates_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PoolId = _1.ReadInt32();
+				PoolId = p1.ReadInt32();
 				break;
 			case 16u:
-				Times = _1.ReadInt32();
+				Times = p1.ReadInt32();
 				break;
 			case 24u:
-				TenGuarantee = _1.ReadBool();
+				TenGuarantee = p1.ReadBool();
 				break;
 			case 32u:
-				IsSingle = _1.ReadBool();
+				IsSingle = p1.ReadBool();
 				break;
 			case 40u:
-				SelectedGroupId = _1.ReadInt32();
+				SelectedGroupId = p1.ReadInt32();
 				break;
 			case 48u:
-				SelectCardItemsId = _1.ReadInt32();
+				SelectCardItemsId = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
-				GroupId2Rates_.AddEntriesFrom(_1, _repeated_GroupId2Rates_codec);
+				GroupId2Rates_.AddEntriesFrom(p1, _repeated_GroupId2Rates_codec);
 				break;
 			case 64u:
 			case 66u:
-				CardItemsId2Rates_.AddEntriesFrom(_1, _repeated_CardItemsId2Rates_codec);
+				CardItemsId2Rates_.AddEntriesFrom(p1, _repeated_CardItemsId2Rates_codec);
 				break;
 			}
 		}

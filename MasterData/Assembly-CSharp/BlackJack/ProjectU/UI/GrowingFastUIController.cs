@@ -27,32 +27,32 @@ public sealed class GrowingFastUIController : UIControllerBase
 	[AutoBind("./Root/DescGroup/ScrollTextGroup5/ViewPort/TextGroup5/DescText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_growingBuffDescText;
 
-	public void CloseGrowingFastUI(Action _1 = null)
+	public void CloseGrowingFastUI(Action p1 = null)
 	{
-		m_commonUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_commonUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
 	public void UpdateInfoAndShow()
 	{
-		NoviceSpeedBuffInfo noviceSpeedBuffInfo = GameStaticVar.gamePlayer._0024IjD();
+		NoviceSpeedBuffInfo noviceSpeedBuffInfo = GameStaticVar.gamePlayer._0024KkD();
 		if (noviceSpeedBuffInfo != null)
 		{
 			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(noviceSpeedBuffInfo.SrcActivityId);
 			if (configDataOperationalActivityInfo != null)
 			{
-				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NoviceSpeedLevel);
+				string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_NoviceSpeedLevel);
 				m_growingFastLevelText.text = string.Format(format, configDataOperationalActivityInfo.OperationalActivityParms.GetValueSafely(0).P1);
 			}
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NoviceSpeedDetail);
+			string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_NoviceSpeedDetail);
 			m_growingFastDescText.text = text.Replace("\\n", "\n");
-			m_growingBuffLevelText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NoviceSpeedBuffLevelText);
-			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NoviceSpeedBuffDescText);
+			m_growingBuffLevelText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_NoviceSpeedBuffLevelText);
+			string text2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_NoviceSpeedBuffDescText);
 			m_growingBuffDescText.text = text2.Replace("\\n", "\n");
 			m_commonUIState.SetToUIStateExtra("Show");
 		}

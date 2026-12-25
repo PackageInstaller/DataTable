@@ -44,19 +44,19 @@ public class BattleResultOldRegionScoreUIController : BattleResultProcessUIContr
 		End();
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
 		m_canStart = true;
-		m_collection = _1;
+		m_collection = p1;
 		m_memberCountText.text = GetFormationCount().ToString();
 		m_turnCountText.text = GetAliveCount().ToString();
 		m_stepCountText.text = GetTurnCount().ToString();
 		m_aliveText.text = GetStepCount().ToString();
-		m_finalScoreText.text = _1.finalScore.ToString();
-		m_relicGo.SetActiveSafely(_1: false);
-		if (_1.battleType == BattleType.BattleType_GDTribulation)
+		m_finalScoreText.text = p1.finalScore.ToString();
+		m_relicGo.SetActiveSafely(p2: false);
+		if (p1.battleType == BattleType.BattleType_GDTribulation)
 		{
-			m_relicGo.SetActiveSafely(_1: true);
+			m_relicGo.SetActiveSafely(p2: true);
 			m_relicActorNumText.SetTextSafely(GetRelicActorCount());
 		}
 	}
@@ -68,7 +68,7 @@ public class BattleResultOldRegionScoreUIController : BattleResultProcessUIContr
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024iDd();
 				if (battleResultStatInfo != null)
 				{
 					return battleResultStatInfo.m_battleTurnCount;
@@ -85,7 +85,7 @@ public class BattleResultOldRegionScoreUIController : BattleResultProcessUIContr
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024iDd();
 				if (battleResultStatInfo != null)
 				{
 					return battleResultStatInfo.m_actionCount;
@@ -102,7 +102,7 @@ public class BattleResultOldRegionScoreUIController : BattleResultProcessUIContr
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024iDd();
 				if (battleResultStatInfo != null)
 				{
 					return battleResultStatInfo.m_deadAttackerCharIds.Count;
@@ -119,10 +119,10 @@ public class BattleResultOldRegionScoreUIController : BattleResultProcessUIContr
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024iDd();
 				if (battleResultStatInfo != null)
 				{
-					return battleResultStatInfo._0024mEb(BattleStaticVar.hostUserId);
+					return battleResultStatInfo._0024sfb(BattleStaticVar.hostUserId);
 				}
 			}
 		}
@@ -137,16 +137,16 @@ public class BattleResultOldRegionScoreUIController : BattleResultProcessUIContr
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024iDd();
 				if (battleResultStatInfo != null)
 				{
-					if (!m_collection.GetIntParam("entryId", out var ))
+					if (!m_collection.GetIntParam("entryId", out var p))
 					{
 						return num;
 					}
-					foreach (int item in battleResultStatInfo._0024LEb(BattleStaticVar.hostUserId))
+					foreach (int item in battleResultStatInfo._0024Rfb(BattleStaticVar.hostUserId))
 					{
-						if (GDTribulationMainUtil.IsSPCharacter(, item))
+						if (GDTribulationMainUtil.IsSPCharacter(p, item))
 						{
 							num++;
 						}

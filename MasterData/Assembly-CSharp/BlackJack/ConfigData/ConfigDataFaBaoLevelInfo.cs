@@ -247,27 +247,27 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 		}
 	}
 
-	public string EnchantBufDescs => ConfigDataUtils._0024MGb(EnchantBufDescsStrKey);
+	public string EnchantBufDescs => ConfigDataUtils._0024Shb(EnchantBufDescsStrKey);
 
 	public int GetForgeSlotNum()
 	{
 		return ForgeSlotInfos.Count;
 	}
 
-	public ConfigDataFaBaoForgeSlotInfo GetForgeSlotInfo(int _1)
+	public ConfigDataFaBaoForgeSlotInfo GetForgeSlotInfo(int p1)
 	{
-		if (_1 < 0 || _1 >= ForgeSlotInfos.Count)
+		if (p1 < 0 || p1 >= ForgeSlotInfos.Count)
 		{
 			return null;
 		}
-		return ForgeSlotInfos.get_Item(_1);
+		return ForgeSlotInfos.get_Item(p1);
 	}
 
-	public ConfigDataFaBaoForgeSlotInfo GetForgeSlotInfoById(int _1)
+	public ConfigDataFaBaoForgeSlotInfo GetForgeSlotInfoById(int p1)
 	{
 		foreach (ConfigDataFaBaoForgeSlotInfo forgeSlotInfo in ForgeSlotInfos)
 		{
-			if (forgeSlotInfo.ID == _1)
+			if (forgeSlotInfo.ID == p1)
 			{
 				return forgeSlotInfo;
 			}
@@ -281,25 +281,25 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFaBaoLevelInfo(ConfigDataFaBaoLevelInfo _1)
+	public ConfigDataFaBaoLevelInfo(ConfigDataFaBaoLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FaBaoId_ = _1.FaBaoId_;
-		Level_ = _1.Level_;
-		PropertiesList_ = _1.PropertiesList_.Clone();
-		SlotInfos_ = _1.SlotInfos_.Clone();
-		SkillPointByForge_ = _1.SkillPointByForge_;
-		SkillId_ = _1.SkillId_;
-		SkillGroup_ = _1.SkillGroup_;
-		EnchantBufIds_ = _1.EnchantBufIds_.Clone();
-		EnchantGroup_ = _1.EnchantGroup_;
-		EffectId_ = _1.EffectId_;
-		ForgeUnlockCondInfoList_ = _1.ForgeUnlockCondInfoList_.Clone();
-		EnergyRecoverRuleIds_ = _1.EnergyRecoverRuleIds_.Clone();
-		CarrySlotRatio_ = _1.CarrySlotRatio_;
-		EnchantBufDescsStrKey_ = _1.EnchantBufDescsStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FaBaoId_ = p1.FaBaoId_;
+		Level_ = p1.Level_;
+		PropertiesList_ = p1.PropertiesList_.Clone();
+		SlotInfos_ = p1.SlotInfos_.Clone();
+		SkillPointByForge_ = p1.SkillPointByForge_;
+		SkillId_ = p1.SkillId_;
+		SkillGroup_ = p1.SkillGroup_;
+		EnchantBufIds_ = p1.EnchantBufIds_.Clone();
+		EnchantGroup_ = p1.EnchantGroup_;
+		EffectId_ = p1.EffectId_;
+		ForgeUnlockCondInfoList_ = p1.ForgeUnlockCondInfoList_.Clone();
+		EnergyRecoverRuleIds_ = p1.EnergyRecoverRuleIds_.Clone();
+		CarrySlotRatio_ = p1.CarrySlotRatio_;
+		EnchantBufDescsStrKey_ = p1.EnchantBufDescsStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -309,83 +309,83 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFaBaoLevelInfo);
+		return Equals(p1 as ConfigDataFaBaoLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFaBaoLevelInfo _1)
+	public bool Equals(ConfigDataFaBaoLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FaBaoId != _1.FaBaoId)
+		if (FaBaoId != p1.FaBaoId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (!PropertiesList_.Equals(_1.PropertiesList_))
+		if (!PropertiesList_.Equals(p1.PropertiesList_))
 		{
 			return false;
 		}
-		if (!SlotInfos_.Equals(_1.SlotInfos_))
+		if (!SlotInfos_.Equals(p1.SlotInfos_))
 		{
 			return false;
 		}
-		if (SkillPointByForge != _1.SkillPointByForge)
+		if (SkillPointByForge != p1.SkillPointByForge)
 		{
 			return false;
 		}
-		if (SkillId != _1.SkillId)
+		if (SkillId != p1.SkillId)
 		{
 			return false;
 		}
-		if (SkillGroup != _1.SkillGroup)
+		if (SkillGroup != p1.SkillGroup)
 		{
 			return false;
 		}
-		if (!EnchantBufIds_.Equals(_1.EnchantBufIds_))
+		if (!EnchantBufIds_.Equals(p1.EnchantBufIds_))
 		{
 			return false;
 		}
-		if (EnchantGroup != _1.EnchantGroup)
+		if (EnchantGroup != p1.EnchantGroup)
 		{
 			return false;
 		}
-		if (EffectId != _1.EffectId)
+		if (EffectId != p1.EffectId)
 		{
 			return false;
 		}
-		if (!ForgeUnlockCondInfoList_.Equals(_1.ForgeUnlockCondInfoList_))
+		if (!ForgeUnlockCondInfoList_.Equals(p1.ForgeUnlockCondInfoList_))
 		{
 			return false;
 		}
-		if (!EnergyRecoverRuleIds_.Equals(_1.EnergyRecoverRuleIds_))
+		if (!EnergyRecoverRuleIds_.Equals(p1.EnergyRecoverRuleIds_))
 		{
 			return false;
 		}
-		if (CarrySlotRatio != _1.CarrySlotRatio)
+		if (CarrySlotRatio != p1.CarrySlotRatio)
 		{
 			return false;
 		}
-		if (EnchantBufDescsStrKey != _1.EnchantBufDescsStrKey)
+		if (EnchantBufDescsStrKey != p1.EnchantBufDescsStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -451,66 +451,66 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FaBaoId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FaBaoId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FaBaoId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
-		PropertiesList_.WriteTo(_1, _repeated_PropertiesList_codec);
-		SlotInfos_.WriteTo(_1, _repeated_SlotInfos_codec);
+		PropertiesList_.WriteTo(p1, _repeated_PropertiesList_codec);
+		SlotInfos_.WriteTo(p1, _repeated_SlotInfos_codec);
 		if (SkillPointByForge != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(SkillPointByForge);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(SkillPointByForge);
 		}
 		if (SkillId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SkillId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SkillId);
 		}
 		if (SkillGroup != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SkillGroup);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SkillGroup);
 		}
-		EnchantBufIds_.WriteTo(_1, _repeated_EnchantBufIds_codec);
+		EnchantBufIds_.WriteTo(p1, _repeated_EnchantBufIds_codec);
 		if (EnchantGroup != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(EnchantGroup);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(EnchantGroup);
 		}
 		if (EffectId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(EffectId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(EffectId);
 		}
-		ForgeUnlockCondInfoList_.WriteTo(_1, _repeated_ForgeUnlockCondInfoList_codec);
-		EnergyRecoverRuleIds_.WriteTo(_1, _repeated_EnergyRecoverRuleIds_codec);
+		ForgeUnlockCondInfoList_.WriteTo(p1, _repeated_ForgeUnlockCondInfoList_codec);
+		EnergyRecoverRuleIds_.WriteTo(p1, _repeated_EnergyRecoverRuleIds_codec);
 		if (CarrySlotRatio != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(CarrySlotRatio);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(CarrySlotRatio);
 		}
 		if (EnchantBufDescsStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(EnchantBufDescsStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(EnchantBufDescsStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -571,28 +571,28 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFaBaoLevelInfo _1)
+	public void MergeFrom(ConfigDataFaBaoLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.FaBaoId != 0)
+		if (p1.FaBaoId != 0)
 		{
-			FaBaoId = _1.FaBaoId;
+			FaBaoId = p1.FaBaoId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
 		if (PropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			PropertiesList_ = CommonFields.TempCommonPropertyInfos;
-			PropertiesList_.Add(_1.PropertiesList_);
+			PropertiesList_.Add(p1.PropertiesList_);
 			if (PropertiesList_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -604,12 +604,12 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 		}
 		else
 		{
-			PropertiesList_.Add(_1.PropertiesList_);
+			PropertiesList_.Add(p1.PropertiesList_);
 		}
 		if (SlotInfos_ == CommonFields.DefaultInts)
 		{
 			SlotInfos_ = CommonFields.TempInts;
-			SlotInfos_.Add(_1.SlotInfos_);
+			SlotInfos_.Add(p1.SlotInfos_);
 			if (SlotInfos_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -621,24 +621,24 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 		}
 		else
 		{
-			SlotInfos_.Add(_1.SlotInfos_);
+			SlotInfos_.Add(p1.SlotInfos_);
 		}
-		if (_1.SkillPointByForge != 0)
+		if (p1.SkillPointByForge != 0)
 		{
-			SkillPointByForge = _1.SkillPointByForge;
+			SkillPointByForge = p1.SkillPointByForge;
 		}
-		if (_1.SkillId != 0)
+		if (p1.SkillId != 0)
 		{
-			SkillId = _1.SkillId;
+			SkillId = p1.SkillId;
 		}
-		if (_1.SkillGroup != 0)
+		if (p1.SkillGroup != 0)
 		{
-			SkillGroup = _1.SkillGroup;
+			SkillGroup = p1.SkillGroup;
 		}
 		if (EnchantBufIds_ == CommonFields.DefaultInts)
 		{
 			EnchantBufIds_ = CommonFields.TempInts;
-			EnchantBufIds_.Add(_1.EnchantBufIds_);
+			EnchantBufIds_.Add(p1.EnchantBufIds_);
 			if (EnchantBufIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -650,20 +650,20 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 		}
 		else
 		{
-			EnchantBufIds_.Add(_1.EnchantBufIds_);
+			EnchantBufIds_.Add(p1.EnchantBufIds_);
 		}
-		if (_1.EnchantGroup != 0)
+		if (p1.EnchantGroup != 0)
 		{
-			EnchantGroup = _1.EnchantGroup;
+			EnchantGroup = p1.EnchantGroup;
 		}
-		if (_1.EffectId != 0)
+		if (p1.EffectId != 0)
 		{
-			EffectId = _1.EffectId;
+			EffectId = p1.EffectId;
 		}
 		if (ForgeUnlockCondInfoList_ == CommonFields.DefaultFaBaoCondInfos)
 		{
 			ForgeUnlockCondInfoList_ = CommonFields.TempFaBaoCondInfos;
-			ForgeUnlockCondInfoList_.Add(_1.ForgeUnlockCondInfoList_);
+			ForgeUnlockCondInfoList_.Add(p1.ForgeUnlockCondInfoList_);
 			if (ForgeUnlockCondInfoList_.Count != 0)
 			{
 				CommonFields.TempFaBaoCondInfos = new RepeatedField<FaBaoCondInfo>();
@@ -675,12 +675,12 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 		}
 		else
 		{
-			ForgeUnlockCondInfoList_.Add(_1.ForgeUnlockCondInfoList_);
+			ForgeUnlockCondInfoList_.Add(p1.ForgeUnlockCondInfoList_);
 		}
 		if (EnergyRecoverRuleIds_ == CommonFields.DefaultInts)
 		{
 			EnergyRecoverRuleIds_ = CommonFields.TempInts;
-			EnergyRecoverRuleIds_.Add(_1.EnergyRecoverRuleIds_);
+			EnergyRecoverRuleIds_.Add(p1.EnergyRecoverRuleIds_);
 			if (EnergyRecoverRuleIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -692,44 +692,44 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 		}
 		else
 		{
-			EnergyRecoverRuleIds_.Add(_1.EnergyRecoverRuleIds_);
+			EnergyRecoverRuleIds_.Add(p1.EnergyRecoverRuleIds_);
 		}
-		if (_1.CarrySlotRatio != 0)
+		if (p1.CarrySlotRatio != 0)
 		{
-			CarrySlotRatio = _1.CarrySlotRatio;
+			CarrySlotRatio = p1.CarrySlotRatio;
 		}
-		if (_1.EnchantBufDescsStrKey.Length != 0)
+		if (p1.EnchantBufDescsStrKey.Length != 0)
 		{
-			EnchantBufDescsStrKey = _1.EnchantBufDescsStrKey;
+			EnchantBufDescsStrKey = p1.EnchantBufDescsStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FaBaoId = _1.ReadInt32();
+				FaBaoId = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 42u:
 				if (PropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					PropertiesList_ = CommonFields.TempCommonPropertyInfos;
-					PropertiesList_.AddEntriesFrom(_1, _repeated_PropertiesList_codec);
+					PropertiesList_.AddEntriesFrom(p1, _repeated_PropertiesList_codec);
 					if (PropertiesList_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -741,7 +741,7 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 				}
 				else
 				{
-					PropertiesList_.AddEntriesFrom(_1, _repeated_PropertiesList_codec);
+					PropertiesList_.AddEntriesFrom(p1, _repeated_PropertiesList_codec);
 				}
 				break;
 			case 48u:
@@ -749,7 +749,7 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 				if (SlotInfos_ == CommonFields.DefaultInts)
 				{
 					SlotInfos_ = CommonFields.TempInts;
-					SlotInfos_.AddEntriesFrom(_1, _repeated_SlotInfos_codec);
+					SlotInfos_.AddEntriesFrom(p1, _repeated_SlotInfos_codec);
 					if (SlotInfos_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -761,24 +761,24 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 				}
 				else
 				{
-					SlotInfos_.AddEntriesFrom(_1, _repeated_SlotInfos_codec);
+					SlotInfos_.AddEntriesFrom(p1, _repeated_SlotInfos_codec);
 				}
 				break;
 			case 56u:
-				SkillPointByForge = _1.ReadInt32();
+				SkillPointByForge = p1.ReadInt32();
 				break;
 			case 64u:
-				SkillId = _1.ReadInt32();
+				SkillId = p1.ReadInt32();
 				break;
 			case 72u:
-				SkillGroup = _1.ReadInt32();
+				SkillGroup = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
 				if (EnchantBufIds_ == CommonFields.DefaultInts)
 				{
 					EnchantBufIds_ = CommonFields.TempInts;
-					EnchantBufIds_.AddEntriesFrom(_1, _repeated_EnchantBufIds_codec);
+					EnchantBufIds_.AddEntriesFrom(p1, _repeated_EnchantBufIds_codec);
 					if (EnchantBufIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -790,20 +790,20 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 				}
 				else
 				{
-					EnchantBufIds_.AddEntriesFrom(_1, _repeated_EnchantBufIds_codec);
+					EnchantBufIds_.AddEntriesFrom(p1, _repeated_EnchantBufIds_codec);
 				}
 				break;
 			case 88u:
-				EnchantGroup = _1.ReadInt32();
+				EnchantGroup = p1.ReadInt32();
 				break;
 			case 96u:
-				EffectId = _1.ReadInt32();
+				EffectId = p1.ReadInt32();
 				break;
 			case 106u:
 				if (ForgeUnlockCondInfoList_ == CommonFields.DefaultFaBaoCondInfos)
 				{
 					ForgeUnlockCondInfoList_ = CommonFields.TempFaBaoCondInfos;
-					ForgeUnlockCondInfoList_.AddEntriesFrom(_1, _repeated_ForgeUnlockCondInfoList_codec);
+					ForgeUnlockCondInfoList_.AddEntriesFrom(p1, _repeated_ForgeUnlockCondInfoList_codec);
 					if (ForgeUnlockCondInfoList_.Count != 0)
 					{
 						CommonFields.TempFaBaoCondInfos = new RepeatedField<FaBaoCondInfo>();
@@ -815,7 +815,7 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 				}
 				else
 				{
-					ForgeUnlockCondInfoList_.AddEntriesFrom(_1, _repeated_ForgeUnlockCondInfoList_codec);
+					ForgeUnlockCondInfoList_.AddEntriesFrom(p1, _repeated_ForgeUnlockCondInfoList_codec);
 				}
 				break;
 			case 112u:
@@ -823,7 +823,7 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 				if (EnergyRecoverRuleIds_ == CommonFields.DefaultInts)
 				{
 					EnergyRecoverRuleIds_ = CommonFields.TempInts;
-					EnergyRecoverRuleIds_.AddEntriesFrom(_1, _repeated_EnergyRecoverRuleIds_codec);
+					EnergyRecoverRuleIds_.AddEntriesFrom(p1, _repeated_EnergyRecoverRuleIds_codec);
 					if (EnergyRecoverRuleIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -835,14 +835,14 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 				}
 				else
 				{
-					EnergyRecoverRuleIds_.AddEntriesFrom(_1, _repeated_EnergyRecoverRuleIds_codec);
+					EnergyRecoverRuleIds_.AddEntriesFrom(p1, _repeated_EnergyRecoverRuleIds_codec);
 				}
 				break;
 			case 120u:
-				CarrySlotRatio = _1.ReadInt32();
+				CarrySlotRatio = p1.ReadInt32();
 				break;
 			case 130u:
-				EnchantBufDescsStrKey = string.Intern(_1.ReadString());
+				EnchantBufDescsStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

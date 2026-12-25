@@ -32,7 +32,7 @@ public sealed class TaiWuXSToolEffectInfo : IMessage<TaiWuXSToolEffectInfo>, IMe
 	public static MessageParser<TaiWuXSToolEffectInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(217);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(222);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -95,14 +95,14 @@ public sealed class TaiWuXSToolEffectInfo : IMessage<TaiWuXSToolEffectInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public TaiWuXSToolEffectInfo(TaiWuXSToolEffectInfo _1)
+	public TaiWuXSToolEffectInfo(TaiWuXSToolEffectInfo p1)
 		: this()
 	{
-		ToolType_ = _1.ToolType_;
-		P1_ = _1.P1_;
-		P2_ = _1.P2_;
-		P3_ = _1.P3_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ToolType_ = p1.ToolType_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		P3_ = p1.P3_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class TaiWuXSToolEffectInfo : IMessage<TaiWuXSToolEffectInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TaiWuXSToolEffectInfo);
+		return Equals(p1 as TaiWuXSToolEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TaiWuXSToolEffectInfo _1)
+	public bool Equals(TaiWuXSToolEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ToolType != _1.ToolType)
+		if (ToolType != p1.ToolType)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (P2 != _1.P2)
+		if (P2 != p1.P2)
 		{
 			return false;
 		}
-		if (P3 != _1.P3)
+		if (P3 != p1.P3)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class TaiWuXSToolEffectInfo : IMessage<TaiWuXSToolEffectInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ToolType != TaiWuXiShuaiToolType.TaiWuXiShuaiToolType_Unknow)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)ToolType);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)ToolType);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(P1);
 		}
 		if (P2 != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(P2);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(P2);
 		}
 		if (P3 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(P3);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(P3);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class TaiWuXSToolEffectInfo : IMessage<TaiWuXSToolEffectInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TaiWuXSToolEffectInfo _1)
+	public void MergeFrom(TaiWuXSToolEffectInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ToolType != TaiWuXiShuaiToolType.TaiWuXiShuaiToolType_Unknow)
+			if (p1.ToolType != TaiWuXiShuaiToolType.TaiWuXiShuaiToolType_Unknow)
 			{
-				ToolType = _1.ToolType;
+				ToolType = p1.ToolType;
 			}
-			if (_1.P1 != 0)
+			if (p1.P1 != 0)
 			{
-				P1 = _1.P1;
+				P1 = p1.P1;
 			}
-			if (_1.P2 != 0)
+			if (p1.P2 != 0)
 			{
-				P2 = _1.P2;
+				P2 = p1.P2;
 			}
-			if (_1.P3 != 0)
+			if (p1.P3 != 0)
 			{
-				P3 = _1.P3;
+				P3 = p1.P3;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ToolType_ = (TaiWuXiShuaiToolType)_1.ReadEnum();
+				ToolType_ = (TaiWuXiShuaiToolType)p1.ReadEnum();
 				break;
 			case 16u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 24u:
-				P2 = _1.ReadInt32();
+				P2 = p1.ReadInt32();
 				break;
 			case 32u:
-				P3 = _1.ReadInt32();
+				P3 = p1.ReadInt32();
 				break;
 			}
 		}

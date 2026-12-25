@@ -1,0 +1,67 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum RedPointType
+{
+	[OriginalName("RedPointType_Unknow")]
+	RedPointType_Unknow,
+	[OriginalName("RedPointType_Activity")]
+	RedPointType_Activity,
+	[OriginalName("RedPointType_ActivityReward")]
+	RedPointType_ActivityReward,
+	[OriginalName("RedPointType_Mail")]
+	RedPointType_Mail,
+	[OriginalName("RedPointType_Mission")]
+	RedPointType_Mission,
+	[OriginalName("RedPointType_Friend")]
+	RedPointType_Friend,
+	[OriginalName("RedPointType_Talk")]
+	RedPointType_Talk,
+	[OriginalName("RedPointType_Report")]
+	RedPointType_Report,
+	[OriginalName("RedPointType_Home")]
+	RedPointType_Home,
+	[OriginalName("RedPointType_Guild")]
+	RedPointType_Guild,
+	[OriginalName("RedPointType_Travel")]
+	RedPointType_Travel,
+	[OriginalName("RedPointType_Mix")]
+	RedPointType_Mix,
+	[OriginalName("RedPointType_Star")]
+	RedPointType_Star,
+	[OriginalName("RedPointType_Trend")]
+	RedPointType_Trend,
+	[OriginalName("RedPointType_Gacha")]
+	RedPointType_Gacha,
+	[OriginalName("RedPointType_Bag")]
+	RedPointType_Bag,
+	[OriginalName("RedPointType_Character")]
+	RedPointType_Character,
+	[OriginalName("RedPointType_Autofish")]
+	RedPointType_Autofish,
+	[OriginalName("RedPointType_ShiStory")]
+	RedPointType_ShiStory,
+	[OriginalName("RedPointType_UnnormalStory")]
+	RedPointType_UnnormalStory,
+	[OriginalName("RedPointType_Society")]
+	RedPointType_Society,
+	[OriginalName("RedPointType_PVP")]
+	RedPointType_PVP,
+	[OriginalName("RedPointType_FakePVP")]
+	RedPointType_FakePVP,
+	[OriginalName("RedPointType_Card")]
+	RedPointType_Card,
+	[OriginalName("RedPointType_Info")]
+	RedPointType_Info,
+	[OriginalName("RedPointType_PVPbutton")]
+	RedPointType_PVPbutton,
+	[OriginalName("RedPointType_Speical")]
+	RedPointType_Speical,
+	[OriginalName("RedPointType_SocietyReward")]
+	RedPointType_SocietyReward,
+	[OriginalName("RedPointType_Versionpage")]
+	RedPointType_Versionpage,
+	[OriginalName("RedPointType_Book")]
+	RedPointType_Book
+}

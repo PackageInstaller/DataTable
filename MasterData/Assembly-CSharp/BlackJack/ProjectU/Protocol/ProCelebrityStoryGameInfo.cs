@@ -193,23 +193,23 @@ public sealed class ProCelebrityStoryGameInfo : IMessage<ProCelebrityStoryGameIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProCelebrityStoryGameInfo(ProCelebrityStoryGameInfo _1)
+	public ProCelebrityStoryGameInfo(ProCelebrityStoryGameInfo p1)
 		: this()
 	{
-		OriginIds_ = _1.OriginIds_.Clone();
-		OriginProps_ = _1.OriginProps_.Clone();
-		EventHisInfos_ = _1.EventHisInfos_.Clone();
-		CelebrityProps_ = _1.CelebrityProps_.Clone();
-		EventRates_ = _1.EventRates_.Clone();
-		EventGroupRates_ = _1.EventGroupRates_.Clone();
-		AgeForceEvents_ = _1.AgeForceEvents_.Clone();
-		BackgroupPic_ = _1.BackgroupPic_;
-		SpineId_ = _1.SpineId_;
-		SpineGroupId_ = _1.SpineGroupId_;
-		CurAge_ = _1.CurAge_;
-		LastEndId_ = _1.LastEndId_;
-		IsGameOver_ = _1.IsGameOver_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		OriginIds_ = p1.OriginIds_.Clone();
+		OriginProps_ = p1.OriginProps_.Clone();
+		EventHisInfos_ = p1.EventHisInfos_.Clone();
+		CelebrityProps_ = p1.CelebrityProps_.Clone();
+		EventRates_ = p1.EventRates_.Clone();
+		EventGroupRates_ = p1.EventGroupRates_.Clone();
+		AgeForceEvents_ = p1.AgeForceEvents_.Clone();
+		BackgroupPic_ = p1.BackgroupPic_;
+		SpineId_ = p1.SpineId_;
+		SpineGroupId_ = p1.SpineGroupId_;
+		CurAge_ = p1.CurAge_;
+		LastEndId_ = p1.LastEndId_;
+		IsGameOver_ = p1.IsGameOver_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -219,75 +219,75 @@ public sealed class ProCelebrityStoryGameInfo : IMessage<ProCelebrityStoryGameIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCelebrityStoryGameInfo);
+		return Equals(p1 as ProCelebrityStoryGameInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCelebrityStoryGameInfo _1)
+	public bool Equals(ProCelebrityStoryGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!OriginIds_.Equals(_1.OriginIds_))
+		if (!OriginIds_.Equals(p1.OriginIds_))
 		{
 			return false;
 		}
-		if (!OriginProps.Equals(_1.OriginProps))
+		if (!OriginProps.Equals(p1.OriginProps))
 		{
 			return false;
 		}
-		if (!EventHisInfos_.Equals(_1.EventHisInfos_))
+		if (!EventHisInfos_.Equals(p1.EventHisInfos_))
 		{
 			return false;
 		}
-		if (!CelebrityProps.Equals(_1.CelebrityProps))
+		if (!CelebrityProps.Equals(p1.CelebrityProps))
 		{
 			return false;
 		}
-		if (!EventRates.Equals(_1.EventRates))
+		if (!EventRates.Equals(p1.EventRates))
 		{
 			return false;
 		}
-		if (!EventGroupRates.Equals(_1.EventGroupRates))
+		if (!EventGroupRates.Equals(p1.EventGroupRates))
 		{
 			return false;
 		}
-		if (!AgeForceEvents.Equals(_1.AgeForceEvents))
+		if (!AgeForceEvents.Equals(p1.AgeForceEvents))
 		{
 			return false;
 		}
-		if (BackgroupPic != _1.BackgroupPic)
+		if (BackgroupPic != p1.BackgroupPic)
 		{
 			return false;
 		}
-		if (SpineId != _1.SpineId)
+		if (SpineId != p1.SpineId)
 		{
 			return false;
 		}
-		if (SpineGroupId != _1.SpineGroupId)
+		if (SpineGroupId != p1.SpineGroupId)
 		{
 			return false;
 		}
-		if (CurAge != _1.CurAge)
+		if (CurAge != p1.CurAge)
 		{
 			return false;
 		}
-		if (LastEndId != _1.LastEndId)
+		if (LastEndId != p1.LastEndId)
 		{
 			return false;
 		}
-		if (IsGameOver != _1.IsGameOver)
+		if (IsGameOver != p1.IsGameOver)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -339,48 +339,48 @@ public sealed class ProCelebrityStoryGameInfo : IMessage<ProCelebrityStoryGameIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		OriginIds_.WriteTo(_1, _repeated_OriginIds_codec);
-		OriginProps_.WriteTo(_1, _map_OriginProps_codec);
-		EventHisInfos_.WriteTo(_1, _repeated_EventHisInfos_codec);
-		CelebrityProps_.WriteTo(_1, _map_CelebrityProps_codec);
-		EventRates_.WriteTo(_1, _map_EventRates_codec);
-		EventGroupRates_.WriteTo(_1, _map_EventGroupRates_codec);
-		AgeForceEvents_.WriteTo(_1, _map_AgeForceEvents_codec);
+		OriginIds_.WriteTo(p1, _repeated_OriginIds_codec);
+		OriginProps_.WriteTo(p1, _map_OriginProps_codec);
+		EventHisInfos_.WriteTo(p1, _repeated_EventHisInfos_codec);
+		CelebrityProps_.WriteTo(p1, _map_CelebrityProps_codec);
+		EventRates_.WriteTo(p1, _map_EventRates_codec);
+		EventGroupRates_.WriteTo(p1, _map_EventGroupRates_codec);
+		AgeForceEvents_.WriteTo(p1, _map_AgeForceEvents_codec);
 		if (BackgroupPic != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BackgroupPic);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BackgroupPic);
 		}
 		if (SpineId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SpineId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SpineId);
 		}
 		if (SpineGroupId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(SpineGroupId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(SpineGroupId);
 		}
 		if (CurAge != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(CurAge);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(CurAge);
 		}
 		if (LastEndId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(LastEndId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(LastEndId);
 		}
 		if (IsGameOver)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteBool(IsGameOver);
+			p1.WriteRawTag(104);
+			p1.WriteBool(IsGameOver);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -427,95 +427,95 @@ public sealed class ProCelebrityStoryGameInfo : IMessage<ProCelebrityStoryGameIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCelebrityStoryGameInfo _1)
+	public void MergeFrom(ProCelebrityStoryGameInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			OriginIds_.Add(_1.OriginIds_);
-			OriginProps_.Add(_1.OriginProps_);
-			EventHisInfos_.Add(_1.EventHisInfos_);
-			CelebrityProps_.Add(_1.CelebrityProps_);
-			EventRates_.Add(_1.EventRates_);
-			EventGroupRates_.Add(_1.EventGroupRates_);
-			AgeForceEvents_.Add(_1.AgeForceEvents_);
-			if (_1.BackgroupPic != 0)
+			OriginIds_.Add(p1.OriginIds_);
+			OriginProps_.Add(p1.OriginProps_);
+			EventHisInfos_.Add(p1.EventHisInfos_);
+			CelebrityProps_.Add(p1.CelebrityProps_);
+			EventRates_.Add(p1.EventRates_);
+			EventGroupRates_.Add(p1.EventGroupRates_);
+			AgeForceEvents_.Add(p1.AgeForceEvents_);
+			if (p1.BackgroupPic != 0)
 			{
-				BackgroupPic = _1.BackgroupPic;
+				BackgroupPic = p1.BackgroupPic;
 			}
-			if (_1.SpineId != 0)
+			if (p1.SpineId != 0)
 			{
-				SpineId = _1.SpineId;
+				SpineId = p1.SpineId;
 			}
-			if (_1.SpineGroupId != 0)
+			if (p1.SpineGroupId != 0)
 			{
-				SpineGroupId = _1.SpineGroupId;
+				SpineGroupId = p1.SpineGroupId;
 			}
-			if (_1.CurAge != 0)
+			if (p1.CurAge != 0)
 			{
-				CurAge = _1.CurAge;
+				CurAge = p1.CurAge;
 			}
-			if (_1.LastEndId != 0)
+			if (p1.LastEndId != 0)
 			{
-				LastEndId = _1.LastEndId;
+				LastEndId = p1.LastEndId;
 			}
-			if (_1.IsGameOver)
+			if (p1.IsGameOver)
 			{
-				IsGameOver = _1.IsGameOver;
+				IsGameOver = p1.IsGameOver;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
 			case 10u:
-				OriginIds_.AddEntriesFrom(_1, _repeated_OriginIds_codec);
+				OriginIds_.AddEntriesFrom(p1, _repeated_OriginIds_codec);
 				break;
 			case 18u:
-				OriginProps_.AddEntriesFrom(_1, _map_OriginProps_codec);
+				OriginProps_.AddEntriesFrom(p1, _map_OriginProps_codec);
 				break;
 			case 26u:
-				EventHisInfos_.AddEntriesFrom(_1, _repeated_EventHisInfos_codec);
+				EventHisInfos_.AddEntriesFrom(p1, _repeated_EventHisInfos_codec);
 				break;
 			case 34u:
-				CelebrityProps_.AddEntriesFrom(_1, _map_CelebrityProps_codec);
+				CelebrityProps_.AddEntriesFrom(p1, _map_CelebrityProps_codec);
 				break;
 			case 42u:
-				EventRates_.AddEntriesFrom(_1, _map_EventRates_codec);
+				EventRates_.AddEntriesFrom(p1, _map_EventRates_codec);
 				break;
 			case 50u:
-				EventGroupRates_.AddEntriesFrom(_1, _map_EventGroupRates_codec);
+				EventGroupRates_.AddEntriesFrom(p1, _map_EventGroupRates_codec);
 				break;
 			case 58u:
-				AgeForceEvents_.AddEntriesFrom(_1, _map_AgeForceEvents_codec);
+				AgeForceEvents_.AddEntriesFrom(p1, _map_AgeForceEvents_codec);
 				break;
 			case 64u:
-				BackgroupPic = _1.ReadInt32();
+				BackgroupPic = p1.ReadInt32();
 				break;
 			case 72u:
-				SpineId = _1.ReadInt32();
+				SpineId = p1.ReadInt32();
 				break;
 			case 80u:
-				SpineGroupId = _1.ReadInt32();
+				SpineGroupId = p1.ReadInt32();
 				break;
 			case 88u:
-				CurAge = _1.ReadInt32();
+				CurAge = p1.ReadInt32();
 				break;
 			case 96u:
-				LastEndId = _1.ReadInt32();
+				LastEndId = p1.ReadInt32();
 				break;
 			case 104u:
-				IsGameOver = _1.ReadBool();
+				IsGameOver = p1.ReadBool();
 				break;
 			}
 		}

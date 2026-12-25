@@ -615,13 +615,13 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 
 	public virtual int layoutPriority => -1;
 
-	protected abstract float GetSize(RectTransform _1);
+	protected abstract float GetSize(RectTransform p1);
 
-	protected abstract float GetDimension(Vector2 _1);
+	protected abstract float GetDimension(Vector2 p1);
 
-	protected abstract Vector2 GetVector(float _1);
+	protected abstract Vector2 GetVector(float p1);
 
-	protected virtual bool UpdateItems(Bounds _1, Bounds _1)
+	protected virtual bool UpdateItems(Bounds p1, Bounds p2)
 	{
 		return false;
 	}
@@ -636,15 +636,15 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 		base.Start();
 	}
 
-	public void RecycleItem(GameObject _1)
+	public void RecycleItem(GameObject p1)
 	{
 		if (IPrefabpool != null)
 		{
-			IPrefabpool.ReturnObjectToPool(_1);
+			IPrefabpool.ReturnObjectToPool(p1);
 		}
 		else
 		{
-			prefabPool.ReturnObjectToPool(_1);
+			prefabPool.ReturnObjectToPool(p1);
 		}
 	}
 
@@ -671,14 +671,14 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 		}
 	}
 
-	public virtual void RefillCells(int _1 = 0, bool _1 = true)
+	public virtual void RefillCells(int p1 = 0, bool p2 = true)
 	{
 		if (!Application.isPlaying)
 		{
 			return;
 		}
 		StopMovement();
-		int num = (reverseDirection ? (totalCount - _1) : _1);
+		int num = (reverseDirection ? (totalCount - p1) : p1);
 		itemTypeStart = num / contentConstraintCount * contentConstraintCount;
 		itemTypeEnd = itemTypeStart;
 		Canvas.ForceUpdateCanvases();
@@ -712,7 +712,7 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 			{
 				anchoredPosition.x = 0f;
 			}
-			content.anchoredPosition = (_1 ? anchoredPosition : content.anchoredPosition);
+			content.anchoredPosition = (p2 ? anchoredPosition : content.anchoredPosition);
 			UpdateBounds();
 		}
 		if (totalCount > itemTypeEnd)
@@ -729,15 +729,15 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 		}
 	}
 
-	public List<GameObject> GetActiveGameObjectListInContext(List<GameObject> _1 = null)
+	public List<GameObject> GetActiveGameObjectListInContext(List<GameObject> p1 = null)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = new List<GameObject>();
+			p1 = new List<GameObject>();
 		}
 		else
 		{
-			_1.Clear();
+			p1.Clear();
 		}
 		if (m_Content != null)
 		{
@@ -746,31 +746,31 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 				GameObject gameObject = m_Content.GetChild(i).gameObject;
 				if (gameObject.activeSelf)
 				{
-					_1.Add(gameObject);
+					p1.Add(gameObject);
 				}
 			}
 		}
-		return _1;
+		return p1;
 	}
 
-	public List<GameObject> GetAllGameObjectListInContext(List<GameObject> _1 = null)
+	public List<GameObject> GetAllGameObjectListInContext(List<GameObject> p1 = null)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = new List<GameObject>();
+			p1 = new List<GameObject>();
 		}
 		else
 		{
-			_1.Clear();
+			p1.Clear();
 		}
 		if (m_Content != null)
 		{
 			for (int i = 0; i < m_Content.childCount; i++)
 			{
-				_1.Add(m_Content.GetChild(i).gameObject);
+				p1.Add(m_Content.GetChild(i).gameObject);
 			}
 		}
-		return _1;
+		return p1;
 	}
 
 	public GameObject GetFirstGameObjectInViewRect()
@@ -901,8 +901,8 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 		float num3 = (float)contentConstraintCount + num2;
 		for (int i = 0; (float)i < num3; i++)
 		{
-			RectTransform rectTransform = InstantiateNextItem(itemTypeEnd);
-			num = Mathf.Max(GetSize(rectTransform), num);
+			RectTransform p = InstantiateNextItem(itemTypeEnd);
+			num = Mathf.Max(GetSize(p), num);
 			itemTypeEnd++;
 			if (totalCount >= 0 && itemTypeEnd >= totalCount)
 			{
@@ -948,22 +948,22 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 		return num;
 	}
 
-	protected RectTransform InstantiateNextItem(int _1)
+	protected RectTransform InstantiateNextItem(int p1)
 	{
 		RectTransform obj = CreateItem().transform as RectTransform;
 		obj.transform.SetParent(content, worldPositionStays: false);
 		obj.gameObject.SetActive(value: true);
-		obj.GetComponent<PoolObject>().ScrollCellIndex(_1);
+		obj.GetComponent<PoolObject>().ScrollCellIndex(p1);
 		return obj;
 	}
 
-	public virtual void Rebuild(CanvasUpdate _1)
+	public virtual void Rebuild(CanvasUpdate p1)
 	{
-		if (_1 == CanvasUpdate.Prelayout)
+		if (p1 == CanvasUpdate.Prelayout)
 		{
 			UpdateCachedData();
 		}
-		if (_1 == CanvasUpdate.PostLayout)
+		if (p1 == CanvasUpdate.PostLayout)
 		{
 			UpdateBounds();
 			UpdateScrollbars(Vector2.zero);
@@ -1049,7 +1049,7 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 		m_Velocity = Vector2.zero;
 	}
 
-	public virtual void OnScroll(PointerEventData _1)
+	public virtual void OnScroll(PointerEventData p1)
 	{
 		if (!IsActive())
 		{
@@ -1057,7 +1057,7 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 		}
 		EnsureLayoutHasRebuilt();
 		UpdateBounds();
-		Vector2 scrollDelta = _1.scrollDelta;
+		Vector2 scrollDelta = p1.scrollDelta;
 		scrollDelta.y *= -1f;
 		if (vertical && !horizontal)
 		{
@@ -1085,37 +1085,37 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 		UpdateBounds();
 	}
 
-	public virtual void OnInitializePotentialDrag(PointerEventData _1)
+	public virtual void OnInitializePotentialDrag(PointerEventData p1)
 	{
-		if (_1.button == PointerEventData.InputButton.Left)
+		if (p1.button == PointerEventData.InputButton.Left)
 		{
 			m_Velocity = Vector2.zero;
 		}
 	}
 
-	public virtual void OnBeginDrag(PointerEventData _1)
+	public virtual void OnBeginDrag(PointerEventData p1)
 	{
-		if (_1.button == PointerEventData.InputButton.Left && IsActive())
+		if (p1.button == PointerEventData.InputButton.Left && IsActive())
 		{
 			UpdateBounds();
 			m_PointerStartLocalCursor = Vector2.zero;
-			RectTransformUtility.ScreenPointToLocalPointInRectangle(viewRect, _1.position, _1.pressEventCamera, out m_PointerStartLocalCursor);
+			RectTransformUtility.ScreenPointToLocalPointInRectangle(viewRect, p1.position, p1.pressEventCamera, out m_PointerStartLocalCursor);
 			m_ContentStartPosition = m_Content.anchoredPosition;
 			m_Dragging = true;
 		}
 	}
 
-	public virtual void OnEndDrag(PointerEventData _1)
+	public virtual void OnEndDrag(PointerEventData p1)
 	{
-		if (_1.button == PointerEventData.InputButton.Left)
+		if (p1.button == PointerEventData.InputButton.Left)
 		{
 			m_Dragging = false;
 		}
 	}
 
-	public virtual void OnDrag(PointerEventData _1)
+	public virtual void OnDrag(PointerEventData p1)
 	{
-		if (_1.button != PointerEventData.InputButton.Left || !IsActive() || !RectTransformUtility.ScreenPointToLocalPointInRectangle(viewRect, _1.position, _1.pressEventCamera, out var localPoint))
+		if (p1.button != PointerEventData.InputButton.Left || !IsActive() || !RectTransformUtility.ScreenPointToLocalPointInRectangle(viewRect, p1.position, p1.pressEventCamera, out var localPoint))
 		{
 			return;
 		}
@@ -1138,26 +1138,26 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 		SetContentAnchoredPosition(vector2);
 	}
 
-	public virtual void SetContentAnchoredPosition(Vector2 _1)
+	public virtual void SetContentAnchoredPosition(Vector2 p1)
 	{
 		if (!m_Horizontal)
 		{
-			_1.x = m_Content.anchoredPosition.x;
+			p1.x = m_Content.anchoredPosition.x;
 		}
 		if (!m_Vertical)
 		{
-			_1.y = m_Content.anchoredPosition.y;
+			p1.y = m_Content.anchoredPosition.y;
 		}
-		if (_1 != m_Content.anchoredPosition)
+		if (p1 != m_Content.anchoredPosition)
 		{
-			m_Content.anchoredPosition = _1;
+			m_Content.anchoredPosition = p1;
 			UpdateBounds();
 		}
 	}
 
-	protected bool IsFloatEqual(float _1, float _1)
+	protected bool IsFloatEqual(float p1, float p2)
 	{
-		float num = _1 - _1;
+		float num = p1 - p2;
 		if (num <= 0.01f)
 		{
 			return num >= -0.01f;
@@ -1238,13 +1238,13 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 		m_PrevContentBounds = m_ContentBounds;
 	}
 
-	protected void UpdateScrollbars(Vector2 _1)
+	protected void UpdateScrollbars(Vector2 p1)
 	{
 		if ((bool)m_HorizontalScrollbar)
 		{
 			if (m_ContentBounds.size.x > 0f)
 			{
-				m_HorizontalScrollbar.size = Mathf.Clamp01((m_ViewBounds.size.x - Mathf.Abs(_1.x)) / m_ContentBounds.size.x);
+				m_HorizontalScrollbar.size = Mathf.Clamp01((m_ViewBounds.size.x - Mathf.Abs(p1.x)) / m_ContentBounds.size.x);
 			}
 			else
 			{
@@ -1256,7 +1256,7 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 		{
 			if (m_ContentBounds.size.y > 0f)
 			{
-				m_VerticalScrollbar.size = Mathf.Clamp01((m_ViewBounds.size.y - Mathf.Abs(_1.y)) / m_ContentBounds.size.y);
+				m_VerticalScrollbar.size = Mathf.Clamp01((m_ViewBounds.size.y - Mathf.Abs(p1.y)) / m_ContentBounds.size.y);
 			}
 			else
 			{
@@ -1266,36 +1266,36 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 		}
 	}
 
-	protected void SetHorizontalNormalizedPosition(float _1)
+	protected void SetHorizontalNormalizedPosition(float p1)
 	{
-		SetNormalizedPosition(_1, 0);
+		SetNormalizedPosition(p1, 0);
 	}
 
-	protected void SetVerticalNormalizedPosition(float _1)
+	protected void SetVerticalNormalizedPosition(float p1)
 	{
-		SetNormalizedPosition(_1, 1);
+		SetNormalizedPosition(p1, 1);
 	}
 
-	protected void SetNormalizedPosition(float _1, int _1)
+	protected void SetNormalizedPosition(float p1, int p2)
 	{
 		EnsureLayoutHasRebuilt();
 		UpdateBounds();
-		float num = m_ContentBounds.size.get_Item(_1) - m_ViewBounds.size.get_Item(_1);
-		float num2 = m_ViewBounds.min.get_Item(_1) - _1 * num;
-		float num3 = m_Content.localPosition.get_Item(_1) + num2 - m_ContentBounds.min.get_Item(_1);
+		float num = m_ContentBounds.size.get_Item(p2) - m_ViewBounds.size.get_Item(p2);
+		float num2 = m_ViewBounds.min.get_Item(p2) - p1 * num;
+		float num3 = m_Content.localPosition.get_Item(p2) + num2 - m_ContentBounds.min.get_Item(p2);
 		Vector3 localPosition = m_Content.localPosition;
-		if (Mathf.Abs(localPosition.get_Item(_1) - num3) > 0.01f)
+		if (Mathf.Abs(localPosition.get_Item(p2) - num3) > 0.01f)
 		{
-			localPosition.set_Item(_1, num3);
+			localPosition.set_Item(p2, num3);
 			m_Content.localPosition = localPosition;
-			m_Velocity.set_Item(_1, 0f);
+			m_Velocity.set_Item(p2, 0f);
 			UpdateBounds();
 		}
 	}
 
-	protected static float RubberDelta(float _1, float _1)
+	protected static float RubberDelta(float p1, float p2)
 	{
-		return (1f - 1f / (Mathf.Abs(_1) * 0.55f / _1 + 1f)) * _1 * Mathf.Sign(_1);
+		return (1f - 1f / (Mathf.Abs(p1) * 0.55f / p2 + 1f)) * p2 * Mathf.Sign(p1);
 	}
 
 	protected override void OnRectTransformDimensionsChange()
@@ -1457,7 +1457,7 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 		return result;
 	}
 
-	protected virtual Vector2 CalculateOffset(Vector2 _1)
+	protected virtual Vector2 CalculateOffset(Vector2 p1)
 	{
 		Vector2 zero = Vector2.zero;
 		if (m_MovementType == MovementType.Unrestricted)
@@ -1468,8 +1468,8 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 		Vector2 vector2 = m_ContentBounds.max;
 		if (m_Horizontal)
 		{
-			vector.x += _1.x;
-			vector2.x += _1.x;
+			vector.x += p1.x;
+			vector2.x += p1.x;
 			if (vector.x > m_ViewBounds.min.x)
 			{
 				zero.x = m_ViewBounds.min.x - vector.x;
@@ -1481,8 +1481,8 @@ public abstract class LoopScrollRect : UIBehaviour, IInitializePotentialDragHand
 		}
 		if (m_Vertical)
 		{
-			vector.y += _1.y;
-			vector2.y += _1.y;
+			vector.y += p1.y;
+			vector2.y += p1.y;
 			if (vector2.y < m_ViewBounds.max.y)
 			{
 				zero.y = m_ViewBounds.max.y - vector2.y;

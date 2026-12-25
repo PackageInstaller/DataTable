@@ -47,21 +47,21 @@ public class BattlePassLevelUpUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_content.transform);
-		PrefabControllerCreater.CreateAllControllers(gameObject);
-		m_itemPool.Setup(gameObject, m_content);
-		gameObject.SetActiveSafely(_1: false);
-		m_buttonGroupGO.SetActiveSafely(_1: false);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_content.transform);
+		PrefabControllerCreater.CreateAllControllers(p);
+		m_itemPool.Setup(p, m_content);
+		p.SetActiveSafely(p2: false);
+		m_buttonGroupGO.SetActiveSafely(p2: false);
 	}
 
-	public void SetShowEndButtonShowOrHide(bool _1)
+	public void SetShowEndButtonShowOrHide(bool p1)
 	{
-		m_showEndButton.SetActiveSafely(_1);
+		m_showEndButton.SetActiveSafely(p1);
 	}
 
-	public UIProcess GetShowOrHideUIProcess(bool _1)
+	public UIProcess GetShowOrHideUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close"));
 	}
 
 	public UIProcess GetShowEndUIProcess()
@@ -69,39 +69,39 @@ public class BattlePassLevelUpUIController : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, "ShowEnd"));
 	}
 
-	public void SetMainState(bool _1, Action _1)
+	public void SetMainState(bool p1, Action p2)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2: false, p3: true, (bool flag) =>
 		{
-			_1();
+			p2();
 		});
 	}
 
-	public void SetShowEndState(Action _1)
+	public void SetShowEndState(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("ShowEnd", _1: true, _1: false, delegate
+		m_mainStateCtrl.SetToUIStateExtra("ShowEnd", p2: true, p3: false, (bool flag) =>
 		{
-			_1();
+			p1();
 		});
 	}
 
-	public void UpdatePanel(int _1, int _1, List<BagItem> _1)
+	public void UpdatePanel(int p1, int p2, List<BagItem> p3)
 	{
 		m_itemPool.Deactive();
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p3)
 		{
 			if (item.ItemConfig == null || !item.ItemConfig.DirectUse || ConfigDataLoader.Instance.GetConfigDataItemInfo(item.m_itemId).FunType != ItemFunType.ItemFunType_TreasureBox)
 			{
-				bool _2 = false;
-				CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out _2);
-				if (_2)
+				bool p4 = false;
+				CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out p4);
+				if (p4)
 				{
 					commonItemIconUIController.RegisterDefaultItemClick();
 				}
 				commonItemIconUIController.SetItemInfo(item);
 			}
 		}
-		m_originalLevelText.text = _1.ToString();
-		m_curLevelText.text = _1.ToString();
+		m_originalLevelText.text = p1.ToString();
+		m_curLevelText.text = p2.ToString();
 	}
 }

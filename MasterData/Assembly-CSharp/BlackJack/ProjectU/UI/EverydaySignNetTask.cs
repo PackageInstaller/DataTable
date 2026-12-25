@@ -23,10 +23,10 @@ public class EverydaySignNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnEverydaySignAck(int _1, BagItem _1)
+	protected void OnEverydaySignAck(int p1, BagItem p2)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p2;
 		OnTransactionComplete();
 	}
 

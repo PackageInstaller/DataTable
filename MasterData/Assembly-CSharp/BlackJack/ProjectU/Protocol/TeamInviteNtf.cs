@@ -44,11 +44,11 @@ public sealed class TeamInviteNtf : IMessage<TeamInviteNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public TeamInviteNtf(TeamInviteNtf _1)
+	public TeamInviteNtf(TeamInviteNtf p1)
 		: this()
 	{
-		InviteInfo_ = ((_1.InviteInfo_ != null) ? _1.InviteInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InviteInfo_ = ((p1.InviteInfo_ != null) ? p1.InviteInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class TeamInviteNtf : IMessage<TeamInviteNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TeamInviteNtf);
+		return Equals(p1 as TeamInviteNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TeamInviteNtf _1)
+	public bool Equals(TeamInviteNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(InviteInfo, _1.InviteInfo))
+		if (!object.Equals(InviteInfo, p1.InviteInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class TeamInviteNtf : IMessage<TeamInviteNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InviteInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(InviteInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(InviteInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class TeamInviteNtf : IMessage<TeamInviteNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TeamInviteNtf _1)
+	public void MergeFrom(TeamInviteNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.InviteInfo_ != null)
+		if (p1.InviteInfo_ != null)
 		{
 			if (InviteInfo_ == null)
 			{
 				InviteInfo_ = new ProTeamInviteInfo();
 			}
-			InviteInfo.MergeFrom(_1.InviteInfo);
+			InviteInfo.MergeFrom(p1.InviteInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (InviteInfo_ == null)
 			{
 				InviteInfo_ = new ProTeamInviteInfo();
 			}
-			_1.ReadMessage(InviteInfo_);
+			p1.ReadMessage(InviteInfo_);
 		}
 	}
 }

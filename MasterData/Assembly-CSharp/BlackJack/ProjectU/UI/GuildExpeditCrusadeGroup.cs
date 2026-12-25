@@ -34,23 +34,23 @@ public class GuildExpeditCrusadeGroup : MonoBehaviour
 		m_rewardBtn.onClick.AddListener(OnRewardBtnClick);
 	}
 
-	public void UpdateBossCrusadeInfo(ConfigDataGuildExpeditionBossInfo _1, ILBExpeditionBossBase _1, GuildExpeditBossState _1)
+	public void UpdateBossCrusadeInfo(ConfigDataGuildExpeditionBossInfo p1, ILBExpeditionBossBase p2, GuildExpeditBossState p3)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 != null && _1 != null && GuildExpeditUIController.CanShowCrusade(_1) && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
+		if (p1 != null && p2 != null && GuildExpeditUIController.CanShowCrusade(p3) && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			m_lbInfo = _1;
-			m_bsState = _1;
-			m_stateCtrl.SetToUIStateExtra((_1 == GuildExpeditBossState.fighting) ? "Crusading" : "Crusaded");
+			m_lbInfo = p2;
+			m_bsState = p3;
+			m_stateCtrl.SetToUIStateExtra((p3 == GuildExpeditBossState.fighting) ? "Crusading" : "Crusaded");
 			UpdateProgress();
 		}
 	}
 
-	public void UpdateTime(string _1)
+	public void UpdateTime(string p1)
 	{
 		if (!(null == m_timeTxt))
 		{
-			m_timeTxt.text = _1;
+			m_timeTxt.text = p1;
 			UpdateProgress();
 		}
 	}
@@ -59,7 +59,7 @@ public class GuildExpeditCrusadeGroup : MonoBehaviour
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && m_lbInfo != null)
 		{
-			double num = (projectUPlayerContext.GetCurrServerTime() - m_lbInfo._0024VaC()).TotalSeconds / (m_lbInfo._0024waC() - m_lbInfo._0024VaC()).TotalSeconds;
+			double num = (projectUPlayerContext.GetCurrServerTime() - m_lbInfo._0024QbC()).TotalSeconds / (m_lbInfo._0024rbC() - m_lbInfo._0024QbC()).TotalSeconds;
 			m_progress.fillAmount = ((m_bsState == GuildExpeditBossState.fighting) ? ((float)num) : 1f);
 		}
 	}

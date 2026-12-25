@@ -95,14 +95,14 @@ public sealed class SBSectChallengeEndNtf : IMessage<SBSectChallengeEndNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public SBSectChallengeEndNtf(SBSectChallengeEndNtf _1)
+	public SBSectChallengeEndNtf(SBSectChallengeEndNtf p1)
 		: this()
 	{
-		IsWin_ = _1.IsWin_;
-		IsTimeout_ = _1.IsTimeout_;
-		AddForce_ = _1.AddForce_;
-		InstanceId_ = _1.InstanceId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		IsWin_ = p1.IsWin_;
+		IsTimeout_ = p1.IsTimeout_;
+		AddForce_ = p1.AddForce_;
+		InstanceId_ = p1.InstanceId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class SBSectChallengeEndNtf : IMessage<SBSectChallengeEndNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SBSectChallengeEndNtf);
+		return Equals(p1 as SBSectChallengeEndNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SBSectChallengeEndNtf _1)
+	public bool Equals(SBSectChallengeEndNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (IsTimeout != _1.IsTimeout)
+		if (IsTimeout != p1.IsTimeout)
 		{
 			return false;
 		}
-		if (AddForce != _1.AddForce)
+		if (AddForce != p1.AddForce)
 		{
 			return false;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class SBSectChallengeEndNtf : IMessage<SBSectChallengeEndNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (IsWin)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(8);
+			p1.WriteBool(IsWin);
 		}
 		if (IsTimeout)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsTimeout);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsTimeout);
 		}
 		if (AddForce != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(AddForce);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(AddForce);
 		}
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(32);
+			p1.WriteUInt64(InstanceId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class SBSectChallengeEndNtf : IMessage<SBSectChallengeEndNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SBSectChallengeEndNtf _1)
+	public void MergeFrom(SBSectChallengeEndNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.IsWin)
+			if (p1.IsWin)
 			{
-				IsWin = _1.IsWin;
+				IsWin = p1.IsWin;
 			}
-			if (_1.IsTimeout)
+			if (p1.IsTimeout)
 			{
-				IsTimeout = _1.IsTimeout;
+				IsTimeout = p1.IsTimeout;
 			}
-			if (_1.AddForce != 0)
+			if (p1.AddForce != 0)
 			{
-				AddForce = _1.AddForce;
+				AddForce = p1.AddForce;
 			}
-			if (_1.InstanceId != 0L)
+			if (p1.InstanceId != 0L)
 			{
-				InstanceId = _1.InstanceId;
+				InstanceId = p1.InstanceId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 16u:
-				IsTimeout = _1.ReadBool();
+				IsTimeout = p1.ReadBool();
 				break;
 			case 24u:
-				AddForce = _1.ReadInt32();
+				AddForce = p1.ReadInt32();
 				break;
 			case 32u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			}
 		}

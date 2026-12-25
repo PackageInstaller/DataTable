@@ -4,26 +4,26 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompControllerPVPLobby : BattleCompController
 {
-	public BattleCompControllerPVPLobby(IBattleCompOwner _1)
-		: base(_1)
+	public BattleCompControllerPVPLobby(IBattleCompOwner p1)
+		: base(p1)
 	{
 		m_configPublicInputTimeout = (uint)(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaPlayerControllerPublicInputTimeOut) * 1000);
 		m_configPublicBanPickTimeout = (uint)(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaBanPickPublicInputTimeOut) * 1000);
-		m_configPublicInputTimeout = (uint)(m_owner._0024nDC(GameInitParamType.PVPLobby_BackupTime) * 1000);
+		m_configPublicInputTimeout = (uint)(m_owner._0024iEC(GameInitParamType.PVPLobby_BackupTime) * 1000);
 	}
 
-	public void _0024Th(ControllerId _1, uint _1)
+	public void _0024Th(ControllerId p1, uint p2)
 	{
-		if (_1 < ControllerId.ControllerId_AttackPlayer0 || (int)_1 >= m_id2Controller.Length)
+		if (p1 < ControllerId.ControllerId_AttackPlayer0 || (int)p1 >= m_id2Controller.Length)
 		{
 			return;
 		}
-		BattleController battleController = m_id2Controller[(int)_1];
+		BattleController battleController = m_id2Controller[(int)p1];
 		if (battleController != null && battleController.PublicBanPickTimeout != 0)
 		{
-			if (battleController.PublicBanPickTimeout > _1)
+			if (battleController.PublicBanPickTimeout > p2)
 			{
-				battleController.PublicBanPickTimeout -= _1;
+				battleController.PublicBanPickTimeout -= p2;
 			}
 			else
 			{

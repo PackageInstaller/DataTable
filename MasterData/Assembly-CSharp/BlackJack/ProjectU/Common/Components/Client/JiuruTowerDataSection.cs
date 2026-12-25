@@ -8,11 +8,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class JiuruTowerDataSection : JiuruTowerDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		JiuruTowerDataSectionNtf jiuruTowerDataSectionNtf = _1 as JiuruTowerDataSectionNtf;
-		_0024Kcb((ushort)jiuruTowerDataSectionNtf.Version, (ushort)jiuruTowerDataSectionNtf.Version);
+		JiuruTowerDataSectionNtf jiuruTowerDataSectionNtf = p1 as JiuruTowerDataSectionNtf;
+		_0024PCb((ushort)jiuruTowerDataSectionNtf.Version, (ushort)jiuruTowerDataSectionNtf.Version);
 		m_mainChallengeTimes = jiuruTowerDataSectionNtf.MainChallengeTimes;
 		m_propertyChallengeTimes = jiuruTowerDataSectionNtf.PropertyChallengeTimes;
 		m_mainLeftChallengeTimes = jiuruTowerDataSectionNtf.MainLeftChallengeTimes;
@@ -23,7 +23,7 @@ public sealed class JiuruTowerDataSection : JiuruTowerDataSectionBase, IClientDa
 		}
 		foreach (KeyValuePair<int, ProJiuruTowerFormationInfo> formation in jiuruTowerDataSectionNtf.Formations)
 		{
-			m_formations.set_Item(formation.Key, PBTransformer._0024fBB(formation.Value));
+			m_formations.set_Item(formation.Key, PBTransformer._0024McB(formation.Value));
 		}
 	}
 

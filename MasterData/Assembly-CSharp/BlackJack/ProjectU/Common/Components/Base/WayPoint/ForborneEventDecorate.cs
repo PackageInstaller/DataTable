@@ -2,22 +2,22 @@ namespace BlackJack.ProjectU.Common.Components.Base.WayPoint;
 
 public class ForborneEventDecorate : EventDecorateBase
 {
-	public ForborneEventDecorate(IPointEvent _1)
-		: base(_1)
+	public ForborneEventDecorate(IPointEvent p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024jME(out int _1, int _1 = 0)
+	public override bool _0024AoE(out int p1, int p2 = 0)
 	{
-		if (!base._0024jME(out _1, _1))
+		if (!base._0024AoE(out p1, p2))
 		{
 			return false;
 		}
-		IPointEvent pointEvent = _0024NME()._0024IME()._0024Iqe(m_logicData.ForborneEvent);
+		IPointEvent pointEvent = _0024foE()._0024aoE()._0024Xre(m_logicData.ForborneEvent);
 		if (pointEvent == null)
 		{
 			return true;
 		}
-		return !pointEvent._0024jME(out _1, _1);
+		return !pointEvent._0024AoE(out p1, p2);
 	}
 }

@@ -324,30 +324,30 @@ public class ArenaKnockoutsSituationMainUIController : UIControllerBase
 		m_filterfinalText = m_filterBtnGroupTxt.text;
 	}
 
-	public void SetGroupType(ArenaKnockoutsGroupType _1, bool _1)
+	public void SetGroupType(ArenaKnockoutsGroupType p1, bool p2)
 	{
-		m_filterUIController.SetButtonSelectUI(_1);
-		if (m_currentGroupType == _1 && !_1)
+		m_filterUIController.SetButtonSelectUI(p1);
+		if (m_currentGroupType == p1 && !p2)
 		{
 			return;
 		}
-		m_currentGroupType = _1;
+		m_currentGroupType = p1;
 		foreach (ArenaKnockoutsPlayerItemUIController knockoutsPlayerItemUIController in m_knockoutsPlayerItemUIControllerList)
 		{
-			knockoutsPlayerItemUIController.m_knockoutsGroupType = _1;
-			knockoutsPlayerItemUIController.SetPlayerInfo(_1: true);
+			knockoutsPlayerItemUIController.m_knockoutsGroupType = p1;
+			knockoutsPlayerItemUIController.SetPlayerInfo(p1: true);
 		}
 		SetFilterBtnUI();
-		RefreshKnockoutsUI(_1: true);
-		Debug.Log($"赛程页设置当前显示的小组 groupType： {_1.ToString()}");
+		RefreshKnockoutsUI(p1: true);
+		Debug.Log($"赛程页设置当前显示的小组 groupType： {p1.ToString()}");
 	}
 
-	public void RefreshKnockoutsUI(bool _1)
+	public void RefreshKnockoutsUI(bool p1)
 	{
 		Debug.Log("StartRefreshKnockoutsUI");
 		foreach (ArenaKnockoutsPlayerItemUIController knockoutsPlayerItemUIController in m_knockoutsPlayerItemUIControllerList)
 		{
-			knockoutsPlayerItemUIController.RefreshUI(_1);
+			knockoutsPlayerItemUIController.RefreshUI(p1);
 		}
 		RefreshLineBtnUI();
 		PeakArenaPlayOffMatchupInfo roundFourMatch = ArenaKnockoutsHelper.GetRoundFourMatch(m_currentGroupType);
@@ -365,9 +365,9 @@ public class ArenaKnockoutsSituationMainUIController : UIControllerBase
 		Debug.Log("EndRefreshKnockoutsUI");
 	}
 
-	public UIProcess CreateUIProcess(CommonUIStateController _1, string _1)
+	public UIProcess CreateUIProcess(CommonUIStateController p1, string p2)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(_1, _1, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(p1, p2, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -375,13 +375,13 @@ public class ArenaKnockoutsSituationMainUIController : UIControllerBase
 	{
 		if (ArenaKnockoutsHelper.IsTicketFuncActive())
 		{
-			m_ticketUI.SetActiveSafely(_1: true);
+			m_ticketUI.SetActiveSafely(p2: true);
 			m_ticketText.text = ArenaKnockoutsHelper.GetPlayerTotalTicketCount().ToString();
 			m_ticketAddButton.SetActiveSafely(ArenaKnockoutsHelper.CanByJetton());
 		}
 		else
 		{
-			m_ticketUI.SetActiveSafely(_1: false);
+			m_ticketUI.SetActiveSafely(p2: false);
 		}
 		m_coinText.text = ArenaKnockoutsHelper.GetPlayerCurrency(CurrencyType.CurrencyType_Gold).ToString();
 		m_diamondText.text = ArenaKnockoutsHelper.GetPlayerCurrency(CurrencyType.CurrencyType_Crystal).ToString();
@@ -469,15 +469,15 @@ public class ArenaKnockoutsSituationMainUIController : UIControllerBase
 
 	private void InitWatchBattleUIPanel()
 	{
-		GameObject gameObject = UnityEngine.Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/TopArenaPrefab_ABS/TopArenaInBattleUIPrefab.prefab"), transform);
-		m_watchBattlePanelUIController = GameObjectUtility.AddControllerToGameObject<ArenaKnockoutWatchBattleUIController>(gameObject);
+		GameObject p = UnityEngine.Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/TopArenaPrefab_ABS/TopArenaInBattleUIPrefab.prefab"), transform);
+		m_watchBattlePanelUIController = GameObjectUtility.AddControllerToGameObject<ArenaKnockoutWatchBattleUIController>(p);
 		m_watchBattlePanelUIController.transform.SetParent(transform);
-		m_watchBattlePanelUIController.GetComponent<CommonUIStateController>().SetToUIStateExtra("Close", true);
+		m_watchBattlePanelUIController.GetComponent<CommonUIStateController>().SetToUIStateExtra("Close", p2: true);
 	}
 
-	private void RegisterBattleBtn(ButtonEx _1)
+	private void RegisterBattleBtn(ButtonEx p1)
 	{
-		ArenaKnockoutsBattleBtnUIController uiController = _1.GetComponent<ArenaKnockoutsBattleBtnUIController>();
+		ArenaKnockoutsBattleBtnUIController uiController = p1.GetComponent<ArenaKnockoutsBattleBtnUIController>();
 		uiController.m_button.OnClick.AddListener(() =>
 		{
 			switch (uiController.m_btnType)
@@ -536,36 +536,36 @@ public class ArenaKnockoutsSituationMainUIController : UIControllerBase
 		}
 	}
 
-	private void SetLineUI(ArenaKnockoutsPlayerState _1, int _1, int _1)
+	private void SetLineUI(ArenaKnockoutsPlayerState p1, int p2, int p3)
 	{
-		if (_1 >= 16 || _1 < 0)
+		if (p2 >= 16 || p2 < 0)
 		{
 			Debug.LogError("playerItemIndex 索引错误");
 			return;
 		}
 		CommonUIStateController commonUIStateController = null;
-		commonUIStateController = _1 switch
+		commonUIStateController = p3 switch
 		{
-			1 => m_lineUIStateControllersRoundOne.get_Item(_1), 
-			2 => m_lineUIStateControllersRoundTwo.get_Item(_1 / 2), 
-			3 => m_lineUIStateControllersRoundThree.get_Item(_1 / 4), 
-			_ => m_lineUIStateControllersRoundFour.get_Item(_1 / 8), 
+			1 => m_lineUIStateControllersRoundOne.get_Item(p2), 
+			2 => m_lineUIStateControllersRoundTwo.get_Item(p2 / 2), 
+			3 => m_lineUIStateControllersRoundThree.get_Item(p2 / 4), 
+			_ => m_lineUIStateControllersRoundFour.get_Item(p2 / 8), 
 		};
 		if (commonUIStateController != null)
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case ArenaKnockoutsPlayerState.Win:
-				commonUIStateController.SetToUIStateExtra("Winner", true, false);
+				commonUIStateController.SetToUIStateExtra("Winner", p2: true, p3: false);
 				break;
 			case ArenaKnockoutsPlayerState.Fail:
-				commonUIStateController.SetToUIStateExtra("Normal", true, false);
+				commonUIStateController.SetToUIStateExtra("Normal", p2: true, p3: false);
 				break;
 			case ArenaKnockoutsPlayerState.Fighting:
-				commonUIStateController.SetToUIStateExtra("Champion", true, false);
+				commonUIStateController.SetToUIStateExtra("Champion", p2: true, p3: false);
 				break;
 			default:
-				commonUIStateController.SetToUIStateExtra("Normal", true, false);
+				commonUIStateController.SetToUIStateExtra("Normal", p2: true, p3: false);
 				break;
 			}
 		}
@@ -573,36 +573,36 @@ public class ArenaKnockoutsSituationMainUIController : UIControllerBase
 		{
 			Debug.LogError("lineUiStateController = null");
 		}
-		Debug.Log($"SetLineUI playerItemIndex: {_1.ToString()}  round: {_1.ToString()} playerState: {_1.ToString()}");
+		Debug.Log($"SetLineUI playerItemIndex: {p2.ToString()}  round: {p3.ToString()} playerState: {p1.ToString()}");
 	}
 
-	private void SetBattleBtnUI(PeakArenaPlayOffMatchupInfo _1, int _1, int _1)
+	private void SetBattleBtnUI(PeakArenaPlayOffMatchupInfo p1, int p2, int p3)
 	{
-		if (_1 >= 16 || _1 < 0)
+		if (p2 >= 16 || p2 < 0)
 		{
 			Debug.LogError("playerItemIndex 索引错误");
 			return;
 		}
-		switch (_1)
+		switch (p3)
 		{
 		case 1:
-			m_battleBtnsRoundOne.get_Item(_1 / 2).SetBtnByMatchInfo(m_currentGroupType, _1);
+			m_battleBtnsRoundOne.get_Item(p2 / 2).SetBtnByMatchInfo(m_currentGroupType, p1);
 			break;
 		case 2:
-			m_battleBtnsRoundTwo.get_Item(_1 / 4).SetBtnByMatchInfo(m_currentGroupType, _1);
+			m_battleBtnsRoundTwo.get_Item(p2 / 4).SetBtnByMatchInfo(m_currentGroupType, p1);
 			break;
 		case 3:
-			m_battleBtnsRoundThree.get_Item(_1 / 8).SetBtnByMatchInfo(m_currentGroupType, _1);
+			m_battleBtnsRoundThree.get_Item(p2 / 8).SetBtnByMatchInfo(m_currentGroupType, p1);
 			break;
 		case 4:
-			m_battleBtnRoundFour.SetBtnByMatchInfo(m_currentGroupType, _1);
+			m_battleBtnRoundFour.SetBtnByMatchInfo(m_currentGroupType, p1);
 			break;
 		}
 	}
 
-	private void SetCenterBattleUI(PeakArenaPlayOffMatchupInfo _1)
+	private void SetCenterBattleUI(PeakArenaPlayOffMatchupInfo p1)
 	{
-		ArenaKnockoutsMatchState matchState = ArenaKnockoutsHelper.GetMatchState(_1.MatchupId);
+		ArenaKnockoutsMatchState matchState = ArenaKnockoutsHelper.GetMatchState(p1.MatchupId);
 		Debug.Log($"SetCenterBattleUI: {matchState.ToString()}");
 		if (m_currentGroupType == ArenaKnockoutsGroupType.Finals)
 		{
@@ -610,19 +610,19 @@ public class ArenaKnockoutsSituationMainUIController : UIControllerBase
 			{
 			case ArenaKnockoutsMatchState.NoMatch:
 			case ArenaKnockoutsMatchState.NotStarted:
-				m_centerFrame.SetToUIStateExtra("Final1", true, false);
+				m_centerFrame.SetToUIStateExtra("Final1", p2: true, p3: false);
 				break;
 			case ArenaKnockoutsMatchState.Fighting:
-				m_centerFrame.SetToUIStateExtra("Final3", true, false);
+				m_centerFrame.SetToUIStateExtra("Final3", p2: true, p3: false);
 				break;
 			case ArenaKnockoutsMatchState.HasResult:
-				if (_1.WinnerId == "0")
+				if (p1.WinnerId == "0")
 				{
-					m_centerFrame.SetToUIStateExtra("Final1", true, false);
+					m_centerFrame.SetToUIStateExtra("Final1", p2: true, p3: false);
 					break;
 				}
-				SetCenterHeroImage(_1.WinnerId);
-				m_centerFrame.SetToUIStateExtra("Final2", true, false);
+				SetCenterHeroImage(p1.WinnerId);
+				m_centerFrame.SetToUIStateExtra("Final2", p2: true, p3: false);
 				break;
 			}
 			return;
@@ -631,21 +631,21 @@ public class ArenaKnockoutsSituationMainUIController : UIControllerBase
 		{
 		case ArenaKnockoutsMatchState.NoMatch:
 		case ArenaKnockoutsMatchState.NotStarted:
-			m_centerFrame.SetToUIStateExtra("TeamFinal1", true, false);
+			m_centerFrame.SetToUIStateExtra("TeamFinal1", p2: true, p3: false);
 			m_centerGroupText.text = string.Format(m_centerGroupTextTem, ArenaKnockoutsHelper.GetGroupTxt(m_currentGroupType));
 			break;
 		case ArenaKnockoutsMatchState.Fighting:
 			m_centerGroupText.text = string.Format(m_centerGroupTextTem, ArenaKnockoutsHelper.GetGroupTxt(m_currentGroupType));
-			m_centerFrame.SetToUIStateExtra("TeamFinal3", true, false);
+			m_centerFrame.SetToUIStateExtra("TeamFinal3", p2: true, p3: false);
 			break;
 		case ArenaKnockoutsMatchState.HasResult:
-			if (_1.WinnerId == "0")
+			if (p1.WinnerId == "0")
 			{
-				m_centerFrame.SetToUIStateExtra("TeamFinal1", true, false);
+				m_centerFrame.SetToUIStateExtra("TeamFinal1", p2: true, p3: false);
 				break;
 			}
-			SetCenterHeroImage(_1.WinnerId);
-			m_centerFrame.SetToUIStateExtra("TeamFinal2", true, false);
+			SetCenterHeroImage(p1.WinnerId);
+			m_centerFrame.SetToUIStateExtra("TeamFinal2", p2: true, p3: false);
 			break;
 		}
 	}
@@ -704,7 +704,7 @@ public class ArenaKnockoutsSituationMainUIController : UIControllerBase
 		if (ArenaKnockoutsHelper.CheckArenaRoundFinish(8))
 		{
 			Debug.Log($"当前赛季淘汰赛已结束");
-			m_sessionInfoTipsTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlayOffMatchEnd);
+			m_sessionInfoTipsTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaPlayOffMatchEnd);
 			return;
 		}
 		int currentPlayOffRound = ArenaKnockoutsHelper.GetCurrentPlayOffRound();
@@ -713,20 +713,20 @@ public class ArenaKnockoutsSituationMainUIController : UIControllerBase
 		{
 			int nextNotFinishRound = ArenaKnockoutsHelper.GetNextNotFinishRound();
 			string roundTextByIndex = ArenaKnockoutsHelper.GetRoundTextByIndex(nextNotFinishRound);
-			if (!ArenaKnockoutsHelper.GetRoundStartTime(m_seasonId, nextNotFinishRound, out var ))
+			if (!ArenaKnockoutsHelper.GetRoundStartTime(m_seasonId, nextNotFinishRound, out var p))
 			{
 				Debug.LogError($"无法获取轮次开始时间 赛季id： {m_seasonId.ToString()}  轮次： {nextNotFinishRound.ToString()}");
-				m_sessionInfoTipsTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlayOffMatchEnd);
+				m_sessionInfoTipsTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaPlayOffMatchEnd);
 				return;
 			}
 			Debug.Log($"当前赛季淘汰赛未结束  下轮未开始 赛季id： {m_seasonId.ToString()}  下个轮次： {nextNotFinishRound.ToString()}");
-			m_sessionInfoTipsTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlayOffSchedule), roundTextByIndex, .Month.ToString(), .Day.ToString(), .ToString("HH:mm"));
+			m_sessionInfoTipsTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaPlayOffSchedule), roundTextByIndex, p.Month.ToString(), p.Day.ToString(), p.ToString("HH:mm"));
 		}
 		else
 		{
 			Debug.Log($"当前赛季淘汰赛未结束  某轮进行中 赛季id： {m_seasonId.ToString()}  轮次： {currentPlayOffRound.ToString()}");
 			string roundTextByIndex2 = ArenaKnockoutsHelper.GetRoundTextByIndex(currentPlayOffRound);
-			m_sessionInfoTipsTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlayOffOnSchedule), roundTextByIndex2);
+			m_sessionInfoTipsTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaPlayOffOnSchedule), roundTextByIndex2);
 		}
 	}
 
@@ -737,14 +737,14 @@ public class ArenaKnockoutsSituationMainUIController : UIControllerBase
 			m_filterBtnGroupTxt.text = m_filterfinalText;
 			return;
 		}
-		ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_DivideGroup);
-		string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_DivideGroup), ArenaKnockoutsHelper.GetGroupTxt(m_currentGroupType));
+		ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_DivideGroup);
+		string text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_DivideGroup), ArenaKnockoutsHelper.GetGroupTxt(m_currentGroupType));
 		m_filterBtnGroupTxt.text = text;
 	}
 
-	private void SetCenterHeroImage(string _1)
+	private void SetCenterHeroImage(string p1)
 	{
-		UserSummary userSummaryFromId = ArenaKnockoutsHelper.GetUserSummaryFromId(_1);
+		UserSummary userSummaryFromId = ArenaKnockoutsHelper.GetUserSummaryFromId(p1);
 		if (userSummaryFromId == null)
 		{
 			Debug.LogError("Winner userSummary is null");

@@ -6,10 +6,10 @@ public class ReplayStateProcessClip : ProcessClip
 {
 	private bool m_isReplaying;
 
-	public static ProcessClip Create(bool _1)
+	public static ProcessClip Create(bool p1)
 	{
 		ReplayStateProcessClip replayStateProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ReplayStateProcessClip>();
-		replayStateProcessClip.m_isReplaying = _1;
+		replayStateProcessClip.m_isReplaying = p1;
 		return replayStateProcessClip;
 	}
 

@@ -6,11 +6,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class TianDiJourneyDataSection : TianDiJourneyDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		TianDiJourneyDataSectionNtf tianDiJourneyDataSectionNtf = _1 as TianDiJourneyDataSectionNtf;
-		_0024Kcb((ushort)tianDiJourneyDataSectionNtf.Version, (ushort)tianDiJourneyDataSectionNtf.Version);
+		TianDiJourneyDataSectionNtf tianDiJourneyDataSectionNtf = p1 as TianDiJourneyDataSectionNtf;
+		_0024PCb((ushort)tianDiJourneyDataSectionNtf.Version, (ushort)tianDiJourneyDataSectionNtf.Version);
 		if (tianDiJourneyDataSectionNtf.MilestoneInfo == null)
 		{
 			return;
@@ -19,7 +19,7 @@ public sealed class TianDiJourneyDataSection : TianDiJourneyDataSectionBase, ICl
 		{
 			foreach (ProTianDiJourneyMilestoneItemInfo milestoneItem in tianDiJourneyDataSectionNtf.MilestoneInfo.MilestoneItems)
 			{
-				m_milestonePersistentInfos.Add(PBTransformer._0024FgB(milestoneItem));
+				m_milestonePersistentInfos.Add(PBTransformer._0024nGB(milestoneItem));
 			}
 		}
 		if (tianDiJourneyDataSectionNtf.MilestoneInfo.ParticipatedActivityRecords != null)
@@ -36,28 +36,28 @@ public sealed class TianDiJourneyDataSection : TianDiJourneyDataSectionBase, ICl
 		{
 			foreach (ProTianDiJourneyActivityHistory item in tianDiJourneyDataSectionNtf.MilestoneInfo.ActivityHistory)
 			{
-				m_operationalActivityHistoryList.Add(PBTransformer._0024HgB(item));
+				m_operationalActivityHistoryList.Add(PBTransformer._0024pGB(item));
 			}
 		}
 		if (tianDiJourneyDataSectionNtf.MilestoneInfo.ClimbTowerHistroyList != null)
 		{
 			foreach (ProTianDiJourneyClimbTowerRecord climbTowerHistroy in tianDiJourneyDataSectionNtf.MilestoneInfo.ClimbTowerHistroyList)
 			{
-				m_climbTowerHistroyList.Add(climbTowerHistroy.TowerId, PBTransformer._0024IgB(climbTowerHistroy));
+				m_climbTowerHistroyList.Add(climbTowerHistroy.TowerId, PBTransformer._0024qGB(climbTowerHistroy));
 			}
 		}
 		if (tianDiJourneyDataSectionNtf.MilestoneInfo.AbyssChallengeHardItems != null)
 		{
 			foreach (ProTianDiJourneyAbyssChallengeHardItem abyssChallengeHardItem in tianDiJourneyDataSectionNtf.MilestoneInfo.AbyssChallengeHardItems)
 			{
-				m_abyssChallengeHardRecordList.Add(PBTransformer._0024JgB(abyssChallengeHardItem));
+				m_abyssChallengeHardRecordList.Add(PBTransformer._0024rGB(abyssChallengeHardItem));
 			}
 		}
 		if (tianDiJourneyDataSectionNtf.MilestoneInfo.SBSectSeasonRecords != null)
 		{
 			foreach (ProTianDiJourneySBSectSeasonRecord sBSectSeasonRecord in tianDiJourneyDataSectionNtf.MilestoneInfo.SBSectSeasonRecords)
 			{
-				TianDiJourneySBSectSeasonRecord value = PBTransformer._0024KgB(sBSectSeasonRecord);
+				TianDiJourneySBSectSeasonRecord value = PBTransformer._0024sGB(sBSectSeasonRecord);
 				m_sBSectSeasonRecordDict.Add(sBSectSeasonRecord.SeasonId, value);
 			}
 		}
@@ -67,7 +67,7 @@ public sealed class TianDiJourneyDataSection : TianDiJourneyDataSectionBase, ICl
 		}
 		foreach (ProTianDiJourneyGDTribulationBossRecord gDTribulationRecord in tianDiJourneyDataSectionNtf.MilestoneInfo.GDTribulationRecords)
 		{
-			TianDiJourneyGDTribulationBossRecord tianDiJourneyGDTribulationBossRecord = PBTransformer._0024LgB(gDTribulationRecord);
+			TianDiJourneyGDTribulationBossRecord tianDiJourneyGDTribulationBossRecord = PBTransformer._0024tGB(gDTribulationRecord);
 			if (tianDiJourneyGDTribulationBossRecord != null)
 			{
 				m_gdTribulationBossRecord.set_Item(tianDiJourneyGDTribulationBossRecord.EntryId, tianDiJourneyGDTribulationBossRecord);

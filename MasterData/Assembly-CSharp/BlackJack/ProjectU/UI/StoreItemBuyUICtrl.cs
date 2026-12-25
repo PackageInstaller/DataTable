@@ -100,7 +100,7 @@ public class StoreItemBuyUICtrl : UIControllerBase
 		m_GiftBuyCtrl = GameObjectUtility.AddControllerToGameObject<GiftBuyCtrl>(m_ChestDes);
 		m_MonthCardCtrl = GameObjectUtility.AddControllerToGameObject<MonthCardBuyCtrl>(m_MonthCardDes);
 		m_ItemInputBuyCtrl = GameObjectUtility.AddControllerToGameObject<ItemBuyInputCtrl>(m_ItemInputDes);
-		m_ItemInputBuyCtrl.SetButtonClickListener("m_btnCancel", delegate
+		m_ItemInputBuyCtrl.SetButtonClickListener("m_btnCancel", (UIControllerBase p1) =>
 		{
 			if (OnCloseTask != null)
 			{
@@ -113,65 +113,65 @@ public class StoreItemBuyUICtrl : UIControllerBase
 		m_ItemInputBuyCtrl.OnBuyOperation = OnBuy;
 	}
 
-	public void ShowGift(GiftWareItemData _1)
+	public void ShowGift(GiftWareItemData p1)
 	{
 		m_commonUIState.SetToUIStateExtra("Show");
 		m_leftUIState.SetToUIStateExtra("Item");
 		m_rightUIState.SetToUIStateExtra("Chest");
-		m_imgItem.SetSpriteSafely(AssetUtility.GetSprite(_1.ItemCfg.BigAdvertisingImage));
-		if (_1.ItemCfg.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_FixedTime)
+		m_imgItem.SetSpriteSafely(AssetUtility.GetSprite(p1.ItemCfg.BigAdvertisingImage));
+		if (p1.ItemCfg.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_FixedTime)
 		{
 			m_leftItemUIState.SetToUIStateExtra("Limit");
-			if (_1.ItemCfg.StoreItemRefreshParam == 1)
+			if (p1.ItemCfg.StoreItemRefreshParam == 1)
 			{
-				string arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_DayBuyLimit), _1.ItemCfg.Count);
+				string arg = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_DayBuyLimit), p1.ItemCfg.Count);
 				m_txtLimitBuy.text = $"{arg}";
 			}
 			else
 			{
-				string arg2 = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit), _1.ItemCfg.Count);
-				string arg3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-				m_txtLimitBuy.text = $"{_1.ItemCfg.StoreItemRefreshParam}{arg3}{arg2}";
+				string arg2 = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_BuyLimit), p1.ItemCfg.Count);
+				string arg3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+				m_txtLimitBuy.text = $"{p1.ItemCfg.StoreItemRefreshParam}{arg3}{arg2}";
 			}
-			m_txtLimitCount.text = $"({_1.BoughtCount}/{_1.ItemCfg.Count})";
+			m_txtLimitCount.text = $"({p1.BoughtCount}/{p1.ItemCfg.Count})";
 		}
-		else if (_1.ItemCfg.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_WeekTime)
+		else if (p1.ItemCfg.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_WeekTime)
 		{
 			m_leftItemUIState.SetToUIStateExtra("Limit");
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_WeekBuyLimit);
-			m_txtLimitBuy.text = string.Format(format, _1.ItemCfg.Count);
-			m_txtLimitCount.text = $"({_1.BoughtCount}/{_1.ItemCfg.Count})";
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_WeekBuyLimit);
+			m_txtLimitBuy.text = string.Format(format, p1.ItemCfg.Count);
+			m_txtLimitCount.text = $"({p1.BoughtCount}/{p1.ItemCfg.Count})";
 		}
-		else if (_1.ItemCfg.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_MonthTime)
+		else if (p1.ItemCfg.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_MonthTime)
 		{
 			m_leftItemUIState.SetToUIStateExtra("Limit");
-			string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_MonthBuyLimit);
-			m_txtLimitBuy.text = string.Format(format2, _1.ItemCfg.Count);
-			m_txtLimitCount.text = $"({_1.BoughtCount}/{_1.ItemCfg.Count})";
+			string format2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_MonthBuyLimit);
+			m_txtLimitBuy.text = string.Format(format2, p1.ItemCfg.Count);
+			m_txtLimitCount.text = $"({p1.BoughtCount}/{p1.ItemCfg.Count})";
 		}
-		else if (_1.ItemCfg.Count > 0)
+		else if (p1.ItemCfg.Count > 0)
 		{
 			m_leftItemUIState.SetToUIStateExtra("Limit");
-			string format3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit);
-			m_txtLimitBuy.text = string.Format(format3, _1.ItemCfg.Count);
-			m_txtLimitCount.text = $"({_1.BoughtCount}/{_1.ItemCfg.Count})";
+			string format3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_BuyLimit);
+			m_txtLimitBuy.text = string.Format(format3, p1.ItemCfg.Count);
+			m_txtLimitCount.text = $"({p1.BoughtCount}/{p1.ItemCfg.Count})";
 		}
 		else
 		{
-			m_leftItemUIState.SetActiveSafely(_1: false);
+			m_leftItemUIState.SetActiveSafely(p2: false);
 		}
-		m_txtItemName.text = ConfigDataUtils._0024MGb(_1.ItemCfg.NameStrKey);
+		m_txtItemName.text = ConfigDataUtils._0024Shb(p1.ItemCfg.NameStrKey);
 		m_txtCount.text = "";
-		m_GiftBuyCtrl.Show(_1);
-		UpdateCurrencyInfo(_1.ItemGold.itemfix);
+		m_GiftBuyCtrl.Show(p1);
+		UpdateCurrencyInfo(p1.ItemGold.itemfix);
 	}
 
-	public void ShowMonthCard(PrivilegeWareItemData _1)
+	public void ShowMonthCard(PrivilegeWareItemData p1)
 	{
 		m_commonUIState.SetToUIStateExtra("Show");
 		m_leftUIState.SetToUIStateExtra("MonthCard");
 		m_rightUIState.SetToUIStateExtra("MonthCardDesc");
-		m_txtItemName.text = ConfigDataUtils._0024MGb(_1.ItemCfg.NameStrKey);
+		m_txtItemName.text = ConfigDataUtils._0024Shb(p1.ItemCfg.NameStrKey);
 		if (spineObj != null)
 		{
 			UnityEngine.Object.Destroy(spineObj);
@@ -179,7 +179,7 @@ public class StoreItemBuyUICtrl : UIControllerBase
 		}
 		if (m_goSpineDummy != null)
 		{
-			ConfigDataMonthCardInfo configDataMonthCardInfo = ConfigDataLoader.Instance.GetConfigDataMonthCardInfo(_1.ItemCfg.GiftParams1);
+			ConfigDataMonthCardInfo configDataMonthCardInfo = ConfigDataLoader.Instance.GetConfigDataMonthCardInfo(p1.ItemCfg.GiftParams1);
 			if (configDataMonthCardInfo != null)
 			{
 				GameObject asset = AssetUtility.GetAsset<GameObject>(configDataMonthCardInfo.Spine);
@@ -196,15 +196,15 @@ public class StoreItemBuyUICtrl : UIControllerBase
 			}
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		MonthCard monthCard = projectUPlayerContext.GamePlayer._0024aZD(_1.ItemCfg.GiftParams1);
+		MonthCard monthCard = projectUPlayerContext.GamePlayer._0024cAe(p1.ItemCfg.GiftParams1);
 		if (monthCard != null)
 		{
 			if (monthCard.ExpiredTime >= projectUPlayerContext.GetCurrServerTime())
 			{
 				m_stateMonthCard.SetToUIStateExtra("Surplus");
-				ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-				TimeSpan timeSpan = monthCard.ExpiredTime - projectUPlayerContext.GetCurrServerTime();
-				m_txtRemainDays.text = UIUtility.TimeSpanToStringJustDay(timeSpan);
+				ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+				TimeSpan p2 = monthCard.ExpiredTime - projectUPlayerContext.GetCurrServerTime();
+				m_txtRemainDays.text = UIUtility.TimeSpanToStringJustDay(p2);
 			}
 			else
 			{
@@ -213,15 +213,15 @@ public class StoreItemBuyUICtrl : UIControllerBase
 		}
 		else
 		{
-			m_stateMonthCard.SetActiveSafely(_1: false);
+			m_stateMonthCard.SetActiveSafely(p2: false);
 		}
-		m_MonthCardCtrl.Show(_1, monthCard);
+		m_MonthCardCtrl.Show(p1, monthCard);
 		UpdateCurrencyInfo(null);
 	}
 
-	public void ShowGoldItem(GoldWareItemData _1, int _1)
+	public void ShowGoldItem(GoldWareItemData p1, int p2)
 	{
-		bool num = _1.itemfix != null && _1.itemfix._0024UHb() > 0;
+		bool num = p1.itemfix != null && p1.itemfix._0024AIb() > 0;
 		m_commonUIState.SetToUIStateExtra("Show");
 		m_leftUIState.SetToUIStateExtra("Item");
 		if (num)
@@ -233,49 +233,49 @@ public class StoreItemBuyUICtrl : UIControllerBase
 			m_rightUIState.SetToUIStateExtra("ItemDesc");
 		}
 		string text = "Have";
-		if (_1.IsLevelGift)
+		if (p1.IsLevelGift)
 		{
 			text = "Limit";
 		}
 		m_leftItemUIState.SetToUIStateExtra(text);
 		if (text == "Limit")
 		{
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit);
-			m_txtLimitBuy.text = string.Format(format, _1.maxtimes);
-			m_txtLimitCount.text = $"({_1.itemfix._0024THb()}/{_1.maxtimes})";
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_BuyLimit);
+			m_txtLimitBuy.text = string.Format(format, p1.maxtimes);
+			m_txtLimitCount.text = $"({p1.itemfix._0024Zib()}/{p1.maxtimes})";
 		}
 		else
 		{
 			m_txtLimitBuy.text = string.Empty;
 			m_txtLimitCount.text = string.Empty;
 		}
-		ItemUIInfo itemUIInfo = UIUtility.GetItemUIInfo(_1.info.ItemId, _1.info.ItemType);
+		ItemUIInfo itemUIInfo = UIUtility.GetItemUIInfo(p1.info.ItemId, p1.info.ItemType);
 		m_imgItem.sprite = AssetUtility.GetSprite(itemUIInfo.m_icon);
-		m_txtCount.text = _1.info.Count.ToString();
+		m_txtCount.text = p1.info.Count.ToString();
 		m_txtItemName.text = itemUIInfo.m_name;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1.info.ItemType != ItemType.ItemType_Currency)
+		if (p1.info.ItemType != ItemType.ItemType_Currency)
 		{
-			m_txtHasValue.text = projectUPlayerContext.GamePlayer._0024Qtd(_1.info.ItemId, _1.info.ItemType).ToString();
+			m_txtHasValue.text = projectUPlayerContext.GamePlayer._0024Sud(p1.info.ItemId, p1.info.ItemType).ToString();
 		}
 		else
 		{
-			m_txtHasValue.text = projectUPlayerContext.GamePlayer._0024ajD((CurrencyType)_1.info.ItemId).ToString();
+			m_txtHasValue.text = projectUPlayerContext.GamePlayer._0024ckD((CurrencyType)p1.info.ItemId).ToString();
 		}
 		if (num)
 		{
-			m_ItemInputBuyCtrl.Show(_1, itemUIInfo, _1);
+			m_ItemInputBuyCtrl.Show(p1, itemUIInfo, p2);
 		}
 		else
 		{
-			m_ItemBuyCtrl.Show(_1, itemUIInfo);
+			m_ItemBuyCtrl.Show(p1, itemUIInfo);
 		}
-		UpdateCurrencyInfo(_1.itemfix);
+		UpdateCurrencyInfo(p1.itemfix);
 	}
 
-	public void ShowBagItem(GoldWareItemData _1, BagItem _1, int _1)
+	public void ShowBagItem(GoldWareItemData p1, BagItem p2, int p3)
 	{
-		bool num = _1.itemfix != null && _1.itemfix._0024UHb() > 0;
+		bool num = p1.itemfix != null && p1.itemfix._0024AIb() > 0;
 		m_commonUIState.SetToUIStateExtra("Show");
 		m_leftUIState.SetToUIStateExtra("Item");
 		if (num)
@@ -287,38 +287,38 @@ public class StoreItemBuyUICtrl : UIControllerBase
 			m_rightUIState.SetToUIStateExtra("ItemDesc");
 		}
 		m_leftItemUIState.SetToUIStateExtra("Have");
-		ItemUIInfo itemUIInfo = UIUtility.GetItemUIInfo(_1.m_itemId, _1.m_type);
+		ItemUIInfo itemUIInfo = UIUtility.GetItemUIInfo(p2.m_itemId, p2.m_type);
 		m_imgItem.sprite = AssetUtility.GetSprite(itemUIInfo.m_icon);
-		m_txtCount.text = _1.m_count.ToString();
+		m_txtCount.text = p2.m_count.ToString();
 		m_txtItemName.text = itemUIInfo.m_name;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		m_txtHasValue.text = projectUPlayerContext.GamePlayer._0024Qtd(_1.m_itemId, _1.m_type).ToString();
+		m_txtHasValue.text = projectUPlayerContext.GamePlayer._0024Sud(p2.m_itemId, p2.m_type).ToString();
 		if (num)
 		{
-			m_ItemInputBuyCtrl.Show(_1, _1, itemUIInfo, _1);
+			m_ItemInputBuyCtrl.Show(p1, p2, itemUIInfo, p3);
 		}
 		else
 		{
-			m_ItemBuyCtrl.Show(_1, _1, itemUIInfo);
+			m_ItemBuyCtrl.Show(p1, p2, itemUIInfo);
 		}
-		UpdateCurrencyInfo(_1.itemfix);
+		UpdateCurrencyInfo(p1.itemfix);
 	}
 
-	public void OnClose(Action _1)
+	public void OnClose(Action p1)
 	{
-		m_commonUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_commonUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			_1();
+			p1();
 		});
-		m_currencyNumberGroup.SetActiveSafely(_1: false);
+		m_currencyNumberGroup.SetActiveSafely(p2: false);
 	}
 
-	public void OnBuy(int _1)
+	public void OnBuy(int p1)
 	{
 		bool flag = true;
 		if (OnBuyConfirm != null)
 		{
-			flag = OnBuyConfirm(_1);
+			flag = OnBuyConfirm(p1);
 		}
 		if (flag && OnCloseTask != null)
 		{
@@ -336,25 +336,25 @@ public class StoreItemBuyUICtrl : UIControllerBase
 		}
 	}
 
-	public void OnItemOrMonthCardBuy(UIControllerBase _1)
+	public void OnItemOrMonthCardBuy(UIControllerBase p1)
 	{
 		OnBuy(1);
 	}
 
-	private void UpdateCurrencyInfo(FixedStoreItem _1)
+	private void UpdateCurrencyInfo(FixedStoreItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_currencyNumberGroup.SetActiveSafely(_1: false);
+			m_currencyNumberGroup.SetActiveSafely(p2: false);
 			return;
 		}
-		if (_1._0024nHb() != CurrencyType.CurrencyType_SoulCoin && _1._0024nHb() != CurrencyType.CurrencyType_SoulCoin2)
+		if (p1._0024tib() != CurrencyType.CurrencyType_SoulCoin && p1._0024tib() != CurrencyType.CurrencyType_SoulCoin2)
 		{
-			m_currencyNumberGroup.SetActiveSafely(_1: false);
+			m_currencyNumberGroup.SetActiveSafely(p2: false);
 			return;
 		}
-		m_currencyNumberGroup.SetActiveSafely(_1: true);
-		m_currencyText.SetTextSafely(GameStaticVar.gamePlayer._0024ajD(_1._0024nHb()).ToString());
-		UIUtility.SetItemIcon(m_currencyIcon, (int)_1._0024nHb(), ItemType.ItemType_Currency);
+		m_currencyNumberGroup.SetActiveSafely(p2: true);
+		m_currencyText.SetTextSafely(GameStaticVar.gamePlayer._0024ckD(p1._0024tib()).ToString());
+		UIUtility.SetItemIcon(m_currencyIcon, (int)p1._0024tib(), ItemType.ItemType_Currency);
 	}
 }

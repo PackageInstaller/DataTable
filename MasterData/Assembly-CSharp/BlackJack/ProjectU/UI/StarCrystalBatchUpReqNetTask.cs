@@ -19,12 +19,12 @@ public class StarCrystalBatchUpReqNetTask : NetWorkTaskBase
 
 	public int slotType { get; private set; }
 
-	public StarCrystalBatchUpReqNetTask(int _1, int _1, int _1, IEnumerable<BagItem> _1)
+	public StarCrystalBatchUpReqNetTask(int p1, int p2, int p3, IEnumerable<BagItem> p4)
 	{
-		charId = _1;
-		slotId = _1;
-		materialId = _1;
-		lowMaterials = _1;
+		charId = p1;
+		slotId = p2;
+		materialId = p3;
+		lowMaterials = p4;
 	}
 
 	protected override bool StartNetWorking()
@@ -44,12 +44,12 @@ public class StarCrystalBatchUpReqNetTask : NetWorkTaskBase
 		m_playerContext.EventOnCharacterStarCrystalCondenseSparkleUpAck -= OnBatchUpReqAck;
 	}
 
-	private void OnBatchUpReqAck(int _1, int _1, int _1, int _1, int _1, int _1, int _1, IEnumerable<BagItem> _1)
+	private void OnBatchUpReqAck(int p1, int p2, int p3, int p4, int p5, int p6, int p7, IEnumerable<BagItem> p8)
 	{
-		Result = _1;
-		rawStarCrystalId = _1;
-		afterSparkleUpStarCrystalId = _1;
-		slotType = _1;
+		Result = p1;
+		rawStarCrystalId = p5;
+		afterSparkleUpStarCrystalId = p6;
+		slotType = p7;
 		OnTransactionComplete();
 	}
 }

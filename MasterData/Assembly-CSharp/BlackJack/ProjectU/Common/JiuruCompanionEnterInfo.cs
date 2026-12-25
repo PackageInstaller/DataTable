@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class JiuruCompanionEnterInfo : IComparable<JiuruCompanionEnterInfo>
 {
 	[CompilerGenerated]
-	private int _0024BJA;
+	private int _0024TJA;
 
 	[CompilerGenerated]
-	private int _0024cJA;
+	private int _0024uJA;
 
 	[CompilerGenerated]
-	private int _0024CJA;
+	private int _0024UJA;
 
 	public int EnterType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024BJA;
+			return _0024TJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BJA = value;
+			_0024TJA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class JiuruCompanionEnterInfo : IComparable<JiuruCompanionEnterInfo>
 		[CompilerGenerated]
 		get
 		{
-			return _0024cJA;
+			return _0024uJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cJA = value;
+			_0024uJA = value;
 		}
 	}
 
@@ -47,37 +47,37 @@ public class JiuruCompanionEnterInfo : IComparable<JiuruCompanionEnterInfo>
 		[CompilerGenerated]
 		get
 		{
-			return _0024CJA;
+			return _0024UJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CJA = value;
+			_0024UJA = value;
 		}
 	}
 
-	public int CompareTo(JiuruCompanionEnterInfo _1)
+	public int CompareTo(JiuruCompanionEnterInfo p1)
 	{
-		if (EnterType != _1.EnterType)
+		if (EnterType != p1.EnterType)
 		{
-			return EnterType - _1.EnterType;
+			return EnterType - p1.EnterType;
 		}
-		if (DifficultyLevel != _1.DifficultyLevel)
+		if (DifficultyLevel != p1.DifficultyLevel)
 		{
-			return DifficultyLevel - _1.DifficultyLevel;
+			return DifficultyLevel - p1.DifficultyLevel;
 		}
-		return Grade - _1.Grade;
+		return Grade - p1.Grade;
 	}
 
 	[SpecialName]
-	public static bool _0024ijb(JiuruCompanionEnterInfo _1, JiuruCompanionEnterInfo _1)
+	public static bool _0024oJb(JiuruCompanionEnterInfo p1, JiuruCompanionEnterInfo p2)
 	{
-		return _1.CompareTo(_1) < 0;
+		return p1.CompareTo(p2) < 0;
 	}
 
 	[SpecialName]
-	public static bool _0024Ijb(JiuruCompanionEnterInfo _1, JiuruCompanionEnterInfo _1)
+	public static bool _0024OJb(JiuruCompanionEnterInfo p1, JiuruCompanionEnterInfo p2)
 	{
-		return _1.CompareTo(_1) > 0;
+		return p1.CompareTo(p2) > 0;
 	}
 }

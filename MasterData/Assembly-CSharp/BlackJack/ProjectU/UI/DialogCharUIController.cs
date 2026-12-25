@@ -19,12 +19,12 @@ public class DialogCharUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_actorWrap.Init(m_flatActor);
-		SetToUIStateExtra(false, true);
+		SetToUIStateExtra(p1: false, p2: true);
 	}
 
-	public void UpdateCharImageType(int _1)
+	public void UpdateCharImageType(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 1:
 			m_actorWrap.SetIsHalf();
@@ -35,19 +35,19 @@ public class DialogCharUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateCharImage(int _1, int _1, bool _1)
+	public void UpdateCharImage(int p1, int p2, bool p3)
 	{
-		ConfigDataCharacterPicture configDataCharacterPicture = ConfigDataLoader.Instance.GetConfigDataCharacterPicture(_1);
+		ConfigDataCharacterPicture configDataCharacterPicture = ConfigDataLoader.Instance.GetConfigDataCharacterPicture(p1);
 		if (configDataCharacterPicture != null)
 		{
-			m_actorWrap.SetActor(configDataCharacterPicture.ID, (_1 == 1) ? EFlatActorRootType.DialogSmall : EFlatActorRootType.DialogLarge, EFlatActorResourceType.Picture);
+			m_actorWrap.SetActor(configDataCharacterPicture.ID, (p2 == 1) ? EFlatActorRootType.DialogSmall : EFlatActorRootType.DialogLarge, EFlatActorResourceType.Picture);
 		}
-		m_actorWrap.UpdateSpineBlur(_1);
+		m_actorWrap.UpdateSpineBlur(p3);
 	}
 
-	public void UpdateCharImageColor(bool _1)
+	public void UpdateCharImageColor(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_actorWrap.SetNormalColor();
 		}
@@ -57,19 +57,19 @@ public class DialogCharUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateCharEmotion(bool _1, string _1, string _1)
+	public void UpdateCharEmotion(bool p1, string p2, string p3)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_actorWrap.Play(_1, _1, 0.2f, _1: true);
+			m_actorWrap.Play(p2, p3, 0.2f, p4: true);
 		}
 	}
 
-	public void UpdateCharMonthAnimation(bool _1, int _1, bool _1)
+	public void UpdateCharMonthAnimation(bool p1, int p2, bool p3)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_actorWrap.StartMouthOpenClose(_1, _1);
+			m_actorWrap.StartMouthOpenClose(p2, p3);
 		}
 		else
 		{
@@ -77,14 +77,14 @@ public class DialogCharUIController : UIControllerBase
 		}
 	}
 
-	public UIPlayingEffectInfo GetCharUIPlayingInfo(bool _1, bool _1 = false, bool _1 = false)
+	public UIPlayingEffectInfo GetCharUIPlayingInfo(bool p1, bool p2 = false, bool p3 = false)
 	{
-		return new UIPlayingEffectInfo(m_charUIState, _1 ? "In" : "Out", _1, _1);
+		return new UIPlayingEffectInfo(m_charUIState, p1 ? "In" : "Out", p2, p3);
 	}
 
-	public void SetToUIStateExtra(bool _1, bool _1 = false, bool _1 = false)
+	public void SetToUIStateExtra(bool p1, bool p2 = false, bool p3 = false)
 	{
-		m_charUIState.SetToUIStateExtra(_1 ? "In" : "Out", _1, _1);
+		m_charUIState.SetToUIStateExtra(p1 ? "In" : "Out", p2, p3);
 	}
 
 	public void ClearFlatActorWrap()

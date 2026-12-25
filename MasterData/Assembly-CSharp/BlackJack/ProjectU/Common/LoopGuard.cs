@@ -6,38 +6,38 @@ namespace BlackJack.ProjectU.Common;
 public class LoopGuard : IDisposable
 {
 	[CompilerGenerated]
-	private string _0024Wx;
+	private string _0024nX;
 
 	[CompilerGenerated]
-	private string _0024xx;
+	private string _0024NX;
 
 	[CompilerGenerated]
-	private int _0024Xx;
+	private int _0024oX;
 
 	[CompilerGenerated]
-	private int _0024yx;
+	private int _0024OX;
 
-	private readonly Action<string, object[]> _0024Yx;
+	private readonly Action<string, object[]> _0024pX;
 
-	private object[] _0024zx;
+	private object[] _0024PX;
 
-	private int _0024Zx;
+	private int _0024qX;
 
-	private int _0024aX;
+	private int _0024QX;
 
-	private bool _0024AX;
+	private bool _0024rX;
 
 	public string Name
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Wx;
+			return _0024nX;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024Wx = value;
+			_0024nX = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class LoopGuard : IDisposable
 		[CompilerGenerated]
 		get
 		{
-			return _0024xx;
+			return _0024NX;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024xx = value;
+			_0024NX = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class LoopGuard : IDisposable
 		[CompilerGenerated]
 		get
 		{
-			return _0024Xx;
+			return _0024oX;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024Xx = value;
+			_0024oX = value;
 		}
 	}
 
@@ -74,63 +74,63 @@ public class LoopGuard : IDisposable
 		[CompilerGenerated]
 		get
 		{
-			return _0024yx;
+			return _0024OX;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024yx = value;
+			_0024OX = value;
 		}
 	}
 
-	public LoopGuard(string _1, string _1, int _1, int _1, Action<string, object[]> _1, params object[] _1)
+	public LoopGuard(string p1, string p2, int p3, int p4, Action<string, object[]> p5, params object[] p6)
 	{
-		Name = _1;
-		Frequency = _1;
-		Info = _1;
-		_0024Yx = _1;
-		_0024Zx = _1;
-		_0024aX = _1;
-		_0024zx = _1;
+		Name = p1;
+		Frequency = p3;
+		Info = p2;
+		_0024pX = p5;
+		_0024qX = p3;
+		_0024QX = p4;
+		_0024PX = p6;
 	}
 
 	public void Dispose()
 	{
-		if (_0024Zx > Frequency)
+		if (_0024qX > Frequency)
 		{
-			_0024Yx($"LoopGuard End name:{Name} loopCount: {LoopCount} isForceBreak:{_0024AX} info:{Info}", _0024zx);
+			_0024pX($"LoopGuard End name:{Name} loopCount: {LoopCount} isForceBreak:{_0024rX} info:{Info}", _0024PX);
 		}
 	}
 
-	public void _0024Rdb()
+	public void _0024xDb()
 	{
 		LoopCount++;
-		if (LoopCount >= _0024Zx)
+		if (LoopCount >= _0024qX)
 		{
-			_0024Sdb();
-			_0024Zx += Frequency;
+			_0024yDb();
+			_0024qX += Frequency;
 		}
 	}
 
-	public bool _0024sdb()
+	public bool _0024XDb()
 	{
-		if (_0024aX == 0)
+		if (_0024QX == 0)
 		{
 			return false;
 		}
-		if (_0024AX)
+		if (_0024rX)
 		{
-			return _0024AX;
+			return _0024rX;
 		}
-		_0024AX = LoopCount > _0024aX;
-		return _0024AX;
+		_0024rX = LoopCount > _0024QX;
+		return _0024rX;
 	}
 
-	private void _0024Sdb()
+	private void _0024yDb()
 	{
-		if (_0024Yx != null)
+		if (_0024pX != null)
 		{
-			_0024Yx($"LoopGuard name:{Name} loopCount:{LoopCount}, Info {Info}", _0024zx);
+			_0024pX($"LoopGuard name:{Name} loopCount:{LoopCount}, Info {Info}", _0024PX);
 		}
 	}
 }

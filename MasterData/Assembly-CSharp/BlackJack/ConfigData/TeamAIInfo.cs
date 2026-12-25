@@ -36,7 +36,7 @@ public sealed class TeamAIInfo : IMessage<TeamAIInfo>, IMessage, IEquatable<Team
 	public static MessageParser<TeamAIInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(220);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(225);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -112,15 +112,15 @@ public sealed class TeamAIInfo : IMessage<TeamAIInfo>, IMessage, IEquatable<Team
 	}
 
 	[DebuggerNonUserCode]
-	public TeamAIInfo(TeamAIInfo _1)
+	public TeamAIInfo(TeamAIInfo p1)
 		: this()
 	{
-		TeamId_ = _1.TeamId_;
-		TeamAIType_ = _1.TeamAIType_;
-		Param1_ = _1.Param1_;
-		Param2_ = _1.Param2_;
-		Param3_ = _1.Param3_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TeamId_ = p1.TeamId_;
+		TeamAIType_ = p1.TeamAIType_;
+		Param1_ = p1.Param1_;
+		Param2_ = p1.Param2_;
+		Param3_ = p1.Param3_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class TeamAIInfo : IMessage<TeamAIInfo>, IMessage, IEquatable<Team
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TeamAIInfo);
+		return Equals(p1 as TeamAIInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TeamAIInfo _1)
+	public bool Equals(TeamAIInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TeamId != _1.TeamId)
+		if (TeamId != p1.TeamId)
 		{
 			return false;
 		}
-		if (TeamAIType != _1.TeamAIType)
+		if (TeamAIType != p1.TeamAIType)
 		{
 			return false;
 		}
-		if (Param1 != _1.Param1)
+		if (Param1 != p1.Param1)
 		{
 			return false;
 		}
-		if (Param2 != _1.Param2)
+		if (Param2 != p1.Param2)
 		{
 			return false;
 		}
-		if (Param3 != _1.Param3)
+		if (Param3 != p1.Param3)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class TeamAIInfo : IMessage<TeamAIInfo>, IMessage, IEquatable<Team
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TeamId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TeamId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TeamId);
 		}
 		if (TeamAIType != TeamAIType.TeamAIType_Default)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteEnum((int)TeamAIType);
+			p1.WriteRawTag(16);
+			p1.WriteEnum((int)TeamAIType);
 		}
 		if (Param1 != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Param1);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Param1);
 		}
 		if (Param2 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Param2);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Param2);
 		}
 		if (Param3 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Param3);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Param3);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class TeamAIInfo : IMessage<TeamAIInfo>, IMessage, IEquatable<Team
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TeamAIInfo _1)
+	public void MergeFrom(TeamAIInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TeamId != 0)
+			if (p1.TeamId != 0)
 			{
-				TeamId = _1.TeamId;
+				TeamId = p1.TeamId;
 			}
-			if (_1.TeamAIType != TeamAIType.TeamAIType_Default)
+			if (p1.TeamAIType != TeamAIType.TeamAIType_Default)
 			{
-				TeamAIType = _1.TeamAIType;
+				TeamAIType = p1.TeamAIType;
 			}
-			if (_1.Param1 != 0)
+			if (p1.Param1 != 0)
 			{
-				Param1 = _1.Param1;
+				Param1 = p1.Param1;
 			}
-			if (_1.Param2 != 0)
+			if (p1.Param2 != 0)
 			{
-				Param2 = _1.Param2;
+				Param2 = p1.Param2;
 			}
-			if (_1.Param3 != 0)
+			if (p1.Param3 != 0)
 			{
-				Param3 = _1.Param3;
+				Param3 = p1.Param3;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TeamId = _1.ReadInt32();
+				TeamId = p1.ReadInt32();
 				break;
 			case 16u:
-				TeamAIType_ = (TeamAIType)_1.ReadEnum();
+				TeamAIType_ = (TeamAIType)p1.ReadEnum();
 				break;
 			case 24u:
-				Param1 = _1.ReadInt32();
+				Param1 = p1.ReadInt32();
 				break;
 			case 32u:
-				Param2 = _1.ReadInt32();
+				Param2 = p1.ReadInt32();
 				break;
 			case 40u:
-				Param3 = _1.ReadInt32();
+				Param3 = p1.ReadInt32();
 				break;
 			}
 		}

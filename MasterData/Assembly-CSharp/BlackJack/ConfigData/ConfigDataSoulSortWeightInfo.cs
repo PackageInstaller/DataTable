@@ -64,15 +64,15 @@ public sealed class ConfigDataSoulSortWeightInfo : IMessage<ConfigDataSoulSortWe
 	[DebuggerNonUserCode]
 	public RepeatedField<SoulSortPropertyWeightInfo> PropertyWeightInfos => PropertyWeightInfos_;
 
-	public static void InitAll(IEnumerable<ConfigDataSoulSortWeightInfo> _1)
+	public static void InitAll(IEnumerable<ConfigDataSoulSortWeightInfo> p1)
 	{
 		if (AllHasInit)
 		{
 			return;
 		}
-		if (_1 != null)
+		if (p1 != null)
 		{
-			foreach (ConfigDataSoulSortWeightInfo item in _1)
+			foreach (ConfigDataSoulSortWeightInfo item in p1)
 			{
 				AddSoulSortWeightInfo(item);
 			}
@@ -80,9 +80,9 @@ public sealed class ConfigDataSoulSortWeightInfo : IMessage<ConfigDataSoulSortWe
 		AllHasInit = true;
 	}
 
-	public static void AddSoulSortWeightInfo(ConfigDataSoulSortWeightInfo _1)
+	public static void AddSoulSortWeightInfo(ConfigDataSoulSortWeightInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
@@ -90,16 +90,16 @@ public sealed class ConfigDataSoulSortWeightInfo : IMessage<ConfigDataSoulSortWe
 		{
 			m_initializedConfigIds = new HashSet<int>();
 		}
-		if (m_initializedConfigIds.Contains(_1.ID))
+		if (m_initializedConfigIds.Contains(p1.ID))
 		{
 			return;
 		}
-		m_initializedConfigIds.Add(_1.ID);
+		m_initializedConfigIds.Add(p1.ID);
 		if (m_suitGroupId2PropertyWeights == null)
 		{
 			m_suitGroupId2PropertyWeights = new Dictionary<int, Dictionary<PropertiesId, int>>();
 		}
-		foreach (int suitGroupId in _1.SuitGroupIds)
+		foreach (int suitGroupId in p1.SuitGroupIds)
 		{
 			if (suitGroupId <= 0)
 			{
@@ -110,7 +110,7 @@ public sealed class ConfigDataSoulSortWeightInfo : IMessage<ConfigDataSoulSortWe
 				value = new Dictionary<PropertiesId, int>(EqualityComparerConfigData.m_propertiesIdComparer);
 				m_suitGroupId2PropertyWeights.Add(suitGroupId, value);
 			}
-			foreach (SoulSortPropertyWeightInfo propertyWeightInfo in _1.PropertyWeightInfos)
+			foreach (SoulSortPropertyWeightInfo propertyWeightInfo in p1.PropertyWeightInfos)
 			{
 				if (propertyWeightInfo != null && propertyWeightInfo.Weight != 0)
 				{
@@ -121,18 +121,18 @@ public sealed class ConfigDataSoulSortWeightInfo : IMessage<ConfigDataSoulSortWe
 		}
 	}
 
-	public static int GetPropertySortWeight(int _1, PropertiesId _1)
+	public static int GetPropertySortWeight(int p1, PropertiesId p2)
 	{
 		EnsureAllHasInit();
 		if (m_suitGroupId2PropertyWeights == null)
 		{
 			return 0;
 		}
-		if (!m_suitGroupId2PropertyWeights.TryGetValue(_1, out var value))
+		if (!m_suitGroupId2PropertyWeights.TryGetValue(p1, out var value))
 		{
 			return 0;
 		}
-		if (!value.TryGetValue(_1, out var value2))
+		if (!value.TryGetValue(p2, out var value2))
 		{
 			return 0;
 		}
@@ -160,13 +160,13 @@ public sealed class ConfigDataSoulSortWeightInfo : IMessage<ConfigDataSoulSortWe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSoulSortWeightInfo(ConfigDataSoulSortWeightInfo _1)
+	public ConfigDataSoulSortWeightInfo(ConfigDataSoulSortWeightInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SuitGroupIds_ = _1.SuitGroupIds_.Clone();
-		PropertyWeightInfos_ = _1.PropertyWeightInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SuitGroupIds_ = p1.SuitGroupIds_.Clone();
+		PropertyWeightInfos_ = p1.PropertyWeightInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -176,35 +176,35 @@ public sealed class ConfigDataSoulSortWeightInfo : IMessage<ConfigDataSoulSortWe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSoulSortWeightInfo);
+		return Equals(p1 as ConfigDataSoulSortWeightInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSoulSortWeightInfo _1)
+	public bool Equals(ConfigDataSoulSortWeightInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!SuitGroupIds_.Equals(_1.SuitGroupIds_))
+		if (!SuitGroupIds_.Equals(p1.SuitGroupIds_))
 		{
 			return false;
 		}
-		if (!PropertyWeightInfos_.Equals(_1.PropertyWeightInfos_))
+		if (!PropertyWeightInfos_.Equals(p1.PropertyWeightInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -231,18 +231,18 @@ public sealed class ConfigDataSoulSortWeightInfo : IMessage<ConfigDataSoulSortWe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		SuitGroupIds_.WriteTo(_1, _repeated_SuitGroupIds_codec);
-		PropertyWeightInfos_.WriteTo(_1, _repeated_PropertyWeightInfos_codec);
+		SuitGroupIds_.WriteTo(p1, _repeated_SuitGroupIds_codec);
+		PropertyWeightInfos_.WriteTo(p1, _repeated_PropertyWeightInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -264,20 +264,20 @@ public sealed class ConfigDataSoulSortWeightInfo : IMessage<ConfigDataSoulSortWe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSoulSortWeightInfo _1)
+	public void MergeFrom(ConfigDataSoulSortWeightInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (SuitGroupIds_ == CommonFields.DefaultInts)
 		{
 			SuitGroupIds_ = CommonFields.TempInts;
-			SuitGroupIds_.Add(_1.SuitGroupIds_);
+			SuitGroupIds_.Add(p1.SuitGroupIds_);
 			if (SuitGroupIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -289,12 +289,12 @@ public sealed class ConfigDataSoulSortWeightInfo : IMessage<ConfigDataSoulSortWe
 		}
 		else
 		{
-			SuitGroupIds_.Add(_1.SuitGroupIds_);
+			SuitGroupIds_.Add(p1.SuitGroupIds_);
 		}
 		if (PropertyWeightInfos_ == CommonFields.DefaultSoulSortPropertyWeightInfos)
 		{
 			PropertyWeightInfos_ = CommonFields.TempSoulSortPropertyWeightInfos;
-			PropertyWeightInfos_.Add(_1.PropertyWeightInfos_);
+			PropertyWeightInfos_.Add(p1.PropertyWeightInfos_);
 			if (PropertyWeightInfos_.Count != 0)
 			{
 				CommonFields.TempSoulSortPropertyWeightInfos = new RepeatedField<SoulSortPropertyWeightInfo>();
@@ -306,31 +306,31 @@ public sealed class ConfigDataSoulSortWeightInfo : IMessage<ConfigDataSoulSortWe
 		}
 		else
 		{
-			PropertyWeightInfos_.Add(_1.PropertyWeightInfos_);
+			PropertyWeightInfos_.Add(p1.PropertyWeightInfos_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (SuitGroupIds_ == CommonFields.DefaultInts)
 				{
 					SuitGroupIds_ = CommonFields.TempInts;
-					SuitGroupIds_.AddEntriesFrom(_1, _repeated_SuitGroupIds_codec);
+					SuitGroupIds_.AddEntriesFrom(p1, _repeated_SuitGroupIds_codec);
 					if (SuitGroupIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -342,14 +342,14 @@ public sealed class ConfigDataSoulSortWeightInfo : IMessage<ConfigDataSoulSortWe
 				}
 				else
 				{
-					SuitGroupIds_.AddEntriesFrom(_1, _repeated_SuitGroupIds_codec);
+					SuitGroupIds_.AddEntriesFrom(p1, _repeated_SuitGroupIds_codec);
 				}
 				break;
 			case 34u:
 				if (PropertyWeightInfos_ == CommonFields.DefaultSoulSortPropertyWeightInfos)
 				{
 					PropertyWeightInfos_ = CommonFields.TempSoulSortPropertyWeightInfos;
-					PropertyWeightInfos_.AddEntriesFrom(_1, _repeated_PropertyWeightInfos_codec);
+					PropertyWeightInfos_.AddEntriesFrom(p1, _repeated_PropertyWeightInfos_codec);
 					if (PropertyWeightInfos_.Count != 0)
 					{
 						CommonFields.TempSoulSortPropertyWeightInfos = new RepeatedField<SoulSortPropertyWeightInfo>();
@@ -361,7 +361,7 @@ public sealed class ConfigDataSoulSortWeightInfo : IMessage<ConfigDataSoulSortWe
 				}
 				else
 				{
-					PropertyWeightInfos_.AddEntriesFrom(_1, _repeated_PropertyWeightInfos_codec);
+					PropertyWeightInfos_.AddEntriesFrom(p1, _repeated_PropertyWeightInfos_codec);
 				}
 				break;
 			}

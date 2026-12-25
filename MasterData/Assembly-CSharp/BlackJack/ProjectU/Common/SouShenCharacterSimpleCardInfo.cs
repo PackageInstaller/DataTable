@@ -9,29 +9,29 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenCharacterSimpleCardInfo : SouShenSimpleCardInfo
 {
 	[CompilerGenerated]
-	private List<int> _0024fSA;
+	private List<int> _0024ySA;
 
 	[CompilerGenerated]
-	private List<int> _0024FSA;
+	private List<int> _0024YSA;
 
-	private int _0024gSA;
+	private int _0024zSA;
 
 	[CompilerGenerated]
-	private int _0024GSA;
+	private int _0024ZSA;
 
-	private readonly ConfigDataSouShenCharacterCardInfo _0024hSA;
+	private readonly ConfigDataSouShenCharacterCardInfo _0024atA;
 
 	public List<int> ActiveSkillIds
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024fSA;
+			return _0024ySA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fSA = value;
+			_0024ySA = value;
 		}
 	}
 
@@ -40,12 +40,12 @@ public class SouShenCharacterSimpleCardInfo : SouShenSimpleCardInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FSA;
+			return _0024YSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FSA = value;
+			_0024YSA = value;
 		}
 	}
 
@@ -54,36 +54,36 @@ public class SouShenCharacterSimpleCardInfo : SouShenSimpleCardInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GSA;
+			return _0024ZSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GSA = value;
+			_0024ZSA = value;
 		}
 	}
 
-	public SouShenCharacterSimpleCardInfo(ConfigDataSouShenCardInfo _1)
-		: base(_1)
+	public SouShenCharacterSimpleCardInfo(ConfigDataSouShenCardInfo p1)
+		: base(p1)
 	{
-		_0024hSA = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(_1.ID);
+		_0024atA = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(p1.ID);
 		SkinId = 0;
 	}
 
-	public override int _0024yHd()
+	public override int _0024ajd()
 	{
-		return (int)Math.Floor((double)_0024hmb() / 100.0 + (double)_0024gSA / (double)ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost);
+		return (int)Math.Floor((double)_0024nMb() / 100.0 + (double)_0024zSA / (double)ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost);
 	}
 
-	public override int _0024YHd()
+	public override int _0024Ajd()
 	{
-		return _0024hSA.CharacterId;
+		return _0024atA.CharacterId;
 	}
 
-	public void _0024Hmb(IEnumerable<int> _1, IEnumerable<int> _1)
+	public void _0024NMb(IEnumerable<int> p1, IEnumerable<int> p2)
 	{
-		ActiveSkillIds = new List<int>(_1);
-		PassiveSkillIds = new List<int>(_1);
-		_0024gSA = CharacterHelper.CalcSkillPointCostCount(ActiveSkillIds, PassiveSkillIds);
+		ActiveSkillIds = new List<int>(p1);
+		PassiveSkillIds = new List<int>(p2);
+		_0024zSA = CharacterHelper.CalcSkillPointCostCount(ActiveSkillIds, PassiveSkillIds);
 	}
 }

@@ -4,18 +4,18 @@ public class CInstanceConst<T> : CInstanceMember<T>
 {
 	protected T _value;
 
-	public CInstanceConst(string _1, string _1)
+	public CInstanceConst(string p1, string p2)
 	{
-		_value = (T)AgentMeta._0024OB(_1, _1);
+		_value = (T)AgentMeta._0024OB(p1, p2);
 	}
 
-	public override T _0024Tyc(Agent _1)
+	public override T _0024Ozc(Agent p1)
 	{
 		return _value;
 	}
 
-	public override void _0024oyc(Agent _1, T _1)
+	public override void _0024jzc(Agent p1, T p2)
 	{
-		_value = _1;
+		_value = p2;
 	}
 }

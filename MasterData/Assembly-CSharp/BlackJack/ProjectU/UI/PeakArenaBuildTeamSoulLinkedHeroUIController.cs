@@ -28,16 +28,16 @@ public class PeakArenaBuildTeamSoulLinkedHeroUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void FillInfo(int _1)
+	public void FillInfo(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			m_mainState.SetToUIStateExtra("Empty");
 			return;
 		}
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(Math.Abs(_1));
-		UIUtility.SetSmallHeadIcon(m_heroIcon, m_heroBgIcon, staticActor._0024MIC());
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(Math.Abs(p1));
+		UIUtility.SetSmallHeadIcon(m_heroIcon, m_heroBgIcon, staticActor._0024IJC());
 		ActorSignCareerCtrl.SetInfo(staticActor as StaticActor, m_propertyDummy.transform);
-		m_mainState.SetToUIStateExtra((_1 > 0) ? "Normal" : "Conflict");
+		m_mainState.SetToUIStateExtra((p1 > 0) ? "Normal" : "Conflict");
 	}
 }

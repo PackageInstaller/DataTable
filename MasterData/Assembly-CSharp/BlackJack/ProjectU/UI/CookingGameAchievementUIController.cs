@@ -33,20 +33,20 @@ public class CookingGameAchievementUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<CommonAchievementItemUIController>(m_missionItem).InitController();
 		m_achievementCtrlPool.Setup(m_missionItem, m_content);
-		m_missionItem.SetActiveSafely(_1: false);
+		m_missionItem.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess CreateUIProcess(string _1)
+	public UIProcess CreateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, p1);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<ILBGamePlayerProcessingMissionBase> _1, List<ConfigDataMissionInfo> _1)
+	public void UpdateView(List<ILBGamePlayerProcessingMissionBase> p1, List<ConfigDataMissionInfo> p2)
 	{
-		_1.Sort(Compare);
+		p1.Sort(Compare);
 		m_achievementCtrlPool.Deactive();
-		foreach (ILBGamePlayerProcessingMissionBase mission in _1)
+		foreach (ILBGamePlayerProcessingMissionBase mission in p1)
 		{
 			CommonAchievementItemUIController commonAchievementItemUIController = m_achievementCtrlPool.Allocate();
 			commonAchievementItemUIController.RemoveReceiveButtonListener();
@@ -54,13 +54,13 @@ public class CookingGameAchievementUIController : UIControllerBase
 			{
 				if (EventOnRewardBtnClicked != null)
 				{
-					EventOnRewardBtnClicked(mission._0024SHe());
+					EventOnRewardBtnClicked(mission._0024Hje());
 				}
 			});
 			commonAchievementItemUIController.UpdateView(mission);
 		}
-		_1.Sort(Compare);
-		foreach (ConfigDataMissionInfo missionCfg in _1)
+		p2.Sort(Compare);
+		foreach (ConfigDataMissionInfo missionCfg in p2)
 		{
 			CommonAchievementItemUIController commonAchievementItemUIController2 = m_achievementCtrlPool.Allocate();
 			commonAchievementItemUIController2.RemoveReceiveButtonListener();
@@ -75,29 +75,29 @@ public class CookingGameAchievementUIController : UIControllerBase
 		}
 	}
 
-	private int Compare(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
+	private int Compare(ILBGamePlayerProcessingMissionBase p1, ILBGamePlayerProcessingMissionBase p2)
 	{
-		ConfigDataMissionInfo configDataMissionInfo = _1._0024RHe();
-		ConfigDataMissionInfo configDataMissionInfo2 = _1._0024RHe();
-		bool flag = _1._0024tHe();
-		bool flag2 = _1._0024tHe();
+		ConfigDataMissionInfo configDataMissionInfo = p1._0024Gje();
+		ConfigDataMissionInfo configDataMissionInfo2 = p2._0024Gje();
+		bool flag = p1._0024ije();
+		bool flag2 = p2._0024ije();
 		if ((flag & flag2) || (!flag && !flag2))
 		{
 			return configDataMissionInfo.SortId - configDataMissionInfo2.SortId;
 		}
-		if (_1._0024tHe())
+		if (p1._0024ije())
 		{
 			return -1;
 		}
-		if (_1._0024tHe())
+		if (p2._0024ije())
 		{
 			return 1;
 		}
 		return 0;
 	}
 
-	private int Compare(ConfigDataMissionInfo _1, ConfigDataMissionInfo _1)
+	private int Compare(ConfigDataMissionInfo p1, ConfigDataMissionInfo p2)
 	{
-		return _1.SortId - _1.SortId;
+		return p1.SortId - p2.SortId;
 	}
 }

@@ -22,7 +22,7 @@ public class SelectCardDataSectionBase : DataSection
 
 	public int m_selectTimesByMonthCardDailyFree;
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_SelectCard;
 	}

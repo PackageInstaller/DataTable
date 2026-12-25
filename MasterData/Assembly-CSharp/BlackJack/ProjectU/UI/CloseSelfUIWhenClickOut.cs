@@ -28,8 +28,8 @@ public class CloseSelfUIWhenClickOut : MonoBehaviour
 	{
 		if (!m_isOpen)
 		{
-			gameObject.SetActiveSafely(_1: true);
-			Singleton<EventManager>.Instance._0024qNb(EventID.GlobalFingerClick, OnFingerClick);
+			gameObject.SetActiveSafely(p2: true);
+			Singleton<EventManager>.Instance._0024wob(EventID.GlobalFingerClick, OnFingerClick);
 			m_isOpen = true;
 		}
 	}
@@ -37,7 +37,7 @@ public class CloseSelfUIWhenClickOut : MonoBehaviour
 	public void Close()
 	{
 		m_isOpen = false;
-		Singleton<EventManager>.Instance._0024SNb(EventID.GlobalFingerClick, OnFingerClick);
+		Singleton<EventManager>.Instance._0024Yob(EventID.GlobalFingerClick, OnFingerClick);
 		m_checkClickCoroutine = null;
 		m_eventSystem = null;
 		if (EventOnCloseUI != null)
@@ -46,9 +46,9 @@ public class CloseSelfUIWhenClickOut : MonoBehaviour
 		}
 	}
 
-	public void AddSelfUIFromRoot(GameObject _1)
+	public void AddSelfUIFromRoot(GameObject p1)
 	{
-		Graphic[] componentsInChildren = _1.GetComponentsInChildren<Graphic>(includeInactive: true);
+		Graphic[] componentsInChildren = p1.GetComponentsInChildren<Graphic>(includeInactive: true);
 		foreach (Graphic graphic in componentsInChildren)
 		{
 			if (graphic.raycastTarget)
@@ -58,11 +58,11 @@ public class CloseSelfUIWhenClickOut : MonoBehaviour
 		}
 	}
 
-	public void TryAddSelfObj(GameObject _1)
+	public void TryAddSelfObj(GameObject p1)
 	{
-		if (!m_selfUIObjs.Contains(_1))
+		if (!m_selfUIObjs.Contains(p1))
 		{
-			m_selfUIObjs.Add(_1);
+			m_selfUIObjs.Add(p1);
 		}
 	}
 

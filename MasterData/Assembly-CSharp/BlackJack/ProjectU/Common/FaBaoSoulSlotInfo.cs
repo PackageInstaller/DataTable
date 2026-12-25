@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common;
 public class FaBaoSoulSlotInfo
 {
 	[CompilerGenerated]
-	private int _0024tEA;
+	private int _0024lfA;
 
 	[CompilerGenerated]
-	private bool _0024TEA;
+	private bool _0024LfA;
 
 	[CompilerGenerated]
-	private int _0024uEA;
+	private int _0024mfA;
 
 	[CompilerGenerated]
-	private int _0024UEA;
+	private int _0024MfA;
 
 	[CompilerGenerated]
-	private int _0024vEA;
+	private int _0024nfA;
 
 	public int SlotId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024tEA;
+			return _0024lfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tEA = value;
+			_0024lfA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class FaBaoSoulSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TEA;
+			return _0024LfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TEA = value;
+			_0024LfA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class FaBaoSoulSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024uEA;
+			return _0024mfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uEA = value;
+			_0024mfA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class FaBaoSoulSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UEA;
+			return _0024MfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UEA = value;
+			_0024MfA = value;
 		}
 	}
 
@@ -80,16 +80,16 @@ public class FaBaoSoulSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vEA;
+			return _0024nfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vEA = value;
+			_0024nfA = value;
 		}
 	}
 
-	public FaBaoSoulSlotInfo _0024AHb()
+	public FaBaoSoulSlotInfo _0024Gib()
 	{
 		return new FaBaoSoulSlotInfo
 		{
@@ -101,11 +101,11 @@ public class FaBaoSoulSlotInfo
 		};
 	}
 
-	public static FaBaoSoulSlotInfo _0024bHb(int _1)
+	public static FaBaoSoulSlotInfo _0024hib(int p1)
 	{
 		return new FaBaoSoulSlotInfo
 		{
-			SlotId = _1,
+			SlotId = p1,
 			Unlock = false,
 			PointLevel = 0,
 			LinbaoHandBookId = 0,
@@ -113,9 +113,9 @@ public class FaBaoSoulSlotInfo
 		};
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is FaBaoSoulSlotInfo faBaoSoulSlotInfo))
+		if (!(p1 is FaBaoSoulSlotInfo faBaoSoulSlotInfo))
 		{
 			return false;
 		}

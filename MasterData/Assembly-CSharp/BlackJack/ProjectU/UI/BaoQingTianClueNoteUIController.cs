@@ -68,7 +68,7 @@ public class BaoQingTianClueNoteUIController : UIControllerBase
 		InitClueItemParam();
 		foreach (GameObject child in m_clueRoot.GetChildren())
 		{
-			child.SetActiveSafely(_1: true);
+			child.SetActiveSafely(p2: true);
 		}
 		m_caseTabList.Clear();
 		foreach (GameObject child2 in m_caseTabRoot.GetChildren())
@@ -83,45 +83,45 @@ public class BaoQingTianClueNoteUIController : UIControllerBase
 		GetClueItemInChildren(m_clueRoot, ref m_clueItemList);
 	}
 
-	private void GetClueItemInChildren(GameObject _1, ref List<BaoQingTianClueItemUIController> _1)
+	private void GetClueItemInChildren(GameObject p1, ref List<BaoQingTianClueItemUIController> p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1 = new List<BaoQingTianClueItemUIController>();
+			p2 = new List<BaoQingTianClueItemUIController>();
 		}
-		foreach (GameObject child in _1.GetChildren())
+		foreach (GameObject child in p1.GetChildren())
 		{
 			BaoQingTianClueItemParam component = child.GetComponent<BaoQingTianClueItemParam>();
 			if (component != null)
 			{
 				BaoQingTianClueItemUIController baoQingTianClueItemUIController = GameObjectUtility.AddControllerToGameObject<BaoQingTianClueItemUIController>(component.gameObject);
 				baoQingTianClueItemUIController.Init(component, OnClueItemClick);
-				_1.Add(baoQingTianClueItemUIController);
-				baoQingTianClueItemUIController.SetActiveSafely(_1: false);
+				p2.Add(baoQingTianClueItemUIController);
+				baoQingTianClueItemUIController.SetActiveSafely(p2: false);
 			}
-			GetClueItemInChildren(child, ref _1);
+			GetClueItemInChildren(child, ref p2);
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void InitCasePanel(List<int> _1)
+	public void InitCasePanel(List<int> p1)
 	{
 		for (int i = 0; i < m_caseTabList.Count; i++)
 		{
-			if (i >= _1.Count)
+			if (i >= p1.Count)
 			{
-				m_caseTabList.get_Item(i).SetActiveSafely(_1: false);
+				m_caseTabList.get_Item(i).SetActiveSafely(p2: false);
 				continue;
 			}
-			m_caseTabList.get_Item(i).SetActiveSafely(_1: true);
-			m_caseTabList.get_Item(i).InitItem(_1.get_Item(i), OnCaseTabClick);
+			m_caseTabList.get_Item(i).SetActiveSafely(p2: true);
+			m_caseTabList.get_Item(i).InitItem(p1.get_Item(i), OnCaseTabClick);
 		}
 		List<int> list = new List<int>();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			foreach (ConfigDataBaoQingTianNoteInfo noteConf in ConfigDataLoader.Instance.GetConfigDataBaoQingTianCaseInfo(item).NoteConfs)
 			{
@@ -142,43 +142,43 @@ public class BaoQingTianClueNoteUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateCasePanel(int _1)
+	public void UpdateCasePanel(int p1)
 	{
 		foreach (BaoQingTianClueNodeTabUIController caseTab in m_caseTabList)
 		{
-			caseTab.UpdateItem(_1);
+			caseTab.UpdateItem(p1);
 		}
 	}
 
-	public void UpdateCluePanel(int _1, int _1, int _1)
+	public void UpdateCluePanel(int p1, int p2, int p3)
 	{
-		m_caseId = _1;
-		m_curPageIndex = _1;
+		m_caseId = p1;
+		m_curPageIndex = p2;
 		m_maxPageIndex = 1;
 		m_needPlayUnlockAniClueItemList.Clear();
 		foreach (BaoQingTianClueItemUIController clueItem in m_clueItemList)
 		{
-			clueItem.UpdateItem(_1, _1);
+			clueItem.UpdateItem(p1, p2);
 			if (clueItem.IsNeedPlayUnlockAni(m_caseId, m_curPageIndex))
 			{
 				m_needPlayUnlockAniClueItemList.Add(clueItem);
 			}
 			m_maxPageIndex = ((clueItem.CaseId == m_caseId && m_maxPageIndex < clueItem.PageIndex) ? clueItem.PageIndex : m_maxPageIndex);
 		}
-		m_processText.text = $"{Mathf.Clamp(_1, 0, 100)}%";
-		bool flag = _1 >= 100;
-		bool flag2 = GameStaticVar.gamePlayer._0024qiD(m_caseId);
+		m_processText.text = $"{Mathf.Clamp(p3, 0, 100)}%";
+		bool flag = p3 >= 100;
+		bool flag2 = GameStaticVar.gamePlayer._0024sjD(m_caseId);
 		CommonUIStateController judgeButtonStateCtrl = m_judgeButtonStateCtrl;
-		string text;
+		string p4;
 		if (flag2)
 		{
-			text = "Review";
+			p4 = "Review";
 		}
 		else
 		{
-			text = (flag ? "CompeleteWithVFX" : "Incompelete");
+			p4 = (flag ? "CompeleteWithVFX" : "Incompelete");
 		}
-		judgeButtonStateCtrl.SetToUIStateExtra(text);
+		judgeButtonStateCtrl.SetToUIStateExtra(p4);
 		m_processRoot.SetActiveSafely(!flag2);
 		m_judgeButtonRedPoint.SetActiveSafely(flag && !flag2);
 		m_prePageButton.gameObject.SetActiveSafely(m_curPageIndex > 1);
@@ -201,9 +201,9 @@ public class BaoQingTianClueNoteUIController : UIControllerBase
 		}
 	}
 
-	public bool CanChangePage(int _1)
+	public bool CanChangePage(int p1)
 	{
-		int num = m_curPageIndex + _1;
+		int num = m_curPageIndex + p1;
 		if (num > 0 && num <= m_maxPageIndex)
 		{
 			return true;
@@ -211,19 +211,19 @@ public class BaoQingTianClueNoteUIController : UIControllerBase
 		return false;
 	}
 
-	private void OnClueItemClick(int _1)
+	private void OnClueItemClick(int p1)
 	{
 		if (EventOnClueItemClick != null)
 		{
-			EventOnClueItemClick(_1);
+			EventOnClueItemClick(p1);
 		}
 	}
 
-	private void OnCaseTabClick(int _1)
+	private void OnCaseTabClick(int p1)
 	{
 		if (EventOnCaseTabClick != null)
 		{
-			EventOnCaseTabClick(_1);
+			EventOnCaseTabClick(p1);
 		}
 	}
 }

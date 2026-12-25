@@ -22,13 +22,13 @@ public abstract class OdeSolver
 		}
 	}
 
-	public OdeSolver(int _1, double _1, OdeFunction _1)
+	public OdeSolver(int p1, double p2, OdeFunction p3)
 	{
-		_dim = _1;
-		_step = _1;
-		_function = _1;
+		_dim = p1;
+		_step = p2;
+		_function = p3;
 		_FValue = new double[_dim];
 	}
 
-	public abstract void Update(double _1, double[] _1, ref double _1, double[] _1);
+	public abstract void Update(double p1, double[] p2, ref double p3, double[] p4);
 }

@@ -5,20 +5,20 @@ namespace BlackJack.ProjectU.Common;
 
 public class CriManaMovieControllerPathHelper : MonoBehaviour
 {
-	private CriManaMovieMaterial _0024RYA;
+	private CriManaMovieMaterial _0024pzA;
 
 	private void Awake()
 	{
-		_0024RYA = GetComponent<CriManaMovieMaterial>();
-		CommonUtility.ConfigureVideoPlayback(_0024RYA);
-		if (_0024RYA != null && !string.IsNullOrEmpty(_0024RYA.moviePath))
+		_0024pzA = GetComponent<CriManaMovieMaterial>();
+		CommonUtility.ConfigureVideoPlayback(_0024pzA);
+		if (_0024pzA != null && !string.IsNullOrEmpty(_0024pzA.moviePath))
 		{
-			string videoFilePath = CommonUtility.GetVideoFilePath(_0024RYA.moviePath);
+			string videoFilePath = CommonUtility.GetVideoFilePath(_0024pzA.moviePath);
 			Debug.LogWarning("CriManaMovieControllerPathHelper.SetVideoPath:" + videoFilePath);
-			_0024RYA.moviePath = videoFilePath;
-			if (_0024RYA.player != null)
+			_0024pzA.moviePath = videoFilePath;
+			if (_0024pzA.player != null)
 			{
-				_0024RYA.player.SetFile(null, videoFilePath);
+				_0024pzA.player.SetFile(null, videoFilePath);
 			}
 		}
 	}

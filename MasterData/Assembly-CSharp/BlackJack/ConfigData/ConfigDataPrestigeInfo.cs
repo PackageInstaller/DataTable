@@ -88,14 +88,14 @@ public sealed class ConfigDataPrestigeInfo : IMessage<ConfigDataPrestigeInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPrestigeInfo(ConfigDataPrestigeInfo _1)
+	public ConfigDataPrestigeInfo(ConfigDataPrestigeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		District_ = _1.District_;
-		Level_ = _1.Level_;
-		PrestigeShopItemListId_ = _1.PrestigeShopItemListId_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		District_ = p1.District_;
+		Level_ = p1.Level_;
+		PrestigeShopItemListId_ = p1.PrestigeShopItemListId_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataPrestigeInfo : IMessage<ConfigDataPrestigeInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPrestigeInfo);
+		return Equals(p1 as ConfigDataPrestigeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPrestigeInfo _1)
+	public bool Equals(ConfigDataPrestigeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (District != _1.District)
+		if (District != p1.District)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (!PrestigeShopItemListId_.Equals(_1.PrestigeShopItemListId_))
+		if (!PrestigeShopItemListId_.Equals(p1.PrestigeShopItemListId_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataPrestigeInfo : IMessage<ConfigDataPrestigeInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (District != DistrictType.DistrictType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)District);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)District);
 		}
 		if (Level != PrestigeLevel.PrestigeLevel_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Level);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Level);
 		}
-		PrestigeShopItemListId_.WriteTo(_1, _repeated_PrestigeShopItemListId_codec);
+		PrestigeShopItemListId_.WriteTo(p1, _repeated_PrestigeShopItemListId_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,28 +220,28 @@ public sealed class ConfigDataPrestigeInfo : IMessage<ConfigDataPrestigeInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPrestigeInfo _1)
+	public void MergeFrom(ConfigDataPrestigeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.District != DistrictType.DistrictType_None)
+		if (p1.District != DistrictType.DistrictType_None)
 		{
-			District = _1.District;
+			District = p1.District;
 		}
-		if (_1.Level != PrestigeLevel.PrestigeLevel_None)
+		if (p1.Level != PrestigeLevel.PrestigeLevel_None)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
 		if (PrestigeShopItemListId_ == CommonFields.DefaultItemInfos)
 		{
 			PrestigeShopItemListId_ = CommonFields.TempItemInfos;
-			PrestigeShopItemListId_.Add(_1.PrestigeShopItemListId_);
+			PrestigeShopItemListId_.Add(p1.PrestigeShopItemListId_);
 			if (PrestigeShopItemListId_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -253,36 +253,36 @@ public sealed class ConfigDataPrestigeInfo : IMessage<ConfigDataPrestigeInfo>, I
 		}
 		else
 		{
-			PrestigeShopItemListId_.Add(_1.PrestigeShopItemListId_);
+			PrestigeShopItemListId_.Add(p1.PrestigeShopItemListId_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				District_ = (DistrictType)_1.ReadEnum();
+				District_ = (DistrictType)p1.ReadEnum();
 				break;
 			case 32u:
-				Level_ = (PrestigeLevel)_1.ReadEnum();
+				Level_ = (PrestigeLevel)p1.ReadEnum();
 				break;
 			case 42u:
 				if (PrestigeShopItemListId_ == CommonFields.DefaultItemInfos)
 				{
 					PrestigeShopItemListId_ = CommonFields.TempItemInfos;
-					PrestigeShopItemListId_.AddEntriesFrom(_1, _repeated_PrestigeShopItemListId_codec);
+					PrestigeShopItemListId_.AddEntriesFrom(p1, _repeated_PrestigeShopItemListId_codec);
 					if (PrestigeShopItemListId_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -294,7 +294,7 @@ public sealed class ConfigDataPrestigeInfo : IMessage<ConfigDataPrestigeInfo>, I
 				}
 				else
 				{
-					PrestigeShopItemListId_.AddEntriesFrom(_1, _repeated_PrestigeShopItemListId_codec);
+					PrestigeShopItemListId_.AddEntriesFrom(p1, _repeated_PrestigeShopItemListId_codec);
 				}
 				break;
 			}

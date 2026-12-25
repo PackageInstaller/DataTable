@@ -30,23 +30,23 @@ public class SmallExpressionItemContrller : UIControllerBase
 		ScrollItemCtrl.Init(this);
 	}
 
-	public void UpdateInfo(int _1, string _1)
+	public void UpdateInfo(int p1, string p2)
 	{
-		m_smallExpressionId = _1;
+		m_smallExpressionId = p1;
 		if (m_icon != null)
 		{
-			m_icon.sprite = AssetUtility.GetSprite(_1);
+			m_icon.sprite = AssetUtility.GetSprite(p2);
 		}
 	}
 
-	public void RegisterItemClickEvent(Action<SmallExpressionItemContrller> _1)
+	public void RegisterItemClickEvent(Action<SmallExpressionItemContrller> p1)
 	{
-		EventOnExpressionClick = _1;
+		EventOnExpressionClick = p1;
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
 	private void OnExpressionClick()

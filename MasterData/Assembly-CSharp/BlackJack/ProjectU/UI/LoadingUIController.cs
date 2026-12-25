@@ -10,15 +10,15 @@ public class LoadingUIController : UIControllerBase
 	[AutoBind(".", AutoBindAttribute.InitState.NotInit, false)]
 	protected GameObject m_root;
 
-	public virtual void ShowLoadingUI(Action<bool> _1, object _1 = null, object _1 = null)
+	public virtual void ShowLoadingUI(Action<bool> p1, object p2 = null, object p3 = null)
 	{
-		m_root.SetActiveSafely(_1: true);
-		_1?.Invoke(obj: true);
+		m_root.SetActiveSafely(p2: true);
+		p1?.Invoke(obj: true);
 	}
 
-	public virtual void HideLoadingUI(Action<bool> _1)
+	public virtual void HideLoadingUI(Action<bool> p1)
 	{
-		m_root.SetActiveSafely(_1: false);
-		_1?.Invoke(obj: true);
+		m_root.SetActiveSafely(p2: false);
+		p1?.Invoke(obj: true);
 	}
 }

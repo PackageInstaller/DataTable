@@ -4,39 +4,39 @@ public class BattleCompFight4PVP : BattleCompFight4PVE
 {
 	protected BattleCompController m_compController;
 
-	public BattleCompFight4PVP(IBattleCompOwner _1, uint _1)
-		: base(_1, _1)
+	public BattleCompFight4PVP(IBattleCompOwner p1, uint p2)
+		: base(p1, p2)
 	{
 	}
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
-		m_compController = m_owner._0024PCd() as BattleCompController;
+		m_compController = m_owner._0024RDd() as BattleCompController;
 		return true;
 	}
 
-	public override bool _0024SyC(ControllerId _1, GiveUpType _1, out int _1)
+	public override bool _0024TzC(ControllerId p1, GiveUpType p2, out int p3)
 	{
-		bool flag = m_state == BattleFightState.Inited;
-		m_battleCompReferee._0024nad(_1, _1, flag);
-		_1 = 0;
+		bool p4 = m_state == BattleFightState.Inited;
+		m_battleCompReferee._0024obd(p1, p2, p4);
+		p3 = 0;
 		return true;
 	}
 
-	protected override void _0024uyC(uint _1)
+	protected override void _0024vzC(uint p1)
 	{
-		ControllerId controllerId = m_currInTurnTeam._0024oHA();
-		if (m_compController._0024tDC(controllerId) == 0)
+		ControllerId p2 = m_currInTurnTeam._0024CiA();
+		if (m_compController._0024oEC(p2) == 0)
 		{
-			base._0024uyC(_1);
+			base._0024vzC(p1);
 		}
 		else if (m_playerTeamInputDuration > m_playerTeamInputTimeout)
 		{
-			m_compController._0024th(controllerId, _1);
+			m_compController._0024th(p2, p1);
 		}
 	}
 }

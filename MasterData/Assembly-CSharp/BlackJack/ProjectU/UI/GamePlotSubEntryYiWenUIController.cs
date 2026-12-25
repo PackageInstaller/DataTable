@@ -41,33 +41,33 @@ internal class GamePlotSubEntryYiWenUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_itemPool.Setup(m_itemProto, m_itemRoot);
-		m_itemProto.SetActiveSafely(_1: false);
+		m_itemProto.SetActiveSafely(p2: false);
 		m_closeBtn.AddClickListener(() =>
 		{
 			ActionOnCloseBtnClick?.Invoke();
 		});
 	}
 
-	public void ShowUI(int _1, int _1)
+	public void ShowUI(int p1, int p2)
 	{
 		m_mainState.SetToUIStateExtra("Show");
-		m_catalogInfoId = _1;
-		m_tabId = _1;
-		RefreshView(_1: true);
+		m_catalogInfoId = p1;
+		m_tabId = p2;
+		RefreshView(p1: true);
 	}
 
-	public void CloseUI(Action _1)
+	public void CloseUI(Action p1)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
 
-	private void RefreshView(bool _1)
+	private void RefreshView(bool p1)
 	{
 		BuildDisplayItems();
 		m_itemPool.Deactive();
@@ -104,9 +104,9 @@ internal class GamePlotSubEntryYiWenUIController : UIControllerBase
 		AppendCatalogItems(m_catalogInfoId);
 	}
 
-	private void AppendCatalogItems(int _1)
+	private void AppendCatalogItems(int p1)
 	{
-		ConfigDataStorySumCatalogInfo configDataStorySumCatalogInfo = ConfigDataLoader.Instance.GetConfigDataStorySumCatalogInfo(_1);
+		ConfigDataStorySumCatalogInfo configDataStorySumCatalogInfo = ConfigDataLoader.Instance.GetConfigDataStorySumCatalogInfo(p1);
 		if (configDataStorySumCatalogInfo == null || configDataStorySumCatalogInfo.ItemIds == null || configDataStorySumCatalogInfo.ItemIds.Count == 0)
 		{
 			return;
@@ -118,7 +118,7 @@ internal class GamePlotSubEntryYiWenUIController : UIControllerBase
 			{
 				m_displayItems.Add(new GamePlotSubEntryYiWenDisplayItem
 				{
-					CatalogInfoId = _1,
+					CatalogInfoId = p1,
 					TabId = m_tabId,
 					ItemInfo = configDataStorySumItemInfo
 				});
@@ -126,8 +126,8 @@ internal class GamePlotSubEntryYiWenUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemClick(int _1, int _1)
+	private void OnItemClick(int p1, int p2)
 	{
-		ActionOnItemClick?.Invoke(_1, _1);
+		ActionOnItemClick?.Invoke(p1, p2);
 	}
 }

@@ -27,16 +27,16 @@ public class GuideMaskCenterButton : MonoBehaviour, IPointerDownHandler, IEventS
 
 	private List<IPointerUpHandler> m_tempUpHandlerList = new List<IPointerUpHandler>();
 
-	public void RegisterButton(GameObject _1)
+	public void RegisterButton(GameObject p1)
 	{
-		if (!(_1 == m_obj))
+		if (!(p1 == m_obj))
 		{
-			m_obj = _1;
-			if (_1 != null)
+			m_obj = p1;
+			if (p1 != null)
 			{
-				_1.GetComponents(m_clickHandlerList);
-				_1.GetComponents(m_downHandlerList);
-				_1.GetComponents(m_upHandlerList);
+				p1.GetComponents(m_clickHandlerList);
+				p1.GetComponents(m_downHandlerList);
+				p1.GetComponents(m_upHandlerList);
 			}
 			else
 			{
@@ -47,52 +47,52 @@ public class GuideMaskCenterButton : MonoBehaviour, IPointerDownHandler, IEventS
 		}
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
-		if (_1.button == PointerEventData.InputButton.Left)
+		if (p1.button == PointerEventData.InputButton.Left)
 		{
 			m_tempClickHandlerList.AddRange(m_clickHandlerList);
 			if (actionOnPointerClick != null)
 			{
-				actionOnPointerClick(_1);
+				actionOnPointerClick(p1);
 			}
 			for (int i = 0; i < m_tempClickHandlerList.Count; i++)
 			{
-				m_tempClickHandlerList.get_Item(i).OnPointerClick(_1);
+				m_tempClickHandlerList.get_Item(i).OnPointerClick(p1);
 			}
 			m_tempClickHandlerList.Clear();
 		}
 	}
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
-		if (_1.button == PointerEventData.InputButton.Left)
+		if (p1.button == PointerEventData.InputButton.Left)
 		{
 			m_tempDownHandlerList.AddRange(m_downHandlerList);
 			if (actionOnPointerDown != null)
 			{
-				actionOnPointerDown(_1);
+				actionOnPointerDown(p1);
 			}
 			for (int i = 0; i < m_tempDownHandlerList.Count; i++)
 			{
-				m_tempDownHandlerList.get_Item(i).OnPointerDown(_1);
+				m_tempDownHandlerList.get_Item(i).OnPointerDown(p1);
 			}
 			m_tempDownHandlerList.Clear();
 		}
 	}
 
-	public void OnPointerUp(PointerEventData _1)
+	public void OnPointerUp(PointerEventData p1)
 	{
-		if (_1.button == PointerEventData.InputButton.Left)
+		if (p1.button == PointerEventData.InputButton.Left)
 		{
 			m_tempUpHandlerList.AddRange(m_upHandlerList);
 			if (actionOnPointerUp != null)
 			{
-				actionOnPointerUp(_1);
+				actionOnPointerUp(p1);
 			}
 			for (int i = 0; i < m_tempUpHandlerList.Count; i++)
 			{
-				m_tempUpHandlerList.get_Item(i).OnPointerUp(_1);
+				m_tempUpHandlerList.get_Item(i).OnPointerUp(p1);
 			}
 			m_tempUpHandlerList.Clear();
 		}

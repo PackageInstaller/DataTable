@@ -78,15 +78,15 @@ public class PeakArenaDetailDataUICtrl : UIControllerBase
 	[AutoBind("./Detail/Root/PlayerGroup/DescText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_modeNameText;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		m_collection = _1;
+		m_collection = p1;
 		UpdateTeamTabState();
 		RefreshActorList();
 		RefreshPlayerInfo();
@@ -97,13 +97,13 @@ public class PeakArenaDetailDataUICtrl : UIControllerBase
 		List<PeakArenaSideCharInfo> curTeamActorList = GetCurTeamActorList();
 		if (curTeamActorList != null)
 		{
-			int num = ((curTeamActorList.Count > 0) ? curTeamActorList.Max((PeakArenaSideCharInfo peakArenaSideCharInfo2) => peakArenaSideCharInfo2.Damage) : 0);
-			int num2 = ((curTeamActorList.Count > 0) ? curTeamActorList.Max((PeakArenaSideCharInfo peakArenaSideCharInfo2) => peakArenaSideCharInfo2.DefendDamage) : 0);
-			int num3 = ((curTeamActorList.Count > 0) ? curTeamActorList.Max((PeakArenaSideCharInfo peakArenaSideCharInfo2) => peakArenaSideCharInfo2.Heal) : 0);
-			for (int num4 = 0; num4 < m_actorItemCtrls.Count; num4++)
+			int p = ((curTeamActorList.Count > 0) ? curTeamActorList.Max((PeakArenaSideCharInfo peakArenaSideCharInfo) => peakArenaSideCharInfo.Damage) : 0);
+			int p2 = ((curTeamActorList.Count > 0) ? curTeamActorList.Max((PeakArenaSideCharInfo peakArenaSideCharInfo) => peakArenaSideCharInfo.DefendDamage) : 0);
+			int p3 = ((curTeamActorList.Count > 0) ? curTeamActorList.Max((PeakArenaSideCharInfo peakArenaSideCharInfo) => peakArenaSideCharInfo.Heal) : 0);
+			for (int num = 0; num < m_actorItemCtrls.Count; num++)
 			{
-				PeakArenaSideCharInfo peakArenaSideCharInfo = ((num4 < curTeamActorList.Count) ? curTeamActorList.get_Item(num4) : null);
-				m_actorItemCtrls.get_Item(num4).UpdateView(peakArenaSideCharInfo, num, num2, num3);
+				PeakArenaSideCharInfo p4 = ((num < curTeamActorList.Count) ? curTeamActorList.get_Item(num) : null);
+				m_actorItemCtrls.get_Item(num).UpdateView(p4, p, p2, p3);
 			}
 		}
 	}
@@ -132,7 +132,7 @@ public class PeakArenaDetailDataUICtrl : UIControllerBase
 		{
 			return null;
 		}
-		string text = GameStaticVar.gamePlayer._0024ojD();
+		string text = GameStaticVar.gamePlayer._0024qkD();
 		string text2 = ((m_curTab == TeamTab.Self) ? text : null);
 		foreach (PeakArenaSideDetailInfo item in list)
 		{
@@ -158,7 +158,7 @@ public class PeakArenaDetailDataUICtrl : UIControllerBase
 		{
 			return null;
 		}
-		string text = GameStaticVar.gamePlayer._0024ojD();
+		string text = GameStaticVar.gamePlayer._0024qkD();
 		foreach (PeakArenaSideDetailInfo item in list)
 		{
 			if (m_curTab == TeamTab.Self)

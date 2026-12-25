@@ -10,13 +10,13 @@ public class SpriteOperation : MonoBehaviour
 
 	public List<Sprite> Sprites = new List<Sprite>();
 
-	public void SetSprite(int _1)
+	public void SetSprite(int p1)
 	{
-		if (_1 >= 0 && _1 < Sprites.Count)
+		if (p1 >= 0 && p1 < Sprites.Count)
 		{
 			for (int i = 0; i < SpriteToSet.Count; i++)
 			{
-				SpriteToSet.get_Item(i).sprite = Sprites.get_Item(_1);
+				SpriteToSet.get_Item(i).sprite = Sprites.get_Item(p1);
 			}
 		}
 	}

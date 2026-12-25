@@ -45,60 +45,60 @@ public class TianDiZhanJiStorySceneUIController : UIControllerBase
 		m_drawPath = null;
 	}
 
-	public void SetNormalizedPosX(float _1)
+	public void SetNormalizedPosX(float p1)
 	{
 		if (!(transform.parent == null))
 		{
-			_1 = Mathf.Clamp01(_1);
-			SetLayerPosX(m_bgLayer, _1);
-			SetLayerPosX(m_centerLayer, _1);
-			SetLayerPosX(m_frontLayer, _1);
+			p1 = Mathf.Clamp01(p1);
+			SetLayerPosX(m_bgLayer, p1);
+			SetLayerPosX(m_centerLayer, p1);
+			SetLayerPosX(m_frontLayer, p1);
 		}
 	}
 
-	public Transform GetAttachParent(int _1)
+	public Transform GetAttachParent(int p1)
 	{
 		if (m_waypointsRoot != null)
 		{
-			Transform transform = m_waypointsRoot.Find(_1.ToString());
+			Transform transform = m_waypointsRoot.Find(p1.ToString());
 			if (transform != null)
 			{
 				return transform;
 			}
 		}
-		Debug.LogWarningFormat("[TianDiZhanJi]TianDiZhanJiStorySceneUIController GetAttachParent failed. SceneName={0}, waypoint={1}", sceneName, _1);
+		Debug.LogWarningFormat("[TianDiZhanJi]TianDiZhanJiStorySceneUIController GetAttachParent failed. SceneName={0}, waypoint={1}", sceneName, p1);
 		return null;
 	}
 
-	public bool GetPosition(int _1, out Vector2 _1)
+	public bool GetPosition(int p1, out Vector2 p2)
 	{
-		_1 = Vector3.zero;
-		Transform attachParent = GetAttachParent(_1);
+		p2 = Vector3.zero;
+		Transform attachParent = GetAttachParent(p1);
 		if (attachParent != null)
 		{
-			_1 = TransformToLayerPos(attachParent.localPosition);
+			p2 = TransformToLayerPos(attachParent.localPosition);
 			return true;
 		}
 		return false;
 	}
 
-	public bool GetPath(int _1, int _1, int _1, List<Vector2> _1)
+	public bool GetPath(int p1, int p2, int p3, List<Vector2> p4)
 	{
-		if (_1 == null)
+		if (p4 == null)
 		{
 			return false;
 		}
-		_1.Clear();
+		p4.Clear();
 		if (m_waypointsRoot == null)
 		{
 			return false;
 		}
-		Transform transform = m_waypointsRoot.Find(_1.ToString());
+		Transform transform = m_waypointsRoot.Find(p1.ToString());
 		if (transform == null)
 		{
 			return false;
 		}
-		Transform transform2 = m_waypointsRoot.Find(_1.ToString());
+		Transform transform2 = m_waypointsRoot.Find(p2.ToString());
 		if (transform2 == null)
 		{
 			return false;
@@ -108,18 +108,18 @@ public class TianDiZhanJiStorySceneUIController : UIControllerBase
 		int num = ((siblingIndex2 >= siblingIndex) ? 1 : (-1));
 		if (siblingIndex == siblingIndex2)
 		{
-			_1.Add(TransformToLayerPos(transform.localPosition));
+			p4.Add(TransformToLayerPos(transform.localPosition));
 			return true;
 		}
-		switch (_1)
+		switch (p3)
 		{
 		case 0:
 		{
 			for (int k = siblingIndex; k != siblingIndex2 && k >= 0 && k < m_waypointsRoot.childCount; k += num)
 			{
-				_1.Add(TransformToLayerPos(m_waypointsRoot.GetChild(k).localPosition));
+				p4.Add(TransformToLayerPos(m_waypointsRoot.GetChild(k).localPosition));
 			}
-			_1.Add(TransformToLayerPos(m_waypointsRoot.GetChild(siblingIndex2).localPosition));
+			p4.Add(TransformToLayerPos(m_waypointsRoot.GetChild(siblingIndex2).localPosition));
 			break;
 		}
 		case 1:
@@ -138,9 +138,9 @@ public class TianDiZhanJiStorySceneUIController : UIControllerBase
 			siblingIndex2 = num4;
 			for (int j = siblingIndex; j != siblingIndex2 && j >= 0 && j < m_waypointsRoot.childCount; j += num)
 			{
-				_1.Add(TransformToLayerPos(m_waypointsRoot.GetChild(j).localPosition));
+				p4.Add(TransformToLayerPos(m_waypointsRoot.GetChild(j).localPosition));
 			}
-			_1.Add(TransformToLayerPos(m_waypointsRoot.GetChild(siblingIndex2).localPosition));
+			p4.Add(TransformToLayerPos(m_waypointsRoot.GetChild(siblingIndex2).localPosition));
 			break;
 		}
 		case 2:
@@ -159,49 +159,49 @@ public class TianDiZhanJiStorySceneUIController : UIControllerBase
 			siblingIndex = num2;
 			for (int i = siblingIndex; i != siblingIndex2 && i >= 0 && i < m_waypointsRoot.childCount; i += num)
 			{
-				_1.Add(TransformToLayerPos(m_waypointsRoot.GetChild(i).localPosition));
+				p4.Add(TransformToLayerPos(m_waypointsRoot.GetChild(i).localPosition));
 			}
-			_1.Add(TransformToLayerPos(m_waypointsRoot.GetChild(siblingIndex2).localPosition));
+			p4.Add(TransformToLayerPos(m_waypointsRoot.GetChild(siblingIndex2).localPosition));
 			break;
 		}
 		}
 		return true;
 	}
 
-	public void DrawPath(List<Vector2> _1)
+	public void DrawPath(List<Vector2> p1)
 	{
 	}
 
-	private void InitLayer(RectTransform _1)
+	private void InitLayer(RectTransform p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			Vector2 anchorMin = (_1.anchorMax = new Vector2(0f, 0.5f));
-			_1.anchorMin = anchorMin;
-			_1.pivot = new Vector2(0f, 0.5f);
+			Vector2 anchorMin = (p1.anchorMax = new Vector2(0f, 0.5f));
+			p1.anchorMin = anchorMin;
+			p1.pivot = new Vector2(0f, 0.5f);
 		}
 	}
 
-	private void SetLayerPosX(RectTransform _1, float _1)
+	private void SetLayerPosX(RectTransform p1, float p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			float width = _1.rect.width;
+			float width = p1.rect.width;
 			if (width <= viewportWidth)
 			{
 				float x = 0f - transform.parent.localPosition.x;
-				_1.anchoredPosition = new Vector3(x, _1.anchoredPosition.y, 0f);
+				p1.anchoredPosition = new Vector3(x, p1.anchoredPosition.y, 0f);
 			}
 			else
 			{
-				float x2 = (width - viewportWidth) * _1 * -1f - transform.parent.localPosition.x;
-				_1.anchoredPosition = new Vector3(x2, _1.anchoredPosition.y, 0f);
+				float x2 = (width - viewportWidth) * p2 * -1f - transform.parent.localPosition.x;
+				p1.anchoredPosition = new Vector3(x2, p1.anchoredPosition.y, 0f);
 			}
 		}
 	}
 
-	private Vector3 TransformToLayerPos(Vector3 _1)
+	private Vector3 TransformToLayerPos(Vector3 p1)
 	{
-		return m_centerLayer.InverseTransformPoint(m_waypointsRoot.TransformPoint(_1));
+		return m_centerLayer.InverseTransformPoint(m_waypointsRoot.TransformPoint(p1));
 	}
 }

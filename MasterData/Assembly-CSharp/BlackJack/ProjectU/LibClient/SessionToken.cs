@@ -16,16 +16,16 @@ public class SessionToken
 
 	public string SessionTokenOriginal;
 
-	public static SessionToken GetSessionObject(string _1)
+	public static SessionToken GetSessionObject(string p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
 		try
 		{
 			SessionToken sessionToken = new SessionToken();
-			string[] array = _1.Split('|');
+			string[] array = p1.Split('|');
 			if (array.Length < 6)
 			{
 				return null;
@@ -48,7 +48,7 @@ public class SessionToken
 			int hour = int.Parse(array2[3]);
 			int minute = int.Parse(array2[4]);
 			sessionToken.TimeStamp = new DateTime(year, month, day, hour, minute, 0);
-			sessionToken.SessionTokenOriginal = _1;
+			sessionToken.SessionTokenOriginal = p1;
 			if (array.Length > 8)
 			{
 				sessionToken.ServerDomain = array[7];

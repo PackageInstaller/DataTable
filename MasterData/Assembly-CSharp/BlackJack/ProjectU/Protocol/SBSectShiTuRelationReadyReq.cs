@@ -37,11 +37,11 @@ public sealed class SBSectShiTuRelationReadyReq : IMessage<SBSectShiTuRelationRe
 	}
 
 	[DebuggerNonUserCode]
-	public SBSectShiTuRelationReadyReq(SBSectShiTuRelationReadyReq _1)
+	public SBSectShiTuRelationReadyReq(SBSectShiTuRelationReadyReq p1)
 		: this()
 	{
-		ShiFuIds_ = _1.ShiFuIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ShiFuIds_ = p1.ShiFuIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class SBSectShiTuRelationReadyReq : IMessage<SBSectShiTuRelationRe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SBSectShiTuRelationReadyReq);
+		return Equals(p1 as SBSectShiTuRelationReadyReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SBSectShiTuRelationReadyReq _1)
+	public bool Equals(SBSectShiTuRelationReadyReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!ShiFuIds_.Equals(_1.ShiFuIds_))
+		if (!ShiFuIds_.Equals(p1.ShiFuIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class SBSectShiTuRelationReadyReq : IMessage<SBSectShiTuRelationRe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		ShiFuIds_.WriteTo(_1, _repeated_ShiFuIds_codec);
+		ShiFuIds_.WriteTo(p1, _repeated_ShiFuIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class SBSectShiTuRelationReadyReq : IMessage<SBSectShiTuRelationRe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SBSectShiTuRelationReadyReq _1)
+	public void MergeFrom(SBSectShiTuRelationReadyReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ShiFuIds_.Add(_1.ShiFuIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ShiFuIds_.Add(p1.ShiFuIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				ShiFuIds_.AddEntriesFrom(_1, _repeated_ShiFuIds_codec);
+				ShiFuIds_.AddEntriesFrom(p1, _repeated_ShiFuIds_codec);
 			}
 		}
 	}

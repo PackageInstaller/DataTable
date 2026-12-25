@@ -7,7 +7,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JianghuCollectLimitInfoTipUITask(string _1) : UITask(typeof(JianghuCollectLimitInfoTipUITask).Name)
+public class JianghuCollectLimitInfoTipUITask(string p1) : UITask(typeof(JianghuCollectLimitInfoTipUITask).Name)
 {
 	private JianghuCollectLimitInfoTipUIController m_mainCtrl;
 
@@ -46,8 +46,8 @@ public class JianghuCollectLimitInfoTipUITask(string _1) : UITask(typeof(Jianghu
 		{
 			return null;
 		}
-		UIIntent uIIntent = new UIIntent(typeof(JianghuCollectLimitInfoTipUITask).Name);
-		JianghuCollectLimitInfoTipUITask obj = UIManager.Instance.StartUITask(uIIntent) as JianghuCollectLimitInfoTipUITask;
+		UIIntent p = new UIIntent(typeof(JianghuCollectLimitInfoTipUITask).Name);
+		JianghuCollectLimitInfoTipUITask obj = UIManager.Instance.StartUITask(p) as JianghuCollectLimitInfoTipUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start JianghuCollectLimitInfoTipUITask failed.");
@@ -55,22 +55,22 @@ public class JianghuCollectLimitInfoTipUITask(string _1) : UITask(typeof(Jianghu
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -117,7 +117,7 @@ public class JianghuCollectLimitInfoTipUITask(string _1) : UITask(typeof(Jianghu
 		m_mainCtrl.UpdatePanel(m_openInfo);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
@@ -135,18 +135,18 @@ public class JianghuCollectLimitInfoTipUITask(string _1) : UITask(typeof(Jianghu
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuCollectLimitInfoTipUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()

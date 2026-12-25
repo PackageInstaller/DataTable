@@ -27,10 +27,10 @@ public class HuanShouJieJinPropItemCtrl : UIControllerBase
 	[AutoBind("./InfoGroup/IconGroup/NumText1", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_numCtrl;
 
-	public void ShowProp(PropertiesId _1, Fix64 _1)
+	public void ShowProp(PropertiesId p1, Fix64 p2)
 	{
-		m_propId = _1;
-		m_val = _1;
+		m_propId = p1;
+		m_val = p2;
 		ShowInternal();
 	}
 

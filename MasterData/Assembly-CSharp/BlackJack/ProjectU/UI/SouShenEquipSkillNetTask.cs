@@ -18,13 +18,13 @@ public class SouShenEquipSkillNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public SouShenEquipSkillNetTask(int _1, int _1, int _1, bool _1, bool _1)
+	public SouShenEquipSkillNetTask(int p1, int p2, int p3, bool p4, bool p5)
 	{
-		m_groupId = _1;
-		m_characterCardId = _1;
-		m_skillId = _1;
-		m_isActive = _1;
-		m_isEquip = _1;
+		m_groupId = p1;
+		m_characterCardId = p2;
+		m_skillId = p3;
+		m_isActive = p4;
+		m_isEquip = p5;
 	}
 
 	protected override bool StartNetWorking()
@@ -44,9 +44,9 @@ public class SouShenEquipSkillNetTask : NetWorkTaskBase
 		m_playerContext.EventSouShenCardGroupEquipSkillAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1)
+	private void OnNetAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

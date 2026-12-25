@@ -99,7 +99,7 @@ public class ArenaIntegralRankUIController : UIControllerBase
 		SetButtonClickListener("m_blackBGButton", OnCloseButtonClickCallBack);
 		SetButtonClickListener("m_closeButton", OnCloseButtonClickCallBack);
 		UpdateStaticItemInfo();
-		m_mainUIState.SetActiveSafely(_1: false);
+		m_mainUIState.SetActiveSafely(p2: false);
 		SetToggleValueChangedListener("m_integralRankToggle", OnIntegralRankToggleClick);
 		SetToggleValueChangedListener("m_integralRankRewardToggle", OnIntegralRankRewardToggleClick);
 		SetToggleValueChangedListener("m_integralRewardToggle", OnIntegralRewardToggleClick);
@@ -129,13 +129,13 @@ public class ArenaIntegralRankUIController : UIControllerBase
 				m_arenaIntegralRewardInfos.Add(item.Value);
 			}
 		}
-		m_arenaIntegralRewardInfos.Sort((ConfigDataArenaLevelInfo configDataArenaLevelInfo, ConfigDataArenaLevelInfo configDataArenaLevelInfo2) =>
+		m_arenaIntegralRewardInfos.Sort((ConfigDataArenaLevelInfo p1, ConfigDataArenaLevelInfo p2) =>
 		{
-			if (configDataArenaLevelInfo.UpgradePoints > configDataArenaLevelInfo2.UpgradePoints)
+			if (p1.UpgradePoints > p2.UpgradePoints)
 			{
 				return -1;
 			}
-			return (configDataArenaLevelInfo.UpgradePoints < configDataArenaLevelInfo2.UpgradePoints) ? 1 : 0;
+			return (p1.UpgradePoints < p2.UpgradePoints) ? 1 : 0;
 		});
 		m_integralReward.totalCount = m_arenaIntegralRewardInfos.Count;
 		m_integralReward.RefillCells();
@@ -154,48 +154,48 @@ public class ArenaIntegralRankUIController : UIControllerBase
 		m_integralRankReward.RefillCells();
 	}
 
-	public void UpdateRankItemList(ArenaPlayerInfo _1, List<ArenaTopRankUserSummary> _1)
+	public void UpdateRankItemList(ArenaPlayerInfo p1, List<ArenaTopRankUserSummary> p2)
 	{
 		m_mainUIState.SetToUIStateExtra("Show");
-		m_levelText.text = PlayerContext.GamePlayer._0024uiD().ToString();
-		m_integralValue.text = _1.Points.ToString();
-		m_num.text = _1.MineRank.ToString();
-		m_runkNumState.SetToUIStateExtra(ArenaHelper._0024GDb(_1.MineRank), true);
-		UIUtility.SetSelfPlayerHeadIcon(PlayerContext.GamePlayer._0024wiD(), m_charImage, m_rarityImage, m_headFrameDummy);
-		m_arenaRankInfos = _1;
+		m_levelText.text = PlayerContext.GamePlayer._0024wjD().ToString();
+		m_integralValue.text = p1.Points.ToString();
+		m_num.text = p1.MineRank.ToString();
+		m_runkNumState.SetToUIStateExtra(ArenaHelper._0024meb(p1.MineRank), p2: true);
+		UIUtility.SetSelfPlayerHeadIcon(PlayerContext.GamePlayer._0024yjD(), m_charImage, m_rarityImage, m_headFrameDummy);
+		m_arenaRankInfos = p2;
 		m_integralRank.totalCount = m_arenaRankInfos.Count;
 		m_integralRank.RefillCells();
 	}
 
-	private void OnCloseButtonClickCallBack(UIControllerBase _1)
+	private void OnCloseButtonClickCallBack(UIControllerBase p1)
 	{
-		m_mainUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			m_mainUIState.SetActiveSafely(_1: false);
+			m_mainUIState.SetActiveSafely(p2: false);
 		});
 	}
 
-	private void OnRankItemPoolObjectCreated(string _1, GameObject _1)
+	private void OnRankItemPoolObjectCreated(string p1, GameObject p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "RankItem":
 		{
-			ArenaRankItemUIController component3 = _1.gameObject.GetComponent<ArenaRankItemUIController>();
+			ArenaRankItemUIController component3 = p2.gameObject.GetComponent<ArenaRankItemUIController>();
 			component3.Init();
 			component3.RegisterItemNeedFillEvent(OnRankItemNeedFill);
 			break;
 		}
 		case "RankRewardItem":
 		{
-			ArenaRankRewardItemUIController component2 = _1.gameObject.GetComponent<ArenaRankRewardItemUIController>();
+			ArenaRankRewardItemUIController component2 = p2.gameObject.GetComponent<ArenaRankRewardItemUIController>();
 			component2.Init();
 			component2.RegisterItemNeedFillEvent(OnRankRewardItemNeedFill);
 			break;
 		}
 		case "IntegralRewardItem":
 		{
-			ArenaIntegralItemUIController component = _1.gameObject.GetComponent<ArenaIntegralItemUIController>();
+			ArenaIntegralItemUIController component = p2.gameObject.GetComponent<ArenaIntegralItemUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnIntegralRewardItemNeedFill);
 			break;
@@ -203,9 +203,9 @@ public class ArenaIntegralRankUIController : UIControllerBase
 		}
 	}
 
-	private void OnRankItemNeedFill(UIControllerBase _1)
+	private void OnRankItemNeedFill(UIControllerBase p1)
 	{
-		ArenaRankItemUIController arenaRankItemUIController = _1 as ArenaRankItemUIController;
+		ArenaRankItemUIController arenaRankItemUIController = p1 as ArenaRankItemUIController;
 		if (!(arenaRankItemUIController == null))
 		{
 			int itemIndex = arenaRankItemUIController.ScrollItemCtrl.ItemIndex;
@@ -220,9 +220,9 @@ public class ArenaIntegralRankUIController : UIControllerBase
 		}
 	}
 
-	private void OnRankRewardItemNeedFill(UIControllerBase _1)
+	private void OnRankRewardItemNeedFill(UIControllerBase p1)
 	{
-		ArenaRankRewardItemUIController arenaRankRewardItemUIController = _1 as ArenaRankRewardItemUIController;
+		ArenaRankRewardItemUIController arenaRankRewardItemUIController = p1 as ArenaRankRewardItemUIController;
 		if (!(arenaRankRewardItemUIController == null))
 		{
 			int itemIndex = arenaRankRewardItemUIController.ScrollItemCtrl.ItemIndex;
@@ -237,9 +237,9 @@ public class ArenaIntegralRankUIController : UIControllerBase
 		}
 	}
 
-	private void OnIntegralRewardItemNeedFill(UIControllerBase _1)
+	private void OnIntegralRewardItemNeedFill(UIControllerBase p1)
 	{
-		ArenaIntegralItemUIController arenaIntegralItemUIController = _1 as ArenaIntegralItemUIController;
+		ArenaIntegralItemUIController arenaIntegralItemUIController = p1 as ArenaIntegralItemUIController;
 		if (!(arenaIntegralItemUIController == null))
 		{
 			int itemIndex = arenaIntegralItemUIController.ScrollItemCtrl.ItemIndex;
@@ -254,17 +254,17 @@ public class ArenaIntegralRankUIController : UIControllerBase
 		}
 	}
 
-	private void OnIntegralRankToggleClick(UIControllerBase _1, bool _1)
+	private void OnIntegralRankToggleClick(UIControllerBase p1, bool p2)
 	{
 		m_integralRank.RefillCells();
 	}
 
-	private void OnIntegralRankRewardToggleClick(UIControllerBase _1, bool _1)
+	private void OnIntegralRankRewardToggleClick(UIControllerBase p1, bool p2)
 	{
 		m_integralRankReward.RefillCells();
 	}
 
-	private void OnIntegralRewardToggleClick(UIControllerBase _1, bool _1)
+	private void OnIntegralRewardToggleClick(UIControllerBase p1, bool p2)
 	{
 		m_integralReward.RefillCells();
 	}

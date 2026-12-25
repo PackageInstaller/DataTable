@@ -4,15 +4,15 @@ public interface IProperty
 {
 	string Name { get; }
 
-	void _0024Qyc(Agent _1, IInstanceMember _1);
+	void _0024Lzc(Agent p1, IInstanceMember p2);
 
-	void _0024ryc(Agent _1, string _1);
+	void _0024mzc(Agent p1, string p2);
 
-	object _0024Ryc(Agent _1);
+	object _0024Mzc(Agent p1);
 
-	object _0024syc(Agent _1, int _1);
+	object _0024nzc(Agent p1, int p2);
 
-	IInstanceMember _0024Syc(string _1, IInstanceMember _1);
+	IInstanceMember _0024Nzc(string p1, IInstanceMember p2);
 
-	IValue _0024tyc();
+	IValue _0024ozc();
 }

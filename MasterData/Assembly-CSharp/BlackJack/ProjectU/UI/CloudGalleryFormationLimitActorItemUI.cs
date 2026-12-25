@@ -30,34 +30,34 @@ public class CloudGalleryFormationLimitActorItemUI : UIControllerBase
 	[AutoBind("./Up", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_up;
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
-		m_charId = _1;
-		UIUtility.SetSmallHeadIcon(m_heroImage, m_bGImage, _1);
-		int num = CloudGalleryHelper.ActorLeftUseCount(_1);
+		m_charId = p1;
+		UIUtility.SetSmallHeadIcon(m_heroImage, m_bGImage, p1);
+		int num = CloudGalleryHelper.ActorLeftUseCount(p1);
 		if (num == 0)
 		{
-			m_lock.SetActiveSafely(_1: true);
-			m_time.SetActiveSafely(_1: false);
-			m_up.SetActiveSafely(_1: false);
+			m_lock.SetActiveSafely(p2: true);
+			m_time.SetActiveSafely(p2: false);
+			m_up.SetActiveSafely(p2: false);
 			return;
 		}
-		m_up.SetActiveSafely(CloudGalleryHelper.IsBonusActor(_1));
-		m_lock.SetActiveSafely(_1: false);
+		m_up.SetActiveSafely(CloudGalleryHelper.IsBonusActor(p1));
+		m_lock.SetActiveSafely(p2: false);
 		if (num > 2)
 		{
-			m_time.SetActiveSafely(_1: false);
+			m_time.SetActiveSafely(p2: false);
 		}
 		else if (num == 2)
 		{
-			m_time.SetActiveSafely(_1: true);
-			m_time.SetToUIStateExtra("Orange", true);
+			m_time.SetActiveSafely(p2: true);
+			m_time.SetToUIStateExtra("Orange", p2: true);
 			m_textOrange.text = 2.ToString();
 		}
 		else
 		{
-			m_time.SetActiveSafely(_1: true);
-			m_time.SetToUIStateExtra("Red", true);
+			m_time.SetActiveSafely(p2: true);
+			m_time.SetToUIStateExtra("Red", p2: true);
 			m_textRed.text = 1.ToString();
 		}
 	}

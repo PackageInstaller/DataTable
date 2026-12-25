@@ -225,23 +225,23 @@ public sealed class ConfigDataFengShenEntryInfo : IMessage<ConfigDataFengShenEnt
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFengShenEntryInfo(ConfigDataFengShenEntryInfo _1)
+	public ConfigDataFengShenEntryInfo(ConfigDataFengShenEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		StartRoundId_ = _1.StartRoundId_;
-		OptionalChiefs_ = _1.OptionalChiefs_.Clone();
-		MaxSelectFaBaoCount_ = _1.MaxSelectFaBaoCount_;
-		FaBaoRuleId_ = _1.FaBaoRuleId_;
-		MissionIds_ = _1.MissionIds_.Clone();
-		CurrencyId_ = _1.CurrencyId_;
-		MissionMailId_ = _1.MissionMailId_;
-		TrainingEventTriggerInterval_ = _1.TrainingEventTriggerInterval_;
-		TrainingMoraleMax_ = _1.TrainingMoraleMax_;
-		RandomTrainingSkillCount_ = _1.RandomTrainingSkillCount_;
-		TrainingInstructionCount_ = _1.TrainingInstructionCount_;
-		TrainAssistUnlockInfo_ = _1.TrainAssistUnlockInfo_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		StartRoundId_ = p1.StartRoundId_;
+		OptionalChiefs_ = p1.OptionalChiefs_.Clone();
+		MaxSelectFaBaoCount_ = p1.MaxSelectFaBaoCount_;
+		FaBaoRuleId_ = p1.FaBaoRuleId_;
+		MissionIds_ = p1.MissionIds_.Clone();
+		CurrencyId_ = p1.CurrencyId_;
+		MissionMailId_ = p1.MissionMailId_;
+		TrainingEventTriggerInterval_ = p1.TrainingEventTriggerInterval_;
+		TrainingMoraleMax_ = p1.TrainingMoraleMax_;
+		RandomTrainingSkillCount_ = p1.RandomTrainingSkillCount_;
+		TrainingInstructionCount_ = p1.TrainingInstructionCount_;
+		TrainAssistUnlockInfo_ = p1.TrainAssistUnlockInfo_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -251,75 +251,75 @@ public sealed class ConfigDataFengShenEntryInfo : IMessage<ConfigDataFengShenEnt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFengShenEntryInfo);
+		return Equals(p1 as ConfigDataFengShenEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFengShenEntryInfo _1)
+	public bool Equals(ConfigDataFengShenEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (StartRoundId != _1.StartRoundId)
+		if (StartRoundId != p1.StartRoundId)
 		{
 			return false;
 		}
-		if (!OptionalChiefs_.Equals(_1.OptionalChiefs_))
+		if (!OptionalChiefs_.Equals(p1.OptionalChiefs_))
 		{
 			return false;
 		}
-		if (MaxSelectFaBaoCount != _1.MaxSelectFaBaoCount)
+		if (MaxSelectFaBaoCount != p1.MaxSelectFaBaoCount)
 		{
 			return false;
 		}
-		if (FaBaoRuleId != _1.FaBaoRuleId)
+		if (FaBaoRuleId != p1.FaBaoRuleId)
 		{
 			return false;
 		}
-		if (!MissionIds_.Equals(_1.MissionIds_))
+		if (!MissionIds_.Equals(p1.MissionIds_))
 		{
 			return false;
 		}
-		if (CurrencyId != _1.CurrencyId)
+		if (CurrencyId != p1.CurrencyId)
 		{
 			return false;
 		}
-		if (MissionMailId != _1.MissionMailId)
+		if (MissionMailId != p1.MissionMailId)
 		{
 			return false;
 		}
-		if (TrainingEventTriggerInterval != _1.TrainingEventTriggerInterval)
+		if (TrainingEventTriggerInterval != p1.TrainingEventTriggerInterval)
 		{
 			return false;
 		}
-		if (TrainingMoraleMax != _1.TrainingMoraleMax)
+		if (TrainingMoraleMax != p1.TrainingMoraleMax)
 		{
 			return false;
 		}
-		if (RandomTrainingSkillCount != _1.RandomTrainingSkillCount)
+		if (RandomTrainingSkillCount != p1.RandomTrainingSkillCount)
 		{
 			return false;
 		}
-		if (TrainingInstructionCount != _1.TrainingInstructionCount)
+		if (TrainingInstructionCount != p1.TrainingInstructionCount)
 		{
 			return false;
 		}
-		if (!TrainAssistUnlockInfo_.Equals(_1.TrainAssistUnlockInfo_))
+		if (!TrainAssistUnlockInfo_.Equals(p1.TrainAssistUnlockInfo_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -383,64 +383,64 @@ public sealed class ConfigDataFengShenEntryInfo : IMessage<ConfigDataFengShenEnt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (StartRoundId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(StartRoundId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(StartRoundId);
 		}
-		OptionalChiefs_.WriteTo(_1, _repeated_OptionalChiefs_codec);
+		OptionalChiefs_.WriteTo(p1, _repeated_OptionalChiefs_codec);
 		if (MaxSelectFaBaoCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(MaxSelectFaBaoCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(MaxSelectFaBaoCount);
 		}
 		if (FaBaoRuleId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FaBaoRuleId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FaBaoRuleId);
 		}
-		MissionIds_.WriteTo(_1, _repeated_MissionIds_codec);
+		MissionIds_.WriteTo(p1, _repeated_MissionIds_codec);
 		if (CurrencyId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CurrencyId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CurrencyId);
 		}
 		if (MissionMailId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(MissionMailId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(MissionMailId);
 		}
 		if (TrainingEventTriggerInterval != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(TrainingEventTriggerInterval);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(TrainingEventTriggerInterval);
 		}
 		if (TrainingMoraleMax != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(TrainingMoraleMax);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(TrainingMoraleMax);
 		}
 		if (RandomTrainingSkillCount != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(RandomTrainingSkillCount);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(RandomTrainingSkillCount);
 		}
 		if (TrainingInstructionCount != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(TrainingInstructionCount);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(TrainingInstructionCount);
 		}
-		TrainAssistUnlockInfo_.WriteTo(_1, _repeated_TrainAssistUnlockInfo_codec);
+		TrainAssistUnlockInfo_.WriteTo(p1, _repeated_TrainAssistUnlockInfo_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -499,24 +499,24 @@ public sealed class ConfigDataFengShenEntryInfo : IMessage<ConfigDataFengShenEnt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFengShenEntryInfo _1)
+	public void MergeFrom(ConfigDataFengShenEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.StartRoundId != 0)
+		if (p1.StartRoundId != 0)
 		{
-			StartRoundId = _1.StartRoundId;
+			StartRoundId = p1.StartRoundId;
 		}
 		if (OptionalChiefs_ == CommonFields.DefaultInts)
 		{
 			OptionalChiefs_ = CommonFields.TempInts;
-			OptionalChiefs_.Add(_1.OptionalChiefs_);
+			OptionalChiefs_.Add(p1.OptionalChiefs_);
 			if (OptionalChiefs_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -528,20 +528,20 @@ public sealed class ConfigDataFengShenEntryInfo : IMessage<ConfigDataFengShenEnt
 		}
 		else
 		{
-			OptionalChiefs_.Add(_1.OptionalChiefs_);
+			OptionalChiefs_.Add(p1.OptionalChiefs_);
 		}
-		if (_1.MaxSelectFaBaoCount != 0)
+		if (p1.MaxSelectFaBaoCount != 0)
 		{
-			MaxSelectFaBaoCount = _1.MaxSelectFaBaoCount;
+			MaxSelectFaBaoCount = p1.MaxSelectFaBaoCount;
 		}
-		if (_1.FaBaoRuleId != 0)
+		if (p1.FaBaoRuleId != 0)
 		{
-			FaBaoRuleId = _1.FaBaoRuleId;
+			FaBaoRuleId = p1.FaBaoRuleId;
 		}
 		if (MissionIds_ == CommonFields.DefaultInts)
 		{
 			MissionIds_ = CommonFields.TempInts;
-			MissionIds_.Add(_1.MissionIds_);
+			MissionIds_.Add(p1.MissionIds_);
 			if (MissionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -553,36 +553,36 @@ public sealed class ConfigDataFengShenEntryInfo : IMessage<ConfigDataFengShenEnt
 		}
 		else
 		{
-			MissionIds_.Add(_1.MissionIds_);
+			MissionIds_.Add(p1.MissionIds_);
 		}
-		if (_1.CurrencyId != 0)
+		if (p1.CurrencyId != 0)
 		{
-			CurrencyId = _1.CurrencyId;
+			CurrencyId = p1.CurrencyId;
 		}
-		if (_1.MissionMailId != 0)
+		if (p1.MissionMailId != 0)
 		{
-			MissionMailId = _1.MissionMailId;
+			MissionMailId = p1.MissionMailId;
 		}
-		if (_1.TrainingEventTriggerInterval != 0)
+		if (p1.TrainingEventTriggerInterval != 0)
 		{
-			TrainingEventTriggerInterval = _1.TrainingEventTriggerInterval;
+			TrainingEventTriggerInterval = p1.TrainingEventTriggerInterval;
 		}
-		if (_1.TrainingMoraleMax != 0)
+		if (p1.TrainingMoraleMax != 0)
 		{
-			TrainingMoraleMax = _1.TrainingMoraleMax;
+			TrainingMoraleMax = p1.TrainingMoraleMax;
 		}
-		if (_1.RandomTrainingSkillCount != 0)
+		if (p1.RandomTrainingSkillCount != 0)
 		{
-			RandomTrainingSkillCount = _1.RandomTrainingSkillCount;
+			RandomTrainingSkillCount = p1.RandomTrainingSkillCount;
 		}
-		if (_1.TrainingInstructionCount != 0)
+		if (p1.TrainingInstructionCount != 0)
 		{
-			TrainingInstructionCount = _1.TrainingInstructionCount;
+			TrainingInstructionCount = p1.TrainingInstructionCount;
 		}
 		if (TrainAssistUnlockInfo_ == CommonFields.DefaultInts)
 		{
 			TrainAssistUnlockInfo_ = CommonFields.TempInts;
-			TrainAssistUnlockInfo_.Add(_1.TrainAssistUnlockInfo_);
+			TrainAssistUnlockInfo_.Add(p1.TrainAssistUnlockInfo_);
 			if (TrainAssistUnlockInfo_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -594,34 +594,34 @@ public sealed class ConfigDataFengShenEntryInfo : IMessage<ConfigDataFengShenEnt
 		}
 		else
 		{
-			TrainAssistUnlockInfo_.Add(_1.TrainAssistUnlockInfo_);
+			TrainAssistUnlockInfo_.Add(p1.TrainAssistUnlockInfo_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				StartRoundId = _1.ReadInt32();
+				StartRoundId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (OptionalChiefs_ == CommonFields.DefaultInts)
 				{
 					OptionalChiefs_ = CommonFields.TempInts;
-					OptionalChiefs_.AddEntriesFrom(_1, _repeated_OptionalChiefs_codec);
+					OptionalChiefs_.AddEntriesFrom(p1, _repeated_OptionalChiefs_codec);
 					if (OptionalChiefs_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -633,21 +633,21 @@ public sealed class ConfigDataFengShenEntryInfo : IMessage<ConfigDataFengShenEnt
 				}
 				else
 				{
-					OptionalChiefs_.AddEntriesFrom(_1, _repeated_OptionalChiefs_codec);
+					OptionalChiefs_.AddEntriesFrom(p1, _repeated_OptionalChiefs_codec);
 				}
 				break;
 			case 40u:
-				MaxSelectFaBaoCount = _1.ReadInt32();
+				MaxSelectFaBaoCount = p1.ReadInt32();
 				break;
 			case 48u:
-				FaBaoRuleId = _1.ReadInt32();
+				FaBaoRuleId = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (MissionIds_ == CommonFields.DefaultInts)
 				{
 					MissionIds_ = CommonFields.TempInts;
-					MissionIds_.AddEntriesFrom(_1, _repeated_MissionIds_codec);
+					MissionIds_.AddEntriesFrom(p1, _repeated_MissionIds_codec);
 					if (MissionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -659,33 +659,33 @@ public sealed class ConfigDataFengShenEntryInfo : IMessage<ConfigDataFengShenEnt
 				}
 				else
 				{
-					MissionIds_.AddEntriesFrom(_1, _repeated_MissionIds_codec);
+					MissionIds_.AddEntriesFrom(p1, _repeated_MissionIds_codec);
 				}
 				break;
 			case 64u:
-				CurrencyId = _1.ReadInt32();
+				CurrencyId = p1.ReadInt32();
 				break;
 			case 72u:
-				MissionMailId = _1.ReadInt32();
+				MissionMailId = p1.ReadInt32();
 				break;
 			case 80u:
-				TrainingEventTriggerInterval = _1.ReadInt32();
+				TrainingEventTriggerInterval = p1.ReadInt32();
 				break;
 			case 88u:
-				TrainingMoraleMax = _1.ReadInt32();
+				TrainingMoraleMax = p1.ReadInt32();
 				break;
 			case 96u:
-				RandomTrainingSkillCount = _1.ReadInt32();
+				RandomTrainingSkillCount = p1.ReadInt32();
 				break;
 			case 104u:
-				TrainingInstructionCount = _1.ReadInt32();
+				TrainingInstructionCount = p1.ReadInt32();
 				break;
 			case 112u:
 			case 114u:
 				if (TrainAssistUnlockInfo_ == CommonFields.DefaultInts)
 				{
 					TrainAssistUnlockInfo_ = CommonFields.TempInts;
-					TrainAssistUnlockInfo_.AddEntriesFrom(_1, _repeated_TrainAssistUnlockInfo_codec);
+					TrainAssistUnlockInfo_.AddEntriesFrom(p1, _repeated_TrainAssistUnlockInfo_codec);
 					if (TrainAssistUnlockInfo_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -697,7 +697,7 @@ public sealed class ConfigDataFengShenEntryInfo : IMessage<ConfigDataFengShenEnt
 				}
 				else
 				{
-					TrainAssistUnlockInfo_.AddEntriesFrom(_1, _repeated_TrainAssistUnlockInfo_codec);
+					TrainAssistUnlockInfo_.AddEntriesFrom(p1, _repeated_TrainAssistUnlockInfo_codec);
 				}
 				break;
 			}

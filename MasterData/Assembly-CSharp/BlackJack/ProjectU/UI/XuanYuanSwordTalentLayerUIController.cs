@@ -44,100 +44,100 @@ public class XuanYuanSwordTalentLayerUIController : UIControllerBase
 	{
 	}
 
-	public void Init(int _1, GameObject _1, Action<int> _1)
+	public void Init(int p1, GameObject p2, Action<int> p3)
 	{
-		m_nodeObj = _1;
+		m_nodeObj = p2;
 		m_talentNoteList.Clear();
 		m_talentNoteRootList.Clear();
 		m_talentNoteRootList.AddRange(m_itemRoot.GetChildren());
 		for (int i = 0; i < m_talentNoteRootList.Count; i++)
 		{
-			if (i < _1)
+			if (i < p1)
 			{
-				m_talentNoteRootList.get_Item(i).SetActiveSafely(_1: true);
+				m_talentNoteRootList.get_Item(i).SetActiveSafely(p2: true);
 				m_talentNoteList.Add(GetOrCreateNodeCtrl(m_talentNoteRootList.get_Item(i)));
 			}
 			else
 			{
-				m_talentNoteRootList.get_Item(i).SetActiveSafely(_1: false);
+				m_talentNoteRootList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 		EventOnTalentNodeButtonClick = null;
-		EventOnTalentNodeButtonClick += _1;
+		EventOnTalentNodeButtonClick += p3;
 	}
 
-	private XuanYuanSwordTalentItemUIController GetOrCreateNodeCtrl(GameObject _1)
+	private XuanYuanSwordTalentItemUIController GetOrCreateNodeCtrl(GameObject p1)
 	{
-		XuanYuanSwordTalentItemUIController componentInChildren = _1.GetComponentInChildren<XuanYuanSwordTalentItemUIController>();
+		XuanYuanSwordTalentItemUIController componentInChildren = p1.GetComponentInChildren<XuanYuanSwordTalentItemUIController>();
 		if (componentInChildren != null)
 		{
 			return componentInChildren;
 		}
-		XuanYuanSwordTalentItemUIController xuanYuanSwordTalentItemUIController = GameObjectUtility.AddControllerToGameObject<XuanYuanSwordTalentItemUIController>(GameObjectInstanteUtil.Instantiate(m_nodeObj, _1.transform));
+		XuanYuanSwordTalentItemUIController xuanYuanSwordTalentItemUIController = GameObjectUtility.AddControllerToGameObject<XuanYuanSwordTalentItemUIController>(GameObjectInstanteUtil.Instantiate(m_nodeObj, p1.transform));
 		xuanYuanSwordTalentItemUIController.Init(OnTalentNodeButtonClick);
 		xuanYuanSwordTalentItemUIController.transform.localPosition = Vector3.zero;
 		return xuanYuanSwordTalentItemUIController;
 	}
 
-	public void UpdateLayer(int _1, int _1, List<int> _1)
+	public void UpdateLayer(int p1, int p2, List<int> p3)
 	{
-		m_layerNumText.SetTextSafely(UIUtility.GetComplexChineseNumber(_1 + 1));
-		if (_1.Count > m_talentNoteList.Count)
+		m_layerNumText.SetTextSafely(UIUtility.GetComplexChineseNumber(p1 + 1));
+		if (p3.Count > m_talentNoteList.Count)
 		{
 			behaviac.Debug._0024TC("XuanYuanSwordTalentLayerUIController.UpdateLayer node root not enough");
 		}
 		bool flag = true;
 		for (int i = 0; i < m_talentNoteList.Count; i++)
 		{
-			if (i >= _1.Count)
+			if (i >= p3.Count)
 			{
 				m_talentNoteList.get_Item(i).UpdateItem(0);
-				m_talentNoteList.get_Item(i).SetActiveSafely(_1: false);
+				m_talentNoteList.get_Item(i).SetActiveSafely(p2: false);
 				continue;
 			}
-			m_talentNoteList.get_Item(i).SetActiveSafely(_1: true);
-			m_talentNoteList.get_Item(i).UpdateItem(_1.get_Item(i));
+			m_talentNoteList.get_Item(i).SetActiveSafely(p2: true);
+			m_talentNoteList.get_Item(i).UpdateItem(p3.get_Item(i));
 			if (!m_talentNoteList.get_Item(i).IsAllUnlock)
 			{
 				flag = false;
 			}
 		}
-		int num = GameStaticVar.gamePlayer._0024rUd();
+		int num = GameStaticVar.gamePlayer._0024tVd();
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
-		if (num < _1)
+		string p4;
+		if (num < p2)
 		{
-			text = "Black";
+			p4 = "Black";
 		}
 		else
 		{
-			text = (flag ? "Light" : "Gray");
+			p4 = (flag ? "Light" : "Gray");
 		}
-		stateCtrl.SetToUIStateExtra(text);
-		m_lockTipText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordTalentUnlockTip), _1);
+		stateCtrl.SetToUIStateExtra(p4);
+		m_lockTipText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanSwordTalentUnlockTip), p2);
 	}
 
-	public void ShowLevelUpAni(int _1)
+	public void ShowLevelUpAni(int p1)
 	{
 		foreach (XuanYuanSwordTalentItemUIController talentNote in m_talentNoteList)
 		{
-			talentNote.ShowLevelUp(_1);
+			talentNote.ShowLevelUp(p1);
 		}
 	}
 
-	public void SetTalentNodeSelected(int _1)
+	public void SetTalentNodeSelected(int p1)
 	{
 		foreach (XuanYuanSwordTalentItemUIController talentNote in m_talentNoteList)
 		{
-			talentNote.SetSelected(_1);
+			talentNote.SetSelected(p1);
 		}
 	}
 
-	private void OnTalentNodeButtonClick(int _1)
+	private void OnTalentNodeButtonClick(int p1)
 	{
 		if (EventOnTalentNodeButtonClick != null)
 		{
-			EventOnTalentNodeButtonClick(_1);
+			EventOnTalentNodeButtonClick(p1);
 		}
 	}
 }

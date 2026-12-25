@@ -85,15 +85,15 @@ public sealed class ConfigDataSouShenCharacterCardInfo : IMessage<ConfigDataSouS
 		}
 	}
 
-	public static void RegistCharacterCard(ConfigDataSouShenCharacterCardInfo _1)
+	public static void RegistCharacterCard(ConfigDataSouShenCharacterCardInfo p1)
 	{
-		s_allCharacterCards.set_Item(_1.CharacterId, _1);
+		s_allCharacterCards.set_Item(p1.CharacterId, p1);
 	}
 
-	public static ConfigDataSouShenCharacterCardInfo GetCharacterCardByCharId(int _1)
+	public static ConfigDataSouShenCharacterCardInfo GetCharacterCardByCharId(int p1)
 	{
 		ConfigDataSouShenCharacterCardInfo value = null;
-		if (!s_allCharacterCards.TryGetValue(_1, out value))
+		if (!s_allCharacterCards.TryGetValue(p1, out value))
 		{
 			return null;
 		}
@@ -111,14 +111,14 @@ public sealed class ConfigDataSouShenCharacterCardInfo : IMessage<ConfigDataSouS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenCharacterCardInfo(ConfigDataSouShenCharacterCardInfo _1)
+	public ConfigDataSouShenCharacterCardInfo(ConfigDataSouShenCharacterCardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharacterId_ = _1.CharacterId_;
-		OverridePropertiesTemplateGroupIds_ = _1.OverridePropertiesTemplateGroupIds_.Clone();
-		CostPropteriesFix_ = _1.CostPropteriesFix_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharacterId_ = p1.CharacterId_;
+		OverridePropertiesTemplateGroupIds_ = p1.OverridePropertiesTemplateGroupIds_.Clone();
+		CostPropteriesFix_ = p1.CostPropteriesFix_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -128,39 +128,39 @@ public sealed class ConfigDataSouShenCharacterCardInfo : IMessage<ConfigDataSouS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenCharacterCardInfo);
+		return Equals(p1 as ConfigDataSouShenCharacterCardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenCharacterCardInfo _1)
+	public bool Equals(ConfigDataSouShenCharacterCardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (!OverridePropertiesTemplateGroupIds_.Equals(_1.OverridePropertiesTemplateGroupIds_))
+		if (!OverridePropertiesTemplateGroupIds_.Equals(p1.OverridePropertiesTemplateGroupIds_))
 		{
 			return false;
 		}
-		if (CostPropteriesFix != _1.CostPropteriesFix)
+		if (CostPropteriesFix != p1.CostPropteriesFix)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -194,27 +194,27 @@ public sealed class ConfigDataSouShenCharacterCardInfo : IMessage<ConfigDataSouS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharacterId);
 		}
-		OverridePropertiesTemplateGroupIds_.WriteTo(_1, _repeated_OverridePropertiesTemplateGroupIds_codec);
+		OverridePropertiesTemplateGroupIds_.WriteTo(p1, _repeated_OverridePropertiesTemplateGroupIds_codec);
 		if (CostPropteriesFix != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CostPropteriesFix);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CostPropteriesFix);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -243,24 +243,24 @@ public sealed class ConfigDataSouShenCharacterCardInfo : IMessage<ConfigDataSouS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenCharacterCardInfo _1)
+	public void MergeFrom(ConfigDataSouShenCharacterCardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CharacterId != 0)
+		if (p1.CharacterId != 0)
 		{
-			CharacterId = _1.CharacterId;
+			CharacterId = p1.CharacterId;
 		}
 		if (OverridePropertiesTemplateGroupIds_ == CommonFields.DefaultInts)
 		{
 			OverridePropertiesTemplateGroupIds_ = CommonFields.TempInts;
-			OverridePropertiesTemplateGroupIds_.Add(_1.OverridePropertiesTemplateGroupIds_);
+			OverridePropertiesTemplateGroupIds_.Add(p1.OverridePropertiesTemplateGroupIds_);
 			if (OverridePropertiesTemplateGroupIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -272,38 +272,38 @@ public sealed class ConfigDataSouShenCharacterCardInfo : IMessage<ConfigDataSouS
 		}
 		else
 		{
-			OverridePropertiesTemplateGroupIds_.Add(_1.OverridePropertiesTemplateGroupIds_);
+			OverridePropertiesTemplateGroupIds_.Add(p1.OverridePropertiesTemplateGroupIds_);
 		}
-		if (_1.CostPropteriesFix != 0)
+		if (p1.CostPropteriesFix != 0)
 		{
-			CostPropteriesFix = _1.CostPropteriesFix;
+			CostPropteriesFix = p1.CostPropteriesFix;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (OverridePropertiesTemplateGroupIds_ == CommonFields.DefaultInts)
 				{
 					OverridePropertiesTemplateGroupIds_ = CommonFields.TempInts;
-					OverridePropertiesTemplateGroupIds_.AddEntriesFrom(_1, _repeated_OverridePropertiesTemplateGroupIds_codec);
+					OverridePropertiesTemplateGroupIds_.AddEntriesFrom(p1, _repeated_OverridePropertiesTemplateGroupIds_codec);
 					if (OverridePropertiesTemplateGroupIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -315,11 +315,11 @@ public sealed class ConfigDataSouShenCharacterCardInfo : IMessage<ConfigDataSouS
 				}
 				else
 				{
-					OverridePropertiesTemplateGroupIds_.AddEntriesFrom(_1, _repeated_OverridePropertiesTemplateGroupIds_codec);
+					OverridePropertiesTemplateGroupIds_.AddEntriesFrom(p1, _repeated_OverridePropertiesTemplateGroupIds_codec);
 				}
 				break;
 			case 40u:
-				CostPropteriesFix = _1.ReadInt32();
+				CostPropteriesFix = p1.ReadInt32();
 				break;
 			}
 		}

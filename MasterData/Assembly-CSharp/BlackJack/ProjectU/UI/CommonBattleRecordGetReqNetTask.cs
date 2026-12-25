@@ -8,9 +8,9 @@ public class CommonBattleRecordGetReqNetTask : NetWorkTaskBase
 
 	public BattleRecord BattleReport { get; protected set; }
 
-	public CommonBattleRecordGetReqNetTask(ulong _1)
+	public CommonBattleRecordGetReqNetTask(ulong p1)
 	{
-		m_instanceId = _1;
+		m_instanceId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -30,10 +30,10 @@ public class CommonBattleRecordGetReqNetTask : NetWorkTaskBase
 		m_playerContext.EventOnCommonBattleRecordGetAck -= OnGetBattleRecordAck;
 	}
 
-	private void OnGetBattleRecordAck(int _1, ulong _1, BattleRecord _1)
+	private void OnGetBattleRecordAck(int p1, ulong p2, BattleRecord p3)
 	{
-		Result = _1;
-		BattleReport = _1;
+		Result = p1;
+		BattleReport = p3;
 		OnTransactionComplete();
 	}
 }

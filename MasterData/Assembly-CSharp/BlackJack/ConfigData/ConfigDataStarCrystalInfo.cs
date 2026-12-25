@@ -164,7 +164,7 @@ public sealed class ConfigDataStarCrystalInfo : IMessage<ConfigDataStarCrystalIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -179,7 +179,7 @@ public sealed class ConfigDataStarCrystalInfo : IMessage<ConfigDataStarCrystalIn
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataStarCrystalInfo()
@@ -187,20 +187,20 @@ public sealed class ConfigDataStarCrystalInfo : IMessage<ConfigDataStarCrystalIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataStarCrystalInfo(ConfigDataStarCrystalInfo _1)
+	public ConfigDataStarCrystalInfo(ConfigDataStarCrystalInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SparkleLevelUpGroupID_ = _1.SparkleLevelUpGroupID_;
-		Level_ = _1.Level_;
-		Rarity_ = _1.Rarity_;
-		PropertiesList_ = _1.PropertiesList_.Clone();
-		SparkleRandomLevelUp_ = _1.SparkleRandomLevelUp_.Clone();
-		Icon_ = _1.Icon_;
-		RarityBg_ = _1.RarityBg_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SparkleLevelUpGroupID_ = p1.SparkleLevelUpGroupID_;
+		Level_ = p1.Level_;
+		Rarity_ = p1.Rarity_;
+		PropertiesList_ = p1.PropertiesList_.Clone();
+		SparkleRandomLevelUp_ = p1.SparkleRandomLevelUp_.Clone();
+		Icon_ = p1.Icon_;
+		RarityBg_ = p1.RarityBg_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -210,63 +210,63 @@ public sealed class ConfigDataStarCrystalInfo : IMessage<ConfigDataStarCrystalIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataStarCrystalInfo);
+		return Equals(p1 as ConfigDataStarCrystalInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataStarCrystalInfo _1)
+	public bool Equals(ConfigDataStarCrystalInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SparkleLevelUpGroupID != _1.SparkleLevelUpGroupID)
+		if (SparkleLevelUpGroupID != p1.SparkleLevelUpGroupID)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (!PropertiesList_.Equals(_1.PropertiesList_))
+		if (!PropertiesList_.Equals(p1.PropertiesList_))
 		{
 			return false;
 		}
-		if (!SparkleRandomLevelUp_.Equals(_1.SparkleRandomLevelUp_))
+		if (!SparkleRandomLevelUp_.Equals(p1.SparkleRandomLevelUp_))
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (RarityBg != _1.RarityBg)
+		if (RarityBg != p1.RarityBg)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -321,53 +321,53 @@ public sealed class ConfigDataStarCrystalInfo : IMessage<ConfigDataStarCrystalIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SparkleLevelUpGroupID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SparkleLevelUpGroupID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SparkleLevelUpGroupID);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)Rarity);
 		}
-		PropertiesList_.WriteTo(_1, _repeated_PropertiesList_codec);
-		SparkleRandomLevelUp_.WriteTo(_1, _repeated_SparkleRandomLevelUp_codec);
+		PropertiesList_.WriteTo(p1, _repeated_PropertiesList_codec);
+		SparkleRandomLevelUp_.WriteTo(p1, _repeated_SparkleRandomLevelUp_codec);
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(66);
+			p1.WriteString(Icon);
 		}
 		if (RarityBg.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(RarityBg);
+			p1.WriteRawTag(74);
+			p1.WriteString(RarityBg);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -417,32 +417,32 @@ public sealed class ConfigDataStarCrystalInfo : IMessage<ConfigDataStarCrystalIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataStarCrystalInfo _1)
+	public void MergeFrom(ConfigDataStarCrystalInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SparkleLevelUpGroupID != 0)
+		if (p1.SparkleLevelUpGroupID != 0)
 		{
-			SparkleLevelUpGroupID = _1.SparkleLevelUpGroupID;
+			SparkleLevelUpGroupID = p1.SparkleLevelUpGroupID;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.Rarity != Rarity.Rarity_None)
+		if (p1.Rarity != Rarity.Rarity_None)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
 		if (PropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			PropertiesList_ = CommonFields.TempCommonPropertyInfos;
-			PropertiesList_.Add(_1.PropertiesList_);
+			PropertiesList_.Add(p1.PropertiesList_);
 			if (PropertiesList_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -454,12 +454,12 @@ public sealed class ConfigDataStarCrystalInfo : IMessage<ConfigDataStarCrystalIn
 		}
 		else
 		{
-			PropertiesList_.Add(_1.PropertiesList_);
+			PropertiesList_.Add(p1.PropertiesList_);
 		}
 		if (SparkleRandomLevelUp_ == CommonFields.DefaultLevelUpWeights)
 		{
 			SparkleRandomLevelUp_ = CommonFields.TempLevelUpWeights;
-			SparkleRandomLevelUp_.Add(_1.SparkleRandomLevelUp_);
+			SparkleRandomLevelUp_.Add(p1.SparkleRandomLevelUp_);
 			if (SparkleRandomLevelUp_.Count != 0)
 			{
 				CommonFields.TempLevelUpWeights = new RepeatedField<LevelUpWeight>();
@@ -471,55 +471,55 @@ public sealed class ConfigDataStarCrystalInfo : IMessage<ConfigDataStarCrystalIn
 		}
 		else
 		{
-			SparkleRandomLevelUp_.Add(_1.SparkleRandomLevelUp_);
+			SparkleRandomLevelUp_.Add(p1.SparkleRandomLevelUp_);
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.RarityBg.Length != 0)
+		if (p1.RarityBg.Length != 0)
 		{
-			RarityBg = _1.RarityBg;
+			RarityBg = p1.RarityBg;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SparkleLevelUpGroupID = _1.ReadInt32();
+				SparkleLevelUpGroupID = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 50u:
 				if (PropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					PropertiesList_ = CommonFields.TempCommonPropertyInfos;
-					PropertiesList_.AddEntriesFrom(_1, _repeated_PropertiesList_codec);
+					PropertiesList_.AddEntriesFrom(p1, _repeated_PropertiesList_codec);
 					if (PropertiesList_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -531,14 +531,14 @@ public sealed class ConfigDataStarCrystalInfo : IMessage<ConfigDataStarCrystalIn
 				}
 				else
 				{
-					PropertiesList_.AddEntriesFrom(_1, _repeated_PropertiesList_codec);
+					PropertiesList_.AddEntriesFrom(p1, _repeated_PropertiesList_codec);
 				}
 				break;
 			case 58u:
 				if (SparkleRandomLevelUp_ == CommonFields.DefaultLevelUpWeights)
 				{
 					SparkleRandomLevelUp_ = CommonFields.TempLevelUpWeights;
-					SparkleRandomLevelUp_.AddEntriesFrom(_1, _repeated_SparkleRandomLevelUp_codec);
+					SparkleRandomLevelUp_.AddEntriesFrom(p1, _repeated_SparkleRandomLevelUp_codec);
 					if (SparkleRandomLevelUp_.Count != 0)
 					{
 						CommonFields.TempLevelUpWeights = new RepeatedField<LevelUpWeight>();
@@ -550,20 +550,20 @@ public sealed class ConfigDataStarCrystalInfo : IMessage<ConfigDataStarCrystalIn
 				}
 				else
 				{
-					SparkleRandomLevelUp_.AddEntriesFrom(_1, _repeated_SparkleRandomLevelUp_codec);
+					SparkleRandomLevelUp_.AddEntriesFrom(p1, _repeated_SparkleRandomLevelUp_codec);
 				}
 				break;
 			case 66u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				RarityBg = string.Intern(_1.ReadString());
+				RarityBg = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

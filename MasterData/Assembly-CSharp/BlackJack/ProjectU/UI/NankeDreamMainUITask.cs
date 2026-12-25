@@ -50,7 +50,7 @@ public class NankeDreamMainUITask : UITask
 		}
 	};
 
-	public NankeDreamMainUITask(string _1)
+	public NankeDreamMainUITask(string p1)
 		: base("NankeDreamMainUITask")
 	{
 	}
@@ -67,14 +67,14 @@ public class NankeDreamMainUITask : UITask
 		});
 	}
 
-	public static NankeDreamMainUITask StartUITask(UIIntent _1 = null, Action _1 = null, Action<bool> _1 = null)
+	public static NankeDreamMainUITask StartUITask(UIIntent p1 = null, Action p2 = null, Action<bool> p3 = null)
 	{
-		if (!NankeDreamUtils.IsActivityOpen(_1: true))
+		if (!NankeDreamUtils.IsActivityOpen(p1: true))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "NankeDreamMainUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1, _1) is NankeDreamMainUITask result))
+		UIIntentReturnable p4 = new UIIntentReturnable(p1, "NankeDreamMainUITask");
+		if (!(UIManager.Instance.StartUITask(p4, p2: true, p3: false, p2, p3) is NankeDreamMainUITask result))
 		{
 			Debug.LogError("start NankeDreamMainUITask failure");
 			return null;
@@ -82,10 +82,10 @@ public class NankeDreamMainUITask : UITask
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -94,16 +94,16 @@ public class NankeDreamMainUITask : UITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		if (!NankeDreamUtils.IsActivityOpen(_1: true))
+		if (!NankeDreamUtils.IsActivityOpen(p1: true))
 		{
 			ReturnPrevUITask();
 			return false;
 		}
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -165,14 +165,14 @@ public class NankeDreamMainUITask : UITask
 			}
 			else
 			{
-				UIProcess uIProcess = m_mainUICtrl.CreateUIProcess();
+				UIProcess p = m_mainUICtrl.CreateUIProcess();
 				if (m_isNeedPlayAchievementUnlockUIProcess)
 				{
-					PlayUIProcess(uIProcess, _1: true, delegate
+					PlayUIProcess(p, p2: true, (UIProcess uIProcess, bool flag) =>
 					{
 						PostDelayTicksExecuteAction(() =>
 						{
-							PlayUIProcess(m_mainUICtrl.CreateAchievementUnlockUIProcess(), _1: true, delegate
+							PlayUIProcess(m_mainUICtrl.CreateAchievementUnlockUIProcess(), p2: true, (UIProcess uIProcess2, bool flag2) =>
 							{
 								NankeDreamUtils.s_achievementCompleteCount = NankeDreamUtils.GetAchievementCompletedCount();
 							});
@@ -181,16 +181,16 @@ public class NankeDreamMainUITask : UITask
 				}
 				else
 				{
-					PlayUIProcess(uIProcess);
+					PlayUIProcess(p);
 				}
 			}
 		}
 		m_mainUICtrl.UpdateView(m_nanKeDreamInfo, m_difficult);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterEvent()
@@ -229,30 +229,30 @@ public class NankeDreamMainUITask : UITask
 		}
 	}
 
-	private void PlayPV(Action _1 = null)
+	private void PlayPV(Action p1 = null)
 	{
 		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(300224);
 		CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, () =>
 		{
 			PlayUIProcess(m_mainUICtrl.CreateUIProcess());
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void OpenDifficultySelectionPanel(RiftChapterDifficult _1, RiftChapterDifficult _1)
+	private void OpenDifficultySelectionPanel(RiftChapterDifficult p1, RiftChapterDifficult p2)
 	{
-		NankeDreamDifficultySelectionUITask.StartUITask(_1, _1, (RiftChapterDifficult riftChapterDifficult) =>
+		NankeDreamDifficultySelectionUITask.StartUITask(p1, p2, (RiftChapterDifficult riftChapterDifficult) =>
 		{
 			m_difficult = riftChapterDifficult;
 			NankeDreamUtils.SaveCurrentDifficulty(riftChapterDifficult);
-			StartUpdatePipeLine(null, true);
+			StartUpdatePipeLine(null, p2: true);
 		});
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
 		if (!(m_currIntent is UIIntentReturnable { PrevTaskIntent: var prevTaskIntent }))
 		{
@@ -263,7 +263,7 @@ public class NankeDreamMainUITask : UITask
 			string targetTaskName = prevTaskIntent.TargetTaskName;
 			if (UIManager.Instance.FindUITaskWithName(targetTaskName) == WorldMapUITask.Instance)
 			{
-				PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+				PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 				{
 					Pause();
 					ReturnPrevUITask();
@@ -271,7 +271,7 @@ public class NankeDreamMainUITask : UITask
 			}
 			else
 			{
-				PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+				PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 				{
 					Pause();
 				});
@@ -280,7 +280,7 @@ public class NankeDreamMainUITask : UITask
 		}
 		else
 		{
-			PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+			PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				Stop();
 			});
@@ -289,38 +289,38 @@ public class NankeDreamMainUITask : UITask
 
 	private void OnLimitedHeroButtonClick()
 	{
-		if (NankeDreamUtils.IsActivityOpen(_1: true))
+		if (NankeDreamUtils.IsActivityOpen(p1: true))
 		{
 			NankeDreamLimitedHeroUITask.StartUITask();
 		}
 	}
 
-	private void OnDifficultySelectionButtonClick(UIControllerBase _1)
+	private void OnDifficultySelectionButtonClick(UIControllerBase p1)
 	{
-		if (NankeDreamUtils.IsActivityOpen(_1: true))
+		if (NankeDreamUtils.IsActivityOpen(p1: true))
 		{
 			OpenDifficultySelectionPanel(m_difficult, m_difficult);
 		}
 	}
 
-	private void OnMissionButtonClick(UIControllerBase _1)
+	private void OnMissionButtonClick(UIControllerBase p1)
 	{
-		if (NankeDreamUtils.IsActivityOpen(_1: true))
+		if (NankeDreamUtils.IsActivityOpen(p1: true))
 		{
 			RiftReviewMissionUITask.StartUITask(MissionType.MissionType_RiftReview, null, null, null, () =>
 			{
 				NankeDreamUtils.UpdateRedPoint();
-			}, _1: true);
+			}, p6: true);
 		}
 	}
 
-	private void OnExplainButtonClick(UIControllerBase _1)
+	private void OnExplainButtonClick(UIControllerBase p1)
 	{
 	}
 
-	private void OnLoadOutButtonClick(UIControllerBase _1)
+	private void OnLoadOutButtonClick(UIControllerBase p1)
 	{
-		if (!NankeDreamUtils.IsActivityOpen(_1: true))
+		if (!NankeDreamUtils.IsActivityOpen(p1: true))
 		{
 			return;
 		}
@@ -333,37 +333,37 @@ public class NankeDreamMainUITask : UITask
 		});
 	}
 
-	private void OnPlayPVButtonClick(UIControllerBase _1)
+	private void OnPlayPVButtonClick(UIControllerBase p1)
 	{
-		if (NankeDreamUtils.IsActivityOpen(_1: true))
+		if (NankeDreamUtils.IsActivityOpen(p1: true))
 		{
 			PlayPV();
 		}
 	}
 
-	private void OnYongBingButtonClick(UIControllerBase _1)
+	private void OnYongBingButtonClick(UIControllerBase p1)
 	{
-		if (NankeDreamUtils.IsActivityOpen(_1: true))
+		if (NankeDreamUtils.IsActivityOpen(p1: true))
 		{
 			m_mainUICtrl.m_mercenaryCtrl.UpdateView(m_nanKeDreamInfo);
 		}
 	}
 
-	private void OnBattleStartButtonClick(ConfigDataRiftReviewSectionInfo _1)
+	private void OnBattleStartButtonClick(ConfigDataRiftReviewSectionInfo p1)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024nce(_1.ID, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024pde(p1.ID, out p2))
 		{
-			WorldMapUtil.HanleEnterLevelError(_2);
+			WorldMapUtil.HanleEnterLevelError(p2);
 			return;
 		}
-		RifReviewSectionStartNetTask rifReviewSectionStartNetTask = new RifReviewSectionStartNetTask(_1.ID);
+		RifReviewSectionStartNetTask rifReviewSectionStartNetTask = new RifReviewSectionStartNetTask(p1.ID);
 		rifReviewSectionStartNetTask.EventOnStop += (Task task) =>
 		{
 			RifReviewSectionStartNetTask rifReviewSectionStartNetTask2 = task as RifReviewSectionStartNetTask;
 			if (rifReviewSectionStartNetTask2.Result == 0)
 			{
-				ConfigDataRiftReviewSectionInfo configDataRiftReviewSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftReviewSectionInfo(_1.ID);
+				ConfigDataRiftReviewSectionInfo configDataRiftReviewSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftReviewSectionInfo(p1.ID);
 				ConfigDataRiftReviewLevelInfo configDataRiftReviewLevelInfo = ConfigDataLoader.Instance.GetConfigDataRiftReviewLevelInfo(configDataRiftReviewSectionInfo.RiftLevelId);
 				ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(configDataRiftReviewSectionInfo.DialogBeforeId);
 				Singleton<HappeningManager>.Instance.StartBattleHappening(BattleType.BattleType_RiftReview, configDataRiftReviewLevelInfo.BattleSceneId, configDataDialogueInfo);
@@ -376,17 +376,17 @@ public class NankeDreamMainUITask : UITask
 		rifReviewSectionStartNetTask.Start();
 	}
 
-	private void OnStartDialogue(int _1)
+	private void OnStartDialogue(int p1)
 	{
-		DialogUITask.StartDialogUITask(ConfigDataLoader.Instance.GetConfigDataRiftReviewAchievementDialogue(_1).StartDialogId, DialogCallType.Normal, delegate
+		DialogUITask.StartDialogUITask(ConfigDataLoader.Instance.GetConfigDataRiftReviewAchievementDialogue(p1).StartDialogId, DialogCallType.Normal, (int num) =>
 		{
-			RiftReviewAchievementDialogueFinishNetTask riftReviewAchievementDialogueFinishNetTask = new RiftReviewAchievementDialogueFinishNetTask(_1);
+			RiftReviewAchievementDialogueFinishNetTask riftReviewAchievementDialogueFinishNetTask = new RiftReviewAchievementDialogueFinishNetTask(p1);
 			riftReviewAchievementDialogueFinishNetTask.EventOnStop += (Task task) =>
 			{
 				RiftReviewAchievementDialogueFinishNetTask riftReviewAchievementDialogueFinishNetTask2 = task as RiftReviewAchievementDialogueFinishNetTask;
 				if (riftReviewAchievementDialogueFinishNetTask2.Result == 0)
 				{
-					GameStaticVar.gamePlayer._0024rce(_1);
+					GameStaticVar.gamePlayer._0024tde(p1);
 				}
 				else
 				{
@@ -397,9 +397,9 @@ public class NankeDreamMainUITask : UITask
 		});
 	}
 
-	private void OnStartBattle(int _1, int _1)
+	private void OnStartBattle(int p1, int p2)
 	{
-		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendRiftReviewAchievementDialogueStartReq(_1);
-		Singleton<HappeningManager>.Instance.StartBattleHappening(BattleType.BattleType_RiftReview, _1);
+		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendRiftReviewAchievementDialogueStartReq(p1);
+		Singleton<HappeningManager>.Instance.StartBattleHappening(BattleType.BattleType_RiftReview, p2);
 	}
 }

@@ -7,9 +7,9 @@ public class FengShenPracticeNetTask : NetWorkTaskBase<FengShenPracticeNetTask>
 {
 	private int m_nodeId;
 
-	public FengShenPracticeNetTask(int _1)
+	public FengShenPracticeNetTask(int p1)
 	{
-		m_nodeId = _1;
+		m_nodeId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -39,9 +39,9 @@ public class FengShenPracticeNetTask : NetWorkTaskBase<FengShenPracticeNetTask>
 		}
 	}
 
-	private void OnEventFengShenPractice(int _1)
+	private void OnEventFengShenPractice(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

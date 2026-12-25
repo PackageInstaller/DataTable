@@ -16,11 +16,11 @@ public class GuildAssistOneClickNetWork : NetWorkTaskBase
 
 	public int m_addReputation;
 
-	public GuildAssistOneClickNetWork(IEnumerable<UTuple<ulong, int, int>> _1, IEnumerable<ulong> _1)
-		: base(10f, true, false)
+	public GuildAssistOneClickNetWork(IEnumerable<UTuple<ulong, int, int>> p1, IEnumerable<ulong> p2)
+		: base(10f, p2: true, p3: false)
 	{
-		m_assistCooperateMissions = _1;
-		m_shareMissions = _1;
+		m_assistCooperateMissions = p1;
+		m_shareMissions = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -51,11 +51,11 @@ public class GuildAssistOneClickNetWork : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildAssistOneClickAck(int _1, List<BagItem> _1, List<ulong> _1, int _1)
+	private void OnGuildAssistOneClickAck(int p1, List<BagItem> p2, List<ulong> p3, int p4)
 	{
-		Result = _1;
-		m_rewards = _1;
-		m_addReputation = _1;
+		Result = p1;
+		m_rewards = p2;
+		m_addReputation = p4;
 		OnTransactionComplete();
 	}
 }

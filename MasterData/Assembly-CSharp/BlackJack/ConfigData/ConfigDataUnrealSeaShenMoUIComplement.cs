@@ -139,17 +139,17 @@ public sealed class ConfigDataUnrealSeaShenMoUIComplement : IMessage<ConfigDataU
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaShenMoUIComplement(ConfigDataUnrealSeaShenMoUIComplement _1)
+	public ConfigDataUnrealSeaShenMoUIComplement(ConfigDataUnrealSeaShenMoUIComplement p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TimeLineID_ = _1.TimeLineID_;
-		ScreenSpaceDissolveSettingPath_ = _1.ScreenSpaceDissolveSettingPath_;
-		ActorList_ = _1.ActorList_.Clone();
-		CharpterDescName_ = _1.CharpterDescName_;
-		CharpterDescAppearFxPath_ = _1.CharpterDescAppearFxPath_;
-		CharpterDescDisappearFxPath_ = _1.CharpterDescDisappearFxPath_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TimeLineID_ = p1.TimeLineID_;
+		ScreenSpaceDissolveSettingPath_ = p1.ScreenSpaceDissolveSettingPath_;
+		ActorList_ = p1.ActorList_.Clone();
+		CharpterDescName_ = p1.CharpterDescName_;
+		CharpterDescAppearFxPath_ = p1.CharpterDescAppearFxPath_;
+		CharpterDescDisappearFxPath_ = p1.CharpterDescDisappearFxPath_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -159,51 +159,51 @@ public sealed class ConfigDataUnrealSeaShenMoUIComplement : IMessage<ConfigDataU
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaShenMoUIComplement);
+		return Equals(p1 as ConfigDataUnrealSeaShenMoUIComplement);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaShenMoUIComplement _1)
+	public bool Equals(ConfigDataUnrealSeaShenMoUIComplement p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TimeLineID != _1.TimeLineID)
+		if (TimeLineID != p1.TimeLineID)
 		{
 			return false;
 		}
-		if (ScreenSpaceDissolveSettingPath != _1.ScreenSpaceDissolveSettingPath)
+		if (ScreenSpaceDissolveSettingPath != p1.ScreenSpaceDissolveSettingPath)
 		{
 			return false;
 		}
-		if (!ActorList_.Equals(_1.ActorList_))
+		if (!ActorList_.Equals(p1.ActorList_))
 		{
 			return false;
 		}
-		if (CharpterDescName != _1.CharpterDescName)
+		if (CharpterDescName != p1.CharpterDescName)
 		{
 			return false;
 		}
-		if (CharpterDescAppearFxPath != _1.CharpterDescAppearFxPath)
+		if (CharpterDescAppearFxPath != p1.CharpterDescAppearFxPath)
 		{
 			return false;
 		}
-		if (CharpterDescDisappearFxPath != _1.CharpterDescDisappearFxPath)
+		if (CharpterDescDisappearFxPath != p1.CharpterDescDisappearFxPath)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -249,42 +249,42 @@ public sealed class ConfigDataUnrealSeaShenMoUIComplement : IMessage<ConfigDataU
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TimeLineID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TimeLineID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TimeLineID);
 		}
 		if (ScreenSpaceDissolveSettingPath.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(ScreenSpaceDissolveSettingPath);
+			p1.WriteRawTag(34);
+			p1.WriteString(ScreenSpaceDissolveSettingPath);
 		}
-		ActorList_.WriteTo(_1, _repeated_ActorList_codec);
+		ActorList_.WriteTo(p1, _repeated_ActorList_codec);
 		if (CharpterDescName.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(CharpterDescName);
+			p1.WriteRawTag(50);
+			p1.WriteString(CharpterDescName);
 		}
 		if (CharpterDescAppearFxPath.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(CharpterDescAppearFxPath);
+			p1.WriteRawTag(58);
+			p1.WriteString(CharpterDescAppearFxPath);
 		}
 		if (CharpterDescDisappearFxPath.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(CharpterDescDisappearFxPath);
+			p1.WriteRawTag(66);
+			p1.WriteString(CharpterDescDisappearFxPath);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -325,28 +325,28 @@ public sealed class ConfigDataUnrealSeaShenMoUIComplement : IMessage<ConfigDataU
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaShenMoUIComplement _1)
+	public void MergeFrom(ConfigDataUnrealSeaShenMoUIComplement p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.TimeLineID != 0)
+		if (p1.TimeLineID != 0)
 		{
-			TimeLineID = _1.TimeLineID;
+			TimeLineID = p1.TimeLineID;
 		}
-		if (_1.ScreenSpaceDissolveSettingPath.Length != 0)
+		if (p1.ScreenSpaceDissolveSettingPath.Length != 0)
 		{
-			ScreenSpaceDissolveSettingPath = _1.ScreenSpaceDissolveSettingPath;
+			ScreenSpaceDissolveSettingPath = p1.ScreenSpaceDissolveSettingPath;
 		}
 		if (ActorList_ == CommonFields.DefaultShenMoActorInfos)
 		{
 			ActorList_ = CommonFields.TempShenMoActorInfos;
-			ActorList_.Add(_1.ActorList_);
+			ActorList_.Add(p1.ActorList_);
 			if (ActorList_.Count != 0)
 			{
 				CommonFields.TempShenMoActorInfos = new RepeatedField<ShenMoActorInfo>();
@@ -358,48 +358,48 @@ public sealed class ConfigDataUnrealSeaShenMoUIComplement : IMessage<ConfigDataU
 		}
 		else
 		{
-			ActorList_.Add(_1.ActorList_);
+			ActorList_.Add(p1.ActorList_);
 		}
-		if (_1.CharpterDescName.Length != 0)
+		if (p1.CharpterDescName.Length != 0)
 		{
-			CharpterDescName = _1.CharpterDescName;
+			CharpterDescName = p1.CharpterDescName;
 		}
-		if (_1.CharpterDescAppearFxPath.Length != 0)
+		if (p1.CharpterDescAppearFxPath.Length != 0)
 		{
-			CharpterDescAppearFxPath = _1.CharpterDescAppearFxPath;
+			CharpterDescAppearFxPath = p1.CharpterDescAppearFxPath;
 		}
-		if (_1.CharpterDescDisappearFxPath.Length != 0)
+		if (p1.CharpterDescDisappearFxPath.Length != 0)
 		{
-			CharpterDescDisappearFxPath = _1.CharpterDescDisappearFxPath;
+			CharpterDescDisappearFxPath = p1.CharpterDescDisappearFxPath;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TimeLineID = _1.ReadInt32();
+				TimeLineID = p1.ReadInt32();
 				break;
 			case 34u:
-				ScreenSpaceDissolveSettingPath = string.Intern(_1.ReadString());
+				ScreenSpaceDissolveSettingPath = string.Intern(p1.ReadString());
 				break;
 			case 42u:
 				if (ActorList_ == CommonFields.DefaultShenMoActorInfos)
 				{
 					ActorList_ = CommonFields.TempShenMoActorInfos;
-					ActorList_.AddEntriesFrom(_1, _repeated_ActorList_codec);
+					ActorList_.AddEntriesFrom(p1, _repeated_ActorList_codec);
 					if (ActorList_.Count != 0)
 					{
 						CommonFields.TempShenMoActorInfos = new RepeatedField<ShenMoActorInfo>();
@@ -411,17 +411,17 @@ public sealed class ConfigDataUnrealSeaShenMoUIComplement : IMessage<ConfigDataU
 				}
 				else
 				{
-					ActorList_.AddEntriesFrom(_1, _repeated_ActorList_codec);
+					ActorList_.AddEntriesFrom(p1, _repeated_ActorList_codec);
 				}
 				break;
 			case 50u:
-				CharpterDescName = string.Intern(_1.ReadString());
+				CharpterDescName = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				CharpterDescAppearFxPath = string.Intern(_1.ReadString());
+				CharpterDescAppearFxPath = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				CharpterDescDisappearFxPath = string.Intern(_1.ReadString());
+				CharpterDescDisappearFxPath = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -37,11 +37,11 @@ public sealed class SBSectHuanShouCrystalDecomposeReq : IMessage<SBSectHuanShouC
 	}
 
 	[DebuggerNonUserCode]
-	public SBSectHuanShouCrystalDecomposeReq(SBSectHuanShouCrystalDecomposeReq _1)
+	public SBSectHuanShouCrystalDecomposeReq(SBSectHuanShouCrystalDecomposeReq p1)
 		: this()
 	{
-		CrystalIdList_ = _1.CrystalIdList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CrystalIdList_ = p1.CrystalIdList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class SBSectHuanShouCrystalDecomposeReq : IMessage<SBSectHuanShouC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SBSectHuanShouCrystalDecomposeReq);
+		return Equals(p1 as SBSectHuanShouCrystalDecomposeReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SBSectHuanShouCrystalDecomposeReq _1)
+	public bool Equals(SBSectHuanShouCrystalDecomposeReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!CrystalIdList_.Equals(_1.CrystalIdList_))
+		if (!CrystalIdList_.Equals(p1.CrystalIdList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class SBSectHuanShouCrystalDecomposeReq : IMessage<SBSectHuanShouC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		CrystalIdList_.WriteTo(_1, _repeated_CrystalIdList_codec);
+		CrystalIdList_.WriteTo(p1, _repeated_CrystalIdList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class SBSectHuanShouCrystalDecomposeReq : IMessage<SBSectHuanShouC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SBSectHuanShouCrystalDecomposeReq _1)
+	public void MergeFrom(SBSectHuanShouCrystalDecomposeReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			CrystalIdList_.Add(_1.CrystalIdList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CrystalIdList_.Add(p1.CrystalIdList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8 && num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				CrystalIdList_.AddEntriesFrom(_1, _repeated_CrystalIdList_codec);
+				CrystalIdList_.AddEntriesFrom(p1, _repeated_CrystalIdList_codec);
 			}
 		}
 	}

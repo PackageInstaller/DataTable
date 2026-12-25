@@ -6,5 +6,5 @@ namespace BlackJack.ProjectU.CommonDefine.CommonDefine;
 
 public interface IRaffleCapabilities
 {
-	IEnumerable<ItemInfo> DrawWithCount(int _1, Random _1, out IDictionary<int, int> _1, out IEnumerable<PrizeRecord> _1, DateTime _1, int _1);
+	IEnumerable<ItemInfo> DrawWithCount(int p1, Random p2, out IDictionary<int, int> p3, out IEnumerable<PrizeRecord> p4, DateTime p5, int p6);
 }

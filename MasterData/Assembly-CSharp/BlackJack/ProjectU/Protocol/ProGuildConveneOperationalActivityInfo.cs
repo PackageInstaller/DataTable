@@ -78,13 +78,13 @@ public sealed class ProGuildConveneOperationalActivityInfo : IMessage<ProGuildCo
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildConveneOperationalActivityInfo(ProGuildConveneOperationalActivityInfo _1)
+	public ProGuildConveneOperationalActivityInfo(ProGuildConveneOperationalActivityInfo p1)
 		: this()
 	{
-		ActivityId_ = _1.ActivityId_;
-		ActivityInsId_ = _1.ActivityInsId_;
-		Contribution_ = _1.Contribution_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ActivityId_ = p1.ActivityId_;
+		ActivityInsId_ = p1.ActivityInsId_;
+		Contribution_ = p1.Contribution_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProGuildConveneOperationalActivityInfo : IMessage<ProGuildCo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildConveneOperationalActivityInfo);
+		return Equals(p1 as ProGuildConveneOperationalActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildConveneOperationalActivityInfo _1)
+	public bool Equals(ProGuildConveneOperationalActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (ActivityInsId != _1.ActivityInsId)
+		if (ActivityInsId != p1.ActivityInsId)
 		{
 			return false;
 		}
-		if (Contribution != _1.Contribution)
+		if (Contribution != p1.Contribution)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProGuildConveneOperationalActivityInfo : IMessage<ProGuildCo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ActivityId);
 		}
 		if (ActivityInsId != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteUInt64(ActivityInsId);
+			p1.WriteRawTag(16);
+			p1.WriteUInt64(ActivityInsId);
 		}
 		if (Contribution != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Contribution);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Contribution);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProGuildConveneOperationalActivityInfo : IMessage<ProGuildCo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildConveneOperationalActivityInfo _1)
+	public void MergeFrom(ProGuildConveneOperationalActivityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ActivityId != 0)
+			if (p1.ActivityId != 0)
 			{
-				ActivityId = _1.ActivityId;
+				ActivityId = p1.ActivityId;
 			}
-			if (_1.ActivityInsId != 0L)
+			if (p1.ActivityInsId != 0L)
 			{
-				ActivityInsId = _1.ActivityInsId;
+				ActivityInsId = p1.ActivityInsId;
 			}
-			if (_1.Contribution != 0)
+			if (p1.Contribution != 0)
 			{
-				Contribution = _1.Contribution;
+				Contribution = p1.Contribution;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 16u:
-				ActivityInsId = _1.ReadUInt64();
+				ActivityInsId = p1.ReadUInt64();
 				break;
 			case 24u:
-				Contribution = _1.ReadInt32();
+				Contribution = p1.ReadInt32();
 				break;
 			}
 		}

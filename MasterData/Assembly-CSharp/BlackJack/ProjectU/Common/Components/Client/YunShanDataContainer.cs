@@ -5,17 +5,17 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class YunShanDataContainer : YunShanDataContainerBase, IYunShanDataContainer, IYunShanDataContainerBase
 {
-	private YunShanDataSection _0024Rgb;
+	private YunShanDataSection _0024pGb;
 
-	public override void _0024UfD(YunShanDataSectionBase _1)
+	public override void _0024WgD(YunShanDataSectionBase p1)
 	{
-		base._0024UfD(_1);
-		_0024Rgb = _1 as YunShanDataSection;
+		base._0024WgD(p1);
+		_0024pGb = p1 as YunShanDataSection;
 	}
 
-	public IEnumerable<YunShanGuardInfo> _0024tfD(int _1)
+	public IEnumerable<YunShanGuardInfo> _0024vgD(int p1)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
 		if (yunShanEntryInfo == null)
 		{
 			yield break;
@@ -26,19 +26,19 @@ public sealed class YunShanDataContainer : YunShanDataContainerBase, IYunShanDat
 		}
 	}
 
-	public YunShanGuardInfo _0024TfD(int _1, int _1)
+	public YunShanGuardInfo _0024VgD(int p1, int p2)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
 		if (yunShanEntryInfo == null)
 		{
 			return null;
 		}
-		yunShanEntryInfo.Guards.TryGetValue(_1, out var value);
+		yunShanEntryInfo.Guards.TryGetValue(p2, out var value);
 		return value;
 	}
 
-	public YunShanClientData _0024ufD(int _1)
+	public YunShanClientData _0024wgD(int p1)
 	{
-		return _0024kuc(_1)?.ClientData;
+		return _0024fvc(p1)?.ClientData;
 	}
 }

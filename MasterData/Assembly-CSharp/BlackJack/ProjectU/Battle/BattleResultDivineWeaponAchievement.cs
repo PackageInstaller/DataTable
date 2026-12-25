@@ -21,9 +21,9 @@ public class BattleResultDivineWeaponAchievement : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_charId = GameStaticVar.gamePlayer._0024IJd(0);
-		m_achievementId = GameStaticVar.gamePlayer._0024IJd(1);
-		m_battleSceneId = GameStaticVar.gamePlayer._0024IJd(2);
+		m_charId = GameStaticVar.gamePlayer._0024KKd(0);
+		m_achievementId = GameStaticVar.gamePlayer._0024KKd(1);
+		m_battleSceneId = GameStaticVar.gamePlayer._0024KKd(2);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -46,9 +46,9 @@ public class BattleResultDivineWeaponAchievement : BattleResultLocal
 		m_battleEndStepParamMap.Add("battleSceneId", m_battleSceneId);
 	}
 
-	protected virtual void OnNetTaskEnd(Task _1)
+	protected virtual void OnNetTaskEnd(Task p1)
 	{
-		DivineWeaponAchievementNetTask divineWeaponAchievementNetTask = _1 as DivineWeaponAchievementNetTask;
+		DivineWeaponAchievementNetTask divineWeaponAchievementNetTask = p1 as DivineWeaponAchievementNetTask;
 		HandleRestartBattleNetTask(divineWeaponAchievementNetTask.IsNetworkError, divineWeaponAchievementNetTask.Result);
 	}
 }

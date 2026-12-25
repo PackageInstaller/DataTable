@@ -48,17 +48,17 @@ public class HuanShouSaveItemUIController : UIControllerBase
 
 	public event Action<HuanShouSaveItemUIController> EventOnReplace;
 
-	public void ShowItem(SBSectHuanShouSnapshotInfo _1, int _1)
+	public void ShowItem(SBSectHuanShouSnapshotInfo p1, int p2)
 	{
-		m_info = _1;
-		Index = _1;
-		if (_1 == null || _1.HuanShouId <= 0)
+		m_info = p1;
+		Index = p2;
+		if (p1 == null || p1.HuanShouId <= 0)
 		{
-			m_ctrl.SetToUIStateExtra("Available", true);
+			m_ctrl.SetToUIStateExtra("Available", p2: true);
 		}
 		else
 		{
-			m_ctrl.SetToUIStateExtra("Normal", true);
+			m_ctrl.SetToUIStateExtra("Normal", p2: true);
 			if (m_palteCtrl != null)
 			{
 				UnityEngine.Object.DestroyImmediate(m_palteCtrl.gameObject);
@@ -69,15 +69,15 @@ public class HuanShouSaveItemUIController : UIControllerBase
 				ConfigDataSBSectHuanShouCrystalPlateInfo configDataSBSectHuanShouCrystalPlateInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(crystalPlateId);
 				m_palteCtrl = HuanShouPlateUIController.CreateItemIcon(m_plateDummy.transform, configDataSBSectHuanShouCrystalPlateInfo);
 				m_iconImage.sprite = AssetUtility.GetSprite(configDataSBSectHuanShouCrystalPlateInfo.Icon);
-				m_palteCtrl.ShowView(m_info, _1: false);
+				m_palteCtrl.ShowView(m_info, p2: false);
 			}
 			int huanShouId = m_info.HuanShouId;
 			int charId = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(huanShouId).CharId;
 			string characterCircleHeadIconPath = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(charId).GetCharacterCircleHeadIconPath();
 			m_monsterImage.sprite = AssetUtility.GetSprite(characterCircleHeadIconPath);
 		}
-		m_availableGroup.SetActiveSafely(GameStaticVar.gamePlayer._0024wde(_1, out var _2) && SBSectHomeUIUtil.IsInReward());
-		m_replaceButton.SetActiveSafely(GameStaticVar.gamePlayer._0024wde(_1, out _2) && SBSectHomeUIUtil.IsInReward());
+		m_availableGroup.SetActiveSafely(GameStaticVar.gamePlayer._0024EEe(p2, out var p3) && SBSectHomeUIUtil.IsInReward());
+		m_replaceButton.SetActiveSafely(GameStaticVar.gamePlayer._0024EEe(p2, out p3) && SBSectHomeUIUtil.IsInReward());
 	}
 
 	protected override void OnBindFiledsCompleted()

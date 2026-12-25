@@ -18,10 +18,10 @@ public class TaskBase : Task
 
 	protected TinyCorutineHelper m_corutineHelper = new TinyCorutineHelper();
 
-	private readonly LinkedList<DelayTimeExecItem> _0024XBb = new LinkedList<DelayTimeExecItem>();
+	private readonly LinkedList<DelayTimeExecItem> _0024vcb = new LinkedList<DelayTimeExecItem>();
 
-	public TaskBase(string _1)
-		: base(_1)
+	public TaskBase(string p1)
+		: base(p1)
 	{
 	}
 
@@ -31,67 +31,67 @@ public class TaskBase : Task
 
 	protected override void OnTick()
 	{
-		_0024Qub();
+		_0024yUb();
 		if (m_corutineHelper != null)
 		{
 			m_corutineHelper.Tick();
 		}
 	}
 
-	public void _0024Pub(Func<IEnumerator> _1)
+	public void _0024xUb(Func<IEnumerator> p1)
 	{
-		m_corutineHelper.StartCorutine(_1);
+		m_corutineHelper.StartCorutine(p1);
 	}
 
-	public void _0024qub(IEnumerator _1)
+	public void _0024XUb(IEnumerator p1)
 	{
-		m_corutineHelper.StartCorutine(_1);
+		m_corutineHelper.StartCorutine(p1);
 	}
 
-	private void _0024Qub()
+	private void _0024yUb()
 	{
-		if (_0024XBb == null || _0024XBb.Count == 0)
+		if (_0024vcb == null || _0024vcb.Count == 0)
 		{
 			return;
 		}
-		while (_0024XBb.First != null)
+		while (_0024vcb.First != null)
 		{
-			DelayTimeExecItem value = _0024XBb.First.Value;
+			DelayTimeExecItem value = _0024vcb.First.Value;
 			if (value.m_execTargetTime <= Timer.m_currTime)
 			{
 				value.m_action();
-				_0024XBb.RemoveFirst();
+				_0024vcb.RemoveFirst();
 				continue;
 			}
 			break;
 		}
 	}
 
-	public void _0024rub(Action _1, float _1)
+	public void _0024YUb(Action p1, float p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1 < 0f)
+		if (p2 < 0f)
 		{
-			_1 = 0f;
+			p2 = 0f;
 		}
 		DelayTimeExecItem delayTimeExecItem = new DelayTimeExecItem
 		{
-			m_execTargetTime = Timer.m_currTime.AddSeconds(_1),
-			m_action = _1
+			m_execTargetTime = Timer.m_currTime.AddSeconds(p2),
+			m_action = p1
 		};
-		if (_0024XBb.Count == 0 || _0024XBb.Last.Value.m_execTargetTime <= delayTimeExecItem.m_execTargetTime)
+		if (_0024vcb.Count == 0 || _0024vcb.Last.Value.m_execTargetTime <= delayTimeExecItem.m_execTargetTime)
 		{
-			_0024XBb.AddLast(delayTimeExecItem);
+			_0024vcb.AddLast(delayTimeExecItem);
 			return;
 		}
-		LinkedListNode<DelayTimeExecItem> linkedListNode = _0024XBb.First;
+		LinkedListNode<DelayTimeExecItem> linkedListNode = _0024vcb.First;
 		while (linkedListNode.Value.m_execTargetTime <= delayTimeExecItem.m_execTargetTime)
 		{
 			linkedListNode = linkedListNode.Next;
 		}
-		_0024XBb.AddBefore(linkedListNode, delayTimeExecItem);
+		_0024vcb.AddBefore(linkedListNode, delayTimeExecItem);
 	}
 }

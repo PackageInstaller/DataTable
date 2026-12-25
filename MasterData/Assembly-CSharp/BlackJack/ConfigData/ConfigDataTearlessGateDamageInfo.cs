@@ -231,22 +231,22 @@ public sealed class ConfigDataTearlessGateDamageInfo : IMessage<ConfigDataTearle
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateDamageInfo(ConfigDataTearlessGateDamageInfo _1)
+	public ConfigDataTearlessGateDamageInfo(ConfigDataTearlessGateDamageInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SelectType_ = _1.SelectType_;
-		DamageFlag_ = _1.DamageFlag_;
-		Sign_ = _1.Sign_;
-		Count_ = _1.Count_;
-		Damage_ = _1.Damage_;
-		Probability_ = _1.Probability_;
-		Critical_ = _1.Critical_;
-		CriticalDamageMultiplier_ = _1.CriticalDamageMultiplier_;
-		DamageFormType_ = _1.DamageFormType_;
-		RandomDamageMin_ = _1.RandomDamageMin_;
-		RandomDamageMax_ = _1.RandomDamageMax_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SelectType_ = p1.SelectType_;
+		DamageFlag_ = p1.DamageFlag_;
+		Sign_ = p1.Sign_;
+		Count_ = p1.Count_;
+		Damage_ = p1.Damage_;
+		Probability_ = p1.Probability_;
+		Critical_ = p1.Critical_;
+		CriticalDamageMultiplier_ = p1.CriticalDamageMultiplier_;
+		DamageFormType_ = p1.DamageFormType_;
+		RandomDamageMin_ = p1.RandomDamageMin_;
+		RandomDamageMax_ = p1.RandomDamageMax_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -256,71 +256,71 @@ public sealed class ConfigDataTearlessGateDamageInfo : IMessage<ConfigDataTearle
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateDamageInfo);
+		return Equals(p1 as ConfigDataTearlessGateDamageInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateDamageInfo _1)
+	public bool Equals(ConfigDataTearlessGateDamageInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SelectType != _1.SelectType)
+		if (SelectType != p1.SelectType)
 		{
 			return false;
 		}
-		if (DamageFlag != _1.DamageFlag)
+		if (DamageFlag != p1.DamageFlag)
 		{
 			return false;
 		}
-		if (Sign != _1.Sign)
+		if (Sign != p1.Sign)
 		{
 			return false;
 		}
-		if (Count != _1.Count)
+		if (Count != p1.Count)
 		{
 			return false;
 		}
-		if (Damage != _1.Damage)
+		if (Damage != p1.Damage)
 		{
 			return false;
 		}
-		if (Probability != _1.Probability)
+		if (Probability != p1.Probability)
 		{
 			return false;
 		}
-		if (Critical != _1.Critical)
+		if (Critical != p1.Critical)
 		{
 			return false;
 		}
-		if (CriticalDamageMultiplier != _1.CriticalDamageMultiplier)
+		if (CriticalDamageMultiplier != p1.CriticalDamageMultiplier)
 		{
 			return false;
 		}
-		if (DamageFormType != _1.DamageFormType)
+		if (DamageFormType != p1.DamageFormType)
 		{
 			return false;
 		}
-		if (RandomDamageMin != _1.RandomDamageMin)
+		if (RandomDamageMin != p1.RandomDamageMin)
 		{
 			return false;
 		}
-		if (RandomDamageMax != _1.RandomDamageMax)
+		if (RandomDamageMax != p1.RandomDamageMax)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -389,71 +389,71 @@ public sealed class ConfigDataTearlessGateDamageInfo : IMessage<ConfigDataTearle
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SelectType != TearlessGateTargetSelectModeType.TearlessGateTargetSelectModeType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)SelectType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)SelectType);
 		}
 		if (DamageFlag != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DamageFlag);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DamageFlag);
 		}
 		if (Sign != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)Sign);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)Sign);
 		}
 		if (Count != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Count);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Count);
 		}
 		if (Damage != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Damage);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Damage);
 		}
 		if (Probability != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(Probability);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(Probability);
 		}
 		if (Critical != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(Critical);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(Critical);
 		}
 		if (CriticalDamageMultiplier != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(CriticalDamageMultiplier);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(CriticalDamageMultiplier);
 		}
 		if (DamageFormType != SkillFormType.SkillFormType_None)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteEnum((int)DamageFormType);
+			p1.WriteRawTag(88);
+			p1.WriteEnum((int)DamageFormType);
 		}
 		if (RandomDamageMin != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(RandomDamageMin);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(RandomDamageMin);
 		}
 		if (RandomDamageMax != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(RandomDamageMax);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(RandomDamageMax);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -517,108 +517,108 @@ public sealed class ConfigDataTearlessGateDamageInfo : IMessage<ConfigDataTearle
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateDamageInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateDamageInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.SelectType != TearlessGateTargetSelectModeType.TearlessGateTargetSelectModeType_None)
+			if (p1.SelectType != TearlessGateTargetSelectModeType.TearlessGateTargetSelectModeType_None)
 			{
-				SelectType = _1.SelectType;
+				SelectType = p1.SelectType;
 			}
-			if (_1.DamageFlag != 0)
+			if (p1.DamageFlag != 0)
 			{
-				DamageFlag = _1.DamageFlag;
+				DamageFlag = p1.DamageFlag;
 			}
-			if (_1.Sign != ActorSign.ActorSign_Unknow)
+			if (p1.Sign != ActorSign.ActorSign_Unknow)
 			{
-				Sign = _1.Sign;
+				Sign = p1.Sign;
 			}
-			if (_1.Count != 0)
+			if (p1.Count != 0)
 			{
-				Count = _1.Count;
+				Count = p1.Count;
 			}
-			if (_1.Damage != 0)
+			if (p1.Damage != 0)
 			{
-				Damage = _1.Damage;
+				Damage = p1.Damage;
 			}
-			if (_1.Probability != 0)
+			if (p1.Probability != 0)
 			{
-				Probability = _1.Probability;
+				Probability = p1.Probability;
 			}
-			if (_1.Critical != 0)
+			if (p1.Critical != 0)
 			{
-				Critical = _1.Critical;
+				Critical = p1.Critical;
 			}
-			if (_1.CriticalDamageMultiplier != 0)
+			if (p1.CriticalDamageMultiplier != 0)
 			{
-				CriticalDamageMultiplier = _1.CriticalDamageMultiplier;
+				CriticalDamageMultiplier = p1.CriticalDamageMultiplier;
 			}
-			if (_1.DamageFormType != SkillFormType.SkillFormType_None)
+			if (p1.DamageFormType != SkillFormType.SkillFormType_None)
 			{
-				DamageFormType = _1.DamageFormType;
+				DamageFormType = p1.DamageFormType;
 			}
-			if (_1.RandomDamageMin != 0)
+			if (p1.RandomDamageMin != 0)
 			{
-				RandomDamageMin = _1.RandomDamageMin;
+				RandomDamageMin = p1.RandomDamageMin;
 			}
-			if (_1.RandomDamageMax != 0)
+			if (p1.RandomDamageMax != 0)
 			{
-				RandomDamageMax = _1.RandomDamageMax;
+				RandomDamageMax = p1.RandomDamageMax;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SelectType_ = (TearlessGateTargetSelectModeType)_1.ReadEnum();
+				SelectType_ = (TearlessGateTargetSelectModeType)p1.ReadEnum();
 				break;
 			case 32u:
-				DamageFlag = _1.ReadInt32();
+				DamageFlag = p1.ReadInt32();
 				break;
 			case 40u:
-				Sign_ = (ActorSign)_1.ReadEnum();
+				Sign_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 48u:
-				Count = _1.ReadInt32();
+				Count = p1.ReadInt32();
 				break;
 			case 56u:
-				Damage = _1.ReadInt32();
+				Damage = p1.ReadInt32();
 				break;
 			case 64u:
-				Probability = _1.ReadInt32();
+				Probability = p1.ReadInt32();
 				break;
 			case 72u:
-				Critical = _1.ReadInt32();
+				Critical = p1.ReadInt32();
 				break;
 			case 80u:
-				CriticalDamageMultiplier = _1.ReadInt32();
+				CriticalDamageMultiplier = p1.ReadInt32();
 				break;
 			case 88u:
-				DamageFormType_ = (SkillFormType)_1.ReadEnum();
+				DamageFormType_ = (SkillFormType)p1.ReadEnum();
 				break;
 			case 96u:
-				RandomDamageMin = _1.ReadInt32();
+				RandomDamageMin = p1.ReadInt32();
 				break;
 			case 104u:
-				RandomDamageMax = _1.ReadInt32();
+				RandomDamageMax = p1.ReadInt32();
 				break;
 			}
 		}

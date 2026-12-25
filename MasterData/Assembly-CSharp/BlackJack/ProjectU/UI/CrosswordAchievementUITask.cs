@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CrosswordAchievementUITask(string _1) : UITask(typeof(CrosswordAchievementUITask).Name)
+public class CrosswordAchievementUITask(string p1) : UITask(typeof(CrosswordAchievementUITask).Name)
 {
 	private CrosswordAchievementUIController m_mainCtrl;
 
@@ -41,12 +41,12 @@ public class CrosswordAchievementUITask(string _1) : UITask(typeof(CrosswordAchi
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CrosswordAchievementUITask StartUITask(ConfigDataBattleSceneInfo _1, bool _1 = true, BattleType _1 = BattleType.BattleType_None)
+	public static CrosswordAchievementUITask StartUITask(ConfigDataBattleSceneInfo p1, bool p2 = true, BattleType p3 = BattleType.BattleType_None)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CrosswordAchievementUITask).Name);
-		uIIntentCustom.SetParam("SceneInfo", _1);
-		uIIntentCustom.SetParam("bShowNum", _1);
-		uIIntentCustom.SetParam("BattleType", _1);
+		uIIntentCustom.SetParam("SceneInfo", p1);
+		uIIntentCustom.SetParam("bShowNum", p2);
+		uIIntentCustom.SetParam("BattleType", p3);
 		CrosswordAchievementUITask obj = UIManager.Instance.StartUITask(uIIntentCustom) as CrosswordAchievementUITask;
 		if (obj == null)
 		{
@@ -57,7 +57,7 @@ public class CrosswordAchievementUITask(string _1) : UITask(typeof(CrosswordAchi
 
 	public static void StopUITask()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(CrosswordAchievementUITask).Name, _1: false) is CrosswordAchievementUITask crosswordAchievementUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(CrosswordAchievementUITask).Name, p2: false) is CrosswordAchievementUITask crosswordAchievementUITask)
 		{
 			if (!crosswordAchievementUITask.m_isOpeningUI)
 			{
@@ -70,22 +70,22 @@ public class CrosswordAchievementUITask(string _1) : UITask(typeof(CrosswordAchi
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -134,18 +134,18 @@ public class CrosswordAchievementUITask(string _1) : UITask(typeof(CrosswordAchi
 
 	protected override void UpdateView()
 	{
-		m_mainCtrl.UpdateView(m_sceneInfo, null, m_bShowNum, _1: true, m_battleType);
+		m_mainCtrl.UpdateView(m_sceneInfo, null, m_bShowNum, p4: true, m_battleType);
 		m_mainCtrl.StartProcess();
 	}
 
-	private void OnCloseEnd(IBattleResultProcess _1)
+	private void OnCloseEnd(IBattleResultProcess p1)
 	{
 		Pause();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_sceneInfo = uIIntentCustom.GetClassParam<ConfigDataBattleSceneInfo>("SceneInfo");
 			m_bShowNum = uIIntentCustom.GetStructParam<bool>("bShowNum");

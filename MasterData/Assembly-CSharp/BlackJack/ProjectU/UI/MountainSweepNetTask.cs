@@ -34,9 +34,9 @@ public class MountainSweepNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnMountainSweepFinish(int _1)
+	private void OnMountainSweepFinish(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

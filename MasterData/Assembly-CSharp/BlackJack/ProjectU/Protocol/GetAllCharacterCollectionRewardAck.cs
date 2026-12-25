@@ -63,13 +63,13 @@ public sealed class GetAllCharacterCollectionRewardAck : IMessage<GetAllCharacte
 	}
 
 	[DebuggerNonUserCode]
-	public GetAllCharacterCollectionRewardAck(GetAllCharacterCollectionRewardAck _1)
+	public GetAllCharacterCollectionRewardAck(GetAllCharacterCollectionRewardAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Rewards_ = _1.Rewards_.Clone();
-		CollectionCharIds_ = _1.CollectionCharIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Rewards_ = p1.Rewards_.Clone();
+		CollectionCharIds_ = p1.CollectionCharIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class GetAllCharacterCollectionRewardAck : IMessage<GetAllCharacte
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GetAllCharacterCollectionRewardAck);
+		return Equals(p1 as GetAllCharacterCollectionRewardAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GetAllCharacterCollectionRewardAck _1)
+	public bool Equals(GetAllCharacterCollectionRewardAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		if (!CollectionCharIds_.Equals(_1.CollectionCharIds_))
+		if (!CollectionCharIds_.Equals(p1.CollectionCharIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class GetAllCharacterCollectionRewardAck : IMessage<GetAllCharacte
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
-		CollectionCharIds_.WriteTo(_1, _repeated_CollectionCharIds_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
+		CollectionCharIds_.WriteTo(p1, _repeated_CollectionCharIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,40 +167,40 @@ public sealed class GetAllCharacterCollectionRewardAck : IMessage<GetAllCharacte
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GetAllCharacterCollectionRewardAck _1)
+	public void MergeFrom(GetAllCharacterCollectionRewardAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			Rewards_.Add(_1.Rewards_);
-			CollectionCharIds_.Add(_1.CollectionCharIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Rewards_.Add(p1.Rewards_);
+			CollectionCharIds_.Add(p1.CollectionCharIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			case 24u:
 			case 26u:
-				CollectionCharIds_.AddEntriesFrom(_1, _repeated_CollectionCharIds_codec);
+				CollectionCharIds_.AddEntriesFrom(p1, _repeated_CollectionCharIds_codec);
 				break;
 			}
 		}

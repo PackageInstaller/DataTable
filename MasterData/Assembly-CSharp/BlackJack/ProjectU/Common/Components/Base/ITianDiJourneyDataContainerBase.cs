@@ -5,43 +5,43 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ITianDiJourneyDataContainerBase
 {
-	List<TianDiJourneyOperationalActivityHistory> _0024GJE();
+	List<TianDiJourneyOperationalActivityHistory> _0024xKE();
 
-	void _0024hJE(TianDiJourneyOperationalActivityHistory _1);
+	void _0024XKE(TianDiJourneyOperationalActivityHistory p1);
 
-	void _0024HJE(int _1);
+	void _0024yKE(int p1);
 
-	TianDiJourneyOperationalActivityHistory _0024iJE(int _1);
+	TianDiJourneyOperationalActivityHistory _0024YKE(int p1);
 
-	int _0024IJE(RankingListType _1, int _1);
+	int _0024zKE(RankingListType p1, int p2);
 
-	void _0024jJE(RankingListType _1, int _1, int _1);
+	void _0024ZKE(RankingListType p1, int p2, int p3);
 
-	bool _0024JJE(int _1);
+	bool _0024alE(int p1);
 
-	void _0024kJE(int _1);
+	void _0024AlE(int p1);
 
-	List<TianDiJourneyMilestoneItem> _0024KJE();
+	List<TianDiJourneyMilestoneItem> _0024blE();
 
-	void _0024lJE(TianDiJourneyMilestoneItem _1);
+	void _0024BlE(TianDiJourneyMilestoneItem p1);
 
-	TianDiJourneyMilestoneItem_ArenaRecord _0024LJE(int _1, int _1);
+	TianDiJourneyMilestoneItem_ArenaRecord _0024clE(int p1, int p2);
 
-	void _0024mJE(TianDiJourneyMilestoneItem _1);
+	void _0024ClE(TianDiJourneyMilestoneItem p1);
 
-	void _0024MJE(TianDiJourneyClimbTowerRecord _1);
+	void _0024dlE(TianDiJourneyClimbTowerRecord p1);
 
-	TianDiJourneyClimbTowerRecord _0024nJE(int _1);
+	TianDiJourneyClimbTowerRecord _0024DlE(int p1);
 
-	List<TianDiJourneyAbyssChallengeHardItem> _0024NJE();
+	List<TianDiJourneyAbyssChallengeHardItem> _0024elE();
 
-	void _0024oJE(TianDiJourneyAbyssChallengeHardItem _1);
+	void _0024ElE(TianDiJourneyAbyssChallengeHardItem p1);
 
-	TianDiJourneySBSectSeasonRecord _0024OJE(int _1);
+	TianDiJourneySBSectSeasonRecord _0024flE(int p1);
 
-	void _0024pJE(int _1, int _1, int _1);
+	void _0024FlE(int p1, int p2, int p3);
 
-	TianDiJourneyGDTribulationBossRecord _0024PJE(int _1);
+	TianDiJourneyGDTribulationBossRecord _0024glE(int p1);
 
-	void _0024qJE(TianDiJourneyGDTribulationBossRecord _1);
+	void _0024GlE(TianDiJourneyGDTribulationBossRecord p1);
 }

@@ -24,7 +24,7 @@ public sealed class SpecifySkillVoiceInfo : IMessage<SpecifySkillVoiceInfo>, IMe
 	public static MessageParser<SpecifySkillVoiceInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(197);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(200);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class SpecifySkillVoiceInfo : IMessage<SpecifySkillVoiceInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public SpecifySkillVoiceInfo(SpecifySkillVoiceInfo _1)
+	public SpecifySkillVoiceInfo(SpecifySkillVoiceInfo p1)
 		: this()
 	{
-		SkillId_ = _1.SkillId_;
-		Voice_ = _1.Voice_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SkillId_ = p1.SkillId_;
+		Voice_ = p1.Voice_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class SpecifySkillVoiceInfo : IMessage<SpecifySkillVoiceInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SpecifySkillVoiceInfo);
+		return Equals(p1 as SpecifySkillVoiceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SpecifySkillVoiceInfo _1)
+	public bool Equals(SpecifySkillVoiceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SkillId != _1.SkillId)
+		if (SkillId != p1.SkillId)
 		{
 			return false;
 		}
-		if (Voice != _1.Voice)
+		if (Voice != p1.Voice)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class SpecifySkillVoiceInfo : IMessage<SpecifySkillVoiceInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SkillId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SkillId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SkillId);
 		}
 		if (Voice.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(Voice);
+			p1.WriteRawTag(18);
+			p1.WriteString(Voice);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class SpecifySkillVoiceInfo : IMessage<SpecifySkillVoiceInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SpecifySkillVoiceInfo _1)
+	public void MergeFrom(SpecifySkillVoiceInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SkillId != 0)
+			if (p1.SkillId != 0)
 			{
-				SkillId = _1.SkillId;
+				SkillId = p1.SkillId;
 			}
-			if (_1.Voice.Length != 0)
+			if (p1.Voice.Length != 0)
 			{
-				Voice = _1.Voice;
+				Voice = p1.Voice;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SkillId = _1.ReadInt32();
+				SkillId = p1.ReadInt32();
 				break;
 			case 18u:
-				Voice = string.Intern(_1.ReadString());
+				Voice = string.Intern(p1.ReadString());
 				break;
 			}
 		}

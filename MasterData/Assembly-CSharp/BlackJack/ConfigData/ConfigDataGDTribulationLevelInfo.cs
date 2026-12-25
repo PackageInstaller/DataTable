@@ -187,7 +187,7 @@ public sealed class ConfigDataGDTribulationLevelInfo : IMessage<ConfigDataGDTrib
 		}
 	}
 
-	public string TDJourneyName => ConfigDataUtils._0024MGb(TDJourneyNameStrKey);
+	public string TDJourneyName => ConfigDataUtils._0024Shb(TDJourneyNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulationLevelInfo()
@@ -195,20 +195,20 @@ public sealed class ConfigDataGDTribulationLevelInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGDTribulationLevelInfo(ConfigDataGDTribulationLevelInfo _1)
+	public ConfigDataGDTribulationLevelInfo(ConfigDataGDTribulationLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LevelType_ = _1.LevelType_;
-		PreLevelID_ = _1.PreLevelID_;
-		StartWeeks_ = _1.StartWeeks_;
-		MapDummyName_ = _1.MapDummyName_;
-		ResidentCompensation_ = _1.ResidentCompensation_.Clone();
-		ScaleParam_ = _1.ScaleParam_.Clone();
-		MapIndex_ = _1.MapIndex_;
-		LeaderFormationPos_ = _1.LeaderFormationPos_;
-		TDJourneyNameStrKey_ = _1.TDJourneyNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LevelType_ = p1.LevelType_;
+		PreLevelID_ = p1.PreLevelID_;
+		StartWeeks_ = p1.StartWeeks_;
+		MapDummyName_ = p1.MapDummyName_;
+		ResidentCompensation_ = p1.ResidentCompensation_.Clone();
+		ScaleParam_ = p1.ScaleParam_.Clone();
+		MapIndex_ = p1.MapIndex_;
+		LeaderFormationPos_ = p1.LeaderFormationPos_;
+		TDJourneyNameStrKey_ = p1.TDJourneyNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -218,63 +218,63 @@ public sealed class ConfigDataGDTribulationLevelInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGDTribulationLevelInfo);
+		return Equals(p1 as ConfigDataGDTribulationLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGDTribulationLevelInfo _1)
+	public bool Equals(ConfigDataGDTribulationLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (LevelType != _1.LevelType)
+		if (LevelType != p1.LevelType)
 		{
 			return false;
 		}
-		if (PreLevelID != _1.PreLevelID)
+		if (PreLevelID != p1.PreLevelID)
 		{
 			return false;
 		}
-		if (StartWeeks != _1.StartWeeks)
+		if (StartWeeks != p1.StartWeeks)
 		{
 			return false;
 		}
-		if (MapDummyName != _1.MapDummyName)
+		if (MapDummyName != p1.MapDummyName)
 		{
 			return false;
 		}
-		if (!ResidentCompensation_.Equals(_1.ResidentCompensation_))
+		if (!ResidentCompensation_.Equals(p1.ResidentCompensation_))
 		{
 			return false;
 		}
-		if (!ScaleParam_.Equals(_1.ScaleParam_))
+		if (!ScaleParam_.Equals(p1.ScaleParam_))
 		{
 			return false;
 		}
-		if (MapIndex != _1.MapIndex)
+		if (MapIndex != p1.MapIndex)
 		{
 			return false;
 		}
-		if (LeaderFormationPos != _1.LeaderFormationPos)
+		if (LeaderFormationPos != p1.LeaderFormationPos)
 		{
 			return false;
 		}
-		if (TDJourneyNameStrKey != _1.TDJourneyNameStrKey)
+		if (TDJourneyNameStrKey != p1.TDJourneyNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -329,53 +329,53 @@ public sealed class ConfigDataGDTribulationLevelInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LevelType != GDTribulationLevelType.GDTribulationLevelType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)LevelType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)LevelType);
 		}
 		if (PreLevelID != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PreLevelID);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PreLevelID);
 		}
 		if (StartWeeks != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(StartWeeks);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(StartWeeks);
 		}
 		if (MapDummyName.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(MapDummyName);
+			p1.WriteRawTag(50);
+			p1.WriteString(MapDummyName);
 		}
-		ResidentCompensation_.WriteTo(_1, _repeated_ResidentCompensation_codec);
-		ScaleParam_.WriteTo(_1, _repeated_ScaleParam_codec);
+		ResidentCompensation_.WriteTo(p1, _repeated_ResidentCompensation_codec);
+		ScaleParam_.WriteTo(p1, _repeated_ScaleParam_codec);
 		if (MapIndex != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(MapIndex);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(MapIndex);
 		}
 		if (LeaderFormationPos != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(LeaderFormationPos);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(LeaderFormationPos);
 		}
 		if (TDJourneyNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(TDJourneyNameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(TDJourneyNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -425,36 +425,36 @@ public sealed class ConfigDataGDTribulationLevelInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGDTribulationLevelInfo _1)
+	public void MergeFrom(ConfigDataGDTribulationLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.LevelType != GDTribulationLevelType.GDTribulationLevelType_Unknow)
+		if (p1.LevelType != GDTribulationLevelType.GDTribulationLevelType_Unknow)
 		{
-			LevelType = _1.LevelType;
+			LevelType = p1.LevelType;
 		}
-		if (_1.PreLevelID != 0)
+		if (p1.PreLevelID != 0)
 		{
-			PreLevelID = _1.PreLevelID;
+			PreLevelID = p1.PreLevelID;
 		}
-		if (_1.StartWeeks != 0)
+		if (p1.StartWeeks != 0)
 		{
-			StartWeeks = _1.StartWeeks;
+			StartWeeks = p1.StartWeeks;
 		}
-		if (_1.MapDummyName.Length != 0)
+		if (p1.MapDummyName.Length != 0)
 		{
-			MapDummyName = _1.MapDummyName;
+			MapDummyName = p1.MapDummyName;
 		}
 		if (ResidentCompensation_ == CommonFields.DefaultInts)
 		{
 			ResidentCompensation_ = CommonFields.TempInts;
-			ResidentCompensation_.Add(_1.ResidentCompensation_);
+			ResidentCompensation_.Add(p1.ResidentCompensation_);
 			if (ResidentCompensation_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -466,12 +466,12 @@ public sealed class ConfigDataGDTribulationLevelInfo : IMessage<ConfigDataGDTrib
 		}
 		else
 		{
-			ResidentCompensation_.Add(_1.ResidentCompensation_);
+			ResidentCompensation_.Add(p1.ResidentCompensation_);
 		}
 		if (ScaleParam_ == CommonFields.DefaultInts)
 		{
 			ScaleParam_ = CommonFields.TempInts;
-			ScaleParam_.Add(_1.ScaleParam_);
+			ScaleParam_.Add(p1.ScaleParam_);
 			if (ScaleParam_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -483,55 +483,55 @@ public sealed class ConfigDataGDTribulationLevelInfo : IMessage<ConfigDataGDTrib
 		}
 		else
 		{
-			ScaleParam_.Add(_1.ScaleParam_);
+			ScaleParam_.Add(p1.ScaleParam_);
 		}
-		if (_1.MapIndex != 0)
+		if (p1.MapIndex != 0)
 		{
-			MapIndex = _1.MapIndex;
+			MapIndex = p1.MapIndex;
 		}
-		if (_1.LeaderFormationPos != 0)
+		if (p1.LeaderFormationPos != 0)
 		{
-			LeaderFormationPos = _1.LeaderFormationPos;
+			LeaderFormationPos = p1.LeaderFormationPos;
 		}
-		if (_1.TDJourneyNameStrKey.Length != 0)
+		if (p1.TDJourneyNameStrKey.Length != 0)
 		{
-			TDJourneyNameStrKey = _1.TDJourneyNameStrKey;
+			TDJourneyNameStrKey = p1.TDJourneyNameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelType_ = (GDTribulationLevelType)_1.ReadEnum();
+				LevelType_ = (GDTribulationLevelType)p1.ReadEnum();
 				break;
 			case 32u:
-				PreLevelID = _1.ReadInt32();
+				PreLevelID = p1.ReadInt32();
 				break;
 			case 40u:
-				StartWeeks = _1.ReadInt32();
+				StartWeeks = p1.ReadInt32();
 				break;
 			case 50u:
-				MapDummyName = string.Intern(_1.ReadString());
+				MapDummyName = string.Intern(p1.ReadString());
 				break;
 			case 56u:
 			case 58u:
 				if (ResidentCompensation_ == CommonFields.DefaultInts)
 				{
 					ResidentCompensation_ = CommonFields.TempInts;
-					ResidentCompensation_.AddEntriesFrom(_1, _repeated_ResidentCompensation_codec);
+					ResidentCompensation_.AddEntriesFrom(p1, _repeated_ResidentCompensation_codec);
 					if (ResidentCompensation_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -543,7 +543,7 @@ public sealed class ConfigDataGDTribulationLevelInfo : IMessage<ConfigDataGDTrib
 				}
 				else
 				{
-					ResidentCompensation_.AddEntriesFrom(_1, _repeated_ResidentCompensation_codec);
+					ResidentCompensation_.AddEntriesFrom(p1, _repeated_ResidentCompensation_codec);
 				}
 				break;
 			case 64u:
@@ -551,7 +551,7 @@ public sealed class ConfigDataGDTribulationLevelInfo : IMessage<ConfigDataGDTrib
 				if (ScaleParam_ == CommonFields.DefaultInts)
 				{
 					ScaleParam_ = CommonFields.TempInts;
-					ScaleParam_.AddEntriesFrom(_1, _repeated_ScaleParam_codec);
+					ScaleParam_.AddEntriesFrom(p1, _repeated_ScaleParam_codec);
 					if (ScaleParam_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -563,17 +563,17 @@ public sealed class ConfigDataGDTribulationLevelInfo : IMessage<ConfigDataGDTrib
 				}
 				else
 				{
-					ScaleParam_.AddEntriesFrom(_1, _repeated_ScaleParam_codec);
+					ScaleParam_.AddEntriesFrom(p1, _repeated_ScaleParam_codec);
 				}
 				break;
 			case 72u:
-				MapIndex = _1.ReadInt32();
+				MapIndex = p1.ReadInt32();
 				break;
 			case 80u:
-				LeaderFormationPos = _1.ReadInt32();
+				LeaderFormationPos = p1.ReadInt32();
 				break;
 			case 90u:
-				TDJourneyNameStrKey = string.Intern(_1.ReadString());
+				TDJourneyNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

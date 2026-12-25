@@ -68,11 +68,11 @@ public class LevelUIController : UIControllerBase
 
 	public event Action<int> EventSelectScene;
 
-	private void EventOnLevelSelected(int _1)
+	private void EventOnLevelSelected(int p1)
 	{
 		if (EventSelectScene != null)
 		{
-			EventSelectScene(_1);
+			EventSelectScene(p1);
 		}
 	}
 
@@ -100,8 +100,8 @@ public class LevelUIController : UIControllerBase
 
 	public void ShowTypeUI()
 	{
-		m_levelType.gameObject.SetActiveSafely(_1: true);
-		m_selectLevel.gameObject.SetActiveSafely(_1: false);
+		m_levelType.gameObject.SetActiveSafely(p2: true);
+		m_selectLevel.gameObject.SetActiveSafely(p2: false);
 		Dictionary<int, ConfigDataBattleLevelGroupInfo> allConfigDataBattleLevelGroupInfo = ConfigDataLoader.Instance.GetAllConfigDataBattleLevelGroupInfo();
 		List<Button> list = new List<Button> { m_levelItem0, m_levelItem1, m_levelItem2, m_levelItem3, m_levelItem4, m_levelItem5, m_levelItem6, m_levelItem7 };
 		foreach (KeyValuePair<int, ConfigDataBattleLevelGroupInfo> item in allConfigDataBattleLevelGroupInfo)
@@ -118,21 +118,21 @@ public class LevelUIController : UIControllerBase
 		}
 		foreach (Button item2 in list)
 		{
-			item2.gameObject.SetActiveSafely(_1: false);
+			item2.gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void ShowSelectByLevelId(int _1)
+	public void ShowSelectByLevelId(int p1)
 	{
-		ConfigDataBattleLevelInfo configDataBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataBattleLevelInfo(_1);
+		ConfigDataBattleLevelInfo configDataBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataBattleLevelInfo(p1);
 		ShowSelectList(configDataBattleLevelInfo.Group);
 	}
 
-	public void ShowSelectList(GroupType _1)
+	public void ShowSelectList(GroupType p1)
 	{
-		m_levelType.gameObject.SetActiveSafely(_1: false);
-		m_selectLevel.gameObject.SetActiveSafely(_1: true);
-		InitShowLevellst(_1);
+		m_levelType.gameObject.SetActiveSafely(p2: false);
+		m_selectLevel.gameObject.SetActiveSafely(p2: true);
+		InitShowLevellst(p1);
 		bool flag = true;
 		LeveItemUIController leveItemUIController = null;
 		for (int i = 0; i < m_levelInfoLst.Count; i++)
@@ -158,7 +158,7 @@ public class LevelUIController : UIControllerBase
 			if ((bool)leveItemUIController2)
 			{
 				leveItemUIController2.Initialize(m_levelInfoLst.get_Item(i));
-				leveItemUIController2.gameObject.SetActiveSafely(_1: true);
+				leveItemUIController2.gameObject.SetActiveSafely(p2: true);
 				_ = leveItemUIController != null;
 			}
 		}
@@ -166,42 +166,42 @@ public class LevelUIController : UIControllerBase
 		{
 			for (int j = m_levelInfoLst.Count; j < m_levelItemLst.Count; j++)
 			{
-				m_levelItemLst.get_Item(j).gameObject.SetActiveSafely(_1: false);
+				m_levelItemLst.get_Item(j).gameObject.SetActiveSafely(p2: false);
 			}
 		}
-		m_levelItem.gameObject.SetActiveSafely(_1: false);
+		m_levelItem.gameObject.SetActiveSafely(p2: false);
 	}
 
-	private void InitShowLevellst(GroupType _1)
+	private void InitShowLevellst(GroupType p1)
 	{
 		m_levelInfoLst.Clear();
 		foreach (KeyValuePair<int, ConfigDataBattleLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBattleLevelInfo())
 		{
-			if (item.Value.Group == _1)
+			if (item.Value.Group == p1)
 			{
 				m_levelInfoLst.Add(item.Value);
 			}
 		}
 	}
 
-	private void RfcTypeItem(Transform _1, ConfigDataBattleLevelGroupInfo _1)
+	private void RfcTypeItem(Transform p1, ConfigDataBattleLevelGroupInfo p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("in levelUiController, RfcTypeItem Error ");
 			return;
 		}
-		_1.gameObject.SetActiveSafely(_1: true);
-		Text component = _1.Find("LevelTypeName").GetComponent<Text>();
+		p1.gameObject.SetActiveSafely(p2: true);
+		Text component = p1.Find("LevelTypeName").GetComponent<Text>();
 		if ((bool)component)
 		{
-			component.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+			component.text = ConfigDataUtils._0024Shb(p2.NameStrKey);
 		}
 	}
 
-	public UIProcess CreatePrepareUIProcess(bool _1 = true)
+	public UIProcess CreatePrepareUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Start" : "LevelSelect", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Start" : "LevelSelect", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 }

@@ -23,25 +23,25 @@ public class BagPropertyItemCtrl : UIControllerBase
 	[AutoBind("./AddValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_txtValue;
 
-	public void ShowProp(CommonPropertyInfo _1, Fix64 _1, bool _1, bool _1 = false, int _1 = 0)
+	public void ShowProp(CommonPropertyInfo p1, Fix64 p2, bool p3, bool p4 = false, int p5 = 0)
 	{
-		if (_1)
+		if (p3)
 		{
-			m_stateCtrl.SetToUIStateExtra((_1 > 0) ? "Random" : "Normal");
+			m_stateCtrl.SetToUIStateExtra((p5 > 0) ? "Random" : "Normal");
 		}
 		else
 		{
 			m_stateCtrl.SetToUIStateExtra("Grey");
 		}
 		string text = "";
-		PropertiesId id = _1.Id;
+		PropertiesId id = p1.Id;
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)id);
-		m_txtTitle.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
+		m_txtTitle.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
 		string text2;
-		if (_1)
+		if (p4)
 		{
-			text2 = "+" + CharacterUtil.GetPropertyValueById((int)id, (int)(long)((Fix64)_1.Value * _1));
-			if (_1 == 0)
+			text2 = "+" + CharacterUtil.GetPropertyValueById((int)id, (int)(long)((Fix64)p1.Value * p2));
+			if (p5 == 0)
 			{
 				ConfigDataConstColor configDataConstColor = ConfigDataLoader.Instance.GetConfigDataConstColor(1);
 				if (configDataConstColor != null)
@@ -52,13 +52,13 @@ public class BagPropertyItemCtrl : UIControllerBase
 		}
 		else
 		{
-			text2 = CharacterUtil.GetPropertyValueById((int)id, (int)(long)((Fix64)_1.Value * _1));
+			text2 = CharacterUtil.GetPropertyValueById((int)id, (int)(long)((Fix64)p1.Value * p2));
 		}
-		if (_1 > 0)
+		if (p5 > 0)
 		{
-			text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock), _1);
+			text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulPropUnLock), p5);
 		}
-		m_txtValue.text = (_1 ? text2 : text);
+		m_txtValue.text = (p3 ? text2 : text);
 		UIUtility.SetCharacterPropImg(m_imgIcon, id);
 	}
 

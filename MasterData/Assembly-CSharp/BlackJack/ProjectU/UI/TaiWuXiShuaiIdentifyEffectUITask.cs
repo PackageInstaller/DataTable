@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class TaiWuXiShuaiIdentifyEffectUITask(string _1) : UITask(_1)
+public sealed class TaiWuXiShuaiIdentifyEffectUITask(string p1) : UITask(p1)
 {
 	private const string ParamCricket = "Cricket";
 
@@ -52,17 +52,17 @@ public sealed class TaiWuXiShuaiIdentifyEffectUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static TaiWuXiShuaiIdentifyEffectUITask StartUITask(TaiWuXiShuaiCricketInfo _1, Action _1 = null, int _1 = 0, Action<bool> _1 = null)
+	public static TaiWuXiShuaiIdentifyEffectUITask StartUITask(TaiWuXiShuaiCricketInfo p1, Action p2 = null, int p3 = 0, Action<bool> p4 = null)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(TaiWuXiShuaiIdentifyEffectUITask).Name);
-		uIIntentCustom.SetParam("Cricket", _1);
-		uIIntentCustom.SetParam("OnClosed", _1);
-		uIIntentCustom.SetParam("CatchPointId", _1);
-		return UIManager.Instance.StartUITask(uIIntentCustom, _1: false, _1: false, null, _1) as TaiWuXiShuaiIdentifyEffectUITask;
+		uIIntentCustom.SetParam("Cricket", p1);
+		uIIntentCustom.SetParam("OnClosed", p2);
+		uIIntentCustom.SetParam("CatchPointId", p3);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: false, p3: false, null, p4) as TaiWuXiShuaiIdentifyEffectUITask;
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -115,20 +115,20 @@ public sealed class TaiWuXiShuaiIdentifyEffectUITask(string _1) : UITask(_1)
 	{
 		m_isClosing = false;
 		m_mainCtrl?.Show(m_cricket, m_catchPointPrefabPath);
-		bool flag = string.IsNullOrEmpty(m_catchPointPrefabPath);
-		UIProcess uIProcess = m_mainCtrl?.CreateUIProcess(_1: true, flag);
+		bool p = string.IsNullOrEmpty(m_catchPointPrefabPath);
+		UIProcess uIProcess = m_mainCtrl?.CreateUIProcess(p1: true, p);
 		if (uIProcess != null)
 		{
 			PlayUIProcess(uIProcess);
 		}
-		m_mainCtrl?.PlayCallingSoundAfterShow(m_cricket, flag);
+		m_mainCtrl?.PlayCallingSoundAfterShow(m_cricket, p);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		if (m_mainCtrl != null)
 		{
-			m_mainCtrl.StopCallingSound(_1: true);
+			m_mainCtrl.StopCallingSound(p1: true);
 			m_mainCtrl.SetButtonClickListener("m_clickButton", null);
 			m_mainCtrl.SetButtonClickListener("m_infoButton", null);
 		}
@@ -139,12 +139,12 @@ public sealed class TaiWuXiShuaiIdentifyEffectUITask(string _1) : UITask(_1)
 		base.ClearAllContextAndRes();
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
 		Close();
 	}
 
-	private void OnInfoClick(UIControllerBase _1)
+	private void OnInfoClick(UIControllerBase p1)
 	{
 		TaiWuXiShuaiDescUITask.StartUITask(m_cricket, m_mainCtrl.m_infoButton.gameObject);
 	}
@@ -157,10 +157,10 @@ public sealed class TaiWuXiShuaiIdentifyEffectUITask(string _1) : UITask(_1)
 		}
 		m_isClosing = true;
 		m_mainCtrl?.StopCallingSound();
-		UIProcess uIProcess = m_mainCtrl?.CreateUIProcess(false, false);
+		UIProcess uIProcess = m_mainCtrl?.CreateUIProcess(p1: false);
 		if (uIProcess != null)
 		{
-			PlayUIProcess(uIProcess, _1: true, delegate
+			PlayUIProcess(uIProcess, p2: true, (UIProcess p1, bool p2) =>
 			{
 				OnCloseFinished();
 			});

@@ -61,7 +61,7 @@ public abstract class UnchartedDailyTrainItemUIController : UIControllerBase
 		}
 	}
 
-	protected void InstantiateItemCtrl(GameObject _1)
+	protected void InstantiateItemCtrl(GameObject p1)
 	{
 		if (m_itemPrefab == null)
 		{
@@ -69,32 +69,32 @@ public abstract class UnchartedDailyTrainItemUIController : UIControllerBase
 		}
 		if (!(m_itemPrefab == null))
 		{
-			CommonItemIconUIController commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(m_itemPrefab, _1.transform));
+			CommonItemIconUIController commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(m_itemPrefab, p1.transform));
 			commonItemIconUIController.RegisterDefaultItemClick();
 			m_itemSlotList.Add(commonItemIconUIController);
 		}
 	}
 
-	public virtual void UpdateView(UnchartedDailyGroupItemInfo _1)
+	public virtual void UpdateView(UnchartedDailyGroupItemInfo p1)
 	{
-		m_info = _1;
-		nameText.SetTextSafely(_1.name);
+		m_info = p1;
+		nameText.SetTextSafely(p1.name);
 		levelText.SetTextSafely(m_info.level.ToString());
 		energyCostText.SetTextSafely(m_info.energyCost.ToString());
-		blessBtn.SetActiveSafely(_1.isCompleted);
-		SetLockState(!_1.isUnlocked);
-		m_entrustInfo = Singleton<UnchartedManager>.Instance.GetOpenedEntrustInfoByUnchartedItem(_1);
+		blessBtn.SetActiveSafely(p1.isCompleted);
+		SetLockState(!p1.isUnlocked);
+		m_entrustInfo = Singleton<UnchartedManager>.Instance.GetOpenedEntrustInfoByUnchartedItem(p1);
 		if (m_entrustCtrl != null)
 		{
 			m_entrustCtrl.UpdateView(m_entrustInfo);
 		}
-		sweepBtn.SetActiveSafely(_1.isCompleted);
+		sweepBtn.SetActiveSafely(p1.isCompleted);
 		RefreshByState();
 	}
 
 	public void RefreshByState()
 	{
-		bool flag = GameStaticVar.gamePlayer._0024ZXD(m_info.secretsType) > 0;
+		bool flag = GameStaticVar.gamePlayer._0024BzD(m_info.secretsType) > 0;
 		string tipState = string.Empty;
 		m_dropGroupIdList.Clear();
 		if (!m_info.isCompleted)
@@ -111,18 +111,18 @@ public abstract class UnchartedDailyTrainItemUIController : UIControllerBase
 		{
 			m_dropGroupIdList.Add(m_info.normalDrop);
 		}
-		Action<CommonItemIconUIController, ItemInfo> action = null;
-		if (GameStaticVar.gamePlayer._0024jjD())
+		Action<CommonItemIconUIController, ItemInfo> p = null;
+		if (GameStaticVar.gamePlayer._0024lkD())
 		{
 			m_tempItemInfoList.Clear();
 			m_dropGroupIdList.Add(m_info.newbeeDrop);
 			UIUtility.AddItemInfoToListByDropGroup(m_info.newbeeDrop, m_tempItemInfoList);
-			action = (CommonItemIconUIController commonItemIconUIController, ItemInfo itemInfo) =>
+			p = (CommonItemIconUIController commonItemIconUIController, ItemInfo itemInfo) =>
 			{
 				commonItemIconUIController.SetUpImage(m_tempItemInfoList.Find((ItemInfo itemInfo2) => itemInfo2.ItemType == itemInfo.ItemType && itemInfo2.ItemId == itemInfo.ItemId) != null);
 			};
 		}
-		UIUtility.RefreshItemCtrlListByDropGroupList(m_itemSlotList, m_dropGroupIdList, _1: false, null, 0, action);
+		UIUtility.RefreshItemCtrlListByDropGroupList(m_itemSlotList, m_dropGroupIdList, p3: false, null, 0, p);
 		m_tempItemInfoList.Clear();
 		if (!m_info.isUnlocked)
 		{
@@ -133,9 +133,9 @@ public abstract class UnchartedDailyTrainItemUIController : UIControllerBase
 
 	protected virtual void OnSweepBtnClicked()
 	{
-		if (!UnchartedUIUtility.CanSweepSecretsDailyCopy(m_info.secretsType, m_info.id, out var _, out var _2))
+		if (!UnchartedUIUtility.CanSweepSecretsDailyCopy(m_info.secretsType, m_info.id, out var _, out var p2))
 		{
-			NotifyStartOrSweepErrorEvent(_2);
+			NotifyStartOrSweepErrorEvent(p2);
 		}
 		else if (actionOnSweepBtnClicked != null)
 		{
@@ -145,19 +145,19 @@ public abstract class UnchartedDailyTrainItemUIController : UIControllerBase
 
 	protected virtual void OnStartBtnClicked()
 	{
-		if (!GameStaticVar.gamePlayer._0024XXD(m_info.secretsType, m_info.id, out var ))
+		if (!GameStaticVar.gamePlayer._0024ZYD(m_info.secretsType, m_info.id, out var p))
 		{
-			NotifyStartOrSweepErrorEvent();
+			NotifyStartOrSweepErrorEvent(p);
 		}
 		else if (m_entrustInfo != null && MessageBox.NeedConfirm(ENMessageBoxConfirmMask.UnchartedEntrust))
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedMissionRequestMsgBox), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedMissionRequestMsgBox), () =>
 			{
 				UnchartedUIUtility.ShowEntrustLevelInfo(m_entrustInfo);
 			}, NotifyStartBtnClicked, (bool flag) =>
 			{
 				MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.UnchartedEntrust, !flag);
-			}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint), MessageBoxType.Normal, _1: true);
+			}, ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerNotHint), MessageBoxType.Normal, p7: true);
 		}
 		else
 		{
@@ -170,17 +170,17 @@ public abstract class UnchartedDailyTrainItemUIController : UIControllerBase
 		UnchartedBlessTipUITask.StartTask(blessBtn.transform as RectTransform);
 	}
 
-	protected void SetPropertyImage(Image _1, ActorSign _1)
+	protected void SetPropertyImage(Image p1, ActorSign p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			string text = string.Empty;
-			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)_1);
+			string p3 = string.Empty;
+			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)p2);
 			if (configDataActorSignInfo != null)
 			{
-				text = configDataActorSignInfo.RectIconPath;
+				p3 = configDataActorSignInfo.RectIconPath;
 			}
-			_1.sprite = AssetUtility.GetAsset<Sprite>(text);
+			p1.sprite = AssetUtility.GetAsset<Sprite>(p3);
 		}
 	}
 
@@ -192,31 +192,31 @@ public abstract class UnchartedDailyTrainItemUIController : UIControllerBase
 		}
 	}
 
-	protected void NotifyStartOrSweepErrorEvent(int _1)
+	protected void NotifyStartOrSweepErrorEvent(int p1)
 	{
 		if (actionOnStartOrSweepError != null)
 		{
-			actionOnStartOrSweepError(_1);
+			actionOnStartOrSweepError(p1);
 		}
 	}
 
-	private void SetLockState(bool _1)
+	private void SetLockState(bool p1)
 	{
-		string text = (_1 ? GetLockStateName() : "Normal");
-		mainStateCtrl.SetToUIStateExtra(text);
+		string p2 = (p1 ? GetLockStateName() : "Normal");
+		mainStateCtrl.SetToUIStateExtra(p2);
 	}
 
-	private void SetTipState(string _1)
+	private void SetTipState(string p1)
 	{
 		if (!(tipStateCtrl == null))
 		{
-			if (string.IsNullOrEmpty(_1))
+			if (string.IsNullOrEmpty(p1))
 			{
-				tipStateCtrl.SetActiveSafely(_1: false);
+				tipStateCtrl.SetActiveSafely(p2: false);
 				return;
 			}
-			tipStateCtrl.SetActiveSafely(_1: true);
-			tipStateCtrl.SetToUIStateExtra(_1);
+			tipStateCtrl.SetActiveSafely(p2: true);
+			tipStateCtrl.SetToUIStateExtra(p1);
 		}
 	}
 

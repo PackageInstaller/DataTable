@@ -88,14 +88,14 @@ public sealed class ProJewelryPlanInfo : IMessage<ProJewelryPlanInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProJewelryPlanInfo(ProJewelryPlanInfo _1)
+	public ProJewelryPlanInfo(ProJewelryPlanInfo p1)
 		: this()
 	{
-		CharId_ = _1.CharId_;
-		Index_ = _1.Index_;
-		Name_ = _1.Name_;
-		JewelryIds_ = _1.JewelryIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharId_ = p1.CharId_;
+		Index_ = p1.Index_;
+		Name_ = p1.Name_;
+		JewelryIds_ = p1.JewelryIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProJewelryPlanInfo : IMessage<ProJewelryPlanInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProJewelryPlanInfo);
+		return Equals(p1 as ProJewelryPlanInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProJewelryPlanInfo _1)
+	public bool Equals(ProJewelryPlanInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (Index != _1.Index)
+		if (Index != p1.Index)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (!JewelryIds_.Equals(_1.JewelryIds_))
+		if (!JewelryIds_.Equals(p1.JewelryIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProJewelryPlanInfo : IMessage<ProJewelryPlanInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharId);
 		}
 		if (Index != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Index);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Index);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
-		JewelryIds_.WriteTo(_1, _repeated_JewelryIds_codec);
+		JewelryIds_.WriteTo(p1, _repeated_JewelryIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,50 +220,50 @@ public sealed class ProJewelryPlanInfo : IMessage<ProJewelryPlanInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProJewelryPlanInfo _1)
+	public void MergeFrom(ProJewelryPlanInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.Index != 0)
+			if (p1.Index != 0)
 			{
-				Index = _1.Index;
+				Index = p1.Index;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			JewelryIds_.Add(_1.JewelryIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			JewelryIds_.Add(p1.JewelryIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 16u:
-				Index = _1.ReadInt32();
+				Index = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = _1.ReadString();
+				Name = p1.ReadString();
 				break;
 			case 32u:
 			case 34u:
-				JewelryIds_.AddEntriesFrom(_1, _repeated_JewelryIds_codec);
+				JewelryIds_.AddEntriesFrom(p1, _repeated_JewelryIds_codec);
 				break;
 			}
 		}

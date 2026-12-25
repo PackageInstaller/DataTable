@@ -76,24 +76,24 @@ public class UnRealSeaUIController_OB39 : UIControllerBase
 		base.Clear();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void SetBelongUITask(UnRealSeaManualUITask_OB39 _1)
+	public void SetBelongUITask(UnRealSeaManualUITask_OB39 p1)
 	{
-		m_belongtask = _1;
+		m_belongtask = p1;
 		if (m_currencyCtrl != null)
 		{
-			m_currencyCtrl.m_belongTask = _1;
+			m_currencyCtrl.m_belongTask = p1;
 		}
 	}
 
-	public void Show(int _1 = 0)
+	public void Show(int p1 = 0)
 	{
-		m_CatalogueUICtrl.Show(_1);
+		m_CatalogueUICtrl.Show(p1);
 		m_CatalogueUICtrl.PlayShowUIState();
 		ConfigDataUnrealSeaSetting cfg = m_belongtask.m_Cfg;
 		if (cfg != null)
@@ -126,7 +126,7 @@ public class UnRealSeaUIController_OB39 : UIControllerBase
 	{
 		if (m_txtSweepTickets != null && m_belongtask.m_Cfg != null)
 		{
-			m_txtSweepTickets.text = m_playerContext.GamePlayer._0024Qtd(m_belongtask.m_Cfg.SweepItem, ItemType.ItemType_Item).ToString();
+			m_txtSweepTickets.text = m_playerContext.GamePlayer._0024Sud(m_belongtask.m_Cfg.SweepItem, ItemType.ItemType_Item).ToString();
 		}
 	}
 
@@ -138,9 +138,9 @@ public class UnRealSeaUIController_OB39 : UIControllerBase
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(cfg.ActivityID);
 			if (activityInfo != null)
 			{
-				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-				m_txtTimePeriold.text = activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024sIe().ToString(text);
-				m_txtTimeEndGetRwd.text = activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024SIe().ToString(text);
+				string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+				m_txtTimePeriold.text = activityInfo._0024Gke().ToString(text) + "-" + activityInfo._0024hke().ToString(text);
+				m_txtTimeEndGetRwd.text = activityInfo._0024Gke().ToString(text) + "-" + activityInfo._0024Hke().ToString(text);
 			}
 		}
 	}

@@ -1,5 +1,278 @@
 [
   {
+    "ID": 272009026,
+    "FrameType": "FrameType_Common_taiwu",
+    "LeftCharImageId": 72000037,
+    "Position": "PositionType_Left",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Normal",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:269322"
+  },
+  {
+    "ID": 272009027,
+    "FrameType": "FrameType_Common_taiwu",
+    "RightCharImageId": 100201,
+    "Position": "PositionType_Right",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Normal",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:419"
+  },
+  {
+    "ID": 272009028,
+    "NextID": 272009029,
+    "FrameType": "FrameType_Common_taiwu",
+    "LeftCharImageId": 72000005,
+    "Position": "PositionType_Left",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Normal",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:269298"
+  },
+  {
+    "ID": 272009029,
+    "FrameType": "FrameType_Common_taiwu",
+    "LeftCharImageId": 72000005,
+    "Position": "PositionType_Left",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Normal",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:269323"
+  },
+  {
+    "ID": 272009030,
+    "FrameType": "FrameType_Common_taiwu",
+    "RightCharImageId": 100201,
+    "Position": "PositionType_Right",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Firm",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:38947"
+  },
+  {
+    "ID": 272009031,
+    "NextID": 272009032,
+    "FrameType": "FrameType_Common_taiwu",
+    "LeftCharImageId": 72000005,
+    "Position": "PositionType_Left",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Normal",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:269324"
+  },
+  {
+    "ID": 272009032,
+    "NextID": 272009033,
+    "FrameType": "FrameType_Common_taiwu",
+    "LeftCharImageId": 72000005,
+    "Position": "PositionType_Left",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Scared",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:269325"
+  },
+  {
+    "ID": 272009033,
+    "NextID": 272009034,
+    "FrameType": "FrameType_Common_taiwu",
+    "LeftCharImageId": 72000005,
+    "RightCharImageId": 100201,
+    "Position": "PositionType_Right",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Shock",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:1123"
+  },
+  {
+    "ID": 272009034,
+    "FrameType": "FrameType_Think_taiwu",
+    "LeftCharImageId": 72000005,
+    "RightCharImageId": 100201,
+    "Position": "PositionType_Right",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Hesitate",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:269326"
+  },
+  {
+    "ID": 272011001,
+    "NextID": 272011002,
+    "FrameType": "FrameType_Common_taiwu",
+    "RightCharImageId": 72000005,
+    "Position": "PositionType_Right",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Happy",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:268772"
+  },
+  {
+    "ID": 272011002,
+    "NextID": 272011003,
+    "FrameType": "FrameType_Common_taiwu",
+    "RightCharImageId": 72000005,
+    "Position": "PositionType_Right",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Happy",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:268773"
+  },
+  {
+    "ID": 272011003,
+    "FrameType": "FrameType_Common_taiwu",
+    "LeftCharImageId": 100201,
+    "RightCharImageId": 72000005,
+    "Position": "PositionType_Left",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Happy",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:268774"
+  },
+  {
+    "ID": 272011004,
+    "NextID": 272011005,
+    "FrameType": "FrameType_Common_taiwu",
+    "RightCharImageId": 72000005,
+    "Position": "PositionType_Right",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Happy",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:268775"
+  },
+  {
+    "ID": 272011005,
+    "FrameType": "FrameType_Shock_taiwu",
+    "RightCharImageId": 72000005,
+    "Position": "PositionType_Right",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Happy",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:268776"
+  },
+  {
+    "ID": 272011006,
+    "FrameType": "FrameType_Common_taiwu",
+    "LeftCharImageId": 100201,
+    "Position": "PositionType_Left",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Sad",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:268777"
+  },
+  {
+    "ID": 272011007,
+    "FrameType": "FrameType_Common_taiwu",
+    "LeftCharImageId": 100201,
+    "Position": "PositionType_Left",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Firm",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:268778"
+  },
+  {
+    "ID": 272011008,
+    "NextID": 272011009,
+    "FrameType": "FrameType_Common_taiwu",
+    "RightCharImageId": 72000005,
+    "Position": "PositionType_Right",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Normal",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:268779"
+  },
+  {
+    "ID": 272011009,
+    "NextID": 272011010,
+    "FrameType": "FrameType_Common_taiwu",
+    "RightCharImageId": 72000005,
+    "Position": "PositionType_Right",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Normal",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:268780"
+  },
+  {
+    "ID": 272011010,
+    "FrameType": "FrameType_Common_taiwu",
+    "LeftCharImageId": 100201,
+    "RightCharImageId": 72000005,
+    "Position": "PositionType_Left",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Frown",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:128750"
+  },
+  {
+    "ID": 272011011,
+    "FrameType": "FrameType_Common_taiwu",
+    "RightCharImageId": 72000005,
+    "Position": "PositionType_Right",
+    "MotionName": "idle_Dialog_Normal",
+    "EmotionName": "idle_Dialog_Normal",
+    "SpineType": 2,
+    "SkipMessageID": 101,
+    "PlayMode": "DialogPlayMode_Semiautomatic",
+    "AutoPlayDelayTime": 200,
+    "WordsStrKey": "ST:268781"
+  },
+  {
     "ID": 272011012,
     "FrameType": "FrameType_Think_taiwu",
     "LeftCharImageId": 100201,
@@ -6097,7 +6370,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272582"
+    "WordsStrKey": "ST:272630"
   },
   {
     "ID": 273003004,
@@ -8129,7 +8402,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272498"
+    "WordsStrKey": "ST:272631"
   },
   {
     "ID": 274001002,
@@ -8141,7 +8414,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272499"
+    "WordsStrKey": "ST:272632"
   },
   {
     "ID": 274001003,
@@ -8154,7 +8427,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272500"
+    "WordsStrKey": "ST:272633"
   },
   {
     "ID": 274001004,
@@ -8167,7 +8440,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272501"
+    "WordsStrKey": "ST:272634"
   },
   {
     "ID": 274001005,
@@ -8180,7 +8453,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272502"
+    "WordsStrKey": "ST:272635"
   },
   {
     "ID": 274001006,
@@ -8193,7 +8466,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272503"
+    "WordsStrKey": "ST:272636"
   },
   {
     "ID": 274001007,
@@ -8206,7 +8479,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272504"
+    "WordsStrKey": "ST:272637"
   },
   {
     "ID": 274001008,
@@ -8218,7 +8491,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272505"
+    "WordsStrKey": "ST:272638"
   },
   {
     "ID": 274001009,
@@ -8230,7 +8503,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272506"
+    "WordsStrKey": "ST:272639"
   },
   {
     "ID": 274001010,
@@ -8243,7 +8516,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272507"
+    "WordsStrKey": "ST:272640"
   },
   {
     "ID": 274001011,
@@ -8256,7 +8529,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272508"
+    "WordsStrKey": "ST:272641"
   },
   {
     "ID": 274001012,
@@ -8270,7 +8543,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272509"
+    "WordsStrKey": "ST:272642"
   },
   {
     "ID": 274001013,
@@ -8295,7 +8568,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272510"
+    "WordsStrKey": "ST:272643"
   },
   {
     "ID": 274001015,
@@ -8307,7 +8580,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272511"
+    "WordsStrKey": "ST:272644"
   },
   {
     "ID": 274001016,
@@ -8320,7 +8593,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272512"
+    "WordsStrKey": "ST:272645"
   },
   {
     "ID": 274001017,
@@ -8332,7 +8605,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272513"
+    "WordsStrKey": "ST:272646"
   },
   {
     "ID": 274001018,
@@ -8344,7 +8617,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272514"
+    "WordsStrKey": "ST:272647"
   },
   {
     "ID": 274001019,
@@ -8356,7 +8629,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272515"
+    "WordsStrKey": "ST:272648"
   },
   {
     "ID": 274001020,
@@ -8369,7 +8642,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272516"
+    "WordsStrKey": "ST:272649"
   },
   {
     "ID": 274001021,
@@ -8381,7 +8654,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:273707"
+    "WordsStrKey": "ST:273259"
   },
   {
     "ID": 274001022,
@@ -8409,7 +8682,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272518"
+    "WordsStrKey": "ST:272651"
   },
   {
     "ID": 274001024,
@@ -8423,7 +8696,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272519"
+    "WordsStrKey": "ST:272652"
   },
   {
     "ID": 274001025,
@@ -8436,7 +8709,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272520"
+    "WordsStrKey": "ST:272653"
   },
   {
     "ID": 274001026,
@@ -8449,7 +8722,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272521"
+    "WordsStrKey": "ST:272654"
   },
   {
     "ID": 274001027,
@@ -8462,7 +8735,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272522"
+    "WordsStrKey": "ST:272655"
   },
   {
     "ID": 274001028,
@@ -8475,7 +8748,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272523"
+    "WordsStrKey": "ST:272656"
   },
   {
     "ID": 274001029,
@@ -8488,7 +8761,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272524"
+    "WordsStrKey": "ST:272657"
   },
   {
     "ID": 274001030,
@@ -8502,7 +8775,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272525"
+    "WordsStrKey": "ST:272658"
   },
   {
     "ID": 274001031,
@@ -8528,7 +8801,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272526"
+    "WordsStrKey": "ST:272659"
   },
   {
     "ID": 274001033,
@@ -8542,7 +8815,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272527"
+    "WordsStrKey": "ST:272660"
   },
   {
     "ID": 274001034,
@@ -8556,7 +8829,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272528"
+    "WordsStrKey": "ST:272661"
   },
   {
     "ID": 274001035,
@@ -8569,7 +8842,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272529"
+    "WordsStrKey": "ST:272662"
   },
   {
     "ID": 274001036,
@@ -8581,7 +8854,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272530"
+    "WordsStrKey": "ST:272663"
   },
   {
     "ID": 274001037,
@@ -8594,7 +8867,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272531"
+    "WordsStrKey": "ST:272664"
   },
   {
     "ID": 274001038,
@@ -8608,7 +8881,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272532"
+    "WordsStrKey": "ST:272665"
   },
   {
     "ID": 274001039,
@@ -8622,7 +8895,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272533"
+    "WordsStrKey": "ST:272666"
   },
   {
     "ID": 274001040,
@@ -8648,7 +8921,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272721"
+    "WordsStrKey": "ST:272667"
   },
   {
     "ID": 274003002,
@@ -8676,7 +8949,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272722"
+    "WordsStrKey": "ST:272668"
   },
   {
     "ID": 274003004,
@@ -8690,7 +8963,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272723"
+    "WordsStrKey": "ST:272669"
   },
   {
     "ID": 274003005,
@@ -8704,7 +8977,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272724"
+    "WordsStrKey": "ST:272670"
   },
   {
     "ID": 274003006,
@@ -8716,7 +8989,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272725"
+    "WordsStrKey": "ST:272671"
   },
   {
     "ID": 274003007,
@@ -8728,7 +9001,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272726"
+    "WordsStrKey": "ST:272672"
   },
   {
     "ID": 274003008,
@@ -8739,7 +9012,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272727"
+    "WordsStrKey": "ST:272673"
   },
   {
     "ID": 274003009,
@@ -8751,7 +9024,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272728"
+    "WordsStrKey": "ST:272674"
   },
   {
     "ID": 274003010,
@@ -8763,7 +9036,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272729"
+    "WordsStrKey": "ST:272675"
   },
   {
     "ID": 274003011,
@@ -8774,7 +9047,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272730"
+    "WordsStrKey": "ST:272676"
   },
   {
     "ID": 274003012,
@@ -8787,7 +9060,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272731"
+    "WordsStrKey": "ST:272677"
   },
   {
     "ID": 274003013,
@@ -8800,7 +9073,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272732"
+    "WordsStrKey": "ST:272678"
   },
   {
     "ID": 274003014,
@@ -8813,7 +9086,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272733"
+    "WordsStrKey": "ST:272679"
   },
   {
     "ID": 274003015,
@@ -8827,7 +9100,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272734"
+    "WordsStrKey": "ST:272680"
   },
   {
     "ID": 274003016,
@@ -8840,7 +9113,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272735"
+    "WordsStrKey": "ST:272681"
   },
   {
     "ID": 274003017,
@@ -8853,7 +9126,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272736"
+    "WordsStrKey": "ST:272682"
   },
   {
     "ID": 274003018,
@@ -8865,7 +9138,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272737"
+    "WordsStrKey": "ST:272683"
   },
   {
     "ID": 274003019,
@@ -8878,7 +9151,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272738"
+    "WordsStrKey": "ST:272684"
   },
   {
     "ID": 274003020,
@@ -8891,7 +9164,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272739"
+    "WordsStrKey": "ST:272685"
   },
   {
     "ID": 274003021,
@@ -8904,7 +9177,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272740"
+    "WordsStrKey": "ST:272686"
   },
   {
     "ID": 274003022,
@@ -8917,7 +9190,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272741"
+    "WordsStrKey": "ST:272687"
   },
   {
     "ID": 274003023,
@@ -8930,7 +9203,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272742"
+    "WordsStrKey": "ST:272688"
   },
   {
     "ID": 274003024,
@@ -8942,7 +9215,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272743"
+    "WordsStrKey": "ST:272689"
   },
   {
     "ID": 274003025,
@@ -8953,7 +9226,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272744"
+    "WordsStrKey": "ST:272690"
   },
   {
     "ID": 274003026,
@@ -8966,7 +9239,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272745"
+    "WordsStrKey": "ST:272691"
   },
   {
     "ID": 274003027,
@@ -8980,7 +9253,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272746"
+    "WordsStrKey": "ST:272692"
   },
   {
     "ID": 274003028,
@@ -9008,7 +9281,7 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272747"
+    "WordsStrKey": "ST:272693"
   },
   {
     "ID": 274003030,
@@ -9022,261 +9295,6 @@
     "SkipMessageID": 101,
     "PlayMode": "DialogPlayMode_Semiautomatic",
     "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272748"
-  },
-  {
-    "ID": 274003031,
-    "NextID": 274003032,
-    "LeftCharImageId": 31097202,
-    "RightCharImageId": 101904,
-    "Position": "PositionType_Right",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272749"
-  },
-  {
-    "ID": 274003032,
-    "LeftCharImageId": 31097202,
-    "RightCharImageId": 101904,
-    "Position": "PositionType_Right",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272750"
-  },
-  {
-    "ID": 274003033,
-    "LeftCharImageId": 31122302,
-    "Position": "PositionType_Left",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272751"
-  },
-  {
-    "ID": 274003034,
-    "RightCharImageId": 101904,
-    "Position": "PositionType_Right",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:419"
-  },
-  {
-    "ID": 274003035,
-    "RightCharImageId": 101904,
-    "Position": "PositionType_Right",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272752"
-  },
-  {
-    "ID": 274003036,
-    "NextID": 274003037,
-    "LeftCharImageId": 31097202,
-    "Position": "PositionType_Left",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272753"
-  },
-  {
-    "ID": 274003037,
-    "NextID": 274003038,
-    "LeftCharImageId": 31097202,
-    "Position": "PositionType_Left",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Angry",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272754"
-  },
-  {
-    "ID": 274003038,
-    "FrameType": "FrameType_Think",
-    "LeftCharImageId": 31097202,
-    "Position": "PositionType_Left",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272755"
-  },
-  {
-    "ID": 274003039,
-    "NextID": 274003040,
-    "RightCharImageId": 101904,
-    "Position": "PositionType_Right",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Angry",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272756"
-  },
-  {
-    "ID": 274003040,
-    "NextID": 274003041,
-    "RightCharImageId": 101904,
-    "Position": "PositionType_Right",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Angry",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272757"
-  },
-  {
-    "ID": 274003041,
-    "NextID": 274003042,
-    "LeftCharImageId": 31097202,
-    "RightCharImageId": 101904,
-    "Position": "PositionType_Left",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:419"
-  },
-  {
-    "ID": 274003042,
-    "NextID": 274003043,
-    "LeftCharImageId": 31097202,
-    "RightCharImageId": 101904,
-    "Position": "PositionType_Right",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Angry",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272758"
-  },
-  {
-    "ID": 274003043,
-    "LeftCharImageId": 31097202,
-    "RightCharImageId": 101904,
-    "Position": "PositionType_Right",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Angry",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272759"
-  },
-  {
-    "ID": 274003044,
-    "NextID": 274003045,
-    "RightCharImageId": 101904,
-    "Position": "PositionType_Right",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272760"
-  },
-  {
-    "ID": 274003045,
-    "NextID": 274003046,
-    "RightCharImageId": 101904,
-    "Position": "PositionType_Right",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272761"
-  },
-  {
-    "ID": 274003046,
-    "NextID": 274003047,
-    "RightCharImageId": 101904,
-    "Position": "PositionType_Right",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272762"
-  },
-  {
-    "ID": 274003047,
-    "FrameType": "FrameType_Aside",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272763"
-  },
-  {
-    "ID": 274003048,
-    "NextID": 274003049,
-    "LeftCharImageId": 31097202,
-    "Position": "PositionType_Left",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Sad",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272764"
-  },
-  {
-    "ID": 274003049,
-    "LeftCharImageId": 31097202,
-    "Position": "PositionType_Left",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Sad",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:272765"
-  },
-  {
-    "ID": 274003050,
-    "FrameType": "FrameType_Aside",
-    "MotionName": "idle_Dialog_Normal",
-    "EmotionName": "idle_Dialog_Normal",
-    "SpineType": 2,
-    "SkipMessageID": 101,
-    "PlayMode": "DialogPlayMode_Semiautomatic",
-    "AutoPlayDelayTime": 200,
-    "WordsStrKey": "ST:273811"
+    "WordsStrKey": "ST:272694"
   }
 ]

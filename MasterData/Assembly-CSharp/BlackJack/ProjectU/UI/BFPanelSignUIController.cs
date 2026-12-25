@@ -27,54 +27,54 @@ public class BFPanelSignUIController : BFPanelBaseUIController
 		m_timeText = transform.Find("TimeGroup/Text").GetComponent<Text>();
 	}
 
-	public override void UpdateInfo(ConfigDataBackFlowActivity _1)
+	public override void UpdateInfo(ConfigDataBackFlowActivity p1)
 	{
-		base.UpdateInfo(_1);
+		base.UpdateInfo(p1);
 		m_timeText.text = OperateBackFlowUtil.GetTimeStr();
-		if (_1 != null && _1.OperationalActivityParms != null)
+		if (p1 != null && p1.OperationalActivityParms != null)
 		{
 			SetMissionCtrlInfo<BFItemSignUIController>(ActivityInfo, m_itemGroup, m_item, m_onPanelItemClickCb);
 		}
 	}
 
-	private void SetMissionCtrlInfo<T>(ConfigDataBackFlowActivity _1, GameObject _1, GameObject _1, Action<ConfigDataBackFlowActivity, ActivityParam> _1) where T : Component, IBFItemMissionUIController
+	private void SetMissionCtrlInfo<T>(ConfigDataBackFlowActivity p1, GameObject p2, GameObject p3, Action<ConfigDataBackFlowActivity, ActivityParam> p4) where T : Component, IBFItemMissionUIController
 	{
-		if (_1 == null || null == _1)
+		if (p1 == null || null == p2)
 		{
 			return;
 		}
-		m_tempActivityInfo = _1;
+		m_tempActivityInfo = p1;
 		m_tempList.Clear();
 		m_tempList.AddRange(m_tempActivityInfo.OperationalActivityParms);
 		m_tempList.Sort(SortMissionItem);
-		GameObjectUtility.SetGameObjectChildrenActiveCount(_1.gameObject, m_tempList.Count);
+		GameObjectUtility.SetGameObjectChildrenActiveCount(p2.gameObject, m_tempList.Count);
 		for (int i = 0; i < m_tempList.Count; i++)
 		{
-			T itemCtrl = GetItemCtrl<T>(i, _1.transform, _1);
+			T itemCtrl = GetItemCtrl<T>(i, p2.transform, p3);
 			if (null != itemCtrl)
 			{
-				itemCtrl.SetInfo(_1, m_tempList.get_Item(i), _1);
+				itemCtrl.SetInfo(p1, m_tempList.get_Item(i), p4);
 			}
 		}
 	}
 
-	private int SortMissionItem(ActivityParam _1, ActivityParam _1)
+	private int SortMissionItem(ActivityParam p1, ActivityParam p2)
 	{
-		int num = (OperateBackFlowUtil.HaveSignGotReward(m_tempActivityInfo, _1) ? 1 : 0);
-		int num2 = (OperateBackFlowUtil.HaveSignGotReward(m_tempActivityInfo, _1) ? 1 : 0);
+		int num = (OperateBackFlowUtil.HaveSignGotReward(m_tempActivityInfo, p1) ? 1 : 0);
+		int num2 = (OperateBackFlowUtil.HaveSignGotReward(m_tempActivityInfo, p2) ? 1 : 0);
 		if (num != num2)
 		{
 			return num - num2;
 		}
-		return m_tempActivityInfo.OperationalActivityParms.IndexOf(_1) - m_tempActivityInfo.OperationalActivityParms.IndexOf(_1);
+		return m_tempActivityInfo.OperationalActivityParms.IndexOf(p1) - m_tempActivityInfo.OperationalActivityParms.IndexOf(p2);
 	}
 
-	private T GetItemCtrl<T>(int _1, Transform _1, GameObject _1) where T : Component
+	private T GetItemCtrl<T>(int p1, Transform p2, GameObject p3) where T : Component
 	{
-		if (_1.childCount > _1)
+		if (p2.childCount > p1)
 		{
-			return _1.GetChild(_1).gameObject.GetOrAddComponent<T>();
+			return p2.GetChild(p1).gameObject.GetOrAddComponent<T>();
 		}
-		return GameObjectInstanteUtil.Instantiate(_1, _1).GetOrAddComponent<T>();
+		return GameObjectInstanteUtil.Instantiate(p3, p2).GetOrAddComponent<T>();
 	}
 }

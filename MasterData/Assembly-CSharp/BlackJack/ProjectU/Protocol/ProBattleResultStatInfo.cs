@@ -95,6 +95,10 @@ public sealed class ProBattleResultStatInfo : IMessage<ProBattleResultStatInfo>,
 
 	private int SixXuanXuMaxBattleRate_;
 
+	public const int MajorBattleFieldRemainingSupplyFieldNumber = 17;
+
+	private int MajorBattleFieldRemainingSupply_;
+
 	[DebuggerNonUserCode]
 	public static MessageParser<ProBattleResultStatInfo> Parser => _parser;
 
@@ -223,31 +227,45 @@ public sealed class ProBattleResultStatInfo : IMessage<ProBattleResultStatInfo>,
 	}
 
 	[DebuggerNonUserCode]
+	public int MajorBattleFieldRemainingSupply
+	{
+		get
+		{
+			return MajorBattleFieldRemainingSupply_;
+		}
+		set
+		{
+			MajorBattleFieldRemainingSupply_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
 	public ProBattleResultStatInfo()
 	{
 	}
 
 	[DebuggerNonUserCode]
-	public ProBattleResultStatInfo(ProBattleResultStatInfo _1)
+	public ProBattleResultStatInfo(ProBattleResultStatInfo p1)
 		: this()
 	{
-		Grade_ = _1.Grade_;
-		CompletedAchievementIds_ = _1.CompletedAchievementIds_.Clone();
-		GainedTreasureBoxIds_ = _1.GainedTreasureBoxIds_.Clone();
-		UserId2FormationCharIds_ = _1.UserId2FormationCharIds_.Clone();
-		AttackerKillEnemyList_ = _1.AttackerKillEnemyList_.Clone();
-		UserId2BattleStatistics_ = _1.UserId2BattleStatistics_.Clone();
-		DeadAttackerCharIds_ = _1.DeadAttackerCharIds_.Clone();
-		BattleTurnCount_ = _1.BattleTurnCount_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		ActionCount_ = _1.ActionCount_;
-		ActorHpRemainWhenBattleEndInfos_ = _1.ActorHpRemainWhenBattleEndInfos_.Clone();
-		NpcCharId2BattleStatistics_ = _1.NpcCharId2BattleStatistics_.Clone();
-		StatWithCondInfo_ = ((_1.StatWithCondInfo_ != null) ? _1.StatWithCondInfo_.Clone() : null);
-		PlayerSouShenCardStat_ = _1.PlayerSouShenCardStat_.Clone();
-		CTriditionalStyleStatisticsInfo_ = ((_1.CTriditionalStyleStatisticsInfo_ != null) ? _1.CTriditionalStyleStatisticsInfo_.Clone() : null);
-		SixXuanXuMaxBattleRate_ = _1.SixXuanXuMaxBattleRate_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Grade_ = p1.Grade_;
+		CompletedAchievementIds_ = p1.CompletedAchievementIds_.Clone();
+		GainedTreasureBoxIds_ = p1.GainedTreasureBoxIds_.Clone();
+		UserId2FormationCharIds_ = p1.UserId2FormationCharIds_.Clone();
+		AttackerKillEnemyList_ = p1.AttackerKillEnemyList_.Clone();
+		UserId2BattleStatistics_ = p1.UserId2BattleStatistics_.Clone();
+		DeadAttackerCharIds_ = p1.DeadAttackerCharIds_.Clone();
+		BattleTurnCount_ = p1.BattleTurnCount_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		ActionCount_ = p1.ActionCount_;
+		ActorHpRemainWhenBattleEndInfos_ = p1.ActorHpRemainWhenBattleEndInfos_.Clone();
+		NpcCharId2BattleStatistics_ = p1.NpcCharId2BattleStatistics_.Clone();
+		StatWithCondInfo_ = ((p1.StatWithCondInfo_ != null) ? p1.StatWithCondInfo_.Clone() : null);
+		PlayerSouShenCardStat_ = p1.PlayerSouShenCardStat_.Clone();
+		CTriditionalStyleStatisticsInfo_ = ((p1.CTriditionalStyleStatisticsInfo_ != null) ? p1.CTriditionalStyleStatisticsInfo_.Clone() : null);
+		SixXuanXuMaxBattleRate_ = p1.SixXuanXuMaxBattleRate_;
+		MajorBattleFieldRemainingSupply_ = p1.MajorBattleFieldRemainingSupply_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -257,87 +275,91 @@ public sealed class ProBattleResultStatInfo : IMessage<ProBattleResultStatInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBattleResultStatInfo);
+		return Equals(p1 as ProBattleResultStatInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBattleResultStatInfo _1)
+	public bool Equals(ProBattleResultStatInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (!CompletedAchievementIds_.Equals(_1.CompletedAchievementIds_))
+		if (!CompletedAchievementIds_.Equals(p1.CompletedAchievementIds_))
 		{
 			return false;
 		}
-		if (!GainedTreasureBoxIds_.Equals(_1.GainedTreasureBoxIds_))
+		if (!GainedTreasureBoxIds_.Equals(p1.GainedTreasureBoxIds_))
 		{
 			return false;
 		}
-		if (!UserId2FormationCharIds.Equals(_1.UserId2FormationCharIds))
+		if (!UserId2FormationCharIds.Equals(p1.UserId2FormationCharIds))
 		{
 			return false;
 		}
-		if (!AttackerKillEnemyList_.Equals(_1.AttackerKillEnemyList_))
+		if (!AttackerKillEnemyList_.Equals(p1.AttackerKillEnemyList_))
 		{
 			return false;
 		}
-		if (!UserId2BattleStatistics.Equals(_1.UserId2BattleStatistics))
+		if (!UserId2BattleStatistics.Equals(p1.UserId2BattleStatistics))
 		{
 			return false;
 		}
-		if (!DeadAttackerCharIds_.Equals(_1.DeadAttackerCharIds_))
+		if (!DeadAttackerCharIds_.Equals(p1.DeadAttackerCharIds_))
 		{
 			return false;
 		}
-		if (BattleTurnCount != _1.BattleTurnCount)
+		if (BattleTurnCount != p1.BattleTurnCount)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (ActionCount != _1.ActionCount)
+		if (ActionCount != p1.ActionCount)
 		{
 			return false;
 		}
-		if (!ActorHpRemainWhenBattleEndInfos_.Equals(_1.ActorHpRemainWhenBattleEndInfos_))
+		if (!ActorHpRemainWhenBattleEndInfos_.Equals(p1.ActorHpRemainWhenBattleEndInfos_))
 		{
 			return false;
 		}
-		if (!NpcCharId2BattleStatistics.Equals(_1.NpcCharId2BattleStatistics))
+		if (!NpcCharId2BattleStatistics.Equals(p1.NpcCharId2BattleStatistics))
 		{
 			return false;
 		}
-		if (!object.Equals(StatWithCondInfo, _1.StatWithCondInfo))
+		if (!object.Equals(StatWithCondInfo, p1.StatWithCondInfo))
 		{
 			return false;
 		}
-		if (!PlayerSouShenCardStat_.Equals(_1.PlayerSouShenCardStat_))
+		if (!PlayerSouShenCardStat_.Equals(p1.PlayerSouShenCardStat_))
 		{
 			return false;
 		}
-		if (!object.Equals(CTriditionalStyleStatisticsInfo, _1.CTriditionalStyleStatisticsInfo))
+		if (!object.Equals(CTriditionalStyleStatisticsInfo, p1.CTriditionalStyleStatisticsInfo))
 		{
 			return false;
 		}
-		if (SixXuanXuMaxBattleRate != _1.SixXuanXuMaxBattleRate)
+		if (SixXuanXuMaxBattleRate != p1.SixXuanXuMaxBattleRate)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		if (MajorBattleFieldRemainingSupply != p1.MajorBattleFieldRemainingSupply)
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -381,6 +403,10 @@ public sealed class ProBattleResultStatInfo : IMessage<ProBattleResultStatInfo>,
 		{
 			num ^= SixXuanXuMaxBattleRate.GetHashCode();
 		}
+		if (MajorBattleFieldRemainingSupply != 0)
+		{
+			num ^= MajorBattleFieldRemainingSupply.GetHashCode();
+		}
 		if (_unknownFields != null)
 		{
 			num ^= _unknownFields.GetHashCode();
@@ -395,55 +421,60 @@ public sealed class ProBattleResultStatInfo : IMessage<ProBattleResultStatInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Grade != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Grade);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Grade);
 		}
-		CompletedAchievementIds_.WriteTo(_1, _repeated_CompletedAchievementIds_codec);
-		GainedTreasureBoxIds_.WriteTo(_1, _repeated_GainedTreasureBoxIds_codec);
-		UserId2FormationCharIds_.WriteTo(_1, _map_UserId2FormationCharIds_codec);
-		AttackerKillEnemyList_.WriteTo(_1, _repeated_AttackerKillEnemyList_codec);
-		UserId2BattleStatistics_.WriteTo(_1, _map_UserId2BattleStatistics_codec);
-		DeadAttackerCharIds_.WriteTo(_1, _repeated_DeadAttackerCharIds_codec);
+		CompletedAchievementIds_.WriteTo(p1, _repeated_CompletedAchievementIds_codec);
+		GainedTreasureBoxIds_.WriteTo(p1, _repeated_GainedTreasureBoxIds_codec);
+		UserId2FormationCharIds_.WriteTo(p1, _map_UserId2FormationCharIds_codec);
+		AttackerKillEnemyList_.WriteTo(p1, _repeated_AttackerKillEnemyList_codec);
+		UserId2BattleStatistics_.WriteTo(p1, _map_UserId2BattleStatistics_codec);
+		DeadAttackerCharIds_.WriteTo(p1, _repeated_DeadAttackerCharIds_codec);
 		if (BattleTurnCount != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BattleTurnCount);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BattleTurnCount);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (ActionCount != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(ActionCount);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(ActionCount);
 		}
-		ActorHpRemainWhenBattleEndInfos_.WriteTo(_1, _repeated_ActorHpRemainWhenBattleEndInfos_codec);
-		NpcCharId2BattleStatistics_.WriteTo(_1, _map_NpcCharId2BattleStatistics_codec);
+		ActorHpRemainWhenBattleEndInfos_.WriteTo(p1, _repeated_ActorHpRemainWhenBattleEndInfos_codec);
+		NpcCharId2BattleStatistics_.WriteTo(p1, _map_NpcCharId2BattleStatistics_codec);
 		if (StatWithCondInfo_ != null)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteMessage(StatWithCondInfo);
+			p1.WriteRawTag(106);
+			p1.WriteMessage(StatWithCondInfo);
 		}
-		PlayerSouShenCardStat_.WriteTo(_1, _repeated_PlayerSouShenCardStat_codec);
+		PlayerSouShenCardStat_.WriteTo(p1, _repeated_PlayerSouShenCardStat_codec);
 		if (CTriditionalStyleStatisticsInfo_ != null)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteMessage(CTriditionalStyleStatisticsInfo);
+			p1.WriteRawTag(122);
+			p1.WriteMessage(CTriditionalStyleStatisticsInfo);
 		}
 		if (SixXuanXuMaxBattleRate != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(SixXuanXuMaxBattleRate);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(SixXuanXuMaxBattleRate);
+		}
+		if (MajorBattleFieldRemainingSupply != 0)
+		{
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(MajorBattleFieldRemainingSupply);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -488,6 +519,10 @@ public sealed class ProBattleResultStatInfo : IMessage<ProBattleResultStatInfo>,
 		{
 			num += 2 + CodedOutputStream.ComputeInt32Size(SixXuanXuMaxBattleRate);
 		}
+		if (MajorBattleFieldRemainingSupply != 0)
+		{
+			num += 2 + CodedOutputStream.ComputeInt32Size(MajorBattleFieldRemainingSupply);
+		}
 		if (_unknownFields != null)
 		{
 			num += _unknownFields.CalculateSize();
@@ -496,130 +531,137 @@ public sealed class ProBattleResultStatInfo : IMessage<ProBattleResultStatInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBattleResultStatInfo _1)
+	public void MergeFrom(ProBattleResultStatInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Grade != 0)
+		if (p1.Grade != 0)
 		{
-			Grade = _1.Grade;
+			Grade = p1.Grade;
 		}
-		CompletedAchievementIds_.Add(_1.CompletedAchievementIds_);
-		GainedTreasureBoxIds_.Add(_1.GainedTreasureBoxIds_);
-		UserId2FormationCharIds_.Add(_1.UserId2FormationCharIds_);
-		AttackerKillEnemyList_.Add(_1.AttackerKillEnemyList_);
-		UserId2BattleStatistics_.Add(_1.UserId2BattleStatistics_);
-		DeadAttackerCharIds_.Add(_1.DeadAttackerCharIds_);
-		if (_1.BattleTurnCount != 0)
+		CompletedAchievementIds_.Add(p1.CompletedAchievementIds_);
+		GainedTreasureBoxIds_.Add(p1.GainedTreasureBoxIds_);
+		UserId2FormationCharIds_.Add(p1.UserId2FormationCharIds_);
+		AttackerKillEnemyList_.Add(p1.AttackerKillEnemyList_);
+		UserId2BattleStatistics_.Add(p1.UserId2BattleStatistics_);
+		DeadAttackerCharIds_.Add(p1.DeadAttackerCharIds_);
+		if (p1.BattleTurnCount != 0)
 		{
-			BattleTurnCount = _1.BattleTurnCount;
+			BattleTurnCount = p1.BattleTurnCount;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.ActionCount != 0)
+		if (p1.ActionCount != 0)
 		{
-			ActionCount = _1.ActionCount;
+			ActionCount = p1.ActionCount;
 		}
-		ActorHpRemainWhenBattleEndInfos_.Add(_1.ActorHpRemainWhenBattleEndInfos_);
-		NpcCharId2BattleStatistics_.Add(_1.NpcCharId2BattleStatistics_);
-		if (_1.StatWithCondInfo_ != null)
+		ActorHpRemainWhenBattleEndInfos_.Add(p1.ActorHpRemainWhenBattleEndInfos_);
+		NpcCharId2BattleStatistics_.Add(p1.NpcCharId2BattleStatistics_);
+		if (p1.StatWithCondInfo_ != null)
 		{
 			if (StatWithCondInfo_ == null)
 			{
 				StatWithCondInfo_ = new ProBattleStatWithCondInfo();
 			}
-			StatWithCondInfo.MergeFrom(_1.StatWithCondInfo);
+			StatWithCondInfo.MergeFrom(p1.StatWithCondInfo);
 		}
-		PlayerSouShenCardStat_.Add(_1.PlayerSouShenCardStat_);
-		if (_1.CTriditionalStyleStatisticsInfo_ != null)
+		PlayerSouShenCardStat_.Add(p1.PlayerSouShenCardStat_);
+		if (p1.CTriditionalStyleStatisticsInfo_ != null)
 		{
 			if (CTriditionalStyleStatisticsInfo_ == null)
 			{
 				CTriditionalStyleStatisticsInfo_ = new ProCTriditionalStyleStatisticsInfo();
 			}
-			CTriditionalStyleStatisticsInfo.MergeFrom(_1.CTriditionalStyleStatisticsInfo);
+			CTriditionalStyleStatisticsInfo.MergeFrom(p1.CTriditionalStyleStatisticsInfo);
 		}
-		if (_1.SixXuanXuMaxBattleRate != 0)
+		if (p1.SixXuanXuMaxBattleRate != 0)
 		{
-			SixXuanXuMaxBattleRate = _1.SixXuanXuMaxBattleRate;
+			SixXuanXuMaxBattleRate = p1.SixXuanXuMaxBattleRate;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		if (p1.MajorBattleFieldRemainingSupply != 0)
+		{
+			MajorBattleFieldRemainingSupply = p1.MajorBattleFieldRemainingSupply;
+		}
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Grade = _1.ReadInt32();
+				Grade = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				CompletedAchievementIds_.AddEntriesFrom(_1, _repeated_CompletedAchievementIds_codec);
+				CompletedAchievementIds_.AddEntriesFrom(p1, _repeated_CompletedAchievementIds_codec);
 				break;
 			case 24u:
 			case 26u:
-				GainedTreasureBoxIds_.AddEntriesFrom(_1, _repeated_GainedTreasureBoxIds_codec);
+				GainedTreasureBoxIds_.AddEntriesFrom(p1, _repeated_GainedTreasureBoxIds_codec);
 				break;
 			case 34u:
-				UserId2FormationCharIds_.AddEntriesFrom(_1, _map_UserId2FormationCharIds_codec);
+				UserId2FormationCharIds_.AddEntriesFrom(p1, _map_UserId2FormationCharIds_codec);
 				break;
 			case 40u:
 			case 42u:
-				AttackerKillEnemyList_.AddEntriesFrom(_1, _repeated_AttackerKillEnemyList_codec);
+				AttackerKillEnemyList_.AddEntriesFrom(p1, _repeated_AttackerKillEnemyList_codec);
 				break;
 			case 50u:
-				UserId2BattleStatistics_.AddEntriesFrom(_1, _map_UserId2BattleStatistics_codec);
+				UserId2BattleStatistics_.AddEntriesFrom(p1, _map_UserId2BattleStatistics_codec);
 				break;
 			case 56u:
 			case 58u:
-				DeadAttackerCharIds_.AddEntriesFrom(_1, _repeated_DeadAttackerCharIds_codec);
+				DeadAttackerCharIds_.AddEntriesFrom(p1, _repeated_DeadAttackerCharIds_codec);
 				break;
 			case 64u:
-				BattleTurnCount = _1.ReadInt32();
+				BattleTurnCount = p1.ReadInt32();
 				break;
 			case 72u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 80u:
-				ActionCount = _1.ReadInt32();
+				ActionCount = p1.ReadInt32();
 				break;
 			case 90u:
-				ActorHpRemainWhenBattleEndInfos_.AddEntriesFrom(_1, _repeated_ActorHpRemainWhenBattleEndInfos_codec);
+				ActorHpRemainWhenBattleEndInfos_.AddEntriesFrom(p1, _repeated_ActorHpRemainWhenBattleEndInfos_codec);
 				break;
 			case 98u:
-				NpcCharId2BattleStatistics_.AddEntriesFrom(_1, _map_NpcCharId2BattleStatistics_codec);
+				NpcCharId2BattleStatistics_.AddEntriesFrom(p1, _map_NpcCharId2BattleStatistics_codec);
 				break;
 			case 106u:
 				if (StatWithCondInfo_ == null)
 				{
 					StatWithCondInfo_ = new ProBattleStatWithCondInfo();
 				}
-				_1.ReadMessage(StatWithCondInfo_);
+				p1.ReadMessage(StatWithCondInfo_);
 				break;
 			case 114u:
-				PlayerSouShenCardStat_.AddEntriesFrom(_1, _repeated_PlayerSouShenCardStat_codec);
+				PlayerSouShenCardStat_.AddEntriesFrom(p1, _repeated_PlayerSouShenCardStat_codec);
 				break;
 			case 122u:
 				if (CTriditionalStyleStatisticsInfo_ == null)
 				{
 					CTriditionalStyleStatisticsInfo_ = new ProCTriditionalStyleStatisticsInfo();
 				}
-				_1.ReadMessage(CTriditionalStyleStatisticsInfo_);
+				p1.ReadMessage(CTriditionalStyleStatisticsInfo_);
 				break;
 			case 128u:
-				SixXuanXuMaxBattleRate = _1.ReadInt32();
+				SixXuanXuMaxBattleRate = p1.ReadInt32();
+				break;
+			case 136u:
+				MajorBattleFieldRemainingSupply = p1.ReadInt32();
 				break;
 			}
 		}

@@ -5,89 +5,89 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IGamePlayerBattleBase
 {
-	BattleType _0024iJd();
+	BattleType _0024kKd();
 
-	int _0024IJd(int _1);
+	int _0024KKd(int p1);
 
-	int[] _0024jJd();
+	int[] _0024lKd();
 
-	void _0024JJd(BattleType _1, params int[] _1);
+	void _0024LKd(BattleType p1, params int[] p2);
 
-	int _0024kJd();
+	int _0024mKd();
 
-	void _0024KJd(int _1);
+	void _0024MKd(int p1);
 
-	ControllerId _0024lJd();
+	ControllerId _0024nKd();
 
-	bool _0024LJd(ControllerId _1);
+	bool _0024NKd(ControllerId p1);
 
-	void _0024mJd(ControllerId _1);
+	void _0024oKd(ControllerId p1);
 
-	void _0024MJd(string _1, string _1, bool _1, CharInstanceInfo _1, long _1);
+	void _0024OKd(string p1, string p2, bool p3, CharInstanceInfo p4, long p5);
 
-	bool _0024OJd(out int _1);
+	bool _0024QKd(out int p1);
 
-	void _0024PJd();
+	void _0024RKd();
 
-	List<int> _0024qJd();
+	List<int> _0024sKd();
 
-	List<int> _0024QJd();
+	List<int> _0024SKd();
 
-	BattleFormationArchiveInfo _0024rJd(BattleFormationArchiveType _1);
+	BattleFormationArchiveInfo _0024tKd(BattleFormationArchiveType p1);
 
-	void _0024RJd(BattleFormationArchiveType _1, IEnumerable<int> _1, int _1, IEnumerable<int> _1, IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> _1);
+	void _0024TKd(BattleFormationArchiveType p1, IEnumerable<int> p2, int p3, IEnumerable<int> p4, IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> p5);
 
-	int _0024sJd();
+	int _0024uKd();
 
-	bool _0024SJd(BattleFormationArchiveType _1, IEnumerable<int> _1, int _1, IEnumerable<int> _1, IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> _1, out int _1);
+	bool _0024UKd(BattleFormationArchiveType p1, IEnumerable<int> p2, int p3, IEnumerable<int> p4, IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> p5, out int p6);
 
-	bool _0024tJd(BattleRecord _1, out int _1, out BattleResultStatInfo _1);
+	bool _0024vKd(BattleRecord p1, out int p2, out BattleResultStatInfo p3);
 
-	BattleBase _0024Lkd(BattleType _1, IPropertiesCalculaterPool _1 = null);
+	BattleBase _0024Nld(BattleType p1, IPropertiesCalculaterPool p2 = null);
 
-	ulong _0024TJd();
+	ulong _0024VKd();
 
-	void _0024uJd(ulong _1);
+	void _0024wKd(ulong p1);
 
-	bool _0024UJd();
+	bool _0024WKd();
 
-	void _0024vJd(bool _1);
+	void _0024xKd(bool p1);
 
-	PlayerEnvironmentInfo _0024ekd(BattleType _1, params int[] _1);
+	PlayerEnvironmentInfo _0024gld(BattleType p1, params int[] p2);
 
-	IEnumerable<int> _0024Ekd(BattleType _1, params int[] _1);
+	IEnumerable<int> _0024Gld(BattleType p1, params int[] p2);
 
-	void _0024fkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, out List<int> _1, out List<int> _1);
+	void _0024hld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, out List<int> p3, out List<int> p4);
 
-	void _0024Fkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, out List<ParticularBufInfo> _1, out List<ParticularBufInfo> _1);
+	void _0024Hld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, out List<ParticularBufInfo> p3, out List<ParticularBufInfo> p4);
 
-	void _0024gkd(BattleType _1, out Dictionary<int, int> _1, out Dictionary<int, int> _1, out Dictionary<int, int> _1, out Dictionary<int, int> _1);
+	void _0024ild(BattleType p1, out Dictionary<int, int> p2, out Dictionary<int, int> p3, out Dictionary<int, int> p4, out Dictionary<int, int> p5);
 
-	IEnumerable<int> _0024VJd(BattleType _1);
+	IEnumerable<int> _0024XKd(BattleType p1);
 
-	bool _0024wJd(int _1);
+	bool _0024yKd(int p1);
 
-	bool _0024YJd(int _1);
+	bool _0024Ald(int p1);
 
-	int _0024Gkd(int _1);
+	int _0024Ild(int p1);
 
-	int _0024hkd(ConfigDataBattleSceneInfo _1);
+	int _0024jld(ConfigDataBattleSceneInfo p1);
 
-	ISouShenProviderForBattle _0024kkd(BattleType _1);
+	ISouShenProviderForBattle _0024mld(BattleType p1);
 
-	ICustomizedFaBaoProviderForBattle _0024lkd(BattleType _1);
+	ICustomizedFaBaoProviderForBattle _0024nld(BattleType p1);
 
-	bool _0024mkd();
+	bool _0024old();
 
-	List<BotGameAidBattleInfo> _0024Mkd(bool _1);
+	List<BotGameAidBattleInfo> _0024Old(bool p1);
 
-	bool _0024nkd(string _1, CharInstanceInfo _1, out int _1);
+	bool _0024pld(string p1, CharInstanceInfo p2, out int p3);
 
-	bool _0024Nkd(List<string> _1, out int _1);
+	bool _0024Pld(List<string> p1, out int p2);
 
-	bool _0024okd(List<string> _1, out int _1);
+	bool _0024qld(List<string> p1, out int p2);
 
-	List<Dictionary<string, object>> _0024Okd();
+	List<Dictionary<string, object>> _0024Qld();
 
-	bool _0024pkd(BattleType _1);
+	bool _0024rld(BattleType p1);
 }

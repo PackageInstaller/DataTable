@@ -105,15 +105,15 @@ public sealed class SimulationGameAssignActorAck : IMessage<SimulationGameAssign
 	}
 
 	[DebuggerNonUserCode]
-	public SimulationGameAssignActorAck(SimulationGameAssignActorAck _1)
+	public SimulationGameAssignActorAck(SimulationGameAssignActorAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		EntryId_ = _1.EntryId_;
-		TuneTitleId_ = _1.TuneTitleId_;
-		ActorIds_ = _1.ActorIds_.Clone();
-		AddOrRemove_ = _1.AddOrRemove_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		EntryId_ = p1.EntryId_;
+		TuneTitleId_ = p1.TuneTitleId_;
+		ActorIds_ = p1.ActorIds_.Clone();
+		AddOrRemove_ = p1.AddOrRemove_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class SimulationGameAssignActorAck : IMessage<SimulationGameAssign
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SimulationGameAssignActorAck);
+		return Equals(p1 as SimulationGameAssignActorAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SimulationGameAssignActorAck _1)
+	public bool Equals(SimulationGameAssignActorAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (TuneTitleId != _1.TuneTitleId)
+		if (TuneTitleId != p1.TuneTitleId)
 		{
 			return false;
 		}
-		if (!ActorIds_.Equals(_1.ActorIds_))
+		if (!ActorIds_.Equals(p1.ActorIds_))
 		{
 			return false;
 		}
-		if (AddOrRemove != _1.AddOrRemove)
+		if (AddOrRemove != p1.AddOrRemove)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class SimulationGameAssignActorAck : IMessage<SimulationGameAssign
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EntryId);
 		}
 		if (TuneTitleId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TuneTitleId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TuneTitleId);
 		}
-		ActorIds_.WriteTo(_1, _repeated_ActorIds_codec);
+		ActorIds_.WriteTo(p1, _repeated_ActorIds_codec);
 		if (AddOrRemove)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(AddOrRemove);
+			p1.WriteRawTag(40);
+			p1.WriteBool(AddOrRemove);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,57 +255,57 @@ public sealed class SimulationGameAssignActorAck : IMessage<SimulationGameAssign
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SimulationGameAssignActorAck _1)
+	public void MergeFrom(SimulationGameAssignActorAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.TuneTitleId != 0)
+			if (p1.TuneTitleId != 0)
 			{
-				TuneTitleId = _1.TuneTitleId;
+				TuneTitleId = p1.TuneTitleId;
 			}
-			ActorIds_.Add(_1.ActorIds_);
-			if (_1.AddOrRemove)
+			ActorIds_.Add(p1.ActorIds_);
+			if (p1.AddOrRemove)
 			{
-				AddOrRemove = _1.AddOrRemove;
+				AddOrRemove = p1.AddOrRemove;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 24u:
-				TuneTitleId = _1.ReadInt32();
+				TuneTitleId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				ActorIds_.AddEntriesFrom(_1, _repeated_ActorIds_codec);
+				ActorIds_.AddEntriesFrom(p1, _repeated_ActorIds_codec);
 				break;
 			case 40u:
-				AddOrRemove = _1.ReadBool();
+				AddOrRemove = p1.ReadBool();
 				break;
 			}
 		}

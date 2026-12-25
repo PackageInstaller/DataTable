@@ -13,11 +13,11 @@ public class ComposeItemNetTask : NetWorkTaskBase
 
 	public List<BagItem> Items => m_items;
 
-	public ComposeItemNetTask(int _1, int _1)
+	public ComposeItemNetTask(int p1, int p2)
 	{
 		m_autoRetry = false;
-		m_recipeId = _1;
-		m_count = _1;
+		m_recipeId = p1;
+		m_count = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -38,10 +38,10 @@ public class ComposeItemNetTask : NetWorkTaskBase
 		return m_playerContext.SendComposeItemReq(m_recipeId, m_count);
 	}
 
-	private void OnComposeItemAck(int _1, List<BagItem> _1)
+	private void OnComposeItemAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_items = _1;
+		Result = p1;
+		m_items = p2;
 		OnTransactionComplete();
 	}
 }

@@ -6,11 +6,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class BackFlowDataSection : BackFlowDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		BackFlowDataSectionNtf backFlowDataSectionNtf = _1 as BackFlowDataSectionNtf;
-		_0024Kcb((ushort)backFlowDataSectionNtf.Version, (ushort)backFlowDataSectionNtf.Version);
-		m_headlinesInfo = PBTransformer._0024qVb(backFlowDataSectionNtf.HeadlinesInfo);
+		BackFlowDataSectionNtf backFlowDataSectionNtf = p1 as BackFlowDataSectionNtf;
+		_0024PCb((ushort)backFlowDataSectionNtf.Version, (ushort)backFlowDataSectionNtf.Version);
+		m_headlinesInfo = PBTransformer._0024Xwb(backFlowDataSectionNtf.HeadlinesInfo);
 	}
 }

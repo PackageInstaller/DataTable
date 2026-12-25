@@ -47,28 +47,28 @@ public class DefenseStrategyItemUICtrl : UIControllerBase
 		m_inUsedObj = transform.Find("InUseGroup").gameObject;
 	}
 
-	public void ShowItem(bool _1, DefenseStrategyItemInfo _1, bool _1, bool _1)
+	public void ShowItem(bool p1, DefenseStrategyItemInfo p2, bool p3, bool p4)
 	{
-		StrategyInfo = _1;
-		m_isSelected = _1;
-		IsUnlock = _1;
+		StrategyInfo = p2;
+		m_isSelected = p4;
+		IsUnlock = p3;
 		if (StrategyInfo != null)
 		{
-			if (_1)
+			if (p1)
 			{
-				m_selectImage.SetActiveSafely(_1: false);
+				m_selectImage.SetActiveSafely(p2: false);
 				m_itemBtn.enabled = false;
 			}
 			else
 			{
-				m_selectImage.SetActiveSafely(_1);
+				m_selectImage.SetActiveSafely(p4);
 				m_itemBtn.enabled = true;
 			}
-			m_inUsedObj.SetActiveSafely(_1);
+			m_inUsedObj.SetActiveSafely(p4);
 			m_mainUIState.SetToUIStateExtra(IsUnlock ? "Normal" : "Lock");
 			if (!IsUnlock)
 			{
-				m_unlockConditionText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectStrategyUnlockTip), _1.m_unlockLevel);
+				m_unlockConditionText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectStrategyUnlockTip), p2.m_unlockLevel);
 			}
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(StrategyInfo.m_strategyId);
 			m_strategyDesc.text = configDataBattleAssistInfo?.AssistDesc;

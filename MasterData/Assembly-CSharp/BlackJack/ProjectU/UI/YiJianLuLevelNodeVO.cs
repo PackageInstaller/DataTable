@@ -14,11 +14,11 @@ public class YiJianLuLevelNodeVO
 
 	public ConfigDataSwordCompetitionPointInfo LevelInfo { get; private set; }
 
-	public YiJianLuLevelNodeVO(ConfigDataSwordCompetitionPointInfo _1, int _1)
+	public YiJianLuLevelNodeVO(ConfigDataSwordCompetitionPointInfo p1, int p2)
 	{
-		LevelInfo = _1;
-		Group = _1.GetNodeGroup();
-		Location = _1.GetNodeLocation();
-		Index = _1;
+		LevelInfo = p1;
+		Group = p1.GetNodeGroup();
+		Location = p1.GetNodeLocation();
+		Index = p2;
 	}
 }

@@ -5,14 +5,14 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufNoSensationCategorySet : ActorBufBase, IActorBufNoSensation
 {
-	public ActorBufNoSensationCategorySet(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufNoSensationCategorySet(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public bool _0024zLC(ActorBufBase _1)
+	public bool _0024WMC(ActorBufBase p1)
 	{
-		return _1._0024dl(_0024NP());
+		return p1._0024dl(_0024NP());
 	}
 
 	private List<BufCategory> _0024NP()

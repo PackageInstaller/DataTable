@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateHealInfo
 {
 	[CompilerGenerated]
-	private Grid2D _0024CTA;
+	private Grid2D _0024VTA;
 
 	[CompilerGenerated]
-	private Grid2D _0024dTA;
+	private Grid2D _0024wTA;
 
 	[CompilerGenerated]
-	private int _0024DTA;
+	private int _0024WTA;
 
 	[CompilerGenerated]
-	private int _0024eTA;
+	private int _0024xTA;
 
 	public Grid2D SrcGrid
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024CTA;
+			return _0024VTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CTA = value;
+			_0024VTA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class TearlessGateHealInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dTA;
+			return _0024wTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dTA = value;
+			_0024wTA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class TearlessGateHealInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DTA;
+			return _0024WTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DTA = value;
+			_0024WTA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class TearlessGateHealInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024eTA;
+			return _0024xTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eTA = value;
+			_0024xTA = value;
 		}
 	}
 }

@@ -31,12 +31,12 @@ public class HotSpringGameResulHeroItemUIController : UIControllerBase
 	[AutoBind("./HeartGroup/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_likabilityText;
 
-	public void UpdateView(HotSpringRoleInteractInfo _1)
+	public void UpdateView(HotSpringRoleInteractInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_roleInteractInfo = _1;
-			int roleShowInfoID = ConfigDataLoader.Instance.GetConfigDataHotSpringRoleInfo(_1.RoleId).RoleShowInfoID;
+			m_roleInteractInfo = p1;
+			int roleShowInfoID = ConfigDataLoader.Instance.GetConfigDataHotSpringRoleInfo(p1.RoleId).RoleShowInfoID;
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(roleShowInfoID);
 			int ownerCharId = configDataCharacterShowInfo.OwnerCharId;
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(ownerCharId);
@@ -51,50 +51,50 @@ public class HotSpringGameResulHeroItemUIController : UIControllerBase
 	public void PlayShowAnim()
 	{
 		m_showUIStateCtrl.SetToUIStateExtra("1stShow");
-		int feeling = GameStaticVar.gamePlayer._0024eXd(m_roleInteractInfo.RoleId).Feeling;
+		int feeling = GameStaticVar.gamePlayer._0024gYd(m_roleInteractInfo.RoleId).Feeling;
 		StartCoroutine(IncreaseHeartFill(0f, feeling));
 		StartCoroutine(IncreaseFeelingNumber(0f, m_roleInteractInfo.Feeling));
 	}
 
-	private IEnumerator IncreaseFeelingNumber(float _1, float _1)
+	private IEnumerator IncreaseFeelingNumber(float p1, float p2)
 	{
 		float num = 1f;
-		float increasePerSecond = (_1 - _1) / num;
-		float currentNumber = _1;
-		while (currentNumber < _1)
+		float increasePerSecond = (p2 - p1) / num;
+		float currentNumber = p1;
+		while (currentNumber < p2)
 		{
 			float num2 = increasePerSecond * Time.deltaTime;
 			currentNumber += num2;
-			if (currentNumber >= _1)
+			if (currentNumber >= p2)
 			{
-				currentNumber = _1;
+				currentNumber = p2;
 			}
 			m_likabilityText.text = $"+{((int)currentNumber).ToString()}";
 			yield return null;
 		}
-		m_likabilityText.text = $"+{((int)_1).ToString()}";
+		m_likabilityText.text = $"+{((int)p2).ToString()}";
 	}
 
-	private IEnumerator IncreaseHeartFill(float _1, float _1)
+	private IEnumerator IncreaseHeartFill(float p1, float p2)
 	{
-		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024tce();
+		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024vde();
 		int maxFeeling = configDataHotSpringGameInfo.MaxFeeling;
 		float num = 1f;
-		float increasePerSecond = (_1 - _1) / num;
-		float currentNumber = _1;
-		while (currentNumber < _1)
+		float increasePerSecond = (p2 - p1) / num;
+		float currentNumber = p1;
+		while (currentNumber < p2)
 		{
 			float num2 = increasePerSecond * Time.deltaTime;
 			currentNumber += num2;
-			if (currentNumber >= _1)
+			if (currentNumber >= p2)
 			{
-				currentNumber = _1;
+				currentNumber = p2;
 			}
 			_ = currentNumber;
 			m_progressImage.fillAmount = currentNumber / (float)maxFeeling;
 			yield return null;
 		}
-		m_progressImage.fillAmount = _1 / (float)maxFeeling;
+		m_progressImage.fillAmount = p2 / (float)maxFeeling;
 		if ((int)currentNumber == maxFeeling)
 		{
 			m_heartUIStateCtrl.SetToUIStateExtra("Show");

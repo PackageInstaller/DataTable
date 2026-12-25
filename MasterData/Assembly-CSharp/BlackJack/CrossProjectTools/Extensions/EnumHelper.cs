@@ -4,7 +4,7 @@ namespace BlackJack.CrossProjectTools.Extensions;
 
 public static class EnumHelper
 {
-	public static T[] GetEnums<T>(bool _1 = false)
+	public static T[] GetEnums<T>(bool p1 = false)
 	{
 		T[] array = (T[])Enum.GetValues(typeof(T));
 		if (array[0].ToString() == "None")
@@ -16,12 +16,12 @@ public static class EnumHelper
 		return array;
 	}
 
-	public static T GetEnum<T>(string _1, bool _1 = false)
+	public static T GetEnum<T>(string p1, bool p2 = false)
 	{
-		if (_1 && string.IsNullOrEmpty(_1))
+		if (p2 && string.IsNullOrEmpty(p1))
 		{
-			_1 = "None";
+			p1 = "None";
 		}
-		return (T)Enum.Parse(typeof(T), _1);
+		return (T)Enum.Parse(typeof(T), p1);
 	}
 }

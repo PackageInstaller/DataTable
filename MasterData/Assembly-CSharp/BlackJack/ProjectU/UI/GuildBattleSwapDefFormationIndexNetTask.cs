@@ -9,10 +9,10 @@ public class GuildBattleSwapDefFormationIndexNetTask : NetWorkTaskBase
 
 	private int m_toIndex;
 
-	public GuildBattleSwapDefFormationIndexNetTask(int _1, int _1)
+	public GuildBattleSwapDefFormationIndexNetTask(int p1, int p2)
 	{
-		m_fromIndex = _1;
-		m_toIndex = _1;
+		m_fromIndex = p1;
+		m_toIndex = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -43,9 +43,9 @@ public class GuildBattleSwapDefFormationIndexNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	private void OnNetTaskAck(int _1, int _1, int _1)
+	private void OnNetTaskAck(int p1, int p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 }

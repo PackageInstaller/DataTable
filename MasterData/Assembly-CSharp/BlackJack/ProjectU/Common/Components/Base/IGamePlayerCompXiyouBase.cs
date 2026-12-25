@@ -2,37 +2,37 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompXiyouBase : IGamePlayerComp, IGamePlayerXiyouBase, IXiyouGameEnv
 {
-	void _0024yqe(int _1);
+	void _0024nRe(int p1);
 
-	void _0024mQe();
+	void _0024bse();
 
-	bool _0024MQe(int _1, int _1, out int _1);
+	bool _0024Bse(int p1, int p2, out int p3);
 
-	void _0024nQe();
+	void _0024cse();
 
-	void _0024NQe();
+	void _0024Cse();
 
-	void _0024oQe();
+	void _0024dse();
 
-	void _0024OQe(int _1);
+	void _0024Dse(int p1);
 
-	void _0024pQe();
+	void _0024ese();
 
-	void _0024PQe(int _1);
+	void _0024Ese(int p1);
 
-	void _0024qQe(int _1);
+	void _0024fse(int p1);
 
-	void _0024QQe(int _1, int _1);
+	void _0024Fse(int p1, int p2);
 
-	void _0024rQe(int _1);
+	void _0024gse(int p1);
 
-	void _0024RQe(int _1);
+	void _0024Gse(int p1);
 
-	void _0024sQe();
+	void _0024hse();
 
-	void _0024SQe();
+	void _0024Hse();
 
-	void _0024tQe();
+	void _0024ise();
 
-	void _0024TQe(int _1);
+	void _0024Ise(int p1);
 }

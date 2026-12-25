@@ -11,9 +11,9 @@ public class GuildRandomListReqNetTask : NetWorkTaskBase
 
 	public List<GuildSummaryInfo> guildList { get; private set; }
 
-	public GuildRandomListReqNetTask(int _1)
+	public GuildRandomListReqNetTask(int p1)
 	{
-		m_page = _1;
+		m_page = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,10 +44,10 @@ public class GuildRandomListReqNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildRandomListResult(int _1, List<GuildSummaryInfo> _1)
+	private void OnGuildRandomListResult(int p1, List<GuildSummaryInfo> p2)
 	{
-		Result = _1;
-		guildList = _1;
+		Result = p1;
+		guildList = p2;
 		OnTransactionComplete();
 	}
 }

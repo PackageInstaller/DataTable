@@ -17,32 +17,32 @@ public class PeakArenaPlusBpBannedCharUIController : UIControllerBase
 	[AutoBind("./LevelBGGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_qualityStateCtrl;
 
-	public void FillInfo(int _1)
+	public void FillInfo(int p1)
 	{
-		UIUtility.SetSmallHeadIcon(m_heroImg, null, _1);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-		SetRarity(configDataCharacterInfo.Rarity, _1);
+		UIUtility.SetSmallHeadIcon(m_heroImg, null, p1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
+		SetRarity(configDataCharacterInfo.Rarity, p1);
 		m_heroState.SetToUIStateExtra("Show");
 	}
 
-	private void SetRarity(Rarity _1, int _1)
+	private void SetRarity(Rarity p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case Rarity.Rarity_N:
-			m_qualityStateCtrl.SetToUIStateExtra("N", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("N", p2: true, p3: false);
 			break;
 		case Rarity.Rarity_R:
-			m_qualityStateCtrl.SetToUIStateExtra("R", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("R", p2: true, p3: false);
 			break;
 		case Rarity.Rarity_SR:
-			m_qualityStateCtrl.SetToUIStateExtra("SR", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("SR", p2: true, p3: false);
 			break;
 		case Rarity.Rarity_SSR:
-			m_qualityStateCtrl.SetToUIStateExtra(CharacterUtil.IsURLCollectionChr(_1) ? "LLR" : "SSR", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra(CharacterUtil.IsURLCollectionChr(p2) ? "LLR" : "SSR", p2: true, p3: false);
 			break;
 		default:
-			m_qualityStateCtrl.SetToUIStateExtra("N", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("N", p2: true, p3: false);
 			break;
 		}
 	}

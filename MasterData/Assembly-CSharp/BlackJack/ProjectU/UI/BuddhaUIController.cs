@@ -120,16 +120,16 @@ public class BuddhaUIController : UIControllerBase
 		m_affixCtrl.EventOnLevelBtnClick += OnEventLevelBtnClick;
 	}
 
-	public void SetBelongUITask(UITaskBase _1)
+	public void SetBelongUITask(UITaskBase p1)
 	{
-		m_topCtrl.SetBelongUITask(_1);
+		m_topCtrl.SetBelongUITask(p1);
 	}
 
-	public void UpdatePanelInformation(int _1)
+	public void UpdatePanelInformation(int p1)
 	{
-		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
+		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(p1);
 		m_topCtrl.Show(configDataBuddhaAffixLevelInfo);
-		EquipSeparatorType buddhaCityEquipType = BuddhaUIUtil.GetBuddhaCityEquipType(_1);
+		EquipSeparatorType buddhaCityEquipType = BuddhaUIUtil.GetBuddhaCityEquipType(p1);
 		m_equipButton.SetActiveSafely(buddhaCityEquipType != EquipSeparatorType.EquipSeparatorType_Unknow);
 		m_equipTag.SetActiveSafely(EquipSeparatorWrapper.IsKongfu(buddhaCityEquipType));
 		m_achBtnRedPoint.SetActiveSafely(BuddhaUIUtil.IsActivityAchievementPanelShowRedPoint(configDataBuddhaAffixLevelInfo?.BuddhaId ?? 0));
@@ -148,45 +148,45 @@ public class BuddhaUIController : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowLevel(int _1, int _1)
+	public void ShowLevel(int p1, int p2)
 	{
-		m_buddhaId = _1;
-		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
-		m_parameter.ShowLevel(_1);
+		m_buddhaId = p2;
+		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(p1);
+		m_parameter.ShowLevel(p1);
 		SetUIStateByType(configDataBuddhaAffixLevelInfo.LevelType);
-		UpdatePanelInformation(_1);
-		m_scrollCtrl.CreateScoreItems(_1);
-		m_affixCtrl.ShowLevel(configDataBuddhaAffixLevelInfo.LevelType, _1, configDataBuddhaAffixLevelInfo.Group);
-		m_levelInfoCtrl.ShowLevel(configDataBuddhaAffixLevelInfo.LevelType, _1);
-		UpdateSelectAffixScore(_1, _1: true);
+		UpdatePanelInformation(p1);
+		m_scrollCtrl.CreateScoreItems(p1);
+		m_affixCtrl.ShowLevel(configDataBuddhaAffixLevelInfo.LevelType, p1, configDataBuddhaAffixLevelInfo.Group);
+		m_levelInfoCtrl.ShowLevel(configDataBuddhaAffixLevelInfo.LevelType, p1);
+		UpdateSelectAffixScore(p1, p2: true);
 		Invoke("UpdatePanelUIActive", 0.01f);
 	}
 
-	public void ChallengeLevelChange(int _1)
+	public void ChallengeLevelChange(int p1)
 	{
-		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
-		m_parameter.ShowLevel(_1);
-		m_affixCtrl.ShowLevel(configDataBuddhaAffixLevelInfo.LevelType, _1, configDataBuddhaAffixLevelInfo.Group);
-		m_levelInfoCtrl.ShowLevel(configDataBuddhaAffixLevelInfo.LevelType, _1);
-		m_scrollCtrl.CreateScoreItems(_1);
-		UpdateSelectAffixScore(_1, _1: true);
+		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(p1);
+		m_parameter.ShowLevel(p1);
+		m_affixCtrl.ShowLevel(configDataBuddhaAffixLevelInfo.LevelType, p1, configDataBuddhaAffixLevelInfo.Group);
+		m_levelInfoCtrl.ShowLevel(configDataBuddhaAffixLevelInfo.LevelType, p1);
+		m_scrollCtrl.CreateScoreItems(p1);
+		UpdateSelectAffixScore(p1, p2: true);
 	}
 
-	public void ChangeAffix(int _1, int _1)
+	public void ChangeAffix(int p1, int p2)
 	{
-		bool flag = m_parameter.selectAffixIds.Contains(_1);
-		m_parameter.UpdateSelectAffix(_1);
-		m_levelInfoCtrl.UpdateAffix(_1, _1, !flag);
+		bool flag = m_parameter.selectAffixIds.Contains(p2);
+		m_parameter.UpdateSelectAffix(p2);
+		m_levelInfoCtrl.UpdateAffix(p1, p2, !flag);
 		m_affixCtrl.UpdateAffixState();
-		UpdateSelectAffixScore(_1, _1: false);
+		UpdateSelectAffixScore(p1, p2: false);
 	}
 
-	public void ResetSelectAffix(int _1)
+	public void ResetSelectAffix(int p1)
 	{
 		m_parameter.ResetSelectAffixs();
 		m_affixCtrl.UpdateAffixState();
 		m_levelInfoCtrl.ResetSelectAffixs();
-		UpdateSelectAffixScore(_1, _1: false);
+		UpdateSelectAffixScore(p1, p2: false);
 	}
 
 	public void TestSetTotalCore()
@@ -196,27 +196,27 @@ public class BuddhaUIController : UIControllerBase
 
 	public void TestScrollToEndPoint()
 	{
-		m_scrollCtrl.Scroll2Score(m_parameter.m_scrollToScore, _1: false);
+		m_scrollCtrl.Scroll2Score(m_parameter.m_scrollToScore, p2: false);
 	}
 
-	private void SetUIStateByType(BuddhaLevelType _1)
+	private void SetUIStateByType(BuddhaLevelType p1)
 	{
-		string strState = ((_1 == BuddhaLevelType.BuddhaLevelType_Daily) ? "Daliy" : "Challenge");
-		string text = ((_1 == BuddhaLevelType.BuddhaLevelType_Daily) ? "ChallengeToDaliy" : "DaliyToChallenge");
+		string strState = ((p1 == BuddhaLevelType.BuddhaLevelType_Daily) ? "Daliy" : "Challenge");
+		string p2 = ((p1 == BuddhaLevelType.BuddhaLevelType_Daily) ? "ChallengeToDaliy" : "DaliyToChallenge");
 		m_battleBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(strState);
 		CommonUIStateController component = m_daliyBtn.GetComponent<CommonUIStateController>();
 		CommonUIStateController component2 = m_challengeBtn.GetComponent<CommonUIStateController>();
-		component.SetToUIStateExtra((_1 == BuddhaLevelType.BuddhaLevelType_Daily) ? "Select" : "Unselect");
-		component2.SetToUIStateExtra((_1 == BuddhaLevelType.BuddhaLevelType_Challenge) ? "Select" : "Unselect");
-		m_bgStateCtrl.SetToUIStateExtra(text, _1: false, _1: true, (bool flag) =>
+		component.SetToUIStateExtra((p1 == BuddhaLevelType.BuddhaLevelType_Daily) ? "Select" : "Unselect");
+		component2.SetToUIStateExtra((p1 == BuddhaLevelType.BuddhaLevelType_Challenge) ? "Select" : "Unselect");
+		m_bgStateCtrl.SetToUIStateExtra(p2, p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
 				m_bgStateCtrl.SetToUIStateExtra(strState);
 			}
 		});
-		m_achBtn.SetActiveSafely(_1 == BuddhaLevelType.BuddhaLevelType_Challenge);
-		m_rankBtn.SetActiveSafely(_1 == BuddhaLevelType.BuddhaLevelType_Challenge);
+		m_achBtn.SetActiveSafely(p1 == BuddhaLevelType.BuddhaLevelType_Challenge);
+		m_rankBtn.SetActiveSafely(p1 == BuddhaLevelType.BuddhaLevelType_Challenge);
 	}
 
 	private void UpdatePanelUIActive()
@@ -225,42 +225,42 @@ public class BuddhaUIController : UIControllerBase
 		m_shopBtn.SetActiveSafely(BuddhaUIUtil.HaveStore(m_buddhaId));
 	}
 
-	private void UpdateSelectAffixScore(int _1, bool _1)
+	private void UpdateSelectAffixScore(int p1, bool p2)
 	{
-		int affixListScore = BuddhaUIUtil.GetAffixListScore(_1, m_parameter.SelectEnemyAffixIds);
-		m_parameter.UpdateSelectAffixScore(affixListScore, _1);
-		m_scrollCtrl.Scroll2Score(m_parameter.selectScore, _1);
+		int affixListScore = BuddhaUIUtil.GetAffixListScore(p1, m_parameter.SelectEnemyAffixIds);
+		m_parameter.UpdateSelectAffixScore(affixListScore, p2);
+		m_scrollCtrl.Scroll2Score(m_parameter.selectScore, p2);
 		m_levelInfoCtrl.UpdateAffixScore(m_parameter.selectScore);
 		ChangeBattleAssitByScore(m_parameter.selectScore);
 	}
 
-	private void OnEventOpenItemGetPathTask(ItemType _1, int _1)
+	private void OnEventOpenItemGetPathTask(ItemType p1, int p2)
 	{
 		if (EventOnOpenItemGetPathTask != null)
 		{
-			EventOnOpenItemGetPathTask(_1, _1);
+			EventOnOpenItemGetPathTask(p1, p2);
 		}
 	}
 
-	private void OnEventAffixItemClick(int _1, int _1)
+	private void OnEventAffixItemClick(int p1, int p2)
 	{
 		if (EventOnAffixItemClick != null)
 		{
-			EventOnAffixItemClick(_1, _1);
+			EventOnAffixItemClick(p1, p2);
 		}
 	}
 
-	private void OnEventLevelBtnClick(ConfigDataBuddhaAffixLevelInfo _1)
+	private void OnEventLevelBtnClick(ConfigDataBuddhaAffixLevelInfo p1)
 	{
 		if (EventOnSelectChallengeLevel != null)
 		{
-			EventOnSelectChallengeLevel(_1.ID);
+			EventOnSelectChallengeLevel(p1.ID);
 		}
 	}
 
-	private void ChangeBattleAssitByScore(int _1)
+	private void ChangeBattleAssitByScore(int p1)
 	{
-		int num = _1 - 1;
+		int num = p1 - 1;
 		RepeatedField<int> difficultyScoreBattleAssistIds = m_parameter.m_curLevelInfo.DifficultyScoreBattleAssistIds;
 		int num2 = 0;
 		if (difficultyScoreBattleAssistIds.Count > 0 && difficultyScoreBattleAssistIds.Count > num && num >= 0)
@@ -270,7 +270,7 @@ public class BuddhaUIController : UIControllerBase
 		((null != m_enemyAssitDescTxt) ? m_enemyAssitDescTxt.transform.parent : null).SetActiveSafely(num2 > 0);
 		if (num2 > 0)
 		{
-			string input = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(num2).AssistDescStrKey);
+			string input = ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(num2).AssistDescStrKey);
 			string pattern = "[+-]?\\d+%?";
 			string text = Regex.Replace(input, pattern, "<color=#D24E4DFF>$0</color>");
 			if (null != m_enemyAssitDescTxt)

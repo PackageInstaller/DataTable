@@ -63,15 +63,15 @@ public sealed class CharacterAssistInfoUIController : UIControllerBase
 
 	public event Action EventOnClose;
 
-	public UIProcess CreateShowPanelState(bool _1 = true)
+	public UIProcess CreateShowPanelState(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Open" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Open" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		UpdateHeadList(_1);
+		UpdateHeadList(p1);
 		UpdateAssistInfo();
 	}
 
@@ -80,7 +80,7 @@ public sealed class CharacterAssistInfoUIController : UIControllerBase
 		m_curCharItem = null;
 	}
 
-	private void UpdateHeadList(int _1 = 0)
+	private void UpdateHeadList(int p1 = 0)
 	{
 		m_charItemPool.Deactive();
 		m_assistInfos.Clear();
@@ -92,16 +92,16 @@ public sealed class CharacterAssistInfoUIController : UIControllerBase
 			}
 		}
 		m_assistInfos.Sort(SortItems);
-		int num = _1;
+		int num = p1;
 		if (num == 0)
 		{
 			num = ((m_curCharItem != null) ? m_curCharItem.ConfAssist.EyeCharacter : m_assistInfos.get_Item(0).EyeCharacter);
 		}
 		foreach (ConfigDataBattleAssistInfo assistInfo in m_assistInfos)
 		{
-			bool _2 = false;
-			CharacterAssistCharItemUIController characterAssistCharItemUIController = m_charItemPool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			CharacterAssistCharItemUIController characterAssistCharItemUIController = m_charItemPool.Allocate(out p2);
+			if (p2)
 			{
 				characterAssistCharItemUIController.EventOnItemClick += CharItemClick;
 			}
@@ -109,20 +109,20 @@ public sealed class CharacterAssistInfoUIController : UIControllerBase
 			if (num == assistInfo.EyeCharacter)
 			{
 				m_curCharItem = characterAssistCharItemUIController;
-				m_curCharItem.SetSelect(_1: true);
+				m_curCharItem.SetSelect(p1: true);
 			}
 			else
 			{
-				characterAssistCharItemUIController.SetSelect(_1: false);
+				characterAssistCharItemUIController.SetSelect(p1: false);
 			}
 		}
 	}
 
-	private bool HasStaticActor(int _1)
+	private bool HasStaticActor(int p1)
 	{
-		foreach (IStaticActor item in m_playerContext.GamePlayer._0024QmD())
+		foreach (IStaticActor item in m_playerContext.GamePlayer._0024SnD())
 		{
-			if (item._0024MIC() == _1)
+			if (item._0024IJC() == p1)
 			{
 				return true;
 			}
@@ -130,26 +130,26 @@ public sealed class CharacterAssistInfoUIController : UIControllerBase
 		return false;
 	}
 
-	private void CharItemClick(CharacterAssistCharItemUIController _1)
+	private void CharItemClick(CharacterAssistCharItemUIController p1)
 	{
-		if (!(m_curCharItem == _1))
+		if (!(m_curCharItem == p1))
 		{
-			m_curCharItem.SetSelect(_1: false);
-			m_curCharItem = _1;
-			m_curCharItem.SetSelect(_1: true);
+			m_curCharItem.SetSelect(p1: false);
+			m_curCharItem = p1;
+			m_curCharItem.SetSelect(p1: true);
 			UpdateAssistInfo();
 		}
 	}
 
-	private int SortItems(ConfigDataBattleAssistInfo _1, ConfigDataBattleAssistInfo _1)
+	private int SortItems(ConfigDataBattleAssistInfo p1, ConfigDataBattleAssistInfo p2)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.EyeCharacter);
-		ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.EyeCharacter);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.EyeCharacter);
+		ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2.EyeCharacter);
 		int rarity = (int)configDataCharacterInfo.Rarity;
 		Rarity rarity2 = configDataCharacterInfo2.Rarity;
 		int num = 0;
 		int num2 = (int)(rarity2 - rarity);
-		int result = _1.ID - _1.ID;
+		int result = p1.ID - p2.ID;
 		if (num2 != 0)
 		{
 			return num2;
@@ -157,7 +157,7 @@ public sealed class CharacterAssistInfoUIController : UIControllerBase
 		return result;
 	}
 
-	public void ResetToTop(int _1 = 0)
+	public void ResetToTop(int p1 = 0)
 	{
 		m_heroScrollRect.normalizedPosition = Vector2.one;
 	}
@@ -166,10 +166,10 @@ public sealed class CharacterAssistInfoUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_charItemPool.Setup(m_headItem.gameObject, m_content);
-		m_headItem.SetActiveSafely(_1: false);
+		m_headItem.SetActiveSafely(p2: false);
 		m_quitBtn.onClick.AddListener(OnQuitCb);
 		m_assistCondPool.Setup(m_conditionItem1.gameObject, m_heroGroup);
-		m_conditionItem1.SetActiveSafely(_1: false);
+		m_conditionItem1.SetActiveSafely(p2: false);
 	}
 
 	private void OnQuitCb()
@@ -188,10 +188,10 @@ public sealed class CharacterAssistInfoUIController : UIControllerBase
 		{
 			m_iconImage.sprite = AssetUtility.GetSprite(confAssist.Icon);
 		}
-		m_nameText.text = ConfigDataUtils._0024MGb(confAssist.SceneNameStrKey);
-		m_assistDescText.text = ConfigDataUtils._0024MGb(confAssist.AssistDescStrKey);
-		bool  = false;
-		BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController = m_assistCondPool.Allocate(out );
+		m_nameText.text = ConfigDataUtils._0024Shb(confAssist.SceneNameStrKey);
+		m_assistDescText.text = ConfigDataUtils._0024Shb(confAssist.AssistDescStrKey);
+		bool p = false;
+		BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController = m_assistCondPool.Allocate(out p);
 		battleAssistConditionBaseItemUIController.UpdateInfo(confAssist.EyeCharacter);
 		Button btn = battleAssistConditionBaseItemUIController.gameObject.GetOrAddComponent<Button>();
 		btn.onClick.RemoveAllListeners();
@@ -209,7 +209,7 @@ public sealed class CharacterAssistInfoUIController : UIControllerBase
 			ConfigDataBattleAssistActiveCondInfo activeCondInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondInfo(activeCond);
 			if (activeCondInfo != null)
 			{
-				battleAssistConditionBaseItemUIController = m_assistCondPool.Allocate(out );
+				battleAssistConditionBaseItemUIController = m_assistCondPool.Allocate(out p);
 				battleAssistConditionBaseItemUIController.UpdateInfo(activeCondInfo);
 				Button orAddComponent = battleAssistConditionBaseItemUIController.gameObject.GetOrAddComponent<Button>();
 				orAddComponent.onClick.RemoveAllListeners();

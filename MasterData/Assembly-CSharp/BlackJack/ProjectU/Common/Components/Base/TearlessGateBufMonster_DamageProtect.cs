@@ -4,24 +4,24 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateBufMonster_DamageProtect : TearlessGateBufBase
 {
-	public TearlessGateBufMonster_DamageProtect(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	public TearlessGateBufMonster_DamageProtect(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public bool _0024JMc(TearlessGateDamageInfo _1, TearlessGateMonster _1)
+	public bool _0024Xnc(TearlessGateDamageInfo p1, TearlessGateMonster p2)
 	{
-		if (!_0024epe())
+		if (!_0024tqe())
 		{
 			return false;
 		}
-		_1.Damage = Math.Min(_1.Damage, _0024kMc());
-		_1._0024ymb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_TriggerDamageProtect);
-		_0024AMc();
+		p1.Damage = Math.Min(p1.Damage, _0024ync());
+		p1._0024enb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_TriggerDamageProtect);
+		_0024Onc();
 		return true;
 	}
 
-	private int _0024kMc()
+	private int _0024ync()
 	{
 		return Config.P1;
 	}

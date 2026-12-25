@@ -20,44 +20,44 @@ public sealed class BattleResourceRequest
 
 	public string Key => GetKey(Path, AssetType);
 
-	public BattleResourceRequest(string _1, Type _1, BattleResourcePriority _1, BattleResourceScope _1, BattleResourceWarmupType _1, string _1)
+	public BattleResourceRequest(string p1, Type p2, BattleResourcePriority p3, BattleResourceScope p4, BattleResourceWarmupType p5, string p6)
 	{
-		Path = _1;
-		AssetType = _1;
-		Priority = _1;
-		Scope = _1;
-		WarmupType = _1;
-		AddSource(_1);
+		Path = p1;
+		AssetType = p2;
+		Priority = p3;
+		Scope = p4;
+		WarmupType = p5;
+		AddSource(p6);
 	}
 
-	public bool Merge(BattleResourcePriority _1, BattleResourceWarmupType _1, string _1)
+	public bool Merge(BattleResourcePriority p1, BattleResourceWarmupType p2, string p3)
 	{
 		bool flag = false;
-		if (_1 < Priority)
+		if (p1 < Priority)
 		{
-			Priority = _1;
+			Priority = p1;
 			flag = true;
 		}
-		if (_1 > WarmupType)
+		if (p2 > WarmupType)
 		{
-			WarmupType = _1;
+			WarmupType = p2;
 			flag = true;
 		}
-		return AddSource(_1) | flag;
+		return AddSource(p3) | flag;
 	}
 
-	public static string GetKey(string _1, Type _1)
+	public static string GetKey(string p1, Type p2)
 	{
-		return _1 + "|" + ((_1 == null) ? typeof(UnityEngine.Object).FullName : _1.FullName);
+		return p1 + "|" + ((p2 == null) ? typeof(UnityEngine.Object).FullName : p2.FullName);
 	}
 
-	private bool AddSource(string _1)
+	private bool AddSource(string p1)
 	{
-		if (string.IsNullOrEmpty(_1) || Sources.Contains(_1))
+		if (string.IsNullOrEmpty(p1) || Sources.Contains(p1))
 		{
 			return false;
 		}
-		Sources.Add(_1);
+		Sources.Add(p1);
 		return true;
 	}
 }

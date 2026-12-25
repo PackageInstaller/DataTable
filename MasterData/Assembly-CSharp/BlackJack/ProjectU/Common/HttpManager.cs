@@ -7,32 +7,32 @@ namespace BlackJack.ProjectU.Common;
 
 public class HttpManager : MonoSingleton<HttpManager>
 {
-	private List<HttpRequest> _0024MXA = new List<HttpRequest>();
+	private List<HttpRequest> _0024iyA = new List<HttpRequest>();
 
-	public HttpRequest _0024qob(string _1, int _1 = 5, bool _1 = false)
+	public HttpRequest _0024wOb(string p1, int p2 = 5, bool p3 = false)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			Debug.LogError("Url can't be null!!");
 			return null;
 		}
 		HttpRequest httpRequest = new HttpRequest();
-		httpRequest._0024Rob(HttpRequest.RequestType.TEXT_GET, _1 ? CommonUtility.Url(_1) : _1, _1);
-		_0024MXA.Add(httpRequest);
+		httpRequest._0024XOb(HttpRequest.RequestType.TEXT_GET, p3 ? CommonUtility.Url(p1) : p1, p2);
+		_0024iyA.Add(httpRequest);
 		return httpRequest;
 	}
 
-	public void _0024Qob(HttpRequest _1)
+	public void _0024WOb(HttpRequest p1)
 	{
-		_0024MXA.Remove(_1);
+		_0024iyA.Remove(p1);
 	}
 
-	public void _0024rob(HttpRequest _1, Action<UnityWebRequest> _1, Action<UnityWebRequest> _1 = null)
+	public void _0024xOb(HttpRequest p1, Action<UnityWebRequest> p2, Action<UnityWebRequest> p3 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Debug.Log("[HttpManager]SendRequest:" + _1.mWebRequest.url);
-			StartCoroutine(_1._0024sob(_1, _1));
+			Debug.Log("[HttpManager]SendRequest:" + p1.mWebRequest.url);
+			StartCoroutine(p1._0024yOb(p2, p3));
 		}
 	}
 }

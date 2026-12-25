@@ -105,15 +105,15 @@ public sealed class ConfigDataMountainPrayEventInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMountainPrayEventInfo(ConfigDataMountainPrayEventInfo _1)
+	public ConfigDataMountainPrayEventInfo(ConfigDataMountainPrayEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Buffs_ = _1.Buffs_.Clone();
-		Weight_ = _1.Weight_;
-		Group_ = _1.Group_;
-		ModelId_ = _1.ModelId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Buffs_ = p1.Buffs_.Clone();
+		Weight_ = p1.Weight_;
+		Group_ = p1.Group_;
+		ModelId_ = p1.ModelId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ConfigDataMountainPrayEventInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMountainPrayEventInfo);
+		return Equals(p1 as ConfigDataMountainPrayEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMountainPrayEventInfo _1)
+	public bool Equals(ConfigDataMountainPrayEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Buffs_.Equals(_1.Buffs_))
+		if (!Buffs_.Equals(p1.Buffs_))
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		if (ModelId != _1.ModelId)
+		if (ModelId != p1.ModelId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ConfigDataMountainPrayEventInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Buffs_.WriteTo(_1, _repeated_Buffs_codec);
+		Buffs_.WriteTo(p1, _repeated_Buffs_codec);
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Weight);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Group);
 		}
 		if (ModelId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ModelId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ModelId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,20 +255,20 @@ public sealed class ConfigDataMountainPrayEventInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMountainPrayEventInfo _1)
+	public void MergeFrom(ConfigDataMountainPrayEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Buffs_ == CommonFields.DefaultMountainBuffWithWeights)
 		{
 			Buffs_ = CommonFields.TempMountainBuffWithWeights;
-			Buffs_.Add(_1.Buffs_);
+			Buffs_.Add(p1.Buffs_);
 			if (Buffs_.Count != 0)
 			{
 				CommonFields.TempMountainBuffWithWeights = new RepeatedField<MountainBuffWithWeight>();
@@ -280,42 +280,42 @@ public sealed class ConfigDataMountainPrayEventInfo : IMessage<ConfigDataMountai
 		}
 		else
 		{
-			Buffs_.Add(_1.Buffs_);
+			Buffs_.Add(p1.Buffs_);
 		}
-		if (_1.Weight != 0)
+		if (p1.Weight != 0)
 		{
-			Weight = _1.Weight;
+			Weight = p1.Weight;
 		}
-		if (_1.Group != 0)
+		if (p1.Group != 0)
 		{
-			Group = _1.Group;
+			Group = p1.Group;
 		}
-		if (_1.ModelId != 0)
+		if (p1.ModelId != 0)
 		{
-			ModelId = _1.ModelId;
+			ModelId = p1.ModelId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (Buffs_ == CommonFields.DefaultMountainBuffWithWeights)
 				{
 					Buffs_ = CommonFields.TempMountainBuffWithWeights;
-					Buffs_.AddEntriesFrom(_1, _repeated_Buffs_codec);
+					Buffs_.AddEntriesFrom(p1, _repeated_Buffs_codec);
 					if (Buffs_.Count != 0)
 					{
 						CommonFields.TempMountainBuffWithWeights = new RepeatedField<MountainBuffWithWeight>();
@@ -327,17 +327,17 @@ public sealed class ConfigDataMountainPrayEventInfo : IMessage<ConfigDataMountai
 				}
 				else
 				{
-					Buffs_.AddEntriesFrom(_1, _repeated_Buffs_codec);
+					Buffs_.AddEntriesFrom(p1, _repeated_Buffs_codec);
 				}
 				break;
 			case 32u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			case 40u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			case 48u:
-				ModelId = _1.ReadInt32();
+				ModelId = p1.ReadInt32();
 				break;
 			}
 		}

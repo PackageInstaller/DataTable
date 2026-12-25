@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FatigueDamageUITask(string _1) : UITask(typeof(FatigueDamageUITask).Name)
+public class FatigueDamageUITask(string p1) : UITask(typeof(FatigueDamageUITask).Name)
 {
 	private Action m_onShowEnd;
 
@@ -41,24 +41,24 @@ public class FatigueDamageUITask(string _1) : UITask(typeof(FatigueDamageUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(Action _1, int _1)
+	public static void StartUITask(Action p1, int p2)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, typeof(FatigueDamageUITask).Name);
-		uIIntentReturnable.SetParam("onShowEnd", _1);
-		uIIntentReturnable.SetParam("damage", _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, true);
+		uIIntentReturnable.SetParam("onShowEnd", p1);
+		uIIntentReturnable.SetParam("damage", p2);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -85,15 +85,15 @@ public class FatigueDamageUITask(string _1) : UITask(typeof(FatigueDamageUITask)
 	protected override void UpdateView()
 	{
 		m_mainCtrl.RefreshUI(m_damage);
-		PlayUIProcess(m_mainCtrl.ShowMainUI(_1: true), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.ShowMainUI(p1: true), p2: true, (UIProcess p1, bool p2) =>
 		{
 			timerId = Singleton<TimerManager>.Instance.Start(2f, OnCloseUI);
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_onShowEnd = uIIntentCustom.GetClassParam<Action>("onShowEnd");
 			m_damage = uIIntentCustom.GetStructParam<int>("damage");
@@ -103,7 +103,7 @@ public class FatigueDamageUITask(string _1) : UITask(typeof(FatigueDamageUITask)
 	private void OnCloseUI()
 	{
 		timerId = 0;
-		PlayUIProcess(m_mainCtrl.ShowMainUI(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.ShowMainUI(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 		});

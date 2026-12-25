@@ -60,7 +60,7 @@ public sealed class ConfigDataSkipMessageInfo : IMessage<ConfigDataSkipMessageIn
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024Shb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string ContentStrKey
@@ -75,7 +75,7 @@ public sealed class ConfigDataSkipMessageInfo : IMessage<ConfigDataSkipMessageIn
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024Shb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSkipMessageInfo()
@@ -83,13 +83,13 @@ public sealed class ConfigDataSkipMessageInfo : IMessage<ConfigDataSkipMessageIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSkipMessageInfo(ConfigDataSkipMessageInfo _1)
+	public ConfigDataSkipMessageInfo(ConfigDataSkipMessageInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TitleStrKey_ = _1.TitleStrKey_;
-		ContentStrKey_ = _1.ContentStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TitleStrKey_ = p1.TitleStrKey_;
+		ContentStrKey_ = p1.ContentStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -99,35 +99,35 @@ public sealed class ConfigDataSkipMessageInfo : IMessage<ConfigDataSkipMessageIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSkipMessageInfo);
+		return Equals(p1 as ConfigDataSkipMessageInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSkipMessageInfo _1)
+	public bool Equals(ConfigDataSkipMessageInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TitleStrKey != _1.TitleStrKey)
+		if (TitleStrKey != p1.TitleStrKey)
 		{
 			return false;
 		}
-		if (ContentStrKey != _1.ContentStrKey)
+		if (ContentStrKey != p1.ContentStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,26 +160,26 @@ public sealed class ConfigDataSkipMessageInfo : IMessage<ConfigDataSkipMessageIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(TitleStrKey);
+			p1.WriteRawTag(26);
+			p1.WriteString(TitleStrKey);
 		}
 		if (ContentStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(ContentStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(ContentStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -207,45 +207,45 @@ public sealed class ConfigDataSkipMessageInfo : IMessage<ConfigDataSkipMessageIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSkipMessageInfo _1)
+	public void MergeFrom(ConfigDataSkipMessageInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.TitleStrKey.Length != 0)
+			if (p1.TitleStrKey.Length != 0)
 			{
-				TitleStrKey = _1.TitleStrKey;
+				TitleStrKey = p1.TitleStrKey;
 			}
-			if (_1.ContentStrKey.Length != 0)
+			if (p1.ContentStrKey.Length != 0)
 			{
-				ContentStrKey = _1.ContentStrKey;
+				ContentStrKey = p1.ContentStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				TitleStrKey = string.Intern(_1.ReadString());
+				TitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				ContentStrKey = string.Intern(_1.ReadString());
+				ContentStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

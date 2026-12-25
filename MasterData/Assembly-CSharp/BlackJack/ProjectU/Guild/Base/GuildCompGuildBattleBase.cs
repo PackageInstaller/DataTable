@@ -82,10 +82,10 @@ public class GuildCompGuildBattleBase : GuildCompBase, IGuildCompGuildBattleBase
 		}
 	}
 
-	protected GuildCompGuildBattleBase(IGuildCompOwner _1, IGuildGuildBattleDataContainerBase _1)
-		: base(_1)
+	protected GuildCompGuildBattleBase(IGuildCompOwner p1, IGuildGuildBattleDataContainerBase p2)
+		: base(p1)
 	{
-		m_dcBase = _1;
+		m_dcBase = p2;
 	}
 
 	public override bool Init()
@@ -94,134 +94,134 @@ public class GuildCompGuildBattleBase : GuildCompBase, IGuildCompGuildBattleBase
 		{
 			return false;
 		}
-		m_compBasicBase = m_owner._0024hcC();
-		m_compMembersBase = m_owner._0024HcC();
-		m_compTeamBase = m_owner._0024McC();
+		m_compBasicBase = m_owner._0024cdC();
+		m_compMembersBase = m_owner._0024CdC();
+		m_compTeamBase = m_owner._0024HdC();
 		return true;
 	}
 
-	public virtual bool CanGuildBattleApply(string _1, bool _1, out int _1)
+	public virtual bool CanGuildBattleApply(string p1, bool p2, out int p3)
 	{
-		_1 = 0;
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
+		p3 = 0;
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024ACC(p1);
 		if (guildMemberInfo == null)
 		{
-			_1 = 6110;
+			p3 = 6110;
 			return false;
 		}
 		if (guildMemberInfo.Title != GuildTitle.Chairman && guildMemberInfo.Title != GuildTitle.ViceChairman)
 		{
-			_1 = 6111;
-			return false;
-		}
-		return true;
-	}
-
-	public virtual bool CanGuildBattleSetAutoApply(string _1, bool _1, out int _1)
-	{
-		_1 = 0;
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
-		if (guildMemberInfo == null)
-		{
-			_1 = 6110;
-			return false;
-		}
-		if (guildMemberInfo.Title != GuildTitle.Chairman && guildMemberInfo.Title != GuildTitle.ViceChairman)
-		{
-			_1 = 6111;
+			p3 = 6111;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024ubC(string _1, out int _1)
+	public virtual bool CanGuildBattleSetAutoApply(string p1, bool p2, out int p3)
 	{
-		_1 = 0;
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
+		p3 = 0;
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024ACC(p1);
 		if (guildMemberInfo == null)
 		{
-			_1 = 6110;
+			p3 = 6110;
 			return false;
 		}
 		if (guildMemberInfo.Title != GuildTitle.Chairman && guildMemberInfo.Title != GuildTitle.ViceChairman)
 		{
-			_1 = 6111;
+			p3 = 6111;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024UbC(string _1, string _1, out int _1)
+	public bool _0024pcC(string p1, out int p2)
 	{
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
+		p2 = 0;
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024ACC(p1);
 		if (guildMemberInfo == null)
 		{
-			_1 = 6110;
+			p2 = 6110;
 			return false;
 		}
 		if (guildMemberInfo.Title != GuildTitle.Chairman && guildMemberInfo.Title != GuildTitle.ViceChairman)
 		{
-			_1 = 6111;
+			p2 = 6111;
 			return false;
 		}
-		GuildMemberInfo guildMemberInfo2 = m_compMembersBase._0024FBC(_1);
+		return true;
+	}
+
+	public bool _0024PcC(string p1, string p2, out int p3)
+	{
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024ACC(p1);
+		if (guildMemberInfo == null)
+		{
+			p3 = 6110;
+			return false;
+		}
+		if (guildMemberInfo.Title != GuildTitle.Chairman && guildMemberInfo.Title != GuildTitle.ViceChairman)
+		{
+			p3 = 6111;
+			return false;
+		}
+		GuildMemberInfo guildMemberInfo2 = m_compMembersBase._0024ACC(p2);
 		if (guildMemberInfo2 == null)
 		{
-			_1 = 6110;
+			p3 = 6110;
 			return false;
 		}
-		if (!_0024DG(guildMemberInfo2, out _1))
+		if (!_0024DG(guildMemberInfo2, out p3))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024vbC(string _1, out int _1)
+	public bool _0024qcC(string p1, out int p2)
 	{
-		_1 = 0;
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
+		p2 = 0;
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024ACC(p1);
 		if (guildMemberInfo == null)
 		{
-			_1 = 6110;
+			p2 = 6110;
 			return false;
 		}
 		if (guildMemberInfo.Title != GuildTitle.Chairman && guildMemberInfo.Title != GuildTitle.ViceChairman)
 		{
-			_1 = 6111;
+			p2 = 6111;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024VbC(string _1, ulong _1, int _1, out int _1)
+	public bool _0024QcC(string p1, ulong p2, int p3, out int p4)
 	{
-		if (_1 == m_compBasicBase._0024wAC())
+		if (p2 == m_compBasicBase._0024rBC())
 		{
-			_1 = 8164;
+			p4 = 8164;
 			return false;
 		}
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024ACC(p1);
 		if (guildMemberInfo == null)
 		{
-			_1 = 6110;
+			p4 = 6110;
 			return false;
 		}
 		if (guildMemberInfo.Title != GuildTitle.Chairman && guildMemberInfo.Title != GuildTitle.ViceChairman)
 		{
-			_1 = 6111;
+			p4 = 6111;
 			return false;
 		}
-		if (_1 != -1 && ConfigDataLoader.Instance.GetConfigDataGuildBattleAttackInstructionInfo(_1) == null)
+		if (p3 != -1 && ConfigDataLoader.Instance.GetConfigDataGuildBattleAttackInstructionInfo(p3) == null)
 		{
-			_1 = -33;
+			p4 = -33;
 			return false;
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	public virtual int _0024wbC()
+	public virtual int _0024rcC()
 	{
 		return 0;
 	}
@@ -242,19 +242,19 @@ public class GuildCompGuildBattleBase : GuildCompBase, IGuildCompGuildBattleBase
 		}
 	}
 
-	protected bool _0024DG(GuildMemberInfo _1, out int _1)
+	protected bool _0024DG(GuildMemberInfo p1, out int p2)
 	{
-		if (_1.IsUrgeAttack)
+		if (p1.IsUrgeAttack)
 		{
-			_1 = 8171;
+			p2 = 8171;
 			return false;
 		}
-		if (_1.IsJoinCurrentStage || _1.GuildBattleStageBattleTimes >= m_compTeamBase._0024RbC())
+		if (p1.IsJoinCurrentStage || p1.GuildBattleStageBattleTimes >= m_compTeamBase._0024McC())
 		{
-			_1 = 8170;
+			p2 = 8170;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 }

@@ -16,9 +16,9 @@ public class BattleResultMoziItemIconUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateCoreView(int _1)
+	public void UpdateCoreView(int p1)
 	{
-		ConfigDataMoziCoreUnit configDataMoziCoreUnit = ConfigDataLoader.Instance.GetConfigDataMoziCoreUnit(_1);
+		ConfigDataMoziCoreUnit configDataMoziCoreUnit = ConfigDataLoader.Instance.GetConfigDataMoziCoreUnit(p1);
 		if (configDataMoziCoreUnit != null)
 		{
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataMoziCoreUnit.Icon);
@@ -30,9 +30,9 @@ public class BattleResultMoziItemIconUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateUnitView(int _1)
+	public void UpdateUnitView(int p1)
 	{
-		ConfigDataMoziSkillUnit configDataMoziSkillUnit = ConfigDataLoader.Instance.GetConfigDataMoziSkillUnit(_1);
+		ConfigDataMoziSkillUnit configDataMoziSkillUnit = ConfigDataLoader.Instance.GetConfigDataMoziSkillUnit(p1);
 		if (configDataMoziSkillUnit != null)
 		{
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataMoziSkillUnit.Icon);

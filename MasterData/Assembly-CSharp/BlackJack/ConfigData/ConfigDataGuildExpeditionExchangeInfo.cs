@@ -78,13 +78,13 @@ public sealed class ConfigDataGuildExpeditionExchangeInfo : IMessage<ConfigDataG
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGuildExpeditionExchangeInfo(ConfigDataGuildExpeditionExchangeInfo _1)
+	public ConfigDataGuildExpeditionExchangeInfo(ConfigDataGuildExpeditionExchangeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ConditionType_ = _1.ConditionType_;
-		ExchangFight_ = _1.ExchangFight_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ConditionType_ = p1.ConditionType_;
+		ExchangFight_ = p1.ExchangFight_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ConfigDataGuildExpeditionExchangeInfo : IMessage<ConfigDataG
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGuildExpeditionExchangeInfo);
+		return Equals(p1 as ConfigDataGuildExpeditionExchangeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGuildExpeditionExchangeInfo _1)
+	public bool Equals(ConfigDataGuildExpeditionExchangeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ConditionType != _1.ConditionType)
+		if (ConditionType != p1.ConditionType)
 		{
 			return false;
 		}
-		if (ExchangFight != _1.ExchangFight)
+		if (ExchangFight != p1.ExchangFight)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ConfigDataGuildExpeditionExchangeInfo : IMessage<ConfigDataG
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ConditionType != GuildExpeditionConditionType.GuildExpeditionConditionType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ConditionType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ConditionType);
 		}
 		if (ExchangFight != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ExchangFight);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ExchangFight);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ConfigDataGuildExpeditionExchangeInfo : IMessage<ConfigDataG
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGuildExpeditionExchangeInfo _1)
+	public void MergeFrom(ConfigDataGuildExpeditionExchangeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ConditionType != GuildExpeditionConditionType.GuildExpeditionConditionType_Unknow)
+			if (p1.ConditionType != GuildExpeditionConditionType.GuildExpeditionConditionType_Unknow)
 			{
-				ConditionType = _1.ConditionType;
+				ConditionType = p1.ConditionType;
 			}
-			if (_1.ExchangFight != 0)
+			if (p1.ExchangFight != 0)
 			{
-				ExchangFight = _1.ExchangFight;
+				ExchangFight = p1.ExchangFight;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ConditionType_ = (GuildExpeditionConditionType)_1.ReadEnum();
+				ConditionType_ = (GuildExpeditionConditionType)p1.ReadEnum();
 				break;
 			case 32u:
-				ExchangFight = _1.ReadInt32();
+				ExchangFight = p1.ReadInt32();
 				break;
 			}
 		}

@@ -22,7 +22,7 @@ public class BattleResultMountain : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_useItemId = GameStaticVar.gamePlayer._0024Kyd().CurBattleUseArtifact;
+		m_useItemId = GameStaticVar.gamePlayer._0024Mzd().CurBattleUseArtifact;
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -43,9 +43,9 @@ public class BattleResultMountain : BattleResultLocal
 		return true;
 	}
 
-	protected virtual void OnNetTaskEnd(Task _1)
+	protected virtual void OnNetTaskEnd(Task p1)
 	{
-		MountainBattleStartNetTask mountainBattleStartNetTask = _1 as MountainBattleStartNetTask;
+		MountainBattleStartNetTask mountainBattleStartNetTask = p1 as MountainBattleStartNetTask;
 		HandleRestartBattleNetTask(mountainBattleStartNetTask.IsNetworkError, mountainBattleStartNetTask.Result);
 	}
 }

@@ -4,7 +4,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CommonRankRewardUITask(string _1) : UITask(typeof(CommonRankRewardUITask).Name)
+public class CommonRankRewardUITask(string p1) : UITask(typeof(CommonRankRewardUITask).Name)
 {
 	private static string ParamKey_GroupId = "GroupId";
 
@@ -37,10 +37,10 @@ public class CommonRankRewardUITask(string _1) : UITask(typeof(CommonRankRewardU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CommonRankRewardUITask StartUITask(int _1)
+	public static CommonRankRewardUITask StartUITask(int p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CommonRankRewardUITask).Name);
-		uIIntentCustom.SetParam(ParamKey_GroupId, _1);
+		uIIntentCustom.SetParam(ParamKey_GroupId, p1);
 		CommonRankRewardUITask obj = UIManager.Instance.StartUITask(uIIntentCustom) as CommonRankRewardUITask;
 		if (obj == null)
 		{
@@ -49,22 +49,22 @@ public class CommonRankRewardUITask(string _1) : UITask(typeof(CommonRankRewardU
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -102,25 +102,25 @@ public class CommonRankRewardUITask(string _1) : UITask(typeof(CommonRankRewardU
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.UpdatePanel(m_groupId);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
 				m_mainCtrl.SetRewardScrollRect();
 			});
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CommonRankRewardUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_groupId = uIIntentCustom.GetStructParam<int>(ParamKey_GroupId);
 		}

@@ -88,14 +88,14 @@ public sealed class RechargeStoreDeliverItemNtf : IMessage<RechargeStoreDeliverI
 	}
 
 	[DebuggerNonUserCode]
-	public RechargeStoreDeliverItemNtf(RechargeStoreDeliverItemNtf _1)
+	public RechargeStoreDeliverItemNtf(RechargeStoreDeliverItemNtf p1)
 		: this()
 	{
-		ItemId_ = _1.ItemId_;
-		RechargeMoneyNum_ = _1.RechargeMoneyNum_;
-		ChangedItems_ = _1.ChangedItems_.Clone();
-		OrderId_ = _1.OrderId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ItemId_ = p1.ItemId_;
+		RechargeMoneyNum_ = p1.RechargeMoneyNum_;
+		ChangedItems_ = p1.ChangedItems_.Clone();
+		OrderId_ = p1.OrderId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class RechargeStoreDeliverItemNtf : IMessage<RechargeStoreDeliverI
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as RechargeStoreDeliverItemNtf);
+		return Equals(p1 as RechargeStoreDeliverItemNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(RechargeStoreDeliverItemNtf _1)
+	public bool Equals(RechargeStoreDeliverItemNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ItemId != _1.ItemId)
+		if (ItemId != p1.ItemId)
 		{
 			return false;
 		}
-		if (RechargeMoneyNum != _1.RechargeMoneyNum)
+		if (RechargeMoneyNum != p1.RechargeMoneyNum)
 		{
 			return false;
 		}
-		if (!ChangedItems_.Equals(_1.ChangedItems_))
+		if (!ChangedItems_.Equals(p1.ChangedItems_))
 		{
 			return false;
 		}
-		if (OrderId != _1.OrderId)
+		if (OrderId != p1.OrderId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class RechargeStoreDeliverItemNtf : IMessage<RechargeStoreDeliverI
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ItemId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ItemId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ItemId);
 		}
 		if (RechargeMoneyNum != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(RechargeMoneyNum);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(RechargeMoneyNum);
 		}
-		ChangedItems_.WriteTo(_1, _repeated_ChangedItems_codec);
+		ChangedItems_.WriteTo(p1, _repeated_ChangedItems_codec);
 		if (OrderId.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(OrderId);
+			p1.WriteRawTag(34);
+			p1.WriteString(OrderId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class RechargeStoreDeliverItemNtf : IMessage<RechargeStoreDeliverI
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(RechargeStoreDeliverItemNtf _1)
+	public void MergeFrom(RechargeStoreDeliverItemNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ItemId != 0)
+			if (p1.ItemId != 0)
 			{
-				ItemId = _1.ItemId;
+				ItemId = p1.ItemId;
 			}
-			if (_1.RechargeMoneyNum != 0)
+			if (p1.RechargeMoneyNum != 0)
 			{
-				RechargeMoneyNum = _1.RechargeMoneyNum;
+				RechargeMoneyNum = p1.RechargeMoneyNum;
 			}
-			ChangedItems_.Add(_1.ChangedItems_);
-			if (_1.OrderId.Length != 0)
+			ChangedItems_.Add(p1.ChangedItems_);
+			if (p1.OrderId.Length != 0)
 			{
-				OrderId = _1.OrderId;
+				OrderId = p1.OrderId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ItemId = _1.ReadInt32();
+				ItemId = p1.ReadInt32();
 				break;
 			case 16u:
-				RechargeMoneyNum = _1.ReadInt32();
+				RechargeMoneyNum = p1.ReadInt32();
 				break;
 			case 26u:
-				ChangedItems_.AddEntriesFrom(_1, _repeated_ChangedItems_codec);
+				ChangedItems_.AddEntriesFrom(p1, _repeated_ChangedItems_codec);
 				break;
 			case 34u:
-				OrderId = _1.ReadString();
+				OrderId = p1.ReadString();
 				break;
 			}
 		}

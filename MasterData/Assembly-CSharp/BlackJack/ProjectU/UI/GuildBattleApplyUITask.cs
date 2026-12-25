@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildBattleApplyUITask(string _1) : UITask(typeof(GuildBattleApplyUITask).Name)
+public class GuildBattleApplyUITask(string p1) : UITask(typeof(GuildBattleApplyUITask).Name)
 {
 	private GuildBattleApplyUIController m_mainCtrl;
 
@@ -38,10 +38,10 @@ public class GuildBattleApplyUITask(string _1) : UITask(typeof(GuildBattleApplyU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlers;
 
-	public static void StartTask(UIIntent _1)
+	public static void StartTask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GuildBattleApplyUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentReturnable);
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(GuildBattleApplyUITask).Name);
+		UIManager.Instance.StartUITask(p2);
 		GetGuildBattleInfoAndUpdate();
 	}
 
@@ -61,23 +61,23 @@ public class GuildBattleApplyUITask(string _1) : UITask(typeof(GuildBattleApplyU
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView();
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Pause();
 		ReturnPrevUITask();
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_GuildBattleApply);
 	}
 
-	private void OnRewardBtnClick(UIControllerBase _1)
+	private void OnRewardBtnClick(UIControllerBase p1)
 	{
 		if (GuildBattleMainUIUtil.IsInGuild())
 		{
@@ -86,45 +86,45 @@ public class GuildBattleApplyUITask(string _1) : UITask(typeof(GuildBattleApplyU
 		}
 	}
 
-	private void OnApplyBtnClick(UIControllerBase _1)
+	private void OnApplyBtnClick(UIControllerBase p1)
 	{
 		if (!GuildBattleMainUIUtil.IsInGuild())
 		{
 			return;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
+		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024oyd() : null);
 		if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && guild != null)
 		{
 			if (!guild.GetGuildBattleEntityStaticInfo().ApplyInfo.IsApply)
 			{
-				SendBattleApplyMessage(_1: true);
+				SendBattleApplyMessage(p1: true);
 			}
 			else
 			{
-				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleApplyCancelHint), OnCancelApplyConfirm, null);
+				MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleApplyCancelHint), OnCancelApplyConfirm, null);
 			}
 		}
 	}
 
 	private void OnCancelApplyConfirm()
 	{
-		SendBattleApplyMessage(_1: false);
+		SendBattleApplyMessage(p1: false);
 	}
 
-	private void SendBattleApplyMessage(bool _1)
+	private void SendBattleApplyMessage(bool p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !GuildBattleMainUIUtil.IsInGuild())
 		{
 			return;
 		}
-		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024mxd().CanGuildBattleApply(projectUPlayerContext.GamePlayer._0024ojD(), _1, out _2))
+		int p2 = 0;
+		if (!projectUPlayerContext.GamePlayer._0024oyd().CanGuildBattleApply(projectUPlayerContext.GamePlayer._0024qkD(), p1, out p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
-		GuildBattleApplyReqNetTask guildBattleApplyReqNetTask = new GuildBattleApplyReqNetTask(_1, GuildBattleMainUIUtil.GetSeverSeasonId());
+		GuildBattleApplyReqNetTask guildBattleApplyReqNetTask = new GuildBattleApplyReqNetTask(p1, GuildBattleMainUIUtil.GetSeverSeasonId());
 		guildBattleApplyReqNetTask.EventOnStop += (Task task) =>
 		{
 			GuildBattleApplyReqNetTask guildBattleApplyReqNetTask2 = task as GuildBattleApplyReqNetTask;
@@ -147,21 +147,21 @@ public class GuildBattleApplyUITask(string _1) : UITask(typeof(GuildBattleApplyU
 		guildBattleApplyReqNetTask.Start();
 	}
 
-	private void OnAutoApplyValueChange(UIControllerBase _1, bool _1)
+	private void OnAutoApplyValueChange(UIControllerBase p1, bool p2)
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !GuildBattleMainUIUtil.IsInGuild() || _1 == projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo().ApplyInfo.IsAutoApply)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !GuildBattleMainUIUtil.IsInGuild() || p2 == projectUPlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityStaticInfo().ApplyInfo.IsAutoApply)
 		{
 			return;
 		}
-		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024mxd().CanGuildBattleSetAutoApply(projectUPlayerContext.GamePlayer._0024ojD(), _1, out _2))
+		int p3 = 0;
+		if (!projectUPlayerContext.GamePlayer._0024oyd().CanGuildBattleSetAutoApply(projectUPlayerContext.GamePlayer._0024qkD(), p2, out p3))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 			return;
 		}
-		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo();
+		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = projectUPlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityStaticInfo();
 		bool isApply = guildBattleEntityStaticInfo.ApplyInfo.IsApply;
-		GuildBattleApplyAutoReqNetTask guildBattleApplyAutoReqNetTask = new GuildBattleApplyAutoReqNetTask(_1, GuildBattleMainUIUtil.GetSeverSeasonId());
+		GuildBattleApplyAutoReqNetTask guildBattleApplyAutoReqNetTask = new GuildBattleApplyAutoReqNetTask(p2, GuildBattleMainUIUtil.GetSeverSeasonId());
 		guildBattleApplyAutoReqNetTask.EventOnStop += (Task task) =>
 		{
 			GuildBattleApplyAutoReqNetTask guildBattleApplyAutoReqNetTask2 = task as GuildBattleApplyAutoReqNetTask;
@@ -185,9 +185,9 @@ public class GuildBattleApplyUITask(string _1) : UITask(typeof(GuildBattleApplyU
 
 	private void ApplySuccessAndTryGetGuildBattleInfo()
 	{
-		if (GuildBattleMainUIUtil.IsInGuild(_1: false) && GuildBattleMainUIUtil.GetSeverSeasonId() <= 0)
+		if (GuildBattleMainUIUtil.IsInGuild(p1: false) && GuildBattleMainUIUtil.GetSeverSeasonId() <= 0)
 		{
-			GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null)?.GetGuildBattleEntityStaticInfo();
+			GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oyd() : null)?.GetGuildBattleEntityStaticInfo();
 			if (guildBattleEntityStaticInfo != null && (guildBattleEntityStaticInfo.ApplyInfo.IsApply || guildBattleEntityStaticInfo.ApplyInfo.IsAutoApply))
 			{
 				GuildBattleMainUIUtil.SendGetGuildBattleInfoReq(null);
@@ -197,13 +197,13 @@ public class GuildBattleApplyUITask(string _1) : UITask(typeof(GuildBattleApplyU
 
 	private static void GetGuildBattleInfoAndUpdate()
 	{
-		if (!GuildBattleMainUIUtil.IsInGuild(_1: false))
+		if (!GuildBattleMainUIUtil.IsInGuild(p1: false))
 		{
 			return;
 		}
-		GuildBattleMainUIUtil.SendGetGuildBattleInfoReq((bool flag) =>
+		GuildBattleMainUIUtil.SendGetGuildBattleInfoReq((bool p1) =>
 		{
-			if (flag && UIManager.Instance.FindUITaskWithName(typeof(GuildBattleApplyUITask).Name) is GuildBattleApplyUITask { State: TaskState.Running } guildBattleApplyUITask)
+			if (p1 && UIManager.Instance.FindUITaskWithName(typeof(GuildBattleApplyUITask).Name) is GuildBattleApplyUITask { State: TaskState.Running } guildBattleApplyUITask)
 			{
 				guildBattleApplyUITask.StartUpdatePipeLine();
 			}

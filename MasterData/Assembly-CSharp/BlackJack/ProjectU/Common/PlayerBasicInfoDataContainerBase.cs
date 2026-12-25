@@ -8,821 +8,821 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class PlayerBasicInfoDataContainerBase : IPlayerBasicInfoDataContainerBase
 {
-	private PlayerBasicInfoDataSectionBase _0024gbb;
+	private PlayerBasicInfoDataSectionBase _0024DBb;
 
-	public virtual void _0024lrd(PlayerBasicInfoDataSectionBase _1)
+	public virtual void _0024nsd(PlayerBasicInfoDataSectionBase p1)
 	{
-		_0024gbb = _1;
+		_0024DBb = p1;
 	}
 
-	public string _0024Lrd()
+	public string _0024Nsd()
 	{
-		return _0024gbb.m_playerBasicInfo.PlatformId;
+		return _0024DBb.m_playerBasicInfo.PlatformId;
 	}
 
-	public string _0024mrd()
+	public string _0024osd()
 	{
-		return _0024gbb.m_playerBasicInfo.PlayerName;
+		return _0024DBb.m_playerBasicInfo.PlayerName;
 	}
 
-	public int _0024Mrd()
+	public int _0024Osd()
 	{
-		return _0024gbb.m_playerBasicInfo.Gender;
+		return _0024DBb.m_playerBasicInfo.Gender;
 	}
 
-	public void _0024nrd(string _1)
+	public void _0024psd(string p1)
 	{
-		_0024gbb.m_playerBasicInfo.PlayerName = _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.PlayerName = p1;
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024Nrd(DateTime _1)
+	public void _0024Psd(DateTime p1)
 	{
-		_0024gbb.m_playerBasicInfo.BanNameChangeEndTime = _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.BanNameChangeEndTime = p1;
+		_0024DBb._0024wHd();
 	}
 
-	public bool _0024ord(DateTime _1)
+	public bool _0024qsd(DateTime p1)
 	{
-		return _0024gbb.m_playerBasicInfo.BanNameChangeEndTime < _1;
+		return _0024DBb.m_playerBasicInfo.BanNameChangeEndTime < p1;
 	}
 
-	public void _0024Ord(bool _1)
+	public void _0024Qsd(bool p1)
 	{
-		_0024gbb.m_playerBasicInfo.HasGuideChangeName = _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.HasGuideChangeName = p1;
+		_0024DBb._0024wHd();
 	}
 
-	public bool _0024prd()
+	public bool _0024rsd()
 	{
-		return _0024gbb.m_playerBasicInfo.HasGuideChangeName;
+		return _0024DBb.m_playerBasicInfo.HasGuideChangeName;
 	}
 
-	public DateTime _0024Prd()
+	public DateTime _0024Rsd()
 	{
-		return _0024gbb.m_playerBasicInfo.CreateTime;
+		return _0024DBb.m_playerBasicInfo.CreateTime;
 	}
 
-	public void _0024qrd(DateTime _1)
+	public void _0024ssd(DateTime p1)
 	{
-		_0024gbb.m_playerBasicInfo.CreateTime = _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.CreateTime = p1;
+		_0024DBb._0024wHd();
 	}
 
-	public DateTime _0024Qrd()
+	public DateTime _0024Ssd()
 	{
-		return _0024gbb.m_playerBasicInfo.BackFlowTime;
+		return _0024DBb.m_playerBasicInfo.BackFlowTime;
 	}
 
-	public void _0024rrd(DateTime _1)
+	public void _0024tsd(DateTime p1)
 	{
-		_0024gbb.m_playerBasicInfo.BackFlowTime = _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.BackFlowTime = p1;
+		_0024DBb._0024wHd();
 	}
 
-	public int _0024Rrd()
+	public int _0024Tsd()
 	{
-		return _0024gbb.m_playerBasicInfo.Level;
+		return _0024DBb.m_playerBasicInfo.Level;
 	}
 
-	public int _0024srd()
+	public int _0024usd()
 	{
-		return _0024gbb.m_playerBasicInfo.Exp;
+		return _0024DBb.m_playerBasicInfo.Exp;
 	}
 
-	public void _0024Srd(int _1)
+	public void _0024Usd(int p1)
 	{
-		_0024gbb.m_playerBasicInfo.Level = _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.Level = p1;
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024trd(int _1)
+	public void _0024vsd(int p1)
 	{
-		_0024gbb.m_playerBasicInfo.Exp = _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.Exp = p1;
+		_0024DBb._0024wHd();
 	}
 
-	public IEnumerable<int> _0024Trd()
+	public IEnumerable<int> _0024Vsd()
 	{
-		return _0024gbb.m_playerBasicInfo.UnLockedHeadFrameIds;
+		return _0024DBb.m_playerBasicInfo.UnLockedHeadFrameIds;
 	}
 
-	public bool _0024urd(int _1)
+	public bool _0024wsd(int p1)
 	{
-		return _0024gbb.m_playerBasicInfo.UnLockedHeadFrameIds.Contains(_1);
+		return _0024DBb.m_playerBasicInfo.UnLockedHeadFrameIds.Contains(p1);
 	}
 
-	public void _0024Urd(int _1)
+	public void _0024Wsd(int p1)
 	{
-		_0024gbb.m_playerBasicInfo.UnLockedHeadFrameIds.Add(_1);
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.UnLockedHeadFrameIds.Add(p1);
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024vrd(int _1)
+	public void _0024xsd(int p1)
 	{
-		if (_0024gbb.m_playerBasicInfo.UnLockedHeadFrameIds.Contains(_1))
+		if (_0024DBb.m_playerBasicInfo.UnLockedHeadFrameIds.Contains(p1))
 		{
-			_0024gbb.m_playerBasicInfo.UnLockedHeadFrameIds.Remove(_1);
-			_0024gbb._0024uGd();
+			_0024DBb.m_playerBasicInfo.UnLockedHeadFrameIds.Remove(p1);
+			_0024DBb._0024wHd();
 		}
 	}
 
-	public IEnumerable<int> _0024Vrd()
+	public IEnumerable<int> _0024Xsd()
 	{
-		return _0024gbb.m_playerBasicInfo.UnlockedHeadIconIds;
+		return _0024DBb.m_playerBasicInfo.UnlockedHeadIconIds;
 	}
 
-	public bool _0024wrd(int _1)
+	public bool _0024ysd(int p1)
 	{
-		return _0024gbb.m_playerBasicInfo.UnlockedHeadIconIds.Contains(_1);
+		return _0024DBb.m_playerBasicInfo.UnlockedHeadIconIds.Contains(p1);
 	}
 
-	public void _0024Wrd(int _1)
+	public void _0024Ysd(int p1)
 	{
-		if (!_0024wrd(_1))
+		if (!_0024ysd(p1))
 		{
-			_0024gbb.m_playerBasicInfo.UnlockedHeadIconIds.Add(_1);
-			_0024gbb._0024uGd();
+			_0024DBb.m_playerBasicInfo.UnlockedHeadIconIds.Add(p1);
+			_0024DBb._0024wHd();
 		}
 	}
 
-	public long _0024xrd()
+	public long _0024zsd()
 	{
-		return _0024gbb.m_playerBasicInfo.HeadIcon;
+		return _0024DBb.m_playerBasicInfo.HeadIcon;
 	}
 
-	public int _0024Xrd()
+	public int _0024Zsd()
 	{
-		return HeadIconTools.GetHeadPortrait(_0024gbb.m_playerBasicInfo.HeadIcon);
+		return HeadIconTools.GetHeadPortrait(_0024DBb.m_playerBasicInfo.HeadIcon);
 	}
 
-	public void _0024yrd(int _1)
+	public void _0024aSd(int p1)
 	{
-		HeadIconTools.SetHeadPortrait(ref _0024gbb.m_playerBasicInfo.HeadIcon, _1);
-		_0024gbb._0024uGd();
+		HeadIconTools.SetHeadPortrait(ref _0024DBb.m_playerBasicInfo.HeadIcon, p1);
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024Yrd(int _1)
+	public void _0024ASd(int p1)
 	{
-		HeadIconTools.SetHeadPortrait(ref _0024gbb.m_playerBasicInfo.HeadBattleShow, _1);
-		_0024gbb._0024uGd();
+		HeadIconTools.SetHeadPortrait(ref _0024DBb.m_playerBasicInfo.HeadBattleShow, p1);
+		_0024DBb._0024wHd();
 	}
 
-	public int _0024zrd()
+	public int _0024bSd()
 	{
-		return HeadIconTools.GetHeadPortrait(_0024gbb.m_playerBasicInfo.HeadBattleShow);
+		return HeadIconTools.GetHeadPortrait(_0024DBb.m_playerBasicInfo.HeadBattleShow);
 	}
 
-	public void _0024Zrd(int _1)
+	public void _0024BSd(int p1)
 	{
-		HeadIconTools.SetCharSkin(ref _0024gbb.m_playerBasicInfo.HeadBattleShow, _1);
-		_0024gbb._0024uGd();
+		HeadIconTools.SetCharSkin(ref _0024DBb.m_playerBasicInfo.HeadBattleShow, p1);
+		_0024DBb._0024wHd();
 	}
 
-	public int _0024aRd()
+	public int _0024cSd()
 	{
-		return HeadIconTools.GetCharSkin(_0024gbb.m_playerBasicInfo.HeadBattleShow);
+		return HeadIconTools.GetCharSkin(_0024DBb.m_playerBasicInfo.HeadBattleShow);
 	}
 
-	public long _0024ARd()
+	public long _0024CSd()
 	{
-		return _0024gbb.m_playerBasicInfo.HeadBattleShow;
+		return _0024DBb.m_playerBasicInfo.HeadBattleShow;
 	}
 
-	public int _0024bRd()
+	public int _0024dSd()
 	{
-		return HeadIconTools.GetCharSkin(_0024gbb.m_playerBasicInfo.HeadIcon);
+		return HeadIconTools.GetCharSkin(_0024DBb.m_playerBasicInfo.HeadIcon);
 	}
 
-	public void _0024BRd(int _1)
+	public void _0024DSd(int p1)
 	{
-		HeadIconTools.SetCharRarity(ref _0024gbb.m_playerBasicInfo.HeadIcon, _1);
-		_0024gbb._0024uGd();
+		HeadIconTools.SetCharRarity(ref _0024DBb.m_playerBasicInfo.HeadIcon, p1);
+		_0024DBb._0024wHd();
 	}
 
-	public int _0024cRd()
+	public int _0024eSd()
 	{
-		return HeadIconTools.GetCharRarity(_0024gbb.m_playerBasicInfo.HeadIcon);
+		return HeadIconTools.GetCharRarity(_0024DBb.m_playerBasicInfo.HeadIcon);
 	}
 
-	public void _0024CRd(int _1)
+	public void _0024ESd(int p1)
 	{
-		HeadIconTools.SetCharSkin(ref _0024gbb.m_playerBasicInfo.HeadIcon, _1);
-		_0024gbb._0024uGd();
+		HeadIconTools.SetCharSkin(ref _0024DBb.m_playerBasicInfo.HeadIcon, p1);
+		_0024DBb._0024wHd();
 	}
 
-	public int _0024dRd()
+	public int _0024fSd()
 	{
-		return HeadIconTools.GetHeadFrame(_0024gbb.m_playerBasicInfo.HeadIcon);
+		return HeadIconTools.GetHeadFrame(_0024DBb.m_playerBasicInfo.HeadIcon);
 	}
 
-	public void _0024DRd(int _1)
+	public void _0024FSd(int p1)
 	{
-		HeadIconTools.SetHeadFrame(ref _0024gbb.m_playerBasicInfo.HeadIcon, _1);
-		_0024gbb._0024uGd();
+		HeadIconTools.SetHeadFrame(ref _0024DBb.m_playerBasicInfo.HeadIcon, p1);
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024eRd(PeakArenaFlag _1)
+	public void _0024gSd(PeakArenaFlag p1)
 	{
-		_0024gbb.m_playerBasicInfo.PeakArenaFlag.SetABit((int)_1);
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.PeakArenaFlag.SetABit((int)p1);
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024ERd(PeakArenaFlag _1)
+	public void _0024GSd(PeakArenaFlag p1)
 	{
-		if (_0024gbb.m_playerBasicInfo.PeakArenaFlag.IsBitSet((int)_1))
+		if (_0024DBb.m_playerBasicInfo.PeakArenaFlag.IsBitSet((int)p1))
 		{
-			_0024gbb.m_playerBasicInfo.PeakArenaFlag.CleanABit((int)_1);
-			_0024gbb._0024uGd();
+			_0024DBb.m_playerBasicInfo.PeakArenaFlag.CleanABit((int)p1);
+			_0024DBb._0024wHd();
 		}
 	}
 
-	public bool _0024fRd(PeakArenaFlag _1)
+	public bool _0024hSd(PeakArenaFlag p1)
 	{
-		return _0024gbb.m_playerBasicInfo.PeakArenaFlag.IsBitSet((int)_1);
+		return _0024DBb.m_playerBasicInfo.PeakArenaFlag.IsBitSet((int)p1);
 	}
 
-	public IEnumerable<int> _0024FRd()
+	public IEnumerable<int> _0024HSd()
 	{
-		return _0024gbb.m_playerBasicInfo.PeakArenaFlag.GetAllBitSets();
+		return _0024DBb.m_playerBasicInfo.PeakArenaFlag.GetAllBitSets();
 	}
 
-	public IEnumerable<int> _0024gRd()
+	public IEnumerable<int> _0024iSd()
 	{
-		return _0024gbb.m_playerBasicInfo.UnLockedPetIds;
+		return _0024DBb.m_playerBasicInfo.UnLockedPetIds;
 	}
 
-	public void _0024GRd(int _1)
+	public void _0024ISd(int p1)
 	{
-		_0024gbb.m_playerBasicInfo.PetId = _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.PetId = p1;
+		_0024DBb._0024wHd();
 	}
 
-	public int _0024hRd()
+	public int _0024jSd()
 	{
-		return _0024gbb.m_playerBasicInfo.PetId;
+		return _0024DBb.m_playerBasicInfo.PetId;
 	}
 
-	public void _0024HRd(int _1)
+	public void _0024JSd(int p1)
 	{
-		_0024gbb.m_playerBasicInfo.UnLockedPetIds.Add(_1);
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.UnLockedPetIds.Add(p1);
+		_0024DBb._0024wHd();
 	}
 
-	public bool _0024iRd(int _1)
+	public bool _0024kSd(int p1)
 	{
-		return _0024gbb.m_playerBasicInfo.GuideCompleteFlag.IsBitSet(_1);
+		return _0024DBb.m_playerBasicInfo.GuideCompleteFlag.IsBitSet(p1);
 	}
 
-	public IEnumerable<int> _0024IRd()
+	public IEnumerable<int> _0024KSd()
 	{
-		return _0024gbb.m_playerBasicInfo.GuideCompleteFlag.GetAllBitSets();
+		return _0024DBb.m_playerBasicInfo.GuideCompleteFlag.GetAllBitSets();
 	}
 
-	public void _0024jRd(List<int> _1)
+	public void _0024lSd(List<int> p1)
 	{
-		_0024gbb.m_playerBasicInfo.GuideCompleteFlag.SetBits(_1);
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.GuideCompleteFlag.SetBits(p1);
+		_0024DBb._0024wHd();
 	}
 
-	public bool _0024JRd(GameFunctionType _1)
+	public bool _0024LSd(GameFunctionType p1)
 	{
-		return _0024gbb.m_playerBasicInfo.FuncOpenFlag.IsBitSet((int)_1);
+		return _0024DBb.m_playerBasicInfo.FuncOpenFlag.IsBitSet((int)p1);
 	}
 
-	public IEnumerable<int> _0024kRd()
+	public IEnumerable<int> _0024mSd()
 	{
-		return _0024gbb.m_playerBasicInfo.FuncOpenFlag.GetAllBitSets();
+		return _0024DBb.m_playerBasicInfo.FuncOpenFlag.GetAllBitSets();
 	}
 
-	public void _0024KRd(IEnumerable<GameFunctionType> _1)
+	public void _0024MSd(IEnumerable<GameFunctionType> p1)
 	{
-		foreach (GameFunctionType item in _1)
+		foreach (GameFunctionType item in p1)
 		{
-			_0024gbb.m_playerBasicInfo.FuncOpenFlag.SetABit((int)item);
+			_0024DBb.m_playerBasicInfo.FuncOpenFlag.SetABit((int)item);
 		}
-		_0024gbb._0024uGd();
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024lRd(IEnumerable<GameFunctionType> _1)
+	public void _0024nSd(IEnumerable<GameFunctionType> p1)
 	{
-		foreach (GameFunctionType item in _1)
+		foreach (GameFunctionType item in p1)
 		{
-			_0024gbb.m_playerBasicInfo.FuncOpenFlag.CleanABit((int)item);
+			_0024DBb.m_playerBasicInfo.FuncOpenFlag.CleanABit((int)item);
 		}
-		_0024gbb._0024uGd();
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024KSb()
+	public void _0024stb()
 	{
-		_0024gbb.m_playerBasicInfo.GuideCompleteFlag.Clear();
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.GuideCompleteFlag.Clear();
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024LRd(List<int> _1)
+	public void _0024NSd(List<int> p1)
 	{
-		_0024gbb.m_playerBasicInfo.GuideCompleteFlag.CleanBits(_1);
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.GuideCompleteFlag.CleanBits(p1);
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024mRd()
+	public void _0024oSd()
 	{
-		_0024gbb.m_playerBasicInfo.GuideCompleteFlag.Clear();
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.GuideCompleteFlag.Clear();
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024MRd(int _1)
+	public void _0024OSd(int p1)
 	{
-		_0024gbb.m_playerBasicInfo.Energy += _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.Energy += p1;
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024nRd()
+	public void _0024pSd()
 	{
-		_0024gbb.m_playerBasicInfo.Energy = 0;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.Energy = 0;
+		_0024DBb._0024wHd();
 	}
 
-	public int _0024NRd()
+	public int _0024PSd()
 	{
-		return _0024gbb.m_playerBasicInfo.Energy;
+		return _0024DBb.m_playerBasicInfo.Energy;
 	}
 
-	public void _0024oRd(int _1)
+	public void _0024qSd(int p1)
 	{
-		_0024gbb.m_playerBasicInfo.Energy = _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.Energy = p1;
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024ORd(int _1)
+	public void _0024QSd(int p1)
 	{
-		_0024gbb.m_playerBasicInfo.BoxEnergy += _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.BoxEnergy += p1;
+		_0024DBb._0024wHd();
 	}
 
-	public int _0024pRd()
+	public int _0024rSd()
 	{
-		return _0024gbb.m_playerBasicInfo.BoxEnergy;
+		return _0024DBb.m_playerBasicInfo.BoxEnergy;
 	}
 
-	public void _0024PRd(int _1)
+	public void _0024RSd(int p1)
 	{
-		_0024gbb.m_playerBasicInfo.BoxEnergy = _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.BoxEnergy = p1;
+		_0024DBb._0024wHd();
 	}
 
-	public int _0024qRd()
+	public int _0024sSd()
 	{
-		return _0024gbb.m_playerBasicInfo.BuyEnergyTimesDaily;
+		return _0024DBb.m_playerBasicInfo.BuyEnergyTimesDaily;
 	}
 
-	public void _0024QRd(int _1)
+	public void _0024SSd(int p1)
 	{
-		_0024gbb.m_playerBasicInfo.BuyEnergyTimesDaily += _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.BuyEnergyTimesDaily += p1;
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024rRd()
+	public void _0024tSd()
 	{
-		_0024gbb.m_playerBasicInfo.BuyEnergyTimesDaily = 0;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.BuyEnergyTimesDaily = 0;
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024RRd(CurrencyType _1, long _1, GameFunctionType _1, bool _1, bool _1)
+	public void _0024TSd(CurrencyType p1, long p2, GameFunctionType p3, bool p4, bool p5)
 	{
-		if (_0024gbb.m_playerBasicInfo.Currencies.TryGetValue(_1, out var value) && _1 > 0 && value > long.MaxValue - _1)
+		if (_0024DBb.m_playerBasicInfo.Currencies.TryGetValue(p1, out var value) && p2 > 0 && value > long.MaxValue - p2)
 		{
-			_1 = long.MaxValue - value;
+			p2 = long.MaxValue - value;
 		}
-		long num = value + _1;
-		_0024gbb.m_playerBasicInfo.Currencies.set_Item(_1, num);
-		DebugUtility._0024qdb("DC AddCurrency, UserId={0} type={1} count={2} causeId={3} isDailyLimit={4} isWeeklyLimit={5} now={6}", _0024gbb.m_playerBasicInfo.UserId, _1, _1, _1, _1, _1, num);
-		if ((_1 > 0) & _1)
+		long num = value + p2;
+		_0024DBb.m_playerBasicInfo.Currencies.set_Item(p1, num);
+		DebugUtility._0024VDb("DC AddCurrency, UserId={0} type={1} count={2} causeId={3} isDailyLimit={4} isWeeklyLimit={5} now={6}", _0024DBb.m_playerBasicInfo.UserId, p1, p2, p3, p4, p5, num);
+		if ((p2 > 0) & p4)
 		{
-			if (_0024gbb.m_playerBasicInfo.DailyGotLimitCurrencies.ContainsKey(_1))
+			if (_0024DBb.m_playerBasicInfo.DailyGotLimitCurrencies.ContainsKey(p1))
 			{
-				long num2 = _0024gbb.m_playerBasicInfo.DailyGotLimitCurrencies.get_Item(_1);
-				_0024gbb.m_playerBasicInfo.DailyGotLimitCurrencies.set_Item(_1, _1 + num2);
+				long num2 = _0024DBb.m_playerBasicInfo.DailyGotLimitCurrencies.get_Item(p1);
+				_0024DBb.m_playerBasicInfo.DailyGotLimitCurrencies.set_Item(p1, p2 + num2);
 			}
 			else
 			{
-				_0024gbb.m_playerBasicInfo.DailyGotLimitCurrencies.set_Item(_1, _1);
+				_0024DBb.m_playerBasicInfo.DailyGotLimitCurrencies.set_Item(p1, p2);
 			}
 		}
-		if ((_1 > 0) & _1)
+		if ((p2 > 0) & p5)
 		{
-			if (_0024gbb.m_playerBasicInfo.WeeklyGotLimitCurrencies.ContainsKey(_1))
+			if (_0024DBb.m_playerBasicInfo.WeeklyGotLimitCurrencies.ContainsKey(p1))
 			{
-				long num3 = _0024gbb.m_playerBasicInfo.WeeklyGotLimitCurrencies.get_Item(_1);
-				_0024gbb.m_playerBasicInfo.WeeklyGotLimitCurrencies.set_Item(_1, _1 + num3);
+				long num3 = _0024DBb.m_playerBasicInfo.WeeklyGotLimitCurrencies.get_Item(p1);
+				_0024DBb.m_playerBasicInfo.WeeklyGotLimitCurrencies.set_Item(p1, p2 + num3);
 			}
 			else
 			{
-				_0024gbb.m_playerBasicInfo.WeeklyGotLimitCurrencies.set_Item(_1, _1);
+				_0024DBb.m_playerBasicInfo.WeeklyGotLimitCurrencies.set_Item(p1, p2);
 			}
 		}
-		_0024gbb._0024uGd();
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024sRd()
+	public void _0024uSd()
 	{
-		_0024gbb.m_playerBasicInfo.DailyGotLimitCurrencies.Clear();
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.DailyGotLimitCurrencies.Clear();
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024SRd(CurrencyType _1)
+	public void _0024USd(CurrencyType p1)
 	{
-		if (_0024gbb.m_playerBasicInfo.DailyGotLimitCurrencies.Remove(_1))
+		if (_0024DBb.m_playerBasicInfo.DailyGotLimitCurrencies.Remove(p1))
 		{
-			_0024gbb._0024uGd();
+			_0024DBb._0024wHd();
 		}
 	}
 
-	public long _0024tRd(CurrencyType _1)
+	public long _0024vSd(CurrencyType p1)
 	{
-		if (_0024gbb.m_playerBasicInfo.Currencies.ContainsKey(_1))
+		if (_0024DBb.m_playerBasicInfo.Currencies.ContainsKey(p1))
 		{
-			return _0024gbb.m_playerBasicInfo.Currencies.get_Item(_1);
-		}
-		return 0L;
-	}
-
-	public Dictionary<CurrencyType, long> _0024TRd()
-	{
-		return _0024gbb.m_playerBasicInfo.Currencies;
-	}
-
-	public void _0024uRd(CurrencyType _1, long _1)
-	{
-		_0024gbb.m_playerBasicInfo.Currencies.set_Item(_1, _1);
-		_0024gbb._0024uGd();
-	}
-
-	public string _0024URd()
-	{
-		return _0024gbb.m_playerBasicInfo.UserId;
-	}
-
-	public DateTime _0024vRd()
-	{
-		return _0024gbb.m_playerBasicInfo.NextFlushPlayerActionTime;
-	}
-
-	public void _0024VRd(DateTime _1)
-	{
-		_0024gbb.m_playerBasicInfo.NextFlushPlayerActionTime = _1;
-		_0024gbb._0024uGd();
-	}
-
-	public DateTime _0024wRd()
-	{
-		return _0024gbb.m_playerBasicInfo.LoginTime;
-	}
-
-	public void _0024WRd(DateTime _1)
-	{
-		_0024gbb.m_playerBasicInfo.LoginTime = _1;
-		_0024gbb._0024uGd();
-	}
-
-	public DateTime _0024xRd()
-	{
-		return _0024gbb.m_playerBasicInfo.LogoutTime;
-	}
-
-	public DateTime _0024XRd()
-	{
-		return _0024gbb.m_playerBasicInfo.EnergyFlushTime;
-	}
-
-	public bool _0024yRd()
-	{
-		return _0024gbb.m_playerBasicInfo.BoxEnergyFlush;
-	}
-
-	public void _0024YRd(DateTime _1, bool _1)
-	{
-		if (!(_0024gbb.m_playerBasicInfo.EnergyFlushTime == _1))
-		{
-			_0024gbb.m_playerBasicInfo.EnergyFlushTime = _1;
-			_0024gbb.m_playerBasicInfo.BoxEnergyFlush = _1;
-			_0024gbb._0024uGd();
-		}
-	}
-
-	public DateTime _0024zRd()
-	{
-		return _0024gbb.m_playerBasicInfo.NextWeekFlushTime;
-	}
-
-	public void _0024ZRd(DateTime _1)
-	{
-		_0024gbb.m_playerBasicInfo.NextWeekFlushTime = _1;
-		_0024gbb._0024uGd();
-	}
-
-	public bool _0024asd()
-	{
-		return _0024gbb.m_playerBasicInfo.BoxEnergyInit;
-	}
-
-	public void _0024Asd()
-	{
-		_0024gbb.m_playerBasicInfo.BoxEnergyInit = true;
-		_0024gbb._0024uGd();
-	}
-
-	public int _0024bsd()
-	{
-		return _0024gbb.m_playerBasicInfo.VipLevel;
-	}
-
-	public void _0024Bsd(int _1)
-	{
-		_0024gbb.m_playerBasicInfo.VipLevel = _1;
-		_0024gbb._0024uGd();
-	}
-
-	public void _0024csd(int _1)
-	{
-		_0024gbb.m_playerBasicInfo.AccumulateOnlinePeriod += _1;
-		_0024gbb._0024uGd();
-	}
-
-	public int _0024Csd()
-	{
-		return _0024gbb.m_playerBasicInfo.AccumulateOnlinePeriod;
-	}
-
-	public void _0024dsd(DateTime _1)
-	{
-		_0024gbb.m_funcProgressPoint = _1;
-	}
-
-	public DateTime _0024Dsd()
-	{
-		return _0024gbb.m_funcProgressPoint;
-	}
-
-	public void _0024esd(DateTime _1)
-	{
-		_0024gbb.m_skinShowProgressPoint = _1;
-	}
-
-	public DateTime _0024Esd()
-	{
-		return _0024gbb.m_skinShowProgressPoint;
-	}
-
-	public void _0024fsd(int _1)
-	{
-		_0024gbb.m_playerBasicInfo.RechargeRMBCount += _1;
-		_0024gbb._0024uGd();
-	}
-
-	public long _0024Fsd()
-	{
-		return _0024gbb.m_playerBasicInfo.RechargeRMBCount;
-	}
-
-	public long _0024gsd(CurrencyType _1)
-	{
-		if (_0024gbb.m_playerBasicInfo.DailyGotLimitCurrencies.ContainsKey(_1))
-		{
-			return _0024gbb.m_playerBasicInfo.DailyGotLimitCurrencies.get_Item(_1);
+			return _0024DBb.m_playerBasicInfo.Currencies.get_Item(p1);
 		}
 		return 0L;
 	}
 
-	public void _0024Gsd()
+	public Dictionary<CurrencyType, long> _0024VSd()
 	{
-		_0024gbb.m_playerBasicInfo.WeeklyGotLimitCurrencies.Clear();
-		_0024gbb._0024uGd();
+		return _0024DBb.m_playerBasicInfo.Currencies;
 	}
 
-	public void _0024hsd(CurrencyType _1)
+	public void _0024wSd(CurrencyType p1, long p2)
 	{
-		if (_0024gbb.m_playerBasicInfo.WeeklyGotLimitCurrencies.Remove(_1))
+		_0024DBb.m_playerBasicInfo.Currencies.set_Item(p1, p2);
+		_0024DBb._0024wHd();
+	}
+
+	public string _0024WSd()
+	{
+		return _0024DBb.m_playerBasicInfo.UserId;
+	}
+
+	public DateTime _0024xSd()
+	{
+		return _0024DBb.m_playerBasicInfo.NextFlushPlayerActionTime;
+	}
+
+	public void _0024XSd(DateTime p1)
+	{
+		_0024DBb.m_playerBasicInfo.NextFlushPlayerActionTime = p1;
+		_0024DBb._0024wHd();
+	}
+
+	public DateTime _0024ySd()
+	{
+		return _0024DBb.m_playerBasicInfo.LoginTime;
+	}
+
+	public void _0024YSd(DateTime p1)
+	{
+		_0024DBb.m_playerBasicInfo.LoginTime = p1;
+		_0024DBb._0024wHd();
+	}
+
+	public DateTime _0024zSd()
+	{
+		return _0024DBb.m_playerBasicInfo.LogoutTime;
+	}
+
+	public DateTime _0024ZSd()
+	{
+		return _0024DBb.m_playerBasicInfo.EnergyFlushTime;
+	}
+
+	public bool _0024atd()
+	{
+		return _0024DBb.m_playerBasicInfo.BoxEnergyFlush;
+	}
+
+	public void _0024Atd(DateTime p1, bool p2)
+	{
+		if (!(_0024DBb.m_playerBasicInfo.EnergyFlushTime == p1))
 		{
-			_0024gbb._0024uGd();
+			_0024DBb.m_playerBasicInfo.EnergyFlushTime = p1;
+			_0024DBb.m_playerBasicInfo.BoxEnergyFlush = p2;
+			_0024DBb._0024wHd();
 		}
 	}
 
-	public long _0024Hsd(CurrencyType _1)
+	public DateTime _0024btd()
 	{
-		if (_0024gbb.m_playerBasicInfo.WeeklyGotLimitCurrencies.ContainsKey(_1))
+		return _0024DBb.m_playerBasicInfo.NextWeekFlushTime;
+	}
+
+	public void _0024Btd(DateTime p1)
+	{
+		_0024DBb.m_playerBasicInfo.NextWeekFlushTime = p1;
+		_0024DBb._0024wHd();
+	}
+
+	public bool _0024ctd()
+	{
+		return _0024DBb.m_playerBasicInfo.BoxEnergyInit;
+	}
+
+	public void _0024Ctd()
+	{
+		_0024DBb.m_playerBasicInfo.BoxEnergyInit = true;
+		_0024DBb._0024wHd();
+	}
+
+	public int _0024dtd()
+	{
+		return _0024DBb.m_playerBasicInfo.VipLevel;
+	}
+
+	public void _0024Dtd(int p1)
+	{
+		_0024DBb.m_playerBasicInfo.VipLevel = p1;
+		_0024DBb._0024wHd();
+	}
+
+	public void _0024etd(int p1)
+	{
+		_0024DBb.m_playerBasicInfo.AccumulateOnlinePeriod += p1;
+		_0024DBb._0024wHd();
+	}
+
+	public int _0024Etd()
+	{
+		return _0024DBb.m_playerBasicInfo.AccumulateOnlinePeriod;
+	}
+
+	public void _0024ftd(DateTime p1)
+	{
+		_0024DBb.m_funcProgressPoint = p1;
+	}
+
+	public DateTime _0024Ftd()
+	{
+		return _0024DBb.m_funcProgressPoint;
+	}
+
+	public void _0024gtd(DateTime p1)
+	{
+		_0024DBb.m_skinShowProgressPoint = p1;
+	}
+
+	public DateTime _0024Gtd()
+	{
+		return _0024DBb.m_skinShowProgressPoint;
+	}
+
+	public void _0024htd(int p1)
+	{
+		_0024DBb.m_playerBasicInfo.RechargeRMBCount += p1;
+		_0024DBb._0024wHd();
+	}
+
+	public long _0024Htd()
+	{
+		return _0024DBb.m_playerBasicInfo.RechargeRMBCount;
+	}
+
+	public long _0024itd(CurrencyType p1)
+	{
+		if (_0024DBb.m_playerBasicInfo.DailyGotLimitCurrencies.ContainsKey(p1))
 		{
-			return _0024gbb.m_playerBasicInfo.WeeklyGotLimitCurrencies.get_Item(_1);
+			return _0024DBb.m_playerBasicInfo.DailyGotLimitCurrencies.get_Item(p1);
 		}
 		return 0L;
 	}
 
-	public void _0024isd(bool _1)
+	public void _0024Itd()
 	{
-		_0024gbb.m_playerBasicInfo.ArenaBattleInvitationFlag = _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.WeeklyGotLimitCurrencies.Clear();
+		_0024DBb._0024wHd();
 	}
 
-	public bool _0024Isd()
+	public void _0024jtd(CurrencyType p1)
 	{
-		return _0024gbb.m_playerBasicInfo.ArenaBattleInvitationFlag;
+		if (_0024DBb.m_playerBasicInfo.WeeklyGotLimitCurrencies.Remove(p1))
+		{
+			_0024DBb._0024wHd();
+		}
 	}
 
-	public DateTime _0024jsd()
+	public long _0024Jtd(CurrencyType p1)
 	{
-		return _0024gbb.m_playerBasicInfo.ServerCreateTime;
+		if (_0024DBb.m_playerBasicInfo.WeeklyGotLimitCurrencies.ContainsKey(p1))
+		{
+			return _0024DBb.m_playerBasicInfo.WeeklyGotLimitCurrencies.get_Item(p1);
+		}
+		return 0L;
 	}
 
-	public void _0024Jsd(DateTime _1)
+	public void _0024ktd(bool p1)
 	{
-		_0024gbb.m_playerBasicInfo.ServerCreateTime = _1;
+		_0024DBb.m_playerBasicInfo.ArenaBattleInvitationFlag = p1;
+		_0024DBb._0024wHd();
 	}
 
-	public bool _0024ksd(CharacterShowSwitchType _1)
+	public bool _0024Ktd()
 	{
-		if (_0024gbb.m_playerBasicInfo.CharacterShowSwitchStates.TryGetValue(_1, out var value))
+		return _0024DBb.m_playerBasicInfo.ArenaBattleInvitationFlag;
+	}
+
+	public DateTime _0024ltd()
+	{
+		return _0024DBb.m_playerBasicInfo.ServerCreateTime;
+	}
+
+	public void _0024Ltd(DateTime p1)
+	{
+		_0024DBb.m_playerBasicInfo.ServerCreateTime = p1;
+	}
+
+	public bool _0024mtd(CharacterShowSwitchType p1)
+	{
+		if (_0024DBb.m_playerBasicInfo.CharacterShowSwitchStates.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
 		return true;
 	}
 
-	public bool _0024Ksd()
+	public bool _0024Mtd()
 	{
-		if (_0024gbb.m_redPointInfo != null)
+		if (_0024DBb.m_redPointInfo != null)
 		{
-			return _0024gbb.m_redPointInfo.Inited;
+			return _0024DBb.m_redPointInfo.Inited;
 		}
 		return false;
 	}
 
-	public PlayerBasicRedPointInfo _0024lsd()
+	public PlayerBasicRedPointInfo _0024ntd()
 	{
-		return _0024gbb.m_redPointInfo;
+		return _0024DBb.m_redPointInfo;
 	}
 
-	public void _0024Lsd(HashSet<int> _1)
+	public void _0024Ntd(HashSet<int> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_0024gbb.m_redPointInfo == null)
+		if (_0024DBb.m_redPointInfo == null)
 		{
-			_0024gbb.m_redPointInfo = new PlayerBasicRedPointInfo();
+			_0024DBb.m_redPointInfo = new PlayerBasicRedPointInfo();
 		}
-		_0024gbb.m_redPointInfo.Inited = true;
-		_0024gbb.m_redPointInfo.RedPoints.Clear();
-		foreach (int item in _1)
+		_0024DBb.m_redPointInfo.Inited = true;
+		_0024DBb.m_redPointInfo.RedPoints.Clear();
+		foreach (int item in p1)
 		{
-			_0024gbb.m_redPointInfo.RedPoints.Add(item);
+			_0024DBb.m_redPointInfo.RedPoints.Add(item);
 		}
-		_0024gbb._0024uGd();
+		_0024DBb._0024wHd();
 	}
 
-	public NoviceSpeedBuffInfo _0024msd()
+	public NoviceSpeedBuffInfo _0024otd()
 	{
-		return _0024gbb.m_playerBasicInfo.NoviceSpeedInfo.CurrBuffInfo;
+		return _0024DBb.m_playerBasicInfo.NoviceSpeedInfo.CurrBuffInfo;
 	}
 
-	public bool _0024Msd(NoviceSpeedBuffInfo _1)
+	public bool _0024Otd(NoviceSpeedBuffInfo p1)
 	{
-		_0024gbb.m_playerBasicInfo.NoviceSpeedInfo.CurrBuffInfo = _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.NoviceSpeedInfo.CurrBuffInfo = p1;
+		_0024DBb._0024wHd();
 		return true;
 	}
 
-	public bool _0024nsd()
+	public bool _0024ptd()
 	{
-		_0024gbb.m_playerBasicInfo.NoviceSpeedInfo.CurrBuffInfo = null;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.NoviceSpeedInfo.CurrBuffInfo = null;
+		_0024DBb._0024wHd();
 		return true;
 	}
 
-	public void _0024Nsd(int _1)
+	public void _0024Ptd(int p1)
 	{
-		if (!_0024gbb.m_playerBasicInfo.NoviceSpeedInfo.HistoryBuffIds.Contains(_1))
+		if (!_0024DBb.m_playerBasicInfo.NoviceSpeedInfo.HistoryBuffIds.Contains(p1))
 		{
-			_0024gbb.m_playerBasicInfo.NoviceSpeedInfo.HistoryBuffIds.Add(_1);
-			_0024gbb._0024uGd();
+			_0024DBb.m_playerBasicInfo.NoviceSpeedInfo.HistoryBuffIds.Add(p1);
+			_0024DBb._0024wHd();
 		}
 	}
 
-	public bool _0024osd(int _1)
+	public bool _0024qtd(int p1)
 	{
-		return _0024gbb.m_playerBasicInfo.NoviceSpeedInfo.HistoryBuffIds.Contains(_1);
+		return _0024DBb.m_playerBasicInfo.NoviceSpeedInfo.HistoryBuffIds.Contains(p1);
 	}
 
-	public void _0024Osd(int _1)
+	public void _0024Qtd(int p1)
 	{
-		_0024gbb.m_playerBasicInfo.UnlockedTitles.Add(_1);
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.UnlockedTitles.Add(p1);
+		_0024DBb._0024wHd();
 	}
 
-	public IList<int> _0024psd()
+	public IList<int> _0024rtd()
 	{
-		return _0024gbb.m_playerBasicInfo.UnlockedTitles;
+		return _0024DBb.m_playerBasicInfo.UnlockedTitles;
 	}
 
-	public void _0024Psd(int _1)
+	public void _0024Rtd(int p1)
 	{
-		_0024gbb.m_playerBasicInfo.TimeoutTitles.Add(_1);
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.TimeoutTitles.Add(p1);
+		_0024DBb._0024wHd();
 	}
 
-	public HashSet<int> _0024qsd()
+	public HashSet<int> _0024std()
 	{
-		return _0024gbb.m_playerBasicInfo.TimeoutTitles;
+		return _0024DBb.m_playerBasicInfo.TimeoutTitles;
 	}
 
-	public IDictionary<int, DateTime> _0024Qsd()
+	public IDictionary<int, DateTime> _0024Std()
 	{
-		return _0024gbb.m_playerBasicInfo.UnlockedBadgeAndTime;
+		return _0024DBb.m_playerBasicInfo.UnlockedBadgeAndTime;
 	}
 
-	public void _0024rsd(int _1, DateTime _1)
+	public void _0024ttd(int p1, DateTime p2)
 	{
-		_0024gbb.m_playerBasicInfo.UnlockedBadgeAndTime.Add(_1, _1);
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.UnlockedBadgeAndTime.Add(p1, p2);
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024Rsd(int _1, DateTime _1, int _1)
+	public void _0024Ttd(int p1, DateTime p2, int p3)
 	{
-		_0024gbb.m_playerBasicInfo.EquipedBadges.set_Item(_1, new KeyValuePair<int, DateTime>(_1, _1));
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.EquipedBadges.set_Item(p3, new KeyValuePair<int, DateTime>(p1, p2));
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024ssd(Rarity _1, int _1)
+	public void _0024utd(Rarity p1, int p2)
 	{
-		_0024gbb.m_playerBasicInfo.UnlockedTrophiesRarityAndCount.get_Item(_1) += _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.UnlockedTrophiesRarityAndCount.get_Item(p1) += p2;
+		_0024DBb._0024wHd();
 	}
 
-	public IDictionary<Rarity, int> _0024Ssd()
+	public IDictionary<Rarity, int> _0024Utd()
 	{
-		return _0024gbb.m_playerBasicInfo.UnlockedTrophiesRarityAndCount;
+		return _0024DBb.m_playerBasicInfo.UnlockedTrophiesRarityAndCount;
 	}
 
-	public IList<KeyValuePair<int, DateTime>> _0024tsd()
+	public IList<KeyValuePair<int, DateTime>> _0024vtd()
 	{
-		return _0024gbb.m_playerBasicInfo.EquipedBadges;
+		return _0024DBb.m_playerBasicInfo.EquipedBadges;
 	}
 
-	public int _0024Tsd()
+	public int _0024Vtd()
 	{
-		return _0024gbb.m_playerBasicInfo.EquipTitleId;
+		return _0024DBb.m_playerBasicInfo.EquipTitleId;
 	}
 
-	public void _0024usd(int _1)
+	public void _0024wtd(int p1)
 	{
-		_0024gbb.m_playerBasicInfo.EquipTitleId = _1;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.EquipTitleId = p1;
+		_0024DBb._0024wHd();
 	}
 
-	public PlayerLostRewardRetrievalInfo _0024Usd()
+	public PlayerLostRewardRetrievalInfo _0024Wtd()
 	{
-		return _0024gbb.m_playerBasicInfo.RetrievalInfo;
+		return _0024DBb.m_playerBasicInfo.RetrievalInfo;
 	}
 
-	public void _0024vsd(DateTime _1, int _1)
+	public void _0024xtd(DateTime p1, int p2)
 	{
-		_0024gbb.m_playerBasicInfo.RetrievalInfo.TriggerTime = _1;
-		_0024gbb.m_playerBasicInfo.RetrievalInfo.LostDayCount = _1;
-		_0024gbb.m_playerBasicInfo.RetrievalInfo.CommonRetrieval = false;
-		_0024gbb.m_playerBasicInfo.RetrievalInfo.PaidRetrieval = false;
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.RetrievalInfo.TriggerTime = p1;
+		_0024DBb.m_playerBasicInfo.RetrievalInfo.LostDayCount = p2;
+		_0024DBb.m_playerBasicInfo.RetrievalInfo.CommonRetrieval = false;
+		_0024DBb.m_playerBasicInfo.RetrievalInfo.PaidRetrieval = false;
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024Vsd(bool _1)
+	public void _0024Xtd(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
-			_0024gbb.m_playerBasicInfo.RetrievalInfo.CommonRetrieval = true;
+			_0024DBb.m_playerBasicInfo.RetrievalInfo.CommonRetrieval = true;
 		}
 		else
 		{
-			_0024gbb.m_playerBasicInfo.RetrievalInfo.PaidRetrieval = true;
+			_0024DBb.m_playerBasicInfo.RetrievalInfo.PaidRetrieval = true;
 		}
-		_0024gbb._0024uGd();
+		_0024DBb._0024wHd();
 	}
 
-	public void _0024wsd(CharacterShowSwitchType _1, bool _1)
+	public void _0024ytd(CharacterShowSwitchType p1, bool p2)
 	{
-		_0024gbb.m_playerBasicInfo.CharacterShowSwitchStates.set_Item(_1, _1);
-		_0024gbb._0024uGd();
+		_0024DBb.m_playerBasicInfo.CharacterShowSwitchStates.set_Item(p1, p2);
+		_0024DBb._0024wHd();
 	}
 
-	public int _0024Wsd()
+	public int _0024Ytd()
 	{
-		return _0024gbb.m_playerBasicInfo.VoucherNum;
+		return _0024DBb.m_playerBasicInfo.VoucherNum;
 	}
 
-	public void _0024xsd(int _1)
+	public void _0024ztd(int p1)
 	{
-		if (_0024gbb.m_playerBasicInfo.VoucherNum != _1 && _1 >= 0)
+		if (_0024DBb.m_playerBasicInfo.VoucherNum != p1 && p1 >= 0)
 		{
-			_0024gbb.m_playerBasicInfo.VoucherNum = _1;
-			_0024gbb._0024uGd();
+			_0024DBb.m_playerBasicInfo.VoucherNum = p1;
+			_0024DBb._0024wHd();
 		}
 	}
 }

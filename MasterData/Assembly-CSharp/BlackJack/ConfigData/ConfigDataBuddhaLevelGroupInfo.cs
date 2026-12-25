@@ -175,7 +175,7 @@ public sealed class ConfigDataBuddhaLevelGroupInfo : IMessage<ConfigDataBuddhaLe
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string StrategyStrKey
@@ -190,7 +190,7 @@ public sealed class ConfigDataBuddhaLevelGroupInfo : IMessage<ConfigDataBuddhaLe
 		}
 	}
 
-	public string Strategy => ConfigDataUtils._0024MGb(StrategyStrKey);
+	public string Strategy => ConfigDataUtils._0024Shb(StrategyStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBuddhaLevelGroupInfo()
@@ -198,20 +198,20 @@ public sealed class ConfigDataBuddhaLevelGroupInfo : IMessage<ConfigDataBuddhaLe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBuddhaLevelGroupInfo(ConfigDataBuddhaLevelGroupInfo _1)
+	public ConfigDataBuddhaLevelGroupInfo(ConfigDataBuddhaLevelGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BuddhaId_ = _1.BuddhaId_;
-		Type_ = _1.Type_;
-		TypeParam_ = _1.TypeParam_;
-		DelayDaysFromStart_ = _1.DelayDaysFromStart_;
-		Duration_ = _1.Duration_;
-		CharActorList_ = _1.CharActorList_.Clone();
-		MiniMap_ = _1.MiniMap_;
-		NameStrKey_ = _1.NameStrKey_;
-		StrategyStrKey_ = _1.StrategyStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BuddhaId_ = p1.BuddhaId_;
+		Type_ = p1.Type_;
+		TypeParam_ = p1.TypeParam_;
+		DelayDaysFromStart_ = p1.DelayDaysFromStart_;
+		Duration_ = p1.Duration_;
+		CharActorList_ = p1.CharActorList_.Clone();
+		MiniMap_ = p1.MiniMap_;
+		NameStrKey_ = p1.NameStrKey_;
+		StrategyStrKey_ = p1.StrategyStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -221,63 +221,63 @@ public sealed class ConfigDataBuddhaLevelGroupInfo : IMessage<ConfigDataBuddhaLe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBuddhaLevelGroupInfo);
+		return Equals(p1 as ConfigDataBuddhaLevelGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBuddhaLevelGroupInfo _1)
+	public bool Equals(ConfigDataBuddhaLevelGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BuddhaId != _1.BuddhaId)
+		if (BuddhaId != p1.BuddhaId)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (TypeParam != _1.TypeParam)
+		if (TypeParam != p1.TypeParam)
 		{
 			return false;
 		}
-		if (DelayDaysFromStart != _1.DelayDaysFromStart)
+		if (DelayDaysFromStart != p1.DelayDaysFromStart)
 		{
 			return false;
 		}
-		if (Duration != _1.Duration)
+		if (Duration != p1.Duration)
 		{
 			return false;
 		}
-		if (!CharActorList_.Equals(_1.CharActorList_))
+		if (!CharActorList_.Equals(p1.CharActorList_))
 		{
 			return false;
 		}
-		if (MiniMap != _1.MiniMap)
+		if (MiniMap != p1.MiniMap)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (StrategyStrKey != _1.StrategyStrKey)
+		if (StrategyStrKey != p1.StrategyStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -335,57 +335,57 @@ public sealed class ConfigDataBuddhaLevelGroupInfo : IMessage<ConfigDataBuddhaLe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BuddhaId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BuddhaId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BuddhaId);
 		}
 		if (Type != BuddhaLevelType.BuddhaLevelType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Type);
 		}
 		if (TypeParam != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(TypeParam);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(TypeParam);
 		}
 		if (DelayDaysFromStart != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DelayDaysFromStart);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DelayDaysFromStart);
 		}
 		if (Duration != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Duration);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Duration);
 		}
-		CharActorList_.WriteTo(_1, _repeated_CharActorList_codec);
+		CharActorList_.WriteTo(p1, _repeated_CharActorList_codec);
 		if (MiniMap.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(MiniMap);
+			p1.WriteRawTag(74);
+			p1.WriteString(MiniMap);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(NameStrKey);
 		}
 		if (StrategyStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(StrategyStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(StrategyStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -438,40 +438,40 @@ public sealed class ConfigDataBuddhaLevelGroupInfo : IMessage<ConfigDataBuddhaLe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBuddhaLevelGroupInfo _1)
+	public void MergeFrom(ConfigDataBuddhaLevelGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.BuddhaId != 0)
+		if (p1.BuddhaId != 0)
 		{
-			BuddhaId = _1.BuddhaId;
+			BuddhaId = p1.BuddhaId;
 		}
-		if (_1.Type != BuddhaLevelType.BuddhaLevelType_Unknow)
+		if (p1.Type != BuddhaLevelType.BuddhaLevelType_Unknow)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
-		if (_1.TypeParam != 0)
+		if (p1.TypeParam != 0)
 		{
-			TypeParam = _1.TypeParam;
+			TypeParam = p1.TypeParam;
 		}
-		if (_1.DelayDaysFromStart != 0)
+		if (p1.DelayDaysFromStart != 0)
 		{
-			DelayDaysFromStart = _1.DelayDaysFromStart;
+			DelayDaysFromStart = p1.DelayDaysFromStart;
 		}
-		if (_1.Duration != 0)
+		if (p1.Duration != 0)
 		{
-			Duration = _1.Duration;
+			Duration = p1.Duration;
 		}
 		if (CharActorList_ == CommonFields.DefaultCharActorLists)
 		{
 			CharActorList_ = CommonFields.TempCharActorLists;
-			CharActorList_.Add(_1.CharActorList_);
+			CharActorList_.Add(p1.CharActorList_);
 			if (CharActorList_.Count != 0)
 			{
 				CommonFields.TempCharActorLists = new RepeatedField<CharActorList>();
@@ -483,57 +483,57 @@ public sealed class ConfigDataBuddhaLevelGroupInfo : IMessage<ConfigDataBuddhaLe
 		}
 		else
 		{
-			CharActorList_.Add(_1.CharActorList_);
+			CharActorList_.Add(p1.CharActorList_);
 		}
-		if (_1.MiniMap.Length != 0)
+		if (p1.MiniMap.Length != 0)
 		{
-			MiniMap = _1.MiniMap;
+			MiniMap = p1.MiniMap;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.StrategyStrKey.Length != 0)
+		if (p1.StrategyStrKey.Length != 0)
 		{
-			StrategyStrKey = _1.StrategyStrKey;
+			StrategyStrKey = p1.StrategyStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BuddhaId = _1.ReadInt32();
+				BuddhaId = p1.ReadInt32();
 				break;
 			case 32u:
-				Type_ = (BuddhaLevelType)_1.ReadEnum();
+				Type_ = (BuddhaLevelType)p1.ReadEnum();
 				break;
 			case 40u:
-				TypeParam = _1.ReadInt32();
+				TypeParam = p1.ReadInt32();
 				break;
 			case 48u:
-				DelayDaysFromStart = _1.ReadInt32();
+				DelayDaysFromStart = p1.ReadInt32();
 				break;
 			case 56u:
-				Duration = _1.ReadInt32();
+				Duration = p1.ReadInt32();
 				break;
 			case 66u:
 				if (CharActorList_ == CommonFields.DefaultCharActorLists)
 				{
 					CharActorList_ = CommonFields.TempCharActorLists;
-					CharActorList_.AddEntriesFrom(_1, _repeated_CharActorList_codec);
+					CharActorList_.AddEntriesFrom(p1, _repeated_CharActorList_codec);
 					if (CharActorList_.Count != 0)
 					{
 						CommonFields.TempCharActorLists = new RepeatedField<CharActorList>();
@@ -545,17 +545,17 @@ public sealed class ConfigDataBuddhaLevelGroupInfo : IMessage<ConfigDataBuddhaLe
 				}
 				else
 				{
-					CharActorList_.AddEntriesFrom(_1, _repeated_CharActorList_codec);
+					CharActorList_.AddEntriesFrom(p1, _repeated_CharActorList_codec);
 				}
 				break;
 			case 74u:
-				MiniMap = string.Intern(_1.ReadString());
+				MiniMap = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				StrategyStrKey = string.Intern(_1.ReadString());
+				StrategyStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

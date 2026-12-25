@@ -6,14 +6,14 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class SixXuanXuDataSection : SixXuanXuDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		SixXuanXuDataSectionNtf sixXuanXuDataSectionNtf = _1 as SixXuanXuDataSectionNtf;
-		_0024Kcb((ushort)sixXuanXuDataSectionNtf.Version, (ushort)sixXuanXuDataSectionNtf.Version);
+		SixXuanXuDataSectionNtf sixXuanXuDataSectionNtf = p1 as SixXuanXuDataSectionNtf;
+		_0024PCb((ushort)sixXuanXuDataSectionNtf.Version, (ushort)sixXuanXuDataSectionNtf.Version);
 		foreach (ProSixXuanXuEntryInfo entry in sixXuanXuDataSectionNtf.Entries)
 		{
-			SixXuanXuEntryInfo sixXuanXuEntryInfo = PBTransformer._0024hEB(entry);
+			SixXuanXuEntryInfo sixXuanXuEntryInfo = PBTransformer._0024OfB(entry);
 			if (sixXuanXuEntryInfo != null)
 			{
 				m_entryInfos.set_Item(sixXuanXuEntryInfo.EntryId, sixXuanXuEntryInfo);

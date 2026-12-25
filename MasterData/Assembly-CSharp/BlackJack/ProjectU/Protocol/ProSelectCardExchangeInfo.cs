@@ -95,14 +95,14 @@ public sealed class ProSelectCardExchangeInfo : IMessage<ProSelectCardExchangeIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProSelectCardExchangeInfo(ProSelectCardExchangeInfo _1)
+	public ProSelectCardExchangeInfo(ProSelectCardExchangeInfo p1)
 		: this()
 	{
-		ExchangeId_ = _1.ExchangeId_;
-		FromId_ = _1.FromId_;
-		ToId_ = _1.ToId_;
-		Times_ = _1.Times_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ExchangeId_ = p1.ExchangeId_;
+		FromId_ = p1.FromId_;
+		ToId_ = p1.ToId_;
+		Times_ = p1.Times_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProSelectCardExchangeInfo : IMessage<ProSelectCardExchangeIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSelectCardExchangeInfo);
+		return Equals(p1 as ProSelectCardExchangeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSelectCardExchangeInfo _1)
+	public bool Equals(ProSelectCardExchangeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ExchangeId != _1.ExchangeId)
+		if (ExchangeId != p1.ExchangeId)
 		{
 			return false;
 		}
-		if (FromId != _1.FromId)
+		if (FromId != p1.FromId)
 		{
 			return false;
 		}
-		if (ToId != _1.ToId)
+		if (ToId != p1.ToId)
 		{
 			return false;
 		}
-		if (Times != _1.Times)
+		if (Times != p1.Times)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProSelectCardExchangeInfo : IMessage<ProSelectCardExchangeIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ExchangeId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ExchangeId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ExchangeId);
 		}
 		if (FromId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(FromId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(FromId);
 		}
 		if (ToId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ToId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ToId);
 		}
 		if (Times != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Times);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Times);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProSelectCardExchangeInfo : IMessage<ProSelectCardExchangeIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSelectCardExchangeInfo _1)
+	public void MergeFrom(ProSelectCardExchangeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ExchangeId != 0)
+			if (p1.ExchangeId != 0)
 			{
-				ExchangeId = _1.ExchangeId;
+				ExchangeId = p1.ExchangeId;
 			}
-			if (_1.FromId != 0)
+			if (p1.FromId != 0)
 			{
-				FromId = _1.FromId;
+				FromId = p1.FromId;
 			}
-			if (_1.ToId != 0)
+			if (p1.ToId != 0)
 			{
-				ToId = _1.ToId;
+				ToId = p1.ToId;
 			}
-			if (_1.Times != 0)
+			if (p1.Times != 0)
 			{
-				Times = _1.Times;
+				Times = p1.Times;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ExchangeId = _1.ReadInt32();
+				ExchangeId = p1.ReadInt32();
 				break;
 			case 16u:
-				FromId = _1.ReadInt32();
+				FromId = p1.ReadInt32();
 				break;
 			case 24u:
-				ToId = _1.ReadInt32();
+				ToId = p1.ReadInt32();
 				break;
 			case 32u:
-				Times = _1.ReadInt32();
+				Times = p1.ReadInt32();
 				break;
 			}
 		}

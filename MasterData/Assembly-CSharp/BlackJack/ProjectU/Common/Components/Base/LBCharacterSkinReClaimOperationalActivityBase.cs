@@ -4,19 +4,19 @@ public class LBCharacterSkinReClaimOperationalActivityBase : LBOperationalActivi
 {
 	protected readonly CharacterSkinReClaimActivityInfo m_readOnly;
 
-	public LBCharacterSkinReClaimOperationalActivityBase(CharacterSkinReClaimActivityInfo _1, ILBOperationalActivityEnv _1)
-		: base(_1, _1)
+	public LBCharacterSkinReClaimOperationalActivityBase(CharacterSkinReClaimActivityInfo p1, ILBOperationalActivityEnv p2)
+		: base(p1, p2)
 	{
-		m_readOnly = _1;
+		m_readOnly = p1;
 	}
 
-	public bool _0024Bje()
+	public bool _0024Qke()
 	{
 		return m_readOnly.Claimed;
 	}
 
-	public void _0024cje()
+	public void _0024rke()
 	{
-		m_env._0024mJe(this);
+		m_env._0024ble(this);
 	}
 }

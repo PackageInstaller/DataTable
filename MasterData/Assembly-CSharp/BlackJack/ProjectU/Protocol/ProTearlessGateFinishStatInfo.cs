@@ -129,16 +129,16 @@ public sealed class ProTearlessGateFinishStatInfo : IMessage<ProTearlessGateFini
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateFinishStatInfo(ProTearlessGateFinishStatInfo _1)
+	public ProTearlessGateFinishStatInfo(ProTearlessGateFinishStatInfo p1)
 		: this()
 	{
-		TotalScore_ = _1.TotalScore_;
-		HighestLevelScore_ = _1.HighestLevelScore_;
-		KillMonsterScore_ = _1.KillMonsterScore_;
-		KillBossScore_ = _1.KillBossScore_;
-		CompleteEventScore_ = _1.CompleteEventScore_;
-		GotCurrencyScore_ = _1.GotCurrencyScore_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TotalScore_ = p1.TotalScore_;
+		HighestLevelScore_ = p1.HighestLevelScore_;
+		KillMonsterScore_ = p1.KillMonsterScore_;
+		KillBossScore_ = p1.KillBossScore_;
+		CompleteEventScore_ = p1.CompleteEventScore_;
+		GotCurrencyScore_ = p1.GotCurrencyScore_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ProTearlessGateFinishStatInfo : IMessage<ProTearlessGateFini
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateFinishStatInfo);
+		return Equals(p1 as ProTearlessGateFinishStatInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateFinishStatInfo _1)
+	public bool Equals(ProTearlessGateFinishStatInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TotalScore != _1.TotalScore)
+		if (TotalScore != p1.TotalScore)
 		{
 			return false;
 		}
-		if (HighestLevelScore != _1.HighestLevelScore)
+		if (HighestLevelScore != p1.HighestLevelScore)
 		{
 			return false;
 		}
-		if (KillMonsterScore != _1.KillMonsterScore)
+		if (KillMonsterScore != p1.KillMonsterScore)
 		{
 			return false;
 		}
-		if (KillBossScore != _1.KillBossScore)
+		if (KillBossScore != p1.KillBossScore)
 		{
 			return false;
 		}
-		if (CompleteEventScore != _1.CompleteEventScore)
+		if (CompleteEventScore != p1.CompleteEventScore)
 		{
 			return false;
 		}
-		if (GotCurrencyScore != _1.GotCurrencyScore)
+		if (GotCurrencyScore != p1.GotCurrencyScore)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ProTearlessGateFinishStatInfo : IMessage<ProTearlessGateFini
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TotalScore != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TotalScore);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TotalScore);
 		}
 		if (HighestLevelScore != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(HighestLevelScore);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(HighestLevelScore);
 		}
 		if (KillMonsterScore != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(KillMonsterScore);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(KillMonsterScore);
 		}
 		if (KillBossScore != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(KillBossScore);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(KillBossScore);
 		}
 		if (CompleteEventScore != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CompleteEventScore);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CompleteEventScore);
 		}
 		if (GotCurrencyScore != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(GotCurrencyScore);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(GotCurrencyScore);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ProTearlessGateFinishStatInfo : IMessage<ProTearlessGateFini
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateFinishStatInfo _1)
+	public void MergeFrom(ProTearlessGateFinishStatInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TotalScore != 0)
+			if (p1.TotalScore != 0)
 			{
-				TotalScore = _1.TotalScore;
+				TotalScore = p1.TotalScore;
 			}
-			if (_1.HighestLevelScore != 0)
+			if (p1.HighestLevelScore != 0)
 			{
-				HighestLevelScore = _1.HighestLevelScore;
+				HighestLevelScore = p1.HighestLevelScore;
 			}
-			if (_1.KillMonsterScore != 0)
+			if (p1.KillMonsterScore != 0)
 			{
-				KillMonsterScore = _1.KillMonsterScore;
+				KillMonsterScore = p1.KillMonsterScore;
 			}
-			if (_1.KillBossScore != 0)
+			if (p1.KillBossScore != 0)
 			{
-				KillBossScore = _1.KillBossScore;
+				KillBossScore = p1.KillBossScore;
 			}
-			if (_1.CompleteEventScore != 0)
+			if (p1.CompleteEventScore != 0)
 			{
-				CompleteEventScore = _1.CompleteEventScore;
+				CompleteEventScore = p1.CompleteEventScore;
 			}
-			if (_1.GotCurrencyScore != 0)
+			if (p1.GotCurrencyScore != 0)
 			{
-				GotCurrencyScore = _1.GotCurrencyScore;
+				GotCurrencyScore = p1.GotCurrencyScore;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TotalScore = _1.ReadInt32();
+				TotalScore = p1.ReadInt32();
 				break;
 			case 16u:
-				HighestLevelScore = _1.ReadInt32();
+				HighestLevelScore = p1.ReadInt32();
 				break;
 			case 24u:
-				KillMonsterScore = _1.ReadInt32();
+				KillMonsterScore = p1.ReadInt32();
 				break;
 			case 32u:
-				KillBossScore = _1.ReadInt32();
+				KillBossScore = p1.ReadInt32();
 				break;
 			case 40u:
-				CompleteEventScore = _1.ReadInt32();
+				CompleteEventScore = p1.ReadInt32();
 				break;
 			case 48u:
-				GotCurrencyScore = _1.ReadInt32();
+				GotCurrencyScore = p1.ReadInt32();
 				break;
 			}
 		}

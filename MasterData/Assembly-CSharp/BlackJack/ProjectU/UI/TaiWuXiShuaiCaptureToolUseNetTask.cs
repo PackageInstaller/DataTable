@@ -12,11 +12,11 @@ public sealed class TaiWuXiShuaiCaptureToolUseNetTask : NetWorkTaskBase<TaiWuXiS
 
 	public TaiWuXiShuaiCaptureToolUseResult ToolUseResult { get; private set; }
 
-	public TaiWuXiShuaiCaptureToolUseNetTask(int _1, long _1, int _1)
+	public TaiWuXiShuaiCaptureToolUseNetTask(int p1, long p2, int p3)
 	{
-		m_entryId = _1;
-		m_sessionId = _1;
-		m_toolId = _1;
+		m_entryId = p1;
+		m_sessionId = p2;
+		m_toolId = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -36,12 +36,12 @@ public sealed class TaiWuXiShuaiCaptureToolUseNetTask : NetWorkTaskBase<TaiWuXiS
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnAck(int _1, TaiWuXiShuaiCaptureToolUseResult _1)
+	private void OnAck(int p1, TaiWuXiShuaiCaptureToolUseResult p2)
 	{
-		if (_1 == null || (_1.EntryId == m_entryId && _1.SessionId == m_sessionId && _1.ToolId == m_toolId))
+		if (p2 == null || (p2.EntryId == m_entryId && p2.SessionId == m_sessionId && p2.ToolId == m_toolId))
 		{
-			Result = _1;
-			ToolUseResult = _1;
+			Result = p1;
+			ToolUseResult = p2;
 			OnTransactionComplete();
 		}
 	}

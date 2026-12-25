@@ -12,9 +12,9 @@ public class MissionCompletedAllConfirmReqNetTask : MissionNetTask
 
 	public MissionType MissionType { get; private set; }
 
-	public MissionCompletedAllConfirmReqNetTask(MissionType _1)
+	public MissionCompletedAllConfirmReqNetTask(MissionType p1)
 	{
-		MissionType = _1;
+		MissionType = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -34,10 +34,10 @@ public class MissionCompletedAllConfirmReqNetTask : MissionNetTask
 		m_playerContext.EventOnMissionCompletedAllConfirmAck -= OnMissionCompletedAllConfirmAck;
 	}
 
-	private void OnMissionCompletedAllConfirmAck(int _1, List<BagItem> _1, List<BagItem> _1)
+	private void OnMissionCompletedAllConfirmAck(int p1, List<BagItem> p2, List<BagItem> p3)
 	{
-		Rewards = _1;
-		NoviceSpeedRewards = _1;
-		OnMessageAck(_1);
+		Rewards = p2;
+		NoviceSpeedRewards = p3;
+		OnMessageAck(p1);
 	}
 }

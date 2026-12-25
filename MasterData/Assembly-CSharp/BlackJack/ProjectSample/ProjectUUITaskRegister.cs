@@ -21,47 +21,47 @@ public class ProjectUUITaskRegister
 
 	private static readonly Dictionary<SubUIGroup, List<string>> s_subUIGroupTaskNameDict = new Dictionary<SubUIGroup, List<string>>();
 
-	public static bool IsUITaskInSubUIGroup(string _1, SubUIGroup _1)
+	public static bool IsUITaskInSubUIGroup(string p1, SubUIGroup p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return false;
 		}
-		if (s_subUIGroupTaskNameDict.TryGetValue(_1, out var value))
+		if (s_subUIGroupTaskNameDict.TryGetValue(p2, out var value))
 		{
-			return value.Contains(_1);
+			return value.Contains(p1);
 		}
 		return false;
 	}
 
-	public static void StopUITaskBySubUIGroup(SubUIGroup _1, string _1 = null)
+	public static void StopUITaskBySubUIGroup(SubUIGroup p1, string p2 = null)
 	{
-		if (!s_subUIGroupTaskNameDict.TryGetValue(_1, out var value))
+		if (!s_subUIGroupTaskNameDict.TryGetValue(p1, out var value))
 		{
 			return;
 		}
 		for (int num = value.Count - 1; num >= 0; num--)
 		{
 			string text = value.get_Item(num);
-			if (!(text == _1))
+			if (!(text == p2))
 			{
-				UIManager.Instance.FindUITaskWithName(text, _1: false)?.Stop();
+				UIManager.Instance.FindUITaskWithName(text, p2: false)?.Stop();
 			}
 		}
 	}
 
-	private static void RegisterUITaskSubGroup(string _1, SubUIGroup _1)
+	private static void RegisterUITaskSubGroup(string p1, SubUIGroup p2)
 	{
-		if (_1 != SubUIGroup.None && !string.IsNullOrEmpty(_1))
+		if (p2 != SubUIGroup.None && !string.IsNullOrEmpty(p1))
 		{
-			if (!s_subUIGroupTaskNameDict.TryGetValue(_1, out var value))
+			if (!s_subUIGroupTaskNameDict.TryGetValue(p2, out var value))
 			{
 				value = new List<string>();
-				s_subUIGroupTaskNameDict.set_Item(_1, value);
+				s_subUIGroupTaskNameDict.set_Item(p2, value);
 			}
-			if (!value.Contains(_1))
+			if (!value.Contains(p1))
 			{
-				value.Add(_1);
+				value.Add(p1);
 			}
 		}
 	}
@@ -109,6 +109,7 @@ public class ProjectUUITaskRegister
 		RegisterUITask(typeof(CharacterSkinUITask), UIGroup.GameLogic);
 		RegisterUITask(typeof(BagSkinGiftUITask), UIGroup.GameLogic);
 		RegisterUITask(typeof(FunctionDescUITask), UIGroup.GameLogic);
+		RegisterUITask(typeof(MajorBattleFieldBattleSupplyUITask), UIGroup.GameLogic);
 		RegisterUITask(typeof(StoreItemBuyUITask), UIGroup.GameLogic);
 		RegisterUITask(typeof(CampRewardUITask), UIGroup.GameLogic);
 		RegisterUITask(typeof(CharacterEvaluateTipUITask), UIGroup.GameLogic);
@@ -457,6 +458,7 @@ public class ProjectUUITaskRegister
 		RegisterUITask(typeof(SimulationGameCommentUITask), UIGroup.GameLogicOutofBattle);
 		RegisterUITask(typeof(SimulationGameEntryUITask), UIGroup.GameLogicOutofBattle);
 		RegisterUITask(typeof(SimulationGameMainUITask), UIGroup.GameLogicOutofBattle);
+		RegisterUITask(typeof(SimulationGamePerformanceUITask), UIGroup.GameLogicOutofBattle);
 		RegisterUITask(typeof(SimulationGamePerformanceTuneUITask), UIGroup.GameLogicOutofBattle);
 		RegisterUITask(typeof(SimulationGameReportUITask), UIGroup.GameLogicOutofBattle);
 		RegisterUITask(typeof(SimulationGameRecruitActorSuccessUITask), UIGroup.GameLogicOutofBattle);
@@ -487,6 +489,19 @@ public class ProjectUUITaskRegister
 		RegisterUITask(typeof(JianghuPracticeEventDetailUITask), UIGroup.GameLogicOutofBattle);
 		RegisterUITask(typeof(GreenSnakeUITask), UIGroup.GameLogicOutofBattle);
 		RegisterUITask(typeof(GreenSnakeEntryUITask), UIGroup.GameLogicOutofBattle);
+		RegisterUITask(typeof(MajorBattleFieldEntryUITask), UIGroup.GameLogicOutofBattle);
+		RegisterUITask(typeof(MajorBattleFieldEasterEggUITask), UIGroup.GameLogicOutofBattle);
+		RegisterUITask(typeof(MajorBattleFieldDifficultyUITask), UIGroup.GameLogicOutofBattle);
+		RegisterUITask(typeof(MajorBattleFieldLevelDetailUITask), UIGroup.GameLogicOutofBattle);
+		RegisterUITask(typeof(MajorBattleFieldSwitchDaysUITask), UIGroup.GameLogicOutofBattle);
+		RegisterUITask(typeof(MajorBattleFieldNotificationUITask), UIGroup.GameLogicOutofBattle);
+		RegisterUITask(typeof(MajorBattleFieldDeployUITask), UIGroup.GameLogicOutofBattle);
+		RegisterUITask(typeof(MajorBattleFieldMapUITask), UIGroup.GameLogicOutofBattle);
+		RegisterUITask(typeof(MajorBattleFieldStageUITask), UIGroup.GameLogicOutofBattle);
+		RegisterUITask(typeof(MajorBattleFieldResultUITask), UIGroup.GameLogicOutofBattle);
+		RegisterUITask(typeof(MajorBattleFieldPrepareUITask), UIGroup.GameLogicOutofBattle);
+		RegisterUITask(typeof(MajorBattleFieldCommanderEffectUITask), UIGroup.GameLogicOutofBattle);
+		RegisterUITask(typeof(MajorBattleFieldFeaturedCharacterUITask), UIGroup.GameLogicOutofBattle);
 		RegisterUITask(typeof(GreenSnakeEventListUITask), UIGroup.GameLogicOutofBattle);
 		RegisterUITask(typeof(YiJianLuMainUITask), UIGroup.GameLogicOutofBattle);
 		RegisterUITask(typeof(YiJianLuBookUITask), UIGroup.GameLogicOutofBattle);
@@ -782,6 +797,7 @@ public class ProjectUUITaskRegister
 		RegisterUITask(typeof(BotGameChallengeLevelUITask), UIGroup.GameLogicOutofBattle);
 		RegisterUITask(typeof(BotGameChallengeSummaryUITask), UIGroup.GameLogicOutofBattle);
 		RegisterUITask(typeof(BotGameChampionsListUITask), UIGroup.GameLogicOutofBattle);
+		RegisterUITask(typeof(BotGamePopularityWinnersUITask), UIGroup.GameLogicOutofBattle);
 		RegisterUITask(typeof(ActivityVoteResultUITask), UIGroup.GameLogicOutofBattle);
 		RegisterUITask(typeof(BotGameBetRuleUITask), UIGroup.GameLogicOutofBattle);
 		RegisterUITask(typeof(PeakArenaSeasonDataMainUITask), UIGroup.GameLogicOutofBattle);
@@ -902,14 +918,14 @@ public class ProjectUUITaskRegister
 		SetUITaskGroupConflict(UIGroup.GameLogicInBattle, UIGroup.GameLogicOutofBattle);
 	}
 
-	private static void RegisterUITask(Type _1, UIGroup _1, SubUIGroup _1 = SubUIGroup.None)
+	private static void RegisterUITask(Type p1, UIGroup p2, SubUIGroup p3 = SubUIGroup.None)
 	{
-		UIManager.Instance.RegisterUITaskWithGroup(_1.Name, new TypeDNName(_1.FullName), (int)_1);
-		RegisterUITaskSubGroup(_1.Name, _1);
+		UIManager.Instance.RegisterUITaskWithGroup(p1.Name, new TypeDNName(p1.FullName), (int)p2);
+		RegisterUITaskSubGroup(p1.Name, p3);
 	}
 
-	private static void SetUITaskGroupConflict(UIGroup _1, UIGroup _1)
+	private static void SetUITaskGroupConflict(UIGroup p1, UIGroup p2)
 	{
-		UIManager.Instance.SetUITaskGroupConflict((uint)_1, (uint)_1);
+		UIManager.Instance.SetUITaskGroupConflict((uint)p1, (uint)p2);
 	}
 }

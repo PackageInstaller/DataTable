@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class ChasmScheduleInfo
 {
 	[CompilerGenerated]
-	private int _0024kdA;
+	private int _0024cDA;
 
 	[CompilerGenerated]
-	private DateTime _0024KdA;
+	private DateTime _0024CDA;
 
 	[CompilerGenerated]
-	private DateTime _0024ldA;
+	private DateTime _0024dDA;
 
 	[CompilerGenerated]
-	private int _0024LdA;
+	private int _0024DDA;
 
 	public int ChasmId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024kdA;
+			return _0024cDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kdA = value;
+			_0024cDA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class ChasmScheduleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KdA;
+			return _0024CDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KdA = value;
+			_0024CDA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class ChasmScheduleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ldA;
+			return _0024dDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ldA = value;
+			_0024dDA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class ChasmScheduleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LdA;
+			return _0024DDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LdA = value;
+			_0024DDA = value;
 		}
 	}
 }

@@ -63,26 +63,26 @@ public class RiftReviewDifficultySelectionUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_toggleGroup._0024USb(m_challengeButton);
-		m_toggleGroup._0024USb(m_hardButton);
-		m_hardButton._0024xSb(RiftChapterDifficult.RiftChapterDifficult_Hard);
-		m_challengeButton._0024xSb(RiftChapterDifficult.RiftChapterDifficult_Difficult);
+		m_toggleGroup._0024cTb(m_challengeButton);
+		m_toggleGroup._0024cTb(m_hardButton);
+		m_hardButton._0024ETb(RiftChapterDifficult.RiftChapterDifficult_Hard);
+		m_challengeButton._0024ETb(RiftChapterDifficult.RiftChapterDifficult_Difficult);
 		m_toggleGroup.actionOnSelectionChanged = OnSelectionChanged;
 		m_levelText.AddRange(new Text[2] { m_hardLevelText, m_challengeLevelText });
 		m_awardGroup.AddRange(new Transform[2] { m_hardAwardImageGroup, m_challengeAwardImageGroup });
 		SetButtonClickListener("m_confirmBtn", OnConfirmButtonClick);
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(RiftChapterDifficult _1, RiftChapterDifficult _1)
+	public void UpdateView(RiftChapterDifficult p1, RiftChapterDifficult p2)
 	{
-		m_selectedDifficulty = _1;
-		m_currDifficulty = _1;
+		m_selectedDifficulty = p2;
+		m_currDifficulty = p1;
 		UpdateLevelUIState();
 		UpdateLevelText();
 		UpdateLevelAwardImage();
@@ -93,19 +93,19 @@ public class RiftReviewDifficultySelectionUIController : UIControllerBase
 		switch (m_selectedDifficulty)
 		{
 		case RiftChapterDifficult.RiftChapterDifficult_Hard:
-			m_toggleGroup._0024tSb(m_hardButton, _1: true);
+			m_toggleGroup._0024ATb(m_hardButton, p2: true);
 			break;
 		case RiftChapterDifficult.RiftChapterDifficult_Difficult:
-			m_toggleGroup._0024tSb(m_challengeButton, _1: true);
+			m_toggleGroup._0024ATb(m_challengeButton, p2: true);
 			break;
 		}
 		switch (m_currDifficulty)
 		{
 		case RiftChapterDifficult.RiftChapterDifficult_Hard:
-			m_currLevelUIStateController.SetToUIStateExtra("Hard", true);
+			m_currLevelUIStateController.SetToUIStateExtra("Hard", p2: true);
 			break;
 		case RiftChapterDifficult.RiftChapterDifficult_Difficult:
-			m_currLevelUIStateController.SetToUIStateExtra("Challenge", true);
+			m_currLevelUIStateController.SetToUIStateExtra("Challenge", p2: true);
 			break;
 		case RiftChapterDifficult.RiftChapterDifficult_Normal:
 			break;
@@ -136,13 +136,13 @@ public class RiftReviewDifficultySelectionUIController : UIControllerBase
 				if (sprite != null)
 				{
 					componentsInChildren[num2].sprite = sprite;
-					componentsInChildren[num2].SetEnableSafely(_1: true);
+					componentsInChildren[num2].SetEnableSafely(p2: true);
 				}
 				else
 				{
 					componentsInChildren[num2].sprite = null;
 					componentsInChildren[num2].color = Color.white;
-					componentsInChildren[num2].SetEnableSafely(_1: true);
+					componentsInChildren[num2].SetEnableSafely(p2: true);
 				}
 				num2++;
 			}
@@ -150,7 +150,7 @@ public class RiftReviewDifficultySelectionUIController : UIControllerBase
 		}
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		if (EventOnConfirmButtonClick != null)
 		{
@@ -158,8 +158,8 @@ public class RiftReviewDifficultySelectionUIController : UIControllerBase
 		}
 	}
 
-	private void OnSelectionChanged(ToggleStateBtnUIController _1)
+	private void OnSelectionChanged(ToggleStateBtnUIController p1)
 	{
-		m_selectedDifficulty = (RiftChapterDifficult)_1._0024XSb();
+		m_selectedDifficulty = (RiftChapterDifficult)p1._0024fTb();
 	}
 }

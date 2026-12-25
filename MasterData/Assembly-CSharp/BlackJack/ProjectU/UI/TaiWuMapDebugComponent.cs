@@ -50,77 +50,77 @@ public class TaiWuMapDebugComponent : TaiWuMapComponentBase
 		return true;
 	}
 
-	private RectTransform FindOrCreateGridCoordinateDebugRoot(TaiWuMapLoadedRuntime _1)
+	private RectTransform FindOrCreateGridCoordinateDebugRoot(TaiWuMapLoadedRuntime p1)
 	{
-		if (_1 == null || _1.GeneratedRoot == null)
+		if (p1 == null || p1.GeneratedRoot == null)
 		{
 			return null;
 		}
-		RectTransform rectTransform = TaiWuUnrealSeaUIUtility.FindRectTransform(_1.GeneratedRoot, "GridCoordinateDebugRoot");
+		RectTransform rectTransform = TaiWuUnrealSeaUIUtility.FindRectTransform(p1.GeneratedRoot, "GridCoordinateDebugRoot");
 		if (rectTransform != null)
 		{
-			rectTransform.gameObject.SetActiveSafely(_1: false);
+			rectTransform.gameObject.SetActiveSafely(p2: false);
 			return rectTransform;
 		}
 		GameObject gameObject = new GameObject("GridCoordinateDebugRoot", typeof(RectTransform));
-		gameObject.layer = _1.GeneratedRoot.gameObject.layer;
-		gameObject.transform.SetParent(_1.GeneratedRoot, worldPositionStays: false);
+		gameObject.layer = p1.GeneratedRoot.gameObject.layer;
+		gameObject.transform.SetParent(p1.GeneratedRoot, worldPositionStays: false);
 		RectTransform component = gameObject.GetComponent<RectTransform>();
 		component.anchorMin = Vector2.zero;
 		component.anchorMax = Vector2.one;
 		component.offsetMin = Vector2.zero;
 		component.offsetMax = Vector2.zero;
-		component.pivot = _1.GeneratedRoot.pivot;
+		component.pivot = p1.GeneratedRoot.pivot;
 		component.localRotation = Quaternion.identity;
 		component.localScale = Vector3.one;
-		component.gameObject.SetActiveSafely(_1: false);
+		component.gameObject.SetActiveSafely(p2: false);
 		return component;
 	}
 
-	private void BuildGridCoordinateLabels(TaiWuMapLoadedRuntime _1)
+	private void BuildGridCoordinateLabels(TaiWuMapLoadedRuntime p1)
 	{
-		if (_1 == null || _1.MapEditor == null || _1.DebugRoot == null)
+		if (p1 == null || p1.MapEditor == null || p1.DebugRoot == null)
 		{
 			return;
 		}
 		Font builtinResource = Resources.GetBuiltinResource<Font>("Arial.ttf");
-		for (int i = 0; i < _1.MapEditor.Rows; i++)
+		for (int i = 0; i < p1.MapEditor.Rows; i++)
 		{
-			for (int j = 0; j < _1.MapEditor.Columns; j++)
+			for (int j = 0; j < p1.MapEditor.Columns; j++)
 			{
-				CreateGridCoordinateLabel(_1, builtinResource, j, i);
+				CreateGridCoordinateLabel(p1, builtinResource, j, i);
 			}
 		}
 	}
 
-	private void CreateGridCoordinateLabel(TaiWuMapLoadedRuntime _1, Font _1, int _1, int _1)
+	private void CreateGridCoordinateLabel(TaiWuMapLoadedRuntime p1, Font p2, int p3, int p4)
 	{
-		GameObject gameObject = new GameObject($"Grid_{_1}_{_1}", typeof(RectTransform), typeof(CanvasRenderer), typeof(Text));
-		gameObject.layer = _1.DebugRoot.gameObject.layer;
-		gameObject.transform.SetParent(_1.DebugRoot, worldPositionStays: false);
+		GameObject gameObject = new GameObject($"Grid_{p3}_{p4}", typeof(RectTransform), typeof(CanvasRenderer), typeof(Text));
+		gameObject.layer = p1.DebugRoot.gameObject.layer;
+		gameObject.transform.SetParent(p1.DebugRoot, worldPositionStays: false);
 		RectTransform component = gameObject.GetComponent<RectTransform>();
-		component.anchorMin = _1.DebugRoot.pivot;
-		component.anchorMax = _1.DebugRoot.pivot;
+		component.anchorMin = p1.DebugRoot.pivot;
+		component.anchorMax = p1.DebugRoot.pivot;
 		component.pivot = new Vector2(0.5f, 0.5f);
 		component.sizeDelta = new Vector2(80f, 32f);
-		component.anchoredPosition = CalculateVisualCenterLocalInDebugRoot(_1, _1, _1);
+		component.anchoredPosition = CalculateVisualCenterLocalInDebugRoot(p1, p3, p4);
 		component.localRotation = Quaternion.identity;
 		component.localScale = Vector3.one;
 		Text component2 = gameObject.GetComponent<Text>();
-		component2.font = _1;
-		component2.text = $"{_1},{_1}";
+		component2.font = p2;
+		component2.text = $"{p3},{p4}";
 		component2.fontSize = 20;
 		component2.alignment = TextAnchor.MiddleCenter;
 		component2.color = GridCoordinateLabelColor;
 		component2.raycastTarget = false;
 	}
 
-	private Vector2 CalculateVisualCenterLocalInDebugRoot(TaiWuMapLoadedRuntime _1, int _1, int _1)
+	private Vector2 CalculateVisualCenterLocalInDebugRoot(TaiWuMapLoadedRuntime p1, int p2, int p3)
 	{
 		TaiWuMapGridComponent taiWuMapGridComponent = ((Owner != null) ? Owner.GetMapComponent<TaiWuMapGridComponent>() : null);
-		if (taiWuMapGridComponent != null && taiWuMapGridComponent.TryGetGridLocalPosition(_1.MapId, _1, _1, _1.DebugRoot, out var _2))
+		if (taiWuMapGridComponent != null && taiWuMapGridComponent.TryGetGridLocalPosition(p1.MapId, p2, p3, p1.DebugRoot, out var p4))
 		{
-			return _2;
+			return p4;
 		}
 		return Vector2.zero;
 	}

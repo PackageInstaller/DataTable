@@ -33,10 +33,10 @@ public class CloudGalleryExtraScoreActorItemUI : UIControllerBase
 		}
 	}
 
-	public void RefreshUI(int _1, bool _1)
+	public void RefreshUI(int p1, bool p2)
 	{
-		m_charId = _1;
-		m_mainUIState.SetToUIStateExtra(_1 ? "Grey" : "Normal", true);
-		UIUtility.SetSmallHeadIcon(m_headImage, m_qualityImage, _1);
+		m_charId = p1;
+		m_mainUIState.SetToUIStateExtra(p2 ? "Grey" : "Normal", p2: true);
+		UIUtility.SetSmallHeadIcon(m_headImage, m_qualityImage, p1);
 	}
 }

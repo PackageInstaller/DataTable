@@ -22,28 +22,28 @@ public class BFMissionDayBtnUIController : MonoBehaviour
 		GetComponent<Button>().onClick.AddListener(OnBtnClick);
 	}
 
-	public void UpdateInfo(int _1, Action<int> _1)
+	public void UpdateInfo(int p1, Action<int> p2)
 	{
-		m_index = _1;
-		m_eventOnClick = _1;
+		m_index = p1;
+		m_eventOnClick = p2;
 	}
 
-	public void UpdateState(bool _1, bool _1)
+	public void UpdateState(bool p1, bool p2)
 	{
-		OperateBackFlowUtil.GetBackFlowActivityBase()?._0024fIe();
+		OperateBackFlowUtil.GetBackFlowActivityBase()?._0024uJe();
 		bool flag = OperateBackFlowUtil.GetMissionDay() > m_index;
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
-		if (_1)
+		string p3;
+		if (p1)
 		{
-			text = "Select";
+			p3 = "Select";
 		}
 		else
 		{
-			text = (flag ? "Unselect" : "Lock");
+			p3 = (flag ? "Unselect" : "Lock");
 		}
-		stateCtrl.SetToUIStateExtra(text, true, false);
-		m_redMark.SetActiveSafely(_1);
+		stateCtrl.SetToUIStateExtra(p3, p2: true, p3: false);
+		m_redMark.SetActiveSafely(p2);
 	}
 
 	private void OnBtnClick()

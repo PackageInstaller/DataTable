@@ -12,9 +12,9 @@ public class JiuRuCompanionSweepNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public JiuRuCompanionSweepNetTask(int _1)
+	public JiuRuCompanionSweepNetTask(int p1)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -34,9 +34,9 @@ public class JiuRuCompanionSweepNetTask : NetWorkTaskBase
 		m_playerContext.EventOnJiuruCompanionSweepAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1, List<BagItem> _1)
+	private void OnAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

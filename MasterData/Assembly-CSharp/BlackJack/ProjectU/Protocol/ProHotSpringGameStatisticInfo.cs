@@ -54,12 +54,12 @@ public sealed class ProHotSpringGameStatisticInfo : IMessage<ProHotSpringGameSta
 	}
 
 	[DebuggerNonUserCode]
-	public ProHotSpringGameStatisticInfo(ProHotSpringGameStatisticInfo _1)
+	public ProHotSpringGameStatisticInfo(ProHotSpringGameStatisticInfo p1)
 		: this()
 	{
-		Score_ = _1.Score_;
-		RoleInfos_ = _1.RoleInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Score_ = p1.Score_;
+		RoleInfos_ = p1.RoleInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProHotSpringGameStatisticInfo : IMessage<ProHotSpringGameSta
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProHotSpringGameStatisticInfo);
+		return Equals(p1 as ProHotSpringGameStatisticInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProHotSpringGameStatisticInfo _1)
+	public bool Equals(ProHotSpringGameStatisticInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (!RoleInfos_.Equals(_1.RoleInfos_))
+		if (!RoleInfos_.Equals(p1.RoleInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProHotSpringGameStatisticInfo : IMessage<ProHotSpringGameSta
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Score != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Score);
 		}
-		RoleInfos_.WriteTo(_1, _repeated_RoleInfos_codec);
+		RoleInfos_.WriteTo(p1, _repeated_RoleInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProHotSpringGameStatisticInfo : IMessage<ProHotSpringGameSta
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProHotSpringGameStatisticInfo _1)
+	public void MergeFrom(ProHotSpringGameStatisticInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			RoleInfos_.Add(_1.RoleInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			RoleInfos_.Add(p1.RoleInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 18u:
-				RoleInfos_.AddEntriesFrom(_1, _repeated_RoleInfos_codec);
+				RoleInfos_.AddEntriesFrom(p1, _repeated_RoleInfos_codec);
 				break;
 			}
 		}

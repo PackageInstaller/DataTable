@@ -13,8 +13,8 @@ public class RiderShiChangeProcessClip : ActionProcessClip
 			return;
 		}
 		BattleActorInfoManager.Instance.UpdateRiderShi(actionProcessRiderShiChange.m_actorId, actionProcessRiderShiChange.m_riderShiChangeValue, actionProcessRiderShiChange.m_riderShiTotalValue);
-		Singleton<EventManager>.Instance._0024VNb(EventID.SceneActorRiderShiChange, actionProcessRiderShiChange.m_actorId);
-		Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcessRiderShiChange, null);
+		Singleton<EventManager>.Instance._0024BOb(EventID.SceneActorRiderShiChange, actionProcessRiderShiChange.m_actorId);
+		Singleton<EventManager>.Instance._0024cOb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcessRiderShiChange, null);
 		End();
 	}
 }

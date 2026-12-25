@@ -12,7 +12,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(CharacterEquipForgeUITask).Name)
+public sealed class CharacterEquipForgeUITask(string p1) : UITask(typeof(CharacterEquipForgeUITask).Name)
 {
 	public enum ForgePanelMode
 	{
@@ -98,16 +98,16 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CharacterEquipForgeUITask StartTask(int _1, CharacterEquipInfo _1, UIIntent _1, ForgePanelMode _1 = ForgePanelMode.Upgrade, bool _1 = true, CharacterDetailDataType _1 = CharacterDetailDataType.Normal, EquipSeparatorType _1 = EquipSeparatorType.EquipSeparatorType_Unknow, Action<bool> _1 = null)
+	public static CharacterEquipForgeUITask StartTask(int p1, CharacterEquipInfo p2, UIIntent p3, ForgePanelMode p4 = ForgePanelMode.Upgrade, bool p5 = true, CharacterDetailDataType p6 = CharacterDetailDataType.Normal, EquipSeparatorType p7 = EquipSeparatorType.EquipSeparatorType_Unknow, Action<bool> p8 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CharacterEquipForgeUITask).Name);
-		uIIntentReturnable.SetParam("CharacterEquipInfo", _1);
-		uIIntentReturnable.SetParam("CharacterId", _1);
-		uIIntentReturnable.SetParam("PanelMode", _1);
-		uIIntentReturnable.SetParam("CharLst", _1);
-		uIIntentReturnable.SetParam("CharDataType", _1);
-		uIIntentReturnable.SetParam("equipType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) is CharacterEquipForgeUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(CharacterEquipForgeUITask).Name);
+		uIIntentReturnable.SetParam("CharacterEquipInfo", p2);
+		uIIntentReturnable.SetParam("CharacterId", p1);
+		uIIntentReturnable.SetParam("PanelMode", p4);
+		uIIntentReturnable.SetParam("CharLst", p5);
+		uIIntentReturnable.SetParam("CharDataType", p6);
+		uIIntentReturnable.SetParam("equipType", p7);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p8) is CharacterEquipForgeUITask result))
 		{
 			Debug.LogError("start CharacterEquipForgeUITask error! ");
 			return null;
@@ -115,61 +115,61 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1 as UIIntentCustom);
+		InitDataFromIntent(p1 as UIIntentCustom);
 		RegisterEvent();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Character_0");
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
 	{
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		UnRegisterEvent();
 		base.OnStop();
 	}
 
 	protected override void OnPause()
 	{
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		UnRegisterEvent();
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1 as UIIntentCustom, _1: true);
+		InitDataFromIntent(p1 as UIIntentCustom, p2: true);
 		RegisterEvent();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Character_0");
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Character_0");
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	public void RegisterEvent()
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnPlayerInfoInitEnd += PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
-		Singleton<EventManager>.Instance._0024QNb<CharacterEquipType>(EventID.CharcaterOneClickEquip, OnEquipOnClick);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Wob<CharacterEquipType>(EventID.CharcaterOneClickEquip, OnEquipOnClick);
 	}
 
 	public void UnRegisterEvent()
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
-		Singleton<EventManager>.Instance._0024tNb<CharacterEquipType>(EventID.CharcaterOneClickEquip, OnEquipOnClick);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024zob<CharacterEquipType>(EventID.CharcaterOneClickEquip, OnEquipOnClick);
 	}
 
 	private void PlayerContext_OnPlayerInfoInitEnd()
@@ -188,9 +188,9 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		}
 	}
 
-	private void OnEquipOnClick(CharacterEquipType _1)
+	private void OnEquipOnClick(CharacterEquipType p1)
 	{
-		m_equipInfo = m_staticActor._0024DLd(_1);
+		m_equipInfo = m_staticActor._0024FMd(p1);
 		EnablePipelineStateMask(PipeLineStateMaskType.Upgrade);
 		StartUpdatePipeLine();
 	}
@@ -262,12 +262,12 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 			m_playerResourceCtrl.InitCurrencyInfo(new ShowCurrencyType[1]);
 			m_playerResourceCtrl.m_belongTask = this;
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.JewelryPlanAppliedToChar, OnEnchantmentOnCharChanged);
+		Singleton<EventManager>.Instance._0024wob(EventID.JewelryPlanAppliedToChar, OnEnchantmentOnCharChanged);
 	}
 
-	private void OnJewelryPlanClick(UIControllerBase _1)
+	private void OnJewelryPlanClick(UIControllerBase p1)
 	{
-		EnchantmentSetUITask.StartUITask((_1 as CharacterEquipForgeUIController).m_staticActor._0024MIC());
+		EnchantmentSetUITask.StartUITask((p1 as CharacterEquipForgeUIController).m_staticActor._0024IJC());
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -292,7 +292,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 			m_enchanteResultCtrl.EventOnAgain -= EnchanteResultUIController_OnAgain;
 			m_enchanteResultCtrl.EventOnSave -= EnchanteResultUIController_OnSave;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.JewelryPlanAppliedToChar, OnEnchantmentOnCharChanged);
+		Singleton<EventManager>.Instance._0024Yob(EventID.JewelryPlanAppliedToChar, OnEnchantmentOnCharChanged);
 	}
 
 	protected override void UpdateView()
@@ -302,7 +302,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 			return;
 		}
 		m_staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_chrID);
-		m_equipInfo = m_staticActor._0024DLd(m_equipInfo.EquipType);
+		m_equipInfo = m_staticActor._0024FMd(m_equipInfo.EquipType);
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
 			mChrList = null;
@@ -310,7 +310,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 			if (CharacterListUITask.s_Instance != null && m_enableCharLst)
 			{
 				mChrList = CharacterListUITask.s_Instance.CurShowList;
-				m_curChrIdx = mChrList.FindIndex((CharacterShowInfo characterShowInfo) => characterShowInfo.m_confInfo.ID == m_chrID);
+				m_curChrIdx = mChrList.FindIndex((CharacterShowInfo p1) => p1.m_confInfo.ID == m_chrID);
 			}
 			PlayUIProcess(m_mainCtrl.CreateShowPanelState());
 			m_mainCtrl.InitUI(m_enableCharLst, m_charDataType);
@@ -336,13 +336,13 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		}
 	}
 
-	public void SwitchToChar(bool _1)
+	public void SwitchToChar(bool p1)
 	{
 		if (m_curChrIdx < 0 || mChrList == null || mChrList.Count == 0)
 		{
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
 			m_curChrIdx--;
 		}
@@ -367,11 +367,11 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		}
 		if (m_mainCtrl.m_equipInfo != null)
 		{
-			m_equipInfo = m_staticActor._0024DLd(m_mainCtrl.m_equipInfo.EquipType);
+			m_equipInfo = m_staticActor._0024FMd(m_mainCtrl.m_equipInfo.EquipType);
 		}
 		else
 		{
-			m_equipInfo = m_staticActor._0024DLd(CharacterEquipType.CharacterEquipType_Cuirass);
+			m_equipInfo = m_staticActor._0024FMd(CharacterEquipType.CharacterEquipType_Cuirass);
 		}
 		if (m_staticActor == null)
 		{
@@ -379,7 +379,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		}
 		else
 		{
-			m_mainCtrl.ShowView(m_staticActor, m_equipInfo, m_panelMode, _1: true);
+			m_mainCtrl.ShowView(m_staticActor, m_equipInfo, m_panelMode, p4: true);
 		}
 	}
 
@@ -402,29 +402,29 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		m_panelMode = ForgePanelMode.Upgrade;
 	}
 
-	private void CharacterEquipForgeUIController_OnExplainCb(UIControllerBase _1)
+	private void CharacterEquipForgeUIController_OnExplainCb(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_EquipEnhance);
 	}
 
-	private void OnWeaponOneClickCb(UIControllerBase _1)
+	private void OnWeaponOneClickCb(UIControllerBase p1)
 	{
-		OneGradePanelUITask.StartUITask(OneGradePanelUITask.CharOneGradePanelType.Equip, m_staticActor._0024MIC(), m_equipInfo.EquipType);
+		OneGradePanelUITask.StartUITask(OneGradePanelUITask.CharOneGradePanelType.Equip, m_staticActor._0024IJC(), m_equipInfo.EquipType);
 	}
 
-	private void CharacterEquipForgeUIController_OnRecommendClick(int _1)
+	private void CharacterEquipForgeUIController_OnRecommendClick(int p1)
 	{
-		EnchantmentSuitableCharactersUITask.StartTask(null, _1);
+		EnchantmentSuitableCharactersUITask.StartTask(null, p1);
 	}
 
-	private void CharacterEquipForgeUIController_OnSuitClick(int _1)
+	private void CharacterEquipForgeUIController_OnSuitClick(int p1)
 	{
-		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1);
-		StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(m_staticActor._0024MIC()) as StaticActor;
+		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(p1);
+		StaticActor staticActor = GameStaticVar.gamePlayer._0024snD(m_staticActor._0024IJC()) as StaticActor;
 		if (staticActor != null)
 		{
-			InstanceBagItem instanceBagItem = staticActor._0024ELd(configDataEnchantmentScrollInfo.Equip);
-			if (instanceBagItem != null && instanceBagItem.m_itemId == _1)
+			InstanceBagItem instanceBagItem = staticActor._0024GMd(configDataEnchantmentScrollInfo.Equip);
+			if (instanceBagItem != null && instanceBagItem.m_itemId == p1)
 			{
 				EnchantmentTipUITask.StartUITask(instanceBagItem, staticActor);
 				return;
@@ -432,13 +432,13 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		}
 		foreach (ConfigDataJewelrySuitInfo value in ConfigDataLoader.Instance.GetAllConfigDataJewelrySuitInfo().Values)
 		{
-			if (!value.Jewelries.Contains(_1))
+			if (!value.Jewelries.Contains(p1))
 			{
 				continue;
 			}
 			List<int> list = new List<int>();
-			list.Add(_1);
-			foreach (CharacterEquipInfo item in staticActor._0024eLd())
+			list.Add(p1);
+			foreach (CharacterEquipInfo item in staticActor._0024gMd())
 			{
 				if (item != null && item.EquipType != configDataEnchantmentScrollInfo.Equip)
 				{
@@ -450,31 +450,31 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		}
 	}
 
-	private void CharacterEquipForgeUIController_OnPanelModeChg(ForgePanelMode _1)
+	private void CharacterEquipForgeUIController_OnPanelModeChg(ForgePanelMode p1)
 	{
-		m_panelMode = _1;
+		m_panelMode = p1;
 	}
 
-	private void CharacterEquipForgeUIController_EventOnEquiptChg(CharacterEquipInfo _1)
+	private void CharacterEquipForgeUIController_EventOnEquiptChg(CharacterEquipInfo p1)
 	{
-		m_equipInfo = _1;
+		m_equipInfo = p1;
 	}
 
-	private void CharacterEquipForgeUIController_OnGetPathCb(ItemType _1, int _1, int _1)
+	private void CharacterEquipForgeUIController_OnGetPathCb(ItemType p1, int p2, int p3)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, m_currIntent, _1);
+		ItemGetApproachUITask.StartUITask(p1, p2, m_currIntent, p3);
 	}
 
-	private void CharacterEquipForgeUIController_OnUpgrade(int _1, CharacterEquipType _1)
+	private void CharacterEquipForgeUIController_OnUpgrade(int p1, CharacterEquipType p2)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhance))
 		{
 			return;
 		}
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024WMD(_1, _1, out _2))
+		int p3 = 0;
+		if (!m_playerContext.GamePlayer._0024YND(p1, p2, out p3))
 		{
-			switch (_2)
+			switch (p3)
 			{
 			case 3501:
 			{
@@ -486,7 +486,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 				for (int i = 0; i < confEquipEnhanceInfo.NeedItems.Count; i++)
 				{
 					int count = confEquipEnhanceInfo.NeedItems.get_Item(i).Count;
-					if (m_playerContext.GamePlayer._0024Qtd(confEquipEnhanceInfo.NeedItems.get_Item(i).ItemId, confEquipEnhanceInfo.NeedItems.get_Item(i).ItemType) < count)
+					if (m_playerContext.GamePlayer._0024Sud(confEquipEnhanceInfo.NeedItems.get_Item(i).ItemId, confEquipEnhanceInfo.NeedItems.get_Item(i).ItemType) < count)
 					{
 						ItemGetApproachUITask.StartUITask(ItemType.ItemType_Material, confEquipEnhanceInfo.NeedItems.get_Item(i).ItemId, m_currIntent, count);
 						break;
@@ -498,7 +498,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 				ItemGetApproachUITask.StartUITask(ItemType.ItemType_Currency, 1, m_currIntent);
 				break;
 			}
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 		}
 		else
 		{
@@ -506,7 +506,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 			{
 				return;
 			}
-			CharacterEquipEnhanceNetTask characterEquipEnhanceNetTask = new CharacterEquipEnhanceNetTask(_1, _1);
+			CharacterEquipEnhanceNetTask characterEquipEnhanceNetTask = new CharacterEquipEnhanceNetTask(p1, p2);
 			characterEquipEnhanceNetTask.EventOnStop += (Task task) =>
 			{
 				if (task is CharacterEquipEnhanceNetTask { IsNetworkError: false } characterEquipEnhanceNetTask2)
@@ -530,30 +530,30 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		}
 	}
 
-	private void CharacterEquipForgeUIController_OnEnchante(int _1, CharacterEquipType _1, long _1, bool _1)
+	private void CharacterEquipForgeUIController_OnEnchante(int p1, CharacterEquipType p2, long p3, bool p4)
 	{
-		int scrollInlaidCharId = CustomizedCharacterUIUtility.GetScrollInlaidCharId(m_charDataType, _1);
+		int scrollInlaidCharId = CustomizedCharacterUIUtility.GetScrollInlaidCharId(m_charDataType, p3);
 		if (scrollInlaidCharId > 0 && MessageBox.NeedConfirm(ENMessageBoxConfirmMask.ScrollInLayWarning))
 		{
 			IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, scrollInlaidCharId);
-			string arg = ((staticActor != null) ? ConfigDataUtils._0024MGb(staticActor._0024Old().NameStrKey) : "");
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ScrollInLayed);
-			InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024JhD<InstanceBagItem>(_1);
+			string arg = ((staticActor != null) ? ConfigDataUtils._0024Shb(staticActor._0024Qmd().NameStrKey) : "");
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_ScrollInLayed);
+			InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024LiD<InstanceBagItem>(p3);
 			if (instanceBagItem == null)
 			{
-				DebugUtility._0024rdb("cant find scroll item, Scroll instanceId" + _1);
+				DebugUtility._0024WDb("cant find scroll item, Scroll instanceId" + p3);
 				return;
 			}
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(instanceBagItem.m_itemId);
 			string arg2 = "";
 			if (configDataItemInfo != null)
 			{
-				arg2 = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
+				arg2 = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
 			}
 			format = string.Format(format, arg2, arg);
 			MessageBox.Show(format, () =>
 			{
-				StartEquipEnchanteNetTask(_1, _1, _1, _1);
+				StartEquipEnchanteNetTask(p1, p2, p3, p4);
 			}, () =>
 			{
 			}, (bool flag) =>
@@ -563,7 +563,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		}
 		else
 		{
-			StartEquipEnchanteNetTask(_1, _1, _1, _1);
+			StartEquipEnchanteNetTask(p1, p2, p3, p4);
 		}
 	}
 
@@ -575,37 +575,37 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		}
 	}
 
-	private void EnchanteResultUIController_OnAgain(int _1, CharacterEquipType _1, int _1)
+	private void EnchanteResultUIController_OnAgain(int p1, CharacterEquipType p2, int p3)
 	{
 	}
 
 	private void EnchanteResultUIController_OnSave()
 	{
-		StartEnchantmentResultNetTask(_1: true);
+		StartEnchantmentResultNetTask(p1: true);
 	}
 
-	private void StartEquipEnchanteNetTask(int _1, CharacterEquipType _1, long _1, bool _1)
+	private void StartEquipEnchanteNetTask(int p1, CharacterEquipType p2, long p3, bool p4)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhantment))
 		{
 			return;
 		}
-		int _2 = 0;
-		if (!CustomizedCharacterUIUtility.CanCharacterEquipEnchantment(m_charDataType, _1, _1, _1: true, out _2))
+		int p5 = 0;
+		if (!CustomizedCharacterUIUtility.CanCharacterEquipEnchantment(m_charDataType, p1, p3, p4: true, out p5))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p5);
 			return;
 		}
 		switch (m_charDataType)
 		{
 		case CharacterDetailDataType.Pvp:
-			StartEquipEnchanteNetTask_Pvp(_1, _1, _1);
+			StartEquipEnchanteNetTask_Pvp(p1, p3, p4);
 			break;
 		case CharacterDetailDataType.SBSect:
-			StartEquipEnchanteNetTask_SBSect(_1, _1, _1);
+			StartEquipEnchanteNetTask_SBSect(p1, p3, p4);
 			break;
 		case CharacterDetailDataType.EquipSeparator:
-			EquipSeparatorWrapper.SendEquipEnchanteMsg(_1, _1, (bool flag) =>
+			EquipSeparatorWrapper.SendEquipEnchanteMsg(p1, p3, (bool flag) =>
 			{
 				if (flag)
 				{
@@ -615,14 +615,14 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 			});
 			break;
 		default:
-			StartEquipEnchanteNetTask_Normal(_1, _1, _1);
+			StartEquipEnchanteNetTask_Normal(p1, p3, p4);
 			break;
 		}
 	}
 
-	private void StartEquipEnchanteNetTask_Normal(int _1, long _1, bool _1)
+	private void StartEquipEnchanteNetTask_Normal(int p1, long p2, bool p3)
 	{
-		CharacterEquipEnchanteNetTask characterEquipEnchanteNetTask = new CharacterEquipEnchanteNetTask(_1, _1, _1);
+		CharacterEquipEnchanteNetTask characterEquipEnchanteNetTask = new CharacterEquipEnchanteNetTask(p1, p2, p3);
 		characterEquipEnchanteNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is CharacterEquipEnchanteNetTask { IsNetworkError: false } characterEquipEnchanteNetTask2)
@@ -645,9 +645,9 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		characterEquipEnchanteNetTask.Start();
 	}
 
-	private void StartEquipEnchanteNetTask_Pvp(int _1, long _1, bool _1)
+	private void StartEquipEnchanteNetTask_Pvp(int p1, long p2, bool p3)
 	{
-		new CustomizedCharEquipScrollReqNetTask(_1, _1).Send((CustomizedCharEquipScrollReqNetTask customizedCharEquipScrollReqNetTask) =>
+		new CustomizedCharEquipScrollReqNetTask(p1, p2).Send((CustomizedCharEquipScrollReqNetTask customizedCharEquipScrollReqNetTask) =>
 		{
 			if (customizedCharEquipScrollReqNetTask.Result == 0)
 			{
@@ -657,9 +657,9 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		});
 	}
 
-	private void StartEquipEnchanteNetTask_SBSect(int _1, long _1, bool _1)
+	private void StartEquipEnchanteNetTask_SBSect(int p1, long p2, bool p3)
 	{
-		new SBSectCharEquipScrollReqNetTask(_1, _1).Send((SBSectCharEquipScrollReqNetTask sBSectCharEquipScrollReqNetTask) =>
+		new SBSectCharEquipScrollReqNetTask(p1, p2).Send((SBSectCharEquipScrollReqNetTask sBSectCharEquipScrollReqNetTask) =>
 		{
 			if (sBSectCharEquipScrollReqNetTask.Result == 0)
 			{
@@ -669,20 +669,20 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		});
 	}
 
-	private void StartEnchantmentResultNetTask(bool _1)
+	private void StartEnchantmentResultNetTask(bool p1)
 	{
 		if (!(m_currIntent is UIIntentCustom))
 		{
 			return;
 		}
-		ConfirmEnchantmentResultNetTask confirmEnchantmentResultNetTask = new ConfirmEnchantmentResultNetTask(_1);
+		ConfirmEnchantmentResultNetTask confirmEnchantmentResultNetTask = new ConfirmEnchantmentResultNetTask(p1);
 		confirmEnchantmentResultNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is ConfirmEnchantmentResultNetTask { IsNetworkError: false } confirmEnchantmentResultNetTask2)
 			{
 				if (confirmEnchantmentResultNetTask2.Result == 0)
 				{
-					_1 = confirmEnchantmentResultNetTask2.Apply;
+					p1 = confirmEnchantmentResultNetTask2.Apply;
 					EnablePipelineStateMask(PipeLineStateMaskType.SaveEnchantment);
 					StartUpdatePipeLine();
 				}
@@ -699,7 +699,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		confirmEnchantmentResultNetTask.Start();
 	}
 
-	private void OnShowEnchanteResultUIController(List<CommonPropertyInfo> _1, int _1)
+	private void OnShowEnchanteResultUIController(List<CommonPropertyInfo> p1, int p2)
 	{
 		if (m_currIntent is UIIntentCustom)
 		{
@@ -707,7 +707,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 			{
 				SceneManager.Instance.PushLayer(m_enchanteResultUILayer);
 			}
-			m_enchanteResultCtrl.ShowView(m_equipInfo, _1, _1);
+			m_enchanteResultCtrl.ShowView(m_equipInfo, p1, p2);
 		}
 	}
 
@@ -719,64 +719,64 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		}
 	}
 
-	private void InitDataFromIntent(UIIntentCustom _1, bool _1 = false)
+	private void InitDataFromIntent(UIIntentCustom p1, bool p2 = false)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (!_1)
+			if (!p2)
 			{
 				m_equipInfo = null;
 				m_staticActor = null;
 			}
 			EquipSeparatorType equipSeparatorType = EquipSeparatorType.EquipSeparatorType_Unknow;
-			if (_1.TryGetParam("equipType", out var _2))
+			if (p1.TryGetParam("equipType", out var p3))
 			{
-				equipSeparatorType = (EquipSeparatorType)_2;
+				equipSeparatorType = (EquipSeparatorType)p3;
 			}
 			if (equipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow)
 			{
 				EquipSeparatorWrapper.EnterEquipSeparator(Name, equipSeparatorType);
 			}
-			if (m_equipInfo == null && _1.TryGetParam("CharacterEquipInfo", out _2))
+			if (m_equipInfo == null && p1.TryGetParam("CharacterEquipInfo", out p3))
 			{
-				m_equipInfo = _2 as CharacterEquipInfo;
+				m_equipInfo = p3 as CharacterEquipInfo;
 			}
-			if (_1.TryGetParam("CharDataType", out _2))
+			if (p1.TryGetParam("CharDataType", out p3))
 			{
-				m_charDataType = (CharacterDetailDataType)_2;
+				m_charDataType = (CharacterDetailDataType)p3;
 			}
-			if (_1.TryGetParam("CharacterId", out _2))
+			if (p1.TryGetParam("CharacterId", out p3))
 			{
-				m_chrID = (int)_2;
+				m_chrID = (int)p3;
 				m_staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_chrID);
 			}
-			if (_1.TryGetParam("PanelMode", out _2))
+			if (p1.TryGetParam("PanelMode", out p3))
 			{
-				m_panelMode = (ForgePanelMode)_2;
+				m_panelMode = (ForgePanelMode)p3;
 			}
-			if (_1.TryGetParam("CharLst", out _2))
+			if (p1.TryGetParam("CharLst", out p3))
 			{
-				m_enableCharLst = (bool)_2;
+				m_enableCharLst = (bool)p3;
 			}
-			Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+			Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		}
 	}
 
-	private void OnUITaskStopOrPause(string _1)
+	private void OnUITaskStopOrPause(string p1)
 	{
-		if (_1 == typeof(ItemGetApproachUITask).Name && State == TaskState.Running)
+		if (p1 == typeof(ItemGetApproachUITask).Name && State == TaskState.Running)
 		{
 			StartUpdatePipeLine();
 		}
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 }

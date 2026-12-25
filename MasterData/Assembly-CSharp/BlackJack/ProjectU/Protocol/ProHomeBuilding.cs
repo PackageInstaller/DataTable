@@ -163,18 +163,18 @@ public sealed class ProHomeBuilding : IMessage<ProHomeBuilding>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public ProHomeBuilding(ProHomeBuilding _1)
+	public ProHomeBuilding(ProHomeBuilding p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Level_ = _1.Level_;
-		LevelUpEndTime_ = _1.LevelUpEndTime_;
-		BuildingType_ = _1.BuildingType_;
-		PlantInfo_ = ((_1.PlantInfo_ != null) ? _1.PlantInfo_.Clone() : null);
-		FlowerPoolInfo_ = ((_1.FlowerPoolInfo_ != null) ? _1.FlowerPoolInfo_.Clone() : null);
-		CookingInfo_ = ((_1.CookingInfo_ != null) ? _1.CookingInfo_.Clone() : null);
-		TravelInfo_ = ((_1.TravelInfo_ != null) ? _1.TravelInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Level_ = p1.Level_;
+		LevelUpEndTime_ = p1.LevelUpEndTime_;
+		BuildingType_ = p1.BuildingType_;
+		PlantInfo_ = ((p1.PlantInfo_ != null) ? p1.PlantInfo_.Clone() : null);
+		FlowerPoolInfo_ = ((p1.FlowerPoolInfo_ != null) ? p1.FlowerPoolInfo_.Clone() : null);
+		CookingInfo_ = ((p1.CookingInfo_ != null) ? p1.CookingInfo_.Clone() : null);
+		TravelInfo_ = ((p1.TravelInfo_ != null) ? p1.TravelInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ProHomeBuilding : IMessage<ProHomeBuilding>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProHomeBuilding);
+		return Equals(p1 as ProHomeBuilding);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProHomeBuilding _1)
+	public bool Equals(ProHomeBuilding p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (LevelUpEndTime != _1.LevelUpEndTime)
+		if (LevelUpEndTime != p1.LevelUpEndTime)
 		{
 			return false;
 		}
-		if (BuildingType != _1.BuildingType)
+		if (BuildingType != p1.BuildingType)
 		{
 			return false;
 		}
-		if (!object.Equals(PlantInfo, _1.PlantInfo))
+		if (!object.Equals(PlantInfo, p1.PlantInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(FlowerPoolInfo, _1.FlowerPoolInfo))
+		if (!object.Equals(FlowerPoolInfo, p1.FlowerPoolInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(CookingInfo, _1.CookingInfo))
+		if (!object.Equals(CookingInfo, p1.CookingInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(TravelInfo, _1.TravelInfo))
+		if (!object.Equals(TravelInfo, p1.TravelInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ProHomeBuilding : IMessage<ProHomeBuilding>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Level);
 		}
 		if (LevelUpEndTime != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(LevelUpEndTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(LevelUpEndTime);
 		}
 		if (BuildingType != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BuildingType);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BuildingType);
 		}
 		if (PlantInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(PlantInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(PlantInfo);
 		}
 		if (FlowerPoolInfo_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(FlowerPoolInfo);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(FlowerPoolInfo);
 		}
 		if (CookingInfo_ != null)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteMessage(CookingInfo);
+			p1.WriteRawTag(58);
+			p1.WriteMessage(CookingInfo);
 		}
 		if (TravelInfo_ != null)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteMessage(TravelInfo);
+			p1.WriteRawTag(66);
+			p1.WriteMessage(TravelInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,113 +377,113 @@ public sealed class ProHomeBuilding : IMessage<ProHomeBuilding>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProHomeBuilding _1)
+	public void MergeFrom(ProHomeBuilding p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Id != 0)
+		if (p1.Id != 0)
 		{
-			Id = _1.Id;
+			Id = p1.Id;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.LevelUpEndTime != 0L)
+		if (p1.LevelUpEndTime != 0L)
 		{
-			LevelUpEndTime = _1.LevelUpEndTime;
+			LevelUpEndTime = p1.LevelUpEndTime;
 		}
-		if (_1.BuildingType != 0)
+		if (p1.BuildingType != 0)
 		{
-			BuildingType = _1.BuildingType;
+			BuildingType = p1.BuildingType;
 		}
-		if (_1.PlantInfo_ != null)
+		if (p1.PlantInfo_ != null)
 		{
 			if (PlantInfo_ == null)
 			{
 				PlantInfo_ = new ProHomeBuildingPlantInfo();
 			}
-			PlantInfo.MergeFrom(_1.PlantInfo);
+			PlantInfo.MergeFrom(p1.PlantInfo);
 		}
-		if (_1.FlowerPoolInfo_ != null)
+		if (p1.FlowerPoolInfo_ != null)
 		{
 			if (FlowerPoolInfo_ == null)
 			{
 				FlowerPoolInfo_ = new ProFlowerPoolInfo();
 			}
-			FlowerPoolInfo.MergeFrom(_1.FlowerPoolInfo);
+			FlowerPoolInfo.MergeFrom(p1.FlowerPoolInfo);
 		}
-		if (_1.CookingInfo_ != null)
+		if (p1.CookingInfo_ != null)
 		{
 			if (CookingInfo_ == null)
 			{
 				CookingInfo_ = new ProCookingInfo();
 			}
-			CookingInfo.MergeFrom(_1.CookingInfo);
+			CookingInfo.MergeFrom(p1.CookingInfo);
 		}
-		if (_1.TravelInfo_ != null)
+		if (p1.TravelInfo_ != null)
 		{
 			if (TravelInfo_ == null)
 			{
 				TravelInfo_ = new ProHomeBuildingTravelInfo();
 			}
-			TravelInfo.MergeFrom(_1.TravelInfo);
+			TravelInfo.MergeFrom(p1.TravelInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelUpEndTime = _1.ReadInt64();
+				LevelUpEndTime = p1.ReadInt64();
 				break;
 			case 32u:
-				BuildingType = _1.ReadInt32();
+				BuildingType = p1.ReadInt32();
 				break;
 			case 42u:
 				if (PlantInfo_ == null)
 				{
 					PlantInfo_ = new ProHomeBuildingPlantInfo();
 				}
-				_1.ReadMessage(PlantInfo_);
+				p1.ReadMessage(PlantInfo_);
 				break;
 			case 50u:
 				if (FlowerPoolInfo_ == null)
 				{
 					FlowerPoolInfo_ = new ProFlowerPoolInfo();
 				}
-				_1.ReadMessage(FlowerPoolInfo_);
+				p1.ReadMessage(FlowerPoolInfo_);
 				break;
 			case 58u:
 				if (CookingInfo_ == null)
 				{
 					CookingInfo_ = new ProCookingInfo();
 				}
-				_1.ReadMessage(CookingInfo_);
+				p1.ReadMessage(CookingInfo_);
 				break;
 			case 66u:
 				if (TravelInfo_ == null)
 				{
 					TravelInfo_ = new ProHomeBuildingTravelInfo();
 				}
-				_1.ReadMessage(TravelInfo_);
+				p1.ReadMessage(TravelInfo_);
 				break;
 			}
 		}

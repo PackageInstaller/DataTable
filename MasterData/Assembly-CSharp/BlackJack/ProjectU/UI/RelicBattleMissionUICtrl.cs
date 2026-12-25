@@ -31,47 +31,47 @@ public class RelicBattleMissionUICtrl : UIControllerBase
 		m_itemPool.Setup(m_itemPrefab, m_itemPrefab.transform.parent.gameObject);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(RelicBattleLevelInfo _1, ConfigDataRelicBattleLevelInfo _1)
+	public void UpdateView(RelicBattleLevelInfo p1, ConfigDataRelicBattleLevelInfo p2)
 	{
 		m_itemPool.Deactive();
-		foreach (int item in _1.BattleAchievement)
+		foreach (int item in p2.BattleAchievement)
 		{
-			RelicBattleMissionItemUICtrl relicBattleMissionItemUICtrl = m_itemPool.Allocate(out var _2);
-			if (_2)
+			RelicBattleMissionItemUICtrl relicBattleMissionItemUICtrl = m_itemPool.Allocate(out var p3);
+			if (p3)
 			{
 				relicBattleMissionItemUICtrl.ActionOnClick = OnItemClick;
 			}
-			bool flag = false;
+			bool p4 = false;
 			if (Singleton<BattleManager>.HasInstance)
 			{
-				foreach (int item2 in Singleton<BattleManager>.Instance.mainBattle._0024GXA())
+				foreach (int item2 in Singleton<BattleManager>.Instance.mainBattle._0024AyA())
 				{
 					if (item2 == item)
 					{
-						flag = true;
+						p4 = true;
 						break;
 					}
 				}
 			}
 			else
 			{
-				flag = _1 != null && _1.BattleRecordInfo != null && _1.BattleRecordInfo.CompleteAchIds.Contains(item);
+				p4 = p1 != null && p1.BattleRecordInfo != null && p1.BattleRecordInfo.CompleteAchIds.Contains(item);
 			}
-			relicBattleMissionItemUICtrl.UpdateView(item, flag);
+			relicBattleMissionItemUICtrl.UpdateView(item, p4);
 		}
 	}
 
-	private void OnItemClick(int _1, GameObject _1)
+	private void OnItemClick(int p1, GameObject p2)
 	{
 		if (ActionOnItemClick != null)
 		{
-			ActionOnItemClick(_1, _1);
+			ActionOnItemClick(p1, p2);
 		}
 	}
 }

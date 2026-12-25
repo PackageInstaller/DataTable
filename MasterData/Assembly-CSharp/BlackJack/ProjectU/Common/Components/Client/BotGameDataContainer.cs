@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class BotGameDataContainer : BotGameDataContainerBase, IBotGameDataContainer, IBotGameDataContainerBase
 {
-	private BotGameDataSection _0024qFb;
+	private BotGameDataSection _0024Ngb;
 
-	public override void _0024zeD(BotGameDataSectionBase _1)
+	public override void _0024bFD(BotGameDataSectionBase p1)
 	{
-		base._0024zeD(_1);
-		_0024qFb = _1 as BotGameDataSection;
+		base._0024bFD(p1);
+		_0024Ngb = p1 as BotGameDataSection;
 	}
 }

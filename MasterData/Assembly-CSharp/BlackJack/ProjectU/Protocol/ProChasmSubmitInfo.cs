@@ -78,13 +78,13 @@ public sealed class ProChasmSubmitInfo : IMessage<ProChasmSubmitInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProChasmSubmitInfo(ProChasmSubmitInfo _1)
+	public ProChasmSubmitInfo(ProChasmSubmitInfo p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		Name_ = _1.Name_;
-		SubmitItemCount_ = _1.SubmitItemCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		Name_ = p1.Name_;
+		SubmitItemCount_ = p1.SubmitItemCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProChasmSubmitInfo : IMessage<ProChasmSubmitInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProChasmSubmitInfo);
+		return Equals(p1 as ProChasmSubmitInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProChasmSubmitInfo _1)
+	public bool Equals(ProChasmSubmitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (SubmitItemCount != _1.SubmitItemCount)
+		if (SubmitItemCount != p1.SubmitItemCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProChasmSubmitInfo : IMessage<ProChasmSubmitInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (SubmitItemCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SubmitItemCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SubmitItemCount);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProChasmSubmitInfo : IMessage<ProChasmSubmitInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProChasmSubmitInfo _1)
+	public void MergeFrom(ProChasmSubmitInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.SubmitItemCount != 0)
+			if (p1.SubmitItemCount != 0)
 			{
-				SubmitItemCount = _1.SubmitItemCount;
+				SubmitItemCount = p1.SubmitItemCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 16u:
-				SubmitItemCount = _1.ReadInt32();
+				SubmitItemCount = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = _1.ReadString();
+				Name = p1.ReadString();
 				break;
 			}
 		}

@@ -33,9 +33,9 @@ public class FaBaoExchangeUIController : UIControllerBase
 	[AutoBind("./Detail/BuyGroup/CancelButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_cancelButton;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdatePanel()
@@ -48,7 +48,7 @@ public class FaBaoExchangeUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_itemLst.Setup(m_item, m_itemGroup);
-		m_item.SetActiveSafely(_1: false);
+		m_item.SetActiveSafely(p2: false);
 	}
 
 	private void OnItemChg()
@@ -60,9 +60,9 @@ public class FaBaoExchangeUIController : UIControllerBase
 	{
 		foreach (KeyValuePair<int, ConfigDataFaBaoLinbaoFragmentExchangeInfo> item in ConfigDataLoader.Instance.GetAllConfigDataFaBaoLinbaoFragmentExchangeInfo())
 		{
-			bool  = false;
-			FaBaoExchangeItemUICtrl faBaoExchangeItemUICtrl = m_itemLst.Allocate(out );
-			if ()
+			bool p = false;
+			FaBaoExchangeItemUICtrl faBaoExchangeItemUICtrl = m_itemLst.Allocate(out p);
+			if (p)
 			{
 				faBaoExchangeItemUICtrl.EventOnItemChg = OnItemChg;
 			}

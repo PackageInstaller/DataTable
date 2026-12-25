@@ -11,9 +11,9 @@ public sealed class SoulStoneMergeMakeResNetTask : NetWorkTaskBase
 
 	public long m_selinstanceId;
 
-	public SoulStoneMergeMakeResNetTask(long _1)
+	public SoulStoneMergeMakeResNetTask(long p1)
 	{
-		m_selinstanceId = _1;
+		m_selinstanceId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,16 +34,16 @@ public sealed class SoulStoneMergeMakeResNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnSoulRemakeSelAck(int _1, long _1, List<BagItem> _1)
+	private void OnSoulRemakeSelAck(int p1, long p2, List<BagItem> p3)
 	{
-		Result = _1;
-		m_selinstanceId = _1;
+		Result = p1;
+		m_selinstanceId = p2;
 		m_resItems.Clear();
-		m_resItems.AddRange(_1);
-		SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(_1);
+		m_resItems.AddRange(p3);
+		SoulItemInfo p4 = GameStaticVar.gamePlayer._0024LiD<SoulItemInfo>(p2);
 		if (CommonUITask.Instance != null)
 		{
-			CommonUITask.Instance.OnSoulItemChangeCb_AutoMark(soulItemInfo);
+			CommonUITask.Instance.OnSoulItemChangeCb_AutoMark(p4);
 		}
 		Stop();
 	}

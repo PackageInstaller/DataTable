@@ -4,7 +4,7 @@ using BlackJack.PathFinding;
 
 namespace BlackJack.ProjectU.Common;
 
-public class BattleActorCompPathFind(IBattleActorCompOwner _1) : BattleActorCompBase(_1), IBattleActorCompPathFind, IBattleActorComp, ICommonActorComp, IBattleActorPathFind
+public class BattleActorCompPathFind(IBattleActorCompOwner p1) : BattleActorCompBase(p1), IBattleActorCompPathFind, IBattleActorComp, ICommonActorComp, IBattleActorPathFind
 {
 	protected class PathFindingCtx
 	{
@@ -14,24 +14,24 @@ public class BattleActorCompPathFind(IBattleActorCompOwner _1) : BattleActorComp
 
 		public object m_dijkstraFindingCtx;
 
-		public long _0024gw()
+		public long _0024Hw()
 		{
 			return m_from.GetHashCode() << 32 + m_costCalc.GetHashCode();
 		}
 
-		public static long _0024Gw(BattleGrid _1, Func<DJNode, DJLink, int> _1)
+		public static long _0024iw(BattleGrid p1, Func<DJNode, DJLink, int> p2)
 		{
-			return _1.GetHashCode() << 32 + _1.GetHashCode();
+			return p1.GetHashCode() << 32 + p2.GetHashCode();
 		}
 	}
 
 	protected Dictionary<long, PathFindingCtx> m_pathFindingCtxDict = new Dictionary<long, PathFindingCtx>();
 
-	public List<BattleGrid> _0024fpC(BattleGrid _1, int _1, Func<DJNode, DJLink, int> _1)
+	public List<BattleGrid> _0024DqC(BattleGrid p1, int p2, Func<DJNode, DJLink, int> p3)
 	{
-		PathFindingCtx pathFindingCtx = _0024Fw(_1, _1, _1);
-		Dijkstra dijkstra = m_env._0024SEd();
-		List<DJNode> list = dijkstra.FindNodesWithinCost(pathFindingCtx.m_dijkstraFindingCtx, _1);
+		PathFindingCtx pathFindingCtx = _0024hw(p1, p3, p2);
+		Dijkstra dijkstra = m_env._0024UFd();
+		List<DJNode> list = dijkstra.FindNodesWithinCost(pathFindingCtx.m_dijkstraFindingCtx, p2);
 		dijkstra.EndPathFinding(pathFindingCtx.m_dijkstraFindingCtx);
 		List<BattleGrid> list2 = new List<BattleGrid>();
 		foreach (DJNode item in list)
@@ -41,11 +41,11 @@ public class BattleActorCompPathFind(IBattleActorCompOwner _1) : BattleActorComp
 		return list2;
 	}
 
-	public List<KeyValuePair<BattleGrid, int>> _0024FpC(BattleGrid _1, int _1, Func<DJNode, DJLink, int> _1)
+	public List<KeyValuePair<BattleGrid, int>> _0024eqC(BattleGrid p1, int p2, Func<DJNode, DJLink, int> p3)
 	{
-		PathFindingCtx pathFindingCtx = _0024Fw(_1, _1, _1);
-		Dijkstra dijkstra = m_env._0024SEd();
-		List<KeyValuePair<DJNode, int>> list = dijkstra.FindNodeWithinCostWithExInfo(pathFindingCtx.m_dijkstraFindingCtx, _1);
+		PathFindingCtx pathFindingCtx = _0024hw(p1, p3, p2);
+		Dijkstra dijkstra = m_env._0024UFd();
+		List<KeyValuePair<DJNode, int>> list = dijkstra.FindNodeWithinCostWithExInfo(pathFindingCtx.m_dijkstraFindingCtx, p2);
 		List<KeyValuePair<BattleGrid, int>> list2 = new List<KeyValuePair<BattleGrid, int>>();
 		foreach (KeyValuePair<DJNode, int> item in list)
 		{
@@ -55,10 +55,10 @@ public class BattleActorCompPathFind(IBattleActorCompOwner _1) : BattleActorComp
 		return list2;
 	}
 
-	public List<KeyValuePair<BattleGrid, int>> _0024gpC(BattleGrid _1, Func<DJNode, DJLink, int> _1)
+	public List<KeyValuePair<BattleGrid, int>> _0024EqC(BattleGrid p1, Func<DJNode, DJLink, int> p2)
 	{
-		PathFindingCtx pathFindingCtx = _0024Fw(_1, _1, int.MaxValue);
-		Dijkstra dijkstra = m_env._0024SEd();
+		PathFindingCtx pathFindingCtx = _0024hw(p1, p2, int.MaxValue);
+		Dijkstra dijkstra = m_env._0024UFd();
 		List<KeyValuePair<DJNode, int>> list = dijkstra.FindNodeWithinCostWithExInfo(pathFindingCtx.m_dijkstraFindingCtx, int.MaxValue);
 		List<KeyValuePair<BattleGrid, int>> list2 = new List<KeyValuePair<BattleGrid, int>>();
 		foreach (KeyValuePair<DJNode, int> item in list)
@@ -69,12 +69,12 @@ public class BattleActorCompPathFind(IBattleActorCompOwner _1) : BattleActorComp
 		return list2;
 	}
 
-	public List<BattleGrid> _0024GpC(BattleGrid _1, BattleGrid _1, Func<DJNode, DJLink, int> _1, out int _1)
+	public List<BattleGrid> _0024fqC(BattleGrid p1, BattleGrid p2, Func<DJNode, DJLink, int> p3, out int p4)
 	{
-		_1 = 0;
-		PathFindingCtx pathFindingCtx = _0024Fw(_1, _1, 0);
-		Dijkstra dijkstra = m_env._0024SEd();
-		List<DJNode> list = dijkstra.FindPath(pathFindingCtx.m_dijkstraFindingCtx, _1, out _1);
+		p4 = 0;
+		PathFindingCtx pathFindingCtx = _0024hw(p1, p3, 0);
+		Dijkstra dijkstra = m_env._0024UFd();
+		List<DJNode> list = dijkstra.FindPath(pathFindingCtx.m_dijkstraFindingCtx, p2, out p4);
 		dijkstra.EndPathFinding(pathFindingCtx.m_dijkstraFindingCtx);
 		if (list == null)
 		{
@@ -88,20 +88,20 @@ public class BattleActorCompPathFind(IBattleActorCompOwner _1) : BattleActorComp
 		return list2;
 	}
 
-	protected PathFindingCtx _0024Fw(BattleGrid _1, Func<DJNode, DJLink, int> _1, int _1)
+	protected PathFindingCtx _0024hw(BattleGrid p1, Func<DJNode, DJLink, int> p2, int p3)
 	{
 		m_pathFindingCtxDict.Clear();
-		long key = PathFindingCtx._0024Gw(_1, _1);
+		long key = PathFindingCtx._0024iw(p1, p2);
 		if (m_pathFindingCtxDict.TryGetValue(key, out var value))
 		{
 			return value;
 		}
-		Dijkstra dijkstra = m_env._0024SEd();
+		Dijkstra dijkstra = m_env._0024UFd();
 		value = new PathFindingCtx
 		{
-			m_from = _1,
-			m_costCalc = _1,
-			m_dijkstraFindingCtx = dijkstra.BeginPathFinding(_1.m_id, _1, _1, null)
+			m_from = p1,
+			m_costCalc = p2,
+			m_dijkstraFindingCtx = dijkstra.BeginPathFinding(p1.m_id, p2, p3, null)
 		};
 		m_pathFindingCtxDict.set_Item(key, value);
 		return value;

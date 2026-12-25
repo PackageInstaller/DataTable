@@ -32,17 +32,17 @@ public class RelicBattleBattleDetailHeroUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateView(CharSimpleInfo _1, int _1)
+	public void UpdateView(CharSimpleInfo p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_mainStateCtrl.SetToUIStateExtra("Empty", true);
+			m_mainStateCtrl.SetToUIStateExtra("Empty", p2: true);
 			return;
 		}
-		m_mainStateCtrl.SetToUIStateExtra("Normal", true);
-		m_levelText.SetTextSafely(_1.CharLevel);
-		UIUtility.SetSmallHeadIconWithCharSimpleInfo(m_charImage, m_rarityImage, _1);
-		ActorSignCareerCtrl.SetInfo(_1.CharId, m_propertyDummy);
-		m_lingQi.SetActiveSafely(_1.CharId == _1);
+		m_mainStateCtrl.SetToUIStateExtra("Normal", p2: true);
+		m_levelText.SetTextSafely(p1.CharLevel);
+		UIUtility.SetSmallHeadIconWithCharSimpleInfo(m_charImage, m_rarityImage, p1);
+		ActorSignCareerCtrl.SetInfo(p1.CharId, m_propertyDummy);
+		m_lingQi.SetActiveSafely(p1.CharId == p2);
 	}
 }

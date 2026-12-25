@@ -76,8 +76,8 @@ public class PeakArenaBattleReportUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_reportPool.EventOnPoolObjectCreated += OnReportItemCreate;
 		m_reportPool.CreatePools();
-		m_reportPrefabObj.SetActiveSafely(_1: false);
-		m_shareTipStateCtrl.SetActiveSafely(_1: false);
+		m_reportPrefabObj.SetActiveSafely(p2: false);
+		m_shareTipStateCtrl.SetActiveSafely(p2: false);
 		SetButtonClickListener("m_shareTipCloseBtn", OnShareTipCloseBtnClick);
 		SetButtonClickListener("m_share2GuildBtn", OnShare2GuildBtnClick);
 		SetButtonClickListener("m_share2WorldChatBtn", OnShare2WorldChatBtnClick);
@@ -87,10 +87,10 @@ public class PeakArenaBattleReportUIController : UIControllerBase
 		m_teamUICtrl = m_teamInfoPanel.AddPrefabController<PeakArenaReportTeamUICtrl>();
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
 		string empty = string.Empty;
-		if (_1)
+		if (p1)
 		{
 			empty = "Show";
 		}
@@ -99,27 +99,27 @@ public class PeakArenaBattleReportUIController : UIControllerBase
 			empty = "Close";
 			m_searchCtrl.Reset();
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, empty, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, empty, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateListView(List<PeakArenaBattleReportInfo> _1, bool _1 = true)
+	public void UpdateListView(List<PeakArenaBattleReportInfo> p1, bool p2 = true)
 	{
-		UpdateData(_1);
+		UpdateData(p1);
 		m_scrollView.totalCount = m_reportList.Count;
-		m_scrollView.RefillCells((!_1) ? m_scrollView.StartItemIndex : 0, _1);
+		m_scrollView.RefillCells((!p2) ? m_scrollView.StartItemIndex : 0, p2);
 		UpdateTabView(0);
 	}
 
-	public void UpdateSearchView(ulong _1)
+	public void UpdateSearchView(ulong p1)
 	{
 		UpdateTabView(1);
-		m_searchCtrl.UpdateView(PeakArenaBattleReportPlaybackSource.ReportPanelSearch, _1);
+		m_searchCtrl.UpdateView(PeakArenaBattleReportPlaybackSource.ReportPanelSearch, p1);
 	}
 
-	private void OnReportItemCreate(string _1, GameObject _1)
+	private void OnReportItemCreate(string p1, GameObject p2)
 	{
-		PeakArenaBattleReportItemUIController peakArenaBattleReportItemUIController = GameObjectUtility.AddControllerToGameObject<PeakArenaBattleReportItemUIController>(_1);
+		PeakArenaBattleReportItemUIController peakArenaBattleReportItemUIController = GameObjectUtility.AddControllerToGameObject<PeakArenaBattleReportItemUIController>(p2);
 		peakArenaBattleReportItemUIController.EventOnUIItemUpdate = OnReportItemUpdate;
 		peakArenaBattleReportItemUIController.EventOnShareBtnClick = OnEventReportShare;
 		peakArenaBattleReportItemUIController.EventOnReplayBtnClick = OnEventReportReplay;
@@ -127,114 +127,114 @@ public class PeakArenaBattleReportUIController : UIControllerBase
 		peakArenaBattleReportItemUIController.EventOnTeamInfoBtnClick = OnEventTeamInfoClilck;
 	}
 
-	private void OnReportItemUpdate(PeakArenaBattleReportItemUIController _1)
+	private void OnReportItemUpdate(PeakArenaBattleReportItemUIController p1)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			_1.RefreshUI(m_reportList.GetValueSafely(_1.ItemIndex));
+			p1.RefreshUI(m_reportList.GetValueSafely(p1.ItemIndex));
 		}
 	}
 
-	private void OnEventReportShare(PeakArenaBattleReportItemUIController _1)
+	private void OnEventReportShare(PeakArenaBattleReportItemUIController p1)
 	{
-		if (_1.Data != null && _1.Data.reportInfo != null)
+		if (p1.Data != null && p1.Data.reportInfo != null)
 		{
 			ConfigDataVersionInfo configDataVersionInfo = ConfigDataLoader.Instance.GetConfigDataVersionInfo(3);
-			if (configDataVersionInfo != null && configDataVersionInfo.Value != _1.Data.reportInfo.BattleReportVersion)
+			if (configDataVersionInfo != null && configDataVersionInfo.Value != p1.Data.reportInfo.BattleReportVersion)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PeakArenaBattleReportVersionNotMatching);
 				return;
 			}
-			m_shareReportID = _1.Data.reportInfo.InstanceId;
+			m_shareReportID = p1.Data.reportInfo.InstanceId;
 			m_shareTipStateCtrl.SetToUIStateExtra("Show");
 		}
 	}
 
-	private void OnEventReportReplay(PeakArenaBattleReportItemUIController _1)
+	private void OnEventReportReplay(PeakArenaBattleReportItemUIController p1)
 	{
-		if (_1.Data != null && _1.Data.reportInfo != null)
+		if (p1.Data != null && p1.Data.reportInfo != null)
 		{
-			PeakArenaUtils.PlayBackReport(_1.Data.reportInfo.InstanceId, PeakArenaBattleReportPlaybackSource.ReportPanel, false);
+			PeakArenaUtils.PlayBackReport(p1.Data.reportInfo.InstanceId, PeakArenaBattleReportPlaybackSource.ReportPanel, p3: false);
 		}
 	}
 
-	private void OnEventReportCopy(PeakArenaBattleReportItemUIController _1)
+	private void OnEventReportCopy(PeakArenaBattleReportItemUIController p1)
 	{
-		if (_1.Data != null && _1.Data.reportInfo != null)
+		if (p1.Data != null && p1.Data.reportInfo != null)
 		{
-			Clipboard.Text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSearchCopyPattern), _1.Data.reportInfo.InstanceId);
+			Clipboard.Text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaSearchCopyPattern), p1.Data.reportInfo.InstanceId);
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PeakArenaSearchCopyTip);
 		}
 	}
 
-	private void OnEventTeamInfoClilck(PeakArenaBattleReportItemUIController _1)
+	private void OnEventTeamInfoClilck(PeakArenaBattleReportItemUIController p1)
 	{
-		new PeakArenaBattleReportBattleDataReqNetTask(_1.Data.reportInfo.InstanceId).Send((PeakArenaBattleReportBattleDataReqNetTask peakArenaBattleReportBattleDataReqNetTask) =>
+		new PeakArenaBattleReportBattleDataReqNetTask(p1.Data.reportInfo.InstanceId).Send((PeakArenaBattleReportBattleDataReqNetTask peakArenaBattleReportBattleDataReqNetTask) =>
 		{
 			if (peakArenaBattleReportBattleDataReqNetTask.Result == 0)
 			{
 				PeakArenaBattleReport battleReport = peakArenaBattleReportBattleDataReqNetTask.BattleReport;
 				m_teamUICtrl.UpdateView(battleReport);
-				m_teamUICtrl.ShowOrHide(_1: true);
+				m_teamUICtrl.ShowOrHide(p1: true);
 			}
 		});
 	}
 
-	private void OnShareTipCloseBtnClick(UIControllerBase _1)
+	private void OnShareTipCloseBtnClick(UIControllerBase p1)
 	{
 		m_shareTipStateCtrl.SetToUIStateExtra("Close");
 	}
 
-	private void OnShare2GuildBtnClick(UIControllerBase _1)
+	private void OnShare2GuildBtnClick(UIControllerBase p1)
 	{
 		OnShareTipCloseBtnClick(null);
 		Debug.Log("分享" + m_shareReportID + "到天地阁");
 		ShareReport(m_shareReportID, SharePeakArenaRecordDestination.Guild);
 	}
 
-	private void OnShare2WorldChatBtnClick(UIControllerBase _1)
+	private void OnShare2WorldChatBtnClick(UIControllerBase p1)
 	{
 		OnShareTipCloseBtnClick(null);
 		ShareReport(m_shareReportID, SharePeakArenaRecordDestination.WorldChat);
 	}
 
-	private void OnMyReportBtnClick(UIControllerBase _1)
+	private void OnMyReportBtnClick(UIControllerBase p1)
 	{
 		UpdateTabView(0);
 	}
 
-	private void OnSearchBtnClick(UIControllerBase _1)
+	private void OnSearchBtnClick(UIControllerBase p1)
 	{
 		UpdateSearchView(0uL);
 	}
 
-	private void UpdateTabView(int _1)
+	private void UpdateTabView(int p1)
 	{
 		if (null != m_switchStateCtrl)
 		{
-			string text;
-			if (_1 != 0)
+			string p2;
+			if (p1 != 0)
 			{
-				text = "SearchReport";
+				p2 = "SearchReport";
 			}
 			else
 			{
-				text = ((m_reportList.Count > 0) ? "MyReport" : "MyReportNone");
+				p2 = ((m_reportList.Count > 0) ? "MyReport" : "MyReportNone");
 			}
-			m_switchStateCtrl.SetToUIStateExtra(text);
+			m_switchStateCtrl.SetToUIStateExtra(p2);
 		}
 	}
 
-	private void UpdateData(List<PeakArenaBattleReportInfo> _1)
+	private void UpdateData(List<PeakArenaBattleReportInfo> p1)
 	{
 		m_reportList.Clear();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			PeakArenaBattleReportInfo peakArenaBattleReportInfo = _1.get_Item(i);
+			PeakArenaBattleReportInfo peakArenaBattleReportInfo = p1.get_Item(i);
 			if (peakArenaBattleReportInfo.BattleType != 0)
 			{
 				PeakArenaBattleReportItemData peakArenaBattleReportItemData = new PeakArenaBattleReportItemData();
@@ -245,32 +245,32 @@ public class PeakArenaBattleReportUIController : UIControllerBase
 		m_reportList.Sort(ReportSortor);
 	}
 
-	private int ReportSortor(PeakArenaBattleReportItemData _1, PeakArenaBattleReportItemData _1)
+	private int ReportSortor(PeakArenaBattleReportItemData p1, PeakArenaBattleReportItemData p2)
 	{
-		if (_1.reportInfo.CreateTime > _1.reportInfo.CreateTime)
+		if (p1.reportInfo.CreateTime > p2.reportInfo.CreateTime)
 		{
 			return -1;
 		}
-		if (_1.reportInfo.CreateTime < _1.reportInfo.CreateTime)
+		if (p1.reportInfo.CreateTime < p2.reportInfo.CreateTime)
 		{
 			return 1;
 		}
 		return 0;
 	}
 
-	private void ShareReport(ulong _1, SharePeakArenaRecordDestination _1)
+	private void ShareReport(ulong p1, SharePeakArenaRecordDestination p2)
 	{
-		if (_1 == 0 || !PeakArenaUtils.IsFuncOpen() || !IsCanShareTo(_1))
+		if (p1 == 0 || !PeakArenaUtils.IsFuncOpen() || !IsCanShareTo(p2))
 		{
 			return;
 		}
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaShareBattleRecordTimesDaily);
-		int num2 = playerCtx.GamePlayer._0024FYd();
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ArenaShareBattleRecordTimesDaily);
+		int num2 = playerCtx.GamePlayer._0024HZd();
 		if (num2 < num)
 		{
-			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_4), num - num2), () =>
+			MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaCommonTips_4), num - num2), () =>
 			{
-				SendShareMsg(_1, _1);
+				SendShareMsg(p1, p2);
 			}, null);
 		}
 		else
@@ -279,16 +279,16 @@ public class PeakArenaBattleReportUIController : UIControllerBase
 		}
 	}
 
-	public static bool IsCanShareTo(SharePeakArenaRecordDestination _1)
+	public static bool IsCanShareTo(SharePeakArenaRecordDestination p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case SharePeakArenaRecordDestination.Guild:
-			if (!projectUPlayerContext.GamePlayer._0024qyD())
+			if (!projectUPlayerContext.GamePlayer._0024szD())
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_NeedJoinGuild);
 				return false;
@@ -296,25 +296,25 @@ public class PeakArenaBattleReportUIController : UIControllerBase
 			break;
 		case SharePeakArenaRecordDestination.WorldChat:
 		{
-			int num = projectUPlayerContext.GamePlayer._0024uiD();
+			int num = projectUPlayerContext.GamePlayer._0024wjD();
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_WorldAllowChatPlayerLevel);
 			if (num < configDataConfigableConstInt)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(3909);
 				return false;
 			}
-			if (!projectUPlayerContext.GamePlayer._0024XND(ChatChannelType.World, out var _2))
+			if (!projectUPlayerContext.GamePlayer._0024ZOD(ChatChannelType.World, out var p2))
 			{
-				if (_2 == 3900)
+				if (p2 == 3900)
 				{
 					DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
-					DateTime dateTime = projectUPlayerContext.GamePlayer._0024YND();
-					string arg = projectUPlayerContext.GamePlayer._0024zND();
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Chat_PlayerMutedTip), arg, UIUtility.TimeSpanToString(dateTime - currServerTime)));
+					DateTime dateTime = projectUPlayerContext.GamePlayer._0024ApD();
+					string arg = projectUPlayerContext.GamePlayer._0024bpD();
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_Chat_PlayerMutedTip), arg, UIUtility.TimeSpanToString(dateTime - currServerTime)));
 				}
 				else
 				{
-					CommonUtility.ShowErrorCodeStringInfo(_2);
+					CommonUtility.ShowErrorCodeStringInfo(p2);
 				}
 				return false;
 			}
@@ -324,14 +324,14 @@ public class PeakArenaBattleReportUIController : UIControllerBase
 		return true;
 	}
 
-	private void SendShareMsg(ulong _1, SharePeakArenaRecordDestination _1)
+	private void SendShareMsg(ulong p1, SharePeakArenaRecordDestination p2)
 	{
-		new PeakArenaBattleReportShareReqNetTask(_1, (int)_1).Send((PeakArenaBattleReportShareReqNetTask peakArenaBattleReportShareReqNetTask) =>
+		new PeakArenaBattleReportShareReqNetTask(p1, (int)p2).Send((PeakArenaBattleReportShareReqNetTask peakArenaBattleReportShareReqNetTask) =>
 		{
 			if (peakArenaBattleReportShareReqNetTask.Result == 0)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PeakArenaCommonTips_6);
-				Debug.Log($"巅峰战报（{_1}）已成功分享到 {_1}");
+				Debug.Log($"巅峰战报（{p1}）已成功分享到 {p2}");
 			}
 		});
 	}

@@ -10,10 +10,10 @@ public class WisperChatMessageSendNetTask : NetWorkTaskBase
 
 	private readonly ChatInfo m_chatInfo;
 
-	public WisperChatMessageSendNetTask(string _1, ChatInfo _1)
+	public WisperChatMessageSendNetTask(string p1, ChatInfo p2)
 	{
-		m_userId = _1;
-		m_chatInfo = _1;
+		m_userId = p1;
+		m_chatInfo = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -44,9 +44,9 @@ public class WisperChatMessageSendNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnChatMessageAck(int _1)
+	protected void OnChatMessageAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

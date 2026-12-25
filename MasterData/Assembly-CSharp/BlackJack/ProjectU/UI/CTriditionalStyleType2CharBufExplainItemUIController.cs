@@ -32,9 +32,9 @@ public class CTriditionalStyleType2CharBufExplainItemUIController : UIController
 		m_itemCtrl.RegisterDefaultItemClick();
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(_1);
+		ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(p2);
 		if (configDataCTriditionalStyleBufInfo != null)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataCTriditionalStyleBufInfo.ItemId);
@@ -43,10 +43,10 @@ public class CTriditionalStyleType2CharBufExplainItemUIController : UIController
 				m_nameText.SetTextSafely(configDataItemInfo.ItemName);
 				m_itemCtrl.SetItemInfo(configDataItemInfo.ItemType, configDataItemInfo.ID);
 			}
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 			if (configDataCharacterInfo != null)
 			{
-				m_unlockText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CTriditionalStyleCharBufUnlockTip), configDataCharacterInfo.Name));
+				m_unlockText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_CTriditionalStyleCharBufUnlockTip), configDataCharacterInfo.Name));
 			}
 			else
 			{

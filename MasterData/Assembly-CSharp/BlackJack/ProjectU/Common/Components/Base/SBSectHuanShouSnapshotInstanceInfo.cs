@@ -14,15 +14,15 @@ public class SBSectHuanShouSnapshotInstanceInfo : ISBSectHuanShouCommonInfoProvi
 
 	protected IPropertiesCalculaterPool m_pool;
 
-	public SBSectHuanShouSnapshotInstanceInfo(SBSectHuanShouSnapshotInfo _1)
+	public SBSectHuanShouSnapshotInstanceInfo(SBSectHuanShouSnapshotInfo p1)
 	{
-		m_info = _1;
-		m_pool = PropertiesCalculaterPoolManager.Instance._0024Rw(PropertiesCalculaterType.PropertiesCalculaterType_NoCache, _1: true);
+		m_info = p1;
+		m_pool = PropertiesCalculaterPoolManager.Instance._0024tw(PropertiesCalculaterType.PropertiesCalculaterType_NoCache, p2: true);
 		m_innerInfo = new SBSectHuanShouPrefabCommonInfo(this);
-		_0024fHc();
+		_0024tic();
 	}
 
-	public void _0024fHc()
+	public void _0024tic()
 	{
 		m_equipCrystals.Clear();
 		for (int i = 0; i < SelfBuildHelper4HuanShou.s_HuanShouCrystalSlotCount; i++)
@@ -39,121 +39,121 @@ public class SBSectHuanShouSnapshotInstanceInfo : ISBSectHuanShouCommonInfoProvi
 				m_equipCrystals.set_Item(j, new SBSectHuanShouCrystalInstance(sBSectHuanShouCrystalItemInfo, this));
 			}
 		}
-		m_innerInfo._0024eHc();
+		m_innerInfo._0024sic();
 	}
 
-	public int _0024BMe()
+	public int _0024QNe()
 	{
 		return m_info.HuanShouId;
 	}
 
-	public int _0024dMe()
+	public int _0024sNe()
 	{
-		return m_innerInfo._0024dMe();
+		return m_innerInfo._0024sNe();
 	}
 
-	public int _0024cMe()
+	public int _0024rNe()
 	{
 		return m_info.CrystalPlateId;
 	}
 
-	public List<SBSectHuanShouCrystalInstance> _0024CMe()
+	public List<SBSectHuanShouCrystalInstance> _0024RNe()
 	{
 		return m_equipCrystals;
 	}
 
-	public bool _0024DMe()
+	public bool _0024SNe()
 	{
-		return m_innerInfo._0024DMe();
+		return m_innerInfo._0024SNe();
 	}
 
-	public int _0024eMe()
+	public int _0024tNe()
 	{
-		return m_innerInfo._0024eMe();
+		return m_innerInfo._0024tNe();
 	}
 
-	public Fix64 _0024EMe()
+	public Fix64 _0024TNe()
 	{
-		return m_innerInfo._0024EMe();
+		return m_innerInfo._0024TNe();
 	}
 
-	public SkillFormType _0024fMe()
+	public SkillFormType _0024uNe()
 	{
-		return m_innerInfo._0024fMe();
+		return m_innerInfo._0024uNe();
 	}
 
-	public Fix64 _0024FMe()
+	public Fix64 _0024UNe()
 	{
-		return m_innerInfo._0024FMe();
+		return m_innerInfo._0024UNe();
 	}
 
-	public Fix64 _0024gMe()
+	public Fix64 _0024vNe()
 	{
-		return m_innerInfo._0024gMe();
+		return m_innerInfo._0024vNe();
 	}
 
-	public Fix64 _0024GMe()
+	public Fix64 _0024VNe()
 	{
-		return m_innerInfo._0024GMe();
+		return m_innerInfo._0024VNe();
 	}
 
-	public Fix64 _0024hMe()
+	public Fix64 _0024wNe()
 	{
-		return m_innerInfo._0024hMe();
+		return m_innerInfo._0024wNe();
 	}
 
-	public Fix64 _0024HMe()
+	public Fix64 _0024WNe()
 	{
-		return m_innerInfo._0024HMe();
+		return m_innerInfo._0024WNe();
 	}
 
-	public Fix64 _0024iMe()
+	public Fix64 _0024xNe()
 	{
-		return m_innerInfo._0024iMe();
+		return m_innerInfo._0024xNe();
 	}
 
-	public Fix64 _0024IMe()
+	public Fix64 _0024XNe()
 	{
-		return m_innerInfo._0024IMe();
+		return m_innerInfo._0024XNe();
 	}
 
-	public Fix64 _0024jMe()
+	public Fix64 _0024yNe()
 	{
-		return m_innerInfo._0024jMe();
+		return m_innerInfo._0024yNe();
 	}
 
-	public Fix64 _0024JMe()
+	public Fix64 _0024YNe()
 	{
-		return m_innerInfo._0024JMe();
+		return m_innerInfo._0024YNe();
 	}
 
-	public Fix64 _0024kMe()
+	public Fix64 _0024zNe()
 	{
-		return m_innerInfo._0024kMe();
+		return m_innerInfo._0024zNe();
 	}
 
-	public Fix64 _0024KMe()
+	public Fix64 _0024ZNe()
 	{
-		return m_innerInfo._0024KMe();
+		return m_innerInfo._0024ZNe();
 	}
 
-	public Fix64 _0024lMe()
+	public Fix64 _0024aoe()
 	{
-		return m_innerInfo._0024lMe();
+		return m_innerInfo._0024aoe();
 	}
 
-	public int _0024LMe(ActorSign _1)
+	public int _0024Aoe(ActorSign p1)
 	{
-		return m_innerInfo._0024LMe(_1);
+		return m_innerInfo._0024Aoe(p1);
 	}
 
-	public List<KeyValuePair<int, int>> _0024mMe()
+	public List<KeyValuePair<int, int>> _0024boe()
 	{
-		return m_innerInfo._0024mMe();
+		return m_innerInfo._0024boe();
 	}
 
-	public PropertiesCalculater _0024hLe()
+	public PropertiesCalculater _0024wMe()
 	{
-		return m_pool._0024ppC() as PropertiesCalculater;
+		return m_pool._0024NqC() as PropertiesCalculater;
 	}
 }

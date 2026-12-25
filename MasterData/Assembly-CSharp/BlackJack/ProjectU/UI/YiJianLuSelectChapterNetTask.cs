@@ -7,9 +7,9 @@ public class YiJianLuSelectChapterNetTask : NetWorkTaskBase
 {
 	public int ChapterId { get; private set; }
 
-	public YiJianLuSelectChapterNetTask(int _1)
+	public YiJianLuSelectChapterNetTask(int p1)
 	{
-		ChapterId = _1;
+		ChapterId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -27,9 +27,9 @@ public class YiJianLuSelectChapterNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnAck(int _1)
+	protected void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

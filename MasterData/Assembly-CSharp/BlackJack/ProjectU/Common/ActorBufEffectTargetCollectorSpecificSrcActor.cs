@@ -12,33 +12,33 @@ public class ActorBufEffectTargetCollectorSpecificSrcActor : IActorBufEffectTarg
 
 	protected int m_targetFilterId;
 
-	public ActorBufEffectTargetCollectorSpecificSrcActor(BattleActorBase _1, int _1 = 0)
+	public ActorBufEffectTargetCollectorSpecificSrcActor(BattleActorBase p1, int p2 = 0)
 	{
-		m_targetSpecific = _1;
-		m_targetFilterId = _1;
+		m_targetSpecific = p1;
+		m_targetFilterId = p2;
 	}
 
-	public void _0024RkC()
+	public void _0024plC()
 	{
 	}
 
-	public virtual void _0024UlC()
+	public virtual void _0024smC()
 	{
 		m_targets.Clear();
 		m_targets.Add(m_targetSpecific);
 	}
 
-	public List<BattleActorBase> _0024vlC()
+	public List<BattleActorBase> _0024SmC()
 	{
 		return m_targets;
 	}
 
-	public List<Grid2D> _0024ZkC()
+	public List<Grid2D> _0024xlC()
 	{
 		m_targetGrids.Clear();
 		foreach (BattleActorBase target in m_targets)
 		{
-			m_targetGrids.Add(target._0024lFC());
+			m_targetGrids.Add(target._0024GGC());
 		}
 		return m_targetGrids;
 	}

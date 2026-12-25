@@ -5,7 +5,7 @@ using FixMath.NET;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorCompPropertiesProvider(ICommonActorCompOwner _1) : CommonActorCompBase(_1), IPropertiesProvider
+public class ActorCompPropertiesProvider(ICommonActorCompOwner p1) : CommonActorCompBase(p1), IPropertiesProvider
 {
 	protected List<IPropertiesProvider> m_basePropertiesProviderList = new List<IPropertiesProvider>();
 
@@ -13,31 +13,31 @@ public class ActorCompPropertiesProvider(ICommonActorCompOwner _1) : CommonActor
 
 	protected int m_propertiesGroupIdMin;
 
-	public void _0024NV()
+	public void _0024pV()
 	{
 		foreach (IPropertiesProvider basePropertiesProvider in m_basePropertiesProviderList)
 		{
-			m_propertiesGroupMask |= basePropertiesProvider._0024fnC();
+			m_propertiesGroupMask |= basePropertiesProvider._0024DoC();
 		}
 	}
 
-	public void _0024oV()
+	public void _0024PV()
 	{
 		m_propertiesGroupIdMin = int.MaxValue;
 		foreach (IPropertiesProvider basePropertiesProvider in m_basePropertiesProviderList)
 		{
-			if (((CommonPropertiesProvider)basePropertiesProvider)._0024Tbb() < m_propertiesGroupIdMin)
+			if (((CommonPropertiesProvider)basePropertiesProvider)._0024YBb() < m_propertiesGroupIdMin)
 			{
-				m_propertiesGroupIdMin = ((CommonPropertiesProvider)basePropertiesProvider)._0024Tbb();
+				m_propertiesGroupIdMin = ((CommonPropertiesProvider)basePropertiesProvider)._0024YBb();
 			}
 		}
 	}
 
-	public bool _0024enC(int _1)
+	public bool _0024CoC(int p1)
 	{
 		foreach (IPropertiesProvider basePropertiesProvider in m_basePropertiesProviderList)
 		{
-			if (basePropertiesProvider._0024enC(_1))
+			if (basePropertiesProvider._0024CoC(p1))
 			{
 				return true;
 			}
@@ -45,11 +45,11 @@ public class ActorCompPropertiesProvider(ICommonActorCompOwner _1) : CommonActor
 		return false;
 	}
 
-	public bool _0024EnC(PropertiesId _1)
+	public bool _0024doC(PropertiesId p1)
 	{
 		foreach (IPropertiesProvider basePropertiesProvider in m_basePropertiesProviderList)
 		{
-			if (basePropertiesProvider._0024EnC(_1))
+			if (basePropertiesProvider._0024doC(p1))
 			{
 				return true;
 			}
@@ -57,37 +57,37 @@ public class ActorCompPropertiesProvider(ICommonActorCompOwner _1) : CommonActor
 		return false;
 	}
 
-	public int _0024fnC()
+	public int _0024DoC()
 	{
 		return m_propertiesGroupMask;
 	}
 
-	public int _0024OV()
+	public int _0024qV()
 	{
 		return m_propertiesGroupIdMin;
 	}
 
-	public bool _0024FnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024eoC(PropertiesId p1, out Fix64 p2)
 	{
-		_1 = Fix64.Zero;
+		p2 = Fix64.Zero;
 		bool result = false;
 		foreach (IPropertiesProvider basePropertiesProvider in m_basePropertiesProviderList)
 		{
-			if (basePropertiesProvider._0024FnC(_1, out var _2))
+			if (basePropertiesProvider._0024eoC(p1, out var p3))
 			{
 				result = true;
-				_1 += _2;
+				p2 += p3;
 			}
 		}
 		return result;
 	}
 
-	public bool _0024gnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024EoC(PropertiesId p1, out Fix64 p2)
 	{
 		bool flag = false;
 		foreach (IPropertiesProvider basePropertiesProvider in m_basePropertiesProviderList)
 		{
-			if (basePropertiesProvider._0024EnC(_1))
+			if (basePropertiesProvider._0024doC(p1))
 			{
 				flag = true;
 				break;
@@ -95,98 +95,98 @@ public class ActorCompPropertiesProvider(ICommonActorCompOwner _1) : CommonActor
 		}
 		if (!flag)
 		{
-			_1 = Fix64.Zero;
+			p2 = Fix64.Zero;
 		}
 		else
 		{
-			_1 = Fix64.MaxValue;
+			p2 = Fix64.MaxValue;
 			foreach (IPropertiesProvider basePropertiesProvider2 in m_basePropertiesProviderList)
 			{
-				if (basePropertiesProvider2._0024FnC(_1, out var _2) && _2 < _1)
+				if (basePropertiesProvider2._0024eoC(p1, out var p3) && p3 < p2)
 				{
-					_1 = _2;
+					p2 = p3;
 				}
 			}
 		}
 		return flag;
 	}
 
-	public bool _0024GnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024foC(PropertiesId p1, out Fix64 p2)
 	{
 		bool flag = false;
 		foreach (IPropertiesProvider basePropertiesProvider in m_basePropertiesProviderList)
 		{
-			if (basePropertiesProvider._0024EnC(_1))
+			if (basePropertiesProvider._0024doC(p1))
 			{
 				flag = true;
 			}
 		}
 		if (!flag)
 		{
-			_1 = Fix64.Zero;
+			p2 = Fix64.Zero;
 		}
 		else
 		{
-			_1 = Fix64.MinValue;
+			p2 = Fix64.MinValue;
 			foreach (IPropertiesProvider basePropertiesProvider2 in m_basePropertiesProviderList)
 			{
-				if (basePropertiesProvider2._0024FnC(_1, out var _2) && _2 > _1)
+				if (basePropertiesProvider2._0024eoC(p1, out var p3) && p3 > p2)
 				{
-					_1 = _2;
+					p2 = p3;
 				}
 			}
 		}
 		return flag;
 	}
 
-	public bool _0024hnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024FoC(PropertiesId p1, out Fix64 p2)
 	{
 		throw new NotImplementedException();
 	}
 
-	public bool _0024HnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024goC(PropertiesId p1, out Fix64 p2)
 	{
 		throw new NotImplementedException();
 	}
 
-	public virtual void _0024inC(Action<int> _1)
+	public virtual void _0024GoC(Action<int> p1)
 	{
 		foreach (IPropertiesProvider basePropertiesProvider in m_basePropertiesProviderList)
 		{
-			basePropertiesProvider._0024inC(_1);
+			basePropertiesProvider._0024GoC(p1);
 		}
 	}
 
-	public virtual void _0024InC(Action<int> _1)
+	public virtual void _0024hoC(Action<int> p1)
 	{
 		foreach (IPropertiesProvider basePropertiesProvider in m_basePropertiesProviderList)
 		{
-			basePropertiesProvider._0024InC(_1);
+			basePropertiesProvider._0024hoC(p1);
 		}
 	}
 
-	public override void _0024LnC()
+	public override void _0024koC()
 	{
 		foreach (IPropertiesProvider basePropertiesProvider in m_basePropertiesProviderList)
 		{
 			if (basePropertiesProvider is CommonPropertiesProvider commonPropertiesProvider)
 			{
-				commonPropertiesProvider._0024ubb();
+				commonPropertiesProvider._0024zBb();
 			}
 			else
 			{
-				DebugUtility._0024rdb("遗漏类型：" + basePropertiesProvider.GetType().Name);
+				DebugUtility._0024WDb("遗漏类型：" + basePropertiesProvider.GetType().Name);
 			}
 		}
 	}
 
-	public void _0024pV(IPropertiesProvider _1)
+	public void _0024QV(IPropertiesProvider p1)
 	{
-		m_basePropertiesProviderList.Add(_1);
+		m_basePropertiesProviderList.Add(p1);
 	}
 
-	public void _0024PV(IPropertiesProvider _1)
+	public void _0024rV(IPropertiesProvider p1)
 	{
-		m_basePropertiesProviderList.Remove(_1);
+		m_basePropertiesProviderList.Remove(p1);
 	}
 }

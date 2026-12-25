@@ -4074,6 +4074,50 @@
     "StarStepTemplateFunc": 5001
   },
   {
+    "ID": 100203400,
+    "StepKey": [
+      300,
+      301,
+      302,
+      303,
+      10001,
+      10002,
+      100011
+    ],
+    "StarStepKey": [
+      1000101,
+      1000102,
+      1000103,
+      1000104,
+      1000105,
+      1000106
+    ],
+    "StarStepTemplateId": 10001,
+    "StarStepTemplateFunc": 10001
+  },
+  {
+    "ID": 100203600,
+    "StepKey": [
+      300,
+      301,
+      302,
+      303,
+      2001,
+      2002,
+      20011
+    ],
+    "StarStepKey": [
+      200101,
+      200102,
+      200103,
+      200104,
+      200105,
+      200106
+    ],
+    "StarStepTemplateId": 2001,
+    "StarStepTemplateFunc": 2001
+  },
+  {
     "ID": 100250000,
     "StepKey": [
       300,

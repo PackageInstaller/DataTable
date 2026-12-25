@@ -10,33 +10,33 @@ public abstract class UserGuideUITaskBase : UITaskBase
 
 	protected int m_currPageIndex;
 
-	public UserGuideUITaskBase(string _1)
-		: base(_1)
+	public UserGuideUITaskBase(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		if (!InitDataFromUIIntent(_1))
+		if (!InitDataFromUIIntent(p1))
 		{
 			return false;
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		if (!InitDataFromUIIntent(_1))
+		if (!InitDataFromUIIntent(p1))
 		{
 			return false;
 		}
 		InitLayerStateOnLoadAllResCompleted();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		if (!InitDataFromUIIntent(_1))
+		if (!InitDataFromUIIntent(p1))
 		{
 			return false;
 		}
@@ -44,14 +44,14 @@ public abstract class UserGuideUITaskBase : UITaskBase
 		{
 			return false;
 		}
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	protected abstract bool InitDataFromUIIntent(UIIntent _1);
+	protected abstract bool InitDataFromUIIntent(UIIntent p1);
 
 	protected abstract void OnStepStart();
 
-	protected abstract void OnStepEnd(bool _1);
+	protected abstract void OnStepEnd(bool p1);
 
 	protected override void InitAllUIControllers()
 	{
@@ -84,13 +84,13 @@ public abstract class UserGuideUITaskBase : UITaskBase
 		}
 	}
 
-	protected virtual void OnOperationAreaClicked(bool _1)
+	protected virtual void OnOperationAreaClicked(bool p1)
 	{
 		if (GetUIController() != null)
 		{
 			GetUIController().Reset();
 		}
-		OnStepEnd(_1);
+		OnStepEnd(p1);
 	}
 
 	protected abstract UserGuideUIControllerBase GetUIController();

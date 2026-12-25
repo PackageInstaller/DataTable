@@ -106,9 +106,9 @@ public class FlopGameFaBaoSelUIController : UIControllerBase
 	[AutoBind("./Root/ListPanel/ListGroup/LeftScrollView/Viewport/Content/Item", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_item;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdatePanel()
@@ -154,10 +154,10 @@ public class FlopGameFaBaoSelUIController : UIControllerBase
 		AddRwdCtrl(m_spineItem5);
 		AddRwdCtrl(m_spineItem6);
 		m_effPool.Setup(m_item, m_content);
-		m_item.SetActiveSafely(_1: false);
-		m_buff.SetActiveSafely(_1: false);
+		m_item.SetActiveSafely(p2: false);
+		m_buff.SetActiveSafely(p2: false);
 		m_bufPool.Setup(m_buff.gameObject, m_buffGroup.gameObject);
-		m_cancelButton.SetActiveSafely(_1: false);
+		m_cancelButton.SetActiveSafely(p2: false);
 	}
 
 	private void ShowFaBaoLst()
@@ -176,31 +176,31 @@ public class FlopGameFaBaoSelUIController : UIControllerBase
 		m_numText.text = FlopGameFaBaoSelUITask.m_confs.Count + "/2";
 	}
 
-	private void AddRwdCtrl(GameObject _1)
+	private void AddRwdCtrl(GameObject p1)
 	{
-		FlopGameFaBaoSelItemCtrl flopGameFaBaoSelItemCtrl = GameObjectUtility.AddControllerToGameObject<FlopGameFaBaoSelItemCtrl>(_1);
+		FlopGameFaBaoSelItemCtrl flopGameFaBaoSelItemCtrl = GameObjectUtility.AddControllerToGameObject<FlopGameFaBaoSelItemCtrl>(p1);
 		flopGameFaBaoSelItemCtrl.OnClickReward = OnClickReward;
 		m_faBaoCtrls.Add(flopGameFaBaoSelItemCtrl);
 	}
 
-	private void OnClickReward(FlopGameFaBaoSelItemCtrl _1)
+	private void OnClickReward(FlopGameFaBaoSelItemCtrl p1)
 	{
-		if (_1.m_faBaoInfo != null && _1.IsUnlock)
+		if (p1.m_faBaoInfo != null && p1.IsUnlock)
 		{
-			if (_1.Equals(m_curSelItem))
+			if (p1.Equals(m_curSelItem))
 			{
 				m_curSelItem = null;
 			}
 			else
 			{
-				m_curSelItem = _1;
+				m_curSelItem = p1;
 			}
 			ShowFaBaoLst();
-			UpdateRightUI(_1: true);
+			UpdateRightUI(p1: true);
 		}
 	}
 
-	private void UpdateRightUI(bool _1 = false)
+	private void UpdateRightUI(bool p1 = false)
 	{
 		if (m_curSelItem == null)
 		{
@@ -208,7 +208,7 @@ public class FlopGameFaBaoSelUIController : UIControllerBase
 			{
 				m_rightState.SetToUIStateExtra("PanelClose");
 			}
-			m_listPanel.SetActiveSafely(_1: false);
+			m_listPanel.SetActiveSafely(p2: false);
 			return;
 		}
 		ConfigDataTearlessGateFaBaoFacultyInfo faBaoInfo = m_curSelItem.m_faBaoInfo;
@@ -221,37 +221,37 @@ public class FlopGameFaBaoSelUIController : UIControllerBase
 		{
 			m_rightState.SetToUIStateExtra("PanelShow");
 		}
-		m_listPanel.SetActiveSafely(_1: true);
+		m_listPanel.SetActiveSafely(p2: true);
 		m_effPool.Deactive();
 		foreach (int missionId in faBaoInfo.MissionIds)
 		{
-			bool _2 = false;
+			bool p2 = false;
 			ConfigDataTearlessGateFaBaoFacultyMissionEffectInfo configDataTearlessGateFaBaoFacultyMissionEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyMissionEffectInfo(missionId);
 			ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyEffectInfo(configDataTearlessGateFaBaoFacultyMissionEffectInfo.EffectId);
 			if (configDataTearlessGateFacultyEffectInfo != null)
 			{
-				bool flag = GameStaticVar.gamePlayer._0024rxD(missionId);
-				m_effPool.Allocate(out _2).ShowItem(configDataTearlessGateFacultyEffectInfo, flag);
+				bool p3 = GameStaticVar.gamePlayer._0024tyD(missionId);
+				m_effPool.Allocate(out p2).ShowItem(configDataTearlessGateFacultyEffectInfo, p3);
 			}
 		}
-		int num = GameStaticVar.gamePlayer._0024kce(faBaoInfo.ID);
+		int p4 = GameStaticVar.gamePlayer._0024mde(faBaoInfo.ID);
 		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(faBaoInfo.ID);
-		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(num);
+		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p4);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataTearlessGateItemInfo.ID);
 		m_titleText1.text = configDataFaBaoInfo.Name;
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_propertyImage.SetActiveSafely(_1: false);
+		m_propertyImage.SetActiveSafely(p2: false);
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)configDataTearlessGateItemInfo.Sign);
 		if (configDataActorSignInfo != null && faBaoInfo.ActorSign != ActorSign.ActorSign_None)
 		{
-			m_propertyImage.SetActiveSafely(_1: true);
+			m_propertyImage.SetActiveSafely(p2: true);
 			m_propertyImage.sprite = AssetUtility.GetSprite(configDataActorSignInfo.SmallRectIconPath);
 			UIUtility.SetWeakComp(m_propertyImage.gameObject);
 		}
 		m_valueText.text = faBaoInfo.EnergyCost.ToString();
 		m_middleText.text = FlopGameUtils.GetFaBaoDesc(faBaoInfo.ID);
-		bool flag2 = FlopGameFaBaoSelUITask.m_confs.Contains(faBaoInfo);
-		m_chooseButton.SetActiveSafely(!flag2);
-		m_removeButton.SetActiveSafely(flag2);
+		bool flag = FlopGameFaBaoSelUITask.m_confs.Contains(faBaoInfo);
+		m_chooseButton.SetActiveSafely(!flag);
+		m_removeButton.SetActiveSafely(flag);
 	}
 }

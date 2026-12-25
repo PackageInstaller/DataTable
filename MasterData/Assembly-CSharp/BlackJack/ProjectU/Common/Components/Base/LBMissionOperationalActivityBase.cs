@@ -10,71 +10,71 @@ public class LBMissionOperationalActivityBase : LBOperationalActivityBase, ILBMi
 
 	protected GameEventIdDefine? m_interestEventId;
 
-	public LBMissionOperationalActivityBase(MissionOperationalActivityInfo _1, ILBOperationalActivityEnv _1)
-		: base(_1, _1)
+	public LBMissionOperationalActivityBase(MissionOperationalActivityInfo p1, ILBOperationalActivityEnv p2)
+		: base(p1, p2)
 	{
-		m_readOnly = _1;
+		m_readOnly = p1;
 	}
 
-	public override void _0024OIe()
+	public override void _0024Dke()
 	{
-		base._0024OIe();
-		_0024Xdc();
+		base._0024Dke();
+		_0024Lec();
 	}
 
-	public List<OperationalActivityEmbedMission> _0024rdc()
+	public List<OperationalActivityEmbedMission> _0024fec()
 	{
 		return m_readOnly.Missions;
 	}
 
-	public bool _0024KIe(int _1)
+	public bool _0024ZJe(int p1)
 	{
-		if (_1 >= 0)
+		if (p1 >= 0)
 		{
-			return _1 < _0024QIe().OperationalActivityParms.Count;
+			return p1 < _0024Fke().OperationalActivityParms.Count;
 		}
 		return false;
 	}
 
-	protected override void _0024eje()
+	protected override void _0024tke()
 	{
-		base._0024eje();
-		_0024Xdc();
+		base._0024tke();
+		_0024Lec();
 	}
 
-	public bool _0024lIe(int _1, params int[] _1)
+	public bool _0024ake(int p1, params int[] p2)
 	{
-		if (!_0024KIe(_1))
+		if (!_0024ZJe(p1))
 		{
 			return false;
 		}
-		if (_0024qIe() == OperationalActivityType.OperationalActivityType_Survey)
+		if (_0024fke() == OperationalActivityType.OperationalActivityType_Survey)
 		{
-			return _1[0] >= _0024QIe().OperationalActivityParms.get_Item(_1).P2;
+			return p2[0] >= _0024Fke().OperationalActivityParms.get_Item(p1).P2;
 		}
 		return true;
 	}
 
-	public bool _0024LIe(int _1)
+	public bool _0024Ake(int p1)
 	{
-		return m_readOnly.Missions.get_Item(_1).Status == OperationalActivityMissionStatus.UnCompleted;
+		return m_readOnly.Missions.get_Item(p1).Status == OperationalActivityMissionStatus.UnCompleted;
 	}
 
-	public bool _0024mIe(int _1)
+	public bool _0024bke(int p1)
 	{
-		return m_readOnly.Missions.get_Item(_1).Status == OperationalActivityMissionStatus.Completed;
+		return m_readOnly.Missions.get_Item(p1).Status == OperationalActivityMissionStatus.Completed;
 	}
 
-	public bool _0024MIe(int _1)
+	public bool _0024Bke(int p1)
 	{
-		return m_readOnly.Missions.get_Item(_1).Status == OperationalActivityMissionStatus.GetReward;
+		return m_readOnly.Missions.get_Item(p1).Status == OperationalActivityMissionStatus.GetReward;
 	}
 
-	public bool _0024nIe()
+	public bool _0024cke()
 	{
-		for (int i = 0; i < _0024Rdc().Missions.Count; i++)
+		for (int i = 0; i < _0024Fec().Missions.Count; i++)
 		{
-			if (_0024LIe(i))
+			if (_0024Ake(i))
 			{
 				return false;
 			}
@@ -82,16 +82,16 @@ public class LBMissionOperationalActivityBase : LBOperationalActivityBase, ILBMi
 		return true;
 	}
 
-	public List<EmbedMissionInfoForClient> _0024NIe()
+	public List<EmbedMissionInfoForClient> _0024Cke()
 	{
 		List<EmbedMissionInfoForClient> list = new List<EmbedMissionInfoForClient>();
-		for (int i = 0; i < _0024rdc().Count; i++)
+		for (int i = 0; i < _0024fec().Count; i++)
 		{
-			OperationalActivityEmbedMission operationalActivityEmbedMission = _0024rdc().get_Item(i);
+			OperationalActivityEmbedMission operationalActivityEmbedMission = _0024fec().get_Item(i);
 			list.Add(new EmbedMissionInfoForClient
 			{
-				Progress = _0024sdc(i),
-				MaxProgress = _0024Sdc(i),
+				Progress = _0024gec(i),
+				MaxProgress = _0024Gec(i),
 				Status = operationalActivityEmbedMission.Status
 			});
 		}
@@ -100,13 +100,13 @@ public class LBMissionOperationalActivityBase : LBOperationalActivityBase, ILBMi
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
 	{
 		m_interestEventId = GameEventIdDefine.None;
-		switch (_0024qIe())
+		switch (_0024fke())
 		{
 		case OperationalActivityType.OperationalActivityType_PlayerLevelUp:
 			m_interestEventId = GameEventIdDefine.PlayerLevelUp;
@@ -141,53 +141,53 @@ public class LBMissionOperationalActivityBase : LBOperationalActivityBase, ILBMi
 		return list;
 	}
 
-	public void OnEvent(GameEvent _1)
+	public void OnEvent(GameEvent p1)
 	{
-		if (!m_interestEventId.HasValue || m_interestEventId != _1.m_eventId)
+		if (!m_interestEventId.HasValue || m_interestEventId != p1.m_eventId)
 		{
 			return;
 		}
-		DateTime dateTime = m_env._0024ake();
-		if (_0024tIe(dateTime) && !_0024nIe())
+		DateTime p2 = m_env._0024ple();
+		if (_0024ike(p2) && !_0024cke())
 		{
-			switch (_1.m_eventId)
+			switch (p1.m_eventId)
 			{
 			case GameEventIdDefine.PlayerLevelUp:
-				_0024udc(_1 as GameEventDefault);
+				_0024iec(p1 as GameEventDefault);
 				break;
 			case GameEventIdDefine.PlayerLoginDay:
-				_0024Udc(_1 as GameEventDefault);
+				_0024Iec(p1 as GameEventDefault);
 				break;
 			case GameEventIdDefine.WeChatOfficialAccountsFollow:
-				_0024vdc(_1 as GameEventDefault);
+				_0024jec(p1 as GameEventDefault);
 				break;
 			case GameEventIdDefine.SurveyCommit:
-				_0024Vdc(_1 as GameEventDefault);
+				_0024Jec(p1 as GameEventDefault);
 				break;
 			case GameEventIdDefine.PlayerRecharge:
-				_0024wdc(_1 as GameEventDefault);
+				_0024kec(p1 as GameEventDefault);
 				break;
 			case GameEventIdDefine.BuyItemFromGiftStore:
-				_0024xdc(_1 as GameEventDefault);
+				_0024lec(p1 as GameEventDefault);
 				break;
 			}
-			_0024Xdc();
+			_0024Lec();
 		}
 	}
 
-	public void _0024oIe()
+	public void _0024dke()
 	{
 		if (m_config.ActivityType != OperationalActivityType.OperationalActivityType_AccumulateDaysLogin)
 		{
 			return;
 		}
-		DateTime dateTime = m_env._0024ake();
-		if (!_0024tIe(dateTime))
+		DateTime p = m_env._0024ple();
+		if (!_0024ike(p))
 		{
 			return;
 		}
 		bool flag = true;
-		foreach (OperationalActivityEmbedMission item in _0024rdc())
+		foreach (OperationalActivityEmbedMission item in _0024fec())
 		{
 			if (item.Progress != 0)
 			{
@@ -199,28 +199,28 @@ public class LBMissionOperationalActivityBase : LBOperationalActivityBase, ILBMi
 		{
 			for (int i = 0; i < m_readOnly.Missions.Count; i++)
 			{
-				_0024tdc(i, 1);
+				_0024hec(i, 1);
 			}
-			_0024Xdc();
+			_0024Lec();
 		}
 	}
 
-	protected MissionOperationalActivityInfo _0024Rdc()
+	protected MissionOperationalActivityInfo _0024Fec()
 	{
 		return m_readOnly;
 	}
 
-	protected int _0024sdc(int _1)
+	protected int _0024gec(int p1)
 	{
-		DateTime dateTime = m_env._0024ake();
-		if (!_0024VIe(dateTime))
+		DateTime p2 = m_env._0024ple();
+		if (!_0024Kke(p2))
 		{
 			return 0;
 		}
-		switch (_0024qIe())
+		switch (_0024fke())
 		{
 		case OperationalActivityType.OperationalActivityType_PlayerLevelUp:
-			return m_env._0024ZJe();
+			return m_env._0024Ole();
 		case OperationalActivityType.OperationalActivityType_AccumulateDaysLogin:
 		case OperationalActivityType.OperationalActivityType_Survey:
 		case OperationalActivityType.OperationalActivityType_WeChatOfficialAccountsFollow:
@@ -228,34 +228,34 @@ public class LBMissionOperationalActivityBase : LBOperationalActivityBase, ILBMi
 		case OperationalActivityType.OperationalActivityType_FirstRechargeGift:
 		case OperationalActivityType.OperationalActivityType_MonthCardBuy:
 		case OperationalActivityType.OperationalActivityType_AppointmenteActivity:
-			if (_1 >= _0024Rdc().Missions.Count)
+			if (p1 >= _0024Fec().Missions.Count)
 			{
-				DebugUtility._0024rdb("OperationalActivity GetProgress Index flew Id={0} Index={1}", _0024QIe().ID, _1);
+				DebugUtility._0024WDb("OperationalActivity GetProgress Index flew Id={0} Index={1}", _0024Fke().ID, p1);
 				break;
 			}
-			return _0024Rdc().Missions.get_Item(_1).Progress;
+			return _0024Fec().Missions.get_Item(p1).Progress;
 		case OperationalActivityType.OperationalActivityType_RiftChallenge:
 		case OperationalActivityType.OperationalActivityType_RiftNewChapter:
 		case OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter:
-			return _0024Wdc();
+			return _0024Kec();
 		}
 		return 0;
 	}
 
-	protected int _0024Sdc(int _1)
+	protected int _0024Gec(int p1)
 	{
-		DateTime dateTime = m_env._0024ake();
-		if (!_0024VIe(dateTime))
+		DateTime p2 = m_env._0024ple();
+		if (!_0024Kke(p2))
 		{
 			return 1;
 		}
-		if (_1 >= _0024QIe().OperationalActivityParms.Count)
+		if (p1 >= _0024Fke().OperationalActivityParms.Count)
 		{
-			DebugUtility._0024rdb("OperationalActivity GetMaxProgress Index flew Id={0} Index={1}", _0024QIe().ID, _1);
+			DebugUtility._0024WDb("OperationalActivity GetMaxProgress Index flew Id={0} Index={1}", _0024Fke().ID, p1);
 			return 1;
 		}
-		ActivityParam activityParam = _0024QIe().OperationalActivityParms.get_Item(_1);
-		switch (_0024qIe())
+		ActivityParam activityParam = _0024Fke().OperationalActivityParms.get_Item(p1);
+		switch (_0024fke())
 		{
 		case OperationalActivityType.OperationalActivityType_PlayerLevelUp:
 		case OperationalActivityType.OperationalActivityType_AccumulateDaysLogin:
@@ -275,63 +275,63 @@ public class LBMissionOperationalActivityBase : LBOperationalActivityBase, ILBMi
 		}
 	}
 
-	protected void _0024tdc(int _1, int _1)
+	protected void _0024hec(int p1, int p2)
 	{
-		int progress = _0024Rdc().Missions.get_Item(_1).Progress;
-		progress += _1;
-		m_env._0024Bke(this, _1, progress);
+		int progress = _0024Fec().Missions.get_Item(p1).Progress;
+		progress += p2;
+		m_env._0024Qle(this, p1, progress);
 	}
 
-	protected void _0024Tdc(int _1, int _1)
+	protected void _0024Hec(int p1, int p2)
 	{
-		m_env._0024Bke(this, _1, _1);
+		m_env._0024Qle(this, p1, p2);
 	}
 
-	protected void _0024udc(GameEventDefault _1)
+	protected void _0024iec(GameEventDefault p1)
 	{
 	}
 
-	protected void _0024Udc(GameEventDefault _1)
+	protected void _0024Iec(GameEventDefault p1)
 	{
 		for (int i = 0; i < m_readOnly.Missions.Count; i++)
 		{
-			if (_0024LIe(i))
+			if (_0024Ake(i))
 			{
-				_0024tdc(i, 1);
+				_0024hec(i, 1);
 			}
 		}
 	}
 
-	protected void _0024vdc(GameEventDefault _1)
+	protected void _0024jec(GameEventDefault p1)
 	{
-		if (_0024LIe(0))
+		if (_0024Ake(0))
 		{
-			_0024tdc(0, 1);
+			_0024hec(0, 1);
 		}
 	}
 
-	protected void _0024Vdc(GameEventDefault _1)
+	protected void _0024Jec(GameEventDefault p1)
 	{
-		int p = _1.m_p1;
-		if (_0024LIe(p))
+		int p2 = p1.m_p1;
+		if (_0024Ake(p2))
 		{
-			_0024tdc(p, 1);
+			_0024hec(p2, 1);
 		}
 	}
 
-	protected void _0024wdc(GameEventDefault _1)
+	protected void _0024kec(GameEventDefault p1)
 	{
-		int p = _1.m_p1;
+		int p2 = p1.m_p1;
 		for (int i = 0; i < m_readOnly.Missions.Count; i++)
 		{
-			if (_0024LIe(i))
+			if (_0024Ake(i))
 			{
-				_0024tdc(i, p);
+				_0024hec(i, p2);
 			}
 		}
 	}
 
-	protected int _0024Wdc()
+	protected int _0024Kec()
 	{
 		ConfigDataAchievementActivityExtInfo configDataAchievementActivityExtInfo = ConfigDataLoader.Instance.GetConfigDataAchievementActivityExtInfo(m_config.ID);
 		if (configDataAchievementActivityExtInfo == null)
@@ -341,7 +341,7 @@ public class LBMissionOperationalActivityBase : LBOperationalActivityBase, ILBMi
 		int num = 0;
 		foreach (int achievementId in configDataAchievementActivityExtInfo.AchievementIds)
 		{
-			if (m_env._0024oJe(achievementId))
+			if (m_env._0024dle(achievementId))
 			{
 				num++;
 			}
@@ -349,27 +349,27 @@ public class LBMissionOperationalActivityBase : LBOperationalActivityBase, ILBMi
 		return num;
 	}
 
-	protected void _0024xdc(GameEventDefault _1)
+	protected void _0024lec(GameEventDefault p1)
 	{
-		int p = _1.m_p1;
-		if (_0024LIe(0) && p == _0024QIe().OperationalActivityParms.get_Item(0).P1)
+		int p2 = p1.m_p1;
+		if (_0024Ake(0) && p2 == _0024Fke().OperationalActivityParms.get_Item(0).P1)
 		{
-			_0024tdc(0, 1);
+			_0024hec(0, 1);
 		}
 	}
 
-	public void _0024Xdc()
+	public void _0024Lec()
 	{
-		DateTime dateTime = m_env._0024ake();
-		if (!_0024tIe(dateTime))
+		DateTime p = m_env._0024ple();
+		if (!_0024ike(p))
 		{
 			return;
 		}
 		for (int i = 0; i < m_readOnly.Missions.Count; i++)
 		{
-			if (_0024LIe(i) && _0024sdc(i) >= _0024Sdc(i))
+			if (_0024Ake(i) && _0024gec(i) >= _0024Gec(i))
 			{
-				m_env._0024bke(this, i);
+				m_env._0024qle(this, i);
 			}
 		}
 	}

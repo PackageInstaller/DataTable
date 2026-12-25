@@ -28,9 +28,9 @@ public class LianYaoGemMatItemUI : UIControllerBase
 		m_mainBtn = GetComponent<ButtonEx>();
 	}
 
-	public void SetData(int _1)
+	public void SetData(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			m_isEmpty = true;
 			m_mainState.SetToUIStateExtra("Empty");
@@ -40,17 +40,17 @@ public class LianYaoGemMatItemUI : UIControllerBase
 		{
 			m_mainState.SetToUIStateExtra("Normal");
 			m_isEmpty = false;
-			m_matConfig = ConfigDataLoader.Instance.GetConfigDataRefineDemonMaterialInfo(_1);
+			m_matConfig = ConfigDataLoader.Instance.GetConfigDataRefineDemonMaterialInfo(p1);
 			m_iconImage.sprite = AssetUtility.GetSprite(m_matConfig.HeadImage);
 		}
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		if (!m_isEmpty && _1 != m_isSelect)
+		if (!m_isEmpty && p1 != m_isSelect)
 		{
-			m_mainState.SetToUIStateExtra(_1 ? "Select" : "Normal");
-			m_isSelect = _1;
+			m_mainState.SetToUIStateExtra(p1 ? "Select" : "Normal");
+			m_isSelect = p1;
 		}
 	}
 }

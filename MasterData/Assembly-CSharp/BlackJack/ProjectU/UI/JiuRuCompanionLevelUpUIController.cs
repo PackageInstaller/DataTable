@@ -28,15 +28,15 @@ public class JiuRuCompanionLevelUpUIController : UIControllerBase
 	{
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
-		ConfigDataJiuruCompanionGradeInfo configDataJiuruCompanionGradeInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionGradeInfo(_1);
-		ConfigDataJiuruCompanionGradeInfo configDataJiuruCompanionGradeInfo2 = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionGradeInfo(_1 - 1);
+		ConfigDataJiuruCompanionGradeInfo configDataJiuruCompanionGradeInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionGradeInfo(p1);
+		ConfigDataJiuruCompanionGradeInfo configDataJiuruCompanionGradeInfo2 = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionGradeInfo(p1 - 1);
 		m_preGradeText.SetTextSafely(configDataJiuruCompanionGradeInfo2.Name);
 		m_curGradeText.SetTextSafely(configDataJiuruCompanionGradeInfo.Name);
 	}

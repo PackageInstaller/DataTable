@@ -24,7 +24,7 @@ public sealed class StarCrystalWeight : IMessage<StarCrystalWeight>, IMessage, I
 	public static MessageParser<StarCrystalWeight> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(203);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(206);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class StarCrystalWeight : IMessage<StarCrystalWeight>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public StarCrystalWeight(StarCrystalWeight _1)
+	public StarCrystalWeight(StarCrystalWeight p1)
 		: this()
 	{
-		StarCrystalID_ = _1.StarCrystalID_;
-		Weight_ = _1.Weight_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		StarCrystalID_ = p1.StarCrystalID_;
+		Weight_ = p1.Weight_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class StarCrystalWeight : IMessage<StarCrystalWeight>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as StarCrystalWeight);
+		return Equals(p1 as StarCrystalWeight);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(StarCrystalWeight _1)
+	public bool Equals(StarCrystalWeight p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (StarCrystalID != _1.StarCrystalID)
+		if (StarCrystalID != p1.StarCrystalID)
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class StarCrystalWeight : IMessage<StarCrystalWeight>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (StarCrystalID != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(StarCrystalID);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(StarCrystalID);
 		}
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Weight);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class StarCrystalWeight : IMessage<StarCrystalWeight>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(StarCrystalWeight _1)
+	public void MergeFrom(StarCrystalWeight p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.StarCrystalID != 0)
+			if (p1.StarCrystalID != 0)
 			{
-				StarCrystalID = _1.StarCrystalID;
+				StarCrystalID = p1.StarCrystalID;
 			}
-			if (_1.Weight != 0)
+			if (p1.Weight != 0)
 			{
-				Weight = _1.Weight;
+				Weight = p1.Weight;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				StarCrystalID = _1.ReadInt32();
+				StarCrystalID = p1.ReadInt32();
 				break;
 			case 16u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			}
 		}

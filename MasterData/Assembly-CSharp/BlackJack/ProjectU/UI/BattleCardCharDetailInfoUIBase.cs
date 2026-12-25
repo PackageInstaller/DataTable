@@ -82,19 +82,19 @@ public abstract class BattleCardCharDetailInfoUIBase : BattleCardDetailInfoUIBas
 		});
 	}
 
-	public override void RefreshUI(BattleCardInstanceInfo _1, bool _1)
+	public override void RefreshUI(BattleCardInstanceInfo p1, bool p2)
 	{
-		base.RefreshUI(_1, _1);
-		m_previewActor = BattleStaticVar.mainBattle._0024BVC(m_cardInstanceInfo.ControllerId, m_cardInstanceInfo.CardInstanceId) as BattleActorChar;
+		base.RefreshUI(p1, p2);
+		m_previewActor = BattleStaticVar.mainBattle._0024cWC(m_cardInstanceInfo.ControllerId, m_cardInstanceInfo.CardInstanceId) as BattleActorChar;
 		if (m_previewActor == null)
 		{
 			if (m_cardInstanceInfo.CardType == SouShenCardType.SouShenCardType_Character)
 			{
-				m_staticActor = GameStaticVar.gamePlayer._0024hbD(_1.CardConfigId) as StaticActor;
+				m_staticActor = GameStaticVar.gamePlayer._0024jcD(p1.CardConfigId) as StaticActor;
 			}
 			else
 			{
-				m_staticActor = GameStaticVar.gamePlayer._0024HbD(_1.CardConfigId) as StaticActor;
+				m_staticActor = GameStaticVar.gamePlayer._0024JcD(p1.CardConfigId) as StaticActor;
 			}
 		}
 		try
@@ -116,11 +116,11 @@ public abstract class BattleCardCharDetailInfoUIBase : BattleCardDetailInfoUIBas
 		if (m_previewActor != null)
 		{
 			num = m_previewActor.GetCurrHp();
-			num2 = m_previewActor._0024zFC();
+			num2 = m_previewActor._0024UGC();
 		}
 		else if (m_staticActor != null)
 		{
-			num = (num2 = (int)(long)m_staticActor._0024WoC());
+			num = (num2 = (int)(long)m_staticActor._0024vpC());
 		}
 		m_bloodBar.value = (float)num * 1f / (float)num2;
 		m_bloodText.text = $"{num}/{num2}";
@@ -132,31 +132,31 @@ public abstract class BattleCardCharDetailInfoUIBase : BattleCardDetailInfoUIBas
 		{
 			if (m_previewActor != null)
 			{
-				ConfigDataSkillRangeInfo skillRangeInfoBySkillFormType = SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(m_previewActor._0024QIC()._0024dEA());
+				ConfigDataSkillRangeInfo skillRangeInfoBySkillFormType = SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(m_previewActor._0024MJC()._0024HEA());
 				m_attackRangeValue.text = skillRangeInfoBySkillFormType.SkillSelectRange;
-				m_moveValue.text = ((int)(long)m_previewActor._0024WfC() / 1000).ToString();
+				m_moveValue.text = ((int)(long)m_previewActor._0024sgC() / 1000).ToString();
 				m_physicalAttackValue.text = m_previewActor.GetAttack().ToString();
-				m_physicalArmorValue.text = m_previewActor._0024SfC().ToString();
+				m_physicalArmorValue.text = m_previewActor._0024ogC().ToString();
 				m_magicAttackValue.text = m_previewActor.GetSpirit().ToString();
-				m_magicArmorValue.text = m_previewActor._0024TfC().ToString();
-				m_craftValue.text = ((int)(long)m_previewActor._0024VfC() / 10).ToString();
+				m_magicArmorValue.text = m_previewActor._0024pgC().ToString();
+				m_craftValue.text = ((int)(long)m_previewActor._0024rgC() / 10).ToString();
 				return;
 			}
 			if (m_staticActor != null)
 			{
-				ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_staticActor._0024Smd();
+				ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_staticActor._0024Und();
 				m_attackRangeValue.text = ((configDataSkillRangeInfo == null) ? string.Empty : configDataSkillRangeInfo.CommonSkillSelectRange);
-				m_moveValue.text = ((int)(long)m_staticActor._0024WfC() / 1000).ToString();
+				m_moveValue.text = ((int)(long)m_staticActor._0024sgC() / 1000).ToString();
 				m_physicalAttackValue.text = m_staticActor.GetAttack().ToString();
-				m_physicalAttackValue.text = m_staticActor._0024SfC().ToString();
+				m_physicalAttackValue.text = m_staticActor._0024ogC().ToString();
 				m_magicAttackValue.text = m_staticActor.GetSpirit().ToString();
-				m_magicArmorValue.text = m_staticActor._0024TfC().ToString();
-				m_craftValue.text = ((int)(long)m_staticActor._0024VfC() / 10).ToString();
+				m_magicArmorValue.text = m_staticActor._0024pgC().ToString();
+				m_craftValue.text = ((int)(long)m_staticActor._0024rgC() / 10).ToString();
 				return;
 			}
 			ConfigDataCharacterInfo characterInfoConfig = m_cardInstanceInfo.CharacterInfoConfig;
-			int num = characterInfoConfig?.PropertiesTemplateGroupIds.GetValueSafely(0, 0) ?? 0;
-			ConfigDataCharPropertiesTemplate configDataCharPropertiesTemplate = ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(num);
+			int p = characterInfoConfig?.PropertiesTemplateGroupIds.GetValueSafely(0, 0) ?? 0;
+			ConfigDataCharPropertiesTemplate configDataCharPropertiesTemplate = ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(p);
 			if (configDataCharPropertiesTemplate == null)
 			{
 				return;
@@ -210,7 +210,7 @@ public abstract class BattleCardCharDetailInfoUIBase : BattleCardDetailInfoUIBas
 		}
 		if (m_staticActor != null)
 		{
-			return m_staticActor._0024YoC();
+			return m_staticActor._0024xpC();
 		}
 		ConfigDataCharacterInfo characterInfoConfig = m_cardInstanceInfo.CharacterInfoConfig;
 		return (characterInfoConfig.StarSkillIdList.Count > 0) ? characterInfoConfig.StarSkillIdList.get_Item(0) : 0;
@@ -222,13 +222,13 @@ public abstract class BattleCardCharDetailInfoUIBase : BattleCardDetailInfoUIBas
 		skillIdList.Clear();
 		if (m_previewActor != null)
 		{
-			foreach (ActorSkillBase item in m_previewActor._0024fhC())
+			foreach (ActorSkillBase item in m_previewActor._0024biC())
 			{
-				if (item._0024LSC())
+				if (item._0024kTC())
 				{
 					continue;
 				}
-				int num = item._0024XsC();
+				int num = item._0024wtC();
 				if (ConfigDataLoader.Instance.IsHomologySkill(num))
 				{
 					int homologySkillParentIdByChildId = ConfigDataLoader.Instance.GetHomologySkillParentIdByChildId(num);
@@ -242,9 +242,9 @@ public abstract class BattleCardCharDetailInfoUIBase : BattleCardDetailInfoUIBas
 					skillIdList.Add(num);
 				}
 			}
-			foreach (ActorPassiveSkill item2 in m_previewActor._0024THC())
+			foreach (ActorPassiveSkill item2 in m_previewActor._0024PIC())
 			{
-				skillIdList.Add(item2._0024XsC());
+				skillIdList.Add(item2._0024wtC());
 			}
 		}
 		else
@@ -259,31 +259,31 @@ public abstract class BattleCardCharDetailInfoUIBase : BattleCardDetailInfoUIBas
 		}
 	}
 
-	private void RefreshTalentIcon(int _1, Image _1)
+	private void RefreshTalentIcon(int p1, Image p2)
 	{
 		try
 		{
-			if (SBSectMechanismUIUtil.GetSkillType(_1) == SkillTypeEnum.PositiveSkill)
+			if (SBSectMechanismUIUtil.GetSkillType(p1) == SkillTypeEnum.PositiveSkill)
 			{
-				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
 				if (configDataSkillInfo == null)
 				{
-					_1.SetActiveSafely(_1: false);
+					p2.SetActiveSafely(p2: false);
 					return;
 				}
-				_1.SetActiveSafely(_1: true);
-				_1.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
+				p2.SetActiveSafely(p2: true);
+				p2.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
 			}
 			else
 			{
-				ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
+				ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1);
 				if (configDataPassiveSkillInfo == null)
 				{
-					_1.SetActiveSafely(_1: false);
+					p2.SetActiveSafely(p2: false);
 					return;
 				}
-				_1.SetActiveSafely(_1: true);
-				_1.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
+				p2.SetActiveSafely(p2: true);
+				p2.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
 			}
 		}
 		catch (Exception ex)

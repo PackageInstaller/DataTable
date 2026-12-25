@@ -6,10 +6,10 @@ public class CharacterSkinUnlockNetTask : NetWorkTaskBase<CharacterSkinUnlockNet
 
 	private readonly int m_skinId;
 
-	public CharacterSkinUnlockNetTask(int _1, int _1)
+	public CharacterSkinUnlockNetTask(int p1, int p2)
 	{
-		m_charId = _1;
-		m_skinId = _1;
+		m_charId = p1;
+		m_skinId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,9 +29,9 @@ public class CharacterSkinUnlockNetTask : NetWorkTaskBase<CharacterSkinUnlockNet
 		m_playerContext.EventOnCharacterSkinUnlockAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1, int _1)
+	private void OnAck(int p1, int p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

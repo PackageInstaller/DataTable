@@ -46,37 +46,37 @@ public class SBSectRankItemUIController : ScrollItemBaseUIController
 
 	public UserSummary Summary { get; private set; }
 
-	public void UpdateView(SBSectRankListUserSummaryInfo _1)
+	public void UpdateView(SBSectRankListUserSummaryInfo p1)
 	{
-		Summary = _1?.UserSummary;
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null }) || _1 == null)
+		Summary = p1?.UserSummary;
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null }) || p1 == null)
 		{
 			return;
 		}
 		m_styleCtrl.SetToUIStateExtra((ItemIndex % 2 == 0) ? "White" : "Empty");
-		string text;
+		string p2;
 		if (ItemIndex != 0)
 		{
 			if (ItemIndex == 1)
 			{
-				text = "two";
+				p2 = "two";
 			}
 			else
 			{
-				text = ((ItemIndex == 2) ? "three" : "Num");
+				p2 = ((ItemIndex == 2) ? "three" : "Num");
 			}
 		}
 		else
 		{
-			text = "one";
+			p2 = "one";
 		}
-		m_numCtrl.SetToUIStateExtra(text);
+		m_numCtrl.SetToUIStateExtra(p2);
 		m_numTxt.text = (ItemIndex + 1).ToString();
-		m_nameTxt.text = _1.UserSummary.Name;
-		m_forceTxt.text = _1.Force.ToString();
-		UIUtility.SetPlayerHead(_1.UserSummary, CharImage, RarityImage, FrameImage, _1: false);
-		LevelText.text = _1.UserSummary.Level.ToString();
-		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.UserSummary.EquipTitleId);
-		SBSectHomeUIUtil.AttachPlaquePrefab(m_plaqueDummy, _1.UserSummary.SBSectPlaqueStyleId);
+		m_nameTxt.text = p1.UserSummary.Name;
+		m_forceTxt.text = p1.Force.ToString();
+		UIUtility.SetPlayerHead(p1.UserSummary, CharImage, RarityImage, FrameImage, p5: false);
+		LevelText.text = p1.UserSummary.Level.ToString();
+		UIUtility.SetPlayerNameplate(m_nameTagDummy, p1.UserSummary.EquipTitleId);
+		SBSectHomeUIUtil.AttachPlaquePrefab(m_plaqueDummy, p1.UserSummary.SBSectPlaqueStyleId);
 	}
 }

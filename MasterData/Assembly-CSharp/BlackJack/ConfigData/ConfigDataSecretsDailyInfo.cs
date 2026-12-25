@@ -163,18 +163,18 @@ public sealed class ConfigDataSecretsDailyInfo : IMessage<ConfigDataSecretsDaily
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSecretsDailyInfo(ConfigDataSecretsDailyInfo _1)
+	public ConfigDataSecretsDailyInfo(ConfigDataSecretsDailyInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Type_ = _1.Type_;
-		DailyLimit_ = _1.DailyLimit_;
-		DailyRewardsTimes_ = _1.DailyRewardsTimes_;
-		ActivityDailyRewardsId_ = _1.ActivityDailyRewardsId_;
-		ActivityDailyRewardsTimes_ = _1.ActivityDailyRewardsTimes_;
-		TicketItemId_ = _1.TicketItemId_;
-		SweepItemId_ = _1.SweepItemId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Type_ = p1.Type_;
+		DailyLimit_ = p1.DailyLimit_;
+		DailyRewardsTimes_ = p1.DailyRewardsTimes_;
+		ActivityDailyRewardsId_ = p1.ActivityDailyRewardsId_;
+		ActivityDailyRewardsTimes_ = p1.ActivityDailyRewardsTimes_;
+		TicketItemId_ = p1.TicketItemId_;
+		SweepItemId_ = p1.SweepItemId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ConfigDataSecretsDailyInfo : IMessage<ConfigDataSecretsDaily
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSecretsDailyInfo);
+		return Equals(p1 as ConfigDataSecretsDailyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSecretsDailyInfo _1)
+	public bool Equals(ConfigDataSecretsDailyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (DailyLimit != _1.DailyLimit)
+		if (DailyLimit != p1.DailyLimit)
 		{
 			return false;
 		}
-		if (DailyRewardsTimes != _1.DailyRewardsTimes)
+		if (DailyRewardsTimes != p1.DailyRewardsTimes)
 		{
 			return false;
 		}
-		if (ActivityDailyRewardsId != _1.ActivityDailyRewardsId)
+		if (ActivityDailyRewardsId != p1.ActivityDailyRewardsId)
 		{
 			return false;
 		}
-		if (ActivityDailyRewardsTimes != _1.ActivityDailyRewardsTimes)
+		if (ActivityDailyRewardsTimes != p1.ActivityDailyRewardsTimes)
 		{
 			return false;
 		}
-		if (TicketItemId != _1.TicketItemId)
+		if (TicketItemId != p1.TicketItemId)
 		{
 			return false;
 		}
-		if (SweepItemId != _1.SweepItemId)
+		if (SweepItemId != p1.SweepItemId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ConfigDataSecretsDailyInfo : IMessage<ConfigDataSecretsDaily
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Type != SecretsCopyType.SecretsCopyType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Type);
 		}
 		if (DailyLimit != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DailyLimit);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DailyLimit);
 		}
 		if (DailyRewardsTimes != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DailyRewardsTimes);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DailyRewardsTimes);
 		}
 		if (ActivityDailyRewardsId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ActivityDailyRewardsId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ActivityDailyRewardsId);
 		}
 		if (ActivityDailyRewardsTimes != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ActivityDailyRewardsTimes);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ActivityDailyRewardsTimes);
 		}
 		if (TicketItemId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(TicketItemId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(TicketItemId);
 		}
 		if (SweepItemId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SweepItemId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SweepItemId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,80 +377,80 @@ public sealed class ConfigDataSecretsDailyInfo : IMessage<ConfigDataSecretsDaily
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSecretsDailyInfo _1)
+	public void MergeFrom(ConfigDataSecretsDailyInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Type != SecretsCopyType.SecretsCopyType_None)
+			if (p1.Type != SecretsCopyType.SecretsCopyType_None)
 			{
-				Type = _1.Type;
+				Type = p1.Type;
 			}
-			if (_1.DailyLimit != 0)
+			if (p1.DailyLimit != 0)
 			{
-				DailyLimit = _1.DailyLimit;
+				DailyLimit = p1.DailyLimit;
 			}
-			if (_1.DailyRewardsTimes != 0)
+			if (p1.DailyRewardsTimes != 0)
 			{
-				DailyRewardsTimes = _1.DailyRewardsTimes;
+				DailyRewardsTimes = p1.DailyRewardsTimes;
 			}
-			if (_1.ActivityDailyRewardsId != 0)
+			if (p1.ActivityDailyRewardsId != 0)
 			{
-				ActivityDailyRewardsId = _1.ActivityDailyRewardsId;
+				ActivityDailyRewardsId = p1.ActivityDailyRewardsId;
 			}
-			if (_1.ActivityDailyRewardsTimes != 0)
+			if (p1.ActivityDailyRewardsTimes != 0)
 			{
-				ActivityDailyRewardsTimes = _1.ActivityDailyRewardsTimes;
+				ActivityDailyRewardsTimes = p1.ActivityDailyRewardsTimes;
 			}
-			if (_1.TicketItemId != 0)
+			if (p1.TicketItemId != 0)
 			{
-				TicketItemId = _1.TicketItemId;
+				TicketItemId = p1.TicketItemId;
 			}
-			if (_1.SweepItemId != 0)
+			if (p1.SweepItemId != 0)
 			{
-				SweepItemId = _1.SweepItemId;
+				SweepItemId = p1.SweepItemId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Type_ = (SecretsCopyType)_1.ReadEnum();
+				Type_ = (SecretsCopyType)p1.ReadEnum();
 				break;
 			case 32u:
-				DailyLimit = _1.ReadInt32();
+				DailyLimit = p1.ReadInt32();
 				break;
 			case 40u:
-				DailyRewardsTimes = _1.ReadInt32();
+				DailyRewardsTimes = p1.ReadInt32();
 				break;
 			case 48u:
-				ActivityDailyRewardsId = _1.ReadInt32();
+				ActivityDailyRewardsId = p1.ReadInt32();
 				break;
 			case 56u:
-				ActivityDailyRewardsTimes = _1.ReadInt32();
+				ActivityDailyRewardsTimes = p1.ReadInt32();
 				break;
 			case 64u:
-				TicketItemId = _1.ReadInt32();
+				TicketItemId = p1.ReadInt32();
 				break;
 			case 72u:
-				SweepItemId = _1.ReadInt32();
+				SweepItemId = p1.ReadInt32();
 				break;
 			}
 		}

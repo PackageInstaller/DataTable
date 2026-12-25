@@ -6,12 +6,12 @@ namespace BlackJack.ProjectU.UI;
 
 public class TurnTableUtil
 {
-	public static string GetPanelResPath(ILBOperationalActivityBase _1)
+	public static string GetPanelResPath(ILBOperationalActivityBase p1)
 	{
 		string result = OperateActivityUITask.PrefabFolderPath + "WishPanel.prefab";
-		if (_1 != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_FateTurntableActivity && _1._0024QIe() != null && _1._0024QIe().OperationalActivityParms.Count > 0)
+		if (p1 != null && p1._0024fke() == OperationalActivityType.OperationalActivityType_FateTurntableActivity && p1._0024Fke() != null && p1._0024Fke().OperationalActivityParms.Count > 0)
 		{
-			if (_1._0024QIe().OperationalActivityParms.get_Item(0).P2 == 1)
+			if (p1._0024Fke().OperationalActivityParms.get_Item(0).P2 == 1)
 			{
 				return OperateActivityUITask.PrefabFolderPath + "CatWishPanel.prefab";
 			}
@@ -20,17 +20,17 @@ public class TurnTableUtil
 		return result;
 	}
 
-	public static void OpenTurnTablePanel(ILBOperationalActivityBase _1, UIIntent _1 = null)
+	public static void OpenTurnTablePanel(ILBOperationalActivityBase p1, UIIntent p2 = null)
 	{
-		if (_1 != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_FateTurntableActivity && _1._0024QIe() != null && _1._0024QIe().OperationalActivityParms.Count > 0)
+		if (p1 != null && p1._0024fke() == OperationalActivityType.OperationalActivityType_FateTurntableActivity && p1._0024Fke() != null && p1._0024Fke().OperationalActivityParms.Count > 0)
 		{
-			if (_1._0024QIe().OperationalActivityParms.get_Item(0).P2 == 1)
+			if (p1._0024Fke().OperationalActivityParms.get_Item(0).P2 == 1)
 			{
-				TurnTableOB1UITask.StartTask(_1._0024PIe(), _1);
+				TurnTableOB1UITask.StartTask(p1._0024Eke(), p2);
 			}
 			else
 			{
-				TurnTableOB0UITask.StartTask(_1._0024PIe(), _1);
+				TurnTableOB0UITask.StartTask(p1._0024Eke(), p2);
 			}
 		}
 	}

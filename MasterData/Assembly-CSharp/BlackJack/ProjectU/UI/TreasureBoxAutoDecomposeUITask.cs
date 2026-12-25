@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Common.Components.Base;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class TreasureBoxAutoDecomposeUITask(string _1) : UITask(typeof(TreasureBoxAutoDecomposeUITask).Name)
+public sealed class TreasureBoxAutoDecomposeUITask(string p1) : UITask(typeof(TreasureBoxAutoDecomposeUITask).Name)
 {
 	public Action ActionOnConfirmDecomposed;
 
@@ -46,13 +46,13 @@ public sealed class TreasureBoxAutoDecomposeUITask(string _1) : UITask(typeof(Tr
 
 	public static TreasureBoxAutoDecomposeUITask StartUITask()
 	{
-		UIIntent uIIntent = new UIIntent(typeof(TreasureBoxAutoDecomposeUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntent) as TreasureBoxAutoDecomposeUITask;
+		UIIntent p = new UIIntent(typeof(TreasureBoxAutoDecomposeUITask).Name);
+		return UIManager.Instance.StartUITask(p) as TreasureBoxAutoDecomposeUITask;
 	}
 
 	public static TreasureBoxAutoDecomposeUITask TryStartUITaskFromWorldCamp()
 	{
-		if (GameStaticVar.gamePlayer._0024Vzd(GameFunctionType.GameFunctionType_TreasureBoxAutoDecompose) || !HaveDecomposeTreasureBox())
+		if (GameStaticVar.gamePlayer._0024XaD(GameFunctionType.GameFunctionType_TreasureBoxAutoDecompose) || !HaveDecomposeTreasureBox())
 		{
 			return null;
 		}
@@ -63,7 +63,7 @@ public sealed class TreasureBoxAutoDecomposeUITask(string _1) : UITask(typeof(Tr
 	{
 		foreach (int key in ConfigDataLoader.Instance.GetAllConfigDataTreasureBoxAutoDecomposeInfo().Keys)
 		{
-			if (GameStaticVar.gamePlayer._0024Qtd(key, ItemType.ItemType_Item) > 0)
+			if (GameStaticVar.gamePlayer._0024Sud(key, ItemType.ItemType_Item) > 0)
 			{
 				return true;
 			}
@@ -71,9 +71,9 @@ public sealed class TreasureBoxAutoDecomposeUITask(string _1) : UITask(typeof(Tr
 		return false;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -86,9 +86,9 @@ public sealed class TreasureBoxAutoDecomposeUITask(string _1) : UITask(typeof(Tr
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -100,12 +100,12 @@ public sealed class TreasureBoxAutoDecomposeUITask(string _1) : UITask(typeof(Tr
 	{
 		m_bagTreasureBoxItems.Clear();
 		m_previewDecomposedItems.Clear();
-		GameStaticVar.gamePlayer._0024miD(out m_bagTreasureBoxItems, out var );
-		foreach (ItemInfo item in )
+		GameStaticVar.gamePlayer._0024ojD(out m_bagTreasureBoxItems, out var p);
+		foreach (ItemInfo item in p)
 		{
 			m_previewDecomposedItems.Add(item.Clone());
 		}
-		m_previewDecomposedItems = BagItemHelper._0024pLB(m_previewDecomposedItems).ToList();
+		m_previewDecomposedItems = BagItemHelper._0024XmB(m_previewDecomposedItems).ToList();
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -146,33 +146,33 @@ public sealed class TreasureBoxAutoDecomposeUITask(string _1) : UITask(typeof(Tr
 	protected override void PostUpdateView()
 	{
 		base.PostUpdateView();
-		GameStaticVar.gamePlayer._0024Xzd(GameFunctionType.GameFunctionType_TreasureBoxAutoDecompose);
+		GameStaticVar.gamePlayer._0024ZaD(GameFunctionType.GameFunctionType_TreasureBoxAutoDecompose);
 	}
 
-	private void OnAutoDecomposeConfirm(bool _1)
+	private void OnAutoDecomposeConfirm(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
-			CloseUI(_1: false);
+			CloseUI(p1: false);
 			return;
 		}
 		new TreasureBoxAutoDecomposeNetTask().Send((TreasureBoxAutoDecomposeNetTask treasureBoxAutoDecomposeNetTask) =>
 		{
 			if (treasureBoxAutoDecomposeNetTask.Result == 0)
 			{
-				ShowRewardUITask.StartUITask((from bagItem in BagItemHelper._0024MLB(treasureBoxAutoDecomposeNetTask.RewardItems)
+				ShowRewardUITask.StartUITask((from bagItem in BagItemHelper._0024vmB(treasureBoxAutoDecomposeNetTask.RewardItems)
 					orderby ConfigDataLoader.Instance.GetConfigDataItemInfo(bagItem.m_itemId)?.RewardSortIndex ?? 0 descending
 					select bagItem).ToList());
-				CloseUI(_1: true);
+				CloseUI(p1: true);
 			}
 		});
 	}
 
-	private void CloseUI(bool _1)
+	private void CloseUI(bool p1)
 	{
 		m_mainUICtrl.CloseUI(() =>
 		{
-			if (_1 && ActionOnConfirmDecomposed != null)
+			if (p1 && ActionOnConfirmDecomposed != null)
 			{
 				ActionOnConfirmDecomposed();
 			}

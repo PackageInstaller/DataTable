@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBattleSeasonRecord
 {
 	[CompilerGenerated]
-	private int _0024OIA;
+	private int _0024GjA;
 
 	[CompilerGenerated]
-	private long _0024pIA;
+	private long _0024hjA;
 
 	[CompilerGenerated]
-	private List<GuildBattleSeasonRecordGuildInfo> _0024PIA;
+	private List<GuildBattleSeasonRecordGuildInfo> _0024HjA;
 
 	public int SeasonId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024OIA;
+			return _0024GjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OIA = value;
+			_0024GjA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class GuildBattleSeasonRecord
 		[CompilerGenerated]
 		get
 		{
-			return _0024pIA;
+			return _0024hjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pIA = value;
+			_0024hjA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class GuildBattleSeasonRecord
 		[CompilerGenerated]
 		get
 		{
-			return _0024PIA;
+			return _0024HjA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024PIA = value;
+			_0024HjA = value;
 		}
 	}
 

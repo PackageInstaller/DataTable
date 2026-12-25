@@ -24,7 +24,7 @@ public sealed class WishSpawnWeight : IMessage<WishSpawnWeight>, IMessage, IEqua
 	public static MessageParser<WishSpawnWeight> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(233);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(238);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class WishSpawnWeight : IMessage<WishSpawnWeight>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public WishSpawnWeight(WishSpawnWeight _1)
+	public WishSpawnWeight(WishSpawnWeight p1)
 		: this()
 	{
-		WishType_ = _1.WishType_;
-		Weight_ = _1.Weight_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		WishType_ = p1.WishType_;
+		Weight_ = p1.Weight_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class WishSpawnWeight : IMessage<WishSpawnWeight>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as WishSpawnWeight);
+		return Equals(p1 as WishSpawnWeight);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(WishSpawnWeight _1)
+	public bool Equals(WishSpawnWeight p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (WishType != _1.WishType)
+		if (WishType != p1.WishType)
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class WishSpawnWeight : IMessage<WishSpawnWeight>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (WishType != HotSpringGameWishType.HotSpringGameWishType_Unknow)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)WishType);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)WishType);
 		}
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Weight);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class WishSpawnWeight : IMessage<WishSpawnWeight>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(WishSpawnWeight _1)
+	public void MergeFrom(WishSpawnWeight p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.WishType != HotSpringGameWishType.HotSpringGameWishType_Unknow)
+			if (p1.WishType != HotSpringGameWishType.HotSpringGameWishType_Unknow)
 			{
-				WishType = _1.WishType;
+				WishType = p1.WishType;
 			}
-			if (_1.Weight != 0)
+			if (p1.Weight != 0)
 			{
-				Weight = _1.Weight;
+				Weight = p1.Weight;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				WishType_ = (HotSpringGameWishType)_1.ReadEnum();
+				WishType_ = (HotSpringGameWishType)p1.ReadEnum();
 				break;
 			case 16u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			}
 		}

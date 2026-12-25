@@ -4,10 +4,10 @@ namespace BlackJack.CrossProjectTools.Extensions;
 
 public static class StringHelper
 {
-	public unsafe static int EditDistance(string _1, string _1)
+	public unsafe static int EditDistance(string p1, string p2)
 	{
-		int length = _1.Length;
-		int length2 = _1.Length;
+		int length = p1.Length;
+		int length2 = p2.Length;
 		if (length == 0)
 		{
 			return length2;
@@ -31,7 +31,7 @@ public static class StringHelper
 		{
 			for (int l = 1; l <= length; l++)
 			{
-				if (_1.get_Chars(l - 1) == _1.get_Chars(k - 1))
+				if (p1.get_Chars(l - 1) == p2.get_Chars(k - 1))
 				{
 					ptr[num2 * l + k] = ptr[num2 * (l - 1) + k - 1];
 				}

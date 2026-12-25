@@ -8,7 +8,7 @@ public abstract class BossChallengeDataSectionBase : DataSection
 
 	protected Dictionary<int, BossChallengeEntryInfo> m_entryInfos = new Dictionary<int, BossChallengeEntryInfo>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_BossChallenge;
 	}
@@ -20,40 +20,40 @@ public abstract class BossChallengeDataSectionBase : DataSection
 		m_entryInfos.Clear();
 	}
 
-	public BossChallengeEntryInfo _0024yuc(int _1)
+	public BossChallengeEntryInfo _0024tvc(int p1)
 	{
-		if (m_entryInfos.TryGetValue(_1, out var value))
+		if (m_entryInfos.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
 		return null;
 	}
 
-	public void _0024Yuc(BossChallengeEntryInfo _1)
+	public void _0024Tvc(BossChallengeEntryInfo p1)
 	{
-		m_entryInfos.Add(_1.EntryId, _1);
-		_0024uGd();
+		m_entryInfos.Add(p1.EntryId, p1);
+		_0024wHd();
 	}
 
-	public int _0024zuc(int _1)
+	public int _0024uvc(int p1)
 	{
-		if (m_entryInfos.TryGetValue(_1, out var value))
+		if (m_entryInfos.TryGetValue(p1, out var value))
 		{
 			return value.HistoryMaxScore;
 		}
 		return 0;
 	}
 
-	public bool _0024Zuc(int _1)
+	public bool _0024Uvc(int p1)
 	{
-		return !m_clearedLevelIds.Contains(_1);
+		return !m_clearedLevelIds.Contains(p1);
 	}
 
-	public void _0024aUc(int _1)
+	public void _0024vvc(int p1)
 	{
-		if (m_clearedLevelIds.Add(_1))
+		if (m_clearedLevelIds.Add(p1))
 		{
-			_0024uGd(_1: false);
+			_0024wHd(p1: false);
 		}
 	}
 }

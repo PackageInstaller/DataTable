@@ -15,10 +15,10 @@ public class OperationalTurntableReqNetTask : NetWorkTaskBase
 
 	public int m_activtyId { get; private set; }
 
-	public OperationalTurntableReqNetTask(ulong _1, int _1)
+	public OperationalTurntableReqNetTask(ulong p1, int p2)
 	{
-		m_instanceId = _1;
-		m_activtyId = _1;
+		m_instanceId = p1;
+		m_activtyId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -49,11 +49,11 @@ public class OperationalTurntableReqNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnTurntableOperationalActivityLotteryAck(int _1, int _1, List<BagItem> _1)
+	private void OnTurntableOperationalActivityLotteryAck(int p1, int p2, List<BagItem> p3)
 	{
-		m_rewardId = _1;
-		m_rewardList = _1;
-		Result = _1;
+		m_rewardId = p2;
+		m_rewardList = p3;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

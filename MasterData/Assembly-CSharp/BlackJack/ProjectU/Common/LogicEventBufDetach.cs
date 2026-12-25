@@ -5,26 +5,12 @@ namespace BlackJack.ProjectU.Common;
 public class LogicEventBufDetach : LogicEvent
 {
 	[CompilerGenerated]
-	private ActorBufBase _0024EK;
+	private ActorBufBase _0024fK;
 
 	[CompilerGenerated]
-	private bool _0024fK;
+	private bool _0024FK;
 
 	public ActorBufBase Buf
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024EK;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024EK = value;
-		}
-	}
-
-	public bool IsReplace
 	{
 		[CompilerGenerated]
 		get
@@ -38,11 +24,25 @@ public class LogicEventBufDetach : LogicEvent
 		}
 	}
 
-	public LogicEventBufDetach(ActorBufBase _1, bool _1 = false)
+	public bool IsReplace
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024FK;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024FK = value;
+		}
+	}
+
+	public LogicEventBufDetach(ActorBufBase p1, bool p2 = false)
 	{
 		m_eventCategory = LogicEventCategory.LogicEventCategory_SkillAndBattle;
 		m_eventId = LogicEventIDDefine.LogicEventIDDefine_BufDetach;
-		Buf = _1;
-		IsReplace = _1;
+		Buf = p1;
+		IsReplace = p2;
 	}
 }

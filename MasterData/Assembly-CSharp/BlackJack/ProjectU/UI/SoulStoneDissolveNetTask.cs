@@ -14,11 +14,11 @@ public sealed class SoulStoneDissolveNetTask : NetWorkTaskBase
 
 	public bool m_bIncludediscard;
 
-	public SoulStoneDissolveNetTask(List<Rarity> _1, bool _1)
+	public SoulStoneDissolveNetTask(List<Rarity> p1, bool p2)
 	{
 		m_rarityFlag.Clear();
-		m_rarityFlag.AddRange(_1);
-		m_bIncludediscard = _1;
+		m_rarityFlag.AddRange(p1);
+		m_bIncludediscard = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,13 +39,13 @@ public sealed class SoulStoneDissolveNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnSoulDissolveAck(int _1, List<Rarity> _1, List<BagItem> _1)
+	private void OnSoulDissolveAck(int p1, List<Rarity> p2, List<BagItem> p3)
 	{
-		Result = _1;
+		Result = p1;
 		m_rwd.Clear();
-		if (_1 != null)
+		if (p3 != null)
 		{
-			m_rwd.AddRange(_1);
+			m_rwd.AddRange(p3);
 		}
 		Stop();
 	}

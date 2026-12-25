@@ -156,7 +156,7 @@ public sealed class ConfigDataArenaBattleInfo : IMessage<ConfigDataArenaBattleIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -171,7 +171,7 @@ public sealed class ConfigDataArenaBattleInfo : IMessage<ConfigDataArenaBattleIn
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DefendWinCondStrKey
@@ -186,7 +186,7 @@ public sealed class ConfigDataArenaBattleInfo : IMessage<ConfigDataArenaBattleIn
 		}
 	}
 
-	public string DefendWinCond => ConfigDataUtils._0024MGb(DefendWinCondStrKey);
+	public string DefendWinCond => ConfigDataUtils._0024Shb(DefendWinCondStrKey);
 
 	[DebuggerNonUserCode]
 	public string DefendLoseCondStrKey
@@ -201,7 +201,7 @@ public sealed class ConfigDataArenaBattleInfo : IMessage<ConfigDataArenaBattleIn
 		}
 	}
 
-	public string DefendLoseCond => ConfigDataUtils._0024MGb(DefendLoseCondStrKey);
+	public string DefendLoseCond => ConfigDataUtils._0024Shb(DefendLoseCondStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataArenaBattleInfo()
@@ -209,20 +209,20 @@ public sealed class ConfigDataArenaBattleInfo : IMessage<ConfigDataArenaBattleIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataArenaBattleInfo(ConfigDataArenaBattleInfo _1)
+	public ConfigDataArenaBattleInfo(ConfigDataArenaBattleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		WinReward_ = _1.WinReward_;
-		DefendCameraX_ = _1.DefendCameraX_;
-		DefendCameraY_ = _1.DefendCameraY_;
-		Image_ = _1.Image_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		DefendWinCondStrKey_ = _1.DefendWinCondStrKey_;
-		DefendLoseCondStrKey_ = _1.DefendLoseCondStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		WinReward_ = p1.WinReward_;
+		DefendCameraX_ = p1.DefendCameraX_;
+		DefendCameraY_ = p1.DefendCameraY_;
+		Image_ = p1.Image_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		DefendWinCondStrKey_ = p1.DefendWinCondStrKey_;
+		DefendLoseCondStrKey_ = p1.DefendLoseCondStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -232,63 +232,63 @@ public sealed class ConfigDataArenaBattleInfo : IMessage<ConfigDataArenaBattleIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataArenaBattleInfo);
+		return Equals(p1 as ConfigDataArenaBattleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataArenaBattleInfo _1)
+	public bool Equals(ConfigDataArenaBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (WinReward != _1.WinReward)
+		if (WinReward != p1.WinReward)
 		{
 			return false;
 		}
-		if (DefendCameraX != _1.DefendCameraX)
+		if (DefendCameraX != p1.DefendCameraX)
 		{
 			return false;
 		}
-		if (DefendCameraY != _1.DefendCameraY)
+		if (DefendCameraY != p1.DefendCameraY)
 		{
 			return false;
 		}
-		if (Image != _1.Image)
+		if (Image != p1.Image)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (DefendWinCondStrKey != _1.DefendWinCondStrKey)
+		if (DefendWinCondStrKey != p1.DefendWinCondStrKey)
 		{
 			return false;
 		}
-		if (DefendLoseCondStrKey != _1.DefendLoseCondStrKey)
+		if (DefendLoseCondStrKey != p1.DefendLoseCondStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -349,61 +349,61 @@ public sealed class ConfigDataArenaBattleInfo : IMessage<ConfigDataArenaBattleIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (WinReward != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(WinReward);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(WinReward);
 		}
 		if (DefendCameraX != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DefendCameraX);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DefendCameraX);
 		}
 		if (DefendCameraY != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DefendCameraY);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DefendCameraY);
 		}
 		if (Image.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Image);
+			p1.WriteRawTag(58);
+			p1.WriteString(Image);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(DescStrKey);
 		}
 		if (DefendWinCondStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(DefendWinCondStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(DefendWinCondStrKey);
 		}
 		if (DefendLoseCondStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(DefendLoseCondStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(DefendLoseCondStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -459,94 +459,94 @@ public sealed class ConfigDataArenaBattleInfo : IMessage<ConfigDataArenaBattleIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataArenaBattleInfo _1)
+	public void MergeFrom(ConfigDataArenaBattleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BattleSceneId != 0)
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			if (_1.WinReward != 0)
+			if (p1.WinReward != 0)
 			{
-				WinReward = _1.WinReward;
+				WinReward = p1.WinReward;
 			}
-			if (_1.DefendCameraX != 0)
+			if (p1.DefendCameraX != 0)
 			{
-				DefendCameraX = _1.DefendCameraX;
+				DefendCameraX = p1.DefendCameraX;
 			}
-			if (_1.DefendCameraY != 0)
+			if (p1.DefendCameraY != 0)
 			{
-				DefendCameraY = _1.DefendCameraY;
+				DefendCameraY = p1.DefendCameraY;
 			}
-			if (_1.Image.Length != 0)
+			if (p1.Image.Length != 0)
 			{
-				Image = _1.Image;
+				Image = p1.Image;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			if (_1.DefendWinCondStrKey.Length != 0)
+			if (p1.DefendWinCondStrKey.Length != 0)
 			{
-				DefendWinCondStrKey = _1.DefendWinCondStrKey;
+				DefendWinCondStrKey = p1.DefendWinCondStrKey;
 			}
-			if (_1.DefendLoseCondStrKey.Length != 0)
+			if (p1.DefendLoseCondStrKey.Length != 0)
 			{
-				DefendLoseCondStrKey = _1.DefendLoseCondStrKey;
+				DefendLoseCondStrKey = p1.DefendLoseCondStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 32u:
-				WinReward = _1.ReadInt32();
+				WinReward = p1.ReadInt32();
 				break;
 			case 40u:
-				DefendCameraX = _1.ReadInt32();
+				DefendCameraX = p1.ReadInt32();
 				break;
 			case 48u:
-				DefendCameraY = _1.ReadInt32();
+				DefendCameraY = p1.ReadInt32();
 				break;
 			case 58u:
-				Image = string.Intern(_1.ReadString());
+				Image = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				DefendWinCondStrKey = string.Intern(_1.ReadString());
+				DefendWinCondStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				DefendLoseCondStrKey = string.Intern(_1.ReadString());
+				DefendLoseCondStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

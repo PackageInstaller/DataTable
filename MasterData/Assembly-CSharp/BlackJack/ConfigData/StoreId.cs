@@ -233,5 +233,11 @@ public enum StoreId
 	[OriginalName("StoreId_KongShanLaiKe")]
 	StoreId_KongShanLaiKe = 175,
 	[OriginalName("StoreId_YuWuMingShu")]
-	StoreId_YuWuMingShu = 177
+	StoreId_YuWuMingShu = 177,
+	[OriginalName("StoreId_CaoCao")]
+	StoreId_CaoCao = 180,
+	[OriginalName("StoreId_ZhaoYun3")]
+	StoreId_ZhaoYun3 = 181,
+	[OriginalName("StoreId_EveryStore")]
+	StoreId_EveryStore = 182
 }

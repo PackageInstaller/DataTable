@@ -35,17 +35,17 @@ public sealed class SimulationGameMainAudienceItemUIController : UIControllerBas
 
 	public event Action<int, int> EventOnEmotionEnd;
 
-	public void SetSlotIndex(int _1)
+	public void SetSlotIndex(int p1)
 	{
-		SlotIndex = _1;
+		SlotIndex = p1;
 	}
 
-	public void ShowEmotion(SimulationGameUtil.EmotionType _1, int _1, int _1)
+	public void ShowEmotion(SimulationGameUtil.EmotionType p1, int p2, int p3)
 	{
 		EndEmotion();
-		m_currentEmotionIndex = _1;
-		m_currentIncome = _1;
-		string emotionStateName = SimulationGameUtil.EmotionSpawnInfo.GetEmotionStateName(_1);
+		m_currentEmotionIndex = p3;
+		m_currentIncome = p2;
+		string emotionStateName = SimulationGameUtil.EmotionSpawnInfo.GetEmotionStateName(p1);
 		m_emotionState.SetToUIStateExtra("Show");
 		m_emotionTypeState.SetToUIStateExtra(emotionStateName);
 		m_emotionTimerId = Singleton<TimerManager>.Instance.Start(3f, OnEmotionTimerEnd);
@@ -66,9 +66,9 @@ public sealed class SimulationGameMainAudienceItemUIController : UIControllerBas
 		}
 		if (m_emotionState != null)
 		{
-			m_emotionState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_emotionState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 			{
-				m_emotionState.SetActiveSafely(_1: false);
+				m_emotionState.SetActiveSafely(p2: false);
 			});
 		}
 		if (EventOnEmotionEnd != null)

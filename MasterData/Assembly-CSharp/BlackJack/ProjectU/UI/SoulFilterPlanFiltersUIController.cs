@@ -168,11 +168,11 @@ public class SoulFilterPlanFiltersUIController : UIControllerBase
 				{
 					list3.Add(component);
 					component.isOn = false;
-					component.SetIsOn(_1: false);
+					component.SetIsOn(p1: false);
 					int idx = num;
-					UnityAction<bool> call = (bool flag) =>
+					UnityAction<bool> call = (bool p1) =>
 					{
-						OnToggleValueChg(flag, tmpFilterType, idx);
+						OnToggleValueChg(p1, tmpFilterType, idx);
 					};
 					component.onValueChanged.AddListener(call);
 					num++;
@@ -182,15 +182,15 @@ public class SoulFilterPlanFiltersUIController : UIControllerBase
 		}
 	}
 
-	private void OnToggleValueChg(bool _1, SoulFilterPlanKey _1, int _1)
+	private void OnToggleValueChg(bool p1, SoulFilterPlanKey p2, int p3)
 	{
 		if (FilterPlanData == null || m_disbleCallBack)
 		{
 			return;
 		}
-		byte filterValueByIdx = SoulFilterPlanConstData.GetFilterValueByIdx(_1);
+		byte filterValueByIdx = SoulFilterPlanConstData.GetFilterValueByIdx(p3);
 		bool flag = false;
-		if ((!_1) ? FilterPlanData.RemoveFilterValue(_1, filterValueByIdx) : FilterPlanData.SetFilterValue(_1, filterValueByIdx))
+		if ((!p1) ? FilterPlanData.RemoveFilterValue(p2, filterValueByIdx) : FilterPlanData.SetFilterValue(p2, filterValueByIdx))
 		{
 			Invoke("UpdateViewAfterToggleValueChg", 0.001f);
 			if (OnFilterChange != null)
@@ -205,39 +205,38 @@ public class SoulFilterPlanFiltersUIController : UIControllerBase
 		UpdateView(FilterPlanData);
 	}
 
-	public void UpdateView(SoulFilterPlanUIData _1)
+	public void UpdateView(SoulFilterPlanUIData p1)
 	{
-		FilterPlanData = _1;
-		if (_1 == null)
+		FilterPlanData = p1;
+		if (p1 == null)
 		{
 			return;
 		}
 		m_disbleCallBack = true;
 		foreach (KeyValuePair<Transform, List<SoulFilterPlanKey>> dicBigFilterToggle in m_dicBigFilterToggles)
 		{
-			bool flag = false;
+			bool p2 = false;
 			foreach (SoulFilterPlanKey item in dicBigFilterToggle.Value)
 			{
-				if (_1.HaveFilterType(item))
+				if (p1.HaveFilterType(item))
 				{
-					flag = true;
+					p2 = true;
 					break;
 				}
 			}
-			dicBigFilterToggle.Key.SetActiveSafely(flag);
+			dicBigFilterToggle.Key.SetActiveSafely(p2);
 		}
 		foreach (KeyValuePair<SoulFilterPlanKey, List<ToggleEx>> dicFilterToggle in m_dicFilterToggles)
 		{
 			Transform parent = dicFilterToggle.Value.get_Item(0).transform.parent;
-			bool flag2 = _1.HaveFilterType(dicFilterToggle.Key);
-			parent.SetActiveSafely(flag2);
-			if (flag2)
+			bool flag = p1.HaveFilterType(dicFilterToggle.Key);
+			parent.SetActiveSafely(flag);
+			if (flag)
 			{
 				for (int i = 0; i < dicFilterToggle.Value.Count; i++)
 				{
 					ToggleEx toggleEx = dicFilterToggle.Value.get_Item(i);
-					byte filterValueByIdx = SoulFilterPlanConstData.GetFilterValueByIdx(i);
-					toggleEx.isOn = _1.HaveFilterValue(dicFilterToggle.Key, filterValueByIdx);
+					toggleEx.isOn = p1.HaveFilterValue(p2: SoulFilterPlanConstData.GetFilterValueByIdx(i), p1: dicFilterToggle.Key);
 					toggleEx.SetIsOn(toggleEx.isOn);
 				}
 			}
@@ -245,28 +244,28 @@ public class SoulFilterPlanFiltersUIController : UIControllerBase
 		m_disbleCallBack = false;
 	}
 
-	public void SetInteractable(bool _1)
+	public void SetInteractable(bool p1)
 	{
 		foreach (KeyValuePair<SoulFilterPlanKey, List<ToggleEx>> dicFilterToggle in m_dicFilterToggles)
 		{
 			for (int i = 0; i < dicFilterToggle.Value.Count; i++)
 			{
-				dicFilterToggle.Value.get_Item(i).interactable = _1;
+				dicFilterToggle.Value.get_Item(i).interactable = p1;
 			}
 		}
 	}
 
-	public ToggleEx GetOnToggle(SoulFilterPlanKey _1)
+	public ToggleEx GetOnToggle(SoulFilterPlanKey p1)
 	{
-		if (FilterPlanData == null || !FilterPlanData.HaveFilterType(_1) || !m_dicFilterToggles.ContainsKey(_1))
+		if (FilterPlanData == null || !FilterPlanData.HaveFilterType(p1) || !m_dicFilterToggles.ContainsKey(p1))
 		{
 			return null;
 		}
-		List<ToggleEx> list = m_dicFilterToggles.get_Item(_1);
+		List<ToggleEx> list = m_dicFilterToggles.get_Item(p1);
 		for (int i = 0; i < list.Count; i++)
 		{
 			byte filterValueByIdx = SoulFilterPlanConstData.GetFilterValueByIdx(i);
-			if (FilterPlanData.HaveFilterValue(_1, filterValueByIdx))
+			if (FilterPlanData.HaveFilterValue(p1, filterValueByIdx))
 			{
 				return list.get_Item(i);
 			}

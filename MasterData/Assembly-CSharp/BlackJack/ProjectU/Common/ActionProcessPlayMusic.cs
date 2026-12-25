@@ -6,8 +6,8 @@ public class ActionProcessPlayMusic : ActionProcess
 {
 	public string m_bgm;
 
-	public ActionProcessPlayMusic(int _1)
-		: base(_1)
+	public ActionProcessPlayMusic(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_PlayMusic;
 	}

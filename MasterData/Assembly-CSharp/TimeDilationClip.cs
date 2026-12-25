@@ -10,8 +10,8 @@ public class TimeDilationClip : PlayableAsset, ITimelineClipAsset
 
 	public ClipCaps clipCaps => ClipCaps.Extrapolation | ClipCaps.Blending;
 
-	public override Playable CreatePlayable(PlayableGraph _1, GameObject _1)
+	public override Playable CreatePlayable(PlayableGraph p1, GameObject p2)
 	{
-		return ScriptPlayable<TimeDilationBehaviour>.Create(_1, template);
+		return ScriptPlayable<TimeDilationBehaviour>.Create(p1, template);
 	}
 }

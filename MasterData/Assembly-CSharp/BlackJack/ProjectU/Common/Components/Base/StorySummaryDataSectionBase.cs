@@ -6,7 +6,7 @@ public abstract class StorySummaryDataSectionBase : DataSection
 {
 	public Dictionary<int, int> m_cataLogRewards = new Dictionary<int, int>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_StorySummary;
 	}

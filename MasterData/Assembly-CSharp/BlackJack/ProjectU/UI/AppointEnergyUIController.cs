@@ -64,9 +64,9 @@ public class AppointEnergyUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdatePanel()
@@ -85,7 +85,7 @@ public class AppointEnergyUIController : UIControllerBase
 		}
 		m_sliderGroup.onValueChanged.AddListener(OnProgressCb);
 		m_minLevel = 0;
-		m_maxLevel = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_AppointEnergyFishMaxAddCount);
+		m_maxLevel = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_AppointEnergyFishMaxAddCount);
 		m_minus.onClick.AddListener(OnMinusCb);
 		m_add.onClick.AddListener(OnAddCb);
 	}
@@ -103,7 +103,7 @@ public class AppointEnergyUIController : UIControllerBase
 		UpdateBarIntent();
 	}
 
-	private void OnSliderEndDrag(GameObject _1, PointerEventData _1)
+	private void OnSliderEndDrag(GameObject p1, PointerEventData p2)
 	{
 	}
 
@@ -124,9 +124,9 @@ public class AppointEnergyUIController : UIControllerBase
 		}
 	}
 
-	private void OnProgressCb(float _1)
+	private void OnProgressCb(float p1)
 	{
-		int num = m_minLevel + Mathf.RoundToInt(_1 * (float)(m_maxLevel - m_minLevel));
+		int num = m_minLevel + Mathf.RoundToInt(p1 * (float)(m_maxLevel - m_minLevel));
 		if (num != m_curLevel && num <= MaxVal)
 		{
 			m_curLevel = num;
@@ -139,9 +139,9 @@ public class AppointEnergyUIController : UIControllerBase
 	private void InitData()
 	{
 		m_minLevel = 0;
-		m_originLevel = GameStaticVar.gamePlayer._0024btd();
+		m_originLevel = GameStaticVar.gamePlayer._0024dud();
 		m_curLevel = m_originLevel;
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId);
-		m_hasFishMaxCount = GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Item);
+		int p = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_EngeryFishItemId);
+		m_hasFishMaxCount = GameStaticVar.gamePlayer._0024Sud(p, ItemType.ItemType_Item);
 	}
 }

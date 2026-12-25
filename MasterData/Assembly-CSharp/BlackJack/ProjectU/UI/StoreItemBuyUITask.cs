@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class StoreItemBuyUITask(string _1) : UITask(typeof(StoreItemBuyUITask).Name)
+public sealed class StoreItemBuyUITask(string p1) : UITask(typeof(StoreItemBuyUITask).Name)
 {
 	private static string ParamStoreItemObj = "StoreItemCtrl";
 
@@ -44,15 +44,15 @@ public sealed class StoreItemBuyUITask(string _1) : UITask(typeof(StoreItemBuyUI
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static StoreItemBuyUITask StartTask(object _1, BagItem _1 = null, Func<int, bool> _1 = null, int _1 = 1)
+	public static StoreItemBuyUITask StartTask(object p1, BagItem p2 = null, Func<int, bool> p3 = null, int p4 = 1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(StoreItemBuyUITask).Name);
-		uIIntentCustom.SetParam(ParamStoreItemObj, _1);
-		uIIntentCustom.SetParam(ParamStoreItemOnBuy, _1);
-		uIIntentCustom.SetParam(ParamStoreItemCount, _1);
-		if (_1 != null)
+		uIIntentCustom.SetParam(ParamStoreItemObj, p1);
+		uIIntentCustom.SetParam(ParamStoreItemOnBuy, p3);
+		uIIntentCustom.SetParam(ParamStoreItemCount, p4);
+		if (p2 != null)
 		{
-			uIIntentCustom.SetParam(ParamStoreItemSelBagItem, _1);
+			uIIntentCustom.SetParam(ParamStoreItemSelBagItem, p2);
 		}
 		return UIManager.Instance.StartUITask(uIIntentCustom) as StoreItemBuyUITask;
 	}
@@ -65,46 +65,46 @@ public sealed class StoreItemBuyUITask(string _1) : UITask(typeof(StoreItemBuyUI
 		{
 			num = uIIntentCustom.GetStructParam<int>(ParamStoreItemCount);
 		}
-		if (uIIntentCustom.TryGetParam(ParamStoreItemObj, out var ))
+		if (uIIntentCustom.TryGetParam(ParamStoreItemObj, out var p))
 		{
-			if ( is GiftWareItemData)
+			if (p is GiftWareItemData)
 			{
-				m_mainCtrl.ShowGift((GiftWareItemData));
+				m_mainCtrl.ShowGift((GiftWareItemData)p);
 			}
-			else if ( is GoldWareItemData)
+			else if (p is GoldWareItemData)
 			{
-				if (uIIntentCustom.TryGetParam(ParamStoreItemSelBagItem, out var _2))
+				if (uIIntentCustom.TryGetParam(ParamStoreItemSelBagItem, out var p2))
 				{
-					m_mainCtrl.ShowBagItem((GoldWareItemData), _2 as BagItem, num);
+					m_mainCtrl.ShowBagItem((GoldWareItemData)p, p2 as BagItem, num);
 				}
 				else
 				{
-					m_mainCtrl.ShowGoldItem((GoldWareItemData), num);
+					m_mainCtrl.ShowGoldItem((GoldWareItemData)p, num);
 				}
 			}
-			else if ( is PrivilegeWareItemData)
+			else if (p is PrivilegeWareItemData)
 			{
-				m_mainCtrl.ShowMonthCard((PrivilegeWareItemData));
+				m_mainCtrl.ShowMonthCard((PrivilegeWareItemData)p);
 			}
 		}
-		if (uIIntentCustom.TryGetParam(ParamStoreItemOnBuy, out var _3))
+		if (uIIntentCustom.TryGetParam(ParamStoreItemOnBuy, out var p3))
 		{
-			m_mainCtrl.OnBuyConfirm = (Func<int, bool>)_3;
+			m_mainCtrl.OnBuyConfirm = (Func<int, bool>)p3;
 		}
 	}
 
 	protected override void PostUpdateView()
 	{
 		base.PostUpdateView();
-		if (m_currIntent is UIIntentCustom uIIntentCustom && uIIntentCustom.TryGetParam(ParamStoreItemObj, out var ) &&  is GiftWareItemData giftWareItemData)
+		if (m_currIntent is UIIntentCustom uIIntentCustom && uIIntentCustom.TryGetParam(ParamStoreItemObj, out var p) && p is GiftWareItemData giftWareItemData)
 		{
 			if (giftWareItemData.ItemCfg != null && giftWareItemData.ItemCfg.SpecialRedPoint == SpecialRedPointType.SpecialRedPointType_UntilGiftDescShow)
 			{
-				int dayOfYear = UnnaturalTimeCalculator._0024YMb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
-				GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, giftWareItemData.ItemCfg.ID);
-				GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, giftWareItemData.ItemCfg.ID, dayOfYear);
-				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_NEWPLAYERLIMITGIFT_ITEM, 0, giftWareItemData.ItemCfg.ID, "pay");
-				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift_NEWPLAYER_ITEM, 0, giftWareItemData.ItemCfg.ID, "pay");
+				int dayOfYear = UnnaturalTimeCalculator._0024ENb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
+				GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_NewPlayerLimitGift, giftWareItemData.ItemCfg.ID);
+				GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_NewPlayerLimitGift, giftWareItemData.ItemCfg.ID, dayOfYear);
+				Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_NEWPLAYERLIMITGIFT_ITEM, 0, giftWareItemData.ItemCfg.ID, "pay");
+				Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift_NEWPLAYER_ITEM, 0, giftWareItemData.ItemCfg.ID, "pay");
 			}
 			if (giftWareItemData.ActionOnRefreshGiftNewState != null)
 			{
@@ -134,7 +134,7 @@ public sealed class StoreItemBuyUITask(string _1) : UITask(typeof(StoreItemBuyUI
 		base.InitLayerStateOnLoadAllResCompleted();
 	}
 
-	public void OnCloseUI(UIControllerBase _1)
+	public void OnCloseUI(UIControllerBase p1)
 	{
 		m_mainCtrl.OnClose(Pause);
 	}

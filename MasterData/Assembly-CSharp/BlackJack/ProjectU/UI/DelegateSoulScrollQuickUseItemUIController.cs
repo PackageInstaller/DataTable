@@ -38,14 +38,14 @@ public class DelegateSoulScrollQuickUseItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnUseButtonClicked);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_itemId = _1;
-		DelegateSoulScrollQuickUseUtility.TryGetMissionIdByItemId(_1, out var _2);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
-		bool flag = DelegateSoulScrollQuickUseUtility.IsMissionOpened(_2);
-		int num = ((configDataItemInfo != null) ? GameStaticVar.gamePlayer._0024Qtd(_1, configDataItemInfo.ItemType) : 0);
-		m_nameText.text = DelegateSoulScrollQuickUseUtility.GetItemName(_1);
+		m_itemId = p1;
+		DelegateSoulScrollQuickUseUtility.TryGetMissionIdByItemId(p1, out var p2);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
+		bool flag = DelegateSoulScrollQuickUseUtility.IsMissionOpened(p2);
+		int num = ((configDataItemInfo != null) ? GameStaticVar.gamePlayer._0024Sud(p1, configDataItemInfo.ItemType) : 0);
+		m_nameText.text = DelegateSoulScrollQuickUseUtility.GetItemName(p1);
 		m_countText.text = num.ToString();
 		m_stateController.SetToUIStateExtra(flag ? "Used" : "Use");
 		m_imageBg.SetActiveSafely(transform.GetSiblingIndex() % 2 != 0);

@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Guild.Client;
 
 public interface IGuildBattlePve : IGuildBattlePveBase
 {
-	int GetCurPveLevelGroupId(int _1);
+	int GetCurPveLevelGroupId(int p1);
 }

@@ -72,9 +72,9 @@ public sealed class UnRealSeaUIController : UIControllerBase
 
 	public event Action EventOnBossChallengeButtonClick;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -108,10 +108,10 @@ public sealed class UnRealSeaUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void SetBelongUITask(UnRealSeaManualUITask _1)
+	public void SetBelongUITask(UnRealSeaManualUITask p1)
 	{
-		m_belongtask = _1;
-		m_currencyCtrl.m_belongTask = _1;
+		m_belongtask = p1;
+		m_currencyCtrl.m_belongTask = p1;
 	}
 
 	public void OnClickSweepItem()
@@ -122,10 +122,10 @@ public sealed class UnRealSeaUIController : UIControllerBase
 		}
 	}
 
-	public void Show(int _1 = 0)
+	public void Show(int p1 = 0)
 	{
 		UpdateSweepTicket();
-		m_CatalogueUICtrl.Show(_1);
+		m_CatalogueUICtrl.Show(p1);
 		m_CatalogueUICtrl.PlayShowUIState();
 		ConfigDataUnrealSeaSetting cfg = m_belongtask.m_Cfg;
 		if (cfg != null)
@@ -133,7 +133,7 @@ public sealed class UnRealSeaUIController : UIControllerBase
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(cfg.ActivityID);
 			if (activityInfo == null)
 			{
-				m_goGMGroup.SetActiveSafely(_1: false);
+				m_goGMGroup.SetActiveSafely(p2: false);
 			}
 			else
 			{
@@ -141,11 +141,11 @@ public sealed class UnRealSeaUIController : UIControllerBase
 				{
 					m_starCtrl.Show(cfg);
 				}
-				m_goGMGroup.SetActiveSafely(_1: true);
-				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-				m_timeGroup.SetActiveSafely(!OperateActivityUIUtil.IsPastActivity(activityInfo._0024pIe()));
-				m_txtTimePeriold.SetTextSafely(activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024sIe().ToString(text));
-				m_txtTimeEndGetRwd.SetTextSafely(activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024SIe().ToString(text));
+				m_goGMGroup.SetActiveSafely(p2: true);
+				string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+				m_timeGroup.SetActiveSafely(!OperateActivityUIUtil.IsPastActivity(activityInfo._0024eke()));
+				m_txtTimePeriold.SetTextSafely(activityInfo._0024Gke().ToString(text) + "-" + activityInfo._0024hke().ToString(text));
+				m_txtTimeEndGetRwd.SetTextSafely(activityInfo._0024Gke().ToString(text) + "-" + activityInfo._0024Hke().ToString(text));
 			}
 		}
 		if (m_bossChallengeButtonCtrl != null)
@@ -171,7 +171,7 @@ public sealed class UnRealSeaUIController : UIControllerBase
 		{
 			if (OperateActivityUIUtil.GetActivityInfo(cfg.ActivityID) == null)
 			{
-				m_goGMGroup.SetActiveSafely(_1: false);
+				m_goGMGroup.SetActiveSafely(p2: false);
 			}
 			else if (m_starCtrl != null)
 			{
@@ -190,7 +190,7 @@ public sealed class UnRealSeaUIController : UIControllerBase
 		m_sweepTicketRoot.SetActiveSafely(configDataItemInfo != null);
 		if (configDataItemInfo != null)
 		{
-			m_txtSweepTickets.SetTextSafely(m_playerContext.GamePlayer._0024Qtd(m_belongtask.m_Cfg.SweepItem, ItemType.ItemType_Item).ToString());
+			m_txtSweepTickets.SetTextSafely(m_playerContext.GamePlayer._0024Sud(m_belongtask.m_Cfg.SweepItem, ItemType.ItemType_Item).ToString());
 		}
 	}
 

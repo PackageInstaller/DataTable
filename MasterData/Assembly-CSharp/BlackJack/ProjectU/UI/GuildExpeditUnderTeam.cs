@@ -36,18 +36,18 @@ public class GuildExpeditUnderTeam : MonoBehaviour
 		m_myFightValue = transform.Find("TeamValuePowerText").GetComponent<Text>();
 	}
 
-	public void UpdateBossCrusadeInfo(ConfigDataGuildExpeditionBossInfo _1, ILBExpeditionBossBase _1, GuildExpeditBossState _1)
+	public void UpdateBossCrusadeInfo(ConfigDataGuildExpeditionBossInfo p1, ILBExpeditionBossBase p2, GuildExpeditBossState p3)
 	{
 		ProjectUPlayerContext ctx = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 != null && _1 != null && ctx != null && ctx.GamePlayer != null)
+		if (p1 != null && p2 != null && ctx != null && ctx.GamePlayer != null)
 		{
-			bool flag = _1?._0024XaC(ctx.GamePlayer._0024ojD()) ?? false;
+			bool flag = p2?._0024SbC(ctx.GamePlayer._0024qkD()) ?? false;
 			m_stateCtrl.SetToUIStateExtra(flag ? "GoToBattle" : "Empty");
-			GuildExpeditionFightInfo guildExpeditionFightInfo = _1._0024yaC().Find((GuildExpeditionFightInfo guildExpeditionFightInfo2) => guildExpeditionFightInfo2.UserId == ctx.GamePlayer._0024ojD());
+			GuildExpeditionFightInfo guildExpeditionFightInfo = p2._0024tbC().Find((GuildExpeditionFightInfo guildExpeditionFightInfo2) => guildExpeditionFightInfo2.UserId == ctx.GamePlayer._0024qkD());
 			m_myFightValue.text = ((guildExpeditionFightInfo != null) ? guildExpeditionFightInfo.Fight.ToString() : 0.ToString());
 			for (int num = 0; num < m_heroItems.Length; num++)
 			{
-				m_heroItems[num].ShowCharacterHeadImage(ctx.GamePlayer._0024ojD(), (flag && guildExpeditionFightInfo != null && guildExpeditionFightInfo.Characters.Count > num) ? guildExpeditionFightInfo.Characters.get_Item(num) : 0);
+				m_heroItems[num].ShowCharacterHeadImage(ctx.GamePlayer._0024qkD(), (flag && guildExpeditionFightInfo != null && guildExpeditionFightInfo.Characters.Count > num) ? guildExpeditionFightInfo.Characters.get_Item(num) : 0);
 			}
 		}
 	}

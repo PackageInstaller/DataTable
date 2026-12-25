@@ -10,14 +10,14 @@ public class SouShenBossChallengeStartBattleNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public SouShenBossChallengeStartBattleNetTask(int _1)
+	public SouShenBossChallengeStartBattleNetTask(int p1)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
 	protected override bool StartNetWorking()
 	{
-		return m_playerContext.SendSouShenBattleStartReq(_1: true, 1, m_levelId);
+		return m_playerContext.SendSouShenBattleStartReq(p1: true, 1, m_levelId);
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,9 +32,9 @@ public class SouShenBossChallengeStartBattleNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSouShenBattleStartAck -= OnAck;
 	}
 
-	private void OnAck(int _1, bool _1, int _1, int _1)
+	private void OnAck(int p1, bool p2, int p3, int p4)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

@@ -70,7 +70,7 @@ public sealed class ConfigDataTearlessGateChooseEventInfo : IMessage<ConfigDataT
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -85,7 +85,7 @@ public sealed class ConfigDataTearlessGateChooseEventInfo : IMessage<ConfigDataT
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateChooseEventInfo()
@@ -93,14 +93,14 @@ public sealed class ConfigDataTearlessGateChooseEventInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateChooseEventInfo(ConfigDataTearlessGateChooseEventInfo _1)
+	public ConfigDataTearlessGateChooseEventInfo(ConfigDataTearlessGateChooseEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ChooseEffectList_ = _1.ChooseEffectList_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ChooseEffectList_ = p1.ChooseEffectList_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -110,39 +110,39 @@ public sealed class ConfigDataTearlessGateChooseEventInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateChooseEventInfo);
+		return Equals(p1 as ConfigDataTearlessGateChooseEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateChooseEventInfo _1)
+	public bool Equals(ConfigDataTearlessGateChooseEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ChooseEffectList_.Equals(_1.ChooseEffectList_))
+		if (!ChooseEffectList_.Equals(p1.ChooseEffectList_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -176,27 +176,27 @@ public sealed class ConfigDataTearlessGateChooseEventInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ChooseEffectList_.WriteTo(_1, _repeated_ChooseEffectList_codec);
+		ChooseEffectList_.WriteTo(p1, _repeated_ChooseEffectList_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -225,20 +225,20 @@ public sealed class ConfigDataTearlessGateChooseEventInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateChooseEventInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateChooseEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ChooseEffectList_ == CommonFields.DefaultInts)
 		{
 			ChooseEffectList_ = CommonFields.TempInts;
-			ChooseEffectList_.Add(_1.ChooseEffectList_);
+			ChooseEffectList_.Add(p1.ChooseEffectList_);
 			if (ChooseEffectList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -250,39 +250,39 @@ public sealed class ConfigDataTearlessGateChooseEventInfo : IMessage<ConfigDataT
 		}
 		else
 		{
-			ChooseEffectList_.Add(_1.ChooseEffectList_);
+			ChooseEffectList_.Add(p1.ChooseEffectList_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (ChooseEffectList_ == CommonFields.DefaultInts)
 				{
 					ChooseEffectList_ = CommonFields.TempInts;
-					ChooseEffectList_.AddEntriesFrom(_1, _repeated_ChooseEffectList_codec);
+					ChooseEffectList_.AddEntriesFrom(p1, _repeated_ChooseEffectList_codec);
 					if (ChooseEffectList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -294,14 +294,14 @@ public sealed class ConfigDataTearlessGateChooseEventInfo : IMessage<ConfigDataT
 				}
 				else
 				{
-					ChooseEffectList_.AddEntriesFrom(_1, _repeated_ChooseEffectList_codec);
+					ChooseEffectList_.AddEntriesFrom(p1, _repeated_ChooseEffectList_codec);
 				}
 				break;
 			case 34u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

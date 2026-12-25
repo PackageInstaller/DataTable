@@ -10,12 +10,12 @@ public class OPATPanelAlipayUIController : OPATPanelBaseUIController
 
 	public ButtonEx m_buyButton;
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		if (_1 != null)
+		base.UpdateInfo(p1);
+		if (p1 != null)
 		{
-			ActivityParam activityParam = ((_1._0024QIe().OperationalActivityParms.Count > 1) ? _1._0024QIe().OperationalActivityParms.get_Item(1) : null);
+			ActivityParam activityParam = ((p1._0024Fke().OperationalActivityParms.Count > 1) ? p1._0024Fke().OperationalActivityParms.get_Item(1) : null);
 			bool flag = activityParam == null || OperateActivityUIUtil.IsGiftStoreItemSellOut(activityParam.P1);
 			m_buyButton.SetActiveSafely(!flag);
 		}
@@ -40,9 +40,9 @@ public class OPATPanelAlipayUIController : OPATPanelBaseUIController
 
 	private void OnBuyBtnClick()
 	{
-		if (m_onPanelItemClickCb != null && ActivityInfo._0024QIe().OperationalActivityParms.Count > 1)
+		if (m_onPanelItemClickCb != null && ActivityInfo._0024Fke().OperationalActivityParms.Count > 1)
 		{
-			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024QIe().OperationalActivityParms.get_Item(1));
+			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024Fke().OperationalActivityParms.get_Item(1));
 		}
 	}
 }

@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildBattleAttackInstructionUITask(string _1) : UITask(typeof(GuildBattleAttackInstructionUITask).Name)
+public class GuildBattleAttackInstructionUITask(string p1) : UITask(typeof(GuildBattleAttackInstructionUITask).Name)
 {
 	private GuildBattleAttackInstructionUIController m_mainCtrl;
 
@@ -34,10 +34,10 @@ public class GuildBattleAttackInstructionUITask(string _1) : UITask(typeof(Guild
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlers;
 
-	public static void StartTask(UIIntent _1)
+	public static void StartTask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GuildBattleAttackInstructionUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentReturnable);
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(GuildBattleAttackInstructionUITask).Name);
+		UIManager.Instance.StartUITask(p2);
 		GetGuildBattleInfoAndUpdate();
 	}
 
@@ -58,24 +58,24 @@ public class GuildBattleAttackInstructionUITask(string _1) : UITask(typeof(Guild
 			{
 				GuildBattleMainUIUtil.UpdateLastInstructionSeasonId(GuildBattleMainUIUtil.GetSeasonId());
 			}
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView();
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Pause();
 		ReturnPrevUITask();
 	}
 
-	private void SendAttackInstruction(ulong _1, int _1)
+	private void SendAttackInstruction(ulong p1, int p2)
 	{
-		if (!GuildBattleMainUIUtil.IsInGuild(_1: false))
+		if (!GuildBattleMainUIUtil.IsInGuild(p1: false))
 		{
 			return;
 		}
-		GuildBattleAttackInstructionReqNetTask guildBattleAttackInstructionReqNetTask = new GuildBattleAttackInstructionReqNetTask(_1, _1);
+		GuildBattleAttackInstructionReqNetTask guildBattleAttackInstructionReqNetTask = new GuildBattleAttackInstructionReqNetTask(p1, p2);
 		guildBattleAttackInstructionReqNetTask.EventOnStop += (Task task) =>
 		{
 			GuildBattleAttackInstructionReqNetTask guildBattleAttackInstructionReqNetTask2 = task as GuildBattleAttackInstructionReqNetTask;
@@ -93,13 +93,13 @@ public class GuildBattleAttackInstructionUITask(string _1) : UITask(typeof(Guild
 
 	private static void GetGuildBattleInfoAndUpdate()
 	{
-		if (!GuildBattleMainUIUtil.IsInGuild(_1: false))
+		if (!GuildBattleMainUIUtil.IsInGuild(p1: false))
 		{
 			return;
 		}
-		GuildBattleMainUIUtil.SendGetGuildBattleInfoReq((bool flag) =>
+		GuildBattleMainUIUtil.SendGetGuildBattleInfoReq((bool p1) =>
 		{
-			if (flag && UIManager.Instance.FindUITaskWithName(typeof(GuildBattleAttackInstructionUITask).Name) is GuildBattleAttackInstructionUITask { State: TaskState.Running } guildBattleAttackInstructionUITask)
+			if (p1 && UIManager.Instance.FindUITaskWithName(typeof(GuildBattleAttackInstructionUITask).Name) is GuildBattleAttackInstructionUITask { State: TaskState.Running } guildBattleAttackInstructionUITask)
 			{
 				guildBattleAttackInstructionUITask.StartUpdatePipeLine();
 			}

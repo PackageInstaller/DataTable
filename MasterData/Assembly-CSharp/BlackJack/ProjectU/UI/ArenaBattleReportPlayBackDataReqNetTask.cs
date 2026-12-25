@@ -8,9 +8,9 @@ public class ArenaBattleReportPlayBackDataReqNetTask : ArenaNetTask
 
 	public ArenaBattleReport Report { get; set; }
 
-	public ArenaBattleReportPlayBackDataReqNetTask(ulong _1)
+	public ArenaBattleReportPlayBackDataReqNetTask(ulong p1)
 	{
-		InstanceId = _1;
+		InstanceId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,10 +31,10 @@ public class ArenaBattleReportPlayBackDataReqNetTask : ArenaNetTask
 		m_playerContext.EventOnGetBattleRecordAck -= OnBackDataBattleRecordAck;
 	}
 
-	public void OnBackDataBattleRecordAck(int _1, ulong _1, ArenaBattleReport _1)
+	public void OnBackDataBattleRecordAck(int p1, ulong p2, ArenaBattleReport p3)
 	{
-		InstanceId = _1;
-		Report = _1;
-		OnMessageAck(_1);
+		InstanceId = p2;
+		Report = p3;
+		OnMessageAck(p1);
 	}
 }

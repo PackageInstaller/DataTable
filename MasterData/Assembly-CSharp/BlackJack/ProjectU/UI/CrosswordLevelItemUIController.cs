@@ -32,38 +32,38 @@ public class CrosswordLevelItemUIController : UIControllerBase
 		SetButtonClickListener("m_button", OnButtonClick);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_levelId = _1;
-		bool flag = !CrosswordUtil.IsLevelUnlock(_1);
-		bool flag2 = GameStaticVar.gamePlayer._0024Jvd(m_levelId);
+		m_levelId = p1;
+		bool flag = !CrosswordUtil.IsLevelUnlock(p1);
+		bool flag2 = GameStaticVar.gamePlayer._0024Lwd(m_levelId);
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p2;
 		if (flag)
 		{
-			text = "Lock";
+			p2 = "Lock";
 		}
 		else
 		{
-			text = (flag2 ? "Finished" : "UnLock");
+			p2 = (flag2 ? "Finished" : "UnLock");
 		}
-		stateCtrl.SetToUIStateExtra(text);
-		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_Crossword, 0, out var _2);
-		m_redMark.SetActiveSafely(!flag && (_2 == null || !_2.Contains(m_levelId)));
+		stateCtrl.SetToUIStateExtra(p2);
+		GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_Crossword, 0, out var p3);
+		m_redMark.SetActiveSafely(!flag && (p3 == null || !p3.Contains(m_levelId)));
 		if (flag)
 		{
-			if (CrosswordUtil.GetLevelUnlockDateTime(_1) != DateTime.MaxValue)
+			if (CrosswordUtil.GetLevelUnlockDateTime(p1) != DateTime.MaxValue)
 			{
-				m_unlockText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XiYouBossChallengeUnlockTip), (CrosswordUtil.GetLevelUnlockDateTime(_1) - GameStaticVar.playerContext.GetCurrServerTime()).Days + 1));
+				m_unlockText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XiYouBossChallengeUnlockTip), (CrosswordUtil.GetLevelUnlockDateTime(p1) - GameStaticVar.playerContext.GetCurrServerTime()).Days + 1));
 			}
 			else
 			{
-				m_unlockText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityEnded));
+				m_unlockText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityEnded));
 			}
 		}
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (EventOnButtonClick != null)
 		{

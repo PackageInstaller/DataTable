@@ -2,11 +2,11 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IChasmNodeOfBossBase : IChasmNodeBase
 {
-	string _0024Whd();
+	string _0024Yid();
 
-	void _0024xhd(string _1);
+	void _0024zid(string p1);
 
-	bool _0024Xhd();
+	bool _0024Zid();
 
-	int _0024yhd();
+	int _0024aId();
 }

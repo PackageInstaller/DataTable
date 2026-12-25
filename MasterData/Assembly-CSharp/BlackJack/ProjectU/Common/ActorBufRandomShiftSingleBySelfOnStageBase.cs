@@ -4,22 +4,22 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufRandomShiftSingleBySelfOnStageBase : ActorBufRandomShiftSingleBase
 {
-	protected ActorBufRandomShiftSingleBySelfOnStageBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufRandomShiftSingleBySelfOnStageBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024uQ(), _0024tQ(), 1);
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024vQ(), _0024uQ(), 1);
 	}
 
-	private int _0024uQ()
+	private int _0024vQ()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	public override bool _0024pKC()
+	public override bool _0024MLC()
 	{
 		if (m_confInfo.ActiveBattleStageType == BattleStageType.BattleStageType_AfterActionExec)
 		{

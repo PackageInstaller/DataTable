@@ -6,10 +6,10 @@ public class SouShenBattleReportShareReqNetTask : NetWorkTaskBase<SouShenBattleR
 
 	private int m_destination;
 
-	public SouShenBattleReportShareReqNetTask(ulong _1, int _1)
+	public SouShenBattleReportShareReqNetTask(ulong p1, int p2)
 	{
-		m_reportID = _1;
-		m_destination = _1;
+		m_reportID = p1;
+		m_destination = p2;
 		m_autoRetry = false;
 	}
 
@@ -30,9 +30,9 @@ public class SouShenBattleReportShareReqNetTask : NetWorkTaskBase<SouShenBattleR
 		m_playerContext.EventOnSouShenShareBattleRecordAck -= OnShareBattleRecordAck;
 	}
 
-	private void OnShareBattleRecordAck(int _1, ulong _1, int _1)
+	private void OnShareBattleRecordAck(int p1, ulong p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

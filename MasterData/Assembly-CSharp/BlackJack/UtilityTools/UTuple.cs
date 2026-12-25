@@ -8,10 +8,10 @@ public class UTuple<T1, T2>
 
 	public static UTuple<T1, T2> NULL;
 
-	public UTuple(T1 _1, T2 _1)
+	public UTuple(T1 p1, T2 p2)
 	{
-		Item1 = _1;
-		Item2 = _1;
+		Item1 = p1;
+		Item2 = p2;
 	}
 }
 public class UTuple<T1, T2, T3>
@@ -24,10 +24,10 @@ public class UTuple<T1, T2, T3>
 
 	public static UTuple<T1, T2, T3> NULL;
 
-	public UTuple(T1 _1, T2 _1, T3 _1)
+	public UTuple(T1 p1, T2 p2, T3 p3)
 	{
-		Item1 = _1;
-		Item2 = _1;
-		Item3 = _1;
+		Item1 = p1;
+		Item2 = p2;
+		Item3 = p3;
 	}
 }

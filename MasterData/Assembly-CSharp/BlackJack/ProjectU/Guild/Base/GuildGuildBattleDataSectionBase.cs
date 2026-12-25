@@ -7,7 +7,7 @@ public class GuildGuildBattleDataSectionBase : GuildSelfDataSectionBase
 {
 	public List<GuildBattleReportInfo> m_battleReports = new List<GuildBattleReportInfo>();
 
-	public override GuildDataSectionId _0024WdC()
+	public override GuildDataSectionId _0024ReC()
 	{
 		return GuildDataSectionId.GuildBattleDS;
 	}

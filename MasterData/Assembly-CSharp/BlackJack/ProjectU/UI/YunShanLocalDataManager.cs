@@ -16,19 +16,19 @@ internal class YunShanLocalDataManager : SingletonLocalDataManager<YunShanLocalD
 
 	protected override string GetRealPrefKey()
 	{
-		string arg = GameStaticVar.gamePlayer._0024ojD();
+		string arg = GameStaticVar.gamePlayer._0024qkD();
 		return $"YunShan_{arg}_{m_entryId}";
 	}
 
-	public static void SetEntryId(int _1)
+	public static void SetEntryId(int p1)
 	{
-		if (m_entryId != _1)
+		if (m_entryId != p1)
 		{
 			if (Singleton<YunShanLocalDataManager>.HasInstance)
 			{
 				CleanData();
 			}
-			m_entryId = _1;
+			m_entryId = p1;
 		}
 	}
 
@@ -37,14 +37,14 @@ internal class YunShanLocalDataManager : SingletonLocalDataManager<YunShanLocalD
 		Singleton<YunShanLocalDataManager>.DestroyInstance();
 	}
 
-	public bool GetPositionByAreaId(int _1, out Vector3 _1)
+	public bool GetPositionByAreaId(int p1, out Vector3 p2)
 	{
-		return m_localData.m_area2PositionDic.TryGetValue(_1, out _1);
+		return m_localData.m_area2PositionDic.TryGetValue(p1, out p2);
 	}
 
-	public void SavePositionByAreaId(int _1, Vector3 _1)
+	public void SavePositionByAreaId(int p1, Vector3 p2)
 	{
-		m_localData.m_area2PositionDic.set_Item(_1, _1);
+		m_localData.m_area2PositionDic.set_Item(p1, p2);
 		Save();
 	}
 

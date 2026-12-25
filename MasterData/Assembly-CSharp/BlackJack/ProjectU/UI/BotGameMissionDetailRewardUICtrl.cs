@@ -15,13 +15,13 @@ public class BotGameMissionDetailRewardUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemIconCtrl = CommonItemIconUIController.CreateItemIcon(m_itemDummy.transform, null, true, true);
+		m_itemIconCtrl = CommonItemIconUIController.CreateItemIcon(m_itemDummy.transform, null, p3: true, p4: true);
 	}
 
-	public void FillInfo(BagItem _1, bool _1 = false)
+	public void FillInfo(BagItem p1, bool p2 = false)
 	{
-		m_itemIconCtrl?.SetItemInfo(_1);
-		if (_1)
+		m_itemIconCtrl?.SetItemInfo(p1);
+		if (p2)
 		{
 			m_itemIconCtrl?.ShowTakenState();
 		}

@@ -6,14 +6,14 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class PrestigeDataSection : PrestigeDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
-		PrestigeDataSectionNtf prestigeDataSectionNtf = _1 as PrestigeDataSectionNtf;
-		_0024Kcb((ushort)prestigeDataSectionNtf.Version, (ushort)prestigeDataSectionNtf.Version);
+		PrestigeDataSectionNtf prestigeDataSectionNtf = p1 as PrestigeDataSectionNtf;
+		_0024PCb((ushort)prestigeDataSectionNtf.Version, (ushort)prestigeDataSectionNtf.Version);
 		ClearInitedData();
 		foreach (ProDistrictPrestigeInfo item in prestigeDataSectionNtf.DistrictPrestigeInfo)
 		{
-			m_districtPrestigeInfos.Add(PBTransformer._0024odB(item));
+			m_districtPrestigeInfos.Add(PBTransformer._0024VDB(item));
 		}
 	}
 }

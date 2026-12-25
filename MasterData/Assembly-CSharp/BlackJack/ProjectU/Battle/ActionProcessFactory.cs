@@ -12,18 +12,18 @@ public static class ActionProcessFactory
 {
 	private class Analyzer
 	{
-		public delegate ProcessClip FuncOnAnalyze(ActionProcess _1);
+		public delegate ProcessClip FuncOnAnalyze(ActionProcess p1);
 
 		private FuncOnAnalyze m_funcOnAnalyze;
 
-		public Analyzer(FuncOnAnalyze _1)
+		public Analyzer(FuncOnAnalyze p1)
 		{
-			m_funcOnAnalyze = _1;
+			m_funcOnAnalyze = p1;
 		}
 
-		public ProcessClip Analyze(ActionProcess _1)
+		public ProcessClip Analyze(ActionProcess p1)
 		{
-			return m_funcOnAnalyze(_1);
+			return m_funcOnAnalyze(p1);
 		}
 	}
 
@@ -45,20 +45,20 @@ public static class ActionProcessFactory
 		m_analyzerMap.Add(25, new Analyzer(OnBufTriggerAnnounce));
 	}
 
-	private static ProcessClip OnDefaultActionActorActive(ActionProcess _1)
+	private static ProcessClip OnDefaultActionActorActive(ActionProcess p1)
 	{
 		bool flag = false;
-		ActionProcessDefaultActionActorActive actionProcessDefaultActionActorActive = _1 as ActionProcessDefaultActionActorActive;
-		int num = actionProcessDefaultActionActorActive.m_actor._0024AFC();
-		if (TeamUtility.IsHostTeamActorId(actionProcessDefaultActionActorActive.m_actor._0024AFC()))
+		ActionProcessDefaultActionActorActive actionProcessDefaultActionActorActive = p1 as ActionProcessDefaultActionActorActive;
+		int num = actionProcessDefaultActionActorActive.m_actor._0024wgC();
+		if (TeamUtility.IsHostTeamActorId(actionProcessDefaultActionActorActive.m_actor._0024wgC()))
 		{
 			bool flag2 = false;
 			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(num);
-			if (actor != null && actor.BattleActor._0024MjC())
+			if (actor != null && actor.BattleActor._0024IkC())
 			{
 				flag2 = true;
 			}
-			Grid2D _2;
+			Grid2D p2;
 			if (flag2)
 			{
 				if (BattleStaticVar.extraActionProcess != null)
@@ -73,7 +73,7 @@ public static class ActionProcessFactory
 			else if (BattleStaticVar.forceNextActionActorId > 0)
 			{
 				SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(BattleStaticVar.forceNextActionActorId);
-				if (sceneActor != null && !sceneActor.BattleActorInfo._0024Wtb())
+				if (sceneActor != null && !sceneActor.BattleActorInfo._0024eub())
 				{
 					flag = true;
 					num = BattleStaticVar.forceNextActionActorId;
@@ -82,20 +82,20 @@ public static class ActionProcessFactory
 			}
 			else if (BattleStaticVar.extraActiveProcess != null)
 			{
-				num = BattleStaticVar.extraActiveProcess.m_owner._0024AFC();
+				num = BattleStaticVar.extraActiveProcess.m_owner._0024wgC();
 			}
-			else if (MonoSingleton<BattleSceneCameraManager>.Instance.GetGrid2DByScreenPosition(new Vector2((float)Screen.width / 2f, (float)Screen.height / 2f), out _2))
+			else if (MonoSingleton<BattleSceneCameraManager>.Instance.GetGrid2DByScreenPosition(new Vector2((float)Screen.width / 2f, (float)Screen.height / 2f), out p2))
 			{
 				List<BattleActorInfo> allActorByTeam = BattleActorInfoManager.Instance.GetAllActorByTeam(TeamUtility.GetHostTeam());
 				int num2 = -1;
-				Grid2D grid2D = default;
+				Grid2D p3 = default;
 				for (int i = 0; i < allActorByTeam.Count; i++)
 				{
 					BattleActorInfo battleActorInfo = allActorByTeam.get_Item(i);
-					if ((battleActorInfo.BattleActor == null || !battleActorInfo.BattleActor._0024kIC()) && battleActorInfo._0024wtb() && battleActorInfo._0024Vtb() && !battleActorInfo._0024xtb() && (num2 < 0 || Grid2D._0024afb(battleActorInfo.Location, _2) < Grid2D._0024afb(grid2D, _2)))
+					if ((battleActorInfo.BattleActor == null || !battleActorInfo.BattleActor._0024gJC()) && battleActorInfo._0024Dub() && battleActorInfo._0024dub() && !battleActorInfo._0024Eub() && (num2 < 0 || Grid2D._0024gFb(battleActorInfo.Location, p2) < Grid2D._0024gFb(p3, p2)))
 					{
 						num2 = battleActorInfo.ActorId;
-						grid2D = battleActorInfo.Location;
+						p3 = battleActorInfo.Location;
 					}
 				}
 				if (num2 > 0)
@@ -109,12 +109,12 @@ public static class ActionProcessFactory
 		if (BattleStaticVar.extraActionProcess != null)
 		{
 			SceneActorBase sceneActor2 = BattleSceneActorManager.Instance.GetSceneActor(num);
-			sequenceProcessClip.Add(BattleHelper._0024xub(sceneActor2, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ExtraActionAnnounceFromBuf)));
+			sequenceProcessClip.Add(BattleHelper._0024Evb(sceneActor2, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ExtraActionAnnounceFromBuf)));
 		}
 		else if (BattleStaticVar.extraMoveProcess != null)
 		{
 			SceneActorBase sceneActor3 = BattleSceneActorManager.Instance.GetSceneActor(num);
-			sequenceProcessClip.Add(BattleHelper._0024xub(sceneActor3, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ExtraMoveAnnounceFromBuf)));
+			sequenceProcessClip.Add(BattleHelper._0024Evb(sceneActor3, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ExtraMoveAnnounceFromBuf)));
 		}
 		BattleStaticVar.actionActorId = num;
 		DefaultActionActorActiveProcessClip defaultActionActorActiveProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<DefaultActionActorActiveProcessClip>();
@@ -132,10 +132,10 @@ public static class ActionProcessFactory
 		return sequenceProcessClip;
 	}
 
-	private static ProcessClip OnBufTriggerAnnounce(ActionProcess _1)
+	private static ProcessClip OnBufTriggerAnnounce(ActionProcess p1)
 	{
-		ActionProcessBufTriggerAnnounce actionProcessBufTriggerAnnounce = _1 as ActionProcessBufTriggerAnnounce;
-		SceneActorBase actor = BattleSceneActorManager.Instance.GetSceneActor(actionProcessBufTriggerAnnounce.m_owner._0024AFC());
+		ActionProcessBufTriggerAnnounce actionProcessBufTriggerAnnounce = p1 as ActionProcessBufTriggerAnnounce;
+		SceneActorBase actor = BattleSceneActorManager.Instance.GetSceneActor(actionProcessBufTriggerAnnounce.m_owner._0024wgC());
 		if (actor == null)
 		{
 			return null;
@@ -144,9 +144,9 @@ public static class ActionProcessFactory
 		sequenceProcessClip.funcOnCustomCheckCanStart = () => actor.IsVisible;
 		sequenceProcessClip.Add(CallbackProcessClip.Create(() =>
 		{
-			Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, _1, null);
+			Singleton<EventManager>.Instance._0024cOb<ActionProcess, Action>(EventID.CombatUIShowDetail, p1, null);
 		}));
-		ProcessClip processClip = BattleHelper._0024xub(actor, actionProcessBufTriggerAnnounce.m_triggerBufId);
+		ProcessClip processClip = BattleHelper._0024Evb(actor, actionProcessBufTriggerAnnounce.m_triggerBufId);
 		if (processClip != null)
 		{
 			CameraFocusPosProcessClip cameraFocusPosProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<CameraFocusPosProcessClip>();
@@ -158,43 +158,43 @@ public static class ActionProcessFactory
 		return sequenceProcessClip;
 	}
 
-	private static ProcessClip OnDialog(ActionProcess _1)
+	private static ProcessClip OnDialog(ActionProcess p1)
 	{
-		ActionProcessDialog actionProcessDialog = _1 as ActionProcessDialog;
+		ActionProcessDialog actionProcessDialog = p1 as ActionProcessDialog;
 		DialogProcessClip dialogProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<DialogProcessClip>();
 		dialogProcessClip.DialogId = actionProcessDialog.m_dialogId;
 		dialogProcessClip.DialogType = actionProcessDialog.m_dialogType;
 		return dialogProcessClip;
 	}
 
-	private static ProcessClip OnPopup(ActionProcess _1)
+	private static ProcessClip OnPopup(ActionProcess p1)
 	{
-		ActionProcessPopup actionProcessPopup = _1 as ActionProcessPopup;
+		ActionProcessPopup actionProcessPopup = p1 as ActionProcessPopup;
 		PopupProcessClip popupProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<PopupProcessClip>();
 		popupProcessClip.PopupType = actionProcessPopup.m_popupType;
 		popupProcessClip.PopupId = actionProcessPopup.m_popupId;
 		return popupProcessClip;
 	}
 
-	private static ProcessClip OnCutSceneBegin(ActionProcess _1)
+	private static ProcessClip OnCutSceneBegin(ActionProcess p1)
 	{
 		CutSceneProcessClip cutSceneProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<CutSceneProcessClip>();
 		cutSceneProcessClip.isBegin = true;
 		return cutSceneProcessClip;
 	}
 
-	private static ProcessClip OnCutSceneEnd(ActionProcess _1)
+	private static ProcessClip OnCutSceneEnd(ActionProcess p1)
 	{
 		CutSceneProcessClip cutSceneProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<CutSceneProcessClip>();
 		cutSceneProcessClip.isBegin = false;
 		return cutSceneProcessClip;
 	}
 
-	private static ProcessClip OnTurnDir(ActionProcess _1)
+	private static ProcessClip OnTurnDir(ActionProcess p1)
 	{
-		ActionProcessTurnDir actionProcessTurnDir = _1 as ActionProcessTurnDir;
+		ActionProcessTurnDir actionProcessTurnDir = p1 as ActionProcessTurnDir;
 		TurnDirProcessClip turnDirProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<TurnDirProcessClip>();
-		turnDirProcessClip.actorId = _1.m_owner._0024AFC();
+		turnDirProcessClip.actorId = p1.m_owner._0024wgC();
 		if (actionProcessTurnDir != null)
 		{
 			turnDirProcessClip.duration = actionProcessTurnDir.m_duration;
@@ -205,18 +205,18 @@ public static class ActionProcessFactory
 		return turnDirProcessClip;
 	}
 
-	private static ProcessClip OnAnalyzeDelay(ActionProcess _1)
+	private static ProcessClip OnAnalyzeDelay(ActionProcess p1)
 	{
-		ActionProcessDelay actionProcessDelay = _1 as ActionProcessDelay;
+		ActionProcessDelay actionProcessDelay = p1 as ActionProcessDelay;
 		DelayProcessClip delayProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<DelayProcessClip>();
 		delayProcessClip.delayTime = (float)actionProcessDelay.m_delayTime / 1000f;
 		delayProcessClip.ignoreTimeScale = actionProcessDelay.m_ignoreTimeScale;
 		return delayProcessClip;
 	}
 
-	private static ProcessClip OnAnalyzeCameraFocusPositionByTime(ActionProcess _1)
+	private static ProcessClip OnAnalyzeCameraFocusPositionByTime(ActionProcess p1)
 	{
-		ActionProcessCameraFocusPositionByTime actionProcessCameraFocusPositionByTime = _1 as ActionProcessCameraFocusPositionByTime;
+		ActionProcessCameraFocusPositionByTime actionProcessCameraFocusPositionByTime = p1 as ActionProcessCameraFocusPositionByTime;
 		CameraFocusPosByTimeProcessClip cameraFocusPosByTimeProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<CameraFocusPosByTimeProcessClip>();
 		cameraFocusPosByTimeProcessClip.lookAtPos = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid(actionProcessCameraFocusPositionByTime.m_position.X, actionProcessCameraFocusPositionByTime.m_position.Y);
 		cameraFocusPosByTimeProcessClip.Time = actionProcessCameraFocusPositionByTime.m_time;
@@ -224,9 +224,9 @@ public static class ActionProcessFactory
 		return cameraFocusPosByTimeProcessClip;
 	}
 
-	private static ProcessClip OnAnalyzeCameraFocusPosition(ActionProcess _1)
+	private static ProcessClip OnAnalyzeCameraFocusPosition(ActionProcess p1)
 	{
-		ActionProcessCameraFocusPosition actionProcessCameraFocusPosition = _1 as ActionProcessCameraFocusPosition;
+		ActionProcessCameraFocusPosition actionProcessCameraFocusPosition = p1 as ActionProcessCameraFocusPosition;
 		CameraFocusPosProcessClip cameraFocusPosProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<CameraFocusPosProcessClip>();
 		cameraFocusPosProcessClip.lookAtPos = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid(actionProcessCameraFocusPosition.m_position.X, actionProcessCameraFocusPosition.m_position.Y);
 		cameraFocusPosProcessClip.Speed = actionProcessCameraFocusPosition.m_speed;
@@ -234,9 +234,9 @@ public static class ActionProcessFactory
 		return cameraFocusPosProcessClip;
 	}
 
-	private static ProcessClip OnAnalyzeCameraFocusActor(ActionProcess _1)
+	private static ProcessClip OnAnalyzeCameraFocusActor(ActionProcess p1)
 	{
-		ActionProcessCameraFocusActor actionProcessCameraFocusActor = _1 as ActionProcessCameraFocusActor;
+		ActionProcessCameraFocusActor actionProcessCameraFocusActor = p1 as ActionProcessCameraFocusActor;
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(actionProcessCameraFocusActor.m_actorId);
 		if (sceneActor == null)
 		{
@@ -249,17 +249,17 @@ public static class ActionProcessFactory
 		return cameraFocusPosProcessClip;
 	}
 
-	public static ProcessClip CreateProcessClip(ActionProcess _1)
+	public static ProcessClip CreateProcessClip(ActionProcess p1)
 	{
 		Analyzer value = null;
-		if (m_analyzerMap.TryGetValue((int)_1.Type, out value))
+		if (m_analyzerMap.TryGetValue((int)p1.Type, out value))
 		{
-			return value.Analyze(_1);
+			return value.Analyze(p1);
 		}
-		ActionProcessClip actionProcessClip = CreateActionProcessClip(_1.Type);
+		ActionProcessClip actionProcessClip = CreateActionProcessClip(p1.Type);
 		if (actionProcessClip != null)
 		{
-			actionProcessClip.SetActionProcess(_1);
+			actionProcessClip.SetActionProcess(p1);
 			if (actionProcessClip is SummonProcessClip summonProcessClip)
 			{
 				summonProcessClip.PrepareFacility();
@@ -269,9 +269,9 @@ public static class ActionProcessFactory
 		return null;
 	}
 
-	private static ActionProcessClip CreateActionProcessClip(ProcessType _1)
+	private static ActionProcessClip CreateActionProcessClip(ProcessType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case ProcessType.ProcessType_OnHit:
 			return Singleton<ClassPoolManager>.Instance.Fetch<OnHitProcessClip>();

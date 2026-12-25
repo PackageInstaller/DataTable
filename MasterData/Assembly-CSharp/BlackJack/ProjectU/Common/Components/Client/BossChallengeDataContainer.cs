@@ -4,16 +4,16 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class BossChallengeDataContainer : BossChallengeDataContainerBase, IBossChallengeDataContainer, IBossChallengeDataContainerBase
 {
-	private BossChallengeDataSection _0024pFb;
+	private BossChallengeDataSection _0024Mgb;
 
-	public override void _0024yeD(BossChallengeDataSectionBase _1)
+	public override void _0024aFD(BossChallengeDataSectionBase p1)
 	{
-		base._0024yeD(_1);
-		_0024pFb = _1 as BossChallengeDataSection;
+		base._0024aFD(p1);
+		_0024Mgb = p1 as BossChallengeDataSection;
 	}
 
-	public BossChallengeEntryInfo _0024XeD(int _1)
+	public BossChallengeEntryInfo _0024ZfD(int p1)
 	{
-		return _0024pFb._0024yuc(_1);
+		return _0024Mgb._0024tvc(p1);
 	}
 }

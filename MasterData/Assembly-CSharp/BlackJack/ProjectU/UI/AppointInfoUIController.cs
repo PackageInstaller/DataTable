@@ -199,16 +199,16 @@ public class AppointInfoUIController : UIControllerBase
 
 	public AppointActorPropertyType SortType => m_curAppointInfo.m_config.PropertyType;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(AppointUnitInfo _1, List<AppointUnitInfo> _1, List<int> _1)
+	public void UpdatePanel(AppointUnitInfo p1, List<AppointUnitInfo> p2, List<int> p3)
 	{
-		m_curAppointInfo = _1;
-		m_infos = _1;
-		AddSelActors(_1);
+		m_curAppointInfo = p1;
+		m_infos = p2;
+		AddSelActors(p3);
 		UpdateHeroList();
 		ResetScrollViewToTop();
 		UpdateSelHero();
@@ -220,15 +220,15 @@ public class AppointInfoUIController : UIControllerBase
 		UpdateSortGroup();
 	}
 
-	private void AddSelActors(List<int> _1)
+	private void AddSelActors(List<int> p1)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return;
 		}
-		foreach (int item2 in _1)
+		foreach (int item2 in p1)
 		{
-			if (GameStaticVar.gamePlayer._0024qmD(item2) is StaticActor item)
+			if (GameStaticVar.gamePlayer._0024snD(item2) is StaticActor item)
 			{
 				m_selActors.Add(item);
 			}
@@ -269,15 +269,15 @@ public class AppointInfoUIController : UIControllerBase
 		for (int num = 0; num < m_toggleGroupObj.transform.childCount; num++)
 		{
 			ToggleStateBtnUIController orAddComponent = m_toggleGroupObj.transform.GetChild(num).gameObject.GetOrAddComponent<ToggleStateBtnUIController>();
-			m_toggleGroup._0024USb(orAddComponent);
+			m_toggleGroup._0024cTb(orAddComponent);
 			m_toggleCtrls.Add(orAddComponent);
 		}
 		m_itemCtrls.Setup(m_itemGroup, m_content);
-		m_itemGroup.SetActiveSafely(_1: false);
+		m_itemGroup.SetActiveSafely(p2: false);
 		m_selHeroCtrls.Setup(m_selHeroItem, m_SelHero);
-		m_selHeroItem.SetActiveSafely(_1: false);
+		m_selHeroItem.SetActiveSafely(p2: false);
 		m_rewardIconCtrls.Setup(m_item, m_rewardContent);
-		m_item.SetActiveSafely(_1: false);
+		m_item.SetActiveSafely(p2: false);
 		m_currencyUICtrl = GameObjectUtility.AddControllerToGameObject<AppointTitleUIController>(m_topGroup);
 		m_goButton.onClick.AddListener(OnGoToCb);
 		AddToggleCtrls(m_sortContent1, m_proToggleCtrls, m_proToggleGroup);
@@ -299,11 +299,11 @@ public class AppointInfoUIController : UIControllerBase
 		m_bGClick4.onClick.AddListener(HideSortPanel);
 	}
 
-	private void OnNumChg(int _1)
+	private void OnNumChg(int p1)
 	{
-		m_round += _1;
+		m_round += p1;
 		m_round = Mathf.Max(1, m_round);
-		m_round = Mathf.Min(m_round, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_AppointMaxRound));
+		m_round = Mathf.Min(m_round, ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_AppointMaxRound));
 		ShowCost();
 	}
 
@@ -339,7 +339,7 @@ public class AppointInfoUIController : UIControllerBase
 		}
 		else
 		{
-			m_subscribeText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AppointTip1);
+			m_subscribeText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_AppointTip1);
 		}
 	}
 
@@ -348,9 +348,9 @@ public class AppointInfoUIController : UIControllerBase
 		m_itemCtrls.Deactive();
 		foreach (StaticActor actor in m_actors)
 		{
-			bool  = false;
-			AppointInfoItemHeroCtrl appointInfoItemHeroCtrl = m_itemCtrls.Allocate(out );
-			if ()
+			bool p = false;
+			AppointInfoItemHeroCtrl appointInfoItemHeroCtrl = m_itemCtrls.Allocate(out p);
+			if (p)
 			{
 				appointInfoItemHeroCtrl.Init();
 				appointInfoItemHeroCtrl.EventOnHeroItemClick = (Action<AppointInfoItemHeroCtrl>)Delegate.Combine(appointInfoItemHeroCtrl.EventOnHeroItemClick, new Action<AppointInfoItemHeroCtrl>(EventOnHeroItemClick));
@@ -359,18 +359,18 @@ public class AppointInfoUIController : UIControllerBase
 		}
 	}
 
-	private void EventOnHeroItemClick(AppointInfoItemHeroCtrl _1)
+	private void EventOnHeroItemClick(AppointInfoItemHeroCtrl p1)
 	{
-		if (_1.StaticActor == null || (m_selActors.Count >= m_curAppointInfo.m_config.CharCount && !m_selActors.Contains(_1.StaticActor)))
+		if (p1.StaticActor == null || (m_selActors.Count >= m_curAppointInfo.m_config.CharCount && !m_selActors.Contains(p1.StaticActor)))
 		{
 			return;
 		}
-		if (IsNotSupportActor(_1.StaticActor))
+		if (IsNotSupportActor(p1.StaticActor))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_WeiPaiGodDemonTip);
 			return;
 		}
-		StaticActor staticActor = _1.StaticActor;
+		StaticActor staticActor = p1.StaticActor;
 		if (m_selActors.Contains(staticActor))
 		{
 			m_selActors.Remove(staticActor);
@@ -393,9 +393,9 @@ public class AppointInfoUIController : UIControllerBase
 		for (int i = 0; i < m_curAppointInfo.m_config.CharCount; i++)
 		{
 			StaticActor valueSafely = m_selActors.GetValueSafely(i);
-			bool  = false;
-			AppointInfoHeroSelItemCtrl appointInfoHeroSelItemCtrl = m_selHeroCtrls.Allocate(out );
-			if ()
+			bool p = false;
+			AppointInfoHeroSelItemCtrl appointInfoHeroSelItemCtrl = m_selHeroCtrls.Allocate(out p);
+			if (p)
 			{
 				appointInfoHeroSelItemCtrl.EventOnHeroItemClick = (Action<AppointInfoHeroSelItemCtrl>)Delegate.Combine(appointInfoHeroSelItemCtrl.EventOnHeroItemClick, new Action<AppointInfoHeroSelItemCtrl>(EventOnHeroSelItemClick));
 			}
@@ -407,11 +407,11 @@ public class AppointInfoUIController : UIControllerBase
 		ShowCost();
 	}
 
-	private void EventOnHeroSelItemClick(AppointInfoHeroSelItemCtrl _1)
+	private void EventOnHeroSelItemClick(AppointInfoHeroSelItemCtrl p1)
 	{
-		if (_1.StaticActor != null)
+		if (p1.StaticActor != null)
 		{
-			StaticActor staticActor = _1.StaticActor;
+			StaticActor staticActor = p1.StaticActor;
 			if (m_selActors.Contains(staticActor))
 			{
 				m_selActors.Remove(staticActor);
@@ -424,21 +424,21 @@ public class AppointInfoUIController : UIControllerBase
 	private void ShowDropReward()
 	{
 		m_rewardIconCtrls.Deactive();
-		List<BagItem>  = new List<BagItem>();
-		GetDropReward(ref );
-		for (int i = 0; i < .Count; i++)
+		List<BagItem> p = new List<BagItem>();
+		GetDropReward(ref p);
+		for (int i = 0; i < p.Count; i++)
 		{
-			m_rewardIconCtrls.Allocate().SetItemInfo(.get_Item(i), _1: false);
+			m_rewardIconCtrls.Allocate().SetItemInfo(p.get_Item(i), p2: false);
 		}
 	}
 
-	private void GetDropReward(ref List<BagItem> _1)
+	private void GetDropReward(ref List<BagItem> p1)
 	{
-		_1.Clear();
+		p1.Clear();
 		int normalDropId = m_curAppointInfo.m_config.NormalDropId;
 		if (normalDropId != 0)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(normalDropId, out _1);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(normalDropId, out p1);
 			return;
 		}
 		RepeatedField<int> specialDropIdList = m_curAppointInfo.m_config.SpecialDropIdList;
@@ -454,15 +454,15 @@ public class AppointInfoUIController : UIControllerBase
 			List<int> list = new List<int>();
 			foreach (StaticActor selActor in m_selActors)
 			{
-				List<BagItem> _2 = new List<BagItem>();
+				List<BagItem> p2 = new List<BagItem>();
 				int spDropId = AppointUtils.GetSpDropId(selActor, configDataAppointDropInfo.PropertyType, configDataAppointDropInfo.DropInfoList);
-				CommonLogicUtil.ConvertDropIdToBagItemBase(spDropId, out _2);
+				CommonLogicUtil.ConvertDropIdToBagItemBase(spDropId, out p2);
 				if (num != 0 && num != spDropId && !flag)
 				{
 					flag = true;
-					foreach (BagItem item in _2)
+					foreach (BagItem item in p2)
 					{
-						BagItem bagItem = _1.Find((BagItem bagItem2) => bagItem2.m_itemId == item.m_itemId);
+						BagItem bagItem = p1.Find((BagItem bagItem2) => bagItem2.m_itemId == item.m_itemId);
 						if (bagItem != null)
 						{
 							list.Add(bagItem.m_itemId);
@@ -470,12 +470,12 @@ public class AppointInfoUIController : UIControllerBase
 					}
 				}
 				num = spDropId;
-				_1.AddRange(_2);
+				p1.AddRange(p2);
 			}
-			_1 = BagItemHelper._0024MLB(_1);
+			p1 = BagItemHelper._0024vmB(p1);
 			if (flag)
 			{
-				foreach (BagItem item2 in _1)
+				foreach (BagItem item2 in p1)
 				{
 					if (!list.Contains(item2.m_itemId))
 					{
@@ -486,19 +486,19 @@ public class AppointInfoUIController : UIControllerBase
 		}
 		else
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataAppointDropInfo.DropIdShow, out _1);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataAppointDropInfo.DropIdShow, out p1);
 		}
-		foreach (BagItem item3 in _1)
+		foreach (BagItem item3 in p1)
 		{
 			item3.m_count = ((item3.m_count <= -1) ? (-1) : item3.m_count);
 		}
-		_1.Sort(BagUtilty.BagItemRareCompare2);
+		p1.Sort(BagUtilty.BagItemRareCompare2);
 	}
 
 	private void ShowCost()
 	{
 		m_roundText.text = m_round.ToString();
-		string text = UIUtility.TimeSpanToStringHMS(TimeSpan.FromSeconds(GameStaticVar.gamePlayer._0024wgD(m_curAppointInfo.m_config.ID) * m_round));
+		string text = UIUtility.TimeSpanToStringHMS(TimeSpan.FromSeconds(GameStaticVar.gamePlayer._0024yhD(m_curAppointInfo.m_config.ID) * m_round));
 		m_timeText.text = text;
 		int num = m_curAppointInfo.m_energyCost * m_round;
 		m_costEnergyText.text = (m_curAppointInfo.m_energyCost * m_round).ToString();
@@ -506,18 +506,18 @@ public class AppointInfoUIController : UIControllerBase
 		m_selCharIds.Clear();
 		foreach (StaticActor selActor in m_selActors)
 		{
-			m_selCharIds.Add(selActor._0024MIC());
+			m_selCharIds.Add(selActor._0024IJC());
 		}
-		int  = 0;
-		bool flag = GameStaticVar.gamePlayer._0024RgD(m_curAppointInfo.m_config.ID, m_round, m_selCharIds, out );
+		int p = 0;
+		bool flag = GameStaticVar.gamePlayer._0024ThD(m_curAppointInfo.m_config.ID, m_round, m_selCharIds, out p);
 		if (component != null)
 		{
 			component.SetToUIStateExtra(flag ? "Normal" : "Grey");
 		}
-		int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num2);
-		int num3 = GameStaticVar.gamePlayer._0024btd() * configDataItemInfo.FunParams.get_Item(0);
-		bool flag2 = GameStaticVar.gamePlayer._0024YiD() + num3 >= num;
+		int p2 = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_EngeryFishItemId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
+		int num2 = GameStaticVar.gamePlayer._0024dud() * configDataItemInfo.FunParams.get_Item(0);
+		bool flag2 = GameStaticVar.gamePlayer._0024AJD() + num2 >= num;
 		m_costEnergyText.color = (flag2 ? colBrown : Color.red);
 	}
 
@@ -528,12 +528,12 @@ public class AppointInfoUIController : UIControllerBase
 			ToggleStateBtnUIController toggleStateBtnUIController = m_toggleCtrls.get_Item(i);
 			if (i < m_infos.Count)
 			{
-				toggleStateBtnUIController.SetActiveSafely(_1: true);
-				toggleStateBtnUIController._0024xSb(m_infos.get_Item(i));
+				toggleStateBtnUIController.SetActiveSafely(p2: true);
+				toggleStateBtnUIController._0024ETb(m_infos.get_Item(i));
 				SetToggleText(toggleStateBtnUIController.gameObject, m_infos.get_Item(i).m_config.Level);
 				if (m_infos.get_Item(i).m_isOpen || m_infos.get_Item(i).Equals(m_curAppointInfo))
 				{
-					toggleStateBtnUIController._0024wSb(m_curAppointInfo.m_config.ID == m_infos.get_Item(i).m_config.ID);
+					toggleStateBtnUIController._0024DTb(m_curAppointInfo.m_config.ID == m_infos.get_Item(i).m_config.ID);
 				}
 				else
 				{
@@ -542,44 +542,44 @@ public class AppointInfoUIController : UIControllerBase
 			}
 			else
 			{
-				toggleStateBtnUIController.SetActiveSafely(_1: false);
-				toggleStateBtnUIController._0024xSb(0);
+				toggleStateBtnUIController.SetActiveSafely(p2: false);
+				toggleStateBtnUIController._0024ETb(0);
 			}
 		}
 	}
 
-	private void SetToggleGreyState(ToggleStateBtnUIController _1)
+	private void SetToggleGreyState(ToggleStateBtnUIController p1)
 	{
-		CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
+		CommonUIStateController component = p1.GetComponent<CommonUIStateController>();
 		if (component != null)
 		{
 			component.SetToUIStateExtra("Unselected");
 		}
 	}
 
-	private void SetToggleText(GameObject _1, int _1)
+	private void SetToggleText(GameObject p1, int p2)
 	{
-		string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip), _1);
-		Text text2 = UIUtility.FindChildComponent<Text>(_1, "Select/Text");
+		string text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelTip), p2);
+		Text text2 = UIUtility.FindChildComponent<Text>(p1, "Select/Text");
 		if ((bool)text2)
 		{
 			text2.text = text;
 		}
-		Text text3 = UIUtility.FindChildComponent<Text>(_1, "Grey/TextGrey");
+		Text text3 = UIUtility.FindChildComponent<Text>(p1, "Grey/TextGrey");
 		if ((bool)text3)
 		{
 			text3.text = text;
 		}
-		Text text4 = UIUtility.FindChildComponent<Text>(_1, "Unselect/TextGrey");
+		Text text4 = UIUtility.FindChildComponent<Text>(p1, "Unselect/TextGrey");
 		if ((bool)text4)
 		{
 			text4.text = text;
 		}
 	}
 
-	private void ActionOnModeChanged(ToggleStateBtnUIController _1)
+	private void ActionOnModeChanged(ToggleStateBtnUIController p1)
 	{
-		AppointUnitInfo appointUnitInfo = _1._0024XSb() as AppointUnitInfo;
+		AppointUnitInfo appointUnitInfo = p1._0024fTb() as AppointUnitInfo;
 		if (!appointUnitInfo.m_isOpen)
 		{
 			UpdateToggle();
@@ -620,30 +620,30 @@ public class AppointInfoUIController : UIControllerBase
 		m_heroScrollRect.normalizedPosition = Vector2.one;
 	}
 
-	private void OnProSelectionChanged(ToggleStateBtnUIController _1)
+	private void OnProSelectionChanged(ToggleStateBtnUIController p1)
 	{
-		m_sortCareerType = (CareerType)_1._0024XSb();
+		m_sortCareerType = (CareerType)p1._0024fTb();
 		m_sort = true;
 		UpdateToggleSort();
 	}
 
-	private void OnActSignSelectionChanged(ToggleStateBtnUIController _1)
+	private void OnActSignSelectionChanged(ToggleStateBtnUIController p1)
 	{
-		m_sortActorSign = (ActorSign)_1._0024XSb();
+		m_sortActorSign = (ActorSign)p1._0024fTb();
 		m_sort = true;
 		UpdateToggleSort();
 	}
 
-	private void OnInnerSelectionChanged(ToggleStateBtnUIController _1)
+	private void OnInnerSelectionChanged(ToggleStateBtnUIController p1)
 	{
-		m_sortPowerType = (InnerPowerType)_1._0024XSb();
+		m_sortPowerType = (InnerPowerType)p1._0024fTb();
 		m_sort = true;
 		UpdateToggleSort();
 	}
 
-	private void OnGenderSelectionChanged(ToggleStateBtnUIController _1)
+	private void OnGenderSelectionChanged(ToggleStateBtnUIController p1)
 	{
-		m_sortGenderType = (ActorGender)_1._0024XSb();
+		m_sortGenderType = (ActorGender)p1._0024fTb();
 		m_sort = true;
 		UpdateToggleSort();
 	}
@@ -658,11 +658,11 @@ public class AppointInfoUIController : UIControllerBase
 
 	private void UpdateHeroList()
 	{
-		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024QmD();
+		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024SnD();
 		m_actors.Clear();
 		foreach (IStaticActor item in enumerable)
 		{
-			if (m_curAppointInfo.m_config.HeroRarity.Contains((int)item._0024EFC()))
+			if (m_curAppointInfo.m_config.HeroRarity.Contains((int)item._0024aGC()))
 			{
 				m_actors.Add(item as StaticActor);
 			}
@@ -696,7 +696,7 @@ public class AppointInfoUIController : UIControllerBase
 	private void UpdateSortGroup()
 	{
 		HideSortPanel();
-		m_subscribeButton.SetActiveSafely(_1: true);
+		m_subscribeButton.SetActiveSafely(p2: true);
 	}
 
 	private void OnShowSortGroup()
@@ -715,7 +715,7 @@ public class AppointInfoUIController : UIControllerBase
 	{
 		if (SortType == AppointActorPropertyType.AppointActorPropertyType_Career)
 		{
-			m_sortGroup1.SetActiveSafely(_1: true);
+			m_sortGroup1.SetActiveSafely(p2: true);
 			CareerType[] array = new CareerType[8]
 			{
 				CareerType.CareerType_Guard,
@@ -730,14 +730,14 @@ public class AppointInfoUIController : UIControllerBase
 			for (int i = 0; i < m_proToggleCtrls.Count; i++)
 			{
 				ToggleStateBtnUIController toggleStateBtnUIController = m_proToggleCtrls.get_Item(i);
-				toggleStateBtnUIController.SetActiveSafely(_1: true);
-				toggleStateBtnUIController._0024xSb(array[i]);
-				toggleStateBtnUIController._0024wSb(array[i] == m_sortCareerType && m_sort);
+				toggleStateBtnUIController.SetActiveSafely(p2: true);
+				toggleStateBtnUIController._0024ETb(array[i]);
+				toggleStateBtnUIController._0024DTb(array[i] == m_sortCareerType && m_sort);
 			}
 		}
 		else if (SortType == AppointActorPropertyType.AppointActorPropertyType_Sign)
 		{
-			m_sortGroup2.SetActiveSafely(_1: true);
+			m_sortGroup2.SetActiveSafely(p2: true);
 			ActorSign[] array2 = new ActorSign[6]
 			{
 				ActorSign.ActorSign_Fire,
@@ -750,14 +750,14 @@ public class AppointInfoUIController : UIControllerBase
 			for (int j = 0; j < m_signToggleCtrls.Count; j++)
 			{
 				ToggleStateBtnUIController toggleStateBtnUIController2 = m_signToggleCtrls.get_Item(j);
-				toggleStateBtnUIController2.SetActiveSafely(_1: true);
-				toggleStateBtnUIController2._0024xSb(array2[j]);
-				toggleStateBtnUIController2._0024wSb(array2[j] == m_sortActorSign);
+				toggleStateBtnUIController2.SetActiveSafely(p2: true);
+				toggleStateBtnUIController2._0024ETb(array2[j]);
+				toggleStateBtnUIController2._0024DTb(array2[j] == m_sortActorSign);
 			}
 		}
 		else if (SortType == AppointActorPropertyType.AppointActorPropertyType_InnerPowerType)
 		{
-			m_sortGroup3.SetActiveSafely(_1: true);
+			m_sortGroup3.SetActiveSafely(p2: true);
 			InnerPowerType[] array3 = new InnerPowerType[5]
 			{
 				InnerPowerType.InnerPowerType_Shen,
@@ -769,14 +769,14 @@ public class AppointInfoUIController : UIControllerBase
 			for (int k = 0; k < m_innerToggleCtrls.Count; k++)
 			{
 				ToggleStateBtnUIController toggleStateBtnUIController3 = m_innerToggleCtrls.get_Item(k);
-				toggleStateBtnUIController3.SetActiveSafely(_1: true);
-				toggleStateBtnUIController3._0024xSb(array3[k]);
-				toggleStateBtnUIController3._0024wSb(array3[k] == m_sortPowerType);
+				toggleStateBtnUIController3.SetActiveSafely(p2: true);
+				toggleStateBtnUIController3._0024ETb(array3[k]);
+				toggleStateBtnUIController3._0024DTb(array3[k] == m_sortPowerType);
 			}
 		}
 		else if (SortType == AppointActorPropertyType.AppointActorPropertyType_Gender)
 		{
-			m_sortGroup4.SetActiveSafely(_1: true);
+			m_sortGroup4.SetActiveSafely(p2: true);
 			ActorGender[] array4 = new ActorGender[2]
 			{
 				ActorGender.ActorGender_female,
@@ -785,9 +785,9 @@ public class AppointInfoUIController : UIControllerBase
 			for (int l = 0; l < m_genderToggleCtrls.Count; l++)
 			{
 				ToggleStateBtnUIController toggleStateBtnUIController4 = m_genderToggleCtrls.get_Item(l);
-				toggleStateBtnUIController4.SetActiveSafely(_1: true);
-				toggleStateBtnUIController4._0024xSb(array4[l]);
-				toggleStateBtnUIController4._0024wSb(array4[l] == m_sortGenderType);
+				toggleStateBtnUIController4.SetActiveSafely(p2: true);
+				toggleStateBtnUIController4._0024ETb(array4[l]);
+				toggleStateBtnUIController4._0024DTb(array4[l] == m_sortGenderType);
 			}
 		}
 	}
@@ -803,27 +803,27 @@ public class AppointInfoUIController : UIControllerBase
 
 	private void HideSortPanel()
 	{
-		m_sortGroup1.SetActiveSafely(_1: false);
-		m_sortGroup2.SetActiveSafely(_1: false);
-		m_sortGroup3.SetActiveSafely(_1: false);
-		m_sortGroup4.SetActiveSafely(_1: false);
+		m_sortGroup1.SetActiveSafely(p2: false);
+		m_sortGroup2.SetActiveSafely(p2: false);
+		m_sortGroup3.SetActiveSafely(p2: false);
+		m_sortGroup4.SetActiveSafely(p2: false);
 	}
 
-	private void AddToggleCtrls(GameObject _1, List<ToggleStateBtnUIController> _1, StateToggleGroup _1)
+	private void AddToggleCtrls(GameObject p1, List<ToggleStateBtnUIController> p2, StateToggleGroup p3)
 	{
-		for (int i = 0; i < _1.transform.childCount; i++)
+		for (int i = 0; i < p1.transform.childCount; i++)
 		{
-			ToggleStateBtnUIController orAddComponent = _1.transform.GetChild(i).gameObject.GetOrAddComponent<ToggleStateBtnUIController>();
-			_1._0024USb(orAddComponent);
-			_1.Add(orAddComponent);
+			ToggleStateBtnUIController orAddComponent = p1.transform.GetChild(i).gameObject.GetOrAddComponent<ToggleStateBtnUIController>();
+			p3._0024cTb(orAddComponent);
+			p2.Add(orAddComponent);
 		}
 	}
 
-	private bool IsNotSupportActor(StaticActor _1)
+	private bool IsNotSupportActor(StaticActor p1)
 	{
 		if (m_curAppointInfo.m_config.AppointType == AppointType.AppointType_Weapon)
 		{
-			return GodDemonUIUtil.IsGodDemon(_1._0024cFC());
+			return GodDemonUIUtil.IsGodDemon(p1._0024XgC());
 		}
 		return false;
 	}

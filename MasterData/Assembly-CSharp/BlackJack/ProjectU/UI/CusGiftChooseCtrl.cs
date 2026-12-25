@@ -25,29 +25,29 @@ public class CusGiftChooseCtrl : UIControllerBase
 		m_Items.Create(m_itemRoot, m_itemRoot.transform, m_itemPrerab, 5);
 	}
 
-	public void ShowItems(List<ItemInfo> _1, int _1)
+	public void ShowItems(List<ItemInfo> p1, int p2)
 	{
 		m_Items.ClearItem();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
 			CusGiftChooseItemCtrl cusGiftChooseItemCtrl = m_Items.CreateItem();
-			cusGiftChooseItemCtrl.ShowItem(_1.get_Item(i).ItemType, _1.get_Item(i).ItemId, _1.get_Item(i).Count, OnItemClick);
-			cusGiftChooseItemCtrl.SetSelect(_1 == i);
+			cusGiftChooseItemCtrl.ShowItem(p1.get_Item(i).ItemType, p1.get_Item(i).ItemId, p1.get_Item(i).Count, OnItemClick);
+			cusGiftChooseItemCtrl.SetSelect(p2 == i);
 		}
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
 		for (int i = 0; i < m_Items.m_ItemList.Count; i++)
 		{
-			if (_1 == m_Items.m_ItemList.get_Item(i).mItemCtrl)
+			if (p1 == m_Items.m_ItemList.get_Item(i).mItemCtrl)
 			{
-				m_Items.m_ItemList.get_Item(i).SetSelect(_1: true);
+				m_Items.m_ItemList.get_Item(i).SetSelect(p1: true);
 				OnSelItem(i);
 			}
 			else
 			{
-				m_Items.m_ItemList.get_Item(i).SetSelect(_1: false);
+				m_Items.m_ItemList.get_Item(i).SetSelect(p1: false);
 			}
 		}
 	}

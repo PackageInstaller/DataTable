@@ -29,18 +29,18 @@ public class FishGameProgressBar : UIControllerBase
 	[AutoBind("./Fill", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_progressBar;
 
-	public void Init(ConfigDataFishInfo _1)
+	public void Init(ConfigDataFishInfo p1)
 	{
 		m_curVal = 30f;
-		m_speed = (float)_1.ProgessSpeed / 10f;
-		m_minusSpeed = (float)_1.OriginMinus / 10f;
+		m_speed = (float)p1.ProgessSpeed / 10f;
+		m_minusSpeed = (float)p1.OriginMinus / 10f;
 		m_isStart = false;
 		UpdatePercent();
 	}
 
-	public void SetIsAdd(bool _1)
+	public void SetIsAdd(bool p1)
 	{
-		m_isAdd = _1;
+		m_isAdd = p1;
 	}
 
 	public void StartGame()
@@ -60,18 +60,18 @@ public class FishGameProgressBar : UIControllerBase
 		m_progressBar.fillAmount = fillAmount;
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
-		OnTick(_1);
+		OnTick(p1);
 	}
 
-	protected void OnTick(float _1)
+	protected void OnTick(float p1)
 	{
 		if (!m_isStart)
 		{
 			return;
 		}
-		float num = (m_isAdd ? (m_speed * _1) : ((0f - m_minusSpeed) * _1));
+		float num = (m_isAdd ? (m_speed * p1) : ((0f - m_minusSpeed) * p1));
 		m_curVal += num;
 		if (m_curVal >= m_maxVal)
 		{

@@ -71,12 +71,12 @@ public class BotGameAssistCharacterInfoUIController : UIControllerBase
 		m_heroDetailCtrl = CreateHeroDetail(m_heroDetailRoot);
 		GameObjectUtility.AddControllerToGameObject<BotGameBetListBadgeSimpleItemUIController>(m_badgeItem);
 		m_badgeItemPool.Setup(m_badgeItem, m_badgeRoot);
-		m_badgeItem.SetActiveSafely(_1: false);
+		m_badgeItem.SetActiveSafely(p2: false);
 	}
 
-	private CharacterSingleDetailUIController CreateHeroDetail(Transform _1)
+	private CharacterSingleDetailUIController CreateHeroDetail(Transform p1)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/RankHeroDetailUIPrefab.prefab"), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/RankHeroDetailUIPrefab.prefab"), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		CharacterSingleDetailUIController characterSingleDetailUIController = GameObjectUtility.AddControllerToGameObject<CharacterSingleDetailUIController>(gameObject);
@@ -85,35 +85,35 @@ public class BotGameAssistCharacterInfoUIController : UIControllerBase
 		{
 			componentsInChildren[i].activeOnPlay = false;
 		}
-		characterSingleDetailUIController.m_blackBGButton.SetActiveSafely(_1: false);
+		characterSingleDetailUIController.m_blackBGButton.SetActiveSafely(p2: false);
 		return characterSingleDetailUIController;
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 		if (m_heroDetailCtrl != null)
 		{
-			commonUIStateEffectProcess.AddChild(_1 ? m_heroDetailCtrl.CreateShowPanelState(_1: false) : m_heroDetailCtrl.CreateClosePanelState());
+			commonUIStateEffectProcess.AddChild(p1 ? m_heroDetailCtrl.CreateShowPanelState(p1: false) : m_heroDetailCtrl.CreateClosePanelState());
 		}
 		return commonUIStateEffectProcess;
 	}
 
-	public void UpdatePanel(int _1, BotGameAssistUserInfo _1, CharSimpleInfo _1)
+	public void UpdatePanel(int p1, BotGameAssistUserInfo p2, CharSimpleInfo p3)
 	{
-		UpdateUserInfo(_1, _1);
-		if (_1 != null)
+		UpdateUserInfo(p1, p2);
+		if (p3 != null)
 		{
-			m_heroDetailCtrl.UpdateView(_1, _1.UserInfoRT.CharacterShowSwitchState, _1: false);
+			m_heroDetailCtrl.UpdateView(p3, p2.UserInfoRT.CharacterShowSwitchState, p3: false);
 		}
 	}
 
-	private void UpdateUserInfo(int _1, BotGameAssistUserInfo _1)
+	private void UpdateUserInfo(int p1, BotGameAssistUserInfo p2)
 	{
-		m_userInfo = _1;
+		m_userInfo = p2;
 		UserSummary userInfoRT = m_userInfo.UserInfoRT;
 		BotGameDisplayInfo displayInfo = m_userInfo.DisplayInfo;
-		UIUtility.SetPlayerHead(userInfoRT, m_charImage, m_rarityImage, m_frameImage, _1: false);
+		UIUtility.SetPlayerHead(userInfoRT, m_charImage, m_rarityImage, m_frameImage, p5: false);
 		m_nameText.text = userInfoRT.Name;
 		UIUtility.SetPlayerNameplate(m_nameTagDummy, userInfoRT.EquipTitleId);
 		m_levelText.SetTextSafely(userInfoRT.Level);
@@ -140,26 +140,26 @@ public class BotGameAssistCharacterInfoUIController : UIControllerBase
 			}
 		}
 		m_userStateCtrl.SetToUIStateExtra((num > 0) ? "Normal" : "None");
-		if (GMManager.Instance != null && GMManager.Instance._0024dob())
+		if (GMManager.Instance != null && GMManager.Instance._0024jOb())
 		{
 			BotGameBetListItemUIController.ShowJoinModeInfoToLog(m_userInfo.Rank - 1, userInfoRT, displayInfo);
 		}
-		m_seasonText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSeasonNumber), UIUtility.GetChineseNumbers(_1)));
+		m_seasonText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaSeasonNumber), UIUtility.GetChineseNumbers(p1)));
 		CommonUIStateController userRankStateCtrl = m_userRankStateCtrl;
-		string text;
+		string p3;
 		if (m_userInfo.Rank == 1)
 		{
-			text = "one";
+			p3 = "one";
 		}
 		else if (m_userInfo.Rank == 2)
 		{
-			text = "two";
+			p3 = "two";
 		}
 		else
 		{
-			text = ((m_userInfo.Rank == 3) ? "three" : "Num");
+			p3 = ((m_userInfo.Rank == 3) ? "three" : "Num");
 		}
-		userRankStateCtrl.SetToUIStateExtra(text);
+		userRankStateCtrl.SetToUIStateExtra(p3);
 		m_rankText.SetTextSafely(m_userInfo.Rank);
 	}
 }

@@ -106,16 +106,16 @@ public sealed class HotSpringDataSectionNtf : IMessage<HotSpringDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public HotSpringDataSectionNtf(HotSpringDataSectionNtf _1)
+	public HotSpringDataSectionNtf(HotSpringDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		LevelScores_ = _1.LevelScores_.Clone();
-		RoleInfos_ = _1.RoleInfos_.Clone();
-		StartLevelId_ = _1.StartLevelId_;
-		StartRandomSeed_ = _1.StartRandomSeed_;
-		RandomRoles_ = _1.RandomRoles_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		LevelScores_ = p1.LevelScores_.Clone();
+		RoleInfos_ = p1.RoleInfos_.Clone();
+		StartLevelId_ = p1.StartLevelId_;
+		StartRandomSeed_ = p1.StartRandomSeed_;
+		RandomRoles_ = p1.RandomRoles_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,47 +125,47 @@ public sealed class HotSpringDataSectionNtf : IMessage<HotSpringDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as HotSpringDataSectionNtf);
+		return Equals(p1 as HotSpringDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(HotSpringDataSectionNtf _1)
+	public bool Equals(HotSpringDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!LevelScores.Equals(_1.LevelScores))
+		if (!LevelScores.Equals(p1.LevelScores))
 		{
 			return false;
 		}
-		if (!RoleInfos_.Equals(_1.RoleInfos_))
+		if (!RoleInfos_.Equals(p1.RoleInfos_))
 		{
 			return false;
 		}
-		if (StartLevelId != _1.StartLevelId)
+		if (StartLevelId != p1.StartLevelId)
 		{
 			return false;
 		}
-		if (StartRandomSeed != _1.StartRandomSeed)
+		if (StartRandomSeed != p1.StartRandomSeed)
 		{
 			return false;
 		}
-		if (!RandomRoles_.Equals(_1.RandomRoles_))
+		if (!RandomRoles_.Equals(p1.RandomRoles_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,29 +201,29 @@ public sealed class HotSpringDataSectionNtf : IMessage<HotSpringDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		LevelScores_.WriteTo(_1, _map_LevelScores_codec);
-		RoleInfos_.WriteTo(_1, _repeated_RoleInfos_codec);
+		LevelScores_.WriteTo(p1, _map_LevelScores_codec);
+		RoleInfos_.WriteTo(p1, _repeated_RoleInfos_codec);
 		if (StartLevelId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StartLevelId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StartLevelId);
 		}
 		if (StartRandomSeed != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(StartRandomSeed);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(StartRandomSeed);
 		}
-		RandomRoles_.WriteTo(_1, _repeated_RandomRoles_codec);
+		RandomRoles_.WriteTo(p1, _repeated_RandomRoles_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -254,58 +254,58 @@ public sealed class HotSpringDataSectionNtf : IMessage<HotSpringDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(HotSpringDataSectionNtf _1)
+	public void MergeFrom(HotSpringDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			LevelScores_.Add(_1.LevelScores_);
-			RoleInfos_.Add(_1.RoleInfos_);
-			if (_1.StartLevelId != 0)
+			LevelScores_.Add(p1.LevelScores_);
+			RoleInfos_.Add(p1.RoleInfos_);
+			if (p1.StartLevelId != 0)
 			{
-				StartLevelId = _1.StartLevelId;
+				StartLevelId = p1.StartLevelId;
 			}
-			if (_1.StartRandomSeed != 0)
+			if (p1.StartRandomSeed != 0)
 			{
-				StartRandomSeed = _1.StartRandomSeed;
+				StartRandomSeed = p1.StartRandomSeed;
 			}
-			RandomRoles_.Add(_1.RandomRoles_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			RandomRoles_.Add(p1.RandomRoles_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				LevelScores_.AddEntriesFrom(_1, _map_LevelScores_codec);
+				LevelScores_.AddEntriesFrom(p1, _map_LevelScores_codec);
 				break;
 			case 26u:
-				RoleInfos_.AddEntriesFrom(_1, _repeated_RoleInfos_codec);
+				RoleInfos_.AddEntriesFrom(p1, _repeated_RoleInfos_codec);
 				break;
 			case 32u:
-				StartLevelId = _1.ReadInt32();
+				StartLevelId = p1.ReadInt32();
 				break;
 			case 40u:
-				StartRandomSeed = _1.ReadInt32();
+				StartRandomSeed = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
-				RandomRoles_.AddEntriesFrom(_1, _repeated_RandomRoles_codec);
+				RandomRoles_.AddEntriesFrom(p1, _repeated_RandomRoles_codec);
 				break;
 			}
 		}

@@ -129,16 +129,16 @@ public sealed class ProBattleStatWithCondForActorInfo : IMessage<ProBattleStatWi
 	}
 
 	[DebuggerNonUserCode]
-	public ProBattleStatWithCondForActorInfo(ProBattleStatWithCondForActorInfo _1)
+	public ProBattleStatWithCondForActorInfo(ProBattleStatWithCondForActorInfo p1)
 		: this()
 	{
-		CondId_ = _1.CondId_;
-		CharacterId_ = _1.CharacterId_;
-		ActorId_ = _1.ActorId_;
-		Turn_ = _1.Turn_;
-		Location_ = _1.Location_;
-		FacilitieState_ = _1.FacilitieState_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CondId_ = p1.CondId_;
+		CharacterId_ = p1.CharacterId_;
+		ActorId_ = p1.ActorId_;
+		Turn_ = p1.Turn_;
+		Location_ = p1.Location_;
+		FacilitieState_ = p1.FacilitieState_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ProBattleStatWithCondForActorInfo : IMessage<ProBattleStatWi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBattleStatWithCondForActorInfo);
+		return Equals(p1 as ProBattleStatWithCondForActorInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBattleStatWithCondForActorInfo _1)
+	public bool Equals(ProBattleStatWithCondForActorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CondId != _1.CondId)
+		if (CondId != p1.CondId)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (ActorId != _1.ActorId)
+		if (ActorId != p1.ActorId)
 		{
 			return false;
 		}
-		if (Turn != _1.Turn)
+		if (Turn != p1.Turn)
 		{
 			return false;
 		}
-		if (Location != _1.Location)
+		if (Location != p1.Location)
 		{
 			return false;
 		}
-		if (FacilitieState != _1.FacilitieState)
+		if (FacilitieState != p1.FacilitieState)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ProBattleStatWithCondForActorInfo : IMessage<ProBattleStatWi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CondId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CondId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CondId);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CharacterId);
 		}
 		if (ActorId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActorId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActorId);
 		}
 		if (Turn != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Turn);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Turn);
 		}
 		if (Location != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Location);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Location);
 		}
 		if (FacilitieState != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FacilitieState);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FacilitieState);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ProBattleStatWithCondForActorInfo : IMessage<ProBattleStatWi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBattleStatWithCondForActorInfo _1)
+	public void MergeFrom(ProBattleStatWithCondForActorInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CondId != 0)
+			if (p1.CondId != 0)
 			{
-				CondId = _1.CondId;
+				CondId = p1.CondId;
 			}
-			if (_1.CharacterId != 0)
+			if (p1.CharacterId != 0)
 			{
-				CharacterId = _1.CharacterId;
+				CharacterId = p1.CharacterId;
 			}
-			if (_1.ActorId != 0)
+			if (p1.ActorId != 0)
 			{
-				ActorId = _1.ActorId;
+				ActorId = p1.ActorId;
 			}
-			if (_1.Turn != 0)
+			if (p1.Turn != 0)
 			{
-				Turn = _1.Turn;
+				Turn = p1.Turn;
 			}
-			if (_1.Location != 0)
+			if (p1.Location != 0)
 			{
-				Location = _1.Location;
+				Location = p1.Location;
 			}
-			if (_1.FacilitieState != 0)
+			if (p1.FacilitieState != 0)
 			{
-				FacilitieState = _1.FacilitieState;
+				FacilitieState = p1.FacilitieState;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CondId = _1.ReadInt32();
+				CondId = p1.ReadInt32();
 				break;
 			case 16u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 24u:
-				ActorId = _1.ReadInt32();
+				ActorId = p1.ReadInt32();
 				break;
 			case 32u:
-				Turn = _1.ReadInt32();
+				Turn = p1.ReadInt32();
 				break;
 			case 40u:
-				Location = _1.ReadInt32();
+				Location = p1.ReadInt32();
 				break;
 			case 48u:
-				FacilitieState = _1.ReadInt32();
+				FacilitieState = p1.ReadInt32();
 				break;
 			}
 		}

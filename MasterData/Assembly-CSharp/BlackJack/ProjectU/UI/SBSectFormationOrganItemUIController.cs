@@ -49,43 +49,43 @@ public class SBSectFormationOrganItemUIController : ScrollItemBaseUIController, 
 
 	public event Action<SBSectFormationOrganItemUIController, Vector2> EventOnDragEnd;
 
-	public void SetParentScrollRect(LoopScrollRect _1)
+	public void SetParentScrollRect(LoopScrollRect p1)
 	{
-		m_parentScrollRect = _1;
+		m_parentScrollRect = p1;
 	}
 
-	public void UpdateView(int _1, int _1, int _1)
+	public void UpdateView(int p1, int p2, int p3)
 	{
-		ConfigDataSelfBuildSectOrganInfo configDataSelfBuildSectOrganInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(_1);
-		UpdateView(configDataSelfBuildSectOrganInfo, _1, _1);
+		ConfigDataSelfBuildSectOrganInfo configDataSelfBuildSectOrganInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(p1);
+		UpdateView(configDataSelfBuildSectOrganInfo, p2, p3);
 	}
 
-	public void UpdateView(ConfigDataSelfBuildSectOrganInfo _1, int _1, int _1)
+	public void UpdateView(ConfigDataSelfBuildSectOrganInfo p1, int p2, int p3)
 	{
-		OrganInfo = _1;
-		UsedCount = _1;
-		TotalCount = _1;
-		int organLevel = SBSectMechanismUIUtil.GetOrganLevel(_1.ID);
-		m_costText.text = _1.Cost.ToString();
+		OrganInfo = p1;
+		UsedCount = p2;
+		TotalCount = p3;
+		int organLevel = SBSectMechanismUIUtil.GetOrganLevel(p1.ID);
+		m_costText.text = p1.Cost.ToString();
 		m_levelText.text = organLevel.ToString();
 		m_countText.text = (TotalCount - UsedCount).ToString();
 		m_stateCtrl.SetToUIStateExtra((!IsCanSelect) ? "Gray" : "Normal");
-		LevelInfo = SBSectMechanismUIUtil.GetOrganLevelConfig(_1.ID, organLevel);
+		LevelInfo = SBSectMechanismUIUtil.GetOrganLevelConfig(p1.ID, organLevel);
 		if (LevelInfo != null)
 		{
 			m_iconImage.SetSpriteSafely(AssetUtility.GetSprite(LevelInfo.Icon));
 		}
 	}
 
-	public void SetStateOnDrag(bool _1)
+	public void SetStateOnDrag(bool p1)
 	{
-		m_countText.text = (TotalCount - UsedCount - (_1 ? 1 : 0)).ToString();
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Gray" : "Normal");
+		m_countText.text = (TotalCount - UsedCount - (p1 ? 1 : 0)).ToString();
+		m_stateCtrl.SetToUIStateExtra(p1 ? "Gray" : "Normal");
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
-		if (EventOnDragBegin != null && IsCanSelect && (m_parentScrollRect == null || Vector2.Angle(Vector2.up, _1.position - _1.pressPosition) < 60f))
+		if (EventOnDragBegin != null && IsCanSelect && (m_parentScrollRect == null || Vector2.Angle(Vector2.up, p1.position - p1.pressPosition) < 60f))
 		{
 			m_isDraggingSelf = true;
 			EventOnDragBegin(this);
@@ -94,37 +94,37 @@ public class SBSectFormationOrganItemUIController : ScrollItemBaseUIController, 
 		m_isDraggingSelf = false;
 		if (m_parentScrollRect != null)
 		{
-			m_parentScrollRect.OnBeginDrag(_1);
+			m_parentScrollRect.OnBeginDrag(p1);
 		}
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 		if (m_isDraggingSelf)
 		{
 			if (EventOnDrag != null && IsCanSelect)
 			{
-				EventOnDrag(this, _1.position);
+				EventOnDrag(this, p1.position);
 			}
 		}
 		else if (m_parentScrollRect != null)
 		{
-			m_parentScrollRect.OnDrag(_1);
+			m_parentScrollRect.OnDrag(p1);
 		}
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		if (m_isDraggingSelf)
 		{
 			if (EventOnDragEnd != null && IsCanSelect)
 			{
-				EventOnDragEnd(this, _1.position);
+				EventOnDragEnd(this, p1.position);
 			}
 		}
 		else if (m_parentScrollRect != null)
 		{
-			m_parentScrollRect.OnEndDrag(_1);
+			m_parentScrollRect.OnEndDrag(p1);
 		}
 	}
 }

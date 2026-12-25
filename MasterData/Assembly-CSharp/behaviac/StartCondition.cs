@@ -21,21 +21,21 @@ public class StartCondition : Precondition
 		}
 	}
 
-	public override void _0024rYc(Agent _1, Effector.EPhase _1)
+	public override void _0024mZc(Agent p1, Effector.EPhase p2)
 	{
 		for (int i = 0; i < m_effectors.Count; i++)
 		{
-			m_effectors.get_Item(i)._0024hd(_1);
+			m_effectors.get_Item(i)._0024hd(p1);
 		}
 	}
 
-	public override bool _0024NYc(Agent _1, BehaviorTask _1)
+	public override bool _0024IZc(Agent p1, BehaviorTask p2)
 	{
-		if (!(_1._0024rD() is StartCondition))
+		if (!(p2._0024rD() is StartCondition))
 		{
 			return false;
 		}
-		return base._0024NYc(_1, _1);
+		return base._0024IZc(p1, p2);
 	}
 
 	public int _0024Te()
@@ -43,26 +43,26 @@ public class StartCondition : Precondition
 		return m_targetId;
 	}
 
-	protected override BehaviorTask _0024MYc()
+	protected override BehaviorTask _0024HZc()
 	{
 		return null;
 	}
 
-	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
+	protected override void _0024gZc(int p1, string p2, List<property_t> p3)
 	{
 		if (m_loadAttachment)
 		{
 			Effector.EffectorConfig effectorConfig = new Effector.EffectorConfig();
-			if (effectorConfig._0024nYc(_1))
+			if (effectorConfig._0024iZc(p3))
 			{
 				m_effectors.Add(effectorConfig);
 			}
 			return;
 		}
-		base._0024lYc(_1, _1, _1);
-		for (int i = 0; i < _1.Count; i++)
+		base._0024gZc(p1, p2, p3);
+		for (int i = 0; i < p3.Count; i++)
 		{
-			property_t property_t2 = _1.get_Item(i);
+			property_t property_t2 = p3.get_Item(i);
 			if (property_t2.name == "TargetFSMNodeId")
 			{
 				m_targetId = Convert.ToInt32(property_t2.value);

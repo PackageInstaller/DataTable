@@ -55,28 +55,28 @@ public class CaveRaidActorListUIController : UIControllerBase
 
 	public void PlayShow()
 	{
-		this.SetActiveSafely(_1: true);
+		this.SetActiveSafely(p2: true);
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
 		if (gameObject.activeSelf)
 		{
-			this.SetActiveSafely(_1: false);
+			this.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		CaveRaidActorUIController caveRaidActorUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidActorUIController>(_1);
+		CaveRaidActorUIController caveRaidActorUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidActorUIController>(p2);
 		caveRaidActorUIController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(caveRaidActorUIController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnItemNeedFill));
 		caveRaidActorUIController.actionOnClicked = (Action<CaveRaidActorUIController>)Delegate.Combine(caveRaidActorUIController.actionOnClicked, new Action<CaveRaidActorUIController>(OnItemClicked));
 		caveRaidActorUIController.Init(caveRaidActorUIController);
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		CaveRaidActorUIController caveRaidActorUIController = _1 as CaveRaidActorUIController;
+		CaveRaidActorUIController caveRaidActorUIController = p1 as CaveRaidActorUIController;
 		int num = m_actorIdList.get_Item(caveRaidActorUIController.ItemIndex);
 		caveRaidActorUIController.UpdateView(num);
 		if (m_deadActorIdList.Contains(num))
@@ -93,11 +93,11 @@ public class CaveRaidActorListUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemClicked(CaveRaidActorUIController _1)
+	private void OnItemClicked(CaveRaidActorUIController p1)
 	{
 		if (actionOnActorItemClicked != null)
 		{
-			actionOnActorItemClicked(_1);
+			actionOnActorItemClicked(p1);
 		}
 	}
 
@@ -115,15 +115,15 @@ public class CaveRaidActorListUIController : UIControllerBase
 		m_doneActorIdList.Clear();
 		m_deadActorIdList.Clear();
 		m_actorIdList.Clear();
-		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024QmD())
+		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024SnD())
 		{
-			int num = item._0024MIC();
-			if (GameStaticVar.gamePlayer._0024kYD().Contains(num))
+			int num = item._0024IJC();
+			if (GameStaticVar.gamePlayer._0024mZD().Contains(num))
 			{
 				m_deadActorIdList.Add(num);
 				continue;
 			}
-			if (GameStaticVar.gamePlayer._0024lyd().ContainsKey(num))
+			if (GameStaticVar.gamePlayer._0024nzd().ContainsKey(num))
 			{
 				m_doneActorIdList.Add(num);
 			}
@@ -135,9 +135,9 @@ public class CaveRaidActorListUIController : UIControllerBase
 		m_actorIdList.AddRange(m_deadActorIdList);
 	}
 
-	private int SortByBattlePower(int _1, int _1)
+	private int SortByBattlePower(int p1, int p2)
 	{
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
-		return GameStaticVar.gamePlayer._0024qmD(_1)._0024dJC().CompareTo(staticActor._0024dJC());
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
+		return GameStaticVar.gamePlayer._0024snD(p2)._0024AKC().CompareTo(staticActor._0024AKC());
 	}
 }

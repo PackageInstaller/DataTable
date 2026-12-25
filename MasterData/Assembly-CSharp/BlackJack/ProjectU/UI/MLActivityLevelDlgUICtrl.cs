@@ -60,22 +60,22 @@ public class MLActivityLevelDlgUICtrl : UIControllerBase
 		Hide();
 	}
 
-	public void OnDlgEnd(int _1)
+	public void OnDlgEnd(int p1)
 	{
 		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(m_Setting.ActivityID, m_DlgCfg.ID);
 		unRealSeaDialogueFinishNetTask.EventOnUnrealSeaDlgRecRewardAck = OnGetRwdAck;
 		unRealSeaDialogueFinishNetTask.Start();
 	}
 
-	public void OnGetRwdAck(int _1, int _1, List<BagItem> _1)
+	public void OnGetRwdAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 		}
-		else if (_1.Count > 0)
+		else if (p3.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1, _1: false, OnDlgActionFinish);
+			ShowRewardUITask.StartUITask(p3, p2: false, OnDlgActionFinish);
 		}
 		else
 		{
@@ -90,15 +90,15 @@ public class MLActivityLevelDlgUICtrl : UIControllerBase
 		Hide();
 	}
 
-	public void Show(ConfigDataUnrealSeaInfo _1, ConfigDataUnrealSeaSetting _1)
+	public void Show(ConfigDataUnrealSeaInfo p1, ConfigDataUnrealSeaSetting p2)
 	{
 		m_uiState.SetToUIStateExtra("Show");
-		m_Cfg = _1;
-		m_Setting = _1;
+		m_Cfg = p1;
+		m_Setting = p2;
 		m_DlgCfg = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(m_Cfg.DialogSectionId);
-		m_txtTitle.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		m_txtContent.text = ConfigDataUtils._0024MGb(_1.ScenarioStrKey);
-		m_goRedMark.SetActiveSafely(!PlayerContext.GamePlayer._0024OzD(m_Cfg.ID));
+		m_txtTitle.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		m_txtContent.text = ConfigDataUtils._0024Shb(p1.ScenarioStrKey);
+		m_goRedMark.SetActiveSafely(!PlayerContext.GamePlayer._0024Qae(m_Cfg.ID));
 	}
 
 	public void Hide()

@@ -11,7 +11,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).Name)
+public sealed class CampDiaryUITask(string p1) : UITask(typeof(CampDiaryUITask).Name)
 {
 	private enum PipeLineStateMaskType
 	{
@@ -83,11 +83,11 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CampDiaryUITask StartUITask(UIIntent _1, DiaryUIMode _1 = DiaryUIMode.Chapter, Action _1 = null)
+	public static CampDiaryUITask StartUITask(UIIntent p1, DiaryUIMode p2 = DiaryUIMode.Chapter, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CampDiaryUITask).Name);
-		uIIntentReturnable.SetParam("DiaryUIMode", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is CampDiaryUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CampDiaryUITask).Name);
+		uIIntentReturnable.SetParam("DiaryUIMode", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is CampDiaryUITask result))
 		{
 			Debug.LogError("start CampDiaryUITask error! ");
 			return null;
@@ -95,9 +95,9 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
+		InitFromIntent(p1);
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
 		if (CampMapTask.IsActive)
 		{
@@ -107,7 +107,7 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -120,9 +120,9 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
+		InitFromIntent(p1);
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
 		if (CampMapTask.IsActive)
 		{
@@ -132,10 +132,10 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
 		if (CampMapTask.IsActive)
@@ -146,7 +146,7 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -166,19 +166,19 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		m_assets.Clear();
-		int num = m_playerContext.GamePlayer._0024ulD();
-		ConfigDataPlayerCampLevelInfo configDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerCampLevelInfo(num);
+		int p = m_playerContext.GamePlayer._0024wmD();
+		ConfigDataPlayerCampLevelInfo configDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerCampLevelInfo(p);
 		if (configDataPlayerCampLevelInfo != null)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataPlayerCampLevelInfo.Reward, out var );
-			UIUtility.CollectItemsSprite(, m_assets);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataPlayerCampLevelInfo.Reward, out var p2);
+			UIUtility.CollectItemsSprite(p2, m_assets);
 		}
 		if (m_curMode == DiaryUIMode.Memory)
 		{
-			int num2 = m_playerContext.GamePlayer._0024LDD();
+			int num = m_playerContext.GamePlayer._0024NED();
 			int count = ConfigDataLoader.Instance.GetAllConfigDataCampDiaryMemory().Values.Count;
-			num2 = ((num2 > count) ? count : num2);
-			ConfigDataCampDiaryMemory configDataCampDiaryMemory = ConfigDataLoader.Instance.GetConfigDataCampDiaryMemory(num2);
+			num = ((num > count) ? count : num);
+			ConfigDataCampDiaryMemory configDataCampDiaryMemory = ConfigDataLoader.Instance.GetConfigDataCampDiaryMemory(num);
 			if (configDataCampDiaryMemory != null)
 			{
 				AddCharHeadRes(configDataCampDiaryMemory.MainRoleIds, m_assets);
@@ -192,12 +192,12 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 		return m_assets;
 	}
 
-	private void AddCharHeadRes(List<int> _1, List<string> _1)
+	private void AddCharHeadRes(List<int> p1, List<string> p2)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			string playerHeadIconImageName = UIUtility.GetPlayerHeadIconImageName(_1.get_Item(i));
-			CollectSprite(_1, playerHeadIconImageName);
+			string playerHeadIconImageName = UIUtility.GetPlayerHeadIconImageName(p1.get_Item(i));
+			CollectSprite(p2, playerHeadIconImageName);
 		}
 	}
 
@@ -227,7 +227,7 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 			m_mainCtrl.EventOnReceiveScenarioGroupReward += CampDiaryUIController_OnReceiveGroupReward;
 			m_mainCtrl.EventScenarioGroupOnOperationCb += CampDiaryMemoryListUIContrloller_CampDialog;
 			m_mainCtrl.EventShowItemApproach += CampDiaryUIController_ShowItemApproach;
-			m_mainCtrl.SetButtonClickListener("m_explainButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_explainButton", (UIControllerBase p1) =>
 			{
 				FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Diary);
 			});
@@ -276,12 +276,12 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 
 	private void RegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void UnregisterListener()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void OnReconnectPlayerInfoInitEnd()
@@ -308,11 +308,11 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: true);
-			DelayPlayProcess(uIProcess, 0uL);
+			UIProcess p = m_mainCtrl.CreateUIProcess(p1: true);
+			DelayPlayProcess(p, 0uL);
 		}
 		UpdateRedPoint();
-		m_playerCurrency.SetActiveSafely(_1: false);
+		m_playerCurrency.SetActiveSafely(p2: false);
 		m_mainCtrl.InitMode(m_curMode);
 		if (m_curMode == DiaryUIMode.Chapter || m_curMode == DiaryUIMode.Scenario)
 		{
@@ -336,7 +336,7 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 		else if (m_curMode == DiaryUIMode.Memory)
 		{
 			m_memoryCtrl.UpdateView();
-			m_playerCurrency.SetActiveSafely(_1: true);
+			m_playerCurrency.SetActiveSafely(p2: true);
 		}
 		if (m_memoryListCtrl.gameObject.activeInHierarchy)
 		{
@@ -344,9 +344,9 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 		}
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentReturnable uIIntentReturnable)
+		if (p1 is UIIntentReturnable uIIntentReturnable)
 		{
 			m_curMode = uIIntentReturnable.GetStructParam<DiaryUIMode>("DiaryUIMode");
 		}
@@ -362,53 +362,53 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 		RedPointComponent[] componentsInChildren = m_mainCtrl.GetComponentsInChildren<RedPointComponent>();
 		for (int i = 0; i < componentsInChildren.Length; i++)
 		{
-			componentsInChildren[i]._0024Fpb();
+			componentsInChildren[i]._0024nPb();
 		}
 	}
 
-	private void CampDiaryMemoryListUIContrloller_OnItemCb(CampDiaryMemoryItemUIController _1)
+	private void CampDiaryMemoryListUIContrloller_OnItemCb(CampDiaryMemoryItemUIController p1)
 	{
-		ConfigDataOperationInCamp inCampConf = _1.InCampConf;
+		ConfigDataOperationInCamp inCampConf = p1.InCampConf;
 		if (inCampConf.DialogueID > 0)
 		{
-			DialogUITask.StartDialogUITask(inCampConf.DialogueID, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(inCampConf.DialogueID, DialogCallType.Normal, (int num) =>
 			{
-				CampDiaryMemoryListUIContrloller_CampDialog(_1.InCampConf);
-				m_mainCtrl.SetDialogBg(_1: false);
+				CampDiaryMemoryListUIContrloller_CampDialog(p1.InCampConf);
+				m_mainCtrl.SetDialogBg(p1: false);
 			});
-			m_mainCtrl.SetDialogBg(_1: true);
+			m_mainCtrl.SetDialogBg(p1: true);
 		}
 	}
 
-	public void CampDiaryMemoryListUIContrloller_CampDialog(ConfigDataOperationInCamp _1)
+	public void CampDiaryMemoryListUIContrloller_CampDialog(ConfigDataOperationInCamp p1)
 	{
-		int iD = _1.ID;
-		_ = _1.CharInCampId;
-		if (m_playerContext.GamePlayer._0024ALD(iD))
+		int iD = p1.ID;
+		_ = p1.CharInCampId;
+		if (m_playerContext.GamePlayer._0024CMD(iD))
 		{
-			m_mainCtrl.SetDialogBg(_1: true);
-			DialogUITask.StartDialogUITask(_1.DialogueID, DialogCallType.Normal, delegate
+			m_mainCtrl.SetDialogBg(p1: true);
+			DialogUITask.StartDialogUITask(p1.DialogueID, DialogCallType.Normal, (int num) =>
 			{
-				m_mainCtrl.SetDialogBg(_1: false);
+				m_mainCtrl.SetDialogBg(p1: false);
 			});
 			return;
 		}
-		m_mainCtrl.SetDialogBg(_1: true);
-		DialogUITask.StartDialogUITask(_1.DialogueID, DialogCallType.Normal, delegate
+		m_mainCtrl.SetDialogBg(p1: true);
+		DialogUITask.StartDialogUITask(p1.DialogueID, DialogCallType.Normal, (int num) =>
 		{
-			CampDiaryCampDialogNet(_1);
-			m_mainCtrl.SetDialogBg(_1: false);
+			CampDiaryCampDialogNet(p1);
+			m_mainCtrl.SetDialogBg(p1: false);
 		});
 	}
 
-	private void CampDiaryCampDialogNet(ConfigDataOperationInCamp _1)
+	private void CampDiaryCampDialogNet(ConfigDataOperationInCamp p1)
 	{
-		CampDialogNetTask campDialogNetTask = new CampDialogNetTask(_1.ID, _1.CharInCampId);
+		CampDialogNetTask campDialogNetTask = new CampDialogNetTask(p1.ID, p1.CharInCampId);
 		campDialogNetTask.EventOnStop += (Task task) =>
 		{
 			if ((task as CampDialogNetTask).Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024vNb(EventID.Cam_Diary_Exp_Add);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Cam_Diary_Exp_Add);
 				EnablePipelineStateMask(PipeLineStateMaskType.OperationUpdate);
 				StartUpdatePipeLine();
 			}
@@ -416,15 +416,15 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 		campDialogNetTask.Start();
 	}
 
-	private void CampDiaryUIController_OnReceiveChapterReward(ConfigDataWayPointChapterInfo _1)
+	private void CampDiaryUIController_OnReceiveChapterReward(ConfigDataWayPointChapterInfo p1)
 	{
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024GWD(_1.ID, out _2))
+		int p2 = 0;
+		if (!m_playerContext.GamePlayer._0024IXD(p1.ID, out p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
-		CampChapterRewardNetTask campChapterRewardNetTask = new CampChapterRewardNetTask(_1.ID);
+		CampChapterRewardNetTask campChapterRewardNetTask = new CampChapterRewardNetTask(p1.ID);
 		campChapterRewardNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is CampChapterRewardNetTask campChapterRewardNetTask2))
@@ -437,7 +437,7 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 				{
 					ShowRewardUITask.StartUITask(campChapterRewardNetTask2.m_rewardItems);
 				}
-				Singleton<EventManager>.Instance._0024vNb(EventID.Cam_Diary_Exp_Add);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Cam_Diary_Exp_Add);
 				EnablePipelineStateMask(PipeLineStateMaskType.ReceiveChapterReward);
 				StartUpdatePipeLine();
 			}
@@ -449,15 +449,15 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 		campChapterRewardNetTask.Start();
 	}
 
-	private void CampDiaryUIController_OnReceiveGroupReward(ConfigDataCampDiaryScenarioGroup _1)
+	private void CampDiaryUIController_OnReceiveGroupReward(ConfigDataCampDiaryScenarioGroup p1)
 	{
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024DLD(_1.ID, out _2))
+		int p2 = 0;
+		if (!m_playerContext.GamePlayer._0024FMD(p1.ID, out p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
-		CampGroupRewardNetTask campGroupRewardNetTask = new CampGroupRewardNetTask(_1.ID);
+		CampGroupRewardNetTask campGroupRewardNetTask = new CampGroupRewardNetTask(p1.ID);
 		campGroupRewardNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is CampGroupRewardNetTask campGroupRewardNetTask2))
@@ -470,7 +470,7 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 				{
 					ShowRewardUITask.StartUITask(campGroupRewardNetTask2.m_rewardItems);
 				}
-				Singleton<EventManager>.Instance._0024vNb(EventID.Cam_Diary_Exp_Add);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Cam_Diary_Exp_Add);
 				EnablePipelineStateMask(PipeLineStateMaskType.ReceiveGroupReward);
 				StartUpdatePipeLine();
 			}
@@ -482,9 +482,9 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 		campGroupRewardNetTask.Start();
 	}
 
-	public void CampDiaryUIController_ShowItemApproach(ItemType _1, int _1, int _1)
+	public void CampDiaryUIController_ShowItemApproach(ItemType p1, int p2, int p3)
 	{
-		ItemGetApproachUITask.StartFromCurrency(_1, _1, m_currIntent);
+		ItemGetApproachUITask.StartFromCurrency(p1, p2, m_currIntent);
 	}
 
 	private void CleanCache()
@@ -495,7 +495,7 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 
 	private void CampDiaryUIController_OnClose()
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			CleanCache();
 			Pause();
@@ -507,28 +507,28 @@ public sealed class CampDiaryUITask(string _1) : UITask(typeof(CampDiaryUITask).
 		});
 	}
 
-	private void CampDiaryUIController_ModeChange(DiaryUIMode _1)
+	private void CampDiaryUIController_ModeChange(DiaryUIMode p1)
 	{
-		if (m_curMode != _1)
+		if (m_curMode != p1)
 		{
-			m_curMode = _1;
+			m_curMode = p1;
 			EnablePipelineStateMask(PipeLineStateMaskType.UIModeChg);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void CampDiaryMemoryUIController_ShowList(List<ConfigDataOperationInCamp> _1, MemoryBtnType _1)
+	private void CampDiaryMemoryUIController_ShowList(List<ConfigDataOperationInCamp> p1, MemoryBtnType p2)
 	{
-		m_memoryListCtrl.ShowView(_1, _1);
+		m_memoryListCtrl.ShowView(p1, p2);
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 }

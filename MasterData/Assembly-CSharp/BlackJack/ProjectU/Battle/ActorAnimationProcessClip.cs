@@ -41,19 +41,19 @@ public class ActorAnimationProcessClip : ActionProcessClip
 		}
 	}
 
-	private void PlayWithDramaBehavior(SceneActorBase _1, ActionProcessActorAnimation _1)
+	private void PlayWithDramaBehavior(SceneActorBase p1, ActionProcessActorAnimation p2)
 	{
 		if (isInstant)
 		{
 			return;
 		}
-		ConfigDataDramaBehavior configBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(_1.m_dramaBehaviorId);
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = _1.DramaContainer._0024oub(configBehavior.Animation);
+		ConfigDataDramaBehavior configBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(p2.m_dramaBehaviorId);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = p1.DramaContainer._0024VUb(configBehavior.Animation);
 		if (!(dramaSequenceAnimationWrap != null))
 		{
 			return;
 		}
-		DramaTimeline dramaTimeline = dramaSequenceAnimationWrap.Register(_1);
+		DramaTimeline dramaTimeline = dramaSequenceAnimationWrap.Register(p1);
 		List<DramaPlayEfx> list = dramaTimeline.FindDramas<DramaPlayEfx>();
 		list.Sort((DramaPlayEfx dramaPlayEfx, DramaPlayEfx dramaPlayEfx2) => (int)Mathf.Sign(dramaPlayEfx.miStartFrame - dramaPlayEfx2.miStartFrame));
 		for (int num = 0; num < list.Count && num < configBehavior.CastEffect.Count; num++)
@@ -66,60 +66,60 @@ public class ActorAnimationProcessClip : ActionProcessClip
 				{
 					list.get_Item(num).Set("duration", configDataCharacterEffectInfo.HoldTime);
 				}
-				list.get_Item(num).AddActorId(_1.ActorId);
+				list.get_Item(num).AddActorId(p1.ActorId);
 				list.get_Item(num).ParseData();
 			}
 		}
 		dramaTimeline.FindDramas<DramaSkillPullScreen>().ForEach((DramaSkillPullScreen dramaSkillPullScreen) =>
 		{
-			dramaSkillPullScreen.Set("mute", _1: true);
+			dramaSkillPullScreen.Set("mute", p2: true);
 			dramaSkillPullScreen.ParseData();
 		});
-		_1.SetRootMotionEnable();
+		p1.SetRootMotionEnable();
 		dramaTimeline.FindDramas<DramaPlayAnimation>().ForEach((DramaPlayAnimation dramaPlayAnimation) =>
 		{
-			dramaPlayAnimation.actor = _1;
+			dramaPlayAnimation.actor = p1;
 			dramaPlayAnimation.path = ConstDefine.m_dummyStateName;
 			dramaPlayAnimation.replaceName = configBehavior.Animation;
-			dramaPlayAnimation.xzRatioRootMotion = _1.m_rootMotionRatio;
+			dramaPlayAnimation.xzRatioRootMotion = p2.m_rootMotionRatio;
 		});
 		dramaTimeline.Start();
 	}
 
-	private void PlayWithAnimation(SceneActorBase _1, ActionProcessActorAnimation _1)
+	private void PlayWithAnimation(SceneActorBase p1, ActionProcessActorAnimation p2)
 	{
-		_1.SetRootMotionEnable();
-		_1.SetHorizontalMotionRootRatio(_1.m_rootMotionRatio);
+		p1.SetRootMotionEnable();
+		p1.SetHorizontalMotionRootRatio(p2.m_rootMotionRatio);
 		if (!isInstant)
 		{
-			float num = _1.PlayDummyAnimation(_1.m_animationName, _1: false, 0.2f);
-			if (_1.m_animationDuration == 0)
+			float p3 = p1.PlayDummyAnimation(p2.m_animationName, p2: false, 0.2f);
+			if (p2.m_animationDuration == 0)
 			{
-				Singleton<TimerManager>.Instance.Start(num, () =>
+				Singleton<TimerManager>.Instance.Start(p3, () =>
 				{
-					PlayIdleAnimation(_1);
+					PlayIdleAnimation(p1);
 				});
 			}
-			else if (_1.m_animationDuration > 0)
+			else if (p2.m_animationDuration > 0)
 			{
-				Singleton<TimerManager>.Instance.Start((float)_1.m_animationDuration / 1000f, () =>
+				Singleton<TimerManager>.Instance.Start((float)p2.m_animationDuration / 1000f, () =>
 				{
-					PlayIdleAnimation(_1);
+					PlayIdleAnimation(p1);
 				});
 			}
 		}
-		else if (_1.m_animationDuration >= 0)
+		else if (p2.m_animationDuration >= 0)
 		{
-			PlayIdleAnimation(_1);
+			PlayIdleAnimation(p1);
 		}
 		else
 		{
-			_1.PlayDummyAnimation(_1.m_animationName, _1: false, -1f);
+			p1.PlayDummyAnimation(p2.m_animationName, p2: false, -1f);
 		}
 	}
 
-	private void PlayIdleAnimation(SceneActorBase _1)
+	private void PlayIdleAnimation(SceneActorBase p1)
 	{
-		_1.PlayAnimation("Idle.NormalIdle", _1: false, isInstant ? 0f : 0.2f);
+		p1.PlayAnimation("Idle.NormalIdle", p2: false, isInstant ? 0f : 0.2f);
 	}
 }

@@ -7,9 +7,9 @@ public class MailReadNetTask : NetWorkTaskBase
 {
 	public ulong m_instanceID;
 
-	public MailReadNetTask(ulong _1)
+	public MailReadNetTask(ulong p1)
 	{
-		m_instanceID = _1;
+		m_instanceID = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public class MailReadNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendMailReadReq(m_instanceID);
 	}
 
-	private void OnMailReadAck(int _1)
+	private void OnMailReadAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

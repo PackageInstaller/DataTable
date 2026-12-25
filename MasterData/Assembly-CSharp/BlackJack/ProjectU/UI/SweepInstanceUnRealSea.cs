@@ -12,20 +12,20 @@ public class SweepInstanceUnRealSea : SweepInstanceBase
 
 	private int m_levelId;
 
-	public SweepInstanceUnRealSea(int _1, int _1, ItemGetApproachData _1)
-		: base(_1)
+	public SweepInstanceUnRealSea(int p1, int p2, ItemGetApproachData p3)
+		: base(p3)
 	{
-		m_activityId = _1;
-		m_levelId = _1;
+		m_activityId = p1;
+		m_levelId = p2;
 	}
 
-	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
+	protected override void SendSingleSweepNetTask(BattleResultDataCollection p1, Action<int> p2)
 	{
-		if (!GameStaticVar.gamePlayer._0024vzD(m_activityId, m_levelId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024xae(m_activityId, m_levelId, out var p3))
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(_2);
+				p2(p3);
 			}
 			return;
 		}
@@ -33,13 +33,13 @@ public class SweepInstanceUnRealSea : SweepInstanceBase
 		UnRealSeaBattleSweepReqNetTask netTask = new UnRealSeaBattleSweepReqNetTask(m_activityId, configDataUnrealSeaLevelInfo);
 		netTask.EventOnUnrealSeaDlgRecRewardAck = (int num, int num2, List<BagItem> list) =>
 		{
-			if (num == 0 && _1 != null)
+			if (num == 0 && p1 != null)
 			{
-				_1.CollectFromTaskAfterReceive(netTask);
+				p1.CollectFromTaskAfterReceive(netTask);
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(num);
+				p2(num);
 			}
 		};
 		netTask.Start();
@@ -52,16 +52,16 @@ public class SweepInstanceUnRealSea : SweepInstanceBase
 		{
 			return base.GetSweepDailyLimitLeft();
 		}
-		return GameStaticVar.gamePlayer._0024Qtd(configDataUnrealSeaLevelInfo.ItemId, ItemType.ItemType_Item);
+		return GameStaticVar.gamePlayer._0024Sud(configDataUnrealSeaLevelInfo.ItemId, ItemType.ItemType_Item);
 	}
 
-	public override int GetTotalEnergyNeeded(int _1)
+	public override int GetTotalEnergyNeeded(int p1)
 	{
 		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(m_levelId);
 		if (configDataUnrealSeaLevelInfo == null)
 		{
 			return 0;
 		}
-		return _1 * Math.Max(configDataUnrealSeaLevelInfo.EnergySuccess, configDataUnrealSeaLevelInfo.EnergyFail);
+		return p1 * Math.Max(configDataUnrealSeaLevelInfo.EnergySuccess, configDataUnrealSeaLevelInfo.EnergyFail);
 	}
 }

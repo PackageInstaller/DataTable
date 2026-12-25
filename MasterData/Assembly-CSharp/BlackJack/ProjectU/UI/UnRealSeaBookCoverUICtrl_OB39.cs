@@ -59,14 +59,14 @@ public class UnRealSeaBookCoverUICtrl_OB39 : UIControllerBase
 		m_btnClick.onClick.AddListener(OnClick);
 	}
 
-	public void Show(int _1, ConfigDataUnrealSeaInfo _1, int _1, bool _1 = false, bool _1 = false, bool _1 = false, bool _1 = false)
+	public void Show(int p1, ConfigDataUnrealSeaInfo p2, int p3, bool p4 = false, bool p5 = false, bool p6 = false, bool p7 = false)
 	{
-		m_Cfg = _1;
-		m_activityId = _1;
-		if (_1 != null)
+		m_Cfg = p2;
+		m_activityId = p1;
+		if (p2 != null)
 		{
-			m_numTxt.text = _1.Name;
-			ConfigDataUnrealSeaInfoUIComplement configDataUnrealSeaInfoUIComplement = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfoUIComplement(_1.ID);
+			m_numTxt.text = p2.Name;
+			ConfigDataUnrealSeaInfoUIComplement configDataUnrealSeaInfoUIComplement = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfoUIComplement(p2.ID);
 			if (configDataUnrealSeaInfoUIComplement != null)
 			{
 				m_nameTxt.text = configDataUnrealSeaInfoUIComplement.CoverTitle1;
@@ -78,54 +78,54 @@ public class UnRealSeaBookCoverUICtrl_OB39 : UIControllerBase
 				m_scriptTxt.text = "";
 			}
 		}
-		switch (_1)
+		switch (p3)
 		{
 		default:
-			m_moonStateCtrl.SetToUIStateExtra("1", true);
-			m_middleImgStateCtrl.SetToUIStateExtra("1", true);
+			m_moonStateCtrl.SetToUIStateExtra("1", p2: true);
+			m_middleImgStateCtrl.SetToUIStateExtra("1", p2: true);
 			break;
 		case 1:
-			m_moonStateCtrl.SetToUIStateExtra("2", true);
-			m_middleImgStateCtrl.SetToUIStateExtra("2", true);
+			m_moonStateCtrl.SetToUIStateExtra("2", p2: true);
+			m_middleImgStateCtrl.SetToUIStateExtra("2", p2: true);
 			break;
 		case 2:
-			m_moonStateCtrl.SetToUIStateExtra("3", true);
-			m_middleImgStateCtrl.SetToUIStateExtra("3", true);
+			m_moonStateCtrl.SetToUIStateExtra("3", p2: true);
+			m_middleImgStateCtrl.SetToUIStateExtra("3", p2: true);
 			break;
 		case 3:
-			m_moonStateCtrl.SetToUIStateExtra("4", true);
-			m_middleImgStateCtrl.SetToUIStateExtra("4", true);
+			m_moonStateCtrl.SetToUIStateExtra("4", p2: true);
+			m_middleImgStateCtrl.SetToUIStateExtra("4", p2: true);
 			break;
 		case 4:
-			m_moonStateCtrl.SetToUIStateExtra("5", true);
-			m_middleImgStateCtrl.SetToUIStateExtra("5", true);
+			m_moonStateCtrl.SetToUIStateExtra("5", p2: true);
+			m_middleImgStateCtrl.SetToUIStateExtra("5", p2: true);
 			break;
 		case 5:
-			m_moonStateCtrl.SetToUIStateExtra("6", true);
-			m_middleImgStateCtrl.SetToUIStateExtra("6", true);
+			m_moonStateCtrl.SetToUIStateExtra("6", p2: true);
+			m_middleImgStateCtrl.SetToUIStateExtra("6", p2: true);
 			break;
 		case 6:
-			m_moonStateCtrl.SetToUIStateExtra("7", true);
-			m_middleImgStateCtrl.SetToUIStateExtra("7", true);
+			m_moonStateCtrl.SetToUIStateExtra("7", p2: true);
+			m_middleImgStateCtrl.SetToUIStateExtra("7", p2: true);
 			break;
 		case 7:
-			m_moonStateCtrl.SetToUIStateExtra("8", true);
-			m_middleImgStateCtrl.SetToUIStateExtra("8", true);
+			m_moonStateCtrl.SetToUIStateExtra("8", p2: true);
+			m_middleImgStateCtrl.SetToUIStateExtra("8", p2: true);
 			break;
 		}
-		m_isLock = _1;
-		m_isPerfect = _1;
-		if (_1)
+		m_isLock = p4;
+		m_isPerfect = p5;
+		if (p4)
 		{
-			m_uiState.SetToUIStateExtra("Grey", true);
+			m_uiState.SetToUIStateExtra("Grey", p2: true);
 		}
-		else if (_1)
+		else if (p5)
 		{
-			m_uiState.SetToUIStateExtra("Alpha", true);
+			m_uiState.SetToUIStateExtra("Alpha", p2: true);
 		}
 		else
 		{
-			m_uiState.SetToUIStateExtra("Normal", true);
+			m_uiState.SetToUIStateExtra("Normal", p2: true);
 		}
 		RefreshLockTime();
 	}
@@ -134,37 +134,37 @@ public class UnRealSeaBookCoverUICtrl_OB39 : UIControllerBase
 	{
 		if (m_isLock && m_Cfg != null)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024PzD(m_activityId, m_Cfg.ID, out var _);
+			bool flag = GameStaticVar.gamePlayer._0024Rae(m_activityId, m_Cfg.ID, out var _);
 			m_isLock = !flag;
 			if (m_isLock)
 			{
-				m_uiState.SetToUIStateExtra("Grey", true, false);
+				m_uiState.SetToUIStateExtra("Grey", p2: true, p3: false);
 			}
 			else if (m_isPerfect)
 			{
-				m_uiState.SetToUIStateExtra("Alpha", true, false);
+				m_uiState.SetToUIStateExtra("Alpha", p2: true, p3: false);
 			}
 			else
 			{
-				m_uiState.SetToUIStateExtra("Normal", true, false);
+				m_uiState.SetToUIStateExtra("Normal", p2: true, p3: false);
 			}
 			if (!flag && m_Cfg.DaysSinceFuncOpen > 0)
 			{
-				ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(m_activityId);
+				ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(m_activityId);
 				if (iLBOperationalActivityBase != null)
 				{
 					DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-					int days = (iLBOperationalActivityBase._0024RIe().AddDays(m_Cfg.DaysSinceFuncOpen).Date - currServerTime.Date).Days;
+					int days = (iLBOperationalActivityBase._0024Gke().AddDays(m_Cfg.DaysSinceFuncOpen).Date - currServerTime.Date).Days;
 					if (days > 0)
 					{
-						SetLockTipGroupActive(_1: true);
-						m_lockTipTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days);
+						SetLockTipGroupActive(p1: true);
+						m_lockTipTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityUnLockAfterDays), days);
 						return;
 					}
 				}
 			}
 		}
-		SetLockTipGroupActive(_1: false);
+		SetLockTipGroupActive(p1: false);
 	}
 
 	private void Update()
@@ -181,9 +181,9 @@ public class UnRealSeaBookCoverUICtrl_OB39 : UIControllerBase
 		}
 	}
 
-	private void SetLockTipGroupActive(bool _1)
+	private void SetLockTipGroupActive(bool p1)
 	{
-		m_lockTipGroup.SetActiveSafely(_1);
+		m_lockTipGroup.SetActiveSafely(p1);
 	}
 
 	private void OnClick()

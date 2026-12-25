@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.UI;
 
 public class DestinyUICharGroupCtrl : UIControllerBase
 {
-	public void ShowGroup(int _1)
+	public void ShowGroup(int p1)
 	{
 	}
 }

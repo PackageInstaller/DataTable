@@ -43,22 +43,22 @@ public class SouShenCardGroupEditRightRefinerUIController : ScrollItemBaseUICont
 		m_refineSkillCtrl.Init(m_skillIconDummy, m_skillIconDesc, m_headImg);
 	}
 
-	public void UpdateView(int _1, int _1)
+	public void UpdateView(int p1, int p2)
 	{
-		RefinerCnfId = SouShenCardGroupEditUtil.GetRefinerCnfIdByCardId(_1);
-		bool flag = SouShenCardGroupEditUtil.HaveCard(_1, ENSouShenCardGroupCardType.Refiner);
-		bool flag2 = SouShenCardGroupEditUtil.IsCardInGroup(RefinerCnfId, _1, ENSouShenCardGroupCardType.Refiner);
+		RefinerCnfId = SouShenCardGroupEditUtil.GetRefinerCnfIdByCardId(p1);
+		bool flag = SouShenCardGroupEditUtil.HaveCard(p1, ENSouShenCardGroupCardType.Refiner);
+		bool p3 = SouShenCardGroupEditUtil.IsCardInGroup(RefinerCnfId, p2, ENSouShenCardGroupCardType.Refiner);
 		m_refineSkillCtrl.UpdateView(RefinerCnfId);
 		m_groupStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Gray");
-		m_selectTrans.SetActiveSafely(flag2);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		m_selectTrans.SetActiveSafely(p3);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(RefinerCnfId);
 		m_charNameTxt.text = configDataCharacterInfo.Name;
 		m_skillNameTxt.text = configDataSouShenMonsterRefinerInfo.SpellEffectName;
-		m_newTag.SetActiveSafely(flag && SouShenCardGroupEditUtil.HaveRedPoint(ENSouShenCardGroupCardType.Refiner, _1));
+		m_newTag.SetActiveSafely(flag && SouShenCardGroupEditUtil.HaveRedPoint(ENSouShenCardGroupCardType.Refiner, p1));
 		if (flag)
 		{
-			SouShenCardGroupEditUtil.RemoveRedPoint(ENSouShenCardGroupCardType.Refiner, _1);
+			SouShenCardGroupEditUtil.RemoveRedPoint(ENSouShenCardGroupCardType.Refiner, p1);
 		}
 	}
 }

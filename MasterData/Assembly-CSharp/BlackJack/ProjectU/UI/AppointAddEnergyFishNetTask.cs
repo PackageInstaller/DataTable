@@ -8,9 +8,9 @@ public class AppointAddEnergyFishNetTask : NetWorkTaskBase
 {
 	private int m_count;
 
-	public AppointAddEnergyFishNetTask(int _1)
+	public AppointAddEnergyFishNetTask(int p1)
 	{
-		m_count = _1;
+		m_count = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -38,9 +38,9 @@ public class AppointAddEnergyFishNetTask : NetWorkTaskBase
 		return GameStaticVar.playerContext.SendAppointAddEngeryFishReq(m_count);
 	}
 
-	protected void OnAppointAddEngeryFishAck(int _1, int _1)
+	protected void OnAppointAddEngeryFishAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

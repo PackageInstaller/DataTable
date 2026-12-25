@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerBossChallengeBase
 {
-	bool _0024TJD(int _1, out int _1);
+	bool _0024VKD(int p1, out int p2);
 
-	void _0024uJD(int _1);
+	void _0024wKD(int p1);
 
-	void _0024VTd(bool _1, int _1, int _1, BattleResultStatInfo _1);
+	void _0024XUd(bool p1, int p2, int p3, BattleResultStatInfo p4);
 
-	void _0024UJD(int _1);
+	void _0024WKD(int p1);
 
-	HashSet<int> _0024vJD(int _1, int _1);
+	HashSet<int> _0024xKD(int p1, int p2);
 
-	int _0024VJD(int _1);
+	int _0024XKD(int p1);
 }

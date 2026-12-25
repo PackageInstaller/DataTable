@@ -4,16 +4,16 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class XiyouDataContainer : XiyouDataContainerBase, IXiyouDataContainer, IXiyouDataContainerBase
 {
-	private XiyouDataSection _0024rgb;
+	private XiyouDataSection _0024OGb;
 
-	public override void _0024SfD(XiyouDataSectionBase _1)
+	public override void _0024UgD(XiyouDataSectionBase p1)
 	{
-		base._0024SfD(_1);
-		_0024rgb = _1 as XiyouDataSection;
+		base._0024UgD(p1);
+		_0024OGb = p1 as XiyouDataSection;
 	}
 
-	public void _0024sfD(XiyouGameRecordInfo _1)
+	public void _0024ugD(XiyouGameRecordInfo p1)
 	{
-		_0024rgb.GameRecordInfos.set_Item(_1.RecordId, _1);
+		_0024OGb.GameRecordInfos.set_Item(p1.RecordId, p1);
 	}
 }

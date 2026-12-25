@@ -76,21 +76,21 @@ public abstract class TaiWuMapLayerBase : UIControllerBase
 		return null;
 	}
 
-	public bool TryGetMapComponent<T>(out T _1) where T : TaiWuMapComponentBase
+	public bool TryGetMapComponent<T>(out T p1) where T : TaiWuMapComponentBase
 	{
-		_1 = GetMapComponent<T>();
-		return _1 != null;
+		p1 = GetMapComponent<T>();
+		return p1 != null;
 	}
 
-	public virtual bool SwitchMap(int _1)
+	public virtual bool SwitchMap(int p1)
 	{
 		TaiWuMapLoaderComponent mapComponent = GetMapComponent<TaiWuMapLoaderComponent>();
-		if (mapComponent == null || !mapComponent.SwitchMap(_1))
+		if (mapComponent == null || !mapComponent.SwitchMap(p1))
 		{
 			return false;
 		}
-		CurrentMapId = _1;
-		OnCurrentMapChanged(_1);
+		CurrentMapId = p1;
+		OnCurrentMapChanged(p1);
 		RefreshMapEffects();
 		return true;
 	}
@@ -105,9 +105,9 @@ public abstract class TaiWuMapLayerBase : UIControllerBase
 		GetMapComponent<TaiWuMapEffectComponent>()?.RefreshEffects();
 	}
 
-	public virtual bool FocusGrid(int _1, int _1)
+	public virtual bool FocusGrid(int p1, int p2)
 	{
-		return GetMapComponent<TaiWuMapViewportComponent>()?.FocusGrid(_1, _1) ?? false;
+		return GetMapComponent<TaiWuMapViewportComponent>()?.FocusGrid(p1, p2) ?? false;
 	}
 
 	public virtual void SyncScrollContentSize()
@@ -126,21 +126,21 @@ public abstract class TaiWuMapLayerBase : UIControllerBase
 
 	protected abstract void RegisterMapComponents();
 
-	protected virtual void OnCurrentMapChanged(int _1)
+	protected virtual void OnCurrentMapChanged(int p1)
 	{
 	}
 
-	protected void RegisterMapComponent<T>(T _1) where T : TaiWuMapComponentBase
+	protected void RegisterMapComponent<T>(T p1) where T : TaiWuMapComponentBase
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			Type typeFromHandle = typeof(T);
-			m_componentDict.set_Item(typeFromHandle, (TaiWuMapComponentBase)_1);
-			if (!m_componentList.Contains(_1))
+			m_componentDict.set_Item(typeFromHandle, (TaiWuMapComponentBase)p1);
+			if (!m_componentList.Contains(p1))
 			{
-				m_componentList.Add(_1);
+				m_componentList.Add(p1);
 			}
-			_1.Init(this);
+			p1.Init(this);
 		}
 	}
 

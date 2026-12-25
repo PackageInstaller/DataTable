@@ -58,10 +58,10 @@ public class GuildBattleLoopScrollRect : LoopVerticalScrollRect
 		{
 			return;
 		}
-		bool  = false;
+		bool p = false;
 		EnsureLayoutHasRebuilt();
 		UpdateScrollbarVisibility();
-		UpdateBounds(out );
+		UpdateBounds(out p);
 		float unscaledDeltaTime = Time.unscaledDeltaTime;
 		Vector2 vector = CalculateOffset(Vector2.zero);
 		if (!m_Dragging && (vector != Vector2.zero || m_Velocity != Vector2.zero))
@@ -71,7 +71,7 @@ public class GuildBattleLoopScrollRect : LoopVerticalScrollRect
 			{
 				if (m_MovementType == MovementType.Elastic && !IsFloatEqual(vector.get_Item(i), 0f))
 				{
-					if (!)
+					if (!p)
 					{
 						float currentVelocity = m_Velocity.get_Item(i);
 						anchoredPosition.set_Item(i, Mathf.SmoothDamp(m_Content.anchoredPosition.get_Item(i), m_Content.anchoredPosition.get_Item(i) + vector.get_Item(i), ref currentVelocity, m_Elasticity, float.PositiveInfinity, unscaledDeltaTime));
@@ -115,9 +115,9 @@ public class GuildBattleLoopScrollRect : LoopVerticalScrollRect
 		}
 	}
 
-	protected void UpdateBounds(out bool _1)
+	protected void UpdateBounds(out bool p1)
 	{
-		_1 = false;
+		p1 = false;
 		m_ViewBounds = new Bounds(viewRect.rect.center, viewRect.rect.size);
 		m_ContentBounds = GetBounds();
 		if (m_Content == null)
@@ -126,8 +126,8 @@ public class GuildBattleLoopScrollRect : LoopVerticalScrollRect
 		}
 		if (Application.isPlaying && !CanvasUpdateRegistry.IsRebuildingLayout())
 		{
-			_1 = UpdateItems(m_ViewBounds, m_ContentBounds);
-			if (_1)
+			p1 = UpdateItems(m_ViewBounds, m_ContentBounds);
+			if (p1)
 			{
 				Canvas.ForceUpdateCanvases();
 				m_ContentBounds = GetBounds();
@@ -150,10 +150,10 @@ public class GuildBattleLoopScrollRect : LoopVerticalScrollRect
 		m_ContentBounds.center = center;
 	}
 
-	protected override float GetSize(RectTransform _1)
+	protected override float GetSize(RectTransform p1)
 	{
 		float num = 0.0001f;
-		num = ((!calcuteSizeDynamic) ? _1.sizeDelta.y : LayoutUtility.GetPreferredHeight(_1));
+		num = ((!calcuteSizeDynamic) ? p1.sizeDelta.y : LayoutUtility.GetPreferredHeight(p1));
 		if (num < 116.12f)
 		{
 			num = 116.12f;
@@ -161,10 +161,10 @@ public class GuildBattleLoopScrollRect : LoopVerticalScrollRect
 		return num + spacing;
 	}
 
-	protected override bool UpdateItems(Bounds _1, Bounds _1)
+	protected override bool UpdateItems(Bounds p1, Bounds p2)
 	{
 		bool result = false;
-		if (_1.min.y < _1.min.y + 1f + ContentBottomLength)
+		if (p1.min.y < p2.min.y + 1f + ContentBottomLength)
 		{
 			float num = NewItemAtEnd();
 			if (num > 0f)
@@ -176,11 +176,11 @@ public class GuildBattleLoopScrollRect : LoopVerticalScrollRect
 				result = true;
 			}
 		}
-		else if (_1.min.y > _1.min.y + threshold + ContentBottomLength && DeleteItemAtEnd() > 0f)
+		else if (p1.min.y > p2.min.y + threshold + ContentBottomLength && DeleteItemAtEnd() > 0f)
 		{
 			result = true;
 		}
-		if (_1.max.y > _1.max.y - 1f - ContentTopLength)
+		if (p1.max.y > p2.max.y - 1f - ContentTopLength)
 		{
 			float num2 = NewItemAtStart();
 			if (num2 > 0f)
@@ -192,7 +192,7 @@ public class GuildBattleLoopScrollRect : LoopVerticalScrollRect
 				result = true;
 			}
 		}
-		else if (_1.max.y < _1.max.y - threshold - ContentTopLength && DeleteItemAtStart() > 0f)
+		else if (p1.max.y < p2.max.y - threshold - ContentTopLength && DeleteItemAtStart() > 0f)
 		{
 			result = true;
 		}

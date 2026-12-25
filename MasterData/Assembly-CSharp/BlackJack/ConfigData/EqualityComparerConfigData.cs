@@ -6,92 +6,92 @@ public class EqualityComparerConfigData
 {
 	public class BufFuncTypeComparer : IEqualityComparer<BufFuncType>
 	{
-		public bool Equals(BufFuncType _1, BufFuncType _1)
+		public bool Equals(BufFuncType p1, BufFuncType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(BufFuncType _1)
+		public int GetHashCode(BufFuncType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class PropertiesIdComparer : IEqualityComparer<PropertiesId>
 	{
-		public bool Equals(PropertiesId _1, PropertiesId _1)
+		public bool Equals(PropertiesId p1, PropertiesId p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(PropertiesId _1)
+		public int GetHashCode(PropertiesId p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class BagTypeComparer : IEqualityComparer<BagType>
 	{
-		public bool Equals(BagType _1, BagType _1)
+		public bool Equals(BagType p1, BagType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(BagType _1)
+		public int GetHashCode(BagType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class MissionTypeComparer : IEqualityComparer<MissionType>
 	{
-		public bool Equals(MissionType _1, MissionType _1)
+		public bool Equals(MissionType p1, MissionType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(MissionType _1)
+		public int GetHashCode(MissionType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class HomeBuildingTypeComparer : IEqualityComparer<HomeBuildingType>
 	{
-		public bool Equals(HomeBuildingType _1, HomeBuildingType _1)
+		public bool Equals(HomeBuildingType p1, HomeBuildingType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(HomeBuildingType _1)
+		public int GetHashCode(HomeBuildingType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class SecretsCopyTypeComparer : IEqualityComparer<SecretsCopyType>
 	{
-		public bool Equals(SecretsCopyType _1, SecretsCopyType _1)
+		public bool Equals(SecretsCopyType p1, SecretsCopyType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(SecretsCopyType _1)
+		public int GetHashCode(SecretsCopyType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class CharacterEquipTypeComparer : IEqualityComparer<CharacterEquipType>
 	{
-		public bool Equals(CharacterEquipType _1, CharacterEquipType _1)
+		public bool Equals(CharacterEquipType p1, CharacterEquipType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(CharacterEquipType _1)
+		public int GetHashCode(CharacterEquipType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 

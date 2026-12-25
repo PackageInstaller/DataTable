@@ -44,11 +44,11 @@ public sealed class GuildAnnounceModifyReq : IMessage<GuildAnnounceModifyReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public GuildAnnounceModifyReq(GuildAnnounceModifyReq _1)
+	public GuildAnnounceModifyReq(GuildAnnounceModifyReq p1)
 		: this()
 	{
-		Announce_ = _1.Announce_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Announce_ = p1.Announce_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class GuildAnnounceModifyReq : IMessage<GuildAnnounceModifyReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildAnnounceModifyReq);
+		return Equals(p1 as GuildAnnounceModifyReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildAnnounceModifyReq _1)
+	public bool Equals(GuildAnnounceModifyReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Announce != _1.Announce)
+		if (Announce != p1.Announce)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class GuildAnnounceModifyReq : IMessage<GuildAnnounceModifyReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Announce.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(Announce);
+			p1.WriteRawTag(10);
+			p1.WriteString(Announce);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class GuildAnnounceModifyReq : IMessage<GuildAnnounceModifyReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildAnnounceModifyReq _1)
+	public void MergeFrom(GuildAnnounceModifyReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Announce.Length != 0)
+			if (p1.Announce.Length != 0)
 			{
-				Announce = _1.Announce;
+				Announce = p1.Announce;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				Announce = _1.ReadString();
+				Announce = p1.ReadString();
 			}
 		}
 	}

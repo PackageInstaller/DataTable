@@ -49,79 +49,79 @@ public class DamageAchievementUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void ShowSixXuanXuPanel(int _1)
+	public void ShowSixXuanXuPanel(int p1)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		FillSixXuanXuData(_1);
+		gameObject.SetActiveSafely(p2: true);
+		FillSixXuanXuData(p1);
 	}
 
 	public void ClosePanel()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
 		if (m_stateCtrl != null)
 		{
-			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true));
+			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 		}
 		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
 		{
-			gameObject.SetActiveSafely(_1);
+			gameObject.SetActiveSafely(p1);
 			action(obj: true);
 		});
 	}
 
-	public void FillSixXuanXuData(int _1)
+	public void FillSixXuanXuData(int p1)
 	{
-		FillItems(DamageAchievementDataParser.BuildSixXuanXuData(_1));
+		FillItems(DamageAchievementDataParser.BuildSixXuanXuData(p1));
 	}
 
-	public void FillItems(IDamageAchievementData _1)
+	public void FillItems(IDamageAchievementData p1)
 	{
 		m_achievementItems.ClearItem();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			ClearHeader();
 			return;
 		}
-		if (!string.IsNullOrEmpty(_1.PanelStateName))
+		if (!string.IsNullOrEmpty(p1.PanelStateName))
 		{
-			m_damagePanelState.SetToUIStateExtra(_1.PanelStateName, true);
+			m_damagePanelState.SetToUIStateExtra(p1.PanelStateName, p2: true);
 		}
-		m_lishiTag.SetActiveSafely(_1.ShowHistoryTag);
-		m_maxDamageNum.SetTextSafely(_1.TopDamageText);
-		UpdateTopLevelState(_1);
-		UpdateItemList(_1.ItemDataList);
-		m_damageScroll.verticalNormalizedPosition = _1.ScrollNormalizedPosition;
+		m_lishiTag.SetActiveSafely(p1.ShowHistoryTag);
+		m_maxDamageNum.SetTextSafely(p1.TopDamageText);
+		UpdateTopLevelState(p1);
+		UpdateItemList(p1.ItemDataList);
+		m_damageScroll.verticalNormalizedPosition = p1.ScrollNormalizedPosition;
 	}
 
 	private void ClearHeader()
 	{
-		m_lishiTag.SetActiveSafely(_1: false);
+		m_lishiTag.SetActiveSafely(p2: false);
 		m_maxDamageNum.SetTextSafely(string.Empty);
-		m_maxDamageLevelState.SetActiveSafely(_1: false);
+		m_maxDamageLevelState.SetActiveSafely(p2: false);
 		m_damageScroll.verticalNormalizedPosition = 0f;
 	}
 
-	private void UpdateTopLevelState(IDamageAchievementData _1)
+	private void UpdateTopLevelState(IDamageAchievementData p1)
 	{
-		bool flag = _1.ShowTopLevelState && !string.IsNullOrEmpty(_1.TopLevelStateName);
+		bool flag = p1.ShowTopLevelState && !string.IsNullOrEmpty(p1.TopLevelStateName);
 		m_maxDamageLevelState.SetActiveSafely(flag);
 		if (flag)
 		{
-			m_maxDamageLevelState.SetToUIStateExtra(_1.TopLevelStateName, true);
+			m_maxDamageLevelState.SetToUIStateExtra(p1.TopLevelStateName, p2: true);
 		}
 	}
 
-	private void UpdateItemList(IList<IDamageAchievementItemData> _1)
+	private void UpdateItemList(IList<IDamageAchievementItemData> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (IDamageAchievementItemData item in _1)
+		foreach (IDamageAchievementItemData item in p1)
 		{
 			if (item != null)
 			{

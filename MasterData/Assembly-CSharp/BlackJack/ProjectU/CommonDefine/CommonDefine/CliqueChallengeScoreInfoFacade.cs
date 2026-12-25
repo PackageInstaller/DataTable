@@ -8,12 +8,12 @@ public class CliqueChallengeScoreInfoFacade
 
 	public List<CliqueChallengeLevelInfo> ChallengeHighestScoreLevelInfos = new List<CliqueChallengeLevelInfo>();
 
-	public void ShadowCopyFromBase(CliqueChallengeScoreInfoFacade _1)
+	public void ShadowCopyFromBase(CliqueChallengeScoreInfoFacade p1)
 	{
-		if (!(_1.GetType() != typeof(CliqueChallengeScoreInfoFacade)))
+		if (!(p1.GetType() != typeof(CliqueChallengeScoreInfoFacade)))
 		{
-			Summary = _1.Summary;
-			ChallengeHighestScoreLevelInfos = _1.ChallengeHighestScoreLevelInfos;
+			Summary = p1.Summary;
+			ChallengeHighestScoreLevelInfos = p1.ChallengeHighestScoreLevelInfos;
 		}
 	}
 }

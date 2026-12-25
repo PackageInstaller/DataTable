@@ -28,7 +28,7 @@ public class GuideConditionIsHomeBuildingLevelLessThan : GuideCondition
 		{
 			return false;
 		}
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(value);
+		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024bce<HomeBuilding>(value);
 		if (homeBuilding == null)
 		{
 			return true;

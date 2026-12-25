@@ -14,25 +14,25 @@ public class SBSectPVPAttackTransitionsUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void ShowTransUI(Action _1 = null)
+	public void ShowTransUI(Action p1 = null)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		m_mainState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		gameObject.SetActiveSafely(p2: true);
+		m_mainState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	public void CloseTransUI(Action _1 = null)
+	public void CloseTransUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

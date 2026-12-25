@@ -31,47 +31,47 @@ public class GuideActionStartDialog : GuideAction
 		{
 			if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 			{
-				ShowBattleUI(_1: false);
+				ShowBattleUI(p1: false);
 			}
 			else
 			{
-				ShowWorldUI(_1: false);
+				ShowWorldUI(p1: false);
 			}
 		}
 		DialogUITask.StartDialogUITask(param, DialogCallType.Guide, OnDialogEnd);
-		Singleton<GuideManager>.Instance.SetEnableInput(EGuideEnableInputType.UIEvent, _1: true);
+		Singleton<GuideManager>.Instance.SetEnableInput(EGuideEnableInputType.UIEvent, p2: true);
 	}
 
-	private void OnDialogEnd(int _1)
+	private void OnDialogEnd(int p1)
 	{
-		Singleton<GuideManager>.Instance.SetEnableInput(EGuideEnableInputType.UIEvent, _1: false);
+		Singleton<GuideManager>.Instance.SetEnableInput(EGuideEnableInputType.UIEvent, p2: false);
 		if (!m_needShowUi)
 		{
 			if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 			{
-				ShowBattleUI(_1: true);
+				ShowBattleUI(p1: true);
 			}
 			else
 			{
-				ShowWorldUI(_1: true);
+				ShowWorldUI(p1: true);
 			}
 		}
 		StartTimer(0f, End);
 	}
 
-	private void ShowBattleUI(bool _1)
+	private void ShowBattleUI(bool p1)
 	{
 		if (BattleStaticVar.isInMainBattleState)
 		{
-			BattleUITask.GetUITask().ShowOrHideBattleUIPrefab(_1);
+			BattleUITask.GetUITask().ShowOrHideBattleUIPrefab(p1);
 		}
 	}
 
-	private void ShowWorldUI(bool _1)
+	private void ShowWorldUI(bool p1)
 	{
 		if (UIManager.Instance.FindUITaskWithName(typeof(WorldMapUITask).Name) is WorldMapUITask worldMapUITask)
 		{
-			worldMapUITask.SetMapUIActive(WorldMapUITask.MapUIActiveType.GuideDialog, _1);
+			worldMapUITask.SetMapUIActive(WorldMapUITask.MapUIActiveType.GuideDialog, p1);
 		}
 	}
 
@@ -82,13 +82,13 @@ public class GuideActionStartDialog : GuideAction
 		{
 			if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 			{
-				ShowBattleUI(_1: true);
+				ShowBattleUI(p1: true);
 			}
 			else
 			{
-				ShowWorldUI(_1: true);
+				ShowWorldUI(p1: true);
 			}
 		}
-		ShowWorldUI(_1: true);
+		ShowWorldUI(p1: true);
 	}
 }

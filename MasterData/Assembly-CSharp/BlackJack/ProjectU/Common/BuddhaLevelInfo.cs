@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common;
 public class BuddhaLevelInfo
 {
 	[CompilerGenerated]
-	private int _0024YbA;
+	private int _0024QBA;
 
 	[CompilerGenerated]
-	private int _0024zbA;
+	private int _0024rBA;
 
 	public List<int> CurSelectedOurAffixIds = new List<int>();
 
@@ -18,21 +18,21 @@ public class BuddhaLevelInfo
 
 	public ConfigDataBuddhaAffixLevelInfo Config;
 
-	private readonly int _0024ZbA;
+	private readonly int _0024RBA;
 
-	public int Id => _0024ZbA;
+	public int Id => _0024RBA;
 
 	public int HighestDifficulty
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024YbA;
+			return _0024QBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YbA = value;
+			_0024QBA = value;
 		}
 	}
 
@@ -41,18 +41,18 @@ public class BuddhaLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zbA;
+			return _0024rBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zbA = value;
+			_0024rBA = value;
 		}
 	}
 
-	public BuddhaLevelInfo(int _1)
+	public BuddhaLevelInfo(int p1)
 	{
-		_0024ZbA = _1;
-		Config = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
+		_0024RBA = p1;
+		Config = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(p1);
 	}
 }

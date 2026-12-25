@@ -8100,6 +8100,96 @@
     "LevelRewardsDescStrKey": "ST:148368"
   },
   {
+    "ID": 100203400,
+    "LoveList": [
+      402083101,
+      402083103,
+      402083104,
+      402083105,
+      402088208,
+      402088203,
+      402088303
+    ],
+    "LovePercentage": 125,
+    "DisagreeableList": [
+      402088001,
+      402088004,
+      402088204,
+      402088205,
+      402088206,
+      402088302
+    ],
+    "DisagreeablePercentage": 80,
+    "LevelRewards": [
+      {
+        "Level": 6,
+        "DropId": 350201401
+      },
+      {
+        "Level": 10,
+        "DropId": 350201402
+      }
+    ],
+    "ExceptDailyMissionList": [
+      300312,
+      300314,
+      300324,
+      300325,
+      300326,
+      300331
+    ],
+    "EnjoyPerformance": 99000101,
+    "NormalPerformance": 99000301,
+    "DislikePerformance": 99000501,
+    "LevelRewardsDescStrKey": "ST:148368"
+  },
+  {
+    "ID": 100203600,
+    "LoveList": [
+      402088003,
+      402083103,
+      402083106,
+      402088201,
+      402088204,
+      402088202,
+      402088208
+    ],
+    "LovePercentage": 125,
+    "DisagreeableList": [
+      402088001,
+      402088010,
+      402088004,
+      402083105,
+      402083108,
+      402088207,
+      402088303
+    ],
+    "DisagreeablePercentage": 80,
+    "LevelRewards": [
+      {
+        "Level": 6,
+        "DropId": 350201401
+      },
+      {
+        "Level": 10,
+        "DropId": 350201402
+      }
+    ],
+    "ExceptDailyMissionList": [
+      300312,
+      300318,
+      300314,
+      300306,
+      300309,
+      300327,
+      300332
+    ],
+    "EnjoyPerformance": 99000101,
+    "NormalPerformance": 99000301,
+    "DislikePerformance": 99000501,
+    "LevelRewardsDescStrKey": "ST:148368"
+  },
+  {
     "ID": 100250000,
     "LoveList": [
       402088001,

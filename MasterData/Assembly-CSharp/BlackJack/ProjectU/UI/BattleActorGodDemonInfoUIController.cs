@@ -26,19 +26,19 @@ public class BattleActorGodDemonInfoUIController : UIControllerBase
 	[AutoBind("./HunLianGroup/JobTypePanel", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_careerDescPanel;
 
-	public static BattleActorGodDemonInfoUIController Bind(Transform _1)
+	public static BattleActorGodDemonInfoUIController Bind(Transform p1)
 	{
-		if (null == _1)
+		if (null == p1)
 		{
 			return null;
 		}
 		BattleActorGodDemonInfoUIController battleActorGodDemonInfoUIController = null;
-		if (_1.childCount > 0)
+		if (p1.childCount > 0)
 		{
-			battleActorGodDemonInfoUIController = _1.GetChild(0).GetComponent<BattleActorGodDemonInfoUIController>();
+			battleActorGodDemonInfoUIController = p1.GetChild(0).GetComponent<BattleActorGodDemonInfoUIController>();
 			if (null == battleActorGodDemonInfoUIController)
 			{
-				battleActorGodDemonInfoUIController = _1.GetComponentInChildren<BattleActorGodDemonInfoUIController>();
+				battleActorGodDemonInfoUIController = p1.GetComponentInChildren<BattleActorGodDemonInfoUIController>();
 			}
 		}
 		if (null != battleActorGodDemonInfoUIController)
@@ -50,7 +50,7 @@ public class BattleActorGodDemonInfoUIController : UIControllerBase
 		{
 			return null;
 		}
-		return GameObjectUtility.AddControllerToGameObject<BattleActorGodDemonInfoUIController>(GameObjectUtility.CloneGameObject(asset, _1));
+		return GameObjectUtility.AddControllerToGameObject<BattleActorGodDemonInfoUIController>(GameObjectUtility.CloneGameObject(asset, p1));
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -63,32 +63,32 @@ public class BattleActorGodDemonInfoUIController : UIControllerBase
 		m_careerDescPanelCtrl = GameObjectUtility.AddControllerToGameObject<CareerDescPanelUIController>(m_careerDescPanel);
 	}
 
-	public void ShowInfo(BattleActorInfo _1, List<int> _1, bool _1 = false)
+	public void ShowInfo(BattleActorInfo p1, List<int> p2, bool p3 = false)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			if (m_stateCtrl != null)
 			{
 				m_stateCtrl.SetToUIStateExtra("Show");
 			}
-			m_hunLianCtrl.UpdateView(_1.BattleActor, _1);
-			m_careerDescPanelCtrl.SetActiveSafely(_1);
-			if (_1)
+			m_hunLianCtrl.UpdateView(p1.BattleActor, p2);
+			m_careerDescPanelCtrl.SetActiveSafely(p3);
+			if (p3)
 			{
-				m_careerDescPanelCtrl.UpdatePanel(_1.CareerType);
+				m_careerDescPanelCtrl.UpdatePanel(p1.CareerType);
 			}
 		}
 	}
 
-	public void ShowInfo(StaticActor _1, List<int> _1)
+	public void ShowInfo(StaticActor p1, List<int> p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			if (m_stateCtrl != null)
 			{
 				m_stateCtrl.SetToUIStateExtra("Show");
 			}
-			m_hunLianCtrl.UpdateView(_1, _1);
+			m_hunLianCtrl.UpdateView(p1, p2);
 		}
 	}
 

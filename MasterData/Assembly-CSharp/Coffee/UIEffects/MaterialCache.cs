@@ -25,34 +25,34 @@ public class MaterialCache
 
 	private static Dictionary<Hash128, MaterialEntry> materialMap = new Dictionary<Hash128, MaterialEntry>();
 
-	public static Material Register(Material _1, Hash128 _1, Action<Material, Graphic> _1, Graphic _1)
+	public static Material Register(Material p1, Hash128 p2, Action<Material, Graphic> p3, Graphic p4)
 	{
-		if (!_1.isValid)
+		if (!p2.isValid)
 		{
 			return null;
 		}
-		if (!materialMap.TryGetValue(_1, out var value))
+		if (!materialMap.TryGetValue(p2, out var value))
 		{
 			value = new MaterialEntry
 			{
-				material = new Material(_1)
+				material = new Material(p1)
 				{
 					hideFlags = HideFlags.HideAndDontSave
 				}
 			};
-			_1(value.material, _1);
-			materialMap.Add(_1, value);
+			p3(value.material, p4);
+			materialMap.Add(p2, value);
 		}
 		value.referenceCount++;
 		return value.material;
 	}
 
-	public static void Unregister(Hash128 _1)
+	public static void Unregister(Hash128 p1)
 	{
-		if (_1.isValid && materialMap.TryGetValue(_1, out var value) && --value.referenceCount <= 0)
+		if (p1.isValid && materialMap.TryGetValue(p1, out var value) && --value.referenceCount <= 0)
 		{
 			value.Release();
-			materialMap.Remove(_1);
+			materialMap.Remove(p1);
 		}
 	}
 }

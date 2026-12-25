@@ -6,35 +6,35 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class BagDataContainer : BagDataContainerBase, IBagDataContainer, IBagDataContainerBase
 {
-	public bool _0024VeD(long _1, List<CommonPropertyInfo> _1)
+	public bool _0024XfD(long p1, List<CommonPropertyInfo> p2)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p2 == null || p2.Count == 0)
 		{
-			DebugUtility._0024qdb("soul instance id:{0} UpdateSoulProperties properties is null!");
+			DebugUtility._0024VDb("soul instance id:{0} UpdateSoulProperties properties is null!");
 			return false;
 		}
-		SoulItemInfo soulItemInfo = _0024Ite<SoulItemInfo>(_1);
+		SoulItemInfo soulItemInfo = _0024Xue<SoulItemInfo>(p1);
 		if (soulItemInfo == null)
 		{
-			DebugUtility._0024qdb("soul instance id:{0} find failed!");
+			DebugUtility._0024VDb("soul instance id:{0} find failed!");
 			return false;
 		}
 		soulItemInfo.AdvanceProperties.Clear();
-		soulItemInfo.AdvanceProperties.AddRange(_1);
-		_0024Pte(soulItemInfo);
+		soulItemInfo.AdvanceProperties.AddRange(p2);
+		_0024EUe(soulItemInfo);
 		return true;
 	}
 
-	public void _0024weD(long _1)
+	public void _0024yfD(long p1)
 	{
-		BagItem bagItem = _0024Ite<BagItem>(_1);
+		BagItem bagItem = _0024Xue<BagItem>(p1);
 		if (bagItem != null)
 		{
-			_0024Kte(_1, bagItem.m_count);
+			_0024Zue(p1, bagItem.m_count);
 		}
 	}
 
-	public IEnumerable<int> _0024WeD()
+	public IEnumerable<int> _0024YfD()
 	{
 		return m_dsBase.m_handbook.Keys;
 	}

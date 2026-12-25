@@ -28,36 +28,36 @@ public sealed class CharacterBuffDescUIController : UIControllerBase
 
 	public event Action EventOnBackButtonClick;
 
-	public UIProcess CreateTip1State(bool _1 = true)
+	public UIProcess CreateTip1State(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowInfo(GameObject _1, int _1)
+	public void ShowInfo(GameObject p1, int p2)
 	{
-		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey);
-		m_titleText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
-		m_tipBg.SetActiveSafely(_1: false);
+		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p2);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataActorBufInfo.BuffDescStrKey);
+		m_titleText.text = ConfigDataUtils._0024Shb(configDataActorBufInfo.NameDescStrKey);
+		m_tipBg.SetActiveSafely(p2: false);
 		m_panelState.SetToUIStateExtra("Show");
-		StartCoroutine(WaitShow(_1));
+		StartCoroutine(WaitShow(p1));
 	}
 
-	public void ShowInfo(GameObject _1, string _1, string _1)
+	public void ShowInfo(GameObject p1, string p2, string p3)
 	{
-		m_descText.text = _1;
-		m_titleText.text = _1;
-		m_tipBg.SetActiveSafely(_1: false);
+		m_descText.text = p3;
+		m_titleText.text = p2;
+		m_tipBg.SetActiveSafely(p2: false);
 		m_panelState.SetToUIStateExtra("Show");
-		StartCoroutine(WaitShow(_1));
+		StartCoroutine(WaitShow(p1));
 	}
 
-	private IEnumerator WaitShow(GameObject _1)
+	private IEnumerator WaitShow(GameObject p1)
 	{
 		yield return null;
-		m_tipBg.SetActiveSafely(_1: true);
-		UpdatePanelPos(_1, m_tipBg.GetComponent<RectTransform>());
+		m_tipBg.SetActiveSafely(p2: true);
+		UpdatePanelPos(p1, m_tipBg.GetComponent<RectTransform>());
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -66,29 +66,29 @@ public sealed class CharacterBuffDescUIController : UIControllerBase
 		m_blackBGButton.onClick.AddListener(OnBackCb);
 	}
 
-	private void UpdatePanelPos(GameObject _1, RectTransform _1)
+	private void UpdatePanelPos(GameObject p1, RectTransform p2)
 	{
-		Vector3 position = _1.transform.position;
-		_1.transform.position = position;
-		RectTransform rectTransform = _1.transform as RectTransform;
-		float num = _1.GetComponent<RectTransform>().rect.height * 0.5f;
+		Vector3 position = p1.transform.position;
+		p2.transform.position = position;
+		RectTransform rectTransform = p2.transform as RectTransform;
+		float num = p1.GetComponent<RectTransform>().rect.height * 0.5f;
 		float x = 0f;
 		float num2 = 0f;
-		RectTransform rectTransform2 = _1.transform.parent.transform as RectTransform;
+		RectTransform rectTransform2 = p2.transform.parent.transform as RectTransform;
 		int num3 = 960;
 		if (rectTransform2 != null)
 		{
 			num3 = (int)rectTransform2.rect.width / 2;
 		}
-		if (rectTransform.anchoredPosition.x < 0f && rectTransform.anchoredPosition.x - _1.rect.width * 0.5f < (float)(-num3))
+		if (rectTransform.anchoredPosition.x < 0f && rectTransform.anchoredPosition.x - p2.rect.width * 0.5f < (float)(-num3))
 		{
-			x = (float)(-num3) - (rectTransform.anchoredPosition.x - _1.rect.width * 0.5f);
+			x = (float)(-num3) - (rectTransform.anchoredPosition.x - p2.rect.width * 0.5f);
 		}
-		else if (rectTransform.anchoredPosition.x > 0f && rectTransform.anchoredPosition.x + _1.rect.width * 0.5f > (float)num3)
+		else if (rectTransform.anchoredPosition.x > 0f && rectTransform.anchoredPosition.x + p2.rect.width * 0.5f > (float)num3)
 		{
-			x = (float)num3 - (rectTransform.anchoredPosition.x + _1.rect.width * 0.5f);
+			x = (float)num3 - (rectTransform.anchoredPosition.x + p2.rect.width * 0.5f);
 		}
-		num2 = ((!(position.y > 0f)) ? (_1.rect.height * 0.4f + num) : (0f - num - _1.rect.height * 0.4f));
+		num2 = ((!(position.y > 0f)) ? (p2.rect.height * 0.4f + num) : (0f - num - p2.rect.height * 0.4f));
 		rectTransform.anchoredPosition += new Vector2(x, num2);
 		LayoutRebuilder.ForceRebuildLayoutImmediate(gameObject.transform as RectTransform);
 	}

@@ -19,11 +19,11 @@ public class BuyFixStoreItemNetWork : NetWorkTaskBase
 
 	public List<BagItem> RewardList { get; private set; }
 
-	public BuyFixStoreItemNetWork(int _1, FixedStoreItem _1, int _1 = -1)
+	public BuyFixStoreItemNetWork(int p1, FixedStoreItem p2, int p3 = -1)
 	{
-		StoreId = _1;
-		m_itemInfo = _1;
-		SelectIndex = _1;
+		StoreId = p1;
+		m_itemInfo = p2;
+		SelectIndex = p3;
 		Count = 1;
 	}
 
@@ -51,17 +51,17 @@ public class BuyFixStoreItemNetWork : NetWorkTaskBase
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if ((projectUPlayerContext != null) & flag)
 		{
-			flag &= projectUPlayerContext.SendBuyItemFromFixedStoreReq(StoreId, m_itemInfo._0024mHb(), SelectIndex, Count);
+			flag &= projectUPlayerContext.SendBuyItemFromFixedStoreReq(StoreId, m_itemInfo._0024sib(), SelectIndex, Count);
 		}
 		return flag;
 	}
 
-	private void OnBuyItemAck(int _1, int _1, int _1, List<BagItem> _1)
+	private void OnBuyItemAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		Result = _1;
-		StoreId = _1;
-		ItemId = _1;
-		RewardList = _1;
+		Result = p1;
+		StoreId = p2;
+		ItemId = p3;
+		RewardList = p4;
 		OnTransactionComplete();
 	}
 }

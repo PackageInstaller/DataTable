@@ -12,12 +12,12 @@ public class BattleResultMoziScenario : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_sectionId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_sectionId = GameStaticVar.gamePlayer._0024KKd(0);
 	}
 
 	protected override bool IsLevelCompleted()
 	{
-		return GameStaticVar.gamePlayer._0024GZD(m_sectionId);
+		return GameStaticVar.gamePlayer._0024IAe(m_sectionId);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -31,9 +31,9 @@ public class BattleResultMoziScenario : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(MoziRoadStoryBattleStartNetTask _1)
+	protected void OnNetTaskEnd(MoziRoadStoryBattleStartNetTask p1)
 	{
-		HandleRestartBattleNetTask(_1.IsNetworkError, _1.Result);
+		HandleRestartBattleNetTask(p1.IsNetworkError, p1.Result);
 	}
 
 	protected override void CollectBattleEndStepParam()

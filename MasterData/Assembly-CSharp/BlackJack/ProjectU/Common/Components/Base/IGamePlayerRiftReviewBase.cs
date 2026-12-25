@@ -6,23 +6,23 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerRiftReviewBase
 {
-	bool _0024nce(int _1, out int _1);
+	bool _0024pde(int p1, out int p2);
 
-	bool _0024Nce(int _1, out int _1);
+	bool _0024Pde(int p1, out int p2);
 
-	bool _0024oce(int _1);
+	bool _0024qde(int p1);
 
-	IEnumerable<int> _0024Oce(RiftChapterDifficult _1, out int _1);
+	IEnumerable<int> _0024Qde(RiftChapterDifficult p1, out int p2);
 
-	DateTime _0024pce(int _1);
+	DateTime _0024rde(int p1);
 
-	int _0024Pce(int _1);
+	int _0024Rde(int p1);
 
-	int _0024qce(int _1);
+	int _0024sde(int p1);
 
-	IEnumerable<int> _0024Qce(int _1);
+	IEnumerable<int> _0024Sde(int p1);
 
-	void _0024rce(int _1);
+	void _0024tde(int p1);
 
-	bool _0024Rce(int _1, out int _1);
+	bool _0024Tde(int p1, out int p2);
 }

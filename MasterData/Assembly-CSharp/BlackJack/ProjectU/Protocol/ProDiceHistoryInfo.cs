@@ -78,13 +78,13 @@ public sealed class ProDiceHistoryInfo : IMessage<ProDiceHistoryInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProDiceHistoryInfo(ProDiceHistoryInfo _1)
+	public ProDiceHistoryInfo(ProDiceHistoryInfo p1)
 		: this()
 	{
-		RewardId_ = _1.RewardId_;
-		RewardCount_ = _1.RewardCount_;
-		RewardTime_ = _1.RewardTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RewardId_ = p1.RewardId_;
+		RewardCount_ = p1.RewardCount_;
+		RewardTime_ = p1.RewardTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProDiceHistoryInfo : IMessage<ProDiceHistoryInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProDiceHistoryInfo);
+		return Equals(p1 as ProDiceHistoryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProDiceHistoryInfo _1)
+	public bool Equals(ProDiceHistoryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (RewardId != _1.RewardId)
+		if (RewardId != p1.RewardId)
 		{
 			return false;
 		}
-		if (RewardCount != _1.RewardCount)
+		if (RewardCount != p1.RewardCount)
 		{
 			return false;
 		}
-		if (RewardTime != _1.RewardTime)
+		if (RewardTime != p1.RewardTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProDiceHistoryInfo : IMessage<ProDiceHistoryInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RewardId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(RewardId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(RewardId);
 		}
 		if (RewardCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(RewardCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(RewardCount);
 		}
 		if (RewardTime != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(RewardTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(RewardTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProDiceHistoryInfo : IMessage<ProDiceHistoryInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProDiceHistoryInfo _1)
+	public void MergeFrom(ProDiceHistoryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.RewardId != 0)
+			if (p1.RewardId != 0)
 			{
-				RewardId = _1.RewardId;
+				RewardId = p1.RewardId;
 			}
-			if (_1.RewardCount != 0)
+			if (p1.RewardCount != 0)
 			{
-				RewardCount = _1.RewardCount;
+				RewardCount = p1.RewardCount;
 			}
-			if (_1.RewardTime != 0L)
+			if (p1.RewardTime != 0L)
 			{
-				RewardTime = _1.RewardTime;
+				RewardTime = p1.RewardTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				RewardId = _1.ReadInt32();
+				RewardId = p1.ReadInt32();
 				break;
 			case 16u:
-				RewardCount = _1.ReadInt32();
+				RewardCount = p1.ReadInt32();
 				break;
 			case 24u:
-				RewardTime = _1.ReadInt64();
+				RewardTime = p1.ReadInt64();
 				break;
 			}
 		}

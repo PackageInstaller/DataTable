@@ -77,17 +77,17 @@ public class ArenaAchievementItemUIController : UIControllerBase
 		m_items.Clear();
 	}
 
-	public void UpdateView(ILBGamePlayerProcessingMissionBase _1)
+	public void UpdateView(ILBGamePlayerProcessingMissionBase p1)
 	{
-		m_mission = _1;
-		m_missionConfigId = m_mission._0024SHe();
-		m_missionInfo = m_mission._0024RHe();
+		m_mission = p1;
+		m_missionConfigId = m_mission._0024Hje();
+		m_missionInfo = m_mission._0024Gje();
 		UpdateInfo();
 	}
 
-	public void UpdateView(ConfigDataMissionInfo _1)
+	public void UpdateView(ConfigDataMissionInfo p1)
 	{
-		m_missionInfo = _1;
+		m_missionInfo = p1;
 		m_mission = null;
 		m_missionConfigId = 0;
 		UpdateInfo();
@@ -95,39 +95,39 @@ public class ArenaAchievementItemUIController : UIControllerBase
 
 	public void UpdateInfo()
 	{
-		m_title.text = ConfigDataUtils._0024MGb(m_missionInfo.TitleStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(m_missionInfo.DescStrKey);
+		m_title.text = ConfigDataUtils._0024Shb(m_missionInfo.TitleStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(m_missionInfo.DescStrKey);
 		if (m_mission != null)
 		{
-			int num = m_mission._0024THe();
-			int num2 = m_missionInfo._0024tjb(0);
+			int num = m_mission._0024Ije();
+			int num2 = m_missionInfo._0024zJb(0);
 			m_expProgressBar.fillAmount = (float)num * 1f / (float)num2;
 			m_textNum.text = $"<size=40><color=#F19149FF>{num}</color></size>/{num2}";
-			m_completed.SetActiveSafely(_1: false);
-			m_getRewardButton.SetActiveSafely(_1: true);
-			m_getRewardUIState.SetToUIStateExtra(m_mission._0024tHe() ? "Normal" : "Grey");
-			m_getRewardButton.interactable = m_mission._0024tHe();
+			m_completed.SetActiveSafely(p2: false);
+			m_getRewardButton.SetActiveSafely(p2: true);
+			m_getRewardUIState.SetToUIStateExtra(m_mission._0024ije() ? "Normal" : "Grey");
+			m_getRewardButton.interactable = m_mission._0024ije();
 		}
 		else
 		{
-			float num3 = (float)m_missionInfo._0024tjb(0) * 1f;
+			float num3 = (float)m_missionInfo._0024zJb(0) * 1f;
 			m_expProgressBar.fillAmount = 1f;
 			m_textNum.text = $"<size=40><color=#F19149FF>{num3}</color></size>/{num3}";
-			m_completed.SetActiveSafely(_1: true);
-			m_getRewardButton.SetActiveSafely(_1: false);
+			m_completed.SetActiveSafely(p2: true);
+			m_getRewardButton.SetActiveSafely(p2: false);
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_missionInfo.DropReward, out var );
-		if ( != null)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_missionInfo.DropReward, out var p);
+		if (p != null)
 		{
 			int i;
-			for (i = 0; i < .Count; i++)
+			for (i = 0; i < p.Count; i++)
 			{
-				m_items.get_Item(i).SetItemInfo(.get_Item(i), .get_Item(i).m_count != 0);
-				m_items.get_Item(i).SetActiveSafely(_1: true);
+				m_items.get_Item(i).SetItemInfo(p.get_Item(i), p.get_Item(i).m_count != 0);
+				m_items.get_Item(i).SetActiveSafely(p2: true);
 			}
 			while (i < m_items.Count)
 			{
-				m_items.get_Item(i++).SetActiveSafely(_1: false);
+				m_items.get_Item(i++).SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -143,25 +143,25 @@ public class ArenaAchievementItemUIController : UIControllerBase
 			m_items.Add(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(asset, m_itemDummy2)));
 			m_items.Add(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(asset, m_itemDummy3)));
 			m_items.Add(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(asset, m_itemDummy4)));
-			m_items.ForEach((CommonItemIconUIController commonItemIconUIController) =>
+			m_items.ForEach((CommonItemIconUIController p1) =>
 			{
-				commonItemIconUIController.RegisterDefaultItemClick();
+				p1.RegisterDefaultItemClick();
 			});
-			m_items.ForEach((CommonItemIconUIController commonItemIconUIController) =>
+			m_items.ForEach((CommonItemIconUIController p1) =>
 			{
-				commonItemIconUIController.SetActiveSafely(_1: false);
+				p1.SetActiveSafely(p2: false);
 			});
 		}
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
-	public void RegisterItemClickEvent(Action<int> _1)
+	public void RegisterItemClickEvent(Action<int> p1)
 	{
-		OnGetMissionReward = _1;
+		OnGetMissionReward = p1;
 		m_getRewardButton.onClick.RemoveListener(OnGetRewardsButtonClick);
 		m_getRewardButton.onClick.AddListener(OnGetRewardsButtonClick);
 	}

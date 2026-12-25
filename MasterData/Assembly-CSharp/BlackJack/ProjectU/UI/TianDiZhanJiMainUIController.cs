@@ -36,37 +36,37 @@ public class TianDiZhanJiMainUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(TianDiZhanJiUITask.UIType _1)
+	public void RefreshView(TianDiZhanJiUITask.UIType p1)
 	{
-		m_uiType = _1;
-		RefreshTitle(_1);
-		RefreshEnergy(_1);
+		m_uiType = p1;
+		RefreshTitle(p1);
+		RefreshEnergy(p1);
 	}
 
-	private void RefreshTitle(TianDiZhanJiUITask.UIType _1)
+	private void RefreshTitle(TianDiZhanJiUITask.UIType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		default:
-			m_titleStateCtrl.SetToUIStateExtra("Yinianchengmo", true, false);
+			m_titleStateCtrl.SetToUIStateExtra("Yinianchengmo", p2: true, p3: false);
 			break;
 		case TianDiZhanJiUITask.UIType.Story:
-			m_titleStateCtrl.SetToUIStateExtra("Plot", true, false);
+			m_titleStateCtrl.SetToUIStateExtra("Plot", p2: true, p3: false);
 			break;
 		case TianDiZhanJiUITask.UIType.Challenge:
-			m_titleStateCtrl.SetToUIStateExtra("Challenge", true, false);
+			m_titleStateCtrl.SetToUIStateExtra("Challenge", p2: true, p3: false);
 			break;
 		}
 	}
 
-	private void RefreshEnergy(TianDiZhanJiUITask.UIType _1)
+	private void RefreshEnergy(TianDiZhanJiUITask.UIType p1)
 	{
-		m_energyGroup.SetActiveSafely(_1 != TianDiZhanJiUITask.UIType.Home);
+		m_energyGroup.SetActiveSafely(p1 != TianDiZhanJiUITask.UIType.Home);
 	}
 }

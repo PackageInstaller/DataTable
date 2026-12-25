@@ -2,34 +2,34 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateBufDropOrTriggerEventByFishCoinCountOnStage : TearlessGateBufTriggerable
 {
-	public TearlessGateBufDropOrTriggerEventByFishCoinCountOnStage(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	public TearlessGateBufDropOrTriggerEventByFishCoinCountOnStage(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	protected override void _0024cpe()
+	protected override void _0024rqe()
 	{
-		int num = m_env._0024COe() / Config.P1;
-		if (_0024cMc() != 0)
+		int num = m_env._0024RPe() / Config.P1;
+		if (_0024qnc() != 0)
 		{
-			m_env._0024Doe(Config.ID, _0024cMc(), num);
+			m_env._0024Spe(Config.ID, _0024qnc(), num);
 		}
-		if (_0024CMc() != 0)
+		if (_0024Qnc() != 0)
 		{
 			while (num > 0)
 			{
-				m_env._0024Foe(_0024Zmc(), _0024CMc());
+				m_env._0024Upe(_0024Nnc(), _0024Qnc());
 				num--;
 			}
 		}
 	}
 
-	private int _0024cMc()
+	private int _0024qnc()
 	{
 		return Config.P2;
 	}
 
-	private int _0024CMc()
+	private int _0024Qnc()
 	{
 		return Config.P3;
 	}

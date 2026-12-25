@@ -63,13 +63,13 @@ public sealed class StorySummaryDataSectionNtf : IMessage<StorySummaryDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public StorySummaryDataSectionNtf(StorySummaryDataSectionNtf _1)
+	public StorySummaryDataSectionNtf(StorySummaryDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		ItemInfos_ = _1.ItemInfos_.Clone();
-		CataLogRewards_ = _1.CataLogRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		ItemInfos_ = p1.ItemInfos_.Clone();
+		CataLogRewards_ = p1.CataLogRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class StorySummaryDataSectionNtf : IMessage<StorySummaryDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as StorySummaryDataSectionNtf);
+		return Equals(p1 as StorySummaryDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(StorySummaryDataSectionNtf _1)
+	public bool Equals(StorySummaryDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!ItemInfos_.Equals(_1.ItemInfos_))
+		if (!ItemInfos_.Equals(p1.ItemInfos_))
 		{
 			return false;
 		}
-		if (!CataLogRewards.Equals(_1.CataLogRewards))
+		if (!CataLogRewards.Equals(p1.CataLogRewards))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class StorySummaryDataSectionNtf : IMessage<StorySummaryDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		ItemInfos_.WriteTo(_1, _repeated_ItemInfos_codec);
-		CataLogRewards_.WriteTo(_1, _map_CataLogRewards_codec);
+		ItemInfos_.WriteTo(p1, _repeated_ItemInfos_codec);
+		CataLogRewards_.WriteTo(p1, _map_CataLogRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,39 +167,39 @@ public sealed class StorySummaryDataSectionNtf : IMessage<StorySummaryDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(StorySummaryDataSectionNtf _1)
+	public void MergeFrom(StorySummaryDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			ItemInfos_.Add(_1.ItemInfos_);
-			CataLogRewards_.Add(_1.CataLogRewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ItemInfos_.Add(p1.ItemInfos_);
+			CataLogRewards_.Add(p1.CataLogRewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				ItemInfos_.AddEntriesFrom(_1, _repeated_ItemInfos_codec);
+				ItemInfos_.AddEntriesFrom(p1, _repeated_ItemInfos_codec);
 				break;
 			case 26u:
-				CataLogRewards_.AddEntriesFrom(_1, _map_CataLogRewards_codec);
+				CataLogRewards_.AddEntriesFrom(p1, _map_CataLogRewards_codec);
 				break;
 			}
 		}

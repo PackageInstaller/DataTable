@@ -15,33 +15,33 @@ public class DramaCameraRadialBlur : DramaBase
 
 	private float m_intensity = 0.025f;
 
-	public override bool TryGet(string _1, ref float _1)
+	public override bool TryGet(string p1, ref float p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "Duration":
-			_1 = m_duration;
+			p2 = m_duration;
 			return true;
 		case "Intensity":
-			_1 = m_intensity;
+			p2 = m_intensity;
 			return true;
 		default:
-			return base.TryGet(_1, ref _1);
+			return base.TryGet(p1, ref p2);
 		}
 	}
 
-	public override void Set(string _1, float _1)
+	public override void Set(string p1, float p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "Duration":
-			m_duration = _1;
+			m_duration = p2;
 			break;
 		case "Intensity":
-			m_intensity = _1;
+			m_intensity = p2;
 			break;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -55,9 +55,9 @@ public class DramaCameraRadialBlur : DramaBase
 		return true;
 	}
 
-	public override bool SetDataFromActionProcess(ActionProcess _1)
+	public override bool SetDataFromActionProcess(ActionProcess p1)
 	{
-		return base.SetDataFromActionProcess(_1);
+		return base.SetDataFromActionProcess(p1);
 	}
 
 	protected override void OnStart()
@@ -68,14 +68,14 @@ public class DramaCameraRadialBlur : DramaBase
 			{
 				m_tweener.Kill(complete: true);
 			}
-			MonoSingleton<BattleSceneCameraManager>.Instance.UnitySceneRadialBlur(_1: true, m_intensity);
+			MonoSingleton<BattleSceneCameraManager>.Instance.UnitySceneRadialBlur(p1: true, m_intensity);
 			int i = 1;
-			m_tweener = DOTween.To(() => i, (int num) =>
+			m_tweener = DOTween.To(() => i, (int p1) =>
 			{
-				i = num;
+				i = p1;
 			}, 1, m_duration).OnComplete(() =>
 			{
-				MonoSingleton<BattleSceneCameraManager>.Instance.UnitySceneRadialBlur(false);
+				MonoSingleton<BattleSceneCameraManager>.Instance.UnitySceneRadialBlur(p1: false);
 				OnCompelteShake();
 			});
 		}

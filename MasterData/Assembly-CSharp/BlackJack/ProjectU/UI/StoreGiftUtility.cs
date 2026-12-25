@@ -13,52 +13,53 @@ public class StoreGiftUtility
 		StoreId.StoreId_NewPlayerLimitGift,
 		StoreId.StoreId_Gift,
 		StoreId.StoreId_SpGift,
+		StoreId.StoreId_EveryStore,
 		StoreId.StoreId_BackGift,
 		StoreId.StoreId_LevelGift
 	};
 
-	public static int GetValidGiftWareItems(StoreId _1, out List<GiftWareItemData> _1, HashSet<int> _1 = null, bool _1 = false)
+	public static int GetValidGiftWareItems(StoreId p1, out List<GiftWareItemData> p2, HashSet<int> p3 = null, bool p4 = false)
 	{
-		_1 = new List<GiftWareItemData>();
-		List<GiftWareItemData> _2 = new List<GiftWareItemData>();
-		int num = 0 + GetFixedGiftItems(_1, out _2, _1, _1);
-		if (!_1 && _2 != null)
+		p2 = new List<GiftWareItemData>();
+		List<GiftWareItemData> p5 = new List<GiftWareItemData>();
+		int num = 0 + GetFixedGiftItems(p1, out p5, p3, p4);
+		if (!p4 && p5 != null)
 		{
-			_1.AddRange(_2);
+			p2.AddRange(p5);
 		}
-		List<GiftWareItemData> _3 = new List<GiftWareItemData>();
-		int result = num + GetGiftStoreItems(_1, out _3, _1, _1);
-		if (!_1 && _3 != null)
+		List<GiftWareItemData> p6 = new List<GiftWareItemData>();
+		int result = num + GetGiftStoreItems(p1, out p6, p3, p4);
+		if (!p4 && p6 != null)
 		{
-			_1.AddRange(_3);
+			p2.AddRange(p6);
 		}
 		return result;
 	}
 
-	private static int GetGiftStoreItems(StoreId _1, out List<GiftWareItemData> _1, HashSet<int> _1 = null, bool _1 = false)
+	private static int GetGiftStoreItems(StoreId p1, out List<GiftWareItemData> p2, HashSet<int> p3 = null, bool p4 = false)
 	{
 		int num = 0;
-		_1 = new List<GiftWareItemData>();
+		p2 = new List<GiftWareItemData>();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		foreach (KeyValuePair<int, ConfigDataGiftStoreItemInfo> item in ConfigDataLoader.Instance.GetAllConfigDataGiftStoreItemInfo())
 		{
-			if (_1 != null && !IsGiftStoreGoodsContainItem(item.Value, _1))
+			if (p3 != null && !IsGiftStoreGoodsContainItem(item.Value, p3))
 			{
 				continue;
 			}
 			ConfigDataGiftStoreItemInfo value = item.Value;
 			bool flag = value.GiftType == GiftType.GiftType_Item || value.GiftType == GiftType.GiftType_BackFlow || value.GiftType == GiftType.GiftType_Collection;
-			if (!((value.StoreId == _1) & flag) || !GameStaticVar.gamePlayer._0024lxd(value) || !GameDoPay.CheckGoods(value.CommodityID))
+			if (!((value.StoreId == p1) & flag) || !GameStaticVar.gamePlayer._0024nyd(value) || !GameDoPay.CheckGoods(value.CommodityID))
 			{
 				continue;
 			}
-			GiftStoreItem giftStoreItem = GameStaticVar.gamePlayer._0024lzD(value.ID);
+			GiftStoreItem giftStoreItem = GameStaticVar.gamePlayer._0024nae(value.ID);
 			if (StoreGiftPanel.IsValidGiftGood(value, giftStoreItem, currServerTime, value.StoreId == StoreId.StoreId_NewPlayerLimitGift))
 			{
 				num++;
-				if (!_1)
+				if (!p4)
 				{
-					_1.Add(new GiftWareItemData
+					p2.Add(new GiftWareItemData
 					{
 						ItemCfg = value,
 						StoreItem = giftStoreItem
@@ -69,54 +70,54 @@ public class StoreGiftUtility
 		return num;
 	}
 
-	private static int GetFixedGiftItems(StoreId _1, out List<GiftWareItemData> _1, HashSet<int> _1 = null, bool _1 = false)
+	private static int GetFixedGiftItems(StoreId p1, out List<GiftWareItemData> p2, HashSet<int> p3 = null, bool p4 = false)
 	{
 		int num = 0;
-		_1 = new List<GiftWareItemData>();
+		p2 = new List<GiftWareItemData>();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		StoreId fixedStoreIdByGift = GetFixedStoreIdByGift(_1);
+		StoreId fixedStoreIdByGift = GetFixedStoreIdByGift(p1);
 		if (fixedStoreIdByGift == StoreId.StoreId_None)
 		{
 			return num;
 		}
-		if (_1 != null && fixedStoreIdByGift == StoreId.StoreId_GiftFree)
+		if (p3 != null && fixedStoreIdByGift == StoreId.StoreId_GiftFree)
 		{
 			return num;
 		}
-		FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD((int)fixedStoreIdByGift);
+		FixedStore fixedStore = GameStaticVar.gamePlayer._0024fvD((int)fixedStoreIdByGift);
 		if (fixedStore == null)
 		{
 			return num;
 		}
-		foreach (FixedStoreItem item in fixedStore._0024kib())
+		foreach (FixedStoreItem item in fixedStore._0024qIb())
 		{
-			if ((_1 == null || IsItemContainFilterItem(item.Cfg.ItemId, _1)) && StoreGoldPanel.IsShouldShow(item))
+			if ((p3 == null || IsItemContainFilterItem(item.Cfg.ItemId, p3)) && StoreGoldPanel.IsShouldShow(item))
 			{
 				num++;
-				if (!_1)
+				if (!p4)
 				{
-					_1.Add(new GiftWareItemData
+					p2.Add(new GiftWareItemData
 					{
 						ItemCfg = null,
 						StoreItem = null,
 						ItemGold = new GoldWareItemData
 						{
-							currencyType = item._0024nHb(),
-							info = item._0024MHb(),
-							price = item._0024NHb(currServerTime),
-							storeitemId = item._0024mHb(),
-							storeitemIdx = _1.Count,
-							showrefresh = item._0024XHb(),
-							refreshTime = item._0024yHb(),
-							limittimes = item._0024THb(),
-							maxtimes = item._0024uHb(),
+							currencyType = item._0024tib(),
+							info = item._0024Sib(),
+							price = item._0024Tib(currServerTime),
+							storeitemId = item._0024sib(),
+							storeitemIdx = p2.Count,
+							showrefresh = item._0024DIb(),
+							refreshTime = item._0024eIb(),
+							limittimes = item._0024Zib(),
+							maxtimes = item._0024aIb(),
 							refreshType = item.RefreshType,
 							resetParam = item.ResetParam,
 							lockedType = item.LockType,
-							lockParam1 = item._0024dib(),
-							lockLevel = item._0024Dib(),
-							normalprice = item._0024tHb(),
-							hasdiscount = item._0024PHb(currServerTime),
+							lockParam1 = item._0024jIb(),
+							lockLevel = item._0024JIb(),
+							normalprice = item._0024zib(),
+							hasdiscount = item._0024Vib(currServerTime),
 							itemrandom = null,
 							itemfix = item
 						}
@@ -127,26 +128,26 @@ public class StoreGiftUtility
 		return num;
 	}
 
-	private static bool IsGiftStoreGoodsContainItem(ConfigDataGiftStoreItemInfo _1, HashSet<int> _1)
+	private static bool IsGiftStoreGoodsContainItem(ConfigDataGiftStoreItemInfo p1, HashSet<int> p2)
 	{
-		if (_1.Reward.Any((ItemInfo itemInfo) => IsItemContainFilterItem(itemInfo.ItemId, _1)))
+		if (p1.Reward.Any((ItemInfo itemInfo) => IsItemContainFilterItem(itemInfo.ItemId, p2)))
 		{
 			return true;
 		}
-		if (_1.GiftType != GiftType.GiftType_Collection)
+		if (p1.GiftType != GiftType.GiftType_Collection)
 		{
 			return false;
 		}
-		return ConfigDataLoader.Instance.GetConfigDataCollectionParamInfo(_1.ID)?.AllChoices.Any((List<ItemInfo> source) => source.Any((ItemInfo itemInfo) => IsItemContainFilterItem(itemInfo.ItemId, _1))) ?? false;
+		return ConfigDataLoader.Instance.GetConfigDataCollectionParamInfo(p1.ID)?.AllChoices.Any((List<ItemInfo> source) => source.Any((ItemInfo itemInfo) => IsItemContainFilterItem(itemInfo.ItemId, p2))) ?? false;
 	}
 
-	private static bool IsItemContainFilterItem(int _1, HashSet<int> _1)
+	private static bool IsItemContainFilterItem(int p1, HashSet<int> p2)
 	{
-		if (_1.Contains(_1))
+		if (p2.Contains(p1))
 		{
 			return true;
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null)
 		{
 			return false;
@@ -157,7 +158,7 @@ public class StoreGiftUtility
 			{
 				return false;
 			}
-			if (IsDropGroupContainItem(configDataItemInfo.FunParams.get_Item(0), _1))
+			if (IsDropGroupContainItem(configDataItemInfo.FunParams.get_Item(0), p2))
 			{
 				return true;
 			}
@@ -168,14 +169,14 @@ public class StoreGiftUtility
 			{
 				return false;
 			}
-			return ConfigDataLoader.Instance.GetConfigDataTreasureBoxItemInfo(configDataItemInfo.FunParams.get_Item(0))?.Items.Any((ItemInfo itemInfo) => _1.Contains(itemInfo.ItemId)) ?? false;
+			return ConfigDataLoader.Instance.GetConfigDataTreasureBoxItemInfo(configDataItemInfo.FunParams.get_Item(0))?.Items.Any((ItemInfo itemInfo) => p2.Contains(itemInfo.ItemId)) ?? false;
 		}
 		return false;
 	}
 
-	private static bool IsDropGroupContainItem(int _1, HashSet<int> _1)
+	private static bool IsDropGroupContainItem(int p1, HashSet<int> p2)
 	{
-		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(_1);
+		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(p1);
 		if (configDataDropGroupInfo == null)
 		{
 			return false;
@@ -185,7 +186,7 @@ public class StoreGiftUtility
 			foreach (int randomDropId in configDataDropGroupInfo.RandomDropIds)
 			{
 				ConfigDataRandomDropRewardInfo configDataRandomDropRewardInfo = ConfigDataLoader.Instance.GetConfigDataRandomDropRewardInfo(randomDropId);
-				if (configDataRandomDropRewardInfo != null && configDataRandomDropRewardInfo.ShowItems != null && configDataRandomDropRewardInfo.ShowItems.Any((ItemInfo itemInfo) => _1.Contains(itemInfo.ItemId)))
+				if (configDataRandomDropRewardInfo != null && configDataRandomDropRewardInfo.ShowItems != null && configDataRandomDropRewardInfo.ShowItems.Any((ItemInfo itemInfo) => p2.Contains(itemInfo.ItemId)))
 				{
 					return true;
 				}
@@ -193,25 +194,25 @@ public class StoreGiftUtility
 			foreach (int constantDropId in configDataDropGroupInfo.ConstantDropIds)
 			{
 				ConfigDataDropRewardInfo configDataDropRewardInfo = ConfigDataLoader.Instance.GetConfigDataDropRewardInfo(constantDropId);
-				if (configDataDropRewardInfo != null && configDataDropRewardInfo.DropRewards != null && configDataDropRewardInfo.DropRewards.Any((ItemInfo itemInfo) => _1.Contains(itemInfo.ItemId)))
+				if (configDataDropRewardInfo != null && configDataDropRewardInfo.DropRewards != null && configDataDropRewardInfo.DropRewards.Any((ItemInfo itemInfo) => p2.Contains(itemInfo.ItemId)))
 				{
 					return true;
 				}
 			}
 		}
-		else if (configDataDropGroupInfo.ShowItems != null && configDataDropGroupInfo.ShowItems.Any((ItemInfo itemInfo) => _1.Contains(itemInfo.ItemId)))
+		else if (configDataDropGroupInfo.ShowItems != null && configDataDropGroupInfo.ShowItems.Any((ItemInfo itemInfo) => p2.Contains(itemInfo.ItemId)))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static StoreId GetGiftStoreIdOfContainFilterItem(int _1)
+	public static StoreId GetGiftStoreIdOfContainFilterItem(int p1)
 	{
-		HashSet<int> hashSet = new HashSet<int> { _1 };
+		HashSet<int> p2 = new HashSet<int> { p1 };
 		foreach (StoreId showFilterStoreId in ShowFilterStoreIds)
 		{
-			if (GetValidGiftWareItems(showFilterStoreId, out var _, hashSet, _1: true) > 0)
+			if (GetValidGiftWareItems(showFilterStoreId, out var _, p2, p4: true) > 0)
 			{
 				return showFilterStoreId;
 			}
@@ -219,16 +220,16 @@ public class StoreGiftUtility
 		return StoreId.StoreId_None;
 	}
 
-	public static int GetFilterIndexWhichContainItem(int _1)
+	public static int GetFilterIndexWhichContainItem(int p1)
 	{
-		return ConfigDataLoader.Instance.GetAllConfigDataGiftItemFilter().Values.ToList().FindIndex((ConfigDataGiftItemFilter configDataGiftItemFilter) => configDataGiftItemFilter.FilterItems.Select((FilterItem filterItem) => filterItem.ItemId).Contains(_1));
+		return ConfigDataLoader.Instance.GetAllConfigDataGiftItemFilter().Values.ToList().FindIndex((ConfigDataGiftItemFilter configDataGiftItemFilter) => configDataGiftItemFilter.FilterItems.Select((FilterItem filterItem) => filterItem.ItemId).Contains(p1));
 	}
 
-	public static StoreId GetFixedStoreIdByGift(StoreId _1)
+	public static StoreId GetFixedStoreIdByGift(StoreId p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
-			StoreId.StoreId_SpGift => StoreId.StoreId_GiftFree, 
+			StoreId.StoreId_EveryStore => StoreId.StoreId_GiftFree, 
 			StoreId.StoreId_LevelGift => StoreId.StoreId_LevelGiftFree, 
 			StoreId.StoreId_NewPlayerLimitGift => StoreId.StoreId_NewPlayerLimitGiftFree, 
 			_ => StoreId.StoreId_None, 

@@ -67,48 +67,48 @@ public class CaveRaidSelectUIController : UIControllerBase
 		InitCommonItemCtrl(m_itemDummyRoot);
 	}
 
-	public void PlayShowAnim(Action _1)
+	public void PlayShowAnim(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	public void UpdateView(CaveRaidGroupInfo _1, CaveRaidInfo _1, MountainSeasonState _1)
+	public void UpdateView(CaveRaidGroupInfo p1, CaveRaidInfo p2, MountainSeasonState p3)
 	{
 		int b = -1;
 		int a = -1;
-		for (int i = 0; i < _1.itemInfoList.Count; i++)
+		for (int i = 0; i < p1.itemInfoList.Count; i++)
 		{
-			CaveRaidInfo caveRaidInfo = _1.itemInfoList.get_Item(i) as CaveRaidInfo;
+			CaveRaidInfo caveRaidInfo = p1.itemInfoList.get_Item(i) as CaveRaidInfo;
 			if (i < m_trainItemCtrlList.Count)
 			{
-				bool flag = caveRaidInfo == _1;
+				bool flag = caveRaidInfo == p2;
 				bool flag2 = !caveRaidInfo.isUnlocked;
 				CaveRaidSelectTrailItemUIController caveRaidSelectTrailItemUIController = m_trainItemCtrlList.get_Item(i);
-				caveRaidSelectTrailItemUIController.SetActiveSafely(_1: true);
+				caveRaidSelectTrailItemUIController.SetActiveSafely(p2: true);
 				caveRaidSelectTrailItemUIController.UpdateView(caveRaidInfo);
 				caveRaidSelectTrailItemUIController.RefreshCtrlState(flag2, flag);
 				if (!flag2)
 				{
 					b = i;
 				}
-				if ((_1 != MountainSeasonState.NotStart) & flag)
+				if ((p3 != MountainSeasonState.NotStart) & flag)
 				{
 					a = i;
 				}
-				caveRaidSelectTrailItemUIController.RefreshRunningState(_1, flag);
+				caveRaidSelectTrailItemUIController.RefreshRunningState(p3, flag);
 			}
 		}
-		for (int j = _1.itemInfoList.Count; j < m_trainItemCtrlList.Count; j++)
+		for (int j = p1.itemInfoList.Count; j < m_trainItemCtrlList.Count; j++)
 		{
-			m_trainItemCtrlList.get_Item(j).SetActiveSafely(_1: false);
+			m_trainItemCtrlList.get_Item(j).SetActiveSafely(p2: false);
 		}
-		m_startBtnState.SetToUIStateExtra((_1 == MountainSeasonState.Completed) ? "Grey" : "Normal");
+		m_startBtnState.SetToUIStateExtra((p3 == MountainSeasonState.Completed) ? "Grey" : "Normal");
 		int num = Mathf.Min(a, b);
 		if (num < 0)
 		{
@@ -124,24 +124,24 @@ public class CaveRaidSelectUIController : UIControllerBase
 			m_stageScroll.horizontalNormalizedPosition = 0f;
 		}
 		UpdateResourceGroup();
-		if (_1 != null)
+		if (p2 != null)
 		{
-			UIUtility.RefreshItemCtrlListByDropGroup(m_commonItemCtrlList, _1.config.Preview);
+			UIUtility.RefreshItemCtrlListByDropGroup(m_commonItemCtrlList, p2.config.Preview);
 		}
 	}
 
-	public void Select(CaveRaidInfo _1)
+	public void Select(CaveRaidInfo p1)
 	{
-		UIUtility.RefreshItemCtrlListByDropGroup(m_commonItemCtrlList, _1.config.Preview);
+		UIUtility.RefreshItemCtrlListByDropGroup(m_commonItemCtrlList, p1.config.Preview);
 		for (int i = 0; i < m_trainItemCtrlList.Count; i++)
 		{
 			CaveRaidSelectTrailItemUIController caveRaidSelectTrailItemUIController = m_trainItemCtrlList.get_Item(i);
 			if (caveRaidSelectTrailItemUIController.info != null)
 			{
-				bool flag = caveRaidSelectTrailItemUIController.info == _1;
-				MountainSeasonState mountainSeasonState = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024Myd() : MountainSeasonState.NotStart);
+				bool flag = caveRaidSelectTrailItemUIController.info == p1;
+				MountainSeasonState p2 = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024Ozd() : MountainSeasonState.NotStart);
 				m_trainItemCtrlList.get_Item(i).Select(flag);
-				m_trainItemCtrlList.get_Item(i).RefreshRunningState(mountainSeasonState, flag);
+				m_trainItemCtrlList.get_Item(i).RefreshRunningState(p2, flag);
 			}
 		}
 	}
@@ -174,29 +174,29 @@ public class CaveRaidSelectUIController : UIControllerBase
 		}
 	}
 
-	private void OnClicked(CaveRaidInfo _1)
+	private void OnClicked(CaveRaidInfo p1)
 	{
 		if (actionOnClicked != null)
 		{
-			actionOnClicked(_1);
+			actionOnClicked(p1);
 		}
 	}
 
-	private void InitTrainItemCtrl(GameObject _1)
+	private void InitTrainItemCtrl(GameObject p1)
 	{
-		for (int i = 0; i < _1.transform.childCount; i++)
+		for (int i = 0; i < p1.transform.childCount; i++)
 		{
-			CaveRaidSelectTrailItemUIController caveRaidSelectTrailItemUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidSelectTrailItemUIController>(_1.transform.GetChild(i).gameObject);
+			CaveRaidSelectTrailItemUIController caveRaidSelectTrailItemUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidSelectTrailItemUIController>(p1.transform.GetChild(i).gameObject);
 			caveRaidSelectTrailItemUIController.actionOnClicked = OnClicked;
 			m_trainItemCtrlList.Add(caveRaidSelectTrailItemUIController);
 		}
 	}
 
-	private void InitCommonItemCtrl(GameObject _1)
+	private void InitCommonItemCtrl(GameObject p1)
 	{
-		for (int i = 0; i < _1.transform.childCount; i++)
+		for (int i = 0; i < p1.transform.childCount; i++)
 		{
-			CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(_1.transform.GetChild(i), true, false);
+			CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(p1.transform.GetChild(i), p2: true, p3: false);
 			m_commonItemCtrlList.Add(item);
 		}
 	}
@@ -205,11 +205,11 @@ public class CaveRaidSelectUIController : UIControllerBase
 	{
 		if (PlayerContextBase.GetInstance() is ProjectUPlayerContext projectUPlayerContext)
 		{
-			TimeSpan timeSpan = projectUPlayerContext.GamePlayer._0024jYD() - projectUPlayerContext.GetCurrServerTime();
-			int num = (int)timeSpan.TotalSeconds;
+			TimeSpan p = projectUPlayerContext.GamePlayer._0024lZD() - projectUPlayerContext.GetCurrServerTime();
+			int num = (int)p.TotalSeconds;
 			if (m_leftSec != num)
 			{
-				m_leftTimeText.text = UIUtility.TimeSpanToString4(timeSpan);
+				m_leftTimeText.text = UIUtility.TimeSpanToString4(p);
 				m_leftSec = num;
 			}
 		}

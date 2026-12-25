@@ -13,7 +13,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class DestinyUISkillTask(string _1) : UITask(_1)
+public sealed class DestinyUISkillTask(string p1) : UITask(p1)
 {
 	public DesitnyUISkillController m_mainCtrl;
 
@@ -68,34 +68,34 @@ public sealed class DestinyUISkillTask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_XingLie_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		InitDataFromIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_XingLie_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		InitDataFromIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_XingLie_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -142,9 +142,9 @@ public sealed class DestinyUISkillTask(string _1) : UITask(_1)
 		m_charChooseUICtrl = m_uiCtrlArray[1] as CharacterChooseUIController;
 		m_charChooseUICtrl.SetButtonClickListener("m_closeButton", EventOnClickCloseChooseChar);
 		m_charChooseUICtrl.EventOnUpdateViewInListAndDetail += OnCharChange;
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.QuickChgChar, OnCharChange);
-		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.CharacterOneClickDestinyOneGrade, OnDestinyGrade);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnBagItemChange);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.QuickChgChar, OnCharChange);
+		Singleton<EventManager>.Instance._0024xob<int, int>(EventID.CharacterOneClickDestinyOneGrade, OnDestinyGrade);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnBagItemChange);
 	}
 
 	protected override void OnStop()
@@ -153,65 +153,65 @@ public sealed class DestinyUISkillTask(string _1) : UITask(_1)
 		{
 			CommonUITask.Instance.UnLockTeamInvite(ETeamInviteLockType.Destiny);
 		}
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		_ = PlayerContext;
 		base.OnStop();
 	}
 
 	protected override void OnPause()
 	{
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		base.OnPause();
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.QuickChgChar, OnCharChange);
-		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.CharacterOneClickDestinyOneGrade, OnDestinyGrade);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnBagItemChange);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.QuickChgChar, OnCharChange);
+		Singleton<EventManager>.Instance._0024Zob<int, int>(EventID.CharacterOneClickDestinyOneGrade, OnDestinyGrade);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnBagItemChange);
 		base.ClearAllContextAndRes();
 	}
 
-	public void OnUITaskStopOrPause(string _1)
+	public void OnUITaskStopOrPause(string p1)
 	{
-		if (_1 == typeof(ItemGetApproachUITask).Name && State == TaskState.Running && null != m_mainCtrl)
+		if (p1 == typeof(ItemGetApproachUITask).Name && State == TaskState.Running && null != m_mainCtrl)
 		{
 			m_mainCtrl.RefreshUpgradeMat();
 		}
 	}
 
-	private void OnCharChange(int _1)
+	private void OnCharChange(int p1)
 	{
 		if (State == TaskState.Running)
 		{
-			m_ChrID = _1;
+			m_ChrID = p1;
 			(m_currIntent as UIIntentCustom).SetParam("CharID", m_ChrID);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnDestinyGrade(int _1, int _1)
+	private void OnDestinyGrade(int p1, int p2)
 	{
-		if (_1 != m_ChrID)
+		if (p1 != m_ChrID)
 		{
 			return;
 		}
-		ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(_1);
+		ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(p2);
 		if (configDataCharacterStargazingStepInfo == null)
 		{
-			Debug.LogError($"[DestinyUISkillTask] OnDestinyGrade: confStepInfo {_1} is null!");
+			Debug.LogError($"[DestinyUISkillTask] OnDestinyGrade: confStepInfo {p2} is null!");
 			return;
 		}
-		Debug.Log($"[DestinyUISkillTask] OnDestinyGrade: {_1}, {_1}, {configDataCharacterStargazingStepInfo.StepType}");
+		Debug.Log($"[DestinyUISkillTask] OnDestinyGrade: {p1}, {p2}, {configDataCharacterStargazingStepInfo.StepType}");
 		if (configDataCharacterStargazingStepInfo.StepType == StargazingStepType.StargazingStepType_Normal)
 		{
-			m_mainCtrl.OnLevelUpAck(0, _1, _1);
+			m_mainCtrl.OnLevelUpAck(0, p1, p2);
 		}
 		else
 		{
-			m_mainCtrl.OnCenterStepChange(_1);
+			m_mainCtrl.OnCenterStepChange(p2);
 		}
 	}
 
@@ -253,23 +253,23 @@ public sealed class DestinyUISkillTask(string _1) : UITask(_1)
 
 	private void SwitchToNormalUI()
 	{
-		m_mainCtrl.m_charSwitchButton.SetActiveSafely(_1: true);
-		m_mainCtrl.m_gongXiuButton.SetActiveSafely(_1: true);
-		m_mainCtrl.m_btnCenterPanelClose.SetActiveSafely(_1: true);
+		m_mainCtrl.m_charSwitchButton.SetActiveSafely(p2: true);
+		m_mainCtrl.m_gongXiuButton.SetActiveSafely(p2: true);
+		m_mainCtrl.m_btnCenterPanelClose.SetActiveSafely(p2: true);
 	}
 
 	private void SwitchToEquipSeparatorUI()
 	{
-		m_mainCtrl.m_starupgo.SetActiveSafely(_1: false);
+		m_mainCtrl.m_starupgo.SetActiveSafely(p2: false);
 		m_mainCtrl.OpenCenterStep();
-		m_mainCtrl.m_charSwitchButton.SetActiveSafely(_1: false);
-		m_mainCtrl.m_gongXiuButton.SetActiveSafely(_1: false);
-		m_mainCtrl.m_btnCenterPanelClose.SetActiveSafely(_1: false);
+		m_mainCtrl.m_charSwitchButton.SetActiveSafely(p2: false);
+		m_mainCtrl.m_gongXiuButton.SetActiveSafely(p2: false);
+		m_mainCtrl.m_btnCenterPanelClose.SetActiveSafely(p2: false);
 	}
 
-	private void InitDataFromIntent(UIIntent _1)
+	private void InitDataFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_ChrID = uIIntentCustom.GetStructParam<int>("CharID");
 			m_equipSeparatorType = uIIntentCustom.GetStructParam<EquipSeparatorType>("EquipSeparatorType");
@@ -281,15 +281,15 @@ public sealed class DestinyUISkillTask(string _1) : UITask(_1)
 		}
 	}
 
-	private void PlayUIProcessSafe(UIProcess _1, Action<UIProcess, bool> _1 = null)
+	private void PlayUIProcessSafe(UIProcess p1, Action<UIProcess, bool> p2 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlayUIProcess(_1, _1: true, _1);
+			PlayUIProcess(p1, p2: true, p2);
 		}
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
@@ -309,27 +309,27 @@ public sealed class DestinyUISkillTask(string _1) : UITask(_1)
 		}, FadeStyle.Black, -1f, 0f);
 	}
 
-	private void OnSkillExplainButtonClick(UIControllerBase _1)
+	private void OnSkillExplainButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_CharacterStargazingLevelUp);
 	}
 
-	public void OnSkillExplainCenterStepButtonClick(UIControllerBase _1)
+	public void OnSkillExplainCenterStepButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_FetterBigStar);
 	}
 
-	public void OnGongSuButtonClick(UIControllerBase _1)
+	public void OnGongSuButtonClick(UIControllerBase p1)
 	{
 		Pause();
 		DestinyUIAchievementTask.StartUITask(m_currIntent, m_ChrID);
 	}
 
-	private void OnOneGradeCb(UIControllerBase _1)
+	private void OnOneGradeCb(UIControllerBase p1)
 	{
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(m_ChrID);
-		IEnumerable<CharacterStargazingStepInfo> source = staticActor._0024DNC();
-		IEnumerable<CharacterStargazingStepInfo> source2 = staticActor._0024ENC();
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024snD(m_ChrID);
+		IEnumerable<CharacterStargazingStepInfo> source = staticActor._0024cOC();
+		IEnumerable<CharacterStargazingStepInfo> source2 = staticActor._0024dOC();
 		CharacterStargazingStepInfo characterStargazingStepInfo = source.FirstOrDefault((CharacterStargazingStepInfo characterStargazingStepInfo2) => characterStargazingStepInfo2.StepId == m_mainCtrl.m_stepCfg.ID);
 		if (characterStargazingStepInfo == null)
 		{
@@ -343,39 +343,39 @@ public sealed class DestinyUISkillTask(string _1) : UITask(_1)
 		DestinyOneGradeUITask.StartUITask(m_ChrID, characterStargazingStepInfo);
 	}
 
-	private void EventOnClickChooseChar(UIControllerBase _1)
+	private void EventOnClickChooseChar(UIControllerBase p1)
 	{
 		if (m_charChooseLayer != null && m_charChooseLayer.State != SceneLayerBase.LayerState.InStack)
 		{
 			SceneManager.Instance.PushLayer(m_charChooseLayer);
 		}
-		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(_1: true));
+		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(p1: true));
 		m_charChooseUICtrl.InitStatus(CharacterChooseUIFilterType.Destiny);
 		m_charChooseUICtrl.UpdateView(m_ChrID);
 	}
 
-	private void EventOnClickCloseChooseChar(UIControllerBase _1)
+	private void EventOnClickCloseChooseChar(UIControllerBase p1)
 	{
-		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			SceneManager.Instance.PopLayer(m_charChooseLayer);
 		});
 	}
 
-	public static void StartUITask(UIIntent _1, int _1, Action _1 = null)
+	public static void StartUITask(UIIntent p1, int p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(DestinyUISkillTask).Name);
-		uIIntentReturnable.SetParam("CharID", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(DestinyUISkillTask).Name);
+		uIIntentReturnable.SetParam("CharID", p2);
 		uIIntentReturnable.SetParam("EquipSeparatorType", EquipSeparatorType.EquipSeparatorType_Unknow);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3);
 	}
 
-	public static void StartUITask(UIIntent _1, StaticActor _1, EquipSeparatorType _1, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, StaticActor p2, EquipSeparatorType p3, Action<bool> p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(DestinyUISkillTask).Name);
-		uIIntentReturnable.SetParam("CharID", _1._0024MIC());
-		uIIntentReturnable.SetParam("StaticActor", _1);
-		uIIntentReturnable.SetParam("EquipSeparatorType", _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(DestinyUISkillTask).Name);
+		uIIntentReturnable.SetParam("CharID", p2._0024IJC());
+		uIIntentReturnable.SetParam("StaticActor", p2);
+		uIIntentReturnable.SetParam("EquipSeparatorType", p3);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p4);
 	}
 }

@@ -62,12 +62,12 @@ public class OPATBtnParentNewUIController : MonoBehaviour
 		m_activityBtnPool = new GameObjectPoolIns();
 		m_activityBtnPool.Setup(oPATBtnActivityUIController.gameObject, m_activtyBtnParent.gameObject);
 		m_activityBtnPool.m_list.Add(oPATBtnActivityUIController.gameObject);
-		oPATBtnActivityUIController.SetActiveSafely(_1: false);
+		oPATBtnActivityUIController.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateAllInfos(List<ILBOperationalActivityBase> _1, ILBOperationalActivityBase _1)
+	public void UpdateAllInfos(List<ILBOperationalActivityBase> p1, ILBOperationalActivityBase p2)
 	{
-		List<OperationalActivityBigType> typeLst = GetTypeLst(_1);
+		List<OperationalActivityBigType> typeLst = GetTypeLst(p1);
 		typeLst.Sort((OperationalActivityBigType key2, OperationalActivityBigType key) => BigTypesSortOrder.get_Item(key) - BigTypesSortOrder.get_Item(key2));
 		ulong num = 0uL;
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_typeBtnParent.gameObject, typeLst.Count);
@@ -79,7 +79,7 @@ public class OPATBtnParentNewUIController : MonoBehaviour
 			}
 			OPATBtnTypeUIController component = m_typeBtnParent.GetChild(num2).GetComponent<OPATBtnTypeUIController>();
 			component.EventTypeBtnClickCb = OnTypeBtnClickCb;
-			List<ulong> instanceIdsByType = GetInstanceIdsByType(_1, typeLst.get_Item(num2));
+			List<ulong> instanceIdsByType = GetInstanceIdsByType(p1, typeLst.get_Item(num2));
 			component.UpdateInfo(instanceIdsByType);
 			if (num2 == 0)
 			{
@@ -87,11 +87,11 @@ public class OPATBtnParentNewUIController : MonoBehaviour
 			}
 		}
 		ILBOperationalActivityBase iLBOperationalActivityBase = null;
-		if (!_1.Contains(_1) && num != 0)
+		if (!p1.Contains(p2) && num != 0)
 		{
-			foreach (ILBOperationalActivityBase item in _1)
+			foreach (ILBOperationalActivityBase item in p1)
 			{
-				if (item._0024PIe() == num)
+				if (item._0024Eke() == num)
 				{
 					iLBOperationalActivityBase = item;
 					break;
@@ -100,7 +100,7 @@ public class OPATBtnParentNewUIController : MonoBehaviour
 		}
 		else
 		{
-			iLBOperationalActivityBase = _1;
+			iLBOperationalActivityBase = p2;
 		}
 		if (iLBOperationalActivityBase != null)
 		{
@@ -112,9 +112,9 @@ public class OPATBtnParentNewUIController : MonoBehaviour
 		}
 	}
 
-	public void UpdateInfo(ILBOperationalActivityBase _1)
+	public void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		ulong num = _1?._0024PIe() ?? 0;
+		ulong num = p1?._0024Eke() ?? 0;
 		int childCount = m_typeBtnParent.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
@@ -132,7 +132,7 @@ public class OPATBtnParentNewUIController : MonoBehaviour
 			OPATBtnActivityUIController component2 = m_activtyBtnParent.GetChild(j).GetComponent<OPATBtnActivityUIController>();
 			if (component2.ActivityInstanceId == num)
 			{
-				component2.UpdateInfo(_1);
+				component2.UpdateInfo(p1);
 				break;
 			}
 		}
@@ -152,10 +152,10 @@ public class OPATBtnParentNewUIController : MonoBehaviour
 		}
 	}
 
-	public void SetSelectState(ILBOperationalActivityBase _1)
+	public void SetSelectState(ILBOperationalActivityBase p1)
 	{
-		m_lastSelectInfo = _1;
-		ulong item = _1?._0024PIe() ?? 0;
+		m_lastSelectInfo = p1;
+		ulong item = p1?._0024Eke() ?? 0;
 		int childCount = m_typeBtnParent.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
@@ -168,14 +168,14 @@ public class OPATBtnParentNewUIController : MonoBehaviour
 		}
 	}
 
-	private void OnTypeBtnClickCb(OPATBtnTypeUIController _1)
+	private void OnTypeBtnClickCb(OPATBtnTypeUIController p1)
 	{
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo((_1.m_activityInstanceIds != null && _1.m_activityInstanceIds.Count > 0) ? _1.m_activityInstanceIds.get_Item(0) : 0);
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo((p1.m_activityInstanceIds != null && p1.m_activityInstanceIds.Count > 0) ? p1.m_activityInstanceIds.get_Item(0) : 0);
 		OnActivityBtnClickCb(activityInfo);
-		ResetButtonScrollPos(0, (_1.m_activityInstanceIds != null) ? _1.m_activityInstanceIds.Count : 0);
+		ResetButtonScrollPos(0, (p1.m_activityInstanceIds != null) ? p1.m_activityInstanceIds.Count : 0);
 	}
 
-	private void UpdateTypeBtnSelect(OperationalActivityBigType _1)
+	private void UpdateTypeBtnSelect(OperationalActivityBigType p1)
 	{
 		int childCount = m_typeBtnParent.childCount;
 		List<ulong> list = null;
@@ -184,8 +184,8 @@ public class OPATBtnParentNewUIController : MonoBehaviour
 			OPATBtnTypeUIController component = m_typeBtnParent.GetChild(i).GetComponent<OPATBtnTypeUIController>();
 			if (component.gameObject.activeInHierarchy)
 			{
-				component.UpdateSelect(_1);
-				if (_1 == component.m_type)
+				component.UpdateSelect(p1);
+				if (p1 == component.m_type)
 				{
 					list = component.m_activityInstanceIds;
 				}
@@ -202,55 +202,55 @@ public class OPATBtnParentNewUIController : MonoBehaviour
 		}
 	}
 
-	private void OnActivityBtnClickCb(ILBOperationalActivityBase _1)
+	private void OnActivityBtnClickCb(ILBOperationalActivityBase p1)
 	{
 		if (EventToggleBtnClickCb != null)
 		{
-			EventToggleBtnClickCb(_1);
+			EventToggleBtnClickCb(p1);
 		}
 	}
 
-	private List<OperationalActivityBigType> GetTypeLst(List<ILBOperationalActivityBase> _1)
+	private List<OperationalActivityBigType> GetTypeLst(List<ILBOperationalActivityBase> p1)
 	{
 		List<OperationalActivityBigType> list = new List<OperationalActivityBigType>();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return list;
 		}
-		foreach (ILBOperationalActivityBase item in _1)
+		foreach (ILBOperationalActivityBase item in p1)
 		{
-			if (item != null && item._0024QIe() != null && !list.Contains(item._0024QIe().ActivityBigType))
+			if (item != null && item._0024Fke() != null && !list.Contains(item._0024Fke().ActivityBigType))
 			{
-				list.Add(item._0024QIe().ActivityBigType);
+				list.Add(item._0024Fke().ActivityBigType);
 			}
 		}
 		return list;
 	}
 
-	private List<ulong> GetInstanceIdsByType(List<ILBOperationalActivityBase> _1, OperationalActivityBigType _1)
+	private List<ulong> GetInstanceIdsByType(List<ILBOperationalActivityBase> p1, OperationalActivityBigType p2)
 	{
 		List<ulong> list = new List<ulong>();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return list;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = _1.get_Item(i);
-			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024QIe() != null && iLBOperationalActivityBase._0024QIe().ActivityBigType == _1)
+			ILBOperationalActivityBase iLBOperationalActivityBase = p1.get_Item(i);
+			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024Fke() != null && iLBOperationalActivityBase._0024Fke().ActivityBigType == p2)
 			{
-				list.Add(iLBOperationalActivityBase._0024PIe());
+				list.Add(iLBOperationalActivityBase._0024Eke());
 			}
 		}
 		return list;
 	}
 
-	private void ResetButtonScrollPos(int _1, int _1)
+	private void ResetButtonScrollPos(int p1, int p2)
 	{
 		LayoutRebuilder.ForceRebuildLayoutImmediate(m_buttonScrollRect.content);
 		Vector2 size = m_buttonScrollRect.content.rect.size;
 		Vector2 size2 = m_buttonScrollRect.viewport.rect.size;
 		VerticalLayoutGroup component = m_activtyBtnParent.GetComponent<VerticalLayoutGroup>();
-		m_buttonScrollRect.verticalNormalizedPosition = Mathf.Clamp01(1f - ((float)_1 / (float)_1 * (size.get_Item(1) - (float)component.padding.top - (float)component.padding.bottom + component.spacing) - component.spacing / 2f) / (size.get_Item(1) - size2.get_Item(1)));
+		m_buttonScrollRect.verticalNormalizedPosition = Mathf.Clamp01(1f - ((float)p1 / (float)p2 * (size.get_Item(1) - (float)component.padding.top - (float)component.padding.bottom + component.spacing) - component.spacing / 2f) / (size.get_Item(1) - size2.get_Item(1)));
 	}
 }

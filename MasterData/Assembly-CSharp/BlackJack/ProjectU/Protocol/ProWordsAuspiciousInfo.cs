@@ -115,17 +115,17 @@ public sealed class ProWordsAuspiciousInfo : IMessage<ProWordsAuspiciousInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProWordsAuspiciousInfo(ProWordsAuspiciousInfo _1)
+	public ProWordsAuspiciousInfo(ProWordsAuspiciousInfo p1)
 		: this()
 	{
-		ActivityId_ = _1.ActivityId_;
-		WordId2CountMap_ = _1.WordId2CountMap_.Clone();
-		ProcessingCoupletsInfo_ = ((_1.ProcessingCoupletsInfo_ != null) ? _1.ProcessingCoupletsInfo_.Clone() : null);
-		CompletedCoupletsList_ = _1.CompletedCoupletsList_.Clone();
-		Friend4PlayerGiveWordList_ = _1.Friend4PlayerGiveWordList_.Clone();
-		WordConfirmCount_ = _1.WordConfirmCount_;
-		ReceiveWordFromSystemList_ = _1.ReceiveWordFromSystemList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ActivityId_ = p1.ActivityId_;
+		WordId2CountMap_ = p1.WordId2CountMap_.Clone();
+		ProcessingCoupletsInfo_ = ((p1.ProcessingCoupletsInfo_ != null) ? p1.ProcessingCoupletsInfo_.Clone() : null);
+		CompletedCoupletsList_ = p1.CompletedCoupletsList_.Clone();
+		Friend4PlayerGiveWordList_ = p1.Friend4PlayerGiveWordList_.Clone();
+		WordConfirmCount_ = p1.WordConfirmCount_;
+		ReceiveWordFromSystemList_ = p1.ReceiveWordFromSystemList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -135,51 +135,51 @@ public sealed class ProWordsAuspiciousInfo : IMessage<ProWordsAuspiciousInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProWordsAuspiciousInfo);
+		return Equals(p1 as ProWordsAuspiciousInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProWordsAuspiciousInfo _1)
+	public bool Equals(ProWordsAuspiciousInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (!WordId2CountMap.Equals(_1.WordId2CountMap))
+		if (!WordId2CountMap.Equals(p1.WordId2CountMap))
 		{
 			return false;
 		}
-		if (!object.Equals(ProcessingCoupletsInfo, _1.ProcessingCoupletsInfo))
+		if (!object.Equals(ProcessingCoupletsInfo, p1.ProcessingCoupletsInfo))
 		{
 			return false;
 		}
-		if (!CompletedCoupletsList_.Equals(_1.CompletedCoupletsList_))
+		if (!CompletedCoupletsList_.Equals(p1.CompletedCoupletsList_))
 		{
 			return false;
 		}
-		if (!Friend4PlayerGiveWordList_.Equals(_1.Friend4PlayerGiveWordList_))
+		if (!Friend4PlayerGiveWordList_.Equals(p1.Friend4PlayerGiveWordList_))
 		{
 			return false;
 		}
-		if (WordConfirmCount != _1.WordConfirmCount)
+		if (WordConfirmCount != p1.WordConfirmCount)
 		{
 			return false;
 		}
-		if (!ReceiveWordFromSystemList_.Equals(_1.ReceiveWordFromSystemList_))
+		if (!ReceiveWordFromSystemList_.Equals(p1.ReceiveWordFromSystemList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -216,30 +216,30 @@ public sealed class ProWordsAuspiciousInfo : IMessage<ProWordsAuspiciousInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ActivityId);
 		}
-		WordId2CountMap_.WriteTo(_1, _map_WordId2CountMap_codec);
+		WordId2CountMap_.WriteTo(p1, _map_WordId2CountMap_codec);
 		if (ProcessingCoupletsInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(ProcessingCoupletsInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(ProcessingCoupletsInfo);
 		}
-		CompletedCoupletsList_.WriteTo(_1, _repeated_CompletedCoupletsList_codec);
-		Friend4PlayerGiveWordList_.WriteTo(_1, _repeated_Friend4PlayerGiveWordList_codec);
+		CompletedCoupletsList_.WriteTo(p1, _repeated_CompletedCoupletsList_codec);
+		Friend4PlayerGiveWordList_.WriteTo(p1, _repeated_Friend4PlayerGiveWordList_codec);
 		if (WordConfirmCount != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(WordConfirmCount);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(WordConfirmCount);
 		}
-		ReceiveWordFromSystemList_.WriteTo(_1, _repeated_ReceiveWordFromSystemList_codec);
+		ReceiveWordFromSystemList_.WriteTo(p1, _repeated_ReceiveWordFromSystemList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -271,72 +271,72 @@ public sealed class ProWordsAuspiciousInfo : IMessage<ProWordsAuspiciousInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProWordsAuspiciousInfo _1)
+	public void MergeFrom(ProWordsAuspiciousInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
-		WordId2CountMap_.Add(_1.WordId2CountMap_);
-		if (_1.ProcessingCoupletsInfo_ != null)
+		WordId2CountMap_.Add(p1.WordId2CountMap_);
+		if (p1.ProcessingCoupletsInfo_ != null)
 		{
 			if (ProcessingCoupletsInfo_ == null)
 			{
 				ProcessingCoupletsInfo_ = new ProCoupletsInfo();
 			}
-			ProcessingCoupletsInfo.MergeFrom(_1.ProcessingCoupletsInfo);
+			ProcessingCoupletsInfo.MergeFrom(p1.ProcessingCoupletsInfo);
 		}
-		CompletedCoupletsList_.Add(_1.CompletedCoupletsList_);
-		Friend4PlayerGiveWordList_.Add(_1.Friend4PlayerGiveWordList_);
-		if (_1.WordConfirmCount != 0)
+		CompletedCoupletsList_.Add(p1.CompletedCoupletsList_);
+		Friend4PlayerGiveWordList_.Add(p1.Friend4PlayerGiveWordList_);
+		if (p1.WordConfirmCount != 0)
 		{
-			WordConfirmCount = _1.WordConfirmCount;
+			WordConfirmCount = p1.WordConfirmCount;
 		}
-		ReceiveWordFromSystemList_.Add(_1.ReceiveWordFromSystemList_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		ReceiveWordFromSystemList_.Add(p1.ReceiveWordFromSystemList_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 18u:
-				WordId2CountMap_.AddEntriesFrom(_1, _map_WordId2CountMap_codec);
+				WordId2CountMap_.AddEntriesFrom(p1, _map_WordId2CountMap_codec);
 				break;
 			case 26u:
 				if (ProcessingCoupletsInfo_ == null)
 				{
 					ProcessingCoupletsInfo_ = new ProCoupletsInfo();
 				}
-				_1.ReadMessage(ProcessingCoupletsInfo_);
+				p1.ReadMessage(ProcessingCoupletsInfo_);
 				break;
 			case 32u:
 			case 34u:
-				CompletedCoupletsList_.AddEntriesFrom(_1, _repeated_CompletedCoupletsList_codec);
+				CompletedCoupletsList_.AddEntriesFrom(p1, _repeated_CompletedCoupletsList_codec);
 				break;
 			case 42u:
-				Friend4PlayerGiveWordList_.AddEntriesFrom(_1, _repeated_Friend4PlayerGiveWordList_codec);
+				Friend4PlayerGiveWordList_.AddEntriesFrom(p1, _repeated_Friend4PlayerGiveWordList_codec);
 				break;
 			case 48u:
-				WordConfirmCount = _1.ReadInt32();
+				WordConfirmCount = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
-				ReceiveWordFromSystemList_.AddEntriesFrom(_1, _repeated_ReceiveWordFromSystemList_codec);
+				ReceiveWordFromSystemList_.AddEntriesFrom(p1, _repeated_ReceiveWordFromSystemList_codec);
 				break;
 			}
 		}

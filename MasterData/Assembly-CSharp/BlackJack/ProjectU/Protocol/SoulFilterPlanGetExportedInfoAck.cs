@@ -71,13 +71,13 @@ public sealed class SoulFilterPlanGetExportedInfoAck : IMessage<SoulFilterPlanGe
 	}
 
 	[DebuggerNonUserCode]
-	public SoulFilterPlanGetExportedInfoAck(SoulFilterPlanGetExportedInfoAck _1)
+	public SoulFilterPlanGetExportedInfoAck(SoulFilterPlanGetExportedInfoAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Sharer_ = ((_1.Sharer_ != null) ? _1.Sharer_.Clone() : null);
-		FilterPlanInfos_ = _1.FilterPlanInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Sharer_ = ((p1.Sharer_ != null) ? p1.Sharer_.Clone() : null);
+		FilterPlanInfos_ = p1.FilterPlanInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class SoulFilterPlanGetExportedInfoAck : IMessage<SoulFilterPlanGe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SoulFilterPlanGetExportedInfoAck);
+		return Equals(p1 as SoulFilterPlanGetExportedInfoAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SoulFilterPlanGetExportedInfoAck _1)
+	public bool Equals(SoulFilterPlanGetExportedInfoAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(Sharer, _1.Sharer))
+		if (!object.Equals(Sharer, p1.Sharer))
 		{
 			return false;
 		}
-		if (!FilterPlanInfos_.Equals(_1.FilterPlanInfos_))
+		if (!FilterPlanInfos_.Equals(p1.FilterPlanInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class SoulFilterPlanGetExportedInfoAck : IMessage<SoulFilterPlanGe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (Sharer_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(Sharer);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(Sharer);
 		}
-		FilterPlanInfos_.WriteTo(_1, _repeated_FilterPlanInfos_codec);
+		FilterPlanInfos_.WriteTo(p1, _repeated_FilterPlanInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,51 +185,51 @@ public sealed class SoulFilterPlanGetExportedInfoAck : IMessage<SoulFilterPlanGe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SoulFilterPlanGetExportedInfoAck _1)
+	public void MergeFrom(SoulFilterPlanGetExportedInfoAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.Sharer_ != null)
+		if (p1.Sharer_ != null)
 		{
 			if (Sharer_ == null)
 			{
 				Sharer_ = new ProPlayerSimplestInfo();
 			}
-			Sharer.MergeFrom(_1.Sharer);
+			Sharer.MergeFrom(p1.Sharer);
 		}
-		FilterPlanInfos_.Add(_1.FilterPlanInfos_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		FilterPlanInfos_.Add(p1.FilterPlanInfos_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
 				if (Sharer_ == null)
 				{
 					Sharer_ = new ProPlayerSimplestInfo();
 				}
-				_1.ReadMessage(Sharer_);
+				p1.ReadMessage(Sharer_);
 				break;
 			case 26u:
-				FilterPlanInfos_.AddEntriesFrom(_1, _repeated_FilterPlanInfos_codec);
+				FilterPlanInfos_.AddEntriesFrom(p1, _repeated_FilterPlanInfos_codec);
 				break;
 			}
 		}

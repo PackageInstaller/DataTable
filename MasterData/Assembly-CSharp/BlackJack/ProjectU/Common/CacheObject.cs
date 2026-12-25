@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class CacheObject
 {
 	[CompilerGenerated]
-	private bool _0024pVA;
+	private bool _0024KwA;
 
 	public bool Dirty
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024pVA;
+			return _0024KwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pVA = value;
+			_0024KwA = value;
 		}
 	}
 

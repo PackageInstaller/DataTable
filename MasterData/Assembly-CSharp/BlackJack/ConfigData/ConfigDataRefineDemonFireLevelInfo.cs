@@ -61,12 +61,12 @@ public sealed class ConfigDataRefineDemonFireLevelInfo : IMessage<ConfigDataRefi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRefineDemonFireLevelInfo(ConfigDataRefineDemonFireLevelInfo _1)
+	public ConfigDataRefineDemonFireLevelInfo(ConfigDataRefineDemonFireLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RefineDemonFireLevel_ = _1.RefineDemonFireLevel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RefineDemonFireLevel_ = p1.RefineDemonFireLevel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ConfigDataRefineDemonFireLevelInfo : IMessage<ConfigDataRefi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRefineDemonFireLevelInfo);
+		return Equals(p1 as ConfigDataRefineDemonFireLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRefineDemonFireLevelInfo _1)
+	public bool Equals(ConfigDataRefineDemonFireLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (RefineDemonFireLevel != _1.RefineDemonFireLevel)
+		if (RefineDemonFireLevel != p1.RefineDemonFireLevel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ConfigDataRefineDemonFireLevelInfo : IMessage<ConfigDataRefi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (RefineDemonFireLevel != RefineDemonFireLevel.RefineDemonFireLevel_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)RefineDemonFireLevel);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)RefineDemonFireLevel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ConfigDataRefineDemonFireLevelInfo : IMessage<ConfigDataRefi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRefineDemonFireLevelInfo _1)
+	public void MergeFrom(ConfigDataRefineDemonFireLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.RefineDemonFireLevel != RefineDemonFireLevel.RefineDemonFireLevel_Unknow)
+			if (p1.RefineDemonFireLevel != RefineDemonFireLevel.RefineDemonFireLevel_Unknow)
 			{
-				RefineDemonFireLevel = _1.RefineDemonFireLevel;
+				RefineDemonFireLevel = p1.RefineDemonFireLevel;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				RefineDemonFireLevel_ = (RefineDemonFireLevel)_1.ReadEnum();
+				RefineDemonFireLevel_ = (RefineDemonFireLevel)p1.ReadEnum();
 				break;
 			}
 		}

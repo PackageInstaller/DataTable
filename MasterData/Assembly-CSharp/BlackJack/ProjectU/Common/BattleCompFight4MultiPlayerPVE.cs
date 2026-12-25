@@ -2,26 +2,26 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompFight4MultiPlayerPVE : BattleCompFight4PVE
 {
-	public BattleCompFight4MultiPlayerPVE(IBattleCompOwner _1, uint _1)
-		: base(_1, _1)
+	public BattleCompFight4MultiPlayerPVE(IBattleCompOwner p1, uint p2)
+		: base(p1, p2)
 	{
 	}
 
-	public override bool _0024SyC(ControllerId _1, GiveUpType _1, out int _1)
+	public override bool _0024TzC(ControllerId p1, GiveUpType p2, out int p3)
 	{
 		if (m_state == BattleFightState.Inited)
 		{
-			m_battleCompReferee._0024nad(_1, _1, _1: true);
-			_1 = 0;
+			m_battleCompReferee._0024obd(p1, p2, p3: true);
+			p3 = 0;
 			return true;
 		}
-		if (_1 != ControllerId.ControllerId_AttackPlayer0)
+		if (p1 != ControllerId.ControllerId_AttackPlayer0)
 		{
-			_1 = 1047;
+			p3 = 1047;
 			return false;
 		}
-		_0024fQA(_1, _1);
-		_1 = 0;
+		_0024yQA(p1, p2);
+		p3 = 0;
 		return true;
 	}
 }

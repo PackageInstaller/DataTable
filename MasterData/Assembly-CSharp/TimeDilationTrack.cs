@@ -6,8 +6,8 @@ using UnityEngine.Timeline;
 [TrackClipType(typeof(TimeDilationClip))]
 public class TimeDilationTrack : TrackAsset
 {
-	public override Playable CreateTrackMixer(PlayableGraph _1, GameObject _1, int _1)
+	public override Playable CreateTrackMixer(PlayableGraph p1, GameObject p2, int p3)
 	{
-		return ScriptPlayable<TimeDilationMixerBehaviour>.Create(_1, _1);
+		return ScriptPlayable<TimeDilationMixerBehaviour>.Create(p1, p3);
 	}
 }

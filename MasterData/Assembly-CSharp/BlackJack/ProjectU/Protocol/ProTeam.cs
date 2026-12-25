@@ -139,17 +139,17 @@ public sealed class ProTeam : IMessage<ProTeam>, IMessage, IEquatable<ProTeam>, 
 	}
 
 	[DebuggerNonUserCode]
-	public ProTeam(ProTeam _1)
+	public ProTeam(ProTeam p1)
 		: this()
 	{
-		TeamInstanceId_ = _1.TeamInstanceId_;
-		LeaderUserId_ = _1.LeaderUserId_;
-		Members_ = _1.Members_.Clone();
-		LeaderKickOutTime_ = _1.LeaderKickOutTime_;
-		Setting_ = ((_1.Setting_ != null) ? _1.Setting_.Clone() : null);
-		GameFunctionType_ = _1.GameFunctionType_;
-		SectionId_ = _1.SectionId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TeamInstanceId_ = p1.TeamInstanceId_;
+		LeaderUserId_ = p1.LeaderUserId_;
+		Members_ = p1.Members_.Clone();
+		LeaderKickOutTime_ = p1.LeaderKickOutTime_;
+		Setting_ = ((p1.Setting_ != null) ? p1.Setting_.Clone() : null);
+		GameFunctionType_ = p1.GameFunctionType_;
+		SectionId_ = p1.SectionId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -159,51 +159,51 @@ public sealed class ProTeam : IMessage<ProTeam>, IMessage, IEquatable<ProTeam>, 
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTeam);
+		return Equals(p1 as ProTeam);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTeam _1)
+	public bool Equals(ProTeam p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TeamInstanceId != _1.TeamInstanceId)
+		if (TeamInstanceId != p1.TeamInstanceId)
 		{
 			return false;
 		}
-		if (LeaderUserId != _1.LeaderUserId)
+		if (LeaderUserId != p1.LeaderUserId)
 		{
 			return false;
 		}
-		if (!Members_.Equals(_1.Members_))
+		if (!Members_.Equals(p1.Members_))
 		{
 			return false;
 		}
-		if (LeaderKickOutTime != _1.LeaderKickOutTime)
+		if (LeaderKickOutTime != p1.LeaderKickOutTime)
 		{
 			return false;
 		}
-		if (!object.Equals(Setting, _1.Setting))
+		if (!object.Equals(Setting, p1.Setting))
 		{
 			return false;
 		}
-		if (GameFunctionType != _1.GameFunctionType)
+		if (GameFunctionType != p1.GameFunctionType)
 		{
 			return false;
 		}
-		if (SectionId != _1.SectionId)
+		if (SectionId != p1.SectionId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -249,42 +249,42 @@ public sealed class ProTeam : IMessage<ProTeam>, IMessage, IEquatable<ProTeam>, 
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TeamInstanceId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TeamInstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TeamInstanceId);
 		}
 		if (LeaderUserId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(LeaderUserId);
+			p1.WriteRawTag(18);
+			p1.WriteString(LeaderUserId);
 		}
-		Members_.WriteTo(_1, _repeated_Members_codec);
+		Members_.WriteTo(p1, _repeated_Members_codec);
 		if (LeaderKickOutTime != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(LeaderKickOutTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(LeaderKickOutTime);
 		}
 		if (Setting_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(Setting);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(Setting);
 		}
 		if (GameFunctionType != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(GameFunctionType);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(GameFunctionType);
 		}
 		if (SectionId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(SectionId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(SectionId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -325,79 +325,79 @@ public sealed class ProTeam : IMessage<ProTeam>, IMessage, IEquatable<ProTeam>, 
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTeam _1)
+	public void MergeFrom(ProTeam p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.TeamInstanceId != 0)
+		if (p1.TeamInstanceId != 0)
 		{
-			TeamInstanceId = _1.TeamInstanceId;
+			TeamInstanceId = p1.TeamInstanceId;
 		}
-		if (_1.LeaderUserId.Length != 0)
+		if (p1.LeaderUserId.Length != 0)
 		{
-			LeaderUserId = _1.LeaderUserId;
+			LeaderUserId = p1.LeaderUserId;
 		}
-		Members_.Add(_1.Members_);
-		if (_1.LeaderKickOutTime != 0L)
+		Members_.Add(p1.Members_);
+		if (p1.LeaderKickOutTime != 0L)
 		{
-			LeaderKickOutTime = _1.LeaderKickOutTime;
+			LeaderKickOutTime = p1.LeaderKickOutTime;
 		}
-		if (_1.Setting_ != null)
+		if (p1.Setting_ != null)
 		{
 			if (Setting_ == null)
 			{
 				Setting_ = new ProTeamSetting();
 			}
-			Setting.MergeFrom(_1.Setting);
+			Setting.MergeFrom(p1.Setting);
 		}
-		if (_1.GameFunctionType != 0)
+		if (p1.GameFunctionType != 0)
 		{
-			GameFunctionType = _1.GameFunctionType;
+			GameFunctionType = p1.GameFunctionType;
 		}
-		if (_1.SectionId != 0)
+		if (p1.SectionId != 0)
 		{
-			SectionId = _1.SectionId;
+			SectionId = p1.SectionId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TeamInstanceId = _1.ReadInt32();
+				TeamInstanceId = p1.ReadInt32();
 				break;
 			case 18u:
-				LeaderUserId = _1.ReadString();
+				LeaderUserId = p1.ReadString();
 				break;
 			case 26u:
-				Members_.AddEntriesFrom(_1, _repeated_Members_codec);
+				Members_.AddEntriesFrom(p1, _repeated_Members_codec);
 				break;
 			case 32u:
-				LeaderKickOutTime = _1.ReadInt64();
+				LeaderKickOutTime = p1.ReadInt64();
 				break;
 			case 42u:
 				if (Setting_ == null)
 				{
 					Setting_ = new ProTeamSetting();
 				}
-				_1.ReadMessage(Setting_);
+				p1.ReadMessage(Setting_);
 				break;
 			case 48u:
-				GameFunctionType = _1.ReadInt32();
+				GameFunctionType = p1.ReadInt32();
 				break;
 			case 56u:
-				SectionId = _1.ReadInt32();
+				SectionId = p1.ReadInt32();
 				break;
 			}
 		}

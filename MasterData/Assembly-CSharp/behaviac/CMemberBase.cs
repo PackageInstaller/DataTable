@@ -28,13 +28,13 @@ public class CMemberBase
 		}
 	}
 
-	public CMemberBase(string _1, MemberMetaInfoAttribute _1)
+	public CMemberBase(string p1, MemberMetaInfoAttribute p2)
 	{
-		m_name = _1;
-		_0024Qe._0024wc(_1);
-		if (_1 != null)
+		m_name = p1;
+		_0024Qe._0024wc(p1);
+		if (p2 != null)
 		{
-			_0024qe = _1.Range;
+			_0024qe = p2.Range;
 		}
 		else
 		{
@@ -42,7 +42,7 @@ public class CMemberBase
 		}
 	}
 
-	public virtual bool _0024HYc()
+	public virtual bool _0024CZc()
 	{
 		return false;
 	}
@@ -57,30 +57,30 @@ public class CMemberBase
 		return _0024Qe;
 	}
 
-	public virtual string _0024iYc()
+	public virtual string _0024dZc()
 	{
 		return null;
 	}
 
-	public virtual int _0024IYc()
+	public virtual int _0024DZc()
 	{
 		return 0;
 	}
 
-	public virtual void _0024jYc(Agent _1, ISerializableNode _1)
+	public virtual void _0024eZc(Agent p1, ISerializableNode p2)
 	{
 	}
 
-	public virtual void _0024JYc(Agent _1, ISerializableNode _1)
+	public virtual void _0024EZc(Agent p1, ISerializableNode p2)
 	{
 	}
 
-	public virtual object _0024kYc(object _1)
+	public virtual object _0024fZc(object p1)
 	{
 		return null;
 	}
 
-	public virtual void _0024KYc(object _1, object _1)
+	public virtual void _0024FZc(object p1, object p2)
 	{
 	}
 }

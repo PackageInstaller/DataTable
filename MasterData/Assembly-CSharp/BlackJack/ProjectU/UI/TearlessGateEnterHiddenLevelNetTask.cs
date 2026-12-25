@@ -11,9 +11,9 @@ public sealed class TearlessGateEnterHiddenLevelNetTask : NetWorkTaskBase
 
 	public List<TearlessGateResultInfo> m_resultInfos = new List<TearlessGateResultInfo>();
 
-	public TearlessGateEnterHiddenLevelNetTask(Grid2D _1)
+	public TearlessGateEnterHiddenLevelNetTask(Grid2D p1)
 	{
-		m_pos = _1;
+		m_pos = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,11 +40,11 @@ public sealed class TearlessGateEnterHiddenLevelNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendTearlessGateEnterHiddenLevelReq(m_pos);
 	}
 
-	private void OnTearlessGateEnterHiddenLevelAck(int _1, Grid2D _1, List<TearlessGateResultInfo> _1)
+	private void OnTearlessGateEnterHiddenLevelAck(int p1, Grid2D p2, List<TearlessGateResultInfo> p3)
 	{
-		Result = _1;
-		m_pos = _1;
-		m_resultInfos = _1;
+		Result = p1;
+		m_pos = p2;
+		m_resultInfos = p3;
 		OnTransactionComplete();
 	}
 }

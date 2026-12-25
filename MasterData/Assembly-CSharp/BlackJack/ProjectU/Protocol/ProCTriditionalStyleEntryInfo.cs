@@ -123,17 +123,17 @@ public sealed class ProCTriditionalStyleEntryInfo : IMessage<ProCTriditionalStyl
 	}
 
 	[DebuggerNonUserCode]
-	public ProCTriditionalStyleEntryInfo(ProCTriditionalStyleEntryInfo _1)
+	public ProCTriditionalStyleEntryInfo(ProCTriditionalStyleEntryInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		LevelInfos_ = _1.LevelInfos_.Clone();
-		TotalProps_ = _1.TotalProps_.Clone();
-		InfinitTopDamage_ = _1.InfinitTopDamage_;
-		StartTime_ = _1.StartTime_;
-		ExtInfTopDamage_ = _1.ExtInfTopDamage_.Clone();
-		ExtRewardRank_ = _1.ExtRewardRank_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		LevelInfos_ = p1.LevelInfos_.Clone();
+		TotalProps_ = p1.TotalProps_.Clone();
+		InfinitTopDamage_ = p1.InfinitTopDamage_;
+		StartTime_ = p1.StartTime_;
+		ExtInfTopDamage_ = p1.ExtInfTopDamage_.Clone();
+		ExtRewardRank_ = p1.ExtRewardRank_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -143,51 +143,51 @@ public sealed class ProCTriditionalStyleEntryInfo : IMessage<ProCTriditionalStyl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCTriditionalStyleEntryInfo);
+		return Equals(p1 as ProCTriditionalStyleEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCTriditionalStyleEntryInfo _1)
+	public bool Equals(ProCTriditionalStyleEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (!LevelInfos_.Equals(_1.LevelInfos_))
+		if (!LevelInfos_.Equals(p1.LevelInfos_))
 		{
 			return false;
 		}
-		if (!TotalProps_.Equals(_1.TotalProps_))
+		if (!TotalProps_.Equals(p1.TotalProps_))
 		{
 			return false;
 		}
-		if (InfinitTopDamage != _1.InfinitTopDamage)
+		if (InfinitTopDamage != p1.InfinitTopDamage)
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (!ExtInfTopDamage_.Equals(_1.ExtInfTopDamage_))
+		if (!ExtInfTopDamage_.Equals(p1.ExtInfTopDamage_))
 		{
 			return false;
 		}
-		if (ExtRewardRank != _1.ExtRewardRank)
+		if (ExtRewardRank != p1.ExtRewardRank)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -227,34 +227,34 @@ public sealed class ProCTriditionalStyleEntryInfo : IMessage<ProCTriditionalStyl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
-		LevelInfos_.WriteTo(_1, _repeated_LevelInfos_codec);
-		TotalProps_.WriteTo(_1, _repeated_TotalProps_codec);
+		LevelInfos_.WriteTo(p1, _repeated_LevelInfos_codec);
+		TotalProps_.WriteTo(p1, _repeated_TotalProps_codec);
 		if (InfinitTopDamage != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(InfinitTopDamage);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(InfinitTopDamage);
 		}
 		if (StartTime != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt64(StartTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt64(StartTime);
 		}
-		ExtInfTopDamage_.WriteTo(_1, _repeated_ExtInfTopDamage_codec);
+		ExtInfTopDamage_.WriteTo(p1, _repeated_ExtInfTopDamage_codec);
 		if (ExtRewardRank != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ExtRewardRank);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ExtRewardRank);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -289,64 +289,64 @@ public sealed class ProCTriditionalStyleEntryInfo : IMessage<ProCTriditionalStyl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCTriditionalStyleEntryInfo _1)
+	public void MergeFrom(ProCTriditionalStyleEntryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			LevelInfos_.Add(_1.LevelInfos_);
-			TotalProps_.Add(_1.TotalProps_);
-			if (_1.InfinitTopDamage != 0)
+			LevelInfos_.Add(p1.LevelInfos_);
+			TotalProps_.Add(p1.TotalProps_);
+			if (p1.InfinitTopDamage != 0)
 			{
-				InfinitTopDamage = _1.InfinitTopDamage;
+				InfinitTopDamage = p1.InfinitTopDamage;
 			}
-			if (_1.StartTime != 0L)
+			if (p1.StartTime != 0L)
 			{
-				StartTime = _1.StartTime;
+				StartTime = p1.StartTime;
 			}
-			ExtInfTopDamage_.Add(_1.ExtInfTopDamage_);
-			if (_1.ExtRewardRank != 0)
+			ExtInfTopDamage_.Add(p1.ExtInfTopDamage_);
+			if (p1.ExtRewardRank != 0)
 			{
-				ExtRewardRank = _1.ExtRewardRank;
+				ExtRewardRank = p1.ExtRewardRank;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 18u:
-				LevelInfos_.AddEntriesFrom(_1, _repeated_LevelInfos_codec);
+				LevelInfos_.AddEntriesFrom(p1, _repeated_LevelInfos_codec);
 				break;
 			case 26u:
-				TotalProps_.AddEntriesFrom(_1, _repeated_TotalProps_codec);
+				TotalProps_.AddEntriesFrom(p1, _repeated_TotalProps_codec);
 				break;
 			case 32u:
-				InfinitTopDamage = _1.ReadInt32();
+				InfinitTopDamage = p1.ReadInt32();
 				break;
 			case 40u:
-				StartTime = _1.ReadInt64();
+				StartTime = p1.ReadInt64();
 				break;
 			case 50u:
-				ExtInfTopDamage_.AddEntriesFrom(_1, _repeated_ExtInfTopDamage_codec);
+				ExtInfTopDamage_.AddEntriesFrom(p1, _repeated_ExtInfTopDamage_codec);
 				break;
 			case 56u:
-				ExtRewardRank = _1.ReadInt32();
+				ExtRewardRank = p1.ReadInt32();
 				break;
 			}
 		}

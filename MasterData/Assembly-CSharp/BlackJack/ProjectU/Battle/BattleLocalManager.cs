@@ -56,59 +56,59 @@ public sealed class BattleLocalManager
 	{
 	}
 
-	public void SetSaveFolderPathFormat(string _1)
+	public void SetSaveFolderPathFormat(string p1)
 	{
-		m_saveFolderPathFormat = _1;
-		m_saveCompletePathFormat = _1 + "Battle_{0}_{1}.bin";
-		m_saveRunningPathFormat = _1 + "Battle_{0}.bin";
-		m_savePathStartFormat = _1 + "Battle_{0}";
+		m_saveFolderPathFormat = p1;
+		m_saveCompletePathFormat = p1 + "Battle_{0}_{1}.bin";
+		m_saveRunningPathFormat = p1 + "Battle_{0}.bin";
+		m_savePathStartFormat = p1 + "Battle_{0}";
 	}
 
 	public void UpdateUserId()
 	{
-		m_userId = ((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer)._0024ojD();
+		m_userId = ((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer)._0024qkD();
 	}
 
-	public bool Save2Local(BattleLocal _1, bool _1 = true)
+	public bool Save2Local(BattleLocal p1, bool p2 = true)
 	{
-		string text = (_1 ? GetRunningSavePath() : GetCompleteSavePath(_1.m_saveDateTime));
-		return Save2Local(_1, text);
+		string p3 = (p2 ? GetRunningSavePath() : GetCompleteSavePath(p1.m_saveDateTime));
+		return Save2Local(p1, p3);
 	}
 
-	public bool Save2Local(BattleLocal _1, string _1)
+	public bool Save2Local(BattleLocal p1, string p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p2))
 		{
 			return false;
 		}
-		ProBattleLocal message = PBTransformer._0024bwb(_1);
-		return FileUtility.WriteBytes(_1, message.ToByteArray());
+		ProBattleLocal message = PBTransformer._0024IWb(p1);
+		return FileUtility.WriteBytes(p2, message.ToByteArray());
 	}
 
-	public bool TrySaveDiagnosticBattle(BattleBase _1, string _1, out string _1, out string _1)
+	public bool TrySaveDiagnosticBattle(BattleBase p1, string p2, out string p3, out string p4)
 	{
-		_1 = string.Empty;
-		_1 = string.Empty;
-		if (_1 == null)
+		p3 = string.Empty;
+		p4 = string.Empty;
+		if (p1 == null)
 		{
-			_1 = "当前没有可保存的战斗";
+			p4 = "当前没有可保存的战斗";
 			return false;
 		}
 		if (string.IsNullOrEmpty(m_saveFolderPathFormat))
 		{
-			_1 = "本地战报保存目录尚未初始化";
+			p4 = "本地战报保存目录尚未初始化";
 			return false;
 		}
 		try
 		{
-			BattleRecord battleRecord = _1._0024NwA();
+			BattleRecord battleRecord = p1._0024HWA();
 			if (battleRecord == null)
 			{
-				_1 = "当前战斗记录尚未初始化";
+				p4 = "当前战斗记录尚未初始化";
 				return false;
 			}
 			BattleType battleType = battleRecord.m_battleType;
-			if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle == _1)
+			if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle == p1)
 			{
 				BattleReplayContext replayContext = Singleton<BattleManager>.Instance.replayContext;
 				if (replayContext != null && replayContext.isReplayReport && replayContext.battleRecord != null)
@@ -117,56 +117,56 @@ public sealed class BattleLocalManager
 					battleType = replayContext.battleType;
 				}
 			}
-			if (string.IsNullOrWhiteSpace(_1))
+			if (string.IsNullOrWhiteSpace(p2))
 			{
-				_1 = string.Format("Battle_{0}_{1}({2})_{3}_Timeout", m_userId, battleRecord.m_battleSceneId, battleRecord.m_randomSeed, DateTime.Now.ToString("yyyyMMdd_HHmmss_fff"));
+				p2 = string.Format("Battle_{0}_{1}({2})_{3}_Timeout", m_userId, battleRecord.m_battleSceneId, battleRecord.m_randomSeed, DateTime.Now.ToString("yyyyMMdd_HHmmss_fff"));
 			}
-			_1 = _1.Trim();
-			if (_1.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0 || _1.Contains("/") || _1.Contains("\\") || _1 == "." || _1 == "..")
+			p2 = p2.Trim();
+			if (p2.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0 || p2.Contains("/") || p2.Contains("\\") || p2 == "." || p2 == "..")
 			{
-				_1 = "请指定合法文件名，不要包含目录或路径";
+				p4 = "请指定合法文件名，不要包含目录或路径";
 				return false;
 			}
-			if (!_1.EndsWith(".bin", StringComparison.OrdinalIgnoreCase))
+			if (!p2.EndsWith(".bin", StringComparison.OrdinalIgnoreCase))
 			{
-				_1 += ".bin";
+				p2 += ".bin";
 			}
-			if (string.IsNullOrWhiteSpace(Path.GetFileNameWithoutExtension(_1)))
+			if (string.IsNullOrWhiteSpace(Path.GetFileNameWithoutExtension(p2)))
 			{
-				_1 = "保存文件名不能为空";
+				p4 = "保存文件名不能为空";
 				return false;
 			}
-			_1 = Path.Combine(m_saveFolderPathFormat, _1);
+			p3 = Path.Combine(m_saveFolderPathFormat, p2);
 			string runningSavePath = GetRunningSavePath();
-			if (!string.IsNullOrEmpty(runningSavePath) && string.Equals(Path.GetFullPath(_1), Path.GetFullPath(runningSavePath), StringComparison.OrdinalIgnoreCase))
+			if (!string.IsNullOrEmpty(runningSavePath) && string.Equals(Path.GetFullPath(p3), Path.GetFullPath(runningSavePath), StringComparison.OrdinalIgnoreCase))
 			{
-				_1 = "诊断战报不能覆盖当前账号的续战文件";
+				p4 = "诊断战报不能覆盖当前账号的续战文件";
 				return false;
 			}
-			BattleLocal battleLocal = BattleLocal._0024Deb(battleType, battleRecord);
-			if (_1 is Battle4PVEArena battle4PVEArena)
+			BattleLocal battleLocal = BattleLocal._0024jEb(battleType, battleRecord);
+			if (p1 is Battle4PVEArena battle4PVEArena)
 			{
 				battleLocal.m_arenaLocalParams = new BattlePVE4ArenaLocalParams();
-				battleLocal.m_arenaLocalParams.m_arenaBattleId = battle4PVEArena._0024VYA();
-				battleLocal.m_arenaLocalParams.m_isAutoBattle = battle4PVEArena._0024iCd();
+				battleLocal.m_arenaLocalParams.m_arenaBattleId = battle4PVEArena._0024aZA();
+				battleLocal.m_arenaLocalParams.m_isAutoBattle = battle4PVEArena._0024kDd();
 			}
-			if (!Save2Local(battleLocal, _1))
+			if (!Save2Local(battleLocal, p3))
 			{
-				_1 = "写入战报文件失败";
+				p4 = "写入战报文件失败";
 				return false;
 			}
 			BattleLogManager.Instance.FlushLogToStream();
-			Debug.Log($"[BattleDiagnosticSave] path={_1}, randomSeed={battleRecord.m_randomSeed}, fightStep={_1._0024IzC()}, commandCount={battleRecord._0024aEb()}");
+			Debug.Log($"[BattleDiagnosticSave] path={p3}, randomSeed={battleRecord.m_randomSeed}, fightStep={p1._0024Jad()}, commandCount={battleRecord._0024gfb()}");
 			return true;
 		}
 		catch (Exception ex)
 		{
-			_1 = ex.ToString();
+			p4 = ex.ToString();
 			return false;
 		}
 	}
 
-	public void Save2Local(bool _1 = true)
+	public void Save2Local(bool p1 = true)
 	{
 		if (BattleStaticVar.isReviewBattle())
 		{
@@ -175,7 +175,7 @@ public sealed class BattleLocalManager
 		BattleLocal battleLocal = null;
 		if (!Singleton<BattleManager>.HasInstance)
 		{
-			if (!_1 && NeedReconnectBattle())
+			if (!p1 && NeedReconnectBattle())
 			{
 				battleLocal = LoadFromLocal();
 			}
@@ -188,25 +188,25 @@ public sealed class BattleLocalManager
 				return;
 			}
 			BattleType battleType = BattleStaticVar.battleType;
-			BattleRecord battleRecord = mainBattle._0024NwA();
+			BattleRecord p2 = mainBattle._0024HWA();
 			BattleReplayContext replayContext = Singleton<BattleManager>.Instance.replayContext;
 			if (replayContext != null && replayContext.isReplayReport && replayContext.battleRecord != null)
 			{
 				battleType = replayContext.battleType;
-				battleRecord = replayContext.battleRecord;
+				p2 = replayContext.battleRecord;
 			}
-			battleLocal = BattleLocal._0024Deb(battleType, battleRecord);
+			battleLocal = BattleLocal._0024jEb(battleType, p2);
 			if (mainBattle is Battle4PVEArena)
 			{
 				Battle4PVEArena battle4PVEArena = mainBattle as Battle4PVEArena;
 				battleLocal.m_arenaLocalParams = new BattlePVE4ArenaLocalParams();
-				battleLocal.m_arenaLocalParams.m_arenaBattleId = battle4PVEArena._0024VYA();
-				battleLocal.m_arenaLocalParams.m_isAutoBattle = battle4PVEArena._0024iCd();
+				battleLocal.m_arenaLocalParams.m_arenaBattleId = battle4PVEArena._0024aZA();
+				battleLocal.m_arenaLocalParams.m_isAutoBattle = battle4PVEArena._0024kDd();
 			}
 		}
 		if (battleLocal != null)
 		{
-			Save2Local(battleLocal, _1);
+			Save2Local(battleLocal, p1);
 		}
 	}
 
@@ -241,132 +241,132 @@ public sealed class BattleLocalManager
 		return LoadLocalByPath(GetRunningSavePath());
 	}
 
-	public BattleLocal LoadFromLocal(string _1)
+	public BattleLocal LoadFromLocal(string p1)
 	{
-		return LoadLocalByPath(m_saveFolderPathFormat + _1);
+		return LoadLocalByPath(m_saveFolderPathFormat + p1);
 	}
 
-	private BattleLocal LoadLocalByPath(string _1)
+	private BattleLocal LoadLocalByPath(string p1)
 	{
-		DebugUtility._0024qdb("[BattleLocalManager] BattleLocalData load start " + _1);
-		if (string.IsNullOrEmpty(_1))
+		DebugUtility._0024VDb("[BattleLocalManager] BattleLocalData load start " + p1);
+		if (string.IsNullOrEmpty(p1))
 		{
 			return null;
 		}
 		try
 		{
-			if (_1.EndsWith(".bin"))
+			if (p1.EndsWith(".bin"))
 			{
-				return PBTransformer._0024Awb(ProtobufGoogleHelper.DeserializeObject<ProBattleLocal>(FileUtility.ReadBytes(_1)));
+				return PBTransformer._0024iWb(ProtobufGoogleHelper.DeserializeObject<ProBattleLocal>(FileUtility.ReadBytes(p1)));
 			}
-			if (_1.EndsWith(".json"))
+			if (p1.EndsWith(".json"))
 			{
-				BattleRecord battleRecord = DeserializeBattleRecordJson(FileUtility.ReadText(_1), out var _2);
+				BattleRecord battleRecord = DeserializeBattleRecordJson(FileUtility.ReadText(p1), out var p2);
 				return new BattleLocal
 				{
 					m_battleRecord = battleRecord,
-					m_battleType = ((!_2 || battleRecord == null) ? BattleType.BattleType_WayPointEvent : battleRecord.m_battleType)
+					m_battleType = ((!p2 || battleRecord == null) ? BattleType.BattleType_WayPointEvent : battleRecord.m_battleType)
 				};
 			}
 		}
 		catch (Exception ex)
 		{
-			DebugUtility._0024qdb("[BattleLocalManager] BattleLocalData load fail " + ex);
+			DebugUtility._0024VDb("[BattleLocalManager] BattleLocalData load fail " + ex);
 		}
 		return null;
 	}
 
-	private static BattleRecord DeserializeBattleRecordJson(string _1, out bool _1)
+	private static BattleRecord DeserializeBattleRecordJson(string p1, out bool p2)
 	{
-		string text = NormalizeBattleRecordJson(_1);
+		string text = NormalizeBattleRecordJson(p1);
 		JObject jObject = JObject.Parse(text);
-		_1 = jObject.get_Item("Cmds") != null && jObject.get_Item("Formations") != null;
-		if (!_1)
+		p2 = jObject.get_Item("Cmds") != null && jObject.get_Item("Formations") != null;
+		if (!p2)
 		{
 			return JsonConvert.DeserializeObject<BattleRecord>(text);
 		}
-		DebugUtility._0024qdb("[BattleLocalManager] load DBCollectionBattleRecord json");
+		DebugUtility._0024VDb("[BattleLocalManager] load DBCollectionBattleRecord json");
 		return ConvertDBBattleRecord(jObject);
 	}
 
-	private static string NormalizeBattleRecordJson(string _1)
+	private static string NormalizeBattleRecordJson(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
-			return _1;
+			return p1;
 		}
-		if (!_1.TrimStart().StartsWith("{"))
+		if (!p1.TrimStart().StartsWith("{"))
 		{
-			Match match = Regex.Match(_1, "(?m)^[ \\t]*\\{[ \\t\\r\\n]*\"_id\"[ \\t]*:");
+			Match match = Regex.Match(p1, "(?m)^[ \\t]*\\{[ \\t\\r\\n]*\"_id\"[ \\t]*:");
 			if (match.Success)
 			{
-				int num = _1.IndexOf('{', match.Index);
+				int num = p1.IndexOf('{', match.Index);
 				if (num >= 0)
 				{
-					_1 = _1.Substring(num);
+					p1 = p1.Substring(num);
 				}
 			}
 		}
-		return Regex.Replace(_1, "NumberLong\\(\\s*\"?(-?\\d+)\"?\\s*\\)", "$1");
+		return Regex.Replace(p1, "NumberLong\\(\\s*\"?(-?\\d+)\"?\\s*\\)", "$1");
 	}
 
-	private static BattleRecord ConvertDBBattleRecord(JObject _1)
+	private static BattleRecord ConvertDBBattleRecord(JObject p1)
 	{
 		BattleRecord battleRecord = new BattleRecord
 		{
-			m_sign = GetDBValue(_1, "Sign", 0),
-			m_battleType = (BattleType)GetDBValue(_1, "BattleType", 0),
-			m_version = GetDBValue(_1, "Version", 0),
-			m_randomSeed = GetDBValue(_1, "Seed", 0),
-			m_battleSceneId = GetDBValue(_1, "SceneId", 0),
-			m_isAllAlive = GetDBValue(_1, "IsAllAlive", _1: false),
-			m_isGiveUp = GetDBValue(_1, "IsGiveUp", _1: false),
-			m_battleState = GetDBValue(_1, "BattleState", 0),
-			m_star = GetDBValue(_1, "Star", 0)
+			m_sign = GetDBValue(p1, "Sign", 0),
+			m_battleType = (BattleType)GetDBValue(p1, "BattleType", 0),
+			m_version = GetDBValue(p1, "Version", 0),
+			m_randomSeed = GetDBValue(p1, "Seed", 0),
+			m_battleSceneId = GetDBValue(p1, "SceneId", 0),
+			m_isAllAlive = GetDBValue(p1, "IsAllAlive", p3: false),
+			m_isGiveUp = GetDBValue(p1, "IsGiveUp", p3: false),
+			m_battleState = GetDBValue(p1, "BattleState", 0),
+			m_star = GetDBValue(p1, "Star", 0)
 		};
-		JToken jToken = _1.get_Item("WinTeam");
+		JToken jToken = p1.get_Item("WinTeam");
 		if (jToken != null && jToken.Type != JTokenType.Null)
 		{
 			battleRecord.m_winTeam = (BattleTeamType)jToken.ToObject<int>();
 		}
-		AddDBFightCmds(battleRecord, _1.get_Item("Cmds") as JArray);
-		AddDBFormations(battleRecord, _1.get_Item("Formations") as JArray);
-		AddDBIntValues(battleRecord.m_attackCampBattleAssist, _1.get_Item("AttackBattleAssist") as JArray);
-		AddDBIntValues(battleRecord.m_defendCampBattleAssist, _1.get_Item("DefendBattleAssist") as JArray);
-		AddDBParticularBufInfos(battleRecord.m_attackCampParticularBufInfos, _1.get_Item("AttackParticularBufInfos") as JArray);
-		AddDBParticularBufInfos(battleRecord.m_defendCampParticularBufInfos, _1.get_Item("DefendParticularBufInfos") as JArray);
-		AddDBPlayerEnvironmentInfos(battleRecord.m_playerEnvironmentInfos, _1.get_Item("PlayerEnvironmentInfos") as JArray);
-		AddDBIntValues(battleRecord.m_eventTriggerIds, _1.get_Item("EventTriggerIds") as JArray);
-		AddDBIntValues(battleRecord.m_achievements, _1.get_Item("CompleteAchievements") as JArray);
-		AddDBIntValues(battleRecord.m_treasureBoxIds, _1.get_Item("GainedTreasureBoxIds") as JArray);
-		AddDBIntValues(battleRecord.m_attackerKillEnemyList, _1.get_Item("AttackerKilledEnemys") as JArray);
+		AddDBFightCmds(battleRecord, p1.get_Item("Cmds") as JArray);
+		AddDBFormations(battleRecord, p1.get_Item("Formations") as JArray);
+		AddDBIntValues(battleRecord.m_attackCampBattleAssist, p1.get_Item("AttackBattleAssist") as JArray);
+		AddDBIntValues(battleRecord.m_defendCampBattleAssist, p1.get_Item("DefendBattleAssist") as JArray);
+		AddDBParticularBufInfos(battleRecord.m_attackCampParticularBufInfos, p1.get_Item("AttackParticularBufInfos") as JArray);
+		AddDBParticularBufInfos(battleRecord.m_defendCampParticularBufInfos, p1.get_Item("DefendParticularBufInfos") as JArray);
+		AddDBPlayerEnvironmentInfos(battleRecord.m_playerEnvironmentInfos, p1.get_Item("PlayerEnvironmentInfos") as JArray);
+		AddDBIntValues(battleRecord.m_eventTriggerIds, p1.get_Item("EventTriggerIds") as JArray);
+		AddDBIntValues(battleRecord.m_achievements, p1.get_Item("CompleteAchievements") as JArray);
+		AddDBIntValues(battleRecord.m_treasureBoxIds, p1.get_Item("GainedTreasureBoxIds") as JArray);
+		AddDBIntValues(battleRecord.m_attackerKillEnemyList, p1.get_Item("AttackerKilledEnemys") as JArray);
 		battleRecord.m_controlTypes.Clear();
-		if (_1.get_Item("ControlTypes") is JArray jArray)
+		if (p1.get_Item("ControlTypes") is JArray jArray)
 		{
 			foreach (JToken item in jArray)
 			{
 				battleRecord.m_controlTypes.Add((BattleControlType)item.ToObject<int>());
 			}
 		}
-		battleRecord.m_actorId2HpRemainPercent = ConvertDBIntDictionary<int>(_1.get_Item("ActorId2HpRemainPercent"));
-		battleRecord.m_charId2HpRemainPercent = ConvertDBIntDictionary<int>(_1.get_Item("CharId2HpRemainPercent"));
-		battleRecord.m_actorId2HpRemainValue = ConvertDBIntDictionary<int>(_1.get_Item("ActorId2HpRemainValue"));
-		battleRecord.m_charId2HpRemainValue = ConvertDBIntDictionary<int>(_1.get_Item("CharId2HpRemainValue"));
-		JToken jToken2 = _1.get_Item("ExtraInfo");
+		battleRecord.m_actorId2HpRemainPercent = ConvertDBIntDictionary<int>(p1.get_Item("ActorId2HpRemainPercent"));
+		battleRecord.m_charId2HpRemainPercent = ConvertDBIntDictionary<int>(p1.get_Item("CharId2HpRemainPercent"));
+		battleRecord.m_actorId2HpRemainValue = ConvertDBIntDictionary<int>(p1.get_Item("ActorId2HpRemainValue"));
+		battleRecord.m_charId2HpRemainValue = ConvertDBIntDictionary<int>(p1.get_Item("CharId2HpRemainValue"));
+		JToken jToken2 = p1.get_Item("ExtraInfo");
 		if (jToken2 != null && jToken2.Type != JTokenType.Null)
 		{
-			DebugUtility._0024Qdb("[BattleLocalManager] DBCollectionBattleRecord ExtraInfo is not supported");
+			DebugUtility._0024wDb("[BattleLocalManager] DBCollectionBattleRecord ExtraInfo is not supported");
 		}
 		return battleRecord;
 	}
 
-	private static void AddDBFightCmds(BattleRecord _1, JArray _1)
+	private static void AddDBFightCmds(BattleRecord p1, JArray p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		foreach (JObject item in _1)
+		foreach (JObject item in p2)
 		{
 			FightCmd fightCmd = new FightCmd
 			{
@@ -380,30 +380,30 @@ public sealed class BattleLocalManager
 				m_strParam = GetDBValue<string>(item, "StrParam")
 			};
 			AddDBIntValues(fightCmd.m_paramList, item.get_Item("ParamList") as JArray);
-			if (item.get_Item("ExtraInfo") is JObject jObject2)
+			if (item.get_Item("ExtraInfo") is JObject p3)
 			{
-				fightCmd.m_extraInfo.m_curTurn = GetDBValue(jObject2, "CurTurm", 0);
-				fightCmd.m_extraInfo.m_battleTeamType = (BattleTeamType)GetDBValue(jObject2, "TeamType", 0);
-				fightCmd.m_extraInfo.m_isForce = GetDBValue(jObject2, "IsForce", _1: false);
+				fightCmd.m_extraInfo.m_curTurn = GetDBValue(p3, "CurTurm", 0);
+				fightCmd.m_extraInfo.m_battleTeamType = (BattleTeamType)GetDBValue(p3, "TeamType", 0);
+				fightCmd.m_extraInfo.m_isForce = GetDBValue(p3, "IsForce", p3: false);
 			}
-			_1._0024Yeb(fightCmd);
+			p1._0024Efb(fightCmd);
 		}
 	}
 
-	private static void AddDBFormations(BattleRecord _1, JArray _1)
+	private static void AddDBFormations(BattleRecord p1, JArray p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		foreach (JObject item in _1)
+		foreach (JObject item in p2)
 		{
 			PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = new PlayerTeamBattleFormationInfo
 			{
 				m_playerCtxKey = GetDBValue<string>(item, "CtxKey"),
 				m_battleCamp = (BattleCamp)GetDBValue(item, "BattleCamp", 0),
 				m_controllerId = (ControllerId)GetDBValue(item, "ControllerId", 0),
-				IsRealPlayer = GetDBValue(item, "IsRealPlayer", _1: true),
+				IsRealPlayer = GetDBValue(item, "IsRealPlayer", p3: true),
 				m_initBattleAssist = GetDBValue(item, "InitBattleAssist", 0),
 				m_fabaoCarryId = GetDBValue(item, "FabaoCarryId", 0),
 				m_fabaoRuleId = GetDBValue(item, "FabaoRuleId", 0),
@@ -434,73 +434,73 @@ public sealed class BattleLocalManager
 				}
 			}
 			playerTeamBattleFormationInfo.m_fabaoCustomized = ConvertDBIntDictionary<int>(item.get_Item("FabaoCustomized"));
-			_1.m_playerFormationList.Add(playerTeamBattleFormationInfo);
+			p1.m_playerFormationList.Add(playerTeamBattleFormationInfo);
 		}
 	}
 
-	private static PlayerTeamBattleFormationInfo.Item ConvertDBFormationMember(JObject _1)
+	private static PlayerTeamBattleFormationInfo.Item ConvertDBFormationMember(JObject p1)
 	{
 		PlayerTeamBattleFormationInfo.Item item = new PlayerTeamBattleFormationInfo.Item
 		{
-			m_actorId = GetDBValue(_1, "ActorId", 0),
-			m_actionValue = GetDBValue(_1, "ActionValue", 0),
-			m_aiTacticId = GetDBValue(_1, "AiTacticId", 0),
-			m_charIntanceInfo = ConvertDBCharInstanceInfo(_1.get_Item("CharInsInfo") as JObject)
+			m_actorId = GetDBValue(p1, "ActorId", 0),
+			m_actionValue = GetDBValue(p1, "ActionValue", 0),
+			m_aiTacticId = GetDBValue(p1, "AiTacticId", 0),
+			m_charIntanceInfo = ConvertDBCharInstanceInfo(p1.get_Item("CharInsInfo") as JObject)
 		};
-		if (GetDBValue(_1, "IsLocation", _1: false))
+		if (GetDBValue(p1, "IsLocation", p3: false))
 		{
-			item.m_location = ConvertDBGrid(_1.get_Item("Location") as JObject);
+			item.m_location = ConvertDBGrid(p1.get_Item("Location") as JObject);
 		}
 		return item;
 	}
 
-	private static CharInstanceInfo ConvertDBCharInstanceInfo(JObject _1)
+	private static CharInstanceInfo ConvertDBCharInstanceInfo(JObject p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
 		CharInstanceInfo charInstanceInfo = new CharInstanceInfo
 		{
-			m_charId = GetDBValue(_1, "CharId", 0),
-			m_level = GetDBValue(_1, "Level", 0),
-			m_star = GetDBValue(_1, "StarLevel", 0),
-			m_hpPercent = GetDBValue(_1, "HP", 0),
-			m_hpValue = GetDBValue(_1, "HPValue", 0),
-			m_btName = GetDBValue<string>(_1, "BtName"),
-			m_battlePower = GetDBValue(_1, "BattlePower", 0),
-			m_currentKillEffectId = GetDBValue(_1, "CurrentKillEffectId", 0),
-			m_currentSkin = GetDBValue(_1, "CurrentSkin", 0),
-			m_currentSkillEffectId = GetDBValue(_1, "CurrentSkillEffectId", 0),
-			m_selectBigStarStepId = GetDBValue(_1, "SelectBigStarStepId", 0),
-			SourceFrom = (CharInstanceSourceFrom)GetDBValue(_1, "SourceFrom", 0),
-			PVPBloodTitleId = GetDBValue(_1, "PVPBloodTitleId", 0)
+			m_charId = GetDBValue(p1, "CharId", 0),
+			m_level = GetDBValue(p1, "Level", 0),
+			m_star = GetDBValue(p1, "StarLevel", 0),
+			m_hpPercent = GetDBValue(p1, "HP", 0),
+			m_hpValue = GetDBValue(p1, "HPValue", 0),
+			m_btName = GetDBValue<string>(p1, "BtName"),
+			m_battlePower = GetDBValue(p1, "BattlePower", 0),
+			m_currentKillEffectId = GetDBValue(p1, "CurrentKillEffectId", 0),
+			m_currentSkin = GetDBValue(p1, "CurrentSkin", 0),
+			m_currentSkillEffectId = GetDBValue(p1, "CurrentSkillEffectId", 0),
+			m_selectBigStarStepId = GetDBValue(p1, "SelectBigStarStepId", 0),
+			SourceFrom = (CharInstanceSourceFrom)GetDBValue(p1, "SourceFrom", 0),
+			PVPBloodTitleId = GetDBValue(p1, "PVPBloodTitleId", 0)
 		};
-		AddDBIntValues(charInstanceInfo.m_selectedSkillIds, _1.get_Item("SAS") as JArray);
-		AddDBIntValues(charInstanceInfo.m_selectedPassiveSkillIds, _1.get_Item("SPS") as JArray);
-		JArray jArray = (_1.get_Item("ReInforceIds") as JArray) ?? (_1.get_Item("ReinforceIds") as JArray);
-		AddDBIntValues(charInstanceInfo.m_reinforceIds, jArray);
-		AddDBEquipInfos(charInstanceInfo, _1.get_Item("Equip") as JArray);
-		charInstanceInfo.m_weapon = ConvertDBWeaponInfo(_1.get_Item("Weapon") as JObject, charInstanceInfo.m_charId);
-		charInstanceInfo.m_innerPowerInfo = ConvertDBInnerPowerInfo(_1.get_Item("InnerPower") as JObject);
-		AddDBObjectValues(charInstanceInfo.m_stargazingInfos, _1.get_Item("StargazingStepInfos") as JArray);
-		AddDBObjectValues(charInstanceInfo.m_bigStarStepInfos, _1.get_Item("BigStarStepInfos") as JArray);
-		AddDBObjectValues(charInstanceInfo.m_fettersInfos, _1.get_Item("FetterInfo") as JArray);
-		charInstanceInfo.m_starCrystalInfo = ConvertDBStarCrystalInfo(_1.get_Item("StarCrystalInfo") as JObject);
-		charInstanceInfo.m_divineWeaponUnitInfo = ConvertDBDivineWeaponInfo(_1.get_Item("UnitInfos") as JArray);
-		charInstanceInfo.GodDemonInfo = ConvertDBGodDemonInfo(_1.get_Item("GodDemonInfo") as JObject);
+		AddDBIntValues(charInstanceInfo.m_selectedSkillIds, p1.get_Item("SAS") as JArray);
+		AddDBIntValues(charInstanceInfo.m_selectedPassiveSkillIds, p1.get_Item("SPS") as JArray);
+		JArray p2 = (p1.get_Item("ReInforceIds") as JArray) ?? (p1.get_Item("ReinforceIds") as JArray);
+		AddDBIntValues(charInstanceInfo.m_reinforceIds, p2);
+		AddDBEquipInfos(charInstanceInfo, p1.get_Item("Equip") as JArray);
+		charInstanceInfo.m_weapon = ConvertDBWeaponInfo(p1.get_Item("Weapon") as JObject, charInstanceInfo.m_charId);
+		charInstanceInfo.m_innerPowerInfo = ConvertDBInnerPowerInfo(p1.get_Item("InnerPower") as JObject);
+		AddDBObjectValues(charInstanceInfo.m_stargazingInfos, p1.get_Item("StargazingStepInfos") as JArray);
+		AddDBObjectValues(charInstanceInfo.m_bigStarStepInfos, p1.get_Item("BigStarStepInfos") as JArray);
+		AddDBObjectValues(charInstanceInfo.m_fettersInfos, p1.get_Item("FetterInfo") as JArray);
+		charInstanceInfo.m_starCrystalInfo = ConvertDBStarCrystalInfo(p1.get_Item("StarCrystalInfo") as JObject);
+		charInstanceInfo.m_divineWeaponUnitInfo = ConvertDBDivineWeaponInfo(p1.get_Item("UnitInfos") as JArray);
+		charInstanceInfo.GodDemonInfo = ConvertDBGodDemonInfo(p1.get_Item("GodDemonInfo") as JObject);
 		return charInstanceInfo;
 	}
 
-	private static void AddDBEquipInfos(CharInstanceInfo _1, JArray _1)
+	private static void AddDBEquipInfos(CharInstanceInfo p1, JArray p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		foreach (JObject item in _1)
+		foreach (JObject item in p2)
 		{
-			_1.m_equips.Add(new CharacterEquipInstanceInfo
+			p1.m_equips.Add(new CharacterEquipInstanceInfo
 			{
 				m_charId = GetDBValue(item, "CharId", 0),
 				m_equipType = (CharacterEquipType)GetDBValue(item, "EquipType", 0),
@@ -510,20 +510,20 @@ public sealed class BattleLocalManager
 		}
 	}
 
-	private static WeaponInstanceInfo ConvertDBWeaponInfo(JObject _1, int _1)
+	private static WeaponInstanceInfo ConvertDBWeaponInfo(JObject p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
 		WeaponInstanceInfo weaponInstanceInfo = new WeaponInstanceInfo
 		{
-			CharId = _1,
-			WeaponId = GetDBValue(_1, "Id", 0),
-			EnhanceLevel = GetDBValue(_1, "EnhanceLevel", 0),
-			Grade = GetDBValue(_1, "Grade", 0)
+			CharId = p2,
+			WeaponId = GetDBValue(p1, "Id", 0),
+			EnhanceLevel = GetDBValue(p1, "EnhanceLevel", 0),
+			Grade = GetDBValue(p1, "Grade", 0)
 		};
-		if (_1.get_Item("SoulInfo") is JArray jArray)
+		if (p1.get_Item("SoulInfo") is JArray jArray)
 		{
 			int num = Math.Min(weaponInstanceInfo.SoulItemInfos.Length, jArray.Count);
 			for (int i = 0; i < num; i++)
@@ -531,7 +531,7 @@ public sealed class BattleLocalManager
 				weaponInstanceInfo.SoulItemInfos[i] = ConvertDBSoulInfo(jArray.get_Item(i) as JObject);
 			}
 		}
-		if (_1.get_Item("OutSideEnhanceInfo") is JObject jObject)
+		if (p1.get_Item("OutSideEnhanceInfo") is JObject jObject)
 		{
 			weaponInstanceInfo.OutSideEnhance = new WeaponOutSideEnhanceInstanceInfo
 			{
@@ -543,26 +543,26 @@ public sealed class BattleLocalManager
 		return weaponInstanceInfo;
 	}
 
-	private static SoulItemInfo ConvertDBSoulInfo(JObject _1)
+	private static SoulItemInfo ConvertDBSoulInfo(JObject p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
 		SoulItemInfo soulItemInfo = new SoulItemInfo
 		{
-			m_type = (ItemType)GetDBValue(_1, "ItemType", 0),
-			m_itemId = GetDBValue(_1, "ID", 0),
-			m_count = GetDBValue(_1, "Count", 0),
-			InstanceId = GetDBValue(_1, "InstanceId", 0L),
-			IsLocked = GetDBValue(_1, "IsLocked", _1: false),
-			Level = GetDBValue(_1, "Level", 0),
-			Exp = GetDBValue(_1, "Exp", 0),
-			PreDiscard = GetDBValue(_1, "PreDiscard", _1: false),
-			Label = GetDBValue(_1, "Label", 0),
-			m_redefineLockPropertyId = GetDBValue(_1, "LockPropertyId", -1)
+			m_type = (ItemType)GetDBValue(p1, "ItemType", 0),
+			m_itemId = GetDBValue(p1, "ID", 0),
+			m_count = GetDBValue(p1, "Count", 0),
+			InstanceId = GetDBValue(p1, "InstanceId", 0L),
+			IsLocked = GetDBValue(p1, "IsLocked", p3: false),
+			Level = GetDBValue(p1, "Level", 0),
+			Exp = GetDBValue(p1, "Exp", 0),
+			PreDiscard = GetDBValue(p1, "PreDiscard", p3: false),
+			Label = GetDBValue(p1, "Label", 0),
+			m_redefineLockPropertyId = GetDBValue(p1, "LockPropertyId", -1)
 		};
-		if (_1.get_Item("AdvanceProperties") is JArray jArray)
+		if (p1.get_Item("AdvanceProperties") is JArray jArray)
 		{
 			foreach (JObject item in jArray)
 			{
@@ -576,33 +576,33 @@ public sealed class BattleLocalManager
 		return soulItemInfo;
 	}
 
-	private static InstanceBagItem ConvertDBInstanceBagItem(JObject _1)
+	private static InstanceBagItem ConvertDBInstanceBagItem(JObject p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
 		return new InstanceBagItem
 		{
-			m_type = (ItemType)GetDBValue(_1, "ItemType", 0),
-			m_itemId = GetDBValue(_1, "ID", 0),
-			m_count = GetDBValue(_1, "Count", 0),
-			InstanceId = GetDBValue(_1, "InstanceId", 0L),
-			IsLocked = GetDBValue(_1, "IsLocked", _1: false)
+			m_type = (ItemType)GetDBValue(p1, "ItemType", 0),
+			m_itemId = GetDBValue(p1, "ID", 0),
+			m_count = GetDBValue(p1, "Count", 0),
+			InstanceId = GetDBValue(p1, "InstanceId", 0L),
+			IsLocked = GetDBValue(p1, "IsLocked", p3: false)
 		};
 	}
 
-	private static CharInstanceInnerPowerInfo ConvertDBInnerPowerInfo(JObject _1)
+	private static CharInstanceInnerPowerInfo ConvertDBInnerPowerInfo(JObject p1)
 	{
 		CharInstanceInnerPowerInfo charInstanceInnerPowerInfo = new CharInstanceInnerPowerInfo();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return charInstanceInnerPowerInfo;
 		}
-		charInstanceInnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Main, GetDBValue(_1, "Main", 0));
-		charInstanceInnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support1, GetDBValue(_1, "Support1", 0));
-		charInstanceInnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support2, GetDBValue(_1, "Support2", 0));
-		if (_1.get_Item("InnerForceInfo") is JObject jObject)
+		charInstanceInnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Main, GetDBValue(p1, "Main", 0));
+		charInstanceInnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support1, GetDBValue(p1, "Support1", 0));
+		charInstanceInnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support2, GetDBValue(p1, "Support2", 0));
+		if (p1.get_Item("InnerForceInfo") is JObject jObject)
 		{
 			CharInstanceInnerForceInfo charInstanceInnerForceInfo = new CharInstanceInnerForceInfo
 			{
@@ -619,43 +619,43 @@ public sealed class BattleLocalManager
 		return charInstanceInnerPowerInfo;
 	}
 
-	private static CharInstanceStarCrystalInfo ConvertDBStarCrystalInfo(JObject _1)
+	private static CharInstanceStarCrystalInfo ConvertDBStarCrystalInfo(JObject p1)
 	{
 		CharInstanceStarCrystalInfo charInstanceStarCrystalInfo = new CharInstanceStarCrystalInfo();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			charInstanceStarCrystalInfo.StarCrystalSlot = ConvertDBIntDictionary<int>(_1.get_Item("StarCrystalSlot"));
+			charInstanceStarCrystalInfo.StarCrystalSlot = ConvertDBIntDictionary<int>(p1.get_Item("StarCrystalSlot"));
 		}
 		return charInstanceStarCrystalInfo;
 	}
 
-	private static CharInstanceDivineWeaponInfo ConvertDBDivineWeaponInfo(JArray _1)
+	private static CharInstanceDivineWeaponInfo ConvertDBDivineWeaponInfo(JArray p1)
 	{
 		CharInstanceDivineWeaponInfo charInstanceDivineWeaponInfo = new CharInstanceDivineWeaponInfo();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return charInstanceDivineWeaponInfo;
 		}
-		foreach (JObject item in _1)
+		foreach (JObject item in p1)
 		{
 			charInstanceDivineWeaponInfo.UnitInfos.Add(new CharacterDivineWeaponEnhanceUnitInfo(GetDBValue(item, "UnitId", 0), GetDBValue(item, "Level", 0)));
 		}
 		return charInstanceDivineWeaponInfo;
 	}
 
-	private static CharInstanceGodDemonRefInfo ConvertDBGodDemonInfo(JObject _1)
+	private static CharInstanceGodDemonRefInfo ConvertDBGodDemonInfo(JObject p1)
 	{
 		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = new CharInstanceGodDemonRefInfo();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return charInstanceGodDemonRefInfo;
 		}
-		Dictionary<int, CharInstanceGodDemonSlotInfo> dictionary = ConvertDBGodDemonLinks(_1.get_Item("GodDemonAttackLinks"));
+		Dictionary<int, CharInstanceGodDemonSlotInfo> dictionary = ConvertDBGodDemonLinks(p1.get_Item("GodDemonAttackLinks"));
 		if (dictionary.Count > 0)
 		{
 			charInstanceGodDemonRefInfo.GodDemonAttackLinks = dictionary;
 		}
-		Dictionary<int, CharInstanceGodDemonSlotInfo> dictionary2 = ConvertDBGodDemonLinks(_1.get_Item("GodDemonDefendLinks"));
+		Dictionary<int, CharInstanceGodDemonSlotInfo> dictionary2 = ConvertDBGodDemonLinks(p1.get_Item("GodDemonDefendLinks"));
 		if (dictionary2.Count > 0)
 		{
 			charInstanceGodDemonRefInfo.GodDemonDefendLinks = dictionary2;
@@ -663,34 +663,34 @@ public sealed class BattleLocalManager
 		return charInstanceGodDemonRefInfo;
 	}
 
-	private static Dictionary<int, CharInstanceGodDemonSlotInfo> ConvertDBGodDemonLinks(JToken _1)
+	private static Dictionary<int, CharInstanceGodDemonSlotInfo> ConvertDBGodDemonLinks(JToken p1)
 	{
 		Dictionary<int, CharInstanceGodDemonSlotInfo> dictionary = new Dictionary<int, CharInstanceGodDemonSlotInfo>();
-		foreach (KeyValuePair<int, JToken> dBIntDictionaryEntry in GetDBIntDictionaryEntries(_1))
+		foreach (KeyValuePair<int, JToken> dBIntDictionaryEntry in GetDBIntDictionaryEntries(p1))
 		{
-			if (dBIntDictionaryEntry.Value is JObject jObject)
+			if (dBIntDictionaryEntry.Value is JObject p2)
 			{
 				dictionary.set_Item(dBIntDictionaryEntry.Key, new CharInstanceGodDemonSlotInfo
 				{
-					SlotId = GetDBValue(jObject, "SlotId", 0),
-					JoinCharId = GetDBValue(jObject, "JoinCharId", 0),
-					SlotRatioId = GetDBValue(jObject, "SlotRatioId", 0),
-					DisplayOrder = GetDBValue(jObject, "DisplayOrder", 0)
+					SlotId = GetDBValue(p2, "SlotId", 0),
+					JoinCharId = GetDBValue(p2, "JoinCharId", 0),
+					SlotRatioId = GetDBValue(p2, "SlotRatioId", 0),
+					DisplayOrder = GetDBValue(p2, "DisplayOrder", 0)
 				});
 			}
 		}
 		return dictionary;
 	}
 
-	private static void AddDBParticularBufInfos(List<ParticularBufInfo> _1, JArray _1)
+	private static void AddDBParticularBufInfos(List<ParticularBufInfo> p1, JArray p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		foreach (JObject item in _1)
+		foreach (JObject item in p2)
 		{
-			_1.Add(new ParticularBufInfo
+			p1.Add(new ParticularBufInfo
 			{
 				CharId = GetDBValue(item, "CharId", 0),
 				BufId = GetDBValue(item, "BufId", 0),
@@ -699,13 +699,13 @@ public sealed class BattleLocalManager
 		}
 	}
 
-	private static void AddDBPlayerEnvironmentInfos(List<PlayerEnvironmentInfo> _1, JArray _1)
+	private static void AddDBPlayerEnvironmentInfos(List<PlayerEnvironmentInfo> p1, JArray p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		foreach (JObject item in _1)
+		foreach (JObject item in p2)
 		{
 			PlayerEnvironmentInfo playerEnvironmentInfo = new PlayerEnvironmentInfo
 			{
@@ -727,57 +727,57 @@ public sealed class BattleLocalManager
 			{
 				playerEnvironmentInfo.ExtParams.set_Item((PlayerEnvExtType)dBIntDictionaryEntry.Key, dBIntDictionaryEntry.Value.ToObject<int>());
 			}
-			_1.Add(playerEnvironmentInfo);
+			p1.Add(playerEnvironmentInfo);
 		}
 	}
 
-	private static Grid2D ConvertDBGrid(JObject _1)
+	private static Grid2D ConvertDBGrid(JObject p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return new Grid2D(GetDBValue(_1, "X", 0), GetDBValue(_1, "Y", 0));
+			return new Grid2D(GetDBValue(p1, "X", 0), GetDBValue(p1, "Y", 0));
 		}
 		return default;
 	}
 
-	private static void AddDBIntValues(List<int> _1, JArray _1)
+	private static void AddDBIntValues(List<int> p1, JArray p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		foreach (JToken item in _1)
+		foreach (JToken item in p2)
 		{
-			_1.Add(item.ToObject<int>());
+			p1.Add(item.ToObject<int>());
 		}
 	}
 
-	private static void AddDBObjectValues<T>(List<T> _1, JArray _1)
+	private static void AddDBObjectValues<T>(List<T> p1, JArray p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		foreach (JToken item in _1)
+		foreach (JToken item in p2)
 		{
-			_1.Add(item.ToObject<T>());
+			p1.Add(item.ToObject<T>());
 		}
 	}
 
-	private static Dictionary<int, TValue> ConvertDBIntDictionary<TValue>(JToken _1)
+	private static Dictionary<int, TValue> ConvertDBIntDictionary<TValue>(JToken p1)
 	{
 		Dictionary<int, TValue> dictionary = new Dictionary<int, TValue>();
-		foreach (KeyValuePair<int, JToken> dBIntDictionaryEntry in GetDBIntDictionaryEntries(_1))
+		foreach (KeyValuePair<int, JToken> dBIntDictionaryEntry in GetDBIntDictionaryEntries(p1))
 		{
 			dictionary.set_Item(dBIntDictionaryEntry.Key, dBIntDictionaryEntry.Value.ToObject<TValue>());
 		}
 		return dictionary;
 	}
 
-	private static List<KeyValuePair<int, JToken>> GetDBIntDictionaryEntries(JToken _1)
+	private static List<KeyValuePair<int, JToken>> GetDBIntDictionaryEntries(JToken p1)
 	{
 		List<KeyValuePair<int, JToken>> list = new List<KeyValuePair<int, JToken>>();
-		if (_1 is JArray jArray)
+		if (p1 is JArray jArray)
 		{
 			{
 				foreach (JObject item in jArray)
@@ -791,7 +791,7 @@ public sealed class BattleLocalManager
 				return list;
 			}
 		}
-		if (_1 is JObject jObject2)
+		if (p1 is JObject jObject2)
 		{
 			foreach (JProperty item2 in jObject2.Properties())
 			{
@@ -804,16 +804,16 @@ public sealed class BattleLocalManager
 		return list;
 	}
 
-	private static TValue GetDBValue<TValue>(JObject _1, string _1, TValue _1 = default(TValue))
+	private static TValue GetDBValue<TValue>(JObject p1, string p2, TValue p3 = default(TValue))
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			return _1;
+			return p3;
 		}
-		JToken jToken = _1.get_Item(_1);
+		JToken jToken = p1.get_Item(p2);
 		if (jToken == null || jToken.Type == JTokenType.Null)
 		{
-			return _1;
+			return p3;
 		}
 		return jToken.ToObject<TValue>();
 	}
@@ -821,7 +821,7 @@ public sealed class BattleLocalManager
 	public void DelFromLocal()
 	{
 		Debug.Log("[BattleLocalManager] DelFromLocal");
-		Save2Local(_1: false);
+		Save2Local(p1: false);
 		string runningSavePath = GetRunningSavePath();
 		if (!string.IsNullOrEmpty(runningSavePath) && FileUtility.IsFileExist(runningSavePath))
 		{
@@ -853,11 +853,11 @@ public sealed class BattleLocalManager
 				list.Add(fileSystemInfo);
 			}
 		}
-		list.Sort((FileSystemInfo fileSystemInfo3, FileSystemInfo fileSystemInfo2) => fileSystemInfo2.LastWriteTime.CompareTo(fileSystemInfo3.LastWriteTime));
+		list.Sort((FileSystemInfo p1, FileSystemInfo p2) => p2.LastWriteTime.CompareTo(p1.LastWriteTime));
 		return list;
 	}
 
-	public void CleanOldBattleLocalFiles(int _1)
+	public void CleanOldBattleLocalFiles(int p1)
 	{
 		List<FileSystemInfo> battleLocalFiles = GetBattleLocalFiles();
 		int num = 10;
@@ -865,21 +865,21 @@ public sealed class BattleLocalManager
 		for (int i = 0; i < battleLocalFiles.Count; i++)
 		{
 			FileSystemInfo fileSystemInfo = battleLocalFiles.get_Item(i);
-			if (i >= _1 || fileSystemInfo.LastWriteTime < dateTime)
+			if (i >= p1 || fileSystemInfo.LastWriteTime < dateTime)
 			{
 				fileSystemInfo.Delete();
 			}
 		}
 	}
 
-	public Dictionary<string, string> GetNearestFilePathList(int _1)
+	public Dictionary<string, string> GetNearestFilePathList(int p1)
 	{
 		Dictionary<string, string> dictionary = new Dictionary<string, string>();
 		List<FileSystemInfo> battleLocalFiles = GetBattleLocalFiles();
 		int num = 0;
 		foreach (FileSystemInfo item in battleLocalFiles)
 		{
-			if (num >= _1)
+			if (num >= p1)
 			{
 				break;
 			}
@@ -892,12 +892,12 @@ public sealed class BattleLocalManager
 		return dictionary;
 	}
 
-	public Dictionary<string, string> GetFilePathListByMinTime(DateTime _1)
+	public Dictionary<string, string> GetFilePathListByMinTime(DateTime p1)
 	{
 		Dictionary<string, string> dictionary = new Dictionary<string, string>();
 		foreach (FileSystemInfo battleLocalFile in GetBattleLocalFiles())
 		{
-			if (!(battleLocalFile.LastWriteTime < _1) && !dictionary.ContainsKey(battleLocalFile.Name))
+			if (!(battleLocalFile.LastWriteTime < p1) && !dictionary.ContainsKey(battleLocalFile.Name))
 			{
 				dictionary.Add(battleLocalFile.Name, battleLocalFile.FullName);
 			}
@@ -913,8 +913,8 @@ public sealed class BattleLocalManager
 			BattleLocal battleLocal = LoadLocalByPath(battleLocalFile.FullName);
 			if (battleLocal != null && battleLocalFile.Name.Split('_').Length < 6)
 			{
-				string text = battleLocalFile.FullName.Replace(".bin", $"_{battleLocal.m_saveDateTime.ToString(m_dateTimeFormat)}.bin");
-				Save2Local(battleLocal, text);
+				string p = battleLocalFile.FullName.Replace(".bin", $"_{battleLocal.m_saveDateTime.ToString(m_dateTimeFormat)}.bin");
+				Save2Local(battleLocal, p);
 				battleLocalFile.Delete();
 			}
 		}
@@ -929,14 +929,14 @@ public sealed class BattleLocalManager
 		return string.Format(m_saveRunningPathFormat, m_userId);
 	}
 
-	public string GetCompleteSavePath(DateTime _1)
+	public string GetCompleteSavePath(DateTime p1)
 	{
 		if (string.IsNullOrEmpty(m_userId))
 		{
 			return string.Empty;
 		}
 		string blBinSamePart = BattleLogManager.Instance.GetBlBinSamePart();
-		return string.Format(m_saveCompletePathFormat, blBinSamePart, _1.ToString("HHmmss"));
+		return string.Format(m_saveCompletePathFormat, blBinSamePart, p1.ToString("HHmmss"));
 	}
 
 	public string GetSavePathStartStr()

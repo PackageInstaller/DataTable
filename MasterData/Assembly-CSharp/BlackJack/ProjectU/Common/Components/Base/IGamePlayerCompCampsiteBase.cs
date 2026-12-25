@@ -4,17 +4,17 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompCampsiteBase : IGamePlayerComp, IGamePlayerCampsiteBase
 {
-	void _0024ELD(int _1, GameFunctionType _1, string _1);
+	void _0024GMD(int p1, GameFunctionType p2, string p3);
 
-	void _0024fLD();
+	void _0024hMD();
 
-	void _0024FLD();
+	void _0024HMD();
 
-	void _0024gLD(int _1);
+	void _0024iMD(int p1);
 
-	void _0024GLD(int _1, int _1);
+	void _0024IMD(int p1, int p2);
 
-	void _0024hLD(int _1, int _1, sbyte _1);
+	void _0024jMD(int p1, int p2, sbyte p3);
 
-	void _0024HLD(int _1, int _1, sbyte _1, bool _1 = true);
+	void _0024JMD(int p1, int p2, sbyte p3, bool p4 = true);
 }

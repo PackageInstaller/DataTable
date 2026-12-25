@@ -69,84 +69,84 @@ public class TravelSetCityInfoUICtrl : UIControllerBase
 		m_clickBtn.onClick.AddListener(OnClick);
 	}
 
-	public void InitData(ConfigDataHomeTravelCityInfo _1, GameObject _1)
+	public void InitData(ConfigDataHomeTravelCityInfo p1, GameObject p2)
 	{
-		Config = _1;
-		m_isLock = !_1.IsCityUnlock();
-		m_bannerImage.sprite = AssetUtility.GetSprite(_1.BannerImg);
-		m_nameText.text = _1.Name;
-		m_unlockDescText.text = _1.UnlockDesc;
+		Config = p1;
+		m_isLock = !p1.IsCityUnlock();
+		m_bannerImage.sprite = AssetUtility.GetSprite(p1.BannerImg);
+		m_nameText.text = p1.Name;
+		m_unlockDescText.text = p1.UnlockDesc;
 		if (!m_isLock)
 		{
-			TravelSetHeroUICtrl travelSetHeroUICtrl = GameObjectUtility.AddControllerToGameObject<TravelSetHeroUICtrl>(GameObjectInstanteUtil.Instantiate(_1, m_heroItemDummy1));
+			TravelSetHeroUICtrl travelSetHeroUICtrl = GameObjectUtility.AddControllerToGameObject<TravelSetHeroUICtrl>(GameObjectInstanteUtil.Instantiate(p2, m_heroItemDummy1));
 			travelSetHeroUICtrl.ActionOnClick = OnHeroClick;
 			m_heroCtrlArray[0] = travelSetHeroUICtrl;
-			travelSetHeroUICtrl = GameObjectUtility.AddControllerToGameObject<TravelSetHeroUICtrl>(GameObjectInstanteUtil.Instantiate(_1, m_heroItemDummy2));
+			travelSetHeroUICtrl = GameObjectUtility.AddControllerToGameObject<TravelSetHeroUICtrl>(GameObjectInstanteUtil.Instantiate(p2, m_heroItemDummy2));
 			travelSetHeroUICtrl.ActionOnClick = OnHeroClick;
 			m_heroCtrlArray[1] = travelSetHeroUICtrl;
-			travelSetHeroUICtrl = GameObjectUtility.AddControllerToGameObject<TravelSetHeroUICtrl>(GameObjectInstanteUtil.Instantiate(_1, m_heroItemDummy3));
+			travelSetHeroUICtrl = GameObjectUtility.AddControllerToGameObject<TravelSetHeroUICtrl>(GameObjectInstanteUtil.Instantiate(p2, m_heroItemDummy3));
 			travelSetHeroUICtrl.ActionOnClick = OnHeroClick;
 			m_heroCtrlArray[2] = travelSetHeroUICtrl;
 		}
 	}
 
-	public void UpdateView(TravelHomeBuilding _1, HomeAutoTravelData _1, int _1)
+	public void UpdateView(TravelHomeBuilding p1, HomeAutoTravelData p2, int p3)
 	{
 		m_mainStateCtrl.SetToUIStateExtra(m_isLock ? "Lock" : "Normal");
-		HomeTravelCityInfo cityInfo = _1.GetCityInfo(Config.ID);
-		UpdateRateLevelInfo(cityInfo, _1, _1);
+		HomeTravelCityInfo cityInfo = p1.GetCityInfo(Config.ID);
+		UpdateRateLevelInfo(cityInfo, p2, p3);
 		if (m_isLock)
 		{
 			return;
 		}
 		for (int i = 0; i < 3; i++)
 		{
-			int num = 0;
-			TravelSetHeroUICtrl.State state = TravelSetHeroUICtrl.State.Blank;
-			if (_1 != null && i < _1.CharacterIds.Count)
+			int p4 = 0;
+			TravelSetHeroUICtrl.State p5 = TravelSetHeroUICtrl.State.Blank;
+			if (p2 != null && i < p2.CharacterIds.Count)
 			{
-				num = _1.CharacterIds.get_Item(i);
-				state = TravelSetHeroUICtrl.State.Select;
+				p4 = p2.CharacterIds.get_Item(i);
+				p5 = TravelSetHeroUICtrl.State.Select;
 			}
-			m_heroCtrlArray[i].UpdateView(_1, num, state);
+			m_heroCtrlArray[i].UpdateView(p1, p4, p5);
 		}
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
 		if (!m_isLock)
 		{
-			m_selectStateCtrl.SetToUIStateExtra(_1 ? "Select" : "Normal");
+			m_selectStateCtrl.SetToUIStateExtra(p1 ? "Select" : "Normal");
 		}
 	}
 
-	private void UpdateRateLevelInfo(HomeTravelCityInfo _1, HomeAutoTravelData _1, int _1)
+	private void UpdateRateLevelInfo(HomeTravelCityInfo p1, HomeAutoTravelData p2, int p3)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return;
 		}
-		m_valueText.text = UIUtility.GetComplexChineseNumber(_1.Level);
-		int num = 0;
-		int num2 = 0;
-		string text = string.Empty;
-		ConfigDataHomeTravelCityLevelInfo homeTravelCityLevelConf = ConfigDataLoader.Instance.GetHomeTravelCityLevelConf(_1.CityId, _1.Level);
+		m_valueText.text = UIUtility.GetComplexChineseNumber(p1.Level);
+		int p4 = 0;
+		int p5 = 0;
+		string p6 = string.Empty;
+		ConfigDataHomeTravelCityLevelInfo homeTravelCityLevelConf = ConfigDataLoader.Instance.GetHomeTravelCityLevelConf(p1.CityId, p1.Level);
 		if (homeTravelCityLevelConf != null)
 		{
-			num2 = homeTravelCityLevelConf.ProductIntervalTime;
+			p5 = homeTravelCityLevelConf.ProductIntervalTime;
 			if (homeTravelCityLevelConf.Product.IsIndexValid(0))
 			{
 				ItemInfo itemInfo = homeTravelCityLevelConf.Product.get_Item(0);
-				num = itemInfo.Count;
+				p4 = itemInfo.Count;
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
-				text = ((configDataItemInfo != null) ? configDataItemInfo.ItemIcon : string.Empty);
+				p6 = ((configDataItemInfo != null) ? configDataItemInfo.ItemIcon : string.Empty);
 			}
 		}
 		m_foodIds.Clear();
-		m_foodIds.Add(_1);
-		double num3 = GameStaticVar.gamePlayer._0024mBe(_1.CityId, _1.CharacterIds, m_foodIds);
-		int num4 = TravelUIUtility.CalcSpecialtyHourRateByIntervalTimeAndFixValue(num2, num, num3);
-		TravelUIUtility.SetSpecialtyHourRateTextAndIcon(m_speedText, num4, m_speedIcon, text);
+		m_foodIds.Add(p3);
+		double p7 = GameStaticVar.gamePlayer._0024oCe(p1.CityId, p2.CharacterIds, m_foodIds);
+		int p8 = TravelUIUtility.CalcSpecialtyHourRateByIntervalTimeAndFixValue(p5, p4, p7);
+		TravelUIUtility.SetSpecialtyHourRateTextAndIcon(m_speedText, p8, m_speedIcon, p6);
 	}
 
 	private void OnClick()
@@ -161,11 +161,11 @@ public class TravelSetCityInfoUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnHeroClick(int _1)
+	private void OnHeroClick(int p1)
 	{
 		if (!m_isLock && ActionOnHeroClick != null)
 		{
-			ActionOnHeroClick(Config.ID, _1);
+			ActionOnHeroClick(Config.ID, p1);
 		}
 	}
 }

@@ -29,26 +29,26 @@ public class Agent
 			}
 		}
 
-		public State_t(State_t _1)
+		public State_t(State_t p1)
 		{
-			_1.m_vars._0024ze(null, m_vars);
-			if (_1.m_bt != null)
+			p1.m_vars._0024ze(null, m_vars);
+			if (p1.m_bt != null)
 			{
-				BehaviorNode behaviorNode = _1.m_bt._0024rD();
+				BehaviorNode behaviorNode = p1.m_bt._0024rD();
 				if (behaviorNode != null)
 				{
 					m_bt = (BehaviorTreeTask)behaviorNode._0024pd();
-					_1.m_bt._0024be(m_bt);
+					p1.m_bt._0024be(m_bt);
 				}
 			}
 		}
 
-		public bool SaveToFile(string _1)
+		public bool SaveToFile(string p1)
 		{
 			return false;
 		}
 
-		public bool LoadFromFile(string _1)
+		public bool LoadFromFile(string p1)
 		{
 			return false;
 		}
@@ -62,11 +62,11 @@ public class Agent
 
 		public bool triggerByEvent;
 
-		public BehaviorTreeStackItem_t(BehaviorTreeTask _1, TriggerMode _1, bool _1)
+		public BehaviorTreeStackItem_t(BehaviorTreeTask p1, TriggerMode p2, bool p3)
 		{
-			bt = _1;
-			triggerMode = _1;
-			triggerByEvent = _1;
+			bt = p1;
+			triggerMode = p2;
+			triggerByEvent = p3;
 		}
 	}
 
@@ -82,21 +82,21 @@ public class Agent
 
 		public string ClassName => className_;
 
-		public AgentName_t(string _1, string _1, string _1, string _1)
+		public AgentName_t(string p1, string p2, string p3, string p4)
 		{
-			instantceName_ = _1;
-			className_ = _1;
-			if (!string.IsNullOrEmpty(_1))
+			instantceName_ = p1;
+			className_ = p2;
+			if (!string.IsNullOrEmpty(p3))
 			{
-				displayName_ = _1;
+				displayName_ = p3;
 			}
 			else
 			{
 				displayName_ = instantceName_.Replace(".", "::");
 			}
-			if (!string.IsNullOrEmpty(_1))
+			if (!string.IsNullOrEmpty(p4))
 			{
-				desc_ = _1;
+				desc_ = p4;
 			}
 			else
 			{
@@ -108,25 +108,25 @@ public class Agent
 	[TypeConverter]
 	public class StructConverter : TypeConverter
 	{
-		public override bool CanConvertFrom(ITypeDescriptorContext _1, Type _1)
+		public override bool CanConvertFrom(ITypeDescriptorContext p1, Type p2)
 		{
-			if (_1 == typeof(string))
+			if (p2 == typeof(string))
 			{
 				return true;
 			}
-			return base.CanConvertFrom(_1, _1);
+			return base.CanConvertFrom(p1, p2);
 		}
 
-		public override object ConvertFrom(ITypeDescriptorContext _1, CultureInfo _1, object _1)
+		public override object ConvertFrom(ITypeDescriptorContext p1, CultureInfo p2, object p3)
 		{
-			_ = _1 is string;
-			return base.ConvertFrom(_1, _1, _1);
+			_ = p3 is string;
+			return base.ConvertFrom(p1, p2, p3);
 		}
 
-		public override object ConvertTo(ITypeDescriptorContext _1, CultureInfo _1, object _1, Type _1)
+		public override object ConvertTo(ITypeDescriptorContext p1, CultureInfo p2, object p3, Type p4)
 		{
-			_ = _1 == typeof(string);
-			return base.ConvertTo(_1, _1, _1, _1);
+			_ = p4 == typeof(string);
+			return base.ConvertTo(p1, p2, p3, p4);
 		}
 	}
 
@@ -235,9 +235,9 @@ public class Agent
 		}
 	}
 
-	protected Agent(string _1)
+	protected Agent(string p1)
 	{
-		name = _1;
+		name = p1;
 		Init();
 	}
 
@@ -262,8 +262,8 @@ public class Agent
 		{
 			for (int i = 0; i < m_behaviorTreeTasks.Count; i++)
 			{
-				BehaviorTreeTask behaviorTreeTask = m_behaviorTreeTasks.get_Item(i);
-				Workspace.Instance._0024WE(behaviorTreeTask, this);
+				BehaviorTreeTask p = m_behaviorTreeTasks.get_Item(i);
+				Workspace.Instance._0024WE(p, this);
 			}
 			m_behaviorTreeTasks.Clear();
 			m_behaviorTreeTasks = null;
@@ -290,18 +290,18 @@ public class Agent
 		return (m_idFlag & IdMask()) != 0;
 	}
 
-	public void SetIdFlag(uint _1)
+	public void SetIdFlag(uint p1)
 	{
-		m_idFlag = _1;
+		m_idFlag = p1;
 	}
 
-	public static bool IsDerived(Agent _1, string _1)
+	public static bool IsDerived(Agent p1, string p2)
 	{
 		bool result = false;
-		Type type = _1.GetType();
+		Type type = p1.GetType();
 		while (type != null)
 		{
-			if (type.FullName == _1)
+			if (type.FullName == p2)
 			{
 				result = true;
 				break;
@@ -311,9 +311,9 @@ public class Agent
 		return result;
 	}
 
-	public static void SetIdMask(uint _1)
+	public static void SetIdMask(uint p1)
 	{
-		ms_idMask = _1;
+		ms_idMask = p1;
 	}
 
 	public static uint IdMask()
@@ -326,9 +326,9 @@ public class Agent
 		return name;
 	}
 
-	public void SetName(string _1)
+	public void SetName(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			int num = 0;
 			string fullName = GetType().FullName;
@@ -352,7 +352,7 @@ public class Agent
 		}
 		else
 		{
-			name = _1;
+			name = p1;
 		}
 	}
 
@@ -366,14 +366,14 @@ public class Agent
 		return m_bActive;
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		m_bActive = _1;
+		m_bActive = p1;
 	}
 
-	public static bool RegisterInstanceName<TAGENT>(string _1, string _1, string _1) where TAGENT : Agent
+	public static bool RegisterInstanceName<TAGENT>(string p1, string p2, string p3) where TAGENT : Agent
 	{
-		string text = _1;
+		string text = p1;
 		if (string.IsNullOrEmpty(text))
 		{
 			text = typeof(TAGENT).FullName;
@@ -381,15 +381,15 @@ public class Agent
 		if (!Names.ContainsKey(text))
 		{
 			string fullName = typeof(TAGENT).FullName;
-			Names.set_Item(text, new AgentName_t(text, fullName, _1, _1));
+			Names.set_Item(text, new AgentName_t(text, fullName, p2, p3));
 			return true;
 		}
 		return false;
 	}
 
-	public static bool RegisterInstanceName<TAGENT>(string _1) where TAGENT : Agent
+	public static bool RegisterInstanceName<TAGENT>(string p1) where TAGENT : Agent
 	{
-		return RegisterInstanceName<TAGENT>(_1, null, null);
+		return RegisterInstanceName<TAGENT>(p1, null, null);
 	}
 
 	public static bool RegisterInstanceName<TAGENT>() where TAGENT : Agent
@@ -397,21 +397,21 @@ public class Agent
 		return RegisterInstanceName<TAGENT>(null, null, null);
 	}
 
-	public static bool RegisterStaticClass(Type _1, string _1, string _1)
+	public static bool RegisterStaticClass(Type p1, string p2, string p3)
 	{
-		string fullName = _1.FullName;
+		string fullName = p1.FullName;
 		if (!Names.ContainsKey(fullName))
 		{
-			Names.set_Item(fullName, new AgentName_t(fullName, fullName, _1, _1));
-			Utils._0024dC(_1);
+			Names.set_Item(fullName, new AgentName_t(fullName, fullName, p2, p3));
+			Utils._0024dC(p1);
 			return true;
 		}
 		return false;
 	}
 
-	public static void UnRegisterInstanceName<TAGENT>(string _1) where TAGENT : Agent
+	public static void UnRegisterInstanceName<TAGENT>(string p1) where TAGENT : Agent
 	{
-		string text = _1;
+		string text = p1;
 		if (string.IsNullOrEmpty(text))
 		{
 			text = typeof(TAGENT).FullName;
@@ -427,43 +427,43 @@ public class Agent
 		UnRegisterInstanceName<TAGENT>(null);
 	}
 
-	public static bool IsNameRegistered(string _1)
+	public static bool IsNameRegistered(string p1)
 	{
-		return Names.ContainsKey(_1);
+		return Names.ContainsKey(p1);
 	}
 
-	public static string GetRegisteredClassName(string _1)
+	public static string GetRegisteredClassName(string p1)
 	{
-		if (Names.ContainsKey(_1))
+		if (Names.ContainsKey(p1))
 		{
-			return Names.get_Item(_1).ClassName;
+			return Names.get_Item(p1).ClassName;
 		}
 		return null;
 	}
 
-	public static bool BindInstance(Agent _1, string _1, int _1)
+	public static bool BindInstance(Agent p1, string p2, int p3)
 	{
-		return Context._0024Hb(_1)?._0024ob(_1, _1) ?? false;
+		return Context._0024Hb(p3)?._0024ob(p1, p2) ?? false;
 	}
 
-	public static bool BindInstance(Agent _1, string _1)
+	public static bool BindInstance(Agent p1, string p2)
 	{
-		return BindInstance(_1, _1, 0);
+		return BindInstance(p1, p2, 0);
 	}
 
-	public static bool BindInstance(Agent _1)
+	public static bool BindInstance(Agent p1)
 	{
-		return BindInstance(_1, null, 0);
+		return BindInstance(p1, null, 0);
 	}
 
-	public static bool UnbindInstance(string _1, int _1)
+	public static bool UnbindInstance(string p1, int p2)
 	{
-		return Context._0024Hb(_1)?._0024pb(_1) ?? false;
+		return Context._0024Hb(p2)?._0024pb(p1) ?? false;
 	}
 
-	public static bool UnbindInstance(string _1)
+	public static bool UnbindInstance(string p1)
 	{
-		return UnbindInstance(_1, 0);
+		return UnbindInstance(p1, 0);
 	}
 
 	public static bool UnbindInstance<T>()
@@ -471,29 +471,29 @@ public class Agent
 		return UnbindInstance(typeof(T).FullName);
 	}
 
-	public static Agent GetInstance(string _1, int _1)
+	public static Agent GetInstance(string p1, int p2)
 	{
-		return Context._0024Hb(_1)?._0024qb(_1);
+		return Context._0024Hb(p2)?._0024qb(p1);
 	}
 
-	public static Agent GetInstance(string _1)
+	public static Agent GetInstance(string p1)
 	{
-		return GetInstance(_1, 0);
+		return GetInstance(p1, 0);
 	}
 
-	public static TAGENT GetInstance<TAGENT>(string _1, int _1) where TAGENT : Agent, new()
+	public static TAGENT GetInstance<TAGENT>(string p1, int p2) where TAGENT : Agent, new()
 	{
-		string text = _1;
+		string text = p1;
 		if (string.IsNullOrEmpty(text))
 		{
 			text = typeof(TAGENT).FullName;
 		}
-		return (TAGENT)GetInstance(text, _1);
+		return (TAGENT)GetInstance(text, p2);
 	}
 
-	public static TAGENT GetInstance<TAGENT>(string _1) where TAGENT : Agent, new()
+	public static TAGENT GetInstance<TAGENT>(string p1) where TAGENT : Agent, new()
 	{
-		return GetInstance<TAGENT>(_1, 0);
+		return GetInstance<TAGENT>(p1, 0);
 	}
 
 	public static TAGENT GetInstance<TAGENT>() where TAGENT : Agent, new()
@@ -506,21 +506,21 @@ public class Agent
 		return AgentMeta._0024gB(Utils._0024fC(GetClassTypeName()))?._0024GB();
 	}
 
-	internal IInstantiatedVariable GetInstantiatedVariable(uint _1)
+	internal IInstantiatedVariable GetInstantiatedVariable(uint p1)
 	{
-		if (ExcutingTreeTask != null && ExcutingTreeTask.LocalVars.ContainsKey(_1))
+		if (ExcutingTreeTask != null && ExcutingTreeTask.LocalVars.ContainsKey(p1))
 		{
-			return ExcutingTreeTask.LocalVars.get_Item(_1);
+			return ExcutingTreeTask.LocalVars.get_Item(p1);
 		}
-		return Variables._0024izc(_1);
+		return Variables._0024daC(p1);
 	}
 
-	private IProperty GetProperty(uint _1)
+	private IProperty GetProperty(uint p1)
 	{
 		AgentMeta agentMeta = AgentMeta._0024gB(Utils._0024fC(GetClassTypeName()));
 		if (agentMeta != null)
 		{
-			IProperty property = agentMeta._0024jB(_1);
+			IProperty property = agentMeta._0024jB(p1);
 			if (property != null)
 			{
 				return property;
@@ -529,186 +529,186 @@ public class Agent
 		return null;
 	}
 
-	internal bool GetVarValue<VariableType>(uint _1, out VariableType _1)
+	internal bool GetVarValue<VariableType>(uint p1, out VariableType p2)
 	{
-		IInstantiatedVariable instantiatedVariable = GetInstantiatedVariable(_1);
+		IInstantiatedVariable instantiatedVariable = GetInstantiatedVariable(p1);
 		if (instantiatedVariable != null)
 		{
 			if (!typeof(VariableType).IsValueType)
 			{
-				_1 = (VariableType)instantiatedVariable._0024wyc(this);
+				p2 = (VariableType)instantiatedVariable._0024rzc(this);
 				return true;
 			}
 			CVariable<VariableType> cVariable = (CVariable<VariableType>)instantiatedVariable;
 			if (cVariable != null)
 			{
-				_1 = cVariable._0024cB(this);
+				p2 = cVariable._0024cB(this);
 				return true;
 			}
 		}
-		_1 = default;
+		p2 = default;
 		return false;
 	}
 
-	private bool GetVarValue<VariableType>(uint _1, int _1, out VariableType _1)
+	private bool GetVarValue<VariableType>(uint p1, int p2, out VariableType p3)
 	{
-		IInstantiatedVariable instantiatedVariable = GetInstantiatedVariable(_1);
+		IInstantiatedVariable instantiatedVariable = GetInstantiatedVariable(p1);
 		if (instantiatedVariable != null)
 		{
 			CArrayItemVariable<VariableType> cArrayItemVariable = (CArrayItemVariable<VariableType>)instantiatedVariable;
 			if (cArrayItemVariable != null)
 			{
-				_1 = cArrayItemVariable._0024dB(this, _1);
+				p3 = cArrayItemVariable._0024dB(this, p2);
 				return true;
 			}
 		}
-		_1 = default;
+		p3 = default;
 		return false;
 	}
 
-	internal bool SetVarValue<VariableType>(uint _1, VariableType _1)
+	internal bool SetVarValue<VariableType>(uint p1, VariableType p2)
 	{
-		IInstantiatedVariable instantiatedVariable = GetInstantiatedVariable(_1);
+		IInstantiatedVariable instantiatedVariable = GetInstantiatedVariable(p1);
 		if (instantiatedVariable != null)
 		{
 			CVariable<VariableType> cVariable = (CVariable<VariableType>)instantiatedVariable;
 			if (cVariable != null)
 			{
-				cVariable._0024CB(this, _1);
+				cVariable._0024CB(this, p2);
 				return true;
 			}
 		}
 		return false;
 	}
 
-	private bool SetVarValue<VariableType>(uint _1, int _1, VariableType _1)
+	private bool SetVarValue<VariableType>(uint p1, int p2, VariableType p3)
 	{
-		IInstantiatedVariable instantiatedVariable = GetInstantiatedVariable(_1);
+		IInstantiatedVariable instantiatedVariable = GetInstantiatedVariable(p1);
 		if (instantiatedVariable != null)
 		{
 			CArrayItemVariable<VariableType> cArrayItemVariable = (CArrayItemVariable<VariableType>)instantiatedVariable;
 			if (cArrayItemVariable != null)
 			{
-				cArrayItemVariable._0024DB(this, _1, _1);
+				cArrayItemVariable._0024DB(this, p3, p2);
 				return true;
 			}
 		}
 		return false;
 	}
 
-	public bool IsValidVariable(string _1)
+	public bool IsValidVariable(string p1)
 	{
-		uint num = Utils._0024fC(_1);
-		if (GetInstantiatedVariable(num) != null)
+		uint p2 = Utils._0024fC(p1);
+		if (GetInstantiatedVariable(p2) != null)
 		{
 			return true;
 		}
-		return GetProperty(num) != null;
+		return GetProperty(p2) != null;
 	}
 
-	public VariableType GetVariable<VariableType>(string _1)
+	public VariableType GetVariable<VariableType>(string p1)
 	{
-		uint num = Utils._0024fC(_1);
-		return GetVariable<VariableType>(num);
+		uint p2 = Utils._0024fC(p1);
+		return GetVariable<VariableType>(p2);
 	}
 
-	internal VariableType GetVariable<VariableType>(uint _1)
+	internal VariableType GetVariable<VariableType>(uint p1)
 	{
-		if (GetVarValue<VariableType>(_1, out var _2))
+		if (GetVarValue<VariableType>(p1, out var p2))
 		{
-			return _2;
+			return p2;
 		}
-		IProperty property = GetProperty(_1);
+		IProperty property = GetProperty(p1);
 		if (property != null)
 		{
 			if (!typeof(VariableType).IsValueType)
 			{
-				return (VariableType)property._0024Ryc(this);
+				return (VariableType)property._0024Mzc(this);
 			}
 			CProperty<VariableType> cProperty = (CProperty<VariableType>)property;
 			if (cProperty != null)
 			{
-				return cProperty._0024Uyc(this);
+				return cProperty._0024Pzc(this);
 			}
 		}
 		return default;
 	}
 
-	internal VariableType GetVariable<VariableType>(uint _1, int _1)
+	internal VariableType GetVariable<VariableType>(uint p1, int p2)
 	{
-		if (GetVarValue<VariableType>(_1, _1, out var _2))
+		if (GetVarValue<VariableType>(p1, p2, out var p3))
 		{
-			return _2;
+			return p3;
 		}
-		IProperty property = GetProperty(_1);
+		IProperty property = GetProperty(p1);
 		if (property != null)
 		{
 			if (!typeof(VariableType).IsValueType)
 			{
-				return (VariableType)property._0024syc(this, _1);
+				return (VariableType)property._0024nzc(this, p2);
 			}
 			CProperty<VariableType> cProperty = (CProperty<VariableType>)property;
 			if (cProperty != null)
 			{
-				return cProperty._0024vyc(this, _1);
+				return cProperty._0024qzc(this, p2);
 			}
 		}
 		return default;
 	}
 
-	public void SetVariable<VariableType>(string _1, VariableType _1)
+	public void SetVariable<VariableType>(string p1, VariableType p2)
 	{
-		uint num = Utils._0024fC(_1);
-		SetVariable(_1, num, _1);
+		uint p3 = Utils._0024fC(p1);
+		SetVariable(p1, p3, p2);
 	}
 
-	public void SetVariable<VariableType>(string _1, uint _1, VariableType _1)
+	public void SetVariable<VariableType>(string p1, uint p2, VariableType p3)
 	{
-		if (_1 == 0)
+		if (p2 == 0)
 		{
-			_1 = Utils._0024fC(_1);
+			p2 = Utils._0024fC(p1);
 		}
-		if (!SetVarValue(_1, _1))
+		if (!SetVarValue(p2, p3))
 		{
-			IProperty property = GetProperty(_1);
+			IProperty property = GetProperty(p2);
 			if (property != null)
 			{
-				((CProperty<VariableType>)property)?._0024Qyc(this, _1);
+				((CProperty<VariableType>)property)?._0024Lzc(this, p3);
 			}
 		}
 	}
 
-	public void SetVariable<VariableType>(string _1, uint _1, VariableType _1, int _1)
+	public void SetVariable<VariableType>(string p1, uint p2, VariableType p3, int p4)
 	{
-		if (_1 == 0)
+		if (p2 == 0)
 		{
-			_1 = Utils._0024fC(_1);
+			p2 = Utils._0024fC(p1);
 		}
-		if (!SetVarValue(_1, _1, _1))
+		if (!SetVarValue(p2, p4, p3))
 		{
-			IProperty property = GetProperty(_1);
+			IProperty property = GetProperty(p2);
 			if (property != null)
 			{
-				((CProperty<VariableType>)property)?._0024uyc(this, _1, _1);
+				((CProperty<VariableType>)property)?._0024pzc(this, p3, p4);
 			}
 		}
 	}
 
-	internal void SetVariableFromString(string _1, string _1)
+	internal void SetVariableFromString(string p1, string p2)
 	{
-		uint num = Utils._0024fC(_1);
-		IInstantiatedVariable instantiatedVariable = GetInstantiatedVariable(num);
+		uint p3 = Utils._0024fC(p1);
+		IInstantiatedVariable instantiatedVariable = GetInstantiatedVariable(p3);
 		if (instantiatedVariable != null)
 		{
-			instantiatedVariable._0024xyc(this, _1);
+			instantiatedVariable._0024szc(this, p2);
 		}
 		else
 		{
-			GetProperty(num)?._0024ryc(this, _1);
+			GetProperty(p3)?._0024mzc(this, p2);
 		}
 	}
 
-	public void LogVariables(bool _1)
+	public void LogVariables(bool p1)
 	{
 	}
 
@@ -716,12 +716,12 @@ public class Agent
 	{
 	}
 
-	protected static void Init_(int _1, Agent _1, int _1)
+	protected static void Init_(int p1, Agent p2, int p3)
 	{
-		_1.m_contextId = _1;
-		_1.m_id = ms_agent_index++;
-		_1.m_priority = _1;
-		_1.SetName(_1.name);
+		p2.m_contextId = p1;
+		p2.m_id = ms_agent_index++;
+		p2.m_priority = p3;
+		p2.SetName(p2.name);
 	}
 
 	public void btresetcurrrent()
@@ -732,46 +732,46 @@ public class Agent
 		}
 	}
 
-	public void btsetcurrent(string _1)
+	public void btsetcurrent(string p1)
 	{
-		_btsetcurrent(_1, TriggerMode.TM_Transfer, _1: false);
+		_btsetcurrent(p1, TriggerMode.TM_Transfer, p3: false);
 	}
 
-	public void btreferencetree(string _1)
+	public void btreferencetree(string p1)
 	{
-		_btsetcurrent(_1, TriggerMode.TM_Return, _1: false);
+		_btsetcurrent(p1, TriggerMode.TM_Return, p3: false);
 		m_referencetree = true;
 	}
 
-	public void bteventtree(Agent _1, string _1, TriggerMode _1)
+	public void bteventtree(Agent p1, string p2, TriggerMode p3)
 	{
-		_btsetcurrent(_1, _1, _1: true);
+		_btsetcurrent(p2, p3, p3: true);
 	}
 
-	private void _btsetcurrent(string _1, TriggerMode _1, bool _1)
+	private void _btsetcurrent(string p1, TriggerMode p2, bool p3)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return;
 		}
-		if (!Workspace.Instance._0024UE(_1))
+		if (!Workspace.Instance._0024UE(p1))
 		{
 			string.Concat(GetType().FullName + "::", name);
 			return;
 		}
-		Workspace.Instance._0024QE(_1, this);
+		Workspace.Instance._0024QE(p1, this);
 		if (m_currentBT != null)
 		{
-			switch (_1)
+			switch (p2)
 			{
 			case TriggerMode.TM_Return:
 			{
-				BehaviorTreeStackItem_t item = new BehaviorTreeStackItem_t(m_currentBT, _1, _1);
+				BehaviorTreeStackItem_t item = new BehaviorTreeStackItem_t(m_currentBT, p2, p3);
 				BTStack.Add(item);
 				break;
 			}
 			case TriggerMode.TM_Transfer:
-				if (m_currentBT._0024Ce() != _1)
+				if (m_currentBT._0024Ce() != p1)
 				{
 					m_currentBT._0024pD(this);
 				}
@@ -782,7 +782,7 @@ public class Agent
 		for (int i = 0; i < BehaviorTreeTasks.Count; i++)
 		{
 			BehaviorTreeTask behaviorTreeTask2 = BehaviorTreeTasks.get_Item(i);
-			if (behaviorTreeTask2._0024Ce() == _1)
+			if (behaviorTreeTask2._0024Ce() == p1)
 			{
 				behaviorTreeTask = behaviorTreeTask2;
 				break;
@@ -793,7 +793,7 @@ public class Agent
 		{
 			for (int j = 0; j < BTStack.Count; j++)
 			{
-				if (BTStack.get_Item(j).bt._0024Ce() == _1)
+				if (BTStack.get_Item(j).bt._0024Ce() == p1)
 				{
 					flag = true;
 					break;
@@ -806,7 +806,7 @@ public class Agent
 		}
 		if ((behaviorTreeTask == null) | flag)
 		{
-			behaviorTreeTask = Workspace.Instance._0024wE(_1);
+			behaviorTreeTask = Workspace.Instance._0024wE(p1);
 			BehaviorTreeTasks.Add(behaviorTreeTask);
 		}
 		CurrentTreeTask = behaviorTreeTask;
@@ -858,11 +858,11 @@ public class Agent
 		return EBTStatus.BT_INVALID;
 	}
 
-	public void LogJumpTree(string _1)
+	public void LogJumpTree(string p1)
 	{
 	}
 
-	public void LogReturnTree(string _1)
+	public void LogReturnTree(string p1)
 	{
 	}
 
@@ -878,40 +878,40 @@ public class Agent
 			}
 			if (IsMasked())
 			{
-				LogVariables(_1: false);
+				LogVariables(p1: false);
 			}
 			return eBTStatus;
 		}
 		return EBTStatus.BT_INVALID;
 	}
 
-	public bool btload(string _1, bool _1)
+	public bool btload(string p1, bool p2)
 	{
-		bool flag = Workspace.Instance._0024TE(_1, _1);
+		bool flag = Workspace.Instance._0024TE(p1, p2);
 		if (flag)
 		{
-			Workspace.Instance._0024QE(_1, this);
+			Workspace.Instance._0024QE(p1, this);
 		}
 		return flag;
 	}
 
-	public bool btload(string _1)
+	public bool btload(string p1)
 	{
-		return btload(_1, _1: false);
+		return btload(p1, p2: false);
 	}
 
-	public void btunload(string _1)
+	public void btunload(string p1)
 	{
-		if (m_currentBT != null && m_currentBT._0024Ce() == _1)
+		if (m_currentBT != null && m_currentBT._0024Ce() == p1)
 		{
-			BehaviorTree behaviorTree = m_currentBT._0024rD() as BehaviorTree;
-			btunload_pars(behaviorTree);
+			BehaviorTree p2 = m_currentBT._0024rD() as BehaviorTree;
+			btunload_pars(p2);
 			CurrentTreeTask = null;
 		}
 		for (int i = 0; i < BTStack.Count; i++)
 		{
 			BehaviorTreeStackItem_t behaviorTreeStackItem_t = BTStack.get_Item(i);
-			if (behaviorTreeStackItem_t.bt._0024Ce() == _1)
+			if (behaviorTreeStackItem_t.bt._0024Ce() == p1)
 			{
 				BTStack.Remove(behaviorTreeStackItem_t);
 				break;
@@ -920,19 +920,19 @@ public class Agent
 		for (int j = 0; j < BehaviorTreeTasks.Count; j++)
 		{
 			BehaviorTreeTask behaviorTreeTask = BehaviorTreeTasks.get_Item(j);
-			if (behaviorTreeTask._0024Ce() == _1)
+			if (behaviorTreeTask._0024Ce() == p1)
 			{
 				Workspace.Instance._0024WE(behaviorTreeTask, this);
 				BehaviorTreeTasks.Remove(behaviorTreeTask);
 				break;
 			}
 		}
-		Workspace.Instance._0024rE(_1);
+		Workspace.Instance._0024rE(p1);
 	}
 
-	public virtual void bthotreloaded(BehaviorTree _1)
+	public virtual void bthotreloaded(BehaviorTree p1)
 	{
-		btunload_pars(_1);
+		btunload_pars(p1);
 	}
 
 	public void btunloadall()
@@ -986,35 +986,35 @@ public class Agent
 			}
 			for (int j = 0; j < list.Count; j++)
 			{
-				string text = list.get_Item(j);
-				Workspace.Instance._0024TE(text, _1: true);
+				string p = list.get_Item(j);
+				Workspace.Instance._0024TE(p, p2: true);
 			}
 			BehaviorTreeTasks.Clear();
 		}
 		Variables._0024Ye();
 	}
 
-	public bool btsave(State_t _1)
+	public bool btsave(State_t p1)
 	{
-		Variables._0024ze(null, _1.Vars);
+		Variables._0024ze(null, p1.Vars);
 		if (m_currentBT != null)
 		{
-			Workspace.Instance._0024WE(_1.BT, this);
+			Workspace.Instance._0024WE(p1.BT, this);
 			BehaviorNode behaviorNode = m_currentBT._0024rD();
 			if (behaviorNode != null)
 			{
-				_1.BT = (BehaviorTreeTask)behaviorNode._0024pd();
-				m_currentBT._0024be(_1.BT);
+				p1.BT = (BehaviorTreeTask)behaviorNode._0024pd();
+				m_currentBT._0024be(p1.BT);
 				return true;
 			}
 		}
 		return false;
 	}
 
-	public bool btload(State_t _1)
+	public bool btload(State_t p1)
 	{
-		_1.Vars._0024ze(this, m_variables);
-		if (_1.BT != null)
+		p1.Vars._0024ze(this, m_variables);
+		if (p1.BT != null)
 		{
 			if (m_currentBT != null)
 			{
@@ -1029,26 +1029,26 @@ public class Agent
 					}
 				}
 			}
-			BehaviorNode behaviorNode = _1.BT._0024rD();
+			BehaviorNode behaviorNode = p1.BT._0024rD();
 			if (behaviorNode != null)
 			{
 				m_currentBT = (BehaviorTreeTask)behaviorNode._0024pd();
-				_1.BT._0024be(m_currentBT);
+				p1.BT._0024be(m_currentBT);
 				return true;
 			}
 		}
 		return false;
 	}
 
-	private void btunload_pars(BehaviorTree _1)
+	private void btunload_pars(BehaviorTree p1)
 	{
-		if (_1.LocalProps != null)
+		if (p1.LocalProps != null)
 		{
-			_1.LocalProps.Clear();
+			p1.LocalProps.Clear();
 		}
 	}
 
-	public void btonevent(string _1, Dictionary<uint, IInstantiatedVariable> _1)
+	public void btonevent(string p1, Dictionary<uint, IInstantiatedVariable> p2)
 	{
 		if (m_currentBT == null)
 		{
@@ -1057,92 +1057,92 @@ public class Agent
 		AgentMeta agentMeta = AgentMeta._0024gB(Utils._0024fC(GetClassTypeName()));
 		if (agentMeta != null)
 		{
-			uint num = Utils._0024fC(_1);
-			if (agentMeta._0024KB(num) != null)
+			uint p3 = Utils._0024fC(p1);
+			if (agentMeta._0024KB(p3) != null)
 			{
-				m_currentBT._0024xYc(this, _1, _1);
+				m_currentBT._0024sZc(this, p1, p2);
 			}
 		}
 	}
 
-	public void FireEvent(string _1)
+	public void FireEvent(string p1)
 	{
-		btonevent(_1, null);
+		btonevent(p1, null);
 	}
 
-	public void FireEvent<ParamType>(string _1, ParamType _1)
+	public void FireEvent<ParamType>(string p1, ParamType p2)
 	{
 		Dictionary<uint, IInstantiatedVariable> dictionary = new Dictionary<uint, IInstantiatedVariable>();
-		string text = string.Format("{0}{1}", "_$local_task_param_$_", 0);
-		uint key = Utils._0024fC(text);
-		dictionary.set_Item(key, (IInstantiatedVariable)new CVariable<ParamType>(text, _1));
-		btonevent(_1, dictionary);
+		string p3 = string.Format("{0}{1}", "_$local_task_param_$_", 0);
+		uint key = Utils._0024fC(p3);
+		dictionary.set_Item(key, (IInstantiatedVariable)new CVariable<ParamType>(p3, p2));
+		btonevent(p1, dictionary);
 	}
 
-	public void FireEvent<ParamType1, ParamType2>(string _1, ParamType1 _1, ParamType2 _1)
+	public void FireEvent<ParamType1, ParamType2>(string p1, ParamType1 p2, ParamType2 p3)
 	{
 		Dictionary<uint, IInstantiatedVariable> dictionary = new Dictionary<uint, IInstantiatedVariable>();
-		string text = string.Format("{0}{1}", "_$local_task_param_$_", 0);
-		uint key = Utils._0024fC(text);
-		dictionary.set_Item(key, (IInstantiatedVariable)new CVariable<ParamType1>(text, _1));
-		text = string.Format("{0}{1}", "_$local_task_param_$_", 1);
-		key = Utils._0024fC(text);
-		dictionary.set_Item(key, (IInstantiatedVariable)new CVariable<ParamType2>(text, _1));
-		btonevent(_1, dictionary);
+		string p4 = string.Format("{0}{1}", "_$local_task_param_$_", 0);
+		uint key = Utils._0024fC(p4);
+		dictionary.set_Item(key, (IInstantiatedVariable)new CVariable<ParamType1>(p4, p2));
+		p4 = string.Format("{0}{1}", "_$local_task_param_$_", 1);
+		key = Utils._0024fC(p4);
+		dictionary.set_Item(key, (IInstantiatedVariable)new CVariable<ParamType2>(p4, p3));
+		btonevent(p1, dictionary);
 	}
 
-	public void FireEvent<ParamType1, ParamType2, ParamType3>(string _1, ParamType1 _1, ParamType2 _1, ParamType3 _1)
+	public void FireEvent<ParamType1, ParamType2, ParamType3>(string p1, ParamType1 p2, ParamType2 p3, ParamType3 p4)
 	{
 		Dictionary<uint, IInstantiatedVariable> dictionary = new Dictionary<uint, IInstantiatedVariable>();
-		string text = string.Format("{0}{1}", "_$local_task_param_$_", 0);
-		uint key = Utils._0024fC(text);
-		dictionary.set_Item(key, (IInstantiatedVariable)new CVariable<ParamType1>(text, _1));
-		text = string.Format("{0}{1}", "_$local_task_param_$_", 1);
-		key = Utils._0024fC(text);
-		dictionary.set_Item(key, (IInstantiatedVariable)new CVariable<ParamType2>(text, _1));
-		text = string.Format("{0}{1}", "_$local_task_param_$_", 2);
-		key = Utils._0024fC(text);
-		dictionary.set_Item(key, (IInstantiatedVariable)new CVariable<ParamType3>(text, _1));
-		btonevent(_1, dictionary);
+		string p5 = string.Format("{0}{1}", "_$local_task_param_$_", 0);
+		uint key = Utils._0024fC(p5);
+		dictionary.set_Item(key, (IInstantiatedVariable)new CVariable<ParamType1>(p5, p2));
+		p5 = string.Format("{0}{1}", "_$local_task_param_$_", 1);
+		key = Utils._0024fC(p5);
+		dictionary.set_Item(key, (IInstantiatedVariable)new CVariable<ParamType2>(p5, p3));
+		p5 = string.Format("{0}{1}", "_$local_task_param_$_", 2);
+		key = Utils._0024fC(p5);
+		dictionary.set_Item(key, (IInstantiatedVariable)new CVariable<ParamType3>(p5, p4));
+		btonevent(p1, dictionary);
 	}
 
 	[MethodMetaInfo]
-	public static void LogMessage(string _1)
+	public static void LogMessage(string p1)
 	{
 		_ = Workspace.Instance.FrameSinceStartup;
 	}
 
 	[MethodMetaInfo]
-	public static int VectorLength(IList _1)
+	public static int VectorLength(IList p1)
 	{
-		return _1?.Count ?? 0;
+		return p1?.Count ?? 0;
 	}
 
 	[MethodMetaInfo]
-	public static void VectorAdd(IList _1, object _1)
+	public static void VectorAdd(IList p1, object p2)
 	{
-		_1?.Add(_1);
+		p1?.Add(p2);
 	}
 
 	[MethodMetaInfo]
-	public static void VectorRemove(IList _1, object _1)
+	public static void VectorRemove(IList p1, object p2)
 	{
-		_1?.Remove(_1);
+		p1?.Remove(p2);
 	}
 
 	[MethodMetaInfo]
-	public static bool VectorContains(IList _1, object _1)
+	public static bool VectorContains(IList p1, object p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return _1.IndexOf(_1) > -1;
+			return p1.IndexOf(p2) > -1;
 		}
 		return false;
 	}
 
 	[MethodMetaInfo]
-	public static void VectorClear(IList _1)
+	public static void VectorClear(IList p1)
 	{
-		_1?.Clear();
+		p1?.Clear();
 	}
 }

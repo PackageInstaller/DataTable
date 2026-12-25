@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CampShrineUITask(string _1) : UITask(typeof(CampShrineUITask).Name)
+public sealed class CampShrineUITask(string p1) : UITask(typeof(CampShrineUITask).Name)
 {
 	private CampShrineUIController m_mainCtrl;
 
@@ -54,15 +54,15 @@ public sealed class CampShrineUITask(string _1) : UITask(typeof(CampShrineUITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CampShrineUITask StartUITask(UIIntent _1, Action _1, Action _1 = null)
+	public static CampShrineUITask StartUITask(UIIntent p1, Action p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CampShrineUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is CampShrineUITask campShrineUITask))
+		UIIntentReturnable p4 = new UIIntentReturnable(p1, typeof(CampShrineUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p4, p2: true, p3: false, p3) is CampShrineUITask campShrineUITask))
 		{
 			Debug.LogError("start DreamSealUITask error! ");
 			return null;
 		}
-		campShrineUITask.m_onClose = _1;
+		campShrineUITask.m_onClose = p2;
 		return campShrineUITask;
 	}
 
@@ -79,19 +79,19 @@ public sealed class CampShrineUITask(string _1) : UITask(typeof(CampShrineUITask
 			m_shrineChangeCtrl.SetButtonClickListener("m_closeBtn", OnCloseChangeUIClick);
 			m_shrineChangeCtrl.SetButtonClickListener("m_replaceBtn", OnChangeShrineClick);
 			m_shrineChangeCtrl.EventOnItemClick += OnShrineItemClick;
-			m_shrineChangeCtrl.SetActiveSafely(_1: false);
-			m_selectShrineItemId = GameStaticVar.gamePlayer._0024qYD();
+			m_shrineChangeCtrl.SetActiveSafely(p2: false);
+			m_selectShrineItemId = GameStaticVar.gamePlayer._0024sZD();
 		}
 		PlayerContext.EventOnTributeAck += OnRecvTributeAck;
 		PlayerContext.EventOnDailyReward += OnRecvReward;
 		PlayerContext.EventOnLastReward += OnRecvReward;
 		PlayerContext.EventOnAccumulateReward += OnRecvAccReward;
-		Singleton<EventManager>.Instance._0024qNb(EventID.Common_Change_Camp, OnCampChange);
+		Singleton<EventManager>.Instance._0024wob(EventID.Common_Change_Camp, OnCampChange);
 	}
 
 	private void OnClose()
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 			ReturnPrevUITask();
@@ -113,23 +113,23 @@ public sealed class CampShrineUITask(string _1) : UITask(typeof(CampShrineUITask
 			PlayerContext.EventOnAccumulateReward -= OnRecvAccReward;
 		}
 		m_shrineChangeCtrl.EventOnItemClick -= OnShrineItemClick;
-		Singleton<EventManager>.Instance._0024SNb(EventID.Common_Change_Camp, OnCampChange);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Common_Change_Camp, OnCampChange);
 	}
 
 	protected override void UpdateView()
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.Show();
 	}
 
-	private void OnRecvTributeAck(int _1)
+	private void OnRecvTributeAck(int p1)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 			if (State == TaskState.Running)
 			{
 				OnClose();
@@ -141,11 +141,11 @@ public sealed class CampShrineUITask(string _1) : UITask(typeof(CampShrineUITask
 		}
 	}
 
-	private void OnRecvReward(int _1, List<BagItem> _1, List<BagItem> _1)
+	private void OnRecvReward(int p1, List<BagItem> p2, List<BagItem> p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 			if (State == TaskState.Running)
 			{
 				OnClose();
@@ -153,15 +153,15 @@ public sealed class CampShrineUITask(string _1) : UITask(typeof(CampShrineUITask
 		}
 		else if (m_mainCtrl != null)
 		{
-			m_mainCtrl.OnPickRwdAck(_1, _1);
+			m_mainCtrl.OnPickRwdAck(p2, p3);
 		}
 	}
 
-	private void OnRecvAccReward(int _1, List<BagItem> _1)
+	private void OnRecvAccReward(int p1, List<BagItem> p2)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 			if (State == TaskState.Running)
 			{
 				OnClose();
@@ -169,7 +169,7 @@ public sealed class CampShrineUITask(string _1) : UITask(typeof(CampShrineUITask
 		}
 		else if (m_mainCtrl != null)
 		{
-			m_mainCtrl.OnPickAccRwdAck(_1);
+			m_mainCtrl.OnPickAccRwdAck(p2);
 		}
 	}
 
@@ -179,14 +179,14 @@ public sealed class CampShrineUITask(string _1) : UITask(typeof(CampShrineUITask
 		m_onClose?.Invoke();
 	}
 
-	private void OnOpenChangeUIClick(UIControllerBase _1)
+	private void OnOpenChangeUIClick(UIControllerBase p1)
 	{
 		m_mainCtrl.HideUI();
-		PlayUIProcess(m_shrineChangeCtrl.CreateUIProcess(_1: true));
+		PlayUIProcess(m_shrineChangeCtrl.CreateUIProcess(p1: true));
 		m_shrineChangeCtrl.UpdateView();
 	}
 
-	private void OnOpenChangeCampUIClick(UIControllerBase _1)
+	private void OnOpenChangeCampUIClick(UIControllerBase p1)
 	{
 		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_DiyMap))
 		{
@@ -194,43 +194,43 @@ public sealed class CampShrineUITask(string _1) : UITask(typeof(CampShrineUITask
 		}
 	}
 
-	private void OnCloseChangeUIClick(UIControllerBase _1)
+	private void OnCloseChangeUIClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_shrineChangeCtrl.CreateUIProcess(_1: false), _1: true, CloseShrineChangeUIEnd);
+		PlayUIProcess(m_shrineChangeCtrl.CreateUIProcess(p1: false), p2: true, CloseShrineChangeUIEnd);
 	}
 
-	private void CloseShrineChangeUIEnd(UIProcess _1, bool _1)
+	private void CloseShrineChangeUIEnd(UIProcess p1, bool p2)
 	{
-		m_shrineChangeCtrl.SetActiveSafely(_1: false);
+		m_shrineChangeCtrl.SetActiveSafely(p2: false);
 		m_mainCtrl.ShowUI();
-		int num = GameStaticVar.gamePlayer._0024qYD();
-		Singleton<EventManager>.Instance._0024VNb(EventID.CampShrine_Preview, num);
+		int p3 = GameStaticVar.gamePlayer._0024sZD();
+		Singleton<EventManager>.Instance._0024BOb(EventID.CampShrine_Preview, p3);
 	}
 
-	private void OnChangeShrineClick(UIControllerBase _1)
+	private void OnChangeShrineClick(UIControllerBase p1)
 	{
-		int num = GameStaticVar.gamePlayer._0024qYD();
+		int num = GameStaticVar.gamePlayer._0024sZD();
 		if (m_selectShrineItemId != num)
 		{
 			new CampShrineChangeNetTask(m_selectShrineItemId).Send(ChangeShrineNetEnd);
 		}
 	}
 
-	private void ChangeShrineNetEnd(CampShrineChangeNetTask _1)
+	private void ChangeShrineNetEnd(CampShrineChangeNetTask p1)
 	{
-		if (_1.Result == 0)
+		if (p1.Result == 0)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SuccessfulReplacement);
 			m_shrineChangeCtrl.UpdateView();
 		}
 	}
 
-	private void OnShrineItemClick(int _1)
+	private void OnShrineItemClick(int p1)
 	{
-		if (m_selectShrineItemId != _1)
+		if (m_selectShrineItemId != p1)
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.CampShrine_Preview, _1);
+			Singleton<EventManager>.Instance._0024BOb(EventID.CampShrine_Preview, p1);
 		}
-		m_selectShrineItemId = _1;
+		m_selectShrineItemId = p1;
 	}
 }

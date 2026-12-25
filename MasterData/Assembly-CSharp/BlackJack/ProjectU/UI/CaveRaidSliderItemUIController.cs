@@ -29,21 +29,21 @@ public class CaveRaidSliderItemUIController : UIControllerBase
 	{
 	}
 
-	public void SetHorzRatePos(float _1)
+	public void SetHorzRatePos(float p1)
 	{
-		m_rTrans.anchorMin = new Vector2(_1, m_rTrans.anchorMin.y);
-		m_rTrans.anchorMax = new Vector2(_1, m_rTrans.anchorMax.y);
+		m_rTrans.anchorMin = new Vector2(p1, m_rTrans.anchorMin.y);
+		m_rTrans.anchorMax = new Vector2(p1, m_rTrans.anchorMax.y);
 		m_rTrans.anchoredPosition = Vector2.zero;
 	}
 
-	public void SetState(EState _1, bool _1 = false, bool _1 = true, Action<bool> _1 = null)
+	public void SetState(EState p1, bool p2 = false, bool p3 = true, Action<bool> p4 = null)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(GetStateName(_1), _1, _1, _1);
+		m_mainStateCtrl.SetToUIStateExtra(GetStateName(p1), p2, p3, p4);
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.Arrived => "Now", 
 			EState.Completed => "Complete", 

@@ -42,50 +42,50 @@ public class FriendHelperItemUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_characterItemResPath), m_heroItemDummy, _1: false);
-		m_helperCharCtrl = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(gameObject);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_characterItemResPath), m_heroItemDummy, p3: false);
+		m_helperCharCtrl = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(p);
 		CharacterListItemUIController helperCharCtrl = m_helperCharCtrl;
 		helperCharCtrl.EventOnHeroItemClick = (Action<CharacterListItemUIController>)Delegate.Combine(helperCharCtrl.EventOnHeroItemClick, new Action<CharacterListItemUIController>(OnHelperCharClick));
 		GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillItemResPath);
-		GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(asset, m_skill1Root, _1: false);
-		m_skillCtrls[0] = GameObjectUtility.AddControllerToGameObject<CharacterSkillItemUIController>(gameObject2);
-		GameObject gameObject3 = GameObjectInstanteUtil.Instantiate(asset, m_skill2Root, _1: false);
-		m_skillCtrls[1] = GameObjectUtility.AddControllerToGameObject<CharacterSkillItemUIController>(gameObject3);
-		GameObject gameObject4 = GameObjectInstanteUtil.Instantiate(asset, m_skill3Root, _1: false);
-		m_skillCtrls[2] = GameObjectUtility.AddControllerToGameObject<CharacterSkillItemUIController>(gameObject4);
+		GameObject p2 = GameObjectInstanteUtil.Instantiate(asset, m_skill1Root, p3: false);
+		m_skillCtrls[0] = GameObjectUtility.AddControllerToGameObject<CharacterSkillItemUIController>(p2);
+		GameObject p3 = GameObjectInstanteUtil.Instantiate(asset, m_skill2Root, p3: false);
+		m_skillCtrls[1] = GameObjectUtility.AddControllerToGameObject<CharacterSkillItemUIController>(p3);
+		GameObject p4 = GameObjectInstanteUtil.Instantiate(asset, m_skill3Root, p3: false);
+		m_skillCtrls[2] = GameObjectUtility.AddControllerToGameObject<CharacterSkillItemUIController>(p4);
 		m_addBtn.onClick.AddListener(() =>
 		{
 			OnHelperCharClick(m_helperCharCtrl);
 		});
 	}
 
-	public void UpdateFriendHelperItem(CharacterShowInfo _1)
+	public void UpdateFriendHelperItem(CharacterShowInfo p1)
 	{
-		m_showInfo = _1;
-		UpdateCharInfo(_1);
-		UpdateOverallPower(_1?.m_info._0024dJC() ?? 0);
-		UpdateSkillsInfo(_1);
+		m_showInfo = p1;
+		UpdateCharInfo(p1);
+		UpdateOverallPower(p1?.m_info._0024AKC() ?? 0);
+		UpdateSkillsInfo(p1);
 	}
 
-	private void UpdateCharInfo(CharacterShowInfo _1)
+	private void UpdateCharInfo(CharacterShowInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_heroItemDummy.SetActiveSafely(_1: false);
+			m_heroItemDummy.SetActiveSafely(p2: false);
 			return;
 		}
-		m_heroItemDummy.SetActiveSafely(_1: true);
-		m_helperCharCtrl.Initialize(_1, 0, CharacterListItemUIController.CharacterListItemType.FriendAid);
+		m_heroItemDummy.SetActiveSafely(p2: true);
+		m_helperCharCtrl.Initialize(p1, 0, CharacterListItemUIController.CharacterListItemType.FriendAid);
 	}
 
-	private void UpdateOverallPower(int _1)
+	private void UpdateOverallPower(int p1)
 	{
-		m_overallPowerText.text = _1.ToString();
+		m_overallPowerText.text = p1.ToString();
 	}
 
-	private void UpdateSkillsInfo(CharacterShowInfo _1)
+	private void UpdateSkillsInfo(CharacterShowInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			CharacterSkillItemUIController[] skillCtrls = m_skillCtrls;
 			for (int i = 0; i < skillCtrls.Length; i++)
@@ -95,8 +95,8 @@ public class FriendHelperItemUIController : UIControllerBase
 			return;
 		}
 		int num = 0;
-		StaticActor info = _1.m_info;
-		foreach (int item in info._0024khC())
+		StaticActor info = p1.m_info;
+		foreach (int item in info._0024giC())
 		{
 			if (num >= 3)
 			{
@@ -105,7 +105,7 @@ public class FriendHelperItemUIController : UIControllerBase
 			m_skillCtrls[num].ShowSkillItemInfo(item, SkillTypeEnum.PositiveSkill);
 			num++;
 		}
-		foreach (int item2 in info._0024NhC())
+		foreach (int item2 in info._0024JiC())
 		{
 			if (num >= 3)
 			{
@@ -123,7 +123,7 @@ public class FriendHelperItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnHelperCharClick(CharacterListItemUIController _1)
+	private void OnHelperCharClick(CharacterListItemUIController p1)
 	{
 		if (EventOnHelperCharClick != null)
 		{

@@ -61,12 +61,12 @@ public sealed class ArenaOpponentRevengeReq : IMessage<ArenaOpponentRevengeReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public ArenaOpponentRevengeReq(ArenaOpponentRevengeReq _1)
+	public ArenaOpponentRevengeReq(ArenaOpponentRevengeReq p1)
 		: this()
 	{
-		BattleReportInstanceId_ = _1.BattleReportInstanceId_;
-		AutoBattle_ = _1.AutoBattle_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BattleReportInstanceId_ = p1.BattleReportInstanceId_;
+		AutoBattle_ = p1.AutoBattle_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ArenaOpponentRevengeReq : IMessage<ArenaOpponentRevengeReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ArenaOpponentRevengeReq);
+		return Equals(p1 as ArenaOpponentRevengeReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ArenaOpponentRevengeReq _1)
+	public bool Equals(ArenaOpponentRevengeReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (BattleReportInstanceId != _1.BattleReportInstanceId)
+		if (BattleReportInstanceId != p1.BattleReportInstanceId)
 		{
 			return false;
 		}
-		if (AutoBattle != _1.AutoBattle)
+		if (AutoBattle != p1.AutoBattle)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ArenaOpponentRevengeReq : IMessage<ArenaOpponentRevengeReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BattleReportInstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(BattleReportInstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(BattleReportInstanceId);
 		}
 		if (AutoBattle)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(AutoBattle);
+			p1.WriteRawTag(16);
+			p1.WriteBool(AutoBattle);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ArenaOpponentRevengeReq : IMessage<ArenaOpponentRevengeReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ArenaOpponentRevengeReq _1)
+	public void MergeFrom(ArenaOpponentRevengeReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.BattleReportInstanceId != 0L)
+			if (p1.BattleReportInstanceId != 0L)
 			{
-				BattleReportInstanceId = _1.BattleReportInstanceId;
+				BattleReportInstanceId = p1.BattleReportInstanceId;
 			}
-			if (_1.AutoBattle)
+			if (p1.AutoBattle)
 			{
-				AutoBattle = _1.AutoBattle;
+				AutoBattle = p1.AutoBattle;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				BattleReportInstanceId = _1.ReadUInt64();
+				BattleReportInstanceId = p1.ReadUInt64();
 				break;
 			case 16u:
-				AutoBattle = _1.ReadBool();
+				AutoBattle = p1.ReadBool();
 				break;
 			}
 		}

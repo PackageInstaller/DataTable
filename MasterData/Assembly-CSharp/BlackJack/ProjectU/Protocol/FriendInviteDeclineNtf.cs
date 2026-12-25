@@ -44,11 +44,11 @@ public sealed class FriendInviteDeclineNtf : IMessage<FriendInviteDeclineNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public FriendInviteDeclineNtf(FriendInviteDeclineNtf _1)
+	public FriendInviteDeclineNtf(FriendInviteDeclineNtf p1)
 		: this()
 	{
-		Decliner_ = ((_1.Decliner_ != null) ? _1.Decliner_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Decliner_ = ((p1.Decliner_ != null) ? p1.Decliner_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class FriendInviteDeclineNtf : IMessage<FriendInviteDeclineNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FriendInviteDeclineNtf);
+		return Equals(p1 as FriendInviteDeclineNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FriendInviteDeclineNtf _1)
+	public bool Equals(FriendInviteDeclineNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(Decliner, _1.Decliner))
+		if (!object.Equals(Decliner, p1.Decliner))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class FriendInviteDeclineNtf : IMessage<FriendInviteDeclineNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Decliner_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(Decliner);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(Decliner);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class FriendInviteDeclineNtf : IMessage<FriendInviteDeclineNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FriendInviteDeclineNtf _1)
+	public void MergeFrom(FriendInviteDeclineNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Decliner_ != null)
+		if (p1.Decliner_ != null)
 		{
 			if (Decliner_ == null)
 			{
 				Decliner_ = new ProUserSummary();
 			}
-			Decliner.MergeFrom(_1.Decliner);
+			Decliner.MergeFrom(p1.Decliner);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (Decliner_ == null)
 			{
 				Decliner_ = new ProUserSummary();
 			}
-			_1.ReadMessage(Decliner_);
+			p1.ReadMessage(Decliner_);
 		}
 	}
 }

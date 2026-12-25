@@ -1,5 +1,203 @@
 [
   {
+    "ID": 800009788,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX33_ABS/PlotFX/Prefab/FX_Plot33_hongsehuozhu_loop.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true
+  },
+  {
+    "ID": 800009789,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX33_ABS/PlotFX/Prefab/FX_Plot33_hongsehuozhu_chuxian.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 800009790,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX59_ABS/PlotFX/Prefab/FX_suishifeijian_1.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 800009791,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX3_ABS/PlotFX/XiangyiFX/Prefab/FX_DrakLine_03.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true
+  },
+  {
+    "ID": 800009792,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX3_ABS/PlotFX/XiangyiFX/Prefab/FX_DrakLine_04.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true
+  },
+  {
+    "ID": 800009793,
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Facilitie_ABS/Facilitie100148/Prefabs/FX_DarkGather_01.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true
+  },
+  {
+    "ID": 800009794,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX59_ABS/PlotFX/Prefab/FX_fengxihudun_3.prefab",
+    "CharacterSocketType": "CharacterSocketType_Special02",
+    "IsFollow": true,
+    "IsLoop": true,
+    "IsLockRotation": true,
+    "IsBScale": true
+  },
+  {
+    "ID": 800009795,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX59_ABS/PlotFX/Prefab/FX_fengxihudun_2.prefab",
+    "CharacterSocketType": "CharacterSocketType_Special02",
+    "IsFollow": true,
+    "IsLoop": true,
+    "IsLockRotation": true,
+    "IsBScale": true
+  },
+  {
+    "ID": 800009796,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216000/Prefab/PlayEFx_1_Boss216000_CastSkill03.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 800009797,
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Facilitie2_ABS/Facilitie100198/Prefabs/Facilitie100198_chuxian.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsFollow": true,
+    "IsLoop": true,
+    "IsLockRotation": true,
+    "IsBScale": true
+  },
+  {
+    "ID": 800009798,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216000/Prefab/PlayEFx_2_Boss216000_CastSkill03.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 800009799,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/2213_chuxian.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 800009800,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/2213_chixu.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true
+  },
+  {
+    "ID": 800009801,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/2213_posui.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 800009802,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/2213_nengliang_loop.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true
+  },
+  {
+    "ID": 800009803,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/2213_nengliang_xiaoshi.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 800009804,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/SceneBuffFX/Prefab/SceneBUFF_Imprisoned_you.prefab",
+    "CharacterSocketType": "CharacterSocketType_Chest",
+    "IsBScale": true
+  },
+  {
+    "ID": 800009805,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/SceneBuffFX/Prefab/SceneBUFF_Imprisoned_Loop_you.prefab",
+    "CharacterSocketType": "CharacterSocketType_Chest",
+    "IsLoop": true,
+    "IsBScale": true
+  },
+  {
+    "ID": 800009806,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/3112201_jihuofazheng_loop.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLockRotation": true
+  },
+  {
+    "ID": 800009807,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/3112201_daolu.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLockRotation": true
+  },
+  {
+    "ID": 800009808,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/3112201_hexinfuwen.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true,
+    "IsLockRotation": true
+  },
+  {
+    "ID": 800009809,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/3112201_guangzheng_jihuo.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLockRotation": true,
+    "IsBScale": true
+  },
+  {
+    "ID": 800009810,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/3112201_guangzheng_loop.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true,
+    "IsLockRotation": true,
+    "IsBScale": true
+  },
+  {
+    "ID": 800009811,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/PlotFX/Prefab/FX_HLxiaojiang.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLockRotation": true,
+    "IsBScale": true
+  },
+  {
+    "ID": 800009812,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SenceFX_ABS/Prefabs/2502FX_guang_chuxian_loop.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true
+  },
+  {
+    "ID": 800009813,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SenceFX_ABS/Prefabs/2502FX_guang_loop.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true
+  },
+  {
+    "ID": 800009814,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SenceFX_ABS/Prefabs/2502FX_guang_xiaosan.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 800009815,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/BuffFX/Prefab/DuskGasFX_Loop.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true
+  },
+  {
+    "ID": 800009816,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX36_ABS/PlotFX/Prefab/HeisehuoyanFX_Start_loop.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true
+  },
+  {
+    "ID": 800009817,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX36_ABS/PlotFX/Prefab/HeisehuoyanFX_bao.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 800009818,
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Facilitie_ABS/FacilitieFX100053/Prefabs/Facilitie100053_01_1x1.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true
+  },
+  {
+    "ID": 800009819,
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Facilitie_ABS/FacilitieFX100053/Prefabs/Facilitie100055_01_1x1.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true
+  },
+  {
     "ID": 800009820,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/FX_Facilitie581022_Summon.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
@@ -448,254 +646,5 @@
     "IsLoop": true,
     "IsLockRotation": true,
     "IsBScale": true
-  },
-  {
-    "ID": 800009888,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX62_ABS/PlotFX/Prefab/FX_jiuhulu_03.prefab",
-    "CharacterSocketType": "CharacterSocketType_HudRoot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009889,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX62_ABS/PlotFX/Prefab/FX_jiuhulu_02.prefab",
-    "CharacterSocketType": "CharacterSocketType_HudRoot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009890,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1023/Prefab/playEFx_0_Hero1023_CastSkill02_BUFF.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsBScale": true
-  },
-  {
-    "ID": 800009891,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX63_ABS/Prefab/Fx_doulizhezhao.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009892,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX54_ABS/PlotFX/Prefab/Fx_moyan_01_dusk.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true,
-    "IsBScale": true
-  },
-  {
-    "ID": 800009893,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX53_ABS/PlotFX/Prefab/Fx_xiaojian_zhenyan_01_dusk.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true,
-    "IsBScale": true
-  },
-  {
-    "ID": 800009894,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX53_ABS/PlotFX/Prefab/Fx_xiaojian_zhenyan_02_dusk.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true,
-    "IsBScale": true
-  },
-  {
-    "ID": 800009895,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX53_ABS/PlotFX/Prefab/Fx_xiaojian_zhenyan_03_dusk.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true,
-    "IsBScale": true
-  },
-  {
-    "ID": 800009896,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/1916_jihuofazheng_loop.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009897,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/1916_daolu.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009898,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/1916_hexinfuwen.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsLoop": true,
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009899,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/1916_guangzheng_jihuo.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsLockRotation": true,
-    "IsBScale": true
-  },
-  {
-    "ID": 800009900,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/1916_guangzheng_loop.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsLoop": true,
-    "IsLockRotation": true,
-    "IsBScale": true
-  },
-  {
-    "ID": 800009901,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX60_ABS/PlotFX/Prefab/1916_changjinjihuo.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009902,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX63_ABS/Prefab/FX_pingmuraoluan.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsLoop": true,
-    "IsLockRotation": true,
-    "IsBScale": true
-  },
-  {
-    "ID": 800009903,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1103/Prefab/NormalWeaponFX04_chixu.prefab",
-    "CharacterSocketType": "CharacterSocketType_RightHand",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true,
-    "IsBScale": true
-  },
-  {
-    "ID": 800009904,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX63_ABS/Prefab/FX_zhaoleishi.prefab",
-    "CharacterSocketType": "CharacterSocketType_HudRoot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009905,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX63_ABS/Prefab/FX_sizidianliu.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009906,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX63_ABS/Prefab/FX_leidianyujing.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true,
-    "IsBScale": true
-  },
-  {
-    "ID": 800009907,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX63_ABS/Prefab/FX_leiji.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLockRotation": true,
-    "IsBScale": true
-  },
-  {
-    "ID": 800009908,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX63_ABS/Prefab/FX_jiguanjihuo.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsLoop": true,
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009909,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1015/Prefab/EventEFx_Hero1015_fenghuo_chuxian.prefab",
-    "CharacterSocketType": "CharacterSocketType_LeftHand",
-    "IsFollow": true,
-    "IsBScale": true
-  },
-  {
-    "ID": 800009910,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1015/Prefab/EventEFx_Hero1015_fenghuo_xiaosan.prefab",
-    "CharacterSocketType": "CharacterSocketType_LeftHand",
-    "IsFollow": true,
-    "IsBScale": true
-  },
-  {
-    "ID": 800009911,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX63_ABS/Prefab/Fx_diange.prefab",
-    "CharacterSocketType": "CharacterSocketType_HudRoot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009912,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/AssistFX/Prefab/FX_Assist_Thunder_1_Loop.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsLoop": true
-  },
-  {
-    "ID": 800009913,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX63_ABS/Prefab/Fx_doulizhezhao.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009914,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX63_ABS/Prefab/Fx_doulizhezhao_1.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009915,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX63_ABS/Prefab/Fx_doulizhezhao_2.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009916,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX63_ABS/Prefab/Fx_doulizhezhao_3.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009917,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX63_ABS/Prefab/Fx_doulizhezhao_4.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009918,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX63_ABS/Prefab/Fx_doulizhezhao_5.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true
-  },
-  {
-    "ID": 800009919,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX63_ABS/Prefab/Fx_doulizhezhao_6.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true,
-    "IsLockRotation": true
   }
 ]

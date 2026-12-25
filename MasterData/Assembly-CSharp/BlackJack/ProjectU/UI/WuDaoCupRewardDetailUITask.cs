@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Common.Components.Client;
 
 namespace BlackJack.ProjectU.UI;
 
-public class WuDaoCupRewardDetailUITask(string _1) : UITask("WuDaoCupRewardDetailUITask")
+public class WuDaoCupRewardDetailUITask(string p1) : UITask("WuDaoCupRewardDetailUITask")
 {
 	private const string ParamKey_EntryId = "EntryId";
 
@@ -46,23 +46,23 @@ public class WuDaoCupRewardDetailUITask(string _1) : UITask("WuDaoCupRewardDetai
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static WuDaoCupRewardDetailUITask StartUITask(int _1)
+	public static WuDaoCupRewardDetailUITask StartUITask(int p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("WuDaoCupRewardDetailUITask");
-		uIIntentCustom.SetParam("EntryId", _1);
+		uIIntentCustom.SetParam("EntryId", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as WuDaoCupRewardDetailUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -108,10 +108,10 @@ public class WuDaoCupRewardDetailUITask(string _1) : UITask("WuDaoCupRewardDetai
 		}
 	}
 
-	private List<WuDaoCupRewardSlotData> BuildRewardSlotData(int _1)
+	private List<WuDaoCupRewardSlotData> BuildRewardSlotData(int p1)
 	{
 		List<WuDaoCupRewardSlotData> list = new List<WuDaoCupRewardSlotData>();
-		ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupEntryInfo(_1);
+		ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupEntryInfo(p1);
 		if (configDataWuDaoCupEntryInfo == null)
 		{
 			return list;
@@ -120,7 +120,7 @@ public class WuDaoCupRewardDetailUITask(string _1) : UITask("WuDaoCupRewardDetai
 		{
 			return list;
 		}
-		int currentDifficulty = WuDaoCupUtility.GetCurrentDifficulty(_1);
+		int currentDifficulty = WuDaoCupUtility.GetCurrentDifficulty(p1);
 		foreach (int prosperityId in configDataWuDaoCupEntryInfo.ProsperityIds)
 		{
 			ConfigDataWuDaoCupProsperityInfo configDataWuDaoCupProsperityInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupProsperityInfo(prosperityId);
@@ -128,11 +128,11 @@ public class WuDaoCupRewardDetailUITask(string _1) : UITask("WuDaoCupRewardDetai
 			{
 				continue;
 			}
-			HashSet<int> hashSet = gamePlayer._0024cKB(_1, prosperityId);
+			HashSet<int> hashSet = gamePlayer._0024KlB(p1, prosperityId);
 			foreach (int difficulty in configDataWuDaoCupEntryInfo.Difficulties)
 			{
 				WuDaoCupRewardSlotData wuDaoCupRewardSlotData = new WuDaoCupRewardSlotData();
-				wuDaoCupRewardSlotData.EntryId = _1;
+				wuDaoCupRewardSlotData.EntryId = p1;
 				wuDaoCupRewardSlotData.ProsperityConfig = configDataWuDaoCupProsperityInfo;
 				wuDaoCupRewardSlotData.Difficulty = difficulty;
 				wuDaoCupRewardSlotData.DropId = GetDropIdByDifficulty(configDataWuDaoCupProsperityInfo, difficulty);
@@ -145,15 +145,15 @@ public class WuDaoCupRewardDetailUITask(string _1) : UITask("WuDaoCupRewardDetai
 			select wuDaoCupRewardSlotData2).ToList();
 	}
 
-	private int GetDropIdByDifficulty(ConfigDataWuDaoCupProsperityInfo _1, int _1)
+	private int GetDropIdByDifficulty(ConfigDataWuDaoCupProsperityInfo p1, int p2)
 	{
-		if (_1 == null || _1.Rewards == null)
+		if (p1 == null || p1.Rewards == null)
 		{
 			return 0;
 		}
-		foreach (WDCPropRewardInfo reward in _1.Rewards)
+		foreach (WDCPropRewardInfo reward in p1.Rewards)
 		{
-			if (reward != null && reward.DifficultyId == _1)
+			if (reward != null && reward.DifficultyId == p2)
 			{
 				return reward.DropId;
 			}
@@ -161,15 +161,15 @@ public class WuDaoCupRewardDetailUITask(string _1) : UITask("WuDaoCupRewardDetai
 		return 0;
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>("EntryId");
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		PlayCloseProcess();
 	}
@@ -178,7 +178,7 @@ public class WuDaoCupRewardDetailUITask(string _1) : UITask("WuDaoCupRewardDetai
 	{
 		if (!(m_mainCtrl == null) && (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume))
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: true);
+			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: true);
 			if (uIProcess != null)
 			{
 				PlayUIProcess(uIProcess);
@@ -193,15 +193,15 @@ public class WuDaoCupRewardDetailUITask(string _1) : UITask("WuDaoCupRewardDetai
 			Pause();
 			return;
 		}
-		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: false);
+		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: false);
 		if (uIProcess == null)
 		{
 			Pause();
 			return;
 		}
-		PlayUIProcess(uIProcess, _1: true, (UIProcess uIProcess2, bool flag) =>
+		PlayUIProcess(uIProcess, p2: true, (UIProcess p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				Pause();
 			}

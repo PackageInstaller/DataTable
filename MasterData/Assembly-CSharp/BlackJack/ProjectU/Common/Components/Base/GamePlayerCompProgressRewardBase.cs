@@ -4,9 +4,9 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common.Components.Base;
 
-public abstract class GamePlayerCompProgressRewardBase(IGamePlayerCompOwner _1) : GamePlayerCompBase(_1), IGamePlayerCompProgressRewardBase, IGamePlayerComp, IGamePlayerProgressRewardBase
+public abstract class GamePlayerCompProgressRewardBase(IGamePlayerCompOwner p1) : GamePlayerCompBase(p1), IGamePlayerCompProgressRewardBase, IGamePlayerComp, IGamePlayerProgressRewardBase
 {
-	private IProgressRewardDataContainerBase _0024Aob;
+	private IProgressRewardDataContainerBase _0024yob;
 
 	protected Dictionary<ProgressRewardType, Func<int, int>> m_getProgressFunc = new Dictionary<ProgressRewardType, Func<int, int>>();
 
@@ -25,15 +25,15 @@ public abstract class GamePlayerCompProgressRewardBase(IGamePlayerCompOwner _1) 
 		{
 			return false;
 		}
-		IGamePlayerCompOwner gamePlayerCompOwner = _0024fQB();
-		_0024Aob = gamePlayerCompOwner._0024FQd();
-		m_compFuncOpenBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		IGamePlayerCompOwner gamePlayerCompOwner = _0024NrB();
+		_0024yob = gamePlayerCompOwner._0024HRd();
+		m_compFuncOpenBase = gamePlayerCompOwner._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compActivityBase = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase p1) =>
 		{
-			if (iLBOperationalActivityBase != null)
+			if (p1 != null)
 			{
-				int num = iLBOperationalActivityBase._0024pIe();
+				int num = p1._0024eke();
 				HashSet<int> hashSet = null;
 				foreach (KeyValuePair<int, ConfigDataProgressRewardInfo> item in ConfigDataLoader.Instance.GetAllConfigDataProgressRewardInfo())
 				{
@@ -51,8 +51,8 @@ public abstract class GamePlayerCompProgressRewardBase(IGamePlayerCompOwner _1) 
 				{
 					foreach (int item2 in hashSet)
 					{
-						_0024wke(item2);
-						_0024Aob._0024FEE(item2);
+						_0024lLe(item2);
+						_0024yob._0024wFE(item2);
 					}
 				}
 			}
@@ -60,59 +60,59 @@ public abstract class GamePlayerCompProgressRewardBase(IGamePlayerCompOwner _1) 
 		return true;
 	}
 
-	public bool _0024lce(int _1, int _1, out int _1)
+	public bool _0024nde(int p1, int p2, out int p3)
 	{
-		ConfigDataProgressRewardInfo configDataProgressRewardInfo = ConfigDataLoader.Instance.GetConfigDataProgressRewardInfo(_1);
+		ConfigDataProgressRewardInfo configDataProgressRewardInfo = ConfigDataLoader.Instance.GetConfigDataProgressRewardInfo(p1);
 		if (configDataProgressRewardInfo == null)
 		{
-			_1 = 13401;
+			p3 = 13401;
 			return false;
 		}
-		if (!m_compFuncOpenBase._0024bUD(configDataProgressRewardInfo.GameFunctionType, out _1))
+		if (!m_compFuncOpenBase._0024dVD(configDataProgressRewardInfo.GameFunctionType, out p3))
 		{
 			return false;
 		}
-		if (!configDataProgressRewardInfo.Progress.Contains(_1))
+		if (!configDataProgressRewardInfo.Progress.Contains(p2))
 		{
-			_1 = 13402;
+			p3 = 13402;
 			return false;
 		}
 		if (!m_getProgressFunc.TryGetValue(configDataProgressRewardInfo.ProgressRewardType, out var value))
 		{
-			_1 = int.MinValue;
+			p3 = int.MinValue;
 			return false;
 		}
-		if (_0024Lce(_1, _1))
+		if (_0024Nde(p1, p2))
 		{
-			_1 = 13403;
+			p3 = 13403;
 			return false;
 		}
-		if (value(_1) < _1)
+		if (value(p1) < p2)
 		{
-			_1 = 13404;
+			p3 = 13404;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	protected void _0024Wec(int _1, int _1)
+	protected void _0024Kfc(int p1, int p2)
 	{
-		_0024Aob._0024EEE(_1, _1);
+		_0024yob._0024vFE(p1, p2);
 	}
 
-	public bool _0024Lce(int _1, int _1)
+	public bool _0024Nde(int p1, int p2)
 	{
-		return _0024Aob._0024eEE(_1).Contains(_1);
+		return _0024yob._0024UFE(p1).Contains(p2);
 	}
 
-	private void _0024xec(ILBOperationalActivityBase _1)
+	private void _0024lfc(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		int num = _1._0024pIe();
+		int num = p1._0024eke();
 		HashSet<int> hashSet = null;
 		foreach (KeyValuePair<int, ConfigDataProgressRewardInfo> item in ConfigDataLoader.Instance.GetAllConfigDataProgressRewardInfo())
 		{
@@ -132,31 +132,31 @@ public abstract class GamePlayerCompProgressRewardBase(IGamePlayerCompOwner _1) 
 		}
 		foreach (int item2 in hashSet)
 		{
-			_0024wke(item2);
-			_0024Aob._0024FEE(item2);
+			_0024lLe(item2);
+			_0024yob._0024wFE(item2);
 		}
 	}
 
-	protected virtual void _0024wke(int _1)
+	protected virtual void _0024lLe(int p1)
 	{
 	}
 
-	public void _0024Wke(ProgressRewardType _1, Func<int, int> _1)
+	public void _0024LLe(ProgressRewardType p1, Func<int, int> p2)
 	{
-		if (m_getProgressFunc.ContainsKey(_1))
+		if (m_getProgressFunc.ContainsKey(p1))
 		{
-			_0024HQB($"GamePlayerCompProgressRewardBase RegisterGetProgressFunc failed, type:{_1} repeat.");
+			_0024qrB($"GamePlayerCompProgressRewardBase RegisterGetProgressFunc failed, type:{p1} repeat.");
 		}
-		m_getProgressFunc.set_Item(_1, _1);
+		m_getProgressFunc.set_Item(p1, p2);
 	}
 
-	public void _0024xke(ProgressRewardType _1)
+	public void _0024mLe(ProgressRewardType p1)
 	{
-		foreach (KeyValuePair<int, ProgressRewardInfo> item in _0024Aob._0024fEE())
+		foreach (KeyValuePair<int, ProgressRewardInfo> item in _0024yob._0024VFE())
 		{
-			if (ConfigDataLoader.Instance.GetConfigDataProgressRewardInfo(item.Key).ProgressRewardType == _1)
+			if (ConfigDataLoader.Instance.GetConfigDataProgressRewardInfo(item.Key).ProgressRewardType == p1)
 			{
-				_0024Aob._0024FEE(item.Key);
+				_0024yob._0024wFE(item.Key);
 				break;
 			}
 		}

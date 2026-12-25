@@ -47,11 +47,11 @@ public class CaveRaidSelectUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CaveRaidSelectUITask StartTask(UIIntent _1, bool _1 = false)
+	public static CaveRaidSelectUITask StartTask(UIIntent p1, bool p2 = false)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CaveRaidSelectUITask).Name);
-		uIIntentReturnable.SetParam("needLoadEnd", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is CaveRaidSelectUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CaveRaidSelectUITask).Name);
+		uIIntentReturnable.SetParam("needLoadEnd", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is CaveRaidSelectUITask result))
 		{
 			Debug.LogError("start CaveRaidSelectUITask error! ");
 			return null;
@@ -59,41 +59,41 @@ public class CaveRaidSelectUITask : UITask
 		return result;
 	}
 
-	public CaveRaidSelectUITask(string _1)
-		: base(_1)
+	public CaveRaidSelectUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
+		AnalyzeIntent(p1 as UIIntentCustom);
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_QianNianZhiYou");
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
+		AnalyzeIntent(p1 as UIIntentCustom);
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_QianNianZhiYou");
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_QianNianZhiYou");
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_needLoadEnd = _1.GetStructParam<bool>("needLoadEnd");
+		m_needLoadEnd = p1.GetStructParam<bool>("needLoadEnd");
 	}
 
 	protected override void InitAllUIControllers()
@@ -131,21 +131,21 @@ public class CaveRaidSelectUITask : UITask
 
 	private void RegisterListener()
 	{
-		GameStaticVar.gamePlayer._0024mOd(OnSeasonRefresh);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		GameStaticVar.gamePlayer._0024oPd(OnSeasonRefresh);
+		Singleton<EventManager>.Instance._0024wob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void UnregisterListener()
 	{
-		GameStaticVar.gamePlayer._0024MOd(OnSeasonRefresh);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		GameStaticVar.gamePlayer._0024OPd(OnSeasonRefresh);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
-	private void OnSeasonRefresh(DateTime _1)
+	private void OnSeasonRefresh(DateTime p1)
 	{
 		if (State == TaskState.Running)
 		{
-			UpdateState(_1: false);
+			UpdateState(p1: false);
 		}
 	}
 
@@ -153,7 +153,7 @@ public class CaveRaidSelectUITask : UITask
 	{
 		if (State == TaskState.Running)
 		{
-			UpdateState(_1: false);
+			UpdateState(p1: false);
 		}
 	}
 
@@ -165,11 +165,11 @@ public class CaveRaidSelectUITask : UITask
 			{
 				m_canClick = true;
 			});
-			UpdateState(_1: true);
+			UpdateState(p1: true);
 		}
 		else
 		{
-			UpdateState(_1: false);
+			UpdateState(p1: false);
 		}
 		if (m_needLoadEnd)
 		{
@@ -201,7 +201,7 @@ public class CaveRaidSelectUITask : UITask
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CaveRaidSelectItemCompleted);
 			break;
 		case MountainSeasonState.Working:
-			StartCaveRaid(_1: true);
+			StartCaveRaid(p1: true);
 			break;
 		case MountainSeasonState.NotStart:
 		{
@@ -215,15 +215,15 @@ public class CaveRaidSelectUITask : UITask
 				CaveRaidSweepTipUITask.StartTask(m_selectedInfo.id, m_currIntent);
 				break;
 			}
-			int num = GameStaticVar.gamePlayer._0024uiD();
+			int num = GameStaticVar.gamePlayer._0024wjD();
 			string empty = string.Empty;
-			empty = ((num > m_selectedInfo.dangerLevel) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidSelectItemConfirm) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidSelectItemConfirmDanger));
+			empty = ((num > m_selectedInfo.dangerLevel) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_CaveRaidSelectItemConfirm) : ConfigDataUtils._0024thb(StringTableId.StringTableId_CaveRaidSelectItemConfirmDanger));
 			MessageBox.Show(string.Format(empty, m_selectedInfo.level, m_selectedInfo.maxLevel), () =>
 			{
 				new MountainGetNodesNetTask(m_selectedInfo.id).Start(() =>
 				{
 					m_mainCtrl.UpdateResourceGroup();
-					StartCaveRaid(_1: false);
+					StartCaveRaid(p1: false);
 				});
 			}, null);
 			break;
@@ -231,35 +231,35 @@ public class CaveRaidSelectUITask : UITask
 		}
 	}
 
-	private void OnItemCtrlClicked(CaveRaidInfo _1)
+	private void OnItemCtrlClicked(CaveRaidInfo p1)
 	{
-		if (!_1.isUnlocked)
+		if (!p1.isUnlocked)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidSelectItemLocked));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_CaveRaidSelectItemLocked));
 		}
 		else if (m_curState == MountainSeasonState.NotStart)
 		{
-			m_selectedInfo = _1;
+			m_selectedInfo = p1;
 			m_mainCtrl.Select(m_selectedInfo);
 		}
-		else if (m_selectedInfo != _1)
+		else if (m_selectedInfo != p1)
 		{
 			string empty = string.Empty;
-			empty = ((m_curState != MountainSeasonState.Working) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidSelectItemCompleted) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidSelectItemRunning));
+			empty = ((m_curState != MountainSeasonState.Working) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_CaveRaidSelectItemCompleted) : ConfigDataUtils._0024thb(StringTableId.StringTableId_CaveRaidSelectItemRunning));
 			TipWindowUITask.ShowTipWindow(empty);
 		}
 	}
 
-	private void UpdateState(bool _1)
+	private void UpdateState(bool p1)
 	{
 		m_openedGroupInfo = Singleton<UnchartedManager>.Instance.GetGroupInfo(GameFunctionType.GameFunctionType_Mountain) as CaveRaidGroupInfo;
 		m_openedGroupInfo.UpdateState();
-		if (_1)
+		if (p1)
 		{
 			m_selectedInfo = null;
 		}
-		m_curState = GameStaticVar.gamePlayer._0024Myd();
-		int num = GameStaticVar.gamePlayer._0024Iyd();
+		m_curState = GameStaticVar.gamePlayer._0024Ozd();
+		int num = GameStaticVar.gamePlayer._0024Kzd();
 		if (m_curState != MountainSeasonState.NotStart && ConfigDataLoader.Instance.GetConfigDataMountainInfo(num) != null)
 		{
 			for (int i = 0; i < m_openedGroupInfo.itemInfoList.Count; i++)
@@ -284,21 +284,21 @@ public class CaveRaidSelectUITask : UITask
 		m_mainCtrl.UpdateView(m_openedGroupInfo, m_selectedInfo, m_curState);
 	}
 
-	private void StartCaveRaid(bool _1)
+	private void StartCaveRaid(bool p1)
 	{
 		if (m_canClick)
 		{
 			m_canClick = false;
-			Action action = () =>
+			Action p2 = () =>
 			{
 				Pause();
-				CaveRaidScrollUITask.StartTask(m_currIntent, _1, null);
+				CaveRaidScrollUITask.StartTask(m_currIntent, p1, null);
 			};
-			LoadingUITask.StartLoadingUITask(LoadingType.Normal, action);
+			LoadingUITask.StartLoadingUITask(LoadingType.Normal, p2);
 		}
 	}
 
-	private void OnQuickCb(UIControllerBase _1)
+	private void OnQuickCb(UIControllerBase p1)
 	{
 		QuickEnterUITask.SetBelongUITask(this);
 	}

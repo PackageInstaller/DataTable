@@ -87,7 +87,7 @@ public sealed class ConfigDataHomeTravelCityInfo : IMessage<ConfigDataHomeTravel
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameLoc);
+	public string Name => ConfigDataUtils._0024Shb(NameLoc);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescLoc
@@ -102,7 +102,7 @@ public sealed class ConfigDataHomeTravelCityInfo : IMessage<ConfigDataHomeTravel
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescLoc);
+	public string UnlockDesc => ConfigDataUtils._0024Shb(UnlockDescLoc);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeTravelCityInfo()
@@ -110,15 +110,15 @@ public sealed class ConfigDataHomeTravelCityInfo : IMessage<ConfigDataHomeTravel
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeTravelCityInfo(ConfigDataHomeTravelCityInfo _1)
+	public ConfigDataHomeTravelCityInfo(ConfigDataHomeTravelCityInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Conditions_ = _1.Conditions_.Clone();
-		BannerImg_ = _1.BannerImg_;
-		NameLoc_ = _1.NameLoc_;
-		UnlockDescLoc_ = _1.UnlockDescLoc_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Conditions_ = p1.Conditions_.Clone();
+		BannerImg_ = p1.BannerImg_;
+		NameLoc_ = p1.NameLoc_;
+		UnlockDescLoc_ = p1.UnlockDescLoc_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -128,43 +128,43 @@ public sealed class ConfigDataHomeTravelCityInfo : IMessage<ConfigDataHomeTravel
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeTravelCityInfo);
+		return Equals(p1 as ConfigDataHomeTravelCityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeTravelCityInfo _1)
+	public bool Equals(ConfigDataHomeTravelCityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Conditions_.Equals(_1.Conditions_))
+		if (!Conditions_.Equals(p1.Conditions_))
 		{
 			return false;
 		}
-		if (BannerImg != _1.BannerImg)
+		if (BannerImg != p1.BannerImg)
 		{
 			return false;
 		}
-		if (NameLoc != _1.NameLoc)
+		if (NameLoc != p1.NameLoc)
 		{
 			return false;
 		}
-		if (UnlockDescLoc != _1.UnlockDescLoc)
+		if (UnlockDescLoc != p1.UnlockDescLoc)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,32 +202,32 @@ public sealed class ConfigDataHomeTravelCityInfo : IMessage<ConfigDataHomeTravel
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Conditions_.WriteTo(_1, _repeated_Conditions_codec);
+		Conditions_.WriteTo(p1, _repeated_Conditions_codec);
 		if (BannerImg.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(BannerImg);
+			p1.WriteRawTag(34);
+			p1.WriteString(BannerImg);
 		}
 		if (NameLoc.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(NameLoc);
+			p1.WriteRawTag(42);
+			p1.WriteString(NameLoc);
 		}
 		if (UnlockDescLoc.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(UnlockDescLoc);
+			p1.WriteRawTag(50);
+			p1.WriteString(UnlockDescLoc);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -260,20 +260,20 @@ public sealed class ConfigDataHomeTravelCityInfo : IMessage<ConfigDataHomeTravel
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeTravelCityInfo _1)
+	public void MergeFrom(ConfigDataHomeTravelCityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Conditions_ == CommonFields.DefaultConditionInfos)
 		{
 			Conditions_ = CommonFields.TempConditionInfos;
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 			if (Conditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -285,42 +285,42 @@ public sealed class ConfigDataHomeTravelCityInfo : IMessage<ConfigDataHomeTravel
 		}
 		else
 		{
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 		}
-		if (_1.BannerImg.Length != 0)
+		if (p1.BannerImg.Length != 0)
 		{
-			BannerImg = _1.BannerImg;
+			BannerImg = p1.BannerImg;
 		}
-		if (_1.NameLoc.Length != 0)
+		if (p1.NameLoc.Length != 0)
 		{
-			NameLoc = _1.NameLoc;
+			NameLoc = p1.NameLoc;
 		}
-		if (_1.UnlockDescLoc.Length != 0)
+		if (p1.UnlockDescLoc.Length != 0)
 		{
-			UnlockDescLoc = _1.UnlockDescLoc;
+			UnlockDescLoc = p1.UnlockDescLoc;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (Conditions_ == CommonFields.DefaultConditionInfos)
 				{
 					Conditions_ = CommonFields.TempConditionInfos;
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 					if (Conditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -332,17 +332,17 @@ public sealed class ConfigDataHomeTravelCityInfo : IMessage<ConfigDataHomeTravel
 				}
 				else
 				{
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 				}
 				break;
 			case 34u:
-				BannerImg = string.Intern(_1.ReadString());
+				BannerImg = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				NameLoc = string.Intern(_1.ReadString());
+				NameLoc = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				UnlockDescLoc = string.Intern(_1.ReadString());
+				UnlockDescLoc = string.Intern(p1.ReadString());
 				break;
 			}
 		}

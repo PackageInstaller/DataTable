@@ -36,5 +36,6 @@ public enum ENMessageBoxConfirmMask
 	HeroPieceExchange,
 	PvpReinforceNotFull,
 	TaiWuXiShuaiDetailSingleSellConfirm,
-	TaiWuXiShuaiDetailIdentifyConfirm
+	TaiWuXiShuaiDetailIdentifyConfirm,
+	MajorBattleFieldEndDay
 }

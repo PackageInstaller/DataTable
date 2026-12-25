@@ -42,19 +42,19 @@ public class SouShenCardGroupEditLeftItemUIController : ScrollItemBaseUIControll
 		{
 			m_cardCommonCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardGroupEditItemCommonUIController>(m_cardRoot.gameObject);
 			m_cardCommonCtrl.EventOnDetailButtonClick = OnDetailButtonClick;
-			m_cardCommonCtrl.EnableRootButton(_1: false);
+			m_cardCommonCtrl.EnableRootButton(p1: false);
 		}
 	}
 
-	public void UpdateView(int _1, ENSouShenCardGroupCardType _1, int _1)
+	public void UpdateView(int p1, ENSouShenCardGroupCardType p2, int p3)
 	{
-		CardId = _1;
-		CardType = _1;
-		GroupId = _1;
+		CardId = p1;
+		CardType = p2;
+		GroupId = p3;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			projectUPlayerContext.GamePlayer._0024aEe(_1);
+			projectUPlayerContext.GamePlayer._0024IFe(p3);
 		}
 		if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
 		{
@@ -62,36 +62,36 @@ public class SouShenCardGroupEditLeftItemUIController : ScrollItemBaseUIControll
 		}
 		if (null != m_cardCommonCtrl)
 		{
-			m_cardCommonCtrl.UpdateView(_1, _1, _1);
+			m_cardCommonCtrl.UpdateView(p1, p3, p2);
 		}
 		if (null != m_cardRoot)
 		{
-			switch (_1)
+			switch (p2)
 			{
 			case ENSouShenCardGroupCardType.Character:
 				if (null == m_cardCharCtrl)
 				{
 					m_cardCharCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardGroupEditCharItemUIController>(m_cardRoot.gameObject);
 				}
-				m_cardCharCtrl.UpdateView(_1, _1, _1);
+				m_cardCharCtrl.UpdateView(p1, p3, p2);
 				break;
 			case ENSouShenCardGroupCardType.Monster:
 				if (null == m_cardMonsterCtrl)
 				{
 					m_cardMonsterCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardGroupEditMonsterItemUIController>(m_cardRoot.gameObject);
 				}
-				m_cardMonsterCtrl.UpdateView(_1, _1, _1);
+				m_cardMonsterCtrl.UpdateView(p1, p3, p2);
 				break;
 			case ENSouShenCardGroupCardType.Spell:
 				if (null == m_cardSpellCtrl)
 				{
 					m_cardSpellCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardGroupEditSpellItemUIController>(m_cardRoot.gameObject);
 				}
-				m_cardSpellCtrl.UpdateView(_1, _1, _1);
+				m_cardSpellCtrl.UpdateView(p1, p3, p2);
 				break;
 			}
 		}
-		int cardNumInGroup = SouShenCardGroupEditUtil.GetCardNumInGroup(_1, _1, _1);
+		int cardNumInGroup = SouShenCardGroupEditUtil.GetCardNumInGroup(p1, p3, p2);
 		m_cardNumParent.SetActiveSafely(cardNumInGroup > 1);
 		if (null != m_cardNum)
 		{
@@ -99,11 +99,11 @@ public class SouShenCardGroupEditLeftItemUIController : ScrollItemBaseUIControll
 		}
 	}
 
-	private void OnDetailButtonClick(int _1, int _1)
+	private void OnDetailButtonClick(int p1, int p2)
 	{
 		if (EventOnDetailButtonClick != null)
 		{
-			EventOnDetailButtonClick(_1, _1);
+			EventOnDetailButtonClick(p1, p2);
 		}
 	}
 }

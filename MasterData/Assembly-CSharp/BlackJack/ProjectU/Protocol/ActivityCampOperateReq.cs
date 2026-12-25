@@ -44,11 +44,11 @@ public sealed class ActivityCampOperateReq : IMessage<ActivityCampOperateReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ActivityCampOperateReq(ActivityCampOperateReq _1)
+	public ActivityCampOperateReq(ActivityCampOperateReq p1)
 		: this()
 	{
-		OperationInfo_ = ((_1.OperationInfo_ != null) ? _1.OperationInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		OperationInfo_ = ((p1.OperationInfo_ != null) ? p1.OperationInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class ActivityCampOperateReq : IMessage<ActivityCampOperateReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ActivityCampOperateReq);
+		return Equals(p1 as ActivityCampOperateReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ActivityCampOperateReq _1)
+	public bool Equals(ActivityCampOperateReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(OperationInfo, _1.OperationInfo))
+		if (!object.Equals(OperationInfo, p1.OperationInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class ActivityCampOperateReq : IMessage<ActivityCampOperateReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (OperationInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(OperationInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(OperationInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class ActivityCampOperateReq : IMessage<ActivityCampOperateReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ActivityCampOperateReq _1)
+	public void MergeFrom(ActivityCampOperateReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.OperationInfo_ != null)
+		if (p1.OperationInfo_ != null)
 		{
 			if (OperationInfo_ == null)
 			{
 				OperationInfo_ = new ProActivityOperationInfo();
 			}
-			OperationInfo.MergeFrom(_1.OperationInfo);
+			OperationInfo.MergeFrom(p1.OperationInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (OperationInfo_ == null)
 			{
 				OperationInfo_ = new ProActivityOperationInfo();
 			}
-			_1.ReadMessage(OperationInfo_);
+			p1.ReadMessage(OperationInfo_);
 		}
 	}
 }

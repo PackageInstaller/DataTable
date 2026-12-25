@@ -144,17 +144,17 @@ public sealed class ConfigDataCliqueChallengeSMatchChallengeInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCliqueChallengeSMatchChallengeInfo(ConfigDataCliqueChallengeSMatchChallengeInfo _1)
+	public ConfigDataCliqueChallengeSMatchChallengeInfo(ConfigDataCliqueChallengeSMatchChallengeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityId_ = _1.ActivityId_;
-		ChallengeCliqueType_ = _1.ChallengeCliqueType_;
-		ChallengeRewards_ = _1.ChallengeRewards_.Clone();
-		StartHours_ = _1.StartHours_;
-		EndHours_ = _1.EndHours_;
-		BgImage_ = _1.BgImage_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityId_ = p1.ActivityId_;
+		ChallengeCliqueType_ = p1.ChallengeCliqueType_;
+		ChallengeRewards_ = p1.ChallengeRewards_.Clone();
+		StartHours_ = p1.StartHours_;
+		EndHours_ = p1.EndHours_;
+		BgImage_ = p1.BgImage_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,51 +164,51 @@ public sealed class ConfigDataCliqueChallengeSMatchChallengeInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCliqueChallengeSMatchChallengeInfo);
+		return Equals(p1 as ConfigDataCliqueChallengeSMatchChallengeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCliqueChallengeSMatchChallengeInfo _1)
+	public bool Equals(ConfigDataCliqueChallengeSMatchChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (ChallengeCliqueType != _1.ChallengeCliqueType)
+		if (ChallengeCliqueType != p1.ChallengeCliqueType)
 		{
 			return false;
 		}
-		if (!ChallengeRewards_.Equals(_1.ChallengeRewards_))
+		if (!ChallengeRewards_.Equals(p1.ChallengeRewards_))
 		{
 			return false;
 		}
-		if (StartHours != _1.StartHours)
+		if (StartHours != p1.StartHours)
 		{
 			return false;
 		}
-		if (EndHours != _1.EndHours)
+		if (EndHours != p1.EndHours)
 		{
 			return false;
 		}
-		if (BgImage != _1.BgImage)
+		if (BgImage != p1.BgImage)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -254,42 +254,42 @@ public sealed class ConfigDataCliqueChallengeSMatchChallengeInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityId);
 		}
 		if (ChallengeCliqueType != CliqueChallengeCliqueType.CliqueChallengeCliqueType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)ChallengeCliqueType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)ChallengeCliqueType);
 		}
-		ChallengeRewards_.WriteTo(_1, _repeated_ChallengeRewards_codec);
+		ChallengeRewards_.WriteTo(p1, _repeated_ChallengeRewards_codec);
 		if (StartHours != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(StartHours);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(StartHours);
 		}
 		if (EndHours != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(EndHours);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(EndHours);
 		}
 		if (BgImage.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(BgImage);
+			p1.WriteRawTag(66);
+			p1.WriteString(BgImage);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -330,28 +330,28 @@ public sealed class ConfigDataCliqueChallengeSMatchChallengeInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCliqueChallengeSMatchChallengeInfo _1)
+	public void MergeFrom(ConfigDataCliqueChallengeSMatchChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
-		if (_1.ChallengeCliqueType != CliqueChallengeCliqueType.CliqueChallengeCliqueType_Unknow)
+		if (p1.ChallengeCliqueType != CliqueChallengeCliqueType.CliqueChallengeCliqueType_Unknow)
 		{
-			ChallengeCliqueType = _1.ChallengeCliqueType;
+			ChallengeCliqueType = p1.ChallengeCliqueType;
 		}
 		if (ChallengeRewards_ == CommonFields.DefaultChallengeRewardItems)
 		{
 			ChallengeRewards_ = CommonFields.TempChallengeRewardItems;
-			ChallengeRewards_.Add(_1.ChallengeRewards_);
+			ChallengeRewards_.Add(p1.ChallengeRewards_);
 			if (ChallengeRewards_.Count != 0)
 			{
 				CommonFields.TempChallengeRewardItems = new RepeatedField<ChallengeRewardItem>();
@@ -363,48 +363,48 @@ public sealed class ConfigDataCliqueChallengeSMatchChallengeInfo : IMessage<Conf
 		}
 		else
 		{
-			ChallengeRewards_.Add(_1.ChallengeRewards_);
+			ChallengeRewards_.Add(p1.ChallengeRewards_);
 		}
-		if (_1.StartHours != 0)
+		if (p1.StartHours != 0)
 		{
-			StartHours = _1.StartHours;
+			StartHours = p1.StartHours;
 		}
-		if (_1.EndHours != 0)
+		if (p1.EndHours != 0)
 		{
-			EndHours = _1.EndHours;
+			EndHours = p1.EndHours;
 		}
-		if (_1.BgImage.Length != 0)
+		if (p1.BgImage.Length != 0)
 		{
-			BgImage = _1.BgImage;
+			BgImage = p1.BgImage;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 32u:
-				ChallengeCliqueType_ = (CliqueChallengeCliqueType)_1.ReadEnum();
+				ChallengeCliqueType_ = (CliqueChallengeCliqueType)p1.ReadEnum();
 				break;
 			case 42u:
 				if (ChallengeRewards_ == CommonFields.DefaultChallengeRewardItems)
 				{
 					ChallengeRewards_ = CommonFields.TempChallengeRewardItems;
-					ChallengeRewards_.AddEntriesFrom(_1, _repeated_ChallengeRewards_codec);
+					ChallengeRewards_.AddEntriesFrom(p1, _repeated_ChallengeRewards_codec);
 					if (ChallengeRewards_.Count != 0)
 					{
 						CommonFields.TempChallengeRewardItems = new RepeatedField<ChallengeRewardItem>();
@@ -416,17 +416,17 @@ public sealed class ConfigDataCliqueChallengeSMatchChallengeInfo : IMessage<Conf
 				}
 				else
 				{
-					ChallengeRewards_.AddEntriesFrom(_1, _repeated_ChallengeRewards_codec);
+					ChallengeRewards_.AddEntriesFrom(p1, _repeated_ChallengeRewards_codec);
 				}
 				break;
 			case 48u:
-				StartHours = _1.ReadInt32();
+				StartHours = p1.ReadInt32();
 				break;
 			case 56u:
-				EndHours = _1.ReadInt32();
+				EndHours = p1.ReadInt32();
 				break;
 			case 66u:
-				BgImage = string.Intern(_1.ReadString());
+				BgImage = string.Intern(p1.ReadString());
 				break;
 			}
 		}

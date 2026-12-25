@@ -4,9 +4,9 @@ public class SBSectHuanShouSaveFormationPrefabNetTask : PeakArenaNetTaskBase<SBS
 {
 	public int m_selectIndex { get; private set; }
 
-	public SBSectHuanShouSaveFormationPrefabNetTask(int _1)
+	public SBSectHuanShouSaveFormationPrefabNetTask(int p1)
 	{
-		m_selectIndex = _1;
+		m_selectIndex = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -26,11 +26,11 @@ public class SBSectHuanShouSaveFormationPrefabNetTask : PeakArenaNetTaskBase<SBS
 		m_playerContext.EventOnSBSectHuanShouSaveFormationPrefabAck -= OnSBSectHuanShouSaveFormationPrefabAck;
 	}
 
-	private void OnSBSectHuanShouSaveFormationPrefabAck(int _1, int _1)
+	private void OnSBSectHuanShouSaveFormationPrefabAck(int p1, int p2)
 	{
-		if (m_selectIndex == _1)
+		if (m_selectIndex == p2)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

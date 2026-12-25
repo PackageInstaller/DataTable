@@ -116,7 +116,7 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024Shb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -131,7 +131,7 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public string ChooseString1StrKey
@@ -146,7 +146,7 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 		}
 	}
 
-	public string ChooseString1 => ConfigDataUtils._0024MGb(ChooseString1StrKey);
+	public string ChooseString1 => ConfigDataUtils._0024Shb(ChooseString1StrKey);
 
 	[DebuggerNonUserCode]
 	public string ChooseString2StrKey
@@ -161,7 +161,7 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 		}
 	}
 
-	public string ChooseString2 => ConfigDataUtils._0024MGb(ChooseString2StrKey);
+	public string ChooseString2 => ConfigDataUtils._0024Shb(ChooseString2StrKey);
 
 	[DebuggerNonUserCode]
 	public string ChooseString3StrKey
@@ -176,7 +176,7 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 		}
 	}
 
-	public string ChooseString3 => ConfigDataUtils._0024MGb(ChooseString3StrKey);
+	public string ChooseString3 => ConfigDataUtils._0024Shb(ChooseString3StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataClimbTowerChooseEventInfo()
@@ -184,19 +184,19 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataClimbTowerChooseEventInfo(ConfigDataClimbTowerChooseEventInfo _1)
+	public ConfigDataClimbTowerChooseEventInfo(ConfigDataClimbTowerChooseEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ChooseEffectList_ = _1.ChooseEffectList_.Clone();
-		ChooseSpine_ = _1.ChooseSpine_;
-		Icon_ = _1.Icon_;
-		TitleStrKey_ = _1.TitleStrKey_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		ChooseString1StrKey_ = _1.ChooseString1StrKey_;
-		ChooseString2StrKey_ = _1.ChooseString2StrKey_;
-		ChooseString3StrKey_ = _1.ChooseString3StrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ChooseEffectList_ = p1.ChooseEffectList_.Clone();
+		ChooseSpine_ = p1.ChooseSpine_;
+		Icon_ = p1.Icon_;
+		TitleStrKey_ = p1.TitleStrKey_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		ChooseString1StrKey_ = p1.ChooseString1StrKey_;
+		ChooseString2StrKey_ = p1.ChooseString2StrKey_;
+		ChooseString3StrKey_ = p1.ChooseString3StrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -206,59 +206,59 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataClimbTowerChooseEventInfo);
+		return Equals(p1 as ConfigDataClimbTowerChooseEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataClimbTowerChooseEventInfo _1)
+	public bool Equals(ConfigDataClimbTowerChooseEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ChooseEffectList_.Equals(_1.ChooseEffectList_))
+		if (!ChooseEffectList_.Equals(p1.ChooseEffectList_))
 		{
 			return false;
 		}
-		if (ChooseSpine != _1.ChooseSpine)
+		if (ChooseSpine != p1.ChooseSpine)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (TitleStrKey != _1.TitleStrKey)
+		if (TitleStrKey != p1.TitleStrKey)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		if (ChooseString1StrKey != _1.ChooseString1StrKey)
+		if (ChooseString1StrKey != p1.ChooseString1StrKey)
 		{
 			return false;
 		}
-		if (ChooseString2StrKey != _1.ChooseString2StrKey)
+		if (ChooseString2StrKey != p1.ChooseString2StrKey)
 		{
 			return false;
 		}
-		if (ChooseString3StrKey != _1.ChooseString3StrKey)
+		if (ChooseString3StrKey != p1.ChooseString3StrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -312,52 +312,52 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ChooseEffectList_.WriteTo(_1, _repeated_ChooseEffectList_codec);
+		ChooseEffectList_.WriteTo(p1, _repeated_ChooseEffectList_codec);
 		if (ChooseSpine != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ChooseSpine);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ChooseSpine);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(42);
+			p1.WriteString(Icon);
 		}
 		if (TitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(TitleStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(TitleStrKey);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (ChooseString1StrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(ChooseString1StrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(ChooseString1StrKey);
 		}
 		if (ChooseString2StrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(ChooseString2StrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(ChooseString2StrKey);
 		}
 		if (ChooseString3StrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(ChooseString3StrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(ChooseString3StrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -406,20 +406,20 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataClimbTowerChooseEventInfo _1)
+	public void MergeFrom(ConfigDataClimbTowerChooseEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ChooseEffectList_ == CommonFields.DefaultInts)
 		{
 			ChooseEffectList_ = CommonFields.TempInts;
-			ChooseEffectList_.Add(_1.ChooseEffectList_);
+			ChooseEffectList_.Add(p1.ChooseEffectList_);
 			if (ChooseEffectList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -431,59 +431,59 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 		}
 		else
 		{
-			ChooseEffectList_.Add(_1.ChooseEffectList_);
+			ChooseEffectList_.Add(p1.ChooseEffectList_);
 		}
-		if (_1.ChooseSpine != 0)
+		if (p1.ChooseSpine != 0)
 		{
-			ChooseSpine = _1.ChooseSpine;
+			ChooseSpine = p1.ChooseSpine;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.TitleStrKey.Length != 0)
+		if (p1.TitleStrKey.Length != 0)
 		{
-			TitleStrKey = _1.TitleStrKey;
+			TitleStrKey = p1.TitleStrKey;
 		}
-		if (_1.DescriptionStrKey.Length != 0)
+		if (p1.DescriptionStrKey.Length != 0)
 		{
-			DescriptionStrKey = _1.DescriptionStrKey;
+			DescriptionStrKey = p1.DescriptionStrKey;
 		}
-		if (_1.ChooseString1StrKey.Length != 0)
+		if (p1.ChooseString1StrKey.Length != 0)
 		{
-			ChooseString1StrKey = _1.ChooseString1StrKey;
+			ChooseString1StrKey = p1.ChooseString1StrKey;
 		}
-		if (_1.ChooseString2StrKey.Length != 0)
+		if (p1.ChooseString2StrKey.Length != 0)
 		{
-			ChooseString2StrKey = _1.ChooseString2StrKey;
+			ChooseString2StrKey = p1.ChooseString2StrKey;
 		}
-		if (_1.ChooseString3StrKey.Length != 0)
+		if (p1.ChooseString3StrKey.Length != 0)
 		{
-			ChooseString3StrKey = _1.ChooseString3StrKey;
+			ChooseString3StrKey = p1.ChooseString3StrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (ChooseEffectList_ == CommonFields.DefaultInts)
 				{
 					ChooseEffectList_ = CommonFields.TempInts;
-					ChooseEffectList_.AddEntriesFrom(_1, _repeated_ChooseEffectList_codec);
+					ChooseEffectList_.AddEntriesFrom(p1, _repeated_ChooseEffectList_codec);
 					if (ChooseEffectList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -495,29 +495,29 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 				}
 				else
 				{
-					ChooseEffectList_.AddEntriesFrom(_1, _repeated_ChooseEffectList_codec);
+					ChooseEffectList_.AddEntriesFrom(p1, _repeated_ChooseEffectList_codec);
 				}
 				break;
 			case 32u:
-				ChooseSpine = _1.ReadInt32();
+				ChooseSpine = p1.ReadInt32();
 				break;
 			case 42u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				TitleStrKey = string.Intern(_1.ReadString());
+				TitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				ChooseString1StrKey = string.Intern(_1.ReadString());
+				ChooseString1StrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				ChooseString2StrKey = string.Intern(_1.ReadString());
+				ChooseString2StrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				ChooseString3StrKey = string.Intern(_1.ReadString());
+				ChooseString3StrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

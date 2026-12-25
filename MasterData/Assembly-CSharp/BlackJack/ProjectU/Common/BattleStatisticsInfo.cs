@@ -9,7 +9,10 @@ public class BattleStatisticsInfo
 	public Dictionary<string, PlayerBattleStatistics> PlayerStatisticsInfos = new Dictionary<string, PlayerBattleStatistics>();
 
 	[CompilerGenerated]
-	private int _0024Lz;
+	private int _0024dZ;
+
+	[CompilerGenerated]
+	private int _0024DZ;
 
 	public Dictionary<int, NpcBattleStatistics> NpcStatisticsInfos = new Dictionary<int, NpcBattleStatistics>();
 
@@ -24,29 +27,43 @@ public class BattleStatisticsInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Lz;
+			return _0024dZ;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Lz = value;
+			_0024dZ = value;
 		}
 	}
 
-	public override bool Equals(object _1)
+	public int MajorBattleFieldRemainingSupply
 	{
-		if (!(_1 is BattleStatisticsInfo battleStatisticsInfo))
+		[CompilerGenerated]
+		get
+		{
+			return _0024DZ;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024DZ = value;
+		}
+	}
+
+	public override bool Equals(object p1)
+	{
+		if (!(p1 is BattleStatisticsInfo battleStatisticsInfo))
 		{
 			return false;
 		}
 		if (battleStatisticsInfo.BattleTurnCount != BattleTurnCount)
 		{
-			DebugUtility._0024rdb("BattleTurnCount not match, src={0} dest={1}", BattleTurnCount, battleStatisticsInfo.BattleTurnCount);
+			DebugUtility._0024WDb("BattleTurnCount not match, src={0} dest={1}", BattleTurnCount, battleStatisticsInfo.BattleTurnCount);
 			return false;
 		}
 		if (PlayerStatisticsInfos.Count != battleStatisticsInfo.PlayerStatisticsInfos.Count)
 		{
-			DebugUtility._0024rdb("PlayerStatisticsInfos Length not match, src={0} dest={1}", PlayerStatisticsInfos.Count, battleStatisticsInfo.PlayerStatisticsInfos.Count);
+			DebugUtility._0024WDb("PlayerStatisticsInfos Length not match, src={0} dest={1}", PlayerStatisticsInfos.Count, battleStatisticsInfo.PlayerStatisticsInfos.Count);
 			return false;
 		}
 		foreach (KeyValuePair<string, PlayerBattleStatistics> playerStatisticsInfo in PlayerStatisticsInfos)
@@ -54,18 +71,18 @@ public class BattleStatisticsInfo
 			string key = playerStatisticsInfo.Key;
 			if (!battleStatisticsInfo.PlayerStatisticsInfos.TryGetValue(key, out var value))
 			{
-				DebugUtility._0024rdb("PlayerStatisticsInfos not contain, ctxKey={0}", key);
+				DebugUtility._0024WDb("PlayerStatisticsInfos not contain, ctxKey={0}", key);
 				return false;
 			}
 			if (!playerStatisticsInfo.Value.Equals(value))
 			{
-				DebugUtility._0024rdb("PlayerStatisticsInfos not match, ctxKey={0}", key);
+				DebugUtility._0024WDb("PlayerStatisticsInfos not match, ctxKey={0}", key);
 				return false;
 			}
 		}
 		if (NpcStatisticsInfos.Count != battleStatisticsInfo.NpcStatisticsInfos.Count)
 		{
-			DebugUtility._0024rdb("NpcStatisticsInfos Length not match, src={0} dest={1}", NpcStatisticsInfos.Count, battleStatisticsInfo.NpcStatisticsInfos.Count);
+			DebugUtility._0024WDb("NpcStatisticsInfos Length not match, src={0} dest={1}", NpcStatisticsInfos.Count, battleStatisticsInfo.NpcStatisticsInfos.Count);
 			return false;
 		}
 		foreach (KeyValuePair<int, NpcBattleStatistics> npcStatisticsInfo in NpcStatisticsInfos)
@@ -73,18 +90,18 @@ public class BattleStatisticsInfo
 			int key2 = npcStatisticsInfo.Key;
 			if (!battleStatisticsInfo.NpcStatisticsInfos.TryGetValue(key2, out var value2))
 			{
-				DebugUtility._0024rdb("NpcStatisticsInfos not contain, ctxKey={0}", key2);
+				DebugUtility._0024WDb("NpcStatisticsInfos not contain, ctxKey={0}", key2);
 				return false;
 			}
 			if (!npcStatisticsInfo.Value.Equals(value2))
 			{
-				DebugUtility._0024rdb("NpcStatisticsInfos not match, ctxKey={0}", key2);
+				DebugUtility._0024WDb("NpcStatisticsInfos not match, ctxKey={0}", key2);
 				return false;
 			}
 		}
 		if (SouShenCardStats.Count != battleStatisticsInfo.SouShenCardStats.Count)
 		{
-			DebugUtility._0024rdb("SouShenCardStats Length not match, src={0} dest={1}", SouShenCardStats.Count, battleStatisticsInfo.SouShenCardStats.Count);
+			DebugUtility._0024WDb("SouShenCardStats Length not match, src={0} dest={1}", SouShenCardStats.Count, battleStatisticsInfo.SouShenCardStats.Count);
 			return false;
 		}
 		foreach (KeyValuePair<string, PlayerSouShenCardStatistics> souShenCardStat in SouShenCardStats)
@@ -92,23 +109,23 @@ public class BattleStatisticsInfo
 			string key3 = souShenCardStat.Key;
 			if (!battleStatisticsInfo.SouShenCardStats.TryGetValue(key3, out var value3))
 			{
-				DebugUtility._0024rdb("SouShenCardStats not contain, ctxKey={0}", key3);
+				DebugUtility._0024WDb("SouShenCardStats not contain, ctxKey={0}", key3);
 				return false;
 			}
 			if (!souShenCardStat.Value.Equals(value3))
 			{
-				DebugUtility._0024rdb("SouShenCardStats not match, ctxKey={0}", key3);
+				DebugUtility._0024WDb("SouShenCardStats not match, ctxKey={0}", key3);
 				return false;
 			}
 		}
 		if ((CTriditionalStyleStatisticsInfo == null && battleStatisticsInfo.CTriditionalStyleStatisticsInfo != null) || (CTriditionalStyleStatisticsInfo != null && battleStatisticsInfo.CTriditionalStyleStatisticsInfo == null))
 		{
-			DebugUtility._0024rdb("CTriditionalStyleStatisticsInfo not match");
+			DebugUtility._0024WDb("CTriditionalStyleStatisticsInfo not match");
 			return false;
 		}
 		if (CTriditionalStyleStatisticsInfo != null && battleStatisticsInfo.CTriditionalStyleStatisticsInfo != null && !CTriditionalStyleStatisticsInfo.Equals(battleStatisticsInfo.CTriditionalStyleStatisticsInfo))
 		{
-			DebugUtility._0024rdb("CTriditionalStyleStatisticsInfo not match, {0} != {1}", CTriditionalStyleStatisticsInfo.ToString(), battleStatisticsInfo.CTriditionalStyleStatisticsInfo.ToString());
+			DebugUtility._0024WDb("CTriditionalStyleStatisticsInfo not match, {0} != {1}", CTriditionalStyleStatisticsInfo.ToString(), battleStatisticsInfo.CTriditionalStyleStatisticsInfo.ToString());
 			return false;
 		}
 		return true;
@@ -119,46 +136,46 @@ public class BattleStatisticsInfo
 		return base.GetHashCode();
 	}
 
-	public bool _0024ueb(BattleStatisticsInfo _1)
+	public bool _0024afb(BattleStatisticsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (ActorSnapshotInfos.Count != _1.ActorSnapshotInfos.Count)
+		if (ActorSnapshotInfos.Count != p1.ActorSnapshotInfos.Count)
 		{
-			DebugUtility._0024rdb("ActorSnapshotInfos Length not match, src={0} dest={1}", ActorSnapshotInfos.Count, _1.ActorSnapshotInfos.Count);
+			DebugUtility._0024WDb("ActorSnapshotInfos Length not match, src={0} dest={1}", ActorSnapshotInfos.Count, p1.ActorSnapshotInfos.Count);
 			return false;
 		}
 		foreach (KeyValuePair<int, BattleActorSnapshotStatistics> actorSnapshotInfo in ActorSnapshotInfos)
 		{
 			int key = actorSnapshotInfo.Key;
-			if (!_1.ActorSnapshotInfos.TryGetValue(key, out var value))
+			if (!p1.ActorSnapshotInfos.TryGetValue(key, out var value))
 			{
-				DebugUtility._0024rdb("ActorSnapshotInfos not contain, ctxKey={0}", key);
+				DebugUtility._0024WDb("ActorSnapshotInfos not contain, ctxKey={0}", key);
 				return false;
 			}
 			if (!actorSnapshotInfo.Value.Equals(value))
 			{
-				DebugUtility._0024rdb("ActorSnapshotInfos not match, ctxKey={0}", key);
+				DebugUtility._0024WDb("ActorSnapshotInfos not match, ctxKey={0}", key);
 				return false;
 			}
 		}
-		DebugUtility._0024qdb("EqualsForBattleActorSnapshotStatistics is match");
+		DebugUtility._0024VDb("EqualsForBattleActorSnapshotStatistics is match");
 		return true;
 	}
 
-	public PlayerBattleStatistics _0024Ueb(string _1)
+	public PlayerBattleStatistics _0024Afb(string p1)
 	{
-		PlayerStatisticsInfos.TryGetValue(_1, out var value);
+		PlayerStatisticsInfos.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public CharacterBattleStatistics _0024veb(string _1, int _1)
+	public CharacterBattleStatistics _0024bfb(string p1, int p2)
 	{
-		if (PlayerStatisticsInfos.TryGetValue(_1, out var value))
+		if (PlayerStatisticsInfos.TryGetValue(p1, out var value))
 		{
-			CharacterBattleStatistics characterBattleStatistics = value.ChacterBattleStatisticsInfos.Find((CharacterBattleStatistics characterBattleStatistics2) => characterBattleStatistics2.CharId == _1 && characterBattleStatistics2.MasterCharId == 0);
+			CharacterBattleStatistics characterBattleStatistics = value.ChacterBattleStatisticsInfos.Find((CharacterBattleStatistics characterBattleStatistics2) => characterBattleStatistics2.CharId == p2 && characterBattleStatistics2.MasterCharId == 0);
 			if (characterBattleStatistics != null)
 			{
 				return characterBattleStatistics;
@@ -166,11 +183,11 @@ public class BattleStatisticsInfo
 		}
 		return new CharacterBattleStatistics
 		{
-			CharId = _1
+			CharId = p2
 		};
 	}
 
-	public IEnumerable<CharacterBattleStatistics> _0024Veb(CareerType _1)
+	public IEnumerable<CharacterBattleStatistics> _0024Bfb(CareerType p1)
 	{
 		List<CharacterBattleStatistics> list = new List<CharacterBattleStatistics>();
 		foreach (KeyValuePair<int, NpcBattleStatistics> npcStatisticsInfo in NpcStatisticsInfos)
@@ -178,7 +195,7 @@ public class BattleStatisticsInfo
 			foreach (CharacterBattleStatistics characterBattleStatisticsInfo in npcStatisticsInfo.Value.CharacterBattleStatisticsInfos)
 			{
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(characterBattleStatisticsInfo.CharId);
-				if (configDataCharacterInfo != null && configDataCharacterInfo.Career == _1)
+				if (configDataCharacterInfo != null && configDataCharacterInfo.Career == p1)
 				{
 					list.Add(characterBattleStatisticsInfo);
 				}

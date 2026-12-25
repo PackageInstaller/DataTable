@@ -6,163 +6,163 @@ namespace BlackJack.ProjectU.Common;
 
 public class CustomizedProviderImplDefault : ICustomizedProviderForBattle
 {
-	private IEnumerable<BattleType> _0024Rjd()
+	private IEnumerable<BattleType> _0024Tkd()
 	{
 		return new List<BattleType>();
 	}
 
-	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Pkd()
+	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Rld()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Rjd
-		return this._0024Rjd();
+		//ILSpy generated this explicit interface implementation from .override directive in $Tkd
+		return this._0024Tkd();
 	}
 
-	private bool _0024sjd(BattleType _1, out int _1)
+	private bool _0024ukd(BattleType p1, out int p2)
 	{
-		_1 = 4181;
+		p2 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024sld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $sjd
-		return this._0024sjd(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ukd
+		return this._0024ukd(p1, out p2);
 	}
 
-	private IEnumerable<int> _0024Sjd(BattleType _1)
+	private IEnumerable<int> _0024Ukd(BattleType p1)
 	{
 		return null;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Sld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Sjd
-		return this._0024Sjd(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Ukd
+		return this._0024Ukd(p1);
 	}
 
-	private BattleBase _0024tjd(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024vkd(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		return new Battle4SinglePlayer(_1);
+		return new Battle4SinglePlayer(p2);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024tld(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $tjd
-		return this._0024tjd(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $vkd
+		return this._0024vkd(p1, p2);
 	}
 
-	private void _0024Tjd(BattleType _1)
+	private void _0024Vkd(BattleType p1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Tld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Tjd
-		this._0024Tjd(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Vkd
+		this._0024Vkd(p1);
 	}
 
-	private void _0024ujd(BattleType _1, out int _1)
+	private void _0024wkd(BattleType p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024uld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ujd
-		this._0024ujd(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $wkd
+		this._0024wkd(p1, out p2);
 	}
 
-	private BattleCamp _0024Ujd(BattleType _1)
+	private BattleCamp _0024Wkd(BattleType p1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Uld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Ujd
-		return this._0024Ujd(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Wkd
+		return this._0024Wkd(p1);
 	}
 
-	private bool _0024vjd(BattleType _1)
-	{
-		return false;
-	}
-
-	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $vjd
-		return this._0024vjd(_1);
-	}
-
-	private bool _0024Vjd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		throw new NotImplementedException();
-	}
-
-	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Vjd
-		return this._0024Vjd(_1, _1, out _1);
-	}
-
-	public bool _0024wjd(BattleType _1)
+	private bool _0024xkd(BattleType p1)
 	{
 		return false;
 	}
 
-	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	bool ICustomizedProviderForBattle._0024vld(BattleType p1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $xkd
+		return this._0024xkd(p1);
+	}
+
+	private bool _0024Xkd(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024xjd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	bool ICustomizedProviderForBattle._0024Vld(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $Xkd
+		return this._0024Xkd(p1, p2, out p3);
+	}
+
+	public bool _0024ykd(BattleType p1)
+	{
+		return false;
+	}
+
+	public bool _0024Ykd(BattleType p1, int p2, out int p3)
+	{
+		throw new NotImplementedException();
+	}
+
+	private void _0024zkd(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024wld(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $xjd
-		this._0024xjd(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $zkd
+		this._0024zkd(p1, ref p2, ref p3, ref p4, ref p5);
 	}
 
-	private void _0024Xjd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
-	{
-	}
-
-	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Xjd
-		this._0024Xjd(_1, ref _1, ref _1, _1);
-	}
-
-	private void _0024yjd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	private void _0024Zkd(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	void ICustomizedProviderForBattle._0024Wld(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $yjd
-		this._0024yjd(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Zkd
+		this._0024Zkd(p1, ref p2, ref p3, p4);
 	}
 
-	private void _0024Yjd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024aKd(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Yjd
-		this._0024Yjd(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $aKd
+		this._0024aKd(p1, p2, ref p3, ref p4);
 	}
 
-	private IEnumerable<int> _0024zjd(BattleType _1)
+	private void _0024AKd(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
+	{
+	}
+
+	void ICustomizedProviderForBattle._0024Xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $AKd
+		this._0024AKd(p1, p2, ref p3, ref p4);
+	}
+
+	private IEnumerable<int> _0024bKd(BattleType p1)
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024yld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $zjd
-		return this._0024zjd(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $bKd
+		return this._0024bKd(p1);
 	}
 }

@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class EquipSeparatorDataContainer : EquipSeparatorDataContainerBase, IEquipSeparatorDataContainer, IEquipSeparatorDataContainerBase
 {
-	private EquipSeparatorDataSection _0024vFb;
+	private EquipSeparatorDataSection _0024Sgb;
 
-	public override void _0024GED(EquipSeparatorDataSectionBase _1)
+	public override void _0024IFD(EquipSeparatorDataSectionBase p1)
 	{
-		base._0024GED(_1);
-		_0024vFb = _1 as EquipSeparatorDataSection;
+		base._0024IFD(p1);
+		_0024Sgb = p1 as EquipSeparatorDataSection;
 	}
 }

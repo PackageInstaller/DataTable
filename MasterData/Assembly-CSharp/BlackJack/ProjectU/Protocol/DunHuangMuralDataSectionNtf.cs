@@ -61,12 +61,12 @@ public sealed class DunHuangMuralDataSectionNtf : IMessage<DunHuangMuralDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public DunHuangMuralDataSectionNtf(DunHuangMuralDataSectionNtf _1)
+	public DunHuangMuralDataSectionNtf(DunHuangMuralDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		DunHuangMuralInfo_ = ((_1.DunHuangMuralInfo_ != null) ? _1.DunHuangMuralInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		DunHuangMuralInfo_ = ((p1.DunHuangMuralInfo_ != null) ? p1.DunHuangMuralInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class DunHuangMuralDataSectionNtf : IMessage<DunHuangMuralDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as DunHuangMuralDataSectionNtf);
+		return Equals(p1 as DunHuangMuralDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(DunHuangMuralDataSectionNtf _1)
+	public bool Equals(DunHuangMuralDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!object.Equals(DunHuangMuralInfo, _1.DunHuangMuralInfo))
+		if (!object.Equals(DunHuangMuralInfo, p1.DunHuangMuralInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class DunHuangMuralDataSectionNtf : IMessage<DunHuangMuralDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (DunHuangMuralInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(DunHuangMuralInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(DunHuangMuralInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class DunHuangMuralDataSectionNtf : IMessage<DunHuangMuralDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(DunHuangMuralDataSectionNtf _1)
+	public void MergeFrom(DunHuangMuralDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		if (_1.DunHuangMuralInfo_ != null)
+		if (p1.DunHuangMuralInfo_ != null)
 		{
 			if (DunHuangMuralInfo_ == null)
 			{
 				DunHuangMuralInfo_ = new ProDunHuangMuralInfo();
 			}
-			DunHuangMuralInfo.MergeFrom(_1.DunHuangMuralInfo);
+			DunHuangMuralInfo.MergeFrom(p1.DunHuangMuralInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
 				if (DunHuangMuralInfo_ == null)
 				{
 					DunHuangMuralInfo_ = new ProDunHuangMuralInfo();
 				}
-				_1.ReadMessage(DunHuangMuralInfo_);
+				p1.ReadMessage(DunHuangMuralInfo_);
 				break;
 			}
 		}

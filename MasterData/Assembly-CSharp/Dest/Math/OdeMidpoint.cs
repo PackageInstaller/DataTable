@@ -19,26 +19,26 @@ public class OdeMidpoint : OdeSolver
 		}
 	}
 
-	public OdeMidpoint(int _1, double _1, OdeFunction _1)
-		: base(_1, _1, _1)
+	public OdeMidpoint(int p1, double p2, OdeFunction p3)
+		: base(p1, p2, p3)
 	{
 		_halfStep = _step * 0.5;
 		_yTemp = new double[_dim];
 	}
 
-	public override void Update(double _1, double[] _1, ref double _1, double[] _1)
+	public override void Update(double p1, double[] p2, ref double p3, double[] p4)
 	{
-		_function(_1, _1, _FValue);
+		_function(p1, p2, _FValue);
 		for (int i = 0; i < _dim; i++)
 		{
-			_yTemp[i] = _1[i] + _halfStep * _FValue[i];
+			_yTemp[i] = p2[i] + _halfStep * _FValue[i];
 		}
-		double num = _1 + _halfStep;
-		_function(num, _yTemp, _FValue);
+		double p5 = p1 + _halfStep;
+		_function(p5, _yTemp, _FValue);
 		for (int i = 0; i < _dim; i++)
 		{
-			_1[i] += _step * _FValue[i];
+			p4[i] = p2[i] + _step * _FValue[i];
 		}
-		_1 += _step;
+		p3 = p1 + _step;
 	}
 }

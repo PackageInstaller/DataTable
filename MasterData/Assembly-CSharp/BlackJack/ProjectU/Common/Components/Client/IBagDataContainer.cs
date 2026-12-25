@@ -6,9 +6,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IBagDataContainer : IBagDataContainerBase
 {
-	bool _0024VeD(long _1, List<CommonPropertyInfo> _1);
+	bool _0024XfD(long p1, List<CommonPropertyInfo> p2);
 
-	void _0024weD(long _1);
+	void _0024yfD(long p1);
 
-	IEnumerable<int> _0024WeD();
+	IEnumerable<int> _0024YfD();
 }

@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorWeaponDataContainer : ICommonActorWeaponDataContainer
 {
-	void _0024tnd(int _1);
+	void _0024vod(int p1);
 
-	long _0024Tnd(int _1);
+	long _0024Vod(int p1);
 
-	WeaponInfo _0024Rnd();
+	WeaponInfo _0024Tod();
 
-	WeaponOutSideEnhanceInfo _0024snd();
+	WeaponOutSideEnhanceInfo _0024uod();
 
-	void _0024Snd(WeaponOutSideEnhanceInfo _1);
+	void _0024Uod(WeaponOutSideEnhanceInfo p1);
 
-	void _0024und(int _1);
+	void _0024wod(int p1);
 }

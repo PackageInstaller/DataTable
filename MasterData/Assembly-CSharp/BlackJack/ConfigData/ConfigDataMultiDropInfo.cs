@@ -71,13 +71,13 @@ public sealed class ConfigDataMultiDropInfo : IMessage<ConfigDataMultiDropInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMultiDropInfo(ConfigDataMultiDropInfo _1)
+	public ConfigDataMultiDropInfo(ConfigDataMultiDropInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		DayOfWeek_ = _1.DayOfWeek_.Clone();
-		DropRate_ = _1.DropRate_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		DayOfWeek_ = p1.DayOfWeek_.Clone();
+		DropRate_ = p1.DropRate_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ConfigDataMultiDropInfo : IMessage<ConfigDataMultiDropInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMultiDropInfo);
+		return Equals(p1 as ConfigDataMultiDropInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMultiDropInfo _1)
+	public bool Equals(ConfigDataMultiDropInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!DayOfWeek_.Equals(_1.DayOfWeek_))
+		if (!DayOfWeek_.Equals(p1.DayOfWeek_))
 		{
 			return false;
 		}
-		if (DropRate != _1.DropRate)
+		if (DropRate != p1.DropRate)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ConfigDataMultiDropInfo : IMessage<ConfigDataMultiDropInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		DayOfWeek_.WriteTo(_1, _repeated_DayOfWeek_codec);
+		DayOfWeek_.WriteTo(p1, _repeated_DayOfWeek_codec);
 		if (DropRate != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DropRate);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DropRate);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,20 +185,20 @@ public sealed class ConfigDataMultiDropInfo : IMessage<ConfigDataMultiDropInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMultiDropInfo _1)
+	public void MergeFrom(ConfigDataMultiDropInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (DayOfWeek_ == CommonFields.DefaultInts)
 		{
 			DayOfWeek_ = CommonFields.TempInts;
-			DayOfWeek_.Add(_1.DayOfWeek_);
+			DayOfWeek_.Add(p1.DayOfWeek_);
 			if (DayOfWeek_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -210,35 +210,35 @@ public sealed class ConfigDataMultiDropInfo : IMessage<ConfigDataMultiDropInfo>,
 		}
 		else
 		{
-			DayOfWeek_.Add(_1.DayOfWeek_);
+			DayOfWeek_.Add(p1.DayOfWeek_);
 		}
-		if (_1.DropRate != 0)
+		if (p1.DropRate != 0)
 		{
-			DropRate = _1.DropRate;
+			DropRate = p1.DropRate;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (DayOfWeek_ == CommonFields.DefaultInts)
 				{
 					DayOfWeek_ = CommonFields.TempInts;
-					DayOfWeek_.AddEntriesFrom(_1, _repeated_DayOfWeek_codec);
+					DayOfWeek_.AddEntriesFrom(p1, _repeated_DayOfWeek_codec);
 					if (DayOfWeek_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -250,11 +250,11 @@ public sealed class ConfigDataMultiDropInfo : IMessage<ConfigDataMultiDropInfo>,
 				}
 				else
 				{
-					DayOfWeek_.AddEntriesFrom(_1, _repeated_DayOfWeek_codec);
+					DayOfWeek_.AddEntriesFrom(p1, _repeated_DayOfWeek_codec);
 				}
 				break;
 			case 32u:
-				DropRate = _1.ReadInt32();
+				DropRate = p1.ReadInt32();
 				break;
 			}
 		}

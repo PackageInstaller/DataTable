@@ -95,14 +95,14 @@ public sealed class ProSBSectDefenceCharInfo : IMessage<ProSBSectDefenceCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectDefenceCharInfo(ProSBSectDefenceCharInfo _1)
+	public ProSBSectDefenceCharInfo(ProSBSectDefenceCharInfo p1)
 		: this()
 	{
-		InstanceInfo_ = ((_1.InstanceInfo_ != null) ? _1.InstanceInfo_.Clone() : null);
-		Position_ = ((_1.Position_ != null) ? _1.Position_.Clone() : null);
-		ActionValue_ = _1.ActionValue_;
-		AiTacticId_ = _1.AiTacticId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceInfo_ = ((p1.InstanceInfo_ != null) ? p1.InstanceInfo_.Clone() : null);
+		Position_ = ((p1.Position_ != null) ? p1.Position_.Clone() : null);
+		ActionValue_ = p1.ActionValue_;
+		AiTacticId_ = p1.AiTacticId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProSBSectDefenceCharInfo : IMessage<ProSBSectDefenceCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectDefenceCharInfo);
+		return Equals(p1 as ProSBSectDefenceCharInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectDefenceCharInfo _1)
+	public bool Equals(ProSBSectDefenceCharInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(InstanceInfo, _1.InstanceInfo))
+		if (!object.Equals(InstanceInfo, p1.InstanceInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(Position, _1.Position))
+		if (!object.Equals(Position, p1.Position))
 		{
 			return false;
 		}
-		if (ActionValue != _1.ActionValue)
+		if (ActionValue != p1.ActionValue)
 		{
 			return false;
 		}
-		if (AiTacticId != _1.AiTacticId)
+		if (AiTacticId != p1.AiTacticId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProSBSectDefenceCharInfo : IMessage<ProSBSectDefenceCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InstanceInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(InstanceInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(InstanceInfo);
 		}
 		if (Position_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(Position);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(Position);
 		}
 		if (ActionValue != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActionValue);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActionValue);
 		}
 		if (AiTacticId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(AiTacticId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(AiTacticId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,69 +237,69 @@ public sealed class ProSBSectDefenceCharInfo : IMessage<ProSBSectDefenceCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectDefenceCharInfo _1)
+	public void MergeFrom(ProSBSectDefenceCharInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.InstanceInfo_ != null)
+		if (p1.InstanceInfo_ != null)
 		{
 			if (InstanceInfo_ == null)
 			{
 				InstanceInfo_ = new ProCharInstanceInfo();
 			}
-			InstanceInfo.MergeFrom(_1.InstanceInfo);
+			InstanceInfo.MergeFrom(p1.InstanceInfo);
 		}
-		if (_1.Position_ != null)
+		if (p1.Position_ != null)
 		{
 			if (Position_ == null)
 			{
 				Position_ = new ProGrid2D();
 			}
-			Position.MergeFrom(_1.Position);
+			Position.MergeFrom(p1.Position);
 		}
-		if (_1.ActionValue != 0)
+		if (p1.ActionValue != 0)
 		{
-			ActionValue = _1.ActionValue;
+			ActionValue = p1.ActionValue;
 		}
-		if (_1.AiTacticId != 0)
+		if (p1.AiTacticId != 0)
 		{
-			AiTacticId = _1.AiTacticId;
+			AiTacticId = p1.AiTacticId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (InstanceInfo_ == null)
 				{
 					InstanceInfo_ = new ProCharInstanceInfo();
 				}
-				_1.ReadMessage(InstanceInfo_);
+				p1.ReadMessage(InstanceInfo_);
 				break;
 			case 18u:
 				if (Position_ == null)
 				{
 					Position_ = new ProGrid2D();
 				}
-				_1.ReadMessage(Position_);
+				p1.ReadMessage(Position_);
 				break;
 			case 24u:
-				ActionValue = _1.ReadInt32();
+				ActionValue = p1.ReadInt32();
 				break;
 			case 32u:
-				AiTacticId = _1.ReadInt32();
+				AiTacticId = p1.ReadInt32();
 				break;
 			}
 		}

@@ -49,17 +49,17 @@ public class LianYaoBookMissionItemUI : UIControllerBase
 
 	public event Action<int> EventOnRewardBtnClick;
 
-	public void UpdateView(ILBGamePlayerProcessingMissionBase _1)
+	public void UpdateView(ILBGamePlayerProcessingMissionBase p1)
 	{
-		ConfigDataMissionInfo missionInfo = _1._0024RHe();
+		ConfigDataMissionInfo missionInfo = p1._0024Gje();
 		if (m_achievementTitleText.text == null)
 		{
 			Debug.LogError("m_achievementTitleText.text is null!");
 			return;
 		}
 		SetMissionInfo(missionInfo);
-		ShowProgress(_1._0024THe(), _1._0024uHe());
-		if (_1._0024tHe())
+		ShowProgress(p1._0024Ije(), p1._0024jje());
+		if (p1._0024ije())
 		{
 			m_receiveBtnUIState.SetToUIStateExtra("Normal");
 		}
@@ -69,36 +69,36 @@ public class LianYaoBookMissionItemUI : UIControllerBase
 		}
 	}
 
-	public void UpdateView(ConfigDataMissionInfo _1)
+	public void UpdateView(ConfigDataMissionInfo p1)
 	{
-		SetMissionInfo(_1);
-		int num = _1._0024tjb(0);
+		SetMissionInfo(p1);
+		int num = p1._0024zJb(0);
 		ShowProgress(num, num);
 		m_receiveBtnUIState.SetToUIStateExtra("Got");
 	}
 
-	public void SetMissionInfo(ConfigDataMissionInfo _1)
+	public void SetMissionInfo(ConfigDataMissionInfo p1)
 	{
-		m_achievementTitleText.text = ConfigDataUtils._0024MGb(_1.TitleStrKey);
-		m_achievementDes.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
-		m_missionId = _1.ID;
-		FillRewardItem(_1.DropReward);
+		m_achievementTitleText.text = ConfigDataUtils._0024Shb(p1.TitleStrKey);
+		m_achievementDes.text = ConfigDataUtils._0024Shb(p1.DescStrKey);
+		m_missionId = p1.ID;
+		FillRewardItem(p1.DropReward);
 	}
 
 	public void InitController()
 	{
 		m_itemUIControllers = new List<CommonItemIconUIController>();
-		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(m_itemDummy1.transform, true, false);
-		CommonItemIconUIController item2 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy2.transform, true, false);
-		CommonItemIconUIController item3 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy3.transform, true, false);
-		CommonItemIconUIController item4 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy4.transform, true, false);
+		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(m_itemDummy1.transform, p2: true, p3: false);
+		CommonItemIconUIController item2 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy2.transform, p2: true, p3: false);
+		CommonItemIconUIController item3 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy3.transform, p2: true, p3: false);
+		CommonItemIconUIController item4 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy4.transform, p2: true, p3: false);
 		m_itemUIControllers.Add(item);
 		m_itemUIControllers.Add(item2);
 		m_itemUIControllers.Add(item3);
 		m_itemUIControllers.Add(item4);
 	}
 
-	private void FillRewardItem(int _1)
+	private void FillRewardItem(int p1)
 	{
 		if (m_itemUIControllers == null)
 		{
@@ -107,23 +107,23 @@ public class LianYaoBookMissionItemUI : UIControllerBase
 		}
 		foreach (CommonItemIconUIController itemUIController in m_itemUIControllers)
 		{
-			itemUIController.SetActiveSafely(_1: false);
+			itemUIController.SetActiveSafely(p2: false);
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(_1) != null)
+		if (ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(p1) != null)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out var _2);
-			for (int i = 0; i < _2.Count && i < 4; i++)
+			CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out var p2);
+			for (int i = 0; i < p2.Count && i < 4; i++)
 			{
-				m_itemUIControllers.get_Item(i).SetActiveSafely(_1: true);
-				m_itemUIControllers.get_Item(i).SetItemInfo(_2.get_Item(i));
+				m_itemUIControllers.get_Item(i).SetActiveSafely(p2: true);
+				m_itemUIControllers.get_Item(i).SetItemInfo(p2.get_Item(i));
 				m_itemUIControllers.get_Item(i).RegisterDefaultItemClick();
 			}
 		}
 	}
 
-	private void ShowProgress(int _1, int _1)
+	private void ShowProgress(int p1, int p2)
 	{
-		m_progressBar.fillAmount = (float)_1 / (float)_1;
-		m_valueText.text = $"{_1.ToString()}/{_1.ToString()}";
+		m_progressBar.fillAmount = (float)p1 / (float)p2;
+		m_valueText.text = $"{p1.ToString()}/{p2.ToString()}";
 	}
 }

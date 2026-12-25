@@ -271,7 +271,7 @@ public sealed class ConfigDataWayPointEventLogicFuncInfo : IMessage<ConfigDataWa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataWayPointEventLogicFuncInfo()
@@ -279,26 +279,26 @@ public sealed class ConfigDataWayPointEventLogicFuncInfo : IMessage<ConfigDataWa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWayPointEventLogicFuncInfo(ConfigDataWayPointEventLogicFuncInfo _1)
+	public ConfigDataWayPointEventLogicFuncInfo(ConfigDataWayPointEventLogicFuncInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NeedItems_ = _1.NeedItems_.Clone();
-		TimesLimit_ = _1.TimesLimit_;
-		RefreshType_ = _1.RefreshType_;
-		RefreshParam1_ = _1.RefreshParam1_;
-		IsSuperpositionReward_ = _1.IsSuperpositionReward_;
-		UnLockHide_ = _1.UnLockHide_;
-		CompleteShow_ = _1.CompleteShow_;
-		Option_ = _1.Option_.Clone();
-		IsCompleteOnceOptionDisappear_ = _1.IsCompleteOnceOptionDisappear_;
-		OptionConsumeNeedItem_ = _1.OptionConsumeNeedItem_.Clone();
-		DependEvent_ = _1.DependEvent_;
-		ForborneEvent_ = _1.ForborneEvent_;
-		IsSweep_ = _1.IsSweep_;
-		ItemId_ = _1.ItemId_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NeedItems_ = p1.NeedItems_.Clone();
+		TimesLimit_ = p1.TimesLimit_;
+		RefreshType_ = p1.RefreshType_;
+		RefreshParam1_ = p1.RefreshParam1_;
+		IsSuperpositionReward_ = p1.IsSuperpositionReward_;
+		UnLockHide_ = p1.UnLockHide_;
+		CompleteShow_ = p1.CompleteShow_;
+		Option_ = p1.Option_.Clone();
+		IsCompleteOnceOptionDisappear_ = p1.IsCompleteOnceOptionDisappear_;
+		OptionConsumeNeedItem_ = p1.OptionConsumeNeedItem_.Clone();
+		DependEvent_ = p1.DependEvent_;
+		ForborneEvent_ = p1.ForborneEvent_;
+		IsSweep_ = p1.IsSweep_;
+		ItemId_ = p1.ItemId_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -308,87 +308,87 @@ public sealed class ConfigDataWayPointEventLogicFuncInfo : IMessage<ConfigDataWa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWayPointEventLogicFuncInfo);
+		return Equals(p1 as ConfigDataWayPointEventLogicFuncInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWayPointEventLogicFuncInfo _1)
+	public bool Equals(ConfigDataWayPointEventLogicFuncInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!NeedItems_.Equals(_1.NeedItems_))
+		if (!NeedItems_.Equals(p1.NeedItems_))
 		{
 			return false;
 		}
-		if (TimesLimit != _1.TimesLimit)
+		if (TimesLimit != p1.TimesLimit)
 		{
 			return false;
 		}
-		if (RefreshType != _1.RefreshType)
+		if (RefreshType != p1.RefreshType)
 		{
 			return false;
 		}
-		if (RefreshParam1 != _1.RefreshParam1)
+		if (RefreshParam1 != p1.RefreshParam1)
 		{
 			return false;
 		}
-		if (IsSuperpositionReward != _1.IsSuperpositionReward)
+		if (IsSuperpositionReward != p1.IsSuperpositionReward)
 		{
 			return false;
 		}
-		if (UnLockHide != _1.UnLockHide)
+		if (UnLockHide != p1.UnLockHide)
 		{
 			return false;
 		}
-		if (CompleteShow != _1.CompleteShow)
+		if (CompleteShow != p1.CompleteShow)
 		{
 			return false;
 		}
-		if (!Option_.Equals(_1.Option_))
+		if (!Option_.Equals(p1.Option_))
 		{
 			return false;
 		}
-		if (IsCompleteOnceOptionDisappear != _1.IsCompleteOnceOptionDisappear)
+		if (IsCompleteOnceOptionDisappear != p1.IsCompleteOnceOptionDisappear)
 		{
 			return false;
 		}
-		if (!OptionConsumeNeedItem_.Equals(_1.OptionConsumeNeedItem_))
+		if (!OptionConsumeNeedItem_.Equals(p1.OptionConsumeNeedItem_))
 		{
 			return false;
 		}
-		if (DependEvent != _1.DependEvent)
+		if (DependEvent != p1.DependEvent)
 		{
 			return false;
 		}
-		if (ForborneEvent != _1.ForborneEvent)
+		if (ForborneEvent != p1.ForborneEvent)
 		{
 			return false;
 		}
-		if (IsSweep != _1.IsSweep)
+		if (IsSweep != p1.IsSweep)
 		{
 			return false;
 		}
-		if (ItemId != _1.ItemId)
+		if (ItemId != p1.ItemId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -464,79 +464,79 @@ public sealed class ConfigDataWayPointEventLogicFuncInfo : IMessage<ConfigDataWa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		NeedItems_.WriteTo(_1, _repeated_NeedItems_codec);
+		NeedItems_.WriteTo(p1, _repeated_NeedItems_codec);
 		if (TimesLimit != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TimesLimit);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TimesLimit);
 		}
 		if (RefreshType != WayPointEventRefreshType.WayPointEventRefreshType_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)RefreshType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)RefreshType);
 		}
 		if (RefreshParam1 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(RefreshParam1);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(RefreshParam1);
 		}
 		if (IsSuperpositionReward)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsSuperpositionReward);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsSuperpositionReward);
 		}
 		if (UnLockHide)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(UnLockHide);
+			p1.WriteRawTag(64);
+			p1.WriteBool(UnLockHide);
 		}
 		if (CompleteShow)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(CompleteShow);
+			p1.WriteRawTag(72);
+			p1.WriteBool(CompleteShow);
 		}
-		Option_.WriteTo(_1, _repeated_Option_codec);
+		Option_.WriteTo(p1, _repeated_Option_codec);
 		if (IsCompleteOnceOptionDisappear)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteBool(IsCompleteOnceOptionDisappear);
+			p1.WriteRawTag(88);
+			p1.WriteBool(IsCompleteOnceOptionDisappear);
 		}
-		OptionConsumeNeedItem_.WriteTo(_1, _repeated_OptionConsumeNeedItem_codec);
+		OptionConsumeNeedItem_.WriteTo(p1, _repeated_OptionConsumeNeedItem_codec);
 		if (DependEvent != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(DependEvent);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(DependEvent);
 		}
 		if (ForborneEvent != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(ForborneEvent);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(ForborneEvent);
 		}
 		if (IsSweep)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteBool(IsSweep);
+			p1.WriteRawTag(120);
+			p1.WriteBool(IsSweep);
 		}
 		if (ItemId != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(ItemId);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(ItemId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -607,20 +607,20 @@ public sealed class ConfigDataWayPointEventLogicFuncInfo : IMessage<ConfigDataWa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWayPointEventLogicFuncInfo _1)
+	public void MergeFrom(ConfigDataWayPointEventLogicFuncInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (NeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			NeedItems_ = CommonFields.TempItemInfos;
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 			if (NeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -632,36 +632,36 @@ public sealed class ConfigDataWayPointEventLogicFuncInfo : IMessage<ConfigDataWa
 		}
 		else
 		{
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 		}
-		if (_1.TimesLimit != 0)
+		if (p1.TimesLimit != 0)
 		{
-			TimesLimit = _1.TimesLimit;
+			TimesLimit = p1.TimesLimit;
 		}
-		if (_1.RefreshType != WayPointEventRefreshType.WayPointEventRefreshType_None)
+		if (p1.RefreshType != WayPointEventRefreshType.WayPointEventRefreshType_None)
 		{
-			RefreshType = _1.RefreshType;
+			RefreshType = p1.RefreshType;
 		}
-		if (_1.RefreshParam1 != 0)
+		if (p1.RefreshParam1 != 0)
 		{
-			RefreshParam1 = _1.RefreshParam1;
+			RefreshParam1 = p1.RefreshParam1;
 		}
-		if (_1.IsSuperpositionReward)
+		if (p1.IsSuperpositionReward)
 		{
-			IsSuperpositionReward = _1.IsSuperpositionReward;
+			IsSuperpositionReward = p1.IsSuperpositionReward;
 		}
-		if (_1.UnLockHide)
+		if (p1.UnLockHide)
 		{
-			UnLockHide = _1.UnLockHide;
+			UnLockHide = p1.UnLockHide;
 		}
-		if (_1.CompleteShow)
+		if (p1.CompleteShow)
 		{
-			CompleteShow = _1.CompleteShow;
+			CompleteShow = p1.CompleteShow;
 		}
 		if (Option_ == CommonFields.DefaultInts)
 		{
 			Option_ = CommonFields.TempInts;
-			Option_.Add(_1.Option_);
+			Option_.Add(p1.Option_);
 			if (Option_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -673,16 +673,16 @@ public sealed class ConfigDataWayPointEventLogicFuncInfo : IMessage<ConfigDataWa
 		}
 		else
 		{
-			Option_.Add(_1.Option_);
+			Option_.Add(p1.Option_);
 		}
-		if (_1.IsCompleteOnceOptionDisappear)
+		if (p1.IsCompleteOnceOptionDisappear)
 		{
-			IsCompleteOnceOptionDisappear = _1.IsCompleteOnceOptionDisappear;
+			IsCompleteOnceOptionDisappear = p1.IsCompleteOnceOptionDisappear;
 		}
 		if (OptionConsumeNeedItem_ == CommonFields.DefaultInts)
 		{
 			OptionConsumeNeedItem_ = CommonFields.TempInts;
-			OptionConsumeNeedItem_.Add(_1.OptionConsumeNeedItem_);
+			OptionConsumeNeedItem_.Add(p1.OptionConsumeNeedItem_);
 			if (OptionConsumeNeedItem_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -694,50 +694,50 @@ public sealed class ConfigDataWayPointEventLogicFuncInfo : IMessage<ConfigDataWa
 		}
 		else
 		{
-			OptionConsumeNeedItem_.Add(_1.OptionConsumeNeedItem_);
+			OptionConsumeNeedItem_.Add(p1.OptionConsumeNeedItem_);
 		}
-		if (_1.DependEvent != 0)
+		if (p1.DependEvent != 0)
 		{
-			DependEvent = _1.DependEvent;
+			DependEvent = p1.DependEvent;
 		}
-		if (_1.ForborneEvent != 0)
+		if (p1.ForborneEvent != 0)
 		{
-			ForborneEvent = _1.ForborneEvent;
+			ForborneEvent = p1.ForborneEvent;
 		}
-		if (_1.IsSweep)
+		if (p1.IsSweep)
 		{
-			IsSweep = _1.IsSweep;
+			IsSweep = p1.IsSweep;
 		}
-		if (_1.ItemId != 0)
+		if (p1.ItemId != 0)
 		{
-			ItemId = _1.ItemId;
+			ItemId = p1.ItemId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (NeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					NeedItems_ = CommonFields.TempItemInfos;
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 					if (NeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -749,33 +749,33 @@ public sealed class ConfigDataWayPointEventLogicFuncInfo : IMessage<ConfigDataWa
 				}
 				else
 				{
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 				}
 				break;
 			case 32u:
-				TimesLimit = _1.ReadInt32();
+				TimesLimit = p1.ReadInt32();
 				break;
 			case 40u:
-				RefreshType_ = (WayPointEventRefreshType)_1.ReadEnum();
+				RefreshType_ = (WayPointEventRefreshType)p1.ReadEnum();
 				break;
 			case 48u:
-				RefreshParam1 = _1.ReadInt32();
+				RefreshParam1 = p1.ReadInt32();
 				break;
 			case 56u:
-				IsSuperpositionReward = _1.ReadBool();
+				IsSuperpositionReward = p1.ReadBool();
 				break;
 			case 64u:
-				UnLockHide = _1.ReadBool();
+				UnLockHide = p1.ReadBool();
 				break;
 			case 72u:
-				CompleteShow = _1.ReadBool();
+				CompleteShow = p1.ReadBool();
 				break;
 			case 80u:
 			case 82u:
 				if (Option_ == CommonFields.DefaultInts)
 				{
 					Option_ = CommonFields.TempInts;
-					Option_.AddEntriesFrom(_1, _repeated_Option_codec);
+					Option_.AddEntriesFrom(p1, _repeated_Option_codec);
 					if (Option_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -787,18 +787,18 @@ public sealed class ConfigDataWayPointEventLogicFuncInfo : IMessage<ConfigDataWa
 				}
 				else
 				{
-					Option_.AddEntriesFrom(_1, _repeated_Option_codec);
+					Option_.AddEntriesFrom(p1, _repeated_Option_codec);
 				}
 				break;
 			case 88u:
-				IsCompleteOnceOptionDisappear = _1.ReadBool();
+				IsCompleteOnceOptionDisappear = p1.ReadBool();
 				break;
 			case 96u:
 			case 98u:
 				if (OptionConsumeNeedItem_ == CommonFields.DefaultInts)
 				{
 					OptionConsumeNeedItem_ = CommonFields.TempInts;
-					OptionConsumeNeedItem_.AddEntriesFrom(_1, _repeated_OptionConsumeNeedItem_codec);
+					OptionConsumeNeedItem_.AddEntriesFrom(p1, _repeated_OptionConsumeNeedItem_codec);
 					if (OptionConsumeNeedItem_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -810,23 +810,23 @@ public sealed class ConfigDataWayPointEventLogicFuncInfo : IMessage<ConfigDataWa
 				}
 				else
 				{
-					OptionConsumeNeedItem_.AddEntriesFrom(_1, _repeated_OptionConsumeNeedItem_codec);
+					OptionConsumeNeedItem_.AddEntriesFrom(p1, _repeated_OptionConsumeNeedItem_codec);
 				}
 				break;
 			case 104u:
-				DependEvent = _1.ReadInt32();
+				DependEvent = p1.ReadInt32();
 				break;
 			case 112u:
-				ForborneEvent = _1.ReadInt32();
+				ForborneEvent = p1.ReadInt32();
 				break;
 			case 120u:
-				IsSweep = _1.ReadBool();
+				IsSweep = p1.ReadBool();
 				break;
 			case 128u:
-				ItemId = _1.ReadInt32();
+				ItemId = p1.ReadInt32();
 				break;
 			case 138u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

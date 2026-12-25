@@ -51,17 +51,17 @@ public class BattleResultChallengeRefreshTeamUIController : UIControllerBase
 		m_charImagePrefab.SetActive(value: false);
 	}
 
-	public void UpdateView(List<int> _1, int _1)
+	public void UpdateView(List<int> p1, int p2)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			m_itemCtrlList.get_Item(i).UpdateView(_1.get_Item(i));
-			m_itemCtrlList.get_Item(i).SetActiveSafely(_1: true);
+			m_itemCtrlList.get_Item(i).UpdateView(p1.get_Item(i));
+			m_itemCtrlList.get_Item(i).SetActiveSafely(p2: true);
 		}
-		for (int j = _1.Count; j < m_itemCtrlList.Count; j++)
+		for (int j = p1.Count; j < m_itemCtrlList.Count; j++)
 		{
-			m_itemCtrlList.get_Item(j).SetActiveSafely(_1: false);
+			m_itemCtrlList.get_Item(j).SetActiveSafely(p2: false);
 		}
-		m_roundsValueText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziEndTurn), _1);
+		m_roundsValueText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziEndTurn), p2);
 	}
 }

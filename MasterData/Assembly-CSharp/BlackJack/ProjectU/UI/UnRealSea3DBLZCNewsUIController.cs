@@ -35,36 +35,36 @@ public class UnRealSea3DBLZCNewsUIController : UIControllerBase
 		m_newsItemPool.Setup(m_panelItem, m_panelTrans);
 	}
 
-	public UIProcess GetShowUIProcess(bool _1)
+	public UIProcess GetShowUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", _1: false, _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", p3: false, p1));
 	}
 
-	public UIProcess GetCloseUIProcess(bool _1 = false)
+	public UIProcess GetCloseUIProcess(bool p1 = false)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", p1));
 	}
 
-	public void UpdateInfo(int _1, List<ConfigDataUnrealSeaAnniversaryNewsInfo> _1)
+	public void UpdateInfo(int p1, List<ConfigDataUnrealSeaAnniversaryNewsInfo> p2)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p2.Count; i++)
 		{
-			ConfigDataUnrealSeaAnniversaryNewsInfo configDataUnrealSeaAnniversaryNewsInfo = _1.get_Item(i);
-			UnRealSea3DBLZCNewsItemUIController unRealSea3DBLZCNewsItemUIController = m_newsItemPool.Refresh(i, out var _2);
-			if (_2)
+			ConfigDataUnrealSeaAnniversaryNewsInfo p3 = p2.get_Item(i);
+			UnRealSea3DBLZCNewsItemUIController unRealSea3DBLZCNewsItemUIController = m_newsItemPool.Refresh(i, out var p4);
+			if (p4)
 			{
 				unRealSea3DBLZCNewsItemUIController.EventOnGetRewardItem = OnGetItemReward;
 			}
-			unRealSea3DBLZCNewsItemUIController.UpdateInfo(_1, configDataUnrealSeaAnniversaryNewsInfo);
+			unRealSea3DBLZCNewsItemUIController.UpdateInfo(p1, p3);
 		}
-		m_newsItemPool.DeactiveFrom(_1.Count);
+		m_newsItemPool.DeactiveFrom(p2.Count);
 	}
 
-	private void OnGetItemReward(ConfigDataUnrealSeaAnniversaryNewsInfo _1)
+	private void OnGetItemReward(ConfigDataUnrealSeaAnniversaryNewsInfo p1)
 	{
 		if (EventOnGetItemReward != null)
 		{
-			EventOnGetItemReward(_1);
+			EventOnGetItemReward(p1);
 		}
 	}
 }

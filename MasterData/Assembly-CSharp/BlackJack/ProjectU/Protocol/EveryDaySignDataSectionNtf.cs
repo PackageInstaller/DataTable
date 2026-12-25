@@ -112,15 +112,15 @@ public sealed class EveryDaySignDataSectionNtf : IMessage<EveryDaySignDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public EveryDaySignDataSectionNtf(EveryDaySignDataSectionNtf _1)
+	public EveryDaySignDataSectionNtf(EveryDaySignDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		SignedDays_ = _1.SignedDays_;
-		SignedYear_ = _1.SignedYear_;
-		SignedMonth_ = _1.SignedMonth_;
-		SignedDay_ = _1.SignedDay_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		SignedDays_ = p1.SignedDays_;
+		SignedYear_ = p1.SignedYear_;
+		SignedMonth_ = p1.SignedMonth_;
+		SignedDay_ = p1.SignedDay_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class EveryDaySignDataSectionNtf : IMessage<EveryDaySignDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as EveryDaySignDataSectionNtf);
+		return Equals(p1 as EveryDaySignDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(EveryDaySignDataSectionNtf _1)
+	public bool Equals(EveryDaySignDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (SignedDays != _1.SignedDays)
+		if (SignedDays != p1.SignedDays)
 		{
 			return false;
 		}
-		if (SignedYear != _1.SignedYear)
+		if (SignedYear != p1.SignedYear)
 		{
 			return false;
 		}
-		if (SignedMonth != _1.SignedMonth)
+		if (SignedMonth != p1.SignedMonth)
 		{
 			return false;
 		}
-		if (SignedDay != _1.SignedDay)
+		if (SignedDay != p1.SignedDay)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class EveryDaySignDataSectionNtf : IMessage<EveryDaySignDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (SignedDays != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SignedDays);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SignedDays);
 		}
 		if (SignedYear != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SignedYear);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SignedYear);
 		}
 		if (SignedMonth != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SignedMonth);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SignedMonth);
 		}
 		if (SignedDay != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SignedDay);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SignedDay);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class EveryDaySignDataSectionNtf : IMessage<EveryDaySignDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(EveryDaySignDataSectionNtf _1)
+	public void MergeFrom(EveryDaySignDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.SignedDays != 0)
+			if (p1.SignedDays != 0)
 			{
-				SignedDays = _1.SignedDays;
+				SignedDays = p1.SignedDays;
 			}
-			if (_1.SignedYear != 0)
+			if (p1.SignedYear != 0)
 			{
-				SignedYear = _1.SignedYear;
+				SignedYear = p1.SignedYear;
 			}
-			if (_1.SignedMonth != 0)
+			if (p1.SignedMonth != 0)
 			{
-				SignedMonth = _1.SignedMonth;
+				SignedMonth = p1.SignedMonth;
 			}
-			if (_1.SignedDay != 0)
+			if (p1.SignedDay != 0)
 			{
-				SignedDay = _1.SignedDay;
+				SignedDay = p1.SignedDay;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
-				SignedDays = _1.ReadInt32();
+				SignedDays = p1.ReadInt32();
 				break;
 			case 24u:
-				SignedYear = _1.ReadInt32();
+				SignedYear = p1.ReadInt32();
 				break;
 			case 32u:
-				SignedMonth = _1.ReadInt32();
+				SignedMonth = p1.ReadInt32();
 				break;
 			case 40u:
-				SignedDay = _1.ReadInt32();
+				SignedDay = p1.ReadInt32();
 				break;
 			}
 		}

@@ -1,0 +1,8 @@
+namespace BlackJack.ProjectU.Common;
+
+public interface IBattleActorCharacterDataContainer : ICommonActorDataContainer, ICommonActorBasicDataContainer, ICommonActorSkillDataContainer, ICommonActorEquipDataContainer, ICommonActorWeaponDataContainer, ICommonActorStargazingDataContainer, ICommonActorBattlePowerDataContainer, ICommonActorInnerPowerDataContainer, ICommonActorFetterGroupDataContainer, ICommonActorStarCrystalDataContainer, ICommonActorDivineWeaponDataContainer, ICommonActorGodDemonDataContainer, IBattleActorBasicDataContainer, IBattleActorEquipDataContainer, IBattleActorWeaponDataContainer
+{
+	CharInstanceInfo _0024ssC();
+
+	int _0024SsC();
+}

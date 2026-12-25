@@ -140,18 +140,18 @@ public sealed class ProBattleReportWallShowInfo : IMessage<ProBattleReportWallSh
 	}
 
 	[DebuggerNonUserCode]
-	public ProBattleReportWallShowInfo(ProBattleReportWallShowInfo _1)
+	public ProBattleReportWallShowInfo(ProBattleReportWallShowInfo p1)
 		: this()
 	{
-		InstanceId_ = _1.InstanceId_;
-		WinCharIds_ = _1.WinCharIds_.Clone();
-		LoseCharIds_ = _1.LoseCharIds_.Clone();
-		Tags_ = _1.Tags_.Clone();
-		CreatedTime_ = _1.CreatedTime_;
-		WatchCount_ = _1.WatchCount_;
-		IsLike_ = _1.IsLike_;
-		LikeCount_ = _1.LikeCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceId_ = p1.InstanceId_;
+		WinCharIds_ = p1.WinCharIds_.Clone();
+		LoseCharIds_ = p1.LoseCharIds_.Clone();
+		Tags_ = p1.Tags_.Clone();
+		CreatedTime_ = p1.CreatedTime_;
+		WatchCount_ = p1.WatchCount_;
+		IsLike_ = p1.IsLike_;
+		LikeCount_ = p1.LikeCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -161,55 +161,55 @@ public sealed class ProBattleReportWallShowInfo : IMessage<ProBattleReportWallSh
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBattleReportWallShowInfo);
+		return Equals(p1 as ProBattleReportWallShowInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBattleReportWallShowInfo _1)
+	public bool Equals(ProBattleReportWallShowInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (!WinCharIds_.Equals(_1.WinCharIds_))
+		if (!WinCharIds_.Equals(p1.WinCharIds_))
 		{
 			return false;
 		}
-		if (!LoseCharIds_.Equals(_1.LoseCharIds_))
+		if (!LoseCharIds_.Equals(p1.LoseCharIds_))
 		{
 			return false;
 		}
-		if (!Tags_.Equals(_1.Tags_))
+		if (!Tags_.Equals(p1.Tags_))
 		{
 			return false;
 		}
-		if (CreatedTime != _1.CreatedTime)
+		if (CreatedTime != p1.CreatedTime)
 		{
 			return false;
 		}
-		if (WatchCount != _1.WatchCount)
+		if (WatchCount != p1.WatchCount)
 		{
 			return false;
 		}
-		if (IsLike != _1.IsLike)
+		if (IsLike != p1.IsLike)
 		{
 			return false;
 		}
-		if (LikeCount != _1.LikeCount)
+		if (LikeCount != p1.LikeCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -253,39 +253,39 @@ public sealed class ProBattleReportWallShowInfo : IMessage<ProBattleReportWallSh
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(InstanceId);
 		}
-		WinCharIds_.WriteTo(_1, _repeated_WinCharIds_codec);
-		LoseCharIds_.WriteTo(_1, _repeated_LoseCharIds_codec);
-		Tags_.WriteTo(_1, _repeated_Tags_codec);
+		WinCharIds_.WriteTo(p1, _repeated_WinCharIds_codec);
+		LoseCharIds_.WriteTo(p1, _repeated_LoseCharIds_codec);
+		Tags_.WriteTo(p1, _repeated_Tags_codec);
 		if (CreatedTime != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(CreatedTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(CreatedTime);
 		}
 		if (WatchCount != 0L)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt64(WatchCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt64(WatchCount);
 		}
 		if (IsLike)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(IsLike);
+			p1.WriteRawTag(64);
+			p1.WriteBool(IsLike);
 		}
 		if (LikeCount != 0L)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt64(LikeCount);
+			p1.WriteRawTag(72);
+			p1.WriteInt64(LikeCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -324,74 +324,74 @@ public sealed class ProBattleReportWallShowInfo : IMessage<ProBattleReportWallSh
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBattleReportWallShowInfo _1)
+	public void MergeFrom(ProBattleReportWallShowInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.InstanceId != 0L)
+			if (p1.InstanceId != 0L)
 			{
-				InstanceId = _1.InstanceId;
+				InstanceId = p1.InstanceId;
 			}
-			WinCharIds_.Add(_1.WinCharIds_);
-			LoseCharIds_.Add(_1.LoseCharIds_);
-			Tags_.Add(_1.Tags_);
-			if (_1.CreatedTime != 0L)
+			WinCharIds_.Add(p1.WinCharIds_);
+			LoseCharIds_.Add(p1.LoseCharIds_);
+			Tags_.Add(p1.Tags_);
+			if (p1.CreatedTime != 0L)
 			{
-				CreatedTime = _1.CreatedTime;
+				CreatedTime = p1.CreatedTime;
 			}
-			if (_1.WatchCount != 0L)
+			if (p1.WatchCount != 0L)
 			{
-				WatchCount = _1.WatchCount;
+				WatchCount = p1.WatchCount;
 			}
-			if (_1.IsLike)
+			if (p1.IsLike)
 			{
-				IsLike = _1.IsLike;
+				IsLike = p1.IsLike;
 			}
-			if (_1.LikeCount != 0L)
+			if (p1.LikeCount != 0L)
 			{
-				LikeCount = _1.LikeCount;
+				LikeCount = p1.LikeCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			case 24u:
 			case 26u:
-				WinCharIds_.AddEntriesFrom(_1, _repeated_WinCharIds_codec);
+				WinCharIds_.AddEntriesFrom(p1, _repeated_WinCharIds_codec);
 				break;
 			case 32u:
 			case 34u:
-				LoseCharIds_.AddEntriesFrom(_1, _repeated_LoseCharIds_codec);
+				LoseCharIds_.AddEntriesFrom(p1, _repeated_LoseCharIds_codec);
 				break;
 			case 40u:
 			case 42u:
-				Tags_.AddEntriesFrom(_1, _repeated_Tags_codec);
+				Tags_.AddEntriesFrom(p1, _repeated_Tags_codec);
 				break;
 			case 48u:
-				CreatedTime = _1.ReadInt64();
+				CreatedTime = p1.ReadInt64();
 				break;
 			case 56u:
-				WatchCount = _1.ReadInt64();
+				WatchCount = p1.ReadInt64();
 				break;
 			case 64u:
-				IsLike = _1.ReadBool();
+				IsLike = p1.ReadBool();
 				break;
 			case 72u:
-				LikeCount = _1.ReadInt64();
+				LikeCount = p1.ReadInt64();
 				break;
 			}
 		}

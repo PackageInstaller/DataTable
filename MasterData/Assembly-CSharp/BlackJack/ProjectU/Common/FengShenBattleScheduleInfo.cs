@@ -6,13 +6,13 @@ namespace BlackJack.ProjectU.Common;
 public class FengShenBattleScheduleInfo
 {
 	[CompilerGenerated]
-	private readonly int _0024vfA;
+	private readonly int _0024nFA;
 
 	[CompilerGenerated]
-	private int _0024VfA;
+	private int _0024NFA;
 
 	[CompilerGenerated]
-	private int _0024wfA;
+	private int _0024oFA;
 
 	public ConfigDataFengShenEffectInfo EffectConfig => ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(EffectId);
 
@@ -21,7 +21,7 @@ public class FengShenBattleScheduleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vfA;
+			return _0024nFA;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class FengShenBattleScheduleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VfA;
+			return _0024NFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VfA = value;
+			_0024NFA = value;
 		}
 	}
 
@@ -46,18 +46,18 @@ public class FengShenBattleScheduleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wfA;
+			return _0024oFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wfA = value;
+			_0024oFA = value;
 		}
 	}
 
-	public FengShenBattleScheduleInfo(int _1)
+	public FengShenBattleScheduleInfo(int p1)
 	{
-		_0024vfA = _1;
+		_0024nFA = p1;
 		LifeTime = EffectConfig.P2;
 		if (LifeTime <= 0)
 		{
@@ -65,7 +65,7 @@ public class FengShenBattleScheduleInfo
 		}
 	}
 
-	public bool _0024fHb()
+	public bool _0024lib()
 	{
 		return LifeTime > 0;
 	}

@@ -11,7 +11,7 @@ public class CliqueRewardItemCtrl : UIControllerBase
 	[AutoBind("./ItemDummy1", AutoBindAttribute.InitState.NotInit, false)]
 	public Transform m_itemroot;
 
-	public void ShowItem(BagItem _1)
+	public void ShowItem(BagItem p1)
 	{
 		CommonItemIconUIController commonItemIconUIController = null;
 		if (m_itemroot.childCount > 0)
@@ -25,7 +25,7 @@ public class CliqueRewardItemCtrl : UIControllerBase
 			gameObject.transform.SetParent(m_itemroot, worldPositionStays: false);
 			commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
 		}
-		commonItemIconUIController.SetItemInfo(_1);
+		commonItemIconUIController.SetItemInfo(p1);
 		commonItemIconUIController.RegisterDefaultItemClick();
 	}
 }

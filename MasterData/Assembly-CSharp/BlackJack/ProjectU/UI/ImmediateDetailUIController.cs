@@ -87,17 +87,17 @@ public sealed class ImmediateDetailUIController : UIControllerBase
 	[AutoBind("./DetailGroup/Detail2/BottomGroup/RemindText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_remindText;
 
-	public UIProcess CreateUIState(bool _1 = true)
+	public UIProcess CreateUIState(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowInfo(StaticActor _1, BagItem _1)
+	public void ShowInfo(StaticActor p1, BagItem p2)
 	{
-		m_actor = _1;
-		m_item = _1;
-		m_configDataSJInfo = ((_1 != null) ? ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(_1.m_itemId) : null);
+		m_actor = p1;
+		m_item = p2;
+		m_configDataSJInfo = ((p2 != null) ? ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(p2.m_itemId) : null);
 		ShowDetail();
 		ShowCost();
 		ShowPlayerInfo();
@@ -115,8 +115,8 @@ public sealed class ImmediateDetailUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_pool.Setup(m_matItem.gameObject, m_matContent);
 		m_funPool.Setup(m_leftItem.gameObject, m_leftcontent);
-		m_leftItem.SetActiveSafely(_1: false);
-		m_matItem.SetActiveSafely(_1: false);
+		m_leftItem.SetActiveSafely(p2: false);
+		m_matItem.SetActiveSafely(p2: false);
 		m_remindTxtColor = m_remindText.color;
 	}
 
@@ -163,14 +163,14 @@ public sealed class ImmediateDetailUIController : UIControllerBase
 		ImmediateGradeUtils.CalculateEquipMat(m_actor, m_configDataSJInfo.EquipEnhanceLevel, CharacterEquipType.CharacterEquipType_Utensil, list);
 		ImmediateGradeUtils.CalculateInnerMat(m_actor, m_configDataSJInfo.InnerPowerMainLevel, list);
 		ImmediateGradeUtils.CalculateDestinyMat(m_actor, m_configDataSJInfo, list);
-		m_costItemLst = BagItemHelper._0024pLB(list);
+		m_costItemLst = BagItemHelper._0024XmB(list);
 	}
 
 	private void ShowPlayerInfo()
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_actor._0024MIC());
-		m_heroImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(m_actor._0024NIC()));
-		m_levelTextNum.text = m_actor._0024bFC().ToString();
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_actor._0024IJC());
+		m_heroImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(m_actor._0024JJC()));
+		m_levelTextNum.text = m_actor._0024WgC().ToString();
 		ActorSignCareerCtrl.SetInfo(m_actor, m_propertyDummy);
 		if (!string.IsNullOrEmpty(configDataCharacterInfo.GetCharacterNameImgPath()))
 		{
@@ -198,9 +198,9 @@ public sealed class ImmediateDetailUIController : UIControllerBase
 			m_consumeNumText.text = text;
 			m_purchaseText.SetActiveSafely(m_item.m_count == 0);
 			m_useText.SetActiveSafely(m_item.m_count > 0);
-			m_remindText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTip8), m_configDataSJInfo.NeedPlayerLevel);
-			m_remindText.color = ((GameStaticVar.gamePlayer._0024uiD() >= m_configDataSJInfo.NeedPlayerLevel) ? m_remindTxtColor : Color.red);
-			bool flag = GameStaticVar.gamePlayer._0024aMD(m_actor._0024MIC(), m_item.m_itemId, out var _);
+			m_remindText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ShenlinTip8), m_configDataSJInfo.NeedPlayerLevel);
+			m_remindText.color = ((GameStaticVar.gamePlayer._0024wjD() >= m_configDataSJInfo.NeedPlayerLevel) ? m_remindTxtColor : Color.red);
+			bool flag = GameStaticVar.gamePlayer._0024cND(m_actor._0024IJC(), m_item.m_itemId, out var _);
 			m_purchaseButton.enabled = true;
 			CommonUIStateController component = m_purchaseButton.GetComponent<CommonUIStateController>();
 			if (m_item.m_count == 0)

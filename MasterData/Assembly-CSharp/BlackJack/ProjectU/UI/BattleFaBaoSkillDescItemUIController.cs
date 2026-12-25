@@ -70,66 +70,66 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 
 	public const string m_resPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/FaBaoDetailRoot.prefab";
 
-	public static BattleFaBaoSkillDescItemUIController Create(Transform _1)
+	public static BattleFaBaoSkillDescItemUIController Create(Transform p1)
 	{
-		GameObject gameObject = Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/FaBaoDetailRoot.prefab"), _1);
+		GameObject gameObject = Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/FaBaoDetailRoot.prefab"), p1);
 		BattleFaBaoSkillDescItemUIController ui = GameObjectUtility.AddControllerToGameObject<BattleFaBaoSkillDescItemUIController>(gameObject);
 		ui.m_closeSelfUI = gameObject.AddComponent<CloseSelfUIWhenClickOut>();
 		ui.m_closeSelfUI.EventOnCloseUI += () =>
 		{
-			ui.ShowOrHideUI(_1: false);
+			ui.ShowOrHideUI(p1: false);
 		};
 		ui.m_closeSelfUI.AddSelfUIFromRoot(ui.gameObject);
 		return ui;
 	}
 
-	public void OpenUI(BattleActorFaBao _1, ISkill _1)
+	public void OpenUI(BattleActorFaBao p1, ISkill p2)
 	{
 		if ((bool)m_closeSelfUI)
 		{
 			m_closeSelfUI.OpenUI();
 		}
-		UpdateAndShowFaBaoSkillInfo(_1, _1, null);
+		UpdateAndShowFaBaoSkillInfo(p1, p2, null);
 	}
 
-	public void ShowOrHideUI(bool _1)
+	public void ShowOrHideUI(bool p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1: false, _1: false, delegate
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2: false, p3: false, (bool flag) =>
 		{
-			m_mainStateCtrl.SetActiveSafely(_1);
+			m_mainStateCtrl.SetActiveSafely(p1);
 		});
 	}
 
-	public void UpdateAndShowFaBaoSkillInfo(IFaBaoActor _1, ISkill _1, Vector2 _1)
+	public void UpdateAndShowFaBaoSkillInfo(IFaBaoActor p1, ISkill p2, Vector2 p3)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			UpdateFaBaoSkillInfo(_1, _1);
-			m_mainStateCtrl.SetActiveSafely(_1: true);
-			ShowOrHideUI(_1: true);
+			UpdateFaBaoSkillInfo(p1, p2);
+			m_mainStateCtrl.SetActiveSafely(p2: true);
+			ShowOrHideUI(p1: true);
 			LayoutRebuilder.ForceRebuildLayoutImmediate(m_skillDetailRect);
-			float num = m_parentRectTransform.rect.height / 2f - _1.y - m_skillDetailRect.sizeDelta.y;
+			float num = m_parentRectTransform.rect.height / 2f - p3.y - m_skillDetailRect.sizeDelta.y;
 			if (num < 0f)
 			{
-				_1.y += num;
+				p3.y += num;
 			}
-			m_skillDetailRect.anchoredPosition = _1;
-			UpdateModuleDesc(_1);
+			m_skillDetailRect.anchoredPosition = p3;
+			UpdateModuleDesc(p2);
 		}
 	}
 
-	public void UpdateAndShowFaBaoSkillInfo(BattleActorFaBao _1, ISkill _1, Vector2? _1)
+	public void UpdateAndShowFaBaoSkillInfo(BattleActorFaBao p1, ISkill p2, Vector2? p3)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		UpdateFaBaoSkillInfo(_1, _1);
-		m_mainStateCtrl.SetActiveSafely(_1: true);
-		ShowOrHideUI(_1: true);
-		if (_1.HasValue)
+		UpdateFaBaoSkillInfo(p1, p2);
+		m_mainStateCtrl.SetActiveSafely(p2: true);
+		ShowOrHideUI(p1: true);
+		if (p3.HasValue)
 		{
-			Vector2 value = _1.Value;
+			Vector2 value = p3.Value;
 			LayoutRebuilder.ForceRebuildLayoutImmediate(m_skillDetailRect);
 			float num = m_parentRectTransform.rect.height / 2f - value.y - m_skillDetailRect.sizeDelta.y;
 			if (num < 0f)
@@ -138,126 +138,126 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 			}
 			m_skillDetailRect.anchoredPosition = value;
 		}
-		UpdateModuleDesc(_1);
+		UpdateModuleDesc(p2);
 	}
 
-	private void UpdateFaBaoSkillInfo(BattleActorFaBao _1, ISkill _1)
+	private void UpdateFaBaoSkillInfo(BattleActorFaBao p1, ISkill p2)
 	{
-		ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024pfC()._0024nNC();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = p1._0024KgC()._0024LOC();
 		if (configDataFaBaoInfo != null)
 		{
-			m_skillName.text = ConfigDataUtils._0024MGb(configDataFaBaoInfo.NameStrKey);
-			m_skillDesc.text = BattleFaBaoHelper.GetFaBaoDescription(_1._0024pfC());
+			m_skillName.text = ConfigDataUtils._0024Shb(configDataFaBaoInfo.NameStrKey);
+			m_skillDesc.text = BattleFaBaoHelper.GetFaBaoDescription(p1._0024KgC());
 		}
-		_1._0024KJC()._0024uNC(out var _2, out var _3);
-		if (_3 != null)
+		p1._0024iKC()._0024SOC(out var p3, out var p4);
+		if (p4 != null)
 		{
-			m_powerCastText.text = BattleHelper._0024evb(_3, _2, FaBaoCustomizeType.SkillConsume).ToString();
+			m_powerCastText.text = BattleHelper._0024LVb(p4, p3, FaBaoCustomizeType.SkillConsume).ToString();
 		}
-		if (_2 != null)
+		if (p3 != null)
 		{
-			SkillFormType skillFormType = _2.GridSelectFormType;
-			SkillFormType skillFormType2 = _2.CastAreaFormType;
-			Color color = m_skillSelectRangeValue.color;
-			Color color2 = m_skillRangeValue.color;
-			if (_1 is ActorSkillBase actorSkillBase && !actorSkillBase._0024ACA())
+			SkillFormType skillFormType = p3.GridSelectFormType;
+			SkillFormType skillFormType2 = p3.CastAreaFormType;
+			Color p5 = m_skillSelectRangeValue.color;
+			Color p6 = m_skillRangeValue.color;
+			if (p2 is ActorSkillBase actorSkillBase && !actorSkillBase._0024FCA())
 			{
-				int num = (int)(long)actorSkillBase._0024PdA();
+				int num = (int)(long)actorSkillBase._0024UdA();
 				SkillFormType effectFormByAdditionalRange = SkillRangeInfoHelper.GetEffectFormByAdditionalRange(skillFormType, num);
 				if (skillFormType != effectFormByAdditionalRange)
 				{
 					if (num > 0)
 					{
-						color = Color.green;
+						p5 = Color.green;
 					}
 					else if (num < 0)
 					{
-						color = Color.red;
+						p5 = Color.red;
 					}
 					skillFormType = effectFormByAdditionalRange;
 				}
-				int num2 = (int)(long)actorSkillBase._0024qdA();
+				int num2 = (int)(long)actorSkillBase._0024vdA();
 				SkillFormType effectFormByAdditionalRange2 = SkillRangeInfoHelper.GetEffectFormByAdditionalRange(skillFormType2, num2);
 				if (skillFormType2 != effectFormByAdditionalRange2)
 				{
 					if (num2 > 0)
 					{
-						color2 = Color.green;
+						p6 = Color.green;
 					}
 					else if (num2 < 0)
 					{
-						color2 = Color.red;
+						p6 = Color.red;
 					}
 					skillFormType2 = effectFormByAdditionalRange2;
 				}
 			}
-			UpdateFaBaoSkillRangeInfo(skillFormType, color, skillFormType2, color2);
-			m_skillTypeValue.text = ConfigDataUtils._0024MGb(_2.SkillTypeDescStrKey);
-			int num3 = BattleHelper._0024evb(_3, _2, FaBaoCustomizeType.CoolDown);
-			m_skillCdValue.text = $"{num3}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
+			UpdateFaBaoSkillRangeInfo(skillFormType, p5, skillFormType2, p6);
+			m_skillTypeValue.text = ConfigDataUtils._0024Shb(p3.SkillTypeDescStrKey);
+			int num3 = BattleHelper._0024LVb(p4, p3, FaBaoCustomizeType.CoolDown);
+			m_skillCdValue.text = $"{num3}{ConfigDataUtils._0024thb(StringTableId.StringTableId_TurnTip)}";
 		}
-		UpdateFaBaoSkillProperty(_1);
+		UpdateFaBaoSkillProperty(p1);
 	}
 
-	private void UpdateFaBaoSkillInfo(IFaBaoActor _1, ISkill _1)
+	private void UpdateFaBaoSkillInfo(IFaBaoActor p1, ISkill p2)
 	{
-		ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024Dpd();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = p1._0024Fqd();
 		if (configDataFaBaoInfo != null)
 		{
-			m_skillName.text = ConfigDataUtils._0024MGb(configDataFaBaoInfo.NameStrKey);
-			m_skillDesc.text = BattleFaBaoHelper.GetFaBaoDescription(_1);
+			m_skillName.text = ConfigDataUtils._0024Shb(configDataFaBaoInfo.NameStrKey);
+			m_skillDesc.text = BattleFaBaoHelper.GetFaBaoDescription(p1);
 		}
-		_1._0024uNC(out var _2, out var _3);
-		if (_3 != null)
+		p1._0024SOC(out var p3, out var p4);
+		if (p4 != null)
 		{
-			m_powerCastText.text = BattleHelper._0024evb(_3, _2, FaBaoCustomizeType.SkillConsume).ToString();
+			m_powerCastText.text = BattleHelper._0024LVb(p4, p3, FaBaoCustomizeType.SkillConsume).ToString();
 		}
-		if (_2 != null)
+		if (p3 != null)
 		{
-			SkillFormType skillFormType = _2.GridSelectFormType;
-			SkillFormType skillFormType2 = _2.CastAreaFormType;
-			Color color = m_skillSelectRangeValue.color;
-			Color color2 = m_skillRangeValue.color;
-			if (_1 is ActorSkillBase actorSkillBase && !actorSkillBase._0024ACA())
+			SkillFormType skillFormType = p3.GridSelectFormType;
+			SkillFormType skillFormType2 = p3.CastAreaFormType;
+			Color p5 = m_skillSelectRangeValue.color;
+			Color p6 = m_skillRangeValue.color;
+			if (p2 is ActorSkillBase actorSkillBase && !actorSkillBase._0024FCA())
 			{
-				int num = (int)(long)actorSkillBase._0024PdA();
+				int num = (int)(long)actorSkillBase._0024UdA();
 				SkillFormType effectFormByAdditionalRange = SkillRangeInfoHelper.GetEffectFormByAdditionalRange(skillFormType, num);
 				if (skillFormType != effectFormByAdditionalRange)
 				{
 					if (num > 0)
 					{
-						color = Color.green;
+						p5 = Color.green;
 					}
 					else if (num < 0)
 					{
-						color = Color.red;
+						p5 = Color.red;
 					}
 					skillFormType = effectFormByAdditionalRange;
 				}
-				int num2 = (int)(long)actorSkillBase._0024qdA();
+				int num2 = (int)(long)actorSkillBase._0024vdA();
 				SkillFormType effectFormByAdditionalRange2 = SkillRangeInfoHelper.GetEffectFormByAdditionalRange(skillFormType2, num2);
 				if (skillFormType2 != effectFormByAdditionalRange2)
 				{
 					if (num2 > 0)
 					{
-						color2 = Color.green;
+						p6 = Color.green;
 					}
 					else if (num2 < 0)
 					{
-						color2 = Color.red;
+						p6 = Color.red;
 					}
 					skillFormType2 = effectFormByAdditionalRange2;
 				}
 			}
-			UpdateFaBaoSkillRangeInfo(skillFormType, color, skillFormType2, color2);
-			m_skillTypeValue.text = ConfigDataUtils._0024MGb(_2.SkillTypeDescStrKey);
-			int num3 = BattleHelper._0024evb(_3, _2, FaBaoCustomizeType.CoolDown);
-			m_skillCdValue.text = $"{num3}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
+			UpdateFaBaoSkillRangeInfo(skillFormType, p5, skillFormType2, p6);
+			m_skillTypeValue.text = ConfigDataUtils._0024Shb(p3.SkillTypeDescStrKey);
+			int num3 = BattleHelper._0024LVb(p4, p3, FaBaoCustomizeType.CoolDown);
+			m_skillCdValue.text = $"{num3}{ConfigDataUtils._0024thb(StringTableId.StringTableId_TurnTip)}";
 		}
-		UpdateFaBaoSkillProperty(_1);
+		UpdateFaBaoSkillProperty(p1);
 	}
 
-	private void UpdateFaBaoSkillRangeInfo(SkillFormType _1, Color _1, SkillFormType _1, Color _1)
+	private void UpdateFaBaoSkillRangeInfo(SkillFormType p1, Color p2, SkillFormType p3, Color p4)
 	{
 		m_skillSelectRangeValue.text = "-";
 		m_skillRangeValue.text = "-";
@@ -266,21 +266,21 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 		bool flag2 = false;
 		foreach (KeyValuePair<int, ConfigDataSkillRangeInfo> item in allConfigDataSkillRangeInfo)
 		{
-			if (!flag && item.Value.SrcSkillFromType == _1)
+			if (!flag && item.Value.SrcSkillFromType == p1)
 			{
 				flag = true;
 				string skillSelectRangeStrKey = item.Value.SkillSelectRangeStrKey;
-				m_skillSelectRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024MGb(skillSelectRangeStrKey), _1);
+				m_skillSelectRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024Shb(skillSelectRangeStrKey), p2);
 				if (flag2)
 				{
 					break;
 				}
 			}
-			if (!flag2 && item.Value.SrcSkillFromType == _1)
+			if (!flag2 && item.Value.SrcSkillFromType == p3)
 			{
 				flag2 = true;
 				string skillEffectRangeStrKey = item.Value.SkillEffectRangeStrKey;
-				m_skillRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024MGb(skillEffectRangeStrKey), _1);
+				m_skillRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024Shb(skillEffectRangeStrKey), p4);
 				if (flag)
 				{
 					break;
@@ -289,28 +289,28 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateFaBaoSkillProperty(IPropertiesCalculater _1)
+	private void UpdateFaBaoSkillProperty(IPropertiesCalculater p1)
 	{
-		m_hpValueText.text = _1._0024qFC(PropertiesId.PropertiesId_HpMax_F).ToString();
-		m_atValueText.text = _1._0024qFC(PropertiesId.PropertiesId_Attack_F).ToString();
-		m_dfValueText.text = _1._0024qFC(PropertiesId.PropertiesId_PhysicDefend_F).ToString();
-		m_mgValueText.text = _1._0024qFC(PropertiesId.PropertiesId_Spirit_F).ToString();
-		m_mdValueText.text = _1._0024qFC(PropertiesId.PropertiesId_MagicDefend_F).ToString();
+		m_hpValueText.text = p1._0024LGC(PropertiesId.PropertiesId_HpMax_F).ToString();
+		m_atValueText.text = p1._0024LGC(PropertiesId.PropertiesId_Attack_F).ToString();
+		m_dfValueText.text = p1._0024LGC(PropertiesId.PropertiesId_PhysicDefend_F).ToString();
+		m_mgValueText.text = p1._0024LGC(PropertiesId.PropertiesId_Spirit_F).ToString();
+		m_mdValueText.text = p1._0024LGC(PropertiesId.PropertiesId_MagicDefend_F).ToString();
 	}
 
-	private void UpdateModuleDesc(ISkill _1)
+	private void UpdateModuleDesc(ISkill p1)
 	{
-		if (_1 == null || BattleStaticVar.battleType != BattleType.BattleType_GDTribulation)
+		if (p1 == null || BattleStaticVar.battleType != BattleType.BattleType_GDTribulation)
 		{
 			return;
 		}
-		int num = GameStaticVar.gamePlayer._0024DlD();
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(num);
+		int p2 = GameStaticVar.gamePlayer._0024FmD();
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p2);
 		if (configDataGDTribulationEntryInfo == null)
 		{
 			return;
 		}
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(configDataGDTribulationEntryInfo.ID);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024zXd(configDataGDTribulationEntryInfo.ID);
 		if (gDTribulationEntryInfo == null)
 		{
 			return;
@@ -320,26 +320,26 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 		{
 			return;
 		}
-		m_moduleDesc.SetActiveSafely(_1: false);
+		m_moduleDesc.SetActiveSafely(p2: false);
 		StringBuilder stringBuilder = new StringBuilder();
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024XsC());
-		stringBuilder.Append(ConfigDataUtils._0024MGb(configDataSkillInfo.SkillDescStrKey));
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1._0024wtC());
+		stringBuilder.Append(ConfigDataUtils._0024Shb(configDataSkillInfo.SkillDescStrKey));
 		stringBuilder.Append("\n");
 		int count = unlockFaBaoSlotIds.Count;
-		int num2 = 0;
+		int num = 0;
 		foreach (int item in unlockFaBaoSlotIds.OrderBy((int result) => result))
 		{
-			num2++;
+			num++;
 			ConfigDataGDTribulationFaBaoInfo configDataGDTribulationFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationFaBaoInfo(item);
 			stringBuilder.Append(configDataGDTribulationFaBaoInfo.ModuleName);
 			stringBuilder.Append("：");
 			stringBuilder.Append(configDataGDTribulationFaBaoInfo.ModuleDesc);
-			if (num2 < count)
+			if (num < count)
 			{
 				stringBuilder.Append("\n");
 			}
 		}
-		m_moduleDesc.SetActiveSafely(_1: true);
+		m_moduleDesc.SetActiveSafely(p2: true);
 		m_moduleText.SetTextSafely(stringBuilder.ToString());
 	}
 }

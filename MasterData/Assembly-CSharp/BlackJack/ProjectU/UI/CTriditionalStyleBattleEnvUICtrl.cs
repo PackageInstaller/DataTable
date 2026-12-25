@@ -26,12 +26,12 @@ public class CTriditionalStyleBattleEnvUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_fetterBtn.onClick.AddListener(OnOpenClick);
 		m_closeButton.onClick.AddListener(OnCloseClick);
-		m_mainStateCtrl.SetToUIStateExtra("Close", true);
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: true);
 	}
 
 	public void UpdateView()
 	{
-		ConfigDataCTriditionalStyleEntryInfo configDataCTriditionalStyleEntryInfo = GameStaticVar.gamePlayer._0024clD();
+		ConfigDataCTriditionalStyleEntryInfo configDataCTriditionalStyleEntryInfo = GameStaticVar.gamePlayer._0024emD();
 		if (!configDataCTriditionalStyleEntryInfo.IsExtMode())
 		{
 			return;

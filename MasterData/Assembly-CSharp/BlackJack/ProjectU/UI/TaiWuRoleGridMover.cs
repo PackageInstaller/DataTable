@@ -6,15 +6,15 @@ namespace BlackJack.ProjectU.UI;
 
 public class TaiWuRoleGridMover : MonoBehaviour
 {
-	public delegate bool TryGetGridPositionDelegate(Vector2Int _1, out Vector3 _1);
+	public delegate bool TryGetGridPositionDelegate(Vector2Int p1, out Vector3 p2);
 
-	public delegate void MoveFrameHandler(Vector3 _1, Vector3 _1, Vector3 _1, Vector3 _1);
+	public delegate void MoveFrameHandler(Vector3 p1, Vector3 p2, Vector3 p3, Vector3 p4);
 
-	public delegate void ReachGridHandler(Vector2Int _1, Vector3 _1, Vector3 _1, Vector3 _1);
+	public delegate void ReachGridHandler(Vector2Int p1, Vector3 p2, Vector3 p3, Vector3 p4);
 
-	public delegate void MoveSegmentCompleteHandler(Vector2Int _1, Vector3 _1, Vector3 _1, Vector3 _1);
+	public delegate void MoveSegmentCompleteHandler(Vector2Int p1, Vector3 p2, Vector3 p3, Vector3 p4);
 
-	public delegate void MoveCompleteHandler(Vector3 _1, Vector3 _1);
+	public delegate void MoveCompleteHandler(Vector3 p1, Vector3 p2);
 
 	private Coroutine m_moveCoroutine;
 
@@ -29,108 +29,108 @@ public class TaiWuRoleGridMover : MonoBehaviour
 		}
 	}
 
-	public void PlayMove(IList<Vector2Int> _1, TryGetGridPositionDelegate _1, TaiWuMoveConfig _1, MoveFrameHandler _1, ReachGridHandler _1, MoveSegmentCompleteHandler _1, MoveCompleteHandler _1)
+	public void PlayMove(IList<Vector2Int> p1, TryGetGridPositionDelegate p2, TaiWuMoveConfig p3, MoveFrameHandler p4, ReachGridHandler p5, MoveSegmentCompleteHandler p6, MoveCompleteHandler p7)
 	{
 		StopMove();
-		m_moveCoroutine = StartCoroutine(PlayMoveInternal(_1, _1, _1, _1, _1, _1, _1));
+		m_moveCoroutine = StartCoroutine(PlayMoveInternal(p1, p2, p3, p4, p5, p6, p7));
 	}
 
-	public static void BuildManhattanPath(Vector2Int _1, Vector2Int _1, List<Vector2Int> _1)
+	public static void BuildManhattanPath(Vector2Int p1, Vector2Int p2, List<Vector2Int> p3)
 	{
-		if (_1 != null)
+		if (p3 != null)
 		{
-			_1.Clear();
-			AppendManhattanPathSegment(_1, _1, _1);
+			p3.Clear();
+			AppendManhattanPathSegment(p1, p2, p3);
 		}
 	}
 
-	public static void BuildManhattanPathThroughPoints(Vector2Int _1, Vector2Int _1, IList<Vector2Int> _1, List<Vector2Int> _1)
+	public static void BuildManhattanPathThroughPoints(Vector2Int p1, Vector2Int p2, IList<Vector2Int> p3, List<Vector2Int> p4)
 	{
-		if (_1 == null)
+		if (p4 == null)
 		{
 			return;
 		}
-		_1.Clear();
-		Vector2Int vector2Int = _1;
-		if (_1 != null)
+		p4.Clear();
+		Vector2Int p5 = p1;
+		if (p3 != null)
 		{
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p3.Count; i++)
 			{
-				if (!(_1.get_Item(i) == _1))
+				if (!(p3.get_Item(i) == p2))
 				{
-					AppendManhattanPathSegment(vector2Int, _1.get_Item(i), _1);
-					vector2Int = _1.get_Item(i);
+					AppendManhattanPathSegment(p5, p3.get_Item(i), p4);
+					p5 = p3.get_Item(i);
 				}
 			}
 		}
-		AppendManhattanPathSegment(vector2Int, _1, _1);
+		AppendManhattanPathSegment(p5, p2, p4);
 	}
 
-	private static void AppendManhattanPathSegment(Vector2Int _1, Vector2Int _1, List<Vector2Int> _1)
+	private static void AppendManhattanPathSegment(Vector2Int p1, Vector2Int p2, List<Vector2Int> p3)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
 			return;
 		}
-		if (_1.Count == 0 || _1.get_Item(_1.Count - 1) != _1)
+		if (p3.Count == 0 || p3.get_Item(p3.Count - 1) != p1)
 		{
-			_1.Add(_1);
+			p3.Add(p1);
 		}
-		if (_1.x != _1.x)
+		if (p1.x != p2.x)
 		{
-			int num = ((_1.x < _1.x) ? 1 : (-1));
-			for (int i = _1.x + num; i != _1.x + num; i += num)
+			int num = ((p1.x < p2.x) ? 1 : (-1));
+			for (int i = p1.x + num; i != p2.x + num; i += num)
 			{
-				_1.Add(new Vector2Int(i, _1.y));
+				p3.Add(new Vector2Int(i, p1.y));
 			}
 		}
-		if (_1.y != _1.y)
+		if (p1.y != p2.y)
 		{
-			int num2 = ((_1.y < _1.y) ? 1 : (-1));
-			for (int j = _1.y + num2; j != _1.y + num2; j += num2)
+			int num2 = ((p1.y < p2.y) ? 1 : (-1));
+			for (int j = p1.y + num2; j != p2.y + num2; j += num2)
 			{
-				_1.Add(new Vector2Int(_1.x, j));
+				p3.Add(new Vector2Int(p2.x, j));
 			}
 		}
 	}
 
-	private IEnumerator PlayMoveInternal(IList<Vector2Int> _1, TryGetGridPositionDelegate _1, TaiWuMoveConfig _1, MoveFrameHandler _1, ReachGridHandler _1, MoveSegmentCompleteHandler _1, MoveCompleteHandler _1)
+	private IEnumerator PlayMoveInternal(IList<Vector2Int> p1, TryGetGridPositionDelegate p2, TaiWuMoveConfig p3, MoveFrameHandler p4, ReachGridHandler p5, MoveSegmentCompleteHandler p6, MoveCompleteHandler p7)
 	{
-		if (_1 == null || _1.Count == 0 || _1 == null)
+		if (p1 == null || p1.Count == 0 || p2 == null)
 		{
 			m_moveCoroutine = null;
-			_1?.Invoke(Vector3.zero, Vector3.right);
+			p7?.Invoke(Vector3.zero, Vector3.right);
 			yield break;
 		}
-		if (!_1(_1.get_Item(0), out var _2))
+		if (!p2(p1.get_Item(0), out var p8))
 		{
 			m_moveCoroutine = null;
-			_1?.Invoke(Vector3.zero, Vector3.right);
+			p7?.Invoke(Vector3.zero, Vector3.right);
 			yield break;
 		}
 		Vector3 vector = Vector3.right;
-		if (_1.Count > 1 && _1(_1.get_Item(1), out var _3))
+		if (p1.Count > 1 && p2(p1.get_Item(1), out var p9))
 		{
-			vector = _3 - _2;
+			vector = p9 - p8;
 		}
-		_1?.Invoke(_2, _2, Vector3.zero, vector);
-		if (_1.Count == 1)
+		p4?.Invoke(p8, p8, Vector3.zero, vector);
+		if (p1.Count == 1)
 		{
 			m_moveCoroutine = null;
-			_1?.Invoke(_2, vector);
+			p7?.Invoke(p8, vector);
 			yield break;
 		}
-		float segmentDuration = ((_1 != null) ? Mathf.Max(0.01f, _1.segmentDuration) : 0.4f);
-		AnimationCurve progressCurve = ((_1 != null) ? _1.progressCurve : null);
-		AnimationCurve heightCurve = ((_1 != null) ? _1.heightCurve : null);
-		TaiWuMapMoveStyle style = ((_1 != null) ? _1.style : TaiWuMapMoveStyle.Line);
-		float jumpHeight = ((_1 != null) ? _1.jumpHeight : 0f);
-		float arriveEffectProgress = ((_1 != null) ? Mathf.Clamp01(_1.arriveEffectProgress) : 0.9f);
+		float segmentDuration = ((p3 != null) ? Mathf.Max(0.01f, p3.segmentDuration) : 0.4f);
+		AnimationCurve progressCurve = ((p3 != null) ? p3.progressCurve : null);
+		AnimationCurve heightCurve = ((p3 != null) ? p3.heightCurve : null);
+		TaiWuMapMoveStyle style = ((p3 != null) ? p3.style : TaiWuMapMoveStyle.Line);
+		float jumpHeight = ((p3 != null) ? p3.jumpHeight : 0f);
+		float arriveEffectProgress = ((p3 != null) ? Mathf.Clamp01(p3.arriveEffectProgress) : 0.9f);
 		Vector3 lastMoveDirection = vector;
-		for (int i = 1; i < _1.Count; i++)
+		for (int i = 1; i < p1.Count; i++)
 		{
-			Vector3 start = _2;
-			if (!_1(_1.get_Item(i), out var end))
+			Vector3 start = p8;
+			if (!p2(p1.get_Item(i), out var end))
 			{
 				continue;
 			}
@@ -141,44 +141,44 @@ public class TaiWuRoleGridMover : MonoBehaviour
 			float timer = 0f;
 			while (timer < segmentDuration)
 			{
-				float num = Mathf.Clamp01(timer / segmentDuration);
-				float num2 = EvaluateCurve(progressCurve, num);
-				Vector3 vector2 = Vector3.LerpUnclamped(start, end, num2);
+				float p10 = Mathf.Clamp01(timer / segmentDuration);
+				float num = EvaluateCurve(progressCurve, p10);
+				Vector3 vector2 = Vector3.LerpUnclamped(start, end, num);
 				Vector3 vector3 = vector2;
 				if (style == TaiWuMapMoveStyle.JumpWithPause)
 				{
-					float num3 = EvaluateCurve(heightCurve, num2);
-					vector3 += Vector3.up * jumpHeight * num3;
+					float num2 = EvaluateCurve(heightCurve, num);
+					vector3 += Vector3.up * jumpHeight * num2;
 				}
-				_1?.Invoke(vector2, vector3, vector2 - previousGroundPosition, moveDirection);
-				if (!hasPlayedReachEffect && num2 >= arriveEffectProgress)
+				p4?.Invoke(vector2, vector3, vector2 - previousGroundPosition, moveDirection);
+				if (!hasPlayedReachEffect && num >= arriveEffectProgress)
 				{
 					hasPlayedReachEffect = true;
-					_1?.Invoke(_1.get_Item(i), vector2, vector3, moveDirection);
+					p5?.Invoke(p1.get_Item(i), vector2, vector3, moveDirection);
 				}
 				previousGroundPosition = vector2;
 				timer += Time.deltaTime;
 				yield return null;
 			}
-			_1?.Invoke(end, end, end - previousGroundPosition, moveDirection);
+			p4?.Invoke(end, end, end - previousGroundPosition, moveDirection);
 			if (!hasPlayedReachEffect)
 			{
-				_1?.Invoke(_1.get_Item(i), end, end, moveDirection);
+				p5?.Invoke(p1.get_Item(i), end, end, moveDirection);
 			}
-			_1?.Invoke(_1.get_Item(i), end, end, moveDirection);
-			_2 = end;
+			p6?.Invoke(p1.get_Item(i), end, end, moveDirection);
+			p8 = end;
 			end = default;
 		}
 		m_moveCoroutine = null;
-		_1?.Invoke(_2, lastMoveDirection);
+		p7?.Invoke(p8, lastMoveDirection);
 	}
 
-	private static float EvaluateCurve(AnimationCurve _1, float _1)
+	private static float EvaluateCurve(AnimationCurve p1, float p2)
 	{
-		if (_1 == null || _1.length == 0)
+		if (p1 == null || p1.length == 0)
 		{
-			return _1;
+			return p2;
 		}
-		return _1.Evaluate(_1);
+		return p1.Evaluate(p2);
 	}
 }

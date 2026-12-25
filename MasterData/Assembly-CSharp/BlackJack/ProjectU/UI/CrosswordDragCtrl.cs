@@ -33,21 +33,21 @@ public class CrosswordDragCtrl : MonoBehaviour, IPointerDownHandler, IEventSyste
 
 	public event Action EventOnClick;
 
-	public void InitDragEvent(Action _1, Action<Vector2> _1, Action<Vector2> _1, Action _1)
+	public void InitDragEvent(Action p1, Action<Vector2> p2, Action<Vector2> p3, Action p4)
 	{
 		EventOnDragBegin = null;
 		EventOnDraging = null;
 		EventOnDragEnd = null;
 		EventOnClick = null;
-		EventOnDragBegin += _1;
-		EventOnDraging += _1;
-		EventOnDragEnd += _1;
-		EventOnClick += _1;
+		EventOnDragBegin += p1;
+		EventOnDraging += p2;
+		EventOnDragEnd += p3;
+		EventOnClick += p4;
 	}
 
-	protected void OnApplicationFocus(bool _1)
+	protected void OnApplicationFocus(bool p1)
 	{
-		if (!_1 && !m_isDisableUpdate)
+		if (!p1 && !m_isDisableUpdate)
 		{
 			m_isPointDown = false;
 			if (EventSystem.current != null)
@@ -85,7 +85,7 @@ public class CrosswordDragCtrl : MonoBehaviour, IPointerDownHandler, IEventSyste
 		return Input.mousePosition;
 	}
 
-	private void OnDragBegin(Vector3 _1)
+	private void OnDragBegin(Vector3 p1)
 	{
 		if (!m_isLocked)
 		{
@@ -97,42 +97,42 @@ public class CrosswordDragCtrl : MonoBehaviour, IPointerDownHandler, IEventSyste
 		}
 	}
 
-	private void OnDrag(Vector3 _1)
+	private void OnDrag(Vector3 p1)
 	{
 		if (!m_isLocked)
 		{
-			m_tempScreenPosition = _1;
+			m_tempScreenPosition = p1;
 			if (EventOnDraging != null)
 			{
-				EventOnDraging(_1);
+				EventOnDraging(p1);
 			}
 		}
 	}
 
-	private void OnDragEnd(Vector3 _1)
+	private void OnDragEnd(Vector3 p1)
 	{
 		if (!m_isLocked && EventOnDragEnd != null)
 		{
-			EventOnDragEnd(_1);
+			EventOnDragEnd(p1);
 		}
 	}
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
-		if (_1 != null && (m_pointerId == int.MaxValue || m_pointerId == _1.pointerId))
+		if (p1 != null && (m_pointerId == int.MaxValue || m_pointerId == p1.pointerId))
 		{
-			m_pointerId = _1.pointerId;
+			m_pointerId = p1.pointerId;
 			m_isPointDown = true;
 			m_isCheckDragState = true;
 			m_isDrag4Formation = false;
-			m_pointDownPos = _1.position;
+			m_pointDownPos = p1.position;
 			EventSystem.current.pixelDragThreshold = 10000;
 		}
 	}
 
-	public void OnPointerUp(PointerEventData _1)
+	public void OnPointerUp(PointerEventData p1)
 	{
-		if (_1 != null && m_pointerId == _1.pointerId)
+		if (p1 != null && m_pointerId == p1.pointerId)
 		{
 			m_isPointDown = false;
 			if (EventSystem.current != null)
@@ -141,14 +141,14 @@ public class CrosswordDragCtrl : MonoBehaviour, IPointerDownHandler, IEventSyste
 			}
 			if (m_isDrag4Formation)
 			{
-				OnDragEnd(_1.position);
+				OnDragEnd(p1.position);
 			}
 			m_isDrag4Formation = false;
 			m_pointerId = int.MaxValue;
 		}
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if (!m_isDrag4Formation && EventOnClick != null)
 		{

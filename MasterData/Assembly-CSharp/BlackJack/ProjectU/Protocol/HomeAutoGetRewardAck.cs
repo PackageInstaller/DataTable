@@ -80,14 +80,14 @@ public sealed class HomeAutoGetRewardAck : IMessage<HomeAutoGetRewardAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public HomeAutoGetRewardAck(HomeAutoGetRewardAck _1)
+	public HomeAutoGetRewardAck(HomeAutoGetRewardAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		AutoData_ = ((_1.AutoData_ != null) ? _1.AutoData_.Clone() : null);
-		Reward_ = _1.Reward_.Clone();
-		Cost_ = _1.Cost_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		AutoData_ = ((p1.AutoData_ != null) ? p1.AutoData_.Clone() : null);
+		Reward_ = p1.Reward_.Clone();
+		Cost_ = p1.Cost_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class HomeAutoGetRewardAck : IMessage<HomeAutoGetRewardAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as HomeAutoGetRewardAck);
+		return Equals(p1 as HomeAutoGetRewardAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(HomeAutoGetRewardAck _1)
+	public bool Equals(HomeAutoGetRewardAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(AutoData, _1.AutoData))
+		if (!object.Equals(AutoData, p1.AutoData))
 		{
 			return false;
 		}
-		if (!Reward_.Equals(_1.Reward_))
+		if (!Reward_.Equals(p1.Reward_))
 		{
 			return false;
 		}
-		if (!Cost_.Equals(_1.Cost_))
+		if (!Cost_.Equals(p1.Cost_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class HomeAutoGetRewardAck : IMessage<HomeAutoGetRewardAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (AutoData_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(AutoData);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(AutoData);
 		}
-		Reward_.WriteTo(_1, _repeated_Reward_codec);
-		Cost_.WriteTo(_1, _repeated_Cost_codec);
+		Reward_.WriteTo(p1, _repeated_Reward_codec);
+		Cost_.WriteTo(p1, _repeated_Cost_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,55 +202,55 @@ public sealed class HomeAutoGetRewardAck : IMessage<HomeAutoGetRewardAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(HomeAutoGetRewardAck _1)
+	public void MergeFrom(HomeAutoGetRewardAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.AutoData_ != null)
+		if (p1.AutoData_ != null)
 		{
 			if (AutoData_ == null)
 			{
 				AutoData_ = new ProHomeAutoData();
 			}
-			AutoData.MergeFrom(_1.AutoData);
+			AutoData.MergeFrom(p1.AutoData);
 		}
-		Reward_.Add(_1.Reward_);
-		Cost_.Add(_1.Cost_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		Reward_.Add(p1.Reward_);
+		Cost_.Add(p1.Cost_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
 				if (AutoData_ == null)
 				{
 					AutoData_ = new ProHomeAutoData();
 				}
-				_1.ReadMessage(AutoData_);
+				p1.ReadMessage(AutoData_);
 				break;
 			case 26u:
-				Reward_.AddEntriesFrom(_1, _repeated_Reward_codec);
+				Reward_.AddEntriesFrom(p1, _repeated_Reward_codec);
 				break;
 			case 34u:
-				Cost_.AddEntriesFrom(_1, _repeated_Cost_codec);
+				Cost_.AddEntriesFrom(p1, _repeated_Cost_codec);
 				break;
 			}
 		}

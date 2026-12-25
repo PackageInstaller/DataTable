@@ -34,9 +34,9 @@ public class FlopGameProcessHandle
 		}
 	}
 
-	public void Init(FlopGameUITask _1)
+	public void Init(FlopGameUITask p1)
 	{
-		m_belongTask = _1;
+		m_belongTask = p1;
 		m_curGridInfo = null;
 		m_isRunning = false;
 		m_curIndex = 0;
@@ -44,20 +44,20 @@ public class FlopGameProcessHandle
 		m_cachedProcessList.Clear();
 	}
 
-	public void StartEvent(TearlessGateGridInfo _1, Action<TearlessGateGridInfo> _1, int _1 = int.MinValue, bool _1 = false)
+	public void StartEvent(TearlessGateGridInfo p1, Action<TearlessGateGridInfo> p2, int p3 = int.MinValue, bool p4 = false)
 	{
-		SetEventGrid(_1, _1, _1);
-		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1.EventId);
+		SetEventGrid(p1, p2, p3);
+		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1.EventId);
 		if (configDataTearlessGateEventInfo == null)
 		{
 			Debug.LogError("in conf error!!!");
 		}
-		else if (configDataTearlessGateEventInfo.PreDialogId != 0 && _1.GridState != TearlessGateGridState.WaitForComplete && !_1)
+		else if (configDataTearlessGateEventInfo.PreDialogId != 0 && p1.GridState != TearlessGateGridState.WaitForComplete && !p4)
 		{
-			DialogUITask.StartDialogUITask(configDataTearlessGateEventInfo.PreDialogId, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(configDataTearlessGateEventInfo.PreDialogId, DialogCallType.Normal, (int num) =>
 			{
 				StartEventInternal();
-			}, true);
+			}, p4: true);
 		}
 		else
 		{
@@ -65,41 +65,41 @@ public class FlopGameProcessHandle
 		}
 	}
 
-	public void StartBattleAction(TearlessGateGridInfo _1, Action<TearlessGateGridInfo> _1 = null, List<int> _1 = null)
+	public void StartBattleAction(TearlessGateGridInfo p1, Action<TearlessGateGridInfo> p2 = null, List<int> p3 = null)
 	{
-		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1.EventId);
+		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1.EventId);
 		if (configDataTearlessGateEventInfo == null)
 		{
 			Debug.LogError("in conf error!!!");
 			return;
 		}
-		SetEventGrid(_1, _1);
+		SetEventGrid(p1, p2);
 		if (configDataTearlessGateEventInfo.PreDialogId != 0 && !m_belongTask.GameContext.m_flopGameSkip)
 		{
-			DialogUITask.StartDialogUITask(configDataTearlessGateEventInfo.PreDialogId, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(configDataTearlessGateEventInfo.PreDialogId, DialogCallType.Normal, (int num) =>
 			{
-				StartBattleActionInternal(_1.Pos, _1);
-			}, true);
+				StartBattleActionInternal(p1.Pos, p3);
+			}, p4: true);
 		}
 		else
 		{
-			StartBattleActionInternal(_1.Pos, _1);
+			StartBattleActionInternal(p1.Pos, p3);
 		}
 	}
 
-	private void SetEventGrid(TearlessGateGridInfo _1, Action<TearlessGateGridInfo> _1, int _1 = int.MinValue)
+	private void SetEventGrid(TearlessGateGridInfo p1, Action<TearlessGateGridInfo> p2, int p3 = int.MinValue)
 	{
-		m_curGridInfo = _1;
-		m_actionOnEnd = _1;
-		m_initParameter = _1;
+		m_curGridInfo = p1;
+		m_actionOnEnd = p2;
+		m_initParameter = p3;
 		m_curIndex = 0;
 		m_cachedProcessList.Clear();
 	}
 
-	public void StartResultAction(TearlessGateGridInfo _1, int _1, List<TearlessGateResultInfo> _1, Action<TearlessGateGridInfo> _1)
+	public void StartResultAction(TearlessGateGridInfo p1, int p2, List<TearlessGateResultInfo> p3, Action<TearlessGateGridInfo> p4)
 	{
-		SetEventGrid(_1, _1);
-		foreach (TearlessGateResultInfo item in _1)
+		SetEventGrid(p1, p4);
+		foreach (TearlessGateResultInfo item in p3)
 		{
 			FlopGameAction flopGameAction = FlopGameProcessFactory.CreateActionByResultType(item.ResultType);
 			if (flopGameAction == null)
@@ -109,8 +109,8 @@ public class FlopGameProcessHandle
 			else if (item.ResultType != TearlessGateResultType.Dialog || !LocalUserConfig.Instance.Data.m_flopSkipDialgue)
 			{
 				flopGameAction.SetParam("TearlessGateResultInfo", item);
-				flopGameAction.SetParam("TearlessGateGridInfo", _1);
-				flopGameAction.SetParam("ItemId", _1);
+				flopGameAction.SetParam("TearlessGateGridInfo", p1);
+				flopGameAction.SetParam("ItemId", p2);
 				m_cachedProcessList.Add(flopGameAction);
 			}
 		}
@@ -118,16 +118,16 @@ public class FlopGameProcessHandle
 		StartAction();
 	}
 
-	public void StartFaBaoResultAction(TearlessGateGridInfo _1, ConfigDataTearlessGateFaBaoFacultyInfo _1, List<TearlessGateResultInfo> _1, Action<TearlessGateGridInfo> _1)
+	public void StartFaBaoResultAction(TearlessGateGridInfo p1, ConfigDataTearlessGateFaBaoFacultyInfo p2, List<TearlessGateResultInfo> p3, Action<TearlessGateGridInfo> p4)
 	{
-		m_curGridInfo = _1;
-		m_actionOnEnd = _1;
+		m_curGridInfo = p1;
+		m_actionOnEnd = p4;
 		m_curIndex = 0;
 		m_cachedProcessList.Clear();
 		FlopGameFaBaoCutInAction flopGameFaBaoCutInAction = FlopGameProcessFactory.CreateFaBaoCutInAction();
-		flopGameFaBaoCutInAction.SetParam("ConfigDataTearlessGateFaBaoFacultyInfo", _1);
+		flopGameFaBaoCutInAction.SetParam("ConfigDataTearlessGateFaBaoFacultyInfo", p2);
 		m_cachedProcessList.Add(flopGameFaBaoCutInAction);
-		foreach (TearlessGateResultInfo item in _1)
+		foreach (TearlessGateResultInfo item in p3)
 		{
 			FlopGameAction flopGameAction = FlopGameProcessFactory.CreateActionByResultType(item.ResultType);
 			if (flopGameAction == null)
@@ -136,8 +136,8 @@ public class FlopGameProcessHandle
 				continue;
 			}
 			flopGameAction.SetParam("TearlessGateResultInfo", item);
-			flopGameAction.SetParam("TearlessGateGridInfo", _1);
-			flopGameAction.SetParam("ConfigDataTearlessGateFaBaoFacultyInfo", _1);
+			flopGameAction.SetParam("TearlessGateGridInfo", p1);
+			flopGameAction.SetParam("ConfigDataTearlessGateFaBaoFacultyInfo", p2);
 			m_cachedProcessList.Add(flopGameAction);
 		}
 		m_isRunning = true;
@@ -153,7 +153,7 @@ public class FlopGameProcessHandle
 		m_cachedProcessList.Clear();
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (m_isRunning)
 		{
@@ -163,7 +163,7 @@ public class FlopGameProcessHandle
 			}
 			if (m_cachedProcessList.Count > 0 && m_curIndex < m_cachedProcessList.Count)
 			{
-				m_cachedProcessList.get_Item(m_curIndex).Tick(_1);
+				m_cachedProcessList.get_Item(m_curIndex).Tick(p1);
 			}
 		}
 	}
@@ -173,8 +173,8 @@ public class FlopGameProcessHandle
 		if (m_curGridInfo.GridType == TearlessGateGridType.Choose)
 		{
 			ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(m_curGridInfo.EventId);
-			int num = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventInfo(configDataTearlessGateEventInfo.Param1).ChooseEffectList.get_Item(m_initParameter);
-			ConfigDataTearlessGateChooseEventEffectInfo configDataTearlessGateChooseEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventEffectInfo(num);
+			int p = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventInfo(configDataTearlessGateEventInfo.Param1).ChooseEffectList.get_Item(m_initParameter);
+			ConfigDataTearlessGateChooseEventEffectInfo configDataTearlessGateChooseEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventEffectInfo(p);
 			ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo2 = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(configDataTearlessGateChooseEventEffectInfo.P1);
 			if (configDataTearlessGateEventInfo2 != null && configDataTearlessGateEventInfo2.EventType == TearlessGateEventType.TearlessGateEventType_Battle && m_curGridInfo.GridState != TearlessGateGridState.WaitForComplete)
 			{
@@ -191,13 +191,13 @@ public class FlopGameProcessHandle
 		}
 	}
 
-	private void StartEventActionInternal(Grid2D _1, TearlessGateGridType _1, int _1, List<TearlessGateResultInfo> _1, int _1)
+	private void StartEventActionInternal(Grid2D p1, TearlessGateGridType p2, int p3, List<TearlessGateResultInfo> p4, int p5)
 	{
-		m_curGridInfo = GameStaticVar.gamePlayer._0024ZBe(_1);
-		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1);
+		m_curGridInfo = GameStaticVar.gamePlayer._0024Bde(p1);
+		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p3);
 		int num = 0;
 		m_cachedProcessList.Clear();
-		foreach (TearlessGateResultInfo item in _1)
+		foreach (TearlessGateResultInfo item in p4)
 		{
 			if (item.ResultType != TearlessGateResultType.Dialog || !LocalUserConfig.Instance.Data.m_flopSkipDialgue)
 			{
@@ -205,25 +205,25 @@ public class FlopGameProcessHandle
 				FlopGameAction flopGameAction = FlopGameProcessFactory.CreateActionByResultType(item.ResultType);
 				if (flopGameAction == null)
 				{
-					Debug.LogError("in OnEventCompleteAction, gridType is " + _1);
+					Debug.LogError("in OnEventCompleteAction, gridType is " + p2);
 					continue;
 				}
 				flopGameAction.SetParam("TearlessGateGridInfo", m_curGridInfo);
 				flopGameAction.SetParam("EventConf", configDataTearlessGateEventInfo);
 				flopGameAction.SetParam("TearlessGateResultInfo", item);
-				flopGameAction.SetParam("IsLast", num == _1.Count);
+				flopGameAction.SetParam("IsLast", num == p4.Count);
 				m_cachedProcessList.Add(flopGameAction);
 			}
 		}
 		if (!m_belongTask.GameContext.m_flopGameSkip)
 		{
-			AddPostDialogueId(_1);
+			AddPostDialogueId(p3);
 		}
 		m_isRunning = true;
 		StartAction();
 	}
 
-	private void StartBattleActionInternal(Grid2D _1, List<int> _1)
+	private void StartBattleActionInternal(Grid2D p1, List<int> p2)
 	{
 		FlopGameAction flopGameAction = FlopGameProcessFactory.CreateActionByType(TearlessGateGridType.Battle);
 		if (flopGameAction == null)
@@ -231,18 +231,18 @@ public class FlopGameProcessHandle
 			Debug.LogError("in OnEventCompleteAction, gridType is " + TearlessGateGridType.Battle);
 			return;
 		}
-		m_curGridInfo = GameStaticVar.gamePlayer._0024ZBe(_1);
+		m_curGridInfo = GameStaticVar.gamePlayer._0024Bde(p1);
 		flopGameAction.SetParam("TearlessGateGridInfo", m_curGridInfo);
-		flopGameAction.SetParam("ItemIds", _1);
+		flopGameAction.SetParam("ItemIds", p2);
 		flopGameAction.SetParam("Index", m_initParameter);
 		m_cachedProcessList.Add(flopGameAction);
 		m_isRunning = true;
 		StartAction();
 	}
 
-	private void AddPostDialogueId(int _1)
+	private void AddPostDialogueId(int p1)
 	{
-		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1);
+		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1);
 		if (configDataTearlessGateEventInfo != null && configDataTearlessGateEventInfo.PostDialogId != 0)
 		{
 			FlopGameDialogueAfterAction item = FlopGameProcessFactory.CreateDialogueAfterAction();

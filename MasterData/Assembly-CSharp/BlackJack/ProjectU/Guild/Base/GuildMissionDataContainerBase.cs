@@ -7,67 +7,67 @@ public class GuildMissionDataContainerBase : IGuildMissionDataContainerBase
 {
 	protected GuildMissionDataSectionBase m_dsBase;
 
-	public virtual void _0024NdC(GuildMissionDataSectionBase _1)
+	public virtual void _0024IeC(GuildMissionDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public GuildMissionInfo _0024kdC(int _1)
+	public GuildMissionInfo _0024feC(int p1)
 	{
-		return _0024KdC().Find((GuildMissionInfo guildMissionInfo) => guildMissionInfo.MissionId == _1);
+		return _0024FeC().Find((GuildMissionInfo guildMissionInfo) => guildMissionInfo.MissionId == p1);
 	}
 
-	public List<GuildMissionInfo> _0024KdC()
+	public List<GuildMissionInfo> _0024FeC()
 	{
 		return m_dsBase.m_guildMissionInfos;
 	}
 
-	public bool _0024ldC(GuildMissionInfo _1)
+	public bool _0024geC(GuildMissionInfo p1)
 	{
-		m_dsBase.m_guildMissionInfos.Add(_1);
-		m_dsBase._0024uGd();
+		m_dsBase.m_guildMissionInfos.Add(p1);
+		m_dsBase._0024wHd();
 		return true;
 	}
 
-	public bool _0024LdC(int _1)
+	public bool _0024GeC(int p1)
 	{
-		GuildMissionInfo guildMissionInfo = _0024kdC(_1);
+		GuildMissionInfo guildMissionInfo = _0024feC(p1);
 		if (guildMissionInfo == null)
 		{
 			return false;
 		}
 		m_dsBase.m_guildMissionInfos.Remove(guildMissionInfo);
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 		return true;
 	}
 
-	public void _0024mdC(int _1, int _1, int _1)
+	public void _0024heC(int p1, int p2, int p3)
 	{
-		GuildMissionInfo guildMissionInfo = _0024kdC(_1);
+		GuildMissionInfo guildMissionInfo = _0024feC(p1);
 		if (guildMissionInfo != null)
 		{
-			guildMissionInfo.CompleteCondProgress.set_Item(_1, _1);
-			m_dsBase._0024uGd();
+			guildMissionInfo.CompleteCondProgress.set_Item(p2, p3);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024MdC(int _1)
+	public void _0024HeC(int p1)
 	{
-		GuildMissionInfo guildMissionInfo = _0024kdC(_1);
+		GuildMissionInfo guildMissionInfo = _0024feC(p1);
 		if (guildMissionInfo != null)
 		{
 			guildMissionInfo.IsCompleted = true;
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024ndC(int _1, string _1)
+	public void _0024ieC(int p1, string p2)
 	{
-		GuildMissionInfo guildMissionInfo = _0024kdC(_1);
-		if (guildMissionInfo != null && !guildMissionInfo.GetRewardMembers.Contains(_1))
+		GuildMissionInfo guildMissionInfo = _0024feC(p1);
+		if (guildMissionInfo != null && !guildMissionInfo.GetRewardMembers.Contains(p2))
 		{
-			guildMissionInfo.GetRewardMembers.Add(_1);
-			m_dsBase._0024uGd();
+			guildMissionInfo.GetRewardMembers.Add(p2);
+			m_dsBase._0024wHd();
 		}
 	}
 }

@@ -453,43 +453,43 @@ public sealed class ProBattleRecord : IMessage<ProBattleRecord>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public ProBattleRecord(ProBattleRecord _1)
+	public ProBattleRecord(ProBattleRecord p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		RandomSeed_ = _1.RandomSeed_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		PlayerTeamBattleFormations_ = _1.PlayerTeamBattleFormations_.Clone();
-		FightCmdList_ = _1.FightCmdList_.Clone();
-		WinTeamType_ = _1.WinTeamType_;
-		Star_ = _1.Star_;
-		AchievementIds_ = _1.AchievementIds_.Clone();
-		TreasureBoxIds_ = _1.TreasureBoxIds_.Clone();
-		KillEnemys_ = _1.KillEnemys_.Clone();
-		IsGiveUp_ = _1.IsGiveUp_;
-		BattleState_ = _1.BattleState_;
-		Sign_ = _1.Sign_;
-		ControlTypes_ = _1.ControlTypes_.Clone();
-		AttackBattleAssist_ = _1.AttackBattleAssist_.Clone();
-		DefendBattleAssist_ = _1.DefendBattleAssist_.Clone();
-		BattleCampOfGiveUp_ = _1.BattleCampOfGiveUp_;
-		AttckCampParticularBufInfos_ = _1.AttckCampParticularBufInfos_.Clone();
-		DefendCampParticularBufInfos_ = _1.DefendCampParticularBufInfos_.Clone();
-		ReportInfo_ = ((_1.ReportInfo_ != null) ? _1.ReportInfo_.Clone() : null);
-		PlayerEnvInfos_ = _1.PlayerEnvInfos_.Clone();
-		EventTriggerIds_ = _1.EventTriggerIds_.Clone();
-		CtxPrarms_ = _1.CtxPrarms_.Clone();
-		IsAllAlive_ = _1.IsAllAlive_;
-		ExtraInfoType_ = _1.ExtraInfoType_;
-		ExtraInfo_ = _1.ExtraInfo_;
-		ActorId2HpRemainPercent_ = _1.ActorId2HpRemainPercent_.Clone();
-		CharId2HpRemainPercent_ = _1.CharId2HpRemainPercent_.Clone();
-		PlayerControlNPCByGM_ = _1.PlayerControlNPCByGM_;
-		ActorId2HpRemainValue_ = _1.ActorId2HpRemainValue_.Clone();
-		CharId2HpRemainValue_ = _1.CharId2HpRemainValue_.Clone();
-		BattleType_ = _1.BattleType_;
-		BattleTurnCount_ = _1.BattleTurnCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		RandomSeed_ = p1.RandomSeed_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		PlayerTeamBattleFormations_ = p1.PlayerTeamBattleFormations_.Clone();
+		FightCmdList_ = p1.FightCmdList_.Clone();
+		WinTeamType_ = p1.WinTeamType_;
+		Star_ = p1.Star_;
+		AchievementIds_ = p1.AchievementIds_.Clone();
+		TreasureBoxIds_ = p1.TreasureBoxIds_.Clone();
+		KillEnemys_ = p1.KillEnemys_.Clone();
+		IsGiveUp_ = p1.IsGiveUp_;
+		BattleState_ = p1.BattleState_;
+		Sign_ = p1.Sign_;
+		ControlTypes_ = p1.ControlTypes_.Clone();
+		AttackBattleAssist_ = p1.AttackBattleAssist_.Clone();
+		DefendBattleAssist_ = p1.DefendBattleAssist_.Clone();
+		BattleCampOfGiveUp_ = p1.BattleCampOfGiveUp_;
+		AttckCampParticularBufInfos_ = p1.AttckCampParticularBufInfos_.Clone();
+		DefendCampParticularBufInfos_ = p1.DefendCampParticularBufInfos_.Clone();
+		ReportInfo_ = ((p1.ReportInfo_ != null) ? p1.ReportInfo_.Clone() : null);
+		PlayerEnvInfos_ = p1.PlayerEnvInfos_.Clone();
+		EventTriggerIds_ = p1.EventTriggerIds_.Clone();
+		CtxPrarms_ = p1.CtxPrarms_.Clone();
+		IsAllAlive_ = p1.IsAllAlive_;
+		ExtraInfoType_ = p1.ExtraInfoType_;
+		ExtraInfo_ = p1.ExtraInfo_;
+		ActorId2HpRemainPercent_ = p1.ActorId2HpRemainPercent_.Clone();
+		CharId2HpRemainPercent_ = p1.CharId2HpRemainPercent_.Clone();
+		PlayerControlNPCByGM_ = p1.PlayerControlNPCByGM_;
+		ActorId2HpRemainValue_ = p1.ActorId2HpRemainValue_.Clone();
+		CharId2HpRemainValue_ = p1.CharId2HpRemainValue_.Clone();
+		BattleType_ = p1.BattleType_;
+		BattleTurnCount_ = p1.BattleTurnCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -499,155 +499,155 @@ public sealed class ProBattleRecord : IMessage<ProBattleRecord>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBattleRecord);
+		return Equals(p1 as ProBattleRecord);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBattleRecord _1)
+	public bool Equals(ProBattleRecord p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (RandomSeed != _1.RandomSeed)
+		if (RandomSeed != p1.RandomSeed)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (!PlayerTeamBattleFormations_.Equals(_1.PlayerTeamBattleFormations_))
+		if (!PlayerTeamBattleFormations_.Equals(p1.PlayerTeamBattleFormations_))
 		{
 			return false;
 		}
-		if (!FightCmdList_.Equals(_1.FightCmdList_))
+		if (!FightCmdList_.Equals(p1.FightCmdList_))
 		{
 			return false;
 		}
-		if (WinTeamType != _1.WinTeamType)
+		if (WinTeamType != p1.WinTeamType)
 		{
 			return false;
 		}
-		if (Star != _1.Star)
+		if (Star != p1.Star)
 		{
 			return false;
 		}
-		if (!AchievementIds_.Equals(_1.AchievementIds_))
+		if (!AchievementIds_.Equals(p1.AchievementIds_))
 		{
 			return false;
 		}
-		if (!TreasureBoxIds_.Equals(_1.TreasureBoxIds_))
+		if (!TreasureBoxIds_.Equals(p1.TreasureBoxIds_))
 		{
 			return false;
 		}
-		if (!KillEnemys_.Equals(_1.KillEnemys_))
+		if (!KillEnemys_.Equals(p1.KillEnemys_))
 		{
 			return false;
 		}
-		if (IsGiveUp != _1.IsGiveUp)
+		if (IsGiveUp != p1.IsGiveUp)
 		{
 			return false;
 		}
-		if (BattleState != _1.BattleState)
+		if (BattleState != p1.BattleState)
 		{
 			return false;
 		}
-		if (Sign != _1.Sign)
+		if (Sign != p1.Sign)
 		{
 			return false;
 		}
-		if (!ControlTypes_.Equals(_1.ControlTypes_))
+		if (!ControlTypes_.Equals(p1.ControlTypes_))
 		{
 			return false;
 		}
-		if (!AttackBattleAssist_.Equals(_1.AttackBattleAssist_))
+		if (!AttackBattleAssist_.Equals(p1.AttackBattleAssist_))
 		{
 			return false;
 		}
-		if (!DefendBattleAssist_.Equals(_1.DefendBattleAssist_))
+		if (!DefendBattleAssist_.Equals(p1.DefendBattleAssist_))
 		{
 			return false;
 		}
-		if (BattleCampOfGiveUp != _1.BattleCampOfGiveUp)
+		if (BattleCampOfGiveUp != p1.BattleCampOfGiveUp)
 		{
 			return false;
 		}
-		if (!AttckCampParticularBufInfos_.Equals(_1.AttckCampParticularBufInfos_))
+		if (!AttckCampParticularBufInfos_.Equals(p1.AttckCampParticularBufInfos_))
 		{
 			return false;
 		}
-		if (!DefendCampParticularBufInfos_.Equals(_1.DefendCampParticularBufInfos_))
+		if (!DefendCampParticularBufInfos_.Equals(p1.DefendCampParticularBufInfos_))
 		{
 			return false;
 		}
-		if (!object.Equals(ReportInfo, _1.ReportInfo))
+		if (!object.Equals(ReportInfo, p1.ReportInfo))
 		{
 			return false;
 		}
-		if (!PlayerEnvInfos_.Equals(_1.PlayerEnvInfos_))
+		if (!PlayerEnvInfos_.Equals(p1.PlayerEnvInfos_))
 		{
 			return false;
 		}
-		if (!EventTriggerIds_.Equals(_1.EventTriggerIds_))
+		if (!EventTriggerIds_.Equals(p1.EventTriggerIds_))
 		{
 			return false;
 		}
-		if (!CtxPrarms_.Equals(_1.CtxPrarms_))
+		if (!CtxPrarms_.Equals(p1.CtxPrarms_))
 		{
 			return false;
 		}
-		if (IsAllAlive != _1.IsAllAlive)
+		if (IsAllAlive != p1.IsAllAlive)
 		{
 			return false;
 		}
-		if (ExtraInfoType != _1.ExtraInfoType)
+		if (ExtraInfoType != p1.ExtraInfoType)
 		{
 			return false;
 		}
-		if (ExtraInfo != _1.ExtraInfo)
+		if (ExtraInfo != p1.ExtraInfo)
 		{
 			return false;
 		}
-		if (!ActorId2HpRemainPercent_.Equals(_1.ActorId2HpRemainPercent_))
+		if (!ActorId2HpRemainPercent_.Equals(p1.ActorId2HpRemainPercent_))
 		{
 			return false;
 		}
-		if (!CharId2HpRemainPercent_.Equals(_1.CharId2HpRemainPercent_))
+		if (!CharId2HpRemainPercent_.Equals(p1.CharId2HpRemainPercent_))
 		{
 			return false;
 		}
-		if (PlayerControlNPCByGM != _1.PlayerControlNPCByGM)
+		if (PlayerControlNPCByGM != p1.PlayerControlNPCByGM)
 		{
 			return false;
 		}
-		if (!ActorId2HpRemainValue_.Equals(_1.ActorId2HpRemainValue_))
+		if (!ActorId2HpRemainValue_.Equals(p1.ActorId2HpRemainValue_))
 		{
 			return false;
 		}
-		if (!CharId2HpRemainValue_.Equals(_1.CharId2HpRemainValue_))
+		if (!CharId2HpRemainValue_.Equals(p1.CharId2HpRemainValue_))
 		{
 			return false;
 		}
-		if (BattleType != _1.BattleType)
+		if (BattleType != p1.BattleType)
 		{
 			return false;
 		}
-		if (BattleTurnCount != _1.BattleTurnCount)
+		if (BattleTurnCount != p1.BattleTurnCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -749,108 +749,108 @@ public sealed class ProBattleRecord : IMessage<ProBattleRecord>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
 		if (RandomSeed != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(RandomSeed);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(RandomSeed);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleSceneId);
 		}
-		PlayerTeamBattleFormations_.WriteTo(_1, _repeated_PlayerTeamBattleFormations_codec);
-		FightCmdList_.WriteTo(_1, _repeated_FightCmdList_codec);
+		PlayerTeamBattleFormations_.WriteTo(p1, _repeated_PlayerTeamBattleFormations_codec);
+		FightCmdList_.WriteTo(p1, _repeated_FightCmdList_codec);
 		if (WinTeamType != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(WinTeamType);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(WinTeamType);
 		}
 		if (Star != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Star);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Star);
 		}
-		AchievementIds_.WriteTo(_1, _repeated_AchievementIds_codec);
-		TreasureBoxIds_.WriteTo(_1, _repeated_TreasureBoxIds_codec);
-		KillEnemys_.WriteTo(_1, _repeated_KillEnemys_codec);
+		AchievementIds_.WriteTo(p1, _repeated_AchievementIds_codec);
+		TreasureBoxIds_.WriteTo(p1, _repeated_TreasureBoxIds_codec);
+		KillEnemys_.WriteTo(p1, _repeated_KillEnemys_codec);
 		if (IsGiveUp)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteBool(IsGiveUp);
+			p1.WriteRawTag(88);
+			p1.WriteBool(IsGiveUp);
 		}
 		if (BattleState != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(BattleState);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(BattleState);
 		}
 		if (Sign != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(Sign);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(Sign);
 		}
-		ControlTypes_.WriteTo(_1, _repeated_ControlTypes_codec);
-		AttackBattleAssist_.WriteTo(_1, _repeated_AttackBattleAssist_codec);
-		DefendBattleAssist_.WriteTo(_1, _repeated_DefendBattleAssist_codec);
+		ControlTypes_.WriteTo(p1, _repeated_ControlTypes_codec);
+		AttackBattleAssist_.WriteTo(p1, _repeated_AttackBattleAssist_codec);
+		DefendBattleAssist_.WriteTo(p1, _repeated_DefendBattleAssist_codec);
 		if (BattleCampOfGiveUp != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(BattleCampOfGiveUp);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(BattleCampOfGiveUp);
 		}
-		AttckCampParticularBufInfos_.WriteTo(_1, _repeated_AttckCampParticularBufInfos_codec);
-		DefendCampParticularBufInfos_.WriteTo(_1, _repeated_DefendCampParticularBufInfos_codec);
+		AttckCampParticularBufInfos_.WriteTo(p1, _repeated_AttckCampParticularBufInfos_codec);
+		DefendCampParticularBufInfos_.WriteTo(p1, _repeated_DefendCampParticularBufInfos_codec);
 		if (ReportInfo_ != null)
 		{
-			_1.WriteRawTag(162, 1);
-			_1.WriteMessage(ReportInfo);
+			p1.WriteRawTag(162, 1);
+			p1.WriteMessage(ReportInfo);
 		}
-		PlayerEnvInfos_.WriteTo(_1, _repeated_PlayerEnvInfos_codec);
-		EventTriggerIds_.WriteTo(_1, _repeated_EventTriggerIds_codec);
-		CtxPrarms_.WriteTo(_1, _repeated_CtxPrarms_codec);
+		PlayerEnvInfos_.WriteTo(p1, _repeated_PlayerEnvInfos_codec);
+		EventTriggerIds_.WriteTo(p1, _repeated_EventTriggerIds_codec);
+		CtxPrarms_.WriteTo(p1, _repeated_CtxPrarms_codec);
 		if (IsAllAlive)
 		{
-			_1.WriteRawTag(192, 1);
-			_1.WriteBool(IsAllAlive);
+			p1.WriteRawTag(192, 1);
+			p1.WriteBool(IsAllAlive);
 		}
 		if (ExtraInfoType != 0)
 		{
-			_1.WriteRawTag(200, 1);
-			_1.WriteInt32(ExtraInfoType);
+			p1.WriteRawTag(200, 1);
+			p1.WriteInt32(ExtraInfoType);
 		}
 		if (ExtraInfo.Length != 0)
 		{
-			_1.WriteRawTag(210, 1);
-			_1.WriteBytes(ExtraInfo);
+			p1.WriteRawTag(210, 1);
+			p1.WriteBytes(ExtraInfo);
 		}
-		ActorId2HpRemainPercent_.WriteTo(_1, _repeated_ActorId2HpRemainPercent_codec);
-		CharId2HpRemainPercent_.WriteTo(_1, _repeated_CharId2HpRemainPercent_codec);
+		ActorId2HpRemainPercent_.WriteTo(p1, _repeated_ActorId2HpRemainPercent_codec);
+		CharId2HpRemainPercent_.WriteTo(p1, _repeated_CharId2HpRemainPercent_codec);
 		if (PlayerControlNPCByGM)
 		{
-			_1.WriteRawTag(232, 1);
-			_1.WriteBool(PlayerControlNPCByGM);
+			p1.WriteRawTag(232, 1);
+			p1.WriteBool(PlayerControlNPCByGM);
 		}
-		ActorId2HpRemainValue_.WriteTo(_1, _repeated_ActorId2HpRemainValue_codec);
-		CharId2HpRemainValue_.WriteTo(_1, _repeated_CharId2HpRemainValue_codec);
+		ActorId2HpRemainValue_.WriteTo(p1, _repeated_ActorId2HpRemainValue_codec);
+		CharId2HpRemainValue_.WriteTo(p1, _repeated_CharId2HpRemainValue_codec);
 		if (BattleType != 0)
 		{
-			_1.WriteRawTag(128, 2);
-			_1.WriteInt32(BattleType);
+			p1.WriteRawTag(128, 2);
+			p1.WriteInt32(BattleType);
 		}
 		if (BattleTurnCount != 0)
 		{
-			_1.WriteRawTag(136, 2);
-			_1.WriteInt32(BattleTurnCount);
+			p1.WriteRawTag(136, 2);
+			p1.WriteInt32(BattleTurnCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -947,221 +947,221 @@ public sealed class ProBattleRecord : IMessage<ProBattleRecord>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBattleRecord _1)
+	public void MergeFrom(ProBattleRecord p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		if (_1.RandomSeed != 0)
+		if (p1.RandomSeed != 0)
 		{
-			RandomSeed = _1.RandomSeed;
+			RandomSeed = p1.RandomSeed;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		PlayerTeamBattleFormations_.Add(_1.PlayerTeamBattleFormations_);
-		FightCmdList_.Add(_1.FightCmdList_);
-		if (_1.WinTeamType != 0)
+		PlayerTeamBattleFormations_.Add(p1.PlayerTeamBattleFormations_);
+		FightCmdList_.Add(p1.FightCmdList_);
+		if (p1.WinTeamType != 0)
 		{
-			WinTeamType = _1.WinTeamType;
+			WinTeamType = p1.WinTeamType;
 		}
-		if (_1.Star != 0)
+		if (p1.Star != 0)
 		{
-			Star = _1.Star;
+			Star = p1.Star;
 		}
-		AchievementIds_.Add(_1.AchievementIds_);
-		TreasureBoxIds_.Add(_1.TreasureBoxIds_);
-		KillEnemys_.Add(_1.KillEnemys_);
-		if (_1.IsGiveUp)
+		AchievementIds_.Add(p1.AchievementIds_);
+		TreasureBoxIds_.Add(p1.TreasureBoxIds_);
+		KillEnemys_.Add(p1.KillEnemys_);
+		if (p1.IsGiveUp)
 		{
-			IsGiveUp = _1.IsGiveUp;
+			IsGiveUp = p1.IsGiveUp;
 		}
-		if (_1.BattleState != 0)
+		if (p1.BattleState != 0)
 		{
-			BattleState = _1.BattleState;
+			BattleState = p1.BattleState;
 		}
-		if (_1.Sign != 0)
+		if (p1.Sign != 0)
 		{
-			Sign = _1.Sign;
+			Sign = p1.Sign;
 		}
-		ControlTypes_.Add(_1.ControlTypes_);
-		AttackBattleAssist_.Add(_1.AttackBattleAssist_);
-		DefendBattleAssist_.Add(_1.DefendBattleAssist_);
-		if (_1.BattleCampOfGiveUp != 0)
+		ControlTypes_.Add(p1.ControlTypes_);
+		AttackBattleAssist_.Add(p1.AttackBattleAssist_);
+		DefendBattleAssist_.Add(p1.DefendBattleAssist_);
+		if (p1.BattleCampOfGiveUp != 0)
 		{
-			BattleCampOfGiveUp = _1.BattleCampOfGiveUp;
+			BattleCampOfGiveUp = p1.BattleCampOfGiveUp;
 		}
-		AttckCampParticularBufInfos_.Add(_1.AttckCampParticularBufInfos_);
-		DefendCampParticularBufInfos_.Add(_1.DefendCampParticularBufInfos_);
-		if (_1.ReportInfo_ != null)
+		AttckCampParticularBufInfos_.Add(p1.AttckCampParticularBufInfos_);
+		DefendCampParticularBufInfos_.Add(p1.DefendCampParticularBufInfos_);
+		if (p1.ReportInfo_ != null)
 		{
 			if (ReportInfo_ == null)
 			{
 				ReportInfo_ = new ProArenaBattleReportInfo();
 			}
-			ReportInfo.MergeFrom(_1.ReportInfo);
+			ReportInfo.MergeFrom(p1.ReportInfo);
 		}
-		PlayerEnvInfos_.Add(_1.PlayerEnvInfos_);
-		EventTriggerIds_.Add(_1.EventTriggerIds_);
-		CtxPrarms_.Add(_1.CtxPrarms_);
-		if (_1.IsAllAlive)
+		PlayerEnvInfos_.Add(p1.PlayerEnvInfos_);
+		EventTriggerIds_.Add(p1.EventTriggerIds_);
+		CtxPrarms_.Add(p1.CtxPrarms_);
+		if (p1.IsAllAlive)
 		{
-			IsAllAlive = _1.IsAllAlive;
+			IsAllAlive = p1.IsAllAlive;
 		}
-		if (_1.ExtraInfoType != 0)
+		if (p1.ExtraInfoType != 0)
 		{
-			ExtraInfoType = _1.ExtraInfoType;
+			ExtraInfoType = p1.ExtraInfoType;
 		}
-		if (_1.ExtraInfo.Length != 0)
+		if (p1.ExtraInfo.Length != 0)
 		{
-			ExtraInfo = _1.ExtraInfo;
+			ExtraInfo = p1.ExtraInfo;
 		}
-		ActorId2HpRemainPercent_.Add(_1.ActorId2HpRemainPercent_);
-		CharId2HpRemainPercent_.Add(_1.CharId2HpRemainPercent_);
-		if (_1.PlayerControlNPCByGM)
+		ActorId2HpRemainPercent_.Add(p1.ActorId2HpRemainPercent_);
+		CharId2HpRemainPercent_.Add(p1.CharId2HpRemainPercent_);
+		if (p1.PlayerControlNPCByGM)
 		{
-			PlayerControlNPCByGM = _1.PlayerControlNPCByGM;
+			PlayerControlNPCByGM = p1.PlayerControlNPCByGM;
 		}
-		ActorId2HpRemainValue_.Add(_1.ActorId2HpRemainValue_);
-		CharId2HpRemainValue_.Add(_1.CharId2HpRemainValue_);
-		if (_1.BattleType != 0)
+		ActorId2HpRemainValue_.Add(p1.ActorId2HpRemainValue_);
+		CharId2HpRemainValue_.Add(p1.CharId2HpRemainValue_);
+		if (p1.BattleType != 0)
 		{
-			BattleType = _1.BattleType;
+			BattleType = p1.BattleType;
 		}
-		if (_1.BattleTurnCount != 0)
+		if (p1.BattleTurnCount != 0)
 		{
-			BattleTurnCount = _1.BattleTurnCount;
+			BattleTurnCount = p1.BattleTurnCount;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 16u:
-				RandomSeed = _1.ReadInt32();
+				RandomSeed = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 34u:
-				PlayerTeamBattleFormations_.AddEntriesFrom(_1, _repeated_PlayerTeamBattleFormations_codec);
+				PlayerTeamBattleFormations_.AddEntriesFrom(p1, _repeated_PlayerTeamBattleFormations_codec);
 				break;
 			case 42u:
-				FightCmdList_.AddEntriesFrom(_1, _repeated_FightCmdList_codec);
+				FightCmdList_.AddEntriesFrom(p1, _repeated_FightCmdList_codec);
 				break;
 			case 48u:
-				WinTeamType = _1.ReadInt32();
+				WinTeamType = p1.ReadInt32();
 				break;
 			case 56u:
-				Star = _1.ReadInt32();
+				Star = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
-				AchievementIds_.AddEntriesFrom(_1, _repeated_AchievementIds_codec);
+				AchievementIds_.AddEntriesFrom(p1, _repeated_AchievementIds_codec);
 				break;
 			case 72u:
 			case 74u:
-				TreasureBoxIds_.AddEntriesFrom(_1, _repeated_TreasureBoxIds_codec);
+				TreasureBoxIds_.AddEntriesFrom(p1, _repeated_TreasureBoxIds_codec);
 				break;
 			case 80u:
 			case 82u:
-				KillEnemys_.AddEntriesFrom(_1, _repeated_KillEnemys_codec);
+				KillEnemys_.AddEntriesFrom(p1, _repeated_KillEnemys_codec);
 				break;
 			case 88u:
-				IsGiveUp = _1.ReadBool();
+				IsGiveUp = p1.ReadBool();
 				break;
 			case 96u:
-				BattleState = _1.ReadInt32();
+				BattleState = p1.ReadInt32();
 				break;
 			case 104u:
-				Sign = _1.ReadInt32();
+				Sign = p1.ReadInt32();
 				break;
 			case 112u:
 			case 114u:
-				ControlTypes_.AddEntriesFrom(_1, _repeated_ControlTypes_codec);
+				ControlTypes_.AddEntriesFrom(p1, _repeated_ControlTypes_codec);
 				break;
 			case 120u:
 			case 122u:
-				AttackBattleAssist_.AddEntriesFrom(_1, _repeated_AttackBattleAssist_codec);
+				AttackBattleAssist_.AddEntriesFrom(p1, _repeated_AttackBattleAssist_codec);
 				break;
 			case 128u:
 			case 130u:
-				DefendBattleAssist_.AddEntriesFrom(_1, _repeated_DefendBattleAssist_codec);
+				DefendBattleAssist_.AddEntriesFrom(p1, _repeated_DefendBattleAssist_codec);
 				break;
 			case 136u:
-				BattleCampOfGiveUp = _1.ReadInt32();
+				BattleCampOfGiveUp = p1.ReadInt32();
 				break;
 			case 146u:
-				AttckCampParticularBufInfos_.AddEntriesFrom(_1, _repeated_AttckCampParticularBufInfos_codec);
+				AttckCampParticularBufInfos_.AddEntriesFrom(p1, _repeated_AttckCampParticularBufInfos_codec);
 				break;
 			case 154u:
-				DefendCampParticularBufInfos_.AddEntriesFrom(_1, _repeated_DefendCampParticularBufInfos_codec);
+				DefendCampParticularBufInfos_.AddEntriesFrom(p1, _repeated_DefendCampParticularBufInfos_codec);
 				break;
 			case 162u:
 				if (ReportInfo_ == null)
 				{
 					ReportInfo_ = new ProArenaBattleReportInfo();
 				}
-				_1.ReadMessage(ReportInfo_);
+				p1.ReadMessage(ReportInfo_);
 				break;
 			case 170u:
-				PlayerEnvInfos_.AddEntriesFrom(_1, _repeated_PlayerEnvInfos_codec);
+				PlayerEnvInfos_.AddEntriesFrom(p1, _repeated_PlayerEnvInfos_codec);
 				break;
 			case 176u:
 			case 178u:
-				EventTriggerIds_.AddEntriesFrom(_1, _repeated_EventTriggerIds_codec);
+				EventTriggerIds_.AddEntriesFrom(p1, _repeated_EventTriggerIds_codec);
 				break;
 			case 184u:
 			case 186u:
-				CtxPrarms_.AddEntriesFrom(_1, _repeated_CtxPrarms_codec);
+				CtxPrarms_.AddEntriesFrom(p1, _repeated_CtxPrarms_codec);
 				break;
 			case 192u:
-				IsAllAlive = _1.ReadBool();
+				IsAllAlive = p1.ReadBool();
 				break;
 			case 200u:
-				ExtraInfoType = _1.ReadInt32();
+				ExtraInfoType = p1.ReadInt32();
 				break;
 			case 210u:
-				ExtraInfo = _1.ReadBytes();
+				ExtraInfo = p1.ReadBytes();
 				break;
 			case 218u:
-				ActorId2HpRemainPercent_.AddEntriesFrom(_1, _repeated_ActorId2HpRemainPercent_codec);
+				ActorId2HpRemainPercent_.AddEntriesFrom(p1, _repeated_ActorId2HpRemainPercent_codec);
 				break;
 			case 226u:
-				CharId2HpRemainPercent_.AddEntriesFrom(_1, _repeated_CharId2HpRemainPercent_codec);
+				CharId2HpRemainPercent_.AddEntriesFrom(p1, _repeated_CharId2HpRemainPercent_codec);
 				break;
 			case 232u:
-				PlayerControlNPCByGM = _1.ReadBool();
+				PlayerControlNPCByGM = p1.ReadBool();
 				break;
 			case 242u:
-				ActorId2HpRemainValue_.AddEntriesFrom(_1, _repeated_ActorId2HpRemainValue_codec);
+				ActorId2HpRemainValue_.AddEntriesFrom(p1, _repeated_ActorId2HpRemainValue_codec);
 				break;
 			case 250u:
-				CharId2HpRemainValue_.AddEntriesFrom(_1, _repeated_CharId2HpRemainValue_codec);
+				CharId2HpRemainValue_.AddEntriesFrom(p1, _repeated_CharId2HpRemainValue_codec);
 				break;
 			case 256u:
-				BattleType = _1.ReadInt32();
+				BattleType = p1.ReadInt32();
 				break;
 			case 264u:
-				BattleTurnCount = _1.ReadInt32();
+				BattleTurnCount = p1.ReadInt32();
 				break;
 			}
 		}

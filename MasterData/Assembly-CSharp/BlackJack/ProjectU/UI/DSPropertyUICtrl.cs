@@ -37,30 +37,30 @@ public class DSPropertyUICtrl : UIControllerBase
 		m_props.Add(GameObjectUtility.AddControllerToGameObject<DSPropertyItemUICtrl>(m_activateprop1));
 		m_props.Add(GameObjectUtility.AddControllerToGameObject<DSPropertyItemUICtrl>(m_activateprop2));
 		m_props.Add(GameObjectUtility.AddControllerToGameObject<DSPropertyItemUICtrl>(m_activateprop3));
-		stringUnActivated = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NoActive);
+		stringUnActivated = ConfigDataUtils._0024thb(StringTableId.StringTableId_NoActive);
 	}
 
-	public void ShowProperty(ConfigDataCharacterStargazingLevelInfo _1, bool _1 = false)
+	public void ShowProperty(ConfigDataCharacterStargazingLevelInfo p1, bool p2 = false)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			SetPropActive(false);
+			SetPropActive(p1: false);
 			return;
 		}
-		SetPropActive(true);
-		string[] array = ConfigDataUtils._0024MGb(_1.Descript2StrKey).Split('/');
-		if (!_1)
+		SetPropActive(p1: true);
+		string[] array = ConfigDataUtils._0024Shb(p1.Descript2StrKey).Split('/');
+		if (!p2)
 		{
 			for (int i = 0; i < m_props.Count; i++)
 			{
 				if (i >= array.Length)
 				{
-					m_props.get_Item(i).SetActiveSafely(_1: false);
+					m_props.get_Item(i).SetActiveSafely(p2: false);
 					continue;
 				}
-				m_props.get_Item(i).SetActiveSafely(_1: true);
-				ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1.Properties.get_Item(i).Id);
-				m_props.get_Item(i).ShowProperty(configDataPropertiesInfo, _1.Properties.get_Item(i).Value, (i < array.Length) ? array[i] : null);
+				m_props.get_Item(i).SetActiveSafely(p2: true);
+				ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1.Properties.get_Item(i).Id);
+				m_props.get_Item(i).ShowProperty(configDataPropertiesInfo, p1.Properties.get_Item(i).Value, (i < array.Length) ? array[i] : null);
 			}
 			return;
 		}
@@ -68,30 +68,30 @@ public class DSPropertyUICtrl : UIControllerBase
 		{
 			if (j >= array.Length)
 			{
-				m_props.get_Item(j).SetActiveSafely(_1: false);
+				m_props.get_Item(j).SetActiveSafely(p2: false);
 				continue;
 			}
-			m_props.get_Item(j).SetActiveSafely(_1: true);
+			m_props.get_Item(j).SetActiveSafely(p2: true);
 			m_props.get_Item(j).m_propname.SetTextSafely(array[j]);
-			m_props.get_Item(j).m_propvalue.SetActiveSafely(_1: false);
+			m_props.get_Item(j).m_propvalue.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void SetPropActive(bool _1, int _1 = 0)
+	public void SetPropActive(bool p1, int p2 = 0)
 	{
-		m_activate.SetActiveSafely(!_1);
-		m_activateprop1.SetActiveSafely(_1);
-		m_activateprop2.SetActiveSafely(_1);
-		m_activateprop3.SetActiveSafely(_1);
-		if (!_1)
+		m_activate.SetActiveSafely(!p1);
+		m_activateprop1.SetActiveSafely(p1);
+		m_activateprop2.SetActiveSafely(p1);
+		m_activateprop3.SetActiveSafely(p1);
+		if (!p1)
 		{
-			if (_1 == 0)
+			if (p2 == 0)
 			{
 				m_txtActivateTip.text = stringUnActivated;
 			}
 			else
 			{
-				m_txtActivateTip.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnLockFetter), _1);
+				m_txtActivateTip.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnLockFetter), p2);
 			}
 		}
 	}

@@ -23,10 +23,10 @@ public class BotGameSeasonInfoNetTask : NetWorkTaskBase<BotGameSeasonInfoNetTask
 		m_playerContext.EventOnBotGameGetSeasonAck -= OnAck;
 	}
 
-	private void OnAck(int _1, BotGameSeasonRedisInfo _1)
+	private void OnAck(int p1, BotGameSeasonRedisInfo p2)
 	{
-		Result = _1;
-		SeasonInfo = _1;
+		Result = p1;
+		SeasonInfo = p2;
 		OnTransactionComplete();
 	}
 }

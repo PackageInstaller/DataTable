@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufDivideMapAuraFixedDir : ActorBufDivideMapAura
 {
-	public ActorBufDivideMapAuraFixedDir(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufDivideMapAuraFixedDir(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024slC()
+	protected override void _0024PmC()
 	{
-		int num = _0024xo();
-		m_fixedDir = new Grid2D(num);
+		int p = _0024xo();
+		m_fixedDir = new Grid2D(p);
 	}
 
 	protected int _0024xo()

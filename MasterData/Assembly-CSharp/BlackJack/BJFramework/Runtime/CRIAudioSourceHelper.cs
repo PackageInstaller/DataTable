@@ -68,7 +68,7 @@ public class CRIAudioSourceHelper : MonoBehaviour
 	{
 	}
 
-	public void PlaySoundByName(string _1, PlaySoundOption _1, bool _1)
+	public void PlaySoundByName(string p1, PlaySoundOption p2, bool p3)
 	{
 	}
 
@@ -76,11 +76,11 @@ public class CRIAudioSourceHelper : MonoBehaviour
 	{
 	}
 
-	public void Stop(string _1)
+	public void Stop(string p1)
 	{
 	}
 
-	public void SetSoundParameter(string _1, float _1)
+	public void SetSoundParameter(string p1, float p2)
 	{
 	}
 

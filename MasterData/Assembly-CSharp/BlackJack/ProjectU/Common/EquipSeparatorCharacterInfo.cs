@@ -7,43 +7,43 @@ namespace BlackJack.ProjectU.Common;
 public class EquipSeparatorCharacterInfo
 {
 	[CompilerGenerated]
-	private int _0024BEA;
+	private int _0024TEA;
 
 	[CompilerGenerated]
-	private List<int> _0024cEA;
+	private List<int> _0024uEA;
 
 	[CompilerGenerated]
-	private List<int> _0024CEA;
+	private List<int> _0024UEA;
 
 	[CompilerGenerated]
-	private Dictionary<CharacterEquipType, long> _0024dEA;
+	private Dictionary<CharacterEquipType, long> _0024vEA;
 
 	[CompilerGenerated]
-	private long[] _0024DEA;
+	private long[] _0024VEA;
 
 	[CompilerGenerated]
-	private int _0024eEA;
+	private int _0024wEA;
 
 	[CompilerGenerated]
-	private int _0024EEA;
+	private int _0024WEA;
 
 	[CompilerGenerated]
-	private int _0024fEA;
+	private int _0024xEA;
 
 	[CompilerGenerated]
-	private CharacterGodDemonRefInfo _0024FEA;
+	private CharacterGodDemonRefInfo _0024XEA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024BEA;
+			return _0024TEA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024BEA = value;
+			_0024TEA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cEA;
+			return _0024uEA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024cEA = value;
+			_0024uEA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CEA;
+			return _0024UEA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024CEA = value;
+			_0024UEA = value;
 		}
 	}
 
@@ -80,12 +80,12 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dEA;
+			return _0024vEA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024dEA = value;
+			_0024vEA = value;
 		}
 	}
 
@@ -94,12 +94,12 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DEA;
+			return _0024VEA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024DEA = value;
+			_0024VEA = value;
 		}
 	}
 
@@ -108,12 +108,12 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024eEA;
+			return _0024wEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eEA = value;
+			_0024wEA = value;
 		}
 	}
 
@@ -122,12 +122,12 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EEA;
+			return _0024WEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EEA = value;
+			_0024WEA = value;
 		}
 	}
 
@@ -136,12 +136,12 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fEA;
+			return _0024xEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fEA = value;
+			_0024xEA = value;
 		}
 	}
 
@@ -150,18 +150,18 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FEA;
+			return _0024XEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FEA = value;
+			_0024XEA = value;
 		}
 	}
 
-	public EquipSeparatorCharacterInfo(int _1)
+	public EquipSeparatorCharacterInfo(int p1)
 	{
-		CharId = _1;
+		CharId = p1;
 		ActiveSkillIds = new List<int>();
 		PassiveSkillIds = new List<int>();
 		EquipInfos = new Dictionary<CharacterEquipType, long>(EqualityComparer.m_characterEquipTypeComparer);
@@ -172,7 +172,7 @@ public class EquipSeparatorCharacterInfo
 		GodDemonInfo = new CharacterGodDemonRefInfo();
 	}
 
-	public EquipSeparatorCharacterInfo _0024WGb()
+	public EquipSeparatorCharacterInfo _0024CHb()
 	{
 		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = new EquipSeparatorCharacterInfo(CharId);
 		equipSeparatorCharacterInfo.ActiveSkillIds.AddRange(ActiveSkillIds);
@@ -187,12 +187,12 @@ public class EquipSeparatorCharacterInfo
 		equipSeparatorCharacterInfo.BigStarStepId = BigStarStepId;
 		if (GodDemonInfo != null)
 		{
-			equipSeparatorCharacterInfo.GodDemonInfo = GodDemonInfo._0024cGb();
+			equipSeparatorCharacterInfo.GodDemonInfo = GodDemonInfo._0024ihb();
 		}
 		return equipSeparatorCharacterInfo;
 	}
 
-	public void _0024xGb()
+	public void _0024dHb()
 	{
 		EquipInfos.Clear();
 		for (int i = 0; i < SoulInstanceIds.Length; i++)
@@ -204,12 +204,12 @@ public class EquipSeparatorCharacterInfo
 		GodDemonInfo = new CharacterGodDemonRefInfo();
 	}
 
-	public int _0024XGb()
+	public int _0024DHb()
 	{
 		return ActiveSkillIds.Count + PassiveSkillIds.Count;
 	}
 
-	public bool _0024yGb()
+	public bool _0024eHb()
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(CharId);
 		if (configDataCharacterInfo == null)
@@ -223,7 +223,7 @@ public class EquipSeparatorCharacterInfo
 		return true;
 	}
 
-	public IEnumerable<int> _0024YGb()
+	public IEnumerable<int> _0024EHb()
 	{
 		if (GodDemonInfo == null)
 		{
@@ -235,7 +235,7 @@ public class EquipSeparatorCharacterInfo
 		{
 			list2.Clear();
 			list2.AddRange(GodDemonInfo.GodDemonAttackLinks.Values);
-			list2.Sort((CharacterGodDemonSlotInfo characterGodDemonSlotInfo, CharacterGodDemonSlotInfo characterGodDemonSlotInfo2) => characterGodDemonSlotInfo.DisplayOrder - characterGodDemonSlotInfo2.DisplayOrder);
+			list2.Sort((CharacterGodDemonSlotInfo p1, CharacterGodDemonSlotInfo p2) => p1.DisplayOrder - p2.DisplayOrder);
 			foreach (CharacterGodDemonSlotInfo item in list2)
 			{
 				if (item.JoinCharId > 0)
@@ -248,7 +248,7 @@ public class EquipSeparatorCharacterInfo
 		{
 			list2.Clear();
 			list2.AddRange(GodDemonInfo.GodDemonDefendLinks.Values);
-			list2.Sort((CharacterGodDemonSlotInfo characterGodDemonSlotInfo, CharacterGodDemonSlotInfo characterGodDemonSlotInfo2) => characterGodDemonSlotInfo.DisplayOrder - characterGodDemonSlotInfo2.DisplayOrder);
+			list2.Sort((CharacterGodDemonSlotInfo p1, CharacterGodDemonSlotInfo p2) => p1.DisplayOrder - p2.DisplayOrder);
 			foreach (CharacterGodDemonSlotInfo item2 in list2)
 			{
 				if (item2.JoinCharId > 0)
@@ -263,10 +263,10 @@ public class EquipSeparatorCharacterInfo
 		}
 	}
 
-	public bool _0024zGb(int _1, out bool _1, out CharacterGodDemonSlotInfo _1)
+	public bool _0024fHb(int p1, out bool p2, out CharacterGodDemonSlotInfo p3)
 	{
-		_1 = false;
-		_1 = null;
+		p2 = false;
+		p3 = null;
 		if (GodDemonInfo == null)
 		{
 			return false;
@@ -275,10 +275,10 @@ public class EquipSeparatorCharacterInfo
 		{
 			foreach (CharacterGodDemonSlotInfo value in GodDemonInfo.GodDemonAttackLinks.Values)
 			{
-				if (value.JoinCharId == _1)
+				if (value.JoinCharId == p1)
 				{
-					_1 = true;
-					_1 = value._0024dGb();
+					p2 = true;
+					p3 = value._0024jhb();
 					return true;
 				}
 			}
@@ -287,10 +287,10 @@ public class EquipSeparatorCharacterInfo
 		{
 			foreach (CharacterGodDemonSlotInfo value2 in GodDemonInfo.GodDemonDefendLinks.Values)
 			{
-				if (value2.JoinCharId == _1)
+				if (value2.JoinCharId == p1)
 				{
-					_1 = false;
-					_1 = value2._0024dGb();
+					p2 = false;
+					p3 = value2._0024jhb();
 					return true;
 				}
 			}

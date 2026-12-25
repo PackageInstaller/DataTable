@@ -9,7 +9,7 @@ using BlackJack.ProjectU.SDK;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ShareUITask(string _1) : UITask(_1)
+public sealed class ShareUITask(string p1) : UITask(p1)
 {
 	public const int UnValidType = -1;
 
@@ -66,16 +66,16 @@ public sealed class ShareUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ShareUITask StartTask(Action _1, Action _1, Action _1, Action _1, Action<int> _1, List<ConfigDataCharacterInfo> _1 = null)
+	public static ShareUITask StartTask(Action p1, Action p2, Action p3, Action p4, Action<int> p5, List<ConfigDataCharacterInfo> p6 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ShareUITask).Name);
-		uIIntentCustom.SetParam("ActionStart", _1);
-		uIIntentCustom.SetParam("ActionEnd", _1);
-		uIIntentCustom.SetParam("ActionEnterShare", _1);
-		uIIntentCustom.SetParam("ActionBeforeShare", _1);
-		uIIntentCustom.SetParam("ActionCloseShare", _1);
-		uIIntentCustom.SetParam("CardHeros", _1);
-		if (_1 != null)
+		uIIntentCustom.SetParam("ActionStart", p1);
+		uIIntentCustom.SetParam("ActionEnd", p2);
+		uIIntentCustom.SetParam("ActionEnterShare", p3);
+		uIIntentCustom.SetParam("ActionBeforeShare", p4);
+		uIIntentCustom.SetParam("ActionCloseShare", p5);
+		uIIntentCustom.SetParam("CardHeros", p6);
+		if (p6 != null)
 		{
 			uIIntentCustom.SetParam("ShareType", 0);
 		}
@@ -86,16 +86,16 @@ public sealed class ShareUITask(string _1) : UITask(_1)
 		return UIManager.Instance.StartUITask(uIIntentCustom) as ShareUITask;
 	}
 
-	public static ShareUITask StartSingleCardTask(Action _1, Action _1, Action _1, Action _1, Action<int> _1, ConfigDataCharacterInfo _1)
+	public static ShareUITask StartSingleCardTask(Action p1, Action p2, Action p3, Action p4, Action<int> p5, ConfigDataCharacterInfo p6)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ShareUITask).Name);
-		uIIntentCustom.SetParam("ActionStart", _1);
-		uIIntentCustom.SetParam("ActionEnd", _1);
-		uIIntentCustom.SetParam("ActionEnterShare", _1);
-		uIIntentCustom.SetParam("ActionBeforeShare", _1);
-		uIIntentCustom.SetParam("ActionCloseShare", _1);
-		uIIntentCustom.SetParam("CardHero", _1);
-		if (_1 != null)
+		uIIntentCustom.SetParam("ActionStart", p1);
+		uIIntentCustom.SetParam("ActionEnd", p2);
+		uIIntentCustom.SetParam("ActionEnterShare", p3);
+		uIIntentCustom.SetParam("ActionBeforeShare", p4);
+		uIIntentCustom.SetParam("ActionCloseShare", p5);
+		uIIntentCustom.SetParam("CardHero", p6);
+		if (p6 != null)
 		{
 			uIIntentCustom.SetParam("ShareType", 2);
 		}
@@ -106,16 +106,16 @@ public sealed class ShareUITask(string _1) : UITask(_1)
 		return UIManager.Instance.StartUITask(uIIntentCustom) as ShareUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitFromIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitFromIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -178,23 +178,23 @@ public sealed class ShareUITask(string _1) : UITask(_1)
 			m_mainCtrl = m_uiCtrlArray[0] as ShareChooseUICtrl;
 		}
 		m_mainCtrl.SetButtonClickListener("m_btnBack", OnClose);
-		m_mainCtrl.SetButtonClickListener("m_btnShareWb", delegate
+		m_mainCtrl.SetButtonClickListener("m_btnShareWb", (UIControllerBase p1) =>
 		{
 			OnShare(SDKHelper.SharePlatform.WeiBo);
 		});
-		m_mainCtrl.SetButtonClickListener("m_btnShareWC", delegate
+		m_mainCtrl.SetButtonClickListener("m_btnShareWC", (UIControllerBase p1) =>
 		{
 			OnShare(SDKHelper.SharePlatform.WeChat);
 		});
-		m_mainCtrl.SetButtonClickListener("m_btnShareFriend", delegate
+		m_mainCtrl.SetButtonClickListener("m_btnShareFriend", (UIControllerBase p1) =>
 		{
 			OnShare(SDKHelper.SharePlatform.WeChatFriend);
 		});
-		m_mainCtrl.SetButtonClickListener("m_btnShareQQ", delegate
+		m_mainCtrl.SetButtonClickListener("m_btnShareQQ", (UIControllerBase p1) =>
 		{
 			OnShare(SDKHelper.SharePlatform.QQ);
 		});
-		m_mainCtrl.SetButtonClickListener("m_btnShareQQSpace", delegate
+		m_mainCtrl.SetButtonClickListener("m_btnShareQQSpace", (UIControllerBase p1) =>
 		{
 			OnShare(SDKHelper.SharePlatform.QQFriend);
 		});
@@ -216,12 +216,12 @@ public sealed class ShareUITask(string _1) : UITask(_1)
 			OnEnterShare();
 		}
 		int sharetype = -1;
-		if (uIIntentCustom.TryGetParam("ShareType", out var ))
+		if (uIIntentCustom.TryGetParam("ShareType", out var p))
 		{
-			sharetype = (int);
+			sharetype = (int)p;
 		}
 		m_mainCtrl.m_bAutoSaveMode = true;
-		PlayUIProcessSafe(m_mainCtrl.CreateShowUIProcess(), delegate
+		PlayUIProcessSafe(m_mainCtrl.CreateShowUIProcess(), (UIProcess uIProcess, bool flag) =>
 		{
 			if (sharetype == 0)
 			{
@@ -238,17 +238,17 @@ public sealed class ShareUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void PlayUIProcessSafe(UIProcess _1, Action<UIProcess, bool> _1 = null)
+	private void PlayUIProcessSafe(UIProcess p1, Action<UIProcess, bool> p2 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlayUIProcess(_1, _1: true, _1);
+			PlayUIProcess(p1, p2: true, p2);
 		}
 	}
 
-	private void OnClose(UIControllerBase _1)
+	private void OnClose(UIControllerBase p1)
 	{
-		PlayUIProcessSafe(m_mainCtrl.CreateHideUIProcess(), delegate
+		PlayUIProcessSafe(m_mainCtrl.CreateHideUIProcess(), (UIProcess uIProcess, bool flag) =>
 		{
 			if (OnCloseShare != null)
 			{
@@ -258,18 +258,18 @@ public sealed class ShareUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnShare(SDKHelper.SharePlatform _1)
+	private void OnShare(SDKHelper.SharePlatform p1)
 	{
 		if (OnBeforeShare != null)
 		{
 			OnBeforeShare();
 		}
-		Singleton<SDKProxy>.Instance.Share((int)_1, 0, 0, 0uL);
+		Singleton<SDKProxy>.Instance.Share((int)p1, 0, 0, 0uL);
 	}
 
-	private void OnShareRes(bool _1)
+	private void OnShareRes(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			ShareRes = 0;
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ShareSucceed);
@@ -287,32 +287,32 @@ public sealed class ShareUITask(string _1) : UITask(_1)
 		TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ShareCancel);
 	}
 
-	private void OnSaveImageRet(bool _1)
+	private void OnSaveImageRet(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SaveFailed);
 		}
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
-			uIIntentCustom.TryGetParam("ActionStart", out var _2);
-			OnCaptureFrameStart = (Action)_2;
-			uIIntentCustom.TryGetParam("ActionEnd", out _2);
-			OnCaptureFrameEnd = (Action)_2;
-			uIIntentCustom.TryGetParam("ActionEnterShare", out _2);
-			OnEnterShare = (Action)_2;
-			uIIntentCustom.TryGetParam("ActionBeforeShare", out _2);
-			OnBeforeShare = (Action)_2;
-			uIIntentCustom.TryGetParam("ActionCloseShare", out _2);
-			OnCloseShare = (Action<int>)_2;
-			uIIntentCustom.TryGetParam("CardHeros", out _2);
-			HeroList = (List<ConfigDataCharacterInfo>)_2;
-			uIIntentCustom.TryGetParam("CardHero", out _2);
-			HeroCfg = (ConfigDataCharacterInfo)_2;
+			uIIntentCustom.TryGetParam("ActionStart", out var p2);
+			OnCaptureFrameStart = (Action)p2;
+			uIIntentCustom.TryGetParam("ActionEnd", out p2);
+			OnCaptureFrameEnd = (Action)p2;
+			uIIntentCustom.TryGetParam("ActionEnterShare", out p2);
+			OnEnterShare = (Action)p2;
+			uIIntentCustom.TryGetParam("ActionBeforeShare", out p2);
+			OnBeforeShare = (Action)p2;
+			uIIntentCustom.TryGetParam("ActionCloseShare", out p2);
+			OnCloseShare = (Action<int>)p2;
+			uIIntentCustom.TryGetParam("CardHeros", out p2);
+			HeroList = (List<ConfigDataCharacterInfo>)p2;
+			uIIntentCustom.TryGetParam("CardHero", out p2);
+			HeroCfg = (ConfigDataCharacterInfo)p2;
 		}
 	}
 

@@ -97,15 +97,15 @@ public sealed class ConfigDataStarCrystalReforgeInfo : IMessage<ConfigDataStarCr
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataStarCrystalReforgeInfo(ConfigDataStarCrystalReforgeInfo _1)
+	public ConfigDataStarCrystalReforgeInfo(ConfigDataStarCrystalReforgeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ReforgeInfos_ = _1.ReforgeInfos_.Clone();
-		ConsumeItemID_ = _1.ConsumeItemID_;
-		ConsumeItemNum_ = _1.ConsumeItemNum_;
-		SupportLevels_ = _1.SupportLevels_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ReforgeInfos_ = p1.ReforgeInfos_.Clone();
+		ConsumeItemID_ = p1.ConsumeItemID_;
+		ConsumeItemNum_ = p1.ConsumeItemNum_;
+		SupportLevels_ = p1.SupportLevels_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ConfigDataStarCrystalReforgeInfo : IMessage<ConfigDataStarCr
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataStarCrystalReforgeInfo);
+		return Equals(p1 as ConfigDataStarCrystalReforgeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataStarCrystalReforgeInfo _1)
+	public bool Equals(ConfigDataStarCrystalReforgeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ReforgeInfos_.Equals(_1.ReforgeInfos_))
+		if (!ReforgeInfos_.Equals(p1.ReforgeInfos_))
 		{
 			return false;
 		}
-		if (ConsumeItemID != _1.ConsumeItemID)
+		if (ConsumeItemID != p1.ConsumeItemID)
 		{
 			return false;
 		}
-		if (ConsumeItemNum != _1.ConsumeItemNum)
+		if (ConsumeItemNum != p1.ConsumeItemNum)
 		{
 			return false;
 		}
-		if (!SupportLevels_.Equals(_1.SupportLevels_))
+		if (!SupportLevels_.Equals(p1.SupportLevels_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ConfigDataStarCrystalReforgeInfo : IMessage<ConfigDataStarCr
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ReforgeInfos_.WriteTo(_1, _repeated_ReforgeInfos_codec);
+		ReforgeInfos_.WriteTo(p1, _repeated_ReforgeInfos_codec);
 		if (ConsumeItemID != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ConsumeItemID);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ConsumeItemID);
 		}
 		if (ConsumeItemNum != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ConsumeItemNum);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ConsumeItemNum);
 		}
-		SupportLevels_.WriteTo(_1, _repeated_SupportLevels_codec);
+		SupportLevels_.WriteTo(p1, _repeated_SupportLevels_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,20 +237,20 @@ public sealed class ConfigDataStarCrystalReforgeInfo : IMessage<ConfigDataStarCr
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataStarCrystalReforgeInfo _1)
+	public void MergeFrom(ConfigDataStarCrystalReforgeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ReforgeInfos_ == CommonFields.DefaultStarCrystalReforgeLinkInfos)
 		{
 			ReforgeInfos_ = CommonFields.TempStarCrystalReforgeLinkInfos;
-			ReforgeInfos_.Add(_1.ReforgeInfos_);
+			ReforgeInfos_.Add(p1.ReforgeInfos_);
 			if (ReforgeInfos_.Count != 0)
 			{
 				CommonFields.TempStarCrystalReforgeLinkInfos = new RepeatedField<StarCrystalReforgeLinkInfo>();
@@ -262,20 +262,20 @@ public sealed class ConfigDataStarCrystalReforgeInfo : IMessage<ConfigDataStarCr
 		}
 		else
 		{
-			ReforgeInfos_.Add(_1.ReforgeInfos_);
+			ReforgeInfos_.Add(p1.ReforgeInfos_);
 		}
-		if (_1.ConsumeItemID != 0)
+		if (p1.ConsumeItemID != 0)
 		{
-			ConsumeItemID = _1.ConsumeItemID;
+			ConsumeItemID = p1.ConsumeItemID;
 		}
-		if (_1.ConsumeItemNum != 0)
+		if (p1.ConsumeItemNum != 0)
 		{
-			ConsumeItemNum = _1.ConsumeItemNum;
+			ConsumeItemNum = p1.ConsumeItemNum;
 		}
 		if (SupportLevels_ == CommonFields.DefaultInts)
 		{
 			SupportLevels_ = CommonFields.TempInts;
-			SupportLevels_.Add(_1.SupportLevels_);
+			SupportLevels_.Add(p1.SupportLevels_);
 			if (SupportLevels_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -287,30 +287,30 @@ public sealed class ConfigDataStarCrystalReforgeInfo : IMessage<ConfigDataStarCr
 		}
 		else
 		{
-			SupportLevels_.Add(_1.SupportLevels_);
+			SupportLevels_.Add(p1.SupportLevels_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (ReforgeInfos_ == CommonFields.DefaultStarCrystalReforgeLinkInfos)
 				{
 					ReforgeInfos_ = CommonFields.TempStarCrystalReforgeLinkInfos;
-					ReforgeInfos_.AddEntriesFrom(_1, _repeated_ReforgeInfos_codec);
+					ReforgeInfos_.AddEntriesFrom(p1, _repeated_ReforgeInfos_codec);
 					if (ReforgeInfos_.Count != 0)
 					{
 						CommonFields.TempStarCrystalReforgeLinkInfos = new RepeatedField<StarCrystalReforgeLinkInfo>();
@@ -322,21 +322,21 @@ public sealed class ConfigDataStarCrystalReforgeInfo : IMessage<ConfigDataStarCr
 				}
 				else
 				{
-					ReforgeInfos_.AddEntriesFrom(_1, _repeated_ReforgeInfos_codec);
+					ReforgeInfos_.AddEntriesFrom(p1, _repeated_ReforgeInfos_codec);
 				}
 				break;
 			case 32u:
-				ConsumeItemID = _1.ReadInt32();
+				ConsumeItemID = p1.ReadInt32();
 				break;
 			case 40u:
-				ConsumeItemNum = _1.ReadInt32();
+				ConsumeItemNum = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (SupportLevels_ == CommonFields.DefaultInts)
 				{
 					SupportLevels_ = CommonFields.TempInts;
-					SupportLevels_.AddEntriesFrom(_1, _repeated_SupportLevels_codec);
+					SupportLevels_.AddEntriesFrom(p1, _repeated_SupportLevels_codec);
 					if (SupportLevels_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -348,7 +348,7 @@ public sealed class ConfigDataStarCrystalReforgeInfo : IMessage<ConfigDataStarCr
 				}
 				else
 				{
-					SupportLevels_.AddEntriesFrom(_1, _repeated_SupportLevels_codec);
+					SupportLevels_.AddEntriesFrom(p1, _repeated_SupportLevels_codec);
 				}
 				break;
 			}

@@ -26,9 +26,9 @@ public class EnchantmentFiltrateTypeItemUIController : UIControllerBase
 
 	public event Action<Type> EventOnClearButtonClick;
 
-	public void InitItem(Type _1)
+	public void InitItem(Type p1)
 	{
-		m_filtrateType = _1;
+		m_filtrateType = p1;
 		m_clearButton.OnClick.AddListener(OnClearButtonClick);
 		m_enumItemList.Clear();
 		int num = 1;
@@ -43,27 +43,27 @@ public class EnchantmentFiltrateTypeItemUIController : UIControllerBase
 			if (Enum.IsDefined(FiltrateType, num2))
 			{
 				EnchantmentFiltrateTypeEnumItemUIController enchantmentFiltrateTypeEnumItemUIController = GameObjectUtility.AddControllerToGameObject<EnchantmentFiltrateTypeEnumItemUIController>(child);
-				enchantmentFiltrateTypeEnumItemUIController.InitItem(_1, num2);
+				enchantmentFiltrateTypeEnumItemUIController.InitItem(p1, num2);
 				enchantmentFiltrateTypeEnumItemUIController.EventOnButtonClick += OnEnumButtonClick;
 				m_enumItemList.Add(enchantmentFiltrateTypeEnumItemUIController);
 			}
 			else
 			{
-				child.SetActiveSafely(_1: false);
+				child.SetActiveSafely(p2: false);
 			}
 			num++;
 		}
 	}
 
-	public void UpdateItem(EnchantmentFiltrateInfo _1, bool _1)
+	public void UpdateItem(EnchantmentFiltrateInfo p1, bool p2)
 	{
-		bool flag = EnchantmentFiltrateInfo.IsFiltrateTypeUnlock(m_filtrateType) && _1.ContainsType(m_filtrateType);
-		gameObject.SetActiveSafely(flag & _1);
-		if (!(flag & _1))
+		bool flag = EnchantmentFiltrateInfo.IsFiltrateTypeUnlock(m_filtrateType) && p1.ContainsType(m_filtrateType);
+		gameObject.SetActiveSafely(flag & p2);
+		if (!(flag & p2))
 		{
 			return;
 		}
-		List<int> value = _1.GetValue(m_filtrateType);
+		List<int> value = p1.GetValue(m_filtrateType);
 		m_clearButton.SetActiveSafely(value != null && value.Count > 0);
 		foreach (EnchantmentFiltrateTypeEnumItemUIController enumItem in m_enumItemList)
 		{
@@ -71,11 +71,11 @@ public class EnchantmentFiltrateTypeItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnEnumButtonClick(Type _1, int _1)
+	private void OnEnumButtonClick(Type p1, int p2)
 	{
 		if (EnchantmentFiltrateInfo.IsFiltrateTypeUnlock(m_filtrateType) && EventOnEnumButtonClick != null)
 		{
-			EventOnEnumButtonClick(_1, _1);
+			EventOnEnumButtonClick(p1, p2);
 		}
 	}
 

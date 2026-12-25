@@ -5,16 +5,16 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class HotSpringDataContainer : HotSpringDataContainerBase, IHotSpringDataContainer, IHotSpringDataContainerBase
 {
-	private HotSpringDataSection _0024ZFb;
+	private HotSpringDataSection _0024xgb;
 
-	public override void _0024NED(HotSpringDataSectionBase _1)
+	public override void _0024PFD(HotSpringDataSectionBase p1)
 	{
-		base._0024NED(_1);
-		_0024ZFb = _1 as HotSpringDataSection;
+		base._0024PFD(p1);
+		_0024xgb = p1 as HotSpringDataSection;
 	}
 
-	public IEnumerable<int> _0024nED()
+	public IEnumerable<int> _0024pFD()
 	{
-		return _0024ZFb.m_randomRoles;
+		return _0024xgb.m_randomRoles;
 	}
 }

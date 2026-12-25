@@ -5,15 +5,15 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IStaticActor : ICommonActorBase, ICommonActorWeapon, ICommonActorEquip, ICommonActorBasic, ICommonActorPropertiesEntry, ICommonActorSkill, ICommonActorStargazing, ICommonActorBattlePower, ICommonActorInnerPower, ICommonActorFetterGroup, ICommonActorDivineWeapon, ICommonActorStarCrystal, ICommonActorGodDemon, ICommonActorBasePropertiesEntry, ICommonActorWeaponPropertiesEntry, IStaticActorSkill, IStaticActorWeapon, IStaticActorEquip, IStaticActorBasic, IStaticActorStargazing, IStaticActorAchievement, IStaticActorCompEventDispatcher, IStaticActorEventDispatcher, IStaticActorInnerPower, IStaticActorFetterGroup, IStaticActorDivineWeapon, IStaticActorStarCrystal, IStaticActorItemUse, ICharacterSkillHelper, ICommonActorShield, IStaticActorCondition
 {
-	CharInstanceInfo _0024MLD();
+	CharInstanceInfo _0024OMD();
 
-	CharSimpleInfo _0024nLD();
+	CharSimpleInfo _0024pMD();
 
-	CharSimplestInfo _0024NLD();
+	CharSimplestInfo _0024PMD();
 
-	StaticActorSourceFromType _0024oLD();
+	StaticActorSourceFromType _0024qMD();
 
-	void _0024OLD();
+	void _0024QMD();
 
-	IStaticActor _0024pLD();
+	IStaticActor _0024rMD();
 }

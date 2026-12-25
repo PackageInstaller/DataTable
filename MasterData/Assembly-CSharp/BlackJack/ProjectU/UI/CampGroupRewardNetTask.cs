@@ -11,9 +11,9 @@ public class CampGroupRewardNetTask : NetWorkTaskBase
 
 	public List<BagItem> m_rewardItems;
 
-	public CampGroupRewardNetTask(int _1)
+	public CampGroupRewardNetTask(int p1)
 	{
-		m_campGroupId = _1;
+		m_campGroupId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,11 +34,11 @@ public class CampGroupRewardNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnReceiveCampGroupReward(int _1, int _1, List<BagItem> _1)
+	protected void OnReceiveCampGroupReward(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		m_campGroupId = _1;
-		m_rewardItems = _1;
+		Result = p1;
+		m_campGroupId = p2;
+		m_rewardItems = p3;
 		OnTransactionComplete();
 	}
 

@@ -4,51 +4,51 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufDivertBufBySelf4ActionInitiatorBase : ActorBufDivertBuf
 {
-	protected ActorBufDivertBufBySelf4ActionInitiatorBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufDivertBufBySelf4ActionInitiatorBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024lo(), _0024MlC(), _0024nlC());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024lo(), _0024kmC(), _0024KmC());
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
 		BattleActorChar battleActorChar = _0024Ko();
-		if (!m_owner._0024MFC() && battleActorChar != null && !battleActorChar._0024MFC())
+		if (!m_owner._0024iGC() && battleActorChar != null && !battleActorChar._0024iGC())
 		{
 			return _0024Jo().Count > 0;
 		}
 		return false;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024NlC());
+		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024lmC());
 		if (configDataBufCategorySetInfo == null)
 		{
-			DebugUtility._0024rdb($"UnValid BuffCategory:ID:{m_confInfo.ID} Cat:{_0024NlC()}");
+			DebugUtility._0024WDb($"UnValid BuffCategory:ID:{m_confInfo.ID} Cat:{_0024lmC()}");
 			return;
 		}
 		BattleActorChar battleActorChar = _0024Ko();
-		if (m_owner._0024MFC() || battleActorChar == null || battleActorChar._0024MFC())
+		if (m_owner._0024iGC() || battleActorChar == null || battleActorChar._0024iGC())
 		{
 			return;
 		}
-		int num = _0024olC();
-		battleActorChar._0024Cab();
+		int p = _0024LmC();
+		battleActorChar._0024hAb();
 		foreach (BattleActorBase item in _0024Jo())
 		{
-			battleActorChar._0024sGC(item, configDataBufCategorySetInfo.Categories, num);
+			battleActorChar._0024cIe(item, configDataBufCategorySetInfo.Categories, p);
 		}
-		battleActorChar._0024Cab();
+		battleActorChar._0024hAb();
 	}
 
 	private BattleActorChar _0024Ko()
 	{
-		return _0024El()._0024Udd().ActionInitiator;
+		return _0024El()._0024Wed().ActionInitiator;
 	}
 
 	private int _0024lo()
@@ -56,22 +56,22 @@ public abstract class ActorBufDivertBufBySelf4ActionInitiatorBase : ActorBufDive
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024MlC()
+	protected override int _0024kmC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int _0024nlC()
+	protected override int _0024KmC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024NlC()
+	protected override int _0024lmC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024olC()
+	protected override int _0024LmC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}

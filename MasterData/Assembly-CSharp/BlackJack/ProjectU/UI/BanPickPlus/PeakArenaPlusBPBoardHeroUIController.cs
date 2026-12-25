@@ -44,25 +44,25 @@ public class PeakArenaPlusBPBoardHeroUIController : UIControllerBase
 		m_heroBtn.AddClickListener(OnHeroClick);
 	}
 
-	public void UpdateHeroState(PeakArenaHeroData _1, bool _1, bool _1)
+	public void UpdateHeroState(PeakArenaHeroData p1, bool p2, bool p3)
 	{
-		SetHeroInfo(_1.charInfo);
-		SetLevelActive(_1);
-		SetVocationActive(_1);
+		SetHeroInfo(p1.charInfo);
+		SetLevelActive(p2);
+		SetVocationActive(p2);
 	}
 
-	private void SetHeroInfo(CharInstanceInfo _1)
+	private void SetHeroInfo(CharInstanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_charId);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.m_charId);
 		if (configDataCharacterInfo != null)
 		{
-			SetRarity(configDataCharacterInfo.GetRarity(_1.m_star), _1.m_charId);
+			SetRarity(configDataCharacterInfo.GetRarity(p1.m_star), p1.m_charId);
 			m_heroImg.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(configDataCharacterInfo.CharacterShowId));
-			m_levelTxt.text = _1.m_level.ToString();
+			m_levelTxt.text = p1.m_level.ToString();
 			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)configDataCharacterInfo.Career);
 			m_jobIcon.sprite = ((configDataCareerInfo != null) ? AssetUtility.GetSprite(configDataCareerInfo.BattleIconPath) : null);
 			m_propertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(configDataCharacterInfo.ActorSign, configDataCharacterInfo.ID));
@@ -71,40 +71,40 @@ public class PeakArenaPlusBPBoardHeroUIController : UIControllerBase
 			{
 				component.ChangeSprite();
 			}
-			string text = configDataCharacterInfo.ActorSign.ToString().Substring("ActorSign_".Length);
-			m_bGState.SetToUIStateExtra(text);
+			string p2 = configDataCharacterInfo.ActorSign.ToString().Substring("ActorSign_".Length);
+			m_bGState.SetToUIStateExtra(p2);
 		}
 	}
 
-	private void SetLevelActive(bool _1)
+	private void SetLevelActive(bool p1)
 	{
-		m_levelTxt.transform.parent.SetActiveSafely(_1);
+		m_levelTxt.transform.parent.SetActiveSafely(p1);
 	}
 
-	private void SetVocationActive(bool _1)
+	private void SetVocationActive(bool p1)
 	{
-		m_propertyIcon.transform.parent.SetActiveSafely(_1);
-		m_jobIcon.transform.parent.SetActiveSafely(_1);
+		m_propertyIcon.transform.parent.SetActiveSafely(p1);
+		m_jobIcon.transform.parent.SetActiveSafely(p1);
 	}
 
-	private void SetRarity(Rarity _1, int _1)
+	private void SetRarity(Rarity p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case Rarity.Rarity_N:
-			m_qualityStateCtrl.SetToUIStateExtra("N", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("N", p2: true, p3: false);
 			break;
 		case Rarity.Rarity_R:
-			m_qualityStateCtrl.SetToUIStateExtra("R", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("R", p2: true, p3: false);
 			break;
 		case Rarity.Rarity_SR:
-			m_qualityStateCtrl.SetToUIStateExtra("SR", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("SR", p2: true, p3: false);
 			break;
 		case Rarity.Rarity_SSR:
-			m_qualityStateCtrl.SetToUIStateExtra(CharacterUtil.IsURLCollectionChr(_1) ? "LLR" : "SSR", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra(CharacterUtil.IsURLCollectionChr(p2) ? "LLR" : "SSR", p2: true, p3: false);
 			break;
 		default:
-			m_qualityStateCtrl.SetToUIStateExtra("N", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("N", p2: true, p3: false);
 			break;
 		}
 	}

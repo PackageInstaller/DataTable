@@ -188,21 +188,21 @@ public sealed class ConfigDataArenaSeasonInfo : IMessage<ConfigDataArenaSeasonIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataArenaSeasonInfo(ConfigDataArenaSeasonInfo _1)
+	public ConfigDataArenaSeasonInfo(ConfigDataArenaSeasonInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EndTimeFromServerCreate_ = _1.EndTimeFromServerCreate_;
-		DefaultOwnMapIds_ = _1.DefaultOwnMapIds_.Clone();
-		CurMapId_ = _1.CurMapId_;
-		MapIds_ = _1.MapIds_.Clone();
-		StartMailId_ = _1.StartMailId_;
-		EndNoticeMailId_ = _1.EndNoticeMailId_;
-		NoticeTimeBeforeEnd_ = _1.NoticeTimeBeforeEnd_;
-		EndMailId_ = _1.EndMailId_;
-		SeasonTaskList_ = _1.SeasonTaskList_.Clone();
-		CopreationTaskList_ = _1.CopreationTaskList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EndTimeFromServerCreate_ = p1.EndTimeFromServerCreate_;
+		DefaultOwnMapIds_ = p1.DefaultOwnMapIds_.Clone();
+		CurMapId_ = p1.CurMapId_;
+		MapIds_ = p1.MapIds_.Clone();
+		StartMailId_ = p1.StartMailId_;
+		EndNoticeMailId_ = p1.EndNoticeMailId_;
+		NoticeTimeBeforeEnd_ = p1.NoticeTimeBeforeEnd_;
+		EndMailId_ = p1.EndMailId_;
+		SeasonTaskList_ = p1.SeasonTaskList_.Clone();
+		CopreationTaskList_ = p1.CopreationTaskList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,67 +212,67 @@ public sealed class ConfigDataArenaSeasonInfo : IMessage<ConfigDataArenaSeasonIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataArenaSeasonInfo);
+		return Equals(p1 as ConfigDataArenaSeasonInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataArenaSeasonInfo _1)
+	public bool Equals(ConfigDataArenaSeasonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EndTimeFromServerCreate != _1.EndTimeFromServerCreate)
+		if (EndTimeFromServerCreate != p1.EndTimeFromServerCreate)
 		{
 			return false;
 		}
-		if (!DefaultOwnMapIds_.Equals(_1.DefaultOwnMapIds_))
+		if (!DefaultOwnMapIds_.Equals(p1.DefaultOwnMapIds_))
 		{
 			return false;
 		}
-		if (CurMapId != _1.CurMapId)
+		if (CurMapId != p1.CurMapId)
 		{
 			return false;
 		}
-		if (!MapIds_.Equals(_1.MapIds_))
+		if (!MapIds_.Equals(p1.MapIds_))
 		{
 			return false;
 		}
-		if (StartMailId != _1.StartMailId)
+		if (StartMailId != p1.StartMailId)
 		{
 			return false;
 		}
-		if (EndNoticeMailId != _1.EndNoticeMailId)
+		if (EndNoticeMailId != p1.EndNoticeMailId)
 		{
 			return false;
 		}
-		if (NoticeTimeBeforeEnd != _1.NoticeTimeBeforeEnd)
+		if (NoticeTimeBeforeEnd != p1.NoticeTimeBeforeEnd)
 		{
 			return false;
 		}
-		if (EndMailId != _1.EndMailId)
+		if (EndMailId != p1.EndMailId)
 		{
 			return false;
 		}
-		if (!SeasonTaskList_.Equals(_1.SeasonTaskList_))
+		if (!SeasonTaskList_.Equals(p1.SeasonTaskList_))
 		{
 			return false;
 		}
-		if (!CopreationTaskList_.Equals(_1.CopreationTaskList_))
+		if (!CopreationTaskList_.Equals(p1.CopreationTaskList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -325,50 +325,50 @@ public sealed class ConfigDataArenaSeasonInfo : IMessage<ConfigDataArenaSeasonIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EndTimeFromServerCreate != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EndTimeFromServerCreate);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EndTimeFromServerCreate);
 		}
-		DefaultOwnMapIds_.WriteTo(_1, _repeated_DefaultOwnMapIds_codec);
+		DefaultOwnMapIds_.WriteTo(p1, _repeated_DefaultOwnMapIds_codec);
 		if (CurMapId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CurMapId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CurMapId);
 		}
-		MapIds_.WriteTo(_1, _repeated_MapIds_codec);
+		MapIds_.WriteTo(p1, _repeated_MapIds_codec);
 		if (StartMailId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(StartMailId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(StartMailId);
 		}
 		if (EndNoticeMailId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(EndNoticeMailId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(EndNoticeMailId);
 		}
 		if (NoticeTimeBeforeEnd != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(NoticeTimeBeforeEnd);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(NoticeTimeBeforeEnd);
 		}
 		if (EndMailId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(EndMailId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(EndMailId);
 		}
-		SeasonTaskList_.WriteTo(_1, _repeated_SeasonTaskList_codec);
-		CopreationTaskList_.WriteTo(_1, _repeated_CopreationTaskList_codec);
+		SeasonTaskList_.WriteTo(p1, _repeated_SeasonTaskList_codec);
+		CopreationTaskList_.WriteTo(p1, _repeated_CopreationTaskList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -416,24 +416,24 @@ public sealed class ConfigDataArenaSeasonInfo : IMessage<ConfigDataArenaSeasonIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataArenaSeasonInfo _1)
+	public void MergeFrom(ConfigDataArenaSeasonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.EndTimeFromServerCreate != 0)
+		if (p1.EndTimeFromServerCreate != 0)
 		{
-			EndTimeFromServerCreate = _1.EndTimeFromServerCreate;
+			EndTimeFromServerCreate = p1.EndTimeFromServerCreate;
 		}
 		if (DefaultOwnMapIds_ == CommonFields.DefaultInts)
 		{
 			DefaultOwnMapIds_ = CommonFields.TempInts;
-			DefaultOwnMapIds_.Add(_1.DefaultOwnMapIds_);
+			DefaultOwnMapIds_.Add(p1.DefaultOwnMapIds_);
 			if (DefaultOwnMapIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -445,16 +445,16 @@ public sealed class ConfigDataArenaSeasonInfo : IMessage<ConfigDataArenaSeasonIn
 		}
 		else
 		{
-			DefaultOwnMapIds_.Add(_1.DefaultOwnMapIds_);
+			DefaultOwnMapIds_.Add(p1.DefaultOwnMapIds_);
 		}
-		if (_1.CurMapId != 0)
+		if (p1.CurMapId != 0)
 		{
-			CurMapId = _1.CurMapId;
+			CurMapId = p1.CurMapId;
 		}
 		if (MapIds_ == CommonFields.DefaultInts)
 		{
 			MapIds_ = CommonFields.TempInts;
-			MapIds_.Add(_1.MapIds_);
+			MapIds_.Add(p1.MapIds_);
 			if (MapIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -466,28 +466,28 @@ public sealed class ConfigDataArenaSeasonInfo : IMessage<ConfigDataArenaSeasonIn
 		}
 		else
 		{
-			MapIds_.Add(_1.MapIds_);
+			MapIds_.Add(p1.MapIds_);
 		}
-		if (_1.StartMailId != 0)
+		if (p1.StartMailId != 0)
 		{
-			StartMailId = _1.StartMailId;
+			StartMailId = p1.StartMailId;
 		}
-		if (_1.EndNoticeMailId != 0)
+		if (p1.EndNoticeMailId != 0)
 		{
-			EndNoticeMailId = _1.EndNoticeMailId;
+			EndNoticeMailId = p1.EndNoticeMailId;
 		}
-		if (_1.NoticeTimeBeforeEnd != 0)
+		if (p1.NoticeTimeBeforeEnd != 0)
 		{
-			NoticeTimeBeforeEnd = _1.NoticeTimeBeforeEnd;
+			NoticeTimeBeforeEnd = p1.NoticeTimeBeforeEnd;
 		}
-		if (_1.EndMailId != 0)
+		if (p1.EndMailId != 0)
 		{
-			EndMailId = _1.EndMailId;
+			EndMailId = p1.EndMailId;
 		}
 		if (SeasonTaskList_ == CommonFields.DefaultInts)
 		{
 			SeasonTaskList_ = CommonFields.TempInts;
-			SeasonTaskList_.Add(_1.SeasonTaskList_);
+			SeasonTaskList_.Add(p1.SeasonTaskList_);
 			if (SeasonTaskList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -499,12 +499,12 @@ public sealed class ConfigDataArenaSeasonInfo : IMessage<ConfigDataArenaSeasonIn
 		}
 		else
 		{
-			SeasonTaskList_.Add(_1.SeasonTaskList_);
+			SeasonTaskList_.Add(p1.SeasonTaskList_);
 		}
 		if (CopreationTaskList_ == CommonFields.DefaultArenaSeasonInfoCopreationTaskLists)
 		{
 			CopreationTaskList_ = CommonFields.TempArenaSeasonInfoCopreationTaskLists;
-			CopreationTaskList_.Add(_1.CopreationTaskList_);
+			CopreationTaskList_.Add(p1.CopreationTaskList_);
 			if (CopreationTaskList_.Count != 0)
 			{
 				CommonFields.TempArenaSeasonInfoCopreationTaskLists = new RepeatedField<ArenaSeasonInfoCopreationTaskList>();
@@ -516,34 +516,34 @@ public sealed class ConfigDataArenaSeasonInfo : IMessage<ConfigDataArenaSeasonIn
 		}
 		else
 		{
-			CopreationTaskList_.Add(_1.CopreationTaskList_);
+			CopreationTaskList_.Add(p1.CopreationTaskList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EndTimeFromServerCreate = _1.ReadInt32();
+				EndTimeFromServerCreate = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (DefaultOwnMapIds_ == CommonFields.DefaultInts)
 				{
 					DefaultOwnMapIds_ = CommonFields.TempInts;
-					DefaultOwnMapIds_.AddEntriesFrom(_1, _repeated_DefaultOwnMapIds_codec);
+					DefaultOwnMapIds_.AddEntriesFrom(p1, _repeated_DefaultOwnMapIds_codec);
 					if (DefaultOwnMapIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -555,18 +555,18 @@ public sealed class ConfigDataArenaSeasonInfo : IMessage<ConfigDataArenaSeasonIn
 				}
 				else
 				{
-					DefaultOwnMapIds_.AddEntriesFrom(_1, _repeated_DefaultOwnMapIds_codec);
+					DefaultOwnMapIds_.AddEntriesFrom(p1, _repeated_DefaultOwnMapIds_codec);
 				}
 				break;
 			case 40u:
-				CurMapId = _1.ReadInt32();
+				CurMapId = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (MapIds_ == CommonFields.DefaultInts)
 				{
 					MapIds_ = CommonFields.TempInts;
-					MapIds_.AddEntriesFrom(_1, _repeated_MapIds_codec);
+					MapIds_.AddEntriesFrom(p1, _repeated_MapIds_codec);
 					if (MapIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -578,27 +578,27 @@ public sealed class ConfigDataArenaSeasonInfo : IMessage<ConfigDataArenaSeasonIn
 				}
 				else
 				{
-					MapIds_.AddEntriesFrom(_1, _repeated_MapIds_codec);
+					MapIds_.AddEntriesFrom(p1, _repeated_MapIds_codec);
 				}
 				break;
 			case 56u:
-				StartMailId = _1.ReadInt32();
+				StartMailId = p1.ReadInt32();
 				break;
 			case 64u:
-				EndNoticeMailId = _1.ReadInt32();
+				EndNoticeMailId = p1.ReadInt32();
 				break;
 			case 72u:
-				NoticeTimeBeforeEnd = _1.ReadInt32();
+				NoticeTimeBeforeEnd = p1.ReadInt32();
 				break;
 			case 80u:
-				EndMailId = _1.ReadInt32();
+				EndMailId = p1.ReadInt32();
 				break;
 			case 88u:
 			case 90u:
 				if (SeasonTaskList_ == CommonFields.DefaultInts)
 				{
 					SeasonTaskList_ = CommonFields.TempInts;
-					SeasonTaskList_.AddEntriesFrom(_1, _repeated_SeasonTaskList_codec);
+					SeasonTaskList_.AddEntriesFrom(p1, _repeated_SeasonTaskList_codec);
 					if (SeasonTaskList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -610,14 +610,14 @@ public sealed class ConfigDataArenaSeasonInfo : IMessage<ConfigDataArenaSeasonIn
 				}
 				else
 				{
-					SeasonTaskList_.AddEntriesFrom(_1, _repeated_SeasonTaskList_codec);
+					SeasonTaskList_.AddEntriesFrom(p1, _repeated_SeasonTaskList_codec);
 				}
 				break;
 			case 98u:
 				if (CopreationTaskList_ == CommonFields.DefaultArenaSeasonInfoCopreationTaskLists)
 				{
 					CopreationTaskList_ = CommonFields.TempArenaSeasonInfoCopreationTaskLists;
-					CopreationTaskList_.AddEntriesFrom(_1, _repeated_CopreationTaskList_codec);
+					CopreationTaskList_.AddEntriesFrom(p1, _repeated_CopreationTaskList_codec);
 					if (CopreationTaskList_.Count != 0)
 					{
 						CommonFields.TempArenaSeasonInfoCopreationTaskLists = new RepeatedField<ArenaSeasonInfoCopreationTaskList>();
@@ -629,7 +629,7 @@ public sealed class ConfigDataArenaSeasonInfo : IMessage<ConfigDataArenaSeasonIn
 				}
 				else
 				{
-					CopreationTaskList_.AddEntriesFrom(_1, _repeated_CopreationTaskList_codec);
+					CopreationTaskList_.AddEntriesFrom(p1, _repeated_CopreationTaskList_codec);
 				}
 				break;
 			}

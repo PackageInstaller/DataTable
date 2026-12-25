@@ -42,14 +42,14 @@ public struct Range
 		}
 	}
 
-	public Range(int _1, int _1)
+	public Range(int p1, int p2)
 	{
-		if (_1 > _1)
+		if (p1 > p2)
 		{
-			throw new ArgumentException($"min:{_1} should less than max:{_1} ");
+			throw new ArgumentException($"min:{p1} should less than max:{p2} ");
 		}
-		min = _1;
-		max = _1;
+		min = p1;
+		max = p2;
 		isNotNull = true;
 	}
 

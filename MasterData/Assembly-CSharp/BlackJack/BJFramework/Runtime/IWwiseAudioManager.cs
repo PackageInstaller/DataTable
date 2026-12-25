@@ -5,31 +5,31 @@ namespace BlackJack.BJFramework.Runtime;
 
 public interface IWwiseAudioManager : IAudioManager, ITickable
 {
-	uint PlayUISound(string _1, GameObject _1 = null);
+	uint PlayUISound(string p1, GameObject p2 = null);
 
-	void UpdateAudioListenerLocation(Vector3 _1, Quaternion _1);
+	void UpdateAudioListenerLocation(Vector3 p1, Quaternion p2);
 
 	void PlayBGMPlayListFromBeginning();
 
-	bool SetGameObjectVolume(GameObject _1, float _1);
+	bool SetGameObjectVolume(GameObject p1, float p2);
 
-	uint PlayVoice(string _1, GameObject _1 = null, Action _1 = null, int _1 = 0);
+	uint PlayVoice(string p1, GameObject p2 = null, Action p3 = null, int p4 = 0);
 
-	uint PlayVoice(string _1, GameObject _1 = null, uint _1 = 0u, AkCallbackManager.EventCallback _1 = null, int _1 = 0);
+	uint PlayVoice(string p1, GameObject p2 = null, uint p3 = 0u, AkCallbackManager.EventCallback p4 = null, int p5 = 0);
 
-	bool SetSwitch(string _1, string _1, GameObject _1 = null);
+	bool SetSwitch(string p1, string p2, GameObject p3 = null);
 
-	bool SetState(string _1, string _1);
+	bool SetState(string p1, string p2);
 
-	uint PlaySound(string _1, GameObject _1 = null, int _1 = 0, uint _1 = 0u, Action _1 = null);
+	uint PlaySound(string p1, GameObject p2 = null, int p3 = 0, uint p4 = 0u, Action p5 = null);
 
-	uint PlaySound(string _1, GameObject _1 = null, int _1 = 0, uint _1 = 0u, AkCallbackManager.EventCallback _1 = null);
+	uint PlaySound(string p1, GameObject p2 = null, int p3 = 0, uint p4 = 0u, AkCallbackManager.EventCallback p5 = null);
 
-	bool ExecuteActionOnPlayingID(AkActionOnEventType _1, uint _1, int _1 = 0);
+	bool ExecuteActionOnPlayingID(AkActionOnEventType p1, uint p2, int p3 = 0);
 
-	void StopSound(string _1, GameObject _1 = null, int _1 = 0);
+	void StopSound(string p1, GameObject p2 = null, int p3 = 0);
 
-	void StopPlayingID(uint _1, int _1 = 0);
+	void StopPlayingID(uint p1, int p2 = 0);
 
-	float GetEventLength(string _1);
+	float GetEventLength(string p1);
 }

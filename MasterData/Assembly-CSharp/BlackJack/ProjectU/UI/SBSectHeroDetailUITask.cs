@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SBSectHeroDetailUITask(string _1) : UITask(typeof(SBSectHeroDetailUITask).Name)
+public class SBSectHeroDetailUITask(string p1) : UITask(typeof(SBSectHeroDetailUITask).Name)
 {
 	private const string ParamKeyHeroId = "HeroId";
 
@@ -59,11 +59,11 @@ public class SBSectHeroDetailUITask(string _1) : UITask(typeof(SBSectHeroDetailU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(int _1, UIIntent _1, Action _1 = null)
+	public static void StartUITask(int p1, UIIntent p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectHeroDetailUITask).Name);
-		uIIntentReturnable.SetParam("HeroId", _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(SBSectHeroDetailUITask).Name);
+		uIIntentReturnable.SetParam("HeroId", p1);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3);
 	}
 
 	protected override void InitAllUIControllers()
@@ -90,46 +90,46 @@ public class SBSectHeroDetailUITask(string _1) : UITask(typeof(SBSectHeroDetailU
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
 		}
-		m_mainCtrl.RefreshView(m_heroId, _1: false, CharacterDetailDataType.SBSect);
+		m_mainCtrl.RefreshView(m_heroId, p2: false, CharacterDetailDataType.SBSect);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnStart(_1, _1);
+		InitFromIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnResume(_1, _1);
+		InitFromIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentReturnable uIIntentReturnable)
+		if (p1 is UIIntentReturnable uIIntentReturnable)
 		{
 			m_heroId = uIIntentReturnable.GetStructParam<int>("HeroId");
 		}
 	}
 
-	private void OnHeroDetailsCloseBtnClick(UIControllerBase _1)
+	private void OnHeroDetailsCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnEventHeroDetailsChangeSkill(int _1, bool _1)
+	private void OnEventHeroDetailsChangeSkill(int p1, bool p2)
 	{
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ChangeSkillInUI) && _1 != 0 && m_playerContext.GamePlayer._0024yde(_1) is StaticActor staticActor)
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ChangeSkillInUI) && p1 != 0 && m_playerContext.GamePlayer._0024GEe(p1) is StaticActor p3)
 		{
 			SceneManager.Instance.PushLayer(m_characterSelectSkillUILayer);
-			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor, _1: true), CharacterSelectChgType.SBSect);
+			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(p3, p2: true), CharacterSelectChgType.SBSect);
 		}
 	}
 
@@ -139,32 +139,32 @@ public class SBSectHeroDetailUITask(string _1) : UITask(typeof(SBSectHeroDetailU
 		StartUpdatePipeLine();
 	}
 
-	private void OnEventCharacterSkillSelect(int _1, int _1, bool _1, bool _1, string _1)
+	private void OnEventCharacterSkillSelect(int p1, int p2, bool p3, bool p4, string p5)
 	{
-		if (CustomizedCharacterUIUtility.GetStaticActor(CharacterDetailDataType.SBSect, _1) is StaticActor staticActor)
+		if (CustomizedCharacterUIUtility.GetStaticActor(CharacterDetailDataType.SBSect, p1) is StaticActor p6)
 		{
-			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor, _1: true), CharacterSelectChgType.SBSect);
+			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(p6, p2: true), CharacterSelectChgType.SBSect);
 		}
 	}
 
-	private void OnEventHeroDetailsChangeWeapon(int _1, bool _1)
+	private void OnEventHeroDetailsChangeWeapon(int p1, bool p2)
 	{
-		if (_1 != 0 && CustomizedCharacterUIUtility.GetStaticActor(CharacterDetailDataType.SBSect, _1) is StaticActor staticActor)
+		if (p1 != 0 && CustomizedCharacterUIUtility.GetStaticActor(CharacterDetailDataType.SBSect, p1) is StaticActor staticActor)
 		{
 			Pause();
-			SoulInsertUITask.StartTask(staticActor._0024HMd(), 0, m_currIntent, _1: false, CharacterDetailDataType.SBSect);
+			SoulInsertUITask.StartTask(staticActor._0024JNd(), 0, m_currIntent, p4: false, CharacterDetailDataType.SBSect);
 		}
 	}
 
-	private void OnEventHeroDetailsChangeEquipment(int _1, bool _1)
+	private void OnEventHeroDetailsChangeEquipment(int p1, bool p2)
 	{
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhance) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhantment) && _1 != 0)
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhance) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhantment) && p1 != 0)
 		{
-			CharacterEquipInfo characterEquipInfo = ((CustomizedCharacterUIUtility.GetStaticActor(CharacterDetailDataType.SBSect, _1) is StaticActor staticActor) ? staticActor._0024DLd(CharacterEquipType.CharacterEquipType_Cuirass) : null);
+			CharacterEquipInfo characterEquipInfo = ((CustomizedCharacterUIUtility.GetStaticActor(CharacterDetailDataType.SBSect, p1) is StaticActor staticActor) ? staticActor._0024FMd(CharacterEquipType.CharacterEquipType_Cuirass) : null);
 			if (characterEquipInfo != null)
 			{
 				Pause();
-				CharacterEquipForgeUITask.StartTask(_1, characterEquipInfo, m_currIntent, CharacterEquipForgeUITask.ForgePanelMode.Enchante, _1: false, CharacterDetailDataType.SBSect);
+				CharacterEquipForgeUITask.StartTask(p1, characterEquipInfo, m_currIntent, CharacterEquipForgeUITask.ForgePanelMode.Enchante, p5: false, CharacterDetailDataType.SBSect);
 			}
 		}
 	}

@@ -47,7 +47,7 @@ public class CelebrifyStoryEndingsCollectionUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_endingItemObj.SetActiveSafely(_1: false);
+		m_endingItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_endingItemObj);
 		GameObjectUtility.AddControllerToGameObject<CelebrifyStoryEndingsItemUICtrl>(m_endingItemObj);
 		m_easyObjectPool.GetPoolInfoByName("Ending").prefab = m_endingItemObj;
@@ -55,33 +55,33 @@ public class CelebrifyStoryEndingsCollectionUICtrl : UIControllerBase
 		m_easyObjectPool.CreatePools();
 		m_allEndingConfig = ConfigDataLoader.Instance.GetAllConfigDataCelebrifyStoryEndInfo();
 		m_endingIdList = m_allEndingConfig.Keys.ToList();
-		m_endingIdList.Sort((int num, int num2) =>
+		m_endingIdList.Sort((int p1, int p2) =>
 		{
-			ConfigDataCelebrifyStoryEndInfo configDataCelebrifyStoryEndInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEndInfo(num);
-			ConfigDataCelebrifyStoryEndInfo configDataCelebrifyStoryEndInfo2 = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEndInfo(num2);
+			ConfigDataCelebrifyStoryEndInfo configDataCelebrifyStoryEndInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEndInfo(p1);
+			ConfigDataCelebrifyStoryEndInfo configDataCelebrifyStoryEndInfo2 = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEndInfo(p2);
 			if (configDataCelebrifyStoryEndInfo2 == null || configDataCelebrifyStoryEndInfo == null)
 			{
 				return 0;
 			}
-			int num3 = configDataCelebrifyStoryEndInfo.SortId.CompareTo(configDataCelebrifyStoryEndInfo2.SortId);
-			return (num3 != 0) ? num3 : configDataCelebrifyStoryEndInfo.ID.CompareTo(configDataCelebrifyStoryEndInfo2.ID);
+			int num = configDataCelebrifyStoryEndInfo.SortId.CompareTo(configDataCelebrifyStoryEndInfo2.SortId);
+			return (num != 0) ? num : configDataCelebrifyStoryEndInfo.ID.CompareTo(configDataCelebrifyStoryEndInfo2.ID);
 		});
 		m_quitBtn.onClick.AddListener(OnQuitBtnClick);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("Ending" != _1))
+		if (!("Ending" != p1))
 		{
-			CelebrifyStoryEndingsItemUICtrl component = _1.GetComponent<CelebrifyStoryEndingsItemUICtrl>();
+			CelebrifyStoryEndingsItemUICtrl component = p2.GetComponent<CelebrifyStoryEndingsItemUICtrl>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnItemNeedFill);
 		}
 	}
 
-	protected virtual void OnItemNeedFill(UIControllerBase _1)
+	protected virtual void OnItemNeedFill(UIControllerBase p1)
 	{
-		CelebrifyStoryEndingsItemUICtrl celebrifyStoryEndingsItemUICtrl = _1 as CelebrifyStoryEndingsItemUICtrl;
+		CelebrifyStoryEndingsItemUICtrl celebrifyStoryEndingsItemUICtrl = p1 as CelebrifyStoryEndingsItemUICtrl;
 		if (!(celebrifyStoryEndingsItemUICtrl == null))
 		{
 			int itemIndex = celebrifyStoryEndingsItemUICtrl.ItemIndex;
@@ -97,15 +97,15 @@ public class CelebrifyStoryEndingsCollectionUICtrl : UIControllerBase
 		}
 	}
 
-	public UIProcess CreateShowUIProcess(bool _1)
+	public UIProcess CreateShowUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(Dictionary<int, int> _1)
+	public void UpdateView(Dictionary<int, int> p1)
 	{
-		m_endingTimesDic = _1;
+		m_endingTimesDic = p1;
 		int num = ((m_endingTimesDic != null) ? m_endingTimesDic.Count : 0);
 		if (m_endingTimesDic != null)
 		{

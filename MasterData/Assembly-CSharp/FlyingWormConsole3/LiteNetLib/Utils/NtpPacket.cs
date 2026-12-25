@@ -92,20 +92,20 @@ public class NtpPacket
 		TransmitTimestamp = DateTime.UtcNow;
 	}
 
-	internal NtpPacket(byte[] _1)
+	internal NtpPacket(byte[] p1)
 	{
-		if (_1.Length < 48)
+		if (p1.Length < 48)
 		{
 			throw new ArgumentException("SNTP reply packet must be at least 48 bytes long.", "bytes");
 		}
-		Bytes = _1;
+		Bytes = p1;
 	}
 
-	public static NtpPacket FromServerResponse(byte[] _1, DateTime _1)
+	public static NtpPacket FromServerResponse(byte[] p1, DateTime p2)
 	{
-		return new NtpPacket(_1)
+		return new NtpPacket(p1)
 		{
-			DestinationTimestamp = _1
+			DestinationTimestamp = p2
 		};
 	}
 
@@ -166,9 +166,9 @@ public class NtpPacket
 		}
 	}
 
-	private DateTime? GetDateTime64(int _1)
+	private DateTime? GetDateTime64(int p1)
 	{
-		ulong uInt64BE = GetUInt64BE(_1);
+		ulong uInt64BE = GetUInt64BE(p1);
 		if (uInt64BE == 0L)
 		{
 			return null;
@@ -176,43 +176,43 @@ public class NtpPacket
 		return new DateTime(Epoch.Ticks + Convert.ToInt64((double)uInt64BE * 0.0023283064365386963));
 	}
 
-	private void SetDateTime64(int _1, DateTime? _1)
+	private void SetDateTime64(int p1, DateTime? p2)
 	{
-		SetUInt64BE(_1, (!_1.HasValue) ? 0 : Convert.ToUInt64((double)(_1.Value.Ticks - Epoch.Ticks) * 429.4967296));
+		SetUInt64BE(p1, (!p2.HasValue) ? 0 : Convert.ToUInt64((double)(p2.Value.Ticks - Epoch.Ticks) * 429.4967296));
 	}
 
-	private TimeSpan GetTimeSpan32(int _1)
+	private TimeSpan GetTimeSpan32(int p1)
 	{
-		return TimeSpan.FromSeconds((double)GetInt32BE(_1) / 65536.0);
+		return TimeSpan.FromSeconds((double)GetInt32BE(p1) / 65536.0);
 	}
 
-	private ulong GetUInt64BE(int _1)
+	private ulong GetUInt64BE(int p1)
 	{
-		return SwapEndianness(BitConverter.ToUInt64(Bytes, _1));
+		return SwapEndianness(BitConverter.ToUInt64(Bytes, p1));
 	}
 
-	private void SetUInt64BE(int _1, ulong _1)
+	private void SetUInt64BE(int p1, ulong p2)
 	{
-		FastBitConverter.GetBytes(Bytes, _1, SwapEndianness(_1));
+		FastBitConverter.GetBytes(Bytes, p1, SwapEndianness(p2));
 	}
 
-	private int GetInt32BE(int _1)
+	private int GetInt32BE(int p1)
 	{
-		return (int)GetUInt32BE(_1);
+		return (int)GetUInt32BE(p1);
 	}
 
-	private uint GetUInt32BE(int _1)
+	private uint GetUInt32BE(int p1)
 	{
-		return SwapEndianness(BitConverter.ToUInt32(Bytes, _1));
+		return SwapEndianness(BitConverter.ToUInt32(Bytes, p1));
 	}
 
-	private static uint SwapEndianness(uint _1)
+	private static uint SwapEndianness(uint p1)
 	{
-		return ((_1 & 0xFF) << 24) | ((_1 & 0xFF00) << 8) | ((_1 & 0xFF0000) >> 8) | ((_1 & 0xFF000000u) >> 24);
+		return ((p1 & 0xFF) << 24) | ((p1 & 0xFF00) << 8) | ((p1 & 0xFF0000) >> 8) | ((p1 & 0xFF000000u) >> 24);
 	}
 
-	private static ulong SwapEndianness(ulong _1)
+	private static ulong SwapEndianness(ulong p1)
 	{
-		return ((ulong)SwapEndianness((uint)_1) << 32) | SwapEndianness((uint)(_1 >> 32));
+		return ((ulong)SwapEndianness((uint)p1) << 32) | SwapEndianness((uint)(p1 >> 32));
 	}
 }

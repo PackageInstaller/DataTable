@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
+using BlackJack.ProjectU.UI;
 
 namespace BlackJack.ProjectU.WorldMap;
 
@@ -15,63 +16,63 @@ public class WorldMapMovePathState : WorldMapHappenStateBase
 		m_state = E_WorldMap_STATE.E_PLAYER_MOVE_PATH;
 	}
 
-	public void SetShowStayPoint(List<int> _1, int _1)
+	public void SetShowStayPoint(List<int> p1, int p2)
 	{
-		m_showStayPoint = _1;
-		m_wayointCount = _1;
+		m_showStayPoint = p1;
+		m_wayointCount = p2;
 	}
 
 	public override void OnEnter()
 	{
-		bool flag = CanTele();
-		StartPlayerMove(m_wayPointInfo, m_preWayPointInfo, flag);
+		bool p = CanTele();
+		StartPlayerMove(m_wayPointInfo, m_preWayPointInfo, p);
 		base.OnEnter();
 	}
 
-	private void StartPlayerMove(WayPointInfo _1, WayPointInfo _1, bool _1)
+	private void StartPlayerMove(WayPointInfo p1, WayPointInfo p2, bool p3)
 	{
-		if (_1.m_id != m_playerContext.GamePlayer._0024bWD())
+		if (p1.m_id != m_playerContext.GamePlayer._0024dXD())
 		{
-			m_mapTask.StartWayPointMoveNetTask(_1.m_id, delegate
+			m_mapTask.StartWayPointMoveNetTask(p1.m_id, (WorldMapPlayerChangeCurrentWayPointReq worldMapPlayerChangeCurrentWayPointReq) =>
 			{
-				OnPlayerMove(_1, _1, _1);
-			}, delegate
+				OnPlayerMove(p1, p2, p3);
+			}, (WorldMapPlayerChangeCurrentWayPointReq worldMapPlayerChangeCurrentWayPointReq) =>
 			{
 				m_stateMachine.UpdateToDefault();
 			});
 		}
 		else
 		{
-			PlayerArriveRoadPointCb(_1, _1);
+			PlayerArriveRoadPointCb(p1, p2);
 		}
 	}
 
-	private void OnPlayerMove(WayPointInfo _1, WayPointInfo _1, bool _1)
+	private void OnPlayerMove(WayPointInfo p1, WayPointInfo p2, bool p3)
 	{
 		m_stageCtrl.OnPlayerState_Move(m_wayPointInfo.m_id);
-		m_mapTask.EnableUIInput(_1: false);
-		MonoSingleton<WorldMapCameraManager>.Instance.LockCamera(_1: true);
+		m_mapTask.EnableUIInput(p1: false);
+		MonoSingleton<WorldMapCameraManager>.Instance.LockCamera(p1: true);
 		MonoSingleton<WorldMapCameraManager>.Instance.SetFollowActor(m_mapTask.PlayerController.transform);
-		if (_1)
+		if (p3)
 		{
-			MapPlayerController.TelePath(_1.m_id, () =>
+			MapPlayerController.TelePath(p1.m_id, () =>
 			{
-				PlayerArriveRoadPointCb(_1, _1);
+				PlayerArriveRoadPointCb(p1, p2);
 			});
 		}
 		else
 		{
 			MapPlayerController.MovePath(m_showStayPoint, () =>
 			{
-				PlayerArriveRoadPointCb(_1, _1);
+				PlayerArriveRoadPointCb(p1, p2);
 			});
 		}
 	}
 
-	private void PlayerArriveRoadPointCb(WayPointInfo _1, WayPointInfo _1)
+	private void PlayerArriveRoadPointCb(WayPointInfo p1, WayPointInfo p2)
 	{
 		MonoSingleton<WorldMapCameraManager>.Instance.SetFollowActor(null);
-		m_stateMachine.PlayerArrivedDescPath(_1, _1);
+		m_stateMachine.PlayerArrivedDescPath(p1, p2);
 	}
 
 	private bool CanTele()
@@ -101,7 +102,7 @@ public class WorldMapMovePathState : WorldMapHappenStateBase
 
 	public override void OnExit()
 	{
-		m_mapTask.EnableUIInput(_1: true);
+		m_mapTask.EnableUIInput(p1: true);
 		base.OnExit();
 	}
 }

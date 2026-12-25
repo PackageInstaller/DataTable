@@ -36,23 +36,23 @@ public static class MiniGameUtility
 
 	public static void UpdateCookingMenuRedPoint()
 	{
-		foreach (int allUnlockFoodId in GameStaticVar.gamePlayer._0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetAllUnlockFoodIds())
+		foreach (int allUnlockFoodId in GameStaticVar.gamePlayer._0024bce<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetAllUnlockFoodIds())
 		{
-			PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024ojD()}_{allUnlockFoodId}");
+			PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024qkD()}_{allUnlockFoodId}");
 		}
 	}
 
-	public static int GetAutoCookEnergyCount(int _1, int _1)
+	public static int GetAutoCookEnergyCount(int p1, int p2)
 	{
-		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(_1);
-		return _1 * (configDataFoodInfo.NormalEnergyVal + GameStaticVar.gamePlayer._0024Wbe(_1));
+		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(p1);
+		return p2 * (configDataFoodInfo.NormalEnergyVal + GameStaticVar.gamePlayer._0024Yce(p1));
 	}
 
 	public static HomeBuildingBubbleInfo GetCookingBubbleStatus()
 	{
 		HomeBuildingBubbleInfo empty = HomeBuildingBubbleInfo.Empty;
 		empty.m_buildingType = HomeBuildingType.HomeBuildingType_Cook;
-		foreach (int allUnlockFoodId in GameStaticVar.gamePlayer._0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetAllUnlockFoodIds())
+		foreach (int allUnlockFoodId in GameStaticVar.gamePlayer._0024bce<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetAllUnlockFoodIds())
 		{
 			if (HomeUpgradeUtility.IsNeedMaterialSufficient(ConfigDataLoader.Instance.GetConfigDataFoodInfo(allUnlockFoodId).Materials, out var _) && allUnlockFoodId > empty.m_id)
 			{
@@ -63,10 +63,10 @@ public static class MiniGameUtility
 		return empty;
 	}
 
-	public static bool IsMiniGameOpen(bool _1 = false)
+	public static bool IsMiniGameOpen(bool p1 = false)
 	{
-		bool flag = UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_HomeCookingGame, _1);
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_HomeCooking, _1))
+		bool flag = UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_HomeCookingGame, p1);
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_HomeCooking, p1))
 		{
 			return !flag;
 		}
@@ -75,9 +75,9 @@ public static class MiniGameUtility
 
 	public static bool IsAnyCookingGameAchievementReceivable()
 	{
-		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_HomeCooking))
+		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024nyD(MissionType.MissionType_HomeCooking))
 		{
-			if (item._0024tHe())
+			if (item._0024ije())
 			{
 				return true;
 			}
@@ -85,22 +85,22 @@ public static class MiniGameUtility
 		return false;
 	}
 
-	public static int CalcMaxAutoCookableDish(ConfigDataFoodInfo _1, CookingHomeBuilding _1)
+	public static int CalcMaxAutoCookableDish(ConfigDataFoodInfo p1, CookingHomeBuilding p2)
 	{
 		new Dictionary<int, int>();
 		List<ItemInfo> list = new List<ItemInfo>();
 		int i = 0;
-		for (int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CookingFoodCountLimit); i < num; i++)
+		for (int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CookingFoodCountLimit); i < num; i++)
 		{
-			list.AddRange(_1.Materials);
-			if (!GameStaticVar.gamePlayer._0024ShD(list))
+			list.AddRange(p1.Materials);
+			if (!GameStaticVar.gamePlayer._0024UiD(list))
 			{
 				break;
 			}
 		}
-		if (_1.DeliciousFoodId == 0)
+		if (p1.DeliciousFoodId == 0)
 		{
-			int num2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_HomeCookingDelicousDailyLimit) - _1.DailyCookingDeliciousCount;
+			int num2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_HomeCookingDelicousDailyLimit) - p2.DailyCookingDeliciousCount;
 			if (i > num2)
 			{
 				i = num2;
@@ -109,11 +109,11 @@ public static class MiniGameUtility
 		return i;
 	}
 
-	private static bool IsAnyValueLowerThanRequireAmount(Dictionary<int, int> _1, List<ItemInfo> _1)
+	private static bool IsAnyValueLowerThanRequireAmount(Dictionary<int, int> p1, List<ItemInfo> p2)
 	{
-		foreach (ItemInfo item in _1)
+		foreach (ItemInfo item in p2)
 		{
-			if (_1.get_Item(item.ItemId) - item.Count < 0)
+			if (p1.get_Item(item.ItemId) - item.Count < 0)
 			{
 				return true;
 			}
@@ -121,27 +121,27 @@ public static class MiniGameUtility
 		return false;
 	}
 
-	public static Vector2 ConvertScreenPositionIntoRectangelPosition(Vector2 _1, RectTransform _1)
+	public static Vector2 ConvertScreenPositionIntoRectangelPosition(Vector2 p1, RectTransform p2)
 	{
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(_1, _1, uiSceneGroup1Camera, out var localPoint);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(p2, p1, uiSceneGroup1Camera, out var localPoint);
 		return localPoint;
 	}
 
-	public static List<ConfigDataIngredientInfo> GetIngredientInfosByDishId(List<ItemInfo> _1)
+	public static List<ConfigDataIngredientInfo> GetIngredientInfosByDishId(List<ItemInfo> p1)
 	{
 		List<ConfigDataIngredientInfo> list = new List<ConfigDataIngredientInfo>();
-		foreach (ItemInfo item in _1)
+		foreach (ItemInfo item in p1)
 		{
 			list.Add(ConfigDataLoader.Instance.GetConfigDataIngredientInfo(item.ItemId));
 		}
 		return list;
 	}
 
-	public static List<ConfigDataIngredientInfo> GetIngredientInfosByDishId(List<int> _1)
+	public static List<ConfigDataIngredientInfo> GetIngredientInfosByDishId(List<int> p1)
 	{
 		List<ConfigDataIngredientInfo> list = new List<ConfigDataIngredientInfo>();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			list.Add(ConfigDataLoader.Instance.GetConfigDataIngredientInfo(item));
 		}
@@ -161,29 +161,29 @@ public static class MiniGameUtility
 		return list;
 	}
 
-	public static Dictionary<int, int> GetValueWeightCollection(List<ItemInfo> _1, List<int> _1, int _1)
+	public static Dictionary<int, int> GetValueWeightCollection(List<ItemInfo> p1, List<int> p2, int p3)
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		int num = 100 - _1;
-		for (int i = 0; i < _1.Count; i++)
+		int num = 100 - p3;
+		for (int i = 0; i < p1.Count; i++)
 		{
-			dictionary.Add(_1.get_Item(i).ItemId, num / _1.Count);
+			dictionary.Add(p1.get_Item(i).ItemId, num / p1.Count);
 		}
-		for (int j = 0; j < _1.Count; j++)
+		for (int j = 0; j < p2.Count; j++)
 		{
-			dictionary.Add(_1.get_Item(j), _1 / _1.Count);
+			dictionary.Add(p2.get_Item(j), p3 / p2.Count);
 		}
 		return dictionary;
 	}
 
-	public static int GetRandomId(System.Random _1, Dictionary<int, int> _1)
+	public static int GetRandomId(System.Random p1, Dictionary<int, int> p2)
 	{
-		return _1.GetRandomBumberByAccumulateWeight(_1);
+		return p1.GetRandomBumberByAccumulateWeight(p2);
 	}
 
-	public static bool CheckAllIngredientsCollected(List<bool> _1)
+	public static bool CheckAllIngredientsCollected(List<bool> p1)
 	{
-		foreach (bool item in _1)
+		foreach (bool item in p1)
 		{
 			if (!item)
 			{
@@ -193,17 +193,17 @@ public static class MiniGameUtility
 		return true;
 	}
 
-	public static void ClearAllIngredientStatus(List<bool> _1)
+	public static void ClearAllIngredientStatus(List<bool> p1)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			_1.set_Item(i, false);
+			p1.set_Item(i, false);
 		}
 	}
 
-	public static Vector3 GetRandomizedSpeed(Location _1)
+	public static Vector3 GetRandomizedSpeed(Location p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case Location.Left:
 			return new Vector3(m_leftxCorSpeed, m_leftyCorSpeed + UnityEngine.Random.Range(m_yCorSpeedRandomLowerLimit, m_startPosRandomUpperLimit), 0f);
@@ -212,20 +212,20 @@ public static class MiniGameUtility
 		case Location.Down:
 			return new Vector3(m_downxCorSpeed, m_downyCorSpeed, 0f);
 		default:
-			Debug.Log("MiniGameUtility :: GetRandomizedSpeed : posIndex passed in is {0}", _1);
+			Debug.Log("MiniGameUtility :: GetRandomizedSpeed : posIndex passed in is {0}", p1);
 			return Vector3.zero;
 		}
 	}
 
-	public static Vector3 GetRandomizedStartPosition(Vector3 _1)
+	public static Vector3 GetRandomizedStartPosition(Vector3 p1)
 	{
-		return _1 + new Vector3(UnityEngine.Random.Range(m_startPosRandomLowerLimit, m_yCorSpeedRandomUpperLimit), UnityEngine.Random.Range(m_startPosRandomLowerLimit, m_startPosRandomUpperLimit), 0f);
+		return p1 + new Vector3(UnityEngine.Random.Range(m_startPosRandomLowerLimit, m_yCorSpeedRandomUpperLimit), UnityEngine.Random.Range(m_startPosRandomLowerLimit, m_startPosRandomUpperLimit), 0f);
 	}
 
-	public static List<ConfigDataFoodInfo> ConvertFoodIdToCfgList(IEnumerable<int> _1)
+	public static List<ConfigDataFoodInfo> ConvertFoodIdToCfgList(IEnumerable<int> p1)
 	{
 		List<ConfigDataFoodInfo> list = new List<ConfigDataFoodInfo>();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(item);
 			if (configDataFoodInfo != null)
@@ -236,9 +236,9 @@ public static class MiniGameUtility
 		return list;
 	}
 
-	public static List<int> SortIdList(IEnumerable<int> _1)
+	public static List<int> SortIdList(IEnumerable<int> p1)
 	{
-		List<int> list = _1.ToList();
+		List<int> list = p1.ToList();
 		list.Sort((int num, int num2) => num - num2);
 		return list;
 	}

@@ -108,24 +108,24 @@ public class CrosswordMapUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<CrosswordMapNodeItemUIController>(m_mapNodeItemObj);
 		m_mapNodeItemPool.Setup(m_mapNodeItemObj, m_mapRoot);
-		m_mapNodeItemObj.SetActiveSafely(_1: false);
+		m_mapNodeItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<CrosswordDicItemUIController>(m_wordItemObj);
 		m_wordDicItemPool.Setup(m_wordItemObj, m_wordDicRoot);
-		m_wordItemObj.SetActiveSafely(_1: false);
+		m_wordItemObj.SetActiveSafely(p2: false);
 		CrosswordPointDescComponent crosswordPointDescComponent = GameObjectUtility.AddControllerToGameObject<CrosswordPointDescComponent>(m_wordDicPanelStateCtrl.gameObject);
-		crosswordPointDescComponent.SetGameObject(m_wordDicPanelStateCtrl.gameObject, _1: true, null, m_wordDicBgRoot);
+		crosswordPointDescComponent.SetGameObject(m_wordDicPanelStateCtrl.gameObject, p2: true, null, m_wordDicBgRoot);
 		crosswordPointDescComponent.EventOnClose += OnWordDicPanelClose;
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset("Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_Tianzi/UI_Tianzi_hou_Graphic_Prefab.prefab"), m_bgSpineRoot1.transform) as GameObject;
 		m_bgCtrl1 = gameObject.GetComponent<SkeletonGraphic>();
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
 		if (m_bgCtrl1.AnimationState == null)
 		{
 			m_bgCtrl1.Initialize(overwrite: false);
 		}
-		if (_1)
+		if (p1)
 		{
 			m_bgCtrl1.AnimationState.SetAnimation(0, "hou_A", loop: false);
 			m_bgCtrl1.AnimationState.AddAnimation(0, "hou_B", loop: true, 0f);
@@ -134,21 +134,21 @@ public class CrosswordMapUIController : UIControllerBase
 		{
 			m_bgCtrl1.AnimationState.SetAnimation(0, "hou_C", loop: false);
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void InitPanel(int _1, List<int> _1, List<int> _1, List<CrosswordAnswerInfo> _1)
+	public void InitPanel(int p1, List<int> p2, List<int> p3, List<CrosswordAnswerInfo> p4)
 	{
 		StopAllCoroutines();
 		m_canvasCamera = transform.GetComponentInParent<Camera>();
-		m_allWordIdList = _1;
+		m_allWordIdList = p2;
 		m_mapNodeItemPool.Deactive();
 		m_mapNodeItemList.Clear();
-		ConfigDataCrosswordMapInfo configDataCrosswordMapInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordMapInfo(_1);
+		ConfigDataCrosswordMapInfo configDataCrosswordMapInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordMapInfo(p1);
 		List<ConfigDataCrosswordMapNodeInfo> list = new List<ConfigDataCrosswordMapNodeInfo>();
 		foreach (ConfigDataCrosswordMapNodeInfo value in ConfigDataLoader.Instance.GetAllConfigDataCrosswordMapNodeInfo().Values)
 		{
-			if (value.MapId == _1)
+			if (value.MapId == p1)
 			{
 				list.Add(value);
 			}
@@ -159,9 +159,9 @@ public class CrosswordMapUIController : UIControllerBase
 			int indexX;
 			for (indexX = 0; indexX < configDataCrosswordMapInfo.SizeX; indexX++)
 			{
-				bool _2 = false;
-				CrosswordMapNodeItemUIController crosswordMapNodeItemUIController = m_mapNodeItemPool.Allocate(out _2);
-				if (_2)
+				bool p5 = false;
+				CrosswordMapNodeItemUIController crosswordMapNodeItemUIController = m_mapNodeItemPool.Allocate(out p5);
+				if (p5)
 				{
 					crosswordMapNodeItemUIController.EventOnItemClick += OnButtonClick;
 					crosswordMapNodeItemUIController.EventOnItemDragStart += OnButtonDragStart;
@@ -183,11 +183,11 @@ public class CrosswordMapUIController : UIControllerBase
 		m_wordDicItemPool.Deactive();
 		m_wordDicItemList.Clear();
 		int i;
-		for (i = 0; i < _1.Count; i++)
+		for (i = 0; i < p2.Count; i++)
 		{
-			bool _3 = false;
-			CrosswordDicItemUIController crosswordDicItemUIController = m_wordDicItemPool.Allocate(out _3);
-			if (_3)
+			bool p6 = false;
+			CrosswordDicItemUIController crosswordDicItemUIController = m_wordDicItemPool.Allocate(out p6);
+			if (p6)
 			{
 				crosswordDicItemUIController.InitEvent();
 				crosswordDicItemUIController.EventOnItemClick += OnDicItemClick;
@@ -195,63 +195,63 @@ public class CrosswordMapUIController : UIControllerBase
 				crosswordDicItemUIController.EventOnItemDragging += OnButtonDragging;
 				crosswordDicItemUIController.EventOnItemDragEnd += OnButtonDragEnd;
 			}
-			crosswordDicItemUIController.Init(_1.get_Item(i), i, _1.Contains(i));
-			bool flag = _1.Find((CrosswordAnswerInfo crosswordAnswerInfo) => crosswordAnswerInfo.WordId == i) != null;
-			crosswordDicItemUIController.UpdateItem(flag, false, false, false);
+			crosswordDicItemUIController.Init(p2.get_Item(i), i, p3.Contains(i));
+			bool p7 = p4.Find((CrosswordAnswerInfo crosswordAnswerInfo) => crosswordAnswerInfo.WordId == i) != null;
+			crosswordDicItemUIController.UpdateItem(p7, p2: false, p3: false, p4: false);
 			m_wordDicItemList.Add(crosswordDicItemUIController);
 		}
-		ShowOrCloseDicPanel(false, true);
-		HideDragItem(_1: true);
+		ShowOrCloseDicPanel(p1: false, p2: true);
+		HideDragItem(p1: true);
 		m_mapContent.anchoredPosition = Vector2.zero;
 	}
 
-	public void UpdateDicPanel(List<CrosswordAnswerInfo> _1, List<CrosswordAnswerInfo> _1, List<CrosswordAnswerInfo> _1, int _1)
+	public void UpdateDicPanel(List<CrosswordAnswerInfo> p1, List<CrosswordAnswerInfo> p2, List<CrosswordAnswerInfo> p3, int p4)
 	{
 		foreach (CrosswordDicItemUIController item in m_wordDicItemList)
 		{
-			bool flag = _1.Find((CrosswordAnswerInfo crosswordAnswerInfo) => crosswordAnswerInfo.WordId == item.Index) != null;
-			bool flag2 = _1.Find((CrosswordAnswerInfo crosswordAnswerInfo) => crosswordAnswerInfo.WordId == item.Index) != null;
-			bool flag3 = _1.Find((CrosswordAnswerInfo crosswordAnswerInfo) => crosswordAnswerInfo.WordId == item.Index) != null;
-			item.UpdateItem(flag3, _1 == item.Index, flag, flag2);
+			bool p5 = p2.Find((CrosswordAnswerInfo crosswordAnswerInfo) => crosswordAnswerInfo.WordId == item.Index) != null;
+			bool p6 = p3.Find((CrosswordAnswerInfo crosswordAnswerInfo) => crosswordAnswerInfo.WordId == item.Index) != null;
+			bool p7 = p1.Find((CrosswordAnswerInfo crosswordAnswerInfo) => crosswordAnswerInfo.WordId == item.Index) != null;
+			item.UpdateItem(p7, p4 == item.Index, p5, p6);
 		}
 	}
 
-	public void UpdateMap(List<CrosswordAnswerInfo> _1, List<CrosswordAnswerInfo> _1, List<CrosswordAnswerInfo> _1, int _1, bool _1)
+	public void UpdateMap(List<CrosswordAnswerInfo> p1, List<CrosswordAnswerInfo> p2, List<CrosswordAnswerInfo> p3, int p4, bool p5)
 	{
 		foreach (CrosswordMapNodeItemUIController mapNodeItem in m_mapNodeItemList)
 		{
 			ConfigDataCrosswordMapNodeInfo nodeConfig = ConfigDataLoader.Instance.GetConfigDataCrosswordMapNodeInfo(mapNodeItem.NodeId);
-			CrosswordAnswerInfo crosswordAnswerInfo = _1.Find((CrosswordAnswerInfo crosswordAnswerInfo2) => crosswordAnswerInfo2.PosX == nodeConfig.PosX && crosswordAnswerInfo2.PosY == nodeConfig.PosY);
-			bool flag = _1.Find((CrosswordAnswerInfo crosswordAnswerInfo2) => crosswordAnswerInfo2.PosX == nodeConfig.PosX && crosswordAnswerInfo2.PosY == nodeConfig.PosY) != null;
-			bool flag2 = _1.Find((CrosswordAnswerInfo crosswordAnswerInfo2) => crosswordAnswerInfo2.PosX == nodeConfig.PosX && crosswordAnswerInfo2.PosY == nodeConfig.PosY) != null;
+			CrosswordAnswerInfo crosswordAnswerInfo = p1.Find((CrosswordAnswerInfo crosswordAnswerInfo2) => crosswordAnswerInfo2.PosX == nodeConfig.PosX && crosswordAnswerInfo2.PosY == nodeConfig.PosY);
+			bool p6 = p2.Find((CrosswordAnswerInfo crosswordAnswerInfo2) => crosswordAnswerInfo2.PosX == nodeConfig.PosX && crosswordAnswerInfo2.PosY == nodeConfig.PosY) != null;
+			bool p7 = p3.Find((CrosswordAnswerInfo crosswordAnswerInfo2) => crosswordAnswerInfo2.PosX == nodeConfig.PosX && crosswordAnswerInfo2.PosY == nodeConfig.PosY) != null;
 			if (crosswordAnswerInfo == null)
 			{
-				mapNodeItem.UpdateItem(0, 0, flag2, flag, _1: false, !_1);
+				mapNodeItem.UpdateItem(0, 0, p7, p6, p5: false, !p5);
 			}
 			else
 			{
-				mapNodeItem.UpdateItem(m_allWordIdList.IsIndexValid(crosswordAnswerInfo.WordId) ? m_allWordIdList.get_Item(crosswordAnswerInfo.WordId) : 0, crosswordAnswerInfo.WordId, flag2, flag, _1 == crosswordAnswerInfo.WordId, !_1);
+				mapNodeItem.UpdateItem(m_allWordIdList.IsIndexValid(crosswordAnswerInfo.WordId) ? m_allWordIdList.get_Item(crosswordAnswerInfo.WordId) : 0, crosswordAnswerInfo.WordId, p7, p6, p4 == crosswordAnswerInfo.WordId, !p5);
 			}
 		}
 	}
 
-	public void UpdateCompCount(int _1, int _1)
+	public void UpdateCompCount(int p1, int p2)
 	{
-		m_bestRewardText.SetTextSafely((!CrosswordUtil.IsRewardPanelOpen()) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotUnlocked) : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip), UIUtility.GetChineseNumbers(Mathf.Min(GameStaticVar.gamePlayer._0024kvd(), _1))));
-		m_curCompCountText.SetTextSafely($"{Mathf.Min(_1, _1)}/{_1}");
+		m_bestRewardText.SetTextSafely((!CrosswordUtil.IsRewardPanelOpen()) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_NotUnlocked) : string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelTip), UIUtility.GetChineseNumbers(Mathf.Min(GameStaticVar.gamePlayer._0024mwd(), p2))));
+		m_curCompCountText.SetTextSafely($"{Mathf.Min(p1, p2)}/{p2}");
 	}
 
-	public void UpdateDragItem(int _1)
+	public void UpdateDragItem(int p1)
 	{
-		m_dragItemRoot.SetActiveSafely(_1: true);
-		int num = m_allWordIdList.get_Item(_1);
+		m_dragItemRoot.SetActiveSafely(p2: true);
+		int p2 = m_allWordIdList.get_Item(p1);
 		CommonUIStateController component = m_dragItemObj.GetComponent<CommonUIStateController>();
 		Text componentInChildren = m_dragItemObj.GetComponentInChildren<Text>();
 		if (component != null)
 		{
 			component.SetToUIStateExtra("Show");
 		}
-		ConfigDataCrosswordDictionaryInfo configDataCrosswordDictionaryInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordDictionaryInfo(num);
+		ConfigDataCrosswordDictionaryInfo configDataCrosswordDictionaryInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordDictionaryInfo(p2);
 		if (configDataCrosswordDictionaryInfo != null)
 		{
 			componentInChildren.SetTextSafely(configDataCrosswordDictionaryInfo.WordStr);
@@ -262,47 +262,47 @@ public class CrosswordMapUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateDragItemPos(Vector2 _1)
+	public void UpdateDragItemPos(Vector2 p1)
 	{
-		m_dragItemObj.SetActiveSafely(_1: true);
-		m_dragItemRoot.SetActiveSafely(_1: true);
+		m_dragItemObj.SetActiveSafely(p2: true);
+		m_dragItemRoot.SetActiveSafely(p2: true);
 		RectTransform component = m_dragItemRoot.GetComponent<RectTransform>();
 		RectTransform component2 = m_dragItemObj.GetComponent<RectTransform>();
 		if (m_canvasCamera == null)
 		{
 			m_canvasCamera = transform.GetComponentInParent<Camera>();
 		}
-		if (RectTransformUtility.ScreenPointToLocalPointInRectangle(component, _1, m_canvasCamera, out var localPoint))
+		if (RectTransformUtility.ScreenPointToLocalPointInRectangle(component, p1, m_canvasCamera, out var localPoint))
 		{
 			component2.anchoredPosition = localPoint;
 		}
 	}
 
-	public void HideDragItem(bool _1 = false)
+	public void HideDragItem(bool p1 = false)
 	{
 		CommonUIStateController component = m_dragItemObj.GetComponent<CommonUIStateController>();
 		if (component != null)
 		{
-			component.SetToUIStateExtra("Close", _1, _1: true, delegate
+			component.SetToUIStateExtra("Close", p1, p3: true, (bool flag) =>
 			{
-				m_dragItemRoot.SetActiveSafely(_1: false);
+				m_dragItemRoot.SetActiveSafely(p2: false);
 			});
 		}
 		else
 		{
-			m_dragItemObj.SetActiveSafely(_1: false);
-			m_dragItemRoot.SetActiveSafely(_1: false);
+			m_dragItemObj.SetActiveSafely(p2: false);
+			m_dragItemRoot.SetActiveSafely(p2: false);
 		}
 	}
 
-	public CrosswordMapNodeItemUIController GetDragCrashItem(Vector2 _1)
+	public CrosswordMapNodeItemUIController GetDragCrashItem(Vector2 p1)
 	{
 		RectTransform component = m_mapRoot.GetComponent<RectTransform>();
 		if (m_canvasCamera == null)
 		{
 			m_canvasCamera = transform.GetComponentInParent<Camera>();
 		}
-		if (RectTransformUtility.ScreenPointToLocalPointInRectangle(component, _1, m_canvasCamera, out var localPoint))
+		if (RectTransformUtility.ScreenPointToLocalPointInRectangle(component, p1, m_canvasCamera, out var localPoint))
 		{
 			RectTransform component2 = m_dragItemObj.GetComponent<RectTransform>();
 			localPoint.x -= (component2.pivot.x - 0.5f) * component2.rect.width;
@@ -322,13 +322,13 @@ public class CrosswordMapUIController : UIControllerBase
 		return null;
 	}
 
-	public void ShowOrCloseDicPanel(bool _1, bool _1, int _1 = 0)
+	public void ShowOrCloseDicPanel(bool p1, bool p2, int p3 = 0)
 	{
-		if (_1 && ConfigDataLoader.Instance.GetConfigDataCrosswordMapNodeInfo(_1) != null)
+		if (p1 && ConfigDataLoader.Instance.GetConfigDataCrosswordMapNodeInfo(p3) != null)
 		{
 			foreach (CrosswordMapNodeItemUIController mapNodeItem in m_mapNodeItemList)
 			{
-				if (mapNodeItem.NodeId == _1)
+				if (mapNodeItem.NodeId == p3)
 				{
 					Vector2 localPoint = default;
 					RectTransformUtility.ScreenPointToLocalPointInRectangle(m_detailRect, RectTransformUtility.WorldToScreenPoint(m_canvasCamera, mapNodeItem.Rect.position), m_canvasCamera, out localPoint);
@@ -341,8 +341,8 @@ public class CrosswordMapUIController : UIControllerBase
 				}
 			}
 		}
-		m_wordDicPanelStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1, false);
-		m_viewStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1, false);
+		m_wordDicPanelStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3: false);
+		m_viewStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3: false);
 	}
 
 	private IEnumerator MoveContent()
@@ -363,43 +363,43 @@ public class CrosswordMapUIController : UIControllerBase
 		}
 	}
 
-	private void OnDicItemClick(int _1)
+	private void OnDicItemClick(int p1)
 	{
 		if (EventOnDicItemClick != null)
 		{
-			EventOnDicItemClick(_1);
+			EventOnDicItemClick(p1);
 		}
 	}
 
-	private void OnButtonClick(int _1)
+	private void OnButtonClick(int p1)
 	{
 		if (EventOnItemClick != null)
 		{
-			EventOnItemClick(_1);
+			EventOnItemClick(p1);
 		}
 	}
 
-	private void OnButtonDragStart(int _1)
+	private void OnButtonDragStart(int p1)
 	{
 		if (EventOnItemDragStart != null)
 		{
-			EventOnItemDragStart(_1);
+			EventOnItemDragStart(p1);
 		}
 	}
 
-	private void OnButtonDragging(Vector2 _1)
+	private void OnButtonDragging(Vector2 p1)
 	{
 		if (EventOnItemDragging != null)
 		{
-			EventOnItemDragging(_1);
+			EventOnItemDragging(p1);
 		}
 	}
 
-	private void OnButtonDragEnd(Vector2 _1)
+	private void OnButtonDragEnd(Vector2 p1)
 	{
 		if (EventOnItemDragEnd != null)
 		{
-			EventOnItemDragEnd(_1);
+			EventOnItemDragEnd(p1);
 		}
 	}
 

@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class WuDaoCupProsperityLevelUpUITask(string _1) : UITask("WuDaoCupProsperityLevelUpUITask")
+public class WuDaoCupProsperityLevelUpUITask(string p1) : UITask("WuDaoCupProsperityLevelUpUITask")
 {
 	private const string ParamKey_OldLevel = "OldLevel";
 
@@ -44,24 +44,24 @@ public class WuDaoCupProsperityLevelUpUITask(string _1) : UITask("WuDaoCupProspe
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static WuDaoCupProsperityLevelUpUITask StartUITask(int _1, int _1)
+	public static WuDaoCupProsperityLevelUpUITask StartUITask(int p1, int p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("WuDaoCupProsperityLevelUpUITask");
-		uIIntentCustom.SetParam("OldLevel", _1);
-		uIIntentCustom.SetParam("NewLevel", _1);
+		uIIntentCustom.SetParam("OldLevel", p1);
+		uIIntentCustom.SetParam("NewLevel", p2);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as WuDaoCupProsperityLevelUpUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -100,16 +100,16 @@ public class WuDaoCupProsperityLevelUpUITask(string _1) : UITask("WuDaoCupProspe
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_oldLevel = uIIntentCustom.GetStructParam<int>("OldLevel");
 			m_newLevel = uIIntentCustom.GetStructParam<int>("NewLevel");
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		PlayCloseProcess();
 	}
@@ -118,7 +118,7 @@ public class WuDaoCupProsperityLevelUpUITask(string _1) : UITask("WuDaoCupProspe
 	{
 		if (!(m_mainCtrl == null) && (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume))
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: true);
+			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: true);
 			if (uIProcess != null)
 			{
 				PlayUIProcess(uIProcess);
@@ -133,18 +133,18 @@ public class WuDaoCupProsperityLevelUpUITask(string _1) : UITask("WuDaoCupProspe
 			Pause();
 			return;
 		}
-		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: false);
+		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: false);
 		if (uIProcess == null)
 		{
 			Pause();
 			return;
 		}
-		PlayUIProcess(uIProcess, _1: true, (UIProcess uIProcess2, bool flag) =>
+		PlayUIProcess(uIProcess, p2: true, (UIProcess p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				Pause();
-				Singleton<EventManager>.Instance._0024vNb(EventID.WuDaoCupLevelUpEnd);
+				Singleton<EventManager>.Instance._0024bOb(EventID.WuDaoCupLevelUpEnd);
 			}
 		});
 	}

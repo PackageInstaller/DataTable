@@ -6,9 +6,9 @@ public class DelegateMissionRefreshSharedNetTask : ProjectUNetWorkTansactionTask
 {
 	private int m_missionId;
 
-	public DelegateMissionRefreshSharedNetTask(int _1)
+	public DelegateMissionRefreshSharedNetTask(int p1)
 	{
-		m_missionId = _1;
+		m_missionId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,9 +39,9 @@ public class DelegateMissionRefreshSharedNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnRefreshSharedDelegateMissionAck(int _1)
+	private void OnRefreshSharedDelegateMissionAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

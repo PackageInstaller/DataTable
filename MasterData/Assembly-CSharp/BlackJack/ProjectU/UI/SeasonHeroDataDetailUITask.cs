@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SeasonHeroDataDetailUITask(string _1) : UITask(typeof(SeasonHeroDataDetailUITask).Name)
+public sealed class SeasonHeroDataDetailUITask(string p1) : UITask(typeof(SeasonHeroDataDetailUITask).Name)
 {
 	private int m_seasonId;
 
@@ -39,27 +39,27 @@ public sealed class SeasonHeroDataDetailUITask(string _1) : UITask(typeof(Season
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SeasonHeroDataDetailUITask StartUITask(int _1, int _1)
+	public static SeasonHeroDataDetailUITask StartUITask(int p1, int p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("SeasonHeroDataDetailUITask");
-		uIIntentCustom.SetParam("seasonId", _1);
-		uIIntentCustom.SetParam("charId", _1);
+		uIIntentCustom.SetParam("seasonId", p1);
+		uIIntentCustom.SetParam("charId", p2);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as SeasonHeroDataDetailUITask;
 	}
 
-	private void ExtractParam(UIIntentCustom _1)
+	private void ExtractParam(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_seasonId = _1.GetStructParam<int>("seasonId");
-			m_charId = _1.GetStructParam<int>("charId");
+			m_seasonId = p1.GetStructParam<int>("seasonId");
+			m_charId = p1.GetStructParam<int>("charId");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		ExtractParam(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -72,10 +72,10 @@ public sealed class SeasonHeroDataDetailUITask(string _1) : UITask(typeof(Season
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		ExtractParam(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()

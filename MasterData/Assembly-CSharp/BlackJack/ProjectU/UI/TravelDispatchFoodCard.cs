@@ -43,37 +43,37 @@ public class TravelDispatchFoodCard : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
-	public void SetCardClickListener(Action<UIControllerBase> _1)
+	public void SetCardClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btnCard", _1);
+		SetButtonClickListener("m_btnCard", p1);
 	}
 
-	public void SetFoodInfo(ConfigDataItemInfo _1, ConfigDataHomeTravelFoodFixInfo _1, int _1, int _1)
+	public void SetFoodInfo(ConfigDataItemInfo p1, ConfigDataHomeTravelFoodFixInfo p2, int p3, int p4)
 	{
-		m_foodId = _1.ID;
-		m_foodCount = _1;
-		m_foodCountOriginal = _1;
-		m_foodIcon.sprite = AssetUtility.GetSprite(_1.ItemIcon);
-		m_txtName.SetTextSafely(ConfigDataUtils._0024MGb(_1.ItemNameStrKey));
+		m_foodId = p1.ID;
+		m_foodCount = p3;
+		m_foodCountOriginal = p4;
+		m_foodIcon.sprite = AssetUtility.GetSprite(p1.ItemIcon);
+		m_txtName.SetTextSafely(ConfigDataUtils._0024Shb(p1.ItemNameStrKey));
 		m_txtNum.SetTextSafely(m_foodCount);
-		m_txtDesc.SetTextSafely(_1.GetLocDesc());
+		m_txtDesc.SetTextSafely(p2.GetLocDesc());
 		m_stateCtrl.SetToUIStateExtra((m_foodCountOriginal > 0) ? "Normal" : "Gray");
 	}
 
-	public bool ModifyFoodCount(int _1)
+	public bool ModifyFoodCount(int p1)
 	{
 		bool result = false;
-		int num = m_foodCount + _1;
+		int num = m_foodCount + p1;
 		if (num >= 0)
 		{
 			result = true;
 			m_foodCount = num;
-			TravelUITask.Log("modified " + _1);
+			TravelUITask.Log("modified " + p1);
 		}
 		m_txtNum.SetTextSafely(m_foodCount);
 		m_stateCtrl.SetToUIStateExtra((m_foodCountOriginal > 0) ? "Normal" : "Gray");

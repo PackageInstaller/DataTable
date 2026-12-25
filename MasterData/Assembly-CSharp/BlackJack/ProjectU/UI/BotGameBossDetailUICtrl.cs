@@ -49,16 +49,16 @@ public class BotGameBossDetailUICtrl : UIControllerBase
 		}
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
 	public void UpdateView()
 	{
-		int num = GameStaticVar.gamePlayer._0024RkD();
-		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(num);
+		int p = GameStaticVar.gamePlayer._0024TlD();
+		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(p);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataBotGameEntryInfo.BattleSceneId);
 		RepeatedField<int> strategies = ConfigDataLoader.Instance.GetConfigDataStrategyInfo(configDataBattleSceneInfo.Strategy).Strategies;
 		int i;
@@ -69,20 +69,20 @@ public class BotGameBossDetailUICtrl : UIControllerBase
 				GameObject item = GameObjectUtility.CloneGameObject(m_strategyGroup, m_strategyGroup.transform.parent);
 				m_strategyGoList.Add(item);
 			}
-			GameObject gameObject = m_strategyGoList.get_Item(i);
-			gameObject.SetActiveSafely(_1: true);
+			GameObject p2 = m_strategyGoList.get_Item(i);
+			p2.SetActiveSafely(p2: true);
 			ConfigDataStrategyContent configDataStrategyContent = ConfigDataLoader.Instance.GetConfigDataStrategyContent(strategies.get_Item(i));
-			gameObject.FindChild("TopicText").GetComponent<Text>().SetTextSafely(configDataStrategyContent.Title);
-			gameObject.FindChild("Text").GetComponent<Text>().SetTextSafely(configDataStrategyContent.Desc);
+			p2.FindChild("TopicText").GetComponent<Text>().SetTextSafely(configDataStrategyContent.Title);
+			p2.FindChild("Text").GetComponent<Text>().SetTextSafely(configDataStrategyContent.Desc);
 		}
 		for (; i < m_strategyGoList.Count; i++)
 		{
-			m_strategyGoList.get_Item(i).SetActiveSafely(_1: false);
+			m_strategyGoList.get_Item(i).SetActiveSafely(p2: false);
 		}
 		if (m_bossActor == null)
 		{
-			m_bossActor = StaticActor.Builder._0024OoB(configDataBotGameEntryInfo.OutBattleBossId, ConfigDataCharacterLevelInfo.CharLevelMax) as StaticActor;
+			m_bossActor = StaticActor.Builder._0024xOB(configDataBotGameEntryInfo.OutBattleBossId, ConfigDataCharacterLevelInfo.CharLevelMax) as StaticActor;
 		}
-		m_skillDescUICtrl.SkillDescUpdateAndShow(m_bossActor, false, false);
+		m_skillDescUICtrl.SkillDescUpdateAndShow(m_bossActor, p2: false, p3: false);
 	}
 }

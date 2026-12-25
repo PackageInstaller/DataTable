@@ -15,19 +15,19 @@ public class MoziRoadScoreHelper
 
 	private static ProjectUPlayerContext playerCtx => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public static int GetMaxScore(int _1, int _1, int _1)
+	public static int GetMaxScore(int p1, int p2, int p3)
 	{
 		int num = 0;
 		ConfigDataMoziBossInfo configDataMoziBossInfo = null;
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			if (_1 == 0)
+			if (p3 == 0)
 			{
 				return 0;
 			}
 			foreach (ConfigDataMoziBossInfo value in ConfigDataLoader.Instance.GetAllConfigDataMoziBossInfo().Values)
 			{
-				if (value.ContentId == _1 && value.Core == _1)
+				if (value.ContentId == p2 && value.Core == p3)
 				{
 					configDataMoziBossInfo = value;
 					break;
@@ -36,7 +36,7 @@ public class MoziRoadScoreHelper
 		}
 		else
 		{
-			configDataMoziBossInfo = ConfigDataLoader.Instance.GetConfigDataMoziBossInfo(_1);
+			configDataMoziBossInfo = ConfigDataLoader.Instance.GetConfigDataMoziBossInfo(p1);
 			if (configDataMoziBossInfo != null)
 			{
 				if (configDataMoziBossInfo.Unit1 > 0)
@@ -83,9 +83,9 @@ public class MoziRoadScoreHelper
 		return num2;
 	}
 
-	public static int GetTotalScore(int _1)
+	public static int GetTotalScore(int p1)
 	{
-		ConfigDataMoziBossInfo configDataMoziBossInfo = ConfigDataLoader.Instance.GetConfigDataMoziBossInfo(_1);
+		ConfigDataMoziBossInfo configDataMoziBossInfo = ConfigDataLoader.Instance.GetConfigDataMoziBossInfo(p1);
 		if (configDataMoziBossInfo == null)
 		{
 			return 0;
@@ -99,14 +99,14 @@ public class MoziRoadScoreHelper
 		int num = 0;
 		foreach (MoziRoadScoreBase value in m_scoreGetterDic.Values)
 		{
-			num += value.GetScore(configDataMoziBossScore, GetParam(_1, value.scoreType));
+			num += value.GetScore(configDataMoziBossScore, GetParam(p1, value.scoreType));
 		}
 		return num;
 	}
 
-	public static int GetScore(int _1, MoziRoadScoreType _1)
+	public static int GetScore(int p1, MoziRoadScoreType p2)
 	{
-		ConfigDataMoziBossInfo configDataMoziBossInfo = ConfigDataLoader.Instance.GetConfigDataMoziBossInfo(_1);
+		ConfigDataMoziBossInfo configDataMoziBossInfo = ConfigDataLoader.Instance.GetConfigDataMoziBossInfo(p1);
 		if (configDataMoziBossInfo == null)
 		{
 			return 0;
@@ -117,27 +117,27 @@ public class MoziRoadScoreHelper
 			return 0;
 		}
 		InitScoreGetterDic();
-		if (m_scoreGetterDic.TryGetValue(_1, out var value))
+		if (m_scoreGetterDic.TryGetValue(p2, out var value))
 		{
-			return value.GetScore(configDataMoziBossScore, GetParam(_1, value.scoreType));
+			return value.GetScore(configDataMoziBossScore, GetParam(p1, value.scoreType));
 		}
 		return 0;
 	}
 
-	private static int[] GetParam(int _1, MoziRoadScoreType _1)
+	private static int[] GetParam(int p1, MoziRoadScoreType p2)
 	{
 		for (int i = 0; i < m_params.Length; i++)
 		{
 			m_params[i] = 0;
 		}
-		switch (_1)
+		switch (p2)
 		{
 		case MoziRoadScoreType.Kill:
 			m_params[0] = 1;
 			break;
 		case MoziRoadScoreType.SkillCount:
 		{
-			ConfigDataMoziBossInfo configDataMoziBossInfo = ConfigDataLoader.Instance.GetConfigDataMoziBossInfo(_1);
+			ConfigDataMoziBossInfo configDataMoziBossInfo = ConfigDataLoader.Instance.GetConfigDataMoziBossInfo(p1);
 			if (configDataMoziBossInfo != null)
 			{
 				int num = 0;
@@ -160,7 +160,7 @@ public class MoziRoadScoreHelper
 		case MoziRoadScoreType.Turn:
 			if (Singleton<BattleManager>.HasInstance)
 			{
-				m_params[0] = Singleton<BattleManager>.Instance.mainBattle._0024izC() + 1;
+				m_params[0] = Singleton<BattleManager>.Instance.mainBattle._0024jad() + 1;
 			}
 			break;
 		case MoziRoadScoreType.SurvivalCount:
@@ -169,7 +169,7 @@ public class MoziRoadScoreHelper
 				BattleTeamBase hostTeam = TeamUtility.GetHostTeam();
 				if (hostTeam != null)
 				{
-					m_params[0] = Singleton<BattleManager>.Instance.mainBattle._0024NUC(hostTeam._0024oHA());
+					m_params[0] = Singleton<BattleManager>.Instance.mainBattle._0024oVC(hostTeam._0024CiA());
 				}
 			}
 			break;

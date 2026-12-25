@@ -11,10 +11,10 @@ public class FarmCancelPlaneNetTask : NetWorkTaskBase
 
 	public List<BagItem> m_returnItems;
 
-	public FarmCancelPlaneNetTask(int _1, int _1)
+	public FarmCancelPlaneNetTask(int p1, int p2)
 	{
-		m_buildingId = _1;
-		m_landIndex = _1;
+		m_buildingId = p1;
+		m_landIndex = p2;
 	}
 
 	protected override void UnregisterNetworkEvent()
@@ -35,10 +35,10 @@ public class FarmCancelPlaneNetTask : NetWorkTaskBase
 		return m_playerContext.SendHomePlantCancelReq(m_buildingId, m_landIndex);
 	}
 
-	private void OnHomePlantCancelAck(int _1, List<BagItem> _1)
+	private void OnHomePlantCancelAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_returnItems = _1;
+		Result = p1;
+		m_returnItems = p2;
 		OnTransactionComplete();
 	}
 }

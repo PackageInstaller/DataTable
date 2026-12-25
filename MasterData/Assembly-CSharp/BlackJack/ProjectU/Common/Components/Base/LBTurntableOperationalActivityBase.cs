@@ -4,30 +4,30 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class LBTurntableOperationalActivityBase : LBOperationalActivityBase, ILBTurntableOperationalActivityBase, ILBOperationalActivityBase
 {
-	private readonly TurntableOperationalActivityInfo _0024fNb;
+	private readonly TurntableOperationalActivityInfo _0024Cob;
 
-	public LBTurntableOperationalActivityBase(TurntableOperationalActivityInfo _1, ILBOperationalActivityEnv _1)
-		: base(_1, _1)
+	public LBTurntableOperationalActivityBase(TurntableOperationalActivityInfo p1, ILBOperationalActivityEnv p2)
+		: base(p1, p2)
 	{
-		_0024fNb = _1;
+		_0024Cob = p1;
 	}
 
-	public int _0024aje()
+	public int _0024pke()
 	{
-		return _0024fNb.AccLotteryTimes;
+		return _0024Cob.AccLotteryTimes;
 	}
 
-	public IEnumerable<int> _0024Aje()
+	public IEnumerable<int> _0024Pke()
 	{
-		return _0024fNb.RewardIds;
+		return _0024Cob.RewardIds;
 	}
 
-	public int _0024bje()
+	public int _0024qke()
 	{
-		if (_0024QIe().OperationalActivityParms.Count == 0)
+		if (_0024Fke().OperationalActivityParms.Count == 0)
 		{
 			return 0;
 		}
-		return _0024QIe().OperationalActivityParms.get_Item(0).P1;
+		return _0024Fke().OperationalActivityParms.get_Item(0).P1;
 	}
 }

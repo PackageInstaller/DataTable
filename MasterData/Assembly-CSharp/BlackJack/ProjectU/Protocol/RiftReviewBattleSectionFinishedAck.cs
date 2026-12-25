@@ -133,19 +133,19 @@ public sealed class RiftReviewBattleSectionFinishedAck : IMessage<RiftReviewBatt
 	}
 
 	[DebuggerNonUserCode]
-	public RiftReviewBattleSectionFinishedAck(RiftReviewBattleSectionFinishedAck _1)
+	public RiftReviewBattleSectionFinishedAck(RiftReviewBattleSectionFinishedAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		SectionId_ = _1.SectionId_;
-		IsWin_ = _1.IsWin_;
-		Rewards_ = _1.Rewards_.Clone();
-		BattleTreasures_ = _1.BattleTreasures_.Clone();
-		AchievementIds_ = _1.AchievementIds_.Clone();
-		TreasureRewards_ = _1.TreasureRewards_.Clone();
-		AchievementRewards_ = _1.AchievementRewards_.Clone();
-		RecordRewards_ = _1.RecordRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		SectionId_ = p1.SectionId_;
+		IsWin_ = p1.IsWin_;
+		Rewards_ = p1.Rewards_.Clone();
+		BattleTreasures_ = p1.BattleTreasures_.Clone();
+		AchievementIds_ = p1.AchievementIds_.Clone();
+		TreasureRewards_ = p1.TreasureRewards_.Clone();
+		AchievementRewards_ = p1.AchievementRewards_.Clone();
+		RecordRewards_ = p1.RecordRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,59 +155,59 @@ public sealed class RiftReviewBattleSectionFinishedAck : IMessage<RiftReviewBatt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as RiftReviewBattleSectionFinishedAck);
+		return Equals(p1 as RiftReviewBattleSectionFinishedAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(RiftReviewBattleSectionFinishedAck _1)
+	public bool Equals(RiftReviewBattleSectionFinishedAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (SectionId != _1.SectionId)
+		if (SectionId != p1.SectionId)
 		{
 			return false;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		if (!BattleTreasures_.Equals(_1.BattleTreasures_))
+		if (!BattleTreasures_.Equals(p1.BattleTreasures_))
 		{
 			return false;
 		}
-		if (!AchievementIds_.Equals(_1.AchievementIds_))
+		if (!AchievementIds_.Equals(p1.AchievementIds_))
 		{
 			return false;
 		}
-		if (!TreasureRewards_.Equals(_1.TreasureRewards_))
+		if (!TreasureRewards_.Equals(p1.TreasureRewards_))
 		{
 			return false;
 		}
-		if (!AchievementRewards_.Equals(_1.AchievementRewards_))
+		if (!AchievementRewards_.Equals(p1.AchievementRewards_))
 		{
 			return false;
 		}
-		if (!RecordRewards_.Equals(_1.RecordRewards_))
+		if (!RecordRewards_.Equals(p1.RecordRewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -246,32 +246,32 @@ public sealed class RiftReviewBattleSectionFinishedAck : IMessage<RiftReviewBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (SectionId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SectionId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SectionId);
 		}
 		if (IsWin)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsWin);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
-		BattleTreasures_.WriteTo(_1, _repeated_BattleTreasures_codec);
-		AchievementIds_.WriteTo(_1, _repeated_AchievementIds_codec);
-		TreasureRewards_.WriteTo(_1, _repeated_TreasureRewards_codec);
-		AchievementRewards_.WriteTo(_1, _repeated_AchievementRewards_codec);
-		RecordRewards_.WriteTo(_1, _repeated_RecordRewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
+		BattleTreasures_.WriteTo(p1, _repeated_BattleTreasures_codec);
+		AchievementIds_.WriteTo(p1, _repeated_AchievementIds_codec);
+		TreasureRewards_.WriteTo(p1, _repeated_TreasureRewards_codec);
+		AchievementRewards_.WriteTo(p1, _repeated_AchievementRewards_codec);
+		RecordRewards_.WriteTo(p1, _repeated_RecordRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -305,71 +305,71 @@ public sealed class RiftReviewBattleSectionFinishedAck : IMessage<RiftReviewBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(RiftReviewBattleSectionFinishedAck _1)
+	public void MergeFrom(RiftReviewBattleSectionFinishedAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.SectionId != 0)
+			if (p1.SectionId != 0)
 			{
-				SectionId = _1.SectionId;
+				SectionId = p1.SectionId;
 			}
-			if (_1.IsWin)
+			if (p1.IsWin)
 			{
-				IsWin = _1.IsWin;
+				IsWin = p1.IsWin;
 			}
-			Rewards_.Add(_1.Rewards_);
-			BattleTreasures_.Add(_1.BattleTreasures_);
-			AchievementIds_.Add(_1.AchievementIds_);
-			TreasureRewards_.Add(_1.TreasureRewards_);
-			AchievementRewards_.Add(_1.AchievementRewards_);
-			RecordRewards_.Add(_1.RecordRewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Rewards_.Add(p1.Rewards_);
+			BattleTreasures_.Add(p1.BattleTreasures_);
+			AchievementIds_.Add(p1.AchievementIds_);
+			TreasureRewards_.Add(p1.TreasureRewards_);
+			AchievementRewards_.Add(p1.AchievementRewards_);
+			RecordRewards_.Add(p1.RecordRewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				SectionId = _1.ReadInt32();
+				SectionId = p1.ReadInt32();
 				break;
 			case 24u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 34u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			case 40u:
 			case 42u:
-				BattleTreasures_.AddEntriesFrom(_1, _repeated_BattleTreasures_codec);
+				BattleTreasures_.AddEntriesFrom(p1, _repeated_BattleTreasures_codec);
 				break;
 			case 48u:
 			case 50u:
-				AchievementIds_.AddEntriesFrom(_1, _repeated_AchievementIds_codec);
+				AchievementIds_.AddEntriesFrom(p1, _repeated_AchievementIds_codec);
 				break;
 			case 58u:
-				TreasureRewards_.AddEntriesFrom(_1, _repeated_TreasureRewards_codec);
+				TreasureRewards_.AddEntriesFrom(p1, _repeated_TreasureRewards_codec);
 				break;
 			case 66u:
-				AchievementRewards_.AddEntriesFrom(_1, _repeated_AchievementRewards_codec);
+				AchievementRewards_.AddEntriesFrom(p1, _repeated_AchievementRewards_codec);
 				break;
 			case 74u:
-				RecordRewards_.AddEntriesFrom(_1, _repeated_RecordRewards_codec);
+				RecordRewards_.AddEntriesFrom(p1, _repeated_RecordRewards_codec);
 				break;
 			}
 		}

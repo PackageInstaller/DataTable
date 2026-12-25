@@ -37,7 +37,7 @@ internal class SouShenLocalDataManager : SingletonLocalDataManager<SouShenLocalD
 		set
 		{
 			m_localData.m_pvpReturnToCamp = value;
-			Save(_1: true);
+			Save(p1: true);
 		}
 	}
 
@@ -45,7 +45,7 @@ internal class SouShenLocalDataManager : SingletonLocalDataManager<SouShenLocalD
 
 	protected override string GetRealPrefKey()
 	{
-		string arg = GameStaticVar.gamePlayer._0024ojD();
+		string arg = GameStaticVar.gamePlayer._0024qkD();
 		return $"SouShen_{arg}";
 	}
 
@@ -61,49 +61,49 @@ internal class SouShenLocalDataManager : SingletonLocalDataManager<SouShenLocalD
 		Singleton<SouShenLocalDataManager>.DestroyInstance();
 	}
 
-	public bool GetPositionByAreaId(int _1, out SouShenAreaSaveData _1)
+	public bool GetPositionByAreaId(int p1, out SouShenAreaSaveData p2)
 	{
-		return m_localData.m_area2InfoDic.TryGetValue(_1, out _1);
+		return m_localData.m_area2InfoDic.TryGetValue(p1, out p2);
 	}
 
-	public void SavePositionByAreaId(int _1, Vector3 _1, long _1, int _1)
+	public void SavePositionByAreaId(int p1, Vector3 p2, long p3, int p4)
 	{
-		m_localData.m_lastEnterArea = _1;
-		if (!GetPositionByAreaId(_1, out var _2))
+		m_localData.m_lastEnterArea = p1;
+		if (!GetPositionByAreaId(p1, out var p5))
 		{
-			_2 = new SouShenAreaSaveData();
+			p5 = new SouShenAreaSaveData();
 		}
-		_2.m_position = _1;
-		_2.m_time = _1;
-		_2.m_placeId = _1;
-		m_localData.m_area2InfoDic.set_Item(_1, _2);
+		p5.m_position = p2;
+		p5.m_time = p3;
+		p5.m_placeId = p4;
+		m_localData.m_area2InfoDic.set_Item(p1, p5);
 		Save();
 	}
 
-	public void SaveRandomValueByEventId(int _1, int _1, int _1)
+	public void SaveRandomValueByEventId(int p1, int p2, int p3)
 	{
-		m_localData.m_eventId2RandomValue.set_Item(_1, _1 | (_1 << 16));
+		m_localData.m_eventId2RandomValue.set_Item(p1, p2 | (p3 << 16));
 		Save();
 	}
 
-	public bool GetRandomValueByEventId(int _1, out int _1, out int _1)
+	public bool GetRandomValueByEventId(int p1, out int p2, out int p3)
 	{
-		if (m_localData.m_eventId2RandomValue.TryGetValue(_1, out _1))
+		if (m_localData.m_eventId2RandomValue.TryGetValue(p1, out p3))
 		{
-			_1 &= 0xFFFF;
-			_1 >>= 16;
+			p2 = p3 & 0xFFFF;
+			p3 >>= 16;
 			return true;
 		}
-		_1 = 0;
-		_1 = 0;
+		p2 = 0;
+		p3 = 0;
 		return false;
 	}
 
-	public void RemoveRandomValueByEventId(int _1)
+	public void RemoveRandomValueByEventId(int p1)
 	{
-		if (m_localData.m_eventId2RandomValue.ContainsKey(_1))
+		if (m_localData.m_eventId2RandomValue.ContainsKey(p1))
 		{
-			m_localData.m_eventId2RandomValue.Remove(_1);
+			m_localData.m_eventId2RandomValue.Remove(p1);
 			Save();
 		}
 	}
@@ -113,46 +113,46 @@ internal class SouShenLocalDataManager : SingletonLocalDataManager<SouShenLocalD
 		return m_localData.m_dayPeriod;
 	}
 
-	public void SaveDayPeriod(int _1)
+	public void SaveDayPeriod(int p1)
 	{
-		m_localData.m_dayPeriod = _1;
+		m_localData.m_dayPeriod = p1;
 		Save();
 	}
 
-	public int GetPvpSelectedMatchGroupId(SouShenPVPCardGroupSelectType _1)
+	public int GetPvpSelectedMatchGroupId(SouShenPVPCardGroupSelectType p1)
 	{
-		if (m_localData.m_pvpSelectedMatchGroupIdDic.ContainsKey(_1))
+		if (m_localData.m_pvpSelectedMatchGroupIdDic.ContainsKey(p1))
 		{
-			return m_localData.m_pvpSelectedMatchGroupIdDic.get_Item(_1);
+			return m_localData.m_pvpSelectedMatchGroupIdDic.get_Item(p1);
 		}
 		return 0;
 	}
 
-	public void SavePvpSelectedMatchGroupId(SouShenPVPCardGroupSelectType _1, int _1)
+	public void SavePvpSelectedMatchGroupId(SouShenPVPCardGroupSelectType p1, int p2)
 	{
-		m_localData.m_pvpSelectedMatchGroupIdDic.set_Item(_1, _1);
-		Save(_1: true);
+		m_localData.m_pvpSelectedMatchGroupIdDic.set_Item(p1, p2);
+		Save(p1: true);
 	}
 
-	public void SaveLocalCharCardSkill(int _1, List<int> _1)
+	public void SaveLocalCharCardSkill(int p1, List<int> p2)
 	{
-		m_localData.m_characterCardSelectSkillLockDic.set_Item(_1, _1);
-		Save(_1: true);
+		m_localData.m_characterCardSelectSkillLockDic.set_Item(p1, p2);
+		Save(p1: true);
 	}
 
-	public List<int> GetLocalCharCardSkill(int _1)
+	public List<int> GetLocalCharCardSkill(int p1)
 	{
-		if (m_localData.m_characterCardSelectSkillLockDic.ContainsKey(_1))
+		if (m_localData.m_characterCardSelectSkillLockDic.ContainsKey(p1))
 		{
-			return m_localData.m_characterCardSelectSkillLockDic.get_Item(_1);
+			return m_localData.m_characterCardSelectSkillLockDic.get_Item(p1);
 		}
 		return new List<int>();
 	}
 
-	public void SetNextPuzzleFreezeTime(int _1, int _1)
+	public void SetNextPuzzleFreezeTime(int p1, int p2)
 	{
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		DateTime value = currServerTime.AddSeconds(_1);
+		DateTime value = currServerTime.AddSeconds(p2);
 		Dictionary<int, DateTime> puzzleFreezeTime = m_localData.m_puzzleFreezeTime;
 		m_localData.m_puzzleFreezeTime.Clear();
 		foreach (KeyValuePair<int, DateTime> item in puzzleFreezeTime)
@@ -162,15 +162,15 @@ internal class SouShenLocalDataManager : SingletonLocalDataManager<SouShenLocalD
 				m_localData.m_puzzleFreezeTime.set_Item(item.Key, item.Value);
 			}
 		}
-		m_localData.m_puzzleFreezeTime.set_Item(_1, value);
-		Save(_1: true);
+		m_localData.m_puzzleFreezeTime.set_Item(p1, value);
+		Save(p1: true);
 	}
 
-	public DateTime GetPuzzleFreezeTime(int _1)
+	public DateTime GetPuzzleFreezeTime(int p1)
 	{
-		if (m_localData.m_puzzleFreezeTime.ContainsKey(_1))
+		if (m_localData.m_puzzleFreezeTime.ContainsKey(p1))
 		{
-			return m_localData.m_puzzleFreezeTime.get_Item(_1);
+			return m_localData.m_puzzleFreezeTime.get_Item(p1);
 		}
 		return DateTime.MinValue;
 	}

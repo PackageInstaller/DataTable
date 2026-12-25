@@ -11,21 +11,21 @@ public struct RewardToastData : IToastData
 
 	public int ItemCount;
 
-	public RewardToastData(int _1, int _1)
+	public RewardToastData(int p1, int p2)
 	{
-		ItemId = _1;
-		ItemCount = _1;
+		ItemId = p1;
+		ItemCount = p2;
 	}
 
-	public RewardToastData(ItemInfo _1)
+	public RewardToastData(ItemInfo p1)
 	{
-		ItemId = _1.ItemId;
-		ItemCount = _1.Count;
+		ItemId = p1.ItemId;
+		ItemCount = p1.Count;
 	}
 
-	public RewardToastData(BagItem _1)
+	public RewardToastData(BagItem p1)
 	{
-		ItemId = _1.m_itemId;
-		ItemCount = _1.m_count;
+		ItemId = p1.m_itemId;
+		ItemCount = p1.m_count;
 	}
 }

@@ -97,15 +97,15 @@ public sealed class ConfigDataGDTribulationMapFxInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGDTribulationMapFxInfo(ConfigDataGDTribulationMapFxInfo _1)
+	public ConfigDataGDTribulationMapFxInfo(ConfigDataGDTribulationMapFxInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RootName_ = _1.RootName_;
-		GroupId_ = _1.GroupId_;
-		ShowCond_ = _1.ShowCond_.Clone();
-		HideCond_ = _1.HideCond_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RootName_ = p1.RootName_;
+		GroupId_ = p1.GroupId_;
+		ShowCond_ = p1.ShowCond_.Clone();
+		HideCond_ = p1.HideCond_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ConfigDataGDTribulationMapFxInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGDTribulationMapFxInfo);
+		return Equals(p1 as ConfigDataGDTribulationMapFxInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGDTribulationMapFxInfo _1)
+	public bool Equals(ConfigDataGDTribulationMapFxInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (RootName != _1.RootName)
+		if (RootName != p1.RootName)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (!ShowCond_.Equals(_1.ShowCond_))
+		if (!ShowCond_.Equals(p1.ShowCond_))
 		{
 			return false;
 		}
-		if (!HideCond_.Equals(_1.HideCond_))
+		if (!HideCond_.Equals(p1.HideCond_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ConfigDataGDTribulationMapFxInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (RootName.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(RootName);
+			p1.WriteRawTag(26);
+			p1.WriteString(RootName);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(GroupId);
 		}
-		ShowCond_.WriteTo(_1, _repeated_ShowCond_codec);
-		HideCond_.WriteTo(_1, _repeated_HideCond_codec);
+		ShowCond_.WriteTo(p1, _repeated_ShowCond_codec);
+		HideCond_.WriteTo(p1, _repeated_HideCond_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,28 +237,28 @@ public sealed class ConfigDataGDTribulationMapFxInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGDTribulationMapFxInfo _1)
+	public void MergeFrom(ConfigDataGDTribulationMapFxInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.RootName.Length != 0)
+		if (p1.RootName.Length != 0)
 		{
-			RootName = _1.RootName;
+			RootName = p1.RootName;
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
 		if (ShowCond_ == CommonFields.DefaultConditionInfos)
 		{
 			ShowCond_ = CommonFields.TempConditionInfos;
-			ShowCond_.Add(_1.ShowCond_);
+			ShowCond_.Add(p1.ShowCond_);
 			if (ShowCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -270,12 +270,12 @@ public sealed class ConfigDataGDTribulationMapFxInfo : IMessage<ConfigDataGDTrib
 		}
 		else
 		{
-			ShowCond_.Add(_1.ShowCond_);
+			ShowCond_.Add(p1.ShowCond_);
 		}
 		if (HideCond_ == CommonFields.DefaultConditionInfos)
 		{
 			HideCond_ = CommonFields.TempConditionInfos;
-			HideCond_.Add(_1.HideCond_);
+			HideCond_.Add(p1.HideCond_);
 			if (HideCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -287,36 +287,36 @@ public sealed class ConfigDataGDTribulationMapFxInfo : IMessage<ConfigDataGDTrib
 		}
 		else
 		{
-			HideCond_.Add(_1.HideCond_);
+			HideCond_.Add(p1.HideCond_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				RootName = string.Intern(_1.ReadString());
+				RootName = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 42u:
 				if (ShowCond_ == CommonFields.DefaultConditionInfos)
 				{
 					ShowCond_ = CommonFields.TempConditionInfos;
-					ShowCond_.AddEntriesFrom(_1, _repeated_ShowCond_codec);
+					ShowCond_.AddEntriesFrom(p1, _repeated_ShowCond_codec);
 					if (ShowCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -328,14 +328,14 @@ public sealed class ConfigDataGDTribulationMapFxInfo : IMessage<ConfigDataGDTrib
 				}
 				else
 				{
-					ShowCond_.AddEntriesFrom(_1, _repeated_ShowCond_codec);
+					ShowCond_.AddEntriesFrom(p1, _repeated_ShowCond_codec);
 				}
 				break;
 			case 50u:
 				if (HideCond_ == CommonFields.DefaultConditionInfos)
 				{
 					HideCond_ = CommonFields.TempConditionInfos;
-					HideCond_.AddEntriesFrom(_1, _repeated_HideCond_codec);
+					HideCond_.AddEntriesFrom(p1, _repeated_HideCond_codec);
 					if (HideCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -347,7 +347,7 @@ public sealed class ConfigDataGDTribulationMapFxInfo : IMessage<ConfigDataGDTrib
 				}
 				else
 				{
-					HideCond_.AddEntriesFrom(_1, _repeated_HideCond_codec);
+					HideCond_.AddEntriesFrom(p1, _repeated_HideCond_codec);
 				}
 				break;
 			}

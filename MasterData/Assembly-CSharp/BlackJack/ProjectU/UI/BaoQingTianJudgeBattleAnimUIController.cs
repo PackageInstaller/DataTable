@@ -11,10 +11,10 @@ public class BaoQingTianJudgeBattleAnimUIController : UIControllerBase
 	public UIProcess CreateBattleStartUIProcess()
 	{
 		gameObject.SetActive(value: true);
-		UIPlayingEffectInfo[] array = new UIPlayingEffectInfo[1]
+		UIPlayingEffectInfo[] p = new UIPlayingEffectInfo[1]
 		{
 			new UIPlayingEffectInfo(m_commonUIStateController, "Show")
 		};
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, array);
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, p);
 	}
 }

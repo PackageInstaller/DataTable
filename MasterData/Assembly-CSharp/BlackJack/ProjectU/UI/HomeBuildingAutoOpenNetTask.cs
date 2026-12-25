@@ -29,9 +29,9 @@ public sealed class HomeBuildingAutoOpenNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendHomeAutoOpenReq();
 	}
 
-	private void OnHomeAutoOpenAck(int _1)
+	private void OnHomeAutoOpenAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

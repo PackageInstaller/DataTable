@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
+public class AtlasUITask(string p1) : UITask(typeof(AtlasUITask).Name)
 {
 	private enum PipeLineStateMaskType
 	{
@@ -110,30 +110,30 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static AtlasUITask ShowAtlasUITask(UIIntent _1 = null, Action _1 = null)
+	public static AtlasUITask ShowAtlasUITask(UIIntent p1 = null, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "AtlasUITask");
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as AtlasUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, "AtlasUITask");
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) as AtlasUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		bool result = base.OnStart(_1, _1);
-		InitDataFromUIIntent(_1);
+		bool result = base.OnStart(p1, p2);
+		InitDataFromUIIntent(p1);
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		return result;
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentReturnable uIIntentReturnable && uIIntentReturnable.PrevTaskIntent.TargetTaskName == typeof(CampBookUITask).Name && CampBookUITask.Instance != null && CampBookUITask.Instance.State == TaskState.Paused && uIIntentReturnable.PrevTaskIntent is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentReturnable uIIntentReturnable && uIIntentReturnable.PrevTaskIntent.TargetTaskName == typeof(CampBookUITask).Name && CampBookUITask.Instance != null && CampBookUITask.Instance.State == TaskState.Paused && uIIntentReturnable.PrevTaskIntent is UIIntentCustom uIIntentCustom)
 		{
 			uIIntentCustom.SetParam("GameFunctionType", GameFunctionType.GameFunctionType_Atlas);
 			CampBookUITask.Instance.Resume(uIIntentCustom);
 		}
-		InitDataFromUIIntent(_1);
+		InitDataFromUIIntent(p1);
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -178,9 +178,9 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: true);
-			UIProcess uIProcess2 = m_frontUICtrl.CreateUIProcess(_1: true);
-			uIProcess.AddChild(uIProcess2);
+			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: true);
+			UIProcess p = m_frontUICtrl.CreateUIProcess(p1: true);
+			uIProcess.AddChild(p);
 			PlayUIProcess(uIProcess);
 		}
 		if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.SwitchScroll))
@@ -213,7 +213,7 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 		}
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
 		if (m_atlasType == EAtlasType.None)
 		{
@@ -242,7 +242,7 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 			m_mainCtrl.SetButtonClickListener("m_enchantmentButton", OnClickEnchantmentButton);
 			m_mainCtrl.SetButtonClickListener("m_filterButton", OnClickFilterButton);
 			m_mainCtrl.SetButtonClickListener("m_filterSelectedButton", OnClickFilterButton);
-			m_mainCtrl.SetButtonClickListener("m_explainButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_explainButton", (UIControllerBase p1) =>
 			{
 				FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Atlas);
 			});
@@ -283,22 +283,22 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 		}
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return GetPipeLineCtx().IsNeedUpdate((int)_1);
+		return GetPipeLineCtx().IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
-	private void OnClickCloseButton(UIControllerBase _1)
+	private void OnClickCloseButton(UIControllerBase p1)
 	{
-		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: false);
-		UIProcess uIProcess2 = m_frontUICtrl.CreateUIProcess(_1: false);
-		uIProcess.AddChild(uIProcess2);
-		PlayUIProcess(uIProcess, _1: true, delegate
+		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: false);
+		UIProcess p2 = m_frontUICtrl.CreateUIProcess(p1: false);
+		uIProcess.AddChild(p2);
+		PlayUIProcess(uIProcess, p2: true, (UIProcess uIProcess2, bool flag) =>
 		{
 			ClearData();
 			Pause();
@@ -310,7 +310,7 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 		});
 	}
 
-	private void OnClickHeroButton(UIControllerBase _1)
+	private void OnClickHeroButton(UIControllerBase p1)
 	{
 		if (m_atlasType != EAtlasType.Hero)
 		{
@@ -326,7 +326,7 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 		}
 	}
 
-	private void OnClickEnchantmentButton(UIControllerBase _1)
+	private void OnClickEnchantmentButton(UIControllerBase p1)
 	{
 		if (m_atlasType != EAtlasType.Enchantment && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_AtlasEquip))
 		{
@@ -342,7 +342,7 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 		}
 	}
 
-	private void OnClickEnchantmentDetailToggleButton(UIControllerBase _1)
+	private void OnClickEnchantmentDetailToggleButton(UIControllerBase p1)
 	{
 		if (m_atlasDetailToggle != EAtlasDetailToggle.EnchantmentDetail && m_atlasType == EAtlasType.Enchantment)
 		{
@@ -353,7 +353,7 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 		}
 	}
 
-	private void OnClickEnchantmentRecommandToggleButton(UIControllerBase _1)
+	private void OnClickEnchantmentRecommandToggleButton(UIControllerBase p1)
 	{
 		if (m_atlasDetailToggle != EAtlasDetailToggle.EnchantmentRecommandHero && m_atlasType == EAtlasType.Enchantment)
 		{
@@ -364,11 +364,11 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 		}
 	}
 
-	private void OnClickFilterButton(UIControllerBase _1)
+	private void OnClickFilterButton(UIControllerBase p1)
 	{
 		if (m_atlasType == EAtlasType.Hero)
 		{
-			List<Type> list = new List<Type>
+			List<Type> p2 = new List<Type>
 			{
 				typeof(Rarity),
 				typeof(ActorSign),
@@ -376,7 +376,7 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 				typeof(OwnStateCharFiltrateType),
 				typeof(BattleAssistCharFiltrateType)
 			};
-			CharacterFiltrateUITask.StartUITask(m_currIntent, m_heroFiltrateInfo, list, () =>
+			CharacterFiltrateUITask.StartUITask(m_currIntent, m_heroFiltrateInfo, p2, () =>
 			{
 				m_atlasDetailToggle = EAtlasDetailToggle.None;
 				m_selectHeroId = 0;
@@ -388,7 +388,7 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 		}
 		else if (m_atlasType == EAtlasType.Enchantment)
 		{
-			List<Type> list2 = new List<Type>
+			List<Type> p3 = new List<Type>
 			{
 				typeof(CharacterEquipType),
 				typeof(CareerType),
@@ -396,7 +396,7 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 				typeof(OwnStateEnchantmentFiltrateType),
 				typeof(SuitStateEnchantmentFiltrateType)
 			};
-			EnchantmentFiltrateUITask.StartUITask(m_currIntent, m_enchantmentFiltrateInfo, list2, () =>
+			EnchantmentFiltrateUITask.StartUITask(m_currIntent, m_enchantmentFiltrateInfo, p3, () =>
 			{
 				m_atlasDetailToggle = EAtlasDetailToggle.None;
 				m_selectHeroId = 0;
@@ -408,11 +408,11 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 		}
 	}
 
-	private void OnSelectHeroItem(int _1)
+	private void OnSelectHeroItem(int p1)
 	{
 		if (m_atlasType == EAtlasType.Hero)
 		{
-			m_selectHeroId = _1;
+			m_selectHeroId = p1;
 			EnablePipelineStateMask(PipeLineStateMaskType.RefreshSelectHero);
 			if (m_atlasDetailToggle != EAtlasDetailToggle.HeroDetail)
 			{
@@ -423,11 +423,11 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 		}
 	}
 
-	private void OnSelectEnchantmentItem(int _1)
+	private void OnSelectEnchantmentItem(int p1)
 	{
 		if (m_atlasType == EAtlasType.Enchantment)
 		{
-			m_selectEnchantmentId = _1;
+			m_selectEnchantmentId = p1;
 			EnablePipelineStateMask(PipeLineStateMaskType.RefreshSelectEnchantment);
 			if (m_atlasDetailToggle != EAtlasDetailToggle.EnchantmentDetail && m_atlasDetailToggle != EAtlasDetailToggle.EnchantmentRecommandHero)
 			{
@@ -438,7 +438,7 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 		}
 	}
 
-	private void OnClickHeroStrategyButton(UIControllerBase _1)
+	private void OnClickHeroStrategyButton(UIControllerBase p1)
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_heroListUICtrl.SelectID);
 		if (configDataCharacterInfo != null)
@@ -451,7 +451,7 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 		}
 	}
 
-	private void OnClickHeroShenBinButton(UIControllerBase _1)
+	private void OnClickHeroShenBinButton(UIControllerBase p1)
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_heroListUICtrl.SelectID);
 		if (configDataCharacterInfo != null)
@@ -468,7 +468,7 @@ public class AtlasUITask(string _1) : UITask(typeof(AtlasUITask).Name)
 		}
 	}
 
-	private void OnClickHeroPreviewButton(UIControllerBase _1)
+	private void OnClickHeroPreviewButton(UIControllerBase p1)
 	{
 		int curHeroId = m_heroListUICtrl.SelectID;
 		if (curHeroId == 0)

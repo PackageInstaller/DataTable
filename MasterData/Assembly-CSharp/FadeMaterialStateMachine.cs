@@ -11,9 +11,9 @@ public class FadeMaterialStateMachine : StateMachineBehaviour
 
 	public Ease meEase;
 
-	public override void OnStateEnter(Animator _1, AnimatorStateInfo _1, int _1)
+	public override void OnStateEnter(Animator p1, AnimatorStateInfo p2, int p3)
 	{
-		FadeMaterialComp component = _1.gameObject.GetComponent<FadeMaterialComp>();
+		FadeMaterialComp component = p1.gameObject.GetComponent<FadeMaterialComp>();
 		if (!(component != null))
 		{
 			return;
@@ -27,19 +27,19 @@ public class FadeMaterialStateMachine : StateMachineBehaviour
 		}
 	}
 
-	public override void OnStateUpdate(Animator _1, AnimatorStateInfo _1, int _1)
+	public override void OnStateUpdate(Animator p1, AnimatorStateInfo p2, int p3)
 	{
 	}
 
-	public override void OnStateExit(Animator _1, AnimatorStateInfo _1, int _1)
+	public override void OnStateExit(Animator p1, AnimatorStateInfo p2, int p3)
 	{
 	}
 
-	public override void OnStateMove(Animator _1, AnimatorStateInfo _1, int _1)
+	public override void OnStateMove(Animator p1, AnimatorStateInfo p2, int p3)
 	{
 	}
 
-	public override void OnStateIK(Animator _1, AnimatorStateInfo _1, int _1)
+	public override void OnStateIK(Animator p1, AnimatorStateInfo p2, int p3)
 	{
 	}
 }

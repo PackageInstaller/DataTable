@@ -9,7 +9,7 @@ public class GuideActionHideAllHint : GuideAction
 	protected override void OnHandle()
 	{
 		Debug.Log("StartGuide: HideAllHint");
-		Singleton<EventManager>.Instance._0024vNb(EventID.GuideHintAllHide);
+		Singleton<EventManager>.Instance._0024bOb(EventID.GuideHintAllHide);
 		End();
 	}
 }

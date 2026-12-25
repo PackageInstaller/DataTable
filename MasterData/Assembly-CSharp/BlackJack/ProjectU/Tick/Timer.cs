@@ -37,11 +37,11 @@ public class Timer : ClassPoolObj
 		}
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (isActive)
 		{
-			m_curTime += _1;
+			m_curTime += p1;
 			if (m_curTime >= m_targetTime)
 			{
 				m_curTime = m_targetTime;
@@ -50,30 +50,30 @@ public class Timer : ClassPoolObj
 		}
 	}
 
-	public void Start(float _1, Action _1 = null)
+	public void Start(float p1, Action p2 = null)
 	{
 		isFinished = false;
 		isActive = true;
 		m_curTime = 0f;
-		m_targetTime = _1;
-		actionTimeUp = _1;
+		m_targetTime = p1;
+		actionTimeUp = p2;
 	}
 
-	public void Start(float _1, Action<int> _1 = null)
+	public void Start(float p1, Action<int> p2 = null)
 	{
 		isFinished = false;
 		isActive = true;
 		m_curTime = 0f;
-		m_targetTime = _1;
-		actionTimeUpInt = _1;
+		m_targetTime = p1;
+		actionTimeUpInt = p2;
 	}
 
-	public void Start(float _1)
+	public void Start(float p1)
 	{
 		isFinished = false;
 		isActive = true;
 		m_curTime = 0f;
-		m_targetTime = _1;
+		m_targetTime = p1;
 	}
 
 	public void Stop()

@@ -34,17 +34,17 @@ public class FillColorMainColorBtnUI : UIControllerBase
 		m_colorBtn = GetComponent<ButtonEx>();
 	}
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
-		m_colorConfigId = _1;
-		ConfigDataDunHuangMuralColorInfo configDataDunHuangMuralColorInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralColorInfo(_1);
+		m_colorConfigId = p1;
+		ConfigDataDunHuangMuralColorInfo configDataDunHuangMuralColorInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralColorInfo(p1);
 		Text colornNametext = m_colornNametext;
-		string text = (m_lockColorNameText.text = ConfigDataUtils._0024MGb(configDataDunHuangMuralColorInfo.ColorNameStrKey));
+		string text = (m_lockColorNameText.text = ConfigDataUtils._0024Shb(configDataDunHuangMuralColorInfo.ColorNameStrKey));
 		colornNametext.text = text;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataDunHuangMuralColorInfo.UnlockItem);
 		UIUtility.SetItemIcon(m_colorIconImage, configDataItemInfo.ID, configDataItemInfo.ItemType);
 		m_bGImage.sprite = AssetUtility.GetSprite(configDataDunHuangMuralColorInfo.FrameIcon);
-		bool flag = DunHuangHelper.IsColorUnlock(_1);
-		m_mainUIState.SetToUIStateExtra(flag ? "UnSelected" : "Lock", true);
+		bool flag = DunHuangHelper.IsColorUnlock(p1);
+		m_mainUIState.SetToUIStateExtra(flag ? "UnSelected" : "Lock", p2: true);
 	}
 }

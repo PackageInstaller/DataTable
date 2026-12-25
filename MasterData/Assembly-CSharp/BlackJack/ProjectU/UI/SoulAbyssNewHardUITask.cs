@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardUITask).Name)
+public class SoulAbyssNewHardUITask(string p1) : UITask(typeof(SoulAbyssNewHardUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -74,15 +74,15 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SoulAbyssNewHardUITask StartUITask(UIIntent _1, int _1 = 0)
+	public static SoulAbyssNewHardUITask StartUITask(UIIntent p1, int p2 = 0)
 	{
-		if (!SoulAbyssNewHardUtil.IsFuncOpen(_1: true))
+		if (!SoulAbyssNewHardUtil.IsFuncOpen(p1: true))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SoulAbyssNewHardUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_HalfPartId, _1);
-		SoulAbyssNewHardUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as SoulAbyssNewHardUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SoulAbyssNewHardUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_HalfPartId, p2);
+		SoulAbyssNewHardUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as SoulAbyssNewHardUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start SoulAbyssNewHardUITask failed.");
@@ -91,26 +91,26 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(null, FadeStyle.Black, 0f);
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -186,7 +186,7 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 		UnitySceneLayer unitySceneLayer = m_layerArray[2] as UnitySceneLayer;
 		if (!(unitySceneLayer == null))
 		{
-			GameObject gameObject = unitySceneLayer.UnitySceneRootObjs.Find((GameObject gameObject2) => gameObject2.name == "Root");
+			GameObject gameObject = unitySceneLayer.UnitySceneRootObjs.Find((GameObject p1) => p1.name == "Root");
 			if (!(gameObject == null))
 			{
 				m_sceneCtrl = GameObjectUtility.AddControllerToGameObject<SoulAbyssNewHardSceneController>(gameObject);
@@ -205,7 +205,7 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 		{
 			return;
 		}
-		m_roundInfo = GameStaticVar.gamePlayer._0024CgD();
+		m_roundInfo = GameStaticVar.gamePlayer._0024EhD();
 		if (m_halfPartId == m_roundInfo.FirstHalfConfId || m_halfPartId == m_roundInfo.SecondHalfConfId)
 		{
 			return;
@@ -219,7 +219,7 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 				break;
 			}
 		}
-		m_halfPartId = ((m_roundInfo.FirstHalfPass & flag) ? m_roundInfo.SecondHalfConfId : m_roundInfo._0024ADb().ID);
+		m_halfPartId = ((m_roundInfo.FirstHalfPass & flag) ? m_roundInfo.SecondHalfConfId : m_roundInfo._0024geb().ID);
 	}
 
 	protected override void UpdateView()
@@ -237,11 +237,11 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 		m_mainCtrl.UpdatePanel(m_roundInfo, m_halfPartId, m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnBackButtonClick");
 		WorldMapUtil.ShowScene();
@@ -249,31 +249,31 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 		Stop();
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_AbysslChallengeNewHard);
 	}
 
-	private void OnQuickCb(UIControllerBase _1)
+	private void OnQuickCb(UIControllerBase p1)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnQuickCb");
 		QuickEnterUITask.SetBelongUITask(this);
 	}
 
-	private void OnBattleButtonClick(UIControllerBase _1)
+	private void OnBattleButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnBattleButtonClick");
 		SoulAbyssNewHardUtil.StartBattle(m_roundInfo, m_halfPartId);
 	}
 
-	private void OnSweepButtonClick(UIControllerBase _1)
+	private void OnSweepButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnSweepButtonClick");
-		int num = GameStaticVar.gamePlayer._0024egD();
-		if (!GameStaticVar.gamePlayer._0024GgD(num, out var _2) && _2 != 2005 && _2 != 15106)
+		int p2 = GameStaticVar.gamePlayer._0024ghD();
+		if (!GameStaticVar.gamePlayer._0024IhD(p2, out var p3) && p3 != 2005 && p3 != 15106)
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p3, TipWindowUITask.TipType.Normal);
 		}
 		else
 		{
@@ -281,19 +281,19 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 		}
 	}
 
-	private void OnBuffDescCloseButtonClick(UIControllerBase _1)
+	private void OnBuffDescCloseButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnBuffDescCloseButtonClick");
-		m_mainCtrl.ShowOrHideBuffDescPanel(false, false);
+		m_mainCtrl.ShowOrHideBuffDescPanel(p1: false, p2: false);
 	}
 
-	private void OnBuffItemClick(int _1, GameObject _1)
+	private void OnBuffItemClick(int p1, GameObject p2)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnBuffItemClick");
-		m_mainCtrl.UpdateBuffDescPanel(_1, _1);
+		m_mainCtrl.UpdateBuffDescPanel(p1, p2);
 	}
 
-	private void OnBossDetailButtonClick(UIControllerBase _1)
+	private void OnBossDetailButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnBossDetailButtonClick");
 		ConfigDataAbysslChallengeHalfPartInfo configDataAbysslChallengeHalfPartInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(m_halfPartId);
@@ -314,7 +314,7 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 			{
 				SceneManager.Instance.PushLayer(sceneLayerBase);
 			}
-			m_skillDescCtrl.SkillDescUpdateAndShow(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataAbysslChallengeBattleSceneInfo.CharId), true, false);
+			m_skillDescCtrl.SkillDescUpdateAndShow(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataAbysslChallengeBattleSceneInfo.CharId), p2: true, p3: false);
 		}
 	}
 
@@ -327,13 +327,13 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 		}
 	}
 
-	private void OnRankButtonClick(UIControllerBase _1)
+	private void OnRankButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnRankButtonClick");
 		SoulAbyssRankNewHardUITask.StartNewHardUITask(m_currIntent);
 	}
 
-	private void OnEquipSeparatorBtnClick(UIControllerBase _1)
+	private void OnEquipSeparatorBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnEquipSeparatorBtnClick");
 		EquipSeparatorData equipSeparatorData = new EquipSeparatorData(EquipSeparatorType.EquipSeparatorType_AbysslChallengeNewHard);
@@ -344,30 +344,30 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 		EquipSeparatorMainUITask.StartUITask(m_currIntent, equipSeparatorData, null);
 	}
 
-	private void OnFirstHalfButtonClick(UIControllerBase _1)
+	private void OnFirstHalfButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnFirstHalfButtonClick");
-		if (m_roundInfo._0024ADb().ID != m_halfPartId)
+		if (m_roundInfo._0024geb().ID != m_halfPartId)
 		{
-			m_halfPartId = m_roundInfo._0024ADb().ID;
+			m_halfPartId = m_roundInfo._0024geb().ID;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnLastHalfButtonClick(UIControllerBase _1)
+	private void OnLastHalfButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnLastHalfButtonClick");
-		if (m_roundInfo._0024bDb().ID != m_halfPartId)
+		if (m_roundInfo._0024Geb().ID != m_halfPartId)
 		{
-			m_halfPartId = m_roundInfo._0024bDb().ID;
+			m_halfPartId = m_roundInfo._0024Geb().ID;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnLastHalfFormationHeroItemClick(int _1)
+	private void OnLastHalfFormationHeroItemClick(int p1)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnLastHalfFormationHeroItemClick");
-		SoulAbyssNewHardCharacterSelectPanelUITask.StartUITask(_1, () =>
+		SoulAbyssNewHardCharacterSelectPanelUITask.StartUITask(p1, () =>
 		{
 			m_mainCtrl.LastHalfCtrl.RefreshFormationInfo(m_roundInfo);
 		});
@@ -379,7 +379,7 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_AbysslChallengeNewHardFormationDesc);
 	}
 
-	private void OnAbysslChallengeNewGlobalInfoUpdateNtf(int _1)
+	private void OnAbysslChallengeNewGlobalInfoUpdateNtf(int p1)
 	{
 		EnablePipelineStateMask(PipeLineStateMaskType.RefreshPanel);
 		m_halfPartId = 0;
@@ -387,12 +387,12 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 		EquipSeparatorWrapper.SendEnterEquipSeparator(EquipSeparatorType.EquipSeparatorType_AbysslChallengeNewHard);
 	}
 
-	private void OnAbysslChallengeNewHardSweepAck(int _1, List<BagItem> _1, List<BagItem> _1)
+	private void OnAbysslChallengeNewHardSweepAck(int p1, List<BagItem> p2, List<BagItem> p3)
 	{
 		m_mainCtrl.LastHalfCtrl.RefreshChallengeInfo(m_roundInfo);
 	}
 
-	private void OnAbyssChallengeNewHardSetCharOfPosAck(int _1)
+	private void OnAbyssChallengeNewHardSetCharOfPosAck(int p1)
 	{
 		if (!ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(m_halfPartId).IsFirstHalf)
 		{
@@ -400,9 +400,9 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_halfPartId = uIIntentCustom.GetStructParam<int>(ParamKey_HalfPartId);
 		}
@@ -422,14 +422,14 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 		m_playerContext.EventOnAbysslChallengeNewHardSetCharOfPosAck -= OnAbyssChallengeNewHardSetCharOfPosAck;
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
 	private void HandleUIAudio()

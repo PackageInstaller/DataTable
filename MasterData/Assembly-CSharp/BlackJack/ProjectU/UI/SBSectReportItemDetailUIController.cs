@@ -48,64 +48,64 @@ public class SBSectReportItemDetailUIController : ScrollItemBaseUIController
 		m_shareButtonButtonBtn.OnClick.AddListener(OnShareBtnClick);
 	}
 
-	public void UpdateView(SBSectChallengeReportCityInfo _1, SBSectChallengeReportInfo _1, bool _1)
+	public void UpdateView(SBSectChallengeReportCityInfo p1, SBSectChallengeReportInfo p2, bool p3)
 	{
-		m_cityData = _1;
+		m_cityData = p1;
 		m_instanceId = 0uL;
-		if (_1 == null || !(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
+		if (p2 == null || !(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		m_instanceId = _1.Id;
-		string text = projectUPlayerContext.GamePlayer._0024ojD();
-		m_reviewButtonBtn.SetActiveSafely(_1 != null);
-		m_shareButtonButtonBtn.SetActiveSafely(_1 != null);
-		_ = _1.AttackPlayer.UserId;
-		bool flag = _1 == null;
-		SBSectChallengeReportRevengeState sBSectChallengeReportRevengeState = _1._0024wlb(text);
-		bool flag2 = (!flag && sBSectChallengeReportRevengeState != SBSectChallengeReportRevengeState.None) & _1;
-		m_revengeBtn.SetActiveSafely(flag2 && projectUPlayerContext.GamePlayer._0024NDe());
+		m_instanceId = p2.Id;
+		string p4 = projectUPlayerContext.GamePlayer._0024qkD();
+		m_reviewButtonBtn.SetActiveSafely(p1 != null);
+		m_shareButtonButtonBtn.SetActiveSafely(p1 != null);
+		_ = p2.AttackPlayer.UserId;
+		bool flag = p1 == null;
+		SBSectChallengeReportRevengeState sBSectChallengeReportRevengeState = p2._0024cmb(p4);
+		bool flag2 = (!flag && sBSectChallengeReportRevengeState != SBSectChallengeReportRevengeState.None) & p3;
+		m_revengeBtn.SetActiveSafely(flag2 && projectUPlayerContext.GamePlayer._0024wEe());
 		if (m_revengeBtn.gameObject.activeSelf)
 		{
 			m_revengeBtn.interactable = sBSectChallengeReportRevengeState == SBSectChallengeReportRevengeState.CanRevenge;
 			CommonUIStateController revengeBtnState = m_revengeBtnState;
-			string text2;
+			string p5;
 			if (m_revengeBtn.interactable)
 			{
-				text2 = "Normal";
+				p5 = "Normal";
 			}
 			else
 			{
-				text2 = ((sBSectChallengeReportRevengeState == SBSectChallengeReportRevengeState.BeRevenged) ? "Grey2" : "Grey");
+				p5 = ((sBSectChallengeReportRevengeState == SBSectChallengeReportRevengeState.BeRevenged) ? "Grey2" : "Grey");
 			}
-			revengeBtnState.SetToUIStateExtra(text2);
+			revengeBtnState.SetToUIStateExtra(p5);
 		}
 		int num = 1;
-		string text3;
-		if (flag || _1.CityId == num)
+		string p6;
+		if (flag || p1.CityId == num)
 		{
-			text3 = "Sect";
+			p6 = "Sect";
 		}
-		else if (_1.CityId == 2)
+		else if (p1.CityId == 2)
 		{
-			text3 = "Front";
+			p6 = "Front";
 		}
 		else
 		{
-			text3 = ((_1.CityId == 3) ? "Middle" : "Back");
+			p6 = ((p1.CityId == 3) ? "Middle" : "Back");
 		}
-		m_posCtrl.SetToUIStateExtra(text3);
-		bool flag3 = !flag && _1.IsWin;
-		string text4;
+		m_posCtrl.SetToUIStateExtra(p6);
+		bool flag3 = !flag && p1.IsWin;
+		string p7;
 		if (flag)
 		{
-			text4 = "Run";
+			p7 = "Run";
 		}
 		else
 		{
-			text4 = (flag3 ? "Win" : "Lose");
+			p7 = (flag3 ? "Win" : "Lose");
 		}
-		m_stateCtrl.SetToUIStateExtra(text4);
+		m_stateCtrl.SetToUIStateExtra(p7);
 	}
 
 	private void OnRevengeBtnClick()

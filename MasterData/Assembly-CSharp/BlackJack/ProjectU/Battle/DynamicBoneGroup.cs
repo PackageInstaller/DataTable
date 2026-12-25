@@ -42,13 +42,13 @@ public class DynamicBoneGroup : MonoBehaviour, IQualityInterface
 		}
 	}
 
-	public void SetLod(E_LOD _1)
+	public void SetLod(E_LOD p1)
 	{
-		if (meLod == _1)
+		if (meLod == p1)
 		{
 			return;
 		}
-		meLod = _1;
+		meLod = p1;
 		if (meLod == E_LOD.E_AUTO)
 		{
 			InvokeRepeating("AutoAdjustFrame", Random.Range(0f, 1f), 1f);
@@ -123,14 +123,14 @@ public class DynamicBoneGroup : MonoBehaviour, IQualityInterface
 		return result;
 	}
 
-	private float GetFrame(int _1)
+	private float GetFrame(int p1)
 	{
-		return mfFrameRatio * msfFrame[_1];
+		return mfFrameRatio * msfFrame[p1];
 	}
 
-	public void ChangeQuality(int _1)
+	public void ChangeQuality(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 0:
 			mfFrameRatio = 0.5f;
@@ -146,11 +146,11 @@ public class DynamicBoneGroup : MonoBehaviour, IQualityInterface
 
 	public void RegisterQualityChange()
 	{
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.Quality_Change, ChangeQuality);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.Quality_Change, ChangeQuality);
 	}
 
 	public void RemoveQualityChange()
 	{
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.Quality_Change, ChangeQuality);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.Quality_Change, ChangeQuality);
 	}
 }

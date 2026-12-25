@@ -7,10 +7,10 @@ public class CallbackProcessClip : ProcessClip
 {
 	public Action action;
 
-	public static CallbackProcessClip Create(Action _1)
+	public static CallbackProcessClip Create(Action p1)
 	{
 		CallbackProcessClip callbackProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<CallbackProcessClip>();
-		callbackProcessClip.action = _1;
+		callbackProcessClip.action = p1;
 		return callbackProcessClip;
 	}
 

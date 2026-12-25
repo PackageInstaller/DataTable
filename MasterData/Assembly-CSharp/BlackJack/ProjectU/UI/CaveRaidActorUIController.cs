@@ -39,31 +39,31 @@ public class CaveRaidActorUIController : ScrollItemBaseUIController
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>(ConstDefine.m_characterItemResPath), m_attachRoot.transform);
-		m_actorCtrl = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(gameObject);
+		GameObject p = GameObjectInstanteUtil.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>(ConstDefine.m_characterItemResPath), m_attachRoot.transform);
+		m_actorCtrl = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(p);
 		CharacterListItemUIController actorCtrl = m_actorCtrl;
 		actorCtrl.EventOnHeroItemClick = (Action<CharacterListItemUIController>)Delegate.Combine(actorCtrl.EventOnHeroItemClick, new Action<CharacterListItemUIController>(OnActorItemClick));
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_actorId = _1;
-		CharacterShowInfo characterShowInfo = new CharacterShowInfo(GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor);
-		m_actorCtrl.Initialize(characterShowInfo, 0, CharacterListItemUIController.CharacterListItemType.MonterRiver);
+		m_actorId = p1;
+		CharacterShowInfo p2 = new CharacterShowInfo(GameStaticVar.gamePlayer._0024snD(p1) as StaticActor);
+		m_actorCtrl.Initialize(p2, 0, CharacterListItemUIController.CharacterListItemType.MonterRiver);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_actorCtrl.SetSelect(_1);
+		m_actorCtrl.SetSelect(p1);
 	}
 
-	public void SetState(EState _1, bool _1 = false, bool _1 = true, Action<bool> _1 = null)
+	public void SetState(EState p1, bool p2 = false, bool p3 = true, Action<bool> p4 = null)
 	{
-		m_state = _1;
-		m_mainStateCtrl.SetToUIStateExtra(GetStateName(_1), _1, _1, _1);
+		m_state = p1;
+		m_mainStateCtrl.SetToUIStateExtra(GetStateName(p1), p2, p3, p4);
 	}
 
-	private void OnActorItemClick(CharacterListItemUIController _1)
+	private void OnActorItemClick(CharacterListItemUIController p1)
 	{
 		if (actionOnClicked != null)
 		{
@@ -71,9 +71,9 @@ public class CaveRaidActorUIController : ScrollItemBaseUIController
 		}
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.Normal => "Normal", 
 			EState.Dead => "Dead", 

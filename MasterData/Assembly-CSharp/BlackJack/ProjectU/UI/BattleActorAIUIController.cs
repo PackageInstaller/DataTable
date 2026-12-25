@@ -33,20 +33,20 @@ public class BattleActorAIUIController : UIControllerBase
 		SetButtonClickListener("m_closeButton", OnColseButtonClick);
 	}
 
-	public void ShowOrHideActorAIPanel(BattleActorInfo _1)
+	public void ShowOrHideActorAIPanel(BattleActorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_root.SetActiveSafely(_1: false);
+			m_root.SetActiveSafely(p2: false);
 			return;
 		}
-		m_actorName.text = $"{_1.Name}:{_1.ActorId}:{_1.CharacterId}";
-		m_descItems.ForEach((AIDescItemUIController aIDescItemUIController) =>
+		m_actorName.text = $"{p1.Name}:{p1.ActorId}:{p1.CharacterId}";
+		m_descItems.ForEach((AIDescItemUIController p2) =>
 		{
-			aIDescItemUIController.SetActiveSafely(_1: false);
+			p2.SetActiveSafely(p2: false);
 		});
-		List<string> list = _1.BattleActor._0024cj();
-		list.AddRange(_1.BattleActor._0024GFC()._0024LiA());
+		List<string> list = p1.BattleActor._0024cj();
+		list.AddRange(p1.BattleActor._0024cGC()._0024AIA());
 		for (int num = 0; num < list.Count; num++)
 		{
 			if (m_descItems.Count <= num)
@@ -56,15 +56,15 @@ public class BattleActorAIUIController : UIControllerBase
 			}
 			m_descItems.get_Item(num).UpdateView(list.get_Item(num));
 		}
-		m_root.SetActiveSafely(_1: true);
+		m_root.SetActiveSafely(p2: true);
 	}
 
-	private void OnColseButtonClick(UIControllerBase _1)
+	private void OnColseButtonClick(UIControllerBase p1)
 	{
-		m_descItems.ForEach((AIDescItemUIController aIDescItemUIController) =>
+		m_descItems.ForEach((AIDescItemUIController p2) =>
 		{
-			aIDescItemUIController.SetActiveSafely(_1: false);
+			p2.SetActiveSafely(p2: false);
 		});
-		m_root.SetActiveSafely(_1: false);
+		m_root.SetActiveSafely(p2: false);
 	}
 }

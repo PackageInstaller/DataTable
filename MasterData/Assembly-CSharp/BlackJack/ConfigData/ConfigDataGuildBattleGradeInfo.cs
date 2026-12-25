@@ -151,7 +151,7 @@ public sealed class ConfigDataGuildBattleGradeInfo : IMessage<ConfigDataGuildBat
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGuildBattleGradeInfo()
@@ -159,18 +159,18 @@ public sealed class ConfigDataGuildBattleGradeInfo : IMessage<ConfigDataGuildBat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGuildBattleGradeInfo(ConfigDataGuildBattleGradeInfo _1)
+	public ConfigDataGuildBattleGradeInfo(ConfigDataGuildBattleGradeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Grade_ = _1.Grade_;
-		StarLimit_ = _1.StarLimit_;
-		GradeProtectTimes_ = _1.GradeProtectTimes_;
-		NotApplyStar_ = _1.NotApplyStar_;
-		BalanceList_ = _1.BalanceList_.Clone();
-		ResPath_ = _1.ResPath_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Grade_ = p1.Grade_;
+		StarLimit_ = p1.StarLimit_;
+		GradeProtectTimes_ = p1.GradeProtectTimes_;
+		NotApplyStar_ = p1.NotApplyStar_;
+		BalanceList_ = p1.BalanceList_.Clone();
+		ResPath_ = p1.ResPath_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -180,55 +180,55 @@ public sealed class ConfigDataGuildBattleGradeInfo : IMessage<ConfigDataGuildBat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGuildBattleGradeInfo);
+		return Equals(p1 as ConfigDataGuildBattleGradeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGuildBattleGradeInfo _1)
+	public bool Equals(ConfigDataGuildBattleGradeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (StarLimit != _1.StarLimit)
+		if (StarLimit != p1.StarLimit)
 		{
 			return false;
 		}
-		if (GradeProtectTimes != _1.GradeProtectTimes)
+		if (GradeProtectTimes != p1.GradeProtectTimes)
 		{
 			return false;
 		}
-		if (NotApplyStar != _1.NotApplyStar)
+		if (NotApplyStar != p1.NotApplyStar)
 		{
 			return false;
 		}
-		if (!BalanceList_.Equals(_1.BalanceList_))
+		if (!BalanceList_.Equals(p1.BalanceList_))
 		{
 			return false;
 		}
-		if (ResPath != _1.ResPath)
+		if (ResPath != p1.ResPath)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -278,47 +278,47 @@ public sealed class ConfigDataGuildBattleGradeInfo : IMessage<ConfigDataGuildBat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Grade != GuildBattleGrade.GuildBattleGrade_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Grade);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Grade);
 		}
 		if (StarLimit != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StarLimit);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StarLimit);
 		}
 		if (GradeProtectTimes != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GradeProtectTimes);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GradeProtectTimes);
 		}
 		if (NotApplyStar != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(NotApplyStar);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(NotApplyStar);
 		}
-		BalanceList_.WriteTo(_1, _repeated_BalanceList_codec);
+		BalanceList_.WriteTo(p1, _repeated_BalanceList_codec);
 		if (ResPath.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(ResPath);
+			p1.WriteRawTag(66);
+			p1.WriteString(ResPath);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -363,36 +363,36 @@ public sealed class ConfigDataGuildBattleGradeInfo : IMessage<ConfigDataGuildBat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGuildBattleGradeInfo _1)
+	public void MergeFrom(ConfigDataGuildBattleGradeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Grade != GuildBattleGrade.GuildBattleGrade_Unknow)
+		if (p1.Grade != GuildBattleGrade.GuildBattleGrade_Unknow)
 		{
-			Grade = _1.Grade;
+			Grade = p1.Grade;
 		}
-		if (_1.StarLimit != 0)
+		if (p1.StarLimit != 0)
 		{
-			StarLimit = _1.StarLimit;
+			StarLimit = p1.StarLimit;
 		}
-		if (_1.GradeProtectTimes != 0)
+		if (p1.GradeProtectTimes != 0)
 		{
-			GradeProtectTimes = _1.GradeProtectTimes;
+			GradeProtectTimes = p1.GradeProtectTimes;
 		}
-		if (_1.NotApplyStar != 0)
+		if (p1.NotApplyStar != 0)
 		{
-			NotApplyStar = _1.NotApplyStar;
+			NotApplyStar = p1.NotApplyStar;
 		}
 		if (BalanceList_ == CommonFields.DefaultInts)
 		{
 			BalanceList_ = CommonFields.TempInts;
-			BalanceList_.Add(_1.BalanceList_);
+			BalanceList_.Add(p1.BalanceList_);
 			if (BalanceList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -404,51 +404,51 @@ public sealed class ConfigDataGuildBattleGradeInfo : IMessage<ConfigDataGuildBat
 		}
 		else
 		{
-			BalanceList_.Add(_1.BalanceList_);
+			BalanceList_.Add(p1.BalanceList_);
 		}
-		if (_1.ResPath.Length != 0)
+		if (p1.ResPath.Length != 0)
 		{
-			ResPath = _1.ResPath;
+			ResPath = p1.ResPath;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Grade_ = (GuildBattleGrade)_1.ReadEnum();
+				Grade_ = (GuildBattleGrade)p1.ReadEnum();
 				break;
 			case 32u:
-				StarLimit = _1.ReadInt32();
+				StarLimit = p1.ReadInt32();
 				break;
 			case 40u:
-				GradeProtectTimes = _1.ReadInt32();
+				GradeProtectTimes = p1.ReadInt32();
 				break;
 			case 48u:
-				NotApplyStar = _1.ReadInt32();
+				NotApplyStar = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (BalanceList_ == CommonFields.DefaultInts)
 				{
 					BalanceList_ = CommonFields.TempInts;
-					BalanceList_.AddEntriesFrom(_1, _repeated_BalanceList_codec);
+					BalanceList_.AddEntriesFrom(p1, _repeated_BalanceList_codec);
 					if (BalanceList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -460,14 +460,14 @@ public sealed class ConfigDataGuildBattleGradeInfo : IMessage<ConfigDataGuildBat
 				}
 				else
 				{
-					BalanceList_.AddEntriesFrom(_1, _repeated_BalanceList_codec);
+					BalanceList_.AddEntriesFrom(p1, _repeated_BalanceList_codec);
 				}
 				break;
 			case 66u:
-				ResPath = string.Intern(_1.ReadString());
+				ResPath = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

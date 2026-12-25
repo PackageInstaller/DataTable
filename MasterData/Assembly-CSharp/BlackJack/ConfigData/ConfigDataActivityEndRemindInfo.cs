@@ -95,14 +95,14 @@ public sealed class ConfigDataActivityEndRemindInfo : IMessage<ConfigDataActivit
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataActivityEndRemindInfo(ConfigDataActivityEndRemindInfo _1)
+	public ConfigDataActivityEndRemindInfo(ConfigDataActivityEndRemindInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BeginTime_ = _1.BeginTime_;
-		EndTime_ = _1.EndTime_;
-		MailTemplateId_ = _1.MailTemplateId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BeginTime_ = p1.BeginTime_;
+		EndTime_ = p1.EndTime_;
+		MailTemplateId_ = p1.MailTemplateId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataActivityEndRemindInfo : IMessage<ConfigDataActivit
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataActivityEndRemindInfo);
+		return Equals(p1 as ConfigDataActivityEndRemindInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataActivityEndRemindInfo _1)
+	public bool Equals(ConfigDataActivityEndRemindInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BeginTime != _1.BeginTime)
+		if (BeginTime != p1.BeginTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		if (MailTemplateId != _1.MailTemplateId)
+		if (MailTemplateId != p1.MailTemplateId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataActivityEndRemindInfo : IMessage<ConfigDataActivit
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BeginTime != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BeginTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BeginTime);
 		}
 		if (EndTime != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(EndTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(EndTime);
 		}
 		if (MailTemplateId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(MailTemplateId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(MailTemplateId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataActivityEndRemindInfo : IMessage<ConfigDataActivit
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataActivityEndRemindInfo _1)
+	public void MergeFrom(ConfigDataActivityEndRemindInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BeginTime != 0)
+			if (p1.BeginTime != 0)
 			{
-				BeginTime = _1.BeginTime;
+				BeginTime = p1.BeginTime;
 			}
-			if (_1.EndTime != 0)
+			if (p1.EndTime != 0)
 			{
-				EndTime = _1.EndTime;
+				EndTime = p1.EndTime;
 			}
-			if (_1.MailTemplateId != 0)
+			if (p1.MailTemplateId != 0)
 			{
-				MailTemplateId = _1.MailTemplateId;
+				MailTemplateId = p1.MailTemplateId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BeginTime = _1.ReadInt32();
+				BeginTime = p1.ReadInt32();
 				break;
 			case 32u:
-				EndTime = _1.ReadInt32();
+				EndTime = p1.ReadInt32();
 				break;
 			case 40u:
-				MailTemplateId = _1.ReadInt32();
+				MailTemplateId = p1.ReadInt32();
 				break;
 			}
 		}

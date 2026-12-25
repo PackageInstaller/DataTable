@@ -8,8 +8,8 @@ public class ActionProcessFadeIn : ActionProcess
 
 	public int m_eventDuration;
 
-	public ActionProcessFadeIn(int _1)
-		: base(_1)
+	public ActionProcessFadeIn(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_FadeIn;
 	}

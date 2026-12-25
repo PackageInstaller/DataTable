@@ -90,7 +90,7 @@ public sealed class ConfigDataFaBaoSkillInfo : IMessage<ConfigDataFaBaoSkillInfo
 		}
 	}
 
-	public string UnLockTips => ConfigDataUtils._0024MGb(UnLockTipKey);
+	public string UnLockTips => ConfigDataUtils._0024Shb(UnLockTipKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFaBaoSkillInfo()
@@ -98,14 +98,14 @@ public sealed class ConfigDataFaBaoSkillInfo : IMessage<ConfigDataFaBaoSkillInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFaBaoSkillInfo(ConfigDataFaBaoSkillInfo _1)
+	public ConfigDataFaBaoSkillInfo(ConfigDataFaBaoSkillInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		InitialSkillCD_ = _1.InitialSkillCD_;
-		SkillEnergyCost_ = _1.SkillEnergyCost_;
-		UnLockTipKey_ = _1.UnLockTipKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		InitialSkillCD_ = p1.InitialSkillCD_;
+		SkillEnergyCost_ = p1.SkillEnergyCost_;
+		UnLockTipKey_ = p1.UnLockTipKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,39 +115,39 @@ public sealed class ConfigDataFaBaoSkillInfo : IMessage<ConfigDataFaBaoSkillInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFaBaoSkillInfo);
+		return Equals(p1 as ConfigDataFaBaoSkillInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFaBaoSkillInfo _1)
+	public bool Equals(ConfigDataFaBaoSkillInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (InitialSkillCD != _1.InitialSkillCD)
+		if (InitialSkillCD != p1.InitialSkillCD)
 		{
 			return false;
 		}
-		if (SkillEnergyCost != _1.SkillEnergyCost)
+		if (SkillEnergyCost != p1.SkillEnergyCost)
 		{
 			return false;
 		}
-		if (UnLockTipKey != _1.UnLockTipKey)
+		if (UnLockTipKey != p1.UnLockTipKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,31 +184,31 @@ public sealed class ConfigDataFaBaoSkillInfo : IMessage<ConfigDataFaBaoSkillInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (InitialSkillCD != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(InitialSkillCD);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(InitialSkillCD);
 		}
 		if (SkillEnergyCost != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SkillEnergyCost);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SkillEnergyCost);
 		}
 		if (UnLockTipKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(UnLockTipKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(UnLockTipKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -240,52 +240,52 @@ public sealed class ConfigDataFaBaoSkillInfo : IMessage<ConfigDataFaBaoSkillInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFaBaoSkillInfo _1)
+	public void MergeFrom(ConfigDataFaBaoSkillInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.InitialSkillCD != 0)
+			if (p1.InitialSkillCD != 0)
 			{
-				InitialSkillCD = _1.InitialSkillCD;
+				InitialSkillCD = p1.InitialSkillCD;
 			}
-			if (_1.SkillEnergyCost != 0)
+			if (p1.SkillEnergyCost != 0)
 			{
-				SkillEnergyCost = _1.SkillEnergyCost;
+				SkillEnergyCost = p1.SkillEnergyCost;
 			}
-			if (_1.UnLockTipKey.Length != 0)
+			if (p1.UnLockTipKey.Length != 0)
 			{
-				UnLockTipKey = _1.UnLockTipKey;
+				UnLockTipKey = p1.UnLockTipKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				InitialSkillCD = _1.ReadInt32();
+				InitialSkillCD = p1.ReadInt32();
 				break;
 			case 32u:
-				SkillEnergyCost = _1.ReadInt32();
+				SkillEnergyCost = p1.ReadInt32();
 				break;
 			case 42u:
-				UnLockTipKey = string.Intern(_1.ReadString());
+				UnLockTipKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

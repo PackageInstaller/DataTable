@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class PostDanmakuEntry
 {
 	[CompilerGenerated]
-	private int _0024meA;
+	private int _0024eEA;
 
 	[CompilerGenerated]
-	private string _0024MeA;
+	private string _0024EEA;
 
 	public int Turn
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024meA;
+			return _0024eEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024meA = value;
+			_0024eEA = value;
 		}
 	}
 
@@ -29,20 +29,20 @@ public class PostDanmakuEntry
 		[CompilerGenerated]
 		get
 		{
-			return _0024MeA;
+			return _0024EEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MeA = value;
+			_0024EEA = value;
 		}
 	}
 
-	public void _0024TGb(int _1)
+	public void _0024Zhb(int p1)
 	{
-		if (Content.Length > _1)
+		if (Content.Length > p1)
 		{
-			Content = Content.Substring(0, _1);
+			Content = Content.Substring(0, p1);
 		}
 	}
 }

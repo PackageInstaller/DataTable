@@ -38,33 +38,33 @@ public class TianDiZhanJiChallengeSmallLevelBottomUIController : UIControllerBas
 		m_items.Add(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(asset, m_itemDummy2)));
 		m_items.Add(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(asset, m_itemDummy3)));
 		m_items.Add(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(asset, m_itemDummy4)));
-		m_items.ForEach((CommonItemIconUIController commonItemIconUIController) =>
+		m_items.ForEach((CommonItemIconUIController p1) =>
 		{
-			commonItemIconUIController.RegisterDefaultItemClick();
+			p1.RegisterDefaultItemClick();
 		});
-		m_items.ForEach((CommonItemIconUIController commonItemIconUIController) =>
+		m_items.ForEach((CommonItemIconUIController p1) =>
 		{
-			commonItemIconUIController.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 		});
 	}
 
-	public void RefreshView(int _1, bool _1)
+	public void RefreshView(int p1, bool p2)
 	{
 		m_itemInfo.Clear();
-		ConfigDataTianDiZhanJiChallengeLevelInfo configDataTianDiZhanJiChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiChallengeLevelInfo(_1);
+		ConfigDataTianDiZhanJiChallengeLevelInfo configDataTianDiZhanJiChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiChallengeLevelInfo(p1);
 		m_descText.text = configDataTianDiZhanJiChallengeLevelInfo.Desc;
-		UIUtility.AddItemInfoToListByDropGroup(_1 ? configDataTianDiZhanJiChallengeLevelInfo.FirstRewardDropId : configDataTianDiZhanJiChallengeLevelInfo.SweepRewardDropId, m_itemInfo);
+		UIUtility.AddItemInfoToListByDropGroup(p2 ? configDataTianDiZhanJiChallengeLevelInfo.FirstRewardDropId : configDataTianDiZhanJiChallengeLevelInfo.SweepRewardDropId, m_itemInfo);
 		for (int i = 0; i < m_items.Count; i++)
 		{
 			CommonItemIconUIController commonItemIconUIController = m_items.get_Item(i);
 			if (i < m_itemInfo.Count)
 			{
 				commonItemIconUIController.SetItemInfo(m_itemInfo.get_Item(i));
-				commonItemIconUIController.SetActiveSafely(_1: true);
+				commonItemIconUIController.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				commonItemIconUIController.SetActiveSafely(_1: false);
+				commonItemIconUIController.SetActiveSafely(p2: false);
 			}
 		}
 	}

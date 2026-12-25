@@ -1,0 +1,338 @@
+[
+  {
+    "ID": 10010101,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_DayReached",
+        "P1": 1
+      }
+    ],
+    "EffectId": 10010101
+  },
+  {
+    "ID": 10010102,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_DayReached",
+        "P1": 1
+      }
+    ],
+    "EffectId": 10010102
+  },
+  {
+    "ID": 10010103,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_DayReached",
+        "P1": 1
+      }
+    ],
+    "EffectId": 10010103
+  },
+  {
+    "ID": 10010201,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010103
+      }
+    ],
+    "EffectId": 10010201,
+    "ReminderGridId": 10010103
+  },
+  {
+    "ID": 10010202,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010700
+      }
+    ],
+    "EffectId": 10010202,
+    "ReminderGridId": 10010700
+  },
+  {
+    "ID": 10010203,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010700
+      }
+    ],
+    "EffectId": 10010203
+  },
+  {
+    "ID": 10010204,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010700
+      }
+    ],
+    "EffectId": 10010204
+  },
+  {
+    "ID": 10010205,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010404
+      }
+    ],
+    "EffectId": 10010205,
+    "ReminderGridId": 10010404
+  },
+  {
+    "ID": 10010206,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010700
+      }
+    ],
+    "EffectId": 10010206
+  },
+  {
+    "ID": 10010207,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010700
+      }
+    ],
+    "EffectId": 10010207
+  },
+  {
+    "ID": 10010208,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010700
+      }
+    ],
+    "EffectId": 10010208
+  },
+  {
+    "ID": 10010301,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyAlive",
+        "P1": 1004
+      },
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyAtGrid",
+        "P1": 1004,
+        "P2": 10010104
+      }
+    ],
+    "EffectId": 10010301
+  },
+  {
+    "ID": 10010302,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyAlive",
+        "P1": 1004
+      },
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyAtGrid",
+        "P1": 1004,
+        "P2": 10010105
+      }
+    ],
+    "EffectId": 10010302
+  },
+  {
+    "ID": 10010303,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyAlive",
+        "P1": 1004
+      },
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyAtGrid",
+        "P1": 1004,
+        "P2": 10010205
+      }
+    ],
+    "EffectId": 10010303
+  },
+  {
+    "ID": 10010304,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyAlive",
+        "P1": 1004
+      },
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyAtGrid",
+        "P1": 1004,
+        "P2": 10010207
+      }
+    ],
+    "EffectId": 10010304
+  },
+  {
+    "ID": 10010305,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyAlive",
+        "P1": 1004
+      },
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyAtGrid",
+        "P1": 1004,
+        "P2": 10010307
+      }
+    ],
+    "EffectId": 10010305
+  },
+  {
+    "ID": 10010306,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyAlive",
+        "P1": 1004
+      },
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyAtGrid",
+        "P1": 1004,
+        "P2": 10010308
+      }
+    ],
+    "EffectId": 10010306
+  },
+  {
+    "ID": 10010307,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010406
+      }
+    ],
+    "EffectId": 10010307
+  },
+  {
+    "ID": 10010402,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010700
+      }
+    ],
+    "EffectId": 10010402
+  },
+  {
+    "ID": 10010403,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010103
+      },
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyAtGrid",
+        "P1": 1101,
+        "P2": 10010403
+      }
+    ],
+    "EffectId": 10010403
+  },
+  {
+    "ID": 10010404,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyDefeated",
+        "P1": 1101
+      }
+    ],
+    "EffectId": 10010404
+  },
+  {
+    "ID": 10010405,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010103
+      }
+    ],
+    "EffectId": 10010405
+  },
+  {
+    "ID": 10010406,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010404
+      }
+    ],
+    "EffectId": 10010406
+  },
+  {
+    "ID": 10010502,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010103
+      }
+    ],
+    "EffectId": 10010502
+  },
+  {
+    "ID": 10010503,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010103
+      }
+    ],
+    "EffectId": 10010503
+  },
+  {
+    "ID": 10010504,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010308
+      }
+    ],
+    "EffectId": 10010504
+  },
+  {
+    "ID": 10010601,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_SupplyCompare",
+        "P1": 2,
+        "P2": 81
+      }
+    ],
+    "EffectId": 10010601
+  }
+]

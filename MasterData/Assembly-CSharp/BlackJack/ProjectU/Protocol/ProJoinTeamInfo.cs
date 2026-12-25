@@ -71,13 +71,13 @@ public sealed class ProJoinTeamInfo : IMessage<ProJoinTeamInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public ProJoinTeamInfo(ProJoinTeamInfo _1)
+	public ProJoinTeamInfo(ProJoinTeamInfo p1)
 		: this()
 	{
-		GuildId_ = _1.GuildId_;
-		Friends_ = _1.Friends_.Clone();
-		PlayerLevel_ = _1.PlayerLevel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GuildId_ = p1.GuildId_;
+		Friends_ = p1.Friends_.Clone();
+		PlayerLevel_ = p1.PlayerLevel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProJoinTeamInfo : IMessage<ProJoinTeamInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProJoinTeamInfo);
+		return Equals(p1 as ProJoinTeamInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProJoinTeamInfo _1)
+	public bool Equals(ProJoinTeamInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GuildId != _1.GuildId)
+		if (GuildId != p1.GuildId)
 		{
 			return false;
 		}
-		if (!Friends_.Equals(_1.Friends_))
+		if (!Friends_.Equals(p1.Friends_))
 		{
 			return false;
 		}
-		if (PlayerLevel != _1.PlayerLevel)
+		if (PlayerLevel != p1.PlayerLevel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProJoinTeamInfo : IMessage<ProJoinTeamInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GuildId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(GuildId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(GuildId);
 		}
-		Friends_.WriteTo(_1, _repeated_Friends_codec);
+		Friends_.WriteTo(p1, _repeated_Friends_codec);
 		if (PlayerLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PlayerLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PlayerLevel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProJoinTeamInfo : IMessage<ProJoinTeamInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProJoinTeamInfo _1)
+	public void MergeFrom(ProJoinTeamInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GuildId != 0L)
+			if (p1.GuildId != 0L)
 			{
-				GuildId = _1.GuildId;
+				GuildId = p1.GuildId;
 			}
-			Friends_.Add(_1.Friends_);
-			if (_1.PlayerLevel != 0)
+			Friends_.Add(p1.Friends_);
+			if (p1.PlayerLevel != 0)
 			{
-				PlayerLevel = _1.PlayerLevel;
+				PlayerLevel = p1.PlayerLevel;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GuildId = _1.ReadUInt64();
+				GuildId = p1.ReadUInt64();
 				break;
 			case 18u:
-				Friends_.AddEntriesFrom(_1, _repeated_Friends_codec);
+				Friends_.AddEntriesFrom(p1, _repeated_Friends_codec);
 				break;
 			case 24u:
-				PlayerLevel = _1.ReadInt32();
+				PlayerLevel = p1.ReadInt32();
 				break;
 			}
 		}

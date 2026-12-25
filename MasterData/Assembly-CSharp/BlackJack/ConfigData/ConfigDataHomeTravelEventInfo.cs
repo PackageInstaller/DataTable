@@ -157,19 +157,19 @@ public sealed class ConfigDataHomeTravelEventInfo : IMessage<ConfigDataHomeTrave
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeTravelEventInfo(ConfigDataHomeTravelEventInfo _1)
+	public ConfigDataHomeTravelEventInfo(ConfigDataHomeTravelEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EventPoolType_ = _1.EventPoolType_;
-		EventType_ = _1.EventType_;
-		GroupId_ = _1.GroupId_;
-		CityId_ = _1.CityId_;
-		Conditions_ = _1.Conditions_.Clone();
-		Weight_ = _1.Weight_;
-		Drsc_ = _1.Drsc_.Clone();
-		NextPoolEvents_ = _1.NextPoolEvents_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EventPoolType_ = p1.EventPoolType_;
+		EventType_ = p1.EventType_;
+		GroupId_ = p1.GroupId_;
+		CityId_ = p1.CityId_;
+		Conditions_ = p1.Conditions_.Clone();
+		Weight_ = p1.Weight_;
+		Drsc_ = p1.Drsc_.Clone();
+		NextPoolEvents_ = p1.NextPoolEvents_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -179,59 +179,59 @@ public sealed class ConfigDataHomeTravelEventInfo : IMessage<ConfigDataHomeTrave
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeTravelEventInfo);
+		return Equals(p1 as ConfigDataHomeTravelEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeTravelEventInfo _1)
+	public bool Equals(ConfigDataHomeTravelEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EventPoolType != _1.EventPoolType)
+		if (EventPoolType != p1.EventPoolType)
 		{
 			return false;
 		}
-		if (EventType != _1.EventType)
+		if (EventType != p1.EventType)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (CityId != _1.CityId)
+		if (CityId != p1.CityId)
 		{
 			return false;
 		}
-		if (!Conditions_.Equals(_1.Conditions_))
+		if (!Conditions_.Equals(p1.Conditions_))
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		if (!Drsc_.Equals(_1.Drsc_))
+		if (!Drsc_.Equals(p1.Drsc_))
 		{
 			return false;
 		}
-		if (!NextPoolEvents_.Equals(_1.NextPoolEvents_))
+		if (!NextPoolEvents_.Equals(p1.NextPoolEvents_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -279,44 +279,44 @@ public sealed class ConfigDataHomeTravelEventInfo : IMessage<ConfigDataHomeTrave
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EventPoolType != HomeTravelEventPoolType.HomeTravelEventPoolType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)EventPoolType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)EventPoolType);
 		}
 		if (EventType != HomeTravelEventType.HomeTravelEventType_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)EventType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)EventType);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GroupId);
 		}
 		if (CityId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(CityId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(CityId);
 		}
-		Conditions_.WriteTo(_1, _repeated_Conditions_codec);
+		Conditions_.WriteTo(p1, _repeated_Conditions_codec);
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(Weight);
 		}
-		Drsc_.WriteTo(_1, _repeated_Drsc_codec);
-		NextPoolEvents_.WriteTo(_1, _repeated_NextPoolEvents_codec);
+		Drsc_.WriteTo(p1, _repeated_Drsc_codec);
+		NextPoolEvents_.WriteTo(p1, _repeated_NextPoolEvents_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -359,36 +359,36 @@ public sealed class ConfigDataHomeTravelEventInfo : IMessage<ConfigDataHomeTrave
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeTravelEventInfo _1)
+	public void MergeFrom(ConfigDataHomeTravelEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.EventPoolType != HomeTravelEventPoolType.HomeTravelEventPoolType_None)
+		if (p1.EventPoolType != HomeTravelEventPoolType.HomeTravelEventPoolType_None)
 		{
-			EventPoolType = _1.EventPoolType;
+			EventPoolType = p1.EventPoolType;
 		}
-		if (_1.EventType != HomeTravelEventType.HomeTravelEventType_None)
+		if (p1.EventType != HomeTravelEventType.HomeTravelEventType_None)
 		{
-			EventType = _1.EventType;
+			EventType = p1.EventType;
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
-		if (_1.CityId != 0)
+		if (p1.CityId != 0)
 		{
-			CityId = _1.CityId;
+			CityId = p1.CityId;
 		}
 		if (Conditions_ == CommonFields.DefaultConditionInfos)
 		{
 			Conditions_ = CommonFields.TempConditionInfos;
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 			if (Conditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -400,16 +400,16 @@ public sealed class ConfigDataHomeTravelEventInfo : IMessage<ConfigDataHomeTrave
 		}
 		else
 		{
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 		}
-		if (_1.Weight != 0)
+		if (p1.Weight != 0)
 		{
-			Weight = _1.Weight;
+			Weight = p1.Weight;
 		}
 		if (Drsc_ == CommonFields.DefaultInts)
 		{
 			Drsc_ = CommonFields.TempInts;
-			Drsc_.Add(_1.Drsc_);
+			Drsc_.Add(p1.Drsc_);
 			if (Drsc_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -421,12 +421,12 @@ public sealed class ConfigDataHomeTravelEventInfo : IMessage<ConfigDataHomeTrave
 		}
 		else
 		{
-			Drsc_.Add(_1.Drsc_);
+			Drsc_.Add(p1.Drsc_);
 		}
 		if (NextPoolEvents_ == CommonFields.DefaultInts)
 		{
 			NextPoolEvents_ = CommonFields.TempInts;
-			NextPoolEvents_.Add(_1.NextPoolEvents_);
+			NextPoolEvents_.Add(p1.NextPoolEvents_);
 			if (NextPoolEvents_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -438,42 +438,42 @@ public sealed class ConfigDataHomeTravelEventInfo : IMessage<ConfigDataHomeTrave
 		}
 		else
 		{
-			NextPoolEvents_.Add(_1.NextPoolEvents_);
+			NextPoolEvents_.Add(p1.NextPoolEvents_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EventPoolType_ = (HomeTravelEventPoolType)_1.ReadEnum();
+				EventPoolType_ = (HomeTravelEventPoolType)p1.ReadEnum();
 				break;
 			case 32u:
-				EventType_ = (HomeTravelEventType)_1.ReadEnum();
+				EventType_ = (HomeTravelEventType)p1.ReadEnum();
 				break;
 			case 40u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 48u:
-				CityId = _1.ReadInt32();
+				CityId = p1.ReadInt32();
 				break;
 			case 58u:
 				if (Conditions_ == CommonFields.DefaultConditionInfos)
 				{
 					Conditions_ = CommonFields.TempConditionInfos;
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 					if (Conditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -485,18 +485,18 @@ public sealed class ConfigDataHomeTravelEventInfo : IMessage<ConfigDataHomeTrave
 				}
 				else
 				{
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 				}
 				break;
 			case 64u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			case 72u:
 			case 74u:
 				if (Drsc_ == CommonFields.DefaultInts)
 				{
 					Drsc_ = CommonFields.TempInts;
-					Drsc_.AddEntriesFrom(_1, _repeated_Drsc_codec);
+					Drsc_.AddEntriesFrom(p1, _repeated_Drsc_codec);
 					if (Drsc_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -508,7 +508,7 @@ public sealed class ConfigDataHomeTravelEventInfo : IMessage<ConfigDataHomeTrave
 				}
 				else
 				{
-					Drsc_.AddEntriesFrom(_1, _repeated_Drsc_codec);
+					Drsc_.AddEntriesFrom(p1, _repeated_Drsc_codec);
 				}
 				break;
 			case 80u:
@@ -516,7 +516,7 @@ public sealed class ConfigDataHomeTravelEventInfo : IMessage<ConfigDataHomeTrave
 				if (NextPoolEvents_ == CommonFields.DefaultInts)
 				{
 					NextPoolEvents_ = CommonFields.TempInts;
-					NextPoolEvents_.AddEntriesFrom(_1, _repeated_NextPoolEvents_codec);
+					NextPoolEvents_.AddEntriesFrom(p1, _repeated_NextPoolEvents_codec);
 					if (NextPoolEvents_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -528,7 +528,7 @@ public sealed class ConfigDataHomeTravelEventInfo : IMessage<ConfigDataHomeTrave
 				}
 				else
 				{
-					NextPoolEvents_.AddEntriesFrom(_1, _repeated_NextPoolEvents_codec);
+					NextPoolEvents_.AddEntriesFrom(p1, _repeated_NextPoolEvents_codec);
 				}
 				break;
 			}

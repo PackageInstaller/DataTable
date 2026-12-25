@@ -7,13 +7,13 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 public abstract class SouShenDataSectionBase : DataSection
 {
 	[CompilerGenerated]
-	private SouShenGuildHallInfo _0024CTb;
+	private SouShenGuildHallInfo _0024zTb;
 
 	[CompilerGenerated]
-	private SouShenSelectCardInfo _0024dTb;
+	private SouShenSelectCardInfo _0024ZTb;
 
 	[CompilerGenerated]
-	private SouShenActiveTaskInfo _0024DTb;
+	private SouShenActiveTaskInfo _0024aub;
 
 	public Dictionary<int, SouShenAchievementTypeInfo> AchievmentTypeInfoDict = new Dictionary<int, SouShenAchievementTypeInfo>();
 
@@ -28,12 +28,12 @@ public abstract class SouShenDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024CTb;
+			return _0024zTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CTb = value;
+			_0024zTb = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public abstract class SouShenDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024dTb;
+			return _0024ZTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dTb = value;
+			_0024ZTb = value;
 		}
 	}
 
@@ -56,16 +56,16 @@ public abstract class SouShenDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024DTb;
+			return _0024aub;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DTb = value;
+			_0024aub = value;
 		}
 	}
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_SouShen;
 	}

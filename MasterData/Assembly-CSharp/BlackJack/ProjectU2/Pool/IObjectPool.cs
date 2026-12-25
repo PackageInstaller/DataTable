@@ -6,9 +6,9 @@ public interface IObjectPool<T> where T : class
 
 	T Get();
 
-	void Release(T _1);
+	void Release(T p1);
 
-	PooledObject<T> Get(out T _1);
+	PooledObject<T> Get(out T p1);
 
 	void Clear();
 }

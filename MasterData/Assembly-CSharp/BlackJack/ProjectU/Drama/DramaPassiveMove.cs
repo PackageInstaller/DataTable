@@ -19,23 +19,23 @@ public class DramaPassiveMove : DramaBase
 
 	private List<PassiveMoveHandler> m_instanceList = new List<PassiveMoveHandler>();
 
-	public override bool TryGet(string _1, ref float _1)
+	public override bool TryGet(string p1, ref float p2)
 	{
-		if (_1 != null && _1 == "moveFrame")
+		if (p1 != null && p1 == "moveFrame")
 		{
-			_1 = m_moveFrame;
+			p2 = m_moveFrame;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, float _1)
+	public override void Set(string p1, float p2)
 	{
-		if (_1 != null && _1 == "moveFrame")
+		if (p1 != null && p1 == "moveFrame")
 		{
-			m_moveFrame = _1;
+			m_moveFrame = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -48,9 +48,9 @@ public class DramaPassiveMove : DramaBase
 	{
 		if (m_instanceList != null)
 		{
-			m_instanceList.ForEach((PassiveMoveHandler passiveMoveHandler) =>
+			m_instanceList.ForEach((PassiveMoveHandler p1) =>
 			{
-				passiveMoveHandler.Start();
+				p1.Start();
 			});
 		}
 		if (m_eventOnStart != null)
@@ -60,7 +60,7 @@ public class DramaPassiveMove : DramaBase
 		base.OnStart();
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		bool flag = true;
 		if (m_instanceList != null && m_instanceList.Count > 0)
@@ -69,7 +69,7 @@ public class DramaPassiveMove : DramaBase
 			{
 				if (!m_instanceList.get_Item(i).IsEnd)
 				{
-					m_instanceList.get_Item(i).Tick(_1);
+					m_instanceList.get_Item(i).Tick(p1);
 					flag = false;
 				}
 			}
@@ -94,13 +94,13 @@ public class DramaPassiveMove : DramaBase
 		return passiveMoveHandler;
 	}
 
-	public void SetStartCallBack(Action _1)
+	public void SetStartCallBack(Action p1)
 	{
-		m_eventOnStart = (Action)Delegate.Combine(m_eventOnStart, _1);
+		m_eventOnStart = (Action)Delegate.Combine(m_eventOnStart, p1);
 	}
 
-	public void SetFinishCallBack(Action _1)
+	public void SetFinishCallBack(Action p1)
 	{
-		m_eventOnFinish = (Action)Delegate.Combine(m_eventOnFinish, _1);
+		m_eventOnFinish = (Action)Delegate.Combine(m_eventOnFinish, p1);
 	}
 }

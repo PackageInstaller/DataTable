@@ -35,9 +35,9 @@ public class GuildRefuseAllReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnGuildRefuseAck(int _1)
+	protected void OnGuildRefuseAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

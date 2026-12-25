@@ -22,44 +22,44 @@ public class WorldMapCloudGroupController : PrefabControllerBase
 	{
 		get
 		{
-			int num = m_playerContext.GamePlayer._0024kDD();
-			return ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(num);
+			int p = m_playerContext.GamePlayer._0024mED();
+			return ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p);
 		}
 	}
 
 	protected ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public static WorldMapCloudGroupController CreateCloudGroupCtrl(GameObject _1, WorldMapTaskBase _1)
+	public static WorldMapCloudGroupController CreateCloudGroupCtrl(GameObject p1, WorldMapTaskBase p2)
 	{
-		WorldMapCloudGroupController worldMapCloudGroupController = GameObjectUtility.AddControllerToGameObject<WorldMapCloudGroupController>(_1);
-		worldMapCloudGroupController.Initialize(_1);
-		worldMapCloudGroupController.SetActiveSafely(_1: true);
+		WorldMapCloudGroupController worldMapCloudGroupController = GameObjectUtility.AddControllerToGameObject<WorldMapCloudGroupController>(p1);
+		worldMapCloudGroupController.Initialize(p2);
+		worldMapCloudGroupController.SetActiveSafely(p2: true);
 		return worldMapCloudGroupController;
 	}
 
-	private void Initialize(WorldMapTaskBase _1)
+	private void Initialize(WorldMapTaskBase p1)
 	{
-		m_mapTask = _1;
+		m_mapTask = p1;
 		m_cloudCtrls.Clear();
 		WorldMapCloudDes[] componentsInChildren = gameObject.GetComponentsInChildren<WorldMapCloudDes>(includeInactive: true);
 		if (componentsInChildren != null)
 		{
 			WorldMapCloudDes[] array = componentsInChildren;
-			foreach (WorldMapCloudDes worldMapCloudDes in array)
+			foreach (WorldMapCloudDes p2 in array)
 			{
-				WorldMapCloudController item = CreateCloudByDes(worldMapCloudDes, CurMapInfo.Type);
+				WorldMapCloudController item = CreateCloudByDes(p2, CurMapInfo.Type);
 				m_cloudCtrls.Add(item);
 			}
 		}
 	}
 
-	private WorldMapCloudController CreateCloudByDes(WorldMapCloudDes _1, WorldMapType _1)
+	private WorldMapCloudController CreateCloudByDes(WorldMapCloudDes p1, WorldMapType p2)
 	{
-		if (_1 == WorldMapType.WorldMapType_Maze || _1 == WorldMapType.WorldMapType_Maze2)
+		if (p2 == WorldMapType.WorldMapType_Maze || p2 == WorldMapType.WorldMapType_Maze2)
 		{
-			return WorldMapMazeCloudController.CreateMazeCloud(_1);
+			return WorldMapMazeCloudController.CreateMazeCloud(p1);
 		}
-		return WorldMapCloudController.CreateCloud(_1);
+		return WorldMapCloudController.CreateCloud(p1);
 	}
 
 	public void UpdateCloudGroup()
@@ -70,11 +70,11 @@ public class WorldMapCloudGroupController : PrefabControllerBase
 		}
 	}
 
-	public WorldMapCloudController GetMapCtrlByChapterId(int _1)
+	public WorldMapCloudController GetMapCtrlByChapterId(int p1)
 	{
 		foreach (WorldMapCloudController cloudCtrl in m_cloudCtrls)
 		{
-			if (cloudCtrl.ChapterId == _1)
+			if (cloudCtrl.ChapterId == p1)
 			{
 				return cloudCtrl;
 			}
@@ -82,57 +82,57 @@ public class WorldMapCloudGroupController : PrefabControllerBase
 		return null;
 	}
 
-	public void SetCloudActive(int _1, bool _1)
+	public void SetCloudActive(int p1, bool p2)
 	{
 		foreach (WorldMapCloudController cloudCtrl in m_cloudCtrls)
 		{
-			if (cloudCtrl.ChapterId == _1)
+			if (cloudCtrl.ChapterId == p1)
 			{
-				cloudCtrl.SetCloundActive(_1);
+				cloudCtrl.SetCloundActive(p2);
 			}
 		}
 	}
 
-	public void ShowChapterCloud(int _1, Action _1)
+	public void ShowChapterCloud(int p1, Action p2)
 	{
 		List<WorldMapCloudController> list = new List<WorldMapCloudController>();
-		WorldMapCloudController mapCtrlByChapterId = GetMapCtrlByChapterId(_1);
+		WorldMapCloudController mapCtrlByChapterId = GetMapCtrlByChapterId(p1);
 		if (mapCtrlByChapterId != null)
 		{
 			list.Add(mapCtrlByChapterId);
 		}
-		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(_1);
-		PlayCloudAni(list, configDataWayPointChapterInfo, _1);
+		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(p1);
+		PlayCloudAni(list, configDataWayPointChapterInfo, p2);
 	}
 
-	public void ShowMazeCloudAni(Action _1 = null)
+	public void ShowMazeCloudAni(Action p1 = null)
 	{
-		List<WorldMapCloudController> _2 = new List<WorldMapCloudController>();
-		int _3 = 0;
-		GetCloudCtrlAndChapter(ref _2, ref _3);
-		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(_3);
-		PlayCloudAni(_2, configDataWayPointChapterInfo, _1);
+		List<WorldMapCloudController> p2 = new List<WorldMapCloudController>();
+		int p3 = 0;
+		GetCloudCtrlAndChapter(ref p2, ref p3);
+		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(p3);
+		PlayCloudAni(p2, configDataWayPointChapterInfo, p1);
 	}
 
-	private void PlayCloudAni(List<WorldMapCloudController> _1, ConfigDataWayPointChapterInfo _1, Action _1 = null)
+	private void PlayCloudAni(List<WorldMapCloudController> p1, ConfigDataWayPointChapterInfo p2, Action p3 = null)
 	{
-		if (_1.Count == 0)
+		if (p1.Count == 0)
 		{
 			Singleton<HappeningManager>.Instance.MapVarContent.ClearChapterState();
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 		}
-		else if (_1 != null)
+		else if (p2 != null)
 		{
 			LockUITask.ShowLockUI(LockUIType.GameLock);
-			m_mapTask.SetCameraToScenario(_1.LookAtWayPoint, () =>
+			m_mapTask.SetCameraToScenario(p2.LookAtWayPoint, () =>
 			{
-				SetCloundCtrlAni(_1);
+				SetCloundCtrlAni(p1);
 				Singleton<TimerManager>.Instance.Start(2f, () =>
 				{
-					m_mapTask.ResetCamera(_1);
+					m_mapTask.ResetCamera(p3);
 					LockUITask.HideLockUI();
 				});
 				Singleton<HappeningManager>.Instance.MapVarContent.ClearChapterState();
@@ -140,19 +140,19 @@ public class WorldMapCloudGroupController : PrefabControllerBase
 		}
 		else
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
-			SetCloundCtrlAni(_1);
+			SetCloundCtrlAni(p1);
 			Singleton<HappeningManager>.Instance.MapVarContent.ClearChapterState();
 		}
 	}
 
-	private void GetCloudCtrlAndChapter(ref List<WorldMapCloudController> _1, ref int _1)
+	private void GetCloudCtrlAndChapter(ref List<WorldMapCloudController> p1, ref int p2)
 	{
 		List<WayPointChapterState> allWayPointChapterState = Singleton<HappeningManager>.Instance.MapVarContent.GetAllWayPointChapterState();
-		_1.Clear();
+		p1.Clear();
 		foreach (WayPointChapterState item in allWayPointChapterState)
 		{
 			if (CurMapInfo.ChapterId2Info.ContainsKey(item.m_chapterId))
@@ -160,23 +160,23 @@ public class WorldMapCloudGroupController : PrefabControllerBase
 				WorldMapCloudController mapCtrlByChapterId = GetMapCtrlByChapterId(item.m_chapterId);
 				if (mapCtrlByChapterId != null)
 				{
-					_1.Add(mapCtrlByChapterId);
+					p1.Add(mapCtrlByChapterId);
 				}
 				if (item.m_state == WorldChapterState.Completed || item.m_state == WorldChapterState.Unlock)
 				{
-					_1 = item.m_chapterId;
+					p2 = item.m_chapterId;
 				}
 			}
 		}
 	}
 
-	private void SetCloundCtrlAni(List<WorldMapCloudController> _1)
+	private void SetCloundCtrlAni(List<WorldMapCloudController> p1)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return;
 		}
-		foreach (WorldMapCloudController item in _1)
+		foreach (WorldMapCloudController item in p1)
 		{
 			item.ShowAni();
 		}

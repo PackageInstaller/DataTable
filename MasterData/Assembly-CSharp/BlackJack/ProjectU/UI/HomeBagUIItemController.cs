@@ -30,15 +30,15 @@ public class HomeBagUIItemController : UIControllerBase
 
 	public BagItem BagItem { get; private set; }
 
-	public void SetItemInfo(BagItem _1)
+	public void SetItemInfo(BagItem p1)
 	{
-		BagItem = _1;
+		BagItem = p1;
 		ShowItemInternal();
 	}
 
 	private void ShowItemInternal()
 	{
-		m_nameText.text = ConfigDataUtils._0024MGb(BagItem.ItemConfig.ItemNameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(BagItem.ItemConfig.ItemNameStrKey);
 		m_iconImage.sprite = AssetUtility.GetSprite(BagItem.ItemConfig.ItemIcon);
 		UIUtility.SetRareImg(m_qualityImage, BagItem.ItemConfig.Rarity);
 		m_numText.text = BagItem.m_count.ToString();
@@ -50,7 +50,7 @@ public class HomeBagUIItemController : UIControllerBase
 		RegisterItemClickEvent(OnDefaultItemIconClickEvent);
 	}
 
-	public void OnDefaultItemIconClickEvent(UIControllerBase _1)
+	public void OnDefaultItemIconClickEvent(UIControllerBase p1)
 	{
 	}
 
@@ -63,25 +63,25 @@ public class HomeBagUIItemController : UIControllerBase
 		}
 	}
 
-	public void RegisterItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemClick = _1;
+		m_scrollItemCtrl.EventOnUIItemClick = p1;
 	}
 
-	public void RegisterItemLongClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemLongClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemLongClick = _1;
+		m_scrollItemCtrl.EventOnUIItemLongClick = p1;
 	}
 
-	public void RegisterItemLongClickStart(Action<UIControllerBase> _1)
+	public void RegisterItemLongClickStart(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemLongStartClick = _1;
+		m_scrollItemCtrl.EventOnUIItemLongStartClick = p1;
 		m_scrollItemCtrl.EnableLongClick();
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemNeedFill = _1;
+		m_scrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
 	protected override void OnBindFiledsCompleted()

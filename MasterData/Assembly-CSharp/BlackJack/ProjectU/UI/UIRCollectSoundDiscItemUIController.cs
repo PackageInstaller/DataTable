@@ -55,38 +55,38 @@ public class UIRCollectSoundDiscItemUIController : RollScrollItem
 		m_isCenter = false;
 	}
 
-	public override void SetSelectState(bool _1)
+	public override void SetSelectState(bool p1)
 	{
-		m_isCenter = _1;
+		m_isCenter = p1;
 		CommonUIStateController selectStateCtrl = m_selectStateCtrl;
-		string text;
+		string p2;
 		if (m_isUnlock)
 		{
-			text = (_1 ? "Fx" : "Common");
+			p2 = (p1 ? "Fx" : "Common");
 		}
 		else
 		{
-			text = "Locked";
+			p2 = "Locked";
 		}
-		selectStateCtrl.SetToUIStateExtra(text);
-		if (_1 && EventOnBoxItemSelect != null)
+		selectStateCtrl.SetToUIStateExtra(p2);
+		if (p1 && EventOnBoxItemSelect != null)
 		{
 			EventOnBoxItemSelect(m_boxId);
 		}
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_boxId = _1;
+		m_boxId = p1;
 		ConfigDataULRBoxInfo configDataULRBoxInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(m_boxId);
-		ULRBoxInfo uLRBoxInfo = new List<ULRBoxInfo>(GameStaticVar.gamePlayer._0024DDD()).Find((ULRBoxInfo uLRBoxInfo2) => uLRBoxInfo2.BoxId == _1);
+		ULRBoxInfo uLRBoxInfo = new List<ULRBoxInfo>(GameStaticVar.gamePlayer._0024FED()).Find((ULRBoxInfo uLRBoxInfo2) => uLRBoxInfo2.BoxId == p1);
 		m_isUnlock = uLRBoxInfo != null;
 		m_image.sprite = AssetUtility.GetSprite(configDataULRBoxInfo.CDPackResPath);
 		m_titleText.SetTextSafely(configDataULRBoxInfo.CDTitle1);
 		m_titleText2.SetTextSafely(configDataULRBoxInfo.CDTitle2);
 		if (!m_isUnlock)
 		{
-			m_lockText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ULRSoundUnlockTip), configDataULRBoxInfo.Name));
+			m_lockText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ULRSoundUnlockTip), configDataULRBoxInfo.Name));
 		}
 	}
 

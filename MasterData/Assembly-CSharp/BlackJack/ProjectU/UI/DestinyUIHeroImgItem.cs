@@ -29,13 +29,13 @@ public class DestinyUIHeroImgItem : UIControllerBase
 		m_prefabpainting = null;
 	}
 
-	public void ShowChr(int _1)
+	public void ShowChr(int p1)
 	{
 		if (m_prefabpainting != null)
 		{
 			return;
 		}
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo != null)
 		{
 			GameObject asset = AssetUtility.GetAsset<GameObject>(configDataCharacterInfo.GetCharacterShowInfo().HeroPainting);
@@ -47,14 +47,14 @@ public class DestinyUIHeroImgItem : UIControllerBase
 		}
 	}
 
-	public void SetDark(bool _1)
+	public void SetDark(bool p1)
 	{
 		if (!(m_prefabpainting == null))
 		{
 			CommonUIStateController component = m_prefabpainting.GetComponent<CommonUIStateController>();
 			if (component != null)
 			{
-				component.SetToUIStateExtra(_1 ? "Dark" : "Normal");
+				component.SetToUIStateExtra(p1 ? "Dark" : "Normal");
 			}
 		}
 	}

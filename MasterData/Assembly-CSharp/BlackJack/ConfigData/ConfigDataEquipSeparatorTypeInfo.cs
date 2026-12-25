@@ -193,7 +193,7 @@ public sealed class ConfigDataEquipSeparatorTypeInfo : IMessage<ConfigDataEquipS
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	public int GetBindActivityIdOfNoForeverSave()
 	{
@@ -214,20 +214,20 @@ public sealed class ConfigDataEquipSeparatorTypeInfo : IMessage<ConfigDataEquipS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataEquipSeparatorTypeInfo(ConfigDataEquipSeparatorTypeInfo _1)
+	public ConfigDataEquipSeparatorTypeInfo(ConfigDataEquipSeparatorTypeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SaveType_ = _1.SaveType_;
-		CharKongFu_ = _1.CharKongFu_;
-		ActivityType_ = _1.ActivityType_;
-		ForeverInActivity_ = _1.ForeverInActivity_;
-		ActivityIds_ = _1.ActivityIds_.Clone();
-		CustomizedFunType_ = _1.CustomizedFunType_;
-		CustomizedParam_ = _1.CustomizedParam_;
-		GameFunction_ = _1.GameFunction_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SaveType_ = p1.SaveType_;
+		CharKongFu_ = p1.CharKongFu_;
+		ActivityType_ = p1.ActivityType_;
+		ForeverInActivity_ = p1.ForeverInActivity_;
+		ActivityIds_ = p1.ActivityIds_.Clone();
+		CustomizedFunType_ = p1.CustomizedFunType_;
+		CustomizedParam_ = p1.CustomizedParam_;
+		GameFunction_ = p1.GameFunction_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -237,63 +237,63 @@ public sealed class ConfigDataEquipSeparatorTypeInfo : IMessage<ConfigDataEquipS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataEquipSeparatorTypeInfo);
+		return Equals(p1 as ConfigDataEquipSeparatorTypeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataEquipSeparatorTypeInfo _1)
+	public bool Equals(ConfigDataEquipSeparatorTypeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SaveType != _1.SaveType)
+		if (SaveType != p1.SaveType)
 		{
 			return false;
 		}
-		if (CharKongFu != _1.CharKongFu)
+		if (CharKongFu != p1.CharKongFu)
 		{
 			return false;
 		}
-		if (ActivityType != _1.ActivityType)
+		if (ActivityType != p1.ActivityType)
 		{
 			return false;
 		}
-		if (ForeverInActivity != _1.ForeverInActivity)
+		if (ForeverInActivity != p1.ForeverInActivity)
 		{
 			return false;
 		}
-		if (!ActivityIds_.Equals(_1.ActivityIds_))
+		if (!ActivityIds_.Equals(p1.ActivityIds_))
 		{
 			return false;
 		}
-		if (CustomizedFunType != _1.CustomizedFunType)
+		if (CustomizedFunType != p1.CustomizedFunType)
 		{
 			return false;
 		}
-		if (CustomizedParam != _1.CustomizedParam)
+		if (CustomizedParam != p1.CustomizedParam)
 		{
 			return false;
 		}
-		if (GameFunction != _1.GameFunction)
+		if (GameFunction != p1.GameFunction)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -351,57 +351,57 @@ public sealed class ConfigDataEquipSeparatorTypeInfo : IMessage<ConfigDataEquipS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SaveType != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SaveType);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SaveType);
 		}
 		if (CharKongFu != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CharKongFu);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CharKongFu);
 		}
 		if (ActivityType != OperationalActivityType.OperationalActivityType_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)ActivityType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)ActivityType);
 		}
 		if (ForeverInActivity != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ForeverInActivity);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ForeverInActivity);
 		}
-		ActivityIds_.WriteTo(_1, _repeated_ActivityIds_codec);
+		ActivityIds_.WriteTo(p1, _repeated_ActivityIds_codec);
 		if (CustomizedFunType != GameFunctionType.GameFunctionType_None)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)CustomizedFunType);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)CustomizedFunType);
 		}
 		if (CustomizedParam != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(CustomizedParam);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(CustomizedParam);
 		}
 		if (GameFunction != GameFunctionType.GameFunctionType_None)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteEnum((int)GameFunction);
+			p1.WriteRawTag(80);
+			p1.WriteEnum((int)GameFunction);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -454,36 +454,36 @@ public sealed class ConfigDataEquipSeparatorTypeInfo : IMessage<ConfigDataEquipS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataEquipSeparatorTypeInfo _1)
+	public void MergeFrom(ConfigDataEquipSeparatorTypeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SaveType != 0)
+		if (p1.SaveType != 0)
 		{
-			SaveType = _1.SaveType;
+			SaveType = p1.SaveType;
 		}
-		if (_1.CharKongFu != 0)
+		if (p1.CharKongFu != 0)
 		{
-			CharKongFu = _1.CharKongFu;
+			CharKongFu = p1.CharKongFu;
 		}
-		if (_1.ActivityType != OperationalActivityType.OperationalActivityType_None)
+		if (p1.ActivityType != OperationalActivityType.OperationalActivityType_None)
 		{
-			ActivityType = _1.ActivityType;
+			ActivityType = p1.ActivityType;
 		}
-		if (_1.ForeverInActivity != 0)
+		if (p1.ForeverInActivity != 0)
 		{
-			ForeverInActivity = _1.ForeverInActivity;
+			ForeverInActivity = p1.ForeverInActivity;
 		}
 		if (ActivityIds_ == CommonFields.DefaultInts)
 		{
 			ActivityIds_ = CommonFields.TempInts;
-			ActivityIds_.Add(_1.ActivityIds_);
+			ActivityIds_.Add(p1.ActivityIds_);
 			if (ActivityIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -495,59 +495,59 @@ public sealed class ConfigDataEquipSeparatorTypeInfo : IMessage<ConfigDataEquipS
 		}
 		else
 		{
-			ActivityIds_.Add(_1.ActivityIds_);
+			ActivityIds_.Add(p1.ActivityIds_);
 		}
-		if (_1.CustomizedFunType != GameFunctionType.GameFunctionType_None)
+		if (p1.CustomizedFunType != GameFunctionType.GameFunctionType_None)
 		{
-			CustomizedFunType = _1.CustomizedFunType;
+			CustomizedFunType = p1.CustomizedFunType;
 		}
-		if (_1.CustomizedParam != 0)
+		if (p1.CustomizedParam != 0)
 		{
-			CustomizedParam = _1.CustomizedParam;
+			CustomizedParam = p1.CustomizedParam;
 		}
-		if (_1.GameFunction != GameFunctionType.GameFunctionType_None)
+		if (p1.GameFunction != GameFunctionType.GameFunctionType_None)
 		{
-			GameFunction = _1.GameFunction;
+			GameFunction = p1.GameFunction;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SaveType = _1.ReadInt32();
+				SaveType = p1.ReadInt32();
 				break;
 			case 32u:
-				CharKongFu = _1.ReadInt32();
+				CharKongFu = p1.ReadInt32();
 				break;
 			case 40u:
-				ActivityType_ = (OperationalActivityType)_1.ReadEnum();
+				ActivityType_ = (OperationalActivityType)p1.ReadEnum();
 				break;
 			case 48u:
-				ForeverInActivity = _1.ReadInt32();
+				ForeverInActivity = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (ActivityIds_ == CommonFields.DefaultInts)
 				{
 					ActivityIds_ = CommonFields.TempInts;
-					ActivityIds_.AddEntriesFrom(_1, _repeated_ActivityIds_codec);
+					ActivityIds_.AddEntriesFrom(p1, _repeated_ActivityIds_codec);
 					if (ActivityIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -559,20 +559,20 @@ public sealed class ConfigDataEquipSeparatorTypeInfo : IMessage<ConfigDataEquipS
 				}
 				else
 				{
-					ActivityIds_.AddEntriesFrom(_1, _repeated_ActivityIds_codec);
+					ActivityIds_.AddEntriesFrom(p1, _repeated_ActivityIds_codec);
 				}
 				break;
 			case 64u:
-				CustomizedFunType_ = (GameFunctionType)_1.ReadEnum();
+				CustomizedFunType_ = (GameFunctionType)p1.ReadEnum();
 				break;
 			case 72u:
-				CustomizedParam = _1.ReadInt32();
+				CustomizedParam = p1.ReadInt32();
 				break;
 			case 80u:
-				GameFunction_ = (GameFunctionType)_1.ReadEnum();
+				GameFunction_ = (GameFunctionType)p1.ReadEnum();
 				break;
 			case 90u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

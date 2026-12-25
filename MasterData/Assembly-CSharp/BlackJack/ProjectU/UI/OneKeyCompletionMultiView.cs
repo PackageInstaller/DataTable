@@ -51,26 +51,26 @@ public class OneKeyCompletionMultiView : UIControllerBase
 
 	public event Action<OneKeyCompletionMultiView, int> EventOneKeyCompletionDone;
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[OneKeyCompletionMultiView] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[OneKeyCompletionMultiView] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[OneKeyCompletionMultiView] {_1}");
+			Debug.Log($"[OneKeyCompletionMultiView] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[OneKeyCompletionMultiView] {_1}");
+		Debug.LogWarning($"[OneKeyCompletionMultiView] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[OneKeyCompletionMultiView] {_1}");
+		Debug.LogError($"[OneKeyCompletionMultiView] {p1}");
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -87,20 +87,20 @@ public class OneKeyCompletionMultiView : UIControllerBase
 		base.OnDestroy();
 	}
 
-	public OneKeyCompletionMultiView SetBelongTask(UITask _1)
+	public OneKeyCompletionMultiView SetBelongTask(UITask p1)
 	{
-		m_belongTask = _1;
+		m_belongTask = p1;
 		return this;
 	}
 
-	public static Dictionary<int, int> PickUniversalMaterials(Dictionary<int, int> _1)
+	public static Dictionary<int, int> PickUniversalMaterials(Dictionary<int, int> p1)
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		if (_1.IsNullOrEmpty())
+		if (p1.IsNullOrEmpty())
 		{
 			return dictionary;
 		}
-		foreach (KeyValuePair<int, int> item in _1)
+		foreach (KeyValuePair<int, int> item in p1)
 		{
 			int key = item.Key;
 			int value = item.Value;
@@ -157,12 +157,12 @@ public class OneKeyCompletionMultiView : UIControllerBase
 		return dictionary;
 	}
 
-	public static Dictionary<int, int> PickNotEnoughItems(List<ItemInfo> _1)
+	public static Dictionary<int, int> PickNotEnoughItems(List<ItemInfo> p1)
 	{
-		Dictionary<int, int> notEnoughItemDict = new Dictionary<int, int>(_1.Count);
-		_1.ForEach((ItemInfo itemInfo) =>
+		Dictionary<int, int> notEnoughItemDict = new Dictionary<int, int>(p1.Count);
+		p1.ForEach((ItemInfo itemInfo) =>
 		{
-			int num = GameStaticVar.gamePlayer._0024rtd(itemInfo.ItemType, itemInfo.ItemId);
+			int num = GameStaticVar.gamePlayer._0024tud(itemInfo.ItemType, itemInfo.ItemId);
 			int count = itemInfo.Count;
 			if (num < count)
 			{
@@ -180,14 +180,14 @@ public class OneKeyCompletionMultiView : UIControllerBase
 		return notEnoughItemDict;
 	}
 
-	public static int CalculateNeedUniversalMaterialCount(Dictionary<int, int> _1, int _1)
+	public static int CalculateNeedUniversalMaterialCount(Dictionary<int, int> p1, int p2)
 	{
-		if (_1.IsNullOrEmpty() || _1 <= 0)
+		if (p1.IsNullOrEmpty() || p2 <= 0)
 		{
 			return 0;
 		}
 		int num = 0;
-		foreach (KeyValuePair<int, int> item in _1)
+		foreach (KeyValuePair<int, int> item in p1)
 		{
 			int key = item.Key;
 			int value = item.Value;
@@ -207,7 +207,7 @@ public class OneKeyCompletionMultiView : UIControllerBase
 				ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataExchangeStoreItemInfo(iD);
 				if (configDataExchangeStoreItemInfo != null && configDataExchangeStoreItemInfo.ItemId == key)
 				{
-					ItemInfo itemInfo = configDataExchangeStoreItemInfo.NeedItems.Find((ItemInfo itemInfo2) => itemInfo2.ItemId == _1);
+					ItemInfo itemInfo = configDataExchangeStoreItemInfo.NeedItems.Find((ItemInfo itemInfo2) => itemInfo2.ItemId == p2);
 					if (itemInfo != null)
 					{
 						num2 = itemInfo.Count;
@@ -223,23 +223,23 @@ public class OneKeyCompletionMultiView : UIControllerBase
 		return num;
 	}
 
-	public OneKeyCompletionMultiView Refresh(List<ItemInfo> _1, bool _1 = true)
+	public OneKeyCompletionMultiView Refresh(List<ItemInfo> p1, bool p2 = true)
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_OmnipotentExchangeStore, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_OmnipotentExchangeStore, p2: false))
 		{
 			Log("Hide: GameFunctionType_OmnipotentExchangeStore not open!");
 			Hide();
 			return this;
 		}
-		m_rawItemInfos = _1;
-		Dictionary<int, int> dictionary = PickNotEnoughItems(m_rawItemInfos);
-		if (dictionary.IsNullOrEmpty())
+		m_rawItemInfos = p1;
+		Dictionary<int, int> p3 = PickNotEnoughItems(m_rawItemInfos);
+		if (p3.IsNullOrEmpty())
 		{
 			Log("OnConfirmClick: all items enough, no need to exchange!");
 			Hide();
 			return this;
 		}
-		m_universalMatDict = PickUniversalMaterials(dictionary);
+		m_universalMatDict = PickUniversalMaterials(p3);
 		if (m_universalMatDict.IsNullOrEmpty())
 		{
 			Log("Hide: Not need universal material");
@@ -247,7 +247,7 @@ public class OneKeyCompletionMultiView : UIControllerBase
 			return this;
 		}
 		ShowUniversalMaterials();
-		if (_1)
+		if (p2)
 		{
 			UnRegisterGameEvents();
 			RegisterGameEvents();
@@ -262,23 +262,23 @@ public class OneKeyCompletionMultiView : UIControllerBase
 		int num = 0;
 		foreach (KeyValuePair<int, int> item in list)
 		{
-			bool  = false;
-			OneKeyCompletionMultiItemCtrl oneKeyCompletionMultiItemCtrl = m_itemPool.Allocate(out );
-			if ()
+			bool p = false;
+			OneKeyCompletionMultiItemCtrl oneKeyCompletionMultiItemCtrl = m_itemPool.Allocate(out p);
+			if (p)
 			{
 				oneKeyCompletionMultiItemCtrl.SetBtnItemClickListener(OnItemClick);
 			}
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.Key);
 			if (configDataItemInfo != null)
 			{
-				int num2 = PlayerContext.GamePlayer._0024rtd(configDataItemInfo.ItemType, item.Key);
-				oneKeyCompletionMultiItemCtrl.Show(item.Key, configDataItemInfo.ItemType, item.Value, num2);
+				int p2 = PlayerContext.GamePlayer._0024tud(configDataItemInfo.ItemType, item.Key);
+				oneKeyCompletionMultiItemCtrl.Show(item.Key, configDataItemInfo.ItemType, item.Value, p2);
 			}
 			num++;
 		}
-		bool flag = CheckAllMaterialsEnough();
-		gameObject.SetActiveSafely(_1: true);
-		UpdateConfirmButton(flag);
+		bool p3 = CheckAllMaterialsEnough();
+		gameObject.SetActiveSafely(p2: true);
+		UpdateConfirmButton(p3);
 	}
 
 	private bool CheckAllMaterialsEnough()
@@ -286,7 +286,7 @@ public class OneKeyCompletionMultiView : UIControllerBase
 		foreach (KeyValuePair<int, int> item in m_universalMatDict)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.Key);
-			if (configDataItemInfo != null && PlayerContext.GamePlayer._0024rtd(configDataItemInfo.ItemType, item.Key) < item.Value)
+			if (configDataItemInfo != null && PlayerContext.GamePlayer._0024tud(configDataItemInfo.ItemType, item.Key) < item.Value)
 			{
 				return false;
 			}
@@ -299,7 +299,7 @@ public class OneKeyCompletionMultiView : UIControllerBase
 		foreach (KeyValuePair<int, int> item in m_universalMatDict)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.Key);
-			if (configDataItemInfo != null && PlayerContext.GamePlayer._0024rtd(configDataItemInfo.ItemType, item.Key) < item.Value)
+			if (configDataItemInfo != null && PlayerContext.GamePlayer._0024tud(configDataItemInfo.ItemType, item.Key) < item.Value)
 			{
 				return new KeyValuePair<int, int>(item.Key, item.Value);
 			}
@@ -307,31 +307,31 @@ public class OneKeyCompletionMultiView : UIControllerBase
 		return null;
 	}
 
-	private void UpdateConfirmButton(bool _1)
+	private void UpdateConfirmButton(bool p1)
 	{
 		if ((bool)m_btnStateCtrl)
 		{
-			m_btnStateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Gray");
+			m_btnStateCtrl.SetToUIStateExtra(p1 ? "Normal" : "Gray");
 		}
 	}
 
-	private void OnItemClick(OneKeyCompletionMultiItemCtrl _1)
+	private void OnItemClick(OneKeyCompletionMultiItemCtrl p1)
 	{
-		if (_1.NeedItemId == 0 || _1.NeedItemCount == 0 || _1.NeedItemType == ItemType.ItemType_Unknow)
+		if (p1.NeedItemId == 0 || p1.NeedItemCount == 0 || p1.NeedItemType == ItemType.ItemType_Unknow)
 		{
 			LogWarning("OnItemClick: invalid");
 			return;
 		}
-		int num = PlayerContext.GamePlayer._0024rtd(_1.NeedItemType, _1.NeedItemId);
-		Log($"OnItemClick: {num} / {_1.NeedItemCount}");
-		if (num < _1.NeedItemCount)
+		int num = PlayerContext.GamePlayer._0024tud(p1.NeedItemType, p1.NeedItemId);
+		Log($"OnItemClick: {num} / {p1.NeedItemCount}");
+		if (num < p1.NeedItemCount)
 		{
-			UIIntent uIIntent = ((m_belongTask != null) ? m_belongTask.CurrentIntent : null);
-			ItemGetApproachUITask.StartUITask(_1.NeedItemType, _1.NeedItemId, uIIntent, _1.NeedItemCount);
+			UIIntent p2 = ((m_belongTask != null) ? m_belongTask.CurrentIntent : null);
+			ItemGetApproachUITask.StartUITask(p1.NeedItemType, p1.NeedItemId, p2, p1.NeedItemCount);
 		}
 		else
 		{
-			CommonItemIconUIController.ShowDefaultItemClickDesc(_1.NeedItemType, _1.NeedItemId, _1.IconGameObject);
+			CommonItemIconUIController.ShowDefaultItemClickDesc(p1.NeedItemType, p1.NeedItemId, p1.IconGameObject);
 		}
 	}
 
@@ -350,34 +350,34 @@ public class OneKeyCompletionMultiView : UIControllerBase
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(firstNotEnoughMaterial.Value.Key);
 				if (configDataItemInfo != null)
 				{
-					PlayerContext.GamePlayer._0024rtd(configDataItemInfo.ItemType, firstNotEnoughMaterial.Value.Key);
-					UIIntent uIIntent = ((m_belongTask != null) ? m_belongTask.CurrentIntent : null);
-					ItemGetApproachUITask.StartUITask(configDataItemInfo.ItemType, firstNotEnoughMaterial.Value.Key, uIIntent, firstNotEnoughMaterial.Value.Value);
+					PlayerContext.GamePlayer._0024tud(configDataItemInfo.ItemType, firstNotEnoughMaterial.Value.Key);
+					UIIntent p = ((m_belongTask != null) ? m_belongTask.CurrentIntent : null);
+					ItemGetApproachUITask.StartUITask(configDataItemInfo.ItemType, firstNotEnoughMaterial.Value.Key, p, firstNotEnoughMaterial.Value.Value);
 				}
 			}
 			return;
 		}
-		Dictionary<int, int> dictionary = PickNotEnoughItems(m_rawItemInfos);
-		if (dictionary.IsNullOrEmpty())
+		Dictionary<int, int> p2 = PickNotEnoughItems(m_rawItemInfos);
+		if (p2.IsNullOrEmpty())
 		{
 			Log("OnConfirmClick: all items enough, no need to exchange!");
 			return;
 		}
-		Dictionary<int, int> dictionary2 = CalculateStoreItemDict(dictionary);
-		if (dictionary2.IsNullOrEmpty())
+		Dictionary<int, int> p3 = CalculateStoreItemDict(p2);
+		if (p3.IsNullOrEmpty())
 		{
 			LogWarning("OnConfirmClick: storeItemDict is empty!");
 		}
 		else
 		{
-			RequestOneKeyCompletion(dictionary2);
+			RequestOneKeyCompletion(p3);
 		}
 	}
 
-	private Dictionary<int, int> CalculateStoreItemDict(Dictionary<int, int> _1)
+	private Dictionary<int, int> CalculateStoreItemDict(Dictionary<int, int> p1)
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		foreach (KeyValuePair<int, int> item in _1)
+		foreach (KeyValuePair<int, int> item in p1)
 		{
 			int key = item.Key;
 			int value = item.Value;
@@ -412,44 +412,44 @@ public class OneKeyCompletionMultiView : UIControllerBase
 		return dictionary;
 	}
 
-	private int ConvertItemCfgCountToStoreItemCfgCount(int _1, ConfigDataExchangeStoreItemInfo _1)
+	private int ConvertItemCfgCountToStoreItemCfgCount(int p1, ConfigDataExchangeStoreItemInfo p2)
 	{
-		int num = _1?.Count ?? 0;
-		if (_1 <= 0 || num <= 0)
+		int num = p2?.Count ?? 0;
+		if (p1 <= 0 || num <= 0)
 		{
 			return 0;
 		}
-		int num2 = _1 / num;
-		if (_1 % num > 0)
+		int num2 = p1 / num;
+		if (p1 % num > 0)
 		{
 			num2++;
 		}
 		return num2;
 	}
 
-	protected void RequestOneKeyCompletion(Dictionary<int, int> _1)
+	protected void RequestOneKeyCompletion(Dictionary<int, int> p1)
 	{
-		if (_1.IsNullOrEmpty())
+		if (p1.IsNullOrEmpty())
 		{
 			LogWarning("RequestOneKeyCompletion: storeItemDict IsNullOrEmpty!");
 			return;
 		}
-		StoreId storeId = StoreId.StoreId_UniversalMaterialStore;
-		if (!PlayerContext.GamePlayer._0024tsD((int)storeId, _1, out var _, out var _, out var _4))
+		StoreId p2 = StoreId.StoreId_UniversalMaterialStore;
+		if (!PlayerContext.GamePlayer._0024vtD((int)p2, p1, out var _, out var _, out var p5))
 		{
-			Log("RequestOneKeyCompletion: can't buy errCode " + _4);
-			CommonUtility.ShowErrorCodeStringInfo(_4);
+			Log("RequestOneKeyCompletion: can't buy errCode " + p5);
+			CommonUtility.ShowErrorCodeStringInfo(p5);
 			return;
 		}
 		Log("RequestOneKeyCompletion: send req");
-		BuyItemFromExchangeStoreBatchNetTask buyItemFromExchangeStoreBatchNetTask = new BuyItemFromExchangeStoreBatchNetTask(storeId, _1);
+		BuyItemFromExchangeStoreBatchNetTask buyItemFromExchangeStoreBatchNetTask = new BuyItemFromExchangeStoreBatchNetTask(p2, p1);
 		buyItemFromExchangeStoreBatchNetTask.EventOnStop += OnNetTaskStopEvent;
 		buyItemFromExchangeStoreBatchNetTask.Start();
 	}
 
-	protected void OnNetTaskStopEvent(Task _1)
+	protected void OnNetTaskStopEvent(Task p1)
 	{
-		if (_1 is BuyItemFromExchangeStoreBatchNetTask { IsNetworkError: false, Result: var result } buyItemFromExchangeStoreBatchNetTask)
+		if (p1 is BuyItemFromExchangeStoreBatchNetTask { IsNetworkError: false, Result: var result } buyItemFromExchangeStoreBatchNetTask)
 		{
 			if (result == 0)
 			{
@@ -461,8 +461,8 @@ public class OneKeyCompletionMultiView : UIControllerBase
 				{
 					EventOneKeyCompletionDone(this, result);
 				}
-				Refresh(m_rawItemInfos, _1: false);
-				Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+				Refresh(m_rawItemInfos, p2: false);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 			}
 			else
 			{
@@ -483,7 +483,7 @@ public class OneKeyCompletionMultiView : UIControllerBase
 	{
 		UnRegisterGameEvents();
 		SetEmptyView();
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	public void SetEmptyView()
@@ -514,6 +514,6 @@ public class OneKeyCompletionMultiView : UIControllerBase
 	protected void OnPlayerInfoInitEnd()
 	{
 		Log("OnReconnect");
-		Refresh(m_rawItemInfos, _1: false);
+		Refresh(m_rawItemInfos, p2: false);
 	}
 }

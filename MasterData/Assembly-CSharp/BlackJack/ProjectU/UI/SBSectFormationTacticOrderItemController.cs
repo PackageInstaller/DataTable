@@ -42,11 +42,11 @@ public class SBSectFormationTacticOrderItemController : UIControllerBase, IDropH
 
 	public event Action<SBSectFormationTacticOrderItemController> EventOnClickItem;
 
-	public void CreateHeroItem(GameObject _1)
+	public void CreateHeroItem(GameObject p1)
 	{
-		GameObject gameObject = GameObjectUtility.CreateObject(_1, m_heroDummy);
-		m_heroItemCtrl = GameObjectUtility.AddControllerToGameObject<SBSectFormationTacticHeroItemController>(gameObject);
-		m_heroItemCtrl.SetSelect(_1: false);
+		GameObject p2 = GameObjectUtility.CreateObject(p1, m_heroDummy);
+		m_heroItemCtrl = GameObjectUtility.AddControllerToGameObject<SBSectFormationTacticHeroItemController>(p2);
+		m_heroItemCtrl.SetSelect(p1: false);
 	}
 
 	public void SetButtonClickListener()
@@ -55,29 +55,29 @@ public class SBSectFormationTacticOrderItemController : UIControllerBase, IDropH
 		m_heroItemCtrl.m_button.AddClickListener(OnClickOrderItem);
 	}
 
-	public void UpdateView(SBSectFormationUITask.FormationActorTacticInfo _1, int _1)
+	public void UpdateView(SBSectFormationUITask.FormationActorTacticInfo p1, int p2)
 	{
-		TacticInfo = _1;
-		Index = _1;
-		m_numText.text = UIUtility.GetComplexChineseNumber(_1 + 1);
-		if (_1 != null)
+		TacticInfo = p1;
+		Index = p2;
+		m_numText.text = UIUtility.GetComplexChineseNumber(p2 + 1);
+		if (p1 != null)
 		{
-			m_heroItemCtrl.UpdateView(_1);
-			ConfigDataSBSectActorAiTacticInfo configDataSBSectActorAiTacticInfo = ConfigDataLoader.Instance.GetConfigDataSBSectActorAiTacticInfo(_1.TacticId);
+			m_heroItemCtrl.UpdateView(p1);
+			ConfigDataSBSectActorAiTacticInfo configDataSBSectActorAiTacticInfo = ConfigDataLoader.Instance.GetConfigDataSBSectActorAiTacticInfo(p1.TacticId);
 			if (configDataSBSectActorAiTacticInfo != null)
 			{
 				m_tacticText.text = configDataSBSectActorAiTacticInfo.Name;
 			}
 		}
-		m_stateCtrl.SetToUIStateExtra((_1 == null) ? "None" : "Normal", false, false);
+		m_stateCtrl.SetToUIStateExtra((p1 == null) ? "None" : "Normal", p2: false, p3: false);
 	}
 
-	public void SetStateOnDrag(bool _1)
+	public void SetStateOnDrag(bool p1)
 	{
-		m_heroItemCtrl.SetActiveSafely(!_1);
+		m_heroItemCtrl.SetActiveSafely(!p1);
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
 		if (EventOnDragBegin != null)
 		{
@@ -85,15 +85,15 @@ public class SBSectFormationTacticOrderItemController : UIControllerBase, IDropH
 		}
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 		if (EventOnDrag != null)
 		{
-			EventOnDrag(this, _1.position);
+			EventOnDrag(this, p1.position);
 		}
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		if (EventOnDragEnd != null)
 		{
@@ -101,7 +101,7 @@ public class SBSectFormationTacticOrderItemController : UIControllerBase, IDropH
 		}
 	}
 
-	public void OnDrop(PointerEventData _1)
+	public void OnDrop(PointerEventData p1)
 	{
 		if (EventOnDrop != null)
 		{

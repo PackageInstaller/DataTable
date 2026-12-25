@@ -8,9 +8,9 @@ public sealed class SimulationGameRecruitActorNetTask : NetWorkTaskBase<Simulati
 
 	public int NewActorId { get; private set; }
 
-	public SimulationGameRecruitActorNetTask(int _1)
+	public SimulationGameRecruitActorNetTask(int p1)
 	{
-		EntryId = _1;
+		EntryId = p1;
 		m_autoRetry = false;
 	}
 
@@ -26,10 +26,10 @@ public sealed class SimulationGameRecruitActorNetTask : NetWorkTaskBase<Simulati
 		GameStaticVar.playerContext.EventOnSimulationGameRecruitActorAck -= OnRecruitActor;
 	}
 
-	private void OnRecruitActor(int _1, int _1, int _1)
+	private void OnRecruitActor(int p1, int p2, int p3)
 	{
-		Result = _1;
-		NewActorId = _1;
+		Result = p1;
+		NewActorId = p3;
 		Stop();
 	}
 

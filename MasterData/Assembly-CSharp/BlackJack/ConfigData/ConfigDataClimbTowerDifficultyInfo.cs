@@ -174,7 +174,7 @@ public sealed class ConfigDataClimbTowerDifficultyInfo : IMessage<ConfigDataClim
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataClimbTowerDifficultyInfo()
@@ -182,20 +182,20 @@ public sealed class ConfigDataClimbTowerDifficultyInfo : IMessage<ConfigDataClim
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataClimbTowerDifficultyInfo(ConfigDataClimbTowerDifficultyInfo _1)
+	public ConfigDataClimbTowerDifficultyInfo(ConfigDataClimbTowerDifficultyInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockDifficulty_ = _1.UnlockDifficulty_;
-		TreasureCardDropProduceCount_ = _1.TreasureCardDropProduceCount_.Clone();
-		TreasureCardStoreCount_ = _1.TreasureCardStoreCount_.Clone();
-		TreasureCardStorePrice_ = _1.TreasureCardStorePrice_.Clone();
-		TowerTriggerInfos_ = _1.TowerTriggerInfos_.Clone();
-		CurrencyAddition_ = _1.CurrencyAddition_;
-		TalentPointAddition_ = _1.TalentPointAddition_;
-		OpenLimitator_ = _1.OpenLimitator_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockDifficulty_ = p1.UnlockDifficulty_;
+		TreasureCardDropProduceCount_ = p1.TreasureCardDropProduceCount_.Clone();
+		TreasureCardStoreCount_ = p1.TreasureCardStoreCount_.Clone();
+		TreasureCardStorePrice_ = p1.TreasureCardStorePrice_.Clone();
+		TowerTriggerInfos_ = p1.TowerTriggerInfos_.Clone();
+		CurrencyAddition_ = p1.CurrencyAddition_;
+		TalentPointAddition_ = p1.TalentPointAddition_;
+		OpenLimitator_ = p1.OpenLimitator_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -205,63 +205,63 @@ public sealed class ConfigDataClimbTowerDifficultyInfo : IMessage<ConfigDataClim
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataClimbTowerDifficultyInfo);
+		return Equals(p1 as ConfigDataClimbTowerDifficultyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataClimbTowerDifficultyInfo _1)
+	public bool Equals(ConfigDataClimbTowerDifficultyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UnlockDifficulty != _1.UnlockDifficulty)
+		if (UnlockDifficulty != p1.UnlockDifficulty)
 		{
 			return false;
 		}
-		if (!TreasureCardDropProduceCount_.Equals(_1.TreasureCardDropProduceCount_))
+		if (!TreasureCardDropProduceCount_.Equals(p1.TreasureCardDropProduceCount_))
 		{
 			return false;
 		}
-		if (!TreasureCardStoreCount_.Equals(_1.TreasureCardStoreCount_))
+		if (!TreasureCardStoreCount_.Equals(p1.TreasureCardStoreCount_))
 		{
 			return false;
 		}
-		if (!TreasureCardStorePrice_.Equals(_1.TreasureCardStorePrice_))
+		if (!TreasureCardStorePrice_.Equals(p1.TreasureCardStorePrice_))
 		{
 			return false;
 		}
-		if (!TowerTriggerInfos_.Equals(_1.TowerTriggerInfos_))
+		if (!TowerTriggerInfos_.Equals(p1.TowerTriggerInfos_))
 		{
 			return false;
 		}
-		if (CurrencyAddition != _1.CurrencyAddition)
+		if (CurrencyAddition != p1.CurrencyAddition)
 		{
 			return false;
 		}
-		if (TalentPointAddition != _1.TalentPointAddition)
+		if (TalentPointAddition != p1.TalentPointAddition)
 		{
 			return false;
 		}
-		if (OpenLimitator != _1.OpenLimitator)
+		if (OpenLimitator != p1.OpenLimitator)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -310,45 +310,45 @@ public sealed class ConfigDataClimbTowerDifficultyInfo : IMessage<ConfigDataClim
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UnlockDifficulty != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(UnlockDifficulty);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(UnlockDifficulty);
 		}
-		TreasureCardDropProduceCount_.WriteTo(_1, _repeated_TreasureCardDropProduceCount_codec);
-		TreasureCardStoreCount_.WriteTo(_1, _repeated_TreasureCardStoreCount_codec);
-		TreasureCardStorePrice_.WriteTo(_1, _repeated_TreasureCardStorePrice_codec);
-		TowerTriggerInfos_.WriteTo(_1, _repeated_TowerTriggerInfos_codec);
+		TreasureCardDropProduceCount_.WriteTo(p1, _repeated_TreasureCardDropProduceCount_codec);
+		TreasureCardStoreCount_.WriteTo(p1, _repeated_TreasureCardStoreCount_codec);
+		TreasureCardStorePrice_.WriteTo(p1, _repeated_TreasureCardStorePrice_codec);
+		TowerTriggerInfos_.WriteTo(p1, _repeated_TowerTriggerInfos_codec);
 		if (CurrencyAddition != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CurrencyAddition);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CurrencyAddition);
 		}
 		if (TalentPointAddition != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(TalentPointAddition);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(TalentPointAddition);
 		}
 		if (OpenLimitator)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteBool(OpenLimitator);
+			p1.WriteRawTag(80);
+			p1.WriteBool(OpenLimitator);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -392,24 +392,24 @@ public sealed class ConfigDataClimbTowerDifficultyInfo : IMessage<ConfigDataClim
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataClimbTowerDifficultyInfo _1)
+	public void MergeFrom(ConfigDataClimbTowerDifficultyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.UnlockDifficulty != 0)
+		if (p1.UnlockDifficulty != 0)
 		{
-			UnlockDifficulty = _1.UnlockDifficulty;
+			UnlockDifficulty = p1.UnlockDifficulty;
 		}
 		if (TreasureCardDropProduceCount_ == CommonFields.DefaultClimbTowerAdjustTreasureCardCounts)
 		{
 			TreasureCardDropProduceCount_ = CommonFields.TempClimbTowerAdjustTreasureCardCounts;
-			TreasureCardDropProduceCount_.Add(_1.TreasureCardDropProduceCount_);
+			TreasureCardDropProduceCount_.Add(p1.TreasureCardDropProduceCount_);
 			if (TreasureCardDropProduceCount_.Count != 0)
 			{
 				CommonFields.TempClimbTowerAdjustTreasureCardCounts = new RepeatedField<ClimbTowerAdjustTreasureCardCount>();
@@ -421,12 +421,12 @@ public sealed class ConfigDataClimbTowerDifficultyInfo : IMessage<ConfigDataClim
 		}
 		else
 		{
-			TreasureCardDropProduceCount_.Add(_1.TreasureCardDropProduceCount_);
+			TreasureCardDropProduceCount_.Add(p1.TreasureCardDropProduceCount_);
 		}
 		if (TreasureCardStoreCount_ == CommonFields.DefaultClimbTowerAdjustTreasureCardCounts)
 		{
 			TreasureCardStoreCount_ = CommonFields.TempClimbTowerAdjustTreasureCardCounts;
-			TreasureCardStoreCount_.Add(_1.TreasureCardStoreCount_);
+			TreasureCardStoreCount_.Add(p1.TreasureCardStoreCount_);
 			if (TreasureCardStoreCount_.Count != 0)
 			{
 				CommonFields.TempClimbTowerAdjustTreasureCardCounts = new RepeatedField<ClimbTowerAdjustTreasureCardCount>();
@@ -438,12 +438,12 @@ public sealed class ConfigDataClimbTowerDifficultyInfo : IMessage<ConfigDataClim
 		}
 		else
 		{
-			TreasureCardStoreCount_.Add(_1.TreasureCardStoreCount_);
+			TreasureCardStoreCount_.Add(p1.TreasureCardStoreCount_);
 		}
 		if (TreasureCardStorePrice_ == CommonFields.DefaultClimbTowerAdjustTreasureCardStorePrices)
 		{
 			TreasureCardStorePrice_ = CommonFields.TempClimbTowerAdjustTreasureCardStorePrices;
-			TreasureCardStorePrice_.Add(_1.TreasureCardStorePrice_);
+			TreasureCardStorePrice_.Add(p1.TreasureCardStorePrice_);
 			if (TreasureCardStorePrice_.Count != 0)
 			{
 				CommonFields.TempClimbTowerAdjustTreasureCardStorePrices = new RepeatedField<ClimbTowerAdjustTreasureCardStorePrice>();
@@ -455,12 +455,12 @@ public sealed class ConfigDataClimbTowerDifficultyInfo : IMessage<ConfigDataClim
 		}
 		else
 		{
-			TreasureCardStorePrice_.Add(_1.TreasureCardStorePrice_);
+			TreasureCardStorePrice_.Add(p1.TreasureCardStorePrice_);
 		}
 		if (TowerTriggerInfos_ == CommonFields.DefaultInts)
 		{
 			TowerTriggerInfos_ = CommonFields.TempInts;
-			TowerTriggerInfos_.Add(_1.TowerTriggerInfos_);
+			TowerTriggerInfos_.Add(p1.TowerTriggerInfos_);
 			if (TowerTriggerInfos_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -472,49 +472,49 @@ public sealed class ConfigDataClimbTowerDifficultyInfo : IMessage<ConfigDataClim
 		}
 		else
 		{
-			TowerTriggerInfos_.Add(_1.TowerTriggerInfos_);
+			TowerTriggerInfos_.Add(p1.TowerTriggerInfos_);
 		}
-		if (_1.CurrencyAddition != 0)
+		if (p1.CurrencyAddition != 0)
 		{
-			CurrencyAddition = _1.CurrencyAddition;
+			CurrencyAddition = p1.CurrencyAddition;
 		}
-		if (_1.TalentPointAddition != 0)
+		if (p1.TalentPointAddition != 0)
 		{
-			TalentPointAddition = _1.TalentPointAddition;
+			TalentPointAddition = p1.TalentPointAddition;
 		}
-		if (_1.OpenLimitator)
+		if (p1.OpenLimitator)
 		{
-			OpenLimitator = _1.OpenLimitator;
+			OpenLimitator = p1.OpenLimitator;
 		}
-		if (_1.DescriptionStrKey.Length != 0)
+		if (p1.DescriptionStrKey.Length != 0)
 		{
-			DescriptionStrKey = _1.DescriptionStrKey;
+			DescriptionStrKey = p1.DescriptionStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UnlockDifficulty = _1.ReadInt32();
+				UnlockDifficulty = p1.ReadInt32();
 				break;
 			case 34u:
 				if (TreasureCardDropProduceCount_ == CommonFields.DefaultClimbTowerAdjustTreasureCardCounts)
 				{
 					TreasureCardDropProduceCount_ = CommonFields.TempClimbTowerAdjustTreasureCardCounts;
-					TreasureCardDropProduceCount_.AddEntriesFrom(_1, _repeated_TreasureCardDropProduceCount_codec);
+					TreasureCardDropProduceCount_.AddEntriesFrom(p1, _repeated_TreasureCardDropProduceCount_codec);
 					if (TreasureCardDropProduceCount_.Count != 0)
 					{
 						CommonFields.TempClimbTowerAdjustTreasureCardCounts = new RepeatedField<ClimbTowerAdjustTreasureCardCount>();
@@ -526,14 +526,14 @@ public sealed class ConfigDataClimbTowerDifficultyInfo : IMessage<ConfigDataClim
 				}
 				else
 				{
-					TreasureCardDropProduceCount_.AddEntriesFrom(_1, _repeated_TreasureCardDropProduceCount_codec);
+					TreasureCardDropProduceCount_.AddEntriesFrom(p1, _repeated_TreasureCardDropProduceCount_codec);
 				}
 				break;
 			case 42u:
 				if (TreasureCardStoreCount_ == CommonFields.DefaultClimbTowerAdjustTreasureCardCounts)
 				{
 					TreasureCardStoreCount_ = CommonFields.TempClimbTowerAdjustTreasureCardCounts;
-					TreasureCardStoreCount_.AddEntriesFrom(_1, _repeated_TreasureCardStoreCount_codec);
+					TreasureCardStoreCount_.AddEntriesFrom(p1, _repeated_TreasureCardStoreCount_codec);
 					if (TreasureCardStoreCount_.Count != 0)
 					{
 						CommonFields.TempClimbTowerAdjustTreasureCardCounts = new RepeatedField<ClimbTowerAdjustTreasureCardCount>();
@@ -545,14 +545,14 @@ public sealed class ConfigDataClimbTowerDifficultyInfo : IMessage<ConfigDataClim
 				}
 				else
 				{
-					TreasureCardStoreCount_.AddEntriesFrom(_1, _repeated_TreasureCardStoreCount_codec);
+					TreasureCardStoreCount_.AddEntriesFrom(p1, _repeated_TreasureCardStoreCount_codec);
 				}
 				break;
 			case 50u:
 				if (TreasureCardStorePrice_ == CommonFields.DefaultClimbTowerAdjustTreasureCardStorePrices)
 				{
 					TreasureCardStorePrice_ = CommonFields.TempClimbTowerAdjustTreasureCardStorePrices;
-					TreasureCardStorePrice_.AddEntriesFrom(_1, _repeated_TreasureCardStorePrice_codec);
+					TreasureCardStorePrice_.AddEntriesFrom(p1, _repeated_TreasureCardStorePrice_codec);
 					if (TreasureCardStorePrice_.Count != 0)
 					{
 						CommonFields.TempClimbTowerAdjustTreasureCardStorePrices = new RepeatedField<ClimbTowerAdjustTreasureCardStorePrice>();
@@ -564,7 +564,7 @@ public sealed class ConfigDataClimbTowerDifficultyInfo : IMessage<ConfigDataClim
 				}
 				else
 				{
-					TreasureCardStorePrice_.AddEntriesFrom(_1, _repeated_TreasureCardStorePrice_codec);
+					TreasureCardStorePrice_.AddEntriesFrom(p1, _repeated_TreasureCardStorePrice_codec);
 				}
 				break;
 			case 56u:
@@ -572,7 +572,7 @@ public sealed class ConfigDataClimbTowerDifficultyInfo : IMessage<ConfigDataClim
 				if (TowerTriggerInfos_ == CommonFields.DefaultInts)
 				{
 					TowerTriggerInfos_ = CommonFields.TempInts;
-					TowerTriggerInfos_.AddEntriesFrom(_1, _repeated_TowerTriggerInfos_codec);
+					TowerTriggerInfos_.AddEntriesFrom(p1, _repeated_TowerTriggerInfos_codec);
 					if (TowerTriggerInfos_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -584,20 +584,20 @@ public sealed class ConfigDataClimbTowerDifficultyInfo : IMessage<ConfigDataClim
 				}
 				else
 				{
-					TowerTriggerInfos_.AddEntriesFrom(_1, _repeated_TowerTriggerInfos_codec);
+					TowerTriggerInfos_.AddEntriesFrom(p1, _repeated_TowerTriggerInfos_codec);
 				}
 				break;
 			case 64u:
-				CurrencyAddition = _1.ReadInt32();
+				CurrencyAddition = p1.ReadInt32();
 				break;
 			case 72u:
-				TalentPointAddition = _1.ReadInt32();
+				TalentPointAddition = p1.ReadInt32();
 				break;
 			case 80u:
-				OpenLimitator = _1.ReadBool();
+				OpenLimitator = p1.ReadBool();
 				break;
 			case 90u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

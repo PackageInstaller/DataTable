@@ -11,21 +11,21 @@ public class DramaSpineManager : Singleton<DramaSpineManager>
 		m_containers = new List<DramaSpineContainer>();
 	}
 
-	public void AddContainer(DramaSpineContainer _1)
+	public void AddContainer(DramaSpineContainer p1)
 	{
-		m_containers.Add(_1);
+		m_containers.Add(p1);
 	}
 
-	public void RemoveContainer(DramaSpineContainer _1)
+	public void RemoveContainer(DramaSpineContainer p1)
 	{
-		m_containers.Remove(_1);
+		m_containers.Remove(p1);
 	}
 
-	public DramaSpineContainer GetContainer(int _1)
+	public DramaSpineContainer GetContainer(int p1)
 	{
 		foreach (DramaSpineContainer container in m_containers)
 		{
-			if (container.DramaSpineId == _1)
+			if (container.DramaSpineId == p1)
 			{
 				return container;
 			}

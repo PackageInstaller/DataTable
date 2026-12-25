@@ -11,11 +11,11 @@ public class EquipSeparatorCharacterSyncReqNetTask : NetWorkTaskBase<EquipSepara
 
 	public bool m_fullCover;
 
-	public EquipSeparatorCharacterSyncReqNetTask(EquipSeparatorType _1, int _1, bool _1)
+	public EquipSeparatorCharacterSyncReqNetTask(EquipSeparatorType p1, int p2, bool p3)
 	{
-		m_equipSeparatorType = _1;
-		m_charId = _1;
-		m_fullCover = _1;
+		m_equipSeparatorType = p1;
+		m_charId = p2;
+		m_fullCover = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,9 +36,9 @@ public class EquipSeparatorCharacterSyncReqNetTask : NetWorkTaskBase<EquipSepara
 		return GameStaticVar.playerContext.SendEquipSeparatorCharacterSyncReq(m_equipSeparatorType, m_charId, m_fullCover);
 	}
 
-	protected void OnEquipSkillAck(int _1, EquipSeparatorType _1, int _1, bool _1)
+	protected void OnEquipSkillAck(int p1, EquipSeparatorType p2, int p3, bool p4)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

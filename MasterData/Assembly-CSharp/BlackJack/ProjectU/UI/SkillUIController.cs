@@ -110,42 +110,42 @@ public class SkillUIController : UIControllerBase
 		gameObject.SetActive(value: false);
 	}
 
-	public void Initialize(SkillWrap _1, BattleActorBase _1, bool _1 = true)
+	public void Initialize(SkillWrap p1, BattleActorBase p2, bool p3 = true)
 	{
 		m_clickInvokeFlag = true;
-		m_skillWrap = _1;
-		if (_1.Skill is ActorSkillBase actorSkillBase && actorSkillBase._0024XdA())
+		m_skillWrap = p1;
+		if (p1.Skill is ActorSkillBase actorSkillBase && actorSkillBase._0024CDA())
 		{
-			actorSkillBase._0024QSC(_1);
+			actorSkillBase._0024qTC(p2);
 		}
-		if (_1.SkillType == SkillTypeEnum.PositiveSkill)
+		if (p1.SkillType == SkillTypeEnum.PositiveSkill)
 		{
 			m_skillTypeUIState.SetToUIStateExtra("Positive");
-			InitPositiveSkillInfo(_1);
+			InitPositiveSkillInfo(p2);
 			UpdateReinforceInfo();
 		}
-		else if (_1.SkillType == SkillTypeEnum.PassiveSkill)
+		else if (p1.SkillType == SkillTypeEnum.PassiveSkill)
 		{
 			m_skillTypeUIState.SetToUIStateExtra("Passive");
-			InitPassiveSkillInfo(_1);
+			InitPassiveSkillInfo(p2);
 		}
-		UpdatePracticeTag(_1, _1);
-		gameObject.SetActiveSafely(_1: true);
+		UpdatePracticeTag(p2, p3);
+		gameObject.SetActiveSafely(p2: true);
 	}
 
-	private void InitPositiveSkillInfo(BattleActorBase _1)
+	private void InitPositiveSkillInfo(BattleActorBase p1)
 	{
 		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(m_skillWrap.SkillId);
 		UpdateSkillEnergyState();
-		UnityEngine.Object resource = Singleton<LoaderManager>.Instance.GetResource(CommonUtility.GetEffectSkinSkillIcon(_1, configDataSkillInfo.Icon));
+		UnityEngine.Object resource = Singleton<LoaderManager>.Instance.GetResource(CommonUtility.GetEffectSkinSkillIcon(p1, configDataSkillInfo.Icon));
 		m_icon.sprite = resource as Sprite;
-		if (m_skillWrap._0024gub(out var _2))
+		if (m_skillWrap._0024NUb(out var p2))
 		{
 			m_skillState.SetToUIStateExtra("Normal");
 		}
 		else
 		{
-			switch (_2)
+			switch (p2)
 			{
 			case 1027:
 				m_positiveCdText.text = m_skillWrap.SkillCd.ToString();
@@ -159,7 +159,7 @@ public class SkillUIController : UIControllerBase
 				break;
 			case 1127:
 			{
-				int num = BattleStaticVar.mainBattle._0024lUC(BattleStaticVar.hostTeamControllerId)._0024WiA();
+				int num = BattleStaticVar.mainBattle._0024LVC(BattleStaticVar.hostTeamControllerId)._0024LIA();
 				m_positiveCdText.text = num.ToString();
 				m_skillState.SetToUIStateExtra("InCD");
 				break;
@@ -175,19 +175,19 @@ public class SkillUIController : UIControllerBase
 		UpdateSkillSwapInfo(configDataSkillInfo.SkillSwap);
 	}
 
-	private void InitPassiveSkillInfo(BattleActorBase _1)
+	private void InitPassiveSkillInfo(BattleActorBase p1)
 	{
 		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(m_skillWrap.SkillId);
 		UpdateSkillEnergyState();
-		UnityEngine.Object resource = Singleton<LoaderManager>.Instance.GetResource(CommonUtility.GetEffectSkinSkillIcon(_1, configDataPassiveSkillInfo.Icon));
+		UnityEngine.Object resource = Singleton<LoaderManager>.Instance.GetResource(CommonUtility.GetEffectSkinSkillIcon(p1, configDataPassiveSkillInfo.Icon));
 		m_icon.sprite = resource as Sprite;
-		int _2;
+		int p2;
 		if (m_skillWrap.SkillCd > 0)
 		{
 			m_passiveCdText.text = m_skillWrap.SkillCd.ToString();
 			m_skillState.SetToUIStateExtra("LimitTime");
 		}
-		else if (!m_skillWrap._0024gub(out _2))
+		else if (!m_skillWrap._0024NUb(out p2))
 		{
 			m_skillState.SetToUIStateExtra("Locked");
 		}
@@ -198,10 +198,10 @@ public class SkillUIController : UIControllerBase
 		UpdateSkillSwapInfo(configDataPassiveSkillInfo.SkillSwap);
 	}
 
-	private void UpdatePracticeTag(BattleActorBase _1, bool _1)
+	private void UpdatePracticeTag(BattleActorBase p1, bool p2)
 	{
-		int num = ((_1 && _1 != null && m_skillWrap.SkillType == SkillTypeEnum.PositiveSkill && CanShowPracticeTag()) ? _1._0024SgC() : 0);
-		int num2 = ((m_skillWrap.Skill != null) ? m_skillWrap.Skill._0024xGA() : m_skillWrap.SkillId);
+		int num = ((p2 && p1 != null && m_skillWrap.SkillType == SkillTypeEnum.PositiveSkill && CanShowPracticeTag()) ? p1._0024OhC() : 0);
+		int num2 = ((m_skillWrap.Skill != null) ? m_skillWrap.Skill._0024LhA() : m_skillWrap.SkillId);
 		m_niTag.SetActiveSafely(num != 0 && num == num2);
 		m_zhengTag.SetActiveSafely(num != 0 && num != num2);
 	}
@@ -222,23 +222,23 @@ public class SkillUIController : UIControllerBase
 		return false;
 	}
 
-	private void UpdateSkillSwapInfo(int _1)
+	private void UpdateSkillSwapInfo(int p1)
 	{
-		ConfigDataSkillSwapInfo configDataSkillSwapInfo = ConfigDataLoader.Instance.GetConfigDataSkillSwapInfo(_1);
+		ConfigDataSkillSwapInfo configDataSkillSwapInfo = ConfigDataLoader.Instance.GetConfigDataSkillSwapInfo(p1);
 		if (configDataSkillSwapInfo != null && configDataSkillSwapInfo.SkillSignIndex > 0)
 		{
-			m_times.SetActiveSafely(_1: true);
+			m_times.SetActiveSafely(p2: true);
 			m_timesText.text = configDataSkillSwapInfo.SkillSignIndex.ToString();
 		}
 		else
 		{
-			m_times.SetActiveSafely(_1: false);
+			m_times.SetActiveSafely(p2: false);
 		}
 	}
 
 	private void UpdateSkillEnergyState()
 	{
-		if (m_skillWrap != null && m_skillWrap._0024Hub())
+		if (m_skillWrap != null && m_skillWrap._0024pUb())
 		{
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(m_skillWrap.SkillId);
 			if (configDataSkillInfo == null || !configDataSkillInfo.HideAngrySlot)
@@ -247,54 +247,54 @@ public class SkillUIController : UIControllerBase
 				switch (m_skillWrap.MaxAngerPoint)
 				{
 				case 2:
-					m_skillEnergyGroup3.SetActiveSafely(_1: false);
-					m_skillEnergyGroup4.SetActiveSafely(_1: false);
-					m_skillEnergyGroup2.SetActiveSafely(_1: true);
-					m_skillEnergyGroup2.SetToUIStateExtra(angerPoint.ToString(), true, false);
+					m_skillEnergyGroup3.SetActiveSafely(p2: false);
+					m_skillEnergyGroup4.SetActiveSafely(p2: false);
+					m_skillEnergyGroup2.SetActiveSafely(p2: true);
+					m_skillEnergyGroup2.SetToUIStateExtra(angerPoint.ToString(), p2: true, p3: false);
 					m_activeEffect.SetActiveSafely(angerPoint == 2);
 					return;
 				case 3:
-					m_skillEnergyGroup2.SetActiveSafely(_1: false);
-					m_skillEnergyGroup4.SetActiveSafely(_1: false);
-					m_skillEnergyGroup3.SetActiveSafely(_1: true);
-					m_skillEnergyGroup3.SetToUIStateExtra(angerPoint.ToString(), true, false);
+					m_skillEnergyGroup2.SetActiveSafely(p2: false);
+					m_skillEnergyGroup4.SetActiveSafely(p2: false);
+					m_skillEnergyGroup3.SetActiveSafely(p2: true);
+					m_skillEnergyGroup3.SetToUIStateExtra(angerPoint.ToString(), p2: true, p3: false);
 					m_activeEffect.SetActiveSafely(angerPoint == 3);
 					return;
 				case 4:
-					m_skillEnergyGroup2.SetActiveSafely(_1: false);
-					m_skillEnergyGroup3.SetActiveSafely(_1: false);
-					m_skillEnergyGroup4.SetActiveSafely(_1: true);
-					m_skillEnergyGroup4.SetToUIStateExtra(angerPoint.ToString(), true, false);
+					m_skillEnergyGroup2.SetActiveSafely(p2: false);
+					m_skillEnergyGroup3.SetActiveSafely(p2: false);
+					m_skillEnergyGroup4.SetActiveSafely(p2: true);
+					m_skillEnergyGroup4.SetToUIStateExtra(angerPoint.ToString(), p2: true, p3: false);
 					m_activeEffect.SetActiveSafely(angerPoint == 4);
 					return;
 				}
 			}
 		}
-		m_skillEnergyGroup2.SetToUIStateExtra("None", true, false);
-		m_skillEnergyGroup3.SetToUIStateExtra("None", true, false);
-		m_skillEnergyGroup4.SetToUIStateExtra("None", true, false);
-		m_activeEffect.SetActiveSafely(_1: false);
+		m_skillEnergyGroup2.SetToUIStateExtra("None", p2: true, p3: false);
+		m_skillEnergyGroup3.SetToUIStateExtra("None", p2: true, p3: false);
+		m_skillEnergyGroup4.SetToUIStateExtra("None", p2: true, p3: false);
+		m_activeEffect.SetActiveSafely(p2: false);
 	}
 
 	private void UpdateReinforceInfo()
 	{
-		m_heroItem.SetActiveSafely(_1: false);
-		m_reinforceTag.SetActiveSafely(_1: false);
+		m_heroItem.SetActiveSafely(p2: false);
+		m_reinforceTag.SetActiveSafely(p2: false);
 		if (m_skillWrap.ReinforceItem != null)
 		{
-			m_reinforceTag.SetActiveSafely(_1: true);
-			m_heroItem.SetActiveSafely(_1: true);
+			m_reinforceTag.SetActiveSafely(p2: true);
+			m_heroItem.SetActiveSafely(p2: true);
 			if ((object)m_reinforceHeroCtrl == null)
 			{
 				m_reinforceHeroCtrl = m_heroItem.AddPrefabController<BattlePlayerReinforceInfoCtrl>();
 			}
-			m_reinforceHeroCtrl.InitInfo(m_skillWrap.ReinforceItem, _1: false);
+			m_reinforceHeroCtrl.InitInfo(m_skillWrap.ReinforceItem, p2: false);
 			m_reinforceHeroCtrl.UpdateInfo(BattleStaticVar.ActiveTeamControllerId);
-			m_reinforceHeroCtrl.SetButtonInteractable(_1: false);
+			m_reinforceHeroCtrl.SetButtonInteractable(p1: false);
 		}
 	}
 
-	private void SkillButtonOnClick(UIControllerBase _1)
+	private void SkillButtonOnClick(UIControllerBase p1)
 	{
 		if (!m_clickInvokeFlag)
 		{
@@ -309,7 +309,7 @@ public class SkillUIController : UIControllerBase
 			}
 			return;
 		}
-		if (m_skillWrap._0024Gub(out var _2))
+		if (m_skillWrap._0024oUb(out var p2))
 		{
 			if (EventOnSkillButtonClick != null)
 			{
@@ -317,7 +317,7 @@ public class SkillUIController : UIControllerBase
 			}
 			return;
 		}
-		switch (_2)
+		switch (p2)
 		{
 		case 1027:
 		case 1127:
@@ -343,7 +343,7 @@ public class SkillUIController : UIControllerBase
 		}
 	}
 
-	private void SkillButtonOnLongPressBegin(UIControllerBase _1)
+	private void SkillButtonOnLongPressBegin(UIControllerBase p1)
 	{
 		if (!Singleton<GuideManager>.Instance.isGuidingAction)
 		{
@@ -355,11 +355,11 @@ public class SkillUIController : UIControllerBase
 		}
 	}
 
-	private void SkillButtonOnLongPressEnd(UIControllerBase _1)
+	private void SkillButtonOnLongPressEnd(UIControllerBase p1)
 	{
 		if (Singleton<GuideManager>.Instance.isGuidingAction)
 		{
-			SkillButtonOnClick(_1);
+			SkillButtonOnClick(p1);
 			return;
 		}
 		m_clickInvokeFlag = true;

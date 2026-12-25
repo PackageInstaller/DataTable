@@ -267,6 +267,16 @@
     ]
   },
   {
+    "ID": 343,
+    "SkillGroupList": [
+      "SkillGroup_ActiveSkill",
+      "SkillGroup_Heal",
+      "SkillGroup_Single",
+      "SkillGroup_SingleHeal",
+      "SkillGroup_HealAndConvertSummon"
+    ]
+  },
+  {
     "ID": 411,
     "SkillGroupList": [
       "SkillGroup_ActiveSkill",
@@ -430,6 +440,17 @@
       "SkillGroup_Enhance",
       "SkillGroup_AOEMinusCoolDown",
       "SkillGroup_Limits"
+    ]
+  },
+  {
+    "ID": 434,
+    "SkillGroupList": [
+      "SkillGroup_ActiveSkill",
+      "SkillGroup_Heal",
+      "SkillGroup_Limits",
+      "SkillGroup_Enhance",
+      "SkillGroup_Weak",
+      "SkillGroup_AOEWeak"
     ]
   },
   {
@@ -770,7 +791,9 @@
     "SkillGroupList": [
       "SkillGroup_ActiveSkill",
       "SkillGroup_ExtraSkill",
-      "SkillGroup_AOEAttack"
+      "SkillGroup_AOEAttack",
+      "SkillGroup_Damage",
+      "SkillGroup_Limits"
     ]
   },
   {
@@ -907,6 +930,13 @@
       "SkillGroup_Attack",
       "SkillGroup_Damage",
       "SkillGroup_Limits"
+    ]
+  },
+  {
+    "ID": 722,
+    "SkillGroupList": [
+      "SkillGroup_Attack",
+      "SkillGroup_Damage"
     ]
   }
 ]

@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.UI;
 
 public interface IAchievementUIController
 {
-	void UpdateView(ConfigDataBattleSceneInfo _1, List<int> _1 = null, bool _1 = true, bool _1 = false, BattleType _1 = BattleType.BattleType_None, BattleResultDataCollection _1 = null);
+	void UpdateView(ConfigDataBattleSceneInfo p1, List<int> p2 = null, bool p3 = true, bool p4 = false, BattleType p5 = BattleType.BattleType_None, BattleResultDataCollection p6 = null);
 
 	void SkipPlay();
 }

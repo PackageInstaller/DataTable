@@ -97,15 +97,15 @@ public sealed class ProGuildBattleSetDefFormationActorInfo : IMessage<ProGuildBa
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleSetDefFormationActorInfo(ProGuildBattleSetDefFormationActorInfo _1)
+	public ProGuildBattleSetDefFormationActorInfo(ProGuildBattleSetDefFormationActorInfo p1)
 		: this()
 	{
-		CharacterId_ = _1.CharacterId_;
-		ActionPositionIndex_ = _1.ActionPositionIndex_;
-		ActionValue_ = _1.ActionValue_;
-		SelectActiveSkills_ = _1.SelectActiveSkills_.Clone();
-		SelectPassiveSkills_ = _1.SelectPassiveSkills_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharacterId_ = p1.CharacterId_;
+		ActionPositionIndex_ = p1.ActionPositionIndex_;
+		ActionValue_ = p1.ActionValue_;
+		SelectActiveSkills_ = p1.SelectActiveSkills_.Clone();
+		SelectPassiveSkills_ = p1.SelectPassiveSkills_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ProGuildBattleSetDefFormationActorInfo : IMessage<ProGuildBa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleSetDefFormationActorInfo);
+		return Equals(p1 as ProGuildBattleSetDefFormationActorInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleSetDefFormationActorInfo _1)
+	public bool Equals(ProGuildBattleSetDefFormationActorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (ActionPositionIndex != _1.ActionPositionIndex)
+		if (ActionPositionIndex != p1.ActionPositionIndex)
 		{
 			return false;
 		}
-		if (ActionValue != _1.ActionValue)
+		if (ActionValue != p1.ActionValue)
 		{
 			return false;
 		}
-		if (!SelectActiveSkills_.Equals(_1.SelectActiveSkills_))
+		if (!SelectActiveSkills_.Equals(p1.SelectActiveSkills_))
 		{
 			return false;
 		}
-		if (!SelectPassiveSkills_.Equals(_1.SelectPassiveSkills_))
+		if (!SelectPassiveSkills_.Equals(p1.SelectPassiveSkills_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ProGuildBattleSetDefFormationActorInfo : IMessage<ProGuildBa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharacterId);
 		}
 		if (ActionPositionIndex != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ActionPositionIndex);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ActionPositionIndex);
 		}
 		if (ActionValue != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActionValue);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActionValue);
 		}
-		SelectActiveSkills_.WriteTo(_1, _repeated_SelectActiveSkills_codec);
-		SelectPassiveSkills_.WriteTo(_1, _repeated_SelectPassiveSkills_codec);
+		SelectActiveSkills_.WriteTo(p1, _repeated_SelectActiveSkills_codec);
+		SelectPassiveSkills_.WriteTo(p1, _repeated_SelectPassiveSkills_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,55 +237,55 @@ public sealed class ProGuildBattleSetDefFormationActorInfo : IMessage<ProGuildBa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleSetDefFormationActorInfo _1)
+	public void MergeFrom(ProGuildBattleSetDefFormationActorInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharacterId != 0)
+			if (p1.CharacterId != 0)
 			{
-				CharacterId = _1.CharacterId;
+				CharacterId = p1.CharacterId;
 			}
-			if (_1.ActionPositionIndex != 0)
+			if (p1.ActionPositionIndex != 0)
 			{
-				ActionPositionIndex = _1.ActionPositionIndex;
+				ActionPositionIndex = p1.ActionPositionIndex;
 			}
-			if (_1.ActionValue != 0)
+			if (p1.ActionValue != 0)
 			{
-				ActionValue = _1.ActionValue;
+				ActionValue = p1.ActionValue;
 			}
-			SelectActiveSkills_.Add(_1.SelectActiveSkills_);
-			SelectPassiveSkills_.Add(_1.SelectPassiveSkills_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			SelectActiveSkills_.Add(p1.SelectActiveSkills_);
+			SelectPassiveSkills_.Add(p1.SelectPassiveSkills_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 16u:
-				ActionPositionIndex = _1.ReadInt32();
+				ActionPositionIndex = p1.ReadInt32();
 				break;
 			case 24u:
-				ActionValue = _1.ReadInt32();
+				ActionValue = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				SelectActiveSkills_.AddEntriesFrom(_1, _repeated_SelectActiveSkills_codec);
+				SelectActiveSkills_.AddEntriesFrom(p1, _repeated_SelectActiveSkills_codec);
 				break;
 			case 40u:
 			case 42u:
-				SelectPassiveSkills_.AddEntriesFrom(_1, _repeated_SelectPassiveSkills_codec);
+				SelectPassiveSkills_.AddEntriesFrom(p1, _repeated_SelectPassiveSkills_codec);
 				break;
 			}
 		}

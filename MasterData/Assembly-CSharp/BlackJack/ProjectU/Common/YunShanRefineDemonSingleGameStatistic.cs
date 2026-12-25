@@ -6,13 +6,13 @@ namespace BlackJack.ProjectU.Common;
 public class YunShanRefineDemonSingleGameStatistic
 {
 	[CompilerGenerated]
-	private int _0024lxA;
+	private int _0024GXA;
 
 	[CompilerGenerated]
-	private int _0024LxA;
+	private int _0024hXA;
 
 	[CompilerGenerated]
-	private int _0024mxA;
+	private int _0024HXA;
 
 	public List<int> FixOrderList = new List<int>();
 
@@ -21,12 +21,12 @@ public class YunShanRefineDemonSingleGameStatistic
 		[CompilerGenerated]
 		get
 		{
-			return _0024lxA;
+			return _0024GXA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lxA = value;
+			_0024GXA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class YunShanRefineDemonSingleGameStatistic
 		[CompilerGenerated]
 		get
 		{
-			return _0024LxA;
+			return _0024hXA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LxA = value;
+			_0024hXA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class YunShanRefineDemonSingleGameStatistic
 		[CompilerGenerated]
 		get
 		{
-			return _0024mxA;
+			return _0024HXA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mxA = value;
+			_0024HXA = value;
 		}
 	}
 }

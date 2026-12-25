@@ -20,9 +20,9 @@ public sealed class OldRegionSingleSceneController : PrefabControllerBase
 
 	private BattleSceneOverlay m_sceneOverlay;
 
-	public void Init(UnitySceneLayer _1)
+	public void Init(UnitySceneLayer p1)
 	{
-		m_sceneLayer = _1;
+		m_sceneLayer = p1;
 		foreach (GameObject unitySceneRootObj in m_sceneLayer.UnitySceneRootObjs)
 		{
 			if (unitySceneRootObj.name.Equals("Character"))
@@ -38,11 +38,11 @@ public sealed class OldRegionSingleSceneController : PrefabControllerBase
 		}
 	}
 
-	public void UpdateInfo(List<int> _1)
+	public void UpdateInfo(List<int> p1)
 	{
-		int count = _1.Count;
+		int count = p1.Count;
 		ClearSceneActor();
-		if (_1.Count == 0)
+		if (p1.Count == 0)
 		{
 			return;
 		}
@@ -55,7 +55,7 @@ public sealed class OldRegionSingleSceneController : PrefabControllerBase
 		for (int i = 0; i < transform.childCount; i++)
 		{
 			Transform child = transform.GetChild(i);
-			GameObject gameObject = AddMonsterActor(_1.get_Item(i), child);
+			GameObject gameObject = AddMonsterActor(p1.get_Item(i), child);
 			if (gameObject != null)
 			{
 				m_sceneObjList.Add(gameObject);
@@ -67,9 +67,9 @@ public sealed class OldRegionSingleSceneController : PrefabControllerBase
 		}
 	}
 
-	private GameObject AddMonsterActor(int _1, Transform _1)
+	private GameObject AddMonsterActor(int p1, Transform p2)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo == null)
 		{
 			return null;
@@ -80,20 +80,20 @@ public sealed class OldRegionSingleSceneController : PrefabControllerBase
 		GameObject gameObject = Singleton<LoaderManager>.Instance.GetResource(charSimpleResourcePath) as GameObject;
 		if (gameObject == null)
 		{
-			Debug.LogError($"加载资源失败 ResPath: [{charSimpleResourcePath}], charId: [{_1}]");
+			Debug.LogError($"加载资源失败 ResPath: [{charSimpleResourcePath}], charId: [{p1}]");
 			return null;
 		}
 		GameObject gameObject2 = Object.Instantiate(gameObject);
-		gameObject2.SetParent(_1.gameObject);
+		gameObject2.SetParent(p2.gameObject);
 		gameObject2.transform.localPosition = Vector3.zero;
 		gameObject2.transform.localRotation = Quaternion.Euler(Vector3.zero);
 		gameObject2.transform.localScale = Vector3.one;
 		return gameObject2;
 	}
 
-	public string GetCharSimpleResourcePath(string _1)
+	public string GetCharSimpleResourcePath(string p1)
 	{
-		return _1.Split('.')[0] + "_D.prefab";
+		return p1.Split('.')[0] + "_D.prefab";
 	}
 
 	public void ClearSceneActor()

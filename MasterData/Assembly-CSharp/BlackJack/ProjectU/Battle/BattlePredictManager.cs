@@ -16,11 +16,11 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 
 		public long m_effectInstanceId;
 
-		public void Show(bool _1)
+		public void Show(bool p1)
 		{
 			foreach (Transform item in m_predictShow)
 			{
-				item.SetActiveSafely(_1);
+				item.SetActiveSafely(p1);
 			}
 		}
 
@@ -28,16 +28,16 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 		{
 			for (int i = 0; i < m_predictShow.Count; i++)
 			{
-				Singleton<ParticleManager>.Instance._0024COb(m_predictShow.get_Item(i));
+				Singleton<ParticleManager>.Instance._0024Ipb(m_predictShow.get_Item(i));
 			}
 			m_predictShow.Clear();
 		}
 
-		public PredictNode(List<Transform> _1, SkillPredictInfo _1, long _1)
+		public PredictNode(List<Transform> p1, SkillPredictInfo p2, long p3)
 		{
-			m_predictShow = _1;
-			m_skillPredictInfo = _1;
-			m_effectInstanceId = _1;
+			m_predictShow = p1;
+			m_skillPredictInfo = p2;
+			m_effectInstanceId = p3;
 		}
 	}
 
@@ -64,17 +64,17 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 		m_effectParent = null;
 	}
 
-	public bool CheckIsPredictSkill(int _1, int _1, ref Grid2D _1)
+	public bool CheckIsPredictSkill(int p1, int p2, ref Grid2D p3)
 	{
 		foreach (KeyValuePair<long, PredictNode> item in m_predictInfoMap)
 		{
-			if (item.Value.m_skillPredictInfo.m_srcActorId != _1 || item.Value.m_skillPredictInfo.m_predictedSkillId != _1)
+			if (item.Value.m_skillPredictInfo.m_srcActorId != p1 || item.Value.m_skillPredictInfo.m_predictedSkillId != p2)
 			{
 				continue;
 			}
 			if (item.Value.m_skillPredictInfo.m_lockedLocation.HasValue)
 			{
-				_1 = item.Value.m_skillPredictInfo.m_lockedLocation.Value;
+				p3 = item.Value.m_skillPredictInfo.m_lockedLocation.Value;
 				return true;
 			}
 			if (item.Value.m_skillPredictInfo.m_lockedActorId.HasValue)
@@ -84,47 +84,47 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 				{
 					return false;
 				}
-				_1 = actor.RawLocation;
+				p3 = actor.RawLocation;
 				return true;
 			}
 		}
 		return false;
 	}
 
-	public void AddPredictEffect(SkillPredictInfo _1, int _1, int _1)
+	public void AddPredictEffect(SkillPredictInfo p1, int p2, int p3)
 	{
-		if (IsValid(_1.m_id))
+		if (IsValid(p1.m_id))
 		{
-			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1.m_predictedSkillId);
-			int efxId = ((configDataSkillInfo == null || configDataSkillInfo.SkillFlag != 4256) ? ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SkillPredictLockActorEffect) : ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SkillPredictLockActorRangeEffect));
+			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1.m_predictedSkillId);
+			int efxId = ((configDataSkillInfo == null || configDataSkillInfo.SkillFlag != 4256) ? ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SkillPredictLockActorEffect) : ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SkillPredictLockActorRangeEffect));
 			List<Transform> list = new List<Transform>();
 			long num = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 			{
 				EfxId = efxId,
-				ActorId = _1,
+				ActorId = p2,
 				Offset = Vector3.zero,
 				AddActorContainer = true
 			});
 			Transform effect = Singleton<BattleSceneEffectManager>.Instance.GetEffect(num);
 			list.Add(effect);
-			if (_1 > 0)
+			if (p3 > 0)
 			{
-				long num2 = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
+				long p4 = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 				{
 					EfxId = efxId,
-					ActorId = _1,
+					ActorId = p3,
 					Offset = Vector3.zero,
 					AddActorContainer = true
 				});
-				Transform effect2 = Singleton<BattleSceneEffectManager>.Instance.GetEffect(num2);
+				Transform effect2 = Singleton<BattleSceneEffectManager>.Instance.GetEffect(p4);
 				list.Add(effect2);
 			}
-			PredictNode value = new PredictNode(list, _1, num);
-			m_predictInfoMap.set_Item(_1.m_id, value);
+			PredictNode value = new PredictNode(list, p1, num);
+			m_predictInfoMap.set_Item(p1.m_id, value);
 		}
 	}
 
-	public void AddPredictEffect(SkillPredictInfo _1, List<Grid2D> _1)
+	public void AddPredictEffect(SkillPredictInfo p1, List<Grid2D> p2)
 	{
 		if (!Singleton<BattleSceneManager>.HasInstance || Singleton<BattleSceneManager>.Instance.BattleMapInfo == null)
 		{
@@ -132,17 +132,17 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 		}
 		else
 		{
-			if (!IsValid(_1.m_id))
+			if (!IsValid(p1.m_id))
 			{
 				return;
 			}
 			List<Transform> list = new List<Transform>();
-			int efxId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SkillPredictGridEffect);
+			int efxId = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SkillPredictGridEffect);
 			Vector3 vector = new Vector3(0f, 0.1f, 0f);
-			foreach (Grid2D item2 in _1)
+			foreach (Grid2D item2 in p2)
 			{
 				Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(item2);
-				Transform item = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+				Transform item = Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 				{
 					EfxId = efxId,
 					Offset = posFollowGrid2D + vector,
@@ -150,17 +150,17 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 				});
 				list.Add(item);
 			}
-			PredictNode value = new PredictNode(list, _1, -1L);
-			m_predictInfoMap.set_Item(_1.m_id, value);
+			PredictNode value = new PredictNode(list, p1, -1L);
+			m_predictInfoMap.set_Item(p1.m_id, value);
 		}
 	}
 
-	public void RemovePredictEffectByActor(int _1)
+	public void RemovePredictEffectByActor(int p1)
 	{
 		m_tempRemovePredictIDs.Clear();
 		foreach (KeyValuePair<long, PredictNode> item in m_predictInfoMap)
 		{
-			if (item.Value.m_skillPredictInfo.m_srcActorId == _1 || item.Value.m_skillPredictInfo.m_lockedActorId == _1 || item.Value.m_skillPredictInfo.m_lockedActorId2 == _1)
+			if (item.Value.m_skillPredictInfo.m_srcActorId == p1 || item.Value.m_skillPredictInfo.m_lockedActorId == p1 || item.Value.m_skillPredictInfo.m_lockedActorId2 == p1)
 			{
 				m_tempRemovePredictIDs.Add(item.Key);
 			}
@@ -171,13 +171,13 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 		}
 	}
 
-	public void RemovePredictEffect(long _1)
+	public void RemovePredictEffect(long p1)
 	{
-		if (m_predictInfoMap.ContainsKey(_1))
+		if (m_predictInfoMap.ContainsKey(p1))
 		{
-			PredictNode predictNode = m_predictInfoMap.get_Item(_1);
+			PredictNode predictNode = m_predictInfoMap.get_Item(p1);
 			predictNode.Clear();
-			m_predictInfoMap.Remove(_1);
+			m_predictInfoMap.Remove(p1);
 			if (predictNode.m_effectInstanceId >= 0 && Singleton<BattleSceneEffectManager>.HasInstance)
 			{
 				Singleton<BattleSceneEffectManager>.Instance.RemoveEffect(predictNode.m_effectInstanceId);
@@ -185,25 +185,25 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 		}
 	}
 
-	public void ShowOrHidePredictGridEffect(bool _1)
+	public void ShowOrHidePredictGridEffect(bool p1)
 	{
 		foreach (KeyValuePair<long, PredictNode> item in m_predictInfoMap)
 		{
 			if (!item.Value.m_skillPredictInfo.m_lockedActorId.HasValue)
 			{
-				item.Value.Show(_1);
+				item.Value.Show(p1);
 			}
 		}
-		ShowOrHideSceneActorGuardRangeEffect1(_1);
+		ShowOrHideSceneActorGuardRangeEffect1(p1);
 	}
 
-	public void ShowOrHidePredictLockActorEffect(bool _1)
+	public void ShowOrHidePredictLockActorEffect(bool p1)
 	{
 		foreach (KeyValuePair<long, PredictNode> item in m_predictInfoMap)
 		{
 			if (item.Value.m_skillPredictInfo.m_lockedActorId.HasValue)
 			{
-				item.Value.Show(_1);
+				item.Value.Show(p1);
 			}
 		}
 	}
@@ -217,16 +217,16 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 		m_predictInfoMap.Clear();
 		foreach (KeyValuePair<int, List<Transform>> item2 in m_sceneActorGuardInfoMap)
 		{
-			item2.Value.ForEach((Transform transform) =>
+			item2.Value.ForEach((Transform p1) =>
 			{
-				Singleton<ParticleManager>.Instance._0024COb(transform);
+				Singleton<ParticleManager>.Instance._0024Ipb(p1);
 			});
 			item2.Value.Clear();
 		}
 		m_sceneActorGuardInfoMap.Clear();
 	}
 
-	private void ShowOrHideSceneActorGuardRangeEffect(bool _1)
+	private void ShowOrHideSceneActorGuardRangeEffect(bool p1)
 	{
 		List<int> list = new List<int>();
 		foreach (BattleActorInfo item2 in BattleActorInfoManager.Instance.GetAllActor())
@@ -238,9 +238,9 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 			}
 			else if (m_sceneActorGuardInfoMap.ContainsKey(actorId))
 			{
-				m_sceneActorGuardInfoMap.get_Item(actorId).ForEach((Transform transform) =>
+				m_sceneActorGuardInfoMap.get_Item(actorId).ForEach((Transform p2) =>
 				{
-					Singleton<ParticleManager>.Instance._0024COb(transform);
+					Singleton<ParticleManager>.Instance._0024Ipb(p2);
 				});
 				m_sceneActorGuardInfoMap.get_Item(actorId).Clear();
 				m_sceneActorGuardInfoMap.Remove(actorId);
@@ -252,11 +252,11 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 			{
 				m_sceneActorGuardInfoMap.set_Item(item3, new List<Transform>());
 				List<BattleGrid> list2 = BattleActorInfoManager.Instance.GetActor(item3).BattleActor._0024Xi();
-				int efxId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SkillPredictGridEffect);
+				int efxId = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SkillPredictGridEffect);
 				foreach (BattleGrid item4 in list2)
 				{
 					Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(item4._0024DH());
-					Transform item = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+					Transform item = Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 					{
 						EfxId = efxId,
 						Offset = posFollowGrid2D,
@@ -265,25 +265,25 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 					m_sceneActorGuardInfoMap.get_Item(item3).Add(item);
 				}
 			}
-			m_sceneActorGuardInfoMap.get_Item(item3).ForEach((Transform transform) =>
+			m_sceneActorGuardInfoMap.get_Item(item3).ForEach((Transform p2) =>
 			{
-				transform.SetActiveSafely(_1);
+				p2.SetActiveSafely(p1);
 			});
 		}
 	}
 
-	private void ShowOrHideSceneActorGuardRangeEffect1(bool _1)
+	private void ShowOrHideSceneActorGuardRangeEffect1(bool p1)
 	{
 		foreach (KeyValuePair<int, List<Transform>> item2 in m_sceneActorGuardInfoMap)
 		{
-			item2.Value.ForEach((Transform transform) =>
+			item2.Value.ForEach((Transform p2) =>
 			{
-				Singleton<ParticleManager>.Instance._0024COb(transform);
+				Singleton<ParticleManager>.Instance._0024Ipb(p2);
 			});
 			item2.Value.Clear();
 		}
 		m_sceneActorGuardInfoMap.Clear();
-		if (!_1)
+		if (!p1)
 		{
 			return;
 		}
@@ -301,18 +301,18 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 			int num = configDataCharacterShowInfo.SkillPredictGridEffectFriend;
 			if (num <= 0)
 			{
-				num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CardSkillPredictGridEffectFriend);
+				num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CardSkillPredictGridEffectFriend);
 			}
 			int num2 = configDataCharacterShowInfo.SkillPredictGridEffectEnemy;
 			if (num2 <= 0)
 			{
-				num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CardSkillPredictGridEffectEnemy);
+				num2 = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CardSkillPredictGridEffectEnemy);
 			}
 			int efxId = (flag ? num : num2);
 			foreach (BattleGrid item4 in list)
 			{
 				Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(item4._0024DH());
-				Transform item = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+				Transform item = Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 				{
 					EfxId = efxId,
 					Offset = posFollowGrid2D,
@@ -320,18 +320,18 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 				});
 				m_sceneActorGuardInfoMap.get_Item(actorId).Add(item);
 			}
-			m_sceneActorGuardInfoMap.get_Item(actorId).ForEach((Transform transform) =>
+			m_sceneActorGuardInfoMap.get_Item(actorId).ForEach((Transform p2) =>
 			{
-				transform.SetActiveSafely(_1: true);
+				p2.SetActiveSafely(p2: true);
 			});
 		}
 	}
 
-	private bool IsValid(long _1)
+	private bool IsValid(long p1)
 	{
-		if (m_predictInfoMap.ContainsKey(_1))
+		if (m_predictInfoMap.ContainsKey(p1))
 		{
-			Debug.LogError($"[Error] skill predict id {_1} has exist");
+			Debug.LogError($"[Error] skill predict id {p1} has exist");
 			return false;
 		}
 		return true;

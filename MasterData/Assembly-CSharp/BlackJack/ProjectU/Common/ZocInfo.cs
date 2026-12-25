@@ -8,10 +8,10 @@ public class ZocInfo
 
 	public ActorBufBase m_zocSrcBuf;
 
-	public ZocInfo(int _1, BattleActorBase _1, ActorBufBase _1)
+	public ZocInfo(int p1, BattleActorBase p2, ActorBufBase p3)
 	{
-		m_zocCfgId = _1;
-		m_zocSrcActor = _1;
-		m_zocSrcBuf = _1;
+		m_zocCfgId = p1;
+		m_zocSrcActor = p2;
+		m_zocSrcBuf = p3;
 	}
 }

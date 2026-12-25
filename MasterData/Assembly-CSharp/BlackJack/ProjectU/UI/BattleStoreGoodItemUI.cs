@@ -41,20 +41,20 @@ public class BattleStoreGoodItemUI : UIControllerBase
 	[AutoBind("./ValueIconImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_currencyIconImage;
 
-	public void RefreshUI(int _1, int _1)
+	public void RefreshUI(int p1, int p2)
 	{
 		try
 		{
-			m_goodId = _1;
-			m_mainUIState.SetToUIStateExtra((_1 <= 0) ? "Seldout" : "Normal", true);
+			m_goodId = p1;
+			m_mainUIState.SetToUIStateExtra((p2 <= 0) ? "Seldout" : "Normal", p2: true);
 			m_scrollView.ScrollToTop();
-			ConfigDataBattleStoreItemInfo configDataBattleStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataBattleStoreItemInfo(_1);
+			ConfigDataBattleStoreItemInfo configDataBattleStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataBattleStoreItemInfo(p1);
 			m_desText.text = configDataBattleStoreItemInfo.Desc;
 			m_itemIconImage.sprite = AssetUtility.GetSprite(configDataBattleStoreItemInfo.Icon);
 			m_itemNameText.text = configDataBattleStoreItemInfo.Name;
-			m_itemCount.text = _1.ToString();
+			m_itemCount.text = p2.ToString();
 			m_itemCostText.text = configDataBattleStoreItemInfo.NeedBufLevel.ToString();
-			m_qualityUIState.SetToUIStateExtra(UIUtility.GetRarityStateName(configDataBattleStoreItemInfo.Rarity), true);
+			m_qualityUIState.SetToUIStateExtra(UIUtility.GetRarityStateName(configDataBattleStoreItemInfo.Rarity), p2: true);
 			m_currencyIconImage.sprite = AssetUtility.GetSprite(BattleStoreHelper.GetBattleStoreCurrencyIcon());
 		}
 		catch (Exception ex)

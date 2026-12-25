@@ -23,12 +23,12 @@ public class GuildBuildHeroEquipLeftPanelItemUIController : UIControllerBase
 	[AutoBind("./Detail/HeadGroup/HeadIconImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_headIconImage;
 
-	public void UpdateItem(StaticActor _1)
+	public void UpdateItem(StaticActor p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			m_normalOrEmptyCommonUIStateController.SetToUIStateExtra("Normal");
-			UIUtility.SetSmallHeadIcon(m_headIconImage, m_qualityImage, _1._0024MIC());
+			UIUtility.SetSmallHeadIcon(m_headIconImage, m_qualityImage, p1._0024IJC());
 		}
 		else
 		{
@@ -36,8 +36,8 @@ public class GuildBuildHeroEquipLeftPanelItemUIController : UIControllerBase
 		}
 	}
 
-	public void SetToSelected(bool _1)
+	public void SetToSelected(bool p1)
 	{
-		m_selectedUIStateController.SetToUIStateExtra(_1 ? "Select" : "Unselect");
+		m_selectedUIStateController.SetToUIStateExtra(p1 ? "Select" : "Unselect");
 	}
 }

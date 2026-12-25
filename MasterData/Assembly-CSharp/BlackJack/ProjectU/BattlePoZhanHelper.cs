@@ -8,13 +8,13 @@ namespace BlackJack.ProjectU;
 
 public static class BattlePoZhanHelper
 {
-	public static void UpdatePoZhanEffect(BattleSceneActor _1, BattleActorInfo _1)
+	public static void UpdatePoZhanEffect(BattleSceneActor p1, BattleActorInfo p2)
 	{
-		if (Singleton<BattleWithdrawManager>.Instance.isWithdrawing || !_1 || !_1.IsVisible)
+		if (Singleton<BattleWithdrawManager>.Instance.isWithdrawing || !p1 || !p1.IsVisible)
 		{
 			return;
 		}
-		List<ActorBufBase> list = _1.BattleActorInfo.BattleActor._0024PgC();
+		List<ActorBufBase> list = p1.BattleActorInfo.BattleActor._0024LhC();
 		if (list == null)
 		{
 			Debug.LogError("bufList==null");
@@ -24,18 +24,17 @@ public static class BattlePoZhanHelper
 		{
 			if (item.Config.Categories.ContainsForBufCategory(BufCategory.BufCategory_PoZhan))
 			{
-				HandlePoZhanBuff(item, _1, _1);
+				HandlePoZhanBuff(item, p1, p2);
 			}
 		}
 	}
 
-	private static void HandlePoZhanBuff(ActorBufBase _1, BattleSceneActor _1, BattleActorInfo _1)
+	private static void HandlePoZhanBuff(ActorBufBase p1, BattleSceneActor p2, BattleActorInfo p3)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			bool flag = false;
-			flag = _1._0024Ul(FightLogicFlag.FightLogicFlag_AlwaysShowPoZhan) || (_1 != null && _1._0024bl()._0024AFC() == _1.ActorId);
-			_1.ShowOrHideBuffEffect(_1._0024WK(), flag);
+			p2.ShowOrHideBuffEffect(p2: p1._0024Ul(FightLogicFlag.FightLogicFlag_AlwaysShowPoZhan) || (p3 != null && p1._0024bl()._0024wgC() == p3.ActorId), p1: p1._0024WK());
 		}
 	}
 }

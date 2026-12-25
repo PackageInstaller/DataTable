@@ -17,7 +17,7 @@ public static class BattlePassUtil
 	public static bool IsBattlePassOpen()
 	{
 		ILBOperationalActivityBase activityInfo = GetActivityInfo();
-		if (PlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_BattlePass, out var _) && activityInfo != null && activityInfo._0024vIe(PlayerContext.GetCurrServerTime()) && !UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_BattlePass, _1: false))
+		if (PlayerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_BattlePass, out var _) && activityInfo != null && activityInfo._0024kke(PlayerContext.GetCurrServerTime()) && !UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_BattlePass, p2: false))
 		{
 			return IsBattlePassStatueLegal();
 		}
@@ -60,16 +60,16 @@ public static class BattlePassUtil
 		return true;
 	}
 
-	public static string GetRealMoneySymbol(int _1)
+	public static string GetRealMoneySymbol(int p1)
 	{
-		string result = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RealMoneySymbol), string.Empty);
-		ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1);
+		string result = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_RealMoneySymbol), string.Empty);
+		ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p1);
 		return result;
 	}
 
-	public static double GetShowPrice(int _1)
+	public static double GetShowPrice(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1).Price;
+		return ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p1).Price;
 	}
 
 	public static double GetAdvanceOrginalPrice()
@@ -84,7 +84,7 @@ public static class BattlePassUtil
 
 	public static bool IsBattlePassStatueLegal()
 	{
-		if (PlayerContext.GamePlayer._0024oJD() < 0)
+		if (PlayerContext.GamePlayer._0024qKD() < 0)
 		{
 			Debug.LogError("BattlePassUtil.IsBattlePassStatueLegal BattlePass Level error");
 		}
@@ -93,14 +93,14 @@ public static class BattlePassUtil
 
 	public static bool IsBattlePassEnd()
 	{
-		return GetActivityInfo()?._0024uIe(PlayerContext.GetCurrServerTime()) ?? true;
+		return GetActivityInfo()?._0024jke(PlayerContext.GetCurrServerTime()) ?? true;
 	}
 
-	public static bool CanGetRewardButtonShow(out int _1)
+	public static bool CanGetRewardButtonShow(out int p1)
 	{
-		if (!PlayerContext.GamePlayer._0024nJD(out var _, out _1))
+		if (!PlayerContext.GamePlayer._0024pKD(out var _, out p1))
 		{
-			return _1 == 3001;
+			return p1 == 3001;
 		}
 		return true;
 	}
@@ -115,60 +115,60 @@ public static class BattlePassUtil
 		return OperateActivityUIUtil.GetActivityInfo(configDataBattlePassInfo.ActivityId);
 	}
 
-	public static string TimeSpanToString(TimeSpan _1)
+	public static string TimeSpanToString(TimeSpan p1)
 	{
-		string value = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-		string value2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
-		string value3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute);
+		string value = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+		string value2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Hour);
+		string value3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Minute);
 		StringBuilder stringBuilder = new StringBuilder();
-		if (_1.Days > 0)
+		if (p1.Days > 0)
 		{
-			stringBuilder.Append(_1.Days.ToString());
+			stringBuilder.Append(p1.Days.ToString());
 			stringBuilder.Append(value);
-			stringBuilder.Append(_1.Hours.ToString());
+			stringBuilder.Append(p1.Hours.ToString());
 			stringBuilder.Append(value2);
-			stringBuilder.Append(_1.Minutes.ToString());
+			stringBuilder.Append(p1.Minutes.ToString());
 			stringBuilder.Append(value3);
 		}
-		else if (_1.Hours > 0)
+		else if (p1.Hours > 0)
 		{
-			stringBuilder.Append(_1.Hours.ToString());
+			stringBuilder.Append(p1.Hours.ToString());
 			stringBuilder.Append(value2);
-			stringBuilder.Append(_1.Minutes.ToString());
+			stringBuilder.Append(p1.Minutes.ToString());
 			stringBuilder.Append(value3);
 		}
 		else
 		{
-			if (_1.Minutes < 1)
+			if (p1.Minutes < 1)
 			{
 				stringBuilder.Append("1");
 			}
 			else
 			{
-				stringBuilder.Append(_1.Minutes.ToString());
+				stringBuilder.Append(p1.Minutes.ToString());
 			}
 			stringBuilder.Append(value3);
 		}
 		return stringBuilder.ToString();
 	}
 
-	public static List<ItemInfo> GetLevelRewardItemList(int _1, ConfigDataBattlePassLevelInfo _1, bool _1)
+	public static List<ItemInfo> GetLevelRewardItemList(int p1, ConfigDataBattlePassLevelInfo p2, bool p3)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
-		List<ItemInfo> dropGroupRewardList = GetDropGroupRewardList(_1.NormalReward);
+		List<ItemInfo> dropGroupRewardList = GetDropGroupRewardList(p2.NormalReward);
 		list.AddRange(dropGroupRewardList);
-		if (_1 && !IsPremiumPassActivated(_1))
+		if (p3 && !IsPremiumPassActivated(p1))
 		{
 			return list;
 		}
-		list.AddRange(GetDropGroupRewardList(_1.AdvanceReward));
+		list.AddRange(GetDropGroupRewardList(p2.AdvanceReward));
 		return list;
 	}
 
-	public static List<ItemInfo> GetDropGroupRewardList(int _1)
+	public static List<ItemInfo> GetDropGroupRewardList(int p1)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
-		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(_1);
+		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(p1);
 		if (configDataDropGroupInfo == null || configDataDropGroupInfo.ConstantDropIds.Count <= 0)
 		{
 			return list;
@@ -181,54 +181,54 @@ public static class BattlePassUtil
 		return list;
 	}
 
-	public static bool IsPremiumPassActivated(int _1)
+	public static bool IsPremiumPassActivated(int p1)
 	{
-		if (!IsNormalActivationBought(_1) && !IsAdvanceActivationBought(_1))
+		if (!IsNormalActivationBought(p1) && !IsAdvanceActivationBought(p1))
 		{
-			return PlayerContext.GamePlayer._0024qJD();
+			return PlayerContext.GamePlayer._0024sKD();
 		}
 		return true;
 	}
 
-	public static bool IsAdvancePassActivated(int _1)
+	public static bool IsAdvancePassActivated(int p1)
 	{
 		if (!HasAdvanceActivation())
 		{
 			return false;
 		}
-		if (!IsNormalActivationBought(_1) || !IsDifferencePriceActivationBought(_1))
+		if (!IsNormalActivationBought(p1) || !IsDifferencePriceActivationBought(p1))
 		{
-			return IsAdvanceActivationBought(_1);
+			return IsAdvanceActivationBought(p1);
 		}
 		return true;
 	}
 
-	public static bool IsNormalActivationBought(int _1)
+	public static bool IsNormalActivationBought(int p1)
 	{
-		return IsActivationBought(ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(_1).NormalActivation);
+		return IsActivationBought(ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(p1).NormalActivation);
 	}
 
-	public static bool IsAdvanceActivationBought(int _1)
+	public static bool IsAdvanceActivationBought(int p1)
 	{
 		if (!HasAdvanceActivation())
 		{
 			return false;
 		}
-		return IsActivationBought(ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(_1).AdvanceActivition);
+		return IsActivationBought(ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(p1).AdvanceActivition);
 	}
 
-	public static bool IsDifferencePriceActivationBought(int _1)
+	public static bool IsDifferencePriceActivationBought(int p1)
 	{
 		if (!HasAdvanceActivation())
 		{
 			return false;
 		}
-		return IsActivationBought(ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(_1).DiffencePriceActivition);
+		return IsActivationBought(ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(p1).DiffencePriceActivition);
 	}
 
-	public static bool IsActivationBought(int _1)
+	public static bool IsActivationBought(int p1)
 	{
-		GiftStoreItem giftStoreItem = PlayerContext.GamePlayer._0024lzD(_1);
+		GiftStoreItem giftStoreItem = PlayerContext.GamePlayer._0024nae(p1);
 		if (giftStoreItem != null && giftStoreItem.BoughtNum > 0)
 		{
 			return true;
@@ -236,31 +236,31 @@ public static class BattlePassUtil
 		return false;
 	}
 
-	public static double GetActivationPrice(int _1)
+	public static double GetActivationPrice(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1).Price;
+		return ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p1).Price;
 	}
 
 	public static int GetCurBattlePassId()
 	{
-		return PlayerContext.GamePlayer._0024NJD();
+		return PlayerContext.GamePlayer._0024PKD();
 	}
 
-	public static int GetBattlePassMissionComCount(MissionType _1)
+	public static int GetBattlePassMissionComCount(MissionType p1)
 	{
 		int num = 0;
-		if (_1 != MissionType.MissionType_BattlePass)
+		if (p1 != MissionType.MissionType_BattlePass)
 		{
 			int totalWeeklyExp = GetTotalWeeklyExp();
-			int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattlePassMaxExpPerWeek);
+			int num2 = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattlePassMaxExpPerWeek);
 			if (totalWeeklyExp >= num2)
 			{
 				return num;
 			}
 		}
-		foreach (ILBGamePlayerProcessingMissionBase item in PlayerContext.GamePlayer._0024lxD(_1))
+		foreach (ILBGamePlayerProcessingMissionBase item in PlayerContext.GamePlayer._0024nyD(p1))
 		{
-			if (item._0024tHe())
+			if (item._0024ije())
 			{
 				num++;
 			}
@@ -268,14 +268,14 @@ public static class BattlePassUtil
 		return num;
 	}
 
-	public static int RewardComparer(BagItem _1, BagItem _1)
+	public static int RewardComparer(BagItem p1, BagItem p2)
 	{
-		ItemFunType funType = _1.ItemConfig.FunType;
-		ItemFunType funType2 = _1.ItemConfig.FunType;
+		ItemFunType funType = p1.ItemConfig.FunType;
+		ItemFunType funType2 = p2.ItemConfig.FunType;
 		int sortNumByFunType = GetSortNumByFunType(funType);
 		int num = GetSortNumByFunType(funType2) - sortNumByFunType;
-		int num2 = _1.ItemConfig.Rarity - _1.ItemConfig.Rarity;
-		int result = _1.m_itemId - _1.m_itemId;
+		int num2 = p2.ItemConfig.Rarity - p1.ItemConfig.Rarity;
+		int result = p1.m_itemId - p2.m_itemId;
 		int num3 = 0;
 		if (num != 0)
 		{
@@ -288,9 +288,9 @@ public static class BattlePassUtil
 		return result;
 	}
 
-	private static int GetSortNumByFunType(ItemFunType _1)
+	private static int GetSortNumByFunType(ItemFunType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			ItemFunType.ItemFunType_SelfSkinBox => 10, 
 			ItemFunType.ItemFunType_TreasureBox => 9, 
@@ -301,20 +301,20 @@ public static class BattlePassUtil
 		};
 	}
 
-	public static DateTime GetNextMissionRefreshTime(MissionType _1)
+	public static DateTime GetNextMissionRefreshTime(MissionType p1)
 	{
 		ILBOperationalActivityBase activityInfo = GetActivityInfo();
 		if (activityInfo == null)
 		{
 			return DateTime.MaxValue;
 		}
-		DateTime dateTime = activityInfo._0024sIe();
-		switch (_1)
+		DateTime dateTime = activityInfo._0024hke();
+		switch (p1)
 		{
 		case MissionType.MissionType_BattlePassWeekly:
 		{
 			PlayerContext.GetCurrServerTime();
-			DateTime dateTime2 = PlayerContext.GamePlayer._0024tXD();
+			DateTime dateTime2 = PlayerContext.GamePlayer._0024vYD();
 			if (!(dateTime2 > dateTime))
 			{
 				return dateTime2;
@@ -328,14 +328,14 @@ public static class BattlePassUtil
 		}
 	}
 
-	public static int GetVoucherItemCount(ConfigDataGiftStoreItemInfo _1)
+	public static int GetVoucherItemCount(ConfigDataGiftStoreItemInfo p1)
 	{
 		return 0;
 	}
 
 	public static int GetTotalWeeklyExp()
 	{
-		return ((GamePlayerBase)GameStaticVar.gamePlayer)._0024Uqd()._0024QTe();
+		return ((GamePlayerBase)GameStaticVar.gamePlayer)._0024Wrd()._0024Fve();
 	}
 
 	public static bool CanShowBugLevelTip()
@@ -349,7 +349,7 @@ public static class BattlePassUtil
 		{
 			return false;
 		}
-		return (GetActivityInfo()._0024sIe() - PlayerContext.GetCurrServerTime()).Days <= 7;
+		return (GetActivityInfo()._0024hke() - PlayerContext.GetCurrServerTime()).Days <= 7;
 	}
 
 	public static string GetBattlePassWeekExpGetProgressStr()

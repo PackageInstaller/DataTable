@@ -8,11 +8,11 @@ public class FaBaoEnchantCharNetTask : PeakArenaNetTaskBase<FaBaoEnchantCharNetT
 
 	public int charId { get; private set; }
 
-	public FaBaoEnchantCharNetTask(int _1, int _1, int _1)
+	public FaBaoEnchantCharNetTask(int p1, int p2, int p3)
 	{
-		fabaoId = _1;
-		slotId = _1;
-		charId = _1;
+		fabaoId = p1;
+		slotId = p2;
+		charId = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -27,9 +27,9 @@ public class FaBaoEnchantCharNetTask : PeakArenaNetTaskBase<FaBaoEnchantCharNetT
 		m_playerContext.EventOnFaBaoEnchantCharAck -= OnEnchantCharAck;
 	}
 
-	protected void OnEnchantCharAck(int _1, int _1, int _1, int _1)
+	protected void OnEnchantCharAck(int p1, int p2, int p3, int p4)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

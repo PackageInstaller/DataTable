@@ -41,7 +41,7 @@ public class ArenaDefendActorOrderUIController : UIControllerBase
 	[AutoBind("./Detail/DragingActionItem", AutoBindAttribute.InitState.NotInit, false)]
 	protected GameObject m_followItem;
 
-	public IEnumerable<int> ActorActionOrders => m_actionOrderItems.Select((ArenaActionOrderController arenaActionOrderController) => arenaActionOrderController.CharId);
+	public IEnumerable<int> ActorActionOrders => m_actionOrderItems.Select((ArenaActionOrderController p1) => p1.CharId);
 
 	public int ArenaBattleSceneId { get; protected set; }
 
@@ -64,7 +64,7 @@ public class ArenaDefendActorOrderUIController : UIControllerBase
 			m_actionOrderItems.get_Item(i).EventOnDrop += EventOnActionOrderDrop;
 		}
 		m_followActionOrderItem = GameObjectUtility.AddControllerToGameObject<ArenaActionOrderController>(m_followItem);
-		m_commonUIState.SetActiveSafely(_1: false);
+		m_commonUIState.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -81,59 +81,59 @@ public class ArenaDefendActorOrderUIController : UIControllerBase
 		m_actionOrderItems.Clear();
 	}
 
-	public void UpdateInfo(int _1, List<int> _1)
+	public void UpdateInfo(int p1, List<int> p2)
 	{
-		ArenaBattleSceneId = _1;
-		ShowOrHideMainPanel(_1: true);
-		UpdateActionOrderPanel(_1);
+		ArenaBattleSceneId = p1;
+		ShowOrHideMainPanel(p1: true);
+		UpdateActionOrderPanel(p2);
 	}
 
-	public void ShowOrHideMainPanel(bool _1)
+	public void ShowOrHideMainPanel(bool p1)
 	{
-		m_commonUIState.SetActiveSafely(_1);
-		m_commonUIState.SetToUIStateExtra(_1 ? "Show" : "Close");
+		m_commonUIState.SetActiveSafely(p1);
+		m_commonUIState.SetToUIStateExtra(p1 ? "Show" : "Close");
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
-		ShowOrHideMainPanel(_1: false);
+		ShowOrHideMainPanel(p1: false);
 	}
 
-	private void UpdateActionOrderPanel(List<int> _1)
+	private void UpdateActionOrderPanel(List<int> p1)
 	{
 		for (int i = 0; i < m_actionOrderItems.Count; i++)
 		{
-			m_actionOrderItems.get_Item(i).UpdateView((i < _1.Count) ? _1.get_Item(i) : 0);
+			m_actionOrderItems.get_Item(i).UpdateView((i < p1.Count) ? p1.get_Item(i) : 0);
 		}
 	}
 
-	private void EventOnActionOrderBeginDrag(ArenaActionOrderController _1, PointerEventData _1)
+	private void EventOnActionOrderBeginDrag(ArenaActionOrderController p1, PointerEventData p2)
 	{
-		CreateDraggingActionOrderItem(_1.CharId, _1.Index);
+		CreateDraggingActionOrderItem(p1.CharId, p1.Index);
 	}
 
-	private void EventOnActionOrderEndDrag(ArenaActionOrderController _1, PointerEventData _1)
+	private void EventOnActionOrderEndDrag(ArenaActionOrderController p1, PointerEventData p2)
 	{
 		DestroyDragginActionOrderItem();
 	}
 
-	private void EventOnActionOrderDrag(PointerEventData _1)
+	private void EventOnActionOrderDrag(PointerEventData p1)
 	{
-		MoveDraggingActionOrderItem(_1.position);
+		MoveDraggingActionOrderItem(p1.position);
 	}
 
-	private void EventOnActionOrderDrop(PointerEventData _1)
+	private void EventOnActionOrderDrop(PointerEventData p1)
 	{
-		DropDraggingActionOrderItem(_1.position);
+		DropDraggingActionOrderItem(p1.position);
 	}
 
-	private void CreateDraggingActionOrderItem(int _1, int _1)
+	private void CreateDraggingActionOrderItem(int p1, int p2)
 	{
 		if (!(m_followActionOrderItem == null))
 		{
 			DestroyDragginActionOrderItem();
-			m_followActionOrderItem.UpdateView(_1);
-			m_followActionOrderItem.Initialize(_1);
+			m_followActionOrderItem.UpdateView(p1);
+			m_followActionOrderItem.Initialize(p2);
 		}
 	}
 
@@ -145,12 +145,12 @@ public class ArenaDefendActorOrderUIController : UIControllerBase
 		}
 	}
 
-	private void MoveDraggingActionOrderItem(Vector2 _1)
+	private void MoveDraggingActionOrderItem(Vector2 p1)
 	{
 		if (!(m_followActionOrderItem == null))
 		{
 			Camera componentInParent = GetComponentInParent<Camera>();
-			if (RectTransformUtility.ScreenPointToWorldPointInRectangle(GetComponentInParent<Canvas>().transform as RectTransform, _1, componentInParent, out var worldPoint))
+			if (RectTransformUtility.ScreenPointToWorldPointInRectangle(GetComponentInParent<Canvas>().transform as RectTransform, p1, componentInParent, out var worldPoint))
 			{
 				worldPoint.y += 0.3f;
 				m_followActionOrderItem.transform.position = worldPoint;
@@ -158,7 +158,7 @@ public class ArenaDefendActorOrderUIController : UIControllerBase
 		}
 	}
 
-	private void DropDraggingActionOrderItem(Vector2 _1)
+	private void DropDraggingActionOrderItem(Vector2 p1)
 	{
 		if (m_followActionOrderItem == null)
 		{
@@ -167,7 +167,7 @@ public class ArenaDefendActorOrderUIController : UIControllerBase
 		Camera componentInParent = GetComponentInParent<Camera>();
 		foreach (ArenaActionOrderController actionOrderItem in m_actionOrderItems)
 		{
-			if (actionOrderItem.gameObject.activeSelf && RectTransformUtility.RectangleContainsScreenPoint(actionOrderItem.transform as RectTransform, _1, componentInParent) && actionOrderItem.CharId != 0)
+			if (actionOrderItem.gameObject.activeSelf && RectTransformUtility.RectangleContainsScreenPoint(actionOrderItem.transform as RectTransform, p1, componentInParent) && actionOrderItem.CharId != 0)
 			{
 				m_actionOrderItems.get_Item(m_followActionOrderItem.Index).UpdateView(actionOrderItem.CharId);
 				actionOrderItem.UpdateView(m_followActionOrderItem.CharId);

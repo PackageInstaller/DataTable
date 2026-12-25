@@ -6,9 +6,9 @@ public class XiYouRogueStartBattleNetTask : NetWorkTaskBase
 {
 	private int m_wayPointId;
 
-	public XiYouRogueStartBattleNetTask(int _1)
+	public XiYouRogueStartBattleNetTask(int p1)
 	{
-		m_wayPointId = _1;
+		m_wayPointId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -28,9 +28,9 @@ public class XiYouRogueStartBattleNetTask : NetWorkTaskBase
 		m_playerContext.EventOnXiYouWayPointBattleStartAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1)
+	private void OnAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

@@ -13,11 +13,11 @@ public class GDTribulationBossBattleRecordInfoNetTask : NetWorkTaskBase<GDTribul
 
 	public List<GDTribulationBossBattleCompletedInfo> CompletRecords { get; private set; }
 
-	public GDTribulationBossBattleRecordInfoNetTask(int _1, List<string> _1, int _1 = 0)
+	public GDTribulationBossBattleRecordInfoNetTask(int p1, List<string> p2, int p3 = 0)
 	{
-		m_entryId = _1;
-		m_userIds = _1;
-		m_challengeLevelId = _1;
+		m_entryId = p1;
+		m_userIds = p2;
+		m_challengeLevelId = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -38,10 +38,10 @@ public class GDTribulationBossBattleRecordInfoNetTask : NetWorkTaskBase<GDTribul
 		return GameStaticVar.playerContext.SendGDTribulationBossBattleRecordInfoReq(m_entryId, m_userIds, m_challengeLevelId) & flag;
 	}
 
-	private void OnGDTribulationBossBattleRecordInfoAck(int _1, List<GDTribulationBossBattleCompletedInfo> _1)
+	private void OnGDTribulationBossBattleRecordInfoAck(int p1, List<GDTribulationBossBattleCompletedInfo> p2)
 	{
-		Result = _1;
-		CompletRecords = _1;
+		Result = p1;
+		CompletRecords = p2;
 		OnTransactionComplete();
 	}
 }

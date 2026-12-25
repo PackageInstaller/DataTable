@@ -4,5 +4,5 @@ namespace FlyingWormConsole3.LiteNetLib;
 
 public interface INtpEventListener
 {
-	void OnNtpResponse(NtpPacket _1);
+	void OnNtpResponse(NtpPacket p1);
 }

@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FengShenSelectInitHeroUITask(string _1) : UITask(_1)
+public class FengShenSelectInitHeroUITask(string p1) : UITask(p1)
 {
 	private int m_leftChiefId;
 
@@ -63,31 +63,31 @@ public class FengShenSelectInitHeroUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null, string _1 = "")
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null, string p3 = "")
 	{
 		if (FengShenGameUtil.CanOpen())
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FengShenSelectInitHeroUITask).Name);
-			uIIntentReturnable.SetParam("tag", _1);
+			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FengShenSelectInitHeroUITask).Name);
+			uIIntentReturnable.SetParam("tag", p3);
 			uIIntentReturnable.SetParam("layer", 0);
-			UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+			UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -158,8 +158,8 @@ public class FengShenSelectInitHeroUITask(string _1) : UITask(_1)
 				int chiefNextRoundId2 = FengShenGameUtil.GetChiefNextRoundId(m_rightChiefId);
 				ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(chiefNextRoundId);
 				ConfigDataFengShenRoundInfo configDataFengShenRoundInfo2 = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(chiefNextRoundId2);
-				m_isLeftLocked = !GameStaticVar.gamePlayer._0024aPD(configDataFengShenRoundInfo.UnlockConditions, out var );
-				m_isRightLocked = !GameStaticVar.gamePlayer._0024aPD(configDataFengShenRoundInfo2.UnlockConditions, out );
+				m_isLeftLocked = !GameStaticVar.gamePlayer._0024cQD(configDataFengShenRoundInfo.UnlockConditions, out var p);
+				m_isRightLocked = !GameStaticVar.gamePlayer._0024cQD(configDataFengShenRoundInfo2.UnlockConditions, out p);
 			}
 		}
 	}
@@ -173,39 +173,39 @@ public class FengShenSelectInitHeroUITask(string _1) : UITask(_1)
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnTaskButtonClick(UIControllerBase _1)
+	private void OnTaskButtonClick(UIControllerBase p1)
 	{
 		FengShenMissionUITask.StartUITask(m_currIntent, () =>
 		{
 			m_mainCtrl.UpdateRedMark();
 			m_confirmCtrl.UpdateRedMark();
-		}, null, null, _1: true);
+		}, null, null, p5: true);
 	}
 
-	private void OnLeftRoundInfoButtonClick(UIControllerBase _1)
+	private void OnLeftRoundInfoButtonClick(UIControllerBase p1)
 	{
 		FengShenRoundInfoUITask.StartUITask(m_currIntent, m_leftChiefId);
 	}
 
-	private void OnRightRoundInfoButtonClick(UIControllerBase _1)
+	private void OnRightRoundInfoButtonClick(UIControllerBase p1)
 	{
 		FengShenRoundInfoUITask.StartUITask(m_currIntent, m_rightChiefId);
 	}
 
-	private void OnLeftHeroDetailBtnClick(UIControllerBase _1)
+	private void OnLeftHeroDetailBtnClick(UIControllerBase p1)
 	{
 		IStaticActor previewStaticActor = FengShenGameUtil.GetPreviewStaticActor(m_leftChiefId);
 		FengShenHeroDetailUITask.StartUITask(m_currIntent, previewStaticActor, (bool flag) =>
@@ -217,7 +217,7 @@ public class FengShenSelectInitHeroUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnRightHeroDetailBtnClick(UIControllerBase _1)
+	private void OnRightHeroDetailBtnClick(UIControllerBase p1)
 	{
 		IStaticActor previewStaticActor = FengShenGameUtil.GetPreviewStaticActor(m_rightChiefId);
 		FengShenHeroDetailUITask.StartUITask(m_currIntent, previewStaticActor, (bool flag) =>
@@ -229,37 +229,37 @@ public class FengShenSelectInitHeroUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnLeftHeroSelectBtnClick(UIControllerBase _1)
+	private void OnLeftHeroSelectBtnClick(UIControllerBase p1)
 	{
 		if (!m_isLeftLocked)
 		{
-			OpenDetailPanel(m_leftChiefId, _1: true);
+			OpenDetailPanel(m_leftChiefId, p2: true);
 		}
 	}
 
-	private void OnRightHeroSelectBtnClick(UIControllerBase _1)
+	private void OnRightHeroSelectBtnClick(UIControllerBase p1)
 	{
 		if (!m_isRightLocked)
 		{
-			OpenDetailPanel(m_rightChiefId, _1: false);
+			OpenDetailPanel(m_rightChiefId, p2: false);
 		}
 	}
 
-	private void OnCloseConfirmBtnClick(UIControllerBase _1)
+	private void OnCloseConfirmBtnClick(UIControllerBase p1)
 	{
 		SceneManager.Instance.PushLayer(m_layerArray[0]);
-		PlayUIProcess(m_confirmCtrl.GetShowOrCloseUIProcess(_1: true), _1: true, delegate
+		PlayUIProcess(m_confirmCtrl.GetShowOrCloseUIProcess(p1: true), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			SceneManager.Instance.PopLayer(m_layerArray[1]);
 			(m_currIntent as UIIntentCustom).SetParam("layer", 0);
 		});
 	}
 
-	private void OpenDetailPanel(int _1, bool _1)
+	private void OpenDetailPanel(int p1, bool p2)
 	{
-		m_confirmCtrl.UpdatePanel(_1, _1);
+		m_confirmCtrl.UpdatePanel(p1, p2);
 		SceneManager.Instance.PushLayer(m_layerArray[1]);
-		PlayUIProcess(m_confirmCtrl.GetShowOrCloseUIProcess(_1: true), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_confirmCtrl.GetShowOrCloseUIProcess(p1: true), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -270,11 +270,11 @@ public class FengShenSelectInitHeroUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnConfirmBtnClick(UIControllerBase _1)
+	private void OnConfirmBtnClick(UIControllerBase p1)
 	{
 		int characterId = m_confirmCtrl.CharacterId;
 		int chiefNextRoundId = FengShenGameUtil.GetChiefNextRoundId(characterId);
-		if (GameStaticVar.gamePlayer._0024jtD(chiefNextRoundId, characterId, out var _2))
+		if (GameStaticVar.gamePlayer._0024luD(chiefNextRoundId, characterId, out var p2))
 		{
 			FengShenSelectInitHeroNetTask fengShenSelectInitHeroNetTask = new FengShenSelectInitHeroNetTask(chiefNextRoundId, characterId);
 			fengShenSelectInitHeroNetTask.EventOnStop += (Task task) =>
@@ -295,11 +295,11 @@ public class FengShenSelectInitHeroUITask(string _1) : UITask(_1)
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
 	}
 

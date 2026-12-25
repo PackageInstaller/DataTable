@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Scene;
 
 public interface ICamera
 {
-	void Tick(float _1);
+	void Tick(float p1);
 
 	void Enable();
 

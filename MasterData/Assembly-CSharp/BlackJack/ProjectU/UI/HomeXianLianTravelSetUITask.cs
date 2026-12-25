@@ -48,25 +48,25 @@ public class HomeXianLianTravelSetUITask : UITask
 
 	public List<HomeAutoTravelData> TravelDatas { get; private set; }
 
-	public static HomeXianLianTravelSetUITask StartTask(UIIntent _1 = null)
+	public static HomeXianLianTravelSetUITask StartTask(UIIntent p1 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HomeXianLianTravelSetUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable) as HomeXianLianTravelSetUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(HomeXianLianTravelSetUITask).Name);
+		return UIManager.Instance.StartUITask(p2) as HomeXianLianTravelSetUITask;
 	}
 
-	public HomeXianLianTravelSetUITask(string _1)
+	public HomeXianLianTravelSetUITask(string p1)
 		: base(typeof(HomeXianLianTravelSetUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -102,7 +102,7 @@ public class HomeXianLianTravelSetUITask : UITask
 		{
 			TravelDatas = new List<HomeAutoTravelData>();
 		}
-		TravelBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelBuilding = m_playerContext.GamePlayer._0024bce<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		TravelDatas.Clear();
 		foreach (KeyValuePair<int, ConfigDataHomeTravelCityInfo> item in ConfigDataLoader.Instance.GetAllConfigDataHomeTravelCityInfo())
 		{
@@ -110,7 +110,7 @@ public class HomeXianLianTravelSetUITask : UITask
 			homeAutoTravelData.CityId = item.Key;
 			TravelDatas.Add(homeAutoTravelData);
 		}
-		HomeAutoData homeAutoData = GameStaticVar.gamePlayer._0024lbe();
+		HomeAutoData homeAutoData = GameStaticVar.gamePlayer._0024nce();
 		if (homeAutoData == null)
 		{
 			return;
@@ -129,7 +129,7 @@ public class HomeXianLianTravelSetUITask : UITask
 		m_foodId = homeAutoData.FoodId;
 		if (m_foodId == 0)
 		{
-			m_foodId = GameStaticVar.gamePlayer._0024Lbe().GetValueSafely(0, 402083301);
+			m_foodId = GameStaticVar.gamePlayer._0024Nce().GetValueSafely(0, 402083301);
 		}
 	}
 
@@ -138,12 +138,12 @@ public class HomeXianLianTravelSetUITask : UITask
 		bool flag = m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine;
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(flag);
 	}
 
-	private void OnGotoClick(UIControllerBase _1)
+	private void OnGotoClick(UIControllerBase p1)
 	{
 		if (NeedSendNet())
 		{
@@ -165,7 +165,7 @@ public class HomeXianLianTravelSetUITask : UITask
 				list.Add(travelData);
 			}
 		}
-		HomeAutoData homeAutoData = GameStaticVar.gamePlayer._0024lbe();
+		HomeAutoData homeAutoData = GameStaticVar.gamePlayer._0024nce();
 		List<HomeAutoTravelData> travelDatas = homeAutoData.TravelDatas;
 		bool flag = travelDatas == null || travelDatas.Count != list.Count || m_foodId != homeAutoData.FoodId;
 		if (!flag)
@@ -202,9 +202,9 @@ public class HomeXianLianTravelSetUITask : UITask
 				tempDatas.Add(travelData);
 			}
 		}
-		if (!GameStaticVar.gamePlayer._0024kbe(m_foodId, tempDatas, out var ))
+		if (!GameStaticVar.gamePlayer._0024mce(m_foodId, tempDatas, out var p))
 		{
-			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		HomeUtility.CheckAutoReward(() =>
@@ -216,7 +216,7 @@ public class HomeXianLianTravelSetUITask : UITask
 				{
 					if (!rewardItems.IsNullOrEmpty())
 					{
-						ShowRewardUITask.StartUITask(rewardItems, _1: false, () =>
+						ShowRewardUITask.StartUITask(rewardItems, p2: false, () =>
 						{
 							Close();
 						});
@@ -225,27 +225,27 @@ public class HomeXianLianTravelSetUITask : UITask
 					{
 						Close();
 					}
-					Singleton<EventManager>.Instance._0024vNb(EventID.HomeAuto_Update);
+					Singleton<EventManager>.Instance._0024bOb(EventID.HomeAuto_Update);
 				}
 			};
 			homeAutoDataUpdateReqNetTask.Start();
 		});
 	}
 
-	private void OnDishSelectClick(UIControllerBase _1)
+	private void OnDishSelectClick(UIControllerBase p1)
 	{
 		HomeXianLinDishUITask.StartUITask(m_foodId, (int foodId) =>
 		{
 			m_foodId = foodId;
-			m_mainCtrl.UpdateView(_1: false);
+			m_mainCtrl.UpdateView(p1: false);
 		});
 	}
 
-	private void OnCloseCb(UIControllerBase _1)
+	private void OnCloseCb(UIControllerBase p1)
 	{
 		if (NeedSendNet())
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeXianLinTip), Close, null);
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeXianLinTip), Close, null);
 		}
 		else
 		{
@@ -255,7 +255,7 @@ public class HomeXianLianTravelSetUITask : UITask
 
 	protected void Close()
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 		});

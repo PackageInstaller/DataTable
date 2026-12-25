@@ -80,23 +80,23 @@ public sealed class FlopGameEnterLevelUIController : UIControllerBase
 	[AutoBind("./RightPanelGroup/RecomandScore/NumGroup/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_recommandText;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(TearlessGateBattleGridInfo _1)
+	public void UpdateView(TearlessGateBattleGridInfo p1)
 	{
-		m_gridInfo = _1;
+		m_gridInfo = p1;
 		m_eventConf = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(m_gridInfo.EventId);
-		m_battleEventInfo = _1._0024DMb();
+		m_battleEventInfo = p1._0024Jnb();
 		if (m_battleEventInfo == null)
 		{
 			Debug.LogError("in FlopGameEnterLevelUIController, get conf error !!! " + m_gridInfo.EventId);
 			return;
 		}
-		m_descCtrl.SetActiveSafely(_1: false);
+		m_descCtrl.SetActiveSafely(p2: false);
 		ShowInternal();
 		ShowDropRwd();
 		ShowArtifact();
@@ -129,38 +129,38 @@ public sealed class FlopGameEnterLevelUIController : UIControllerBase
 		m_descCtrl.OnItemSel = OnItemSel;
 	}
 
-	private void OnItemSel(BagItem _1, bool _1)
+	private void OnItemSel(BagItem p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			if (!m_selectItems.Contains(_1))
+			if (!m_selectItems.Contains(p1))
 			{
-				m_selectItems.Add(_1);
+				m_selectItems.Add(p1);
 			}
 		}
 		else
 		{
-			m_selectItems.Remove(_1);
+			m_selectItems.Remove(p1);
 		}
 		ShowArtifact();
 	}
 
-	private void AddRewardCtrl(GameObject _1)
+	private void AddRewardCtrl(GameObject p1)
 	{
-		CommonItemIconUIController item = CommonItemIconUIController.CreateItemIcon(_1.transform, null);
+		CommonItemIconUIController item = CommonItemIconUIController.CreateItemIcon(p1.transform, null);
 		m_itemCtrl.Add(item);
 	}
 
 	private void ShowInternal()
 	{
-		m_titleText.text = ConfigDataUtils._0024MGb(m_battleEventInfo.NameStrKey);
+		m_titleText.text = ConfigDataUtils._0024Shb(m_battleEventInfo.NameStrKey);
 		m_liftNumText.text = $"{m_gridInfo.Hp}/{m_gridInfo.MaxHp}";
-		m_attributeText.text = ConfigDataUtils._0024MGb(m_battleEventInfo.DescStrKey);
+		m_attributeText.text = ConfigDataUtils._0024Shb(m_battleEventInfo.DescStrKey);
 		m_expProgressBar.fillAmount = (float)m_gridInfo.Hp / (float)m_gridInfo.MaxHp;
 		m_costNum.text = FlopGameUtils.GetFatigueCost().ToString();
 		m_attackButtonCtrl.SetToUIStateExtra("normal");
-		TearlessGateMonster tearlessGateMonster = GameStaticVar.gamePlayer._0024jce(m_gridInfo.Pos);
-		if (tearlessGateMonster != null && tearlessGateMonster._0024gnc(TearlessGateBufFuncType.TearlessGateBufFuncType_BanBattle))
+		TearlessGateMonster tearlessGateMonster = GameStaticVar.gamePlayer._0024lde(m_gridInfo.Pos);
+		if (tearlessGateMonster != null && tearlessGateMonster._0024uNc(TearlessGateBufFuncType.TearlessGateBufFuncType_BanBattle))
 		{
 			m_attackButtonCtrl.SetToUIStateExtra("Gray");
 		}
@@ -169,7 +169,7 @@ public sealed class FlopGameEnterLevelUIController : UIControllerBase
 
 	private void ShowDropRwd()
 	{
-		UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrl, m_battleEventInfo.DropId, true);
+		UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrl, m_battleEventInfo.DropId, p3: true);
 		foreach (CommonItemIconUIController item in m_itemCtrl)
 		{
 			item.RegisterDefaultItemClick();
@@ -178,7 +178,7 @@ public sealed class FlopGameEnterLevelUIController : UIControllerBase
 
 	private void ShowArtifact()
 	{
-		IEnumerable<BagItem> enumerable = GameStaticVar.gamePlayer._0024khD<BagItem>(ItemType.ItemType_TearlessGateSecret);
+		IEnumerable<BagItem> enumerable = GameStaticVar.gamePlayer._0024miD<BagItem>(ItemType.ItemType_TearlessGateSecret);
 		List<BagItem> list = new List<BagItem>();
 		foreach (BagItem item in enumerable)
 		{
@@ -192,8 +192,8 @@ public sealed class FlopGameEnterLevelUIController : UIControllerBase
 		m_artifactPool.Deactive();
 		foreach (BagItem item2 in list)
 		{
-			FlopGameEnterLevelRwdUIController flopGameEnterLevelRwdUIController = m_artifactPool.Allocate(out var );
-			if ()
+			FlopGameEnterLevelRwdUIController flopGameEnterLevelRwdUIController = m_artifactPool.Allocate(out var p);
+			if (p)
 			{
 				flopGameEnterLevelRwdUIController.EventOnClick = OnItemClick;
 			}
@@ -204,9 +204,9 @@ public sealed class FlopGameEnterLevelUIController : UIControllerBase
 		m_usetreasure.SetToUIStateExtra((list.Count == 0) ? "None" : "Normal");
 	}
 
-	private void OnItemClick(FlopGameEnterLevelRwdUIController _1)
+	private void OnItemClick(FlopGameEnterLevelRwdUIController p1)
 	{
-		bool flag = m_selectItems.Contains(_1.m_item);
-		m_descCtrl.ShowView(_1.m_item, flag);
+		bool p2 = m_selectItems.Contains(p1.m_item);
+		m_descCtrl.ShowView(p1.m_item, p2);
 	}
 }

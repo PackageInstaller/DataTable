@@ -37,11 +37,11 @@ public sealed class GetGuildSimpleInfoReq : IMessage<GetGuildSimpleInfoReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public GetGuildSimpleInfoReq(GetGuildSimpleInfoReq _1)
+	public GetGuildSimpleInfoReq(GetGuildSimpleInfoReq p1)
 		: this()
 	{
-		GuildIds_ = _1.GuildIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GuildIds_ = p1.GuildIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class GetGuildSimpleInfoReq : IMessage<GetGuildSimpleInfoReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GetGuildSimpleInfoReq);
+		return Equals(p1 as GetGuildSimpleInfoReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GetGuildSimpleInfoReq _1)
+	public bool Equals(GetGuildSimpleInfoReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!GuildIds_.Equals(_1.GuildIds_))
+		if (!GuildIds_.Equals(p1.GuildIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class GetGuildSimpleInfoReq : IMessage<GetGuildSimpleInfoReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		GuildIds_.WriteTo(_1, _repeated_GuildIds_codec);
+		GuildIds_.WriteTo(p1, _repeated_GuildIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class GetGuildSimpleInfoReq : IMessage<GetGuildSimpleInfoReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GetGuildSimpleInfoReq _1)
+	public void MergeFrom(GetGuildSimpleInfoReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			GuildIds_.Add(_1.GuildIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			GuildIds_.Add(p1.GuildIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8 && num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				GuildIds_.AddEntriesFrom(_1, _repeated_GuildIds_codec);
+				GuildIds_.AddEntriesFrom(p1, _repeated_GuildIds_codec);
 			}
 		}
 	}

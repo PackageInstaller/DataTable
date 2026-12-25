@@ -112,15 +112,15 @@ public sealed class GuildTalentDonateAck : IMessage<GuildTalentDonateAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public GuildTalentDonateAck(GuildTalentDonateAck _1)
+	public GuildTalentDonateAck(GuildTalentDonateAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		TalentID_ = _1.TalentID_;
-		Level_ = _1.Level_;
-		Experience_ = _1.Experience_;
-		UsedItem_ = ((_1.UsedItem_ != null) ? _1.UsedItem_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		TalentID_ = p1.TalentID_;
+		Level_ = p1.Level_;
+		Experience_ = p1.Experience_;
+		UsedItem_ = ((p1.UsedItem_ != null) ? p1.UsedItem_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class GuildTalentDonateAck : IMessage<GuildTalentDonateAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildTalentDonateAck);
+		return Equals(p1 as GuildTalentDonateAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildTalentDonateAck _1)
+	public bool Equals(GuildTalentDonateAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (TalentID != _1.TalentID)
+		if (TalentID != p1.TalentID)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Experience != _1.Experience)
+		if (Experience != p1.Experience)
 		{
 			return false;
 		}
-		if (!object.Equals(UsedItem, _1.UsedItem))
+		if (!object.Equals(UsedItem, p1.UsedItem))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class GuildTalentDonateAck : IMessage<GuildTalentDonateAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (TalentID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TalentID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TalentID);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Level);
 		}
 		if (Experience != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Experience);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Experience);
 		}
 		if (UsedItem_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(UsedItem);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(UsedItem);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,68 +272,68 @@ public sealed class GuildTalentDonateAck : IMessage<GuildTalentDonateAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildTalentDonateAck _1)
+	public void MergeFrom(GuildTalentDonateAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.TalentID != 0)
+		if (p1.TalentID != 0)
 		{
-			TalentID = _1.TalentID;
+			TalentID = p1.TalentID;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.Experience != 0)
+		if (p1.Experience != 0)
 		{
-			Experience = _1.Experience;
+			Experience = p1.Experience;
 		}
-		if (_1.UsedItem_ != null)
+		if (p1.UsedItem_ != null)
 		{
 			if (UsedItem_ == null)
 			{
 				UsedItem_ = new ProItemInfo();
 			}
-			UsedItem.MergeFrom(_1.UsedItem);
+			UsedItem.MergeFrom(p1.UsedItem);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				TalentID = _1.ReadInt32();
+				TalentID = p1.ReadInt32();
 				break;
 			case 24u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 32u:
-				Experience = _1.ReadInt32();
+				Experience = p1.ReadInt32();
 				break;
 			case 42u:
 				if (UsedItem_ == null)
 				{
 					UsedItem_ = new ProItemInfo();
 				}
-				_1.ReadMessage(UsedItem_);
+				p1.ReadMessage(UsedItem_);
 				break;
 			}
 		}

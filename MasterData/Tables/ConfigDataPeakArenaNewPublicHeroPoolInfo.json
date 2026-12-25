@@ -45155,6 +45155,532 @@
     ]
   },
   {
+    "ID": 100202900,
+    "Level": 70,
+    "Star": 5,
+    "CurrentSkin": 202900,
+    "SkillIdList": [
+      61202910,
+      61202940
+    ],
+    "PassiveSkillIdList": [
+      64202910
+    ],
+    "EquipList": [
+      {
+        "Level": 16,
+        "ItemId": 431025019
+      },
+      {
+        "Type": "CharacterEquipType_Helmet",
+        "Level": 16,
+        "ItemId": 431035013
+      },
+      {
+        "Type": "CharacterEquipType_Hangings",
+        "Level": 16,
+        "ItemId": 431044015
+      },
+      {
+        "Type": "CharacterEquipType_Utensil",
+        "Level": 16,
+        "ItemId": 431055012
+      }
+    ],
+    "WeaponLevel": 70,
+    "WeaponGrade": 4,
+    "WeaponSoulItemList": [
+      {
+        "ID": 4331032,
+        "Level": 25,
+        "PropertiesId1": "PropertiesId_AttackMult_S",
+        "Value1": 700,
+        "PropertiesId2": "PropertiesId_PhysicDamageAdditionalAdd_S",
+        "Value2": 700,
+        "PropertiesId3": "PropertiesId_PhysicDefendBreakThroughAdditional_S",
+        "Value3": 700,
+        "PropertiesId4": "PropertiesId_RealCriticalRate_D",
+        "Value4": 700
+      },
+      {
+        "ID": 4332032,
+        "Level": 25,
+        "PropertiesId1": "PropertiesId_HpMaxMult_S",
+        "Value1": 700,
+        "PropertiesId2": "PropertiesId_RealCriticalRate_D",
+        "Value2": 300,
+        "PropertiesId3": "PropertiesId_PhysicDamageAdditionalAdd_S",
+        "Value3": 300,
+        "PropertiesId4": "PropertiesId_AttackMult_S",
+        "Value4": 300
+      },
+      {
+        "ID": 4333032,
+        "Level": 25,
+        "PropertiesId1": "PropertiesId_AttackMult_S",
+        "Value1": 500,
+        "PropertiesId2": "PropertiesId_PhysicDamageAdditionalAdd_S",
+        "Value2": 500,
+        "PropertiesId3": "PropertiesId_HpMaxMult_S",
+        "Value3": 500,
+        "PropertiesId4": "PropertiesId_RealCriticalRate_D",
+        "Value4": 500
+      }
+    ],
+    "StargazingStepInfoList": [
+      {
+        "StepId": 300,
+        "Level": 10
+      },
+      {
+        "StepId": 301,
+        "Level": 10
+      },
+      {
+        "StepId": 302,
+        "Level": 10
+      },
+      {
+        "StepId": 303,
+        "Level": 10
+      },
+      {
+        "StepId": 10001,
+        "Level": 10
+      },
+      {
+        "StepId": 10002,
+        "Level": 10
+      },
+      {
+        "StepId": 100011,
+        "Level": 1
+      }
+    ],
+    "BigStarStepInfoList": [
+      {
+        "StepId": 1000101,
+        "Level": 5
+      },
+      {
+        "StepId": 1000102,
+        "Level": 5
+      },
+      {
+        "StepId": 1000103,
+        "Level": 5
+      },
+      {
+        "StepId": 1000104,
+        "Level": 5
+      },
+      {
+        "StepId": 1000105,
+        "Level": 5
+      },
+      {
+        "StepId": 1000106,
+        "Level": 5
+      }
+    ],
+    "SelectBigStarStepId": 1000101,
+    "InnerPower": [
+      60,
+      60,
+      60
+    ],
+    "InnerForcePoint": 6,
+    "InnerForceSkillIdList": [
+      61202922,
+      61202932,
+      61202964
+    ],
+    "InnerForcePropertiesList": [
+      {
+        "Id": "PropertiesId_HpAdditional_S",
+        "Value": 840
+      },
+      {
+        "Id": "PropertiesId_PhysicDefendAdditional_S",
+        "Value": 270
+      },
+      {
+        "Id": "PropertiesId_MagicDefendAdditional_S",
+        "Value": 150
+      },
+      {
+        "Id": "PropertiesId_AttackAdditional_S",
+        "Value": 390
+      }
+    ],
+    "StarCrystalInfoList": [
+      {
+        "SlotId": 202903,
+        "CrystalId": 10110
+      },
+      {
+        "SlotId": 202905,
+        "CrystalId": 10110
+      },
+      {
+        "SlotId": 202913,
+        "CrystalId": 20410
+      },
+      {
+        "SlotId": 202915,
+        "CrystalId": 20410
+      },
+      {
+        "SlotId": 202923,
+        "CrystalId": 30210
+      },
+      {
+        "SlotId": 202925,
+        "CrystalId": 30210
+      }
+    ],
+    "DivineWeaponInfoList": [
+      {
+        "UnitId": 202901,
+        "Level": 3
+      },
+      {
+        "UnitId": 202902,
+        "Level": 3
+      },
+      {
+        "UnitId": 202903,
+        "Level": 1
+      },
+      {
+        "UnitId": 202904,
+        "Level": 3
+      },
+      {
+        "UnitId": 202905,
+        "Level": 1
+      },
+      {
+        "UnitId": 202906,
+        "Level": 3
+      },
+      {
+        "UnitId": 202911,
+        "Level": 3
+      },
+      {
+        "UnitId": 202912,
+        "Level": 3
+      },
+      {
+        "UnitId": 202913,
+        "Level": 1
+      },
+      {
+        "UnitId": 202914,
+        "Level": 3
+      },
+      {
+        "UnitId": 202915,
+        "Level": 1
+      },
+      {
+        "UnitId": 202916,
+        "Level": 3
+      },
+      {
+        "UnitId": 202921,
+        "Level": 3
+      },
+      {
+        "UnitId": 202922,
+        "Level": 3
+      },
+      {
+        "UnitId": 202923,
+        "Level": 1
+      },
+      {
+        "UnitId": 202924,
+        "Level": 3
+      },
+      {
+        "UnitId": 202925,
+        "Level": 1
+      },
+      {
+        "UnitId": 202926,
+        "Level": 3
+      },
+      {
+        "UnitId": 202931,
+        "Level": 5
+      }
+    ]
+  },
+  {
+    "ID": 100203100,
+    "Level": 70,
+    "Star": 5,
+    "CurrentSkin": 203100,
+    "SkillIdList": [
+      61203130,
+      61203160,
+      61203170
+    ],
+    "EquipList": [
+      {
+        "Level": 16,
+        "ItemId": 431024018
+      },
+      {
+        "Type": "CharacterEquipType_Helmet",
+        "Level": 16,
+        "ItemId": 431035002
+      },
+      {
+        "Type": "CharacterEquipType_Hangings",
+        "Level": 16,
+        "ItemId": 431043004
+      },
+      {
+        "Type": "CharacterEquipType_Utensil",
+        "Level": 16,
+        "ItemId": 431054009
+      }
+    ],
+    "WeaponLevel": 70,
+    "WeaponGrade": 4,
+    "WeaponSoulItemList": [
+      {
+        "ID": 4331003,
+        "Level": 25,
+        "PropertiesId1": "PropertiesId_SpiritMult_S",
+        "Value1": 700,
+        "PropertiesId2": "PropertiesId_MagicDamageAdditionalAdd_S",
+        "Value2": 700,
+        "PropertiesId3": "PropertiesId_MagicDefendBreakThroughAdditional_S",
+        "Value3": 700,
+        "PropertiesId4": "PropertiesId_RealCriticalRate_D",
+        "Value4": 700
+      },
+      {
+        "ID": 4332003,
+        "Level": 25,
+        "PropertiesId1": "PropertiesId_HpMaxMult_S",
+        "Value1": 700,
+        "PropertiesId2": "PropertiesId_PhysicDamageAdditionalSub_S",
+        "Value2": 700,
+        "PropertiesId3": "PropertiesId_MagicDamageAdditionalSub_S",
+        "Value3": 700,
+        "PropertiesId4": "PropertiesId_SpiritMult_S",
+        "Value4": 300
+      },
+      {
+        "ID": 4333003,
+        "Level": 25,
+        "PropertiesId1": "PropertiesId_SpiritMult_S",
+        "Value1": 500,
+        "PropertiesId2": "PropertiesId_MagicDamageAdditionalAdd_S",
+        "Value2": 500,
+        "PropertiesId3": "PropertiesId_HpMaxMult_S",
+        "Value3": 500,
+        "PropertiesId4": "PropertiesId_RealCriticalRate_D",
+        "Value4": 500
+      }
+    ],
+    "StargazingStepInfoList": [
+      {
+        "StepId": 300,
+        "Level": 10
+      },
+      {
+        "StepId": 301,
+        "Level": 10
+      },
+      {
+        "StepId": 302,
+        "Level": 10
+      },
+      {
+        "StepId": 303,
+        "Level": 10
+      },
+      {
+        "StepId": 5001,
+        "Level": 10
+      },
+      {
+        "StepId": 5002,
+        "Level": 10
+      },
+      {
+        "StepId": 50011,
+        "Level": 1
+      }
+    ],
+    "BigStarStepInfoList": [
+      {
+        "StepId": 500101,
+        "Level": 5
+      },
+      {
+        "StepId": 500102,
+        "Level": 5
+      },
+      {
+        "StepId": 500103,
+        "Level": 5
+      },
+      {
+        "StepId": 500104,
+        "Level": 5
+      },
+      {
+        "StepId": 500105,
+        "Level": 5
+      },
+      {
+        "StepId": 500106,
+        "Level": 5
+      }
+    ],
+    "SelectBigStarStepId": 500102,
+    "InnerPower": [
+      60,
+      60,
+      60
+    ],
+    "InnerForcePoint": 6,
+    "InnerForceSkillIdList": [
+      61203150,
+      61203172,
+      61203190
+    ],
+    "InnerForcePropertiesList": [
+      {
+        "Id": "PropertiesId_HpAdditional_S",
+        "Value": 690
+      },
+      {
+        "Id": "PropertiesId_PhysicDefendAdditional_S",
+        "Value": 180
+      },
+      {
+        "Id": "PropertiesId_MagicDefendAdditional_S",
+        "Value": 240
+      },
+      {
+        "Id": "PropertiesId_SpiritAdditional_S",
+        "Value": 390
+      }
+    ],
+    "StarCrystalInfoList": [
+      {
+        "SlotId": 203103,
+        "CrystalId": 10210
+      },
+      {
+        "SlotId": 203105,
+        "CrystalId": 10210
+      },
+      {
+        "SlotId": 203113,
+        "CrystalId": 20910
+      },
+      {
+        "SlotId": 203115,
+        "CrystalId": 20910
+      },
+      {
+        "SlotId": 203123,
+        "CrystalId": 30310
+      },
+      {
+        "SlotId": 203125,
+        "CrystalId": 30310
+      }
+    ],
+    "DivineWeaponInfoList": [
+      {
+        "UnitId": 203101,
+        "Level": 3
+      },
+      {
+        "UnitId": 203102,
+        "Level": 3
+      },
+      {
+        "UnitId": 203103,
+        "Level": 1
+      },
+      {
+        "UnitId": 203104,
+        "Level": 3
+      },
+      {
+        "UnitId": 203105,
+        "Level": 1
+      },
+      {
+        "UnitId": 203106,
+        "Level": 3
+      },
+      {
+        "UnitId": 203111,
+        "Level": 3
+      },
+      {
+        "UnitId": 203112,
+        "Level": 3
+      },
+      {
+        "UnitId": 203113,
+        "Level": 1
+      },
+      {
+        "UnitId": 203114,
+        "Level": 3
+      },
+      {
+        "UnitId": 203115,
+        "Level": 1
+      },
+      {
+        "UnitId": 203116,
+        "Level": 3
+      },
+      {
+        "UnitId": 203121,
+        "Level": 3
+      },
+      {
+        "UnitId": 203122,
+        "Level": 3
+      },
+      {
+        "UnitId": 203123,
+        "Level": 1
+      },
+      {
+        "UnitId": 203124,
+        "Level": 3
+      },
+      {
+        "UnitId": 203125,
+        "Level": 1
+      },
+      {
+        "UnitId": 203126,
+        "Level": 3
+      },
+      {
+        "UnitId": 203131,
+        "Level": 5
+      }
+    ]
+  },
+  {
     "ID": 100250000,
     "Level": 70,
     "Star": 5,

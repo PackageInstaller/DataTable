@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerHomeCookingBase
 {
-	bool _0024Ube(int _1, int _1, IEnumerable<int> _1, out int _1);
+	bool _0024Wce(int p1, int p2, IEnumerable<int> p3, out int p4);
 
-	void _0024vbe(int _1, int _1, out List<BagItem> _1, List<HomeCookingSeasoningType> _1);
+	void _0024xce(int p1, int p2, out List<BagItem> p3, List<HomeCookingSeasoningType> p4);
 
-	bool _0024Vbe(int _1, int _1, out int _1);
+	bool _0024Xce(int p1, int p2, out int p3);
 
-	void _0024wbe(int _1, int _1, out List<BagItem> _1);
+	void _0024yce(int p1, int p2, out List<BagItem> p3);
 
-	int _0024Wbe(int _1);
+	int _0024Yce(int p1);
 }

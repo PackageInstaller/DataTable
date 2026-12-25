@@ -63,7 +63,7 @@ public sealed class CliqueSecretUICtrl : UIControllerBase
 		if (m_itemPool != null)
 		{
 			m_itemPool.CreatePools();
-			m_CliqueSecretItemObj.SetActiveSafely(_1: false);
+			m_CliqueSecretItemObj.SetActiveSafely(p2: false);
 			m_CliqueSecretItemObj.SetParent(m_itemPool.gameObject);
 		}
 	}
@@ -82,17 +82,17 @@ public sealed class CliqueSecretUICtrl : UIControllerBase
 		m_secrectItemLst.Clear();
 	}
 
-	public void Show(ConfigDataCliqueManual _1)
+	public void Show(ConfigDataCliqueManual p1)
 	{
 		m_uiState.SetToUIStateExtra("Show");
 		ClearItem();
-		string text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		string text = ConfigDataUtils._0024Shb(p1.NameStrKey);
 		if (string.IsNullOrEmpty(text))
 		{
-			text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+			text = ConfigDataUtils._0024Shb(p1.NameStrKey);
 		}
 		m_txtTitle.text = text;
-		foreach (int secretID in _1.SecretIDs)
+		foreach (int secretID in p1.SecretIDs)
 		{
 			ConfigDataCliqueSecret configDataCliqueSecret = ConfigDataLoader.Instance.GetConfigDataCliqueSecret(secretID);
 			GameObject objectFromPool = m_itemPool.GetObjectFromPool("CliqueSecretItem");
@@ -106,6 +106,6 @@ public sealed class CliqueSecretUICtrl : UIControllerBase
 			objectFromPool.transform.localScale = Vector3.one;
 			cliqueSecretItemUICtrl.Show(configDataCliqueSecret);
 		}
-		m_imgCliqueBk.sprite = AssetUtility.GetAsset<Sprite>(_1.Icon);
+		m_imgCliqueBk.sprite = AssetUtility.GetAsset<Sprite>(p1.Icon);
 	}
 }

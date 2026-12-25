@@ -7,58 +7,58 @@ namespace BlackJack.ProjectU.Common;
 public class WishJewelrySelectResultInfo
 {
 	[CompilerGenerated]
-	private int _0024UpA;
+	private int _0024NPA;
 
 	[CompilerGenerated]
-	private int _0024vpA;
+	private int _0024oPA;
 
 	[CompilerGenerated]
-	private int _0024VpA;
+	private int _0024OPA;
 
 	[CompilerGenerated]
-	private bool _0024wpA;
+	private bool _0024pPA;
 
 	[CompilerGenerated]
-	private int _0024WpA;
+	private int _0024PPA;
 
 	[CompilerGenerated]
-	private int _0024xpA;
+	private int _0024qPA;
 
 	[CompilerGenerated]
-	private int _0024XpA;
+	private int _0024QPA;
 
 	[CompilerGenerated]
-	private List<int> _0024ypA;
+	private List<int> _0024rPA;
 
 	[CompilerGenerated]
-	private List<int> _0024YpA;
+	private List<int> _0024RPA;
 
 	[CompilerGenerated]
-	private List<int> _0024zpA;
+	private List<int> _0024sPA;
 
 	[CompilerGenerated]
-	private List<WishJewelrySelectRecordInfo> _0024ZpA;
+	private List<WishJewelrySelectRecordInfo> _0024SPA;
 
 	[CompilerGenerated]
-	private DateTime _0024aPA;
+	private DateTime _0024tPA;
 
 	[CompilerGenerated]
-	private bool _0024APA;
+	private bool _0024TPA;
 
 	[CompilerGenerated]
-	private List<BagItem> _0024bPA;
+	private List<BagItem> _0024uPA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024UpA;
+			return _0024NPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UpA = value;
+			_0024NPA = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class WishJewelrySelectResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vpA;
+			return _0024oPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vpA = value;
+			_0024oPA = value;
 		}
 	}
 
@@ -81,12 +81,12 @@ public class WishJewelrySelectResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VpA;
+			return _0024OPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VpA = value;
+			_0024OPA = value;
 		}
 	}
 
@@ -95,12 +95,12 @@ public class WishJewelrySelectResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wpA;
+			return _0024pPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wpA = value;
+			_0024pPA = value;
 		}
 	}
 
@@ -109,12 +109,12 @@ public class WishJewelrySelectResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WpA;
+			return _0024PPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WpA = value;
+			_0024PPA = value;
 		}
 	}
 
@@ -123,12 +123,12 @@ public class WishJewelrySelectResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xpA;
+			return _0024qPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xpA = value;
+			_0024qPA = value;
 		}
 	}
 
@@ -137,12 +137,12 @@ public class WishJewelrySelectResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XpA;
+			return _0024QPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XpA = value;
+			_0024QPA = value;
 		}
 	}
 
@@ -151,12 +151,12 @@ public class WishJewelrySelectResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ypA;
+			return _0024rPA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ypA = value;
+			_0024rPA = value;
 		}
 	}
 
@@ -165,12 +165,12 @@ public class WishJewelrySelectResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YpA;
+			return _0024RPA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024YpA = value;
+			_0024RPA = value;
 		}
 	}
 
@@ -179,12 +179,12 @@ public class WishJewelrySelectResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zpA;
+			return _0024sPA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024zpA = value;
+			_0024sPA = value;
 		}
 	}
 
@@ -193,12 +193,12 @@ public class WishJewelrySelectResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZpA;
+			return _0024SPA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ZpA = value;
+			_0024SPA = value;
 		}
 	}
 
@@ -207,12 +207,12 @@ public class WishJewelrySelectResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aPA;
+			return _0024tPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aPA = value;
+			_0024tPA = value;
 		}
 	}
 
@@ -221,12 +221,12 @@ public class WishJewelrySelectResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024APA;
+			return _0024TPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024APA = value;
+			_0024TPA = value;
 		}
 	}
 
@@ -235,21 +235,21 @@ public class WishJewelrySelectResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bPA;
+			return _0024uPA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024bPA = value;
+			_0024uPA = value;
 		}
 	}
 
-	public WishJewelrySelectResultInfo(int _1, int _1, bool _1, int _1)
+	public WishJewelrySelectResultInfo(int p1, int p2, bool p3, int p4)
 	{
-		ActivityId = _1;
-		PoolId = _1;
-		IsSingle = _1;
-		ErrCode = _1;
+		ActivityId = p1;
+		PoolId = p2;
+		IsSingle = p3;
+		ErrCode = p4;
 		IncSelectedCoreItemIds = new List<int>();
 		IncSelectedTrackItemIds = new List<int>();
 		IncSelectedFillItemIds = new List<int>();

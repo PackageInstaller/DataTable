@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FengShenSelectAssistUITask(string _1) : UITask(_1)
+public class FengShenSelectAssistUITask(string p1) : UITask(p1)
 {
 	private FengShenSelectAssistUIController m_mainCtrl;
 
@@ -37,27 +37,27 @@ public class FengShenSelectAssistUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
 		if (FengShenGameUtil.CanOpen())
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FengShenSelectAssistUITask).Name);
-			UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+			UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(FengShenSelectAssistUITask).Name);
+			UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -91,23 +91,23 @@ public class FengShenSelectAssistUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdatePanel();
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		if ((m_currIntent as UIIntentReturnable).PrevTaskIntent != null)
 		{
 			ReturnPrevUITask();
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	private void OnConfirmBtnClick(UIControllerBase _1)
+	private void OnConfirmBtnClick(UIControllerBase p1)
 	{
 		int charId = m_mainCtrl.AssistCharId;
 		new FengShenSelectAssistNetWork(charId).Send((FengShenSelectAssistNetWork fengShenSelectAssistNetWork) =>
@@ -122,7 +122,7 @@ public class FengShenSelectAssistUITask(string _1) : UITask(_1)
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(charId);
 				if (configDataCharacterInfo != null)
 				{
-					TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_FengShenTip9.GetString(), ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey)));
+					TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_FengShenTip9.GetString(), ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey)));
 				}
 				OnBackButtonClick(null);
 				FengShenGameTaskSequenceUtil.StopTask("FengShenSelectAssistUITask", null);
@@ -130,9 +130,9 @@ public class FengShenSelectAssistUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()

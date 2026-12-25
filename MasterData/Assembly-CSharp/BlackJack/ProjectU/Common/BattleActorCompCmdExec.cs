@@ -5,131 +5,132 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompCmdExec : BattleActorCompOpCtx, IBattleActorCompCmdExec, IBattleActorComp, ICommonActorComp, IBattleActorCmdExec, IBattleActorCompOpCtx
 {
-	public BattleActorCompCmdExec(IBattleActorCompOwner _1)
-		: base(_1)
+	public BattleActorCompCmdExec(IBattleActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public bool _0024jjC(FightCmd _1, bool _1 = false, bool _1 = false)
+	public bool _0024fkC(FightCmd p1, bool p2 = false, bool p3 = false)
 	{
-		if (BattleLogSetting._0024eeb())
+		m_env._0024Wed()._0024GKB();
+		if (BattleLogSetting._0024JEb())
 		{
-			m_env._0024led(m_env._0024qUC()._0024kYA(_1: true));
-			m_env._0024led(m_env._0024Ied(), _1: true);
-			m_env._0024led(_1._0024mYA());
+			m_env._0024nfd(m_env._0024QVC()._0024fzA(p2: true));
+			m_env._0024nfd(m_env._0024Kfd(), p2: true);
+			m_env._0024nfd(p1._0024hzA());
 		}
-		switch (_1.m_cmdType)
+		switch (p1.m_cmdType)
 		{
 		case FightCmdType.Wait:
-			_0024Wz(_1.m_moveTo);
-			_0024wz(_1.m_moveTo);
-			_0024vIC(_1);
-			m_owner._0024VsC()._0024IiC(m_owner as BattleActorChar);
+			_0024AZ(p1.m_moveTo);
+			_0024aZ(p1.m_moveTo);
+			_0024rJC(p2);
+			m_owner._0024utC()._0024EjC(m_owner as BattleActorChar);
 			break;
 		case FightCmdType.CastSkill:
 		{
-			int param2 = _1.m_param3;
+			int param2 = p1.m_param3;
 			List<int> list = null;
-			if (_1.m_paramList != null && _1.m_paramList.Count > 0)
+			if (p1.m_paramList != null && p1.m_paramList.Count > 0)
 			{
 				list = new List<int>();
-				list.AddRange(_1.m_paramList);
+				list.AddRange(p1.m_paramList);
 			}
-			if (!m_compSkill._0024whC(param2, out var _3, list))
+			if (!m_compSkill._0024siC(param2, out var p5, list))
 			{
-				DebugUtility._0024rdb("CastSkill Error:{0} ActorId:{1} SkillId:{2}", _3, m_compBasicCtx._0024AFC(), param2);
+				DebugUtility._0024WDb("CastSkill Error:{0} ActorId:{1} SkillId:{2}", p5, m_compBasicCtx._0024wgC(), param2);
 				return false;
 			}
-			_0024Wz(_1.m_moveTo);
-			_0024wz(_1.m_moveTo);
-			Grid2D _4 = new Grid2D(_1.m_param1);
-			Grid2D grid2D = new Grid2D(_1.m_param2);
-			if (m_compSkill._0024fQC(param2, ref _4))
+			_0024AZ(p1.m_moveTo);
+			_0024aZ(p1.m_moveTo);
+			Grid2D p6 = new Grid2D(p1.m_param1);
+			Grid2D p7 = new Grid2D(p1.m_param2);
+			if (m_compSkill._0024DRC(param2, ref p6))
 			{
-				DebugUtility._0024qdb("ExecFightCmd TryUpdateSkillParamForDirectionalChaos, skill:{0}, from:{1} to:{2}", param2, _1.m_param1, _4);
+				DebugUtility._0024VDb("ExecFightCmd TryUpdateSkillParamForDirectionalChaos, skill:{0}, from:{1} to:{2}", param2, p1.m_param1, p6);
 			}
-			if (m_compSkill._0024FQC(param2, ref _4))
+			if (m_compSkill._0024eRC(param2, ref p6))
 			{
-				DebugUtility._0024qdb("ExecFightCmd TryUpdateSkillParamForGiantDirSkill, skill:{0}, from:{1} to:{2}", param2, _1.m_param1, _4);
+				DebugUtility._0024VDb("ExecFightCmd TryUpdateSkillParamForGiantDirSkill, skill:{0}, from:{1} to:{2}", param2, p1.m_param1, p6);
 			}
-			if (!_0024bZ(param2, _4, grid2D, out _3, null, _1, list))
+			if (!_0024fZ(param2, p6, p7, out p5, null, p2, list))
 			{
-				if (_3 == 1031)
+				if (p5 == 1031)
 				{
-					DebugUtility._0024rdb("ExecFightCmd ownerLocation={0} teamType={1}", m_compGridCtx._0024SFC(), m_compBasicCtx._0024gFC());
-					m_compSkill._0024WhC(param2, _4, grid2D, out _3, false, true);
+					DebugUtility._0024WDb("ExecFightCmd ownerLocation={0} teamType={1}", m_compGridCtx._0024oGC(), m_compBasicCtx._0024BGC());
+					m_compSkill._0024SiC(param2, p6, p7, out p5, p5: false, p6: true);
 				}
-				throw new Exception($"CastSkillImpl Error skillId:{param2} errCode:{_3}");
+				throw new Exception($"CastSkillImpl Error skillId:{param2} errCode:{p5}");
 			}
-			m_owner._0024VsC()._0024IiC(m_owner as BattleActorChar);
+			m_owner._0024utC()._0024EjC(m_owner as BattleActorChar);
 			break;
 		}
 		case FightCmdType.CastFaBaoSkill:
 		{
-			int param = _1.m_param3;
-			if (!m_compSkill._0024whC(param, out var _2))
+			int param = p1.m_param3;
+			if (!m_compSkill._0024siC(param, out var p4))
 			{
-				DebugUtility._0024rdb("CastFaBaoSkill Error:{0}", _2);
+				DebugUtility._0024WDb("CastFaBaoSkill Error:{0}", p4);
 				return false;
 			}
-			if (!_0024bZ(param, new Grid2D(_1.m_param1), new Grid2D(_1.m_param2), out _2, null, _1))
+			if (!_0024fZ(param, new Grid2D(p1.m_param1), new Grid2D(p1.m_param2), out p4, null, p2))
 			{
-				throw new Exception($"CastSkillImpl Error skillId:{param} errCode:{_2}");
+				throw new Exception($"CastSkillImpl Error skillId:{param} errCode:{p4}");
 			}
-			m_owner._0024VsC()._0024IiC(m_owner as BattleActorChar);
+			m_owner._0024utC()._0024EjC(m_owner as BattleActorChar);
 			break;
 		}
 		default:
 			throw new ArgumentOutOfRangeException();
 		}
-		if (BattleLogSetting._0024eeb())
+		if (BattleLogSetting._0024JEb())
 		{
-			m_env._0024led(m_env._0024qUC()._0024kYA(_1: false));
+			m_env._0024nfd(m_env._0024QVC()._0024fzA(p2: false));
 		}
 		return true;
 	}
 
-	public virtual bool _0024JjC(int _1, Grid2D _1, Grid2D _1, out int _1)
+	public virtual bool _0024FkC(int p1, Grid2D p2, Grid2D p3, out int p4)
 	{
-		_1 = 13871;
+		p4 = 13871;
 		return false;
 	}
 
-	private void _0024wz(Grid2D _1)
+	private void _0024aZ(Grid2D p1)
 	{
-		if (Grid2D._0024Bfb(_1, m_compGridCtx._0024tFC()._0024DH()))
+		if (Grid2D._0024HFb(p1, m_compGridCtx._0024OGC()._0024DH()))
 		{
-			((IBattleActorCharCompOwner)m_owner)._0024OsC()._0024drC();
+			((IBattleActorCharCompOwner)m_owner)._0024ntC()._0024BsC();
 		}
-		if (Grid2D._0024Bfb(m_owner._0024rsC()._0024lFC(), _1) && !_0024AZ(_1, _1: true, null, 0, null, _1: false))
+		if (Grid2D._0024HFb(m_owner._0024PtC()._0024GGC(), p1) && !_0024EZ(p1, p2: true))
 		{
 			throw new Exception("MoveImpl exception");
 		}
 	}
 
-	private void _0024Wz(Grid2D _1)
+	private void _0024AZ(Grid2D p1)
 	{
-		m_owner._0024qsC()._0024vdd()._0024LyA();
-		if (!Grid2D._0024Bfb(m_compGridCtx._0024TFC()._0024DH(), _1))
+		m_owner._0024OtC()._0024xed()._0024FYA();
+		if (!Grid2D._0024HFb(m_compGridCtx._0024pGC()._0024DH(), p1))
 		{
 			return;
 		}
-		List<BattleGrid> _2 = null;
-		if (!m_compMoveable._0024aPC(_1, _1: true, out _2))
+		List<BattleGrid> p2 = null;
+		if (!m_compMoveable._0024YqC(p1, p2: true, out p2))
 		{
 			throw new Exception("GetMovePath4FutureFromOrg exception");
 		}
-		m_owner._0024qsC()._0024vdd().m_path = _2;
-		m_owner._0024qsC()._0024vdd().m_actorId = m_compBasicCtx._0024AFC();
-		foreach (BattleGrid item in _2)
+		m_owner._0024OtC()._0024xed().m_path = p2;
+		m_owner._0024OtC()._0024xed().m_actorId = m_compBasicCtx._0024wgC();
+		foreach (BattleGrid item in p2)
 		{
-			if (item._0024JH() != null && item._0024JH() != (BattleActorChar)m_owner && !m_owner._0024qsC()._0024vdd().m_passThroughActors.Contains(item._0024JH()))
+			if (item._0024JH() != null && item._0024JH() != (BattleActorChar)m_owner && !m_owner._0024OtC()._0024xed().m_passThroughActors.Contains(item._0024JH()))
 			{
-				m_owner._0024qsC()._0024vdd().m_passThroughActors.Add(item._0024JH());
-				m_owner._0024qsC()._0024vdd().m_passThroughActorCount++;
-				if (!BattleTeamTypeRelationship._0024HyA(m_compBasicCtx._0024gFC(), item._0024JH()._0024gFC()))
+				m_owner._0024OtC()._0024xed().m_passThroughActors.Add(item._0024JH());
+				m_owner._0024OtC()._0024xed().m_passThroughActorCount++;
+				if (!BattleTeamTypeRelationship._0024BYA(m_compBasicCtx._0024BGC(), item._0024JH()._0024BGC()))
 				{
-					m_owner._0024qsC()._0024vdd().m_passThroughEnemyCount++;
+					m_owner._0024OtC()._0024xed().m_passThroughEnemyCount++;
 				}
 			}
 		}

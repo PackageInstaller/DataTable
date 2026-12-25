@@ -10,10 +10,10 @@ public sealed class GiveHomeCharacterGiftTask : NetWorkTaskBase
 
 	public BagItem m_item;
 
-	public GiveHomeCharacterGiftTask(int _1, BagItem _1)
+	public GiveHomeCharacterGiftTask(int p1, BagItem p2)
 	{
-		m_charId = _1;
-		m_item = _1;
+		m_charId = p1;
+		m_item = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,9 +40,9 @@ public sealed class GiveHomeCharacterGiftTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendGiveHomeCharacterGiftReq(m_charId, m_item);
 	}
 
-	private void OnGiveHomeCharacterGiftAck(int _1)
+	private void OnGiveHomeCharacterGiftAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

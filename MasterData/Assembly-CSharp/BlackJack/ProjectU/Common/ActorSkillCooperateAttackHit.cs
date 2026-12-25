@@ -5,15 +5,15 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillCooperateAttackHit : ActorSkillCooperateAttackBase
 {
-	public ActorSkillCooperateAttackHit(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillCooperateAttackHit(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024eTC(BattleGrid p1, bool p2 = false, List<int> p3 = null)
 	{
-		_0024RDA();
-		_0024uEA(_1, _1, _1);
-		_0024UEA(_1, _1, _1);
+		_0024wDA();
+		_0024zEA(p1, p2, p3);
+		_0024ZEA(p1, p2, p3);
 	}
 }

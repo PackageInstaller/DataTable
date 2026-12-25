@@ -16,44 +16,44 @@ public static class RootFinder
 
 		public double[] Roots => _roots;
 
-		public PolyRootFinder(double _1)
+		public PolyRootFinder(double p1)
 		{
 			_count = 0;
 			_maxRoot = 4;
 			_roots = new double[_maxRoot];
-			_epsilon = _1;
+			_epsilon = p1;
 		}
 
-		public bool Bisection(Polynomial _1, double _1, double _1, int _1, out double _1)
+		public bool Bisection(Polynomial p1, double p2, double p3, int p4, out double p5)
 		{
-			double num = _1.Eval(_1);
+			double num = p1.Eval(p2);
 			if (System.Math.Abs(num) <= 1E-05)
 			{
-				_1 = _1;
+				p5 = p2;
 				return true;
 			}
-			double num2 = _1.Eval(_1);
+			double num2 = p1.Eval(p3);
 			if (System.Math.Abs(num2) <= 1E-05)
 			{
-				_1 = _1;
+				p5 = p3;
 				return true;
 			}
-			_1 = double.NaN;
+			p5 = double.NaN;
 			if (num * num2 > 0.0)
 			{
 				return false;
 			}
-			double num3 = System.Math.Log(_1 - _1);
-			double num4 = (double)_1 * System.Math.Log(10.0);
+			double num3 = System.Math.Log(p3 - p2);
+			double num4 = (double)p4 * System.Math.Log(10.0);
 			int num5 = (int)((num3 + num4) / System.Math.Log(2.0) + 0.5);
 			for (int i = 0; i < num5; i++)
 			{
-				_1 = 0.5 * (_1 + _1);
-				double num6 = _1.Eval(_1);
+				p5 = 0.5 * (p2 + p3);
+				double num6 = p1.Eval(p5);
 				double num7 = num6 * num;
 				if (num7 < 0.0)
 				{
-					_1 = _1;
+					p3 = p5;
 					num2 = num6;
 					continue;
 				}
@@ -61,56 +61,56 @@ public static class RootFinder
 				{
 					break;
 				}
-				_1 = _1;
+				p2 = p5;
 				num = num6;
 			}
 			return true;
 		}
 
-		public bool Find(Polynomial _1, double _1, double _1, int _1)
+		public bool Find(Polynomial p1, double p2, double p3, int p4)
 		{
-			if (_1.Degree > _maxRoot)
+			if (p1.Degree > _maxRoot)
 			{
-				_maxRoot = _1.Degree;
+				_maxRoot = p1.Degree;
 				_roots = new double[_maxRoot];
 			}
-			double _2;
-			if (_1.Degree == 1)
+			double p5;
+			if (p1.Degree == 1)
 			{
-				if (Bisection(_1, _1, _1, _1, out _2) && _2 != double.NaN)
+				if (Bisection(p1, p2, p3, p4, out p5) && p5 != double.NaN)
 				{
 					_count = 1;
-					_roots[0] = _2;
+					_roots[0] = p5;
 					return true;
 				}
 				_count = 0;
 				return false;
 			}
-			Polynomial polynomial = _1.CalcDerivative();
-			Find(polynomial, _1, _1, _1);
+			Polynomial p6 = p1.CalcDerivative();
+			Find(p6, p2, p3, p4);
 			int num = 0;
 			double[] array = new double[_count + 1];
 			if (_count > 0)
 			{
-				if (Bisection(_1, _1, _roots[0], _1, out _2))
+				if (Bisection(p1, p2, _roots[0], p4, out p5))
 				{
-					array[num++] = _2;
+					array[num++] = p5;
 				}
 				for (int i = 0; i <= _count - 2; i++)
 				{
-					if (Bisection(_1, _roots[i], _roots[i + 1], _1, out _2))
+					if (Bisection(p1, _roots[i], _roots[i + 1], p4, out p5))
 					{
-						array[num++] = _2;
+						array[num++] = p5;
 					}
 				}
-				if (Bisection(_1, _roots[_count - 1], _1, _1, out _2))
+				if (Bisection(p1, _roots[_count - 1], p3, p4, out p5))
 				{
-					array[num++] = _2;
+					array[num++] = p5;
 				}
 			}
-			else if (Bisection(_1, _1, _1, _1, out _2))
+			else if (Bisection(p1, p2, p3, p4, out p5))
 			{
-				array[num++] = _2;
+				array[num++] = p5;
 			}
 			if (num > 0)
 			{
@@ -138,47 +138,47 @@ public static class RootFinder
 
 	private static double sqrt3 = System.Math.Sqrt(3.0);
 
-	public static bool BrentsMethod(Func<double, double> _1, double _1, double _1, out BrentsRoot _1, int _1 = 128, double _1 = -1E-05, double _1 = 1E-05, double _1 = 1E-05, double _1 = 1E-05)
+	public static bool BrentsMethod(Func<double, double> p1, double p2, double p3, out BrentsRoot p4, int p5 = 128, double p6 = -1E-05, double p7 = 1E-05, double p8 = 1E-05, double p9 = 1E-05)
 	{
-		_1.Iterations = 0;
-		_1.ExceededMaxIterations = false;
-		if (_1 <= _1)
+		p4.Iterations = 0;
+		p4.ExceededMaxIterations = false;
+		if (p3 <= p2)
 		{
-			_1.X = double.NaN;
+			p4.X = double.NaN;
 			return false;
 		}
-		double num = _1(_1);
-		if (_1 <= num && num <= _1)
+		double num = p1(p2);
+		if (p6 <= num && num <= p7)
 		{
-			_1.X = _1;
+			p4.X = p2;
 			return true;
 		}
-		double num2 = _1(_1);
-		if (_1 <= num2 && num2 <= _1)
+		double num2 = p1(p3);
+		if (p6 <= num2 && num2 <= p7)
 		{
-			_1.X = _1;
+			p4.X = p3;
 			return true;
 		}
 		if (num * num2 >= 0.0)
 		{
-			_1.X = double.NaN;
+			p4.X = double.NaN;
 			return false;
 		}
 		if (System.Math.Abs(num) < System.Math.Abs(num2))
 		{
-			double num3 = _1;
-			_1 = _1;
-			_1 = num3;
+			double num3 = p2;
+			p2 = p3;
+			p3 = num3;
 			double num4 = num;
 			num = num2;
 			num2 = num4;
 		}
-		double num5 = _1;
-		double num6 = _1;
+		double num5 = p2;
+		double num6 = p2;
 		double num7 = num;
 		bool flag = true;
 		int i;
-		for (i = 0; i < _1; i++)
+		for (i = 0; i < p5; i++)
 		{
 			double num8 = num - num2;
 			double num9 = num - num7;
@@ -189,155 +189,155 @@ public static class RootFinder
 			{
 				double num12 = 1.0 / num9;
 				double num13 = 1.0 / num10;
-				num14 = _1 * num2 * num7 * num11 * num12 - _1 * num * num7 * num11 * num13 + num5 * num * num2 * num12 * num13;
+				num14 = p2 * num2 * num7 * num11 * num12 - p3 * num * num7 * num11 * num13 + num5 * num * num2 * num12 * num13;
 			}
 			else
 			{
-				num14 = (_1 * num - _1 * num2) * num11;
+				num14 = (p3 * num - p2 * num2) * num11;
 			}
-			double num15 = num14 - 0.75 * _1 - 0.25 * _1;
-			double num16 = num14 - _1;
+			double num15 = num14 - 0.75 * p2 - 0.25 * p3;
+			double num16 = num14 - p3;
 			double num17 = System.Math.Abs(num16);
-			double num18 = System.Math.Abs(_1 - num5);
+			double num18 = System.Math.Abs(p3 - num5);
 			double num19 = System.Math.Abs(num5 - num6);
 			bool flag2 = false;
-			if (num15 * num16 > 0.0 || ((!flag) ? (num17 >= 0.5 * num19 || num19 <= _1) : (num17 >= 0.5 * num18 || num18 <= _1)))
+			if (num15 * num16 > 0.0 || ((!flag) ? (num17 >= 0.5 * num19 || num19 <= p8) : (num17 >= 0.5 * num18 || num18 <= p8)))
 			{
-				num14 = 0.5 * (_1 + _1);
+				num14 = 0.5 * (p2 + p3);
 				flag = true;
 			}
 			else
 			{
 				flag = false;
 			}
-			double num20 = _1(num14);
-			if (_1 <= num20 && num20 <= _1)
+			double num20 = p1(num14);
+			if (p6 <= num20 && num20 <= p7)
 			{
-				_1.X = num14;
-				_1.Iterations = i;
+				p4.X = num14;
+				p4.Iterations = i;
 				return true;
 			}
 			num6 = num5;
-			num5 = _1;
+			num5 = p3;
 			num7 = num2;
 			if (num * num20 < 0.0)
 			{
-				_1 = num14;
+				p3 = num14;
 				num2 = num20;
 			}
 			else
 			{
-				_1 = num14;
+				p2 = num14;
 				num = num20;
 			}
-			if (System.Math.Abs(_1 - _1) <= _1)
+			if (System.Math.Abs(p3 - p2) <= p9)
 			{
-				_1.X = _1;
-				_1.Iterations = i;
+				p4.X = p3;
+				p4.Iterations = i;
 				return true;
 			}
 			if (System.Math.Abs(num) < System.Math.Abs(num2))
 			{
-				double num21 = _1;
-				_1 = _1;
-				_1 = num21;
+				double num21 = p2;
+				p2 = p3;
+				p3 = num21;
 				double num22 = num;
 				num = num2;
 				num2 = num22;
 			}
 		}
-		_1.X = _1;
-		_1.Iterations = i;
-		_1.ExceededMaxIterations = true;
+		p4.X = p3;
+		p4.Iterations = i;
+		p4.ExceededMaxIterations = true;
 		return true;
 	}
 
-	public static bool Linear(double _1, double _1, out double _1, double _1 = 1E-05)
+	public static bool Linear(double p1, double p2, out double p3, double p4 = 1E-05)
 	{
-		if (System.Math.Abs(_1) >= _1)
+		if (System.Math.Abs(p2) >= p4)
 		{
-			_1 = (0.0 - _1) / _1;
+			p3 = (0.0 - p1) / p2;
 			return true;
 		}
-		_1 = double.NaN;
+		p3 = double.NaN;
 		return false;
 	}
 
-	public static bool Quadratic(double _1, double _1, double _1, out QuadraticRoots _1, double _1 = 1E-05)
+	public static bool Quadratic(double p1, double p2, double p3, out QuadraticRoots p4, double p5 = 1E-05)
 	{
-		if (System.Math.Abs(_1) <= _1)
+		if (System.Math.Abs(p3) <= p5)
 		{
-			bool flag = Linear(_1, _1, out var _2, _1);
+			bool flag = Linear(p1, p2, out var p6, p5);
 			if (flag)
 			{
-				_1.X0 = _2;
-				_1.X1 = double.NaN;
-				_1.RootCount = 1;
+				p4.X0 = p6;
+				p4.X1 = double.NaN;
+				p4.RootCount = 1;
 				return flag;
 			}
-			_1.X0 = double.NaN;
-			_1.X1 = double.NaN;
-			_1.RootCount = 0;
+			p4.X0 = double.NaN;
+			p4.X1 = double.NaN;
+			p4.RootCount = 0;
 			return flag;
 		}
-		double num = _1 * _1 - 4.0 * _1 * _1;
-		if (System.Math.Abs(num) <= _1)
+		double num = p2 * p2 - 4.0 * p1 * p3;
+		if (System.Math.Abs(num) <= p5)
 		{
 			num = 0.0;
 		}
 		if (num < 0.0)
 		{
-			_1.X0 = double.NaN;
-			_1.X1 = double.NaN;
-			_1.RootCount = 0;
+			p4.X0 = double.NaN;
+			p4.X1 = double.NaN;
+			p4.RootCount = 0;
 			return false;
 		}
-		double num2 = 0.5 / _1;
+		double num2 = 0.5 / p3;
 		if (num > 0.0)
 		{
 			num = System.Math.Sqrt(num);
-			_1.X0 = num2 * (0.0 - _1 - num);
-			_1.X1 = num2 * (0.0 - _1 + num);
-			_1.RootCount = 2;
+			p4.X0 = num2 * (0.0 - p2 - num);
+			p4.X1 = num2 * (0.0 - p2 + num);
+			p4.RootCount = 2;
 		}
 		else
 		{
-			_1.X0 = (0.0 - num2) * _1;
-			_1.X1 = double.NaN;
-			_1.RootCount = 1;
+			p4.X0 = (0.0 - num2) * p2;
+			p4.X1 = double.NaN;
+			p4.RootCount = 1;
 		}
 		return true;
 	}
 
-	public static bool Cubic(double _1, double _1, double _1, double _1, out CubicRoots _1, double _1 = 1E-05)
+	public static bool Cubic(double p1, double p2, double p3, double p4, out CubicRoots p5, double p6 = 1E-05)
 	{
-		if (System.Math.Abs(_1) <= _1)
+		if (System.Math.Abs(p4) <= p6)
 		{
-			bool flag = Quadratic(_1, _1, _1, out var _2, _1);
+			bool flag = Quadratic(p1, p2, p3, out var p7, p6);
 			if (flag)
 			{
-				_1.X0 = _2.X0;
-				_1.X1 = _2.X1;
-				_1.X2 = double.NaN;
-				_1.RootCount = _2.RootCount;
+				p5.X0 = p7.X0;
+				p5.X1 = p7.X1;
+				p5.X2 = double.NaN;
+				p5.RootCount = p7.RootCount;
 				return flag;
 			}
-			_1.X0 = double.NaN;
-			_1.X1 = double.NaN;
-			_1.X2 = double.NaN;
-			_1.RootCount = 0;
+			p5.X0 = double.NaN;
+			p5.X1 = double.NaN;
+			p5.X2 = double.NaN;
+			p5.RootCount = 0;
 			return flag;
 		}
-		double num = 1.0 / _1;
-		_1 *= num;
-		_1 *= num;
-		_1 *= num;
-		double num2 = 0.3333333432674408 * _1;
-		double num3 = _1 - _1 * num2;
-		double num4 = _1 + _1 * (2.0 * _1 * _1 - 9.0 * _1) * 0.03703703731298447;
+		double num = 1.0 / p4;
+		p3 *= num;
+		p2 *= num;
+		p1 *= num;
+		double num2 = 0.3333333432674408 * p3;
+		double num3 = p2 - p3 * num2;
+		double num4 = p1 + p3 * (2.0 * p3 * p3 - 9.0 * p2) * 0.03703703731298447;
 		double num5 = 0.5 * num4;
 		double num6 = num5 * num5 + num3 * num3 * num3 * 0.03703703731298447;
-		if (System.Math.Abs(num6) <= _1)
+		if (System.Math.Abs(num6) <= p6)
 		{
 			num6 = 0.0;
 		}
@@ -347,25 +347,25 @@ public static class RootFinder
 			double num7 = 0.0 - num5 + num6;
 			if (num7 >= 0.0)
 			{
-				_1.X0 = System.Math.Pow(num7, 0.3333333432674408);
+				p5.X0 = System.Math.Pow(num7, 0.3333333432674408);
 			}
 			else
 			{
-				_1.X0 = 0.0 - System.Math.Pow(0.0 - num7, 0.3333333432674408);
+				p5.X0 = 0.0 - System.Math.Pow(0.0 - num7, 0.3333333432674408);
 			}
 			num7 = 0.0 - num5 - num6;
 			if (num7 >= 0.0)
 			{
-				_1.X0 += System.Math.Pow(num7, 0.3333333432674408);
+				p5.X0 += System.Math.Pow(num7, 0.3333333432674408);
 			}
 			else
 			{
-				_1.X0 -= System.Math.Pow(0.0 - num7, 0.3333333432674408);
+				p5.X0 -= System.Math.Pow(0.0 - num7, 0.3333333432674408);
 			}
-			_1.X0 -= num2;
-			_1.X1 = double.NaN;
-			_1.X2 = double.NaN;
-			_1.RootCount = 1;
+			p5.X0 -= num2;
+			p5.X1 = double.NaN;
+			p5.X2 = double.NaN;
+			p5.RootCount = 1;
 		}
 		else if (num6 < 0.0)
 		{
@@ -373,144 +373,144 @@ public static class RootFinder
 			double num9 = 0.3333333432674408 * System.Math.Atan2(System.Math.Sqrt(0.0 - num6), 0.0 - num5);
 			double num10 = System.Math.Cos(num9);
 			double num11 = System.Math.Sin(num9);
-			_1.X0 = 2.0 * num8 * num10 - num2;
-			_1.X1 = (0.0 - num8) * (num10 + sqrt3 * num11) - num2;
-			_1.X2 = (0.0 - num8) * (num10 - sqrt3 * num11) - num2;
-			_1.RootCount = 3;
+			p5.X0 = 2.0 * num8 * num10 - num2;
+			p5.X1 = (0.0 - num8) * (num10 + sqrt3 * num11) - num2;
+			p5.X2 = (0.0 - num8) * (num10 - sqrt3 * num11) - num2;
+			p5.RootCount = 3;
 		}
 		else
 		{
 			double num12 = ((!(num5 >= 0.0)) ? System.Math.Pow(0.0 - num5, 0.3333333432674408) : (0.0 - System.Math.Pow(num5, 0.3333333432674408)));
-			_1.X0 = 2.0 * num12 - num2;
-			_1.X1 = 0.0 - num12 - num2;
-			_1.X2 = _1.X1;
-			_1.RootCount = 3;
+			p5.X0 = 2.0 * num12 - num2;
+			p5.X1 = 0.0 - num12 - num2;
+			p5.X2 = p5.X1;
+			p5.RootCount = 3;
 		}
 		return true;
 	}
 
-	public static bool Quartic(double _1, double _1, double _1, double _1, double _1, out QuarticRoots _1, double _1 = 1E-05)
+	public static bool Quartic(double p1, double p2, double p3, double p4, double p5, out QuarticRoots p6, double p7 = 1E-05)
 	{
-		_1.X0 = double.NaN;
-		_1.X1 = double.NaN;
-		_1.X2 = double.NaN;
-		_1.X3 = double.NaN;
-		if (System.Math.Abs(_1) <= _1)
+		p6.X0 = double.NaN;
+		p6.X1 = double.NaN;
+		p6.X2 = double.NaN;
+		p6.X3 = double.NaN;
+		if (System.Math.Abs(p5) <= p7)
 		{
-			bool flag = Cubic(_1, _1, _1, _1, out var _2, _1);
+			bool flag = Cubic(p1, p2, p3, p4, out var p8, p7);
 			if (flag)
 			{
-				_1.X0 = _2.X0;
-				_1.X1 = _2.X1;
-				_1.X2 = _2.X2;
-				_1.RootCount = _2.RootCount;
+				p6.X0 = p8.X0;
+				p6.X1 = p8.X1;
+				p6.X2 = p8.X2;
+				p6.RootCount = p8.RootCount;
 				return flag;
 			}
-			_1.RootCount = 0;
+			p6.RootCount = 0;
 			return flag;
 		}
-		double num = 1.0 / _1;
-		_1 *= num;
-		_1 *= num;
-		_1 *= num;
-		_1 *= num;
-		double num2 = (0.0 - _1) * _1 * _1 + 4.0 * _1 * _1 - _1 * _1;
-		double num3 = _1 * _1 - 4.0 * _1;
-		double num4 = 0.0 - _1;
-		Cubic(num2, num3, num4, 1.0, out var _3, _1);
-		double x = _3.X0;
-		_1.RootCount = 0;
-		double num5 = 0.25 * _1 * _1 - _1 + x;
-		if (System.Math.Abs(num5) <= _1)
+		double num = 1.0 / p5;
+		p1 *= num;
+		p2 *= num;
+		p3 *= num;
+		p4 *= num;
+		double p9 = (0.0 - p4) * p4 * p1 + 4.0 * p3 * p1 - p2 * p2;
+		double p10 = p4 * p2 - 4.0 * p1;
+		double p11 = 0.0 - p3;
+		Cubic(p9, p10, p11, 1.0, out var p12, p7);
+		double x = p12.X0;
+		p6.RootCount = 0;
+		double num2 = 0.25 * p4 * p4 - p3 + x;
+		if (System.Math.Abs(num2) <= p7)
 		{
-			num5 = 0.0;
+			num2 = 0.0;
 		}
-		if (num5 > 0.0)
+		if (num2 > 0.0)
 		{
-			double num6 = System.Math.Sqrt(num5);
-			double num7 = 0.75 * _1 * _1 - num6 * num6 - 2.0 * _1;
-			double num8 = (4.0 * _1 * _1 - 8.0 * _1 - _1 * _1 * _1) / (4.0 * num6);
-			double num9 = num7 + num8;
-			double num10 = num7 - num8;
-			if (System.Math.Abs(num9) <= _1)
+			double num3 = System.Math.Sqrt(num2);
+			double num4 = 0.75 * p4 * p4 - num3 * num3 - 2.0 * p3;
+			double num5 = (4.0 * p4 * p3 - 8.0 * p2 - p4 * p4 * p4) / (4.0 * num3);
+			double num6 = num4 + num5;
+			double num7 = num4 - num5;
+			if (System.Math.Abs(num6) <= p7)
 			{
-				num9 = 0.0;
+				num6 = 0.0;
 			}
-			if (System.Math.Abs(num10) <= _1)
+			if (System.Math.Abs(num7) <= p7)
 			{
-				num10 = 0.0;
+				num7 = 0.0;
 			}
-			if (num9 >= 0.0)
+			if (num6 >= 0.0)
 			{
-				double num11 = System.Math.Sqrt(num9);
-				_1.X0 = -0.25 * _1 + 0.5 * (num6 + num11);
-				_1.X1 = -0.25 * _1 + 0.5 * (num6 - num11);
-				_1.RootCount += 2;
+				double num8 = System.Math.Sqrt(num6);
+				p6.X0 = -0.25 * p4 + 0.5 * (num3 + num8);
+				p6.X1 = -0.25 * p4 + 0.5 * (num3 - num8);
+				p6.RootCount += 2;
 			}
-			if (num10 >= 0.0)
+			if (num7 >= 0.0)
 			{
-				double num12 = System.Math.Sqrt(num10);
-				if (_1.RootCount == 0)
+				double num9 = System.Math.Sqrt(num7);
+				if (p6.RootCount == 0)
 				{
-					_1.X0 = -0.25 * _1 + 0.5 * (num12 - num6);
-					_1.X1 = -0.25 * _1 - 0.5 * (num12 + num6);
+					p6.X0 = -0.25 * p4 + 0.5 * (num9 - num3);
+					p6.X1 = -0.25 * p4 - 0.5 * (num9 + num3);
 				}
 				else
 				{
-					_1.X2 = -0.25 * _1 + 0.5 * (num12 - num6);
-					_1.X3 = -0.25 * _1 - 0.5 * (num12 + num6);
+					p6.X2 = -0.25 * p4 + 0.5 * (num9 - num3);
+					p6.X3 = -0.25 * p4 - 0.5 * (num9 + num3);
 				}
-				_1.RootCount += 2;
+				p6.RootCount += 2;
 			}
 		}
-		else if (num5 < 0.0)
+		else if (num2 < 0.0)
 		{
-			_1.RootCount = 0;
+			p6.RootCount = 0;
 		}
 		else
 		{
-			double num13 = x * x - 4.0 * _1;
-			if (num13 >= 0.0 - _1)
+			double num10 = x * x - 4.0 * p1;
+			if (num10 >= 0.0 - p7)
 			{
-				if (num13 < 0.0)
+				if (num10 < 0.0)
 				{
-					num13 = 0.0;
+					num10 = 0.0;
 				}
-				num13 = 2.0 * System.Math.Sqrt(num13);
-				double num14 = 0.75 * _1 * _1 - 2.0 * _1;
-				double num15 = num14 + num13;
-				if (num15 >= _1)
+				num10 = 2.0 * System.Math.Sqrt(num10);
+				double num11 = 0.75 * p4 * p4 - 2.0 * p3;
+				double num12 = num11 + num10;
+				if (num12 >= p7)
 				{
-					double num16 = System.Math.Sqrt(num15);
-					_1.X0 = -0.25 * _1 + 0.5 * num16;
-					_1.X1 = -0.25 * _1 - 0.5 * num16;
-					_1.RootCount += 2;
+					double num13 = System.Math.Sqrt(num12);
+					p6.X0 = -0.25 * p4 + 0.5 * num13;
+					p6.X1 = -0.25 * p4 - 0.5 * num13;
+					p6.RootCount += 2;
 				}
-				double num17 = num14 - num13;
-				if (num17 >= _1)
+				double num14 = num11 - num10;
+				if (num14 >= p7)
 				{
-					double num18 = System.Math.Sqrt(num17);
-					if (_1.RootCount == 0)
+					double num15 = System.Math.Sqrt(num14);
+					if (p6.RootCount == 0)
 					{
-						_1.X0 = -0.25 * _1 + 0.5 * num18;
-						_1.X1 = -0.25 * _1 - 0.5 * num18;
+						p6.X0 = -0.25 * p4 + 0.5 * num15;
+						p6.X1 = -0.25 * p4 - 0.5 * num15;
 					}
 					else
 					{
-						_1.X2 = -0.25 * _1 + 0.5 * num18;
-						_1.X3 = -0.25 * _1 - 0.5 * num18;
+						p6.X2 = -0.25 * p4 + 0.5 * num15;
+						p6.X3 = -0.25 * p4 - 0.5 * num15;
 					}
-					_1.RootCount += 2;
+					p6.RootCount += 2;
 				}
 			}
 		}
-		return _1.RootCount > 0;
+		return p6.RootCount > 0;
 	}
 
-	public static double PolynomialBound(Polynomial _1, double _1 = 1E-05)
+	public static double PolynomialBound(Polynomial p1, double p2 = 1E-05)
 	{
-		Polynomial polynomial = _1.DeepCopy();
-		polynomial.Compress(_1);
+		Polynomial polynomial = p1.DeepCopy();
+		polynomial.Compress(p2);
 		int degree = polynomial.Degree;
 		if (degree < 1)
 		{
@@ -529,26 +529,26 @@ public static class RootFinder
 		return 1.0 + num2;
 	}
 
-	public static bool Polynomial(Polynomial _1, double _1, double _1, out double[] _1, int _1 = 6, double _1 = 1E-05)
+	public static bool Polynomial(Polynomial p1, double p2, double p3, out double[] p4, int p5 = 6, double p6 = 1E-05)
 	{
-		PolyRootFinder polyRootFinder = new PolyRootFinder(_1);
-		if (polyRootFinder.Find(_1, _1, _1, _1))
+		PolyRootFinder polyRootFinder = new PolyRootFinder(p6);
+		if (polyRootFinder.Find(p1, p2, p3, p5))
 		{
-			_1 = polyRootFinder.Roots;
+			p4 = polyRootFinder.Roots;
 			return true;
 		}
-		_1 = new double[0];
+		p4 = new double[0];
 		return false;
 	}
 
-	public static bool Polynomial(Polynomial _1, out double[] _1, int _1 = 6, double _1 = 1E-05)
+	public static bool Polynomial(Polynomial p1, out double[] p2, int p3 = 6, double p4 = 1E-05)
 	{
-		double num = PolynomialBound(_1);
+		double num = PolynomialBound(p1);
 		if (num == -1.0)
 		{
-			_1 = new double[0];
+			p2 = new double[0];
 			return false;
 		}
-		return Polynomial(_1, 0.0 - num, num, out _1, _1, _1);
+		return Polynomial(p1, 0.0 - num, num, out p2, p3, p4);
 	}
 }

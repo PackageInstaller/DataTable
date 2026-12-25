@@ -8,8 +8,8 @@ public class GuideTriggerAttibute : Attribute
 {
 	public UserGuideTriggerType type;
 
-	public GuideTriggerAttibute(UserGuideTriggerType _1)
+	public GuideTriggerAttibute(UserGuideTriggerType p1)
 	{
-		type = _1;
+		type = p1;
 	}
 }

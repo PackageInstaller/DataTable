@@ -157,19 +157,19 @@ public sealed class ConfigDataGuildTalentTree : IMessage<ConfigDataGuildTalentTr
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGuildTalentTree(ConfigDataGuildTalentTree _1)
+	public ConfigDataGuildTalentTree(ConfigDataGuildTalentTree p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		NodeLocation_ = _1.NodeLocation_;
-		Prerequests_ = _1.Prerequests_.Clone();
-		LevelExp_ = _1.LevelExp_.Clone();
-		EffectID_ = _1.EffectID_;
-		EffectValue_ = _1.EffectValue_.Clone();
-		Info_ = _1.Info_;
-		IconPath_ = _1.IconPath_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		NodeLocation_ = p1.NodeLocation_;
+		Prerequests_ = p1.Prerequests_.Clone();
+		LevelExp_ = p1.LevelExp_.Clone();
+		EffectID_ = p1.EffectID_;
+		EffectValue_ = p1.EffectValue_.Clone();
+		Info_ = p1.Info_;
+		IconPath_ = p1.IconPath_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -179,59 +179,59 @@ public sealed class ConfigDataGuildTalentTree : IMessage<ConfigDataGuildTalentTr
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGuildTalentTree);
+		return Equals(p1 as ConfigDataGuildTalentTree);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGuildTalentTree _1)
+	public bool Equals(ConfigDataGuildTalentTree p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (NodeLocation != _1.NodeLocation)
+		if (NodeLocation != p1.NodeLocation)
 		{
 			return false;
 		}
-		if (!Prerequests_.Equals(_1.Prerequests_))
+		if (!Prerequests_.Equals(p1.Prerequests_))
 		{
 			return false;
 		}
-		if (!LevelExp_.Equals(_1.LevelExp_))
+		if (!LevelExp_.Equals(p1.LevelExp_))
 		{
 			return false;
 		}
-		if (EffectID != _1.EffectID)
+		if (EffectID != p1.EffectID)
 		{
 			return false;
 		}
-		if (!EffectValue_.Equals(_1.EffectValue_))
+		if (!EffectValue_.Equals(p1.EffectValue_))
 		{
 			return false;
 		}
-		if (Info != _1.Info)
+		if (Info != p1.Info)
 		{
 			return false;
 		}
-		if (IconPath != _1.IconPath)
+		if (IconPath != p1.IconPath)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -279,44 +279,44 @@ public sealed class ConfigDataGuildTalentTree : IMessage<ConfigDataGuildTalentTr
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (NodeLocation != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(NodeLocation);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(NodeLocation);
 		}
-		Prerequests_.WriteTo(_1, _repeated_Prerequests_codec);
-		LevelExp_.WriteTo(_1, _repeated_LevelExp_codec);
+		Prerequests_.WriteTo(p1, _repeated_Prerequests_codec);
+		LevelExp_.WriteTo(p1, _repeated_LevelExp_codec);
 		if (EffectID != GuildTalentTreeEffectType.GuildTalentTreeEffectType_Unknow)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteEnum((int)EffectID);
+			p1.WriteRawTag(56);
+			p1.WriteEnum((int)EffectID);
 		}
-		EffectValue_.WriteTo(_1, _repeated_EffectValue_codec);
+		EffectValue_.WriteTo(p1, _repeated_EffectValue_codec);
 		if (Info.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(Info);
+			p1.WriteRawTag(74);
+			p1.WriteString(Info);
 		}
 		if (IconPath.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(IconPath);
+			p1.WriteRawTag(82);
+			p1.WriteString(IconPath);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -359,28 +359,28 @@ public sealed class ConfigDataGuildTalentTree : IMessage<ConfigDataGuildTalentTr
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGuildTalentTree _1)
+	public void MergeFrom(ConfigDataGuildTalentTree p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
-		if (_1.NodeLocation != 0)
+		if (p1.NodeLocation != 0)
 		{
-			NodeLocation = _1.NodeLocation;
+			NodeLocation = p1.NodeLocation;
 		}
 		if (Prerequests_ == CommonFields.DefaultPrerequests)
 		{
 			Prerequests_ = CommonFields.TempPrerequests;
-			Prerequests_.Add(_1.Prerequests_);
+			Prerequests_.Add(p1.Prerequests_);
 			if (Prerequests_.Count != 0)
 			{
 				CommonFields.TempPrerequests = new RepeatedField<Prerequest>();
@@ -392,12 +392,12 @@ public sealed class ConfigDataGuildTalentTree : IMessage<ConfigDataGuildTalentTr
 		}
 		else
 		{
-			Prerequests_.Add(_1.Prerequests_);
+			Prerequests_.Add(p1.Prerequests_);
 		}
 		if (LevelExp_ == CommonFields.DefaultInts)
 		{
 			LevelExp_ = CommonFields.TempInts;
-			LevelExp_.Add(_1.LevelExp_);
+			LevelExp_.Add(p1.LevelExp_);
 			if (LevelExp_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -409,16 +409,16 @@ public sealed class ConfigDataGuildTalentTree : IMessage<ConfigDataGuildTalentTr
 		}
 		else
 		{
-			LevelExp_.Add(_1.LevelExp_);
+			LevelExp_.Add(p1.LevelExp_);
 		}
-		if (_1.EffectID != GuildTalentTreeEffectType.GuildTalentTreeEffectType_Unknow)
+		if (p1.EffectID != GuildTalentTreeEffectType.GuildTalentTreeEffectType_Unknow)
 		{
-			EffectID = _1.EffectID;
+			EffectID = p1.EffectID;
 		}
 		if (EffectValue_ == CommonFields.DefaultInts)
 		{
 			EffectValue_ = CommonFields.TempInts;
-			EffectValue_.Add(_1.EffectValue_);
+			EffectValue_.Add(p1.EffectValue_);
 			if (EffectValue_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -430,44 +430,44 @@ public sealed class ConfigDataGuildTalentTree : IMessage<ConfigDataGuildTalentTr
 		}
 		else
 		{
-			EffectValue_.Add(_1.EffectValue_);
+			EffectValue_.Add(p1.EffectValue_);
 		}
-		if (_1.Info.Length != 0)
+		if (p1.Info.Length != 0)
 		{
-			Info = _1.Info;
+			Info = p1.Info;
 		}
-		if (_1.IconPath.Length != 0)
+		if (p1.IconPath.Length != 0)
 		{
-			IconPath = _1.IconPath;
+			IconPath = p1.IconPath;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				NodeLocation = _1.ReadInt32();
+				NodeLocation = p1.ReadInt32();
 				break;
 			case 42u:
 				if (Prerequests_ == CommonFields.DefaultPrerequests)
 				{
 					Prerequests_ = CommonFields.TempPrerequests;
-					Prerequests_.AddEntriesFrom(_1, _repeated_Prerequests_codec);
+					Prerequests_.AddEntriesFrom(p1, _repeated_Prerequests_codec);
 					if (Prerequests_.Count != 0)
 					{
 						CommonFields.TempPrerequests = new RepeatedField<Prerequest>();
@@ -479,7 +479,7 @@ public sealed class ConfigDataGuildTalentTree : IMessage<ConfigDataGuildTalentTr
 				}
 				else
 				{
-					Prerequests_.AddEntriesFrom(_1, _repeated_Prerequests_codec);
+					Prerequests_.AddEntriesFrom(p1, _repeated_Prerequests_codec);
 				}
 				break;
 			case 48u:
@@ -487,7 +487,7 @@ public sealed class ConfigDataGuildTalentTree : IMessage<ConfigDataGuildTalentTr
 				if (LevelExp_ == CommonFields.DefaultInts)
 				{
 					LevelExp_ = CommonFields.TempInts;
-					LevelExp_.AddEntriesFrom(_1, _repeated_LevelExp_codec);
+					LevelExp_.AddEntriesFrom(p1, _repeated_LevelExp_codec);
 					if (LevelExp_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -499,18 +499,18 @@ public sealed class ConfigDataGuildTalentTree : IMessage<ConfigDataGuildTalentTr
 				}
 				else
 				{
-					LevelExp_.AddEntriesFrom(_1, _repeated_LevelExp_codec);
+					LevelExp_.AddEntriesFrom(p1, _repeated_LevelExp_codec);
 				}
 				break;
 			case 56u:
-				EffectID_ = (GuildTalentTreeEffectType)_1.ReadEnum();
+				EffectID_ = (GuildTalentTreeEffectType)p1.ReadEnum();
 				break;
 			case 64u:
 			case 66u:
 				if (EffectValue_ == CommonFields.DefaultInts)
 				{
 					EffectValue_ = CommonFields.TempInts;
-					EffectValue_.AddEntriesFrom(_1, _repeated_EffectValue_codec);
+					EffectValue_.AddEntriesFrom(p1, _repeated_EffectValue_codec);
 					if (EffectValue_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -522,14 +522,14 @@ public sealed class ConfigDataGuildTalentTree : IMessage<ConfigDataGuildTalentTr
 				}
 				else
 				{
-					EffectValue_.AddEntriesFrom(_1, _repeated_EffectValue_codec);
+					EffectValue_.AddEntriesFrom(p1, _repeated_EffectValue_codec);
 				}
 				break;
 			case 74u:
-				Info = string.Intern(_1.ReadString());
+				Info = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				IconPath = string.Intern(_1.ReadString());
+				IconPath = string.Intern(p1.ReadString());
 				break;
 			}
 		}

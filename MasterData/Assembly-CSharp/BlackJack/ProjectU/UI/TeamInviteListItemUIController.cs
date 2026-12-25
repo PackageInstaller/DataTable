@@ -51,27 +51,27 @@ public class TeamInviteListItemUIController : UIControllerBase
 		m_addBtn.onClick.AddListener(OnAddBtnClicked);
 	}
 
-	public void UpdateView(TeamFriendContext _1)
+	public void UpdateView(TeamFriendContext p1)
 	{
-		m_context = _1;
-		m_nameText.text = _1.playerName;
-		m_levelText.text = _1.level.ToString();
+		m_context = p1;
+		m_nameText.text = p1.playerName;
+		m_levelText.text = p1.level.ToString();
 		RefreshLeaveTime();
-		UIUtility.SetPlayerHeadIcon(_1.headIconId, m_headIconImage, m_headBgImage, m_headFrameRoot.transform, !_1.isOnLine, !_1.isHeadFrameSet);
-		m_lineStateCtrl.SetToUIStateExtra(_1.isOnLine ? "Online" : "Offline");
+		UIUtility.SetPlayerHeadIcon(p1.headIconId, m_headIconImage, m_headBgImage, m_headFrameRoot.transform, !p1.isOnLine, !p1.isHeadFrameSet);
+		m_lineStateCtrl.SetToUIStateExtra(p1.isOnLine ? "Online" : "Offline");
 	}
 
-	public void SetIncitedState(bool _1)
+	public void SetIncitedState(bool p1)
 	{
-		m_isInvited = _1;
+		m_isInvited = p1;
 		if (context.isOnLine)
 		{
-			m_btnState.SetActiveSafely(_1: true);
-			m_btnState.SetToUIStateExtra(_1 ? "Add" : "Delect");
+			m_btnState.SetActiveSafely(p2: true);
+			m_btnState.SetToUIStateExtra(p1 ? "Add" : "Delect");
 		}
 		else
 		{
-			m_btnState.SetActiveSafely(_1: false);
+			m_btnState.SetActiveSafely(p2: false);
 		}
 	}
 

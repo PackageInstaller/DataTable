@@ -10,11 +10,11 @@ public sealed class SelectCardChrVideo : UIControllerBase
 	[AutoBind("./VideoImage", AutoBindAttribute.InitState.NotInit, false)]
 	public CriManaMovieControllerForUI m_video;
 
-	public void PlayVideo(string _1)
+	public void PlayVideo(string p1)
 	{
 		if (!(m_video == null))
 		{
-			string videoFilePath = CommonUtility.GetVideoFilePath(_1);
+			string videoFilePath = CommonUtility.GetVideoFilePath(p1);
 			Debug.LogWarning("SetVideoFile:" + videoFilePath);
 			CommonUtility.ConfigureVideoPlayback(m_video);
 			m_video.player.SetFile(null, videoFilePath);
@@ -22,9 +22,9 @@ public sealed class SelectCardChrVideo : UIControllerBase
 		}
 	}
 
-	private static void LogString(string _1)
+	private static void LogString(string p1)
 	{
-		Debug.LogWarning(_1);
+		Debug.LogWarning(p1);
 	}
 
 	public void StopVideo()

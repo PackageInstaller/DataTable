@@ -4,29 +4,29 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateBufPropertiesByItemGroupUseCount : TearlessGateBufPropertiesBase
 {
-	public TearlessGateBufPropertiesByItemGroupUseCount(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	public TearlessGateBufPropertiesByItemGroupUseCount(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	protected override bool _0024Fpe(PropertiesId _1, out int _1)
+	protected override bool _0024Uqe(PropertiesId p1, out int p2)
 	{
-		_1 = 0;
-		if (_0024ppe() != _1)
+		p2 = 0;
+		if (_0024eQe() != p1)
 		{
 			return false;
 		}
-		int num = _0024sMc() / Config.P1;
-		_1 = num * Config.P4;
+		int num = _0024gNc() / Config.P1;
+		p2 = num * Config.P4;
 		return true;
 	}
 
-	protected override PropertiesId _0024ppe()
+	protected override PropertiesId _0024eQe()
 	{
 		return (PropertiesId)Config.P3;
 	}
 
-	private int _0024sMc()
+	private int _0024gNc()
 	{
 		int p = Config.P2;
 		ConfigDataTearlessGateItemGroupInfo configDataTearlessGateItemGroupInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemGroupInfo(p);
@@ -37,7 +37,7 @@ public class TearlessGateBufPropertiesByItemGroupUseCount : TearlessGateBufPrope
 		int num = 0;
 		foreach (int item in configDataTearlessGateItemGroupInfo.Items)
 		{
-			num += m_env._0024Hoe(TearlessGateStatType.UseItem, item);
+			num += m_env._0024Wpe(TearlessGateStatType.UseItem, item);
 		}
 		return num;
 	}

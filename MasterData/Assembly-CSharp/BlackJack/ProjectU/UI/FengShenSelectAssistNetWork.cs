@@ -6,9 +6,9 @@ public class FengShenSelectAssistNetWork : NetWorkTaskBase<FengShenSelectAssistN
 {
 	private int m_assistId;
 
-	public FengShenSelectAssistNetWork(int _1)
+	public FengShenSelectAssistNetWork(int p1)
 	{
-		m_assistId = _1;
+		m_assistId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -39,9 +39,9 @@ public class FengShenSelectAssistNetWork : NetWorkTaskBase<FengShenSelectAssistN
 		}
 	}
 
-	private void OnFengShenSelectAssistAck(int _1)
+	private void OnFengShenSelectAssistAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

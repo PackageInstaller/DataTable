@@ -30,10 +30,10 @@ public class PeakArenaAcquireWinsBonusNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendPeakArenaWeekFirstWinReq();
 	}
 
-	protected void OnPeakArenaAcquireWinsBonusAck(int _1, List<BagItem> _1)
+	protected void OnPeakArenaAcquireWinsBonusAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Reward = _1;
+		Result = p1;
+		Reward = p2;
 		OnTransactionComplete();
 	}
 }

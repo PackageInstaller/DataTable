@@ -21,24 +21,24 @@ public class AutoBattleNotRecommendMsgBoxUIController : UIControllerBase
 	[AutoBind("./Detail/TextGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_textUIState;
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUiState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUiState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SetTipsUI(BattleAutoPlayType _1)
+	public void SetTipsUI(BattleAutoPlayType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case BattleAutoPlayType.BattleAutoPlayType_TipsTrasureBox:
-			m_textUIState.SetToUIStateExtra("Hide", true);
+			m_textUIState.SetToUIStateExtra("Hide", p2: true);
 			break;
 		case BattleAutoPlayType.BattleAutoPlayType_TipsHradLevel:
-			m_textUIState.SetToUIStateExtra("Difficult", true);
+			m_textUIState.SetToUIStateExtra("Difficult", p2: true);
 			break;
 		case BattleAutoPlayType.BattleAutoPlayType_TipsSpecialLevel:
-			m_textUIState.SetToUIStateExtra("Special", true);
+			m_textUIState.SetToUIStateExtra("Special", p2: true);
 			break;
 		}
 	}

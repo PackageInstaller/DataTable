@@ -33,12 +33,12 @@ public class BattleActorOrderItemUIController : UIControllerBase
 		BattleActionOrderUICtrl = GameObjectUtility.AddControllerToGameObject<BattleActorItemUIController>(m_headGroup);
 	}
 
-	public void Initialize(int _1)
+	public void Initialize(int p1)
 	{
-		BattleActionOrderUICtrl.Initialize(_1);
+		BattleActionOrderUICtrl.Initialize(p1);
 		if (m_serialNumberText != null)
 		{
-			ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(_1 + 1);
+			ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(p1 + 1);
 			if (configDataNumberInfo != null)
 			{
 				m_serialNumberText.text = configDataNumberInfo.Complex;
@@ -46,20 +46,20 @@ public class BattleActorOrderItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_root.SetActiveSafely(BattleActionOrderUICtrl.UpdateView(_1));
+		m_root.SetActiveSafely(BattleActionOrderUICtrl.UpdateView(p1));
 		m_damageRateRoot.SetActiveSafely(BattleStaticVar.battleType == BattleType.BattleType_SixXuanXu);
 	}
 
-	public void SetDamageRate(float _1)
+	public void SetDamageRate(float p1)
 	{
-		m_damageRateText.SetTextSafely(_1.ToString("F1"));
+		m_damageRateText.SetTextSafely(p1.ToString("F1"));
 	}
 
 	public void Hide()
 	{
-		m_root.SetActiveSafely(_1: false);
+		m_root.SetActiveSafely(p2: false);
 		BattleActionOrderUICtrl.Hide();
 	}
 }

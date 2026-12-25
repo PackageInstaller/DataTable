@@ -7,9 +7,9 @@ internal class SBSectPlaqueStyleChangeNetWork : NetWorkTaskBase
 {
 	private int m_id;
 
-	public SBSectPlaqueStyleChangeNetWork(int _1)
+	public SBSectPlaqueStyleChangeNetWork(int p1)
 	{
-		m_id = _1;
+		m_id = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -40,9 +40,9 @@ internal class SBSectPlaqueStyleChangeNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

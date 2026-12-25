@@ -4,38 +4,38 @@ public class CInstanceCustomizedProperty<T> : CInstanceMember<T>
 {
 	private uint _0024rb;
 
-	public CInstanceCustomizedProperty(string _1, IInstanceMember _1, uint _1)
-		: base(_1, _1)
+	public CInstanceCustomizedProperty(string p1, IInstanceMember p2, uint p3)
+		: base(p1, p2)
 	{
-		_0024rb = _1;
+		_0024rb = p3;
 	}
 
-	public override T _0024Tyc(Agent _1)
+	public override T _0024Ozc(Agent p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Agent agent = Utils._0024eC(_1, _instance);
+			Agent agent = Utils._0024eC(p1, _instance);
 			if (_indexMember != null)
 			{
-				int num = ((CInstanceMember<int>)_indexMember)._0024Tyc(_1);
-				return agent.GetVariable<T>(_0024rb, num);
+				int p2 = ((CInstanceMember<int>)_indexMember)._0024Ozc(p1);
+				return agent.GetVariable<T>(_0024rb, p2);
 			}
 			return agent.GetVariable<T>(_0024rb);
 		}
 		return default;
 	}
 
-	public override void _0024oyc(Agent _1, T _1)
+	public override void _0024jzc(Agent p1, T p2)
 	{
-		Agent agent = Utils._0024eC(_1, _instance);
+		Agent agent = Utils._0024eC(p1, _instance);
 		if (_indexMember != null)
 		{
-			int num = ((CInstanceMember<int>)_indexMember)._0024Tyc(_1);
-			agent.SetVariable("", _0024rb, _1, num);
+			int p3 = ((CInstanceMember<int>)_indexMember)._0024Ozc(p1);
+			agent.SetVariable("", _0024rb, p2, p3);
 		}
 		else
 		{
-			agent.SetVariable("", _0024rb, _1);
+			agent.SetVariable("", _0024rb, p2);
 		}
 	}
 }

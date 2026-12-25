@@ -70,12 +70,12 @@ public class TeamSelectUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static TeamSelectUITask StartTask(UIIntent _1, UnchartedGroupInfo _1 = null, Action _1 = null)
+	public static TeamSelectUITask StartTask(UIIntent p1, UnchartedGroupInfo p2 = null, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TeamSelectUITask).Name);
-		uIIntentReturnable.SetParam("groupInfo", _1);
-		uIIntentReturnable.SetParam("actionOnOpenEnd", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is TeamSelectUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(TeamSelectUITask).Name);
+		uIIntentReturnable.SetParam("groupInfo", p2);
+		uIIntentReturnable.SetParam("actionOnOpenEnd", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is TeamSelectUITask result))
 		{
 			Debug.LogError("start TeamSelectUITask error! ");
 			return null;
@@ -83,28 +83,28 @@ public class TeamSelectUITask : UITask
 		return result;
 	}
 
-	public TeamSelectUITask(string _1)
-		: base(_1)
+	public TeamSelectUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_selectedGroupInfo = _1.GetClassParam<UnchartedGroupInfo>("groupInfo");
-		m_actionOnOpenEnd = _1.GetClassParam<Action>("actionOnOpenEnd");
+		m_selectedGroupInfo = p1.GetClassParam<UnchartedGroupInfo>("groupInfo");
+		m_actionOnOpenEnd = p1.GetClassParam<Action>("actionOnOpenEnd");
 	}
 
 	protected override void InitAllUIControllers()
@@ -149,7 +149,7 @@ public class TeamSelectUITask : UITask
 		{
 			projectUPlayerContext.EventOnPlayerAutoMatchTeamSuccessNtf += OnPlayerAutoMatchTeamSuccess;
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.TeamSelect_AutoMatchCanceled, OnAutoMatchCanceled);
+		Singleton<EventManager>.Instance._0024wob(EventID.TeamSelect_AutoMatchCanceled, OnAutoMatchCanceled);
 	}
 
 	private void UnregisterListener()
@@ -158,7 +158,7 @@ public class TeamSelectUITask : UITask
 		{
 			projectUPlayerContext.EventOnPlayerAutoMatchTeamSuccessNtf -= OnPlayerAutoMatchTeamSuccess;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.TeamSelect_AutoMatchCanceled, OnAutoMatchCanceled);
+		Singleton<EventManager>.Instance._0024Yob(EventID.TeamSelect_AutoMatchCanceled, OnAutoMatchCanceled);
 	}
 
 	protected override void UpdateView()
@@ -194,10 +194,10 @@ public class TeamSelectUITask : UITask
 		}
 	}
 
-	private void OnPlayerAutoMatchTeamSuccess(ISectionTeam _1)
+	private void OnPlayerAutoMatchTeamSuccess(ISectionTeam p1)
 	{
 		UnchartedUIUtility.CloseAutoMatchCancelMessageBox();
-		TeamReadyUITask.StartTask(m_currIntent, _1);
+		TeamReadyUITask.StartTask(m_currIntent, p1);
 	}
 
 	private void OnReturnBtnClicked()
@@ -217,7 +217,7 @@ public class TeamSelectUITask : UITask
 				{
 					CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 					{
-						ReturnPrevUITask((Action<bool>)delegate
+						ReturnPrevUITask((bool p1) =>
 						{
 							Pause();
 							CommonUITask.Instance.HideFadeOutLoadingFadeIn();
@@ -244,14 +244,14 @@ public class TeamSelectUITask : UITask
 		});
 	}
 
-	private void OnTeamJoinBtnClicked(TeamSelectTeamContext _1)
+	private void OnTeamJoinBtnClicked(TeamSelectTeamContext p1)
 	{
-		TeamJoinNetTask netTask = new TeamJoinNetTask(_1.id, _1.groupItemInfo.funcType, _1.groupItemInfo.id);
+		TeamJoinNetTask netTask = new TeamJoinNetTask(p1.id, p1.groupItemInfo.funcType, p1.groupItemInfo.id);
 		netTask.Start(() =>
 		{
 			if (netTask.Result == 0 || netTask.Result == 6002)
 			{
-				ISectionTeam sectionTeam = GameStaticVar.gamePlayer._0024jCD();
+				ISectionTeam sectionTeam = GameStaticVar.gamePlayer._0024lDD();
 				if (sectionTeam != null)
 				{
 					TeamReadyUITask.StartTask(m_currIntent, sectionTeam);
@@ -269,30 +269,30 @@ public class TeamSelectUITask : UITask
 		UpdateSelectedList();
 	}
 
-	private void OnAutoBtnClicked(TeamSelectAutoButtonUIController.EState _1, UnchartedGroupInfo _1, UnchartedGroupItemInfo _1)
+	private void OnAutoBtnClicked(TeamSelectAutoButtonUIController.EState p1, UnchartedGroupInfo p2, UnchartedGroupItemInfo p3)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case TeamSelectAutoButtonUIController.EState.Normal:
 		{
-			if (_1 == null || _1 == null)
+			if (p2 == null || p3 == null)
 			{
 				break;
 			}
 			m_mainCtrl.SetAutoBtnState(TeamSelectAutoButtonUIController.EState.Disable);
-			TeamAutoMatchNetTask netTask = new TeamAutoMatchNetTask(_1.funcType, _1.id);
+			TeamAutoMatchNetTask netTask = new TeamAutoMatchNetTask(p3.funcType, p3.id);
 			netTask.Start(() =>
 			{
 				if (netTask.Result == 0)
 				{
 					UnchartedUIUtility.isAutoMatching = true;
 					m_mainCtrl.SetAutoBtnState(TeamSelectAutoButtonUIController.EState.Cancel);
-					m_mainCtrl.SetSearchState(_1: true);
+					m_mainCtrl.SetSearchState(p1: true);
 				}
 				else
 				{
 					m_mainCtrl.SetAutoBtnState(TeamSelectAutoButtonUIController.EState.Normal);
-					m_mainCtrl.SetSearchState(_1: false);
+					m_mainCtrl.SetSearchState(p1: false);
 					CommonUtility.ShowErroCodesStringInfoAndSpecial(netTask.Result);
 				}
 			});
@@ -308,13 +308,13 @@ public class TeamSelectUITask : UITask
 	{
 		UnchartedUIUtility.isAutoMatching = false;
 		m_mainCtrl.SetAutoBtnState(TeamSelectAutoButtonUIController.EState.Normal);
-		m_mainCtrl.SetSearchState(_1: false);
+		m_mainCtrl.SetSearchState(p1: false);
 	}
 
-	private void OnSelectedItemChanged(UnchartedGroupInfo _1, UnchartedGroupItemInfo _1)
+	private void OnSelectedItemChanged(UnchartedGroupInfo p1, UnchartedGroupItemInfo p2)
 	{
-		m_selectedGroupInfo = _1;
-		m_selectedGroupItemInfo = _1;
+		m_selectedGroupInfo = p1;
+		m_selectedGroupItemInfo = p2;
 		UpdateSelectedList();
 	}
 
@@ -323,10 +323,10 @@ public class TeamSelectUITask : UITask
 		TeamCache cache = GetTeamCache(m_selectedGroupInfo, m_selectedGroupItemInfo);
 		if (cache.timeLeft < 0f)
 		{
-			int num = ((m_selectedGroupInfo != null) ? m_selectedGroupInfo.id : 0);
-			int num2 = ((m_selectedGroupItemInfo != null) ? m_selectedGroupItemInfo.id : 0);
-			GameFunctionType gameFunctionType = ((m_selectedGroupInfo != null) ? m_selectedGroupInfo.funcType : GameFunctionType.GameFunctionType_None);
-			TeamViewNetTask netTask = new TeamViewNetTask(gameFunctionType, num, num2);
+			int p = ((m_selectedGroupInfo != null) ? m_selectedGroupInfo.id : 0);
+			int p2 = ((m_selectedGroupItemInfo != null) ? m_selectedGroupItemInfo.id : 0);
+			GameFunctionType p3 = ((m_selectedGroupInfo != null) ? m_selectedGroupInfo.funcType : GameFunctionType.GameFunctionType_None);
+			TeamViewNetTask netTask = new TeamViewNetTask(p3, p, p2);
 			netTask.Start(() =>
 			{
 				cache.teamList.Clear();
@@ -343,35 +343,35 @@ public class TeamSelectUITask : UITask
 		}
 	}
 
-	private TeamCache GetTeamCache(UnchartedGroupInfo _1, UnchartedGroupItemInfo _1)
+	private TeamCache GetTeamCache(UnchartedGroupInfo p1, UnchartedGroupItemInfo p2)
 	{
 		foreach (TeamCache teamCache2 in m_teamCacheList)
 		{
-			if (teamCache2.groupInfo == _1 && teamCache2.groupItemInfo == _1)
+			if (teamCache2.groupInfo == p1 && teamCache2.groupItemInfo == p2)
 			{
 				return teamCache2;
 			}
 		}
 		TeamCache teamCache = new TeamCache();
-		teamCache.groupInfo = _1;
-		teamCache.groupItemInfo = _1;
+		teamCache.groupInfo = p1;
+		teamCache.groupItemInfo = p2;
 		teamCache.timeLeft = -1f;
 		m_teamCacheList.Add(teamCache);
 		return teamCache;
 	}
 
-	private void OnModifyEnd(TeamModifyContext _1)
+	private void OnModifyEnd(TeamModifyContext p1)
 	{
 		TeamSetting teamSetting = new TeamSetting();
-		teamSetting.JoinMinLevel = _1.minLevel;
-		teamSetting.JoinMaxLevel = _1.maxLevel;
-		teamSetting.Authority = _1.teamAuthority;
-		TeamCreateNetTask netTask = new TeamCreateNetTask(_1.groupInfo.funcType, _1.groupItemInfo.id, teamSetting);
+		teamSetting.JoinMinLevel = p1.minLevel;
+		teamSetting.JoinMaxLevel = p1.maxLevel;
+		teamSetting.Authority = p1.teamAuthority;
+		TeamCreateNetTask netTask = new TeamCreateNetTask(p1.groupInfo.funcType, p1.groupItemInfo.id, teamSetting);
 		netTask.Start(() =>
 		{
 			if (netTask.Result == 0 || netTask.Result == 6002)
 			{
-				ISectionTeam sectionTeam = GameStaticVar.gamePlayer._0024jCD();
+				ISectionTeam sectionTeam = GameStaticVar.gamePlayer._0024lDD();
 				if (sectionTeam != null)
 				{
 					TeamReadyUITask.StartTask(m_currIntent, sectionTeam);
@@ -384,12 +384,12 @@ public class TeamSelectUITask : UITask
 		});
 	}
 
-	private void CollectTeamList(List<ISectionTeam> _1)
+	private void CollectTeamList(List<ISectionTeam> p1)
 	{
 		m_contextList.Clear();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			ISectionTeam sectionTeam = _1.get_Item(i);
+			ISectionTeam sectionTeam = p1.get_Item(i);
 			UnchartedGroupItemInfo groupItem = Singleton<UnchartedManager>.Instance.GetGroupItem(sectionTeam.FunctionType, sectionTeam.SectionId);
 			if (groupItem != null)
 			{
@@ -405,7 +405,7 @@ public class TeamSelectUITask : UITask
 				{
 					item.players[j].isEmpty = true;
 				}
-				IEnumerator<ISectionTeamMember> enumerator = sectionTeam._0024Bid().GetEnumerator();
+				IEnumerator<ISectionTeamMember> enumerator = sectionTeam._0024Djd().GetEnumerator();
 				while (enumerator.MoveNext())
 				{
 					ISectionTeamMember current = enumerator.Current;

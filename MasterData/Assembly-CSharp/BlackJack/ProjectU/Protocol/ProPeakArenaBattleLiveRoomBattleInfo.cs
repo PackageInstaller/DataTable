@@ -122,16 +122,16 @@ public sealed class ProPeakArenaBattleLiveRoomBattleInfo : IMessage<ProPeakArena
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaBattleLiveRoomBattleInfo(ProPeakArenaBattleLiveRoomBattleInfo _1)
+	public ProPeakArenaBattleLiveRoomBattleInfo(ProPeakArenaBattleLiveRoomBattleInfo p1)
 		: this()
 	{
-		GameSessionId_ = _1.GameSessionId_;
-		BattleInitInfo_ = ((_1.BattleInitInfo_ != null) ? _1.BattleInitInfo_.Clone() : null);
-		BattleCommands_ = _1.BattleCommands_.Clone();
-		WinPlayerUserId_ = _1.WinPlayerUserId_;
-		FirstHandUserId_ = _1.FirstHandUserId_;
-		BORoundStartTime_ = _1.BORoundStartTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GameSessionId_ = p1.GameSessionId_;
+		BattleInitInfo_ = ((p1.BattleInitInfo_ != null) ? p1.BattleInitInfo_.Clone() : null);
+		BattleCommands_ = p1.BattleCommands_.Clone();
+		WinPlayerUserId_ = p1.WinPlayerUserId_;
+		FirstHandUserId_ = p1.FirstHandUserId_;
+		BORoundStartTime_ = p1.BORoundStartTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ProPeakArenaBattleLiveRoomBattleInfo : IMessage<ProPeakArena
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaBattleLiveRoomBattleInfo);
+		return Equals(p1 as ProPeakArenaBattleLiveRoomBattleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaBattleLiveRoomBattleInfo _1)
+	public bool Equals(ProPeakArenaBattleLiveRoomBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GameSessionId != _1.GameSessionId)
+		if (GameSessionId != p1.GameSessionId)
 		{
 			return false;
 		}
-		if (!object.Equals(BattleInitInfo, _1.BattleInitInfo))
+		if (!object.Equals(BattleInitInfo, p1.BattleInitInfo))
 		{
 			return false;
 		}
-		if (!BattleCommands_.Equals(_1.BattleCommands_))
+		if (!BattleCommands_.Equals(p1.BattleCommands_))
 		{
 			return false;
 		}
-		if (WinPlayerUserId != _1.WinPlayerUserId)
+		if (WinPlayerUserId != p1.WinPlayerUserId)
 		{
 			return false;
 		}
-		if (FirstHandUserId != _1.FirstHandUserId)
+		if (FirstHandUserId != p1.FirstHandUserId)
 		{
 			return false;
 		}
-		if (BORoundStartTime != _1.BORoundStartTime)
+		if (BORoundStartTime != p1.BORoundStartTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ProPeakArenaBattleLiveRoomBattleInfo : IMessage<ProPeakArena
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GameSessionId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(GameSessionId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(GameSessionId);
 		}
 		if (BattleInitInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(BattleInitInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(BattleInitInfo);
 		}
-		BattleCommands_.WriteTo(_1, _repeated_BattleCommands_codec);
+		BattleCommands_.WriteTo(p1, _repeated_BattleCommands_codec);
 		if (WinPlayerUserId.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(WinPlayerUserId);
+			p1.WriteRawTag(34);
+			p1.WriteString(WinPlayerUserId);
 		}
 		if (FirstHandUserId.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(FirstHandUserId);
+			p1.WriteRawTag(42);
+			p1.WriteString(FirstHandUserId);
 		}
 		if (BORoundStartTime != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(BORoundStartTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(BORoundStartTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,72 +290,72 @@ public sealed class ProPeakArenaBattleLiveRoomBattleInfo : IMessage<ProPeakArena
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaBattleLiveRoomBattleInfo _1)
+	public void MergeFrom(ProPeakArenaBattleLiveRoomBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.GameSessionId != 0L)
+		if (p1.GameSessionId != 0L)
 		{
-			GameSessionId = _1.GameSessionId;
+			GameSessionId = p1.GameSessionId;
 		}
-		if (_1.BattleInitInfo_ != null)
+		if (p1.BattleInitInfo_ != null)
 		{
 			if (BattleInitInfo_ == null)
 			{
 				BattleInitInfo_ = new ProGameSessionInitInfo();
 			}
-			BattleInitInfo.MergeFrom(_1.BattleInitInfo);
+			BattleInitInfo.MergeFrom(p1.BattleInitInfo);
 		}
-		BattleCommands_.Add(_1.BattleCommands_);
-		if (_1.WinPlayerUserId.Length != 0)
+		BattleCommands_.Add(p1.BattleCommands_);
+		if (p1.WinPlayerUserId.Length != 0)
 		{
-			WinPlayerUserId = _1.WinPlayerUserId;
+			WinPlayerUserId = p1.WinPlayerUserId;
 		}
-		if (_1.FirstHandUserId.Length != 0)
+		if (p1.FirstHandUserId.Length != 0)
 		{
-			FirstHandUserId = _1.FirstHandUserId;
+			FirstHandUserId = p1.FirstHandUserId;
 		}
-		if (_1.BORoundStartTime != 0L)
+		if (p1.BORoundStartTime != 0L)
 		{
-			BORoundStartTime = _1.BORoundStartTime;
+			BORoundStartTime = p1.BORoundStartTime;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GameSessionId = _1.ReadUInt64();
+				GameSessionId = p1.ReadUInt64();
 				break;
 			case 18u:
 				if (BattleInitInfo_ == null)
 				{
 					BattleInitInfo_ = new ProGameSessionInitInfo();
 				}
-				_1.ReadMessage(BattleInitInfo_);
+				p1.ReadMessage(BattleInitInfo_);
 				break;
 			case 26u:
-				BattleCommands_.AddEntriesFrom(_1, _repeated_BattleCommands_codec);
+				BattleCommands_.AddEntriesFrom(p1, _repeated_BattleCommands_codec);
 				break;
 			case 34u:
-				WinPlayerUserId = _1.ReadString();
+				WinPlayerUserId = p1.ReadString();
 				break;
 			case 42u:
-				FirstHandUserId = _1.ReadString();
+				FirstHandUserId = p1.ReadString();
 				break;
 			case 48u:
-				BORoundStartTime = _1.ReadInt64();
+				BORoundStartTime = p1.ReadInt64();
 				break;
 			}
 		}

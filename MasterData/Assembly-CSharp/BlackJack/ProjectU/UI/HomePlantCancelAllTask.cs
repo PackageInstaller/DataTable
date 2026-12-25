@@ -35,11 +35,11 @@ public sealed class HomePlantCancelAllTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendHomeAutoAllMutexPlantCancelReq();
 	}
 
-	private void OnHomeTravelCancelAllAck(int _1, Dictionary<int, List<BagItem>> _1, List<BagItem> _1)
+	private void OnHomeTravelCancelAllAck(int p1, Dictionary<int, List<BagItem>> p2, List<BagItem> p3)
 	{
-		Result = _1;
-		m_rewardItems = _1;
-		m_items = _1;
+		Result = p1;
+		m_rewardItems = p2;
+		m_items = p3;
 		OnTransactionComplete();
 	}
 }

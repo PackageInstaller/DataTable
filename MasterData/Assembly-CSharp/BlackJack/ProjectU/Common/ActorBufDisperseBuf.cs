@@ -5,12 +5,12 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufDisperseBuf : ActorBufDisperseBuf4Targets
 {
-	protected ActorBufDisperseBuf(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufDisperseBuf(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		if (_0024Do() == 0)
 		{
@@ -22,24 +22,24 @@ public abstract class ActorBufDisperseBuf : ActorBufDisperseBuf4Targets
 		}
 	}
 
-	protected override void _0024klC(IEnumerable<BattleActorBase> _1, IEnumerable<BufCategory> _1, int _1, bool _1, BattleActorChar _1)
+	protected override void _0024HmC(IEnumerable<BattleActorBase> p1, IEnumerable<BufCategory> p2, int p3, bool p4, BattleActorChar p5)
 	{
-		foreach (BattleActorBase item in _1)
+		foreach (BattleActorBase item in p1)
 		{
-			if (!item._0024MFC() || !IsBreakWhenOwnerIsDead)
+			if (!item._0024iGC() || !IsBreakWhenOwnerIsDead)
 			{
-				int num = ActorBufTriggerHelper._0024zu(item, _1, _1, _1, _1, _1: false, IsBreakWhenOwnerIsDead);
-				_0024do(item, num);
+				int p6 = ActorBufTriggerHelper._0024AU(item, p2, p3, p4, p5, p6: false, IsBreakWhenOwnerIsDead);
+				_0024do(item, p6);
 			}
 		}
 	}
 
-	protected void _0024do(BattleActorBase _1, int _1)
+	protected void _0024do(BattleActorBase p1, int p2)
 	{
-		int num = _0024llC();
-		if (_1 >= num && _0024fo() != 0)
+		int num = _0024ImC();
+		if (p2 >= num && _0024fo() != 0)
 		{
-			_1._0024EGC(_0024fo(), _0024Fo(), -1, BufSrcType.BuffApply, _0024al(), null, null, null, _1: false, null, _1: true, IsBreakWhenOwnerIsDead);
+			p1._0024AHC(_0024fo(), _0024Fo(), -1, BufSrcType.BuffApply, _0024al(), null, null, null, p9: false, null, p11: true, IsBreakWhenOwnerIsDead);
 		}
 	}
 
@@ -58,12 +58,12 @@ public abstract class ActorBufDisperseBuf : ActorBufDisperseBuf4Targets
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024KlC()
+	protected override int _0024imC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024llC()
+	protected override int _0024ImC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}

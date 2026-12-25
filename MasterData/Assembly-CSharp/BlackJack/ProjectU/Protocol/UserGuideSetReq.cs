@@ -37,11 +37,11 @@ public sealed class UserGuideSetReq : IMessage<UserGuideSetReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public UserGuideSetReq(UserGuideSetReq _1)
+	public UserGuideSetReq(UserGuideSetReq p1)
 		: this()
 	{
-		CompleteStepIds_ = _1.CompleteStepIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CompleteStepIds_ = p1.CompleteStepIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class UserGuideSetReq : IMessage<UserGuideSetReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as UserGuideSetReq);
+		return Equals(p1 as UserGuideSetReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(UserGuideSetReq _1)
+	public bool Equals(UserGuideSetReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!CompleteStepIds_.Equals(_1.CompleteStepIds_))
+		if (!CompleteStepIds_.Equals(p1.CompleteStepIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class UserGuideSetReq : IMessage<UserGuideSetReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		CompleteStepIds_.WriteTo(_1, _repeated_CompleteStepIds_codec);
+		CompleteStepIds_.WriteTo(p1, _repeated_CompleteStepIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class UserGuideSetReq : IMessage<UserGuideSetReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(UserGuideSetReq _1)
+	public void MergeFrom(UserGuideSetReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			CompleteStepIds_.Add(_1.CompleteStepIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CompleteStepIds_.Add(p1.CompleteStepIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8 && num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				CompleteStepIds_.AddEntriesFrom(_1, _repeated_CompleteStepIds_codec);
+				CompleteStepIds_.AddEntriesFrom(p1, _repeated_CompleteStepIds_codec);
 			}
 		}
 	}

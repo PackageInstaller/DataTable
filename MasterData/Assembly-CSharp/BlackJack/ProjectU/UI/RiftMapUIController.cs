@@ -191,38 +191,38 @@ public sealed class RiftMapUIController : UIControllerBase
 
 	public event Action<List<BagItem>> EventOnShowStarReward;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataRiftChapterInfo _1, RiftChapterBehavieInfo _1, ConfigDataRiftSectionInfo _1 = null)
+	public void UpdateView(ConfigDataRiftChapterInfo p1, RiftChapterBehavieInfo p2, ConfigDataRiftSectionInfo p3 = null)
 	{
 		m_curLevelItemCtrl = null;
-		m_chapterInfo = _1;
-		m_behavieInfo = _1;
+		m_chapterInfo = p1;
+		m_behavieInfo = p2;
 		UpdateTitle();
-		UpdateRollScroll(_1);
+		UpdateRollScroll(p3);
 		UpdateEnterLevel();
 		UpdateReward();
 		UpdateMapChapterCtrl();
 	}
 
-	public void UpdateAftListUpdate(ConfigDataRiftChapterInfo _1, RiftChapterBehavieInfo _1, ConfigDataRiftSectionInfo _1 = null)
+	public void UpdateAftListUpdate(ConfigDataRiftChapterInfo p1, RiftChapterBehavieInfo p2, ConfigDataRiftSectionInfo p3 = null)
 	{
-		m_chapterInfo = _1;
-		m_behavieInfo = _1;
+		m_chapterInfo = p1;
+		m_behavieInfo = p2;
 		UpdateTitle();
 		UpdateReward();
-		UpdateRollScroll(_1);
+		UpdateRollScroll(p3);
 		UpdateEnterLevel();
 	}
 
-	public void SetRiftMapInfo(ConfigDataRiftChapterInfo _1, RiftChapterBehavieInfo _1)
+	public void SetRiftMapInfo(ConfigDataRiftChapterInfo p1, RiftChapterBehavieInfo p2)
 	{
-		m_chapterInfo = _1;
-		m_behavieInfo = _1;
+		m_chapterInfo = p1;
+		m_behavieInfo = p2;
 		ShowGroupState();
 	}
 
@@ -233,8 +233,8 @@ public sealed class RiftMapUIController : UIControllerBase
 			Dictionary<int, string> dictionary = m_toggleStates.get_Item((int)m_chapterInfo.Hard);
 			if (dictionary.ContainsKey((int)m_chapterInfo.Hard))
 			{
-				string text = dictionary.get_Item((int)m_chapterInfo.Hard);
-				m_toggleGroupUIState.SetToUIStateExtra(text);
+				string p = dictionary.get_Item((int)m_chapterInfo.Hard);
+				m_toggleGroupUIState.SetToUIStateExtra(p);
 			}
 		}
 	}
@@ -276,7 +276,7 @@ public sealed class RiftMapUIController : UIControllerBase
 		m_yongBingButtonCtrl = GameObjectUtility.AddControllerToGameObject<RiftYongBingButtonUIController>(m_yongBingButton);
 	}
 
-	private void UpdateRollScroll(ConfigDataRiftSectionInfo _1 = null)
+	private void UpdateRollScroll(ConfigDataRiftSectionInfo p1 = null)
 	{
 		ClearLevelList();
 		List<RiftMapItemBaseController> list = null;
@@ -306,18 +306,18 @@ public sealed class RiftMapUIController : UIControllerBase
 			}
 			else
 			{
-				GameObject gameObject;
+				GameObject p2;
 				if (configDataRiftSectionInfo.ChapterInfo.Hard != RiftChapterDifficult.RiftChapterDifficult_Normal)
 				{
-					gameObject = ((configDataRiftSectionInfo.ChapterInfo.Hard == RiftChapterDifficult.RiftChapterDifficult_Hard) ? m_hardScrollItem : m_difficultScrollItem);
+					p2 = ((configDataRiftSectionInfo.ChapterInfo.Hard == RiftChapterDifficult.RiftChapterDifficult_Hard) ? m_hardScrollItem : m_difficultScrollItem);
 				}
 				else
 				{
-					gameObject = m_scrollItem;
+					p2 = m_scrollItem;
 				}
-				GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(gameObject);
-				gameObject2.transform.SetParent(m_rollScrollView.transform, worldPositionStays: false);
-				riftMapItemBaseController = GameObjectUtility.AddControllerToGameObject<RiftMapItemController>(gameObject2);
+				GameObject gameObject = GameObjectInstanteUtil.Instantiate(p2);
+				gameObject.transform.SetParent(m_rollScrollView.transform, worldPositionStays: false);
+				riftMapItemBaseController = GameObjectUtility.AddControllerToGameObject<RiftMapItemController>(gameObject);
 				riftMapItemBaseController.EventOnItemClick += LevelItemClick;
 				riftMapItemBaseController.EventOnItemSelect += LevelItemSelect;
 				list.Add(riftMapItemBaseController);
@@ -334,9 +334,9 @@ public sealed class RiftMapUIController : UIControllerBase
 		for (int j = 0; j < m_showBehavieInfos.Count; j++)
 		{
 			RiftSectionBehavieInfo riftSectionBehavieInfo2 = m_showBehavieInfos.get_Item(j);
-			if (_1 != null && _1.ChapterInfo.ID == m_behavieInfo.m_id)
+			if (p1 != null && p1.ChapterInfo.ID == m_behavieInfo.m_id)
 			{
-				if (riftSectionBehavieInfo2.m_sectionId == _1.ID)
+				if (riftSectionBehavieInfo2.m_sectionId == p1.ID)
 				{
 					m_curLevelItemCtrl = list.get_Item(j);
 					num = j;
@@ -353,33 +353,33 @@ public sealed class RiftMapUIController : UIControllerBase
 		m_rollScrollView.Initlize(num);
 	}
 
-	private void GetShowSectionInfo(List<RiftSectionBehavieInfo> _1, ref List<RiftSectionBehavieInfo> _1)
+	private void GetShowSectionInfo(List<RiftSectionBehavieInfo> p1, ref List<RiftSectionBehavieInfo> p2)
 	{
-		_1.Clear();
-		foreach (RiftSectionBehavieInfo item in _1)
+		p2.Clear();
+		foreach (RiftSectionBehavieInfo item in p1)
 		{
 			ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(item.m_sectionId);
 			if (configDataRiftSectionInfo.SectionBehavieType == RiftSectionBehavieType.RiftSectionBehavieType_Hide)
 			{
 				if (item.m_isUnlock)
 				{
-					_1.Add(item);
+					p2.Add(item);
 				}
 			}
 			else if (configDataRiftSectionInfo.SectionContentType == RiftSectionContentType.RiftSectionContentType_Battle)
 			{
 				if (configDataRiftSectionInfo.SectionBehavieType == RiftSectionBehavieType.RiftSectionBehavieType_Event)
 				{
-					_1.Add(item);
+					p2.Add(item);
 				}
 				else
 				{
-					_1.Add(item);
+					p2.Add(item);
 				}
 			}
 			else
 			{
-				_1.Add(item);
+				p2.Add(item);
 			}
 		}
 	}
@@ -399,42 +399,42 @@ public sealed class RiftMapUIController : UIControllerBase
 		m_curLevelItemCtrl = null;
 	}
 
-	public int SortSectionInfose(RiftSectionBehavieInfo _1, RiftSectionBehavieInfo _1)
+	public int SortSectionInfose(RiftSectionBehavieInfo p1, RiftSectionBehavieInfo p2)
 	{
-		ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1.m_sectionId);
-		ConfigDataRiftSectionInfo configDataRiftSectionInfo2 = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1.m_sectionId);
+		ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(p1.m_sectionId);
+		ConfigDataRiftSectionInfo configDataRiftSectionInfo2 = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(p2.m_sectionId);
 		if (configDataRiftSectionInfo.SortId != configDataRiftSectionInfo2.SortId)
 		{
 			return configDataRiftSectionInfo.SortId - configDataRiftSectionInfo2.SortId;
 		}
-		if (_1.m_isUnlock && !_1.m_isUnlock)
+		if (p1.m_isUnlock && !p2.m_isUnlock)
 		{
 			return -1;
 		}
-		if (!_1.m_isUnlock && _1.m_isUnlock)
+		if (!p1.m_isUnlock && p2.m_isUnlock)
 		{
 			return 1;
 		}
-		return _1.m_sectionId - _1.m_sectionId;
+		return p1.m_sectionId - p2.m_sectionId;
 	}
 
-	private void LevelItemClick(RiftMapItemBaseController _1)
+	private void LevelItemClick(RiftMapItemBaseController p1)
 	{
-		if (null == _1)
+		if (null == p1)
 		{
 			return;
 		}
-		int _2 = 0;
-		bool sectionUnLock = _1.SectionUnLock;
-		bool flag = !sectionUnLock && _1.SectionBehavieInfo != null && m_playerContext != null && !m_playerContext.GamePlayer._0024pWD(_1.SectionBehavieInfo.m_sectionId, out _2) && _2 != 3311;
-		if (((_1 == m_curLevelItemCtrl) & sectionUnLock) && EventOnEnterCb != null)
+		int p2 = 0;
+		bool sectionUnLock = p1.SectionUnLock;
+		bool flag = !sectionUnLock && p1.SectionBehavieInfo != null && m_playerContext != null && !m_playerContext.GamePlayer._0024rXD(p1.SectionBehavieInfo.m_sectionId, out p2) && p2 != 3311;
+		if (((p1 == m_curLevelItemCtrl) & sectionUnLock) && EventOnEnterCb != null)
 		{
 			EventOnEnterCb(m_curLevelItemCtrl.SectionBehavieInfo.m_sectionId, m_curLevelItemCtrl.ConfSectionInfo.SectionContentType);
 		}
 		else if (!flag && sectionUnLock)
 		{
-			m_rollScrollView.SetTargetItemIndex(_1);
-			m_curLevelItemCtrl = _1;
+			m_rollScrollView.SetTargetItemIndex(p1);
+			m_curLevelItemCtrl = p1;
 			UpdateEnterLevel();
 			if (m_curLevelItemCtrl != null && m_curLevelItemCtrl.SectionUnLock)
 			{
@@ -443,14 +443,14 @@ public sealed class RiftMapUIController : UIControllerBase
 		}
 	}
 
-	private void LevelItemSelect(RiftMapItemBaseController _1)
+	private void LevelItemSelect(RiftMapItemBaseController p1)
 	{
-		SetCurLevelItem(_1);
+		SetCurLevelItem(p1);
 	}
 
-	private void SetCurLevelItem(RiftMapItemBaseController _1)
+	private void SetCurLevelItem(RiftMapItemBaseController p1)
 	{
-		m_curLevelItemCtrl = _1;
+		m_curLevelItemCtrl = p1;
 		UpdateEnterLevel();
 		if (m_curLevelItemCtrl != null && m_mapChapterCtrl != null)
 		{
@@ -460,7 +460,7 @@ public sealed class RiftMapUIController : UIControllerBase
 
 	public void UpdateReward()
 	{
-		int num = m_playerContext.GamePlayer._0024QWD(m_chapterInfo.ID);
+		int num = m_playerContext.GamePlayer._0024SXD(m_chapterInfo.ID);
 		RepeatedField<int> rewardNeedStarCounts = m_chapterInfo.RewardNeedStarCounts;
 		RepeatedField<int> rewards = m_chapterInfo.Rewards;
 		if (rewardNeedStarCounts.Count < 3 || rewards.Count < 3)
@@ -475,14 +475,14 @@ public sealed class RiftMapUIController : UIControllerBase
 		SetSingRewardBtn(m_chestButton3, m_chestText3, GetRewardBtnStateName(2), rewardNeedStarCounts.get_Item(2));
 	}
 
-	private string GetRewardBtnStateName(int _1)
+	private string GetRewardBtnStateName(int p1)
 	{
-		int _2 = 0;
-		if (m_playerContext.GamePlayer._0024NWD(m_chapterInfo.ID, _1, out _2))
+		int p2 = 0;
+		if (m_playerContext.GamePlayer._0024PXD(m_chapterInfo.ID, p1, out p2))
 		{
 			return "CanOpen";
 		}
-		if (_2 == 3305)
+		if (p2 == 3305)
 		{
 			return "Open";
 		}
@@ -491,7 +491,7 @@ public sealed class RiftMapUIController : UIControllerBase
 
 	private void SetRewardProgress()
 	{
-		int num = m_playerContext.GamePlayer._0024QWD(m_chapterInfo.ID);
+		int num = m_playerContext.GamePlayer._0024SXD(m_chapterInfo.ID);
 		RepeatedField<int> rewardNeedStarCounts = m_chapterInfo.RewardNeedStarCounts;
 		int num2 = rewardNeedStarCounts.get_Item(2);
 		if (num < rewardNeedStarCounts.get_Item(0))
@@ -508,22 +508,22 @@ public sealed class RiftMapUIController : UIControllerBase
 		}
 	}
 
-	private void SetSingRewardBtn(Button _1, Text _1, string _1, int _1)
+	private void SetSingRewardBtn(Button p1, Text p2, string p3, int p4)
 	{
-		_1.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1);
-		_1.text = _1.ToString();
+		p1.GetComponent<CommonUIStateController>().SetToUIStateExtra(p3);
+		p2.text = p4.ToString();
 	}
 
-	public void UpdateYongBingButton(int _1)
+	public void UpdateYongBingButton(int p1)
 	{
-		m_yongBingButtonCtrl.UpdateItemByChapterId(_1, new Vector2(0.3f, -1.3f));
+		m_yongBingButtonCtrl.UpdateItemByChapterId(p1, new Vector2(0.3f, -1.3f));
 	}
 
 	public void UpdateTitle()
 	{
 		ShowGroupState();
-		ChapterCountText.text = ConfigDataUtils._0024MGb(m_chapterInfo.ChapterIndexStrKey);
-		ChapterNameText.text = ConfigDataUtils._0024MGb(m_chapterInfo.NameStrKey);
+		ChapterCountText.text = ConfigDataUtils._0024Shb(m_chapterInfo.ChapterIndexStrKey);
+		ChapterNameText.text = ConfigDataUtils._0024Shb(m_chapterInfo.NameStrKey);
 		Dictionary<int, ConfigDataRiftBookInfo> allConfigDataRiftBookInfo = ConfigDataLoader.Instance.GetAllConfigDataRiftBookInfo();
 		ConfigDataRiftBookInfo configDataRiftBookInfo = null;
 		foreach (KeyValuePair<int, ConfigDataRiftBookInfo> item in allConfigDataRiftBookInfo)
@@ -541,7 +541,7 @@ public sealed class RiftMapUIController : UIControllerBase
 	{
 		if (m_curLevelItemCtrl != null)
 		{
-			m_curLevelName.text = ConfigDataUtils._0024MGb(m_curLevelItemCtrl.ConfSectionInfo.NameStrKey);
+			m_curLevelName.text = ConfigDataUtils._0024Shb(m_curLevelItemCtrl.ConfSectionInfo.NameStrKey);
 		}
 	}
 
@@ -554,8 +554,8 @@ public sealed class RiftMapUIController : UIControllerBase
 		}
 		if (m_mapChapterCtrl == null && !string.IsNullOrEmpty(m_chapterInfo.ChapterMapPrefabName))
 		{
-			GameObject gameObject = AssetUtility.GetAsset(m_chapterInfo.ChapterMapPrefabName) as GameObject;
-			m_curMapObj = GameObjectInstanteUtil.Instantiate(gameObject);
+			GameObject p = AssetUtility.GetAsset(m_chapterInfo.ChapterMapPrefabName) as GameObject;
+			m_curMapObj = GameObjectInstanteUtil.Instantiate(p);
 			m_curMapObj.transform.SetParent(m_mapGroup.transform, worldPositionStays: false);
 		}
 		if (m_curMapObj == null)
@@ -590,50 +590,50 @@ public sealed class RiftMapUIController : UIControllerBase
 		}
 		if (m_guizhenMultiDropViewCtrl != null)
 		{
-			m_guizhenMultiDropViewCtrl.SetActive(_1: false);
+			m_guizhenMultiDropViewCtrl.SetActive(p1: false);
 		}
 	}
 
-	private void OnSRewardCb(UIControllerBase _1)
+	private void OnSRewardCb(UIControllerBase p1)
 	{
 		OnReceiveGradeReward(2);
 	}
 
-	private void OnARewardCb(UIControllerBase _1)
+	private void OnARewardCb(UIControllerBase p1)
 	{
 		OnReceiveGradeReward(1);
 	}
 
-	private void OnBRewardCb(UIControllerBase _1)
+	private void OnBRewardCb(UIControllerBase p1)
 	{
 		OnReceiveGradeReward(0);
 	}
 
-	private void OnReceiveGradeReward(int _1)
+	private void OnReceiveGradeReward(int p1)
 	{
-		int num = m_playerContext.GamePlayer._0024QWD(m_chapterInfo.ID);
+		int num = m_playerContext.GamePlayer._0024SXD(m_chapterInfo.ID);
 		RepeatedField<int> rewardNeedStarCounts = m_chapterInfo.RewardNeedStarCounts;
 		RepeatedField<int> rewards = m_chapterInfo.Rewards;
-		if (_1 >= rewardNeedStarCounts.Count)
+		if (p1 >= rewardNeedStarCounts.Count)
 		{
 			Debug.LogError("in OnReceiveGradeReward, reward error！");
 			return;
 		}
-		int num2 = rewardNeedStarCounts.get_Item(_1);
+		int num2 = rewardNeedStarCounts.get_Item(p1);
 		if (num >= num2)
 		{
 			if (EventOnGetGradeReward != null)
 			{
-				EventOnGetGradeReward(m_chapterInfo.ID, _1);
+				EventOnGetGradeReward(m_chapterInfo.ID, p1);
 			}
 			return;
 		}
-		int num3 = rewards.get_Item(_1);
-		List<BagItem> _2 = new List<BagItem>();
-		CommonLogicUtil.ConvertDropIdToBagItemBase(num3, out _2);
+		int p2 = rewards.get_Item(p1);
+		List<BagItem> p3 = new List<BagItem>();
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p2, out p3);
 		if (EventOnShowStarReward != null)
 		{
-			EventOnShowStarReward(_2);
+			EventOnShowStarReward(p3);
 		}
 	}
 
@@ -652,44 +652,44 @@ public sealed class RiftMapUIController : UIControllerBase
 		OnChangeBtnCb(RiftChapterDifficult.RiftChapterDifficult_Difficult);
 	}
 
-	private void OnChangeBtnCb(RiftChapterDifficult _1)
+	private void OnChangeBtnCb(RiftChapterDifficult p1)
 	{
-		if (m_chapterInfo != null && m_chapterInfo.Hard == _1)
+		if (m_chapterInfo != null && m_chapterInfo.Hard == p1)
 		{
 			return;
 		}
-		int _2 = 0;
-		ConfigDataRiftChapterInfo riftChapterInfo = RiftUtils.GetRiftChapterInfo(_1, m_chapterInfo);
-		int num = riftChapterInfo?.ID ?? 0;
-		bool flag = m_playerContext.GamePlayer._0024PWD(num, out _2);
+		int p2 = 0;
+		ConfigDataRiftChapterInfo riftChapterInfo = RiftUtils.GetRiftChapterInfo(p1, m_chapterInfo);
+		int p3 = riftChapterInfo?.ID ?? 0;
+		bool flag = m_playerContext.GamePlayer._0024RXD(p3, out p2);
 		Dictionary<int, string> dictionary = (m_toggleStates.ContainsKey((int)m_chapterInfo.Hard) ? m_toggleStates.get_Item((int)m_chapterInfo.Hard) : null);
 		if (!flag)
 		{
 			List<UnLockHintInfo> unlockList = ConditionDescribe.GetUnlockList(riftChapterInfo?.UnlockConditions);
-			string text = ConfigDataUtils._0024NGb(_2);
-			if (_2 == 3101)
+			string p4 = ConfigDataUtils._0024Thb(p2);
+			if (p2 == 3101)
 			{
-				text = _1 switch
+				p4 = p1 switch
 				{
-					RiftChapterDifficult.RiftChapterDifficult_Hard => ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftHardChapterNotOpenHint), 
-					RiftChapterDifficult.RiftChapterDifficult_Difficult => ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftDifficultChapterNotOpenHint), 
-					_ => ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftNormalChapterNotOpenHint), 
+					RiftChapterDifficult.RiftChapterDifficult_Hard => ConfigDataUtils._0024thb(StringTableId.StringTableId_RiftHardChapterNotOpenHint), 
+					RiftChapterDifficult.RiftChapterDifficult_Difficult => ConfigDataUtils._0024thb(StringTableId.StringTableId_RiftDifficultChapterNotOpenHint), 
+					_ => ConfigDataUtils._0024thb(StringTableId.StringTableId_RiftNormalChapterNotOpenHint), 
 				};
 			}
-			int key = (int)(m_chapterInfo.Hard + (int)_1 * 10);
-			string text2 = ((dictionary != null && dictionary.ContainsKey(key)) ? dictionary.get_Item(key) : string.Empty);
+			int key = (int)(m_chapterInfo.Hard + (int)p1 * 10);
+			string text = ((dictionary != null && dictionary.ContainsKey(key)) ? dictionary.get_Item(key) : string.Empty);
 			for (int i = 0; i < unlockList.Count; i++)
 			{
 				if (!unlockList.get_Item(i).isUnlock)
 				{
-					text = unlockList.get_Item(i).strHint;
+					p4 = unlockList.get_Item(i).strHint;
 					break;
 				}
 			}
-			TipWindowUITask.ShowTipWindow(text);
-			if (!string.IsNullOrEmpty(text2))
+			TipWindowUITask.ShowTipWindow(p4);
+			if (!string.IsNullOrEmpty(text))
 			{
-				m_toggleGroupUIState.SetToUIStateExtra(text2);
+				m_toggleGroupUIState.SetToUIStateExtra(text);
 			}
 		}
 		else
@@ -698,17 +698,17 @@ public sealed class RiftMapUIController : UIControllerBase
 			{
 				EventOnChangeChapter(riftChapterInfo);
 			}
-			string text3 = ((dictionary != null && dictionary.ContainsKey((int)_1)) ? dictionary.get_Item((int)_1) : string.Empty);
-			if (!string.IsNullOrEmpty(text3))
+			string text2 = ((dictionary != null && dictionary.ContainsKey((int)p1)) ? dictionary.get_Item((int)p1) : string.Empty);
+			if (!string.IsNullOrEmpty(text2))
 			{
-				m_toggleGroupUIState.SetToUIStateExtra(text3, _1: false, _1: true, OnChangeStateFinish);
+				m_toggleGroupUIState.SetToUIStateExtra(text2, p2: false, p3: true, OnChangeStateFinish);
 			}
 		}
 	}
 
-	private void OnChangeStateFinish(bool _1)
+	private void OnChangeStateFinish(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			ShowGroupState();
 		}
@@ -724,6 +724,6 @@ public sealed class RiftMapUIController : UIControllerBase
 
 	private void StopMoDian()
 	{
-		m_modian.SetActiveSafely(_1: false);
+		m_modian.SetActiveSafely(p2: false);
 	}
 }

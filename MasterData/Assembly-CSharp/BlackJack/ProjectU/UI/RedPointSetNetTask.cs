@@ -8,9 +8,9 @@ public class RedPointSetNetTask : NetWorkTaskBase
 {
 	private List<int> m_redPoints;
 
-	public RedPointSetNetTask(List<int> _1)
+	public RedPointSetNetTask(List<int> p1)
 	{
-		m_redPoints = _1;
+		m_redPoints = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -41,9 +41,9 @@ public class RedPointSetNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	protected void OnRedPointSetAck(int _1)
+	protected void OnRedPointSetAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

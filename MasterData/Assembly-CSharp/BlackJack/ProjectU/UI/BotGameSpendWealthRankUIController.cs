@@ -43,39 +43,39 @@ public class BotGameSpendWealthRankUIController : UIControllerBase
 		m_easyObjectPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("Item" != _1))
+		if (!("Item" != p1))
 		{
-			BotGameSpendWealthRankItemUIController component = _1.GetComponent<BotGameSpendWealthRankItemUIController>();
+			BotGameSpendWealthRankItemUIController component = p2.GetComponent<BotGameSpendWealthRankItemUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnItemNeedFill);
 			component.EventOnStrongCharBtnClick += OnUIItemStrongCharBtnClick;
 		}
 	}
 
-	public void UpdatePanel(RankingListInfo _1, bool _1 = false)
+	public void UpdatePanel(RankingListInfo p1, bool p2 = false)
 	{
-		m_rankInfo = _1;
-		m_scrollView.totalCount = _1?.PlayerList.Count ?? 0;
+		m_rankInfo = p1;
+		m_scrollView.totalCount = p1?.PlayerList.Count ?? 0;
 		m_scrollView.RefillCells();
-		m_scoreTitle.SetTextSafely(_1 ? StringTableId.StringTableId_BotaGameGotRewardTitle.GetString() : StringTableId.StringTableId_BotaGameExpectedRewardTitle.GetString());
+		m_scoreTitle.SetTextSafely(p2 ? StringTableId.StringTableId_BotaGameGotRewardTitle.GetString() : StringTableId.StringTableId_BotaGameExpectedRewardTitle.GetString());
 	}
 
-	protected virtual void OnItemNeedFill(UIControllerBase _1)
+	protected virtual void OnItemNeedFill(UIControllerBase p1)
 	{
-		BotGameSpendWealthRankItemUIController botGameSpendWealthRankItemUIController = _1 as BotGameSpendWealthRankItemUIController;
+		BotGameSpendWealthRankItemUIController botGameSpendWealthRankItemUIController = p1 as BotGameSpendWealthRankItemUIController;
 		if (!(botGameSpendWealthRankItemUIController == null))
 		{
 			botGameSpendWealthRankItemUIController.UpdateItem(botGameSpendWealthRankItemUIController.ItemIndex, m_rankInfo.PlayerList.get_Item(botGameSpendWealthRankItemUIController.ItemIndex));
 		}
 	}
 
-	protected void OnUIItemStrongCharBtnClick(UserSummary _1)
+	protected void OnUIItemStrongCharBtnClick(UserSummary p1)
 	{
 		if (EventOnPlayerStrongCharClick != null)
 		{
-			EventOnPlayerStrongCharClick(_1);
+			EventOnPlayerStrongCharClick(p1);
 		}
 	}
 }

@@ -14,11 +14,11 @@ public class ClimbCompletedWayPointEventReqOnTreasureCardDropEventNetTask : NetW
 
 	public ClimbTowerTreasureCardDropEventParam m_eventParam { get; private set; }
 
-	public ClimbCompletedWayPointEventReqOnTreasureCardDropEventNetTask(int _1, int _1, ClimbTowerTreasureCardDropEventParam _1)
+	public ClimbCompletedWayPointEventReqOnTreasureCardDropEventNetTask(int p1, int p2, ClimbTowerTreasureCardDropEventParam p3)
 	{
-		m_towerId = _1;
-		m_eventId = _1;
-		m_eventParam = _1;
+		m_towerId = p1;
+		m_eventId = p2;
+		m_eventParam = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -49,10 +49,10 @@ public class ClimbCompletedWayPointEventReqOnTreasureCardDropEventNetTask : NetW
 		return flag;
 	}
 
-	private void OnClimbTowerCompletedWayPointEventAck(int _1, ClimbTowerCompletedWayPointEventResult _1)
+	private void OnClimbTowerCompletedWayPointEventAck(int p1, ClimbTowerCompletedWayPointEventResult p2)
 	{
-		Result = _1;
-		m_eventResult = _1;
+		Result = p1;
+		m_eventResult = p2;
 		OnTransactionComplete();
 	}
 }

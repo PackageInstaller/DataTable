@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildBuildHeroEquipUITask(string _1) : UITask(typeof(GuildBuildHeroEquipUITask).Name)
+public class GuildBuildHeroEquipUITask(string p1) : UITask(typeof(GuildBuildHeroEquipUITask).Name)
 {
 	private LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -44,24 +44,24 @@ public class GuildBuildHeroEquipUITask(string _1) : UITask(typeof(GuildBuildHero
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GuildBuildHeroEquipUITask StartTask(UIIntent _1, List<StaticActor> _1, int _1)
+	public static GuildBuildHeroEquipUITask StartTask(UIIntent p1, List<StaticActor> p2, int p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GuildBuildHeroEquipUITask).Name);
-		uIIntentReturnable.SetParam(ParamActorList, _1);
-		uIIntentReturnable.SetParam(ParamSelectedIndex, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(GuildBuildHeroEquipUITask).Name);
+		uIIntentReturnable.SetParam(ParamActorList, p2);
+		uIIntentReturnable.SetParam(ParamSelectedIndex, p3);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as GuildBuildHeroEquipUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -74,10 +74,10 @@ public class GuildBuildHeroEquipUITask(string _1) : UITask(typeof(GuildBuildHero
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -150,9 +150,9 @@ public class GuildBuildHeroEquipUITask(string _1) : UITask(typeof(GuildBuildHero
 		base.PostUpdateView();
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_actors = uIIntentCustom.GetClassParam<List<StaticActor>>(ParamActorList);
 			m_selected = uIIntentCustom.GetStructParam<int>(ParamSelectedIndex);

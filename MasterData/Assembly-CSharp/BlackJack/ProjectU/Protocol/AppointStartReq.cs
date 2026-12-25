@@ -71,13 +71,13 @@ public sealed class AppointStartReq : IMessage<AppointStartReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public AppointStartReq(AppointStartReq _1)
+	public AppointStartReq(AppointStartReq p1)
 		: this()
 	{
-		AppointId_ = _1.AppointId_;
-		Round_ = _1.Round_;
-		CharIdList_ = _1.CharIdList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		AppointId_ = p1.AppointId_;
+		Round_ = p1.Round_;
+		CharIdList_ = p1.CharIdList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class AppointStartReq : IMessage<AppointStartReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as AppointStartReq);
+		return Equals(p1 as AppointStartReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(AppointStartReq _1)
+	public bool Equals(AppointStartReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (AppointId != _1.AppointId)
+		if (AppointId != p1.AppointId)
 		{
 			return false;
 		}
-		if (Round != _1.Round)
+		if (Round != p1.Round)
 		{
 			return false;
 		}
-		if (!CharIdList_.Equals(_1.CharIdList_))
+		if (!CharIdList_.Equals(p1.CharIdList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class AppointStartReq : IMessage<AppointStartReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (AppointId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(AppointId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(AppointId);
 		}
 		if (Round != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Round);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Round);
 		}
-		CharIdList_.WriteTo(_1, _repeated_CharIdList_codec);
+		CharIdList_.WriteTo(p1, _repeated_CharIdList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class AppointStartReq : IMessage<AppointStartReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(AppointStartReq _1)
+	public void MergeFrom(AppointStartReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.AppointId != 0)
+			if (p1.AppointId != 0)
 			{
-				AppointId = _1.AppointId;
+				AppointId = p1.AppointId;
 			}
-			if (_1.Round != 0)
+			if (p1.Round != 0)
 			{
-				Round = _1.Round;
+				Round = p1.Round;
 			}
-			CharIdList_.Add(_1.CharIdList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CharIdList_.Add(p1.CharIdList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				AppointId = _1.ReadInt32();
+				AppointId = p1.ReadInt32();
 				break;
 			case 16u:
-				Round = _1.ReadInt32();
+				Round = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				CharIdList_.AddEntriesFrom(_1, _repeated_CharIdList_codec);
+				CharIdList_.AddEntriesFrom(p1, _repeated_CharIdList_codec);
 				break;
 			}
 		}

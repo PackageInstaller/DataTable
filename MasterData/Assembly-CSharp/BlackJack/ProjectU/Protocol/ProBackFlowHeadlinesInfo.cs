@@ -63,13 +63,13 @@ public sealed class ProBackFlowHeadlinesInfo : IMessage<ProBackFlowHeadlinesInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProBackFlowHeadlinesInfo(ProBackFlowHeadlinesInfo _1)
+	public ProBackFlowHeadlinesInfo(ProBackFlowHeadlinesInfo p1)
 		: this()
 	{
-		ActivityId_ = _1.ActivityId_;
-		ItemIds_ = _1.ItemIds_.Clone();
-		ReceivedRewardItemIds_ = _1.ReceivedRewardItemIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ActivityId_ = p1.ActivityId_;
+		ItemIds_ = p1.ItemIds_.Clone();
+		ReceivedRewardItemIds_ = p1.ReceivedRewardItemIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ProBackFlowHeadlinesInfo : IMessage<ProBackFlowHeadlinesInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBackFlowHeadlinesInfo);
+		return Equals(p1 as ProBackFlowHeadlinesInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBackFlowHeadlinesInfo _1)
+	public bool Equals(ProBackFlowHeadlinesInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (!ItemIds_.Equals(_1.ItemIds_))
+		if (!ItemIds_.Equals(p1.ItemIds_))
 		{
 			return false;
 		}
-		if (!ReceivedRewardItemIds_.Equals(_1.ReceivedRewardItemIds_))
+		if (!ReceivedRewardItemIds_.Equals(p1.ReceivedRewardItemIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ProBackFlowHeadlinesInfo : IMessage<ProBackFlowHeadlinesInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ActivityId);
 		}
-		ItemIds_.WriteTo(_1, _repeated_ItemIds_codec);
-		ReceivedRewardItemIds_.WriteTo(_1, _repeated_ReceivedRewardItemIds_codec);
+		ItemIds_.WriteTo(p1, _repeated_ItemIds_codec);
+		ReceivedRewardItemIds_.WriteTo(p1, _repeated_ReceivedRewardItemIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,41 +167,41 @@ public sealed class ProBackFlowHeadlinesInfo : IMessage<ProBackFlowHeadlinesInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBackFlowHeadlinesInfo _1)
+	public void MergeFrom(ProBackFlowHeadlinesInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ActivityId != 0)
+			if (p1.ActivityId != 0)
 			{
-				ActivityId = _1.ActivityId;
+				ActivityId = p1.ActivityId;
 			}
-			ItemIds_.Add(_1.ItemIds_);
-			ReceivedRewardItemIds_.Add(_1.ReceivedRewardItemIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ItemIds_.Add(p1.ItemIds_);
+			ReceivedRewardItemIds_.Add(p1.ReceivedRewardItemIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				ItemIds_.AddEntriesFrom(_1, _repeated_ItemIds_codec);
+				ItemIds_.AddEntriesFrom(p1, _repeated_ItemIds_codec);
 				break;
 			case 24u:
 			case 26u:
-				ReceivedRewardItemIds_.AddEntriesFrom(_1, _repeated_ReceivedRewardItemIds_codec);
+				ReceivedRewardItemIds_.AddEntriesFrom(p1, _repeated_ReceivedRewardItemIds_codec);
 				break;
 			}
 		}

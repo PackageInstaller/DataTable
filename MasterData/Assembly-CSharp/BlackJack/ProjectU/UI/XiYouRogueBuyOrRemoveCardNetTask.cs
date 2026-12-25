@@ -9,10 +9,10 @@ public class XiYouRogueBuyOrRemoveCardNetTask : NetWorkTaskBase
 
 	private List<int> m_param;
 
-	public XiYouRogueBuyOrRemoveCardNetTask(int _1, List<int> _1 = null)
+	public XiYouRogueBuyOrRemoveCardNetTask(int p1, List<int> p2 = null)
 	{
-		m_shopItemId = _1;
-		m_param = _1;
+		m_shopItemId = p1;
+		m_param = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class XiYouRogueBuyOrRemoveCardNetTask : NetWorkTaskBase
 		m_playerContext.EventOnXiyouWayPointShopBuyAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1, List<int> _1)
+	private void OnAck(int p1, int p2, List<int> p3)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

@@ -5,7 +5,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JiuRuCompanionLevelUpUITask(string _1) : UITask(typeof(JiuRuCompanionLevelUpUITask).Name)
+public class JiuRuCompanionLevelUpUITask(string p1) : UITask(typeof(JiuRuCompanionLevelUpUITask).Name)
 {
 	private static string ParamKey_Grade = "Grade";
 
@@ -42,18 +42,18 @@ public class JiuRuCompanionLevelUpUITask(string _1) : UITask(typeof(JiuRuCompani
 
 	private event Action EventOnClose;
 
-	public static JiuRuCompanionLevelUpUITask StartUITask(UIIntent _1, int _1, Action _1)
+	public static JiuRuCompanionLevelUpUITask StartUITask(UIIntent p1, int p2, Action p3)
 	{
-		ConfigDataJiuruCompanionGradeInfo configDataJiuruCompanionGradeInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionGradeInfo(_1);
-		ConfigDataJiuruCompanionGradeInfo configDataJiuruCompanionGradeInfo2 = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionGradeInfo(_1 - 1);
+		ConfigDataJiuruCompanionGradeInfo configDataJiuruCompanionGradeInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionGradeInfo(p2);
+		ConfigDataJiuruCompanionGradeInfo configDataJiuruCompanionGradeInfo2 = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionGradeInfo(p2 - 1);
 		if (configDataJiuruCompanionGradeInfo == null || configDataJiuruCompanionGradeInfo2 == null)
 		{
 			Debug.LogError("start JiuRuCompanionLevelUpUITask failed invalid grade");
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(JiuRuCompanionLevelUpUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_Grade, _1);
-		uIIntentReturnable.SetParam(ParamKey_ActionOnClose, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(JiuRuCompanionLevelUpUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_Grade, p2);
+		uIIntentReturnable.SetParam(ParamKey_ActionOnClose, p3);
 		JiuRuCompanionLevelUpUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable) as JiuRuCompanionLevelUpUITask;
 		if (obj == null)
 		{
@@ -62,22 +62,22 @@ public class JiuRuCompanionLevelUpUITask(string _1) : UITask(typeof(JiuRuCompani
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -113,14 +113,14 @@ public class JiuRuCompanionLevelUpUITask(string _1) : UITask(typeof(JiuRuCompani
 		m_mainCtrl.UpdatePanel(m_grade);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuCompanionLevelUpUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (EventOnClose != null)
@@ -132,9 +132,9 @@ public class JiuRuCompanionLevelUpUITask(string _1) : UITask(typeof(JiuRuCompani
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_grade = uIIntentCustom.GetStructParam<int>(ParamKey_Grade);
 			EventOnClose = uIIntentCustom.GetClassParam<Action>(ParamKey_ActionOnClose);

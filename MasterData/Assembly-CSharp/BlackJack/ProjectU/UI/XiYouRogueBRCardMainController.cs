@@ -24,18 +24,18 @@ public class XiYouRogueBRCardMainController : UIControllerBase
 		m_skipBtn.AddClickListener(OnCloseBtnClick);
 	}
 
-	public void ShowMainUI(bool _1)
+	public void ShowMainUI(bool p1)
 	{
-		m_showTypeState.SetToUIStateExtra(_1 ? "Show" : "Show1");
+		m_showTypeState.SetToUIStateExtra(p1 ? "Show" : "Show1");
 	}
 
-	public void CloseUI(bool _1, Action _1 = null)
+	public void CloseUI(bool p1, Action p2 = null)
 	{
-		m_showTypeState.SetToUIStateExtra(_1 ? "Close" : "Close1", _1: false, _1: true, (bool flag) =>
+		m_showTypeState.SetToUIStateExtra(p1 ? "Close" : "Close1", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}

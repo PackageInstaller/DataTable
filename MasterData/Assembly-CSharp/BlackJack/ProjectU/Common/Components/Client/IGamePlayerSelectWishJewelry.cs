@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerSelectWishJewelry : IGamePlayerSelectWishJewelryBase
 {
-	void _0024daD(WishJewelrySelectResultInfo _1);
+	void _0024fbD(WishJewelrySelectResultInfo p1);
 
-	void _0024DaD(int _1, int _1, int _1);
+	void _0024FbD(int p1, int p2, int p3);
 
-	void _0024eaD(ulong _1, List<BagItem> _1);
+	void _0024gbD(ulong p1, List<BagItem> p2);
 }

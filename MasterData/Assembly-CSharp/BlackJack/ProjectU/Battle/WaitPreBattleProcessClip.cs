@@ -67,7 +67,7 @@ public class WaitPreBattleProcessClip : ProcessClip
 		m_maxDistance += m_hitter.BattleActorInfo.CharacterShowInfo.ExtraTargetDistance;
 		m_maxDistance += m_attacker.BattleActorInfo.CharacterShowInfo.ExtraTargetDistance;
 		m_curDistance = Vector3.Distance(m_attacker.transform.position, m_hitter.transform.position);
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_attacker.DramaContainer._0024oub(ConstDefine.m_announceAnimationClipName);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_attacker.DramaContainer._0024VUb(ConstDefine.m_announceAnimationClipName);
 		SetActorEnterCombatTrigger(attackerId);
 		SetActorEnterCombatTrigger(hitterId);
 		if (dramaSequenceAnimationWrap == null)
@@ -89,7 +89,7 @@ public class WaitPreBattleProcessClip : ProcessClip
 			return attackBaseProcessAdapter.characterMotion.SuitDistance;
 		}
 		bool flag = ConfigDataLoader.Instance.CheckSkillIsRange(skillId);
-		Grid2D grid2D = Grid2D._0024Efb(m_attacker.BattleActorInfo.RawLocation, m_hitter.BattleActorInfo.RawLocation);
+		Grid2D grid2D = Grid2D._0024KFb(m_attacker.BattleActorInfo.RawLocation, m_hitter.BattleActorInfo.RawLocation);
 		grid2D = new Grid2D(Mathf.Abs(grid2D.m_x), Mathf.Abs(grid2D.m_y));
 		bool flag2 = Mathf.Abs(grid2D.m_x) + Mathf.Abs(grid2D.m_y) == 1;
 		float nearRangeDistance = NormalActDelayContainer.Instance.m_nearRangeDistance;
@@ -105,7 +105,7 @@ public class WaitPreBattleProcessClip : ProcessClip
 		return nearRangeDistance;
 	}
 
-	private void Play(DramaSequenceAnimationWrap _1)
+	private void Play(DramaSequenceAnimationWrap p1)
 	{
 		bool needReserve = !m_hitter.canPushBack;
 		if (needReserve)
@@ -122,11 +122,11 @@ public class WaitPreBattleProcessClip : ProcessClip
 		}
 		if (!CheckActorOverrideSceneObj(attackerId) && !CheckActorOverrideSceneObj(hitterId))
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.Battle_SetAllSceneObjActive, _1: false);
+			Singleton<EventManager>.Instance._0024BOb(EventID.Battle_SetAllSceneObjActive, p2: false);
 		}
 		m_hitter.UpdateActorPhysicalDir(m_attacker.transform.position - m_hitter.transform.position);
 		m_attacker.UpdateActorPhysicalDir(m_hitter.transform.position - m_attacker.transform.position);
-		m_dramaTimeline = _1.Register(m_attacker.gameObject);
+		m_dramaTimeline = p1.Register(m_attacker.gameObject);
 		foreach (DramaPlayEfx item in m_dramaTimeline.FindDramas<DramaPlayEfx>())
 		{
 			if (item.Tag == "PlayAnnounceEfx")
@@ -181,7 +181,7 @@ public class WaitPreBattleProcessClip : ProcessClip
 			else if (item3.Tag == "OnEnd")
 			{
 				flag = true;
-				Action<Dictionary<string, object>> action = delegate
+				Action<Dictionary<string, object>> action = (Dictionary<string, object> dictionary) =>
 				{
 					WarmUpResource();
 					End();
@@ -190,7 +190,7 @@ public class WaitPreBattleProcessClip : ProcessClip
 			}
 			else if (item3.Tag == "Switch2BattleCamera")
 			{
-				Action<Dictionary<string, object>> action2 = delegate
+				Action<Dictionary<string, object>> action2 = (Dictionary<string, object> dictionary) =>
 				{
 					if (needReserve)
 					{
@@ -205,10 +205,10 @@ public class WaitPreBattleProcessClip : ProcessClip
 			}
 			else if (item3.Tag == "HideUnrelatedActor")
 			{
-				Action<Dictionary<string, object>> action3 = delegate
+				Action<Dictionary<string, object>> action3 = (Dictionary<string, object> dictionary) =>
 				{
-					List<int> list = new List<int> { attackerId, hitterId };
-					BattleSceneActorManager.Instance.HideBattleSceneActorExcept(list);
+					List<int> p2 = new List<int> { attackerId, hitterId };
+					BattleSceneActorManager.Instance.HideBattleSceneActorExcept(p2);
 				};
 				item3.SetAction(action3);
 			}
@@ -223,7 +223,7 @@ public class WaitPreBattleProcessClip : ProcessClip
 		}
 	}
 
-	private void ModifyScenePositionAndRotation(Dictionary<string, object> _1)
+	private void ModifyScenePositionAndRotation(Dictionary<string, object> p1)
 	{
 		CombatOverridePosition combatOverridePosition = Singleton<BattleSceneManager>.Instance.GetCombatOverridePosition();
 		if (combatOverridePosition != null && (combatOverridePosition.IsNeedOverridePosition(m_attacker.ActorId) || combatOverridePosition.IsNeedOverridePosition(m_hitter.ActorId)))
@@ -232,21 +232,21 @@ public class WaitPreBattleProcessClip : ProcessClip
 			{
 				OverridePosition overridePosition = combatOverridePosition.GetOverridePosition(m_attacker.ActorId);
 				Vector3 position = m_attacker.transform.position;
-				Vector3 vector = position - overridePosition.m_offsetPos;
-				Vector3 vector2 = m_hitter.transform.position - m_attacker.transform.position;
-				float num = Mathf.Atan2(vector2.z, vector2.x) * 57.29578f;
+				Vector3 p2 = position - overridePosition.m_offsetPos;
+				Vector3 vector = m_hitter.transform.position - m_attacker.transform.position;
+				float num = Mathf.Atan2(vector.z, vector.x) * 57.29578f;
 				float num2 = Mathf.Atan2(overridePosition.Dir.z, overridePosition.Dir.x) * 57.29578f;
-				Singleton<BattleSceneManager>.Instance.UpdateCombatSceneOffset(vector, position, num2 - num);
+				Singleton<BattleSceneManager>.Instance.UpdateCombatSceneOffset(p2, position, num2 - num);
 			}
 			else if (combatOverridePosition.IsNeedOverridePosition(m_hitter.ActorId))
 			{
 				OverridePosition overridePosition2 = combatOverridePosition.GetOverridePosition(m_hitter.ActorId);
 				Vector3 position2 = m_hitter.transform.position;
-				Vector3 vector3 = position2 - overridePosition2.m_offsetPos;
-				Vector3 vector4 = m_attacker.transform.position - m_hitter.transform.position;
-				float num3 = Mathf.Atan2(vector4.z, vector4.x) * 57.29578f;
+				Vector3 p3 = position2 - overridePosition2.m_offsetPos;
+				Vector3 vector2 = m_attacker.transform.position - m_hitter.transform.position;
+				float num3 = Mathf.Atan2(vector2.z, vector2.x) * 57.29578f;
 				float num4 = Mathf.Atan2(overridePosition2.Dir.z, overridePosition2.Dir.x) * 57.29578f;
-				Singleton<BattleSceneManager>.Instance.UpdateCombatSceneOffset(vector3, position2, num4 - num3);
+				Singleton<BattleSceneManager>.Instance.UpdateCombatSceneOffset(p3, position2, num4 - num3);
 			}
 			m_hitter.SceneActorMaterialHandle.IsStone = false;
 			m_hitter.ResetAnimatorSpeed(EActorAnimSpeedPriority.Stone);
@@ -257,8 +257,8 @@ public class WaitPreBattleProcessClip : ProcessClip
 		{
 			Vector3 battleGridOffsetValue = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetBattleGridOffsetValue(m_attacker.BattleActorInfo.RawLocation);
 			Vector3 position3 = m_attacker.transform.position;
-			Vector3 vector5 = m_hitter.transform.position - m_attacker.transform.position;
-			float bestBattleDir = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetBestBattleDir(vector5);
+			Vector3 p4 = m_hitter.transform.position - m_attacker.transform.position;
+			float bestBattleDir = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetBestBattleDir(p4);
 			Singleton<BattleSceneManager>.Instance.UpdateCombatSceneOffset(position3 - battleGridOffsetValue, position3, bestBattleDir);
 			m_hitter.SceneActorMaterialHandle.IsStone = false;
 			m_hitter.ResetAnimatorSpeed(EActorAnimSpeedPriority.Stone);
@@ -267,18 +267,18 @@ public class WaitPreBattleProcessClip : ProcessClip
 		}
 	}
 
-	private bool CheckActorOverrideSceneObj(int _1)
+	private bool CheckActorOverrideSceneObj(int p1)
 	{
-		return BattleSceneActorManager.Instance.GetSceneActor(_1) is BattleSceneActorOverride;
+		return BattleSceneActorManager.Instance.GetSceneActor(p1) is BattleSceneActorOverride;
 	}
 
-	private void SetActorEnterCombatTrigger(int _1)
+	private void SetActorEnterCombatTrigger(int p1)
 	{
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1);
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p1);
 		if (sceneActor != null)
 		{
 			sceneActor.SetRootMotionEnable();
-			sceneActor.SetAnimatorParam("IsInCombat", _1: true);
+			sceneActor.SetAnimatorParam("IsInCombat", p2: true);
 			sceneActor.SceneActorMaterialHandle.InFogState = SceneActorMaterialHandle.FogState.ImmediatelyOutFog;
 		}
 	}

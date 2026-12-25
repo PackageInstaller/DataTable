@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class FaBaoDataContainer : FaBaoDataContainerBase, IFaBaoDataContainer
 {
-	private FaBaoDataSection _0024WFb;
+	private FaBaoDataSection _0024ugb;
 
-	public override void _0024IED(FaBaoDataSectionBase _1)
+	public override void _0024KFD(FaBaoDataSectionBase p1)
 	{
-		base._0024IED(_1);
-		_0024WFb = _1 as FaBaoDataSection;
+		base._0024KFD(p1);
+		_0024ugb = p1 as FaBaoDataSection;
 	}
 }

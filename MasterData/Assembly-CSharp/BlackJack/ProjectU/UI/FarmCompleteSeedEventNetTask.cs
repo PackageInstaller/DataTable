@@ -6,10 +6,10 @@ public class FarmCompleteSeedEventNetTask : NetWorkTaskBase
 
 	private int m_seedEventId;
 
-	public FarmCompleteSeedEventNetTask(int _1, int _1)
+	public FarmCompleteSeedEventNetTask(int p1, int p2)
 	{
-		m_landIndex = _1;
-		m_seedEventId = _1;
+		m_landIndex = p1;
+		m_seedEventId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -30,9 +30,9 @@ public class FarmCompleteSeedEventNetTask : NetWorkTaskBase
 		return m_playerContext.SendHomePlantSeedEventCompleteReq(m_landIndex, m_seedEventId);
 	}
 
-	private void OnConfirmFertilizeAck(int _1)
+	private void OnConfirmFertilizeAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

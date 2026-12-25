@@ -45,11 +45,11 @@ public class CreateLifeUITask : UnchartedDailyUITask
 
 	protected override SecretsCopyType secretsType => SecretsCopyType.SecretsCopyType_CreateLife;
 
-	public static CreateLifeUITask StartTask(UIIntent _1, ItemGetApproachData _1 = null)
+	public static CreateLifeUITask StartTask(UIIntent p1, ItemGetApproachData p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CreateLifeUITask).Name);
-		UnchartedDailyUITask.SetApproachData(uIIntentReturnable, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is CreateLifeUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(CreateLifeUITask).Name);
+		UnchartedDailyUITask.SetApproachData(p3, p2);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true) is CreateLifeUITask result))
 		{
 			Debug.LogError("start CreateLifeUITask error! ");
 			return null;
@@ -57,8 +57,8 @@ public class CreateLifeUITask : UnchartedDailyUITask
 		return result;
 	}
 
-	public CreateLifeUITask(string _1)
-		: base(_1)
+	public CreateLifeUITask(string p1)
+		: base(p1)
 	{
 	}
 
@@ -98,25 +98,25 @@ public class CreateLifeUITask : UnchartedDailyUITask
 		{
 			m_mainCtrl.PlayShowAnim();
 		}
-		CreateLifeGroupInfo createLifeGroupInfo = GetCurGroupInfo() as CreateLifeGroupInfo;
-		m_mainCtrl.UpdateView(m_curSelectIndex, createLifeGroupInfo);
+		CreateLifeGroupInfo p = GetCurGroupInfo() as CreateLifeGroupInfo;
+		m_mainCtrl.UpdateView(m_curSelectIndex, p);
 	}
 
-	private void OnSoulItemClicked(CreateLifeSoulItemUIController _1)
+	private void OnSoulItemClicked(CreateLifeSoulItemUIController p1)
 	{
-		SoulGroupDescUITask.StartTask(_1.id, _1.transform as RectTransform);
+		SoulGroupDescUITask.StartTask(p1.id, p1.transform as RectTransform);
 	}
 
-	private void OnPropertyItemClick(int _1)
+	private void OnPropertyItemClick(int p1)
 	{
-		if (m_curSelectIndex != _1)
+		if (m_curSelectIndex != p1)
 		{
-			m_curSelectIndex = _1;
+			m_curSelectIndex = p1;
 			UpdateView();
 		}
 	}
 
-	protected override void OnStartOrSweepError(int _1)
+	protected override void OnStartOrSweepError(int p1)
 	{
 		if (BagUtilty.CheckBagOverflowWithBagType(BagType.BagType_Soul))
 		{
@@ -124,16 +124,16 @@ public class CreateLifeUITask : UnchartedDailyUITask
 		}
 		else
 		{
-			base.OnStartOrSweepError(_1);
+			base.OnStartOrSweepError(p1);
 		}
 	}
 
-	protected override void OnSweepBtnClicked(UnchartedDailyGroupItemInfo _1)
+	protected override void OnSweepBtnClicked(UnchartedDailyGroupItemInfo p1)
 	{
-		int prevBagSoulCount = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count();
-		UnchartedUIUtility.SendSweepSecretsDailyCopyNetTask(_1.secretsType, _1.id, m_approachData, () =>
+		int prevBagSoulCount = GameStaticVar.gamePlayer._0024niD<SoulItemInfo>().Count();
+		UnchartedUIUtility.SendSweepSecretsDailyCopyNetTask(p1.secretsType, p1.id, m_approachData, () =>
 		{
-			if (GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count() > prevBagSoulCount)
+			if (GameStaticVar.gamePlayer._0024niD<SoulItemInfo>().Count() > prevBagSoulCount)
 			{
 				BagUtilty.TryShowBagSoulFullWarning(CurrentIntent);
 			}

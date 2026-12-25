@@ -9,6 +9,6 @@ public class GuideConditionArenaFirstRobotCompleted : GuideCondition
 	protected override bool OnCheck()
 	{
 		bool param = GetParam<bool>(0);
-		return GameStaticVar.gamePlayer._0024QGD() == param;
+		return GameStaticVar.gamePlayer._0024SHD() == param;
 	}
 }

@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class StorySummarySpecialItemInfo
 {
 	[CompilerGenerated]
-	private int _0024sSA;
+	private int _0024ltA;
 
 	[CompilerGenerated]
-	private int _0024SSA;
+	private int _0024LtA;
 
 	[CompilerGenerated]
-	private int _0024tSA;
+	private int _0024mtA;
 
 	public int ItemId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024sSA;
+			return _0024ltA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sSA = value;
+			_0024ltA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class StorySummarySpecialItemInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SSA;
+			return _0024LtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SSA = value;
+			_0024LtA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class StorySummarySpecialItemInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tSA;
+			return _0024mtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tSA = value;
+			_0024mtA = value;
 		}
 	}
 }

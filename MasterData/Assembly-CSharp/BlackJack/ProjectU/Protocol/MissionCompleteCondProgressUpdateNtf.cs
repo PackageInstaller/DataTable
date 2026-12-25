@@ -78,13 +78,13 @@ public sealed class MissionCompleteCondProgressUpdateNtf : IMessage<MissionCompl
 	}
 
 	[DebuggerNonUserCode]
-	public MissionCompleteCondProgressUpdateNtf(MissionCompleteCondProgressUpdateNtf _1)
+	public MissionCompleteCondProgressUpdateNtf(MissionCompleteCondProgressUpdateNtf p1)
 		: this()
 	{
-		MissionConfigId_ = _1.MissionConfigId_;
-		CondIndex_ = _1.CondIndex_;
-		CondProgress_ = _1.CondProgress_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MissionConfigId_ = p1.MissionConfigId_;
+		CondIndex_ = p1.CondIndex_;
+		CondProgress_ = p1.CondProgress_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class MissionCompleteCondProgressUpdateNtf : IMessage<MissionCompl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as MissionCompleteCondProgressUpdateNtf);
+		return Equals(p1 as MissionCompleteCondProgressUpdateNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(MissionCompleteCondProgressUpdateNtf _1)
+	public bool Equals(MissionCompleteCondProgressUpdateNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MissionConfigId != _1.MissionConfigId)
+		if (MissionConfigId != p1.MissionConfigId)
 		{
 			return false;
 		}
-		if (CondIndex != _1.CondIndex)
+		if (CondIndex != p1.CondIndex)
 		{
 			return false;
 		}
-		if (CondProgress != _1.CondProgress)
+		if (CondProgress != p1.CondProgress)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class MissionCompleteCondProgressUpdateNtf : IMessage<MissionCompl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MissionConfigId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MissionConfigId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MissionConfigId);
 		}
 		if (CondIndex != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CondIndex);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CondIndex);
 		}
 		if (CondProgress != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CondProgress);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CondProgress);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class MissionCompleteCondProgressUpdateNtf : IMessage<MissionCompl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(MissionCompleteCondProgressUpdateNtf _1)
+	public void MergeFrom(MissionCompleteCondProgressUpdateNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MissionConfigId != 0)
+			if (p1.MissionConfigId != 0)
 			{
-				MissionConfigId = _1.MissionConfigId;
+				MissionConfigId = p1.MissionConfigId;
 			}
-			if (_1.CondIndex != 0)
+			if (p1.CondIndex != 0)
 			{
-				CondIndex = _1.CondIndex;
+				CondIndex = p1.CondIndex;
 			}
-			if (_1.CondProgress != 0)
+			if (p1.CondProgress != 0)
 			{
-				CondProgress = _1.CondProgress;
+				CondProgress = p1.CondProgress;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MissionConfigId = _1.ReadInt32();
+				MissionConfigId = p1.ReadInt32();
 				break;
 			case 16u:
-				CondIndex = _1.ReadInt32();
+				CondIndex = p1.ReadInt32();
 				break;
 			case 24u:
-				CondProgress = _1.ReadInt32();
+				CondProgress = p1.ReadInt32();
 				break;
 			}
 		}

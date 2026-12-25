@@ -20,9 +20,9 @@ public class CampPlayerLevelUpNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnCampPlayerLevelUp(int _1)
+	protected void OnCampPlayerLevelUp(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

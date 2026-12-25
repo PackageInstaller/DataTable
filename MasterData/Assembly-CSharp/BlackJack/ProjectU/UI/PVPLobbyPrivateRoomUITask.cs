@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class PVPLobbyPrivateRoomUITask(string _1) : UITask(typeof(PVPLobbyPrivateRoomUITask).Name)
+public class PVPLobbyPrivateRoomUITask(string p1) : UITask(typeof(PVPLobbyPrivateRoomUITask).Name)
 {
 	private const string m_lobbyIntentKey = "m_lobbyIntent";
 
@@ -44,11 +44,11 @@ public class PVPLobbyPrivateRoomUITask(string _1) : UITask(typeof(PVPLobbyPrivat
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PVPLobbyPrivateRoomUITask StartUITask(UIIntent _1 = null, Action _1 = null)
+	public static PVPLobbyPrivateRoomUITask StartUITask(UIIntent p1 = null, Action p2 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(PVPLobbyPrivateRoomUITask).Name);
-		uIIntentCustom.SetParam("m_lobbyIntent", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, _1: true, _1: false, _1) is PVPLobbyPrivateRoomUITask result))
+		uIIntentCustom.SetParam("m_lobbyIntent", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true, p3: false, p2) is PVPLobbyPrivateRoomUITask result))
 		{
 			Debug.LogError("start PVPLobbyPrivateRoomUITask error! ");
 			return null;
@@ -58,24 +58,24 @@ public class PVPLobbyPrivateRoomUITask(string _1) : UITask(typeof(PVPLobbyPrivat
 
 	public static void StopUITask()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(PVPLobbyPrivateRoomUITask).Name, _1: false) is PVPLobbyPrivateRoomUITask pVPLobbyPrivateRoomUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(PVPLobbyPrivateRoomUITask).Name, p2: false) is PVPLobbyPrivateRoomUITask pVPLobbyPrivateRoomUITask)
 		{
 			pVPLobbyPrivateRoomUITask.Stop();
 		}
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_lobbyIntent = uIIntentCustom.GetClassParam<UIIntent>("m_lobbyIntent");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -94,10 +94,10 @@ public class PVPLobbyPrivateRoomUITask(string _1) : UITask(typeof(PVPLobbyPrivat
 		m_mainCtrl.ClearInputFile();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnTick()
@@ -149,7 +149,7 @@ public class PVPLobbyPrivateRoomUITask(string _1) : UITask(typeof(PVPLobbyPrivat
 		}
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView();
 	}
@@ -160,7 +160,7 @@ public class PVPLobbyPrivateRoomUITask(string _1) : UITask(typeof(PVPLobbyPrivat
 
 	private void OnQuitBtnClick()
 	{
-		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 		});
@@ -172,15 +172,15 @@ public class PVPLobbyPrivateRoomUITask(string _1) : UITask(typeof(PVPLobbyPrivat
 		{
 			List<int> list = new List<int>();
 			list.Add(roomId);
-			new PVPLobbyRoomQueryReqNetTask(list, PVPLobbyUtils.AllRoomModeTypes).Send((PVPLobbyRoomQueryReqNetTask pVPLobbyRoomQueryReqNetTask) =>
+			new PVPLobbyRoomQueryReqNetTask(list, PVPLobbyUtils.AllRoomModeTypes).Send((PVPLobbyRoomQueryReqNetTask p1) =>
 			{
-				if (pVPLobbyRoomQueryReqNetTask.Result != 0)
+				if (p1.Result != 0)
 				{
-					CommonUtility.ShowErrorCodeStringInfo(pVPLobbyRoomQueryReqNetTask.Result);
+					CommonUtility.ShowErrorCodeStringInfo(p1.Result);
 				}
-				else if (pVPLobbyRoomQueryReqNetTask.RoomInfoList != null && pVPLobbyRoomQueryReqNetTask.RoomInfoList.Count > 0)
+				else if (p1.RoomInfoList != null && p1.RoomInfoList.Count > 0)
 				{
-					SendJoinPrivateRoomReq(pVPLobbyRoomQueryReqNetTask.RoomInfoList.get_Item(0)._0024Okb(), roomId, GetRoomPwd);
+					SendJoinPrivateRoomReq(p1.RoomInfoList.get_Item(0)._0024UKb(), roomId, GetRoomPwd);
 				}
 				else
 				{
@@ -194,9 +194,9 @@ public class PVPLobbyPrivateRoomUITask(string _1) : UITask(typeof(PVPLobbyPrivat
 		}
 	}
 
-	private void SendJoinPrivateRoomReq(PVPLobbyBattleModeType _1, int _1, string _1)
+	private void SendJoinPrivateRoomReq(PVPLobbyBattleModeType p1, int p2, string p3)
 	{
-		new PVPLobbyRoomJoinReqNetTask(_1, _1, _1).Send((PVPLobbyRoomJoinReqNetTask pVPLobbyRoomJoinReqNetTask) =>
+		new PVPLobbyRoomJoinReqNetTask(p2, p1, p3).Send((PVPLobbyRoomJoinReqNetTask pVPLobbyRoomJoinReqNetTask) =>
 		{
 			if (pVPLobbyRoomJoinReqNetTask.Result != 0)
 			{

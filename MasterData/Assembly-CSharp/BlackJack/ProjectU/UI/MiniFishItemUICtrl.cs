@@ -27,17 +27,17 @@ public class MiniFishItemUICtrl : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_text;
 
-	public void ShowView(ConfigDataFishInfo _1, int _1)
+	public void ShowView(ConfigDataFishInfo p1, int p2)
 	{
-		m_fishInfo = _1;
-		m_val = _1;
-		m_text.text = _1.ToString();
-		if (!string.IsNullOrEmpty(_1.Icon))
+		m_fishInfo = p1;
+		m_val = p2;
+		m_text.text = p2.ToString();
+		if (!string.IsNullOrEmpty(p1.Icon))
 		{
-			m_imageFish.sprite = AssetUtility.GetSprite(_1.Icon);
-			m_imageFishLight.sprite = AssetUtility.GetSprite(_1.Icon);
+			m_imageFish.sprite = AssetUtility.GetSprite(p1.Icon);
+			m_imageFishLight.sprite = AssetUtility.GetSprite(p1.Icon);
 		}
-		m_image.sprite = FishGameUtils.GetFishSpriteByRarity(_1.Rarity);
+		m_image.sprite = FishGameUtils.GetFishSpriteByRarity(p1.Rarity);
 		m_fishingRod.SetToUIStateExtra("Normal");
 	}
 

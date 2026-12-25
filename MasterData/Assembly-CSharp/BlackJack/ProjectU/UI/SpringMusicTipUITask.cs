@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SpringMusicTipUITask(string _1) : UITask(typeof(SpringMusicTipUITask).Name)
+public class SpringMusicTipUITask(string p1) : UITask(typeof(SpringMusicTipUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -37,12 +37,12 @@ public class SpringMusicTipUITask(string _1) : UITask(typeof(SpringMusicTipUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SpringMusicTipUITask StartTask(SpringMusicTipUIParam _1, Action<bool> _1 = null)
+	public static SpringMusicTipUITask StartTask(SpringMusicTipUIParam p1, Action<bool> p2 = null)
 	{
 		string name = typeof(SpringMusicTipUITask).Name;
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(name);
-		uIIntentCustom.SetParam("data", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, _1: true, _1: false, null, _1) is SpringMusicTipUITask result))
+		uIIntentCustom.SetParam("data", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true, p3: false, null, p2) is SpringMusicTipUITask result))
 		{
 			Debug.LogError("start " + name + " error!");
 			return null;
@@ -50,10 +50,10 @@ public class SpringMusicTipUITask(string _1) : UITask(typeof(SpringMusicTipUITas
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1);
-		return base.OnStart(_1, _1);
+		InitData(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -66,10 +66,10 @@ public class SpringMusicTipUITask(string _1) : UITask(typeof(SpringMusicTipUITas
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1);
-		return base.OnResume(_1, _1);
+		InitData(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -130,9 +130,9 @@ public class SpringMusicTipUITask(string _1) : UITask(typeof(SpringMusicTipUITas
 	{
 	}
 
-	private void OnContinueButtonClick(UIControllerBase _1)
+	private void OnContinueButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_uiCtrl.CreateHideUIProcess(), _1: true, delegate
+		PlayUIProcess(m_uiCtrl.CreateHideUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			if (m_data != null && m_data.OnContinue != null)
@@ -142,9 +142,9 @@ public class SpringMusicTipUITask(string _1) : UITask(typeof(SpringMusicTipUITas
 		});
 	}
 
-	private void OnRetryButtonClick(UIControllerBase _1)
+	private void OnRetryButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_uiCtrl.CreateHideUIProcess(), _1: true, delegate
+		PlayUIProcess(m_uiCtrl.CreateHideUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			if (m_data != null && m_data.OnRetry != null)
@@ -154,9 +154,9 @@ public class SpringMusicTipUITask(string _1) : UITask(typeof(SpringMusicTipUITas
 		});
 	}
 
-	private void OnQuitButtonClick(UIControllerBase _1)
+	private void OnQuitButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_uiCtrl.CreateHideUIProcess(), _1: true, delegate
+		PlayUIProcess(m_uiCtrl.CreateHideUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			if (m_data != null && m_data.OnQuit != null)
@@ -166,9 +166,9 @@ public class SpringMusicTipUITask(string _1) : UITask(typeof(SpringMusicTipUITas
 		});
 	}
 
-	private void InitData(UIIntent _1)
+	private void InitData(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_data = uIIntentCustom.GetClassParam<SpringMusicTipUIParam>("data");
 		}

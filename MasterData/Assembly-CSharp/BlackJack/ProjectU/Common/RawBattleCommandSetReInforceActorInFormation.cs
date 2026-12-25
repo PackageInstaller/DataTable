@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandSetReInforceActorInFormation : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024zGA;
+	private int _0024rhA;
 
 	[CompilerGenerated]
-	private int _0024ZGA;
+	private int _0024RhA;
 
 	[CompilerGenerated]
-	private int _0024ahA;
+	private int _0024shA;
 
 	[CompilerGenerated]
-	private int _0024AhA;
+	private int _0024ShA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024zGA;
+			return _0024rhA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024zGA = value;
+			_0024rhA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class RawBattleCommandSetReInforceActorInFormation : AbstractRawBattleCom
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZGA;
+			return _0024RhA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ZGA = value;
+			_0024RhA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class RawBattleCommandSetReInforceActorInFormation : AbstractRawBattleCom
 		[CompilerGenerated]
 		get
 		{
-			return _0024ahA;
+			return _0024shA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ahA = value;
+			_0024shA = value;
 		}
 	}
 
@@ -63,26 +63,26 @@ public class RawBattleCommandSetReInforceActorInFormation : AbstractRawBattleCom
 		[CompilerGenerated]
 		get
 		{
-			return _0024AhA;
+			return _0024ShA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024AhA = value;
+			_0024ShA = value;
 		}
 	}
 
-	public RawBattleCommandSetReInforceActorInFormation(ControllerId _1, int _1, int _1, int _1, int _1)
-		: base(_1, BattleCommandType.SetReInforceActorInFormation)
+	public RawBattleCommandSetReInforceActorInFormation(ControllerId p1, int p2, int p3, int p4, int p5)
+		: base(p1, BattleCommandType.SetReInforceActorInFormation)
 	{
-		CharId = _1;
-		SkillId = _1;
-		SkinId = _1;
-		Star = _1;
+		CharId = p2;
+		SkillId = p3;
+		SkinId = p4;
+		Star = p5;
 	}
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} CharId:{CharId} SkillId:{SkillId} SkinId:{SkinId} Star:{Star}";
+		return $"CommandType:{_0024rId()} ControllerId:{_0024QId()} CharId:{CharId} SkillId:{SkillId} SkinId:{SkinId} Star:{Star}";
 	}
 }

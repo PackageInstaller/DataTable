@@ -15,15 +15,15 @@ public class AnimationBinder
 
 	public Transform BindTgt;
 
-	public void BindToTgt(Transform _1)
+	public void BindToTgt(Transform p1)
 	{
-		BindTgt = _1;
-		BindObj.SetActiveSafely(_1: true);
+		BindTgt = p1;
+		BindObj.SetActiveSafely(p2: true);
 	}
 
 	public void UnBind()
 	{
 		BindTgt = null;
-		BindObj.SetActiveSafely(_1: false);
+		BindObj.SetActiveSafely(p2: false);
 	}
 }

@@ -5,41 +5,41 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorDivineWeapon
 {
-	bool _0024Rld();
+	bool _0024Tmd();
 
-	bool _0024sld(DivineWeaponEnhanceGroupType _1, int _1, out int _1, bool _1 = true);
+	bool _0024umd(DivineWeaponEnhanceGroupType p1, int p2, out int p3, bool p4 = true);
 
-	bool _0024Sld(DivineWeaponEnhanceGroupType _1, int _1, out int _1);
+	bool _0024Umd(DivineWeaponEnhanceGroupType p1, int p2, out int p3);
 
-	void _0024tld(int _1, int _1);
+	void _0024vmd(int p1, int p2);
 
-	CharacterDivineWeaponEnhanceUnitInfo _0024Tld(int _1);
+	CharacterDivineWeaponEnhanceUnitInfo _0024Vmd(int p1);
 
-	ConfigDataDivineWeaponInfo _0024uld();
+	ConfigDataDivineWeaponInfo _0024wmd();
 
-	ConfigDataDivineWeaponEnhanceUnitLevelInfo _0024Uld(DivineWeaponEnhanceGroupType _1, int _1);
+	ConfigDataDivineWeaponEnhanceUnitLevelInfo _0024Wmd(DivineWeaponEnhanceGroupType p1, int p2);
 
-	bool _0024vld(int _1, out int _1);
+	bool _0024xmd(int p1, out int p2);
 
-	bool _0024Vld(CharacterDivineWeaponEnhanceUnitInfo _1);
+	bool _0024Xmd(CharacterDivineWeaponEnhanceUnitInfo p1);
 
-	bool _0024wld();
+	bool _0024ymd();
 
-	bool _0024Wld(CharacterDivineWeaponEnhanceUnitInfo _1);
+	bool _0024Ymd(CharacterDivineWeaponEnhanceUnitInfo p1);
 
-	bool _0024xld();
+	bool _0024zmd();
 
-	bool _0024Xld(int _1);
+	bool _0024Zmd(int p1);
 
-	CharacterDivineWeaponInfo _0024yld();
+	CharacterDivineWeaponInfo _0024aMd();
 
-	bool _0024Yld(DivineWeaponEnhanceGroupType _1, int _1);
+	bool _0024AMd(DivineWeaponEnhanceGroupType p1, int p2);
 
-	bool _0024zld();
+	bool _0024bMd();
 
-	void _0024Zld(DivineWeaponEnhanceGroupType _1, int _1, int _1);
+	void _0024BMd(DivineWeaponEnhanceGroupType p1, int p2, int p3);
 
-	void _0024aLd();
+	void _0024cMd();
 
-	void _0024ALd(int _1);
+	void _0024CMd(int p1);
 }

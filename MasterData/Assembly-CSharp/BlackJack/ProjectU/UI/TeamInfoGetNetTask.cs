@@ -39,10 +39,10 @@ public class TeamInfoGetNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnTeamInfoGetAck(int _1, ISectionTeam _1)
+	private void OnTeamInfoGetAck(int p1, ISectionTeam p2)
 	{
-		m_result = _1;
-		m_team = _1;
+		m_result = p1;
+		m_team = p2;
 		OnTransactionComplete();
 	}
 }

@@ -19,17 +19,17 @@ public class FillColorPaintMuralRegionBtnUI : UIControllerBase
 		m_btn = GetComponent<ButtonEx>();
 	}
 
-	public void SetData(int _1, int _1)
+	public void SetData(int p1, int p2)
 	{
-		m_areaId = _1;
-		m_muralRegionId = _1;
+		m_areaId = p1;
+		m_muralRegionId = p2;
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
 		if (gameObject.activeSelf)
 		{
-			m_mainUIState.SetToUIStateExtra(_1 ? "SelectedImage" : "Unselected", true, false);
+			m_mainUIState.SetToUIStateExtra(p1 ? "SelectedImage" : "Unselected", p2: true, p3: false);
 		}
 	}
 }

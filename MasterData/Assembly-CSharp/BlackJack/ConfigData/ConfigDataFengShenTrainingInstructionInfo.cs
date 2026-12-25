@@ -24,7 +24,7 @@ public sealed class ConfigDataFengShenTrainingInstructionInfo : IMessage<ConfigD
 
 	public const int TagsFieldNumber = 4;
 
-	private static readonly FieldCodec<FengShenTrainingInstructionTag> _repeated_Tags_codec = FieldCodec.ForEnum(34u, (FengShenTrainingInstructionTag result) => (int)result, (int result) => (FengShenTrainingInstructionTag)result);
+	private static readonly FieldCodec<FengShenTrainingInstructionTag> _repeated_Tags_codec = FieldCodec.ForEnum(34u, (FengShenTrainingInstructionTag p1) => (int)p1, (int p1) => (FengShenTrainingInstructionTag)p1);
 
 	private RepeatedField<FengShenTrainingInstructionTag> Tags_ = CommonFields.DefaultFengShenTrainingInstructionTags;
 
@@ -219,7 +219,7 @@ public sealed class ConfigDataFengShenTrainingInstructionInfo : IMessage<ConfigD
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -234,7 +234,7 @@ public sealed class ConfigDataFengShenTrainingInstructionInfo : IMessage<ConfigD
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string RecordDescKey
@@ -249,7 +249,7 @@ public sealed class ConfigDataFengShenTrainingInstructionInfo : IMessage<ConfigD
 		}
 	}
 
-	public string RecordDesc => ConfigDataUtils._0024MGb(RecordDescKey);
+	public string RecordDesc => ConfigDataUtils._0024Shb(RecordDescKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFengShenTrainingInstructionInfo()
@@ -257,24 +257,24 @@ public sealed class ConfigDataFengShenTrainingInstructionInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFengShenTrainingInstructionInfo(ConfigDataFengShenTrainingInstructionInfo _1)
+	public ConfigDataFengShenTrainingInstructionInfo(ConfigDataFengShenTrainingInstructionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Type_ = _1.Type_;
-		Tags_ = _1.Tags_.Clone();
-		PropertyValueList_ = _1.PropertyValueList_.Clone();
-		NextLevel_ = _1.NextLevel_;
-		UpgradeCostGold_ = _1.UpgradeCostGold_;
-		TrainingCostMorale_ = _1.TrainingCostMorale_;
-		Level_ = _1.Level_;
-		Icon_ = _1.Icon_;
-		RecordTime_ = _1.RecordTime_;
-		RecordIcon_ = _1.RecordIcon_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		RecordDescKey_ = _1.RecordDescKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Type_ = p1.Type_;
+		Tags_ = p1.Tags_.Clone();
+		PropertyValueList_ = p1.PropertyValueList_.Clone();
+		NextLevel_ = p1.NextLevel_;
+		UpgradeCostGold_ = p1.UpgradeCostGold_;
+		TrainingCostMorale_ = p1.TrainingCostMorale_;
+		Level_ = p1.Level_;
+		Icon_ = p1.Icon_;
+		RecordTime_ = p1.RecordTime_;
+		RecordIcon_ = p1.RecordIcon_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		RecordDescKey_ = p1.RecordDescKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -284,79 +284,79 @@ public sealed class ConfigDataFengShenTrainingInstructionInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFengShenTrainingInstructionInfo);
+		return Equals(p1 as ConfigDataFengShenTrainingInstructionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFengShenTrainingInstructionInfo _1)
+	public bool Equals(ConfigDataFengShenTrainingInstructionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (!Tags_.Equals(_1.Tags_))
+		if (!Tags_.Equals(p1.Tags_))
 		{
 			return false;
 		}
-		if (!PropertyValueList_.Equals(_1.PropertyValueList_))
+		if (!PropertyValueList_.Equals(p1.PropertyValueList_))
 		{
 			return false;
 		}
-		if (NextLevel != _1.NextLevel)
+		if (NextLevel != p1.NextLevel)
 		{
 			return false;
 		}
-		if (UpgradeCostGold != _1.UpgradeCostGold)
+		if (UpgradeCostGold != p1.UpgradeCostGold)
 		{
 			return false;
 		}
-		if (TrainingCostMorale != _1.TrainingCostMorale)
+		if (TrainingCostMorale != p1.TrainingCostMorale)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (RecordTime != _1.RecordTime)
+		if (RecordTime != p1.RecordTime)
 		{
 			return false;
 		}
-		if (RecordIcon != _1.RecordIcon)
+		if (RecordIcon != p1.RecordIcon)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (RecordDescKey != _1.RecordDescKey)
+		if (RecordDescKey != p1.RecordDescKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -427,73 +427,73 @@ public sealed class ConfigDataFengShenTrainingInstructionInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Type != FengShenTrainingInstructionType.FengShenTrainingInstructionType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Type);
 		}
-		Tags_.WriteTo(_1, _repeated_Tags_codec);
-		PropertyValueList_.WriteTo(_1, _repeated_PropertyValueList_codec);
+		Tags_.WriteTo(p1, _repeated_Tags_codec);
+		PropertyValueList_.WriteTo(p1, _repeated_PropertyValueList_codec);
 		if (NextLevel != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(NextLevel);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(NextLevel);
 		}
 		if (UpgradeCostGold != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(UpgradeCostGold);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(UpgradeCostGold);
 		}
 		if (TrainingCostMorale != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(TrainingCostMorale);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(TrainingCostMorale);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(Level);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(82);
+			p1.WriteString(Icon);
 		}
 		if (RecordTime != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(RecordTime);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(RecordTime);
 		}
 		if (RecordIcon.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(RecordIcon);
+			p1.WriteRawTag(98);
+			p1.WriteString(RecordIcon);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(DescStrKey);
 		}
 		if (RecordDescKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(RecordDescKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(RecordDescKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -559,24 +559,24 @@ public sealed class ConfigDataFengShenTrainingInstructionInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFengShenTrainingInstructionInfo _1)
+	public void MergeFrom(ConfigDataFengShenTrainingInstructionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Type != FengShenTrainingInstructionType.FengShenTrainingInstructionType_None)
+		if (p1.Type != FengShenTrainingInstructionType.FengShenTrainingInstructionType_None)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
 		if (Tags_ == CommonFields.DefaultFengShenTrainingInstructionTags)
 		{
 			Tags_ = CommonFields.TempFengShenTrainingInstructionTags;
-			Tags_.Add(_1.Tags_);
+			Tags_.Add(p1.Tags_);
 			if (Tags_.Count != 0)
 			{
 				CommonFields.TempFengShenTrainingInstructionTags = new RepeatedField<FengShenTrainingInstructionTag>();
@@ -588,12 +588,12 @@ public sealed class ConfigDataFengShenTrainingInstructionInfo : IMessage<ConfigD
 		}
 		else
 		{
-			Tags_.Add(_1.Tags_);
+			Tags_.Add(p1.Tags_);
 		}
 		if (PropertyValueList_ == CommonFields.DefaultFengShenTrainingPropertyInfos)
 		{
 			PropertyValueList_ = CommonFields.TempFengShenTrainingPropertyInfos;
-			PropertyValueList_.Add(_1.PropertyValueList_);
+			PropertyValueList_.Add(p1.PropertyValueList_);
 			if (PropertyValueList_.Count != 0)
 			{
 				CommonFields.TempFengShenTrainingPropertyInfos = new RepeatedField<FengShenTrainingPropertyInfo>();
@@ -605,74 +605,74 @@ public sealed class ConfigDataFengShenTrainingInstructionInfo : IMessage<ConfigD
 		}
 		else
 		{
-			PropertyValueList_.Add(_1.PropertyValueList_);
+			PropertyValueList_.Add(p1.PropertyValueList_);
 		}
-		if (_1.NextLevel != 0)
+		if (p1.NextLevel != 0)
 		{
-			NextLevel = _1.NextLevel;
+			NextLevel = p1.NextLevel;
 		}
-		if (_1.UpgradeCostGold != 0)
+		if (p1.UpgradeCostGold != 0)
 		{
-			UpgradeCostGold = _1.UpgradeCostGold;
+			UpgradeCostGold = p1.UpgradeCostGold;
 		}
-		if (_1.TrainingCostMorale != 0)
+		if (p1.TrainingCostMorale != 0)
 		{
-			TrainingCostMorale = _1.TrainingCostMorale;
+			TrainingCostMorale = p1.TrainingCostMorale;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.RecordTime != 0)
+		if (p1.RecordTime != 0)
 		{
-			RecordTime = _1.RecordTime;
+			RecordTime = p1.RecordTime;
 		}
-		if (_1.RecordIcon.Length != 0)
+		if (p1.RecordIcon.Length != 0)
 		{
-			RecordIcon = _1.RecordIcon;
+			RecordIcon = p1.RecordIcon;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.RecordDescKey.Length != 0)
+		if (p1.RecordDescKey.Length != 0)
 		{
-			RecordDescKey = _1.RecordDescKey;
+			RecordDescKey = p1.RecordDescKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Type_ = (FengShenTrainingInstructionType)_1.ReadEnum();
+				Type_ = (FengShenTrainingInstructionType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (Tags_ == CommonFields.DefaultFengShenTrainingInstructionTags)
 				{
 					Tags_ = CommonFields.TempFengShenTrainingInstructionTags;
-					Tags_.AddEntriesFrom(_1, _repeated_Tags_codec);
+					Tags_.AddEntriesFrom(p1, _repeated_Tags_codec);
 					if (Tags_.Count != 0)
 					{
 						CommonFields.TempFengShenTrainingInstructionTags = new RepeatedField<FengShenTrainingInstructionTag>();
@@ -684,14 +684,14 @@ public sealed class ConfigDataFengShenTrainingInstructionInfo : IMessage<ConfigD
 				}
 				else
 				{
-					Tags_.AddEntriesFrom(_1, _repeated_Tags_codec);
+					Tags_.AddEntriesFrom(p1, _repeated_Tags_codec);
 				}
 				break;
 			case 42u:
 				if (PropertyValueList_ == CommonFields.DefaultFengShenTrainingPropertyInfos)
 				{
 					PropertyValueList_ = CommonFields.TempFengShenTrainingPropertyInfos;
-					PropertyValueList_.AddEntriesFrom(_1, _repeated_PropertyValueList_codec);
+					PropertyValueList_.AddEntriesFrom(p1, _repeated_PropertyValueList_codec);
 					if (PropertyValueList_.Count != 0)
 					{
 						CommonFields.TempFengShenTrainingPropertyInfos = new RepeatedField<FengShenTrainingPropertyInfo>();
@@ -703,38 +703,38 @@ public sealed class ConfigDataFengShenTrainingInstructionInfo : IMessage<ConfigD
 				}
 				else
 				{
-					PropertyValueList_.AddEntriesFrom(_1, _repeated_PropertyValueList_codec);
+					PropertyValueList_.AddEntriesFrom(p1, _repeated_PropertyValueList_codec);
 				}
 				break;
 			case 48u:
-				NextLevel = _1.ReadInt32();
+				NextLevel = p1.ReadInt32();
 				break;
 			case 56u:
-				UpgradeCostGold = _1.ReadInt32();
+				UpgradeCostGold = p1.ReadInt32();
 				break;
 			case 64u:
-				TrainingCostMorale = _1.ReadInt32();
+				TrainingCostMorale = p1.ReadInt32();
 				break;
 			case 72u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 82u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 88u:
-				RecordTime = _1.ReadInt32();
+				RecordTime = p1.ReadInt32();
 				break;
 			case 98u:
-				RecordIcon = string.Intern(_1.ReadString());
+				RecordIcon = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				RecordDescKey = string.Intern(_1.ReadString());
+				RecordDescKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

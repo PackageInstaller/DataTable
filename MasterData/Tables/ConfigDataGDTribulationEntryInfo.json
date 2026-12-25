@@ -300,6 +300,8 @@
   },
   {
     "ID": 5,
+    "IsResident": true,
+    "KillEffectId": 21,
     "ActivityID": 267003,
     "Levelds": [
       7001,
@@ -358,7 +360,7 @@
     "BossCreditGroupId": 5,
     "SeaonRankRewardGroupID": 5,
     "BossBattleRankType": "RankingListType_GDTribulationLS",
-    "ESType": "EquipSeparatorType_GDTribulation5",
+    "ESType": "EquipSeparatorType_GDTribulationRS05",
     "TianDiJourneyIcon1": "Assets/GameProject/RuntimeAssets/UI/UIImage/BadgeImage_ABS/Licheng_SJ06.png@Licheng_SJ06",
     "TianDiJourneyIcon2": "Assets/GameProject/RuntimeAssets/UI/UIImage/BadgeImage_ABS/NoTag/CourseActivityIcon_267003.png@CourseActivityIcon_267003",
     "BossMapResPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/ShenMoJieQiPrefab_ABS/S5/S5UltimateUIPrefab.prefab",

@@ -31,16 +31,16 @@ public class ResonancePieceItemUIController : UIControllerBase
 
 	public void Init()
 	{
-		m_scrollItemCtrl.Init(this, _1: false);
+		m_scrollItemCtrl.Init(this, p2: false);
 		EventOnButtonClick = null;
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollItemCtrl = m_scrollItemCtrl;
-		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, _1);
+		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, p1);
 	}
 
 	public int GetIndex()
@@ -48,13 +48,13 @@ public class ResonancePieceItemUIController : UIControllerBase
 		return m_scrollItemCtrl.ItemIndex;
 	}
 
-	public void UpdateItem(BagItem _1, bool _1)
+	public void UpdateItem(BagItem p1, bool p2)
 	{
-		m_item = _1;
+		m_item = p1;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_item.m_itemId);
 		m_image.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		m_valueText.SetTextSafely(m_item.m_count);
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Select" : "Unselect");
+		m_stateCtrl.SetToUIStateExtra(p2 ? "Select" : "Unselect");
 	}
 
 	private void OnButtonClick()

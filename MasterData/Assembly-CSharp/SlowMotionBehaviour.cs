@@ -19,21 +19,21 @@ public class SlowMotionBehaviour : PlayableBehaviour
 
 	private E_STATE meState;
 
-	public override void OnPlayableCreate(Playable _1)
+	public override void OnPlayableCreate(Playable p1)
 	{
 		Debug.Log("[SlowMotion] Init.");
-		director = _1.GetGraph().GetResolver() as PlayableDirector;
+		director = p1.GetGraph().GetResolver() as PlayableDirector;
 	}
 
-	public override void OnBehaviourPlay(Playable _1, FrameData _1)
+	public override void OnBehaviourPlay(Playable p1, FrameData p2)
 	{
 		meState = E_STATE.E_PLAY;
 		Debug.Log("[SlowMotion] Play.");
 		Singleton<TimeScaleManager>.Instance.SetOverrideTimeScale(EOverrideTimeScaleStackId.UnityTimeLine_SlowMotionBehaviour, mfSpeed);
-		base.OnBehaviourPlay(_1, _1);
+		base.OnBehaviourPlay(p1, p2);
 	}
 
-	public override void OnBehaviourPause(Playable _1, FrameData _1)
+	public override void OnBehaviourPause(Playable p1, FrameData p2)
 	{
 		if (meState == E_STATE.E_PLAY)
 		{
@@ -43,7 +43,7 @@ public class SlowMotionBehaviour : PlayableBehaviour
 		}
 	}
 
-	public override void OnPlayableDestroy(Playable _1)
+	public override void OnPlayableDestroy(Playable p1)
 	{
 		Singleton<TimeScaleManager>.Instance.ClearOverrideTimeScale();
 	}

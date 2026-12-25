@@ -108,7 +108,7 @@ public sealed class ConfigDataCharacterPerformanceInfo : IMessage<ConfigDataChar
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescStrKey
@@ -123,7 +123,7 @@ public sealed class ConfigDataCharacterPerformanceInfo : IMessage<ConfigDataChar
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024Shb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string WordStrKey
@@ -138,7 +138,7 @@ public sealed class ConfigDataCharacterPerformanceInfo : IMessage<ConfigDataChar
 		}
 	}
 
-	public string Word => ConfigDataUtils._0024MGb(WordStrKey);
+	public string Word => ConfigDataUtils._0024Shb(WordStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterPerformanceInfo()
@@ -146,17 +146,17 @@ public sealed class ConfigDataCharacterPerformanceInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterPerformanceInfo(ConfigDataCharacterPerformanceInfo _1)
+	public ConfigDataCharacterPerformanceInfo(ConfigDataCharacterPerformanceInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockValue_ = _1.UnlockValue_.Clone();
-		Animation_ = _1.Animation_;
-		Voice_ = _1.Voice_;
-		NameStrKey_ = _1.NameStrKey_;
-		UnlockDescStrKey_ = _1.UnlockDescStrKey_;
-		WordStrKey_ = _1.WordStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockValue_ = p1.UnlockValue_.Clone();
+		Animation_ = p1.Animation_;
+		Voice_ = p1.Voice_;
+		NameStrKey_ = p1.NameStrKey_;
+		UnlockDescStrKey_ = p1.UnlockDescStrKey_;
+		WordStrKey_ = p1.WordStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ConfigDataCharacterPerformanceInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterPerformanceInfo);
+		return Equals(p1 as ConfigDataCharacterPerformanceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterPerformanceInfo _1)
+	public bool Equals(ConfigDataCharacterPerformanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UnlockValue_.Equals(_1.UnlockValue_))
+		if (!UnlockValue_.Equals(p1.UnlockValue_))
 		{
 			return false;
 		}
-		if (Animation != _1.Animation)
+		if (Animation != p1.Animation)
 		{
 			return false;
 		}
-		if (Voice != _1.Voice)
+		if (Voice != p1.Voice)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (UnlockDescStrKey != _1.UnlockDescStrKey)
+		if (UnlockDescStrKey != p1.UnlockDescStrKey)
 		{
 			return false;
 		}
-		if (WordStrKey != _1.WordStrKey)
+		if (WordStrKey != p1.WordStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -256,42 +256,42 @@ public sealed class ConfigDataCharacterPerformanceInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UnlockValue_.WriteTo(_1, _repeated_UnlockValue_codec);
+		UnlockValue_.WriteTo(p1, _repeated_UnlockValue_codec);
 		if (Animation.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Animation);
+			p1.WriteRawTag(34);
+			p1.WriteString(Animation);
 		}
 		if (Voice.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Voice);
+			p1.WriteRawTag(42);
+			p1.WriteString(Voice);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(NameStrKey);
 		}
 		if (UnlockDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(UnlockDescStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(UnlockDescStrKey);
 		}
 		if (WordStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(WordStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(WordStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -332,20 +332,20 @@ public sealed class ConfigDataCharacterPerformanceInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterPerformanceInfo _1)
+	public void MergeFrom(ConfigDataCharacterPerformanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UnlockValue_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockValue_ = CommonFields.TempConditionInfos;
-			UnlockValue_.Add(_1.UnlockValue_);
+			UnlockValue_.Add(p1.UnlockValue_);
 			if (UnlockValue_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -357,50 +357,50 @@ public sealed class ConfigDataCharacterPerformanceInfo : IMessage<ConfigDataChar
 		}
 		else
 		{
-			UnlockValue_.Add(_1.UnlockValue_);
+			UnlockValue_.Add(p1.UnlockValue_);
 		}
-		if (_1.Animation.Length != 0)
+		if (p1.Animation.Length != 0)
 		{
-			Animation = _1.Animation;
+			Animation = p1.Animation;
 		}
-		if (_1.Voice.Length != 0)
+		if (p1.Voice.Length != 0)
 		{
-			Voice = _1.Voice;
+			Voice = p1.Voice;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.UnlockDescStrKey.Length != 0)
+		if (p1.UnlockDescStrKey.Length != 0)
 		{
-			UnlockDescStrKey = _1.UnlockDescStrKey;
+			UnlockDescStrKey = p1.UnlockDescStrKey;
 		}
-		if (_1.WordStrKey.Length != 0)
+		if (p1.WordStrKey.Length != 0)
 		{
-			WordStrKey = _1.WordStrKey;
+			WordStrKey = p1.WordStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (UnlockValue_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockValue_ = CommonFields.TempConditionInfos;
-					UnlockValue_.AddEntriesFrom(_1, _repeated_UnlockValue_codec);
+					UnlockValue_.AddEntriesFrom(p1, _repeated_UnlockValue_codec);
 					if (UnlockValue_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -412,23 +412,23 @@ public sealed class ConfigDataCharacterPerformanceInfo : IMessage<ConfigDataChar
 				}
 				else
 				{
-					UnlockValue_.AddEntriesFrom(_1, _repeated_UnlockValue_codec);
+					UnlockValue_.AddEntriesFrom(p1, _repeated_UnlockValue_codec);
 				}
 				break;
 			case 34u:
-				Animation = string.Intern(_1.ReadString());
+				Animation = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				Voice = string.Intern(_1.ReadString());
+				Voice = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				UnlockDescStrKey = string.Intern(_1.ReadString());
+				UnlockDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				WordStrKey = string.Intern(_1.ReadString());
+				WordStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

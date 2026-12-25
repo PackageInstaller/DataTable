@@ -46,10 +46,10 @@ public class OPATFaBaoShowUIController : OPATPanelBaseUIController
 		}
 	}
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		ConfigDataOperationalActivityExtension configDataOperationalActivityExtension = ConfigDataLoader.Instance.GetConfigDataOperationalActivityExtension(_1._0024QIe().ID);
+		base.UpdateInfo(p1);
+		ConfigDataOperationalActivityExtension configDataOperationalActivityExtension = ConfigDataLoader.Instance.GetConfigDataOperationalActivityExtension(p1._0024Fke().ID);
 		if (configDataOperationalActivityExtension != null)
 		{
 			string[] array = configDataOperationalActivityExtension.StrParam1.Split('|');
@@ -60,27 +60,27 @@ public class OPATFaBaoShowUIController : OPATPanelBaseUIController
 			SetTextValue(m_info3, (num > 3) ? array[3] : string.Empty);
 			if (m_timeText != null)
 			{
-				m_timeText.text = OperateActivityUIUtil.GetTimeStr(_1);
+				m_timeText.text = OperateActivityUIUtil.GetTimeStr(p1);
 			}
 		}
 	}
 
-	private void SetTextValue(Text _1, string _1)
+	private void SetTextValue(Text p1, string p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p2))
 		{
-			_1.transform.parent.SetActiveSafely(_1: false);
+			p1.transform.parent.SetActiveSafely(p2: false);
 			return;
 		}
-		_1.transform.parent.SetActiveSafely(_1: true);
+		p1.transform.parent.SetActiveSafely(p2: true);
 		try
 		{
-			StringTableId stringTableId = (StringTableId)Enum.Parse(typeof(StringTableId), _1);
-			_1.text = ConfigDataUtils._0024nGb(stringTableId);
+			StringTableId p3 = (StringTableId)Enum.Parse(typeof(StringTableId), p2);
+			p1.text = ConfigDataUtils._0024thb(p3);
 		}
 		catch (Exception ex)
 		{

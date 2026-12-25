@@ -21,12 +21,12 @@ public class SoulPropItemUp : UIControllerBase
 	[AutoBind("./AddValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_sucValueNext;
 
-	public void ShowProp(PropertiesId _1, int _1, int _1)
+	public void ShowProp(PropertiesId p1, int p2, int p3)
 	{
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		m_title.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-		UIUtility.SetCharacterPropImg(m_imgProp, _1);
-		m_sucValuePre.text = CharacterUtil.GetPropertyValueById((int)_1, _1);
-		m_sucValueNext.text = CharacterUtil.GetPropertyValueById((int)_1, _1);
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
+		m_title.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+		UIUtility.SetCharacterPropImg(m_imgProp, p1);
+		m_sucValuePre.text = CharacterUtil.GetPropertyValueById((int)p1, p2);
+		m_sucValueNext.text = CharacterUtil.GetPropertyValueById((int)p1, p3);
 	}
 }

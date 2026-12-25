@@ -106,16 +106,16 @@ public sealed class BattleFormationArchiveUpdateAck : IMessage<BattleFormationAr
 	}
 
 	[DebuggerNonUserCode]
-	public BattleFormationArchiveUpdateAck(BattleFormationArchiveUpdateAck _1)
+	public BattleFormationArchiveUpdateAck(BattleFormationArchiveUpdateAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		BattleFormationArchiveType_ = _1.BattleFormationArchiveType_;
-		FormationCharIds_ = _1.FormationCharIds_.Clone();
-		BattleAssistId_ = _1.BattleAssistId_;
-		ForceActionOrderCharIds_ = _1.ForceActionOrderCharIds_.Clone();
-		ReInforceItems_ = _1.ReInforceItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		BattleFormationArchiveType_ = p1.BattleFormationArchiveType_;
+		FormationCharIds_ = p1.FormationCharIds_.Clone();
+		BattleAssistId_ = p1.BattleAssistId_;
+		ForceActionOrderCharIds_ = p1.ForceActionOrderCharIds_.Clone();
+		ReInforceItems_ = p1.ReInforceItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,47 +125,47 @@ public sealed class BattleFormationArchiveUpdateAck : IMessage<BattleFormationAr
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BattleFormationArchiveUpdateAck);
+		return Equals(p1 as BattleFormationArchiveUpdateAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BattleFormationArchiveUpdateAck _1)
+	public bool Equals(BattleFormationArchiveUpdateAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (BattleFormationArchiveType != _1.BattleFormationArchiveType)
+		if (BattleFormationArchiveType != p1.BattleFormationArchiveType)
 		{
 			return false;
 		}
-		if (!FormationCharIds_.Equals(_1.FormationCharIds_))
+		if (!FormationCharIds_.Equals(p1.FormationCharIds_))
 		{
 			return false;
 		}
-		if (BattleAssistId != _1.BattleAssistId)
+		if (BattleAssistId != p1.BattleAssistId)
 		{
 			return false;
 		}
-		if (!ForceActionOrderCharIds_.Equals(_1.ForceActionOrderCharIds_))
+		if (!ForceActionOrderCharIds_.Equals(p1.ForceActionOrderCharIds_))
 		{
 			return false;
 		}
-		if (!ReInforceItems_.Equals(_1.ReInforceItems_))
+		if (!ReInforceItems_.Equals(p1.ReInforceItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,29 +201,29 @@ public sealed class BattleFormationArchiveUpdateAck : IMessage<BattleFormationAr
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (BattleFormationArchiveType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BattleFormationArchiveType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BattleFormationArchiveType);
 		}
-		FormationCharIds_.WriteTo(_1, _repeated_FormationCharIds_codec);
+		FormationCharIds_.WriteTo(p1, _repeated_FormationCharIds_codec);
 		if (BattleAssistId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BattleAssistId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BattleAssistId);
 		}
-		ForceActionOrderCharIds_.WriteTo(_1, _repeated_ForceActionOrderCharIds_codec);
-		ReInforceItems_.WriteTo(_1, _repeated_ReInforceItems_codec);
+		ForceActionOrderCharIds_.WriteTo(p1, _repeated_ForceActionOrderCharIds_codec);
+		ReInforceItems_.WriteTo(p1, _repeated_ReInforceItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -254,59 +254,59 @@ public sealed class BattleFormationArchiveUpdateAck : IMessage<BattleFormationAr
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BattleFormationArchiveUpdateAck _1)
+	public void MergeFrom(BattleFormationArchiveUpdateAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.BattleFormationArchiveType != 0)
+			if (p1.BattleFormationArchiveType != 0)
 			{
-				BattleFormationArchiveType = _1.BattleFormationArchiveType;
+				BattleFormationArchiveType = p1.BattleFormationArchiveType;
 			}
-			FormationCharIds_.Add(_1.FormationCharIds_);
-			if (_1.BattleAssistId != 0)
+			FormationCharIds_.Add(p1.FormationCharIds_);
+			if (p1.BattleAssistId != 0)
 			{
-				BattleAssistId = _1.BattleAssistId;
+				BattleAssistId = p1.BattleAssistId;
 			}
-			ForceActionOrderCharIds_.Add(_1.ForceActionOrderCharIds_);
-			ReInforceItems_.Add(_1.ReInforceItems_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ForceActionOrderCharIds_.Add(p1.ForceActionOrderCharIds_);
+			ReInforceItems_.Add(p1.ReInforceItems_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				BattleFormationArchiveType = _1.ReadInt32();
+				BattleFormationArchiveType = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				FormationCharIds_.AddEntriesFrom(_1, _repeated_FormationCharIds_codec);
+				FormationCharIds_.AddEntriesFrom(p1, _repeated_FormationCharIds_codec);
 				break;
 			case 32u:
-				BattleAssistId = _1.ReadInt32();
+				BattleAssistId = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
-				ForceActionOrderCharIds_.AddEntriesFrom(_1, _repeated_ForceActionOrderCharIds_codec);
+				ForceActionOrderCharIds_.AddEntriesFrom(p1, _repeated_ForceActionOrderCharIds_codec);
 				break;
 			case 50u:
-				ReInforceItems_.AddEntriesFrom(_1, _repeated_ReInforceItems_codec);
+				ReInforceItems_.AddEntriesFrom(p1, _repeated_ReInforceItems_codec);
 				break;
 			}
 		}

@@ -56,26 +56,26 @@ public class BattleGridPrefab : BattleGridBase, ITickable
 		}
 	}
 
-	public BattleGridPrefab(GameObject _1)
+	public BattleGridPrefab(GameObject p1)
 	{
-		m_gameObject = _1;
+		m_gameObject = p1;
 		m_position = m_gameObject.transform.position;
 	}
 
-	public void UpdateGridPosition(Vector3 _1)
+	public void UpdateGridPosition(Vector3 p1)
 	{
-		m_gameObject.transform.position = _1 + Offset;
+		m_gameObject.transform.position = p1 + Offset;
 	}
 
-	public void SetParent(Transform _1)
+	public void SetParent(Transform p1)
 	{
-		if (m_gameObject.transform.parent != _1)
+		if (m_gameObject.transform.parent != p1)
 		{
-			m_gameObject.transform.SetParent(_1, worldPositionStays: false);
+			m_gameObject.transform.SetParent(p1, worldPositionStays: false);
 		}
 	}
 
-	protected virtual void UpdateVertexColor(Color _1)
+	protected virtual void UpdateVertexColor(Color p1)
 	{
 		if (DecalMeshFilter.mesh.vertexCount != m_vertexCount)
 		{
@@ -90,14 +90,14 @@ public class BattleGridPrefab : BattleGridBase, ITickable
 			}
 			for (int i = 0; i < m_vertexCount; i++)
 			{
-				m_colors.Add(_1);
+				m_colors.Add(p1);
 			}
 		}
 		else
 		{
 			for (int j = 0; j < m_vertexCount; j++)
 			{
-				m_colors.set_Item(j, _1);
+				m_colors.set_Item(j, p1);
 			}
 		}
 		DecalMeshFilter.mesh.SetColors(m_colors);

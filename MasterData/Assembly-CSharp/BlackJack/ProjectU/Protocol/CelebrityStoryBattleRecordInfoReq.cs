@@ -78,13 +78,13 @@ public sealed class CelebrityStoryBattleRecordInfoReq : IMessage<CelebrityStoryB
 	}
 
 	[DebuggerNonUserCode]
-	public CelebrityStoryBattleRecordInfoReq(CelebrityStoryBattleRecordInfoReq _1)
+	public CelebrityStoryBattleRecordInfoReq(CelebrityStoryBattleRecordInfoReq p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		EntryId_ = _1.EntryId_;
-		SubRank_ = _1.SubRank_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		EntryId_ = p1.EntryId_;
+		SubRank_ = p1.SubRank_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class CelebrityStoryBattleRecordInfoReq : IMessage<CelebrityStoryB
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CelebrityStoryBattleRecordInfoReq);
+		return Equals(p1 as CelebrityStoryBattleRecordInfoReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CelebrityStoryBattleRecordInfoReq _1)
+	public bool Equals(CelebrityStoryBattleRecordInfoReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (SubRank != _1.SubRank)
+		if (SubRank != p1.SubRank)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class CelebrityStoryBattleRecordInfoReq : IMessage<CelebrityStoryB
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(18);
+			p1.WriteString(UserId);
 		}
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EntryId);
 		}
 		if (SubRank != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SubRank);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SubRank);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class CelebrityStoryBattleRecordInfoReq : IMessage<CelebrityStoryB
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CelebrityStoryBattleRecordInfoReq _1)
+	public void MergeFrom(CelebrityStoryBattleRecordInfoReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.SubRank != 0)
+			if (p1.SubRank != 0)
 			{
-				SubRank = _1.SubRank;
+				SubRank = p1.SubRank;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 18u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 24u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 32u:
-				SubRank = _1.ReadInt32();
+				SubRank = p1.ReadInt32();
 				break;
 			}
 		}

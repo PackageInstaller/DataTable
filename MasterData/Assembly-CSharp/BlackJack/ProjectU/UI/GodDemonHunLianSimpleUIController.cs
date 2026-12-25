@@ -29,19 +29,19 @@ public class GodDemonHunLianSimpleUIController : UIControllerBase
 	[AutoBind("./PropertyGroup/Defense/PropertyRoot", AutoBindAttribute.InitState.NotInit, false)]
 	public Transform m_defenseSignParent;
 
-	public static GodDemonHunLianSimpleUIController Bind(Transform _1)
+	public static GodDemonHunLianSimpleUIController Bind(Transform p1)
 	{
-		if (null == _1)
+		if (null == p1)
 		{
 			return null;
 		}
 		GodDemonHunLianSimpleUIController godDemonHunLianSimpleUIController = null;
-		if (_1.childCount > 0)
+		if (p1.childCount > 0)
 		{
-			godDemonHunLianSimpleUIController = _1.GetChild(0).GetComponent<GodDemonHunLianSimpleUIController>();
+			godDemonHunLianSimpleUIController = p1.GetChild(0).GetComponent<GodDemonHunLianSimpleUIController>();
 			if (null == godDemonHunLianSimpleUIController)
 			{
-				godDemonHunLianSimpleUIController = _1.GetComponentInChildren<GodDemonHunLianSimpleUIController>();
+				godDemonHunLianSimpleUIController = p1.GetComponentInChildren<GodDemonHunLianSimpleUIController>();
 			}
 		}
 		if (null != godDemonHunLianSimpleUIController)
@@ -53,7 +53,7 @@ public class GodDemonHunLianSimpleUIController : UIControllerBase
 		{
 			return null;
 		}
-		return GameObjectUtility.AddControllerToGameObject<GodDemonHunLianSimpleUIController>(GameObjectUtility.CloneGameObject(asset, _1));
+		return GameObjectUtility.AddControllerToGameObject<GodDemonHunLianSimpleUIController>(GameObjectUtility.CloneGameObject(asset, p1));
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -71,20 +71,20 @@ public class GodDemonHunLianSimpleUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(CharSimpleInfo _1)
+	public void UpdateView(CharSimpleInfo p1)
 	{
-		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-		if (_1 != null)
+		ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
+		if (p1 != null)
 		{
-			m_slotRatioCtrl.UpdateView(_1);
-			int attackSlotAddCharNum = GodDemonUIUtil.GetAttackSlotAddCharNum(_1);
-			ActorSign attackSlotAddSign = GodDemonUIUtil.GetAttackSlotAddSign(_1);
+			m_slotRatioCtrl.UpdateView(p1);
+			int attackSlotAddCharNum = GodDemonUIUtil.GetAttackSlotAddCharNum(p1);
+			ActorSign attackSlotAddSign = GodDemonUIUtil.GetAttackSlotAddSign(p1);
 			for (int i = 0; i < m_attackSignList.Count; i++)
 			{
 				m_attackSignList.get_Item(i).UpdateView(attackSlotAddSign, i >= attackSlotAddCharNum);
 			}
-			int defenseSlotAddCharNum = GodDemonUIUtil.GetDefenseSlotAddCharNum(_1);
-			ActorSign defenseSlotAddSign = GodDemonUIUtil.GetDefenseSlotAddSign(_1);
+			int defenseSlotAddCharNum = GodDemonUIUtil.GetDefenseSlotAddCharNum(p1);
+			ActorSign defenseSlotAddSign = GodDemonUIUtil.GetDefenseSlotAddSign(p1);
 			for (int j = 0; j < m_defendSignList.Count; j++)
 			{
 				m_defendSignList.get_Item(j).UpdateView(defenseSlotAddSign, j >= defenseSlotAddCharNum);
@@ -92,20 +92,20 @@ public class GodDemonHunLianSimpleUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(StaticActor _1, List<int> _1 = null)
+	public void UpdateView(StaticActor p1, List<int> p2 = null)
 	{
-		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-		if (_1 != null)
+		ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
+		if (p1 != null)
 		{
-			m_slotRatioCtrl.UpdateView(_1, _1);
-			int attackSlotAddCharNum = GodDemonUIUtil.GetAttackSlotAddCharNum(_1);
-			ActorSign attackSlotAddSign = GodDemonUIUtil.GetAttackSlotAddSign(_1);
+			m_slotRatioCtrl.UpdateView(p1, p2);
+			int attackSlotAddCharNum = GodDemonUIUtil.GetAttackSlotAddCharNum(p1);
+			ActorSign attackSlotAddSign = GodDemonUIUtil.GetAttackSlotAddSign(p1);
 			for (int i = 0; i < m_attackSignList.Count; i++)
 			{
 				m_attackSignList.get_Item(i).UpdateView(attackSlotAddSign, i >= attackSlotAddCharNum);
 			}
-			int defenseSlotAddCharNum = GodDemonUIUtil.GetDefenseSlotAddCharNum(_1);
-			ActorSign defenseSlotAddSign = GodDemonUIUtil.GetDefenseSlotAddSign(_1);
+			int defenseSlotAddCharNum = GodDemonUIUtil.GetDefenseSlotAddCharNum(p1);
+			ActorSign defenseSlotAddSign = GodDemonUIUtil.GetDefenseSlotAddSign(p1);
 			for (int j = 0; j < m_defendSignList.Count; j++)
 			{
 				m_defendSignList.get_Item(j).UpdateView(defenseSlotAddSign, j >= defenseSlotAddCharNum);
@@ -113,20 +113,20 @@ public class GodDemonHunLianSimpleUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(BattleActorChar _1, List<int> _1)
+	public void UpdateView(BattleActorChar p1, List<int> p2)
 	{
-		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-		if (_1 != null)
+		ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
+		if (p1 != null)
 		{
-			m_slotRatioCtrl.UpdateView(_1, _1);
-			int attackSlotAddCharNum = GodDemonUIUtil.GetAttackSlotAddCharNum(_1);
-			ActorSign attackSlotAddSign = GodDemonUIUtil.GetAttackSlotAddSign(_1);
+			m_slotRatioCtrl.UpdateView(p1, p2);
+			int attackSlotAddCharNum = GodDemonUIUtil.GetAttackSlotAddCharNum(p1);
+			ActorSign attackSlotAddSign = GodDemonUIUtil.GetAttackSlotAddSign(p1);
 			for (int i = 0; i < m_attackSignList.Count; i++)
 			{
 				m_attackSignList.get_Item(i).UpdateView(attackSlotAddSign, i >= attackSlotAddCharNum);
 			}
-			int defenseSlotAddCharNum = GodDemonUIUtil.GetDefenseSlotAddCharNum(_1);
-			ActorSign defenseSlotAddSign = GodDemonUIUtil.GetDefenseSlotAddSign(_1);
+			int defenseSlotAddCharNum = GodDemonUIUtil.GetDefenseSlotAddCharNum(p1);
+			ActorSign defenseSlotAddSign = GodDemonUIUtil.GetDefenseSlotAddSign(p1);
 			for (int j = 0; j < m_defendSignList.Count; j++)
 			{
 				m_defendSignList.get_Item(j).UpdateView(defenseSlotAddSign, j >= defenseSlotAddCharNum);

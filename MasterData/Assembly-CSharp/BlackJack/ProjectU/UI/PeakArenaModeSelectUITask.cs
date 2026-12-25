@@ -38,28 +38,28 @@ public class PeakArenaModeSelectUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PeakArenaModeSelectUITask StartTask(Action _1)
+	public static PeakArenaModeSelectUITask StartTask(Action p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("PeakArenaModeSelectUITask");
-		uIIntentCustom.SetParam("p0", _1);
+		uIIntentCustom.SetParam("p0", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as PeakArenaModeSelectUITask;
 	}
 
-	public PeakArenaModeSelectUITask(string _1)
+	public PeakArenaModeSelectUITask(string p1)
 		: base("PeakArenaModeSelectUITask")
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -88,9 +88,9 @@ public class PeakArenaModeSelectUITask : UITask
 		m_mainCtrl = m_uiCtrlArray[0] as PeakArenaModeSelectUICtrl;
 		if (m_mainCtrl != null)
 		{
-			m_mainCtrl.SetToggleValueChangedListener("m_toggle", (UIControllerBase uIControllerBase, bool flag) =>
+			m_mainCtrl.SetToggleValueChangedListener("m_toggle", (UIControllerBase p1, bool p2) =>
 			{
-				OnToggleClick(flag);
+				OnToggleClick(p2);
 			});
 			m_mainCtrl.SetButtonClickListener("m_closeButton", OnCloseClick);
 			m_mainCtrl.SetButtonClickListener("m_blackBGButton", OnCloseClick);
@@ -104,25 +104,25 @@ public class PeakArenaModeSelectUITask : UITask
 
 	protected override void UpdateView()
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		m_mainCtrl.m_toggle.isOn = LocalUserConfig.Instance.Data.PeakArenaMultiSelectOpen;
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		ActionOnSelectEnd = _1.GetClassParam<Action>("p0");
-		_1.RemoveParam("p0");
+		ActionOnSelectEnd = p1.GetClassParam<Action>("p0");
+		p1.RemoveParam("p0");
 	}
 
-	private void OnToggleClick(bool _1)
+	private void OnToggleClick(bool p1)
 	{
-		LocalUserConfig.Instance.Data.PeakArenaMultiSelectOpen = _1;
+		LocalUserConfig.Instance.Data.PeakArenaMultiSelectOpen = p1;
 		LocalUserConfig.Instance.Save();
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

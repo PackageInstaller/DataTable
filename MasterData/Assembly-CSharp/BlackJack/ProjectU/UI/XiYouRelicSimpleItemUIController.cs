@@ -41,9 +41,9 @@ public class XiYouRelicSimpleItemUIController : UIControllerBase
 
 	public event Action<XiYouRelicSimpleItemUIController> EventOnClickItem;
 
-	public static XiYouRelicSimpleItemUIController CreateUIController(Transform _1)
+	public static XiYouRelicSimpleItemUIController CreateUIController(Transform p1)
 	{
-		return UIUtility.CreateUIController<XiYouRelicSimpleItemUIController>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/XiYouJiUIPrefab_ABS/XiYouRelicSimpleItemPrefab.prefab", _1);
+		return UIUtility.CreateUIController<XiYouRelicSimpleItemUIController>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/XiYouJiUIPrefab_ABS/XiYouRelicSimpleItemPrefab.prefab", p1);
 	}
 
 	public void Init()
@@ -52,34 +52,34 @@ public class XiYouRelicSimpleItemUIController : UIControllerBase
 		m_descText.OnLinkClick.AddListener(OnContentLinkTextClick);
 	}
 
-	public void UpdateView(XiyouRelicInfo _1, bool _1 = true)
+	public void UpdateView(XiyouRelicInfo p1, bool p2 = true)
 	{
-		UpdateView(_1._0024Rnb(), _1);
+		UpdateView(p1._0024XNb(), p2);
 	}
 
-	public void UpdateView(int _1, bool _1 = true)
+	public void UpdateView(int p1, bool p2 = true)
 	{
-		ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRelicsInfo(_1);
-		UpdateView(configDataXiyouRelicsInfo, _1);
+		ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRelicsInfo(p1);
+		UpdateView(configDataXiyouRelicsInfo, p2);
 	}
 
-	public void UpdateView(ConfigDataXiyouRelicsInfo _1, bool _1 = true)
+	public void UpdateView(ConfigDataXiyouRelicsInfo p1, bool p2 = true)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.ItemId);
 		m_nameText.text = configDataItemInfo.ItemName;
 		m_descText.SetContentText(configDataItemInfo.ItemDesc);
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		XiYouRogueUIUtil.SetRelicRarityImage(configDataItemInfo.Rarity, m_rarityImage, null);
 		m_rarityStateCtrl.SetToUIStateExtra(UIUtility.GetRarityStateName(configDataItemInfo.Rarity));
-		if (_1)
+		if (p2)
 		{
 			m_descScrollRect.ScrollToTop();
 		}
 	}
 
-	public void SetSelected(bool _1, bool _1)
+	public void SetSelected(bool p1, bool p2)
 	{
-		m_selectStateCtrl.SetToUIStateExtra(_1 ? "Select" : "Normal", _1);
+		m_selectStateCtrl.SetToUIStateExtra(p1 ? "Select" : "Normal", p2);
 	}
 
 	private void OnClickItem()
@@ -90,22 +90,22 @@ public class XiYouRelicSimpleItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("skill"))
+		if (p1.Equals("skill"))
 		{
-			int num = int.Parse(_1);
-			SkillTypeEnum skillTypeEnum = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(num) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
-			CommonSkillDescUITask.StartUITask(num, skillTypeEnum);
+			int p3 = int.Parse(p2);
+			SkillTypeEnum p4 = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(p3) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
+			CommonSkillDescUITask.StartUITask(p3, p4);
 		}
-		else if (_1.Equals("buff"))
+		else if (p1.Equals("buff"))
 		{
-			CommonSkillDescUITask.StartUITaskForSingleBuff(int.Parse(_1));
+			CommonSkillDescUITask.StartUITaskForSingleBuff(int.Parse(p2));
 		}
-		else if (_1.Equals("soushenCard"))
+		else if (p1.Equals("soushenCard"))
 		{
-			int num2 = int.Parse(_1);
-			SouShenCardDetailUITask.StartUITask(null, 0, num2, false, false, true);
+			int p5 = int.Parse(p2);
+			SouShenCardDetailUITask.StartUITask(null, 0, p5, p4: false, p5: false, p6: true);
 		}
 	}
 }

@@ -7,15 +7,15 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class SecretsDailyCopyDataSection : SecretsDailyCopyDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
-		SecretsDailyCopyDataSectionNtf secretsDailyCopyDataSectionNtf = _1 as SecretsDailyCopyDataSectionNtf;
-		_0024Kcb((ushort)secretsDailyCopyDataSectionNtf.Version, (ushort)secretsDailyCopyDataSectionNtf.Version);
+		SecretsDailyCopyDataSectionNtf secretsDailyCopyDataSectionNtf = p1 as SecretsDailyCopyDataSectionNtf;
+		_0024PCb((ushort)secretsDailyCopyDataSectionNtf.Version, (ushort)secretsDailyCopyDataSectionNtf.Version);
 		ClearInitedData();
 		m_dailySweepTimes = secretsDailyCopyDataSectionNtf.DailySweepTimes;
 		foreach (ProSecretsDailyCopyInfo copyInfo in secretsDailyCopyDataSectionNtf.CopyInfos)
 		{
-			m_dailyCopyInfos.Add((SecretsCopyType)copyInfo.CopyType, PBTransformer._0024nDB(copyInfo));
+			m_dailyCopyInfos.Add((SecretsCopyType)copyInfo.CopyType, PBTransformer._0024UeB(copyInfo));
 		}
 	}
 }

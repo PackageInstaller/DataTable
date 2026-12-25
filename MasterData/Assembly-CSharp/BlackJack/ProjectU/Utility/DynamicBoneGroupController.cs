@@ -13,12 +13,12 @@ public class DynamicBoneGroupController : MonoBehaviour
 		}
 	};
 
-	public void SetBoneStateEnable(string _1, bool _1)
+	public void SetBoneStateEnable(string p1, bool p2)
 	{
 		DynamicBoneDesc dynamicBoneDesc = null;
 		foreach (DynamicBoneDesc boneDesc in BoneDescList)
 		{
-			if (boneDesc.DescName == _1)
+			if (boneDesc.DescName == p1)
 			{
 				dynamicBoneDesc = boneDesc;
 				break;
@@ -32,13 +32,13 @@ public class DynamicBoneGroupController : MonoBehaviour
 		{
 			if ((bool)bone)
 			{
-				bone.enabled = _1;
+				bone.enabled = p2;
 			}
 		}
 	}
 
-	public void SetStandByEnable(bool _1)
+	public void SetStandByEnable(bool p1)
 	{
-		SetBoneStateEnable("StandBy", _1);
+		SetBoneStateEnable("StandBy", p1);
 	}
 }

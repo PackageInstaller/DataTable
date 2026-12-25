@@ -60,9 +60,9 @@ public class HomeXianLinDishUIController : UIControllerBase
 		SetButtonClickListener("m_backButton", OnBackButtonClick);
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -71,22 +71,22 @@ public class HomeXianLinDishUIController : UIControllerBase
 		return m_currChooseDishID;
 	}
 
-	public void UpdateView(int _1, List<AutoDishInfo> _1)
+	public void UpdateView(int p1, List<AutoDishInfo> p2)
 	{
-		m_currChooseDishID = _1;
+		m_currChooseDishID = p1;
 		m_dishItemPool.Deactive();
 		int num = 0;
 		int num2 = -1;
 		List<int> homeAutoDishIds = HomeUtility.GetHomeAutoDishIds();
-		foreach (AutoDishInfo item in _1)
+		foreach (AutoDishInfo item in p2)
 		{
-			HomeXianLinDishItemController homeXianLinDishItemController = m_dishItemPool.Allocate(out var _2);
-			if (_2)
+			HomeXianLinDishItemController homeXianLinDishItemController = m_dishItemPool.Allocate(out var p3);
+			if (p3)
 			{
 				homeXianLinDishItemController.RegisterDishItemClickEvent(OnDishItemClick);
 			}
 			homeXianLinDishItemController.SetLockInitState(item.m_isUnlocked);
-			if (_1 == item.m_dishID && item.m_isUnlocked)
+			if (p1 == item.m_dishID && item.m_isUnlocked)
 			{
 				homeXianLinDishItemController.SetUIState(HomeXianLinDishItemController.UIState.InuseState);
 				m_currChooseDishCtrl = homeXianLinDishItemController;
@@ -99,11 +99,11 @@ public class HomeXianLinDishUIController : UIControllerBase
 				{
 					num = num2;
 				}
-				homeXianLinDishItemController.SetRedPoint(_1: true);
+				homeXianLinDishItemController.SetRedPoint(p1: true);
 			}
 		}
-		UIUtility.SetNormalizeOfScrollIndex(m_scrollRect, num, _1.Count);
-		List<int> list = GameStaticVar.gamePlayer._0024Lbe();
+		UIUtility.SetNormalizeOfScrollIndex(m_scrollRect, num, p2.Count);
+		List<int> list = GameStaticVar.gamePlayer._0024Nce();
 		if (list.Count > 0)
 		{
 			HomeUtility.SetHomeAutoDishIds(list);
@@ -112,11 +112,11 @@ public class HomeXianLinDishUIController : UIControllerBase
 
 	private void InitDishItemPool()
 	{
-		FrameworkUnityUtil.SetGameObjectActive(m_dishItem, _1: false);
+		FrameworkUnityUtil.SetGameObjectActive(m_dishItem, p2: false);
 		m_dishItemPool.Setup(m_dishItem, m_contentTransform.gameObject);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		if (EventOnBackButtonClick != null)
 		{
@@ -124,9 +124,9 @@ public class HomeXianLinDishUIController : UIControllerBase
 		}
 	}
 
-	private void OnDishItemClick(UIControllerBase _1)
+	private void OnDishItemClick(UIControllerBase p1)
 	{
-		HomeXianLinDishItemController homeXianLinDishItemController = _1 as HomeXianLinDishItemController;
+		HomeXianLinDishItemController homeXianLinDishItemController = p1 as HomeXianLinDishItemController;
 		switch (homeXianLinDishItemController.GetUIState())
 		{
 		case HomeXianLinDishItemController.UIState.NormalState:
@@ -139,7 +139,7 @@ public class HomeXianLinDishUIController : UIControllerBase
 			m_currChooseDishCtrl = homeXianLinDishItemController;
 			break;
 		case HomeXianLinDishItemController.UIState.LockState:
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeXianLinAutoFoodLock));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeXianLinAutoFoodLock));
 			break;
 		case HomeXianLinDishItemController.UIState.InuseState:
 			break;

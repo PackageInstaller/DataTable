@@ -4,7 +4,7 @@ public class BattleBeginInfo
 {
 	public int m_randomSeed;
 
-	public BattleBeginInfo _0024aeb()
+	public BattleBeginInfo _0024FEb()
 	{
 		return new BattleBeginInfo
 		{

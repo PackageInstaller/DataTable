@@ -109,16 +109,16 @@ public sealed class ConfigDataInnerPowerLearnNeedItemInfo : IMessage<ConfigDataI
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataInnerPowerLearnNeedItemInfo(ConfigDataInnerPowerLearnNeedItemInfo _1)
+	public ConfigDataInnerPowerLearnNeedItemInfo(ConfigDataInnerPowerLearnNeedItemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharId_ = _1.CharId_;
-		NeedCharLevel_ = _1.NeedCharLevel_;
-		MainNeedItems_ = _1.MainNeedItems_.Clone();
-		Support1NeedItems_ = _1.Support1NeedItems_.Clone();
-		Support2NeedItems_ = _1.Support2NeedItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharId_ = p1.CharId_;
+		NeedCharLevel_ = p1.NeedCharLevel_;
+		MainNeedItems_ = p1.MainNeedItems_.Clone();
+		Support1NeedItems_ = p1.Support1NeedItems_.Clone();
+		Support2NeedItems_ = p1.Support2NeedItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -128,47 +128,47 @@ public sealed class ConfigDataInnerPowerLearnNeedItemInfo : IMessage<ConfigDataI
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataInnerPowerLearnNeedItemInfo);
+		return Equals(p1 as ConfigDataInnerPowerLearnNeedItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataInnerPowerLearnNeedItemInfo _1)
+	public bool Equals(ConfigDataInnerPowerLearnNeedItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (NeedCharLevel != _1.NeedCharLevel)
+		if (NeedCharLevel != p1.NeedCharLevel)
 		{
 			return false;
 		}
-		if (!MainNeedItems_.Equals(_1.MainNeedItems_))
+		if (!MainNeedItems_.Equals(p1.MainNeedItems_))
 		{
 			return false;
 		}
-		if (!Support1NeedItems_.Equals(_1.Support1NeedItems_))
+		if (!Support1NeedItems_.Equals(p1.Support1NeedItems_))
 		{
 			return false;
 		}
-		if (!Support2NeedItems_.Equals(_1.Support2NeedItems_))
+		if (!Support2NeedItems_.Equals(p1.Support2NeedItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -204,29 +204,29 @@ public sealed class ConfigDataInnerPowerLearnNeedItemInfo : IMessage<ConfigDataI
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharId);
 		}
 		if (NeedCharLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(NeedCharLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(NeedCharLevel);
 		}
-		MainNeedItems_.WriteTo(_1, _repeated_MainNeedItems_codec);
-		Support1NeedItems_.WriteTo(_1, _repeated_Support1NeedItems_codec);
-		Support2NeedItems_.WriteTo(_1, _repeated_Support2NeedItems_codec);
+		MainNeedItems_.WriteTo(p1, _repeated_MainNeedItems_codec);
+		Support1NeedItems_.WriteTo(p1, _repeated_Support1NeedItems_codec);
+		Support2NeedItems_.WriteTo(p1, _repeated_Support2NeedItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -257,28 +257,28 @@ public sealed class ConfigDataInnerPowerLearnNeedItemInfo : IMessage<ConfigDataI
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataInnerPowerLearnNeedItemInfo _1)
+	public void MergeFrom(ConfigDataInnerPowerLearnNeedItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		if (_1.NeedCharLevel != 0)
+		if (p1.NeedCharLevel != 0)
 		{
-			NeedCharLevel = _1.NeedCharLevel;
+			NeedCharLevel = p1.NeedCharLevel;
 		}
 		if (MainNeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			MainNeedItems_ = CommonFields.TempItemInfos;
-			MainNeedItems_.Add(_1.MainNeedItems_);
+			MainNeedItems_.Add(p1.MainNeedItems_);
 			if (MainNeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -290,12 +290,12 @@ public sealed class ConfigDataInnerPowerLearnNeedItemInfo : IMessage<ConfigDataI
 		}
 		else
 		{
-			MainNeedItems_.Add(_1.MainNeedItems_);
+			MainNeedItems_.Add(p1.MainNeedItems_);
 		}
 		if (Support1NeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			Support1NeedItems_ = CommonFields.TempItemInfos;
-			Support1NeedItems_.Add(_1.Support1NeedItems_);
+			Support1NeedItems_.Add(p1.Support1NeedItems_);
 			if (Support1NeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -307,12 +307,12 @@ public sealed class ConfigDataInnerPowerLearnNeedItemInfo : IMessage<ConfigDataI
 		}
 		else
 		{
-			Support1NeedItems_.Add(_1.Support1NeedItems_);
+			Support1NeedItems_.Add(p1.Support1NeedItems_);
 		}
 		if (Support2NeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			Support2NeedItems_ = CommonFields.TempItemInfos;
-			Support2NeedItems_.Add(_1.Support2NeedItems_);
+			Support2NeedItems_.Add(p1.Support2NeedItems_);
 			if (Support2NeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -324,36 +324,36 @@ public sealed class ConfigDataInnerPowerLearnNeedItemInfo : IMessage<ConfigDataI
 		}
 		else
 		{
-			Support2NeedItems_.Add(_1.Support2NeedItems_);
+			Support2NeedItems_.Add(p1.Support2NeedItems_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 32u:
-				NeedCharLevel = _1.ReadInt32();
+				NeedCharLevel = p1.ReadInt32();
 				break;
 			case 42u:
 				if (MainNeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					MainNeedItems_ = CommonFields.TempItemInfos;
-					MainNeedItems_.AddEntriesFrom(_1, _repeated_MainNeedItems_codec);
+					MainNeedItems_.AddEntriesFrom(p1, _repeated_MainNeedItems_codec);
 					if (MainNeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -365,14 +365,14 @@ public sealed class ConfigDataInnerPowerLearnNeedItemInfo : IMessage<ConfigDataI
 				}
 				else
 				{
-					MainNeedItems_.AddEntriesFrom(_1, _repeated_MainNeedItems_codec);
+					MainNeedItems_.AddEntriesFrom(p1, _repeated_MainNeedItems_codec);
 				}
 				break;
 			case 50u:
 				if (Support1NeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					Support1NeedItems_ = CommonFields.TempItemInfos;
-					Support1NeedItems_.AddEntriesFrom(_1, _repeated_Support1NeedItems_codec);
+					Support1NeedItems_.AddEntriesFrom(p1, _repeated_Support1NeedItems_codec);
 					if (Support1NeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -384,14 +384,14 @@ public sealed class ConfigDataInnerPowerLearnNeedItemInfo : IMessage<ConfigDataI
 				}
 				else
 				{
-					Support1NeedItems_.AddEntriesFrom(_1, _repeated_Support1NeedItems_codec);
+					Support1NeedItems_.AddEntriesFrom(p1, _repeated_Support1NeedItems_codec);
 				}
 				break;
 			case 58u:
 				if (Support2NeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					Support2NeedItems_ = CommonFields.TempItemInfos;
-					Support2NeedItems_.AddEntriesFrom(_1, _repeated_Support2NeedItems_codec);
+					Support2NeedItems_.AddEntriesFrom(p1, _repeated_Support2NeedItems_codec);
 					if (Support2NeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -403,7 +403,7 @@ public sealed class ConfigDataInnerPowerLearnNeedItemInfo : IMessage<ConfigDataI
 				}
 				else
 				{
-					Support2NeedItems_.AddEntriesFrom(_1, _repeated_Support2NeedItems_codec);
+					Support2NeedItems_.AddEntriesFrom(p1, _repeated_Support2NeedItems_codec);
 				}
 				break;
 			}

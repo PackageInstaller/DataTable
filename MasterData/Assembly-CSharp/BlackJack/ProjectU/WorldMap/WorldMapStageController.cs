@@ -102,25 +102,25 @@ public class WorldMapStageController : PrefabControllerBase
 
 	protected ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public static WorldMapStageController CreateStageCtrl(WorldMapTaskBase _1, GameObject _1, int _1)
+	public static WorldMapStageController CreateStageCtrl(WorldMapTaskBase p1, GameObject p2, int p3)
 	{
-		WorldMapStageController worldMapStageController = GameObjectUtility.AddControllerToGameObject<WorldMapStageController>(_1);
-		worldMapStageController.Initialize(_1, _1);
+		WorldMapStageController worldMapStageController = GameObjectUtility.AddControllerToGameObject<WorldMapStageController>(p2);
+		worldMapStageController.Initialize(p1, p3);
 		return worldMapStageController;
 	}
 
-	public void Initialize(WorldMapTaskBase _1, int _1)
+	public void Initialize(WorldMapTaskBase p1, int p2)
 	{
-		m_mapTaskBase = _1;
+		m_mapTaskBase = p1;
 		m_monsterAnimator = m_rootMonster.GetComponent<Animator>();
 		m_stageCamera = gameObject.GetComponentInChildren<Camera>(includeInactive: true);
 		m_newCharacterManager = new NewCharacterManager();
 		m_newCharacterManager.Init(null, m_stageCamera);
 		InitCharacterTeamObj();
-		CreateGround(_1);
+		CreateGround(p2);
 		ResumeCameraDepth();
 		UpdateStageActors();
-		SetActorAndGroundSpeed(false, false);
+		SetActorAndGroundSpeed(p1: false);
 		SetMonsterCanAni();
 	}
 
@@ -139,9 +139,9 @@ public class WorldMapStageController : PrefabControllerBase
 		m_playerActorCtrl.Clear();
 	}
 
-	public void UpdateStage(int _1)
+	public void UpdateStage(int p1)
 	{
-		CreateGround(_1);
+		CreateGround(p1);
 		UpdateStageActors();
 		ResumeCameraDepth();
 	}
@@ -172,21 +172,21 @@ public class WorldMapStageController : PrefabControllerBase
 	public void StageEventEnd()
 	{
 		DestoryMonsterActor();
-		SetActorAndGroundSpeed(false, false);
+		SetActorAndGroundSpeed(p1: false);
 		ShowInAni();
 		m_mapTaskBase.ShowUIState(WorldUIShowState.WorldMapIn);
 	}
 
-	private void CreateGround(int _1)
+	private void CreateGround(int p1)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
 			if (m_stageGroundCtrl != null)
 			{
 				Object.DestroyImmediate(m_stageGroundCtrl.gameObject);
 				m_stageGroundCtrl = null;
 			}
-			m_stageGroundCtrl = WorldMapStageGroundController.CreateGroundController(_1, m_dummyArea);
+			m_stageGroundCtrl = WorldMapStageGroundController.CreateGroundController(p1, m_dummyArea);
 		}
 	}
 
@@ -204,7 +204,7 @@ public class WorldMapStageController : PrefabControllerBase
 
 	public void CreateStageActors()
 	{
-		int count = m_characterList.FindAll((int num3) => num3 > 0).Count;
+		int count = m_characterList.FindAll((int p1) => p1 > 0).Count;
 		List<GameObject> list = ((count <= 2) ? m_twoTeamObj : (count switch
 		{
 			3 => m_threeTeamObj, 
@@ -237,7 +237,7 @@ public class WorldMapStageController : PrefabControllerBase
 			Object.DestroyImmediate(m_characterEventCtrl.gameObject);
 		}
 		m_characterEventCtrl = WorldStageCharacterEventController.CreatEventSign(list.get_Item(0).transform, WayPointEventFuncType.WayPointEventFuncType_Unknow);
-		m_characterEventCtrl.SetActiveSafely(_1: false);
+		m_characterEventCtrl.SetActiveSafely(p2: false);
 	}
 
 	private void ClearPlayerActor()
@@ -261,7 +261,7 @@ public class WorldMapStageController : PrefabControllerBase
 
 	public void UpdateKinteActor()
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Pet, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Pet, p2: false))
 		{
 			return;
 		}
@@ -274,16 +274,16 @@ public class WorldMapStageController : PrefabControllerBase
 		{
 			return;
 		}
-		int num = m_playerContext.GamePlayer._0024JID();
+		int num = m_playerContext.GamePlayer._0024LJD();
 		ConfigDataPetInfo configDataPetInfo = ConfigDataLoader.Instance.GetConfigDataPetInfo(num);
 		if (num > 0 && configDataPetInfo != null && !string.IsNullOrEmpty(configDataPetInfo.Mode))
 		{
-			Transform transform = m_kniteChrObj.transform;
+			Transform p = m_kniteChrObj.transform;
 			if (!string.IsNullOrEmpty(configDataPetInfo.ModelStagePosPoint) && (bool)GameObjectUtility.FindChildGameObject(m_platform.gameObject, configDataPetInfo.ModelStagePosPoint))
 			{
-				transform = GameObjectUtility.FindChildGameObject(m_platform.gameObject, configDataPetInfo.ModelStagePosPoint).transform;
+				p = GameObjectUtility.FindChildGameObject(m_platform.gameObject, configDataPetInfo.ModelStagePosPoint).transform;
 			}
-			m_kniteChrActorCtrl = WorldMapStageActorCharacterController.CreatePetActor(configDataPetInfo, transform, m_mapTaskBase);
+			m_kniteChrActorCtrl = WorldMapStageActorCharacterController.CreatePetActor(configDataPetInfo, p, m_mapTaskBase);
 			if (m_kniteChrActorCtrl != null)
 			{
 				m_kniteChrActorCtrl.SetWalkAnim();
@@ -291,14 +291,14 @@ public class WorldMapStageController : PrefabControllerBase
 		}
 	}
 
-	public void ChangeIndexActor(int _1, int _1)
+	public void ChangeIndexActor(int p1, int p2)
 	{
-		if (_1 >= m_characterList.Count)
+		if (p1 >= m_characterList.Count)
 		{
 			Debug.LogError("in  ChangeIndexActor, slotIndex is too big");
 			return;
 		}
-		m_characterList.set_Item(_1, _1);
+		m_characterList.set_Item(p1, p2);
 		CreateStageActors();
 		SetPlayerStandState();
 	}
@@ -323,25 +323,25 @@ public class WorldMapStageController : PrefabControllerBase
 		}
 	}
 
-	private void InitTeamObj(List<GameObject> _1, GameObject _1)
+	private void InitTeamObj(List<GameObject> p1, GameObject p2)
 	{
-		int childCount = _1.transform.childCount;
+		int childCount = p2.transform.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
-			GameObject item = _1.transform.GetChild(i).gameObject.transform.Find("Root_Character/Root_Character").gameObject;
-			_1.Add(item);
+			GameObject item = p2.transform.GetChild(i).gameObject.transform.Find("Root_Character/Root_Character").gameObject;
+			p1.Add(item);
 		}
 	}
 
-	public void ShowCharacterSign(WayPointEventFuncType _1)
+	public void ShowCharacterSign(WayPointEventFuncType p1)
 	{
 		if (m_characterEventCtrl != null)
 		{
-			m_characterEventCtrl.SetActive(_1 != WayPointEventFuncType.WayPointEventFuncType_Unknow);
-			m_characterEventCtrl.Initialize(_1);
+			m_characterEventCtrl.SetActive(p1 != WayPointEventFuncType.WayPointEventFuncType_Unknow);
+			m_characterEventCtrl.Initialize(p1);
 			Singleton<TimerManager>.Instance.Start(3f, () =>
 			{
-				m_characterEventCtrl.SetActiveSafely(_1: false);
+				m_characterEventCtrl.SetActiveSafely(p2: false);
 			});
 		}
 	}
@@ -375,42 +375,42 @@ public class WorldMapStageController : PrefabControllerBase
 		m_monsterActorCtrl = null;
 	}
 
-	private bool IsNeedLoadRes(int _1, ref List<string> _1)
+	private bool IsNeedLoadRes(int p1, ref List<string> p2)
 	{
 		bool result = false;
-		ConfigDataWayPointInfo configDataWayPointInfo = ConfigDataLoader.Instance.GetConfigDataWayPointInfo(_1);
+		ConfigDataWayPointInfo configDataWayPointInfo = ConfigDataLoader.Instance.GetConfigDataWayPointInfo(p1);
 		if (m_stageGroundCtrl != null && configDataWayPointInfo.StageId != m_stageGroundCtrl.WorldMapStageInfo.ID)
 		{
 			result = true;
 			ConfigDataWorldMapStageInfo configDataWorldMapStageInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapStageInfo(configDataWayPointInfo.StageId);
 			if (configDataWorldMapStageInfo != null && !string.IsNullOrEmpty(configDataWorldMapStageInfo.GroundRes))
 			{
-				_1.Add(configDataWorldMapStageInfo.GroundRes);
+				p2.Add(configDataWorldMapStageInfo.GroundRes);
 			}
 		}
 		return result;
 	}
 
-	private void CheckCReateNewGround(int _1)
+	private void CheckCReateNewGround(int p1)
 	{
-		if (!(m_stageGroundCtrl == null) && ConfigDataLoader.Instance.GetConfigDataWayPointInfo(_1).StageId != m_stageGroundCtrl.WorldMapStageInfo.ID)
+		if (!(m_stageGroundCtrl == null) && ConfigDataLoader.Instance.GetConfigDataWayPointInfo(p1).StageId != m_stageGroundCtrl.WorldMapStageInfo.ID)
 		{
-			m_newStageGroundCtrl = WorldMapStageGroundController.CreateGroundController(_1, m_dummyArea);
-			m_stageGroundCtrl.SetShowAniAndAlpha(true, false);
-			m_newStageGroundCtrl.SetShowAniAndAlpha(true, true);
+			m_newStageGroundCtrl = WorldMapStageGroundController.CreateGroundController(p1, m_dummyArea);
+			m_stageGroundCtrl.SetShowAniAndAlpha(p1: true, p2: false);
+			m_newStageGroundCtrl.SetShowAniAndAlpha(p1: true, p2: true);
 			m_newStageGroundCtrl.SetMatAlpha(0f, 0f, 1f);
 		}
 	}
 
-	public void OnPlayerState_Move(int _1)
+	public void OnPlayerState_Move(int p1)
 	{
 		SetPlayerState(StageActorState.Run);
 		m_resList.Clear();
-		if (IsNeedLoadRes(_1, ref m_resList))
+		if (IsNeedLoadRes(p1, ref m_resList))
 		{
 			m_mapTaskBase.LoadResAndUpdate(m_resList, () =>
 			{
-				CheckCReateNewGround(_1);
+				CheckCReateNewGround(p1);
 			});
 		}
 		else
@@ -419,7 +419,7 @@ public class WorldMapStageController : PrefabControllerBase
 		}
 	}
 
-	public void OnPlayerState_ArrivedEnd(int _1)
+	public void OnPlayerState_ArrivedEnd(int p1)
 	{
 		if (m_newStageGroundCtrl != null)
 		{
@@ -430,14 +430,14 @@ public class WorldMapStageController : PrefabControllerBase
 		}
 		if (m_stageGroundCtrl != null)
 		{
-			m_stageGroundCtrl.SetShowAniAndAlpha(false, true);
+			m_stageGroundCtrl.SetShowAniAndAlpha(p1: false, p2: true);
 		}
 	}
 
-	public void OnMonsterShow_StateEnter(int _1)
+	public void OnMonsterShow_StateEnter(int p1)
 	{
-		CreateMonsterActor(_1);
-		int happeningEventIdOnWayPoint = WorldMapUtil.GetHappeningEventIdOnWayPoint(_1);
+		CreateMonsterActor(p1);
+		int happeningEventIdOnWayPoint = WorldMapUtil.GetHappeningEventIdOnWayPoint(p1);
 		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(happeningEventIdOnWayPoint);
 		if (m_monsterActorCtrl != null)
 		{
@@ -450,84 +450,84 @@ public class WorldMapStageController : PrefabControllerBase
 		SetMonsterCanAni();
 	}
 
-	public void OnGroundOut_OnEnterState(int _1)
+	public void OnGroundOut_OnEnterState(int p1)
 	{
-		if (WorldMapUtil.GetHappeningEventIdOnWayPoint(_1) > 0)
+		if (WorldMapUtil.GetHappeningEventIdOnWayPoint(p1) > 0)
 		{
-			SetMonsterCanAni(_1: false);
+			SetMonsterCanAni(p1: false);
 			Singleton<TimerManager>.Instance.Start(0.35f, ShowOutAni);
-			m_mapTaskBase.ShowUIState(WorldUIShowState.WorldMapOut, null, _1: false);
+			m_mapTaskBase.ShowUIState(WorldUIShowState.WorldMapOut, null, p3: false);
 		}
 	}
 
-	public void SetPlayerState(StageActorState _1, int _1 = 0)
+	public void SetPlayerState(StageActorState p1, int p2 = 0)
 	{
-		bool flag = false;
-		if (_1 != 0)
+		bool p3 = false;
+		if (p2 != 0)
 		{
-			ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1);
+			ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p2);
 			if (configDataWayPointEventInfo != null)
 			{
-				flag = configDataWayPointEventInfo.CombatIdle;
+				p3 = configDataWayPointEventInfo.CombatIdle;
 			}
 		}
 		foreach (WorldMapStageActorCharacterController item in m_playerActorCtrl)
 		{
-			SetCharacterAni(item, _1, flag);
+			SetCharacterAni(item, p1, p3);
 		}
 		if ((bool)m_kniteChrActorCtrl)
 		{
-			SetCharacterAni(m_kniteChrActorCtrl, _1, flag);
+			SetCharacterAni(m_kniteChrActorCtrl, p1, p3);
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case StageActorState.Walk:
-			SetActorAndGroundSpeed(false, false);
+			SetActorAndGroundSpeed(p1: false);
 			break;
 		case StageActorState.Run:
-			SetActorAndGroundSpeed(true, false);
+			SetActorAndGroundSpeed(p1: true);
 			break;
 		case StageActorState.Idle:
-			SetActorAndGroundSpeed(true, true);
+			SetActorAndGroundSpeed(p1: true, p2: true);
 			break;
 		}
 	}
 
-	private void SetCharacterAni(WorldMapStageActorCharacterController _1, StageActorState _1, bool _1)
+	private void SetCharacterAni(WorldMapStageActorCharacterController p1, StageActorState p2, bool p3)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case StageActorState.Idle:
-			_1.SetCombatIdleAnim(_1);
+			p1.SetCombatIdleAnim(p3);
 			break;
 		case StageActorState.Walk:
-			_1.SetWalkAnim();
+			p1.SetWalkAnim();
 			break;
 		case StageActorState.Run:
-			_1.SetRunAnim();
+			p1.SetRunAnim();
 			break;
 		}
 	}
 
-	public void SetActorAndGroundSpeed(bool _1, bool _1 = false)
+	public void SetActorAndGroundSpeed(bool p1, bool p2 = false)
 	{
 		if (m_stageGroundCtrl != null)
 		{
-			m_stageGroundCtrl.SetGroundSpeed(_1, _1);
+			m_stageGroundCtrl.SetGroundSpeed(p1, p2);
 		}
 		if ((bool)m_newStageGroundCtrl)
 		{
-			m_newStageGroundCtrl.SetGroundSpeed(_1, _1);
+			m_newStageGroundCtrl.SetGroundSpeed(p1, p2);
 		}
 	}
 
-	public void SetCameraDepth(int _1)
+	public void SetCameraDepth(int p1)
 	{
 		if (m_stageCamera != null)
 		{
-			m_stageCamera.depth = _1;
+			m_stageCamera.depth = p1;
 		}
-		m_cameraDepth = _1;
+		m_cameraDepth = p1;
 		m_changeCameraDepth = true;
 	}
 
@@ -541,11 +541,11 @@ public class WorldMapStageController : PrefabControllerBase
 		m_changeCameraDepth = false;
 	}
 
-	public void SetCameraEnable(bool _1)
+	public void SetCameraEnable(bool p1)
 	{
 		if (m_stageCamera != null)
 		{
-			m_stageCamera.enabled = _1;
+			m_stageCamera.enabled = p1;
 		}
 		m_changeCameraDepth = false;
 	}
@@ -570,10 +570,10 @@ public class WorldMapStageController : PrefabControllerBase
 		m_stageAni.Play("GroundIn");
 	}
 
-	public void CreateMonsterActor(int _1)
+	public void CreateMonsterActor(int p1)
 	{
 		DestoryMonsterActor();
-		int happeningEventIdOnWayPoint = WorldMapUtil.GetHappeningEventIdOnWayPoint(_1);
+		int happeningEventIdOnWayPoint = WorldMapUtil.GetHappeningEventIdOnWayPoint(p1);
 		if (happeningEventIdOnWayPoint >= 0)
 		{
 			ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(happeningEventIdOnWayPoint);
@@ -607,11 +607,11 @@ public class WorldMapStageController : PrefabControllerBase
 		}
 	}
 
-	private void SetMonsterCanAni(bool _1 = true)
+	private void SetMonsterCanAni(bool p1 = true)
 	{
 		if ((bool)m_monsterAnimator && m_monsterAnimator.gameObject.activeInHierarchy)
 		{
-			m_monsterAnimator.speed = (_1 ? 1 : 0);
+			m_monsterAnimator.speed = (p1 ? 1 : 0);
 		}
 	}
 

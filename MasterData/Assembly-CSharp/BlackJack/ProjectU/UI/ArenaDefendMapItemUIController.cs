@@ -77,7 +77,7 @@ public class ArenaDefendMapItemUIController : UIControllerBase
 		SetButtonClickListener("m_openButton", OnAchievementToggleButtonClick);
 		SetToggleValueChangedListener("m_mapToggle", OnDefendMapSelectCallBack);
 		m_isOpenButtonGroup = false;
-		m_mapAchievementParent.SetActiveSafely(_1: false);
+		m_mapAchievementParent.SetActiveSafely(p2: false);
 		m_openUIState.SetToUIStateExtra("Up");
 	}
 
@@ -98,25 +98,25 @@ public class ArenaDefendMapItemUIController : UIControllerBase
 		m_arenaPlayerInfo = null;
 		m_arenaDefensiveInfo = null;
 		m_isOpenButtonGroup = false;
-		m_redMark1.SetActiveSafely(_1: false);
-		m_redMark2.SetActiveSafely(_1: false);
-		m_sign.SetActiveSafely(_1: false);
+		m_redMark1.SetActiveSafely(p2: false);
+		m_redMark2.SetActiveSafely(p2: false);
+		m_sign.SetActiveSafely(p2: false);
 		m_mapToggle.isOn = false;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateInfo(ArenaPlayerInfo _1, ArenaDefensiveInfo _1, bool _1, bool _1 = false)
+	public void UpdateInfo(ArenaPlayerInfo p1, ArenaDefensiveInfo p2, bool p3, bool p4 = false)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		m_arenaPlayerInfo = _1;
-		m_arenaDefensiveInfo = _1;
-		m_sign.SetActiveSafely(_1);
-		m_mapToggle.isOn = _1;
+		gameObject.SetActiveSafely(p2: true);
+		m_arenaPlayerInfo = p1;
+		m_arenaDefensiveInfo = p2;
+		m_sign.SetActiveSafely(p3);
+		m_mapToggle.isOn = p3;
 		ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(m_arenaDefensiveInfo.ArenaBattleId);
 		if (configDataArenaBattleInfo != null)
 		{
 			m_sceneMapImage.sprite = AssetUtility.GetSprite(configDataArenaBattleInfo.Image);
-			m_titleText.text = ConfigDataUtils._0024MGb(configDataArenaBattleInfo.NameStrKey);
+			m_titleText.text = ConfigDataUtils._0024Shb(configDataArenaBattleInfo.NameStrKey);
 			m_winConditionText.text = configDataArenaBattleInfo.DefendWinCond;
 			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataArenaBattleInfo.BattleSceneId);
 			if (configDataBattleSceneInfo != null)
@@ -124,16 +124,16 @@ public class ArenaDefendMapItemUIController : UIControllerBase
 				ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(configDataBattleSceneInfo.DefendBatteAssistId);
 				if (configDataBattleAssistInfo != null)
 				{
-					m_scenePorpretyText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
+					m_scenePorpretyText.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.AssistDescStrKey);
 				}
 			}
 		}
-		UpdateRedPoint(GameStaticVar.gamePlayer._0024jGD());
+		UpdateRedPoint(GameStaticVar.gamePlayer._0024lHD());
 		m_isInit = true;
-		if (_1)
+		if (p4)
 		{
 			m_isOpenButtonGroup = false;
-			m_mapAchievementParent.SetActiveSafely(_1: false);
+			m_mapAchievementParent.SetActiveSafely(p2: false);
 			m_openUIState.SetToUIStateExtra("Up");
 		}
 		if (m_isOpenButtonGroup)
@@ -142,28 +142,28 @@ public class ArenaDefendMapItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateRedPoint(ArenaPlayerInfo _1)
+	public void UpdateRedPoint(ArenaPlayerInfo p1)
 	{
-		if (ArenaHelper._0024NDb(m_arenaDefensiveInfo.ArenaBattleId))
+		if (ArenaHelper._0024teb(m_arenaDefensiveInfo.ArenaBattleId))
 		{
-			m_redMark1.SetActiveSafely(_1: true);
-			m_redMark1.SetActiveSafely(_1: false);
+			m_redMark1.SetActiveSafely(p2: true);
+			m_redMark1.SetActiveSafely(p2: false);
 		}
-		else if (ArenaHelper._0024nDb(_1, m_arenaDefensiveInfo.ArenaBattleId))
+		else if (ArenaHelper._0024Seb(p1, m_arenaDefensiveInfo.ArenaBattleId))
 		{
-			m_redMark1.SetActiveSafely(_1: false);
-			m_redMark2.SetActiveSafely(_1: true);
+			m_redMark1.SetActiveSafely(p2: false);
+			m_redMark2.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_redMark1.SetActiveSafely(_1: false);
-			m_redMark2.SetActiveSafely(_1: false);
+			m_redMark1.SetActiveSafely(p2: false);
+			m_redMark2.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnDefendMapSelectCallBack(UIControllerBase _1, bool _1)
+	private void OnDefendMapSelectCallBack(UIControllerBase p1, bool p2)
 	{
-		if (m_isInit & _1)
+		if (m_isInit & p2)
 		{
 			OnClickDefendMapItem();
 			if (EventOnDefendMapSelectCallBack != null)
@@ -173,7 +173,7 @@ public class ArenaDefendMapItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnDefendFormationClick(UIControllerBase _1)
+	private void OnDefendFormationClick(UIControllerBase p1)
 	{
 		OnClickDefendMapItem();
 		if (EventOnDefendFormationClickCallBack != null)
@@ -182,7 +182,7 @@ public class ArenaDefendMapItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnAchievementToggleButtonClick(UIControllerBase _1)
+	private void OnAchievementToggleButtonClick(UIControllerBase p1)
 	{
 		OnClickDefendMapItem();
 		m_isOpenButtonGroup = !m_isOpenButtonGroup;
@@ -198,14 +198,14 @@ public class ArenaDefendMapItemUIController : UIControllerBase
 	{
 		m_arenaPlayerInfo.DefendMapId2SuccessTimes.TryGetValue(m_arenaDefensiveInfo.ArenaBattleId, out var value);
 		List<int> achievements = new List<int>();
-		ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(m_arenaDefensiveInfo.ArenaBattleId).DefendAchievementIds.ForEach((int item) =>
+		ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(m_arenaDefensiveInfo.ArenaBattleId).DefendAchievementIds.ForEach((int p1) =>
 		{
-			achievements.Add(item);
+			achievements.Add(p1);
 		});
 		List<int> receivedAwardachievements = new List<int>();
-		m_arenaPlayerInfo.DefendAchievementReceivedIds.ForEach((int item) =>
+		m_arenaPlayerInfo.DefendAchievementReceivedIds.ForEach((int p1) =>
 		{
-			receivedAwardachievements.Add(item);
+			receivedAwardachievements.Add(p1);
 		});
 		int num = 0;
 		foreach (int item in achievements)
@@ -230,12 +230,12 @@ public class ArenaDefendMapItemUIController : UIControllerBase
 		}
 	}
 
-	private void EventOnGetDefendAchievementRewardCallBack(int _1)
+	private void EventOnGetDefendAchievementRewardCallBack(int p1)
 	{
 		OnClickDefendMapItem();
 		if (EventOnGetDefendAchievementRewardClickCallBack != null)
 		{
-			EventOnGetDefendAchievementRewardClickCallBack(m_arenaDefensiveInfo.ArenaBattleId, _1);
+			EventOnGetDefendAchievementRewardClickCallBack(m_arenaDefensiveInfo.ArenaBattleId, p1);
 		}
 	}
 

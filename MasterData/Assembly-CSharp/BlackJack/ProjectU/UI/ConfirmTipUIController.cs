@@ -9,14 +9,14 @@ public class ConfirmTipUIController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_text;
 
-	public void UpdateInfo(string _1)
+	public void UpdateInfo(string p1)
 	{
-		m_text.text = _1;
-		gameObject.SetActiveSafely(_1: true);
+		m_text.text = p1;
+		gameObject.SetActiveSafely(p2: true);
 	}
 
 	public void Hide()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 }

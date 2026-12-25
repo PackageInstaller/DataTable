@@ -35,8 +35,8 @@ public class CampCharacterKite : CampCharacter
 		if (CampMapTask.Instance.IsTimelineEnd())
 		{
 			ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-			int  = 0;
-			if (!playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_DelegateMission, out ))
+			int p = 0;
+			if (!playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_DelegateMission, out p))
 			{
 				Hud.ShowDefRandomPopMsg();
 			}
@@ -55,38 +55,38 @@ public class CampCharacterKite : CampCharacter
 	{
 		base.Initial();
 		m_fRefreshTimer = 0f;
-		RefreshState(_1: true);
+		RefreshState(p1: true);
 	}
 
-	protected override bool OnOperationSelectedEnd(int _1)
+	protected override bool OnOperationSelectedEnd(int p1)
 	{
-		if (_1 < m_opeConf.FuncInfos.Count)
+		if (p1 < m_opeConf.FuncInfos.Count)
 		{
-			CampOperationFuncInfo campOperationFuncInfo = m_opeConf.FuncInfos.get_Item(_1);
+			CampOperationFuncInfo campOperationFuncInfo = m_opeConf.FuncInfos.get_Item(p1);
 			if (campOperationFuncInfo.Func == DialogueFuncEnum.DialogueFuncEnum_OpenUI && campOperationFuncInfo.P1 == 5)
 			{
 				CampMapTask.Instance.m_mapUITask.StartDelegateUITask();
 				return false;
 			}
 		}
-		return base.OnOperationSelectedEnd(_1);
+		return base.OnOperationSelectedEnd(p1);
 	}
 
-	public void RefreshState(bool _1)
+	public void RefreshState(bool p1)
 	{
 		eKiteState eKiteState2 = eKiteState.Idle;
-		if (PlayerContext.GamePlayer._0024wPD().Count() > 0)
+		if (PlayerContext.GamePlayer._0024yQD().Count() > 0)
 		{
 			eKiteState2 = eKiteState.HasDelegate;
-			foreach (ILBProcessingDelegateMissionBase item in PlayerContext.GamePlayer._0024wPD())
+			foreach (ILBProcessingDelegateMissionBase item in PlayerContext.GamePlayer._0024yQD())
 			{
-				if (item._0024XqD())
+				if (item._0024ZrD())
 				{
 					eKiteState2 = eKiteState.HasBonus;
 				}
 			}
 		}
-		if (_1 || m_eCurState != eKiteState2)
+		if (p1 || m_eCurState != eKiteState2)
 		{
 			m_eCurState = eKiteState2;
 			switch (m_eCurState)
@@ -105,21 +105,21 @@ public class CampCharacterKite : CampCharacter
 		}
 	}
 
-	public override void Update(float _1)
+	public override void Update(float p1)
 	{
-		base.Update(_1);
+		base.Update(p1);
 		if (ChrObj == null)
 		{
 			return;
 		}
-		m_fRefreshTimer += _1;
+		m_fRefreshTimer += p1;
 		if (m_fRefreshTimer > 5f)
 		{
-			RefreshState(_1: false);
+			RefreshState(p1: false);
 		}
 		if (m_eCurState == eKiteState.HasDelegate && m_fAnimationTimer > 0f)
 		{
-			m_fAnimationTimer -= _1;
+			m_fAnimationTimer -= p1;
 			if (m_fAnimationTimer <= 0f)
 			{
 				PlayAnimation("HasDelegate_r");

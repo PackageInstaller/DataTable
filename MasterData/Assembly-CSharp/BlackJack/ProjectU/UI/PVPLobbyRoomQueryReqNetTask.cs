@@ -12,11 +12,11 @@ public class PVPLobbyRoomQueryReqNetTask : NetWorkTaskBase<PVPLobbyRoomQueryReqN
 
 	public List<PVPLobbyRoomBaseInfo> RoomInfoList;
 
-	public PVPLobbyRoomQueryReqNetTask(List<int> _1, List<PVPLobbyBattleModeType> _1)
+	public PVPLobbyRoomQueryReqNetTask(List<int> p1, List<PVPLobbyBattleModeType> p2)
 	{
 		m_autoRetry = false;
-		RoomIds = _1;
-		ModeTypes = _1;
+		RoomIds = p1;
+		ModeTypes = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -36,10 +36,10 @@ public class PVPLobbyRoomQueryReqNetTask : NetWorkTaskBase<PVPLobbyRoomQueryReqN
 		m_playerContext.EventOnPVPLobbyRoomQueryAck -= OnAck;
 	}
 
-	private void OnAck(int _1, List<PVPLobbyRoomBaseInfo> _1)
+	private void OnAck(int p1, List<PVPLobbyRoomBaseInfo> p2)
 	{
-		Result = _1;
-		RoomInfoList = _1;
+		Result = p1;
+		RoomInfoList = p2;
 		OnTransactionComplete();
 	}
 }

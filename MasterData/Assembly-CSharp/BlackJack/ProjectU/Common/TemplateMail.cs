@@ -11,28 +11,28 @@ public class TemplateMail : Mail
 	public List<string> ContentParams = new List<string>();
 
 	[CompilerGenerated]
-	private ConfigDataMailInfo _0024PJA;
+	private ConfigDataMailInfo _0024HkA;
 
 	public ConfigDataMailInfo Config
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024PJA;
+			return _0024HkA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PJA = value;
+			_0024HkA = value;
 		}
 	}
 
-	public TemplateMail(int _1, List<string> _1 = null)
+	public TemplateMail(int p1, List<string> p2 = null)
 	{
-		Config = ConfigDataLoader.Instance.GetConfigDataMailInfo(_1);
+		Config = ConfigDataLoader.Instance.GetConfigDataMailInfo(p1);
 		if (Config == null)
 		{
-			throw new NullReferenceException("邮件模板配置表不存在 id:" + _1);
+			throw new NullReferenceException("邮件模板配置表不存在 id:" + p1);
 		}
 		MailType = Config.MailType;
 		InstanceId = 0uL;
@@ -41,23 +41,23 @@ public class TemplateMail : Mail
 		MailType = Config.MailType;
 		ReadTime = DateTime.MinValue;
 		TargetTypeId = MailTargetType.AllPlayer;
-		if (_1 != null)
+		if (p2 != null)
 		{
-			ContentParams.AddRange(_1);
+			ContentParams.AddRange(p2);
 		}
 	}
 
-	public override string _0024rHd()
+	public override string _0024tId()
 	{
 		return Config.Title;
 	}
 
-	public override TimeSpan _0024RHd(DateTime _1)
+	public override TimeSpan _0024TId(DateTime p1)
 	{
-		return _0024Njb(_1, Config.ExpiredTime, Config.ReadExpiredTime, Config.GotDeleted);
+		return _0024TJb(p1, Config.ExpiredTime, Config.ReadExpiredTime, Config.GotDeleted);
 	}
 
-	public override bool _0024QHd()
+	public override bool _0024SId()
 	{
 		if (Config != null)
 		{
@@ -66,7 +66,7 @@ public class TemplateMail : Mail
 		return false;
 	}
 
-	public override List<ItemInfo> _0024sHd()
+	public override List<ItemInfo> _0024uId()
 	{
 		if (Config != null && Config.Attachments.Count > 0)
 		{
@@ -75,7 +75,7 @@ public class TemplateMail : Mail
 		return null;
 	}
 
-	public override string _0024SHd()
+	public override string _0024UId()
 	{
 		if (ContentParams != null && ContentParams.Count > 0)
 		{
@@ -84,22 +84,22 @@ public class TemplateMail : Mail
 		return Config.Content;
 	}
 
-	public override bool _0024tHd()
+	public override bool _0024vId()
 	{
 		return Config.GotDeleted;
 	}
 
-	public override int _0024THd()
+	public override int _0024VId()
 	{
 		return Config.ID;
 	}
 
-	public override GameFunctionType _0024uHd()
+	public override GameFunctionType _0024wId()
 	{
 		return Config.JumpFuncType;
 	}
 
-	public override Mail _0024UHd()
+	public override Mail _0024WId()
 	{
 		TemplateMail templateMail = new TemplateMail(Config.ID, ContentParams);
 		templateMail.MailType = MailType;
@@ -108,7 +108,7 @@ public class TemplateMail : Mail
 		templateMail.SendTime = SendTime;
 		templateMail.ReadTime = ReadTime;
 		templateMail.TargetTypeId = TargetTypeId;
-		templateMail._0024Ojb(_0024pjb());
+		templateMail._0024UJb(_0024vJb());
 		return templateMail;
 	}
 }

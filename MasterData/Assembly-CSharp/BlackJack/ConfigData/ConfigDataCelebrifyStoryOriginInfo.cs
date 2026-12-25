@@ -151,7 +151,7 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 		}
 	}
 
-	public string OriginName => ConfigDataUtils._0024MGb(OriginNameStrKey);
+	public string OriginName => ConfigDataUtils._0024Shb(OriginNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string OriginDescStrKey
@@ -166,22 +166,22 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 		}
 	}
 
-	public string OriginDesc => ConfigDataUtils._0024MGb(OriginDescStrKey);
+	public string OriginDesc => ConfigDataUtils._0024Shb(OriginDescStrKey);
 
-	public static void RegistInfo(ConfigDataCelebrifyStoryOriginInfo _1)
+	public static void RegistInfo(ConfigDataCelebrifyStoryOriginInfo p1)
 	{
-		if (!s_groupInfos.TryGetValue(_1.GroupID, out var value))
+		if (!s_groupInfos.TryGetValue(p1.GroupID, out var value))
 		{
 			value = new List<ConfigDataCelebrifyStoryOriginInfo>();
-			s_groupInfos.set_Item(_1.GroupID, value);
+			s_groupInfos.set_Item(p1.GroupID, value);
 		}
-		value.Add(_1);
+		value.Add(p1);
 		value.Sort((ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo, ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo2) => configDataCelebrifyStoryOriginInfo.ID - configDataCelebrifyStoryOriginInfo2.ID);
 	}
 
-	public static List<ConfigDataCelebrifyStoryOriginInfo> GetAllByGroup(int _1)
+	public static List<ConfigDataCelebrifyStoryOriginInfo> GetAllByGroup(int p1)
 	{
-		if (!s_groupInfos.TryGetValue(_1, out var value))
+		if (!s_groupInfos.TryGetValue(p1, out var value))
 		{
 			return new List<ConfigDataCelebrifyStoryOriginInfo>();
 		}
@@ -194,20 +194,20 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCelebrifyStoryOriginInfo(ConfigDataCelebrifyStoryOriginInfo _1)
+	public ConfigDataCelebrifyStoryOriginInfo(ConfigDataCelebrifyStoryOriginInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupID_ = _1.GroupID_;
-		UnlockConditions_ = _1.UnlockConditions_.Clone();
-		OriginEffectIds_ = _1.OriginEffectIds_.Clone();
-		OrginPoints_ = _1.OrginPoints_;
-		ConflictIds_ = _1.ConflictIds_.Clone();
-		Rarity_ = _1.Rarity_;
-		DiffGroup_ = _1.DiffGroup_.Clone();
-		OriginNameStrKey_ = _1.OriginNameStrKey_;
-		OriginDescStrKey_ = _1.OriginDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupID_ = p1.GroupID_;
+		UnlockConditions_ = p1.UnlockConditions_.Clone();
+		OriginEffectIds_ = p1.OriginEffectIds_.Clone();
+		OrginPoints_ = p1.OrginPoints_;
+		ConflictIds_ = p1.ConflictIds_.Clone();
+		Rarity_ = p1.Rarity_;
+		DiffGroup_ = p1.DiffGroup_.Clone();
+		OriginNameStrKey_ = p1.OriginNameStrKey_;
+		OriginDescStrKey_ = p1.OriginDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -217,63 +217,63 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCelebrifyStoryOriginInfo);
+		return Equals(p1 as ConfigDataCelebrifyStoryOriginInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCelebrifyStoryOriginInfo _1)
+	public bool Equals(ConfigDataCelebrifyStoryOriginInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupID != _1.GroupID)
+		if (GroupID != p1.GroupID)
 		{
 			return false;
 		}
-		if (!UnlockConditions_.Equals(_1.UnlockConditions_))
+		if (!UnlockConditions_.Equals(p1.UnlockConditions_))
 		{
 			return false;
 		}
-		if (!OriginEffectIds_.Equals(_1.OriginEffectIds_))
+		if (!OriginEffectIds_.Equals(p1.OriginEffectIds_))
 		{
 			return false;
 		}
-		if (OrginPoints != _1.OrginPoints)
+		if (OrginPoints != p1.OrginPoints)
 		{
 			return false;
 		}
-		if (!ConflictIds_.Equals(_1.ConflictIds_))
+		if (!ConflictIds_.Equals(p1.ConflictIds_))
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (!DiffGroup_.Equals(_1.DiffGroup_))
+		if (!DiffGroup_.Equals(p1.DiffGroup_))
 		{
 			return false;
 		}
-		if (OriginNameStrKey != _1.OriginNameStrKey)
+		if (OriginNameStrKey != p1.OriginNameStrKey)
 		{
 			return false;
 		}
-		if (OriginDescStrKey != _1.OriginDescStrKey)
+		if (OriginDescStrKey != p1.OriginDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -322,45 +322,45 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupID);
 		}
-		UnlockConditions_.WriteTo(_1, _repeated_UnlockConditions_codec);
-		OriginEffectIds_.WriteTo(_1, _repeated_OriginEffectIds_codec);
+		UnlockConditions_.WriteTo(p1, _repeated_UnlockConditions_codec);
+		OriginEffectIds_.WriteTo(p1, _repeated_OriginEffectIds_codec);
 		if (OrginPoints != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(OrginPoints);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(OrginPoints);
 		}
-		ConflictIds_.WriteTo(_1, _repeated_ConflictIds_codec);
+		ConflictIds_.WriteTo(p1, _repeated_ConflictIds_codec);
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)Rarity);
 		}
-		DiffGroup_.WriteTo(_1, _repeated_DiffGroup_codec);
+		DiffGroup_.WriteTo(p1, _repeated_DiffGroup_codec);
 		if (OriginNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(OriginNameStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(OriginNameStrKey);
 		}
 		if (OriginDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(OriginDescStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(OriginDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -404,24 +404,24 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCelebrifyStoryOriginInfo _1)
+	public void MergeFrom(ConfigDataCelebrifyStoryOriginInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.GroupID != 0)
+		if (p1.GroupID != 0)
 		{
-			GroupID = _1.GroupID;
+			GroupID = p1.GroupID;
 		}
 		if (UnlockConditions_ == CommonFields.DefaultInts)
 		{
 			UnlockConditions_ = CommonFields.TempInts;
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 			if (UnlockConditions_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -433,12 +433,12 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 		}
 		else
 		{
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 		}
 		if (OriginEffectIds_ == CommonFields.DefaultInts)
 		{
 			OriginEffectIds_ = CommonFields.TempInts;
-			OriginEffectIds_.Add(_1.OriginEffectIds_);
+			OriginEffectIds_.Add(p1.OriginEffectIds_);
 			if (OriginEffectIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -450,16 +450,16 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 		}
 		else
 		{
-			OriginEffectIds_.Add(_1.OriginEffectIds_);
+			OriginEffectIds_.Add(p1.OriginEffectIds_);
 		}
-		if (_1.OrginPoints != 0)
+		if (p1.OrginPoints != 0)
 		{
-			OrginPoints = _1.OrginPoints;
+			OrginPoints = p1.OrginPoints;
 		}
 		if (ConflictIds_ == CommonFields.DefaultInts)
 		{
 			ConflictIds_ = CommonFields.TempInts;
-			ConflictIds_.Add(_1.ConflictIds_);
+			ConflictIds_.Add(p1.ConflictIds_);
 			if (ConflictIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -471,16 +471,16 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 		}
 		else
 		{
-			ConflictIds_.Add(_1.ConflictIds_);
+			ConflictIds_.Add(p1.ConflictIds_);
 		}
-		if (_1.Rarity != Rarity.Rarity_None)
+		if (p1.Rarity != Rarity.Rarity_None)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
 		if (DiffGroup_ == CommonFields.DefaultInts)
 		{
 			DiffGroup_ = CommonFields.TempInts;
-			DiffGroup_.Add(_1.DiffGroup_);
+			DiffGroup_.Add(p1.DiffGroup_);
 			if (DiffGroup_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -492,42 +492,42 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 		}
 		else
 		{
-			DiffGroup_.Add(_1.DiffGroup_);
+			DiffGroup_.Add(p1.DiffGroup_);
 		}
-		if (_1.OriginNameStrKey.Length != 0)
+		if (p1.OriginNameStrKey.Length != 0)
 		{
-			OriginNameStrKey = _1.OriginNameStrKey;
+			OriginNameStrKey = p1.OriginNameStrKey;
 		}
-		if (_1.OriginDescStrKey.Length != 0)
+		if (p1.OriginDescStrKey.Length != 0)
 		{
-			OriginDescStrKey = _1.OriginDescStrKey;
+			OriginDescStrKey = p1.OriginDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupID = _1.ReadInt32();
+				GroupID = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (UnlockConditions_ == CommonFields.DefaultInts)
 				{
 					UnlockConditions_ = CommonFields.TempInts;
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 					if (UnlockConditions_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -539,7 +539,7 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 				}
 				else
 				{
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 				}
 				break;
 			case 40u:
@@ -547,7 +547,7 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 				if (OriginEffectIds_ == CommonFields.DefaultInts)
 				{
 					OriginEffectIds_ = CommonFields.TempInts;
-					OriginEffectIds_.AddEntriesFrom(_1, _repeated_OriginEffectIds_codec);
+					OriginEffectIds_.AddEntriesFrom(p1, _repeated_OriginEffectIds_codec);
 					if (OriginEffectIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -559,18 +559,18 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 				}
 				else
 				{
-					OriginEffectIds_.AddEntriesFrom(_1, _repeated_OriginEffectIds_codec);
+					OriginEffectIds_.AddEntriesFrom(p1, _repeated_OriginEffectIds_codec);
 				}
 				break;
 			case 48u:
-				OrginPoints = _1.ReadInt32();
+				OrginPoints = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (ConflictIds_ == CommonFields.DefaultInts)
 				{
 					ConflictIds_ = CommonFields.TempInts;
-					ConflictIds_.AddEntriesFrom(_1, _repeated_ConflictIds_codec);
+					ConflictIds_.AddEntriesFrom(p1, _repeated_ConflictIds_codec);
 					if (ConflictIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -582,18 +582,18 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 				}
 				else
 				{
-					ConflictIds_.AddEntriesFrom(_1, _repeated_ConflictIds_codec);
+					ConflictIds_.AddEntriesFrom(p1, _repeated_ConflictIds_codec);
 				}
 				break;
 			case 64u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 72u:
 			case 74u:
 				if (DiffGroup_ == CommonFields.DefaultInts)
 				{
 					DiffGroup_ = CommonFields.TempInts;
-					DiffGroup_.AddEntriesFrom(_1, _repeated_DiffGroup_codec);
+					DiffGroup_.AddEntriesFrom(p1, _repeated_DiffGroup_codec);
 					if (DiffGroup_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -605,14 +605,14 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 				}
 				else
 				{
-					DiffGroup_.AddEntriesFrom(_1, _repeated_DiffGroup_codec);
+					DiffGroup_.AddEntriesFrom(p1, _repeated_DiffGroup_codec);
 				}
 				break;
 			case 82u:
-				OriginNameStrKey = string.Intern(_1.ReadString());
+				OriginNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				OriginDescStrKey = string.Intern(_1.ReadString());
+				OriginDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

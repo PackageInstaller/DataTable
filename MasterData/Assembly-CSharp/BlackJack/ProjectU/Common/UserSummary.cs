@@ -10,18 +10,18 @@ namespace BlackJack.ProjectU.Common;
 public class UserSummary
 {
 	[CompilerGenerated]
-	private int _0024LFA;
+	private int _0024DgA;
 
 	[CompilerGenerated]
-	private string _0024mFA;
+	private string _0024egA;
 
 	[CompilerGenerated]
-	private string _0024MFA;
+	private string _0024EgA;
 
 	public int Level = 1;
 
 	[CompilerGenerated]
-	private int _0024nFA;
+	private int _0024fgA;
 
 	public long HeadIcon;
 
@@ -46,19 +46,19 @@ public class UserSummary
 	public Dictionary<CharacterShowSwitchType, bool> CharacterShowSwitchState = new Dictionary<CharacterShowSwitchType, bool>();
 
 	[CompilerGenerated]
-	private int _0024NFA;
+	private int _0024FgA;
 
 	public int EquipTitleId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024LFA;
+			return _0024DgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LFA = value;
+			_0024DgA = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class UserSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024mFA;
+			return _0024egA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mFA = value;
+			_0024egA = value;
 		}
 	}
 
@@ -81,12 +81,12 @@ public class UserSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024MFA;
+			return _0024EgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MFA = value;
+			_0024EgA = value;
 		}
 	}
 
@@ -95,12 +95,12 @@ public class UserSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024nFA;
+			return _0024fgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nFA = value;
+			_0024fgA = value;
 		}
 	}
 
@@ -109,16 +109,16 @@ public class UserSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024NFA;
+			return _0024FgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NFA = value;
+			_0024FgA = value;
 		}
 	}
 
-	public PlayerSimpleInfo _0024sib()
+	public PlayerSimpleInfo _0024yIb()
 	{
 		return new PlayerSimpleInfo
 		{
@@ -131,7 +131,7 @@ public class UserSummary
 		};
 	}
 
-	public bool _0024Sib()
+	public bool _0024YIb()
 	{
 		int headFrame = HeadIconTools.GetHeadFrame(HeadIcon);
 		ConfigDataHeadFrameInfo configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(headFrame);
@@ -142,14 +142,14 @@ public class UserSummary
 		return false;
 	}
 
-	public int _0024tib()
+	public int _0024zIb()
 	{
 		int headFrame = HeadIconTools.GetHeadFrame(HeadIcon);
 		return ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(headFrame).PeakArenaSeasonId;
 	}
 
-	public bool _0024Tib(PeakArenaFlag _1)
+	public bool _0024ZIb(PeakArenaFlag p1)
 	{
-		return PeakArenaFlag.IsBitSet((int)_1);
+		return PeakArenaFlag.IsBitSet((int)p1);
 	}
 }

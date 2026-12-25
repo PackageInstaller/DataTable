@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class BotGameRankingListUITask(string _1) : UITask(typeof(BotGameRankingListUITask).Name)
+public sealed class BotGameRankingListUITask(string p1) : UITask(typeof(BotGameRankingListUITask).Name)
 {
 	private static string ParamKey_EntryId = "EntryId";
 
@@ -47,35 +47,35 @@ public sealed class BotGameRankingListUITask(string _1) : UITask(typeof(BotGameR
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, int _1, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, int p2, Action<bool> p3 = null, Action<bool> p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BotGameRankingListUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(BotGameRankingListUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_EntryId, p2);
 		UITask.SetNeedPrepareBeforeStart(uIIntentReturnable);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p3, p3: true, p4);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		UIIntentCustom customIntent = _1 as UIIntentCustom;
+		UIIntentCustom customIntent = p1 as UIIntentCustom;
 		if (customIntent != null)
 		{
 			m_entryId = customIntent.GetStructParam<int>(ParamKey_EntryId);
-			CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_BotGameTotalScore, m_entryId, (bool flag) =>
+			CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_BotGameTotalScore, m_entryId, (bool p3) =>
 			{
-				OnBotGameTotalScoreRankNetAck(flag, _1, customIntent);
-			}, true, true);
+				OnBotGameTotalScoreRankNetAck(p3, p2, customIntent);
+			}, p4: true, p5: true);
 		}
 	}
 
-	private void ExtractIntentParam(UIIntentCustom _1)
+	private void ExtractIntentParam(UIIntentCustom p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractIntentParam(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		ExtractIntentParam(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -88,10 +88,10 @@ public sealed class BotGameRankingListUITask(string _1) : UITask(typeof(BotGameR
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractIntentParam(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		ExtractIntentParam(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -103,7 +103,7 @@ public sealed class BotGameRankingListUITask(string _1) : UITask(typeof(BotGameR
 	{
 		base.UpdateDataCache();
 		m_bettedPlayerInfos = BotGameUtility.GetMyBotUserInfos();
-		m_bettedPlayerInfos = GameStaticVar.gamePlayer._0024WkD()?.BotUserInfos;
+		m_bettedPlayerInfos = GameStaticVar.gamePlayer._0024YlD()?.BotUserInfos;
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -143,7 +143,7 @@ public sealed class BotGameRankingListUITask(string _1) : UITask(typeof(BotGameR
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_playerListInfo, m_bettedPlayerInfos, m_displayInfo);
 	}
@@ -153,24 +153,24 @@ public sealed class BotGameRankingListUITask(string _1) : UITask(typeof(BotGameR
 		base.PostUpdateView();
 	}
 
-	private void OnBotGameTotalScoreRankNetAck(bool _1, Action<bool> _1, UIIntent _1 = null)
+	private void OnBotGameTotalScoreRankNetAck(bool p1, Action<bool> p2, UIIntent p3 = null)
 	{
-		if (!_1)
+		if (!p1)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(obj: false);
+				p2(obj: false);
 			}
 			return;
 		}
-		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_BotGameTotalScore, m_entryId);
-		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+		string p4 = RankingListHelper._0024Elb(RankingListType.RankingListType_BotGameTotalScore, m_entryId);
+		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p4);
 		if (rankingListInfo == null || rankingListInfo.PlayerList == null || rankingListInfo.PlayerList.Count == 0)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_BotGameNotRankingListInfo);
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(obj: false);
+				p2(obj: false);
 			}
 			return;
 		}
@@ -185,17 +185,17 @@ public sealed class BotGameRankingListUITask(string _1) : UITask(typeof(BotGameR
 		{
 			BotGameGetPlayerInfoNetTask botGameGetPlayerInfoNetTask2 = task as BotGameGetPlayerInfoNetTask;
 			m_displayInfo = botGameGetPlayerInfoNetTask2.DisplayInfos;
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(obj: true);
+				p2(obj: true);
 			}
 		};
 		botGameGetPlayerInfoNetTask.Start();
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -205,20 +205,20 @@ public sealed class BotGameRankingListUITask(string _1) : UITask(typeof(BotGameR
 		});
 	}
 
-	private void OnRewardClick(UIControllerBase _1)
+	private void OnRewardClick(UIControllerBase p1)
 	{
 		BotGameRankRewardUITask.StartTask();
 	}
 
-	private void OnShowChampionsListClick(UIControllerBase _1)
+	private void OnShowChampionsListClick(UIControllerBase p1)
 	{
 		BotGameChampionsListUITask.StartUITask(CurrentIntent);
 		Pause();
 	}
 
-	private void OnPlayerCharClick(UserSummary _1)
+	private void OnPlayerCharClick(UserSummary p1)
 	{
-		BotGameRecordFormationUITask.StartUITask(CurrentIntent, _1);
+		BotGameRecordFormationUITask.StartUITask(CurrentIntent, p1);
 		Pause();
 	}
 }

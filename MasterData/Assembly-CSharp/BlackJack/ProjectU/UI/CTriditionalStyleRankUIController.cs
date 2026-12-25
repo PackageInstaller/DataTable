@@ -54,29 +54,29 @@ public class CTriditionalStyleRankUIController : AbyssChallengeRankingListUICont
 		m_selfItemCtrl.EventOnPlayerStrongCharClick = OnSelfStrongCharBtnClick;
 	}
 
-	public void ShowUI(int _1)
+	public void ShowUI(int p1)
 	{
-		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_CTriditionalStyleInfinityDamage, _1);
-		m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+		string p2 = RankingListHelper._0024Elb(RankingListType.RankingListType_CTriditionalStyleInfinityDamage, p1);
+		m_rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p2);
 		ShowRankingList(m_rankingListInfo);
 		m_mainState.SetToUIStateExtra("Open");
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void ShowRankingList(RankingListInfo _1)
+	private void ShowRankingList(RankingListInfo p1)
 	{
-		ShowRankingList(_1, RankingListType.RankingListType_CTriditionalStyleInfinityDamage);
-		if (_1 == null)
+		ShowRankingList(p1, RankingListType.RankingListType_CTriditionalStyleInfinityDamage);
+		if (p1 == null)
 		{
 			AbyssChallengeRankingListItemController abyssChallengeRankingListItemController = m_selfItemCtrl as AbyssChallengeRankingListItemController;
 			if (abyssChallengeRankingListItemController != null)
@@ -86,9 +86,9 @@ public class CTriditionalStyleRankUIController : AbyssChallengeRankingListUICont
 		}
 	}
 
-	public void ShowCompletedLevelInfo(List<CharSimpleInfo> _1)
+	public void ShowCompletedLevelInfo(List<CharSimpleInfo> p1)
 	{
-		m_LevelPassInfoCtrl.Show(_1, null);
+		m_LevelPassInfoCtrl.Show(p1, null);
 	}
 
 	public void HideCompletedLevelInfo()
@@ -101,32 +101,32 @@ public class CTriditionalStyleRankUIController : AbyssChallengeRankingListUICont
 		ActionOnCloseBtnClick?.Invoke();
 	}
 
-	private void OnStrongCharClick(RankingListPlayerInfo _1)
+	private void OnStrongCharClick(RankingListPlayerInfo p1)
 	{
-		if (_1 == m_showingPlayerInfo && m_LevelPassInfoCtrl.IsShow())
+		if (p1 == m_showingPlayerInfo && m_LevelPassInfoCtrl.IsShow())
 		{
 			m_LevelPassInfoCtrl.Hide();
 		}
 		else if (ActionOnQueryLevelPassInfo != null)
 		{
-			ActionOnQueryLevelPassInfo(_1);
-			m_showingPlayerInfo = _1;
+			ActionOnQueryLevelPassInfo(p1);
+			m_showingPlayerInfo = p1;
 		}
 	}
 
-	private void OnPassHeroIconClick(int _1)
+	private void OnPassHeroIconClick(int p1)
 	{
 		if (m_showingPlayerInfo?.UserSummary != null)
 		{
-			CharacterSinlgeDetailUITask.ShowCharacterSingleDetailInfo(m_showingPlayerInfo.UserSummary.UserId, _1);
+			CharacterSinlgeDetailUITask.ShowCharacterSingleDetailInfo(m_showingPlayerInfo.UserSummary.UserId, p1);
 		}
 	}
 
-	private void OnPlayerItemClick(int _1)
+	private void OnPlayerItemClick(int p1)
 	{
 		if (ActionOnPlayerItemClick != null)
 		{
-			ActionOnPlayerItemClick(_1);
+			ActionOnPlayerItemClick(p1);
 		}
 	}
 }

@@ -19,24 +19,24 @@ public class CharacterEvaluateStarTipItem : UIControllerBase
 	[AutoBind("./Recommend", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_statNext;
 
-	public void Show(CharacterUtil.EvaluateLv _1, int _1, ConfigDataCharacterEvaluateInfo _1)
+	public void Show(CharacterUtil.EvaluateLv p1, int p2, ConfigDataCharacterEvaluateInfo p3)
 	{
-		CharacterUtil.EvaluateLv evaluateLv = _1;
-		int num = _1;
-		if (_1 != null && _1.Star.Count > 0)
+		CharacterUtil.EvaluateLv p4 = p1;
+		int num = p2;
+		if (p3 != null && p3.Star.Count > 0)
 		{
-			num = _1.Star.get_Item(0);
-			evaluateLv = CharacterUtil.EvaluateLv.A;
+			num = p3.Star.get_Item(0);
+			p4 = CharacterUtil.EvaluateLv.A;
 		}
 		for (int i = 0; i < m_goStarRootCur.transform.childCount; i++)
 		{
-			m_goStarRootCur.transform.GetChild(i).SetActiveSafely(i < _1);
+			m_goStarRootCur.transform.GetChild(i).SetActiveSafely(i < p2);
 		}
-		CharacterEvaluateTipUIController.SetELvState(m_stateCur, _1);
+		CharacterEvaluateTipUIController.SetELvState(m_stateCur, p1);
 		for (int j = 0; j < m_goStarRootNext.transform.childCount; j++)
 		{
 			m_goStarRootNext.transform.GetChild(j).SetActiveSafely(j < num);
 		}
-		CharacterEvaluateTipUIController.SetELvState(m_statNext, evaluateLv);
+		CharacterEvaluateTipUIController.SetELvState(m_statNext, p4);
 	}
 }

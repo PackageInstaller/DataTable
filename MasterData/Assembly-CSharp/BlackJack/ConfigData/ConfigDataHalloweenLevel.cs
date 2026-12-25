@@ -158,7 +158,7 @@ public sealed class ConfigDataHalloweenLevel : IMessage<ConfigDataHalloweenLevel
 		}
 	}
 
-	public string LevelTag => ConfigDataUtils._0024MGb(LevelTagStrKey);
+	public string LevelTag => ConfigDataUtils._0024Shb(LevelTagStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHalloweenLevel()
@@ -166,18 +166,18 @@ public sealed class ConfigDataHalloweenLevel : IMessage<ConfigDataHalloweenLevel
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHalloweenLevel(ConfigDataHalloweenLevel _1)
+	public ConfigDataHalloweenLevel(ConfigDataHalloweenLevel p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		GroupId_ = _1.GroupId_;
-		Reward_ = _1.Reward_;
-		NeedItemId_ = _1.NeedItemId_;
-		Icon_ = _1.Icon_;
-		RewardDes_ = _1.RewardDes_;
-		LevelTagStrKey_ = _1.LevelTagStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		GroupId_ = p1.GroupId_;
+		Reward_ = p1.Reward_;
+		NeedItemId_ = p1.NeedItemId_;
+		Icon_ = p1.Icon_;
+		RewardDes_ = p1.RewardDes_;
+		LevelTagStrKey_ = p1.LevelTagStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -187,55 +187,55 @@ public sealed class ConfigDataHalloweenLevel : IMessage<ConfigDataHalloweenLevel
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHalloweenLevel);
+		return Equals(p1 as ConfigDataHalloweenLevel);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHalloweenLevel _1)
+	public bool Equals(ConfigDataHalloweenLevel p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (NeedItemId != _1.NeedItemId)
+		if (NeedItemId != p1.NeedItemId)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (RewardDes != _1.RewardDes)
+		if (RewardDes != p1.RewardDes)
 		{
 			return false;
 		}
-		if (LevelTagStrKey != _1.LevelTagStrKey)
+		if (LevelTagStrKey != p1.LevelTagStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -288,51 +288,51 @@ public sealed class ConfigDataHalloweenLevel : IMessage<ConfigDataHalloweenLevel
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(GroupId);
 		}
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Reward);
 		}
 		if (NeedItemId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(NeedItemId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(NeedItemId);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(58);
+			p1.WriteString(Icon);
 		}
 		if (RewardDes.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(RewardDes);
+			p1.WriteRawTag(66);
+			p1.WriteString(RewardDes);
 		}
 		if (LevelTagStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(LevelTagStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(LevelTagStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -380,80 +380,80 @@ public sealed class ConfigDataHalloweenLevel : IMessage<ConfigDataHalloweenLevel
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHalloweenLevel _1)
+	public void MergeFrom(ConfigDataHalloweenLevel p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BattleSceneId != 0)
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			if (_1.GroupId != 0)
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			if (_1.Reward != 0)
+			if (p1.Reward != 0)
 			{
-				Reward = _1.Reward;
+				Reward = p1.Reward;
 			}
-			if (_1.NeedItemId != 0)
+			if (p1.NeedItemId != 0)
 			{
-				NeedItemId = _1.NeedItemId;
+				NeedItemId = p1.NeedItemId;
 			}
-			if (_1.Icon.Length != 0)
+			if (p1.Icon.Length != 0)
 			{
-				Icon = _1.Icon;
+				Icon = p1.Icon;
 			}
-			if (_1.RewardDes.Length != 0)
+			if (p1.RewardDes.Length != 0)
 			{
-				RewardDes = _1.RewardDes;
+				RewardDes = p1.RewardDes;
 			}
-			if (_1.LevelTagStrKey.Length != 0)
+			if (p1.LevelTagStrKey.Length != 0)
 			{
-				LevelTagStrKey = _1.LevelTagStrKey;
+				LevelTagStrKey = p1.LevelTagStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 32u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 40u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 48u:
-				NeedItemId = _1.ReadInt32();
+				NeedItemId = p1.ReadInt32();
 				break;
 			case 58u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				RewardDes = string.Intern(_1.ReadString());
+				RewardDes = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				LevelTagStrKey = string.Intern(_1.ReadString());
+				LevelTagStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

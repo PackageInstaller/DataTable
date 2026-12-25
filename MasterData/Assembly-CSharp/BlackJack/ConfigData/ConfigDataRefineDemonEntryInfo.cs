@@ -117,11 +117,11 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 	[DebuggerNonUserCode]
 	public RepeatedField<int> ChallengeMissions => ChallengeMissions_;
 
-	public ConfigDataRefineDemonOrderRecipeFireInfo GetRecipeFireInfo(int _1)
+	public ConfigDataRefineDemonOrderRecipeFireInfo GetRecipeFireInfo(int p1)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataRefineDemonEntryInfo();
 		ConfigDataRefineDemonOrderRecipeFireInfo value = null;
-		if (m_recipeCount2FireInfo.TryGetValue(_1, out value))
+		if (m_recipeCount2FireInfo.TryGetValue(p1, out value))
 		{
 			return value;
 		}
@@ -134,18 +134,18 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRefineDemonEntryInfo(ConfigDataRefineDemonEntryInfo _1)
+	public ConfigDataRefineDemonEntryInfo(ConfigDataRefineDemonEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MaterialList_ = _1.MaterialList_.Clone();
-		DispatchInfos_ = _1.DispatchInfos_.Clone();
-		CondOrderList_ = _1.CondOrderList_.Clone();
-		RecipeFireInfos_ = _1.RecipeFireInfos_.Clone();
-		GameTotalSeconds_ = _1.GameTotalSeconds_;
-		InfoMissions_ = _1.InfoMissions_.Clone();
-		ChallengeMissions_ = _1.ChallengeMissions_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MaterialList_ = p1.MaterialList_.Clone();
+		DispatchInfos_ = p1.DispatchInfos_.Clone();
+		CondOrderList_ = p1.CondOrderList_.Clone();
+		RecipeFireInfos_ = p1.RecipeFireInfos_.Clone();
+		GameTotalSeconds_ = p1.GameTotalSeconds_;
+		InfoMissions_ = p1.InfoMissions_.Clone();
+		ChallengeMissions_ = p1.ChallengeMissions_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,55 +155,55 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRefineDemonEntryInfo);
+		return Equals(p1 as ConfigDataRefineDemonEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRefineDemonEntryInfo _1)
+	public bool Equals(ConfigDataRefineDemonEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!MaterialList_.Equals(_1.MaterialList_))
+		if (!MaterialList_.Equals(p1.MaterialList_))
 		{
 			return false;
 		}
-		if (!DispatchInfos_.Equals(_1.DispatchInfos_))
+		if (!DispatchInfos_.Equals(p1.DispatchInfos_))
 		{
 			return false;
 		}
-		if (!CondOrderList_.Equals(_1.CondOrderList_))
+		if (!CondOrderList_.Equals(p1.CondOrderList_))
 		{
 			return false;
 		}
-		if (!RecipeFireInfos_.Equals(_1.RecipeFireInfos_))
+		if (!RecipeFireInfos_.Equals(p1.RecipeFireInfos_))
 		{
 			return false;
 		}
-		if (GameTotalSeconds != _1.GameTotalSeconds)
+		if (GameTotalSeconds != p1.GameTotalSeconds)
 		{
 			return false;
 		}
-		if (!InfoMissions_.Equals(_1.InfoMissions_))
+		if (!InfoMissions_.Equals(p1.InfoMissions_))
 		{
 			return false;
 		}
-		if (!ChallengeMissions_.Equals(_1.ChallengeMissions_))
+		if (!ChallengeMissions_.Equals(p1.ChallengeMissions_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,27 +238,27 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		MaterialList_.WriteTo(_1, _repeated_MaterialList_codec);
-		DispatchInfos_.WriteTo(_1, _repeated_DispatchInfos_codec);
-		CondOrderList_.WriteTo(_1, _repeated_CondOrderList_codec);
-		RecipeFireInfos_.WriteTo(_1, _repeated_RecipeFireInfos_codec);
+		MaterialList_.WriteTo(p1, _repeated_MaterialList_codec);
+		DispatchInfos_.WriteTo(p1, _repeated_DispatchInfos_codec);
+		CondOrderList_.WriteTo(p1, _repeated_CondOrderList_codec);
+		RecipeFireInfos_.WriteTo(p1, _repeated_RecipeFireInfos_codec);
 		if (GameTotalSeconds != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(GameTotalSeconds);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(GameTotalSeconds);
 		}
-		InfoMissions_.WriteTo(_1, _repeated_InfoMissions_codec);
-		ChallengeMissions_.WriteTo(_1, _repeated_ChallengeMissions_codec);
+		InfoMissions_.WriteTo(p1, _repeated_InfoMissions_codec);
+		ChallengeMissions_.WriteTo(p1, _repeated_ChallengeMissions_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -288,20 +288,20 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRefineDemonEntryInfo _1)
+	public void MergeFrom(ConfigDataRefineDemonEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (MaterialList_ == CommonFields.DefaultInts)
 		{
 			MaterialList_ = CommonFields.TempInts;
-			MaterialList_.Add(_1.MaterialList_);
+			MaterialList_.Add(p1.MaterialList_);
 			if (MaterialList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -313,12 +313,12 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 		}
 		else
 		{
-			MaterialList_.Add(_1.MaterialList_);
+			MaterialList_.Add(p1.MaterialList_);
 		}
 		if (DispatchInfos_ == CommonFields.DefaultInts)
 		{
 			DispatchInfos_ = CommonFields.TempInts;
-			DispatchInfos_.Add(_1.DispatchInfos_);
+			DispatchInfos_.Add(p1.DispatchInfos_);
 			if (DispatchInfos_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -330,12 +330,12 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 		}
 		else
 		{
-			DispatchInfos_.Add(_1.DispatchInfos_);
+			DispatchInfos_.Add(p1.DispatchInfos_);
 		}
 		if (CondOrderList_ == CommonFields.DefaultInts)
 		{
 			CondOrderList_ = CommonFields.TempInts;
-			CondOrderList_.Add(_1.CondOrderList_);
+			CondOrderList_.Add(p1.CondOrderList_);
 			if (CondOrderList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -347,12 +347,12 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 		}
 		else
 		{
-			CondOrderList_.Add(_1.CondOrderList_);
+			CondOrderList_.Add(p1.CondOrderList_);
 		}
 		if (RecipeFireInfos_ == CommonFields.DefaultInts)
 		{
 			RecipeFireInfos_ = CommonFields.TempInts;
-			RecipeFireInfos_.Add(_1.RecipeFireInfos_);
+			RecipeFireInfos_.Add(p1.RecipeFireInfos_);
 			if (RecipeFireInfos_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -364,16 +364,16 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 		}
 		else
 		{
-			RecipeFireInfos_.Add(_1.RecipeFireInfos_);
+			RecipeFireInfos_.Add(p1.RecipeFireInfos_);
 		}
-		if (_1.GameTotalSeconds != 0)
+		if (p1.GameTotalSeconds != 0)
 		{
-			GameTotalSeconds = _1.GameTotalSeconds;
+			GameTotalSeconds = p1.GameTotalSeconds;
 		}
 		if (InfoMissions_ == CommonFields.DefaultInts)
 		{
 			InfoMissions_ = CommonFields.TempInts;
-			InfoMissions_.Add(_1.InfoMissions_);
+			InfoMissions_.Add(p1.InfoMissions_);
 			if (InfoMissions_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -385,12 +385,12 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 		}
 		else
 		{
-			InfoMissions_.Add(_1.InfoMissions_);
+			InfoMissions_.Add(p1.InfoMissions_);
 		}
 		if (ChallengeMissions_ == CommonFields.DefaultInts)
 		{
 			ChallengeMissions_ = CommonFields.TempInts;
-			ChallengeMissions_.Add(_1.ChallengeMissions_);
+			ChallengeMissions_.Add(p1.ChallengeMissions_);
 			if (ChallengeMissions_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -402,31 +402,31 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 		}
 		else
 		{
-			ChallengeMissions_.Add(_1.ChallengeMissions_);
+			ChallengeMissions_.Add(p1.ChallengeMissions_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (MaterialList_ == CommonFields.DefaultInts)
 				{
 					MaterialList_ = CommonFields.TempInts;
-					MaterialList_.AddEntriesFrom(_1, _repeated_MaterialList_codec);
+					MaterialList_.AddEntriesFrom(p1, _repeated_MaterialList_codec);
 					if (MaterialList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -438,7 +438,7 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 				}
 				else
 				{
-					MaterialList_.AddEntriesFrom(_1, _repeated_MaterialList_codec);
+					MaterialList_.AddEntriesFrom(p1, _repeated_MaterialList_codec);
 				}
 				break;
 			case 32u:
@@ -446,7 +446,7 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 				if (DispatchInfos_ == CommonFields.DefaultInts)
 				{
 					DispatchInfos_ = CommonFields.TempInts;
-					DispatchInfos_.AddEntriesFrom(_1, _repeated_DispatchInfos_codec);
+					DispatchInfos_.AddEntriesFrom(p1, _repeated_DispatchInfos_codec);
 					if (DispatchInfos_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -458,7 +458,7 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 				}
 				else
 				{
-					DispatchInfos_.AddEntriesFrom(_1, _repeated_DispatchInfos_codec);
+					DispatchInfos_.AddEntriesFrom(p1, _repeated_DispatchInfos_codec);
 				}
 				break;
 			case 40u:
@@ -466,7 +466,7 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 				if (CondOrderList_ == CommonFields.DefaultInts)
 				{
 					CondOrderList_ = CommonFields.TempInts;
-					CondOrderList_.AddEntriesFrom(_1, _repeated_CondOrderList_codec);
+					CondOrderList_.AddEntriesFrom(p1, _repeated_CondOrderList_codec);
 					if (CondOrderList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -478,7 +478,7 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 				}
 				else
 				{
-					CondOrderList_.AddEntriesFrom(_1, _repeated_CondOrderList_codec);
+					CondOrderList_.AddEntriesFrom(p1, _repeated_CondOrderList_codec);
 				}
 				break;
 			case 48u:
@@ -486,7 +486,7 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 				if (RecipeFireInfos_ == CommonFields.DefaultInts)
 				{
 					RecipeFireInfos_ = CommonFields.TempInts;
-					RecipeFireInfos_.AddEntriesFrom(_1, _repeated_RecipeFireInfos_codec);
+					RecipeFireInfos_.AddEntriesFrom(p1, _repeated_RecipeFireInfos_codec);
 					if (RecipeFireInfos_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -498,18 +498,18 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 				}
 				else
 				{
-					RecipeFireInfos_.AddEntriesFrom(_1, _repeated_RecipeFireInfos_codec);
+					RecipeFireInfos_.AddEntriesFrom(p1, _repeated_RecipeFireInfos_codec);
 				}
 				break;
 			case 56u:
-				GameTotalSeconds = _1.ReadInt32();
+				GameTotalSeconds = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (InfoMissions_ == CommonFields.DefaultInts)
 				{
 					InfoMissions_ = CommonFields.TempInts;
-					InfoMissions_.AddEntriesFrom(_1, _repeated_InfoMissions_codec);
+					InfoMissions_.AddEntriesFrom(p1, _repeated_InfoMissions_codec);
 					if (InfoMissions_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -521,7 +521,7 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 				}
 				else
 				{
-					InfoMissions_.AddEntriesFrom(_1, _repeated_InfoMissions_codec);
+					InfoMissions_.AddEntriesFrom(p1, _repeated_InfoMissions_codec);
 				}
 				break;
 			case 72u:
@@ -529,7 +529,7 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 				if (ChallengeMissions_ == CommonFields.DefaultInts)
 				{
 					ChallengeMissions_ = CommonFields.TempInts;
-					ChallengeMissions_.AddEntriesFrom(_1, _repeated_ChallengeMissions_codec);
+					ChallengeMissions_.AddEntriesFrom(p1, _repeated_ChallengeMissions_codec);
 					if (ChallengeMissions_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -541,7 +541,7 @@ public sealed class ConfigDataRefineDemonEntryInfo : IMessage<ConfigDataRefineDe
 				}
 				else
 				{
-					ChallengeMissions_.AddEntriesFrom(_1, _repeated_ChallengeMissions_codec);
+					ChallengeMissions_.AddEntriesFrom(p1, _repeated_ChallengeMissions_codec);
 				}
 				break;
 			}

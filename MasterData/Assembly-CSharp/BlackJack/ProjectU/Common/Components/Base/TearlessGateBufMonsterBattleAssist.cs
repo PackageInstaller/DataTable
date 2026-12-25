@@ -4,42 +4,42 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateBufMonsterBattleAssist : TearlessGateBufBase
 {
-	public TearlessGateBufMonsterBattleAssist(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	public TearlessGateBufMonsterBattleAssist(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public bool _0024GMc(TearlessGateMonster _1)
+	public bool _0024Unc(TearlessGateMonster p1)
 	{
-		if (!_0024epe())
+		if (!_0024tqe())
 		{
 			return false;
 		}
-		int num = _0024HMc();
-		Grid2D grid2D = _1._0024Woe();
-		Grid2D grid2D2 = _0024Zmc();
+		int num = _0024Vnc();
+		Grid2D p2 = p1._0024LPe();
+		Grid2D p3 = _0024Nnc();
 		return num switch
 		{
-			1 => Grid2D._0024bfb(grid2D, grid2D2), 
-			2 => Grid2D._0024Bfb(grid2D, grid2D2), 
+			1 => Grid2D._0024hFb(p2, p3), 
+			2 => Grid2D._0024HFb(p2, p3), 
 			3 => true, 
-			4 => _1._0024Bnc().MonsterId == _0024iMc(), 
-			5 => ConfigDataLoader.Instance.GetConfigDataTearlessGateMonsterGroupInfo(_0024iMc())?.BattleEvents.Contains(_1._0024Bnc().MonsterId) ?? false, 
+			4 => p1._0024PNc().MonsterId == _0024wnc(), 
+			5 => ConfigDataLoader.Instance.GetConfigDataTearlessGateMonsterGroupInfo(_0024wnc())?.BattleEvents.Contains(p1._0024PNc().MonsterId) ?? false, 
 			_ => false, 
 		};
 	}
 
-	public int _0024hMc()
+	public int _0024vnc()
 	{
 		return Config.P1;
 	}
 
-	private int _0024HMc()
+	private int _0024Vnc()
 	{
 		return Config.P2;
 	}
 
-	private int _0024iMc()
+	private int _0024wnc()
 	{
 		return Config.P3;
 	}

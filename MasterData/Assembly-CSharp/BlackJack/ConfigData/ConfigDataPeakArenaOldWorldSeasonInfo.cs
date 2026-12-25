@@ -80,14 +80,14 @@ public sealed class ConfigDataPeakArenaOldWorldSeasonInfo : IMessage<ConfigDataP
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPeakArenaOldWorldSeasonInfo(ConfigDataPeakArenaOldWorldSeasonInfo _1)
+	public ConfigDataPeakArenaOldWorldSeasonInfo(ConfigDataPeakArenaOldWorldSeasonInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SupportCharIds_ = _1.SupportCharIds_.Clone();
-		OldWorldTaskIds_ = _1.OldWorldTaskIds_.Clone();
-		OldWorldMailId_ = _1.OldWorldMailId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SupportCharIds_ = p1.SupportCharIds_.Clone();
+		OldWorldTaskIds_ = p1.OldWorldTaskIds_.Clone();
+		OldWorldMailId_ = p1.OldWorldMailId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class ConfigDataPeakArenaOldWorldSeasonInfo : IMessage<ConfigDataP
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPeakArenaOldWorldSeasonInfo);
+		return Equals(p1 as ConfigDataPeakArenaOldWorldSeasonInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPeakArenaOldWorldSeasonInfo _1)
+	public bool Equals(ConfigDataPeakArenaOldWorldSeasonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!SupportCharIds_.Equals(_1.SupportCharIds_))
+		if (!SupportCharIds_.Equals(p1.SupportCharIds_))
 		{
 			return false;
 		}
-		if (!OldWorldTaskIds_.Equals(_1.OldWorldTaskIds_))
+		if (!OldWorldTaskIds_.Equals(p1.OldWorldTaskIds_))
 		{
 			return false;
 		}
-		if (OldWorldMailId != _1.OldWorldMailId)
+		if (OldWorldMailId != p1.OldWorldMailId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class ConfigDataPeakArenaOldWorldSeasonInfo : IMessage<ConfigDataP
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		SupportCharIds_.WriteTo(_1, _repeated_SupportCharIds_codec);
-		OldWorldTaskIds_.WriteTo(_1, _repeated_OldWorldTaskIds_codec);
+		SupportCharIds_.WriteTo(p1, _repeated_SupportCharIds_codec);
+		OldWorldTaskIds_.WriteTo(p1, _repeated_OldWorldTaskIds_codec);
 		if (OldWorldMailId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(OldWorldMailId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(OldWorldMailId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,20 +202,20 @@ public sealed class ConfigDataPeakArenaOldWorldSeasonInfo : IMessage<ConfigDataP
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPeakArenaOldWorldSeasonInfo _1)
+	public void MergeFrom(ConfigDataPeakArenaOldWorldSeasonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (SupportCharIds_ == CommonFields.DefaultInts)
 		{
 			SupportCharIds_ = CommonFields.TempInts;
-			SupportCharIds_.Add(_1.SupportCharIds_);
+			SupportCharIds_.Add(p1.SupportCharIds_);
 			if (SupportCharIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -227,12 +227,12 @@ public sealed class ConfigDataPeakArenaOldWorldSeasonInfo : IMessage<ConfigDataP
 		}
 		else
 		{
-			SupportCharIds_.Add(_1.SupportCharIds_);
+			SupportCharIds_.Add(p1.SupportCharIds_);
 		}
 		if (OldWorldTaskIds_ == CommonFields.DefaultInts)
 		{
 			OldWorldTaskIds_ = CommonFields.TempInts;
-			OldWorldTaskIds_.Add(_1.OldWorldTaskIds_);
+			OldWorldTaskIds_.Add(p1.OldWorldTaskIds_);
 			if (OldWorldTaskIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -244,35 +244,35 @@ public sealed class ConfigDataPeakArenaOldWorldSeasonInfo : IMessage<ConfigDataP
 		}
 		else
 		{
-			OldWorldTaskIds_.Add(_1.OldWorldTaskIds_);
+			OldWorldTaskIds_.Add(p1.OldWorldTaskIds_);
 		}
-		if (_1.OldWorldMailId != 0)
+		if (p1.OldWorldMailId != 0)
 		{
-			OldWorldMailId = _1.OldWorldMailId;
+			OldWorldMailId = p1.OldWorldMailId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (SupportCharIds_ == CommonFields.DefaultInts)
 				{
 					SupportCharIds_ = CommonFields.TempInts;
-					SupportCharIds_.AddEntriesFrom(_1, _repeated_SupportCharIds_codec);
+					SupportCharIds_.AddEntriesFrom(p1, _repeated_SupportCharIds_codec);
 					if (SupportCharIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -284,7 +284,7 @@ public sealed class ConfigDataPeakArenaOldWorldSeasonInfo : IMessage<ConfigDataP
 				}
 				else
 				{
-					SupportCharIds_.AddEntriesFrom(_1, _repeated_SupportCharIds_codec);
+					SupportCharIds_.AddEntriesFrom(p1, _repeated_SupportCharIds_codec);
 				}
 				break;
 			case 32u:
@@ -292,7 +292,7 @@ public sealed class ConfigDataPeakArenaOldWorldSeasonInfo : IMessage<ConfigDataP
 				if (OldWorldTaskIds_ == CommonFields.DefaultInts)
 				{
 					OldWorldTaskIds_ = CommonFields.TempInts;
-					OldWorldTaskIds_.AddEntriesFrom(_1, _repeated_OldWorldTaskIds_codec);
+					OldWorldTaskIds_.AddEntriesFrom(p1, _repeated_OldWorldTaskIds_codec);
 					if (OldWorldTaskIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -304,11 +304,11 @@ public sealed class ConfigDataPeakArenaOldWorldSeasonInfo : IMessage<ConfigDataP
 				}
 				else
 				{
-					OldWorldTaskIds_.AddEntriesFrom(_1, _repeated_OldWorldTaskIds_codec);
+					OldWorldTaskIds_.AddEntriesFrom(p1, _repeated_OldWorldTaskIds_codec);
 				}
 				break;
 			case 40u:
-				OldWorldMailId = _1.ReadInt32();
+				OldWorldMailId = p1.ReadInt32();
 				break;
 			}
 		}

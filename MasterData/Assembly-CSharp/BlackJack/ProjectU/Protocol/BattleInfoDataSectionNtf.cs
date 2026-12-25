@@ -174,20 +174,20 @@ public sealed class BattleInfoDataSectionNtf : IMessage<BattleInfoDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public BattleInfoDataSectionNtf(BattleInfoDataSectionNtf _1)
+	public BattleInfoDataSectionNtf(BattleInfoDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		BattleProcessInfo_ = ((_1.BattleProcessInfo_ != null) ? _1.BattleProcessInfo_.Clone() : null);
-		CompletedAchievementIds_ = _1.CompletedAchievementIds_.Clone();
-		GainedTreasureBoxIds_ = _1.GainedTreasureBoxIds_.Clone();
-		FormationArchiveInfo_ = _1.FormationArchiveInfo_.Clone();
-		ArenaBattleStatus_ = _1.ArenaBattleStatus_;
-		ArenaBattleId_ = _1.ArenaBattleId_;
-		ArenaBattleRandomSeed_ = _1.ArenaBattleRandomSeed_;
-		BattleRoomId_ = _1.BattleRoomId_;
-		GameSessionId_ = _1.GameSessionId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		BattleProcessInfo_ = ((p1.BattleProcessInfo_ != null) ? p1.BattleProcessInfo_.Clone() : null);
+		CompletedAchievementIds_ = p1.CompletedAchievementIds_.Clone();
+		GainedTreasureBoxIds_ = p1.GainedTreasureBoxIds_.Clone();
+		FormationArchiveInfo_ = p1.FormationArchiveInfo_.Clone();
+		ArenaBattleStatus_ = p1.ArenaBattleStatus_;
+		ArenaBattleId_ = p1.ArenaBattleId_;
+		ArenaBattleRandomSeed_ = p1.ArenaBattleRandomSeed_;
+		BattleRoomId_ = p1.BattleRoomId_;
+		GameSessionId_ = p1.GameSessionId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,63 +197,63 @@ public sealed class BattleInfoDataSectionNtf : IMessage<BattleInfoDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BattleInfoDataSectionNtf);
+		return Equals(p1 as BattleInfoDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BattleInfoDataSectionNtf _1)
+	public bool Equals(BattleInfoDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!object.Equals(BattleProcessInfo, _1.BattleProcessInfo))
+		if (!object.Equals(BattleProcessInfo, p1.BattleProcessInfo))
 		{
 			return false;
 		}
-		if (!CompletedAchievementIds_.Equals(_1.CompletedAchievementIds_))
+		if (!CompletedAchievementIds_.Equals(p1.CompletedAchievementIds_))
 		{
 			return false;
 		}
-		if (!GainedTreasureBoxIds_.Equals(_1.GainedTreasureBoxIds_))
+		if (!GainedTreasureBoxIds_.Equals(p1.GainedTreasureBoxIds_))
 		{
 			return false;
 		}
-		if (!FormationArchiveInfo_.Equals(_1.FormationArchiveInfo_))
+		if (!FormationArchiveInfo_.Equals(p1.FormationArchiveInfo_))
 		{
 			return false;
 		}
-		if (ArenaBattleStatus != _1.ArenaBattleStatus)
+		if (ArenaBattleStatus != p1.ArenaBattleStatus)
 		{
 			return false;
 		}
-		if (ArenaBattleId != _1.ArenaBattleId)
+		if (ArenaBattleId != p1.ArenaBattleId)
 		{
 			return false;
 		}
-		if (ArenaBattleRandomSeed != _1.ArenaBattleRandomSeed)
+		if (ArenaBattleRandomSeed != p1.ArenaBattleRandomSeed)
 		{
 			return false;
 		}
-		if (BattleRoomId != _1.BattleRoomId)
+		if (BattleRoomId != p1.BattleRoomId)
 		{
 			return false;
 		}
-		if (GameSessionId != _1.GameSessionId)
+		if (GameSessionId != p1.GameSessionId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -305,49 +305,49 @@ public sealed class BattleInfoDataSectionNtf : IMessage<BattleInfoDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (BattleProcessInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(BattleProcessInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(BattleProcessInfo);
 		}
-		CompletedAchievementIds_.WriteTo(_1, _repeated_CompletedAchievementIds_codec);
-		GainedTreasureBoxIds_.WriteTo(_1, _repeated_GainedTreasureBoxIds_codec);
-		FormationArchiveInfo_.WriteTo(_1, _repeated_FormationArchiveInfo_codec);
+		CompletedAchievementIds_.WriteTo(p1, _repeated_CompletedAchievementIds_codec);
+		GainedTreasureBoxIds_.WriteTo(p1, _repeated_GainedTreasureBoxIds_codec);
+		FormationArchiveInfo_.WriteTo(p1, _repeated_FormationArchiveInfo_codec);
 		if (ArenaBattleStatus != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ArenaBattleStatus);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ArenaBattleStatus);
 		}
 		if (ArenaBattleId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ArenaBattleId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ArenaBattleId);
 		}
 		if (ArenaBattleRandomSeed != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ArenaBattleRandomSeed);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ArenaBattleRandomSeed);
 		}
 		if (BattleRoomId != 0L)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteUInt64(BattleRoomId);
+			p1.WriteRawTag(72);
+			p1.WriteUInt64(BattleRoomId);
 		}
 		if (GameSessionId != 0L)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteUInt64(GameSessionId);
+			p1.WriteRawTag(80);
+			p1.WriteUInt64(GameSessionId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -394,96 +394,96 @@ public sealed class BattleInfoDataSectionNtf : IMessage<BattleInfoDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BattleInfoDataSectionNtf _1)
+	public void MergeFrom(BattleInfoDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		if (_1.BattleProcessInfo_ != null)
+		if (p1.BattleProcessInfo_ != null)
 		{
 			if (BattleProcessInfo_ == null)
 			{
 				BattleProcessInfo_ = new ProBattleProcessInfo();
 			}
-			BattleProcessInfo.MergeFrom(_1.BattleProcessInfo);
+			BattleProcessInfo.MergeFrom(p1.BattleProcessInfo);
 		}
-		CompletedAchievementIds_.Add(_1.CompletedAchievementIds_);
-		GainedTreasureBoxIds_.Add(_1.GainedTreasureBoxIds_);
-		FormationArchiveInfo_.Add(_1.FormationArchiveInfo_);
-		if (_1.ArenaBattleStatus != 0)
+		CompletedAchievementIds_.Add(p1.CompletedAchievementIds_);
+		GainedTreasureBoxIds_.Add(p1.GainedTreasureBoxIds_);
+		FormationArchiveInfo_.Add(p1.FormationArchiveInfo_);
+		if (p1.ArenaBattleStatus != 0)
 		{
-			ArenaBattleStatus = _1.ArenaBattleStatus;
+			ArenaBattleStatus = p1.ArenaBattleStatus;
 		}
-		if (_1.ArenaBattleId != 0)
+		if (p1.ArenaBattleId != 0)
 		{
-			ArenaBattleId = _1.ArenaBattleId;
+			ArenaBattleId = p1.ArenaBattleId;
 		}
-		if (_1.ArenaBattleRandomSeed != 0)
+		if (p1.ArenaBattleRandomSeed != 0)
 		{
-			ArenaBattleRandomSeed = _1.ArenaBattleRandomSeed;
+			ArenaBattleRandomSeed = p1.ArenaBattleRandomSeed;
 		}
-		if (_1.BattleRoomId != 0L)
+		if (p1.BattleRoomId != 0L)
 		{
-			BattleRoomId = _1.BattleRoomId;
+			BattleRoomId = p1.BattleRoomId;
 		}
-		if (_1.GameSessionId != 0L)
+		if (p1.GameSessionId != 0L)
 		{
-			GameSessionId = _1.GameSessionId;
+			GameSessionId = p1.GameSessionId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
 				if (BattleProcessInfo_ == null)
 				{
 					BattleProcessInfo_ = new ProBattleProcessInfo();
 				}
-				_1.ReadMessage(BattleProcessInfo_);
+				p1.ReadMessage(BattleProcessInfo_);
 				break;
 			case 24u:
 			case 26u:
-				CompletedAchievementIds_.AddEntriesFrom(_1, _repeated_CompletedAchievementIds_codec);
+				CompletedAchievementIds_.AddEntriesFrom(p1, _repeated_CompletedAchievementIds_codec);
 				break;
 			case 32u:
 			case 34u:
-				GainedTreasureBoxIds_.AddEntriesFrom(_1, _repeated_GainedTreasureBoxIds_codec);
+				GainedTreasureBoxIds_.AddEntriesFrom(p1, _repeated_GainedTreasureBoxIds_codec);
 				break;
 			case 42u:
-				FormationArchiveInfo_.AddEntriesFrom(_1, _repeated_FormationArchiveInfo_codec);
+				FormationArchiveInfo_.AddEntriesFrom(p1, _repeated_FormationArchiveInfo_codec);
 				break;
 			case 48u:
-				ArenaBattleStatus = _1.ReadInt32();
+				ArenaBattleStatus = p1.ReadInt32();
 				break;
 			case 56u:
-				ArenaBattleId = _1.ReadInt32();
+				ArenaBattleId = p1.ReadInt32();
 				break;
 			case 64u:
-				ArenaBattleRandomSeed = _1.ReadInt32();
+				ArenaBattleRandomSeed = p1.ReadInt32();
 				break;
 			case 72u:
-				BattleRoomId = _1.ReadUInt64();
+				BattleRoomId = p1.ReadUInt64();
 				break;
 			case 80u:
-				GameSessionId = _1.ReadUInt64();
+				GameSessionId = p1.ReadUInt64();
 				break;
 			}
 		}

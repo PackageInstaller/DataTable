@@ -45,19 +45,19 @@ public sealed class HomeHeroReputationUIController : UIControllerBase
 
 	public event Action<HomeHeroReputationItemUIController> OnHeroCick;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowView(List<IStaticActor> _1)
+	public void ShowView(List<IStaticActor> p1)
 	{
-		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
-		m_staticActors = _1;
-		ShowList(_1: true);
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit) - GameStaticVar.gamePlayer._0024nbe();
-		m_valueText.text = num + "/" + ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit);
+		m_homeBuilding = GameStaticVar.gamePlayer._0024bce<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		m_staticActors = p1;
+		ShowList(p1: true);
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit) - GameStaticVar.gamePlayer._0024pce();
+		m_valueText.text = num + "/" + ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -67,23 +67,23 @@ public sealed class HomeHeroReputationUIController : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_heropGroup.gameObject);
 		m_easyPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyPool.CreatePools();
-		m_heropGroup.SetActiveSafely(_1: false);
+		m_heropGroup.SetActiveSafely(p2: false);
 		m_explainBtn.onClick.AddListener(() =>
 		{
 			FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_HomeReputation);
 		});
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		HomeHeroReputationItemUIController homeHeroReputationItemUIController = GameObjectUtility.AddControllerToGameObject<HomeHeroReputationItemUIController>(_1);
+		HomeHeroReputationItemUIController homeHeroReputationItemUIController = GameObjectUtility.AddControllerToGameObject<HomeHeroReputationItemUIController>(p2);
 		homeHeroReputationItemUIController.RegisterItemNeedFillEvent(OnHeroItemNeedFill);
 		homeHeroReputationItemUIController.OnActionClick += CtrlOnOnActionClick;
 	}
 
-	private void OnHeroItemNeedFill(UIControllerBase _1)
+	private void OnHeroItemNeedFill(UIControllerBase p1)
 	{
-		HomeHeroReputationItemUIController homeHeroReputationItemUIController = _1 as HomeHeroReputationItemUIController;
+		HomeHeroReputationItemUIController homeHeroReputationItemUIController = p1 as HomeHeroReputationItemUIController;
 		if (homeHeroReputationItemUIController == null)
 		{
 			return;
@@ -92,7 +92,7 @@ public sealed class HomeHeroReputationUIController : UIControllerBase
 		if (itemIndex < m_staticActors.Count && m_staticActors.get_Item(itemIndex) is StaticActor)
 		{
 			StaticActor staticActor = m_staticActors.get_Item(itemIndex) as StaticActor;
-			HomeTravelCharacterInfo characterInfo = m_homeBuilding.GetCharacterInfo(staticActor._0024MIC());
+			HomeTravelCharacterInfo characterInfo = m_homeBuilding.GetCharacterInfo(staticActor._0024IJC());
 			if (characterInfo != null)
 			{
 				homeHeroReputationItemUIController.ShowView(staticActor, characterInfo);
@@ -100,17 +100,17 @@ public sealed class HomeHeroReputationUIController : UIControllerBase
 		}
 	}
 
-	private void ShowList(bool _1 = false)
+	private void ShowList(bool p1 = false)
 	{
 		m_scrollView.totalCount = m_staticActors.Count;
-		m_scrollView.RefillCells((!_1) ? m_scrollView.StartItemIndex : 0, _1);
+		m_scrollView.RefillCells((!p1) ? m_scrollView.StartItemIndex : 0, p1);
 	}
 
-	private void CtrlOnOnActionClick(HomeHeroReputationItemUIController _1)
+	private void CtrlOnOnActionClick(HomeHeroReputationItemUIController p1)
 	{
 		if (OnHeroCick != null)
 		{
-			OnHeroCick(_1);
+			OnHeroCick(p1);
 		}
 	}
 }

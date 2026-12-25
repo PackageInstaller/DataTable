@@ -24,20 +24,20 @@ public class KillEffectUI3DMonsterUIController : UIControllerBase
 
 	public const string m_resPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroPrefab_ABS/Monster3DPrefab.prefab";
 
-	public void PlayKillEffect(int _1, bool _1)
+	public void PlayKillEffect(int p1, bool p2)
 	{
-		TryStopOldEffect(_1);
-		GameObject effectObj = GetEffectObj(_1, _1: true);
-		if ((bool)effectObj && (_1 != m_currentPlayEffectId || _1))
+		TryStopOldEffect(p1);
+		GameObject effectObj = GetEffectObj(p1, p2: true);
+		if ((bool)effectObj && (p1 != m_currentPlayEffectId || p2))
 		{
-			m_currentPlayEffectId = _1;
+			m_currentPlayEffectId = p1;
 			PlayEffectInternal(effectObj);
 		}
 	}
 
-	public void HideKillEffect(int _1)
+	public void HideKillEffect(int p1)
 	{
-		GetEffectObj(_1, _1: false).SetActiveSafely(_1: false);
+		GetEffectObj(p1, p2: false).SetActiveSafely(p2: false);
 	}
 
 	public void ClearCache()
@@ -50,36 +50,36 @@ public class KillEffectUI3DMonsterUIController : UIControllerBase
 		m_effectObjPool.Clear();
 	}
 
-	private void TryStopOldEffect(int _1)
+	private void TryStopOldEffect(int p1)
 	{
-		if (m_currentPlayEffectId != _1 && m_currentPlayEffectId != 0)
+		if (m_currentPlayEffectId != p1 && m_currentPlayEffectId != 0)
 		{
 			HideKillEffect(m_currentPlayEffectId);
 			m_currentPlayEffectId = 0;
 		}
 	}
 
-	private void PlayEffectInternal(GameObject _1)
+	private void PlayEffectInternal(GameObject p1)
 	{
-		PlayableDirector component = _1.GetComponent<PlayableDirector>();
+		PlayableDirector component = p1.GetComponent<PlayableDirector>();
 		if (!component)
 		{
 			Debug.LogError("PlayableDirector 为空");
 			return;
 		}
-		_1.SetActiveSafely(_1: true);
+		p1.SetActiveSafely(p2: true);
 		component.time = 0.0;
 		component.Play();
 	}
 
-	private GameObject GetEffectObj(int _1, bool _1)
+	private GameObject GetEffectObj(int p1, bool p2)
 	{
 		for (int i = 0; i < m_effectObjPool.Count; i++)
 		{
 			KillEffectData item = m_effectObjPool.get_Item(i);
-			if (item.killEffectId == _1)
+			if (item.killEffectId == p1)
 			{
-				if (_1)
+				if (p2)
 				{
 					m_effectObjPool.RemoveAt(i);
 					m_effectObjPool.Add(item);
@@ -93,18 +93,18 @@ public class KillEffectUI3DMonsterUIController : UIControllerBase
 			m_effectObjPool.RemoveAt(0);
 			Object.Destroy(killEffectData.EffectObj);
 		}
-		ConfigDataCharacterKillEffectInfo configDataCharacterKillEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterKillEffectInfo(_1);
+		ConfigDataCharacterKillEffectInfo configDataCharacterKillEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterKillEffectInfo(p1);
 		if (configDataCharacterKillEffectInfo == null)
 		{
-			Debug.LogError($"killEffectConfig==null killEffectId:{_1}");
+			Debug.LogError($"killEffectConfig==null killEffectId:{p1}");
 			return null;
 		}
 		GameObject gameObject = Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>(configDataCharacterKillEffectInfo.ShowTimeinePath), m_monsterDummy.transform);
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		gameObject.SetLayer(LayerMask.NameToLayer("3DUI"));
 		KillEffectData item2 = new KillEffectData
 		{
-			killEffectId = _1,
+			killEffectId = p1,
 			EffectObj = gameObject
 		};
 		m_effectObjPool.Add(item2);

@@ -31,30 +31,30 @@ public class WorldMapRegionController : PrefabControllerBase, IPointerClickHandl
 
 	public ConfigDataWayPointChapterInfo ChapterInfo => m_chapterInfo;
 
-	public static WorldMapRegionController CreateRegion(ConfigDataWayPointChapterInfo _1, WorldMapRegionDes _1)
+	public static WorldMapRegionController CreateRegion(ConfigDataWayPointChapterInfo p1, WorldMapRegionDes p2)
 	{
-		WorldMapRegionController orAddComponent = _1.gameObject.GetOrAddComponent<WorldMapRegionController>();
-		orAddComponent.transform.SetParent(_1.transform, worldPositionStays: false);
+		WorldMapRegionController orAddComponent = p2.gameObject.GetOrAddComponent<WorldMapRegionController>();
+		orAddComponent.transform.SetParent(p2.transform, worldPositionStays: false);
 		orAddComponent.transform.localPosition = Vector3.zero;
 		orAddComponent.transform.localScale = Vector3.one;
 		orAddComponent.transform.localRotation = Quaternion.identity;
-		orAddComponent.Initialize(_1, _1);
+		orAddComponent.Initialize(p1, p2);
 		orAddComponent.InitRoadPointList();
 		return orAddComponent;
 	}
 
-	public void Initialize(ConfigDataWayPointChapterInfo _1, WorldMapRegionDes _1)
+	public void Initialize(ConfigDataWayPointChapterInfo p1, WorldMapRegionDes p2)
 	{
-		m_desCtrl = _1;
-		m_chapterInfo = _1;
+		m_desCtrl = p2;
+		m_chapterInfo = p1;
 		InitWayPointDescList();
 	}
 
-	public WorldMapWayPointBaseController GetWayPoint(int _1)
+	public WorldMapWayPointBaseController GetWayPoint(int p1)
 	{
 		foreach (WorldMapWayPointBaseController wayPointCtrl in m_wayPointCtrls)
 		{
-			if (wayPointCtrl != null && wayPointCtrl.WayPointInfo != null && wayPointCtrl.WayPointInfo.m_id == _1)
+			if (wayPointCtrl != null && wayPointCtrl.WayPointInfo != null && wayPointCtrl.WayPointInfo.m_id == p1)
 			{
 				return wayPointCtrl;
 			}
@@ -62,9 +62,9 @@ public class WorldMapRegionController : PrefabControllerBase, IPointerClickHandl
 		return null;
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.WolrdMap_OnRoadRegionClick, m_chapterInfo);
+		Singleton<EventManager>.Instance._0024BOb(EventID.WolrdMap_OnRoadRegionClick, m_chapterInfo);
 	}
 
 	public void UpdateWaypointState()
@@ -72,13 +72,13 @@ public class WorldMapRegionController : PrefabControllerBase, IPointerClickHandl
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		foreach (WorldMapWayPointBaseController wayPointCtrl in m_wayPointCtrls)
 		{
-			WayPointInfo wayPointInfo = projectUPlayerContext.GamePlayer._0024cWD(wayPointCtrl.WayPointInfo.m_id);
-			wayPointCtrl.UpdateInfoView(wayPointInfo);
+			WayPointInfo p = projectUPlayerContext.GamePlayer._0024eXD(wayPointCtrl.WayPointInfo.m_id);
+			wayPointCtrl.UpdateInfoView(p);
 		}
 		foreach (WorldMapWayPointBigController wayPointBigCtrl in m_wayPointBigCtrls)
 		{
-			WayPointInfo wayPointInfo2 = projectUPlayerContext.GamePlayer._0024cWD(wayPointBigCtrl.WayPointInfo.m_id);
-			wayPointBigCtrl.UpdateInfoView(wayPointInfo2);
+			WayPointInfo p2 = projectUPlayerContext.GamePlayer._0024eXD(wayPointBigCtrl.WayPointInfo.m_id);
+			wayPointBigCtrl.UpdateInfoView(p2);
 		}
 	}
 
@@ -100,7 +100,7 @@ public class WorldMapRegionController : PrefabControllerBase, IPointerClickHandl
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		foreach (WorldMapWayPointDes item in m_wayPointDesc)
 		{
-			WayPointInfo wayPointInfo = projectUPlayerContext.GamePlayer._0024cWD(item.m_id);
+			WayPointInfo wayPointInfo = projectUPlayerContext.GamePlayer._0024eXD(item.m_id);
 			if (wayPointInfo == null)
 			{
 				Debug.LogError("in InitRoadPointList,  wayPointInfo is null, wayPoint Id is  ", item.m_id);
@@ -114,7 +114,7 @@ public class WorldMapRegionController : PrefabControllerBase, IPointerClickHandl
 		}
 		foreach (WorldMapWayPointRelateDesc item2 in m_wayPointRelateDesc)
 		{
-			WayPointInfo wayPointInfo2 = projectUPlayerContext.GamePlayer._0024cWD(item2.WayPointId);
+			WayPointInfo wayPointInfo2 = projectUPlayerContext.GamePlayer._0024eXD(item2.WayPointId);
 			if (wayPointInfo2 == null)
 			{
 				Debug.LogError("in InitRoadPointList,  relate wayPointInfo is null, wayPoint Id is  ", item2.m_id);
@@ -153,20 +153,20 @@ public class WorldMapRegionController : PrefabControllerBase, IPointerClickHandl
 		m_wayPointRelateDesc = m_desCtrl.GetComponentsInChildren<WorldMapWayPointRelateDesc>().ToList();
 	}
 
-	public WorldMapWayPointRelateDesc GetRelateDescById(int _1)
+	public WorldMapWayPointRelateDesc GetRelateDescById(int p1)
 	{
-		return m_wayPointRelateDesc.Find((WorldMapWayPointRelateDesc worldMapWayPointRelateDesc) => worldMapWayPointRelateDesc.WayPointId == _1);
+		return m_wayPointRelateDesc.Find((WorldMapWayPointRelateDesc worldMapWayPointRelateDesc) => worldMapWayPointRelateDesc.WayPointId == p1);
 	}
 
-	public void ShowOrHidePositionText(bool _1)
+	public void ShowOrHidePositionText(bool p1)
 	{
 		foreach (WorldMapWayPointBaseController wayPointCtrl in m_wayPointCtrls)
 		{
-			wayPointCtrl.ShowOrHidePositionText(_1);
+			wayPointCtrl.ShowOrHidePositionText(p1);
 		}
 		foreach (WorldMapWayPointBigController wayPointBigCtrl in m_wayPointBigCtrls)
 		{
-			wayPointBigCtrl.ShowOrHidePositionText(_1);
+			wayPointBigCtrl.ShowOrHidePositionText(p1);
 		}
 	}
 }

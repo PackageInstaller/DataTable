@@ -47,47 +47,47 @@ public class SoulAbyssNewHardLastHalfUIController : UIControllerBase
 		m_damageAchievementCtrl = GameObjectUtility.AddControllerToGameObject<SoulAbyssNewHardDamageAchievementController>(m_damagePanelRoot);
 		GameObjectUtility.AddControllerToGameObject<SoulAbyssNewHardBuffItemUIController>(m_buffItem);
 		m_bufItemPool.Setup(m_buffItem, m_buffRoot);
-		m_buffItem.SetActiveSafely(_1: false);
+		m_buffItem.SetActiveSafely(p2: false);
 		m_formationListCtrl = GameObjectUtility.AddControllerToGameObject<SoulAbyssNewHardLastHalfFormationListUIController>(m_formationListRoot);
 		m_formationListCtrl.EventOnHeroIconClick += OnFormationHeroItemClick;
 		m_formationListCtrl.EventOnFormationDescButtonClick += OnFormationDescButtonClick;
 	}
 
-	public void UpdatePanel(AbyssChallengeRoundInfo _1)
+	public void UpdatePanel(AbyssChallengeRoundInfo p1)
 	{
-		RefreshChallengeInfo(_1);
-		RefreshBuffList(_1);
-		RefreshFormationInfo(_1);
-		RefreshDamageAchievementList(_1);
+		RefreshChallengeInfo(p1);
+		RefreshBuffList(p1);
+		RefreshFormationInfo(p1);
+		RefreshDamageAchievementList(p1);
 	}
 
-	public void RefreshFormationInfo(AbyssChallengeRoundInfo _1)
+	public void RefreshFormationInfo(AbyssChallengeRoundInfo p1)
 	{
-		m_formationListCtrl.RefreshFormationInfo(_1);
+		m_formationListCtrl.RefreshFormationInfo(p1);
 	}
 
-	private void RefreshDamageAchievementList(AbyssChallengeRoundInfo _1)
+	private void RefreshDamageAchievementList(AbyssChallengeRoundInfo p1)
 	{
-		m_damageAchievementCtrl.FillItems(_1);
+		m_damageAchievementCtrl.FillItems(p1);
 	}
 
-	private void RefreshBuffList(AbyssChallengeRoundInfo _1)
+	private void RefreshBuffList(AbyssChallengeRoundInfo p1)
 	{
 		m_bufItemPool.Deactive();
-		ConfigDataAbysslChallengeBattlePoolInfo configDataAbysslChallengeBattlePoolInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattlePoolInfo(_1.FirstBattlePoolId);
-		m_buffStateCtrl.SetToUIStateExtra((_1.FirstHalfAchievementIds.Count > 0) ? "Common" : "None");
-		foreach (int firstHalfAchievementId in _1.FirstHalfAchievementIds)
+		ConfigDataAbysslChallengeBattlePoolInfo configDataAbysslChallengeBattlePoolInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattlePoolInfo(p1.FirstBattlePoolId);
+		m_buffStateCtrl.SetToUIStateExtra((p1.FirstHalfAchievementIds.Count > 0) ? "Common" : "None");
+		foreach (int firstHalfAchievementId in p1.FirstHalfAchievementIds)
 		{
-			int num = configDataAbysslChallengeBattlePoolInfo.BattleAchIds.IndexOf(firstHalfAchievementId);
-			int valueSafely = configDataAbysslChallengeBattlePoolInfo.NewHardAchIds.GetValueSafely(num, 0);
+			int p2 = configDataAbysslChallengeBattlePoolInfo.BattleAchIds.IndexOf(firstHalfAchievementId);
+			int valueSafely = configDataAbysslChallengeBattlePoolInfo.NewHardAchIds.GetValueSafely(p2, 0);
 			int value = 0;
-			_1.AchievementRandomEffects.TryGetValue(valueSafely, out value);
+			p1.AchievementRandomEffects.TryGetValue(valueSafely, out value);
 			ConfigDataAbysslChallengeAchieveAssistInfo configDataAbysslChallengeAchieveAssistInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeAchieveAssistInfo(value);
 			if (configDataAbysslChallengeAchieveAssistInfo != null)
 			{
-				bool _2 = false;
-				SoulAbyssNewHardBuffItemUIController soulAbyssNewHardBuffItemUIController = m_bufItemPool.Allocate(out _2);
-				if (_2)
+				bool p3 = false;
+				SoulAbyssNewHardBuffItemUIController soulAbyssNewHardBuffItemUIController = m_bufItemPool.Allocate(out p3);
+				if (p3)
 				{
 					soulAbyssNewHardBuffItemUIController.Init(OnBuffItemClick);
 				}
@@ -96,24 +96,24 @@ public class SoulAbyssNewHardLastHalfUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshChallengeInfo(AbyssChallengeRoundInfo _1)
+	public void RefreshChallengeInfo(AbyssChallengeRoundInfo p1)
 	{
-		m_challengeTimeText.SetTextSafely($"{ConfigDataAbysslChallengeExtInfo.Default.NewHardSweepNum - _1.WeekSweepTimes}/{ConfigDataAbysslChallengeExtInfo.Default.NewHardSweepNum}");
+		m_challengeTimeText.SetTextSafely($"{ConfigDataAbysslChallengeExtInfo.Default.NewHardSweepNum - p1.WeekSweepTimes}/{ConfigDataAbysslChallengeExtInfo.Default.NewHardSweepNum}");
 	}
 
-	private void OnBuffItemClick(int _1, GameObject _1)
+	private void OnBuffItemClick(int p1, GameObject p2)
 	{
 		if (EventOnBuffItemClick != null)
 		{
-			EventOnBuffItemClick(_1, _1);
+			EventOnBuffItemClick(p1, p2);
 		}
 	}
 
-	private void OnFormationHeroItemClick(int _1)
+	private void OnFormationHeroItemClick(int p1)
 	{
 		if (EventOnHeroIconClick != null)
 		{
-			EventOnHeroIconClick(_1);
+			EventOnHeroIconClick(p1);
 		}
 	}
 

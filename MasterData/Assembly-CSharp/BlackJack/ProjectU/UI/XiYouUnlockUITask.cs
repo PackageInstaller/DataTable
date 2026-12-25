@@ -5,7 +5,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XiYouUnlockUITask(string _1) : UITask(typeof(XiYouUnlockUITask).Name)
+public class XiYouUnlockUITask(string p1) : UITask(typeof(XiYouUnlockUITask).Name)
 {
 	private XiYouUnlockUIController m_mainCtrl;
 
@@ -38,24 +38,24 @@ public class XiYouUnlockUITask(string _1) : UITask(typeof(XiYouUnlockUITask).Nam
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static XiYouUnlockUITask StartUITask(ConfigDataUnrealSeaInfo _1, bool _1, UIIntent _1)
+	public static XiYouUnlockUITask StartUITask(ConfigDataUnrealSeaInfo p1, bool p2, UIIntent p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouUnlockUITask).Name);
-		uIIntentReturnable.SetParam("ConfigDataUnrealSeaInfo", _1);
-		uIIntentReturnable.SetParam("IsComplete", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(XiYouUnlockUITask).Name);
+		uIIntentReturnable.SetParam("ConfigDataUnrealSeaInfo", p1);
+		uIIntentReturnable.SetParam("IsComplete", p2);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as XiYouUnlockUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -93,22 +93,22 @@ public class XiYouUnlockUITask(string _1) : UITask(typeof(XiYouUnlockUITask).Nam
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_unrealSeaInfo = uIIntentCustom.GetClassParam<ConfigDataUnrealSeaInfo>("ConfigDataUnrealSeaInfo");
 			m_isComplete = uIIntentCustom.GetStructParam<bool>("IsComplete");

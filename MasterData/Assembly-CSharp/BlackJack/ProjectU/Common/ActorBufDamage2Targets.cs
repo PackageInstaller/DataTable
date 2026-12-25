@@ -6,7 +6,7 @@ using ProjectU.LogicBase.Common;
 
 namespace BlackJack.ProjectU.Common;
 
-public abstract class ActorBufDamage2Targets(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufTriggerable(_1, _1, _1, _1), ISkillDamageFactorProvider
+public abstract class ActorBufDamage2Targets(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufTriggerable(p1, p2, p3, p4), ISkillDamageFactorProvider
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
@@ -18,15 +18,15 @@ public abstract class ActorBufDamage2Targets(int _1, ConfigDataActorBufInfo _1, 
 
 	protected Grid2D m_lookAtTargetGrid = Grid2D.Null;
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		_0024PM();
 	}
 
 	protected void _0024PM()
 	{
-		List<BattleActorBase> list = _0024JkC();
-		if (!_0024clC() || list == null || list.Count <= 1)
+		List<BattleActorBase> list = _0024hlC();
+		if (!_0024ZLC() || list == null || list.Count <= 1)
 		{
 			_0024qM(list);
 			return;
@@ -40,121 +40,121 @@ public abstract class ActorBufDamage2Targets(int _1, ConfigDataActorBufInfo _1, 
 		}
 	}
 
-	protected void _0024qM(IEnumerable<BattleActorBase> _1, bool _1 = true)
+	protected void _0024qM(IEnumerable<BattleActorBase> p1, bool p2 = true)
 	{
-		ActorSkillBase actorSkillBase = m_owner._0024VIC(8053, this);
-		actorSkillBase._0024FdA(_0024XKC());
+		ActorSkillBase actorSkillBase = m_owner._0024RJC(8053, this);
+		actorSkillBase._0024KdA(_0024vLC());
 		Fix64 fix = (Formula.Fix64_10000 + new Fix64(m_confInfo.LevelPropertiesMulti * (m_level - 1))) / Formula.Fix64_10000;
-		actorSkillBase._0024gdA(_0024yKC());
-		actorSkillBase._0024GdA((int)(long)(new Fix64(_0024YKC()) * fix * _0024ClC()));
-		actorSkillBase._0024IdA(_0024zKC());
-		actorSkillBase._0024jdA(_0024ZKC());
+		actorSkillBase._0024ldA(_0024VLC());
+		actorSkillBase._0024LdA((int)(long)(new Fix64(_0024wLC()) * fix * _0024amC()));
+		actorSkillBase._0024NdA(_0024WLC());
+		actorSkillBase._0024odA(_0024xLC());
 		for (int i = 0; i < 8; i++)
 		{
-			actorSkillBase._0024idA((SkillDamageFactorType)i, (int)(long)(new Fix64(_0024blC((SkillDamageFactorType)i)) * fix * _0024ClC()));
+			actorSkillBase._0024ndA((SkillDamageFactorType)i, (int)(long)(new Fix64(_0024YLC((SkillDamageFactorType)i)) * fix * _0024amC()));
 		}
-		actorSkillBase._0024RdA(m_centerGridForSeveralAoeSkill);
-		actorSkillBase._0024sdA(m_centerEfxGridForSeveralAoeSkill);
-		actorSkillBase._0024SdA(m_lookAtTargetGrid);
-		if (_0024BlC())
+		actorSkillBase._0024WdA(m_centerGridForSeveralAoeSkill);
+		actorSkillBase._0024xdA(m_centerEfxGridForSeveralAoeSkill);
+		actorSkillBase._0024XdA(m_lookAtTargetGrid);
+		if (_0024zLC())
 		{
-			actorSkillBase._0024tdA();
+			actorSkillBase._0024ydA();
 		}
-		if (_1)
+		if (p2)
 		{
-			_0024AlC(_1);
+			_0024yLC(p1);
 		}
-		_0024alC(actorSkillBase, _1);
-		if (_1 == null || !_1.Any())
+		_0024XLC(actorSkillBase, p1);
+		if (p1 == null || !p1.Any())
 		{
 			return;
 		}
-		int num = _0024DlC();
+		int num = _0024bmC();
 		if (num <= 0)
 		{
 			return;
 		}
-		foreach (BattleActorBase item in _1)
+		foreach (BattleActorBase item in p1)
 		{
-			item._0024EGC(num, 1, -1, BufSrcType.BuffApply, m_owner, actorSkillBase, null, this);
+			item._0024AHC(num, 1, -1, BufSrcType.BuffApply, m_owner, actorSkillBase, null, this);
 		}
 	}
 
-	protected virtual void _0024alC(ActorSkillBase _1, IEnumerable<BattleActorBase> _1)
+	protected virtual void _0024XLC(ActorSkillBase p1, IEnumerable<BattleActorBase> p2)
 	{
-		_1._0024SSC(null, _1);
+		p1._0024sTC(null, p2);
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 		m_centerGridForSeveralAoeSkill = Grid2D.Null;
 		m_centerEfxGridForSeveralAoeSkill = Grid2D.Null;
 		m_lookAtTargetGrid = Grid2D.Null;
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override List<Grid2D> _0024kkC()
+	protected override List<Grid2D> _0024HlC()
 	{
-		return m_bufEffectTargetsCollector._0024ZkC();
+		return m_bufEffectTargetsCollector._0024xlC();
 	}
 
-	protected virtual void _0024AlC(IEnumerable<BattleActorBase> _1)
+	protected virtual void _0024yLC(IEnumerable<BattleActorBase> p1)
 	{
-		int num = _0024dlC();
-		if (num > 0 && _1 != null && _1.Any())
+		int num = _0024AmC();
+		if (num > 0 && p1 != null && p1.Any())
 		{
-			Grid2D grid2D = _1.First()._0024lFC();
-			m_owner._0024jab(m_owner, grid2D, _1: true, num);
+			Grid2D p2 = p1.First()._0024GGC();
+			m_owner._0024NAb(m_owner, p2, p4: true, num);
 		}
 	}
 
-	public int _0024blC(SkillDamageFactorType _1)
+	public int _0024YLC(SkillDamageFactorType p1)
 	{
-		return m_skillDamageFactorProvider._0024blC(_1);
+		return m_skillDamageFactorProvider._0024YLC(p1);
 	}
 
-	protected virtual bool _0024BlC()
-	{
-		return false;
-	}
-
-	protected virtual bool _0024clC()
+	protected virtual bool _0024zLC()
 	{
 		return false;
 	}
 
-	protected abstract SkillDamageType _0024XKC();
+	protected virtual bool _0024ZLC()
+	{
+		return false;
+	}
 
-	protected abstract ActorSign _0024yKC();
+	protected abstract SkillDamageType _0024vLC();
 
-	protected abstract int _0024YKC();
+	protected abstract ActorSign _0024VLC();
 
-	protected abstract int _0024zKC();
+	protected abstract int _0024wLC();
 
-	protected abstract int _0024ZKC();
+	protected abstract int _0024WLC();
 
-	protected virtual Fix64 _0024ClC()
+	protected abstract int _0024xLC();
+
+	protected virtual Fix64 _0024amC()
 	{
 		return Fix64.One;
 	}
 
-	protected virtual int _0024dlC()
+	protected virtual int _0024AmC()
 	{
 		return 0;
 	}
 
-	protected virtual int _0024DlC()
+	protected virtual int _0024bmC()
 	{
 		return -1;
 	}

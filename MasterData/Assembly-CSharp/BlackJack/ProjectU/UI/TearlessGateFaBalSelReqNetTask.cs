@@ -7,9 +7,9 @@ public class TearlessGateFaBalSelReqNetTask : NetWorkTaskBase
 {
 	public List<int> m_selIds = new List<int>();
 
-	public TearlessGateFaBalSelReqNetTask(List<int> _1)
+	public TearlessGateFaBalSelReqNetTask(List<int> p1)
 	{
-		m_selIds = _1;
+		m_selIds = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,9 +29,9 @@ public class TearlessGateFaBalSelReqNetTask : NetWorkTaskBase
 		m_playerContext.EventOnTearlessGateHandbookSeriesRewardReceiveAck -= OnReqSeriesRewardAck;
 	}
 
-	private void OnReqSeriesRewardAck(int _1, int _1, List<BagItem> _1)
+	private void OnReqSeriesRewardAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -32,63 +32,63 @@ public abstract class BaseMaterialEffect : BaseMeshEffect, IParameterTexture, IM
 		}
 	}
 
-	public virtual Hash128 GetMaterialHash(Material _1)
+	public virtual Hash128 GetMaterialHash(Material p1)
 	{
 		return k_InvalidHash;
 	}
 
-	public Material GetModifiedMaterial(Material _1)
+	public Material GetModifiedMaterial(Material p1)
 	{
-		return GetModifiedMaterial(_1, graphic);
+		return GetModifiedMaterial(p1, graphic);
 	}
 
-	public virtual Material GetModifiedMaterial(Material _1, Graphic _1)
+	public virtual Material GetModifiedMaterial(Material p1, Graphic p2)
 	{
 		if (!isActiveAndEnabled)
 		{
-			return _1;
+			return p1;
 		}
 		Hash128 effectMaterialHash = _effectMaterialHash;
-		_effectMaterialHash = GetMaterialHash(_1);
-		Material result = _1;
+		_effectMaterialHash = GetMaterialHash(p1);
+		Material result = p1;
 		if (_effectMaterialHash.isValid)
 		{
-			result = MaterialCache.Register(_1, _effectMaterialHash, ModifyMaterial, _1);
+			result = MaterialCache.Register(p1, _effectMaterialHash, ModifyMaterial, p2);
 		}
 		MaterialCache.Unregister(effectMaterialHash);
 		return result;
 	}
 
-	public virtual void ModifyMaterial(Material _1, Graphic _1)
+	public virtual void ModifyMaterial(Material p1, Graphic p2)
 	{
 		if (isActiveAndEnabled && paramTex != null)
 		{
-			paramTex.RegisterMaterial(_1);
+			paramTex.RegisterMaterial(p1);
 		}
 	}
 
-	protected void SetShaderVariants(Material _1, params object[] _1)
+	protected void SetShaderVariants(Material p1, params object[] p2)
 	{
-		string[] array = (_1.shaderKeywords = (from obj in _1
+		string[] array = (p1.shaderKeywords = (from obj in p2
 			where 0 < (int)obj
-			select obj.ToString().ToUpper()).Concat(_1.shaderKeywords).Distinct().ToArray());
+			select obj.ToString().ToUpper()).Concat(p1.shaderKeywords).Distinct().ToArray());
 		s_StringBuilder.Length = 0;
-		s_StringBuilder.Append(Path.GetFileName(_1.shader.name));
+		s_StringBuilder.Append(Path.GetFileName(p1.shader.name));
 		string[] array3 = array;
 		foreach (string value in array3)
 		{
 			s_StringBuilder.Append("-");
 			s_StringBuilder.Append(value);
 		}
-		_1.name = s_StringBuilder.ToString();
+		p1.name = s_StringBuilder.ToString();
 	}
 
-	protected Shader GetShader(string _1)
+	protected Shader GetShader(string p1)
 	{
-		string text = "Assets/GameProject/RuntimeAssets/Shader_ABS/UIshader/UIEffect/" + _1;
+		string p2 = "Assets/GameProject/RuntimeAssets/Shader_ABS/UIshader/UIEffect/" + p1;
 		if (ResourceManager.Instance != null)
 		{
-			return ResourceManager.Instance.LoadAssetSync<Shader>(text);
+			return ResourceManager.Instance.LoadAssetSync<Shader>(p2);
 		}
 		return null;
 	}

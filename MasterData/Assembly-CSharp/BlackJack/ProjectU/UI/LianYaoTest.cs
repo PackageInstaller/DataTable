@@ -21,48 +21,48 @@ public class LianYaoTest : MonoBehaviour
 	public void OpenLianYaoGameUI()
 	{
 		Debug.Log("打开炼妖游戏界面");
-		m_gameInstance = RefineDemonGameInstance._0024asc(GameStaticVar.gamePlayer, 1, new RandomFix64(new Fix64(1)), _1: true);
+		m_gameInstance = RefineDemonGameInstance._0024uSc(GameStaticVar.gamePlayer, 1, new RandomFix64(new Fix64(1)), p4: true);
 		LianYaoGameUITask.StartUITask(m_gameInstance, null);
 	}
 
 	public void StartGame()
 	{
 		Debug.Log("开始炼妖游戏");
-		m_gameInstance = RefineDemonGameInstance._0024asc(GameStaticVar.gamePlayer, 1, new RandomFix64(new Fix64(1)), _1: true);
-		m_gameInstance._0024gsc();
+		m_gameInstance = RefineDemonGameInstance._0024uSc(GameStaticVar.gamePlayer, 1, new RandomFix64(new Fix64(1)), p4: true);
+		m_gameInstance._0024atc();
 		Debug.Log($"dispatchInfoId: {m_gameInstance.m_context.m_orderDispatchInfo.ID}");
 	}
 
-	public void SimulateUpdate(float _1)
+	public void SimulateUpdate(float p1)
 	{
-		Debug.Log($"Update deltaTime: {_1}");
+		Debug.Log($"Update deltaTime: {p1}");
 		if (m_gameInstance != null && m_gameInstance.m_state == RefineDemonGameInstance.State.Running)
 		{
-			m_gameInstance._0024hsc((int)(_1 * 1000f));
+			m_gameInstance._0024btc((int)(p1 * 1000f));
 		}
 	}
 
-	public void AddMatToFurnace(int _1, int _1)
+	public void AddMatToFurnace(int p1, int p2)
 	{
-		int num = m_gameInstance._0024dsc(_1, _1);
+		int num = m_gameInstance._0024xSc(p1, p2);
 		Debug.Log($"AddMatToFurnace errorCode:{num}");
 	}
 
-	public void StartRefine(int _1)
+	public void StartRefine(int p1)
 	{
-		int num = m_gameInstance._0024Dsc(_1);
+		int num = m_gameInstance._0024XSc(p1);
 		Debug.Log($"StartRefine errorCode:{num}");
 	}
 
-	public void SubmitFurnace(int _1)
+	public void SubmitFurnace(int p1)
 	{
-		int num = m_gameInstance._0024esc(_1);
+		int num = m_gameInstance._0024ySc(p1);
 		Debug.Log($"StartRefine errorCode:{num}");
 	}
 
-	public void ResetFurnace(int _1)
+	public void ResetFurnace(int p1)
 	{
-		m_gameInstance._0024Fsc(_1);
+		m_gameInstance._0024ZSc(p1);
 	}
 
 	private void Update()
@@ -70,7 +70,7 @@ public class LianYaoTest : MonoBehaviour
 		if (m_enableAutoUpdate && m_gameInstance != null && m_gameInstance.m_state == RefineDemonGameInstance.State.Running)
 		{
 			Debug.Log($"Update deltaTime: {Time.deltaTime}");
-			m_gameInstance._0024hsc((int)(Time.deltaTime * 1000f));
+			m_gameInstance._0024btc((int)(Time.deltaTime * 1000f));
 		}
 	}
 }

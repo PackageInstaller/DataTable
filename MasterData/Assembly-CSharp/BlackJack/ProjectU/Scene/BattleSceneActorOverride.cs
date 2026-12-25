@@ -40,11 +40,11 @@ public class BattleSceneActorOverride : BattleSceneActor
 
 	public BattleSceneMultiActor rootSceneActor => m_rootSceneActor;
 
-	public override void Initialize(BattleActorInfo _1, bool _1 = true)
+	public override void Initialize(BattleActorInfo p1, bool p2 = true)
 	{
 		m_config = GetComponent<BattleSceneActorOverrideConfig>();
 		m_rootSceneObj = Singleton<BattleSceneManager>.Instance.GetSceneObj(m_config.sceneObjName);
-		base.Initialize(_1, _1);
+		base.Initialize(p1, p2);
 		if (m_rootSceneObj != null)
 		{
 			m_rootSceneActor = m_rootSceneObj.GetComponent<BattleSceneMultiActor>();
@@ -78,8 +78,8 @@ public class BattleSceneActorOverride : BattleSceneActor
 			{
 				if (m_config.useLayerMask)
 				{
-					component.SetActiveSafely(_1: false);
-					component.SetActiveSafely(_1: true);
+					component.SetActiveSafely(p2: false);
+					component.SetActiveSafely(p2: true);
 				}
 				return new AnimControllerOverride(component, m_config);
 			}
@@ -87,11 +87,11 @@ public class BattleSceneActorOverride : BattleSceneActor
 		return base.CreateAnimController();
 	}
 
-	public void PlayDeadPerformance(bool _1, Action _1)
+	public void PlayDeadPerformance(bool p1, Action p2)
 	{
 		if (m_rootSceneActor != null)
 		{
-			m_rootSceneActor.PlayDeadPerformance(layerIndex, _1, _1);
+			m_rootSceneActor.PlayDeadPerformance(layerIndex, p1, p2);
 		}
 	}
 }

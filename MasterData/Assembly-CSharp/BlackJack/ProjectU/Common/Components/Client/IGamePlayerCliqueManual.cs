@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerCliqueManual : IGamePlayerCliqueManualBase
 {
-	void _0024zUd(int _1);
+	void _0024bwd(int p1);
 
-	IEnumerable<int> _0024ZUd();
+	IEnumerable<int> _0024Bwd();
 
-	CliqueMissionInfo _0024avd(int _1);
+	CliqueMissionInfo _0024cwd(int p1);
 
-	IEnumerable<int> _0024Avd();
+	IEnumerable<int> _0024Cwd();
 
-	IEnumerable<CliqueMissionInfo> _0024bvd();
+	IEnumerable<CliqueMissionInfo> _0024dwd();
 }

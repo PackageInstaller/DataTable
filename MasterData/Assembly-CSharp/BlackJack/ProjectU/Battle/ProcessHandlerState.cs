@@ -41,14 +41,14 @@ public abstract class ProcessHandlerState : BattleStateBase
 	protected override void OnInit()
 	{
 		base.OnInit();
-		Singleton<EventManager>.Instance._0024qNb(EventID.BattleStateLogRunningProcess, OnLogRunningProcess);
+		Singleton<EventManager>.Instance._0024wob(EventID.BattleStateLogRunningProcess, OnLogRunningProcess);
 	}
 
 	protected override void OnUninit()
 	{
 		base.OnUninit();
 		m_processList.Clear();
-		Singleton<EventManager>.Instance._0024SNb(EventID.BattleStateLogRunningProcess, OnLogRunningProcess);
+		Singleton<EventManager>.Instance._0024Yob(EventID.BattleStateLogRunningProcess, OnLogRunningProcess);
 		if (m_processHandler != null)
 		{
 			m_processHandler.Clear();
@@ -80,9 +80,9 @@ public abstract class ProcessHandlerState : BattleStateBase
 		Resume(EPauseId.Main);
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
-		base.OnTick(_1);
+		base.OnTick(p1);
 		if (m_processList.Count > 0 && !m_isPaused)
 		{
 			RemoveReviveDeadProcess(m_processList);
@@ -95,7 +95,7 @@ public abstract class ProcessHandlerState : BattleStateBase
 		}
 		if (m_processHandler != null)
 		{
-			m_processHandler.Update(_1);
+			m_processHandler.Update(p1);
 		}
 	}
 
@@ -107,7 +107,7 @@ public abstract class ProcessHandlerState : BattleStateBase
 		}
 	}
 
-	public void HandleProcessList(List<ActionProcess> _1)
+	public void HandleProcessList(List<ActionProcess> p1)
 	{
 		if (m_processHandler == null)
 		{
@@ -115,11 +115,11 @@ public abstract class ProcessHandlerState : BattleStateBase
 		}
 		else
 		{
-			m_processList.AddRange(_1);
+			m_processList.AddRange(p1);
 		}
 	}
 
-	public void AddEndClip(ProcessClip _1)
+	public void AddEndClip(ProcessClip p1)
 	{
 		if (m_processHandler == null)
 		{
@@ -127,15 +127,15 @@ public abstract class ProcessHandlerState : BattleStateBase
 		}
 		else if (m_processHandler.isStart)
 		{
-			m_processHandler.AddEndClip(_1);
+			m_processHandler.AddEndClip(p1);
 		}
 		else
 		{
-			m_processHandler.Start(_1);
+			m_processHandler.Start(p1);
 		}
 	}
 
-	public void StartProcessClip(ProcessClip _1)
+	public void StartProcessClip(ProcessClip p1)
 	{
 		if (m_processHandler == null)
 		{
@@ -143,25 +143,25 @@ public abstract class ProcessHandlerState : BattleStateBase
 		}
 		else
 		{
-			m_processHandler.Start(_1);
+			m_processHandler.Start(p1);
 		}
 	}
 
-	private void RemoveReviveDeadProcess(List<ActionProcess> _1)
+	private void RemoveReviveDeadProcess(List<ActionProcess> p1)
 	{
 		List<int> list = new List<int>();
-		for (int num = _1.Count - 1; num >= 0; num--)
+		for (int num = p1.Count - 1; num >= 0; num--)
 		{
-			if (_1.get_Item(num) is ActionProcessRevive actionProcessRevive)
+			if (p1.get_Item(num) is ActionProcessRevive actionProcessRevive)
 			{
-				list.Add(actionProcessRevive.m_owner._0024AFC());
-				m_battleInstance._0024EWA(actionProcessRevive);
-				_1.RemoveAt(num);
+				list.Add(actionProcessRevive.m_owner._0024wgC());
+				m_battleInstance._0024YWA(actionProcessRevive);
+				p1.RemoveAt(num);
 			}
-			if (_1.get_Item(num) is ActionProcessDead { m_finalDead: false } actionProcessDead && list.Contains(actionProcessDead.m_owner._0024AFC()))
+			if (p1.get_Item(num) is ActionProcessDead { m_finalDead: false } actionProcessDead && list.Contains(actionProcessDead.m_owner._0024wgC()))
 			{
-				m_battleInstance._0024EWA(actionProcessDead);
-				_1.RemoveAt(num);
+				m_battleInstance._0024YWA(actionProcessDead);
+				p1.RemoveAt(num);
 			}
 		}
 	}
@@ -186,24 +186,24 @@ public abstract class ProcessHandlerState : BattleStateBase
 		m_processHandler.Clear();
 	}
 
-	public void Pause(EPauseId _1)
+	public void Pause(EPauseId p1)
 	{
 		if (m_pauseList.Count == 0)
 		{
 			m_isPaused = true;
 			m_processHandler.Pause();
 		}
-		if (!m_pauseList.Contains((int)_1))
+		if (!m_pauseList.Contains((int)p1))
 		{
-			m_pauseList.Add((int)_1);
+			m_pauseList.Add((int)p1);
 		}
 	}
 
-	public void Resume(EPauseId _1)
+	public void Resume(EPauseId p1)
 	{
 		if (m_pauseList.Count != 0)
 		{
-			m_pauseList.Remove((int)_1);
+			m_pauseList.Remove((int)p1);
 			if (m_pauseList.Count == 0)
 			{
 				m_isPaused = false;

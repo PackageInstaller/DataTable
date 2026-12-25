@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JiuRuProRankUITask(string _1) : UITask(typeof(JiuRuProRankUITask).Name)
+public class JiuRuProRankUITask(string p1) : UITask(typeof(JiuRuProRankUITask).Name)
 {
 	public static string ParamKey_RankingListType = "RankingListType";
 
@@ -48,43 +48,43 @@ public class JiuRuProRankUITask(string _1) : UITask(typeof(JiuRuProRankUITask).N
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, RankingListType _1, int _1, Action<bool> _1 = null, Action<bool> _1 = null, Action _1 = null)
+	public static void StartUITask(UIIntent p1, RankingListType p2, int p3, Action<bool> p4 = null, Action<bool> p5 = null, Action p6 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(JiuRuProRankUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_RankingListType, _1);
-		uIIntentReturnable.SetParam(ParamKey_RankingParam, _1);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(JiuRuProRankUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_RankingListType, p2);
+		uIIntentReturnable.SetParam(ParamKey_RankingParam, p3);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p4, p3: true, p5, p6);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			RankingListType structParam = uIIntentCustom.GetStructParam<RankingListType>(ParamKey_RankingListType);
 			int structParam2 = uIIntentCustom.GetStructParam<int>(ParamKey_RankingParam);
-			if (_1 != null)
+			if (p2 != null)
 			{
-				CommonActivityRankUITask.SendRankingListReq(structParam, structParam2, _1);
+				CommonActivityRankUITask.SendRankingListReq(structParam, structParam2, p2);
 			}
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -126,8 +126,8 @@ public class JiuRuProRankUITask(string _1) : UITask(typeof(JiuRuProRankUITask).N
 	protected override void UpdateDataCache()
 	{
 		_ = GameManager.Instance.PlayerContext;
-		string text = RankingListHelper._0024Ykb(m_rankingListType, m_rankingParam);
-		m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+		string p = RankingListHelper._0024Elb(m_rankingListType, m_rankingParam);
+		m_rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p);
 	}
 
 	protected override void UpdateView()
@@ -135,38 +135,38 @@ public class JiuRuProRankUITask(string _1) : UITask(typeof(JiuRuProRankUITask).N
 		m_mainCtrl.UpdateRankingList(m_rankingListType, m_rankingListInfo);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnPassHeroIconClick(UserSummary _1, CharSimpleInfo _1)
+	private void OnPassHeroIconClick(UserSummary p1, CharSimpleInfo p2)
 	{
 		Debug.Log("JiuRuProRankUITask.OnPassHeroIconClick");
-		CharacterSinlgeDetailUITask.StartUITask(_1, _1.CharacterShowSwitchState, false);
+		CharacterSinlgeDetailUITask.StartUITask(p2, p1.CharacterShowSwitchState, p3: false);
 	}
 
-	private void OnRewardButtonClick(UIControllerBase _1)
+	private void OnRewardButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuProRankUITask.OnRewardButtonClick");
 		JiuRuProRankRewardUITask.StartUITask();
 	}
 
-	private void OnFormationButtonClick(UserSummary _1, GameObject _1)
+	private void OnFormationButtonClick(UserSummary p1, GameObject p2)
 	{
 		Debug.Log("JiuRuProRankUITask.OnFormationButtonClick");
-		JiuRuRroGetBattleFormationNetTask jiuRuRroGetBattleFormationNetTask = new JiuRuRroGetBattleFormationNetTask(m_rankingParam, _1.UserId);
+		JiuRuRroGetBattleFormationNetTask jiuRuRroGetBattleFormationNetTask = new JiuRuRroGetBattleFormationNetTask(m_rankingParam, p1.UserId);
 		jiuRuRroGetBattleFormationNetTask.EventOnStop += (Task task) =>
 		{
 			JiuRuRroGetBattleFormationNetTask jiuRuRroGetBattleFormationNetTask2 = task as JiuRuRroGetBattleFormationNetTask;
-			m_mainCtrl.ShowLevelPass(_1, jiuRuRroGetBattleFormationNetTask2.Formations, _1);
+			m_mainCtrl.ShowLevelPass(p1, jiuRuRroGetBattleFormationNetTask2.Formations, p2);
 		};
 		jiuRuRroGetBattleFormationNetTask.Start();
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuProRankUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -176,12 +176,12 @@ public class JiuRuProRankUITask(string _1) : UITask(typeof(JiuRuProRankUITask).N
 		});
 	}
 
-	private void OnRankingListItemClick(UserSummary _1, GameObject _1)
+	private void OnRankingListItemClick(UserSummary p1, GameObject p2)
 	{
 		Debug.Log("JiuRuProRankUITask.OnRankingListItemClick");
-		if (_1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
+		if (p1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && p1 != null && !(p1.UserId == projectUPlayerContext.GamePlayer._0024qkD()))
 		{
-			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, _1.transform.position, PostionType.Left, m_currIntent);
+			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(p1, p2.transform.position, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)
 			{
 				playerSimpleInfoUITask.EventOnClose += PlayerSimpleInfoUITask_OnClose;
@@ -190,23 +190,23 @@ public class JiuRuProRankUITask(string _1) : UITask(typeof(JiuRuProRankUITask).N
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
-		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, p2.UserId);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_rankingListType = uIIntentCustom.GetStructParam<RankingListType>(ParamKey_RankingListType);
 			m_rankingParam = uIIntentCustom.GetStructParam<int>(ParamKey_RankingParam);

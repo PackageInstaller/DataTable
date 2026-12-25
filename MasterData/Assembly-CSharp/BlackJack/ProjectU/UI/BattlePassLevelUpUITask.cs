@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BattlePassLevelUpUITask(string _1) : UITask(_1)
+public class BattlePassLevelUpUITask(string p1) : UITask(p1)
 {
 	private int m_battlePassId;
 
@@ -60,33 +60,33 @@ public class BattlePassLevelUpUITask(string _1) : UITask(_1)
 
 	private event Action EventOnGetRewardButtonClick;
 
-	public static void StartUITask(UIIntent _1, int _1, int _1, int _1, Action _1, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, int p2, int p3, int p4, Action p5, Action<bool> p6 = null)
 	{
 		Debug.Log("BattlePassUITask.OnGetAllRewardButtonClick");
-		int _2 = 0;
-		BattlePassUtil.CanGetRewardButtonShow(out _2);
-		switch (_2)
+		int p7 = 0;
+		BattlePassUtil.CanGetRewardButtonShow(out p7);
+		switch (p7)
 		{
 		case 3001:
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattlePassBagFullTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_BattlePassBagFullTip));
 			return;
 		default:
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p7);
 			break;
 		case 0:
 			break;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		uIIntentReturnable.SetParam("OriginalLevel", _1);
-		uIIntentReturnable.SetParam("CurLevel", _1);
-		uIIntentReturnable.SetParam("BattlePassId", _1);
-		uIIntentReturnable.SetParam("EventOnGetRewardButtonClick", _1);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
+		uIIntentReturnable.SetParam("OriginalLevel", p3);
+		uIIntentReturnable.SetParam("CurLevel", p4);
+		uIIntentReturnable.SetParam("BattlePassId", p2);
+		uIIntentReturnable.SetParam("EventOnGetRewardButtonClick", p5);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p6);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		UIIntentCustom customIntent = _1 as UIIntentCustom;
+		UIIntentCustom customIntent = p1 as UIIntentCustom;
 		if (customIntent == null)
 		{
 			return;
@@ -100,28 +100,28 @@ public class BattlePassLevelUpUITask(string _1) : UITask(_1)
 				{
 					Debug.LogError("BattlePassGetRewardNetTask.IsNetworkError");
 					customIntent.SetParam("RewardList", null);
-					_1(obj: false);
+					p2(obj: false);
 				}
 				else if (battlePassGetRewardNetTask2.Result == 0)
 				{
 					List<BagItem> rewardList = battlePassGetRewardNetTask2.RewardList;
 					customIntent.SetParam("RewardList", rewardList);
-					_1(obj: true);
+					p2(obj: true);
 				}
 				else
 				{
 					customIntent.SetParam("RewardList", null);
-					_1(obj: false);
+					p2(obj: false);
 				}
 			}
 		};
 		battlePassGetRewardNetTask.Start();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -142,10 +142,10 @@ public class BattlePassLevelUpUITask(string _1) : UITask(_1)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -197,18 +197,18 @@ public class BattlePassLevelUpUITask(string _1) : UITask(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_mainCtrl.SetShowEndButtonShowOrHide(_1: true);
+			m_mainCtrl.SetShowEndButtonShowOrHide(p1: true);
 			m_mainCtrl.UpdatePanel(m_originalLevel, m_curLevel, m_itemInfoList);
-			m_mainCtrl.SetMainState(_1: true, () =>
+			m_mainCtrl.SetMainState(p1: true, () =>
 			{
-				m_mainCtrl.SetShowEndButtonShowOrHide(_1: false);
+				m_mainCtrl.SetShowEndButtonShowOrHide(p1: false);
 			});
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_battlePassId = uIIntentCustom.GetStructParam<int>("BattlePassId");
 			m_originalLevel = uIIntentCustom.GetStructParam<int>("OriginalLevel");
@@ -220,21 +220,21 @@ public class BattlePassLevelUpUITask(string _1) : UITask(_1)
 
 	private void OnceTakeAllReward()
 	{
-		int  = 0;
-		if (!BattlePassUtil.CanGetRewardButtonShow(out ))
+		int p = 0;
+		if (!BattlePassUtil.CanGetRewardButtonShow(out p))
 		{
-			CommonUtility.ShowErrorCodeStringInfo();
+			CommonUtility.ShowErrorCodeStringInfo(p);
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BattlePassLevelUpUITask.OnBackButtonClick");
 		if (EventOnGetRewardButtonClick != null)
 		{
 			EventOnGetRewardButtonClick();
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -243,23 +243,23 @@ public class BattlePassLevelUpUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnShowEndButtonClick(UIControllerBase _1)
+	private void OnShowEndButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BattlePassLevelUpUITask.OnShowEndButtonClick");
 		m_mainCtrl.SetShowEndState(() =>
 		{
-			m_mainCtrl.SetShowEndButtonShowOrHide(_1: false);
+			m_mainCtrl.SetShowEndButtonShowOrHide(p1: false);
 		});
 	}
 
-	private void OnGetRewardButtonClick(UIControllerBase _1)
+	private void OnGetRewardButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BattlePassLevelUpUITask.OnShowEndButtonClick");
 		if (EventOnGetRewardButtonClick != null)
 		{
 			EventOnGetRewardButtonClick();
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

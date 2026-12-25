@@ -78,13 +78,13 @@ public sealed class PVPLobbyChatNtf : IMessage<PVPLobbyChatNtf>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public PVPLobbyChatNtf(PVPLobbyChatNtf _1)
+	public PVPLobbyChatNtf(PVPLobbyChatNtf p1)
 		: this()
 	{
-		ChatInfo_ = ((_1.ChatInfo_ != null) ? _1.ChatInfo_.Clone() : null);
-		RoomId_ = _1.RoomId_;
-		SendUserId_ = _1.SendUserId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ChatInfo_ = ((p1.ChatInfo_ != null) ? p1.ChatInfo_.Clone() : null);
+		RoomId_ = p1.RoomId_;
+		SendUserId_ = p1.SendUserId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class PVPLobbyChatNtf : IMessage<PVPLobbyChatNtf>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PVPLobbyChatNtf);
+		return Equals(p1 as PVPLobbyChatNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PVPLobbyChatNtf _1)
+	public bool Equals(PVPLobbyChatNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(ChatInfo, _1.ChatInfo))
+		if (!object.Equals(ChatInfo, p1.ChatInfo))
 		{
 			return false;
 		}
-		if (RoomId != _1.RoomId)
+		if (RoomId != p1.RoomId)
 		{
 			return false;
 		}
-		if (SendUserId != _1.SendUserId)
+		if (SendUserId != p1.SendUserId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class PVPLobbyChatNtf : IMessage<PVPLobbyChatNtf>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ChatInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(ChatInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(ChatInfo);
 		}
 		if (RoomId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(RoomId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(RoomId);
 		}
 		if (SendUserId.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(SendUserId);
+			p1.WriteRawTag(50);
+			p1.WriteString(SendUserId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class PVPLobbyChatNtf : IMessage<PVPLobbyChatNtf>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PVPLobbyChatNtf _1)
+	public void MergeFrom(PVPLobbyChatNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ChatInfo_ != null)
+		if (p1.ChatInfo_ != null)
 		{
 			if (ChatInfo_ == null)
 			{
 				ChatInfo_ = new ProChatInfo();
 			}
-			ChatInfo.MergeFrom(_1.ChatInfo);
+			ChatInfo.MergeFrom(p1.ChatInfo);
 		}
-		if (_1.RoomId != 0)
+		if (p1.RoomId != 0)
 		{
-			RoomId = _1.RoomId;
+			RoomId = p1.RoomId;
 		}
-		if (_1.SendUserId.Length != 0)
+		if (p1.SendUserId.Length != 0)
 		{
-			SendUserId = _1.SendUserId;
+			SendUserId = p1.SendUserId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 34u:
 				if (ChatInfo_ == null)
 				{
 					ChatInfo_ = new ProChatInfo();
 				}
-				_1.ReadMessage(ChatInfo_);
+				p1.ReadMessage(ChatInfo_);
 				break;
 			case 40u:
-				RoomId = _1.ReadInt32();
+				RoomId = p1.ReadInt32();
 				break;
 			case 50u:
-				SendUserId = _1.ReadString();
+				SendUserId = p1.ReadString();
 				break;
 			}
 		}

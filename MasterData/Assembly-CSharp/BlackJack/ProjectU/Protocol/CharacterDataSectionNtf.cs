@@ -55,6 +55,12 @@ public sealed class CharacterDataSectionNtf : IMessage<CharacterDataSectionNtf>,
 
 	private readonly RepeatedField<ProKillEffectInfo> KillEffectInfoList_ = new RepeatedField<ProKillEffectInfo>();
 
+	public const int HiddenCharacterSkinsFieldNumber = 11;
+
+	private static readonly FieldCodec<HiddenCharacterSkinInfo> _repeated_HiddenCharacterSkins_codec = FieldCodec.ForMessage(90u, HiddenCharacterSkinInfo.Parser);
+
+	private readonly RepeatedField<HiddenCharacterSkinInfo> HiddenCharacterSkins_ = new RepeatedField<HiddenCharacterSkinInfo>();
+
 	[DebuggerNonUserCode]
 	public static MessageParser<CharacterDataSectionNtf> Parser => _parser;
 
@@ -119,23 +125,27 @@ public sealed class CharacterDataSectionNtf : IMessage<CharacterDataSectionNtf>,
 	public RepeatedField<ProKillEffectInfo> KillEffectInfoList => KillEffectInfoList_;
 
 	[DebuggerNonUserCode]
+	public RepeatedField<HiddenCharacterSkinInfo> HiddenCharacterSkins => HiddenCharacterSkins_;
+
+	[DebuggerNonUserCode]
 	public CharacterDataSectionNtf()
 	{
 	}
 
 	[DebuggerNonUserCode]
-	public CharacterDataSectionNtf(CharacterDataSectionNtf _1)
+	public CharacterDataSectionNtf(CharacterDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		CharacterInfoList_ = _1.CharacterInfoList_.Clone();
-		TotalBattlePower_ = _1.TotalBattlePower_;
-		TopHeroBattlePower_ = _1.TopHeroBattlePower_;
-		HXSkins_ = _1.HXSkins_.Clone();
-		Collections_ = _1.Collections_.Clone();
-		ExclusiveMaterialExchangeInfo_ = _1.ExclusiveMaterialExchangeInfo_.Clone();
-		KillEffectInfoList_ = _1.KillEffectInfoList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		CharacterInfoList_ = p1.CharacterInfoList_.Clone();
+		TotalBattlePower_ = p1.TotalBattlePower_;
+		TopHeroBattlePower_ = p1.TopHeroBattlePower_;
+		HXSkins_ = p1.HXSkins_.Clone();
+		Collections_ = p1.Collections_.Clone();
+		ExclusiveMaterialExchangeInfo_ = p1.ExclusiveMaterialExchangeInfo_.Clone();
+		KillEffectInfoList_ = p1.KillEffectInfoList_.Clone();
+		HiddenCharacterSkins_ = p1.HiddenCharacterSkins_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,55 +155,59 @@ public sealed class CharacterDataSectionNtf : IMessage<CharacterDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CharacterDataSectionNtf);
+		return Equals(p1 as CharacterDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CharacterDataSectionNtf _1)
+	public bool Equals(CharacterDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!CharacterInfoList_.Equals(_1.CharacterInfoList_))
+		if (!CharacterInfoList_.Equals(p1.CharacterInfoList_))
 		{
 			return false;
 		}
-		if (TotalBattlePower != _1.TotalBattlePower)
+		if (TotalBattlePower != p1.TotalBattlePower)
 		{
 			return false;
 		}
-		if (TopHeroBattlePower != _1.TopHeroBattlePower)
+		if (TopHeroBattlePower != p1.TopHeroBattlePower)
 		{
 			return false;
 		}
-		if (!HXSkins_.Equals(_1.HXSkins_))
+		if (!HXSkins_.Equals(p1.HXSkins_))
 		{
 			return false;
 		}
-		if (!Collections_.Equals(_1.Collections_))
+		if (!Collections_.Equals(p1.Collections_))
 		{
 			return false;
 		}
-		if (!ExclusiveMaterialExchangeInfo_.Equals(_1.ExclusiveMaterialExchangeInfo_))
+		if (!ExclusiveMaterialExchangeInfo_.Equals(p1.ExclusiveMaterialExchangeInfo_))
 		{
 			return false;
 		}
-		if (!KillEffectInfoList_.Equals(_1.KillEffectInfoList_))
+		if (!KillEffectInfoList_.Equals(p1.KillEffectInfoList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		if (!HiddenCharacterSkins_.Equals(p1.HiddenCharacterSkins_))
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -217,6 +231,7 @@ public sealed class CharacterDataSectionNtf : IMessage<CharacterDataSectionNtf>,
 		num ^= Collections_.GetHashCode();
 		num ^= ExclusiveMaterialExchangeInfo_.GetHashCode();
 		num ^= KillEffectInfoList_.GetHashCode();
+		num ^= HiddenCharacterSkins_.GetHashCode();
 		if (_unknownFields != null)
 		{
 			num ^= _unknownFields.GetHashCode();
@@ -231,31 +246,32 @@ public sealed class CharacterDataSectionNtf : IMessage<CharacterDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		CharacterInfoList_.WriteTo(_1, _repeated_CharacterInfoList_codec);
+		CharacterInfoList_.WriteTo(p1, _repeated_CharacterInfoList_codec);
 		if (TotalBattlePower != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TotalBattlePower);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TotalBattlePower);
 		}
 		if (TopHeroBattlePower != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(TopHeroBattlePower);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(TopHeroBattlePower);
 		}
-		HXSkins_.WriteTo(_1, _repeated_HXSkins_codec);
-		Collections_.WriteTo(_1, _repeated_Collections_codec);
-		ExclusiveMaterialExchangeInfo_.WriteTo(_1, _repeated_ExclusiveMaterialExchangeInfo_codec);
-		KillEffectInfoList_.WriteTo(_1, _repeated_KillEffectInfoList_codec);
+		HXSkins_.WriteTo(p1, _repeated_HXSkins_codec);
+		Collections_.WriteTo(p1, _repeated_Collections_codec);
+		ExclusiveMaterialExchangeInfo_.WriteTo(p1, _repeated_ExclusiveMaterialExchangeInfo_codec);
+		KillEffectInfoList_.WriteTo(p1, _repeated_KillEffectInfoList_codec);
+		HiddenCharacterSkins_.WriteTo(p1, _repeated_HiddenCharacterSkins_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -280,6 +296,7 @@ public sealed class CharacterDataSectionNtf : IMessage<CharacterDataSectionNtf>,
 		num += Collections_.CalculateSize(_repeated_Collections_codec);
 		num += ExclusiveMaterialExchangeInfo_.CalculateSize(_repeated_ExclusiveMaterialExchangeInfo_codec);
 		num += KillEffectInfoList_.CalculateSize(_repeated_KillEffectInfoList_codec);
+		num += HiddenCharacterSkins_.CalculateSize(_repeated_HiddenCharacterSkins_codec);
 		if (_unknownFields != null)
 		{
 			num += _unknownFields.CalculateSize();
@@ -288,67 +305,71 @@ public sealed class CharacterDataSectionNtf : IMessage<CharacterDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CharacterDataSectionNtf _1)
+	public void MergeFrom(CharacterDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			CharacterInfoList_.Add(_1.CharacterInfoList_);
-			if (_1.TotalBattlePower != 0)
+			CharacterInfoList_.Add(p1.CharacterInfoList_);
+			if (p1.TotalBattlePower != 0)
 			{
-				TotalBattlePower = _1.TotalBattlePower;
+				TotalBattlePower = p1.TotalBattlePower;
 			}
-			if (_1.TopHeroBattlePower != 0)
+			if (p1.TopHeroBattlePower != 0)
 			{
-				TopHeroBattlePower = _1.TopHeroBattlePower;
+				TopHeroBattlePower = p1.TopHeroBattlePower;
 			}
-			HXSkins_.Add(_1.HXSkins_);
-			Collections_.Add(_1.Collections_);
-			ExclusiveMaterialExchangeInfo_.Add(_1.ExclusiveMaterialExchangeInfo_);
-			KillEffectInfoList_.Add(_1.KillEffectInfoList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			HXSkins_.Add(p1.HXSkins_);
+			Collections_.Add(p1.Collections_);
+			ExclusiveMaterialExchangeInfo_.Add(p1.ExclusiveMaterialExchangeInfo_);
+			KillEffectInfoList_.Add(p1.KillEffectInfoList_);
+			HiddenCharacterSkins_.Add(p1.HiddenCharacterSkins_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				CharacterInfoList_.AddEntriesFrom(_1, _repeated_CharacterInfoList_codec);
+				CharacterInfoList_.AddEntriesFrom(p1, _repeated_CharacterInfoList_codec);
 				break;
 			case 32u:
-				TotalBattlePower = _1.ReadInt32();
+				TotalBattlePower = p1.ReadInt32();
 				break;
 			case 40u:
-				TopHeroBattlePower = _1.ReadInt32();
+				TopHeroBattlePower = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
-				HXSkins_.AddEntriesFrom(_1, _repeated_HXSkins_codec);
+				HXSkins_.AddEntriesFrom(p1, _repeated_HXSkins_codec);
 				break;
 			case 56u:
 			case 58u:
-				Collections_.AddEntriesFrom(_1, _repeated_Collections_codec);
+				Collections_.AddEntriesFrom(p1, _repeated_Collections_codec);
 				break;
 			case 74u:
-				ExclusiveMaterialExchangeInfo_.AddEntriesFrom(_1, _repeated_ExclusiveMaterialExchangeInfo_codec);
+				ExclusiveMaterialExchangeInfo_.AddEntriesFrom(p1, _repeated_ExclusiveMaterialExchangeInfo_codec);
 				break;
 			case 82u:
-				KillEffectInfoList_.AddEntriesFrom(_1, _repeated_KillEffectInfoList_codec);
+				KillEffectInfoList_.AddEntriesFrom(p1, _repeated_KillEffectInfoList_codec);
+				break;
+			case 90u:
+				HiddenCharacterSkins_.AddEntriesFrom(p1, _repeated_HiddenCharacterSkins_codec);
 				break;
 			}
 		}

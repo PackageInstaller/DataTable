@@ -14,7 +14,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask).Name)
+public sealed class PlayerInfoUITask(string p1) : UITask(typeof(PlayerInfoUITask).Name)
 {
 	public enum PlayerInfoMode
 	{
@@ -117,14 +117,14 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PlayerInfoUITask StartTask(UIIntent _1, PlayerInfoMode _1 = PlayerInfoMode.PlayerInfo, PlayerInfoHeadIconPanelType _1 = PlayerInfoHeadIconPanelType.HeadPortrait, int _1 = 0, bool _1 = false)
+	public static PlayerInfoUITask StartTask(UIIntent p1, PlayerInfoMode p2 = PlayerInfoMode.PlayerInfo, PlayerInfoHeadIconPanelType p3 = PlayerInfoHeadIconPanelType.HeadPortrait, int p4 = 0, bool p5 = false)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(PlayerInfoUITask).Name);
-		uIIntentReturnable.SetParam("PlayerInfoMode", _1);
-		uIIntentReturnable.SetParam("PlayerInfoHeadIconPanelType", _1);
-		uIIntentReturnable.SetParam("Id", _1);
-		uIIntentReturnable.SetParam("IsCloseDir", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is PlayerInfoUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(PlayerInfoUITask).Name);
+		uIIntentReturnable.SetParam("PlayerInfoMode", p2);
+		uIIntentReturnable.SetParam("PlayerInfoHeadIconPanelType", p3);
+		uIIntentReturnable.SetParam("Id", p4);
+		uIIntentReturnable.SetParam("IsCloseDir", p5);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is PlayerInfoUITask result))
 		{
 			Debug.LogError("start PlayerInfoUITask error! ");
 			return null;
@@ -132,11 +132,11 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -149,17 +149,17 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -268,7 +268,7 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
 			TianDiJourneyTrophyUITask.HaveRedMark();
-			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePlayerInfo();
 		if (m_curMode == PlayerInfoMode.HeadIconChange)
@@ -282,7 +282,7 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 	{
 	}
 
-	private void OnChangeNameCb(UIControllerBase _1)
+	private void OnChangeNameCb(UIControllerBase p1)
 	{
 		SceneLayerBase sceneLayerBase = m_layerArray[1];
 		if (sceneLayerBase.State != SceneLayerBase.LayerState.InStack)
@@ -292,12 +292,12 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		m_changenameCtrl.ShowInfo();
 	}
 
-	private void OnSetButtonCb(UIControllerBase _1)
+	private void OnSetButtonCb(UIControllerBase p1)
 	{
 		PlayerSettingUITask.StartTask();
 	}
 
-	private void OnSignButtonCb(UIControllerBase _1)
+	private void OnSignButtonCb(UIControllerBase p1)
 	{
 		if (UIUtility.CheckFunctionOpen(m_mainCtrl.m_signButton.gameObject))
 		{
@@ -305,13 +305,13 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		}
 	}
 
-	private void OnCardCb(UIControllerBase _1)
+	private void OnCardCb(UIControllerBase p1)
 	{
 		Pause();
 		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, string.Empty);
 	}
 
-	private void OnAccountButtonCb(UIControllerBase _1)
+	private void OnAccountButtonCb(UIControllerBase p1)
 	{
 		WorldMapTask.StopTask();
 		CampMapTask.StopTask();
@@ -322,14 +322,14 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		LoginUITask.ReturnToLoginAndSwitchUser();
 	}
 
-	private void OnCenterButtonCb(UIControllerBase _1)
+	private void OnCenterButtonCb(UIControllerBase p1)
 	{
 		Singleton<SDKProxy>.Instance.UserCenter();
 	}
 
-	private void OnCloseCb(UIControllerBase _1)
+	private void OnCloseCb(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			m_curMode = PlayerInfoMode.PlayerInfo;
 			Pause();
@@ -337,7 +337,7 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		});
 	}
 
-	private void OnHeadIconCb(UIControllerBase _1)
+	private void OnHeadIconCb(UIControllerBase p1)
 	{
 		m_curMode = PlayerInfoMode.HeadIconChange;
 		StartUpdatePipeLine();
@@ -388,25 +388,25 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		obj.SetParam("Id", 0);
 	}
 
-	private void OnExchangeBtnCb(UIControllerBase _1)
+	private void OnExchangeBtnCb(UIControllerBase p1)
 	{
 		ExchangeCodeUITask.StartUITask();
 	}
 
-	private void OnPushSettingBtnCb(UIControllerBase _1)
+	private void OnPushSettingBtnCb(UIControllerBase p1)
 	{
 		PlayerSettingUITask.StartTask(PlayerSettingUIController.SettingPanelType.Push);
 	}
 
-	private void OnBindBtnCb(UIControllerBase _1)
+	private void OnBindBtnCb(UIControllerBase p1)
 	{
 	}
 
-	private void OnLogBtnCb(UIControllerBase _1)
+	private void OnLogBtnCb(UIControllerBase p1)
 	{
 		if (Time.realtimeSinceStartup - LoginUIController.m_fDebugReportTime > LoginUIController.MAX_DEBUG_REPORT_TIME)
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SurePushLog), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_SurePushLog), () =>
 			{
 				LockUITask.ShowLockUI(LockUIType.NetLock, 0f, 86400f);
 				GameManager.Instance.StartCorutine(GameManager.Instance.UploadClientLogFile((bool flag) =>
@@ -422,22 +422,22 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		}
 		else
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PushLogSuccess), null);
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_PushLogSuccess), null);
 		}
 	}
 
-	private void OnOperationalNoticeCb(UIControllerBase _1)
+	private void OnOperationalNoticeCb(UIControllerBase p1)
 	{
-		OperationalNoticeUtil.OpenNotice();
+		OperationalNoticeUtil.OpenNotice(m_currIntent);
 	}
 
-	private void OnGoBtnCb(UIControllerBase _1)
+	private void OnGoBtnCb(UIControllerBase p1)
 	{
 		Debug.LogWarning("SDKProxy  CallCustomServiceWeb  start ");
 		Singleton<SDKProxy>.Instance.CallCustomServiceWeb();
 	}
 
-	private void OnVideoBtnCb(UIControllerBase _1)
+	private void OnVideoBtnCb(UIControllerBase p1)
 	{
 		LocalConfig.Instance.Data.ScreenRecordOn = !LocalConfig.Instance.Data.ScreenRecordOn;
 		LocalConfig.Instance.Apply();
@@ -446,15 +446,15 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		m_mainCtrl.UpdatePlayerInfo();
 	}
 
-	private void OnLiveBtnCb(UIControllerBase _1)
+	private void OnLiveBtnCb(UIControllerBase p1)
 	{
 		Debug.LogWarning("SDKProxy  ScreenLive  start ");
 		Singleton<SDKProxy>.Instance.ScreenLive();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_curMode = uIIntentCustom.GetStructParam<PlayerInfoMode>("PlayerInfoMode");
 			m_isCloseDir = uIIntentCustom.GetStructParam<bool>("IsCloseDir");
@@ -478,9 +478,9 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		}
 	}
 
-	private void ChangeNameUIController_OnChangeName(string _1)
+	private void ChangeNameUIController_OnChangeName(string p1)
 	{
-		ChangePlayerNameNetTask changePlayerNameNetTask = new ChangePlayerNameNetTask(_1);
+		ChangePlayerNameNetTask changePlayerNameNetTask = new ChangePlayerNameNetTask(p1);
 		changePlayerNameNetTask.EventOnStop += (Task task) =>
 		{
 			ChangePlayerNameNetTask changePlayerNameNetTask2 = task as ChangePlayerNameNetTask;
@@ -488,7 +488,7 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 			{
 				m_changenameCtrl.OnQuitCb();
 				UpdateView();
-				Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnHeroChg);
+				Singleton<EventManager>.Instance._0024bOb(EventID.WorldMap_OnHeroChg);
 			}
 			else
 			{
@@ -498,9 +498,9 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		changePlayerNameNetTask.Start();
 	}
 
-	private void PlayerInfoUIController_OnChangeHeadPortraitAndHeadFrame(int _1, int _1, PlayerInfoHeadIconPanelType _1)
+	private void PlayerInfoUIController_OnChangeHeadPortraitAndHeadFrame(int p1, int p2, PlayerInfoHeadIconPanelType p3)
 	{
-		ChangeHeadPortraitAndHeadFrameNetTask changeHeadPortraitAndHeadFrameNetTask = new ChangeHeadPortraitAndHeadFrameNetTask(_1, _1);
+		ChangeHeadPortraitAndHeadFrameNetTask changeHeadPortraitAndHeadFrameNetTask = new ChangeHeadPortraitAndHeadFrameNetTask(p1, p2);
 		changeHeadPortraitAndHeadFrameNetTask.EventOnStop += (Task task) =>
 		{
 			ChangeHeadPortraitAndHeadFrameNetTask changeHeadPortraitAndHeadFrameNetTask2 = task as ChangeHeadPortraitAndHeadFrameNetTask;
@@ -508,8 +508,8 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 			{
 				m_mainCtrl.UpdatePlayerInfo();
 				m_headIconChgCtrl.UpdateChangeHeadIconPanel();
-				Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnHeroChg);
-				TipWindowUITask.ShowTipWindow((_1 != PlayerInfoHeadIconPanelType.HeadFrame) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChangeHeadIconSucceed) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChangeHeadFrameSucceed));
+				Singleton<EventManager>.Instance._0024bOb(EventID.WorldMap_OnHeroChg);
+				TipWindowUITask.ShowTipWindow((p3 != PlayerInfoHeadIconPanelType.HeadFrame) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_ChangeHeadIconSucceed) : ConfigDataUtils._0024thb(StringTableId.StringTableId_ChangeHeadFrameSucceed));
 			}
 			else
 			{
@@ -519,16 +519,16 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		changeHeadPortraitAndHeadFrameNetTask.Start();
 	}
 
-	private void PlayerInfoUIController_OnHeadBattleShowSChg(int _1)
+	private void PlayerInfoUIController_OnHeadBattleShowSChg(int p1)
 	{
-		new HeadBattleShowSetReqNetWork(_1).Send((HeadBattleShowSetReqNetWork headBattleShowSetReqNetWork) =>
+		new HeadBattleShowSetReqNetWork(p1).Send((HeadBattleShowSetReqNetWork headBattleShowSetReqNetWork) =>
 		{
 			if (headBattleShowSetReqNetWork.Result == 0)
 			{
 				m_mainCtrl.UpdatePlayerInfo();
 				m_headIconChgCtrl.UpdateChangeHeadIconPanel();
-				Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnHeroChg);
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChangeHeadIconSucceed));
+				Singleton<EventManager>.Instance._0024bOb(EventID.WorldMap_OnHeroChg);
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChangeHeadIconSucceed));
 			}
 			else
 			{
@@ -537,9 +537,9 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		});
 	}
 
-	private void PlayerInfoUIController_OnChangeHeadPet(int _1)
+	private void PlayerInfoUIController_OnChangeHeadPet(int p1)
 	{
-		ChangeHeadPetNetTask changeHeadPetNetTask = new ChangeHeadPetNetTask(_1);
+		ChangeHeadPetNetTask changeHeadPetNetTask = new ChangeHeadPetNetTask(p1);
 		changeHeadPetNetTask.EventOnStop += (Task task) =>
 		{
 			ChangeHeadPetNetTask changeHeadPetNetTask2 = task as ChangeHeadPetNetTask;
@@ -547,8 +547,8 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 			{
 				m_mainCtrl.UpdatePlayerInfo();
 				m_headIconChgCtrl.UpdateChangeHeadIconPanel();
-				Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnPetChg);
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PetTip1));
+				Singleton<EventManager>.Instance._0024bOb(EventID.WorldMap_OnPetChg);
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_PetTip1));
 			}
 			else
 			{
@@ -558,9 +558,9 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		changeHeadPetNetTask.Start();
 	}
 
-	private void PlayerInfoUIController_OnChangeNameplate(int _1)
+	private void PlayerInfoUIController_OnChangeNameplate(int p1)
 	{
-		ChangeNameplateNetTask changeNameplateNetTask = new ChangeNameplateNetTask(_1);
+		ChangeNameplateNetTask changeNameplateNetTask = new ChangeNameplateNetTask(p1);
 		changeNameplateNetTask.EventOnStop += (Task task) =>
 		{
 			ChangeNameplateNetTask changeNameplateNetTask2 = task as ChangeNameplateNetTask;
@@ -568,8 +568,8 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 			{
 				m_mainCtrl.UpdatePlayerInfo();
 				m_headIconChgCtrl.UpdateChangeHeadIconPanel();
-				Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnPetChg);
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTableId_PetTip1));
+				Singleton<EventManager>.Instance._0024bOb(EventID.WorldMap_OnPetChg);
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTableId_PetTip1));
 			}
 			else
 			{
@@ -581,7 +581,7 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 
 	private void PlayerInfoUIController_OnHideFlag()
 	{
-		if (m_playerContext.GamePlayer._0024KjD(PeakArenaFlag.HeadIcon))
+		if (m_playerContext.GamePlayer._0024MkD(PeakArenaFlag.HeadIcon))
 		{
 			PlayerInfoUIController_OnChgClearFrameFlag();
 		}
@@ -598,7 +598,7 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PlayHeadTip1);
 			m_mainCtrl.UpdatePlayerInfo();
 			m_headIconChgCtrl.UpdateChangeHeadIconPanel();
-			Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnHeroChg);
+			Singleton<EventManager>.Instance._0024bOb(EventID.WorldMap_OnHeroChg);
 		});
 	}
 
@@ -609,7 +609,7 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PlayHeadTip2);
 			m_mainCtrl.UpdatePlayerInfo();
 			m_headIconChgCtrl.UpdateChangeHeadIconPanel();
-			Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnHeroChg);
+			Singleton<EventManager>.Instance._0024bOb(EventID.WorldMap_OnHeroChg);
 		});
 	}
 
@@ -626,13 +626,13 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		}
 	}
 
-	private void OnHeadSuitSetButtonCb(UIControllerBase _1)
+	private void OnHeadSuitSetButtonCb(UIControllerBase p1)
 	{
-		if (m_headIconChgCtrl == null || m_headSuitBoxCtrl == null || !m_headIconChgCtrl.TryGetCurHeadSuitConfigId(out var _2))
+		if (m_headIconChgCtrl == null || m_headSuitBoxCtrl == null || !m_headIconChgCtrl.TryGetCurHeadSuitConfigId(out var p2))
 		{
 			return;
 		}
-		ConfigDataHeadFrameNameplateSuitInfo configDataHeadFrameNameplateSuitInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameNameplateSuitInfo(_2);
+		ConfigDataHeadFrameNameplateSuitInfo configDataHeadFrameNameplateSuitInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameNameplateSuitInfo(p2);
 		if (configDataHeadFrameNameplateSuitInfo == null)
 		{
 			TipWindowUITask.ShowTipWindow("套装配置不存在");
@@ -644,31 +644,31 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 			SceneManager.Instance.PushLayer(sceneLayerBase);
 		}
 		m_headSuitBoxCtrl.ShowInfo(configDataHeadFrameNameplateSuitInfo);
-		PlayUIProcess(m_headSuitBoxCtrl.CreateShowUIProcess(_1: true));
+		PlayUIProcess(m_headSuitBoxCtrl.CreateShowUIProcess(p1: true));
 	}
 
-	private void OnHeadSuitBoxCloseButtonCb(UIControllerBase _1)
+	private void OnHeadSuitBoxCloseButtonCb(UIControllerBase p1)
 	{
 		CloseHeadSuitBoxLayer();
 	}
 
-	private void OnHeadSuitConfirmButtonCb(UIControllerBase _1)
+	private void OnHeadSuitConfirmButtonCb(UIControllerBase p1)
 	{
-		if (m_headSuitBoxCtrl == null || !m_headSuitBoxCtrl.GetConfirmResult(out var _2))
+		if (m_headSuitBoxCtrl == null || !m_headSuitBoxCtrl.GetConfirmResult(out var p2))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PlayerInfoHeadSuitSelectPartTip);
 		}
 		else
 		{
-			ConfirmHeadSuit(_2);
+			ConfirmHeadSuit(p2);
 		}
 	}
 
-	private void ConfirmHeadSuit(PlayerInfoHeadSuitConfirmResult _1)
+	private void ConfirmHeadSuit(PlayerInfoHeadSuitConfirmResult p1)
 	{
-		if (CheckHeadSuitConfirmResult(_1))
+		if (CheckHeadSuitConfirmResult(p1))
 		{
-			PlayerInfoHeadSuitSubmitContext playerInfoHeadSuitSubmitContext = CreateHeadSuitSubmitContext(_1);
+			PlayerInfoHeadSuitSubmitContext playerInfoHeadSuitSubmitContext = CreateHeadSuitSubmitContext(p1);
 			if (!playerInfoHeadSuitSubmitContext.NeedSendHeadIconPart && !playerInfoHeadSuitSubmitContext.NeedSendNameplatePart)
 			{
 				CloseHeadSuitBoxLayer();
@@ -685,57 +685,57 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		}
 	}
 
-	private bool CheckHeadSuitConfirmResult(PlayerInfoHeadSuitConfirmResult _1)
+	private bool CheckHeadSuitConfirmResult(PlayerInfoHeadSuitConfirmResult p1)
 	{
-		if (_1.UseHeadPortrait && !PlayerInfoHeadSuitUIUtility.IsHeadPortraitAvailable(_1.HeadPortraitId, _1.IsCustomHeadPortrait, m_playerContext, out var _2))
+		if (p1.UseHeadPortrait && !PlayerInfoHeadSuitUIUtility.IsHeadPortraitAvailable(p1.HeadPortraitId, p1.IsCustomHeadPortrait, m_playerContext, out var p2))
 		{
-			PlayerInfoHeadSuitUIUtility.ShowUnavailableTip(_2, StringTableId.StringTableId_ULRBadgeName);
+			PlayerInfoHeadSuitUIUtility.ShowUnavailableTip(p2, StringTableId.StringTableId_ULRBadgeName);
 			return false;
 		}
-		if (_1.UseHeadFrame && !PlayerInfoHeadSuitUIUtility.IsHeadFrameAvailable(_1.HeadFrameId, m_playerContext, out _2))
+		if (p1.UseHeadFrame && !PlayerInfoHeadSuitUIUtility.IsHeadFrameAvailable(p1.HeadFrameId, m_playerContext, out p2))
 		{
-			PlayerInfoHeadSuitUIUtility.ShowUnavailableTip(_2, StringTableId.StringTableId_SpecialCollectionHeadFrame);
+			PlayerInfoHeadSuitUIUtility.ShowUnavailableTip(p2, StringTableId.StringTableId_SpecialCollectionHeadFrame);
 			return false;
 		}
-		if (_1.UseNameplate && !PlayerInfoHeadSuitUIUtility.IsNameplateAvailable(_1.NameplateId, m_playerContext, out _2))
+		if (p1.UseNameplate && !PlayerInfoHeadSuitUIUtility.IsNameplateAvailable(p1.NameplateId, m_playerContext, out p2))
 		{
-			PlayerInfoHeadSuitUIUtility.ShowUnavailableTip(_2, StringTableId.StringTableId_SpecialCollectionNameplate);
+			PlayerInfoHeadSuitUIUtility.ShowUnavailableTip(p2, StringTableId.StringTableId_SpecialCollectionNameplate);
 			return false;
 		}
 		return true;
 	}
 
-	private PlayerInfoHeadSuitSubmitContext CreateHeadSuitSubmitContext(PlayerInfoHeadSuitConfirmResult _1)
+	private PlayerInfoHeadSuitSubmitContext CreateHeadSuitSubmitContext(PlayerInfoHeadSuitConfirmResult p1)
 	{
-		int num = m_playerContext.GamePlayer._0024WiD();
-		int num2 = m_playerContext.GamePlayer._0024xiD();
+		int num = m_playerContext.GamePlayer._0024YjD();
+		int num2 = m_playerContext.GamePlayer._0024zjD();
 		PlayerInfoHeadSuitSubmitContext playerInfoHeadSuitSubmitContext = new PlayerInfoHeadSuitSubmitContext
 		{
-			TargetHeadPortraitId = (_1.UseHeadPortrait ? _1.HeadPortraitId : num),
-			TargetHeadFrameId = (_1.UseHeadFrame ? _1.HeadFrameId : num2),
-			TargetNameplateId = _1.NameplateId
+			TargetHeadPortraitId = (p1.UseHeadPortrait ? p1.HeadPortraitId : num),
+			TargetHeadFrameId = (p1.UseHeadFrame ? p1.HeadFrameId : num2),
+			TargetNameplateId = p1.NameplateId
 		};
-		playerInfoHeadSuitSubmitContext.NeedSendHeadIconPart = (_1.UseHeadPortrait && playerInfoHeadSuitSubmitContext.TargetHeadPortraitId != num) || (_1.UseHeadFrame && playerInfoHeadSuitSubmitContext.TargetHeadFrameId != num2);
-		playerInfoHeadSuitSubmitContext.NeedSendNameplatePart = _1.UseNameplate && playerInfoHeadSuitSubmitContext.TargetNameplateId != m_playerContext.GamePlayer._0024gyD().EquipTitleId;
+		playerInfoHeadSuitSubmitContext.NeedSendHeadIconPart = (p1.UseHeadPortrait && playerInfoHeadSuitSubmitContext.TargetHeadPortraitId != num) || (p1.UseHeadFrame && playerInfoHeadSuitSubmitContext.TargetHeadFrameId != num2);
+		playerInfoHeadSuitSubmitContext.NeedSendNameplatePart = p1.UseNameplate && playerInfoHeadSuitSubmitContext.TargetNameplateId != m_playerContext.GamePlayer._0024izD().EquipTitleId;
 		return playerInfoHeadSuitSubmitContext;
 	}
 
-	private void SendHeadSuitHeadIconPart(PlayerInfoHeadSuitSubmitContext _1)
+	private void SendHeadSuitHeadIconPart(PlayerInfoHeadSuitSubmitContext p1)
 	{
-		ChangeHeadPortraitAndHeadFrameNetTask changeHeadPortraitAndHeadFrameNetTask = new ChangeHeadPortraitAndHeadFrameNetTask(_1.TargetHeadPortraitId, _1.TargetHeadFrameId);
+		ChangeHeadPortraitAndHeadFrameNetTask changeHeadPortraitAndHeadFrameNetTask = new ChangeHeadPortraitAndHeadFrameNetTask(p1.TargetHeadPortraitId, p1.TargetHeadFrameId);
 		changeHeadPortraitAndHeadFrameNetTask.EventOnStop += (Task task) =>
 		{
 			ChangeHeadPortraitAndHeadFrameNetTask changeHeadPortraitAndHeadFrameNetTask2 = task as ChangeHeadPortraitAndHeadFrameNetTask;
 			if (changeHeadPortraitAndHeadFrameNetTask2.Result == 0)
 			{
-				_1.IsHeadIconPartSucceeded = true;
-				if (_1.NeedSendNameplatePart)
+				p1.IsHeadIconPartSucceeded = true;
+				if (p1.NeedSendNameplatePart)
 				{
-					SendHeadSuitNameplatePart(_1);
+					SendHeadSuitNameplatePart(p1);
 				}
 				else
 				{
-					FinishHeadSuitSubmit(_1);
+					FinishHeadSuitSubmit(p1);
 				}
 			}
 			else
@@ -746,22 +746,22 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		changeHeadPortraitAndHeadFrameNetTask.Start();
 	}
 
-	private void SendHeadSuitNameplatePart(PlayerInfoHeadSuitSubmitContext _1)
+	private void SendHeadSuitNameplatePart(PlayerInfoHeadSuitSubmitContext p1)
 	{
-		ChangeNameplateNetTask changeNameplateNetTask = new ChangeNameplateNetTask(_1.TargetNameplateId);
+		ChangeNameplateNetTask changeNameplateNetTask = new ChangeNameplateNetTask(p1.TargetNameplateId);
 		changeNameplateNetTask.EventOnStop += (Task task) =>
 		{
 			ChangeNameplateNetTask changeNameplateNetTask2 = task as ChangeNameplateNetTask;
 			if (changeNameplateNetTask2.Result == 0)
 			{
-				_1.IsNameplatePartSucceeded = true;
-				FinishHeadSuitSubmit(_1);
+				p1.IsNameplatePartSucceeded = true;
+				FinishHeadSuitSubmit(p1);
 			}
 			else
 			{
-				if (_1.IsHeadIconPartSucceeded)
+				if (p1.IsHeadIconPartSucceeded)
 				{
-					RefreshHeadSuitSubmitView(_1);
+					RefreshHeadSuitSubmitView(p1);
 				}
 				TipWindowUITask.ShowTipWindow(changeNameplateNetTask2.Result, TipWindowUITask.TipType.Normal);
 			}
@@ -769,24 +769,24 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 		changeNameplateNetTask.Start();
 	}
 
-	private void FinishHeadSuitSubmit(PlayerInfoHeadSuitSubmitContext _1)
+	private void FinishHeadSuitSubmit(PlayerInfoHeadSuitSubmitContext p1)
 	{
-		RefreshHeadSuitSubmitView(_1);
+		RefreshHeadSuitSubmitView(p1);
 		CloseHeadSuitBoxLayer();
 		TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SuccessfulReplacement);
 	}
 
-	private void RefreshHeadSuitSubmitView(PlayerInfoHeadSuitSubmitContext _1)
+	private void RefreshHeadSuitSubmitView(PlayerInfoHeadSuitSubmitContext p1)
 	{
 		m_mainCtrl.UpdatePlayerInfo();
 		m_headIconChgCtrl.UpdateChangeHeadIconPanel();
-		if (_1.IsHeadIconPartSucceeded)
+		if (p1.IsHeadIconPartSucceeded)
 		{
-			Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnHeroChg);
+			Singleton<EventManager>.Instance._0024bOb(EventID.WorldMap_OnHeroChg);
 		}
-		if (_1.IsNameplatePartSucceeded)
+		if (p1.IsNameplatePartSucceeded)
 		{
-			Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnPetChg);
+			Singleton<EventManager>.Instance._0024bOb(EventID.WorldMap_OnPetChg);
 		}
 	}
 
@@ -802,7 +802,7 @@ public sealed class PlayerInfoUITask(string _1) : UITask(typeof(PlayerInfoUITask
 			SceneManager.Instance.PopLayer(layer);
 			return;
 		}
-		PlayUIProcess(m_headSuitBoxCtrl.CloseInfo(), _1: true, delegate
+		PlayUIProcess(m_headSuitBoxCtrl.CloseInfo(), p2: true, (UIProcess p1, bool p2) =>
 		{
 			m_headSuitBoxCtrl.OnCloseInfoEnd();
 			SceneManager.Instance.PopLayer(layer);

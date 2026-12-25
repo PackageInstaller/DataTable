@@ -55,24 +55,24 @@ public class GDTribulationSpListItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateChar(int _1, int _1)
+	public void UpdateChar(int p1, int p2)
 	{
-		m_entryId = _1;
-		bool flag = _1 == CharId;
-		CharId = _1;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
-		ConfigDataCharacterInfo configDataCharacterInfo = ((_1 == 0) ? null : ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1));
+		m_entryId = p1;
+		bool flag = p2 == CharId;
+		CharId = p2;
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p2);
+		ConfigDataCharacterInfo configDataCharacterInfo = ((p2 == 0) ? null : ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2));
 		CommonUIStateController mainStateController = m_mainStateController;
-		string text;
-		if (_1 != 0)
+		string p3;
+		if (p2 != 0)
 		{
-			text = ((staticActor != null) ? "Normal" : "Lock");
+			p3 = ((staticActor != null) ? "Normal" : "Lock");
 		}
 		else
 		{
-			text = "Unknow";
+			p3 = "Unknow";
 		}
-		mainStateController.SetToUIStateExtra(text);
+		mainStateController.SetToUIStateExtra(p3);
 		if (configDataCharacterInfo == null)
 		{
 			return;
@@ -82,11 +82,11 @@ public class GDTribulationSpListItemUIController : UIControllerBase
 		ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)configDataCharacterInfo.Career);
 		m_propertyImage.sprite = AssetUtility.GetAsset<Sprite>((configDataActorSignInfo != null) ? configDataActorSignInfo.RectIconPath : "");
 		m_jobImage.sprite = AssetUtility.GetAsset<Sprite>((configDataCareerInfo != null) ? configDataCareerInfo.RectIconPath : "");
-		m_currencyBtn.SetActiveSafely(_1: true);
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
+		m_currencyBtn.SetActiveSafely(p2: true);
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1);
 		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorTypeInfo((int)configDataGDTribulationEntryInfo.ESType);
-		bool flag2 = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorKongFuModuleInfo(configDataEquipSeparatorTypeInfo.CharKongFu)?.CharacterIds.Contains(_1) ?? false;
-		m_chuangongTrans.SetActiveSafely(flag2);
+		bool p4 = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorKongFuModuleInfo(configDataEquipSeparatorTypeInfo.CharKongFu)?.CharacterIds.Contains(p2) ?? false;
+		m_chuangongTrans.SetActiveSafely(p4);
 		int characterShowId = configDataCharacterInfo.CharacterShowId;
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(characterShowId);
 		if (null == m_lastPaintingObj || !flag)
@@ -99,14 +99,14 @@ public class GDTribulationSpListItemUIController : UIControllerBase
 				m_lastPaintingObj.transform.SetParent(m_heroRoot.transform, worldPositionStays: false);
 			}
 		}
-		m_txtName.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
-		m_currencyTxt.SetTextSafely(GDTribulationSpUtil.GetSPCharacterCostPoint(_1, _1).ToString());
+		m_txtName.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
+		m_currencyTxt.SetTextSafely(GDTribulationSpUtil.GetSPCharacterCostPoint(p1, p2).ToString());
 	}
 
 	public void UpdateNew()
 	{
-		bool flag = GDTribulationSpUtil.GetNewCharacterIds(m_entryId).Contains(CharId);
-		m_newTrans.SetActiveSafely(flag);
+		bool p = GDTribulationSpUtil.GetNewCharacterIds(m_entryId).Contains(CharId);
+		m_newTrans.SetActiveSafely(p);
 	}
 
 	public void DestroyPainting()

@@ -9,65 +9,65 @@ public class ActorBufSyncHpBySelf : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	public ActorBufSyncHpBySelf(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufSyncHpBySelf(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024RT(), _0024sT(), _0024ST());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024tT(), _0024TT(), _0024uT());
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		int num = 0;
 		List<BattleActorBase> list = new List<BattleActorBase>();
-		if (_0024rT() == 0)
+		if (_0024ST() == 0)
 		{
 			num = m_owner.GetHpPercent();
-			list.AddRange(_0024JkC());
+			list.AddRange(_0024hlC());
 		}
 		else
 		{
-			num = _0024JkC().First().GetHpPercent();
+			num = _0024hlC().First().GetHpPercent();
 			list.Add(m_owner);
 		}
-		this._0024fU(new Fix64(num), list, _1: false);
+		this._0024GU(new Fix64(num), list, p4: false);
 	}
 
-	private int _0024rT()
+	private int _0024ST()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	private int _0024RT()
+	private int _0024tT()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024sT()
+	private int _0024TT()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	private int _0024ST()
+	private int _0024uT()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}

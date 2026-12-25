@@ -42,27 +42,27 @@ public class RecCombineGroupUIController : UIControllerBase
 		m_recItems = new GameObject[3] { m_recItem1, m_recItem2, m_recItem3 };
 	}
 
-	public void UpdateRecGroup(int _1)
+	public void UpdateRecGroup(int p1)
 	{
-		ConfigDataRecommendCombineInfo configDataRecommendCombineInfo = ConfigDataLoader.Instance.GetConfigDataRecommendCombineInfo(_1);
+		ConfigDataRecommendCombineInfo configDataRecommendCombineInfo = ConfigDataLoader.Instance.GetConfigDataRecommendCombineInfo(p1);
 		if (configDataRecommendCombineInfo == null)
 		{
-			Debug.LogError("recGroupInfo == null: " + _1);
+			Debug.LogError("recGroupInfo == null: " + p1);
 			return;
 		}
-		RecGroupId = _1;
+		RecGroupId = p1;
 		for (int i = 0; i < m_recItems.Length; i++)
 		{
-			GameObject obj = m_recItems[i];
-			int num = configDataRecommendCombineInfo.RecHeroList.ElementAtOrDefault(i);
-			GameObjectUtility.AddControllerToGameObject<RecCombineItemUIController>(obj).UpdateItem(num);
+			GameObject p2 = m_recItems[i];
+			int p3 = configDataRecommendCombineInfo.RecHeroList.ElementAtOrDefault(i);
+			GameObjectUtility.AddControllerToGameObject<RecCombineItemUIController>(p2).UpdateItem(p3);
 		}
 		m_patternState.SetToUIStateExtra(configDataRecommendCombineInfo.RecTypeState);
 	}
 
-	public void UpdateSelectState(bool _1)
+	public void UpdateSelectState(bool p1)
 	{
-		m_selctImg.SetActiveSafely(_1);
+		m_selctImg.SetActiveSafely(p1);
 	}
 
 	private void OnRecGroupClick()

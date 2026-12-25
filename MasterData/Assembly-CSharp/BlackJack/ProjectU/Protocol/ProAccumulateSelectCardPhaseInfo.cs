@@ -105,15 +105,15 @@ public sealed class ProAccumulateSelectCardPhaseInfo : IMessage<ProAccumulateSel
 	}
 
 	[DebuggerNonUserCode]
-	public ProAccumulateSelectCardPhaseInfo(ProAccumulateSelectCardPhaseInfo _1)
+	public ProAccumulateSelectCardPhaseInfo(ProAccumulateSelectCardPhaseInfo p1)
 		: this()
 	{
-		PhaseId_ = _1.PhaseId_;
-		PhaseCompleteTime_ = _1.PhaseCompleteTime_;
-		MilestoneInfos_ = _1.MilestoneInfos_.Clone();
-		PhaseSelectCardCount_ = _1.PhaseSelectCardCount_;
-		HasClaimedPhaseReward_ = _1.HasClaimedPhaseReward_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PhaseId_ = p1.PhaseId_;
+		PhaseCompleteTime_ = p1.PhaseCompleteTime_;
+		MilestoneInfos_ = p1.MilestoneInfos_.Clone();
+		PhaseSelectCardCount_ = p1.PhaseSelectCardCount_;
+		HasClaimedPhaseReward_ = p1.HasClaimedPhaseReward_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ProAccumulateSelectCardPhaseInfo : IMessage<ProAccumulateSel
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProAccumulateSelectCardPhaseInfo);
+		return Equals(p1 as ProAccumulateSelectCardPhaseInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProAccumulateSelectCardPhaseInfo _1)
+	public bool Equals(ProAccumulateSelectCardPhaseInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PhaseId != _1.PhaseId)
+		if (PhaseId != p1.PhaseId)
 		{
 			return false;
 		}
-		if (PhaseCompleteTime != _1.PhaseCompleteTime)
+		if (PhaseCompleteTime != p1.PhaseCompleteTime)
 		{
 			return false;
 		}
-		if (!MilestoneInfos_.Equals(_1.MilestoneInfos_))
+		if (!MilestoneInfos_.Equals(p1.MilestoneInfos_))
 		{
 			return false;
 		}
-		if (PhaseSelectCardCount != _1.PhaseSelectCardCount)
+		if (PhaseSelectCardCount != p1.PhaseSelectCardCount)
 		{
 			return false;
 		}
-		if (HasClaimedPhaseReward != _1.HasClaimedPhaseReward)
+		if (HasClaimedPhaseReward != p1.HasClaimedPhaseReward)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ProAccumulateSelectCardPhaseInfo : IMessage<ProAccumulateSel
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PhaseId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PhaseId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PhaseId);
 		}
 		if (PhaseCompleteTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(PhaseCompleteTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(PhaseCompleteTime);
 		}
-		MilestoneInfos_.WriteTo(_1, _repeated_MilestoneInfos_codec);
+		MilestoneInfos_.WriteTo(p1, _repeated_MilestoneInfos_codec);
 		if (PhaseSelectCardCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PhaseSelectCardCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PhaseSelectCardCount);
 		}
 		if (HasClaimedPhaseReward)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(HasClaimedPhaseReward);
+			p1.WriteRawTag(40);
+			p1.WriteBool(HasClaimedPhaseReward);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,56 +255,56 @@ public sealed class ProAccumulateSelectCardPhaseInfo : IMessage<ProAccumulateSel
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProAccumulateSelectCardPhaseInfo _1)
+	public void MergeFrom(ProAccumulateSelectCardPhaseInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PhaseId != 0)
+			if (p1.PhaseId != 0)
 			{
-				PhaseId = _1.PhaseId;
+				PhaseId = p1.PhaseId;
 			}
-			if (_1.PhaseCompleteTime != 0L)
+			if (p1.PhaseCompleteTime != 0L)
 			{
-				PhaseCompleteTime = _1.PhaseCompleteTime;
+				PhaseCompleteTime = p1.PhaseCompleteTime;
 			}
-			MilestoneInfos_.Add(_1.MilestoneInfos_);
-			if (_1.PhaseSelectCardCount != 0)
+			MilestoneInfos_.Add(p1.MilestoneInfos_);
+			if (p1.PhaseSelectCardCount != 0)
 			{
-				PhaseSelectCardCount = _1.PhaseSelectCardCount;
+				PhaseSelectCardCount = p1.PhaseSelectCardCount;
 			}
-			if (_1.HasClaimedPhaseReward)
+			if (p1.HasClaimedPhaseReward)
 			{
-				HasClaimedPhaseReward = _1.HasClaimedPhaseReward;
+				HasClaimedPhaseReward = p1.HasClaimedPhaseReward;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PhaseId = _1.ReadInt32();
+				PhaseId = p1.ReadInt32();
 				break;
 			case 16u:
-				PhaseCompleteTime = _1.ReadInt64();
+				PhaseCompleteTime = p1.ReadInt64();
 				break;
 			case 26u:
-				MilestoneInfos_.AddEntriesFrom(_1, _repeated_MilestoneInfos_codec);
+				MilestoneInfos_.AddEntriesFrom(p1, _repeated_MilestoneInfos_codec);
 				break;
 			case 32u:
-				PhaseSelectCardCount = _1.ReadInt32();
+				PhaseSelectCardCount = p1.ReadInt32();
 				break;
 			case 40u:
-				HasClaimedPhaseReward = _1.ReadBool();
+				HasClaimedPhaseReward = p1.ReadBool();
 				break;
 			}
 		}

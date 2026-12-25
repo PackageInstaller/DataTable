@@ -61,12 +61,12 @@ public sealed class ChasmBossNodeKillerCompetedNtf : IMessage<ChasmBossNodeKille
 	}
 
 	[DebuggerNonUserCode]
-	public ChasmBossNodeKillerCompetedNtf(ChasmBossNodeKillerCompetedNtf _1)
+	public ChasmBossNodeKillerCompetedNtf(ChasmBossNodeKillerCompetedNtf p1)
 		: this()
 	{
-		NodeId_ = _1.NodeId_;
-		killerUserId_ = _1.killerUserId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		NodeId_ = p1.NodeId_;
+		killerUserId_ = p1.killerUserId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ChasmBossNodeKillerCompetedNtf : IMessage<ChasmBossNodeKille
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ChasmBossNodeKillerCompetedNtf);
+		return Equals(p1 as ChasmBossNodeKillerCompetedNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ChasmBossNodeKillerCompetedNtf _1)
+	public bool Equals(ChasmBossNodeKillerCompetedNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (NodeId != _1.NodeId)
+		if (NodeId != p1.NodeId)
 		{
 			return false;
 		}
-		if (killerUserId != _1.killerUserId)
+		if (killerUserId != p1.killerUserId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ChasmBossNodeKillerCompetedNtf : IMessage<ChasmBossNodeKille
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (NodeId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(NodeId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(NodeId);
 		}
 		if (killerUserId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(killerUserId);
+			p1.WriteRawTag(18);
+			p1.WriteString(killerUserId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ChasmBossNodeKillerCompetedNtf : IMessage<ChasmBossNodeKille
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ChasmBossNodeKillerCompetedNtf _1)
+	public void MergeFrom(ChasmBossNodeKillerCompetedNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.NodeId != 0)
+			if (p1.NodeId != 0)
 			{
-				NodeId = _1.NodeId;
+				NodeId = p1.NodeId;
 			}
-			if (_1.killerUserId.Length != 0)
+			if (p1.killerUserId.Length != 0)
 			{
-				killerUserId = _1.killerUserId;
+				killerUserId = p1.killerUserId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				NodeId = _1.ReadInt32();
+				NodeId = p1.ReadInt32();
 				break;
 			case 18u:
-				killerUserId = _1.ReadString();
+				killerUserId = p1.ReadString();
 				break;
 			}
 		}

@@ -4,7 +4,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorBufDivideMapAura(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufBase(_1, _1, _1, _1), IActorBufOnCharacterMove
+public class ActorBufDivideMapAura(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufBase(p1, p2, p3, p4), IActorBufOnCharacterMove
 {
 	protected Grid2D m_fixedDir = Grid2D.Null;
 
@@ -20,129 +20,129 @@ public class ActorBufDivideMapAura(int _1, ConfigDataActorBufInfo _1, int _1, in
 
 	protected bool m_isInit;
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
-		_0024So(_1: true);
+		base._0024glC(p1);
+		_0024So(p1: true);
 		_0024to();
-		_0024El()._0024afd(this);
-		m_owner.EventOnActorRetreat += delegate
+		_0024El()._0024cgd(this);
+		m_owner.EventOnActorRetreat += (BattleActorBase battleActorBase) =>
 		{
-			_0024El()._0024Afd(this);
+			_0024El()._0024Cgd(this);
 			_0024uo();
 		};
-		if (m_owner._0024JIC() && m_owner is BattleActorFacilitie battleActorFacilitie)
+		if (m_owner._0024FJC() && m_owner is BattleActorFacilitie battleActorFacilitie)
 		{
 			battleActorFacilitie.EventOnChangePos += () =>
 			{
-				_0024So(_1: false);
+				_0024So(p1: false);
 				_0024to();
 			};
 		}
 	}
 
-	public override void _0024LkC()
+	public override void _0024jlC()
 	{
-		base._0024LkC();
-		_0024El()._0024Afd(this);
+		base._0024jlC();
+		_0024El()._0024Cgd(this);
 		_0024uo();
 	}
 
-	public void _0024qlC(BattleActorBase _1, BattleGrid _1)
+	public void _0024NmC(BattleActorBase p1, BattleGrid p2)
 	{
-		if (!m_isInit || !_0024Qo(_1))
+		if (!m_isInit || !_0024Qo(p1))
 		{
 			return;
 		}
-		_0024no(_1, _1, out var _, out var _3);
-		if (_3 == _0024Oo())
+		_0024no(p1, p2, out var _, out var p4);
+		if (p4 == _0024Oo())
 		{
 			int num = _0024po();
 			if (num > 0)
 			{
-				ActorBufTriggerHelper._0024Xu(_1, num, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
+				ActorBufTriggerHelper._0024zu(p1, num, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
 			}
 		}
-		if (_0024El()._0024Udd().ActionInitiator != _1)
+		if (_0024El()._0024Wed().ActionInitiator != p1)
 		{
-			_0024Lo(_1, _1);
+			_0024Lo(p1, p2);
 		}
 	}
 
-	private void _0024Lo(BattleActorBase _1, BattleGrid _1)
+	private void _0024Lo(BattleActorBase p1, BattleGrid p2)
 	{
-		int item = _1._0024AFC();
+		int item = p1._0024wgC();
 		if (m_passiveMoveActorIds.Contains(item))
 		{
 			return;
 		}
-		BattleGrid battleGrid = _0024El()._0024ZEd(_1);
-		if (battleGrid != _1)
+		BattleGrid battleGrid = _0024El()._0024Bgd(p1);
+		if (battleGrid != p2)
 		{
 			m_passiveMoveActorIds.Add(item);
 			int num = 0;
-			if ((m_leftZone.Contains(battleGrid) || m_middleZone.Contains(battleGrid)) && m_rightZone.Contains(_1))
+			if ((m_leftZone.Contains(battleGrid) || m_middleZone.Contains(battleGrid)) && m_rightZone.Contains(p2))
 			{
 				num = _0024Ro();
 			}
-			else if ((m_rightZone.Contains(battleGrid) || m_middleZone.Contains(battleGrid)) && m_leftZone.Contains(_1))
+			else if ((m_rightZone.Contains(battleGrid) || m_middleZone.Contains(battleGrid)) && m_leftZone.Contains(p2))
 			{
 				num = _0024so();
 			}
 			if (num > 0)
 			{
-				ActorBufTriggerHelper._0024Xu(_1, num, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
+				ActorBufTriggerHelper._0024zu(p1, num, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
 			}
 		}
 	}
 
-	protected void _0024mo(BattleActorBase _1, int _1, int _1)
+	protected void _0024mo(BattleActorBase p1, int p2, int p3)
 	{
-		if (_1 > 0)
+		if (p2 > 0)
 		{
-			_0024Mo(_1, _1, m_owner);
+			_0024Mo(p1, p2, m_owner);
 		}
-		if (_1 > 0)
+		if (p3 > 0)
 		{
-			ActorBufTriggerHelper._0024Xu(_1, _1, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
+			ActorBufTriggerHelper._0024zu(p1, p3, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
 		}
-		m_actorBufInfos.set_Item(_1, _1);
+		m_actorBufInfos.set_Item(p1, p3);
 	}
 
-	protected void _0024Mo(BattleActorBase _1, int _1, BattleActorBase _1)
+	protected void _0024Mo(BattleActorBase p1, int p2, BattleActorBase p3)
 	{
-		ActorBufBase actorBufBase = _1._0024MgC(_1, m_owner);
+		ActorBufBase actorBufBase = p1._0024IhC(p2, m_owner);
 		if (actorBufBase != null)
 		{
-			_1._0024fGC(actorBufBase);
+			p1._0024bHC(actorBufBase);
 			return;
 		}
-		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1);
+		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p2);
 		if (configDataActorBufInfo == null || configDataActorBufInfo.FuncType != BufFuncType.BufFuncType_Batch)
 		{
 			return;
 		}
 		foreach (int funcParam in configDataActorBufInfo.FuncParams)
 		{
-			ActorBufBase actorBufBase2 = _1._0024MgC(funcParam, m_owner);
+			ActorBufBase actorBufBase2 = p1._0024IhC(funcParam, m_owner);
 			if (actorBufBase2 != null)
 			{
-				_1._0024fGC(actorBufBase2);
+				p1._0024bHC(actorBufBase2);
 			}
 		}
 	}
 
-	public void _0024QlC(BattleActorBase _1, bool _1)
+	public void _0024omC(BattleActorBase p1, bool p2)
 	{
-		if (!_0024Qo(_1))
+		if (!_0024Qo(p1))
 		{
 			return;
 		}
 		int num = 0;
-		if (_1)
+		if (p2)
 		{
-			MovePassThroughInfo movePassThroughInfo = _0024El()._0024vdd();
-			if (movePassThroughInfo.m_actorId != _1._0024AFC())
+			MovePassThroughInfo movePassThroughInfo = _0024El()._0024xed();
+			if (movePassThroughInfo.m_actorId != p1._0024wgC())
 			{
 				return;
 			}
@@ -150,40 +150,40 @@ public class ActorBufDivideMapAura(int _1, ConfigDataActorBufInfo _1, int _1, in
 		}
 		else
 		{
-			if (_0024El()._0024Udd().ActionInitiator != _1)
+			if (_0024El()._0024Wed().ActionInitiator != p1)
 			{
 				return;
 			}
-			BattleGrid battleGrid = _0024El()._0024ZEd(_1);
-			BattleGrid battleGrid2 = _1._0024SFC();
-			num = _0024wo(battleGrid, battleGrid2);
+			BattleGrid p3 = _0024El()._0024Bgd(p1);
+			BattleGrid p4 = p1._0024oGC();
+			num = _0024wo(p3, p4);
 		}
 		if (num > 0)
 		{
-			ActorBufTriggerHelper._0024Xu(_1, num, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
+			ActorBufTriggerHelper._0024zu(p1, num, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
 		}
 	}
 
-	public void _0024rlC(BattleActorBase _1)
+	public void _0024OmC(BattleActorBase p1)
 	{
-		if (m_isInit && _0024Qo(_1))
+		if (m_isInit && _0024Qo(p1))
 		{
-			_0024no(_1, _1._0024SFC(), out var _, out var _);
+			_0024no(p1, p1._0024oGC(), out var _, out var _);
 		}
 	}
 
-	public void _0024RlC()
+	public void _0024pmC()
 	{
 		m_passiveMoveActorIds.Clear();
 	}
 
-	private void _0024no(BattleActorBase _1, BattleGrid _1, out int _1, out int _1)
+	private void _0024no(BattleActorBase p1, BattleGrid p2, out int p3, out int p4)
 	{
-		m_actorBufInfos.TryGetValue(_1, out _1);
-		_1 = _0024To(_1);
-		if (_1 != _1)
+		m_actorBufInfos.TryGetValue(p1, out p3);
+		p4 = _0024To(p2);
+		if (p4 != p3)
 		{
-			_0024mo(_1, _1, _1);
+			_0024mo(p1, p3, p4);
 		}
 	}
 
@@ -217,12 +217,12 @@ public class ActorBufDivideMapAura(int _1, ConfigDataActorBufInfo _1, int _1, in
 		return m_confInfo.FuncParams.get_Item(5);
 	}
 
-	protected bool _0024Qo(BattleActorBase _1)
+	protected bool _0024Qo(BattleActorBase p1)
 	{
 		return _0024ro() switch
 		{
-			1 => BattleTeamTypeRelationship._0024hyA(m_owner, _1), 
-			2 => !BattleTeamTypeRelationship._0024hyA(m_owner, _1), 
+			1 => BattleTeamTypeRelationship._0024bYA(m_owner, p1), 
+			2 => !BattleTeamTypeRelationship._0024bYA(m_owner, p1), 
 			_ => true, 
 		};
 	}
@@ -254,31 +254,31 @@ public class ActorBufDivideMapAura(int _1, ConfigDataActorBufInfo _1, int _1, in
 		return -1;
 	}
 
-	protected void _0024So(bool _1)
+	protected void _0024So(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			_0024slC();
+			_0024PmC();
 		}
-		if (Grid2D._0024bfb(m_fixedDir, Grid2D.Null))
+		if (Grid2D._0024hFb(m_fixedDir, Grid2D.Null))
 		{
 			return;
 		}
 		m_leftZone.Clear();
 		m_middleZone.Clear();
 		m_rightZone.Clear();
-		Grid2D grid2D = m_owner._0024lFC();
-		foreach (BattleGrid item in _0024El()._0024Jzc())
+		Grid2D grid2D = m_owner._0024GGC();
+		foreach (BattleGrid item in _0024El()._0024EaC())
 		{
 			if (m_fixedDir.X == 0)
 			{
-				if (item._0024ueC() == grid2D.X)
+				if (item._0024PfC() == grid2D.X)
 				{
 					m_middleZone.Add(item);
 				}
 				else if (m_fixedDir.Y > 0)
 				{
-					if (item._0024ueC() < grid2D.X)
+					if (item._0024PfC() < grid2D.X)
 					{
 						m_leftZone.Add(item);
 					}
@@ -287,7 +287,7 @@ public class ActorBufDivideMapAura(int _1, ConfigDataActorBufInfo _1, int _1, in
 						m_rightZone.Add(item);
 					}
 				}
-				else if (item._0024ueC() < grid2D.X)
+				else if (item._0024PfC() < grid2D.X)
 				{
 					m_rightZone.Add(item);
 				}
@@ -296,13 +296,13 @@ public class ActorBufDivideMapAura(int _1, ConfigDataActorBufInfo _1, int _1, in
 					m_leftZone.Add(item);
 				}
 			}
-			else if (item._0024UeC() == grid2D.Y)
+			else if (item._0024qfC() == grid2D.Y)
 			{
 				m_middleZone.Add(item);
 			}
 			else if (m_fixedDir.X > 0)
 			{
-				if (item._0024UeC() > grid2D.Y)
+				if (item._0024qfC() > grid2D.Y)
 				{
 					m_leftZone.Add(item);
 				}
@@ -311,7 +311,7 @@ public class ActorBufDivideMapAura(int _1, ConfigDataActorBufInfo _1, int _1, in
 					m_rightZone.Add(item);
 				}
 			}
-			else if (item._0024UeC() > grid2D.Y)
+			else if (item._0024qfC() > grid2D.Y)
 			{
 				m_rightZone.Add(item);
 			}
@@ -322,12 +322,12 @@ public class ActorBufDivideMapAura(int _1, ConfigDataActorBufInfo _1, int _1, in
 		}
 	}
 
-	protected virtual void _0024slC()
+	protected virtual void _0024PmC()
 	{
-		ActorSkillBase activeSkill = _0024El()._0024Udd().ActiveSkill;
+		ActorSkillBase activeSkill = _0024El()._0024Wed().ActiveSkill;
 		if (activeSkill != null)
 		{
-			Grid2D? grid2D = activeSkill._0024NeA();
+			Grid2D? grid2D = activeSkill._0024seA();
 			if (grid2D.HasValue)
 			{
 				m_fixedDir = grid2D.Value;
@@ -337,19 +337,19 @@ public class ActorBufDivideMapAura(int _1, ConfigDataActorBufInfo _1, int _1, in
 
 	protected void _0024to()
 	{
-		BattleTeamBase battleTeamBase = m_owner._0024GFC();
-		if (battleTeamBase != null && !battleTeamBase._0024ZiA())
+		BattleTeamBase battleTeamBase = m_owner._0024cGC();
+		if (battleTeamBase != null && !battleTeamBase._0024OIA())
 		{
 			return;
 		}
-		foreach (BattleActorChar item in _0024El()._0024QUC().ToList())
+		foreach (BattleActorChar item in _0024El()._0024rVC().ToList())
 		{
 			if (!_0024Qo(item))
 			{
 				continue;
 			}
-			BattleGrid battleGrid = item._0024SFC();
-			int num = _0024To(battleGrid);
+			BattleGrid p = item._0024oGC();
+			int num = _0024To(p);
 			if (num <= 0)
 			{
 				continue;
@@ -363,25 +363,25 @@ public class ActorBufDivideMapAura(int _1, ConfigDataActorBufInfo _1, int _1, in
 			}
 			else
 			{
-				ActorBufTriggerHelper._0024Xu(item, num, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
+				ActorBufTriggerHelper._0024zu(item, num, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
 				m_actorBufInfos.Add(item, num);
 			}
 		}
 		m_isInit = true;
 	}
 
-	private int _0024To(BattleGrid _1)
+	private int _0024To(BattleGrid p1)
 	{
 		int result = 0;
-		if (m_leftZone.Contains(_1))
+		if (m_leftZone.Contains(p1))
 		{
 			result = _0024No();
 		}
-		else if (m_rightZone.Contains(_1))
+		else if (m_rightZone.Contains(p1))
 		{
 			result = _0024oo();
 		}
-		else if (m_middleZone.Contains(_1))
+		else if (m_middleZone.Contains(p1))
 		{
 			result = _0024Oo();
 		}
@@ -392,7 +392,7 @@ public class ActorBufDivideMapAura(int _1, ConfigDataActorBufInfo _1, int _1, in
 	{
 		foreach (KeyValuePair<BattleActorBase, int> actorBufInfo in m_actorBufInfos)
 		{
-			if (actorBufInfo.Key is BattleActorChar battleActorChar && !battleActorChar._0024MFC() && !battleActorChar._0024ojC())
+			if (actorBufInfo.Key is BattleActorChar battleActorChar && !battleActorChar._0024iGC() && !battleActorChar._0024kkC())
 			{
 				_0024Mo(battleActorChar, actorBufInfo.Value, m_owner);
 			}
@@ -400,40 +400,40 @@ public class ActorBufDivideMapAura(int _1, ConfigDataActorBufInfo _1, int _1, in
 		m_actorBufInfos.Clear();
 	}
 
-	protected void _0024Uo(BattleActorBase _1)
+	protected void _0024Uo(BattleActorBase p1)
 	{
-		_0024El()._0024Afd(this);
+		_0024El()._0024Cgd(this);
 		_0024uo();
 	}
 
-	public void _0024vo(BattleActorBase _1)
+	public void _0024vo(BattleActorBase p1)
 	{
-		m_actorBufInfos.Remove(_1);
+		m_actorBufInfos.Remove(p1);
 	}
 
-	protected int _0024Vo(List<BattleGrid> _1)
+	protected int _0024Vo(List<BattleGrid> p1)
 	{
-		if (_1.Count <= 1)
+		if (p1.Count <= 1)
 		{
 			return 0;
 		}
-		BattleGrid battleGrid = _1.get_Item(0);
-		BattleGrid battleGrid2 = _1.get_Item(_1.Count - 1);
-		return _0024wo(battleGrid, battleGrid2);
+		BattleGrid p2 = p1.get_Item(0);
+		BattleGrid p3 = p1.get_Item(p1.Count - 1);
+		return _0024wo(p2, p3);
 	}
 
-	protected int _0024wo(BattleGrid _1, BattleGrid _1)
+	protected int _0024wo(BattleGrid p1, BattleGrid p2)
 	{
-		if (_1 == _1)
+		if (p1 == p2)
 		{
 			return 0;
 		}
 		int result = 0;
-		if ((m_leftZone.Contains(_1) || m_middleZone.Contains(_1)) && m_rightZone.Contains(_1))
+		if ((m_leftZone.Contains(p1) || m_middleZone.Contains(p1)) && m_rightZone.Contains(p2))
 		{
 			result = _0024Po();
 		}
-		else if ((m_rightZone.Contains(_1) || m_middleZone.Contains(_1)) && m_leftZone.Contains(_1))
+		else if ((m_rightZone.Contains(p1) || m_middleZone.Contains(p1)) && m_leftZone.Contains(p2))
 		{
 			result = _0024qo();
 		}
@@ -442,7 +442,7 @@ public class ActorBufDivideMapAura(int _1, ConfigDataActorBufInfo _1, int _1, in
 
 	protected void _0024Wo()
 	{
-		_0024So(_1: false);
+		_0024So(p1: false);
 		_0024to();
 	}
 }

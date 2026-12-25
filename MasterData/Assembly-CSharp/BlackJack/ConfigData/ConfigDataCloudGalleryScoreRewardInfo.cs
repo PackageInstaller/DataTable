@@ -84,9 +84,9 @@ public sealed class ConfigDataCloudGalleryScoreRewardInfo : IMessage<ConfigDataC
 	[DebuggerNonUserCode]
 	public RepeatedField<CloudGalleryCondInfo> UnlockConditions => UnlockConditions_;
 
-	public void SetEntryInfo(ConfigDataCloudGalleryEntryInfo _1)
+	public void SetEntryInfo(ConfigDataCloudGalleryEntryInfo p1)
 	{
-		m_entryInfo = _1;
+		m_entryInfo = p1;
 	}
 
 	public ConfigDataCloudGalleryEntryInfo GetEntryInfo()
@@ -101,14 +101,14 @@ public sealed class ConfigDataCloudGalleryScoreRewardInfo : IMessage<ConfigDataC
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCloudGalleryScoreRewardInfo(ConfigDataCloudGalleryScoreRewardInfo _1)
+	public ConfigDataCloudGalleryScoreRewardInfo(ConfigDataCloudGalleryScoreRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Score_ = _1.Score_;
-		RewardGroupId_ = _1.RewardGroupId_;
-		UnlockConditions_ = _1.UnlockConditions_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Score_ = p1.Score_;
+		RewardGroupId_ = p1.RewardGroupId_;
+		UnlockConditions_ = p1.UnlockConditions_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -118,39 +118,39 @@ public sealed class ConfigDataCloudGalleryScoreRewardInfo : IMessage<ConfigDataC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCloudGalleryScoreRewardInfo);
+		return Equals(p1 as ConfigDataCloudGalleryScoreRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCloudGalleryScoreRewardInfo _1)
+	public bool Equals(ConfigDataCloudGalleryScoreRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (RewardGroupId != _1.RewardGroupId)
+		if (RewardGroupId != p1.RewardGroupId)
 		{
 			return false;
 		}
-		if (!UnlockConditions_.Equals(_1.UnlockConditions_))
+		if (!UnlockConditions_.Equals(p1.UnlockConditions_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,27 +184,27 @@ public sealed class ConfigDataCloudGalleryScoreRewardInfo : IMessage<ConfigDataC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Score);
 		}
 		if (RewardGroupId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RewardGroupId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RewardGroupId);
 		}
-		UnlockConditions_.WriteTo(_1, _repeated_UnlockConditions_codec);
+		UnlockConditions_.WriteTo(p1, _repeated_UnlockConditions_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -233,28 +233,28 @@ public sealed class ConfigDataCloudGalleryScoreRewardInfo : IMessage<ConfigDataC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCloudGalleryScoreRewardInfo _1)
+	public void MergeFrom(ConfigDataCloudGalleryScoreRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Score != 0)
+		if (p1.Score != 0)
 		{
-			Score = _1.Score;
+			Score = p1.Score;
 		}
-		if (_1.RewardGroupId != 0)
+		if (p1.RewardGroupId != 0)
 		{
-			RewardGroupId = _1.RewardGroupId;
+			RewardGroupId = p1.RewardGroupId;
 		}
 		if (UnlockConditions_ == CommonFields.DefaultCloudGalleryCondInfos)
 		{
 			UnlockConditions_ = CommonFields.TempCloudGalleryCondInfos;
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 			if (UnlockConditions_.Count != 0)
 			{
 				CommonFields.TempCloudGalleryCondInfos = new RepeatedField<CloudGalleryCondInfo>();
@@ -266,36 +266,36 @@ public sealed class ConfigDataCloudGalleryScoreRewardInfo : IMessage<ConfigDataC
 		}
 		else
 		{
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 32u:
-				RewardGroupId = _1.ReadInt32();
+				RewardGroupId = p1.ReadInt32();
 				break;
 			case 42u:
 				if (UnlockConditions_ == CommonFields.DefaultCloudGalleryCondInfos)
 				{
 					UnlockConditions_ = CommonFields.TempCloudGalleryCondInfos;
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 					if (UnlockConditions_.Count != 0)
 					{
 						CommonFields.TempCloudGalleryCondInfos = new RepeatedField<CloudGalleryCondInfo>();
@@ -307,7 +307,7 @@ public sealed class ConfigDataCloudGalleryScoreRewardInfo : IMessage<ConfigDataC
 				}
 				else
 				{
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 				}
 				break;
 			}

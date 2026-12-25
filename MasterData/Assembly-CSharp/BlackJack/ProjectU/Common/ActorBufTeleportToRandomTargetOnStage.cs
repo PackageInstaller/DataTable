@@ -4,12 +4,12 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufTeleportToRandomTargetOnStage : ActorBufTeleportToRandomTargetBase
 {
-	public ActorBufTeleportToRandomTargetOnStage(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufTeleportToRandomTargetOnStage(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override bool _0024pKC()
+	public override bool _0024MLC()
 	{
 		if (m_confInfo.ActiveBattleStageType == BattleStageType.BattleStageType_AfterActionExec)
 		{

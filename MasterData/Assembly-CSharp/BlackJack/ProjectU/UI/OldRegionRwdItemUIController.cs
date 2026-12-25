@@ -13,7 +13,7 @@ public sealed class OldRegionRwdItemUIController : UIControllerBase
 	[AutoBind("./ItemDummy1", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_itemRoot;
 
-	public void ShowItem(BagItem _1)
+	public void ShowItem(BagItem p1)
 	{
 		if (m_RwdItemCtrl == null)
 		{
@@ -22,7 +22,7 @@ public sealed class OldRegionRwdItemUIController : UIControllerBase
 			gameObject.transform.SetParent(m_itemRoot.transform, worldPositionStays: false);
 			m_RwdItemCtrl = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
 		}
-		m_RwdItemCtrl.SetItemInfo(_1, _1.m_count > 0);
+		m_RwdItemCtrl.SetItemInfo(p1, p1.m_count > 0);
 		m_RwdItemCtrl.RegisterDefaultItemClick();
 	}
 }

@@ -61,12 +61,12 @@ public sealed class ProSoulRemakeWaitSelectItemInfo : IMessage<ProSoulRemakeWait
 	}
 
 	[DebuggerNonUserCode]
-	public ProSoulRemakeWaitSelectItemInfo(ProSoulRemakeWaitSelectItemInfo _1)
+	public ProSoulRemakeWaitSelectItemInfo(ProSoulRemakeWaitSelectItemInfo p1)
 		: this()
 	{
-		BagItemInfo_ = ((_1.BagItemInfo_ != null) ? _1.BagItemInfo_.Clone() : null);
-		IsNew_ = _1.IsNew_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BagItemInfo_ = ((p1.BagItemInfo_ != null) ? p1.BagItemInfo_.Clone() : null);
+		IsNew_ = p1.IsNew_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProSoulRemakeWaitSelectItemInfo : IMessage<ProSoulRemakeWait
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSoulRemakeWaitSelectItemInfo);
+		return Equals(p1 as ProSoulRemakeWaitSelectItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSoulRemakeWaitSelectItemInfo _1)
+	public bool Equals(ProSoulRemakeWaitSelectItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(BagItemInfo, _1.BagItemInfo))
+		if (!object.Equals(BagItemInfo, p1.BagItemInfo))
 		{
 			return false;
 		}
-		if (IsNew != _1.IsNew)
+		if (IsNew != p1.IsNew)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProSoulRemakeWaitSelectItemInfo : IMessage<ProSoulRemakeWait
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BagItemInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(BagItemInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(BagItemInfo);
 		}
 		if (IsNew)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsNew);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsNew);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class ProSoulRemakeWaitSelectItemInfo : IMessage<ProSoulRemakeWait
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSoulRemakeWaitSelectItemInfo _1)
+	public void MergeFrom(ProSoulRemakeWaitSelectItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BagItemInfo_ != null)
+		if (p1.BagItemInfo_ != null)
 		{
 			if (BagItemInfo_ == null)
 			{
 				BagItemInfo_ = new ProBagItemInfo();
 			}
-			BagItemInfo.MergeFrom(_1.BagItemInfo);
+			BagItemInfo.MergeFrom(p1.BagItemInfo);
 		}
-		if (_1.IsNew)
+		if (p1.IsNew)
 		{
-			IsNew = _1.IsNew;
+			IsNew = p1.IsNew;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (BagItemInfo_ == null)
 				{
 					BagItemInfo_ = new ProBagItemInfo();
 				}
-				_1.ReadMessage(BagItemInfo_);
+				p1.ReadMessage(BagItemInfo_);
 				break;
 			case 16u:
-				IsNew = _1.ReadBool();
+				IsNew = p1.ReadBool();
 				break;
 			}
 		}

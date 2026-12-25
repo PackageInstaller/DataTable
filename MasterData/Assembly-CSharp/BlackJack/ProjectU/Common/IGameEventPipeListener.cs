@@ -6,7 +6,7 @@ public interface IGameEventPipeListener
 {
 	EventCategory GetCategoryMask();
 
-	void OnEvent(GameEvent _1);
+	void OnEvent(GameEvent p1);
 
 	List<GameEventIdDefine> GetSupportEventIds();
 }

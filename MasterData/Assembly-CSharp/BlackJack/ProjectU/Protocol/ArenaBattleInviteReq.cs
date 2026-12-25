@@ -112,15 +112,15 @@ public sealed class ArenaBattleInviteReq : IMessage<ArenaBattleInviteReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ArenaBattleInviteReq(ArenaBattleInviteReq _1)
+	public ArenaBattleInviteReq(ArenaBattleInviteReq p1)
 		: this()
 	{
-		TargetUserId_ = _1.TargetUserId_;
-		Mode_ = _1.Mode_;
-		BattleType_ = _1.BattleType_;
-		BattleMode_ = _1.BattleMode_;
-		ArenaTypeSceneId_ = _1.ArenaTypeSceneId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TargetUserId_ = p1.TargetUserId_;
+		Mode_ = p1.Mode_;
+		BattleType_ = p1.BattleType_;
+		BattleMode_ = p1.BattleMode_;
+		ArenaTypeSceneId_ = p1.ArenaTypeSceneId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ArenaBattleInviteReq : IMessage<ArenaBattleInviteReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ArenaBattleInviteReq);
+		return Equals(p1 as ArenaBattleInviteReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ArenaBattleInviteReq _1)
+	public bool Equals(ArenaBattleInviteReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TargetUserId != _1.TargetUserId)
+		if (TargetUserId != p1.TargetUserId)
 		{
 			return false;
 		}
-		if (Mode != _1.Mode)
+		if (Mode != p1.Mode)
 		{
 			return false;
 		}
-		if (BattleType != _1.BattleType)
+		if (BattleType != p1.BattleType)
 		{
 			return false;
 		}
-		if (BattleMode != _1.BattleMode)
+		if (BattleMode != p1.BattleMode)
 		{
 			return false;
 		}
-		if (ArenaTypeSceneId != _1.ArenaTypeSceneId)
+		if (ArenaTypeSceneId != p1.ArenaTypeSceneId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ArenaBattleInviteReq : IMessage<ArenaBattleInviteReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TargetUserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(TargetUserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(TargetUserId);
 		}
 		if (Mode != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Mode);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Mode);
 		}
 		if (BattleType != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleType);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleType);
 		}
 		if (BattleMode != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BattleMode);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BattleMode);
 		}
 		if (ArenaTypeSceneId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ArenaTypeSceneId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ArenaTypeSceneId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ArenaBattleInviteReq : IMessage<ArenaBattleInviteReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ArenaBattleInviteReq _1)
+	public void MergeFrom(ArenaBattleInviteReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TargetUserId.Length != 0)
+			if (p1.TargetUserId.Length != 0)
 			{
-				TargetUserId = _1.TargetUserId;
+				TargetUserId = p1.TargetUserId;
 			}
-			if (_1.Mode != 0)
+			if (p1.Mode != 0)
 			{
-				Mode = _1.Mode;
+				Mode = p1.Mode;
 			}
-			if (_1.BattleType != 0)
+			if (p1.BattleType != 0)
 			{
-				BattleType = _1.BattleType;
+				BattleType = p1.BattleType;
 			}
-			if (_1.BattleMode != 0)
+			if (p1.BattleMode != 0)
 			{
-				BattleMode = _1.BattleMode;
+				BattleMode = p1.BattleMode;
 			}
-			if (_1.ArenaTypeSceneId != 0)
+			if (p1.ArenaTypeSceneId != 0)
 			{
-				ArenaTypeSceneId = _1.ArenaTypeSceneId;
+				ArenaTypeSceneId = p1.ArenaTypeSceneId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				TargetUserId = _1.ReadString();
+				TargetUserId = p1.ReadString();
 				break;
 			case 16u:
-				Mode = _1.ReadInt32();
+				Mode = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleType = _1.ReadInt32();
+				BattleType = p1.ReadInt32();
 				break;
 			case 32u:
-				BattleMode = _1.ReadInt32();
+				BattleMode = p1.ReadInt32();
 				break;
 			case 40u:
-				ArenaTypeSceneId = _1.ReadInt32();
+				ArenaTypeSceneId = p1.ReadInt32();
 				break;
 			}
 		}

@@ -54,12 +54,12 @@ public sealed class ProGuildBattleEntityDefFormationInfo : IMessage<ProGuildBatt
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleEntityDefFormationInfo(ProGuildBattleEntityDefFormationInfo _1)
+	public ProGuildBattleEntityDefFormationInfo(ProGuildBattleEntityDefFormationInfo p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		FormationList_ = _1.FormationList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		FormationList_ = p1.FormationList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProGuildBattleEntityDefFormationInfo : IMessage<ProGuildBatt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleEntityDefFormationInfo);
+		return Equals(p1 as ProGuildBattleEntityDefFormationInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleEntityDefFormationInfo _1)
+	public bool Equals(ProGuildBattleEntityDefFormationInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!FormationList_.Equals(_1.FormationList_))
+		if (!FormationList_.Equals(p1.FormationList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProGuildBattleEntityDefFormationInfo : IMessage<ProGuildBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
-		FormationList_.WriteTo(_1, _repeated_FormationList_codec);
+		FormationList_.WriteTo(p1, _repeated_FormationList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProGuildBattleEntityDefFormationInfo : IMessage<ProGuildBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleEntityDefFormationInfo _1)
+	public void MergeFrom(ProGuildBattleEntityDefFormationInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			FormationList_.Add(_1.FormationList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			FormationList_.Add(p1.FormationList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 42u:
-				FormationList_.AddEntriesFrom(_1, _repeated_FormationList_codec);
+				FormationList_.AddEntriesFrom(p1, _repeated_FormationList_codec);
 				break;
 			}
 		}

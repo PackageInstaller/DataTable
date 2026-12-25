@@ -22,34 +22,34 @@ public class ActivityCharActorBase : HomeActorBase, IPointerClickHandler, IEvent
 
 	public ActivityCharSlotSetting ActivityCharSlotSetting { get; protected set; }
 
-	protected void Init(int _1, ActivityCharSlotSetting _1)
+	protected void Init(int p1, ActivityCharSlotSetting p2)
 	{
-		CharId = _1;
-		ActivityCharSlotSetting = _1;
+		CharId = p1;
+		ActivityCharSlotSetting = p2;
 		m_chrObj = gameObject.GetOrAddComponent<NormalSceneActor>();
 		m_animator = gameObject.GetComponent<Animator>();
 		gameObject.transform.localPosition = Vector3.zero;
 		DefaultAni();
 	}
 
-	public static ActivityCharActorBase Create(int _1, ActivityCharSlotSetting _1, int _1 = 0)
+	public static ActivityCharActorBase Create(int p1, ActivityCharSlotSetting p2, int p3 = 0)
 	{
-		_1 = ((_1 == 0) ? GameStaticVar.playerContext.GetSkinId(_1) : _1);
-		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(_1, _1, _1.transform, _1: false);
+		p3 = ((p3 == 0) ? GameStaticVar.playerContext.GetSkinId(p1) : p3);
+		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(p1, p3, p2.transform, p4: false);
 		transform.name = transform.name.Replace("(Clone)", "");
 		transform.transform.localPosition = Vector3.zero;
 		transform.transform.localRotation = Quaternion.Euler(Vector3.zero);
 		ActivityCharActorBase activityCharActorBase = GameObjectUtility.AddControllerToGameObject<ActivityCharActorBase>(transform.gameObject);
-		activityCharActorBase.Init(_1, _1);
+		activityCharActorBase.Init(p1, p2);
 		return activityCharActorBase;
 	}
 
 	public void Refresh()
 	{
-		DefaultAni(_1: false);
+		DefaultAni(p1: false);
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		PointClick();
 	}
@@ -86,14 +86,14 @@ public class ActivityCharActorBase : HomeActorBase, IPointerClickHandler, IEvent
 		}
 	}
 
-	private void DefaultAni(bool _1 = true)
+	private void DefaultAni(bool p1 = true)
 	{
 		RepeatedField<string> actionList = ActivityCharSlotSetting.ConfCharInfo.ActionList;
 		if (actionList.Count > 0 && m_animator != null)
 		{
 			int index = new System.Random().Next(actionList.Count);
-			string text = actionList.get_Item(index);
-			PlayAnimation(text, _1);
+			string p2 = actionList.get_Item(index);
+			PlayAnimation(p2, p1);
 		}
 	}
 

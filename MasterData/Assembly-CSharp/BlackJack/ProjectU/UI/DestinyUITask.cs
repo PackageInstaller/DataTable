@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class DestinyUITask(string _1) : UITask(_1)
+public sealed class DestinyUITask(string p1) : UITask(p1)
 {
 	public enum eUIPanelState
 	{
@@ -69,52 +69,52 @@ public sealed class DestinyUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action _1 = null, eUIPanelState _1 = eUIPanelState.MainPanel, int _1 = 0)
+	public static void StartUITask(UIIntent p1, Action p2 = null, eUIPanelState p3 = eUIPanelState.MainPanel, int p4 = 0)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(DestinyUITask).Name);
-		uIIntentReturnable.SetParam("eUIPanelState", _1);
-		uIIntentReturnable.SetParam("CharId", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(DestinyUITask).Name);
+		uIIntentReturnable.SetParam("eUIPanelState", p3);
+		uIIntentReturnable.SetParam("CharId", p4);
 		uIIntentReturnable.SetParam("GroupId", 0);
 		uIIntentReturnable.SetParam("ActorSign", 0);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p2);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.Destiny);
 		}
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
-		InitPipeLineCtx(_1);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		InitPipeLineCtx(p1);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_XingLie_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.Destiny);
 		}
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
-		InitPipeLineCtx(_1);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		InitPipeLineCtx(p1);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_XingLie_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_XingLie_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -176,8 +176,8 @@ public sealed class DestinyUITask(string _1) : UITask(_1)
 		{
 			CommonUITask.Instance.UnLockTeamInvite(ETeamInviteLockType.Destiny);
 		}
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		base.OnStop();
 		_ = PlayerContext;
 		if ((bool)m_mainCtrl)
@@ -193,13 +193,13 @@ public sealed class DestinyUITask(string _1) : UITask(_1)
 		{
 			CommonUITask.Instance.UnLockTeamInvite(ETeamInviteLockType.Destiny);
 		}
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 	}
 
-	public void OnUITaskStopOrPause(string _1)
+	public void OnUITaskStopOrPause(string p1)
 	{
-		if (_1 == typeof(ItemGetApproachUITask).Name)
+		if (p1 == typeof(ItemGetApproachUITask).Name)
 		{
 			_ = State;
 			_ = 1;
@@ -219,12 +219,12 @@ public sealed class DestinyUITask(string _1) : UITask(_1)
 		m_heroFetterCtrl = m_uiCtrlArray[1] as DestinyUIHeroFettersController;
 	}
 
-	private IEnumerator WaitFrameToProcess(Action _1)
+	private IEnumerator WaitFrameToProcess(Action p1)
 	{
-		CommonUITask.Instance.m_mainCtrl.ShowFade(_1: true);
+		CommonUITask.Instance.m_mainCtrl.ShowFade(p1: true);
 		yield return 1;
-		CommonUITask.Instance.m_mainCtrl.ShowFade(_1: false);
-		_1();
+		CommonUITask.Instance.m_mainCtrl.ShowFade(p1: false);
+		p1();
 	}
 
 	protected override void UpdateView()
@@ -252,16 +252,16 @@ public sealed class DestinyUITask(string _1) : UITask(_1)
 			{
 				m_corutineHelper.StartCorutine(WaitFrameToProcess(() =>
 				{
-					m_mainCtrl.ShowGroup(_1: false);
-					PlayUIProcessSafe(m_mainCtrl.CreateShowUIProcess(), delegate
+					m_mainCtrl.ShowGroup(p1: false);
+					PlayUIProcessSafe(m_mainCtrl.CreateShowUIProcess(), (UIProcess p1, bool p2) =>
 					{
-						m_mainCtrl.ShowGroup(_1: false);
+						m_mainCtrl.ShowGroup(p1: false);
 					});
 				}));
 			}
 			else
 			{
-				m_mainCtrl.SetActiveSafely(_1: true);
+				m_mainCtrl.SetActiveSafely(p2: true);
 			}
 		}
 		else if (m_curState == eUIPanelState.FetterPanel)
@@ -278,15 +278,15 @@ public sealed class DestinyUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void PlayUIProcessSafe(UIProcess _1, Action<UIProcess, bool> _1 = null)
+	private void PlayUIProcessSafe(UIProcess p1, Action<UIProcess, bool> p2 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlayUIProcess(_1, _1: true, _1);
+			PlayUIProcess(p1, p2: true, p2);
 		}
 	}
 
-	private void ShowCharDestiny(int _1)
+	private void ShowCharDestiny(int p1)
 	{
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
@@ -294,12 +294,12 @@ public sealed class DestinyUITask(string _1) : UITask(_1)
 			uIIntentCustom.SetParam("ActorSign", m_mainCtrl.m_chrSignFilter);
 		}
 		Pause();
-		DestinyUIAchievementTask.StartUITask(m_currIntent, _1);
+		DestinyUIAchievementTask.StartUITask(m_currIntent, p1);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_curState = uIIntentCustom.GetStructParam<eUIPanelState>("eUIPanelState");
 			int structParam = uIIntentCustom.GetStructParam<int>("CharId");
@@ -320,12 +320,12 @@ public sealed class DestinyUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnGroupIdChange(int _1)
+	private void OnGroupIdChange(int p1)
 	{
-		m_curGroup = _1;
+		m_curGroup = p1;
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		CommonUITask.Instance.HideFadeOutLoadingFadeIn();
 		Stop();
@@ -333,71 +333,71 @@ public sealed class DestinyUITask(string _1) : UITask(_1)
 		CommonUtility.FireWorldMapEnterEnd(m_currIntent);
 	}
 
-	private void OnAchieveReturnToMainClick(UIControllerBase _1)
+	private void OnAchieveReturnToMainClick(UIControllerBase p1)
 	{
 		m_curState = eUIPanelState.MainPanel;
 		StartUpdatePipeLine();
 	}
 
-	private void OnReturnSkillToMainClick(UIControllerBase _1)
+	private void OnReturnSkillToMainClick(UIControllerBase p1)
 	{
 	}
 
-	private void OnReturnFetterToMainClick(UIControllerBase _1)
+	private void OnReturnFetterToMainClick(UIControllerBase p1)
 	{
 		m_curState = eUIPanelState.MainPanel;
 		m_heroFetterCtrl.Hide();
 		StartUpdatePipeLine();
 	}
 
-	private void OnExplainButtonClick(UIControllerBase _1)
+	private void OnExplainButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_CharacterStargazingUnlock);
 	}
 
-	private void OnMainExplainButtonClick(UIControllerBase _1)
+	private void OnMainExplainButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_CharacterStargazingUI);
 	}
 
-	private void OnFetterClick(UIControllerBase _1)
+	private void OnFetterClick(UIControllerBase p1)
 	{
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterStarGroup, out _2))
+		int p2 = 0;
+		if (!m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_CharacterStarGroup, out p2))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_CharacterStarGroup);
 			return;
 		}
 		m_curState = eUIPanelState.FetterPanel;
-		PlayUIProcessSafe(m_mainCtrl.CreateHideUIProcess(), delegate
+		PlayUIProcessSafe(m_mainCtrl.CreateHideUIProcess(), (UIProcess uIProcess, bool flag) =>
 		{
 			StartUpdatePipeLine();
 		});
 	}
 
-	private void OnSkillExplainButtonClick(UIControllerBase _1)
+	private void OnSkillExplainButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_CharacterStargazingLevelUp);
 	}
 
-	public void OnSkillExplainCenterStepButtonClick(UIControllerBase _1)
+	public void OnSkillExplainCenterStepButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_FetterBigStar);
 	}
 
-	private void OnToFootPrint(UIControllerBase _1)
+	private void OnToFootPrint(UIControllerBase p1)
 	{
 	}
 
-	private void OnToAstro(UIControllerBase _1)
+	private void OnToAstro(UIControllerBase p1)
 	{
 	}
 
-	private void OnGoToFootPrint(ConfigDataCharacterAchievementInfo _1)
+	private void OnGoToFootPrint(ConfigDataCharacterAchievementInfo p1)
 	{
 	}
 
-	private void OnQuickCb(UIControllerBase _1)
+	private void OnQuickCb(UIControllerBase p1)
 	{
 		QuickEnterUITask.SetBelongUITask(this);
 	}

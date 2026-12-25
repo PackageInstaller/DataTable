@@ -122,16 +122,16 @@ public sealed class ConfigDataRiftSectionExtInfo : IMessage<ConfigDataRiftSectio
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRiftSectionExtInfo(ConfigDataRiftSectionExtInfo _1)
+	public ConfigDataRiftSectionExtInfo(ConfigDataRiftSectionExtInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockCond_ = _1.UnlockCond_.Clone();
-		PreSection_ = _1.PreSection_;
-		DaysSinceActivity_ = _1.DaysSinceActivity_;
-		ChapterId_ = _1.ChapterId_;
-		ShowType_ = _1.ShowType_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockCond_ = p1.UnlockCond_.Clone();
+		PreSection_ = p1.PreSection_;
+		DaysSinceActivity_ = p1.DaysSinceActivity_;
+		ChapterId_ = p1.ChapterId_;
+		ShowType_ = p1.ShowType_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ConfigDataRiftSectionExtInfo : IMessage<ConfigDataRiftSectio
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRiftSectionExtInfo);
+		return Equals(p1 as ConfigDataRiftSectionExtInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRiftSectionExtInfo _1)
+	public bool Equals(ConfigDataRiftSectionExtInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UnlockCond_.Equals(_1.UnlockCond_))
+		if (!UnlockCond_.Equals(p1.UnlockCond_))
 		{
 			return false;
 		}
-		if (PreSection != _1.PreSection)
+		if (PreSection != p1.PreSection)
 		{
 			return false;
 		}
-		if (DaysSinceActivity != _1.DaysSinceActivity)
+		if (DaysSinceActivity != p1.DaysSinceActivity)
 		{
 			return false;
 		}
-		if (ChapterId != _1.ChapterId)
+		if (ChapterId != p1.ChapterId)
 		{
 			return false;
 		}
-		if (ShowType != _1.ShowType)
+		if (ShowType != p1.ShowType)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ConfigDataRiftSectionExtInfo : IMessage<ConfigDataRiftSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UnlockCond_.WriteTo(_1, _repeated_UnlockCond_codec);
+		UnlockCond_.WriteTo(p1, _repeated_UnlockCond_codec);
 		if (PreSection != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PreSection);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PreSection);
 		}
 		if (DaysSinceActivity != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DaysSinceActivity);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DaysSinceActivity);
 		}
 		if (ChapterId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ChapterId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ChapterId);
 		}
 		if (ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_UnKnown)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteEnum((int)ShowType);
+			p1.WriteRawTag(56);
+			p1.WriteEnum((int)ShowType);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,20 +290,20 @@ public sealed class ConfigDataRiftSectionExtInfo : IMessage<ConfigDataRiftSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRiftSectionExtInfo _1)
+	public void MergeFrom(ConfigDataRiftSectionExtInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockCond_ = CommonFields.TempConditionInfos;
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 			if (UnlockCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -315,46 +315,46 @@ public sealed class ConfigDataRiftSectionExtInfo : IMessage<ConfigDataRiftSectio
 		}
 		else
 		{
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 		}
-		if (_1.PreSection != 0)
+		if (p1.PreSection != 0)
 		{
-			PreSection = _1.PreSection;
+			PreSection = p1.PreSection;
 		}
-		if (_1.DaysSinceActivity != 0)
+		if (p1.DaysSinceActivity != 0)
 		{
-			DaysSinceActivity = _1.DaysSinceActivity;
+			DaysSinceActivity = p1.DaysSinceActivity;
 		}
-		if (_1.ChapterId != 0)
+		if (p1.ChapterId != 0)
 		{
-			ChapterId = _1.ChapterId;
+			ChapterId = p1.ChapterId;
 		}
-		if (_1.ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_UnKnown)
+		if (p1.ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_UnKnown)
 		{
-			ShowType = _1.ShowType;
+			ShowType = p1.ShowType;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockCond_ = CommonFields.TempConditionInfos;
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 					if (UnlockCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -366,20 +366,20 @@ public sealed class ConfigDataRiftSectionExtInfo : IMessage<ConfigDataRiftSectio
 				}
 				else
 				{
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 				}
 				break;
 			case 32u:
-				PreSection = _1.ReadInt32();
+				PreSection = p1.ReadInt32();
 				break;
 			case 40u:
-				DaysSinceActivity = _1.ReadInt32();
+				DaysSinceActivity = p1.ReadInt32();
 				break;
 			case 48u:
-				ChapterId = _1.ReadInt32();
+				ChapterId = p1.ReadInt32();
 				break;
 			case 56u:
-				ShowType_ = (UnrealSeaLevelInfotShowType)_1.ReadEnum();
+				ShowType_ = (UnrealSeaLevelInfotShowType)p1.ReadEnum();
 				break;
 			}
 		}

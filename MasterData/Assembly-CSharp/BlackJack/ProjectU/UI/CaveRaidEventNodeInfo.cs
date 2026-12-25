@@ -14,13 +14,13 @@ public class CaveRaidEventNodeInfo : CaveRaidNodeInfo
 
 	public override MountainNodeType nodeType => MountainNodeType.MountainNodeType_Event;
 
-	public override void Init(int _1)
+	public override void Init(int p1)
 	{
-		config = ConfigDataLoader.Instance.GetConfigDataMountainEventNodeInfo(_1);
+		config = ConfigDataLoader.Instance.GetConfigDataMountainEventNodeInfo(p1);
 	}
 
-	public override void SetInfo(MountainNodeInfo _1)
+	public override void SetInfo(MountainNodeInfo p1)
 	{
-		info = _1 as MountainEventNodeInfo;
+		info = p1 as MountainEventNodeInfo;
 	}
 }

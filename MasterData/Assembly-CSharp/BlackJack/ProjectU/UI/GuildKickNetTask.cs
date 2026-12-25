@@ -7,9 +7,9 @@ public class GuildKickNetTask : NetWorkTaskBase
 {
 	private string m_targetUserid;
 
-	public GuildKickNetTask(string _1)
+	public GuildKickNetTask(string p1)
 	{
-		m_targetUserid = _1;
+		m_targetUserid = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,9 +40,9 @@ public class GuildKickNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildKickOutAck(int _1, string _1)
+	private void OnGuildKickOutAck(int p1, string p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

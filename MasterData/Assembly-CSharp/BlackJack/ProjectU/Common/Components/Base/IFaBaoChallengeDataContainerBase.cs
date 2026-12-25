@@ -4,19 +4,19 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IFaBaoChallengeDataContainerBase
 {
-	List<FaBaoChallengeDifficultyInfo> _0024sXe();
+	List<FaBaoChallengeDifficultyInfo> _0024hze();
 
-	FaBaoChallengeDifficultyInfo _0024SXe(int _1);
+	FaBaoChallengeDifficultyInfo _0024Hze(int p1);
 
-	void _0024tXe(FaBaoChallengeDifficultyInfo _1);
+	void _0024ize(FaBaoChallengeDifficultyInfo p1);
 
-	void _0024TXe();
+	void _0024Ize();
 
-	int _0024uXe(int _1);
+	int _0024jze(int p1);
 
-	void _0024UXe(int _1, int _1);
+	void _0024Jze(int p1, int p2);
 
-	int _0024vXe(int _1);
+	int _0024kze(int p1);
 
-	void _0024VXe(int _1, int _1);
+	void _0024Kze(int p1, int p2);
 }

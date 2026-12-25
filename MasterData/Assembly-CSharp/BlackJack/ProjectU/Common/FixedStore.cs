@@ -10,153 +10,153 @@ namespace BlackJack.ProjectU.Common;
 public class FixedStore
 {
 	[CompilerGenerated]
-	private Action _0024kFA;
+	private Action _0024cgA;
 
-	private int _0024KFA;
+	private int _0024CgA;
 
-	private List<FixedStoreItem> _0024lFA = new List<FixedStoreItem>();
+	private List<FixedStoreItem> _0024dgA = new List<FixedStoreItem>();
 
 	private event Action _0024a
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action action = _0024kFA;
+			Action action = _0024cgA;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024kFA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024cgA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action action = _0024kFA;
+			Action action = _0024cgA;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024kFA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024cgA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	public FixedStore(int _1)
+	public FixedStore(int p1)
 	{
-		_0024KFA = _1;
+		_0024CgA = p1;
 	}
 
-	public void _0024jib(FixedStoreItem _1)
+	public void _0024pIb(FixedStoreItem p1)
 	{
-		_0024lFA.Add(_1);
+		_0024dgA.Add(p1);
 	}
 
-	public FixedStore(int _1, IEnumerable<FixedStoreItem> _1, out bool _1)
+	public FixedStore(int p1, IEnumerable<FixedStoreItem> p2, out bool p3)
 	{
-		_0024KFA = _1;
-		_1 = false;
-		IEnumerable<ConfigDataFixedStoreItemInfo> allFixedStoreItemConfs = ConfigDataFixedStoreHelper.GetConfigDataFixedStoreItemInfos(_1);
-		if (_1.All((FixedStoreItem fixedStoreItem2) => allFixedStoreItemConfs.Any((ConfigDataFixedStoreItemInfo configDataFixedStoreItemInfo) => configDataFixedStoreItemInfo.ID == fixedStoreItem2._0024mHb())))
+		_0024CgA = p1;
+		p3 = false;
+		IEnumerable<ConfigDataFixedStoreItemInfo> allFixedStoreItemConfs = ConfigDataFixedStoreHelper.GetConfigDataFixedStoreItemInfos(p1);
+		if (p2.All((FixedStoreItem fixedStoreItem2) => allFixedStoreItemConfs.Any((ConfigDataFixedStoreItemInfo configDataFixedStoreItemInfo) => configDataFixedStoreItemInfo.ID == fixedStoreItem2._0024sib())))
 		{
-			_1 = true;
+			p3 = true;
 		}
 		foreach (ConfigDataFixedStoreItemInfo fixedStoreItemConf in allFixedStoreItemConfs)
 		{
-			if (fixedStoreItemConf.StoreID == (StoreId)_1)
+			if (fixedStoreItemConf.StoreID == (StoreId)p1)
 			{
-				FixedStoreItem fixedStoreItem = _1.FirstOrDefault((FixedStoreItem fixedStoreItem2) => fixedStoreItem2._0024mHb() == fixedStoreItemConf.ID);
+				FixedStoreItem fixedStoreItem = p2.FirstOrDefault((FixedStoreItem fixedStoreItem2) => fixedStoreItem2._0024sib() == fixedStoreItemConf.ID);
 				if (fixedStoreItem != null)
 				{
-					_0024lFA.Add(fixedStoreItem);
+					_0024dgA.Add(fixedStoreItem);
 					continue;
 				}
 				fixedStoreItem = new FixedStoreItem(fixedStoreItemConf.ID, 0, DateTime.MinValue);
-				_0024lFA.Add(fixedStoreItem);
-				_1 = true;
+				_0024dgA.Add(fixedStoreItem);
+				p3 = true;
 			}
 		}
 	}
 
-	public int _0024Jib()
+	public int _0024PIb()
 	{
-		return _0024KFA;
+		return _0024CgA;
 	}
 
-	public IEnumerable<FixedStoreItem> _0024kib()
+	public IEnumerable<FixedStoreItem> _0024qIb()
 	{
-		return _0024lFA;
+		return _0024dgA;
 	}
 
-	public bool _0024Kib(FixedStoreItem _1, int _1, out int _1)
+	public bool _0024QIb(FixedStoreItem p1, int p2, out int p3)
 	{
-		if (_1._0024wHb())
+		if (p1._0024cIb())
 		{
-			_1 = 5003;
+			p3 = 5003;
 			return false;
 		}
-		if (!_1._0024WHb(_1))
+		if (!p1._0024CIb(p2))
 		{
-			_1 = 5007;
+			p3 = 5007;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public FixedStoreItem _0024lib(int _1)
+	public FixedStoreItem _0024rIb(int p1)
 	{
-		return _0024lFA.Find((FixedStoreItem fixedStoreItem) => fixedStoreItem._0024mHb() == _1);
+		return _0024dgA.Find((FixedStoreItem fixedStoreItem) => fixedStoreItem._0024sib() == p1);
 	}
 
-	public void _0024Lib(FixedStoreItem _1, int _1)
+	public void _0024RIb(FixedStoreItem p1, int p2)
 	{
-		_1._0024xHb(_1);
-		_0024Nib();
+		p1._0024dIb(p2);
+		_0024TIb();
 	}
 
-	public void _0024mib()
+	public void _0024sIb()
 	{
-		foreach (FixedStoreItem item in _0024lFA)
+		foreach (FixedStoreItem item in _0024dgA)
 		{
-			item._0024vHb();
+			item._0024bIb();
 		}
-		_0024Nib();
+		_0024TIb();
 	}
 
-	public void _0024Mib(DateTime _1)
+	public void _0024SIb(DateTime p1)
 	{
-		foreach (FixedStoreItem item in _0024lFA)
+		foreach (FixedStoreItem item in _0024dgA)
 		{
-			if (item._0024zHb(_1))
+			if (item._0024fIb(p1))
 			{
-				_0024Nib();
+				_0024TIb();
 			}
 		}
 	}
 
-	public void _0024nib(FixedStoreItem _1, DateTime _1)
+	public void _0024tIb(FixedStoreItem p1, DateTime p2)
 	{
-		if (_1._0024zHb(_1))
+		if (p1._0024fIb(p2))
 		{
-			_0024Nib();
+			_0024TIb();
 		}
 	}
 
-	public void _0024Nib()
+	public void _0024TIb()
 	{
-		if (_0024kFA != null)
+		if (_0024cgA != null)
 		{
-			_0024kFA();
+			_0024cgA();
 		}
 	}
 
-	public void _0024oib(Action _1)
+	public void _0024uIb(Action p1)
 	{
-		_0024a += _1;
+		_0024a += p1;
 	}
 }

@@ -32,42 +32,42 @@ public class RewardPreviewPanelUIController : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<RewardPreviewPanelItemUIController>(m_itemDummy);
 		foreach (GameObject child in m_content.GetChildren())
 		{
-			child.SetActiveSafely(_1: false);
+			child.SetActiveSafely(p2: false);
 		}
 		m_rewardItemPool.Setup(m_itemDummy, m_content);
 	}
 
-	public virtual UIProcess GetShowOrCloseUIProcess(bool _1)
+	public virtual UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(List<ItemInfo> _1, List<ItemInfo> _1, GameObject _1)
+	public void UpdatePanel(List<ItemInfo> p1, List<ItemInfo> p2, GameObject p3)
 	{
 		m_rewardItemPool.Deactive();
-		foreach (ItemInfo item in _1)
+		foreach (ItemInfo item in p1)
 		{
-			RewardPreviewPanelItemUIController rewardPreviewPanelItemUIController = m_rewardItemPool.Allocate(out var _2);
-			if (_2)
+			RewardPreviewPanelItemUIController rewardPreviewPanelItemUIController = m_rewardItemPool.Allocate(out var p4);
+			if (p4)
 			{
 				rewardPreviewPanelItemUIController.RegisterDefaultItemClick();
 			}
 			rewardPreviewPanelItemUIController.SetItemInfo(item);
 		}
-		foreach (ItemInfo item2 in _1)
+		foreach (ItemInfo item2 in p2)
 		{
-			RewardPreviewPanelItemUIController rewardPreviewPanelItemUIController2 = m_rewardItemPool.Allocate(out var _3);
-			if (_3)
+			RewardPreviewPanelItemUIController rewardPreviewPanelItemUIController2 = m_rewardItemPool.Allocate(out var p5);
+			if (p5)
 			{
 				rewardPreviewPanelItemUIController2.RegisterDefaultItemClick();
 			}
-			rewardPreviewPanelItemUIController2.SetItemInfo(item2, _1: false);
+			rewardPreviewPanelItemUIController2.SetItemInfo(item2, p2: false);
 		}
-		if (_1 == null)
+		if (p3 == null)
 		{
 			return;
 		}
-		Transform transform = _1.transform;
+		Transform transform = p3.transform;
 		if (transform == null)
 		{
 			return;

@@ -22,31 +22,31 @@ public class CountMinSketch
 
 	private ulong _count;
 
-	public CountMinSketch(double _1, double _1)
+	public CountMinSketch(double p1, double p2)
 	{
-		_width = (uint)Math.Ceiling(Math.E / _1);
-		_depth = (uint)Math.Ceiling(Math.Log(1.0 / _1));
-		_epsilon = _1;
-		_delta = _1;
+		_width = (uint)Math.Ceiling(Math.E / p1);
+		_depth = (uint)Math.Ceiling(Math.Log(1.0 / p2));
+		_epsilon = p1;
+		_delta = p2;
 		Reset();
 	}
 
-	public CountMinSketch Add(ulong _1)
+	public CountMinSketch Add(ulong p1)
 	{
 		for (int i = 0; i < _depth; i++)
 		{
-			_matrix[i][Hash(i, _1)]++;
+			_matrix[i][Hash(i, p1)]++;
 		}
 		_count++;
 		return this;
 	}
 
-	public ulong Count(ulong _1)
+	public ulong Count(ulong p1)
 	{
 		ulong num = ulong.MaxValue;
 		for (int i = 0; i < _depth; i++)
 		{
-			num = Math.Min(num, _matrix[i][Hash(i, _1)]);
+			num = Math.Min(num, _matrix[i][Hash(i, p1)]);
 		}
 		return num;
 	}
@@ -88,8 +88,8 @@ public class CountMinSketch
 		return this;
 	}
 
-	public ulong Hash(int _1, ulong _1)
+	public ulong Hash(int p1, ulong p2)
 	{
-		return (_a[_1] * _1 + _b[_1]) % 2305843009213693951L % _width;
+		return (_a[p1] * p2 + _b[p1]) % 2305843009213693951L % _width;
 	}
 }

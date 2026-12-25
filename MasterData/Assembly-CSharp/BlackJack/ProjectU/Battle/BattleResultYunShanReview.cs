@@ -12,7 +12,7 @@ public class BattleResultYunShanReview : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_eventId = GameStaticVar.gamePlayer._0024IJd(1);
+		m_eventId = GameStaticVar.gamePlayer._0024KKd(1);
 	}
 
 	protected override bool IsLevelCompleted()
@@ -27,7 +27,7 @@ public class BattleResultYunShanReview : BattleResultLocal
 		{
 			return true;
 		}
-		return GameStaticVar.gamePlayer._0024DFD(areaInfo.EntryId, m_eventId);
+		return GameStaticVar.gamePlayer._0024FGD(areaInfo.EntryId, m_eventId);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()

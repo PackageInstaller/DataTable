@@ -22,15 +22,15 @@ public class LTBFPanelBlessUIController : LTBFPanelBaseUIController
 		m_blessItemsPool.Setup(m_bannerProto, m_bannerRoot);
 	}
 
-	public override void UpdatePanel(ConfigDataBackFlowActivity _1, bool _1)
+	public override void UpdatePanel(ConfigDataBackFlowActivity p1, bool p2)
 	{
-		base.UpdatePanel(_1, _1);
-		ConfigDataBackFlowBlessItemInfo[] array = GameStaticVar.gamePlayer._0024Ntd();
+		base.UpdatePanel(p1, p2);
+		ConfigDataBackFlowBlessItemInfo[] array = GameStaticVar.gamePlayer._0024Pud();
 		m_blessItemsPool.Deactive();
 		ConfigDataBackFlowBlessItemInfo[] array2 = array;
-		foreach (ConfigDataBackFlowBlessItemInfo configDataBackFlowBlessItemInfo in array2)
+		foreach (ConfigDataBackFlowBlessItemInfo p3 in array2)
 		{
-			m_blessItemsPool.Allocate().FillInfo(configDataBackFlowBlessItemInfo);
+			m_blessItemsPool.Allocate().FillInfo(p3);
 		}
 	}
 }

@@ -5,37 +5,37 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufTriggerBuffByCategory : ActorBufTriggerBuff
 {
-	private List<BufCategory> _0024Nj;
+	private List<BufCategory> _0024oj;
 
-	protected ActorBufTriggerBuffByCategory(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufTriggerBuffByCategory(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	private int _0024ru()
+	private int _0024Su()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	private List<BufCategory> _0024Ru()
+	private List<BufCategory> _0024tu()
 	{
-		if (_0024Nj == null)
+		if (_0024oj == null)
 		{
-			int num = _0024ru();
-			ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(num);
+			int p = _0024Su();
+			ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(p);
 			if (configDataBufCategorySetInfo != null)
 			{
-				_0024Nj = configDataBufCategorySetInfo.Categories;
+				_0024oj = configDataBufCategorySetInfo.Categories;
 			}
 			else
 			{
-				_0024Nj = EnumerableEmptyRefs.EmptyBufCategoryList;
+				_0024oj = EnumerableEmptyRefs.EmptyBufCategoryList;
 			}
 		}
-		return _0024Nj;
+		return _0024oj;
 	}
 
-	protected override bool _0024QMC()
+	protected override bool _0024pNC()
 	{
 		if (m_confInfo.FuncParams.Count > 5)
 		{
@@ -44,7 +44,7 @@ public abstract class ActorBufTriggerBuffByCategory : ActorBufTriggerBuff
 		return false;
 	}
 
-	protected override bool _0024rMC()
+	protected override bool _0024PNC()
 	{
 		if (m_confInfo.FuncParams.Count > 6)
 		{
@@ -53,13 +53,13 @@ public abstract class ActorBufTriggerBuffByCategory : ActorBufTriggerBuff
 		return true;
 	}
 
-	protected override bool _0024RMC(ActorBufBase _1)
+	protected override bool _0024qNC(ActorBufBase p1)
 	{
-		List<BufCategory> list = _0024Ru();
+		List<BufCategory> list = _0024tu();
 		if (list.Count == 0)
 		{
 			return false;
 		}
-		return _1._0024dl(list);
+		return p1._0024dl(list);
 	}
 }

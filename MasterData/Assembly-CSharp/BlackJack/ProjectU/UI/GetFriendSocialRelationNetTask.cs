@@ -8,9 +8,9 @@ public sealed class GetFriendSocialRelationNetTask : NetWorkTaskBase
 {
 	private FriendSocialRelationFlag m_friendSocialRelationFlag;
 
-	public GetFriendSocialRelationNetTask(FriendSocialRelationFlag _1 = FriendSocialRelationFlag.All)
+	public GetFriendSocialRelationNetTask(FriendSocialRelationFlag p1 = FriendSocialRelationFlag.All)
 	{
-		m_friendSocialRelationFlag = _1;
+		m_friendSocialRelationFlag = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -37,9 +37,9 @@ public sealed class GetFriendSocialRelationNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendGetSocialRelationReq(m_friendSocialRelationFlag);
 	}
 
-	private void OnFriendGetSocialRelationAck(int _1)
+	private void OnFriendGetSocialRelationAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

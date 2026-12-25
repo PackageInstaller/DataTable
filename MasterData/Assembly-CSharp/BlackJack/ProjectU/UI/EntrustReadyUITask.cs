@@ -43,11 +43,11 @@ public class EntrustReadyUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static EntrustReadyUITask StartTask(EntrustInfo _1)
+	public static EntrustReadyUITask StartTask(EntrustInfo p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(EntrustReadyUITask).Name);
-		uIIntentCustom.SetParam("info", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is EntrustReadyUITask result))
+		uIIntentCustom.SetParam("info", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is EntrustReadyUITask result))
 		{
 			Debug.LogError("start EntrustReadyUITask error! ");
 			return null;
@@ -55,27 +55,27 @@ public class EntrustReadyUITask : UITask
 		return result;
 	}
 
-	public EntrustReadyUITask(string _1)
-		: base(_1)
+	public EntrustReadyUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_info = _1.GetClassParam<EntrustInfo>("info");
+		m_info = p1.GetClassParam<EntrustInfo>("info");
 	}
 
 	protected override void InitAllUIControllers()
@@ -123,9 +123,9 @@ public class EntrustReadyUITask : UITask
 	{
 		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, m_info.battleSceneId))
 		{
-			if (!((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer)._0024XXD(m_info.groupItemInfo.secretsType, m_info.groupItemInfo.id, out var ))
+			if (!((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer)._0024ZYD(m_info.groupItemInfo.secretsType, m_info.groupItemInfo.id, out var p))
 			{
-				CommonUtility.ShowErroCodesStringInfoAndSpecial();
+				CommonUtility.ShowErroCodesStringInfoAndSpecial(p);
 			}
 			else
 			{
@@ -134,9 +134,9 @@ public class EntrustReadyUITask : UITask
 		}
 	}
 
-	private void OnStartNetTaskEnd(Task _1)
+	private void OnStartNetTaskEnd(Task p1)
 	{
-		if (_1 is StartSecretsDailyCopyNetTask startSecretsDailyCopyNetTask)
+		if (p1 is StartSecretsDailyCopyNetTask startSecretsDailyCopyNetTask)
 		{
 			if (startSecretsDailyCopyNetTask.Result != 0)
 			{

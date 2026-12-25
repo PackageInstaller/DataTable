@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class WuDaoCupDifficultySelectionUITask(string _1) : UITask("WuDaoCupDifficultySelectionUITask")
+public class WuDaoCupDifficultySelectionUITask(string p1) : UITask("WuDaoCupDifficultySelectionUITask")
 {
 	private const string ParamKey_EntryId = "EntryId";
 
@@ -50,24 +50,24 @@ public class WuDaoCupDifficultySelectionUITask(string _1) : UITask("WuDaoCupDiff
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static WuDaoCupDifficultySelectionUITask StartUITask(int _1, Action _1)
+	public static WuDaoCupDifficultySelectionUITask StartUITask(int p1, Action p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("WuDaoCupDifficultySelectionUITask");
-		uIIntentCustom.SetParam("EntryId", _1);
-		uIIntentCustom.SetParam("OnConfirm", _1);
+		uIIntentCustom.SetParam("EntryId", p1);
+		uIIntentCustom.SetParam("OnConfirm", p2);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as WuDaoCupDifficultySelectionUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -129,30 +129,30 @@ public class WuDaoCupDifficultySelectionUITask(string _1) : UITask("WuDaoCupDiff
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>("EntryId");
 			m_onConfirm = uIIntentCustom.GetClassParam<Action>("OnConfirm");
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		PlayCloseProcess();
 	}
 
-	private void OnDifficultyClick(int _1)
+	private void OnDifficultyClick(int p1)
 	{
-		if (m_selectDifficulty != _1)
+		if (m_selectDifficulty != p1)
 		{
-			m_selectDifficulty = _1;
+			m_selectDifficulty = p1;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		if (m_selectDifficulty <= 0 || m_selectDifficulty == m_currentDifficulty)
 		{
@@ -162,18 +162,18 @@ public class WuDaoCupDifficultySelectionUITask(string _1) : UITask("WuDaoCupDiff
 		{
 			MessageBox.Show(StringTableId.StringTableId_WuDaoCupTip0, () =>
 			{
-				SendSelectDifficultyReq(_1: true);
+				SendSelectDifficultyReq(p1: true);
 			}, null);
 		}
 		else
 		{
-			SendSelectDifficultyReq(_1: false);
+			SendSelectDifficultyReq(p1: false);
 		}
 	}
 
-	private void SendSelectDifficultyReq(bool _1)
+	private void SendSelectDifficultyReq(bool p1)
 	{
-		new WuDaoCupSelectDifficultyNetTask(m_entryId, m_selectDifficulty, _1).Send((WuDaoCupSelectDifficultyNetTask wuDaoCupSelectDifficultyNetTask) =>
+		new WuDaoCupSelectDifficultyNetTask(m_entryId, m_selectDifficulty, p1).Send((WuDaoCupSelectDifficultyNetTask wuDaoCupSelectDifficultyNetTask) =>
 		{
 			if (wuDaoCupSelectDifficultyNetTask.Result != 0)
 			{
@@ -194,7 +194,7 @@ public class WuDaoCupDifficultySelectionUITask(string _1) : UITask("WuDaoCupDiff
 	{
 		if (!(m_mainCtrl == null) && (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume))
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: true);
+			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: true);
 			if (uIProcess != null)
 			{
 				PlayUIProcess(uIProcess);
@@ -209,15 +209,15 @@ public class WuDaoCupDifficultySelectionUITask(string _1) : UITask("WuDaoCupDiff
 			Pause();
 			return;
 		}
-		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: false);
+		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: false);
 		if (uIProcess == null)
 		{
 			Pause();
 			return;
 		}
-		PlayUIProcess(uIProcess, _1: true, (UIProcess uIProcess2, bool flag) =>
+		PlayUIProcess(uIProcess, p2: true, (UIProcess p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				Pause();
 			}

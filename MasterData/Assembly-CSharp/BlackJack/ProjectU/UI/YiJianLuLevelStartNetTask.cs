@@ -11,9 +11,9 @@ public class YiJianLuLevelStartNetTask : NetWorkTaskBase
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public YiJianLuLevelStartNetTask(int _1)
+	public YiJianLuLevelStartNetTask(int p1)
 	{
-		LevelId = _1;
+		LevelId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -31,10 +31,10 @@ public class YiJianLuLevelStartNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnAck(int _1, List<BagItem> _1)
+	protected void OnAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p2;
 		OnTransactionComplete();
 	}
 

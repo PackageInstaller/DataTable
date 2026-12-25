@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ActivityCampMemoryUITask(string _1) : UITask(typeof(ActivityCampMemoryUITask).Name)
+public sealed class ActivityCampMemoryUITask(string p1) : UITask(typeof(ActivityCampMemoryUITask).Name)
 {
 	private ActivityCampMemoryUIController m_mainCtrl;
 
@@ -35,10 +35,10 @@ public sealed class ActivityCampMemoryUITask(string _1) : UITask(typeof(Activity
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ActivityCampMemoryUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static ActivityCampMemoryUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ActivityCampMemoryUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is ActivityCampMemoryUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(ActivityCampMemoryUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is ActivityCampMemoryUITask result))
 		{
 			Debug.LogError("start ActivityCampMemoryUITask error! ");
 			return null;
@@ -46,10 +46,10 @@ public sealed class ActivityCampMemoryUITask(string _1) : UITask(typeof(Activity
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -62,16 +62,16 @@ public sealed class ActivityCampMemoryUITask(string _1) : UITask(typeof(Activity
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -116,9 +116,9 @@ public sealed class ActivityCampMemoryUITask(string _1) : UITask(typeof(Activity
 		}
 	}
 
-	private void OnCloseCb(UIControllerBase _1)
+	private void OnCloseCb(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
@@ -128,7 +128,7 @@ public sealed class ActivityCampMemoryUITask(string _1) : UITask(typeof(Activity
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.ShowView();
 	}

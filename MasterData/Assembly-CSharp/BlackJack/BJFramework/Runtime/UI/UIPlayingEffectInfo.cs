@@ -12,15 +12,15 @@ public class UIPlayingEffectInfo
 
 	public bool AllowToRefreshSameState { get; set; }
 
-	public UIPlayingEffectInfo(CommonUIStateController _1, string _1, bool _1 = false, bool _1 = false)
+	public UIPlayingEffectInfo(CommonUIStateController p1, string p2, bool p3 = false, bool p4 = false)
 	{
-		if (_1 == null || string.IsNullOrEmpty(_1))
+		if (p1 == null || string.IsNullOrEmpty(p2))
 		{
 			throw new ApplicationException("UIPlayingEffectInfo.ctor faild!");
 		}
-		UIStateCtrl = _1;
-		UIStateName = _1;
-		IsImmediateComplete = _1;
-		AllowToRefreshSameState = _1;
+		UIStateCtrl = p1;
+		UIStateName = p2;
+		IsImmediateComplete = p3;
+		AllowToRefreshSameState = p4;
 	}
 }

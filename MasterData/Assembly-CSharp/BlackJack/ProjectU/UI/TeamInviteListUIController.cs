@@ -53,30 +53,30 @@ public class TeamInviteListUIController : UIControllerBase
 		m_toggleGroup.actionOnSelectionChanged = OnSelectionChanged;
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		TeamInviteListItemUIController teamInviteListItemUIController = GameObjectUtility.AddControllerToGameObject<TeamInviteListItemUIController>(_1.obj);
+		TeamInviteListItemUIController teamInviteListItemUIController = GameObjectUtility.AddControllerToGameObject<TeamInviteListItemUIController>(p1.obj);
 		teamInviteListItemUIController.actionOnInviteBtnClicked = OnInviteBtnClicked;
-		_1.AddComponent(teamInviteListItemUIController);
+		p1.AddComponent(teamInviteListItemUIController);
 	}
 
 	public void UpdateView()
 	{
-		m_toggleGroup.Select(0, _1: true);
+		m_toggleGroup.Select(0, p2: true);
 		m_friendTabCtrl.UpdateView();
 		m_guildTabCtrl.UpdateView();
 	}
 
-	public void UpdateView(List<TeamFriendContext> _1, List<string> _1)
+	public void UpdateView(List<TeamFriendContext> p1, List<string> p2)
 	{
 		m_pool.ReleaseAll();
-		foreach (TeamFriendContext item in _1)
+		foreach (TeamFriendContext item in p1)
 		{
 			TeamInviteListItemUIController teamInviteListItemUIController = m_pool.FetchComponent<TeamInviteListItemUIController>();
 			teamInviteListItemUIController.UpdateView(item);
-			teamInviteListItemUIController.SetIncitedState(_1.Contains(teamInviteListItemUIController.context.playerId));
+			teamInviteListItemUIController.SetIncitedState(p2.Contains(teamInviteListItemUIController.context.playerId));
 		}
-		m_invitaGroup.SetToUIStateExtra((_1.Count > 0) ? "Normal" : "None");
+		m_invitaGroup.SetToUIStateExtra((p1.Count > 0) ? "Normal" : "None");
 	}
 
 	public void PlayShowAnim()
@@ -84,17 +84,17 @@ public class TeamInviteListUIController : UIControllerBase
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	private void OnSelectionChanged(int _1)
+	private void OnSelectionChanged(int p1)
 	{
 		if (actionOnTabItemChanged != null)
 		{
-			actionOnTabItemChanged((ETeamInviteType)_1);
+			actionOnTabItemChanged((ETeamInviteType)p1);
 		}
 	}
 
 	private void OnCloseBtnClicked()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			if (actionOnCloseEnd != null)
 			{
@@ -103,11 +103,11 @@ public class TeamInviteListUIController : UIControllerBase
 		});
 	}
 
-	private void OnInviteBtnClicked(TeamInviteListItemUIController _1)
+	private void OnInviteBtnClicked(TeamInviteListItemUIController p1)
 	{
 		if (actionOnInviteBtnClicked != null)
 		{
-			actionOnInviteBtnClicked(_1);
+			actionOnInviteBtnClicked(p1);
 		}
 	}
 }

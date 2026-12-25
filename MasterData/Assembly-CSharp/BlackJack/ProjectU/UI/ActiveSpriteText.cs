@@ -88,88 +88,88 @@ public class ActiveSpriteText : SpriteText
 		m_isPlaying = true;
 	}
 
-	public void SetText(string _1, bool _1 = false)
+	public void SetText(string p1, bool p2 = false)
 	{
-		text = _1;
-		if (_1)
+		text = p1;
+		if (p2)
 		{
 			Finish();
 		}
 	}
 
-	public void PlayTime(string _1, float _1)
+	public void PlayTime(string p1, float p2)
 	{
 		ResetInternal();
-		text = _1;
+		text = p1;
 		m_playMode = EPlayMode.Time;
-		m_totalTime = _1;
+		m_totalTime = p2;
 		if (m_totalTime > 0f)
 		{
 			m_playCurve = m_linearCurve;
 			m_playCurve.keys[1].time = m_totalTime;
-			PlayInternal(_1);
+			PlayInternal(p1);
 		}
 	}
 
-	public void PlayTimeDefault(string _1)
+	public void PlayTimeDefault(string p1)
 	{
-		PlayTime(_1, m_defaultPlayTime);
+		PlayTime(p1, m_defaultPlayTime);
 	}
 
-	public void PlaySpeed(string _1, float _1)
+	public void PlaySpeed(string p1, float p2)
 	{
 		ResetInternal();
-		text = _1;
+		text = p1;
 		m_playMode = EPlayMode.Speed;
-		m_speed = _1;
+		m_speed = p2;
 		if (m_speed > 0f)
 		{
-			PlayInternal(_1);
+			PlayInternal(p1);
 		}
 	}
 
-	public void PlaySpeedDefault(string _1)
+	public void PlaySpeedDefault(string p1)
 	{
-		PlaySpeed(_1, m_defaultSpeed);
+		PlaySpeed(p1, m_defaultSpeed);
 	}
 
-	public void PlayCurve(string _1, AnimationCurve _1)
+	public void PlayCurve(string p1, AnimationCurve p2)
 	{
 		ResetInternal();
-		text = _1;
+		text = p1;
 		m_playMode = EPlayMode.Curve;
-		SetCurveMaxTime(_1, ref m_totalTime);
+		SetCurveMaxTime(p2, ref m_totalTime);
 		if (m_totalTime > 0f)
 		{
-			m_playCurve = _1;
-			PlayInternal(_1);
+			m_playCurve = p2;
+			PlayInternal(p1);
 		}
 	}
 
 	public void Finish()
 	{
-		FinishInternal(_1: true);
+		FinishInternal(p1: true);
 	}
 
-	private void PlayInternal(string _1)
+	private void PlayInternal(string p1)
 	{
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
 			m_watingFirstPopulate = true;
 			m_isPlaying = true;
 			if (m_useAnim)
 			{
-				ExactCurveStateCount(_1.Length);
+				ExactCurveStateCount(p1.Length);
 				ResetAllCurveState();
 			}
 			UpdateGeometry();
 		}
 	}
 
-	private void FinishInternal(bool _1)
+	private void FinishInternal(bool p1)
 	{
 		m_curShowLength = -1;
-		if (_1)
+		if (p1)
 		{
 			UpdateGeometry();
 		}
@@ -188,39 +188,39 @@ public class ActiveSpriteText : SpriteText
 		m_isPlaying = false;
 	}
 
-	private void SetCurveMaxTime(AnimationCurve _1, ref float _1)
+	private void SetCurveMaxTime(AnimationCurve p1, ref float p2)
 	{
-		for (int i = 0; i < _1.length; i++)
+		for (int i = 0; i < p1.length; i++)
 		{
-			float time = _1.keys[i].time;
-			if (time > _1)
+			float time = p1.keys[i].time;
+			if (time > p2)
 			{
-				_1 = time;
+				p2 = time;
 			}
 		}
 	}
 
-	private void ExactCurveStateCount(int _1)
+	private void ExactCurveStateCount(int p1)
 	{
-		if (_1 > m_curveTimeList.Capacity)
+		if (p1 > m_curveTimeList.Capacity)
 		{
-			m_curveTimeList.Capacity = _1;
-			m_curveStartList.Capacity = _1;
+			m_curveTimeList.Capacity = p1;
+			m_curveStartList.Capacity = p1;
 		}
-		for (int i = m_curveTimeList.Count; i < _1; i++)
+		for (int i = m_curveTimeList.Count; i < p1; i++)
 		{
 			m_curveTimeList.Add(0f);
 			m_curveStartList.Add(item: false);
 		}
 	}
 
-	private void UpdateCurveState(float _1)
+	private void UpdateCurveState(float p1)
 	{
 		for (int i = 0; i < m_curveTimeList.Count; i++)
 		{
 			if (m_curveStartList.get_Item(i))
 			{
-				m_curveTimeList.get_Item(i) += _1;
+				m_curveTimeList.get_Item(i) += p1;
 				if (m_curveTimeList.get_Item(i) > m_curveMaxTime)
 				{
 					m_curveStartList.set_Item(i, false);
@@ -229,9 +229,9 @@ public class ActiveSpriteText : SpriteText
 		}
 	}
 
-	private void SetCurveStateStart(int _1, int _1)
+	private void SetCurveStateStart(int p1, int p2)
 	{
-		for (int i = _1; i <= _1; i++)
+		for (int i = p1; i <= p2; i++)
 		{
 			m_curveStartList.set_Item(i, true);
 		}
@@ -264,14 +264,14 @@ public class ActiveSpriteText : SpriteText
 		UpdateCurveMaxTime();
 	}
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
 		if (m_font == null || m_font.matertial == null)
 		{
 			return;
 		}
 		UpdatePreferedSize();
-		_1.Clear();
+		p1.Clear();
 		int num = 0;
 		Vector3 offset = GetOffset();
 		for (int i = 0; i < m_vList.Count; i++)
@@ -307,7 +307,7 @@ public class ActiveSpriteText : SpriteText
 						m_tempVerts[k].position = new Vector3(vector4.x * vector2.x, vector4.y * vector2.y, vector4.z) + vector3;
 					}
 				}
-				_1.AddUIVertexQuad(m_tempVerts);
+				p1.AddUIVertexQuad(m_tempVerts);
 			}
 			if (m_curShowLength >= 0 && Math.Abs(m_tempVerts[0].position.x - m_tempVerts[1].position.x) > float.Epsilon)
 			{
@@ -367,7 +367,7 @@ public class ActiveSpriteText : SpriteText
 		}
 		if (m_curShowLength == m_textShowLength && (!m_useAnim || IsCurveStateAllEnd()))
 		{
-			FinishInternal(_1: false);
+			FinishInternal(p1: false);
 		}
 	}
 }

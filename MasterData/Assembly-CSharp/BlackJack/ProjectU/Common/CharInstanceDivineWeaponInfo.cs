@@ -9,14 +9,14 @@ public class CharInstanceDivineWeaponInfo : IEquatable<CharInstanceDivineWeaponI
 {
 	public List<CharacterDivineWeaponEnhanceUnitInfo> UnitInfos = new List<CharacterDivineWeaponEnhanceUnitInfo>();
 
-	public bool Equals(CharInstanceDivineWeaponInfo _1)
+	public bool Equals(CharInstanceDivineWeaponInfo p1)
 	{
-		if (UnitInfos.Count != _1.UnitInfos.Count)
+		if (UnitInfos.Count != p1.UnitInfos.Count)
 		{
 			return false;
 		}
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		foreach (CharacterDivineWeaponEnhanceUnitInfo unitInfo in _1.UnitInfos)
+		foreach (CharacterDivineWeaponEnhanceUnitInfo unitInfo in p1.UnitInfos)
 		{
 			dictionary.set_Item(unitInfo.UnitId, unitInfo.Level);
 		}
@@ -40,17 +40,17 @@ public class CharInstanceDivineWeaponInfo : IEquatable<CharInstanceDivineWeaponI
 		return base.GetHashCode();
 	}
 
-	public CharInstanceDivineWeaponInfo _0024XFb()
+	public CharInstanceDivineWeaponInfo _0024DGb()
 	{
 		CharInstanceDivineWeaponInfo copy = new CharInstanceDivineWeaponInfo();
-		UnitInfos.ForEach((CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo) =>
+		UnitInfos.ForEach((CharacterDivineWeaponEnhanceUnitInfo p1) =>
 		{
-			copy.UnitInfos.Add(characterDivineWeaponEnhanceUnitInfo.Copy());
+			copy.UnitInfos.Add(p1.Copy());
 		});
 		return copy;
 	}
 
-	public int _0024yFb()
+	public int _0024eGb()
 	{
 		foreach (CharacterDivineWeaponEnhanceUnitInfo unitInfo in UnitInfos)
 		{

@@ -11,18 +11,18 @@ public sealed class NetPacketReader : NetDataReader
 
 	private readonly NetEvent _evt;
 
-	internal NetPacketReader(NetManager _1, NetEvent _1)
+	internal NetPacketReader(NetManager p1, NetEvent p2)
 	{
-		_manager = _1;
-		_evt = _1;
+		_manager = p1;
+		_evt = p2;
 	}
 
-	internal void SetSource(NetPacket _1, int _1)
+	internal void SetSource(NetPacket p1, int p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_packet = _1;
-			SetSource(_1.RawData, _1, _1.Size);
+			_packet = p1;
+			SetSource(p1.RawData, p2, p1.Size);
 		}
 	}
 

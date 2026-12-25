@@ -8,28 +8,28 @@ public abstract class DecoratorCount : DecoratorNode
 	{
 		protected int m_n;
 
-		public override void _0024TYc(BehaviorTask _1)
+		public override void _0024OZc(BehaviorTask p1)
 		{
-			base._0024TYc(_1);
-			((DecoratorCountTask)_1).m_n = m_n;
+			base._0024OZc(p1);
+			((DecoratorCountTask)p1).m_n = m_n;
 		}
 
-		public override void _0024uYc(ISerializableNode _1)
+		public override void _0024pZc(ISerializableNode p1)
 		{
-			base._0024uYc(_1);
-			CSerializationID cSerializationID = new CSerializationID("count");
-			_1._0024gYc(cSerializationID, m_n);
+			base._0024pZc(p1);
+			CSerializationID p2 = new CSerializationID("count");
+			p1._0024bZc(p2, m_n);
 		}
 
-		public override void _0024UYc(ISerializableNode _1)
+		public override void _0024PZc(ISerializableNode p1)
 		{
-			base._0024UYc(_1);
+			base._0024PZc(p1);
 		}
 
-		protected override bool _0024YYc(Agent _1)
+		protected override bool _0024TZc(Agent p1)
 		{
-			base._0024YYc(_1);
-			int num = _0024pe(_1);
+			base._0024TZc(p1);
+			int num = _0024pe(p1);
 			if (num == 0)
 			{
 				return false;
@@ -38,20 +38,20 @@ public abstract class DecoratorCount : DecoratorNode
 			return true;
 		}
 
-		public int _0024pe(Agent _1)
+		public int _0024pe(Agent p1)
 		{
-			return ((DecoratorCount)_0024rD())?._0024ezc(_1) ?? 0;
+			return ((DecoratorCount)_0024rD())?._0024zZc(p1) ?? 0;
 		}
 	}
 
 	protected IInstanceMember m_count;
 
-	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
+	protected override void _0024gZc(int p1, string p2, List<property_t> p3)
 	{
-		base._0024lYc(_1, _1, _1);
-		for (int i = 0; i < _1.Count; i++)
+		base._0024gZc(p1, p2, p3);
+		for (int i = 0; i < p3.Count; i++)
 		{
-			property_t property_t2 = _1.get_Item(i);
+			property_t property_t2 = p3.get_Item(i);
 			if (property_t2.name == "Count")
 			{
 				m_count = AgentMeta._0024vB(property_t2.value);
@@ -59,11 +59,11 @@ public abstract class DecoratorCount : DecoratorNode
 		}
 	}
 
-	protected virtual int _0024ezc(Agent _1)
+	protected virtual int _0024zZc(Agent p1)
 	{
 		if (m_count != null)
 		{
-			return ((CInstanceMember<int>)m_count)._0024Tyc(_1);
+			return ((CInstanceMember<int>)m_count)._0024Ozc(p1);
 		}
 		return 0;
 	}

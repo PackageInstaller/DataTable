@@ -53,30 +53,30 @@ public class CrosswordAchievementUIController : BattleResultProcessSequenceUICon
 		m_pool.Init(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/TianZiPrefab_ABS/XunZiAchItemUIPrefab.prefab"), OnItemInit);
 		m_returnBtn.onClick.AddListener(OnReturnBtnClicked);
 		m_returnBtnClickable = false;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		CrosswordAchievementItemUIController crosswordAchievementItemUIController = GameObjectUtility.AddControllerToGameObject<CrosswordAchievementItemUIController>(_1.obj);
-		_1.AddComponent(crosswordAchievementItemUIController);
+		CrosswordAchievementItemUIController p2 = GameObjectUtility.AddControllerToGameObject<CrosswordAchievementItemUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
-	public void UpdateView(ConfigDataBattleSceneInfo _1, List<int> _1 = null, bool _1 = true, bool _1 = false, BattleType _1 = BattleType.BattleType_None, BattleResultDataCollection _1 = null)
+	public void UpdateView(ConfigDataBattleSceneInfo p1, List<int> p2 = null, bool p3 = true, bool p4 = false, BattleType p5 = BattleType.BattleType_None, BattleResultDataCollection p6 = null)
 	{
-		m_battleSceneId = _1.ID;
+		m_battleSceneId = p1.ID;
 		m_needPlay = true;
 		m_pool.ReleaseAll();
 		m_uncompList.Clear();
 		m_compeletedList.Clear();
 		m_compeletingList.Clear();
 		m_itemCtrlList.Clear();
-		foreach (ConfigDataBattleAchievementInfo battleAchievementInfo in _1.BattleAchievementInfos)
+		foreach (ConfigDataBattleAchievementInfo battleAchievementInfo in p1.BattleAchievementInfos)
 		{
 			if (!battleAchievementInfo.IsHide)
 			{
 				List<ConfigDataBattleAchievementInfo> list;
-				if (_1 != null && _1.Contains(battleAchievementInfo.ID))
+				if (p2 != null && p2.Contains(battleAchievementInfo.ID))
 				{
 					list = m_compeletingList;
 				}
@@ -87,9 +87,9 @@ public class CrosswordAchievementUIController : BattleResultProcessSequenceUICon
 				list.Add(battleAchievementInfo);
 			}
 		}
-		ShowItemList(m_compeletingList, AchievementItemUIController.EState.Completing, _1);
-		ShowItemList(m_uncompList, AchievementItemUIController.EState.Normal, _1);
-		ShowItemList(m_compeletedList, AchievementItemUIController.EState.Complete, _1);
+		ShowItemList(m_compeletingList, AchievementItemUIController.EState.Completing, p3);
+		ShowItemList(m_uncompList, AchievementItemUIController.EState.Normal, p3);
+		ShowItemList(m_compeletedList, AchievementItemUIController.EState.Complete, p3);
 		m_returnBtnClickable = false;
 	}
 
@@ -109,45 +109,45 @@ public class CrosswordAchievementUIController : BattleResultProcessSequenceUICon
 		{
 			if (itemCtrl.canStart)
 			{
-				itemCtrl.SetState(AchievementItemUIController.EState.Completing, _1: true);
+				itemCtrl.SetState(AchievementItemUIController.EState.Completing, p2: true);
 				itemCtrl.canStart = false;
 			}
 		}
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			End();
 		});
 	}
 
 	protected override void OnStartProcess()
 	{
-		gameObject.SetActiveSafely(_1: true);
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		gameObject.SetActiveSafely(p2: true);
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 			StartSequence();
 		});
 	}
 
-	protected override void OnSequenceEnd(IBattleResultProcess _1)
+	protected override void OnSequenceEnd(IBattleResultProcess p1)
 	{
 		m_returnBtnClickable = true;
 	}
 
-	private void ShowItemList(List<ConfigDataBattleAchievementInfo> _1, AchievementItemUIController.EState _1, bool _1)
+	private void ShowItemList(List<ConfigDataBattleAchievementInfo> p1, AchievementItemUIController.EState p2, bool p3)
 	{
-		foreach (ConfigDataBattleAchievementInfo item in _1)
+		foreach (ConfigDataBattleAchievementInfo item in p1)
 		{
 			CrosswordAchievementItemUIController crosswordAchievementItemUIController = m_pool.FetchComponent<CrosswordAchievementItemUIController>();
-			crosswordAchievementItemUIController.UpdateView(item, _1);
-			if (_1 == AchievementItemUIController.EState.Completing)
+			crosswordAchievementItemUIController.UpdateView(item, p3);
+			if (p2 == AchievementItemUIController.EState.Completing)
 			{
 				crosswordAchievementItemUIController.SetState(AchievementItemUIController.EState.Normal);
 				crosswordAchievementItemUIController.canStart = true;
 			}
 			else
 			{
-				crosswordAchievementItemUIController.SetState(_1);
+				crosswordAchievementItemUIController.SetState(p2);
 				crosswordAchievementItemUIController.canStart = false;
 			}
 			m_itemCtrlList.Add(crosswordAchievementItemUIController);

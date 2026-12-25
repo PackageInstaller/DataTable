@@ -45,37 +45,37 @@ public class InnerUpgradeUnitInfoInfoUIController : MonoBehaviour, IInnerUpgrade
 		m_materialCtrl.EventOnNeedMaterialClick += OnNeedMaterialClickCb;
 	}
 
-	public void UpdateView(int _1, ConfigDataInnerPowerUnitInfo _1, bool _1 = true, int _1 = 0)
+	public void UpdateView(int p1, ConfigDataInnerPowerUnitInfo p2, bool p3 = true, int p4 = 0)
 	{
-		m_charId = _1;
-		m_innerInfo = _1;
+		m_charId = p1;
+		m_innerInfo = p2;
 		m_oneKeyCompViewCtrl.Hide();
-		if (_1)
+		if (p3)
 		{
 			m_stateCtrl.SetToUIStateExtra("Show");
 		}
-		m_innerCtrl2.gameObject.SetActiveSafely(_1: false);
-		m_innerCtrl1.UpdateView(_1, _1);
-		m_materialCtrl.UpdateView(_1, _1, m_oneKeyCompViewCtrl);
-		m_resultCtrl.UpdateView(_1, _1);
+		m_innerCtrl2.gameObject.SetActiveSafely(p2: false);
+		m_innerCtrl1.UpdateView(p1, p2);
+		m_materialCtrl.UpdateView(p1, p2, m_oneKeyCompViewCtrl);
+		m_resultCtrl.UpdateView(p1, p2);
 	}
 
-	public void UpdateView(int _1, InnerPowerSkillInfo _1)
+	public void UpdateView(int p1, InnerPowerSkillInfo p2)
 	{
 		m_oneKeyCompViewCtrl.Hide();
 		m_stateCtrl.SetToUIStateExtra("Show");
-		m_innerCtrl2.gameObject.SetActiveSafely(_1: false);
-		List<InnerDSkillInfo> innerDSkillInfos = CharacterInnerUIUtil.GetInnerDSkillInfos(_1, _1);
+		m_innerCtrl2.gameObject.SetActiveSafely(p2: false);
+		List<InnerDSkillInfo> innerDSkillInfos = CharacterInnerUIUtil.GetInnerDSkillInfos(p1, p2);
 		if (innerDSkillInfos.Count > 0)
 		{
-			m_innerCtrl1.UpdateView(_1, innerDSkillInfos.get_Item(0).InnerInfo);
+			m_innerCtrl1.UpdateView(p1, innerDSkillInfos.get_Item(0).InnerInfo);
 		}
 		if (innerDSkillInfos.Count > 1)
 		{
-			m_innerCtrl2.UpdateView(_1, innerDSkillInfos.get_Item(1).InnerInfo);
+			m_innerCtrl2.UpdateView(p1, innerDSkillInfos.get_Item(1).InnerInfo);
 		}
-		m_materialCtrl.UpdateView(_1, _1);
-		m_resultCtrl.UpdateView(_1, _1);
+		m_materialCtrl.UpdateView(p1, p2);
+		m_resultCtrl.UpdateView(p1, p2);
 	}
 
 	public void Close()
@@ -86,27 +86,27 @@ public class InnerUpgradeUnitInfoInfoUIController : MonoBehaviour, IInnerUpgrade
 		}
 	}
 
-	private void OnNeedMaterialClickCb(CharacterInnerMatUIController _1)
+	private void OnNeedMaterialClickCb(CharacterInnerMatUIController p1)
 	{
 		if (EventOnNeedMaterialClick != null)
 		{
-			EventOnNeedMaterialClick(_1.ItemInfo);
+			EventOnNeedMaterialClick(p1.ItemInfo);
 		}
 	}
 
-	private void OnConfirmBtnClickCb(ConfigDataInnerPowerUnitInfo _1)
+	private void OnConfirmBtnClickCb(ConfigDataInnerPowerUnitInfo p1)
 	{
 		if (EventOnConfirmBtnClick != null)
 		{
-			EventOnConfirmBtnClick(_1);
+			EventOnConfirmBtnClick(p1);
 		}
 	}
 
-	private void OnOnekeyCompButtonClick(OneKeyCompletionView _1, int _1)
+	private void OnOnekeyCompButtonClick(OneKeyCompletionView p1, int p2)
 	{
-		if (_1 == 0)
+		if (p2 == 0)
 		{
-			UpdateView(m_charId, m_innerInfo, false);
+			UpdateView(m_charId, m_innerInfo, p3: false);
 		}
 	}
 }

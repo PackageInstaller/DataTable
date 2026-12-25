@@ -51,15 +51,15 @@ public class DualColorGrading : MonoBehaviour
 		return mesh;
 	}
 
-	private void OnRenderImage(RenderTexture _1, RenderTexture _1)
+	private void OnRenderImage(RenderTexture p1, RenderTexture p2)
 	{
 		Graphics.SetRenderTarget(tempRenderTexture);
-		Graphics.Blit(_1, tempRenderTexture);
-		Graphics.SetRenderTarget(_1);
+		Graphics.Blit(p1, tempRenderTexture);
+		Graphics.SetRenderTarget(p2);
 		leftColorGradingMaterial.SetTexture("_MainTex", tempRenderTexture);
 		Graphics.DrawTexture(new Rect(0f, 0f, Screen.width / 2, Screen.height), tempRenderTexture, leftColorGradingMaterial);
 		rightColorGradingMaterial.SetTexture("_MainTex", tempRenderTexture);
 		Graphics.DrawTexture(new Rect(Screen.width / 2, 0f, Screen.width / 2, Screen.height), tempRenderTexture, rightColorGradingMaterial);
-		Graphics.Blit(tempRenderTexture, _1);
+		Graphics.Blit(tempRenderTexture, p2);
 	}
 }

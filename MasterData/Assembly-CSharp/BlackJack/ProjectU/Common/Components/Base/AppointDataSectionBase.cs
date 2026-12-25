@@ -9,15 +9,15 @@ public abstract class AppointDataSectionBase : DataSection
 	public AppointInfo CurAppointInfo = new AppointInfo();
 
 	[CompilerGenerated]
-	private int _0024Ftb;
+	private int _0024cTb;
 
 	[CompilerGenerated]
-	private int _0024gtb;
+	private int _0024CTb;
 
 	public List<GameFunctionType> UseDailyRewardTimesFunctionTypeList = new List<GameFunctionType>();
 
 	[CompilerGenerated]
-	private GameFunctionType _0024Gtb;
+	private GameFunctionType _0024dTb;
 
 	public Dictionary<ulong, int> UniqueLevelId2PassRound = new Dictionary<ulong, int>();
 
@@ -26,12 +26,12 @@ public abstract class AppointDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ftb;
+			return _0024cTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Ftb = value;
+			_0024cTb = value;
 		}
 	}
 
@@ -40,12 +40,12 @@ public abstract class AppointDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024gtb;
+			return _0024CTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gtb = value;
+			_0024CTb = value;
 		}
 	}
 
@@ -54,16 +54,16 @@ public abstract class AppointDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024Gtb;
+			return _0024dTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Gtb = value;
+			_0024dTb = value;
 		}
 	}
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Appoint;
 	}

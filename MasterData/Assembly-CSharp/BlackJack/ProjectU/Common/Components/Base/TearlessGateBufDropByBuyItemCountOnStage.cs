@@ -2,18 +2,18 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateBufDropByBuyItemCountOnStage : TearlessGateBufTriggerable
 {
-	public TearlessGateBufDropByBuyItemCountOnStage(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	public TearlessGateBufDropByBuyItemCountOnStage(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public override bool _0024epe()
+	public override bool _0024tqe()
 	{
-		if (!base._0024epe())
+		if (!base._0024tqe())
 		{
 			return false;
 		}
-		int num = m_env._0024Goe(TearlessGateStatType.BuyActiveItem);
+		int num = m_env._0024Vpe(TearlessGateStatType.BuyActiveItem);
 		if (num == 0)
 		{
 			return false;
@@ -21,8 +21,8 @@ public class TearlessGateBufDropByBuyItemCountOnStage : TearlessGateBufTriggerab
 		return num % Config.P2 == 0;
 	}
 
-	protected override void _0024cpe()
+	protected override void _0024rqe()
 	{
-		m_env._0024Doe(Config.ID, Config.P1);
+		m_env._0024Spe(Config.ID, Config.P1);
 	}
 }

@@ -45,9 +45,9 @@ public sealed class ActivityCampMemoryUIController : UIControllerBase
 	[AutoBind("./Root/Detail/FanGroup/ReviewGroup8", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_reviewGroup8;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_fanGroup, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_fanGroup, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -79,8 +79,8 @@ public sealed class ActivityCampMemoryUIController : UIControllerBase
 		}
 	}
 
-	private void OnReviewCb(ActivityCampMemoryItemUIController _1)
+	private void OnReviewCb(ActivityCampMemoryItemUIController p1)
 	{
-		DialogUITask.StartDialogUITask(_1.OperationInCamp.DialogueID);
+		DialogUITask.StartDialogUITask(p1.OperationInCamp.DialogueID);
 	}
 }

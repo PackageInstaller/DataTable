@@ -8,12 +8,12 @@ public abstract class CommandLineModule : MonoBehaviour
 {
 	public Dictionary<string, Action<string[]>> commands = new Dictionary<string, Action<string[]>>();
 
-	public void Execute(string[] _1)
+	public void Execute(string[] p1)
 	{
 		try
 		{
-			string text = _1[1].ToLower();
-			if (!(_1[0].ToLower() == "h") && !(_1[0].ToLower() == "-h") && !(_1[0].ToLower() == "help"))
+			string text = p1[1].ToLower();
+			if (!(p1[0].ToLower() == "h") && !(p1[0].ToLower() == "-h") && !(p1[0].ToLower() == "help"))
 			{
 				switch (text)
 				{
@@ -24,7 +24,7 @@ public abstract class CommandLineModule : MonoBehaviour
 				default:
 					if (commands.ContainsKey(text))
 					{
-						commands.get_Item(text)(_1);
+						commands.get_Item(text)(p1);
 					}
 					return;
 				}
@@ -53,27 +53,27 @@ public abstract class CommandLineModule : MonoBehaviour
 		CommandLineCore.Print(stringBuilder.ToString());
 	}
 
-	public static void Print(string _1)
+	public static void Print(string p1)
 	{
-		CommandLineCore.Print(_1);
-		Debug.Log(_1);
+		CommandLineCore.Print(p1);
+		Debug.Log(p1);
 	}
 
-	public static void PrintWarning(string _1)
+	public static void PrintWarning(string p1)
 	{
-		CommandLineCore.PrintWarning(_1);
-		Debug.LogWarning(_1);
+		CommandLineCore.PrintWarning(p1);
+		Debug.LogWarning(p1);
 	}
 
-	public static void PrintError(string _1)
+	public static void PrintError(string p1)
 	{
-		CommandLineCore.PrintError(_1);
-		Debug.LogError(_1);
+		CommandLineCore.PrintError(p1);
+		Debug.LogError(p1);
 	}
 
-	public static void PrintSuccess(string _1)
+	public static void PrintSuccess(string p1)
 	{
-		CommandLineCore.Print(_1, "#00CC00");
-		Debug.Log($"<color=#008800>{_1}</color>");
+		CommandLineCore.Print(p1, "#00CC00");
+		Debug.Log($"<color=#008800>{p1}</color>");
 	}
 }

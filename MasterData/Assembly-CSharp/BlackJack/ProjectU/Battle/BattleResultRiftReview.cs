@@ -13,12 +13,12 @@ public class BattleResultRiftReview : BattleResultLocal
 
 	protected override bool IsLevelCompleted()
 	{
-		return GameStaticVar.gamePlayer._0024oce(m_sectionId);
+		return GameStaticVar.gamePlayer._0024qde(m_sectionId);
 	}
 
 	protected override void OnInit()
 	{
-		m_sectionId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_sectionId = GameStaticVar.gamePlayer._0024KKd(0);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -40,9 +40,9 @@ public class BattleResultRiftReview : BattleResultLocal
 		m_battleEndStepParamMap.Add("ConfigDataRiftReviewSectionInfo", configDataRiftReviewSectionInfo);
 	}
 
-	protected virtual void OnNetTaskEnd(Task _1)
+	protected virtual void OnNetTaskEnd(Task p1)
 	{
-		RifReviewSectionStartNetTask rifReviewSectionStartNetTask = _1 as RifReviewSectionStartNetTask;
+		RifReviewSectionStartNetTask rifReviewSectionStartNetTask = p1 as RifReviewSectionStartNetTask;
 		HandleRestartBattleNetTask(rifReviewSectionStartNetTask.IsNetworkError, rifReviewSectionStartNetTask.Result);
 	}
 }

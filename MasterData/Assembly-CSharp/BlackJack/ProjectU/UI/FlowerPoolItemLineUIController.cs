@@ -14,15 +14,15 @@ public class FlowerPoolItemLineUIController : UIControllerBase
 
 	public ConfigDataFlowerPoolNodeInfo NodeInfoConf { get; private set; }
 
-	public void ShowView(ConfigDataFlowerPoolNodeInfo _1)
+	public void ShowView(ConfigDataFlowerPoolNodeInfo p1)
 	{
-		NodeInfoConf = _1;
-		if (_1 == null)
+		NodeInfoConf = p1;
+		if (p1 == null)
 		{
 			Debug.LogError("in FlowerPoolItemLineUIController, get conf error !!");
 			return;
 		}
-		m_isUnLock = GameStaticVar.gamePlayer._0024aPD(_1.ConditionInfos, out var _);
+		m_isUnLock = GameStaticVar.gamePlayer._0024cQD(p1.ConditionInfos, out var _);
 		m_panelState.SetToUIStateExtra(m_isUnLock ? "Light" : "Normal");
 	}
 

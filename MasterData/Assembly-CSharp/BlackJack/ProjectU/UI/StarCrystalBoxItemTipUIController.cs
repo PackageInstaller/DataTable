@@ -33,26 +33,26 @@ public class StarCrystalBoxItemTipUIController : UIControllerBase
 	[AutoBind("./Detail/DescScrollView/Viewport/Content/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_descText;
 
-	public UIProcess CreateProcess(bool _1)
+	public UIProcess CreateProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			CommonItemIconUIController commonItemIconUIController = ((m_itemDummy.childCount > 0) ? m_itemDummy.GetChild(0).GetComponent<CommonItemIconUIController>() : UIUtility.AttachCommonItemIconCtrl(m_itemDummy, true, false));
+			CommonItemIconUIController commonItemIconUIController = ((m_itemDummy.childCount > 0) ? m_itemDummy.GetChild(0).GetComponent<CommonItemIconUIController>() : UIUtility.AttachCommonItemIconCtrl(m_itemDummy, p2: true, p3: false));
 			if (null != commonItemIconUIController)
 			{
 				commonItemIconUIController.SetItemInfo(configDataItemInfo);
 			}
-			int num = projectUPlayerContext.GamePlayer._0024jhD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID)?.m_count ?? 0;
+			int num = projectUPlayerContext.GamePlayer._0024liD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID)?.m_count ?? 0;
 			m_bagCountText.text = num.ToString();
-			m_nameText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
-			m_descText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey);
+			m_nameText.text = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
+			m_descText.text = ConfigDataUtils._0024Shb(configDataItemInfo.ItemDescStrKey);
 		}
 	}
 }

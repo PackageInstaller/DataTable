@@ -19,22 +19,22 @@ public class HomeUpgradeLevelCtrl : UIControllerBase
 	[AutoBind("./Root/Upgrade/LevelText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_levelText;
 
-	public static HomeUpgradeLevelCtrl CreateUpgradeLevelCtrl(Transform _1, UIIntent _1, bool _1)
+	public static HomeUpgradeLevelCtrl CreateUpgradeLevelCtrl(Transform p1, UIIntent p2, bool p3)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_homeCommonUpgradeBtnUIResPath), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_homeCommonUpgradeBtnUIResPath), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		HomeUpgradeLevelCtrl homeUpgradeLevelCtrl = GameObjectUtility.AddControllerToGameObject<HomeUpgradeLevelCtrl>(gameObject);
-		homeUpgradeLevelCtrl.Initlize(typeof(HomeUpgradeLevelCtrl).Name, _1: true);
-		homeUpgradeLevelCtrl.m_isOriginalLevel = _1;
+		homeUpgradeLevelCtrl.Initlize(typeof(HomeUpgradeLevelCtrl).Name, p2: true);
+		homeUpgradeLevelCtrl.m_isOriginalLevel = p3;
 		return homeUpgradeLevelCtrl;
 	}
 
-	public void UpdateStatus(HomeBuildingType _1)
+	public void UpdateStatus(HomeBuildingType p1)
 	{
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(_1);
+		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024bce<HomeBuilding>(p1);
 		m_uiStateCtrl.SetToUIStateExtra("Normal");
-		int num = (m_isOriginalLevel ? homeBuilding.Level : (homeBuilding.Level + 1));
-		m_levelText.text = UIUtility.GetComplexChineseNumber(num);
+		int p2 = (m_isOriginalLevel ? homeBuilding.Level : (homeBuilding.Level + 1));
+		m_levelText.text = UIUtility.GetComplexChineseNumber(p2);
 	}
 }

@@ -258,64 +258,64 @@ public class GmUIController : UIControllerBase
 		}
 	}
 
-	private void OnBestStrongerBtnClick(UIControllerBase _1)
+	private void OnBestStrongerBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(BestStronger());
 	}
 
-	private void OnCompleteAllRiftSectionBtnClick(UIControllerBase _1)
+	private void OnCompleteAllRiftSectionBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(CompleteAllRiftSection());
 	}
 
-	private void OnCompleteAllWayPointEventBtnClick(UIControllerBase _1)
+	private void OnCompleteAllWayPointEventBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(CompleteAllWayPointEvent());
 	}
 
-	private void OnCompleteAllSecretsBtnClick(UIControllerBase _1)
+	private void OnCompleteAllSecretsBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(CompleteAllSecrets());
 	}
 
-	private void OnAddCurrencyBtnClick(UIControllerBase _1)
+	private void OnAddCurrencyBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(AddCurrency());
 	}
 
-	private void OnCompleteRiftBtnClick(UIControllerBase _1)
+	private void OnCompleteRiftBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(CompleteRift());
 	}
 
-	private void OnCompleteScenarioBtnClick(UIControllerBase _1)
+	private void OnCompleteScenarioBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(CompleteScenario());
 	}
 
-	private void OnStartSelectCardBtnClick(UIControllerBase _1)
+	private void OnStartSelectCardBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(StartSelectCard());
 	}
 
-	private void OnCompleteSecretBtnClick(UIControllerBase _1)
+	private void OnCompleteSecretBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(CompleteSecret());
 	}
 
-	private void OnDropTestBtnClick(UIControllerBase _1)
+	private void OnDropTestBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(DropTest());
 	}
 
-	private void OnSelectRecipeBtnClick(UIControllerBase _1)
+	private void OnSelectRecipeBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(SelectRecipe());
 	}
 
-	private void OnToggleValueChanged(UIControllerBase _1, bool _1)
+	private void OnToggleValueChanged(UIControllerBase p1, bool p2)
 	{
-		if (!_1)
+		if (!p2)
 		{
 			return;
 		}
@@ -328,10 +328,10 @@ public class GmUIController : UIControllerBase
 		}
 	}
 
-	private void OnCopyTypeDropdownValueChanged(int _1)
+	private void OnCopyTypeDropdownValueChanged(int p1)
 	{
 		m_sectionDropdown.ClearOptions();
-		switch (m_secretsCopyTypeDic.Keys.ToArray()[_1])
+		switch (m_secretsCopyTypeDic.Keys.ToArray()[p1])
 		{
 		case SecretsCopyType.SecretsCopyType_CreateLife:
 			foreach (KeyValuePair<int, ConfigDataCreateLifeLevelInfo> item5 in ConfigDataLoader.Instance.GetAllConfigDataCreateLifeLevelInfo())
@@ -365,10 +365,10 @@ public class GmUIController : UIControllerBase
 		SetDropdownCaption(m_sectionDropdown);
 	}
 
-	private void SetDropdownCaption(Dropdown _1)
+	private void SetDropdownCaption(Dropdown p1)
 	{
-		_1.captionText.text = _1.options.get_Item(0).text;
-		_1.value = -1;
+		p1.captionText.text = p1.options.get_Item(0).text;
+		p1.value = -1;
 	}
 
 	private void ClearDropdowns()
@@ -398,7 +398,7 @@ public class GmUIController : UIControllerBase
 	{
 		yield return new WaitForSeconds(0.1f);
 		int playerLevelMax = ConfigDataPlayerLevelInfo.GetPlayerLevelMax();
-		CommandLineModuleNet.GMCmd.BuildGMCmd($"SetPlayerLevel {playerLevelMax}", delegate
+		CommandLineModuleNet.GMCmd.BuildGMCmd($"SetPlayerLevel {playerLevelMax}", (int p1) =>
 		{
 		});
 		int charLevelMax = ConfigDataCharacterLevelInfo.CharLevelMax;
@@ -410,18 +410,18 @@ public class GmUIController : UIControllerBase
 				continue;
 			}
 			int key = item.Key;
-			CommandLineModuleNet.GMCmd.BuildGMCmd($"AddCharacter {key}", delegate
+			CommandLineModuleNet.GMCmd.BuildGMCmd($"AddCharacter {key}", (int p1) =>
 			{
 			});
-			CommandLineModuleNet.GMCmd.BuildGMCmd($"CharacterLevelUp {key} {charLevelMax}", delegate
+			CommandLineModuleNet.GMCmd.BuildGMCmd($"CharacterLevelUp {key} {charLevelMax}", (int p1) =>
 			{
 			});
 			int num = ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(key).UpStarCounts.Count + 1;
-			CommandLineModuleNet.GMCmd.BuildGMCmd($"CharacterStarUp {key} {num}", delegate
+			CommandLineModuleNet.GMCmd.BuildGMCmd($"CharacterStarUp {key} {num}", (int p1) =>
 			{
 			});
 			int weaponEnhanceMaxLv = ConfigDataWeaponEnhanceInfo.WeaponEnhanceMaxLv;
-			CommandLineModuleNet.GMCmd.BuildGMCmd($"WeaponEnhance {key} {weaponEnhanceMaxLv}", delegate
+			CommandLineModuleNet.GMCmd.BuildGMCmd($"WeaponEnhance {key} {weaponEnhanceMaxLv}", (int p1) =>
 			{
 			});
 			ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(key);
@@ -444,19 +444,19 @@ public class GmUIController : UIControllerBase
 					case InnerPowerBranch.InnerPowerBranch_Unknow:
 						continue;
 					}
-					CommandLineModuleNet.GMCmd.BuildGMCmd($"LearnInnerPower {key} {(int)value} {num2}", delegate
+					CommandLineModuleNet.GMCmd.BuildGMCmd($"LearnInnerPower {key} {(int)value} {num2}", (int p1) =>
 					{
 					});
 				}
 			}
 			int gradeMax = characterBaseConf.Weapon.GradeMax;
-			CommandLineModuleNet.GMCmd.BuildGMCmd($"WeaponGradeUp {key} {gradeMax}", delegate
+			CommandLineModuleNet.GMCmd.BuildGMCmd($"WeaponGradeUp {key} {gradeMax}", (int p1) =>
 			{
 			});
-			int num3 = Enumerable.Count(ConfigDataLoader.Instance.GetAllConfigDataCharacterEquipEnhanceInfo(), (KeyValuePair<int, ConfigDataCharacterEquipEnhanceInfo> keyValuePair) => keyValuePair.Value.EquipId == characterBaseConf.EquipIds.FirstOrDefault());
+			int num3 = Enumerable.Count(ConfigDataLoader.Instance.GetAllConfigDataCharacterEquipEnhanceInfo(), (KeyValuePair<int, ConfigDataCharacterEquipEnhanceInfo> p1) => p1.Value.EquipId == characterBaseConf.EquipIds.FirstOrDefault());
 			foreach (int value2 in Enum.GetValues(typeof(CharacterEquipType)))
 			{
-				CommandLineModuleNet.GMCmd.BuildGMCmd($"EquipEnhance {key} {value2} {num3}", delegate
+				CommandLineModuleNet.GMCmd.BuildGMCmd($"EquipEnhance {key} {value2} {num3}", (int p1) =>
 				{
 				});
 			}
@@ -468,7 +468,7 @@ public class GmUIController : UIControllerBase
 					ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(item2);
 					if (configDataCharacterStargazingStepInfo != null)
 					{
-						CommandLineModuleNet.GMCmd.BuildGMCmd($"setcharacterstargazinglevel {key} {item2} {configDataCharacterStargazingStepInfo.LevelNum}", delegate
+						CommandLineModuleNet.GMCmd.BuildGMCmd($"setcharacterstargazinglevel {key} {item2} {configDataCharacterStargazingStepInfo.LevelNum}", (int p1) =>
 						{
 						});
 					}
@@ -478,67 +478,67 @@ public class GmUIController : UIControllerBase
 					ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(item3);
 					if (configDataCharacterStargazingStepInfo2 != null)
 					{
-						CommandLineModuleNet.GMCmd.BuildGMCmd($"setcharacterbigstarlevel {key} {item3} {configDataCharacterStargazingStepInfo2.LevelNum}", delegate
+						CommandLineModuleNet.GMCmd.BuildGMCmd($"setcharacterbigstarlevel {key} {item3} {configDataCharacterStargazingStepInfo2.LevelNum}", (int p1) =>
 						{
 						});
 					}
 				}
 			}
-			CommandLineModuleNet.GMCmd.BuildGMCmd($"unlockdivineweapon {1} {key}", delegate
+			CommandLineModuleNet.GMCmd.BuildGMCmd($"unlockdivineweapon {1} {key}", (int p1) =>
 			{
 			});
-			CommandLineModuleNet.GMCmd.BuildGMCmd($"SetStarCrystalSlotRecommend {key} {1}", delegate
+			CommandLineModuleNet.GMCmd.BuildGMCmd($"SetStarCrystalSlotRecommend {key} {1}", (int p1) =>
 			{
 			});
-			CommandLineModuleNet.GMCmd.BuildGMCmd($"SetInnerForceMax {key} {1}", delegate
+			CommandLineModuleNet.GMCmd.BuildGMCmd($"SetInnerForceMax {key} {1}", (int p1) =>
 			{
 			});
-			CommandLineModuleNet.GMCmd.BuildGMCmd($"SetInnerForceSkill {key} {1} {0}", delegate
+			CommandLineModuleNet.GMCmd.BuildGMCmd($"SetInnerForceSkill {key} {1} {0}", (int p1) =>
 			{
 			});
 		}
-		CommandLineModuleNet.GMCmd.BuildGMCmd("CompleteScenario", (int num5) =>
+		CommandLineModuleNet.GMCmd.BuildGMCmd("CompleteScenario", (int p1) =>
 		{
-			if (num5 == 0)
+			if (p1 == 0)
 			{
 				OperateSuccess();
 			}
 			else
 			{
-				OperateFail(num5);
+				OperateFail(p1);
 			}
 		});
-		CommandLineModuleNet.GMCmd.BuildGMCmd("CompleteOperationInCamp", (int num5) =>
+		CommandLineModuleNet.GMCmd.BuildGMCmd("CompleteOperationInCamp", (int p1) =>
 		{
-			if (num5 == 0)
+			if (p1 == 0)
 			{
 				OperateSuccess();
 			}
 			else
 			{
-				OperateFail(num5);
+				OperateFail(p1);
 			}
 		});
-		CommandLineModuleNet.GMCmd.BuildGMCmd("FaBaoAllTop", (int num5) =>
+		CommandLineModuleNet.GMCmd.BuildGMCmd("FaBaoAllTop", (int p1) =>
 		{
-			if (num5 == 0)
+			if (p1 == 0)
 			{
 				OperateSuccess();
 			}
 			else
 			{
-				OperateFail(num5);
+				OperateFail(p1);
 			}
 		});
-		CommandLineModuleNet.GMCmd.SendBuiltGMCmd((int num5) =>
+		CommandLineModuleNet.GMCmd.SendBuiltGMCmd((int p1) =>
 		{
-			if (num5 == 0)
+			if (p1 == 0)
 			{
 				OperateSuccess();
 			}
 			else
 			{
-				OperateFail(num5);
+				OperateFail(p1);
 			}
 		});
 	}
@@ -550,15 +550,15 @@ public class GmUIController : UIControllerBase
 		{
 			yield break;
 		}
-		CommandLineModuleNet.GMCmd.SendGMCmdReq($"AddCurrency {num} {result}", (int num2) =>
+		CommandLineModuleNet.GMCmd.SendGMCmdReq($"AddCurrency {num} {result}", (int p1) =>
 		{
-			if (num2 == 0)
+			if (p1 == 0)
 			{
 				OperateSuccess();
 			}
 			else
 			{
-				OperateFail(num2);
+				OperateFail(p1);
 			}
 		});
 	}
@@ -572,28 +572,28 @@ public class GmUIController : UIControllerBase
 		string text2 = m_boxesInputField.text;
 		if (!int.TryParse(m_riftTimesInputField.text, out var result))
 		{
-			CommandLineModuleNet.GMCmd.SendGMCmdReq($"CompleteRiftSection {num} {value} {text} {text2}", (int num2) =>
+			CommandLineModuleNet.GMCmd.SendGMCmdReq($"CompleteRiftSection {num} {value} {text} {text2}", (int p1) =>
 			{
-				if (num2 == 0)
+				if (p1 == 0)
 				{
 					OperateSuccess();
 				}
 				else
 				{
-					OperateFail(num2);
+					OperateFail(p1);
 				}
 			});
 			yield break;
 		}
-		CommandLineModuleNet.GMCmd.SendGMCmdReq($"battleDropStat 1 {num} {result} {value} {text} {text2}", (int num2) =>
+		CommandLineModuleNet.GMCmd.SendGMCmdReq($"battleDropStat 1 {num} {result} {value} {text} {text2}", (int p1) =>
 		{
-			if (num2 == 0)
+			if (p1 == 0)
 			{
 				OperateSuccess();
 			}
 			else
 			{
-				OperateFail(num2);
+				OperateFail(p1);
 			}
 		});
 	}
@@ -604,28 +604,28 @@ public class GmUIController : UIControllerBase
 		int num = WayPointEventIdList.get_Item(m_scenarioDropdown.value);
 		if (!int.TryParse(m_scenarioTimesInputField.text, out var result))
 		{
-			CommandLineModuleNet.GMCmd.SendGMCmdReq($"CompleteScenario {num}", (int num2) =>
+			CommandLineModuleNet.GMCmd.SendGMCmdReq($"CompleteScenario {num}", (int p1) =>
 			{
-				if (num2 == 0)
+				if (p1 == 0)
 				{
 					OperateSuccess();
 				}
 				else
 				{
-					OperateFail(num2);
+					OperateFail(p1);
 				}
 			});
 			yield break;
 		}
-		CommandLineModuleNet.GMCmd.SendGMCmdReq($"battleDropStat 0 {num} {result}", (int num2) =>
+		CommandLineModuleNet.GMCmd.SendGMCmdReq($"battleDropStat 0 {num} {result}", (int p1) =>
 		{
-			if (num2 == 0)
+			if (p1 == 0)
 			{
 				OperateSuccess();
 			}
 			else
 			{
-				OperateFail(num2);
+				OperateFail(p1);
 			}
 		});
 	}
@@ -640,18 +640,18 @@ public class GmUIController : UIControllerBase
 			yield break;
 		}
 		m_selectCardShowStatTxt.text = "";
-		CommandLineModuleNet.GMCmd.SendGMCmdReq($"selectcard {num} {num2} {result}", delegate
+		CommandLineModuleNet.GMCmd.SendGMCmdReq($"selectcard {num} {num2} {result}", (int p1) =>
 		{
 		});
-		CommandLineModuleNet.GMCmd.SendGMCmdReq("pullselectcardstatistics", (int num3) =>
+		CommandLineModuleNet.GMCmd.SendGMCmdReq("pullselectcardstatistics", (int p1) =>
 		{
-			if (num3 == 0)
+			if (p1 == 0)
 			{
 				OperateSuccess();
 			}
 			else
 			{
-				OperateFail(num3);
+				OperateFail(p1);
 			}
 		});
 	}
@@ -669,15 +669,15 @@ public class GmUIController : UIControllerBase
 			TipWindowUITask.ShowTipWindow("请补充完成次数");
 			yield break;
 		}
-		CommandLineModuleNet.GMCmd.SendGMCmdReq($"battleDropStat 2 {(int)secretsCopyType} {num} {result}", (int num2) =>
+		CommandLineModuleNet.GMCmd.SendGMCmdReq($"battleDropStat 2 {(int)secretsCopyType} {num} {result}", (int p1) =>
 		{
-			if (num2 == 0)
+			if (p1 == 0)
 			{
 				OperateSuccess();
 			}
 			else
 			{
-				OperateFail(num2);
+				OperateFail(p1);
 			}
 		});
 	}
@@ -695,15 +695,15 @@ public class GmUIController : UIControllerBase
 			yield break;
 		}
 		int.TryParse(m_dropTestTimesInputField.text, out var result2);
-		CommandLineModuleNet.GMCmd.SendGMCmdReq($"GetRandomReward {result} {result2}", (int num) =>
+		CommandLineModuleNet.GMCmd.SendGMCmdReq($"GetRandomReward {result} {result2}", (int p1) =>
 		{
-			if (num == 0)
+			if (p1 == 0)
 			{
 				OperateSuccess();
 			}
 			else
 			{
-				OperateFail(num);
+				OperateFail(p1);
 			}
 		});
 	}
@@ -716,47 +716,47 @@ public class GmUIController : UIControllerBase
 		{
 			result = 1;
 		}
-		CommandLineModuleNet.GMCmd.SendGMCmdReq($"SelectRecipe {num} {result}", (int num2) =>
+		CommandLineModuleNet.GMCmd.SendGMCmdReq($"SelectRecipe {num} {result}", (int p1) =>
 		{
-			if (num2 == 0)
+			if (p1 == 0)
 			{
 				OperateSuccess();
 			}
 			else
 			{
-				OperateFail(num2);
+				OperateFail(p1);
 			}
 		});
 	}
 
-	public void ShowSelectCardStatisticsInfo(Dictionary<int, SelectedPoolStatistics> _1, List<SelectedCardUnit> _1)
+	public void ShowSelectCardStatisticsInfo(Dictionary<int, SelectedPoolStatistics> p1, List<SelectedCardUnit> p2)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		foreach (KeyValuePair<int, SelectedPoolStatistics> item in _1)
+		foreach (KeyValuePair<int, SelectedPoolStatistics> item in p1)
 		{
 			stringBuilder.AppendLine(item.Value.ToString());
 		}
-		foreach (SelectedCardUnit item2 in _1)
+		foreach (SelectedCardUnit item2 in p2)
 		{
 			stringBuilder.AppendLine(item2.ToString());
 		}
 		m_selectCardShowStatTxt.text = stringBuilder.ToString();
 	}
 
-	public void ShowOutputBagItem(List<BagItem> _1)
+	public void ShowOutputBagItem(List<BagItem> p1)
 	{
-		_1 = BagItemHelper._0024MLB(_1);
+		p1 = BagItemHelper._0024vmB(p1);
 		string text;
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			text = "未获得掉落物品";
 		}
 		else
 		{
 			StringBuilder sb = new StringBuilder();
-			_1.ForEach((BagItem bagItem) =>
+			p1.ForEach((BagItem p2) =>
 			{
-				sb.AppendLine(ShowItem(bagItem));
+				sb.AppendLine(ShowItem(p2));
 			});
 			text = sb.ToString();
 		}
@@ -782,17 +782,17 @@ public class GmUIController : UIControllerBase
 		}
 	}
 
-	private string ShowItem(BagItem _1)
+	private string ShowItem(BagItem p1)
 	{
-		int count = _1.m_count;
-		string arg = ((_1.m_type != ItemType.ItemType_Character) ? ConfigDataUtils._0024MGb(_1.ItemConfig.ItemNameStrKey) : ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_itemId).NameStrKey));
-		return $"{arg}:{count}:{_1.ItemConfig.Rarity}";
+		int count = p1.m_count;
+		string arg = ((p1.m_type != ItemType.ItemType_Character) ? ConfigDataUtils._0024Shb(p1.ItemConfig.ItemNameStrKey) : ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.m_itemId).NameStrKey));
+		return $"{arg}:{count}:{p1.ItemConfig.Rarity}";
 	}
 
 	private IEnumerator CompleteAllRiftSection()
 	{
 		yield return new WaitForSeconds(0.1f);
-		CommandLineModuleNet.GMCmd.SendGMCmdReq("CompleteRift2Section", delegate
+		CommandLineModuleNet.GMCmd.SendGMCmdReq("CompleteRift2Section", (int p1) =>
 		{
 		});
 	}
@@ -800,7 +800,7 @@ public class GmUIController : UIControllerBase
 	private IEnumerator CompleteAllWayPointEvent()
 	{
 		yield return new WaitForSeconds(0.1f);
-		CommandLineModuleNet.GMCmd.SendGMCmdReq("CompleteScenario", delegate
+		CommandLineModuleNet.GMCmd.SendGMCmdReq("CompleteScenario", (int p1) =>
 		{
 		});
 	}
@@ -808,7 +808,7 @@ public class GmUIController : UIControllerBase
 	private IEnumerator CompleteAllSecrets()
 	{
 		yield return new WaitForSeconds(0.1f);
-		CommandLineModuleNet.GMCmd.SendGMCmdReq("secretscompleteall", delegate
+		CommandLineModuleNet.GMCmd.SendGMCmdReq("secretscompleteall", (int p1) =>
 		{
 		});
 	}
@@ -819,7 +819,7 @@ public class GmUIController : UIControllerBase
 		{
 			CurrencyType currencyType = item2.Value.CurrencyType;
 			CurrencyTypeList.Add(currencyType);
-			Dropdown.OptionData item = new Dropdown.OptionData(ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataItemInfo(item2.Key).ItemNameStrKey));
+			Dropdown.OptionData item = new Dropdown.OptionData(ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataItemInfo(item2.Key).ItemNameStrKey));
 			m_currencyDropdown.options.Add(item);
 		}
 		SetDropdownCaption(m_currencyDropdown);
@@ -831,7 +831,7 @@ public class GmUIController : UIControllerBase
 		{
 			int key = item3.Key;
 			RiftSectionIdList.Add(key);
-			Dropdown.OptionData item = new Dropdown.OptionData(ConfigDataUtils._0024MGb(item3.Value.NameStrKey));
+			Dropdown.OptionData item = new Dropdown.OptionData(ConfigDataUtils._0024Shb(item3.Value.NameStrKey));
 			m_riftSectionDropdown.options.Add(item);
 		}
 		SetDropdownCaption(m_riftSectionDropdown);
@@ -851,7 +851,7 @@ public class GmUIController : UIControllerBase
 		{
 			int key = item2.Key;
 			WayPointEventIdList.Add(key);
-			Dropdown.OptionData item = new Dropdown.OptionData(ConfigDataUtils._0024MGb(item2.Value.NameStrKey));
+			Dropdown.OptionData item = new Dropdown.OptionData(ConfigDataUtils._0024Shb(item2.Value.NameStrKey));
 			m_scenarioDropdown.options.Add(item);
 		}
 		SetDropdownCaption(m_scenarioDropdown);
@@ -860,8 +860,8 @@ public class GmUIController : UIControllerBase
 
 	private void InitSelectCardScrollView()
 	{
-		foreach (ConfigDataCardPoolInfo item3 in from keyValuePair in ConfigDataLoader.Instance.GetAllConfigDataCardPoolInfo()
-			select keyValuePair.Value)
+		foreach (ConfigDataCardPoolInfo item3 in from p1 in ConfigDataLoader.Instance.GetAllConfigDataCardPoolInfo()
+			select p1.Value)
 		{
 			int iD = item3.ID;
 			CardPoolList.Add(iD);
@@ -921,17 +921,17 @@ public class GmUIController : UIControllerBase
 		SetDropdownCaption(m_recipePoolDropdown);
 	}
 
-	private void HideScrollViews(LoopVerticalScrollRect _1)
+	private void HideScrollViews(LoopVerticalScrollRect p1)
 	{
 		foreach (KeyValuePair<ToggleEx, LoopVerticalScrollRect> item in m_toggle2ScrollViewDic)
 		{
-			item.Value.SetActiveSafely(item.Value == _1);
+			item.Value.SetActiveSafely(item.Value == p1);
 		}
 	}
 
-	private void ScrollViewReFill(LoopVerticalScrollRect _1)
+	private void ScrollViewReFill(LoopVerticalScrollRect p1)
 	{
-		_1.normalizedPosition = Vector2.one;
+		p1.normalizedPosition = Vector2.one;
 	}
 
 	private void OperateSuccess()
@@ -939,8 +939,8 @@ public class GmUIController : UIControllerBase
 		TipWindowUITask.ShowTipWindow("操作成功");
 	}
 
-	private void OperateFail(int _1)
+	private void OperateFail(int p1)
 	{
-		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(_1));
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(p1));
 	}
 }

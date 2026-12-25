@@ -78,13 +78,13 @@ public sealed class ChatBannedNtf : IMessage<ChatBannedNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public ChatBannedNtf(ChatBannedNtf _1)
+	public ChatBannedNtf(ChatBannedNtf p1)
 		: this()
 	{
-		BannedType_ = _1.BannedType_;
-		BannedTime_ = _1.BannedTime_;
-		BannedReason_ = _1.BannedReason_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BannedType_ = p1.BannedType_;
+		BannedTime_ = p1.BannedTime_;
+		BannedReason_ = p1.BannedReason_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ChatBannedNtf : IMessage<ChatBannedNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ChatBannedNtf);
+		return Equals(p1 as ChatBannedNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ChatBannedNtf _1)
+	public bool Equals(ChatBannedNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (BannedType != _1.BannedType)
+		if (BannedType != p1.BannedType)
 		{
 			return false;
 		}
-		if (BannedTime != _1.BannedTime)
+		if (BannedTime != p1.BannedTime)
 		{
 			return false;
 		}
-		if (BannedReason != _1.BannedReason)
+		if (BannedReason != p1.BannedReason)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ChatBannedNtf : IMessage<ChatBannedNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BannedType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(BannedType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(BannedType);
 		}
 		if (BannedTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(BannedTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(BannedTime);
 		}
 		if (BannedReason.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(BannedReason);
+			p1.WriteRawTag(26);
+			p1.WriteString(BannedReason);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ChatBannedNtf : IMessage<ChatBannedNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ChatBannedNtf _1)
+	public void MergeFrom(ChatBannedNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.BannedType != 0)
+			if (p1.BannedType != 0)
 			{
-				BannedType = _1.BannedType;
+				BannedType = p1.BannedType;
 			}
-			if (_1.BannedTime != 0L)
+			if (p1.BannedTime != 0L)
 			{
-				BannedTime = _1.BannedTime;
+				BannedTime = p1.BannedTime;
 			}
-			if (_1.BannedReason.Length != 0)
+			if (p1.BannedReason.Length != 0)
 			{
-				BannedReason = _1.BannedReason;
+				BannedReason = p1.BannedReason;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				BannedType = _1.ReadInt32();
+				BannedType = p1.ReadInt32();
 				break;
 			case 16u:
-				BannedTime = _1.ReadInt64();
+				BannedTime = p1.ReadInt64();
 				break;
 			case 26u:
-				BannedReason = _1.ReadString();
+				BannedReason = p1.ReadString();
 				break;
 			}
 		}

@@ -46,25 +46,25 @@ public class FengShenSelectAssistItemUIController : UIControllerBase
 		m_detailBtn.onClick.AddListener(OnDetailButtonClick);
 	}
 
-	public void SetHeroInfo(CharacterShowInfo _1)
+	public void SetHeroInfo(CharacterShowInfo p1)
 	{
-		ShowInfo = _1;
-		m_headCtrl.SetHeroInfo(_1);
-		m_nameTxt.text = ConfigDataUtils._0024MGb(_1.m_confInfo.NameStrKey);
-		ConfigDataFengShenAssistInfo configDataFengShenAssistInfo = ConfigDataLoader.Instance.GetConfigDataFengShenAssistInfo(_1.m_confInfo.ID);
+		ShowInfo = p1;
+		m_headCtrl.SetHeroInfo(p1);
+		m_nameTxt.text = ConfigDataUtils._0024Shb(p1.m_confInfo.NameStrKey);
+		ConfigDataFengShenAssistInfo configDataFengShenAssistInfo = ConfigDataLoader.Instance.GetConfigDataFengShenAssistInfo(p1.m_confInfo.ID);
 		ConfigDataFengShenEffectGroupInfo configDataFengShenEffectGroupInfo = ((configDataFengShenAssistInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(configDataFengShenAssistInfo.TrainingSkill));
 		if (configDataFengShenEffectGroupInfo != null)
 		{
-			m_skillNameTxt.text = ConfigDataUtils._0024MGb(configDataFengShenEffectGroupInfo.EffectNameStrKey);
-			m_skillDescTxt.text = ConfigDataUtils._0024MGb(configDataFengShenEffectGroupInfo.EffectDescStrKey);
+			m_skillNameTxt.text = ConfigDataUtils._0024Shb(configDataFengShenEffectGroupInfo.EffectNameStrKey);
+			m_skillDescTxt.text = ConfigDataUtils._0024Shb(configDataFengShenEffectGroupInfo.EffectDescStrKey);
 		}
 	}
 
-	public void SelectHeroInfo(CharacterShowInfo _1)
+	public void SelectHeroInfo(CharacterShowInfo p1)
 	{
 		if (null != m_mainStateController && gameObject.activeSelf)
 		{
-			m_mainStateController.SetToUIStateExtra((ShowInfo == _1) ? "Select" : "Normal");
+			m_mainStateController.SetToUIStateExtra((ShowInfo == p1) ? "Select" : "Normal");
 		}
 	}
 

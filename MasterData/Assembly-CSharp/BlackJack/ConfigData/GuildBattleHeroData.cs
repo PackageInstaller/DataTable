@@ -180,19 +180,19 @@ public sealed class GuildBattleHeroData : IMessage<GuildBattleHeroData>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public GuildBattleHeroData(GuildBattleHeroData _1)
+	public GuildBattleHeroData(GuildBattleHeroData p1)
 		: this()
 	{
-		HeroID_ = _1.HeroID_;
-		SkillID1_ = _1.SkillID1_;
-		SkillID2_ = _1.SkillID2_;
-		SkillID3_ = _1.SkillID3_;
-		PassiveSkillID1_ = _1.PassiveSkillID1_;
-		PassiveSkillID2_ = _1.PassiveSkillID2_;
-		PassiveSkillID3_ = _1.PassiveSkillID3_;
-		BaseSkillID_ = _1.BaseSkillID_;
-		ActValue_ = _1.ActValue_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		HeroID_ = p1.HeroID_;
+		SkillID1_ = p1.SkillID1_;
+		SkillID2_ = p1.SkillID2_;
+		SkillID3_ = p1.SkillID3_;
+		PassiveSkillID1_ = p1.PassiveSkillID1_;
+		PassiveSkillID2_ = p1.PassiveSkillID2_;
+		PassiveSkillID3_ = p1.PassiveSkillID3_;
+		BaseSkillID_ = p1.BaseSkillID_;
+		ActValue_ = p1.ActValue_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,59 +202,59 @@ public sealed class GuildBattleHeroData : IMessage<GuildBattleHeroData>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildBattleHeroData);
+		return Equals(p1 as GuildBattleHeroData);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildBattleHeroData _1)
+	public bool Equals(GuildBattleHeroData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (HeroID != _1.HeroID)
+		if (HeroID != p1.HeroID)
 		{
 			return false;
 		}
-		if (SkillID1 != _1.SkillID1)
+		if (SkillID1 != p1.SkillID1)
 		{
 			return false;
 		}
-		if (SkillID2 != _1.SkillID2)
+		if (SkillID2 != p1.SkillID2)
 		{
 			return false;
 		}
-		if (SkillID3 != _1.SkillID3)
+		if (SkillID3 != p1.SkillID3)
 		{
 			return false;
 		}
-		if (PassiveSkillID1 != _1.PassiveSkillID1)
+		if (PassiveSkillID1 != p1.PassiveSkillID1)
 		{
 			return false;
 		}
-		if (PassiveSkillID2 != _1.PassiveSkillID2)
+		if (PassiveSkillID2 != p1.PassiveSkillID2)
 		{
 			return false;
 		}
-		if (PassiveSkillID3 != _1.PassiveSkillID3)
+		if (PassiveSkillID3 != p1.PassiveSkillID3)
 		{
 			return false;
 		}
-		if (BaseSkillID != _1.BaseSkillID)
+		if (BaseSkillID != p1.BaseSkillID)
 		{
 			return false;
 		}
-		if (ActValue != _1.ActValue)
+		if (ActValue != p1.ActValue)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -311,56 +311,56 @@ public sealed class GuildBattleHeroData : IMessage<GuildBattleHeroData>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (HeroID != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(HeroID);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(HeroID);
 		}
 		if (SkillID1 != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SkillID1);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SkillID1);
 		}
 		if (SkillID2 != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SkillID2);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SkillID2);
 		}
 		if (SkillID3 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SkillID3);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SkillID3);
 		}
 		if (PassiveSkillID1 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PassiveSkillID1);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PassiveSkillID1);
 		}
 		if (PassiveSkillID2 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(PassiveSkillID2);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(PassiveSkillID2);
 		}
 		if (PassiveSkillID3 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(PassiveSkillID3);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(PassiveSkillID3);
 		}
 		if (BaseSkillID != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BaseSkillID);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BaseSkillID);
 		}
 		if (ActValue != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ActValue);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ActValue);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,87 +412,87 @@ public sealed class GuildBattleHeroData : IMessage<GuildBattleHeroData>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildBattleHeroData _1)
+	public void MergeFrom(GuildBattleHeroData p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.HeroID != 0)
+			if (p1.HeroID != 0)
 			{
-				HeroID = _1.HeroID;
+				HeroID = p1.HeroID;
 			}
-			if (_1.SkillID1 != 0)
+			if (p1.SkillID1 != 0)
 			{
-				SkillID1 = _1.SkillID1;
+				SkillID1 = p1.SkillID1;
 			}
-			if (_1.SkillID2 != 0)
+			if (p1.SkillID2 != 0)
 			{
-				SkillID2 = _1.SkillID2;
+				SkillID2 = p1.SkillID2;
 			}
-			if (_1.SkillID3 != 0)
+			if (p1.SkillID3 != 0)
 			{
-				SkillID3 = _1.SkillID3;
+				SkillID3 = p1.SkillID3;
 			}
-			if (_1.PassiveSkillID1 != 0)
+			if (p1.PassiveSkillID1 != 0)
 			{
-				PassiveSkillID1 = _1.PassiveSkillID1;
+				PassiveSkillID1 = p1.PassiveSkillID1;
 			}
-			if (_1.PassiveSkillID2 != 0)
+			if (p1.PassiveSkillID2 != 0)
 			{
-				PassiveSkillID2 = _1.PassiveSkillID2;
+				PassiveSkillID2 = p1.PassiveSkillID2;
 			}
-			if (_1.PassiveSkillID3 != 0)
+			if (p1.PassiveSkillID3 != 0)
 			{
-				PassiveSkillID3 = _1.PassiveSkillID3;
+				PassiveSkillID3 = p1.PassiveSkillID3;
 			}
-			if (_1.BaseSkillID != 0)
+			if (p1.BaseSkillID != 0)
 			{
-				BaseSkillID = _1.BaseSkillID;
+				BaseSkillID = p1.BaseSkillID;
 			}
-			if (_1.ActValue != 0)
+			if (p1.ActValue != 0)
 			{
-				ActValue = _1.ActValue;
+				ActValue = p1.ActValue;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				HeroID = _1.ReadInt32();
+				HeroID = p1.ReadInt32();
 				break;
 			case 16u:
-				SkillID1 = _1.ReadInt32();
+				SkillID1 = p1.ReadInt32();
 				break;
 			case 24u:
-				SkillID2 = _1.ReadInt32();
+				SkillID2 = p1.ReadInt32();
 				break;
 			case 32u:
-				SkillID3 = _1.ReadInt32();
+				SkillID3 = p1.ReadInt32();
 				break;
 			case 40u:
-				PassiveSkillID1 = _1.ReadInt32();
+				PassiveSkillID1 = p1.ReadInt32();
 				break;
 			case 48u:
-				PassiveSkillID2 = _1.ReadInt32();
+				PassiveSkillID2 = p1.ReadInt32();
 				break;
 			case 56u:
-				PassiveSkillID3 = _1.ReadInt32();
+				PassiveSkillID3 = p1.ReadInt32();
 				break;
 			case 64u:
-				BaseSkillID = _1.ReadInt32();
+				BaseSkillID = p1.ReadInt32();
 				break;
 			case 72u:
-				ActValue = _1.ReadInt32();
+				ActValue = p1.ReadInt32();
 				break;
 			}
 		}

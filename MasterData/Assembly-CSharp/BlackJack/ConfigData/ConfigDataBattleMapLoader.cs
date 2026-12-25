@@ -16,15 +16,15 @@ public class ConfigDataBattleMapLoader : ClientConfigDataLoaderBase
 
 	public static ConfigDataBattleMapLoader Instance { get; private set; }
 
-	public static void Init(string _1)
+	public static void Init(string p1)
 	{
-		Instance = new ConfigDataBattleMapLoader(_1);
+		Instance = new ConfigDataBattleMapLoader(p1);
 	}
 
-	private ConfigDataBattleMapLoader(string _1)
+	private ConfigDataBattleMapLoader(string p1)
 		: base(null)
 	{
-		m_loadPath = _1;
+		m_loadPath = p1;
 	}
 
 	protected override Dictionary<string, List<LazyLoadConfigAssetInfo>> GetAllLazyLoadConfigDataAssetPath()
@@ -64,9 +64,9 @@ public class ConfigDataBattleMapLoader : ClientConfigDataLoaderBase
 		m_deserializFuncDict.set_Item("ConfigDataBattleMapInfo", (Action<byte[], bool>)DeserializFunc4ConfigDataBattleMapInfo);
 	}
 
-	private void DeserializFunc4ConfigDataBattleMapInfo(byte[] _1, bool _1)
+	private void DeserializFunc4ConfigDataBattleMapInfo(byte[] p1, bool p2)
 	{
-		ConfigDataBattleMapInfo configDataBattleMapInfo = ConfigDataBattleMapInfo.Parser.ParseFrom(_1);
+		ConfigDataBattleMapInfo configDataBattleMapInfo = ConfigDataBattleMapInfo.Parser.ParseFrom(p1);
 		if (configDataBattleMapInfo != null)
 		{
 			m_logicMapDatas.set_Item(configDataBattleMapInfo.ID, configDataBattleMapInfo);
@@ -79,20 +79,20 @@ public class ConfigDataBattleMapLoader : ClientConfigDataLoaderBase
 		return new List<string>();
 	}
 
-	public IEnumerator LoadConfigDataBattleMapInfoAsync(int _1, Action<ConfigDataBattleMapInfo> _1)
+	public IEnumerator LoadConfigDataBattleMapInfoAsync(int p1, Action<ConfigDataBattleMapInfo> p2)
 	{
-		string text = $"{m_loadPath}/MapData_{_1.ToString()}.bytes";
+		string text = $"{m_loadPath}/MapData_{p1.ToString()}.bytes";
 		if (string.IsNullOrEmpty(text))
 		{
-			Debug.LogError($"ConfigDataBattleMapInfo error: ConfigDataBattleMapInfo has not data with key:{_1.ToString()}");
-			_1?.Invoke(null);
+			Debug.LogError($"ConfigDataBattleMapInfo error: ConfigDataBattleMapInfo has not data with key:{p1.ToString()}");
+			p2?.Invoke(null);
 			yield break;
 		}
 		LazyLoadConfigAssetInfo lazyLoadConfigAssetInfo = GetLazyLoadConfigAssetInfo("ConfigDataBattleMapInfo", text);
 		if (lazyLoadConfigAssetInfo == null)
 		{
 			Debug.LogError($"ConfigDataBattleMapInfo error: configAsset with name: {text} not exist");
-			_1?.Invoke(null);
+			p2?.Invoke(null);
 			yield break;
 		}
 		bool? ret = null;
@@ -115,18 +115,18 @@ public class ConfigDataBattleMapLoader : ClientConfigDataLoaderBase
 		}
 		if (ret == true)
 		{
-			ConfigDataBattleMapInfo configDataBattleMapInfo = GetConfigDataBattleMapInfo(_1);
-			_1?.Invoke(configDataBattleMapInfo);
+			ConfigDataBattleMapInfo configDataBattleMapInfo = GetConfigDataBattleMapInfo(p1);
+			p2?.Invoke(configDataBattleMapInfo);
 		}
 		else
 		{
-			_1?.Invoke(null);
+			p2?.Invoke(null);
 		}
 	}
 
-	public void LoadConfigDataBattleMapInfoSync(int _1)
+	public void LoadConfigDataBattleMapInfoSync(int p1)
 	{
-		string text = $"{m_loadPath}/MapData_{_1.ToString()}.bytes";
+		string text = $"{m_loadPath}/MapData_{p1.ToString()}.bytes";
 		TextAsset textAsset = ResourceManager.Instance.LoadAssetSync<TextAsset>(text);
 		if (!(textAsset != null))
 		{
@@ -140,7 +140,7 @@ public class ConfigDataBattleMapLoader : ClientConfigDataLoaderBase
 			{
 				Debug.LogError($"ClientConfigDataLoader InitLoadConfigDataWorker fail {text} = null");
 			}
-			DeserializFunc4ConfigDataBattleMapInfo(bytes, _1: false);
+			DeserializFunc4ConfigDataBattleMapInfo(bytes, p2: false);
 			if (ResourceManager.Instance != null)
 			{
 				ResourceManager.Instance.UnloadAsset(textAsset2);
@@ -149,18 +149,18 @@ public class ConfigDataBattleMapLoader : ClientConfigDataLoaderBase
 		ResourceManager.Instance.UnloadAsset(textAsset);
 	}
 
-	public override bool OnLoadConfigDataAssetEnd(string _1, string _1, TextAsset _1, bool _1, bool _1 = true)
+	public override bool OnLoadConfigDataAssetEnd(string p1, string p2, TextAsset p3, bool p4, bool p5 = true)
 	{
-		if (_1 == null || _1.bytes == null)
+		if (p3 == null || p3.bytes == null)
 		{
-			Debug.LogError($"ClientConfigDataLoader InitLoadConfigDataWorker fail {_1} = null");
+			Debug.LogError($"ClientConfigDataLoader InitLoadConfigDataWorker fail {p2} = null");
 			return ConfigDataAssetAllowNull;
 		}
-		string fileNameWithoutExtension = Path.GetFileNameWithoutExtension(_1);
+		string fileNameWithoutExtension = Path.GetFileNameWithoutExtension(p2);
 		Action<byte[], bool> deserializFunc4ConfigData = GetDeserializFunc4ConfigData("ConfigDataBattleMapInfo");
 		if (deserializFunc4ConfigData != null)
 		{
-			deserializFunc4ConfigData(_1.bytes, _1);
+			deserializFunc4ConfigData(p3.bytes, p4);
 		}
 		else
 		{
@@ -168,21 +168,21 @@ public class ConfigDataBattleMapLoader : ClientConfigDataLoaderBase
 		}
 		if (ResourceManager.Instance != null)
 		{
-			ResourceManager.Instance.UnloadAsset(_1);
+			ResourceManager.Instance.UnloadAsset(p3);
 		}
 		return true;
 	}
 
-	public ConfigDataBattleMapInfo GetConfigDataBattleMapInfo(int _1)
+	public ConfigDataBattleMapInfo GetConfigDataBattleMapInfo(int p1)
 	{
-		if (!m_logicMapDatas.TryGetValue(_1, out var value))
+		if (!m_logicMapDatas.TryGetValue(p1, out var value))
 		{
-			LoadConfigDataBattleMapInfoSync(_1);
-			if (m_logicMapDatas.ContainsKey(_1))
+			LoadConfigDataBattleMapInfoSync(p1);
+			if (m_logicMapDatas.ContainsKey(p1))
 			{
-				return m_logicMapDatas.get_Item(_1);
+				return m_logicMapDatas.get_Item(p1);
 			}
-			Debug.LogError("地图逻辑数据加载失败，ID: " + _1);
+			Debug.LogError("地图逻辑数据加载失败，ID: " + p1);
 		}
 		return value;
 	}

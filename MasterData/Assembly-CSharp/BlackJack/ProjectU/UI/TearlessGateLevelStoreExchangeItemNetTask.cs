@@ -13,10 +13,10 @@ public sealed class TearlessGateLevelStoreExchangeItemNetTask : NetWorkTaskBase
 
 	public int m_itemID;
 
-	public TearlessGateLevelStoreExchangeItemNetTask(int _1, int _1)
+	public TearlessGateLevelStoreExchangeItemNetTask(int p1, int p2)
 	{
-		m_itemID = _1;
-		m_count = _1;
+		m_itemID = p1;
+		m_count = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -43,10 +43,10 @@ public sealed class TearlessGateLevelStoreExchangeItemNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendTearlessGateLevelStoreExchangeItemReq(m_itemID, m_count);
 	}
 
-	private void OnTearlessGateExchangeItemAck(int _1, List<BagItem> _1)
+	private void OnTearlessGateExchangeItemAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_returnItems = _1;
+		Result = p1;
+		m_returnItems = p2;
 		OnTransactionComplete();
 	}
 }

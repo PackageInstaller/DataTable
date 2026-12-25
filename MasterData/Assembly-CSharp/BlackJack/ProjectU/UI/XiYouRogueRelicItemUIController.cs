@@ -50,46 +50,46 @@ public class XiYouRogueRelicItemUIController : UIControllerBase
 		EventOnRelicItemClick = null;
 	}
 
-	public void UpdateItem(XiyouRelicInfo _1)
+	public void UpdateItem(XiyouRelicInfo p1)
 	{
-		m_relicInfo = _1;
-		m_relicId = _1.m_id;
+		m_relicInfo = p1;
+		m_relicId = p1.m_id;
 		ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRelicsInfo(m_relicId);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataXiyouRelicsInfo.ItemId);
 		if (configDataItemInfo != null)
 		{
-			m_itemCtrl.SetItemInfo(configDataItemInfo.ItemType, configDataItemInfo.ID, "", _1: false);
+			m_itemCtrl.SetItemInfo(configDataItemInfo.ItemType, configDataItemInfo.ID, "", p4: false);
 		}
 		m_valueText.text = 1.ToString();
-		int relicLeftTime = XiYouRogueUIUtil.GetRelicLeftTime(_1);
+		int relicLeftTime = XiYouRogueUIUtil.GetRelicLeftTime(p1);
 		m_timeText.text = relicLeftTime.ToString();
 		m_timeObj.SetActiveSafely(relicLeftTime > 0);
 	}
 
-	public void UpdateItem(List<XiyouRelicInfo> _1)
+	public void UpdateItem(List<XiyouRelicInfo> p1)
 	{
 		m_relicInfo = null;
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return;
 		}
-		if (_1.Count == 1)
+		if (p1.Count == 1)
 		{
-			UpdateItem(_1.get_Item(0));
+			UpdateItem(p1.get_Item(0));
 			return;
 		}
-		m_relicId = _1.get_Item(0).m_id;
+		m_relicId = p1.get_Item(0).m_id;
 		ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRelicsInfo(m_relicId);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataXiyouRelicsInfo.ItemId);
 		if (configDataItemInfo != null)
 		{
-			m_itemCtrl.SetItemInfo(configDataItemInfo.ItemType, configDataItemInfo.ID, "", _1: false);
+			m_itemCtrl.SetItemInfo(configDataItemInfo.ItemType, configDataItemInfo.ID, "", p4: false);
 		}
-		m_valueText.text = _1.Count.ToString();
-		m_timeObj.SetActiveSafely(_1: false);
+		m_valueText.text = p1.Count.ToString();
+		m_timeObj.SetActiveSafely(p2: false);
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (EventOnRelicItemClick != null)
 		{
@@ -97,10 +97,10 @@ public class XiYouRogueRelicItemUIController : UIControllerBase
 		}
 	}
 
-	public void OnDefaultButtonClick(UIControllerBase _1)
+	public void OnDefaultButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XiYouRogueRelicItemUIController.OnDefaultButtonClick");
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
 		if (m_relicInfo != null)
 		{
 			XiYouRelicTipUITask.StartUITask(null, m_relicInfo, gameObject, xiyouGameInfo?.RelicInfos);

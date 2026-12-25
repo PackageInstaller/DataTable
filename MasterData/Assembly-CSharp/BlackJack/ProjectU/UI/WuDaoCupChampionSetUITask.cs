@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class WuDaoCupChampionSetUITask(string _1) : UITask("WuDaoCupChampionSetUITask")
+public class WuDaoCupChampionSetUITask(string p1) : UITask("WuDaoCupChampionSetUITask")
 {
 	private const string ParamKey_EntryId = "EntryId";
 
@@ -55,25 +55,25 @@ public class WuDaoCupChampionSetUITask(string _1) : UITask("WuDaoCupChampionSetU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static WuDaoCupChampionSetUITask StartUITask(int _1, int _1, Action _1)
+	public static WuDaoCupChampionSetUITask StartUITask(int p1, int p2, Action p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("WuDaoCupChampionSetUITask");
-		uIIntentCustom.SetParam("EntryId", _1);
-		uIIntentCustom.SetParam("SectId", _1);
-		uIIntentCustom.SetParam("OnConfirm", _1);
+		uIIntentCustom.SetParam("EntryId", p1);
+		uIIntentCustom.SetParam("SectId", p2);
+		uIIntentCustom.SetParam("OnConfirm", p3);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as WuDaoCupChampionSetUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -119,12 +119,12 @@ public class WuDaoCupChampionSetUITask(string _1) : UITask("WuDaoCupChampionSetU
 		}
 	}
 
-	private WuDaoCupChampionSetViewData BuildChampionSetViewData(int _1, int _1)
+	private WuDaoCupChampionSetViewData BuildChampionSetViewData(int p1, int p2)
 	{
 		WuDaoCupChampionSetViewData wuDaoCupChampionSetViewData = new WuDaoCupChampionSetViewData();
-		wuDaoCupChampionSetViewData.EntryId = _1;
-		wuDaoCupChampionSetViewData.SectId = _1;
-		wuDaoCupChampionSetViewData.SectConfig = ConfigDataLoader.Instance.GetConfigDataWuDaoCupSectInfo(_1);
+		wuDaoCupChampionSetViewData.EntryId = p1;
+		wuDaoCupChampionSetViewData.SectId = p2;
+		wuDaoCupChampionSetViewData.SectConfig = ConfigDataLoader.Instance.GetConfigDataWuDaoCupSectInfo(p2);
 		if (wuDaoCupChampionSetViewData.SectConfig == null)
 		{
 			return wuDaoCupChampionSetViewData;
@@ -133,9 +133,9 @@ public class WuDaoCupChampionSetUITask(string _1) : UITask("WuDaoCupChampionSetU
 		{
 			return wuDaoCupChampionSetViewData;
 		}
-		wuDaoCupChampionSetViewData.ChampionCharId = gamePlayer._0024BKB(_1, _1);
+		wuDaoCupChampionSetViewData.ChampionCharId = gamePlayer._0024klB(p1, p2);
 		wuDaoCupChampionSetViewData.ChampionBuffDesc = GetChampionBuffDesc(wuDaoCupChampionSetViewData.SectConfig, wuDaoCupChampionSetViewData.ChampionCharId);
-		IEnumerable<IStaticActor> enumerable = gamePlayer._0024QmD();
+		IEnumerable<IStaticActor> enumerable = gamePlayer._0024SnD();
 		if (enumerable == null)
 		{
 			return wuDaoCupChampionSetViewData;
@@ -144,8 +144,8 @@ public class WuDaoCupChampionSetUITask(string _1) : UITask("WuDaoCupChampionSetU
 		{
 			if (item != null)
 			{
-				int num = item._0024MIC();
-				if (num == wuDaoCupChampionSetViewData.ChampionCharId || gamePlayer._0024JXB(_1, _1, num, out var _))
+				int num = item._0024IJC();
+				if (num == wuDaoCupChampionSetViewData.ChampionCharId || gamePlayer._0024vyB(p1, p2, num, out var _))
 				{
 					WuDaoCupChampionCandidateData wuDaoCupChampionCandidateData = new WuDaoCupChampionCandidateData();
 					wuDaoCupChampionCandidateData.CharId = num;
@@ -158,22 +158,22 @@ public class WuDaoCupChampionSetUITask(string _1) : UITask("WuDaoCupChampionSetU
 		return wuDaoCupChampionSetViewData;
 	}
 
-	private string GetChampionBuffDesc(ConfigDataWuDaoCupSectInfo _1, int _1)
+	private string GetChampionBuffDesc(ConfigDataWuDaoCupSectInfo p1, int p2)
 	{
-		if (_1 == null || _1.ChampionBuffIds == null || _1.ChampionBuffIds.Count == 0)
+		if (p1 == null || p1.ChampionBuffIds == null || p1.ChampionBuffIds.Count == 0)
 		{
 			return string.Empty;
 		}
-		IStaticActor staticActor = ((_1 > 0 && GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024qmD(_1) : null);
-		foreach (int championBuffId in _1.ChampionBuffIds)
+		IStaticActor staticActor = ((p2 > 0 && GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024snD(p2) : null);
+		foreach (int championBuffId in p1.ChampionBuffIds)
 		{
 			ConfigDataWuDaoCupChampionBuffInfo configDataWuDaoCupChampionBuffInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupChampionBuffInfo(championBuffId);
-			if (configDataWuDaoCupChampionBuffInfo != null && (staticActor == null || configDataWuDaoCupChampionBuffInfo.Career == staticActor._0024eFC()))
+			if (configDataWuDaoCupChampionBuffInfo != null && (staticActor == null || configDataWuDaoCupChampionBuffInfo.Career == staticActor._0024ZgC()))
 			{
 				return configDataWuDaoCupChampionBuffInfo.Desc;
 			}
 		}
-		ConfigDataWuDaoCupChampionBuffInfo configDataWuDaoCupChampionBuffInfo2 = ConfigDataLoader.Instance.GetConfigDataWuDaoCupChampionBuffInfo(_1.ChampionBuffIds.get_Item(0));
+		ConfigDataWuDaoCupChampionBuffInfo configDataWuDaoCupChampionBuffInfo2 = ConfigDataLoader.Instance.GetConfigDataWuDaoCupChampionBuffInfo(p1.ChampionBuffIds.get_Item(0));
 		if (configDataWuDaoCupChampionBuffInfo2 == null)
 		{
 			return string.Empty;
@@ -181,43 +181,43 @@ public class WuDaoCupChampionSetUITask(string _1) : UITask("WuDaoCupChampionSetU
 		return configDataWuDaoCupChampionBuffInfo2.Desc;
 	}
 
-	private int SortChampionCandidate(WuDaoCupChampionCandidateData _1, WuDaoCupChampionCandidateData _1)
+	private int SortChampionCandidate(WuDaoCupChampionCandidateData p1, WuDaoCupChampionCandidateData p2)
 	{
-		if (_1 == null && _1 == null)
+		if (p1 == null && p2 == null)
 		{
 			return 0;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 1;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return -1;
 		}
-		if (_1.IsCurrent != _1.IsCurrent)
+		if (p1.IsCurrent != p2.IsCurrent)
 		{
-			if (!_1.IsCurrent)
+			if (!p1.IsCurrent)
 			{
 				return 1;
 			}
 			return -1;
 		}
 		GamePlayer obj = GameStaticVar.gamePlayer as GamePlayer;
-		IStaticActor staticActor = obj._0024qmD(_1.CharId);
-		IStaticActor staticActor2 = obj._0024qmD(_1.CharId);
-		int num = staticActor?._0024dJC() ?? 0;
-		int num2 = staticActor2?._0024dJC() ?? 0;
+		IStaticActor staticActor = obj._0024snD(p1.CharId);
+		IStaticActor staticActor2 = obj._0024snD(p2.CharId);
+		int num = staticActor?._0024AKC() ?? 0;
+		int num2 = staticActor2?._0024AKC() ?? 0;
 		if (num != num2)
 		{
 			return num2.CompareTo(num);
 		}
-		return _1.CharId.CompareTo(_1.CharId);
+		return p1.CharId.CompareTo(p2.CharId);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>("EntryId");
 			m_sectId = uIIntentCustom.GetStructParam<int>("SectId");
@@ -225,21 +225,21 @@ public class WuDaoCupChampionSetUITask(string _1) : UITask("WuDaoCupChampionSetU
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		PlayCloseProcess();
 	}
 
-	private void OnCandidateClick(int _1)
+	private void OnCandidateClick(int p1)
 	{
 		if (!(GameStaticVar.gamePlayer is GamePlayer gamePlayer))
 		{
 			return;
 		}
-		int num = ((gamePlayer._0024BKB(m_entryId, m_sectId) != _1) ? _1 : 0);
-		if (num != 0 && !gamePlayer._0024JXB(m_entryId, m_sectId, num, out var _2))
+		int num = ((gamePlayer._0024klB(m_entryId, m_sectId) != p1) ? p1 : 0);
+		if (num != 0 && !gamePlayer._0024vyB(m_entryId, m_sectId, num, out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
 		new WuDaoCupSetChampionNetTask(m_entryId, m_sectId, num).Send((WuDaoCupSetChampionNetTask wuDaoCupSetChampionNetTask) =>
@@ -259,7 +259,7 @@ public class WuDaoCupChampionSetUITask(string _1) : UITask("WuDaoCupChampionSetU
 	{
 		if (!(m_mainCtrl == null) && (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume))
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: true);
+			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: true);
 			if (uIProcess != null)
 			{
 				PlayUIProcess(uIProcess);
@@ -274,15 +274,15 @@ public class WuDaoCupChampionSetUITask(string _1) : UITask("WuDaoCupChampionSetU
 			Pause();
 			return;
 		}
-		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: false);
+		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: false);
 		if (uIProcess == null)
 		{
 			Pause();
 			return;
 		}
-		PlayUIProcess(uIProcess, _1: true, (UIProcess uIProcess2, bool flag) =>
+		PlayUIProcess(uIProcess, p2: true, (UIProcess p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				Pause();
 			}

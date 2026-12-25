@@ -29,13 +29,13 @@ public class YunShanReviewLevelItemUIController : UIControllerBase
 		m_reviewButton.OnClick.AddListener(OnReviewButtonClick);
 	}
 
-	public void UpdateItem(int _1, int _1, List<int> _1)
+	public void UpdateItem(int p1, int p2, List<int> p3)
 	{
-		m_levelId = _1;
-		ConfigDataYunShanEventInfo configDataYunShanEventInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEventInfo(_1);
-		int num = _1.IndexOf(_1);
-		m_titleNameText.text = $"{_1 + 1}-{num + 1}";
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataYunShanEventInfo.NameStrKey);
+		m_levelId = p2;
+		ConfigDataYunShanEventInfo configDataYunShanEventInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEventInfo(p2);
+		int num = p3.IndexOf(p2);
+		m_titleNameText.text = $"{p1 + 1}-{num + 1}";
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataYunShanEventInfo.NameStrKey);
 	}
 
 	private void OnReviewButtonClick()

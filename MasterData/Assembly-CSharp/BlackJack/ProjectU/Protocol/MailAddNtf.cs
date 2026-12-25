@@ -37,11 +37,11 @@ public sealed class MailAddNtf : IMessage<MailAddNtf>, IMessage, IEquatable<Mail
 	}
 
 	[DebuggerNonUserCode]
-	public MailAddNtf(MailAddNtf _1)
+	public MailAddNtf(MailAddNtf p1)
 		: this()
 	{
-		Mails_ = _1.Mails_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Mails_ = p1.Mails_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class MailAddNtf : IMessage<MailAddNtf>, IMessage, IEquatable<Mail
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as MailAddNtf);
+		return Equals(p1 as MailAddNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(MailAddNtf _1)
+	public bool Equals(MailAddNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!Mails_.Equals(_1.Mails_))
+		if (!Mails_.Equals(p1.Mails_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class MailAddNtf : IMessage<MailAddNtf>, IMessage, IEquatable<Mail
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		Mails_.WriteTo(_1, _repeated_Mails_codec);
+		Mails_.WriteTo(p1, _repeated_Mails_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class MailAddNtf : IMessage<MailAddNtf>, IMessage, IEquatable<Mail
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(MailAddNtf _1)
+	public void MergeFrom(MailAddNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Mails_.Add(_1.Mails_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Mails_.Add(p1.Mails_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				Mails_.AddEntriesFrom(_1, _repeated_Mails_codec);
+				Mails_.AddEntriesFrom(p1, _repeated_Mails_codec);
 			}
 		}
 	}

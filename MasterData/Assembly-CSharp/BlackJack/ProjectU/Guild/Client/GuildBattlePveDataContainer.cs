@@ -6,10 +6,10 @@ public class GuildBattlePveDataContainer : GuildBattlePveDataContainerBase, IGui
 {
 	private GuildBattlePveDataSection m_ds;
 
-	public override void Init(GuildBattlePveDataSectionBase _1)
+	public override void Init(GuildBattlePveDataSectionBase p1)
 	{
-		base.Init(_1);
-		m_ds = _1 as GuildBattlePveDataSection;
+		base.Init(p1);
+		m_ds = p1 as GuildBattlePveDataSection;
 	}
 
 	public void ClearUserInfo()
@@ -20,13 +20,13 @@ public class GuildBattlePveDataContainer : GuildBattlePveDataContainerBase, IGui
 		}
 	}
 
-	public int GetLevelGroupInfo(int _1)
+	public int GetLevelGroupInfo(int p1)
 	{
-		return m_ds.CurPVELevelGroupIds[_1 - 1];
+		return m_ds.CurPVELevelGroupIds[p1 - 1];
 	}
 
-	public void UpdateLevelGroupId(int _1, int _1)
+	public void UpdateLevelGroupId(int p1, int p2)
 	{
-		m_ds.CurPVELevelGroupIds[_1 - 1] = _1;
+		m_ds.CurPVELevelGroupIds[p1 - 1] = p2;
 	}
 }

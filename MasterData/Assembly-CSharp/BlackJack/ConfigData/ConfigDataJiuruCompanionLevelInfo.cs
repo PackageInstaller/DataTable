@@ -143,7 +143,7 @@ public sealed class ConfigDataJiuruCompanionLevelInfo : IMessage<ConfigDataJiuru
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataJiuruCompanionLevelInfo()
@@ -151,18 +151,18 @@ public sealed class ConfigDataJiuruCompanionLevelInfo : IMessage<ConfigDataJiuru
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataJiuruCompanionLevelInfo(ConfigDataJiuruCompanionLevelInfo _1)
+	public ConfigDataJiuruCompanionLevelInfo(ConfigDataJiuruCompanionLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EnterType_ = _1.EnterType_;
-		DifficultyId_ = _1.DifficultyId_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		CondBufFilter_ = _1.CondBufFilter_;
-		CondBufList_ = _1.CondBufList_.Clone();
-		AffixList_ = _1.AffixList_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EnterType_ = p1.EnterType_;
+		DifficultyId_ = p1.DifficultyId_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		CondBufFilter_ = p1.CondBufFilter_;
+		CondBufList_ = p1.CondBufList_.Clone();
+		AffixList_ = p1.AffixList_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -172,55 +172,55 @@ public sealed class ConfigDataJiuruCompanionLevelInfo : IMessage<ConfigDataJiuru
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataJiuruCompanionLevelInfo);
+		return Equals(p1 as ConfigDataJiuruCompanionLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataJiuruCompanionLevelInfo _1)
+	public bool Equals(ConfigDataJiuruCompanionLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EnterType != _1.EnterType)
+		if (EnterType != p1.EnterType)
 		{
 			return false;
 		}
-		if (DifficultyId != _1.DifficultyId)
+		if (DifficultyId != p1.DifficultyId)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (CondBufFilter != _1.CondBufFilter)
+		if (CondBufFilter != p1.CondBufFilter)
 		{
 			return false;
 		}
-		if (!CondBufList_.Equals(_1.CondBufList_))
+		if (!CondBufList_.Equals(p1.CondBufList_))
 		{
 			return false;
 		}
-		if (!AffixList_.Equals(_1.AffixList_))
+		if (!AffixList_.Equals(p1.AffixList_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -267,43 +267,43 @@ public sealed class ConfigDataJiuruCompanionLevelInfo : IMessage<ConfigDataJiuru
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EnterType != JiuruCompanionEnterType.JiuruCompanionEnterType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)EnterType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)EnterType);
 		}
 		if (DifficultyId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DifficultyId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DifficultyId);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (CondBufFilter != CondBufFilterType.CondBufFilterType_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)CondBufFilter);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)CondBufFilter);
 		}
-		CondBufList_.WriteTo(_1, _repeated_CondBufList_codec);
-		AffixList_.WriteTo(_1, _repeated_AffixList_codec);
+		CondBufList_.WriteTo(p1, _repeated_CondBufList_codec);
+		AffixList_.WriteTo(p1, _repeated_AffixList_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -345,36 +345,36 @@ public sealed class ConfigDataJiuruCompanionLevelInfo : IMessage<ConfigDataJiuru
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataJiuruCompanionLevelInfo _1)
+	public void MergeFrom(ConfigDataJiuruCompanionLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.EnterType != JiuruCompanionEnterType.JiuruCompanionEnterType_Unknow)
+		if (p1.EnterType != JiuruCompanionEnterType.JiuruCompanionEnterType_Unknow)
 		{
-			EnterType = _1.EnterType;
+			EnterType = p1.EnterType;
 		}
-		if (_1.DifficultyId != 0)
+		if (p1.DifficultyId != 0)
 		{
-			DifficultyId = _1.DifficultyId;
+			DifficultyId = p1.DifficultyId;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.CondBufFilter != CondBufFilterType.CondBufFilterType_None)
+		if (p1.CondBufFilter != CondBufFilterType.CondBufFilterType_None)
 		{
-			CondBufFilter = _1.CondBufFilter;
+			CondBufFilter = p1.CondBufFilter;
 		}
 		if (CondBufList_ == CommonFields.DefaultInts)
 		{
 			CondBufList_ = CommonFields.TempInts;
-			CondBufList_.Add(_1.CondBufList_);
+			CondBufList_.Add(p1.CondBufList_);
 			if (CondBufList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -386,12 +386,12 @@ public sealed class ConfigDataJiuruCompanionLevelInfo : IMessage<ConfigDataJiuru
 		}
 		else
 		{
-			CondBufList_.Add(_1.CondBufList_);
+			CondBufList_.Add(p1.CondBufList_);
 		}
 		if (AffixList_ == CommonFields.DefaultInts)
 		{
 			AffixList_ = CommonFields.TempInts;
-			AffixList_.Add(_1.AffixList_);
+			AffixList_.Add(p1.AffixList_);
 			if (AffixList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -403,47 +403,47 @@ public sealed class ConfigDataJiuruCompanionLevelInfo : IMessage<ConfigDataJiuru
 		}
 		else
 		{
-			AffixList_.Add(_1.AffixList_);
+			AffixList_.Add(p1.AffixList_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EnterType_ = (JiuruCompanionEnterType)_1.ReadEnum();
+				EnterType_ = (JiuruCompanionEnterType)p1.ReadEnum();
 				break;
 			case 32u:
-				DifficultyId = _1.ReadInt32();
+				DifficultyId = p1.ReadInt32();
 				break;
 			case 40u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 48u:
-				CondBufFilter_ = (CondBufFilterType)_1.ReadEnum();
+				CondBufFilter_ = (CondBufFilterType)p1.ReadEnum();
 				break;
 			case 56u:
 			case 58u:
 				if (CondBufList_ == CommonFields.DefaultInts)
 				{
 					CondBufList_ = CommonFields.TempInts;
-					CondBufList_.AddEntriesFrom(_1, _repeated_CondBufList_codec);
+					CondBufList_.AddEntriesFrom(p1, _repeated_CondBufList_codec);
 					if (CondBufList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -455,7 +455,7 @@ public sealed class ConfigDataJiuruCompanionLevelInfo : IMessage<ConfigDataJiuru
 				}
 				else
 				{
-					CondBufList_.AddEntriesFrom(_1, _repeated_CondBufList_codec);
+					CondBufList_.AddEntriesFrom(p1, _repeated_CondBufList_codec);
 				}
 				break;
 			case 64u:
@@ -463,7 +463,7 @@ public sealed class ConfigDataJiuruCompanionLevelInfo : IMessage<ConfigDataJiuru
 				if (AffixList_ == CommonFields.DefaultInts)
 				{
 					AffixList_ = CommonFields.TempInts;
-					AffixList_.AddEntriesFrom(_1, _repeated_AffixList_codec);
+					AffixList_.AddEntriesFrom(p1, _repeated_AffixList_codec);
 					if (AffixList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -475,11 +475,11 @@ public sealed class ConfigDataJiuruCompanionLevelInfo : IMessage<ConfigDataJiuru
 				}
 				else
 				{
-					AffixList_.AddEntriesFrom(_1, _repeated_AffixList_codec);
+					AffixList_.AddEntriesFrom(p1, _repeated_AffixList_codec);
 				}
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

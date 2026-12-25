@@ -49,19 +49,19 @@ public class AdventureEventSweepResultUIController : UIControllerBase
 		m_rewardsPool.Destroy();
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "ShowSweep" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "ShowSweep" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdateRewards(List<BagItem> _1, int _1, int _1, int _1, int _1)
+	public void UpdateRewards(List<BagItem> p1, int p2, int p3, int p4, int p5)
 	{
 		m_rewardsPool.Deactive();
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
-			bool _2 = true;
-			RewardItemWithTagUIController rewardItemWithTagUIController = m_rewardsPool.Allocate(out _2);
-			if (_2)
+			bool p6 = true;
+			RewardItemWithTagUIController rewardItemWithTagUIController = m_rewardsPool.Allocate(out p6);
+			if (p6)
 			{
 				rewardItemWithTagUIController.Init();
 			}
@@ -74,32 +74,32 @@ public class AdventureEventSweepResultUIController : UIControllerBase
 				rewardItemWithTagUIController.SetItemInfo(item, item.m_count > 0);
 			}
 			rewardItemWithTagUIController.ItemCtrl.RegisterDefaultItemClick();
-			rewardItemWithTagUIController.ItemCtrl.SetEnableItemClick(_1: true);
+			rewardItemWithTagUIController.ItemCtrl.SetEnableItemClick(p1: true);
 		}
-		m_levelValueText.text = _1.ToString();
-		int num = _1 - _1;
-		for (int i = _1; i < _1; i++)
+		m_levelValueText.text = p2.ToString();
+		int num = p5 - p3;
+		for (int i = p2; i < p4; i++)
 		{
 			ConfigDataPlayerLevelInfo configDataPlayerLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerLevelInfo(i);
 			num += configDataPlayerLevelInfo?.Exp ?? 0;
 		}
 		m_expValueText.text = num.ToString();
-		ConfigDataPlayerLevelInfo configDataPlayerLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataPlayerLevelInfo(_1);
-		float fillAmount = ((configDataPlayerLevelInfo2 == null) ? 1f : ((float)_1 / (float)configDataPlayerLevelInfo2.Exp));
+		ConfigDataPlayerLevelInfo configDataPlayerLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataPlayerLevelInfo(p2);
+		float fillAmount = ((configDataPlayerLevelInfo2 == null) ? 1f : ((float)p3 / (float)configDataPlayerLevelInfo2.Exp));
 		m_progressBar.fillAmount = fillAmount;
 	}
 
-	public void UpdateLevelExp(int _1, int _1, int _1, int _1)
+	public void UpdateLevelExp(int p1, int p2, int p3, int p4)
 	{
-		int num = _1 - _1;
-		ConfigDataPlayerLevelInfo configDataPlayerLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerLevelInfo(_1);
-		ConfigDataPlayerLevelInfo configDataPlayerLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataPlayerLevelInfo(_1);
-		float num2 = ((configDataPlayerLevelInfo == null) ? 1f : ((float)_1 / (float)configDataPlayerLevelInfo.Exp));
-		float num3 = ((configDataPlayerLevelInfo2 == null) ? 1f : ((float)_1 / (float)configDataPlayerLevelInfo.Exp));
+		int p5 = p3 - p1;
+		ConfigDataPlayerLevelInfo configDataPlayerLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerLevelInfo(p1);
+		ConfigDataPlayerLevelInfo configDataPlayerLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataPlayerLevelInfo(p3);
+		float p6 = ((configDataPlayerLevelInfo == null) ? 1f : ((float)p2 / (float)configDataPlayerLevelInfo.Exp));
+		float p7 = ((configDataPlayerLevelInfo2 == null) ? 1f : ((float)p4 / (float)configDataPlayerLevelInfo.Exp));
 		StopAllCoroutines();
-		StartCoroutine(UIUtility.AddProgressBar(m_progressBar, num2, num3, num, 0.15f, null, 0.1f, () =>
+		StartCoroutine(UIUtility.AddProgressBar(m_progressBar, p6, p7, p5, 0.15f, null, 0.1f, () =>
 		{
-			m_levelValueText.text = _1.ToString();
+			m_levelValueText.text = p3.ToString();
 		}));
 	}
 }

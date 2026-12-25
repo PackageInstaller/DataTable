@@ -89,15 +89,15 @@ public sealed class FaBaoDataSectionNtf : IMessage<FaBaoDataSectionNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public FaBaoDataSectionNtf(FaBaoDataSectionNtf _1)
+	public FaBaoDataSectionNtf(FaBaoDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		FaBaoInfos_ = _1.FaBaoInfos_.Clone();
-		LinbaoHandBooks_ = _1.LinbaoHandBooks_.Clone();
-		CarryInfo_ = ((_1.CarryInfo_ != null) ? _1.CarryInfo_.Clone() : null);
-		LimitOpenInfos_ = _1.LimitOpenInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		FaBaoInfos_ = p1.FaBaoInfos_.Clone();
+		LinbaoHandBooks_ = p1.LinbaoHandBooks_.Clone();
+		CarryInfo_ = ((p1.CarryInfo_ != null) ? p1.CarryInfo_.Clone() : null);
+		LimitOpenInfos_ = p1.LimitOpenInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -107,43 +107,43 @@ public sealed class FaBaoDataSectionNtf : IMessage<FaBaoDataSectionNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FaBaoDataSectionNtf);
+		return Equals(p1 as FaBaoDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FaBaoDataSectionNtf _1)
+	public bool Equals(FaBaoDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!FaBaoInfos_.Equals(_1.FaBaoInfos_))
+		if (!FaBaoInfos_.Equals(p1.FaBaoInfos_))
 		{
 			return false;
 		}
-		if (!LinbaoHandBooks_.Equals(_1.LinbaoHandBooks_))
+		if (!LinbaoHandBooks_.Equals(p1.LinbaoHandBooks_))
 		{
 			return false;
 		}
-		if (!object.Equals(CarryInfo, _1.CarryInfo))
+		if (!object.Equals(CarryInfo, p1.CarryInfo))
 		{
 			return false;
 		}
-		if (!LimitOpenInfos_.Equals(_1.LimitOpenInfos_))
+		if (!LimitOpenInfos_.Equals(p1.LimitOpenInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -175,24 +175,24 @@ public sealed class FaBaoDataSectionNtf : IMessage<FaBaoDataSectionNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		FaBaoInfos_.WriteTo(_1, _repeated_FaBaoInfos_codec);
-		LinbaoHandBooks_.WriteTo(_1, _repeated_LinbaoHandBooks_codec);
+		FaBaoInfos_.WriteTo(p1, _repeated_FaBaoInfos_codec);
+		LinbaoHandBooks_.WriteTo(p1, _repeated_LinbaoHandBooks_codec);
 		if (CarryInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(CarryInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(CarryInfo);
 		}
-		LimitOpenInfos_.WriteTo(_1, _repeated_LimitOpenInfos_codec);
+		LimitOpenInfos_.WriteTo(p1, _repeated_LimitOpenInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -219,59 +219,59 @@ public sealed class FaBaoDataSectionNtf : IMessage<FaBaoDataSectionNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FaBaoDataSectionNtf _1)
+	public void MergeFrom(FaBaoDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		FaBaoInfos_.Add(_1.FaBaoInfos_);
-		LinbaoHandBooks_.Add(_1.LinbaoHandBooks_);
-		if (_1.CarryInfo_ != null)
+		FaBaoInfos_.Add(p1.FaBaoInfos_);
+		LinbaoHandBooks_.Add(p1.LinbaoHandBooks_);
+		if (p1.CarryInfo_ != null)
 		{
 			if (CarryInfo_ == null)
 			{
 				CarryInfo_ = new ProFaBaoCarryInfo();
 			}
-			CarryInfo.MergeFrom(_1.CarryInfo);
+			CarryInfo.MergeFrom(p1.CarryInfo);
 		}
-		LimitOpenInfos_.Add(_1.LimitOpenInfos_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		LimitOpenInfos_.Add(p1.LimitOpenInfos_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				FaBaoInfos_.AddEntriesFrom(_1, _repeated_FaBaoInfos_codec);
+				FaBaoInfos_.AddEntriesFrom(p1, _repeated_FaBaoInfos_codec);
 				break;
 			case 26u:
-				LinbaoHandBooks_.AddEntriesFrom(_1, _repeated_LinbaoHandBooks_codec);
+				LinbaoHandBooks_.AddEntriesFrom(p1, _repeated_LinbaoHandBooks_codec);
 				break;
 			case 34u:
 				if (CarryInfo_ == null)
 				{
 					CarryInfo_ = new ProFaBaoCarryInfo();
 				}
-				_1.ReadMessage(CarryInfo_);
+				p1.ReadMessage(CarryInfo_);
 				break;
 			case 42u:
-				LimitOpenInfos_.AddEntriesFrom(_1, _repeated_LimitOpenInfos_codec);
+				LimitOpenInfos_.AddEntriesFrom(p1, _repeated_LimitOpenInfos_codec);
 				break;
 			}
 		}

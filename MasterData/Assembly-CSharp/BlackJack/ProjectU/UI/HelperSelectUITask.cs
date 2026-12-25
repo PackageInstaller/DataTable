@@ -21,15 +21,15 @@ public class HelperSelectUITask : UITask
 
 	public event Action EventOnBotGameAssistSelect;
 
-	public HelperSelectUITask(string _1)
+	public HelperSelectUITask(string p1)
 		: base(typeof(HelperSelectUITask).Name)
 	{
 	}
 
-	public static HelperSelectUITask StartUITask(int _1 = 0)
+	public static HelperSelectUITask StartUITask(int p1 = 0)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(HelperSelectUITask).Name);
-		uIIntentCustom.SetParam(ParamKey_EnterType, _1);
+		uIIntentCustom.SetParam(ParamKey_EnterType, p1);
 		HelperSelectUITask obj = UIManager.Instance.StartUITask(uIIntentCustom) as HelperSelectUITask;
 		if (obj == null)
 		{
@@ -41,7 +41,7 @@ public class HelperSelectUITask : UITask
 	public static void StopTask()
 	{
 		string name = typeof(HelperSelectUITask).Name;
-		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(name, _1: false);
+		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(name, p2: false);
 		if (uITaskBase != null)
 		{
 			Debug.Log($"StopUITask task={name}");
@@ -49,26 +49,26 @@ public class HelperSelectUITask : UITask
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
 	{
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -121,7 +121,7 @@ public class HelperSelectUITask : UITask
 	{
 		if (m_friendHelperSelectUITask != null && m_friendHelperSelectUITask.State == TaskState.Running)
 		{
-			if (BotGameAssistUIUtil.IsFuncOpen(_1: true))
+			if (BotGameAssistUIUtil.IsFuncOpen(p1: true))
 			{
 				m_friendHelperSelectUITask.Pause();
 				StartBotGameAssistUITask();
@@ -165,11 +165,11 @@ public class HelperSelectUITask : UITask
 		m_botGameAssistSelectUITask.EventOnClose += OnSubTaskClose;
 	}
 
-	private void OnFriendHelperSelect(CharInstanceInfo _1, string _1, int _1, string _1, bool _1)
+	private void OnFriendHelperSelect(CharInstanceInfo p1, string p2, int p3, string p4, bool p5)
 	{
 		if (EventOnFriendHelperSelect != null)
 		{
-			EventOnFriendHelperSelect(_1, _1, _1, _1, _1);
+			EventOnFriendHelperSelect(p1, p2, p3, p4, p5);
 		}
 	}
 
@@ -181,9 +181,9 @@ public class HelperSelectUITask : UITask
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_enterType = uIIntentCustom.GetStructParam<int>(ParamKey_EnterType);
 		}

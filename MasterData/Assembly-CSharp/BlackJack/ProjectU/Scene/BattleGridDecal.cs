@@ -3,7 +3,7 @@ using UnityEngine.Rendering;
 
 namespace BlackJack.ProjectU.Scene;
 
-public class BattleGridDecal(GameObject _1) : BattleGridPrefab(_1)
+public class BattleGridDecal(GameObject p1) : BattleGridPrefab(p1)
 {
 	private bool m_isShow;
 
@@ -28,35 +28,35 @@ public class BattleGridDecal(GameObject _1) : BattleGridPrefab(_1)
 		m_gameObject.transform.position += Offset;
 	}
 
-	public void UpdateGirdVertexColor(Color _1, int _1 = 0)
+	public void UpdateGirdVertexColor(Color p1, int p2 = 0)
 	{
 		DecalMeshRenderer.lightProbeUsage = LightProbeUsage.Off;
 		DecalMeshRenderer.reflectionProbeUsage = ReflectionProbeUsage.Off;
-		UpdateVertexColor(_1);
+		UpdateVertexColor(p1);
 	}
 
-	public void Show(float _1, bool _1 = false)
+	public void Show(float p1, bool p2 = false)
 	{
 		m_isShow = true;
 		m_gameObject.transform.localScale = Vector3.zero;
 		m_time = 0f;
-		m_delayShowTime = _1;
+		m_delayShowTime = p1;
 		Show();
-		if (_1)
+		if (p2)
 		{
 			ShowGridNoSmooth();
 		}
 	}
 
-	public void Hide(float _1, bool _1 = false)
+	public void Hide(float p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
 			Hide();
 			return;
 		}
 		m_isShow = false;
-		m_delayHideTime = _1;
+		m_delayHideTime = p1;
 	}
 
 	public override void Show()
@@ -91,11 +91,11 @@ public class BattleGridDecal(GameObject _1) : BattleGridPrefab(_1)
 		m_time = m_duration;
 	}
 
-	private void SmoothShowGrid(float _1)
+	private void SmoothShowGrid(float p1)
 	{
 		if (m_delayShowTime > 0f)
 		{
-			m_delayShowTime -= _1;
+			m_delayShowTime -= p1;
 			if (m_delayShowTime > 0f)
 			{
 				return;
@@ -104,17 +104,17 @@ public class BattleGridDecal(GameObject _1) : BattleGridPrefab(_1)
 		}
 		if (m_time < m_duration)
 		{
-			m_time += _1;
+			m_time += p1;
 			float k = Mathf.Clamp01(m_time / m_duration);
 			m_gameObject.transform.localScale = Vector3.LerpUnclamped(m_sourceScale, m_destScale, Easing.Back.Out(k));
 		}
 	}
 
-	private void SmoothHideGrid(float _1)
+	private void SmoothHideGrid(float p1)
 	{
 		if (m_delayHideTime > 0f)
 		{
-			m_delayHideTime -= _1;
+			m_delayHideTime -= p1;
 			if (m_delayHideTime > 0f)
 			{
 				return;
@@ -123,7 +123,7 @@ public class BattleGridDecal(GameObject _1) : BattleGridPrefab(_1)
 		}
 		if (m_time > 0f)
 		{
-			m_time -= _1;
+			m_time -= p1;
 			float k = Mathf.Clamp01(m_time / m_duration);
 			m_gameObject.transform.localScale = Vector3.LerpUnclamped(m_sourceScale, m_destScale, Easing.Back.Out(k));
 			if (m_time <= 0f)

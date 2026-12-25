@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildBattleDefendSettingUITask(string _1) : UITask(_1)
+public class GuildBattleDefendSettingUITask(string p1) : UITask(p1)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -69,37 +69,37 @@ public class GuildBattleDefendSettingUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null, Action<bool> p3 = null)
 	{
 		if (!GuildBattleUtil.IsGuildBattleOpen())
 		{
 			Debug.LogError("GuildBattleDefendSettingUITask.StartUITask UnionBattle is not running");
 			return;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+		UIIntentReturnable p4 = new UIIntentReturnable(p1, TaskName);
+		UIManager.Instance.StartUITaskWithPrepare(p4, p2, p3: true, p3);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom && _1 != null)
+		if (p1 is UIIntentCustom && p2 != null)
 		{
-			SendGetInfoReq(_1);
+			SendGetInfoReq(p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterNetWorkEvents();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterNetWorkEvents();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -194,46 +194,46 @@ public class GuildBattleDefendSettingUITask(string _1) : UITask(_1)
 		}
 		UIProcess setPanelProcess = m_setPanelCtrl.GetShowOrCloseUIProcess(m_currMode == "m_defendSettingMode");
 		UIProcess managePanelProcess = m_managePanelCtrl.GetShowOrCloseUIProcess(m_currMode == "m_manageDefendSettingMode");
-		UIProcess uIProcess = ((m_currMode == "m_defendSettingMode") ? managePanelProcess : setPanelProcess);
+		UIProcess p = ((m_currMode == "m_defendSettingMode") ? managePanelProcess : setPanelProcess);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			uIProcess = ((m_currMode == "m_defendSettingMode") ? setPanelProcess : managePanelProcess);
-			PlayUIProcess(uIProcess, _1: true, delegate
+			p = ((m_currMode == "m_defendSettingMode") ? setPanelProcess : managePanelProcess);
+			PlayUIProcess(p, p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				OnSwitchHalf(null, null);
 			});
 		}
 		else
 		{
-			PlayUIProcess(uIProcess, _1: true, delegate
+			PlayUIProcess(p, p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				OnSwitchHalf((m_currMode == "m_defendSettingMode") ? setPanelProcess : managePanelProcess, null);
 			});
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GuildBattleDefendSettingUITask.OnBackButtonClick");
-		PlayUIProcess(m_setPanelCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_setPanelCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnEditButtonClick(int _1)
+	private void OnEditButtonClick(int p1)
 	{
 		Debug.Log("GuildBattleDefendSettingUITask.OnEditButtonClick");
-		GuildFormationUITask.StartGuildDefendFormation(GuildBattleUtil.GetDeployBattleSceneId(), _1, _1: true, this);
+		GuildFormationUITask.StartGuildDefendFormation(GuildBattleUtil.GetDeployBattleSceneId(), p1, p3: true, this);
 	}
 
-	private void OnCancelButtonClick(int _1)
+	private void OnCancelButtonClick(int p1)
 	{
 		Debug.Log("GuildBattleDefendSettingUITask.OnCancelButtonClick");
 		MessageBox.Show((m_currMode == "m_manageDefendSettingMode") ? StringTableId.StringTableId_GuildBattleChairmanDelDefFormTip : StringTableId.StringTableId_GuildBattleCanelDefendSettingTip, () =>
 		{
-			GuildBattleResetDefFormationInfoNetTask guildBattleResetDefFormationInfoNetTask = new GuildBattleResetDefFormationInfoNetTask(_1, m_currMode == "m_manageDefendSettingMode");
+			GuildBattleResetDefFormationInfoNetTask guildBattleResetDefFormationInfoNetTask = new GuildBattleResetDefFormationInfoNetTask(p1, m_currMode == "m_manageDefendSettingMode");
 			guildBattleResetDefFormationInfoNetTask.EventOnStop += (Task task) =>
 			{
 				if (task is GuildBattleResetDefFormationInfoNetTask guildBattleResetDefFormationInfoNetTask2)
@@ -252,7 +252,7 @@ public class GuildBattleDefendSettingUITask(string _1) : UITask(_1)
 		}, null);
 	}
 
-	private void OnDeployButtonClick(int _1)
+	private void OnDeployButtonClick(int p1)
 	{
 		Debug.Log("GuildBattleDefendSettingUITask.OnDeployButtonClick");
 		if (GuildBattleUtil.HasSelfFormation())
@@ -262,14 +262,14 @@ public class GuildBattleDefendSettingUITask(string _1) : UITask(_1)
 		}
 		Action action = () =>
 		{
-			GuildFormationUITask.StartGuildDefendFormation(GuildBattleUtil.GetDeployBattleSceneId(), _1, _1: false, this);
+			GuildFormationUITask.StartGuildDefendFormation(GuildBattleUtil.GetDeployBattleSceneId(), p1, p3: false, this);
 		};
-		GuildBattleSetDefFormationInfo lastFormationInfo = m_playerContext.GamePlayer._0024wAe();
+		GuildBattleSetDefFormationInfo lastFormationInfo = m_playerContext.GamePlayer._0024yBe();
 		if (lastFormationInfo != null)
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleQuickFormationSetTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleQuickFormationSetTip), () =>
 			{
-				GuildSetDefensiveTeamReqNetTask guildSetDefensiveTeamReqNetTask = new GuildSetDefensiveTeamReqNetTask(_1, lastFormationInfo);
+				GuildSetDefensiveTeamReqNetTask guildSetDefensiveTeamReqNetTask = new GuildSetDefensiveTeamReqNetTask(p1, lastFormationInfo);
 				guildSetDefensiveTeamReqNetTask.EventOnStop += (Task task) =>
 				{
 					if (!(task is GuildSetDefensiveTeamReqNetTask guildSetDefensiveTeamReqNetTask2))
@@ -295,10 +295,10 @@ public class GuildBattleDefendSettingUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnSimulationButtonClick(int _1)
+	private void OnSimulationButtonClick(int p1)
 	{
 		Debug.Log("GuildBattleDefendSettingUITask.OnSimulationButtonClick");
-		GuildBattleSimulationStartNetTask guildBattleSimulationStartNetTask = new GuildBattleSimulationStartNetTask(_1);
+		GuildBattleSimulationStartNetTask guildBattleSimulationStartNetTask = new GuildBattleSimulationStartNetTask(p1);
 		guildBattleSimulationStartNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is GuildBattleSimulationStartNetTask guildBattleSimulationStartNetTask2)
@@ -316,7 +316,7 @@ public class GuildBattleDefendSettingUITask(string _1) : UITask(_1)
 		guildBattleSimulationStartNetTask.Start();
 	}
 
-	private void OnReplayButtonClick(int _1)
+	private void OnReplayButtonClick(int p1)
 	{
 		Debug.Log("GuildBattleDefendSettingUITask.OnReplayButtonClick");
 		ulong lastBattleReportId = GuildBattleUtil.GetLastBattleReportId(0uL);
@@ -330,7 +330,7 @@ public class GuildBattleDefendSettingUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnManageDefendSettingButtonClick(UIControllerBase _1)
+	private void OnManageDefendSettingButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GuildBattleDefendSettingUITask.OnManageDefendSettingButtonClick");
 		if (GuildBattleUtil.CanManageDefendSetting())
@@ -339,28 +339,28 @@ public class GuildBattleDefendSettingUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnSetDefendSettingButtonClick(UIControllerBase _1)
+	private void OnSetDefendSettingButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GuildBattleDefendSettingUITask.OnSetDefendSettingButtonClick");
 		SwitchMode("m_defendSettingMode");
 	}
 
-	private void OnSwapButtonClick(bool _1, int _1)
+	private void OnSwapButtonClick(bool p1, int p2)
 	{
 		Debug.Log("GuildBattleDefendSettingUITask.OnSwapButtonClick");
 		if (m_currMode != "m_manageDefendSettingMode")
 		{
 			return;
 		}
-		int fromIndex = _1;
+		int fromIndex = p2;
 		int toIndex = 0;
-		if (_1)
+		if (p1)
 		{
-			toIndex = _1 - 1;
+			toIndex = p2 - 1;
 		}
 		else
 		{
-			toIndex = _1 + 1;
+			toIndex = p2 + 1;
 		}
 		if (toIndex < 0 || toIndex >= m_formationInfoList.Count)
 		{
@@ -390,7 +390,7 @@ public class GuildBattleDefendSettingUITask(string _1) : UITask(_1)
 		StartUpdatePipeLine();
 	}
 
-	private void OnOrderButtonClick(UIControllerBase _1)
+	private void OnOrderButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GuildBattleDefendSettingUITask.OnOrderButtonClick");
 		if (m_currMode != "m_manageDefendSettingMode")
@@ -424,7 +424,7 @@ public class GuildBattleDefendSettingUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnSwitchHalf(UIProcess _1, Action _1)
+	private void OnSwitchHalf(UIProcess p1, Action p2)
 	{
 		if (m_currMode == "m_defendSettingMode" && m_layerArray.Length != 0 && m_layerArray[0].State == SceneLayerBase.LayerState.Unused)
 		{
@@ -434,20 +434,20 @@ public class GuildBattleDefendSettingUITask(string _1) : UITask(_1)
 		{
 			SceneManager.Instance.PushLayer(m_layerArray[1]);
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		PlayUIProcess(_1, _1: true, delegate
+		PlayUIProcess(p1, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	private void SendGetInfoReq(Action<bool> _1 = null)
+	private void SendGetInfoReq(Action<bool> p1 = null)
 	{
 		bool result = true;
 		GuildBattleGetSelfDefFormationInfoNetTask guildBattleGetSelfDefFormationInfoNetTask = new GuildBattleGetSelfDefFormationInfoNetTask();
@@ -458,38 +458,38 @@ public class GuildBattleDefendSettingUITask(string _1) : UITask(_1)
 				result = false;
 				Debug.LogError("GuildBattleDefendSettingUITask.SendGetInfoReq fail");
 			}
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1(result);
+				p1(result);
 			}
 		};
 		guildBattleGetSelfDefFormationInfoNetTask.Start();
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom)
+		if (p1 is UIIntentCustom)
 		{
 			m_currMode = "m_defendSettingMode";
 			EnablePipelineStateMask(PipeLineStateMaskType.ResetScrollView);
 		}
 	}
 
-	private void SwitchMode(string _1)
+	private void SwitchMode(string p1)
 	{
-		if (!(m_currMode == _1))
+		if (!(m_currMode == p1))
 		{
-			m_currMode = _1;
+			m_currMode = p1;
 			EnablePipelineStateMask(PipeLineStateMaskType.SwitchMode);
 			EnablePipelineStateMask(PipeLineStateMaskType.ResetScrollView);
 			StartUpdatePipeLine();
@@ -506,7 +506,7 @@ public class GuildBattleDefendSettingUITask(string _1) : UITask(_1)
 		m_playerContext.EventOnGuildBattleInfoGetAck -= OnGuildBattleInfoGetAck;
 	}
 
-	private void OnGuildBattleInfoGetAck(int _1)
+	private void OnGuildBattleInfoGetAck(int p1)
 	{
 		Debug.Log("GuildBattleDefendSettingUITask.OnGuildBattleInfoGetAck");
 		OnBackButtonClick(null);

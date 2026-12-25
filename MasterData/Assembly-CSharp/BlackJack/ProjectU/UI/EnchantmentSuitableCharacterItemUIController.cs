@@ -24,14 +24,14 @@ public class EnchantmentSuitableCharacterItemUIController : UIControllerBase
 	[AutoBind("./TextNum", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_percent;
 
-	public void Initialize(int _1, EnchantmentScrollSuitableCharacterList _1)
+	public void Initialize(int p1, EnchantmentScrollSuitableCharacterList p2)
 	{
-		m_bgImage.SetActiveSafely(_1 % 2 == 0);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharacterID);
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+		m_bgImage.SetActiveSafely(p1 % 2 == 0);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2.CharacterID);
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 		m_qualityImage.SetSpriteSafely(AssetUtility.GetSprite(configDataCharacterInfo.GetSmallHeadRarityPath()));
 		m_headImage.SetSpriteSafely(AssetUtility.GetSprite(UIUtility.GetPlayerSmallHeadIconImageName(configDataCharacterInfo.ID)));
-		m_percent.text = (float)_1.Percent / 100f + "%";
+		m_percent.text = (float)p2.Percent / 100f + "%";
 	}
 
 	protected override void OnBindFiledsCompleted()

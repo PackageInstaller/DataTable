@@ -14,7 +14,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
+public class UnRealSeaLiBaiUITask(string p1) : UITask(p1)
 {
 	private UnRealSeaLiBaiUIController m_mainCtrl;
 
@@ -73,33 +73,33 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool HaveStoreRedPoint(int _1)
+	public static bool HaveStoreRedPoint(int p1)
 	{
-		if (!IsActivityOpen(_1))
+		if (!IsActivityOpen(p1))
 		{
 			return false;
 		}
-		return StrangeMazeUtil.HasExchangeNewGood(_1);
+		return StrangeMazeUtil.HasExchangeNewGood(p1);
 	}
 
-	public static bool IsActivityOpen(int _1, bool _1 = false)
+	public static bool IsActivityOpen(int p1, bool p2 = false)
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, p2))
 		{
 			return false;
 		}
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(_1);
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p1);
 		if (activityInfo == null)
 		{
-			if (_1)
+			if (p2)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
 			return false;
 		}
-		if (!activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (!activityInfo._0024ike(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			if (_1)
+			if (p2)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
@@ -108,73 +108,73 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 		return true;
 	}
 
-	public static UITaskBase StartUITask(UIIntent _1, int _1, Action _1 = null, int _1 = 0, bool _1 = false)
+	public static UITaskBase StartUITask(UIIntent p1, int p2, Action p3 = null, int p4 = 0, bool p5 = false)
 	{
-		if (!IsActivityOpen(_1, _1: true))
+		if (!IsActivityOpen(p2, p2: true))
 		{
 			return null;
 		}
-		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(_1);
+		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(p2);
 		if (unrealSeaSettingIdByActivityId <= 0)
 		{
-			Debug.LogError("UnRealSeaLiBaiUITask StartUITask settingId is invalid, activityId:" + _1);
+			Debug.LogError("UnRealSeaLiBaiUITask StartUITask settingId is invalid, activityId:" + p2);
 			return null;
 		}
 		bool isTaskPipelineEnd = false;
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			WorldMapUtil.DestroyScene(false, true);
-			if (_1 != null)
+			WorldMapUtil.DestroyScene(p1: false);
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 			if (isTaskPipelineEnd)
 			{
 				CommonUITask.Instance.HideFadeOutLoadingFadeIn();
 			}
 		}, FadeStyle.Black, 0f, 0f);
-		Action<bool> action = delegate
+		Action<bool> p6 = (bool flag) =>
 		{
 			isTaskPipelineEnd = true;
 			CommonUITask.Instance.HideFadeOutLoadingFadeIn();
 		};
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(UnRealSeaLiBaiUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(UnRealSeaLiBaiUITask).Name);
 		uIIntentReturnable.SetParam("id", unrealSeaSettingIdByActivityId);
-		uIIntentReturnable.SetParam("battleId", _1);
-		uIIntentReturnable.SetParam("before", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, action) as UnRealSeaLiBaiUITask;
+		uIIntentReturnable.SetParam("battleId", p4);
+		uIIntentReturnable.SetParam("before", p5);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p6) as UnRealSeaLiBaiUITask;
 	}
 
-	public static UITaskBase StartUITaskFromBattle(UIIntent _1, int _1, int _1, bool _1)
+	public static UITaskBase StartUITaskFromBattle(UIIntent p1, int p2, int p3, bool p4)
 	{
-		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(_1);
-		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
+		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(p2);
+		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p3);
 		if (unrealSeaSettingIdByActivityId <= 0 || configDataUnrealSeaLevelInfo == null)
 		{
-			Debug.LogError("UnRealSeaLiBaiUITask StartUITask settingId is invalid, activityId:" + _1);
+			Debug.LogError("UnRealSeaLiBaiUITask StartUITask settingId is invalid, activityId:" + p2);
 			return null;
 		}
-		return StartUITask(_1, _1, null, configDataUnrealSeaLevelInfo.Belong.Belong.ID, _1);
+		return StartUITask(p1, p2, null, configDataUnrealSeaLevelInfo.Belong.Belong.ID, p4);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -236,7 +236,7 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 		(m_currIntent as UIIntentCustom).RemoveParam("battleId");
 		int playerSeaInfoId = GetPlayerSeaInfoId();
 		m_curSeaInfoIndex = ((m_battleSeaId > 0) ? SeaInfoCnfId2SeaInfoCnfIndex(m_battleSeaId) : SeaInfoCnfId2SeaInfoCnfIndex(playerSeaInfoId));
-		bool flag = GameStaticVar.gamePlayer._0024OzD(m_battleSeaId);
+		bool flag = GameStaticVar.gamePlayer._0024Qae(m_battleSeaId);
 		m_isPlayBattleComplete = ((m_battleSeaId > 0) & flag) && !structParam;
 		if (m_isPlayBattleComplete && playerSeaInfoId != m_battleSeaId)
 		{
@@ -251,7 +251,7 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 		foreach (KeyValuePair<int, ConfigDataLiBaiCharGroup> item in ConfigDataLoader.Instance.GetAllConfigDataLiBaiCharGroup())
 		{
 			ConfigDataLiBaiCharGroup value = item.Value;
-			if ((value.Time <= 0 || SeaInfoCnfId2SeaInfoCnfIndex(value.Time, -1) >= 0) && (value.Time <= 0 || GameStaticVar.gamePlayer._0024OzD(value.Time)))
+			if ((value.Time <= 0 || SeaInfoCnfId2SeaInfoCnfIndex(value.Time, -1) >= 0) && (value.Time <= 0 || GameStaticVar.gamePlayer._0024Qae(value.Time)))
 			{
 				list.Add(value);
 				List<int> list2 = new List<int>();
@@ -261,11 +261,11 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 			}
 		}
 		int curShowSeaCnfId = ((m_battleSeaId > 0) ? m_battleSeaId : playerSeaInfoId);
-		list.Sort((ConfigDataLiBaiCharGroup configDataLiBaiCharGroup, ConfigDataLiBaiCharGroup configDataLiBaiCharGroup2) =>
+		list.Sort((ConfigDataLiBaiCharGroup p1, ConfigDataLiBaiCharGroup p2) =>
 		{
-			int num2 = Mathf.Abs(configDataLiBaiCharGroup.Time - curShowSeaCnfId);
-			int num3 = Mathf.Abs(configDataLiBaiCharGroup2.Time - curShowSeaCnfId);
-			return (num2 != num3) ? (num2 - num3) : (configDataLiBaiCharGroup.ID - configDataLiBaiCharGroup2.ID);
+			int num2 = Mathf.Abs(p1.Time - curShowSeaCnfId);
+			int num3 = Mathf.Abs(p2.Time - curShowSeaCnfId);
+			return (num2 != num3) ? (num2 - num3) : (p1.ID - p2.ID);
 		});
 		m_npcCreateOrderList.Clear();
 		for (int num = 0; num < list.Count; num++)
@@ -285,29 +285,29 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 			int playerSeaInfoId = GetPlayerSeaInfoId();
 			int num = SeaInfoCnfId2SeaInfoCnfIndex(playerSeaInfoId);
 			ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = m_unrealSeaInfoList.get_Item(num);
-			bool flag2 = GameStaticVar.gamePlayer._0024OzD(configDataUnrealSeaInfo.ID);
-			UnRealSeaLiBaiTMSceneState unRealSeaLiBaiTMSceneState = ((!flag2) ? UnRealSeaLiBaiTMSceneState.Unlock : UnRealSeaLiBaiTMSceneState.Any);
+			bool flag2 = GameStaticVar.gamePlayer._0024Qae(configDataUnrealSeaInfo.ID);
+			UnRealSeaLiBaiTMSceneState p = ((!flag2) ? UnRealSeaLiBaiTMSceneState.Unlock : UnRealSeaLiBaiTMSceneState.Any);
 			if (m_isPlayBattleComplete)
 			{
-				unRealSeaLiBaiTMSceneState = UnRealSeaLiBaiTMSceneState.Unlock;
+				p = UnRealSeaLiBaiTMSceneState.Unlock;
 			}
-			m_sceneCtrl.SetTimelineToScene(num, unRealSeaLiBaiTMSceneState, (m_battleSeaId > 0) ? UnRealSeaLiBaiSceneController.ENCamera.Level : UnRealSeaLiBaiSceneController.ENCamera.ALL);
+			m_sceneCtrl.SetTimelineToScene(num, p, (m_battleSeaId > 0) ? UnRealSeaLiBaiSceneController.ENCamera.Level : UnRealSeaLiBaiSceneController.ENCamera.ALL);
 			if (m_isPlayBattleComplete)
 			{
-				PlayUIProcess(m_mainCtrl.GetCloseUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.GetCloseUIProcess(p1: true));
 				PostDelayTimeExecuteAction(NewBattleWinDrama, 0.5f);
 			}
 			else if (m_battleSeaId > 0)
 			{
-				PlayUIProcess(m_mainCtrl.GetShowUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.GetShowUIProcess(p1: true));
 				int num2 = SeaInfoCnfId2SeaInfoCnfIndex(m_battleSeaId);
-				UnRealSeaLiBaiTMSceneState unRealSeaLiBaiTMSceneState2 = ((!GameStaticVar.gamePlayer._0024OzD(m_battleSeaId)) ? UnRealSeaLiBaiTMSceneState.Unlock : UnRealSeaLiBaiTMSceneState.Any);
-				m_sceneCtrl.SetTimelineToScene(num2, unRealSeaLiBaiTMSceneState2, UnRealSeaLiBaiSceneController.ENCamera.Level);
+				UnRealSeaLiBaiTMSceneState p2 = ((!GameStaticVar.gamePlayer._0024Qae(m_battleSeaId)) ? UnRealSeaLiBaiTMSceneState.Unlock : UnRealSeaLiBaiTMSceneState.Any);
+				m_sceneCtrl.SetTimelineToScene(num2, p2, UnRealSeaLiBaiSceneController.ENCamera.Level);
 				m_mainCtrl.UpdateSelectLevel(m_unrealSeaInfoList.get_Item(num2));
 			}
 			else
 			{
-				PlayUIProcess(m_mainCtrl.GetShowUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.GetShowUIProcess(p1: true));
 				m_mainCtrl.UpdateSelectLevel(configDataUnrealSeaInfo);
 			}
 			Debug.Log($"UnRealSeaLiBai TaskInit:idx:{m_curSeaInfoIndex}id:{configDataUnrealSeaInfo.ID}complete:{flag2}battleComplete:{m_isPlayBattleComplete}");
@@ -333,9 +333,9 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 		StartBattleAfterTimeline();
 		if (!string.IsNullOrEmpty(sceneInfo.Scenario))
 		{
-			PlayUIProcess(m_mainCtrl.GetDingchangShiUIProcess(true, false), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetDingchangShiUIProcess(p1: true, p2: false), p2: true, (UIProcess p1, bool p2) =>
 			{
-				PlayUIProcess(m_mainCtrl.GetDingchangShiUIProcess(false, false), _1: true, delegate
+				PlayUIProcess(m_mainCtrl.GetDingchangShiUIProcess(p1: false, p2: false), p2: true, (UIProcess uIProcess, bool flag) =>
 				{
 					m_completeFlagOfUI = true;
 					FinishBattleAfterTimeline();
@@ -355,29 +355,29 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Stop();
 		WorldMapUtil.CreateCampScene(() =>
 		{
 			ReturnPrevUITask();
-		}, true, true);
+		}, p2: true);
 	}
 
-	private void OnGetPath(ItemType _1, int _1)
+	private void OnGetPath(ItemType p1, int p2)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, m_currIntent);
+		ItemGetApproachUITask.StartUITask(p1, p2, m_currIntent);
 	}
 
-	private void OnFunctionClick(UIControllerBase _1)
+	private void OnFunctionClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_LibaiStory);
 	}
 
-	private void OnShopBtnClick(UIControllerBase _1)
+	private void OnShopBtnClick(UIControllerBase p1)
 	{
 		ConfigDataUnrealSeaSetting settingCnf = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_settingId);
-		if (!IsActivityOpen(settingCnf?.ActivityID ?? 0, _1: true))
+		if (!IsActivityOpen(settingCnf?.ActivityID ?? 0, p2: true))
 		{
 			return;
 		}
@@ -390,14 +390,14 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnBattleBtnClick(UIControllerBase _1)
+	private void OnBattleBtnClick(UIControllerBase p1)
 	{
-		if (!IsActivityOpen(ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_settingId)?.ActivityID ?? 0, _1: true))
+		if (!IsActivityOpen(ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_settingId)?.ActivityID ?? 0, p2: true))
 		{
 			return;
 		}
 		int iD = m_unrealSeaInfoList.get_Item(m_curSeaInfoIndex).ID;
-		bool flag = GameStaticVar.gamePlayer._0024OzD(iD);
+		bool flag = GameStaticVar.gamePlayer._0024Qae(iD);
 		int playerSeaInfoId = GetPlayerSeaInfoId();
 		int num = SeaInfoCnfId2SeaInfoCnfIndex(playerSeaInfoId);
 		if (flag || num >= m_curSeaInfoIndex)
@@ -406,7 +406,7 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 			return;
 		}
 		SaveSeaCnfId2Local(iD);
-		PlayUIProcess(m_mainCtrl.GetCloseUIProcess(_1: true));
+		PlayUIProcess(m_mainCtrl.GetCloseUIProcess(p1: true));
 		m_sceneCtrl.PlayTimelineBetweenScene(num, UnRealSeaLiBaiTMSceneState.Any, m_curSeaInfoIndex, UnRealSeaLiBaiTMSceneState.Unlock, () =>
 		{
 			ShowDingChangShiBeforeBattle();
@@ -415,7 +415,7 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 
 	private void ShowDingChangShiBeforeBattle()
 	{
-		bool flag = GameStaticVar.gamePlayer._0024OzD(m_unrealSeaInfoList.get_Item(m_curSeaInfoIndex).ID);
+		bool flag = GameStaticVar.gamePlayer._0024Qae(m_unrealSeaInfoList.get_Item(m_curSeaInfoIndex).ID);
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = m_unrealSeaInfoList.get_Item(m_curSeaInfoIndex);
 		if (string.IsNullOrEmpty(configDataUnrealSeaInfo.Scenario))
 		{
@@ -423,22 +423,22 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 			return;
 		}
 		m_sceneCtrl.SetTimelineToScene(m_curSeaInfoIndex, (!flag) ? UnRealSeaLiBaiTMSceneState.Unlock : UnRealSeaLiBaiTMSceneState.Any, UnRealSeaLiBaiSceneController.ENCamera.Level);
-		PlayUIProcess(m_mainCtrl.GetDingchangShiUIProcess(true, true));
+		PlayUIProcess(m_mainCtrl.GetDingchangShiUIProcess(p1: true, p2: true));
 		m_mainCtrl.UpdateDingChangShi(configDataUnrealSeaInfo);
 	}
 
-	private void OnBattleStartClick(UIControllerBase _1)
+	private void OnBattleStartClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetDingchangShiUIProcess(false, true, true));
+		PlayUIProcess(m_mainCtrl.GetDingchangShiUIProcess(p1: false, p2: true, p3: true));
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_settingId);
-		if (!IsActivityOpen(configDataUnrealSeaSetting?.ActivityID ?? 0, _1: true))
+		if (!IsActivityOpen(configDataUnrealSeaSetting?.ActivityID ?? 0, p2: true))
 		{
 			return;
 		}
 		ConfigDataUnrealSeaInfo unrealSeaInfo = m_unrealSeaInfoList.get_Item(m_curSeaInfoIndex);
 		if (unrealSeaInfo.DialogSectionId != 0)
 		{
-			DialogUITask.StartDialogUITask(ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(unrealSeaInfo.DialogSectionId).DialogId, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(unrealSeaInfo.DialogSectionId).DialogId, DialogCallType.Normal, (int num) =>
 			{
 				OnDlgEnd(unrealSeaInfo.ID);
 			});
@@ -456,36 +456,36 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 			}
 			else
 			{
-				PlayUIProcess(m_mainCtrl.GetShowUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.GetShowUIProcess(p1: true));
 			}
 		};
 		unRealSeaBattleReqNetTask.Start();
 	}
 
-	private void OnDlgEnd(int _1)
+	private void OnDlgEnd(int p1)
 	{
-		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_settingId).ActivityID, _1);
+		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_settingId).ActivityID, p1);
 		unRealSeaDialogueFinishNetTask.EventOnUnrealSeaDlgRecRewardAck = OnGetRwdAck;
 		unRealSeaDialogueFinishNetTask.Start();
 	}
 
-	private void OnGetRwdAck(int _1, int _1, List<BagItem> _1)
+	private void OnGetRwdAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		if (_1.Count > 0)
+		if (p3.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p3);
 		}
-		OnDlgActionFinish(_1);
+		OnDlgActionFinish(p2);
 	}
 
-	private void OnDlgActionFinish(int _1)
+	private void OnDlgActionFinish(int p1)
 	{
-		ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(_1);
+		ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(p1);
 		if (configDataUnrealSeaDialogSectionInfo != null && configDataUnrealSeaDialogSectionInfo.CutInVideoId != 0)
 		{
 			ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(configDataUnrealSeaDialogSectionInfo.CutInVideoId);
@@ -493,39 +493,39 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnSeaItemClick(ConfigDataUnrealSeaInfo _1)
+	private void OnSeaItemClick(ConfigDataUnrealSeaInfo p1)
 	{
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_settingId);
-		if (!GameStaticVar.gamePlayer._0024PzD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _2))
+		if (!GameStaticVar.gamePlayer._0024Rae(configDataUnrealSeaSetting.ActivityID, p1.ID, out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
 		int playerSeaInfoId = GetPlayerSeaInfoId();
 		SeaInfoCnfId2SeaInfoCnfIndex(playerSeaInfoId);
 		_ = m_curSeaInfoIndex;
-		int num = (m_curSeaInfoIndex = m_unrealSeaInfoList.IndexOf(_1));
-		m_mainCtrl.UpdateSelectLevel(_1, _1: false);
-		bool flag = GameStaticVar.gamePlayer._0024OzD(_1.ID);
-		m_sceneCtrl.SetTimelineToScene(num, (!flag) ? UnRealSeaLiBaiTMSceneState.Unlock : UnRealSeaLiBaiTMSceneState.Any, UnRealSeaLiBaiSceneController.ENCamera.Stage);
+		int p3 = (m_curSeaInfoIndex = m_unrealSeaInfoList.IndexOf(p1));
+		m_mainCtrl.UpdateSelectLevel(p1, p2: false);
+		bool flag = GameStaticVar.gamePlayer._0024Qae(p1.ID);
+		m_sceneCtrl.SetTimelineToScene(p3, (!flag) ? UnRealSeaLiBaiTMSceneState.Unlock : UnRealSeaLiBaiTMSceneState.Any, UnRealSeaLiBaiSceneController.ENCamera.Stage);
 	}
 
-	private void SaveSeaCnfId2Local(int _1)
+	private void SaveSeaCnfId2Local(int p1)
 	{
-		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_CelebrityStory, -1001, out var _);
-		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_CelebrityStory, -1001);
-		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_CelebrityStory, -1001, _1);
+		GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_CelebrityStory, -1001, out var _);
+		GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_CelebrityStory, -1001);
+		GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_CelebrityStory, -1001, p1);
 	}
 
 	private int GetPlayerSeaInfoId()
 	{
-		bool flag = GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_CelebrityStory, -1001, out var );
+		bool flag = GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_CelebrityStory, -1001, out var p);
 		int iD = m_unrealSeaInfoList.get_Item(0).ID;
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_settingId);
 		for (int num = m_unrealSeaInfoList.Count - 1; num >= 0; num--)
 		{
 			ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = m_unrealSeaInfoList.get_Item(num);
-			if (GameStaticVar.gamePlayer._0024OzD(configDataUnrealSeaInfo.ID))
+			if (GameStaticVar.gamePlayer._0024Qae(configDataUnrealSeaInfo.ID))
 			{
 				iD = configDataUnrealSeaInfo.ID;
 				break;
@@ -535,25 +535,25 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 		int num3 = -1;
 		if (flag)
 		{
-			num3 = ((GameStaticVar.gamePlayer._0024PzD(configDataUnrealSeaSetting.ActivityID, , out var _) && !GameStaticVar.gamePlayer._0024OzD()) ? SeaInfoCnfId2SeaInfoCnfIndex() : (-1));
+			num3 = ((GameStaticVar.gamePlayer._0024Rae(configDataUnrealSeaSetting.ActivityID, p, out var _) && !GameStaticVar.gamePlayer._0024Qae(p)) ? SeaInfoCnfId2SeaInfoCnfIndex(p) : (-1));
 		}
 		if (num2 < num3)
 		{
-			return ;
+			return p;
 		}
 		return iD;
 	}
 
-	private int SeaInfoCnfId2SeaInfoCnfIndex(int _1, int _1 = 0)
+	private int SeaInfoCnfId2SeaInfoCnfIndex(int p1, int p2 = 0)
 	{
 		for (int num = m_unrealSeaInfoList.Count - 1; num >= 0; num--)
 		{
-			if (m_unrealSeaInfoList.get_Item(num).ID == _1)
+			if (m_unrealSeaInfoList.get_Item(num).ID == p1)
 			{
 				return num;
 			}
 		}
-		return _1;
+		return p2;
 	}
 
 	private void StartBattleAfterTimeline()
@@ -567,21 +567,21 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 		if (m_completeFlagOfUI && m_completeFlagOfScene)
 		{
 			ConfigDataUnrealSeaInfo sceneInfo = m_unrealSeaInfoList.get_Item(m_curSeaInfoIndex);
-			PlayUIProcess(m_mainCtrl.GetShowUIProcess(_1: true), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetShowUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
 				m_mainCtrl.UpdateSelectLevel(sceneInfo);
 			});
 		}
 	}
 
-	private void PlayPv(Action _1 = null)
+	private void PlayPv(Action p1 = null)
 	{
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_settingId);
 		if (configDataUnrealSeaSetting == null)
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 			return;
 		}
@@ -590,24 +590,24 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 		{
 			CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, () =>
 			{
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1();
+					p1();
 				}
 			});
 		}
-		else if (_1 != null)
+		else if (p1 != null)
 		{
-			_1();
+			p1();
 		}
 	}
 
 	private bool NeedPlayPV()
 	{
 		int num;
-		if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_CelebrityStory, -1002, out var ))
+		if (GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_CelebrityStory, -1002, out var p))
 		{
-			num = (( != m_settingId) ? 1 : 0);
+			num = ((p != m_settingId) ? 1 : 0);
 			if (num == 0)
 			{
 				goto IL_0059;
@@ -617,16 +617,16 @@ public class UnRealSeaLiBaiUITask(string _1) : UITask(_1)
 		{
 			num = 1;
 		}
-		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_CelebrityStory, -1002);
-		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_CelebrityStory, -1002, m_settingId);
+		GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_CelebrityStory, -1002);
+		GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_CelebrityStory, -1002, m_settingId);
 		goto IL_0059;
 		IL_0059:
 		return (byte)num != 0;
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void HandleUIAudio()

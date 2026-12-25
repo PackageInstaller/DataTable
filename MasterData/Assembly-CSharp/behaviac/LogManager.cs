@@ -29,11 +29,11 @@ public class LogManager : IDisposable
 		_0024ib = null;
 	}
 
-	public void _0024ub(string _1)
+	public void _0024ub(string p1)
 	{
 	}
 
-	public void _0024Ub(Agent _1, string _1, EActionResult _1, LogMode _1)
+	public void _0024Ub(Agent p1, string p2, EActionResult p3, LogMode p4)
 	{
 	}
 
@@ -41,41 +41,41 @@ public class LogManager : IDisposable
 	{
 	}
 
-	public void _0024Vb(Agent _1, string _1, string _1, string _1)
+	public void _0024Vb(Agent p1, string p2, string p3, string p4)
 	{
 	}
 
-	public void _0024wb(Agent _1, string _1, long _1)
+	public void _0024wb(Agent p1, string p2, long p3)
 	{
 	}
 
-	public void _0024Wb(LogMode _1, string _1, string _1, params object[] _1)
+	public void _0024Wb(LogMode p1, string p2, string p3, params object[] p4)
 	{
 	}
 
-	public void _0024xb(string _1, params object[] _1)
+	public void _0024xb(string p1, params object[] p2)
 	{
 	}
 
-	public void _0024Xb(string _1, params object[] _1)
+	public void _0024Xb(string p1, params object[] p2)
 	{
 	}
 
-	public void _0024yb(Agent _1, string _1, object _1)
+	public void _0024yb(Agent p1, string p2, object p3)
 	{
 	}
 
-	public void _0024Yb(string _1, params object[] _1)
+	public void _0024Yb(string p1, params object[] p2)
 	{
-		_0024Wb(LogMode.ELM_log, "warning", _1, _1);
+		_0024Wb(LogMode.ELM_log, "warning", p1, p2);
 	}
 
-	public void _0024zb(string _1, params object[] _1)
+	public void _0024zb(string p1, params object[] p2)
 	{
-		_0024Wb(LogMode.ELM_log, "error", _1, _1);
+		_0024Wb(LogMode.ELM_log, "error", p1, p2);
 	}
 
-	public void _0024Zb(Agent _1)
+	public void _0024Zb(Agent p1)
 	{
 	}
 
@@ -83,12 +83,12 @@ public class LogManager : IDisposable
 	{
 	}
 
-	protected virtual StreamWriter _0024Lyc(Agent _1)
+	protected virtual StreamWriter _0024Gzc(Agent p1)
 	{
 		return null;
 	}
 
-	private void _0024AB(Agent _1, string _1)
+	private void _0024AB(Agent p1, string p2)
 	{
 	}
 }

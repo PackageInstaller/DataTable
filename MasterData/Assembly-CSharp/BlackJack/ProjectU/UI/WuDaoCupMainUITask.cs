@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
+public class WuDaoCupMainUITask(string p1) : UITask("WuDaoCupMainUITask")
 {
 	private const string ParamKey_EntryId = "EntryId";
 
@@ -49,20 +49,20 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static WuDaoCupMainUITask StartUITask(UIIntent _1, int _1 = 0, Action<bool> _1 = null, bool _1 = false)
+	public static WuDaoCupMainUITask StartUITask(UIIntent p1, int p2 = 0, Action<bool> p3 = null, bool p4 = false)
 	{
-		ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupEntryInfo(_1);
+		ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupEntryInfo(p2);
 		if (configDataWuDaoCupEntryInfo == null)
 		{
-			Debug.LogError($"WuDaoCupMainUITask.StartUITask: entry config not found, entryId={_1}");
-			_1?.Invoke(obj: false);
+			Debug.LogError($"WuDaoCupMainUITask.StartUITask: entry config not found, entryId={p2}");
+			p3?.Invoke(obj: false);
 			return null;
 		}
 		EquipSeparatorWrapper.SendEnterEquipSeparator(configDataWuDaoCupEntryInfo.ActivityId);
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "WuDaoCupMainUITask");
-		uIIntentReturnable.SetParam("EntryId", _1);
-		uIIntentReturnable.SetParam("Prosperity", _1);
-		WuDaoCupMainUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as WuDaoCupMainUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "WuDaoCupMainUITask");
+		uIIntentReturnable.SetParam("EntryId", p2);
+		uIIntentReturnable.SetParam("Prosperity", p4);
+		WuDaoCupMainUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) as WuDaoCupMainUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start WuDaoCupMainUITask failed.");
@@ -70,19 +70,19 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterNetEvent();
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -97,7 +97,7 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 			m_mainCtrl.SetButtonClickListener("m_difficultyButton", null);
 			m_mainCtrl.SetButtonClickListener("m_challengeButton", null);
 			m_mainCtrl.EventOnSectItemClick -= OnSectItemClick;
-			Singleton<EventManager>.Instance._0024SNb(EventID.WuDaoCupLevelUpEnd, ProsperityLevelUpEnd);
+			Singleton<EventManager>.Instance._0024Yob(EventID.WuDaoCupLevelUpEnd, ProsperityLevelUpEnd);
 		}
 		UnregisterNetEvent();
 		base.OnStop();
@@ -120,7 +120,7 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 			m_mainCtrl.SetButtonClickListener("m_difficultyButton", OnDifficultyButtonClick);
 			m_mainCtrl.SetButtonClickListener("m_challengeButton", OnChallengeButtonClick);
 			m_mainCtrl.EventOnSectItemClick += OnSectItemClick;
-			Singleton<EventManager>.Instance._0024qNb(EventID.WuDaoCupLevelUpEnd, ProsperityLevelUpEnd);
+			Singleton<EventManager>.Instance._0024wob(EventID.WuDaoCupLevelUpEnd, ProsperityLevelUpEnd);
 		}
 	}
 
@@ -143,25 +143,25 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 		}
 	}
 
-	private WuDaoCupMainViewData BuildMainViewData(int _1)
+	private WuDaoCupMainViewData BuildMainViewData(int p1)
 	{
 		WuDaoCupMainViewData wuDaoCupMainViewData = new WuDaoCupMainViewData();
-		wuDaoCupMainViewData.EntryConfig = ConfigDataLoader.Instance.GetConfigDataWuDaoCupEntryInfo(_1);
+		wuDaoCupMainViewData.EntryConfig = ConfigDataLoader.Instance.GetConfigDataWuDaoCupEntryInfo(p1);
 		if (wuDaoCupMainViewData.EntryConfig == null)
 		{
 			return wuDaoCupMainViewData;
 		}
-		wuDaoCupMainViewData.EntryId = _1;
-		wuDaoCupMainViewData.CurrentDifficulty = WuDaoCupUtility.GetCurrentDifficulty(_1);
-		wuDaoCupMainViewData.ProsperityLevel = WuDaoCupUtility.GetProsperityLevel(_1);
+		wuDaoCupMainViewData.EntryId = p1;
+		wuDaoCupMainViewData.CurrentDifficulty = WuDaoCupUtility.GetCurrentDifficulty(p1);
+		wuDaoCupMainViewData.ProsperityLevel = WuDaoCupUtility.GetProsperityLevel(p1);
 		wuDaoCupMainViewData.ActivityTimeText = GetActivityTimeText(wuDaoCupMainViewData.EntryConfig.ActivityId);
-		wuDaoCupMainViewData.HasAnyFinishedLevel = WuDaoCupUtility.HasAnyProgress(_1);
+		wuDaoCupMainViewData.HasAnyFinishedLevel = WuDaoCupUtility.HasAnyProgress(p1);
 		foreach (int sectId in wuDaoCupMainViewData.EntryConfig.SectIds)
 		{
 			ConfigDataWuDaoCupSectInfo configDataWuDaoCupSectInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupSectInfo(sectId);
 			if (configDataWuDaoCupSectInfo != null)
 			{
-				WuDaoCupSectItemData wuDaoCupSectItemData = WuDaoCupUtility.BuildSectItemData(_1, wuDaoCupMainViewData.EntryConfig, configDataWuDaoCupSectInfo);
+				WuDaoCupSectItemData wuDaoCupSectItemData = WuDaoCupUtility.BuildSectItemData(p1, wuDaoCupMainViewData.EntryConfig, configDataWuDaoCupSectInfo);
 				if (configDataWuDaoCupSectInfo.IsChallenge)
 				{
 					wuDaoCupMainViewData.ChallengeItem = wuDaoCupSectItemData;
@@ -175,21 +175,21 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 		return wuDaoCupMainViewData;
 	}
 
-	private string GetActivityTimeText(int _1)
+	private string GetActivityTimeText(int p1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(p1);
 		if (iLBOperationalActivityBase == null)
 		{
 			return string.Empty;
 		}
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime);
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-		return string.Format(format, iLBOperationalActivityBase._0024RIe().ToString(text), iLBOperationalActivityBase._0024sIe().ToString(text));
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityTime);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+		return string.Format(format, iLBOperationalActivityBase._0024Gke().ToString(text), iLBOperationalActivityBase._0024hke().ToString(text));
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>("EntryId");
 			m_proserityUp = uIIntentCustom.GetStructParam<bool>("Prosperity");
@@ -213,48 +213,48 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 		m_playerContext.EventOnWuDaoCupSweepAck -= OnSweepAck;
 	}
 
-	private void OnSelectDifficultyAck(int _1, int _1)
+	private void OnSelectDifficultyAck(int p1, int p2)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnResetAck(int _1)
+	private void OnResetAck(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnSetChampionAck(int _1, int _1, int _1)
+	private void OnSetChampionAck(int p1, int p2, int p3)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnSweepAck(int _1, int _1, List<BagItem> _1)
+	private void OnSweepAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: false);
+		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: false);
 		if (uIProcess == null)
 		{
 			Pause();
 			ReturnPrevUITask();
 			return;
 		}
-		PlayUIProcess(uIProcess, _1: true, (UIProcess uIProcess2, bool flag) =>
+		PlayUIProcess(uIProcess, p2: true, (UIProcess uIProcess2, bool flag) =>
 		{
 			if (flag)
 			{
@@ -264,23 +264,23 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 		});
 	}
 
-	private void OnHelpButtonClick(UIControllerBase _1)
+	private void OnHelpButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_WuDaoCup);
 	}
 
-	private void OnRewardButtonClick(UIControllerBase _1)
+	private void OnRewardButtonClick(UIControllerBase p1)
 	{
 		WuDaoCupRewardDetailUITask.StartUITask(m_entryId);
 	}
 
-	private void OnResetButtonClick(UIControllerBase _1)
+	private void OnResetButtonClick(UIControllerBase p1)
 	{
 		if (GameStaticVar.gamePlayer is GamePlayer gamePlayer)
 		{
-			if (!gamePlayer._0024jXB(m_entryId, out var _2))
+			if (!gamePlayer._0024UyB(m_entryId, out var p2))
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p2);
 			}
 			else
 			{
@@ -291,11 +291,11 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 
 	private void SendResetReq()
 	{
-		new WuDaoCupResetNetTask(m_entryId).Send((WuDaoCupResetNetTask wuDaoCupResetNetTask) =>
+		new WuDaoCupResetNetTask(m_entryId).Send((WuDaoCupResetNetTask p1) =>
 		{
-			if (wuDaoCupResetNetTask.Result != 0)
+			if (p1.Result != 0)
 			{
-				CommonUtility.ShowErrorCodeStringInfo(wuDaoCupResetNetTask.Result);
+				CommonUtility.ShowErrorCodeStringInfo(p1.Result);
 			}
 			else
 			{
@@ -304,7 +304,7 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 		});
 	}
 
-	private void OnEquipSeparatorButtonClick(UIControllerBase _1)
+	private void OnEquipSeparatorButtonClick(UIControllerBase p1)
 	{
 		ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupEntryInfo(m_entryId);
 		if (configDataWuDaoCupEntryInfo == null)
@@ -317,7 +317,7 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 		}
 	}
 
-	private void OnDifficultyButtonClick(UIControllerBase _1)
+	private void OnDifficultyButtonClick(UIControllerBase p1)
 	{
 		WuDaoCupDifficultySelectionUITask.StartUITask(m_entryId, () =>
 		{
@@ -325,7 +325,7 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 		});
 	}
 
-	private void OnChallengeButtonClick(UIControllerBase _1)
+	private void OnChallengeButtonClick(UIControllerBase p1)
 	{
 		if (m_viewData == null || m_viewData.ChallengeItem == null || m_viewData.ChallengeItem.IsLocked)
 		{
@@ -337,18 +337,18 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 		}
 	}
 
-	private void OnSectItemClick(WuDaoCupSectItemData _1)
+	private void OnSectItemClick(WuDaoCupSectItemData p1)
 	{
-		if (!_1.CanSweep && _1.IsFinished)
+		if (!p1.CanSweep && p1.IsFinished)
 		{
-			WuDaoCupChampionSetUITask.StartUITask(m_entryId, _1.SectId, () =>
+			WuDaoCupChampionSetUITask.StartUITask(m_entryId, p1.SectId, () =>
 			{
 				StartUpdatePipeLine();
 			});
 		}
 		else
 		{
-			WuDaoCupLevelDetailUITask.StartUITask(m_entryId, _1.SectId);
+			WuDaoCupLevelDetailUITask.StartUITask(m_entryId, p1.SectId);
 		}
 	}
 
@@ -358,14 +358,14 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 		{
 			return;
 		}
-		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: true);
+		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: true);
 		if (uIProcess == null)
 		{
 			return;
 		}
-		PlayUIProcess(uIProcess, _1: true, (UIProcess uIProcess2, bool flag) =>
+		PlayUIProcess(uIProcess, p2: true, (UIProcess p1, bool p2) =>
 		{
-			if (flag && m_proserityUp)
+			if (p2 && m_proserityUp)
 			{
 				int prosperityLevel = WuDaoCupUtility.GetProsperityLevel(m_entryId);
 				int num = ((prosperityLevel <= 1) ? 1 : (prosperityLevel - 1));

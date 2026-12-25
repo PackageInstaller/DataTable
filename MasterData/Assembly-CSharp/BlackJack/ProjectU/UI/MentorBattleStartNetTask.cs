@@ -4,14 +4,14 @@ public class MentorBattleStartNetTask : NetWorkTaskBase
 {
 	private int m_hallMentorId;
 
-	public MentorBattleStartNetTask(int _1)
+	public MentorBattleStartNetTask(int p1)
 	{
-		m_hallMentorId = _1;
+		m_hallMentorId = p1;
 	}
 
 	protected override bool StartNetWorking()
 	{
-		return m_playerContext.SendSouShenBattleStartReq(_1: true, 2, m_hallMentorId);
+		return m_playerContext.SendSouShenBattleStartReq(p1: true, 2, m_hallMentorId);
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -26,9 +26,9 @@ public class MentorBattleStartNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSouShenBattleStartAck -= OnAck;
 	}
 
-	private void OnAck(int _1, bool _1, int _1, int _1)
+	private void OnAck(int p1, bool p2, int p3, int p4)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

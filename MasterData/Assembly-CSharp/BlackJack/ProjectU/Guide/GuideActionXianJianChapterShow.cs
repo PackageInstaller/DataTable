@@ -19,9 +19,9 @@ public class GuideActionXianJianChapterShow : GuideAction
 	{
 		if (UIManager.Instance.FindUITaskWithName(typeof(XianJianMapUITask).Name) is XianJianMapUITask xianJianMapUITask)
 		{
-			xianJianMapUITask.SetMapUIActive(XianJianMapUITask.XianJianUIActiveType.ShowPeotry, _1: false);
+			xianJianMapUITask.SetMapUIActive(XianJianMapUITask.XianJianUIActiveType.ShowPeotry, p2: false);
 		}
-		Singleton<EventManager>.Instance._0024VNb(EventID.EnterScenario_Show, _1: false);
+		Singleton<EventManager>.Instance._0024BOb(EventID.EnterScenario_Show, p2: false);
 		XianJianPeotryUITask.StartUITask(GetParam<string>(0), End);
 	}
 
@@ -29,7 +29,7 @@ public class GuideActionXianJianChapterShow : GuideAction
 	{
 		if (UIManager.Instance.FindUITaskWithName(typeof(XianJianMapUITask).Name) is XianJianMapUITask xianJianMapUITask)
 		{
-			xianJianMapUITask.SetMapUIActive(XianJianMapUITask.XianJianUIActiveType.ShowPeotry, _1: true);
+			xianJianMapUITask.SetMapUIActive(XianJianMapUITask.XianJianUIActiveType.ShowPeotry, p2: true);
 		}
 		base.OnEnd();
 	}

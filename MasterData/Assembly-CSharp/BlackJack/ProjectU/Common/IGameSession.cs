@@ -2,9 +2,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IGameSession
 {
-	ulong _0024bId();
+	ulong _0024dJd();
 
-	GameSessionInitInfo _0024BId();
+	GameSessionInitInfo _0024DJd();
 
-	BattleBase _0024cId();
+	BattleBase _0024eJd();
 }

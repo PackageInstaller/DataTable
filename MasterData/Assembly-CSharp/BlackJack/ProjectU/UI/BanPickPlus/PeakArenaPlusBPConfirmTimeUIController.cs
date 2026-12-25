@@ -34,18 +34,18 @@ public class PeakArenaPlusBPConfirmTimeUIController : UIControllerBase
 		m_okBtn.AddClickListener(OnOkBtnClick);
 	}
 
-	public void RefreshBottomState(bool _1 = true)
+	public void RefreshBottomState(bool p1 = true)
 	{
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
 		{
-			m_confirmStateCtrl.SetActiveSafely(_1: false);
+			m_confirmStateCtrl.SetActiveSafely(p2: false);
 			Debug.Log($"[PeakArenaBanPickUIController]RefreshOkBtn,active={false}");
 			return;
 		}
-		m_confirmStateCtrl.SetActiveSafely(_1: true);
+		m_confirmStateCtrl.SetActiveSafely(p2: true);
 		bool flag = currentProcess.myRole == PeakArenaRoleType.Audience || (currentProcess.currentStage == PeakArenaStage.DecideFirstHand && ((currentProcess.myRole == PeakArenaRoleType.Blue && currentProcess.whoDecideFirstHand != PeakArenaPlayerType.Blue) || (currentProcess.myRole == PeakArenaRoleType.Red && currentProcess.whoDecideFirstHand != PeakArenaPlayerType.Red))) || (currentProcess.currentStage == PeakArenaStage.AdjustHero && currentProcess.isActionDone) || (currentProcess.currentStage == PeakArenaStage.BluePlayerBanHero && currentProcess.myRole == PeakArenaRoleType.Red) || (currentProcess.currentStage == PeakArenaStage.BluePlayerChooseHero && currentProcess.myRole == PeakArenaRoleType.Red) || (currentProcess.currentStage == PeakArenaStage.RedPlayerBanHero && currentProcess.myRole == PeakArenaRoleType.Blue) || (currentProcess.currentStage == PeakArenaStage.RedPlayerChooseHero && currentProcess.myRole == PeakArenaRoleType.Blue) || currentProcess.currentStage >= PeakArenaStage.BattleReady;
-		m_confirmStateCtrl.SetToUIStateExtra(flag ? "CoverClose" : "CoverOpen", !_1, false);
+		m_confirmStateCtrl.SetToUIStateExtra(flag ? "CoverClose" : "CoverOpen", !p1, p3: false);
 		Debug.Log($"[PeakArenaBanPickUIController]RefreshOkBtn,active={true}, isClose={flag}");
 		if ((bool)m_confirmStateCtrl)
 		{
@@ -63,18 +63,18 @@ public class PeakArenaPlusBPConfirmTimeUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshOkBtnGrayState(List<int> _1, List<int> _1, List<int> _1, List<int> _1)
+	public void RefreshOkBtnGrayState(List<int> p1, List<int> p2, List<int> p3, List<int> p4)
 	{
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
 		{
-			m_okBtnStateCtrl.SetToUIStateExtra("Active", false, false);
+			m_okBtnStateCtrl.SetToUIStateExtra("Active", p2: false, p3: false);
 			Debug.Log("[PeakArenaBanPickUIController]RefreshOkBtnGrayState,set active");
 		}
 		else
 		{
-			bool flag = (currentProcess.currentStage == PeakArenaStage.DecideFirstHand && ((currentProcess.myRole == PeakArenaRoleType.Blue && currentProcess.whoDecideFirstHand == PeakArenaPlayerType.Blue) || (currentProcess.myRole == PeakArenaRoleType.Red && currentProcess.whoDecideFirstHand == PeakArenaPlayerType.Red))) || (currentProcess.currentStage == PeakArenaStage.AdjustHero && (currentProcess.myRole == PeakArenaRoleType.Blue || currentProcess.myRole == PeakArenaRoleType.Red) && !currentProcess.isActionDone) || (currentProcess.currentStage == PeakArenaStage.BluePlayerBanHero && currentProcess.myRole == PeakArenaRoleType.Blue && _1.Count == currentProcess.currentStepBanNum) || (currentProcess.currentStage == PeakArenaStage.BluePlayerChooseHero && currentProcess.myRole == PeakArenaRoleType.Blue && _1.Count == currentProcess.currentStepPickNum) || (currentProcess.currentStage == PeakArenaStage.RedPlayerBanHero && currentProcess.myRole == PeakArenaRoleType.Red && _1.Count == currentProcess.currentStepBanNum) || (currentProcess.currentStage == PeakArenaStage.RedPlayerChooseHero && currentProcess.myRole == PeakArenaRoleType.Red && _1.Count == currentProcess.currentStepPickNum);
-			m_okBtnStateCtrl.SetToUIStateExtra(flag ? "Active" : "Inactive", false, false);
+			bool flag = (currentProcess.currentStage == PeakArenaStage.DecideFirstHand && ((currentProcess.myRole == PeakArenaRoleType.Blue && currentProcess.whoDecideFirstHand == PeakArenaPlayerType.Blue) || (currentProcess.myRole == PeakArenaRoleType.Red && currentProcess.whoDecideFirstHand == PeakArenaPlayerType.Red))) || (currentProcess.currentStage == PeakArenaStage.AdjustHero && (currentProcess.myRole == PeakArenaRoleType.Blue || currentProcess.myRole == PeakArenaRoleType.Red) && !currentProcess.isActionDone) || (currentProcess.currentStage == PeakArenaStage.BluePlayerBanHero && currentProcess.myRole == PeakArenaRoleType.Blue && p1.Count == currentProcess.currentStepBanNum) || (currentProcess.currentStage == PeakArenaStage.BluePlayerChooseHero && currentProcess.myRole == PeakArenaRoleType.Blue && p3.Count == currentProcess.currentStepPickNum) || (currentProcess.currentStage == PeakArenaStage.RedPlayerBanHero && currentProcess.myRole == PeakArenaRoleType.Red && p2.Count == currentProcess.currentStepBanNum) || (currentProcess.currentStage == PeakArenaStage.RedPlayerChooseHero && currentProcess.myRole == PeakArenaRoleType.Red && p4.Count == currentProcess.currentStepPickNum);
+			m_okBtnStateCtrl.SetToUIStateExtra(flag ? "Active" : "Inactive", p2: false, p3: false);
 			Debug.Log($"[PeakArenaBanPickUIController]RefreshOkBtnGrayState,canConfirm={flag}");
 		}
 	}

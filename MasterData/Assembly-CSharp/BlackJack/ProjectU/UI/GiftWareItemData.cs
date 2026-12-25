@@ -39,10 +39,10 @@ public struct GiftWareItemData
 			if (IsFixStoreItem && ItemGold.itemfix.Cfg.StoreID == StoreId.StoreId_NewPlayerLimitGiftFree)
 			{
 				DateTime dateTime = ItemGold.itemfix.ShowEndTime;
-				if (ItemGold.itemfix._0024Cib() == StoreItemUnlockType.StoreItemUnlockType_NewPlayer)
+				if (ItemGold.itemfix._0024IIb() == StoreItemUnlockType.StoreItemUnlockType_NewPlayer)
 				{
-					int num = ItemGold.itemfix._0024dib();
-					DateTime dateTime2 = GameStaticVar.gamePlayer._0024DID(GameStaticVar.gamePlayer._0024cID()).AddDays(num);
+					int num = ItemGold.itemfix._0024jIb();
+					DateTime dateTime2 = GameStaticVar.gamePlayer._0024FJD(GameStaticVar.gamePlayer._0024eJD()).AddDays(num);
 					dateTime = ((dateTime2.CompareTo(dateTime) < 0) ? dateTime2 : dateTime);
 				}
 				return dateTime;
@@ -53,7 +53,7 @@ public struct GiftWareItemData
 				if (ItemCfg.StoreItemUnlockType == StoreItemUnlockType.StoreItemUnlockType_NewPlayer)
 				{
 					int storeItemUnlockParam = ItemCfg.StoreItemUnlockParam1;
-					DateTime dateTime4 = GameStaticVar.gamePlayer._0024DID(GameStaticVar.gamePlayer._0024cID()).AddDays(storeItemUnlockParam);
+					DateTime dateTime4 = GameStaticVar.gamePlayer._0024FJD(GameStaticVar.gamePlayer._0024eJD()).AddDays(storeItemUnlockParam);
 					dateTime3 = ((dateTime4.CompareTo(dateTime3) < 0) ? dateTime4 : dateTime3);
 				}
 				return dateTime3;
@@ -64,14 +64,14 @@ public struct GiftWareItemData
 			}
 			if (ItemCfg.GiftType == GiftType.GiftType_BackFlow)
 			{
-				ILBOperationalActivityBase iLBOperationalActivityBase = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_BackFlow);
+				ILBOperationalActivityBase iLBOperationalActivityBase = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_BackFlow);
 				if (iLBOperationalActivityBase != null)
 				{
-					if (ItemCfg.ShowEndDateTime < iLBOperationalActivityBase._0024sIe())
+					if (ItemCfg.ShowEndDateTime < iLBOperationalActivityBase._0024hke())
 					{
 						return ItemCfg.ShowEndDateTime;
 					}
-					return iLBOperationalActivityBase._0024sIe();
+					return iLBOperationalActivityBase._0024hke();
 				}
 			}
 			return ItemCfg.ShowEndDateTime;
@@ -92,7 +92,7 @@ public struct GiftWareItemData
 			}
 			if (ItemCfg.GiftType == GiftType.GiftType_BackFlow)
 			{
-				if (GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_BackFlow) == null)
+				if (GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_BackFlow) == null)
 				{
 					return false;
 				}
@@ -112,7 +112,7 @@ public struct GiftWareItemData
 		{
 			if (IsFixStoreItem)
 			{
-				return ItemGold.itemfix._0024THb();
+				return ItemGold.itemfix._0024Zib();
 			}
 			if (StoreItem != null)
 			{
@@ -128,9 +128,9 @@ public struct GiftWareItemData
 		{
 			if (IsFixStoreItem)
 			{
-				return ConfigDataUtils._0024MGb(ItemGold.itemfix.Cfg.NameStrKey);
+				return ConfigDataUtils._0024Shb(ItemGold.itemfix.Cfg.NameStrKey);
 			}
-			return ConfigDataUtils._0024MGb(ItemCfg.NameStrKey);
+			return ConfigDataUtils._0024Shb(ItemCfg.NameStrKey);
 		}
 	}
 
@@ -214,9 +214,9 @@ public struct GiftWareItemData
 				}
 				else
 				{
-					ConfigDataGiftStoreItemInfo  = null;
-					GiftStoreItem _2 = null;
-					if (StoreGiftWareItem.IsGiftItemSellOut(StoreItem, ItemCfg, ref , ref _2))
+					ConfigDataGiftStoreItemInfo p = null;
+					GiftStoreItem p2 = null;
+					if (StoreGiftWareItem.IsGiftItemSellOut(StoreItem, ItemCfg, ref p, ref p2))
 					{
 						return false;
 					}
@@ -235,9 +235,9 @@ public struct GiftWareItemData
 			{
 				return ItemGold.sellout;
 			}
-			ConfigDataGiftStoreItemInfo  = null;
-			GiftStoreItem _2 = null;
-			return StoreGiftWareItem.IsGiftItemSellOut(StoreItem, ItemCfg, ref , ref _2);
+			ConfigDataGiftStoreItemInfo p = null;
+			GiftStoreItem p2 = null;
+			return StoreGiftWareItem.IsGiftItemSellOut(StoreItem, ItemCfg, ref p, ref p2);
 		}
 	}
 

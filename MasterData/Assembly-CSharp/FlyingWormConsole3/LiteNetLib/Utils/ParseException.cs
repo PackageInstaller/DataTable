@@ -4,8 +4,8 @@ namespace FlyingWormConsole3.LiteNetLib.Utils;
 
 public class ParseException : Exception
 {
-	public ParseException(string _1)
-		: base(_1)
+	public ParseException(string p1)
+		: base(p1)
 	{
 	}
 }

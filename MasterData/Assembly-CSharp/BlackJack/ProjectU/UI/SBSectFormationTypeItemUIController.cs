@@ -18,14 +18,14 @@ public class SBSectFormationTypeItemUIController : UIControllerBase
 
 	public ConfigDataSelfBuildSectOrganRepelInfo TypeInfo { get; private set; }
 
-	public void UpdateView(ConfigDataSelfBuildSectOrganRepelInfo _1)
+	public void UpdateView(ConfigDataSelfBuildSectOrganRepelInfo p1)
 	{
-		TypeInfo = _1;
-		m_nameText.text = _1.Name;
+		TypeInfo = p1;
+		m_nameText.text = p1.Name;
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
-		m_selectedStateCtrl.SetToUIStateExtra(_1 ? "Select" : "Unselect", false, false);
+		m_selectedStateCtrl.SetToUIStateExtra(p1 ? "Select" : "Unselect", p2: false, p3: false);
 	}
 }

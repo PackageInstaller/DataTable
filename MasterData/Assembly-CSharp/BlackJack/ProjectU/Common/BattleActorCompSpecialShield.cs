@@ -5,92 +5,92 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompSpecialShield : BattleActorCompShieldBase
 {
-	public BattleActorCompSpecialShield(IBattleActorCompOwner _1)
-		: base(_1)
+	public BattleActorCompSpecialShield(IBattleActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override int _0024zjC()
+	public override int _0024xkC()
 	{
 		return m_shieldConfInfo.HpMax;
 	}
 
-	public override int _0024aJC(HealInfo _1)
+	public override int _0024ykC(HealInfo p1)
 	{
-		_1.m_shieldHeal = 0;
-		_1.m_showShieldHeal = 0;
+		p1.m_shieldHeal = 0;
+		p1.m_showShieldHeal = 0;
 		return 0;
 	}
 
-	public override void _0024rrC(DamageInfo _1)
+	public override void _0024PsC(DamageInfo p1)
 	{
 		if (m_curHp != 0)
 		{
-			if (_0024EBA(_1))
+			if (_0024IBA(p1))
 			{
-				_1.m_damage = 0;
-				_1.m_shieldDamage = 0;
-				_1.m_showDamage = 0;
-				_1.m_damageFlag |= 4;
+				p1.m_damage = 0;
+				p1.m_shieldDamage = 0;
+				p1.m_showDamage = 0;
+				p1.m_damageFlag |= 4;
 			}
 			else
 			{
-				_0024zbA(_1, _1.m_showDamage = Math.Min(_1.m_damage, m_shieldConfInfo.FixedDamage));
+				_0024dBA(p1, p1.m_showDamage = Math.Min(p1.m_damage, m_shieldConfInfo.FixedDamage));
 			}
 		}
 	}
 
-	public override void _0024RrC(DamageInfo _1)
+	public override void _0024qsC(DamageInfo p1)
 	{
-		if (_0024EBA(_1))
+		if (_0024IBA(p1))
 		{
-			_1.m_damage = 0;
+			p1.m_damage = 0;
 		}
 		else
 		{
-			_1.m_damage = Math.Min(_1.m_damage, m_shieldConfInfo.FixedDamage);
+			p1.m_damage = Math.Min(p1.m_damage, m_shieldConfInfo.FixedDamage);
 		}
 	}
 
-	public override void _0024srC(bool _1, int _1)
+	public override void _0024QsC(bool p1, int p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_curHp += _1;
-			_0024YbA();
+			m_curHp += p2;
+			_0024CBA();
 		}
 		else
 		{
-			m_curHp -= _1;
+			m_curHp -= p2;
 			if (m_curHp < 0)
 			{
 				m_curHp = 0;
 			}
 		}
-		if (_0024wjC())
+		if (_0024ukC())
 		{
-			_0024CBA(false);
+			_0024GBA(p1: false);
 		}
 		else
 		{
-			_0024DBA();
+			_0024HBA();
 		}
 	}
 
-	private bool _0024EBA(DamageInfo _1)
+	private bool _0024IBA(DamageInfo p1)
 	{
-		if ((_1.m_damageFlag & 4) != 0)
+		if ((p1.m_damageFlag & 4) != 0)
 		{
 			return true;
 		}
-		if (m_shieldConfInfo.ImmuneBufDamage == 1 && !_1.m_isFromActiveSkill)
+		if (m_shieldConfInfo.ImmuneBufDamage == 1 && !p1.m_isFromActiveSkill)
 		{
 			return true;
 		}
-		if (m_shieldConfInfo.ImmuneAbsoluteDamage == 1 && _1.m_damgeType == DamageInfo.DamageType.Absolute)
+		if (m_shieldConfInfo.ImmuneAbsoluteDamage == 1 && p1.m_damgeType == DamageInfo.DamageType.Absolute)
 		{
-			FightCtx fightCtx = m_env._0024Udd();
-			if (fightCtx.CurrentContextSkill is ActorSkillNormalAttackBase actorSkillNormalAttackBase && actorSkillNormalAttackBase._0024LuC() == SkillDamageType.SkillDamageType_SpecialAbsolute)
+			FightCtx fightCtx = m_env._0024Wed();
+			if (fightCtx.CurrentContextSkill is ActorSkillNormalAttackBase actorSkillNormalAttackBase && actorSkillNormalAttackBase._0024mvC() == SkillDamageType.SkillDamageType_SpecialAbsolute)
 			{
 				return false;
 			}

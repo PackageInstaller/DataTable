@@ -10,7 +10,7 @@ using Google.Protobuf.Collections;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).Name)
+public sealed class BuyEnergyUITask(string p1) : UITask(typeof(BuyEnergyUITask).Name)
 {
 	private BuyEnegryUIController m_mainCtrl;
 
@@ -50,12 +50,12 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BuyEnergyUITask StartUITask(int _1 = 50, bool _1 = false)
+	public static BuyEnergyUITask StartUITask(int p1 = 50, bool p2 = false)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BuyEnergyUITask).Name);
-		uIIntentCustom.SetParam("lack", _1);
-		uIIntentCustom.SetParam("fallbackFish", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is BuyEnergyUITask result))
+		uIIntentCustom.SetParam("lack", p1);
+		uIIntentCustom.SetParam("fallbackFish", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is BuyEnergyUITask result))
 		{
 			Debug.LogError("start BuyEnergyUITask error! ");
 			return null;
@@ -63,10 +63,10 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -79,16 +79,16 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -153,14 +153,14 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 
 	protected override void RegisterPlayerContextEvents()
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 		GameStaticVar.playerContext.EventOnRecoverEnergy += OnRecoverEnergy;
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
 		GameStaticVar.playerContext.EventOnRecoverEnergy -= OnRecoverEnergy;
-		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void OnReconnectPlayerInfoInitEnd()
@@ -180,7 +180,7 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
 			int structParam = uIIntentCustom.GetStructParam<int>("lack");
-			int tab = ((GameStaticVar.gamePlayer._0024ziD() > 0) ? 1 : 0);
+			int tab = ((GameStaticVar.gamePlayer._0024bJD() > 0) ? 1 : 0);
 			m_mainCtrl.UpdateView(structParam);
 			m_foodBox2EnergyCtrl.UpdateView(structParam);
 			m_mainCtrl.SetTab(tab);
@@ -192,7 +192,7 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 		base.PostUpdateView();
 	}
 
-	private void OnRecoverEnergy(int _1, int _1, DateTime _1, bool _1)
+	private void OnRecoverEnergy(int p1, int p2, DateTime p3, bool p4)
 	{
 		m_mainCtrl.UpdateView(m_mainCtrl.m_useItemCount);
 		m_foodBox2EnergyCtrl.UpdateView(m_foodBox2EnergyCtrl.SliderValue);
@@ -201,32 +201,32 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 	private void BuyEnegryUIController_OnPause()
 	{
 		FreshActivityUITask.UpdateFreshActivityRedPoint();
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 		});
 	}
 
-	private void BuyEnegryUIController_OnUseItem(int _1, ItemType _1, int _1)
+	private void BuyEnegryUIController_OnUseItem(int p1, ItemType p2, int p3)
 	{
-		if (m_playerContext.GamePlayer._0024Qtd(_1, ItemType.ItemType_Item) == 0 || _1 <= 0)
+		if (m_playerContext.GamePlayer._0024Sud(p1, ItemType.ItemType_Item) == 0 || p3 <= 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_KaoYuNotEnough));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_KaoYuNotEnough));
 			return;
 		}
-		ItemUseNetTask itemUseNetTask = new ItemUseNetTask(_1, _1, _1);
+		ItemUseNetTask itemUseNetTask = new ItemUseNetTask(p1, p2, p3);
 		itemUseNetTask.EventOnStop += (Task task) =>
 		{
 			ItemUseNetTask itemUseNetTask2 = task as ItemUseNetTask;
 			if (itemUseNetTask2.Result == 0)
 			{
-				RepeatedField<int> funParams = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1).FunParams;
+				RepeatedField<int> funParams = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1).FunParams;
 				int num = 0;
 				if (funParams.Count > 0)
 				{
 					num = funParams.get_Item(0);
 				}
-				ShowEnergySueecss(num * _1);
+				ShowEnergySueecss(num * p3);
 				BuyEnegryUIController_OnPause();
 			}
 			else
@@ -243,9 +243,9 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 		{
 			return;
 		}
-		int  = 0;
-		m_playerContext.GamePlayer._0024UID(out );
-		switch ()
+		int p = 0;
+		m_playerContext.GamePlayer._0024WJD(out p);
+		switch (p)
 		{
 		case 0:
 		{
@@ -255,7 +255,7 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 				BuyEnergyNetTask buyEnergyNetTask2 = task as BuyEnergyNetTask;
 				if (buyEnergyNetTask2.Result == 0)
 				{
-					ShowEnergySueecss(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CurrencyBuyEnergyCount));
+					ShowEnergySueecss(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CurrencyBuyEnergyCount));
 					BuyEnegryUIController_OnPause();
 				}
 				else
@@ -272,10 +272,10 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 		}
 		case 2007:
 		case 2008:
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuyEnergyTip3));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_BuyEnergyTip3));
 			break;
 		default:
-			CommonUtility.ShowErrorCodeStringInfo();
+			CommonUtility.ShowErrorCodeStringInfo(p);
 			break;
 		}
 	}
@@ -290,12 +290,12 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 		m_foodBox2EnergyCtrl.UpdateView(m_foodBox2EnergyCtrl.SliderValue);
 	}
 
-	private void OnConfirmBtnClick(int _1)
+	private void OnConfirmBtnClick(int p1)
 	{
 		UIIntentCustom uIIntentCustom = m_currIntent as UIIntentCustom;
 		int lackCount = uIIntentCustom?.GetStructParam<int>("lack") ?? 50;
 		bool fallbackFish = uIIntentCustom?.GetStructParam<bool>("fallbackFish") ?? false;
-		new FoodBoxEnergyMoveNetTask(_1).Send((FoodBoxEnergyMoveNetTask foodBoxEnergyMoveNetTask) =>
+		new FoodBoxEnergyMoveNetTask(p1).Send((FoodBoxEnergyMoveNetTask foodBoxEnergyMoveNetTask) =>
 		{
 			if (foodBoxEnergyMoveNetTask.Result == 0)
 			{
@@ -314,8 +314,8 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 		});
 	}
 
-	private void ShowEnergySueecss(int _1)
+	private void ShowEnergySueecss(int p1)
 	{
-		TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuyEnergyTip4), _1));
+		TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_BuyEnergyTip4), p1));
 	}
 }

@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IResourceDataContainerBase
 {
-	void _0024afE(int _1, DateTime _1);
+	void _0024QgE(int p1, DateTime p2);
 
-	void _0024AfE(int _1);
+	void _0024rgE(int p1);
 
-	MonthCard _0024bfE(int _1);
+	MonthCard _0024RgE(int p1);
 
-	List<MonthCard> _0024BfE();
+	List<MonthCard> _0024sgE();
 
-	IEnumerable<MonthCard> _0024cfE(DateTime _1);
+	IEnumerable<MonthCard> _0024SgE(DateTime p1);
 }

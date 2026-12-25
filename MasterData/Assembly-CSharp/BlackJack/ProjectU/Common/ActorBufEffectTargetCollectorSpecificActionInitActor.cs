@@ -12,17 +12,17 @@ public class ActorBufEffectTargetCollectorSpecificActionInitActor : IActorBufEff
 
 	protected readonly ActorBufBase m_buf;
 
-	public ActorBufEffectTargetCollectorSpecificActionInitActor(ActorBufBase _1)
+	public ActorBufEffectTargetCollectorSpecificActionInitActor(ActorBufBase p1)
 	{
-		m_buf = _1;
+		m_buf = p1;
 	}
 
-	public void _0024RkC()
+	public void _0024plC()
 	{
-		m_targetSpecific = m_buf._0024al()._0024kgC().ActionInitiator;
+		m_targetSpecific = m_buf._0024al()._0024ghC().ActionInitiator;
 	}
 
-	public virtual void _0024UlC()
+	public virtual void _0024smC()
 	{
 		m_targets.Clear();
 		if (m_targetSpecific != null)
@@ -31,17 +31,17 @@ public class ActorBufEffectTargetCollectorSpecificActionInitActor : IActorBufEff
 		}
 	}
 
-	public List<BattleActorBase> _0024vlC()
+	public List<BattleActorBase> _0024SmC()
 	{
 		return m_targets;
 	}
 
-	public List<Grid2D> _0024ZkC()
+	public List<Grid2D> _0024xlC()
 	{
 		m_targetGrids.Clear();
 		foreach (BattleActorBase target in m_targets)
 		{
-			m_targetGrids.Add(target._0024lFC());
+			m_targetGrids.Add(target._0024GGC());
 		}
 		return m_targetGrids;
 	}

@@ -18,5 +18,6 @@ public enum PersistentMsgType
 	BotGameSeasonReward = 18,
 	PeakArenaDataShow = 19,
 	FixMaterialExchange = 20,
-	PeakArenaBattleResult = 21
+	PeakArenaBattleResult = 21,
+	BotGamePopularityReward = 22
 }

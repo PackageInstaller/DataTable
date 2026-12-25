@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class OperationalNoticeUITask(string _1) : UITask(typeof(OperationalNoticeUITask).Name)
+public class OperationalNoticeUITask(string p1) : UITask(typeof(OperationalNoticeUITask).Name)
 {
 	public Action<bool> m_closeCb;
 
@@ -47,36 +47,36 @@ public class OperationalNoticeUITask(string _1) : UITask(typeof(OperationalNotic
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlDess;
 
-	public static OperationalNoticeUITask StartTask(List<LBShareOperationalActivityBase> _1, Action<bool> _1 = null)
+	public static OperationalNoticeUITask StartTask(List<LBShareOperationalActivityBase> p1, Action<bool> p2 = null, UIIntent p3 = null)
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(OperationalNoticeUITask).Name);
-		uIIntentCustom.SetParam(m_snoticeList, _1);
-		return UIManager.Instance.StartUITask(uIIntentCustom, _1: true, _1: false, null, _1) as OperationalNoticeUITask;
+		UIIntentCustom uIIntentCustom = new UIIntentReturnable(p3, typeof(OperationalNoticeUITask).Name);
+		uIIntentCustom.SetParam(m_snoticeList, p1);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: true, p3: false, null, p2) as OperationalNoticeUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		GetPipeLineCtx();
-		InitFromPipeline(_1);
-		return base.OnStart(_1, _1);
+		InitFromPipeline(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromPipeline(_1);
-		return base.OnResume(_1, _1);
+		InitFromPipeline(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
 	{
 		base.OnStop();
-		TryCallBack(_1: false);
+		TryCallBack(p1: false);
 	}
 
 	protected override void OnPause()
 	{
 		base.OnPause();
-		TryCallBack(_1: false);
+		TryCallBack(p1: false);
 	}
 
 	protected override void InitAllUIControllers()
@@ -92,35 +92,77 @@ public class OperationalNoticeUITask(string _1) : UITask(typeof(OperationalNotic
 		m_mainCtrl.UpdateNotice(m_showList, m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine);
 	}
 
-	private void InitFromPipeline(UIIntent _1)
+	private void InitFromPipeline(UIIntent p1)
 	{
-		UIIntentCustom obj = _1 as UIIntentCustom;
+		UIIntentCustom obj = p1 as UIIntentCustom;
 		m_showList.Clear();
 		List<LBShareOperationalActivityBase> classParam = obj.GetClassParam<List<LBShareOperationalActivityBase>>(m_snoticeList);
 		m_showList.AddRange(classParam);
 	}
 
-	private void OnEventShareBtnClick(ulong _1)
+	private void OnEventShareBtnClick(ulong p1)
 	{
-		m_noticeId = _1;
-		SendRewardMsg();
-		foreach (LBShareOperationalActivityBase show in m_showList)
+		LBShareOperationalActivityBase lBShareOperationalActivityBase = m_showList.Find((LBShareOperationalActivityBase lBShareOperationalActivityBase2) => lBShareOperationalActivityBase2._0024Eke() == p1);
+		ConfigDataShareActivityInfo noticeConfig = OperationalNoticeUtil.GetNoticeConfig(p1);
+		if (lBShareOperationalActivityBase == null || noticeConfig == null)
 		{
-			if (show._0024PIe() != _1)
+			return;
+		}
+		m_noticeId = p1;
+		if (noticeConfig.JumpType == ShareActivityJumpType.ShareActivityJumpType_OperationalActivity)
+		{
+			JumpToNoticeActivity(noticeConfig.JumpParam);
+			return;
+		}
+		int num = ((noticeConfig.JumpType == ShareActivityJumpType.ShareActivityJumpType_Legacy) ? noticeConfig.CardPoolInfoId : noticeConfig.JumpParam);
+		if (noticeConfig.JumpType != ShareActivityJumpType.ShareActivityJumpType_Legacy && noticeConfig.JumpType != ShareActivityJumpType.ShareActivityJumpType_CardPool)
+		{
+			Debug.LogErrorFormat("OperationalNotice unknown jump type: {0}", noticeConfig.JumpType);
+			return;
+		}
+		if (num <= 0)
+		{
+			if (noticeConfig.JumpType == ShareActivityJumpType.ShareActivityJumpType_Legacy)
 			{
-				continue;
+				SendRewardMsg();
 			}
-			ConfigDataShareActivityInfo noticeConfig = OperationalNoticeUtil.GetNoticeConfig(_1);
-			if (noticeConfig != null && noticeConfig.CardPoolInfoId > 0)
+			else
 			{
-				UIIntent selectCardReturnIntent = GetSelectCardReturnIntent();
-				PauseResidualUITasksBeforeSelectCard();
-				SelectCardUITask.StartTask(selectCardReturnIntent, () =>
-				{
-					UIUtility.UITaskLoadAllResCompleted(typeof(SelectCardUITask));
-				}, noticeConfig.CardPoolInfoId);
+				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
-			break;
+			return;
+		}
+		if (ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(num) == null)
+		{
+			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
+			return;
+		}
+		SendRewardMsg();
+		UIIntent selectCardReturnIntent = GetSelectCardReturnIntent();
+		PauseResidualUITasksBeforeSelectCard();
+		SelectCardUITask.StartTask(selectCardReturnIntent, () =>
+		{
+			UIUtility.UITaskLoadAllResCompleted(typeof(SelectCardUITask));
+		}, num);
+	}
+
+	private void JumpToNoticeActivity(int p1)
+	{
+		UIIntent prevTaskIntent = (m_currIntent as UIIntentReturnable).PrevTaskIntent;
+		OperateActivityUIUtil.OpenPaidActivity(p1, prevTaskIntent ?? GetSelectCardReturnIntent(), PrepareNoticeActivityJump, null, 0uL);
+	}
+
+	private void PrepareNoticeActivityJump(bool p1)
+	{
+		SendRewardMsg();
+		Pause();
+		if (!p1)
+		{
+			UIIntent uIIntent = (m_currIntent as UIIntentReturnable).PrevTaskIntent ?? GetSelectCardReturnIntent();
+			if (uIIntent != null)
+			{
+				PauseUITaskIfRunning(uIIntent.TargetTaskName);
+			}
 		}
 	}
 
@@ -158,33 +200,37 @@ public class OperationalNoticeUITask(string _1) : UITask(typeof(OperationalNotic
 		PauseUITaskIfRunning(typeof(WorldMapUITask).Name);
 	}
 
-	private void PauseUITaskIfRunning(string _1)
+	private void PauseUITaskIfRunning(string p1)
 	{
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
-			UIManager.Instance.FindUITaskWithName(_1, _1: false)?.Pause();
+			UIManager.Instance.FindUITaskWithName(p1, p2: false)?.Pause();
 		}
 	}
 
 	private void OnEventCloseBtnClick()
 	{
-		TryCallBack(_1: true);
+		TryCallBack(p1: true);
 		Stop();
 	}
 
-	private void TryCallBack(bool _1)
+	private void TryCallBack(bool p1)
 	{
 		Action<bool> closeCb = m_closeCb;
 		m_closeCb = null;
-		closeCb?.Invoke(_1);
+		closeCb?.Invoke(p1);
 	}
 
 	private void SendRewardMsg()
 	{
-		new SharingActivityReward(m_noticeId).Start();
+		LBShareOperationalActivityBase notice = OperationalNoticeUtil.GetNotice(m_noticeId);
+		if (notice != null && !notice._0024Oke())
+		{
+			new SharingActivityReward(m_noticeId).Start();
+		}
 	}
 
-	private void OnCloseShare(int _1)
+	private void OnCloseShare(int p1)
 	{
 		if (!OperationalNoticeUtil.HaveNotice())
 		{

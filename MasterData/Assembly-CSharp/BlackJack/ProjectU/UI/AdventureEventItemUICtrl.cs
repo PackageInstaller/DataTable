@@ -64,13 +64,13 @@ public class AdventureEventItemUICtrl : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_btn.OnClick.AddListener(OnItemClick);
-		m_itemActivityRoot.SetActiveSafely(_1: true);
-		m_itemRoot.SetActiveSafely(_1: true);
+		m_itemActivityRoot.SetActiveSafely(p2: true);
+		m_itemRoot.SetActiveSafely(p2: true);
 	}
 
-	public static bool IsCliqueDelegateEvent(ConfigDataWayPointEventInfo _1)
+	public static bool IsCliqueDelegateEvent(ConfigDataWayPointEventInfo p1)
 	{
-		foreach (CliqueMissionInfo item in GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024bvd())
+		foreach (CliqueMissionInfo item in GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024dwd())
 		{
 			if (item.State != CliqueMissionState.Accept)
 			{
@@ -97,7 +97,7 @@ public class AdventureEventItemUICtrl : UIControllerBase
 					if (configDataMissionInfo.CompleteCondList.get_Item(i).CondType == MissionCompleteCondType.MissionCompleteCondType_SpecialWayPointEventFortuitousTimes)
 					{
 						ConfigDataRandomEventCategoryInfo configDataRandomEventCategoryInfo = ConfigDataLoader.Instance.GetConfigDataRandomEventCategoryInfo(configDataMissionInfo.CompleteCondList.get_Item(i).P1);
-						if (configDataRandomEventCategoryInfo != null && configDataRandomEventCategoryInfo.EventIds.Contains(_1.ID))
+						if (configDataRandomEventCategoryInfo != null && configDataRandomEventCategoryInfo.EventIds.Contains(p1.ID))
 						{
 							return true;
 						}
@@ -108,13 +108,13 @@ public class AdventureEventItemUICtrl : UIControllerBase
 		return false;
 	}
 
-	public void ShowItem(ConfigDataWayPointEventInfo _1, RandomEvent _1, Action _1)
+	public void ShowItem(ConfigDataWayPointEventInfo p1, RandomEvent p2, Action p3)
 	{
-		m_config = _1;
+		m_config = p1;
 		m_bTimeExpire = false;
-		m_staminacostTxt.text = _1.EnergySuccess.ToString();
-		m_titleTxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.FuncTypeParam);
+		m_staminacostTxt.text = p1.EnergySuccess.ToString();
+		m_titleTxt.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.FuncTypeParam);
 		if (configDataBattleSceneInfo == null)
 		{
 			m_levelvalueTxt.text = "??";
@@ -125,21 +125,21 @@ public class AdventureEventItemUICtrl : UIControllerBase
 		}
 		if (m_icon != null)
 		{
-			m_icon.sprite = AssetUtility.GetSprite(_1.ItemIcon);
+			m_icon.sprite = AssetUtility.GetSprite(p1.ItemIcon);
 		}
-		m_randEvt = _1;
-		OnClick = _1;
-		m_dangerstate.SetToUIStateExtra(_1.IsDanger ? "Hard" : "Normal");
+		m_randEvt = p2;
+		OnClick = p3;
+		m_dangerstate.SetToUIStateExtra(p1.IsDanger ? "Hard" : "Normal");
 		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		m_goMission.SetActiveSafely(_1: false);
-		m_goActivityMission.SetActiveSafely(_1: false);
-		m_itemActivityRoot.SetActiveSafely(_1: false);
-		m_itemRoot.SetActiveSafely(_1: false);
-		bool flag = IsCliqueDelegateEvent(_1);
-		bool flag2 = _1.EventShowType == WayPointEventShowType.WayPointEventShowType_Activity;
+		m_goMission.SetActiveSafely(p2: false);
+		m_goActivityMission.SetActiveSafely(p2: false);
+		m_itemActivityRoot.SetActiveSafely(p2: false);
+		m_itemRoot.SetActiveSafely(p2: false);
+		bool flag = IsCliqueDelegateEvent(p1);
+		bool flag2 = p1.EventShowType == WayPointEventShowType.WayPointEventShowType_Activity;
 		if (flag)
 		{
-			m_goMission.SetActiveSafely(_1: true);
+			m_goMission.SetActiveSafely(p2: true);
 		}
 		else
 		{
@@ -147,11 +147,11 @@ public class AdventureEventItemUICtrl : UIControllerBase
 		}
 		if (flag2)
 		{
-			m_itemActivityRoot.SetActiveSafely(_1: true);
+			m_itemActivityRoot.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_itemRoot.SetActiveSafely(_1.IsTreasure);
+			m_itemRoot.SetActiveSafely(p1.IsTreasure);
 		}
 	}
 
@@ -168,12 +168,12 @@ public class AdventureEventItemUICtrl : UIControllerBase
 		if (m_randEvt != null && m_timeTxt != null)
 		{
 			ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-			TimeSpan timeSpan = new DateTime(m_randEvt.ExpiredTime) - projectUPlayerContext.GamePlayer._0024NTd();
-			m_timeTxt.text = UIUtility.TimeSpanToStringDay2(timeSpan);
-			m_bTimeExpire = timeSpan.Ticks <= 0;
+			TimeSpan p = new DateTime(m_randEvt.ExpiredTime) - projectUPlayerContext.GamePlayer._0024PUd();
+			m_timeTxt.text = UIUtility.TimeSpanToStringDay2(p);
+			m_bTimeExpire = p.Ticks <= 0;
 			if (IsExipre)
 			{
-				transform.SetActiveSafely(_1: false);
+				transform.SetActiveSafely(p2: false);
 			}
 		}
 	}

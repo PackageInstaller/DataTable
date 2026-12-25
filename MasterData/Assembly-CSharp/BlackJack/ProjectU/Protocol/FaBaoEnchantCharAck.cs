@@ -95,14 +95,14 @@ public sealed class FaBaoEnchantCharAck : IMessage<FaBaoEnchantCharAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public FaBaoEnchantCharAck(FaBaoEnchantCharAck _1)
+	public FaBaoEnchantCharAck(FaBaoEnchantCharAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		FaBaoId_ = _1.FaBaoId_;
-		SlotId_ = _1.SlotId_;
-		CharacterId_ = _1.CharacterId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		FaBaoId_ = p1.FaBaoId_;
+		SlotId_ = p1.SlotId_;
+		CharacterId_ = p1.CharacterId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class FaBaoEnchantCharAck : IMessage<FaBaoEnchantCharAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FaBaoEnchantCharAck);
+		return Equals(p1 as FaBaoEnchantCharAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FaBaoEnchantCharAck _1)
+	public bool Equals(FaBaoEnchantCharAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (FaBaoId != _1.FaBaoId)
+		if (FaBaoId != p1.FaBaoId)
 		{
 			return false;
 		}
-		if (SlotId != _1.SlotId)
+		if (SlotId != p1.SlotId)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class FaBaoEnchantCharAck : IMessage<FaBaoEnchantCharAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (FaBaoId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(FaBaoId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(FaBaoId);
 		}
 		if (SlotId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SlotId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SlotId);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CharacterId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class FaBaoEnchantCharAck : IMessage<FaBaoEnchantCharAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FaBaoEnchantCharAck _1)
+	public void MergeFrom(FaBaoEnchantCharAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.FaBaoId != 0)
+			if (p1.FaBaoId != 0)
 			{
-				FaBaoId = _1.FaBaoId;
+				FaBaoId = p1.FaBaoId;
 			}
-			if (_1.SlotId != 0)
+			if (p1.SlotId != 0)
 			{
-				SlotId = _1.SlotId;
+				SlotId = p1.SlotId;
 			}
-			if (_1.CharacterId != 0)
+			if (p1.CharacterId != 0)
 			{
-				CharacterId = _1.CharacterId;
+				CharacterId = p1.CharacterId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				FaBaoId = _1.ReadInt32();
+				FaBaoId = p1.ReadInt32();
 				break;
 			case 24u:
-				SlotId = _1.ReadInt32();
+				SlotId = p1.ReadInt32();
 				break;
 			case 32u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			}
 		}

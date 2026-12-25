@@ -28,11 +28,11 @@ public class WorldMapVarContent
 		m_chapterStateChange.Clear();
 	}
 
-	public WayPointChapterState GetChapterStateInfo(int _1)
+	public WayPointChapterState GetChapterStateInfo(int p1)
 	{
 		foreach (WayPointChapterState item in m_chapterStateChange)
 		{
-			if (item.m_chapterId == _1)
+			if (item.m_chapterId == p1)
 			{
 				return item;
 			}
@@ -40,14 +40,14 @@ public class WorldMapVarContent
 		return null;
 	}
 
-	public void OnWayPointChapterStateChange(List<Tuple<int, WorldChapterState, WorldChapterState>> _1)
+	public void OnWayPointChapterStateChange(List<Tuple<int, WorldChapterState, WorldChapterState>> p1)
 	{
-		if (_1.Count <= 0)
+		if (p1.Count <= 0)
 		{
 			return;
 		}
 		m_chapterStateChange.Clear();
-		foreach (Tuple<int, WorldChapterState, WorldChapterState> item2 in _1)
+		foreach (Tuple<int, WorldChapterState, WorldChapterState> item2 in p1)
 		{
 			WayPointChapterState item = new WayPointChapterState(item2.Item1, item2.Item2, item2.Item3);
 			ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(item2.Item1);
@@ -83,9 +83,9 @@ public class WorldMapVarContent
 		}
 	}
 
-	public void PointEventOpen(IPointEvent _1)
+	public void PointEventOpen(IPointEvent p1)
 	{
-		int num = _1._0024KME();
+		int num = p1._0024coE();
 		m_campUnLockWayPointId = ((m_campUnLockWayPointId > num) ? m_campUnLockWayPointId : num);
 	}
 

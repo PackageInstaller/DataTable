@@ -146,17 +146,17 @@ public sealed class ConfigDataTearlessGateCondInfo : IMessage<ConfigDataTearless
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateCondInfo(ConfigDataTearlessGateCondInfo _1)
+	public ConfigDataTearlessGateCondInfo(ConfigDataTearlessGateCondInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CondType_ = _1.CondType_;
-		P1_ = _1.P1_;
-		P2_ = _1.P2_;
-		TargetType_ = _1.TargetType_;
-		CompareType_ = _1.CompareType_;
-		CompareValue_ = _1.CompareValue_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CondType_ = p1.CondType_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		TargetType_ = p1.TargetType_;
+		CompareType_ = p1.CompareType_;
+		CompareValue_ = p1.CompareValue_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ConfigDataTearlessGateCondInfo : IMessage<ConfigDataTearless
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateCondInfo);
+		return Equals(p1 as ConfigDataTearlessGateCondInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateCondInfo _1)
+	public bool Equals(ConfigDataTearlessGateCondInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CondType != _1.CondType)
+		if (CondType != p1.CondType)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (P2 != _1.P2)
+		if (P2 != p1.P2)
 		{
 			return false;
 		}
-		if (TargetType != _1.TargetType)
+		if (TargetType != p1.TargetType)
 		{
 			return false;
 		}
-		if (CompareType != _1.CompareType)
+		if (CompareType != p1.CompareType)
 		{
 			return false;
 		}
-		if (CompareValue != _1.CompareValue)
+		if (CompareValue != p1.CompareValue)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ConfigDataTearlessGateCondInfo : IMessage<ConfigDataTearless
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CondType != TearlessGateCondType.TearlessGateCondType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)CondType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)CondType);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(P1);
 		}
 		if (P2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(P2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(P2);
 		}
 		if (TargetType != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TargetType);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TargetType);
 		}
 		if (CompareType != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CompareType);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CompareType);
 		}
 		if (CompareValue != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CompareValue);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CompareValue);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,73 +342,73 @@ public sealed class ConfigDataTearlessGateCondInfo : IMessage<ConfigDataTearless
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateCondInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateCondInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.CondType != TearlessGateCondType.TearlessGateCondType_None)
+			if (p1.CondType != TearlessGateCondType.TearlessGateCondType_None)
 			{
-				CondType = _1.CondType;
+				CondType = p1.CondType;
 			}
-			if (_1.P1 != 0)
+			if (p1.P1 != 0)
 			{
-				P1 = _1.P1;
+				P1 = p1.P1;
 			}
-			if (_1.P2 != 0)
+			if (p1.P2 != 0)
 			{
-				P2 = _1.P2;
+				P2 = p1.P2;
 			}
-			if (_1.TargetType != 0)
+			if (p1.TargetType != 0)
 			{
-				TargetType = _1.TargetType;
+				TargetType = p1.TargetType;
 			}
-			if (_1.CompareType != 0)
+			if (p1.CompareType != 0)
 			{
-				CompareType = _1.CompareType;
+				CompareType = p1.CompareType;
 			}
-			if (_1.CompareValue != 0)
+			if (p1.CompareValue != 0)
 			{
-				CompareValue = _1.CompareValue;
+				CompareValue = p1.CompareValue;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CondType_ = (TearlessGateCondType)_1.ReadEnum();
+				CondType_ = (TearlessGateCondType)p1.ReadEnum();
 				break;
 			case 32u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 40u:
-				P2 = _1.ReadInt32();
+				P2 = p1.ReadInt32();
 				break;
 			case 48u:
-				TargetType = _1.ReadInt32();
+				TargetType = p1.ReadInt32();
 				break;
 			case 56u:
-				CompareType = _1.ReadInt32();
+				CompareType = p1.ReadInt32();
 				break;
 			case 64u:
-				CompareValue = _1.ReadInt32();
+				CompareValue = p1.ReadInt32();
 				break;
 			}
 		}

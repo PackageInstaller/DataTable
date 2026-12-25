@@ -50,15 +50,15 @@ public class SignUIController : UIControllerBase
 
 	public event Action EventOnSignCloseButtonClick;
 
-	public void EnableCloseButton(bool _1)
+	public void EnableCloseButton(bool p1)
 	{
-		m_bgButton.enabled = _1;
-		m_closeButton.enabled = _1;
+		m_bgButton.enabled = p1;
+		m_closeButton.enabled = p1;
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_signUIStateCtrl, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_signUIStateCtrl, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -67,12 +67,12 @@ public class SignUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_closeButton.onClick.AddListener(OnCloseButtonClick);
 		m_bgButton.onClick.AddListener(OnCloseButtonClick);
-		m_signBoxItemPrefab.SetActiveSafely(_1: false);
+		m_signBoxItemPrefab.SetActiveSafely(p2: false);
 		m_itemPool.Setup(m_signBoxItemPrefab, m_dateGroup);
 		for (int i = 0; i < 20; i++)
 		{
-			SignRewardItemUIController signRewardItemUIController = m_itemPool.Allocate(out var );
-			if ()
+			SignRewardItemUIController signRewardItemUIController = m_itemPool.Allocate(out var p);
+			if (p)
 			{
 				signRewardItemUIController.EventOnSignTodayBoxOpenClick += OnSignBoxClick;
 				signRewardItemUIController.EventOnSignTodayItemClick += OnSignItemClick;
@@ -85,8 +85,8 @@ public class SignUIController : UIControllerBase
 		m_allSignList.Add(m_lastSingRewardCtrl);
 		for (int j = 21; j < 31; j++)
 		{
-			SignRewardItemUIController signRewardItemUIController2 = m_itemPool.Allocate(out var _2);
-			if (_2)
+			SignRewardItemUIController signRewardItemUIController2 = m_itemPool.Allocate(out var p2);
+			if (p2)
 			{
 				signRewardItemUIController2.EventOnSignTodayBoxOpenClick += OnSignBoxClick;
 				signRewardItemUIController2.EventOnSignTodayItemClick += OnSignItemClick;
@@ -103,7 +103,7 @@ public class SignUIController : UIControllerBase
 
 	public void SetSignDays()
 	{
-		m_titleText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SignTip1), m_playerContext.GetCurrServerTime().Month.ToString());
+		m_titleText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SignTip1), m_playerContext.GetCurrServerTime().Month.ToString());
 	}
 
 	public void InitSignRewardItem()
@@ -139,7 +139,7 @@ public class SignUIController : UIControllerBase
 
 	public void AutoSign()
 	{
-		if (m_playerContext.GamePlayer._0024ssD())
+		if (m_playerContext.GamePlayer._0024utD())
 		{
 			StartCoroutine(Co_AutoSign());
 		}
@@ -148,18 +148,18 @@ public class SignUIController : UIControllerBase
 	private IEnumerator Co_AutoSign()
 	{
 		yield return new WaitForSeconds(0.2f);
-		EnableCloseButton(_1: false);
-		m_allSignList.get_Item(Math.Min(m_allSignList.Count - 1, m_playerContext.GamePlayer._0024RsD())).TodayAutoSign();
+		EnableCloseButton(p1: false);
+		m_allSignList.get_Item(Math.Min(m_allSignList.Count - 1, m_playerContext.GamePlayer._0024TtD())).TodayAutoSign();
 	}
 
-	public void PlaySignAnimation(Action _1)
+	public void PlaySignAnimation(Action p1)
 	{
-		m_allSignList.get_Item(m_playerContext.GamePlayer._0024RsD() - 1).PlaySignAnimation(_1);
+		m_allSignList.get_Item(m_playerContext.GamePlayer._0024TtD() - 1).PlaySignAnimation(p1);
 	}
 
 	private void OnCloseButtonClick()
 	{
-		m_signUIStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_signUIStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			if (EventOnSignCloseButtonClick != null)
 			{
@@ -176,11 +176,11 @@ public class SignUIController : UIControllerBase
 		}
 	}
 
-	private void OnSignBoxClick(ItemType _1, int _1, int _1)
+	private void OnSignBoxClick(ItemType p1, int p2, int p3)
 	{
 		if (EventOnSignTodayBoxListClick != null)
 		{
-			EventOnSignTodayBoxListClick(_1, _1, _1);
+			EventOnSignTodayBoxListClick(p1, p2, p3);
 		}
 	}
 }

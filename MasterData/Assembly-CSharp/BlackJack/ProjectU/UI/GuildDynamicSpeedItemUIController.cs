@@ -44,71 +44,71 @@ public class GuildDynamicSpeedItemUIController : GuildDynamicItemBaseUIControlle
 		}
 	}
 
-	public override void UpdateInfo(GuildMomentInfo _1, bool _1)
+	public override void UpdateInfo(GuildMomentInfo p1, bool p2)
 	{
-		base.UpdateInfo(_1, _1);
-		if (!(_1 is MomentOfAssistDelegateMission momentOfAssistDelegateMission))
+		base.UpdateInfo(p1, p2);
+		if (!(p1 is MomentOfAssistDelegateMission momentOfAssistDelegateMission))
 		{
 			return;
 		}
 		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(momentOfAssistDelegateMission.DelegateMissionId);
-		if (configDataDelegateMissionInfo == null || !(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
+		if (configDataDelegateMissionInfo == null || !(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null)
 		{
 			return;
 		}
-		m_missionNameTxt.text = ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.NameStrKey);
-		int num = projectUPlayerContext.GamePlayer._0024mxd()._0024bcC();
+		m_missionNameTxt.text = ConfigDataUtils._0024Shb(configDataDelegateMissionInfo.NameStrKey);
+		int num = projectUPlayerContext.GamePlayer._0024oyd()._0024wCC();
 		int num2 = ((momentOfAssistDelegateMission.AssistMembers != null) ? momentOfAssistDelegateMission.AssistMembers.Count : 0);
-		bool flag = momentOfAssistDelegateMission.AssistMembers != null && momentOfAssistDelegateMission.AssistMembers.Contains(projectUPlayerContext.GamePlayer._0024ojD());
+		bool flag = momentOfAssistDelegateMission.AssistMembers != null && momentOfAssistDelegateMission.AssistMembers.Contains(projectUPlayerContext.GamePlayer._0024qkD());
 		bool flag2 = num2 >= num;
-		bool flag3 = projectUPlayerContext.GamePlayer._0024ojD() == _1.UserId;
-		bool flag4 = _1 | flag | flag3 | flag2;
+		bool flag3 = projectUPlayerContext.GamePlayer._0024qkD() == p1.UserId;
+		bool flag4 = p2 | flag | flag3 | flag2;
 		for (int i = 0; i < m_progressList.Length; i++)
 		{
-			string text;
+			string p3;
 			if (i >= num)
 			{
-				text = "None";
+				p3 = "None";
 			}
 			else
 			{
-				text = ((i < num2) ? "Complete" : "CanGet");
+				p3 = ((i < num2) ? "Complete" : "CanGet");
 			}
-			m_progressList[i].SetToUIStateExtra(text);
+			m_progressList[i].SetToUIStateExtra(p3);
 		}
 		DateTime dateTime = momentOfAssistDelegateMission.SendTime.AddSeconds(DelegateUIUtility.GetCompleteTimeInSecond(configDataDelegateMissionInfo));
 		m_missionTimeTxt.text = ((dateTime > projectUPlayerContext.GetCurrServerTime()) ? UIUtility.TimeSpanToString3(dateTime - projectUPlayerContext.GetCurrServerTime()) : "00:00:00");
 		m_countTimeTxt.text = num2 + "/" + num;
 		m_greyComponent.SetGrayState(flag4);
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text2;
+		string p4;
 		if (flag4)
 		{
-			text2 = (flag ? "Grey" : "Invalid");
+			p4 = (flag ? "Grey" : "Invalid");
 		}
 		else
 		{
-			text2 = "Normal";
+			p4 = "Normal";
 		}
-		stateCtrl.SetToUIStateExtra(text2);
+		stateCtrl.SetToUIStateExtra(p4);
 		Text hintTxt = m_hintTxt;
-		string text3;
+		string text;
 		if (flag4)
 		{
 			if (flag)
 			{
-				text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDynamicSpeed_2);
+				text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildDynamicSpeed_2);
 			}
 			else
 			{
-				text3 = (flag3 ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDynamicSpeed_3) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDynamicSpeed_4));
+				text = (flag3 ? ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildDynamicSpeed_3) : ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildDynamicSpeed_4));
 			}
 		}
 		else
 		{
-			text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDynamicSpeed_1);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildDynamicSpeed_1);
 		}
-		hintTxt.text = text3;
+		hintTxt.text = text;
 		ButtonEx clickBtn = GetClickBtn();
 		if (clickBtn != null)
 		{

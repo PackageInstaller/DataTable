@@ -7,54 +7,54 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufExtraSkillRange : ActorBufBase, IActorBufWithCountLimit
 {
-	public ActorBufExtraSkillRange(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufExtraSkillRange(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
+		base._0024glC(p1);
 		if (m_srcActorChar != null)
 		{
-			m_srcActorChar._0024lGC(this);
+			m_srcActorChar._0024hHC(this);
 		}
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		base._0024HkC();
+		base._0024flC();
 		if (m_srcActorChar == null)
 		{
 			return;
 		}
-		m_srcActorChar.EventOnActorRetreat += (BattleActorBase battleActorBase) =>
+		m_srcActorChar.EventOnActorRetreat += (BattleActorBase p1) =>
 		{
 			// Found self-referencing delegate construction. Abort transformation to avoid stack overflow.
-			if (m_srcActorChar == battleActorBase)
+			if (m_srcActorChar == p1)
 			{
 				m_srcActorChar.EventOnActorRetreat -= _0024VO;
-				m_owner._0024fGC(this);
+				m_owner._0024bHC(this);
 			}
 		};
 	}
 
-	public override void _0024LkC()
+	public override void _0024jlC()
 	{
 		if (m_srcActorChar != null)
 		{
-			m_srcActorChar._0024LGC(this);
+			m_srcActorChar._0024HHC(this);
 		}
-		base._0024LkC();
+		base._0024jlC();
 	}
 
-	private void _0024VO(BattleActorBase _1)
+	private void _0024VO(BattleActorBase p1)
 	{
 		// Found self-referencing delegate construction. Abort transformation to avoid stack overflow.
-		if (m_srcActorChar == _1)
+		if (m_srcActorChar == p1)
 		{
 			m_srcActorChar.EventOnActorRetreat -= _0024VO;
-			m_owner._0024fGC(this);
+			m_owner._0024bHC(this);
 		}
 	}
 
@@ -63,28 +63,28 @@ public class ActorBufExtraSkillRange : ActorBufBase, IActorBufWithCountLimit
 		return (SkillFormType)m_confInfo.FuncParams.get_Item(0);
 	}
 
-	public void _0024WO<T>(ref List<T> _1, Func<BattleGrid, BattleActorChar, bool> _1, bool _1, int _1) where T : IBattleGridWrapper, new()
+	public void _0024WO<T>(ref List<T> p1, Func<BattleGrid, BattleActorChar, bool> p2, bool p3, int p4) where T : IBattleGridWrapper, new()
 	{
-		if (!_0024XO(_1) || (_1 && !_0024xO()))
+		if (!_0024XO(p4) || (p3 && !_0024xO()))
 		{
 			return;
 		}
-		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)m_owner)._0024qsC();
-		BattleGrid battleGrid = m_owner._0024SFC();
-		ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024by(battleActorEnv, battleGrid, _0024wO());
+		IBattleActorEnv p5 = ((IBattleActorCompOwner)m_owner)._0024OtC();
+		BattleGrid p6 = m_owner._0024oGC();
+		ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024Dy(p5, p6, _0024wO());
 		foreach (BattleGrid grid in listUsePool)
 		{
-			if ((_1 == null || _1(grid, m_owner)) && !_1.Exists((T val) => val._0024QEd() == grid))
+			if ((p2 == null || p2(grid, m_owner)) && !p1.Exists((T val) => val._0024SFd() == grid))
 			{
 				T item = new T();
-				item._0024qEd(grid);
-				_1.Add(item);
+				item._0024sFd(grid);
+				p1.Add(item);
 			}
 		}
 		listUsePool._0024if();
 	}
 
-	public int _0024xKC()
+	public int _0024ULC()
 	{
 		if (m_confInfo.FuncParams.Count > 1)
 		{
@@ -102,7 +102,7 @@ public class ActorBufExtraSkillRange : ActorBufBase, IActorBufWithCountLimit
 		return false;
 	}
 
-	protected bool _0024XO(int _1)
+	protected bool _0024XO(int p1)
 	{
 		if (m_confInfo.FuncParams.Count <= 3)
 		{
@@ -110,7 +110,7 @@ public class ActorBufExtraSkillRange : ActorBufBase, IActorBufWithCountLimit
 		}
 		for (int i = 3; i < m_confInfo.FuncParams.Count; i++)
 		{
-			if (m_confInfo.FuncParams.get_Item(i) == _1)
+			if (m_confInfo.FuncParams.get_Item(i) == p1)
 			{
 				return true;
 			}

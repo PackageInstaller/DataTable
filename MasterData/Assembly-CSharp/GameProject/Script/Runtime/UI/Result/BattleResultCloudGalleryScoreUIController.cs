@@ -24,18 +24,18 @@ public class BattleResultCloudGalleryScoreUIController : BattleResultProcessUICo
 		End();
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		CloudGalleryBattleFinishAck cloudGalleryBattleFinishAck = _1.m_cloudGalleryBattleFinishAck;
+		CloudGalleryBattleFinishAck cloudGalleryBattleFinishAck = p1.m_cloudGalleryBattleFinishAck;
 		int basicScore = ConfigDataLoader.Instance.GetConfigDataCloudGalleryDifficultyInfo(cloudGalleryBattleFinishAck.DifficultyId).BasicScore;
 		int num = cloudGalleryBattleFinishAck.ScoreRewardCount - basicScore;
 		m_baseScoreText.text = basicScore.ToString();
 		if (num == 0)
 		{
-			m_extraScoreText.SetActiveSafely(_1: false);
+			m_extraScoreText.SetActiveSafely(p2: false);
 			return;
 		}
-		m_extraScoreText.SetActiveSafely(_1: true);
+		m_extraScoreText.SetActiveSafely(p2: true);
 		m_extraScoreText.text = "+" + num;
 	}
 

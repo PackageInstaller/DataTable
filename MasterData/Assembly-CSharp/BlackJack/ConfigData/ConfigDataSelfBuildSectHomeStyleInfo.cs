@@ -134,7 +134,7 @@ public sealed class ConfigDataSelfBuildSectHomeStyleInfo : IMessage<ConfigDataSe
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescStrKey
@@ -149,22 +149,22 @@ public sealed class ConfigDataSelfBuildSectHomeStyleInfo : IMessage<ConfigDataSe
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024Shb(UnlockDescStrKey);
 
 	public bool IsTimeLimited()
 	{
 		return LimitStartTime != DateTime.MinValue;
 	}
 
-	public bool IsTimeValid(DateTime _1)
+	public bool IsTimeValid(DateTime p1)
 	{
 		if (!IsTimeLimited())
 		{
 			return false;
 		}
-		if (_1 >= LimitStartTime)
+		if (p1 >= LimitStartTime)
 		{
-			return _1 <= LimitEndTime;
+			return p1 <= LimitEndTime;
 		}
 		return false;
 	}
@@ -175,17 +175,17 @@ public sealed class ConfigDataSelfBuildSectHomeStyleInfo : IMessage<ConfigDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectHomeStyleInfo(ConfigDataSelfBuildSectHomeStyleInfo _1)
+	public ConfigDataSelfBuildSectHomeStyleInfo(ConfigDataSelfBuildSectHomeStyleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Locked_ = _1.Locked_;
-		HomePath_ = _1.HomePath_;
-		StartTime_ = _1.StartTime_;
-		EndTime_ = _1.EndTime_;
-		DescStrKey_ = _1.DescStrKey_;
-		UnlockDescStrKey_ = _1.UnlockDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Locked_ = p1.Locked_;
+		HomePath_ = p1.HomePath_;
+		StartTime_ = p1.StartTime_;
+		EndTime_ = p1.EndTime_;
+		DescStrKey_ = p1.DescStrKey_;
+		UnlockDescStrKey_ = p1.UnlockDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -195,51 +195,51 @@ public sealed class ConfigDataSelfBuildSectHomeStyleInfo : IMessage<ConfigDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectHomeStyleInfo);
+		return Equals(p1 as ConfigDataSelfBuildSectHomeStyleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectHomeStyleInfo _1)
+	public bool Equals(ConfigDataSelfBuildSectHomeStyleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Locked != _1.Locked)
+		if (Locked != p1.Locked)
 		{
 			return false;
 		}
-		if (HomePath != _1.HomePath)
+		if (HomePath != p1.HomePath)
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (UnlockDescStrKey != _1.UnlockDescStrKey)
+		if (UnlockDescStrKey != p1.UnlockDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -288,46 +288,46 @@ public sealed class ConfigDataSelfBuildSectHomeStyleInfo : IMessage<ConfigDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Locked != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Locked);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Locked);
 		}
 		if (HomePath.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(HomePath);
+			p1.WriteRawTag(34);
+			p1.WriteString(HomePath);
 		}
 		if (StartTime.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(StartTime);
+			p1.WriteRawTag(42);
+			p1.WriteString(StartTime);
 		}
 		if (EndTime.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(EndTime);
+			p1.WriteRawTag(50);
+			p1.WriteString(EndTime);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(DescStrKey);
 		}
 		if (UnlockDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(UnlockDescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(UnlockDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -371,73 +371,73 @@ public sealed class ConfigDataSelfBuildSectHomeStyleInfo : IMessage<ConfigDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectHomeStyleInfo _1)
+	public void MergeFrom(ConfigDataSelfBuildSectHomeStyleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Locked != 0)
+			if (p1.Locked != 0)
 			{
-				Locked = _1.Locked;
+				Locked = p1.Locked;
 			}
-			if (_1.HomePath.Length != 0)
+			if (p1.HomePath.Length != 0)
 			{
-				HomePath = _1.HomePath;
+				HomePath = p1.HomePath;
 			}
-			if (_1.StartTime.Length != 0)
+			if (p1.StartTime.Length != 0)
 			{
-				StartTime = _1.StartTime;
+				StartTime = p1.StartTime;
 			}
-			if (_1.EndTime.Length != 0)
+			if (p1.EndTime.Length != 0)
 			{
-				EndTime = _1.EndTime;
+				EndTime = p1.EndTime;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			if (_1.UnlockDescStrKey.Length != 0)
+			if (p1.UnlockDescStrKey.Length != 0)
 			{
-				UnlockDescStrKey = _1.UnlockDescStrKey;
+				UnlockDescStrKey = p1.UnlockDescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Locked = _1.ReadInt32();
+				Locked = p1.ReadInt32();
 				break;
 			case 34u:
-				HomePath = string.Intern(_1.ReadString());
+				HomePath = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				StartTime = string.Intern(_1.ReadString());
+				StartTime = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				EndTime = string.Intern(_1.ReadString());
+				EndTime = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				UnlockDescStrKey = string.Intern(_1.ReadString());
+				UnlockDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

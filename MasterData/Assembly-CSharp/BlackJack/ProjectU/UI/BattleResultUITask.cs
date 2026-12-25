@@ -329,46 +329,46 @@ public class BattleResultUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static UITaskBase Show(BattleResultDataCollection _1, Action _1, BattleResultBase _1)
+	public static UITaskBase Show(BattleResultDataCollection p1, Action p2, BattleResultBase p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BattleResultUITask).Name);
-		uIIntentCustom.SetParam("Collection", _1);
-		uIIntentCustom.SetParam("actionOnEnd", _1);
-		uIIntentCustom.SetParam("battleResult", _1);
+		uIIntentCustom.SetParam("Collection", p1);
+		uIIntentCustom.SetParam("actionOnEnd", p2);
+		uIIntentCustom.SetParam("battleResult", p3);
 		return UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 
-	public static UITaskBase Show(BattleResultDataCollection _1, Action _1, Action<bool> _1, BattleResultBase _1)
+	public static UITaskBase Show(BattleResultDataCollection p1, Action p2, Action<bool> p3, BattleResultBase p4)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BattleResultUITask).Name);
-		uIIntentCustom.SetParam("Collection", _1);
-		uIIntentCustom.SetParam("actionOnEnd", _1);
-		uIIntentCustom.SetParam("battleResult", _1);
-		return UIManager.Instance.StartUITask(uIIntentCustom, _1: false, _1: false, null, _1);
+		uIIntentCustom.SetParam("Collection", p1);
+		uIIntentCustom.SetParam("actionOnEnd", p2);
+		uIIntentCustom.SetParam("battleResult", p4);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: false, p3: false, null, p3);
 	}
 
-	public BattleResultUITask(string _1)
-		: base(_1)
+	public BattleResultUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_collection = _1.GetClassParam<BattleResultDataCollection>("Collection");
-		m_actionOnEnd = _1.GetClassParam<Action>("actionOnEnd");
-		m_battleResult = _1.GetClassParam<BattleResultBase>("battleResult");
+		m_collection = p1.GetClassParam<BattleResultDataCollection>("Collection");
+		m_actionOnEnd = p1.GetClassParam<Action>("actionOnEnd");
+		m_battleResult = p1.GetClassParam<BattleResultBase>("battleResult");
 		CollectProgressUIControllers();
 		List<LayerDesc> list = new List<LayerDesc>();
 		List<UIControllerDesc> list2 = new List<UIControllerDesc>();
@@ -412,7 +412,7 @@ public class BattleResultUITask : UITask
 		{
 			m_ctrlInfoList.Add(m_peakArenaDrawCtrlInfo);
 		}
-		if (m_collection.battleType == BattleType.BattleType_ArenaBattle || (m_collection.battleType == BattleType.BattleType_PeakArena && m_collection.battleMode._0024keb()) || (m_collection.battleType == BattleType.BattleType_PeakArenaPlus && m_collection.battleMode._0024keb()) || (m_collection.battleType == BattleType.BattleType_PeakArenaOldWorld && m_collection.battleMode._0024keb()) || m_collection.battleType == BattleType.BattleType_PeakArenaLobby || m_collection.arenaReport != null || m_collection.peakArenaReport != null)
+		if (m_collection.battleType == BattleType.BattleType_ArenaBattle || (m_collection.battleType == BattleType.BattleType_PeakArena && m_collection.battleMode._0024PEb()) || (m_collection.battleType == BattleType.BattleType_PeakArenaPlus && m_collection.battleMode._0024PEb()) || (m_collection.battleType == BattleType.BattleType_PeakArenaOldWorld && m_collection.battleMode._0024PEb()) || m_collection.battleType == BattleType.BattleType_PeakArenaLobby || m_collection.arenaReport != null || m_collection.peakArenaReport != null)
 		{
 			m_ctrlInfoList.Add(m_simpleResultCtrlInfo);
 			return;
@@ -423,7 +423,7 @@ public class BattleResultUITask : UITask
 			if (m_collection.friendAidRewardInfo != null)
 			{
 				int friendCharId = m_collection.friendAidRewardInfo.CharId;
-				actorInfoList.Remove((BattleResultDataCollection.ActorResultInfo actorResultInfo) => actorResultInfo.id == friendCharId);
+				actorInfoList.Remove((BattleResultDataCollection.ActorResultInfo p1) => p1.id == friendCharId);
 			}
 			if (actorInfoList.Count > 0)
 			{
@@ -579,16 +579,16 @@ public class BattleResultUITask : UITask
 		}
 	}
 
-	private bool HasCardReward(BattleResultDataCollection _1)
+	private bool HasCardReward(BattleResultDataCollection p1)
 	{
 		List<BagItem> list = new List<BagItem>();
-		list.AddRange(_1.normalRewardList);
-		list.AddRange(_1.dailyRewardList);
-		list.AddRange(_1.teamRewardList);
-		list.AddRange(_1.achieveRewardList);
-		list.AddRange(_1.buddhaHighRewardList);
-		list.AddRange(_1.treasureRewardList);
-		list.AddRange(_1.newbeeRewardList);
+		list.AddRange(p1.normalRewardList);
+		list.AddRange(p1.dailyRewardList);
+		list.AddRange(p1.teamRewardList);
+		list.AddRange(p1.achieveRewardList);
+		list.AddRange(p1.buddhaHighRewardList);
+		list.AddRange(p1.treasureRewardList);
+		list.AddRange(p1.newbeeRewardList);
 		foreach (BagItem item in list)
 		{
 			if (item.m_type == ItemType.ItemType_SouShenOriginalCard)
@@ -599,15 +599,15 @@ public class BattleResultUITask : UITask
 		return false;
 	}
 
-	private bool IsSixXuanXuChallengeResult(BattleResultDataCollection _1)
+	private bool IsSixXuanXuChallengeResult(BattleResultDataCollection p1)
 	{
-		if (_1 == null || _1.battleType != BattleType.BattleType_SixXuanXu)
+		if (p1 == null || p1.battleType != BattleType.BattleType_SixXuanXu)
 		{
 			return false;
 		}
-		if (_1.GetIntParam("sixXuanXuIsChallengeLevel", out var _2))
+		if (p1.GetIntParam("sixXuanXuIsChallengeLevel", out var p2))
 		{
-			return _2 > 0;
+			return p2 > 0;
 		}
 		return false;
 	}
@@ -620,13 +620,13 @@ public class BattleResultUITask : UITask
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(m_showCharId);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(m_showCharId);
 		if (staticActor != null)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_showCharId);
 			if (configDataCharacterInfo != null)
 			{
-				ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(staticActor._0024NIC());
+				ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(staticActor._0024JJC());
 				if (characterShowInfo != null)
 				{
 					CollectSprite(list, characterShowInfo.Spine);
@@ -636,7 +636,7 @@ public class BattleResultUITask : UITask
 		for (int i = 0; i < m_collection.actorInfoList.Count; i++)
 		{
 			int id = m_collection.actorInfoList.get_Item(i).id;
-			staticActor = GameStaticVar.gamePlayer._0024qmD(id);
+			staticActor = GameStaticVar.gamePlayer._0024snD(id);
 			if (staticActor == null)
 			{
 				continue;
@@ -644,7 +644,7 @@ public class BattleResultUITask : UITask
 			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(id);
 			if (configDataCharacterInfo2 != null)
 			{
-				ConfigDataCharacterShowInfo characterShowInfo2 = configDataCharacterInfo2.GetCharacterShowInfo(staticActor._0024NIC());
+				ConfigDataCharacterShowInfo characterShowInfo2 = configDataCharacterInfo2.GetCharacterShowInfo(staticActor._0024JJC());
 				if (characterShowInfo2 != null)
 				{
 					CollectSprite(list, characterShowInfo2.Head);
@@ -667,16 +667,16 @@ public class BattleResultUITask : UITask
 		}
 		if (m_expCtrlInfo.ctrl != null)
 		{
-			IAchievementUIController achievementUIController = null;
+			IAchievementUIController p = null;
 			if (m_achieveCtrlInfo.ctrl != null)
 			{
-				achievementUIController = m_achieveCtrlInfo.ctrl;
+				p = m_achieveCtrlInfo.ctrl;
 			}
 			else if (m_crosswordAchieveCtrlInfo.ctrl != null)
 			{
-				achievementUIController = m_crosswordAchieveCtrlInfo.ctrl;
+				p = m_crosswordAchieveCtrlInfo.ctrl;
 			}
-			m_expCtrlInfo.ctrl.InitSubUICtrl(achievementUIController);
+			m_expCtrlInfo.ctrl.InitSubUICtrl(p);
 		}
 		if (m_failedCtrlInfo.ctrl != null)
 		{
@@ -706,7 +706,7 @@ public class BattleResultUITask : UITask
 		m_sequence.actionOnEnd = OnSequenceEnd;
 		for (int j = 1; j < m_ctrlInfoList.Count; j++)
 		{
-			m_ctrlInfoList.get_Item(j).ctrlBase.SetActiveSafely(_1: false);
+			m_ctrlInfoList.get_Item(j).ctrlBase.SetActiveSafely(p2: false);
 			SceneManager.Instance.PushLayer(m_layerArray[j]);
 		}
 	}
@@ -717,9 +717,9 @@ public class BattleResultUITask : UITask
 		{
 			return;
 		}
-		Singleton<BattleManager>.Instance.SendRetry((bool flag) =>
+		Singleton<BattleManager>.Instance.SendRetry((bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				if (m_failedCtrlInfo.ctrl != null)
 				{
@@ -739,9 +739,9 @@ public class BattleResultUITask : UITask
 		{
 			return;
 		}
-		Singleton<BattleManager>.Instance.SendRetry((bool flag) =>
+		Singleton<BattleManager>.Instance.SendRetry((bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				if (Singleton<BattleManager>.HasInstance && m_rewardCtrlInfo.ctrl != null)
 				{
@@ -766,9 +766,9 @@ public class BattleResultUITask : UITask
 			return;
 		}
 		PeakArenaKOReadyReqNetTask peakArenaKOReadyReqNetTask = new PeakArenaKOReadyReqNetTask();
-		peakArenaKOReadyReqNetTask.EventOnStop += (Task task) =>
+		peakArenaKOReadyReqNetTask.EventOnStop += (Task p1) =>
 		{
-			PeakArenaKOReadyReqNetTask peakArenaKOReadyReqNetTask2 = task as PeakArenaKOReadyReqNetTask;
+			PeakArenaKOReadyReqNetTask peakArenaKOReadyReqNetTask2 = p1 as PeakArenaKOReadyReqNetTask;
 			if (peakArenaKOReadyReqNetTask2.Result == 0)
 			{
 				if (m_peakArenaBo3CtrlInfo.ctrl != null)
@@ -808,27 +808,27 @@ public class BattleResultUITask : UITask
 	{
 		Stop();
 		Singleton<BattleWithdrawManager>.Instance.StartWithdraw();
-		Singleton<BattleWithdrawManager>.Instance.ResetStep(_1: false);
+		Singleton<BattleWithdrawManager>.Instance.ResetStep(p1: false);
 		Singleton<BattleWithdrawManager>.Instance.EndWithdraw();
 	}
 
-	private void OnSequenceEnd(IBattleResultProcess _1)
+	private void OnSequenceEnd(IBattleResultProcess p1)
 	{
 		HandleReturn();
 	}
 
 	private void HandleRetry()
 	{
-		Action action = () =>
+		Action p = () =>
 		{
 			Stop();
 			if (Singleton<BattleManager>.HasInstance)
 			{
 				MonoSingleton<BattleSceneCameraManager>.Instance.ResetCameraToDefault();
-				Singleton<BattleManager>.Instance.RestartBattle(_1: true);
+				Singleton<BattleManager>.Instance.RestartBattle(p1: true);
 			}
 		};
-		LoadingUITask.StartLoadingUITask(LoadingType.Black, action);
+		LoadingUITask.StartLoadingUITask(LoadingType.Black, p);
 	}
 
 	private void HandleReturn()

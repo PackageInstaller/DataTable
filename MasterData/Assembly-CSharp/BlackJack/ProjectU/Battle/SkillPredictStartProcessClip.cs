@@ -32,7 +32,7 @@ public class SkillPredictStartProcessClip : ActionProcessClip
 		float num = 0f;
 		if (actorInfo.IsVisible)
 		{
-			num = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(actorInfo.RawLocation, false);
+			num = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(actorInfo.RawLocation, p2: false);
 		}
 		Singleton<TimerManager>.Instance.Start(num + 0.2f, () =>
 		{
@@ -40,50 +40,50 @@ public class SkillPredictStartProcessClip : ActionProcessClip
 		});
 	}
 
-	private void MoveToTarget(SkillPredictInfo _1, BattleActorInfo _1)
+	private void MoveToTarget(SkillPredictInfo p1, BattleActorInfo p2)
 	{
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1.m_predictedSkillId);
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1.m_predictedSkillId);
 		if (configDataSkillInfo == null)
 		{
 			return;
 		}
 		if (!isInstant)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SkillPredictStartTip), _1.Name, configDataSkillInfo.PredictTurnCount + 1, ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey)));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SkillPredictStartTip), p2.Name, configDataSkillInfo.PredictTurnCount + 1, ConfigDataUtils._0024Shb(configDataSkillInfo.NameStrKey)));
 		}
-		if (configDataSkillInfo.PredictTargetLockType == 0 && _1.m_lockedActorId.HasValue)
+		if (configDataSkillInfo.PredictTargetLockType == 0 && p1.m_lockedActorId.HasValue)
 		{
-			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1.m_lockedActorId.Value);
+			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(p1.m_lockedActorId.Value);
 			if (isInstant)
 			{
-				LockActor(_1);
+				LockActor(p1);
 				return;
 			}
 			float num = 0f;
-			if (_1.IsVisible)
+			if (p2.IsVisible)
 			{
-				num = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(actor.RawLocation, false);
+				num = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(actor.RawLocation, p2: false);
 			}
 			Singleton<TimerManager>.Instance.Start(num + 0.2f, () =>
 			{
-				LockActor(_1);
+				LockActor(p1);
 			});
 		}
-		else if (configDataSkillInfo.PredictTargetLockType == 1 && _1.m_lockedLocation.HasValue)
+		else if (configDataSkillInfo.PredictTargetLockType == 1 && p1.m_lockedLocation.HasValue)
 		{
 			if (isInstant)
 			{
-				LockGrid(_1, _1);
+				LockGrid(p1, p2);
 				return;
 			}
 			float num2 = 0f;
-			if (_1.IsVisible)
+			if (p2.IsVisible)
 			{
-				num2 = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(_1.m_lockedLocation.Value, false);
+				num2 = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(p1.m_lockedLocation.Value, p2: false);
 			}
 			Singleton<TimerManager>.Instance.Start(num2 + 0.2f, () =>
 			{
-				LockGrid(_1, _1);
+				LockGrid(p1, p2);
 			});
 		}
 		else
@@ -92,61 +92,61 @@ public class SkillPredictStartProcessClip : ActionProcessClip
 			{
 				return;
 			}
-			string tip = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SkillPredictStartTip), _1.Name, configDataSkillInfo.PredictTurnCount + 1, ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey));
+			string tip = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SkillPredictStartTip), p2.Name, configDataSkillInfo.PredictTurnCount + 1, ConfigDataUtils._0024Shb(configDataSkillInfo.NameStrKey));
 			if (isInstant)
 			{
-				ShowWarningUI(_1, tip);
+				ShowWarningUI(p1, tip);
 				return;
 			}
 			float num3 = 0f;
-			if (_1.IsVisible)
+			if (p2.IsVisible)
 			{
-				num3 = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(_1.Location, false);
+				num3 = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(p2.Location, p2: false);
 			}
 			Singleton<TimerManager>.Instance.Start(num3 + 0.2f, () =>
 			{
-				ShowWarningUI(_1, tip);
+				ShowWarningUI(p1, tip);
 			});
 		}
 	}
 
-	private void LockActor(SkillPredictInfo _1)
+	private void LockActor(SkillPredictInfo p1)
 	{
-		if (_1.m_lockedActorId.HasValue)
+		if (p1.m_lockedActorId.HasValue)
 		{
-			int value = _1.m_lockedActorId.Value;
+			int value = p1.m_lockedActorId.Value;
 			int num = 0;
-			if (_1.m_lockedActorId2.HasValue)
+			if (p1.m_lockedActorId2.HasValue)
 			{
-				num = _1.m_lockedActorId2.Value;
+				num = p1.m_lockedActorId2.Value;
 			}
 			Debug.Log($"技能预警锁定角色：{value}, {num}");
-			Singleton<BattlePredictManager>.Instance.AddPredictEffect(_1, value, num);
+			Singleton<BattlePredictManager>.Instance.AddPredictEffect(p1, value, num);
 		}
 		End();
 	}
 
-	private void LockGrid(SkillPredictInfo _1, BattleActorInfo _1)
+	private void LockGrid(SkillPredictInfo p1, BattleActorInfo p2)
 	{
-		if (_1.m_lockedLocation.HasValue)
+		if (p1.m_lockedLocation.HasValue)
 		{
-			Grid2D? lockedLocation = _1.m_lockedLocation;
+			Grid2D? lockedLocation = p1.m_lockedLocation;
 			Debug.Log("技能预警锁定格子：" + lockedLocation.ToString());
-			ActorSkillBase actorSkillBase = _1._0024PTb(_1.m_predictedSkillId);
+			ActorSkillBase actorSkillBase = p2._0024xub(p1.m_predictedSkillId);
 			if (actorSkillBase != null)
 			{
-				BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024YwA(_1.m_lockedLocation.Value);
-				List<BattleGridInfo4Attack> list = actorSkillBase._0024HSC(battleGrid);
+				BattleGrid p3 = Singleton<BattleManager>.Instance.mainBattle._0024SWA(p1.m_lockedLocation.Value);
+				List<BattleGridInfo4Attack> list = actorSkillBase._0024gTC(p3);
 				List<Grid2D> list2 = new List<Grid2D>();
 				foreach (BattleGridInfo4Attack item in list)
 				{
 					BattleActorChar battleActorChar = item.m_battleGrid._0024JH();
-					if (battleActorChar == null || battleActorChar._0024AFC() != _1.ActorId)
+					if (battleActorChar == null || battleActorChar._0024wgC() != p2.ActorId)
 					{
 						list2.Add(item.m_battleGrid._0024DH());
 					}
 				}
-				Singleton<BattlePredictManager>.Instance.AddPredictEffect(_1, list2);
+				Singleton<BattlePredictManager>.Instance.AddPredictEffect(p1, list2);
 			}
 		}
 		if (isInstant)
@@ -159,9 +159,9 @@ public class SkillPredictStartProcessClip : ActionProcessClip
 		}
 	}
 
-	private void ShowWarningUI(SkillPredictInfo _1, string _1)
+	private void ShowWarningUI(SkillPredictInfo p1, string p2)
 	{
-		Singleton<EventManager>.Instance._0024WNb(EventID.BattleEvent_BossSkillWarning, _1.m_id, _1: true, _1);
+		Singleton<EventManager>.Instance._0024COb(EventID.BattleEvent_BossSkillWarning, p1.m_id, p3: true, p2);
 		End();
 	}
 }

@@ -5,23 +5,23 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerAppointBase
 {
-	bool _0024RgD(int _1, int _1, List<int> _1, out int _1);
+	bool _0024ThD(int p1, int p2, List<int> p3, out int p4);
 
-	bool _0024sgD(out int _1);
+	bool _0024uhD(out int p1);
 
-	bool _0024SgD(GameFunctionType _1, bool _1, out int _1);
+	bool _0024UhD(GameFunctionType p1, bool p2, out int p3);
 
-	bool _0024tgD(GameFunctionType _1, out int _1);
+	bool _0024vhD(GameFunctionType p1, out int p2);
 
-	bool _0024TgD(int _1, out int _1);
+	bool _0024VhD(int p1, out int p2);
 
-	bool _0024ugD(int _1, out int _1);
+	bool _0024whD(int p1, out int p2);
 
-	GameFunctionType _0024UgD(GameFunctionType _1);
+	GameFunctionType _0024WhD(GameFunctionType p1);
 
-	int _0024vgD(GameFunctionType _1);
+	int _0024xhD(GameFunctionType p1);
 
-	int _0024VgD(GameFunctionType _1);
+	int _0024XhD(GameFunctionType p1);
 
-	int _0024wgD(int _1);
+	int _0024yhD(int p1);
 }

@@ -106,16 +106,16 @@ public sealed class MotseTheoryBossBattleFinishAck : IMessage<MotseTheoryBossBat
 	}
 
 	[DebuggerNonUserCode]
-	public MotseTheoryBossBattleFinishAck(MotseTheoryBossBattleFinishAck _1)
+	public MotseTheoryBossBattleFinishAck(MotseTheoryBossBattleFinishAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		BossBattleId_ = _1.BossBattleId_;
-		Score_ = _1.Score_;
-		AchievementRewards_ = _1.AchievementRewards_.Clone();
-		TreasureRewards_ = _1.TreasureRewards_.Clone();
-		CommonRewards_ = _1.CommonRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		BossBattleId_ = p1.BossBattleId_;
+		Score_ = p1.Score_;
+		AchievementRewards_ = p1.AchievementRewards_.Clone();
+		TreasureRewards_ = p1.TreasureRewards_.Clone();
+		CommonRewards_ = p1.CommonRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,47 +125,47 @@ public sealed class MotseTheoryBossBattleFinishAck : IMessage<MotseTheoryBossBat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as MotseTheoryBossBattleFinishAck);
+		return Equals(p1 as MotseTheoryBossBattleFinishAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(MotseTheoryBossBattleFinishAck _1)
+	public bool Equals(MotseTheoryBossBattleFinishAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (BossBattleId != _1.BossBattleId)
+		if (BossBattleId != p1.BossBattleId)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (!AchievementRewards_.Equals(_1.AchievementRewards_))
+		if (!AchievementRewards_.Equals(p1.AchievementRewards_))
 		{
 			return false;
 		}
-		if (!TreasureRewards_.Equals(_1.TreasureRewards_))
+		if (!TreasureRewards_.Equals(p1.TreasureRewards_))
 		{
 			return false;
 		}
-		if (!CommonRewards_.Equals(_1.CommonRewards_))
+		if (!CommonRewards_.Equals(p1.CommonRewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,29 +201,29 @@ public sealed class MotseTheoryBossBattleFinishAck : IMessage<MotseTheoryBossBat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (BossBattleId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BossBattleId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BossBattleId);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Score);
 		}
-		AchievementRewards_.WriteTo(_1, _repeated_AchievementRewards_codec);
-		TreasureRewards_.WriteTo(_1, _repeated_TreasureRewards_codec);
-		CommonRewards_.WriteTo(_1, _repeated_CommonRewards_codec);
+		AchievementRewards_.WriteTo(p1, _repeated_AchievementRewards_codec);
+		TreasureRewards_.WriteTo(p1, _repeated_TreasureRewards_codec);
+		CommonRewards_.WriteTo(p1, _repeated_CommonRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -254,57 +254,57 @@ public sealed class MotseTheoryBossBattleFinishAck : IMessage<MotseTheoryBossBat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(MotseTheoryBossBattleFinishAck _1)
+	public void MergeFrom(MotseTheoryBossBattleFinishAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.BossBattleId != 0)
+			if (p1.BossBattleId != 0)
 			{
-				BossBattleId = _1.BossBattleId;
+				BossBattleId = p1.BossBattleId;
 			}
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			AchievementRewards_.Add(_1.AchievementRewards_);
-			TreasureRewards_.Add(_1.TreasureRewards_);
-			CommonRewards_.Add(_1.CommonRewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			AchievementRewards_.Add(p1.AchievementRewards_);
+			TreasureRewards_.Add(p1.TreasureRewards_);
+			CommonRewards_.Add(p1.CommonRewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				BossBattleId = _1.ReadInt32();
+				BossBattleId = p1.ReadInt32();
 				break;
 			case 24u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 34u:
-				AchievementRewards_.AddEntriesFrom(_1, _repeated_AchievementRewards_codec);
+				AchievementRewards_.AddEntriesFrom(p1, _repeated_AchievementRewards_codec);
 				break;
 			case 42u:
-				TreasureRewards_.AddEntriesFrom(_1, _repeated_TreasureRewards_codec);
+				TreasureRewards_.AddEntriesFrom(p1, _repeated_TreasureRewards_codec);
 				break;
 			case 50u:
-				CommonRewards_.AddEntriesFrom(_1, _repeated_CommonRewards_codec);
+				CommonRewards_.AddEntriesFrom(p1, _repeated_CommonRewards_codec);
 				break;
 			}
 		}

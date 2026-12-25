@@ -28,13 +28,13 @@ public sealed class XianJianReviewItemUIController : UIControllerBase
 
 	private ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public void ShowView(ConfigDataWayPointEventInfo _1, ConfigDataWayPointChapterInfo _1, int _1)
+	public void ShowView(ConfigDataWayPointEventInfo p1, ConfigDataWayPointChapterInfo p2, int p3)
 	{
-		m_wayPointEventConf = _1;
-		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		m_levelText.text = _1.ChapterIndex + "-" + _1;
-		bool flag = m_playerContext.GamePlayer._0024dWD(_1.ID);
-		m_reviewButton.SetActiveSafely(flag);
+		m_wayPointEventConf = p1;
+		m_nameText.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		m_levelText.text = p2.ChapterIndex + "-" + p3;
+		bool p4 = m_playerContext.GamePlayer._0024fXD(p1.ID);
+		m_reviewButton.SetActiveSafely(p4);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -46,7 +46,7 @@ public sealed class XianJianReviewItemUIController : UIControllerBase
 	private void OnReviewCb()
 	{
 		int wayPointId = EventConf.GetWayPointId();
-		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(wayPointId);
+		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024eXD(wayPointId);
 		if (wayPointInfo == null)
 		{
 			Debug.LogError("in OnReviewCb, wayPointInfo is null !");
@@ -59,13 +59,13 @@ public sealed class XianJianReviewItemUIController : UIControllerBase
 		string format;
 		if (string.IsNullOrEmpty(text))
 		{
-			format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_EventReviewTip1);
-			format = string.Format(format, ConfigDataUtils._0024MGb(EventConf.NameStrKey));
+			format = ConfigDataUtils._0024thb(StringTableId.StringTableId_EventReviewTip1);
+			format = string.Format(format, ConfigDataUtils._0024Shb(EventConf.NameStrKey));
 		}
 		else
 		{
-			format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ReViewWayPointEventTip);
-			format = string.Format(format, ConfigDataUtils._0024MGb(EventConf.NameStrKey), text);
+			format = ConfigDataUtils._0024thb(StringTableId.StringTableId_ReViewWayPointEventTip);
+			format = string.Format(format, ConfigDataUtils._0024Shb(EventConf.NameStrKey), text);
 		}
 		MessageBox.Show(format, () =>
 		{

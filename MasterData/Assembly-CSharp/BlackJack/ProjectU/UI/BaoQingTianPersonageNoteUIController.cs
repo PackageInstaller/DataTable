@@ -47,22 +47,22 @@ public class BaoQingTianPersonageNoteUIController : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_personageItemObj);
 		GameObjectUtility.AddControllerToGameObject<BaoQingTianPersonageItemUIController>(m_personageItemObj);
 		m_easyObjectPool.GetPoolInfoByName("CharacterItemPool").prefab = m_personageItemObj;
-		m_personageItemObj.SetActiveSafely(_1: false);
+		m_personageItemObj.SetActiveSafely(p2: false);
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("CharacterItemPool" != _1))
+		if (!("CharacterItemPool" != p1))
 		{
-			_1.GetComponent<BaoQingTianPersonageItemUIController>().Init(OnItemFill, OnItemClick);
+			p2.GetComponent<BaoQingTianPersonageItemUIController>().Init(OnItemFill, OnItemClick);
 		}
 	}
 
-	private void OnItemFill(UIControllerBase _1)
+	private void OnItemFill(UIControllerBase p1)
 	{
-		BaoQingTianPersonageItemUIController baoQingTianPersonageItemUIController = _1 as BaoQingTianPersonageItemUIController;
+		BaoQingTianPersonageItemUIController baoQingTianPersonageItemUIController = p1 as BaoQingTianPersonageItemUIController;
 		if (!(baoQingTianPersonageItemUIController == null))
 		{
 			baoQingTianPersonageItemUIController.UpdateItem(m_characterIdList.get_Item(baoQingTianPersonageItemUIController.ItemIndex), m_curCharacterId);
@@ -70,37 +70,37 @@ public class BaoQingTianPersonageNoteUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
-		BaoQingTianPersonageItemUIController baoQingTianPersonageItemUIController = _1 as BaoQingTianPersonageItemUIController;
+		BaoQingTianPersonageItemUIController baoQingTianPersonageItemUIController = p1 as BaoQingTianPersonageItemUIController;
 		if (!(baoQingTianPersonageItemUIController == null) && EventOnPersonageItemClick != null)
 		{
 			EventOnPersonageItemClick(baoQingTianPersonageItemUIController.ConfigId);
 		}
 	}
 
-	public void UpdatePersonagePanel(List<int> _1, List<int> _1, bool _1)
+	public void UpdatePersonagePanel(List<int> p1, List<int> p2, bool p3)
 	{
-		m_readCharacterIdList = _1;
-		m_characterIdList = _1;
-		m_scrollRect.totalCount = _1.Count;
-		m_scrollRect.RefillCells((!_1) ? m_scrollRect.StartItemIndex : 0, _1);
+		m_readCharacterIdList = p2;
+		m_characterIdList = p1;
+		m_scrollRect.totalCount = p1.Count;
+		m_scrollRect.RefillCells((!p3) ? m_scrollRect.StartItemIndex : 0, p3);
 	}
 
-	public void UpdateDetailPanel(int _1)
+	public void UpdateDetailPanel(int p1)
 	{
-		m_curCharacterId = _1;
+		m_curCharacterId = p1;
 		ConfigDataBaoQingTianCharacterInfo configDataBaoQingTianCharacterInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCharacterInfo(m_curCharacterId);
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataBaoQingTianCharacterInfo.CharacterID);
 		m_detailImage.sprite = AssetUtility.GetSprite(configDataCharacterShowInfo.Head);
-		m_detailNameText.text = ConfigDataUtils._0024MGb(configDataBaoQingTianCharacterInfo.CharacterNameStrKey);
-		m_detailDescText.text = ConfigDataUtils._0024MGb(configDataBaoQingTianCharacterInfo.DescStrKey);
+		m_detailNameText.text = ConfigDataUtils._0024Shb(configDataBaoQingTianCharacterInfo.CharacterNameStrKey);
+		m_detailDescText.text = ConfigDataUtils._0024Shb(configDataBaoQingTianCharacterInfo.DescStrKey);
 		BaoQingTianPersonageItemUIController[] componentsInChildren = m_scrollRect.content.GetComponentsInChildren<BaoQingTianPersonageItemUIController>();
 		foreach (BaoQingTianPersonageItemUIController baoQingTianPersonageItemUIController in componentsInChildren)
 		{
-			if (baoQingTianPersonageItemUIController.ConfigId == _1)
+			if (baoQingTianPersonageItemUIController.ConfigId == p1)
 			{
-				baoQingTianPersonageItemUIController.UpdateRedMask(_1: false);
+				baoQingTianPersonageItemUIController.UpdateRedMask(p1: false);
 			}
 		}
 	}

@@ -31,22 +31,22 @@ public class BuildingDescPanelController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_descTemplate.SetActiveSafely(_1: false);
-		m_descTemplate1.SetActiveSafely(_1: false);
+		m_descTemplate.SetActiveSafely(p2: false);
+		m_descTemplate1.SetActiveSafely(p2: false);
 		m_descPool.Setup(m_descTemplate, m_content);
 	}
 
-	public void Refresh(ConfigDataHomeBuildingInfo _1, ConfigDataHomeBuildingLevelInfo _1)
+	public void Refresh(ConfigDataHomeBuildingInfo p1, ConfigDataHomeBuildingLevelInfo p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		GameStaticVar.gamePlayer._0024ZAe<HomeBuilding>(_1.ID);
+		GameStaticVar.gamePlayer._0024Bce<HomeBuilding>(p1.ID);
 		m_state.SetToUIStateExtra("UnlockCondition");
-		m_tipsText.text = ConfigDataUtils._0024MGb(_1.BuildingLevelFuncDescStrKey);
+		m_tipsText.text = ConfigDataUtils._0024Shb(p2.BuildingLevelFuncDescStrKey);
 		m_descPool.Deactive();
-		foreach (int item in _1.BuildingDescGroupPerLevel)
+		foreach (int item in p2.BuildingDescGroupPerLevel)
 		{
 			m_descPool.Allocate().Refresh(ConfigDataLoader.Instance.GetConfigDataHomeBuildingDescInfo(item));
 		}

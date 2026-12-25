@@ -80,14 +80,14 @@ public sealed class PVPLobbyTeamBoxSetAck : IMessage<PVPLobbyTeamBoxSetAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public PVPLobbyTeamBoxSetAck(PVPLobbyTeamBoxSetAck _1)
+	public PVPLobbyTeamBoxSetAck(PVPLobbyTeamBoxSetAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		TeamId_ = _1.TeamId_;
-		CharIds_ = _1.CharIds_.Clone();
-		SelectedReInforceIds_ = _1.SelectedReInforceIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		TeamId_ = p1.TeamId_;
+		CharIds_ = p1.CharIds_.Clone();
+		SelectedReInforceIds_ = p1.SelectedReInforceIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class PVPLobbyTeamBoxSetAck : IMessage<PVPLobbyTeamBoxSetAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PVPLobbyTeamBoxSetAck);
+		return Equals(p1 as PVPLobbyTeamBoxSetAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PVPLobbyTeamBoxSetAck _1)
+	public bool Equals(PVPLobbyTeamBoxSetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (TeamId != _1.TeamId)
+		if (TeamId != p1.TeamId)
 		{
 			return false;
 		}
-		if (!CharIds_.Equals(_1.CharIds_))
+		if (!CharIds_.Equals(p1.CharIds_))
 		{
 			return false;
 		}
-		if (!SelectedReInforceIds_.Equals(_1.SelectedReInforceIds_))
+		if (!SelectedReInforceIds_.Equals(p1.SelectedReInforceIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class PVPLobbyTeamBoxSetAck : IMessage<PVPLobbyTeamBoxSetAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (TeamId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TeamId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TeamId);
 		}
-		CharIds_.WriteTo(_1, _repeated_CharIds_codec);
-		SelectedReInforceIds_.WriteTo(_1, _repeated_SelectedReInforceIds_codec);
+		CharIds_.WriteTo(p1, _repeated_CharIds_codec);
+		SelectedReInforceIds_.WriteTo(p1, _repeated_SelectedReInforceIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,48 +202,48 @@ public sealed class PVPLobbyTeamBoxSetAck : IMessage<PVPLobbyTeamBoxSetAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PVPLobbyTeamBoxSetAck _1)
+	public void MergeFrom(PVPLobbyTeamBoxSetAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.TeamId != 0)
+			if (p1.TeamId != 0)
 			{
-				TeamId = _1.TeamId;
+				TeamId = p1.TeamId;
 			}
-			CharIds_.Add(_1.CharIds_);
-			SelectedReInforceIds_.Add(_1.SelectedReInforceIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CharIds_.Add(p1.CharIds_);
+			SelectedReInforceIds_.Add(p1.SelectedReInforceIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				TeamId = _1.ReadInt32();
+				TeamId = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				CharIds_.AddEntriesFrom(_1, _repeated_CharIds_codec);
+				CharIds_.AddEntriesFrom(p1, _repeated_CharIds_codec);
 				break;
 			case 32u:
 			case 34u:
-				SelectedReInforceIds_.AddEntriesFrom(_1, _repeated_SelectedReInforceIds_codec);
+				SelectedReInforceIds_.AddEntriesFrom(p1, _repeated_SelectedReInforceIds_codec);
 				break;
 			}
 		}

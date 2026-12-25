@@ -51,25 +51,25 @@ public abstract class BattleCardDetailInfoUIBase : UIControllerBase
 		};
 	}
 
-	public virtual UIProcess ShowMainUI(bool _1)
+	public virtual UIProcess ShowMainUI(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_closeSelfUIWhenClickOut.OpenUI();
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public virtual void RefreshUI(BattleCardInstanceInfo _1, bool _1)
+	public virtual void RefreshUI(BattleCardInstanceInfo p1, bool p2)
 	{
-		m_selfIsRight = _1;
-		m_cardInstanceInfo = _1;
-		m_leftRightUiState.SetToUIStateExtra(_1 ? "Right" : "Left", true);
-		m_nameText.text = _1.CardName;
-		m_manaCostText.text = _1.CurrentCostMana.ToString();
-		m_cardIcon.sprite = _1.CardCircleIcon;
+		m_selfIsRight = p2;
+		m_cardInstanceInfo = p1;
+		m_leftRightUiState.SetToUIStateExtra(p2 ? "Right" : "Left", p2: true);
+		m_nameText.text = p1.CardName;
+		m_manaCostText.text = p1.CurrentCostMana.ToString();
+		m_cardIcon.sprite = p1.CardCircleIcon;
 		ControllerId activeHandCardControllerId = Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId;
-		m_teamTypeUIState.SetToUIStateExtra((_1.ControllerId == activeHandCardControllerId) ? "We" : "Enemy", true);
+		m_teamTypeUIState.SetToUIStateExtra((p1.ControllerId == activeHandCardControllerId) ? "We" : "Enemy", p2: true);
 	}
 }

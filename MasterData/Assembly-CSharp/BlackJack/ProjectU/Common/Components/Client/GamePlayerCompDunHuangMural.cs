@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompDunHuangMural : GamePlayerCompDunHuangMuralBase, IGamePlayerCompDunHuangMural, IGamePlayerCompDunHuangMuralBase, IGamePlayerComp, IGamePlayerDunHuangMuralBase, IGamePlayerDunHuangMural
 {
-	private IDunHuangMuralDataContainer _0024gdb;
+	private IDunHuangMuralDataContainer _0024DDb;
 
-	public GamePlayerCompDunHuangMural(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompDunHuangMural(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -20,26 +20,26 @@ public sealed class GamePlayerCompDunHuangMural : GamePlayerCompDunHuangMuralBas
 		{
 			return false;
 		}
-		_0024gdb = _0024fQB()._0024dQd() as IDunHuangMuralDataContainer;
+		_0024DDb = _0024NrB()._0024fRd() as IDunHuangMuralDataContainer;
 		return true;
 	}
 
-	public void _0024yvd(int _1, List<DunHuangMuralRegionInfo> _1)
+	public void _0024aWd(int p1, List<DunHuangMuralRegionInfo> p2)
 	{
-		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(_1);
+		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(p1);
 		if (configDataDunHuangMuralPaintInfo == null)
 		{
-			_0024HQB("OnDunHuangMuralPaintRepair, failed to find paint info:{0}", _1);
+			_0024qrB("OnDunHuangMuralPaintRepair, failed to find paint info:{0}", p1);
 			return;
 		}
-		_0024gdb._0024CXe(configDataDunHuangMuralPaintInfo.RegionIds);
-		_0024gdb._0024cXe(_1);
-		_0024gQB("OnDunHuangMuralPaintRepair, info:{0}", _1.ToString(','));
+		_0024DDb._0024RYe(configDataDunHuangMuralPaintInfo.RegionIds);
+		_0024DDb._0024rYe(p2);
+		_0024OrB("OnDunHuangMuralPaintRepair, info:{0}", p2.ToString(','));
 	}
 
-	public void _0024Yvd(int _1)
+	public void _0024AWd(int p1)
 	{
-		_0024gdb._0024DXe(_1);
-		m_compBasicCtxBase._0024ijD();
+		_0024DDb._0024SYe(p1);
+		m_compBasicCtxBase._0024kkD();
 	}
 }

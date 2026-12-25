@@ -161,5 +161,7 @@ public enum MissionType
 	[OriginalName("MissionType_TaiWuXiShuai")]
 	MissionType_TaiWuXiShuai = 78,
 	[OriginalName("MissionType_ArenaCopreation")]
-	MissionType_ArenaCopreation = 79
+	MissionType_ArenaCopreation = 79,
+	[OriginalName("MissionType_MajorBattleField")]
+	MissionType_MajorBattleField = 80
 }

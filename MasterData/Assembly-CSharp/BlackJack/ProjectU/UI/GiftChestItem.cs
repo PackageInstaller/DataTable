@@ -16,7 +16,7 @@ public class GiftChestItem : UIControllerBase
 	[AutoBind("./NameText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_txtName;
 
-	public void Show(ItemInfo _1)
+	public void Show(ItemInfo p1)
 	{
 		CommonItemIconUIController commonItemIconUIController = m_goItemPivot.GetComponentInChildren<CommonItemIconUIController>();
 		if (commonItemIconUIController == null)
@@ -26,8 +26,8 @@ public class GiftChestItem : UIControllerBase
 			gameObject.transform.SetParent(m_goItemPivot.transform, worldPositionStays: false);
 			commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
 		}
-		commonItemIconUIController.SetItemInfo(_1);
+		commonItemIconUIController.SetItemInfo(p1);
 		commonItemIconUIController.RegisterDefaultItemClick();
-		m_txtName.text = UIUtility.GetItemName(_1.ItemId, _1.ItemType);
+		m_txtName.text = UIUtility.GetItemName(p1.ItemId, p1.ItemType);
 	}
 }

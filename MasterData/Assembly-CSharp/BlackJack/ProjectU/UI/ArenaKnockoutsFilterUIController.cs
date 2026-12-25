@@ -75,35 +75,35 @@ public class ArenaKnockoutsFilterUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		Init();
-		SetButtonActive(ArenaKnockoutsGroupType.GroupA, _1: true);
+		SetButtonActive(ArenaKnockoutsGroupType.GroupA, p2: true);
 	}
 
-	public void SetButtonSelectUI(ArenaKnockoutsGroupType _1)
+	public void SetButtonSelectUI(ArenaKnockoutsGroupType p1)
 	{
-		if (_1 != m_selectGroupType)
+		if (p1 != m_selectGroupType)
 		{
-			SetButtonActive(m_selectGroupType, _1: false);
-			SetButtonActive(_1, _1: true);
-			m_selectGroupType = _1;
+			SetButtonActive(m_selectGroupType, p2: false);
+			SetButtonActive(p1, p2: true);
+			m_selectGroupType = p1;
 		}
 	}
 
-	public void SetPlayerTag(ArenaKnockoutsGroupType _1)
+	public void SetPlayerTag(ArenaKnockoutsGroupType p1)
 	{
-		int num = (int)_1;
+		int num = (int)p1;
 		for (int i = 1; i < 17; i++)
 		{
-			Transform transform = m_teamBtns.get_Item(i).transform.Find("LableGroup");
+			Transform p2 = m_teamBtns.get_Item(i).transform.Find("LableGroup");
 			if (num == i)
 			{
-				transform.SetActiveSafely(_1: true);
+				p2.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				transform.SetActiveSafely(_1: false);
+				p2.SetActiveSafely(p2: false);
 			}
 		}
-		Debug.Log($"ArenaKnockouts SetPlayerTag： {_1.ToString()}");
+		Debug.Log($"ArenaKnockouts SetPlayerTag： {p1.ToString()}");
 	}
 
 	private void Init()
@@ -134,8 +134,8 @@ public class ArenaKnockoutsFilterUIController : UIControllerBase
 		});
 	}
 
-	private void SetButtonActive(ArenaKnockoutsGroupType _1, bool _1)
+	private void SetButtonActive(ArenaKnockoutsGroupType p1, bool p2)
 	{
-		m_teamBtns.get_Item((int)_1).GetComponent<CommonUIStateController>().SetToUIStateExtra(_1 ? "Active" : "Inactive");
+		m_teamBtns.get_Item((int)p1).GetComponent<CommonUIStateController>().SetToUIStateExtra(p2 ? "Active" : "Inactive");
 	}
 }

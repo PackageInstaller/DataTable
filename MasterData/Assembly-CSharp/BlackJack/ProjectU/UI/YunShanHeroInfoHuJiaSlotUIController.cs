@@ -83,15 +83,15 @@ public class YunShanHeroInfoHuJiaSlotUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshView(ushort _1, int _1, YunShanHeroInfoUIController.HuJiaUIData _1)
+	public void RefreshView(ushort p1, int p2, YunShanHeroInfoUIController.HuJiaUIData p3)
 	{
-		m_itemIndex = _1;
-		m_entryId = _1;
-		m_data = _1;
-		if (_1 == null || _1.guardInfo == null)
+		m_itemIndex = p1;
+		m_entryId = p2;
+		m_data = p3;
+		if (p3 == null || p3.guardInfo == null)
 		{
-			m_rootStateCtrl.SetToUIStateExtra("Empty", true, false);
-			m_deleteBtn.SetActiveSafely(_1: false);
+			m_rootStateCtrl.SetToUIStateExtra("Empty", p2: true, p3: false);
+			m_deleteBtn.SetActiveSafely(p2: false);
 			if ((bool)m_huJiaCtrl)
 			{
 				m_huJiaCtrl.SetEmpty();
@@ -99,30 +99,30 @@ public class YunShanHeroInfoHuJiaSlotUIController : UIControllerBase
 		}
 		else
 		{
-			m_rootStateCtrl.SetToUIStateExtra("Normal", true, false);
-			m_deleteBtn.SetActiveSafely(_1: true);
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.huJiaId);
-			ConfigDataYunShanGuardInfo configDataYunShanGuardInfo = ConfigDataLoader.Instance.GetConfigDataYunShanGuardInfo(_1.huJiaId);
+			m_rootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+			m_deleteBtn.SetActiveSafely(p2: true);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p3.huJiaId);
+			ConfigDataYunShanGuardInfo configDataYunShanGuardInfo = ConfigDataLoader.Instance.GetConfigDataYunShanGuardInfo(p3.huJiaId);
 			m_huJiaNameTxt.text = ((configDataItemInfo != null) ? configDataItemInfo.ItemName : "");
 			m_huJiaDescTxt.text = ((configDataYunShanGuardInfo != null) ? configDataYunShanGuardInfo.BuffDesc : "");
 			m_huJiaDescScrollRect.verticalNormalizedPosition = 1f;
 			if ((bool)m_huJiaCtrl)
 			{
-				m_huJiaCtrl.RefreshView(_1.guardInfo.ItemId, _1.guardInfo.CharId, _1.guardInfo.InstanceId);
+				m_huJiaCtrl.RefreshView(p3.guardInfo.ItemId, p3.guardInfo.CharId, p3.guardInfo.InstanceId);
 			}
 		}
-		m_redPointObj.SetActiveSafely((_1 == null || _1.guardInfo == null) && YunShanUIUtility.HasFreeEscort(_1));
+		m_redPointObj.SetActiveSafely((p3 == null || p3.guardInfo == null) && YunShanUIUtility.HasFreeEscort(p2));
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
 		if ((bool)m_huJiaCtrl)
 		{
-			m_huJiaCtrl.SetSelect(_1);
+			m_huJiaCtrl.SetSelect(p1);
 		}
 	}
 
-	private void OnItemClick(YunShanHeroInfoHuJiaItemUIController _1)
+	private void OnItemClick(YunShanHeroInfoHuJiaItemUIController p1)
 	{
 		if (EventOnItemClick != null)
 		{
@@ -130,7 +130,7 @@ public class YunShanHeroInfoHuJiaSlotUIController : UIControllerBase
 		}
 	}
 
-	private void OnUnequipBtnClick(UIControllerBase _1)
+	private void OnUnequipBtnClick(UIControllerBase p1)
 	{
 		if (EventOnUnequipBtnClick != null)
 		{

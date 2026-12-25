@@ -33,22 +33,22 @@ public sealed class UnRealSeaItemContainer_V3 : UIControllerBase
 		base.OnBindFiledsCompleted();
 		mDetailCtrl = GameObjectUtility.AddControllerToGameObject<UnRealSeaDetailUICtrl_V3>(m_DetailObj);
 		m_ItemCtrl = GameObjectUtility.AddControllerToGameObject<UnRealSeaItemUICtrl_V3>(m_ItemObj);
-		mDetailCtrl.SetActiveSafely(_1: false);
+		mDetailCtrl.SetActiveSafely(p2: false);
 		m_fCollapseWidth = m_ItemCtrl.GetComponent<LayoutElement>().preferredWidth;
 		m_fExpandWidth = m_ItemCtrl.GetComponent<LayoutElement>().preferredWidth + mDetailCtrl.GetComponent<LayoutElement>().preferredWidth;
 	}
 
-	public void SetExpand(bool _1)
+	public void SetExpand(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_uiState.SetToUIStateExtra("Show", true);
+			m_uiState.SetToUIStateExtra("Show", p2: true);
 		}
 		else
 		{
-			m_uiState.SetToUIStateExtra("Close", true);
+			m_uiState.SetToUIStateExtra("Close", p2: true);
 		}
-		m_goCatalogueBk.SetActiveSafely(_1);
+		m_goCatalogueBk.SetActiveSafely(p1);
 	}
 
 	private void OnDisable()

@@ -36,10 +36,10 @@ public class XuanYuanSwordTowerResultItemUIController : UIControllerBase
 	{
 	}
 
-	public void UpdateViewByLimiterId(int _1)
+	public void UpdateViewByLimiterId(int p1)
 	{
 		bool flag = false;
-		ConfigDataClimbTowerLimitatorInfo configDataClimbTowerLimitatorInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerLimitatorInfo(_1);
+		ConfigDataClimbTowerLimitatorInfo configDataClimbTowerLimitatorInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerLimitatorInfo(p1);
 		if (configDataClimbTowerLimitatorInfo != null)
 		{
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(configDataClimbTowerLimitatorInfo.Param);
@@ -53,14 +53,14 @@ public class XuanYuanSwordTowerResultItemUIController : UIControllerBase
 		m_numText.enabled = false;
 	}
 
-	public void UpdateViewByTreasure(ClimbTowerTreasureCardInfo _1)
+	public void UpdateViewByTreasure(ClimbTowerTreasureCardInfo p1)
 	{
 		bool flag = false;
-		ConfigDataClimbTowerTreasureCardInfo configDataClimbTowerTreasureCardInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardInfo(_1.TreasureId);
+		ConfigDataClimbTowerTreasureCardInfo configDataClimbTowerTreasureCardInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardInfo(p1.TreasureId);
 		if (configDataClimbTowerTreasureCardInfo != null)
 		{
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataClimbTowerTreasureCardInfo.Icon);
-			m_numText.text = _1.TreasureCount.ToString();
+			m_numText.text = p1.TreasureCount.ToString();
 			flag = m_iconImage.sprite != null;
 			Rarity rarity = GetRarity(configDataClimbTowerTreasureCardInfo);
 			ConfigDataRarityInfo configDataRarityInfo = ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)rarity);
@@ -73,15 +73,15 @@ public class XuanYuanSwordTowerResultItemUIController : UIControllerBase
 		m_numText.enabled = true;
 	}
 
-	public void UpdateViewByTalent(int _1)
+	public void UpdateViewByTalent(int p1)
 	{
 		bool flag = false;
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ClimbTowerTalentItemID);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
+		int p2 = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ClimbTowerTalentItemID);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
 		if (configDataItemInfo != null)
 		{
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			m_numText.text = _1.ToString();
+			m_numText.text = p1.ToString();
 			flag = m_iconImage.sprite != null;
 			ConfigDataRarityInfo configDataRarityInfo = ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)configDataItemInfo.Rarity);
 			if (configDataRarityInfo != null)
@@ -93,14 +93,14 @@ public class XuanYuanSwordTowerResultItemUIController : UIControllerBase
 		m_numText.enabled = true;
 	}
 
-	public void SetState(EState _1, bool _1 = false, bool _1 = true, Action<bool> _1 = null)
+	public void SetState(EState p1, bool p2 = false, bool p3 = true, Action<bool> p4 = null)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(GetStateName(_1), _1, _1, _1);
+		m_mainStateCtrl.SetToUIStateExtra(GetStateName(p1), p2, p3, p4);
 	}
 
-	private Rarity GetRarity(ConfigDataClimbTowerTreasureCardInfo _1)
+	private Rarity GetRarity(ConfigDataClimbTowerTreasureCardInfo p1)
 	{
-		return _1.Rarity switch
+		return p1.Rarity switch
 		{
 			1 => Rarity.Rarity_R, 
 			2 => Rarity.Rarity_SR, 
@@ -109,7 +109,7 @@ public class XuanYuanSwordTowerResultItemUIController : UIControllerBase
 		};
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
 		return string.Empty;
 	}

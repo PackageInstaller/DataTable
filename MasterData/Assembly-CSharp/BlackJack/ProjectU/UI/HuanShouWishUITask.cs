@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HuanShouWishUITask(string _1) : UITask(typeof(HuanShouWishUITask).Name)
+public class HuanShouWishUITask(string p1) : UITask(typeof(HuanShouWishUITask).Name)
 {
 	private int m_selectPrayId;
 
@@ -43,20 +43,20 @@ public class HuanShouWishUITask(string _1) : UITask(typeof(HuanShouWishUITask).N
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HuanShouWishUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static HuanShouWishUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou, out _2))
+		int p3 = 0;
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou, out p3))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou);
 			return null;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_HuanShouWish, _1: false))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_HuanShouWish, p2: false))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HuanShouWishUITask).Name);
-		HuanShouWishUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as HuanShouWishUITask;
+		UIIntentReturnable p4 = new UIIntentReturnable(p1, typeof(HuanShouWishUITask).Name);
+		HuanShouWishUITask obj = UIManager.Instance.StartUITask(p4, p2: true, p3: false, p2) as HuanShouWishUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start HuanShouWishUITask failed.");
@@ -64,16 +64,16 @@ public class HuanShouWishUITask(string _1) : UITask(typeof(HuanShouWishUITask).N
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -135,42 +135,42 @@ public class HuanShouWishUITask(string _1) : UITask(typeof(HuanShouWishUITask).N
 		m_mainCtrl.UpdatePanel(m_selectPrayId, m_prayIdList);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("HuanShouWishUITask.OnBackButtonClick");
 		Pause();
 		ReturnPrevUITask();
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("HuanShouHangUpUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou);
 	}
 
-	private void OnRrayItemClick(int _1)
+	private void OnRrayItemClick(int p1)
 	{
 		Debug.Log("HuanShouWishUITask.OnRrayItemClick");
-		if (GameStaticVar.gamePlayer._0024xde(_1))
+		if (GameStaticVar.gamePlayer._0024FEe(p1))
 		{
-			if (m_selectPrayId != _1)
+			if (m_selectPrayId != p1)
 			{
-				m_selectPrayId = _1;
+				m_selectPrayId = p1;
 				StartUpdatePipeLine();
 			}
 		}
 		else
 		{
-			ConfigDataSBSectHuanShouPrayPointInfo configDataSBSectHuanShouPrayPointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouPrayPointInfo(_1);
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouPrayPointLockTip), configDataSBSectHuanShouPrayPointInfo.UnlockSectLevel));
+			ConfigDataSBSectHuanShouPrayPointInfo configDataSBSectHuanShouPrayPointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouPrayPointInfo(p1);
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_HuanShouPrayPointLockTip), configDataSBSectHuanShouPrayPointInfo.UnlockSectLevel));
 		}
 	}
 
-	private void OnPrayButtonClick(UIControllerBase _1)
+	private void OnPrayButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("HuanShouWishUITask.OnPrayButtonClick");
 		if (!m_prayIdList.Contains(m_selectPrayId))
@@ -183,7 +183,7 @@ public class HuanShouWishUITask(string _1) : UITask(typeof(HuanShouWishUITask).N
 			HuanShouPrayNetTask prayTask = task as HuanShouPrayNetTask;
 			if (prayTask != null && prayTask.Result == 0)
 			{
-				PlayUIProcess(m_mainCtrl.GetSweepResultUIProcess(), _1: true, delegate
+				PlayUIProcess(m_mainCtrl.GetSweepResultUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 				{
 					ShowRewardUITask.StartUITask(prayTask.ItemList);
 					StartUpdatePipeLine();
@@ -193,13 +193,13 @@ public class HuanShouWishUITask(string _1) : UITask(typeof(HuanShouWishUITask).N
 		huanShouPrayNetTask.Start();
 	}
 
-	private void OnPrayPreviewItemClick(ItemInfo _1, GameObject _1)
+	private void OnPrayPreviewItemClick(ItemInfo p1, GameObject p2)
 	{
 		Debug.Log("HuanShouWishUITask.OnPrayPreviewItemClick");
-		CommonItemIconUIController.ShowDefaultItemClickDesc(_1.ItemType, _1.ItemId, _1);
+		CommonItemIconUIController.ShowDefaultItemClickDesc(p1.ItemType, p1.ItemId, p2);
 	}
 
-	private void OnAddTimeButtonClick(UIControllerBase _1)
+	private void OnAddTimeButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("HuanShouWishUITask.OnAddTimeButtonClick");
 		HuanShouPrayAddTimeUITask.StartUITask(m_currIntent, ItemFunType.ItemFunType_AddAbysslChallengeSweepNum, () =>
@@ -208,7 +208,7 @@ public class HuanShouWishUITask(string _1) : UITask(typeof(HuanShouWishUITask).N
 		});
 	}
 
-	private void OnHangUpButtonClick(UIControllerBase _1)
+	private void OnHangUpButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("HuanShouWishUITask.OnHangUpButtonClick");
 		if (m_currIntent is UIIntentReturnable uIIntentReturnable && uIIntentReturnable.PrevTaskIntent.TargetTaskName == typeof(HuanShouHangUpUITask).Name)
@@ -220,8 +220,8 @@ public class HuanShouWishUITask(string _1) : UITask(typeof(HuanShouWishUITask).N
 		Pause();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

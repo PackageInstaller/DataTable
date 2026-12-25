@@ -14,7 +14,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGalleryLevelListUITask).Name)
+public class CloudGalleryLevelListUITask(string p1) : UITask(typeof(CloudGalleryLevelListUITask).Name)
 {
 	private CloudGalleryLevelListUIController m_mainCtrl;
 
@@ -79,35 +79,35 @@ public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGallery
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CloudGalleryLevelListUITask StartUITask(UIIntent _1, bool _1, Action<bool> _1)
+	public static CloudGalleryLevelListUITask StartUITask(UIIntent p1, bool p2, Action<bool> p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CloudGalleryLevelListUITask).Name);
-		uIIntentReturnable.SetParam("isPlayAnim", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as CloudGalleryLevelListUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CloudGalleryLevelListUITask).Name);
+		uIIntentReturnable.SetParam("isPlayAnim", p2);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) as CloudGalleryLevelListUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
 	{
 		base.OnStop();
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.CloudGallery, _1: true);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.CloudGallery, p3: true);
 	}
 
 	protected override void OnPause()
 	{
 		base.OnPause();
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.CloudGallery, _1: true);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.CloudGallery, p3: true);
 	}
 
 	protected override void InitAllUIControllers()
@@ -147,9 +147,9 @@ public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGallery
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.RefreshUI();
-			PlayUIProcess(m_mainCtrl.ShowMainUI(_1: true));
-			ShowOrHideLayer(_1: false, m_layerArray[1]);
-			ShowOrHideLayer(_1: false, m_layerArray[2]);
+			PlayUIProcess(m_mainCtrl.ShowMainUI(p1: true));
+			ShowOrHideLayer(p1: false, m_layerArray[1]);
+			ShowOrHideLayer(p1: false, m_layerArray[2]);
 			if (WorldMapUtil.CurrentStateIsCamp)
 			{
 				if (CampMapTask.Instance != null)
@@ -173,7 +173,7 @@ public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGallery
 				WorldMapTask.PauseTask();
 			}
 			m_waitLoadScene = true;
-			EnableUIInput(false, false);
+			EnableUIInput(p1: false, p2: false);
 			if (m_levelSceneTask == null)
 			{
 				m_levelSceneTask = TaskManager.Instance.FindTaskByName<CloudGalleryLevelSceneTask>(typeof(CloudGalleryLevelSceneTask).Name);
@@ -190,9 +190,9 @@ public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGallery
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_isPlayAnim = uIIntentCustom.GetStructParam<bool>("isPlayAnim");
 			uIIntentCustom.SetParam("isPlayAnim", false);
@@ -201,9 +201,9 @@ public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGallery
 		ConfigDataEquipSeparatorTypeInfo equipSeparatorTypeInfoByActivity = EquipSeparatorWrapper.GetEquipSeparatorTypeInfoByActivity(OperationalActivityType.OperationalActivityType_CloudGallery, 0);
 		if (equipSeparatorTypeInfoByActivity != null)
 		{
-			EquipSeparatorWrapper.EnterEquipSeparator(Name, equipSeparatorTypeInfoByActivity.ESType, true);
+			EquipSeparatorWrapper.EnterEquipSeparator(Name, equipSeparatorTypeInfoByActivity.ESType, p3: true);
 		}
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.CloudGallery, _1: false);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.CloudGallery, p3: false);
 	}
 
 	protected override void OnTick()
@@ -213,14 +213,14 @@ public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGallery
 		{
 			if (m_levelSceneTask.m_isLoadComplete && m_waitLoadScene)
 			{
-				m_levelSceneTask.SetActive(_1: true);
-				m_mainCtrl.m_battleButton.SetActiveSafely(_1: false);
+				m_levelSceneTask.SetActive(p1: true);
+				m_mainCtrl.m_battleButton.SetActiveSafely(p2: false);
 				m_levelSceneTask.RefreshActors();
 				m_waitLoadScene = false;
 				bool smoothChangeProgress = CloudGalleryHelper.IsCurrentDifficultyHard();
 				m_levelSceneTask.SetSmoothChangeProgress(smoothChangeProgress);
-				int num = CloudGalleryHelper.CurrentCanStartLevelId();
-				ConfigDataCloudGalleryLevelInfo configDataCloudGalleryLevelInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryLevelInfo(num);
+				int p = CloudGalleryHelper.CurrentCanStartLevelId();
+				ConfigDataCloudGalleryLevelInfo configDataCloudGalleryLevelInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryLevelInfo(p);
 				m_levelSceneTask.ShowPortal(configDataCloudGalleryLevelInfo, m_isPlayAnim, OnShowPortalEnd);
 			}
 			if (m_levelSceneTask != null)
@@ -230,19 +230,19 @@ public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGallery
 		}
 	}
 
-	private void OnBackBtnClick(UIControllerBase _1)
+	private void OnBackBtnClick(UIControllerBase p1)
 	{
-		HandleReturn(_1: false);
+		HandleReturn(p1: false);
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_CloudGallery);
 	}
 
-	private void OnEquipBtnClick(UIControllerBase _1)
+	private void OnEquipBtnClick(UIControllerBase p1)
 	{
-		m_mainCtrl.m_battleButton.SetActiveSafely(_1: false);
+		m_mainCtrl.m_battleButton.SetActiveSafely(p2: false);
 		EquipSeparatorMainUITask.StartUITask(OperationalActivityType.OperationalActivityType_CloudGallery, m_currIntent, (bool flag) =>
 		{
 			if (flag)
@@ -252,47 +252,47 @@ public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGallery
 		});
 	}
 
-	private void OnGiveUpBtnClick(UIControllerBase _1)
+	private void OnGiveUpBtnClick(UIControllerBase p1)
 	{
 		MessageBox.Show(StringTableId.StringTableId_CloudGalleryGiveUpTip.GetString(), HandleGiveUp, null);
 	}
 
 	private void HandleGiveUp()
 	{
-		new CloudGalleryBattleResetReqNetTask(CloudGalleryHelper.CurrentEntryId().Value).Send((CloudGalleryBattleResetReqNetTask cloudGalleryBattleResetReqNetTask) =>
+		new CloudGalleryBattleResetReqNetTask(CloudGalleryHelper.CurrentEntryId().Value).Send((CloudGalleryBattleResetReqNetTask p1) =>
 		{
-			if (cloudGalleryBattleResetReqNetTask.Result == 0)
+			if (p1.Result == 0)
 			{
-				HandleReturn(_1: true);
+				HandleReturn(p1: true);
 			}
 		});
 	}
 
-	private void OnBattleReportBtnClick(UIControllerBase _1)
+	private void OnBattleReportBtnClick(UIControllerBase p1)
 	{
 		m_reportUIController.RefreshUI();
-		ShowOrHideLayer(_1: true, m_layerArray[2]);
-		PlayUIProcess(m_reportUIController.ShowMainUI(_1: true));
+		ShowOrHideLayer(p1: true, m_layerArray[2]);
+		PlayUIProcess(m_reportUIController.ShowMainUI(p1: true));
 	}
 
-	private void OnRewardBtnClick(UIControllerBase _1)
+	private void OnRewardBtnClick(UIControllerBase p1)
 	{
 		ScoreRewardPanelRefresh();
 		SceneManager.Instance.BringLayerToTop(m_layerArray[1] as UISceneLayer);
 		m_scoreRewardCtrl.ShowUI();
 	}
 
-	private void OnClaimRewardBtnClick(int _1)
+	private void OnClaimRewardBtnClick(int p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024ppD(_1, out var _))
+		if (!GameStaticVar.gamePlayer._0024rqD(p1, out var _))
 		{
 			return;
 		}
-		new CloudGalleryReceiveScoreRewardsReqNetTask(_1).Send((CloudGalleryReceiveScoreRewardsReqNetTask cloudGalleryReceiveScoreRewardsReqNetTask) =>
+		new CloudGalleryReceiveScoreRewardsReqNetTask(p1).Send((CloudGalleryReceiveScoreRewardsReqNetTask cloudGalleryReceiveScoreRewardsReqNetTask) =>
 		{
 			if (cloudGalleryReceiveScoreRewardsReqNetTask.Result == 0)
 			{
-				ShowRewardUITask.StartUITask(cloudGalleryReceiveScoreRewardsReqNetTask.m_rewardItems, _1: false, ScoreRewardPanelRefresh);
+				ShowRewardUITask.StartUITask(cloudGalleryReceiveScoreRewardsReqNetTask.m_rewardItems, p2: false, ScoreRewardPanelRefresh);
 			}
 		});
 	}
@@ -305,24 +305,24 @@ public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGallery
 		});
 	}
 
-	private void OnFormationLimitBtnClick(UIControllerBase _1)
+	private void OnFormationLimitBtnClick(UIControllerBase p1)
 	{
 	}
 
-	private void OnBattleBtnClick(UIControllerBase _1)
+	private void OnBattleBtnClick(UIControllerBase p1)
 	{
 		HandleBattleStart();
 	}
 
-	private void OnReportUIBackBtnClick(UIControllerBase _1)
+	private void OnReportUIBackBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_reportUIController.ShowMainUI(_1: false));
+		PlayUIProcess(m_reportUIController.ShowMainUI(p1: false));
 	}
 
 	private void OnShowPortalEnd()
 	{
 		AudioPlayUtility.PlaySoundIndependently("EFT_ExclamationMark_1");
-		m_mainCtrl.m_battleButton.SetActiveSafely(_1: true);
+		m_mainCtrl.m_battleButton.SetActiveSafely(p2: true);
 		Vector3 zero = Vector3.zero;
 		Transform transform = m_levelSceneTask.m_enemyObj.transform.Find("HudRoot");
 		if (!transform)
@@ -335,37 +335,37 @@ public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGallery
 		Vector3 vector = zero;
 		Debug.LogError("hudRoot pos :" + vector.ToString());
 		SetLocalPosByWorldPos(m_mainCtrl.m_buttonGroup.transform as RectTransform, zero, m_levelSceneTask.m_charCamera);
-		EnableUIInput(true, true);
+		EnableUIInput(p1: true, p2: true);
 	}
 
-	private void SetLocalPosByWorldPos(RectTransform _1, Vector3 _1, Camera _1)
+	private void SetLocalPosByWorldPos(RectTransform p1, Vector3 p2, Camera p3)
 	{
-		Vector3 vector = _1.WorldToScreenPoint(_1);
+		Vector3 vector = p3.WorldToScreenPoint(p2);
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(_1.parent as RectTransform, vector, uiSceneGroup1Camera, out var localPoint);
-		_1.anchoredPosition = localPoint;
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(p1.parent as RectTransform, vector, uiSceneGroup1Camera, out var localPoint);
+		p1.anchoredPosition = localPoint;
 	}
 
 	private void ScoreRewardPanelRefresh()
 	{
 		int valueOrDefault = CloudGalleryHelper.CurrentEntryId().GetValueOrDefault();
-		int num = GameStaticVar.gamePlayer._0024gvd(valueOrDefault);
-		GameStaticVar.gamePlayer._0024Fvd(valueOrDefault, out var );
+		int p = GameStaticVar.gamePlayer._0024iwd(valueOrDefault);
+		GameStaticVar.gamePlayer._0024Hwd(valueOrDefault, out var p2);
 		ConfigDataCloudGalleryEntryInfo configDataCloudGalleryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryEntryInfo(valueOrDefault);
 		ConfigDataCloudGalleryDifficultyInfo currentActivityDifficultyInfo = CloudGalleryHelper.GetCurrentActivityDifficultyInfo(CloudGalleryDifficultyType.CloudGalleryDifficultyType_Hard);
-		bool flag = GameStaticVar.gamePlayer._0024Gvd(valueOrDefault, currentActivityDifficultyInfo.ID);
-		m_scoreRewardCtrl.UpdatePanel(num, flag, , configDataCloudGalleryEntryInfo.ScoreRewardIdList);
+		bool p3 = GameStaticVar.gamePlayer._0024Iwd(valueOrDefault, currentActivityDifficultyInfo.ID);
+		m_scoreRewardCtrl.UpdatePanel(p, p3, p2, configDataCloudGalleryEntryInfo.ScoreRewardIdList);
 		m_mainCtrl.RefreshRewardBtnRedPoint();
 	}
 
-	private void OnCloseUI(bool _1)
+	private void OnCloseUI(bool p1)
 	{
 		Debug.Log("OnCloseUI " + CommonUITask.Instance.EnterMapType);
 		if (CommonUITask.Instance.EnterMapType != EnterMapType.Home)
 		{
 			if (CommonUITask.Instance.EnterMapType == EnterMapType.World)
 			{
-				WorldMapTask.StartTask(_1: true);
+				WorldMapTask.StartTask(p1: true);
 			}
 			else if (CampMapTask.Instance != null)
 			{
@@ -377,9 +377,9 @@ public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGallery
 			CommonUITask.Instance.HideItemDescView();
 		}
 		DialogUITask.PauseUITask();
-		m_levelSceneTask.SetActive(_1: false);
+		m_levelSceneTask.SetActive(p1: false);
 		LoadingUITask.StopLoadingUITask();
-		if (_1)
+		if (p1)
 		{
 			Stop();
 			m_levelSceneTask.Stop();
@@ -390,14 +390,14 @@ public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGallery
 		}
 	}
 
-	private void HandleReturn(bool _1)
+	private void HandleReturn(bool p1)
 	{
-		Action action = () =>
+		Action p2 = () =>
 		{
 			ReturnPrevUITask();
-			OnCloseUI(_1);
+			OnCloseUI(p1);
 		};
-		LoadingUITask.StartLoadingUITask(LoadingType.Normal, action);
+		LoadingUITask.StartLoadingUITask(LoadingType.Normal, p2);
 	}
 
 	private void HandleBattleStart()
@@ -409,9 +409,9 @@ public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGallery
 			Debug.LogError($"targetLevelConfig==null targetLevelId:{num}");
 			return;
 		}
-		new CloudGalleryBattleStartReqNetTask(num).Send((CloudGalleryBattleStartReqNetTask cloudGalleryBattleStartReqNetTask) =>
+		new CloudGalleryBattleStartReqNetTask(num).Send((CloudGalleryBattleStartReqNetTask p1) =>
 		{
-			if (cloudGalleryBattleStartReqNetTask.Result == 0)
+			if (p1.Result == 0)
 			{
 				Singleton<HappeningManager>.Instance.StartBattleHappening(BattleType.BattleType_CloudGallery, targetLevelConfig.BattleSceneId);
 			}

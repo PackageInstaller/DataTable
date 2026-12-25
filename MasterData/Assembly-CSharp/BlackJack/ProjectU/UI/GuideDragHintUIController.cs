@@ -43,11 +43,11 @@ public class GuideDragHintUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void StartHint(Vector2 _1, Vector2 _1)
+	public void StartHint(Vector2 p1, Vector2 p2)
 	{
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(transform.parent as RectTransform, _1, uiSceneGroup1Camera, out var localPoint);
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(transform.parent as RectTransform, _1, uiSceneGroup1Camera, out var localPoint2);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(transform.parent as RectTransform, p1, uiSceneGroup1Camera, out var localPoint);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(transform.parent as RectTransform, p2, uiSceneGroup1Camera, out var localPoint2);
 		m_state = EState.Appear;
 		m_curTime = 0f;
 		m_rTrans.anchoredPosition = localPoint;
@@ -105,9 +105,9 @@ public class GuideDragHintUIController : UIControllerBase
 		}
 	}
 
-	private float CalAngle(Vector3 _1, Vector3 _1)
+	private float CalAngle(Vector3 p1, Vector3 p2)
 	{
-		Vector3 vector = _1 - _1;
+		Vector3 vector = p2 - p1;
 		float num = ((!(Mathf.Abs(vector.x) < float.Epsilon)) ? (Mathf.Atan(vector.y / vector.x) * 57.29578f) : 90f);
 		if (vector.y * vector.x < 0f)
 		{

@@ -31,21 +31,21 @@ public class PVPLobbyRoomForbidAddUIController : UIControllerBase
 		m_inputField.onEndEdit.AddListener(OnEndEdit);
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Open" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Open" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateInfo(bool _1)
+	public void UpdateInfo(bool p1)
 	{
 		m_heroIds.Clear();
 		m_inputField.text = string.Empty;
 	}
 
-	private void OnEndEdit(string _1)
+	private void OnEndEdit(string p1)
 	{
-		string text = CharacterSearchFilterUIController.FilterSearchKey(_1);
+		string text = CharacterSearchFilterUIController.FilterSearchKey(p1);
 		m_inputField.text = text;
 		List<ConfigDataCharacterBaseInfo> list = CharacterSearchFilterUIController.FilterChars(text);
 		m_heroIds.Clear();

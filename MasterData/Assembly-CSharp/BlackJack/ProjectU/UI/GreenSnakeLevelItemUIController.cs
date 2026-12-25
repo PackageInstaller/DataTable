@@ -46,14 +46,14 @@ public class GreenSnakeLevelItemUIController : UIControllerBase
 
 	public event Action<GreenSnakeLevelItemUIController> EventOnClickCb;
 
-	public void ShowItem(ConfigDataUnrealSeaInfo _1, int _1)
+	public void ShowItem(ConfigDataUnrealSeaInfo p1, int p2)
 	{
-		ConfSeaInfo = _1;
-		Index = _1;
+		ConfSeaInfo = p1;
+		Index = p2;
 		m_error = 0;
 		ILBOperationalActivityBase snakeActivityInfo = GreenSnakeUtils.GetSnakeActivityInfo();
-		IsUnLock = GameStaticVar.gamePlayer._0024PzD(snakeActivityInfo._0024pIe(), _1.ID, out m_error);
-		IsComplete = GameStaticVar.gamePlayer._0024OzD(_1.ID);
+		IsUnLock = GameStaticVar.gamePlayer._0024Rae(snakeActivityInfo._0024eke(), p1.ID, out m_error);
+		IsComplete = GameStaticVar.gamePlayer._0024Qae(p1.ID);
 		ShowInternal();
 	}
 
@@ -63,20 +63,20 @@ public class GreenSnakeLevelItemUIController : UIControllerBase
 		m_btnCtrl.onClick.AddListener(OnClickCb);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		IsSelect = _1;
+		IsSelect = p1;
 		CommonUIStateController itemCtrl = m_itemCtrl;
-		string text;
-		if (_1)
+		string p2;
+		if (p1)
 		{
-			text = "Selected";
+			p2 = "Selected";
 		}
 		else
 		{
-			text = (IsUnLock ? "Normal" : "Gray");
+			p2 = (IsUnLock ? "Normal" : "Gray");
 		}
-		itemCtrl.SetToUIStateExtra(text);
+		itemCtrl.SetToUIStateExtra(p2);
 	}
 
 	private void ShowInternal()

@@ -23,52 +23,52 @@ public class SBSectMechanismOrganLevelUpResultUIController : UIControllerBase
 		[AutoBind("./TextNumAdd", AutoBindAttribute.InitState.NotInit, false)]
 		public Text m_addValueText;
 
-		public void UpdateItem(ConfigDataCharPropertiesTemplate _1, ConfigDataCharPropertiesTemplate _1, PropertiesId _1)
+		public void UpdateItem(ConfigDataCharPropertiesTemplate p1, ConfigDataCharPropertiesTemplate p2, PropertiesId p3)
 		{
-			if (_1 == null)
+			if (p1 == null)
 			{
 				return;
 			}
-			int num = 0;
-			foreach (CommonPropertyInfo properties in _1.PropertiesList)
+			int p4 = 0;
+			foreach (CommonPropertyInfo properties in p1.PropertiesList)
 			{
-				if (properties.Id == _1)
+				if (properties.Id == p3)
 				{
-					num = properties.Value;
+					p4 = properties.Value;
 					break;
 				}
 			}
-			int num2 = 0;
-			if (_1 != null)
+			int p5 = 0;
+			if (p2 != null)
 			{
-				foreach (CommonPropertyInfo properties2 in _1.PropertiesList)
+				foreach (CommonPropertyInfo properties2 in p2.PropertiesList)
 				{
-					if (properties2.Id == _1)
+					if (properties2.Id == p3)
 					{
-						num2 = properties2.Value;
+						p5 = properties2.Value;
 						break;
 					}
 				}
 			}
-			UpdateItem(num, num2);
+			UpdateItem(p4, p5);
 		}
 
-		public void UpdateItem(int _1, int _1)
+		public void UpdateItem(int p1, int p2)
 		{
-			m_valueText.gameObject.SetActiveSafely(_1: false);
-			m_addValueText.gameObject.SetActiveSafely(_1: false);
-			if (_1 == _1)
+			m_valueText.gameObject.SetActiveSafely(p2: false);
+			m_addValueText.gameObject.SetActiveSafely(p2: false);
+			if (p1 == p2)
 			{
-				m_valueText.gameObject.SetActiveSafely(_1: true);
-				m_valueText.text = _1.ToString();
+				m_valueText.gameObject.SetActiveSafely(p2: true);
+				m_valueText.text = p1.ToString();
 				return;
 			}
-			m_valueText.gameObject.SetActiveSafely(_1: true);
-			m_addValueText.gameObject.SetActiveSafely(_1: true);
+			m_valueText.gameObject.SetActiveSafely(p2: true);
+			m_addValueText.gameObject.SetActiveSafely(p2: true);
 			StringBuilder stringBuilder = new StringBuilder();
-			stringBuilder.Append((_1 - _1 > 0) ? "+ " : "- ");
-			stringBuilder.Append(Mathf.Abs(_1 - _1));
-			m_valueText.text = _1.ToString();
+			stringBuilder.Append((p1 - p2 > 0) ? "+ " : "- ");
+			stringBuilder.Append(Mathf.Abs(p1 - p2));
+			m_valueText.text = p2.ToString();
 			m_addValueText.text = stringBuilder.ToString();
 		}
 	}
@@ -145,8 +145,8 @@ public class SBSectMechanismOrganLevelUpResultUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillItemResPath), m_skillDummy.transform);
-		m_skillCtrl = GameObjectUtility.AddControllerToGameObject<CharacterSkillItemUIController>(gameObject);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillItemResPath), m_skillDummy.transform);
+		m_skillCtrl = GameObjectUtility.AddControllerToGameObject<CharacterSkillItemUIController>(p);
 		m_skillCtrl.EventOnSkillItemClick += OnSkillItemClick;
 		m_hpPropCtrl = GameObjectUtility.AddControllerToGameObject<PropertyItemUICtrl>(m_hpPropRoot);
 		m_countPropCtrl = GameObjectUtility.AddControllerToGameObject<PropertyItemUICtrl>(m_countPropRoot);
@@ -161,67 +161,67 @@ public class SBSectMechanismOrganLevelUpResultUIController : UIControllerBase
 	{
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, int _1)
+	public void UpdatePanel(int p1, int p2)
 	{
-		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganLevelInfo(_1);
-		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganLevelInfo(_1);
+		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganLevelInfo(p1);
+		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganLevelInfo(p2);
 		ConfigDataCharacterInfo characterInfo = configDataSelfBuildSectOrganLevelInfo.CharacterInfo;
 		ConfigDataCharacterInfo characterInfo2 = configDataSelfBuildSectOrganLevelInfo2.CharacterInfo;
 		m_preNameText.text = characterInfo2?.Name;
 		m_curNameText.text = characterInfo?.Name;
-		m_propRoot.SetActiveSafely(_1: false);
-		m_skillRoot.SetActiveSafely(_1: false);
-		m_featureRoot.SetActiveSafely(_1: false);
+		m_propRoot.SetActiveSafely(p2: false);
+		m_skillRoot.SetActiveSafely(p2: false);
+		m_featureRoot.SetActiveSafely(p2: false);
 		if (configDataSelfBuildSectOrganLevelInfo.CharacterId != 0 && configDataSelfBuildSectOrganLevelInfo2.CharacterId != 0)
 		{
-			m_propRoot.SetActiveSafely(_1: true);
-			ConfigDataCharPropertiesTemplate configDataCharPropertiesTemplate = ((characterInfo != null) ? ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(characterInfo.PropertiesTemplateGroupIds.get_Item(0)) : null);
-			ConfigDataCharPropertiesTemplate configDataCharPropertiesTemplate2 = ((characterInfo2 != null) ? ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(characterInfo2.PropertiesTemplateGroupIds.get_Item(0)) : null);
-			int num = GameStaticVar.gamePlayer._0024ide(configDataSelfBuildSectOrganLevelInfo.OrganId);
-			m_hpPropCtrl.UpdateItem(configDataCharPropertiesTemplate, configDataCharPropertiesTemplate2, PropertiesId.PropertiesId_HpBaseMax);
+			m_propRoot.SetActiveSafely(p2: true);
+			ConfigDataCharPropertiesTemplate p3 = ((characterInfo != null) ? ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(characterInfo.PropertiesTemplateGroupIds.get_Item(0)) : null);
+			ConfigDataCharPropertiesTemplate p4 = ((characterInfo2 != null) ? ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(characterInfo2.PropertiesTemplateGroupIds.get_Item(0)) : null);
+			int num = GameStaticVar.gamePlayer._0024Qee(configDataSelfBuildSectOrganLevelInfo.OrganId);
+			m_hpPropCtrl.UpdateItem(p3, p4, PropertiesId.PropertiesId_HpBaseMax);
 			m_countPropCtrl.UpdateItem(num, num);
-			m_dfPropCtrl.UpdateItem(configDataCharPropertiesTemplate, configDataCharPropertiesTemplate2, PropertiesId.PropertiesId_PhysicDefendBase);
-			m_atPropCtrl.UpdateItem(configDataCharPropertiesTemplate, configDataCharPropertiesTemplate2, PropertiesId.PropertiesId_AttackBase);
-			m_mdPropCtrl.UpdateItem(configDataCharPropertiesTemplate, configDataCharPropertiesTemplate2, PropertiesId.PropertiesId_MagicDefendBase);
-			m_maPropCtrl.UpdateItem(configDataCharPropertiesTemplate, configDataCharPropertiesTemplate2, PropertiesId.PropertiesId_SpiritBase);
+			m_dfPropCtrl.UpdateItem(p3, p4, PropertiesId.PropertiesId_PhysicDefendBase);
+			m_atPropCtrl.UpdateItem(p3, p4, PropertiesId.PropertiesId_AttackBase);
+			m_mdPropCtrl.UpdateItem(p3, p4, PropertiesId.PropertiesId_MagicDefendBase);
+			m_maPropCtrl.UpdateItem(p3, p4, PropertiesId.PropertiesId_SpiritBase);
 		}
 		List<int> source = new List<int>(configDataSelfBuildSectOrganLevelInfo.SkillIdList.Except(configDataSelfBuildSectOrganLevelInfo2.SkillIdList));
 		if (source.Any() && m_skillCtrl != null)
 		{
-			int num2 = source.First();
-			m_skillRoot.SetActiveSafely(_1: true);
-			m_skillCtrl.ShowSkillItemInfo(num2, SBSectMechanismUIUtil.GetSkillType(num2));
+			int p5 = source.First();
+			m_skillRoot.SetActiveSafely(p2: true);
+			m_skillCtrl.ShowSkillItemInfo(p5, SBSectMechanismUIUtil.GetSkillType(p5));
 		}
 		if (configDataSelfBuildSectOrganLevelInfo.Feature != configDataSelfBuildSectOrganLevelInfo2.Feature)
 		{
-			m_featureRoot.SetActiveSafely(_1: true);
+			m_featureRoot.SetActiveSafely(p2: true);
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(configDataSelfBuildSectOrganLevelInfo2.Feature);
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(configDataSelfBuildSectOrganLevelInfo.Feature);
-			m_preFeatureNameText.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey);
-			m_curFeatureNameText.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo2.NameStrKey);
+			m_preFeatureNameText.text = ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.NameStrKey);
+			m_curFeatureNameText.text = ConfigDataUtils._0024Shb(configDataPassiveSkillInfo2.NameStrKey);
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo3 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(configDataSelfBuildSectOrganLevelInfo.Feature);
-			m_featureDescText.SetContentText(ConfigDataUtils._0024MGb(configDataPassiveSkillInfo3.DescStrKey));
+			m_featureDescText.SetContentText(ConfigDataUtils._0024Shb(configDataPassiveSkillInfo3.DescStrKey));
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
 		if (EventOnContentLinkTextClick != null)
 		{
-			EventOnContentLinkTextClick(_1, _1);
+			EventOnContentLinkTextClick(p1, p2);
 		}
 	}
 
-	private void OnSkillItemClick(CharacterSkillItemUIController _1, IStaticActor _1)
+	private void OnSkillItemClick(CharacterSkillItemUIController p1, IStaticActor p2)
 	{
-		if (_1.SkillId > 0 && EventOnShowSkillDesc != null)
+		if (p1.SkillId > 0 && EventOnShowSkillDesc != null)
 		{
-			EventOnShowSkillDesc(_1.SkillId, _1.SkillType);
+			EventOnShowSkillDesc(p1.SkillId, p1.SkillType);
 		}
 	}
 }

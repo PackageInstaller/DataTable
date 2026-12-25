@@ -61,12 +61,12 @@ public sealed class ProDanmakuEntry : IMessage<ProDanmakuEntry>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public ProDanmakuEntry(ProDanmakuEntry _1)
+	public ProDanmakuEntry(ProDanmakuEntry p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		Content_ = _1.Content_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		Content_ = p1.Content_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProDanmakuEntry : IMessage<ProDanmakuEntry>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProDanmakuEntry);
+		return Equals(p1 as ProDanmakuEntry);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProDanmakuEntry _1)
+	public bool Equals(ProDanmakuEntry p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (Content != _1.Content)
+		if (Content != p1.Content)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProDanmakuEntry : IMessage<ProDanmakuEntry>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (Content.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(Content);
+			p1.WriteRawTag(18);
+			p1.WriteString(Content);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProDanmakuEntry : IMessage<ProDanmakuEntry>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProDanmakuEntry _1)
+	public void MergeFrom(ProDanmakuEntry p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.Content.Length != 0)
+			if (p1.Content.Length != 0)
 			{
-				Content = _1.Content;
+				Content = p1.Content;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 18u:
-				Content = _1.ReadString();
+				Content = p1.ReadString();
 				break;
 			}
 		}

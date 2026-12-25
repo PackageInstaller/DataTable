@@ -2,9 +2,9 @@ namespace BlackJack.ProjectU.Common;
 
 public static class BattleCampHelper
 {
-	public static BattleCamp _0024Aeb(BattleTeamType _1)
+	public static BattleCamp _0024gEb(BattleTeamType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case BattleTeamType.TeamA:
 		case BattleTeamType.TeamANpc:
@@ -17,9 +17,9 @@ public static class BattleCampHelper
 		}
 	}
 
-	public static BattleTeamType _0024beb(BattleCamp _1)
+	public static BattleTeamType _0024GEb(BattleCamp p1)
 	{
-		if (_1 != BattleCamp.Attack)
+		if (p1 != BattleCamp.Attack)
 		{
 			return BattleTeamType.TeamA;
 		}

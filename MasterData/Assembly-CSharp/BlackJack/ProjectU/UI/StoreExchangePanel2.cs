@@ -78,13 +78,13 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 		CreateeGeer(new Animator[1] { m_tweenAnimator }, m_scrollrc);
 	}
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
 		if (m_btnRefresh != null)
 		{
 			m_btnRefresh.onClick.AddListener(OnStoreRefreshReq);
 		}
-		Create(null, null, m_scrollrc.gameObject, m_goitemRoot, m_goitem, _1, 32, OnItemCreated);
+		Create(null, null, m_scrollrc.gameObject, m_goitemRoot, m_goitem, p1, 32, OnItemCreated);
 		m_loopscrollrc = m_ItemList.ReplaceByLoopScroll(m_scrollrc);
 		if (!(m_loopscrollrc != null))
 		{
@@ -102,36 +102,36 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 			{
 				component.constraint = GridLayoutGroup.Constraint.FixedRowCount;
 			}
-			component.constraintCount = _1;
+			component.constraintCount = p1;
 		}
 		CreateeGeer(new Animator[1] { m_tweenAnimator }, m_loopscrollrc);
 	}
 
 	public override void OnRefresh()
 	{
-		UpdateView(_1: false);
+		UpdateView(p1: false);
 	}
 
-	public void UpdateContent(StoreId _1)
+	public void UpdateContent(StoreId p1)
 	{
-		bool flag = StoreUITask.IsStoreUnlock(_1);
-		if (flag && UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_Shop, (int)_1))
+		bool flag = StoreUITask.IsStoreUnlock(p1);
+		if (flag && UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_Shop, (int)p1))
 		{
 			flag = false;
 		}
 		if (!flag)
 		{
-			_1 = StoreId.StoreId_Crystal;
+			p1 = StoreId.StoreId_Crystal;
 		}
-		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo((int)_1);
+		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo((int)p1);
 		if (configDataStoreInfo == null)
 		{
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		if (configDataStoreInfo.Type == StoreType.StoreType_Random)
 		{
-			StoreSendGetRandomStoreNetTask storeSendGetRandomStoreNetTask = new StoreSendGetRandomStoreNetTask(_1);
+			StoreSendGetRandomStoreNetTask storeSendGetRandomStoreNetTask = new StoreSendGetRandomStoreNetTask(p1);
 			storeSendGetRandomStoreNetTask.EventOnStop += (Task task) =>
 			{
 				if (!(task is StoreSendGetRandomStoreNetTask storeSendGetRandomStoreNetTask2))
@@ -144,7 +144,7 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 				}
 				else if (storeSendGetRandomStoreNetTask2.Result == 0)
 				{
-					OnSelectStore(_1);
+					OnSelectStore(p1);
 					MakeFocusTabInView();
 				}
 			};
@@ -152,12 +152,12 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 		}
 		else
 		{
-			OnSelectStore(_1);
+			OnSelectStore(p1);
 			MakeFocusTabInView();
 		}
 	}
 
-	public bool HasValidGoods(int _1, ref string _1)
+	public bool HasValidGoods(int p1, ref string p2)
 	{
 		return false;
 	}
@@ -172,12 +172,12 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 		return m_itemdt.Count;
 	}
 
-	public override void SelectGoods(int _1)
+	public override void SelectGoods(int p1)
 	{
 		for (int i = 0; i < m_itemdt.Count; i++)
 		{
 			StoreExchangeItemData2 arg = m_itemdt.get_Item(i);
-			if (arg.itemfix._0024mHb() == _1 && !arg.sellout && arg.lockedType == StoreItemUnlockType.StoreItemUnlockType_None)
+			if (arg.itemfix._0024sib() == p1 && !arg.sellout && arg.lockedType == StoreItemUnlockType.StoreItemUnlockType_None)
 			{
 				BuyOperation((int)m_showStoreId, arg);
 				break;
@@ -185,59 +185,59 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 		}
 	}
 
-	public static bool IsShouldShow(FixedStoreItem _1)
+	public static bool IsShouldShow(FixedStoreItem p1)
 	{
-		if (!_1._0024Gib() || !IsItemCanShow(_1.LockType, _1._0024dib()))
+		if (!p1._0024MIb() || !IsItemCanShow(p1.LockType, p1._0024jIb()))
 		{
 			return false;
 		}
 		DateTime currServerTime = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GetCurrServerTime();
-		if (currServerTime < _1.ShowStartTime)
+		if (currServerTime < p1.ShowStartTime)
 		{
 			return false;
 		}
-		if (currServerTime >= _1.ShowEndTime)
+		if (currServerTime >= p1.ShowEndTime)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public void UpdateView(bool _1 = true)
+	public void UpdateView(bool p1 = true)
 	{
 		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo((int)m_showStoreId);
 		if (configDataStoreInfo == null)
 		{
 			return;
 		}
-		PlayerContext.GamePlayer._0024NTd();
+		PlayerContext.GamePlayer._0024PUd();
 		List<StoreExchangeItemData2> list = new List<StoreExchangeItemData2>(0);
 		if (configDataStoreInfo.Type != StoreType.StoreType_Random)
 		{
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD((int)m_showStoreId);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024fvD((int)m_showStoreId);
 			if (fixedStore != null)
 			{
 				int idx = 0;
-				list = (from fixedStoreItem in fixedStore._0024kib()
+				list = (from fixedStoreItem in fixedStore._0024qIb()
 					where IsShouldShow(fixedStoreItem)
 					select new StoreExchangeItemData2
 					{
 						materialItemInfos = GetExchangeItemNeedItem(fixedStoreItem),
-						useItem = (fixedStoreItem._0024sHb() != null && fixedStoreItem._0024sHb().Count > 0),
-						goodsItemInfo = fixedStoreItem._0024MHb(),
-						currentExchangeTimes = fixedStoreItem._0024THb(),
-						maxLimitExchangeTimes = fixedStoreItem._0024uHb(),
+						useItem = (fixedStoreItem._0024yib() != null && fixedStoreItem._0024yib().Count > 0),
+						goodsItemInfo = fixedStoreItem._0024Sib(),
+						currentExchangeTimes = fixedStoreItem._0024Zib(),
+						maxLimitExchangeTimes = fixedStoreItem._0024aIb(),
 						refreshType = fixedStoreItem.RefreshType,
 						lockedType = fixedStoreItem.LockType,
-						lockParam1 = fixedStoreItem._0024dib(),
-						lockLevel = fixedStoreItem._0024Dib(),
+						lockParam1 = fixedStoreItem._0024jIb(),
+						lockLevel = fixedStoreItem._0024JIb(),
 						satisfy = getSatify(fixedStoreItem),
 						itemfix = fixedStoreItem,
 						index = idx++
 					}).ToList();
 			}
-			m_btnRefresh.SetActiveSafely(_1: false);
-			m_goRefreshcost.SetActiveSafely(_1: false);
+			m_btnRefresh.SetActiveSafely(p2: false);
+			m_goRefreshcost.SetActiveSafely(p2: false);
 			m_btnExchange.SetActiveSafely(m_showStoreId == StoreId.StoreId_Memory);
 		}
 		list.Sort((StoreExchangeItemData2 storeExchangeItemData, StoreExchangeItemData2 storeExchangeItemData2) =>
@@ -262,7 +262,7 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 			}
 			if (storeExchangeItemData.lockedType == StoreItemUnlockType.StoreItemUnlockType_None)
 			{
-				return storeExchangeItemData.itemfix._0024mHb() - storeExchangeItemData2.itemfix._0024mHb();
+				return storeExchangeItemData.itemfix._0024sib() - storeExchangeItemData2.itemfix._0024sib();
 			}
 			int num5 = storeExchangeItemData.lockParam1 - storeExchangeItemData2.lockParam1;
 			if (num5 != 0)
@@ -270,19 +270,19 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 				return num5;
 			}
 			num5 = storeExchangeItemData.lockLevel - storeExchangeItemData2.lockLevel;
-			return (num5 != 0) ? num5 : (storeExchangeItemData.itemfix._0024mHb() - storeExchangeItemData2.itemfix._0024mHb());
+			return (num5 != 0) ? num5 : (storeExchangeItemData.itemfix._0024sib() - storeExchangeItemData2.itemfix._0024sib());
 		});
 		int count = list.Count;
 		m_itemdt = list;
 		m_loopscrollrc.totalCount = count;
-		if (_1)
+		if (p1)
 		{
 			m_loopscrollrc.RefillCells();
 		}
 		else
 		{
 			Vector2 normalizedPosition = m_loopscrollrc.normalizedPosition;
-			m_loopscrollrc.RefillCells(m_loopscrollrc.StartItemIndex, _1: false);
+			m_loopscrollrc.RefillCells(m_loopscrollrc.StartItemIndex, p2: false);
 			m_loopscrollrc.normalizedPosition = normalizedPosition;
 		}
 		m_useItemList.Clear();
@@ -307,40 +307,40 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 		m_bStartAutoRefresh = false;
 	}
 
-	private List<ItemInfo> GetExchangeItemNeedItem(FixedStoreItem _1)
+	private List<ItemInfo> GetExchangeItemNeedItem(FixedStoreItem p1)
 	{
-		List<ItemInfo> list = _1._0024sHb();
+		List<ItemInfo> list = p1._0024yib();
 		if (list != null && list.Count > 0)
 		{
 			return list;
 		}
-		if (_1._0024nHb() != CurrencyType.CurrencyType_Unknow)
+		if (p1._0024tib() != CurrencyType.CurrencyType_Unknow)
 		{
 			return new List<ItemInfo>
 			{
 				new ItemInfo
 				{
-					ItemId = (int)_1._0024nHb(),
+					ItemId = (int)p1._0024tib(),
 					ItemType = ItemType.ItemType_Currency,
-					Count = _1._0024NHb(GameStaticVar.gamePlayer._0024NTd())
+					Count = p1._0024Tib(GameStaticVar.gamePlayer._0024PUd())
 				}
 			};
 		}
 		return new List<ItemInfo>();
 	}
 
-	private bool getSatify(FixedStoreItem _1)
+	private bool getSatify(FixedStoreItem p1)
 	{
-		foreach (ItemInfo item in _1._0024sHb())
+		foreach (ItemInfo item in p1._0024yib())
 		{
 			if (item.ItemType == ItemType.ItemType_Currency)
 			{
-				if (PlayerContext.GamePlayer._0024ajD((CurrencyType)item.ItemId) < item.Count)
+				if (PlayerContext.GamePlayer._0024ckD((CurrencyType)item.ItemId) < item.Count)
 				{
 					return false;
 				}
 			}
-			else if (PlayerContext.GamePlayer._0024Qtd(item.ItemId, item.ItemType) < item.Count)
+			else if (PlayerContext.GamePlayer._0024Sud(item.ItemId, item.ItemType) < item.Count)
 			{
 				return false;
 			}
@@ -348,41 +348,41 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 		return true;
 	}
 
-	private void OnItemCreated(GameObject _1, bool _1)
+	private void OnItemCreated(GameObject p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			StoreExchangeWareItem2 ctrl = GameObjectUtility.AddControllerToGameObject<StoreExchangeWareItem2>(_1);
+			StoreExchangeWareItem2 ctrl = GameObjectUtility.AddControllerToGameObject<StoreExchangeWareItem2>(p1);
 			ctrl.BuyOperation = OnBuy;
-			_1.GetComponent<PoolObject>().EventOnScrollCellIndex += (int num) =>
+			p1.GetComponent<PoolObject>().EventOnScrollCellIndex += (int p3) =>
 			{
-				FillItem(ctrl, num);
+				FillItem(ctrl, p3);
 			};
 		}
 	}
 
-	public void FillItem(StoreExchangeWareItem2 _1, int _1)
+	public void FillItem(StoreExchangeWareItem2 p1, int p2)
 	{
-		if (_1 >= 0 && _1 < m_itemdt.Count)
+		if (p2 >= 0 && p2 < m_itemdt.Count)
 		{
-			_1.FillItem(m_itemdt.get_Item(_1));
+			p1.FillItem(m_itemdt.get_Item(p2));
 		}
 	}
 
-	public void OnBuy(StoreExchangeWareItem2 _1)
+	public void OnBuy(StoreExchangeWareItem2 p1)
 	{
-		BuyOperation((int)m_showStoreId, _1.m_data);
+		BuyOperation((int)m_showStoreId, p1.m_data);
 	}
 
-	private static bool IsItemCanShow(StoreItemUnlockType _1, int _1)
+	private static bool IsItemCanShow(StoreItemUnlockType p1, int p2)
 	{
-		if (_1 == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel && !GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024jxD((DistrictType)_1))
+		if (p1 == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel && !GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024lyD((DistrictType)p2))
 		{
 			return false;
 		}
-		if (_1 != StoreItemUnlockType.StoreItemUnlockType_None && _1 != StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel && _1 != StoreItemUnlockType.StoreItemUnlockType_WayPointEvent)
+		if (p1 != StoreItemUnlockType.StoreItemUnlockType_None && p1 != StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel && p1 != StoreItemUnlockType.StoreItemUnlockType_WayPointEvent)
 		{
-			return _1 == StoreItemUnlockType.StoreItemUnlockType_BuildingLevel;
+			return p1 == StoreItemUnlockType.StoreItemUnlockType_BuildingLevel;
 		}
 		return true;
 	}
@@ -394,17 +394,17 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 		{
 			return;
 		}
-		PlayerContext.GamePlayer._0024NTd();
+		PlayerContext.GamePlayer._0024PUd();
 		if (configDataStoreInfo.Type != StoreType.StoreType_Random)
 		{
 			return;
 		}
-		PlayerContext.GamePlayer._0024kzd((int)m_showStoreId, out var , out var _2);
-		if ( == null)
+		PlayerContext.GamePlayer._0024maD((int)m_showStoreId, out var p, out var p2);
+		if (p == null)
 		{
 			return;
 		}
-		if (PlayerContext.GamePlayer._0024uXD(, out _2))
+		if (PlayerContext.GamePlayer._0024wYD(p, out p2))
 		{
 			StoreSendRefreshNetTask storeSendRefreshNetTask = new StoreSendRefreshNetTask(m_showStoreId);
 			storeSendRefreshNetTask.EventOnStop += (Task task) =>
@@ -426,7 +426,7 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 		}
 		else
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 		}
 	}
 
@@ -436,10 +436,10 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 		if (m_btnRefresh != null && m_btnRefresh.gameObject.activeSelf)
 		{
 			DateTime currServerTime = PlayerContext.GetCurrServerTime();
-			TimeSpan timeSpan = m_nextRefreshTime - currServerTime;
-			if (timeSpan.Ticks > 0)
+			TimeSpan p = m_nextRefreshTime - currServerTime;
+			if (p.Ticks > 0)
 			{
-				m_txtRefreshtime.text = UIUtility.TimeSpanToStringDay2(timeSpan);
+				m_txtRefreshtime.text = UIUtility.TimeSpanToStringDay2(p);
 				return;
 			}
 			m_txtRefreshtime.text = "";
@@ -463,19 +463,19 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 	private IEnumerator AutoRefreshCoroutine()
 	{
 		yield return new WaitForSeconds(1f);
-		UpdateView(_1: false);
+		UpdateView(p1: false);
 		m_bStartAutoRefresh = false;
 	}
 
-	public void CreateTabBtn(ScrollRect _1, Transform _1)
+	public void CreateTabBtn(ScrollRect p1, Transform p2)
 	{
-		m_tabScrollRc = _1;
-		for (int i = 0; i < _1.childCount; i++)
+		m_tabScrollRc = p1;
+		for (int i = 0; i < p2.childCount; i++)
 		{
 			if (i < storeTab.Length)
 			{
 				StoreId storeTp = storeType[i];
-				storeTab[i] = _1.GetChild(i).GetComponent<ButtonEx>();
+				storeTab[i] = p2.GetChild(i).GetComponent<ButtonEx>();
 				storeTab[i].onClick.AddListener(() =>
 				{
 					OnTabSelectStore(storeTp);
@@ -486,7 +486,7 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 		}
 	}
 
-	public void CurFocusCurTabPos(ref float _1, ref float _1)
+	public void CurFocusCurTabPos(ref float p1, ref float p2)
 	{
 		if (m_tabScrollRc == null)
 		{
@@ -502,8 +502,8 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 			float x2 = obj2.offsetMax.x;
 			if (storeType[i] == m_showStoreId)
 			{
-				_1 = x / num;
-				_1 = (x2 - width) / num;
+				p1 = x / num;
+				p2 = (x2 - width) / num;
 				break;
 			}
 		}
@@ -513,38 +513,38 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 	{
 		if (!(m_tabScrollRc == null))
 		{
-			float _2;
-			float  = (_2 = m_tabScrollRc.horizontalNormalizedPosition);
-			CurFocusCurTabPos(ref , ref _2);
-			if ( < m_tabScrollRc.horizontalNormalizedPosition)
+			float p2;
+			float p = (p2 = m_tabScrollRc.horizontalNormalizedPosition);
+			CurFocusCurTabPos(ref p, ref p2);
+			if (p < m_tabScrollRc.horizontalNormalizedPosition)
 			{
-				m_tabScrollRc.horizontalNormalizedPosition = ;
+				m_tabScrollRc.horizontalNormalizedPosition = p;
 			}
-			else if (_2 > m_tabScrollRc.horizontalNormalizedPosition)
+			else if (p2 > m_tabScrollRc.horizontalNormalizedPosition)
 			{
-				m_tabScrollRc.horizontalNormalizedPosition = _2;
+				m_tabScrollRc.horizontalNormalizedPosition = p2;
 			}
 		}
 	}
 
-	public void OnTabSelectStore(StoreId _1)
+	public void OnTabSelectStore(StoreId p1)
 	{
-		if (isActiveAndEnabled && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_Shop, (int)_1))
+		if (isActiveAndEnabled && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_Shop, (int)p1))
 		{
-			if (ContainStoreType.Contains(_1))
+			if (ContainStoreType.Contains(p1))
 			{
-				OnSelectStore(_1);
+				OnSelectStore(p1);
 			}
 			else if (EventOnChangeShowStore != null)
 			{
-				EventOnChangeShowStore(_1);
+				EventOnChangeShowStore(p1);
 			}
 		}
 	}
 
-	public void OnSelectStore(StoreId _1)
+	public void OnSelectStore(StoreId p1)
 	{
-		m_showStoreId = _1;
+		m_showStoreId = p1;
 		StoreUITask.UpdateRedPoint();
 		UpdateView();
 		RefreshTab();
@@ -560,13 +560,13 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 		{
 			if (StoreUITask.IsStoreUnlock(storeType[i]))
 			{
-				storeTab[i].SetActiveSafely(_1: true);
+				storeTab[i].SetActiveSafely(p2: true);
 				bool flag = storeType[i] == m_showStoreId;
 				storeTab[i].GetComponent<CommonUIStateController>().SetToUIStateExtra(flag ? "Select" : "Unselect");
 			}
 			else
 			{
-				storeTab[i].SetActiveSafely(_1: false);
+				storeTab[i].SetActiveSafely(p2: false);
 			}
 		}
 	}

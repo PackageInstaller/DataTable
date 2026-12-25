@@ -84,24 +84,24 @@ public class GuildBattleDefendSettingFoldItemUIController : UIControllerBase
 		m_ScoreButton.onClick.AddListener(OnScoreIconClick);
 	}
 
-	public void UpdateItem(int _1, GuildBattleDefFormationSimpleInfo _1, bool _1, bool _1, bool _1)
+	public void UpdateItem(int p1, GuildBattleDefFormationSimpleInfo p2, bool p3, bool p4, bool p5)
 	{
-		ConfigDataGuildBattleDefFormationIndexInfo configDataGuildBattleDefFormationIndexInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleDefFormationIndexInfo(_1);
+		ConfigDataGuildBattleDefFormationIndexInfo configDataGuildBattleDefFormationIndexInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleDefFormationIndexInfo(p1);
 		GuildBattleAttackIndexInfo guildBattleAttackIndexInfo = GuildBattleUtil.GetGuildBattleAttackIndexInfo(0uL);
 		if (guildBattleAttackIndexInfo != null)
 		{
-			m_formationInfo = _1;
-			m_canEditFormation = _1;
-			m_isSelect = _1;
-			m_isManagerMode = _1;
-			m_isBroken = _1 != null && guildBattleAttackIndexInfo.AttackIdx > _1;
-			m_isHighScore = configDataGuildBattleDefFormationIndexInfo != null && configDataGuildBattleDefFormationIndexInfo.Distance >= ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildBattleDefendHighScore);
+			m_formationInfo = p2;
+			m_canEditFormation = p3;
+			m_isSelect = p4;
+			m_isManagerMode = p5;
+			m_isBroken = p2 != null && guildBattleAttackIndexInfo.AttackIdx > p1;
+			m_isHighScore = configDataGuildBattleDefFormationIndexInfo != null && configDataGuildBattleDefFormationIndexInfo.Distance >= ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_GuildBattleDefendHighScore);
 			UpdateItemState();
 			m_ScoreText.text = ((configDataGuildBattleDefFormationIndexInfo != null) ? configDataGuildBattleDefFormationIndexInfo.Distance.ToString() : "0");
-			if (_1 != null)
+			if (p2 != null)
 			{
-				m_PlayerNameText.text = _1.DeployerSummary.Name;
-				m_CombatCapabilityText.text = _1.BattlePower.ToString();
+				m_PlayerNameText.text = p2.DeployerSummary.Name;
+				m_CombatCapabilityText.text = p2.BattlePower.ToString();
 			}
 		}
 	}

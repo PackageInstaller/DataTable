@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CharacterFastUpgradeUITask(string _1) : UITask(typeof(CharacterFastUpgradeUITask).Name)
+public sealed class CharacterFastUpgradeUITask(string p1) : UITask(typeof(CharacterFastUpgradeUITask).Name)
 {
 	private CharacterFastUpgradeUIController m_mainCtrl;
 
@@ -42,15 +42,15 @@ public sealed class CharacterFastUpgradeUITask(string _1) : UITask(typeof(Charac
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CharacterFastUpgradeUITask StartUITask(UIIntent _1, int _1)
+	public static CharacterFastUpgradeUITask StartUITask(UIIntent p1, int p2)
 	{
-		if (!CharacterFastUpgradeUtil.CanOpenFastUpgrade(_1, _1: true))
+		if (!CharacterFastUpgradeUtil.CanOpenFastUpgrade(p2, p2: true))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "CharacterFastUpgradeUITask");
-		uIIntentReturnable.SetParam("CharId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is CharacterFastUpgradeUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "CharacterFastUpgradeUITask");
+		uIIntentReturnable.SetParam("CharId", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is CharacterFastUpgradeUITask result))
 		{
 			Debug.LogError("start CharacterFastUpgradeUITask error! ");
 			return null;
@@ -58,10 +58,10 @@ public sealed class CharacterFastUpgradeUITask(string _1) : UITask(typeof(Charac
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1);
-		return base.OnStart(_1, _1);
+		InitIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -74,9 +74,9 @@ public sealed class CharacterFastUpgradeUITask(string _1) : UITask(typeof(Charac
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -117,16 +117,16 @@ public sealed class CharacterFastUpgradeUITask(string _1) : UITask(typeof(Charac
 			m_mainCtrl.SetButtonClickListener("m_closeButton", OnBackCb);
 			m_mainCtrl.SetButtonClickListener("m_confirmButton", OnConfirmCb);
 			m_mainCtrl.OnItemPath += Character_OnPathCb;
-			m_mainCtrl.OnLevelGroupChange += (int initLevelGroup) =>
+			m_mainCtrl.OnLevelGroupChange += (int p1) =>
 			{
-				m_initLevelGroup = initLevelGroup;
+				m_initLevelGroup = p1;
 			};
 			if ((bool)m_mainCtrl.m_oneKeyCompletionView)
 			{
 				m_mainCtrl.m_oneKeyCompletionView.SetBelongTask(this);
 			}
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void OnItemChangeCb()
@@ -143,7 +143,7 @@ public sealed class CharacterFastUpgradeUITask(string _1) : UITask(typeof(Charac
 		{
 			m_mainCtrl.OnItemPath -= Character_OnPathCb;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
 		base.ClearAllContextAndRes();
 	}
 
@@ -168,14 +168,14 @@ public sealed class CharacterFastUpgradeUITask(string _1) : UITask(typeof(Charac
 		}
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		m_initLevelGroup = -1;
 		ReturnPrevUITask();
 		Stop();
 	}
 
-	private void OnConfirmCb(UIControllerBase _1)
+	private void OnConfirmCb(UIControllerBase p1)
 	{
 		FastUpgradeOneClick();
 	}
@@ -187,25 +187,25 @@ public sealed class CharacterFastUpgradeUITask(string _1) : UITask(typeof(Charac
 			Debug.LogError("fast upgrade info is null!");
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024ShD(m_mainCtrl.m_lackItems))
+		if (!GameStaticVar.gamePlayer._0024UiD(m_mainCtrl.m_lackItems))
 		{
 			CharacterUIUtility.ShowLackItem(m_mainCtrl.m_lackItems, m_currIntent);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024dnD(m_charId, m_mainCtrl.TargetLevelGroup, out var , out var _2))
+		if (!GameStaticVar.gamePlayer._0024foD(m_charId, m_mainCtrl.TargetLevelGroup, out var p, out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
-		Singleton<FunctionAchTipManager>.Instance.ChangeExcludeTipFunList(Name, _1: true);
-		if (.TargetLevel != m_mainCtrl.m_fastUpgradeInfo.TargetLevel)
+		Singleton<FunctionAchTipManager>.Instance.ChangeExcludeTipFunList(Name, p2: true);
+		if (p.TargetLevel != m_mainCtrl.m_fastUpgradeInfo.TargetLevel)
 		{
-			Debug.LogError($"fast upgrade target level error! expect: {m_mainCtrl.m_fastUpgradeInfo.TargetLevel}, real: {.TargetLevel}");
+			Debug.LogError($"fast upgrade target level error! expect: {m_mainCtrl.m_fastUpgradeInfo.TargetLevel}, real: {p.TargetLevel}");
 		}
-		CharacterFastUpgradeNetTask characterFastUpgradeNetTask = new CharacterFastUpgradeNetTask(m_charId, .LevelGroup);
+		CharacterFastUpgradeNetTask characterFastUpgradeNetTask = new CharacterFastUpgradeNetTask(m_charId, p.LevelGroup);
 		characterFastUpgradeNetTask.EventOnStop += (Task task) =>
 		{
-			Singleton<FunctionAchTipManager>.Instance.ChangeExcludeTipFunList(Name, _1: false);
+			Singleton<FunctionAchTipManager>.Instance.ChangeExcludeTipFunList(Name, p2: false);
 			CharacterFastUpgradeNetTask characterFastUpgradeNetTask2 = task as CharacterFastUpgradeNetTask;
 			if (characterFastUpgradeNetTask2.Result != 0)
 			{
@@ -214,7 +214,7 @@ public sealed class CharacterFastUpgradeUITask(string _1) : UITask(typeof(Charac
 			else
 			{
 				m_initLevelGroup = -1;
-				PlayUIProcess(m_mainCtrl.CreateResultState(), _1: true, delegate
+				PlayUIProcess(m_mainCtrl.CreateResultState(), p2: true, (UIProcess uIProcess, bool flag) =>
 				{
 					if (CharacterFastUpgradeUtil.IsFastUpgradeMax(m_charId))
 					{
@@ -223,7 +223,7 @@ public sealed class CharacterFastUpgradeUITask(string _1) : UITask(typeof(Charac
 					}
 					else
 					{
-						m_mainCtrl.m_resultCtrl.SetActiveSafely(_1: false);
+						m_mainCtrl.m_resultCtrl.SetActiveSafely(p2: false);
 					}
 				});
 			}
@@ -232,23 +232,23 @@ public sealed class CharacterFastUpgradeUITask(string _1) : UITask(typeof(Charac
 		characterFastUpgradeNetTask.Start();
 	}
 
-	private void OnEventOneKeyCompletionDone(OneKeyCompletionView _1, int _1)
+	private void OnEventOneKeyCompletionDone(OneKeyCompletionView p1, int p2)
 	{
 	}
 
-	private void InitIntent(UIIntent _1)
+	private void InitIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_charId = uIIntentCustom.GetStructParam<int>("CharId");
 			Debug.Log($"[CharacterFastUpgradeUITask] InitIntent: {m_charId}");
 		}
 	}
 
-	private void Character_OnPathCb(ItemType _1, int _1, int _1)
+	private void Character_OnPathCb(ItemType p1, int p2, int p3)
 	{
 		SaveIntent();
-		ItemGetApproachUITask.StartUITask(_1, _1, m_currIntent, _1);
+		ItemGetApproachUITask.StartUITask(p1, p2, m_currIntent, p3);
 	}
 
 	private void SaveIntent()

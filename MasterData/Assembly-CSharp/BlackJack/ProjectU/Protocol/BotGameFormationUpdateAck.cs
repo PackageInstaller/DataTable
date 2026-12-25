@@ -29,6 +29,12 @@ public sealed class BotGameFormationUpdateAck : IMessage<BotGameFormationUpdateA
 
 	private readonly RepeatedField<ProCharSimplestInfo> CharInfs_ = new RepeatedField<ProCharSimplestInfo>();
 
+	public const int HiddenCharIdsFieldNumber = 4;
+
+	private static readonly FieldCodec<int> _repeated_HiddenCharIds_codec = FieldCodec.ForInt32(34u);
+
+	private readonly RepeatedField<int> HiddenCharIds_ = new RepeatedField<int>();
+
 	[DebuggerNonUserCode]
 	public static MessageParser<BotGameFormationUpdateAck> Parser => _parser;
 
@@ -58,18 +64,22 @@ public sealed class BotGameFormationUpdateAck : IMessage<BotGameFormationUpdateA
 	public RepeatedField<ProCharSimplestInfo> CharInfs => CharInfs_;
 
 	[DebuggerNonUserCode]
+	public RepeatedField<int> HiddenCharIds => HiddenCharIds_;
+
+	[DebuggerNonUserCode]
 	public BotGameFormationUpdateAck()
 	{
 	}
 
 	[DebuggerNonUserCode]
-	public BotGameFormationUpdateAck(BotGameFormationUpdateAck _1)
+	public BotGameFormationUpdateAck(BotGameFormationUpdateAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		FormationIds_ = _1.FormationIds_.Clone();
-		CharInfs_ = _1.CharInfs_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		FormationIds_ = p1.FormationIds_.Clone();
+		CharInfs_ = p1.CharInfs_.Clone();
+		HiddenCharIds_ = p1.HiddenCharIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +89,39 @@ public sealed class BotGameFormationUpdateAck : IMessage<BotGameFormationUpdateA
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BotGameFormationUpdateAck);
+		return Equals(p1 as BotGameFormationUpdateAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BotGameFormationUpdateAck _1)
+	public bool Equals(BotGameFormationUpdateAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!FormationIds_.Equals(_1.FormationIds_))
+		if (!FormationIds_.Equals(p1.FormationIds_))
 		{
 			return false;
 		}
-		if (!CharInfs_.Equals(_1.CharInfs_))
+		if (!CharInfs_.Equals(p1.CharInfs_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		if (!HiddenCharIds_.Equals(p1.HiddenCharIds_))
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -120,6 +134,7 @@ public sealed class BotGameFormationUpdateAck : IMessage<BotGameFormationUpdateA
 		}
 		num ^= FormationIds_.GetHashCode();
 		num ^= CharInfs_.GetHashCode();
+		num ^= HiddenCharIds_.GetHashCode();
 		if (_unknownFields != null)
 		{
 			num ^= _unknownFields.GetHashCode();
@@ -134,18 +149,19 @@ public sealed class BotGameFormationUpdateAck : IMessage<BotGameFormationUpdateA
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
-		FormationIds_.WriteTo(_1, _repeated_FormationIds_codec);
-		CharInfs_.WriteTo(_1, _repeated_CharInfs_codec);
+		FormationIds_.WriteTo(p1, _repeated_FormationIds_codec);
+		CharInfs_.WriteTo(p1, _repeated_CharInfs_codec);
+		HiddenCharIds_.WriteTo(p1, _repeated_HiddenCharIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -159,6 +175,7 @@ public sealed class BotGameFormationUpdateAck : IMessage<BotGameFormationUpdateA
 		}
 		num += FormationIds_.CalculateSize(_repeated_FormationIds_codec);
 		num += CharInfs_.CalculateSize(_repeated_CharInfs_codec);
+		num += HiddenCharIds_.CalculateSize(_repeated_HiddenCharIds_codec);
 		if (_unknownFields != null)
 		{
 			num += _unknownFields.CalculateSize();
@@ -167,40 +184,45 @@ public sealed class BotGameFormationUpdateAck : IMessage<BotGameFormationUpdateA
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BotGameFormationUpdateAck _1)
+	public void MergeFrom(BotGameFormationUpdateAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			FormationIds_.Add(_1.FormationIds_);
-			CharInfs_.Add(_1.CharInfs_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			FormationIds_.Add(p1.FormationIds_);
+			CharInfs_.Add(p1.CharInfs_);
+			HiddenCharIds_.Add(p1.HiddenCharIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				FormationIds_.AddEntriesFrom(_1, _repeated_FormationIds_codec);
+				FormationIds_.AddEntriesFrom(p1, _repeated_FormationIds_codec);
 				break;
 			case 26u:
-				CharInfs_.AddEntriesFrom(_1, _repeated_CharInfs_codec);
+				CharInfs_.AddEntriesFrom(p1, _repeated_CharInfs_codec);
+				break;
+			case 32u:
+			case 34u:
+				HiddenCharIds_.AddEntriesFrom(p1, _repeated_HiddenCharIds_codec);
 				break;
 			}
 		}

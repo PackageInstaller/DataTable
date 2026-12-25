@@ -113,31 +113,31 @@ public class FlopGameTalentTreeDetailUICtrl : UIControllerBase
 	[AutoBind("./DownButton/StarButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_btnStudy;
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[FlopGameTalentTreeDetailUICtrl] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[FlopGameTalentTreeDetailUICtrl] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[FlopGameTalentTreeDetailUICtrl] {_1}");
+			Debug.Log($"[FlopGameTalentTreeDetailUICtrl] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[FlopGameTalentTreeDetailUICtrl] {_1}");
+		Debug.LogWarning($"[FlopGameTalentTreeDetailUICtrl] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[FlopGameTalentTreeDetailUICtrl] {_1}");
+		Debug.LogError($"[FlopGameTalentTreeDetailUICtrl] {p1}");
 	}
 
-	public static void LogException(Exception _1, string _1 = "")
+	public static void LogException(Exception p1, string p2 = "")
 	{
-		Debug.LogError($"[FlopGameTalentTreeDetailUICtrl] {_1}{_1.Message}");
+		Debug.LogError($"[FlopGameTalentTreeDetailUICtrl] {p2}{p1.Message}");
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -152,167 +152,167 @@ public class FlopGameTalentTreeDetailUICtrl : UIControllerBase
 		SetLevelText("--", "--");
 	}
 
-	public void SetActive(bool _1, bool _1)
+	public void SetActive(bool p1, bool p2)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", !_1, _1: true, delegate
+		m_stateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", !p2, p3: true, (bool flag) =>
 		{
-			m_stateCtrl.SetActiveSafely(_1);
+			m_stateCtrl.SetActiveSafely(p1);
 		});
 	}
 
-	public void SetNameText(string _1)
+	public void SetNameText(string p1)
 	{
-		m_txtName.SetTextSafely(_1);
+		m_txtName.SetTextSafely(p1);
 	}
 
-	public void SetCostText(string _1, string _1)
+	public void SetCostText(string p1, string p2)
 	{
-		m_txtCost.SetTextSafely(string.Format("<size={0}>{1}</size>/{2}", "60", _1, _1));
+		m_txtCost.SetTextSafely(string.Format("<size={0}>{1}</size>/{2}", "60", p1, p2));
 	}
 
-	public void SetCostText(int _1, int _1)
+	public void SetCostText(int p1, int p2)
 	{
-		if (_1 >= _1)
+		if (p1 >= p2)
 		{
-			SetCostText(_1.ToString(), _1.ToString());
+			SetCostText(p1.ToString(), p2.ToString());
 			return;
 		}
-		m_txtCost.SetTextSafely(string.Format("<size={0}><color={1}>{2}</color></size>/{3}", "60", "#DD2A2A", _1, _1));
+		m_txtCost.SetTextSafely(string.Format("<size={0}><color={1}>{2}</color></size>/{3}", "60", "#DD2A2A", p1, p2));
 	}
 
-	public void SetCostIcon(int _1)
+	public void SetCostIcon(int p1)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
-		Sprite sprite = ((configDataItemInfo != null) ? AssetUtility.GetSprite(configDataItemInfo.ItemIcon) : null);
-		m_imgCostIcon.SetSpriteSafely(sprite);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
+		Sprite p2 = ((configDataItemInfo != null) ? AssetUtility.GetSprite(configDataItemInfo.ItemIcon) : null);
+		m_imgCostIcon.SetSpriteSafely(p2);
 	}
 
-	public void SetLevelText(string _1, string _1)
+	public void SetLevelText(string p1, string p2)
 	{
-		m_txtLevel.SetTextSafely(_1);
-		m_txtMaxLevel.SetTextSafely(_1);
+		m_txtLevel.SetTextSafely(p1);
+		m_txtMaxLevel.SetTextSafely(p2);
 	}
 
-	public void Refresh(ConfigDataTearlessGateFacultyInfo _1)
+	public void Refresh(ConfigDataTearlessGateFacultyInfo p1)
 	{
-		FacultyId = _1?.ID ?? 0;
-		FacultyCfg = _1;
-		Level = GameStaticVar.gamePlayer._0024Hce(FacultyId);
-		FacultyLevelCfg = _1.GetLevelCfg(Level);
+		FacultyId = p1?.ID ?? 0;
+		FacultyCfg = p1;
+		Level = GameStaticVar.gamePlayer._0024Jde(FacultyId);
+		FacultyLevelCfg = p1.GetLevelCfg(Level);
 		NextLevel = Level + 1;
-		FacultyNextLevelCfg = _1.GetLevelCfg(NextLevel);
-		MaxLevel = GameStaticVar.gamePlayer._0024LdD(FacultyCfg);
-		bool flag = !_1.LevelConfs.IsNullOrEmpty();
-		bool flag2 = FacultyNextLevelCfg == null || GameStaticVar.gamePlayer._0024mdD(FacultyNextLevelCfg);
-		bool flag3 = GameStaticVar.gamePlayer._0024Ice(FacultyId);
-		bool flag4 = FacultyNextLevelCfg != null && GameStaticVar.gamePlayer._0024ShD(FacultyNextLevelCfg.NeedItems);
-		string text = "Normal";
+		FacultyNextLevelCfg = p1.GetLevelCfg(NextLevel);
+		MaxLevel = GameStaticVar.gamePlayer._0024NeD(FacultyCfg);
+		bool flag = !p1.LevelConfs.IsNullOrEmpty();
+		bool flag2 = FacultyNextLevelCfg == null || GameStaticVar.gamePlayer._0024oeD(FacultyNextLevelCfg);
+		bool flag3 = GameStaticVar.gamePlayer._0024Kde(FacultyId);
+		bool flag4 = FacultyNextLevelCfg != null && GameStaticVar.gamePlayer._0024UiD(FacultyNextLevelCfg.NeedItems);
+		string p2 = "Normal";
 		if (!flag)
 		{
-			text = "Lock";
+			p2 = "Lock";
 		}
 		else if (flag3)
 		{
-			text = "MaxLevel";
+			p2 = "MaxLevel";
 		}
 		else if (!flag2)
 		{
-			text = "Lock";
+			p2 = "Lock";
 		}
 		else if (!flag4)
 		{
-			text = "CanNotBuy";
+			p2 = "CanNotBuy";
 		}
-		SetNameText(_1.GetLocName("???"));
-		m_nodeView.InitData(_1);
-		m_nodeView.Refresh(_1: false);
+		SetNameText(p1.GetLocName("???"));
+		m_nodeView.InitData(p1);
+		m_nodeView.Refresh(p1: false);
 		SetLevelText(Level.ToString(), MaxLevel.ToString());
 		RefreshLevelEffectDesc(FacultyCfg, FacultyLevelCfg, FacultyNextLevelCfg);
 		RefreshUnlockConditionLayout(FacultyNextLevelCfg);
 		RefreshCostArea(FacultyNextLevelCfg);
-		m_bottomStateCtrl.SetToUIStateExtra(text);
+		m_bottomStateCtrl.SetToUIStateExtra(p2);
 	}
 
-	public void RefreshLevelEffectDesc(ConfigDataTearlessGateFacultyInfo _1, ConfigDataTearlessGateFacultyLevelInfo _1, ConfigDataTearlessGateFacultyLevelInfo _1)
+	public void RefreshLevelEffectDesc(ConfigDataTearlessGateFacultyInfo p1, ConfigDataTearlessGateFacultyLevelInfo p2, ConfigDataTearlessGateFacultyLevelInfo p3)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024Ice(_1.ID);
-		m_desc1StateCtrl.SetToUIStateExtra((_1 == null) ? "lock" : "normal");
-		m_txtDesc1.SetTextSafely(_1.GetLocDesc());
+		bool flag = GameStaticVar.gamePlayer._0024Kde(p1.ID);
+		m_desc1StateCtrl.SetToUIStateExtra((p2 == null) ? "lock" : "normal");
+		m_txtDesc1.SetTextSafely(p2.GetLocDesc());
 		m_desc2StateCtrl.SetToUIStateExtra("normal");
-		m_txtDesc2.SetTextSafely(_1.GetLocDesc());
+		m_txtDesc2.SetTextSafely(p3.GetLocDesc());
 		m_effectGroupStateCtrl.SetToUIStateExtra(flag ? "MaxLevel" : "Normal");
 	}
 
-	public void RefreshUnlockConditionLayout(ConfigDataTearlessGateFacultyLevelInfo _1)
+	public void RefreshUnlockConditionLayout(ConfigDataTearlessGateFacultyLevelInfo p1)
 	{
 		List<string> list = new List<string>();
 		List<bool> list2 = new List<bool>();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			int unlockFacultyLevel = _1.UnlockFacultyLevel;
+			int unlockFacultyLevel = p1.UnlockFacultyLevel;
 			if (unlockFacultyLevel > 0)
 			{
 				string unlockTips = FlopGameTalentTreeHelper.GetUnlockTips1(unlockFacultyLevel);
 				list.Add(unlockTips);
-				list2.Add(GameStaticVar.gamePlayer._0024ice() >= unlockFacultyLevel);
+				list2.Add(GameStaticVar.gamePlayer._0024kde() >= unlockFacultyLevel);
 			}
-			foreach (KeyValueInfo unlockCond in _1.UnlockConds)
+			foreach (KeyValueInfo unlockCond in p1.UnlockConds)
 			{
 				int key = unlockCond.Key;
 				int value = unlockCond.Value;
 				string unlockTips2 = FlopGameTalentTreeHelper.GetUnlockTips2(ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyInfo(key).GetLocName("???"), value);
 				list.Add(unlockTips2);
-				list2.Add(GameStaticVar.gamePlayer._0024Hce(key) >= value);
+				list2.Add(GameStaticVar.gamePlayer._0024Jde(key) >= value);
 			}
 			if (list.IsNullOrEmpty())
 			{
-				LogWarning($"FacultyId '{FacultyId}' levelCfg '{_1.ID}' Not exist unlock conditions!");
+				LogWarning($"FacultyId '{FacultyId}' levelCfg '{p1.ID}' Not exist unlock conditions!");
 			}
 		}
 		for (int i = 0; i < m_unlockCondGameObjs.Length; i++)
 		{
-			GameObject gameObject = m_unlockCondGameObjs[i];
+			GameObject p2 = m_unlockCondGameObjs[i];
 			Text text = m_unlockCondDescTexts[i];
-			Text text2 = m_unlockCondNumTexts[i];
+			Text p3 = m_unlockCondNumTexts[i];
 			if (list.IsIndexValid(i))
 			{
-				gameObject.SetActiveSafely(_1: true);
+				p2.SetActiveSafely(p2: true);
 				text.supportRichText = true;
 				text.SetTextSafely(string.Format("<color={0}>{1}</color>", list2.get_Item(i) ? "#33DD33" : "#E13636", list.get_Item(i)));
-				text2.SetTextSafely(string.Empty);
+				p3.SetTextSafely(string.Empty);
 			}
 			else
 			{
-				gameObject.SetActiveSafely(_1: false);
+				p2.SetActiveSafely(p2: false);
 				text.SetTextSafely(string.Empty);
-				text2.SetTextSafely(string.Empty);
+				p3.SetTextSafely(string.Empty);
 			}
 		}
 	}
 
-	public void RefreshCostArea(ConfigDataTearlessGateFacultyLevelInfo _1)
+	public void RefreshCostArea(ConfigDataTearlessGateFacultyLevelInfo p1)
 	{
-		if (_1 != null && _1.NeedItems.IsIndexValid(0))
+		if (p1 != null && p1.NeedItems.IsIndexValid(0))
 		{
-			ItemInfo itemInfo = _1.NeedItems.get_Item(0);
+			ItemInfo itemInfo = p1.NeedItems.get_Item(0);
 			int itemId = itemInfo.ItemId;
 			ItemType itemType = itemInfo.ItemType;
 			BagItem bagItem = null;
 			try
 			{
-				bagItem = GameStaticVar.gamePlayer._0024ThD<BagItem>(itemType, itemId);
+				bagItem = GameStaticVar.gamePlayer._0024ViD<BagItem>(itemType, itemId);
 			}
-			catch (IndexOutOfRangeException ex)
+			catch (IndexOutOfRangeException p2)
 			{
-				LogException(ex, _1.ID + "的货币id配置错误！");
+				LogException(p2, p1.ID + "的货币id配置错误！");
 			}
-			int num = bagItem?.m_count ?? 0;
-			SetCostText(num, itemInfo.Count);
+			int p3 = bagItem?.m_count ?? 0;
+			SetCostText(p3, itemInfo.Count);
 			SetCostIcon(itemId);
-			SetButtonClickListener("m_btnCostInfo", delegate
+			SetButtonClickListener("m_btnCostInfo", (UIControllerBase uIControllerBase) =>
 			{
 				CommonItemIconUIController.ShowDefaultItemClickDesc(itemType, itemId, m_imgCostIcon.gameObject);
-				Log($"NeedItems(length{_1.NeedItems.Count}): {itemId}");
+				Log($"NeedItems(length{p1.NeedItems.Count}): {itemId}");
 			});
 		}
 		else

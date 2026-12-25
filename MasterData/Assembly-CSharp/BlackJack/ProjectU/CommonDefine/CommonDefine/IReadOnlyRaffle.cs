@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.CommonDefine.CommonDefine;
 
 public interface IReadOnlyRaffle
 {
-	IReadOnlyPinBallSlotMachine GetReadOnlyPinBallSlotMachineById(int _1);
+	IReadOnlyPinBallSlotMachine GetReadOnlyPinBallSlotMachineById(int p1);
 
 	IEnumerable<IReadOnlyPinBallSlotMachine> GetAllReadOnlyPinBallSlotMachines();
 
-	bool IsPinBallMachineExist(int _1);
+	bool IsPinBallMachineExist(int p1);
 
-	IEnumerable<IReadOnlyPinBallSlotMachine> GetReadOnlyPinBallSlotMachineByActivityId(int _1);
+	IEnumerable<IReadOnlyPinBallSlotMachine> GetReadOnlyPinBallSlotMachineByActivityId(int p1);
 }

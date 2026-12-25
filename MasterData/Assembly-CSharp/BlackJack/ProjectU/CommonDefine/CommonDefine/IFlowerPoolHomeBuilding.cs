@@ -8,7 +8,7 @@ public interface IFlowerPoolHomeBuilding : IHomeBuilding, IRectificationFuncPara
 {
 	bool IsInProcessingNodeUnlock();
 
-	bool IsNodeUnlocked(int _1);
+	bool IsNodeUnlocked(int p1);
 
 	int GetProcessingUnlockNode();
 

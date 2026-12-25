@@ -16,18 +16,18 @@ public abstract class ActorBufAttachBufOrConvert : ActorBufAttachBuf
 		}
 	}
 
-	protected ActorBufAttachBufOrConvert(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufAttachBufOrConvert(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		m_owner._0024Cab();
-		foreach (BattleActorBase item in _0024JkC())
+		m_owner._0024hAb();
+		foreach (BattleActorBase item in _0024hlC())
 		{
 			BattleActorChar battleActorChar = item as BattleActorChar;
-			ActorBufBase actorBufBase = battleActorChar._0024mgC(_0024NkC());
+			ActorBufBase actorBufBase = battleActorChar._0024ihC(_0024llC());
 			int num = 0;
 			if (actorBufBase != null)
 			{
@@ -35,37 +35,37 @@ public abstract class ActorBufAttachBufOrConvert : ActorBufAttachBuf
 			}
 			bool flag = false;
 			bool flag2 = true;
-			if (num != 0 && num + _0024okC() >= _0024vkC())
+			if (num != 0 && num + _0024LlC() >= _0024SlC())
 			{
 				flag = true;
 				if (!OrigRemain)
 				{
 					if (actorBufBase != null)
 					{
-						battleActorChar.BattleActorBufContainer._0024fGC(actorBufBase);
+						battleActorChar.BattleActorBufContainer._0024bHC(actorBufBase);
 					}
 					flag2 = false;
 				}
 			}
 			if (flag)
 			{
-				BuffExtraLifeTimeSetByThisInfoWhenAttach buffExtraLifeTimeSetByThisInfoWhenAttach = _0024Wk();
-				ActorBufTriggerHelper._0024yu(battleActorChar, _0024VkC(), _0024wk(), -1, BufSrcType.BuffApply, m_owner, null, this, buffExtraLifeTimeSetByThisInfoWhenAttach);
+				BuffExtraLifeTimeSetByThisInfoWhenAttach p = _0024Wk();
+				ActorBufTriggerHelper._0024Zu(battleActorChar, _0024tlC(), _0024wk(), -1, BufSrcType.BuffApply, m_owner, null, this, p);
 			}
 			if (flag2)
 			{
-				ActorBufTriggerHelper._0024Xu(battleActorChar, _0024NkC(), _0024okC(), -1, BufSrcType.BuffApply, m_owner, null, this);
+				ActorBufTriggerHelper._0024zu(battleActorChar, _0024llC(), _0024LlC(), -1, BufSrcType.BuffApply, m_owner, null, this);
 			}
 		}
-		m_owner._0024Cab();
+		m_owner._0024hAb();
 	}
 
-	protected virtual int _0024vkC()
+	protected virtual int _0024SlC()
 	{
 		return m_confInfo.FuncParams.get_Item(5);
 	}
 
-	protected virtual int _0024VkC()
+	protected virtual int _0024tlC()
 	{
 		return m_confInfo.FuncParams.get_Item(6);
 	}

@@ -8,18 +8,18 @@ public class GameObjectBindLit : MonoBehaviour
 	[SerializeField]
 	private List<GameObject> m_objList = new List<GameObject>();
 
-	public GameObject GetValue(int _1)
+	public GameObject GetValue(int p1)
 	{
-		if (_1 >= 0 && _1 < m_objList.Count)
+		if (p1 >= 0 && p1 < m_objList.Count)
 		{
-			return m_objList.get_Item(_1);
+			return m_objList.get_Item(p1);
 		}
 		return null;
 	}
 
-	public T GetComponent<T>(int _1) where T : Component
+	public T GetComponent<T>(int p1) where T : Component
 	{
-		GameObject value = GetValue(_1);
+		GameObject value = GetValue(p1);
 		if (value == null)
 		{
 			return null;

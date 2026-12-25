@@ -379,33 +379,33 @@ public sealed class ProSBSectSeasonInfo : IMessage<ProSBSectSeasonInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectSeasonInfo(ProSBSectSeasonInfo _1)
+	public ProSBSectSeasonInfo(ProSBSectSeasonInfo p1)
 		: this()
 	{
-		SeasonId_ = _1.SeasonId_;
-		IsJoinSeason_ = _1.IsJoinSeason_;
-		JoinSeasonDate_ = _1.JoinSeasonDate_;
-		CurChallengeNum_ = _1.CurChallengeNum_;
-		CityInfos_ = _1.CityInfos_.Clone();
-		HasGotDefenceReward_ = _1.HasGotDefenceReward_;
-		FormationCharacters_ = _1.FormationCharacters_.Clone();
-		DefenceInfo_ = ((_1.DefenceInfo_ != null) ? _1.DefenceInfo_.Clone() : null);
-		FirstMatch_ = _1.FirstMatch_;
-		ForceReachMatchRobotNum_ = _1.ForceReachMatchRobotNum_;
-		ForceBattleFailRobotNum_ = _1.ForceBattleFailRobotNum_;
-		BattleFailForceRange_ = _1.BattleFailForceRange_;
-		BattleFailNumOfForceRange_ = _1.BattleFailNumOfForceRange_;
-		RepeatMatchIgnore_ = _1.RepeatMatchIgnore_.Clone();
-		RepeatBattleIgnore_ = _1.RepeatBattleIgnore_.Clone();
-		ChallengeInfo_ = ((_1.ChallengeInfo_ != null) ? _1.ChallengeInfo_.Clone() : null);
-		HuanShouSeasonInfo_ = ((_1.HuanShouSeasonInfo_ != null) ? _1.HuanShouSeasonInfo_.Clone() : null);
-		GiveUpChallengeNum_ = _1.GiveUpChallengeNum_;
-		ChallengeCoolDownEnd_ = _1.ChallengeCoolDownEnd_;
-		ChallengeRestoreDay_ = _1.ChallengeRestoreDay_;
-		ReportIds_ = _1.ReportIds_.Clone();
-		LastReportUpdateTime_ = _1.LastReportUpdateTime_;
-		ReportTodaySharedNum_ = _1.ReportTodaySharedNum_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SeasonId_ = p1.SeasonId_;
+		IsJoinSeason_ = p1.IsJoinSeason_;
+		JoinSeasonDate_ = p1.JoinSeasonDate_;
+		CurChallengeNum_ = p1.CurChallengeNum_;
+		CityInfos_ = p1.CityInfos_.Clone();
+		HasGotDefenceReward_ = p1.HasGotDefenceReward_;
+		FormationCharacters_ = p1.FormationCharacters_.Clone();
+		DefenceInfo_ = ((p1.DefenceInfo_ != null) ? p1.DefenceInfo_.Clone() : null);
+		FirstMatch_ = p1.FirstMatch_;
+		ForceReachMatchRobotNum_ = p1.ForceReachMatchRobotNum_;
+		ForceBattleFailRobotNum_ = p1.ForceBattleFailRobotNum_;
+		BattleFailForceRange_ = p1.BattleFailForceRange_;
+		BattleFailNumOfForceRange_ = p1.BattleFailNumOfForceRange_;
+		RepeatMatchIgnore_ = p1.RepeatMatchIgnore_.Clone();
+		RepeatBattleIgnore_ = p1.RepeatBattleIgnore_.Clone();
+		ChallengeInfo_ = ((p1.ChallengeInfo_ != null) ? p1.ChallengeInfo_.Clone() : null);
+		HuanShouSeasonInfo_ = ((p1.HuanShouSeasonInfo_ != null) ? p1.HuanShouSeasonInfo_.Clone() : null);
+		GiveUpChallengeNum_ = p1.GiveUpChallengeNum_;
+		ChallengeCoolDownEnd_ = p1.ChallengeCoolDownEnd_;
+		ChallengeRestoreDay_ = p1.ChallengeRestoreDay_;
+		ReportIds_ = p1.ReportIds_.Clone();
+		LastReportUpdateTime_ = p1.LastReportUpdateTime_;
+		ReportTodaySharedNum_ = p1.ReportTodaySharedNum_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -415,115 +415,115 @@ public sealed class ProSBSectSeasonInfo : IMessage<ProSBSectSeasonInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectSeasonInfo);
+		return Equals(p1 as ProSBSectSeasonInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectSeasonInfo _1)
+	public bool Equals(ProSBSectSeasonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (IsJoinSeason != _1.IsJoinSeason)
+		if (IsJoinSeason != p1.IsJoinSeason)
 		{
 			return false;
 		}
-		if (JoinSeasonDate != _1.JoinSeasonDate)
+		if (JoinSeasonDate != p1.JoinSeasonDate)
 		{
 			return false;
 		}
-		if (CurChallengeNum != _1.CurChallengeNum)
+		if (CurChallengeNum != p1.CurChallengeNum)
 		{
 			return false;
 		}
-		if (!CityInfos_.Equals(_1.CityInfos_))
+		if (!CityInfos_.Equals(p1.CityInfos_))
 		{
 			return false;
 		}
-		if (HasGotDefenceReward != _1.HasGotDefenceReward)
+		if (HasGotDefenceReward != p1.HasGotDefenceReward)
 		{
 			return false;
 		}
-		if (!FormationCharacters_.Equals(_1.FormationCharacters_))
+		if (!FormationCharacters_.Equals(p1.FormationCharacters_))
 		{
 			return false;
 		}
-		if (!object.Equals(DefenceInfo, _1.DefenceInfo))
+		if (!object.Equals(DefenceInfo, p1.DefenceInfo))
 		{
 			return false;
 		}
-		if (FirstMatch != _1.FirstMatch)
+		if (FirstMatch != p1.FirstMatch)
 		{
 			return false;
 		}
-		if (ForceReachMatchRobotNum != _1.ForceReachMatchRobotNum)
+		if (ForceReachMatchRobotNum != p1.ForceReachMatchRobotNum)
 		{
 			return false;
 		}
-		if (ForceBattleFailRobotNum != _1.ForceBattleFailRobotNum)
+		if (ForceBattleFailRobotNum != p1.ForceBattleFailRobotNum)
 		{
 			return false;
 		}
-		if (BattleFailForceRange != _1.BattleFailForceRange)
+		if (BattleFailForceRange != p1.BattleFailForceRange)
 		{
 			return false;
 		}
-		if (BattleFailNumOfForceRange != _1.BattleFailNumOfForceRange)
+		if (BattleFailNumOfForceRange != p1.BattleFailNumOfForceRange)
 		{
 			return false;
 		}
-		if (!RepeatMatchIgnore_.Equals(_1.RepeatMatchIgnore_))
+		if (!RepeatMatchIgnore_.Equals(p1.RepeatMatchIgnore_))
 		{
 			return false;
 		}
-		if (!RepeatBattleIgnore_.Equals(_1.RepeatBattleIgnore_))
+		if (!RepeatBattleIgnore_.Equals(p1.RepeatBattleIgnore_))
 		{
 			return false;
 		}
-		if (!object.Equals(ChallengeInfo, _1.ChallengeInfo))
+		if (!object.Equals(ChallengeInfo, p1.ChallengeInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(HuanShouSeasonInfo, _1.HuanShouSeasonInfo))
+		if (!object.Equals(HuanShouSeasonInfo, p1.HuanShouSeasonInfo))
 		{
 			return false;
 		}
-		if (GiveUpChallengeNum != _1.GiveUpChallengeNum)
+		if (GiveUpChallengeNum != p1.GiveUpChallengeNum)
 		{
 			return false;
 		}
-		if (ChallengeCoolDownEnd != _1.ChallengeCoolDownEnd)
+		if (ChallengeCoolDownEnd != p1.ChallengeCoolDownEnd)
 		{
 			return false;
 		}
-		if (ChallengeRestoreDay != _1.ChallengeRestoreDay)
+		if (ChallengeRestoreDay != p1.ChallengeRestoreDay)
 		{
 			return false;
 		}
-		if (!ReportIds_.Equals(_1.ReportIds_))
+		if (!ReportIds_.Equals(p1.ReportIds_))
 		{
 			return false;
 		}
-		if (LastReportUpdateTime != _1.LastReportUpdateTime)
+		if (LastReportUpdateTime != p1.LastReportUpdateTime)
 		{
 			return false;
 		}
-		if (ReportTodaySharedNum != _1.ReportTodaySharedNum)
+		if (ReportTodaySharedNum != p1.ReportTodaySharedNum)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -621,106 +621,106 @@ public sealed class ProSBSectSeasonInfo : IMessage<ProSBSectSeasonInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SeasonId);
 		}
 		if (IsJoinSeason)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsJoinSeason);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsJoinSeason);
 		}
 		if (JoinSeasonDate != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(JoinSeasonDate);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(JoinSeasonDate);
 		}
 		if (CurChallengeNum != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CurChallengeNum);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CurChallengeNum);
 		}
-		CityInfos_.WriteTo(_1, _repeated_CityInfos_codec);
+		CityInfos_.WriteTo(p1, _repeated_CityInfos_codec);
 		if (HasGotDefenceReward)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(HasGotDefenceReward);
+			p1.WriteRawTag(48);
+			p1.WriteBool(HasGotDefenceReward);
 		}
-		FormationCharacters_.WriteTo(_1, _repeated_FormationCharacters_codec);
+		FormationCharacters_.WriteTo(p1, _repeated_FormationCharacters_codec);
 		if (DefenceInfo_ != null)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteMessage(DefenceInfo);
+			p1.WriteRawTag(66);
+			p1.WriteMessage(DefenceInfo);
 		}
 		if (FirstMatch)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(FirstMatch);
+			p1.WriteRawTag(72);
+			p1.WriteBool(FirstMatch);
 		}
 		if (ForceReachMatchRobotNum != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(ForceReachMatchRobotNum);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(ForceReachMatchRobotNum);
 		}
 		if (ForceBattleFailRobotNum != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(ForceBattleFailRobotNum);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(ForceBattleFailRobotNum);
 		}
 		if (BattleFailForceRange != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(BattleFailForceRange);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(BattleFailForceRange);
 		}
 		if (BattleFailNumOfForceRange != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(BattleFailNumOfForceRange);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(BattleFailNumOfForceRange);
 		}
-		RepeatMatchIgnore_.WriteTo(_1, _repeated_RepeatMatchIgnore_codec);
-		RepeatBattleIgnore_.WriteTo(_1, _repeated_RepeatBattleIgnore_codec);
+		RepeatMatchIgnore_.WriteTo(p1, _repeated_RepeatMatchIgnore_codec);
+		RepeatBattleIgnore_.WriteTo(p1, _repeated_RepeatBattleIgnore_codec);
 		if (ChallengeInfo_ != null)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteMessage(ChallengeInfo);
+			p1.WriteRawTag(130, 1);
+			p1.WriteMessage(ChallengeInfo);
 		}
 		if (HuanShouSeasonInfo_ != null)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteMessage(HuanShouSeasonInfo);
+			p1.WriteRawTag(138, 1);
+			p1.WriteMessage(HuanShouSeasonInfo);
 		}
 		if (GiveUpChallengeNum != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(GiveUpChallengeNum);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(GiveUpChallengeNum);
 		}
 		if (ChallengeCoolDownEnd != 0L)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt64(ChallengeCoolDownEnd);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt64(ChallengeCoolDownEnd);
 		}
 		if (ChallengeRestoreDay != 0L)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt64(ChallengeRestoreDay);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt64(ChallengeRestoreDay);
 		}
-		ReportIds_.WriteTo(_1, _repeated_ReportIds_codec);
+		ReportIds_.WriteTo(p1, _repeated_ReportIds_codec);
 		if (LastReportUpdateTime != 0L)
 		{
-			_1.WriteRawTag(176, 1);
-			_1.WriteInt64(LastReportUpdateTime);
+			p1.WriteRawTag(176, 1);
+			p1.WriteInt64(LastReportUpdateTime);
 		}
 		if (ReportTodaySharedNum != 0)
 		{
-			_1.WriteRawTag(184, 1);
-			_1.WriteInt32(ReportTodaySharedNum);
+			p1.WriteRawTag(184, 1);
+			p1.WriteInt32(ReportTodaySharedNum);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -813,196 +813,196 @@ public sealed class ProSBSectSeasonInfo : IMessage<ProSBSectSeasonInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectSeasonInfo _1)
+	public void MergeFrom(ProSBSectSeasonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.SeasonId != 0)
+		if (p1.SeasonId != 0)
 		{
-			SeasonId = _1.SeasonId;
+			SeasonId = p1.SeasonId;
 		}
-		if (_1.IsJoinSeason)
+		if (p1.IsJoinSeason)
 		{
-			IsJoinSeason = _1.IsJoinSeason;
+			IsJoinSeason = p1.IsJoinSeason;
 		}
-		if (_1.JoinSeasonDate != 0L)
+		if (p1.JoinSeasonDate != 0L)
 		{
-			JoinSeasonDate = _1.JoinSeasonDate;
+			JoinSeasonDate = p1.JoinSeasonDate;
 		}
-		if (_1.CurChallengeNum != 0)
+		if (p1.CurChallengeNum != 0)
 		{
-			CurChallengeNum = _1.CurChallengeNum;
+			CurChallengeNum = p1.CurChallengeNum;
 		}
-		CityInfos_.Add(_1.CityInfos_);
-		if (_1.HasGotDefenceReward)
+		CityInfos_.Add(p1.CityInfos_);
+		if (p1.HasGotDefenceReward)
 		{
-			HasGotDefenceReward = _1.HasGotDefenceReward;
+			HasGotDefenceReward = p1.HasGotDefenceReward;
 		}
-		FormationCharacters_.Add(_1.FormationCharacters_);
-		if (_1.DefenceInfo_ != null)
+		FormationCharacters_.Add(p1.FormationCharacters_);
+		if (p1.DefenceInfo_ != null)
 		{
 			if (DefenceInfo_ == null)
 			{
 				DefenceInfo_ = new ProSBSectDefenceInfo();
 			}
-			DefenceInfo.MergeFrom(_1.DefenceInfo);
+			DefenceInfo.MergeFrom(p1.DefenceInfo);
 		}
-		if (_1.FirstMatch)
+		if (p1.FirstMatch)
 		{
-			FirstMatch = _1.FirstMatch;
+			FirstMatch = p1.FirstMatch;
 		}
-		if (_1.ForceReachMatchRobotNum != 0)
+		if (p1.ForceReachMatchRobotNum != 0)
 		{
-			ForceReachMatchRobotNum = _1.ForceReachMatchRobotNum;
+			ForceReachMatchRobotNum = p1.ForceReachMatchRobotNum;
 		}
-		if (_1.ForceBattleFailRobotNum != 0)
+		if (p1.ForceBattleFailRobotNum != 0)
 		{
-			ForceBattleFailRobotNum = _1.ForceBattleFailRobotNum;
+			ForceBattleFailRobotNum = p1.ForceBattleFailRobotNum;
 		}
-		if (_1.BattleFailForceRange != 0)
+		if (p1.BattleFailForceRange != 0)
 		{
-			BattleFailForceRange = _1.BattleFailForceRange;
+			BattleFailForceRange = p1.BattleFailForceRange;
 		}
-		if (_1.BattleFailNumOfForceRange != 0)
+		if (p1.BattleFailNumOfForceRange != 0)
 		{
-			BattleFailNumOfForceRange = _1.BattleFailNumOfForceRange;
+			BattleFailNumOfForceRange = p1.BattleFailNumOfForceRange;
 		}
-		RepeatMatchIgnore_.Add(_1.RepeatMatchIgnore_);
-		RepeatBattleIgnore_.Add(_1.RepeatBattleIgnore_);
-		if (_1.ChallengeInfo_ != null)
+		RepeatMatchIgnore_.Add(p1.RepeatMatchIgnore_);
+		RepeatBattleIgnore_.Add(p1.RepeatBattleIgnore_);
+		if (p1.ChallengeInfo_ != null)
 		{
 			if (ChallengeInfo_ == null)
 			{
 				ChallengeInfo_ = new ProSBSectChallengeInfo();
 			}
-			ChallengeInfo.MergeFrom(_1.ChallengeInfo);
+			ChallengeInfo.MergeFrom(p1.ChallengeInfo);
 		}
-		if (_1.HuanShouSeasonInfo_ != null)
+		if (p1.HuanShouSeasonInfo_ != null)
 		{
 			if (HuanShouSeasonInfo_ == null)
 			{
 				HuanShouSeasonInfo_ = new ProSBSectHuanShouSeasonInfo();
 			}
-			HuanShouSeasonInfo.MergeFrom(_1.HuanShouSeasonInfo);
+			HuanShouSeasonInfo.MergeFrom(p1.HuanShouSeasonInfo);
 		}
-		if (_1.GiveUpChallengeNum != 0)
+		if (p1.GiveUpChallengeNum != 0)
 		{
-			GiveUpChallengeNum = _1.GiveUpChallengeNum;
+			GiveUpChallengeNum = p1.GiveUpChallengeNum;
 		}
-		if (_1.ChallengeCoolDownEnd != 0L)
+		if (p1.ChallengeCoolDownEnd != 0L)
 		{
-			ChallengeCoolDownEnd = _1.ChallengeCoolDownEnd;
+			ChallengeCoolDownEnd = p1.ChallengeCoolDownEnd;
 		}
-		if (_1.ChallengeRestoreDay != 0L)
+		if (p1.ChallengeRestoreDay != 0L)
 		{
-			ChallengeRestoreDay = _1.ChallengeRestoreDay;
+			ChallengeRestoreDay = p1.ChallengeRestoreDay;
 		}
-		ReportIds_.Add(_1.ReportIds_);
-		if (_1.LastReportUpdateTime != 0L)
+		ReportIds_.Add(p1.ReportIds_);
+		if (p1.LastReportUpdateTime != 0L)
 		{
-			LastReportUpdateTime = _1.LastReportUpdateTime;
+			LastReportUpdateTime = p1.LastReportUpdateTime;
 		}
-		if (_1.ReportTodaySharedNum != 0)
+		if (p1.ReportTodaySharedNum != 0)
 		{
-			ReportTodaySharedNum = _1.ReportTodaySharedNum;
+			ReportTodaySharedNum = p1.ReportTodaySharedNum;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 16u:
-				IsJoinSeason = _1.ReadBool();
+				IsJoinSeason = p1.ReadBool();
 				break;
 			case 24u:
-				JoinSeasonDate = _1.ReadInt64();
+				JoinSeasonDate = p1.ReadInt64();
 				break;
 			case 32u:
-				CurChallengeNum = _1.ReadInt32();
+				CurChallengeNum = p1.ReadInt32();
 				break;
 			case 42u:
-				CityInfos_.AddEntriesFrom(_1, _repeated_CityInfos_codec);
+				CityInfos_.AddEntriesFrom(p1, _repeated_CityInfos_codec);
 				break;
 			case 48u:
-				HasGotDefenceReward = _1.ReadBool();
+				HasGotDefenceReward = p1.ReadBool();
 				break;
 			case 58u:
-				FormationCharacters_.AddEntriesFrom(_1, _repeated_FormationCharacters_codec);
+				FormationCharacters_.AddEntriesFrom(p1, _repeated_FormationCharacters_codec);
 				break;
 			case 66u:
 				if (DefenceInfo_ == null)
 				{
 					DefenceInfo_ = new ProSBSectDefenceInfo();
 				}
-				_1.ReadMessage(DefenceInfo_);
+				p1.ReadMessage(DefenceInfo_);
 				break;
 			case 72u:
-				FirstMatch = _1.ReadBool();
+				FirstMatch = p1.ReadBool();
 				break;
 			case 80u:
-				ForceReachMatchRobotNum = _1.ReadInt32();
+				ForceReachMatchRobotNum = p1.ReadInt32();
 				break;
 			case 88u:
-				ForceBattleFailRobotNum = _1.ReadInt32();
+				ForceBattleFailRobotNum = p1.ReadInt32();
 				break;
 			case 96u:
-				BattleFailForceRange = _1.ReadInt32();
+				BattleFailForceRange = p1.ReadInt32();
 				break;
 			case 104u:
-				BattleFailNumOfForceRange = _1.ReadInt32();
+				BattleFailNumOfForceRange = p1.ReadInt32();
 				break;
 			case 114u:
-				RepeatMatchIgnore_.AddEntriesFrom(_1, _repeated_RepeatMatchIgnore_codec);
+				RepeatMatchIgnore_.AddEntriesFrom(p1, _repeated_RepeatMatchIgnore_codec);
 				break;
 			case 122u:
-				RepeatBattleIgnore_.AddEntriesFrom(_1, _repeated_RepeatBattleIgnore_codec);
+				RepeatBattleIgnore_.AddEntriesFrom(p1, _repeated_RepeatBattleIgnore_codec);
 				break;
 			case 130u:
 				if (ChallengeInfo_ == null)
 				{
 					ChallengeInfo_ = new ProSBSectChallengeInfo();
 				}
-				_1.ReadMessage(ChallengeInfo_);
+				p1.ReadMessage(ChallengeInfo_);
 				break;
 			case 138u:
 				if (HuanShouSeasonInfo_ == null)
 				{
 					HuanShouSeasonInfo_ = new ProSBSectHuanShouSeasonInfo();
 				}
-				_1.ReadMessage(HuanShouSeasonInfo_);
+				p1.ReadMessage(HuanShouSeasonInfo_);
 				break;
 			case 144u:
-				GiveUpChallengeNum = _1.ReadInt32();
+				GiveUpChallengeNum = p1.ReadInt32();
 				break;
 			case 152u:
-				ChallengeCoolDownEnd = _1.ReadInt64();
+				ChallengeCoolDownEnd = p1.ReadInt64();
 				break;
 			case 160u:
-				ChallengeRestoreDay = _1.ReadInt64();
+				ChallengeRestoreDay = p1.ReadInt64();
 				break;
 			case 168u:
 			case 170u:
-				ReportIds_.AddEntriesFrom(_1, _repeated_ReportIds_codec);
+				ReportIds_.AddEntriesFrom(p1, _repeated_ReportIds_codec);
 				break;
 			case 176u:
-				LastReportUpdateTime = _1.ReadInt64();
+				LastReportUpdateTime = p1.ReadInt64();
 				break;
 			case 184u:
-				ReportTodaySharedNum = _1.ReadInt32();
+				ReportTodaySharedNum = p1.ReadInt32();
 				break;
 			}
 		}

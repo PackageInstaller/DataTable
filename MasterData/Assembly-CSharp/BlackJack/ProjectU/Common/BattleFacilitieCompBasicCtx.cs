@@ -23,234 +23,234 @@ public class BattleFacilitieCompBasicCtx : BattleActorCompBase, IBattleActorComp
 
 	protected bool m_isDead;
 
-	private int _0024To;
+	private int _0024bO;
 
-	public BattleFacilitieCompBasicCtx(IBattleActorCompOwner _1, BattleActorSourceType _1, int _1)
-		: base(_1)
+	public BattleFacilitieCompBasicCtx(IBattleActorCompOwner p1, BattleActorSourceType p2, int p3)
+		: base(p1)
 	{
-		m_sourceType = _1;
+		m_sourceType = p2;
 		m_actorType = BattleActorType.Facilitie;
-		m_actorId = _1;
+		m_actorId = p3;
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		_0024zfC();
+		_0024UgC();
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024oOC()
+	public bool _0024MPC()
 	{
 		return false;
 	}
 
-	public BattleActorSourceType _0024ZfC()
+	public BattleActorSourceType _0024vgC()
 	{
 		return m_sourceType;
 	}
 
-	public BattleActorType _0024aFC()
+	public BattleActorType _0024VgC()
 	{
 		return m_actorType;
 	}
 
-	public int _0024AFC()
+	public int _0024wgC()
 	{
 		return m_actorId;
 	}
 
-	public int _0024FFC()
+	public int _0024bGC()
 	{
-		return m_battleTeam._0024GHA();
+		return m_battleTeam._0024vHA();
 	}
 
-	public BattleTeamBase _0024GFC()
+	public BattleTeamBase _0024cGC()
 	{
 		return m_battleTeam;
 	}
 
-	public void _0024fFC(BattleTeamBase _1)
+	public void _0024AGC(BattleTeamBase p1)
 	{
-		m_battleTeam = _1;
+		m_battleTeam = p1;
 	}
 
-	public void _0024zfC(int _1 = 1)
+	public void _0024UgC(int p1 = 1)
 	{
 	}
 
-	public bool _0024OOC()
+	public bool _0024nPC()
 	{
 		return true;
 	}
 
-	public bool _0024HFC()
+	public bool _0024dGC()
 	{
 		return false;
 	}
 
-	public void _0024pOC()
+	public void _0024NPC()
 	{
 	}
 
-	public void _0024POC()
+	public void _0024oPC()
 	{
 	}
 
-	public bool _0024iFC()
-	{
-		return false;
-	}
-
-	public void _0024qOC(IEnumerable<int> _1)
-	{
-	}
-
-	public void _0024QOC()
-	{
-	}
-
-	public bool _0024IFC()
+	public bool _0024DGC()
 	{
 		return false;
 	}
 
-	public List<int> _0024jFC()
+	public void _0024OPC(IEnumerable<int> p1)
+	{
+	}
+
+	public void _0024pPC()
+	{
+	}
+
+	public bool _0024eGC()
+	{
+		return false;
+	}
+
+	public List<int> _0024EGC()
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	public BattleTeamType _0024gFC()
+	public BattleTeamType _0024BGC()
 	{
-		return m_battleTeam._0024hHA();
+		return m_battleTeam._0024VHA();
 	}
 
-	public void _0024JFC(Grid2D _1, BattleDir _1)
+	public void _0024fGC(Grid2D p1, BattleDir p2)
 	{
-		_0024kFC(_1);
-		_0024KFC(_1);
+		_0024FGC(p1);
+		_0024gGC(p2);
 	}
 
-	public Grid2D _0024lFC()
+	public Grid2D _0024GGC()
 	{
 		return m_loaction;
 	}
 
-	public void _0024kFC(Grid2D _1)
+	public void _0024FGC(Grid2D p1)
 	{
-		m_loaction = _1;
+		m_loaction = p1;
 	}
 
-	public BattleDir _0024mcA()
-	{
-		return m_battleDir;
-	}
-
-	public BattleDir _0024mFC(Grid2D _1)
+	public BattleDir _0024rcA()
 	{
 		return m_battleDir;
 	}
 
-	public bool _0024MFC()
+	public BattleDir _0024HGC(Grid2D p1)
+	{
+		return m_battleDir;
+	}
+
+	public bool _0024iGC()
 	{
 		return m_isDead;
 	}
 
-	public bool _0024nFC()
+	public bool _0024IGC()
 	{
-		return _0024MFC();
+		return _0024iGC();
 	}
 
-	public int _0024NFC()
+	public int _0024jGC()
 	{
-		return _0024To;
+		return _0024bO;
 	}
 
-	public void _0024oFC(int _1)
+	public void _0024JGC(int p1)
 	{
-		_0024To = _1;
+		_0024bO = p1;
 	}
 
-	public bool _0024OFC()
+	public bool _0024kGC()
 	{
 		return false;
 	}
 
-	public void _0024pFC()
+	public void _0024KGC()
 	{
 	}
 
-	public void _0024KFC(BattleDir _1)
+	public void _0024gGC(BattleDir p1)
 	{
-		m_battleDir = _1;
+		m_battleDir = p1;
 	}
 
-	public void _0024rOC(DamageInfo _1)
+	public void _0024PPC(DamageInfo p1)
 	{
 		m_isDead = true;
 	}
 
-	public BattleActorBase _0024ROC()
+	public BattleActorBase _0024qPC()
 	{
 		return null;
 	}
 
-	public DamageSourceInfo _0024sOC()
+	public DamageSourceInfo _0024QPC()
 	{
 		return DamageSourceInfo.None;
 	}
 
-	public BattleActorBase _0024SOC()
+	public BattleActorBase _0024rPC()
 	{
 		return null;
 	}
 
-	public void _0024tOC()
+	public void _0024RPC()
 	{
 		m_isDead = false;
 	}
 
-	public void _0024TOC()
+	public void _0024sPC()
 	{
 	}
 
-	public void _0024uOC()
+	public void _0024SPC()
 	{
 	}
 
-	private BattleDir _0024ksC()
+	private BattleDir _0024ItC()
 	{
 		return m_battleDir;
 	}
 
-	BattleDir IBattleActorBasicCtx._0024LFC()
+	BattleDir IBattleActorBasicCtx._0024hGC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ksC
-		return this._0024ksC();
+		//ILSpy generated this explicit interface implementation from .override directive in $ItC
+		return this._0024ItC();
 	}
 
-	public void _0024UOC()
+	public void _0024tPC()
 	{
 	}
 
-	public bool _0024vOC()
+	public bool _0024TPC()
 	{
 		return false;
 	}
 
-	public void _0024VOC()
+	public void _0024uPC()
 	{
 	}
 }

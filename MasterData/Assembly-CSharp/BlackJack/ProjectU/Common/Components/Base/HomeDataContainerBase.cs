@@ -7,224 +7,224 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class HomeDataContainerBase : IHomeDataContainerBase
 {
-	private HomeDataSectionBase _0024ssb;
+	private HomeDataSectionBase _0024OSb;
 
-	public void _0024wSc(HomeDataSectionBase _1)
+	public void _0024qTc(HomeDataSectionBase p1)
 	{
-		_0024ssb = _1;
+		_0024OSb = p1;
 	}
 
-	public void _0024aAE(HomeBuilding _1)
+	public void _0024pBE(HomeBuilding p1)
 	{
-		_0024ssb._0024Xvc(_1);
-		_0024ssb._0024uGd();
+		_0024OSb._0024Swc(p1);
+		_0024OSb._0024wHd();
 	}
 
-	public IEnumerable<HomeBuilding> _0024AAE()
+	public IEnumerable<HomeBuilding> _0024PBE()
 	{
-		return _0024ssb._0024yvc();
+		return _0024OSb._0024twc();
 	}
 
-	public HomeBuilding _0024bAE(int _1)
+	public HomeBuilding _0024qBE(int p1)
 	{
-		return _0024ssb._0024yvc().Find((HomeBuilding homeBuilding) => homeBuilding.GetId() == _1);
+		return _0024OSb._0024twc().Find((HomeBuilding homeBuilding) => homeBuilding.GetId() == p1);
 	}
 
-	public void _0024BAE(int _1, DateTime _1)
+	public void _0024QBE(int p1, DateTime p2)
 	{
-		HomeBuilding homeBuilding = _0024bAE(_1);
+		HomeBuilding homeBuilding = _0024qBE(p1);
 		if (homeBuilding != null)
 		{
-			homeBuilding.StartUpgrade(_1);
-			_0024ssb._0024uGd();
+			homeBuilding.StartUpgrade(p2);
+			_0024OSb._0024wHd();
 		}
 	}
 
-	public void _0024cAE(int _1)
+	public void _0024rBE(int p1)
 	{
-		HomeBuilding homeBuilding = _0024bAE(_1);
+		HomeBuilding homeBuilding = _0024qBE(p1);
 		if (homeBuilding != null)
 		{
 			homeBuilding.UpgradeComplete();
-			_0024ssb._0024uGd();
+			_0024OSb._0024wHd();
 		}
 	}
 
-	public void _0024CAE(int _1)
+	public void _0024RBE(int p1)
 	{
-		HomeBuilding homeBuilding = _0024bAE(_1);
+		HomeBuilding homeBuilding = _0024qBE(p1);
 		if (homeBuilding != null)
 		{
 			homeBuilding.CancelUpgrade();
-			_0024ssb._0024uGd();
+			_0024OSb._0024wHd();
 		}
 	}
 
-	public void _0024DAE(int _1)
+	public void _0024SBE(int p1)
 	{
-		HomeBuilding homeBuilding = _0024bAE(_1);
+		HomeBuilding homeBuilding = _0024qBE(p1);
 		if (homeBuilding != null)
 		{
 			homeBuilding.UpgradeToMax();
-			_0024ssb._0024uGd();
+			_0024OSb._0024wHd();
 		}
 	}
 
-	public void _0024dAE(int _1, int _1, bool _1)
+	public void _0024sBE(int p1, int p2, bool p3)
 	{
-		if (_0024bAE(_1) is FlowerPoolHomeBuilding flowerPoolHomeBuilding)
+		if (_0024qBE(p1) is FlowerPoolHomeBuilding flowerPoolHomeBuilding)
 		{
-			flowerPoolHomeBuilding.GmSetNodeUnlockStatus(_1, _1);
-			_0024ssb._0024uGd();
+			flowerPoolHomeBuilding.GmSetNodeUnlockStatus(p2, p3);
+			_0024OSb._0024wHd();
 		}
 	}
 
-	public void _0024eAE(HomeSceneCustsomizePosType _1, HomeSceneCustsomizeObjectInfo _1)
+	public void _0024tBE(HomeSceneCustsomizePosType p1, HomeSceneCustsomizeObjectInfo p2)
 	{
-		if (_0024fAE(_1) == null)
+		if (_0024uBE(p1) == null)
 		{
-			_0024ssb.m_custsomizeObjectInfos.Add(_1, _1);
-			_0024ssb._0024uGd();
+			_0024OSb.m_custsomizeObjectInfos.Add(p1, p2);
+			_0024OSb._0024wHd();
 		}
 	}
 
-	public void _0024EAE(HomeSceneCustsomizePosType _1)
+	public void _0024TBE(HomeSceneCustsomizePosType p1)
 	{
-		if (_0024ssb.m_custsomizeObjectInfos.Remove(_1))
+		if (_0024OSb.m_custsomizeObjectInfos.Remove(p1))
 		{
-			_0024ssb._0024uGd();
+			_0024OSb._0024wHd();
 		}
 	}
 
-	public HomeSceneCustsomizeObjectInfo _0024fAE(HomeSceneCustsomizePosType _1)
+	public HomeSceneCustsomizeObjectInfo _0024uBE(HomeSceneCustsomizePosType p1)
 	{
-		_0024ssb.m_custsomizeObjectInfos.TryGetValue(_1, out var value);
+		_0024OSb.m_custsomizeObjectInfos.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public IEnumerable<KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo>> _0024FAE()
+	public IEnumerable<KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo>> _0024UBE()
 	{
-		return _0024ssb.m_custsomizeObjectInfos;
+		return _0024OSb.m_custsomizeObjectInfos;
 	}
 
-	public void _0024gAE(HomeSceneCustsomizePosType _1, bool _1)
+	public void _0024vBE(HomeSceneCustsomizePosType p1, bool p2)
 	{
-		HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo = _0024fAE(_1);
-		if (homeSceneCustsomizeObjectInfo != null && homeSceneCustsomizeObjectInfo.HasGift != _1)
+		HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo = _0024uBE(p1);
+		if (homeSceneCustsomizeObjectInfo != null && homeSceneCustsomizeObjectInfo.HasGift != p2)
 		{
-			homeSceneCustsomizeObjectInfo.HasGift = _1;
-			_0024ssb._0024uGd();
+			homeSceneCustsomizeObjectInfo.HasGift = p2;
+			_0024OSb._0024wHd();
 		}
 	}
 
-	public void _0024GAE(int _1, int _1)
+	public void _0024VBE(int p1, int p2)
 	{
-		MusicGameSongInfo musicGameSongInfo = _0024hAE(_1);
-		musicGameSongInfo.CurrScore = _1;
-		if (_1 > musicGameSongInfo.HighestScore)
+		MusicGameSongInfo musicGameSongInfo = _0024wBE(p1);
+		musicGameSongInfo.CurrScore = p2;
+		if (p2 > musicGameSongInfo.HighestScore)
 		{
-			musicGameSongInfo.HighestScore = _1;
+			musicGameSongInfo.HighestScore = p2;
 		}
-		_0024ssb._0024uGd();
+		_0024OSb._0024wHd();
 	}
 
-	public MusicGameSongInfo _0024hAE(int _1)
+	public MusicGameSongInfo _0024wBE(int p1)
 	{
-		MusicGameSongInfo musicGameSongInfo = _0024ssb.m_musicGameSongInfos.Find((MusicGameSongInfo musicGameSongInfo2) => musicGameSongInfo2.SongId == _1);
+		MusicGameSongInfo musicGameSongInfo = _0024OSb.m_musicGameSongInfos.Find((MusicGameSongInfo musicGameSongInfo2) => musicGameSongInfo2.SongId == p1);
 		if (musicGameSongInfo == null)
 		{
 			musicGameSongInfo = new MusicGameSongInfo
 			{
-				SongId = _1
+				SongId = p1
 			};
-			_0024ssb.m_musicGameSongInfos.Add(musicGameSongInfo);
-			_0024ssb._0024uGd();
+			_0024OSb.m_musicGameSongInfos.Add(musicGameSongInfo);
+			_0024OSb._0024wHd();
 		}
 		return musicGameSongInfo;
 	}
 
-	public List<int> _0024HAE()
+	public List<int> _0024WBE()
 	{
-		return _0024ssb.m_unlockMusicGameSongIds;
+		return _0024OSb.m_unlockMusicGameSongIds;
 	}
 
-	public bool _0024iAE(int _1)
+	public bool _0024xBE(int p1)
 	{
-		if (_0024ssb.m_unlockMusicGameSongIds.Contains(_1))
+		if (_0024OSb.m_unlockMusicGameSongIds.Contains(p1))
 		{
 			return false;
 		}
-		_0024ssb.m_unlockMusicGameSongIds.Add(_1);
-		_0024ssb._0024uGd();
+		_0024OSb.m_unlockMusicGameSongIds.Add(p1);
+		_0024OSb._0024wHd();
 		return true;
 	}
 
-	public void _0024IAE(int _1)
+	public void _0024XBE(int p1)
 	{
-		_0024ssb.m_currBgmSongId = _1;
-		_0024ssb._0024uGd();
+		_0024OSb.m_currBgmSongId = p1;
+		_0024OSb._0024wHd();
 	}
 
-	public int _0024jAE()
+	public int _0024yBE()
 	{
-		return _0024ssb.m_currBgmSongId;
+		return _0024OSb.m_currBgmSongId;
 	}
 
-	public List<int> _0024JAE()
+	public List<int> _0024YBE()
 	{
-		return _0024ssb.m_unlockBgmSongIds;
+		return _0024OSb.m_unlockBgmSongIds;
 	}
 
-	public bool _0024kAE(int _1)
+	public bool _0024zBE(int p1)
 	{
-		if (_0024ssb.m_unlockBgmSongIds.Contains(_1))
+		if (_0024OSb.m_unlockBgmSongIds.Contains(p1))
 		{
 			return false;
 		}
-		_0024ssb.m_unlockBgmSongIds.Add(_1);
-		_0024ssb._0024uGd();
+		_0024OSb.m_unlockBgmSongIds.Add(p1);
+		_0024OSb._0024wHd();
 		return true;
 	}
 
-	public bool _0024KAE()
+	public bool _0024ZBE()
 	{
-		return _0024ssb.IsCollectionItems;
+		return _0024OSb.IsCollectionItems;
 	}
 
-	public void _0024lAE(bool _1)
+	public void _0024acE(bool p1)
 	{
-		_0024ssb.IsCollectionItems = _1;
-		_0024ssb._0024uGd();
+		_0024OSb.IsCollectionItems = p1;
+		_0024OSb._0024wHd();
 	}
 
-	public HomeAutoData _0024LAE()
+	public HomeAutoData _0024AcE()
 	{
-		return _0024ssb.m_autoData;
+		return _0024OSb.m_autoData;
 	}
 
-	public void _0024mAE(HomeAutoData _1)
+	public void _0024bcE(HomeAutoData p1)
 	{
-		_0024ssb.m_autoData = _1;
-		_0024ssb._0024uGd();
+		_0024OSb.m_autoData = p1;
+		_0024OSb._0024wHd();
 	}
 
-	public void _0024MAE(DateTime _1)
+	public void _0024BcE(DateTime p1)
 	{
-		_0024ssb.m_autoData.StartTime = _1;
-		_0024ssb._0024uGd();
+		_0024OSb.m_autoData.StartTime = p1;
+		_0024OSb._0024wHd();
 	}
 
-	public void _0024nAE(int _1)
+	public void _0024ccE(int p1)
 	{
-		if (!_0024ssb.m_unlockedAutoFoods.Contains(_1))
+		if (!_0024OSb.m_unlockedAutoFoods.Contains(p1))
 		{
-			_0024ssb.m_unlockedAutoFoods.Add(_1);
-			_0024ssb._0024uGd();
+			_0024OSb.m_unlockedAutoFoods.Add(p1);
+			_0024OSb._0024wHd();
 		}
 	}
 
-	public List<int> _0024NAE()
+	public List<int> _0024CcE()
 	{
-		return _0024ssb.m_unlockedAutoFoods;
+		return _0024OSb.m_unlockedAutoFoods;
 	}
 }

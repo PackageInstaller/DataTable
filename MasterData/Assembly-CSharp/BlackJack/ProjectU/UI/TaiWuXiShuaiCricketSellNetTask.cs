@@ -12,10 +12,10 @@ public sealed class TaiWuXiShuaiCricketSellNetTask : NetWorkTaskBase<TaiWuXiShua
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public TaiWuXiShuaiCricketSellNetTask(int _1, IEnumerable<long> _1)
+	public TaiWuXiShuaiCricketSellNetTask(int p1, IEnumerable<long> p2)
 	{
-		m_entryId = _1;
-		m_cricketUids = ((_1 == null) ? new List<long>() : new List<long>(_1));
+		m_entryId = p1;
+		m_cricketUids = ((p2 == null) ? new List<long>() : new List<long>(p2));
 	}
 
 	protected override bool StartNetWorking()
@@ -35,12 +35,12 @@ public sealed class TaiWuXiShuaiCricketSellNetTask : NetWorkTaskBase<TaiWuXiShua
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnAck(int _1, int _1, List<long> _1, List<BagItem> _1)
+	private void OnAck(int p1, int p2, List<long> p3, List<BagItem> p4)
 	{
-		if (_1 == m_entryId && _1 != null && m_cricketUids.SequenceEqual(_1))
+		if (p2 == m_entryId && p3 != null && m_cricketUids.SequenceEqual(p3))
 		{
-			Result = _1;
-			Rewards = _1;
+			Result = p1;
+			Rewards = p4;
 			OnTransactionComplete();
 		}
 	}

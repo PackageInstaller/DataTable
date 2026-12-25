@@ -57,17 +57,17 @@ public class RecActivityPreviewUIController : UIControllerBase
 		m_gotoBtn.AddClickListener(OnGoToBtnClick);
 	}
 
-	public void ShowPreview(ConfigDataBackFlowActivity _1, int _1)
+	public void ShowPreview(ConfigDataBackFlowActivity p1, int p2)
 	{
-		m_recBannerCtrl.SetPreviewClickReward(_1, _1);
+		m_recBannerCtrl.SetPreviewClickReward(p1, p2);
 		m_recBannerCtrl.ActionOnRecActivityPreviewReward = OnGetRewardClick;
-		ConfigDataBackFlowHeadlinesItemInfo configDataBackFlowHeadlinesItemInfo = ConfigDataLoader.Instance.GetConfigDataBackFlowHeadlinesItemInfo(_1);
+		ConfigDataBackFlowHeadlinesItemInfo configDataBackFlowHeadlinesItemInfo = ConfigDataLoader.Instance.GetConfigDataBackFlowHeadlinesItemInfo(p2);
 		if (configDataBackFlowHeadlinesItemInfo == null)
 		{
-			Debug.LogError("BackFlowHeadlinesItemInfo not found: " + _1);
+			Debug.LogError("BackFlowHeadlinesItemInfo not found: " + p2);
 			return;
 		}
-		m_recInfoId = _1;
+		m_recInfoId = p2;
 		m_iconItemPool.Deactive();
 		foreach (int dropItem in configDataBackFlowHeadlinesItemInfo.DropItems)
 		{
@@ -82,17 +82,17 @@ public class RecActivityPreviewUIController : UIControllerBase
 			commonItemIconUIController.SetItemInfo(configDataItemInfo.ItemType, configDataItemInfo.ID);
 			commonItemIconUIController.RegisterDefaultItemClick();
 		}
-		m_playTitle.SetTextSafely(ConfigDataUtils._0024MGb(configDataBackFlowHeadlinesItemInfo.PlayTitleKey));
-		m_playDesc.SetTextSafely(ConfigDataUtils._0024MGb(configDataBackFlowHeadlinesItemInfo.PlayDescKey));
+		m_playTitle.SetTextSafely(ConfigDataUtils._0024Shb(configDataBackFlowHeadlinesItemInfo.PlayTitleKey));
+		m_playDesc.SetTextSafely(ConfigDataUtils._0024Shb(configDataBackFlowHeadlinesItemInfo.PlayDescKey));
 		m_gotoBtn.SetActiveSafely(configDataBackFlowHeadlinesItemInfo.GameFunctionType != GameFunctionType.GameFunctionType_None);
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	private void OnGetRewardClick(ConfigDataBackFlowActivity _1, int _1)
+	private void OnGetRewardClick(ConfigDataBackFlowActivity p1, int p2)
 	{
 		if (ActionOnGetPreviewRewardClick != null)
 		{
-			ActionOnGetPreviewRewardClick(_1, _1);
+			ActionOnGetPreviewRewardClick(p2, p1);
 		}
 	}
 
@@ -104,12 +104,12 @@ public class RecActivityPreviewUIController : UIControllerBase
 		}
 	}
 
-	public void HidePreview(bool _1 = false)
+	public void HidePreview(bool p1 = false)
 	{
 		if (!gameObject.activeSelf)
 		{
-			_1 = true;
+			p1 = true;
 		}
-		m_mainState.SetToUIStateExtra("Close", _1);
+		m_mainState.SetToUIStateExtra("Close", p1);
 	}
 }

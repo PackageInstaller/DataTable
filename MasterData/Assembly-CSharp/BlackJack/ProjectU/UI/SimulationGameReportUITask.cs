@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SimulationGameReportUITask(string _1) : UITask("SimulationGameReportUITask")
+public sealed class SimulationGameReportUITask(string p1) : UITask("SimulationGameReportUITask")
 {
 	private SimulationGameReportUIController m_mainCtrl;
 
@@ -44,13 +44,13 @@ public sealed class SimulationGameReportUITask(string _1) : UITask("SimulationGa
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SimulationGameReportUITask StartUITask(UIIntent _1, int _1, int _1, SimulationGameOperateInfo _1, Action<bool> _1 = null)
+	public static SimulationGameReportUITask StartUITask(UIIntent p1, int p2, int p3, SimulationGameOperateInfo p4, Action<bool> p5 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "SimulationGameReportUITask");
-		uIIntentReturnable.SetParam("EntryId", _1);
-		uIIntentReturnable.SetParam("OldFameId", _1);
-		uIIntentReturnable.SetParam("OperateInfo", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) is SimulationGameReportUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "SimulationGameReportUITask");
+		uIIntentReturnable.SetParam("EntryId", p2);
+		uIIntentReturnable.SetParam("OldFameId", p3);
+		uIIntentReturnable.SetParam("OperateInfo", p4);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p5) is SimulationGameReportUITask result))
 		{
 			Debug.LogError("start SimulationGameReportUITask error! ");
 			return null;
@@ -58,16 +58,16 @@ public sealed class SimulationGameReportUITask(string _1) : UITask("SimulationGa
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ParseIntent(_1);
-		return base.OnStart(_1, _1);
+		ParseIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ParseIntent(_1);
-		return base.OnResume(_1, _1);
+		ParseIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -93,7 +93,7 @@ public sealed class SimulationGameReportUITask(string _1) : UITask("SimulationGa
 
 	protected override void UpdateDataCache()
 	{
-		m_gameInfo = GameStaticVar.gamePlayer._0024Eee(m_entryId);
+		m_gameInfo = GameStaticVar.gamePlayer._0024nfe(m_entryId);
 	}
 
 	protected override void InitAllUIControllers()
@@ -120,9 +120,9 @@ public sealed class SimulationGameReportUITask(string _1) : UITask("SimulationGa
 		m_mainCtrl.UpdateReportDisplay(m_operateInfo, m_gameInfo, m_oldFameId);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: true), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
-				m_mainCtrl.ShowRelatedFx(_1: true);
+				m_mainCtrl.ShowRelatedFx(p1: true);
 			});
 		}
 		else
@@ -139,7 +139,7 @@ public sealed class SimulationGameReportUITask(string _1) : UITask("SimulationGa
 		}
 	}
 
-	private void OnCloseClicked(UIControllerBase _1)
+	private void OnCloseClicked(UIControllerBase p1)
 	{
 		if (!(m_mainCtrl == null) && !m_mainCtrl.ShowLevelUp())
 		{
@@ -152,20 +152,20 @@ public sealed class SimulationGameReportUITask(string _1) : UITask("SimulationGa
 		ReturnPrevUITask();
 		if (m_mainCtrl != null)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess p1, bool p2) =>
 			{
 				Pause();
 			});
 		}
 	}
 
-	private void ParseIntent(UIIntent _1)
+	private void ParseIntent(UIIntent p1)
 	{
-		if (_1 != null && _1 is UIIntentReturnable uIIntentReturnable)
+		if (p1 != null && p1 is UIIntentReturnable uIIntentReturnable)
 		{
 			m_entryId = uIIntentReturnable.GetStructParam<int>("EntryId");
 			m_oldFameId = uIIntentReturnable.GetStructParam<int>("OldFameId");
-			m_gameInfo = GameStaticVar.gamePlayer._0024Eee(m_entryId);
+			m_gameInfo = GameStaticVar.gamePlayer._0024nfe(m_entryId);
 			m_operateInfo = uIIntentReturnable.GetClassParam<SimulationGameOperateInfo>("OperateInfo");
 		}
 	}

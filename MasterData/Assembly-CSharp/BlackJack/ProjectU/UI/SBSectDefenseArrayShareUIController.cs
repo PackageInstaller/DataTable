@@ -61,31 +61,31 @@ public class SBSectDefenseArrayShareUIController : UIControllerBase
 		m_btnImport.AddClickListener(OnImportBtnClick);
 	}
 
-	public void ShowUI(bool _1, string _1, string _1)
+	public void ShowUI(bool p1, string p2, string p3)
 	{
-		m_pureShareCode = _1;
-		UserSummary userSummary = GameStaticVar.gamePlayer._0024gyD();
+		m_pureShareCode = p2;
+		UserSummary userSummary = GameStaticVar.gamePlayer._0024izD();
 		if (userSummary != null)
 		{
-			_1 = string.Format(StringTableId.StringTableId_SBSectShareCode.GetString().Replace("\\n", "\n"), userSummary.Name, _1, _1);
+			p2 = string.Format(StringTableId.StringTableId_SBSectShareCode.GetString().Replace("\\n", "\n"), userSummary.Name, p3, p2);
 			string format = StringTableId.StringTableId_SBSectShareCode2.GetString().Replace("\\n", "\n");
-			m_pureShareCodeFormat = string.Format(format, userSummary.Name, _1, m_pureShareCode);
+			m_pureShareCodeFormat = string.Format(format, userSummary.Name, p3, m_pureShareCode);
 		}
-		m_inputField.text = (_1 ? _1 : string.Empty);
-		m_inputField.interactable = !_1;
-		m_codeText.supportRichText = _1;
-		m_switchState.SetToUIStateExtra(_1 ? "Export" : "Import");
+		m_inputField.text = (p1 ? p2 : string.Empty);
+		m_inputField.interactable = !p1;
+		m_codeText.supportRichText = p1;
+		m_switchState.SetToUIStateExtra(p1 ? "Export" : "Import");
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			m_inputField.text = string.Empty;
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

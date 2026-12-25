@@ -6,9 +6,9 @@ using Newtonsoft.Json.Linq;
 
 public static class PocoListenerUtils
 {
-	public static void SubscribePocoListeners(RPCParser _1, PocoListenersBase _1)
+	public static void SubscribePocoListeners(RPCParser p1, PocoListenersBase p2)
 	{
-		MethodInfo[] methods = _1.GetType().GetMethods(BindingFlags.Instance | BindingFlags.Public);
+		MethodInfo[] methods = p2.GetType().GetMethods(BindingFlags.Instance | BindingFlags.Public);
 		HashSet<string> hashSet = new HashSet<string>();
 		MethodInfo[] array = methods;
 		foreach (MethodInfo methodInfo in array)
@@ -16,26 +16,26 @@ public static class PocoListenerUtils
 			PocoMethodAttribute customAttribute = methodInfo.GetCustomAttribute<PocoMethodAttribute>();
 			if (customAttribute != null)
 			{
-				_1.addListener(_1, customAttribute.Name, methodInfo);
+				p1.addListener(p2, customAttribute.Name, methodInfo);
 				if (!hashSet.Add(customAttribute.Name))
 				{
-					Debug.LogError("Attempt to add non-unique Poco listener: `" + customAttribute.Name + "`, please check attributes of listeners at `" + _1.GetType().Name + "`");
+					Debug.LogError("Attempt to add non-unique Poco listener: `" + customAttribute.Name + "`, please check attributes of listeners at `" + p2.GetType().Name + "`");
 				}
 			}
 		}
 	}
 
-	public static object HandleInvocation(Dictionary<string, (object instance, MethodInfo method)> _1, Dictionary<string, object> _1)
+	public static object HandleInvocation(Dictionary<string, (object instance, MethodInfo method)> p1, Dictionary<string, object> p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("listeners", "To use `poco.invoke()`, please assign object of class derived from PocoListenersBase to field at `PocoManager`");
 		}
-		JObject jObject = (JObject)_1.get_Item("params");
+		JObject jObject = (JObject)p2.get_Item("params");
 		string text = jObject.get_Item("listener").ToObject<string>();
-		if (!_1.TryGetValue(text, out (object, MethodInfo) value))
+		if (!p1.TryGetValue(text, out (object, MethodInfo) value))
 		{
-			throw new NotImplementedException("Listener method for `" + text + "` marked with `PocoMethodAttribute` was not found at `" + _1.GetType().Name + "`");
+			throw new NotImplementedException("Listener method for `" + text + "` marked with `PocoMethodAttribute` was not found at `" + p1.GetType().Name + "`");
 		}
 		(object, MethodInfo) tuple = value;
 		object item = tuple.Item1;
@@ -44,14 +44,14 @@ public static class PocoListenerUtils
 		return item2.Invoke(item, invocationArgs);
 	}
 
-	private static object[] GetInvocationArgs(JObject _1, MethodInfo _1)
+	private static object[] GetInvocationArgs(JObject p1, MethodInfo p2)
 	{
-		ParameterInfo[] parameters = _1.GetParameters();
-		if (!_1.TryGetValue("data", out var value))
+		ParameterInfo[] parameters = p2.GetParameters();
+		if (!p1.TryGetValue("data", out var value))
 		{
 			if (parameters.Length != 0)
 			{
-				throw new ArgumentException($"Signature mismatch of method `{_1}`: " + "expected 0 arguments in listener, " + $"received {parameters.Length} arguments");
+				throw new ArgumentException($"Signature mismatch of method `{p2}`: " + "expected 0 arguments in listener, " + $"received {parameters.Length} arguments");
 			}
 			return Array.Empty<object>();
 		}
@@ -64,7 +64,7 @@ public static class PocoListenerUtils
 			JToken jToken = value.get_Item((object)name);
 			if (jToken == null)
 			{
-				throw new ArgumentException($"Signature mismatch of method `{_1}`: " + "excess parameter `" + name + "` in listener");
+				throw new ArgumentException($"Signature mismatch of method `{p2}`: " + "excess parameter `" + name + "` in listener");
 			}
 			try
 			{
@@ -74,12 +74,12 @@ public static class PocoListenerUtils
 			}
 			catch (JsonReaderException innerException)
 			{
-				throw new ArgumentException($"Signature mismatch of method `{_1}`: " + "parameter `" + name + "` type mismatch: " + $"tried to parse received value `{jToken}`, " + "with type `" + parameterInfo.ParameterType.Name + "` at listener", innerException);
+				throw new ArgumentException($"Signature mismatch of method `{p2}`: " + "parameter `" + name + "` type mismatch: " + $"tried to parse received value `{jToken}`, " + "with type `" + parameterInfo.ParameterType.Name + "` at listener", innerException);
 			}
 		}
 		if (hashSet.Count > 0)
 		{
-			throw new ArgumentException($"Signature mismatch of method `{_1}`: " + "missing parameters in listener: `" + string.Join(", ", hashSet) + "`");
+			throw new ArgumentException($"Signature mismatch of method `{p2}`: " + "missing parameters in listener: `" + string.Join(", ", hashSet) + "`");
 		}
 		return list.ToArray();
 	}

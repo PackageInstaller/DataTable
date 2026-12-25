@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common.Components.Base;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ImmediateGradeSuccessUITask(string _1) : UITask(typeof(ImmediateGradeSuccessUITask).Name)
+public sealed class ImmediateGradeSuccessUITask(string p1) : UITask(typeof(ImmediateGradeSuccessUITask).Name)
 {
 	private ImmediateGradeSuccessUIController m_mainCtrl;
 
@@ -39,12 +39,12 @@ public sealed class ImmediateGradeSuccessUITask(string _1) : UITask(typeof(Immed
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ImmediateGradeSuccessUITask StartTask(StaticActor _1, List<FuncItemInfo> _1)
+	public static ImmediateGradeSuccessUITask StartTask(StaticActor p1, List<FuncItemInfo> p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ImmediateGradeSuccessUITask).Name);
-		uIIntentCustom.SetParam("Actor", _1);
-		uIIntentCustom.SetParam("FuncItemInfos", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is ImmediateGradeSuccessUITask result))
+		uIIntentCustom.SetParam("Actor", p1);
+		uIIntentCustom.SetParam("FuncItemInfos", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is ImmediateGradeSuccessUITask result))
 		{
 			Debug.LogError("start ImmediateGradeSuccessUITask error! ");
 			return null;
@@ -52,10 +52,10 @@ public sealed class ImmediateGradeSuccessUITask(string _1) : UITask(typeof(Immed
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -68,10 +68,10 @@ public sealed class ImmediateGradeSuccessUITask(string _1) : UITask(typeof(Immed
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -122,7 +122,7 @@ public sealed class ImmediateGradeSuccessUITask(string _1) : UITask(typeof(Immed
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIState(), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateUIState(), p2: true, (UIProcess p1, bool p2) =>
 			{
 			});
 		}
@@ -133,18 +133,18 @@ public sealed class ImmediateGradeSuccessUITask(string _1) : UITask(typeof(Immed
 	{
 	}
 
-	private void ImmediateGradeSuccessUITask_OnBack(UIControllerBase _1)
+	private void ImmediateGradeSuccessUITask_OnBack(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIState(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_actor = uIIntentCustom.GetClassParam<StaticActor>("Actor");
 			m_funcLst = uIIntentCustom.GetClassParam<List<FuncItemInfo>>("FuncItemInfos");

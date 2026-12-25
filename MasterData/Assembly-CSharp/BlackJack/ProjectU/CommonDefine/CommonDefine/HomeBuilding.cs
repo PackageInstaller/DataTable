@@ -36,17 +36,17 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 	{
 	}
 
-	protected HomeBuilding(int _1, int _1, DateTime _1)
+	protected HomeBuilding(int p1, int p2, DateTime p3)
 	{
-		Id = _1;
-		Level = _1;
-		m_levelUpEndTime = _1;
-		m_config = ConfigDataLoader.Instance.GetConfigDataHomeBuildingInfo(_1);
+		Id = p1;
+		Level = p2;
+		m_levelUpEndTime = p3;
+		m_config = ConfigDataLoader.Instance.GetConfigDataHomeBuildingInfo(p1);
 	}
 
-	public virtual void InitFromConfig(HomeBuildingType _1, params object[] _1)
+	public virtual void InitFromConfig(HomeBuildingType p1, params object[] p2)
 	{
-		int confIdByType = GetConfIdByType(_1);
+		int confIdByType = GetConfIdByType(p1);
 		if (confIdByType != -1)
 		{
 			Id = confIdByType;
@@ -58,12 +58,12 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 		}
 	}
 
-	public void InitFromGenerics(int _1, int _1, DateTime _1)
+	public void InitFromGenerics(int p1, int p2, DateTime p3)
 	{
-		Id = _1;
-		Level = _1;
-		LevelUpEndTime = _1;
-		m_config = ConfigDataLoader.Instance.GetConfigDataHomeBuildingInfo(_1);
+		Id = p1;
+		Level = p2;
+		LevelUpEndTime = p3;
+		m_config = ConfigDataLoader.Instance.GetConfigDataHomeBuildingInfo(p1);
 	}
 
 	public int GetId()
@@ -76,9 +76,9 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 		return m_config.BuildingType;
 	}
 
-	public HomeBuildingState GetState(DateTime _1)
+	public HomeBuildingState GetState(DateTime p1)
 	{
-		if (IsLevelUpTimeEnd(_1))
+		if (IsLevelUpTimeEnd(p1))
 		{
 			return HomeBuildingState.LevelUpTimeEnd;
 		}
@@ -128,18 +128,18 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 		return m_levelUpEndTime;
 	}
 
-	public bool IsLevelUpTimeEnd(DateTime _1)
+	public bool IsLevelUpTimeEnd(DateTime p1)
 	{
 		if (!IsInLevelUp())
 		{
 			return false;
 		}
-		return _1 >= GetLevelUpEndTime();
+		return p1 >= GetLevelUpEndTime();
 	}
 
-	public void StartUpgrade(DateTime _1)
+	public void StartUpgrade(DateTime p1)
 	{
-		m_levelUpEndTime = _1;
+		m_levelUpEndTime = p1;
 		SetDirty();
 	}
 
@@ -168,11 +168,11 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 		}
 	}
 
-	public void GmSetLevel(int _1)
+	public void GmSetLevel(int p1)
 	{
-		if (_1 != Level)
+		if (p1 != Level)
 		{
-			Level = _1;
+			Level = p1;
 			m_levelUpEndTime = DateTime.MinValue;
 			OnHomeBuildingUpgradeCompleted();
 			SetDirty();
@@ -199,41 +199,41 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 		IEnumerable<HomeBuildingFunctionInfo> homeBuildingFunctionInfosByLevel = ConfigDataLoader.Instance.GetHomeBuildingFunctionInfosByLevel(GetBuildingType(), level);
 		if (homeBuildingFunctionInfosByLevel == null)
 		{
-			DebugUtility._0024rdb("GetConfigDataBuildingLevelFuncInfo failed, ID={0}", Id);
+			DebugUtility._0024WDb("GetConfigDataBuildingLevelFuncInfo failed, ID={0}", Id);
 			return ComponentConstDefine.Home.EmptyRectificationParams;
 		}
-		List<RectificationParam>  = null;
+		List<RectificationParam> p = null;
 		foreach (HomeBuildingFunctionInfo item in homeBuildingFunctionInfosByLevel)
 		{
 			switch (item.FuncType)
 			{
 			case HomeBuildingFuncType.HomeBuildingFuncType_Regret:
-				LogicTools._0024pGb(ref );
-				.Add(new RectificationParam
+				LogicTools._0024vhb(ref p);
+				p.Add(new RectificationParam
 				{
 					Type = RectificationFunctionType.AddRegretChess,
 					P1 = item.P1
 				});
 				break;
 			case HomeBuildingFuncType.HomeBuildingFuncType_DelegateMission:
-				LogicTools._0024pGb(ref );
-				.Add(new RectificationParam
+				LogicTools._0024vhb(ref p);
+				p.Add(new RectificationParam
 				{
 					Type = RectificationFunctionType.AddDelegateSlotCount,
 					P1 = item.P1
 				});
 				break;
 			case HomeBuildingFuncType.HomeBuildingFuncType_SecretsDailySweep:
-				LogicTools._0024pGb(ref );
-				.Add(new RectificationParam
+				LogicTools._0024vhb(ref p);
+				p.Add(new RectificationParam
 				{
 					Type = RectificationFunctionType.AddSecretsSweepCount,
 					P1 = item.P1
 				});
 				break;
 			case HomeBuildingFuncType.HomeBuildingFuncType_Prestige:
-				LogicTools._0024pGb(ref );
-				.Add(new RectificationParam
+				LogicTools._0024vhb(ref p);
+				p.Add(new RectificationParam
 				{
 					Type = RectificationFunctionType.AddCurrencyDailyLimit,
 					P1 = 6,
@@ -241,16 +241,16 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 				});
 				break;
 			case HomeBuildingFuncType.HomeBuildingFuncType_Mountain:
-				LogicTools._0024pGb(ref );
-				.Add(new RectificationParam
+				LogicTools._0024vhb(ref p);
+				p.Add(new RectificationParam
 				{
 					Type = RectificationFunctionType.AddMountainBossFree,
 					P1 = item.P1
 				});
 				break;
 			case HomeBuildingFuncType.HomeBuildingFuncType_OldWorldCoin2:
-				LogicTools._0024pGb(ref );
-				.Add(new RectificationParam
+				LogicTools._0024vhb(ref p);
+				p.Add(new RectificationParam
 				{
 					Type = RectificationFunctionType.AddCurrencyDailyLimit,
 					P1 = 34,
@@ -258,8 +258,8 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 				});
 				break;
 			case HomeBuildingFuncType.HomeBuildingFuncType_EnergyBoxIncMaxLimit:
-				LogicTools._0024pGb(ref );
-				.Add(new RectificationParam
+				LogicTools._0024vhb(ref p);
+				p.Add(new RectificationParam
 				{
 					Type = RectificationFunctionType.AddEnergyBoxLimit,
 					P1 = item.P1
@@ -267,22 +267,22 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 				break;
 			}
 		}
-		if ( != null)
+		if (p != null)
 		{
-			return ;
+			return p;
 		}
 		return ComponentConstDefine.Home.EmptyRectificationParams;
 	}
 
-	private int GetConfIdByType(HomeBuildingType _1)
+	private int GetConfIdByType(HomeBuildingType p1)
 	{
-		if (_1 == HomeBuildingType.HomeBuildingType_None)
+		if (p1 == HomeBuildingType.HomeBuildingType_None)
 		{
 			return 0;
 		}
 		foreach (KeyValuePair<int, ConfigDataHomeBuildingInfo> item in ConfigDataLoader.Instance.GetAllConfigDataHomeBuildingInfo())
 		{
-			if (item.Value.BuildingType == _1)
+			if (item.Value.BuildingType == p1)
 			{
 				return item.Value.ID;
 			}
@@ -298,8 +298,8 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 		}
 	}
 
-	public void RegisterUpdateEvent(Action _1)
+	public void RegisterUpdateEvent(Action p1)
 	{
-		EventOnUpdate += _1;
+		EventOnUpdate += p1;
 	}
 }

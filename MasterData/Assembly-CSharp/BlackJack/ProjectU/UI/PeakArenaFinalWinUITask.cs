@@ -39,29 +39,29 @@ public class PeakArenaFinalWinUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PeakArenaFinalWinUITask StartTask(BattleResultDataCollection _1, Action _1 = null)
+	public static PeakArenaFinalWinUITask StartTask(BattleResultDataCollection p1, Action p2 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("PeakArenaFinalWinUITask");
-		uIIntentCustom.SetParam("Collection", _1);
-		uIIntentCustom.SetParam("actionOnEnd", _1);
-		return UIManager.Instance.StartUITask(uIIntentCustom, true) as PeakArenaFinalWinUITask;
+		uIIntentCustom.SetParam("Collection", p1);
+		uIIntentCustom.SetParam("actionOnEnd", p2);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as PeakArenaFinalWinUITask;
 	}
 
-	public PeakArenaFinalWinUITask(string _1)
+	public PeakArenaFinalWinUITask(string p1)
 		: base("PeakArenaFinalWinUITask")
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -95,12 +95,12 @@ public class PeakArenaFinalWinUITask : UITask
 		base.OnStop();
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_collection = _1.GetClassParam<BattleResultDataCollection>("Collection");
-			m_actionOnEnd = _1.GetClassParam<Action>("actionOnEnd");
+			m_collection = p1.GetClassParam<BattleResultDataCollection>("Collection");
+			m_actionOnEnd = p1.GetClassParam<Action>("actionOnEnd");
 		}
 	}
 

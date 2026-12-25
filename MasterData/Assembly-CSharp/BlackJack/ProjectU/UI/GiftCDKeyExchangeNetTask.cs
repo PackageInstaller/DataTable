@@ -9,10 +9,10 @@ public sealed class GiftCDKeyExchangeNetTask : NetWorkTaskBase
 
 	public int ResultDetail { get; protected set; }
 
-	public GiftCDKeyExchangeNetTask(string _1)
+	public GiftCDKeyExchangeNetTask(string p1)
 	{
 		m_autoRetry = false;
-		m_cdStr = _1;
+		m_cdStr = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,10 +39,10 @@ public sealed class GiftCDKeyExchangeNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendGiftCDKeyExchangeReq(m_cdStr);
 	}
 
-	private void OnGiftCDKeyExchangeAck(int _1, int _1)
+	private void OnGiftCDKeyExchangeAck(int p1, int p2)
 	{
-		Result = _1;
-		ResultDetail = _1;
+		Result = p1;
+		ResultDetail = p2;
 		OnTransactionComplete();
 	}
 }

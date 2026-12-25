@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Battle;
 
 public abstract class CutSceneLoader : BattleStateLoader
 {
-	protected override void OnStartLoad(object[] _1)
+	protected override void OnStartLoad(object[] p1)
 	{
 		if (MonoSingleton<VirtualCameraShake>.HasInstance())
 		{
@@ -18,14 +18,14 @@ public abstract class CutSceneLoader : BattleStateLoader
 		BattleSceneActorManager.Instance.ClearDeadList();
 		BattleSceneActorManager.Instance.RemoveAllSceneActor();
 		BattleActorInfoManager.Instance.RemoveAllBattleActorInfo();
-		BattlePerformUITask.Instance.ShowOrHideSceneBloodWithBattleEvent(false);
-		Singleton<BattleSceneManager>.Instance.ShowOrHideAllTreasureBox(_1: false);
+		BattlePerformUITask.Instance.ShowOrHideSceneBloodWithBattleEvent(p1: false);
+		Singleton<BattleSceneManager>.Instance.ShowOrHideAllTreasureBox(p1: false);
 		BattleActorInfoManager.Instance.InitBattleActorInfos(m_battleState.battleInstance);
 		BattleSceneActorManager.Instance.Initialize(m_battleState.battleInstance);
-		Singleton<BattleSceneManager>.Instance.UpdateBattleSceneCamera(m_battleState.battleInstance, _1: true);
-		Singleton<BattleSceneGridManager>.Instance.AbsolutelyShowOrHideGridEffect(_1: false);
+		Singleton<BattleSceneManager>.Instance.UpdateBattleSceneCamera(m_battleState.battleInstance, p2: true);
+		Singleton<BattleSceneGridManager>.Instance.AbsolutelyShowOrHideGridEffect(p1: false);
 		DialogUITask.DialogRecordClear();
-		SetActorCutSceneIdle(_1: true);
+		SetActorCutSceneIdle(p1: true);
 		LoadEnd();
 		if (m_battleState.battleSceneConfig != null)
 		{
@@ -34,12 +34,12 @@ public abstract class CutSceneLoader : BattleStateLoader
 			AudioPlayUtility.PlayBackGroundMusic("BGM_None");
 			if (m_battleState.battleSceneConfig.IsCanSkipSceneAction)
 			{
-				Singleton<EventManager>.Instance._0024vNb(EventID.Battle_ShowSkipCutSceneButton);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Battle_ShowSkipCutSceneButton);
 			}
 		}
 	}
 
-	protected override void OnStartUnload(object[] _1)
+	protected override void OnStartUnload(object[] p1)
 	{
 		if (MonoSingleton<VirtualCameraShake>.HasInstance())
 		{
@@ -51,7 +51,7 @@ public abstract class CutSceneLoader : BattleStateLoader
 		}
 		DialogSkipBoxUITask.CloseDialogueSkipBox();
 		DialogUITask.DialogRecordClear();
-		Singleton<TimeScaleManager>.Instance.SetIgnorePerformTimeScale(_1: false);
+		Singleton<TimeScaleManager>.Instance.SetIgnorePerformTimeScale(p1: false);
 		if (BattleStaticVar.isCutsceneExcuting)
 		{
 			Singleton<GameCutSceneManager>.Instance.ExecuteCutSceneEnd();
@@ -62,22 +62,22 @@ public abstract class CutSceneLoader : BattleStateLoader
 			MonoSingleton<BattleSceneCameraManager>.Instance.SetFollowActor(null);
 			DialogUITask.PauseUITask();
 			Singleton<BattleSceneManager>.Instance.ToggleScene(MapType.E_MAIN);
-			Singleton<EventManager>.Instance._0024vNb(EventID.Battle_HideSkipCutSceneButton);
-			SetActorCutSceneIdle(_1: false);
+			Singleton<EventManager>.Instance._0024bOb(EventID.Battle_HideSkipCutSceneButton);
+			SetActorCutSceneIdle(p1: false);
 			UnloadEnd();
 		}
 		else
 		{
-			SetActorCutSceneIdle(_1: false);
+			SetActorCutSceneIdle(p1: false);
 			if (m_battleState.battleSceneConfig.IsCanSkipSceneAction)
 			{
-				Singleton<EventManager>.Instance._0024vNb(EventID.Battle_HideSkipCutSceneButton);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Battle_HideSkipCutSceneButton);
 			}
 			UnloadEnd();
 		}
 	}
 
-	private void SetActorCutSceneIdle(bool _1)
+	private void SetActorCutSceneIdle(bool p1)
 	{
 		foreach (BattleSceneActor sceneActor in BattleSceneActorManager.Instance.GetSceneActors(ActorType.Actor))
 		{
@@ -85,7 +85,7 @@ public abstract class CutSceneLoader : BattleStateLoader
 			{
 				continue;
 			}
-			if (_1)
+			if (p1)
 			{
 				string storyIdle = sceneActor.BattleActorInfo.CharacterShowInfo.StoryIdle;
 				if (!string.IsNullOrEmpty(storyIdle))

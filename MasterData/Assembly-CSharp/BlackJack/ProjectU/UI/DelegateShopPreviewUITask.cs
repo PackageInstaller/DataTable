@@ -38,11 +38,11 @@ public class DelegateShopPreviewUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static DelegateShopPreviewUITask StartTask(Dictionary<int, DelegateDistrictInfo> _1)
+	public static DelegateShopPreviewUITask StartTask(Dictionary<int, DelegateDistrictInfo> p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(DelegateShopPreviewUITask).Name);
-		uIIntentCustom.SetParam("districtInfoMap", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is DelegateShopPreviewUITask result))
+		uIIntentCustom.SetParam("districtInfoMap", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is DelegateShopPreviewUITask result))
 		{
 			Debug.LogError("start DelegateShopPreviewUITask error! ");
 			return null;
@@ -50,27 +50,27 @@ public class DelegateShopPreviewUITask : UITask
 		return result;
 	}
 
-	public DelegateShopPreviewUITask(string _1)
-		: base(_1)
+	public DelegateShopPreviewUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_districtInfoMap = _1.GetClassParam<Dictionary<int, DelegateDistrictInfo>>("districtInfoMap");
+		m_districtInfoMap = p1.GetClassParam<Dictionary<int, DelegateDistrictInfo>>("districtInfoMap");
 	}
 
 	protected override void InitAllUIControllers()

@@ -19,10 +19,10 @@ public class TianDiZhanJiChallengeLevelDescUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void RefreshView(int _1)
+	public void RefreshView(int p1)
 	{
-		m_levelText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TianDiZhanJiChallengeLevelDesc), _1.ToString());
-		int num = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiLevelScoreInfo(_1).ScoreMulti / 100;
+		m_levelText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_TianDiZhanJiChallengeLevelDesc), p1.ToString());
+		int num = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiLevelScoreInfo(p1).ScoreMulti / 100;
 		m_scoreText.text = $"+{num}%";
 	}
 }

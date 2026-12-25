@@ -10,9 +10,9 @@ namespace BlackJack.ProjectU.UI;
 
 public static class LianYaoHelper
 {
-	public static Sprite GetMatIconById(int _1)
+	public static Sprite GetMatIconById(int p1)
 	{
-		return AssetUtility.GetSprite(ConfigDataLoader.Instance.GetConfigDataRefineDemonMaterialInfo(_1).HeadImage);
+		return AssetUtility.GetSprite(ConfigDataLoader.Instance.GetConfigDataRefineDemonMaterialInfo(p1).HeadImage);
 	}
 
 	public static int GetEntryId()
@@ -22,13 +22,13 @@ public static class LianYaoHelper
 
 	public static int GetOverFireSeconds()
 	{
-		return ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_LianYaoFireOverdoseTime) / 1000;
+		return ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_LianYaoFireOverdoseTime) / 1000;
 	}
 
-	public static void FinishGameReq(RefineDemonGameInstance _1, Action<bool> _1 = null)
+	public static void FinishGameReq(RefineDemonGameInstance p1, Action<bool> p2 = null)
 	{
-		YunShanRefineDemonSingleGameStatistic yunShanRefineDemonSingleGameStatistic = _1._0024msc();
-		YunShanLianYaoFinishGameNetTask yunShanLianYaoFinishGameNetTask = new YunShanLianYaoFinishGameNetTask(_1.m_context.m_entryId, yunShanRefineDemonSingleGameStatistic);
+		YunShanRefineDemonSingleGameStatistic p3 = p1._0024gtc();
+		YunShanLianYaoFinishGameNetTask yunShanLianYaoFinishGameNetTask = new YunShanLianYaoFinishGameNetTask(p1.m_context.m_entryId, p3);
 		yunShanLianYaoFinishGameNetTask.EventOnStop += (Task task) =>
 		{
 			YunShanLianYaoFinishGameNetTask yunShanLianYaoFinishGameNetTask2 = task as YunShanLianYaoFinishGameNetTask;
@@ -45,9 +45,9 @@ public static class LianYaoHelper
 			{
 				obj = true;
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(obj);
+				p2(obj);
 			}
 		};
 		yunShanLianYaoFinishGameNetTask.Start();
@@ -61,7 +61,7 @@ public static class LianYaoHelper
 		{
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024DFD(entryIdByActivity, configDataYunShanEntryInfo.UnlockRefineDemonEventId);
+		return GameStaticVar.gamePlayer._0024FGD(entryIdByActivity, configDataYunShanEntryInfo.UnlockRefineDemonEventId);
 	}
 
 	private static bool HasMissionCompletedWaitConfirm()
@@ -70,16 +70,16 @@ public static class LianYaoHelper
 		ConfigDataRefineDemonEntryInfo configDataRefineDemonEntryInfo = ConfigDataLoader.Instance.GetConfigDataRefineDemonEntryInfo(entryId);
 		foreach (int infoMission in configDataRefineDemonEntryInfo.InfoMissions)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(infoMission);
-			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024oyD(infoMission);
+			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024ije())
 			{
 				return true;
 			}
 		}
 		foreach (int challengeMission in configDataRefineDemonEntryInfo.ChallengeMissions)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = GameStaticVar.gamePlayer._0024mxD(challengeMission);
-			if (iLBGamePlayerProcessingMissionBase2 != null && iLBGamePlayerProcessingMissionBase2._0024tHe())
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = GameStaticVar.gamePlayer._0024oyD(challengeMission);
+			if (iLBGamePlayerProcessingMissionBase2 != null && iLBGamePlayerProcessingMissionBase2._0024ije())
 			{
 				return true;
 			}
@@ -91,28 +91,28 @@ public static class LianYaoHelper
 	{
 		if (!IsLianYaoOpen())
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Mission, 0);
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Daily, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Mission, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Daily, 0);
 			return false;
 		}
 		bool flag = HasMissionCompletedWaitConfirm();
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Mission, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Mission, flag ? 1 : 0);
 		bool flag2 = true;
 		int dayOfYear = GameStaticVar.playerContext.GetCurrServerTime().DayOfYear;
-		int  = 0;
-		if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.EnterLianYaoDayRedPointParam, out ))
+		int p = 0;
+		if (GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.EnterLianYaoDayRedPointParam, out p))
 		{
-			if ( == 0)
+			if (p == 0)
 			{
 				flag2 = false;
 			}
-			flag2 =  == dayOfYear;
+			flag2 = p == dayOfYear;
 		}
 		else
 		{
 			flag2 = false;
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Daily, (!flag2) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Daily, (!flag2) ? 1 : 0);
 		if (!flag)
 		{
 			return !flag2;

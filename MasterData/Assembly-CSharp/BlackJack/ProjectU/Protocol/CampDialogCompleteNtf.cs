@@ -105,15 +105,15 @@ public sealed class CampDialogCompleteNtf : IMessage<CampDialogCompleteNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public CampDialogCompleteNtf(CampDialogCompleteNtf _1)
+	public CampDialogCompleteNtf(CampDialogCompleteNtf p1)
 		: this()
 	{
-		OperationInCampId_ = _1.OperationInCampId_;
-		RefreshInCampId_ = _1.RefreshInCampId_;
-		CharInCampId_ = _1.CharInCampId_;
-		SelectIndex_ = _1.SelectIndex_;
-		Rewards_ = _1.Rewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		OperationInCampId_ = p1.OperationInCampId_;
+		RefreshInCampId_ = p1.RefreshInCampId_;
+		CharInCampId_ = p1.CharInCampId_;
+		SelectIndex_ = p1.SelectIndex_;
+		Rewards_ = p1.Rewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class CampDialogCompleteNtf : IMessage<CampDialogCompleteNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CampDialogCompleteNtf);
+		return Equals(p1 as CampDialogCompleteNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CampDialogCompleteNtf _1)
+	public bool Equals(CampDialogCompleteNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (OperationInCampId != _1.OperationInCampId)
+		if (OperationInCampId != p1.OperationInCampId)
 		{
 			return false;
 		}
-		if (RefreshInCampId != _1.RefreshInCampId)
+		if (RefreshInCampId != p1.RefreshInCampId)
 		{
 			return false;
 		}
-		if (CharInCampId != _1.CharInCampId)
+		if (CharInCampId != p1.CharInCampId)
 		{
 			return false;
 		}
-		if (SelectIndex != _1.SelectIndex)
+		if (SelectIndex != p1.SelectIndex)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class CampDialogCompleteNtf : IMessage<CampDialogCompleteNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (OperationInCampId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(OperationInCampId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(OperationInCampId);
 		}
 		if (RefreshInCampId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(RefreshInCampId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(RefreshInCampId);
 		}
 		if (CharInCampId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharInCampId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharInCampId);
 		}
 		if (SelectIndex != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SelectIndex);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SelectIndex);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,56 +255,56 @@ public sealed class CampDialogCompleteNtf : IMessage<CampDialogCompleteNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CampDialogCompleteNtf _1)
+	public void MergeFrom(CampDialogCompleteNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.OperationInCampId != 0)
+			if (p1.OperationInCampId != 0)
 			{
-				OperationInCampId = _1.OperationInCampId;
+				OperationInCampId = p1.OperationInCampId;
 			}
-			if (_1.RefreshInCampId != 0)
+			if (p1.RefreshInCampId != 0)
 			{
-				RefreshInCampId = _1.RefreshInCampId;
+				RefreshInCampId = p1.RefreshInCampId;
 			}
-			if (_1.CharInCampId != 0)
+			if (p1.CharInCampId != 0)
 			{
-				CharInCampId = _1.CharInCampId;
+				CharInCampId = p1.CharInCampId;
 			}
-			if (_1.SelectIndex != 0)
+			if (p1.SelectIndex != 0)
 			{
-				SelectIndex = _1.SelectIndex;
+				SelectIndex = p1.SelectIndex;
 			}
-			Rewards_.Add(_1.Rewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Rewards_.Add(p1.Rewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				OperationInCampId = _1.ReadInt32();
+				OperationInCampId = p1.ReadInt32();
 				break;
 			case 16u:
-				RefreshInCampId = _1.ReadInt32();
+				RefreshInCampId = p1.ReadInt32();
 				break;
 			case 24u:
-				CharInCampId = _1.ReadInt32();
+				CharInCampId = p1.ReadInt32();
 				break;
 			case 32u:
-				SelectIndex = _1.ReadInt32();
+				SelectIndex = p1.ReadInt32();
 				break;
 			case 42u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			}
 		}

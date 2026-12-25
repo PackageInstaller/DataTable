@@ -20,11 +20,11 @@ public class WorldMapMirrorState : WorldMapHappenStateBase
 			Debug.LogError("in WorldMapMirrorState, error !");
 			return;
 		}
-		MonoSingleton<WorldMapCameraManager>.Instance.LockCamera(_1: false);
-		IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(m_wayPointInfo.m_id);
-		m_playerContext.GamePlayer._0024jWD(m_preWayPointInfo.m_id);
+		MonoSingleton<WorldMapCameraManager>.Instance.LockCamera(p1: false);
+		IPointNode p = m_playerContext.GamePlayer._0024lXD(m_wayPointInfo.m_id);
+		m_playerContext.GamePlayer._0024lXD(m_preWayPointInfo.m_id);
 		instance.Pause();
-		m_mirrorUITask = WorldMirrorUITask.StartTask(instance.CurrentIntent, pointNode, MirrorEnd);
+		m_mirrorUITask = WorldMirrorUITask.StartTask(instance.CurrentIntent, p, MirrorEnd);
 		base.OnEnter();
 	}
 

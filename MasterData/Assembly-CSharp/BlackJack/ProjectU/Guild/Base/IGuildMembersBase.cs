@@ -5,51 +5,51 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildMembersBase
 {
-	IEnumerable<GuildMemberInfo> _0024BBC();
+	IEnumerable<GuildMemberInfo> _0024WcC();
 
-	bool _0024cBC();
+	bool _0024xcC();
 
-	IEnumerable<string> _0024CBC();
+	IEnumerable<string> _0024XcC();
 
-	bool _0024dBC();
+	bool _0024ycC();
 
-	GuildMemberInfo _0024DBC();
+	GuildMemberInfo _0024YcC();
 
-	List<GuildMemberInfo> _0024eBC();
+	List<GuildMemberInfo> _0024zcC();
 
-	List<GuildMemberInfo> _0024EBC();
+	List<GuildMemberInfo> _0024ZcC();
 
-	List<GuildMemberInfo> _0024fBC();
+	List<GuildMemberInfo> _0024aCC();
 
-	GuildMemberInfo _0024FBC(string _1);
+	GuildMemberInfo _0024ACC(string p1);
 
-	bool _0024gBC(string _1);
+	bool _0024bCC(string p1);
 
-	void _0024GBC(string _1);
+	void _0024BCC(string p1);
 
-	void _0024hBC();
+	void _0024cCC();
 
-	bool _0024HBC(string _1, string _1, out int _1);
+	bool _0024CCC(string p1, string p2, out int p3);
 
-	bool _0024iBC(string _1, string _1, out int _1);
+	bool _0024dCC(string p1, string p2, out int p3);
 
-	bool _0024IBC(string _1, string _1, out int _1);
+	bool _0024DCC(string p1, string p2, out int p3);
 
-	void _0024jBC(string _1, UserSummary _1);
+	void _0024eCC(string p1, UserSummary p2);
 
-	int _0024JBC();
+	int _0024ECC();
 
-	int _0024kBC();
+	int _0024fCC();
 
-	bool _0024KBC(string _1);
+	bool _0024FCC(string p1);
 
-	void _0024lBC(GuildMemberInfo _1);
+	void _0024gCC(GuildMemberInfo p1);
 
-	void _0024LBC(string _1, GuildMemberQuitReasonType _1);
+	void _0024GCC(string p1, GuildMemberQuitReasonType p2);
 
-	bool _0024mBC(string _1, string _1, out int _1);
+	bool _0024hCC(string p1, string p2, out int p3);
 
-	void _0024MBC(string _1, int _1);
+	void _0024HCC(string p1, int p2);
 
-	void _0024pBC(int _1);
+	void _0024kCC(int p1);
 }

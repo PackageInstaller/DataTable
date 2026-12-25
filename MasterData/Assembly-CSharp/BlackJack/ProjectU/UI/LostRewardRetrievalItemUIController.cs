@@ -10,17 +10,17 @@ public class LostRewardRetrievalItemUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemCtrl = CommonItemIconUIController.CreateItemIcon(transform, null, true, true);
+		m_itemCtrl = CommonItemIconUIController.CreateItemIcon(transform, null, p3: true, p4: true);
 		m_itemCtrl.transform.SetAsFirstSibling();
 	}
 
-	public void SetItemData(BagItem _1, bool _1)
+	public void SetItemData(BagItem p1, bool p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_itemCtrl.SetActiveSafely(_1: true);
-			m_itemCtrl.SetItemInfo(_1);
-			if (_1)
+			m_itemCtrl.SetActiveSafely(p2: true);
+			m_itemCtrl.SetItemInfo(p1);
+			if (p2)
 			{
 				m_itemCtrl.ShowTakenState();
 			}

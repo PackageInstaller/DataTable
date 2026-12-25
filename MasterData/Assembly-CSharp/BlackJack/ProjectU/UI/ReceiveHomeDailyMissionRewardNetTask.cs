@@ -13,9 +13,9 @@ public sealed class ReceiveHomeDailyMissionRewardNetTask : NetWorkTaskBase
 
 	public List<BagItem> m_items;
 
-	public ReceiveHomeDailyMissionRewardNetTask(int _1)
+	public ReceiveHomeDailyMissionRewardNetTask(int p1)
 	{
-		m_charId = _1;
+		m_charId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -42,12 +42,12 @@ public sealed class ReceiveHomeDailyMissionRewardNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendReceiveHomeDailyMissionRewardReq(m_charId);
 	}
 
-	private void OnReceiveHomeDailyMissionRewardAck(int _1, int _1, List<BagItem> _1, int _1)
+	private void OnReceiveHomeDailyMissionRewardAck(int p1, int p2, List<BagItem> p3, int p4)
 	{
-		Result = _1;
-		m_charId = _1;
-		m_items = _1;
-		m_exp = _1;
+		Result = p1;
+		m_charId = p2;
+		m_items = p3;
+		m_exp = p4;
 		OnTransactionComplete();
 	}
 }

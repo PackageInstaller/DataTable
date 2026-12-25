@@ -11,7 +11,7 @@ public class BattleResultGmTest : BattleResultLocal
 	{
 		if (GameStaticVar.gamePlayer is IGamePlayerCompOwner gamePlayerCompOwner)
 		{
-			gamePlayerCompOwner._0024ypD<IGamePlayerCompBattleBase>("Battle")?._0024pJd();
+			gamePlayerCompOwner._0024aQD<IGamePlayerCompBattleBase>("Battle")?._0024rKd();
 		}
 	}
 }

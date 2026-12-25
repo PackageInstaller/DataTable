@@ -78,13 +78,13 @@ public sealed class JoinModeRangeInfo : IMessage<JoinModeRangeInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public JoinModeRangeInfo(JoinModeRangeInfo _1)
+	public JoinModeRangeInfo(JoinModeRangeInfo p1)
 		: this()
 	{
-		Start_ = _1.Start_;
-		End_ = _1.End_;
-		Weight_ = _1.Weight_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Start_ = p1.Start_;
+		End_ = p1.End_;
+		Weight_ = p1.Weight_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class JoinModeRangeInfo : IMessage<JoinModeRangeInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as JoinModeRangeInfo);
+		return Equals(p1 as JoinModeRangeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(JoinModeRangeInfo _1)
+	public bool Equals(JoinModeRangeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Start != _1.Start)
+		if (Start != p1.Start)
 		{
 			return false;
 		}
-		if (End != _1.End)
+		if (End != p1.End)
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class JoinModeRangeInfo : IMessage<JoinModeRangeInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Start != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Start);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Start);
 		}
 		if (End != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(End);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(End);
 		}
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Weight);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class JoinModeRangeInfo : IMessage<JoinModeRangeInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(JoinModeRangeInfo _1)
+	public void MergeFrom(JoinModeRangeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Start != 0)
+			if (p1.Start != 0)
 			{
-				Start = _1.Start;
+				Start = p1.Start;
 			}
-			if (_1.End != 0)
+			if (p1.End != 0)
 			{
-				End = _1.End;
+				End = p1.End;
 			}
-			if (_1.Weight != 0)
+			if (p1.Weight != 0)
 			{
-				Weight = _1.Weight;
+				Weight = p1.Weight;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Start = _1.ReadInt32();
+				Start = p1.ReadInt32();
 				break;
 			case 16u:
-				End = _1.ReadInt32();
+				End = p1.ReadInt32();
 				break;
 			case 24u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			}
 		}

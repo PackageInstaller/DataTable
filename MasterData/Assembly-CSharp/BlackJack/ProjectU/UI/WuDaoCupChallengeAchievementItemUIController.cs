@@ -25,12 +25,12 @@ public class WuDaoCupChallengeAchievementItemUIController : UIControllerBase
 		m_clickButton.OnClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(string _1, bool _1)
+	public void UpdateItem(string p1, bool p2)
 	{
-		m_descText.SetTextSafely(_1);
+		m_descText.SetTextSafely(p1);
 		if (m_stateCtrl != null)
 		{
-			m_stateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Gray");
+			m_stateCtrl.SetToUIStateExtra(p2 ? "Normal" : "Gray");
 		}
 	}
 

@@ -7,49 +7,49 @@ public class SelectorLoop : BehaviorNode
 {
 	public class SelectorLoopTask : CompositeTask
 	{
-		protected override void _0024Azc(BehaviorTask _1)
+		protected override void _0024VZc(BehaviorTask p1)
 		{
-			base._0024Azc(_1);
+			base._0024VZc(p1);
 		}
 
-		public override void _0024TYc(BehaviorTask _1)
+		public override void _0024OZc(BehaviorTask p1)
 		{
-			base._0024TYc(_1);
-			((SelectorLoopTask)_1).m_activeChildIndex = m_activeChildIndex;
+			base._0024OZc(p1);
+			((SelectorLoopTask)p1).m_activeChildIndex = m_activeChildIndex;
 		}
 
-		public override void _0024uYc(ISerializableNode _1)
+		public override void _0024pZc(ISerializableNode p1)
 		{
-			base._0024uYc(_1);
-			CSerializationID cSerializationID = new CSerializationID("activeChild");
-			_1._0024gYc(cSerializationID, m_activeChildIndex);
+			base._0024pZc(p1);
+			CSerializationID p2 = new CSerializationID("activeChild");
+			p1._0024bZc(p2, m_activeChildIndex);
 		}
 
-		public override void _0024UYc(ISerializableNode _1)
+		public override void _0024PZc(ISerializableNode p1)
 		{
-			base._0024UYc(_1);
+			base._0024PZc(p1);
 		}
 
-		protected override bool _0024YYc(Agent _1)
+		protected override bool _0024TZc(Agent p1)
 		{
 			m_activeChildIndex = -1;
-			return base._0024YYc(_1);
+			return base._0024TZc(p1);
 		}
 
-		protected override void _0024zYc(Agent _1, EBTStatus _1)
+		protected override void _0024uZc(Agent p1, EBTStatus p2)
 		{
-			base._0024zYc(_1, _1);
+			base._0024uZc(p1, p2);
 		}
 
-		protected override EBTStatus _0024XYc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024SZc(Agent p1, EBTStatus p2)
 		{
-			return _0024yYc(_1, _1);
+			return _0024tZc(p1, p2);
 		}
 
-		protected override EBTStatus _0024yYc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024tZc(Agent p1, EBTStatus p2)
 		{
 			int num = -1;
-			switch (_1)
+			switch (p2)
 			{
 			case EBTStatus.BT_SUCCESS:
 				return EBTStatus.BT_SUCCESS;
@@ -60,7 +60,7 @@ public class SelectorLoop : BehaviorNode
 			int num2 = -1;
 			for (int i = num + 1; i < m_children.Count; i++)
 			{
-				if (((_0024a._0024B)m_children.get_Item(i)).PreconditionNode._0024KD(_1) == EBTStatus.BT_SUCCESS)
+				if (((_0024a._0024B)m_children.get_Item(i)).PreconditionNode._0024KD(p1) == EBTStatus.BT_SUCCESS)
 				{
 					num2 = i;
 					break;
@@ -81,17 +81,17 @@ public class SelectorLoop : BehaviorNode
 					}
 					if (flag)
 					{
-						((_0024a._0024B)m_children.get_Item(m_activeChildIndex))._0024pD(_1);
+						((_0024a._0024B)m_children.get_Item(m_activeChildIndex))._0024pD(p1);
 					}
 				}
 				for (int j = num2; j < m_children.Count; j++)
 				{
 					_0024a._0024B obj = (_0024a._0024B)m_children.get_Item(j);
-					if (j > num2 && obj.PreconditionNode._0024KD(_1) != EBTStatus.BT_SUCCESS)
+					if (j > num2 && obj.PreconditionNode._0024KD(p1) != EBTStatus.BT_SUCCESS)
 					{
 						continue;
 					}
-					EBTStatus eBTStatus = obj.ActionNode._0024KD(_1);
+					EBTStatus eBTStatus = obj.ActionNode._0024KD(p1);
 					if (eBTStatus == EBTStatus.BT_RUNNING)
 					{
 						m_activeChildIndex = j;
@@ -114,12 +114,12 @@ public class SelectorLoop : BehaviorNode
 
 	protected bool m_bResetChildren;
 
-	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
+	protected override void _0024gZc(int p1, string p2, List<property_t> p3)
 	{
-		base._0024lYc(_1, _1, _1);
-		for (int i = 0; i < _1.Count; i++)
+		base._0024gZc(p1, p2, p3);
+		for (int i = 0; i < p3.Count; i++)
 		{
-			property_t property_t2 = _1.get_Item(i);
+			property_t property_t2 = p3.get_Item(i);
 			if (property_t2.name == "ResetChildren")
 			{
 				m_bResetChildren = property_t2.value == "true";
@@ -128,21 +128,21 @@ public class SelectorLoop : BehaviorNode
 		}
 	}
 
-	public override bool _0024NYc(Agent _1, BehaviorTask _1)
+	public override bool _0024IZc(Agent p1, BehaviorTask p2)
 	{
-		if (!(_1._0024rD() is SelectorLoop))
+		if (!(p2._0024rD() is SelectorLoop))
 		{
 			return false;
 		}
-		return base._0024NYc(_1, _1);
+		return base._0024IZc(p1, p2);
 	}
 
-	public override bool _0024oYc()
+	public override bool _0024jZc()
 	{
 		return true;
 	}
 
-	protected override BehaviorTask _0024MYc()
+	protected override BehaviorTask _0024HZc()
 	{
 		return new SelectorLoopTask();
 	}

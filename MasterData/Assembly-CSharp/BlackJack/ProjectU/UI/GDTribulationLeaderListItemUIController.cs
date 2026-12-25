@@ -44,27 +44,27 @@ public class GDTribulationLeaderListItemUIController : UIControllerBase
 	[AutoBind("./SkillGroup/SkillItem2", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_skillItem2;
 
-	public void UpdateItem(int _1, int _1, bool _1, bool _1)
+	public void UpdateItem(int p1, int p2, bool p3, bool p4)
 	{
-		m_leaderId = _1;
-		ConfigDataGDTribulationLeaderInfo configDataGDTribulationLeaderInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLeaderInfo(_1);
-		int num = ((configDataGDTribulationLeaderInfo != null && configDataGDTribulationLeaderInfo.CharId > 0) ? configDataGDTribulationLeaderInfo.CharId : _1);
+		m_leaderId = p2;
+		ConfigDataGDTribulationLeaderInfo configDataGDTribulationLeaderInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLeaderInfo(p2);
+		int num = ((configDataGDTribulationLeaderInfo != null && configDataGDTribulationLeaderInfo.CharId > 0) ? configDataGDTribulationLeaderInfo.CharId : p2);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
 		m_nameText.SetTextSafely((configDataCharacterInfo != null) ? configDataCharacterInfo.Name : string.Empty);
 		if (m_iconImage != null)
 		{
-			m_iconImage.sprite = ((num > 0) ? UIUtility.GetHeadIconWithSkin(num, _1: false) : null);
+			m_iconImage.sprite = ((num > 0) ? UIUtility.GetHeadIconWithSkin(num, p2: false) : null);
 		}
-		m_selectObj.SetActiveSafely(_1);
-		m_currLeaderObj.SetActiveSafely(_1);
-		m_redMark.SetActiveSafely(GDTribulationLeaderUtil.HasNewUnlockSkillMark(_1, _1));
+		m_selectObj.SetActiveSafely(p3);
+		m_currLeaderObj.SetActiveSafely(p4);
+		m_redMark.SetActiveSafely(GDTribulationLeaderUtil.HasNewUnlockSkillMark(p1, p2));
 		UpdateSkillList(configDataGDTribulationLeaderInfo);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		SetButtonClickListener("m_button", delegate
+		SetButtonClickListener("m_button", (UIControllerBase p1) =>
 		{
 			OnButtonClick();
 		});
@@ -74,13 +74,13 @@ public class GDTribulationLeaderListItemUIController : UIControllerBase
 		m_skillItemCtrls.Add(item2);
 	}
 
-	private void UpdateSkillList(ConfigDataGDTribulationLeaderInfo _1)
+	private void UpdateSkillList(ConfigDataGDTribulationLeaderInfo p1)
 	{
-		for (int i = 0; i < _1.SkillIds.Count && i < m_skillItemCtrls.Count; i++)
+		for (int i = 0; i < p1.SkillIds.Count && i < m_skillItemCtrls.Count; i++)
 		{
-			m_skillItemCtrls.get_Item(i).UpdateItem(_1.SkillIds.get_Item(i));
+			m_skillItemCtrls.get_Item(i).UpdateItem(p1.SkillIds.get_Item(i));
 		}
-		for (int j = _1.SkillIds.Count; j < m_skillItemCtrls.Count; j++)
+		for (int j = p1.SkillIds.Count; j < m_skillItemCtrls.Count; j++)
 		{
 			m_skillItemCtrls.get_Item(j).UpdateItem(0);
 		}

@@ -11,7 +11,7 @@ using ProjectU.LogicComp.DataStruct;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class WeaponRefineUITask(string _1) : UITask(typeof(WeaponRefineUITask).Name)
+public sealed class WeaponRefineUITask(string p1) : UITask(typeof(WeaponRefineUITask).Name)
 {
 	private WeaponInfo m_weaponInfo;
 
@@ -42,25 +42,25 @@ public sealed class WeaponRefineUITask(string _1) : UITask(typeof(WeaponRefineUI
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static WeaponRefineUITask StartTask(WeaponInfo _1, UIIntent _1, Action _1 = null)
+	public static WeaponRefineUITask StartTask(WeaponInfo p1, UIIntent p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(WeaponRefineUITask).Name);
-		uIIntentReturnable.SetParam("WeaponInfo", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as WeaponRefineUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(WeaponRefineUITask).Name);
+		uIIntentReturnable.SetParam("WeaponInfo", p1);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) as WeaponRefineUITask;
 	}
 
-	private void InitDataFromIntent(UIIntent _1)
+	private void InitDataFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentReturnable uIIntentReturnable)
+		if (p1 is UIIntentReturnable uIIntentReturnable)
 		{
 			m_weaponInfo = uIIntentReturnable.GetClassParam<WeaponInfo>("WeaponInfo");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -73,10 +73,10 @@ public sealed class WeaponRefineUITask(string _1) : UITask(typeof(WeaponRefineUI
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -106,12 +106,12 @@ public sealed class WeaponRefineUITask(string _1) : UITask(typeof(WeaponRefineUI
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -146,7 +146,7 @@ public sealed class WeaponRefineUITask(string _1) : UITask(typeof(WeaponRefineUI
 	{
 		if (State == TaskState.Running)
 		{
-			m_weaponDetailsCtrl.ShowUI(m_weaponInfo, _1: false);
+			m_weaponDetailsCtrl.ShowUI(m_weaponInfo, p2: false);
 		}
 	}
 
@@ -159,24 +159,24 @@ public sealed class WeaponRefineUITask(string _1) : UITask(typeof(WeaponRefineUI
 		});
 	}
 
-	private void OnWeaponRefine(WeaponInfo _1)
+	private void OnWeaponRefine(WeaponInfo p1)
 	{
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SmeltCompose) || !GameStaticVar.gamePlayer._0024RID(GameFunctionType.GameFunctionType_DivineWeaponRefine))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SmeltCompose) || !GameStaticVar.gamePlayer._0024TJD(GameFunctionType.GameFunctionType_DivineWeaponRefine))
 		{
 			Debug.LogError("GMT or GameFunction not open!");
 			return;
 		}
-		int charId = _1.CharacterId;
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(charId);
+		int charId = p1.CharacterId;
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024snD(charId);
 		if (ConfigDataLoader.Instance.GetConfigDataCharacterInfo(charId) == null)
 		{
 			Debug.LogError("In WeaponManualUITask.DoWeaponGradeUp, ConfigDataCharacterInfo is null!");
 			return;
 		}
-		m_playerContext.GamePlayer._0024iND(charId, out var _2);
-		if (_2 != 0)
+		m_playerContext.GamePlayer._0024kOD(charId, out var p2);
+		if (p2 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
 		m_weaponDetailsCtrl.ShowRefineAnim(() =>
@@ -189,7 +189,7 @@ public sealed class WeaponRefineUITask(string _1) : UITask(typeof(WeaponRefineUI
 					if (characterWeaponGradeUpNetTask2.Result == 0)
 					{
 						m_weaponDetailsCtrl.ShowWeaponSuccess(charId);
-						m_weaponDetailsCtrl.ShowUI(staticActor._0024HMd(), _1: false);
+						m_weaponDetailsCtrl.ShowUI(staticActor._0024JNd(), p2: false);
 					}
 					else
 					{
@@ -205,8 +205,8 @@ public sealed class WeaponRefineUITask(string _1) : UITask(typeof(WeaponRefineUI
 		});
 	}
 
-	private void OnPathCb(ItemType _1, int _1, int _1)
+	private void OnPathCb(ItemType p1, int p2, int p3)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, m_currIntent, _1);
+		ItemGetApproachUITask.StartUITask(p1, p2, m_currIntent, p3);
 	}
 }

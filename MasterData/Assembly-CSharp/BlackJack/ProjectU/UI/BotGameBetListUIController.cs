@@ -77,6 +77,9 @@ public class BotGameBetListUIController : UIControllerBase
 	[AutoBind("./RankButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_rankRewardButton;
 
+	[AutoBind("./TianXiaKuiShouButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_popularityWinnersButton;
+
 	public event Action<string> EventOnBetItemDetailButtonClick;
 
 	protected override void OnBindFiledsCompleted()
@@ -90,26 +93,26 @@ public class BotGameBetListUIController : UIControllerBase
 			m_itemList.Add(botGameBetListItemUIController);
 		}
 		m_jettonPool.Setup(m_jettonItem, m_jettonRoot);
-		m_jettonItem.SetActiveSafely(_1: false);
+		m_jettonItem.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void InitPanel(List<string> _1, Dictionary<string, int> _1, Dictionary<string, BotGameDisplayInfo> _1, Dictionary<string, UserSummary> _1)
+	public void InitPanel(List<string> p1, Dictionary<string, int> p2, Dictionary<string, BotGameDisplayInfo> p3, Dictionary<string, UserSummary> p4)
 	{
-		m_botTopUsers = _1;
-		m_myBotUsers = _1;
-		m_botUserInfos = _1;
-		m_usersSummarys = _1;
+		m_botTopUsers = p1;
+		m_myBotUsers = p2;
+		m_botUserInfos = p3;
+		m_usersSummarys = p4;
 	}
 
-	public void UpdatePanel(int _1, int _1)
+	public void UpdatePanel(int p1, int p2)
 	{
-		m_pageText.SetTextSafely(UIUtility.GetChineseNumbers(_1 + 1));
-		int num = _1 * m_itemList.Count;
+		m_pageText.SetTextSafely(UIUtility.GetChineseNumbers(p1 + 1));
+		int num = p1 * m_itemList.Count;
 		foreach (BotGameBetListItemUIController item in m_itemList)
 		{
 			if (num < m_botTopUsers.Count)
@@ -117,30 +120,30 @@ public class BotGameBetListUIController : UIControllerBase
 				string text = m_botTopUsers.get_Item(num);
 				if (!m_usersSummarys.TryGetValue(text, out var value))
 				{
-					item.SetActiveSafely(_1: false);
+					item.SetActiveSafely(p2: false);
 					continue;
 				}
 				if (!m_botUserInfos.TryGetValue(text, out var value2))
 				{
-					item.SetActiveSafely(_1: false);
+					item.SetActiveSafely(p2: false);
 					continue;
 				}
-				item.SetActiveSafely(_1: true);
+				item.SetActiveSafely(p2: true);
 				item.UpdateItem(num, text, value, value2, m_myBotUsers.ContainsKey(text) ? m_myBotUsers.get_Item(text) : 0);
 			}
 			else
 			{
-				item.SetActiveSafely(_1: false);
+				item.SetActiveSafely(p2: false);
 			}
 			num++;
 		}
-		m_preButton.SetActiveSafely(_1 > 0);
-		m_nextButton.SetActiveSafely((_1 + 1) * 5 < m_botTopUsers.Count);
+		m_preButton.SetActiveSafely(p1 > 0);
+		m_nextButton.SetActiveSafely((p1 + 1) * 5 < m_botTopUsers.Count);
 		m_jettonPool.Deactive();
-		for (int i = 0; i < BotGameUtility.GetTotalBotPointCount() - _1; i++)
+		for (int i = 0; i < BotGameUtility.GetTotalBotPointCount() - p2; i++)
 		{
-			bool _2 = false;
-			m_jettonPool.Allocate(out _2);
+			bool p3 = false;
+			m_jettonPool.Allocate(out p3);
 		}
 		CommonUIStateController emptyState = m_emptyState;
 		List<string> botTopUsers = m_botTopUsers;
@@ -149,7 +152,7 @@ public class BotGameBetListUIController : UIControllerBase
 
 	public void UpdateTime()
 	{
-		DateTime dateTime = GameStaticVar.gamePlayer._0024UkD()._0024Tfb();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024WlD()._0024ZFb();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (dateTime > currServerTime)
 		{
@@ -157,20 +160,20 @@ public class BotGameBetListUIController : UIControllerBase
 		}
 		else
 		{
-			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleStageEndTip));
 		}
 	}
 
-	public void SwitchPage(bool _1)
+	public void SwitchPage(bool p1)
 	{
-		m_pageStateCtrl.SetToUIStateExtra(_1 ? "Next" : "Pre");
+		m_pageStateCtrl.SetToUIStateExtra(p1 ? "Next" : "Pre");
 	}
 
-	private void OnBetItemDetailButtonClick(string _1)
+	private void OnBetItemDetailButtonClick(string p1)
 	{
 		if (EventOnBetItemDetailButtonClick != null)
 		{
-			EventOnBetItemDetailButtonClick(_1);
+			EventOnBetItemDetailButtonClick(p1);
 		}
 	}
 }

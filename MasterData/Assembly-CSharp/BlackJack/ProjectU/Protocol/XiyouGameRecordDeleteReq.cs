@@ -44,11 +44,11 @@ public sealed class XiyouGameRecordDeleteReq : IMessage<XiyouGameRecordDeleteReq
 	}
 
 	[DebuggerNonUserCode]
-	public XiyouGameRecordDeleteReq(XiyouGameRecordDeleteReq _1)
+	public XiyouGameRecordDeleteReq(XiyouGameRecordDeleteReq p1)
 		: this()
 	{
-		GameRecordId_ = _1.GameRecordId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GameRecordId_ = p1.GameRecordId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class XiyouGameRecordDeleteReq : IMessage<XiyouGameRecordDeleteReq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as XiyouGameRecordDeleteReq);
+		return Equals(p1 as XiyouGameRecordDeleteReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(XiyouGameRecordDeleteReq _1)
+	public bool Equals(XiyouGameRecordDeleteReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GameRecordId != _1.GameRecordId)
+		if (GameRecordId != p1.GameRecordId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class XiyouGameRecordDeleteReq : IMessage<XiyouGameRecordDeleteReq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GameRecordId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GameRecordId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GameRecordId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class XiyouGameRecordDeleteReq : IMessage<XiyouGameRecordDeleteReq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(XiyouGameRecordDeleteReq _1)
+	public void MergeFrom(XiyouGameRecordDeleteReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GameRecordId != 0)
+			if (p1.GameRecordId != 0)
 			{
-				GameRecordId = _1.GameRecordId;
+				GameRecordId = p1.GameRecordId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				GameRecordId = _1.ReadInt32();
+				GameRecordId = p1.ReadInt32();
 			}
 		}
 	}

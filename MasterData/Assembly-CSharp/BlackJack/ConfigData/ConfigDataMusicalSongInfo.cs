@@ -226,7 +226,7 @@ public sealed class ConfigDataMusicalSongInfo : IMessage<ConfigDataMusicalSongIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameLocKey);
+	public string Name => ConfigDataUtils._0024Shb(NameLocKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMusicalSongInfo()
@@ -234,22 +234,22 @@ public sealed class ConfigDataMusicalSongInfo : IMessage<ConfigDataMusicalSongIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMusicalSongInfo(ConfigDataMusicalSongInfo _1)
+	public ConfigDataMusicalSongInfo(ConfigDataMusicalSongInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SongType_ = _1.SongType_;
-		BPM_ = _1.BPM_;
-		Difficulty_ = _1.Difficulty_;
-		Speed_ = _1.Speed_;
-		MusicRes_ = _1.MusicRes_;
-		NotesRes_ = _1.NotesRes_;
-		HighestScore_ = _1.HighestScore_;
-		DropReward_ = _1.DropReward_;
-		IsFree_ = _1.IsFree_;
-		SoundEffectID_ = _1.SoundEffectID_;
-		NameLocKey_ = _1.NameLocKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SongType_ = p1.SongType_;
+		BPM_ = p1.BPM_;
+		Difficulty_ = p1.Difficulty_;
+		Speed_ = p1.Speed_;
+		MusicRes_ = p1.MusicRes_;
+		NotesRes_ = p1.NotesRes_;
+		HighestScore_ = p1.HighestScore_;
+		DropReward_ = p1.DropReward_;
+		IsFree_ = p1.IsFree_;
+		SoundEffectID_ = p1.SoundEffectID_;
+		NameLocKey_ = p1.NameLocKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,71 +259,71 @@ public sealed class ConfigDataMusicalSongInfo : IMessage<ConfigDataMusicalSongIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMusicalSongInfo);
+		return Equals(p1 as ConfigDataMusicalSongInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMusicalSongInfo _1)
+	public bool Equals(ConfigDataMusicalSongInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SongType != _1.SongType)
+		if (SongType != p1.SongType)
 		{
 			return false;
 		}
-		if (BPM != _1.BPM)
+		if (BPM != p1.BPM)
 		{
 			return false;
 		}
-		if (Difficulty != _1.Difficulty)
+		if (Difficulty != p1.Difficulty)
 		{
 			return false;
 		}
-		if (Speed != _1.Speed)
+		if (Speed != p1.Speed)
 		{
 			return false;
 		}
-		if (MusicRes != _1.MusicRes)
+		if (MusicRes != p1.MusicRes)
 		{
 			return false;
 		}
-		if (NotesRes != _1.NotesRes)
+		if (NotesRes != p1.NotesRes)
 		{
 			return false;
 		}
-		if (HighestScore != _1.HighestScore)
+		if (HighestScore != p1.HighestScore)
 		{
 			return false;
 		}
-		if (DropReward != _1.DropReward)
+		if (DropReward != p1.DropReward)
 		{
 			return false;
 		}
-		if (IsFree != _1.IsFree)
+		if (IsFree != p1.IsFree)
 		{
 			return false;
 		}
-		if (SoundEffectID != _1.SoundEffectID)
+		if (SoundEffectID != p1.SoundEffectID)
 		{
 			return false;
 		}
-		if (NameLocKey != _1.NameLocKey)
+		if (NameLocKey != p1.NameLocKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -392,71 +392,71 @@ public sealed class ConfigDataMusicalSongInfo : IMessage<ConfigDataMusicalSongIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SongType != MusicalSongType.MusicalSongType_ChengZhenFengQing)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)SongType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)SongType);
 		}
 		if (BPM != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BPM);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BPM);
 		}
 		if (Difficulty != MusicalDifficultyType.MusicalDifficultyType_Easy)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)Difficulty);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)Difficulty);
 		}
 		if (Speed != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Speed);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Speed);
 		}
 		if (MusicRes.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(MusicRes);
+			p1.WriteRawTag(58);
+			p1.WriteString(MusicRes);
 		}
 		if (NotesRes.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(NotesRes);
+			p1.WriteRawTag(66);
+			p1.WriteString(NotesRes);
 		}
 		if (HighestScore != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(HighestScore);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(HighestScore);
 		}
 		if (DropReward != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(DropReward);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(DropReward);
 		}
 		if (IsFree)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteBool(IsFree);
+			p1.WriteRawTag(88);
+			p1.WriteBool(IsFree);
 		}
 		if (SoundEffectID != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(SoundEffectID);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(SoundEffectID);
 		}
 		if (NameLocKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameLocKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameLocKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -520,108 +520,108 @@ public sealed class ConfigDataMusicalSongInfo : IMessage<ConfigDataMusicalSongIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMusicalSongInfo _1)
+	public void MergeFrom(ConfigDataMusicalSongInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.SongType != MusicalSongType.MusicalSongType_ChengZhenFengQing)
+			if (p1.SongType != MusicalSongType.MusicalSongType_ChengZhenFengQing)
 			{
-				SongType = _1.SongType;
+				SongType = p1.SongType;
 			}
-			if (_1.BPM != 0)
+			if (p1.BPM != 0)
 			{
-				BPM = _1.BPM;
+				BPM = p1.BPM;
 			}
-			if (_1.Difficulty != MusicalDifficultyType.MusicalDifficultyType_Easy)
+			if (p1.Difficulty != MusicalDifficultyType.MusicalDifficultyType_Easy)
 			{
-				Difficulty = _1.Difficulty;
+				Difficulty = p1.Difficulty;
 			}
-			if (_1.Speed != 0)
+			if (p1.Speed != 0)
 			{
-				Speed = _1.Speed;
+				Speed = p1.Speed;
 			}
-			if (_1.MusicRes.Length != 0)
+			if (p1.MusicRes.Length != 0)
 			{
-				MusicRes = _1.MusicRes;
+				MusicRes = p1.MusicRes;
 			}
-			if (_1.NotesRes.Length != 0)
+			if (p1.NotesRes.Length != 0)
 			{
-				NotesRes = _1.NotesRes;
+				NotesRes = p1.NotesRes;
 			}
-			if (_1.HighestScore != 0)
+			if (p1.HighestScore != 0)
 			{
-				HighestScore = _1.HighestScore;
+				HighestScore = p1.HighestScore;
 			}
-			if (_1.DropReward != 0)
+			if (p1.DropReward != 0)
 			{
-				DropReward = _1.DropReward;
+				DropReward = p1.DropReward;
 			}
-			if (_1.IsFree)
+			if (p1.IsFree)
 			{
-				IsFree = _1.IsFree;
+				IsFree = p1.IsFree;
 			}
-			if (_1.SoundEffectID != 0)
+			if (p1.SoundEffectID != 0)
 			{
-				SoundEffectID = _1.SoundEffectID;
+				SoundEffectID = p1.SoundEffectID;
 			}
-			if (_1.NameLocKey.Length != 0)
+			if (p1.NameLocKey.Length != 0)
 			{
-				NameLocKey = _1.NameLocKey;
+				NameLocKey = p1.NameLocKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SongType_ = (MusicalSongType)_1.ReadEnum();
+				SongType_ = (MusicalSongType)p1.ReadEnum();
 				break;
 			case 32u:
-				BPM = _1.ReadInt32();
+				BPM = p1.ReadInt32();
 				break;
 			case 40u:
-				Difficulty_ = (MusicalDifficultyType)_1.ReadEnum();
+				Difficulty_ = (MusicalDifficultyType)p1.ReadEnum();
 				break;
 			case 48u:
-				Speed = _1.ReadInt32();
+				Speed = p1.ReadInt32();
 				break;
 			case 58u:
-				MusicRes = string.Intern(_1.ReadString());
+				MusicRes = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				NotesRes = string.Intern(_1.ReadString());
+				NotesRes = string.Intern(p1.ReadString());
 				break;
 			case 72u:
-				HighestScore = _1.ReadInt32();
+				HighestScore = p1.ReadInt32();
 				break;
 			case 80u:
-				DropReward = _1.ReadInt32();
+				DropReward = p1.ReadInt32();
 				break;
 			case 88u:
-				IsFree = _1.ReadBool();
+				IsFree = p1.ReadBool();
 				break;
 			case 96u:
-				SoundEffectID = _1.ReadInt32();
+				SoundEffectID = p1.ReadInt32();
 				break;
 			case 106u:
-				NameLocKey = string.Intern(_1.ReadString());
+				NameLocKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -4,19 +4,19 @@ namespace BlackJack.ProjectU.Common;
 
 public class WorldMapBiliboard : MonoBehaviour
 {
-	private Quaternion _0024Ibb;
+	private Quaternion _0024gBb;
 
-	private Vector3 _0024jbb;
+	private Vector3 _0024GBb;
 
 	public Camera m_mainCamera;
 
-	private Transform _0024Jbb;
+	private Transform _0024hBb;
 
 	private void Start()
 	{
 		m_mainCamera = Camera.main;
-		_0024Ibb = Quaternion.FromToRotation(new Vector3(0f, 0f, 1f), _0024jbb);
-		_0024Jbb = transform;
+		_0024gBb = Quaternion.FromToRotation(new Vector3(0f, 0f, 1f), _0024GBb);
+		_0024hBb = transform;
 	}
 
 	private void Update()
@@ -25,9 +25,9 @@ public class WorldMapBiliboard : MonoBehaviour
 		{
 			m_mainCamera = Camera.main;
 		}
-		if (m_mainCamera != null && _0024Jbb != null)
+		if (m_mainCamera != null && _0024hBb != null)
 		{
-			_0024Jbb.rotation = m_mainCamera.transform.rotation * _0024Ibb;
+			_0024hBb.rotation = m_mainCamera.transform.rotation * _0024gBb;
 		}
 	}
 }

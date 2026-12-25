@@ -49,15 +49,15 @@ public class BotGameAssistUserItemUIController : UIControllerBase
 
 	public void Init()
 	{
-		m_scrollItemCtrl.Init(this, _1: false);
+		m_scrollItemCtrl.Init(this, p2: false);
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollItemCtrl = m_scrollItemCtrl;
-		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, _1);
+		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, p1);
 	}
 
 	public int GetItemIndex()
@@ -65,32 +65,32 @@ public class BotGameAssistUserItemUIController : UIControllerBase
 		return m_scrollItemCtrl.ItemIndex;
 	}
 
-	public void UpdateItem(BotGameAssistUserInfo _1, bool _1)
+	public void UpdateItem(BotGameAssistUserInfo p1, bool p2)
 	{
-		m_userInfo = _1;
+		m_userInfo = p1;
 		CommonUIStateController numStateCtrl = m_numStateCtrl;
-		string text;
+		string p3;
 		if (m_userInfo.Rank == 1)
 		{
-			text = "One";
+			p3 = "One";
 		}
 		else if (m_userInfo.Rank == 2)
 		{
-			text = "Two";
+			p3 = "Two";
 		}
 		else
 		{
-			text = ((m_userInfo.Rank == 3) ? "Third" : "Num");
+			p3 = ((m_userInfo.Rank == 3) ? "Third" : "Num");
 		}
-		numStateCtrl.SetToUIStateExtra(text);
+		numStateCtrl.SetToUIStateExtra(p3);
 		m_rankText.SetTextSafely(m_userInfo.Rank);
 		m_nameText.SetTextSafely(m_userInfo.UserInfoRT.Name);
 		m_levelText.SetTextSafely(m_userInfo.UserInfoRT.Level);
-		UIUtility.SetPlayerHead(m_userInfo.UserInfoRT, m_charImage, m_rarityImage, m_headFrameObj, _1: false);
+		UIUtility.SetPlayerHead(m_userInfo.UserInfoRT, m_charImage, m_rarityImage, m_headFrameObj, p5: false);
 		UIUtility.SetPlayerNameplate(m_nameTagDunmmy, m_userInfo.UserInfoRT.EquipTitleId);
 		if (m_scrollItemCtrl != null)
 		{
-			m_selectStateCtrl.SetToUIStateExtra(_1 ? "Selected" : "Normal");
+			m_selectStateCtrl.SetToUIStateExtra(p2 ? "Selected" : "Normal");
 		}
 	}
 
@@ -98,7 +98,7 @@ public class BotGameAssistUserItemUIController : UIControllerBase
 	{
 		if (EventOnButtonClick != null && m_userInfo != null)
 		{
-			EventOnButtonClick(m_userInfo._0024yfb());
+			EventOnButtonClick(m_userInfo._0024egb());
 		}
 	}
 }

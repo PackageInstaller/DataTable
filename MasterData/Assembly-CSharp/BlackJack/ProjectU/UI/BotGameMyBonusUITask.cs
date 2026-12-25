@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class BotGameMyBonusUITask(string _1) : UITask(typeof(BotGameMyBonusUITask).Name)
+public sealed class BotGameMyBonusUITask(string p1) : UITask(typeof(BotGameMyBonusUITask).Name)
 {
 	private BotGameGSEntryInfo m_entryInfo;
 
@@ -45,51 +45,51 @@ public sealed class BotGameMyBonusUITask(string _1) : UITask(typeof(BotGameMyBon
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(Action<bool> p1 = null, Action<bool> p2 = null)
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom("BotGameMyBonusUITask");
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentCustom, _1, _1: true, _1);
+		UIIntentCustom p3 = new UIIntentCustom("BotGameMyBonusUITask");
+		UIManager.Instance.StartUITaskWithPrepare(p3, p1, p3: true, p2);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (!(_1 is UIIntentCustom))
+		if (!(p1 is UIIntentCustom))
 		{
 			return;
 		}
 		m_curIndex = 0;
-		m_entryInfo = GameStaticVar.gamePlayer._0024UkD();
+		m_entryInfo = GameStaticVar.gamePlayer._0024WlD();
 		BotGamePreviewBotNetTask botGamePreviewBotNetTask = new BotGamePreviewBotNetTask();
-		Action<BotGamePreviewBotNetTask> action = (BotGamePreviewBotNetTask botGamePreviewBotNetTask2) =>
+		Action<BotGamePreviewBotNetTask> p3 = (BotGamePreviewBotNetTask botGamePreviewBotNetTask2) =>
 		{
 			if (botGamePreviewBotNetTask2 == null || botGamePreviewBotNetTask2.Result != 0)
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj: false);
+					p2(obj: false);
 				}
 			}
 			else if (botGamePreviewBotNetTask2.PreviewInfos != null && botGamePreviewBotNetTask2.PreviewInfos.Count > 0 && botGamePreviewBotNetTask2.UsersSummary != null && botGamePreviewBotNetTask2.UsersSummary.Count > 0)
 			{
 				m_playerBottedInfos = botGamePreviewBotNetTask2.PreviewInfos;
 				m_playerBaseInfos = botGamePreviewBotNetTask2.UsersSummary;
-				_1(obj: true);
+				p2(obj: true);
 			}
 			else
 			{
-				_1(obj: false);
+				p2(obj: false);
 			}
 		};
-		botGamePreviewBotNetTask.Send(action);
+		botGamePreviewBotNetTask.Send(p3);
 	}
 
-	private void ExtractIntentParam(UIIntentCustom _1)
+	private void ExtractIntentParam(UIIntentCustom p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -102,9 +102,9 @@ public sealed class BotGameMyBonusUITask(string _1) : UITask(typeof(BotGameMyBon
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -155,7 +155,7 @@ public sealed class BotGameMyBonusUITask(string _1) : UITask(typeof(BotGameMyBon
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		if (m_playerBaseInfos.Count <= 1)
 		{
@@ -170,9 +170,9 @@ public sealed class BotGameMyBonusUITask(string _1) : UITask(typeof(BotGameMyBon
 		base.PostUpdateView();
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -181,7 +181,7 @@ public sealed class BotGameMyBonusUITask(string _1) : UITask(typeof(BotGameMyBon
 		});
 	}
 
-	private void OnDetailBtnClick(UIControllerBase _1)
+	private void OnDetailBtnClick(UIControllerBase p1)
 	{
 		m_userId = m_playerBottedInfos.get_Item(m_curIndex).DisplayInfo.UserId;
 		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(BotGamePrizePoolUITask).Name);
@@ -190,19 +190,19 @@ public sealed class BotGameMyBonusUITask(string _1) : UITask(typeof(BotGameMyBon
 		uITaskBase.Pause();
 	}
 
-	private void OnLeftClick(UIControllerBase _1)
+	private void OnLeftClick(UIControllerBase p1)
 	{
 		m_curIndex = (m_curIndex - 1 + m_playerBottedInfos.Count) % m_playerBottedInfos.Count;
 		UpdateView();
 	}
 
-	private void OnRightClick(UIControllerBase _1)
+	private void OnRightClick(UIControllerBase p1)
 	{
 		m_curIndex = (m_curIndex + 1 + m_playerBottedInfos.Count) % m_playerBottedInfos.Count;
 		UpdateView();
 	}
 
-	private void OnBetRuleBtnClick(UIControllerBase _1)
+	private void OnBetRuleBtnClick(UIControllerBase p1)
 	{
 		BotGameBetRuleUITask.StartUITask();
 	}

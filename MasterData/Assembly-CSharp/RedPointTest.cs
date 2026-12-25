@@ -20,8 +20,8 @@ public class RedPointTest : MonoBehaviour
 			RedPointComponetTest component = hitInfo.collider.gameObject.GetComponent<RedPointComponetTest>();
 			if (component != null)
 			{
-				int num = Singleton<RedPointSystem>.Instance._0024Ppb(component.msTreeNodeName);
-				Singleton<RedPointSystem>.Instance._0024ppb(component.msTreeNodeName, (num == 0) ? 1 : 0);
+				int num = Singleton<RedPointSystem>.Instance._0024xPb(component.msTreeNodeName);
+				Singleton<RedPointSystem>.Instance._0024WPb(component.msTreeNodeName, (num == 0) ? 1 : 0);
 			}
 		}
 	}

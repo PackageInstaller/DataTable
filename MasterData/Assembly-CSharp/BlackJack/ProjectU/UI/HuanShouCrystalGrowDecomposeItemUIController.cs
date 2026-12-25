@@ -41,33 +41,33 @@ public class HuanShouCrystalGrowDecomposeItemUIController : UIControllerBase
 		m_itemInfo = null;
 	}
 
-	public void Refresh(ItemInfo _1)
+	public void Refresh(ItemInfo p1)
 	{
-		m_itemInfo = _1;
+		m_itemInfo = p1;
 		m_rootStateCtrl.SetToUIStateExtra("Normal");
 		RefreshItem();
 	}
 
-	public void PlayDecomposeAnim(Action _1 = null)
+	public void PlayDecomposeAnim(Action p1 = null)
 	{
 		if (uiTask != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, "LevelUp", false, true);
-			CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
-			uiTask.PlayUIProcess(commonUIStateEffectProcess, _1: true, delegate
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, "LevelUp", p3: false, p4: true);
+			CommonUIStateEffectProcess p2 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
+			uiTask.PlayUIProcess(p2, p2: true, (UIProcess uIProcess, bool flag) =>
 			{
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1();
+					p1();
 				}
 			});
 			return;
 		}
-		m_rootStateCtrl.SetToUIStateExtra("LevelUp", _1: false, _1: true, delegate
+		m_rootStateCtrl.SetToUIStateExtra("LevelUp", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -86,7 +86,7 @@ public class HuanShouCrystalGrowDecomposeItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemBtnClick(UIControllerBase _1)
+	private void OnItemBtnClick(UIControllerBase p1)
 	{
 		if (EventOnClick != null)
 		{

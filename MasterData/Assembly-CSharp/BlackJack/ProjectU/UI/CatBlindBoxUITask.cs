@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using BlackJack.BJFramework.Runtime;
 using BlackJack.BJFramework.Runtime.Scene;
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
@@ -8,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CatBlindBoxUITask(string _1) : UITask(_1)
+public sealed class CatBlindBoxUITask(string p1) : UITask(p1)
 {
 	private int m_pinballSlotMachineId;
 
@@ -71,10 +72,10 @@ public sealed class CatBlindBoxUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CatBlindBoxUITask StartUITask(int _1, UIIntent _1)
+	public static CatBlindBoxUITask StartUITask(int p1, UIIntent p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CatBlindBoxUITask).Name);
-		uIIntentReturnable.SetParam("pinballSlotMachineId", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(CatBlindBoxUITask).Name);
+		uIIntentReturnable.SetParam("pinballSlotMachineId", p1);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as CatBlindBoxUITask;
 	}
 
@@ -168,33 +169,33 @@ public sealed class CatBlindBoxUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnDraw(int _1)
+	private void OnDraw(int p1)
 	{
-		if (!GameStaticVar.gamePlayer.CanDrawFromPinBallSlotMachine(m_prizePoolManager.PinballSlotMachineId, _1, m_prizePoolManager.CurrentPoolInfo.PoolId, out var _2))
+		if (!GameStaticVar.gamePlayer.CanDrawFromPinBallSlotMachine(m_prizePoolManager.PinballSlotMachineId, p1, m_prizePoolManager.CurrentPoolInfo.PoolId, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		bool nextPoolUnlock = m_prizePoolManager.CurrentPoolInfo.NextPoolUnlock;
-		CatBlindBoxDrawPrizeNetTask drawNetTask = new CatBlindBoxDrawPrizeNetTask(m_prizePoolManager.PinballSlotMachineId, m_prizePoolManager.CurrentPoolInfo.PoolId, _1);
-		drawNetTask.EventOnStop += delegate
+		CatBlindBoxDrawPrizeNetTask drawNetTask = new CatBlindBoxDrawPrizeNetTask(m_prizePoolManager.PinballSlotMachineId, m_prizePoolManager.CurrentPoolInfo.PoolId, p1);
+		drawNetTask.EventOnStop += (Task task) =>
 		{
 			if (drawNetTask.Result == 0)
 			{
-				List<BagItem> splitItemsByDrawHistory = m_prizePoolManager.CurrentPoolInfo.GetSplitItemsByDrawHistory(_1);
+				List<BagItem> splitItemsByDrawHistory = m_prizePoolManager.CurrentPoolInfo.GetSplitItemsByDrawHistory(p1);
 				CommonUIStateEffectProcess drawProcess = m_mainCtrl.GetDrawProcess(splitItemsByDrawHistory);
-				PlayUIProcess(drawProcess, _1: true, (UIProcess uIProcess, bool flag) =>
+				PlayUIProcess(drawProcess, p2: true, (UIProcess uIProcess, bool flag) =>
 				{
 					if (flag)
 					{
 						m_prizePoolManager.UpdateRemainAmount(m_prizePoolManager.CurrentPoolInfo.PoolId);
-						ShowRewardUITask.StartUITask(drawNetTask.RewardItems, _1: false, () =>
+						ShowRewardUITask.StartUITask(drawNetTask.RewardItems, p2: false, () =>
 						{
 							if (!nextPoolUnlock && m_prizePoolManager.CurrentPoolInfo.NextPoolUnlock)
 							{
 								TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CatBoxPrizePoolUnlock);
 							}
-							PlayUIProcess(m_mainCtrl.GetShowProcess(m_prizePoolManager, _1: false));
+							PlayUIProcess(m_mainCtrl.GetShowProcess(m_prizePoolManager, p2: false));
 						});
 					}
 				});
@@ -207,9 +208,9 @@ public sealed class CatBlindBoxUITask(string _1) : UITask(_1)
 		drawNetTask.Start();
 	}
 
-	private void OnRewardPreviewBtnClick(int _1, NavigateType _1)
+	private void OnRewardPreviewBtnClick(int p1, NavigateType p2)
 	{
-		PrizePoolInfo navigatePoolInfo = m_prizePoolManager.GetNavigatePoolInfo(_1, _1);
+		PrizePoolInfo navigatePoolInfo = m_prizePoolManager.GetNavigatePoolInfo(p1, p2);
 		if (navigatePoolInfo == null)
 		{
 			return;
@@ -235,9 +236,9 @@ public sealed class CatBlindBoxUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnRewardRecordBtnClick(int _1, NavigateType _1)
+	private void OnRewardRecordBtnClick(int p1, NavigateType p2)
 	{
-		PrizePoolInfo navigatePoolInfo = m_prizePoolManager.GetNavigatePoolInfo(_1, _1);
+		PrizePoolInfo navigatePoolInfo = m_prizePoolManager.GetNavigatePoolInfo(p1, p2);
 		if (navigatePoolInfo == null)
 		{
 			return;
@@ -263,18 +264,18 @@ public sealed class CatBlindBoxUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnRewardPoolChange(int _1)
+	private void OnRewardPoolChange(int p1)
 	{
-		if (m_prizePoolManager.ChangeCurrentPrizePool(_1))
+		if (m_prizePoolManager.ChangeCurrentPrizePool(p1))
 		{
 			PlayUIProcess(m_mainCtrl.GetSwitchProcess(m_prizePoolManager));
 			return;
 		}
-		Debug.LogError("Can not switch to pool:", _1);
+		Debug.LogError("Can not switch to pool:", p1);
 	}
 
-	private void OnCostItemClick(int _1)
+	private void OnCostItemClick(int p1)
 	{
-		ItemGetApproachUITask.StartUITask(ItemType.ItemType_Item, _1, CurrentIntent, -1, Pause);
+		ItemGetApproachUITask.StartUITask(ItemType.ItemType_Item, p1, CurrentIntent, -1, Pause);
 	}
 }

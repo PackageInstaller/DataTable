@@ -143,17 +143,17 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 
 	public event Action EventOnSave;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void Show(int _1, int _1, ref int _1, int _1, bool _1)
+	public void Show(int p1, int p2, ref int p3, int p4, bool p5)
 	{
-		ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = ConfigDataLoader.Instance.GetConfigDataDivineWeaponEnhanceUnitInfo(_1);
+		ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = ConfigDataLoader.Instance.GetConfigDataDivineWeaponEnhanceUnitInfo(p2);
 		m_skipButton.isOn = LocalUserConfig.Instance.Data.StarCrystalCondenseResultSkipAnim;
-		ConfigDataDivineWeaponEnhanceUnitLevelInfo unitLevelConf = ArtifactUtils.GetUnitLevelConf(_1, _1);
+		ConfigDataDivineWeaponEnhanceUnitLevelInfo unitLevelConf = ArtifactUtils.GetUnitLevelConf(p1, p2);
 		if (unitLevelConf != null)
 		{
 			Sprite sprite = AssetUtility.GetSprite(unitLevelConf.OutIcon);
@@ -161,8 +161,8 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 			m_imgOriSlot.SetSpriteSafely(sprite);
 		}
 		m_crystalRandomLst.ClearItem();
-		List<int> list = ((_1 > 0) ? PlayerContext.GamePlayer._0024VnD(_1, _1, _1) : new List<int>());
-		int num = list.IndexOf(_1);
+		List<int> list = ((p3 > 0) ? PlayerContext.GamePlayer._0024XoD(p1, p2, p3) : new List<int>());
+		int num = list.IndexOf(p4);
 		if (num >= 0)
 		{
 			list.RemoveAt(num);
@@ -174,10 +174,10 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 				list.Add(list.get_Item(Time.frameCount % list.Count));
 			}
 		}
-		num = ((list.Count > 0) ? list.LastIndexOf(_1) : (-1));
+		num = ((list.Count > 0) ? list.LastIndexOf(p4) : (-1));
 		if (num < 0)
 		{
-			list.Add(_1);
+			list.Add(p4);
 			num = list.Count - 1;
 		}
 		int num2 = list.Count - 4;
@@ -185,25 +185,25 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 		{
 			int value = list.get_Item(num2);
 			list.set_Item(num, value);
-			list.set_Item(num2, _1);
+			list.set_Item(num2, p4);
 			num = num2;
 		}
 		for (int i = 0; i < list.Count; i++)
 		{
 			StarCrystalRandomItemUIController starCrystalRandomItemUIController = m_crystalRandomLst.CreateItem();
 			starCrystalRandomItemUIController.ShowCrystal(list.get_Item(i));
-			starCrystalRandomItemUIController.SetRes(_1: false);
+			starCrystalRandomItemUIController.SetRes(p1: false);
 			if (i == num)
 			{
 				m_selCtrl = starCrystalRandomItemUIController;
 			}
 		}
 		m_resScroll.horizontalNormalizedPosition = 0f;
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(_1);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024snD(p1);
 		if (staticActor != null)
 		{
-			m_iResID = staticActor._0024Wmd(_1);
-			m_iProgress = staticActor._0024Xmd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType);
+			m_iResID = staticActor._0024Ynd(p2);
+			m_iProgress = staticActor._0024Znd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType);
 			if (m_iProgress == 0)
 			{
 				m_valueProgressBar.fillAmount = 1f;
@@ -214,8 +214,8 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 				m_valueProgressBar.fillAmount = (float)m_iProgress / 100f;
 				m_valueText.text = $"{m_iProgress}%";
 			}
-			int num3 = staticActor._0024eOC(_1);
-			m_OldItem.ShowInfo(num3);
+			int p6 = staticActor._0024CPC(p2);
+			m_OldItem.ShowInfo(p6);
 			if (m_OldItem.m_CrystalCfg != null)
 			{
 				m_levelText.text = m_OldItem.m_CrystalCfg.Level.ToString();
@@ -227,17 +227,17 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 		}
 		else
 		{
-			m_iResID = _1;
+			m_iResID = p4;
 		}
-		m_iConsumeItemID = _1;
-		ConfigDataItemInfo configDataItemInfo = (_1 ? ConfigDataLoader.Instance.GetConfigDataItemInfo(_1) : null);
+		m_iConsumeItemID = p3;
+		ConfigDataItemInfo configDataItemInfo = (p5 ? ConfigDataLoader.Instance.GetConfigDataItemInfo(p3) : null);
 		if (configDataItemInfo != null)
 		{
-			m_moneyGroup.SetActiveSafely(_1: true);
-			m_starCrystalGroup.SetActiveSafely(_1: true);
-			m_condensationAgainButton.gameObject.SetActiveSafely(_1: true);
-			m_cancelButton.SetActiveSafely(_1: false);
-			ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024wnD(_1, configDataDivineWeaponEnhanceUnitInfo.SlotType, _1);
+			m_moneyGroup.SetActiveSafely(p2: true);
+			m_starCrystalGroup.SetActiveSafely(p2: true);
+			m_condensationAgainButton.gameObject.SetActiveSafely(p2: true);
+			m_cancelButton.SetActiveSafely(p2: false);
+			ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024yoD(p1, configDataDivineWeaponEnhanceUnitInfo.SlotType, p3);
 			if (configDataStarCrystalCondense != null)
 			{
 				for (int j = 0; j < configDataStarCrystalCondense.NeedItems.Count; j++)
@@ -245,8 +245,8 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 					if (configDataStarCrystalCondense.NeedItems.get_Item(j).ItemType == ItemType.ItemType_Currency)
 					{
 						int count = configDataStarCrystalCondense.NeedItems.get_Item(j).Count;
-						long num4 = PlayerContext.GamePlayer._0024ajD((CurrencyType)configDataStarCrystalCondense.NeedItems.get_Item(j).ItemId);
-						if (count <= num4)
+						long num3 = PlayerContext.GamePlayer._0024ckD((CurrencyType)configDataStarCrystalCondense.NeedItems.get_Item(j).ItemId);
+						if (count <= num3)
 						{
 							m_moneyValueText1.text = count.ToString();
 						}
@@ -259,34 +259,34 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 				}
 			}
 			m_moneyIconImage2.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
-			int num5 = PlayerContext.GamePlayer._0024Qtd(_1, ItemType.ItemType_Material);
-			if (num5 > 0)
+			int num4 = PlayerContext.GamePlayer._0024Sud(p3, ItemType.ItemType_Material);
+			if (num4 > 0)
 			{
-				m_moneyValueText2.text = $"{num5}/1";
+				m_moneyValueText2.text = $"{num4}/1";
 			}
 			else
 			{
-				m_moneyValueText2.text = string.Format("{0}/{1}", UIUtility.AddColorTag(num5.ToString(), Color.red), "1");
+				m_moneyValueText2.text = string.Format("{0}/{1}", UIUtility.AddColorTag(num4.ToString(), Color.red), "1");
 			}
 		}
 		else
 		{
-			m_moneyGroup.SetActiveSafely(_1: false);
-			m_starCrystalGroup.SetActiveSafely(_1: false);
-			m_condensationAgainButton.gameObject.SetActiveSafely(_1: false);
-			m_cancelButton.SetActiveSafely(_1: true);
+			m_moneyGroup.SetActiveSafely(p2: false);
+			m_starCrystalGroup.SetActiveSafely(p2: false);
+			m_condensationAgainButton.gameObject.SetActiveSafely(p2: false);
+			m_cancelButton.SetActiveSafely(p2: true);
 		}
 		m_NewItem.ShowInfo(0);
 		for (int k = 0; k < m_uiFxState.gameObject.transform.childCount; k++)
 		{
-			m_uiFxState.gameObject.transform.GetChild(k).SetActiveSafely(_1: false);
+			m_uiFxState.gameObject.transform.GetChild(k).SetActiveSafely(p2: false);
 		}
 		m_pgAnimator.enabled = false;
 	}
 
-	public void EnableInteract(bool _1)
+	public void EnableInteract(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			if (m_condensationAgainButton.isActiveAndEnabled)
 			{
@@ -310,17 +310,17 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 			}
 			m_saveButton.GetComponent<CommonUIStateController>().SetToUIStateExtra("Grey");
 		}
-		m_bInteract = _1;
+		m_bInteract = p1;
 	}
 
-	public void SetFocusState(ConfigDataStarCrystalInfo _1)
+	public void SetFocusState(ConfigDataStarCrystalInfo p1)
 	{
-		m_levelText.text = _1.Level.ToString();
-		if (_1.Rarity == Rarity.Rarity_SSR)
+		m_levelText.text = p1.Level.ToString();
+		if (p1.Rarity == Rarity.Rarity_SSR)
 		{
 			m_stateQualityFrame.SetToUIStateExtra("SSR");
 		}
-		else if (_1.Rarity == Rarity.Rarity_SR)
+		else if (p1.Rarity == Rarity.Rarity_SR)
 		{
 			m_stateQualityFrame.SetToUIStateExtra("SR");
 		}
@@ -345,7 +345,7 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 		}
 		bool num = m_skipButton.isOn || m_iConsumeItemID <= 0 || m_crystalRandomLst.m_ItemList.Count <= 1;
 		focusstart = true;
-		EnableInteract(_1: false);
+		EnableInteract(p1: false);
 		if (levelUp)
 		{
 			m_valueProgressBar.fillAmount = 1f;
@@ -369,7 +369,7 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 			Vector3 position = component2.TransformPoint(component.localPosition);
 			float x = m_rcviewport.InverseTransformPoint(position).x - m_viewportcenter.localPosition.x;
 			component2.localPosition -= new Vector3(x, 0f, 0f);
-			m_selCtrl.SetRes(_1: true);
+			m_selCtrl.SetRes(p1: true);
 			SetFocusState(m_selCtrl.mCfg);
 			m_condensationResultGroup.GetComponent<CanvasGroup>().alpha = 1f;
 			focusstart = false;
@@ -390,7 +390,7 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 		m_selCtrl.ShowCrystal(m_iResID);
 		SetFocusState(m_selCtrl.mCfg);
 		m_valueText.text = $"{m_iProgress}%";
-		m_showEndButton.SetActiveSafely(_1: true);
+		m_showEndButton.SetActiveSafely(p2: true);
 		if (levelUp)
 		{
 			m_uiRestate.SetToUIStateExtra("ItemUp");
@@ -402,23 +402,23 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 		}
 		m_NewItem.ShowInfo(m_iResID);
 		yield return new WaitForSeconds(0.5f);
-		EnableInteract(_1: true);
-		m_showEndButton.SetActiveSafely(_1: false);
+		EnableInteract(p1: true);
+		m_showEndButton.SetActiveSafely(p2: false);
 		yield return 0;
 	}
 
 	private void OnShowEndCb()
 	{
-		m_uiFxState.SetActiveSafely(_1: false);
-		m_showEndButton.SetActiveSafely(_1: false);
-		EnableInteract(_1: true);
+		m_uiFxState.SetActiveSafely(p2: false);
+		m_showEndButton.SetActiveSafely(p2: false);
+		EnableInteract(p1: true);
 	}
 
-	private void OnSkipAnimToggleValueChanged(bool _1)
+	private void OnSkipAnimToggleValueChanged(bool p1)
 	{
-		if (LocalUserConfig.Instance.Data.StarCrystalCondenseResultSkipAnim != _1)
+		if (LocalUserConfig.Instance.Data.StarCrystalCondenseResultSkipAnim != p1)
 		{
-			LocalUserConfig.Instance.Data.StarCrystalCondenseResultSkipAnim = _1;
+			LocalUserConfig.Instance.Data.StarCrystalCondenseResultSkipAnim = p1;
 			LocalUserConfig.Instance.Save();
 		}
 	}
@@ -427,7 +427,7 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 	{
 	}
 
-	public void UpdateResPos(float _1)
+	public void UpdateResPos(float p1)
 	{
 		RectTransform component = m_condensationResultGroup.GetComponent<RectTransform>();
 		foreach (StarCrystalRandomItemUIController item in m_crystalRandomLst.m_ItemList)
@@ -438,7 +438,7 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 			float num = m_rcviewport.InverseTransformPoint(position).x - m_viewportcenter.localPosition.x;
 			if (item == m_selCtrl)
 			{
-				float num2 = Mathf.Min(8f + Mathf.Abs(num) / movespdpart, 1400f) * _1;
+				float num2 = Mathf.Min(8f + Mathf.Abs(num) / movespdpart, 1400f) * p1;
 				if (Mathf.Abs(num) < num2)
 				{
 					focusstart = false;
@@ -455,12 +455,12 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 			}
 			if (Mathf.Abs(num) < m_viewportcenter.rect.width)
 			{
-				item.SetRes(_1: true);
+				item.SetRes(p1: true);
 				SetFocusState(item.mCfg);
 			}
 			else
 			{
-				item.SetRes(_1: false);
+				item.SetRes(p1: false);
 			}
 		}
 	}
@@ -468,7 +468,7 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_showEndButton.SetActiveSafely(_1: false);
+		m_showEndButton.SetActiveSafely(p2: false);
 		m_showEndButton.onClick.AddListener(OnShowEndCb);
 		m_crystalRandomLst.Create(m_condensationResultGroup, m_condensationResultGroup.transform, m_gocrystal, 12);
 		m_OldItem = GameObjectUtility.AddControllerToGameObject<StarCrystalResultItemInfoUIController>(m_goOld);

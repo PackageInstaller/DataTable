@@ -112,15 +112,15 @@ public sealed class ProHomeTravelNoteAchievementInfo : IMessage<ProHomeTravelNot
 	}
 
 	[DebuggerNonUserCode]
-	public ProHomeTravelNoteAchievementInfo(ProHomeTravelNoteAchievementInfo _1)
+	public ProHomeTravelNoteAchievementInfo(ProHomeTravelNoteAchievementInfo p1)
 		: this()
 	{
-		AchievementId_ = _1.AchievementId_;
-		CompleteTime_ = _1.CompleteTime_;
-		CharacterId_ = _1.CharacterId_;
-		IsComplete_ = _1.IsComplete_;
-		IsReceiveReward_ = _1.IsReceiveReward_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		AchievementId_ = p1.AchievementId_;
+		CompleteTime_ = p1.CompleteTime_;
+		CharacterId_ = p1.CharacterId_;
+		IsComplete_ = p1.IsComplete_;
+		IsReceiveReward_ = p1.IsReceiveReward_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProHomeTravelNoteAchievementInfo : IMessage<ProHomeTravelNot
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProHomeTravelNoteAchievementInfo);
+		return Equals(p1 as ProHomeTravelNoteAchievementInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProHomeTravelNoteAchievementInfo _1)
+	public bool Equals(ProHomeTravelNoteAchievementInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (AchievementId != _1.AchievementId)
+		if (AchievementId != p1.AchievementId)
 		{
 			return false;
 		}
-		if (CompleteTime != _1.CompleteTime)
+		if (CompleteTime != p1.CompleteTime)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (IsComplete != _1.IsComplete)
+		if (IsComplete != p1.IsComplete)
 		{
 			return false;
 		}
-		if (IsReceiveReward != _1.IsReceiveReward)
+		if (IsReceiveReward != p1.IsReceiveReward)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProHomeTravelNoteAchievementInfo : IMessage<ProHomeTravelNot
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (AchievementId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(AchievementId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(AchievementId);
 		}
 		if (CompleteTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(CompleteTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(CompleteTime);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharacterId);
 		}
 		if (IsComplete)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsComplete);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsComplete);
 		}
 		if (IsReceiveReward)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsReceiveReward);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsReceiveReward);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ProHomeTravelNoteAchievementInfo : IMessage<ProHomeTravelNot
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProHomeTravelNoteAchievementInfo _1)
+	public void MergeFrom(ProHomeTravelNoteAchievementInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.AchievementId != 0)
+			if (p1.AchievementId != 0)
 			{
-				AchievementId = _1.AchievementId;
+				AchievementId = p1.AchievementId;
 			}
-			if (_1.CompleteTime != 0L)
+			if (p1.CompleteTime != 0L)
 			{
-				CompleteTime = _1.CompleteTime;
+				CompleteTime = p1.CompleteTime;
 			}
-			if (_1.CharacterId != 0)
+			if (p1.CharacterId != 0)
 			{
-				CharacterId = _1.CharacterId;
+				CharacterId = p1.CharacterId;
 			}
-			if (_1.IsComplete)
+			if (p1.IsComplete)
 			{
-				IsComplete = _1.IsComplete;
+				IsComplete = p1.IsComplete;
 			}
-			if (_1.IsReceiveReward)
+			if (p1.IsReceiveReward)
 			{
-				IsReceiveReward = _1.IsReceiveReward;
+				IsReceiveReward = p1.IsReceiveReward;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				AchievementId = _1.ReadInt32();
+				AchievementId = p1.ReadInt32();
 				break;
 			case 16u:
-				CompleteTime = _1.ReadInt64();
+				CompleteTime = p1.ReadInt64();
 				break;
 			case 24u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 32u:
-				IsComplete = _1.ReadBool();
+				IsComplete = p1.ReadBool();
 				break;
 			case 40u:
-				IsReceiveReward = _1.ReadBool();
+				IsReceiveReward = p1.ReadBool();
 				break;
 			}
 		}

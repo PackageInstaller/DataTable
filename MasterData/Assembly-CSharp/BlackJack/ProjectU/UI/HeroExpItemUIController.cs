@@ -61,17 +61,17 @@ public class HeroExpItemUIController : UIControllerBase, IPointerUpHandler, IEve
 		base.OnBindFiledsCompleted();
 	}
 
-	public void InitItem(int _1, ItemType _1, BagItem _1)
+	public void InitItem(int p1, ItemType p2, BagItem p3)
 	{
-		UIUtility.SetItemIcon(m_iconImage, _1, _1);
-		UIUtility.SetItemRarityIcon(m_frameImage, _1, _1);
-		ItemId = _1;
-		ItemType = _1;
-		BagItem = _1;
-		m_countText.text = ((_1 != null) ? _1.m_count.ToString() : "0");
+		UIUtility.SetItemIcon(m_iconImage, p1, p2);
+		UIUtility.SetItemRarityIcon(m_frameImage, p1, p2);
+		ItemId = p1;
+		ItemType = p2;
+		BagItem = p3;
+		m_countText.text = ((p3 != null) ? p3.m_count.ToString() : "0");
 		Interval = 0.18f;
 		Delay = 0.5f;
-		if (_1 != null && _1.m_count > 0)
+		if (p3 != null && p3.m_count > 0)
 		{
 			UIUtility.SetImageDefault(gameObject);
 		}
@@ -81,7 +81,7 @@ public class HeroExpItemUIController : UIControllerBase, IPointerUpHandler, IEve
 		}
 	}
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
 		m_isPointDown = true;
 		m_delay = Delay;
@@ -93,7 +93,7 @@ public class HeroExpItemUIController : UIControllerBase, IPointerUpHandler, IEve
 		}
 	}
 
-	public void OnPointerUp(PointerEventData _1)
+	public void OnPointerUp(PointerEventData p1)
 	{
 		m_isPointDown = false;
 		if (OnItemPointUp != null && !m_isDragging && usedCount == 0)
@@ -139,8 +139,8 @@ public class HeroExpItemUIController : UIControllerBase, IPointerUpHandler, IEve
 		m_lastInvokeTime = Time.time;
 	}
 
-	public void SetDelayTime(float _1)
+	public void SetDelayTime(float p1)
 	{
-		m_delay = _1;
+		m_delay = p1;
 	}
 }

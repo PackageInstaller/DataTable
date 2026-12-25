@@ -7,9 +7,9 @@ public class XiYouWayPointRewardGetNetTask : NetWorkTaskBase<XiYouWayPointReward
 {
 	private readonly List<XiyouGetRewardReqParam> m_paramList;
 
-	public XiYouWayPointRewardGetNetTask(List<XiyouGetRewardReqParam> _1)
+	public XiYouWayPointRewardGetNetTask(List<XiyouGetRewardReqParam> p1)
 	{
-		m_paramList = _1;
+		m_paramList = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,9 +29,9 @@ public class XiYouWayPointRewardGetNetTask : NetWorkTaskBase<XiYouWayPointReward
 		m_playerContext.EventOnXiyouWayPointGetRewardAck -= OnAck;
 	}
 
-	private void OnAck(int _1, List<XiyouGetRewardReqParam> _1)
+	private void OnAck(int p1, List<XiyouGetRewardReqParam> p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

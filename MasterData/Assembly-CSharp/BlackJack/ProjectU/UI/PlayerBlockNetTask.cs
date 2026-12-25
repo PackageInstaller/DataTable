@@ -7,9 +7,9 @@ public class PlayerBlockNetTask : NetWorkTaskBase
 {
 	private string m_userID;
 
-	public PlayerBlockNetTask(string _1)
+	public PlayerBlockNetTask(string p1)
 	{
-		m_userID = _1;
+		m_userID = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,9 +36,9 @@ public class PlayerBlockNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendPlayerBlockReq(m_userID);
 	}
 
-	protected void OnPlayerBlockAck(int _1)
+	protected void OnPlayerBlockAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

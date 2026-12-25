@@ -11,7 +11,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CampCliqueManualUITask(string _1) : UITask(typeof(CampCliqueManualUITask).Name)
+public sealed class CampCliqueManualUITask(string p1) : UITask(typeof(CampCliqueManualUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -42,10 +42,10 @@ public sealed class CampCliqueManualUITask(string _1) : UITask(typeof(CampClique
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CampCliqueManualUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static CampCliqueManualUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CampCliqueManualUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is CampCliqueManualUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(CampCliqueManualUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is CampCliqueManualUITask result))
 		{
 			Debug.LogError("start CampCliqueManualUITask error! ");
 			return null;
@@ -53,7 +53,7 @@ public sealed class CampCliqueManualUITask(string _1) : UITask(typeof(CampClique
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
 		if (CampMapTask.IsActive)
@@ -64,7 +64,7 @@ public sealed class CampCliqueManualUITask(string _1) : UITask(typeof(CampClique
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -82,7 +82,7 @@ public sealed class CampCliqueManualUITask(string _1) : UITask(typeof(CampClique
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
 		if (CampMapTask.IsActive)
@@ -93,10 +93,10 @@ public sealed class CampCliqueManualUITask(string _1) : UITask(typeof(CampClique
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
 		if (CampMapTask.IsActive)
@@ -107,7 +107,7 @@ public sealed class CampCliqueManualUITask(string _1) : UITask(typeof(CampClique
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -168,17 +168,17 @@ public sealed class CampCliqueManualUITask(string _1) : UITask(typeof(CampClique
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: true);
-			DelayPlayProcess(uIProcess, 0uL);
+			UIProcess p = m_mainCtrl.CreateUIProcess(p1: true);
+			DelayPlayProcess(p, 0uL);
 			m_mainCtrl.ShowCliqueList();
 		}
 	}
 
-	private void OnCliqueMissionGetRwd(int _1, int _1, List<BagItem> _1)
+	private void OnCliqueMissionGetRwd(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 			return;
 		}
 		if (m_mainCtrl != null && m_mainCtrl.isActiveAndEnabled)
@@ -186,9 +186,9 @@ public sealed class CampCliqueManualUITask(string _1) : UITask(typeof(CampClique
 			UpdateRedPoint();
 			m_mainCtrl.UpdateState();
 		}
-		if (_1 != null)
+		if (p3 != null)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p3);
 		}
 		if (CampBookUITask.Instance != null)
 		{
@@ -216,30 +216,30 @@ public sealed class CampCliqueManualUITask(string _1) : UITask(typeof(CampClique
 	public static void UpdateRedPoint()
 	{
 		Dictionary<int, ConfigDataCliqueManual> allConfigDataCliqueManual = ConfigDataLoader.Instance.GetAllConfigDataCliqueManual();
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_DIARY_CLIQUE, 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_DIARY_CLIQUE, 0);
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		foreach (KeyValuePair<int, ConfigDataCliqueManual> item in allConfigDataCliqueManual)
 		{
-			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_DIARY_CLIQUE_ID, 0, item.Key);
-			if (!playerContext.GamePlayer._0024jpD(item.Key))
+			Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_DIARY_CLIQUE_ID, 0, item.Key);
+			if (!playerContext.GamePlayer._0024lqD(item.Key))
 			{
 				continue;
 			}
 			for (int i = 0; i < item.Value.EventIDs.Count; i++)
 			{
-				CliqueMissionInfo cliqueMissionInfo = playerContext.GamePlayer._0024avd(item.Value.EventIDs.get_Item(i));
+				CliqueMissionInfo cliqueMissionInfo = playerContext.GamePlayer._0024cwd(item.Value.EventIDs.get_Item(i));
 				if (cliqueMissionInfo != null && cliqueMissionInfo.State == CliqueMissionState.Completed)
 				{
-					Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_DIARY_CLIQUE_ID, 1, item.Key);
+					Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_DIARY_CLIQUE_ID, 1, item.Key);
 					break;
 				}
 			}
 		}
 	}
 
-	private void OnClose(UIControllerBase _1)
+	private void OnClose(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (CampBookUITask.Instance != null)
@@ -250,7 +250,7 @@ public sealed class CampCliqueManualUITask(string _1) : UITask(typeof(CampClique
 		});
 	}
 
-	private void OnExplain(UIControllerBase _1)
+	private void OnExplain(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_BambooRoom);
 	}

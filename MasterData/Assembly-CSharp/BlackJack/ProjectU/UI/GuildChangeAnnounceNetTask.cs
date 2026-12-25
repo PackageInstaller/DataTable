@@ -7,9 +7,9 @@ public class GuildChangeAnnounceNetTask : NetWorkTaskBase
 {
 	private string m_announce;
 
-	public GuildChangeAnnounceNetTask(string _1)
+	public GuildChangeAnnounceNetTask(string p1)
 	{
-		m_announce = _1;
+		m_announce = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,9 +40,9 @@ public class GuildChangeAnnounceNetTask : NetWorkTaskBase
 		return result;
 	}
 
-	private void OnGuildAnnounceModifyAck(int _1)
+	private void OnGuildAnnounceModifyAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

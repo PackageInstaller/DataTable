@@ -115,17 +115,17 @@ public sealed class ProWuDaoCupEntryInfo : IMessage<ProWuDaoCupEntryInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProWuDaoCupEntryInfo(ProWuDaoCupEntryInfo _1)
+	public ProWuDaoCupEntryInfo(ProWuDaoCupEntryInfo p1)
 		: this()
 	{
-		EntryId_ = _1.EntryId_;
-		CurrentDifficulty_ = _1.CurrentDifficulty_;
-		ProsperityLevel_ = _1.ProsperityLevel_;
-		FinishedLevels_ = _1.FinishedLevels_.Clone();
-		PassedSectMax_ = _1.PassedSectMax_.Clone();
-		RewardedSlots_ = _1.RewardedSlots_.Clone();
-		Champions_ = _1.Champions_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EntryId_ = p1.EntryId_;
+		CurrentDifficulty_ = p1.CurrentDifficulty_;
+		ProsperityLevel_ = p1.ProsperityLevel_;
+		FinishedLevels_ = p1.FinishedLevels_.Clone();
+		PassedSectMax_ = p1.PassedSectMax_.Clone();
+		RewardedSlots_ = p1.RewardedSlots_.Clone();
+		Champions_ = p1.Champions_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -135,51 +135,51 @@ public sealed class ProWuDaoCupEntryInfo : IMessage<ProWuDaoCupEntryInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProWuDaoCupEntryInfo);
+		return Equals(p1 as ProWuDaoCupEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProWuDaoCupEntryInfo _1)
+	public bool Equals(ProWuDaoCupEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (CurrentDifficulty != _1.CurrentDifficulty)
+		if (CurrentDifficulty != p1.CurrentDifficulty)
 		{
 			return false;
 		}
-		if (ProsperityLevel != _1.ProsperityLevel)
+		if (ProsperityLevel != p1.ProsperityLevel)
 		{
 			return false;
 		}
-		if (!FinishedLevels_.Equals(_1.FinishedLevels_))
+		if (!FinishedLevels_.Equals(p1.FinishedLevels_))
 		{
 			return false;
 		}
-		if (!PassedSectMax_.Equals(_1.PassedSectMax_))
+		if (!PassedSectMax_.Equals(p1.PassedSectMax_))
 		{
 			return false;
 		}
-		if (!RewardedSlots_.Equals(_1.RewardedSlots_))
+		if (!RewardedSlots_.Equals(p1.RewardedSlots_))
 		{
 			return false;
 		}
-		if (!Champions_.Equals(_1.Champions_))
+		if (!Champions_.Equals(p1.Champions_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -216,30 +216,30 @@ public sealed class ProWuDaoCupEntryInfo : IMessage<ProWuDaoCupEntryInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EntryId);
 		}
 		if (CurrentDifficulty != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CurrentDifficulty);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CurrentDifficulty);
 		}
 		if (ProsperityLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ProsperityLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ProsperityLevel);
 		}
-		FinishedLevels_.WriteTo(_1, _repeated_FinishedLevels_codec);
-		PassedSectMax_.WriteTo(_1, _repeated_PassedSectMax_codec);
-		RewardedSlots_.WriteTo(_1, _repeated_RewardedSlots_codec);
-		Champions_.WriteTo(_1, _repeated_Champions_codec);
+		FinishedLevels_.WriteTo(p1, _repeated_FinishedLevels_codec);
+		PassedSectMax_.WriteTo(p1, _repeated_PassedSectMax_codec);
+		RewardedSlots_.WriteTo(p1, _repeated_RewardedSlots_codec);
+		Champions_.WriteTo(p1, _repeated_Champions_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -271,62 +271,62 @@ public sealed class ProWuDaoCupEntryInfo : IMessage<ProWuDaoCupEntryInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProWuDaoCupEntryInfo _1)
+	public void MergeFrom(ProWuDaoCupEntryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.CurrentDifficulty != 0)
+			if (p1.CurrentDifficulty != 0)
 			{
-				CurrentDifficulty = _1.CurrentDifficulty;
+				CurrentDifficulty = p1.CurrentDifficulty;
 			}
-			if (_1.ProsperityLevel != 0)
+			if (p1.ProsperityLevel != 0)
 			{
-				ProsperityLevel = _1.ProsperityLevel;
+				ProsperityLevel = p1.ProsperityLevel;
 			}
-			FinishedLevels_.Add(_1.FinishedLevels_);
-			PassedSectMax_.Add(_1.PassedSectMax_);
-			RewardedSlots_.Add(_1.RewardedSlots_);
-			Champions_.Add(_1.Champions_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			FinishedLevels_.Add(p1.FinishedLevels_);
+			PassedSectMax_.Add(p1.PassedSectMax_);
+			RewardedSlots_.Add(p1.RewardedSlots_);
+			Champions_.Add(p1.Champions_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 16u:
-				CurrentDifficulty = _1.ReadInt32();
+				CurrentDifficulty = p1.ReadInt32();
 				break;
 			case 24u:
-				ProsperityLevel = _1.ReadInt32();
+				ProsperityLevel = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				FinishedLevels_.AddEntriesFrom(_1, _repeated_FinishedLevels_codec);
+				FinishedLevels_.AddEntriesFrom(p1, _repeated_FinishedLevels_codec);
 				break;
 			case 42u:
-				PassedSectMax_.AddEntriesFrom(_1, _repeated_PassedSectMax_codec);
+				PassedSectMax_.AddEntriesFrom(p1, _repeated_PassedSectMax_codec);
 				break;
 			case 50u:
-				RewardedSlots_.AddEntriesFrom(_1, _repeated_RewardedSlots_codec);
+				RewardedSlots_.AddEntriesFrom(p1, _repeated_RewardedSlots_codec);
 				break;
 			case 58u:
-				Champions_.AddEntriesFrom(_1, _repeated_Champions_codec);
+				Champions_.AddEntriesFrom(p1, _repeated_Champions_codec);
 				break;
 			}
 		}

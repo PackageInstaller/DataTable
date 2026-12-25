@@ -106,16 +106,16 @@ public sealed class ProRawPeakArenaLobbyExtraInfo : IMessage<ProRawPeakArenaLobb
 	}
 
 	[DebuggerNonUserCode]
-	public ProRawPeakArenaLobbyExtraInfo(ProRawPeakArenaLobbyExtraInfo _1)
+	public ProRawPeakArenaLobbyExtraInfo(ProRawPeakArenaLobbyExtraInfo p1)
 		: this()
 	{
-		SelfPlayerBox_ = _1.SelfPlayerBox_.Clone();
-		AchieveTagIds_ = _1.AchieveTagIds_.Clone();
-		Grade_ = _1.Grade_;
-		IgnoreCharIds_ = _1.IgnoreCharIds_.Clone();
-		Score_ = _1.Score_;
-		Star_ = _1.Star_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SelfPlayerBox_ = p1.SelfPlayerBox_.Clone();
+		AchieveTagIds_ = p1.AchieveTagIds_.Clone();
+		Grade_ = p1.Grade_;
+		IgnoreCharIds_ = p1.IgnoreCharIds_.Clone();
+		Score_ = p1.Score_;
+		Star_ = p1.Star_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,47 +125,47 @@ public sealed class ProRawPeakArenaLobbyExtraInfo : IMessage<ProRawPeakArenaLobb
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRawPeakArenaLobbyExtraInfo);
+		return Equals(p1 as ProRawPeakArenaLobbyExtraInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRawPeakArenaLobbyExtraInfo _1)
+	public bool Equals(ProRawPeakArenaLobbyExtraInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!SelfPlayerBox_.Equals(_1.SelfPlayerBox_))
+		if (!SelfPlayerBox_.Equals(p1.SelfPlayerBox_))
 		{
 			return false;
 		}
-		if (!AchieveTagIds_.Equals(_1.AchieveTagIds_))
+		if (!AchieveTagIds_.Equals(p1.AchieveTagIds_))
 		{
 			return false;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (!IgnoreCharIds_.Equals(_1.IgnoreCharIds_))
+		if (!IgnoreCharIds_.Equals(p1.IgnoreCharIds_))
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (Star != _1.Star)
+		if (Star != p1.Star)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,29 +201,29 @@ public sealed class ProRawPeakArenaLobbyExtraInfo : IMessage<ProRawPeakArenaLobb
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		SelfPlayerBox_.WriteTo(_1, _repeated_SelfPlayerBox_codec);
-		AchieveTagIds_.WriteTo(_1, _repeated_AchieveTagIds_codec);
+		SelfPlayerBox_.WriteTo(p1, _repeated_SelfPlayerBox_codec);
+		AchieveTagIds_.WriteTo(p1, _repeated_AchieveTagIds_codec);
 		if (Grade != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Grade);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Grade);
 		}
-		IgnoreCharIds_.WriteTo(_1, _repeated_IgnoreCharIds_codec);
+		IgnoreCharIds_.WriteTo(p1, _repeated_IgnoreCharIds_codec);
 		if (Score != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Score);
 		}
 		if (Star != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Star);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Star);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -254,59 +254,59 @@ public sealed class ProRawPeakArenaLobbyExtraInfo : IMessage<ProRawPeakArenaLobb
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRawPeakArenaLobbyExtraInfo _1)
+	public void MergeFrom(ProRawPeakArenaLobbyExtraInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			SelfPlayerBox_.Add(_1.SelfPlayerBox_);
-			AchieveTagIds_.Add(_1.AchieveTagIds_);
-			if (_1.Grade != 0)
+			SelfPlayerBox_.Add(p1.SelfPlayerBox_);
+			AchieveTagIds_.Add(p1.AchieveTagIds_);
+			if (p1.Grade != 0)
 			{
-				Grade = _1.Grade;
+				Grade = p1.Grade;
 			}
-			IgnoreCharIds_.Add(_1.IgnoreCharIds_);
-			if (_1.Score != 0)
+			IgnoreCharIds_.Add(p1.IgnoreCharIds_);
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			if (_1.Star != 0)
+			if (p1.Star != 0)
 			{
-				Star = _1.Star;
+				Star = p1.Star;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				SelfPlayerBox_.AddEntriesFrom(_1, _repeated_SelfPlayerBox_codec);
+				SelfPlayerBox_.AddEntriesFrom(p1, _repeated_SelfPlayerBox_codec);
 				break;
 			case 16u:
 			case 18u:
-				AchieveTagIds_.AddEntriesFrom(_1, _repeated_AchieveTagIds_codec);
+				AchieveTagIds_.AddEntriesFrom(p1, _repeated_AchieveTagIds_codec);
 				break;
 			case 24u:
-				Grade = _1.ReadInt32();
+				Grade = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				IgnoreCharIds_.AddEntriesFrom(_1, _repeated_IgnoreCharIds_codec);
+				IgnoreCharIds_.AddEntriesFrom(p1, _repeated_IgnoreCharIds_codec);
 				break;
 			case 40u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 48u:
-				Star = _1.ReadInt32();
+				Star = p1.ReadInt32();
 				break;
 			}
 		}

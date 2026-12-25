@@ -13,20 +13,20 @@ public static class FestivalSpUtils
 {
 	public static bool IsOpen()
 	{
-		if (CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestival, _1: false))
+		if (CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestival, p2: false))
 		{
-			return UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SpringFestival, _1: false);
+			return UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SpringFestival, p2: false);
 		}
 		return false;
 	}
 
-	public static ILBSpringFestivalOperationalBase GetFestivalInfo(bool _1 = false)
+	public static ILBSpringFestivalOperationalBase GetFestivalInfo(bool p1 = false)
 	{
-		if (!CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestival, _1))
+		if (!CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestival, p1))
 		{
 			return null;
 		}
-		IEnumerable<ILBOperationalActivityBase> enumerable = GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_SpringFestival);
+		IEnumerable<ILBOperationalActivityBase> enumerable = GameStaticVar.gamePlayer._0024VZD(OperationalActivityType.OperationalActivityType_SpringFestival);
 		if (enumerable == null || !enumerable.Any())
 		{
 			return null;
@@ -44,64 +44,64 @@ public static class FestivalSpUtils
 		return OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_SpringFestivalLevel);
 	}
 
-	public static bool CheckFestivalFunOpen(GameFunctionType _1, bool _1 = false)
+	public static bool CheckFestivalFunOpen(GameFunctionType p1, bool p2 = false)
 	{
-		if (!UIUtility.CheckFunctionOpen(_1, _1))
+		if (!UIUtility.CheckFunctionOpen(p1, p2))
 		{
 			return false;
 		}
-		return _1 switch
+		return p1 switch
 		{
-			GameFunctionType.GameFunctionType_SpringFestivalLionDance => CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestivalLionDance, _1), 
-			GameFunctionType.GameFunctionType_WordsAuspicious => CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, _1), 
-			GameFunctionType.GameFunctionType_SpringFestivalMission => CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestival, _1), 
-			GameFunctionType.GameFunctionType_SpringFestivallMakeMoney => CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney, _1), 
-			GameFunctionType.GameFunctionType_SpringFestivallevel => CheckActivityOpenBetweenStartAndEnd(OperationalActivityType.OperationalActivityType_SpringFestivalLevel, _1), 
-			GameFunctionType.GameFunctionType_Fish => CheckActivityOpenBetweenStartAndEnd(OperationalActivityType.OperationalActivityType_Fish, _1), 
-			GameFunctionType.GameFunctionType_Crossword => CheckActivityOpenBetweenStartAndEnd(OperationalActivityType.OperationalActivityType_Crossword, _1), 
-			GameFunctionType.GameFunctionType_HotSpring => CheckActivityOpenBetweenStartAndEnd(OperationalActivityType.OperationalActivityType_HotSpring, _1), 
+			GameFunctionType.GameFunctionType_SpringFestivalLionDance => CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestivalLionDance, p2), 
+			GameFunctionType.GameFunctionType_WordsAuspicious => CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, p2), 
+			GameFunctionType.GameFunctionType_SpringFestivalMission => CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestival, p2), 
+			GameFunctionType.GameFunctionType_SpringFestivallMakeMoney => CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney, p2), 
+			GameFunctionType.GameFunctionType_SpringFestivallevel => CheckActivityOpenBetweenStartAndEnd(OperationalActivityType.OperationalActivityType_SpringFestivalLevel, p2), 
+			GameFunctionType.GameFunctionType_Fish => CheckActivityOpenBetweenStartAndEnd(OperationalActivityType.OperationalActivityType_Fish, p2), 
+			GameFunctionType.GameFunctionType_Crossword => CheckActivityOpenBetweenStartAndEnd(OperationalActivityType.OperationalActivityType_Crossword, p2), 
+			GameFunctionType.GameFunctionType_HotSpring => CheckActivityOpenBetweenStartAndEnd(OperationalActivityType.OperationalActivityType_HotSpring, p2), 
 			_ => true, 
 		};
 	}
 
-	public static bool CheckFestivalFunOpen(IFestivalSubEntryParam _1, bool _1 = false)
+	public static bool CheckFestivalFunOpen(IFestivalSubEntryParam p1, bool p2 = false)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			if (_1)
+			if (p2)
 			{
 				TipWindowUITask.ShowTipWindow(-33, TipWindowUITask.TipType.Normal);
 			}
 			return false;
 		}
-		if (_1.FuncType != GameFunctionType.GameFunctionType_None && !UIUtility.CheckFunctionOpen(_1.FuncType, _1))
+		if (p1.FuncType != GameFunctionType.GameFunctionType_None && !UIUtility.CheckFunctionOpen(p1.FuncType, p2))
 		{
 			return false;
 		}
-		if (_1.ActivityType != OperationalActivityType.OperationalActivityType_None)
+		if (p1.ActivityType != OperationalActivityType.OperationalActivityType_None)
 		{
-			return CheckActivityOpenBetweenStartAndRewardEnd(_1.ActivityType, _1);
+			return CheckActivityOpenBetweenStartAndRewardEnd(p1.ActivityType, p2);
 		}
 		return true;
 	}
 
-	public static void JumpFestivalSubEntry(IFestivalSubEntryParam _1, UITask _1)
+	public static void JumpFestivalSubEntry(IFestivalSubEntryParam p1, UITask p2)
 	{
-		if (!CheckFestivalFunOpen(_1, _1: true))
+		if (!CheckFestivalFunOpen(p1, p2: true))
 		{
 			return;
 		}
-		UIIntent uIIntent = ((_1 != null) ? _1.CurrentIntent : null);
-		if (_1.FuncType == GameFunctionType.GameFunctionType_SpringFestivalLionDance)
+		UIIntent uIIntent = ((p2 != null) ? p2.CurrentIntent : null);
+		if (p1.FuncType == GameFunctionType.GameFunctionType_SpringFestivalLionDance)
 		{
-			if (SpringMusicSelectUITask.StartTask(uIIntent) && _1 != null)
+			if (SpringMusicSelectUITask.StartTask(uIIntent) && p2 != null)
 			{
-				_1.Pause();
+				p2.Pause();
 			}
 		}
-		else if (_1.FuncType == GameFunctionType.GameFunctionType_WordsAuspicious)
+		else if (p1.FuncType == GameFunctionType.GameFunctionType_WordsAuspicious)
 		{
-			IEnumerable<ReceiveWordInfo> enumerable = GameStaticVar.gamePlayer._0024RuD();
+			IEnumerable<ReceiveWordInfo> enumerable = GameStaticVar.gamePlayer._0024TvD();
 			if (enumerable == null || !enumerable.Any())
 			{
 				FestivalWordUITask.StartUITask();
@@ -111,79 +111,79 @@ public static class FestivalSpUtils
 				FestivalEnvelopeUITask.StartUITaskWithNet();
 			}
 		}
-		else if (_1.FuncType == GameFunctionType.GameFunctionType_SpringFestivalMission)
+		else if (p1.FuncType == GameFunctionType.GameFunctionType_SpringFestivalMission)
 		{
 			FestivalMissionUITask.StartUITask();
 		}
-		else if (_1.FuncType == GameFunctionType.GameFunctionType_SpringFestivallMakeMoney)
+		else if (p1.FuncType == GameFunctionType.GameFunctionType_SpringFestivallMakeMoney)
 		{
 			TianLuNaCaiEntryUITask.StartUITask(uIIntent);
 		}
-		else if (_1.FuncType == GameFunctionType.GameFunctionType_SpringFestivallevel)
+		else if (p1.FuncType == GameFunctionType.GameFunctionType_SpringFestivallevel)
 		{
-			if (_1.Version == 1)
+			if (p1.Version == 1)
 			{
-				FestivalLevelUITask.StartUITask(FestivalUtility.GetFestivalLevelInfo()._0024pIe(), uIIntent);
+				FestivalLevelUITask.StartUITask(FestivalUtility.GetFestivalLevelInfo()._0024eke(), uIIntent);
 			}
 			else
 			{
-				FestivalSpLevelUITask.StartUITask(GetFestivalLevelInfo()._0024pIe(), uIIntent);
+				FestivalSpLevelUITask.StartUITask(GetFestivalLevelInfo()._0024eke(), uIIntent);
 			}
 		}
-		else if (_1.FuncType == GameFunctionType.GameFunctionType_Fish)
+		else if (p1.FuncType == GameFunctionType.GameFunctionType_Fish)
 		{
 			MiniFishGameEntranceUITask.StartUITask(uIIntent);
 		}
-		else if (_1.FuncType == GameFunctionType.GameFunctionType_HotSpring)
+		else if (p1.FuncType == GameFunctionType.GameFunctionType_HotSpring)
 		{
-			if (HotSpringMainUITask.StartUITask(uIIntent) != null && _1 != null)
+			if (HotSpringMainUITask.StartUITask(uIIntent) != null && p2 != null)
 			{
-				_1.Pause();
+				p2.Pause();
 			}
 		}
-		else if (_1.FuncType == GameFunctionType.GameFunctionType_Crossword)
+		else if (p1.FuncType == GameFunctionType.GameFunctionType_Crossword)
 		{
-			if (CrosswordMainUITask.StartUITask(uIIntent) != null && _1 != null)
+			if (CrosswordMainUITask.StartUITask(uIIntent) != null && p2 != null)
 			{
-				_1.Pause();
+				p2.Pause();
 			}
 		}
 		else
 		{
-			if (_1.ActivityType != OperationalActivityType.OperationalActivityType_SpringFestivalShiTang)
+			if (p1.ActivityType != OperationalActivityType.OperationalActivityType_SpringFestivalShiTang)
 			{
 				return;
 			}
 			FestivalShiTangUITask.StartUITask(uIIntent, () =>
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1.Stop();
+					p2.Stop();
 				}
 			});
 		}
 	}
 
-	public static void GetFestivalValue(ref List<ConfigDataFestiveValueInfo> _1)
+	public static void GetFestivalValue(ref List<ConfigDataFestiveValueInfo> p1)
 	{
-		_1.Clear();
+		p1.Clear();
 	}
 
-	public static bool CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType _1, bool _1 = true)
+	public static bool CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType p1, bool p2 = true)
 	{
-		IEnumerable<ILBOperationalActivityBase> enumerable = GameStaticVar.gamePlayer._0024TYD(_1);
+		IEnumerable<ILBOperationalActivityBase> enumerable = GameStaticVar.gamePlayer._0024VZD(p1);
 		if (enumerable == null || !enumerable.Any())
 		{
-			if (_1)
+			if (p2)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
 			return false;
 		}
 		ILBOperationalActivityBase iLBOperationalActivityBase = enumerable.First();
-		if (iLBOperationalActivityBase._0024UIe(GameStaticVar.gamePlayer._0024NTd()) || !iLBOperationalActivityBase._0024VIe(GameStaticVar.gamePlayer._0024NTd()))
+		if (iLBOperationalActivityBase._0024Jke(GameStaticVar.gamePlayer._0024PUd()) || !iLBOperationalActivityBase._0024Kke(GameStaticVar.gamePlayer._0024PUd()))
 		{
-			if (_1)
+			if (p2)
 			{
 				ShowActivityTimePopUp(iLBOperationalActivityBase);
 			}
@@ -192,20 +192,20 @@ public static class FestivalSpUtils
 		return true;
 	}
 
-	public static bool CheckActivityOpenBetweenStartAndEnd(OperationalActivityType _1, bool _1 = true)
+	public static bool CheckActivityOpenBetweenStartAndEnd(OperationalActivityType p1, bool p2 = true)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(p1);
 		if (iLBOperationalActivityBase == null)
 		{
-			if (_1)
+			if (p2)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
 			return false;
 		}
-		if (iLBOperationalActivityBase._0024uIe(GameStaticVar.gamePlayer._0024NTd()) || !iLBOperationalActivityBase._0024VIe(GameStaticVar.gamePlayer._0024NTd()))
+		if (iLBOperationalActivityBase._0024jke(GameStaticVar.gamePlayer._0024PUd()) || !iLBOperationalActivityBase._0024Kke(GameStaticVar.gamePlayer._0024PUd()))
 		{
-			if (_1)
+			if (p2)
 			{
 				ShowActivityTimePopUp(iLBOperationalActivityBase);
 			}
@@ -214,26 +214,26 @@ public static class FestivalSpUtils
 		return true;
 	}
 
-	private static void ShowActivityTimePopUp(ILBOperationalActivityBase _1)
+	private static void ShowActivityTimePopUp(ILBOperationalActivityBase p1)
 	{
-		DateTime dateTime = _1._0024RIe();
-		TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringFestivalTip8), dateTime.Year, dateTime.Month, dateTime.Day, dateTime.Hour));
+		DateTime dateTime = p1._0024Gke();
+		TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SpringFestivalTip8), dateTime.Year, dateTime.Month, dateTime.Day, dateTime.Hour));
 	}
 
-	public static bool CanReceiveReward(out int _1)
+	public static bool CanReceiveReward(out int p1)
 	{
-		_1 = 0;
+		p1 = 0;
 		ILBSpringFestivalOperationalBase festivalInfo = GetFestivalInfo();
 		if (festivalInfo == null)
 		{
 			return false;
 		}
-		int num = festivalInfo._0024sje();
-		int maxLevel = ConfigDataFestiveValueInfo.GetMaxLevel(festivalInfo._0024rje());
+		int num = festivalInfo._0024hKe();
+		int maxLevel = ConfigDataFestiveValueInfo.GetMaxLevel(festivalInfo._0024gKe());
 		if (num >= maxLevel)
 		{
-			return GameStaticVar.gamePlayer._0024gzD(out _1);
+			return GameStaticVar.gamePlayer._0024iae(out p1);
 		}
-		return GameStaticVar.gamePlayer._0024fzD(out _1);
+		return GameStaticVar.gamePlayer._0024hae(out p1);
 	}
 }

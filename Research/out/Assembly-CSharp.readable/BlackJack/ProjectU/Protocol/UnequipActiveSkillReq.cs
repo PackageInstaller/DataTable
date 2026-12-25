@@ -1,0 +1,206 @@
+using System;
+using System.Diagnostics;
+using Google.Protobuf;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ProjectU.Protocol;
+
+[Serializable]
+public sealed class UnequipActiveSkillReq : IMessage<UnequipActiveSkillReq>, IMessage, IEquatable<UnequipActiveSkillReq>, IDeepCloneable<UnequipActiveSkillReq>
+{
+	private static readonly MessageParser<UnequipActiveSkillReq> _parser = new MessageParser<UnequipActiveSkillReq>(() => new UnequipActiveSkillReq());
+
+	private UnknownFieldSet _unknownFields;
+
+	public const int CharIdFieldNumber = 1;
+
+	private int CharId_;
+
+	public const int SkillIdFieldNumber = 2;
+
+	private int SkillId_;
+
+	[DebuggerNonUserCode]
+	public static MessageParser<UnequipActiveSkillReq> Parser => _parser;
+
+	[DebuggerNonUserCode]
+	public static MessageDescriptor Descriptor => CharacterReflection.Descriptor.MessageTypes.get_Item(4);
+
+	[DebuggerNonUserCode]
+	MessageDescriptor IMessage.Descriptor => Descriptor;
+
+	[DebuggerNonUserCode]
+	public int CharId
+	{
+		get
+		{
+			return CharId_;
+		}
+		set
+		{
+			CharId_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int SkillId
+	{
+		get
+		{
+			return SkillId_;
+		}
+		set
+		{
+			SkillId_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public UnequipActiveSkillReq()
+	{
+	}
+
+	[DebuggerNonUserCode]
+	public UnequipActiveSkillReq(UnequipActiveSkillReq p1)
+		: this()
+	{
+		CharId_ = p1.CharId_;
+		SkillId_ = p1.SkillId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public UnequipActiveSkillReq Clone()
+	{
+		return new UnequipActiveSkillReq(this);
+	}
+
+	[DebuggerNonUserCode]
+	public override bool Equals(object p1)
+	{
+		return Equals(p1 as UnequipActiveSkillReq);
+	}
+
+	[DebuggerNonUserCode]
+	public bool Equals(UnequipActiveSkillReq p1)
+	{
+		if (p1 == null)
+		{
+			return false;
+		}
+		if (p1 == this)
+		{
+			return true;
+		}
+		if (CharId != p1.CharId)
+		{
+			return false;
+		}
+		if (SkillId != p1.SkillId)
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, p1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public override int GetHashCode()
+	{
+		int num = 1;
+		if (CharId != 0)
+		{
+			num ^= CharId.GetHashCode();
+		}
+		if (SkillId != 0)
+		{
+			num ^= SkillId.GetHashCode();
+		}
+		if (_unknownFields != null)
+		{
+			num ^= _unknownFields.GetHashCode();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public override string ToString()
+	{
+		return JsonFormatter.ToDiagnosticString(this);
+	}
+
+	[DebuggerNonUserCode]
+	public void WriteTo(CodedOutputStream p1)
+	{
+		if (CharId != 0)
+		{
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharId);
+		}
+		if (SkillId != 0)
+		{
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SkillId);
+		}
+		if (_unknownFields != null)
+		{
+			_unknownFields.WriteTo(p1);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int CalculateSize()
+	{
+		int num = 0;
+		if (CharId != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(CharId);
+		}
+		if (SkillId != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(SkillId);
+		}
+		if (_unknownFields != null)
+		{
+			num += _unknownFields.CalculateSize();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(UnequipActiveSkillReq p1)
+	{
+		if (p1 != null)
+		{
+			if (p1.CharId != 0)
+			{
+				CharId = p1.CharId;
+			}
+			if (p1.SkillId != 0)
+			{
+				SkillId = p1.SkillId;
+			}
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(CodedInputStream p1)
+	{
+		uint num;
+		while ((num = p1.ReadTag()) != 0)
+		{
+			switch (num)
+			{
+			default:
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
+				break;
+			case 8u:
+				CharId = p1.ReadInt32();
+				break;
+			case 16u:
+				SkillId = p1.ReadInt32();
+				break;
+			}
+		}
+	}
+}

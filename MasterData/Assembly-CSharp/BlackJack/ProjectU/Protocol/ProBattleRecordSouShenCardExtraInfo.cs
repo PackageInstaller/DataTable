@@ -37,11 +37,11 @@ public sealed class ProBattleRecordSouShenCardExtraInfo : IMessage<ProBattleReco
 	}
 
 	[DebuggerNonUserCode]
-	public ProBattleRecordSouShenCardExtraInfo(ProBattleRecordSouShenCardExtraInfo _1)
+	public ProBattleRecordSouShenCardExtraInfo(ProBattleRecordSouShenCardExtraInfo p1)
 		: this()
 	{
-		PlayerCardRecords_ = _1.PlayerCardRecords_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PlayerCardRecords_ = p1.PlayerCardRecords_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class ProBattleRecordSouShenCardExtraInfo : IMessage<ProBattleReco
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBattleRecordSouShenCardExtraInfo);
+		return Equals(p1 as ProBattleRecordSouShenCardExtraInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBattleRecordSouShenCardExtraInfo _1)
+	public bool Equals(ProBattleRecordSouShenCardExtraInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!PlayerCardRecords_.Equals(_1.PlayerCardRecords_))
+		if (!PlayerCardRecords_.Equals(p1.PlayerCardRecords_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class ProBattleRecordSouShenCardExtraInfo : IMessage<ProBattleReco
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		PlayerCardRecords_.WriteTo(_1, _repeated_PlayerCardRecords_codec);
+		PlayerCardRecords_.WriteTo(p1, _repeated_PlayerCardRecords_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class ProBattleRecordSouShenCardExtraInfo : IMessage<ProBattleReco
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBattleRecordSouShenCardExtraInfo _1)
+	public void MergeFrom(ProBattleRecordSouShenCardExtraInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlayerCardRecords_.Add(_1.PlayerCardRecords_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			PlayerCardRecords_.Add(p1.PlayerCardRecords_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				PlayerCardRecords_.AddEntriesFrom(_1, _repeated_PlayerCardRecords_codec);
+				PlayerCardRecords_.AddEntriesFrom(p1, _repeated_PlayerCardRecords_codec);
 			}
 		}
 	}

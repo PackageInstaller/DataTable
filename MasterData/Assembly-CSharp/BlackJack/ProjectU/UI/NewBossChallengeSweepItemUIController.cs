@@ -60,20 +60,20 @@ public class NewBossChallengeSweepItemUIController : UIControllerBase
 
 	public event Action<BossChallengeExLevelInfo> EventOnSweepCb;
 
-	public void ShowItem(BossChallengeExLevelInfo _1, int _1 = 0)
+	public void ShowItem(BossChallengeExLevelInfo p1, int p2 = 0)
 	{
-		LevelInfo = _1;
-		ConfigDataBossChallengeExLevelInfo confExLevelInfo = _1.ConfExLevelInfo;
-		BossChallengeExLevelSate state = _1.State;
+		LevelInfo = p1;
+		ConfigDataBossChallengeExLevelInfo confExLevelInfo = p1.ConfExLevelInfo;
+		BossChallengeExLevelSate state = p1.State;
 		IsPass = state != BossChallengeExLevelSate.New;
 		m_text.text = confExLevelInfo.LevelDifficulty.ToString();
 		m_costValueText.text = confExLevelInfo.EnergySuccess.ToString();
-		m_raidGroup.SetActiveSafely(_1: true);
+		m_raidGroup.SetActiveSafely(p2: true);
 		if (!IsPass)
 		{
-			m_raidGroup.SetActiveSafely(_1: false);
+			m_raidGroup.SetActiveSafely(p2: false);
 		}
-		m_recommandText.SetActiveSafely(_1 == _1.Id && IsPass);
+		m_recommandText.SetActiveSafely(p2 == p1.Id && IsPass);
 		UpdateDropReward();
 	}
 
@@ -87,17 +87,17 @@ public class NewBossChallengeSweepItemUIController : UIControllerBase
 
 	private void UpdateDropReward()
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(LevelInfo.ConfExLevelInfo.SweepDropId, out var );
+		CommonLogicUtil.ConvertDropIdToBagItemBase(LevelInfo.ConfExLevelInfo.SweepDropId, out var p);
 		m_itemCtrls.Deactive();
-		for (int i = 0; i < .Count; i++)
+		for (int i = 0; i < p.Count; i++)
 		{
-			bool _2 = false;
-			CommonItemIconUIController commonItemIconUIController = m_itemCtrls.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			CommonItemIconUIController commonItemIconUIController = m_itemCtrls.Allocate(out p2);
+			if (p2)
 			{
 				commonItemIconUIController.RegisterDefaultItemClick();
-				commonItemIconUIController.SetActiveSafely(_1: true);
-				commonItemIconUIController.SetItemInfo(.get_Item(i), .get_Item(i).m_count > 0);
+				commonItemIconUIController.SetActiveSafely(p2: true);
+				commonItemIconUIController.SetItemInfo(p.get_Item(i), p.get_Item(i).m_count > 0);
 			}
 		}
 	}

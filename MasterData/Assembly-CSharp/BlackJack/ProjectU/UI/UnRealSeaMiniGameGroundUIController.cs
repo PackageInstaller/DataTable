@@ -162,61 +162,61 @@ public class UnRealSeaMiniGameGroundUIController : UIControllerBase
 
 	public UIProcess CreateRoundUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Round", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Round", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateBattleUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Battle", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Battle", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateGameOverUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Gameover", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Gameover", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateRedScreenUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_redEffectUIStateController, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_redEffectUIStateController, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateGameOverCloseUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "GameoverClose", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "GameoverClose", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateCloseUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateKillNumIncreaseUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_killNumGroup, "NumberIncrease", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_killNumGroup, "NumberIncrease", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void Tick(int _1, int _1)
+	public void Tick(int p1, int p2)
 	{
-		EnemyMove(_1);
-		if (_1 % m_sortEnemyUIFrame == 0)
+		EnemyMove(p1);
+		if (p2 % m_sortEnemyUIFrame == 0)
 		{
 			m_aliveEnemyList.SortGameObjectsLayer();
 		}
 		EnemyAfterMove();
 	}
 
-	public void OnGameStart(int _1)
+	public void OnGameStart(int p1)
 	{
 		m_aliveEnemyList = new List<UnRealSeaMiniGameEnemyUIController>();
-		m_buildingBloodUIState.SetActiveSafely(_1: true);
-		m_buildingHpText.text = _1.ToString();
+		m_buildingBloodUIState.SetActiveSafely(p2: true);
+		m_buildingHpText.text = p1.ToString();
 		m_bloodImage.fillAmount = 1f;
 		PlayPlayerIdleAnim();
 	}
@@ -226,110 +226,110 @@ public class UnRealSeaMiniGameGroundUIController : UIControllerBase
 		Clear();
 	}
 
-	public void OnEnemyKilled(int _1)
+	public void OnEnemyKilled(int p1)
 	{
 		if (EventOnEnemyKilled != null)
 		{
-			EventOnEnemyKilled(_1);
+			EventOnEnemyKilled(p1);
 		}
 	}
 
-	public void OnEnemyArrive(int _1)
+	public void OnEnemyArrive(int p1)
 	{
 		if (EventOnEnemyArrive != null)
 		{
-			EventOnEnemyArrive(_1);
+			EventOnEnemyArrive(p1);
 		}
 	}
 
-	public void PlayerLevelUpView(int _1)
+	public void PlayerLevelUpView(int p1)
 	{
 		PlayLevelUpEffect();
-		SetPlayerLevelTxt(_1);
+		SetPlayerLevelTxt(p1);
 	}
 
-	public void RefreshCDTimeUI(int _1)
+	public void RefreshCDTimeUI(int p1)
 	{
-		m_countDownNumText.text = _1.ToString();
+		m_countDownNumText.text = p1.ToString();
 	}
 
-	public void EnemySpawn(int _1, ConfigDataXianJianGameEnemyInfo _1, bool _1, int _1)
+	public void EnemySpawn(int p1, ConfigDataXianJianGameEnemyInfo p2, bool p3, int p4)
 	{
-		Vector2 enemyStartPosByIndex = GetEnemyStartPosByIndex(_1);
-		Vector2 enemyTargetPosByIndex = GetEnemyTargetPosByIndex(_1);
-		UnRealSeaMiniGameEnemyUIController unRealSeaMiniGameEnemyUIController = CreateEnemyInstance(_1);
-		unRealSeaMiniGameEnemyUIController.InitEnemy(_1.ID, enemyStartPosByIndex, enemyTargetPosByIndex, _1.Speed, _1.Hp, _1, _1, _1);
+		Vector2 enemyStartPosByIndex = GetEnemyStartPosByIndex(p1);
+		Vector2 enemyTargetPosByIndex = GetEnemyTargetPosByIndex(p1);
+		UnRealSeaMiniGameEnemyUIController unRealSeaMiniGameEnemyUIController = CreateEnemyInstance(p2);
+		unRealSeaMiniGameEnemyUIController.InitEnemy(p2.ID, enemyStartPosByIndex, enemyTargetPosByIndex, p2.Speed, p2.Hp, p3, p1, p4);
 		m_aliveEnemyList.Add(unRealSeaMiniGameEnemyUIController);
 	}
 
-	public void BuffSpawn(int _1, ConfigDataXianJianGameEnemyInfo _1, int _1)
+	public void BuffSpawn(int p1, ConfigDataXianJianGameEnemyInfo p2, int p3)
 	{
-		Vector2 enemyStartPosByIndex = GetEnemyStartPosByIndex(_1);
-		Vector2 enemyTargetPosByIndex = GetEnemyTargetPosByIndex(_1);
-		UnRealSeaMiniGameEnemyUIController unRealSeaMiniGameEnemyUIController = CreateBuffInstance(_1);
-		unRealSeaMiniGameEnemyUIController.InitEnemy(_1.ID, enemyStartPosByIndex, enemyTargetPosByIndex, _1.Speed, _1.Hp, _1: false, _1, _1);
+		Vector2 enemyStartPosByIndex = GetEnemyStartPosByIndex(p1);
+		Vector2 enemyTargetPosByIndex = GetEnemyTargetPosByIndex(p1);
+		UnRealSeaMiniGameEnemyUIController unRealSeaMiniGameEnemyUIController = CreateBuffInstance(p2);
+		unRealSeaMiniGameEnemyUIController.InitEnemy(p2.ID, enemyStartPosByIndex, enemyTargetPosByIndex, p2.Speed, p2.Hp, p6: false, p1, p3);
 		m_aliveEnemyList.Add(unRealSeaMiniGameEnemyUIController);
 	}
 
-	public void TryAttackEnemyByTouchPos(Vector2 _1, int _1, int _1)
+	public void TryAttackEnemyByTouchPos(Vector2 p1, int p2, int p3)
 	{
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_enemyLayer.transform as RectTransform, _1, uiSceneGroup1Camera, out var localPoint);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_enemyLayer.transform as RectTransform, p1, uiSceneGroup1Camera, out var localPoint);
 		for (int i = 0; i < m_aliveEnemyList.Count; i++)
 		{
-			if (Vector2.Distance(m_aliveEnemyList.get_Item(i).transform.localPosition, localPoint) <= (float)_1)
+			if (Vector2.Distance(m_aliveEnemyList.get_Item(i).transform.localPosition, localPoint) <= (float)p3)
 			{
-				m_aliveEnemyList.get_Item(i).BeAttacked(_1);
+				m_aliveEnemyList.get_Item(i).BeAttacked(p2);
 			}
 		}
 		PlayPlayerAttackAnim();
 	}
 
-	public void AttackAllEnemy(int _1)
+	public void AttackAllEnemy(int p1)
 	{
 		for (int i = 0; i < m_aliveEnemyList.Count; i++)
 		{
-			m_aliveEnemyList.get_Item(i).BeAttacked(_1);
+			m_aliveEnemyList.get_Item(i).BeAttacked(p1);
 		}
 	}
 
-	public void SetGameResultUI(int _1, int _1, int _1, int _1, int _1, int _1)
+	public void SetGameResultUI(int p1, int p2, int p3, int p4, int p5, int p6)
 	{
-		m_thisTimeKillNumText.text = _1.ToString();
-		m_highestRecordNumText.text = _1.ToString();
-		m_resultPlayerHpProgressbar.fillAmount = (float)_1 * 1f / (float)_1;
-		m_resultPlayerHpText1.text = _1.ToString();
-		m_resultPlayerHpText2.text = $"/{_1.ToString()}";
-		m_beforeLevel.text = _1.ToString();
-		m_afterLevel.text = _1.ToString();
-		m_levelState.SetToUIStateExtra((_1 == _1) ? "None" : "Change", true);
+		m_thisTimeKillNumText.text = p1.ToString();
+		m_highestRecordNumText.text = p2.ToString();
+		m_resultPlayerHpProgressbar.fillAmount = (float)p3 * 1f / (float)p4;
+		m_resultPlayerHpText1.text = p3.ToString();
+		m_resultPlayerHpText2.text = $"/{p4.ToString()}";
+		m_beforeLevel.text = p5.ToString();
+		m_afterLevel.text = p6.ToString();
+		m_levelState.SetToUIStateExtra((p5 == p6) ? "None" : "Change", p2: true);
 	}
 
-	public void SetPlayerLevelTxt(int _1)
+	public void SetPlayerLevelTxt(int p1)
 	{
-		m_playerLevelNumText.text = _1.ToString();
+		m_playerLevelNumText.text = p1.ToString();
 	}
 
-	public void SetPlayerKillNum(int _1)
+	public void SetPlayerKillNum(int p1)
 	{
-		m_killNumText.text = _1.ToString();
+		m_killNumText.text = p1.ToString();
 	}
 
 	public void HideUIBeforeStartGame()
 	{
-		m_killNumGroup.SetActiveSafely(_1: false);
+		m_killNumGroup.SetActiveSafely(p2: false);
 	}
 
 	public void ShowUIAfterStartGame()
 	{
-		m_killNumGroup.SetActiveSafely(_1: true);
+		m_killNumGroup.SetActiveSafely(p2: true);
 	}
 
 	public void PlayBuffEffectIdle()
 	{
-		m_buffSpine.SetActiveSafely(_1: true);
+		m_buffSpine.SetActiveSafely(p2: true);
 		AudioPlayUtility.PlaySoundIndependently("UI_XianJianQiXiaZhuan_Buff");
-		m_buffSpine.PlayInternal("idle", false, 0, 0.2f, false);
+		m_buffSpine.PlayInternal("idle", p2: false, 0, 0.2f, p5: false);
 		try
 		{
 			m_buffGraphic.Update();
@@ -342,10 +342,10 @@ public class UnRealSeaMiniGameGroundUIController : UIControllerBase
 
 	private void PlayBuffEffectStar()
 	{
-		m_buffSpine.PlayInternal("buffStar", _1: false, 0, 0.2f, _1: true, () =>
+		m_buffSpine.PlayInternal("buffStar", p2: false, 0, 0.2f, p5: true, () =>
 		{
 			m_buffSpine.Stop(0f);
-			m_buffSpine.SetActiveSafely(_1: false);
+			m_buffSpine.SetActiveSafely(p2: false);
 		});
 		try
 		{
@@ -356,39 +356,39 @@ public class UnRealSeaMiniGameGroundUIController : UIControllerBase
 		}
 	}
 
-	public void ShowBuffUI(XianJianKilledEffectType _1, int _1)
+	public void ShowBuffUI(XianJianKilledEffectType p1, int p2)
 	{
 		string text = null;
-		switch (_1)
+		switch (p1)
 		{
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_A:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffA);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ShilipoBuffA);
 			break;
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_B:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffB);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ShilipoBuffB);
 			break;
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_C:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffC);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ShilipoBuffC);
 			break;
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_D:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffD);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ShilipoBuffD);
 			break;
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_E:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffE);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ShilipoBuffE);
 			break;
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_F:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffF);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ShilipoBuffF);
 			break;
 		}
 		if (text != null)
 		{
-			if (_1 == XianJianKilledEffectType.XianJianKilledEffectType_Buff_F)
+			if (p1 == XianJianKilledEffectType.XianJianKilledEffectType_Buff_F)
 			{
 				CreateBuffItem(text);
 			}
 			else
 			{
-				CreateBuffItem(string.Format(text, _1.ToString()));
+				CreateBuffItem(string.Format(text, p2.ToString()));
 			}
 		}
 	}
@@ -404,8 +404,8 @@ public class UnRealSeaMiniGameGroundUIController : UIControllerBase
 	public void ShowRedScreenEffect()
 	{
 		Debug.LogError("全屏红色特效");
-		m_redEffectObj.SetActiveSafely(_1: true);
-		m_redEffectUIStateController.SetToUIStateExtra("Show", _1: true, _1: false, delegate
+		m_redEffectObj.SetActiveSafely(p2: true);
+		m_redEffectUIStateController.SetToUIStateExtra("Show", p2: true, p3: false, (bool p1) =>
 		{
 		});
 	}
@@ -439,16 +439,16 @@ public class UnRealSeaMiniGameGroundUIController : UIControllerBase
 		m_levelUpGraphic = m_levelupSpine.gameObject.GetComponent<SkeletonGraphic>();
 		m_buffSpine.Init();
 		m_buffGraphic = m_buffSpine.gameObject.GetComponent<SkeletonGraphic>();
-		m_buffSpine.SetActiveSafely(_1: false);
+		m_buffSpine.SetActiveSafely(p2: false);
 		InitEnemyPool();
-		m_buffItem.SetActiveSafely(_1: false);
+		m_buffItem.SetActiveSafely(p2: false);
 	}
 
-	private void EnemyMove(int _1)
+	private void EnemyMove(int p1)
 	{
 		for (int i = 0; i < m_aliveEnemyList.Count; i++)
 		{
-			m_aliveEnemyList.get_Item(i).DeltaMove(Time.deltaTime, _1);
+			m_aliveEnemyList.get_Item(i).DeltaMove(Time.deltaTime, p1);
 			m_aliveEnemyList.get_Item(i).UpdateCurrentTargetPos();
 		}
 	}
@@ -477,9 +477,9 @@ public class UnRealSeaMiniGameGroundUIController : UIControllerBase
 		}
 	}
 
-	private Vector2 GetEnemyStartPosByIndex(int _1)
+	private Vector2 GetEnemyStartPosByIndex(int p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			1 => (Vector2)m_aStartPoint.transform.position, 
 			2 => (Vector2)m_bStartPoint.transform.position, 
@@ -489,9 +489,9 @@ public class UnRealSeaMiniGameGroundUIController : UIControllerBase
 		};
 	}
 
-	public Vector2 GetEnemyTargetPosByIndex(int _1)
+	public Vector2 GetEnemyTargetPosByIndex(int p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			1 => (Vector2)m_aEndPoint.transform.position, 
 			2 => (Vector2)m_bEndPoint.transform.position, 
@@ -503,16 +503,16 @@ public class UnRealSeaMiniGameGroundUIController : UIControllerBase
 
 	private void InitEnemyPool()
 	{
-		m_monsterGroupPool = base.gameObject.AddComponent<GameObjectPool>();
-		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/CriticalHit/CriticalHit_Graphic_Prefab.prefab");
-		GameObject gameObject2 = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/iceDebuff/iceDebuff_Graphic_Prefab.prefab");
-		GameObjectUtility.AddControllerToGameObject<UnRealSeaMiniGameEnemyUIController>(m_monsterGroup).InitBuffSpine(gameObject, gameObject2);
+		m_monsterGroupPool = gameObject.AddComponent<GameObjectPool>();
+		GameObject p = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/CriticalHit/CriticalHit_Graphic_Prefab.prefab");
+		GameObject p2 = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/iceDebuff/iceDebuff_Graphic_Prefab.prefab");
+		GameObjectUtility.AddControllerToGameObject<UnRealSeaMiniGameEnemyUIController>(m_monsterGroup).InitBuffSpine(p, p2);
 		m_monsterGroupPool.Init(m_monsterGroup);
 	}
 
-	private UnRealSeaMiniGameEnemyUIController CreateEnemyInstance(ConfigDataXianJianGameEnemyInfo _1)
+	private UnRealSeaMiniGameEnemyUIController CreateEnemyInstance(ConfigDataXianJianGameEnemyInfo p1)
 	{
-		GameObjectPool enemyPoolByEnemyInfo = GetEnemyPoolByEnemyInfo(_1);
+		GameObjectPool enemyPoolByEnemyInfo = GetEnemyPoolByEnemyInfo(p1);
 		GameObjectPool.PoolObjHolder poolObjHolder = enemyPoolByEnemyInfo.Fetch();
 		UnRealSeaMiniGameEnemyUIController component = m_monsterGroupPool.Fetch().GetComponent<UnRealSeaMiniGameEnemyUIController>();
 		component.SetEnemyObj(enemyPoolByEnemyInfo, poolObjHolder.obj, m_monsterGroupPool);
@@ -520,41 +520,41 @@ public class UnRealSeaMiniGameGroundUIController : UIControllerBase
 		return component;
 	}
 
-	private UnRealSeaMiniGameEnemyUIController CreateBuffInstance(ConfigDataXianJianGameEnemyInfo _1)
+	private UnRealSeaMiniGameEnemyUIController CreateBuffInstance(ConfigDataXianJianGameEnemyInfo p1)
 	{
-		string prefabResPath = _1.PrefabResPath;
+		string prefabResPath = p1.PrefabResPath;
 		if (prefabResPath == null)
 		{
 			return null;
 		}
-		GameObject gameObject = UnityEngine.Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>(prefabResPath), m_enemyLayer.transform);
+		GameObject p2 = UnityEngine.Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>(prefabResPath), m_enemyLayer.transform);
 		UnRealSeaMiniGameEnemyUIController component = m_monsterGroupPool.Fetch().GetComponent<UnRealSeaMiniGameEnemyUIController>();
-		component.SetEnemyObj(null, gameObject, m_monsterGroupPool);
+		component.SetEnemyObj(null, p2, m_monsterGroupPool);
 		component.gameObject.SetParent(m_enemyLayer);
 		return component;
 	}
 
-	private GameObjectPool GetEnemyPoolByEnemyInfo(ConfigDataXianJianGameEnemyInfo _1)
+	private GameObjectPool GetEnemyPoolByEnemyInfo(ConfigDataXianJianGameEnemyInfo p1)
 	{
-		if (_1 == null || _1.PrefabResPath == null)
+		if (p1 == null || p1.PrefabResPath == null)
 		{
 			return null;
 		}
 		GameObjectPool value = null;
-		if (m_enemyPoolDic.TryGetValue(_1.PrefabResPath, out value))
+		if (m_enemyPoolDic.TryGetValue(p1.PrefabResPath, out value))
 		{
 			return value;
 		}
-		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(_1.PrefabResPath);
-		value = base.gameObject.AddComponent<GameObjectPool>();
-		value.Init(gameObject);
-		m_enemyPoolDic.Add(_1.PrefabResPath, value);
+		GameObject p2 = ResourceManager.Instance.LoadAssetSync<GameObject>(p1.PrefabResPath);
+		value = gameObject.AddComponent<GameObjectPool>();
+		value.Init(p2);
+		m_enemyPoolDic.Add(p1.PrefabResPath, value);
 		return value;
 	}
 
 	private void PlayLevelUpEffect()
 	{
-		m_levelupSpine.PlayInternal("levelup", _1: false, 0, 0.2f, _1: true, () =>
+		m_levelupSpine.PlayInternal("levelup", p2: false, 0, 0.2f, p5: true, () =>
 		{
 			m_levelupSpine.Stop(0f);
 		});
@@ -570,12 +570,12 @@ public class UnRealSeaMiniGameGroundUIController : UIControllerBase
 
 	private void PlayPlayerIdleAnim()
 	{
-		m_playerSpine.Play("idle", 0.2f, true);
+		m_playerSpine.Play("idle", 0.2f, p3: true);
 	}
 
 	private void PlayPlayerAttackAnim()
 	{
-		m_playerSpine.PlayInternal("attack", _1: false, 0, 0.2f, _1: true, () =>
+		m_playerSpine.PlayInternal("attack", p2: false, 0, 0.2f, p5: true, () =>
 		{
 			PlayPlayerIdleAnim();
 		});
@@ -589,15 +589,15 @@ public class UnRealSeaMiniGameGroundUIController : UIControllerBase
 		}
 	}
 
-	private void CreateBuffItem(string _1)
+	private void CreateBuffItem(string p1)
 	{
 		if (m_currentBuffTextTimerId != 0)
 		{
 			Singleton<TimerManager>.Instance.Finish(m_currentBuffTextTimerId);
 		}
 		GameObject obj = UnityEngine.Object.Instantiate(m_buffItem, m_buffGroup.transform);
-		obj.SetActiveSafely(_1: true);
-		obj.GetComponentInChildren<Text>().text = _1;
+		obj.SetActiveSafely(p2: true);
+		obj.GetComponentInChildren<Text>().text = p1;
 		m_buffItemList.Add(obj);
 		m_currentBuffTextTimerId = Singleton<TimerManager>.Instance.Start(5f, () =>
 		{

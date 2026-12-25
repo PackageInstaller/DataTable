@@ -34,42 +34,42 @@ public class CommandLineModuleTransform : CommandLineModule
 		CommandLineCore.Print(stringBuilder.ToString());
 	}
 
-	private void ChangeTransform(string[] _1)
+	private void ChangeTransform(string[] p1)
 	{
-		string text = _1[1];
+		string text = p1[1];
 		if (text != null)
 		{
 			switch (text)
 			{
 			case "position":
 			case "setposition":
-				GameObject.Find(CommandLineCore.StringWithSpaces(_1, 5)).transform.position = new Vector3(float.Parse(_1[2]), float.Parse(_1[3]), float.Parse(_1[4]));
+				GameObject.Find(CommandLineCore.StringWithSpaces(p1, 5)).transform.position = new Vector3(float.Parse(p1[2]), float.Parse(p1[3]), float.Parse(p1[4]));
 				break;
 			case "move":
-				GameObject.Find(CommandLineCore.StringWithSpaces(_1, 5)).transform.position += new Vector3(float.Parse(_1[2]), float.Parse(_1[3]), float.Parse(_1[4]));
+				GameObject.Find(CommandLineCore.StringWithSpaces(p1, 5)).transform.position += new Vector3(float.Parse(p1[2]), float.Parse(p1[3]), float.Parse(p1[4]));
 				break;
 			case "rotation":
 			case "setrotation":
-				GameObject.Find(CommandLineCore.StringWithSpaces(_1, 5)).transform.eulerAngles = new Vector3(float.Parse(_1[2]), float.Parse(_1[3]), float.Parse(_1[4]));
+				GameObject.Find(CommandLineCore.StringWithSpaces(p1, 5)).transform.eulerAngles = new Vector3(float.Parse(p1[2]), float.Parse(p1[3]), float.Parse(p1[4]));
 				break;
 			case "rotate":
-				GameObject.Find(CommandLineCore.StringWithSpaces(_1, 5)).transform.Rotate(float.Parse(_1[2]), float.Parse(_1[3]), float.Parse(_1[4]));
+				GameObject.Find(CommandLineCore.StringWithSpaces(p1, 5)).transform.Rotate(float.Parse(p1[2]), float.Parse(p1[3]), float.Parse(p1[4]));
 				break;
 			case "scale":
 			case "setscale":
-				GameObject.Find(CommandLineCore.StringWithSpaces(_1, 5)).transform.localScale = new Vector3(float.Parse(_1[2]), float.Parse(_1[3]), float.Parse(_1[4]));
+				GameObject.Find(CommandLineCore.StringWithSpaces(p1, 5)).transform.localScale = new Vector3(float.Parse(p1[2]), float.Parse(p1[3]), float.Parse(p1[4]));
 				break;
 			case "addscale":
-				GameObject.Find(CommandLineCore.StringWithSpaces(_1, 5)).transform.localScale += new Vector3(float.Parse(_1[2]), float.Parse(_1[3]), float.Parse(_1[4]));
+				GameObject.Find(CommandLineCore.StringWithSpaces(p1, 5)).transform.localScale += new Vector3(float.Parse(p1[2]), float.Parse(p1[3]), float.Parse(p1[4]));
 				break;
 			case "getposition":
-				CommandLineCore.Print(GameObject.Find(CommandLineCore.StringWithSpaces(_1, 2)).transform.position.ToString());
+				CommandLineCore.Print(GameObject.Find(CommandLineCore.StringWithSpaces(p1, 2)).transform.position.ToString());
 				break;
 			case "getrotation":
-				CommandLineCore.Print(GameObject.Find(CommandLineCore.StringWithSpaces(_1, 2)).transform.rotation.ToString());
+				CommandLineCore.Print(GameObject.Find(CommandLineCore.StringWithSpaces(p1, 2)).transform.rotation.ToString());
 				break;
 			case "getscale":
-				CommandLineCore.Print(GameObject.Find(CommandLineCore.StringWithSpaces(_1, 2)).transform.localScale.ToString());
+				CommandLineCore.Print(GameObject.Find(CommandLineCore.StringWithSpaces(p1, 2)).transform.localScale.ToString());
 				break;
 			}
 		}

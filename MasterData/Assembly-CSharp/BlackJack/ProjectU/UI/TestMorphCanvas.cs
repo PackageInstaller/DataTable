@@ -71,13 +71,13 @@ public class TestMorphCanvas : MonoBehaviour
 		mouthCtrl.StopTalk();
 	}
 
-	private void OnSliderChanged(float _1)
+	private void OnSliderChanged(float p1)
 	{
-		SetFadeTimeText(_1);
+		SetFadeTimeText(p1);
 	}
 
-	private void SetFadeTimeText(float _1)
+	private void SetFadeTimeText(float p1)
 	{
-		fadeTimeText.text = _1.ToString();
+		fadeTimeText.text = p1.ToString();
 	}
 }

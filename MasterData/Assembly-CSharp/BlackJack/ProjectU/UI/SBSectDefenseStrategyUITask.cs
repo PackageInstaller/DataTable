@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SBSectDefenseStrategyUITask(string _1) : UITask(typeof(SBSectDefenseStrategyUITask).Name)
+public sealed class SBSectDefenseStrategyUITask(string p1) : UITask(typeof(SBSectDefenseStrategyUITask).Name)
 {
 	private bool m_isReadOnly;
 
@@ -43,43 +43,43 @@ public sealed class SBSectDefenseStrategyUITask(string _1) : UITask(typeof(SBSec
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SBSectDefenseStrategyUITask StartUITaskOutOfBattle(int _1, int _1, UIIntent _1 = null, Action _1 = null)
+	public static SBSectDefenseStrategyUITask StartUITaskOutOfBattle(int p1, int p2, UIIntent p3 = null, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectDefenseStrategyUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(SBSectDefenseStrategyUITask).Name);
 		uIIntentReturnable.SetParam("readOnly", true);
-		uIIntentReturnable.SetParam("cityLevelInfoId", _1);
-		uIIntentReturnable.SetParam("selectedStrategyId", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as SBSectDefenseStrategyUITask;
+		uIIntentReturnable.SetParam("cityLevelInfoId", p1);
+		uIIntentReturnable.SetParam("selectedStrategyId", p2);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) as SBSectDefenseStrategyUITask;
 	}
 
-	public static SBSectDefenseStrategyUITask StartUITaskInBattle(int _1, int _1, UIIntent _1 = null, Action _1 = null, Action<int> _1 = null)
+	public static SBSectDefenseStrategyUITask StartUITaskInBattle(int p1, int p2, UIIntent p3 = null, Action p4 = null, Action<int> p5 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectDefenseStrategyUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(SBSectDefenseStrategyUITask).Name);
 		uIIntentReturnable.SetParam("readOnly", false);
-		uIIntentReturnable.SetParam("cityLevelInfoId", _1);
-		uIIntentReturnable.SetParam("selectedStrategyId", _1);
-		uIIntentReturnable.SetParam("onStrategyChanged", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as SBSectDefenseStrategyUITask;
+		uIIntentReturnable.SetParam("cityLevelInfoId", p1);
+		uIIntentReturnable.SetParam("selectedStrategyId", p2);
+		uIIntentReturnable.SetParam("onStrategyChanged", p5);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) as SBSectDefenseStrategyUITask;
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_isReadOnly = _1.GetStructParam<bool>("readOnly");
-		OnStrategyChanged = _1.GetClassParam<Action<int>>("onStrategyChanged");
-		m_cityLevelInfoId = _1.GetStructParam<int>("cityLevelInfoId");
-		m_selectedStrategyId = _1.GetStructParam<int>("selectedStrategyId");
+		m_isReadOnly = p1.GetStructParam<bool>("readOnly");
+		OnStrategyChanged = p1.GetClassParam<Action<int>>("onStrategyChanged");
+		m_cityLevelInfoId = p1.GetStructParam<int>("cityLevelInfoId");
+		m_selectedStrategyId = p1.GetStructParam<int>("selectedStrategyId");
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -113,36 +113,36 @@ public sealed class SBSectDefenseStrategyUITask(string _1) : UITask(typeof(SBSec
 		{
 			m_mainUIController.Init(m_isReadOnly, m_cityLevelInfoId);
 			m_mainUIController.RefreshUI(m_selectedStrategyId);
-			PlayUIProcess(m_mainUIController.ShowMainUI(_1: true));
+			PlayUIProcess(m_mainUIController.ShowMainUI(p1: true));
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		OnCloseInternal();
-		PlayUIProcess(m_mainUIController.ShowMainUI(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUIController.ShowMainUI(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnStrategyItemClick(DefenseStrategyItemUICtrl _1)
+	private void OnStrategyItemClick(DefenseStrategyItemUICtrl p1)
 	{
-		if (_1.StrategyInfo == null)
+		if (p1.StrategyInfo == null)
 		{
 			return;
 		}
-		Debug.Log($"OnStrategyItemClick id:{_1.StrategyInfo.m_strategyId.ToString()}");
-		if (!m_isReadOnly && m_selectedStrategyId != _1.StrategyInfo.m_strategyId)
+		Debug.Log($"OnStrategyItemClick id:{p1.StrategyInfo.m_strategyId.ToString()}");
+		if (!m_isReadOnly && m_selectedStrategyId != p1.StrategyInfo.m_strategyId)
 		{
-			if (!_1.IsUnlock)
+			if (!p1.IsUnlock)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SBSectStrategyIsLockedTip);
 				return;
 			}
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SBSectStrategyInUseTip);
-			m_selectedStrategyId = _1.StrategyInfo.m_strategyId;
+			m_selectedStrategyId = p1.StrategyInfo.m_strategyId;
 			m_mainUIController.RefreshUI(m_selectedStrategyId);
 		}
 	}

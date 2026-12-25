@@ -25,10 +25,10 @@ public class ArenaKnockoutsBattleBtnUIController : UIControllerBase
 		Init();
 	}
 
-	public void SetBtnByMatchInfo(ArenaKnockoutsGroupType _1, PeakArenaPlayOffMatchupInfo _1)
+	public void SetBtnByMatchInfo(ArenaKnockoutsGroupType p1, PeakArenaPlayOffMatchupInfo p2)
 	{
-		m_knockoutsGroupType = _1;
-		m_matchUpInfo = _1;
+		m_knockoutsGroupType = p1;
+		m_matchUpInfo = p2;
 		SetBtnType();
 		UpdateBtnUIByBtnType();
 	}
@@ -42,7 +42,7 @@ public class ArenaKnockoutsBattleBtnUIController : UIControllerBase
 
 	private void SetBtnType()
 	{
-		switch (m_playerContext.GamePlayer._0024kYd(m_matchUpInfo.MatchupId))
+		switch (m_playerContext.GamePlayer._0024mZd(m_matchUpInfo.MatchupId))
 		{
 		case ArenaKnockoutsMatchState.Fighting:
 			if (IsFinalMatch())
@@ -84,7 +84,7 @@ public class ArenaKnockoutsBattleBtnUIController : UIControllerBase
 	public void ResetBtn()
 	{
 		m_btnType = ArenaKnockoutsPlayerFightBtnType.None;
-		m_uiStateController.SetToUIStateExtra("None", true, false);
+		m_uiStateController.SetToUIStateExtra("None", p2: true, p3: false);
 	}
 
 	private void UpdateBtnUIByBtnType()
@@ -96,28 +96,28 @@ public class ArenaKnockoutsBattleBtnUIController : UIControllerBase
 		switch (m_btnType)
 		{
 		case ArenaKnockoutsPlayerFightBtnType.Duel:
-			m_uiStateController.SetToUIStateExtra("DuelButton", true, false);
+			m_uiStateController.SetToUIStateExtra("DuelButton", p2: true, p3: false);
 			break;
 		case ArenaKnockoutsPlayerFightBtnType.None:
 			if (!IsFinalMatch())
 			{
-				m_uiStateController.SetToUIStateExtra("None", true, false);
+				m_uiStateController.SetToUIStateExtra("None", p2: true, p3: false);
 			}
 			break;
 		case ArenaKnockoutsPlayerFightBtnType.Replay:
-			m_uiStateController.SetToUIStateExtra("ReplayButton", true, false);
+			m_uiStateController.SetToUIStateExtra("ReplayButton", p2: true, p3: false);
 			break;
 		case ArenaKnockoutsPlayerFightBtnType.Watch:
-			m_uiStateController.SetToUIStateExtra("WatchButton", true, false);
+			m_uiStateController.SetToUIStateExtra("WatchButton", p2: true, p3: false);
 			break;
 		case ArenaKnockoutsPlayerFightBtnType.WatchBattle:
-			m_uiStateController.SetToUIStateExtra("WatchBattleButton", true, false);
+			m_uiStateController.SetToUIStateExtra("WatchBattleButton", p2: true, p3: false);
 			break;
 		}
 	}
 
 	private bool IsFinalMatch()
 	{
-		return m_playerContext.GamePlayer._0024MYd(m_knockoutsGroupType, m_matchUpInfo.MatchupId);
+		return m_playerContext.GamePlayer._0024OZd(m_knockoutsGroupType, m_matchUpInfo.MatchupId);
 	}
 }

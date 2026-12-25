@@ -8,9 +8,9 @@ public interface IToastView
 
 	bool IsActiveSelf { get; }
 
-	void SetActive(bool _1);
+	void SetActive(bool p1);
 
-	void Inflate(IToastData _1);
+	void Inflate(IToastData p1);
 
-	void Play(Action _1);
+	void Play(Action p1);
 }

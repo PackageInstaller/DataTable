@@ -26,10 +26,10 @@ public sealed class OldRegionTeamceneController : PrefabControllerBase
 
 	private NewCharacterManager m_newCharacterManager;
 
-	public void Init(UnitySceneLayer _1, ConfigDataOldRegionLevelInfo _1)
+	public void Init(UnitySceneLayer p1, ConfigDataOldRegionLevelInfo p2)
 	{
-		m_sceneLayer = _1;
-		m_oldRegionLevelInfo = _1;
+		m_sceneLayer = p1;
+		m_oldRegionLevelInfo = p2;
 		m_camera = base.gameObject.GetComponentInChildren<Camera>();
 		if (m_camera != null)
 		{
@@ -87,14 +87,14 @@ public sealed class OldRegionTeamceneController : PrefabControllerBase
 		}
 	}
 
-	private NormalSceneActor AddActor(int _1, int _1, int _1, Transform _1)
+	private NormalSceneActor AddActor(int p1, int p2, int p3, Transform p4)
 	{
-		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(_1, _1, _1, _1);
+		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(p1, p3, p2, p4);
 		normalSceneActor.transform.localPosition = Vector3.zero;
 		normalSceneActor.transform.localRotation = Quaternion.Euler(Vector3.zero);
 		if (m_newCharacterManager != null)
 		{
-			m_newCharacterManager.AddActor(_1, normalSceneActor);
+			m_newCharacterManager.AddActor(p1, normalSceneActor);
 		}
 		return normalSceneActor;
 	}

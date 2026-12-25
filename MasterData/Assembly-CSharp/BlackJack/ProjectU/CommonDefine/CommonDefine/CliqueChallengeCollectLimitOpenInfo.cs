@@ -13,19 +13,19 @@ public class CliqueChallengeCollectLimitOpenInfo
 
 	public int Source { get; set; }
 
-	public CliqueChallengeCollectLimitOpenInfo(CliqueChallengeCliqueType _1, DateTime _1, DateTime _1, int _1)
+	public CliqueChallengeCollectLimitOpenInfo(CliqueChallengeCliqueType p1, DateTime p2, DateTime p3, int p4)
 	{
-		CliqueType = _1;
-		StartDate = _1;
-		EndDate = _1;
-		Source = _1;
+		CliqueType = p1;
+		StartDate = p2;
+		EndDate = p3;
+		Source = p4;
 	}
 
-	public bool IsValid(DateTime _1)
+	public bool IsValid(DateTime p1)
 	{
-		if (_1 >= StartDate)
+		if (p1 >= StartDate)
 		{
-			return _1 <= EndDate;
+			return p1 <= EndDate;
 		}
 		return false;
 	}

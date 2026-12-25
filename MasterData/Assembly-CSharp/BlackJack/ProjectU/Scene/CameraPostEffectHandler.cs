@@ -91,40 +91,40 @@ public class CameraPostEffectHandler : MonoBehaviour
 		}
 	}
 
-	public void UnitySceneRadialBlur(bool _1, Vector2 _1, float _1 = 0f)
+	public void UnitySceneRadialBlur(bool p1, Vector2 p2, float p3 = 0f)
 	{
 		if (m_cameraRadialBlur == null)
 		{
 			m_cameraRadialBlur = MainCamera.gameObject.GetOrAddComponent<CameraRadialBlur>();
 		}
-		m_cameraRadialBlur.m_blurCenter = _1;
-		m_cameraRadialBlur.m_blurFactor = _1;
-		m_cameraRadialBlur.enabled = _1;
+		m_cameraRadialBlur.m_blurCenter = p2;
+		m_cameraRadialBlur.m_blurFactor = p3;
+		m_cameraRadialBlur.enabled = p1;
 	}
 
-	public void UnitySceneColorReverse(bool _1, bool _1)
+	public void UnitySceneColorReverse(bool p1, bool p2)
 	{
 		if (m_cameraColorReverse == null)
 		{
 			m_cameraColorReverse = MainCamera.gameObject.GetOrAddComponent<CameraColorReverse>();
 		}
-		m_cameraColorReverse.m_isGray = _1;
-		m_cameraColorReverse.enabled = _1;
+		m_cameraColorReverse.m_isGray = p2;
+		m_cameraColorReverse.enabled = p1;
 	}
 
-	public void UnitySceneColorReverse(float _1, bool _1)
+	public void UnitySceneColorReverse(float p1, bool p2)
 	{
 		if (m_cameraColorReverse == null)
 		{
 			m_cameraColorReverse = MainCamera.gameObject.GetOrAddComponent<CameraColorReverse>();
 		}
-		if ((double)_1 > 1E-05)
+		if ((double)p1 > 1E-05)
 		{
-			m_cameraColorReverse.StartScreenColorReverse(_1, _1);
+			m_cameraColorReverse.StartScreenColorReverse(p1, p2);
 		}
 	}
 
-	public void ExecuteCaptureScreen(Action _1 = null)
+	public void ExecuteCaptureScreen(Action p1 = null)
 	{
 		if (m_cameraFadeOut == null)
 		{
@@ -132,11 +132,11 @@ public class CameraPostEffectHandler : MonoBehaviour
 		}
 		if (m_cameraFadeOut != null)
 		{
-			m_cameraFadeOut.ExecuteCaptureScreen(_1);
+			m_cameraFadeOut.ExecuteCaptureScreen(p1);
 		}
 	}
 
-	public void ExecuteCameraFadeOut(float _1, Action _1 = null)
+	public void ExecuteCameraFadeOut(float p1, Action p2 = null)
 	{
 		if (m_cameraFadeOut == null)
 		{
@@ -144,11 +144,11 @@ public class CameraPostEffectHandler : MonoBehaviour
 		}
 		if (m_cameraFadeOut != null)
 		{
-			m_cameraFadeOut.ExecuteCameraFadeOut(_1, _1);
+			m_cameraFadeOut.ExecuteCameraFadeOut(p1, p2);
 		}
 	}
 
-	public void AddDistortionEffect(GameObject _1)
+	public void AddDistortionEffect(GameObject p1)
 	{
 		if (m_distortionRender == null)
 		{
@@ -156,11 +156,11 @@ public class CameraPostEffectHandler : MonoBehaviour
 		}
 		if (m_distortionRender != null)
 		{
-			m_distortionRender.AddDistortionEffect(_1);
+			m_distortionRender.AddDistortionEffect(p1);
 		}
 	}
 
-	public void DelDistortionEffect(GameObject _1)
+	public void DelDistortionEffect(GameObject p1)
 	{
 		if (m_distortionRender == null)
 		{
@@ -168,15 +168,15 @@ public class CameraPostEffectHandler : MonoBehaviour
 		}
 		if (m_distortionRender != null)
 		{
-			m_distortionRender.RemoveDistortionEffect(_1);
+			m_distortionRender.RemoveDistortionEffect(p1);
 		}
 	}
 
-	public void EnableDepthOfFieldEffect(bool _1)
+	public void EnableDepthOfFieldEffect(bool p1)
 	{
 		if (m_depthOfFieldEffect != null)
 		{
-			m_depthOfFieldEffect.enabled.value = _1;
+			m_depthOfFieldEffect.enabled.value = p1;
 		}
 	}
 }

@@ -11,8 +11,8 @@ public abstract class GameEntryUITaskBase : UITaskBase
 
 	protected int m_configDataInitLoadCount;
 
-	public GameEntryUITaskBase(string _1)
-		: base(_1)
+	public GameEntryUITaskBase(string p1)
+		: base(p1)
 	{
 	}
 
@@ -45,10 +45,10 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		GameManager.LogDeviceMemory("StreamingAssets begin");
 		OnStreamingAssetsFilesProcessingStart();
 		bool tret7;
-		ResourceManager.Instance.StartStreamingAssetsFilesProcessing((bool flag) =>
+		ResourceManager.Instance.StartStreamingAssetsFilesProcessing((bool p1) =>
 		{
-			ret = (tret7 = flag);
-			OnStreamingAssetsFilesProcessingEnd(flag);
+			ret = (tret7 = p1);
+			OnStreamingAssetsFilesProcessingEnd(p1);
 		});
 		while (!ret.HasValue)
 		{
@@ -63,9 +63,9 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		GameManager.LogDeviceMemory("StreamingAssets end");
 		GameManager.LogDeviceMemory("BundleData begin");
 		OnBundleDataLoadingStart();
-		ResourceManager.Instance.StartBundleDataLoading((ResourceManager.StateErrorCode stateErrorCode) =>
+		ResourceManager.Instance.StartBundleDataLoading((ResourceManager.StateErrorCode p1) =>
 		{
-			bool flag = stateErrorCode == ResourceManager.StateErrorCode.Success || stateErrorCode == ResourceManager.StateErrorCode.BasicVersionMisMatch;
+			bool flag = p1 == ResourceManager.StateErrorCode.Success || p1 == ResourceManager.StateErrorCode.BasicVersionMisMatch;
 			ret = (tret7 = flag);
 			OnBundleDataLoadingEnd(flag);
 		});
@@ -102,10 +102,10 @@ public abstract class GameEntryUITaskBase : UITaskBase
 				yield break;
 			}
 			OnAssetBundlePreUpdateingStart();
-			ResourceManager.Instance.StartAssetBundlePreUpdateing((bool flag) =>
+			ResourceManager.Instance.StartAssetBundlePreUpdateing((bool p1) =>
 			{
-				ret = (tret7 = flag);
-				OnAssetBundlePreUpdateingEnd(flag);
+				ret = (tret7 = p1);
+				OnAssetBundlePreUpdateingEnd(p1);
 			});
 			while (!ret.HasValue)
 			{
@@ -120,10 +120,10 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		}
 		GameManager.LogDeviceMemory("BundleManifest begin");
 		OnAssetBundleManifestLoadingStart();
-		ResourceManager.Instance.StartAssetBundleManifestLoading((bool flag) =>
+		ResourceManager.Instance.StartAssetBundleManifestLoading((bool p1) =>
 		{
-			ret = (tret7 = flag);
-			OnAssetBundleManifestLoadingEnd(flag);
+			ret = (tret7 = p1);
+			OnAssetBundleManifestLoadingEnd(p1);
 		});
 		while (!ret.HasValue)
 		{
@@ -144,10 +144,10 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		ret = null;
 		GameManager.LogDeviceMemory("配置加载 begin");
 		OnLoadConfigDataStart();
-		GameManager.Instance.StartLoadConfigData((bool flag) =>
+		GameManager.Instance.StartLoadConfigData((bool p1) =>
 		{
-			ret = (tret7 = flag);
-			OnLoadConfigDataEnd(flag);
+			ret = (tret7 = p1);
+			OnLoadConfigDataEnd(p1);
 		}, out m_configDataInitLoadCount);
 		while (!ret.HasValue)
 		{
@@ -162,10 +162,10 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		GameManager.LogDeviceMemory("配置加载 end");
 		GameManager.LogDeviceMemory("音频文件处理 begin");
 		OnStartAudioManagerStart();
-		GameManager.Instance.StartAudioManager((bool flag) =>
+		GameManager.Instance.StartAudioManager((bool p1) =>
 		{
-			ret = (tret7 = flag);
-			OnStartAudioManagerEnd(flag);
+			ret = (tret7 = p1);
+			OnStartAudioManagerEnd(p1);
 		});
 		while (!ret.HasValue)
 		{
@@ -188,9 +188,9 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		ret = null;
 		GameManager.LogDeviceMemory("初始化UItask的注册信息 end");
 		GameManager.LogDeviceMemory("进行图形相关的初始化设置 begin");
-		GameManager.Instance.InitGraphSetting((bool flag) =>
+		GameManager.Instance.InitGraphSetting((bool p1) =>
 		{
-			ret = (tret7 = flag);
+			ret = (tret7 = p1);
 		});
 		while (!ret.HasValue)
 		{
@@ -227,13 +227,13 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		if (string.IsNullOrEmpty(vaildAssetBundleDownLoadUrl))
 		{
 			Debug.Log("GameEntryUITaskBase:UpdateAssetBundleDownloadUrl string.IsNullOrEmpty(vaildBundleDownloadUrl)");
-			return OnUpdateAssetBundleDownloadUrl(_1: false);
+			return OnUpdateAssetBundleDownloadUrl(p1: false);
 		}
 		ResourceManager.Instance.SetDownloadBundleUrl(vaildAssetBundleDownLoadUrl);
-		return OnUpdateAssetBundleDownloadUrl(_1: true);
+		return OnUpdateAssetBundleDownloadUrl(p1: true);
 	}
 
-	protected virtual bool OnUpdateAssetBundleDownloadUrl(bool _1)
+	protected virtual bool OnUpdateAssetBundleDownloadUrl(bool p1)
 	{
 		return true;
 	}
@@ -243,9 +243,9 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		Debug.Log("OnUpdateBundleDownloadUrlStart");
 	}
 
-	protected virtual void OnUpdateBundleDownloadUrlEnd(bool _1)
+	protected virtual void OnUpdateBundleDownloadUrlEnd(bool p1)
 	{
-		Debug.Log("OnUpdateBundleDownloadUrlEnd ret:" + _1);
+		Debug.Log("OnUpdateBundleDownloadUrlEnd ret:" + p1);
 	}
 
 	protected virtual void OnPipelineProcessingStart()
@@ -258,7 +258,7 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		throw new NotImplementedException();
 	}
 
-	protected virtual void OnStreamingAssetsFilesProcessingEnd(bool _1)
+	protected virtual void OnStreamingAssetsFilesProcessingEnd(bool p1)
 	{
 		throw new NotImplementedException();
 	}
@@ -268,7 +268,7 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		throw new NotImplementedException();
 	}
 
-	protected virtual void OnBundleDataLoadingEnd(bool _1)
+	protected virtual void OnBundleDataLoadingEnd(bool p1)
 	{
 		throw new NotImplementedException();
 	}
@@ -278,7 +278,7 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		throw new NotImplementedException();
 	}
 
-	protected virtual void NotifyUserDownloadAndWait(long _1)
+	protected virtual void NotifyUserDownloadAndWait(long p1)
 	{
 		throw new NotImplementedException();
 	}
@@ -303,7 +303,7 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		throw new NotImplementedException();
 	}
 
-	protected virtual void OnAssetBundlePreUpdateingEnd(bool _1)
+	protected virtual void OnAssetBundlePreUpdateingEnd(bool p1)
 	{
 		throw new NotImplementedException();
 	}
@@ -313,7 +313,7 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		throw new NotImplementedException();
 	}
 
-	protected virtual void OnAssetBundleManifestLoadingEnd(bool _1)
+	protected virtual void OnAssetBundleManifestLoadingEnd(bool p1)
 	{
 		throw new NotImplementedException();
 	}
@@ -323,7 +323,7 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		throw new NotImplementedException();
 	}
 
-	protected virtual void OnLoadDynamicAssemblysEnd(bool _1)
+	protected virtual void OnLoadDynamicAssemblysEnd(bool p1)
 	{
 		throw new NotImplementedException();
 	}
@@ -333,7 +333,7 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		throw new NotImplementedException();
 	}
 
-	protected virtual void OnStartLuaManagerEnd(bool _1)
+	protected virtual void OnStartLuaManagerEnd(bool p1)
 	{
 		throw new NotImplementedException();
 	}
@@ -343,7 +343,7 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		throw new NotImplementedException();
 	}
 
-	protected virtual void OnStartHotfixManagerEnd(bool _1)
+	protected virtual void OnStartHotfixManagerEnd(bool p1)
 	{
 		throw new NotImplementedException();
 	}
@@ -353,12 +353,12 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		throw new NotImplementedException();
 	}
 
-	protected virtual void OnLoadingConfigData(float _1)
+	protected virtual void OnLoadingConfigData(float p1)
 	{
 		throw new NotImplementedException();
 	}
 
-	protected virtual void OnLoadConfigDataEnd(bool _1)
+	protected virtual void OnLoadConfigDataEnd(bool p1)
 	{
 		throw new NotImplementedException();
 	}
@@ -368,7 +368,7 @@ public abstract class GameEntryUITaskBase : UITaskBase
 		throw new NotImplementedException();
 	}
 
-	protected virtual void OnStartAudioManagerEnd(bool _1)
+	protected virtual void OnStartAudioManagerEnd(bool p1)
 	{
 		throw new NotImplementedException();
 	}
@@ -387,7 +387,7 @@ public abstract class GameEntryUITaskBase : UITaskBase
 	{
 		Debug.Log("GameEntryUITaskBase.LaunchLogin");
 		Stop();
-		if (UIManager.Instance.StartUITask(new UIIntent("LoginUITask"), true) == null)
+		if (UIManager.Instance.StartUITask(new UIIntent("LoginUITask"), p2: true) == null)
 		{
 			Debug.LogError("StartUITask for LoginUITask fail");
 		}

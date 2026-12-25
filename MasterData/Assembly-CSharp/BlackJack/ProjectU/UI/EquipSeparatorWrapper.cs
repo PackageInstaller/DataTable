@@ -75,68 +75,68 @@ public static class EquipSeparatorWrapper
 		}
 	}
 
-	public static void SendEnterEquipSeparator(EquipSeparatorType _1, Action<EquipSeparatorEnterReqNetTask> _1 = null)
+	public static void SendEnterEquipSeparator(EquipSeparatorType p1, Action<EquipSeparatorEnterReqNetTask> p2 = null)
 	{
-		new EquipSeparatorEnterReqNetTask(_1).Send(_1);
+		new EquipSeparatorEnterReqNetTask(p1).Send(p2);
 	}
 
-	public static void SendEnterEquipSeparator(int _1, Action<EquipSeparatorEnterReqNetTask> _1 = null)
+	public static void SendEnterEquipSeparator(int p1, Action<EquipSeparatorEnterReqNetTask> p2 = null)
 	{
-		ConfigDataEquipSeparatorTypeInfo equipSeparatorTypeInfoByActivity = GetEquipSeparatorTypeInfoByActivity(OperationalActivityType.OperationalActivityType_None, _1);
+		ConfigDataEquipSeparatorTypeInfo equipSeparatorTypeInfoByActivity = GetEquipSeparatorTypeInfoByActivity(OperationalActivityType.OperationalActivityType_None, p1);
 		if (equipSeparatorTypeInfoByActivity != null)
 		{
-			SendEnterEquipSeparator(equipSeparatorTypeInfoByActivity.ESType, _1);
+			SendEnterEquipSeparator(equipSeparatorTypeInfoByActivity.ESType, p2);
 		}
 	}
 
-	public static void SendEnterEquipSeparator(OperationalActivityType _1, Action<EquipSeparatorEnterReqNetTask> _1 = null)
+	public static void SendEnterEquipSeparator(OperationalActivityType p1, Action<EquipSeparatorEnterReqNetTask> p2 = null)
 	{
-		ConfigDataEquipSeparatorTypeInfo equipSeparatorTypeInfoByActivity = GetEquipSeparatorTypeInfoByActivity(_1, 0);
+		ConfigDataEquipSeparatorTypeInfo equipSeparatorTypeInfoByActivity = GetEquipSeparatorTypeInfoByActivity(p1, 0);
 		if (equipSeparatorTypeInfoByActivity != null)
 		{
-			SendEnterEquipSeparator(equipSeparatorTypeInfoByActivity.ESType, _1);
+			SendEnterEquipSeparator(equipSeparatorTypeInfoByActivity.ESType, p2);
 		}
 	}
 
-	public static void EnterEquipSeparator(string _1, EquipSeparatorType _1, bool _1 = false, ENEnterESClientLogicType _1 = ENEnterESClientLogicType.UI)
+	public static void EnterEquipSeparator(string p1, EquipSeparatorType p2, bool p3 = false, ENEnterESClientLogicType p4 = ENEnterESClientLogicType.UI)
 	{
-		Debug.Log($"equipseparatorwrapper-EnterEquipSeparator:{_1},{_1},{_1}");
+		Debug.Log($"equipseparatorwrapper-EnterEquipSeparator:{p1},{p2},{p4}");
 		RegisterUIEvent();
-		AddClientEnterLogic(_1, _1, _1);
-		if (_1)
+		AddClientEnterLogic(p1, p2, p4);
+		if (p3)
 		{
-			Singleton<EquipSeparatorDataManager>.Instance.EnterEquipSeparator(_1);
-			Singleton<EquipSeparatorDataManager>.Instance.ReloadAllActor(_1: false);
+			Singleton<EquipSeparatorDataManager>.Instance.EnterEquipSeparator(p2);
+			Singleton<EquipSeparatorDataManager>.Instance.ReloadAllActor(p1: false);
 		}
 	}
 
-	public static StaticActor GetStaticActor(int _1, bool _1 = false)
+	public static StaticActor GetStaticActor(int p1, bool p2 = false)
 	{
 		if (EquipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
 			IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 			if (gamePlayer != null)
 			{
-				return gamePlayer._0024qmD(_1) as StaticActor;
+				return gamePlayer._0024snD(p1) as StaticActor;
 			}
 			return null;
 		}
-		return GetEquipSeparatorActor(_1, _1);
+		return GetEquipSeparatorActor(p1, p2);
 	}
 
-	public static bool IsEquipValid(EquipSeparatorType _1, bool _1 = false)
+	public static bool IsEquipValid(EquipSeparatorType p1, bool p2 = false)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024zRD(_1, out var _2);
-		if (_1 && !flag)
+		bool flag = GameStaticVar.gamePlayer._0024btD(p1, out var p3);
+		if (p2 && !flag)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 		}
 		return flag;
 	}
 
-	public static StaticActor GetStaticActorPreview(int _1)
+	public static StaticActor GetStaticActorPreview(int p1)
 	{
-		return GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
+		return GameStaticVar.gamePlayer._0024snD(p1) as StaticActor;
 	}
 
 	public static IEnumerable<IStaticActor> GetStaticActorsPreview()
@@ -144,80 +144,80 @@ public static class EquipSeparatorWrapper
 		EquipSeparatorType equipSeparatorType = EquipSeparatorType;
 		if (!IsEquipValid(equipSeparatorType))
 		{
-			return GameStaticVar.gamePlayer._0024QmD();
+			return GameStaticVar.gamePlayer._0024SnD();
 		}
-		return GameStaticVar.gamePlayer._0024LVd(equipSeparatorType);
+		return GameStaticVar.gamePlayer._0024NWd(equipSeparatorType);
 	}
 
 	public static IEnumerable<IStaticActor> GetStaticActors()
 	{
 		if (EquipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			return GameStaticVar.gamePlayer._0024QmD();
+			return GameStaticVar.gamePlayer._0024SnD();
 		}
 		return Singleton<EquipSeparatorDataManager>.Instance.GetAllActorList();
 	}
 
-	public static int GetCharWeaponUsingFaBao(int _1, out int _1)
+	public static int GetCharWeaponUsingFaBao(int p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 		if (EquipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			return FaBaoUtility.GetCharWeaponUsingFaBao(_1, out _1);
+			return FaBaoUtility.GetCharWeaponUsingFaBao(p1, out p2);
 		}
-		return GameStaticVar.gamePlayer?._0024oVd(EquipSeparatorType, _1, out _1) ?? 0;
+		return GameStaticVar.gamePlayer?._0024qWd(EquipSeparatorType, p1, out p2) ?? 0;
 	}
 
-	public static int FaBaoEnchantSlotGetEnchantEx(this FaBaoActor _1, int _1)
+	public static int FaBaoEnchantSlotGetEnchantEx(this FaBaoActor p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 0;
 		}
 		if (EquipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			return _1._0024hpd(_1);
+			return p1._0024jqd(p2);
 		}
-		return GameStaticVar.gamePlayer?._0024NVd(EquipSeparatorType, _1._0024RNC(), _1) ?? 0;
+		return GameStaticVar.gamePlayer?._0024PWd(EquipSeparatorType, p1._0024qOC(), p2) ?? 0;
 	}
 
-	public static void SendEquipFabaoMsg(int _1, int _1, int _1, bool _1, Action<bool> _1)
+	public static void SendEquipFabaoMsg(int p1, int p2, int p3, bool p4, Action<bool> p5)
 	{
-		new EquipSeparatorEquipFabaoReqNetTask(EquipSeparatorType, _1, _1, _1, _1).Send((EquipSeparatorEquipFabaoReqNetTask equipSeparatorEquipFabaoReqNetTask) =>
+		new EquipSeparatorEquipFabaoReqNetTask(EquipSeparatorType, p1, p2, p3, p4).Send((EquipSeparatorEquipFabaoReqNetTask equipSeparatorEquipFabaoReqNetTask) =>
 		{
 			if (equipSeparatorEquipFabaoReqNetTask.Result == 0)
 			{
-				Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(_1);
+				Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(p1);
 			}
-			if (_1 != null)
+			if (p5 != null)
 			{
-				_1(equipSeparatorEquipFabaoReqNetTask.Result == 0);
+				p5(equipSeparatorEquipFabaoReqNetTask.Result == 0);
 			}
 		});
 	}
 
-	public static void SendEquipSoulMsg(int _1, long _1, int _1, bool _1, Action<bool> _1)
+	public static void SendEquipSoulMsg(int p1, long p2, int p3, bool p4, Action<bool> p5)
 	{
-		int oldEquipChar = GameStaticVar.gamePlayer._0024MVd(EquipSeparatorType, _1);
-		new EquipSeparatorEquipSoulReqNetTask(EquipSeparatorType, _1, _1, _1, _1).Send((EquipSeparatorEquipSoulReqNetTask equipSeparatorEquipSoulReqNetTask) =>
+		int oldEquipChar = GameStaticVar.gamePlayer._0024OWd(EquipSeparatorType, p2);
+		new EquipSeparatorEquipSoulReqNetTask(EquipSeparatorType, p1, p3, p2, p4).Send((EquipSeparatorEquipSoulReqNetTask equipSeparatorEquipSoulReqNetTask) =>
 		{
 			if (equipSeparatorEquipSoulReqNetTask.Result == 0)
 			{
-				if (_1 && oldEquipChar != _1)
+				if (p4 && oldEquipChar != p1)
 				{
 					Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(oldEquipChar);
 				}
-				Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(_1);
-				GetEquipSeparatorActor(_1, _1: true);
+				Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(p1);
+				GetEquipSeparatorActor(p1, p2: true);
 			}
-			if (_1 != null)
+			if (p5 != null)
 			{
-				_1(equipSeparatorEquipSoulReqNetTask.Result == 0);
+				p5(equipSeparatorEquipSoulReqNetTask.Result == 0);
 			}
 		});
 	}
 
-	public static int GetSoulInlaidCharId(long _1)
+	public static int GetSoulInlaidCharId(long p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer == null)
@@ -226,60 +226,60 @@ public static class EquipSeparatorWrapper
 		}
 		if (EquipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			return gamePlayer._0024yHD(_1);
+			return gamePlayer._0024ajD(p1);
 		}
-		return gamePlayer._0024MVd(EquipSeparatorType, _1);
+		return gamePlayer._0024OWd(EquipSeparatorType, p1);
 	}
 
-	public static bool CanWeaponInlaySoul(int _1, long _1, int _1, out int _1)
+	public static bool CanWeaponInlaySoul(int p1, long p2, int p3, out int p4)
 	{
-		StaticActor staticActor = GetStaticActor(_1);
+		StaticActor staticActor = GetStaticActor(p1);
 		if (staticActor == null)
 		{
-			_1 = 14623;
+			p4 = 14623;
 			return false;
 		}
-		long num = staticActor._0024GMd(_1);
+		long num = staticActor._0024INd(p3);
 		if (num == int.MinValue)
 		{
-			_1 = 14624;
+			p4 = 14624;
 			return false;
 		}
-		if (_1 == num)
+		if (p2 == num)
 		{
-			_1 = 3715;
+			p4 = 3715;
 			return false;
 		}
-		SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(_1);
-		if (!staticActor._0024eMd(soulItemInfo, _1, out _1))
+		SoulItemInfo p5 = GameStaticVar.gamePlayer._0024LiD<SoulItemInfo>(p2);
+		if (!staticActor._0024gNd(p5, p3, out p4))
 		{
 			return false;
 		}
-		if (!staticActor._0024DMd(soulItemInfo, _1, out _1))
+		if (!staticActor._0024FNd(p5, p3, out p4))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static bool CanWeaponTakeDownSoul(int _1, long _1, out int _1)
+	public static bool CanWeaponTakeDownSoul(int p1, long p2, out int p3)
 	{
-		StaticActor staticActor = GetStaticActor(_1);
+		StaticActor staticActor = GetStaticActor(p1);
 		if (staticActor == null)
 		{
-			_1 = 14623;
+			p3 = 14623;
 			return false;
 		}
-		if (!staticActor._0024fMd(_1, out _1))
+		if (!staticActor._0024hNd(p2, out p3))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static void SendStonePlanEquipMsg(int _1, int _1, Action<bool> _1)
+	public static void SendStonePlanEquipMsg(int p1, int p2, Action<bool> p3)
 	{
-		new EquipSeparatorSoulPlanApplyReqNetTask(EquipSeparatorType, _1, _1).Send((EquipSeparatorSoulPlanApplyReqNetTask equipSeparatorSoulPlanApplyReqNetTask) =>
+		new EquipSeparatorSoulPlanApplyReqNetTask(EquipSeparatorType, p1, p2).Send((EquipSeparatorSoulPlanApplyReqNetTask equipSeparatorSoulPlanApplyReqNetTask) =>
 		{
 			if (equipSeparatorSoulPlanApplyReqNetTask.Result == 0)
 			{
@@ -287,16 +287,16 @@ public static class EquipSeparatorWrapper
 				{
 					Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(effectCharId);
 				}
-				GetEquipSeparatorActor(_1, _1: true);
+				GetEquipSeparatorActor(p1, p2: true);
 			}
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1(equipSeparatorSoulPlanApplyReqNetTask.Result == 0);
+				p3(equipSeparatorSoulPlanApplyReqNetTask.Result == 0);
 			}
 		});
 	}
 
-	public static SoulPlanInfo GetSoulPlanInfoByCharId(int _1)
+	public static SoulPlanInfo GetSoulPlanInfoByCharId(int p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer == null)
@@ -305,14 +305,14 @@ public static class EquipSeparatorWrapper
 		}
 		if (EquipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			return gamePlayer._0024Rae(_1);
+			return gamePlayer._0024Tbe(p1);
 		}
-		return gamePlayer._0024PVd(EquipSeparatorType, _1);
+		return gamePlayer._0024RWd(EquipSeparatorType, p1);
 	}
 
-	public static bool EquipSeparatorSoulPlanApplyCan(int _1, int _1, out int _1)
+	public static bool EquipSeparatorSoulPlanApplyCan(int p1, int p2, out int p3)
 	{
-		_1 = 0;
+		p3 = 0;
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer == null)
 		{
@@ -320,14 +320,14 @@ public static class EquipSeparatorWrapper
 		}
 		if (EquipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			return gamePlayer._0024vae(_1, _1, out _1);
+			return gamePlayer._0024xbe(p2, p1, out p3);
 		}
-		return gamePlayer._0024esD(EquipSeparatorType, _1, _1, out _1);
+		return gamePlayer._0024gtD(EquipSeparatorType, p1, p2, out p3);
 	}
 
-	public static void SendEnchantmentSetApplyReq(int _1, int _1, Action<bool> _1)
+	public static void SendEnchantmentSetApplyReq(int p1, int p2, Action<bool> p3)
 	{
-		new EquipSeparatorJewelryPlanApplyReqNetTask(EquipSeparatorType, _1, _1).Send((EquipSeparatorJewelryPlanApplyReqNetTask equipSeparatorJewelryPlanApplyReqNetTask) =>
+		new EquipSeparatorJewelryPlanApplyReqNetTask(EquipSeparatorType, p1, p2).Send((EquipSeparatorJewelryPlanApplyReqNetTask equipSeparatorJewelryPlanApplyReqNetTask) =>
 		{
 			if (equipSeparatorJewelryPlanApplyReqNetTask.Result == 0)
 			{
@@ -335,50 +335,50 @@ public static class EquipSeparatorWrapper
 				{
 					Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(effectCharId);
 				}
-				GetEquipSeparatorActor(_1, _1: true);
+				GetEquipSeparatorActor(p1, p2: true);
 			}
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1(equipSeparatorJewelryPlanApplyReqNetTask.Result == 0);
+				p3(equipSeparatorJewelryPlanApplyReqNetTask.Result == 0);
 			}
 		});
 	}
 
-	public static void SendEquipEnchanteMsg(int _1, long _1, Action<bool> _1)
+	public static void SendEquipEnchanteMsg(int p1, long p2, Action<bool> p3)
 	{
-		int oldEquipCharId = GameStaticVar.gamePlayer._0024nVd(EquipSeparatorType, _1);
-		new EquipSeparatorJewelryReqNetTask(EquipSeparatorType, _1, 0, _1, _1: true).Send((EquipSeparatorJewelryReqNetTask equipSeparatorJewelryReqNetTask) =>
+		int oldEquipCharId = GameStaticVar.gamePlayer._0024pWd(EquipSeparatorType, p2);
+		new EquipSeparatorJewelryReqNetTask(EquipSeparatorType, p1, 0, p2, p5: true).Send((EquipSeparatorJewelryReqNetTask equipSeparatorJewelryReqNetTask) =>
 		{
 			if (equipSeparatorJewelryReqNetTask.Result == 0)
 			{
 				Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(oldEquipCharId);
-				Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(_1);
-				GetEquipSeparatorActor(_1, _1: true);
+				Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(p1);
+				GetEquipSeparatorActor(p1, p2: true);
 			}
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1(equipSeparatorJewelryReqNetTask.Result == 0);
+				p3(equipSeparatorJewelryReqNetTask.Result == 0);
 			}
 		});
 	}
 
-	public static void SendUnEquipEnchanteMsg(int _1, CharacterEquipType _1, Action<bool> _1)
+	public static void SendUnEquipEnchanteMsg(int p1, CharacterEquipType p2, Action<bool> p3)
 	{
-		new EquipSeparatorJewelryReqNetTask(EquipSeparatorType, _1, (int)_1, 0L, _1: false).Send((EquipSeparatorJewelryReqNetTask equipSeparatorJewelryReqNetTask) =>
+		new EquipSeparatorJewelryReqNetTask(EquipSeparatorType, p1, (int)p2, 0L, p5: false).Send((EquipSeparatorJewelryReqNetTask equipSeparatorJewelryReqNetTask) =>
 		{
 			if (equipSeparatorJewelryReqNetTask.Result == 0)
 			{
-				Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(_1);
-				GetEquipSeparatorActor(_1, _1: true);
+				Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(p1);
+				GetEquipSeparatorActor(p1, p2: true);
 			}
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1(equipSeparatorJewelryReqNetTask.Result == 0);
+				p3(equipSeparatorJewelryReqNetTask.Result == 0);
 			}
 		});
 	}
 
-	public static int GetScrollInlaidCharId(long _1)
+	public static int GetScrollInlaidCharId(long p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer == null)
@@ -387,26 +387,26 @@ public static class EquipSeparatorWrapper
 		}
 		if (EquipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			return gamePlayer._0024whD(_1);
+			return gamePlayer._0024yiD(p1);
 		}
-		return gamePlayer._0024nVd(EquipSeparatorType, _1);
+		return gamePlayer._0024pWd(EquipSeparatorType, p1);
 	}
 
-	public static bool CanCharacterEquipEnchantment(int _1, long _1, out int _1)
+	public static bool CanCharacterEquipEnchantment(int p1, long p2, out int p3)
 	{
-		StaticActor staticActor = GetStaticActor(_1);
+		StaticActor staticActor = GetStaticActor(p1);
 		if (staticActor == null)
 		{
-			_1 = 14623;
+			p3 = 14623;
 			return false;
 		}
-		InstanceBagItem instanceBagItem = GameStaticVar.gamePlayer._0024JhD<InstanceBagItem>(_1);
-		return staticActor._0024CLd(instanceBagItem, out _1);
+		InstanceBagItem p4 = GameStaticVar.gamePlayer._0024LiD<InstanceBagItem>(p2);
+		return staticActor._0024EMd(p4, out p3);
 	}
 
-	public static bool EquipSeparatorJewelryPlanApplyCan(int _1, int _1, out int _1)
+	public static bool EquipSeparatorJewelryPlanApplyCan(int p1, int p2, out int p3)
 	{
-		_1 = 0;
+		p3 = 0;
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer == null)
 		{
@@ -414,24 +414,24 @@ public static class EquipSeparatorWrapper
 		}
 		if (EquipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			return gamePlayer._0024UBe(_1, _1, out _1);
+			return gamePlayer._0024WCe(p1, p2, out p3);
 		}
-		return gamePlayer._0024EsD(EquipSeparatorType, _1, _1, out _1);
+		return gamePlayer._0024GtD(EquipSeparatorType, p1, p2, out p3);
 	}
 
-	public static int GetMinBattlePowerCharJewelryInfo(int _1)
+	public static int GetMinBattlePowerCharJewelryInfo(int p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer == null)
 		{
 			return 0;
 		}
-		List<InstanceBagItem> list = GameStaticVar.gamePlayer._0024KhD<InstanceBagItem>(ItemType.ItemType_EnchantmentScroll, _1).ToList();
+		List<InstanceBagItem> list = GameStaticVar.gamePlayer._0024MiD<InstanceBagItem>(ItemType.ItemType_EnchantmentScroll, p1).ToList();
 		if (EquipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			return GameStaticVar.gamePlayer._0024vBe(list)?.MinBattlePowerChar ?? 0;
+			return GameStaticVar.gamePlayer._0024xCe(list)?.MinBattlePowerChar ?? 0;
 		}
-		InstanceBagItem instanceBagItem = gamePlayer._0024gsD(EquipSeparatorType, list);
+		InstanceBagItem instanceBagItem = gamePlayer._0024itD(EquipSeparatorType, list);
 		if (instanceBagItem == null)
 		{
 			return 0;
@@ -439,28 +439,28 @@ public static class EquipSeparatorWrapper
 		return GetScrollInlaidCharId(instanceBagItem.InstanceId);
 	}
 
-	public static void SendEquipSeparatorEquipGodDemonReq(int _1, int _1, int _1, Action<bool, int, int, int, int> _1)
+	public static void SendEquipSeparatorEquipGodDemonReq(int p1, int p2, int p3, Action<bool, int, int, int, int> p4)
 	{
-		bool flag = GodDemonUIUtil.IsAttackSlot(GetEquipSeparatorActor(_1)._0024cFC(), _1);
-		new EquipSeparatorEquipGodDemonReqNetTask(EquipSeparatorType, _1, _1, _1, flag).Send((EquipSeparatorEquipGodDemonReqNetTask equipSeparatorEquipGodDemonReqNetTask) =>
+		bool p5 = GodDemonUIUtil.IsAttackSlot(GetEquipSeparatorActor(p1)._0024XgC(), p2);
+		new EquipSeparatorEquipGodDemonReqNetTask(EquipSeparatorType, p1, p3, p2, p5).Send((EquipSeparatorEquipGodDemonReqNetTask equipSeparatorEquipGodDemonReqNetTask) =>
 		{
 			if (equipSeparatorEquipGodDemonReqNetTask.Result == 0)
 			{
-				GetEquipSeparatorActor(equipSeparatorEquipGodDemonReqNetTask.OldGodDemonId, _1: true);
-				GetEquipSeparatorActor(equipSeparatorEquipGodDemonReqNetTask.m_charId, _1: true);
+				GetEquipSeparatorActor(equipSeparatorEquipGodDemonReqNetTask.OldGodDemonId, p2: true);
+				GetEquipSeparatorActor(equipSeparatorEquipGodDemonReqNetTask.m_charId, p2: true);
 			}
 			else
 			{
 				CommonUtility.ShowErroCodesStringInfoAndSpecial(equipSeparatorEquipGodDemonReqNetTask.Result);
 			}
-			if (_1 != null)
+			if (p4 != null)
 			{
-				_1(equipSeparatorEquipGodDemonReqNetTask.Result == 0, equipSeparatorEquipGodDemonReqNetTask.m_charId, equipSeparatorEquipGodDemonReqNetTask.m_slot, equipSeparatorEquipGodDemonReqNetTask.m_slotCharId, equipSeparatorEquipGodDemonReqNetTask.OldGodDemonId);
+				p4(equipSeparatorEquipGodDemonReqNetTask.Result == 0, equipSeparatorEquipGodDemonReqNetTask.m_charId, equipSeparatorEquipGodDemonReqNetTask.m_slot, equipSeparatorEquipGodDemonReqNetTask.m_slotCharId, equipSeparatorEquipGodDemonReqNetTask.OldGodDemonId);
 			}
 		});
 	}
 
-	public static int GetCharJoinedToGodDemonId(int _1)
+	public static int GetCharJoinedToGodDemonId(int p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer == null)
@@ -469,102 +469,102 @@ public static class EquipSeparatorWrapper
 		}
 		if (EquipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			return gamePlayer._0024EnD(_1);
+			return gamePlayer._0024GoD(p1);
 		}
-		return gamePlayer._0024FsD(EquipSeparatorType, _1);
+		return gamePlayer._0024HtD(EquipSeparatorType, p1);
 	}
 
-	public static void GetCustomSkillInfo(StaticActor _1, ref List<int> _1, ref List<int> _1, ref int _1)
+	public static void GetCustomSkillInfo(StaticActor p1, ref List<int> p2, ref List<int> p3, ref int p4)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1 = new List<int>();
+			p2 = new List<int>();
 		}
-		if (_1 == null)
+		if (p3 == null)
 		{
-			_1 = new List<int>();
+			p3 = new List<int>();
 		}
-		_1.Clear();
-		_1.Clear();
-		_1.AddRange(_1._0024MhC());
-		_1.AddRange(_1._0024QhC());
-		_1 = _1._0024RhC();
-		if (_1._0024oLD() != StaticActorSourceFromType.BotGameAid && _1._0024oLD() != StaticActorSourceFromType.FriendAid && GameStaticVar.gamePlayer._0024BsD(EquipSeparatorType, _1._0024MIC()) && GameStaticVar.gamePlayer._0024bsD(EquipSeparatorType, _1._0024MIC(), out var _, out var _3, out var _4, out var _5))
+		p2.Clear();
+		p3.Clear();
+		p2.AddRange(p1._0024IiC());
+		p3.AddRange(p1._0024MiC());
+		p4 = p1._0024NiC();
+		if (p1._0024qMD() != StaticActorSourceFromType.BotGameAid && p1._0024qMD() != StaticActorSourceFromType.FriendAid && GameStaticVar.gamePlayer._0024DtD(EquipSeparatorType, p1._0024IJC()) && GameStaticVar.gamePlayer._0024dtD(EquipSeparatorType, p1._0024IJC(), out var _, out var p6, out var p7, out var p8))
 		{
-			_1 += _3;
-			_1.AddRange(_4);
-			_1.AddRange(_5);
+			p4 += p6;
+			p2.AddRange(p7);
+			p3.AddRange(p8);
 		}
-		for (int num = _1.Count - 1; num >= 0; num--)
+		for (int num = p2.Count - 1; num >= 0; num--)
 		{
-			int innerForceArcaneSkillPreSkill = ConfigDataLoader.Instance.GetInnerForceArcaneSkillPreSkill(_1.get_Item(num));
-			if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(innerForceArcaneSkillPreSkill) && _1.Contains(innerForceArcaneSkillPreSkill))
+			int innerForceArcaneSkillPreSkill = ConfigDataLoader.Instance.GetInnerForceArcaneSkillPreSkill(p2.get_Item(num));
+			if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(innerForceArcaneSkillPreSkill) && p2.Contains(innerForceArcaneSkillPreSkill))
 			{
-				_1.Remove(innerForceArcaneSkillPreSkill);
+				p2.Remove(innerForceArcaneSkillPreSkill);
 			}
 		}
-		for (int num2 = _1.Count - 1; num2 >= 0; num2--)
+		for (int num2 = p3.Count - 1; num2 >= 0; num2--)
 		{
-			int innerForceArcaneSkillPreSkill2 = ConfigDataLoader.Instance.GetInnerForceArcaneSkillPreSkill(_1.get_Item(num2));
-			if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(innerForceArcaneSkillPreSkill2) && _1.Contains(innerForceArcaneSkillPreSkill2))
+			int innerForceArcaneSkillPreSkill2 = ConfigDataLoader.Instance.GetInnerForceArcaneSkillPreSkill(p3.get_Item(num2));
+			if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(innerForceArcaneSkillPreSkill2) && p3.Contains(innerForceArcaneSkillPreSkill2))
 			{
-				_1.Remove(innerForceArcaneSkillPreSkill2);
+				p3.Remove(innerForceArcaneSkillPreSkill2);
 			}
 		}
 	}
 
-	public static bool CheckSkillConflict(StaticActor _1, int _1, bool _1, out int _1)
+	public static bool CheckSkillConflict(StaticActor p1, int p2, bool p3, out int p4)
 	{
-		_1 = 0;
-		if (_1 == null)
+		p4 = 0;
+		if (p1 == null)
 		{
 			return false;
 		}
-		StaticActorSourceFromType staticActorSourceFromType = _1._0024oLD();
-		if (staticActorSourceFromType != StaticActorSourceFromType.BotGameAid && staticActorSourceFromType != StaticActorSourceFromType.FriendAid && GameStaticVar.gamePlayer._0024BsD(EquipSeparatorType, _1._0024MIC()))
+		StaticActorSourceFromType staticActorSourceFromType = p1._0024qMD();
+		if (staticActorSourceFromType != StaticActorSourceFromType.BotGameAid && staticActorSourceFromType != StaticActorSourceFromType.FriendAid && GameStaticVar.gamePlayer._0024DtD(EquipSeparatorType, p1._0024IJC()))
 		{
 			m_tempSkillIdList.Clear();
-			m_tempSkillIdList.AddRange(_1._0024khC());
-			m_tempSkillIdList.AddRange(_1._0024NhC());
-			return GameStaticVar.gamePlayer._0024rVd(EquipSeparatorType, _1._0024MIC(), _1, m_tempSkillIdList, out _1);
+			m_tempSkillIdList.AddRange(p1._0024giC());
+			m_tempSkillIdList.AddRange(p1._0024JiC());
+			return GameStaticVar.gamePlayer._0024tWd(EquipSeparatorType, p1._0024IJC(), p2, m_tempSkillIdList, out p4);
 		}
-		return _1._0024shC(_1, _1, out _1);
+		return p1._0024oiC(p3, p2, out p4);
 	}
 
-	public static bool CanSelectSkill(StaticActor _1, int _1, bool _1, bool _1, out int _1)
+	public static bool CanSelectSkill(StaticActor p1, int p2, bool p3, bool p4, out int p5)
 	{
-		_1 = 0;
-		if (_1 == null)
+		p5 = 0;
+		if (p1 == null)
 		{
 			return true;
 		}
-		if (GameStaticVar.gamePlayer._0024BsD(EquipSeparatorType, _1._0024MIC()))
+		if (GameStaticVar.gamePlayer._0024DtD(EquipSeparatorType, p1._0024IJC()))
 		{
-			return GameStaticVar.gamePlayer._0024QVd(EquipSeparatorType, _1, _1, _1, _1, out _1);
+			return GameStaticVar.gamePlayer._0024SWd(EquipSeparatorType, p1, p2, p3, p4, out p5);
 		}
-		if (_1)
+		if (p4)
 		{
-			return _1._0024Mmd(_1, _1, out _1);
+			return p1._0024Ond(p3, p2, out p5);
 		}
 		return true;
 	}
 
-	private static StaticActor GetEquipSeparatorActor(int _1, bool _1 = false)
+	private static StaticActor GetEquipSeparatorActor(int p1, bool p2 = false)
 	{
 		if (!Singleton<EquipSeparatorDataManager>.HasInstance)
 		{
 			IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 			if (gamePlayer != null)
 			{
-				return gamePlayer._0024qmD(_1) as StaticActor;
+				return gamePlayer._0024snD(p1) as StaticActor;
 			}
 			return null;
 		}
-		return Singleton<EquipSeparatorDataManager>.Instance.GetActor(_1, _1);
+		return Singleton<EquipSeparatorDataManager>.Instance.GetActor(p1, p2);
 	}
 
 	private static void RegisterUIEvent()
@@ -573,23 +573,23 @@ public static class EquipSeparatorWrapper
 		{
 			m_haveRegister = true;
 			m_clientEnterLogics = new List<UTuple<string, EquipSeparatorType, ENEnterESClientLogicType>>();
-			Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskPauseStop);
-			Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStop, OnUITaskPauseStop);
-			Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPreStart, OnUITaskPreOpen);
-			Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPreResume, OnUITaskPreOpen);
+			Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPause, OnUITaskPauseStop);
+			Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnStop, OnUITaskPauseStop);
+			Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPreStart, OnUITaskPreOpen);
+			Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPreResume, OnUITaskPreOpen);
 		}
 	}
 
-	private static void OnUITaskPauseStop(string _1)
+	private static void OnUITaskPauseStop(string p1)
 	{
-		RemoveEquipSeparatorLogic(_1, ENEnterESClientLogicType.UI);
+		RemoveEquipSeparatorLogic(p1, ENEnterESClientLogicType.UI);
 	}
 
-	private static void OnUITaskPreOpen(string _1)
+	private static void OnUITaskPreOpen(string p1)
 	{
 		if (Singleton<EquipSeparatorDataManager>.HasInstance)
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case "CharacterListUITask":
 			case "ImmediateGradeListUITask":
@@ -602,7 +602,7 @@ public static class EquipSeparatorWrapper
 		}
 	}
 
-	private static void RemoveEquipSeparatorLogic(string _1, ENEnterESClientLogicType _1)
+	private static void RemoveEquipSeparatorLogic(string p1, ENEnterESClientLogicType p2)
 	{
 		if (m_clientEnterLogics == null)
 		{
@@ -611,7 +611,7 @@ public static class EquipSeparatorWrapper
 		for (int num = m_clientEnterLogics.Count - 1; num >= 0; num--)
 		{
 			UTuple<string, EquipSeparatorType, ENEnterESClientLogicType> uTuple = m_clientEnterLogics.get_Item(num);
-			if (uTuple.Item1 == _1 && uTuple.Item3 == _1)
+			if (uTuple.Item1 == p1 && uTuple.Item3 == p2)
 			{
 				Debug.Log($"equipseparatorwrapper-RemoveLogic:{uTuple.Item1},{uTuple.Item2},{uTuple.Item3}");
 				m_clientEnterLogics.RemoveAt(num);
@@ -619,26 +619,26 @@ public static class EquipSeparatorWrapper
 		}
 	}
 
-	private static void AddClientEnterLogic(string _1, EquipSeparatorType _1, ENEnterESClientLogicType _1)
+	private static void AddClientEnterLogic(string p1, EquipSeparatorType p2, ENEnterESClientLogicType p3)
 	{
-		RemoveEquipSeparatorLogic(_1, _1);
-		m_clientEnterLogics.Add(new UTuple<string, EquipSeparatorType, ENEnterESClientLogicType>(_1, _1, _1));
+		RemoveEquipSeparatorLogic(p1, p3);
+		m_clientEnterLogics.Add(new UTuple<string, EquipSeparatorType, ENEnterESClientLogicType>(p1, p2, p3));
 		m_clientLogicListDirty = true;
 	}
 
-	public static ConfigDataEquipSeparatorTypeInfo GetEquipSeparatorTypeInfoByActivity(OperationalActivityType _1, int _1)
+	public static ConfigDataEquipSeparatorTypeInfo GetEquipSeparatorTypeInfoByActivity(OperationalActivityType p1, int p2)
 	{
-		if (_1 == 0)
+		if (p2 == 0)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(_1);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(p1);
 			if (iLBOperationalActivityBase != null)
 			{
-				_1 = iLBOperationalActivityBase._0024pIe();
+				p2 = iLBOperationalActivityBase._0024eke();
 			}
 		}
 		foreach (ConfigDataEquipSeparatorTypeInfo value in ConfigDataLoader.Instance.GetAllConfigDataEquipSeparatorTypeInfo().Values)
 		{
-			if (value.ActivityIds.Contains(_1))
+			if (value.ActivityIds.Contains(p2))
 			{
 				return value;
 			}
@@ -646,9 +646,9 @@ public static class EquipSeparatorWrapper
 		return null;
 	}
 
-	public static bool IsKongfu(OperationalActivityType _1, int _1 = 0)
+	public static bool IsKongfu(OperationalActivityType p1, int p2 = 0)
 	{
-		ConfigDataEquipSeparatorTypeInfo equipSeparatorTypeInfoByActivity = GetEquipSeparatorTypeInfoByActivity(_1, _1);
+		ConfigDataEquipSeparatorTypeInfo equipSeparatorTypeInfoByActivity = GetEquipSeparatorTypeInfoByActivity(p1, p2);
 		if (equipSeparatorTypeInfoByActivity != null)
 		{
 			return equipSeparatorTypeInfoByActivity.CharKongFu > 0;
@@ -656,9 +656,9 @@ public static class EquipSeparatorWrapper
 		return false;
 	}
 
-	public static bool IsKongfu(EquipSeparatorType _1)
+	public static bool IsKongfu(EquipSeparatorType p1)
 	{
-		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorTypeInfo((int)_1);
+		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorTypeInfo((int)p1);
 		if (configDataEquipSeparatorTypeInfo != null)
 		{
 			return configDataEquipSeparatorTypeInfo.CharKongFu > 0;
@@ -666,7 +666,7 @@ public static class EquipSeparatorWrapper
 		return false;
 	}
 
-	public static bool IsSpecialChar(StaticActor _1)
+	public static bool IsSpecialChar(StaticActor p1)
 	{
 		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorTypeInfo((int)EquipSeparatorType);
 		if (configDataEquipSeparatorTypeInfo != null && configDataEquipSeparatorTypeInfo.CustomizedFunType == GameFunctionType.GameFunctionType_GDTribulation)
@@ -676,7 +676,7 @@ public static class EquipSeparatorWrapper
 			{
 				return false;
 			}
-			return GDTribulationMainUtil.IsSPCharacter(configDataGDTribulationEntryInfo.ID, _1);
+			return GDTribulationMainUtil.IsSPCharacter(configDataGDTribulationEntryInfo.ID, p1);
 		}
 		return false;
 	}

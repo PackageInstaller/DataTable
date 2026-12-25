@@ -76,53 +76,53 @@ public class MentorVolumeItemUIController : ScrollItemBaseUIController
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetItemInfo(SouShenFengYaoLuInfo _1)
+	public void SetItemInfo(SouShenFengYaoLuInfo p1)
 	{
-		m_rdComp._0024Gpb(0, _1.ID.ToString());
-		m_rdComp._0024Fpb();
-		MentorInfo = _1;
-		m_cardIcon.SetActiveSafely(_1: false);
+		m_rdComp._0024oPb(0, p1.ID.ToString());
+		m_rdComp._0024nPb();
+		MentorInfo = p1;
+		m_cardIcon.SetActiveSafely(p2: false);
 		ConfigDataCharacterInfo configDataCharacterInfo;
-		if (_1.FengYaoLuConf.GuildHallMonsterRefinerId <= 0)
+		if (p1.FengYaoLuConf.GuildHallMonsterRefinerId <= 0)
 		{
-			if (_1.FengYaoLuConf.CharacterId <= 0)
+			if (p1.FengYaoLuConf.CharacterId <= 0)
 			{
 				Debug.LogError("mentorInfo.FengYaoLuConf.GuildHallMonsterRefinerId <= 0 && mentorInfo.FengYaoLuConf.CharacterId > 0");
 				return;
 			}
-			configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.FengYaoLuConf.CharacterId);
+			configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.FengYaoLuConf.CharacterId);
 		}
 		else
 		{
-			ConfigDataSouShenGuildHallMonsterRefinerInfo configDataSouShenGuildHallMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenGuildHallMonsterRefinerInfo(_1.FengYaoLuConf.GuildHallMonsterRefinerId);
-			ConfigDataSouShenMonsterRefinerNPCInfo configDataSouShenMonsterRefinerNPCInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerNPCInfo(_1.FengYaoLuConf.GuildHallMonsterRefinerId);
+			ConfigDataSouShenGuildHallMonsterRefinerInfo configDataSouShenGuildHallMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenGuildHallMonsterRefinerInfo(p1.FengYaoLuConf.GuildHallMonsterRefinerId);
+			ConfigDataSouShenMonsterRefinerNPCInfo configDataSouShenMonsterRefinerNPCInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerNPCInfo(p1.FengYaoLuConf.GuildHallMonsterRefinerId);
 			ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(configDataSouShenMonsterRefinerNPCInfo.MonsterRefiner);
-			int num = ((configDataSouShenMonsterRefinerInfo.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId);
-			configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
+			int p2 = ((configDataSouShenMonsterRefinerInfo.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId);
+			configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2);
 			if (configDataCharacterInfo == null || configDataSouShenGuildHallMonsterRefinerInfo == null)
 			{
 				Debug.LogError("characterCfg == null || hallMonsterRefinerCfg == null, monsterRefinerCfg.CharacterId:" + configDataSouShenMonsterRefinerInfo.CharacterId);
 				return;
 			}
-			SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024vee();
-			if (_1.UnlockAll && souShenGuildHallInfo != null)
+			SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024DFe();
+			if (p1.UnlockAll && souShenGuildHallInfo != null)
 			{
-				SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = souShenGuildHallInfo._0024ULb(_1.FengYaoLuConf.GuildHallMonsterRefinerId);
+				SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = souShenGuildHallInfo._0024AMb(p1.FengYaoLuConf.GuildHallMonsterRefinerId);
 				if (souShenGuildHallMonsterRefinerInfo != null)
 				{
-					int num2 = Math.Max(0, configDataSouShenGuildHallMonsterRefinerInfo.RewardCardsInfo.Count - souShenGuildHallMonsterRefinerInfo.RolledCardIds.Count);
-					m_cardIcon.SetActiveSafely(num2 > 0);
-					m_cardCount.SetTextSafely(num2);
+					int num = Math.Max(0, configDataSouShenGuildHallMonsterRefinerInfo.RewardCardsInfo.Count - souShenGuildHallMonsterRefinerInfo.RolledCardIds.Count);
+					m_cardIcon.SetActiveSafely(num > 0);
+					m_cardCount.SetTextSafely(num);
 				}
 			}
 		}
 		UIUtility.SetItemIcon(m_heroImg, configDataCharacterInfo.ID, ItemType.ItemType_Character);
 		UIUtility.SetItemIcon(m_heroMaskImg, configDataCharacterInfo.ID, ItemType.ItemType_Character);
-		m_headImgState.SetToUIStateExtra(_1.UnlockHeadImg ? "Normal" : "Grey");
-		m_unlockDescState.SetToUIStateExtra(_1.UnlockNone ? "Describe" : "Name");
-		if (_1.UnlockNone)
+		m_headImgState.SetToUIStateExtra(p1.UnlockHeadImg ? "Normal" : "Grey");
+		m_unlockDescState.SetToUIStateExtra(p1.UnlockNone ? "Describe" : "Name");
+		if (p1.UnlockNone)
 		{
-			m_unlockDesc.SetTextSafely(_1.FengYaoLuConf.UnlockTip);
+			m_unlockDesc.SetTextSafely(p1.FengYaoLuConf.UnlockTip);
 			return;
 		}
 		m_heroName.SetTextSafely(configDataCharacterInfo.Name);
@@ -131,37 +131,37 @@ public class MentorVolumeItemUIController : ScrollItemBaseUIController
 		{
 			m_heroPropertyIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataActorSignInfo.NormalSignIconPath));
 		}
-		m_heroNameState.SetToUIStateExtra(_1.UnlockName ? "Skill" : "Not");
-		m_appearPlace.SetTextSafely(_1.FengYaoLuConf.AppearPlace);
-		m_appearPlaceState.SetToUIStateExtra(_1.UnlockAppearPlace ? "Normal" : "UnShow");
+		m_heroNameState.SetToUIStateExtra(p1.UnlockName ? "Skill" : "Not");
+		m_appearPlace.SetTextSafely(p1.FengYaoLuConf.AppearPlace);
+		m_appearPlaceState.SetToUIStateExtra(p1.UnlockAppearPlace ? "Normal" : "UnShow");
 		m_appearTimeMorning.transform.parent.SetSiblingIndex(0);
 		m_appearTimeNoon.transform.parent.SetSiblingIndex(1);
 		m_appearTimeEvening.transform.parent.SetSiblingIndex(2);
 		m_appearTimeMidNight.transform.parent.SetSiblingIndex(3);
-		bool flag = _1.FengYaoLuConf.AppearTime.Contains(SouShenDayPeriod.SouShenDayPeriod_Morning);
+		bool flag = p1.FengYaoLuConf.AppearTime.Contains(SouShenDayPeriod.SouShenDayPeriod_Morning);
 		m_appearTimeMorning.SetActiveSafely(flag);
 		if (!flag)
 		{
 			m_appearTimeMorning.transform.parent.SetAsLastSibling();
 		}
-		flag = _1.FengYaoLuConf.AppearTime.Contains(SouShenDayPeriod.SouShenDayPeriod_Noon);
+		flag = p1.FengYaoLuConf.AppearTime.Contains(SouShenDayPeriod.SouShenDayPeriod_Noon);
 		m_appearTimeNoon.SetActiveSafely(flag);
 		if (!flag)
 		{
 			m_appearTimeNoon.transform.parent.SetAsLastSibling();
 		}
-		flag = _1.FengYaoLuConf.AppearTime.Contains(SouShenDayPeriod.SouShenDayPeriod_Evening);
+		flag = p1.FengYaoLuConf.AppearTime.Contains(SouShenDayPeriod.SouShenDayPeriod_Evening);
 		m_appearTimeEvening.SetActiveSafely(flag);
 		if (!flag)
 		{
 			m_appearTimeEvening.transform.parent.SetAsLastSibling();
 		}
-		flag = _1.FengYaoLuConf.AppearTime.Contains(SouShenDayPeriod.SouShenDayPeriod_MidNight);
+		flag = p1.FengYaoLuConf.AppearTime.Contains(SouShenDayPeriod.SouShenDayPeriod_MidNight);
 		m_appearTimeMidNight.SetActiveSafely(flag);
 		if (!flag)
 		{
 			m_appearTimeMidNight.transform.parent.SetAsLastSibling();
 		}
-		m_appearTimeState.SetToUIStateExtra(_1.UnlockAppearTime ? "Normal" : "UnShow");
+		m_appearTimeState.SetToUIStateExtra(p1.UnlockAppearTime ? "Normal" : "UnShow");
 	}
 }

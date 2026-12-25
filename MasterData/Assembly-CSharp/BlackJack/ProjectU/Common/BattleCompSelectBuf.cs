@@ -8,15 +8,15 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompSelectBuf : BattleCompBase, IBattleCompSelectBuf, IBattleSelectBuf, IBattleCompBase
 {
-	private readonly List<int> _0024Gx = new List<int>();
+	private readonly List<int> _0024xx = new List<int>();
 
-	private readonly int _0024hx;
+	private readonly int _0024Xx;
 
-	private readonly int _0024Hx;
+	private readonly int _0024yx;
 
-	private IBattleCompActorContainer _0024ix;
+	private IBattleCompActorContainer _0024Yx;
 
-	private IBattleCompAssist _0024Ix;
+	private IBattleCompAssist _0024zx;
 
 	protected IBattleCompEventTrigger m_compEventTrigger;
 
@@ -26,86 +26,86 @@ public class BattleCompSelectBuf : BattleCompBase, IBattleCompSelectBuf, IBattle
 
 	protected IBattleCompParticularBufProvider m_compParticularBufProvider;
 
-	private BattleCompSceneActionHandler4CTriditionalStyle _0024jx;
+	private BattleCompSceneActionHandler4CTriditionalStyle _0024Zx;
 
-	private readonly List<ConfigDataCTriditionalStyleBufInfo> _0024Jx = new List<ConfigDataCTriditionalStyleBufInfo>();
+	private readonly List<ConfigDataCTriditionalStyleBufInfo> _0024aX = new List<ConfigDataCTriditionalStyleBufInfo>();
 
-	private readonly Dictionary<CTriditionalStyleBufType, List<int>> _0024kx = new Dictionary<CTriditionalStyleBufType, List<int>>();
+	private readonly Dictionary<CTriditionalStyleBufType, List<int>> _0024AX = new Dictionary<CTriditionalStyleBufType, List<int>>();
 
-	private readonly List<int> _0024Kx = new List<int>();
+	private readonly List<int> _0024bX = new List<int>();
 
-	private int _0024lx;
+	private int _0024BX;
 
-	private bool _0024Lx;
+	private bool _0024cX;
 
-	public BattleCompSelectBuf(IBattleCompOwner _1, List<int> _1, int _1, int _1)
-		: base(_1)
+	public BattleCompSelectBuf(IBattleCompOwner p1, List<int> p2, int p3, int p4)
+		: base(p1)
 	{
-		_0024Gx.AddRange(_1);
-		_0024hx = _1;
-		_0024Hx = _1;
+		_0024xx.AddRange(p2);
+		_0024Xx = p3;
+		_0024yx = p4;
 	}
 
-	public override bool _0024iUC()
+	public override bool _0024IVC()
 	{
-		if (!base._0024iUC())
+		if (!base._0024IVC())
 		{
 			return false;
 		}
-		_0024ix = m_owner._0024rCd();
-		_0024Ix = m_owner._0024add();
-		m_compEventTrigger = m_owner._0024SCd();
-		m_compReferee = m_owner._0024UCd();
-		_0024jx = m_owner._0024VCd() as BattleCompSceneActionHandler4CTriditionalStyle;
-		if (_0024jx == null)
+		_0024Yx = m_owner._0024tDd();
+		_0024zx = m_owner._0024ced();
+		m_compEventTrigger = m_owner._0024UDd();
+		m_compReferee = m_owner._0024WDd();
+		_0024Zx = m_owner._0024XDd() as BattleCompSceneActionHandler4CTriditionalStyle;
+		if (_0024Zx == null)
 		{
 			return false;
 		}
-		m_compFight = m_owner._0024TCd() as BattleCompFightBase;
-		m_compParticularBufProvider = m_owner._0024edd();
-		_0024dcb();
+		m_compFight = m_owner._0024VDd() as BattleCompFightBase;
+		m_compParticularBufProvider = m_owner._0024ged();
+		_0024iCb();
 		return true;
 	}
 
-	public override void _0024jUC()
+	public override void _0024JVC()
 	{
-		base._0024jUC();
-		_0024Dcb();
+		base._0024JVC();
+		_0024ICb();
 	}
 
-	protected void _0024dcb()
+	protected void _0024iCb()
 	{
-		m_compFight.EventOnBattleStarting += delegate
+		m_compFight.EventOnBattleStarting += (bool p1) =>
 		{
-			if (_0024Hx > 0)
+			if (_0024yx > 0)
 			{
-				_0024OGd(_0024Hx);
+				_0024QHd(_0024yx);
 			}
 		};
 	}
 
-	protected void _0024Dcb()
+	protected void _0024ICb()
 	{
-		m_compFight.EventOnBattleStarting -= delegate
+		m_compFight.EventOnBattleStarting -= (bool p1) =>
 		{
-			if (_0024Hx > 0)
+			if (_0024yx > 0)
 			{
-				_0024OGd(_0024Hx);
+				_0024QHd(_0024yx);
 			}
 		};
 	}
 
-	protected void _0024ecb(bool _1)
+	protected void _0024jCb(bool p1)
 	{
-		if (_0024Hx > 0)
+		if (_0024yx > 0)
 		{
-			_0024OGd(_0024Hx);
+			_0024QHd(_0024yx);
 		}
 	}
 
-	public void _0024OGd(int _1)
+	public void _0024QHd(int p1)
 	{
-		ConfigDataCTriditionalStyleBufInfo bufConf = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(_1);
+		ConfigDataCTriditionalStyleBufInfo bufConf = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(p1);
 		if (bufConf == null)
 		{
 			return;
@@ -117,152 +117,152 @@ public class BattleCompSelectBuf : BattleCompBase, IBattleCompSelectBuf, IBattle
 		}
 		if (configDataCTriditionalStyleBufGroupInfo.IsSpecialGroup == 0)
 		{
-			int num = _0024Jx.FindIndex((ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo2) => configDataCTriditionalStyleBufInfo2.BufGroupId == bufConf.BufGroupId);
+			int num = _0024aX.FindIndex((ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo2) => configDataCTriditionalStyleBufInfo2.BufGroupId == bufConf.BufGroupId);
 			if (num >= 0)
 			{
-				ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = _0024Jx.get_Item(num);
+				ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = _0024aX.get_Item(num);
 				if (bufConf.Level <= configDataCTriditionalStyleBufInfo.Level)
 				{
-					DebugUtility._0024rdb("SelectBuf bufId:{0} new level:{1} old level:{2}", _1, bufConf.Level, configDataCTriditionalStyleBufInfo.Level);
+					DebugUtility._0024WDb("SelectBuf bufId:{0} new level:{1} old level:{2}", p1, bufConf.Level, configDataCTriditionalStyleBufInfo.Level);
 					return;
 				}
-				_0024Jx.RemoveAt(num);
-				_0024Ecb(configDataCTriditionalStyleBufInfo);
+				_0024aX.RemoveAt(num);
+				_0024JCb(configDataCTriditionalStyleBufInfo);
 			}
 		}
-		_0024Jx.Add(bufConf);
-		_0024fcb(bufConf);
-		if (_0024kx.TryGetValue(bufConf.Type, out var value))
+		_0024aX.Add(bufConf);
+		_0024kCb(bufConf);
+		if (_0024AX.TryGetValue(bufConf.Type, out var value))
 		{
-			value.Add(_1);
+			value.Add(p1);
 		}
 		else
 		{
-			value = new List<int> { _1 };
-			_0024kx.Add(bufConf.Type, value);
+			value = new List<int> { p1 };
+			_0024AX.Add(bufConf.Type, value);
 		}
-		DebugUtility._0024qdb("SelectBuf bufId:{0} level:{1} group:{2}", _1, bufConf.Level, bufConf.BufGroupId);
+		DebugUtility._0024VDb("SelectBuf bufId:{0} level:{1} group:{2}", p1, bufConf.Level, bufConf.BufGroupId);
 	}
 
-	private void _0024Ecb(ConfigDataCTriditionalStyleBufInfo _1)
+	private void _0024JCb(ConfigDataCTriditionalStyleBufInfo p1)
 	{
-		if (_1.AssistId > 0)
+		if (p1.AssistId > 0)
 		{
-			BattleTeamBase battleTeamBase = _0024ix._0024LUC(BattleTeamType.TeamA);
+			BattleTeamBase battleTeamBase = _0024Yx._0024mVC(BattleTeamType.TeamA);
 			if (battleTeamBase != null)
 			{
-				_0024Ix._0024vcd(battleTeamBase, _1.AssistId);
+				_0024zx._0024xdd(battleTeamBase, p1.AssistId);
 			}
 		}
-		if (_1.SpecialCharBufList.Count <= 0)
+		if (p1.SpecialCharBufList.Count <= 0)
 		{
 			return;
 		}
-		foreach (SpecialCharBufInfo specialCharBuf in _1.SpecialCharBufList)
+		foreach (SpecialCharBufInfo specialCharBuf in p1.SpecialCharBufList)
 		{
-			m_compParticularBufProvider._0024rFd(BattleTeamType.TeamA, specialCharBuf.CharId, specialCharBuf.BufId, BufSrcType.CTriditionalStyle);
+			m_compParticularBufProvider._0024tGd(BattleTeamType.TeamA, specialCharBuf.CharId, specialCharBuf.BufId, BufSrcType.CTriditionalStyle);
 		}
 	}
 
-	private void _0024fcb(ConfigDataCTriditionalStyleBufInfo _1)
+	private void _0024kCb(ConfigDataCTriditionalStyleBufInfo p1)
 	{
-		if (_1.AssistId > 0)
+		if (p1.AssistId > 0)
 		{
-			BattleTeamBase battleTeamBase = _0024ix._0024LUC(BattleTeamType.TeamA);
+			BattleTeamBase battleTeamBase = _0024Yx._0024mVC(BattleTeamType.TeamA);
 			if (battleTeamBase != null)
 			{
-				_0024Ix._0024Ucd(battleTeamBase, _1.AssistId);
+				_0024zx._0024Wdd(battleTeamBase, p1.AssistId);
 			}
 		}
-		if (_1.TriggerId > 0)
+		if (p1.TriggerId > 0)
 		{
-			m_compEventTrigger._0024pyC(_1.TriggerId);
+			m_compEventTrigger._0024PzC(p1.TriggerId);
 		}
-		if (_1.SpecialCharBufList.Count <= 0)
+		if (p1.SpecialCharBufList.Count <= 0)
 		{
 			return;
 		}
-		foreach (SpecialCharBufInfo specialCharBuf in _1.SpecialCharBufList)
+		foreach (SpecialCharBufInfo specialCharBuf in p1.SpecialCharBufList)
 		{
-			ParticularBufInfo particularBufInfo = new ParticularBufInfo
+			ParticularBufInfo p2 = new ParticularBufInfo
 			{
 				CharId = specialCharBuf.CharId,
 				BufSrcType = BufSrcType.CTriditionalStyle,
 				BufId = specialCharBuf.BufId,
 				Pos = Grid2D.Null
 			};
-			m_compParticularBufProvider._0024QFd(BattleTeamType.TeamA, particularBufInfo);
+			m_compParticularBufProvider._0024SGd(BattleTeamType.TeamA, p2);
 		}
 	}
 
-	public int _0024GEd(CTriditionalStyleBufType _1)
+	public int _0024IFd(CTriditionalStyleBufType p1)
 	{
-		if (_0024kx.TryGetValue(_1, out var value))
+		if (_0024AX.TryGetValue(p1, out var value))
 		{
 			return value.Count;
 		}
 		return 0;
 	}
 
-	public int _0024hEd()
+	public int _0024jFd()
 	{
 		int num = 0;
-		foreach (KeyValuePair<CTriditionalStyleBufType, List<int>> item in _0024kx)
+		foreach (KeyValuePair<CTriditionalStyleBufType, List<int>> item in _0024AX)
 		{
 			num += item.Value.Count;
 		}
 		return num;
 	}
 
-	public List<ConfigDataCTriditionalStyleBufInfo> _0024HEd()
+	public List<ConfigDataCTriditionalStyleBufInfo> _0024JFd()
 	{
-		return _0024Jx;
+		return _0024aX;
 	}
 
-	public void _0024pGd(int _1, bool _1, List<int> _1 = null)
+	public void _0024rHd(int p1, bool p2, List<int> p3 = null)
 	{
-		if (!m_compReferee._0024lad())
+		if (!m_compReferee._0024mbd())
 		{
-			if (_1 == null)
+			if (p3 == null)
 			{
-				_1 = _0024Gx;
+				p3 = _0024xx;
 			}
-			if (_0024Lx)
+			if (_0024cX)
 			{
-				DebugUtility._0024qdb("TriggerBufSelect, bufGroupList:{0}", ListExtensions.ToVisualString(_1));
+				DebugUtility._0024VDb("TriggerBufSelect, bufGroupList:{0}", ListExtensions.ToVisualString(p3));
 			}
-			_0024jx._0024uTA(_1, _1, _1);
+			_0024Zx._0024ouA(p1, p2, p3);
 		}
 	}
 
-	public bool _0024PGd(ExploreLevelUpEvent _1)
+	public bool _0024RHd(ExploreLevelUpEvent p1)
 	{
-		List<int> list = _0024Fcb(_1);
+		List<int> list = _0024KCb(p1);
 		if (list.Count > 0)
 		{
-			_1.m_bufList.AddRange(list);
+			p1.m_bufList.AddRange(list);
 			return true;
 		}
 		return false;
 	}
 
-	public void _0024qGd(List<int> _1, int _1)
+	public void _0024sHd(List<int> p1, int p2)
 	{
-		_0024Kx.Clear();
-		_0024Kx.AddRange(_1);
-		_0024lx = _1;
+		_0024bX.Clear();
+		_0024bX.AddRange(p1);
+		_0024BX = p2;
 	}
 
-	private List<int> _0024Fcb(ExploreLevelUpEvent _1)
+	private List<int> _0024KCb(ExploreLevelUpEvent p1)
 	{
-		Dictionary<int, int> _2 = new Dictionary<int, int>();
-		_0024gcb(_1.m_bufGroupList, ref _2);
-		_0024Gcb(_1, ref _2);
-		if (_2.Count == 0)
+		Dictionary<int, int> p2 = new Dictionary<int, int>();
+		_0024lCb(p1.m_bufGroupList, ref p2);
+		_0024LCb(p1, ref p2);
+		if (p2.Count == 0)
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
 		}
-		return RandomExtentions.GetRandomNumbersByAccumulateWeight(_2, _0024hx, (int num2) =>
+		return RandomExtentions.GetRandomNumbersByAccumulateWeight(p2, _0024Xx, (int num2) =>
 		{
 			if (m_compBasicCtx._0024GF)
 			{
@@ -274,10 +274,10 @@ public class BattleCompSelectBuf : BattleCompBase, IBattleCompSelectBuf, IBattle
 		});
 	}
 
-	private void _0024gcb(List<int> _1, ref Dictionary<int, int> _1)
+	private void _0024lCb(List<int> p1, ref Dictionary<int, int> p2)
 	{
-		List<int> list = _0024hcb();
-		foreach (int bufGroupId in _1)
+		List<int> list = _0024mCb();
+		foreach (int bufGroupId in p1)
 		{
 			if (list.Contains(bufGroupId))
 			{
@@ -292,15 +292,15 @@ public class BattleCompSelectBuf : BattleCompBase, IBattleCompSelectBuf, IBattle
 			{
 				foreach (int specialBufId in bufGroupConf.BufList)
 				{
-					if (_0024Jx.FirstOrDefault((ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo3) => configDataCTriditionalStyleBufInfo3.ID == specialBufId) == null)
+					if (_0024aX.FirstOrDefault((ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo3) => configDataCTriditionalStyleBufInfo3.ID == specialBufId) == null)
 					{
-						_1.Add(specialBufId, 1);
+						p2.Add(specialBufId, 1);
 					}
 				}
 				continue;
 			}
 			int num = 0;
-			ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = _0024Jx.FirstOrDefault((ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo3) => configDataCTriditionalStyleBufInfo3.BufGroupId == bufGroupId);
+			ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = _0024aX.FirstOrDefault((ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo3) => configDataCTriditionalStyleBufInfo3.BufGroupId == bufGroupId);
 			if (configDataCTriditionalStyleBufInfo == null)
 			{
 				num = bufGroupConf.BufList.get_Item(0);
@@ -328,7 +328,7 @@ public class BattleCompSelectBuf : BattleCompBase, IBattleCompSelectBuf, IBattle
 					flag = false;
 					break;
 				}
-				configDataCTriditionalStyleBufInfo = _0024Jx.FirstOrDefault((ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo3) => configDataCTriditionalStyleBufInfo3.BufGroupId == preBufConf.BufGroupId);
+				configDataCTriditionalStyleBufInfo = _0024aX.FirstOrDefault((ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo3) => configDataCTriditionalStyleBufInfo3.BufGroupId == preBufConf.BufGroupId);
 				if (configDataCTriditionalStyleBufInfo == null || configDataCTriditionalStyleBufInfo.Level < preBufConf.Level)
 				{
 					flag = false;
@@ -351,48 +351,48 @@ public class BattleCompSelectBuf : BattleCompBase, IBattleCompSelectBuf, IBattle
 				{
 					num2 += configDataCTriditionalStyleBufDropInfo.HighLevelWeight;
 				}
-				configDataCTriditionalStyleBufInfo = _0024Jx.FirstOrDefault((ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo3) => configDataCTriditionalStyleBufInfo3.BufGroupId == bufGroupConf.RelatedBufGroupId);
+				configDataCTriditionalStyleBufInfo = _0024aX.FirstOrDefault((ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo3) => configDataCTriditionalStyleBufInfo3.BufGroupId == bufGroupConf.RelatedBufGroupId);
 				if (configDataCTriditionalStyleBufInfo != null)
 				{
 					num2 += configDataCTriditionalStyleBufDropInfo.RelatedWeight;
 				}
-				_1.Add(num, num2);
-				if (_0024Lx)
+				p2.Add(num, num2);
+				if (_0024cX)
 				{
-					DebugUtility._0024qdb("GenerateBufSelectList, bufId:{0}, weight:{1}", num, num2);
+					DebugUtility._0024VDb("GenerateBufSelectList, bufId:{0}, weight:{1}", num, num2);
 				}
 			}
 		}
 	}
 
-	private void _0024Gcb(ExploreLevelUpEvent _1, ref Dictionary<int, int> _1)
+	private void _0024LCb(ExploreLevelUpEvent p1, ref Dictionary<int, int> p2)
 	{
-		if (!_1.m_isLevelUp || _0024Kx.Count == 0)
+		if (!p1.m_isLevelUp || _0024bX.Count == 0)
 		{
 			return;
 		}
 		List<int> list = new List<int>();
-		foreach (int groupId in _0024Kx)
+		foreach (int groupId in _0024bX)
 		{
-			if (_0024Jx.FirstOrDefault((ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo) => configDataCTriditionalStyleBufInfo.BufGroupId == groupId) != null)
+			if (_0024aX.FirstOrDefault((ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo) => configDataCTriditionalStyleBufInfo.BufGroupId == groupId) != null)
 			{
 				list.Add(groupId);
 			}
 		}
-		if (list.Count < _0024lx)
+		if (list.Count < _0024BX)
 		{
-			_0024gcb(_0024Kx, ref _1);
+			_0024lCb(_0024bX, ref p2);
 		}
 		else
 		{
-			_0024gcb(list, ref _1);
+			_0024lCb(list, ref p2);
 		}
 	}
 
-	private List<int> _0024hcb()
+	private List<int> _0024mCb()
 	{
 		List<int> list = null;
-		foreach (ConfigDataCTriditionalStyleBufInfo item in _0024Jx)
+		foreach (ConfigDataCTriditionalStyleBufInfo item in _0024aX)
 		{
 			ConfigDataCTriditionalStyleBufGroupInfo configDataCTriditionalStyleBufGroupInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufGroupInfo(item.BufGroupId);
 			if (configDataCTriditionalStyleBufGroupInfo != null && configDataCTriditionalStyleBufGroupInfo.ExclusiveBufGroupList.Count != 0)

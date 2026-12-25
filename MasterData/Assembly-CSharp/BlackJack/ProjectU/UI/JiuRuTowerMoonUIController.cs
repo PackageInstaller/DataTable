@@ -10,8 +10,8 @@ public class JiuRuTowerMoonUIController : UIControllerBase
 
 	public bool IsUnlock { get; set; }
 
-	public void UpdateItem(bool _1, bool _1, bool _1 = false)
+	public void UpdateItem(bool p1, bool p2, bool p3 = false)
 	{
-		m_stateCtrl.SetToUIStateExtra((!_1 | _1) ? "Close" : "Open", _1);
+		m_stateCtrl.SetToUIStateExtra((!p1 | p3) ? "Close" : "Open", p2);
 	}
 }

@@ -10,10 +10,10 @@ public sealed class CharacterCollectNetTask : NetWorkTaskBase
 
 	private bool m_isCancel;
 
-	public CharacterCollectNetTask(int _1, bool _1)
+	public CharacterCollectNetTask(int p1, bool p2)
 	{
-		m_charId = _1;
-		m_isCancel = _1;
+		m_charId = p1;
+		m_isCancel = p2;
 		m_autoRetry = false;
 	}
 
@@ -35,10 +35,10 @@ public sealed class CharacterCollectNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1, int _1, bool _1)
+	private void OnAck(int p1, int p2, bool p3)
 	{
-		Result = _1;
-		Result = _1;
+		Result = p1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

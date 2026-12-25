@@ -78,13 +78,13 @@ public sealed class SoulRedefineAck : IMessage<SoulRedefineAck>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public SoulRedefineAck(SoulRedefineAck _1)
+	public SoulRedefineAck(SoulRedefineAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		IsRedefineSuccess_ = _1.IsRedefineSuccess_;
-		SoulStoneInsId_ = _1.SoulStoneInsId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		IsRedefineSuccess_ = p1.IsRedefineSuccess_;
+		SoulStoneInsId_ = p1.SoulStoneInsId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class SoulRedefineAck : IMessage<SoulRedefineAck>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SoulRedefineAck);
+		return Equals(p1 as SoulRedefineAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SoulRedefineAck _1)
+	public bool Equals(SoulRedefineAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (IsRedefineSuccess != _1.IsRedefineSuccess)
+		if (IsRedefineSuccess != p1.IsRedefineSuccess)
 		{
 			return false;
 		}
-		if (SoulStoneInsId != _1.SoulStoneInsId)
+		if (SoulStoneInsId != p1.SoulStoneInsId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class SoulRedefineAck : IMessage<SoulRedefineAck>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (IsRedefineSuccess)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsRedefineSuccess);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsRedefineSuccess);
 		}
 		if (SoulStoneInsId != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(SoulStoneInsId);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(SoulStoneInsId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class SoulRedefineAck : IMessage<SoulRedefineAck>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SoulRedefineAck _1)
+	public void MergeFrom(SoulRedefineAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.IsRedefineSuccess)
+			if (p1.IsRedefineSuccess)
 			{
-				IsRedefineSuccess = _1.IsRedefineSuccess;
+				IsRedefineSuccess = p1.IsRedefineSuccess;
 			}
-			if (_1.SoulStoneInsId != 0L)
+			if (p1.SoulStoneInsId != 0L)
 			{
-				SoulStoneInsId = _1.SoulStoneInsId;
+				SoulStoneInsId = p1.SoulStoneInsId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				IsRedefineSuccess = _1.ReadBool();
+				IsRedefineSuccess = p1.ReadBool();
 				break;
 			case 32u:
-				SoulStoneInsId = _1.ReadInt64();
+				SoulStoneInsId = p1.ReadInt64();
 				break;
 			}
 		}

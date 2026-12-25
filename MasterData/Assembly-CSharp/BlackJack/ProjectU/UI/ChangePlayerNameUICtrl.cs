@@ -21,16 +21,16 @@ public sealed class ChangePlayerNameUICtrl : UIControllerBase
 	[AutoBind("./Detail/ConfirmButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_confirmButton;
 
-	public UIProcess CreateShowUIProcess(bool _1)
+	public UIProcess CreateShowUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayerNameMaxLength);
-		m_inputName.characterLimit = UIUtility.GetInputFieldCharacterLimit(num);
+		int p = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PlayerNameMaxLength);
+		m_inputName.characterLimit = UIUtility.GetInputFieldCharacterLimit(p);
 	}
 }

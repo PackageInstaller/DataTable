@@ -28,16 +28,16 @@ public class PlayerCardHeroIconUICntroller : UIControllerBase
 
 	public event Action<CharSimplestInfo, bool> EventOnShowSimpleInfo;
 
-	public void UpdateView(CharSimplestInfo _1, bool _1 = true)
+	public void UpdateView(CharSimplestInfo p1, bool p2 = true)
 	{
-		m_charSimplestInfo = _1;
-		if (_1 != null)
+		m_charSimplestInfo = p1;
+		if (p1 != null)
 		{
 			m_panelState.SetToUIStateExtra("Normal");
-			string playerSmallHeadIconImageName = UIUtility.GetPlayerSmallHeadIconImageName(_1.CharId, _1.SkinId);
+			string playerSmallHeadIconImageName = UIUtility.GetPlayerSmallHeadIconImageName(p1.CharId, p1.SkinId);
 			m_heroImage.sprite = AssetUtility.GetSprite(playerSmallHeadIconImageName);
-			m_heroImage.SetActiveSafely(_1: true);
-			UIUtility.SetCircleRarityImgByCharId(_1.CharId, _1._0024cgb(), m_heroBgImage);
+			m_heroImage.SetActiveSafely(p2: true);
+			UIUtility.SetCircleRarityImgByCharId(p1.CharId, p1._0024iGb(), m_heroBgImage);
 		}
 		else
 		{

@@ -141,19 +141,19 @@ public class CharacterSlotSetting : MonoBehaviour
 		mCharacterShow.Sleep();
 	}
 
-	public bool IsValid(ConfigDataCharacterRefreshInCamp _1, int _1 = 0)
+	public bool IsValid(ConfigDataCharacterRefreshInCamp p1, int p2 = 0)
 	{
-		return ((uint)((1 << (int)_1.ValidCampSlotType) | _1) & (uint)SlotType) != 0;
+		return ((uint)((1 << (int)p1.ValidCampSlotType) | p2) & (uint)SlotType) != 0;
 	}
 
-	public bool IsValid(int _1)
+	public bool IsValid(int p1)
 	{
-		return ((uint)(1 << _1) & (uint)SlotType) != 0;
+		return ((uint)(1 << p1) & (uint)SlotType) != 0;
 	}
 
-	public void InitialRefreshCfg(bool _1)
+	public void InitialRefreshCfg(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			mOldConfig = mSelectConfig;
 		}
@@ -162,16 +162,16 @@ public class CharacterSlotSetting : MonoBehaviour
 		mChrID = 0;
 	}
 
-	public static bool IsSameCharacter(ConfigDataCharacterRefreshInCamp _1, ConfigDataCharacterRefreshInCamp _1)
+	public static bool IsSameCharacter(ConfigDataCharacterRefreshInCamp p1, ConfigDataCharacterRefreshInCamp p2)
 	{
-		if (_1 == _1)
+		if (p1 == p2)
 		{
 			return true;
 		}
-		if (_1.CharacterID.Count == 1 && _1.CharacterID.Count == 1)
+		if (p1.CharacterID.Count == 1 && p2.CharacterID.Count == 1)
 		{
-			ConfigDataCharacterInCamp configDataCharacterInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(_1.CharacterID.get_Item(0));
-			ConfigDataCharacterInCamp configDataCharacterInCamp2 = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(_1.CharacterID.get_Item(0));
+			ConfigDataCharacterInCamp configDataCharacterInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(p1.CharacterID.get_Item(0));
+			ConfigDataCharacterInCamp configDataCharacterInCamp2 = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(p2.CharacterID.get_Item(0));
 			if (configDataCharacterInCamp == configDataCharacterInCamp2 && configDataCharacterInCamp != null)
 			{
 				return true;
@@ -181,71 +181,71 @@ public class CharacterSlotSetting : MonoBehaviour
 		return false;
 	}
 
-	public bool TrySetRefreshCfg(ConfigDataCharacterRefreshInCamp _1, ConfigDataCharacterRefreshInCamp _1, List<ConfigDataCharacterRefreshInCamp> _1 = null, int _1 = 0)
+	public bool TrySetRefreshCfg(ConfigDataCharacterRefreshInCamp p1, ConfigDataCharacterRefreshInCamp p2, List<ConfigDataCharacterRefreshInCamp> p3 = null, int p4 = 0)
 	{
 		if (AnimationID > 0)
 		{
-			_1 = 0;
+			p4 = 0;
 		}
 		if (!string.IsNullOrEmpty(Animation))
 		{
-			_1 = 0;
+			p4 = 0;
 		}
-		if (!IsValid(_1, _1))
+		if (!IsValid(p1, p4))
 		{
 			return false;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return true;
 		}
-		int num = CaculateRefreshCfgPriority(_1);
-		int num2 = CaculateRefreshCfgPriority(_1);
+		int num = CaculateRefreshCfgPriority(p1);
+		int num2 = CaculateRefreshCfgPriority(p2);
 		if (mOldConfig != null)
 		{
-			if (IsSameCharacter(_1, mOldConfig))
+			if (IsSameCharacter(p1, mOldConfig))
 			{
 				num++;
 			}
-			if (IsSameCharacter(_1, mOldConfig))
+			if (IsSameCharacter(p2, mOldConfig))
 			{
 				num2++;
 			}
 		}
 		if (num > num2)
 		{
-			_1?.Clear();
+			p3?.Clear();
 			return true;
 		}
-		if (num == num2 && _1 != null)
+		if (num == num2 && p3 != null)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public void SetRefreshCfg(ConfigDataCharacterRefreshInCamp _1, int _1)
+	public void SetRefreshCfg(ConfigDataCharacterRefreshInCamp p1, int p2)
 	{
-		mSelectConfig = _1;
-		mSelectchrIdx = _1;
-		ConfigID = _1.ID;
+		mSelectConfig = p1;
+		mSelectchrIdx = p2;
+		ConfigID = p1.ID;
 	}
 
-	public void SetCharacterID(int _1)
+	public void SetCharacterID(int p1)
 	{
-		mChrID = _1;
+		mChrID = p1;
 	}
 
-	public static int CaculateRefreshCfgPriority(ConfigDataCharacterRefreshInCamp _1)
+	public static int CaculateRefreshCfgPriority(ConfigDataCharacterRefreshInCamp p1)
 	{
-		int priority = _1.Priority;
-		priority += CampMapTask.FuncDialogPriority(_1);
+		int priority = p1.Priority;
+		priority += CampMapTask.FuncDialogPriority(p1);
 		List<int> customCharIds = CampMapTask.GetCustomCharIds();
 		if (customCharIds != null && customCharIds.Count > 0)
 		{
-			for (int i = 0; i < _1.CharacterID.Count; i++)
+			for (int i = 0; i < p1.CharacterID.Count; i++)
 			{
-				ConfigDataCharacterInCamp configDataCharacterInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(_1.CharacterID.get_Item(i));
+				ConfigDataCharacterInCamp configDataCharacterInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(p1.CharacterID.get_Item(i));
 				if (configDataCharacterInCamp != null && customCharIds.Contains(configDataCharacterInCamp.CharacterID))
 				{
 					priority += 10;
@@ -259,11 +259,11 @@ public class CharacterSlotSetting : MonoBehaviour
 	{
 		if (mCharacterShow != null)
 		{
-			mCharacterShow.PlayAnimation(StayAnimation, _1: false);
+			mCharacterShow.PlayAnimation(StayAnimation, p2: false);
 		}
 	}
 
-	public void CreateChr(bool _1 = false)
+	public void CreateChr(bool p1 = false)
 	{
 		mCurPath = null;
 		mMoveCDTime = 0f;
@@ -275,9 +275,9 @@ public class CharacterSlotSetting : MonoBehaviour
 			{
 				if (ConfigDataLoader.Instance.GetConfigDataCharacterInfo(mChrID) != null)
 				{
-					mCharacterShow.CreateCharacterByID(mChrID, _1);
+					mCharacterShow.CreateCharacterByID(mChrID, p1);
 					mCharacterShow.RefreshDialogue();
-					mCharacterShow.PlayAnimation(StayAnimation, _1: false);
+					mCharacterShow.PlayAnimation(StayAnimation, p2: false);
 				}
 				else
 				{
@@ -295,9 +295,9 @@ public class CharacterSlotSetting : MonoBehaviour
 			if (configDataCharacterInCamp != null)
 			{
 				mChrID = configDataCharacterInCamp.CharacterID;
-				mCharacterShow.CreateCharacter(mSelectConfig, configDataCharacterInCamp, _1);
+				mCharacterShow.CreateCharacter(mSelectConfig, configDataCharacterInCamp, p1);
 				mCharacterShow.RefreshDialogue();
-				mCharacterShow.PlayAnimation(StayAnimation, _1: false);
+				mCharacterShow.PlayAnimation(StayAnimation, p2: false);
 			}
 			else
 			{
@@ -310,13 +310,13 @@ public class CharacterSlotSetting : MonoBehaviour
 		}
 	}
 
-	public CampCharacter GetClickChr(Transform _1)
+	public CampCharacter GetClickChr(Transform p1)
 	{
 		if (mCharacterShow.GetShowCharObj == null)
 		{
 			return null;
 		}
-		if (transform == mCharacterShow.GetShowCharObj.transform || _1.IsChildOf(mCharacterShow.GetShowCharObj.transform))
+		if (transform == mCharacterShow.GetShowCharObj.transform || p1.IsChildOf(mCharacterShow.GetShowCharObj.transform))
 		{
 			return mCharacterShow;
 		}
@@ -354,8 +354,8 @@ public class CharacterSlotSetting : MonoBehaviour
 				if (configDataCampAnimation != null && configDataCampAnimation.PhaseAnimation.Count > 0)
 				{
 					int num = UnityEngine.Random.Range(0, configDataCampAnimation.PhaseAnimation.Count);
-					string text = configDataCampAnimation.PhaseAnimation.get_Item(num);
-					mCharacterShow.PlayAnimation(text);
+					string p = configDataCampAnimation.PhaseAnimation.get_Item(num);
+					mCharacterShow.PlayAnimation(p);
 					if (num < configDataCampAnimation.PhaseAnimationTime.Count)
 					{
 						mRandomAnimationCDTime = UnityEngine.Random.Range((float)configDataCampAnimation.PhaseAnimationTime.get_Item(num) * 0.8f, (float)configDataCampAnimation.PhaseAnimationTime.get_Item(num) * 1.2f);
@@ -378,7 +378,7 @@ public class CharacterSlotSetting : MonoBehaviour
 		}
 	}
 
-	public void StartPath(int _1)
+	public void StartPath(int p1)
 	{
 		if (mMovePaths == null)
 		{
@@ -387,20 +387,20 @@ public class CharacterSlotSetting : MonoBehaviour
 		CampMovePathSetting[] array = mMovePaths;
 		foreach (CampMovePathSetting campMovePathSetting in array)
 		{
-			if (campMovePathSetting.IdentityID == _1)
+			if (campMovePathSetting.IdentityID == p1)
 			{
 				mCurPath = campMovePathSetting;
 				mCurPath.Begin(Character.ChrObj.transform, OnStayBegin, OnMoveBegin);
 				if (mCharacterShow.Hud != null)
 				{
-					mCharacterShow.Hud.Show(_1: false);
+					mCharacterShow.Hud.Show(p1: false);
 				}
 				break;
 			}
 		}
 	}
 
-	private void SelectMovePath(float _1)
+	private void SelectMovePath(float p1)
 	{
 		if (mCurPath != null || Character.ChrObj == null || Character.IsPlayInteractAction)
 		{
@@ -408,7 +408,7 @@ public class CharacterSlotSetting : MonoBehaviour
 		}
 		if (mSelectPathCDTime >= 0f)
 		{
-			mSelectPathCDTime -= _1;
+			mSelectPathCDTime -= p1;
 			return;
 		}
 		mSelectPathCDTime = 1f;
@@ -447,13 +447,13 @@ public class CharacterSlotSetting : MonoBehaviour
 		}
 	}
 
-	private void UpdateMovePath(float _1)
+	private void UpdateMovePath(float p1)
 	{
 		if (!(mCurPath != null))
 		{
 			return;
 		}
-		mCurPath.UpdateMove(Character.ChrObj.transform, 1f, _1);
+		mCurPath.UpdateMove(Character.ChrObj.transform, 1f, p1);
 		if (mCurPath.IsFinish())
 		{
 			mCurPath = null;
@@ -461,20 +461,20 @@ public class CharacterSlotSetting : MonoBehaviour
 			mCharacterShow.PlayAnimation(StayAnimation);
 			if (mCharacterShow.Hud != null)
 			{
-				mCharacterShow.Hud.Show(_1: true);
+				mCharacterShow.Hud.Show(p1: true);
 			}
 		}
 	}
 
-	private void OnStayBegin(CampMovePathNode _1)
+	private void OnStayBegin(CampMovePathNode p1)
 	{
-		if (mCurPath != null && _1.StayTime > 0f)
+		if (mCurPath != null && p1.StayTime > 0f)
 		{
-			mCharacterShow.PlayAnimation(_1.StayAnimation);
+			mCharacterShow.PlayAnimation(p1.StayAnimation);
 		}
 	}
 
-	private void OnMoveBegin(CampMovePathNode _1)
+	private void OnMoveBegin(CampMovePathNode p1)
 	{
 		if (mCurPath != null)
 		{
@@ -482,9 +482,9 @@ public class CharacterSlotSetting : MonoBehaviour
 		}
 	}
 
-	public void CreateTestChar(int _1)
+	public void CreateTestChar(int p1)
 	{
-		ConfigDataCharacterRefreshInCamp configDataCharacterRefreshInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterRefreshInCamp(_1);
+		ConfigDataCharacterRefreshInCamp configDataCharacterRefreshInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterRefreshInCamp(p1);
 		SetRefreshCfg(configDataCharacterRefreshInCamp, 0);
 		CreateChr();
 		Character.RefreshDialogueTest();

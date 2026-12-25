@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BagFullTipUITask(string _1) : UITask(typeof(BagFullTipUITask).Name)
+public class BagFullTipUITask(string p1) : UITask(typeof(BagFullTipUITask).Name)
 {
 	private BagType m_bagCheckType;
 
@@ -52,33 +52,33 @@ public class BagFullTipUITask(string _1) : UITask(typeof(BagFullTipUITask).Name)
 
 	private event Action EventOnConfirmButtonClick;
 
-	public static BagFullTipUITask StartBagFullTipUITask(BagType _1, UIIntent _1, Action _1 = null, bool _1 = true)
+	public static BagFullTipUITask StartBagFullTipUITask(BagType p1, UIIntent p2, Action p3 = null, bool p4 = true)
 	{
-		if (_1 != BagType.BagType_EnchantmentScroll && _1 != BagType.BagType_Soul)
+		if (p1 != BagType.BagType_EnchantmentScroll && p1 != BagType.BagType_Soul)
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BagFullTipUITask).Name);
-		uIIntentReturnable.SetParam(s_paramKey_BagType, _1);
-		uIIntentReturnable.SetParam(s_paramKey_AlreadyFull, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(BagFullTipUITask).Name);
+		uIIntentReturnable.SetParam(s_paramKey_BagType, p1);
+		uIIntentReturnable.SetParam(s_paramKey_AlreadyFull, p4);
 		BagFullTipUITask bagFullTipUITask = UIManager.Instance.StartUITask(uIIntentReturnable) as BagFullTipUITask;
 		if (bagFullTipUITask != null)
 		{
-			bagFullTipUITask.EventOnConfirmButtonClick += _1;
+			bagFullTipUITask.EventOnConfirmButtonClick += p3;
 		}
 		return bagFullTipUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -124,11 +124,11 @@ public class BagFullTipUITask(string _1) : UITask(typeof(BagFullTipUITask).Name)
 		m_mainCtrl.UpdatePanel(m_bagCheckType, m_maxCapacity, m_itemCount, m_alreadyFull);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		switch (m_bagCheckType)
 		{
@@ -164,7 +164,7 @@ public class BagFullTipUITask(string _1) : UITask(typeof(BagFullTipUITask).Name)
 				}
 				if (m_mainCtrl.GoToType == 1)
 				{
-					SoulArrangeUITask.StartTask(((UIIntentReturnable)m_currIntent).PrevTaskIntent, true);
+					SoulArrangeUITask.StartTask(((UIIntentReturnable)m_currIntent).PrevTaskIntent, p2: true);
 				}
 				else if (m_mainCtrl.GoToType == 2)
 				{
@@ -178,7 +178,7 @@ public class BagFullTipUITask(string _1) : UITask(typeof(BagFullTipUITask).Name)
 		}
 	}
 
-	private void OnDuanHunButtonClick(UIControllerBase _1)
+	private void OnDuanHunButtonClick(UIControllerBase p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
@@ -190,18 +190,18 @@ public class BagFullTipUITask(string _1) : UITask(typeof(BagFullTipUITask).Name)
 			{
 				uIIntent = ((UIIntentReturnable)uITaskBase.CurrentIntent).PrevTaskIntent;
 			}
-			int num = -1;
+			int p2 = -1;
 			if (uIIntent != null && UIManager.Instance.FindUITaskWithName(uIIntent.TargetTaskName) is UITask uITask && uITask.GetMainLayer() != null && uITask.GetMainLayer().GetDesc() != null)
 			{
-				num = uITask.GetMainLayer().GetDesc().Priority;
+				p2 = uITask.GetMainLayer().GetDesc().Priority;
 			}
-			SoulMergeUITask.StartTask(uIIntent, SoulMergeUITask.SoulMergeUIType.Su, null, num);
+			SoulMergeUITask.StartTask(uIIntent, SoulMergeUITask.SoulMergeUIType.Su, null, p2);
 		});
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -214,9 +214,9 @@ public class BagFullTipUITask(string _1) : UITask(typeof(BagFullTipUITask).Name)
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_bagCheckType = uIIntentCustom.GetStructParam<BagType>(s_paramKey_BagType);
 			m_alreadyFull = uIIntentCustom.GetStructParam<bool>(s_paramKey_AlreadyFull);

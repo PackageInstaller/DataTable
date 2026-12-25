@@ -43,9 +43,9 @@ public class HuanShouCrystalItemUIController : UIControllerBase
 
 	public event Action<HuanShouCrystalItemUIController> EventOnClick;
 
-	public static HuanShouCrystalItemUIController CreateItemIcon(Transform _1)
+	public static HuanShouCrystalItemUIController CreateItemIcon(Transform p1)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(HuanShouUtils.HuanShouCryItemPreab), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(HuanShouUtils.HuanShouCryItemPreab), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		HuanShouCrystalItemUIController huanShouCrystalItemUIController = GameObjectUtility.AddControllerToGameObject<HuanShouCrystalItemUIController>(gameObject);
@@ -53,13 +53,13 @@ public class HuanShouCrystalItemUIController : UIControllerBase
 		return huanShouCrystalItemUIController;
 	}
 
-	public void ShowItem(SBSectHuanShouCrystalInstance _1)
+	public void ShowItem(SBSectHuanShouCrystalInstance p1)
 	{
-		m_huanShouCryStalInfo = _1;
+		m_huanShouCryStalInfo = p1;
 		ShowInternal();
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
 	}
 
@@ -72,19 +72,19 @@ public class HuanShouCrystalItemUIController : UIControllerBase
 		}
 	}
 
-	public void RegisterItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemClick = _1;
+		m_scrollItemCtrl.EventOnUIItemClick = p1;
 	}
 
-	public void RegisterItemLongClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemLongClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemLongClick = _1;
+		m_scrollItemCtrl.EventOnUIItemLongClick = p1;
 	}
 
-	public void RegisterItemLongClickStart(Action<UIControllerBase> _1)
+	public void RegisterItemLongClickStart(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemLongStartClick = _1;
+		m_scrollItemCtrl.EventOnUIItemLongStartClick = p1;
 		m_scrollItemCtrl.EnableLongClick();
 	}
 
@@ -95,14 +95,14 @@ public class HuanShouCrystalItemUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		SetSelect(_1: false);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_huanShouCryStalInfo._0024fme());
+		SetSelect(p1: false);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_huanShouCryStalInfo._0024une());
 		m_monsterImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_levelText.text = m_huanShouCryStalInfo._0024Gme().ToString();
-		m_resetting.SetActiveSafely(m_huanShouCryStalInfo._0024jme());
-		int num = m_huanShouCryStalInfo._0024hme() + 1;
-		m_numText.text = UIUtility.GetComplexChineseNumber(num);
-		m_lvBg.sprite = AssetUtility.GetSprite(HuanShouUtils.GetIconBgStr(num));
+		m_levelText.text = m_huanShouCryStalInfo._0024Vne().ToString();
+		m_resetting.SetActiveSafely(m_huanShouCryStalInfo._0024yne());
+		int p = m_huanShouCryStalInfo._0024wne() + 1;
+		m_numText.text = UIUtility.GetComplexChineseNumber(p);
+		m_lvBg.sprite = AssetUtility.GetSprite(HuanShouUtils.GetIconBgStr(p));
 	}
 
 	public int ItemIndex()

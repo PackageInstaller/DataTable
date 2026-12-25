@@ -7,9 +7,9 @@ public class BotGameAssistCharacterFormationConfirmNetTask : NetWorkTaskBase<Bot
 {
 	private readonly List<string> m_keys;
 
-	public BotGameAssistCharacterFormationConfirmNetTask(List<string> _1)
+	public BotGameAssistCharacterFormationConfirmNetTask(List<string> p1)
 	{
-		m_keys = _1;
+		m_keys = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -30,9 +30,9 @@ public class BotGameAssistCharacterFormationConfirmNetTask : NetWorkTaskBase<Bot
 		return GameStaticVar.playerContext.SendBotGameAssistCharConfirmReq(m_keys);
 	}
 
-	protected void OnNetWorkAck(int _1)
+	protected void OnNetWorkAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

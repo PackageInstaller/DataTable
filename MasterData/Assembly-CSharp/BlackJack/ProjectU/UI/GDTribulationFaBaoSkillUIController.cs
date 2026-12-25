@@ -75,31 +75,31 @@ public class GDTribulationFaBaoSkillUIController : UIControllerBase
 		}
 	}
 
-	public void ShowPanel(int _1, int _1, ConfigDataFaBaoInfo _1, List<int> _1)
+	public void ShowPanel(int p1, int p2, ConfigDataFaBaoInfo p3, List<int> p4)
 	{
-		m_skillId = _1;
-		m_fabaoConf = _1;
-		m_faBaoSkillConf = ConfigDataLoader.Instance.GetConfigDataFaBaoSkillInfo(_1);
-		m_skillConf = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
-		ShowInfo(_1, _1);
+		m_skillId = p2;
+		m_fabaoConf = p3;
+		m_faBaoSkillConf = ConfigDataLoader.Instance.GetConfigDataFaBaoSkillInfo(p2);
+		m_skillConf = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p2);
+		ShowInfo(p1, p4);
 		ResetScrollRect();
 		m_panelState.SetToUIStateExtra("Show");
 	}
 
-	public void ClosePanel(Action _1 = null)
+	public void ClosePanel(Action p1 = null)
 	{
-		m_panelState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_panelState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (!_1.Equals("skill") && _1.Equals("buff") && int.TryParse(_1, out var result))
+		if (!p1.Equals("skill") && p1.Equals("buff") && int.TryParse(p2, out var result))
 		{
 			m_bufCtrl.ShowView(result);
 		}
@@ -117,31 +117,31 @@ public class GDTribulationFaBaoSkillUIController : UIControllerBase
 		return 1;
 	}
 
-	private void ShowInfo(int _1, List<int> _1)
+	private void ShowInfo(int p1, List<int> p2)
 	{
-		ShowDesc(_1);
+		ShowDesc(p2);
 		SkillUIInfo skillUIInfo = new SkillUIInfo(m_skillId, SkillTypeEnum.PositiveSkill);
 		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, (Text)null, m_categoGroupText, m_scopeGroupText, (Text)null);
 		m_titleText.text = skillUIInfo.m_name;
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
-		int num = GameStaticVar.gamePlayer._0024Cxd(gDTribulationEntryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_CoolDown);
+		GDTribulationEntryInfo p3 = GameStaticVar.gamePlayer._0024zXd(p1);
+		int num = GameStaticVar.gamePlayer._0024Eyd(p3, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_CoolDown);
 		m_coolGrouptext.SetTextSafely(num + StringTableId.StringTableId_TurnTip.GetString());
-		int num2 = GameStaticVar.gamePlayer._0024Cxd(gDTribulationEntryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_TurnRecover);
-		m_recoverValueText.SetTextSafely(num2);
-		int num3 = GameStaticVar.gamePlayer._0024Cxd(gDTribulationEntryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_SKillFaBaoPoint);
-		m_costValueText.SetTextSafely(num3);
-		int num4 = GameStaticVar.gamePlayer._0024Cxd(gDTribulationEntryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_SkillBuf);
-		if (num4 > 0)
+		int p4 = GameStaticVar.gamePlayer._0024Eyd(p3, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_TurnRecover);
+		m_recoverValueText.SetTextSafely(p4);
+		int p5 = GameStaticVar.gamePlayer._0024Eyd(p3, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_SKillFaBaoPoint);
+		m_costValueText.SetTextSafely(p5);
+		int num2 = GameStaticVar.gamePlayer._0024Eyd(p3, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_SkillBuf);
+		if (num2 > 0)
 		{
-			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(num4);
-			AdjustSkillRange(num4);
+			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(num2);
+			AdjustSkillRange(num2);
 			m_damageAddText.SetTextSafely(configDataActorBufInfo.BuffDesc);
 		}
 		else
 		{
 			m_damageAddText.SetTextSafely(StringTableId.StringTableId_GDFabaoSkillDamageExtraNotEnable.GetString());
 		}
-		m_buffDescPanel.SetActiveSafely(_1: false);
+		m_buffDescPanel.SetActiveSafely(p2: false);
 	}
 
 	public void ResetScrollRect()
@@ -149,12 +149,12 @@ public class GDTribulationFaBaoSkillUIController : UIControllerBase
 		m_scrollRect.normalizedPosition = Vector2.one;
 	}
 
-	private void ShowDesc(List<int> _1)
+	private void ShowDesc(List<int> p1)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append(ConfigDataUtils._0024MGb(m_skillConf.SkillDescStrKey));
+		stringBuilder.Append(ConfigDataUtils._0024Shb(m_skillConf.SkillDescStrKey));
 		stringBuilder.Append("\n");
-		foreach (int item in _1.OrderBy((int result) => result))
+		foreach (int item in p1.OrderBy((int result) => result))
 		{
 			ConfigDataGDTribulationFaBaoInfo configDataGDTribulationFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationFaBaoInfo(item);
 			stringBuilder.Append(configDataGDTribulationFaBaoInfo.ModuleName);
@@ -162,7 +162,7 @@ public class GDTribulationFaBaoSkillUIController : UIControllerBase
 			stringBuilder.Append(configDataGDTribulationFaBaoInfo.ModuleDesc);
 			stringBuilder.Append("\n");
 		}
-		m_descText.SetActiveSafely(_1: true);
+		m_descText.SetActiveSafely(p2: true);
 		string text = stringBuilder.ToString();
 		if (m_descText is UnderscoreLinkText)
 		{
@@ -175,9 +175,9 @@ public class GDTribulationFaBaoSkillUIController : UIControllerBase
 		LayoutRebuilder.ForceRebuildLayoutImmediate(m_descText.transform as RectTransform);
 	}
 
-	private void AdjustSkillRange(int _1)
+	private void AdjustSkillRange(int p1)
 	{
-		CommonPropertyInfo commonPropertyInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1).PropertiesList.Find((CommonPropertyInfo commonPropertyInfo2) => commonPropertyInfo2.Id == PropertiesId.PropertiesId_AdditionalSkillEffectRange_D);
+		CommonPropertyInfo commonPropertyInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p1).PropertiesList.Find((CommonPropertyInfo commonPropertyInfo2) => commonPropertyInfo2.Id == PropertiesId.PropertiesId_AdditionalSkillEffectRange_D);
 		if (commonPropertyInfo == null)
 		{
 			return;
@@ -199,7 +199,7 @@ public class GDTribulationFaBaoSkillUIController : UIControllerBase
 		}
 		if (configDataSkillRangeInfo != null)
 		{
-			m_scopeGroupText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.SkillEffectRangeStrKey);
+			m_scopeGroupText.text = ConfigDataUtils._0024Shb(configDataSkillRangeInfo.SkillEffectRangeStrKey);
 		}
 	}
 

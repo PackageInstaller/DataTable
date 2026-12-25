@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 
 public static class CollectionComparer
 {
-	public static bool _0024Pdb<T>(IEnumerable<T> _1, IEnumerable<T> _1)
+	public static bool _0024vDb<T>(IEnumerable<T> p1, IEnumerable<T> p2)
 	{
-		if (_1 == null && _1 == null)
+		if (p1 == null && p2 == null)
 		{
 			return true;
 		}
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return false;
 		}
-		if (_1.Count() != _1.Count())
+		if (p1.Count() != p2.Count())
 		{
 			return false;
 		}
-		int num = _1.Count();
+		int num = p1.Count();
 		for (int i = 0; i < num; i++)
 		{
-			T val = _1.ElementAt(i);
-			T val2 = _1.ElementAt(i);
+			T val = p1.ElementAt(i);
+			T val2 = p2.ElementAt(i);
 			if (val == null)
 			{
 				if (val2 != null)

@@ -6255,6 +6255,38 @@
     "DescriptionStrKey": "ST:267421"
   },
   {
+    "ID": 100203400,
+    "CardType": "SouShenCardType_Character",
+    "Rarity": "Rarity_SSR",
+    "InitCost": 100,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero2034_MountainsAndRivers.png@Hero2034_MountainsAndRivers",
+    "GetPathList": [
+      {
+        "PathType": "GetPathType_TextOnly",
+        "Name": 200281
+      }
+    ],
+    "IsSupportSouShen": true,
+    "NameStrKey": "ST:271893",
+    "DescriptionStrKey": "ST:271893"
+  },
+  {
+    "ID": 100203600,
+    "CardType": "SouShenCardType_Character",
+    "Rarity": "Rarity_SSR",
+    "InitCost": 100,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero2036_MountainsAndRivers.png@Hero2036_MountainsAndRivers",
+    "GetPathList": [
+      {
+        "PathType": "GetPathType_TextOnly",
+        "Name": 200281
+      }
+    ],
+    "IsSupportSouShen": true,
+    "NameStrKey": "ST:273151",
+    "DescriptionStrKey": "ST:273151"
+  },
+  {
     "ID": 100250000,
     "CardType": "SouShenCardType_Character",
     "Rarity": "Rarity_SSR",

@@ -8,10 +8,10 @@ public class DJLink
 
 	public int m_cost;
 
-	public DJLink(int _1, int _1, int _1)
+	public DJLink(int p1, int p2, int p3)
 	{
-		m_fromNodeId = _1;
-		m_toNodeId = _1;
-		m_cost = _1;
+		m_fromNodeId = p1;
+		m_toNodeId = p2;
+		m_cost = p3;
 	}
 }

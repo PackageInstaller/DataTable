@@ -3586,6 +3586,78 @@
     "DescStrKey": "ST:237295"
   },
   {
+    "ID": 100297,
+    "Type": "AffixType_Buff",
+    "EffectTarget": "AffixEffectTarget_Enemy",
+    "ParamList": [
+      75064
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I405000039.png@I405000039",
+    "Visible": true,
+    "NameStrKey": "ST:250651",
+    "DescStrKey": "ST:250782"
+  },
+  {
+    "ID": 100298,
+    "Type": "AffixType_Buff",
+    "EffectTarget": "AffixEffectTarget_Enemy",
+    "ParamList": [
+      75065
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I405000039.png@I405000039",
+    "Visible": true,
+    "NameStrKey": "ST:94275",
+    "DescStrKey": "ST:118798"
+  },
+  {
+    "ID": 100299,
+    "Type": "AffixType_Buff",
+    "EffectTarget": "AffixEffectTarget_Side",
+    "ParamList": [
+      75066
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I405000039.png@I405000039",
+    "Visible": true,
+    "NameStrKey": "ST:276865",
+    "DescStrKey": "ST:276907"
+  },
+  {
+    "ID": 100300,
+    "Type": "AffixType_Buff",
+    "EffectTarget": "AffixEffectTarget_Side",
+    "ParamList": [
+      75067
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I405000039.png@I405000039",
+    "Visible": true,
+    "NameStrKey": "ST:38343",
+    "DescStrKey": "ST:276908"
+  },
+  {
+    "ID": 100301,
+    "Type": "AffixType_Buff",
+    "EffectTarget": "AffixEffectTarget_Enemy",
+    "ParamList": [
+      75068
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I405000039.png@I405000039",
+    "Visible": true,
+    "NameStrKey": "ST:250653",
+    "DescStrKey": "ST:276909"
+  },
+  {
+    "ID": 100302,
+    "Type": "AffixType_Buff",
+    "EffectTarget": "AffixEffectTarget_Enemy",
+    "ParamList": [
+      75069
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I405000039.png@I405000039",
+    "Visible": true,
+    "NameStrKey": "ST:250652",
+    "DescStrKey": "ST:276910"
+  },
+  {
     "ID": 200001,
     "Type": "AffixType_Buff",
     "EffectTarget": "AffixEffectTarget_Enemy",

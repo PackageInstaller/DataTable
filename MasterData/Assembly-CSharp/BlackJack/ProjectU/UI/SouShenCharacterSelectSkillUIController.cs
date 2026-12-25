@@ -90,11 +90,11 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 
 	public event Action EventOnClose;
 
-	public void UpdateCharacterView(int _1, int _1, SouShenCharacterCard _1)
+	public void UpdateCharacterView(int p1, int p2, SouShenCharacterCard p3)
 	{
-		m_cardId = _1;
-		m_groupId = _1;
-		m_characterInfo = _1;
+		m_cardId = p2;
+		m_groupId = p1;
+		m_characterInfo = p3;
 		if (m_characterInfo == null)
 		{
 			Debug.LogError("in SouShenCharacterSelectSkillUIController, m_characterInfo is null !");
@@ -118,18 +118,18 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_detailItemPool.Setup(m_skillObj, m_scrollContentTra.gameObject);
 		m_hasSkillItemPool.Setup(m_skillObj, m_skillGroup.gameObject);
-		m_skillObj.SetActiveSafely(_1: false);
+		m_skillObj.SetActiveSafely(p2: false);
 		SetButtonClickListener("m_quitBtn", OnQuitCb);
 		SetButtonClickListener("m_confirmBtn", OnQuitCb);
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodSkillDescUIPrefab.prefab"));
 		m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardSkillDetailUIController>(gameObject);
 		gameObject.transform.SetParent(m_skillDescDummy.transform, worldPositionStays: false);
-		m_skillDescCtrl.SetActiveSafely(_1: false);
+		m_skillDescCtrl.SetActiveSafely(p2: false);
 		m_skillDescCtrl.EventOnClose += CloseSkillDesc;
 		m_skillDescCtrl.EventOnEquiptOrRemoveSkill += OnEquiptOrPutoffCb;
 		m_pointPoolIns.Setup(m_listScrollPointItem, m_listScrollPointContent.gameObject);
-		m_listScrollPointContent.SetActiveSafely(_1: true);
-		m_listScrollRect.onValueChanged.AddListener(delegate
+		m_listScrollPointContent.SetActiveSafely(p2: true);
+		m_listScrollRect.onValueChanged.AddListener((Vector2 p1) =>
 		{
 			RectTransform component = m_listScrollPointContent.GetComponent<RectTransform>();
 			RectTransform component2 = m_scrollContentTra.GetComponent<RectTransform>();
@@ -142,8 +142,8 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 		m_hasSkillItemPool.Deactive();
 		foreach (int selectedActiveSkill in m_selectedActiveSkills)
 		{
-			SouShenCardDetailSkillUIController souShenCardDetailSkillUIController = m_hasSkillItemPool.Allocate(out var );
-			if ()
+			SouShenCardDetailSkillUIController souShenCardDetailSkillUIController = m_hasSkillItemPool.Allocate(out var p);
+			if (p)
 			{
 				souShenCardDetailSkillUIController.Init();
 				souShenCardDetailSkillUIController.EventOnSkillItemClick = (Action<SouShenCardDetailSkillUIController>)Delegate.Combine(souShenCardDetailSkillUIController.EventOnSkillItemClick, new Action<SouShenCardDetailSkillUIController>(OnSkillItemClick));
@@ -156,8 +156,8 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 		}
 		foreach (int item in m_selectedPassiveSkill)
 		{
-			SouShenCardDetailSkillUIController souShenCardDetailSkillUIController2 = m_hasSkillItemPool.Allocate(out var _2);
-			if (_2)
+			SouShenCardDetailSkillUIController souShenCardDetailSkillUIController2 = m_hasSkillItemPool.Allocate(out var p2);
+			if (p2)
 			{
 				souShenCardDetailSkillUIController2.Init();
 				souShenCardDetailSkillUIController2.EventOnSkillItemClick = (Action<SouShenCardDetailSkillUIController>)Delegate.Combine(souShenCardDetailSkillUIController2.EventOnSkillItemClick, new Action<SouShenCardDetailSkillUIController>(OnSkillItemClick));
@@ -176,14 +176,14 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 		}
 		for (int i = 0; i < num; i++)
 		{
-			SouShenCardDetailSkillUIController souShenCardDetailSkillUIController3 = m_hasSkillItemPool.Allocate(out var _3);
-			if (_3)
+			SouShenCardDetailSkillUIController souShenCardDetailSkillUIController3 = m_hasSkillItemPool.Allocate(out var p3);
+			if (p3)
 			{
 				souShenCardDetailSkillUIController3.Init();
 				souShenCardDetailSkillUIController3.EventOnSkillItemClick = (Action<SouShenCardDetailSkillUIController>)Delegate.Combine(souShenCardDetailSkillUIController3.EventOnSkillItemClick, new Action<SouShenCardDetailSkillUIController>(OnSkillItemClick));
 			}
 			souShenCardDetailSkillUIController3.UpdateItem(0, SkillTypeEnum.PositiveSkill);
-			souShenCardDetailSkillUIController3.SetCostGroupActive(_1: false);
+			souShenCardDetailSkillUIController3.SetCostGroupActive(p1: false);
 		}
 	}
 
@@ -233,26 +233,26 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 		ShowLeftBg();
 	}
 
-	private int SortSkill(int _1, int _1)
+	private int SortSkill(int p1, int p2)
 	{
-		return _1 - _1;
+		return p1 - p2;
 	}
 
-	private void ShowItemSkill(int _1, SkillTypeEnum _1)
+	private void ShowItemSkill(int p1, SkillTypeEnum p2)
 	{
-		SouShenCardDetailSkillUIController souShenCardDetailSkillUIController = m_detailItemPool.Allocate(out var _2);
-		if (_2)
+		SouShenCardDetailSkillUIController souShenCardDetailSkillUIController = m_detailItemPool.Allocate(out var p3);
+		if (p3)
 		{
 			souShenCardDetailSkillUIController.Init();
 			souShenCardDetailSkillUIController.EventOnSkillItemClick = (Action<SouShenCardDetailSkillUIController>)Delegate.Combine(souShenCardDetailSkillUIController.EventOnSkillItemClick, new Action<SouShenCardDetailSkillUIController>(OnSkillItemClick));
 		}
-		int _3 = 0;
-		bool flag = !CheckSkillConflictLocal(m_characterInfo._0024PcD(), _1, out _3);
-		bool flag2 = m_selectedActiveSkills.Contains(_1) || m_selectedPassiveSkill.Contains(_1);
-		SkillStatus skillStatus = ((!(flag | flag2)) ? SkillStatus.Unlocked : SkillStatus.Learned);
-		souShenCardDetailSkillUIController.UpdateItem(_1, _1, skillStatus);
+		int p4 = 0;
+		bool flag = !CheckSkillConflictLocal(m_characterInfo._0024RdD(), p1, out p4);
+		bool flag2 = m_selectedActiveSkills.Contains(p1) || m_selectedPassiveSkill.Contains(p1);
+		SkillStatus p5 = ((!(flag | flag2)) ? SkillStatus.Unlocked : SkillStatus.Learned);
+		souShenCardDetailSkillUIController.UpdateItem(p1, p2, p5);
 		souShenCardDetailSkillUIController.SetCheckImgActive(flag2);
-		souShenCardDetailSkillUIController.SetCostGroupActive(_1: true);
+		souShenCardDetailSkillUIController.SetCostGroupActive(p1: true);
 	}
 
 	private void UpdateActorSkillList()
@@ -283,13 +283,13 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 		}
 		for (int i = 0; i < num5; i++)
 		{
-			SouShenCardDetailSkillUIController souShenCardDetailSkillUIController = m_detailItemPool.Allocate(out var );
-			if ()
+			SouShenCardDetailSkillUIController souShenCardDetailSkillUIController = m_detailItemPool.Allocate(out var p);
+			if (p)
 			{
 				souShenCardDetailSkillUIController.Init();
 				souShenCardDetailSkillUIController.EventOnSkillItemClick = (Action<SouShenCardDetailSkillUIController>)Delegate.Combine(souShenCardDetailSkillUIController.EventOnSkillItemClick, new Action<SouShenCardDetailSkillUIController>(OnSkillItemClick));
 			}
-			souShenCardDetailSkillUIController.UpdateItem(0, SkillTypeEnum.PositiveSkill, SkillStatus.Learned, _1: false);
+			souShenCardDetailSkillUIController.UpdateItem(0, SkillTypeEnum.PositiveSkill, SkillStatus.Learned, p4: false);
 		}
 	}
 
@@ -305,35 +305,35 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 
 	private void UpdateSkillCost()
 	{
-		m_costText.text = (m_characterInfo._0024QcD() / 100).ToString();
+		m_costText.text = (m_characterInfo._0024SdD() / 100).ToString();
 	}
 
-	private void OnSkillItemClick(SouShenCardDetailSkillUIController _1)
+	private void OnSkillItemClick(SouShenCardDetailSkillUIController p1)
 	{
-		if (m_skillDescCtrl == null || _1.SkillId <= 0)
+		if (m_skillDescCtrl == null || p1.SkillId <= 0)
 		{
 			Debug.LogError("in OnSkillItemClick,  m_skillDescCtrl is null ");
 			return;
 		}
 		if (m_curSkillItemCtrl != null)
 		{
-			m_curSkillItemCtrl.SetSelectActive(_1: false);
-			m_curSkillItemCtrl.SetCostGroupActive(_1: true);
+			m_curSkillItemCtrl.SetSelectActive(p1: false);
+			m_curSkillItemCtrl.SetCostGroupActive(p1: true);
 		}
-		_1.SetSelectActive(_1: true);
-		_1.SetCostGroupActive(_1: true);
-		m_curSkillItemCtrl = _1;
-		m_skillDescCtrl.ShowSkillDesc(_1.SkillId, _1.SkillType);
-		bool flag = IsInSelect(_1.SkillId, _1.SkillType);
-		m_skillDescCtrl.ShowEquiptBtnGroup(flag);
+		p1.SetSelectActive(p1: true);
+		p1.SetCostGroupActive(p1: true);
+		m_curSkillItemCtrl = p1;
+		m_skillDescCtrl.ShowSkillDesc(p1.SkillId, p1.SkillType);
+		bool p2 = IsInSelect(p1.SkillId, p1.SkillType);
+		m_skillDescCtrl.ShowEquiptBtnGroup(p2);
 	}
 
 	private void CloseSkillDesc()
 	{
-		m_skillDescCtrl.SetActiveSafely(_1: false);
+		m_skillDescCtrl.SetActiveSafely(p2: false);
 	}
 
-	private void OnQuitCb(UIControllerBase _1)
+	private void OnQuitCb(UIControllerBase p1)
 	{
 		m_isPlayShow = false;
 		if (EventOnClose != null)
@@ -349,41 +349,41 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ChooseOneShill);
 			return;
 		}
-		int num = m_characterInfo._0024PcD();
+		int p = m_characterInfo._0024RdD();
 		int skillId = m_curSkillItemCtrl.SkillId;
 		SkillTypeEnum skillType = m_curSkillItemCtrl.SkillType;
 		bool flag = IsInSelect(skillId, skillType);
-		OnSkillSelect(num, skillId, skillType, !flag);
+		OnSkillSelect(p, skillId, skillType, !flag);
 	}
 
-	private bool CanSelectSkill(int _1, SkillTypeEnum _1, bool _1)
+	private bool CanSelectSkill(int p1, SkillTypeEnum p2, bool p3)
 	{
-		if (!GameStaticVar.gamePlayer._0024Zee(m_groupId, m_characterInfo._0024PcD(), _1, _1 == SkillTypeEnum.PositiveSkill, _1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024iFe(m_groupId, m_characterInfo._0024RdD(), p1, p2 == SkillTypeEnum.PositiveSkill, p3, out var p4))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p4);
 			return false;
 		}
 		return true;
 	}
 
-	private bool CanSelectSkillLocal(bool _1, int _1, bool _1, out int _1)
+	private bool CanSelectSkillLocal(bool p1, int p2, bool p3, out int p4)
 	{
-		_1 = 0;
-		if (_1)
+		p4 = 0;
+		if (p3)
 		{
 			ConfigDataSouShenCharacterCardInfo configDataSouShenCharacterCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(m_cardId);
 			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(m_cardId);
 			if (configDataSouShenCharacterCardInfo == null || configDataSouShenCardInfo == null)
 			{
-				_1 = 13811;
+				p4 = 13811;
 				return false;
 			}
-			if (!m_allSkills.Contains(_1) && !m_passitiveSkill.Contains(_1))
+			if (!m_allSkills.Contains(p2) && !m_passitiveSkill.Contains(p2))
 			{
-				_1 = 13822;
+				p4 = 13822;
 				return false;
 			}
-			if (CheckSkillConflictLocal(m_characterInfo._0024PcD(), _1, out _1))
+			if (CheckSkillConflictLocal(m_characterInfo._0024RdD(), p2, out p4))
 			{
 				return false;
 			}
@@ -391,13 +391,13 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CanEquipSkillCountMax);
 			if (num >= configDataConfigableConstInt)
 			{
-				_1 = 13823;
+				p4 = 13823;
 				return false;
 			}
 			int num2 = 0;
-			if (_1)
+			if (p1)
 			{
-				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p2);
 				if (configDataSkillInfo != null)
 				{
 					num2 = configDataSkillInfo.SkillPointsCost;
@@ -405,109 +405,109 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 			}
 			else
 			{
-				ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
+				ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p2);
 				if (configDataPassiveSkillInfo != null)
 				{
 					num2 = configDataPassiveSkillInfo.SkillPointsCost;
 				}
 			}
-			if ((configDataSouShenCardInfo.InitCost + (m_characterInfo._0024XjB() + num2) * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost) / 100 > ConfigDataSouShenConstInfo.ConstValue.CardGroupCostMax)
+			if ((configDataSouShenCardInfo.InitCost + (m_characterInfo._0024gkB() + num2) * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost) / 100 > ConfigDataSouShenConstInfo.ConstValue.CardGroupCostMax)
 			{
-				_1 = 13823;
+				p4 = 13823;
 				return false;
 			}
 		}
 		else
 		{
-			List<int> list = ((!_1) ? m_characterInfo.PassiveSkillIds : m_characterInfo.ActiveSkillIds);
-			if (!list.Contains(_1))
+			List<int> list = ((!p1) ? m_characterInfo.PassiveSkillIds : m_characterInfo.ActiveSkillIds);
+			if (!list.Contains(p2))
 			{
-				_1 = 13824;
+				p4 = 13824;
 				return false;
 			}
 		}
 		return true;
 	}
 
-	public bool CheckSkillConflictLocal(int _1, int _1, out int _1)
+	public bool CheckSkillConflictLocal(int p1, int p2, out int p3)
 	{
 		List<int> list = new List<int>();
 		list.AddRange(m_selectedPassiveSkill);
 		list.AddRange(m_selectedActiveSkills);
-		_1 = 0;
+		p3 = 0;
 		if (list.Count == 0)
 		{
 			return false;
 		}
-		_1 = 0;
-		ConfigDataInnerForceArcaneSkillInfo innerForceArcaneSkillConf = ConfigDataLoader.Instance.GetInnerForceArcaneSkillConf(_1, _1);
+		p3 = 0;
+		ConfigDataInnerForceArcaneSkillInfo innerForceArcaneSkillConf = ConfigDataLoader.Instance.GetInnerForceArcaneSkillConf(p1, p2);
 		if (innerForceArcaneSkillConf == null)
 		{
 			return false;
 		}
-		if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(_1))
+		if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(p2))
 		{
 			if (list.Contains(innerForceArcaneSkillConf.OriginalSkillId))
 			{
-				_1 = 11114;
+				p3 = 11114;
 				return true;
 			}
 		}
 		else if (list.Contains(innerForceArcaneSkillConf.Skill1) || list.Contains(innerForceArcaneSkillConf.Skill2))
 		{
-			_1 = 11116;
+			p3 = 11116;
 			return true;
 		}
 		return false;
 	}
 
-	private void OnSkillSelect(int _1, int _1, SkillTypeEnum _1, bool _1)
+	private void OnSkillSelect(int p1, int p2, SkillTypeEnum p3, bool p4)
 	{
 		if (m_groupId != 0)
 		{
-			if (CanSelectSkill(_1, _1, _1))
+			if (CanSelectSkill(p2, p3, p4))
 			{
-				bool flag = _1 == SkillTypeEnum.PositiveSkill;
-				if (_1)
+				bool p5 = p3 == SkillTypeEnum.PositiveSkill;
+				if (p4)
 				{
-					StartEquipSkillNetTask(_1, _1, flag);
+					StartEquipSkillNetTask(p1, p2, p5);
 				}
 				else
 				{
-					StartUnequipSkillNetTask(_1, _1, flag);
+					StartUnequipSkillNetTask(p1, p2, p5);
 				}
 			}
 			return;
 		}
-		int _2 = 0;
-		if (!CanSelectSkillLocal(_1 == SkillTypeEnum.PositiveSkill, _1, _1, out _2))
+		int p6 = 0;
+		if (!CanSelectSkillLocal(p3 == SkillTypeEnum.PositiveSkill, p2, p4, out p6))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p6);
 			return;
 		}
 		List<int> list = new List<int>();
 		list.AddRange(m_selectedPassiveSkill);
 		list.AddRange(m_selectedActiveSkills);
-		if (_1)
+		if (p4)
 		{
-			list.Add(_1);
+			list.Add(p2);
 		}
 		else
 		{
-			list.Remove(_1);
+			list.Remove(p2);
 		}
 		Singleton<SouShenLocalDataManager>.Instance.SaveLocalCharCardSkill(m_cardId, list);
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(m_characterInfo._0024PcD());
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(m_characterInfo._0024RdD());
 		if (staticActor != null)
 		{
-			m_characterInfo._0024wjB(staticActor, list);
+			m_characterInfo._0024EkB(staticActor, list);
 		}
 		UpdateCharacterView(m_groupId, m_cardId, m_characterInfo);
 	}
 
-	private void StartEquipSkillNetTask(int _1, int _1, bool _1)
+	private void StartEquipSkillNetTask(int p1, int p2, bool p3)
 	{
-		SouShenEquipSkillNetTask souShenEquipSkillNetTask = new SouShenEquipSkillNetTask(m_groupId, _1, _1, _1, _1: true);
+		SouShenEquipSkillNetTask souShenEquipSkillNetTask = new SouShenEquipSkillNetTask(m_groupId, p1, p2, p3, p5: true);
 		souShenEquipSkillNetTask.EventOnStop += (Task task) =>
 		{
 			SouShenEquipSkillNetTask souShenEquipSkillNetTask2 = task as SouShenEquipSkillNetTask;
@@ -517,17 +517,17 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 			}
 			else
 			{
-				GameStaticVar.gamePlayer._0024LbD(m_groupId, m_cardId);
-				m_characterInfo = GameStaticVar.gamePlayer._0024lbD(m_groupId, m_cardId);
+				GameStaticVar.gamePlayer._0024NcD(m_groupId, m_cardId);
+				m_characterInfo = GameStaticVar.gamePlayer._0024ncD(m_groupId, m_cardId);
 				UpdateCharacterView(m_groupId, m_cardId, m_characterInfo);
 			}
 		};
 		souShenEquipSkillNetTask.Start();
 	}
 
-	private void StartUnequipSkillNetTask(int _1, int _1, bool _1)
+	private void StartUnequipSkillNetTask(int p1, int p2, bool p3)
 	{
-		SouShenEquipSkillNetTask souShenEquipSkillNetTask = new SouShenEquipSkillNetTask(m_groupId, _1, _1, _1, _1: false);
+		SouShenEquipSkillNetTask souShenEquipSkillNetTask = new SouShenEquipSkillNetTask(m_groupId, p1, p2, p3, p5: false);
 		souShenEquipSkillNetTask.EventOnStop += (Task task) =>
 		{
 			SouShenEquipSkillNetTask souShenEquipSkillNetTask2 = task as SouShenEquipSkillNetTask;
@@ -537,24 +537,24 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 			}
 			else
 			{
-				GameStaticVar.gamePlayer._0024LbD(m_groupId, m_cardId);
-				m_characterInfo = GameStaticVar.gamePlayer._0024lbD(m_groupId, m_cardId);
+				GameStaticVar.gamePlayer._0024NcD(m_groupId, m_cardId);
+				m_characterInfo = GameStaticVar.gamePlayer._0024ncD(m_groupId, m_cardId);
 				UpdateCharacterView(m_groupId, m_cardId, m_characterInfo);
 			}
 		};
 		souShenEquipSkillNetTask.Start();
 	}
 
-	private bool IsInSelect(int _1, SkillTypeEnum _1)
+	private bool IsInSelect(int p1, SkillTypeEnum p2)
 	{
 		bool result = false;
-		switch (_1)
+		switch (p2)
 		{
 		case SkillTypeEnum.PassiveSkill:
-			result = m_selectedPassiveSkill.Contains(_1);
+			result = m_selectedPassiveSkill.Contains(p1);
 			break;
 		case SkillTypeEnum.PositiveSkill:
-			result = m_selectedActiveSkills.Contains(_1);
+			result = m_selectedActiveSkills.Contains(p1);
 			break;
 		}
 		return result;

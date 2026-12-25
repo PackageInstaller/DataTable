@@ -112,15 +112,15 @@ public sealed class ProGuildMomentInfo : IMessage<ProGuildMomentInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildMomentInfo(ProGuildMomentInfo _1)
+	public ProGuildMomentInfo(ProGuildMomentInfo p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		SendTime_ = _1.SendTime_;
-		Seq_ = _1.Seq_;
-		MomentType_ = _1.MomentType_;
-		MomentInfo_ = _1.MomentInfo_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		SendTime_ = p1.SendTime_;
+		Seq_ = p1.Seq_;
+		MomentType_ = p1.MomentType_;
+		MomentInfo_ = p1.MomentInfo_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProGuildMomentInfo : IMessage<ProGuildMomentInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildMomentInfo);
+		return Equals(p1 as ProGuildMomentInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildMomentInfo _1)
+	public bool Equals(ProGuildMomentInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (SendTime != _1.SendTime)
+		if (SendTime != p1.SendTime)
 		{
 			return false;
 		}
-		if (Seq != _1.Seq)
+		if (Seq != p1.Seq)
 		{
 			return false;
 		}
-		if (MomentType != _1.MomentType)
+		if (MomentType != p1.MomentType)
 		{
 			return false;
 		}
-		if (MomentInfo != _1.MomentInfo)
+		if (MomentInfo != p1.MomentInfo)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProGuildMomentInfo : IMessage<ProGuildMomentInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (SendTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(SendTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(SendTime);
 		}
 		if (Seq != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteUInt64(Seq);
+			p1.WriteRawTag(24);
+			p1.WriteUInt64(Seq);
 		}
 		if (MomentType != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MomentType);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MomentType);
 		}
 		if (MomentInfo.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteBytes(MomentInfo);
+			p1.WriteRawTag(42);
+			p1.WriteBytes(MomentInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ProGuildMomentInfo : IMessage<ProGuildMomentInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildMomentInfo _1)
+	public void MergeFrom(ProGuildMomentInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.SendTime != 0L)
+			if (p1.SendTime != 0L)
 			{
-				SendTime = _1.SendTime;
+				SendTime = p1.SendTime;
 			}
-			if (_1.Seq != 0L)
+			if (p1.Seq != 0L)
 			{
-				Seq = _1.Seq;
+				Seq = p1.Seq;
 			}
-			if (_1.MomentType != 0)
+			if (p1.MomentType != 0)
 			{
-				MomentType = _1.MomentType;
+				MomentType = p1.MomentType;
 			}
-			if (_1.MomentInfo.Length != 0)
+			if (p1.MomentInfo.Length != 0)
 			{
-				MomentInfo = _1.MomentInfo;
+				MomentInfo = p1.MomentInfo;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 16u:
-				SendTime = _1.ReadInt64();
+				SendTime = p1.ReadInt64();
 				break;
 			case 24u:
-				Seq = _1.ReadUInt64();
+				Seq = p1.ReadUInt64();
 				break;
 			case 32u:
-				MomentType = _1.ReadInt32();
+				MomentType = p1.ReadInt32();
 				break;
 			case 42u:
-				MomentInfo = _1.ReadBytes();
+				MomentInfo = p1.ReadBytes();
 				break;
 			}
 		}

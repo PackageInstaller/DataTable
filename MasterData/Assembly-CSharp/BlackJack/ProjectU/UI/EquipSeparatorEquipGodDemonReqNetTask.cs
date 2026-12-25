@@ -17,13 +17,13 @@ public class EquipSeparatorEquipGodDemonReqNetTask : NetWorkTaskBase<EquipSepara
 
 	public int OldGodDemonId { get; private set; }
 
-	public EquipSeparatorEquipGodDemonReqNetTask(EquipSeparatorType _1, int _1, int _1, int _1, bool _1)
+	public EquipSeparatorEquipGodDemonReqNetTask(EquipSeparatorType p1, int p2, int p3, int p4, bool p5)
 	{
-		m_equipSeparatorType = _1;
-		m_charId = _1;
-		m_slotCharId = _1;
-		m_slot = _1;
-		m_isAttack = _1;
+		m_equipSeparatorType = p1;
+		m_charId = p2;
+		m_slotCharId = p3;
+		m_slot = p4;
+		m_isAttack = p5;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,13 +44,13 @@ public class EquipSeparatorEquipGodDemonReqNetTask : NetWorkTaskBase<EquipSepara
 		return GameStaticVar.playerContext.SendEquipSeparatorGodDemonCharJoinReq(m_equipSeparatorType, m_charId, m_isAttack, m_slot, m_slotCharId);
 	}
 
-	protected void OnEquipAck(int _1, int _1, int _1, int _1, int _1)
+	protected void OnEquipAck(int p1, int p2, int p3, int p4, int p5)
 	{
-		Result = _1;
-		OldGodDemonId = _1;
-		m_charId = _1;
-		m_slot = _1;
-		m_slotCharId = _1;
+		Result = p1;
+		OldGodDemonId = p5;
+		m_charId = p2;
+		m_slot = p3;
+		m_slotCharId = p4;
 		OnTransactionComplete();
 	}
 }

@@ -44,26 +44,26 @@ public class HomeDecorateBagItemUIController : UIControllerBase
 
 	public event Action<int> EventOnClick;
 
-	public void ShowItem(BagItem _1, bool _1 = false)
+	public void ShowItem(BagItem p1, bool p2 = false)
 	{
-		BagItem = _1;
-		UIUtility.SetItemRarityIcon(m_qualityImage, _1.m_itemId, _1.m_type);
-		UIUtility.SetItemIcon(m_iconImage, _1.m_itemId, _1.m_type);
-		SetSelect(_1);
+		BagItem = p1;
+		UIUtility.SetItemRarityIcon(m_qualityImage, p1.m_itemId, p1.m_type);
+		UIUtility.SetItemIcon(m_iconImage, p1.m_itemId, p1.m_type);
+		SetSelect(p2);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_confirm.SetActiveSafely(_1);
+		m_confirm.SetActiveSafely(p1);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
-	public void RegisterItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemClick = _1;
+		m_scrollItemCtrl.EventOnUIItemClick = p1;
 	}
 }

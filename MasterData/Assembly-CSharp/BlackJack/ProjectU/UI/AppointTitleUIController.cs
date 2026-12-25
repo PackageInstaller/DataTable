@@ -53,15 +53,15 @@ public class AppointTitleUIController : UIControllerBase
 
 	public void ShowTitle()
 	{
-		int  = 0;
-		AppointUtils.GetAppointTotalCount(out var _2, out );
+		int p = 0;
+		AppointUtils.GetAppointTotalCount(out var p2, out p);
 		if (m_highText != null)
 		{
-			m_highText.text = _2 + "/" + ;
+			m_highText.text = p2 + "/" + p;
 		}
 		if (m_fishCountTxt != null)
 		{
-			m_fishCountTxt.text = m_playerContext.GamePlayer._0024btd().ToString();
+			m_fishCountTxt.text = m_playerContext.GamePlayer._0024dud().ToString();
 		}
 		m_currencyUICtrl.UpdatePlayerResource();
 	}
@@ -101,7 +101,7 @@ public class AppointTitleUIController : UIControllerBase
 				}
 				int num = exchangeTicketItemList.get_Item(i);
 				int valueSafely = configDataItemInfo.FunParams.GetValueSafely(1, 0);
-				BagItem bagItem = GameStaticVar.gamePlayer._0024jhD<BagItem>(ItemType.ItemType_Item, num);
+				BagItem bagItem = GameStaticVar.gamePlayer._0024liD<BagItem>(ItemType.ItemType_Item, num);
 				AddTicketContext item = new AddTicketContext
 				{
 					secretsType = (SecretsCopyType)configDataItemInfo.FunParams.GetValueSafely(0, 0),
@@ -120,9 +120,9 @@ public class AppointTitleUIController : UIControllerBase
 	{
 		if (m_playerContext != null)
 		{
-			m_playerContext.GamePlayer._0024lod(PlayerContext_OnEnergyChange);
-			Singleton<EventManager>.Instance._0024qNb(EventID.Appoint_ChgFish, PlayerContext_OnFishChange);
-			Singleton<EventManager>.Instance._0024qNb(EventID.Appoint_SetUseDailyRewardTimes, PlayerContext_OnFishChange);
+			m_playerContext.GamePlayer._0024npd(PlayerContext_OnEnergyChange);
+			Singleton<EventManager>.Instance._0024wob(EventID.Appoint_ChgFish, PlayerContext_OnFishChange);
+			Singleton<EventManager>.Instance._0024wob(EventID.Appoint_SetUseDailyRewardTimes, PlayerContext_OnFishChange);
 		}
 	}
 
@@ -136,13 +136,13 @@ public class AppointTitleUIController : UIControllerBase
 	{
 		if (m_playerContext != null)
 		{
-			m_playerContext.GamePlayer._0024Lod(PlayerContext_OnEnergyChange);
+			m_playerContext.GamePlayer._0024Npd(PlayerContext_OnEnergyChange);
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Appoint_ChgFish, PlayerContext_OnFishChange);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Appoint_SetUseDailyRewardTimes, PlayerContext_OnFishChange);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Appoint_ChgFish, PlayerContext_OnFishChange);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Appoint_SetUseDailyRewardTimes, PlayerContext_OnFishChange);
 	}
 
-	private void PlayerContext_OnEnergyChange(int _1, int _1)
+	private void PlayerContext_OnEnergyChange(int p1, int p2)
 	{
 		m_currencyUICtrl.UpdatePlayerResource();
 	}

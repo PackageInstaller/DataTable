@@ -7,19 +7,19 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaSideDetailInfo
 {
 	[CompilerGenerated]
-	private string _0024VMA;
+	private string _0024OnA;
 
 	[CompilerGenerated]
-	private string _0024wMA;
+	private string _0024pnA;
 
 	[CompilerGenerated]
-	private long _0024WMA;
+	private long _0024PnA;
 
 	[CompilerGenerated]
-	private int _0024xMA;
+	private int _0024qnA;
 
 	[CompilerGenerated]
-	private int _0024XMA;
+	private int _0024QnA;
 
 	public List<PeakArenaSideCharInfo> CharInfos = new List<PeakArenaSideCharInfo>();
 
@@ -28,12 +28,12 @@ public class PeakArenaSideDetailInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VMA;
+			return _0024OnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VMA = value;
+			_0024OnA = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class PeakArenaSideDetailInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wMA;
+			return _0024pnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wMA = value;
+			_0024pnA = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class PeakArenaSideDetailInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WMA;
+			return _0024PnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WMA = value;
+			_0024PnA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class PeakArenaSideDetailInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xMA;
+			return _0024qnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xMA = value;
+			_0024qnA = value;
 		}
 	}
 
@@ -84,12 +84,12 @@ public class PeakArenaSideDetailInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XMA;
+			return _0024QnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XMA = value;
+			_0024QnA = value;
 		}
 	}
 

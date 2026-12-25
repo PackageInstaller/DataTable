@@ -9,10 +9,10 @@ public class StarCrystalUpAbandonNetTask : NetWorkTaskBase
 
 	private int m_slotID;
 
-	public StarCrystalUpAbandonNetTask(int _1, int _1)
+	public StarCrystalUpAbandonNetTask(int p1, int p2)
 	{
-		m_chrID = _1;
-		m_slotID = _1;
+		m_chrID = p1;
+		m_slotID = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -30,9 +30,9 @@ public class StarCrystalUpAbandonNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCharacterStarCrystalCondenseDrop(int _1, int _1, int _1)
+	private void OnCharacterStarCrystalCondenseDrop(int p1, int p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

@@ -37,34 +37,34 @@ public class CaveRaidProcesserBattle : CaveRaidProcesserNode
 
 	private int m_selectedIndex = -1;
 
-	public override void SetNodeInfo(CaveRaidNodeInfo _1)
+	public override void SetNodeInfo(CaveRaidNodeInfo p1)
 	{
-		m_nodeInfo = _1 as CaveRaidBattleNodeInfo;
+		m_nodeInfo = p1 as CaveRaidBattleNodeInfo;
 		m_battleConfig = ConfigDataLoader.Instance.GetConfigDataMountainBattleInfo(m_nodeInfo.info.BattleId);
 	}
 
 	protected override void OnStart()
 	{
-		m_selectedIndex = GameStaticVar.gamePlayer._0024Kyd().NodeSelectIndex;
+		m_selectedIndex = GameStaticVar.gamePlayer._0024Mzd().NodeSelectIndex;
 		SetState(EState.Move1);
 	}
 
-	private void SetState(EState _1)
+	private void SetState(EState p1)
 	{
-		m_curState = _1;
-		switch (_1)
+		m_curState = p1;
+		switch (p1)
 		{
 		case EState.Move1:
 		{
 			float pos = sceneTask.GetPos();
-			float num2 = pos + 7f;
-			uiTask.AddSliderNode(nodeIndex, pos, num2, 0f, 1f);
+			float num = pos + 7f;
+			uiTask.AddSliderNode(nodeIndex, pos, num, 0f, 1f);
 			bool flag = nodeIndex == 0;
 			ConfigDataMountainModelInfo configDataMountainModelInfo = ConfigDataLoader.Instance.GetConfigDataMountainModelInfo(m_battleConfig.ModelId);
-			AddSceneObj(m_battleConfig.ModelId, num2);
-			sceneObj.SetActiveSafely(_1: false);
-			sceneTask.ActiveGate(m_battleConfig.GateType, num2 + 2f + configDataMountainModelInfo.Offset);
-			sceneTask.ActorMove(num2, !flag, () =>
+			AddSceneObj(m_battleConfig.ModelId, num);
+			sceneObj.SetActiveSafely(p2: false);
+			sceneTask.ActiveGate(m_battleConfig.GateType, num + 2f + configDataMountainModelInfo.Offset);
+			sceneTask.ActorMove(num, !flag, () =>
 			{
 				SetState(EState.Summon);
 			}, isSkipping);
@@ -85,7 +85,7 @@ public class CaveRaidProcesserBattle : CaveRaidProcesserNode
 			switch ((MountainBattleBeforeChoice)m_selectedIndex)
 			{
 			case MountainBattleBeforeChoice.Extort:
-				if (GameStaticVar.gamePlayer._0024Kyd().BattleIsAngry)
+				if (GameStaticVar.gamePlayer._0024Mzd().BattleIsAngry)
 				{
 					ShowDialog(m_battleConfig.DialogExtortFail, () =>
 					{
@@ -137,23 +137,23 @@ public class CaveRaidProcesserBattle : CaveRaidProcesserNode
 			}, isSkipping);
 			break;
 		case EState.RunAway:
-			sceneTask.enemyObj.SetActiveSafely(_1: false);
+			sceneTask.enemyObj.SetActiveSafely(p2: false);
 			sceneTask.PlayEscape(sceneTask.enemyObj.transform.position, () =>
 			{
 				StopSkip();
-				sceneObj.SetActiveSafely(_1: true);
+				sceneObj.SetActiveSafely(p2: true);
 				uiTask.SetSliderItemState(nodeIndex, CaveRaidSliderItemUIController.EState.Completed);
 				SetState(EState.Move2);
 			}, isSkipping);
 			break;
 		case EState.Dead:
-			sceneObj.SetActiveSafely(_1: true);
+			sceneObj.SetActiveSafely(p2: true);
 			if (m_context.collection != null)
 			{
 				m_rewardList.Clear();
 				m_rewardList.AddRange(m_context.collection.normalRewardList);
 			}
-			StopSkip(_1: true);
+			StopSkip(p1: true);
 			uiTask.SetSliderItemState(nodeIndex, CaveRaidSliderItemUIController.EState.Completed);
 			sceneTask.ActorDead(() =>
 			{
@@ -162,8 +162,8 @@ public class CaveRaidProcesserBattle : CaveRaidProcesserNode
 			break;
 		case EState.Move2:
 		{
-			float num = sceneTask.GetPos() + 2f;
-			sceneTask.ActorMove(num, _1: true, () =>
+			float p2 = sceneTask.GetPos() + 2f;
+			sceneTask.ActorMove(p2, p2: true, () =>
 			{
 				SetState(EState.Pick);
 			}, isSkipping);
@@ -184,11 +184,11 @@ public class CaveRaidProcesserBattle : CaveRaidProcesserNode
 		}
 	}
 
-	protected override void OnContinue(object _1)
+	protected override void OnContinue(object p1)
 	{
 		if (m_curState == EState.ShowBattleBtn)
 		{
-			if (m_selectedIndex < 0 && GameStaticVar.gamePlayer._0024IYD())
+			if (m_selectedIndex < 0 && GameStaticVar.gamePlayer._0024KZD())
 			{
 				SetState(EState.ShowSelection);
 			}
@@ -199,7 +199,7 @@ public class CaveRaidProcesserBattle : CaveRaidProcesserNode
 		}
 		else if (m_curState == EState.ShowLevelInfo)
 		{
-			if (_1 is string && (string)_1 == "Failed")
+			if (p1 is string && (string)p1 == "Failed")
 			{
 				SetState(EState.ShowBattleBtn);
 			}
@@ -210,16 +210,16 @@ public class CaveRaidProcesserBattle : CaveRaidProcesserNode
 			{
 				return;
 			}
-			if (_1 is string)
+			if (p1 is string)
 			{
-				if ((string)_1 == "Failed")
+				if ((string)p1 == "Failed")
 				{
 					SetState(EState.ShowBattleBtn);
 				}
 			}
 			else
 			{
-				MountainBattleBeforeSelectNetTask mountainBattleBeforeSelectNetTask = _1 as MountainBattleBeforeSelectNetTask;
+				MountainBattleBeforeSelectNetTask mountainBattleBeforeSelectNetTask = p1 as MountainBattleBeforeSelectNetTask;
 				m_selectedIndex = (int)mountainBattleBeforeSelectNetTask.choice;
 				m_rewardList.Clear();
 				m_rewardList.AddRange(mountainBattleBeforeSelectNetTask.rewardList);
@@ -228,25 +228,25 @@ public class CaveRaidProcesserBattle : CaveRaidProcesserNode
 		}
 	}
 
-	private void ShowDialog(int _1, Action _1, bool _1)
+	private void ShowDialog(int p1, Action p2, bool p3)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataDialogueInfo(_1) != null && !_1)
+		if (ConfigDataLoader.Instance.GetConfigDataDialogueInfo(p1) != null && !p3)
 		{
-			DialogUITask.StartDialogUITask(_1, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(p1, DialogCallType.Normal, (int num) =>
 			{
 				uiTask.ShowMain();
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		}
 		else
 		{
 			uiTask.ShowMain();
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		}
 	}

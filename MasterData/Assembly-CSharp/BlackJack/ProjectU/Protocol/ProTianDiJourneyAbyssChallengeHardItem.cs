@@ -146,17 +146,17 @@ public sealed class ProTianDiJourneyAbyssChallengeHardItem : IMessage<ProTianDiJ
 	}
 
 	[DebuggerNonUserCode]
-	public ProTianDiJourneyAbyssChallengeHardItem(ProTianDiJourneyAbyssChallengeHardItem _1)
+	public ProTianDiJourneyAbyssChallengeHardItem(ProTianDiJourneyAbyssChallengeHardItem p1)
 		: this()
 	{
-		LevelId_ = _1.LevelId_;
-		StartTime_ = _1.StartTime_;
-		EndTime_ = _1.EndTime_;
-		Score_ = _1.Score_;
-		Rank_ = _1.Rank_;
-		IsNewHard_ = _1.IsNewHard_;
-		Round_ = _1.Round_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LevelId_ = p1.LevelId_;
+		StartTime_ = p1.StartTime_;
+		EndTime_ = p1.EndTime_;
+		Score_ = p1.Score_;
+		Rank_ = p1.Rank_;
+		IsNewHard_ = p1.IsNewHard_;
+		Round_ = p1.Round_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ProTianDiJourneyAbyssChallengeHardItem : IMessage<ProTianDiJ
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTianDiJourneyAbyssChallengeHardItem);
+		return Equals(p1 as ProTianDiJourneyAbyssChallengeHardItem);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTianDiJourneyAbyssChallengeHardItem _1)
+	public bool Equals(ProTianDiJourneyAbyssChallengeHardItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (Rank != _1.Rank)
+		if (Rank != p1.Rank)
 		{
 			return false;
 		}
-		if (IsNewHard != _1.IsNewHard)
+		if (IsNewHard != p1.IsNewHard)
 		{
 			return false;
 		}
-		if (Round != _1.Round)
+		if (Round != p1.Round)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ProTianDiJourneyAbyssChallengeHardItem : IMessage<ProTianDiJ
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LevelId);
 		}
 		if (StartTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(StartTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(StartTime);
 		}
 		if (EndTime != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(EndTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(EndTime);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Score);
 		}
 		if (Rank != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Rank);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Rank);
 		}
 		if (IsNewHard)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsNewHard);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsNewHard);
 		}
 		if (Round != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Round);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Round);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,73 +342,73 @@ public sealed class ProTianDiJourneyAbyssChallengeHardItem : IMessage<ProTianDiJ
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTianDiJourneyAbyssChallengeHardItem _1)
+	public void MergeFrom(ProTianDiJourneyAbyssChallengeHardItem p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LevelId != 0)
+			if (p1.LevelId != 0)
 			{
-				LevelId = _1.LevelId;
+				LevelId = p1.LevelId;
 			}
-			if (_1.StartTime != 0L)
+			if (p1.StartTime != 0L)
 			{
-				StartTime = _1.StartTime;
+				StartTime = p1.StartTime;
 			}
-			if (_1.EndTime != 0L)
+			if (p1.EndTime != 0L)
 			{
-				EndTime = _1.EndTime;
+				EndTime = p1.EndTime;
 			}
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			if (_1.Rank != 0)
+			if (p1.Rank != 0)
 			{
-				Rank = _1.Rank;
+				Rank = p1.Rank;
 			}
-			if (_1.IsNewHard)
+			if (p1.IsNewHard)
 			{
-				IsNewHard = _1.IsNewHard;
+				IsNewHard = p1.IsNewHard;
 			}
-			if (_1.Round != 0)
+			if (p1.Round != 0)
 			{
-				Round = _1.Round;
+				Round = p1.Round;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 16u:
-				StartTime = _1.ReadInt64();
+				StartTime = p1.ReadInt64();
 				break;
 			case 24u:
-				EndTime = _1.ReadInt64();
+				EndTime = p1.ReadInt64();
 				break;
 			case 32u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 40u:
-				Rank = _1.ReadInt32();
+				Rank = p1.ReadInt32();
 				break;
 			case 48u:
-				IsNewHard = _1.ReadBool();
+				IsNewHard = p1.ReadBool();
 				break;
 			case 56u:
-				Round = _1.ReadInt32();
+				Round = p1.ReadInt32();
 				break;
 			}
 		}

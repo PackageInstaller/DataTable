@@ -27,15 +27,15 @@ public class BattleResultTearlessGate : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_posX = GameStaticVar.gamePlayer._0024IJd(1);
-		m_posY = GameStaticVar.gamePlayer._0024IJd(2);
-		m_index = GameStaticVar.gamePlayer._0024IJd(3);
-		IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024WCD();
+		m_posX = GameStaticVar.gamePlayer._0024KKd(1);
+		m_posY = GameStaticVar.gamePlayer._0024KKd(2);
+		m_index = GameStaticVar.gamePlayer._0024KKd(3);
+		IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024YDD();
 		if (enumerable != null)
 		{
 			itemIdList.AddRange(enumerable);
 		}
-		TearlessGateGridInfo tearlessGateGridInfo = GameStaticVar.gamePlayer._0024ZBe(new Grid2D(m_posX, m_posY));
+		TearlessGateGridInfo tearlessGateGridInfo = GameStaticVar.gamePlayer._0024Bde(new Grid2D(m_posX, m_posY));
 		if (tearlessGateGridInfo == null)
 		{
 			return;
@@ -65,9 +65,9 @@ public class BattleResultTearlessGate : BattleResultLocal
 		return true;
 	}
 
-	protected virtual void OnNetTaskEnd(Task _1)
+	protected virtual void OnNetTaskEnd(Task p1)
 	{
-		TearlessGateBattleStartNetTask tearlessGateBattleStartNetTask = _1 as TearlessGateBattleStartNetTask;
+		TearlessGateBattleStartNetTask tearlessGateBattleStartNetTask = p1 as TearlessGateBattleStartNetTask;
 		HandleRestartBattleNetTask(tearlessGateBattleStartNetTask.IsNetworkError, tearlessGateBattleStartNetTask.Result);
 	}
 

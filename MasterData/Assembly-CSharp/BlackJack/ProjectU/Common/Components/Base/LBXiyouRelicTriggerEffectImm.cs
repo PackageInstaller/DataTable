@@ -2,18 +2,18 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class LBXiyouRelicTriggerEffectImm : LBXiyouRelic
 {
-	public LBXiyouRelicTriggerEffectImm(XiyouRelicInfo _1, IXiyouGameEnv _1)
-		: base(_1, _1)
+	public LBXiyouRelicTriggerEffectImm(XiyouRelicInfo p1, IXiyouGameEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	public void _0024Prc()
+	public void _0024Jsc()
 	{
-		m_env._0024kQe(_0024qrc());
+		m_env._0024zRe(_0024ksc());
 	}
 
-	private int _0024qrc()
+	private int _0024ksc()
 	{
-		return _0024Irc().P1;
+		return _0024Csc().P1;
 	}
 }

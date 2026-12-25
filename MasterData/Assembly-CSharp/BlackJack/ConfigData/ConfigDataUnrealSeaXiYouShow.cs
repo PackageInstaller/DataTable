@@ -143,7 +143,7 @@ public sealed class ConfigDataUnrealSeaXiYouShow : IMessage<ConfigDataUnrealSeaX
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024Shb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaXiYouShow()
@@ -151,18 +151,18 @@ public sealed class ConfigDataUnrealSeaXiYouShow : IMessage<ConfigDataUnrealSeaX
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaXiYouShow(ConfigDataUnrealSeaXiYouShow _1)
+	public ConfigDataUnrealSeaXiYouShow(ConfigDataUnrealSeaXiYouShow p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SectionShow_ = _1.SectionShow_.Clone();
-		ShowItems_ = _1.ShowItems_.Clone();
-		ShowSpineAsset_ = _1.ShowSpineAsset_;
-		ShowAsset_ = _1.ShowAsset_;
-		ContentSound_ = _1.ContentSound_;
-		BGState_ = _1.BGState_;
-		ContentStrKey_ = _1.ContentStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SectionShow_ = p1.SectionShow_.Clone();
+		ShowItems_ = p1.ShowItems_.Clone();
+		ShowSpineAsset_ = p1.ShowSpineAsset_;
+		ShowAsset_ = p1.ShowAsset_;
+		ContentSound_ = p1.ContentSound_;
+		BGState_ = p1.BGState_;
+		ContentStrKey_ = p1.ContentStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -172,55 +172,55 @@ public sealed class ConfigDataUnrealSeaXiYouShow : IMessage<ConfigDataUnrealSeaX
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaXiYouShow);
+		return Equals(p1 as ConfigDataUnrealSeaXiYouShow);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaXiYouShow _1)
+	public bool Equals(ConfigDataUnrealSeaXiYouShow p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!SectionShow_.Equals(_1.SectionShow_))
+		if (!SectionShow_.Equals(p1.SectionShow_))
 		{
 			return false;
 		}
-		if (!ShowItems_.Equals(_1.ShowItems_))
+		if (!ShowItems_.Equals(p1.ShowItems_))
 		{
 			return false;
 		}
-		if (ShowSpineAsset != _1.ShowSpineAsset)
+		if (ShowSpineAsset != p1.ShowSpineAsset)
 		{
 			return false;
 		}
-		if (ShowAsset != _1.ShowAsset)
+		if (ShowAsset != p1.ShowAsset)
 		{
 			return false;
 		}
-		if (ContentSound != _1.ContentSound)
+		if (ContentSound != p1.ContentSound)
 		{
 			return false;
 		}
-		if (BGState != _1.BGState)
+		if (BGState != p1.BGState)
 		{
 			return false;
 		}
-		if (ContentStrKey != _1.ContentStrKey)
+		if (ContentStrKey != p1.ContentStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -267,43 +267,43 @@ public sealed class ConfigDataUnrealSeaXiYouShow : IMessage<ConfigDataUnrealSeaX
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		SectionShow_.WriteTo(_1, _repeated_SectionShow_codec);
-		ShowItems_.WriteTo(_1, _repeated_ShowItems_codec);
+		SectionShow_.WriteTo(p1, _repeated_SectionShow_codec);
+		ShowItems_.WriteTo(p1, _repeated_ShowItems_codec);
 		if (ShowSpineAsset.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(ShowSpineAsset);
+			p1.WriteRawTag(42);
+			p1.WriteString(ShowSpineAsset);
 		}
 		if (ShowAsset.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(ShowAsset);
+			p1.WriteRawTag(50);
+			p1.WriteString(ShowAsset);
 		}
 		if (ContentSound.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(ContentSound);
+			p1.WriteRawTag(58);
+			p1.WriteString(ContentSound);
 		}
 		if (BGState.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(BGState);
+			p1.WriteRawTag(66);
+			p1.WriteString(BGState);
 		}
 		if (ContentStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(ContentStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(ContentStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -345,20 +345,20 @@ public sealed class ConfigDataUnrealSeaXiYouShow : IMessage<ConfigDataUnrealSeaX
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaXiYouShow _1)
+	public void MergeFrom(ConfigDataUnrealSeaXiYouShow p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (SectionShow_ == CommonFields.DefaultSectionShows)
 		{
 			SectionShow_ = CommonFields.TempSectionShows;
-			SectionShow_.Add(_1.SectionShow_);
+			SectionShow_.Add(p1.SectionShow_);
 			if (SectionShow_.Count != 0)
 			{
 				CommonFields.TempSectionShows = new RepeatedField<SectionShow>();
@@ -370,12 +370,12 @@ public sealed class ConfigDataUnrealSeaXiYouShow : IMessage<ConfigDataUnrealSeaX
 		}
 		else
 		{
-			SectionShow_.Add(_1.SectionShow_);
+			SectionShow_.Add(p1.SectionShow_);
 		}
 		if (ShowItems_ == CommonFields.DefaultInts)
 		{
 			ShowItems_ = CommonFields.TempInts;
-			ShowItems_.Add(_1.ShowItems_);
+			ShowItems_.Add(p1.ShowItems_);
 			if (ShowItems_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -387,50 +387,50 @@ public sealed class ConfigDataUnrealSeaXiYouShow : IMessage<ConfigDataUnrealSeaX
 		}
 		else
 		{
-			ShowItems_.Add(_1.ShowItems_);
+			ShowItems_.Add(p1.ShowItems_);
 		}
-		if (_1.ShowSpineAsset.Length != 0)
+		if (p1.ShowSpineAsset.Length != 0)
 		{
-			ShowSpineAsset = _1.ShowSpineAsset;
+			ShowSpineAsset = p1.ShowSpineAsset;
 		}
-		if (_1.ShowAsset.Length != 0)
+		if (p1.ShowAsset.Length != 0)
 		{
-			ShowAsset = _1.ShowAsset;
+			ShowAsset = p1.ShowAsset;
 		}
-		if (_1.ContentSound.Length != 0)
+		if (p1.ContentSound.Length != 0)
 		{
-			ContentSound = _1.ContentSound;
+			ContentSound = p1.ContentSound;
 		}
-		if (_1.BGState.Length != 0)
+		if (p1.BGState.Length != 0)
 		{
-			BGState = _1.BGState;
+			BGState = p1.BGState;
 		}
-		if (_1.ContentStrKey.Length != 0)
+		if (p1.ContentStrKey.Length != 0)
 		{
-			ContentStrKey = _1.ContentStrKey;
+			ContentStrKey = p1.ContentStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (SectionShow_ == CommonFields.DefaultSectionShows)
 				{
 					SectionShow_ = CommonFields.TempSectionShows;
-					SectionShow_.AddEntriesFrom(_1, _repeated_SectionShow_codec);
+					SectionShow_.AddEntriesFrom(p1, _repeated_SectionShow_codec);
 					if (SectionShow_.Count != 0)
 					{
 						CommonFields.TempSectionShows = new RepeatedField<SectionShow>();
@@ -442,7 +442,7 @@ public sealed class ConfigDataUnrealSeaXiYouShow : IMessage<ConfigDataUnrealSeaX
 				}
 				else
 				{
-					SectionShow_.AddEntriesFrom(_1, _repeated_SectionShow_codec);
+					SectionShow_.AddEntriesFrom(p1, _repeated_SectionShow_codec);
 				}
 				break;
 			case 32u:
@@ -450,7 +450,7 @@ public sealed class ConfigDataUnrealSeaXiYouShow : IMessage<ConfigDataUnrealSeaX
 				if (ShowItems_ == CommonFields.DefaultInts)
 				{
 					ShowItems_ = CommonFields.TempInts;
-					ShowItems_.AddEntriesFrom(_1, _repeated_ShowItems_codec);
+					ShowItems_.AddEntriesFrom(p1, _repeated_ShowItems_codec);
 					if (ShowItems_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -462,23 +462,23 @@ public sealed class ConfigDataUnrealSeaXiYouShow : IMessage<ConfigDataUnrealSeaX
 				}
 				else
 				{
-					ShowItems_.AddEntriesFrom(_1, _repeated_ShowItems_codec);
+					ShowItems_.AddEntriesFrom(p1, _repeated_ShowItems_codec);
 				}
 				break;
 			case 42u:
-				ShowSpineAsset = string.Intern(_1.ReadString());
+				ShowSpineAsset = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				ShowAsset = string.Intern(_1.ReadString());
+				ShowAsset = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				ContentSound = string.Intern(_1.ReadString());
+				ContentSound = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				BGState = string.Intern(_1.ReadString());
+				BGState = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				ContentStrKey = string.Intern(_1.ReadString());
+				ContentStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

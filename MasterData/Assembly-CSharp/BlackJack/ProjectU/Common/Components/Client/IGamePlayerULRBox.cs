@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerULRBox : IGamePlayerULRBoxBase
 {
-	IEnumerable<ULRBoxInfo> _0024DDD();
+	IEnumerable<ULRBoxInfo> _0024FED();
 
-	bool _0024eDD(int _1, int _1);
+	bool _0024gED(int p1, int p2);
 
-	bool _0024EDD(int _1);
+	bool _0024GED(int p1);
 
-	int _0024fDD(int _1);
+	int _0024hED(int p1);
 }

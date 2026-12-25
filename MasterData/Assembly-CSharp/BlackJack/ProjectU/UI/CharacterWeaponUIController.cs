@@ -207,9 +207,9 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 
 	public StaticActor StaticActor => m_characterShowInfo.m_info;
 
-	private WeaponInfo WeaponInfo => StaticActor._0024HMd();
+	private WeaponInfo WeaponInfo => StaticActor._0024JNd();
 
-	private ConfigDataWeaponGradeInfo GradeInfo => StaticActor._0024siC();
+	private ConfigDataWeaponGradeInfo GradeInfo => StaticActor._0024ojC();
 
 	public event Action<WeaponInfo, int, string> OnEventShowOpenSlot;
 
@@ -235,23 +235,23 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 
 	public UIProcess ShowSucessProcess()
 	{
-		m_levelUpStateCtrl.SetActiveSafely(_1: false);
+		m_levelUpStateCtrl.SetActiveSafely(p2: false);
 		AudioPlayUtility.PlaySoundIndependently("UI_Characteri_ZuHuo_Show");
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_levelUpStateCtrl, m_isLongPress ? "Show1" : "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_levelUpStateCtrl, m_isLongPress ? "Show1" : "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(CharacterShowInfo _1, CharacterMode _1 = CharacterMode.MyCharacter)
+	public void UpdateView(CharacterShowInfo p1, CharacterMode p2 = CharacterMode.MyCharacter)
 	{
-		m_characterShowInfo = _1;
-		m_characterMode = _1;
-		m_levelUpStateCtrl.SetActiveSafely(_1: false);
+		m_characterShowInfo = p1;
+		m_characterMode = p2;
+		m_levelUpStateCtrl.SetActiveSafely(p2: false);
 		UpdateWeaponInfo();
 	}
 
-	public void UpdateViweWithOutSlot(CharacterShowInfo _1)
+	public void UpdateViweWithOutSlot(CharacterShowInfo p1)
 	{
-		m_characterShowInfo = _1;
+		m_characterShowInfo = p1;
 		UpdateWeaponBasicInfo();
 		ShowBufProperty();
 		UpdateWQuench();
@@ -268,19 +268,19 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 		UpdateRedPoint();
 	}
 
-	public UIProcess CreateSlotOpeningProcess(int _1)
+	public UIProcess CreateSlotOpeningProcess(int p1)
 	{
 		GameObject[] array = new GameObject[3] { m_slot1, m_slot2, m_slot3 };
-		if (_1 >= array.Length)
+		if (p1 >= array.Length)
 		{
 			return null;
 		}
-		return array[_1].GetComponent<CharacterSoulIconUIController>().CreateSlotOpeningProcess();
+		return array[p1].GetComponent<CharacterSoulIconUIController>().CreateSlotOpeningProcess();
 	}
 
 	public void LevelUpEffEnd()
 	{
-		m_levelUpStateCtrl.SetActiveSafely(_1: false);
+		m_levelUpStateCtrl.SetActiveSafely(p2: false);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -311,7 +311,7 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 
 	private void OnDisable()
 	{
-		m_godWeaponGroup.SetActiveSafely(_1: false);
+		m_godWeaponGroup.SetActiveSafely(p2: false);
 	}
 
 	private void UpdateMyCharacterView()
@@ -326,13 +326,13 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 		}
 	}
 
-	private void CtrlOnEventOnItemClick(ItemInfo _1)
+	private void CtrlOnEventOnItemClick(ItemInfo p1)
 	{
-		if (OnEventWeaponShowMat != null && _1 != null)
+		if (OnEventWeaponShowMat != null && p1 != null)
 		{
-			_ = _1.Count;
-			GameStaticVar.gamePlayer._0024rtd(_1.ItemType, _1.ItemId);
-			OnEventWeaponShowMat(_1.ItemType, _1.ItemId, _1.Count);
+			_ = p1.Count;
+			GameStaticVar.gamePlayer._0024tud(p1.ItemType, p1.ItemId);
+			OnEventWeaponShowMat(p1.ItemType, p1.ItemId, p1.Count);
 		}
 	}
 
@@ -357,18 +357,18 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 		int count = ConfigDataLoader.Instance.GetAllConfigDataWeaponEnhanceInfo().Count;
 		if (enhanceLevel >= count)
 		{
-			m_quenchGroup.SetActiveSafely(_1: false);
-			m_panelState.SetToUIStateExtra("Full", true);
+			m_quenchGroup.SetActiveSafely(p2: false);
+			m_panelState.SetToUIStateExtra("Full", p2: true);
 		}
 		else
 		{
-			m_panelState.SetToUIStateExtra("Normal", true);
+			m_panelState.SetToUIStateExtra("Normal", p2: true);
 			ShowQuench();
 		}
-		int  = 0;
-		m_playerContext.GamePlayer._0024hND(WeaponInfo.CharacterId, WeaponInfo.EnhanceLevel + 1, out );
-		bool flag = m_characterMode == CharacterMode.MyCharacter && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_OneClickEnhance, _1: false) && enhanceLevel < count;
-		bool flag2 =  != 3710 &&  != 3701;
+		int p = 0;
+		m_playerContext.GamePlayer._0024jOD(WeaponInfo.CharacterId, WeaponInfo.EnhanceLevel + 1, out p);
+		bool flag = m_characterMode == CharacterMode.MyCharacter && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_OneClickEnhance, p2: false) && enhanceLevel < count;
+		bool flag2 = p != 3710 && p != 3701;
 		flag &= flag2;
 		m_oneClickUpGradeButton.SetActiveSafely(flag);
 		CommonUIStateController component = m_oneClickUpGradeButton.GetComponent<CommonUIStateController>();
@@ -381,22 +381,22 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 	private void UpdateWQuenchForDivine()
 	{
 		UpdateWeaponCuihuoButtons(2);
-		m_oneClickUpGradeButton.SetActiveSafely(_1: false);
-		m_quenchGroup.SetActiveSafely(_1: false);
-		m_godWeaponGroup.SetActiveSafely(_1: true);
+		m_oneClickUpGradeButton.SetActiveSafely(p2: false);
+		m_quenchGroup.SetActiveSafely(p2: false);
+		m_godWeaponGroup.SetActiveSafely(p2: true);
 		if (ArtifactUtils.IsDivineQuestComplete(StaticActor) && WeaponInfo.Grade >= 4)
 		{
 			m_panelState.SetToUIStateExtra("GoTo");
-			m_artifactButton.SetActiveSafely(_1: true);
+			m_artifactButton.SetActiveSafely(p2: true);
 			ShowArtifactNum();
 		}
 		else if (ArtifactUtils.UseNewDivineWeapon(StaticActor))
 		{
-			ConfigDataDivineWeaponInfo divineConf = StaticActor._0024uld();
+			ConfigDataDivineWeaponInfo divineConf = StaticActor._0024wmd();
 			ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = ConfigDataLoader.Instance.GetConfigDataWeaponGradeInfo(divineConf.ID);
 			m_weaponIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataWeaponGradeInfo.Icon));
 			m_godWeaponName.SetTextSafely(configDataWeaponGradeInfo.Name);
-			ConfigDataDivineWeaponEnhanceUnitLevelInfo value = ConfigDataLoader.Instance.GetAllConfigDataDivineWeaponEnhanceUnitLevelInfo().FirstOrDefault((KeyValuePair<int, ConfigDataDivineWeaponEnhanceUnitLevelInfo> keyValuePair) => keyValuePair.Value.UnitId == divineConf.SkillUnitId).Value;
+			ConfigDataDivineWeaponEnhanceUnitLevelInfo value = ConfigDataLoader.Instance.GetAllConfigDataDivineWeaponEnhanceUnitLevelInfo().FirstOrDefault((KeyValuePair<int, ConfigDataDivineWeaponEnhanceUnitLevelInfo> p1) => p1.Value.UnitId == divineConf.SkillUnitId).Value;
 			m_godWeaponDesc.SetTextSafely(value.Desc);
 			m_panelState.SetToUIStateExtra("LianHuaNew");
 		}
@@ -409,20 +409,20 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 
 	private bool IsDivineUnlock()
 	{
-		bool flag = StaticActor._0024uld() != null;
-		bool flag2 = StaticActor._0024Rld();
+		bool flag = StaticActor._0024wmd() != null;
+		bool flag2 = StaticActor._0024Tmd();
 		if (!flag || !flag2)
 		{
 			return false;
 		}
 		if (m_characterMode == CharacterMode.MyCharacter)
 		{
-			return UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_DivineWeapon, _1: false);
+			return UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_DivineWeapon, p2: false);
 		}
 		return true;
 	}
 
-	private void UpdateWeaponCuihuoButtons(int _1)
+	private void UpdateWeaponCuihuoButtons(int p1)
 	{
 		int enhanceLevel = WeaponInfo.EnhanceLevel;
 		int count = ConfigDataLoader.Instance.GetAllConfigDataWeaponEnhanceInfo().Count;
@@ -430,21 +430,21 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 		m_godWeaponButton.transform.parent.SetActiveSafely(!flag);
 		if (!flag)
 		{
-			m_godWeaponButton.SetToUIStateExtra((_1 == 2) ? "Selected" : "Normal");
-			m_cuiHuoButton.SetToUIStateExtra((_1 == 1) ? "Selected" : "Normal");
+			m_godWeaponButton.SetToUIStateExtra((p1 == 2) ? "Selected" : "Normal");
+			m_cuiHuoButton.SetToUIStateExtra((p1 == 1) ? "Selected" : "Normal");
 		}
 	}
 
 	private void ShowQuench()
 	{
-		m_quenchGroup.SetActiveSafely(_1: true);
+		m_quenchGroup.SetActiveSafely(p2: true);
 		new List<BagItem>();
-		int  = 0;
-		string text = (m_playerContext.GamePlayer._0024hND(WeaponInfo.CharacterId, WeaponInfo.EnhanceLevel + 1, out ) ? "Normal" : "Disable");
+		int p = 0;
+		string p2 = (m_playerContext.GamePlayer._0024jOD(WeaponInfo.CharacterId, WeaponInfo.EnhanceLevel + 1, out p) ? "Normal" : "Disable");
 		CommonUIStateController component = m_quenchButton.GetComponent<CommonUIStateController>();
 		if ((bool)component)
 		{
-			component.SetToUIStateExtra(text);
+			component.SetToUIStateExtra(p2);
 		}
 		CharacterUtil.GetEnhanceMaterial(WeaponInfo.EnhanceLevel, WeaponInfo.CharacterId, ref m_matItems);
 		for (int i = 0; i < m_itemBtnLst.Count; i++)
@@ -463,15 +463,15 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 
 	private void ShowArtifactNum()
 	{
-		int  = 0;
-		ArtifactUtils.GetArtifactGroupNum(StaticActor, DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Attack, ref );
-		ShowArtifactProgress(m_attack, , 14);
-		int _2 = 0;
-		ArtifactUtils.GetArtifactGroupNum(StaticActor, DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_HP, ref _2);
-		ShowArtifactProgress(m_hp, _2, 14);
-		int _3 = 0;
-		ArtifactUtils.GetArtifactGroupNum(StaticActor, DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Defense, ref _3);
-		ShowArtifactProgress(m_defense, _3, 14);
+		int p = 0;
+		ArtifactUtils.GetArtifactGroupNum(StaticActor, DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Attack, ref p);
+		ShowArtifactProgress(m_attack, p, 14);
+		int p2 = 0;
+		ArtifactUtils.GetArtifactGroupNum(StaticActor, DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_HP, ref p2);
+		ShowArtifactProgress(m_hp, p2, 14);
+		int p3 = 0;
+		ArtifactUtils.GetArtifactGroupNum(StaticActor, DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Defense, ref p3);
+		ShowArtifactProgress(m_defense, p3, 14);
 	}
 
 	public bool ShowLackItem()
@@ -484,7 +484,7 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 		}
 		foreach (ItemInfo matItem in m_matItems)
 		{
-			if (m_playerContext.GamePlayer._0024Qtd(matItem.ItemId, matItem.ItemType) < matItem.Count)
+			if (m_playerContext.GamePlayer._0024Sud(matItem.ItemId, matItem.ItemType) < matItem.Count)
 			{
 				if (OnEventWeaponShowMat != null)
 				{
@@ -498,13 +498,13 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 
 	private void UpdateRedPoint()
 	{
-		m_spectrumRedPoint._0024hpb(0, WeaponInfo.CharacterId);
-		m_spectrumRedPoint._0024Fpb();
+		m_spectrumRedPoint._0024OPb(0, WeaponInfo.CharacterId);
+		m_spectrumRedPoint._0024nPb();
 		RedPointComponent componentInChildren = m_quenchButton.GetComponentInChildren<RedPointComponent>(includeInactive: true);
 		if ((bool)componentInChildren)
 		{
-			componentInChildren._0024hpb(0, WeaponInfo.CharacterId);
-			componentInChildren._0024Fpb();
+			componentInChildren._0024OPb(0, WeaponInfo.CharacterId);
+			componentInChildren._0024nPb();
 		}
 		foreach (CharacterSoulIconUIController item in m_soulIconLst)
 		{
@@ -512,20 +512,20 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 		}
 		if (m_artifactRedPoint.gameObject.activeSelf)
 		{
-			m_artifactRedPoint._0024hpb(0, WeaponInfo.CharacterId);
-			m_artifactRedPoint._0024Fpb();
+			m_artifactRedPoint._0024OPb(0, WeaponInfo.CharacterId);
+			m_artifactRedPoint._0024nPb();
 		}
 	}
 
 	private void UpdateWeaponBasicInfo()
 	{
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = StaticActor._0024siC();
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = StaticActor._0024ojC();
 		if (configDataWeaponGradeInfo == null)
 		{
 			Debug.LogError("in UpdateWeaponBasicInfo, gradeInfo is null !!!");
 			return;
 		}
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataWeaponGradeInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataWeaponGradeInfo.NameStrKey);
 		m_levelValueText.text = WeaponInfo.EnhanceLevel.ToString();
 		if (!string.IsNullOrEmpty(GradeInfo.Image))
 		{
@@ -550,54 +550,54 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 				PropertyShow propertyShow = m_propertyShows.get_Item(i);
 				PropertiesId propertyId = propertyShow.m_propertyId;
 				ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)propertyId);
-				gameObject.SetActiveSafely(_1: true);
+				gameObject.SetActiveSafely(p2: true);
 				Image component = gameObject.transform.Find("IconImage").GetComponent<Image>();
 				Text component2 = gameObject.transform.Find("TitleText").GetComponent<Text>();
 				Text component3 = gameObject.transform.Find("AddValueText").GetComponent<Text>();
-				component2.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
+				component2.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
 				string propertyValueById = CharacterUtil.GetPropertyValueById((int)propertyId, (int)(long)propertyShow.m_propertyValue);
 				component3.text = propertyValueById;
 				UIUtility.SetCharacterPropImg(component, propertyId);
 			}
 			else
 			{
-				gameObject.SetActiveSafely(_1: false);
+				gameObject.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
 	private void ShowBufProperty()
 	{
-		bool flag = m_characterMode == CharacterMode.MyCharacter && WeaponInfo != null && FaBaoUtility.IsFuncOpen(_1: false) && FaBaoUtility.IsCharWeaponUsingFaBao(WeaponInfo.CharacterId);
-		if (flag || (m_characterMode == CharacterMode.MyCharacter && WeaponInfo != null && WeaponInfo.Grade >= 4 && FaBaoUtility.IsFuncOpen(_1: false) && FaBaoUtility.HasAnyFaBaoFuMoCanUse()))
+		bool flag = m_characterMode == CharacterMode.MyCharacter && WeaponInfo != null && FaBaoUtility.IsFuncOpen(p1: false) && FaBaoUtility.IsCharWeaponUsingFaBao(WeaponInfo.CharacterId);
+		if (flag || (m_characterMode == CharacterMode.MyCharacter && WeaponInfo != null && WeaponInfo.Grade >= 4 && FaBaoUtility.IsFuncOpen(p1: false) && FaBaoUtility.HasAnyFaBaoFuMoCanUse()))
 		{
 			if (flag)
 			{
-				m_titleGroup2.SetActiveSafely(_1: false);
-				m_titleGroup3.SetActiveSafely(_1: true);
-				m_changeFaBaoBtn.SetActiveSafely(_1: true);
-				m_propertyDescGroupScrollView.SetActiveSafely(_1: false);
-				m_propertyDescGroupScrollView3_1.SetActiveSafely(_1: true);
+				m_titleGroup2.SetActiveSafely(p2: false);
+				m_titleGroup3.SetActiveSafely(p2: true);
+				m_changeFaBaoBtn.SetActiveSafely(p2: true);
+				m_propertyDescGroupScrollView.SetActiveSafely(p2: false);
+				m_propertyDescGroupScrollView3_1.SetActiveSafely(p2: true);
 				ShowFaBaoBuffDesc();
 			}
 			else
 			{
-				m_titleGroup2.SetActiveSafely(_1: true);
-				m_titleGroup3.SetActiveSafely(_1: false);
-				m_propertyDescGroupScrollView.SetActiveSafely(_1: true);
-				m_propertyDescGroupScrollView3_1.SetActiveSafely(_1: false);
+				m_titleGroup2.SetActiveSafely(p2: true);
+				m_titleGroup3.SetActiveSafely(p2: false);
+				m_propertyDescGroupScrollView.SetActiveSafely(p2: true);
+				m_propertyDescGroupScrollView3_1.SetActiveSafely(p2: false);
 				ShowBuffDesc();
-				int  = 0;
-				m_useFaBaoBtn.SetActiveSafely(GameStaticVar.gamePlayer._0024VsD(out ));
+				int p = 0;
+				m_useFaBaoBtn.SetActiveSafely(GameStaticVar.gamePlayer._0024XtD(out p));
 			}
 		}
 		else
 		{
-			m_titleGroup2.SetActiveSafely(_1: true);
-			m_titleGroup3.SetActiveSafely(_1: false);
-			m_useFaBaoBtn.SetActiveSafely(_1: false);
-			m_propertyDescGroupScrollView.SetActiveSafely(_1: true);
-			m_propertyDescGroupScrollView3_1.SetActiveSafely(_1: false);
+			m_titleGroup2.SetActiveSafely(p2: true);
+			m_titleGroup3.SetActiveSafely(p2: false);
+			m_useFaBaoBtn.SetActiveSafely(p2: false);
+			m_propertyDescGroupScrollView.SetActiveSafely(p2: true);
+			m_propertyDescGroupScrollView3_1.SetActiveSafely(p2: false);
 			ShowBuffDesc();
 		}
 	}
@@ -605,7 +605,7 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 	private void ShowBuffDesc()
 	{
 		ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(WeaponInfo.CharacterId);
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = StaticActor._0024siC();
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = StaticActor._0024ojC();
 		GameObject[] array = new GameObject[3] { m_descItem1, m_descItem2, m_descItem3 };
 		if (configDataWeaponGradeInfo == null)
 		{
@@ -621,37 +621,37 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 			num++;
 			string text = $"[{skillUIInfo.m_name}]";
 			text += skillUIInfo.m_desc;
-			SetItemBuff(array[0], _1: true, _1: true, text);
+			SetItemBuff(array[0], p2: true, p3: true, text);
 			flag = true;
 		}
 		for (int i = num; i < array.Length; i++)
 		{
-			GameObject gameObject = array[i];
+			GameObject p = array[i];
 			int num2 = 0;
 			string text2 = "";
 			if (i == num)
 			{
 				num2 = configDataWeaponGradeInfo.ActorBuffId1;
-				text2 = ConfigDataUtils._0024MGb(configDataWeaponGradeInfo.BuffId1DesStrKey);
+				text2 = ConfigDataUtils._0024Shb(configDataWeaponGradeInfo.BuffId1DesStrKey);
 			}
 			else if (i == num + 1)
 			{
 				num2 = configDataWeaponGradeInfo.ActorBuffId2;
-				text2 = ConfigDataUtils._0024MGb(configDataWeaponGradeInfo.BuffId2DesStrKey);
+				text2 = ConfigDataUtils._0024Shb(configDataWeaponGradeInfo.BuffId2DesStrKey);
 			}
 			else
 			{
 				num2 = configDataWeaponGradeInfo.ActorBuffId3;
-				text2 = ConfigDataUtils._0024MGb(configDataWeaponGradeInfo.BuffId3DesStrKey);
+				text2 = ConfigDataUtils._0024Shb(configDataWeaponGradeInfo.BuffId3DesStrKey);
 			}
 			if (num2 != 0)
 			{
-				SetItemBuff(gameObject, _1: true, _1: true, text2);
+				SetItemBuff(p, p2: true, p3: true, text2);
 				flag = true;
 			}
 			else
 			{
-				gameObject.SetActiveSafely(_1: false);
+				p.SetActiveSafely(p2: false);
 			}
 		}
 		m_propertyNoneDesc.SetActiveSafely(!flag);
@@ -665,30 +665,30 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 		GameObject[] array = new GameObject[3] { m_faBaoDescItem1, m_faBaoDescItem2, m_faBaoDescItem3 };
 		for (int i = 0; i < array.Length; i++)
 		{
-			GameObject gameObject = array[i];
+			GameObject p = array[i];
 			if (i < list.Count)
 			{
-				SetItemBuff(gameObject, _1: true, _1: true, list.get_Item(i));
+				SetItemBuff(p, p2: true, p3: true, list.get_Item(i));
 			}
 			else
 			{
-				gameObject.SetActiveSafely(_1: false);
+				p.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	public void SetItemBuff(GameObject _1, bool _1, bool _1, string _1)
+	public void SetItemBuff(GameObject p1, bool p2, bool p3, string p4)
 	{
-		Text component = _1.transform.Find("Text").GetComponent<Text>();
-		if (_1)
+		Text component = p1.transform.Find("Text").GetComponent<Text>();
+		if (p2)
 		{
-			_1.SetActiveSafely(_1: true);
-			_1.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1 ? "Normal" : "Grey");
-			component.text = _1;
+			p1.SetActiveSafely(p2: true);
+			p1.GetComponent<CommonUIStateController>().SetToUIStateExtra(p3 ? "Normal" : "Grey");
+			component.text = p4;
 		}
 		else
 		{
-			_1.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -696,10 +696,10 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 	{
 		SoulIntensifyUITask.UpdateSoulLvLimit();
 		long[] soulStoneInstanceIds = WeaponInfo.SoulStoneInstanceIds;
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] source = StaticActor._0024gMd();
-		int  = 0;
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] source = StaticActor._0024iNd();
+		int p = 0;
 		List<SoulItemInfo> list = source.Select((KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair) => keyValuePair.Value).ToList();
-		int soulSuitProp = SoulUIUtil.GetSoulSuitProp(list, null, ref );
+		int soulSuitProp = SoulUIUtil.GetSoulSuitProp(list, null, ref p);
 		int num = -1;
 		ConfigDataSoulSuitInfo configDataSoulSuitInfo = null;
 		if (soulSuitProp > 0)
@@ -713,7 +713,7 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 		GameObject[] array = new GameObject[3] { m_slot1, m_slot2, m_slot3 };
 		for (int num2 = 0; num2 < soulStoneInstanceIds.Length; num2++)
 		{
-			GameObject gameObject = array[num2];
+			GameObject p2 = array[num2];
 			CharacterSoulIconUIController characterSoulIconUIController = null;
 			if (num2 < m_soulIconLst.Count)
 			{
@@ -721,7 +721,7 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 			}
 			else
 			{
-				characterSoulIconUIController = GameObjectUtility.AddControllerToGameObject<CharacterSoulIconUIController>(gameObject);
+				characterSoulIconUIController = GameObjectUtility.AddControllerToGameObject<CharacterSoulIconUIController>(p2);
 				characterSoulIconUIController.OnEventShowOpenSlot += OnSoulItemCb;
 				m_soulIconLst.Add(characterSoulIconUIController);
 			}
@@ -747,16 +747,16 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 
 	private void ShowArtifactInfo()
 	{
-		if (WeaponInfo.Config.GradeInfos.Count < 5 || StaticActor._0024uld() == null)
+		if (WeaponInfo.Config.GradeInfos.Count < 5 || StaticActor._0024wmd() == null)
 		{
 			Debug.LogError("WeaponInfo has no GradeInfos");
 			return;
 		}
 		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = WeaponInfo.Config.GradeInfos.get_Item(4);
-		m_artifactNameText.text = ConfigDataUtils._0024MGb(configDataWeaponGradeInfo.NameStrKey);
+		m_artifactNameText.text = ConfigDataUtils._0024Shb(configDataWeaponGradeInfo.NameStrKey);
 		m_artifactIconImage.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Image);
 		m_artifactCtrl.SetToUIStateExtra((WeaponInfo.Grade == 4) ? "Normal" : "Gray");
-		RepeatedField<int> achievements = StaticActor._0024uld().Achievements;
+		RepeatedField<int> achievements = StaticActor._0024wmd().Achievements;
 		for (int i = 0; i < 7; i++)
 		{
 			CommonUIStateController component = m_artifactQuestGroup.transform.Find("Item" + (i + 1)).GetComponent<CommonUIStateController>();
@@ -767,7 +767,7 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 			if (i < achievements.Count)
 			{
 				ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(achievements.get_Item(i));
-				LBStaticActorProcessingAchievement obj = StaticActor._0024kKd(configDataCharacterAchievementInfo.ID) as LBStaticActorProcessingAchievement;
+				LBStaticActorProcessingAchievement obj = StaticActor._0024mLd(configDataCharacterAchievementInfo.ID) as LBStaticActorProcessingAchievement;
 				bool flag = DestinyUIUtility.IsAchComplete(configDataCharacterAchievementInfo, StaticActor);
 				if (obj == null)
 				{
@@ -780,37 +780,37 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 			}
 			else
 			{
-				component.SetActiveSafely(_1: false);
+				component.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private void ShowArtifactProgress(GameObject _1, int _1, int _1)
+	private void ShowArtifactProgress(GameObject p1, int p2, int p3)
 	{
-		Text text = UIUtility.FindChildComponent<Text>(_1, "BottomGroup/LeftNumText", _1: false);
-		Text text2 = UIUtility.FindChildComponent<Text>(_1, "BottomGroup/RightNumText", _1: false);
+		Text text = UIUtility.FindChildComponent<Text>(p1, "BottomGroup/LeftNumText", p3: false);
+		Text text2 = UIUtility.FindChildComponent<Text>(p1, "BottomGroup/RightNumText", p3: false);
 		if (text == null || text2 == null)
 		{
 			Debug.LogError("in ShowArtifactProgress, get error !");
 			return;
 		}
-		text.text = _1.ToString();
-		text2.text = _1.ToString();
+		text.text = p2.ToString();
+		text2.text = p3.ToString();
 	}
 
-	public void OnSoulItemCb(CharacterSoulIconUIController _1)
+	public void OnSoulItemCb(CharacterSoulIconUIController p1)
 	{
 		foreach (CharacterSoulIconUIController item in m_soulIconLst)
 		{
-			item.ShowFrame(_1: false);
+			item.ShowFrame(p1: false);
 		}
-		if (m_characterMode == CharacterMode.MyCharacter && _1.GetSlotStateName() == "Insetted")
+		if (m_characterMode == CharacterMode.MyCharacter && p1.GetSlotStateName() == "Insetted")
 		{
-			_1.ShowFrame(_1: true);
+			p1.ShowFrame(p1: true);
 		}
 		if (OnEventShowOpenSlot != null)
 		{
-			OnEventShowOpenSlot(_1.WeaponInfo, _1.SlotIndex, _1.GetSlotStateName());
+			OnEventShowOpenSlot(p1.WeaponInfo, p1.SlotIndex, p1.GetSlotStateName());
 		}
 	}
 
@@ -864,7 +864,7 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 		WeaponLevelUp();
 	}
 
-	private void OnQuenchLongIngCb(LevelLongPressUIController _1)
+	private void OnQuenchLongIngCb(LevelLongPressUIController p1)
 	{
 		if (!Singleton<GuideManager>.Instance.isGuiding)
 		{
@@ -873,35 +873,35 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 		}
 	}
 
-	private void OnQuenchUpCb(LevelLongPressUIController _1)
+	private void OnQuenchUpCb(LevelLongPressUIController p1)
 	{
 		m_isLongPress = false;
 	}
 
-	private void WeaponLevelUp(bool _1 = false)
+	private void WeaponLevelUp(bool p1 = false)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_WeaponEnhance))
 		{
 			SetQuenchBtnUp();
 			return;
 		}
-		int _2 = 0;
-		int num = StaticActor._0024HMd().EnhanceLevel + 1;
-		if (!m_playerContext.GamePlayer._0024hND(StaticActor._0024MIC(), num, out _2))
+		int p2 = 0;
+		int p3 = StaticActor._0024JNd().EnhanceLevel + 1;
+		if (!m_playerContext.GamePlayer._0024jOD(StaticActor._0024IJC(), p3, out p2))
 		{
-			switch (_2)
+			switch (p2)
 			{
 			case 3002:
 				if (!ShowLackItem())
 				{
-					CommonUtility.ShowErrorCodeStringInfo(_2);
+					CommonUtility.ShowErrorCodeStringInfo(p2);
 				}
 				break;
 			case 3710:
 				ShowLevelLimitMessageBox(3710);
 				break;
 			default:
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p2);
 				break;
 			}
 			SetQuenchBtnUp();
@@ -912,21 +912,21 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 		}
 	}
 
-	private void ShowLevelLimitMessageBox(int _1)
+	private void ShowLevelLimitMessageBox(int p1)
 	{
 		if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.WeaponToInner))
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_WeaponTip1), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_WeaponTip1), () =>
 			{
 				GoToInner();
 			}, null, (bool flag) =>
 			{
 				MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.WeaponToInner, !flag);
-			}, "", ConfigDataUtils._0024nGb(StringTableId.StringTableId_WeaponTip3), ConfigDataUtils._0024nGb(StringTableId.StringTableId_WeaponTip2));
+			}, "", ConfigDataUtils._0024thb(StringTableId.StringTableId_WeaponTip3), ConfigDataUtils._0024thb(StringTableId.StringTableId_WeaponTip2));
 		}
 		else
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 		}
 	}
 
@@ -962,12 +962,12 @@ public sealed class CharacterWeaponUIController : UIControllerBase
 		}
 	}
 
-	private void OnGodWeaponBtnClick(GameObject _1)
+	private void OnGodWeaponBtnClick(GameObject p1)
 	{
 		UpdateWQuenchForDivine();
 	}
 
-	private void OnCuihuoBtnClick(GameObject _1)
+	private void OnCuihuoBtnClick(GameObject p1)
 	{
 		UpdateWQuenchForCuihuo();
 	}

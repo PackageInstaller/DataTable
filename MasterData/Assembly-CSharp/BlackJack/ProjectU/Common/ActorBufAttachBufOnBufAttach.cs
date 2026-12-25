@@ -6,26 +6,26 @@ public class ActorBufAttachBufOnBufAttach : ActorBufTriggerable, IActorBufTrigge
 {
 	protected ActorBufBase m_triggerBuf;
 
-	public ActorBufAttachBufOnBufAttach(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAttachBufOnBufAttach(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		ActorBufTriggerHelper._0024Xu(m_owner, _0024Uk(), 1, -1, BufSrcType.BuffApply, m_owner, null, m_triggerBuf);
+		ActorBufTriggerHelper._0024zu(m_owner, _0024Uk(), 1, -1, BufSrcType.BuffApply, m_owner, null, m_triggerBuf);
 	}
 
-	public void _0024TkC(ActorBufBase _1)
+	public void _0024rlC(ActorBufBase p1)
 	{
-		if (_1._0024wK() == _0024uk())
+		if (p1._0024wK() == _0024uk())
 		{
-			m_triggerBuf = _1;
-			_0024tkC();
+			m_triggerBuf = p1;
+			_0024QlC();
 		}
 	}
 
-	public int _0024ukC()
+	public int _0024RlC()
 	{
 		return 0;
 	}

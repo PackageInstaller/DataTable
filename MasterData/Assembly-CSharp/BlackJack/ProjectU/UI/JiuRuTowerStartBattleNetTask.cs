@@ -15,11 +15,11 @@ public class JiuRuTowerStartBattleNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public JiuRuTowerStartBattleNetTask(JiuruTowerType _1, int _1, int _1)
+	public JiuRuTowerStartBattleNetTask(JiuruTowerType p1, int p2, int p3)
 	{
-		m_towerType = _1;
-		m_levelId = _1;
-		m_subLevelId = _1;
+		m_towerType = p1;
+		m_levelId = p2;
+		m_subLevelId = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -39,9 +39,9 @@ public class JiuRuTowerStartBattleNetTask : NetWorkTaskBase
 		m_playerContext.EventOnJiuruTowerBattleStartAck -= OnJiuRuTowerBattleStartAck;
 	}
 
-	private void OnJiuRuTowerBattleStartAck(int _1, JiuruTowerType _1, int _1, int _1)
+	private void OnJiuRuTowerBattleStartAck(int p1, JiuruTowerType p2, int p3, int p4)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

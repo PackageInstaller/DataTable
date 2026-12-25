@@ -44,12 +44,12 @@ public class FaBaoExchangeItemUICtrl : UIControllerBase
 	[AutoBind("./UseButton/Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_text;
 
-	public void ShowItem(ConfigDataItemInfo _1, ConfigDataFaBaoLinbaoFragmentExchangeInfo _1)
+	public void ShowItem(ConfigDataItemInfo p1, ConfigDataFaBaoLinbaoFragmentExchangeInfo p2)
 	{
-		m_itemConf = _1;
-		m_exchangeConf = _1;
+		m_itemConf = p1;
+		m_exchangeConf = p2;
 		m_count = 0;
-		m_maxCount = GameStaticVar.gamePlayer._0024Qtd(_1.ID, _1.ItemType);
+		m_maxCount = GameStaticVar.gamePlayer._0024Sud(p1.ID, p1.ItemType);
 		ShowInternal();
 	}
 

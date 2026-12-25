@@ -23,15 +23,15 @@ public class FlopGameEnterLevelRwdUIController : UIControllerBase
 	[AutoBind("./Carried", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_carried;
 
-	public void ShowView(BagItem _1)
+	public void ShowView(BagItem p1)
 	{
-		m_item = _1;
-		m_itemCtrl.SetItemInfo(_1, _1: false, CharacterDetailDataType.Normal);
+		m_item = p1;
+		m_itemCtrl.SetItemInfo(p1, p2: false);
 	}
 
-	public void ShowCheckFrame(bool _1)
+	public void ShowCheckFrame(bool p1)
 	{
-		m_carried.SetActiveSafely(_1);
+		m_carried.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -42,7 +42,7 @@ public class FlopGameEnterLevelRwdUIController : UIControllerBase
 		m_itemCtrl.RegisterItemClickEvent(OnClick);
 	}
 
-	private void OnClick(UIControllerBase _1)
+	private void OnClick(UIControllerBase p1)
 	{
 		if (EventOnClick != null)
 		{

@@ -4,30 +4,30 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufRetreatImm : ActorBufBase
 {
-	public ActorBufRetreatImm(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufRetreatImm(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
-		if (!_1._0024bGC(FightLogicFlag.FightLogicFlag_RetreatImmune))
+		base._0024glC(p1);
+		if (!p1._0024xhC(FightLogicFlag.FightLogicFlag_RetreatImmune))
 		{
-			if (!m_owner._0024ojC())
+			if (!m_owner._0024kkC())
 			{
-				m_owner._0024OjC();
-				m_owner._0024Pab(m_owner, _1: true, _0024mR());
+				m_owner._0024KkC();
+				m_owner._0024uAb(m_owner, p3: true, _0024nR());
 			}
-			int num = _0024LR();
+			int num = _0024MR();
 			if (num > 0)
 			{
-				_0024El()._0024wfd(m_owner._0024MIC(), m_owner._0024AFC(), num, 1);
+				_0024El()._0024ygd(m_owner._0024IJC(), m_owner._0024wgC(), num, 1);
 			}
 		}
 	}
 
-	protected int _0024LR()
+	protected int _0024MR()
 	{
 		if (m_confInfo.FuncParams.Count > 0)
 		{
@@ -36,7 +36,7 @@ public class ActorBufRetreatImm : ActorBufBase
 		return 0;
 	}
 
-	protected int _0024mR()
+	protected int _0024nR()
 	{
 		if (m_confInfo.FuncParams.Count > 1)
 		{

@@ -61,12 +61,12 @@ public sealed class ProOperationalActivityEmbedMission : IMessage<ProOperational
 	}
 
 	[DebuggerNonUserCode]
-	public ProOperationalActivityEmbedMission(ProOperationalActivityEmbedMission _1)
+	public ProOperationalActivityEmbedMission(ProOperationalActivityEmbedMission p1)
 		: this()
 	{
-		Progress_ = _1.Progress_;
-		Status_ = _1.Status_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Progress_ = p1.Progress_;
+		Status_ = p1.Status_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProOperationalActivityEmbedMission : IMessage<ProOperational
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProOperationalActivityEmbedMission);
+		return Equals(p1 as ProOperationalActivityEmbedMission);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProOperationalActivityEmbedMission _1)
+	public bool Equals(ProOperationalActivityEmbedMission p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Progress != _1.Progress)
+		if (Progress != p1.Progress)
 		{
 			return false;
 		}
-		if (Status != _1.Status)
+		if (Status != p1.Status)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProOperationalActivityEmbedMission : IMessage<ProOperational
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Progress != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Progress);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Progress);
 		}
 		if (Status != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Status);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Status);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProOperationalActivityEmbedMission : IMessage<ProOperational
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProOperationalActivityEmbedMission _1)
+	public void MergeFrom(ProOperationalActivityEmbedMission p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Progress != 0)
+			if (p1.Progress != 0)
 			{
-				Progress = _1.Progress;
+				Progress = p1.Progress;
 			}
-			if (_1.Status != 0)
+			if (p1.Status != 0)
 			{
-				Status = _1.Status;
+				Status = p1.Status;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Progress = _1.ReadInt32();
+				Progress = p1.ReadInt32();
 				break;
 			case 16u:
-				Status = _1.ReadInt32();
+				Status = p1.ReadInt32();
 				break;
 			}
 		}

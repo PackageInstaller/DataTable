@@ -65,17 +65,17 @@ public class CommandLineModuleOther : CommandLineModule
 		CommandLineCore.Print(stringBuilder.ToString());
 	}
 
-	private void SpringMusicGameComplete(string[] _1)
+	private void SpringMusicGameComplete(string[] p1)
 	{
-		if (_1.Length != 6)
+		if (p1.Length != 6)
 		{
 			CommandLineModule.PrintWarning("使用命令失败，参数格式须为：曲目ID 得分 连击总数 连打总数");
 			return;
 		}
-		int songId = int.Parse(_1[2]);
-		int num = int.Parse(_1[3]);
-		int num2 = int.Parse(_1[4]);
-		int num3 = int.Parse(_1[5]);
+		int songId = int.Parse(p1[2]);
+		int num = int.Parse(p1[3]);
+		int p2 = int.Parse(p1[4]);
+		int p3 = int.Parse(p1[5]);
 		ConfigDataMusicalSongInfo value = null;
 		ConfigDataLoader.Instance.GetAllConfigDataMusicalSongInfo().TryGetValue(songId, out value);
 		if (value == null)
@@ -85,8 +85,8 @@ public class CommandLineModuleOther : CommandLineModule
 		}
 		int bPM = value.BPM;
 		List<MusicGameMarkerData> musicGameMarkerInfos = MusicGameHelper.GetMusicGameMarkerInfos(songId);
-		MusicalEvaluateType musicalEvaluateType = MusicGameHelper.CalculateSongEvaluate(songId, bPM, musicGameMarkerInfos, num, out var _);
-		SpringMusicCompleteNetTask springMusicCompleteNetTask = new SpringMusicCompleteNetTask(songId, num, num2, num3, musicalEvaluateType);
+		MusicalEvaluateType p4 = MusicGameHelper.CalculateSongEvaluate(songId, bPM, musicGameMarkerInfos, num, out var _);
+		SpringMusicCompleteNetTask springMusicCompleteNetTask = new SpringMusicCompleteNetTask(songId, num, p2, p3, p4);
 		springMusicCompleteNetTask.EventOnStop += (Task task) =>
 		{
 			SpringMusicCompleteNetTask springMusicCompleteNetTask2 = task as SpringMusicCompleteNetTask;
@@ -106,17 +106,17 @@ public class CommandLineModuleOther : CommandLineModule
 		springMusicCompleteNetTask.Start();
 	}
 
-	private void HomeMusicGameComplete(string[] _1)
+	private void HomeMusicGameComplete(string[] p1)
 	{
-		if (_1.Length != 6)
+		if (p1.Length != 6)
 		{
 			CommandLineModule.PrintWarning("使用命令失败，参数格式须为：曲目ID 得分 连击总数 连打总数");
 			return;
 		}
-		int songId = int.Parse(_1[2]);
-		int num = int.Parse(_1[3]);
-		int batterCount = int.Parse(_1[4]);
-		int blowCount = int.Parse(_1[5]);
+		int songId = int.Parse(p1[2]);
+		int num = int.Parse(p1[3]);
+		int batterCount = int.Parse(p1[4]);
+		int blowCount = int.Parse(p1[5]);
 		ConfigDataMusicalSongInfo value = null;
 		ConfigDataLoader.Instance.GetAllConfigDataMusicalSongInfo().TryGetValue(songId, out value);
 		if (value == null)
@@ -154,14 +154,14 @@ public class CommandLineModuleOther : CommandLineModule
 		homeMusicGameCompleteNetTask.Start();
 	}
 
-	private void MusicGameDebug(string[] _1)
+	private void MusicGameDebug(string[] p1)
 	{
-		if (_1.Length != 3)
+		if (p1.Length != 3)
 		{
 			CommandLineModule.PrintWarning("使用'MusicGameDebug'命令失败，参数须为：0或1");
 			return;
 		}
-		string text = _1[2];
+		string text = p1[2];
 		if (text == "0")
 		{
 			MusicGameDebugUIController.IsEnableDebugInfo = false;
@@ -174,14 +174,14 @@ public class CommandLineModuleOther : CommandLineModule
 		}
 	}
 
-	private void MusicGameAuto(string[] _1)
+	private void MusicGameAuto(string[] p1)
 	{
-		if (_1.Length != 3)
+		if (p1.Length != 3)
 		{
 			CommandLineModule.PrintWarning("使用'MusicGameAuto'命令失败，参数须为：0或1");
 			return;
 		}
-		string text = _1[2];
+		string text = p1[2];
 		if (text == "0")
 		{
 			MusicGameDebugUIController.EnableAutoGame = 0;
@@ -194,7 +194,7 @@ public class CommandLineModuleOther : CommandLineModule
 		}
 	}
 
-	private void MusicGameMaxScore(string[] _1)
+	private void MusicGameMaxScore(string[] p1)
 	{
 		foreach (ConfigDataMusicalSongInfo item in ConfigDataLoader.Instance.GetAllConfigDataMusicalSongInfo().Values.ToList())
 		{
@@ -202,19 +202,19 @@ public class CommandLineModuleOther : CommandLineModule
 			List<MusicGameMarkerData> musicGameMarkerInfos = MusicGameHelper.GetMusicGameMarkerInfos(iD);
 			int num = MusicGameHelper.CalculateSongTheoreticalMaxScore(iD, musicGameMarkerInfos, item.BPM);
 			int highestScore = item.HighestScore;
-			string text = $"ID：{iD}，{item.Name}，{MusicGameHelper.DifficultyTypeToString(item.Difficulty)}，理论最高分：{num}，作弊校验配置：{highestScore}";
+			string p2 = $"ID：{iD}，{item.Name}，{MusicGameHelper.DifficultyTypeToString(item.Difficulty)}，理论最高分：{num}，作弊校验配置：{highestScore}";
 			if (highestScore > num)
 			{
-				CommandLineModule.PrintSuccess(text);
+				CommandLineModule.PrintSuccess(p2);
 			}
 			else
 			{
-				CommandLineModule.PrintWarning(text);
+				CommandLineModule.PrintWarning(p2);
 			}
 		}
 	}
 
-	private void MusicGameInfos(string[] _1)
+	private void MusicGameInfos(string[] p1)
 	{
 		foreach (ConfigDataMusicalSongInfo item in ConfigDataLoader.Instance.GetAllConfigDataMusicalSongInfo().Values.ToList())
 		{
@@ -232,14 +232,14 @@ public class CommandLineModuleOther : CommandLineModule
 		}
 	}
 
-	private void HandleHomeTravelShowCharExp(string[] _1)
+	private void HandleHomeTravelShowCharExp(string[] p1)
 	{
-		if (_1.Length != 3)
+		if (p1.Length != 3)
 		{
 			CommandLineModule.PrintWarning("使用命令失败，参数须为：0或1");
 			return;
 		}
-		string text = _1[2];
+		string text = p1[2];
 		if (text == "0")
 		{
 			TravelUIUtility.IsEnableShowCharExp = false;
@@ -252,14 +252,14 @@ public class CommandLineModuleOther : CommandLineModule
 		}
 	}
 
-	private void HandleHomeTravelBookPreview(string[] _1)
+	private void HandleHomeTravelBookPreview(string[] p1)
 	{
-		if (_1.Length != 3)
+		if (p1.Length != 3)
 		{
 			CommandLineModule.PrintWarning("使用命令失败，参数须为：0或1");
 			return;
 		}
-		string text = _1[2];
+		string text = p1[2];
 		if (text == "0")
 		{
 			TravelUIUtility.IsEnablePreviewBook = false;
@@ -272,7 +272,7 @@ public class CommandLineModuleOther : CommandLineModule
 		}
 	}
 
-	private void CheckHomeTravelAcv(string[] _1)
+	private void CheckHomeTravelAcv(string[] p1)
 	{
 		int num = 0;
 		Dictionary<int, ConfigDataHomeTravelAchievementInfo> allConfigDataHomeTravelAchievementInfo = ConfigDataLoader.Instance.GetAllConfigDataHomeTravelAchievementInfo();
@@ -296,7 +296,7 @@ public class CommandLineModuleOther : CommandLineModule
 		CommandLineModule.PrintSuccess($"检查结束，需关注{num}项");
 	}
 
-	private void ShowHomeTravelEndUI(string[] _1)
+	private void ShowHomeTravelEndUI(string[] p1)
 	{
 		TravelEndUITask.StartTask(new TravelEndUIParam
 		{
@@ -305,20 +305,20 @@ public class CommandLineModuleOther : CommandLineModule
 		});
 	}
 
-	private void OutputHomeTravelLocalData(string[] _1)
+	private void OutputHomeTravelLocalData(string[] p1)
 	{
 		CommandLineModule.PrintSuccess(Singleton<TravelLocalSaveManager>.Instance.GetRealPrefKey());
-		CommandLineModule.PrintSuccess(Singleton<TravelLocalSaveManager>.Instance.GetPrefValue(_1: false));
-		CommandLineModule.PrintSuccess(Singleton<TravelLocalSaveManager>.Instance.GetPrefValue(_1: true));
+		CommandLineModule.PrintSuccess(Singleton<TravelLocalSaveManager>.Instance.GetPrefValue(p1: false));
+		CommandLineModule.PrintSuccess(Singleton<TravelLocalSaveManager>.Instance.GetPrefValue(p1: true));
 	}
 
-	private void DeleteHomeTravelLocalData(string[] _1)
+	private void DeleteHomeTravelLocalData(string[] p1)
 	{
 		Singleton<TravelLocalSaveManager>.Instance.Delete();
 		CommandLineModule.PrintSuccess("已删除家园游历本地存储的数据！");
 	}
 
-	private void ShowItemTypes(string[] _1)
+	private void ShowItemTypes(string[] p1)
 	{
 		foreach (int value in Enum.GetValues(typeof(ItemType)))
 		{
@@ -327,14 +327,14 @@ public class CommandLineModuleOther : CommandLineModule
 		}
 	}
 
-	private void ShowItems(string[] _1)
+	private void ShowItems(string[] p1)
 	{
-		if (_1.Length < 3)
+		if (p1.Length < 3)
 		{
 			CommandLineModule.PrintWarning("使用'items'命令失败，缺少参数'物品类型ID'");
 			return;
 		}
-		string s = _1[2] ?? string.Empty;
+		string s = p1[2] ?? string.Empty;
 		int itemTypeValue = -1;
 		int.TryParse(s, out itemTypeValue);
 		ConfigDataItemInfo[] array = ConfigDataLoader.Instance.GetAllConfigDataItemInfo().Values.Where((ConfigDataItemInfo configDataItemInfo2) => itemTypeValue == (int)configDataItemInfo2.ItemType).ToArray();
@@ -345,14 +345,14 @@ public class CommandLineModuleOther : CommandLineModule
 			for (int num3 = 0; num3 < num; num3++)
 			{
 				ConfigDataItemInfo configDataItemInfo = array[num3];
-				string text = string.Format("{0} {1} | {2} {3} | {4} {5} | Hidden {6} |", configDataItemInfo.ID, ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey), (int)configDataItemInfo.ItemType, configDataItemInfo.ItemType.ToString(), (int)configDataItemInfo.Rarity, configDataItemInfo.Rarity.ToString(), configDataItemInfo.Hidden ? "✔" : "✖");
+				string p2 = string.Format("{0} {1} | {2} {3} | {4} {5} | Hidden {6} |", configDataItemInfo.ID, ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey), (int)configDataItemInfo.ItemType, configDataItemInfo.ItemType.ToString(), (int)configDataItemInfo.Rarity, configDataItemInfo.Rarity.ToString(), configDataItemInfo.Hidden ? "✔" : "✖");
 				if (num3 < num2)
 				{
-					CommandLineModule.Print(text);
+					CommandLineModule.Print(p2);
 				}
 				else
 				{
-					Debug.Log(text);
+					Debug.Log(p2);
 				}
 			}
 		}
@@ -369,57 +369,57 @@ public class CommandLineModuleOther : CommandLineModule
 		}
 	}
 
-	private void PlaySound(string[] _1)
+	private void PlaySound(string[] p1)
 	{
-		if (_1.Length != 3)
+		if (p1.Length != 3)
 		{
 			CommandLineModule.PrintWarning("使用'PlaySound'命令失败，缺少参数'soundEventName'");
 		}
 		else
 		{
-			AudioPlayUtility.PlaySoundIndependently(_1[2] ?? string.Empty);
+			AudioPlayUtility.PlaySoundIndependently(p1[2] ?? string.Empty);
 		}
 	}
 
-	private void PlayBGM(string[] _1)
+	private void PlayBGM(string[] p1)
 	{
-		if (_1.Length != 3)
+		if (p1.Length != 3)
 		{
 			CommandLineModule.PrintWarning("使用'PlayBGM'命令失败，缺少参数'backgroundMusicName'");
 		}
 		else
 		{
-			AudioPlayUtility.PlayBackGroundMusic(_1[2] ?? string.Empty);
+			AudioPlayUtility.PlayBackGroundMusic(p1[2] ?? string.Empty);
 		}
 	}
 
-	private void DelayWorldMapLoading(string[] _1)
+	private void DelayWorldMapLoading(string[] p1)
 	{
-		if (_1.Length != 3)
+		if (p1.Length != 3)
 		{
 			CommandLineModule.PrintWarning("使用'delayworldmaploading'命令失败，参数：0关闭，1开启");
 		}
 		else
 		{
-			WorldMapLoadState.s_delayLoadWorldMap = _1[2] == "1";
+			WorldMapLoadState.s_delayLoadWorldMap = p1[2] == "1";
 		}
 	}
 
-	private void DelayClosePeakArenaPanel(string[] _1)
+	private void DelayClosePeakArenaPanel(string[] p1)
 	{
-		if (_1.Length < 3)
+		if (p1.Length < 3)
 		{
 			CommandLineModule.PrintWarning("使用'delayclosepeakarenapanel'命令失败，参数1：0关闭，1开启；参数2（可选）:notfix");
 			return;
 		}
-		PeakArenaUITask.s_gmDelayClosePeakArenaPanel = ((_1[2] == "1") ? 1 : 0);
-		if (_1.Length == 4 && _1[3] == "notfix")
+		PeakArenaUITask.s_gmDelayClosePeakArenaPanel = ((p1[2] == "1") ? 1 : 0);
+		if (p1.Length == 4 && p1[3] == "notfix")
 		{
 			PeakArenaUITask.s_gmDelayClosePeakArenaPanel |= 2;
 		}
 	}
 
-	private void TianDiZhanJiResetPlayVideo(string[] _1)
+	private void TianDiZhanJiResetPlayVideo(string[] p1)
 	{
 		int activityId = TianDiZhanJiUtils.GetActivityId();
 		TianDiZhanJiUtils.ClearRecord(activityId);

@@ -10,10 +10,10 @@ public class WayPointChapterState
 
 	public WorldChapterState m_preState;
 
-	public WayPointChapterState(int _1, WorldChapterState _1, WorldChapterState _1)
+	public WayPointChapterState(int p1, WorldChapterState p2, WorldChapterState p3)
 	{
-		m_chapterId = _1;
-		m_state = _1;
-		m_preState = _1;
+		m_chapterId = p1;
+		m_state = p3;
+		m_preState = p2;
 	}
 }

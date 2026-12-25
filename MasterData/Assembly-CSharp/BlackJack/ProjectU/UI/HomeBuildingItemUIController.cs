@@ -61,23 +61,23 @@ public class HomeBuildingItemUIController : UIControllerBase
 
 	public event Action<HomeBuildingType> EventOnItemClick;
 
-	public void ShowItem(BuildingSlotSetting _1)
+	public void ShowItem(BuildingSlotSetting p1)
 	{
-		BuildingType = _1.BuildType;
-		SlotSetting = _1;
-		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(BuildingType);
+		BuildingType = p1.BuildType;
+		SlotSetting = p1;
+		m_homeBuilding = GameStaticVar.gamePlayer._0024bce<HomeBuilding>(BuildingType);
 		if (m_homeBuilding != null)
 		{
 			m_homeBuildingCfg = m_homeBuilding.GetConfig();
 		}
 		else
 		{
-			m_homeBuildingCfg = HomeUtility.GetHomeBuildingCfgByType(_1.BuildType);
+			m_homeBuildingCfg = HomeUtility.GetHomeBuildingCfgByType(p1.BuildType);
 		}
 		ShowInternal();
 	}
 
-	public void Tick(float _1, Camera _1)
+	public void Tick(float p1, Camera p2)
 	{
 		if (m_homeBuilding != null)
 		{
@@ -91,12 +91,12 @@ public class HomeBuildingItemUIController : UIControllerBase
 				ShowInternal();
 			}
 		}
-		UpdateItemPos(_1, _1);
+		UpdateItemPos(p1, p2);
 	}
 
-	public void UpdateItemPos(float _1, Camera _1)
+	public void UpdateItemPos(float p1, Camera p2)
 	{
-		if (SlotSetting == null || _1 == null)
+		if (SlotSetting == null || p2 == null)
 		{
 			return;
 		}
@@ -106,7 +106,7 @@ public class HomeBuildingItemUIController : UIControllerBase
 			vector = SlotSetting.HudRoot().position + new Vector3(0f, 1.78f, 0f);
 		}
 		Vector3 vector2;
-		if (_1 != 0f)
+		if (p1 != 0f)
 		{
 			float num = 0.02f;
 			float num2 = 0.001f;
@@ -120,7 +120,7 @@ public class HomeBuildingItemUIController : UIControllerBase
 						m_lerptimer = 0.2f;
 					}
 					vector2 = Vector3.Lerp(m_lastposition, vector, 0.2f);
-					m_lerptimer -= _1;
+					m_lerptimer -= p1;
 				}
 				else
 				{
@@ -144,7 +144,7 @@ public class HomeBuildingItemUIController : UIControllerBase
 			vector2 = vector;
 		}
 		m_lastposition = vector2;
-		Vector3 position = _1.WorldToViewportPoint(vector2);
+		Vector3 position = p2.WorldToViewportPoint(vector2);
 		Camera componentInParent = gameObject.GetComponentInParent<Camera>();
 		if (!(componentInParent == null))
 		{
@@ -165,19 +165,19 @@ public class HomeBuildingItemUIController : UIControllerBase
 	private void ShowInternal()
 	{
 		m_numText.text = string.Empty;
-		m_nameText.text = ConfigDataUtils._0024MGb(m_homeBuildingCfg.BuildingNameStrKey);
-		m_bubbleGroup.SetActiveSafely(_1: false);
-		m_newImage.SetActiveSafely(_1: false);
+		m_nameText.text = ConfigDataUtils._0024Shb(m_homeBuildingCfg.BuildingNameStrKey);
+		m_bubbleGroup.SetActiveSafely(p2: false);
+		m_newImage.SetActiveSafely(p2: false);
 		bool flag = HomeUtility.IsEntryBuildingType(BuildingType);
-		string text = "Normal";
-		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
+		string p = "Normal";
+		DateTime p2 = GameStaticVar.gamePlayer._0024PUd();
 		if (m_homeBuilding == null)
 		{
-			m_uiStateCtrl.SetToUIStateExtra(text);
+			m_uiStateCtrl.SetToUIStateExtra(p);
 			return;
 		}
 		ConfigDataHomeBuildingLevelInfo levelConfInfo = m_homeBuilding.GetConfig().GetLevelConfInfo(m_homeBuilding.GetLevel());
-		int  = 0;
+		int p3 = 0;
 		if (!flag)
 		{
 			int level = m_homeBuilding.Level;
@@ -186,31 +186,31 @@ public class HomeBuildingItemUIController : UIControllerBase
 			switch (state)
 			{
 			case HomeBuildingState.InLevelUp:
-				text = "TimeLeft";
+				p = "TimeLeft";
 				SetTimeTxt();
 				break;
 			case HomeBuildingState.LevelUpTimeEnd:
-				text = "LevelUp";
+				p = "LevelUp";
 				break;
 			default:
 			{
-				text = "Normal";
-				if (level != m_homeBuilding.GetMaxLevel() && levelConfInfo != null && GameStaticVar.gamePlayer._0024abe(m_homeBuilding.GetId(), out var _))
+				p = "Normal";
+				if (level != m_homeBuilding.GetMaxLevel() && levelConfInfo != null && GameStaticVar.gamePlayer._0024cce(m_homeBuilding.GetId(), out var _))
 				{
-					text = "Update";
+					p = "Update";
 				}
 				break;
 			}
 			}
 			m_preState = state;
-			if (m_homeBuilding.GetLevel() == 0 && levelConfInfo != null && m_homeBuilding.GetState(dateTime) != HomeBuildingState.LevelUpTimeEnd && GameStaticVar.gamePlayer._0024aPD(levelConfInfo.Conditions, out ))
+			if (m_homeBuilding.GetLevel() == 0 && levelConfInfo != null && m_homeBuilding.GetState(p2) != HomeBuildingState.LevelUpTimeEnd && GameStaticVar.gamePlayer._0024cQD(levelConfInfo.Conditions, out p3))
 			{
 				m_bubbleGroup.SetToUIStateExtra("Point");
-				m_imageIcon.sprite = AssetUtility.GetSprite(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_HomeTipBubbleDefault));
+				m_imageIcon.sprite = AssetUtility.GetSprite(ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_HomeTipBubbleDefault));
 				m_numText.text = "";
 			}
 		}
-		m_uiStateCtrl.SetToUIStateExtra(text, false, false);
+		m_uiStateCtrl.SetToUIStateExtra(p, p2: false, p3: false);
 		ShowOtherView();
 	}
 
@@ -218,7 +218,7 @@ public class HomeBuildingItemUIController : UIControllerBase
 	{
 		if (m_homeBuilding.BuildingType == HomeBuildingType.HomeBuildingType_Store && m_homeBuilding.GetLevel() > 0 && StoreUITask.HasNewGood(StoreId.StoreId_HomeJournalStore))
 		{
-			m_newImage.SetActiveSafely(_1: true);
+			m_newImage.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -229,8 +229,8 @@ public class HomeBuildingItemUIController : UIControllerBase
 			m_timeLeftText.text = string.Empty;
 			return;
 		}
-		TimeSpan timeSpan = m_homeBuilding.LevelUpEndTime - GameStaticVar.playerContext.GetCurrServerTime();
-		m_timeLeftText.text = UIUtility.TimeSpanToStringDay2(timeSpan);
+		TimeSpan p = m_homeBuilding.LevelUpEndTime - GameStaticVar.playerContext.GetCurrServerTime();
+		m_timeLeftText.text = UIUtility.TimeSpanToStringDay2(p);
 	}
 
 	private void OnItemClick()

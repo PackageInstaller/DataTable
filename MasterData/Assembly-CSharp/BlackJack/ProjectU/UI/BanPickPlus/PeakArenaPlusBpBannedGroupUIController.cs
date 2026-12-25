@@ -22,10 +22,10 @@ public class PeakArenaPlusBpBannedGroupUIController : UIControllerBase
 		m_bannedHeroUIPool.Setup(m_heroItemProto, m_heroItemRoot);
 	}
 
-	public void UpdateBannedHeroUI(List<int> _1)
+	public void UpdateBannedHeroUI(List<int> p1)
 	{
 		m_bannedHeroUIPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			m_bannedHeroUIPool.Allocate().UpdateHeroItem(item);
 		}

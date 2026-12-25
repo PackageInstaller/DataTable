@@ -13,20 +13,20 @@ internal sealed class TaiWuXiShuaiMainCatchNodeUIController : TaiWuXiShuaiMainNo
 		m_effectActor?.Init();
 	}
 
-	protected override void RefreshInternal(TaiWuXiShuaiMainNodeViewData _1, TaiWuXiShuaiMainNodeDisplayState _1, bool _1)
+	protected override void RefreshInternal(TaiWuXiShuaiMainNodeViewData p1, TaiWuXiShuaiMainNodeDisplayState p2, bool p3)
 	{
 		if (m_effectActor == null)
 		{
 			return;
 		}
-		if (_1 == TaiWuXiShuaiMainNodeDisplayState.Empty)
+		if (p2 == TaiWuXiShuaiMainNodeDisplayState.Empty)
 		{
 			m_effectActor.SetDisableColor();
 			m_effectActor.Pause();
 			return;
 		}
 		m_effectActor.SetNormalColor();
-		if (_1 == TaiWuXiShuaiMainNodeDisplayState.LowCount)
+		if (p2 == TaiWuXiShuaiMainNodeDisplayState.LowCount)
 		{
 			m_effectActor.Pause();
 		}

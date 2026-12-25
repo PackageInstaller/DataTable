@@ -62,9 +62,9 @@ public class FaBaoSlotIconUIController : UIControllerBase
 
 	public ScrollItemBaseUIController ScrollItemCtrl => m_scrollItemCtrl;
 
-	public static FaBaoSlotIconUIController CreateItemIcon(Transform _1)
+	public static FaBaoSlotIconUIController CreateItemIcon(Transform p1)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_faBaoSoulSlotBigIconPrefab), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_faBaoSoulSlotBigIconPrefab), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		return GameObjectUtility.AddControllerToGameObject<FaBaoSlotIconUIController>(gameObject);
@@ -79,13 +79,13 @@ public class FaBaoSlotIconUIController : UIControllerBase
 		}
 	}
 
-	public void ShowItem(int _1, FaBaoActor _1)
+	public void ShowItem(int p1, FaBaoActor p2)
 	{
 		CleanCache();
-		m_slotId = _1;
-		m_faBaoActor = _1;
-		m_slotConf = ConfigDataLoader.Instance.GetConfigDataFaBaoSoulSlotInfo(_1);
-		m_slotInfo = _1._0024wNC(_1, out m_soulType);
+		m_slotId = p1;
+		m_faBaoActor = p2;
+		m_slotConf = ConfigDataLoader.Instance.GetConfigDataFaBaoSoulSlotInfo(p1);
+		m_slotInfo = p2._0024UOC(p1, out m_soulType);
 		if (m_slotInfo != null)
 		{
 			m_confLinbao = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(m_slotInfo.LinbaoId);
@@ -93,81 +93,81 @@ public class FaBaoSlotIconUIController : UIControllerBase
 		ShowInternal();
 	}
 
-	public void ShowItem(FaBaoLinbaoHandBookInfo _1, ConfigDataFaBaoLinbaoInfo _1)
+	public void ShowItem(FaBaoLinbaoHandBookInfo p1, ConfigDataFaBaoLinbaoInfo p2)
 	{
 		CleanCache();
-		m_bookInfo = _1;
-		m_confLinbao = _1;
-		m_numberGroup.SetActiveSafely(_1: true);
+		m_bookInfo = p1;
+		m_confLinbao = p2;
+		m_numberGroup.SetActiveSafely(p2: true);
 		m_panelState.SetToUIStateExtra("Normal");
-		m_subscriptImage.SetActiveSafely(_1: false);
-		ShowNewImage(_1: false);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ID);
+		m_subscriptImage.SetActiveSafely(p2: false);
+		ShowNewImage(p1: false);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2.ID);
 		if (configDataItemInfo != null)
 		{
 			m_icon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		}
-		int linbaoLevel = FaBaoUtility.GetLinbaoLevel(_1.ID, _1.LinbaoHandbookId);
+		int linbaoLevel = FaBaoUtility.GetLinbaoLevel(p2.ID, p2.LinbaoHandbookId);
 		m_text.text = UIUtility.GetChineseNumbers(linbaoLevel);
-		if (_1 != null && _1.FaBaoId != 0)
+		if (p1 != null && p1.FaBaoId != 0)
 		{
-			ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_1.FaBaoId);
+			ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(p1.FaBaoId);
 			if (!string.IsNullOrEmpty(configDataFaBaoInfo.SmallIcon))
 			{
-				m_subscriptImage.SetActiveSafely(_1: true);
+				m_subscriptImage.SetActiveSafely(p2: true);
 				m_subscriptImage.sprite = AssetUtility.GetSprite(configDataFaBaoInfo.SmallIcon);
 			}
 		}
 	}
 
-	public void ShowItem(int _1)
+	public void ShowItem(int p1)
 	{
-		ConfigDataFaBaoLinbaoInfo configDataFaBaoLinbaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(_1);
+		ConfigDataFaBaoLinbaoInfo configDataFaBaoLinbaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(p1);
 		ShowItem(null, configDataFaBaoLinbaoInfo);
-		ShowFrame(_1: false);
+		ShowFrame(p1: false);
 	}
 
 	public void ShowAddState()
 	{
-		m_numberGroup.SetActiveSafely(_1: false);
-		m_subscriptImage.SetActiveSafely(_1: false);
-		ShowFrame(_1: false);
+		m_numberGroup.SetActiveSafely(p2: false);
+		m_subscriptImage.SetActiveSafely(p2: false);
+		ShowFrame(p1: false);
 		m_panelState.SetToUIStateExtra("Add");
 	}
 
 	public void ShowNorState()
 	{
-		m_numberGroup.SetActiveSafely(_1: false);
-		m_subscriptImage.SetActiveSafely(_1: false);
+		m_numberGroup.SetActiveSafely(p2: false);
+		m_subscriptImage.SetActiveSafely(p2: false);
 		m_panelState.SetToUIStateExtra("EmptyPattern");
-		ShowFrame(_1: false);
+		ShowFrame(p1: false);
 	}
 
-	public void ShowNewImage(bool _1)
+	public void ShowNewImage(bool p1)
 	{
-		m_newImage.SetActiveSafely(_1);
+		m_newImage.SetActiveSafely(p1);
 	}
 
 	public void ShowLockState()
 	{
-		m_numberGroup.SetActiveSafely(_1: false);
-		m_subscriptImage.SetActiveSafely(_1: false);
+		m_numberGroup.SetActiveSafely(p2: false);
+		m_subscriptImage.SetActiveSafely(p2: false);
 		m_panelState.SetToUIStateExtra("EmptyWithIconAndLock");
 	}
 
-	public void RegisterItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemClick = _1;
+		m_scrollItemCtrl.EventOnUIItemClick = p1;
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemNeedFill = _1;
+		m_scrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
-	public void ShowFrame(bool _1)
+	public void ShowFrame(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -190,26 +190,26 @@ public class FaBaoSlotIconUIController : UIControllerBase
 		if (!IsUnlock)
 		{
 			m_panelState.SetToUIStateExtra((m_soulType == FaBaoSoulType.FaBaoSoulType_Point) ? "EmptyWithIconAndLock" : "EmptyWithLock");
-			m_numberGroup.SetActiveSafely(_1: false);
+			m_numberGroup.SetActiveSafely(p2: false);
 			if (!string.IsNullOrEmpty(m_slotConf.SlotIcon) && m_soulType == FaBaoSoulType.FaBaoSoulType_Point)
 			{
 				m_icon.sprite = AssetUtility.GetSprite(m_slotConf.SlotIcon);
 			}
 			bool flag = false;
-			flag = GameStaticVar.gamePlayer._0024hSD(m_faBaoActor, m_slotConf.GetLinbaoSlotExtInfo().PreCondInfoList, out var _);
+			flag = GameStaticVar.gamePlayer._0024jTD(m_faBaoActor, m_slotConf.GetLinbaoSlotExtInfo().PreCondInfoList, out var _);
 			m_panelState.SetToUIStateExtra(flag ? "Gray" : "EmptyWithLock");
 		}
 	}
 
 	private void ShowInternal()
 	{
-		gameObject.SetActiveSafely(_1: true);
-		m_selectImage.SetActiveSafely(_1: false);
-		m_subscriptImage.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: true);
+		m_selectImage.SetActiveSafely(p2: false);
+		m_subscriptImage.SetActiveSafely(p2: false);
 		if (!IsUnlock)
 		{
 			m_panelState.SetToUIStateExtra((m_soulType == FaBaoSoulType.FaBaoSoulType_Point) ? "EmptyWithIconAndLock" : "EmptyWithLock");
-			m_numberGroup.SetActiveSafely(_1: false);
+			m_numberGroup.SetActiveSafely(p2: false);
 			if (!string.IsNullOrEmpty(m_slotConf.SlotIcon) && m_soulType == FaBaoSoulType.FaBaoSoulType_Point)
 			{
 				m_icon.sprite = AssetUtility.GetSprite(m_slotConf.SlotIcon);
@@ -225,10 +225,10 @@ public class FaBaoSlotIconUIController : UIControllerBase
 		{
 			m_icon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		}
-		ConfigDataFaBaoInfo configDataFaBaoInfo = m_faBaoActor._0024Dpd();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = m_faBaoActor._0024Fqd();
 		if (configDataFaBaoInfo != null && string.IsNullOrEmpty(configDataFaBaoInfo.SmallIcon))
 		{
-			m_subscriptImage.SetActiveSafely(_1: true);
+			m_subscriptImage.SetActiveSafely(p2: true);
 			m_subscriptImage.sprite = AssetUtility.GetSprite(configDataFaBaoInfo.SmallIcon);
 		}
 		m_text.text = UIUtility.GetChineseNumbers(linbaoLevel);

@@ -8,7 +8,7 @@ public abstract class RiftReviewDataSectionBase : DataSection
 
 	public List<RiftReviewAchievementDialogueInfo> m_achievementDialogInfos = new List<RiftReviewAchievementDialogueInfo>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_RiftReview;
 	}

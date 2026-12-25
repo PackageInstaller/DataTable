@@ -36,20 +36,20 @@ public class TianDiZhanJiStoryReviewItemUIController : UIControllerBase
 		GetComponent<PoolObject>().EventOnScrollCellIndex += ScrollCellIndex;
 	}
 
-	public void RefreshView(TianDiZhanJiStoryReviewItemData _1)
+	public void RefreshView(TianDiZhanJiStoryReviewItemData p1)
 	{
-		m_data = _1;
+		m_data = p1;
 		if (m_data != null)
 		{
-			m_rootStateCtrl.SetToUIStateExtra(_1.isLocked ? "Lock" : "Normal", true);
-			if (!_1.isLocked)
+			m_rootStateCtrl.SetToUIStateExtra(p1.isLocked ? "Lock" : "Normal", p2: true);
+			if (!p1.isLocked)
 			{
-				m_contentTxt.text = _1.content;
+				m_contentTxt.text = p1.content;
 			}
 		}
 	}
 
-	private void OnReviewBtnClick(UIControllerBase _1)
+	private void OnReviewBtnClick(UIControllerBase p1)
 	{
 		if (EventOnReviewBtnClick != null)
 		{
@@ -57,9 +57,9 @@ public class TianDiZhanJiStoryReviewItemUIController : UIControllerBase
 		}
 	}
 
-	private void ScrollCellIndex(int _1)
+	private void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnUIItemUpdate != null)
 		{
 			EventOnUIItemUpdate(this);

@@ -82,20 +82,20 @@ public class HuanShouJieJinCenterUICtrl : UIControllerBase
 
 	public event Action<SBSectHuanShouCrystalPlanInfo, int> EventOnPlateIndexClick;
 
-	public void SetBelongTask(HuanShouJieJinUITask _1)
+	public void SetBelongTask(HuanShouJieJinUITask p1)
 	{
-		m_belongTask = _1;
+		m_belongTask = p1;
 	}
 
-	public void UpdatePanel(SBSectHuanShouCrystalPlanInfo _1, HuanShouListUITask.E_HuanShouType _1)
+	public void UpdatePanel(SBSectHuanShouCrystalPlanInfo p1, HuanShouListUITask.E_HuanShouType p2)
 	{
-		m_huanShouPlate = _1;
+		m_huanShouPlate = p1;
 		if (m_huanShouPlate == null)
 		{
 			Debug.LogError("in HuanShouJieJinCenterUICtrl, get plate error !!!");
 			return;
 		}
-		m_huanShouType = _1;
+		m_huanShouType = p2;
 		ShowInternal();
 	}
 
@@ -108,8 +108,8 @@ public class HuanShouJieJinCenterUICtrl : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_pool.Setup(m_iconGroupMain, m_layoutGroupMain);
-		m_iconGroupMain.SetActiveSafely(_1: false);
-		m_iconGroupTotal.SetActiveSafely(_1: false);
+		m_iconGroupMain.SetActiveSafely(p2: false);
+		m_iconGroupTotal.SetActiveSafely(p2: false);
 	}
 
 	private void ShowInternal()
@@ -134,34 +134,34 @@ public class HuanShouJieJinCenterUICtrl : UIControllerBase
 		m_text.text = configDataSBSectHuanShouCrystalPlateInfo.FeatureTermStr;
 		m_plateCenterCtrl.SetIndexSel(m_index);
 		m_descriptionPanel.SetToUIStateExtra("Normal");
-		List<SBSectHuanShouCrystalPlanInfo> list = GameStaticVar.gamePlayer._0024ude().FindAll((SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo) => sBSectHuanShouCrystalPlanInfo?._0024Ylb() ?? false);
+		List<SBSectHuanShouCrystalPlanInfo> list = GameStaticVar.gamePlayer._0024CEe().FindAll((SBSectHuanShouCrystalPlanInfo p1) => p1?._0024Emb() ?? false);
 		m_regroupButton.SetActiveSafely(list.Count > 1 && m_huanShouType == HuanShouListUITask.E_HuanShouType.List);
 		ShowActiveCond();
 		m_buffGroup.SetToUIStateExtra(flag ? "Normal" : "Gray");
-		m_activateSwitchState.SetToUIStateExtra("Inactivate", true);
+		m_activateSwitchState.SetToUIStateExtra("Inactivate", p2: true);
 	}
 
-	public void ShowPlateActiveAni(bool _1)
+	public void ShowPlateActiveAni(bool p1)
 	{
-		if (HuanShouUtils.IsCrystalPlateActive(m_huanShouPlate) && !_1)
+		if (HuanShouUtils.IsCrystalPlateActive(m_huanShouPlate) && !p1)
 		{
 			m_activateSwitchState.SetToUIStateExtra("Activate");
 		}
 	}
 
-	private void OnClick(SBSectHuanShouCrystalPlanInfo _1, int _1)
+	private void OnClick(SBSectHuanShouCrystalPlanInfo p1, int p2)
 	{
-		m_index = _1;
-		m_plateCenterCtrl.SetIndexSel(_1);
+		m_index = p2;
+		m_plateCenterCtrl.SetIndexSel(p2);
 		if (EventOnPlateIndexClick != null)
 		{
-			EventOnPlateIndexClick(_1, _1);
+			EventOnPlateIndexClick(p1, p2);
 		}
-		long valueSafely = _1.SlotCrystalIdList.GetValueSafely(_1, 0L);
+		long valueSafely = p1.SlotCrystalIdList.GetValueSafely(p2, 0L);
 		if (valueSafely > 0)
 		{
-			SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = GameStaticVar.gamePlayer._0024Pde(valueSafely);
-			HuanShouCrystalTipUITask.StartUITask(m_belongTask.CurrentIntent, _1.PlanIdx, _1, sBSectHuanShouCrystalInstance, null, E_HuanShouCrystalTip.ShowBtn, m_plateCenterCtrl.gameObject);
+			SBSectHuanShouCrystalInstance p3 = GameStaticVar.gamePlayer._0024yee(valueSafely);
+			HuanShouCrystalTipUITask.StartUITask(m_belongTask.CurrentIntent, p1.PlanIdx, p2, p3, null, E_HuanShouCrystalTip.ShowBtn, m_plateCenterCtrl.gameObject);
 		}
 	}
 
@@ -181,16 +181,16 @@ public class HuanShouJieJinCenterUICtrl : UIControllerBase
 				m_allConds.Add(item);
 			}
 		}
-		m_pool.Deactive(_1: false);
+		m_pool.Deactive(p1: false);
 		foreach (ActiveCondition mainCond in m_mainConds)
 		{
-			bool  = false;
-			m_pool.Allocate(out , m_layoutGroupMain).ShowItem(mainCond, m_huanShouPlate);
+			bool p = false;
+			m_pool.Allocate(out p, m_layoutGroupMain).ShowItem(mainCond, m_huanShouPlate);
 		}
 		foreach (ActiveCondition allCond in m_allConds)
 		{
-			bool _2 = false;
-			m_pool.Allocate(out _2, m_layoutGroupTotal).ShowItem(allCond, m_huanShouPlate);
+			bool p2 = false;
+			m_pool.Allocate(out p2, m_layoutGroupTotal).ShowItem(allCond, m_huanShouPlate);
 		}
 		m_topGroup.SetToUIStateExtra((m_mainConds.Count == 0) ? "State1" : "Normal");
 	}

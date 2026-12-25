@@ -8,46 +8,46 @@ public class ActorBufBanlanceHp : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	public ActorBufBanlanceHp(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufBanlanceHp(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		List<BattleActorBase> list = new List<BattleActorBase>();
 		list.Add(m_owner);
 		int num = m_owner.GetHpPercent();
 		int num2 = 1;
-		foreach (BattleActorBase item in _0024JkC())
+		foreach (BattleActorBase item in _0024hlC())
 		{
 			num2++;
 			num += item.GetHpPercent();
 			list.Add(item);
 		}
-		Fix64 fix = new Fix64(num) / new Fix64(num2);
-		this._0024fU(fix, list, _1: false);
+		Fix64 p = new Fix64(num) / new Fix64(num2);
+		this._0024GU(p, list, p4: false);
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024RK(), _0024sK(), _0024SK());
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
 	private int _0024RK()

@@ -181,7 +181,7 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024Shb(EffectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -196,7 +196,7 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SecretNameStrKey
@@ -211,7 +211,7 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string SecretName => ConfigDataUtils._0024MGb(SecretNameStrKey);
+	public string SecretName => ConfigDataUtils._0024Shb(SecretNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string GetPathDescStrKey
@@ -226,7 +226,7 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string GetPathDesc => ConfigDataUtils._0024MGb(GetPathDescStrKey);
+	public string GetPathDesc => ConfigDataUtils._0024Shb(GetPathDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectOrganSurgeryInfo()
@@ -234,23 +234,23 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectOrganSurgeryInfo(ConfigDataSelfBuildSectOrganSurgeryInfo _1)
+	public ConfigDataSelfBuildSectOrganSurgeryInfo(ConfigDataSelfBuildSectOrganSurgeryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		State_ = _1.State_;
-		UnlockConditions_ = _1.UnlockConditions_.Clone();
-		StudyCost_ = _1.StudyCost_.Clone();
-		EffectType_ = _1.EffectType_;
-		Params_ = _1.Params_.Clone();
-		CategoryID_ = _1.CategoryID_;
-		IconPath_ = _1.IconPath_;
-		Rarity_ = _1.Rarity_;
-		EffectDescStrKey_ = _1.EffectDescStrKey_;
-		NameStrKey_ = _1.NameStrKey_;
-		SecretNameStrKey_ = _1.SecretNameStrKey_;
-		GetPathDescStrKey_ = _1.GetPathDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		State_ = p1.State_;
+		UnlockConditions_ = p1.UnlockConditions_.Clone();
+		StudyCost_ = p1.StudyCost_.Clone();
+		EffectType_ = p1.EffectType_;
+		Params_ = p1.Params_.Clone();
+		CategoryID_ = p1.CategoryID_;
+		IconPath_ = p1.IconPath_;
+		Rarity_ = p1.Rarity_;
+		EffectDescStrKey_ = p1.EffectDescStrKey_;
+		NameStrKey_ = p1.NameStrKey_;
+		SecretNameStrKey_ = p1.SecretNameStrKey_;
+		GetPathDescStrKey_ = p1.GetPathDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -260,75 +260,75 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectOrganSurgeryInfo);
+		return Equals(p1 as ConfigDataSelfBuildSectOrganSurgeryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectOrganSurgeryInfo _1)
+	public bool Equals(ConfigDataSelfBuildSectOrganSurgeryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (State != _1.State)
+		if (State != p1.State)
 		{
 			return false;
 		}
-		if (!UnlockConditions_.Equals(_1.UnlockConditions_))
+		if (!UnlockConditions_.Equals(p1.UnlockConditions_))
 		{
 			return false;
 		}
-		if (!StudyCost_.Equals(_1.StudyCost_))
+		if (!StudyCost_.Equals(p1.StudyCost_))
 		{
 			return false;
 		}
-		if (EffectType != _1.EffectType)
+		if (EffectType != p1.EffectType)
 		{
 			return false;
 		}
-		if (!Params_.Equals(_1.Params_))
+		if (!Params_.Equals(p1.Params_))
 		{
 			return false;
 		}
-		if (CategoryID != _1.CategoryID)
+		if (CategoryID != p1.CategoryID)
 		{
 			return false;
 		}
-		if (IconPath != _1.IconPath)
+		if (IconPath != p1.IconPath)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (EffectDescStrKey != _1.EffectDescStrKey)
+		if (EffectDescStrKey != p1.EffectDescStrKey)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (SecretNameStrKey != _1.SecretNameStrKey)
+		if (SecretNameStrKey != p1.SecretNameStrKey)
 		{
 			return false;
 		}
-		if (GetPathDescStrKey != _1.GetPathDescStrKey)
+		if (GetPathDescStrKey != p1.GetPathDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -392,64 +392,64 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (State != SBSectOrganSurgeryState.SBSectOrganSurgeryState_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)State);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)State);
 		}
-		UnlockConditions_.WriteTo(_1, _repeated_UnlockConditions_codec);
-		StudyCost_.WriteTo(_1, _repeated_StudyCost_codec);
+		UnlockConditions_.WriteTo(p1, _repeated_UnlockConditions_codec);
+		StudyCost_.WriteTo(p1, _repeated_StudyCost_codec);
 		if (EffectType != SBSectOrganSurgeryEffectType.SBSectOrganSurgeryEffectType_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)EffectType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)EffectType);
 		}
-		Params_.WriteTo(_1, _repeated_Params_codec);
+		Params_.WriteTo(p1, _repeated_Params_codec);
 		if (CategoryID != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CategoryID);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CategoryID);
 		}
 		if (IconPath.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(IconPath);
+			p1.WriteRawTag(74);
+			p1.WriteString(IconPath);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(80);
+			p1.WriteEnum((int)Rarity);
 		}
 		if (EffectDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(EffectDescStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(EffectDescStrKey);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(NameStrKey);
 		}
 		if (SecretNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(SecretNameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(SecretNameStrKey);
 		}
 		if (GetPathDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(GetPathDescStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(GetPathDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -508,24 +508,24 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectOrganSurgeryInfo _1)
+	public void MergeFrom(ConfigDataSelfBuildSectOrganSurgeryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.State != SBSectOrganSurgeryState.SBSectOrganSurgeryState_None)
+		if (p1.State != SBSectOrganSurgeryState.SBSectOrganSurgeryState_None)
 		{
-			State = _1.State;
+			State = p1.State;
 		}
 		if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockConditions_ = CommonFields.TempConditionInfos;
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 			if (UnlockConditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -537,12 +537,12 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 		}
 		if (StudyCost_ == CommonFields.DefaultItemInfos)
 		{
 			StudyCost_ = CommonFields.TempItemInfos;
-			StudyCost_.Add(_1.StudyCost_);
+			StudyCost_.Add(p1.StudyCost_);
 			if (StudyCost_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -554,16 +554,16 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			StudyCost_.Add(_1.StudyCost_);
+			StudyCost_.Add(p1.StudyCost_);
 		}
-		if (_1.EffectType != SBSectOrganSurgeryEffectType.SBSectOrganSurgeryEffectType_None)
+		if (p1.EffectType != SBSectOrganSurgeryEffectType.SBSectOrganSurgeryEffectType_None)
 		{
-			EffectType = _1.EffectType;
+			EffectType = p1.EffectType;
 		}
 		if (Params_ == CommonFields.DefaultInts)
 		{
 			Params_ = CommonFields.TempInts;
-			Params_.Add(_1.Params_);
+			Params_.Add(p1.Params_);
 			if (Params_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -575,61 +575,61 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			Params_.Add(_1.Params_);
+			Params_.Add(p1.Params_);
 		}
-		if (_1.CategoryID != 0)
+		if (p1.CategoryID != 0)
 		{
-			CategoryID = _1.CategoryID;
+			CategoryID = p1.CategoryID;
 		}
-		if (_1.IconPath.Length != 0)
+		if (p1.IconPath.Length != 0)
 		{
-			IconPath = _1.IconPath;
+			IconPath = p1.IconPath;
 		}
-		if (_1.Rarity != Rarity.Rarity_None)
+		if (p1.Rarity != Rarity.Rarity_None)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
-		if (_1.EffectDescStrKey.Length != 0)
+		if (p1.EffectDescStrKey.Length != 0)
 		{
-			EffectDescStrKey = _1.EffectDescStrKey;
+			EffectDescStrKey = p1.EffectDescStrKey;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.SecretNameStrKey.Length != 0)
+		if (p1.SecretNameStrKey.Length != 0)
 		{
-			SecretNameStrKey = _1.SecretNameStrKey;
+			SecretNameStrKey = p1.SecretNameStrKey;
 		}
-		if (_1.GetPathDescStrKey.Length != 0)
+		if (p1.GetPathDescStrKey.Length != 0)
 		{
-			GetPathDescStrKey = _1.GetPathDescStrKey;
+			GetPathDescStrKey = p1.GetPathDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				State_ = (SBSectOrganSurgeryState)_1.ReadEnum();
+				State_ = (SBSectOrganSurgeryState)p1.ReadEnum();
 				break;
 			case 34u:
 				if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockConditions_ = CommonFields.TempConditionInfos;
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 					if (UnlockConditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -641,14 +641,14 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 				}
 				break;
 			case 42u:
 				if (StudyCost_ == CommonFields.DefaultItemInfos)
 				{
 					StudyCost_ = CommonFields.TempItemInfos;
-					StudyCost_.AddEntriesFrom(_1, _repeated_StudyCost_codec);
+					StudyCost_.AddEntriesFrom(p1, _repeated_StudyCost_codec);
 					if (StudyCost_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -660,18 +660,18 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					StudyCost_.AddEntriesFrom(_1, _repeated_StudyCost_codec);
+					StudyCost_.AddEntriesFrom(p1, _repeated_StudyCost_codec);
 				}
 				break;
 			case 48u:
-				EffectType_ = (SBSectOrganSurgeryEffectType)_1.ReadEnum();
+				EffectType_ = (SBSectOrganSurgeryEffectType)p1.ReadEnum();
 				break;
 			case 56u:
 			case 58u:
 				if (Params_ == CommonFields.DefaultInts)
 				{
 					Params_ = CommonFields.TempInts;
-					Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+					Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 					if (Params_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -683,29 +683,29 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+					Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 				}
 				break;
 			case 64u:
-				CategoryID = _1.ReadInt32();
+				CategoryID = p1.ReadInt32();
 				break;
 			case 74u:
-				IconPath = string.Intern(_1.ReadString());
+				IconPath = string.Intern(p1.ReadString());
 				break;
 			case 80u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 90u:
-				EffectDescStrKey = string.Intern(_1.ReadString());
+				EffectDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				SecretNameStrKey = string.Intern(_1.ReadString());
+				SecretNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				GetPathDescStrKey = string.Intern(_1.ReadString());
+				GetPathDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

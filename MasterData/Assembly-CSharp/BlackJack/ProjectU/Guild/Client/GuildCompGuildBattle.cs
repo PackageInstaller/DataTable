@@ -15,11 +15,11 @@ public class GuildCompGuildBattle : GuildCompGuildBattleBase, IGuildCompGuildBat
 
 	private IGuildContextEnv m_contextEnv;
 
-	public GuildCompGuildBattle(IGuildCompOwner _1, IGuildGuildBattleDataContainer _1, IGuildContextEnv _1)
-		: base(_1, _1)
+	public GuildCompGuildBattle(IGuildCompOwner p1, IGuildGuildBattleDataContainer p2, IGuildContextEnv p3)
+		: base(p1, p2)
 	{
-		m_dc = _1;
-		m_contextEnv = _1;
+		m_dc = p2;
+		m_contextEnv = p3;
 	}
 
 	public override bool Init()
@@ -28,8 +28,8 @@ public class GuildCompGuildBattle : GuildCompGuildBattleBase, IGuildCompGuildBat
 		{
 			return false;
 		}
-		m_compExpeditionTeam = m_owner._0024McC() as IGuildCompExpeditionTeam;
-		m_compBattlePve = m_owner._0024ncC() as IGuildCompBattlePve;
+		m_compExpeditionTeam = m_owner._0024HdC() as IGuildCompExpeditionTeam;
+		m_compBattlePve = m_owner._0024idC() as IGuildCompBattlePve;
 		return true;
 	}
 
@@ -42,84 +42,84 @@ public class GuildCompGuildBattle : GuildCompGuildBattleBase, IGuildCompGuildBat
 		return true;
 	}
 
-	public void OnGuildBattleApplyAck(bool _1)
+	public void OnGuildBattleApplyAck(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
-			m_dc.SetIsAutoApply(false, false);
+			m_dc.SetIsAutoApply(p1: false, p2: false);
 		}
 		else
 		{
-			m_dc.SetIsApply(_1: true);
+			m_dc.SetIsApply(p1: true);
 		}
 	}
 
-	public void OnGuildBattleSetAutoApplyAck(bool _1, bool _1)
+	public void OnGuildBattleSetAutoApplyAck(bool p1, bool p2)
 	{
-		m_dc.SetIsAutoApply(_1, _1);
+		m_dc.SetIsAutoApply(p1, p2);
 	}
 
-	public void OnGuildBattleSetDefFormationInfoAck(GuildBattleDefFormationSimpleInfo _1)
+	public void OnGuildBattleSetDefFormationInfoAck(GuildBattleDefFormationSimpleInfo p1)
 	{
-		m_dc.SetSingleDefFormation(_1);
+		m_dc.SetSingleDefFormation(p1);
 	}
 
-	public void OnGuildBattleDefFormationInfoGetAck(ulong _1, GuildBattleAttackIndexInfo _1, List<GuildBattleDefFormationSimpleInfo> _1)
+	public void OnGuildBattleDefFormationInfoGetAck(ulong p1, GuildBattleAttackIndexInfo p2, List<GuildBattleDefFormationSimpleInfo> p3)
 	{
-		m_dc.SetGroupMemberDefFormation(_1, _1, _1);
+		m_dc.SetGroupMemberDefFormation(p1, p2, p3);
 	}
 
-	public void OnGuildBattleResetDefFormationInfoAck(int _1)
+	public void OnGuildBattleResetDefFormationInfoAck(int p1)
 	{
-		m_dc.ResetDefFormation(_1);
+		m_dc.ResetDefFormation(p1);
 	}
 
-	public void OnGuildBattleSwapDefFormationIndexAck(int _1, int _1)
+	public void OnGuildBattleSwapDefFormationIndexAck(int p1, int p2)
 	{
-		m_dc.SwapDefFormationIndex(_1, _1);
+		m_dc.SwapDefFormationIndex(p1, p2);
 	}
 
-	public void OnGuildBattleOrderDefFormationAck(List<GuildBattleDefFormationSimpleInfo> _1)
+	public void OnGuildBattleOrderDefFormationAck(List<GuildBattleDefFormationSimpleInfo> p1)
 	{
-		m_dc.SetDefFormation(_1);
+		m_dc.SetDefFormation(p1);
 	}
 
-	public void OnGuildBattleAttackFormationFinishAck(string _1, int _1, List<int> _1, GuildBattleAttackFormationFinishInterfaceInfo _1)
+	public void OnGuildBattleAttackFormationFinishAck(string p1, int p2, List<int> p3, GuildBattleAttackFormationFinishInterfaceInfo p4)
 	{
-		if (_1 != null)
+		if (p4 != null)
 		{
-			_1.Score = _1;
-			m_dc.AddScore(_1);
-			m_compExpeditionTeam.UseExpeditionTeam(_1.TeamIdx, _1, _1);
-			m_compMembersBase._0024MBC(_1, _1);
+			p4.Score = p2;
+			m_dc.AddScore(p2);
+			m_compExpeditionTeam.UseExpeditionTeam(p4.TeamIdx, p3, p1);
+			m_compMembersBase._0024HCC(p1, p2);
 		}
 	}
 
-	public void OnGuildBattlePVEFinishAck(string _1, int _1, List<int> _1, GuildBattlePVEFinishInterfaceInfo _1)
+	public void OnGuildBattlePVEFinishAck(string p1, int p2, List<int> p3, GuildBattlePVEFinishInterfaceInfo p4)
 	{
-		if (_1 != null)
+		if (p4 != null)
 		{
-			_1.Score = _1;
-			m_dc.AddScore(_1);
-			m_compExpeditionTeam.UseExpeditionTeam(_1.TeamIdx, _1, _1);
-			m_compBattlePve.UpdatePveLevelGroupId(_1.LibraryId, _1.NextLevelGroupId);
-			m_compMembersBase._0024MBC(_1, _1);
+			p4.Score = p2;
+			m_dc.AddScore(p2);
+			m_compExpeditionTeam.UseExpeditionTeam(p4.TeamIdx, p3, p1);
+			m_compBattlePve.UpdatePveLevelGroupId(p4.LibraryId, p4.NextLevelGroupId);
+			m_compMembersBase._0024HCC(p1, p2);
 		}
 	}
 
-	public void OnGuildBattleUrgeAttackAck(string _1)
+	public void OnGuildBattleUrgeAttackAck(string p1)
 	{
-		m_compMembersBase._0024NBC(_1);
+		m_compMembersBase._0024ICC(p1);
 	}
 
 	public void OnGuildBattleAutoUrgeAttackAck()
 	{
-		m_compMembersBase._0024oBC();
+		m_compMembersBase._0024jCC();
 	}
 
-	public void OnGuildBattleSetAttackInstructionAck(ulong _1, int _1)
+	public void OnGuildBattleSetAttackInstructionAck(ulong p1, int p2)
 	{
-		m_dc.SetAttackInstruction(_1, _1);
+		m_dc.SetAttackInstruction(p1, p2);
 	}
 
 	public GuildBattleEntityStaticInfo GetGuildBattleEntityStaticInfo()
@@ -147,84 +147,84 @@ public class GuildCompGuildBattle : GuildCompGuildBattleBase, IGuildCompGuildBat
 		return GetGuildBattleEntityDynamicInfo().GroupInfo.GroupId != -1;
 	}
 
-	public override bool CanGuildBattleApply(string _1, bool _1, out int _1)
+	public override bool CanGuildBattleApply(string p1, bool p2, out int p3)
 	{
-		if (!base.CanGuildBattleApply(_1, _1, out _1))
+		if (!base.CanGuildBattleApply(p1, p2, out p3))
 		{
 			return false;
 		}
-		if (GetGuildBattleEntityStaticInfo().ApplyInfo.IsApply == _1)
+		if (GetGuildBattleEntityStaticInfo().ApplyInfo.IsApply == p2)
 		{
-			if (_1)
+			if (p2)
 			{
-				_1 = 8114;
+				p3 = 8114;
 				return false;
 			}
-			_1 = 8113;
+			p3 = 8113;
 			return false;
 		}
 		return true;
 	}
 
-	public override bool CanGuildBattleSetAutoApply(string _1, bool _1, out int _1)
+	public override bool CanGuildBattleSetAutoApply(string p1, bool p2, out int p3)
 	{
-		if (!base.CanGuildBattleSetAutoApply(_1, _1, out _1))
+		if (!base.CanGuildBattleSetAutoApply(p1, p2, out p3))
 		{
 			return false;
 		}
-		if (GetGuildBattleEntityStaticInfo().ApplyInfo.IsAutoApply == _1)
+		if (GetGuildBattleEntityStaticInfo().ApplyInfo.IsAutoApply == p2)
 		{
-			_1 = 8116;
+			p3 = 8116;
 			return false;
 		}
 		return true;
 	}
 
-	public bool CanGuildBattleSetDefFormationAtIndex(string _1, int _1, out int _1)
+	public bool CanGuildBattleSetDefFormationAtIndex(string p1, int p2, out int p3)
 	{
-		_1 = 0;
+		p3 = 0;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildBattleDefFormationCount);
-		if (_1 < 0 || _1 >= configDataConfigableConstInt)
+		if (p2 < 0 || p2 >= configDataConfigableConstInt)
 		{
-			_1 = 8122;
+			p3 = 8122;
 			return false;
 		}
 		GuildBattleEntityDefFormationInfo formationInfo = GetGuildBattleEntityDynamicInfo().FormationInfo;
-		if (_1 >= formationInfo.ClientFormationList.Count)
+		if (p2 >= formationInfo.ClientFormationList.Count)
 		{
-			_1 = 8122;
+			p3 = 8122;
 			return false;
 		}
-		GuildBattleDefFormationSimpleInfo guildBattleDefFormationSimpleInfo = formationInfo.ClientFormationList.get_Item(_1);
-		if (guildBattleDefFormationSimpleInfo != null && guildBattleDefFormationSimpleInfo.DeployerSummary.UserId != _1)
+		GuildBattleDefFormationSimpleInfo guildBattleDefFormationSimpleInfo = formationInfo.ClientFormationList.get_Item(p2);
+		if (guildBattleDefFormationSimpleInfo != null && guildBattleDefFormationSimpleInfo.DeployerSummary.UserId != p1)
 		{
-			_1 = 8123;
+			p3 = 8123;
 			return false;
 		}
 		foreach (GuildBattleDefFormationSimpleInfo clientFormation in formationInfo.ClientFormationList)
 		{
-			if (clientFormation != null && clientFormation.DeployerSummary.UserId == _1 && clientFormation.Index != _1)
+			if (clientFormation != null && clientFormation.DeployerSummary.UserId == p1 && clientFormation.Index != p2)
 			{
-				_1 = 8126;
+				p3 = 8126;
 				return false;
 			}
 		}
 		return true;
 	}
 
-	public bool CanGuildBattleSimulateAttackFormationStart(int _1, out int _1)
+	public bool CanGuildBattleSimulateAttackFormationStart(int p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 		GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = GetGuildBattleEntityDynamicInfo();
 		if (guildBattleEntityDynamicInfo.GroupInfo.GroupId == -1)
 		{
-			_1 = 8113;
+			p2 = 8113;
 			return false;
 		}
 		List<GuildBattleDefFormationSimpleInfo> clientFormationList = guildBattleEntityDynamicInfo.FormationInfo.ClientFormationList;
-		if (_1 < 0 || _1 >= clientFormationList.Count || clientFormationList.get_Item(_1) == null)
+		if (p1 < 0 || p1 >= clientFormationList.Count || clientFormationList.get_Item(p1) == null)
 		{
-			_1 = 8124;
+			p2 = 8124;
 			return false;
 		}
 		return true;
@@ -235,14 +235,14 @@ public class GuildCompGuildBattle : GuildCompGuildBattleBase, IGuildCompGuildBat
 		return m_dc.GetAllBattleReports();
 	}
 
-	public void OnGuildBattlePveSweepAck(string _1, int _1, int _1, int _1, int _1)
+	public void OnGuildBattlePveSweepAck(string p1, int p2, int p3, int p4, int p5)
 	{
-		if (_1 != 0)
+		if (p5 != 0)
 		{
-			m_dc.AddScore(_1);
+			m_dc.AddScore(p5);
 		}
-		m_compExpeditionTeam.UseExpeditionTeamBySweep(_1, _1);
-		m_compBattlePve.UpdatePveLevelGroupId(_1, _1);
-		m_compMembersBase._0024MBC(_1, _1);
+		m_compExpeditionTeam.UseExpeditionTeamBySweep(p2, p1);
+		m_compBattlePve.UpdatePveLevelGroupId(p3, p4);
+		m_compMembersBase._0024HCC(p1, p5);
 	}
 }

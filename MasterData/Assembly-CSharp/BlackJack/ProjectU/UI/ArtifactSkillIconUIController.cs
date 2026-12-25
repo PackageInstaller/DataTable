@@ -46,18 +46,18 @@ public sealed class ArtifactSkillIconUIController : UIControllerBase
 
 	public bool IsSel { get; private set; }
 
-	public void ShowItem(int _1, ConfigDataDivineWeaponEnhanceUnitLevelInfo _1, bool _1, int _1)
+	public void ShowItem(int p1, ConfigDataDivineWeaponEnhanceUnitLevelInfo p2, bool p3, int p4)
 	{
-		ConfUnitLevelInfo = _1;
-		CharId = _1;
-		CurLevel = _1;
-		IsSel = _1;
+		ConfUnitLevelInfo = p2;
+		CharId = p1;
+		CurLevel = p4;
+		IsSel = p3;
 		ShowInternal();
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		IsSel = _1;
+		IsSel = p1;
 		UpdateUIState();
 	}
 
@@ -80,7 +80,7 @@ public sealed class ArtifactSkillIconUIController : UIControllerBase
 
 	private void UpdateUIState()
 	{
-		m_stateCtrl.SetToUIStateExtra("Normal", true);
+		m_stateCtrl.SetToUIStateExtra("Normal", p2: true);
 		m_selectedImage.SetActiveSafely(IsSel);
 		int curLevel = CurLevel;
 		m_activeImage.SetActiveSafely(curLevel == ConfUnitLevelInfo.Level);

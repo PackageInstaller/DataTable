@@ -17,10 +17,10 @@ public class TravelDispatchUIParam
 
 	public TravelWayPointViewBillboardSetting ViewSetting => WayPoint.m_viewSetting;
 
-	public TravelDispatchUIParam(TravelWayPointView _1, string _1, int _1 = 1)
+	public TravelDispatchUIParam(TravelWayPointView p1, string p2, int p3 = 1)
 	{
-		WayPoint = _1;
-		FromUI = _1;
-		EnterPage = ((_1 != 1 && _1 != 2) ? 1 : _1);
+		WayPoint = p1;
+		FromUI = p2;
+		EnterPage = ((p3 != 1 && p3 != 2) ? 1 : p3);
 	}
 }

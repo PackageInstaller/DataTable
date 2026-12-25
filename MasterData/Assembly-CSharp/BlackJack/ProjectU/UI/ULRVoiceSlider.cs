@@ -10,9 +10,9 @@ public class ULRVoiceSlider : Slider
 
 	public event Action EventOnPointUp;
 
-	public override void OnPointerDown(PointerEventData _1)
+	public override void OnPointerDown(PointerEventData p1)
 	{
-		base.OnPointerDown(_1);
+		base.OnPointerDown(p1);
 		Debug.Log("ULRVoiceSlider.OnPointerDown");
 		if (EventOnPointDown != null)
 		{
@@ -20,10 +20,10 @@ public class ULRVoiceSlider : Slider
 		}
 	}
 
-	public override void OnPointerUp(PointerEventData _1)
+	public override void OnPointerUp(PointerEventData p1)
 	{
 		Debug.Log("ULRVoiceSlider.OnPointerUp");
-		base.OnPointerUp(_1);
+		base.OnPointerUp(p1);
 		if (EventOnPointUp != null)
 		{
 			EventOnPointUp();

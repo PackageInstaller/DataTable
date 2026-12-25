@@ -75,13 +75,13 @@ public sealed class SelectCardUIOpenCtrl : UIControllerBase, IPointerClickHandle
 		ResetState();
 		m_bDrawOver = false;
 		m_bDrawBegin = false;
-		m_StarGroup.SetActiveSafely(_1: true);
-		m_skipBtn.SetActiveSafely(_1: false);
-		m_drawImg.SetActiveSafely(_1: false);
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		m_StarGroup.SetActiveSafely(p2: true);
+		m_skipBtn.SetActiveSafely(p2: false);
+		m_drawImg.SetActiveSafely(p2: false);
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: true);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
@@ -176,20 +176,20 @@ public sealed class SelectCardUIOpenCtrl : UIControllerBase, IPointerClickHandle
 		mDrawObjects.Clear();
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
 		if (Input.touchCount <= 1 && !m_bDrawOver)
 		{
-			BeginDrawStar(_1);
+			BeginDrawStar(p1);
 		}
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		if (!m_bDrawOver && m_bDrawBegin)
 		{
-			EndDrawStar(_1);
-			m_skipBtn.SetActiveSafely(_1: true);
+			EndDrawStar(p1);
+			m_skipBtn.SetActiveSafely(p2: true);
 			if (mOnDragEnd != null)
 			{
 				mOnDragEnd();
@@ -197,21 +197,21 @@ public sealed class SelectCardUIOpenCtrl : UIControllerBase, IPointerClickHandle
 		}
 	}
 
-	public void SetDragCallback(Action _1)
+	public void SetDragCallback(Action p1)
 	{
-		mOnDragEnd = _1;
+		mOnDragEnd = p1;
 	}
 
-	public void SetOnSkipCallback(Action<bool> _1)
+	public void SetOnSkipCallback(Action<bool> p1)
 	{
-		mOnSkip = _1;
+		mOnSkip = p1;
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 		if (!m_bDrawOver && m_bDrawBegin)
 		{
-			UpdateDrawStar(_1);
+			UpdateDrawStar(p1);
 		}
 	}
 
@@ -220,14 +220,14 @@ public sealed class SelectCardUIOpenCtrl : UIControllerBase, IPointerClickHandle
 		UpdateTouch();
 	}
 
-	private void BeginDrawStar(PointerEventData _1)
+	private void BeginDrawStar(PointerEventData p1)
 	{
 		ResetState();
 		mDrawObjects.Clear();
 		mDrawStars.Clear();
 		mDrawLines.Clear();
-		mLastDrawPos = _1.position;
-		mLastDrawVel = _1.delta;
+		mLastDrawPos = p1.position;
+		mLastDrawVel = p1.delta;
 		if (mLastDrawVel.sqrMagnitude < 0.01f)
 		{
 			mLastDrawVel = new Vector2(1f, 0f);
@@ -235,54 +235,54 @@ public sealed class SelectCardUIOpenCtrl : UIControllerBase, IPointerClickHandle
 		mDrawStarCount = 0;
 		mCurLine = null;
 		m_bDrawBegin = true;
-		m_StarGroup.SetActiveSafely(_1: false);
+		m_StarGroup.SetActiveSafely(p2: false);
 		Singleton<SDKProxy>.Instance.Event(125);
 	}
 
-	private void UpdateDrawStar(PointerEventData _1)
+	private void UpdateDrawStar(PointerEventData p1)
 	{
 		if (mDrawStarCount >= starcount)
 		{
 			return;
 		}
 		bool flag = mDrawStarCount == 0;
-		if (!flag && (_1.position - mLastDrawPos).sqrMagnitude > 15000f && Math.Abs(Vector2.Angle(_1.delta, mLastDrawVel)) > 30f)
+		if (!flag && (p1.position - mLastDrawPos).sqrMagnitude > 15000f && Math.Abs(Vector2.Angle(p1.delta, mLastDrawVel)) > 30f)
 		{
 			flag = true;
 		}
 		if (flag)
 		{
-			DrawStar(_1.position);
+			DrawStar(p1.position);
 			mDrawStarCount++;
 			if (mDrawStarCount > 1)
 			{
 				if (mCurLine == null)
 				{
-					DrawLine(mLastDrawPos, _1.position);
+					DrawLine(mLastDrawPos, p1.position);
 				}
 				else
 				{
-					SetLine(mCurLine, mLastDrawPos, _1.position);
+					SetLine(mCurLine, mLastDrawPos, p1.position);
 				}
 				mCurLine = null;
-				mLastDrawVel = _1.position - mLastDrawPos;
+				mLastDrawVel = p1.position - mLastDrawPos;
 			}
-			mLastDrawPos = _1.position;
+			mLastDrawPos = p1.position;
 		}
 		else if (mDrawStarCount > 0)
 		{
 			if (mCurLine == null)
 			{
-				mCurLine = DrawLine(mLastDrawPos, _1.position);
+				mCurLine = DrawLine(mLastDrawPos, p1.position);
 			}
 			else
 			{
-				SetLine(mCurLine, mLastDrawPos, _1.position);
+				SetLine(mCurLine, mLastDrawPos, p1.position);
 			}
 		}
 	}
 
-	private void EndDrawStar(PointerEventData _1)
+	private void EndDrawStar(PointerEventData p1)
 	{
 		BeginStarMove();
 		m_bDrawOver = true;
@@ -292,29 +292,29 @@ public sealed class SelectCardUIOpenCtrl : UIControllerBase, IPointerClickHandle
 	{
 		for (int i = 0; i < mDrawLines.Count; i++)
 		{
-			mDrawLines.get_Item(i).SetActiveSafely(_1: false);
+			mDrawLines.get_Item(i).SetActiveSafely(p2: false);
 		}
 		Vector2 vector = m_centergo.localPosition;
 		for (int j = 0; j < mDrawStars.Count; j++)
 		{
 			Transform transtomove = mDrawStars.get_Item(j).transform;
-			DOTween.To(() => transtomove.localPosition, (Vector3 localPosition) =>
+			DOTween.To(() => transtomove.localPosition, (Vector3 p1) =>
 			{
-				transtomove.localPosition = localPosition;
+				transtomove.localPosition = p1;
 			}, vector, 1.4f).OnComplete(() =>
 			{
 			});
 		}
 	}
 
-	private void DrawStar(Vector2 _1)
+	private void DrawStar(Vector2 p1)
 	{
 		GameObject objectFromPool = m_drawPool.GetObjectFromPool(starpoolname);
 		if (objectFromPool != null)
 		{
 			mDrawObjects.Add(objectFromPool);
 			mDrawStars.Add(objectFromPool);
-			RectTransformUtility.ScreenPointToLocalPointInRectangle(transform as RectTransform, _1, SceneManager.Instance.m_uiSceneGroup1Camera, out var localPoint);
+			RectTransformUtility.ScreenPointToLocalPointInRectangle(transform as RectTransform, p1, SceneManager.Instance.m_uiSceneGroup1Camera, out var localPoint);
 			objectFromPool.transform.SetParent(transform);
 			objectFromPool.transform.localPosition = localPoint;
 			float num = (float)(Time.frameCount % 10 - 5) / 12f;
@@ -322,7 +322,7 @@ public sealed class SelectCardUIOpenCtrl : UIControllerBase, IPointerClickHandle
 		}
 	}
 
-	private GameObject DrawLine(Vector2 _1, Vector2 _1)
+	private GameObject DrawLine(Vector2 p1, Vector2 p2)
 	{
 		GameObject objectFromPool = m_drawPool.GetObjectFromPool(linepoolname);
 		if (objectFromPool != null)
@@ -330,16 +330,16 @@ public sealed class SelectCardUIOpenCtrl : UIControllerBase, IPointerClickHandle
 			mDrawObjects.Add(objectFromPool);
 			mDrawLines.Add(objectFromPool);
 			objectFromPool.transform.SetParent(transform);
-			SetLine(objectFromPool, _1, _1);
+			SetLine(objectFromPool, p1, p2);
 		}
 		return objectFromPool;
 	}
 
-	public void SetLine(GameObject _1, Vector2 _1, Vector2 _1)
+	public void SetLine(GameObject p1, Vector2 p2, Vector2 p3)
 	{
-		Vector3 position = SceneManager.Instance.m_uiSceneGroup1Camera.ScreenToWorldPoint(new Vector3(_1.x, _1.y, 5f));
-		Vector3 position2 = SceneManager.Instance.m_uiSceneGroup1Camera.ScreenToWorldPoint(new Vector3(_1.x, _1.y, 5f));
-		LineRenderer componentInChildren = _1.GetComponentInChildren<LineRenderer>();
+		Vector3 position = SceneManager.Instance.m_uiSceneGroup1Camera.ScreenToWorldPoint(new Vector3(p2.x, p2.y, 5f));
+		Vector3 position2 = SceneManager.Instance.m_uiSceneGroup1Camera.ScreenToWorldPoint(new Vector3(p3.x, p3.y, 5f));
+		LineRenderer componentInChildren = p1.GetComponentInChildren<LineRenderer>();
 		if (componentInChildren != null && componentInChildren.positionCount >= 2)
 		{
 			componentInChildren.useWorldSpace = true;
@@ -348,7 +348,7 @@ public sealed class SelectCardUIOpenCtrl : UIControllerBase, IPointerClickHandle
 		}
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if (m_bDrawOver)
 		{

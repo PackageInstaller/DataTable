@@ -152,25 +152,25 @@ public class ToggleEx : Toggle
 		DoStateTransition(SelectionState.Disabled, false);
 	}
 
-	public void SetIsOn(bool _1)
+	public void SetIsOn(bool p1)
 	{
-		m_preIsOn = !_1;
-		OnValueChanged(_1);
+		m_preIsOn = !p1;
+		OnValueChanged(p1);
 	}
 
-	public virtual void SetBaseColorList(Dictionary<GameObject, Color> _1)
+	public virtual void SetBaseColorList(Dictionary<GameObject, Color> p1)
 	{
-		m_baseColorList = _1;
+		m_baseColorList = p1;
 	}
 
-	protected override void DoStateTransition(SelectionState _1, bool _1)
+	protected override void DoStateTransition(SelectionState p1, bool p2)
 	{
-		base.DoStateTransition(_1, _1);
+		base.DoStateTransition(p1, p2);
 		if (!gameObject.activeInHierarchy)
 		{
 			return;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case SelectionState.Normal:
 		case SelectionState.Highlighted:
@@ -200,18 +200,18 @@ public class ToggleEx : Toggle
 		SetToggleComponentColor(m_disableStateColorList);
 	}
 
-	protected void SetToggleComponentColor(List<Color> _1)
+	protected void SetToggleComponentColor(List<Color> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		for (int i = 0; i < m_toggleComponent.Count && i < _1.Count; i++)
+		for (int i = 0; i < m_toggleComponent.Count && i < p1.Count; i++)
 		{
 			GameObject gameObject = m_toggleComponent.get_Item(i);
 			if (!(gameObject == null))
 			{
-				SetGameObjectColor(gameObject, _1.get_Item(i));
+				SetGameObjectColor(gameObject, p1.get_Item(i));
 			}
 		}
 	}
@@ -229,23 +229,23 @@ public class ToggleEx : Toggle
 		}
 	}
 
-	protected Color GetBaseStateColor(GameObject _1, int _1)
+	protected Color GetBaseStateColor(GameObject p1, int p2)
 	{
 		Color value = Color.clear;
-		if (m_baseColorList.TryGetValue(_1, out value))
+		if (m_baseColorList.TryGetValue(p1, out value))
 		{
 			return value;
 		}
-		if (_1 >= m_normalStateColorList.Count)
+		if (p2 >= m_normalStateColorList.Count)
 		{
 			return Color.clear;
 		}
-		return m_normalStateColorList.get_Item(_1);
+		return m_normalStateColorList.get_Item(p2);
 	}
 
-	protected void ShowOrHideObjectWhenIsOnChanged(bool _1)
+	protected void ShowOrHideObjectWhenIsOnChanged(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			if (m_offStateHideObjectList != null)
 			{
@@ -295,14 +295,14 @@ public class ToggleEx : Toggle
 		}
 	}
 
-	protected void SetObjectColorWhenIsOnChanged(List<ColorDesc> _1)
+	protected void SetObjectColorWhenIsOnChanged(List<ColorDesc> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		Dictionary<GameObject, Color> dictionary = new Dictionary<GameObject, Color>();
-		foreach (ColorDesc item in _1)
+		foreach (ColorDesc item in p1)
 		{
 			if (item.go != null)
 			{
@@ -313,13 +313,13 @@ public class ToggleEx : Toggle
 		SetBaseColorList(dictionary);
 	}
 
-	protected void PlayTweenListWhenIsOnChanged(List<TweenMain> _1)
+	protected void PlayTweenListWhenIsOnChanged(List<TweenMain> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (TweenMain item in _1)
+		foreach (TweenMain item in p1)
 		{
 			if (item != null)
 			{
@@ -353,32 +353,32 @@ public class ToggleEx : Toggle
 		ShowOrHideObjectWhenIsOnChanged(isOn);
 	}
 
-	protected void SetGameObjectColor(GameObject _1, Color _1)
+	protected void SetGameObjectColor(GameObject p1, Color p2)
 	{
-		if (_1 == Color.clear)
+		if (p2 == Color.clear)
 		{
 			return;
 		}
-		Image component = _1.GetComponent<Image>();
+		Image component = p1.GetComponent<Image>();
 		if (component != null)
 		{
-			component.color = _1;
+			component.color = p2;
 			return;
 		}
-		Text component2 = _1.GetComponent<Text>();
+		Text component2 = p1.GetComponent<Text>();
 		if (component2 != null)
 		{
-			component2.color = _1;
+			component2.color = p2;
 		}
 	}
 
-	public override void OnPointerClick(PointerEventData _1)
+	public override void OnPointerClick(PointerEventData p1)
 	{
 		if (OnClickBefore == null || OnClickBefore())
 		{
-			bool flag = isOn;
-			base.OnPointerClick(_1);
-			NotifyUserValueChanged(flag);
+			bool p2 = isOn;
+			base.OnPointerClick(p1);
+			NotifyUserValueChanged(p2);
 			if (!ProhibitAudio)
 			{
 				PlayClickSound();
@@ -386,16 +386,16 @@ public class ToggleEx : Toggle
 		}
 	}
 
-	public override void OnSubmit(BaseEventData _1)
+	public override void OnSubmit(BaseEventData p1)
 	{
-		bool flag = isOn;
-		base.OnSubmit(_1);
-		NotifyUserValueChanged(flag);
+		bool p2 = isOn;
+		base.OnSubmit(p1);
+		NotifyUserValueChanged(p2);
 	}
 
-	private void NotifyUserValueChanged(bool _1)
+	private void NotifyUserValueChanged(bool p1)
 	{
-		if (_1 != isOn && EventOnUserValueChanged != null)
+		if (p1 != isOn && EventOnUserValueChanged != null)
 		{
 			EventOnUserValueChanged(isOn);
 		}
@@ -403,10 +403,10 @@ public class ToggleEx : Toggle
 
 	protected void PlayClickSound()
 	{
-		string text = ((PressedAudioName.Length != 0) ? PressedAudioName : AudioUtil.GetDefaultToggleClickSoundName());
+		string p = ((PressedAudioName.Length != 0) ? PressedAudioName : AudioUtil.GetDefaultToggleClickSoundName());
 		if (WwiseAudioManager != null)
 		{
-			WwiseAudioManager.PlayUISound(text, gameObject);
+			WwiseAudioManager.PlayUISound(p, gameObject);
 		}
 	}
 
@@ -415,13 +415,13 @@ public class ToggleEx : Toggle
 		return "";
 	}
 
-	protected void OnValueChanged(bool _1)
+	protected void OnValueChanged(bool p1)
 	{
-		if (m_preIsOn != _1)
+		if (m_preIsOn != p1)
 		{
-			m_preIsOn = _1;
-			ShowOrHideObjectWhenIsOnChanged(_1);
-			if (_1)
+			m_preIsOn = p1;
+			ShowOrHideObjectWhenIsOnChanged(p1);
+			if (p1)
 			{
 				SetObjectColorWhenIsOnChanged(m_onStateColorList);
 				PlayTweenListWhenIsOnChanged(m_onStateTweenList);

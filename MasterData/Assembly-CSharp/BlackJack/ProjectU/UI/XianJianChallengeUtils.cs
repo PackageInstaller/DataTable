@@ -19,7 +19,7 @@ public static class XianJianChallengeUtils
 
 	public static int GetEntryId()
 	{
-		return GameStaticVar.gamePlayer._0024vTd();
+		return GameStaticVar.gamePlayer._0024xUd();
 	}
 
 	public static BossChallengeEntryInfo GetBossChallengeEntryInfo()
@@ -28,7 +28,7 @@ public static class XianJianChallengeUtils
 		int entryId = GetEntryId();
 		if (entryId != 0)
 		{
-			result = GameStaticVar.gamePlayer._0024UTd(entryId);
+			result = GameStaticVar.gamePlayer._0024WUd(entryId);
 		}
 		return result;
 	}
@@ -39,20 +39,20 @@ public static class XianJianChallengeUtils
 		return ConfigDataLoader.Instance.GetConfigDataBossChallengeEntryInfo(entryId);
 	}
 
-	public static int GetBossChallegneOpen(ref bool _1, ref DateTime _1)
+	public static int GetBossChallegneOpen(ref bool p1, ref DateTime p2)
 	{
 		int num = GetEntryId();
-		_1 = DateTime.MinValue;
+		p2 = DateTime.MinValue;
 		if (num == 0)
 		{
-			_1 = false;
+			p1 = false;
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 			foreach (KeyValuePair<int, ConfigDataBossChallengeEntryInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBossChallengeEntryInfo())
 			{
 				DateTime dateTime = DateTime.Parse(item.Value.StartTimeStr);
 				if (currServerTime <= dateTime)
 				{
-					_1 = dateTime;
+					p2 = dateTime;
 					num = item.Key;
 					break;
 				}
@@ -60,62 +60,62 @@ public static class XianJianChallengeUtils
 		}
 		else
 		{
-			_1 = true;
+			p1 = true;
 		}
 		return num;
 	}
 
-	public static void GetChallengeInfo(ref List<ConfigDataBossChallengeInfo> _1)
+	public static void GetChallengeInfo(ref List<ConfigDataBossChallengeInfo> p1)
 	{
 		int entryId = GetEntryId();
-		_1.Clear();
+		p1.Clear();
 		foreach (KeyValuePair<int, ConfigDataBossChallengeInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBossChallengeInfo())
 		{
 			if (item.Value.EntryId == entryId)
 			{
-				_1.Add(item.Value);
+				p1.Add(item.Value);
 			}
 		}
 	}
 
-	public static void GetRewardInfos(ref List<ConfigDataBossChallengeRewardInfo> _1)
+	public static void GetRewardInfos(ref List<ConfigDataBossChallengeRewardInfo> p1)
 	{
 		int entryId = GetEntryId();
-		_1.Clear();
+		p1.Clear();
 		foreach (KeyValuePair<int, ConfigDataBossChallengeRewardInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBossChallengeRewardInfo())
 		{
 			if (item.Value.EntryId == entryId)
 			{
-				_1.Add(item.Value);
+				p1.Add(item.Value);
 			}
 		}
-		_1.Sort((ConfigDataBossChallengeRewardInfo configDataBossChallengeRewardInfo2, ConfigDataBossChallengeRewardInfo configDataBossChallengeRewardInfo) => configDataBossChallengeRewardInfo.ID - configDataBossChallengeRewardInfo2.ID);
+		p1.Sort((ConfigDataBossChallengeRewardInfo configDataBossChallengeRewardInfo2, ConfigDataBossChallengeRewardInfo configDataBossChallengeRewardInfo) => configDataBossChallengeRewardInfo.ID - configDataBossChallengeRewardInfo2.ID);
 	}
 
-	public static void ShowInternalChar(int _1, GameObject _1)
+	public static void ShowInternalChar(int p1, GameObject p2)
 	{
-		Image image = GameObjectUtility.FindChildComponent<Image>(_1, "QualityBG", _1: false);
-		Image image2 = GameObjectUtility.FindChildComponent<Image>(_1, "HeadIcon", _1: false);
-		Image image3 = GameObjectUtility.FindChildComponent<Image>(_1, "HeadDi", _1: false);
-		Image image4 = GameObjectUtility.FindChildComponent<Image>(_1, "DiBG", _1: false);
-		image.SetActiveSafely(_1: false);
-		image2.SetActiveSafely(_1: false);
-		image3.SetActiveSafely(_1: false);
-		image4.SetActiveSafely(_1: false);
-		if (_1 == 0 || _1 == null)
+		Image image = GameObjectUtility.FindChildComponent<Image>(p2, "QualityBG", p3: false);
+		Image p3 = GameObjectUtility.FindChildComponent<Image>(p2, "HeadIcon", p3: false);
+		Image p4 = GameObjectUtility.FindChildComponent<Image>(p2, "HeadDi", p3: false);
+		Image p5 = GameObjectUtility.FindChildComponent<Image>(p2, "DiBG", p3: false);
+		image.SetActiveSafely(p2: false);
+		p3.SetActiveSafely(p2: false);
+		p4.SetActiveSafely(p2: false);
+		p5.SetActiveSafely(p2: false);
+		if (p1 == 0 || p2 == null)
 		{
-			image3.SetActiveSafely(_1: true);
-			image4.SetActiveSafely(_1: true);
+			p4.SetActiveSafely(p2: true);
+			p5.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			image.SetActiveSafely(_1: true);
-			image2.SetActiveSafely(_1: true);
-			UIUtility.SetSmallHeadIcon(image2, image, _1);
+			image.SetActiveSafely(p2: true);
+			p3.SetActiveSafely(p2: true);
+			UIUtility.SetSmallHeadIcon(p3, image, p1);
 		}
 	}
 
-	public static void UpdateChallengeRedPoint(bool _1 = false)
+	public static void UpdateChallengeRedPoint(bool p1 = false)
 	{
 		bool flag = false;
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
@@ -123,32 +123,32 @@ public static class XianJianChallengeUtils
 		{
 			return;
 		}
-		bool _2 = false;
-		DateTime _3 = DateTime.MaxValue;
-		int bossChallegneOpen = GetBossChallegneOpen(ref _2, ref _3);
+		bool p2 = false;
+		DateTime p3 = DateTime.MaxValue;
+		int bossChallegneOpen = GetBossChallegneOpen(ref p2, ref p3);
 		int dayOfYear = playerContext.GetCurrServerTime().DayOfYear;
-		int num = bossChallegneOpen;
-		int _4 = 0;
-		if (!_2)
+		int p4 = bossChallegneOpen;
+		int p5 = 0;
+		if (!p2)
 		{
 			flag = false;
 		}
-		else if (playerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BossChallengeBattle, num, out _4))
+		else if (playerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BossChallengeBattle, p4, out p5))
 		{
-			if (_4 == 0)
+			if (p5 == 0)
 			{
 				flag = true;
 			}
-			if (!_1)
+			if (!p1)
 			{
-				flag = _4 != dayOfYear;
+				flag = p5 != dayOfYear;
 			}
 		}
 		else
 		{
 			flag = true;
 		}
-		Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_XIANJIAN_BOSS), flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024WPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_XIANJIAN_BOSS), flag ? 1 : 0);
 	}
 
 	public static void AddExchangeItemNew()
@@ -156,73 +156,73 @@ public static class XianJianChallengeUtils
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		if (playerContext != null)
 		{
-			bool  = false;
-			DateTime _2 = DateTime.MaxValue;
-			int bossChallegneOpen = GetBossChallegneOpen(ref , ref _2);
-			int _3 = 0;
-			int num = bossChallegneOpen;
+			bool p = false;
+			DateTime p2 = DateTime.MaxValue;
+			int bossChallegneOpen = GetBossChallegneOpen(ref p, ref p2);
+			int p3 = 0;
+			int p4 = bossChallegneOpen;
 			int dayOfYear = playerContext.GetCurrServerTime().DayOfYear;
-			if (playerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BossChallengeBattle, num, out _3))
+			if (playerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BossChallengeBattle, p4, out p3))
 			{
-				playerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_BossChallengeBattle, num);
-				playerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BossChallengeBattle, num, dayOfYear);
+				playerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_BossChallengeBattle, p4);
+				playerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_BossChallengeBattle, p4, dayOfYear);
 			}
 			else
 			{
-				playerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BossChallengeBattle, num, dayOfYear);
+				playerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_BossChallengeBattle, p4, dayOfYear);
 			}
-			Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_XIANJIAN_BOSS), 0);
+			Singleton<RedPointSystem>.Instance._0024WPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_XIANJIAN_BOSS), 0);
 		}
 	}
 
-	public static bool CheckXianJianChallenge(bool _1)
+	public static bool CheckXianJianChallenge(bool p1)
 	{
-		bool _2 = false;
-		DateTime _3 = DateTime.MaxValue;
-		GetBossChallegneOpen(ref _2, ref _3);
-		if (!_2)
+		bool p2 = false;
+		DateTime p3 = DateTime.MaxValue;
+		GetBossChallegneOpen(ref p2, ref p3);
+		if (!p2)
 		{
-			if (_1)
+			if (p1)
 			{
-				if (_3 == DateTime.MinValue)
+				if (p3 == DateTime.MinValue)
 				{
 					TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 				}
 				else
 				{
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BOSSChallengeUnlock), _3.Month, _3.Day));
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_BOSSChallengeUnlock), p3.Month, p3.Day));
 				}
 			}
 			return false;
 		}
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_BossChallengeBattle, _1) || UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_BossChallenge, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_BossChallengeBattle, p1) || UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_BossChallenge, p1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static UITaskBase StartXianJianChallenge(UIIntent _1, int _1)
+	public static UITaskBase StartXianJianChallenge(UIIntent p1, int p2)
 	{
-		ConfigDataBossChallengeEntryInfo configDataBossChallengeEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeEntryInfo(_1);
+		ConfigDataBossChallengeEntryInfo configDataBossChallengeEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeEntryInfo(p2);
 		if (configDataBossChallengeEntryInfo == null)
 		{
 			return null;
 		}
-		if (GetEntryId() == _1)
+		if (GetEntryId() == p2)
 		{
-			return XianJianChallengeUITask.StartUITask(_1);
+			return XianJianChallengeUITask.StartUITask(p1);
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		DateTime dateTime = DateTime.Parse(configDataBossChallengeEntryInfo.StartTimeStr);
 		DateTime dateTime2 = DateTime.Parse(configDataBossChallengeEntryInfo.EndTimeStr);
 		if (currServerTime < dateTime)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BossChallengeOpenTip), dateTime.Year, dateTime.Month, dateTime.Day));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_BossChallengeOpenTip), dateTime.Year, dateTime.Month, dateTime.Day));
 		}
 		else if (currServerTime >= dateTime2)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BossChallengeEndTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_BossChallengeEndTip));
 		}
 		return null;
 	}
@@ -238,22 +238,22 @@ public static class XianJianChallengeUtils
 		return configDataBossChallengeEntryInfo.EquipSeparatorType;
 	}
 
-	public static bool IsDialogOrScenePlayed(int _1, BossPerformanceEnum _1)
+	public static bool IsDialogOrScenePlayed(int p1, BossPerformanceEnum p2)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return true;
 		}
-		string arg = GameStaticVar.gamePlayer._0024ojD();
-		return PlayerPrefs.GetInt($"BOSSBATTLE_{arg}_{_1}_{_1}", 0) == 1;
+		string arg = GameStaticVar.gamePlayer._0024qkD();
+		return PlayerPrefs.GetInt($"BOSSBATTLE_{arg}_{p2}_{p1}", 0) == 1;
 	}
 
-	public static void SetDialogOrSceneIsPlayed(int _1, BossPerformanceEnum _1)
+	public static void SetDialogOrSceneIsPlayed(int p1, BossPerformanceEnum p2)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			string arg = GameStaticVar.gamePlayer._0024ojD();
-			PlayerPrefs.SetInt($"BOSSBATTLE_{arg}_{_1}_{_1}", 1);
+			string arg = GameStaticVar.gamePlayer._0024qkD();
+			PlayerPrefs.SetInt($"BOSSBATTLE_{arg}_{p2}_{p1}", 1);
 			PlayerPrefs.Save();
 		}
 	}
@@ -265,18 +265,18 @@ public static class XianJianChallengeUtils
 		{
 			return false;
 		}
-		bool  = false;
-		DateTime _2 = DateTime.MaxValue;
-		int bossChallegneOpen = GetBossChallegneOpen(ref , ref _2);
-		if (!)
+		bool p = false;
+		DateTime p2 = DateTime.MaxValue;
+		int bossChallegneOpen = GetBossChallegneOpen(ref p, ref p2);
+		if (!p)
 		{
 			return false;
 		}
 		int bossChallengeTopScoreReward = GetBossChallengeTopScoreReward();
-		int _3 = 0;
-		if (playerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BossChallengeScoreReward, bossChallegneOpen, out _3))
+		int p3 = 0;
+		if (playerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BossChallengeScoreReward, bossChallegneOpen, out p3))
 		{
-			return bossChallengeTopScoreReward > _3;
+			return bossChallengeTopScoreReward > p3;
 		}
 		return bossChallengeTopScoreReward > 0;
 	}
@@ -288,17 +288,17 @@ public static class XianJianChallengeUtils
 		{
 			return;
 		}
-		bool  = false;
-		DateTime _2 = DateTime.MaxValue;
-		int bossChallegneOpen = GetBossChallegneOpen(ref , ref _2);
-		if ()
+		bool p = false;
+		DateTime p2 = DateTime.MaxValue;
+		int bossChallegneOpen = GetBossChallegneOpen(ref p, ref p2);
+		if (p)
 		{
 			int bossChallengeTopScoreReward = GetBossChallengeTopScoreReward();
-			int _3 = 0;
-			if (!playerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BossChallengeScoreReward, bossChallegneOpen, out _3) || _3 != bossChallengeTopScoreReward)
+			int p3 = 0;
+			if (!playerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BossChallengeScoreReward, bossChallegneOpen, out p3) || p3 != bossChallengeTopScoreReward)
 			{
-				playerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_BossChallengeScoreReward, bossChallegneOpen);
-				playerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BossChallengeScoreReward, bossChallegneOpen, bossChallengeTopScoreReward);
+				playerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_BossChallengeScoreReward, bossChallegneOpen);
+				playerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_BossChallengeScoreReward, bossChallegneOpen, bossChallengeTopScoreReward);
 			}
 		}
 	}

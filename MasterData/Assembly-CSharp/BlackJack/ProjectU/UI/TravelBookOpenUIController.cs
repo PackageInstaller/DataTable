@@ -66,82 +66,82 @@ public class TravelBookOpenUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		TravelBookAchievementCard item = GameObjectUtility.AddControllerToGameObject<TravelBookAchievementCard>(m_prefabAchievement);
 		Cards = new List<TravelBookAchievementCard> { item };
-		m_btnRewardStateCtrl.SetToUIStateExtra("Normal", true);
+		m_btnRewardStateCtrl.SetToUIStateExtra("Normal", p2: true);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public TravelBookAchievementCard CreateAchievementCard()
 	{
 		TravelBookAchievementCard travelBookAchievementCard = GameObjectUtility.AddControllerToGameObject<TravelBookAchievementCard>(GameObjectInstanteUtil.Instantiate(m_prefabAchievement, m_achievementLayout.transform));
-		travelBookAchievementCard.Initlize("TravelBookAchievementCard", _1: true);
+		travelBookAchievementCard.Initlize("TravelBookAchievementCard", p2: true);
 		Cards.Add(travelBookAchievementCard);
 		return travelBookAchievementCard;
 	}
 
-	public void SetProgressText(string _1, int _1, int _1)
+	public void SetProgressText(string p1, int p2, int p3)
 	{
-		m_txtProgressName.text = _1 + "：";
-		m_txtProgressValue.text = $"<size=65>{_1}</size>/{_1}";
+		m_txtProgressName.text = p1 + "：";
+		m_txtProgressValue.text = $"<size=65>{p2}</size>/{p3}";
 		if (!m_txtProgressValue.supportRichText)
 		{
 			m_txtProgressValue.supportRichText = true;
 		}
 	}
 
-	public void SetDescTitleText(string _1)
+	public void SetDescTitleText(string p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = string.Empty;
+			p1 = string.Empty;
 		}
-		int length = _1.Length;
-		m_txtDescTitle1.text = ((length >= 1) ? _1.get_Chars(0).ToString() : string.Empty);
-		m_txtDescTitle2.text = ((length >= 2) ? _1.get_Chars(1).ToString() : string.Empty);
+		int length = p1.Length;
+		m_txtDescTitle1.text = ((length >= 1) ? p1.get_Chars(0).ToString() : string.Empty);
+		m_txtDescTitle2.text = ((length >= 2) ? p1.get_Chars(1).ToString() : string.Empty);
 		if (length >= 3)
 		{
-			Debug.LogWarning($"'{_1}'在界面里最多显示两个字！");
+			Debug.LogWarning($"'{p1}'在界面里最多显示两个字！");
 		}
 	}
 
-	public void SetDescImage(string _1)
+	public void SetDescImage(string p1)
 	{
-		m_imgBanner.sprite = AssetUtility.GetSprite(_1);
+		m_imgBanner.sprite = AssetUtility.GetSprite(p1);
 	}
 
-	public void SetInfo(ConfigDataHomeTravelNoteInfo _1, bool _1, bool _1)
+	public void SetInfo(ConfigDataHomeTravelNoteInfo p1, bool p2, bool p3)
 	{
-		m_leftStateCtrl.SetToUIStateExtra(_1 ? "Normal" : "None");
-		SetDescTitleText(_1.GetLocDescTitle());
-		m_txtDescContent.SetTextSafely(_1.GetLocDescContent());
-		SetDescImage(_1.DescImg);
-		List<BagItem> _2 = null;
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.Reward, out _2);
-		if (_2.IsIndexValid(0))
+		m_leftStateCtrl.SetToUIStateExtra(p2 ? "Normal" : "None");
+		SetDescTitleText(p1.GetLocDescTitle());
+		m_txtDescContent.SetTextSafely(p1.GetLocDescContent());
+		SetDescImage(p1.DescImg);
+		List<BagItem> p4 = null;
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1.Reward, out p4);
+		if (p4.IsIndexValid(0))
 		{
-			ConfigDataItemInfo itemConfig = _2.get_Item(0).ItemConfig;
+			ConfigDataItemInfo itemConfig = p4.get_Item(0).ItemConfig;
 			m_imgReward.sprite = ((itemConfig != null) ? AssetUtility.GetSprite(itemConfig.ItemIcon) : null);
-			m_btnRewardStateCtrl.gameObject.SetActiveSafely(_1: true);
-			if (_1)
+			m_btnRewardStateCtrl.gameObject.SetActiveSafely(p2: true);
+			if (p2)
 			{
-				m_btnRewardStateCtrl.SetToUIStateExtra(_1 ? "Opend" : "Normal");
-				m_rewardRedMark.SetActiveSafely(!_1);
+				m_btnRewardStateCtrl.SetToUIStateExtra(p3 ? "Opend" : "Normal");
+				m_rewardRedMark.SetActiveSafely(!p3);
 			}
 			else
 			{
 				m_btnRewardStateCtrl.SetToUIStateExtra("Cannot");
-				m_rewardRedMark.SetActiveSafely(_1: false);
+				m_rewardRedMark.SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
 			m_imgReward.sprite = null;
-			m_rewardRedMark.SetActiveSafely(_1: false);
-			m_btnRewardStateCtrl.gameObject.SetActiveSafely(_1: false);
+			m_rewardRedMark.SetActiveSafely(p2: false);
+			m_btnRewardStateCtrl.gameObject.SetActiveSafely(p2: false);
 		}
 	}
 }

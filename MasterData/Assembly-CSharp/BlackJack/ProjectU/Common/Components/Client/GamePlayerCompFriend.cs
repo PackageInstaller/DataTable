@@ -5,7 +5,7 @@ using BlackJack.UtilityTools;
 
 namespace BlackJack.ProjectU.Common.Components.Client;
 
-public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFriendBase(_1), IGamePlayerCompFriend, IGamePlayerCompFriendBase, IGamePlayerComp, IGamePlayerFriendBase, IGamePlayerFriend
+public class GamePlayerCompFriend(IGamePlayerCompOwner p1) : GamePlayerCompFriendBase(p1), IGamePlayerCompFriend, IGamePlayerCompFriendBase, IGamePlayerComp, IGamePlayerFriendBase, IGamePlayerFriend
 {
 	protected class FriendAidCharacterCacheInfo
 	{
@@ -44,27 +44,27 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		m_compBasicCtx = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
+		m_compBasicCtx = _0024NrB()._0024aQD<IGamePlayerCompBasicCtx>("BasicCtx");
 		return true;
 	}
 
-	public List<UserSummary> _0024zwd()
+	public List<UserSummary> _0024bXd()
 	{
 		return m_friends;
 	}
 
-	public List<UserSummary> _0024Zwd()
+	public List<UserSummary> _0024BXd()
 	{
 		List<UserSummary> list = new List<UserSummary>();
 		foreach (UserSummary friend in m_friends)
 		{
-			if (_0024oTB(friend))
+			if (_0024WuB(friend))
 			{
 				list.Add(friend);
 			}
@@ -72,12 +72,12 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 		return list;
 	}
 
-	public List<UserSummary> _0024aWd()
+	public List<UserSummary> _0024cXd()
 	{
 		List<UserSummary> list = new List<UserSummary>();
 		foreach (UserSummary friend in m_friends)
 		{
-			if (!_0024oTB(friend))
+			if (!_0024WuB(friend))
 			{
 				list.Add(friend);
 			}
@@ -85,53 +85,53 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 		return list;
 	}
 
-	public List<UserSummary> _0024AWd()
+	public List<UserSummary> _0024CXd()
 	{
 		return m_blocks;
 	}
 
-	public List<UserSummary> _0024bWd()
+	public List<UserSummary> _0024dXd()
 	{
 		return m_inviteds;
 	}
 
-	public void _0024BWd(UserSocialRelationInfo _1)
+	public void _0024DXd(UserSocialRelationInfo p1)
 	{
-		int flag = (int)_1.Flag;
+		int flag = (int)p1.Flag;
 		if ((flag & 1) != 0)
 		{
 			m_friends.Clear();
-			foreach (UserSummary friend in _1.Friends)
+			foreach (UserSummary friend in p1.Friends)
 			{
 				m_friends.Add(friend);
 			}
-			_0024yiB(m_friends);
+			_0024GjB(m_friends);
 		}
 		if ((flag & 2) != 0)
 		{
 			m_blocks.Clear();
-			foreach (UserSummary block in _1.Blocks)
+			foreach (UserSummary block in p1.Blocks)
 			{
 				m_blocks.Add(block);
 			}
-			_0024yiB(m_blocks);
+			_0024GjB(m_blocks);
 		}
 		if ((flag & 4) == 0)
 		{
 			return;
 		}
 		m_inviteds.Clear();
-		foreach (UserSummary invited in _1.Inviteds)
+		foreach (UserSummary invited in p1.Inviteds)
 		{
 			m_inviteds.Add(invited);
 		}
-		_0024yiB(m_inviteds);
+		_0024GjB(m_inviteds);
 	}
 
-	public void _0024cWd(FriendSocialRelationFlag _1, bool _1, List<UserSummary> _1)
+	public void _0024eXd(FriendSocialRelationFlag p1, bool p2, List<UserSummary> p3)
 	{
 		List<UserSummary> list = null;
-		switch (_1)
+		switch (p1)
 		{
 		case FriendSocialRelationFlag.Friend:
 			list = m_friends;
@@ -147,9 +147,9 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 		{
 			return;
 		}
-		if (_1)
+		if (p2)
 		{
-			foreach (UserSummary v in _1)
+			foreach (UserSummary v in p3)
 			{
 				if (list.Find((UserSummary userSummary2) => userSummary2.UserId == v.UserId) == null)
 				{
@@ -159,181 +159,181 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 		}
 		else
 		{
-			foreach (UserSummary v2 in _1)
+			foreach (UserSummary v2 in p3)
 			{
 				UserSummary userSummary = list.Find((UserSummary userSummary2) => userSummary2.UserId == v2.UserId);
 				if (userSummary != null)
 				{
 					list.Remove(userSummary);
-					m_dcBase._0024Aze(userSummary.UserId);
+					m_dcBase._0024PaE(userSummary.UserId);
 				}
 			}
 		}
-		if (_1 == FriendSocialRelationFlag.Friend)
+		if (p1 == FriendSocialRelationFlag.Friend)
 		{
-			_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")?._0024QsD(new GameEventDefault(GameEventIdDefine.FriendChange, _1 ? 1 : 0, _1.Count));
+			_0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe")?._0024StD(new GameEventDefault(GameEventIdDefine.FriendChange, p2 ? 1 : 0, p3.Count));
 		}
 	}
 
-	public List<UserSummary> _0024CWd()
+	public List<UserSummary> _0024EXd()
 	{
 		return m_lastFindPlayersList;
 	}
 
-	public List<UserSummary> _0024dWd()
+	public List<UserSummary> _0024fXd()
 	{
 		return m_lastRecommentPlayersList;
 	}
 
-	public void _0024DWd(List<UserSummary> _1)
+	public void _0024FXd(List<UserSummary> p1)
 	{
-		m_lastFindPlayersList = _1;
+		m_lastFindPlayersList = p1;
 	}
 
-	public void _0024eWd(List<UserSummary> _1)
+	public void _0024gXd(List<UserSummary> p1)
 	{
-		m_lastRecommentPlayersList = _1;
+		m_lastRecommentPlayersList = p1;
 	}
 
-	public override bool _0024EWd(string _1)
+	public override bool _0024GXd(string p1)
 	{
-		return m_friends.Exists((UserSummary userSummary) => userSummary.UserId == _1);
+		return m_friends.Exists((UserSummary userSummary) => userSummary.UserId == p1);
 	}
 
-	public bool _0024fWd(string _1)
+	public bool _0024hXd(string p1)
 	{
-		return m_blocks.Exists((UserSummary userSummary) => userSummary.UserId == _1);
+		return m_blocks.Exists((UserSummary userSummary) => userSummary.UserId == p1);
 	}
 
-	public void _0024FWd(Dictionary<BusinessCardDisPlayCharacterSite, int> _1)
+	public void _0024HXd(Dictionary<BusinessCardDisPlayCharacterSite, int> p1)
 	{
-		m_dcBase._0024wYe(_1);
-		_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new GameEventDefault(GameEventIdDefine.BusinessCardSet));
+		m_dcBase._0024laE(p1);
+		_0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe")._0024StD(new GameEventDefault(GameEventIdDefine.BusinessCardSet));
 	}
 
-	public void _0024gWd(List<string> _1)
+	public void _0024iXd(List<string> p1)
 	{
-		_0024qTB(_1);
+		_0024YuB(p1);
 	}
 
-	public void _0024GWd(CoupletsScrollType _1, int _1, int _1)
+	public void _0024IXd(CoupletsScrollType p1, int p2, int p3)
 	{
-		_0024RTB(_1, _1, _1);
+		_0024aUB(p1, p2, p3);
 	}
 
-	public void _0024hWd()
+	public void _0024jXd()
 	{
-		_0024sTB();
+		_0024AUB();
 	}
 
-	public void _0024HWd(string _1, int _1, int _1)
+	public void _0024JXd(string p1, int p2, int p3)
 	{
-		_0024STB(_1, _1);
-		_0024zuD(_1, 1);
+		_0024bUB(p1, p2);
+		_0024bVD(p3, 1);
 	}
 
-	public void _0024iWd(List<int> _1)
+	public void _0024kXd(List<int> p1)
 	{
-		_0024tTB(_1);
+		_0024BUB(p1);
 	}
 
-	public void _0024IWd(List<int> _1)
+	public void _0024KXd(List<int> p1)
 	{
-		_0024ZuD(_1);
+		_0024BVD(p1);
 	}
 
-	public void _0024jWd()
+	public void _0024lXd()
 	{
-		m_compBattleBase._0024NJd();
+		m_compBattleBase._0024PKd();
 	}
 
-	public void _0024JWd()
+	public void _0024LXd()
 	{
-		m_compBattleBase._0024oJd();
+		m_compBattleBase._0024qKd();
 	}
 
-	public void _0024kWd(List<FriendAidCharSimpleInfo> _1)
+	public void _0024mXd(List<FriendAidCharSimpleInfo> p1)
 	{
 		m_cachedFriendAidList.Clear();
-		m_cachedFriendAidList.AddRange(_1);
+		m_cachedFriendAidList.AddRange(p1);
 	}
 
-	public List<FriendAidCharSimpleInfo> _0024KWd()
+	public List<FriendAidCharSimpleInfo> _0024MXd()
 	{
 		return m_cachedFriendAidList;
 	}
 
-	public void _0024lWd(string _1, CharInstanceInfo _1)
+	public void _0024nXd(string p1, CharInstanceInfo p2)
 	{
 		m_friendAidCacheInfo = new FriendAidCharacterCacheInfo
 		{
-			m_userId = _1,
-			m_charInfo = _1
+			m_userId = p1,
+			m_charInfo = p2
 		};
 	}
 
-	public CharInstanceInfo _0024LWd(string _1, int _1)
+	public CharInstanceInfo _0024NXd(string p1, int p2)
 	{
-		if (m_friendAidCacheInfo == null || m_friendAidCacheInfo.m_charInfo == null || m_friendAidCacheInfo.m_charInfo.m_charId != _1)
+		if (m_friendAidCacheInfo == null || m_friendAidCacheInfo.m_charInfo == null || m_friendAidCacheInfo.m_charInfo.m_charId != p2)
 		{
 			return null;
 		}
 		return m_friendAidCacheInfo.m_charInfo;
 	}
 
-	public IStaticActor _0024mWd(string _1, int _1)
+	public IStaticActor _0024oXd(string p1, int p2)
 	{
-		if (m_friendAidCacheInfo == null || m_friendAidCacheInfo.m_charInfo == null || m_friendAidCacheInfo.m_charInfo.m_charId != _1)
+		if (m_friendAidCacheInfo == null || m_friendAidCacheInfo.m_charInfo == null || m_friendAidCacheInfo.m_charInfo.m_charId != p2)
 		{
 			return null;
 		}
 		if (m_friendAidCacheInfo.m_actor == null)
 		{
-			m_friendAidCacheInfo.m_actor = StaticActor.Builder._0024PoB(m_friendAidCacheInfo.m_charInfo, null, StaticActorSourceFromType.FriendAid);
+			m_friendAidCacheInfo.m_actor = StaticActor.Builder._0024yOB(m_friendAidCacheInfo.m_charInfo, null, StaticActorSourceFromType.FriendAid);
 		}
 		return m_friendAidCacheInfo.m_actor;
 	}
 
-	public long _0024MWd(long _1, bool _1)
+	public long _0024OXd(long p1, bool p2)
 	{
-		long result = _0024yuD(_1);
-		if (_1)
+		long result = _0024aVD(p1);
+		if (p2)
 		{
-			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.FriendAidUseComplete));
+			m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.FriendAidUseComplete));
 		}
 		return result;
 	}
 
-	public bool _0024nWd(out int _1)
+	public bool _0024pXd(out int p1)
 	{
-		_1 = 0;
+		p1 = 0;
 		if (m_friends.Count == 0)
 		{
-			_1 = 4154;
+			p1 = 4154;
 			return false;
 		}
-		HashSet<string> hashSet = m_dcBase._0024WYe();
+		HashSet<string> hashSet = m_dcBase._0024LaE();
 		foreach (UserSummary friend in m_friends)
 		{
-			if (_0024oTB(friend) && !hashSet.Contains(friend.UserId))
+			if (_0024WuB(friend) && !hashSet.Contains(friend.UserId))
 			{
 				return true;
 			}
 		}
-		_1 = 4153;
+		p1 = 4153;
 		return false;
 	}
 
-	public override void _0024NWd(int _1)
+	public override void _0024PXd(int p1)
 	{
-		base._0024NWd(_1);
-		m_dcBase._0024yYe(_0024Zwd());
+		base._0024PXd(p1);
+		m_dcBase._0024naE(_0024BXd());
 	}
 
-	public void _0024yiB(List<UserSummary> _1)
+	public void _0024GjB(List<UserSummary> p1)
 	{
-		_1.Reverse();
-		_1.Sort(new ListExtensions.ComparisonComparer<UserSummary>((UserSummary userSummary, UserSummary userSummary2) =>
+		p1.Reverse();
+		p1.Sort(new ListExtensions.ComparisonComparer<UserSummary>((UserSummary userSummary, UserSummary userSummary2) =>
 		{
 			if (userSummary.Online && !userSummary2.Online)
 			{

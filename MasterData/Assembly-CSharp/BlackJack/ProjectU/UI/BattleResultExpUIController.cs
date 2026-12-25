@@ -182,23 +182,23 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 		m_bossChallengeChinaStyleUICtrl = m_sanGuoPanel.AddPrefabController<BattleResultBossChallengeChinaStyleUICtrl>();
 		m_continueBtn.onClick.AddListener(OnContinueBtnClicked);
 		m_achieveBtn.onClick.AddListener(OnAchieveBtnClicked);
-		AddCtrl(m_conditionCtrl, true, true);
-		AddCtrl(m_moziRoadScoreCtrl, true, true);
-		AddCtrl(m_yunNiScoreCtrl, true, true);
-		AddCtrl(m_oldRegionScoreCtrl, true, true);
-		AddCtrl(m_bossChallengeScoreCtrl, true, true);
-		AddCtrl(m_buddhaCtrl, true, true);
-		AddCtrl(m_abyssOfSoulResultUICtrl, true, true);
-		AddCtrl(m_tianDiZhanJiScoreCtrl, true, true);
-		AddCtrl(m_tearlessActionCountCtrl, true, true);
-		AddCtrl(m_tearlessEnergyCtrl, true, true);
-		AddCtrl(m_playerExpCtrl, true, false);
-		AddCtrl(m_actorSequenceCtrl, true, false);
-		AddCtrl(m_refinerBloodCtrl, true, false);
-		AddCtrl(m_cloudGalleryScoreUIController, true, true);
-		AddCtrl(m_cloudGalleryRecActorUIController, true, true);
-		AddCtrl(m_relicResultUICtrl, true, true);
-		AddCtrl(m_bossChallengeChinaStyleUICtrl, true, true);
+		AddCtrl(m_conditionCtrl, p2: true, p3: true);
+		AddCtrl(m_moziRoadScoreCtrl, p2: true, p3: true);
+		AddCtrl(m_yunNiScoreCtrl, p2: true, p3: true);
+		AddCtrl(m_oldRegionScoreCtrl, p2: true, p3: true);
+		AddCtrl(m_bossChallengeScoreCtrl, p2: true, p3: true);
+		AddCtrl(m_buddhaCtrl, p2: true, p3: true);
+		AddCtrl(m_abyssOfSoulResultUICtrl, p2: true, p3: true);
+		AddCtrl(m_tianDiZhanJiScoreCtrl, p2: true, p3: true);
+		AddCtrl(m_tearlessActionCountCtrl, p2: true, p3: true);
+		AddCtrl(m_tearlessEnergyCtrl, p2: true, p3: true);
+		AddCtrl(m_playerExpCtrl, p2: true, p3: false);
+		AddCtrl(m_actorSequenceCtrl, p2: true, p3: false);
+		AddCtrl(m_refinerBloodCtrl, p2: true, p3: false);
+		AddCtrl(m_cloudGalleryScoreUIController, p2: true, p3: true);
+		AddCtrl(m_cloudGalleryRecActorUIController, p2: true, p3: true);
+		AddCtrl(m_relicResultUICtrl, p2: true, p3: true);
+		AddCtrl(m_bossChallengeChinaStyleUICtrl, p2: true, p3: true);
 		gameObject.SetActive(value: false);
 	}
 
@@ -212,7 +212,7 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 		if (!Singleton<BattleManager>.Instance.IsActiveContinuousBattle && m_isPlaying)
 		{
 			m_achieveCtrl.SkipPlay();
-			m_mainStateCtrl.SetToUIStateExtra("Show", true);
+			m_mainStateCtrl.SetToUIStateExtra("Show", p2: true);
 			if (!m_isPlayShowAnimEnd)
 			{
 				m_spineCtrl.Play();
@@ -232,7 +232,7 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 	{
 		if (!Singleton<BattleManager>.Instance.IsActiveContinuousBattle && m_canClick)
 		{
-			m_achieveCtrl.UpdateView(m_battleSceneConfig, null, _1: true, _1: false, m_collection.battleType, m_collection);
+			m_achieveCtrl.UpdateView(m_battleSceneConfig, null, p3: true, p4: false, m_collection.battleType, m_collection);
 			((BattleResultProcessSequenceUIController)m_achieveCtrl).StartProcess();
 		}
 	}
@@ -241,7 +241,7 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 	{
 		gameObject.SetActive(value: true);
 		m_isPlaying = true;
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 			m_isPlayShowAnimEnd = true;
 			m_spineCtrl.Play();
@@ -249,7 +249,7 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 		});
 	}
 
-	protected override void OnSequenceEnd(IBattleResultProcess _1)
+	protected override void OnSequenceEnd(IBattleResultProcess p1)
 	{
 		m_isPlaying = false;
 		if (Singleton<BattleManager>.Instance.IsActiveContinuousBattle)
@@ -262,11 +262,11 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 		}
 	}
 
-	public void UpdateView(BattleResultDataCollection _1, int _1)
+	public void UpdateView(BattleResultDataCollection p1, int p2)
 	{
 		m_canClick = true;
-		m_collection = _1;
-		if (_1.battleType == BattleType.BattleType_CloudGallery)
+		m_collection = p1;
+		if (p1.battleType == BattleType.BattleType_CloudGallery)
 		{
 			m_cloudGalleryRecActorUIController.PlayShow();
 			m_cloudGalleryRecActorUIController.UpdateView(m_collection);
@@ -274,9 +274,9 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 			m_cloudGalleryScoreUIController.UpdateView(m_collection);
 			SwitchCtrl(m_cloudGalleryRecActorUIController, m_cloudGalleryScoreUIController);
 		}
-		else if (_1.battleType == BattleType.BattleType_MoziBoss)
+		else if (p1.battleType == BattleType.BattleType_MoziBoss)
 		{
-			List<int> recommendHeroList = MoziRoadUtils.GetRecommendHeroList(ConfigDataLoader.Instance.GetConfigDataMoziBossInfo(_1.moziBossInfoId).ContentId);
+			List<int> recommendHeroList = MoziRoadUtils.GetRecommendHeroList(ConfigDataLoader.Instance.GetConfigDataMoziBossInfo(p1.moziBossInfoId).ContentId);
 			if (recommendHeroList == null || recommendHeroList.Count == 0)
 			{
 				m_moziRoadScoreCtrl.PlayShow();
@@ -290,19 +290,19 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 				SwitchCtrl(m_yunNiScoreCtrl);
 			}
 		}
-		else if (_1.battleType == BattleType.BattleType_BuddhaChallenge || _1.battleType == BattleType.BattleType_BuddhaDaily)
+		else if (p1.battleType == BattleType.BattleType_BuddhaChallenge || p1.battleType == BattleType.BattleType_BuddhaDaily)
 		{
 			m_buddhaCtrl.PlayShow();
 			m_buddhaCtrl.UpdateView(m_collection);
 			SwitchCtrl(m_buddhaCtrl);
 		}
-		else if (_1.battleType == BattleType.BattleType_BossChallengeEx || _1.battleType == BattleType.BattleType_CliqueChallengeChallenge)
+		else if (p1.battleType == BattleType.BattleType_BossChallengeEx || p1.battleType == BattleType.BattleType_CliqueChallengeChallenge)
 		{
 			m_bossChallengeScoreCtrl.PlayShow();
 			m_bossChallengeScoreCtrl.UpdateView(m_collection);
 			SwitchCtrl(m_bossChallengeScoreCtrl);
 		}
-		else if (_1.battleType == BattleType.BattleType_AbysslChallenge || (_1.battleType == BattleType.BattleType_AbysslChallengeNewHard && !BattleHelper._0024ZUb(m_collection)) || (_1.battleType == BattleType.BattleType_SouShenBoss && m_collection.abyssLevelId > 0) || BattleStaticVar.battleType == BattleType.BattleType_XiyouBoss || BattleStaticVar.battleType == BattleType.BattleType_BotGame || BattleStaticVar.battleType == BattleType.BattleType_BotGameReward || BattleStaticVar.battleType == BattleType.BattleType_BotGameOldWorld || BattleStaticVar.battleType == BattleType.BattleType_BotGameRewardOldWorld || IsSixXuanXuChallengeResult(_1))
+		else if (p1.battleType == BattleType.BattleType_AbysslChallenge || (p1.battleType == BattleType.BattleType_AbysslChallengeNewHard && !BattleHelper._0024hVb(m_collection)) || (p1.battleType == BattleType.BattleType_SouShenBoss && m_collection.abyssLevelId > 0) || BattleStaticVar.battleType == BattleType.BattleType_XiyouBoss || BattleStaticVar.battleType == BattleType.BattleType_BotGame || BattleStaticVar.battleType == BattleType.BattleType_BotGameReward || BattleStaticVar.battleType == BattleType.BattleType_BotGameOldWorld || BattleStaticVar.battleType == BattleType.BattleType_BotGameRewardOldWorld || IsSixXuanXuChallengeResult(p1))
 		{
 			m_abyssOfSoulResultUICtrl.PlayShow();
 			m_abyssOfSoulResultUICtrl.UpdateView(m_collection);
@@ -318,13 +318,13 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 		}
 		else if (m_collection.battleType == BattleType.BattleType_RelicBattle)
 		{
-			m_relicResultUICtrl.SetActiveSafely(_1: true);
+			m_relicResultUICtrl.SetActiveSafely(p2: true);
 			m_relicResultUICtrl.UpdateView(m_collection);
 			SwitchCtrl(m_relicResultUICtrl);
 		}
 		else if (m_collection.battleType == BattleType.BattleType_CTriditionalStyle)
 		{
-			m_ctriditionStyleResultUICtrl.UpdateView(_1);
+			m_ctriditionStyleResultUICtrl.UpdateView(p1);
 			SwitchCtrl(m_ctriditionStyleResultUICtrl);
 		}
 		else if (m_collection.battleType == BattleType.BattleType_BossChallenge)
@@ -342,7 +342,7 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 				SwitchCtrl(m_oldRegionScoreCtrl);
 			}
 		}
-		else if (_1.needShowTianDiZhanJiResult)
+		else if (p1.needShowTianDiZhanJiResult)
 		{
 			m_tianDiZhanJiScoreCtrl.UpdateView(m_collection);
 			SwitchCtrl(m_tianDiZhanJiScoreCtrl);
@@ -353,26 +353,26 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 			m_oldRegionScoreCtrl.UpdateView(m_collection);
 			SwitchCtrl(m_oldRegionScoreCtrl);
 		}
-		else if (_1.needAppraise)
+		else if (p1.needAppraise)
 		{
-			m_conditionCtrl.UpdateView(_1);
+			m_conditionCtrl.UpdateView(p1);
 			SwitchCtrl(m_conditionCtrl);
 		}
 		else
 		{
 			SwitchCtrl();
 		}
-		m_playerExpCtrl.UpdateView(_1);
-		m_actorSequenceCtrl.UpdateView(_1);
-		m_spineCtrl.UpdateView(_1, _1);
-		m_battleSceneConfig = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.battleConfigId);
-		m_achieveCtrl.UpdateView(m_battleSceneConfig, _1.achivementIdList, _1: true, _1: false, _1.battleType, _1);
-		m_friendInfoCtrl.UpdateView(_1);
-		m_friendInfoCtrl.SetActiveSafely(_1.friendAidRewardInfo != null);
-		m_friendPopularityCtrl.UpdateView(_1);
-		m_friendPopularityCtrl.SetActiveSafely(_1.friendAidRewardInfo != null);
-		m_refinerBloodCtrl.UpdateView(_1);
-		if (!UIUtility.CanShowAchievement(_1.battleType, _1: true) || Singleton<BattleManager>.Instance.IsActiveContinuousBattle)
+		m_playerExpCtrl.UpdateView(p1);
+		m_actorSequenceCtrl.UpdateView(p1);
+		m_spineCtrl.UpdateView(p1, p2);
+		m_battleSceneConfig = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.battleConfigId);
+		m_achieveCtrl.UpdateView(m_battleSceneConfig, p1.achivementIdList, p3: true, p4: false, p1.battleType, p1);
+		m_friendInfoCtrl.UpdateView(p1);
+		m_friendInfoCtrl.SetActiveSafely(p1.friendAidRewardInfo != null);
+		m_friendPopularityCtrl.UpdateView(p1);
+		m_friendPopularityCtrl.SetActiveSafely(p1.friendAidRewardInfo != null);
+		m_refinerBloodCtrl.UpdateView(p1);
+		if (!UIUtility.CanShowAchievement(p1.battleType, p2: true) || Singleton<BattleManager>.Instance.IsActiveContinuousBattle)
 		{
 			m_achieveCtrl.SkipPlay();
 		}
@@ -384,9 +384,9 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 			{
 				continue;
 			}
-			if (_1.battleType == BattleType.BattleType_AbysslChallengeNewHard)
+			if (p1.battleType == BattleType.BattleType_AbysslChallengeNewHard)
 			{
-				AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
+				AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024EhD();
 				if (abyssChallengeRoundInfo != null && abyssChallengeRoundInfo.FirstHalfAchievementIds.Contains(battleAchievementInfo.ID))
 				{
 					num++;
@@ -399,11 +399,11 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 			m_maxAchieveCount++;
 		}
 		string format = "<color=#F39700FF>{0}</color>/{1}";
-		bool flag = _1.maxTreasureCount > 0;
-		bool flag2 = UIUtility.CanShowAchievement(_1.battleType, _1: true) && m_maxAchieveCount > 0;
+		bool flag = p1.maxTreasureCount > 0;
+		bool flag2 = UIUtility.CanShowAchievement(p1.battleType, p2: true) && m_maxAchieveCount > 0;
 		if (flag)
 		{
-			m_treasureValueText.text = string.Format(format, _1.showTreasureBoxCount, _1.maxTreasureCount);
+			m_treasureValueText.text = string.Format(format, p1.showTreasureBoxCount, p1.maxTreasureCount);
 		}
 		m_treasureBtn.SetActiveSafely(flag);
 		m_achieveValueText.text = string.Format(format, num, m_maxAchieveCount);
@@ -411,69 +411,69 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 		m_rewardItemGroup.SetActiveSafely(flag | flag2);
 	}
 
-	public void InitSubUICtrl(IAchievementUIController _1)
+	public void InitSubUICtrl(IAchievementUIController p1)
 	{
-		m_achieveCtrl = _1;
-		(m_achieveCtrl as UIControllerBase).SetActiveSafely(_1: false);
+		m_achieveCtrl = p1;
+		(m_achieveCtrl as UIControllerBase).SetActiveSafely(p2: false);
 		AddProcess(m_achieveCtrl as BattleResultProcessSequenceUIController);
 		if (BattleStaticVar.battleType == BattleType.BattleType_CTriditionalStyle)
 		{
-			GameObject gameObject = GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/CtriditionStyleResultPanel.prefab"), m_contentRoot);
-			m_ctriditionStyleResultUICtrl = gameObject.AddPrefabController<BattleResultCtriditionStyleUICtrl>();
+			GameObject p2 = GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/CtriditionStyleResultPanel.prefab"), m_contentRoot);
+			m_ctriditionStyleResultUICtrl = p2.AddPrefabController<BattleResultCtriditionStyleUICtrl>();
 		}
 	}
 
-	private bool IsSixXuanXuChallengeResult(BattleResultDataCollection _1)
+	private bool IsSixXuanXuChallengeResult(BattleResultDataCollection p1)
 	{
-		if (_1 == null || _1.battleType != BattleType.BattleType_SixXuanXu)
+		if (p1 == null || p1.battleType != BattleType.BattleType_SixXuanXu)
 		{
 			return false;
 		}
-		if (_1.GetIntParam("sixXuanXuIsChallengeLevel", out var _2))
+		if (p1.GetIntParam("sixXuanXuIsChallengeLevel", out var p2))
 		{
-			return _2 > 0;
+			return p2 > 0;
 		}
 		return false;
 	}
 
-	private void SwitchCtrl(params BattleResultProcessUIController[] _1)
+	private void SwitchCtrl(params BattleResultProcessUIController[] p1)
 	{
 		foreach (BattleResultProcessUIController switchCtrl in m_switchCtrlList)
 		{
-			bool flag = false;
-			if (_1 != null)
+			bool p2 = false;
+			if (p1 != null)
 			{
-				for (int i = 0; i < _1.Length; i++)
+				for (int i = 0; i < p1.Length; i++)
 				{
-					if (_1[i] == switchCtrl)
+					if (p1[i] == switchCtrl)
 					{
-						flag = true;
+						p2 = true;
 						break;
 					}
 				}
 			}
-			switchCtrl.SetActiveSafely(flag);
+			switchCtrl.SetActiveSafely(p2);
 		}
 	}
 
 	private void PlayClose()
 	{
-		m_continueBtn.SetActiveSafely(_1: false);
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_continueBtn.SetActiveSafely(p2: false);
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			End();
 		});
 	}
 
-	private void AddCtrl(BattleResultProcessUIController _1, bool _1, bool _1)
+	private void AddCtrl(BattleResultProcessUIController p1, bool p2, bool p3)
 	{
-		if (_1)
+		if (p2)
 		{
-			AddProcess(_1);
+			AddProcess(p1);
 		}
-		if (_1)
+		if (p3)
 		{
-			m_switchCtrlList.Add(_1);
+			m_switchCtrlList.Add(p1);
 		}
 	}
 }

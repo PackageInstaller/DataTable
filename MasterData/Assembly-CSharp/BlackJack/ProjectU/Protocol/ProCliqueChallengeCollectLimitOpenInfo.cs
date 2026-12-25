@@ -95,14 +95,14 @@ public sealed class ProCliqueChallengeCollectLimitOpenInfo : IMessage<ProCliqueC
 	}
 
 	[DebuggerNonUserCode]
-	public ProCliqueChallengeCollectLimitOpenInfo(ProCliqueChallengeCollectLimitOpenInfo _1)
+	public ProCliqueChallengeCollectLimitOpenInfo(ProCliqueChallengeCollectLimitOpenInfo p1)
 		: this()
 	{
-		CliqueType_ = _1.CliqueType_;
-		StartDate_ = _1.StartDate_;
-		EndDate_ = _1.EndDate_;
-		Source_ = _1.Source_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CliqueType_ = p1.CliqueType_;
+		StartDate_ = p1.StartDate_;
+		EndDate_ = p1.EndDate_;
+		Source_ = p1.Source_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProCliqueChallengeCollectLimitOpenInfo : IMessage<ProCliqueC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCliqueChallengeCollectLimitOpenInfo);
+		return Equals(p1 as ProCliqueChallengeCollectLimitOpenInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCliqueChallengeCollectLimitOpenInfo _1)
+	public bool Equals(ProCliqueChallengeCollectLimitOpenInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CliqueType != _1.CliqueType)
+		if (CliqueType != p1.CliqueType)
 		{
 			return false;
 		}
-		if (StartDate != _1.StartDate)
+		if (StartDate != p1.StartDate)
 		{
 			return false;
 		}
-		if (EndDate != _1.EndDate)
+		if (EndDate != p1.EndDate)
 		{
 			return false;
 		}
-		if (Source != _1.Source)
+		if (Source != p1.Source)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProCliqueChallengeCollectLimitOpenInfo : IMessage<ProCliqueC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CliqueType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CliqueType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CliqueType);
 		}
 		if (StartDate != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(StartDate);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(StartDate);
 		}
 		if (EndDate != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(EndDate);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(EndDate);
 		}
 		if (Source != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Source);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Source);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProCliqueChallengeCollectLimitOpenInfo : IMessage<ProCliqueC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCliqueChallengeCollectLimitOpenInfo _1)
+	public void MergeFrom(ProCliqueChallengeCollectLimitOpenInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CliqueType != 0)
+			if (p1.CliqueType != 0)
 			{
-				CliqueType = _1.CliqueType;
+				CliqueType = p1.CliqueType;
 			}
-			if (_1.StartDate != 0L)
+			if (p1.StartDate != 0L)
 			{
-				StartDate = _1.StartDate;
+				StartDate = p1.StartDate;
 			}
-			if (_1.EndDate != 0L)
+			if (p1.EndDate != 0L)
 			{
-				EndDate = _1.EndDate;
+				EndDate = p1.EndDate;
 			}
-			if (_1.Source != 0)
+			if (p1.Source != 0)
 			{
-				Source = _1.Source;
+				Source = p1.Source;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CliqueType = _1.ReadInt32();
+				CliqueType = p1.ReadInt32();
 				break;
 			case 16u:
-				StartDate = _1.ReadInt64();
+				StartDate = p1.ReadInt64();
 				break;
 			case 24u:
-				EndDate = _1.ReadInt64();
+				EndDate = p1.ReadInt64();
 				break;
 			case 32u:
-				Source = _1.ReadInt32();
+				Source = p1.ReadInt32();
 				break;
 			}
 		}

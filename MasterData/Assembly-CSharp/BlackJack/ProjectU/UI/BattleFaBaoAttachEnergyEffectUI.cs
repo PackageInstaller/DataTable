@@ -30,28 +30,28 @@ public class BattleFaBaoAttachEnergyEffectUI : UIControllerBase
 		m_closeSelfUI.AddSelfUIFromRoot(gameObject);
 		m_closeSelfUI.EventOnCloseUI += () =>
 		{
-			ShowOrHideUI(_1: false);
+			ShowOrHideUI(p1: false);
 		};
 	}
 
-	public static BattleFaBaoAttachEnergyEffectUI Create(Transform _1)
+	public static BattleFaBaoAttachEnergyEffectUI Create(Transform p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<BattleFaBaoAttachEnergyEffectUI>(Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/JiangHu_ABS/JianghuEffectDescriptionPanel.prefab"), _1));
+		return GameObjectUtility.AddControllerToGameObject<BattleFaBaoAttachEnergyEffectUI>(Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/JiangHu_ABS/JianghuEffectDescriptionPanel.prefab"), p1));
 	}
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
 		m_scrollView.ScrollToTop();
-		ConfigDataFaBaoAttachEnergyInfo configDataFaBaoAttachEnergyInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoAttachEnergyInfo(_1);
+		ConfigDataFaBaoAttachEnergyInfo configDataFaBaoAttachEnergyInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoAttachEnergyInfo(p1);
 		m_description.text = configDataFaBaoAttachEnergyInfo.EffectDesc;
 	}
 
-	public void ShowOrHideUI(bool _1)
+	public void ShowOrHideUI(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_closeSelfUI.OpenUI();
 		}
-		m_mainUIState.SetToUIStateExtra(_1 ? "Show" : "Close");
+		m_mainUIState.SetToUIStateExtra(p1 ? "Show" : "Close");
 	}
 }

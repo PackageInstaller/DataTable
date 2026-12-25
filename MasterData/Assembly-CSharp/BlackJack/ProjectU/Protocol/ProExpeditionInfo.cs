@@ -106,16 +106,16 @@ public sealed class ProExpeditionInfo : IMessage<ProExpeditionInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProExpeditionInfo(ProExpeditionInfo _1)
+	public ProExpeditionInfo(ProExpeditionInfo p1)
 		: this()
 	{
-		BossId_ = _1.BossId_;
-		Fight_ = _1.Fight_;
-		FightMemebers_ = _1.FightMemebers_.Clone();
-		GetRewardMembers_ = _1.GetRewardMembers_.Clone();
-		Record_ = _1.Record_.Clone();
-		FightStartTime_ = _1.FightStartTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BossId_ = p1.BossId_;
+		Fight_ = p1.Fight_;
+		FightMemebers_ = p1.FightMemebers_.Clone();
+		GetRewardMembers_ = p1.GetRewardMembers_.Clone();
+		Record_ = p1.Record_.Clone();
+		FightStartTime_ = p1.FightStartTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,47 +125,47 @@ public sealed class ProExpeditionInfo : IMessage<ProExpeditionInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProExpeditionInfo);
+		return Equals(p1 as ProExpeditionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProExpeditionInfo _1)
+	public bool Equals(ProExpeditionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (BossId != _1.BossId)
+		if (BossId != p1.BossId)
 		{
 			return false;
 		}
-		if (Fight != _1.Fight)
+		if (Fight != p1.Fight)
 		{
 			return false;
 		}
-		if (!FightMemebers_.Equals(_1.FightMemebers_))
+		if (!FightMemebers_.Equals(p1.FightMemebers_))
 		{
 			return false;
 		}
-		if (!GetRewardMembers_.Equals(_1.GetRewardMembers_))
+		if (!GetRewardMembers_.Equals(p1.GetRewardMembers_))
 		{
 			return false;
 		}
-		if (!Record_.Equals(_1.Record_))
+		if (!Record_.Equals(p1.Record_))
 		{
 			return false;
 		}
-		if (FightStartTime != _1.FightStartTime)
+		if (FightStartTime != p1.FightStartTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,29 +201,29 @@ public sealed class ProExpeditionInfo : IMessage<ProExpeditionInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BossId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(BossId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(BossId);
 		}
 		if (Fight != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Fight);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Fight);
 		}
-		FightMemebers_.WriteTo(_1, _repeated_FightMemebers_codec);
-		GetRewardMembers_.WriteTo(_1, _repeated_GetRewardMembers_codec);
-		Record_.WriteTo(_1, _repeated_Record_codec);
+		FightMemebers_.WriteTo(p1, _repeated_FightMemebers_codec);
+		GetRewardMembers_.WriteTo(p1, _repeated_GetRewardMembers_codec);
+		Record_.WriteTo(p1, _repeated_Record_codec);
 		if (FightStartTime != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(FightStartTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(FightStartTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -254,57 +254,57 @@ public sealed class ProExpeditionInfo : IMessage<ProExpeditionInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProExpeditionInfo _1)
+	public void MergeFrom(ProExpeditionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.BossId != 0)
+			if (p1.BossId != 0)
 			{
-				BossId = _1.BossId;
+				BossId = p1.BossId;
 			}
-			if (_1.Fight != 0)
+			if (p1.Fight != 0)
 			{
-				Fight = _1.Fight;
+				Fight = p1.Fight;
 			}
-			FightMemebers_.Add(_1.FightMemebers_);
-			GetRewardMembers_.Add(_1.GetRewardMembers_);
-			Record_.Add(_1.Record_);
-			if (_1.FightStartTime != 0L)
+			FightMemebers_.Add(p1.FightMemebers_);
+			GetRewardMembers_.Add(p1.GetRewardMembers_);
+			Record_.Add(p1.Record_);
+			if (p1.FightStartTime != 0L)
 			{
-				FightStartTime = _1.FightStartTime;
+				FightStartTime = p1.FightStartTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				BossId = _1.ReadInt32();
+				BossId = p1.ReadInt32();
 				break;
 			case 16u:
-				Fight = _1.ReadInt32();
+				Fight = p1.ReadInt32();
 				break;
 			case 26u:
-				FightMemebers_.AddEntriesFrom(_1, _repeated_FightMemebers_codec);
+				FightMemebers_.AddEntriesFrom(p1, _repeated_FightMemebers_codec);
 				break;
 			case 34u:
-				GetRewardMembers_.AddEntriesFrom(_1, _repeated_GetRewardMembers_codec);
+				GetRewardMembers_.AddEntriesFrom(p1, _repeated_GetRewardMembers_codec);
 				break;
 			case 42u:
-				Record_.AddEntriesFrom(_1, _repeated_Record_codec);
+				Record_.AddEntriesFrom(p1, _repeated_Record_codec);
 				break;
 			case 48u:
-				FightStartTime = _1.ReadInt64();
+				FightStartTime = p1.ReadInt64();
 				break;
 			}
 		}

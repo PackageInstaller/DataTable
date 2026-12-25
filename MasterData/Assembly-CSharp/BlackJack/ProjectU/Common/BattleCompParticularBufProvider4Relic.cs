@@ -4,23 +4,23 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompParticularBufProvider4Relic : BattleCompParticularBufProvider
 {
-	private readonly IRelicBattleEnv _0024cw;
+	private readonly IRelicBattleEnv _0024Sw;
 
-	public BattleCompParticularBufProvider4Relic(IBattleCompOwner _1, IList<ParticularBufInfo> _1, IList<ParticularBufInfo> _1, IRelicBattleEnv _1)
-		: base(_1, _1, _1)
+	public BattleCompParticularBufProvider4Relic(IBattleCompOwner p1, IList<ParticularBufInfo> p2, IList<ParticularBufInfo> p3, IRelicBattleEnv p4)
+		: base(p1, p2, p3)
 	{
-		_0024cw = _1;
+		_0024Sw = p4;
 	}
 
-	public override List<IBufProvider> _0024qFd(BattleActorChar _1)
+	public override List<IBufProvider> _0024sGd(BattleActorChar p1)
 	{
-		List<IBufProvider> list = base._0024qFd(_1);
-		Grid2D grid2D = _1._0024lFC();
-		if (Grid2D._0024Bfb(_0024cw._0024yfd(), grid2D))
+		List<IBufProvider> list = base._0024sGd(p1);
+		Grid2D grid2D = p1._0024GGC();
+		if (Grid2D._0024HFb(_0024Sw._0024aGd(), grid2D))
 		{
 			return list;
 		}
-		if (!_0024cw._0024Zfd(_1._0024MIC()))
+		if (!_0024Sw._0024BGd(p1._0024IJC()))
 		{
 			return list;
 		}
@@ -28,15 +28,15 @@ public class BattleCompParticularBufProvider4Relic : BattleCompParticularBufProv
 		{
 			list = new List<IBufProvider>();
 		}
-		int bufId = _0024cw._0024aFd();
-		ParticularBufInfo particularBufInfo = new ParticularBufInfo
+		int bufId = _0024Sw._0024cGd();
+		ParticularBufInfo p2 = new ParticularBufInfo
 		{
-			CharId = _1._0024MIC(),
+			CharId = p1._0024IJC(),
 			BufSrcType = BufSrcType.RelicBattle,
 			BufId = bufId,
 			Pos = grid2D
 		};
-		list.Add(new ParticularBufProvider(particularBufInfo));
+		list.Add(new ParticularBufProvider(p2));
 		return list;
 	}
 }

@@ -71,13 +71,13 @@ public sealed class CustomizedCharacterEnterAck : IMessage<CustomizedCharacterEn
 	}
 
 	[DebuggerNonUserCode]
-	public CustomizedCharacterEnterAck(CustomizedCharacterEnterAck _1)
+	public CustomizedCharacterEnterAck(CustomizedCharacterEnterAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		FirstEnter_ = _1.FirstEnter_;
-		PVPCharLists_ = _1.PVPCharLists_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		FirstEnter_ = p1.FirstEnter_;
+		PVPCharLists_ = p1.PVPCharLists_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class CustomizedCharacterEnterAck : IMessage<CustomizedCharacterEn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CustomizedCharacterEnterAck);
+		return Equals(p1 as CustomizedCharacterEnterAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CustomizedCharacterEnterAck _1)
+	public bool Equals(CustomizedCharacterEnterAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (FirstEnter != _1.FirstEnter)
+		if (FirstEnter != p1.FirstEnter)
 		{
 			return false;
 		}
-		if (!PVPCharLists_.Equals(_1.PVPCharLists_))
+		if (!PVPCharLists_.Equals(p1.PVPCharLists_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class CustomizedCharacterEnterAck : IMessage<CustomizedCharacterEn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (FirstEnter)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(FirstEnter);
+			p1.WriteRawTag(16);
+			p1.WriteBool(FirstEnter);
 		}
-		PVPCharLists_.WriteTo(_1, _repeated_PVPCharLists_codec);
+		PVPCharLists_.WriteTo(p1, _repeated_PVPCharLists_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class CustomizedCharacterEnterAck : IMessage<CustomizedCharacterEn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CustomizedCharacterEnterAck _1)
+	public void MergeFrom(CustomizedCharacterEnterAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.FirstEnter)
+			if (p1.FirstEnter)
 			{
-				FirstEnter = _1.FirstEnter;
+				FirstEnter = p1.FirstEnter;
 			}
-			PVPCharLists_.Add(_1.PVPCharLists_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			PVPCharLists_.Add(p1.PVPCharLists_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				FirstEnter = _1.ReadBool();
+				FirstEnter = p1.ReadBool();
 				break;
 			case 26u:
-				PVPCharLists_.AddEntriesFrom(_1, _repeated_PVPCharLists_codec);
+				PVPCharLists_.AddEntriesFrom(p1, _repeated_PVPCharLists_codec);
 				break;
 			}
 		}

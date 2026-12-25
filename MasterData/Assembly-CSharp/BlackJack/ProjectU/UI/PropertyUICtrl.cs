@@ -26,11 +26,11 @@ public class PropertyUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Show(CommonPropertyInfo _1)
+	public void Show(CommonPropertyInfo p1)
 	{
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1.Id);
-		mNameText.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-		mValueText.text = "+" + CharacterUtil.GetPropertyValueById((int)_1.Id, _1.Value);
-		UIUtility.SetCharacterPropImg(mImgProp, _1.Id);
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1.Id);
+		mNameText.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+		mValueText.text = "+" + CharacterUtil.GetPropertyValueById((int)p1.Id, p1.Value);
+		UIUtility.SetCharacterPropImg(mImgProp, p1.Id);
 	}
 }

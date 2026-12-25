@@ -52,138 +52,138 @@ public class PeakArenaHeroUIController : UIControllerBase
 		SetButtonClickListener("m_rootBtn", OnHeroClick);
 	}
 
-	public void RefreshHero(PeakArenaHeroUIData _1)
+	public void RefreshHero(PeakArenaHeroUIData p1)
 	{
-		m_data = _1;
+		m_data = p1;
 		m_heroData = null;
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("HeroUIData = null");
 			return;
 		}
-		m_heroData = _1.heroData;
+		m_heroData = p1.heroData;
 		if (m_heroData == null)
 		{
 			Debug.LogError("HeroData = null");
 			return;
 		}
 		SetHeroInfo(m_heroData.charInfo);
-		SetLevelActive(_1.isUIShowVocation);
-		SetVocationActive(_1.isUIShowVocation);
+		SetLevelActive(p1.isUIShowVocation);
+		SetVocationActive(p1.isUIShowVocation);
 		SetSpareTagActive(m_heroData.isSpare);
 		SetBattleAssistActive();
-		if (_1.isUIShowBanned)
+		if (p1.isUIShowBanned)
 		{
-			m_rootStateCtrl.SetToUIStateExtra("Banned", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("Banned", p2: true, p3: false);
 		}
-		else if (_1.isUIShowPicked)
+		else if (p1.isUIShowPicked)
 		{
-			m_rootStateCtrl.SetToUIStateExtra("OnBoard", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("OnBoard", p2: true, p3: false);
 		}
-		else if (_1.isUIShowPickSelect)
+		else if (p1.isUIShowPickSelect)
 		{
-			m_rootStateCtrl.SetToUIStateExtra("Selected", false, false);
+			m_rootStateCtrl.SetToUIStateExtra("Selected", p2: false, p3: false);
 		}
-		else if (_1.isUIShowBanSelect)
+		else if (p1.isUIShowBanSelect)
 		{
-			m_rootStateCtrl.SetToUIStateExtra("RedBanned", false, false);
+			m_rootStateCtrl.SetToUIStateExtra("RedBanned", p2: false, p3: false);
 		}
 		else
 		{
-			m_rootStateCtrl.SetToUIStateExtra("Normal", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
 		}
 	}
 
-	public void RefreshBan(PeakArenaHeroData _1)
+	public void RefreshBan(PeakArenaHeroData p1)
 	{
-		m_heroData = _1;
-		if (_1 != null)
+		m_heroData = p1;
+		if (p1 != null)
 		{
-			SetHeroInfo(_1.charInfo);
-			SetLevelActive(_1: false);
-			SetVocationActive(_1: false);
-			SetSpareTagActive(_1.isSpare);
-			m_rootStateCtrl.SetToUIStateExtra("Show", false, false);
+			SetHeroInfo(p1.charInfo);
+			SetLevelActive(p1: false);
+			SetVocationActive(p1: false);
+			SetSpareTagActive(p1.isSpare);
+			m_rootStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
 		}
 		else
 		{
-			SetLevelActive(_1: false);
-			SetVocationActive(_1: false);
+			SetLevelActive(p1: false);
+			SetVocationActive(p1: false);
 			SetRarity(Rarity.Rarity_N, 0);
-			SetSpareTagActive(_1: false);
-			m_rootStateCtrl.SetToUIStateExtra("Empty", true, false);
+			SetSpareTagActive(p1: false);
+			m_rootStateCtrl.SetToUIStateExtra("Empty", p2: true, p3: false);
 		}
 		SetBattleAssistActive();
 	}
 
-	public void RefreshPick(PeakArenaHeroData _1, bool _1, bool _1)
+	public void RefreshPick(PeakArenaHeroData p1, bool p2, bool p3)
 	{
-		m_heroData = _1;
-		if (_1)
+		m_heroData = p1;
+		if (p2)
 		{
-			SetLevelActive(_1: false);
-			SetVocationActive(_1: false);
+			SetLevelActive(p1: false);
+			SetVocationActive(p1: false);
 			SetRarity(Rarity.Rarity_N, 0);
-			SetSpareTagActive(_1: false);
-			m_rootStateCtrl.SetToUIStateExtra("ShinnyEmpty", false, false);
+			SetSpareTagActive(p1: false);
+			m_rootStateCtrl.SetToUIStateExtra("ShinnyEmpty", p2: false, p3: false);
 		}
-		else if (_1 != null)
+		else if (p1 != null)
 		{
-			SetHeroInfo(_1.charInfo);
-			SetLevelActive(_1);
-			SetVocationActive(_1: true);
-			SetSpareTagActive(_1.isSpare);
-			m_rootStateCtrl.SetToUIStateExtra("Normal", true, false);
+			SetHeroInfo(p1.charInfo);
+			SetLevelActive(p3);
+			SetVocationActive(p1: true);
+			SetSpareTagActive(p1.isSpare);
+			m_rootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
 		}
 		else
 		{
-			SetLevelActive(_1: false);
-			SetVocationActive(_1: false);
+			SetLevelActive(p1: false);
+			SetVocationActive(p1: false);
 			SetRarity(Rarity.Rarity_N, 0);
-			SetSpareTagActive(_1: false);
-			m_rootStateCtrl.SetToUIStateExtra("Empty", true, false);
+			SetSpareTagActive(p1: false);
+			m_rootStateCtrl.SetToUIStateExtra("Empty", p2: true, p3: false);
 		}
 		SetBattleAssistActive();
 	}
 
-	public void RefreshSpare(PeakArenaHeroUIData _1)
+	public void RefreshSpare(PeakArenaHeroUIData p1)
 	{
-		m_data = _1;
-		m_heroData = _1?.heroData;
+		m_data = p1;
+		m_heroData = p1?.heroData;
 		if (m_heroData != null)
 		{
 			SetHeroInfo(m_heroData.charInfo);
-			SetLevelActive(_1.isUIShowVocation);
-			SetVocationActive(_1.isUIShowVocation);
+			SetLevelActive(p1.isUIShowVocation);
+			SetVocationActive(p1.isUIShowVocation);
 			SetSpareTagActive(m_heroData.isSpare);
-			m_rootStateCtrl.SetToUIStateExtra(_1.isUIShowPickSelect ? "Selected" : "Normal", true, false);
+			m_rootStateCtrl.SetToUIStateExtra(p1.isUIShowPickSelect ? "Selected" : "Normal", p2: true, p3: false);
 		}
 		else
 		{
-			SetLevelActive(_1: false);
-			SetVocationActive(_1: false);
+			SetLevelActive(p1: false);
+			SetVocationActive(p1: false);
 			SetRarity(Rarity.Rarity_N, 0);
-			SetSpareTagActive(_1: false);
-			m_rootStateCtrl.SetToUIStateExtra("Empty", true, false);
+			SetSpareTagActive(p1: false);
+			m_rootStateCtrl.SetToUIStateExtra("Empty", p2: true, p3: false);
 		}
 		SetBattleAssistActive();
 	}
 
-	public void RefreshAdjust(PeakArenaHeroData _1)
+	public void RefreshAdjust(PeakArenaHeroData p1)
 	{
-		m_heroData = _1;
-		if (_1 != null)
+		m_heroData = p1;
+		if (p1 != null)
 		{
-			SetHeroInfo(_1.charInfo);
-			SetLevelActive(_1: false);
-			SetVocationActive(_1: false);
-			SetSpareTagActive(_1.isSpare);
-			m_rootStateCtrl.SetActiveSafely(_1: true);
-			m_rootStateCtrl.SetToUIStateExtra("Normal", true, false);
+			SetHeroInfo(p1.charInfo);
+			SetLevelActive(p1: false);
+			SetVocationActive(p1: false);
+			SetSpareTagActive(p1.isSpare);
+			m_rootStateCtrl.SetActiveSafely(p2: true);
+			m_rootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
 		}
 		else
 		{
-			m_rootStateCtrl.SetActiveSafely(_1: false);
+			m_rootStateCtrl.SetActiveSafely(p2: false);
 		}
 		SetBattleAssistActive();
 	}
@@ -193,50 +193,50 @@ public class PeakArenaHeroUIController : UIControllerBase
 		m_rootStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	private void SetHeroInfo(StaticActor _1)
+	private void SetHeroInfo(StaticActor p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			SetRarity(_1._0024EFC(), _1._0024MIC());
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1._0024MIC());
+			SetRarity(p1._0024aGC(), p1._0024IJC());
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1._0024IJC());
 			if (configDataCharacterInfo != null)
 			{
 				m_heroImg.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(configDataCharacterInfo.CharacterShowId));
-				m_levelTxt.text = _1._0024bFC().ToString();
+				m_levelTxt.text = p1._0024WgC().ToString();
 				ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)configDataCharacterInfo.Career);
-				ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
+				ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
 			}
 		}
 	}
 
-	private void SetHeroInfo(CharInstanceInfo _1)
+	private void SetHeroInfo(CharInstanceInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_charId);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.m_charId);
 			if (configDataCharacterInfo != null)
 			{
-				SetRarity(configDataCharacterInfo.GetRarity(_1.m_star), _1.m_charId);
+				SetRarity(configDataCharacterInfo.GetRarity(p1.m_star), p1.m_charId);
 				m_heroImg.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(configDataCharacterInfo.CharacterShowId));
-				m_levelTxt.text = _1.m_level.ToString();
-				ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
+				m_levelTxt.text = p1.m_level.ToString();
+				ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
 			}
 		}
 	}
 
-	private void SetLevelActive(bool _1)
+	private void SetLevelActive(bool p1)
 	{
-		m_levelTxt.transform.parent.SetActiveSafely(_1);
+		m_levelTxt.transform.parent.SetActiveSafely(p1);
 	}
 
-	private void SetVocationActive(bool _1)
+	private void SetVocationActive(bool p1)
 	{
-		m_propertyDummy.SetActiveSafely(_1);
+		m_propertyDummy.SetActiveSafely(p1);
 	}
 
-	private void SetSpareTagActive(bool _1)
+	private void SetSpareTagActive(bool p1)
 	{
-		m_spareTag.SetActiveSafely(_1);
+		m_spareTag.SetActiveSafely(p1);
 	}
 
 	private void SetBattleAssistActive()
@@ -247,40 +247,40 @@ public class PeakArenaHeroUIController : UIControllerBase
 		}
 		if (m_heroData == null || m_heroData.battleAssistId == 0)
 		{
-			m_battleAssistImage.SetActiveSafely(_1: false);
+			m_battleAssistImage.SetActiveSafely(p2: false);
 			return;
 		}
 		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(m_heroData.battleAssistId);
 		if (configDataBattleAssistInfo != null)
 		{
 			m_battleAssistImage.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
-			m_battleAssistImage.SetActiveSafely(_1: true);
+			m_battleAssistImage.SetActiveSafely(p2: true);
 		}
 	}
 
-	private void SetRarity(Rarity _1, int _1)
+	private void SetRarity(Rarity p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case Rarity.Rarity_N:
-			m_qualityStateCtrl.SetToUIStateExtra("N", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("N", p2: true, p3: false);
 			break;
 		case Rarity.Rarity_R:
-			m_qualityStateCtrl.SetToUIStateExtra("R", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("R", p2: true, p3: false);
 			break;
 		case Rarity.Rarity_SR:
-			m_qualityStateCtrl.SetToUIStateExtra("SR", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("SR", p2: true, p3: false);
 			break;
 		case Rarity.Rarity_SSR:
-			m_qualityStateCtrl.SetToUIStateExtra(CharacterUtil.IsURLCollectionChr(_1) ? "LLR" : "SSR", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra(CharacterUtil.IsURLCollectionChr(p2) ? "LLR" : "SSR", p2: true, p3: false);
 			break;
 		default:
-			m_qualityStateCtrl.SetToUIStateExtra("N", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("N", p2: true, p3: false);
 			break;
 		}
 	}
 
-	private void OnHeroClick(UIControllerBase _1)
+	private void OnHeroClick(UIControllerBase p1)
 	{
 		if (EventOnHeroClick != null && m_heroData != null)
 		{

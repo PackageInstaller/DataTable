@@ -26,40 +26,40 @@ public class ComposeLianHuaMultiSuccessUIController : UIControllerBase
 	[AutoBind("./ClickButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_composeSuccessCloseButton;
 
-	public void ShowComposeSuccess(List<BagItem> _1)
+	public void ShowComposeSuccess(List<BagItem> p1)
 	{
-		if (_1.Count <= 0)
+		if (p1.Count <= 0)
 		{
 			return;
 		}
 		for (int i = 0; i < m_itemCtrlList.Count; i++)
 		{
-			if (i < _1.Count)
+			if (i < p1.Count)
 			{
-				m_itemCtrlList.get_Item(i).SetItemInfo(_1.get_Item(i));
-				m_itemCtrlList.get_Item(i).SetActiveSafely(_1: true);
+				m_itemCtrlList.get_Item(i).SetItemInfo(p1.get_Item(i));
+				m_itemCtrlList.get_Item(i).SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_itemCtrlList.get_Item(i).SetActiveSafely(_1: false);
+				m_itemCtrlList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 		m_composeSuccessStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void ShowWeaponSuccess(StaticActor _1, Action _1 = null)
+	public void ShowWeaponSuccess(StaticActor p1, Action p2 = null)
 	{
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024siC();
-		m_weaponSueecssEndAction = _1;
+		ConfigDataWeaponGradeInfo p3 = p1._0024ojC();
+		m_weaponSueecssEndAction = p2;
 		for (int i = 0; i < m_itemCtrlList.Count; i++)
 		{
 			if (i == 0)
 			{
-				m_itemCtrlList.get_Item(i).SetItemInfo(null, configDataWeaponGradeInfo);
+				m_itemCtrlList.get_Item(i).SetItemInfo(null, p3);
 			}
 			else
 			{
-				m_itemCtrlList.get_Item(i).SetActiveSafely(_1: false);
+				m_itemCtrlList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 		m_composeSuccessStateCtrl.SetToUIStateExtra("Show");

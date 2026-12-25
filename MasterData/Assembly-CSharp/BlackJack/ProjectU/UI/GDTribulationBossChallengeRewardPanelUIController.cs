@@ -41,7 +41,7 @@ public class GDTribulationBossChallengeRewardPanelUIController : UIControllerBas
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<GDTribulationBossChallengeRewardItemUIController>(m_rewardObj);
 		m_rewardItemPool.Setup(m_rewardObj, m_rewardRoot);
-		m_rewardObj.SetActiveSafely(_1: false);
+		m_rewardObj.SetActiveSafely(p2: false);
 	}
 
 	private void ResetPos()
@@ -51,26 +51,26 @@ public class GDTribulationBossChallengeRewardPanelUIController : UIControllerBas
 		m_rewardRoot.transform.localPosition = localPosition;
 	}
 
-	public void UpdatePanel(int _1, List<int> _1, bool _1 = false)
+	public void UpdatePanel(int p1, List<int> p2, bool p3 = false)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024zXd(p1);
 		UpdatePlayerIcon();
 		m_scoreText.SetTextSafely(gDTribulationEntryInfo.BossBattleTotalScoreMax);
 		m_rewardItemPool.Deactive();
 		int num = 0;
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			bool _2 = false;
-			GDTribulationBossChallengeRewardItemUIController gDTribulationBossChallengeRewardItemUIController = m_rewardItemPool.Allocate(out _2);
-			if (_2)
+			bool p4 = false;
+			GDTribulationBossChallengeRewardItemUIController gDTribulationBossChallengeRewardItemUIController = m_rewardItemPool.Allocate(out p4);
+			if (p4)
 			{
 				gDTribulationBossChallengeRewardItemUIController.Init();
 				gDTribulationBossChallengeRewardItemUIController.EventOnGetButtonClick += OnRewardItemGetButtonClick;
 			}
-			gDTribulationBossChallengeRewardItemUIController.UpdateItem(_1, item, num);
+			gDTribulationBossChallengeRewardItemUIController.UpdateItem(p1, item, num);
 			num++;
 		}
-		if (_1)
+		if (p3)
 		{
 			ResetPos();
 		}
@@ -78,16 +78,16 @@ public class GDTribulationBossChallengeRewardPanelUIController : UIControllerBas
 
 	private void UpdatePlayerIcon()
 	{
-		UserSummary userSummary = GameStaticVar.gamePlayer._0024gyD();
-		UIUtility.SetPlayerHead(userSummary, m_charImage, m_rarityImage, m_frameImage, _1: false);
+		UserSummary userSummary = GameStaticVar.gamePlayer._0024izD();
+		UIUtility.SetPlayerHead(userSummary, m_charImage, m_rarityImage, m_frameImage, p5: false);
 		m_levelText.text = userSummary.Level.ToString();
 	}
 
-	private void OnRewardItemGetButtonClick(int _1)
+	private void OnRewardItemGetButtonClick(int p1)
 	{
 		if (EventOnRewardItemGetButtonClick != null)
 		{
-			EventOnRewardItemGetButtonClick(_1);
+			EventOnRewardItemGetButtonClick(p1);
 		}
 	}
 }

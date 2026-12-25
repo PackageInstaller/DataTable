@@ -88,53 +88,53 @@ public class InnerAwakenItemUIController : MonoBehaviour, IInnerUpgradeItemUICon
 	{
 		for (int i = 0; i < m_skillCtrls.Count; i++)
 		{
-			m_skillCtrls.get_Item(i).Select(_1: false);
+			m_skillCtrls.get_Item(i).Select(p1: false);
 		}
 		m_selectCtrl.SetToUIStateExtra("Normal");
 	}
 
-	public void OpenUnitInfo(int _1 = 0)
+	public void OpenUnitInfo(int p1 = 0)
 	{
-		m_selectCtrl.SetToUIStateExtra((_1 == 0) ? "Selected" : "Normal");
+		m_selectCtrl.SetToUIStateExtra((p1 == 0) ? "Selected" : "Normal");
 		for (int i = 0; i < m_skillCtrls.Count; i++)
 		{
-			m_skillCtrls.get_Item(i).Select(m_skillCtrls.get_Item(i).m_orgSkillId == _1);
+			m_skillCtrls.get_Item(i).Select(m_skillCtrls.get_Item(i).m_orgSkillId == p1);
 		}
 	}
 
-	public void GetActiveEffects(List<UIPlayingEffectInfo> _1, bool _1 = true)
+	public void GetActiveEffects(List<UIPlayingEffectInfo> p1, bool p2 = true)
 	{
-		_1?.Add(new UIPlayingEffectInfo(m_activingStateCtrl, "OpenAniColor", false, true));
+		p1?.Add(new UIPlayingEffectInfo(m_activingStateCtrl, "OpenAniColor", p3: false, p4: true));
 	}
 
-	public void GetOpenEffects(List<UIPlayingEffectInfo> _1, bool _1 = true)
+	public void GetOpenEffects(List<UIPlayingEffectInfo> p1, bool p2 = true)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.Add(new UIPlayingEffectInfo(m_activingStateCtrl, "Openstay", false, true));
-			_1.Add(new UIPlayingEffectInfo(m_centerStateCtrl, "UnLock", false, true));
+			p1.Add(new UIPlayingEffectInfo(m_activingStateCtrl, "Openstay", p3: false, p4: true));
+			p1.Add(new UIPlayingEffectInfo(m_centerStateCtrl, "UnLock", p3: false, p4: true));
 		}
 	}
 
-	public void GetSkillActiveEffects(List<UIPlayingEffectInfo> _1, int _1, bool _1 = true)
+	public void GetSkillActiveEffects(List<UIPlayingEffectInfo> p1, int p2, bool p3 = true)
 	{
 		foreach (InnerAwaken3CItemUIController skillCtrl in m_skillCtrls)
 		{
-			if (skillCtrl.m_orgSkillId == _1 && skillCtrl.gameObject.activeInHierarchy)
+			if (skillCtrl.m_orgSkillId == p2 && skillCtrl.gameObject.activeInHierarchy)
 			{
-				skillCtrl.GetActiveEffects(_1, _1);
+				skillCtrl.GetActiveEffects(p1, p3);
 				break;
 			}
 		}
 	}
 
-	public void GetSkillOpenEffects(List<UIPlayingEffectInfo> _1, int _1, bool _1 = true)
+	public void GetSkillOpenEffects(List<UIPlayingEffectInfo> p1, int p2, bool p3 = true)
 	{
 		foreach (InnerAwaken3CItemUIController skillCtrl in m_skillCtrls)
 		{
-			if (skillCtrl.m_orgSkillId == _1 && skillCtrl.gameObject.activeInHierarchy)
+			if (skillCtrl.m_orgSkillId == p2 && skillCtrl.gameObject.activeInHierarchy)
 			{
-				skillCtrl.GetOpenEffects(_1, _1);
+				skillCtrl.GetOpenEffects(p1, p3);
 				break;
 			}
 		}
@@ -149,17 +149,17 @@ public class InnerAwakenItemUIController : MonoBehaviour, IInnerUpgradeItemUICon
 		return true;
 	}
 
-	public void UpdateView(int _1, ConfigDataInnerPowerUnitInfo _1, InnerPowerBranch _1)
+	public void UpdateView(int p1, ConfigDataInnerPowerUnitInfo p2, InnerPowerBranch p3)
 	{
-		m_charId = _1;
-		m_selectBranch = _1;
+		m_charId = p1;
+		m_selectBranch = p3;
 		InnerPowerType innerPowerType = InnerPowerType.InnerPowerType_Unknow;
 		innerPowerType = CharacterInnerUIUtil.GetInnerPowerType(m_charId, CharacterInnerUIUtil.GetMainLastUnit(m_charId));
 		UpdateState(innerPowerType);
 		UpdateSkills(innerPowerType);
 	}
 
-	private void UpdateState(InnerPowerType _1)
+	private void UpdateState(InnerPowerType p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(m_charId);
@@ -168,16 +168,16 @@ public class InnerAwakenItemUIController : MonoBehaviour, IInnerUpgradeItemUICon
 			return;
 		}
 		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(m_charId);
-		int _2 = 0;
+		int p2 = 0;
 		ConfigDataInnerPowerUnitInfo mainLastUnit = CharacterInnerUIUtil.GetMainLastUnit(m_charId);
 		InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(m_charId, mainLastUnit);
 		bool flag = CharacterInnerUIUtil.GetCurInnerLevel(m_charId, innerPowerBranch) >= CharacterInnerUIUtil.GetInnerLevel(m_charId, mainLastUnit);
-		bool flag2 = staticActor != null && projectUPlayerContext.GamePlayer._0024FnD(m_charId, out _2);
-		staticActor?._0024bmd();
+		bool flag2 = staticActor != null && projectUPlayerContext.GamePlayer._0024HoD(m_charId, out p2);
+		staticActor?._0024dnd();
 		m_progress.fillAmount = 1f;
 		for (int i = 0; i < m_petalStateCtrls.Count; i++)
 		{
-			m_petalStateCtrls.get_Item(i).SetToUIStateExtra("Normal", true, false);
+			m_petalStateCtrls.get_Item(i).SetToUIStateExtra("Normal", p2: true, p3: false);
 		}
 		if (!flag)
 		{
@@ -185,7 +185,7 @@ public class InnerAwakenItemUIController : MonoBehaviour, IInnerUpgradeItemUICon
 		}
 		else if (!HaveOpenRefinedInfo())
 		{
-			if (staticActor != null && staticActor._0024Bmd(out _2))
+			if (staticActor != null && staticActor._0024Dnd(out p2))
 			{
 				m_activingStateCtrl.SetToUIStateExtra("GrayBreathe");
 			}
@@ -204,26 +204,26 @@ public class InnerAwakenItemUIController : MonoBehaviour, IInnerUpgradeItemUICon
 			{
 				m_activingStateCtrl.SetToUIStateExtra("Openstay");
 			}
-			int num = staticActor?._0024Amd().Point ?? 6;
+			int num = staticActor?._0024Cnd().Point ?? 6;
 			for (int j = 0; j < m_petalStateCtrls.Count; j++)
 			{
 				m_petalStateCtrls.get_Item(j).SetToUIStateExtra((j < num) ? "Light" : "Normal");
 			}
-			m_progress.fillAmount = ((staticActor == null) ? 1f : ((float)staticActor._0024hmd()));
+			m_progress.fillAmount = ((staticActor == null) ? 1f : ((float)staticActor._0024jnd()));
 			m_centerStateCtrl.SetToUIStateExtra((m_progress.fillAmount > 0f) ? "Uping" : "UnLock");
 		}
-		string text = ((!flag) ? "Gray" : PowerType2StateName(_1));
+		string p3 = ((!flag) ? "Gray" : PowerType2StateName(p1));
 		((configDataInnerForceCharacterInfo?.ArcaneSkills.Count ?? 0) switch
 		{
 			2 => m_colorStateCtrls.get_Item(0), 
 			0 => m_colorStateCtrls.get_Item(2), 
 			_ => m_colorStateCtrls.get_Item(1), 
-		}).SetToUIStateExtra(text);
-		m_colorStateCtrls.get_Item(3).SetToUIStateExtra(text);
-		CharacterInnerUIUtil.SetLineColor(transform, linePath, _1, flag);
+		}).SetToUIStateExtra(p3);
+		m_colorStateCtrls.get_Item(3).SetToUIStateExtra(p3);
+		CharacterInnerUIUtil.SetLineColor(transform, linePath, p1, flag);
 	}
 
-	private void UpdateSkills(InnerPowerType _1)
+	private void UpdateSkills(InnerPowerType p1)
 	{
 		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(m_charId);
 		int num = configDataInnerForceCharacterInfo?.ArcaneSkills.Count ?? 0;
@@ -246,8 +246,8 @@ public class InnerAwakenItemUIController : MonoBehaviour, IInnerUpgradeItemUICon
 					m_skillCtrls.Insert(j - 1, innerAwaken3CItemUIController2);
 				}
 			}
-			m_skillCtrls.get_Item(0).UpdateView(m_charId, configDataInnerForceCharacterInfo.ArcaneSkills.get_Item(0), _1);
-			m_skillCtrls.get_Item(1).UpdateView(m_charId, configDataInnerForceCharacterInfo.ArcaneSkills.get_Item(1), _1);
+			m_skillCtrls.get_Item(0).UpdateView(m_charId, configDataInnerForceCharacterInfo.ArcaneSkills.get_Item(0), p1);
+			m_skillCtrls.get_Item(1).UpdateView(m_charId, configDataInnerForceCharacterInfo.ArcaneSkills.get_Item(1), p1);
 			break;
 		case 3:
 		{
@@ -262,18 +262,18 @@ public class InnerAwakenItemUIController : MonoBehaviour, IInnerUpgradeItemUICon
 				}
 			}
 			int count = m_skillCtrls.Count;
-			m_skillCtrls.get_Item(count - 3).UpdateView(m_charId, configDataInnerForceCharacterInfo.ArcaneSkills.get_Item(0), _1);
-			m_skillCtrls.get_Item(count - 2).UpdateView(m_charId, configDataInnerForceCharacterInfo.ArcaneSkills.get_Item(1), _1);
-			m_skillCtrls.get_Item(count - 1).UpdateView(m_charId, configDataInnerForceCharacterInfo.ArcaneSkills.get_Item(2), _1);
+			m_skillCtrls.get_Item(count - 3).UpdateView(m_charId, configDataInnerForceCharacterInfo.ArcaneSkills.get_Item(0), p1);
+			m_skillCtrls.get_Item(count - 2).UpdateView(m_charId, configDataInnerForceCharacterInfo.ArcaneSkills.get_Item(1), p1);
+			m_skillCtrls.get_Item(count - 1).UpdateView(m_charId, configDataInnerForceCharacterInfo.ArcaneSkills.get_Item(2), p1);
 			break;
 		}
 		}
 	}
 
-	public static string PowerType2StateName(InnerPowerType _1)
+	public static string PowerType2StateName(InnerPowerType p1)
 	{
 		string result = "White";
-		switch (_1)
+		switch (p1)
 		{
 		case InnerPowerType.InnerPowerType_Lie:
 			result = "Red";
@@ -299,11 +299,11 @@ public class InnerAwakenItemUIController : MonoBehaviour, IInnerUpgradeItemUICon
 		}
 	}
 
-	private void OnClickSkillBtn(int _1)
+	private void OnClickSkillBtn(int p1)
 	{
 		if (EventOnItemClick != null)
 		{
-			EventOnItemClick(ENInnerPipeLineMaskType.ClickAwakenSkill, _1);
+			EventOnItemClick(ENInnerPipeLineMaskType.ClickAwakenSkill, p1);
 		}
 	}
 
@@ -314,12 +314,12 @@ public class InnerAwakenItemUIController : MonoBehaviour, IInnerUpgradeItemUICon
 		{
 			return true;
 		}
-		InnerForceRefinedInfo innerForceRefinedInfo = staticActor._0024bmd();
+		InnerForceRefinedInfo innerForceRefinedInfo = staticActor._0024dnd();
 		if (innerForceRefinedInfo != null)
 		{
 			return true;
 		}
-		CharacterInnerForceInfo characterInnerForceInfo = staticActor._0024Amd();
+		CharacterInnerForceInfo characterInnerForceInfo = staticActor._0024Cnd();
 		if (characterInnerForceInfo == null)
 		{
 			return false;

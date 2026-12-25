@@ -41,23 +41,23 @@ public class BFPanelGiftUIController : BFPanelBaseUIController
 		m_scrollrc = transform.Find("ItemListScrollView").GetComponent<ScrollRect>();
 	}
 
-	public override void UpdateInfo(ConfigDataBackFlowActivity _1)
+	public override void UpdateInfo(ConfigDataBackFlowActivity p1)
 	{
-		base.UpdateInfo(_1);
+		base.UpdateInfo(p1);
 		m_timeText.text = OperateBackFlowUtil.GetTimeStr();
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 == null || projectUPlayerContext == null)
+		if (p1 == null || projectUPlayerContext == null)
 		{
 			return;
 		}
 		DateTime datetime = projectUPlayerContext.GetCurrServerTime();
 		m_itemdts.Clear();
-		for (int i = 0; i < _1.OperationalActivityParms.Count; i++)
+		for (int i = 0; i < p1.OperationalActivityParms.Count; i++)
 		{
-			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1.OperationalActivityParms.get_Item(i).P1);
+			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p1.OperationalActivityParms.get_Item(i).P1);
 			if (GameDoPay.CheckGoods(configDataGiftStoreItemInfo.CommodityID))
 			{
-				GiftStoreItem giftStoreItem = projectUPlayerContext.GamePlayer._0024lzD(configDataGiftStoreItemInfo.ID);
+				GiftStoreItem giftStoreItem = projectUPlayerContext.GamePlayer._0024nae(configDataGiftStoreItemInfo.ID);
 				if (StoreGiftPanel.IsValidGiftGood(configDataGiftStoreItemInfo, giftStoreItem, datetime))
 				{
 					m_itemdts.Add(new GiftWareItemData
@@ -70,12 +70,12 @@ public class BFPanelGiftUIController : BFPanelBaseUIController
 		}
 		m_itemdts.Sort((GiftWareItemData giftWareItemData, GiftWareItemData giftWareItemData2) =>
 		{
-			ConfigDataGiftStoreItemInfo _2 = null;
-			GiftStoreItem _3 = null;
+			ConfigDataGiftStoreItemInfo p2 = null;
+			GiftStoreItem p3 = null;
 			bool flag = false;
 			bool flag2 = false;
-			flag = StoreGiftWareItem.IsGiftItemSellOut(giftWareItemData.StoreItem, giftWareItemData.ItemCfg, ref _2, ref _3) || !(giftWareItemData.EndSaleTime > datetime);
-			flag2 = StoreGiftWareItem.IsGiftItemSellOut(giftWareItemData2.StoreItem, giftWareItemData2.ItemCfg, ref _2, ref _3) || !(giftWareItemData2.EndSaleTime > datetime);
+			flag = StoreGiftWareItem.IsGiftItemSellOut(giftWareItemData.StoreItem, giftWareItemData.ItemCfg, ref p2, ref p3) || !(giftWareItemData.EndSaleTime > datetime);
+			flag2 = StoreGiftWareItem.IsGiftItemSellOut(giftWareItemData2.StoreItem, giftWareItemData2.ItemCfg, ref p2, ref p3) || !(giftWareItemData2.EndSaleTime > datetime);
 			if (flag && !flag2)
 			{
 				return 1;
@@ -86,9 +86,9 @@ public class BFPanelGiftUIController : BFPanelBaseUIController
 		m_scrollrc.verticalNormalizedPosition = 1f;
 	}
 
-	protected void FillContent(List<GiftWareItemData> _1)
+	protected void FillContent(List<GiftWareItemData> p1)
 	{
-		int num = _1?.Count ?? 0;
+		int num = p1?.Count ?? 0;
 		int num2 = 4;
 		m_itemGroupThree.SetActiveSafely(num > num2);
 		m_itemGroupThreeLine.SetActiveSafely(num > num2);
@@ -97,7 +97,7 @@ public class BFPanelGiftUIController : BFPanelBaseUIController
 		GameObject gameObject = ((num > num2) ? m_itemGroupThree : m_itemGroupTwo);
 		GameObjectUtility.SetGameObjectChildrenActiveCount(gameObject, num);
 		StoreGiftWareItem storeGiftWareItem = null;
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
 			Transform transform;
 			if (gameObject.transform.childCount > i)
@@ -121,7 +121,7 @@ public class BFPanelGiftUIController : BFPanelBaseUIController
 			if (null != storeGiftWareItem)
 			{
 				storeGiftWareItem.BuyOperation = OnBuyGiftGoods;
-				storeGiftWareItem.FillItem(_1.get_Item(i));
+				storeGiftWareItem.FillItem(p1.get_Item(i));
 				Transform transform2 = storeGiftWareItem.transform.Find("ValueGroup/SymbolText2");
 				Transform transform3 = storeGiftWareItem.transform.Find("ValueGroup/SymbolText1");
 				if (null != transform2 && null != transform3 && transform3.gameObject.activeSelf)
@@ -133,18 +133,18 @@ public class BFPanelGiftUIController : BFPanelBaseUIController
 		}
 	}
 
-	private void OnBuyGiftGoods(StoreGiftWareItem _1)
+	private void OnBuyGiftGoods(StoreGiftWareItem p1)
 	{
-		if (!_1.m_bSeldOut)
+		if (!p1.m_bSeldOut)
 		{
 			BuyFuncParam.Clear();
 			BuyFuncParam.Add(0);
-			BuyFuncParam.Add(_1.m_data);
-			itemBuyTask = StoreItemBuyUITask.StartTask(_1.m_data, null, OnBuyCtrlRet);
+			BuyFuncParam.Add(p1.m_data);
+			itemBuyTask = StoreItemBuyUITask.StartTask(p1.m_data, null, OnBuyCtrlRet);
 		}
 	}
 
-	public bool OnBuyCtrlRet(int _1)
+	public bool OnBuyCtrlRet(int p1)
 	{
 		bool result = true;
 		if (BuyFuncParam.Count > 1)
@@ -157,12 +157,12 @@ public class BFPanelGiftUIController : BFPanelBaseUIController
 			}
 			if (!(obj is GoldWareItemData) && obj is GiftWareItemData giftWareItemData)
 			{
-				if (_1 > 1)
+				if (p1 > 1)
 				{
-					(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LzD(giftWareItemData.ItemCfg.ID, out var _2);
-					if (_2 != 0)
+					(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Nae(giftWareItemData.ItemCfg.ID, out var p2);
+					if (p2 != 0)
 					{
-						CommonUtility.ShowErrorCodeStringInfo(_2);
+						CommonUtility.ShowErrorCodeStringInfo(p2);
 						result = false;
 					}
 					else
@@ -181,7 +181,7 @@ public class BFPanelGiftUIController : BFPanelBaseUIController
 				}
 				else
 				{
-					result = GameDoPay.GiftStoreBuyReq(giftWareItemData.ItemCfg, _1);
+					result = GameDoPay.GiftStoreBuyReq(giftWareItemData.ItemCfg, p1);
 				}
 			}
 		}

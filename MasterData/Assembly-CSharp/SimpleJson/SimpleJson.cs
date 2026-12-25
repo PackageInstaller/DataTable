@@ -75,87 +75,87 @@ public static class SimpleJson
 		EscapeTable[9] = 't';
 	}
 
-	public static object DeserializeObject(string _1)
+	public static object DeserializeObject(string p1)
 	{
-		if (TryDeserializeObject(_1, out var _2))
+		if (TryDeserializeObject(p1, out var p2))
 		{
-			return _2;
+			return p2;
 		}
 		throw new SerializationException("Invalid JSON string");
 	}
 
-	public static bool TryDeserializeObject(string _1, out object _1)
+	public static bool TryDeserializeObject(string p1, out object p2)
 	{
-		bool _2 = true;
-		if (_1 != null)
+		bool p3 = true;
+		if (p1 != null)
 		{
-			char[] array = _1.ToCharArray();
-			int _3 = 0;
-			_1 = ParseValue(array, ref _3, ref _2);
+			char[] p4 = p1.ToCharArray();
+			int p5 = 0;
+			p2 = ParseValue(p4, ref p5, ref p3);
 		}
 		else
 		{
-			_1 = null;
+			p2 = null;
 		}
-		return _2;
+		return p3;
 	}
 
-	public static object DeserializeObject(string _1, Type _1, IJsonSerializerStrategy _1)
+	public static object DeserializeObject(string p1, Type p2, IJsonSerializerStrategy p3)
 	{
-		object obj = DeserializeObject(_1);
-		if (!(_1 == null) && (obj == null || !ReflectionUtils.IsAssignableFrom(obj.GetType(), _1)))
+		object obj = DeserializeObject(p1);
+		if (!(p2 == null) && (obj == null || !ReflectionUtils.IsAssignableFrom(obj.GetType(), p2)))
 		{
-			return (_1 ?? CurrentJsonSerializerStrategy).DeserializeObject(obj, _1);
+			return (p3 ?? CurrentJsonSerializerStrategy).DeserializeObject(obj, p2);
 		}
 		return obj;
 	}
 
-	public static object DeserializeObject(string _1, Type _1)
+	public static object DeserializeObject(string p1, Type p2)
 	{
-		return DeserializeObject(_1, _1, null);
+		return DeserializeObject(p1, p2, null);
 	}
 
-	public static T DeserializeObject<T>(string _1, IJsonSerializerStrategy _1)
+	public static T DeserializeObject<T>(string p1, IJsonSerializerStrategy p2)
 	{
-		return (T)DeserializeObject(_1, typeof(T), _1);
+		return (T)DeserializeObject(p1, typeof(T), p2);
 	}
 
-	public static T DeserializeObject<T>(string _1)
+	public static T DeserializeObject<T>(string p1)
 	{
-		return (T)DeserializeObject(_1, typeof(T), null);
+		return (T)DeserializeObject(p1, typeof(T), null);
 	}
 
-	public static string SerializeObject(object _1, IJsonSerializerStrategy _1)
+	public static string SerializeObject(object p1, IJsonSerializerStrategy p2)
 	{
 		StringBuilder stringBuilder = new StringBuilder(2000);
-		if (!SerializeValue(_1, _1, stringBuilder))
+		if (!SerializeValue(p2, p1, stringBuilder))
 		{
 			return null;
 		}
 		return stringBuilder.ToString();
 	}
 
-	public static string SerializeObject(object _1)
+	public static string SerializeObject(object p1)
 	{
-		return SerializeObject(_1, CurrentJsonSerializerStrategy);
+		return SerializeObject(p1, CurrentJsonSerializerStrategy);
 	}
 
-	public static string EscapeToJavascriptString(string _1)
+	public static string EscapeToJavascriptString(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
-			return _1;
+			return p1;
 		}
 		StringBuilder stringBuilder = new StringBuilder();
 		int num = 0;
-		while (num < _1.Length)
+		while (num < p1.Length)
 		{
-			char c = _1.get_Chars(num++);
+			char c = p1.get_Chars(num++);
 			if (c == '\\')
 			{
-				if (_1.Length - num >= 2)
+				if (p1.Length - num >= 2)
 				{
-					switch (_1.get_Chars(num))
+					switch (p1.get_Chars(num))
 					{
 					case '\\':
 						stringBuilder.Append('\\');
@@ -192,41 +192,41 @@ public static class SimpleJson
 		return stringBuilder.ToString();
 	}
 
-	private static IDictionary<string, object> ParseObject(char[] _1, ref int _1, ref bool _1)
+	private static IDictionary<string, object> ParseObject(char[] p1, ref int p2, ref bool p3)
 	{
 		IDictionary<string, object> dictionary = new JsonObject();
-		NextToken(_1, ref _1);
+		NextToken(p1, ref p2);
 		bool flag = false;
 		while (!flag)
 		{
-			switch (LookAhead(_1, _1))
+			switch (LookAhead(p1, p2))
 			{
 			case 0:
-				_1 = false;
+				p3 = false;
 				return null;
 			case 6:
-				NextToken(_1, ref _1);
+				NextToken(p1, ref p2);
 				continue;
 			case 2:
-				NextToken(_1, ref _1);
+				NextToken(p1, ref p2);
 				return dictionary;
 			}
-			string key = ParseString(_1, ref _1, ref _1);
-			if (!_1)
+			string key = ParseString(p1, ref p2, ref p3);
+			if (!p3)
 			{
-				_1 = false;
+				p3 = false;
 				return null;
 			}
-			int num = NextToken(_1, ref _1);
+			int num = NextToken(p1, ref p2);
 			if (num != 5)
 			{
-				_1 = false;
+				p3 = false;
 				return null;
 			}
-			object value = ParseValue(_1, ref _1, ref _1);
-			if (!_1)
+			object value = ParseValue(p1, ref p2, ref p3);
+			if (!p3)
 			{
-				_1 = false;
+				p3 = false;
 				return null;
 			}
 			dictionary.set_Item(key, value);
@@ -234,27 +234,27 @@ public static class SimpleJson
 		return dictionary;
 	}
 
-	private static JsonArray ParseArray(char[] _1, ref int _1, ref bool _1)
+	private static JsonArray ParseArray(char[] p1, ref int p2, ref bool p3)
 	{
 		JsonArray jsonArray = new JsonArray();
-		NextToken(_1, ref _1);
+		NextToken(p1, ref p2);
 		bool flag = false;
 		while (!flag)
 		{
-			switch (LookAhead(_1, _1))
+			switch (LookAhead(p1, p2))
 			{
 			case 0:
-				_1 = false;
+				p3 = false;
 				return null;
 			case 6:
-				NextToken(_1, ref _1);
+				NextToken(p1, ref p2);
 				continue;
 			case 4:
 				break;
 			default:
 			{
-				object item = ParseValue(_1, ref _1, ref _1);
-				if (!_1)
+				object item = ParseValue(p1, ref p2, ref p3);
+				if (!p3)
 				{
 					return null;
 				}
@@ -262,48 +262,48 @@ public static class SimpleJson
 				continue;
 			}
 			}
-			NextToken(_1, ref _1);
+			NextToken(p1, ref p2);
 			break;
 		}
 		return jsonArray;
 	}
 
-	private static object ParseValue(char[] _1, ref int _1, ref bool _1)
+	private static object ParseValue(char[] p1, ref int p2, ref bool p3)
 	{
-		switch (LookAhead(_1, _1))
+		switch (LookAhead(p1, p2))
 		{
 		case 7:
-			return ParseString(_1, ref _1, ref _1);
+			return ParseString(p1, ref p2, ref p3);
 		case 8:
-			return ParseNumber(_1, ref _1, ref _1);
+			return ParseNumber(p1, ref p2, ref p3);
 		case 1:
-			return ParseObject(_1, ref _1, ref _1);
+			return ParseObject(p1, ref p2, ref p3);
 		case 3:
-			return ParseArray(_1, ref _1, ref _1);
+			return ParseArray(p1, ref p2, ref p3);
 		case 9:
-			NextToken(_1, ref _1);
+			NextToken(p1, ref p2);
 			return true;
 		case 10:
-			NextToken(_1, ref _1);
+			NextToken(p1, ref p2);
 			return false;
 		case 11:
-			NextToken(_1, ref _1);
+			NextToken(p1, ref p2);
 			return null;
 		default:
-			_1 = false;
+			p3 = false;
 			return null;
 		}
 	}
 
-	private static string ParseString(char[] _1, ref int _1, ref bool _1)
+	private static string ParseString(char[] p1, ref int p2, ref bool p3)
 	{
 		StringBuilder stringBuilder = new StringBuilder(2000);
-		EatWhitespace(_1, ref _1);
-		char c = _1[_1++];
+		EatWhitespace(p1, ref p2);
+		char c = p1[p2++];
 		bool flag = false;
-		while (!flag && _1 != _1.Length)
+		while (!flag && p2 != p1.Length)
 		{
-			c = _1[_1++];
+			c = p1[p2++];
 			switch (c)
 			{
 			case '"':
@@ -311,11 +311,11 @@ public static class SimpleJson
 				break;
 			case '\\':
 			{
-				if (_1 == _1.Length)
+				if (p2 == p1.Length)
 				{
 					break;
 				}
-				switch (_1[_1++])
+				switch (p1[p2++])
 				{
 				case '"':
 					stringBuilder.Append('"');
@@ -346,30 +346,30 @@ public static class SimpleJson
 				default:
 					continue;
 				}
-				if (_1.Length - _1 < 4)
+				if (p1.Length - p2 < 4)
 				{
 					break;
 				}
-				if (!(_1 = uint.TryParse(new string(_1, _1, 4), NumberStyles.HexNumber, CultureInfo.InvariantCulture, out var result)))
+				if (!(p3 = uint.TryParse(new string(p1, p2, 4), NumberStyles.HexNumber, CultureInfo.InvariantCulture, out var result)))
 				{
 					return "";
 				}
 				if (55296 <= result && result <= 56319)
 				{
-					_1 += 4;
-					if (_1.Length - _1 < 6 || !(new string(_1, _1, 2) == "\\u") || !uint.TryParse(new string(_1, _1 + 2, 4), NumberStyles.HexNumber, CultureInfo.InvariantCulture, out var result2) || 56320 > result2 || result2 > 57343)
+					p2 += 4;
+					if (p1.Length - p2 < 6 || !(new string(p1, p2, 2) == "\\u") || !uint.TryParse(new string(p1, p2 + 2, 4), NumberStyles.HexNumber, CultureInfo.InvariantCulture, out var result2) || 56320 > result2 || result2 > 57343)
 					{
-						_1 = false;
+						p3 = false;
 						return "";
 					}
 					stringBuilder.Append((char)result);
 					stringBuilder.Append((char)result2);
-					_1 += 6;
+					p2 += 6;
 				}
 				else
 				{
 					stringBuilder.Append(ConvertFromUtf32((int)result));
-					_1 += 4;
+					p2 += 4;
 				}
 				continue;
 			}
@@ -381,87 +381,87 @@ public static class SimpleJson
 		}
 		if (!flag)
 		{
-			_1 = false;
+			p3 = false;
 			return null;
 		}
 		return stringBuilder.ToString();
 	}
 
-	private static string ConvertFromUtf32(int _1)
+	private static string ConvertFromUtf32(int p1)
 	{
-		if (_1 < 0 || _1 > 1114111)
+		if (p1 < 0 || p1 > 1114111)
 		{
 			throw new ArgumentOutOfRangeException("utf32", "The argument must be from 0 to 0x10FFFF.");
 		}
-		if (55296 <= _1 && _1 <= 57343)
+		if (55296 <= p1 && p1 <= 57343)
 		{
 			throw new ArgumentOutOfRangeException("utf32", "The argument must not be in surrogate pair range.");
 		}
-		if (_1 < 65536)
+		if (p1 < 65536)
 		{
-			return new string((char)_1, 1);
+			return new string((char)p1, 1);
 		}
-		_1 -= 65536;
+		p1 -= 65536;
 		return new string(new char[2]
 		{
-			(char)((_1 >> 10) + 55296),
-			(char)(_1 % 1024 + 56320)
+			(char)((p1 >> 10) + 55296),
+			(char)(p1 % 1024 + 56320)
 		});
 	}
 
-	private static object ParseNumber(char[] _1, ref int _1, ref bool _1)
+	private static object ParseNumber(char[] p1, ref int p2, ref bool p3)
 	{
-		EatWhitespace(_1, ref _1);
-		int lastIndexOfNumber = GetLastIndexOfNumber(_1, _1);
-		int length = lastIndexOfNumber - _1 + 1;
-		string text = new string(_1, _1, length);
+		EatWhitespace(p1, ref p2);
+		int lastIndexOfNumber = GetLastIndexOfNumber(p1, p2);
+		int length = lastIndexOfNumber - p2 + 1;
+		string text = new string(p1, p2, length);
 		object result2;
 		if (text.IndexOf(".", StringComparison.OrdinalIgnoreCase) != -1 || text.IndexOf("e", StringComparison.OrdinalIgnoreCase) != -1)
 		{
-			_1 = double.TryParse(new string(_1, _1, length), NumberStyles.Any, CultureInfo.InvariantCulture, out var result);
+			p3 = double.TryParse(new string(p1, p2, length), NumberStyles.Any, CultureInfo.InvariantCulture, out var result);
 			result2 = result;
 		}
 		else
 		{
-			_1 = long.TryParse(new string(_1, _1, length), NumberStyles.Any, CultureInfo.InvariantCulture, out var result3);
+			p3 = long.TryParse(new string(p1, p2, length), NumberStyles.Any, CultureInfo.InvariantCulture, out var result3);
 			result2 = result3;
 		}
-		_1 = lastIndexOfNumber + 1;
+		p2 = lastIndexOfNumber + 1;
 		return result2;
 	}
 
-	private static int GetLastIndexOfNumber(char[] _1, int _1)
+	private static int GetLastIndexOfNumber(char[] p1, int p2)
 	{
 		int i;
-		for (i = _1; i < _1.Length && "0123456789+-.eE".IndexOf(_1[i]) != -1; i++)
+		for (i = p2; i < p1.Length && "0123456789+-.eE".IndexOf(p1[i]) != -1; i++)
 		{
 		}
 		return i - 1;
 	}
 
-	private static void EatWhitespace(char[] _1, ref int _1)
+	private static void EatWhitespace(char[] p1, ref int p2)
 	{
-		while (_1 < _1.Length && " \t\n\r\b\f".IndexOf(_1[_1]) != -1)
+		while (p2 < p1.Length && " \t\n\r\b\f".IndexOf(p1[p2]) != -1)
 		{
-			_1++;
+			p2++;
 		}
 	}
 
-	private static int LookAhead(char[] _1, int _1)
+	private static int LookAhead(char[] p1, int p2)
 	{
-		int _2 = _1;
-		return NextToken(_1, ref _2);
+		int p3 = p2;
+		return NextToken(p1, ref p3);
 	}
 
-	private static int NextToken(char[] _1, ref int _1)
+	private static int NextToken(char[] p1, ref int p2)
 	{
-		EatWhitespace(_1, ref _1);
-		if (_1 == _1.Length)
+		EatWhitespace(p1, ref p2);
+		if (p2 == p1.Length)
 		{
 			return 0;
 		}
-		char c = _1[_1];
-		_1++;
+		char c = p1[p2];
+		p2++;
 		switch (c)
 		{
 		case '{':
@@ -492,21 +492,21 @@ public static class SimpleJson
 			return 5;
 		default:
 		{
-			_1--;
-			int num = _1.Length - _1;
-			if (num >= 5 && _1[_1] == 'f' && _1[_1 + 1] == 'a' && _1[_1 + 2] == 'l' && _1[_1 + 3] == 's' && _1[_1 + 4] == 'e')
+			p2--;
+			int num = p1.Length - p2;
+			if (num >= 5 && p1[p2] == 'f' && p1[p2 + 1] == 'a' && p1[p2 + 2] == 'l' && p1[p2 + 3] == 's' && p1[p2 + 4] == 'e')
 			{
-				_1 += 5;
+				p2 += 5;
 				return 10;
 			}
-			if (num >= 4 && _1[_1] == 't' && _1[_1 + 1] == 'r' && _1[_1 + 2] == 'u' && _1[_1 + 3] == 'e')
+			if (num >= 4 && p1[p2] == 't' && p1[p2 + 1] == 'r' && p1[p2 + 2] == 'u' && p1[p2 + 3] == 'e')
 			{
-				_1 += 4;
+				p2 += 4;
 				return 9;
 			}
-			if (num >= 4 && _1[_1] == 'n' && _1[_1 + 1] == 'u' && _1[_1 + 2] == 'l' && _1[_1 + 3] == 'l')
+			if (num >= 4 && p1[p2] == 'n' && p1[p2 + 1] == 'u' && p1[p2 + 2] == 'l' && p1[p2 + 3] == 'l')
 			{
-				_1 += 4;
+				p2 += 4;
 				return 11;
 			}
 			return 0;
@@ -514,53 +514,53 @@ public static class SimpleJson
 		}
 	}
 
-	private static bool SerializeValue(IJsonSerializerStrategy _1, object _1, StringBuilder _1)
+	private static bool SerializeValue(IJsonSerializerStrategy p1, object p2, StringBuilder p3)
 	{
 		bool flag = true;
-		if (_1 is string text)
+		if (p2 is string p4)
 		{
-			flag = SerializeString(text, _1);
+			flag = SerializeString(p4, p3);
 		}
-		else if (_1 is IDictionary<string, object> dictionary)
+		else if (p2 is IDictionary<string, object> dictionary)
 		{
-			flag = SerializeObject(_1, dictionary.Keys, dictionary.Values, _1);
+			flag = SerializeObject(p1, dictionary.Keys, dictionary.Values, p3);
 		}
-		else if (_1 is IDictionary<string, string> dictionary2)
+		else if (p2 is IDictionary<string, string> dictionary2)
 		{
-			flag = SerializeObject(_1, dictionary2.Keys, dictionary2.Values, _1);
+			flag = SerializeObject(p1, dictionary2.Keys, dictionary2.Values, p3);
 		}
-		else if (_1 is IEnumerable enumerable)
+		else if (p2 is IEnumerable p5)
 		{
-			flag = SerializeArray(_1, enumerable, _1);
+			flag = SerializeArray(p1, p5, p3);
 		}
-		else if (IsNumeric(_1))
+		else if (IsNumeric(p2))
 		{
-			flag = SerializeNumber(_1, _1);
+			flag = SerializeNumber(p2, p3);
 		}
-		else if (_1 is bool)
+		else if (p2 is bool)
 		{
-			_1.Append(((bool)_1) ? "true" : "false");
+			p3.Append(((bool)p2) ? "true" : "false");
 		}
-		else if (_1 == null)
+		else if (p2 == null)
 		{
-			_1.Append("null");
+			p3.Append("null");
 		}
 		else
 		{
-			flag = _1.TrySerializeNonPrimitiveObject(_1, out var _2);
+			flag = p1.TrySerializeNonPrimitiveObject(p2, out var p6);
 			if (flag)
 			{
-				SerializeValue(_1, _2, _1);
+				SerializeValue(p1, p6, p3);
 			}
 		}
 		return flag;
 	}
 
-	private static bool SerializeObject(IJsonSerializerStrategy _1, IEnumerable _1, IEnumerable _1, StringBuilder _1)
+	private static bool SerializeObject(IJsonSerializerStrategy p1, IEnumerable p2, IEnumerable p3, StringBuilder p4)
 	{
-		_1.Append("{");
-		IEnumerator enumerator = _1.GetEnumerator();
-		IEnumerator enumerator2 = _1.GetEnumerator();
+		p4.Append("{");
+		IEnumerator enumerator = p2.GetEnumerator();
+		IEnumerator enumerator2 = p3.GetEnumerator();
 		bool flag = true;
 		while (enumerator.MoveNext() && enumerator2.MoveNext())
 		{
@@ -568,59 +568,59 @@ public static class SimpleJson
 			object current2 = enumerator2.Current;
 			if (!flag)
 			{
-				_1.Append(",");
+				p4.Append(",");
 			}
-			if (current is string text)
+			if (current is string p5)
 			{
-				SerializeString(text, _1);
+				SerializeString(p5, p4);
 			}
-			else if (!SerializeValue(_1, current2, _1))
+			else if (!SerializeValue(p1, current2, p4))
 			{
 				return false;
 			}
-			_1.Append(":");
-			if (!SerializeValue(_1, current2, _1))
+			p4.Append(":");
+			if (!SerializeValue(p1, current2, p4))
 			{
 				return false;
 			}
 			flag = false;
 		}
-		_1.Append("}");
+		p4.Append("}");
 		return true;
 	}
 
-	private static bool SerializeArray(IJsonSerializerStrategy _1, IEnumerable _1, StringBuilder _1)
+	private static bool SerializeArray(IJsonSerializerStrategy p1, IEnumerable p2, StringBuilder p3)
 	{
-		_1.Append("[");
+		p3.Append("[");
 		bool flag = true;
-		foreach (object item in _1)
+		foreach (object item in p2)
 		{
 			if (!flag)
 			{
-				_1.Append(",");
+				p3.Append(",");
 			}
-			if (!SerializeValue(_1, item, _1))
+			if (!SerializeValue(p1, item, p3))
 			{
 				return false;
 			}
 			flag = false;
 		}
-		_1.Append("]");
+		p3.Append("]");
 		return true;
 	}
 
-	private static bool SerializeString(string _1, StringBuilder _1)
+	private static bool SerializeString(string p1, StringBuilder p2)
 	{
-		if (_1.IndexOfAny(EscapeCharacters) == -1)
+		if (p1.IndexOfAny(EscapeCharacters) == -1)
 		{
-			_1.Append('"');
-			_1.Append(_1);
-			_1.Append('"');
+			p2.Append('"');
+			p2.Append(p1);
+			p2.Append('"');
 			return true;
 		}
-		_1.Append('"');
+		p2.Append('"');
 		int num = 0;
-		char[] array = _1.ToCharArray();
+		char[] array = p1.ToCharArray();
 		for (int i = 0; i < array.Length; i++)
 		{
 			char c = array[i];
@@ -631,96 +631,96 @@ public static class SimpleJson
 			}
 			if (num > 0)
 			{
-				_1.Append(array, i - num, num);
+				p2.Append(array, i - num, num);
 				num = 0;
 			}
-			_1.Append('\\');
-			_1.Append(EscapeTable[(uint)c]);
+			p2.Append('\\');
+			p2.Append(EscapeTable[(uint)c]);
 		}
 		if (num > 0)
 		{
-			_1.Append(array, array.Length - num, num);
+			p2.Append(array, array.Length - num, num);
 		}
-		_1.Append('"');
+		p2.Append('"');
 		return true;
 	}
 
-	private static bool SerializeNumber(object _1, StringBuilder _1)
+	private static bool SerializeNumber(object p1, StringBuilder p2)
 	{
-		if (_1 is long)
+		if (p1 is long)
 		{
-			_1.Append(((long)_1).ToString(CultureInfo.InvariantCulture));
+			p2.Append(((long)p1).ToString(CultureInfo.InvariantCulture));
 		}
-		else if (_1 is ulong)
+		else if (p1 is ulong)
 		{
-			_1.Append(((ulong)_1).ToString(CultureInfo.InvariantCulture));
+			p2.Append(((ulong)p1).ToString(CultureInfo.InvariantCulture));
 		}
-		else if (_1 is int)
+		else if (p1 is int)
 		{
-			_1.Append(((int)_1).ToString(CultureInfo.InvariantCulture));
+			p2.Append(((int)p1).ToString(CultureInfo.InvariantCulture));
 		}
-		else if (_1 is uint)
+		else if (p1 is uint)
 		{
-			_1.Append(((uint)_1).ToString(CultureInfo.InvariantCulture));
+			p2.Append(((uint)p1).ToString(CultureInfo.InvariantCulture));
 		}
-		else if (_1 is decimal)
+		else if (p1 is decimal)
 		{
-			_1.Append(((decimal)_1).ToString(CultureInfo.InvariantCulture));
+			p2.Append(((decimal)p1).ToString(CultureInfo.InvariantCulture));
 		}
-		else if (_1 is float)
+		else if (p1 is float)
 		{
-			_1.Append(((float)_1).ToString(CultureInfo.InvariantCulture));
+			p2.Append(((float)p1).ToString(CultureInfo.InvariantCulture));
 		}
 		else
 		{
-			_1.Append(Convert.ToDouble(_1, CultureInfo.InvariantCulture).ToString("r", CultureInfo.InvariantCulture));
+			p2.Append(Convert.ToDouble(p1, CultureInfo.InvariantCulture).ToString("r", CultureInfo.InvariantCulture));
 		}
 		return true;
 	}
 
-	private static bool IsNumeric(object _1)
+	private static bool IsNumeric(object p1)
 	{
-		if (_1 is sbyte)
+		if (p1 is sbyte)
 		{
 			return true;
 		}
-		if (_1 is byte)
+		if (p1 is byte)
 		{
 			return true;
 		}
-		if (_1 is short)
+		if (p1 is short)
 		{
 			return true;
 		}
-		if (_1 is ushort)
+		if (p1 is ushort)
 		{
 			return true;
 		}
-		if (_1 is int)
+		if (p1 is int)
 		{
 			return true;
 		}
-		if (_1 is uint)
+		if (p1 is uint)
 		{
 			return true;
 		}
-		if (_1 is long)
+		if (p1 is long)
 		{
 			return true;
 		}
-		if (_1 is ulong)
+		if (p1 is ulong)
 		{
 			return true;
 		}
-		if (_1 is float)
+		if (p1 is float)
 		{
 			return true;
 		}
-		if (_1 is double)
+		if (p1 is double)
 		{
 			return true;
 		}
-		if (_1 is decimal)
+		if (p1 is decimal)
 		{
 			return true;
 		}

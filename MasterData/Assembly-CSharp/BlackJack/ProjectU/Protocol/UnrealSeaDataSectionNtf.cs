@@ -82,16 +82,16 @@ public sealed class UnrealSeaDataSectionNtf : IMessage<UnrealSeaDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public UnrealSeaDataSectionNtf(UnrealSeaDataSectionNtf _1)
+	public UnrealSeaDataSectionNtf(UnrealSeaDataSectionNtf p1)
 		: this()
 	{
-		CompletedLevelIds_ = _1.CompletedLevelIds_.Clone();
-		CompletedDialogSectionIds_ = _1.CompletedDialogSectionIds_.Clone();
-		ReceivedStarRewardIds_ = _1.ReceivedStarRewardIds_.Clone();
-		CompletedTreasureBoxSectionIds_ = _1.CompletedTreasureBoxSectionIds_.Clone();
-		CompletedNewsIds_ = _1.CompletedNewsIds_.Clone();
-		CompletedActionIds_ = _1.CompletedActionIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CompletedLevelIds_ = p1.CompletedLevelIds_.Clone();
+		CompletedDialogSectionIds_ = p1.CompletedDialogSectionIds_.Clone();
+		ReceivedStarRewardIds_ = p1.ReceivedStarRewardIds_.Clone();
+		CompletedTreasureBoxSectionIds_ = p1.CompletedTreasureBoxSectionIds_.Clone();
+		CompletedNewsIds_ = p1.CompletedNewsIds_.Clone();
+		CompletedActionIds_ = p1.CompletedActionIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -101,47 +101,47 @@ public sealed class UnrealSeaDataSectionNtf : IMessage<UnrealSeaDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as UnrealSeaDataSectionNtf);
+		return Equals(p1 as UnrealSeaDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(UnrealSeaDataSectionNtf _1)
+	public bool Equals(UnrealSeaDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!CompletedLevelIds_.Equals(_1.CompletedLevelIds_))
+		if (!CompletedLevelIds_.Equals(p1.CompletedLevelIds_))
 		{
 			return false;
 		}
-		if (!CompletedDialogSectionIds_.Equals(_1.CompletedDialogSectionIds_))
+		if (!CompletedDialogSectionIds_.Equals(p1.CompletedDialogSectionIds_))
 		{
 			return false;
 		}
-		if (!ReceivedStarRewardIds_.Equals(_1.ReceivedStarRewardIds_))
+		if (!ReceivedStarRewardIds_.Equals(p1.ReceivedStarRewardIds_))
 		{
 			return false;
 		}
-		if (!CompletedTreasureBoxSectionIds_.Equals(_1.CompletedTreasureBoxSectionIds_))
+		if (!CompletedTreasureBoxSectionIds_.Equals(p1.CompletedTreasureBoxSectionIds_))
 		{
 			return false;
 		}
-		if (!CompletedNewsIds.Equals(_1.CompletedNewsIds))
+		if (!CompletedNewsIds.Equals(p1.CompletedNewsIds))
 		{
 			return false;
 		}
-		if (!CompletedActionIds_.Equals(_1.CompletedActionIds_))
+		if (!CompletedActionIds_.Equals(p1.CompletedActionIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -168,17 +168,17 @@ public sealed class UnrealSeaDataSectionNtf : IMessage<UnrealSeaDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		CompletedLevelIds_.WriteTo(_1, _repeated_CompletedLevelIds_codec);
-		CompletedDialogSectionIds_.WriteTo(_1, _repeated_CompletedDialogSectionIds_codec);
-		ReceivedStarRewardIds_.WriteTo(_1, _repeated_ReceivedStarRewardIds_codec);
-		CompletedTreasureBoxSectionIds_.WriteTo(_1, _repeated_CompletedTreasureBoxSectionIds_codec);
-		CompletedNewsIds_.WriteTo(_1, _map_CompletedNewsIds_codec);
-		CompletedActionIds_.WriteTo(_1, _repeated_CompletedActionIds_codec);
+		CompletedLevelIds_.WriteTo(p1, _repeated_CompletedLevelIds_codec);
+		CompletedDialogSectionIds_.WriteTo(p1, _repeated_CompletedDialogSectionIds_codec);
+		ReceivedStarRewardIds_.WriteTo(p1, _repeated_ReceivedStarRewardIds_codec);
+		CompletedTreasureBoxSectionIds_.WriteTo(p1, _repeated_CompletedTreasureBoxSectionIds_codec);
+		CompletedNewsIds_.WriteTo(p1, _map_CompletedNewsIds_codec);
+		CompletedActionIds_.WriteTo(p1, _repeated_CompletedActionIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -200,53 +200,53 @@ public sealed class UnrealSeaDataSectionNtf : IMessage<UnrealSeaDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(UnrealSeaDataSectionNtf _1)
+	public void MergeFrom(UnrealSeaDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			CompletedLevelIds_.Add(_1.CompletedLevelIds_);
-			CompletedDialogSectionIds_.Add(_1.CompletedDialogSectionIds_);
-			ReceivedStarRewardIds_.Add(_1.ReceivedStarRewardIds_);
-			CompletedTreasureBoxSectionIds_.Add(_1.CompletedTreasureBoxSectionIds_);
-			CompletedNewsIds_.Add(_1.CompletedNewsIds_);
-			CompletedActionIds_.Add(_1.CompletedActionIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CompletedLevelIds_.Add(p1.CompletedLevelIds_);
+			CompletedDialogSectionIds_.Add(p1.CompletedDialogSectionIds_);
+			ReceivedStarRewardIds_.Add(p1.ReceivedStarRewardIds_);
+			CompletedTreasureBoxSectionIds_.Add(p1.CompletedTreasureBoxSectionIds_);
+			CompletedNewsIds_.Add(p1.CompletedNewsIds_);
+			CompletedActionIds_.Add(p1.CompletedActionIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
 			case 10u:
-				CompletedLevelIds_.AddEntriesFrom(_1, _repeated_CompletedLevelIds_codec);
+				CompletedLevelIds_.AddEntriesFrom(p1, _repeated_CompletedLevelIds_codec);
 				break;
 			case 16u:
 			case 18u:
-				CompletedDialogSectionIds_.AddEntriesFrom(_1, _repeated_CompletedDialogSectionIds_codec);
+				CompletedDialogSectionIds_.AddEntriesFrom(p1, _repeated_CompletedDialogSectionIds_codec);
 				break;
 			case 24u:
 			case 26u:
-				ReceivedStarRewardIds_.AddEntriesFrom(_1, _repeated_ReceivedStarRewardIds_codec);
+				ReceivedStarRewardIds_.AddEntriesFrom(p1, _repeated_ReceivedStarRewardIds_codec);
 				break;
 			case 32u:
 			case 34u:
-				CompletedTreasureBoxSectionIds_.AddEntriesFrom(_1, _repeated_CompletedTreasureBoxSectionIds_codec);
+				CompletedTreasureBoxSectionIds_.AddEntriesFrom(p1, _repeated_CompletedTreasureBoxSectionIds_codec);
 				break;
 			case 42u:
-				CompletedNewsIds_.AddEntriesFrom(_1, _map_CompletedNewsIds_codec);
+				CompletedNewsIds_.AddEntriesFrom(p1, _map_CompletedNewsIds_codec);
 				break;
 			case 48u:
 			case 50u:
-				CompletedActionIds_.AddEntriesFrom(_1, _repeated_CompletedActionIds_codec);
+				CompletedActionIds_.AddEntriesFrom(p1, _repeated_CompletedActionIds_codec);
 				break;
 			}
 		}

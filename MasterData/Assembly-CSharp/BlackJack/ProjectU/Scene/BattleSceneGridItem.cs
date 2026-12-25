@@ -27,8 +27,8 @@ public class BattleSceneGridItem
 		{
 			if (m_battleGridGuidePath == null)
 			{
-				GameObject gameObject = new GameObject(BattleGridDecal.Name);
-				m_battleGridGuidePath = new BattleGridGuidePath(gameObject);
+				GameObject p = new GameObject(BattleGridDecal.Name);
+				m_battleGridGuidePath = new BattleGridGuidePath(p);
 				m_battleGridGuidePath.UpdateGridPosition(BattleGridDecal.Position);
 				m_battleGridGuidePath.InitRendererComponent(BattleGridDecal.DecalMeshFilter.sharedMesh);
 			}
@@ -46,8 +46,8 @@ public class BattleSceneGridItem
 		{
 			if (m_battleGridDangerRange == null)
 			{
-				GameObject gameObject = new GameObject(BattleGridDecal.Name);
-				m_battleGridDangerRange = new BattleGridDangerRange(gameObject);
+				GameObject p = new GameObject(BattleGridDecal.Name);
+				m_battleGridDangerRange = new BattleGridDangerRange(p);
 				m_battleGridDangerRange.UpdateGridPosition(BattleGridDecal.Position);
 				m_battleGridDangerRange.InitRendererComponent(BattleGridDecal.DecalMeshFilter.sharedMesh);
 			}
@@ -55,13 +55,13 @@ public class BattleSceneGridItem
 		}
 	}
 
-	public BattleSceneGridItem(Transform _1, Grid2D _1)
+	public BattleSceneGridItem(Transform p1, Grid2D p2)
 	{
-		Parent = _1;
-		m_gridPosition = _1;
+		Parent = p1;
+		m_gridPosition = p2;
 	}
 
-	public void ShowOrHidePositionText(bool _1)
+	public void ShowOrHidePositionText(bool p1)
 	{
 		if (m_textMesh == null)
 		{
@@ -83,12 +83,12 @@ public class BattleSceneGridItem
 			material.renderQueue = 3050;
 			component.material = material;
 		}
-		m_textMesh.SetActiveSafely(_1);
+		m_textMesh.SetActiveSafely(p1);
 	}
 
-	public void ShowGuidePath(Color _1, ref Material _1)
+	public void ShowGuidePath(Color p1, ref Material p2)
 	{
-		BattleGridGuidePath.UpdateGridMaterial(_1, ref _1);
+		BattleGridGuidePath.UpdateGridMaterial(p1, ref p2);
 		BattleGridGuidePath.SetParent(Parent);
 		BattleGridGuidePath.Show();
 	}
@@ -101,51 +101,51 @@ public class BattleSceneGridItem
 		}
 	}
 
-	public void InitDecalGameObject(GameObject _1)
+	public void InitDecalGameObject(GameObject p1)
 	{
 		if (BattleGridDecal == null)
 		{
-			BattleGridDecal = new BattleGridDecal(_1);
+			BattleGridDecal = new BattleGridDecal(p1);
 			BattleGridDecal.SetParent(Parent);
 			BattleGridDecal.UpdateGridPosition();
 		}
 	}
 
-	public void ShowDecal(Color _1, ref Material _1, float _1 = 0f, bool _1 = false)
+	public void ShowDecal(Color p1, ref Material p2, float p3 = 0f, bool p4 = false)
 	{
 		if (BattleGridDecal == null)
 		{
 			Debug.LogError($"Decal尚未初始化：{m_gridPosition}");
 			return;
 		}
-		BattleGridDecal.UpdateGirdVertexColor(_1);
-		ShowDecal(ref _1, _1, _1);
+		BattleGridDecal.UpdateGirdVertexColor(p1);
+		ShowDecal(ref p2, p3, p4);
 	}
 
-	public void UpdateGirdVertexColor(Color _1, ref Material _1)
+	public void UpdateGirdVertexColor(Color p1, ref Material p2)
 	{
 		if (BattleGridDecal == null)
 		{
 			Debug.LogError($"Decal尚未初始化：{m_gridPosition}");
 			return;
 		}
-		BattleGridDecal.DecalMeshRenderer.material = _1;
-		BattleGridDecal.UpdateGirdVertexColor(_1);
+		BattleGridDecal.DecalMeshRenderer.material = p2;
+		BattleGridDecal.UpdateGirdVertexColor(p1);
 		BattleGridDecal.Show();
 	}
 
-	public void ShowDecal(ref Material _1, float _1 = 0f, bool _1 = false)
+	public void ShowDecal(ref Material p1, float p2 = 0f, bool p3 = false)
 	{
 		if (BattleGridDecal == null)
 		{
 			Debug.LogError($"Decal尚未初始化：{m_gridPosition}");
 			return;
 		}
-		BattleGridDecal.DecalMeshRenderer.material = _1;
-		BattleGridDecal.Show(_1, _1);
+		BattleGridDecal.DecalMeshRenderer.material = p1;
+		BattleGridDecal.Show(p2, p3);
 	}
 
-	public void HideDecal(float _1 = 0f, bool _1 = false)
+	public void HideDecal(float p1 = 0f, bool p2 = false)
 	{
 		if (BattleGridDecal == null)
 		{
@@ -153,13 +153,13 @@ public class BattleSceneGridItem
 		}
 		else
 		{
-			BattleGridDecal.Hide(_1, _1);
+			BattleGridDecal.Hide(p1, p2);
 		}
 	}
 
-	public void ShowOrHideAimRangeGridEffect(GameObject _1, string _1, bool _1, bool _1 = false, int _1 = 0)
+	public void ShowOrHideAimRangeGridEffect(GameObject p1, string p2, bool p3, bool p4 = false, int p5 = 0)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
@@ -170,22 +170,22 @@ public class BattleSceneGridItem
 		}
 		if (m_aimGridEffect == null)
 		{
-			if (!_1)
+			if (!p3)
 			{
 				return;
 			}
 			m_aimGridEffect = new BattleGridEffect();
 			m_aimGridEffect.InitializePosition(BattleGridDecal.Position);
 		}
-		m_aimGridEffect.InitializePrefab(_1, _1);
-		m_aimGridEffect.Rotation = _1;
-		if (_1)
+		m_aimGridEffect.InitializePrefab(p1, p2);
+		m_aimGridEffect.Rotation = p5;
+		if (p3)
 		{
-			m_aimGridEffect.Show(_1, CreateMesh(BattleGridDecal.DecalMeshFilter.mesh));
+			m_aimGridEffect.Show(p2, CreateMesh(BattleGridDecal.DecalMeshFilter.mesh));
 		}
 		else
 		{
-			m_aimGridEffect.Hide(_1);
+			m_aimGridEffect.Hide(p2);
 		}
 		m_aimGridEffect.SetParent(Parent);
 	}
@@ -198,13 +198,13 @@ public class BattleSceneGridItem
 		}
 	}
 
-	public void ShowAimRange(ref Material _1, Color _1)
+	public void ShowAimRange(ref Material p1, Color p2)
 	{
-		GameObject gameObject = new GameObject(BattleGridDecal.Name);
-		BattleGridAimRange = new BattleGridAimRange(gameObject);
-		Mesh mesh = CreateMesh(BattleGridDecal.DecalMeshFilter.mesh);
-		BattleGridAimRange.UpdateGridMeshAndPosition(mesh, BattleGridDecal.Position);
-		BattleGridAimRange.UpdateGridMaterial(ref _1, _1);
+		GameObject p3 = new GameObject(BattleGridDecal.Name);
+		BattleGridAimRange = new BattleGridAimRange(p3);
+		Mesh p4 = CreateMesh(BattleGridDecal.DecalMeshFilter.mesh);
+		BattleGridAimRange.UpdateGridMeshAndPosition(p4, BattleGridDecal.Position);
+		BattleGridAimRange.UpdateGridMaterial(ref p1, p2);
 		BattleGridAimRange.SetParent(Parent);
 		BattleGridAimRange.Show();
 	}
@@ -217,9 +217,9 @@ public class BattleSceneGridItem
 		}
 	}
 
-	public void ShowDangerRange(ref Color _1, ref Material _1)
+	public void ShowDangerRange(ref Color p1, ref Material p2)
 	{
-		BattleGridDangerRange.UpdateGridMaterial(ref _1, ref _1);
+		BattleGridDangerRange.UpdateGridMaterial(ref p1, ref p2);
 		BattleGridDangerRange.SetParent(Parent);
 		BattleGridDangerRange.Show();
 	}
@@ -232,9 +232,9 @@ public class BattleSceneGridItem
 		}
 	}
 
-	public void ShowOrHideGridEffect(GameObject _1, string _1, bool _1, float _1 = 0f, bool _1 = false, int _1 = 0)
+	public void ShowOrHideGridEffect(GameObject p1, string p2, bool p3, float p4 = 0f, bool p5 = false, int p6 = 0)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
@@ -248,15 +248,15 @@ public class BattleSceneGridItem
 			m_gridEffect = new BattleGridEffect();
 			m_gridEffect.InitializePosition(BattleGridDecal.Position);
 		}
-		m_gridEffect.InitializePrefab(_1, _1);
-		m_gridEffect.Rotation = _1;
-		if (_1)
+		m_gridEffect.InitializePrefab(p1, p2);
+		m_gridEffect.Rotation = p6;
+		if (p3)
 		{
-			m_gridEffect.Show(_1, CreateMesh(BattleGridDecal.DecalMeshFilter.mesh), _1);
+			m_gridEffect.Show(p2, CreateMesh(BattleGridDecal.DecalMeshFilter.mesh), p4);
 		}
 		else
 		{
-			m_gridEffect.Hide(_1);
+			m_gridEffect.Hide(p2);
 		}
 		m_gridEffect.SetParent(Parent);
 	}
@@ -269,16 +269,16 @@ public class BattleSceneGridItem
 		}
 	}
 
-	private Mesh CreateMesh(Mesh _1)
+	private Mesh CreateMesh(Mesh p1)
 	{
 		if (m_mesh == null)
 		{
 			m_mesh = new Mesh
 			{
-				vertices = _1.vertices,
-				triangles = _1.triangles,
-				normals = _1.normals,
-				uv = _1.uv
+				vertices = p1.vertices,
+				triangles = p1.triangles,
+				normals = p1.normals,
+				uv = p1.uv
 			};
 		}
 		return m_mesh;

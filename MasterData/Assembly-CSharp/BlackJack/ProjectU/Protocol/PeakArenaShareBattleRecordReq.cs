@@ -61,12 +61,12 @@ public sealed class PeakArenaShareBattleRecordReq : IMessage<PeakArenaShareBattl
 	}
 
 	[DebuggerNonUserCode]
-	public PeakArenaShareBattleRecordReq(PeakArenaShareBattleRecordReq _1)
+	public PeakArenaShareBattleRecordReq(PeakArenaShareBattleRecordReq p1)
 		: this()
 	{
-		InstanceId_ = _1.InstanceId_;
-		Destination_ = _1.Destination_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceId_ = p1.InstanceId_;
+		Destination_ = p1.Destination_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class PeakArenaShareBattleRecordReq : IMessage<PeakArenaShareBattl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PeakArenaShareBattleRecordReq);
+		return Equals(p1 as PeakArenaShareBattleRecordReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PeakArenaShareBattleRecordReq _1)
+	public bool Equals(PeakArenaShareBattleRecordReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (Destination != _1.Destination)
+		if (Destination != p1.Destination)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class PeakArenaShareBattleRecordReq : IMessage<PeakArenaShareBattl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt64(InstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteInt64(InstanceId);
 		}
 		if (Destination != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Destination);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Destination);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class PeakArenaShareBattleRecordReq : IMessage<PeakArenaShareBattl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PeakArenaShareBattleRecordReq _1)
+	public void MergeFrom(PeakArenaShareBattleRecordReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.InstanceId != 0L)
+			if (p1.InstanceId != 0L)
 			{
-				InstanceId = _1.InstanceId;
+				InstanceId = p1.InstanceId;
 			}
-			if (_1.Destination != 0)
+			if (p1.Destination != 0)
 			{
-				Destination = _1.Destination;
+				Destination = p1.Destination;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				InstanceId = _1.ReadInt64();
+				InstanceId = p1.ReadInt64();
 				break;
 			case 16u:
-				Destination = _1.ReadInt32();
+				Destination = p1.ReadInt32();
 				break;
 			}
 		}

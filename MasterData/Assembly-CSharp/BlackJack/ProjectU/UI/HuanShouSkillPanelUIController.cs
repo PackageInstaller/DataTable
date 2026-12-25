@@ -22,20 +22,20 @@ public class HuanShouSkillPanelUIController : SBSectSkillPanelUIController
 
 	protected override UnderscoreLinkText DescText => m_descText;
 
-	public void UpdateCostInfo(int _1, SkillTypeEnum _1, bool _1)
+	public void UpdateCostInfo(int p1, SkillTypeEnum p2, bool p3)
 	{
-		SkillUIInfo skillUIInfo = new SkillUIInfo(_1, _1);
-		m_titleStateCtrl.SetToUIStateExtra((!_1) ? "Consume" : "Tianfu", true);
-		if (!_1)
+		SkillUIInfo skillUIInfo = new SkillUIInfo(p1, p2);
+		m_titleStateCtrl.SetToUIStateExtra((!p3) ? "Consume" : "Tianfu", p2: true);
+		if (!p3)
 		{
 			m_costText.text = skillUIInfo.m_skillCost.ToString();
 			m_costGroup.SetActiveSafely(skillUIInfo.m_skillCost > 0);
 		}
 	}
 
-	public override void UpdateBuffPanel(int _1)
+	public override void UpdateBuffPanel(int p1)
 	{
-		base.UpdateBuffPanel(_1);
+		base.UpdateBuffPanel(p1);
 		m_titleStateCtrl.SetToUIStateExtra("None");
 	}
 }

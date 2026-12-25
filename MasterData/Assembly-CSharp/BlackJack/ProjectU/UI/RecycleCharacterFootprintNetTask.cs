@@ -12,9 +12,9 @@ public class RecycleCharacterFootprintNetTask : NetWorkTaskBase
 
 	private int m_chrID;
 
-	public RecycleCharacterFootprintNetTask(int _1)
+	public RecycleCharacterFootprintNetTask(int p1)
 	{
-		m_chrID = _1;
+		m_chrID = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,14 +32,14 @@ public class RecycleCharacterFootprintNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnBigStarSelectAck(int _1, int _1, List<BagItem> _1)
+	private void OnBigStarSelectAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		m_items = _1;
+		Result = p1;
+		m_items = p3;
 		Stop();
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 		}
 	}
 

@@ -29,12 +29,12 @@ public class OPATPanelReinfroceSkillUICtrl : OPATPanelBaseUIController
 		m_itemCtrls = new OPATPanelReinfroceSkillItemUICtrl[3];
 	}
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		if (_1 != null)
+		base.UpdateInfo(p1);
+		if (p1 != null)
 		{
-			RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
+			RepeatedField<ActivityParam> operationalActivityParms = p1._0024Fke().OperationalActivityParms;
 			StringBuilder stringBuilder = new StringBuilder();
 			if (!operationalActivityParms.IsNullOrEmpty())
 			{
@@ -53,25 +53,25 @@ public class OPATPanelReinfroceSkillUICtrl : OPATPanelBaseUIController
 		CommonReinforceSkillDescUITask.StopUITask();
 	}
 
-	private void UpdateItemInfo(int _1, int _1, StringBuilder _1)
+	private void UpdateItemInfo(int p1, int p2, StringBuilder p3)
 	{
-		if (_1 == 0 || _1 > ConstDefine.ReinforceHeroNum)
+		if (p1 == 0 || p2 > ConstDefine.ReinforceHeroNum)
 		{
 			return;
 		}
-		if (m_itemCtrls[_1] == null)
+		if (m_itemCtrls[p2] == null)
 		{
-			GameObject gameObject = m_itemPrefabs.get_Item(_1);
-			m_itemCtrls[_1] = gameObject.AddPrefabController<OPATPanelReinfroceSkillItemUICtrl>();
+			GameObject p4 = m_itemPrefabs.get_Item(p2);
+			m_itemCtrls[p2] = p4.AddPrefabController<OPATPanelReinfroceSkillItemUICtrl>();
 		}
-		string value = m_itemCtrls[_1].UpdateInfo(_1);
+		string value = m_itemCtrls[p2].UpdateInfo(p1);
 		if (!string.IsNullOrEmpty(value))
 		{
-			if (_1.Length > 0)
+			if (p3.Length > 0)
 			{
-				_1.Append("、");
+				p3.Append("、");
 			}
-			_1.Append(value);
+			p3.Append(value);
 		}
 	}
 }

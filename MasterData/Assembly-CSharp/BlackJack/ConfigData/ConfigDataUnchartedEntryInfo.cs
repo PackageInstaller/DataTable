@@ -163,18 +163,18 @@ public sealed class ConfigDataUnchartedEntryInfo : IMessage<ConfigDataUnchartedE
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnchartedEntryInfo(ConfigDataUnchartedEntryInfo _1)
+	public ConfigDataUnchartedEntryInfo(ConfigDataUnchartedEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SortOrder_ = _1.SortOrder_;
-		EntryType_ = _1.EntryType_;
-		PrefabPath_ = _1.PrefabPath_;
-		CopyType_ = _1.CopyType_;
-		SecretsId_ = _1.SecretsId_;
-		ActivityButtonId_ = _1.ActivityButtonId_;
-		GameFuncType_ = _1.GameFuncType_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SortOrder_ = p1.SortOrder_;
+		EntryType_ = p1.EntryType_;
+		PrefabPath_ = p1.PrefabPath_;
+		CopyType_ = p1.CopyType_;
+		SecretsId_ = p1.SecretsId_;
+		ActivityButtonId_ = p1.ActivityButtonId_;
+		GameFuncType_ = p1.GameFuncType_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ConfigDataUnchartedEntryInfo : IMessage<ConfigDataUnchartedE
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnchartedEntryInfo);
+		return Equals(p1 as ConfigDataUnchartedEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnchartedEntryInfo _1)
+	public bool Equals(ConfigDataUnchartedEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SortOrder != _1.SortOrder)
+		if (SortOrder != p1.SortOrder)
 		{
 			return false;
 		}
-		if (EntryType != _1.EntryType)
+		if (EntryType != p1.EntryType)
 		{
 			return false;
 		}
-		if (PrefabPath != _1.PrefabPath)
+		if (PrefabPath != p1.PrefabPath)
 		{
 			return false;
 		}
-		if (CopyType != _1.CopyType)
+		if (CopyType != p1.CopyType)
 		{
 			return false;
 		}
-		if (SecretsId != _1.SecretsId)
+		if (SecretsId != p1.SecretsId)
 		{
 			return false;
 		}
-		if (ActivityButtonId != _1.ActivityButtonId)
+		if (ActivityButtonId != p1.ActivityButtonId)
 		{
 			return false;
 		}
-		if (GameFuncType != _1.GameFuncType)
+		if (GameFuncType != p1.GameFuncType)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ConfigDataUnchartedEntryInfo : IMessage<ConfigDataUnchartedE
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SortOrder != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SortOrder);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SortOrder);
 		}
 		if (EntryType != SecretsTopType.SecretsTopType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)EntryType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)EntryType);
 		}
 		if (PrefabPath.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(PrefabPath);
+			p1.WriteRawTag(42);
+			p1.WriteString(PrefabPath);
 		}
 		if (CopyType != SecretsCopyType.SecretsCopyType_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)CopyType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)CopyType);
 		}
 		if (SecretsId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(SecretsId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(SecretsId);
 		}
 		if (ActivityButtonId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ActivityButtonId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ActivityButtonId);
 		}
 		if (GameFuncType != GameFunctionType.GameFunctionType_None)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteEnum((int)GameFuncType);
+			p1.WriteRawTag(72);
+			p1.WriteEnum((int)GameFuncType);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,80 +377,80 @@ public sealed class ConfigDataUnchartedEntryInfo : IMessage<ConfigDataUnchartedE
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnchartedEntryInfo _1)
+	public void MergeFrom(ConfigDataUnchartedEntryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.SortOrder != 0)
+			if (p1.SortOrder != 0)
 			{
-				SortOrder = _1.SortOrder;
+				SortOrder = p1.SortOrder;
 			}
-			if (_1.EntryType != SecretsTopType.SecretsTopType_Unknow)
+			if (p1.EntryType != SecretsTopType.SecretsTopType_Unknow)
 			{
-				EntryType = _1.EntryType;
+				EntryType = p1.EntryType;
 			}
-			if (_1.PrefabPath.Length != 0)
+			if (p1.PrefabPath.Length != 0)
 			{
-				PrefabPath = _1.PrefabPath;
+				PrefabPath = p1.PrefabPath;
 			}
-			if (_1.CopyType != SecretsCopyType.SecretsCopyType_None)
+			if (p1.CopyType != SecretsCopyType.SecretsCopyType_None)
 			{
-				CopyType = _1.CopyType;
+				CopyType = p1.CopyType;
 			}
-			if (_1.SecretsId != 0)
+			if (p1.SecretsId != 0)
 			{
-				SecretsId = _1.SecretsId;
+				SecretsId = p1.SecretsId;
 			}
-			if (_1.ActivityButtonId != 0)
+			if (p1.ActivityButtonId != 0)
 			{
-				ActivityButtonId = _1.ActivityButtonId;
+				ActivityButtonId = p1.ActivityButtonId;
 			}
-			if (_1.GameFuncType != GameFunctionType.GameFunctionType_None)
+			if (p1.GameFuncType != GameFunctionType.GameFunctionType_None)
 			{
-				GameFuncType = _1.GameFuncType;
+				GameFuncType = p1.GameFuncType;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SortOrder = _1.ReadInt32();
+				SortOrder = p1.ReadInt32();
 				break;
 			case 32u:
-				EntryType_ = (SecretsTopType)_1.ReadEnum();
+				EntryType_ = (SecretsTopType)p1.ReadEnum();
 				break;
 			case 42u:
-				PrefabPath = string.Intern(_1.ReadString());
+				PrefabPath = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				CopyType_ = (SecretsCopyType)_1.ReadEnum();
+				CopyType_ = (SecretsCopyType)p1.ReadEnum();
 				break;
 			case 56u:
-				SecretsId = _1.ReadInt32();
+				SecretsId = p1.ReadInt32();
 				break;
 			case 64u:
-				ActivityButtonId = _1.ReadInt32();
+				ActivityButtonId = p1.ReadInt32();
 				break;
 			case 72u:
-				GameFuncType_ = (GameFunctionType)_1.ReadEnum();
+				GameFuncType_ = (GameFunctionType)p1.ReadEnum();
 				break;
 			}
 		}

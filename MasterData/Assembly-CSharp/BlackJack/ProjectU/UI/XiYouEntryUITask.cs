@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XiYouEntryUITask(string _1) : UITask(typeof(XiYouEntryUITask).Name)
+public class XiYouEntryUITask(string p1) : UITask(typeof(XiYouEntryUITask).Name)
 {
 	private XiYouEntryUIController m_mainCtrl;
 
@@ -37,24 +37,24 @@ public class XiYouEntryUITask(string _1) : UITask(typeof(XiYouEntryUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static XiYouEntryUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static XiYouEntryUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouEntryUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as XiYouEntryUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(XiYouEntryUITask).Name);
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) as XiYouEntryUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -97,38 +97,38 @@ public class XiYouEntryUITask(string _1) : UITask(typeof(XiYouEntryUITask).Name)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		XiYouUtils.UpdateRedPoint();
 		m_mainCtrl.UpdatePanel();
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnEnterCb(UIControllerBase _1)
+	private void OnEnterCb(UIControllerBase p1)
 	{
 		Pause();
 		XiYouMainUITask.StartUITask(m_currIntent, XiYouMainUITask.XiYouShowState.Formation);
 	}
 
-	private void OnShopCb(UIControllerBase _1)
+	private void OnShopCb(UIControllerBase p1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_XiyouStory);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_XiyouStory);
 		if (iLBOperationalActivityBase == null)
 		{
 			Debug.LogError("activityConf == null: " + OperationalActivityType.OperationalActivityType_XiyouStory);
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			return;
 		}
-		ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var setting);
-		if (setting != null && iLBOperationalActivityBase._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(iLBOperationalActivityBase._0024eke(), out var setting);
+		if (setting != null && iLBOperationalActivityBase._0024ike(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
@@ -145,21 +145,21 @@ public class XiYouEntryUITask(string _1) : UITask(typeof(XiYouEntryUITask).Name)
 		}
 	}
 
-	private void OnCardCb(UIControllerBase _1)
+	private void OnCardCb(UIControllerBase p1)
 	{
 		OperateActivityUIUtil.JumpToSelectCard(OperationalActivityType.OperationalActivityType_XiyouStory, m_currIntent, Stop);
 	}
 
-	private void OnBossCb(UIControllerBase _1)
+	private void OnBossCb(UIControllerBase p1)
 	{
-		if (XianJianChallengeUtils.CheckXianJianChallenge(_1: true))
+		if (XianJianChallengeUtils.CheckXianJianChallenge(p1: true))
 		{
 			XianJianChallengeUITask.StartUITask(CurrentIntent);
 			Pause();
 		}
 	}
 
-	private void OnRougeLikeCb(UIControllerBase _1)
+	private void OnRougeLikeCb(UIControllerBase p1)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_XiYouRogue))
 		{
@@ -179,9 +179,9 @@ public class XiYouEntryUITask(string _1) : UITask(typeof(XiYouEntryUITask).Name)
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void HandleUIAudio()

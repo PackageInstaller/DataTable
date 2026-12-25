@@ -11,86 +11,86 @@ public abstract class EquipSeparatorDataSectionBase : DataSection
 
 	protected List<EquipSeparatorType> m_incESTypes = new List<EquipSeparatorType>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_EquipSeparator;
 	}
 
 	public override void ClearInitedData()
 	{
-		m_allEntityCache._0024Enb();
+		m_allEntityCache._0024KNb();
 		m_id2CacheIndex.Clear();
 		m_incESTypes.Clear();
 	}
 
-	public override void _0024UGd()
+	public override void _0024WHd()
 	{
-		base._0024UGd();
+		base._0024WHd();
 		m_incESTypes.Clear();
-		foreach (UpdateCache<EquipSeparatorEntityInfo> item in m_allEntityCache._0024Gnb())
+		foreach (UpdateCache<EquipSeparatorEntityInfo> item in m_allEntityCache._0024MNb())
 		{
 			item.Dirty = false;
 		}
 	}
 
-	public void _0024vUc(EquipSeparatorEntityInfo _1)
+	public void _0024qVc(EquipSeparatorEntityInfo p1)
 	{
-		int value = m_allEntityCache._0024Anb(_1);
-		m_id2CacheIndex.Add(_1.ESType, value);
+		int value = m_allEntityCache._0024GNb(p1);
+		m_id2CacheIndex.Add(p1.ESType, value);
 	}
 
-	public void _0024VUc(EquipSeparatorEntityInfo _1)
+	public void _0024QVc(EquipSeparatorEntityInfo p1)
 	{
-		int value = m_allEntityCache._0024Bnb(_1);
-		m_id2CacheIndex.Add(_1.ESType, value);
-		m_incESTypes.Add(_1.ESType);
-		_0024uGd();
+		int value = m_allEntityCache._0024HNb(p1);
+		m_id2CacheIndex.Add(p1.ESType, value);
+		m_incESTypes.Add(p1.ESType);
+		_0024wHd();
 	}
 
-	public void _0024wUc(EquipSeparatorType _1)
+	public void _0024rVc(EquipSeparatorType p1)
 	{
-		int num = _0024yUc(_1);
-		m_allEntityCache._0024Cnb(num);
-		m_id2CacheIndex.Remove(_1);
-		m_incESTypes.Add(_1);
-		_0024uGd();
+		int p2 = _0024tVc(p1);
+		m_allEntityCache._0024INb(p2);
+		m_id2CacheIndex.Remove(p1);
+		m_incESTypes.Add(p1);
+		_0024wHd();
 	}
 
-	public EquipSeparatorEntityInfo _0024WUc(EquipSeparatorType _1)
+	public EquipSeparatorEntityInfo _0024RVc(EquipSeparatorType p1)
 	{
-		if (m_id2CacheIndex.TryGetValue(_1, out var value))
+		if (m_id2CacheIndex.TryGetValue(p1, out var value))
 		{
-			return m_allEntityCache._0024enb(value).Data;
+			return m_allEntityCache._0024kNb(value).Data;
 		}
 		return null;
 	}
 
-	public IEnumerable<EquipSeparatorEntityInfo> _0024xUc()
+	public IEnumerable<EquipSeparatorEntityInfo> _0024sVc()
 	{
-		return m_allEntityCache._0024Fnb();
+		return m_allEntityCache._0024LNb();
 	}
 
-	public void _0024XUc(EquipSeparatorEntityInfo _1)
+	public void _0024SVc(EquipSeparatorEntityInfo p1)
 	{
-		int num = _0024yUc(_1.ESType);
-		m_allEntityCache._0024enb(num).Dirty = true;
-		_0024uGd();
+		int p2 = _0024tVc(p1.ESType);
+		m_allEntityCache._0024kNb(p2).Dirty = true;
+		_0024wHd();
 	}
 
-	private int _0024yUc(EquipSeparatorType _1)
+	private int _0024tVc(EquipSeparatorType p1)
 	{
 		int value = 0;
-		if (m_id2CacheIndex.TryGetValue(_1, out value))
+		if (m_id2CacheIndex.TryGetValue(p1, out value))
 		{
 			return value;
 		}
-		DebugUtility._0024rdb("Cant find EquipSeparator cache index");
+		DebugUtility._0024WDb("Cant find EquipSeparator cache index");
 		return -1;
 	}
 
-	public bool _0024YUc()
+	public bool _0024TVc()
 	{
-		if (!_0024ncb())
+		if (!_0024sCb())
 		{
 			return false;
 		}

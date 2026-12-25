@@ -20,10 +20,10 @@ public class FriendUITest : MonoBehaviour
 	{
 		if (GUI.Button(new Rect(200f, 300f, 200f, 150f), "friendTest"))
 		{
-			BattlePracticeInviteFlagNetTask battlePracticeInviteFlagNetTask = new BattlePracticeInviteFlagNetTask(_1: true);
-			battlePracticeInviteFlagNetTask.EventOnStop += (Task task) =>
+			BattlePracticeInviteFlagNetTask battlePracticeInviteFlagNetTask = new BattlePracticeInviteFlagNetTask(p1: true);
+			battlePracticeInviteFlagNetTask.EventOnStop += (Task p1) =>
 			{
-				_ = (task as BattlePracticeInviteFlagNetTask).Result;
+				_ = (p1 as BattlePracticeInviteFlagNetTask).Result;
 			};
 			battlePracticeInviteFlagNetTask.Start();
 		}

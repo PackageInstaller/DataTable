@@ -18,9 +18,9 @@ public class JiuRuProTrapCollectionItemUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateTrapInfo(int _1)
+	public void UpdateTrapInfo(int p1)
 	{
-		ConfigDataFacilitieInfo configDataFacilitieInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(_1);
+		ConfigDataFacilitieInfo configDataFacilitieInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(p1);
 		m_trapDescText.SetTextSafely(configDataFacilitieInfo.BuffDesc);
 		m_trapNameText.SetTextSafely(configDataFacilitieInfo.NameDesc);
 	}

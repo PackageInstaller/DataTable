@@ -141,16 +141,16 @@ public class RiftReviewUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataRiftReviewInfo _1, RiftChapterDifficult _1)
+	public void UpdateView(ConfigDataRiftReviewInfo p1, RiftChapterDifficult p2)
 	{
-		m_confRiftInfo = _1;
-		m_difficult = _1;
+		m_confRiftInfo = p1;
+		m_difficult = p2;
 		if (m_confRiftInfo == null)
 		{
 			Debug.LogError("in ConfigDataRiftReviewInfo error ~~~~~ ");
@@ -205,25 +205,25 @@ public class RiftReviewUIController : UIControllerBase
 		SetTitleValue(m_sSRCurrency.gameObject, (m_confRiftInfo.ShowReward.Count > 2) ? m_confRiftInfo.ShowReward.get_Item(2) : null);
 	}
 
-	private void SetTitleValue(GameObject _1, RiftShowReward _1)
+	private void SetTitleValue(GameObject p1, RiftShowReward p2)
 	{
-		if (null == _1)
+		if (null == p1)
 		{
 			return;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 			return;
 		}
-		_1.SetActiveSafely(_1: true);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
-		Text component = _1.transform.Find("Text").GetComponent<Text>();
+		p1.SetActiveSafely(p2: true);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2.ItemId);
+		Text component = p1.transform.Find("Text").GetComponent<Text>();
 		if ((bool)component)
 		{
-			component.text = GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType) + "/" + _1.MaxCount;
+			component.text = GameStaticVar.gamePlayer._0024Sud(configDataItemInfo.ID, configDataItemInfo.ItemType) + "/" + p2.MaxCount;
 		}
-		Image component2 = _1.transform.Find("CoinIcon").GetComponent<Image>();
+		Image component2 = p1.transform.Find("CoinIcon").GetComponent<Image>();
 		if ((bool)component2)
 		{
 			component2.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
@@ -246,7 +246,7 @@ public class RiftReviewUIController : UIControllerBase
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_RiftReview);
 		if (activityInfo != null)
 		{
-			text = XiYouUtils.GetFormatDateTime(activityInfo._0024RIe(), activityInfo._0024sIe());
+			text = XiYouUtils.GetFormatDateTime(activityInfo._0024Gke(), activityInfo._0024hke());
 		}
 		m_timeText.text = text;
 		m_timeText.gameObject.SetActiveSafely(!string.IsNullOrEmpty(text));
@@ -256,29 +256,29 @@ public class RiftReviewUIController : UIControllerBase
 	{
 		m_heroCtrlPool.Deactive();
 		RepeatedField<int> limitHeroIds = m_confRiftInfo.LimitHeroIds;
-		bool  = false;
+		bool p = false;
 		foreach (int item in limitHeroIds)
 		{
-			RiftReviewHeroItemCtrl riftReviewHeroItemCtrl = m_heroCtrlPool.Allocate(out );
+			RiftReviewHeroItemCtrl riftReviewHeroItemCtrl = m_heroCtrlPool.Allocate(out p);
 			riftReviewHeroItemCtrl.ShowInfo(item);
-			if ()
+			if (p)
 			{
 				riftReviewHeroItemCtrl.EventOnClick = OnClick;
 			}
 		}
-		RiftReviewHeroItemCtrl riftReviewHeroItemCtrl2 = m_heroCtrlPool.Allocate(out );
+		RiftReviewHeroItemCtrl riftReviewHeroItemCtrl2 = m_heroCtrlPool.Allocate(out p);
 		riftReviewHeroItemCtrl2.ShowInfo(0);
-		if ()
+		if (p)
 		{
 			riftReviewHeroItemCtrl2.EventOnClick = OnClick;
 		}
 	}
 
-	private void OnClick(int _1)
+	private void OnClick(int p1)
 	{
 		if (EventOnClickHero != null)
 		{
-			EventOnClickHero(_1);
+			EventOnClickHero(p1);
 		}
 	}
 
@@ -322,7 +322,7 @@ public class RiftReviewUIController : UIControllerBase
 		{
 			FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_RiftReview);
 		});
-		m_explainButton.SetActiveSafely(_1: false);
+		m_explainButton.SetActiveSafely(p2: false);
 		Button[] array = new Button[6] { m_itemGroup1_R, m_itemGroup2_R, m_itemGroup3_R, m_itemGroup1_L, m_itemGroup2_L, m_itemGroup3_L };
 		for (int num = 0; num < array.Length; num++)
 		{
@@ -331,12 +331,12 @@ public class RiftReviewUIController : UIControllerBase
 			m_chapterCtrlPool.Add(riftReviewItemCtrl);
 		}
 		m_enterLvCtrl = GameObjectUtility.AddControllerToGameObject<RiftReviewEnterLevelUIController>(m_stageInfoPanel.gameObject);
-		m_enterLvCtrl.SetActiveSafely(_1: false);
+		m_enterLvCtrl.SetActiveSafely(p2: false);
 		m_enterLvCtrl.EventOnClsoe = EventOnClsoe;
 		m_mercenaryCtrl = GameObjectUtility.AddControllerToGameObject<RiftReviewMercenaryUIController>(m_yongBingPanel.gameObject);
-		m_mercenaryCtrl.SetActiveSafely(_1: false);
+		m_mercenaryCtrl.SetActiveSafely(p2: false);
 		m_heroCtrlPool.Setup(m_charImage.gameObject, m_itemGroup);
-		m_charImage.SetActiveSafely(_1: false);
+		m_charImage.SetActiveSafely(p2: false);
 		m_rCurrency.onClick.AddListener(() =>
 		{
 			OnShowIndexCurrency(0);
@@ -356,11 +356,11 @@ public class RiftReviewUIController : UIControllerBase
 		});
 	}
 
-	private void OnShowIndexCurrency(int _1)
+	private void OnShowIndexCurrency(int p1)
 	{
 		if (EventOnShowIndexCurrency != null)
 		{
-			EventOnShowIndexCurrency(_1);
+			EventOnShowIndexCurrency(p1);
 		}
 	}
 
@@ -369,12 +369,12 @@ public class RiftReviewUIController : UIControllerBase
 		UpdateEnhanceView();
 	}
 
-	private void OnChapterIconClick(RiftReviewItemCtrl _1)
+	private void OnChapterIconClick(RiftReviewItemCtrl p1)
 	{
-		if (_1.IsUnLock)
+		if (p1.IsUnLock)
 		{
-			m_curChapterItemCtrl = _1;
-			m_enterLvCtrl.UpdateView(_1.ChapterConfInfo, m_difficult);
+			m_curChapterItemCtrl = p1;
+			m_enterLvCtrl.UpdateView(p1.ChapterConfInfo, m_difficult);
 			UpdateCurBg();
 		}
 	}

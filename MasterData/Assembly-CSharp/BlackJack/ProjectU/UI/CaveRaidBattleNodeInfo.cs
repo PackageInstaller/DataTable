@@ -15,13 +15,13 @@ public class CaveRaidBattleNodeInfo : CaveRaidNodeInfo
 
 	public override MountainNodeType nodeType => MountainNodeType.MountainNodeType_Battle;
 
-	public override void Init(int _1)
+	public override void Init(int p1)
 	{
-		config = ConfigDataLoader.Instance.GetConfigDataMountainBattleNodeInfo(_1);
+		config = ConfigDataLoader.Instance.GetConfigDataMountainBattleNodeInfo(p1);
 	}
 
-	public override void SetInfo(MountainNodeInfo _1)
+	public override void SetInfo(MountainNodeInfo p1)
 	{
-		info = _1 as MountainBattleNodeInfo;
+		info = p1 as MountainBattleNodeInfo;
 	}
 }

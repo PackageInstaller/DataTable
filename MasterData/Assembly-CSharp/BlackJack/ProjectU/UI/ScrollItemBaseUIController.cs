@@ -41,16 +41,16 @@ public class ScrollItemBaseUIController : UIControllerBase
 		}
 	}
 
-	public virtual void Init(UIControllerBase _1, bool _1 = true)
+	public virtual void Init(UIControllerBase p1, bool p2 = true)
 	{
-		m_ownerCtrl = _1;
+		m_ownerCtrl = p1;
 		PoolObject component = GetComponent<PoolObject>();
 		if (component != null)
 		{
 			component.EventOnScrollCellIndex += ScrollCellIndex;
 		}
 		m_button = GetComponent<Button>();
-		if ((m_button != null) & _1)
+		if ((m_button != null) & p2)
 		{
 			m_button.enabled = true;
 			m_button.onClick.AddListener(OnScrollItemClick);
@@ -63,15 +63,15 @@ public class ScrollItemBaseUIController : UIControllerBase
 			}
 		}
 		m_3dTouchEventTrigger = GetComponent<ThreeDTouchEventListener>();
-		if ((m_3dTouchEventTrigger != null) & _1)
+		if ((m_3dTouchEventTrigger != null) & p2)
 		{
 			m_3dTouchEventTrigger.EventOnThreeDTouchTriggered += OnScrollItem3DTouch;
 		}
 	}
 
-	public void ScrollCellIndex(int _1)
+	public void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnUIItemNeedFill != null)
 		{
 			EventOnUIItemNeedFill(m_ownerCtrl);
@@ -131,17 +131,17 @@ public class ScrollItemBaseUIController : UIControllerBase
 	{
 		if (m_button as ButtonEx != null)
 		{
-			(m_button as ButtonEx).SetCanTriggerLongPress(_1: true);
+			(m_button as ButtonEx).SetCanTriggerLongPress(p1: true);
 		}
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		EventOnUIItemNeedFill = _1;
+		EventOnUIItemNeedFill = p1;
 	}
 
-	public void RegisterItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
 	{
-		EventOnUIItemClick = _1;
+		EventOnUIItemClick = p1;
 	}
 }

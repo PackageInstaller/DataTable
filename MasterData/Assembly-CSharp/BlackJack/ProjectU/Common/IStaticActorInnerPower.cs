@@ -5,65 +5,65 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorInnerPower
 {
-	int _0024vLd(InnerPowerBranch _1);
+	int _0024xMd(InnerPowerBranch p1);
 
-	int _0024VLd(InnerPowerBranch _1);
+	int _0024XMd(InnerPowerBranch p1);
 
-	ConfigDataInnerPowerUnitInfo _0024wLd(InnerPowerBranch _1);
+	ConfigDataInnerPowerUnitInfo _0024yMd(InnerPowerBranch p1);
 
-	bool _0024WLd(InnerPowerBranch _1, out int _1, int _1 = -1);
+	bool _0024YMd(InnerPowerBranch p1, out int p2, int p3 = -1);
 
-	bool _0024xLd(InnerPowerBranch _1, out int _1);
+	bool _0024zMd(InnerPowerBranch p1, out int p2);
 
-	IEnumerable<ItemInfo> _0024XLd(InnerPowerBranch _1, int _1 = -1);
+	IEnumerable<ItemInfo> _0024ZMd(InnerPowerBranch p1, int p2 = -1);
 
-	int _0024yLd(InnerPowerBranch _1);
+	int _0024and(InnerPowerBranch p1);
 
-	int _0024YLd();
+	int _0024And();
 
-	bool _0024zLd();
+	bool _0024bnd();
 
-	int _0024ZLd(int _1);
+	int _0024Bnd(int p1);
 
-	List<int> _0024amd(InnerPowerBranch _1, int _1);
+	List<int> _0024cnd(InnerPowerBranch p1, int p2);
 
-	CharacterInnerForceInfo _0024Amd();
+	CharacterInnerForceInfo _0024Cnd();
 
-	InnerForceRefinedInfo _0024bmd();
+	InnerForceRefinedInfo _0024dnd();
 
-	bool _0024Bmd(out int _1);
+	bool _0024Dnd(out int p1);
 
-	void _0024cmd(InnerForceRefinedInfo _1);
+	void _0024end(InnerForceRefinedInfo p1);
 
-	bool _0024Cmd(int _1, out int _1);
+	bool _0024End(int p1, out int p2);
 
-	void _0024dmd(int _1, bool _1);
+	void _0024fnd(int p1, bool p2);
 
-	int _0024Dmd();
+	int _0024Fnd();
 
-	bool _0024emd(int _1, out int _1);
+	bool _0024gnd(int p1, out int p2);
 
-	List<ItemInfo> _0024Emd(int _1);
+	List<ItemInfo> _0024Gnd(int p1);
 
-	void _0024fmd(int _1);
+	void _0024hnd(int p1);
 
-	void _0024Fmd(int _1, out int _1, out int _1);
+	void _0024Hnd(int p1, out int p2, out int p3);
 
-	bool _0024gmd(int _1, out int _1);
+	bool _0024ind(int p1, out int p2);
 
-	void _0024Gmd(int _1);
+	void _0024Ind(int p1);
 
-	double _0024hmd();
+	double _0024jnd();
 
-	ConfigDataInnerForceRefinedTemplateStageInfo _0024Hmd();
+	ConfigDataInnerForceRefinedTemplateStageInfo _0024Jnd();
 
-	bool _0024imd(int _1, out bool _1);
+	bool _0024knd(int p1, out bool p2);
 
-	bool _0024Imd(int _1, out int _1);
+	bool _0024Knd(int p1, out int p2);
 
-	void _0024jmd(bool _1);
+	void _0024lnd(bool p1);
 
-	void _0024Jmd(int _1, int _1, int _1);
+	void _0024Lnd(int p1, int p2, int p3);
 
-	void _0024kmd(bool _1, int _1);
+	void _0024mnd(bool p1, int p2);
 }

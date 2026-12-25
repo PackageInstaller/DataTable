@@ -20,13 +20,13 @@ public class SpringMusicCompleteNetTask : NetWorkTaskBase
 
 	public List<BagItem> ResponseBagItems { get; private set; }
 
-	public SpringMusicCompleteNetTask(int _1, int _1, int _1, int _1, MusicalEvaluateType _1)
+	public SpringMusicCompleteNetTask(int p1, int p2, int p3, int p4, MusicalEvaluateType p5)
 	{
-		m_songId = _1;
-		m_score = _1;
-		m_comboCount = _1;
-		m_hitCount = _1;
-		m_evaluate = _1;
+		m_songId = p1;
+		m_score = p2;
+		m_comboCount = p3;
+		m_hitCount = p4;
+		m_evaluate = p5;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,10 +44,10 @@ public class SpringMusicCompleteNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnCompletedLionDanceAck(int _1, List<BagItem> _1)
+	protected void OnCompletedLionDanceAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		ResponseBagItems = _1;
+		Result = p1;
+		ResponseBagItems = p2;
 		OnTransactionComplete();
 	}
 

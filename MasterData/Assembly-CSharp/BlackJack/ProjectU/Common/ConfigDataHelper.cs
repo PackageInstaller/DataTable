@@ -8,9 +8,9 @@ public class ConfigDataHelper
 
 	public static IStringTableProvider StringTableProvider;
 
-	public static void _0024mGb(IConfigDataLoader _1, IStringTableProvider _1)
+	public static void _0024shb(IConfigDataLoader p1, IStringTableProvider p2)
 	{
-		ConfigDataLoader = _1;
-		StringTableProvider = _1;
+		ConfigDataLoader = p1;
+		StringTableProvider = p2;
 	}
 }

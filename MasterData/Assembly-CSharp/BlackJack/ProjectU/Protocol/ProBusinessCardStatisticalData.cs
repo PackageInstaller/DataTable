@@ -95,14 +95,14 @@ public sealed class ProBusinessCardStatisticalData : IMessage<ProBusinessCardSta
 	}
 
 	[DebuggerNonUserCode]
-	public ProBusinessCardStatisticalData(ProBusinessCardStatisticalData _1)
+	public ProBusinessCardStatisticalData(ProBusinessCardStatisticalData p1)
 		: this()
 	{
-		CharacterTotalPower_ = _1.CharacterTotalPower_;
-		AchievementMissionNums_ = _1.AchievementMissionNums_;
-		RiftStarNums_ = _1.RiftStarNums_;
-		RiftAchievementNums_ = _1.RiftAchievementNums_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharacterTotalPower_ = p1.CharacterTotalPower_;
+		AchievementMissionNums_ = p1.AchievementMissionNums_;
+		RiftStarNums_ = p1.RiftStarNums_;
+		RiftAchievementNums_ = p1.RiftAchievementNums_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProBusinessCardStatisticalData : IMessage<ProBusinessCardSta
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBusinessCardStatisticalData);
+		return Equals(p1 as ProBusinessCardStatisticalData);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBusinessCardStatisticalData _1)
+	public bool Equals(ProBusinessCardStatisticalData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharacterTotalPower != _1.CharacterTotalPower)
+		if (CharacterTotalPower != p1.CharacterTotalPower)
 		{
 			return false;
 		}
-		if (AchievementMissionNums != _1.AchievementMissionNums)
+		if (AchievementMissionNums != p1.AchievementMissionNums)
 		{
 			return false;
 		}
-		if (RiftStarNums != _1.RiftStarNums)
+		if (RiftStarNums != p1.RiftStarNums)
 		{
 			return false;
 		}
-		if (RiftAchievementNums != _1.RiftAchievementNums)
+		if (RiftAchievementNums != p1.RiftAchievementNums)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProBusinessCardStatisticalData : IMessage<ProBusinessCardSta
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharacterTotalPower != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharacterTotalPower);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharacterTotalPower);
 		}
 		if (AchievementMissionNums != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(AchievementMissionNums);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(AchievementMissionNums);
 		}
 		if (RiftStarNums != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RiftStarNums);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RiftStarNums);
 		}
 		if (RiftAchievementNums != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RiftAchievementNums);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RiftAchievementNums);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProBusinessCardStatisticalData : IMessage<ProBusinessCardSta
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBusinessCardStatisticalData _1)
+	public void MergeFrom(ProBusinessCardStatisticalData p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharacterTotalPower != 0)
+			if (p1.CharacterTotalPower != 0)
 			{
-				CharacterTotalPower = _1.CharacterTotalPower;
+				CharacterTotalPower = p1.CharacterTotalPower;
 			}
-			if (_1.AchievementMissionNums != 0)
+			if (p1.AchievementMissionNums != 0)
 			{
-				AchievementMissionNums = _1.AchievementMissionNums;
+				AchievementMissionNums = p1.AchievementMissionNums;
 			}
-			if (_1.RiftStarNums != 0)
+			if (p1.RiftStarNums != 0)
 			{
-				RiftStarNums = _1.RiftStarNums;
+				RiftStarNums = p1.RiftStarNums;
 			}
-			if (_1.RiftAchievementNums != 0)
+			if (p1.RiftAchievementNums != 0)
 			{
-				RiftAchievementNums = _1.RiftAchievementNums;
+				RiftAchievementNums = p1.RiftAchievementNums;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharacterTotalPower = _1.ReadInt32();
+				CharacterTotalPower = p1.ReadInt32();
 				break;
 			case 16u:
-				AchievementMissionNums = _1.ReadInt32();
+				AchievementMissionNums = p1.ReadInt32();
 				break;
 			case 24u:
-				RiftStarNums = _1.ReadInt32();
+				RiftStarNums = p1.ReadInt32();
 				break;
 			case 32u:
-				RiftAchievementNums = _1.ReadInt32();
+				RiftAchievementNums = p1.ReadInt32();
 				break;
 			}
 		}

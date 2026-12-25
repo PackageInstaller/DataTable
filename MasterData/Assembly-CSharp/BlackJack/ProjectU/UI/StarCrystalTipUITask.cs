@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class StarCrystalTipUITask(string _1) : UITask(typeof(StarCrystalTipUITask).Name)
+public sealed class StarCrystalTipUITask(string p1) : UITask(typeof(StarCrystalTipUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -45,14 +45,14 @@ public sealed class StarCrystalTipUITask(string _1) : UITask(typeof(StarCrystalT
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static StarCrystalTipUITask StartUITask(UIIntent _1, int _1, int _1, int _1, ArtifactShowType _1 = ArtifactShowType.My)
+	public static StarCrystalTipUITask StartUITask(UIIntent p1, int p2, int p3, int p4, ArtifactShowType p5 = ArtifactShowType.My)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(StarCrystalTipUITask).Name);
-		uIIntentReturnable.SetParam("CharId", _1);
-		uIIntentReturnable.SetParam("UnitInfoId", _1);
-		uIIntentReturnable.SetParam("StarCryId", _1);
-		uIIntentReturnable.SetParam("ArtifactShowType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is StarCrystalTipUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(StarCrystalTipUITask).Name);
+		uIIntentReturnable.SetParam("CharId", p2);
+		uIIntentReturnable.SetParam("UnitInfoId", p3);
+		uIIntentReturnable.SetParam("StarCryId", p4);
+		uIIntentReturnable.SetParam("ArtifactShowType", p5);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is StarCrystalTipUITask result))
 		{
 			Debug.LogError("start StarCrystalTipUITask error! ");
 			return null;
@@ -60,10 +60,10 @@ public sealed class StarCrystalTipUITask(string _1) : UITask(typeof(StarCrystalT
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -76,10 +76,10 @@ public sealed class StarCrystalTipUITask(string _1) : UITask(typeof(StarCrystalT
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -133,30 +133,30 @@ public sealed class StarCrystalTipUITask(string _1) : UITask(typeof(StarCrystalT
 		_ = m_mainCtrl != null;
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	private void OnReforgeCb(UIControllerBase _1)
+	private void OnReforgeCb(UIControllerBase p1)
 	{
 		if (m_artifactShowType == ArtifactShowType.My)
 		{
 			UIIntentReturnable obj = m_currIntent as UIIntentReturnable;
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(m_charId);
-			if (obj != null && staticActor != null && staticActor._0024eOC(m_unitId) == m_starCryId && StarCrystalReforgeUITask.StartUITask(m_charId, m_unitId) != null)
+			IStaticActor staticActor = m_playerContext.GamePlayer._0024snD(m_charId);
+			if (obj != null && staticActor != null && staticActor._0024CPC(m_unitId) == m_starCryId && StarCrystalReforgeUITask.StartUITask(m_charId, m_unitId) != null)
 			{
 				Stop();
 			}
 		}
 	}
 
-	public void OnIntensifyCb(UIControllerBase _1)
+	public void OnIntensifyCb(UIControllerBase p1)
 	{
-		StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(m_charId) as StaticActor;
+		StaticActor staticActor = GameStaticVar.gamePlayer._0024snD(m_charId) as StaticActor;
 		if (m_currIntent is UIIntentReturnable uIIntentReturnable && staticActor != null)
 		{
 			StarCrystalUITask.StartUITask(uIIntentReturnable.PrevTaskIntent, m_charId, m_unitId);
@@ -177,14 +177,14 @@ public sealed class StarCrystalTipUITask(string _1) : UITask(typeof(StarCrystalT
 	{
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_charId = _1.GetStructParam<int>("CharId");
-			m_starCryId = _1.GetStructParam<int>("StarCryId");
-			m_unitId = _1.GetStructParam<int>("UnitInfoId");
-			m_artifactShowType = _1.GetStructParam<ArtifactShowType>("ArtifactShowType");
+			m_charId = p1.GetStructParam<int>("CharId");
+			m_starCryId = p1.GetStructParam<int>("StarCryId");
+			m_unitId = p1.GetStructParam<int>("UnitInfoId");
+			m_artifactShowType = p1.GetStructParam<ArtifactShowType>("ArtifactShowType");
 		}
 	}
 }

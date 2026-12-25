@@ -174,20 +174,20 @@ public sealed class ProCardPoolInfo : IMessage<ProCardPoolInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public ProCardPoolInfo(ProCardPoolInfo _1)
+	public ProCardPoolInfo(ProCardPoolInfo p1)
 		: this()
 	{
-		PoolId_ = _1.PoolId_;
-		SingleSeletedTimes_ = _1.SingleSeletedTimes_;
-		TenSelectedTimes_ = _1.TenSelectedTimes_;
-		IsSummonRareCharacter_ = _1.IsSummonRareCharacter_;
-		NoExchangeSelectTimesInCurOpen_ = _1.NoExchangeSelectTimesInCurOpen_;
-		LastSelectTime_ = _1.LastSelectTime_;
-		ExchangeId2Times_ = _1.ExchangeId2Times_.Clone();
-		CustomCardIds_ = _1.CustomCardIds_.Clone();
-		CustomResetTimes_ = _1.CustomResetTimes_;
-		NewExchangeTimes_ = _1.NewExchangeTimes_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PoolId_ = p1.PoolId_;
+		SingleSeletedTimes_ = p1.SingleSeletedTimes_;
+		TenSelectedTimes_ = p1.TenSelectedTimes_;
+		IsSummonRareCharacter_ = p1.IsSummonRareCharacter_;
+		NoExchangeSelectTimesInCurOpen_ = p1.NoExchangeSelectTimesInCurOpen_;
+		LastSelectTime_ = p1.LastSelectTime_;
+		ExchangeId2Times_ = p1.ExchangeId2Times_.Clone();
+		CustomCardIds_ = p1.CustomCardIds_.Clone();
+		CustomResetTimes_ = p1.CustomResetTimes_;
+		NewExchangeTimes_ = p1.NewExchangeTimes_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,63 +197,63 @@ public sealed class ProCardPoolInfo : IMessage<ProCardPoolInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCardPoolInfo);
+		return Equals(p1 as ProCardPoolInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCardPoolInfo _1)
+	public bool Equals(ProCardPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PoolId != _1.PoolId)
+		if (PoolId != p1.PoolId)
 		{
 			return false;
 		}
-		if (SingleSeletedTimes != _1.SingleSeletedTimes)
+		if (SingleSeletedTimes != p1.SingleSeletedTimes)
 		{
 			return false;
 		}
-		if (TenSelectedTimes != _1.TenSelectedTimes)
+		if (TenSelectedTimes != p1.TenSelectedTimes)
 		{
 			return false;
 		}
-		if (IsSummonRareCharacter != _1.IsSummonRareCharacter)
+		if (IsSummonRareCharacter != p1.IsSummonRareCharacter)
 		{
 			return false;
 		}
-		if (NoExchangeSelectTimesInCurOpen != _1.NoExchangeSelectTimesInCurOpen)
+		if (NoExchangeSelectTimesInCurOpen != p1.NoExchangeSelectTimesInCurOpen)
 		{
 			return false;
 		}
-		if (LastSelectTime != _1.LastSelectTime)
+		if (LastSelectTime != p1.LastSelectTime)
 		{
 			return false;
 		}
-		if (!ExchangeId2Times_.Equals(_1.ExchangeId2Times_))
+		if (!ExchangeId2Times_.Equals(p1.ExchangeId2Times_))
 		{
 			return false;
 		}
-		if (!CustomCardIds_.Equals(_1.CustomCardIds_))
+		if (!CustomCardIds_.Equals(p1.CustomCardIds_))
 		{
 			return false;
 		}
-		if (CustomResetTimes != _1.CustomResetTimes)
+		if (CustomResetTimes != p1.CustomResetTimes)
 		{
 			return false;
 		}
-		if (!NewExchangeTimes_.Equals(_1.NewExchangeTimes_))
+		if (!NewExchangeTimes_.Equals(p1.NewExchangeTimes_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -305,49 +305,49 @@ public sealed class ProCardPoolInfo : IMessage<ProCardPoolInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PoolId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PoolId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PoolId);
 		}
 		if (SingleSeletedTimes != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SingleSeletedTimes);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SingleSeletedTimes);
 		}
 		if (TenSelectedTimes != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TenSelectedTimes);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TenSelectedTimes);
 		}
 		if (IsSummonRareCharacter)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsSummonRareCharacter);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsSummonRareCharacter);
 		}
 		if (NoExchangeSelectTimesInCurOpen != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(NoExchangeSelectTimesInCurOpen);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(NoExchangeSelectTimesInCurOpen);
 		}
 		if (LastSelectTime != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(LastSelectTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(LastSelectTime);
 		}
-		ExchangeId2Times_.WriteTo(_1, _repeated_ExchangeId2Times_codec);
-		CustomCardIds_.WriteTo(_1, _repeated_CustomCardIds_codec);
+		ExchangeId2Times_.WriteTo(p1, _repeated_ExchangeId2Times_codec);
+		CustomCardIds_.WriteTo(p1, _repeated_CustomCardIds_codec);
 		if (CustomResetTimes != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(CustomResetTimes);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(CustomResetTimes);
 		}
-		NewExchangeTimes_.WriteTo(_1, _repeated_NewExchangeTimes_codec);
+		NewExchangeTimes_.WriteTo(p1, _repeated_NewExchangeTimes_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -394,86 +394,86 @@ public sealed class ProCardPoolInfo : IMessage<ProCardPoolInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCardPoolInfo _1)
+	public void MergeFrom(ProCardPoolInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PoolId != 0)
+			if (p1.PoolId != 0)
 			{
-				PoolId = _1.PoolId;
+				PoolId = p1.PoolId;
 			}
-			if (_1.SingleSeletedTimes != 0)
+			if (p1.SingleSeletedTimes != 0)
 			{
-				SingleSeletedTimes = _1.SingleSeletedTimes;
+				SingleSeletedTimes = p1.SingleSeletedTimes;
 			}
-			if (_1.TenSelectedTimes != 0)
+			if (p1.TenSelectedTimes != 0)
 			{
-				TenSelectedTimes = _1.TenSelectedTimes;
+				TenSelectedTimes = p1.TenSelectedTimes;
 			}
-			if (_1.IsSummonRareCharacter)
+			if (p1.IsSummonRareCharacter)
 			{
-				IsSummonRareCharacter = _1.IsSummonRareCharacter;
+				IsSummonRareCharacter = p1.IsSummonRareCharacter;
 			}
-			if (_1.NoExchangeSelectTimesInCurOpen != 0)
+			if (p1.NoExchangeSelectTimesInCurOpen != 0)
 			{
-				NoExchangeSelectTimesInCurOpen = _1.NoExchangeSelectTimesInCurOpen;
+				NoExchangeSelectTimesInCurOpen = p1.NoExchangeSelectTimesInCurOpen;
 			}
-			if (_1.LastSelectTime != 0L)
+			if (p1.LastSelectTime != 0L)
 			{
-				LastSelectTime = _1.LastSelectTime;
+				LastSelectTime = p1.LastSelectTime;
 			}
-			ExchangeId2Times_.Add(_1.ExchangeId2Times_);
-			CustomCardIds_.Add(_1.CustomCardIds_);
-			if (_1.CustomResetTimes != 0)
+			ExchangeId2Times_.Add(p1.ExchangeId2Times_);
+			CustomCardIds_.Add(p1.CustomCardIds_);
+			if (p1.CustomResetTimes != 0)
 			{
-				CustomResetTimes = _1.CustomResetTimes;
+				CustomResetTimes = p1.CustomResetTimes;
 			}
-			NewExchangeTimes_.Add(_1.NewExchangeTimes_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			NewExchangeTimes_.Add(p1.NewExchangeTimes_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PoolId = _1.ReadInt32();
+				PoolId = p1.ReadInt32();
 				break;
 			case 16u:
-				SingleSeletedTimes = _1.ReadInt32();
+				SingleSeletedTimes = p1.ReadInt32();
 				break;
 			case 24u:
-				TenSelectedTimes = _1.ReadInt32();
+				TenSelectedTimes = p1.ReadInt32();
 				break;
 			case 32u:
-				IsSummonRareCharacter = _1.ReadBool();
+				IsSummonRareCharacter = p1.ReadBool();
 				break;
 			case 40u:
-				NoExchangeSelectTimesInCurOpen = _1.ReadInt32();
+				NoExchangeSelectTimesInCurOpen = p1.ReadInt32();
 				break;
 			case 48u:
-				LastSelectTime = _1.ReadInt64();
+				LastSelectTime = p1.ReadInt64();
 				break;
 			case 58u:
-				ExchangeId2Times_.AddEntriesFrom(_1, _repeated_ExchangeId2Times_codec);
+				ExchangeId2Times_.AddEntriesFrom(p1, _repeated_ExchangeId2Times_codec);
 				break;
 			case 64u:
 			case 66u:
-				CustomCardIds_.AddEntriesFrom(_1, _repeated_CustomCardIds_codec);
+				CustomCardIds_.AddEntriesFrom(p1, _repeated_CustomCardIds_codec);
 				break;
 			case 72u:
-				CustomResetTimes = _1.ReadInt32();
+				CustomResetTimes = p1.ReadInt32();
 				break;
 			case 82u:
-				NewExchangeTimes_.AddEntriesFrom(_1, _repeated_NewExchangeTimes_codec);
+				NewExchangeTimes_.AddEntriesFrom(p1, _repeated_NewExchangeTimes_codec);
 				break;
 			}
 		}

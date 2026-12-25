@@ -97,15 +97,15 @@ public sealed class ProPeakArenaCharacterTotalInfo : IMessage<ProPeakArenaCharac
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaCharacterTotalInfo(ProPeakArenaCharacterTotalInfo _1)
+	public ProPeakArenaCharacterTotalInfo(ProPeakArenaCharacterTotalInfo p1)
 		: this()
 	{
-		EliteStatisticDatas_ = _1.EliteStatisticDatas_.Clone();
-		EliteTaskRewards_ = _1.EliteTaskRewards_.Clone();
-		UnlockBloodTitleId_ = _1.UnlockBloodTitleId_;
-		CharId_ = _1.CharId_;
-		ElitePoints_ = _1.ElitePoints_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EliteStatisticDatas_ = p1.EliteStatisticDatas_.Clone();
+		EliteTaskRewards_ = p1.EliteTaskRewards_.Clone();
+		UnlockBloodTitleId_ = p1.UnlockBloodTitleId_;
+		CharId_ = p1.CharId_;
+		ElitePoints_ = p1.ElitePoints_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ProPeakArenaCharacterTotalInfo : IMessage<ProPeakArenaCharac
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaCharacterTotalInfo);
+		return Equals(p1 as ProPeakArenaCharacterTotalInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaCharacterTotalInfo _1)
+	public bool Equals(ProPeakArenaCharacterTotalInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!EliteStatisticDatas.Equals(_1.EliteStatisticDatas))
+		if (!EliteStatisticDatas.Equals(p1.EliteStatisticDatas))
 		{
 			return false;
 		}
-		if (!EliteTaskRewards.Equals(_1.EliteTaskRewards))
+		if (!EliteTaskRewards.Equals(p1.EliteTaskRewards))
 		{
 			return false;
 		}
-		if (UnlockBloodTitleId != _1.UnlockBloodTitleId)
+		if (UnlockBloodTitleId != p1.UnlockBloodTitleId)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (ElitePoints != _1.ElitePoints)
+		if (ElitePoints != p1.ElitePoints)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ProPeakArenaCharacterTotalInfo : IMessage<ProPeakArenaCharac
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		EliteStatisticDatas_.WriteTo(_1, _map_EliteStatisticDatas_codec);
-		EliteTaskRewards_.WriteTo(_1, _map_EliteTaskRewards_codec);
+		EliteStatisticDatas_.WriteTo(p1, _map_EliteStatisticDatas_codec);
+		EliteTaskRewards_.WriteTo(p1, _map_EliteTaskRewards_codec);
 		if (UnlockBloodTitleId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(UnlockBloodTitleId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(UnlockBloodTitleId);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CharId);
 		}
 		if (ElitePoints != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ElitePoints);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ElitePoints);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,53 +237,53 @@ public sealed class ProPeakArenaCharacterTotalInfo : IMessage<ProPeakArenaCharac
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaCharacterTotalInfo _1)
+	public void MergeFrom(ProPeakArenaCharacterTotalInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			EliteStatisticDatas_.Add(_1.EliteStatisticDatas_);
-			EliteTaskRewards_.Add(_1.EliteTaskRewards_);
-			if (_1.UnlockBloodTitleId != 0)
+			EliteStatisticDatas_.Add(p1.EliteStatisticDatas_);
+			EliteTaskRewards_.Add(p1.EliteTaskRewards_);
+			if (p1.UnlockBloodTitleId != 0)
 			{
-				UnlockBloodTitleId = _1.UnlockBloodTitleId;
+				UnlockBloodTitleId = p1.UnlockBloodTitleId;
 			}
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.ElitePoints != 0)
+			if (p1.ElitePoints != 0)
 			{
-				ElitePoints = _1.ElitePoints;
+				ElitePoints = p1.ElitePoints;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				EliteStatisticDatas_.AddEntriesFrom(_1, _map_EliteStatisticDatas_codec);
+				EliteStatisticDatas_.AddEntriesFrom(p1, _map_EliteStatisticDatas_codec);
 				break;
 			case 18u:
-				EliteTaskRewards_.AddEntriesFrom(_1, _map_EliteTaskRewards_codec);
+				EliteTaskRewards_.AddEntriesFrom(p1, _map_EliteTaskRewards_codec);
 				break;
 			case 24u:
-				UnlockBloodTitleId = _1.ReadInt32();
+				UnlockBloodTitleId = p1.ReadInt32();
 				break;
 			case 32u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 40u:
-				ElitePoints = _1.ReadInt32();
+				ElitePoints = p1.ReadInt32();
 				break;
 			}
 		}

@@ -20,7 +20,7 @@ public class BattleResultAbyssChallenge : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(0);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -28,10 +28,10 @@ public class BattleResultAbyssChallenge : BattleResultLocal
 		return new AbyssChallengeFinishNetTask(m_levelId, m_record);
 	}
 
-	protected override void OnBattleFinishNetTaskStop(Task _1)
+	protected override void OnBattleFinishNetTaskStop(Task p1)
 	{
-		base.OnBattleFinishNetTaskStop(_1);
-		if (_1 is AbyssChallengeFinishNetTask abyssChallengeFinishNetTask)
+		base.OnBattleFinishNetTaskStop(p1);
+		if (p1 is AbyssChallengeFinishNetTask abyssChallengeFinishNetTask)
 		{
 			m_battleEndStepParamMap.Add("rewards", abyssChallengeFinishNetTask.CompletedRewards);
 		}
@@ -51,14 +51,14 @@ public class BattleResultAbyssChallenge : BattleResultLocal
 		return true;
 	}
 
-	protected virtual void OnNetTaskEnd(Task _1)
+	protected virtual void OnNetTaskEnd(Task p1)
 	{
-		SoulAbyssBattleStartNetTask soulAbyssBattleStartNetTask = _1 as SoulAbyssBattleStartNetTask;
+		SoulAbyssBattleStartNetTask soulAbyssBattleStartNetTask = p1 as SoulAbyssBattleStartNetTask;
 		HandleRestartBattleNetTask(soulAbyssBattleStartNetTask.IsNetworkError, soulAbyssBattleStartNetTask.Result);
 	}
 
-	public static void RegisterReturnUIOnBattleFinish(UIIntent _1)
+	public static void RegisterReturnUIOnBattleFinish(UIIntent p1)
 	{
-		m_returnUIIntent = _1;
+		m_returnUIIntent = p1;
 	}
 }

@@ -77,17 +77,17 @@ public class OpponentFormationUIController : UIControllerBase
 
 	public UIProcess CreateShowUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_opponentFormationPanelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_opponentFormationPanelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateOpponentFormationInfo(ArenaPlayerSimpleInfo _1, int _1, bool _1)
+	public void UpdateOpponentFormationInfo(ArenaPlayerSimpleInfo p1, int p2, bool p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1)
+		if (p3)
 		{
 			m_detailPanelState.SetToUIStateExtra("Mystery");
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(9999970);
@@ -96,19 +96,19 @@ public class OpponentFormationUIController : UIControllerBase
 		else
 		{
 			m_detailPanelState.SetToUIStateExtra("Normal");
-			m_nameValue.text = _1.Name;
-			m_levelValue.text = _1.Level.ToString();
-			m_reputationValue.text = _1.ArenaPoints.ToString();
-			m_bestPowerValue.text = _1.DefensiveBattlePower.ToString();
-			m_headIcon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(UIUtility.GetHeadIconNameByHeadIcon(_1.HeadIcon, _1.BattleShowIcon));
+			m_nameValue.text = p1.Name;
+			m_levelValue.text = p1.Level.ToString();
+			m_reputationValue.text = p1.ArenaPoints.ToString();
+			m_bestPowerValue.text = p1.DefensiveBattlePower.ToString();
+			m_headIcon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(UIUtility.GetHeadIconNameByHeadIcon(p1.HeadIcon, p1.BattleShowIcon));
 		}
-		ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(_1);
+		ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(p2);
 		if (configDataArenaBattleInfo == null)
 		{
 			return;
 		}
-		m_mapName.text = ConfigDataUtils._0024MGb(configDataArenaBattleInfo.NameStrKey);
-		m_mapNameText.text = ConfigDataUtils._0024MGb(configDataArenaBattleInfo.NameStrKey);
+		m_mapName.text = ConfigDataUtils._0024Shb(configDataArenaBattleInfo.NameStrKey);
+		m_mapNameText.text = ConfigDataUtils._0024Shb(configDataArenaBattleInfo.NameStrKey);
 		m_mapImage.sprite = AssetUtility.GetSprite(configDataArenaBattleInfo.Image);
 		m_mapWinConditionDescText.text = configDataArenaBattleInfo.DefendWinCond;
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataArenaBattleInfo.BattleSceneId);
@@ -117,25 +117,25 @@ public class OpponentFormationUIController : UIControllerBase
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(configDataBattleSceneInfo.DefendBatteAssistId);
 			if (configDataBattleAssistInfo != null)
 			{
-				m_mapPropertyDescText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
+				m_mapPropertyDescText.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.AssistDescStrKey);
 			}
 		}
 	}
 
-	public void ShowOrHideOpponentUIPanel(bool _1)
+	public void ShowOrHideOpponentUIPanel(bool p1)
 	{
-		m_opponentFormationPanelState.SetToUIStateExtra(_1 ? "Show" : "Close", _1: false, _1: true, delegate
+		m_opponentFormationPanelState.SetToUIStateExtra(p1 ? "Show" : "Close", p2: false, p3: true, (bool flag) =>
 		{
-			m_opponentFormationPanelState.SetActiveSafely(_1);
+			m_opponentFormationPanelState.SetActiveSafely(p1);
 		});
 	}
 
-	private void OnMapInfoButtonClick(UIControllerBase _1)
+	private void OnMapInfoButtonClick(UIControllerBase p1)
 	{
 		m_mapInfoUIState.SetToUIStateExtra("Show");
 	}
 
-	private void OnMapInfoCloseButtonClick(UIControllerBase _1)
+	private void OnMapInfoCloseButtonClick(UIControllerBase p1)
 	{
 		m_mapInfoUIState.SetToUIStateExtra("Close");
 	}

@@ -8,10 +8,10 @@ public class ActiveSceneBehaviour : PlayableBehaviour
 {
 	public int sceneId;
 
-	public override void OnBehaviourPlay(Playable _1, FrameData _1)
+	public override void OnBehaviourPlay(Playable p1, FrameData p2)
 	{
 		Debug.Log("[ActiveScene] Play.");
-		Singleton<EventManager>.Instance._0024VNb(EventID.Timeline_Active_Scene, sceneId);
-		base.OnBehaviourPlay(_1, _1);
+		Singleton<EventManager>.Instance._0024BOb(EventID.Timeline_Active_Scene, sceneId);
+		base.OnBehaviourPlay(p1, p2);
 	}
 }

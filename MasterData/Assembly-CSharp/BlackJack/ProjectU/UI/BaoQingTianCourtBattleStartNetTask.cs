@@ -7,9 +7,9 @@ public class BaoQingTianCourtBattleStartNetTask : NetWorkTaskBase
 {
 	private int m_caseId;
 
-	public BaoQingTianCourtBattleStartNetTask(int _1)
+	public BaoQingTianCourtBattleStartNetTask(int p1)
 	{
-		m_caseId = _1;
+		m_caseId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -37,9 +37,9 @@ public class BaoQingTianCourtBattleStartNetTask : NetWorkTaskBase
 		return GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().SendBaoQingTianCourtBattleStartReq(m_caseId);
 	}
 
-	protected void OnCourtBattleStartAck(int _1)
+	protected void OnCourtBattleStartAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -41,21 +41,21 @@ public sealed class SoulMergeResUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void ShowResult(List<SoulItemInfo> _1, SoulItemInfo _1)
+	public void ShowResult(List<SoulItemInfo> p1, SoulItemInfo p2)
 	{
 		m_stateCtrl.SetToUIStateExtra("Show");
-		m_btnClose.SetActiveSafely(_1: false);
+		m_btnClose.SetActiveSafely(p2: false);
 		m_resItems.ClearItem();
-		if (_1 != null)
+		if (p2 != null)
 		{
 			SoulMergeResItem soulMergeResItem = m_resItems.CreateItem();
-			soulMergeResItem.ShowSoul(_1, _1);
+			soulMergeResItem.ShowSoul(p2, p2);
 			soulMergeResItem.OnSel = OnSelect;
 		}
-		foreach (SoulItemInfo item in _1)
+		foreach (SoulItemInfo item in p1)
 		{
 			SoulMergeResItem soulMergeResItem2 = m_resItems.CreateItem();
-			soulMergeResItem2.ShowSoul(item, _1);
+			soulMergeResItem2.ShowSoul(item, p2);
 			soulMergeResItem2.OnSel = OnSelect;
 		}
 		OnSelect(m_resItems.m_ItemList.get_Item(0));
@@ -66,13 +66,13 @@ public sealed class SoulMergeResUICtrl : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra("Close");
 	}
 
-	public void OnSelect(SoulMergeResItem _1)
+	public void OnSelect(SoulMergeResItem p1)
 	{
 		for (int i = 0; i < m_resItems.m_ItemList.Count; i++)
 		{
-			m_resItems.m_ItemList.get_Item(i).SetSelect(_1 == m_resItems.m_ItemList.get_Item(i));
+			m_resItems.m_ItemList.get_Item(i).SetSelect(p1 == m_resItems.m_ItemList.get_Item(i));
 		}
-		m_SoulInstanceID = _1.soulInstanceID;
+		m_SoulInstanceID = p1.soulInstanceID;
 		m_btnState.SetToUIStateExtra("Normal");
 	}
 }

@@ -88,14 +88,14 @@ public sealed class FaBaoLinbaoExtractAck : IMessage<FaBaoLinbaoExtractAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public FaBaoLinbaoExtractAck(FaBaoLinbaoExtractAck _1)
+	public FaBaoLinbaoExtractAck(FaBaoLinbaoExtractAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		ExtractCount_ = _1.ExtractCount_;
-		PerMaterialNum_ = _1.PerMaterialNum_;
-		LinbaoItems_ = _1.LinbaoItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		ExtractCount_ = p1.ExtractCount_;
+		PerMaterialNum_ = p1.PerMaterialNum_;
+		LinbaoItems_ = p1.LinbaoItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class FaBaoLinbaoExtractAck : IMessage<FaBaoLinbaoExtractAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FaBaoLinbaoExtractAck);
+		return Equals(p1 as FaBaoLinbaoExtractAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FaBaoLinbaoExtractAck _1)
+	public bool Equals(FaBaoLinbaoExtractAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (ExtractCount != _1.ExtractCount)
+		if (ExtractCount != p1.ExtractCount)
 		{
 			return false;
 		}
-		if (PerMaterialNum != _1.PerMaterialNum)
+		if (PerMaterialNum != p1.PerMaterialNum)
 		{
 			return false;
 		}
-		if (!LinbaoItems_.Equals(_1.LinbaoItems_))
+		if (!LinbaoItems_.Equals(p1.LinbaoItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class FaBaoLinbaoExtractAck : IMessage<FaBaoLinbaoExtractAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (ExtractCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ExtractCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ExtractCount);
 		}
 		if (PerMaterialNum != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PerMaterialNum);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PerMaterialNum);
 		}
-		LinbaoItems_.WriteTo(_1, _repeated_LinbaoItems_codec);
+		LinbaoItems_.WriteTo(p1, _repeated_LinbaoItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class FaBaoLinbaoExtractAck : IMessage<FaBaoLinbaoExtractAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FaBaoLinbaoExtractAck _1)
+	public void MergeFrom(FaBaoLinbaoExtractAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.ExtractCount != 0)
+			if (p1.ExtractCount != 0)
 			{
-				ExtractCount = _1.ExtractCount;
+				ExtractCount = p1.ExtractCount;
 			}
-			if (_1.PerMaterialNum != 0)
+			if (p1.PerMaterialNum != 0)
 			{
-				PerMaterialNum = _1.PerMaterialNum;
+				PerMaterialNum = p1.PerMaterialNum;
 			}
-			LinbaoItems_.Add(_1.LinbaoItems_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			LinbaoItems_.Add(p1.LinbaoItems_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				ExtractCount = _1.ReadInt32();
+				ExtractCount = p1.ReadInt32();
 				break;
 			case 24u:
-				PerMaterialNum = _1.ReadInt32();
+				PerMaterialNum = p1.ReadInt32();
 				break;
 			case 34u:
-				LinbaoItems_.AddEntriesFrom(_1, _repeated_LinbaoItems_codec);
+				LinbaoItems_.AddEntriesFrom(p1, _repeated_LinbaoItems_codec);
 				break;
 			}
 		}

@@ -6,37 +6,37 @@ namespace BlackJack.ProjectU.Common;
 public class GDTribulationBattleRecordInfo
 {
 	[CompilerGenerated]
-	private List<CharSimpleInfo> _0024ogA;
+	private List<CharSimpleInfo> _0024gGA;
 
 	[CompilerGenerated]
-	private List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024OgA;
+	private List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024GGA;
 
 	[CompilerGenerated]
-	private int _0024pgA;
+	private int _0024hGA;
 
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024PgA;
+	private Dictionary<int, int> _0024HGA;
 
 	[CompilerGenerated]
-	private int _0024qgA;
+	private int _0024iGA;
 
 	[CompilerGenerated]
-	private int _0024QgA;
+	private int _0024IGA;
 
 	[CompilerGenerated]
-	private int _0024rgA;
+	private int _0024jGA;
 
 	public List<CharSimpleInfo> CharInfos
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ogA;
+			return _0024gGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ogA = value;
+			_0024gGA = value;
 		}
 	}
 
@@ -45,12 +45,12 @@ public class GDTribulationBattleRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OgA;
+			return _0024GGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OgA = value;
+			_0024GGA = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class GDTribulationBattleRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pgA;
+			return _0024hGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pgA = value;
+			_0024hGA = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public class GDTribulationBattleRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PgA;
+			return _0024HGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PgA = value;
+			_0024HGA = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class GDTribulationBattleRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qgA;
+			return _0024iGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qgA = value;
+			_0024iGA = value;
 		}
 	}
 
@@ -101,12 +101,12 @@ public class GDTribulationBattleRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QgA;
+			return _0024IGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QgA = value;
+			_0024IGA = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public class GDTribulationBattleRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rgA;
+			return _0024jGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rgA = value;
+			_0024jGA = value;
 		}
 	}
 

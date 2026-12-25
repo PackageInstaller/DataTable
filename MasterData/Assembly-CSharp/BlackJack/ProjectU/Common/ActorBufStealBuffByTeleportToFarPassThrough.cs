@@ -6,60 +6,60 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufStealBuffByTeleportToFarPassThrough : ActorBufTriggerable
 {
-	private readonly List<BattleActorBase> _0024ij = new List<BattleActorBase>();
+	private readonly List<BattleActorBase> _0024Ij = new List<BattleActorBase>();
 
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	protected ActorBufStealBuffByTeleportToFarPassThrough(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufStealBuffByTeleportToFarPassThrough(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorByTeleportToFarPassThrough(this, 1, _0024Vs(), _0024ws());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorByTeleportToFarPassThrough(this, 1, _0024Ws(), _0024xs());
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024us().Count >= 1;
+		return _0024vs().Count >= 1;
 	}
 
-	public List<BattleActorBase> _0024us()
+	public List<BattleActorBase> _0024vs()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		RepeatedField<BufCategory> categories = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024Us()).Categories;
-		m_owner._0024Cab();
-		ActorBufTriggerHelper._0024BU(m_owner, _0024us(), categories, _0024vs());
-		m_owner._0024Cab();
+		RepeatedField<BufCategory> categories = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024Vs()).Categories;
+		m_owner._0024hAb();
+		ActorBufTriggerHelper._0024dU(m_owner, _0024vs(), categories, _0024ws());
+		m_owner._0024hAb();
 	}
 
-	public int _0024Us()
+	public int _0024Vs()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected int _0024vs()
+	protected int _0024ws()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected int _0024Vs()
+	protected int _0024Ws()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024ws()
+	protected int _0024xs()
 	{
 		return -1;
 	}

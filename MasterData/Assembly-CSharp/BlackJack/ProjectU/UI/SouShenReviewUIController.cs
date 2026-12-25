@@ -39,56 +39,56 @@ public class SouShenReviewUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<YunShanReviewLevelItemUIController>(m_levelItemObj);
 		m_levelItemPool.Setup(m_levelItemObj, m_levelItemRoot);
-		m_levelItemObj.SetActiveSafely(_1: false);
+		m_levelItemObj.SetActiveSafely(p2: false);
 	}
 
 	public void CleanComponent()
 	{
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(List<int> _1, List<int> _1)
+	public void UpdatePanel(List<int> p1, List<int> p2)
 	{
 		m_levelContent.GetComponent<RectTransform>().anchoredPosition = Vector3.zero;
 		m_levelItemPool.Deactive();
 		m_levelItemList.Clear();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			SouShenReviewLevelItemUIController souShenReviewLevelItemUIController = m_levelItemPool.Allocate(out var _2);
-			if (_2)
+			SouShenReviewLevelItemUIController souShenReviewLevelItemUIController = m_levelItemPool.Allocate(out var p3);
+			if (p3)
 			{
 				souShenReviewLevelItemUIController.Init();
 				souShenReviewLevelItemUIController.EventOnReviewButtonClick += OnReviewButtonClick;
 			}
-			souShenReviewLevelItemUIController.UpdateItem(0, item, _1);
+			souShenReviewLevelItemUIController.UpdateItem(0, item, p2);
 		}
 	}
 
-	private void OnReviewButtonClick(int _1)
+	private void OnReviewButtonClick(int p1)
 	{
 		if (EventOnReviewButtonClick != null)
 		{
-			EventOnReviewButtonClick(_1);
+			EventOnReviewButtonClick(p1);
 		}
 	}
 
-	private void OnAreaButtonClick(int _1)
+	private void OnAreaButtonClick(int p1)
 	{
 		if (EventOnAreaButtonClick != null)
 		{
-			EventOnAreaButtonClick(_1);
+			EventOnAreaButtonClick(p1);
 		}
 	}
 
-	private void OnPVButtonClick(int _1)
+	private void OnPVButtonClick(int p1)
 	{
 		if (EventOnPVButtonClick != null)
 		{
-			EventOnPVButtonClick(_1);
+			EventOnPVButtonClick(p1);
 		}
 	}
 }

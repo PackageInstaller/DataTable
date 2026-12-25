@@ -33,43 +33,43 @@ public class PeakArenaYunDianLuUIController : UIControllerBase
 	[AutoBind("./Detail/Prefab/ItemGroup1", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_itemTemplate;
 
-	public void UpdatePanel(List<PeakArenaYunDianLuItemData> _1, bool _1)
+	public void UpdatePanel(List<PeakArenaYunDianLuItemData> p1, bool p2)
 	{
-		m_itemDatas = _1;
+		m_itemDatas = p1;
 		if (m_itemDatas == null || m_itemDatas.Count <= 0)
 		{
 			m_itemScroll.ClearCells();
 			return;
 		}
-		int num = Math.Min(m_itemScroll.StartItemIndex, m_itemDatas.Count - 1);
+		int p3 = Math.Min(m_itemScroll.StartItemIndex, m_itemDatas.Count - 1);
 		m_itemScroll.totalCount = m_itemDatas.Count;
-		m_itemScroll.RefillCells(num, _1);
+		m_itemScroll.RefillCells(p3, p2);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
 		if (m_mainState == null)
 		{
 			return null;
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainState, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainState, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemTemplate.SetActiveSafely(_1: false);
+		m_itemTemplate.SetActiveSafely(p2: false);
 		m_itemScroll.prefabPool = m_easyPool;
 		m_easyPool.GetPoolInfoByName(m_itemScroll.prefabPoolName).prefab = m_itemTemplate;
 		m_easyPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!(_1 != m_itemScroll.prefabPoolName))
+		if (!(p1 != m_itemScroll.prefabPoolName))
 		{
-			PeakArenaYunDianLuItemUIController peakArenaYunDianLuItemUIController = GameObjectUtility.AddControllerToGameObject<PeakArenaYunDianLuItemUIController>(_1);
+			PeakArenaYunDianLuItemUIController peakArenaYunDianLuItemUIController = GameObjectUtility.AddControllerToGameObject<PeakArenaYunDianLuItemUIController>(p2);
 			if (!(peakArenaYunDianLuItemUIController == null))
 			{
 				peakArenaYunDianLuItemUIController.Init();
@@ -80,9 +80,9 @@ public class PeakArenaYunDianLuUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		PeakArenaYunDianLuItemUIController peakArenaYunDianLuItemUIController = _1 as PeakArenaYunDianLuItemUIController;
+		PeakArenaYunDianLuItemUIController peakArenaYunDianLuItemUIController = p1 as PeakArenaYunDianLuItemUIController;
 		if (!(peakArenaYunDianLuItemUIController == null) && m_itemDatas != null)
 		{
 			int itemIndex = peakArenaYunDianLuItemUIController.ItemIndex;
@@ -93,13 +93,13 @@ public class PeakArenaYunDianLuUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemSkinClick(int _1)
+	private void OnItemSkinClick(int p1)
 	{
-		ActionOnSkinClick?.Invoke(_1);
+		ActionOnSkinClick?.Invoke(p1);
 	}
 
-	private void OnItemChampionClick(PeakArenaChampionInfo _1)
+	private void OnItemChampionClick(PeakArenaChampionInfo p1)
 	{
-		ActionOnChampionClick?.Invoke(_1);
+		ActionOnChampionClick?.Invoke(p1);
 	}
 }

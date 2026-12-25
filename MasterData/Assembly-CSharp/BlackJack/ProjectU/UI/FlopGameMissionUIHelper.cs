@@ -10,7 +10,7 @@ namespace BlackJack.ProjectU.UI;
 
 public static class FlopGameMissionUIHelper
 {
-	public static List<ConfigDataMissionInfo> GetFlopGameWeeklyMissionConfigs(bool _1)
+	public static List<ConfigDataMissionInfo> GetFlopGameWeeklyMissionConfigs(bool p1)
 	{
 		List<ConfigDataMissionInfo> list = new List<ConfigDataMissionInfo>(16);
 		foreach (KeyValuePair<int, ConfigDataMissionInfo> item in ConfigDataLoader.Instance.GetAllConfigDataMissionInfo())
@@ -21,29 +21,29 @@ public static class FlopGameMissionUIHelper
 				list.Add(value);
 			}
 		}
-		if (_1 && list.Count > 0)
+		if (p1 && list.Count > 0)
 		{
 			list.Sort(SortMissionConfigsCommon);
 		}
 		return list;
 	}
 
-	public static int SortMissionConfigsCommon(ConfigDataMissionInfo _1, ConfigDataMissionInfo _1)
+	public static int SortMissionConfigsCommon(ConfigDataMissionInfo p1, ConfigDataMissionInfo p2)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = gamePlayer._0024mxD(_1.ID);
-		int num = ((iLBGamePlayerProcessingMissionBase != null) ? ((!iLBGamePlayerProcessingMissionBase._0024tHe()) ? 1 : 2) : ((!gamePlayer._0024rxD(_1.ID)) ? 1 : 0));
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = gamePlayer._0024mxD(_1.ID);
-		int num2 = ((iLBGamePlayerProcessingMissionBase2 != null) ? ((!iLBGamePlayerProcessingMissionBase2._0024tHe()) ? 1 : 2) : ((!gamePlayer._0024rxD(_1.ID)) ? 1 : 0));
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = gamePlayer._0024oyD(p1.ID);
+		int num = ((iLBGamePlayerProcessingMissionBase != null) ? ((!iLBGamePlayerProcessingMissionBase._0024ije()) ? 1 : 2) : ((!gamePlayer._0024tyD(p1.ID)) ? 1 : 0));
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = gamePlayer._0024oyD(p2.ID);
+		int num2 = ((iLBGamePlayerProcessingMissionBase2 != null) ? ((!iLBGamePlayerProcessingMissionBase2._0024ije()) ? 1 : 2) : ((!gamePlayer._0024tyD(p2.ID)) ? 1 : 0));
 		if (num != num2)
 		{
 			return -num.CompareTo(num2);
 		}
-		if (_1.SortId != _1.SortId)
+		if (p1.SortId != p2.SortId)
 		{
-			return _1.SortId.CompareTo(_1.SortId);
+			return p1.SortId.CompareTo(p2.SortId);
 		}
-		return _1.ID.CompareTo(_1.ID);
+		return p1.ID.CompareTo(p2.ID);
 	}
 
 	public static bool UpdateMissionEntryRedPoint()
@@ -71,11 +71,11 @@ public static class FlopGameMissionUIHelper
 		return false;
 	}
 
-	public static bool HasMissionTabRedPoint(FlopGameMissionTab _1)
+	public static bool HasMissionTabRedPoint(FlopGameMissionTab p1)
 	{
-		if (_1 == FlopGameMissionTab.WeeklyMissionTab)
+		if (p1 == FlopGameMissionTab.WeeklyMissionTab)
 		{
-			return GetFlopGameWeeklyMissionConfigs(_1: false).Any((ConfigDataMissionInfo configDataMissionInfo) => GameStaticVar.gamePlayer._0024mxD(configDataMissionInfo.ID)?._0024tHe() ?? false);
+			return GetFlopGameWeeklyMissionConfigs(p1: false).Any((ConfigDataMissionInfo configDataMissionInfo) => GameStaticVar.gamePlayer._0024oyD(configDataMissionInfo.ID)?._0024ije() ?? false);
 		}
 		return false;
 	}

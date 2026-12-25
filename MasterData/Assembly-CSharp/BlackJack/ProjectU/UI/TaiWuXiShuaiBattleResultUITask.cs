@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class TaiWuXiShuaiBattleResultUITask(string _1) : UITask(_1)
+public sealed class TaiWuXiShuaiBattleResultUITask(string p1) : UITask(p1)
 {
 	private const string ParamFlow = "Flow";
 
@@ -48,11 +48,11 @@ public sealed class TaiWuXiShuaiBattleResultUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static TaiWuXiShuaiBattleResultUITask StartUITask(TaiWuXiShuaiDuelFlowContext _1, Action _1 = null)
+	public static TaiWuXiShuaiBattleResultUITask StartUITask(TaiWuXiShuaiDuelFlowContext p1, Action p2 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(TaiWuXiShuaiBattleResultUITask).Name);
-		uIIntentCustom.SetParam("Flow", _1);
-		uIIntentCustom.SetParam("OnClosed", _1);
+		uIIntentCustom.SetParam("Flow", p1);
+		uIIntentCustom.SetParam("OnClosed", p2);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as TaiWuXiShuaiBattleResultUITask;
 	}
 

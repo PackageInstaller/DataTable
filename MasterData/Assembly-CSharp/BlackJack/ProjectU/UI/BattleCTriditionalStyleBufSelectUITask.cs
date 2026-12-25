@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BattleCTriditionalStyleBufSelectUITask(string _1) : UITask(typeof(BattleCTriditionalStyleBufSelectUITask).Name)
+public class BattleCTriditionalStyleBufSelectUITask(string p1) : UITask(typeof(BattleCTriditionalStyleBufSelectUITask).Name)
 {
 	private BattleCTriditionalStyleBufSelectUIController m_mainCtrl;
 
@@ -40,26 +40,26 @@ public class BattleCTriditionalStyleBufSelectUITask(string _1) : UITask(typeof(B
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartTask(UIIntent _1, bool _1, int _1, List<int> _1, Action<int> _1)
+	public static void StartTask(UIIntent p1, bool p2, int p3, List<int> p4, Action<int> p5)
 	{
 		UIManager.Instance.PauseUITask(typeof(BattleCTriditionalStyleBufBagUITask).Name);
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BattleCTriditionalStyleBufSelectUITask).Name);
-		uIIntentReturnable.SetParam("bufIds", _1);
-		uIIntentReturnable.SetParam("Lv", _1);
-		uIIntentReturnable.SetParam("isUp", _1);
-		(UIManager.Instance.StartUITask(uIIntentReturnable, true) as BattleCTriditionalStyleBufSelectUITask).EndAction = _1;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(BattleCTriditionalStyleBufSelectUITask).Name);
+		uIIntentReturnable.SetParam("bufIds", p4);
+		uIIntentReturnable.SetParam("Lv", p3);
+		uIIntentReturnable.SetParam("isUp", p2);
+		(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as BattleCTriditionalStyleBufSelectUITask).EndAction = p5;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -102,44 +102,44 @@ public class BattleCTriditionalStyleBufSelectUITask(string _1) : UITask(typeof(B
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			bool structParam = (m_currIntent as UIIntentCustom).GetStructParam<bool>("isUp");
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true, structParam));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true, structParam));
 		}
 		m_mainCtrl.UpdatePanel(m_newLv, m_bufIds);
 	}
 
-	private void OnBackBtnClick(UIControllerBase _1)
+	private void OnBackBtnClick(UIControllerBase p1)
 	{
 		CloseWithProcess(null);
 	}
 
-	private void CloseWithProcess(Action _1)
+	private void CloseWithProcess(Action p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
 				Pause();
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
 
-	private void OnBagBtnClick(UIControllerBase _1)
+	private void OnBagBtnClick(UIControllerBase p1)
 	{
 		BattleCTriditionalStyleBufBagUITask.StartTask(m_currIntent);
 	}
 
-	private void OnConfirmBtnClick(UIControllerBase _1)
+	private void OnConfirmBtnClick(UIControllerBase p1)
 	{
 		OnSelectBufClick(m_mainCtrl.SelectBufId);
 	}
 
-	private void OnSelectBufClick(int _1)
+	private void OnSelectBufClick(int p1)
 	{
-		int num = m_bufIds.IndexOf(_1);
+		int num = m_bufIds.IndexOf(p1);
 		if (num < 0)
 		{
-			Debug.LogError("bufId not in bufIds:" + _1);
+			Debug.LogError("bufId not in bufIds:" + p1);
 			return;
 		}
 		if (EndAction != null)
@@ -149,9 +149,9 @@ public class BattleCTriditionalStyleBufSelectUITask(string _1) : UITask(typeof(B
 		OnBackBtnClick(null);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_bufIds.Clear();
 			List<int> classParam = uIIntentCustom.GetClassParam<List<int>>("bufIds");

@@ -44,11 +44,11 @@ public sealed class ArenaPlayerSetDefensiveInfoReq : IMessage<ArenaPlayerSetDefe
 	}
 
 	[DebuggerNonUserCode]
-	public ArenaPlayerSetDefensiveInfoReq(ArenaPlayerSetDefensiveInfoReq _1)
+	public ArenaPlayerSetDefensiveInfoReq(ArenaPlayerSetDefensiveInfoReq p1)
 		: this()
 	{
-		DefensiveTeam_ = ((_1.DefensiveTeam_ != null) ? _1.DefensiveTeam_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		DefensiveTeam_ = ((p1.DefensiveTeam_ != null) ? p1.DefensiveTeam_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class ArenaPlayerSetDefensiveInfoReq : IMessage<ArenaPlayerSetDefe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ArenaPlayerSetDefensiveInfoReq);
+		return Equals(p1 as ArenaPlayerSetDefensiveInfoReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ArenaPlayerSetDefensiveInfoReq _1)
+	public bool Equals(ArenaPlayerSetDefensiveInfoReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(DefensiveTeam, _1.DefensiveTeam))
+		if (!object.Equals(DefensiveTeam, p1.DefensiveTeam))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class ArenaPlayerSetDefensiveInfoReq : IMessage<ArenaPlayerSetDefe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (DefensiveTeam_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(DefensiveTeam);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(DefensiveTeam);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class ArenaPlayerSetDefensiveInfoReq : IMessage<ArenaPlayerSetDefe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ArenaPlayerSetDefensiveInfoReq _1)
+	public void MergeFrom(ArenaPlayerSetDefensiveInfoReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.DefensiveTeam_ != null)
+		if (p1.DefensiveTeam_ != null)
 		{
 			if (DefensiveTeam_ == null)
 			{
 				DefensiveTeam_ = new ProArenaDefensiveInfo();
 			}
-			DefensiveTeam.MergeFrom(_1.DefensiveTeam);
+			DefensiveTeam.MergeFrom(p1.DefensiveTeam);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (DefensiveTeam_ == null)
 			{
 				DefensiveTeam_ = new ProArenaDefensiveInfo();
 			}
-			_1.ReadMessage(DefensiveTeam_);
+			p1.ReadMessage(DefensiveTeam_);
 		}
 	}
 }

@@ -24,7 +24,7 @@ public sealed class OriginPropMaxInfo : IMessage<OriginPropMaxInfo>, IMessage, I
 	public static MessageParser<OriginPropMaxInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(161);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(164);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class OriginPropMaxInfo : IMessage<OriginPropMaxInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public OriginPropMaxInfo(OriginPropMaxInfo _1)
+	public OriginPropMaxInfo(OriginPropMaxInfo p1)
 		: this()
 	{
-		Prop_ = _1.Prop_;
-		MaxVal_ = _1.MaxVal_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Prop_ = p1.Prop_;
+		MaxVal_ = p1.MaxVal_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class OriginPropMaxInfo : IMessage<OriginPropMaxInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as OriginPropMaxInfo);
+		return Equals(p1 as OriginPropMaxInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(OriginPropMaxInfo _1)
+	public bool Equals(OriginPropMaxInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Prop != _1.Prop)
+		if (Prop != p1.Prop)
 		{
 			return false;
 		}
-		if (MaxVal != _1.MaxVal)
+		if (MaxVal != p1.MaxVal)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class OriginPropMaxInfo : IMessage<OriginPropMaxInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Prop != CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_Unknow)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)Prop);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)Prop);
 		}
 		if (MaxVal != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(MaxVal);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(MaxVal);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class OriginPropMaxInfo : IMessage<OriginPropMaxInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(OriginPropMaxInfo _1)
+	public void MergeFrom(OriginPropMaxInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Prop != CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_Unknow)
+			if (p1.Prop != CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_Unknow)
 			{
-				Prop = _1.Prop;
+				Prop = p1.Prop;
 			}
-			if (_1.MaxVal != 0)
+			if (p1.MaxVal != 0)
 			{
-				MaxVal = _1.MaxVal;
+				MaxVal = p1.MaxVal;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Prop_ = (CelebrifyStoryOriginPropType)_1.ReadEnum();
+				Prop_ = (CelebrifyStoryOriginPropType)p1.ReadEnum();
 				break;
 			case 16u:
-				MaxVal = _1.ReadInt32();
+				MaxVal = p1.ReadInt32();
 				break;
 			}
 		}

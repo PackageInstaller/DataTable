@@ -41,9 +41,9 @@ public class YunShanMapStoryItemUIController : YunShanMapItemUIController
 
 	public event Action<int> EventOnRewardButtonClick;
 
-	public override void Init(YunShanBigMapAreaPointParam _1)
+	public override void Init(YunShanBigMapAreaPointParam p1)
 	{
-		base.Init(_1);
+		base.Init(p1);
 		EventOnRewardButtonClick = null;
 		if (m_rewardButton != null)
 		{
@@ -53,14 +53,14 @@ public class YunShanMapStoryItemUIController : YunShanMapItemUIController
 		if (component != null)
 		{
 			component.mDynamicParams = new List<string> { m_areaId.ToString() };
-			component._0024Fpb();
+			component._0024nPb();
 		}
 	}
 
-	public override void UpdateItem(int _1)
+	public override void UpdateItem(int p1)
 	{
-		base.UpdateItem(_1);
-		m_standId = _1;
+		base.UpdateItem(p1);
+		m_standId = p1;
 		m_isTimeLock = false;
 		m_clockTimer = 0.001f;
 		int curActivityEntryId = YunShanBigMapUIUtil.GetCurActivityEntryId();
@@ -69,26 +69,26 @@ public class YunShanMapStoryItemUIController : YunShanMapItemUIController
 		{
 			return;
 		}
-		m_timeText.SetActiveSafely(_1: false);
+		m_timeText.SetActiveSafely(p2: false);
 		IsNewUnlock = YunShanBigMapUIUtil.IsAreaNewUnlock(YunShanBigMapUIUtil.GetCurActivityEntryId(), m_areaId);
 		if (IsNewUnlock)
 		{
 			m_stateCtrl.SetToUIStateExtra("NewLocation");
 		}
-		bool flag = GameStaticVar.gamePlayer._0024OFe(m_areaId);
-		DateTime dateTime = YunShanBigMapUIUtil.GetActivityInfo()._0024RIe().AddDays(configDataYunShanAreaInfo.DelayDays);
-		dateTime = GameStaticVar.gamePlayer._0024DID(dateTime);
-		m_isTimeLock = dateTime > GameStaticVar.playerContext.GetCurrServerTime();
+		bool flag = GameStaticVar.gamePlayer._0024zGe(m_areaId);
+		DateTime p2 = YunShanBigMapUIUtil.GetActivityInfo()._0024Gke().AddDays(configDataYunShanAreaInfo.DelayDays);
+		p2 = GameStaticVar.gamePlayer._0024FJD(p2);
+		m_isTimeLock = p2 > GameStaticVar.playerContext.GetCurrServerTime();
 		if (!flag && m_isTimeLock)
 		{
-			m_timeText.SetActiveSafely(_1: true);
-			m_timeText.text = UIUtility.TimeSpanToString(dateTime - GameStaticVar.playerContext.GetCurrServerTime());
+			m_timeText.SetActiveSafely(p2: true);
+			m_timeText.text = UIUtility.TimeSpanToString(p2 - GameStaticVar.playerContext.GetCurrServerTime());
 		}
-		m_processRoot.SetActiveSafely(_1: false);
+		m_processRoot.SetActiveSafely(p2: false);
 		bool flag2 = configDataYunShanAreaInfo.GetEventInProgress().Any();
 		if ((flag & flag2) && YunShanBigMapUIUtil.IsAreaAllMainEventPass(m_areaId))
 		{
-			m_processRoot.SetActiveSafely(_1: true);
+			m_processRoot.SetActiveSafely(p2: true);
 			int num = 0;
 			int num2 = 0;
 			foreach (int item in configDataYunShanAreaInfo.GetEventInProgress())
@@ -96,7 +96,7 @@ public class YunShanMapStoryItemUIController : YunShanMapItemUIController
 				if (ConfigDataLoader.Instance.GetConfigDataYunShanEventInfo(item) != null)
 				{
 					num++;
-					if (GameStaticVar.gamePlayer._0024DFD(curActivityEntryId, item))
+					if (GameStaticVar.gamePlayer._0024FGD(curActivityEntryId, item))
 					{
 						num2++;
 					}
@@ -104,23 +104,23 @@ public class YunShanMapStoryItemUIController : YunShanMapItemUIController
 			}
 			m_processText.text = $"{num2}/{num}";
 			m_processBar.fillAmount = (float)num2 * 1f / (float)num;
-			bool flag3 = GameStaticVar.gamePlayer._0024pFe(m_areaId, out var _2);
+			bool flag3 = GameStaticVar.gamePlayer._0024ZGe(m_areaId, out var p3);
 			CommonUIStateController rewardStateCtrl = m_rewardStateCtrl;
-			string text;
+			string p4;
 			if (flag3)
 			{
-				text = "CanGet";
+				p4 = "CanGet";
 			}
 			else
 			{
-				text = ((_2 == 12896) ? "Got" : "Normal");
+				p4 = ((p3 == 12896) ? "Got" : "Normal");
 			}
-			rewardStateCtrl.SetToUIStateExtra(text);
+			rewardStateCtrl.SetToUIStateExtra(p4);
 		}
 		RedPointComponent component = gameObject.GetComponent<RedPointComponent>();
 		if (component != null)
 		{
-			Singleton<RedPointSystem>.Instance._0024ppb(component.msTreeNodeName, IsNewUnlock ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024WPb(component.msTreeNodeName, IsNewUnlock ? 1 : 0);
 		}
 	}
 

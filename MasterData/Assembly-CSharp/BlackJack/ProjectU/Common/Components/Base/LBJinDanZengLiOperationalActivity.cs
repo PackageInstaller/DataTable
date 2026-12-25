@@ -6,35 +6,35 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class LBJinDanZengLiOperationalActivity : LBOperationalActivityBase, ILBJinDanZengLiOperationalActivityBase, ILBOperationalActivityBase
 {
-	public LBJinDanZengLiOperationalActivity(OperationalActivityInfoBase _1, ILBOperationalActivityEnv _1)
-		: base(_1, _1)
+	public LBJinDanZengLiOperationalActivity(OperationalActivityInfoBase p1, ILBOperationalActivityEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	public override bool _0024yIe(int _1, out int _1)
+	public override bool _0024nke(int p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 		int activityId = m_readOnlyBase.ActivityId;
 		Dictionary<int, ConfigDataJinDanZengLiInfo> allConfigDataJinDanZengLiInfo = ConfigDataLoader.Instance.GetAllConfigDataJinDanZengLiInfo();
 		if (allConfigDataJinDanZengLiInfo == null)
 		{
-			_1 = 6907;
+			p2 = 6907;
 			return false;
 		}
-		if (allConfigDataJinDanZengLiInfo.FirstOrDefault((KeyValuePair<int, ConfigDataJinDanZengLiInfo> keyValuePair) => keyValuePair.Value.RelatedActivityId == activityId && keyValuePair.Value.MissionId == _1).Value == null)
+		if (allConfigDataJinDanZengLiInfo.FirstOrDefault((KeyValuePair<int, ConfigDataJinDanZengLiInfo> keyValuePair) => keyValuePair.Value.RelatedActivityId == activityId && keyValuePair.Value.MissionId == p1).Value == null)
 		{
-			_1 = 6907;
+			p2 = 6907;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024Cje()
+	public bool _0024Rke()
 	{
 		foreach (KeyValuePair<int, ConfigDataJinDanZengLiInfo> item in ConfigDataLoader.Instance.GetAllConfigDataJinDanZengLiInfo())
 		{
 			ConfigDataJinDanZengLiInfo value = item.Value;
-			if (value.RelatedActivityId == m_readOnlyBase.ActivityId && !m_env._0024Ake(value.MissionId))
+			if (value.RelatedActivityId == m_readOnlyBase.ActivityId && !m_env._0024Ple(value.MissionId))
 			{
 				return false;
 			}

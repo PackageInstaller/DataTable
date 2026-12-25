@@ -27,10 +27,10 @@ public class FlopGameFaBaoEffItemCtrl : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_stateCtrl;
 
-	public void ShowItem(ConfigDataTearlessGateFacultyEffectInfo _1, bool _1)
+	public void ShowItem(ConfigDataTearlessGateFacultyEffectInfo p1, bool p2)
 	{
-		m_effectInfo = _1;
-		m_isActive = _1;
+		m_effectInfo = p1;
+		m_isActive = p2;
 		ShowInternal();
 	}
 

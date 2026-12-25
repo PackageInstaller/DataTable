@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStoryStartUITask).Name)
+public class CelebrifyStoryStartUITask(string p1) : UITask(typeof(CelebrifyStoryStartUITask).Name)
 {
 	public const string m_gameStageKey = "GameStageKey";
 
@@ -84,17 +84,17 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 		}
 	};
 
-	private CelebrityStoryEntryInfo m_entryinfo => GameStaticVar.gamePlayer._0024lLD();
+	private CelebrityStoryEntryInfo m_entryinfo => GameStaticVar.gamePlayer._0024nMD();
 
 	protected override LayerDesc[] LayerDescArray => m_layerDescArray;
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CelebrifyStoryStartUITask StartUITask(UIIntent _1, CelebrifyStoryGameStage _1 = CelebrifyStoryGameStage.Start)
+	public static CelebrifyStoryStartUITask StartUITask(UIIntent p1, CelebrifyStoryGameStage p2 = CelebrifyStoryGameStage.Start)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CelebrifyStoryStartUITask).Name);
-		uIIntentReturnable.SetParam("GameStageKey", _1);
-		if (_1 == CelebrifyStoryGameStage.Playing)
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CelebrifyStoryStartUITask).Name);
+		uIIntentReturnable.SetParam("GameStageKey", p2);
+		if (p2 == CelebrifyStoryGameStage.Playing)
 		{
 			uIIntentReturnable.SetParam("IsContinueKey", true);
 		}
@@ -112,21 +112,21 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 
 	public static void StopUITask()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(CelebrifyStoryStartUITask).Name, _1: false) is CelebrifyStoryStartUITask celebrifyStoryStartUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(CelebrifyStoryStartUITask).Name, p2: false) is CelebrifyStoryStartUITask celebrifyStoryStartUITask)
 		{
 			celebrifyStoryStartUITask.Stop();
 		}
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_gameStage = uIIntentCustom.GetStructParam<CelebrifyStoryGameStage>("GameStageKey");
 			m_isContinue = uIIntentCustom.GetStructParam<bool>("IsContinueKey");
 		}
-		m_entryId = GameStaticVar.gamePlayer._0024KLD();
-		List<ConfigDataCelebrifyStoryOriginInfo> list = GameStaticVar.gamePlayer._0024JLD(m_entryId);
+		m_entryId = GameStaticVar.gamePlayer._0024MMD();
+		List<ConfigDataCelebrifyStoryOriginInfo> list = GameStaticVar.gamePlayer._0024LMD(m_entryId);
 		list.Sort((ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo2, ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo) =>
 		{
 			int num = configDataCelebrifyStoryOriginInfo.Rarity.CompareTo(configDataCelebrifyStoryOriginInfo2.Rarity);
@@ -138,14 +138,14 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 		}
 		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(m_entryId);
 		m_maxOriginCount = configDataCelebrifyStoryEntryInfo.OriginNumMax;
-		m_sumInitPoints = configDataCelebrifyStoryEntryInfo.InitOrginPoints + GameStaticVar.gamePlayer._0024kLD(m_entryId);
+		m_sumInitPoints = configDataCelebrifyStoryEntryInfo.InitOrginPoints + GameStaticVar.gamePlayer._0024mMD(m_entryId);
 		m_remainingpoints = m_sumInitPoints;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -177,10 +177,10 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnTick()
@@ -250,7 +250,7 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 		}
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_gameStartCtrl.CreateShowUIProcess(_1: true));
+			PlayUIProcess(m_gameStartCtrl.CreateShowUIProcess(p1: true));
 		}
 		PlayUIProcess(m_gameStartCtrl.CreateGameStageUIProcess(m_gameStage));
 		if (m_gameStage == CelebrifyStoryGameStage.Start)
@@ -289,9 +289,9 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 	{
 		if (m_gameStage == CelebrifyStoryGameStage.Playing && !m_gamePlayingCtrl.m_isEnd)
 		{
-			new CelebrityStoryCancelReqNetTask(m_entryId).Send(delegate
+			new CelebrityStoryCancelReqNetTask(m_entryId).Send((CelebrityStoryCancelReqNetTask p1) =>
 			{
-				PlayUIProcess(m_gameStartCtrl.CreateShowUIProcess(_1: false), _1: true, delegate
+				PlayUIProcess(m_gameStartCtrl.CreateShowUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 				{
 					Stop();
 					ReturnPrevUITask();
@@ -300,7 +300,7 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 		}
 		else
 		{
-			PlayUIProcess(m_gameStartCtrl.CreateShowUIProcess(_1: false), _1: true, delegate
+			PlayUIProcess(m_gameStartCtrl.CreateShowUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 			{
 				Stop();
 				ReturnPrevUITask();
@@ -315,10 +315,10 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CelebrifyStoryOriginTip.GetString());
 			return;
 		}
-		GameStaticVar.gamePlayer._0024iLD(m_entryId, m_originsIdList.ToList(), m_props, out var );
-		if ( != 0)
+		GameStaticVar.gamePlayer._0024kMD(m_entryId, m_originsIdList.ToList(), m_props, out var p);
+		if (p != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo();
+			CommonUtility.ShowErrorCodeStringInfo(p);
 		}
 		else if (m_remainingpoints > 0 || m_originsIdList.Count < m_maxOriginCount)
 		{
@@ -333,11 +333,11 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 
 	private void SendCelebrityStoryStartReqNetTask()
 	{
-		new CelebrityStoryStartReqNetTask(m_entryId, m_originsIdList, m_props).Send((CelebrityStoryStartReqNetTask celebrityStoryStartReqNetTask) =>
+		new CelebrityStoryStartReqNetTask(m_entryId, m_originsIdList, m_props).Send((CelebrityStoryStartReqNetTask p1) =>
 		{
-			if (celebrityStoryStartReqNetTask.Result != 0)
+			if (p1.Result != 0)
 			{
-				CommonUtility.ShowErrorCodeStringInfo(celebrityStoryStartReqNetTask.Result);
+				CommonUtility.ShowErrorCodeStringInfo(p1.Result);
 			}
 			else
 			{
@@ -349,9 +349,9 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 		});
 	}
 
-	private void OnOriginBtnClick(UIControllerBase _1)
+	private void OnOriginBtnClick(UIControllerBase p1)
 	{
-		CelebrifyStoryOriginItemUICtrl celebrifyStoryOriginItemUICtrl = _1 as CelebrifyStoryOriginItemUICtrl;
+		CelebrifyStoryOriginItemUICtrl celebrifyStoryOriginItemUICtrl = p1 as CelebrifyStoryOriginItemUICtrl;
 		if (celebrifyStoryOriginItemUICtrl == null)
 		{
 			Debug.LogError("OnOriginBtnClick originCtrl Is Null");
@@ -394,7 +394,7 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 			int num = m_originsCtrlList.IndexOf(celebrifyStoryOriginItemUICtrl);
 			if (num >= 0)
 			{
-				m_originsCtrlList.get_Item(num).SetSelectState(_1: false);
+				m_originsCtrlList.get_Item(num).SetSelectState(p1: false);
 				m_originsIdList.Remove(m_originsCtrlList.get_Item(num).m_Id);
 				m_originsCtrlList.RemoveAt(num);
 			}
@@ -403,11 +403,11 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 		{
 			m_originsCtrlList.Add(celebrifyStoryOriginItemUICtrl);
 			m_originsIdList.Add(celebrifyStoryOriginItemUICtrl.m_Id);
-			celebrifyStoryOriginItemUICtrl.SetSelectState(_1: true);
+			celebrifyStoryOriginItemUICtrl.SetSelectState(p1: true);
 			if (m_originsCtrlList.Count > m_maxOriginCount)
 			{
 				CelebrifyStoryOriginItemUICtrl celebrifyStoryOriginItemUICtrl2 = m_originsCtrlList.get_Item(0);
-				celebrifyStoryOriginItemUICtrl2.SetSelectState(_1: false);
+				celebrifyStoryOriginItemUICtrl2.SetSelectState(p1: false);
 				m_originsCtrlList.RemoveAt(0);
 				m_originsIdList.RemoveAt(0);
 				m_gameStartCtrl.SetOriginLockState(celebrifyStoryOriginItemUICtrl2);
@@ -447,7 +447,7 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 			}
 			for (int num2 = list.Count - 1; num2 >= 0; num2--)
 			{
-				if (ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryOriginInfo(list.get_Item(num2)).ConflictIds.Any((int item) => originConf.ConflictIds.Contains(item)))
+				if (ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryOriginInfo(list.get_Item(num2)).ConflictIds.Any((int p1) => originConf.ConflictIds.Contains(p1)))
 				{
 					list.RemoveAt(num2);
 				}
@@ -456,51 +456,51 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 		m_gameStartCtrl.SetOriginCtrlOnClick(list2);
 	}
 
-	private void OnAddOnePointBtnClick(CelebrifyStoryOriginPropType _1)
+	private void OnAddOnePointBtnClick(CelebrifyStoryOriginPropType p1)
 	{
-		if (m_props != null && m_props.ContainsKey((int)_1))
+		if (m_props != null && m_props.ContainsKey((int)p1))
 		{
 			int num = int.MaxValue;
-			OriginPropMaxInfo originPropMaxInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(m_entryId).InitOriginPropMax.Find((OriginPropMaxInfo originPropMaxInfo2) => originPropMaxInfo2.Prop == _1);
+			OriginPropMaxInfo originPropMaxInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(m_entryId).InitOriginPropMax.Find((OriginPropMaxInfo originPropMaxInfo2) => originPropMaxInfo2.Prop == p1);
 			if (originPropMaxInfo != null)
 			{
 				num = originPropMaxInfo.MaxVal;
 			}
-			int num2 = m_props.get_Item((int)_1) + 1;
+			int num2 = m_props.get_Item((int)p1) + 1;
 			if (m_remainingpoints >= 1 && num2 <= num)
 			{
-				m_props.get_Item((int)_1)++;
+				m_props.get_Item((int)p1)++;
 				m_remainingpoints--;
 				m_gameStartCtrl.UpdatePropsItem(m_props, m_remainingpoints);
 			}
 		}
 	}
 
-	private void OnAddTenPointBtnClick(CelebrifyStoryOriginPropType _1)
+	private void OnAddTenPointBtnClick(CelebrifyStoryOriginPropType p1)
 	{
-		if (m_props != null && m_props.ContainsKey((int)_1))
+		if (m_props != null && m_props.ContainsKey((int)p1))
 		{
 			int num = int.MaxValue;
-			OriginPropMaxInfo originPropMaxInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(m_entryId).InitOriginPropMax.Find((OriginPropMaxInfo originPropMaxInfo2) => originPropMaxInfo2.Prop == _1);
+			OriginPropMaxInfo originPropMaxInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(m_entryId).InitOriginPropMax.Find((OriginPropMaxInfo originPropMaxInfo2) => originPropMaxInfo2.Prop == p1);
 			if (originPropMaxInfo != null)
 			{
 				num = originPropMaxInfo.MaxVal;
 			}
-			int num2 = Math.Min(10, Math.Min(m_remainingpoints, num - m_props.get_Item((int)_1)));
+			int num2 = Math.Min(10, Math.Min(m_remainingpoints, num - m_props.get_Item((int)p1)));
 			if (num2 != 0)
 			{
-				m_props.get_Item((int)_1) += num2;
+				m_props.get_Item((int)p1) += num2;
 				m_remainingpoints -= num2;
 				m_gameStartCtrl.UpdatePropsItem(m_props, m_remainingpoints);
 			}
 		}
 	}
 
-	private void OnSubOnePointBtnClick(CelebrifyStoryOriginPropType _1)
+	private void OnSubOnePointBtnClick(CelebrifyStoryOriginPropType p1)
 	{
-		if (m_props != null && m_props.ContainsKey((int)_1) && m_props.get_Item((int)_1) > 0)
+		if (m_props != null && m_props.ContainsKey((int)p1) && m_props.get_Item((int)p1) > 0)
 		{
-			m_props.get_Item((int)_1)--;
+			m_props.get_Item((int)p1)--;
 			m_remainingpoints++;
 			m_gameStartCtrl.UpdatePropsItem(m_props, m_remainingpoints);
 		}
@@ -515,11 +515,11 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 			return;
 		}
 		m_gamePlayingCtrl.m_oldProps = new Dictionary<int, int>(m_entryinfo.CurGameInfo.CelebrityProps);
-		new CelebrityStoryNextYearReqNetTask(m_entryId).Send((CelebrityStoryNextYearReqNetTask celebrityStoryNextYearReqNetTask) =>
+		new CelebrityStoryNextYearReqNetTask(m_entryId).Send((CelebrityStoryNextYearReqNetTask p1) =>
 		{
-			if (celebrityStoryNextYearReqNetTask.Result != 0)
+			if (p1.Result != 0)
 			{
-				CommonUtility.ShowErrorCodeStringInfo(celebrityStoryNextYearReqNetTask.Result);
+				CommonUtility.ShowErrorCodeStringInfo(p1.Result);
 			}
 			else
 			{
@@ -538,11 +538,11 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 
 	private void ShareStart()
 	{
-		m_gameOverCtrl.ShareToShow(_1: false);
+		m_gameOverCtrl.ShareToShow(p1: false);
 	}
 
-	private void ShareEnd(int _1)
+	private void ShareEnd(int p1)
 	{
-		m_gameOverCtrl.ShareToShow(_1: true);
+		m_gameOverCtrl.ShareToShow(p1: true);
 	}
 }

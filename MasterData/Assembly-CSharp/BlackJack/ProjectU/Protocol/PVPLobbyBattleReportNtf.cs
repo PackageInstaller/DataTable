@@ -44,11 +44,11 @@ public sealed class PVPLobbyBattleReportNtf : IMessage<PVPLobbyBattleReportNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public PVPLobbyBattleReportNtf(PVPLobbyBattleReportNtf _1)
+	public PVPLobbyBattleReportNtf(PVPLobbyBattleReportNtf p1)
 		: this()
 	{
-		BattleReport_ = ((_1.BattleReport_ != null) ? _1.BattleReport_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BattleReport_ = ((p1.BattleReport_ != null) ? p1.BattleReport_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class PVPLobbyBattleReportNtf : IMessage<PVPLobbyBattleReportNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PVPLobbyBattleReportNtf);
+		return Equals(p1 as PVPLobbyBattleReportNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PVPLobbyBattleReportNtf _1)
+	public bool Equals(PVPLobbyBattleReportNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(BattleReport, _1.BattleReport))
+		if (!object.Equals(BattleReport, p1.BattleReport))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class PVPLobbyBattleReportNtf : IMessage<PVPLobbyBattleReportNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BattleReport_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(BattleReport);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(BattleReport);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class PVPLobbyBattleReportNtf : IMessage<PVPLobbyBattleReportNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PVPLobbyBattleReportNtf _1)
+	public void MergeFrom(PVPLobbyBattleReportNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BattleReport_ != null)
+		if (p1.BattleReport_ != null)
 		{
 			if (BattleReport_ == null)
 			{
 				BattleReport_ = new ProPVPLobbyBattleReportInfo();
 			}
-			BattleReport.MergeFrom(_1.BattleReport);
+			BattleReport.MergeFrom(p1.BattleReport);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (BattleReport_ == null)
 			{
 				BattleReport_ = new ProPVPLobbyBattleReportInfo();
 			}
-			_1.ReadMessage(BattleReport_);
+			p1.ReadMessage(BattleReport_);
 		}
 	}
 }

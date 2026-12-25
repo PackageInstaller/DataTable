@@ -7,22 +7,22 @@ namespace BlackJack.ProjectU.Common;
 public class FaBaoLevelInfo
 {
 	[CompilerGenerated]
-	private int _0024rEA;
+	private int _0024jfA;
 
 	[CompilerGenerated]
-	private Dictionary<int, FaBaoForgeSlotInfo> _0024REA;
+	private Dictionary<int, FaBaoForgeSlotInfo> _0024JfA;
 
 	public int Level
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024rEA;
+			return _0024jfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rEA = value;
+			_0024jfA = value;
 		}
 	}
 
@@ -31,16 +31,16 @@ public class FaBaoLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024REA;
+			return _0024JfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024REA = value;
+			_0024JfA = value;
 		}
 	}
 
-	public FaBaoLevelInfo _0024zhb()
+	public FaBaoLevelInfo _0024fib()
 	{
 		FaBaoLevelInfo faBaoLevelInfo = new FaBaoLevelInfo
 		{
@@ -51,15 +51,15 @@ public class FaBaoLevelInfo
 			faBaoLevelInfo.ForgeSlotInfos = new Dictionary<int, FaBaoForgeSlotInfo>();
 			foreach (KeyValuePair<int, FaBaoForgeSlotInfo> forgeSlotInfo in ForgeSlotInfos)
 			{
-				faBaoLevelInfo.ForgeSlotInfos.Add(forgeSlotInfo.Key, forgeSlotInfo.Value._0024Zhb());
+				faBaoLevelInfo.ForgeSlotInfos.Add(forgeSlotInfo.Key, forgeSlotInfo.Value._0024Fib());
 			}
 		}
 		return faBaoLevelInfo;
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is FaBaoLevelInfo faBaoLevelInfo))
+		if (!(p1 is FaBaoLevelInfo faBaoLevelInfo))
 		{
 			return false;
 		}

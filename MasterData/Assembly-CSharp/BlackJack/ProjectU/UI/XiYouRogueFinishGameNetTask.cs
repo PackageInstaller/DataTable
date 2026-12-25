@@ -28,10 +28,10 @@ public class XiYouRogueFinishGameNetTask : NetWorkTaskBase
 		m_playerContext.EventOnXiyouFinishGameAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, XiyouGameInfo _1)
+	private void OnNetAck(int p1, XiyouGameInfo p2)
 	{
-		Result = _1;
-		GameInfo = _1;
+		Result = p1;
+		GameInfo = p2;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

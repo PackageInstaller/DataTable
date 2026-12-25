@@ -1,0 +1,112 @@
+using System;
+using BlackJack.BJFramework.Runtime.Prefab;
+using BlackJack.BJFramework.Runtime.UI;
+using BlackJack.ConfigData;
+using BlackJack.ProjectU.Common.Components.Base;
+using BlackJack.ProjectU.Utility;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace BlackJack.ProjectU.UI;
+
+public class HuanShouCrystalItemUIController : UIControllerBase
+{
+	public SBSectHuanShouCrystalInstance m_huanShouCryStalInfo;
+
+	private ScrollItemBaseUIController m_scrollItemCtrl;
+
+	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_btn;
+
+	[AutoBind("./MonsterImage", AutoBindAttribute.InitState.NotInit, false)]
+	public Image m_monsterImage;
+
+	[AutoBind("./Num", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_num;
+
+	[AutoBind("./Level", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_level;
+
+	[AutoBind("./Resetting", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_resetting;
+
+	[AutoBind("./Num/Text", AutoBindAttribute.InitState.NotInit, false)]
+	public Text m_numText;
+
+	[AutoBind("./Num/Image", AutoBindAttribute.InitState.NotInit, false)]
+	private Image m_lvBg;
+
+	[AutoBind("./Level/Text", AutoBindAttribute.InitState.NotInit, false)]
+	public Text m_levelText;
+
+	public ScrollItemBaseUIController ScrollItemCtrl => m_scrollItemCtrl;
+
+	public event Action<HuanShouCrystalItemUIController> EventOnClick;
+
+	public static HuanShouCrystalItemUIController CreateItemIcon(Transform p1)
+	{
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(HuanShouUtils.HuanShouCryItemPreab), p1, p3: false);
+		gameObject.transform.localScale = Vector3.one;
+		gameObject.transform.localPosition = Vector3.zero;
+		HuanShouCrystalItemUIController huanShouCrystalItemUIController = GameObjectUtility.AddControllerToGameObject<HuanShouCrystalItemUIController>(gameObject);
+		huanShouCrystalItemUIController.Init();
+		return huanShouCrystalItemUIController;
+	}
+
+	public void ShowItem(SBSectHuanShouCrystalInstance p1)
+	{
+		m_huanShouCryStalInfo = p1;
+		ShowInternal();
+	}
+
+	public void SetSelect(bool p1)
+	{
+	}
+
+	public void Init()
+	{
+		if (m_scrollItemCtrl == null)
+		{
+			m_scrollItemCtrl = gameObject.GetOrAddComponent<ScrollItemBaseUIController>();
+			m_scrollItemCtrl.Init(this);
+		}
+	}
+
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
+	{
+		m_scrollItemCtrl.EventOnUIItemClick = p1;
+	}
+
+	public void RegisterItemLongClickEvent(Action<UIControllerBase> p1)
+	{
+		m_scrollItemCtrl.EventOnUIItemLongClick = p1;
+	}
+
+	public void RegisterItemLongClickStart(Action<UIControllerBase> p1)
+	{
+		m_scrollItemCtrl.EventOnUIItemLongStartClick = p1;
+		m_scrollItemCtrl.EnableLongClick();
+	}
+
+	protected override void OnBindFiledsCompleted()
+	{
+		base.OnBindFiledsCompleted();
+	}
+
+	private void ShowInternal()
+	{
+		SetSelect(p1: false);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_huanShouCryStalInfo._0024une());
+		m_monsterImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
+		m_levelText.text = m_huanShouCryStalInfo._0024Vne().ToString();
+		m_resetting.SetActiveSafely(m_huanShouCryStalInfo._0024yne());
+		int p = m_huanShouCryStalInfo._0024wne() + 1;
+		m_numText.text = UIUtility.GetComplexChineseNumber(p);
+		m_lvBg.sprite = AssetUtility.GetSprite(HuanShouUtils.GetIconBgStr(p));
+	}
+
+	public int ItemIndex()
+	{
+		return m_scrollItemCtrl.ItemIndex;
+	}
+}

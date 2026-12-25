@@ -70,9 +70,9 @@ public class DunHuangChapterUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_mainUIState = GetComponent<CommonUIStateController>();
 		m_chapterBtnList = new ButtonEx[3] { m_firstChapter, m_secondChapter, m_thirdChapter };
-		m_stageBtnTemplate.SetActiveSafely(_1: false);
-		ConfigDataUnrealSeaSetting  = null;
-		List<ConfigDataUnrealSeaInfo> confList = DunHuangHelper.GetConfList(ref );
+		m_stageBtnTemplate.SetActiveSafely(p2: false);
+		ConfigDataUnrealSeaSetting p = null;
+		List<ConfigDataUnrealSeaInfo> confList = DunHuangHelper.GetConfList(ref p);
 		if (confList != null)
 		{
 			m_stageBtnList = new DunHuangChapterStageBtnUI[confList.Count];
@@ -98,19 +98,19 @@ public class DunHuangChapterUIController : UIControllerBase
 			Debug.LogError("OnBindFiledsCompleted dunhuangStageConfig is NULL");
 		}
 		m_qiChengUIState.Init();
-		m_qiChengUIState.Play("qicheng", 0f, true);
+		m_qiChengUIState.Play("qicheng", 0f, p3: true);
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void InitUIState()
 	{
-		ConfigDataUnrealSeaSetting  = null;
-		List<ConfigDataUnrealSeaInfo> confList = DunHuangHelper.GetConfList(ref );
+		ConfigDataUnrealSeaSetting p = null;
+		List<ConfigDataUnrealSeaInfo> confList = DunHuangHelper.GetConfList(ref p);
 		if (confList != null)
 		{
 			for (int i = 0; i < confList.Count; i++)
@@ -118,17 +118,17 @@ public class DunHuangChapterUIController : UIControllerBase
 				if (m_stageBtnList.Length > i)
 				{
 					m_stageBtnList[i].RefreshUI(confList.get_Item(i).ID);
-					m_stageBtnList[i].SetActiveSafely(_1: false);
+					m_stageBtnList[i].SetActiveSafely(p2: false);
 				}
 			}
 			ILBOperationalActivityBase activityInfo = DunHuangHelper.GetActivityInfo();
 			for (int j = 0; j < m_chapterBtnList.Length; j++)
 			{
-				int _2 = 0;
-				int _3 = 0;
-				DunHuangHelper.GetFirstStageIndexByChapterIndex(j + 1, out _2);
-				bool flag = activityInfo != null && GameStaticVar.gamePlayer._0024PzD(activityInfo._0024pIe(), _2, out _3);
-				m_chapterBtnList[j].GetComponent<CommonUIStateController>().SetToUIStateExtra(flag ? "Unselected" : "Lock", true);
+				int p2 = 0;
+				int p3 = 0;
+				DunHuangHelper.GetFirstStageIndexByChapterIndex(j + 1, out p2);
+				bool flag = activityInfo != null && GameStaticVar.gamePlayer._0024Rae(activityInfo._0024eke(), p2, out p3);
+				m_chapterBtnList[j].GetComponent<CommonUIStateController>().SetToUIStateExtra(flag ? "Unselected" : "Lock", p2: true);
 			}
 		}
 		else
@@ -138,63 +138,63 @@ public class DunHuangChapterUIController : UIControllerBase
 		m_currentChapterIndex = -1;
 	}
 
-	public void RefreshUI(int _1, int _1)
+	public void RefreshUI(int p1, int p2)
 	{
-		Debug.Log($"chapterIndex: {_1}, stageIndex: {_1}");
-		m_stageBtnTemplate.SetActiveSafely(_1: false);
+		Debug.Log($"chapterIndex: {p1}, stageIndex: {p2}");
+		m_stageBtnTemplate.SetActiveSafely(p2: false);
 		for (int i = 0; i < m_chapterBtnList.Length; i++)
 		{
 			if (!m_chapterBtnList[i].GetComponent<CommonUIStateController>().CheckCurrentUIState("Lock"))
 			{
-				if (_1 - 1 == i)
+				if (p1 - 1 == i)
 				{
-					m_chapterBtnList[i].GetComponent<CommonUIStateController>().SetToUIStateExtra("Selected", false, false);
+					m_chapterBtnList[i].GetComponent<CommonUIStateController>().SetToUIStateExtra("Selected", p2: false, p3: false);
 				}
 				else
 				{
-					m_chapterBtnList[i].GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselected", false, false);
+					m_chapterBtnList[i].GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselected", p2: false, p3: false);
 				}
 			}
 		}
 		for (int j = 0; j < m_stageBtnList.Length; j++)
 		{
-			m_stageBtnList[j].SetSelect(_1 - 1 == j);
+			m_stageBtnList[j].SetSelect(p2 - 1 == j);
 		}
-		if (_1 != m_currentChapterIndex)
+		if (p1 != m_currentChapterIndex)
 		{
 			DunHuangChapterStageBtnUI[] stageBtnList = m_stageBtnList;
 			for (int k = 0; k < stageBtnList.Length; k++)
 			{
-				stageBtnList[k].SetActiveSafely(_1: false);
+				stageBtnList[k].SetActiveSafely(p2: false);
 			}
-			StartCoroutine(ShowChapterStageBtn(_1));
+			StartCoroutine(ShowChapterStageBtn(p1));
 		}
-		m_currentChapterIndex = _1;
+		m_currentChapterIndex = p1;
 	}
 
-	private IEnumerator ShowChapterStageBtn(int _1)
+	private IEnumerator ShowChapterStageBtn(int p1)
 	{
 		Dictionary<int, ConfigDataDunHuangUIComplement> dunhuangUIConfigDic = ConfigDataLoader.Instance.GetAllConfigDataDunHuangUIComplement();
-		ConfigDataUnrealSeaSetting _2 = null;
-		List<ConfigDataUnrealSeaInfo> unrealSeaConfigList = DunHuangHelper.GetConfList(ref _2);
-		UIManager.Instance.GlobalUIInputEnable("ShowChapterStageBtn", _1: false);
+		ConfigDataUnrealSeaSetting p2 = null;
+		List<ConfigDataUnrealSeaInfo> unrealSeaConfigList = DunHuangHelper.GetConfList(ref p2);
+		UIManager.Instance.GlobalUIInputEnable("ShowChapterStageBtn", p2: false);
 		if (unrealSeaConfigList != null)
 		{
 			for (int i = 0; i < unrealSeaConfigList.Count; i++)
 			{
-				if (dunhuangUIConfigDic.get_Item(unrealSeaConfigList.get_Item(i).ID).ChpaterIndex == _1)
+				if (dunhuangUIConfigDic.get_Item(unrealSeaConfigList.get_Item(i).ID).ChpaterIndex == p1)
 				{
-					m_stageBtnList[i].SetActiveSafely(_1: true);
+					m_stageBtnList[i].SetActiveSafely(p2: true);
 					m_stageBtnList[i].Show();
 					yield return m_wait;
 				}
 			}
 		}
-		UIManager.Instance.GlobalUIInputEnable("ShowChapterStageBtn", _1: true);
+		UIManager.Instance.GlobalUIInputEnable("ShowChapterStageBtn", p2: true);
 	}
 
 	private void OnDisable()
 	{
-		UIManager.Instance.GlobalUIInputEnable("ShowChapterStageBtn", _1: true);
+		UIManager.Instance.GlobalUIInputEnable("ShowChapterStageBtn", p2: true);
 	}
 }

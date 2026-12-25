@@ -4,19 +4,19 @@ public interface IBattleCompRebuild : IBattleCompBase
 {
 	bool NeedWaitView { get; set; }
 
-	bool _0024xBd();
+	bool _0024yCd();
 
-	bool _0024XBd();
+	bool _0024YCd();
 
-	bool _0024yBd();
+	bool _0024zCd();
 
-	bool _0024YBd();
+	bool _0024ZCd();
 
-	BattleRecord _0024zBd();
+	BattleRecord _0024add();
 
-	int _0024ZBd();
+	int _0024Add();
 
-	FightCmd _0024acd();
+	FightCmd _0024bdd();
 
-	void _0024Ccd();
+	void _0024Ddd();
 }

@@ -8,13 +8,13 @@ public class ConfigDataFaBaoCarry
 
 	public List<ConfigDataFaBaoCarryInfo> CarrySlots = new List<ConfigDataFaBaoCarryInfo>();
 
-	public ConfigDataFaBaoCarryInfo GetSlotInfoOfCarry(int _1)
+	public ConfigDataFaBaoCarryInfo GetSlotInfoOfCarry(int p1)
 	{
-		_1--;
-		if (_1 < 0 || _1 >= CarrySlots.Count)
+		p1--;
+		if (p1 < 0 || p1 >= CarrySlots.Count)
 		{
 			return null;
 		}
-		return CarrySlots.get_Item(_1);
+		return CarrySlots.get_Item(p1);
 	}
 }

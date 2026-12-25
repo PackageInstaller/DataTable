@@ -9,21 +9,21 @@ public class AutoRefreshTimeStamp
 
 	public float mRefreshDelayTime = -1f;
 
-	public void UpdateNeedRefresh(int _1, bool _1 = true, float _1 = 0f)
+	public void UpdateNeedRefresh(int p1, bool p2 = true, float p3 = 0f)
 	{
-		if (mCurTimeStamp != _1)
+		if (mCurTimeStamp != p1)
 		{
-			if (_1)
+			if (p2)
 			{
-				mCurTimeStamp = _1;
+				mCurTimeStamp = p1;
 			}
-			mRefreshDelayTime = Math.Max(0f, _1);
+			mRefreshDelayTime = Math.Max(0f, p3);
 		}
 	}
 
-	public void Reset(int _1)
+	public void Reset(int p1)
 	{
-		mCurTimeStamp = _1;
+		mCurTimeStamp = p1;
 		mRefreshDelayTime = -1f;
 	}
 

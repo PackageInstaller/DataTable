@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GDTribulationBossChallengeMainType2UITask(string _1) : UITask(typeof(GDTribulationBossChallengeMainType2UITask).Name)
+public class GDTribulationBossChallengeMainType2UITask(string p1) : UITask(typeof(GDTribulationBossChallengeMainType2UITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -55,16 +55,16 @@ public class GDTribulationBossChallengeMainType2UITask(string _1) : UITask(typeo
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GDTribulationBossChallengeMainType2UITask StartUITask(UIIntent _1, int _1, int _1 = -1, Action _1 = null, Action<bool> _1 = null)
+	public static GDTribulationBossChallengeMainType2UITask StartUITask(UIIntent p1, int p2, int p3 = -1, Action p4 = null, Action<bool> p5 = null)
 	{
-		if (!GDTribulationMainUtil.CanEnterBossBattle(_1, _1: false))
+		if (!GDTribulationMainUtil.CanEnterBossBattle(p2, p2: false))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GDTribulationBossChallengeMainType2UITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
-		uIIntentReturnable.SetParam(ParamKey_OpenLevelId, _1);
-		GDTribulationBossChallengeMainType2UITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1, _1) as GDTribulationBossChallengeMainType2UITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(GDTribulationBossChallengeMainType2UITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_EntryId, p2);
+		uIIntentReturnable.SetParam(ParamKey_OpenLevelId, p3);
+		GDTribulationBossChallengeMainType2UITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4, p5) as GDTribulationBossChallengeMainType2UITask;
 		if (obj == null)
 		{
 			Debug.LogError("start GDTribulationBossChallengeMainType2UITask failed.");
@@ -72,17 +72,17 @@ public class GDTribulationBossChallengeMainType2UITask(string _1) : UITask(typeo
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		if (!GDTribulationMainUtil.CanEnterBossBattle(m_entryId, _1: false))
+		InitPipeLineCtx(p1);
+		if (!GDTribulationMainUtil.CanEnterBossBattle(m_entryId, p2: false))
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
@@ -91,12 +91,12 @@ public class GDTribulationBossChallengeMainType2UITask(string _1) : UITask(typeo
 			}, FadeStyle.Black, 0f);
 			return false;
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -175,13 +175,13 @@ public class GDTribulationBossChallengeMainType2UITask(string _1) : UITask(typeo
 		{
 			return;
 		}
-		m_mainCtrl.UpdateFxState(_1: true, null);
+		m_mainCtrl.UpdateFxState(p1: true, null);
 		m_mainCtrl.ResetRankInfo(m_entryId);
-		EnableUIInput(_1: false);
-		UIProcess showOrCloseUIProcess = m_mainCtrl.GetShowOrCloseUIProcess(_1: true);
+		EnableUIInput(p1: false);
+		UIProcess showOrCloseUIProcess = m_mainCtrl.GetShowOrCloseUIProcess(p1: true);
 		if (showOrCloseUIProcess != null)
 		{
-			PlayUIProcess(showOrCloseUIProcess, _1: true, delegate
+			PlayUIProcess(showOrCloseUIProcess, p2: true, (UIProcess p1, bool p2) =>
 			{
 				OnShowPanelStateFinished();
 			});
@@ -194,7 +194,7 @@ public class GDTribulationBossChallengeMainType2UITask(string _1) : UITask(typeo
 
 	private void OnShowPanelStateFinished()
 	{
-		EnableUIInput(_1: true);
+		EnableUIInput(p1: true);
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
 			uIIntentCustom.SetParam(ParamKey_OpenLevelId, -1);
@@ -207,10 +207,10 @@ public class GDTribulationBossChallengeMainType2UITask(string _1) : UITask(typeo
 		base.PostUpdateView();
 		if (!ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(m_entryId).IsResident)
 		{
-			CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_GDTribulationLS, m_entryId, delegate
+			CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_GDTribulationLS, m_entryId, (bool p1) =>
 			{
 				m_mainCtrl.UpdateRankInfo(m_entryId);
-			}, _1: false);
+			}, p4: false);
 		}
 	}
 
@@ -227,14 +227,14 @@ public class GDTribulationBossChallengeMainType2UITask(string _1) : UITask(typeo
 			return;
 		}
 		m_tickCounter = 1f;
-		if (IsUIInputEnable && !Singleton<GuideManager>.Instance.isGuiding && !GDTribulationMainUtil.CanEnterBossBattle(m_entryId, _1: false))
+		if (IsUIInputEnable && !Singleton<GuideManager>.Instance.isGuiding && !GDTribulationMainUtil.CanEnterBossBattle(m_entryId, p2: false))
 		{
 			UIManager.Instance.FindUITaskWithName(typeof(GDTribulationBossChallengeLevelUITask).Name)?.Stop();
 			UIManager.Instance.FindUITaskWithName(typeof(GDTribulationAchievementUITask).Name)?.Stop();
-			EnableUIInput(false, true);
+			EnableUIInput(p1: false, p2: true);
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
-				EnableUIInput(true, true);
+				EnableUIInput(p1: true, p2: true);
 				ReturnPrevUITask();
 				Stop();
 				CommonUITask.Instance.HideFadeOutLoadingFadeIn();
@@ -247,23 +247,23 @@ public class GDTribulationBossChallengeMainType2UITask(string _1) : UITask(typeo
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GDTribulationBossChallengeMainType2UITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Stop();
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GDTribulationBossChallengeMainType2UITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_GDTribulationBossBattle);
 	}
 
-	private void OnRankButtonClick(UIControllerBase _1)
+	private void OnRankButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GDTribulationBossChallengeMainType2UITask.OnRankButtonClick");
 		GDTribulationRankUITask.StartTask(m_entryId, m_currIntent, null, (bool flag) =>
@@ -275,40 +275,40 @@ public class GDTribulationBossChallengeMainType2UITask(string _1) : UITask(typeo
 		});
 	}
 
-	private void OnRewardButtonClick(UIControllerBase _1)
+	private void OnRewardButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GDTribulationBossChallengeMainType2UITask.OnRewardButtonClick");
 		GDTribulationAchievementUITask.StartUITask(m_currIntent, m_entryId);
 	}
 
-	private void OnLevelItemClick(int _1)
+	private void OnLevelItemClick(int p1)
 	{
 		Debug.Log("GDTribulationBossChallengeMainType2UITask.OnLevelItemClick");
-		GDTribulationBossChallengeLevelUITask.StartUITask(m_currIntent, m_entryId, _1, m_levelIdList, _1: false);
+		GDTribulationBossChallengeLevelUITask.StartUITask(m_currIntent, m_entryId, p1, m_levelIdList, p5: false);
 	}
 
 	private void ExtraAction()
 	{
-		EnableUIInput(false, true);
+		EnableUIInput(p1: false, p2: true);
 		if (Singleton<GuideManager>.Instance.isGuiding)
 		{
-			EnableUIInput(true, true);
+			EnableUIInput(p1: true, p2: true);
 		}
 		else if (GDTribulationMainUtil.GetMapFxChangeList(ConfigDataGDTribulationEntryInfo.GetBossChallengeFxGroupId(m_entryId)).Count > 0)
 		{
 			GDTribulationMainUtil.SetMapFxState(ConfigDataGDTribulationEntryInfo.GetBossChallengeFxGroupId(m_entryId));
-			m_mainCtrl.UpdateFxState(_1: false, null);
+			m_mainCtrl.UpdateFxState(p1: false, null);
 		}
 		else
 		{
 			GDTribulationMainUtil.SetMapFxState(ConfigDataGDTribulationEntryInfo.GetBossChallengeFxGroupId(m_entryId));
-			EnableUIInput(true, true);
+			EnableUIInput(p1: true, p2: true);
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 			m_openLevel = uIIntentCustom.GetStructParam<int>(ParamKey_OpenLevelId);
@@ -327,18 +327,18 @@ public class GDTribulationBossChallengeMainType2UITask(string _1) : UITask(typeo
 		m_playerContext.EventOnGDTribulationBattleRecordResetAck -= OnResetAck;
 	}
 
-	private void OnResetAck(int _1)
+	private void OnResetAck(int p1)
 	{
 		StartUpdatePipeLine();
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

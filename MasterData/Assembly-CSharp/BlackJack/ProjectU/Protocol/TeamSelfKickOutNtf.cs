@@ -44,11 +44,11 @@ public sealed class TeamSelfKickOutNtf : IMessage<TeamSelfKickOutNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public TeamSelfKickOutNtf(TeamSelfKickOutNtf _1)
+	public TeamSelfKickOutNtf(TeamSelfKickOutNtf p1)
 		: this()
 	{
-		Reason_ = _1.Reason_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Reason_ = p1.Reason_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class TeamSelfKickOutNtf : IMessage<TeamSelfKickOutNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TeamSelfKickOutNtf);
+		return Equals(p1 as TeamSelfKickOutNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TeamSelfKickOutNtf _1)
+	public bool Equals(TeamSelfKickOutNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Reason != _1.Reason)
+		if (Reason != p1.Reason)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class TeamSelfKickOutNtf : IMessage<TeamSelfKickOutNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Reason != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Reason);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Reason);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class TeamSelfKickOutNtf : IMessage<TeamSelfKickOutNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TeamSelfKickOutNtf _1)
+	public void MergeFrom(TeamSelfKickOutNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Reason != 0)
+			if (p1.Reason != 0)
 			{
-				Reason = _1.Reason;
+				Reason = p1.Reason;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				Reason = _1.ReadInt32();
+				Reason = p1.ReadInt32();
 			}
 		}
 	}

@@ -49,7 +49,7 @@ public class BotGameRankingListUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_playerItemObj.SetActiveSafely(_1: false);
+		m_playerItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_playerItemObj);
 		GameObjectUtility.AddControllerToGameObject<BotGameRankingPlayerInfoUIController>(m_playerItemObj);
 		m_easyObjectPool.GetPoolInfoByName("RankingList").prefab = m_playerItemObj;
@@ -57,60 +57,60 @@ public class BotGameRankingListUIController : UIControllerBase
 		m_easyObjectPool.CreatePools();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("RankingList" != _1))
+		if (!("RankingList" != p1))
 		{
-			BotGameRankingPlayerInfoUIController component = _1.GetComponent<BotGameRankingPlayerInfoUIController>();
+			BotGameRankingPlayerInfoUIController component = p2.GetComponent<BotGameRankingPlayerInfoUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnItemNeedFill);
 			component.EventOnPlayerCharBtnClick += OnUIItemPlayerCharBtnClick;
 		}
 	}
 
-	protected virtual void OnItemNeedFill(UIControllerBase _1)
+	protected virtual void OnItemNeedFill(UIControllerBase p1)
 	{
-		BotGameRankingPlayerInfoUIController botGameRankingPlayerInfoUIController = _1 as BotGameRankingPlayerInfoUIController;
+		BotGameRankingPlayerInfoUIController botGameRankingPlayerInfoUIController = p1 as BotGameRankingPlayerInfoUIController;
 		if (!(botGameRankingPlayerInfoUIController == null))
 		{
 			RankingListPlayerInfo rankingListPlayerInfo = m_rankInfos.get_Item(botGameRankingPlayerInfoUIController.ItemIndex);
-			int num = 0;
+			int p2 = 0;
 			string key = rankingListPlayerInfo.UserSummary.UserId.ToString();
 			if (m_betteInfos != null && m_betteInfos.ContainsKey(key))
 			{
-				num = m_betteInfos.get_Item(key);
+				p2 = m_betteInfos.get_Item(key);
 			}
-			botGameRankingPlayerInfoUIController.UpdateItem(rankingListPlayerInfo, num, m_displayInfos.get_Item(botGameRankingPlayerInfoUIController.ItemIndex));
+			botGameRankingPlayerInfoUIController.UpdateItem(rankingListPlayerInfo, p2, m_displayInfos.get_Item(botGameRankingPlayerInfoUIController.ItemIndex));
 		}
 	}
 
-	protected void OnUIItemPlayerCharBtnClick(UserSummary _1)
+	protected void OnUIItemPlayerCharBtnClick(UserSummary p1)
 	{
 		if (EventOnPlayerCharBtnClick != null)
 		{
-			EventOnPlayerCharBtnClick(_1);
+			EventOnPlayerCharBtnClick(p1);
 		}
 	}
 
-	public void UpdateView(List<RankingListPlayerInfo> _1, Dictionary<string, int> _1, List<BotGameDisplayInfo> _1)
+	public void UpdateView(List<RankingListPlayerInfo> p1, Dictionary<string, int> p2, List<BotGameDisplayInfo> p3)
 	{
-		m_rankInfos = _1;
-		m_betteInfos = _1;
-		m_displayInfos = _1;
-		m_scrollView.totalCount = _1.Count;
+		m_rankInfos = p1;
+		m_betteInfos = p2;
+		m_displayInfos = p3;
+		m_scrollView.totalCount = p1.Count;
 		m_scrollView.RefillCells();
 		RefreshGameModeTag();
 	}
 
 	private void RefreshGameModeTag()
 	{
-		bool flag = BotGameUtility.IsOldWorldMode(GameStaticVar.gamePlayer._0024UkD().EntryId);
-		m_gameModeTagObj.SetActiveSafely(flag);
+		bool p = BotGameUtility.IsOldWorldMode(GameStaticVar.gamePlayer._0024WlD().EntryId);
+		m_gameModeTagObj.SetActiveSafely(p);
 	}
 }

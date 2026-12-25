@@ -175,7 +175,7 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -190,7 +190,7 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMountainEventNodeInfo()
@@ -198,23 +198,23 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMountainEventNodeInfo(ConfigDataMountainEventNodeInfo _1)
+	public ConfigDataMountainEventNodeInfo(ConfigDataMountainEventNodeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Rewards_ = _1.Rewards_.Clone();
-		NormalDialogRewards_ = _1.NormalDialogRewards_.Clone();
-		BetterDialogRewards_ = _1.BetterDialogRewards_.Clone();
-		BestDialogRewards_ = _1.BestDialogRewards_.Clone();
-		ModelId_ = _1.ModelId_;
-		Event1_ = _1.Event1_.Clone();
-		Event2_ = _1.Event2_.Clone();
-		Event3_ = _1.Event3_.Clone();
-		BGM_ = _1.BGM_;
-		SweepDropId_ = _1.SweepDropId_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Rewards_ = p1.Rewards_.Clone();
+		NormalDialogRewards_ = p1.NormalDialogRewards_.Clone();
+		BetterDialogRewards_ = p1.BetterDialogRewards_.Clone();
+		BestDialogRewards_ = p1.BestDialogRewards_.Clone();
+		ModelId_ = p1.ModelId_;
+		Event1_ = p1.Event1_.Clone();
+		Event2_ = p1.Event2_.Clone();
+		Event3_ = p1.Event3_.Clone();
+		BGM_ = p1.BGM_;
+		SweepDropId_ = p1.SweepDropId_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -224,75 +224,75 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMountainEventNodeInfo);
+		return Equals(p1 as ConfigDataMountainEventNodeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMountainEventNodeInfo _1)
+	public bool Equals(ConfigDataMountainEventNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		if (!NormalDialogRewards_.Equals(_1.NormalDialogRewards_))
+		if (!NormalDialogRewards_.Equals(p1.NormalDialogRewards_))
 		{
 			return false;
 		}
-		if (!BetterDialogRewards_.Equals(_1.BetterDialogRewards_))
+		if (!BetterDialogRewards_.Equals(p1.BetterDialogRewards_))
 		{
 			return false;
 		}
-		if (!BestDialogRewards_.Equals(_1.BestDialogRewards_))
+		if (!BestDialogRewards_.Equals(p1.BestDialogRewards_))
 		{
 			return false;
 		}
-		if (ModelId != _1.ModelId)
+		if (ModelId != p1.ModelId)
 		{
 			return false;
 		}
-		if (!Event1_.Equals(_1.Event1_))
+		if (!Event1_.Equals(p1.Event1_))
 		{
 			return false;
 		}
-		if (!Event2_.Equals(_1.Event2_))
+		if (!Event2_.Equals(p1.Event2_))
 		{
 			return false;
 		}
-		if (!Event3_.Equals(_1.Event3_))
+		if (!Event3_.Equals(p1.Event3_))
 		{
 			return false;
 		}
-		if (BGM != _1.BGM)
+		if (BGM != p1.BGM)
 		{
 			return false;
 		}
-		if (SweepDropId != _1.SweepDropId)
+		if (SweepDropId != p1.SweepDropId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -344,48 +344,48 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
-		NormalDialogRewards_.WriteTo(_1, _repeated_NormalDialogRewards_codec);
-		BetterDialogRewards_.WriteTo(_1, _repeated_BetterDialogRewards_codec);
-		BestDialogRewards_.WriteTo(_1, _repeated_BestDialogRewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
+		NormalDialogRewards_.WriteTo(p1, _repeated_NormalDialogRewards_codec);
+		BetterDialogRewards_.WriteTo(p1, _repeated_BetterDialogRewards_codec);
+		BestDialogRewards_.WriteTo(p1, _repeated_BestDialogRewards_codec);
 		if (ModelId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ModelId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ModelId);
 		}
-		Event1_.WriteTo(_1, _repeated_Event1_codec);
-		Event2_.WriteTo(_1, _repeated_Event2_codec);
-		Event3_.WriteTo(_1, _repeated_Event3_codec);
+		Event1_.WriteTo(p1, _repeated_Event1_codec);
+		Event2_.WriteTo(p1, _repeated_Event2_codec);
+		Event3_.WriteTo(p1, _repeated_Event3_codec);
 		if (BGM.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(BGM);
+			p1.WriteRawTag(90);
+			p1.WriteString(BGM);
 		}
 		if (SweepDropId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(SweepDropId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(SweepDropId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -432,20 +432,20 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMountainEventNodeInfo _1)
+	public void MergeFrom(ConfigDataMountainEventNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Rewards_ == CommonFields.DefaultInts)
 		{
 			Rewards_ = CommonFields.TempInts;
-			Rewards_.Add(_1.Rewards_);
+			Rewards_.Add(p1.Rewards_);
 			if (Rewards_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -457,12 +457,12 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 		}
 		else
 		{
-			Rewards_.Add(_1.Rewards_);
+			Rewards_.Add(p1.Rewards_);
 		}
 		if (NormalDialogRewards_ == CommonFields.DefaultItemInfos)
 		{
 			NormalDialogRewards_ = CommonFields.TempItemInfos;
-			NormalDialogRewards_.Add(_1.NormalDialogRewards_);
+			NormalDialogRewards_.Add(p1.NormalDialogRewards_);
 			if (NormalDialogRewards_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -474,12 +474,12 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 		}
 		else
 		{
-			NormalDialogRewards_.Add(_1.NormalDialogRewards_);
+			NormalDialogRewards_.Add(p1.NormalDialogRewards_);
 		}
 		if (BetterDialogRewards_ == CommonFields.DefaultItemInfos)
 		{
 			BetterDialogRewards_ = CommonFields.TempItemInfos;
-			BetterDialogRewards_.Add(_1.BetterDialogRewards_);
+			BetterDialogRewards_.Add(p1.BetterDialogRewards_);
 			if (BetterDialogRewards_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -491,12 +491,12 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 		}
 		else
 		{
-			BetterDialogRewards_.Add(_1.BetterDialogRewards_);
+			BetterDialogRewards_.Add(p1.BetterDialogRewards_);
 		}
 		if (BestDialogRewards_ == CommonFields.DefaultItemInfos)
 		{
 			BestDialogRewards_ = CommonFields.TempItemInfos;
-			BestDialogRewards_.Add(_1.BestDialogRewards_);
+			BestDialogRewards_.Add(p1.BestDialogRewards_);
 			if (BestDialogRewards_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -508,16 +508,16 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 		}
 		else
 		{
-			BestDialogRewards_.Add(_1.BestDialogRewards_);
+			BestDialogRewards_.Add(p1.BestDialogRewards_);
 		}
-		if (_1.ModelId != 0)
+		if (p1.ModelId != 0)
 		{
-			ModelId = _1.ModelId;
+			ModelId = p1.ModelId;
 		}
 		if (Event1_ == CommonFields.DefaultMountainEventRandoms)
 		{
 			Event1_ = CommonFields.TempMountainEventRandoms;
-			Event1_.Add(_1.Event1_);
+			Event1_.Add(p1.Event1_);
 			if (Event1_.Count != 0)
 			{
 				CommonFields.TempMountainEventRandoms = new RepeatedField<MountainEventRandom>();
@@ -529,12 +529,12 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 		}
 		else
 		{
-			Event1_.Add(_1.Event1_);
+			Event1_.Add(p1.Event1_);
 		}
 		if (Event2_ == CommonFields.DefaultMountainEventRandoms)
 		{
 			Event2_ = CommonFields.TempMountainEventRandoms;
-			Event2_.Add(_1.Event2_);
+			Event2_.Add(p1.Event2_);
 			if (Event2_.Count != 0)
 			{
 				CommonFields.TempMountainEventRandoms = new RepeatedField<MountainEventRandom>();
@@ -546,12 +546,12 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 		}
 		else
 		{
-			Event2_.Add(_1.Event2_);
+			Event2_.Add(p1.Event2_);
 		}
 		if (Event3_ == CommonFields.DefaultMountainEventRandoms)
 		{
 			Event3_ = CommonFields.TempMountainEventRandoms;
-			Event3_.Add(_1.Event3_);
+			Event3_.Add(p1.Event3_);
 			if (Event3_.Count != 0)
 			{
 				CommonFields.TempMountainEventRandoms = new RepeatedField<MountainEventRandom>();
@@ -563,47 +563,47 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 		}
 		else
 		{
-			Event3_.Add(_1.Event3_);
+			Event3_.Add(p1.Event3_);
 		}
-		if (_1.BGM.Length != 0)
+		if (p1.BGM.Length != 0)
 		{
-			BGM = _1.BGM;
+			BGM = p1.BGM;
 		}
-		if (_1.SweepDropId != 0)
+		if (p1.SweepDropId != 0)
 		{
-			SweepDropId = _1.SweepDropId;
+			SweepDropId = p1.SweepDropId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (Rewards_ == CommonFields.DefaultInts)
 				{
 					Rewards_ = CommonFields.TempInts;
-					Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+					Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 					if (Rewards_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -615,14 +615,14 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 				}
 				else
 				{
-					Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+					Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				}
 				break;
 			case 34u:
 				if (NormalDialogRewards_ == CommonFields.DefaultItemInfos)
 				{
 					NormalDialogRewards_ = CommonFields.TempItemInfos;
-					NormalDialogRewards_.AddEntriesFrom(_1, _repeated_NormalDialogRewards_codec);
+					NormalDialogRewards_.AddEntriesFrom(p1, _repeated_NormalDialogRewards_codec);
 					if (NormalDialogRewards_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -634,14 +634,14 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 				}
 				else
 				{
-					NormalDialogRewards_.AddEntriesFrom(_1, _repeated_NormalDialogRewards_codec);
+					NormalDialogRewards_.AddEntriesFrom(p1, _repeated_NormalDialogRewards_codec);
 				}
 				break;
 			case 42u:
 				if (BetterDialogRewards_ == CommonFields.DefaultItemInfos)
 				{
 					BetterDialogRewards_ = CommonFields.TempItemInfos;
-					BetterDialogRewards_.AddEntriesFrom(_1, _repeated_BetterDialogRewards_codec);
+					BetterDialogRewards_.AddEntriesFrom(p1, _repeated_BetterDialogRewards_codec);
 					if (BetterDialogRewards_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -653,14 +653,14 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 				}
 				else
 				{
-					BetterDialogRewards_.AddEntriesFrom(_1, _repeated_BetterDialogRewards_codec);
+					BetterDialogRewards_.AddEntriesFrom(p1, _repeated_BetterDialogRewards_codec);
 				}
 				break;
 			case 50u:
 				if (BestDialogRewards_ == CommonFields.DefaultItemInfos)
 				{
 					BestDialogRewards_ = CommonFields.TempItemInfos;
-					BestDialogRewards_.AddEntriesFrom(_1, _repeated_BestDialogRewards_codec);
+					BestDialogRewards_.AddEntriesFrom(p1, _repeated_BestDialogRewards_codec);
 					if (BestDialogRewards_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -672,17 +672,17 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 				}
 				else
 				{
-					BestDialogRewards_.AddEntriesFrom(_1, _repeated_BestDialogRewards_codec);
+					BestDialogRewards_.AddEntriesFrom(p1, _repeated_BestDialogRewards_codec);
 				}
 				break;
 			case 56u:
-				ModelId = _1.ReadInt32();
+				ModelId = p1.ReadInt32();
 				break;
 			case 66u:
 				if (Event1_ == CommonFields.DefaultMountainEventRandoms)
 				{
 					Event1_ = CommonFields.TempMountainEventRandoms;
-					Event1_.AddEntriesFrom(_1, _repeated_Event1_codec);
+					Event1_.AddEntriesFrom(p1, _repeated_Event1_codec);
 					if (Event1_.Count != 0)
 					{
 						CommonFields.TempMountainEventRandoms = new RepeatedField<MountainEventRandom>();
@@ -694,14 +694,14 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 				}
 				else
 				{
-					Event1_.AddEntriesFrom(_1, _repeated_Event1_codec);
+					Event1_.AddEntriesFrom(p1, _repeated_Event1_codec);
 				}
 				break;
 			case 74u:
 				if (Event2_ == CommonFields.DefaultMountainEventRandoms)
 				{
 					Event2_ = CommonFields.TempMountainEventRandoms;
-					Event2_.AddEntriesFrom(_1, _repeated_Event2_codec);
+					Event2_.AddEntriesFrom(p1, _repeated_Event2_codec);
 					if (Event2_.Count != 0)
 					{
 						CommonFields.TempMountainEventRandoms = new RepeatedField<MountainEventRandom>();
@@ -713,14 +713,14 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 				}
 				else
 				{
-					Event2_.AddEntriesFrom(_1, _repeated_Event2_codec);
+					Event2_.AddEntriesFrom(p1, _repeated_Event2_codec);
 				}
 				break;
 			case 82u:
 				if (Event3_ == CommonFields.DefaultMountainEventRandoms)
 				{
 					Event3_ = CommonFields.TempMountainEventRandoms;
-					Event3_.AddEntriesFrom(_1, _repeated_Event3_codec);
+					Event3_.AddEntriesFrom(p1, _repeated_Event3_codec);
 					if (Event3_.Count != 0)
 					{
 						CommonFields.TempMountainEventRandoms = new RepeatedField<MountainEventRandom>();
@@ -732,20 +732,20 @@ public sealed class ConfigDataMountainEventNodeInfo : IMessage<ConfigDataMountai
 				}
 				else
 				{
-					Event3_.AddEntriesFrom(_1, _repeated_Event3_codec);
+					Event3_.AddEntriesFrom(p1, _repeated_Event3_codec);
 				}
 				break;
 			case 90u:
-				BGM = string.Intern(_1.ReadString());
+				BGM = string.Intern(p1.ReadString());
 				break;
 			case 96u:
-				SweepDropId = _1.ReadInt32();
+				SweepDropId = p1.ReadInt32();
 				break;
 			case 106u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

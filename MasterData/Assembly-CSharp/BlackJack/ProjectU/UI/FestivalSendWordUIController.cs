@@ -31,17 +31,17 @@ public class FestivalSendWordUIController : UIControllerBase
 
 	public event Action<EnvelopeSendItemUIController> EventOnWordItemClick;
 
-	public void ShowList(List<AskWordInfo> _1)
+	public void ShowList(List<AskWordInfo> p1)
 	{
 		m_itemPool.Deactive();
-		Dictionary<int, int> dictionary = (from keyValuePair in GameStaticVar.gamePlayer._0024QuD()
+		Dictionary<int, int> dictionary = (from keyValuePair in GameStaticVar.gamePlayer._0024SvD()
 			orderby keyValuePair.Value
 			select keyValuePair).ToDictionary((KeyValuePair<int, int> keyValuePair) => keyValuePair.Key, (KeyValuePair<int, int> keyValuePair) => keyValuePair.Value);
-		foreach (AskWordInfo item in _1)
+		foreach (AskWordInfo item in p1)
 		{
-			bool _2 = false;
-			EnvelopeSendItemUIController envelopeSendItemUIController = m_itemPool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			EnvelopeSendItemUIController envelopeSendItemUIController = m_itemPool.Allocate(out p2);
+			if (p2)
 			{
 				envelopeSendItemUIController.OnActionSend += OnItemClick;
 				envelopeSendItemUIController.OnActionClick += OnOnActionClick;
@@ -50,30 +50,30 @@ public class FestivalSendWordUIController : UIControllerBase
 			dictionary.TryGetValue(item.m_askWordId, out value);
 			envelopeSendItemUIController.ShowItem(item.m_userSummary, item.m_askWordId, value);
 		}
-		int num = GameStaticVar.gamePlayer._0024VuD();
-		m_valueText.text = GameStaticVar.gamePlayer._0024SuD().Count() + "/" + ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(num).WordsAuspiciousGiveWordLimit;
+		int p3 = GameStaticVar.gamePlayer._0024XvD();
+		m_valueText.text = GameStaticVar.gamePlayer._0024UvD().Count() + "/" + ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(p3).WordsAuspiciousGiveWordLimit;
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
 		m_itemPool.Setup(m_item, m_content);
-		m_item.SetActiveSafely(_1: false);
+		m_item.SetActiveSafely(p2: false);
 	}
 
-	private void OnItemClick(EnvelopeSendItemUIController _1)
+	private void OnItemClick(EnvelopeSendItemUIController p1)
 	{
 		if (EventOnSendWord != null)
 		{
-			EventOnSendWord(_1);
+			EventOnSendWord(p1);
 		}
 	}
 
-	private void OnOnActionClick(EnvelopeSendItemUIController _1)
+	private void OnOnActionClick(EnvelopeSendItemUIController p1)
 	{
 		if (EventOnWordItemClick != null)
 		{
-			EventOnWordItemClick(_1);
+			EventOnWordItemClick(p1);
 		}
 	}
 }

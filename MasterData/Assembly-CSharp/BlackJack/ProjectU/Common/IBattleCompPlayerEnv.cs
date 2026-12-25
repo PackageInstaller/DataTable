@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompPlayerEnv : IBattleCompBase, IBattlePlayerEnv
 {
-	IEnumerable<IBufProvider> _0024RFd(BattleActorChar _1);
+	IEnumerable<IBufProvider> _0024TGd(BattleActorChar p1);
 
-	IEnumerable<int> _0024sFd(string _1);
+	IEnumerable<int> _0024uGd(string p1);
 
-	Dictionary<PlayerEnvExtType, int> _0024SFd(string _1);
+	Dictionary<PlayerEnvExtType, int> _0024UGd(string p1);
 
-	IEnumerable<int> _0024uFd(ControllerId _1);
+	IEnumerable<int> _0024wGd(ControllerId p1);
 
-	bool _0024tFd(ControllerId _1, BattleActorBase _1);
+	bool _0024vGd(ControllerId p1, BattleActorBase p2);
 
-	int _0024TFd(string _1, PlayerEnvExtType _1);
+	int _0024VGd(string p1, PlayerEnvExtType p2);
 }

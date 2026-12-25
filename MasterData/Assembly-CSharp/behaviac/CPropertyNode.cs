@@ -5,7 +5,7 @@ namespace behaviac;
 [StructLayout(LayoutKind.Sequential, Size = 1)]
 public struct CPropertyNode
 {
-	public CPropertyNode(Agent _1, string _1)
+	public CPropertyNode(Agent p1, string p2)
 	{
 	}
 }

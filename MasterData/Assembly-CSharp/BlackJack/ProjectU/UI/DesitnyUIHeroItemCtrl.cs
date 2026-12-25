@@ -61,23 +61,23 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 		m_dicFxParent.set_Item("RedMark", transform.Find("FX_RedMarkFX").gameObject);
 	}
 
-	public void Initialize(ConfigDataCharacterInfo _1, ConfigDataCharacterFootprintAchievementInfo _1)
+	public void Initialize(ConfigDataCharacterInfo p1, ConfigDataCharacterFootprintAchievementInfo p2)
 	{
 		CanOpen = false;
 		Locked = false;
-		m_group = _1.STARPOS / 1000;
-		UIUtility.SetSmallHeadIcon(m_icon, m_imgQuality, _1.ID);
-		m_heroInfo = _1;
+		m_group = p2.STARPOS / 1000;
+		UIUtility.SetSmallHeadIcon(m_icon, m_imgQuality, p1.ID);
+		m_heroInfo = p1;
 		EventOnClickButton = null;
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(_1.ID);
-		UnLockLevel = _1.AchieveLevel;
-		if (staticActor != null && _1.AchieveLevel > staticActor._0024bFC())
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024snD(p1.ID);
+		UnLockLevel = p2.AchieveLevel;
+		if (staticActor != null && p2.AchieveLevel > staticActor._0024WgC())
 		{
 			Locked = true;
 		}
-		if (PlayerContext.GamePlayer._0024znD(_1.ID, out var _))
+		if (PlayerContext.GamePlayer._0024bOD(p1.ID, out var _))
 		{
-			PlayItemState("CanOpen" + HeroRarity(), true);
+			PlayItemState("CanOpen" + HeroRarity(), p2: true);
 			CanOpen = true;
 		}
 		bool flag = UpdateRedPoint();
@@ -85,18 +85,18 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 		{
 			if (Locked)
 			{
-				PlayItemState("Locked25", true);
+				PlayItemState("Locked25", p2: true);
 			}
 			else if (!flag)
 			{
-				PlayItemState("Open" + HeroRarity(), true);
+				PlayItemState("Open" + HeroRarity(), p2: true);
 			}
 			else
 			{
-				PlayItemState("RedMark", true);
+				PlayItemState("RedMark", p2: true);
 			}
 		}
-		m_txtLvLocked.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnLockChrAchieve), _1.AchieveLevel);
+		m_txtLvLocked.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnLockChrAchieve), p2.AchieveLevel);
 	}
 
 	public bool UpdateRedPoint()
@@ -104,25 +104,25 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 		RedPointComponent componentInChildren = GetComponentInChildren<RedPointComponent>();
 		if (componentInChildren != null)
 		{
-			componentInChildren._0024hpb(0, m_heroInfo.ID);
+			componentInChildren._0024OPb(0, m_heroInfo.ID);
 		}
 		if (CanOpen || Locked)
 		{
 			if (componentInChildren != null && componentInChildren.mRedpoint != null)
 			{
-				componentInChildren.mRedpoint.SetActiveSafely(_1: false);
+				componentInChildren.mRedpoint.SetActiveSafely(p2: false);
 				return false;
 			}
 		}
 		else if (componentInChildren != null)
 		{
-			componentInChildren._0024Fpb();
+			componentInChildren._0024nPb();
 			if (DestinyUIUtility.UpdateRedPointState(m_heroInfo.ID))
 			{
-				Singleton<RedPointSystem>.Instance._0024ppb(componentInChildren.msTreeNodeName, 1);
+				Singleton<RedPointSystem>.Instance._0024WPb(componentInChildren.msTreeNodeName, 1);
 				return true;
 			}
-			Singleton<RedPointSystem>.Instance._0024ppb(componentInChildren.msTreeNodeName, 0);
+			Singleton<RedPointSystem>.Instance._0024WPb(componentInChildren.msTreeNodeName, 0);
 			return false;
 		}
 		return false;
@@ -134,14 +134,14 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 		{
 			return;
 		}
-		if (PlayerContext.GamePlayer._0024znD(m_heroInfo.ID, out var _))
+		if (PlayerContext.GamePlayer._0024bOD(m_heroInfo.ID, out var _))
 		{
 			DestinyCharacterCollectionNetTask destinyCharacterCollectionNetTask = new DestinyCharacterCollectionNetTask(m_heroInfo.ID);
-			destinyCharacterCollectionNetTask.EventOnGetCharacterCollectionRewardAck += (int num, int num2, List<BagItem> list) =>
+			destinyCharacterCollectionNetTask.EventOnGetCharacterCollectionRewardAck += (int num, int num2, List<BagItem> p2) =>
 			{
 				if (num == 0)
 				{
-					OnUnLock(list);
+					OnUnLock(p2);
 				}
 				else
 				{
@@ -152,7 +152,7 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 		}
 		else if (Locked)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnLockChrAchieveLvLimit), UnLockLevel));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnLockChrAchieveLvLimit), UnLockLevel));
 		}
 		else
 		{
@@ -170,25 +170,25 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 		};
 	}
 
-	public void OnUnLock(List<BagItem> _1)
+	public void OnUnLock(List<BagItem> p1)
 	{
 		bUnLocking = true;
-		CanOpen = PlayerContext.GamePlayer._0024znD(m_heroInfo.ID, out var _);
+		CanOpen = PlayerContext.GamePlayer._0024bOD(m_heroInfo.ID, out var _);
 		bool showredmark = UpdateRedPoint();
-		PlayItemState("Ani" + HeroRarity(), _1: false, _1: true, delegate
+		PlayItemState("Ani" + HeroRarity(), p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null && _1.Count > 0)
+			if (p1 != null && p1.Count > 0)
 			{
-				ShowRewardUITask.StartUITask(_1);
+				ShowRewardUITask.StartUITask(p1);
 			}
 			bUnLocking = false;
 			if (Locked)
 			{
-				PlayItemState("Locked25", true);
+				PlayItemState("Locked25", p2: true);
 			}
 			else if (showredmark)
 			{
-				PlayItemState("RedMark", true);
+				PlayItemState("RedMark", p2: true);
 			}
 		});
 		if (EventOnUnLock != null)
@@ -199,7 +199,7 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 
 	public void TryUnLock()
 	{
-		if (PlayerContext.GamePlayer._0024znD(m_heroInfo.ID, out var _))
+		if (PlayerContext.GamePlayer._0024bOD(m_heroInfo.ID, out var _))
 		{
 			return;
 		}
@@ -211,28 +211,28 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 			return;
 		}
 		bUnLocking = true;
-		PlayItemState("Ani" + HeroRarity(), _1: false, _1: true, delegate
+		PlayItemState("Ani" + HeroRarity(), p2: false, p3: true, (bool flag) =>
 		{
 			bUnLocking = false;
 			if (Locked)
 			{
-				PlayItemState("Locked25", true);
+				PlayItemState("Locked25", p2: true);
 			}
 			else if (showredmark)
 			{
-				PlayItemState("RedMark", true);
+				PlayItemState("RedMark", p2: true);
 			}
 		});
 	}
 
-	private void PlayItemState(string _1, bool _1 = false, bool _1 = true, Action<bool> _1 = null)
+	private void PlayItemState(string p1, bool p2 = false, bool p3 = true, Action<bool> p4 = null)
 	{
 		if (!(null == m_commonUIState))
 		{
-			m_commonUIState.SetToUIStateExtra(_1, _1, _1, _1);
-			if (null != m_desPanelCtrl && m_dicFxParent.ContainsKey(_1) && m_group == m_desPanelCtrl.CurrentGroup)
+			m_commonUIState.SetToUIStateExtra(p1, p2, p3, p4);
+			if (null != m_desPanelCtrl && m_dicFxParent.ContainsKey(p1) && m_group == m_desPanelCtrl.CurrentGroup)
 			{
-				m_desPanelCtrl.PlayHeroItemStatefx(m_dicFxParent.get_Item(_1), _1);
+				m_desPanelCtrl.PlayHeroItemStatefx(m_dicFxParent.get_Item(p1), p1);
 			}
 		}
 	}

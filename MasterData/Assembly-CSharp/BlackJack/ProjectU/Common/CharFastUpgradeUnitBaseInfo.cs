@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class CharFastUpgradeUnitBaseInfo
 {
 	[CompilerGenerated]
-	private int _0024RcA;
+	private int _0024JCA;
 
 	[CompilerGenerated]
-	private readonly Dictionary<int, int> _0024scA;
+	private readonly Dictionary<int, int> _0024kCA;
 
 	[CompilerGenerated]
-	private readonly CharacterFastUpgradeInfo _0024ScA;
+	private readonly CharacterFastUpgradeInfo _0024KCA;
 
 	public int CurLevel
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024RcA;
+			return _0024JCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RcA = value;
+			_0024JCA = value;
 		}
 	}
 
@@ -35,7 +35,7 @@ public class CharFastUpgradeUnitBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024scA;
+			return _0024kCA;
 		}
 	}
 
@@ -44,27 +44,27 @@ public class CharFastUpgradeUnitBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ScA;
+			return _0024KCA;
 		}
 	}
 
-	public CharFastUpgradeUnitBaseInfo(CharacterFastUpgradeInfo _1)
+	public CharFastUpgradeUnitBaseInfo(CharacterFastUpgradeInfo p1)
 	{
-		_0024ScA = _1;
-		_0024scA = new Dictionary<int, int>();
+		_0024KCA = p1;
+		_0024kCA = new Dictionary<int, int>();
 	}
 
-	public virtual int _0024Phd()
+	public virtual int _0024Rid()
 	{
 		return TargetLevel;
 	}
 
-	public virtual int _0024qhd()
+	public virtual int _0024sid()
 	{
 		return CurLevel;
 	}
 
-	public virtual bool _0024Qhd()
+	public virtual bool _0024Sid()
 	{
 		if (CurLevel < TargetLevel)
 		{

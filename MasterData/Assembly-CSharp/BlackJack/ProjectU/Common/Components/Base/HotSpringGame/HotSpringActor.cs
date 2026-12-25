@@ -23,16 +23,16 @@ public class HotSpringActor
 	}
 
 	[CompilerGenerated]
-	private int _0024UTb;
+	private int _0024rub;
 
 	[CompilerGenerated]
-	private GameInstance _0024vTb;
+	private GameInstance _0024Rub;
 
 	[CompilerGenerated]
-	private State _0024VTb;
+	private State _0024sub;
 
 	[CompilerGenerated]
-	private WishData? _0024wTb;
+	private WishData? _0024Sub;
 
 	public int m_noLikeBubbleCountInSpaTime;
 
@@ -45,7 +45,7 @@ public class HotSpringActor
 	public Fix64 m_totalCanComboFrames;
 
 	[CompilerGenerated]
-	private int _0024WTb;
+	private int _0024tub;
 
 	public List<WishData> m_completeWishes = new List<WishData>();
 
@@ -54,12 +54,12 @@ public class HotSpringActor
 		[CompilerGenerated]
 		get
 		{
-			return _0024UTb;
+			return _0024rub;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024UTb = value;
+			_0024rub = value;
 		}
 	}
 
@@ -68,12 +68,12 @@ public class HotSpringActor
 		[CompilerGenerated]
 		get
 		{
-			return _0024vTb;
+			return _0024Rub;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024vTb = value;
+			_0024Rub = value;
 		}
 	}
 
@@ -82,12 +82,12 @@ public class HotSpringActor
 		[CompilerGenerated]
 		get
 		{
-			return _0024VTb;
+			return _0024sub;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024VTb = value;
+			_0024sub = value;
 		}
 	}
 
@@ -96,12 +96,12 @@ public class HotSpringActor
 		[CompilerGenerated]
 		get
 		{
-			return _0024wTb;
+			return _0024Sub;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024wTb = value;
+			_0024Sub = value;
 		}
 	}
 
@@ -112,27 +112,27 @@ public class HotSpringActor
 		[CompilerGenerated]
 		get
 		{
-			return _0024WTb;
+			return _0024tub;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024WTb = value;
+			_0024tub = value;
 		}
 	}
 
-	public HotSpringActor _0024QWc(int _1, GameInstance _1)
+	public HotSpringActor _0024LXc(int p1, GameInstance p2)
 	{
-		m_charId = _1;
-		m_gameInstance = _1;
+		m_charId = p1;
+		m_gameInstance = p2;
 		m_state = State.Idle;
 		m_currentWishData = null;
 		return this;
 	}
 
-	public void _0024rWc()
+	public void _0024mXc()
 	{
-		_0024RWc();
+		_0024MXc();
 		if (m_state == State.Idle && m_leftFramesCanSpawnWish > Fix64.Zero)
 		{
 			m_leftFramesCanSpawnWish -= Fix64.One;
@@ -143,7 +143,7 @@ public class HotSpringActor
 		}
 	}
 
-	public void _0024RWc()
+	public void _0024MXc()
 	{
 		if (m_gameInstance.m_gameContext.m_spaTimeStateData.m_isInSpaTimeState || m_state == State.Idle)
 		{
@@ -151,7 +151,7 @@ public class HotSpringActor
 		}
 		if (!m_currentWishData.HasValue)
 		{
-			DebugUtility._0024rdb("charID:{0} state:{1} 角色没有愿望", m_charId, m_state);
+			DebugUtility._0024WDb("charID:{0} state:{1} 角色没有愿望", m_charId, m_state);
 		}
 		else if (m_state == State.HasWishCombo)
 		{
@@ -160,28 +160,28 @@ public class HotSpringActor
 			{
 				m_state = State.HasWishNormal;
 				m_leftCanComboFrames = Fix64.Zero;
-				WishComboEndEvent wishComboEndEvent = m_gameInstance._0024AWc<WishComboEndEvent>();
+				WishComboEndEvent wishComboEndEvent = m_gameInstance._0024Vxc<WishComboEndEvent>();
 				wishComboEndEvent.m_charId = m_charId;
-				m_gameInstance._0024cWc(wishComboEndEvent);
+				m_gameInstance._0024xxc(wishComboEndEvent);
 			}
 		}
 	}
 
-	public void _0024sWc()
+	public void _0024nXc()
 	{
-		if (!m_gameInstance.m_gameContext.m_spaTimeStateData.m_isInSpaTimeState || m_totalSpawnBubbleCountInCurrentSpaTime >= m_gameInstance.m_gameContext.m_gameConfig.SpaTimeHeartSpawnLimit || _0024xWc() >= m_gameInstance.m_gameContext.m_gameConfig.SpaTimeHeartSpawnTotalLimit)
+		if (!m_gameInstance.m_gameContext.m_spaTimeStateData.m_isInSpaTimeState || m_totalSpawnBubbleCountInCurrentSpaTime >= m_gameInstance.m_gameContext.m_gameConfig.SpaTimeHeartSpawnLimit || _0024sXc() >= m_gameInstance.m_gameContext.m_gameConfig.SpaTimeHeartSpawnTotalLimit)
 		{
 			return;
 		}
 		if (m_noLikeBubbleCountInSpaTime >= m_gameInstance.m_gameContext.m_levelMapConfig.LikeBubbleGuaranteedDrawCount)
 		{
-			_0024VWc();
+			_0024QXc();
 			return;
 		}
 		int likeBubbleSpawnProbabilityPerSecondPerActor = m_gameInstance.m_gameContext.m_levelMapConfig.LikeBubbleSpawnProbabilityPerSecondPerActor;
 		if (m_gameInstance.m_gameContext.m_randomFix64.Next(0, 1001) >= likeBubbleSpawnProbabilityPerSecondPerActor)
 		{
-			_0024VWc();
+			_0024QXc();
 		}
 		else
 		{
@@ -189,11 +189,11 @@ public class HotSpringActor
 		}
 	}
 
-	public void _0024SWc(HotSpringGameWishType _1)
+	public void _0024NXc(HotSpringGameWishType p1)
 	{
-		if (_1 == HotSpringGameWishType.HotSpringGameWishType_Unknow)
+		if (p1 == HotSpringGameWishType.HotSpringGameWishType_Unknow)
 		{
-			DebugUtility._0024rdb("charID:{0} state:{1} 愿望类型错误 wishType:{2}", m_charId, m_state, _1);
+			DebugUtility._0024WDb("charID:{0} state:{1} 愿望类型错误 wishType:{2}", m_charId, m_state, p1);
 		}
 		else
 		{
@@ -203,11 +203,11 @@ public class HotSpringActor
 			}
 			if (m_currentWishData.HasValue)
 			{
-				DebugUtility._0024rdb("charID:{0} state:{1} 角色已存在愿望 :{2}", m_charId, m_state, m_currentWishData.Value.m_wishType);
+				DebugUtility._0024WDb("charID:{0} state:{1} 角色已存在愿望 :{2}", m_charId, m_state, m_currentWishData.Value.m_wishType);
 				return;
 			}
 			TeaCup.TeaType? teaType = null;
-			switch (_1)
+			switch (p1)
 			{
 			case HotSpringGameWishType.HotSpringGameWishType_Tea:
 			{
@@ -218,7 +218,7 @@ public class HotSpringActor
 			}
 			m_currentWishData = new WishData
 			{
-				m_wishType = _1,
+				m_wishType = p1,
 				m_teaType = teaType
 			};
 			if (m_gameInstance.m_gameContext.m_levelMapConfig.EnableCombo)
@@ -233,13 +233,13 @@ public class HotSpringActor
 				m_totalCanComboFrames = Fix64.Zero;
 				m_leftCanComboFrames = Fix64.Zero;
 			}
-			WishSpawnEvent wishSpawnEvent = m_gameInstance._0024AWc<WishSpawnEvent>();
+			WishSpawnEvent wishSpawnEvent = m_gameInstance._0024Vxc<WishSpawnEvent>();
 			wishSpawnEvent.m_charId = m_charId;
-			m_gameInstance._0024cWc(wishSpawnEvent);
+			m_gameInstance._0024xxc(wishSpawnEvent);
 		}
 	}
 
-	public void _0024tWc()
+	public void _0024oXc()
 	{
 		if (m_state == State.Idle)
 		{
@@ -247,26 +247,26 @@ public class HotSpringActor
 		}
 		if (!m_currentWishData.HasValue)
 		{
-			DebugUtility._0024rdb("charID:{0} state:{1} 没有愿望可以完成", m_charId, m_state);
+			DebugUtility._0024WDb("charID:{0} state:{1} 没有愿望可以完成", m_charId, m_state);
 			return;
 		}
 		switch (m_currentWishData.Value.m_wishType)
 		{
 		}
-		Fix64 fix = _0024TWc();
-		_0024vWc();
+		Fix64 fix = _0024OXc();
+		_0024qXc();
 		bool flag = m_state == State.HasWishCombo;
-		WishCompleteEvent wishCompleteEvent = m_gameInstance._0024AWc<WishCompleteEvent>();
+		WishCompleteEvent wishCompleteEvent = m_gameInstance._0024Vxc<WishCompleteEvent>();
 		wishCompleteEvent.m_charId = m_charId;
 		wishCompleteEvent.m_wishData = m_currentWishData.Value;
 		wishCompleteEvent.m_isCombo = flag;
 		wishCompleteEvent.m_getScore = (int)Math.Round((float)fix);
-		m_gameInstance._0024cWc(wishCompleteEvent);
+		m_gameInstance._0024xxc(wishCompleteEvent);
 		m_completeWishes.Add(m_currentWishData.Value);
 		m_currentWishData = null;
 		m_leftFramesCanSpawnWish = new Fix64(m_gameInstance.m_gameContext.m_levelMapConfig.WishSpawnCDMillSeconds) / new Fix64(1000) * new Fix64(m_gameInstance.m_gameContext.m_frameCountOneSecond);
 		m_state = State.Idle;
-		HotSpringRoleInteractInfo hotSpringRoleInteractInfo = m_gameInstance._0024PWc(m_charId);
+		HotSpringRoleInteractInfo hotSpringRoleInteractInfo = m_gameInstance._0024KXc(m_charId);
 		hotSpringRoleInteractInfo.FinishWishCount++;
 		if (flag)
 		{
@@ -274,7 +274,7 @@ public class HotSpringActor
 		}
 	}
 
-	private Fix64 _0024TWc()
+	private Fix64 _0024OXc()
 	{
 		Fix64 fix = new Fix64(m_gameInstance.m_gameContext.m_levelMapConfig.WishCompleteScore);
 		Fix64 one = Fix64.One;
@@ -283,17 +283,17 @@ public class HotSpringActor
 		{
 			one += new Fix64(m_gameInstance.m_gameContext.m_gameConfig.ComboEffect) / new Fix64(100);
 		}
-		one2 += m_gameInstance._0024LWc() / new Fix64(100);
+		one2 += m_gameInstance._0024GXc() / new Fix64(100);
 		Fix64 fix2 = fix * one * one2;
-		m_gameInstance._0024NWc(fix2, m_state == State.HasWishCombo);
+		m_gameInstance._0024IXc(fix2, m_state == State.HasWishCombo);
 		return fix2;
 	}
 
-	public void _0024uWc()
+	public void _0024pXc()
 	{
 	}
 
-	public void _0024UWc()
+	public void _0024PXc()
 	{
 		m_noLikeBubbleCountInSpaTime = 0;
 		m_totalSpawnBubbleCountInCurrentSpaTime = 0;
@@ -303,11 +303,11 @@ public class HotSpringActor
 		}
 	}
 
-	public void _0024vWc()
+	public void _0024qXc()
 	{
 		if (!m_gameInstance.m_gameContext.m_spaTimeStateData.m_isInSpaTimeState && m_gameInstance.m_gameContext.m_levelMapConfig.EnableLikebilityGet)
 		{
-			int instanceId = m_gameInstance._0024kWc();
+			int instanceId = m_gameInstance._0024fXc();
 			LikeBubbleData likeBubbleData = new LikeBubbleData
 			{
 				m_leftFrames = new Fix64(m_gameInstance.m_gameContext.m_frameCountOneSecond) * new Fix64(m_gameInstance.m_gameContext.m_levelMapConfig.LikebilityBubbleDurationMillSeconds) / new Fix64(1000),
@@ -319,13 +319,13 @@ public class HotSpringActor
 				m_canGetLikabilityValue = m_gameInstance.m_gameContext.m_levelMapConfig.LikebilityGetValueOnWishComplete
 			};
 			m_gameInstance.m_gameContext.m_likeBubbleDict.Add(likeBubbleData.m_instanceId, likeBubbleData);
-			LikeBubbleSpawnEvent likeBubbleSpawnEvent = m_gameInstance._0024AWc<LikeBubbleSpawnEvent>();
+			LikeBubbleSpawnEvent likeBubbleSpawnEvent = m_gameInstance._0024Vxc<LikeBubbleSpawnEvent>();
 			likeBubbleSpawnEvent.m_bubbleInstanceId = likeBubbleData.m_instanceId;
-			m_gameInstance._0024cWc(likeBubbleSpawnEvent);
+			m_gameInstance._0024xxc(likeBubbleSpawnEvent);
 		}
 	}
 
-	public void _0024VWc()
+	public void _0024QXc()
 	{
 		if (m_gameInstance.m_gameContext.m_spaTimeStateData.m_isInSpaTimeState)
 		{
@@ -333,7 +333,7 @@ public class HotSpringActor
 			int num = m_gameInstance.m_gameContext.m_gameConfig.SpaTimeHeartSpwenWeight.get_Item(0);
 			int num2 = m_gameInstance.m_gameContext.m_gameConfig.SpaTimeHeartSpwenWeight.get_Item(1);
 			bool flag = m_gameInstance.m_gameContext.m_randomFix64.Next(1, num + num2 + 1) > num;
-			int instanceId = m_gameInstance._0024kWc();
+			int instanceId = m_gameInstance._0024fXc();
 			LikeBubbleData likeBubbleData = new LikeBubbleData
 			{
 				m_leftFrames = new Fix64(m_gameInstance.m_gameContext.m_frameCountOneSecond) * new Fix64(m_gameInstance.m_gameContext.m_levelMapConfig.LikebilityBubbleDurationMillSeconds) / new Fix64(1000),
@@ -345,35 +345,35 @@ public class HotSpringActor
 				m_canGetLikabilityValue = (flag ? m_gameInstance.m_gameContext.m_gameConfig.SpaTimeBigHeartLikability : m_gameInstance.m_gameContext.m_gameConfig.SpaTimeSmallHeartLikability)
 			};
 			m_gameInstance.m_gameContext.m_likeBubbleDict.Add(likeBubbleData.m_instanceId, likeBubbleData);
-			LikeBubbleSpawnEvent likeBubbleSpawnEvent = m_gameInstance._0024AWc<LikeBubbleSpawnEvent>();
+			LikeBubbleSpawnEvent likeBubbleSpawnEvent = m_gameInstance._0024Vxc<LikeBubbleSpawnEvent>();
 			likeBubbleSpawnEvent.m_bubbleInstanceId = likeBubbleData.m_instanceId;
-			m_gameInstance._0024cWc(likeBubbleSpawnEvent);
+			m_gameInstance._0024xxc(likeBubbleSpawnEvent);
 		}
 	}
 
-	public void _0024wWc(int _1)
+	public void _0024rXc(int p1)
 	{
-		m_currentGetLikebilty += _1;
-		LikeBilityGetEvent likeBilityGetEvent = m_gameInstance._0024AWc<LikeBilityGetEvent>();
+		m_currentGetLikebilty += p1;
+		LikeBilityGetEvent likeBilityGetEvent = m_gameInstance._0024Vxc<LikeBilityGetEvent>();
 		likeBilityGetEvent.m_charId = m_charId;
-		likeBilityGetEvent.m_getValue = _1;
-		m_gameInstance._0024PWc(m_charId).Feeling += _1;
-		m_gameInstance._0024cWc(likeBilityGetEvent);
+		likeBilityGetEvent.m_getValue = p1;
+		m_gameInstance._0024KXc(m_charId).Feeling += p1;
+		m_gameInstance._0024xxc(likeBilityGetEvent);
 	}
 
-	public void _0024WWc(LikeBubbleData _1)
+	public void _0024RXc(LikeBubbleData p1)
 	{
 		int likebilityGetValueOnWishComplete = m_gameInstance.m_gameContext.m_levelMapConfig.LikebilityGetValueOnWishComplete;
-		_0024wWc(likebilityGetValueOnWishComplete);
-		m_gameInstance._0024PWc(m_charId).HeartCount++;
+		_0024rXc(likebilityGetValueOnWishComplete);
+		m_gameInstance._0024KXc(m_charId).HeartCount++;
 		if (m_gameInstance.m_gameContext.m_spaTimeStateData.m_isInSpaTimeState)
 		{
-			int num = (_1.m_isBigLikeBubble ? m_gameInstance.m_gameContext.m_gameConfig.SpaTimeBigHeartScore : m_gameInstance.m_gameContext.m_gameConfig.SpaTimeSmallHeartScore);
-			m_gameInstance._0024NWc(new Fix64(num), _1: false);
+			int p2 = (p1.m_isBigLikeBubble ? m_gameInstance.m_gameContext.m_gameConfig.SpaTimeBigHeartScore : m_gameInstance.m_gameContext.m_gameConfig.SpaTimeSmallHeartScore);
+			m_gameInstance._0024IXc(new Fix64(p2), p2: false);
 		}
 	}
 
-	public int _0024xWc()
+	public int _0024sXc()
 	{
 		int num = 0;
 		foreach (LikeBubbleData value in m_gameInstance.m_gameContext.m_likeBubbleDict.Values)

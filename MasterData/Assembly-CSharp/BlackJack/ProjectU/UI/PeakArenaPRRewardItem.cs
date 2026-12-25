@@ -39,18 +39,18 @@ public class PeakArenaPRRewardItem : UIControllerBase
 	[AutoBind("./LevelNameGroup/QingTongText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_txtQTName;
 
-	public void Show(ConfigDataPeakArenaDanInfo _1, int _1)
+	public void Show(ConfigDataPeakArenaDanInfo p1, int p2)
 	{
-		if (_1 % 2 == 0)
+		if (p2 % 2 == 0)
 		{
-			m_panelState.SetToUIStateExtra("White", true);
+			m_panelState.SetToUIStateExtra("White", p2: true);
 		}
 		else
 		{
-			m_panelState.SetToUIStateExtra("Normal", true);
+			m_panelState.SetToUIStateExtra("Normal", p2: true);
 		}
-		DanCfg = _1;
-		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(_1.DanRewardMailTemplateId);
+		DanCfg = p1;
+		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(p1.DanRewardMailTemplateId);
 		for (int i = 0; i < 4; i++)
 		{
 			if (configDataMailInfo != null)
@@ -69,43 +69,43 @@ public class PeakArenaPRRewardItem : UIControllerBase
 				CreateItem(i, null);
 			}
 		}
-		PeakArenaUtils.AttachGradeIcon(_1.ID, m_goIconRoot.transform, _1: true);
-		string text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		switch (_1.DanGroup)
+		PeakArenaUtils.AttachGradeIcon(p1.ID, m_goIconRoot.transform, p3: true);
+		string text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		switch (p1.DanGroup)
 		{
 		case 1:
-			m_lvNameState.SetToUIStateExtra("Bronze", true);
+			m_lvNameState.SetToUIStateExtra("Bronze", p2: true);
 			m_txtQTName.text = text;
 			break;
 		case 2:
-			m_lvNameState.SetToUIStateExtra("Silver", true);
+			m_lvNameState.SetToUIStateExtra("Silver", p2: true);
 			m_txtBYName.text = text;
 			break;
 		case 3:
-			m_lvNameState.SetToUIStateExtra("Golden", true);
+			m_lvNameState.SetToUIStateExtra("Golden", p2: true);
 			m_txtHJName.text = text;
 			break;
 		case 4:
-			m_lvNameState.SetToUIStateExtra("Master", true);
+			m_lvNameState.SetToUIStateExtra("Master", p2: true);
 			m_txtZSName.text = text;
 			break;
 		case 5:
-			m_lvNameState.SetToUIStateExtra("Master", true);
+			m_lvNameState.SetToUIStateExtra("Master", p2: true);
 			m_txtZSName.text = text;
 			break;
 		case 6:
-			m_lvNameState.SetToUIStateExtra("Top", true);
+			m_lvNameState.SetToUIStateExtra("Top", p2: true);
 			m_txtDFName.text = text;
 			break;
 		}
 	}
 
-	public void CreateItem(int _1, ItemInfo _1)
+	public void CreateItem(int p1, ItemInfo p2)
 	{
 		CommonItemIconUIController commonItemIconUIController = null;
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath));
 		PrefabControllerCreater.CreateAllControllers(gameObject);
-		gameObject.name = gameObject.name + "_" + _1;
+		gameObject.name = gameObject.name + "_" + p1;
 		commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
 		commonItemIconUIController.Init();
 		commonItemIconUIController.RegisterDefaultItemClick();
@@ -115,9 +115,9 @@ public class PeakArenaPRRewardItem : UIControllerBase
 		Vector2 offsetMin = (obj.offsetMax = Vector2.zero);
 		obj.offsetMin = offsetMin;
 		gameObject.transform.SetParent(m_rwdItemRoot.transform, worldPositionStays: false);
-		if (_1 != null)
+		if (p2 != null)
 		{
-			commonItemIconUIController.SetItemInfo(_1, _1.Count > 0);
+			commonItemIconUIController.SetItemInfo(p2, p2.Count > 0);
 		}
 		else
 		{
@@ -125,7 +125,7 @@ public class PeakArenaPRRewardItem : UIControllerBase
 		}
 	}
 
-	public void UpdateState(int _1)
+	public void UpdateState(int p1)
 	{
 	}
 }

@@ -51,26 +51,26 @@ public sealed class HomeHeroReputationItemUIController : UIControllerBase
 
 	public event Action<HomeHeroReputationItemUIController> OnActionClick;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
-	public void ShowView(StaticActor _1, HomeTravelCharacterInfo _1)
+	public void ShowView(StaticActor p1, HomeTravelCharacterInfo p2)
 	{
-		Actor = _1;
-		HomeCharInfo = _1;
-		Rarity rarity = _1._0024EFC();
-		m_charImage.sprite = AssetUtility.GetSprite(_1._0024Old().GetCharacterCircleHeadIconPath(_1._0024NIC()));
-		UIUtility.SetCircleRarityImgByCharId(_1.GetCharacterId(), rarity, m_rarityImage);
-		m_valueText.text = _1.Level.ToString();
-		int dailyMission = _1.DailyMission;
+		Actor = p1;
+		HomeCharInfo = p2;
+		Rarity p3 = p1._0024aGC();
+		m_charImage.sprite = AssetUtility.GetSprite(p1._0024Qmd().GetCharacterCircleHeadIconPath(p1._0024JJC()));
+		UIUtility.SetCircleRarityImgByCharId(p1.GetCharacterId(), p3, m_rarityImage);
+		m_valueText.text = p2.Level.ToString();
+		int dailyMission = p2.DailyMission;
 		ConfigDataHomeCharacterDailyMissionInfo configDataHomeCharacterDailyMissionInfo = ConfigDataLoader.Instance.GetConfigDataHomeCharacterDailyMissionInfo(dailyMission);
 		if (configDataHomeCharacterDailyMissionInfo == null)
 		{
@@ -78,15 +78,15 @@ public sealed class HomeHeroReputationItemUIController : UIControllerBase
 			Debug.LogError("in HomeHeroReputationItemUIController, confDailyMissionInfo is null ,id is " + dailyMission);
 			return;
 		}
-		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _1._0024kKd(configDataHomeCharacterDailyMissionInfo.ID);
+		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = p1._0024mLd(configDataHomeCharacterDailyMissionInfo.ID);
 		if (iLBStaticActorProcessingAchievement == null)
 		{
 			m_panelState.SetToUIStateExtra("Normal");
 		}
 		else
 		{
-			bool flag = iLBStaticActorProcessingAchievement._0024EKd();
-			if (iLBStaticActorProcessingAchievement._0024fKd())
+			bool flag = iLBStaticActorProcessingAchievement._0024GLd();
+			if (iLBStaticActorProcessingAchievement._0024hLd())
 			{
 				m_panelState.SetToUIStateExtra("Finish");
 			}
@@ -106,8 +106,8 @@ public sealed class HomeHeroReputationItemUIController : UIControllerBase
 	{
 		if (m_redPointComponent != null)
 		{
-			m_redPointComponent._0024Gpb(0, HomeCharInfo.CharacterId.ToString());
-			m_redPointComponent._0024Fpb();
+			m_redPointComponent._0024oPb(0, HomeCharInfo.CharacterId.ToString());
+			m_redPointComponent._0024nPb();
 		}
 	}
 

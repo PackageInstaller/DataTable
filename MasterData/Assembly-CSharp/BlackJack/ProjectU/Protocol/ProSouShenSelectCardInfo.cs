@@ -46,12 +46,12 @@ public sealed class ProSouShenSelectCardInfo : IMessage<ProSouShenSelectCardInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenSelectCardInfo(ProSouShenSelectCardInfo _1)
+	public ProSouShenSelectCardInfo(ProSouShenSelectCardInfo p1)
 		: this()
 	{
-		CardPools_ = _1.CardPools_.Clone();
-		ContinuousSelectTimesWithoutRare_ = _1.ContinuousSelectTimesWithoutRare_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CardPools_ = p1.CardPools_.Clone();
+		ContinuousSelectTimesWithoutRare_ = p1.ContinuousSelectTimesWithoutRare_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -61,31 +61,31 @@ public sealed class ProSouShenSelectCardInfo : IMessage<ProSouShenSelectCardInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenSelectCardInfo);
+		return Equals(p1 as ProSouShenSelectCardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenSelectCardInfo _1)
+	public bool Equals(ProSouShenSelectCardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!CardPools_.Equals(_1.CardPools_))
+		if (!CardPools_.Equals(p1.CardPools_))
 		{
 			return false;
 		}
-		if (!ContinuousSelectTimesWithoutRare_.Equals(_1.ContinuousSelectTimesWithoutRare_))
+		if (!ContinuousSelectTimesWithoutRare_.Equals(p1.ContinuousSelectTimesWithoutRare_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -108,13 +108,13 @@ public sealed class ProSouShenSelectCardInfo : IMessage<ProSouShenSelectCardInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		CardPools_.WriteTo(_1, _repeated_CardPools_codec);
-		ContinuousSelectTimesWithoutRare_.WriteTo(_1, _repeated_ContinuousSelectTimesWithoutRare_codec);
+		CardPools_.WriteTo(p1, _repeated_CardPools_codec);
+		ContinuousSelectTimesWithoutRare_.WriteTo(p1, _repeated_ContinuousSelectTimesWithoutRare_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,32 +132,32 @@ public sealed class ProSouShenSelectCardInfo : IMessage<ProSouShenSelectCardInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenSelectCardInfo _1)
+	public void MergeFrom(ProSouShenSelectCardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			CardPools_.Add(_1.CardPools_);
-			ContinuousSelectTimesWithoutRare_.Add(_1.ContinuousSelectTimesWithoutRare_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CardPools_.Add(p1.CardPools_);
+			ContinuousSelectTimesWithoutRare_.Add(p1.ContinuousSelectTimesWithoutRare_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				CardPools_.AddEntriesFrom(_1, _repeated_CardPools_codec);
+				CardPools_.AddEntriesFrom(p1, _repeated_CardPools_codec);
 				break;
 			case 18u:
-				ContinuousSelectTimesWithoutRare_.AddEntriesFrom(_1, _repeated_ContinuousSelectTimesWithoutRare_codec);
+				ContinuousSelectTimesWithoutRare_.AddEntriesFrom(p1, _repeated_ContinuousSelectTimesWithoutRare_codec);
 				break;
 			}
 		}

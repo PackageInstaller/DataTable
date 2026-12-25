@@ -5,5 +5,6 @@ public enum ProcessImmuneType
 	Buf,
 	ExtraAction,
 	ExtraMove,
-	ExtraActive
+	ExtraActive,
+	ExtraActionCountLimited
 }

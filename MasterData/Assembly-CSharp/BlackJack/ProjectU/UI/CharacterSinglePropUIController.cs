@@ -26,20 +26,20 @@ public sealed class CharacterSinglePropUIController : UIControllerBase
 	[AutoBind("./IconImage", AutoBindAttribute.InitState.NotInit, false)]
 	private CommonUIStateController m_iconImage;
 
-	public void UpdateAttributeItem(PropertiesId _1, CharSimpleInfo _1)
+	public void UpdateAttributeItem(PropertiesId p1, CharSimpleInfo p2)
 	{
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1.CharId);
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
+		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(p2.CharId);
 		if (configDataPropertiesInfo == null)
 		{
 			Debug.LogError("in  CharacterAttributeUIController , get conf error !");
 			return;
 		}
-		m_attributeText.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
+		m_attributeText.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
 		string text = "0";
 		int num = 0;
-		Property property = _1.Property;
-		switch (_1)
+		Property property = p2.Property;
+		switch (p1)
 		{
 		case PropertiesId.PropertiesId_HpMax_F:
 			text = property.HpMaxBase.ToString();
@@ -74,7 +74,7 @@ public sealed class CharacterSinglePropUIController : UIControllerBase
 		m_attributeAddNumText.text = num.ToString();
 		m_attributeAddNumText.SetActiveSafely(num != 0);
 		m_symbolText.SetActiveSafely(num != 0);
-		CharPropertyQuality charQualityInfo = CharacterUtil.GetCharQualityInfo(configDataCharacterBaseInfo, (int)_1);
+		CharPropertyQuality charQualityInfo = CharacterUtil.GetCharQualityInfo(configDataCharacterBaseInfo, (int)p1);
 		m_propText.text = CharacterUtil.GetCharQualityStr(charQualityInfo);
 		m_iconImage.SetToUIStateExtra((charQualityInfo == CharPropertyQuality.CharPropertyQuality_A) ? "Jia" : "Other");
 	}

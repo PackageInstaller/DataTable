@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class MomentOfCooperateDelegateMission : GuildMomentInfo
 {
 	[CompilerGenerated]
-	private int _0024nHA;
+	private int _0024fiA;
 
 	[CompilerGenerated]
-	private string _0024NHA;
+	private string _0024FiA;
 
 	public int DelegateMissionId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024nHA;
+			return _0024fiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nHA = value;
+			_0024fiA = value;
 		}
 	}
 
@@ -29,16 +29,16 @@ public class MomentOfCooperateDelegateMission : GuildMomentInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NHA;
+			return _0024FiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NHA = value;
+			_0024FiA = value;
 		}
 	}
 
-	public bool _0024GIb()
+	public bool _0024Mjb()
 	{
 		return !string.IsNullOrEmpty(AssistUser);
 	}

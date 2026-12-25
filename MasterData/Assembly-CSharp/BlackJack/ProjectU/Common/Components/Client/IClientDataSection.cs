@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IClientDataSection : IDataSection
 {
-	void InitFromPB(object _1);
+	void InitFromPB(object p1);
 }

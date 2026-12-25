@@ -889,5 +889,46 @@
     "StoreID": 177,
     "PrefabPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/AcitivtyPrefab02_ABS/ActivityEntryOB74UIPrefab.prefab",
     "EntrySmallImage": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/WorldPrefab_ABS/ActivityButton/OB74ActivityEntryButton.prefab"
+  },
+  {
+    "ID": 29,
+    "MainJump": [
+      {
+        "IntegrationActivityJumpType": "IntegrationActivityJumpType_Activity",
+        "JumpId": 267501
+      }
+    ],
+    "BottomJump": [
+      {
+        "IntegrationActivityJumpType": "IntegrationActivityJumpType_Activity",
+        "JumpId": 267524
+      },
+      {
+        "IntegrationActivityJumpType": "IntegrationActivityJumpType_Activity",
+        "JumpId": 267530
+      },
+      {
+        "IntegrationActivityJumpType": "IntegrationActivityJumpType_Activity",
+        "JumpId": 267516
+      },
+      {
+        "IntegrationActivityJumpType": "IntegrationActivityJumpType_Activity",
+        "JumpId": 267536
+      },
+      {
+        "IntegrationActivityJumpType": "IntegrationActivityJumpType_Activity",
+        "JumpId": 267518
+      },
+      {
+        "IntegrationActivityJumpType": "IntegrationActivityJumpType_Activity",
+        "JumpId": 267519
+      },
+      {
+        "IntegrationActivityJumpType": "IntegrationActivityJumpType_SoulAbyssNewHard"
+      }
+    ],
+    "StoreID": 180,
+    "PrefabPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/AcitivtyPrefab02_ABS/ActivityEntryOB75UIPrefab.prefab",
+    "EntrySmallImage": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/WorldPrefab_ABS/ActivityButton/OB75ActivityEntryButton.prefab"
   }
 ]

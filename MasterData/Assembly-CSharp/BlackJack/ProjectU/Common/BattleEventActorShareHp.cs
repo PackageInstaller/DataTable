@@ -6,10 +6,10 @@ public class BattleEventActorShareHp : BattleEvent
 
 	public HealInfo HealInfo => m_params[1] as HealInfo;
 
-	public BattleEventActorShareHp(DamageInfo _1, HealInfo _1)
+	public BattleEventActorShareHp(DamageInfo p1, HealInfo p2)
 	{
 		m_type = BattleEventType.BattleEventType_ActorShareHp;
-		m_params[0] = _1;
-		m_params[1] = _1;
+		m_params[0] = p1;
+		m_params[1] = p2;
 	}
 }

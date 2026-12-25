@@ -112,15 +112,15 @@ public sealed class ProTeamSummary : IMessage<ProTeamSummary>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public ProTeamSummary(ProTeamSummary _1)
+	public ProTeamSummary(ProTeamSummary p1)
 		: this()
 	{
-		Summary_ = ((_1.Summary_ != null) ? _1.Summary_.Clone() : null);
-		ShowCharId_ = _1.ShowCharId_;
-		WeaponId_ = _1.WeaponId_;
-		WeaponGrade_ = _1.WeaponGrade_;
-		HaveSecretsBuff_ = _1.HaveSecretsBuff_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Summary_ = ((p1.Summary_ != null) ? p1.Summary_.Clone() : null);
+		ShowCharId_ = p1.ShowCharId_;
+		WeaponId_ = p1.WeaponId_;
+		WeaponGrade_ = p1.WeaponGrade_;
+		HaveSecretsBuff_ = p1.HaveSecretsBuff_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProTeamSummary : IMessage<ProTeamSummary>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTeamSummary);
+		return Equals(p1 as ProTeamSummary);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTeamSummary _1)
+	public bool Equals(ProTeamSummary p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(Summary, _1.Summary))
+		if (!object.Equals(Summary, p1.Summary))
 		{
 			return false;
 		}
-		if (ShowCharId != _1.ShowCharId)
+		if (ShowCharId != p1.ShowCharId)
 		{
 			return false;
 		}
-		if (WeaponId != _1.WeaponId)
+		if (WeaponId != p1.WeaponId)
 		{
 			return false;
 		}
-		if (WeaponGrade != _1.WeaponGrade)
+		if (WeaponGrade != p1.WeaponGrade)
 		{
 			return false;
 		}
-		if (HaveSecretsBuff != _1.HaveSecretsBuff)
+		if (HaveSecretsBuff != p1.HaveSecretsBuff)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProTeamSummary : IMessage<ProTeamSummary>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Summary_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(Summary);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(Summary);
 		}
 		if (ShowCharId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ShowCharId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ShowCharId);
 		}
 		if (WeaponId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(WeaponId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(WeaponId);
 		}
 		if (WeaponGrade != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(WeaponGrade);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(WeaponGrade);
 		}
 		if (HaveSecretsBuff)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(HaveSecretsBuff);
+			p1.WriteRawTag(40);
+			p1.WriteBool(HaveSecretsBuff);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,68 +272,68 @@ public sealed class ProTeamSummary : IMessage<ProTeamSummary>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTeamSummary _1)
+	public void MergeFrom(ProTeamSummary p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Summary_ != null)
+		if (p1.Summary_ != null)
 		{
 			if (Summary_ == null)
 			{
 				Summary_ = new ProUserSummary();
 			}
-			Summary.MergeFrom(_1.Summary);
+			Summary.MergeFrom(p1.Summary);
 		}
-		if (_1.ShowCharId != 0)
+		if (p1.ShowCharId != 0)
 		{
-			ShowCharId = _1.ShowCharId;
+			ShowCharId = p1.ShowCharId;
 		}
-		if (_1.WeaponId != 0)
+		if (p1.WeaponId != 0)
 		{
-			WeaponId = _1.WeaponId;
+			WeaponId = p1.WeaponId;
 		}
-		if (_1.WeaponGrade != 0)
+		if (p1.WeaponGrade != 0)
 		{
-			WeaponGrade = _1.WeaponGrade;
+			WeaponGrade = p1.WeaponGrade;
 		}
-		if (_1.HaveSecretsBuff)
+		if (p1.HaveSecretsBuff)
 		{
-			HaveSecretsBuff = _1.HaveSecretsBuff;
+			HaveSecretsBuff = p1.HaveSecretsBuff;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (Summary_ == null)
 				{
 					Summary_ = new ProUserSummary();
 				}
-				_1.ReadMessage(Summary_);
+				p1.ReadMessage(Summary_);
 				break;
 			case 16u:
-				ShowCharId = _1.ReadInt32();
+				ShowCharId = p1.ReadInt32();
 				break;
 			case 24u:
-				WeaponId = _1.ReadInt32();
+				WeaponId = p1.ReadInt32();
 				break;
 			case 32u:
-				WeaponGrade = _1.ReadInt32();
+				WeaponGrade = p1.ReadInt32();
 				break;
 			case 40u:
-				HaveSecretsBuff = _1.ReadBool();
+				HaveSecretsBuff = p1.ReadBool();
 				break;
 			}
 		}

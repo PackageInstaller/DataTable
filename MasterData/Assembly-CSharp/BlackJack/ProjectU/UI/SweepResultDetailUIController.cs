@@ -37,43 +37,43 @@ public class SweepResultDetailUIController : UIControllerBase
 		m_poolPart.Init(m_singleSweepResultPart, OnPartInit, null, null);
 	}
 
-	private void OnPartInit(GameObjectPool.PoolObjHolder _1)
+	private void OnPartInit(GameObjectPool.PoolObjHolder p1)
 	{
-		SweepRewardPartUIController sweepRewardPartUIController = GameObjectUtility.AddControllerToGameObject<SweepRewardPartUIController>(_1.obj);
-		_1.AddComponent(sweepRewardPartUIController);
+		SweepRewardPartUIController p2 = GameObjectUtility.AddControllerToGameObject<SweepRewardPartUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
-	public void ShowRewardDetails(SweepInstanceBase _1, ItemGetApproachData _1)
+	public void ShowRewardDetails(SweepInstanceBase p1, ItemGetApproachData p2)
 	{
 		m_poolPart.ReleaseAll();
-		List<BattleResultDataCollection> list = _1.ResultDataCollections().ToList();
+		List<BattleResultDataCollection> list = p1.ResultDataCollections().ToList();
 		for (int i = 0; i < Enumerable.Count(list); i++)
 		{
 			BattleResultDataCollection battleResultDataCollection = list.get_Item(i);
 			List<SweepRewardItem> list2 = new List<SweepRewardItem>();
-			if (_1 != null)
+			if (p2 != null)
 			{
-				SortByApproachData(battleResultDataCollection.normalRewardList, _1);
-				SortByApproachData(battleResultDataCollection.dailyRewardList, _1);
-				SortByApproachData(battleResultDataCollection.newbeeRewardList, _1);
+				SortByApproachData(battleResultDataCollection.normalRewardList, p2);
+				SortByApproachData(battleResultDataCollection.dailyRewardList, p2);
+				SortByApproachData(battleResultDataCollection.newbeeRewardList, p2);
 			}
-			list2.AddRange(battleResultDataCollection.normalRewardList.Select((BagItem bagItem) => new SweepRewardItem(bagItem, RewardItemWithTagUIController.ERewardState.None, _1 != null && _1.NeedItemId == bagItem.m_itemId)));
-			list2.AddRange(battleResultDataCollection.dailyRewardList.Select((BagItem bagItem) => new SweepRewardItem(bagItem, RewardItemWithTagUIController.ERewardState.Daily, _1 != null && _1.NeedItemId == bagItem.m_itemId)));
-			list2.AddRange(battleResultDataCollection.newbeeRewardList.Select((BagItem bagItem) => new SweepRewardItem(bagItem, RewardItemWithTagUIController.ERewardState.Newbee, _1 != null && _1.NeedItemId == bagItem.m_itemId)));
-			int nthExp = _1.GetNthExp(i + 1);
-			int num = i + 1;
-			m_poolPart.FetchComponent<SweepRewardPartUIController>().UpdateRewardItemsInfo(list2, nthExp, num);
+			list2.AddRange(battleResultDataCollection.normalRewardList.Select((BagItem bagItem) => new SweepRewardItem(bagItem, RewardItemWithTagUIController.ERewardState.None, p2 != null && p2.NeedItemId == bagItem.m_itemId)));
+			list2.AddRange(battleResultDataCollection.dailyRewardList.Select((BagItem bagItem) => new SweepRewardItem(bagItem, RewardItemWithTagUIController.ERewardState.Daily, p2 != null && p2.NeedItemId == bagItem.m_itemId)));
+			list2.AddRange(battleResultDataCollection.newbeeRewardList.Select((BagItem bagItem) => new SweepRewardItem(bagItem, RewardItemWithTagUIController.ERewardState.Newbee, p2 != null && p2.NeedItemId == bagItem.m_itemId)));
+			int nthExp = p1.GetNthExp(i + 1);
+			int p3 = i + 1;
+			m_poolPart.FetchComponent<SweepRewardPartUIController>().UpdateRewardItemsInfo(list2, nthExp, p3);
 		}
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void Close(Action _1 = null)
+	public void Close(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -86,13 +86,13 @@ public class SweepResultDetailUIController : UIControllerBase
 		}
 	}
 
-	private void SortByApproachData(List<BagItem> _1, ItemGetApproachData _1)
+	private void SortByApproachData(List<BagItem> p1, ItemGetApproachData p2)
 	{
-		BagItem bagItem = _1.Find((BagItem bagItem2) => bagItem2.m_itemId == _1.NeedItemId && bagItem2.m_type == _1.NeedItemType);
+		BagItem bagItem = p1.Find((BagItem bagItem2) => bagItem2.m_itemId == p2.NeedItemId && bagItem2.m_type == p2.NeedItemType);
 		if (bagItem != null)
 		{
-			_1.Remove(bagItem);
-			_1.Insert(0, bagItem);
+			p1.Remove(bagItem);
+			p1.Insert(0, bagItem);
 		}
 	}
 }

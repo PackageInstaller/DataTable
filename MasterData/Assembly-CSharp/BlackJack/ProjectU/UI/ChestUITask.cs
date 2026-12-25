@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ChestUITask(string _1) : UITask(typeof(LevelDesUITask).Name)
+public sealed class ChestUITask(string p1) : UITask(typeof(LevelDesUITask).Name)
 {
 	private ChestUIController m_mainCtrl;
 
@@ -35,9 +35,9 @@ public sealed class ChestUITask(string _1) : UITask(typeof(LevelDesUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -50,9 +50,9 @@ public sealed class ChestUITask(string _1) : UITask(typeof(LevelDesUITask).Name)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -102,7 +102,7 @@ public sealed class ChestUITask(string _1) : UITask(typeof(LevelDesUITask).Name)
 		_ = m_currIntent is UIIntentCustom;
 	}
 
-	private void OnQuitButtonClick(UIControllerBase _1)
+	private void OnQuitButtonClick(UIControllerBase p1)
 	{
 	}
 }

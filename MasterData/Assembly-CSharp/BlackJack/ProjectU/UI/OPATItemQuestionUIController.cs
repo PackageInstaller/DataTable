@@ -32,7 +32,7 @@ public class OPATItemQuestionUIController : MonoBehaviour
 			{
 				return null;
 			}
-			return projectUPlayerContext.GamePlayer._0024vYD(ActivityInstanceId);
+			return projectUPlayerContext.GamePlayer._0024xZD(ActivityInstanceId);
 		}
 	}
 
@@ -44,27 +44,27 @@ public class OPATItemQuestionUIController : MonoBehaviour
 		m_button.onClick.AddListener(OnGetBtnClick);
 	}
 
-	public void SetInfo(ILBOperationalActivityBase _1, ActivityParam _1, Action<ILBOperationalActivityBase, ActivityParam> _1)
+	public void SetInfo(ILBOperationalActivityBase p1, ActivityParam p2, Action<ILBOperationalActivityBase, ActivityParam> p3)
 	{
-		m_itemMissionInfo = _1;
-		ActivityInstanceId = _1?._0024PIe() ?? 0;
-		m_onPanelItemClickCb = _1;
-		if (_1 != null && _1 != null)
+		m_itemMissionInfo = p2;
+		ActivityInstanceId = p1?._0024Eke() ?? 0;
+		m_onPanelItemClickCb = p3;
+		if (p1 != null && p2 != null)
 		{
-			m_contentTxt.text = OperateActivityUIUtil.GetMissionItemText(_1, _1);
-			bool flag = OperateActivityUIUtil.GetMissionStatus(_1, _1) == OperationalActivityMissionStatus.Completed;
-			bool flag2 = OperateActivityUIUtil.IsMissionUnLock(_1, _1);
-			string text;
+			m_contentTxt.text = OperateActivityUIUtil.GetMissionItemText(p1, p2);
+			bool flag = OperateActivityUIUtil.GetMissionStatus(p1, p2) == OperationalActivityMissionStatus.Completed;
+			bool flag2 = OperateActivityUIUtil.IsMissionUnLock(p1, p2);
+			string p4;
 			if (flag2)
 			{
-				text = (flag ? "Got" : "Goto");
+				p4 = (flag ? "Got" : "Goto");
 			}
 			else
 			{
-				text = "Lock";
+				p4 = "Lock";
 			}
 			m_button.interactable = flag2 && !flag;
-			m_stateCtrl.SetToUIStateExtra(text);
+			m_stateCtrl.SetToUIStateExtra(p4);
 		}
 	}
 

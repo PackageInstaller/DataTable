@@ -148,18 +148,18 @@ public sealed class ConfigDataHomeSceneCustsomizePosInfo : IMessage<ConfigDataHo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeSceneCustsomizePosInfo(ConfigDataHomeSceneCustsomizePosInfo _1)
+	public ConfigDataHomeSceneCustsomizePosInfo(ConfigDataHomeSceneCustsomizePosInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ObjectType_ = _1.ObjectType_;
-		ObjectShowIndex_ = _1.ObjectShowIndex_;
-		EffectId_ = _1.EffectId_;
-		ActionList_ = _1.ActionList_.Clone();
-		InteractActionList_ = _1.InteractActionList_.Clone();
-		GiftRefreshType_ = _1.GiftRefreshType_;
-		GiftReward_ = _1.GiftReward_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ObjectType_ = p1.ObjectType_;
+		ObjectShowIndex_ = p1.ObjectShowIndex_;
+		EffectId_ = p1.EffectId_;
+		ActionList_ = p1.ActionList_.Clone();
+		InteractActionList_ = p1.InteractActionList_.Clone();
+		GiftRefreshType_ = p1.GiftRefreshType_;
+		GiftReward_ = p1.GiftReward_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -169,55 +169,55 @@ public sealed class ConfigDataHomeSceneCustsomizePosInfo : IMessage<ConfigDataHo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeSceneCustsomizePosInfo);
+		return Equals(p1 as ConfigDataHomeSceneCustsomizePosInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeSceneCustsomizePosInfo _1)
+	public bool Equals(ConfigDataHomeSceneCustsomizePosInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ObjectType != _1.ObjectType)
+		if (ObjectType != p1.ObjectType)
 		{
 			return false;
 		}
-		if (ObjectShowIndex != _1.ObjectShowIndex)
+		if (ObjectShowIndex != p1.ObjectShowIndex)
 		{
 			return false;
 		}
-		if (EffectId != _1.EffectId)
+		if (EffectId != p1.EffectId)
 		{
 			return false;
 		}
-		if (!ActionList_.Equals(_1.ActionList_))
+		if (!ActionList_.Equals(p1.ActionList_))
 		{
 			return false;
 		}
-		if (!InteractActionList_.Equals(_1.InteractActionList_))
+		if (!InteractActionList_.Equals(p1.InteractActionList_))
 		{
 			return false;
 		}
-		if (GiftRefreshType != _1.GiftRefreshType)
+		if (GiftRefreshType != p1.GiftRefreshType)
 		{
 			return false;
 		}
-		if (GiftReward != _1.GiftReward)
+		if (GiftReward != p1.GiftReward)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,43 +264,43 @@ public sealed class ConfigDataHomeSceneCustsomizePosInfo : IMessage<ConfigDataHo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ObjectType != HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ObjectType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ObjectType);
 		}
 		if (ObjectShowIndex != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ObjectShowIndex);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ObjectShowIndex);
 		}
 		if (EffectId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EffectId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EffectId);
 		}
-		ActionList_.WriteTo(_1, _repeated_ActionList_codec);
-		InteractActionList_.WriteTo(_1, _repeated_InteractActionList_codec);
+		ActionList_.WriteTo(p1, _repeated_ActionList_codec);
+		InteractActionList_.WriteTo(p1, _repeated_InteractActionList_codec);
 		if (GiftRefreshType != HomeSceneGiftRefreshType.HomeSceneGiftRefreshType_NoGift)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)GiftRefreshType);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)GiftRefreshType);
 		}
 		if (GiftReward != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(GiftReward);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(GiftReward);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,32 +342,32 @@ public sealed class ConfigDataHomeSceneCustsomizePosInfo : IMessage<ConfigDataHo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeSceneCustsomizePosInfo _1)
+	public void MergeFrom(ConfigDataHomeSceneCustsomizePosInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ObjectType != HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_None)
+		if (p1.ObjectType != HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_None)
 		{
-			ObjectType = _1.ObjectType;
+			ObjectType = p1.ObjectType;
 		}
-		if (_1.ObjectShowIndex != 0)
+		if (p1.ObjectShowIndex != 0)
 		{
-			ObjectShowIndex = _1.ObjectShowIndex;
+			ObjectShowIndex = p1.ObjectShowIndex;
 		}
-		if (_1.EffectId != 0)
+		if (p1.EffectId != 0)
 		{
-			EffectId = _1.EffectId;
+			EffectId = p1.EffectId;
 		}
 		if (ActionList_ == CommonFields.DefaultStrings)
 		{
 			ActionList_ = CommonFields.TempStrings;
-			ActionList_.Add(_1.ActionList_);
+			ActionList_.Add(p1.ActionList_);
 			if (ActionList_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -379,12 +379,12 @@ public sealed class ConfigDataHomeSceneCustsomizePosInfo : IMessage<ConfigDataHo
 		}
 		else
 		{
-			ActionList_.Add(_1.ActionList_);
+			ActionList_.Add(p1.ActionList_);
 		}
 		if (InteractActionList_ == CommonFields.DefaultStrings)
 		{
 			InteractActionList_ = CommonFields.TempStrings;
-			InteractActionList_.Add(_1.InteractActionList_);
+			InteractActionList_.Add(p1.InteractActionList_);
 			if (InteractActionList_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -396,47 +396,47 @@ public sealed class ConfigDataHomeSceneCustsomizePosInfo : IMessage<ConfigDataHo
 		}
 		else
 		{
-			InteractActionList_.Add(_1.InteractActionList_);
+			InteractActionList_.Add(p1.InteractActionList_);
 		}
-		if (_1.GiftRefreshType != HomeSceneGiftRefreshType.HomeSceneGiftRefreshType_NoGift)
+		if (p1.GiftRefreshType != HomeSceneGiftRefreshType.HomeSceneGiftRefreshType_NoGift)
 		{
-			GiftRefreshType = _1.GiftRefreshType;
+			GiftRefreshType = p1.GiftRefreshType;
 		}
-		if (_1.GiftReward != 0)
+		if (p1.GiftReward != 0)
 		{
-			GiftReward = _1.GiftReward;
+			GiftReward = p1.GiftReward;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ObjectType_ = (HomeSceneCustsomizeObjectType)_1.ReadEnum();
+				ObjectType_ = (HomeSceneCustsomizeObjectType)p1.ReadEnum();
 				break;
 			case 32u:
-				ObjectShowIndex = _1.ReadInt32();
+				ObjectShowIndex = p1.ReadInt32();
 				break;
 			case 40u:
-				EffectId = _1.ReadInt32();
+				EffectId = p1.ReadInt32();
 				break;
 			case 50u:
 				if (ActionList_ == CommonFields.DefaultStrings)
 				{
 					ActionList_ = CommonFields.TempStrings;
-					ActionList_.AddEntriesFrom(_1, _repeated_ActionList_codec);
+					ActionList_.AddEntriesFrom(p1, _repeated_ActionList_codec);
 					if (ActionList_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -448,14 +448,14 @@ public sealed class ConfigDataHomeSceneCustsomizePosInfo : IMessage<ConfigDataHo
 				}
 				else
 				{
-					ActionList_.AddEntriesFrom(_1, _repeated_ActionList_codec);
+					ActionList_.AddEntriesFrom(p1, _repeated_ActionList_codec);
 				}
 				break;
 			case 58u:
 				if (InteractActionList_ == CommonFields.DefaultStrings)
 				{
 					InteractActionList_ = CommonFields.TempStrings;
-					InteractActionList_.AddEntriesFrom(_1, _repeated_InteractActionList_codec);
+					InteractActionList_.AddEntriesFrom(p1, _repeated_InteractActionList_codec);
 					if (InteractActionList_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -467,14 +467,14 @@ public sealed class ConfigDataHomeSceneCustsomizePosInfo : IMessage<ConfigDataHo
 				}
 				else
 				{
-					InteractActionList_.AddEntriesFrom(_1, _repeated_InteractActionList_codec);
+					InteractActionList_.AddEntriesFrom(p1, _repeated_InteractActionList_codec);
 				}
 				break;
 			case 64u:
-				GiftRefreshType_ = (HomeSceneGiftRefreshType)_1.ReadEnum();
+				GiftRefreshType_ = (HomeSceneGiftRefreshType)p1.ReadEnum();
 				break;
 			case 72u:
-				GiftReward = _1.ReadInt32();
+				GiftReward = p1.ReadInt32();
 				break;
 			}
 		}

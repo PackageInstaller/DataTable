@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CookingMiniGameEntryUITask(string _1) : UITask(_1)
+public class CookingMiniGameEntryUITask(string p1) : UITask(p1)
 {
 	private readonly LayerDesc[] m_descArray = new LayerDesc[1]
 	{
@@ -37,10 +37,10 @@ public class CookingMiniGameEntryUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action _1)
+	public static void StartUITask(UIIntent p1, Action p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CookingMiniGameEntryUITask).Name);
-		if (UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) == null)
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(CookingMiniGameEntryUITask).Name);
+		if (UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) == null)
 		{
 			Debug.LogError("CookingMiniGameEntryUITask is failed");
 		}
@@ -61,15 +61,15 @@ public class CookingMiniGameEntryUITask(string _1) : UITask(_1)
 		m_controller.SetButtonClickListener("m_startButton", OnGotoMenuBtnClicked);
 		m_controller.SetButtonClickListener("m_explainButton", OnExplainButtonClicked);
 		m_upgradebtnCtrl = HomeUpgradeBtnUIController.CreateItemIcon(m_controller.m_commonUpgradeDummy.transform, m_currIntent, HomeBuildingType.HomeBuildingType_Cook, null);
-		Singleton<EventManager>.Instance._0024QNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgradeStateChanged);
-		Singleton<EventManager>.Instance._0024qNb(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
+		Singleton<EventManager>.Instance._0024Wob<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgradeStateChanged);
+		Singleton<EventManager>.Instance._0024wob(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024tNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgradeStateChanged);
-		Singleton<EventManager>.Instance._0024SNb(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
+		Singleton<EventManager>.Instance._0024zob<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgradeStateChanged);
+		Singleton<EventManager>.Instance._0024Yob(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
 	}
 
 	protected override void UpdateView()
@@ -80,46 +80,46 @@ public class CookingMiniGameEntryUITask(string _1) : UITask(_1)
 		}
 		m_controller.UpdateAchievementRedPoint();
 		m_upgradebtnCtrl.SetInfo(m_currIntent, HomeBuildingType.HomeBuildingType_Cook);
-		ConditionInfo conditionInfo = new ConditionInfo
+		ConditionInfo p = new ConditionInfo
 		{
 			CondType = ConditionType.ConditionType_BuildingLevel,
 			P1 = 4,
 			P2 = 1
 		};
-		bool flag = GameStaticVar.gamePlayer._0024ZpD(conditionInfo, out var _);
-		m_controller.UpdateWareHouseButton(flag);
+		bool p2 = GameStaticVar.gamePlayer._0024BQD(p, out var _);
+		m_controller.UpdateWareHouseButton(p2);
 	}
 
-	private void OnAchievmentBtnClicked(UIControllerBase _1)
+	private void OnAchievmentBtnClicked(UIControllerBase p1)
 	{
 		CookingGameAchievementUITask.StartUITask(m_currIntent);
 	}
 
-	private void OnGotoMenuBtnClicked(UIControllerBase _1)
+	private void OnGotoMenuBtnClicked(UIControllerBase p1)
 	{
 		CookingGameSelectMenuUITask.StartUITask(m_currIntent);
 	}
 
-	private void OnGotoDepotBtnClicked(UIControllerBase _1)
+	private void OnGotoDepotBtnClicked(UIControllerBase p1)
 	{
 		HomeBagUITask.StartUITask(m_currIntent);
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_controller.CreateUIProcess("Close"), _1: true, delegate
+		PlayUIProcess(m_controller.CreateUIProcess("Close"), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnExplainButtonClicked(UIControllerBase _1)
+	private void OnExplainButtonClicked(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_HomeCooking);
 	}
 
-	private void OnHomeBuildingUpgradeStateChanged(HomeBuildingType _1)
+	private void OnHomeBuildingUpgradeStateChanged(HomeBuildingType p1)
 	{
 		m_upgradebtnCtrl.UpdateStatus();
 	}

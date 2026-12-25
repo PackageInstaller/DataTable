@@ -4,27 +4,27 @@ namespace Dest.Math;
 
 public static class ConvexHull
 {
-	public static bool Create2D(IList<Vector2D> _1, out int[] _1, out int _1, double _1 = 1E-05)
+	public static bool Create2D(IList<Vector2D> p1, out int[] p2, out int p3, double p4 = 1E-05)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
-			_1 = null;
-			_1 = -1;
+			p2 = null;
+			p3 = -1;
 			return false;
 		}
-		_1 = ((_1 >= 0.0) ? _1 : 0.0);
-		return ConvexHull2.Create(_1, _1, out _1, out _1);
+		p4 = ((p4 >= 0.0) ? p4 : 0.0);
+		return ConvexHull2.Create(p1, p4, out p3, out p2);
 	}
 
-	public static bool Create3D(IList<Vector3D> _1, out int[] _1, out int _1, double _1 = 1E-05)
+	public static bool Create3D(IList<Vector3D> p1, out int[] p2, out int p3, double p4 = 1E-05)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
-			_1 = null;
-			_1 = -1;
+			p2 = null;
+			p3 = -1;
 			return false;
 		}
-		_1 = ((_1 >= 0.0) ? _1 : 0.0);
-		return ConvexHull3.Create(_1, _1, out _1, out _1);
+		p4 = ((p4 >= 0.0) ? p4 : 0.0);
+		return ConvexHull3.Create(p1, p4, out p3, out p2);
 	}
 }

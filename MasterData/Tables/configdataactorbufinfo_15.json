@@ -1,5 +1,36 @@
 [
   {
+    "ID": 741028043,
+    "LifeTime": -1,
+    "FuncType": "BufFuncType_AttachBufOrConvert2SrcActorAfterCastSkill",
+    "FuncParams": [
+      741028007,
+      2,
+      6,
+      741028008,
+      0
+    ],
+    "ActiveCondIds": [
+      1101,
+      507,
+      1965,
+      509
+    ],
+    "AttachChildBuffs": [
+      741028026
+    ],
+    "IgnoreDead": true,
+    "ReplaceRule": "ReplaceRule_OverlapBySrc",
+    "OverlapMax": 99,
+    "LevelMax": 1,
+    "LevelPropertiesMulti": 10000,
+    "Categories": [
+      "BufCategory_None"
+    ],
+    "CanBePreventDisperse": true,
+    "TriggerBehaviorType": "TriggerBehaviorType_None"
+  },
+  {
     "ID": 741028044,
     "LifeTime": -1,
     "FuncType": "BufFuncType_Pack",
@@ -4654,34 +4685,6 @@
       1101,
       1052,
       1063
-    ],
-    "ReplaceRule": "ReplaceRule_Refresh",
-    "LevelMax": 1,
-    "LevelPropertiesMulti": 10000,
-    "Categories": [
-      "BufCategory_None"
-    ],
-    "CanBePreventDisperse": true,
-    "TriggerTimes": 1,
-    "TriggerBehaviorId": 600000011,
-    "TriggerBehaviorType": "TriggerBehaviorType_Skill",
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/EXSkill_1239.png@EXSkill_1239",
-    "NameDescStrKey": "ST:133332"
-  },
-  {
-    "ID": 741031093,
-    "LifeTime": -1,
-    "FuncType": "BufFuncType_AttachBufAfterCastSkill",
-    "FuncParams": [
-      0,
-      1,
-      -1,
-      741031043,
-      3
-    ],
-    "ActiveCondIds": [
-      1101,
-      1053
     ],
     "ReplaceRule": "ReplaceRule_Refresh",
     "LevelMax": 1,

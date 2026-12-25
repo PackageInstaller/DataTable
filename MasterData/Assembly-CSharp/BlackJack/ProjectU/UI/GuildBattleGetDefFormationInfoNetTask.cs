@@ -9,9 +9,9 @@ public class GuildBattleGetDefFormationInfoNetTask : NetWorkTaskBase
 {
 	private ulong m_targetGuildId;
 
-	public GuildBattleGetDefFormationInfoNetTask(ulong _1)
+	public GuildBattleGetDefFormationInfoNetTask(ulong p1)
 	{
-		m_targetGuildId = _1;
+		m_targetGuildId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -42,9 +42,9 @@ public class GuildBattleGetDefFormationInfoNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	private void OnGetInfoAck(int _1, ulong _1, GuildBattleAttackIndexInfo _1, List<GuildBattleDefFormationSimpleInfo> _1)
+	private void OnGetInfoAck(int p1, ulong p2, GuildBattleAttackIndexInfo p3, List<GuildBattleDefFormationSimpleInfo> p4)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 }

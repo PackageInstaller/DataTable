@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class AutoBattleNotRecommendMsgBoxUITask(string _1) : UITask(_1)
+public class AutoBattleNotRecommendMsgBoxUITask(string p1) : UITask(p1)
 {
 	private AutoBattleNotRecommendMsgBoxUIController m_mainUiController;
 
@@ -39,11 +39,11 @@ public class AutoBattleNotRecommendMsgBoxUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static AutoBattleNotRecommendMsgBoxUITask StartUITask(UIIntent _1, BattleAutoPlayType _1)
+	public static AutoBattleNotRecommendMsgBoxUITask StartUITask(UIIntent p1, BattleAutoPlayType p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(AutoBattleNotRecommendMsgBoxUITask).Name);
-		uIIntentReturnable.SetParam("BattleAutoPlayTypeKey", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is AutoBattleNotRecommendMsgBoxUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(AutoBattleNotRecommendMsgBoxUITask).Name);
+		uIIntentReturnable.SetParam("BattleAutoPlayTypeKey", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is AutoBattleNotRecommendMsgBoxUITask result))
 		{
 			Debug.LogError("start AutoBattleNotRecommendMsgBoxUITask error! ");
 			return null;
@@ -76,7 +76,7 @@ public class AutoBattleNotRecommendMsgBoxUITask(string _1) : UITask(_1)
 		try
 		{
 			m_mainUiController.SetTipsUI(uIIntentReturnable.GetStructParam<BattleAutoPlayType>("BattleAutoPlayTypeKey"));
-			PlayUIProcess(m_mainUiController.ShowMainUI(_1: true));
+			PlayUIProcess(m_mainUiController.ShowMainUI(p1: true));
 		}
 		catch (Exception ex)
 		{
@@ -84,32 +84,32 @@ public class AutoBattleNotRecommendMsgBoxUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnBGButtonClick(UIControllerBase _1)
+	private void OnBGButtonClick(UIControllerBase p1)
 	{
 		CloseInternal();
 	}
 
-	private void OnOKButtonClick(UIControllerBase _1)
+	private void OnOKButtonClick(UIControllerBase p1)
 	{
 		CloseInternal(() =>
 		{
-			Singleton<EventManager>.Instance._0024wNb(EventID.Battle_SetAutoState, true, true);
+			Singleton<EventManager>.Instance._0024cOb(EventID.Battle_SetAutoState, p2: true, p3: true);
 		});
 	}
 
-	private void OnCancelButtonClick(UIControllerBase _1)
+	private void OnCancelButtonClick(UIControllerBase p1)
 	{
 		CloseInternal();
 	}
 
-	private void CloseInternal(Action _1 = null)
+	private void CloseInternal(Action p1 = null)
 	{
-		PlayUIProcess(m_mainUiController.ShowMainUI(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUiController.ShowMainUI(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

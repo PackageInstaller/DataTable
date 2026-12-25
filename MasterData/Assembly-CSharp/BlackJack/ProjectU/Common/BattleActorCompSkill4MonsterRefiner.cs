@@ -9,73 +9,73 @@ public class BattleActorCompSkill4MonsterRefiner : BattleActorCompSkill4Char
 
 	protected MonsterRefinerDiscoverCtx m_discoverCtx;
 
-	public BattleActorCompSkill4MonsterRefiner(IBattleActorCompOwner _1)
-		: base(_1)
+	public BattleActorCompSkill4MonsterRefiner(IBattleActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override ActorSkillBase _0024BHC(int _1)
+	public override ActorSkillBase _0024XiC(int p1)
 	{
-		_0024TX(_1);
-		return _0024tX(_1);
+		_0024wX(p1);
+		return _0024VX(p1);
 	}
 
-	private ActorSkillBase _0024tX(int _1)
+	private ActorSkillBase _0024VX(int p1)
 	{
-		ActorSkillBase actorSkillBase = _0024thC(_1);
+		ActorSkillBase actorSkillBase = _0024piC(p1);
 		if (actorSkillBase == null)
 		{
-			actorSkillBase = ActorSkillFactory._0024xfA(_1, m_owner._0024usC());
+			actorSkillBase = ActorSkillFactory._0024CFA(p1, m_owner._0024StC());
 			if (actorSkillBase != null)
 			{
-				_0024Vx(actorSkillBase);
+				_0024yx(actorSkillBase);
 			}
 		}
 		return actorSkillBase;
 	}
 
-	private void _0024TX(int _1)
+	private void _0024wX(int p1)
 	{
-		if (m_spellEffectSkill == null || m_spellEffectSkill._0024XsC() != _1)
+		if (m_spellEffectSkill == null || m_spellEffectSkill._0024wtC() != p1)
 		{
-			ActorSkillBase actorSkillBase = _0024thC(_1);
+			ActorSkillBase actorSkillBase = _0024piC(p1);
 			if (actorSkillBase != null)
 			{
-				_0024wx(actorSkillBase);
+				_0024Yx(actorSkillBase);
 			}
 		}
 	}
 
-	public override void _0024cHC(int _1)
+	public override void _0024yiC(int p1)
 	{
 	}
 
-	public void _0024uX(int _1)
+	public void _0024WX(int p1)
 	{
-		if (m_spellEffectSkill == null || m_spellEffectSkill._0024XsC() != _1)
+		if (m_spellEffectSkill == null || m_spellEffectSkill._0024wtC() != p1)
 		{
-			m_spellEffectSkill = _0024BHC(_1);
+			m_spellEffectSkill = _0024XiC(p1);
 		}
 	}
 
-	public ActorSkillBase _0024UX()
+	public ActorSkillBase _0024xX()
 	{
 		return m_spellEffectSkill;
 	}
 
-	public void _0024vX(int _1)
+	public void _0024XX(int p1)
 	{
 		m_discoverCtx = new MonsterRefinerDiscoverCtx();
-		m_discoverCtx.m_effectId = _1;
-		m_discoverCtx.m_randomSeed = m_owner._0024qsC()._0024Pfd(int.MaxValue);
+		m_discoverCtx.m_effectId = p1;
+		m_discoverCtx.m_randomSeed = m_owner._0024OtC()._0024Rgd(int.MaxValue);
 	}
 
-	public bool _0024VX()
+	public bool _0024yX()
 	{
 		return m_discoverCtx != null;
 	}
 
-	public int _0024wX()
+	public int _0024YX()
 	{
 		if (m_discoverCtx != null)
 		{
@@ -84,22 +84,22 @@ public class BattleActorCompSkill4MonsterRefiner : BattleActorCompSkill4Char
 		return 0;
 	}
 
-	public void _0024WX()
+	public void _0024zX()
 	{
 		if (m_discoverCtx != null)
 		{
-			m_discoverCtx.m_randomSeed = m_owner._0024qsC()._0024Pfd(int.MaxValue);
+			m_discoverCtx.m_randomSeed = m_owner._0024OtC()._0024Rgd(int.MaxValue);
 		}
 	}
 
-	public List<int> _0024xX()
+	public List<int> _0024ZX()
 	{
 		if (m_discoverCtx == null)
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
 		}
-		ControllerId controllerId = m_owner._0024rsC()._0024GFC()._0024oHA();
+		ControllerId p = m_owner._0024PtC()._0024cGC()._0024CiA();
 		ConfigDataSouShenEffectInfo configDataSouShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataSouShenEffectInfo(m_discoverCtx.m_effectId);
-		return m_owner._0024qsC()._0024DDd(controllerId, m_discoverCtx.m_randomSeed, configDataSouShenEffectInfo);
+		return m_owner._0024OtC()._0024FEd(p, m_discoverCtx.m_randomSeed, configDataSouShenEffectInfo);
 	}
 }

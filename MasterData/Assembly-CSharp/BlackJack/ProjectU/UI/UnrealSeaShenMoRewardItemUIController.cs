@@ -32,13 +32,13 @@ public class UnrealSeaShenMoRewardItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItem(ItemInfo _1, bool _1)
+	public void UpdateItem(ItemInfo p1, bool p2)
 	{
-		m_itemInfo = _1;
+		m_itemInfo = p1;
 		if (m_itemCtrl != null)
 		{
-			m_itemCtrl.SetItemInfo(_1);
+			m_itemCtrl.SetItemInfo(p1);
 		}
-		m_getObj.SetActiveSafely(_1);
+		m_getObj.SetActiveSafely(p2);
 	}
 }

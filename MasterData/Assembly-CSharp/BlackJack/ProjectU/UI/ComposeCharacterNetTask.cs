@@ -7,10 +7,10 @@ public class ComposeCharacterNetTask : NetWorkTaskBase
 {
 	private int m_charId;
 
-	public ComposeCharacterNetTask(int _1)
-		: base(10f, true, false)
+	public ComposeCharacterNetTask(int p1)
+		: base(10f, p2: true, p3: false)
 	{
-		m_charId = _1;
+		m_charId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -31,10 +31,10 @@ public class ComposeCharacterNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnComposeCharacter(int _1, int _1)
+	private void OnComposeCharacter(int p1, int p2)
 	{
-		Result = _1;
-		m_charId = _1;
+		Result = p1;
+		m_charId = p2;
 		Stop();
 	}
 

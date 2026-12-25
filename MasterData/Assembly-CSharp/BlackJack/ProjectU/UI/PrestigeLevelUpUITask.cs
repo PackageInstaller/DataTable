@@ -43,14 +43,14 @@ public class PrestigeLevelUpUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PrestigeLevelUpUITask StartTask(ConfigDataDistrictInfo _1, PrestigeLevel _1, PrestigeLevel _1, Action _1)
+	public static PrestigeLevelUpUITask StartTask(ConfigDataDistrictInfo p1, PrestigeLevel p2, PrestigeLevel p3, Action p4)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(PrestigeLevelUpUITask).Name);
-		uIIntentCustom.SetParam("districtInfo", _1);
-		uIIntentCustom.SetParam("prePrestigeLevel", _1);
-		uIIntentCustom.SetParam("curPrestigeLevel", _1);
-		uIIntentCustom.SetParam("actionOnEnd", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is PrestigeLevelUpUITask result))
+		uIIntentCustom.SetParam("districtInfo", p1);
+		uIIntentCustom.SetParam("prePrestigeLevel", p2);
+		uIIntentCustom.SetParam("curPrestigeLevel", p3);
+		uIIntentCustom.SetParam("actionOnEnd", p4);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is PrestigeLevelUpUITask result))
 		{
 			Debug.LogError("start PrestigeLevelUpUITask error! ");
 			return null;
@@ -58,30 +58,30 @@ public class PrestigeLevelUpUITask : UITask
 		return result;
 	}
 
-	public PrestigeLevelUpUITask(string _1)
-		: base(_1)
+	public PrestigeLevelUpUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_districtInfo = _1.GetClassParam<ConfigDataDistrictInfo>("districtInfo");
-		m_prePrestigeLevel = _1.GetStructParam<PrestigeLevel>("prePrestigeLevel");
-		m_curPrestigeLevel = _1.GetStructParam<PrestigeLevel>("curPrestigeLevel");
-		m_actionOnEnd = _1.GetClassParam<Action>("actionOnEnd");
+		m_districtInfo = p1.GetClassParam<ConfigDataDistrictInfo>("districtInfo");
+		m_prePrestigeLevel = p1.GetStructParam<PrestigeLevel>("prePrestigeLevel");
+		m_curPrestigeLevel = p1.GetStructParam<PrestigeLevel>("curPrestigeLevel");
+		m_actionOnEnd = p1.GetClassParam<Action>("actionOnEnd");
 	}
 
 	protected override void InitAllUIControllers()

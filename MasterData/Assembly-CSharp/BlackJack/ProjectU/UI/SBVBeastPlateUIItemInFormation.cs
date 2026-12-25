@@ -49,10 +49,10 @@ public class SBVBeastPlateUIItemInFormation : UIControllerBase
 		};
 	}
 
-	public void RefreshUI(SBSectHuanShouPrefabInstance _1)
+	public void RefreshUI(SBSectHuanShouPrefabInstance p1)
 	{
-		m_huanShouPrefabInstance = _1;
-		List<SBSectHuanShouCrystalInstance> list = m_huanShouPrefabInstance._0024Rme();
+		m_huanShouPrefabInstance = p1;
+		List<SBSectHuanShouCrystalInstance> list = m_huanShouPrefabInstance._0024GNe();
 		for (int i = 0; i < m_beasPlateSlotList.Count; i++)
 		{
 			m_beasPlateSlotList.get_Item(i).RefreshUI(list.get_Item(i));

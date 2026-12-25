@@ -40,33 +40,33 @@ public class ArenaActionOrderController : UIControllerBase, IBeginDragHandler, I
 
 	public event Action<PointerEventData> EventOnDrop;
 
-	public void Initialize(int _1)
+	public void Initialize(int p1)
 	{
-		Index = _1;
+		Index = p1;
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		CharId = _1;
+		CharId = p1;
 		CharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(CharId);
 		if (CharacterInfo != null)
 		{
-			UIUtility.SetSmallHeadIcon(m_heroImage, m_rarityImage, _1);
-			ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-			m_rectTransform.SetActiveSafely(_1: true);
+			UIUtility.SetSmallHeadIcon(m_heroImage, m_rarityImage, p1);
+			ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
+			m_rectTransform.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_rectTransform.SetActiveSafely(_1: false);
+			m_rectTransform.SetActiveSafely(p2: false);
 		}
 	}
 
 	public void Hide()
 	{
-		m_rectTransform.SetActiveSafely(_1: false);
+		m_rectTransform.SetActiveSafely(p2: false);
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
 		if (m_button != null)
 		{
@@ -74,11 +74,11 @@ public class ArenaActionOrderController : UIControllerBase, IBeginDragHandler, I
 		}
 		if (CharId != 0 && EventOnBeginDrag != null)
 		{
-			EventOnBeginDrag(this, _1);
+			EventOnBeginDrag(this, p1);
 		}
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		if (m_button != null)
 		{
@@ -86,23 +86,23 @@ public class ArenaActionOrderController : UIControllerBase, IBeginDragHandler, I
 		}
 		if (CharId != 0 && EventOnEndDrag != null)
 		{
-			EventOnEndDrag(this, _1);
+			EventOnEndDrag(this, p1);
 		}
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 		if (CharId != 0 && EventOnDrag != null)
 		{
-			EventOnDrag(_1);
+			EventOnDrag(p1);
 		}
 	}
 
-	public void OnDrop(PointerEventData _1)
+	public void OnDrop(PointerEventData p1)
 	{
 		if (CharId != 0 && EventOnDrop != null)
 		{
-			EventOnDrop(_1);
+			EventOnDrop(p1);
 		}
 	}
 }

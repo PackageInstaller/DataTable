@@ -7,14 +7,14 @@ public class GDTribulationMapStartPathPointType2UIController : GDTribulationMapP
 {
 	public event Action EventOnStartButtonClick;
 
-	public override void Init(int _1, JianghuStoryMapPathPointParam _1, GameObject _1, Vector3 _1)
+	public override void Init(int p1, JianghuStoryMapPathPointParam p2, GameObject p3, Vector3 p4)
 	{
-		base.Init(_1, _1, _1, _1);
+		base.Init(p1, p2, p3, p4);
 	}
 
 	protected override void UpdatePathPointState()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		m_pathStateCtrl.SetToUIStateExtra("None");
 		m_signStateCtrl.SetToUIStateExtra("None");
 	}

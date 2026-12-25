@@ -51,15 +51,15 @@ public class FaBaoItemUIController : UIControllerBase
 
 	public event Action<FaBaoItemUIController> EventOnClick;
 
-	public void ShowItem(ConfigDataFaBaoInfo _1)
+	public void ShowItem(ConfigDataFaBaoInfo p1)
 	{
-		ConfFaBaoInfo = _1;
-		m_faBaoActor = GameStaticVar.gamePlayer._0024WsD(_1.ID) as FaBaoActor;
-		IsUnlock = m_faBaoActor != null && m_faBaoActor._0024SNC();
+		ConfFaBaoInfo = p1;
+		m_faBaoActor = GameStaticVar.gamePlayer._0024YtD(p1.ID) as FaBaoActor;
+		IsUnlock = m_faBaoActor != null && m_faBaoActor._0024rOC();
 		m_isSel = false;
 		ShowInternal();
-		m_redCmp._0024Gpb(0, _1.ID.ToString());
-		m_redCmp._0024Fpb();
+		m_redCmp._0024oPb(0, p1.ID.ToString());
+		m_redCmp._0024nPb();
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -67,38 +67,38 @@ public class FaBaoItemUIController : UIControllerBase
 		m_btn.onClick.AddListener(OnClick);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_imageSelected.SetActiveSafely(_1);
-		m_isSel = _1;
+		m_imageSelected.SetActiveSafely(p1);
+		m_isSel = p1;
 		ShowIcon();
 	}
 
 	private void ShowIcon()
 	{
-		string text = ConfFaBaoInfo.Icon;
+		string p = ConfFaBaoInfo.Icon;
 		if (IsUnlock)
 		{
-			text = (m_isSel ? ConfFaBaoInfo.SelIcon : ConfFaBaoInfo.Icon);
+			p = (m_isSel ? ConfFaBaoInfo.SelIcon : ConfFaBaoInfo.Icon);
 		}
-		m_imageGray.sprite = AssetUtility.GetSprite(text);
-		m_imageBG.sprite = AssetUtility.GetSprite(text);
+		m_imageGray.sprite = AssetUtility.GetSprite(p);
+		m_imageBG.sprite = AssetUtility.GetSprite(p);
 	}
 
 	private void ShowInternal()
 	{
 		m_panelState.SetToUIStateExtra(IsUnlock ? "Normal" : "Lock");
-		m_nameText.text = ConfigDataUtils._0024MGb(ConfFaBaoInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(ConfFaBaoInfo.NameStrKey);
 		ShowIcon();
-		m_fire.SetActiveSafely(_1: false);
+		m_fire.SetActiveSafely(p2: false);
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)ConfFaBaoInfo.ActorSign);
 		if (configDataActorSignInfo != null && ConfFaBaoInfo.ActorSign != ActorSign.ActorSign_None)
 		{
-			m_fire.SetActiveSafely(_1: true);
+			m_fire.SetActiveSafely(p2: true);
 			m_fire.sprite = AssetUtility.GetSprite(configDataActorSignInfo.SmallRectIconPath);
 		}
-		SetSelect(_1: false);
-		m_text.text = UIUtility.GetComplexChineseNumber(m_faBaoActor._0024sNC());
+		SetSelect(p1: false);
+		m_text.text = UIUtility.GetComplexChineseNumber(m_faBaoActor._0024QOC());
 		m_faBaoLevel.SetActiveSafely(IsUnlock);
 	}
 

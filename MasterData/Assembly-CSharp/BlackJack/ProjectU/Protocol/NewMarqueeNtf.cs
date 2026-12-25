@@ -44,11 +44,11 @@ public sealed class NewMarqueeNtf : IMessage<NewMarqueeNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public NewMarqueeNtf(NewMarqueeNtf _1)
+	public NewMarqueeNtf(NewMarqueeNtf p1)
 		: this()
 	{
-		MarqueueInfo_ = ((_1.MarqueueInfo_ != null) ? _1.MarqueueInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MarqueueInfo_ = ((p1.MarqueueInfo_ != null) ? p1.MarqueueInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class NewMarqueeNtf : IMessage<NewMarqueeNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as NewMarqueeNtf);
+		return Equals(p1 as NewMarqueeNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(NewMarqueeNtf _1)
+	public bool Equals(NewMarqueeNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(MarqueueInfo, _1.MarqueueInfo))
+		if (!object.Equals(MarqueueInfo, p1.MarqueueInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class NewMarqueeNtf : IMessage<NewMarqueeNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MarqueueInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(MarqueueInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(MarqueueInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class NewMarqueeNtf : IMessage<NewMarqueeNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(NewMarqueeNtf _1)
+	public void MergeFrom(NewMarqueeNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.MarqueueInfo_ != null)
+		if (p1.MarqueueInfo_ != null)
 		{
 			if (MarqueueInfo_ == null)
 			{
 				MarqueueInfo_ = new ProMarquee();
 			}
-			MarqueueInfo.MergeFrom(_1.MarqueueInfo);
+			MarqueueInfo.MergeFrom(p1.MarqueueInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (MarqueueInfo_ == null)
 			{
 				MarqueueInfo_ = new ProMarquee();
 			}
-			_1.ReadMessage(MarqueueInfo_);
+			p1.ReadMessage(MarqueueInfo_);
 		}
 	}
 }

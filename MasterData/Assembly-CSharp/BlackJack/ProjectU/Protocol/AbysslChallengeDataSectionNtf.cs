@@ -157,19 +157,19 @@ public sealed class AbysslChallengeDataSectionNtf : IMessage<AbysslChallengeData
 	}
 
 	[DebuggerNonUserCode]
-	public AbysslChallengeDataSectionNtf(AbysslChallengeDataSectionNtf _1)
+	public AbysslChallengeDataSectionNtf(AbysslChallengeDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		LevelInfos_ = _1.LevelInfos_.Clone();
-		SweepAvailableCount_ = _1.SweepAvailableCount_;
-		CurRoundInfo_ = ((_1.CurRoundInfo_ != null) ? _1.CurRoundInfo_.Clone() : null);
-		NewHardSweepStage_ = _1.NewHardSweepStage_;
-		RankIndex_ = _1.RankIndex_;
-		IsNewHard_ = _1.IsNewHard_;
-		RankLs_ = _1.RankLs_.Clone();
-		Boss2RankP1_ = _1.Boss2RankP1_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		LevelInfos_ = p1.LevelInfos_.Clone();
+		SweepAvailableCount_ = p1.SweepAvailableCount_;
+		CurRoundInfo_ = ((p1.CurRoundInfo_ != null) ? p1.CurRoundInfo_.Clone() : null);
+		NewHardSweepStage_ = p1.NewHardSweepStage_;
+		RankIndex_ = p1.RankIndex_;
+		IsNewHard_ = p1.IsNewHard_;
+		RankLs_ = p1.RankLs_.Clone();
+		Boss2RankP1_ = p1.Boss2RankP1_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -179,59 +179,59 @@ public sealed class AbysslChallengeDataSectionNtf : IMessage<AbysslChallengeData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as AbysslChallengeDataSectionNtf);
+		return Equals(p1 as AbysslChallengeDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(AbysslChallengeDataSectionNtf _1)
+	public bool Equals(AbysslChallengeDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!LevelInfos_.Equals(_1.LevelInfos_))
+		if (!LevelInfos_.Equals(p1.LevelInfos_))
 		{
 			return false;
 		}
-		if (SweepAvailableCount != _1.SweepAvailableCount)
+		if (SweepAvailableCount != p1.SweepAvailableCount)
 		{
 			return false;
 		}
-		if (!object.Equals(CurRoundInfo, _1.CurRoundInfo))
+		if (!object.Equals(CurRoundInfo, p1.CurRoundInfo))
 		{
 			return false;
 		}
-		if (NewHardSweepStage != _1.NewHardSweepStage)
+		if (NewHardSweepStage != p1.NewHardSweepStage)
 		{
 			return false;
 		}
-		if (RankIndex != _1.RankIndex)
+		if (RankIndex != p1.RankIndex)
 		{
 			return false;
 		}
-		if (IsNewHard != _1.IsNewHard)
+		if (IsNewHard != p1.IsNewHard)
 		{
 			return false;
 		}
-		if (!RankLs_.Equals(_1.RankLs_))
+		if (!RankLs_.Equals(p1.RankLs_))
 		{
 			return false;
 		}
-		if (!Boss2RankP1.Equals(_1.Boss2RankP1))
+		if (!Boss2RankP1.Equals(p1.Boss2RankP1))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -279,44 +279,44 @@ public sealed class AbysslChallengeDataSectionNtf : IMessage<AbysslChallengeData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		LevelInfos_.WriteTo(_1, _repeated_LevelInfos_codec);
+		LevelInfos_.WriteTo(p1, _repeated_LevelInfos_codec);
 		if (SweepAvailableCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SweepAvailableCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SweepAvailableCount);
 		}
 		if (CurRoundInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(CurRoundInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(CurRoundInfo);
 		}
 		if (NewHardSweepStage != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(NewHardSweepStage);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(NewHardSweepStage);
 		}
 		if (RankIndex != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(RankIndex);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(RankIndex);
 		}
 		if (IsNewHard)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsNewHard);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsNewHard);
 		}
-		RankLs_.WriteTo(_1, _repeated_RankLs_codec);
-		Boss2RankP1_.WriteTo(_1, _map_Boss2RankP1_codec);
+		RankLs_.WriteTo(p1, _repeated_RankLs_codec);
+		Boss2RankP1_.WriteTo(p1, _map_Boss2RankP1_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -359,88 +359,88 @@ public sealed class AbysslChallengeDataSectionNtf : IMessage<AbysslChallengeData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(AbysslChallengeDataSectionNtf _1)
+	public void MergeFrom(AbysslChallengeDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		LevelInfos_.Add(_1.LevelInfos_);
-		if (_1.SweepAvailableCount != 0)
+		LevelInfos_.Add(p1.LevelInfos_);
+		if (p1.SweepAvailableCount != 0)
 		{
-			SweepAvailableCount = _1.SweepAvailableCount;
+			SweepAvailableCount = p1.SweepAvailableCount;
 		}
-		if (_1.CurRoundInfo_ != null)
+		if (p1.CurRoundInfo_ != null)
 		{
 			if (CurRoundInfo_ == null)
 			{
 				CurRoundInfo_ = new ProAbyssChallengeCurRoundInfo();
 			}
-			CurRoundInfo.MergeFrom(_1.CurRoundInfo);
+			CurRoundInfo.MergeFrom(p1.CurRoundInfo);
 		}
-		if (_1.NewHardSweepStage != 0)
+		if (p1.NewHardSweepStage != 0)
 		{
-			NewHardSweepStage = _1.NewHardSweepStage;
+			NewHardSweepStage = p1.NewHardSweepStage;
 		}
-		if (_1.RankIndex != 0)
+		if (p1.RankIndex != 0)
 		{
-			RankIndex = _1.RankIndex;
+			RankIndex = p1.RankIndex;
 		}
-		if (_1.IsNewHard)
+		if (p1.IsNewHard)
 		{
-			IsNewHard = _1.IsNewHard;
+			IsNewHard = p1.IsNewHard;
 		}
-		RankLs_.Add(_1.RankLs_);
-		Boss2RankP1_.Add(_1.Boss2RankP1_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		RankLs_.Add(p1.RankLs_);
+		Boss2RankP1_.Add(p1.Boss2RankP1_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				LevelInfos_.AddEntriesFrom(_1, _repeated_LevelInfos_codec);
+				LevelInfos_.AddEntriesFrom(p1, _repeated_LevelInfos_codec);
 				break;
 			case 24u:
-				SweepAvailableCount = _1.ReadInt32();
+				SweepAvailableCount = p1.ReadInt32();
 				break;
 			case 34u:
 				if (CurRoundInfo_ == null)
 				{
 					CurRoundInfo_ = new ProAbyssChallengeCurRoundInfo();
 				}
-				_1.ReadMessage(CurRoundInfo_);
+				p1.ReadMessage(CurRoundInfo_);
 				break;
 			case 40u:
-				NewHardSweepStage = _1.ReadInt32();
+				NewHardSweepStage = p1.ReadInt32();
 				break;
 			case 48u:
-				RankIndex = _1.ReadInt32();
+				RankIndex = p1.ReadInt32();
 				break;
 			case 56u:
-				IsNewHard = _1.ReadBool();
+				IsNewHard = p1.ReadBool();
 				break;
 			case 64u:
 			case 66u:
-				RankLs_.AddEntriesFrom(_1, _repeated_RankLs_codec);
+				RankLs_.AddEntriesFrom(p1, _repeated_RankLs_codec);
 				break;
 			case 74u:
-				Boss2RankP1_.AddEntriesFrom(_1, _map_Boss2RankP1_codec);
+				Boss2RankP1_.AddEntriesFrom(p1, _map_Boss2RankP1_codec);
 				break;
 			}
 		}

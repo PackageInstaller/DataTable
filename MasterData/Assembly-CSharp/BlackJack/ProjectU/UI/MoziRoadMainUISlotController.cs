@@ -45,28 +45,28 @@ public class MoziRoadMainUISlotController : UIControllerBase
 		SetButtonClickListener("m_slotBtn", OnSlotBtnClick);
 	}
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		m_index = _1;
+		m_index = p1;
 	}
 
-	public void SetUIState(UIState _1)
+	public void SetUIState(UIState p1)
 	{
-		m_isLock = _1 == UIState.Lock;
-		m_rootStateCtrl.SetToUIStateExtra(GetStateName(_1));
+		m_isLock = p1 == UIState.Lock;
+		m_rootStateCtrl.SetToUIStateExtra(GetStateName(p1));
 	}
 
-	public void SetIcon(string _1)
+	public void SetIcon(string p1)
 	{
-		m_iconImage.sprite = AssetUtility.GetSprite(_1);
+		m_iconImage.sprite = AssetUtility.GetSprite(p1);
 	}
 
-	public void SetRedPoint(bool _1)
+	public void SetRedPoint(bool p1)
 	{
-		m_redPointObj.SetActiveSafely(_1);
+		m_redPointObj.SetActiveSafely(p1);
 	}
 
-	private void OnSlotBtnClick(UIControllerBase _1)
+	private void OnSlotBtnClick(UIControllerBase p1)
 	{
 		if (EventOnSlotBtnClick != null)
 		{
@@ -74,9 +74,9 @@ public class MoziRoadMainUISlotController : UIControllerBase
 		}
 	}
 
-	private string GetStateName(UIState _1)
+	private string GetStateName(UIState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			UIState.Empty => "Empty", 
 			UIState.Lock => "Lock", 

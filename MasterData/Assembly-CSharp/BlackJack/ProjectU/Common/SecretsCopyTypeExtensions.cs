@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common;
 
 public static class SecretsCopyTypeExtensions
 {
-	public static GameFunctionType _0024MKb(this SecretsCopyType _1)
+	public static GameFunctionType _0024Slb(this SecretsCopyType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			SecretsCopyType.SecretsCopyType_CreateLife => GameFunctionType.GameFunctionType_CreateLife, 
 			SecretsCopyType.SecretsCopyType_SpiritLight => GameFunctionType.GameFunctionType_SpiritLight, 
@@ -16,9 +16,9 @@ public static class SecretsCopyTypeExtensions
 		};
 	}
 
-	public static BattleType _0024nKb(this SecretsCopyType _1)
+	public static BattleType _0024tlb(this SecretsCopyType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			SecretsCopyType.SecretsCopyType_CreateLife => BattleType.BattleType_SecretsCreateLife, 
 			SecretsCopyType.SecretsCopyType_SpiritLight => BattleType.BattleType_SecretsSpiritLight, 
@@ -28,9 +28,9 @@ public static class SecretsCopyTypeExtensions
 		};
 	}
 
-	public static SecretsCopyType _0024NKb(BattleType _1)
+	public static SecretsCopyType _0024Tlb(BattleType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			BattleType.BattleType_SecretsCreateLife => SecretsCopyType.SecretsCopyType_CreateLife, 
 			BattleType.BattleType_SecretsSpiritLight => SecretsCopyType.SecretsCopyType_SpiritLight, 
@@ -40,9 +40,9 @@ public static class SecretsCopyTypeExtensions
 		};
 	}
 
-	public static SecretsCopyType _0024oKb(GameFunctionType _1)
+	public static SecretsCopyType _0024ulb(GameFunctionType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			GameFunctionType.GameFunctionType_CreateLife => SecretsCopyType.SecretsCopyType_CreateLife, 
 			GameFunctionType.GameFunctionType_SpiritLight => SecretsCopyType.SecretsCopyType_SpiritLight, 

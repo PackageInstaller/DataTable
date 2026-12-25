@@ -112,15 +112,15 @@ public sealed class GuildBattleAttackFormationStartReq : IMessage<GuildBattleAtt
 	}
 
 	[DebuggerNonUserCode]
-	public GuildBattleAttackFormationStartReq(GuildBattleAttackFormationStartReq _1)
+	public GuildBattleAttackFormationStartReq(GuildBattleAttackFormationStartReq p1)
 		: this()
 	{
-		TargetGuildId_ = _1.TargetGuildId_;
-		TeamIdx_ = _1.TeamIdx_;
-		ConfigId_ = _1.ConfigId_;
-		Stage_ = _1.Stage_;
-		AttackIdx_ = _1.AttackIdx_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TargetGuildId_ = p1.TargetGuildId_;
+		TeamIdx_ = p1.TeamIdx_;
+		ConfigId_ = p1.ConfigId_;
+		Stage_ = p1.Stage_;
+		AttackIdx_ = p1.AttackIdx_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class GuildBattleAttackFormationStartReq : IMessage<GuildBattleAtt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildBattleAttackFormationStartReq);
+		return Equals(p1 as GuildBattleAttackFormationStartReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildBattleAttackFormationStartReq _1)
+	public bool Equals(GuildBattleAttackFormationStartReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TargetGuildId != _1.TargetGuildId)
+		if (TargetGuildId != p1.TargetGuildId)
 		{
 			return false;
 		}
-		if (TeamIdx != _1.TeamIdx)
+		if (TeamIdx != p1.TeamIdx)
 		{
 			return false;
 		}
-		if (ConfigId != _1.ConfigId)
+		if (ConfigId != p1.ConfigId)
 		{
 			return false;
 		}
-		if (Stage != _1.Stage)
+		if (Stage != p1.Stage)
 		{
 			return false;
 		}
-		if (AttackIdx != _1.AttackIdx)
+		if (AttackIdx != p1.AttackIdx)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class GuildBattleAttackFormationStartReq : IMessage<GuildBattleAtt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TargetGuildId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(TargetGuildId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(TargetGuildId);
 		}
 		if (TeamIdx != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TeamIdx);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TeamIdx);
 		}
 		if (ConfigId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ConfigId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ConfigId);
 		}
 		if (Stage != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Stage);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Stage);
 		}
 		if (AttackIdx != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(AttackIdx);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(AttackIdx);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class GuildBattleAttackFormationStartReq : IMessage<GuildBattleAtt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildBattleAttackFormationStartReq _1)
+	public void MergeFrom(GuildBattleAttackFormationStartReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TargetGuildId != 0L)
+			if (p1.TargetGuildId != 0L)
 			{
-				TargetGuildId = _1.TargetGuildId;
+				TargetGuildId = p1.TargetGuildId;
 			}
-			if (_1.TeamIdx != 0)
+			if (p1.TeamIdx != 0)
 			{
-				TeamIdx = _1.TeamIdx;
+				TeamIdx = p1.TeamIdx;
 			}
-			if (_1.ConfigId != 0)
+			if (p1.ConfigId != 0)
 			{
-				ConfigId = _1.ConfigId;
+				ConfigId = p1.ConfigId;
 			}
-			if (_1.Stage != 0)
+			if (p1.Stage != 0)
 			{
-				Stage = _1.Stage;
+				Stage = p1.Stage;
 			}
-			if (_1.AttackIdx != 0)
+			if (p1.AttackIdx != 0)
 			{
-				AttackIdx = _1.AttackIdx;
+				AttackIdx = p1.AttackIdx;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TargetGuildId = _1.ReadUInt64();
+				TargetGuildId = p1.ReadUInt64();
 				break;
 			case 16u:
-				TeamIdx = _1.ReadInt32();
+				TeamIdx = p1.ReadInt32();
 				break;
 			case 24u:
-				ConfigId = _1.ReadInt32();
+				ConfigId = p1.ReadInt32();
 				break;
 			case 32u:
-				Stage = _1.ReadInt32();
+				Stage = p1.ReadInt32();
 				break;
 			case 40u:
-				AttackIdx = _1.ReadInt32();
+				AttackIdx = p1.ReadInt32();
 				break;
 			}
 		}

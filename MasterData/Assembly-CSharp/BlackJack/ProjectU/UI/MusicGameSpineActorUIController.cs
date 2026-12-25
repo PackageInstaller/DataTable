@@ -33,20 +33,20 @@ public class MusicGameSpineActorUIController : UIControllerBase
 		Hide();
 	}
 
-	private float CalculateSpineTimeScale(int _1)
+	private float CalculateSpineTimeScale(int p1)
 	{
-		return 0.5f * (float)_1 / 60f;
+		return 0.5f * (float)p1 / 60f;
 	}
 
-	public void Show(int _1)
+	public void Show(int p1)
 	{
-		StartCoroutine(DoShow(_1));
+		StartCoroutine(DoShow(p1));
 	}
 
-	public IEnumerator DoShow(int _1)
+	public IEnumerator DoShow(int p1)
 	{
 		yield return new WaitForSeconds(0.25f);
-		float timeScale = CalculateSpineTimeScale(_1);
+		float timeScale = CalculateSpineTimeScale(p1);
 		m_spineLeft.gameObject.SetActive(value: true);
 		SkeletonGraphic component = m_spineLeft.GetComponent<SkeletonGraphic>();
 		if ((bool)component)

@@ -17,9 +17,9 @@ public class BattleResultBuddha : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
-		m_ourAffixIds = GameStaticVar.gamePlayer._0024uKD(m_levelId);
-		m_enemyAffixIds = GameStaticVar.gamePlayer._0024UKD(m_levelId);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(0);
+		m_ourAffixIds = GameStaticVar.gamePlayer._0024wLD(m_levelId);
+		m_enemyAffixIds = GameStaticVar.gamePlayer._0024WLD(m_levelId);
 	}
 
 	protected override bool IsLevelCompleted()
@@ -40,9 +40,9 @@ public class BattleResultBuddha : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		BuddhaBattleStartNetwork buddhaBattleStartNetwork = _1 as BuddhaBattleStartNetwork;
+		BuddhaBattleStartNetwork buddhaBattleStartNetwork = p1 as BuddhaBattleStartNetwork;
 		HandleRestartBattleNetTask(buddhaBattleStartNetwork.IsNetworkError, buddhaBattleStartNetwork.Result);
 	}
 

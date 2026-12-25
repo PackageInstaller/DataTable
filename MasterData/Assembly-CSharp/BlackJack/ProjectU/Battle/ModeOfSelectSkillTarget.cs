@@ -8,48 +8,48 @@ namespace BlackJack.ProjectU.Battle;
 
 public class ModeOfSelectSkillTarget : ModeBase
 {
-	public override void Process(BattleModeHandler _1, Grid2D _1)
+	public override void Process(BattleModeHandler p1, Grid2D p2)
 	{
-		List<BattleGridInfo4Select> list = _1.CastSkillInfo._0024jtC(_1.ActionActor._0024pTb());
-		int num = list.FindIndex((BattleGridInfo4Select battleGridInfo4Select) => Grid2D._0024bfb(battleGridInfo4Select.m_battleGrid._0024DH(), _1));
+		List<BattleGridInfo4Select> list = p1.CastSkillInfo._0024juC(p1.ActionActor._0024Wub());
+		int num = list.FindIndex((BattleGridInfo4Select battleGridInfo4Select) => Grid2D._0024hFb(battleGridInfo4Select.m_battleGrid._0024DH(), p2));
 		if (num != -1 && list.get_Item(num).m_selectable)
 		{
-			if (BattleHelper._0024Avb(_1.CastSkillInfo))
+			if (BattleHelper._0024iVb(p1.CastSkillInfo))
 			{
-				_1.SetUIState2SelectSkillSecondTarget(_1);
+				p1.SetUIState2SelectSkillSecondTarget(p2);
 			}
 			else
 			{
-				PrepareCastSkill(_1, _1);
+				PrepareCastSkill(p1, p2);
 			}
 		}
-		else if (_1.ActionActor.IsNeedExtraMove && (_1.CastSkillInfo is ActorSkillExchangePosition || _1.CastSkillInfo is ActorSkillTraction || _1.CastSkillInfo is ActorSkillAttachBufToMeAndTarget))
+		else if (p1.ActionActor.IsNeedExtraMove && (p1.CastSkillInfo is ActorSkillExchangePosition || p1.CastSkillInfo is ActorSkillTraction || p1.CastSkillInfo is ActorSkillAttachBufToMeAndTarget))
 		{
-			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1, _1: true);
+			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(p2, p2: true);
 			if (actor != null)
 			{
-				_1.SetUIState2SelectNormalActor(actor);
+				p1.SetUIState2SelectNormalActor(actor);
 			}
 			else
 			{
-				_1.SetUIState2Default();
+				p1.SetUIState2Default();
 			}
 		}
 		else
 		{
-			if (BattleHelper._0024Avb(_1.CastSkillInfo))
+			if (BattleHelper._0024iVb(p1.CastSkillInfo))
 			{
 				return;
 			}
-			BattleActorInfo actor2 = BattleActorInfoManager.Instance.GetActor(_1, _1: true);
-			if ((actor2 != null && !_1.ActionActor._0024DTb(actor2)) || (actor2 != null && !actor2.IsVisible))
+			BattleActorInfo actor2 = BattleActorInfoManager.Instance.GetActor(p2, p2: true);
+			if ((actor2 != null && !p1.ActionActor._0024lub(actor2)) || (actor2 != null && !actor2.IsVisible))
 			{
 				return;
 			}
-			if (IsSelectActor(_1, actor2, list, ref _1))
+			if (IsSelectActor(p1, actor2, list, ref p2))
 			{
-				Singleton<BattleSceneGridManager>.Instance.ShowOrHideClickGrid(_1: true, _1);
-				if (actor2.BattleActor != null && !_1.ActionActor._0024dTb(actor2))
+				Singleton<BattleSceneGridManager>.Instance.ShowOrHideClickGrid(p1: true, p2);
+				if (actor2.BattleActor != null && !p1.ActionActor._0024Kub(actor2))
 				{
 					if (TeamUtility.IsEnemyTeamNpcActorId(actor2.ActorId) || TeamUtility.IsEnemyTeamPlayerActorId(actor2.ActorId))
 					{
@@ -58,13 +58,13 @@ public class ModeOfSelectSkillTarget : ModeBase
 				}
 				else
 				{
-					PrepareCastSkill(_1, _1);
+					PrepareCastSkill(p1, p2);
 				}
 			}
 			else
 			{
-				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1.CastSkillInfo._0024XsC());
-				if (num != -1 && configDataSkillInfo != null && configDataSkillInfo.SkillEffectType == SkillEffectType.SkillEffectType_Damage && actor2 != null && (TeamUtility.IsEnemyTeamNpcActorId(actor2.ActorId) || TeamUtility.IsEnemyTeamPlayerActorId(actor2.ActorId)) && !_1.ActionActor._0024dTb(actor2))
+				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1.CastSkillInfo._0024wtC());
+				if (num != -1 && configDataSkillInfo != null && configDataSkillInfo.SkillEffectType == SkillEffectType.SkillEffectType_Damage && actor2 != null && (TeamUtility.IsEnemyTeamNpcActorId(actor2.ActorId) || TeamUtility.IsEnemyTeamPlayerActorId(actor2.ActorId)) && !p1.ActionActor._0024Kub(actor2))
 				{
 					TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ImmuneEnemySelectTip);
 				}
@@ -72,46 +72,46 @@ public class ModeOfSelectSkillTarget : ModeBase
 		}
 	}
 
-	private void PrepareCastSkill(BattleModeHandler _1, Grid2D _1)
+	private void PrepareCastSkill(BattleModeHandler p1, Grid2D p2)
 	{
-		if (_1.CastSkillInfo is ActorSkillTeleport)
+		if (p1.CastSkillInfo is ActorSkillTeleport)
 		{
-			_1.SetUIState2TeleportPosition(_1);
+			p1.SetUIState2TeleportPosition(p2);
 		}
 		else
 		{
-			_1.SetUIState2ConfirmSkill(_1);
+			p1.SetUIState2ConfirmSkill(p2);
 		}
 	}
 
-	protected bool IsSelectActor(BattleModeHandler _1, BattleActorInfo _1, List<BattleGridInfo4Select> _1, ref Grid2D _1)
+	protected bool IsSelectActor(BattleModeHandler p1, BattleActorInfo p2, List<BattleGridInfo4Select> p3, ref Grid2D p4)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return false;
 		}
-		if (_1 == null || _1.Count == 0)
+		if (p3 == null || p3.Count == 0)
 		{
 			return false;
 		}
-		BattleGrid battleGrid = Singleton<BattleManager>.Instance.curBattle._0024YwA(_1);
+		BattleGrid battleGrid = Singleton<BattleManager>.Instance.curBattle._0024SWA(p4);
 		if (battleGrid == null)
 		{
 			return false;
 		}
 		bool result = false;
-		if (_1.CastSkillInfo._0024pCA())
+		if (p1.CastSkillInfo._0024uCA())
 		{
-			if (_1.Exists((BattleGridInfo4Select battleGridInfo4Select) => battleGridInfo4Select.m_selectable && battleGridInfo4Select.m_battleGrid != null && Grid2D._0024bfb(battleGridInfo4Select.m_battleGrid._0024DH(), _1.Location)))
+			if (p3.Exists((BattleGridInfo4Select battleGridInfo4Select) => battleGridInfo4Select.m_selectable && battleGridInfo4Select.m_battleGrid != null && Grid2D._0024hFb(battleGridInfo4Select.m_battleGrid._0024DH(), p2.Location)))
 			{
 				result = true;
 			}
 		}
-		else if (_1.CharacterInfo.IsGiantism)
+		else if (p2.CharacterInfo.IsGiantism)
 		{
 			List<BattleGrid> list = new List<BattleGrid>();
 			if (battleGrid._0024NH())
@@ -125,18 +125,18 @@ public class ModeOfSelectSkillTarget : ModeBase
 				list.Add(battleGrid2);
 				list.AddRange(battleGrid2._0024LH());
 			}
-			Grid2D rawLocation = _1.ActionActor.RawLocation;
+			Grid2D rawLocation = p1.ActionActor.RawLocation;
 			int num = int.MaxValue;
 			foreach (BattleGrid item in list)
 			{
 				Grid2D gridLocation = item._0024DH();
-				if (_1.Exists((BattleGridInfo4Select battleGridInfo4Select) => battleGridInfo4Select.m_selectable && battleGridInfo4Select.m_battleGrid != null && Grid2D._0024bfb(battleGridInfo4Select.m_battleGrid._0024DH(), gridLocation)))
+				if (p3.Exists((BattleGridInfo4Select battleGridInfo4Select) => battleGridInfo4Select.m_selectable && battleGridInfo4Select.m_battleGrid != null && Grid2D._0024hFb(battleGridInfo4Select.m_battleGrid._0024DH(), gridLocation)))
 				{
-					int num2 = Grid2D._0024afb(gridLocation, rawLocation);
+					int num2 = Grid2D._0024gFb(gridLocation, rawLocation);
 					if (num2 < num)
 					{
 						num = num2;
-						_1 = gridLocation;
+						p4 = gridLocation;
 						result = true;
 					}
 				}

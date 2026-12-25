@@ -9,10 +9,10 @@ public sealed class CharacterLearnInnerForceArcaneSkillNetTask : NetWorkTaskBase
 
 	public int SkillId { get; private set; }
 
-	public CharacterLearnInnerForceArcaneSkillNetTask(int _1, int _1)
+	public CharacterLearnInnerForceArcaneSkillNetTask(int p1, int p2)
 	{
-		CharId = _1;
-		SkillId = _1;
+		CharId = p1;
+		SkillId = p2;
 		m_autoRetry = false;
 	}
 
@@ -34,9 +34,9 @@ public sealed class CharacterLearnInnerForceArcaneSkillNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnLearnInnerForceArcaneSkill(int _1, int _1, int _1)
+	private void OnLearnInnerForceArcaneSkill(int p1, int p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

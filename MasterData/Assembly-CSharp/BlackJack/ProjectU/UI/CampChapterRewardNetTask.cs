@@ -11,9 +11,9 @@ public class CampChapterRewardNetTask : NetWorkTaskBase
 
 	public List<BagItem> m_rewardItems;
 
-	public CampChapterRewardNetTask(int _1)
+	public CampChapterRewardNetTask(int p1)
 	{
-		m_chapterId = _1;
+		m_chapterId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -31,11 +31,11 @@ public class CampChapterRewardNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnReceiveWorldChapterReward(int _1, int _1, List<BagItem> _1)
+	protected void OnReceiveWorldChapterReward(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		m_chapterId = _1;
-		m_rewardItems = _1;
+		Result = p1;
+		m_chapterId = p2;
+		m_rewardItems = p3;
 		OnTransactionComplete();
 	}
 

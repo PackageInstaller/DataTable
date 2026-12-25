@@ -26,7 +26,7 @@ public class WorldMapStepActionBattle : WorldMapStepActionBase
 		switch (battleType)
 		{
 		case BattleType.BattleType_Rift:
-			m_happeningManager.StartRiftAttackNetTask(happening.m_riftSectionInfo, delegate
+			m_happeningManager.StartRiftAttackNetTask(happening.m_riftSectionInfo, (RiftSectionStartNetTask p1) =>
 			{
 				Singleton<BattleManager>.Instance.StartBattle(happening.m_battleSceneId);
 			});
@@ -38,7 +38,7 @@ public class WorldMapStepActionBattle : WorldMapStepActionBase
 				Debug.LogError("Happening Event Null");
 				break;
 			}
-			m_happeningManager.StartWayPointEventStartNetTask(happening.m_eventInfo.m_wayPointInfo.m_id, happening.m_eventInfo.m_eventConfInfo.ID, 0, delegate
+			m_happeningManager.StartWayPointEventStartNetTask(happening.m_eventInfo.m_wayPointInfo.m_id, happening.m_eventInfo.m_eventConfInfo.ID, 0, (WayPointEventStartNetTask p1) =>
 			{
 				Singleton<BattleManager>.Instance.StartBattle(happening.m_battleSceneId);
 			});
@@ -56,14 +56,15 @@ public class WorldMapStepActionBattle : WorldMapStepActionBase
 		case BattleType.BattleType_Crossword:
 		case BattleType.BattleType_AbysslChallengeNewHard:
 		case BattleType.BattleType_SixXuanXu:
+		case BattleType.BattleType_MajorBattleField:
 			Singleton<BattleManager>.Instance.StartBattle(happening.m_battleSceneId);
 			break;
 		case BattleType.BattleType_MoziScenario:
 		{
 			int battleSceneId5 = happening.m_battleSceneId;
-			new MoziRoadStoryBattleStartNetTask(happening.m_levelId).Send((MoziRoadStoryBattleStartNetTask moziRoadStoryBattleStartNetTask) =>
+			new MoziRoadStoryBattleStartNetTask(happening.m_levelId).Send((MoziRoadStoryBattleStartNetTask p1) =>
 			{
-				if (moziRoadStoryBattleStartNetTask.Result == 0)
+				if (p1.Result == 0)
 				{
 					Singleton<BattleManager>.Instance.StartBattle(battleSceneId5);
 				}
@@ -74,12 +75,12 @@ public class WorldMapStepActionBattle : WorldMapStepActionBase
 		{
 			int battleSceneId4 = happening.m_battleSceneId;
 			YunShanEventStartBattleNetTask yunShanEventStartBattleNetTask = new YunShanEventStartBattleNetTask(happening.m_levelId);
-			yunShanEventStartBattleNetTask.EventOnStop += (Task task) =>
+			yunShanEventStartBattleNetTask.EventOnStop += (Task p1) =>
 			{
-				YunShanEventStartBattleNetTask yunShanEventStartBattleNetTask2 = task as YunShanEventStartBattleNetTask;
+				YunShanEventStartBattleNetTask yunShanEventStartBattleNetTask2 = p1 as YunShanEventStartBattleNetTask;
 				if (yunShanEventStartBattleNetTask2.Result == 0)
 				{
-					Singleton<BattleManager>.Instance.StartBattle(battleSceneId4, false, true);
+					Singleton<BattleManager>.Instance.StartBattle(battleSceneId4, p2: false, p3: true);
 				}
 				else
 				{
@@ -92,15 +93,15 @@ public class WorldMapStepActionBattle : WorldMapStepActionBase
 		case BattleType.BattleType_FengShen:
 		{
 			int battleSceneId3 = happening.m_battleSceneId;
-			new FengShenStartBattleNetWork().Send((FengShenStartBattleNetWork fengShenStartBattleNetWork) =>
+			new FengShenStartBattleNetWork().Send((FengShenStartBattleNetWork p1) =>
 			{
-				if (fengShenStartBattleNetWork.Result == 0)
+				if (p1.Result == 0)
 				{
-					Singleton<BattleManager>.Instance.StartBattle(battleSceneId3, false, true);
+					Singleton<BattleManager>.Instance.StartBattle(battleSceneId3, p2: false, p3: true);
 				}
 				else
 				{
-					CommonUtility.ShowErroCodesStringInfoAndSpecial(fengShenStartBattleNetWork.Result);
+					CommonUtility.ShowErroCodesStringInfoAndSpecial(p1.Result);
 				}
 			});
 			break;
@@ -116,7 +117,7 @@ public class WorldMapStepActionBattle : WorldMapStepActionBase
 		case BattleType.BattleType_YunShanReview:
 		{
 			int curActivityEntryId = YunShanBigMapUIUtil.GetCurActivityEntryId();
-			m_playerContext.GamePlayer._0024JJd(battleType, curActivityEntryId);
+			m_playerContext.GamePlayer._0024LKd(battleType, curActivityEntryId);
 			Singleton<BattleManager>.Instance.StartBattleLocal(battleType, happening.m_battleSceneId);
 			break;
 		}
@@ -125,7 +126,7 @@ public class WorldMapStepActionBattle : WorldMapStepActionBase
 		{
 			bool structParam = GetStructParam<bool>("skipPreCutScene");
 			bool structParam2 = GetStructParam<bool>("skipPostCutScene");
-			Singleton<BattleManager>.Instance.StartBattle(happening.m_battleSceneId, structParam, _1: true, structParam2);
+			Singleton<BattleManager>.Instance.StartBattle(happening.m_battleSceneId, structParam, p3: true, structParam2);
 			break;
 		}
 		default:
@@ -134,9 +135,9 @@ public class WorldMapStepActionBattle : WorldMapStepActionBase
 		}
 	}
 
-	private void HandleYiJianLu(int _1, int _1)
+	private void HandleYiJianLu(int p1, int p2)
 	{
-		YiJianLuLevelStartNetTask yiJianLuLevelStartNetTask = new YiJianLuLevelStartNetTask(_1);
+		YiJianLuLevelStartNetTask yiJianLuLevelStartNetTask = new YiJianLuLevelStartNetTask(p1);
 		yiJianLuLevelStartNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is YiJianLuLevelStartNetTask { IsNetworkError: false, Result: var result } yiJianLuLevelStartNetTask2)
@@ -146,7 +147,7 @@ public class WorldMapStepActionBattle : WorldMapStepActionBase
 					ConfigDataSwordCompetitionPointInfo configDataSwordCompetitionPointInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(yiJianLuLevelStartNetTask2.LevelId);
 					if (configDataSwordCompetitionPointInfo != null && configDataSwordCompetitionPointInfo.BattleInfo != null)
 					{
-						Singleton<BattleManager>.Instance.StartBattle(configDataSwordCompetitionPointInfo.BattleInfo.BattleSceneId, false, true);
+						Singleton<BattleManager>.Instance.StartBattle(configDataSwordCompetitionPointInfo.BattleInfo.BattleSceneId, p2: false, p3: true);
 					}
 				}
 				else

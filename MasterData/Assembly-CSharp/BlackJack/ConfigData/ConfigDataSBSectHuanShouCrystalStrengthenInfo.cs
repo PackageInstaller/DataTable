@@ -90,7 +90,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalStrengthenInfo : IMessage<Con
 		return MaxLevel;
 	}
 
-	public static int GetLevelByExp(int _1)
+	public static int GetLevelByExp(int p1)
 	{
 		if (!AllHasInit)
 		{
@@ -99,7 +99,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalStrengthenInfo : IMessage<Con
 		int result = 0;
 		for (int i = 1; i <= MaxLevel; i++)
 		{
-			if (_1 < s_LevelNeedAccumulateExpDict.get_Item(i))
+			if (p1 < s_LevelNeedAccumulateExpDict.get_Item(i))
 			{
 				return result;
 			}
@@ -108,32 +108,32 @@ public sealed class ConfigDataSBSectHuanShouCrystalStrengthenInfo : IMessage<Con
 		return result;
 	}
 
-	public static int GetLevelNeedAccumulateExp(int _1)
+	public static int GetLevelNeedAccumulateExp(int p1)
 	{
 		if (!AllHasInit)
 		{
 			ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouCrystalStrengthenInfo();
 		}
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return 0;
 		}
-		if (_1 >= MaxLevel)
+		if (p1 >= MaxLevel)
 		{
 			return s_LevelNeedAccumulateExpDict.get_Item(MaxLevel);
 		}
-		return s_LevelNeedAccumulateExpDict.get_Item(_1);
+		return s_LevelNeedAccumulateExpDict.get_Item(p1);
 	}
 
-	public int GetLevelNeedExp(int _1)
+	public int GetLevelNeedExp(int p1)
 	{
 		if (!AllHasInit)
 		{
 			ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouCrystalStrengthenInfo();
 		}
-		if (s_Level2ConfDict.ContainsKey(_1))
+		if (s_Level2ConfDict.ContainsKey(p1))
 		{
-			return s_Level2ConfDict.get_Item(_1).NeedExp;
+			return s_Level2ConfDict.get_Item(p1).NeedExp;
 		}
 		return 0;
 	}
@@ -144,13 +144,13 @@ public sealed class ConfigDataSBSectHuanShouCrystalStrengthenInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSBSectHuanShouCrystalStrengthenInfo(ConfigDataSBSectHuanShouCrystalStrengthenInfo _1)
+	public ConfigDataSBSectHuanShouCrystalStrengthenInfo(ConfigDataSBSectHuanShouCrystalStrengthenInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Level_ = _1.Level_;
-		NeedExp_ = _1.NeedExp_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Level_ = p1.Level_;
+		NeedExp_ = p1.NeedExp_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,35 +160,35 @@ public sealed class ConfigDataSBSectHuanShouCrystalStrengthenInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSBSectHuanShouCrystalStrengthenInfo);
+		return Equals(p1 as ConfigDataSBSectHuanShouCrystalStrengthenInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSBSectHuanShouCrystalStrengthenInfo _1)
+	public bool Equals(ConfigDataSBSectHuanShouCrystalStrengthenInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (NeedExp != _1.NeedExp)
+		if (NeedExp != p1.NeedExp)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -221,26 +221,26 @@ public sealed class ConfigDataSBSectHuanShouCrystalStrengthenInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Level);
 		}
 		if (NeedExp != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(NeedExp);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(NeedExp);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -268,45 +268,45 @@ public sealed class ConfigDataSBSectHuanShouCrystalStrengthenInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSBSectHuanShouCrystalStrengthenInfo _1)
+	public void MergeFrom(ConfigDataSBSectHuanShouCrystalStrengthenInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.NeedExp != 0)
+			if (p1.NeedExp != 0)
 			{
-				NeedExp = _1.NeedExp;
+				NeedExp = p1.NeedExp;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 32u:
-				NeedExp = _1.ReadInt32();
+				NeedExp = p1.ReadInt32();
 				break;
 			}
 		}

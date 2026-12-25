@@ -8,10 +8,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompSimulationGame : GamePlayerCompSimulationGameBase, IGamePlayerCompSimulationGame, IGamePlayerCompSimulationGameBase, IGamePlayerComp, IGamePlayerSimulationGameBase, IGamePlayerSimulationGame
 {
-	private ISimulationGameDataContainer _0024MEb;
+	private ISimulationGameDataContainer _0024kfb;
 
-	public GamePlayerCompSimulationGame(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompSimulationGame(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -21,88 +21,88 @@ public sealed class GamePlayerCompSimulationGame : GamePlayerCompSimulationGameB
 		{
 			return false;
 		}
-		_0024MEb = _0024fQB()._0024UQd() as ISimulationGameDataContainer;
+		_0024kfb = _0024NrB()._0024WRd() as ISimulationGameDataContainer;
 		return true;
 	}
 
-	public void _0024wAD(int _1, SimulationGameOperateInfo _1)
+	public void _0024yBD(int p1, SimulationGameOperateInfo p2)
 	{
-		SimulationGameInfo simulationGameInfo = m_dcBase._0024mhE(_1);
+		SimulationGameInfo simulationGameInfo = m_dcBase._0024CIE(p1);
 		if (simulationGameInfo == null)
 		{
 			return;
 		}
-		m_dcBase._0024rhE(_1, _1.IncFamePoints, (_1.ToFameInfo > 0) ? _1.ToFameInfo : simulationGameInfo.CurFameInfo);
-		m_dcBase._0024RhE(_1, _1.InComeFromFame, _1.GiftInComes.Sum());
-		if (_1.NewUnlockActorIds.Count > 0)
+		m_dcBase._0024HIE(p1, p2.IncFamePoints, (p2.ToFameInfo > 0) ? p2.ToFameInfo : simulationGameInfo.CurFameInfo);
+		m_dcBase._0024iIE(p1, p2.InComeFromFame, p2.GiftInComes.Sum());
+		if (p2.NewUnlockActorIds.Count > 0)
 		{
-			m_dcBase._0024ShE(_1, _1.NewUnlockActorIds.ToList());
+			m_dcBase._0024jIE(p1, p2.NewUnlockActorIds.ToList());
 		}
-		foreach (KeyValuePair<int, SimulationGameTuneTitleInfo> newTuneTitle in _1.NewTuneTitles)
+		foreach (KeyValuePair<int, SimulationGameTuneTitleInfo> newTuneTitle in p2.NewTuneTitles)
 		{
-			m_dcBase._0024shE(_1, newTuneTitle.Value);
+			m_dcBase._0024IIE(p1, newTuneTitle.Value);
 		}
-		foreach (int newUnlockCommentId in _1.NewUnlockCommentIds)
+		foreach (int newUnlockCommentId in p2.NewUnlockCommentIds)
 		{
-			m_dcBase._0024thE(_1, newUnlockCommentId);
+			m_dcBase._0024JIE(p1, newUnlockCommentId);
 		}
-		if (_1.PlayedTuneTitleIds != null && _1.PlayedTuneTitleIds.Count > 0)
+		if (p2.PlayedTuneTitleIds != null && p2.PlayedTuneTitleIds.Count > 0)
 		{
-			m_dcBase._0024ThE(_1, _1.PlayedTuneTitleIds.ToList());
+			m_dcBase._0024kIE(p1, p2.PlayedTuneTitleIds.ToList());
 		}
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.SimulationOperate, _1, _1._0024aLb());
-		m_compPipeBase._0024QsD(gameEventDefault);
-		_0024zAD(_1, _1.GiftInComes, out var _2);
-		_1.GiftHeadsRT = _2;
+		GameEventDefault p3 = new GameEventDefault(GameEventIdDefine.SimulationOperate, p1, p2._0024gmb());
+		m_compPipeBase._0024StD(p3);
+		_0024bcD(p1, p2.GiftInComes, out var p4);
+		p2.GiftHeadsRT = p4;
 	}
 
-	public void _0024WAD(int _1, int _1, List<int> _1, bool _1)
+	public void _0024YBD(int p1, int p2, List<int> p3, bool p4)
 	{
-		m_dcBase._0024phE(_1, _1, _1, _1);
+		m_dcBase._0024FIE(p1, p2, p3, p4);
 	}
 
-	public void _0024xAD(int _1, int _1)
+	public void _0024zBD(int p1, int p2)
 	{
-		SimulationGameInfo simulationGameInfo = m_dcBase._0024mhE(_1);
+		SimulationGameInfo simulationGameInfo = m_dcBase._0024CIE(p1);
 		if (simulationGameInfo != null)
 		{
 			int recruitCost = simulationGameInfo.Conf.GetRecruitCost(simulationGameInfo.RecuritActorIds.Count + 1);
-			m_dcBase._0024PhE(_1, _1, recruitCost);
-			GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.SimulationRecuitActor, _1, _1);
-			m_compPipeBase._0024QsD(gameEventDefault);
+			m_dcBase._0024gIE(p1, p2, recruitCost);
+			GameEventDefault p3 = new GameEventDefault(GameEventIdDefine.SimulationRecuitActor, p1, p2);
+			m_compPipeBase._0024StD(p3);
 		}
 	}
 
-	public void _0024XAD(int _1, int _1, int _1)
+	public void _0024ZBD(int p1, int p2, int p3)
 	{
-		SimulationGameInfo simulationGameInfo = m_dcBase._0024mhE(_1);
+		SimulationGameInfo simulationGameInfo = m_dcBase._0024CIE(p1);
 		if (simulationGameInfo != null)
 		{
-			SimulationGameHallTechInfo simulationGameHallTechInfo = simulationGameInfo.HallTechs.get_Item(_1);
-			ConfigDataSimulationGameHallTechInfo nextLevel = ConfigDataSimulationGameHallTechInfo.GetNextLevel(_1, simulationGameHallTechInfo.Level);
-			m_dcBase._0024qhE(_1, _1, _1, nextLevel.ConsumeInCome);
+			SimulationGameHallTechInfo simulationGameHallTechInfo = simulationGameInfo.HallTechs.get_Item(p2);
+			ConfigDataSimulationGameHallTechInfo nextLevel = ConfigDataSimulationGameHallTechInfo.GetNextLevel(p2, simulationGameHallTechInfo.Level);
+			m_dcBase._0024GIE(p1, p2, p3, nextLevel.ConsumeInCome);
 		}
 	}
 
-	public void _0024yAD(int _1, int _1)
+	public void _0024acD(int p1, int p2)
 	{
-		ConfigDataSimulationGameCommentInfo configDataSimulationGameCommentInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameCommentInfo(_1);
+		ConfigDataSimulationGameCommentInfo configDataSimulationGameCommentInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameCommentInfo(p2);
 		if (configDataSimulationGameCommentInfo != null)
 		{
-			m_dcBase._0024QhE(_1, _1, _1: true, configDataSimulationGameCommentInfo.RewardInCome);
+			m_dcBase._0024hIE(p1, p2, p3: true, configDataSimulationGameCommentInfo.RewardInCome);
 		}
 	}
 
-	public IEnumerable<KeyValuePair<int, bool>> _0024YAD(int _1)
+	public IEnumerable<KeyValuePair<int, bool>> _0024AcD(int p1)
 	{
-		return m_dcBase._0024mhE(_1)?.UnlockComments;
+		return m_dcBase._0024CIE(p1)?.UnlockComments;
 	}
 
-	public void _0024zAD(int _1, List<int> _1, out Dictionary<int, int> _1)
+	public void _0024bcD(int p1, List<int> p2, out Dictionary<int, int> p3)
 	{
-		_1 = new Dictionary<int, int>();
-		SimulationGameInfo simulationGameInfo = _0024Eee(_1);
-		if (simulationGameInfo == null || simulationGameInfo.Conf == null || _1 == null)
+		p3 = new Dictionary<int, int>();
+		SimulationGameInfo simulationGameInfo = _0024nfe(p1);
+		if (simulationGameInfo == null || simulationGameInfo.Conf == null || p2 == null)
 		{
 			return;
 		}
@@ -111,12 +111,12 @@ public sealed class GamePlayerCompSimulationGame : GamePlayerCompSimulationGameB
 		{
 			return;
 		}
-		Random random = m_compBasicBase._0024WID();
-		foreach (int item in _1)
+		Random random = m_compBasicBase._0024YJD();
+		foreach (int item in p2)
 		{
 			int index = random.Next(list.Count);
 			int key = list.get_Item(index);
-			_1.set_Item(key, item);
+			p3.set_Item(key, item);
 			list.RemoveAt(index);
 			if (list.Count == 0)
 			{

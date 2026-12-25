@@ -51,17 +51,17 @@ public class OPATJiangHuRaceTopPanelUIController : UIControllerBase
 		}
 	}
 
-	public void InitPanel(ConfigDataCliqueChallengeSMatchInfo _1)
+	public void InitPanel(ConfigDataCliqueChallengeSMatchInfo p1)
 	{
-		m_sMatchInfo = _1;
+		m_sMatchInfo = p1;
 		if (m_sMatchInfo == null)
 		{
 			return;
 		}
-		m_bgImage.sprite = AssetUtility.GetSprite(_1.BgImage);
+		m_bgImage.sprite = AssetUtility.GetSprite(p1.BgImage);
 		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo((int)m_sMatchInfo.RacingCliqueType);
-		m_titleText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OPATJianghuRaceRankTip), configDataCliqueChallengeCliqueInfo.Name));
-		m_titleText2.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OPATJianghuRaceRankDescTip), configDataCliqueChallengeCliqueInfo.Name));
+		m_titleText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OPATJianghuRaceRankTip), configDataCliqueChallengeCliqueInfo.Name));
+		m_titleText2.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OPATJianghuRaceRankDescTip), configDataCliqueChallengeCliqueInfo.Name));
 		RankingListType fastRankType = JianghuPracticeUtil.GetFastRankType(m_sMatchInfo.RacingCliqueType);
 		List<int> levelListByStoryId = JianghuPracticeUtil.GetLevelListByStoryId((int)m_sMatchInfo.RacingCliqueType, CliqueChallengeMode.CliqueChallengeMode_Challenge);
 		for (int i = 0; i < m_topItemList.Count; i++)
@@ -69,12 +69,12 @@ public class OPATJiangHuRaceTopPanelUIController : UIControllerBase
 			if (levelListByStoryId.Count > i)
 			{
 				m_topItemList.get_Item(i).Init(fastRankType, levelListByStoryId.get_Item(i));
-				m_topItemList.get_Item(i).SetActiveSafely(_1: true);
+				m_topItemList.get_Item(i).SetActiveSafely(p2: true);
 			}
 			else
 			{
 				m_topItemList.get_Item(i).Init(RankingListType.RankingListType_None, 0);
-				m_topItemList.get_Item(i).SetActiveSafely(_1: false);
+				m_topItemList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -88,23 +88,23 @@ public class OPATJiangHuRaceTopPanelUIController : UIControllerBase
 		}
 	}
 
-	private void OnRankItemUpdate(RankingListPlayerInfo _1)
+	private void OnRankItemUpdate(RankingListPlayerInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			m_stateCtrl.SetToUIStateExtra("Normal");
 		}
 		if (EventOnTopRankItemUpdate != null)
 		{
-			EventOnTopRankItemUpdate(_1);
+			EventOnTopRankItemUpdate(p1);
 		}
 	}
 
-	private void OnPlayerStrongCharClickCb(UserSummary _1)
+	private void OnPlayerStrongCharClickCb(UserSummary p1)
 	{
 		if (EventOnStrongCharBtnClick != null)
 		{
-			EventOnStrongCharBtnClick(_1);
+			EventOnStrongCharBtnClick(p1);
 		}
 	}
 }

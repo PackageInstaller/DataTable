@@ -54,12 +54,12 @@ public sealed class ProVoteResultInfo : IMessage<ProVoteResultInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProVoteResultInfo(ProVoteResultInfo _1)
+	public ProVoteResultInfo(ProVoteResultInfo p1)
 		: this()
 	{
-		Tions_ = _1.Tions_.Clone();
-		VoteId_ = _1.VoteId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Tions_ = p1.Tions_.Clone();
+		VoteId_ = p1.VoteId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProVoteResultInfo : IMessage<ProVoteResultInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProVoteResultInfo);
+		return Equals(p1 as ProVoteResultInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProVoteResultInfo _1)
+	public bool Equals(ProVoteResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!Tions.Equals(_1.Tions))
+		if (!Tions.Equals(p1.Tions))
 		{
 			return false;
 		}
-		if (VoteId != _1.VoteId)
+		if (VoteId != p1.VoteId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProVoteResultInfo : IMessage<ProVoteResultInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		Tions_.WriteTo(_1, _map_Tions_codec);
+		Tions_.WriteTo(p1, _map_Tions_codec);
 		if (VoteId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(VoteId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(VoteId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProVoteResultInfo : IMessage<ProVoteResultInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProVoteResultInfo _1)
+	public void MergeFrom(ProVoteResultInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Tions_.Add(_1.Tions_);
-			if (_1.VoteId != 0)
+			Tions_.Add(p1.Tions_);
+			if (p1.VoteId != 0)
 			{
-				VoteId = _1.VoteId;
+				VoteId = p1.VoteId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				Tions_.AddEntriesFrom(_1, _map_Tions_codec);
+				Tions_.AddEntriesFrom(p1, _map_Tions_codec);
 				break;
 			case 16u:
-				VoteId = _1.ReadInt32();
+				VoteId = p1.ReadInt32();
 				break;
 			}
 		}

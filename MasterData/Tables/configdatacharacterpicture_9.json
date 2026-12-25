@@ -1,5 +1,19 @@
 [
   {
+    "ID": 140402,
+    "ValidSpine": true,
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero1404_ABS/Hero1404_Graphic_Prefab.prefab",
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:9169"
+  },
+  {
+    "ID": 140403,
+    "ValidSpine": true,
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero1404_ABS/Hero1404_Graphic_Prefab.prefab",
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:907"
+  },
+  {
     "ID": 140404,
     "ValidSpine": true,
     "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero1404_Skin01_ABS/Hero1404_Skin01_Graphic_Prefab.prefab",
@@ -663,19 +677,5 @@
     "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2016_Skin01_ABS/Hero2016_Skin01_Graphic_Prefab.prefab",
     "WishCardSpineScale": 100,
     "CharNameStrKey": "ST:155286"
-  },
-  {
-    "ID": 201701,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2017_ABS/Hero2017_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 201701,
-    "CharNameStrKey": "ST:9169"
-  },
-  {
-    "ID": 201702,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2017_ABS/Hero2017_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 201702,
-    "CharNameStrKey": "ST:186451"
   }
 ]

@@ -7,59 +7,59 @@ public class SwordCompetitionDataContainerBase : ISwordCompetitionDataContainerB
 {
 	protected SwordCompetitionDataSectionBase m_dsBase;
 
-	public void _0024yiE(SwordCompetitionDataSectionBase _1)
+	public void _0024OJE(SwordCompetitionDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public bool _0024YiE(int _1, int _1)
+	public bool _0024pJE(int p1, int p2)
 	{
-		SwordCompetitionChapterInfo swordCompetitionChapterInfo = m_dsBase.ChapterInfos.FirstOrDefault((SwordCompetitionChapterInfo swordCompetitionChapterInfo2) => swordCompetitionChapterInfo2.ChapterId == _1);
+		SwordCompetitionChapterInfo swordCompetitionChapterInfo = m_dsBase.ChapterInfos.FirstOrDefault((SwordCompetitionChapterInfo swordCompetitionChapterInfo2) => swordCompetitionChapterInfo2.ChapterId == p1);
 		if (swordCompetitionChapterInfo == null)
 		{
 			return false;
 		}
-		return swordCompetitionChapterInfo.FinishedPointIds.IndexOf(_1) >= 0;
+		return swordCompetitionChapterInfo.FinishedPointIds.IndexOf(p2) >= 0;
 	}
 
-	public void _0024ziE(int _1, int _1)
+	public void _0024PJE(int p1, int p2)
 	{
-		SwordCompetitionChapterInfo swordCompetitionChapterInfo = m_dsBase.ChapterInfos.FirstOrDefault((SwordCompetitionChapterInfo swordCompetitionChapterInfo2) => swordCompetitionChapterInfo2.ChapterId == _1);
+		SwordCompetitionChapterInfo swordCompetitionChapterInfo = m_dsBase.ChapterInfos.FirstOrDefault((SwordCompetitionChapterInfo swordCompetitionChapterInfo2) => swordCompetitionChapterInfo2.ChapterId == p1);
 		if (swordCompetitionChapterInfo != null)
 		{
-			if (swordCompetitionChapterInfo.FinishedPointIds.IndexOf(_1) < 0)
+			if (swordCompetitionChapterInfo.FinishedPointIds.IndexOf(p2) < 0)
 			{
-				swordCompetitionChapterInfo.FinishedPointIds.Add(_1);
-				m_dsBase._0024uGd();
+				swordCompetitionChapterInfo.FinishedPointIds.Add(p2);
+				m_dsBase._0024wHd();
 			}
 		}
 		else
 		{
 			swordCompetitionChapterInfo = new SwordCompetitionChapterInfo
 			{
-				ChapterId = _1
+				ChapterId = p1
 			};
-			swordCompetitionChapterInfo.FinishedPointIds.Add(_1);
+			swordCompetitionChapterInfo.FinishedPointIds.Add(p2);
 			m_dsBase.ChapterInfos.Add(swordCompetitionChapterInfo);
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024ZiE(int _1)
+	public void _0024qJE(int p1)
 	{
-		if (m_dsBase.SelectedChapter != _1)
+		if (m_dsBase.SelectedChapter != p1)
 		{
-			m_dsBase.SelectedChapter = _1;
-			m_dsBase._0024uGd();
+			m_dsBase.SelectedChapter = p1;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public int _0024aIE()
+	public int _0024QJE()
 	{
 		return m_dsBase.SelectedChapter;
 	}
 
-	public IEnumerable<SwordCompetitionChapterInfo> _0024AIE()
+	public IEnumerable<SwordCompetitionChapterInfo> _0024rJE()
 	{
 		return m_dsBase.ChapterInfos;
 	}

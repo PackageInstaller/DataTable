@@ -25,15 +25,15 @@ public class OPATPanelWeekFundItemUIController : MonoBehaviour
 		m_getBtn.OnClick.AddListener(OnGetBtnClick);
 	}
 
-	public void UpdateView(ConfigDataFundDailySignRewardInfo _1, bool _1, bool _1)
+	public void UpdateView(ConfigDataFundDailySignRewardInfo p1, bool p2, bool p3)
 	{
-		m_rewardInfo = _1;
-		m_getBtn.interactable = _1 && !_1;
-		if (!_1)
+		m_rewardInfo = p1;
+		m_getBtn.interactable = p2 && !p3;
+		if (!p2)
 		{
 			m_stateCtrl.SetToUIStateExtra("Grey");
 		}
-		else if (_1)
+		else if (p3)
 		{
 			m_stateCtrl.SetToUIStateExtra("Got");
 		}
@@ -41,7 +41,7 @@ public class OPATPanelWeekFundItemUIController : MonoBehaviour
 		{
 			m_stateCtrl.SetToUIStateExtra("CanGet");
 		}
-		if (_1 != null)
+		if (p1 != null)
 		{
 			OperateActivityUIUtil.SetItemGroup(m_itemGroup, m_rewardInfo.Reward);
 		}

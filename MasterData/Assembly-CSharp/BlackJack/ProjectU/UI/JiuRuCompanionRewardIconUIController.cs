@@ -32,9 +32,9 @@ public class JiuRuCompanionRewardIconUIController : UIControllerBase
 		PrefabControllerCreater.CreateAllControllers(GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_itemDummy.transform));
 	}
 
-	public void Init(ConfigDataJiuruCompanionDifficultyInfo _1)
+	public void Init(ConfigDataJiuruCompanionDifficultyInfo p1)
 	{
-		m_difficultyInfo = _1;
+		m_difficultyInfo = p1;
 		m_itemCtrl = m_itemDummy.GetComponentInChildren<CommonItemIconUIController>();
 		List<ItemInfo> list = new List<ItemInfo>();
 		UIUtility.AddItemInfoToListByDropGroup(m_difficultyInfo.DropId, list);
@@ -48,23 +48,23 @@ public class JiuRuCompanionRewardIconUIController : UIControllerBase
 		{
 			m_itemInfo = null;
 		}
-		m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OldRegionTip2), m_difficultyInfo.Level));
+		m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OldRegionTip2), m_difficultyInfo.Level));
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		HashSet<int> hashSet = GameStaticVar.gamePlayer._0024PXd();
+		HashSet<int> hashSet = GameStaticVar.gamePlayer._0024RYd();
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p2;
 		if (hashSet.Contains(m_difficultyInfo.ID))
 		{
-			text = "Got";
+			p2 = "Got";
 		}
 		else
 		{
-			text = ((_1 >= m_difficultyInfo.Level) ? "Normal" : "Lock");
+			p2 = ((p1 >= m_difficultyInfo.Level) ? "Normal" : "Lock");
 		}
-		stateCtrl.SetToUIStateExtra(text);
+		stateCtrl.SetToUIStateExtra(p2);
 		gameObject.SetActiveSafely(m_itemInfo != null);
 	}
 }

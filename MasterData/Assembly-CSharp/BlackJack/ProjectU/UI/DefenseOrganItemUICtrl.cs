@@ -29,12 +29,12 @@ public class DefenseOrganItemUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetInfo(int _1, int _1, int _1, string _1 = null)
+	public void SetInfo(int p1, int p2, int p3, string p4 = null)
 	{
-		ConfigDataSelfBuildSectOrganInfo configDataSelfBuildSectOrganInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(_1);
+		ConfigDataSelfBuildSectOrganInfo configDataSelfBuildSectOrganInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(p1);
 		if (configDataSelfBuildSectOrganInfo == null)
 		{
-			Debug.LogError("organCfg == null:" + _1);
+			Debug.LogError("organCfg == null:" + p1);
 			return;
 		}
 		Sprite sprite = AssetUtility.GetSprite(configDataSelfBuildSectOrganInfo.Icon);
@@ -43,11 +43,11 @@ public class DefenseOrganItemUICtrl : UIControllerBase
 		{
 			m_costValue.SetTextSafely(configDataSelfBuildSectOrganInfo.Cost);
 		}
-		m_levelValue.SetTextSafely(_1);
-		m_countValue.SetTextSafely(_1);
+		m_levelValue.SetTextSafely(p2);
+		m_countValue.SetTextSafely(p3);
 		if (m_itemState != null)
 		{
-			m_itemState.SetToUIStateExtra((!string.IsNullOrEmpty(_1)) ? _1 : "Normal");
+			m_itemState.SetToUIStateExtra((!string.IsNullOrEmpty(p4)) ? p4 : "Normal");
 		}
 	}
 }

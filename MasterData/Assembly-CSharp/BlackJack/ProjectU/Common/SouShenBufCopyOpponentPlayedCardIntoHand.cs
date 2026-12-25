@@ -1,18 +1,18 @@
 namespace BlackJack.ProjectU.Common;
 
-public class SouShenBufCopyOpponentPlayedCardIntoHand(int _1, ISouShenBufEnv _1) : SouShenBufBase(_1, _1)
+public class SouShenBufCopyOpponentPlayedCardIntoHand(int p1, ISouShenBufEnv p2) : SouShenBufBase(p1, p2)
 {
-	private int _0024CQ = -1;
+	private int _0024MQ = -1;
 
-	protected override void _0024VvC(BattleEvent _1)
+	protected override void _0024wwC(BattleEvent p1)
 	{
-		if (_1 is BattleEventAfterPlayCard battleEventAfterPlayCard && battleEventAfterPlayCard.Turn != _0024CQ && battleEventAfterPlayCard.Card != null && _0024MJA() is BattlePlayerCardGroup battlePlayerCardGroup)
+		if (p1 is BattleEventAfterPlayCard battleEventAfterPlayCard && battleEventAfterPlayCard.Turn != _0024MQ && battleEventAfterPlayCard.Card != null && _0024CkA() is BattlePlayerCardGroup battlePlayerCardGroup)
 		{
-			IBattlePlayerCardGroupEnv battlePlayerCardGroupEnv = battlePlayerCardGroup._0024elA();
+			IBattlePlayerCardGroupEnv battlePlayerCardGroupEnv = battlePlayerCardGroup._0024ulA();
 			if (battlePlayerCardGroupEnv != null)
 			{
-				battlePlayerCardGroupEnv._0024cwC(battlePlayerCardGroup._0024iWC(), battleEventAfterPlayCard.Card._0024rLA(), SouShenCardSrcType.Get);
-				_0024CQ = battleEventAfterPlayCard.Turn;
+				battlePlayerCardGroupEnv._0024CxC(battlePlayerCardGroup._0024IXC(), battleEventAfterPlayCard.Card._0024hmA(), SouShenCardSrcType.Get);
+				_0024MQ = battleEventAfterPlayCard.Turn;
 			}
 		}
 	}

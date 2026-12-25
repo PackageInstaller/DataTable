@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BattleVoteRetreatUITask(string _1) : UITask(_1)
+public class BattleVoteRetreatUITask(string p1) : UITask(p1)
 {
 	private int m_voteTimeout;
 
@@ -52,10 +52,10 @@ public class BattleVoteRetreatUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(Action<bool> _1 = null)
+	public static void StartUITask(Action<bool> p1 = null)
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BattleVoteRetreatUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentCustom, _1: false, _1: false, null, _1);
+		UIIntentCustom p2 = new UIIntentCustom(typeof(BattleVoteRetreatUITask).Name);
+		UIManager.Instance.StartUITask(p2, p2: false, p3: false, null, p1);
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -81,16 +81,16 @@ public class BattleVoteRetreatUITask(string _1) : UITask(_1)
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		if (mainBattle != null)
 		{
-			m_voteTimeout = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_TeamVoteTimeOut);
+			m_voteTimeout = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_TeamVoteTimeOut);
 			m_currentVoteTime = 0f;
 			m_oneSecond = 0f;
 			m_mainCtrl.UpdateCountDownText(m_voteTimeout);
-			m_playerCount = mainBattle._0024bXC(BattleStaticVar.hostTeamCamp).Count();
-			m_teamVoteInfo = mainBattle._0024ped();
+			m_playerCount = mainBattle._0024BYC(BattleStaticVar.hostTeamCamp).Count();
+			m_teamVoteInfo = mainBattle._0024rfd();
 			UpdateVoteInfo();
 			if (m_teamVoteInfo != null && m_teamVoteInfo.m_isConfirmQuit)
 			{
-				m_mainCtrl.UpdateVoteResult(_1: true);
+				m_mainCtrl.UpdateVoteResult(p1: true);
 				PostDelayTimeExecuteAction(TryProcessVoteResultGiveUp, m_extraTimeDuration);
 			}
 		}
@@ -99,15 +99,15 @@ public class BattleVoteRetreatUITask(string _1) : UITask(_1)
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024rNb<ControllerId, TeamVoteStatus>(EventID.BattleMessage_OnJoinTeamQuitVote, EventOnJoinTeamQuitVote);
-		Singleton<EventManager>.Instance._0024rNb<bool, TeamQuitVoteInfo>(EventID.BattleMessage_OnNotifyTeamQuitVoteResult, EventOnNotifyTeamQuitVoteResult);
+		Singleton<EventManager>.Instance._0024xob<ControllerId, TeamVoteStatus>(EventID.BattleMessage_OnJoinTeamQuitVote, EventOnJoinTeamQuitVote);
+		Singleton<EventManager>.Instance._0024xob<bool, TeamQuitVoteInfo>(EventID.BattleMessage_OnNotifyTeamQuitVoteResult, EventOnNotifyTeamQuitVoteResult);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
 		base.UnregisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024TNb<ControllerId, TeamVoteStatus>(EventID.BattleMessage_OnJoinTeamQuitVote, EventOnJoinTeamQuitVote);
-		Singleton<EventManager>.Instance._0024TNb<bool, TeamQuitVoteInfo>(EventID.BattleMessage_OnNotifyTeamQuitVoteResult, EventOnNotifyTeamQuitVoteResult);
+		Singleton<EventManager>.Instance._0024Zob<ControllerId, TeamVoteStatus>(EventID.BattleMessage_OnJoinTeamQuitVote, EventOnJoinTeamQuitVote);
+		Singleton<EventManager>.Instance._0024Zob<bool, TeamQuitVoteInfo>(EventID.BattleMessage_OnNotifyTeamQuitVoteResult, EventOnNotifyTeamQuitVoteResult);
 	}
 
 	protected override void OnTick()
@@ -122,7 +122,7 @@ public class BattleVoteRetreatUITask(string _1) : UITask(_1)
 		{
 			m_oneSecond--;
 			m_currentVoteTime++;
-			if (!m_teamVoteInfo._0024sBb(BattleStaticVar.hostTeamControllerId))
+			if (!m_teamVoteInfo._0024xcb(BattleStaticVar.hostTeamControllerId))
 			{
 				m_mainCtrl.UpdateCountDownText(m_voteTimeout - Mathf.FloorToInt(m_currentVoteTime));
 			}
@@ -143,48 +143,48 @@ public class BattleVoteRetreatUITask(string _1) : UITask(_1)
 		Stop();
 	}
 
-	private void OnRefuseButtonClick(UIControllerBase _1)
+	private void OnRefuseButtonClick(UIControllerBase p1)
 	{
-		if (!m_playerContext.JoinTeamQuitVote(BattleStaticVar.hostTeamControllerId, TeamVoteStatus.Against, out var _2))
+		if (!m_playerContext.JoinTeamQuitVote(BattleStaticVar.hostTeamControllerId, TeamVoteStatus.Against, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 		}
 	}
 
-	private void OnAcceptButtonClick(UIControllerBase _1)
+	private void OnAcceptButtonClick(UIControllerBase p1)
 	{
-		if (!m_playerContext.JoinTeamQuitVote(BattleStaticVar.hostTeamControllerId, TeamVoteStatus.Favour, out var _2))
+		if (!m_playerContext.JoinTeamQuitVote(BattleStaticVar.hostTeamControllerId, TeamVoteStatus.Favour, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 		}
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-		if (mainBattle != null && !mainBattle._0024Oed() && m_currentVoteTime >= (float)m_voteTimeout + m_extraTimeDuration)
+		if (mainBattle != null && !mainBattle._0024Qfd() && m_currentVoteTime >= (float)m_voteTimeout + m_extraTimeDuration)
 		{
 			Debug.LogError("Error 手动关闭投票框 m_currentVoteTime：" + m_currentVoteTime);
 			Stop();
 		}
 	}
 
-	public void EventOnJoinTeamQuitVote(ControllerId _1, TeamVoteStatus _1)
+	public void EventOnJoinTeamQuitVote(ControllerId p1, TeamVoteStatus p2)
 	{
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		if (mainBattle != null)
 		{
-			m_teamVoteInfo = mainBattle._0024ped();
+			m_teamVoteInfo = mainBattle._0024rfd();
 			UpdateVoteInfo();
 		}
 	}
 
-	public void EventOnNotifyTeamQuitVoteResult(bool _1, TeamQuitVoteInfo _1)
+	public void EventOnNotifyTeamQuitVoteResult(bool p1, TeamQuitVoteInfo p2)
 	{
-		m_teamVoteInfo = _1;
+		m_teamVoteInfo = p2;
 		UpdateVoteInfo();
-		m_mainCtrl.UpdateVoteResult(_1);
-		if (_1)
+		m_mainCtrl.UpdateVoteResult(p1);
+		if (p1)
 		{
 			PostDelayTimeExecuteAction(TryProcessVoteResultGiveUp, m_extraTimeDuration);
 		}

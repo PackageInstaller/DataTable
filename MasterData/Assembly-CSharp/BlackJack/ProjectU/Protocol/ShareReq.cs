@@ -44,11 +44,11 @@ public sealed class ShareReq : IMessage<ShareReq>, IMessage, IEquatable<ShareReq
 	}
 
 	[DebuggerNonUserCode]
-	public ShareReq(ShareReq _1)
+	public ShareReq(ShareReq p1)
 		: this()
 	{
-		EventId_ = _1.EventId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EventId_ = p1.EventId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class ShareReq : IMessage<ShareReq>, IMessage, IEquatable<ShareReq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ShareReq);
+		return Equals(p1 as ShareReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ShareReq _1)
+	public bool Equals(ShareReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EventId != _1.EventId)
+		if (EventId != p1.EventId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class ShareReq : IMessage<ShareReq>, IMessage, IEquatable<ShareReq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EventId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EventId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EventId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class ShareReq : IMessage<ShareReq>, IMessage, IEquatable<ShareReq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ShareReq _1)
+	public void MergeFrom(ShareReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EventId != 0)
+			if (p1.EventId != 0)
 			{
-				EventId = _1.EventId;
+				EventId = p1.EventId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				EventId = _1.ReadInt32();
+				EventId = p1.ReadInt32();
 			}
 		}
 	}

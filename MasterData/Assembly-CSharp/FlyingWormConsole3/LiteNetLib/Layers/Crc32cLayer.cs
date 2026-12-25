@@ -11,28 +11,28 @@ public sealed class Crc32cLayer : PacketLayerBase
 	{
 	}
 
-	public override void ProcessInboundPacket(IPEndPoint _1, ref byte[] _1, ref int _1, ref int _1)
+	public override void ProcessInboundPacket(IPEndPoint p1, ref byte[] p2, ref int p3, ref int p4)
 	{
-		if (_1 < 5)
+		if (p4 < 5)
 		{
 			NetDebug.WriteError("[NM] DataReceived size: bad!");
-			_1 = 0;
+			p4 = 0;
 			return;
 		}
-		int num = _1 - 4;
-		if (CRC32C.Compute(_1, _1, num) != BitConverter.ToUInt32(_1, num))
+		int num = p4 - 4;
+		if (CRC32C.Compute(p2, p3, num) != BitConverter.ToUInt32(p2, num))
 		{
-			_1 = 0;
+			p4 = 0;
 		}
 		else
 		{
-			_1 -= 4;
+			p4 -= 4;
 		}
 	}
 
-	public override void ProcessOutBoundPacket(IPEndPoint _1, ref byte[] _1, ref int _1, ref int _1)
+	public override void ProcessOutBoundPacket(IPEndPoint p1, ref byte[] p2, ref int p3, ref int p4)
 	{
-		FastBitConverter.GetBytes(_1, _1, CRC32C.Compute(_1, _1, _1));
-		_1 += 4;
+		FastBitConverter.GetBytes(p2, p4, CRC32C.Compute(p2, p3, p4));
+		p4 += 4;
 	}
 }

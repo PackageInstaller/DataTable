@@ -180,19 +180,19 @@ public sealed class ProGuildBattleReportInfo : IMessage<ProGuildBattleReportInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleReportInfo(ProGuildBattleReportInfo _1)
+	public ProGuildBattleReportInfo(ProGuildBattleReportInfo p1)
 		: this()
 	{
-		InstanceId_ = _1.InstanceId_;
-		CreateTime_ = _1.CreateTime_;
-		BattleReportVersion_ = _1.BattleReportVersion_;
-		GuildId_ = _1.GuildId_;
-		BattleType_ = _1.BattleType_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		AttackerInfo_ = ((_1.AttackerInfo_ != null) ? _1.AttackerInfo_.Clone() : null);
-		DefenderName_ = _1.DefenderName_;
-		DefenderGuildName_ = _1.DefenderGuildName_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceId_ = p1.InstanceId_;
+		CreateTime_ = p1.CreateTime_;
+		BattleReportVersion_ = p1.BattleReportVersion_;
+		GuildId_ = p1.GuildId_;
+		BattleType_ = p1.BattleType_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		AttackerInfo_ = ((p1.AttackerInfo_ != null) ? p1.AttackerInfo_.Clone() : null);
+		DefenderName_ = p1.DefenderName_;
+		DefenderGuildName_ = p1.DefenderGuildName_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,59 +202,59 @@ public sealed class ProGuildBattleReportInfo : IMessage<ProGuildBattleReportInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleReportInfo);
+		return Equals(p1 as ProGuildBattleReportInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleReportInfo _1)
+	public bool Equals(ProGuildBattleReportInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (CreateTime != _1.CreateTime)
+		if (CreateTime != p1.CreateTime)
 		{
 			return false;
 		}
-		if (BattleReportVersion != _1.BattleReportVersion)
+		if (BattleReportVersion != p1.BattleReportVersion)
 		{
 			return false;
 		}
-		if (GuildId != _1.GuildId)
+		if (GuildId != p1.GuildId)
 		{
 			return false;
 		}
-		if (BattleType != _1.BattleType)
+		if (BattleType != p1.BattleType)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (!object.Equals(AttackerInfo, _1.AttackerInfo))
+		if (!object.Equals(AttackerInfo, p1.AttackerInfo))
 		{
 			return false;
 		}
-		if (DefenderName != _1.DefenderName)
+		if (DefenderName != p1.DefenderName)
 		{
 			return false;
 		}
-		if (DefenderGuildName != _1.DefenderGuildName)
+		if (DefenderGuildName != p1.DefenderGuildName)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -311,56 +311,56 @@ public sealed class ProGuildBattleReportInfo : IMessage<ProGuildBattleReportInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(InstanceId);
 		}
 		if (CreateTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(CreateTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(CreateTime);
 		}
 		if (BattleReportVersion != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleReportVersion);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleReportVersion);
 		}
 		if (GuildId != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteUInt64(GuildId);
+			p1.WriteRawTag(32);
+			p1.WriteUInt64(GuildId);
 		}
 		if (BattleType != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(BattleType);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(BattleType);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (AttackerInfo_ != null)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteMessage(AttackerInfo);
+			p1.WriteRawTag(58);
+			p1.WriteMessage(AttackerInfo);
 		}
 		if (DefenderName.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DefenderName);
+			p1.WriteRawTag(66);
+			p1.WriteString(DefenderName);
 		}
 		if (DefenderGuildName.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(DefenderGuildName);
+			p1.WriteRawTag(74);
+			p1.WriteString(DefenderGuildName);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,96 +412,96 @@ public sealed class ProGuildBattleReportInfo : IMessage<ProGuildBattleReportInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleReportInfo _1)
+	public void MergeFrom(ProGuildBattleReportInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.InstanceId != 0L)
+		if (p1.InstanceId != 0L)
 		{
-			InstanceId = _1.InstanceId;
+			InstanceId = p1.InstanceId;
 		}
-		if (_1.CreateTime != 0L)
+		if (p1.CreateTime != 0L)
 		{
-			CreateTime = _1.CreateTime;
+			CreateTime = p1.CreateTime;
 		}
-		if (_1.BattleReportVersion != 0)
+		if (p1.BattleReportVersion != 0)
 		{
-			BattleReportVersion = _1.BattleReportVersion;
+			BattleReportVersion = p1.BattleReportVersion;
 		}
-		if (_1.GuildId != 0L)
+		if (p1.GuildId != 0L)
 		{
-			GuildId = _1.GuildId;
+			GuildId = p1.GuildId;
 		}
-		if (_1.BattleType != 0)
+		if (p1.BattleType != 0)
 		{
-			BattleType = _1.BattleType;
+			BattleType = p1.BattleType;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.AttackerInfo_ != null)
+		if (p1.AttackerInfo_ != null)
 		{
 			if (AttackerInfo_ == null)
 			{
 				AttackerInfo_ = new ProGuildBattleReportAttackerInfo();
 			}
-			AttackerInfo.MergeFrom(_1.AttackerInfo);
+			AttackerInfo.MergeFrom(p1.AttackerInfo);
 		}
-		if (_1.DefenderName.Length != 0)
+		if (p1.DefenderName.Length != 0)
 		{
-			DefenderName = _1.DefenderName;
+			DefenderName = p1.DefenderName;
 		}
-		if (_1.DefenderGuildName.Length != 0)
+		if (p1.DefenderGuildName.Length != 0)
 		{
-			DefenderGuildName = _1.DefenderGuildName;
+			DefenderGuildName = p1.DefenderGuildName;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			case 16u:
-				CreateTime = _1.ReadInt64();
+				CreateTime = p1.ReadInt64();
 				break;
 			case 24u:
-				BattleReportVersion = _1.ReadInt32();
+				BattleReportVersion = p1.ReadInt32();
 				break;
 			case 32u:
-				GuildId = _1.ReadUInt64();
+				GuildId = p1.ReadUInt64();
 				break;
 			case 40u:
-				BattleType = _1.ReadInt32();
+				BattleType = p1.ReadInt32();
 				break;
 			case 48u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 58u:
 				if (AttackerInfo_ == null)
 				{
 					AttackerInfo_ = new ProGuildBattleReportAttackerInfo();
 				}
-				_1.ReadMessage(AttackerInfo_);
+				p1.ReadMessage(AttackerInfo_);
 				break;
 			case 66u:
-				DefenderName = _1.ReadString();
+				DefenderName = p1.ReadString();
 				break;
 			case 74u:
-				DefenderGuildName = _1.ReadString();
+				DefenderGuildName = p1.ReadString();
 				break;
 			}
 		}

@@ -7,368 +7,368 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleFacilitieState
 {
-	private bool _0024uo;
+	private bool _0024BO;
 
-	private int _0024Uo = -1;
+	private int _0024cO = -1;
 
-	private BattleActorFacilitie _0024vo;
+	private BattleActorFacilitie _0024CO;
 
-	private ConfigDataFacilitieStateInfo _0024Vo;
+	private ConfigDataFacilitieStateInfo _0024dO;
 
-	private Dictionary<BattleActorChar, int> _0024wo = new Dictionary<BattleActorChar, int>();
+	private Dictionary<BattleActorChar, int> _0024DO = new Dictionary<BattleActorChar, int>();
 
-	private int _0024Wo;
+	private int _0024eO;
 
-	private Dictionary<BattleActorChar, bool> _0024xo = new Dictionary<BattleActorChar, bool>();
+	private Dictionary<BattleActorChar, bool> _0024EO = new Dictionary<BattleActorChar, bool>();
 
-	public ConfigDataFacilitieStateInfo Config => _0024Vo;
+	public ConfigDataFacilitieStateInfo Config => _0024dO;
 
 	public bool IsTriggerMaxTime
 	{
 		get
 		{
-			if (_0024Vo.TriggerCount > 0)
+			if (_0024dO.TriggerCount > 0)
 			{
-				return _0024Uo <= 0;
+				return _0024cO <= 0;
 			}
 			return false;
 		}
 	}
 
-	public int AuraBufId => _0024Vo.FluenceBufId;
+	public int AuraBufId => _0024dO.FluenceBufId;
 
-	public int RangeScopeExtend => _0024Vo.FluenceScope;
+	public int RangeScopeExtend => _0024dO.FluenceScope;
 
-	public int RangeScopeExtendByBufRangeToForm => _0024Vo.FluenceScopeByBufRangeToForm;
+	public int RangeScopeExtendByBufRangeToForm => _0024dO.FluenceScopeByBufRangeToForm;
 
-	public BattleFacilitieState(ConfigDataFacilitieStateInfo _1, BattleActorFacilitie _1)
+	public BattleFacilitieState(ConfigDataFacilitieStateInfo p1, BattleActorFacilitie p2)
 	{
-		_0024Vo = _1;
-		_0024vo = _1;
-		if (_0024Vo.TriggerCount > 0)
+		_0024dO = p1;
+		_0024CO = p2;
+		if (_0024dO.TriggerCount > 0)
 		{
-			_0024Uo = Math.Max(1, _0024Vo.TriggerCount);
+			_0024cO = Math.Max(1, _0024dO.TriggerCount);
 		}
 	}
 
-	public void _0024McA()
+	public void _0024RcA()
 	{
 		for (int i = 0; i < Config.BuffList.Count; i++)
 		{
-			_0024vo._0024EGC(Config.BuffList.get_Item(i), 1, -1, BufSrcType.None, null, null, null, null);
+			_0024CO._0024AHC(Config.BuffList.get_Item(i), 1, -1, BufSrcType.None, null, null, null, null);
 		}
-		foreach (BattleGrid occupyGrid in _0024vo.OccupyGrids)
+		foreach (BattleGrid occupyGrid in _0024CO.OccupyGrids)
 		{
-			_0024ScA(occupyGrid);
+			_0024XcA(occupyGrid);
 		}
-		if (_0024Vo.TriggerCount > 0)
+		if (_0024dO.TriggerCount > 0)
 		{
-			_0024Uo = Math.Max(1, _0024Vo.TriggerCount);
+			_0024cO = Math.Max(1, _0024dO.TriggerCount);
 		}
-		_0024uo = false;
+		_0024BO = false;
 	}
 
-	public void _0024ncA()
+	public void _0024scA()
 	{
-		_0024TcA();
+		_0024YcA();
 	}
 
-	public bool _0024NcA(BattleActorChar _1)
+	public bool _0024ScA(BattleActorChar p1)
 	{
-		if (!((BattleBase)((IBattleActorCompOwner)_1)._0024qsC())._0024CWA())
+		if (!((BattleBase)((IBattleActorCompOwner)p1)._0024OtC())._0024WWA())
 		{
 			return false;
 		}
-		if (_0024uo)
+		if (_0024BO)
 		{
 			return false;
 		}
-		if (_1._0024MFC() || _1._0024ojC())
+		if (p1._0024iGC() || p1._0024kkC())
 		{
 			return false;
 		}
-		if (Config.ValidCamp.Count > 0 && !Config.ValidCamp.Contains((int)_1._0024gFC()))
+		if (Config.ValidCamp.Count > 0 && !Config.ValidCamp.Contains((int)p1._0024BGC()))
 		{
 			return false;
 		}
-		if (Config.ValidSign.Count > 0 && !Config.ValidSign.Contains((int)_1._0024cFC()))
+		if (Config.ValidSign.Count > 0 && !Config.ValidSign.Contains((int)p1._0024XgC()))
 		{
 			return false;
 		}
-		if (Config.ValidTarget > 0 && !ActorBufTargetFilter._0024vT(_0024vo, _1, Config.ValidTarget, null))
+		if (Config.ValidTarget > 0 && !ActorBufTargetFilter._0024vx(_0024CO, p1, Config.ValidTarget, null))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024ocA(BattleActorChar _1)
+	public bool _0024tcA(BattleActorChar p1)
 	{
-		if (!((BattleBase)((IBattleActorCompOwner)_1)._0024qsC())._0024CWA())
+		if (!((BattleBase)((IBattleActorCompOwner)p1)._0024OtC())._0024WWA())
 		{
 			return false;
 		}
-		if (_0024uo)
+		if (_0024BO)
 		{
 			return false;
 		}
-		if (Config.ValidCamp.Count > 0 && !Config.ValidCamp.Contains((int)_1._0024gFC()))
+		if (Config.ValidCamp.Count > 0 && !Config.ValidCamp.Contains((int)p1._0024BGC()))
 		{
 			return false;
 		}
-		if (Config.ValidSign.Count > 0 && !Config.ValidSign.Contains((int)_1._0024cFC()))
+		if (Config.ValidSign.Count > 0 && !Config.ValidSign.Contains((int)p1._0024XgC()))
 		{
 			return false;
 		}
-		if (Config.ValidFluenceTarget > 0 && !ActorBufTargetFilter._0024vT(_0024vo, _1, Config.ValidFluenceTarget, null))
+		if (Config.ValidFluenceTarget > 0 && !ActorBufTargetFilter._0024vx(_0024CO, p1, Config.ValidFluenceTarget, null))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024OcA(BattleActorChar _1, bool _1)
+	public void _0024TcA(BattleActorChar p1, bool p2)
 	{
-		if (!_0024NcA(_1))
+		if (!_0024ScA(p1))
 		{
 			return;
 		}
-		if (_1)
+		if (p2)
 		{
-			if (_0024Vo.TriggerFuncTp == TriggerFuncType.TriggerFuncType_StayImm || _0024Vo.TriggerFuncTp == TriggerFuncType.TriggerFuncType_Enter)
+			if (_0024dO.TriggerFuncTp == TriggerFuncType.TriggerFuncType_StayImm || _0024dO.TriggerFuncTp == TriggerFuncType.TriggerFuncType_Enter)
 			{
-				_0024rcA(_1);
+				_0024wcA(p1);
 				if (IsTriggerMaxTime)
 				{
-					_0024QcA();
+					_0024VcA();
 				}
 			}
 		}
-		else if (_0024Vo.TriggerFuncTp == TriggerFuncType.TriggerFuncType_Enter)
+		else if (_0024dO.TriggerFuncTp == TriggerFuncType.TriggerFuncType_Enter)
 		{
-			_0024rcA(_1);
+			_0024wcA(p1);
 			if (IsTriggerMaxTime)
 			{
-				_0024QcA();
+				_0024VcA();
 			}
 		}
 	}
 
-	public void _0024pcA(BattleActorChar _1, bool _1)
+	public void _0024ucA(BattleActorChar p1, bool p2)
 	{
-		if (!_0024ocA(_1))
+		if (!_0024tcA(p1))
 		{
 			return;
 		}
-		if (_1)
+		if (p2)
 		{
-			if (_0024Vo.TriggerFuncTp == TriggerFuncType.TriggerFuncType_StayImm || _0024Vo.TriggerFuncTp == TriggerFuncType.TriggerFuncType_Enter)
+			if (_0024dO.TriggerFuncTp == TriggerFuncType.TriggerFuncType_StayImm || _0024dO.TriggerFuncTp == TriggerFuncType.TriggerFuncType_Enter)
 			{
-				_0024rcA(_1);
+				_0024wcA(p1);
 				if (IsTriggerMaxTime)
 				{
-					_0024QcA();
+					_0024VcA();
 				}
 			}
 		}
-		else if (_0024Vo.TriggerFuncTp == TriggerFuncType.TriggerFuncType_Enter)
+		else if (_0024dO.TriggerFuncTp == TriggerFuncType.TriggerFuncType_Enter)
 		{
-			_0024rcA(_1);
+			_0024wcA(p1);
 			if (IsTriggerMaxTime)
 			{
-				_0024QcA();
+				_0024VcA();
 			}
 		}
 	}
 
-	public void _0024PcA()
+	public void _0024UcA()
 	{
-		if (_0024Vo.TriggerFuncTp == TriggerFuncType.TriggerFuncType_UnoccupyImm)
+		if (_0024dO.TriggerFuncTp == TriggerFuncType.TriggerFuncType_UnoccupyImm)
 		{
-			_0024QcA();
+			_0024VcA();
 		}
 	}
 
-	public void _0024qcA()
+	public void _0024vcA()
 	{
-		_0024xo.Clear();
-		if (_0024Vo.TriggerFuncTp == TriggerFuncType.TriggerFuncType_Stay)
+		_0024EO.Clear();
+		if (_0024dO.TriggerFuncTp == TriggerFuncType.TriggerFuncType_Stay)
 		{
-			foreach (BattleActorChar item in _0024vo._0024uBA())
+			foreach (BattleActorChar item in _0024CO._0024zBA())
 			{
-				if (_0024NcA(item) && _0024rcA(item))
+				if (_0024ScA(item) && _0024wcA(item))
 				{
-					_0024xo.Add(item, value: true);
+					_0024EO.Add(item, value: true);
 				}
 			}
-			foreach (BattleActorChar item2 in _0024vo._0024UBA())
+			foreach (BattleActorChar item2 in _0024CO._0024ZBA())
 			{
-				if (_0024ocA(item2) && !_0024xo.ContainsKey(item2) && _0024rcA(item2))
+				if (_0024tcA(item2) && !_0024EO.ContainsKey(item2) && _0024wcA(item2))
 				{
-					_0024xo.Add(item2, value: true);
+					_0024EO.Add(item2, value: true);
 				}
 			}
 		}
-		if (_0024xo.Count > 0 && IsTriggerMaxTime)
+		if (_0024EO.Count > 0 && IsTriggerMaxTime)
 		{
-			_0024QcA();
+			_0024VcA();
 		}
 	}
 
-	private void _0024QcA()
+	private void _0024VcA()
 	{
-		if (_0024Vo.TriggerToState > 0)
+		if (_0024dO.TriggerToState > 0)
 		{
-			_0024vo._0024rBA(_0024Vo.TriggerToState);
+			_0024CO._0024wBA(_0024dO.TriggerToState);
 		}
-		else if (_0024Vo.TriggerToState < 0)
+		else if (_0024dO.TriggerToState < 0)
 		{
-			_0024vo._0024OjC();
-			_0024vo._0024SZA(_0024vo, DeadType.DeadType_Normal, _1: false, 0, 0);
-			_0024vo._0024SZA(_0024vo, DeadType.DeadType_Normal, _1: true, 0, 0);
-			BattleEventFacilitieTrigger battleEventFacilitieTrigger = new BattleEventFacilitieTrigger(_0024vo._0024MIC(), _0024vo._0024AFC(), _0024Vo.TriggerToState);
-			((IBattleActorCompOwner)_0024vo)._0024qsC()._0024rfd(battleEventFacilitieTrigger);
+			_0024CO._0024KkC();
+			_0024CO._0024xab(_0024CO, DeadType.DeadType_Normal, p4: false, 0, 0);
+			_0024CO._0024xab(_0024CO, DeadType.DeadType_Normal, p4: true, 0, 0);
+			BattleEventFacilitieTrigger p = new BattleEventFacilitieTrigger(_0024CO._0024IJC(), _0024CO._0024wgC(), _0024dO.TriggerToState);
+			((IBattleActorCompOwner)_0024CO)._0024OtC()._0024tgd(p);
 		}
 	}
 
-	public bool _0024rcA(BattleActorChar _1)
+	public bool _0024wcA(BattleActorChar p1)
 	{
 		if (IsTriggerMaxTime)
 		{
 			return false;
 		}
-		_0024uo = true;
-		if (_0024Vo.TriggerCamp && _0024vo._0024gFC() != _1._0024gFC())
+		_0024BO = true;
+		if (_0024dO.TriggerCamp && _0024CO._0024BGC() != p1._0024BGC())
 		{
-			BattleTeamBase battleTeamBase = ((IBattleCompOwner)(BattleBase)((IBattleActorCompOwner)_0024vo)._0024qsC())._0024rCd()._0024gvC(0, _1._0024gFC(), _1: true);
+			BattleTeamBase battleTeamBase = ((IBattleCompOwner)(BattleBase)((IBattleActorCompOwner)_0024CO)._0024OtC())._0024tDd()._0024GwC(0, p1._0024BGC(), p3: true);
 			if (battleTeamBase != null)
 			{
-				_0024vo._0024ii(battleTeamBase);
+				_0024CO._0024ii(battleTeamBase);
 			}
 		}
-		_0024vo._0024XBA(_1._0024lFC());
-		if (_0024Vo.TriggerCount > 0)
+		_0024CO._0024CcA(p1._0024GGC());
+		if (_0024dO.TriggerCount > 0)
 		{
-			_0024Uo--;
+			_0024cO--;
 		}
-		_0024uo = false;
+		_0024BO = false;
 		return true;
 	}
 
-	public bool _0024RcA(BattleActorChar _1, bool _1 = false)
+	public bool _0024WcA(BattleActorChar p1, bool p2 = false)
 	{
 		bool result = false;
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (!_0024NcA(_1))
+			if (!_0024ScA(p1))
 			{
 				return false;
 			}
-			if (!_1)
+			if (!p2)
 			{
-				result = _0024rcA(_1);
+				result = _0024wcA(p1);
 			}
 		}
-		if (_1)
+		if (p2)
 		{
-			_0024QcA();
+			_0024VcA();
 		}
 		else if (IsTriggerMaxTime)
 		{
-			_0024QcA();
+			_0024VcA();
 		}
 		return result;
 	}
 
-	public void _0024scA(bool _1)
+	public void _0024xcA(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			ActorSkillNormalAttackBase actorSkillNormalAttackBase = _0024vo._0024QIC();
+			ActorSkillNormalAttackBase actorSkillNormalAttackBase = _0024CO._0024MJC();
 			if (actorSkillNormalAttackBase == null)
 			{
 				return;
 			}
-			BattleGrid battleGrid = _0024vo._0024SFC();
-			if (actorSkillNormalAttackBase._0024mtC(battleGrid, battleGrid).Count == 0)
+			BattleGrid battleGrid = _0024CO._0024oGC();
+			if (actorSkillNormalAttackBase._0024muC(battleGrid, battleGrid).Count == 0)
 			{
 				return;
 			}
 		}
-		_0024rcA(_0024vo);
+		_0024wcA(_0024CO);
 		if (IsTriggerMaxTime)
 		{
-			_0024QcA();
+			_0024VcA();
 		}
 	}
 
-	public void _0024ScA(BattleGrid _1)
+	public void _0024XcA(BattleGrid p1)
 	{
-		if (_0024Vo.GridModify >= 0 && Enum.IsDefined(typeof(GridType), _0024Vo.GridModify))
+		if (_0024dO.GridModify >= 0 && Enum.IsDefined(typeof(GridType), _0024dO.GridModify))
 		{
-			_1._0024eH((GridType)_0024Vo.GridModify, _1: false, _0024vo._0024gFC(), _0024vo);
+			p1._0024eH((GridType)_0024dO.GridModify, p2: false, _0024CO._0024BGC(), _0024CO);
 		}
 		else
 		{
-			_1._0024EH();
+			p1._0024EH();
 		}
 	}
 
-	public void _0024tcA(List<BattleGrid> _1)
+	public void _0024ycA(List<BattleGrid> p1)
 	{
-		_0024Wo++;
-		for (int i = 0; i < _1.Count; i++)
+		_0024eO++;
+		for (int i = 0; i < p1.Count; i++)
 		{
-			BattleActorChar battleActorChar = _1.get_Item(i)._0024JH();
-			if (battleActorChar != null && _0024ocA(battleActorChar))
+			BattleActorChar battleActorChar = p1.get_Item(i)._0024JH();
+			if (battleActorChar != null && _0024tcA(battleActorChar))
 			{
 				int value = 0;
-				if (_0024wo.TryGetValue(battleActorChar, out value))
+				if (_0024DO.TryGetValue(battleActorChar, out value))
 				{
-					_0024wo.set_Item(battleActorChar, _0024Wo);
+					_0024DO.set_Item(battleActorChar, _0024eO);
 				}
 				else
 				{
-					_0024wo.Add(battleActorChar, _0024Wo);
+					_0024DO.Add(battleActorChar, _0024eO);
 				}
 			}
 		}
-		List<KeyValuePair<BattleActorChar, int>> list = _0024wo.ToList();
-		list.Sort((KeyValuePair<BattleActorChar, int> keyValuePair, KeyValuePair<BattleActorChar, int> keyValuePair2) => keyValuePair.Key._0024AFC() - keyValuePair.Key._0024AFC());
+		List<KeyValuePair<BattleActorChar, int>> list = _0024DO.ToList();
+		list.Sort((KeyValuePair<BattleActorChar, int> keyValuePair, KeyValuePair<BattleActorChar, int> keyValuePair2) => keyValuePair.Key._0024wgC() - keyValuePair.Key._0024wgC());
 		for (int num = 0; num < list.Count; num++)
 		{
-			if (list.get_Item(num).Value < _0024Wo)
+			if (list.get_Item(num).Value < _0024eO)
 			{
-				ActorBufBase actorBufBase = list.get_Item(num).Key._0024Qi(_0024vo);
+				ActorBufBase actorBufBase = list.get_Item(num).Key._0024Qi(_0024CO);
 				if (actorBufBase != null)
 				{
-					list.get_Item(num).Key._0024fGC(actorBufBase);
+					list.get_Item(num).Key._0024bHC(actorBufBase);
 				}
-				_0024wo.Remove(list.get_Item(num).Key);
+				_0024DO.Remove(list.get_Item(num).Key);
 			}
 			else
 			{
 				BattleActorChar key = list.get_Item(num).Key;
-				if (key._0024Qi(_0024vo) == null)
+				if (key._0024Qi(_0024CO) == null)
 				{
-					key._0024EGC(AuraBufId, 1, -1, BufSrcType.FacilityApply, _0024vo, null, null, null);
+					key._0024AHC(AuraBufId, 1, -1, BufSrcType.FacilityApply, _0024CO, null, null, null);
 				}
 			}
 		}
 	}
 
-	private void _0024TcA()
+	private void _0024YcA()
 	{
-		List<BattleActorChar> list = _0024wo.Keys.ToList();
-		list.Sort((BattleActorChar battleActorChar, BattleActorChar battleActorChar2) => battleActorChar._0024AFC() - battleActorChar2._0024AFC());
+		List<BattleActorChar> list = _0024DO.Keys.ToList();
+		list.Sort((BattleActorChar p1, BattleActorChar p2) => p1._0024wgC() - p2._0024wgC());
 		foreach (BattleActorChar item in list)
 		{
-			ActorBufBase actorBufBase = item._0024Qi(_0024vo);
+			ActorBufBase actorBufBase = item._0024Qi(_0024CO);
 			if (actorBufBase != null)
 			{
-				item._0024fGC(actorBufBase);
+				item._0024bHC(actorBufBase);
 			}
 		}
-		_0024wo.Clear();
+		_0024DO.Clear();
 	}
 }

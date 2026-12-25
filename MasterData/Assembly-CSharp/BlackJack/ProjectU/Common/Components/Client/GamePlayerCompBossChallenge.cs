@@ -7,14 +7,14 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompBossChallenge : GamePlayerCompBossChallengeBase, IGamePlayerCompBossChallenge, IGamePlayerCompBossChallengeBase, IGamePlayerComp, IGamePlayerBossChallengeBase, IGamePlayerBossChallenge
 {
-	private IGamePlayerCompBasicCtx _0024nCb;
+	private IGamePlayerCompBasicCtx _0024Kdb;
 
-	private IGamePlayerCompBattle _0024NCb;
+	private IGamePlayerCompBattle _0024ldb;
 
-	private IBossChallengeDataContainer _0024oCb;
+	private IBossChallengeDataContainer _0024Ldb;
 
-	public GamePlayerCompBossChallenge(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompBossChallenge(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -24,21 +24,21 @@ public sealed class GamePlayerCompBossChallenge : GamePlayerCompBossChallengeBas
 		{
 			return false;
 		}
-		_0024nCb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
-		_0024NCb = _0024fQB()._0024ypD<IGamePlayerCompBattle>("Battle");
-		_0024oCb = _0024fQB()._0024uqd() as IBossChallengeDataContainer;
+		_0024Kdb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtx>("BasicCtx");
+		_0024ldb = _0024NrB()._0024aQD<IGamePlayerCompBattle>("Battle");
+		_0024Ldb = _0024NrB()._0024wrd() as IBossChallengeDataContainer;
 		return true;
 	}
 
-	public BossChallengeEntryInfo _0024UTd(int _1)
+	public BossChallengeEntryInfo _0024WUd(int p1)
 	{
-		return _0024oCb._0024XeD(_1);
+		return _0024Ldb._0024ZfD(p1);
 	}
 
-	public int _0024vTd()
+	public int _0024xUd()
 	{
 		int result = 0;
-		DateTime dateTime = _0024nCb._0024NTd();
+		DateTime dateTime = _0024Kdb._0024PUd();
 		foreach (KeyValuePair<int, ConfigDataBossChallengeEntryInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBossChallengeEntryInfo())
 		{
 			ConfigDataBossChallengeEntryInfo value = item.Value;
@@ -51,27 +51,26 @@ public sealed class GamePlayerCompBossChallenge : GamePlayerCompBossChallengeBas
 		return result;
 	}
 
-	public override void _0024VTd(bool _1, int _1, int _1, BattleResultStatInfo _1)
+	public override void _0024XUd(bool p1, int p2, int p3, BattleResultStatInfo p4)
 	{
-		base._0024VTd(_1, _1, _1, _1);
-		if (!_1 || _1 == null)
+		base._0024XUd(p1, p2, p3, p4);
+		if (!p1 || p4 == null)
 		{
 			return;
 		}
-		ConfigDataBossChallengeLevelInfo configDataBossChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeLevelInfo(_1);
-		int _2 = 0;
-		int _3 = 0;
+		ConfigDataBossChallengeLevelInfo configDataBossChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeLevelInfo(p2);
+		int p5 = 0;
+		int p6 = 0;
 		ConfigDataBossChallengeEntryInfo configDataBossChallengeEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeEntryInfo(configDataBossChallengeLevelInfo.EntryId);
 		HashSet<int> hashSet = null;
-		hashSet = ((!configDataBossChallengeEntryInfo.IsChineseStyle()) ? new HashSet<int>(_1._0024LEb(_0024nCb._0024ojD())) : new HashSet<int>());
-		_0024enB(configDataBossChallengeLevelInfo.EntryId, configDataBossChallengeLevelInfo.NodeId, _1, hashSet, out _2, out _3);
-		foreach (int completedAchievementId in _1.m_completedAchievementIds)
+		_0024MNB(p4: (!configDataBossChallengeEntryInfo.IsChineseStyle()) ? new HashSet<int>(p4._0024Rfb(_0024Kdb._0024qkD())) : new HashSet<int>(), p1: configDataBossChallengeLevelInfo.EntryId, p2: configDataBossChallengeLevelInfo.NodeId, p3: p3, p5: out p5, p6: out p6);
+		foreach (int completedAchievementId in p4.m_completedAchievementIds)
 		{
-			_0024NCb._0024WJd(completedAchievementId);
+			_0024ldb._0024YKd(completedAchievementId);
 		}
-		foreach (int gainedTreasureBoxId in _1.m_gainedTreasureBoxIds)
+		foreach (int gainedTreasureBoxId in p4.m_gainedTreasureBoxIds)
 		{
-			_0024NCb._0024zJd(gainedTreasureBoxId);
+			_0024ldb._0024bld(gainedTreasureBoxId);
 		}
 	}
 }

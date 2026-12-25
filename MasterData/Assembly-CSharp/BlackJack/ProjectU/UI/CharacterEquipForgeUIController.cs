@@ -289,30 +289,30 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 
 	public UIProcess CreateShowPanelState()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void InitUI(bool _1, CharacterDetailDataType _1)
+	public void InitUI(bool p1, CharacterDetailDataType p2)
 	{
-		m_enchantSortListPanel.SetActiveSafely(_1: false);
-		m_btnLeft.SetActiveSafely(_1);
-		m_btnRight.SetActiveSafely(_1);
-		m_charDataType = _1;
-		m_toggleGroup.SetActiveSafely(_1 == CharacterDetailDataType.Normal);
-		m_toggleBGGroup.SetActiveSafely(_1 == CharacterDetailDataType.Normal);
-		m_enchantmentSetButton.SetActiveSafely(_1 == CharacterDetailDataType.Normal);
+		m_enchantSortListPanel.SetActiveSafely(p2: false);
+		m_btnLeft.SetActiveSafely(p1);
+		m_btnRight.SetActiveSafely(p1);
+		m_charDataType = p2;
+		m_toggleGroup.SetActiveSafely(p2 == CharacterDetailDataType.Normal);
+		m_toggleBGGroup.SetActiveSafely(p2 == CharacterDetailDataType.Normal);
+		m_enchantmentSetButton.SetActiveSafely(p2 == CharacterDetailDataType.Normal);
 	}
 
-	public void ShowView(IStaticActor _1, CharacterEquipInfo _1, CharacterEquipForgeUITask.ForgePanelMode _1, bool _1 = false)
+	public void ShowView(IStaticActor p1, CharacterEquipInfo p2, CharacterEquipForgeUITask.ForgePanelMode p3, bool p4 = false)
 	{
-		m_staticActor = _1;
-		m_equipInfo = _1;
+		m_staticActor = p1;
+		m_equipInfo = p2;
 		_ = m_curMode;
-		m_curMode = _1;
+		m_curMode = p3;
 		m_enhantSortUICtrl.ResetToggleState();
 		m_curResonanceCtrl = null;
-		if (!_1)
+		if (!p4)
 		{
 			m_curBagItem = null;
 		}
@@ -320,8 +320,8 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		{
 			m_enchantingDescUICtrl.Close();
 		}
-		m_refineStateCtrl.SetActiveSafely(_1: false);
-		m_enchantPanelDummy.SetActiveSafely(_1: false);
+		m_refineStateCtrl.SetActiveSafely(p2: false);
+		m_enchantPanelDummy.SetActiveSafely(p2: false);
 		UpdateCharacterShow();
 		UpdateOneClick();
 		if (m_curMode == CharacterEquipForgeUITask.ForgePanelMode.Upgrade)
@@ -333,15 +333,15 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		else
 		{
 			m_enchanteUToggle.isOn = true;
-			m_EnchantUICtrl.Show(m_staticActor, _1);
-			UpdateEnchantScrollList(!_1);
+			m_EnchantUICtrl.Show(m_staticActor, p2);
+			UpdateEnchantScrollList(!p4);
 			m_EnchantUICtrl.ShowNext(m_curBagItem);
 		}
 	}
 
-	public void ShowViewAftEnchant(IStaticActor _1, CharacterEquipForgeUITask.ForgePanelMode _1)
+	public void ShowViewAftEnchant(IStaticActor p1, CharacterEquipForgeUITask.ForgePanelMode p2)
 	{
-		m_staticActor = _1;
+		m_staticActor = p1;
 		m_curBagItem = null;
 		m_EnchantUICtrl.Show(m_staticActor);
 		m_EnchantUICtrl.ShowNext(m_curBagItem);
@@ -366,10 +366,10 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		ConfigDataCharacterEquipRarityInfo confEquipRarityInfo = CharacterUtil.GetConfEquipRarityInfo(m_equipInfo);
 		if (confEquipRarityInfo != null)
 		{
-			m_equipInfo._0024Qgb(out var );
+			m_equipInfo._0024WGb(out var p);
 			int curSectionByRaraty = CharacterUtil.GetCurSectionByRaraty(m_equipInfo);
-			characterEquipmentItemUIController.ShowInfo(confEquipRarityInfo, , curSectionByRaraty);
-			m_itemRefineResTxt.text = ConfigDataUtils._0024MGb(confEquipRarityInfo.NameStrKey);
+			characterEquipmentItemUIController.ShowInfo(confEquipRarityInfo, p, curSectionByRaraty);
+			m_itemRefineResTxt.text = ConfigDataUtils._0024Shb(confEquipRarityInfo.NameStrKey);
 		}
 		m_upgradeStateController.SetToUIStateExtra("Show");
 	}
@@ -442,10 +442,10 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 
 	public void UpdateCharacterShow()
 	{
-		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_staticActor._0024MIC());
-		m_txtChrName.text = ConfigDataUtils._0024MGb(staticActor._0024Old().NameStrKey);
-		UIUtility.SetRareImg(m_qualityImgChr, staticActor._0024EFC(), staticActor._0024MIC());
-		m_imgChr.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024Old().GetCharacterHeadIconPath(staticActor._0024NIC()));
+		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_staticActor._0024IJC());
+		m_txtChrName.text = ConfigDataUtils._0024Shb(staticActor._0024Qmd().NameStrKey);
+		UIUtility.SetRareImg(m_qualityImgChr, staticActor._0024aGC(), staticActor._0024IJC());
+		m_imgChr.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024Qmd().GetCharacterHeadIconPath(staticActor._0024JJC()));
 	}
 
 	public void UpdateEquiptList()
@@ -453,11 +453,11 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		_ = m_equiptGroup.transform.childCount;
 		int num = 0;
 		GameObject[] array = new GameObject[4] { m_helmetObj, m_armourObj, m_beltGameObject, m_jewelryObj };
-		foreach (CharacterEquipInfo item in m_staticActor._0024eLd())
+		foreach (CharacterEquipInfo item in m_staticActor._0024gMd())
 		{
 			GameObject gameObject = array[num];
 			CharacterEquipmentForgeItemUIController characterEquipmentForgeItemUIController = null;
-			CharacterEquipInfo characterEquipInfo = item;
+			CharacterEquipInfo p = item;
 			if (num < m_equipList.Count)
 			{
 				characterEquipmentForgeItemUIController = m_equipList.get_Item(num);
@@ -470,7 +470,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 				characterEquipmentForgeItemUIController.EventeEchantingCb += EquiptEchantingCb;
 			}
 			num++;
-			characterEquipmentForgeItemUIController.Initialize(characterEquipInfo, m_staticActor._0024MIC());
+			characterEquipmentForgeItemUIController.Initialize(p, m_staticActor._0024IJC());
 			characterEquipmentForgeItemUIController.ShowFrame(characterEquipmentForgeItemUIController.EquipInfo == m_equipInfo);
 			if (characterEquipmentForgeItemUIController.EquipInfo == m_equipInfo)
 			{
@@ -483,8 +483,8 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 	private void UpdateSuitInfo()
 	{
 		m_suitTipText.text = "";
-		m_suitTipText.SetActiveSafely(_1: false);
-		m_qualityImg.SetActiveSafely(_1: false);
+		m_suitTipText.SetActiveSafely(p2: false);
+		m_qualityImg.SetActiveSafely(p2: false);
 		int charId = m_equipInfo.CharId;
 		StaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, charId) as StaticActor;
 		ConfigDataCharacterEquipSuitInfo characterSuitInfo = CharacterUtil.GetCharacterSuitInfo(staticActor);
@@ -492,7 +492,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		{
 			if (characterSuitInfo.Section >= 9)
 			{
-				UIUtility.SetRareImg(m_qualityImg, Rarity.Rarity_SSR, staticActor?._0024MIC() ?? 0);
+				UIUtility.SetRareImg(m_qualityImg, Rarity.Rarity_SSR, staticActor?._0024IJC() ?? 0);
 			}
 			else if (characterSuitInfo.Section >= 6)
 			{
@@ -512,7 +512,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 				m_suitIetmPool.Allocate(out var _).Initialize(CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, charId) as StaticActor, equipSuitId);
 			}
 		}
-		m_suitDescItem.SetActiveSafely(_1: false);
+		m_suitDescItem.SetActiveSafely(p2: false);
 	}
 
 	public void UpdateCurEquiptUpgradeInfo()
@@ -520,14 +520,14 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		ConfigDataCharacterEquipRarityInfo confEquipRarityInfo = CharacterUtil.GetConfEquipRarityInfo(m_equipInfo);
 		if (confEquipRarityInfo != null)
 		{
-			m_equipInfo._0024Qgb(out var );
+			m_equipInfo._0024WGb(out var p);
 			int curSectionByRaraty = CharacterUtil.GetCurSectionByRaraty(m_equipInfo);
-			m_equiptIemCtrlCur.ShowInfo(confEquipRarityInfo, , curSectionByRaraty);
-			m_itemQuality1.SetActiveSafely(_1: false);
+			m_equiptIemCtrlCur.ShowInfo(confEquipRarityInfo, p, curSectionByRaraty);
+			m_itemQuality1.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_itemQuality1.SetActiveSafely(_1: false);
+			m_itemQuality1.SetActiveSafely(p2: false);
 		}
 		ConfigDataCharacterEquipEnhanceInfo confEquipEnhanceInfo = CharacterUtil.GetConfEquipEnhanceInfo(m_equipInfo);
 		m_propAddItemPool.Deactive();
@@ -540,15 +540,15 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 			for (int i = 0; i < properties.Count; i++)
 			{
 				CommonPropertyInfo commonPropertyInfo = properties.get_Item(i);
-				int num = 0;
+				int p2 = 0;
 				if (i <= properties2.Count)
 				{
-					num = properties2.get_Item(i).Value;
+					p2 = properties2.get_Item(i).Value;
 				}
 				EquipmentAddPropItemUIController equipmentAddPropItemUIController = m_propAddItemPool.Allocate(out var _);
 				if (equipmentAddPropItemUIController != null)
 				{
-					equipmentAddPropItemUIController.ShowProp(commonPropertyInfo.Id, num, commonPropertyInfo.Value);
+					equipmentAddPropItemUIController.ShowProp(commonPropertyInfo.Id, p2, commonPropertyInfo.Value);
 				}
 			}
 		}
@@ -565,28 +565,28 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 				}
 			}
 		}
-		m_propItemObj.SetActiveSafely(_1: false);
+		m_propItemObj.SetActiveSafely(p2: false);
 		if (confEquipRarityInfoByIdAndType != null)
 		{
-			m_itemDummy2Obj.SetActiveSafely(_1: true);
+			m_itemDummy2Obj.SetActiveSafely(p2: true);
 			int curMaxSection = CharacterUtil.GetCurMaxSection(m_equipInfo.CharId, m_equipInfo.EquipType, m_equipInfo.Section + 1);
 			int curSection = CharacterUtil.GetCurSection(m_equipInfo.CharId, m_equipInfo.EquipType, m_equipInfo.Section + 1);
 			m_equiptIemCtrlNext.ShowInfo(confEquipRarityInfoByIdAndType, curSection, curMaxSection);
-			m_nextEquiptNameText.text = ConfigDataUtils._0024MGb(confEquipRarityInfoByIdAndType.NameStrKey);
+			m_nextEquiptNameText.text = ConfigDataUtils._0024Shb(confEquipRarityInfoByIdAndType.NameStrKey);
 			if (m_curSelectItemCtrl != null)
 			{
 				m_imgNextTypeIcon.sprite = m_curSelectItemCtrl.m_imgType.sprite;
 			}
 			m_refineStateCtrl.SetToUIStateExtra("Normal");
-			m_itemQuality2.SetActiveSafely(_1: false);
+			m_itemQuality2.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_itemQuality2.SetActiveSafely(_1: false);
+			m_itemQuality2.SetActiveSafely(p2: false);
 			m_refineStateCtrl.SetToUIStateExtra("Full");
 			m_nextEquiptNameText.text = "";
-			m_itemDummy2Obj.SetActiveSafely(_1: false);
-			m_nextEquiptNameText.text = ConfigDataUtils._0024MGb(confEquipRarityInfo.NameStrKey);
+			m_itemDummy2Obj.SetActiveSafely(p2: false);
+			m_nextEquiptNameText.text = ConfigDataUtils._0024Shb(confEquipRarityInfo.NameStrKey);
 			if (m_curSelectItemCtrl != null)
 			{
 				m_imgNextTypeIcon.sprite = m_curSelectItemCtrl.m_imgType.sprite;
@@ -595,7 +595,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		UpdateUpgradeItemsCost(confEquipRarityInfoByIdAndType == null);
 	}
 
-	private void UpdateUpgradeItemsCost(bool _1)
+	private void UpdateUpgradeItemsCost(bool p1)
 	{
 		ConfigDataCharacterEquipEnhanceInfo confEquipEnhanceInfo = CharacterUtil.GetConfEquipEnhanceInfo(m_equipInfo);
 		if (confEquipEnhanceInfo == null)
@@ -603,17 +603,17 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 			Debug.LogError("in ShowCostItem, Get Conf error! ");
 			return;
 		}
-		int _2 = 0;
-		m_upgradeUIState.SetToUIStateExtra("Normal", true);
-		if (_1)
+		int p2 = 0;
+		m_upgradeUIState.SetToUIStateExtra("Normal", p2: true);
+		if (p1)
 		{
 			m_upgradeUIState.SetToUIStateExtra("Grey");
 		}
-		else if (!m_playerContext.GamePlayer._0024WMD(m_equipInfo.CharId, m_equipInfo.EquipType, out _2))
+		else if (!m_playerContext.GamePlayer._0024YND(m_equipInfo.CharId, m_equipInfo.EquipType, out p2))
 		{
 			m_upgradeUIState.SetToUIStateExtra("Grey");
 		}
-		if (!_1)
+		if (!p1)
 		{
 			RepeatedField<ItemInfo> needItems = confEquipEnhanceInfo.NeedItems;
 			Text[] array = new Text[4] { m_itemValueText1, m_itemValueText2, m_itemValueText3, m_itemValueText4 };
@@ -622,48 +622,48 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 				if (i < needItems.Count)
 				{
 					ItemInfo itemInfo = needItems.get_Item(i);
-					array[i].SetActiveSafely(_1: true);
-					m_itemlst.get_Item(i).SetActiveSafely(_1: true);
+					array[i].SetActiveSafely(p2: true);
+					m_itemlst.get_Item(i).SetActiveSafely(p2: true);
 					int count = itemInfo.Count;
-					int num = m_playerContext.GamePlayer._0024Qtd(itemInfo.ItemId, itemInfo.ItemType);
-					string itemCountStringWithColor = StringFormatUtil.GetItemCountStringWithColor(count, num);
-					m_itemlst.get_Item(i).SetItemInfo(itemInfo.ItemType, itemInfo.ItemId, count.ToString(), _1: false);
+					int p3 = m_playerContext.GamePlayer._0024Sud(itemInfo.ItemId, itemInfo.ItemType);
+					string itemCountStringWithColor = StringFormatUtil.GetItemCountStringWithColor(count, p3);
+					m_itemlst.get_Item(i).SetItemInfo(itemInfo.ItemType, itemInfo.ItemId, count.ToString(), p4: false);
 					array[i].text = itemCountStringWithColor;
 				}
 				else
 				{
-					array[i].SetActiveSafely(_1: false);
-					m_itemlst.get_Item(i).SetActiveSafely(_1: false);
+					array[i].SetActiveSafely(p2: false);
+					m_itemlst.get_Item(i).SetActiveSafely(p2: false);
 				}
 			}
 			string text = UIUtility.AddColorTag(confEquipEnhanceInfo.MoneyCost.ToString(), Color.white);
-			if (!GameStaticVar.gamePlayer._0024PjD(CurrencyType.CurrencyType_Gold, confEquipEnhanceInfo.MoneyCost))
+			if (!GameStaticVar.gamePlayer._0024RkD(CurrencyType.CurrencyType_Gold, confEquipEnhanceInfo.MoneyCost))
 			{
 				text = UIUtility.AddColorTag(confEquipEnhanceInfo.MoneyCost.ToString(), UIUtility.ColorYellow);
 			}
 			m_costValueText.text = text;
-			BlackJack.ProjectU.Common.CharacterInfo characterInfo = m_playerContext.GamePlayer._0024omD(m_equipInfo.CharId);
+			BlackJack.ProjectU.Common.CharacterInfo characterInfo = m_playerContext.GamePlayer._0024qnD(m_equipInfo.CharId);
 			if (characterInfo != null && characterInfo.Level >= confEquipEnhanceInfo.CharacterLevelLimit)
 			{
-				m_conditionValueText.SetActiveSafely(_1: false);
+				m_conditionValueText.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				m_conditionValueText.SetActiveSafely(_1: true);
-				m_conditionValueText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLevelNotEnough), confEquipEnhanceInfo.CharacterLevelLimit.ToString());
+				m_conditionValueText.SetActiveSafely(p2: true);
+				m_conditionValueText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterLevelNotEnough), confEquipEnhanceInfo.CharacterLevelLimit.ToString());
 			}
-			m_costValueText.SetActiveSafely(_1: true);
+			m_costValueText.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_costValueText.SetActiveSafely(_1: false);
-			m_conditionValueText.SetActiveSafely(_1: false);
+			m_costValueText.SetActiveSafely(p2: false);
+			m_conditionValueText.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnMaterialItemClick(UIControllerBase _1)
+	private void OnMaterialItemClick(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (!(commonItemIconUIController == null) && EventOnGetPath != null && EventOnGetPath != null)
 		{
 			EventOnGetPath(commonItemIconUIController.ItemType, commonItemIconUIController.ItemId, commonItemIconUIController.ItemCount);
@@ -672,10 +672,10 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 
 	private void UpdateOneClick()
 	{
-		int  = 0;
-		m_playerContext.GamePlayer._0024WMD(m_equipInfo.CharId, m_equipInfo.EquipType, out );
-		bool flag =  != 3500 &&  != 3212;
-		m_oneClickUpGradeButton.SetActiveSafely(flag && m_curMode == CharacterEquipForgeUITask.ForgePanelMode.Upgrade && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterEquipEnhanceOneClick, _1: false));
+		int p = 0;
+		m_playerContext.GamePlayer._0024YND(m_equipInfo.CharId, m_equipInfo.EquipType, out p);
+		bool flag = p != 3500 && p != 3212;
+		m_oneClickUpGradeButton.SetActiveSafely(flag && m_curMode == CharacterEquipForgeUITask.ForgePanelMode.Upgrade && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterEquipEnhanceOneClick, p2: false));
 	}
 
 	private void OnEnchanteBindComplete()
@@ -684,20 +684,20 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath));
 		PrefabControllerCreater.CreateAllControllers(gameObject);
 		poolInfoByName.prefab = gameObject;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		m_enchantItemPool.GetPoolInfoByName(m_TipItemPool).prefab = m_goTipObj;
 		m_goTipObj.transform.SetParent(m_enchantItemPool.transform, worldPositionStays: false);
 		m_goTipObj.SetActive(value: false);
 		m_enchantItemPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_enchantItemPool.CreatePools();
 		m_pointImagePool.Setup(m_enchantPointImage, m_enchantPointContent);
-		m_enchantPointImage.SetActiveSafely(_1: false);
-		m_enchantPointContent.SetActiveSafely(_1: true);
+		m_enchantPointImage.SetActiveSafely(p2: false);
+		m_enchantPointContent.SetActiveSafely(p2: true);
 		m_enhantSortUICtrl = GameObjectUtility.AddControllerToGameObject<CharacterEquipEnhantSortUIController>(m_enchantSortListPanel);
 		m_enhantSortUICtrl.EventOnConfirm += EnchantSortConfirmCb;
 		m_enhantSortUICtrl.EventOnCancel += EnchantSortCancelCb;
 		m_enchantSortButton.onClick.AddListener(EnchantSortButtonCb);
-		m_enchantLstRect.onValueChanged.AddListener(delegate
+		m_enchantLstRect.onValueChanged.AddListener((Vector2 p1) =>
 		{
 			RectTransform component = m_enchantPointContent.GetComponent<RectTransform>();
 			RectTransform component2 = m_enchantLstContent.GetComponent<RectTransform>();
@@ -707,7 +707,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 
 	private void EnchantSortButtonCb()
 	{
-		m_enchantSortListState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_enchantSortListState.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 			m_enhantSortUICtrl.UpdateView(m_enchantItems);
 		});
@@ -727,28 +727,28 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		m_enchantSortListState.SetToUIStateExtra("Close");
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (_1 == "bagItem")
+		if (p1 == "bagItem")
 		{
-			CommonItemIconUIController component = _1.gameObject.GetComponent<CommonItemIconUIController>();
+			CommonItemIconUIController component = p2.gameObject.GetComponent<CommonItemIconUIController>();
 			component.Init();
 			component.RegisterItemClickEvent(OnBagItemClick);
 			component.RegisterItemNeedFillEvent(OnBagItemNeedFill);
 		}
-		else if (_1 == m_TipItemPool && _1.gameObject.GetComponent<EnchantScrollTipController>() == null)
+		else if (p1 == m_TipItemPool && p2.gameObject.GetComponent<EnchantScrollTipController>() == null)
 		{
-			GameObjectUtility.AddControllerToGameObject<EnchantScrollTipController>(_1);
+			GameObjectUtility.AddControllerToGameObject<EnchantScrollTipController>(p2);
 		}
 	}
 
-	public EnchantScrollTipController BindTipToObj(CommonItemIconUIController _1)
+	public EnchantScrollTipController BindTipToObj(CommonItemIconUIController p1)
 	{
-		Transform transform = _1.transform.Find("ItemDummy");
+		Transform transform = p1.transform.Find("ItemDummy");
 		if (transform == null)
 		{
 			EnchantScrollTipController component = m_enchantItemPool.GetObjectFromPool(m_TipItemPool).GetComponent<EnchantScrollTipController>();
-			component.transform.SetParent(_1.transform);
+			component.transform.SetParent(p1.transform);
 			component.transform.localScale = Vector3.one;
 			RectTransform obj = component.gameObject.transform as RectTransform;
 			obj.anchorMin = new Vector2(0.5f, 0.5f);
@@ -761,9 +761,9 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		return transform.GetComponent<EnchantScrollTipController>();
 	}
 
-	public EnchantScrollTipController GetTipFromObj(CommonItemIconUIController _1)
+	public EnchantScrollTipController GetTipFromObj(CommonItemIconUIController p1)
 	{
-		Transform transform = _1.transform.Find("ItemDummy");
+		Transform transform = p1.transform.Find("ItemDummy");
 		if (transform != null)
 		{
 			return transform.GetComponent<EnchantScrollTipController>();
@@ -771,14 +771,14 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		return null;
 	}
 
-	private void UpdateEnchantScrollList(bool _1 = false)
+	private void UpdateEnchantScrollList(bool p1 = false)
 	{
 		InitEnchantItems();
 		if (m_curBagItem != null && !m_enchantItemsafterfilter.Contains(m_curBagItem))
 		{
 			m_curBagItem = null;
 		}
-		if (_1 && m_curBagItem == null && m_enchantItemsafterfilter.Count > 0)
+		if (p1 && m_curBagItem == null && m_enchantItemsafterfilter.Count > 0)
 		{
 			m_curBagItem = m_enchantItemsafterfilter.get_Item(0);
 			for (int i = 0; i < m_enchantItemsafterfilter.Count; i++)
@@ -799,16 +799,16 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		{
 			m_pointImagePool.Allocate(out var _);
 		}
-		m_enchantLstEmptyText.SetActiveSafely(_1: false);
+		m_enchantLstEmptyText.SetActiveSafely(p2: false);
 		if (m_enchantItemsafterfilter.Count == 0)
 		{
-			m_enchantLstEmptyText.SetActiveSafely(_1: true);
+			m_enchantLstEmptyText.SetActiveSafely(p2: true);
 		}
 	}
 
-	private void OnBagItemNeedFill(UIControllerBase _1)
+	private void OnBagItemNeedFill(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (commonItemIconUIController == null)
 		{
 			return;
@@ -816,7 +816,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		int itemIndex = commonItemIconUIController.ScrollItemCtrl.ItemIndex;
 		if (itemIndex < m_enchantItemsafterfilter.Count)
 		{
-			commonItemIconUIController.SetItemInfo(m_enchantItemsafterfilter.get_Item(itemIndex), _1: false, m_charDataType);
+			commonItemIconUIController.SetItemInfo(m_enchantItemsafterfilter.get_Item(itemIndex), p2: false, m_charDataType);
 			bool flag = m_curBagItem != null && m_curBagItem == m_enchantItemsafterfilter.get_Item(itemIndex);
 			if (flag)
 			{
@@ -825,13 +825,13 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 			commonItemIconUIController.ShowFrame(flag);
 			commonItemIconUIController.ShowCheckFrame(flag);
 			ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(m_enchantItemsafterfilter.get_Item(itemIndex).m_itemId);
-			if (configDataEnchantmentScrollInfo != null && !configDataEnchantmentScrollInfo.Careers.ContainsForCareerType(m_staticActor._0024eFC()))
+			if (configDataEnchantmentScrollInfo != null && !configDataEnchantmentScrollInfo.Careers.ContainsForCareerType(m_staticActor._0024ZgC()))
 			{
-				commonItemIconUIController.SetDark(_1: true);
+				commonItemIconUIController.SetDark(p1: true);
 			}
 			else
 			{
-				commonItemIconUIController.SetDark(_1: false);
+				commonItemIconUIController.SetDark(p1: false);
 			}
 			if (EnchantUICtrl.IsEnchantNew(m_enchantItemsafterfilter.get_Item(itemIndex).InstanceId))
 			{
@@ -842,7 +842,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 					{
 						m_itemTipCtrlList.Add(enchantScrollTipController);
 					}
-					enchantScrollTipController.Show(_1: true);
+					enchantScrollTipController.Show(p1: true);
 				}
 			}
 			else
@@ -850,18 +850,18 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 				EnchantScrollTipController tipFromObj = GetTipFromObj(commonItemIconUIController);
 				if (tipFromObj != null)
 				{
-					tipFromObj.Show(_1: false);
+					tipFromObj.Show(p1: false);
 				}
 			}
 		}
 		else
 		{
 			commonItemIconUIController.SetNoItemInfo();
-			commonItemIconUIController.SetNoItemState(_1: true);
+			commonItemIconUIController.SetNoItemState(p1: true);
 			EnchantScrollTipController tipFromObj2 = GetTipFromObj(commonItemIconUIController);
 			if (tipFromObj2 != null)
 			{
-				tipFromObj2.Show(_1: false);
+				tipFromObj2.Show(p1: false);
 			}
 		}
 	}
@@ -881,18 +881,18 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		m_enchantItemsafterfilter.Clear();
 		ClearTip();
 		CharacterUtil.GetEnchantmentScrollInfosByEquipType(m_equipInfo.EquipType, m_equipInfo.CharId, m_enhantSortUICtrl.mQualityFlag, m_enhantSortUICtrl.mTagFlag, m_charDataType, ref m_enchantItems, ref m_enchantItemsafterfilter);
-		m_enchantItemsafterfilter.Sort((BagItem bagItem, BagItem bagItem2) => BagUtilty.CompareJewelryByRarityAndIdDesc(bagItem, bagItem2));
+		m_enchantItemsafterfilter.Sort((BagItem p1, BagItem p2) => BagUtilty.CompareJewelryByRarityAndIdDesc(p1, p2));
 	}
 
-	private void OnBagItemClick(UIControllerBase _1)
+	private void OnBagItemClick(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (!(commonItemIconUIController == null) && commonItemIconUIController.BagItem != null)
 		{
 			if (m_curResonanceCtrl != null)
 			{
-				m_curResonanceCtrl.ShowFrame(_1: false);
-				m_curResonanceCtrl.ShowCheckFrame(_1: false);
+				m_curResonanceCtrl.ShowFrame(p1: false);
+				m_curResonanceCtrl.ShowCheckFrame(p1: false);
 			}
 			if (m_curBagItem == commonItemIconUIController.BagItem)
 			{
@@ -902,24 +902,24 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 			else
 			{
 				m_curResonanceCtrl = commonItemIconUIController;
-				m_curResonanceCtrl.ShowFrame(_1: true);
-				m_curResonanceCtrl.ShowCheckFrame(_1: true);
+				m_curResonanceCtrl.ShowFrame(p1: true);
+				m_curResonanceCtrl.ShowCheckFrame(p1: true);
 				m_curBagItem = m_curResonanceCtrl.BagItem;
 			}
 			m_EnchantUICtrl.ShowNext(m_curBagItem);
 		}
 	}
 
-	private void EquiptListItemCb(CharacterEquipmentForgeItemUIController _1)
+	private void EquiptListItemCb(CharacterEquipmentForgeItemUIController p1)
 	{
-		if (_1.EquipInfo != m_equipInfo)
+		if (p1.EquipInfo != m_equipInfo)
 		{
-			m_equipInfo = _1.EquipInfo;
+			m_equipInfo = p1.EquipInfo;
 			for (int i = 0; i < m_equipList.Count; i++)
 			{
-				m_equipList.get_Item(i).ShowFrame(m_equipList.get_Item(i) == _1);
+				m_equipList.get_Item(i).ShowFrame(m_equipList.get_Item(i) == p1);
 			}
-			m_curSelectItemCtrl = _1;
+			m_curSelectItemCtrl = p1;
 			UpdateCurEquiptUpgradeInfo();
 			UpdateOneClick();
 			if (EventOnEquiptChg != null)
@@ -929,7 +929,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		}
 	}
 
-	private void EquiptEchantingCb(CharacterEquipmentForgeItemUIController _1)
+	private void EquiptEchantingCb(CharacterEquipmentForgeItemUIController p1)
 	{
 		if (m_enchantingDescUICtrl == null)
 		{
@@ -939,30 +939,30 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		}
 		if (!m_enchantingDescDummy.activeSelf)
 		{
-			m_enchantingDescDummy.SetActiveSafely(_1: true);
+			m_enchantingDescDummy.SetActiveSafely(p2: true);
 		}
-		long scrollInstanceId = _1.EquipInfo.ScrollInstanceId;
-		InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024JhD<InstanceBagItem>(scrollInstanceId);
+		long scrollInstanceId = p1.EquipInfo.ScrollInstanceId;
+		InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024LiD<InstanceBagItem>(scrollInstanceId);
 		if (instanceBagItem != null)
 		{
 			ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(instanceBagItem.m_itemId);
 			if (configDataEnchantmentScrollInfo != null)
 			{
 				m_enchantingDescUICtrl.ShowView(m_equipInfo.CharId, configDataEnchantmentScrollInfo);
-				UpdateScrollDesPos(_1.m_enchantingBtn.gameObject);
+				UpdateScrollDesPos(p1.m_enchantingBtn.gameObject);
 			}
 		}
 	}
 
-	private void UpdateScrollDesPos(GameObject _1)
+	private void UpdateScrollDesPos(GameObject p1)
 	{
 		m_enchantingDescUICtrl.transform.localPosition = Vector3.zero;
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
 			Camera componentInParent = gameObject.GetComponentInParent<Camera>();
-			Vector3 vector = componentInParent.WorldToScreenPoint(_1.transform.position);
+			Vector3 vector = componentInParent.WorldToScreenPoint(p1.transform.position);
 			RectTransform rectTransform = m_enchantingDescUICtrl.transform as RectTransform;
-			float num = _1.GetComponent<RectTransform>().rect.width * 0.5f;
+			float num = p1.GetComponent<RectTransform>().rect.width * 0.5f;
 			float num2 = rectTransform.rect.width / 2f + num + 10f;
 			if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_enchantingDescDummy.transform as RectTransform, vector, componentInParent, out var localPoint))
 			{
@@ -988,9 +988,9 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		}
 	}
 
-	private void OnUpgradeToggleValueChanged(bool _1)
+	private void OnUpgradeToggleValueChanged(bool p1)
 	{
-		if (_1 && m_curMode != CharacterEquipForgeUITask.ForgePanelMode.Upgrade)
+		if (p1 && m_curMode != CharacterEquipForgeUITask.ForgePanelMode.Upgrade)
 		{
 			m_curMode = CharacterEquipForgeUITask.ForgePanelMode.Upgrade;
 			ShowView(m_staticActor, m_equipInfo, m_curMode);
@@ -1019,8 +1019,8 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 
 	private bool OnEnchantBefore()
 	{
-		int  = 0;
-		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_EquipEnhantment, out ))
+		int p = 0;
+		if (!m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_EquipEnhantment, out p))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_EquipEnhantment);
 			return false;
@@ -1028,9 +1028,9 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		return true;
 	}
 
-	private void OnEnchanteToggleValueChanged(bool _1)
+	private void OnEnchanteToggleValueChanged(bool p1)
 	{
-		if (_1 && m_curMode != CharacterEquipForgeUITask.ForgePanelMode.Enchante)
+		if (p1 && m_curMode != CharacterEquipForgeUITask.ForgePanelMode.Enchante)
 		{
 			m_curMode = CharacterEquipForgeUITask.ForgePanelMode.Enchante;
 			ShowView(m_staticActor, m_equipInfo, m_curMode);
@@ -1041,28 +1041,28 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		}
 	}
 
-	private void OnChangeEquip(CharacterEquipInfo _1)
+	private void OnChangeEquip(CharacterEquipInfo p1)
 	{
-		m_equipInfo = _1;
+		m_equipInfo = p1;
 		m_curResonanceCtrl = null;
 		m_curBagItem = null;
 		m_EnchantUICtrl.ShowNext(null);
 		UpdateEnchantScrollList();
 	}
 
-	private void OnRecommendBtClick(int _1)
+	private void OnRecommendBtClick(int p1)
 	{
 		if (EventRecommendBtClick != null)
 		{
-			EventRecommendBtClick(_1);
+			EventRecommendBtClick(p1);
 		}
 	}
 
-	private void OnSuitBtClick(int _1)
+	private void OnSuitBtClick(int p1)
 	{
 		if (EventSuitBtClick != null)
 		{
-			EventSuitBtClick(_1);
+			EventSuitBtClick(p1);
 		}
 	}
 
@@ -1072,7 +1072,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		{
 			return;
 		}
-		InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024JhD<InstanceBagItem>(m_equipInfo.ScrollInstanceId);
+		InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024LiD<InstanceBagItem>(m_equipInfo.ScrollInstanceId);
 		if (instanceBagItem == null)
 		{
 			Debug.LogError("Missing scroll instanceId:" + m_equipInfo.ScrollInstanceId);
@@ -1084,13 +1084,13 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 			Debug.LogError("Missing scroll cfg " + instanceBagItem.m_itemId);
 			return;
 		}
-		MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ScrollUnLoad), ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.NameStrKey)), () =>
+		MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ScrollUnLoad), ConfigDataUtils._0024Shb(configDataEnchantmentScrollInfo.NameStrKey)), () =>
 		{
 			if (m_charDataType == CharacterDetailDataType.Pvp)
 			{
-				new CustomizedCharUnEquipScrollReqNetTask(m_equipInfo.CharId, m_equipInfo.EquipType).Send((CustomizedCharUnEquipScrollReqNetTask customizedCharUnEquipScrollReqNetTask) =>
+				new CustomizedCharUnEquipScrollReqNetTask(m_equipInfo.CharId, m_equipInfo.EquipType).Send((CustomizedCharUnEquipScrollReqNetTask p1) =>
 				{
-					if (customizedCharUnEquipScrollReqNetTask.Result == 0)
+					if (p1.Result == 0)
 					{
 						ShowViewAftEnchant(m_staticActor, CharacterEquipForgeUITask.ForgePanelMode.Enchante);
 					}
@@ -1098,9 +1098,9 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 			}
 			else if (m_charDataType == CharacterDetailDataType.SBSect)
 			{
-				new SBSectCharUnEquipScrollReqNetTask(m_equipInfo.CharId, m_equipInfo.EquipType).Send((SBSectCharUnEquipScrollReqNetTask sBSectCharUnEquipScrollReqNetTask) =>
+				new SBSectCharUnEquipScrollReqNetTask(m_equipInfo.CharId, m_equipInfo.EquipType).Send((SBSectCharUnEquipScrollReqNetTask p1) =>
 				{
-					if (sBSectCharUnEquipScrollReqNetTask.Result == 0)
+					if (p1.Result == 0)
 					{
 						ShowViewAftEnchant(m_staticActor, CharacterEquipForgeUITask.ForgePanelMode.Enchante);
 					}
@@ -1108,9 +1108,9 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 			}
 			else if (m_charDataType == CharacterDetailDataType.EquipSeparator)
 			{
-				EquipSeparatorWrapper.SendUnEquipEnchanteMsg(m_equipInfo.CharId, m_equipInfo.EquipType, (bool flag) =>
+				EquipSeparatorWrapper.SendUnEquipEnchanteMsg(m_equipInfo.CharId, m_equipInfo.EquipType, (bool p1) =>
 				{
-					if (flag)
+					if (p1)
 					{
 						m_staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_equipInfo.CharId);
 						ShowViewAftEnchant(m_staticActor, CharacterEquipForgeUITask.ForgePanelMode.Enchante);
@@ -1120,9 +1120,9 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 			else
 			{
 				CharacterEquipEnchantUnLoadNetTask characterEquipEnchantUnLoadNetTask = new CharacterEquipEnchantUnLoadNetTask(m_equipInfo.CharId, m_equipInfo.EquipType);
-				characterEquipEnchantUnLoadNetTask.EventOnStop += (Task task) =>
+				characterEquipEnchantUnLoadNetTask.EventOnStop += (Task p1) =>
 				{
-					CharacterEquipEnchantUnLoadNetTask characterEquipEnchantUnLoadNetTask2 = task as CharacterEquipEnchantUnLoadNetTask;
+					CharacterEquipEnchantUnLoadNetTask characterEquipEnchantUnLoadNetTask2 = p1 as CharacterEquipEnchantUnLoadNetTask;
 					if (characterEquipEnchantUnLoadNetTask2.Result != 0)
 					{
 						TipWindowUITask.ShowTipWindow(characterEquipEnchantUnLoadNetTask2.Result, TipWindowUITask.TipType.Normal);
@@ -1153,12 +1153,12 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 
 	private void OnUpgradeSuccessBackBtn()
 	{
-		m_upgradeStateController.SetActiveSafely(_1: false);
+		m_upgradeStateController.SetActiveSafely(p2: false);
 	}
 
 	private void OnEnchantSuccessBackBtn()
 	{
-		m_enchantUIStateController.SetActiveSafely(_1: false);
+		m_enchantUIStateController.SetActiveSafely(p2: false);
 	}
 
 	public void OnGetGold()

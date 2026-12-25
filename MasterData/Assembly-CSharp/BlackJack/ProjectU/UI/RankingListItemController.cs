@@ -90,190 +90,190 @@ public class RankingListItemController : ScrollItemBaseUIController
 		}
 	}
 
-	public void ShowPlayerInfo(RankingListInfo _1)
+	public void ShowPlayerInfo(RankingListInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.RankingListType != RankingListType.RankingListType_GuildBattlePower)
+		if (p1.RankingListType != RankingListType.RankingListType_GuildBattlePower)
 		{
-			RankingListPlayerInfo playerInfo = RankingListUIUtil.GetPlayerInfo(_1, ItemIndex);
+			RankingListPlayerInfo playerInfo = RankingListUIUtil.GetPlayerInfo(p1, ItemIndex);
 			if (playerInfo != null && playerInfo.UserSummary != null)
 			{
-				ShowPlayerInfoImp(playerInfo.UserSummary, _1.RankingListType, playerInfo.Score, playerInfo.UserSummary.Name);
+				ShowPlayerInfoImp(playerInfo.UserSummary, p1.RankingListType, playerInfo.Score, playerInfo.UserSummary.Name);
 			}
 		}
 		else
 		{
-			GuildSimpleInfo guildInfo = RankingListUIUtil.GetGuildInfo(_1, ItemIndex);
+			GuildSimpleInfo guildInfo = RankingListUIUtil.GetGuildInfo(p1, ItemIndex);
 			if (guildInfo != null && guildInfo.Chairman != null)
 			{
-				ShowPlayerInfoImp(guildInfo.Chairman, _1.RankingListType, guildInfo.Fight, guildInfo.GuildName);
+				ShowPlayerInfoImp(guildInfo.Chairman, p1.RankingListType, guildInfo.Fight, guildInfo.GuildName);
 			}
 		}
 	}
 
-	public void ShowPlayerInfo(UserSummary _1, int _1, string _1)
+	public void ShowPlayerInfo(UserSummary p1, int p2, string p3)
 	{
-		ShowPlayerInfoImp(_1, RankingListType.RankingListType_None, _1, _1);
+		ShowPlayerInfoImp(p1, RankingListType.RankingListType_None, p2, p3);
 	}
 
-	public virtual void ShowSelfInfo(RankingListType _1, RankingListInfo _1)
-	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
-		{
-			return;
-		}
-		ShowCGTween();
-		UIUtility.SetPlayerHead(RankingListUIUtil.GetBottomSummaryInfo(_1), CharImage, RarityImage, FrameImage, _1: false);
-		LevelText.text = projectUPlayerContext.GamePlayer._0024uiD().ToString();
-		NameTextState.SetToUIStateExtra("Self");
-		NameTextSelf.text = RankingListUIUtil.GetBottomName(_1);
-		RankingListUIUtil.SetBottomNameplate(_1, m_nameTagDummy);
-		SwitchState.SetToUIStateExtra("Self");
-		bool flag = RankingListUIUtil.IsMeInRank(_1);
-		string text = ((!flag) ? "selfnothing" : "NumSelf");
-		if (flag)
-		{
-			if (_1.CurrRank == 1)
-			{
-				text = "one";
-			}
-			if (_1.CurrRank == 2)
-			{
-				text = "two";
-			}
-			if (_1.CurrRank == 3)
-			{
-				text = "three";
-			}
-		}
-		NumState.SetToUIStateExtra(text);
-		NumSelfText.text = ((!flag) ? string.Empty : _1.CurrRank.ToString());
-		string text2 = "Self";
-		if (_1 != null && _1.RankingListType == RankingListType.RankingListType_RiftAchievement)
-		{
-			text2 = "shizhijiSelf";
-		}
-		if (_1 != null && _1.RankingListType == RankingListType.RankingListType_RiftStar)
-		{
-			text2 = "shizhixiSelfStar";
-		}
-		TextState.SetToUIStateExtra(text2);
-		Text resultTextSelf = ResultTextSelf;
-		string text3 = (ReputationTextSelf.text = ((!flag) ? RankingListUIUtil.GetSelfScore(_1, m_curRankCharId).ToString() : _1.Score.ToString()));
-		resultTextSelf.text = text3;
-	}
-
-	public virtual void ShowSelfInfo(RankingListType _1, int _1, int _1)
+	public virtual void ShowSelfInfo(RankingListType p1, RankingListInfo p2)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
 		ShowCGTween();
-		UIUtility.SetPlayerHead(RankingListUIUtil.GetBottomSummaryInfo(_1), CharImage, RarityImage, FrameImage, _1: false);
-		LevelText.text = projectUPlayerContext.GamePlayer._0024uiD().ToString();
+		UIUtility.SetPlayerHead(RankingListUIUtil.GetBottomSummaryInfo(p1), CharImage, RarityImage, FrameImage, p5: false);
+		LevelText.text = projectUPlayerContext.GamePlayer._0024wjD().ToString();
 		NameTextState.SetToUIStateExtra("Self");
-		NameTextSelf.text = RankingListUIUtil.GetBottomName(_1);
-		RankingListUIUtil.SetBottomNameplate(_1, m_nameTagDummy);
+		NameTextSelf.text = RankingListUIUtil.GetBottomName(p1);
+		RankingListUIUtil.SetBottomNameplate(p1, m_nameTagDummy);
 		SwitchState.SetToUIStateExtra("Self");
-		bool flag = _1 > 0;
-		string text = ((!flag) ? "selfnothing" : "NumSelf");
+		bool flag = RankingListUIUtil.IsMeInRank(p2);
+		string p3 = ((!flag) ? "selfnothing" : "NumSelf");
 		if (flag)
 		{
-			if (_1 == 1)
+			if (p2.CurrRank == 1)
 			{
-				text = "one";
+				p3 = "one";
 			}
-			if (_1 == 2)
+			if (p2.CurrRank == 2)
 			{
-				text = "two";
+				p3 = "two";
 			}
-			if (_1 == 3)
+			if (p2.CurrRank == 3)
 			{
-				text = "three";
+				p3 = "three";
 			}
 		}
-		NumState.SetToUIStateExtra(text);
-		NumSelfText.text = ((!flag) ? string.Empty : _1.ToString());
-		string text2 = "Self";
-		if (_1 == RankingListType.RankingListType_RiftAchievement)
+		NumState.SetToUIStateExtra(p3);
+		NumSelfText.text = ((!flag) ? string.Empty : p2.CurrRank.ToString());
+		string p4 = "Self";
+		if (p2 != null && p2.RankingListType == RankingListType.RankingListType_RiftAchievement)
 		{
-			text2 = "shizhijiSelf";
+			p4 = "shizhijiSelf";
 		}
-		if (_1 == RankingListType.RankingListType_RiftStar)
+		if (p2 != null && p2.RankingListType == RankingListType.RankingListType_RiftStar)
 		{
-			text2 = "shizhixiSelfStar";
+			p4 = "shizhixiSelfStar";
 		}
-		TextState.SetToUIStateExtra(text2);
+		TextState.SetToUIStateExtra(p4);
 		Text resultTextSelf = ResultTextSelf;
-		string text3 = (ReputationTextSelf.text = ((!flag) ? RankingListUIUtil.GetSelfScore(_1, m_curRankCharId).ToString() : _1.ToString()));
-		resultTextSelf.text = text3;
+		string text = (ReputationTextSelf.text = ((!flag) ? RankingListUIUtil.GetSelfScore(p1, m_curRankCharId).ToString() : p2.Score.ToString()));
+		resultTextSelf.text = text;
 	}
 
-	protected virtual void ShowPlayerInfoImp(UserSummary _1, RankingListType _1, int _1, string _1)
+	public virtual void ShowSelfInfo(RankingListType p1, int p2, int p3)
+	{
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
+		{
+			return;
+		}
+		ShowCGTween();
+		UIUtility.SetPlayerHead(RankingListUIUtil.GetBottomSummaryInfo(p1), CharImage, RarityImage, FrameImage, p5: false);
+		LevelText.text = projectUPlayerContext.GamePlayer._0024wjD().ToString();
+		NameTextState.SetToUIStateExtra("Self");
+		NameTextSelf.text = RankingListUIUtil.GetBottomName(p1);
+		RankingListUIUtil.SetBottomNameplate(p1, m_nameTagDummy);
+		SwitchState.SetToUIStateExtra("Self");
+		bool flag = p2 > 0;
+		string p4 = ((!flag) ? "selfnothing" : "NumSelf");
+		if (flag)
+		{
+			if (p2 == 1)
+			{
+				p4 = "one";
+			}
+			if (p2 == 2)
+			{
+				p4 = "two";
+			}
+			if (p2 == 3)
+			{
+				p4 = "three";
+			}
+		}
+		NumState.SetToUIStateExtra(p4);
+		NumSelfText.text = ((!flag) ? string.Empty : p2.ToString());
+		string p5 = "Self";
+		if (p1 == RankingListType.RankingListType_RiftAchievement)
+		{
+			p5 = "shizhijiSelf";
+		}
+		if (p1 == RankingListType.RankingListType_RiftStar)
+		{
+			p5 = "shizhixiSelfStar";
+		}
+		TextState.SetToUIStateExtra(p5);
+		Text resultTextSelf = ResultTextSelf;
+		string text = (ReputationTextSelf.text = ((!flag) ? RankingListUIUtil.GetSelfScore(p1, m_curRankCharId).ToString() : p3.ToString()));
+		resultTextSelf.text = text;
+	}
+
+	protected virtual void ShowPlayerInfoImp(UserSummary p1, RankingListType p2, int p3, string p4)
 	{
 		ShowCGTween();
 		SwitchState.SetToUIStateExtra((ItemIndex % 2 == 0) ? "White" : "Empty");
-		string text;
+		string p5;
 		if (ItemIndex != 0)
 		{
 			if (ItemIndex == 1)
 			{
-				text = "two";
+				p5 = "two";
 			}
 			else
 			{
-				text = ((ItemIndex == 2) ? "three" : "Num");
+				p5 = ((ItemIndex == 2) ? "three" : "Num");
 			}
 		}
 		else
 		{
-			text = "one";
+			p5 = "one";
 		}
-		NumState.SetToUIStateExtra(text);
+		NumState.SetToUIStateExtra(p5);
 		NumText.text = (ItemIndex + 1).ToString();
-		UIUtility.SetPlayerHead(_1, CharImage, RarityImage, FrameImage, _1: false);
-		LevelText.text = _1.Level.ToString();
+		UIUtility.SetPlayerHead(p1, CharImage, RarityImage, FrameImage, p5: false);
+		LevelText.text = p1.Level.ToString();
 		NameTextState.SetToUIStateExtra("Normal");
-		NameText.text = _1;
-		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.EquipTitleId);
+		NameText.text = p4;
+		UIUtility.SetPlayerNameplate(m_nameTagDummy, p1.EquipTitleId);
 		string empty = string.Empty;
-		string text2;
-		switch (_1)
+		string p6;
+		switch (p2)
 		{
 		case RankingListType.RankingListType_RiftAchievement:
-			text2 = "shizhiji";
+			p6 = "shizhiji";
 			break;
 		case RankingListType.RankingListType_RiftStar:
-			text2 = "shizhixiStar";
+			p6 = "shizhixiStar";
 			break;
 		case RankingListType.RankingListType_ChampionChar:
 		{
-			text2 = "CombatEffectiveness";
-			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(_1.ChampionCharId);
-			empty = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FalseData);
-			StrongCharNameText.text = ((configDataCharacterInfo2 != null) ? ConfigDataUtils._0024MGb(configDataCharacterInfo2.NameStrKey) : empty);
+			p6 = "CombatEffectiveness";
+			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(p1.ChampionCharId);
+			empty = ConfigDataUtils._0024thb(StringTableId.StringTableId_FalseData);
+			StrongCharNameText.text = ((configDataCharacterInfo2 != null) ? ConfigDataUtils._0024Shb(configDataCharacterInfo2.NameStrKey) : empty);
 			break;
 		}
 		case RankingListType.RankingListType_SingleChar:
 		{
-			text2 = "CombatEffectiveness";
+			p6 = "CombatEffectiveness";
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_curRankCharId);
-			empty = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FalseData);
-			StrongCharNameText.text = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey) : empty);
+			empty = ConfigDataUtils._0024thb(StringTableId.StringTableId_FalseData);
+			StrongCharNameText.text = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey) : empty);
 			break;
 		}
 		default:
-			text2 = "Normal";
+			p6 = "Normal";
 			break;
 		}
-		TextState.SetToUIStateExtra(text2);
+		TextState.SetToUIStateExtra(p6);
 		Text resultText = ResultText;
-		string text3 = (ReputationText.text = _1.ToString());
-		resultText.text = text3;
+		string text = (ReputationText.text = p3.ToString());
+		resultText.text = text;
 		MagnifierText.SetTextSafely(ResultText.text);
 	}
 

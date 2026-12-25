@@ -3,26 +3,26 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public sealed class ActorBufAttachBufBetweenMasterAndSummonsOnStage(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufAttachBuf2Targets(_1, _1, _1, _1)
+public sealed class ActorBufAttachBufBetweenMasterAndSummonsOnStage(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufAttachBuf2Targets(p1, p2, p3, p4)
 {
 	private sealed class ActorBufEffectTargetsCollectorBetweenMasterAndSummons : ActorBufEffectTargetsCollector
 	{
-		private readonly ActorBufAttachBufBetweenMasterAndSummonsOnStage _0024DH;
+		private readonly ActorBufAttachBufBetweenMasterAndSummonsOnStage _0024eH;
 
-		public ActorBufEffectTargetsCollectorBetweenMasterAndSummons(ActorBufAttachBufBetweenMasterAndSummonsOnStage _1)
-			: base(_1, _1._0024jk(), _1._0024Jk())
+		public ActorBufEffectTargetsCollectorBetweenMasterAndSummons(ActorBufAttachBufBetweenMasterAndSummonsOnStage p1)
+			: base(p1, p1._0024jk(), p1._0024Jk())
 		{
-			_0024DH = _1;
+			_0024eH = p1;
 		}
 
-		public override void _0024RkC()
+		public override void _0024plC()
 		{
-			_0024DH._0024Gk();
+			_0024eH._0024Gk();
 			List<BattleActorBase> list = new List<BattleActorBase>();
 			HashSet<BattleActorBase> hashSet = new HashSet<BattleActorBase>();
-			foreach (Grid2D item in _0024DH._0024CH)
+			foreach (Grid2D item in _0024eH._0024dH)
 			{
-				BattleGrid battleGrid = _0024DH._0024El()._0024tEd(item);
+				BattleGrid battleGrid = _0024eH._0024El()._0024vFd(item);
 				if (battleGrid != null)
 				{
 					BattleActorChar battleActorChar = battleGrid._0024JH();
@@ -36,69 +36,69 @@ public sealed class ActorBufAttachBufBetweenMasterAndSummonsOnStage(int _1, Conf
 		}
 	}
 
-	private readonly List<Grid2D> _0024BH = new List<Grid2D>();
+	private readonly List<Grid2D> _0024cH = new List<Grid2D>();
 
-	private readonly HashSet<Grid2D> _0024cH = new HashSet<Grid2D>();
+	private readonly HashSet<Grid2D> _0024CH = new HashSet<Grid2D>();
 
-	private readonly List<Grid2D> _0024CH = new List<Grid2D>();
+	private readonly List<Grid2D> _0024dH = new List<Grid2D>();
 
-	private readonly HashSet<Grid2D> _0024dH = new HashSet<Grid2D>();
+	private readonly HashSet<Grid2D> _0024DH = new HashSet<Grid2D>();
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBetweenMasterAndSummons(this);
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024BH.Count > 0;
+		return _0024cH.Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		this._0024Op(_0024kk(), _0024BH, false, false);
-		base._0024ikC();
+		this._0024Op(_0024kk(), _0024cH, p4: false, p5: false);
+		base._0024FlC();
 	}
 
-	protected override int _0024NkC()
+	protected override int _0024llC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024okC()
+	protected override int _0024LlC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
 	private void _0024Gk()
 	{
-		_0024BH.Clear();
 		_0024cH.Clear();
 		_0024CH.Clear();
 		_0024dH.Clear();
+		_0024DH.Clear();
 		BattleActorChar battleActorChar = m_owner.Master;
 		if (battleActorChar == null && m_owner.MasterID > 0)
 		{
-			battleActorChar = _0024El()._0024Tdd(m_owner.MasterID) as BattleActorChar;
+			battleActorChar = _0024El()._0024Ved(m_owner.MasterID) as BattleActorChar;
 		}
 		_0024hk(battleActorChar);
-		foreach (BattleActorChar item in _0024El()._0024qUC())
+		foreach (BattleActorChar item in _0024El()._0024QVC())
 		{
-			if (item != null && item.MasterID == m_owner._0024AFC())
+			if (item != null && item.MasterID == m_owner._0024wgC())
 			{
 				_0024hk(item);
 			}
 		}
 	}
 
-	private void _0024hk(BattleActorChar _1)
+	private void _0024hk(BattleActorChar p1)
 	{
-		if (_1 == null || _1._0024MFC() || _1._0024ojC() || !_0024Hk(_1))
+		if (p1 == null || p1._0024iGC() || p1._0024kkC() || !_0024Hk(p1))
 		{
 			return;
 		}
-		Grid2D grid2D = m_owner._0024lFC();
-		Grid2D grid2D2 = _1._0024lFC();
+		Grid2D grid2D = m_owner._0024GGC();
+		Grid2D grid2D2 = p1._0024GGC();
 		int num = ((grid2D.X < grid2D2.X) ? grid2D.X : grid2D2.X);
 		int num2 = ((grid2D.X >= grid2D2.X) ? grid2D.X : grid2D2.X);
 		int num3 = ((grid2D.Y < grid2D2.Y) ? grid2D.Y : grid2D2.Y);
@@ -122,25 +122,25 @@ public sealed class ActorBufAttachBufBetweenMasterAndSummonsOnStage(int _1, Conf
 		}
 	}
 
-	private bool _0024Hk(BattleActorChar _1)
+	private bool _0024Hk(BattleActorChar p1)
 	{
-		return _1._0024mgC(_0024wK())?._0024zkC() ?? false;
+		return p1._0024ihC(_0024wK())?._0024WlC() ?? false;
 	}
 
-	private void _0024ik(Grid2D _1)
+	private void _0024ik(Grid2D p1)
 	{
-		if (_0024cH.Add(_1))
+		if (_0024CH.Add(p1))
 		{
-			_0024BH.Add(_1);
+			_0024cH.Add(p1);
 		}
-		_0024Ik(_1);
+		_0024Ik(p1);
 	}
 
-	private void _0024Ik(Grid2D _1)
+	private void _0024Ik(Grid2D p1)
 	{
-		if (_0024dH.Add(_1))
+		if (_0024DH.Add(p1))
 		{
-			_0024CH.Add(_1);
+			_0024dH.Add(p1);
 		}
 	}
 

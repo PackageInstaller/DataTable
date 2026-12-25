@@ -43,38 +43,38 @@ public class RelicBattleLevelItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		m_entryId = _1;
-		m_levelId = _1;
-		RelicBattleLevelInfo levelInfo = RelicBattleMainUtil.GetLevelInfo(_1, _1);
-		ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleLevelInfo(_1);
+		m_entryId = p1;
+		m_levelId = p2;
+		RelicBattleLevelInfo levelInfo = RelicBattleMainUtil.GetLevelInfo(p1, p2);
+		ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleLevelInfo(p2);
 		m_tagStateCtrl.SetToUIStateExtra((configDataRelicBattleLevelInfo.LevelType == RelicBattleLevelType.RelicBattleLevelType_ShareBattle) ? "GongZhan" : "LuanDou");
-		m_damageText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(levelInfo._0024KKb()));
-		bool flag = RelicBattleMainUtil.IsLevelUnlock(_1, _1);
+		m_damageText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(levelInfo._0024Qlb()));
+		bool flag = RelicBattleMainUtil.IsLevelUnlock(p1, p2);
 		bool flag2 = levelInfo.FirstPass && levelInfo.BattleRecordInfo != null && levelInfo.BattleRecordInfo.CharInfos != null && levelInfo.BattleRecordInfo.CharInfos.Count > 0;
 		int num = ((levelInfo.BattleRecordInfo != null && levelInfo.BattleRecordInfo.CompleteAchIds != null) ? levelInfo.BattleRecordInfo.CompleteAchIds.Count : 0);
 		m_missionCountText.SetTextSafely((!flag) ? configDataRelicBattleLevelInfo.BattleAchievement.Count : num);
 		CommonUIStateController lockStateCtrl = m_lockStateCtrl;
-		string text;
+		string p3;
 		if (flag)
 		{
-			text = (flag2 ? "Normal" : "Gray");
+			p3 = (flag2 ? "Normal" : "Gray");
 		}
 		else
 		{
-			text = "GrayAndLock";
+			p3 = "GrayAndLock";
 		}
-		lockStateCtrl.SetToUIStateExtra(text);
+		lockStateCtrl.SetToUIStateExtra(p3);
 		if (flag2)
 		{
 			int relicCharId = levelInfo.BattleRecordInfo.RelicCharId;
-			m_image.sprite = UIUtility.GetHeadIconWithSkin(relicCharId, _1: false);
+			m_image.sprite = UIUtility.GetHeadIconWithSkin(relicCharId, p2: false);
 		}
 		if (m_redPointComp != null)
 		{
-			m_redPointComp._0024Gpb(0, _1.ToString());
-			m_redPointComp._0024Fpb();
+			m_redPointComp._0024oPb(0, p2.ToString());
+			m_redPointComp._0024nPb();
 		}
 	}
 

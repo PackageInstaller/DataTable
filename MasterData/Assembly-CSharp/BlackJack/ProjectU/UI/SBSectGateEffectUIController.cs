@@ -36,10 +36,10 @@ public class SBSectGateEffectUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_closeBtn.AddClickListener(OnCloseBtnClick);
 		m_gateEffectItemUICtrlPool.Setup(m_effectItemProto, m_effectItemRoot);
-		m_effectItemProto.SetActiveSafely(_1: false);
+		m_effectItemProto.SetActiveSafely(p2: false);
 	}
 
-	public void ShowEffectItems(int _1, int _1)
+	public void ShowEffectItems(int p1, int p2)
 	{
 		Dictionary<int, ConfigDataSelfBuildSectCityLevelInfo> allConfigDataSelfBuildSectCityLevelInfo = ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectCityLevelInfo();
 		if (allConfigDataSelfBuildSectCityLevelInfo == null)
@@ -48,7 +48,7 @@ public class SBSectGateEffectUIController : UIControllerBase
 		}
 		m_gateEffectItemUICtrlPool.Deactive();
 		List<ConfigDataSelfBuildSectCityLevelInfo> list = (from configDataSelfBuildSectCityLevelInfo in allConfigDataSelfBuildSectCityLevelInfo.Values
-			where configDataSelfBuildSectCityLevelInfo.CityId == _1
+			where configDataSelfBuildSectCityLevelInfo.CityId == p1
 			orderby configDataSelfBuildSectCityLevelInfo.Level
 			select configDataSelfBuildSectCityLevelInfo).ToList();
 		int num = list.Min((ConfigDataSelfBuildSectCityLevelInfo configDataSelfBuildSectCityLevelInfo) => configDataSelfBuildSectCityLevelInfo.Level);
@@ -57,19 +57,19 @@ public class SBSectGateEffectUIController : UIControllerBase
 		{
 			GateEffectItemUICtrl gateEffectItemUICtrl = m_gateEffectItemUICtrlPool.Allocate();
 			gateEffectItemUICtrl.transform.SetAsFirstSibling();
-			gateEffectItemUICtrl.SetInfo(item.Level > _1, item.Level, item.MajorCityEffectDesc, item.Level == _1);
+			gateEffectItemUICtrl.SetInfo(item.Level > p2, item.Level, item.MajorCityEffectDesc, item.Level == p2);
 		}
-		m_scrollRect.horizontalNormalizedPosition = 1f * (float)(_1 - num) / (float)num2;
+		m_scrollRect.horizontalNormalizedPosition = 1f * (float)(p2 - num) / (float)num2;
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

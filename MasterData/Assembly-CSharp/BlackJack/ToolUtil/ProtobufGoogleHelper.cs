@@ -9,12 +9,12 @@ namespace BlackJack.ToolUtil;
 
 public static class ProtobufGoogleHelper
 {
-	public static object DeserializeMsgByType(Type _1, Stream _1)
+	public static object DeserializeMsgByType(Type p1, Stream p2)
 	{
 		try
 		{
-			IMessage message = (IMessage)Activator.CreateInstance(_1);
-			message.MergeFrom(_1);
+			IMessage message = (IMessage)Activator.CreateInstance(p1);
+			message.MergeFrom(p2);
 			return message;
 		}
 		catch (Exception arg)
@@ -24,12 +24,12 @@ public static class ProtobufGoogleHelper
 		}
 	}
 
-	public static object DeserializeMsgByType(Type _1, ByteString _1)
+	public static object DeserializeMsgByType(Type p1, ByteString p2)
 	{
 		try
 		{
-			IMessage message = (IMessage)Activator.CreateInstance(_1);
-			message.MergeFrom(_1);
+			IMessage message = (IMessage)Activator.CreateInstance(p1);
+			message.MergeFrom(p2);
 			return message;
 		}
 		catch (Exception arg)
@@ -39,12 +39,12 @@ public static class ProtobufGoogleHelper
 		}
 	}
 
-	public static object DeserializeMsgByType(Type _1, byte[] _1, int _1, int _1)
+	public static object DeserializeMsgByType(Type p1, byte[] p2, int p3, int p4)
 	{
 		try
 		{
-			IMessage message = (IMessage)Activator.CreateInstance(_1);
-			message.MergeFrom(_1, _1, _1);
+			IMessage message = (IMessage)Activator.CreateInstance(p1);
+			message.MergeFrom(p2, p3, p4);
 			return message;
 		}
 		catch (Exception arg)
@@ -54,70 +54,70 @@ public static class ProtobufGoogleHelper
 		}
 	}
 
-	public static void DeserializeListObject<T>(Type _1, byte[] _1, int _1, int _1, ref List<T> _1)
+	public static void DeserializeListObject<T>(Type p1, byte[] p2, int p3, int p4, ref List<T> p5)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		if (_1 == null)
+		if (p5 == null)
 		{
-			_1 = new List<T>();
+			p5 = new List<T>();
 		}
-		int num = _1;
-		while (num < _1)
+		int num = p3;
+		while (num < p4)
 		{
-			int network = BitConverter.ToInt32(_1, num);
+			int network = BitConverter.ToInt32(p2, num);
 			network = IPAddress.NetworkToHostOrder(network);
 			num += 4;
-			object obj = DeserializeMsgByType(_1, _1, num, network);
+			object obj = DeserializeMsgByType(p1, p2, num, network);
 			if (obj != null)
 			{
-				_1.Add((T)obj);
+				p5.Add((T)obj);
 			}
 			num += network;
 		}
 	}
 
-	public static void DeserializeListObject<T>(Type _1, byte[] _1, ref List<T> _1) where T : IMessage<T>, new()
+	public static void DeserializeListObject<T>(Type p1, byte[] p2, ref List<T> p3) where T : IMessage<T>, new()
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		if (_1 == null)
+		if (p3 == null)
 		{
-			_1 = new List<T>();
+			p3 = new List<T>();
 		}
 		int num = 0;
-		while (num < _1.Length)
+		while (num < p2.Length)
 		{
-			int network = BitConverter.ToInt32(_1, num);
+			int network = BitConverter.ToInt32(p2, num);
 			network = IPAddress.NetworkToHostOrder(network);
 			num += 4;
-			T val = DeserializeObject<T>(_1, num, network);
+			T val = DeserializeObject<T>(p2, num, network);
 			if (val != null)
 			{
-				_1.Add(val);
+				p3.Add(val);
 			}
 			num += network;
 		}
 	}
 
-	public static void DeserializeListObject<T>(Dictionary<int, T> _1, byte[] _1) where T : IMessage<T>, new()
+	public static void DeserializeListObject<T>(Dictionary<int, T> p1, byte[] p2) where T : IMessage<T>, new()
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
 		FieldDescriptor fieldDescriptor = null;
 		int num = 0;
-		while (num < _1.Length)
+		while (num < p2.Length)
 		{
-			int network = BitConverter.ToInt32(_1, num);
+			int network = BitConverter.ToInt32(p2, num);
 			network = IPAddress.NetworkToHostOrder(network);
 			num += 4;
-			T val = DeserializeObject<T>(_1, num, network);
+			T val = DeserializeObject<T>(p2, num, network);
 			if (val != null)
 			{
 				if (fieldDescriptor == null)
@@ -125,29 +125,29 @@ public static class ProtobufGoogleHelper
 					fieldDescriptor = val.Descriptor.FindFieldByName("ID");
 				}
 				int key = (int)fieldDescriptor.Accessor.GetValue(val);
-				_1.Add(key, val);
+				p1.Add(key, val);
 			}
 			num += network;
 		}
 	}
 
-	public static T DeserializeObject<T>(byte[] _1) where T : IMessage<T>, new()
+	public static T DeserializeObject<T>(byte[] p1) where T : IMessage<T>, new()
 	{
-		return new MessageParser<T>(() => new T()).ParseFrom(_1);
+		return new MessageParser<T>(() => new T()).ParseFrom(p1);
 	}
 
-	public static T DeserializeObject<T>(byte[] _1, int _1, int _1) where T : IMessage<T>, new()
+	public static T DeserializeObject<T>(byte[] p1, int p2, int p3) where T : IMessage<T>, new()
 	{
-		return new MessageParser<T>(() => new T()).ParseFrom(_1, _1, _1);
+		return new MessageParser<T>(() => new T()).ParseFrom(p1, p2, p3);
 	}
 
-	public static void SerializeObject(object _1, Stream _1)
+	public static void SerializeObject(object p1, Stream p2)
 	{
 		try
 		{
-			if (_1 is IMessage)
+			if (p1 is IMessage)
 			{
-				((IMessage)_1).WriteTo(_1);
+				((IMessage)p1).WriteTo(p2);
 			}
 		}
 		catch (Exception arg)
@@ -157,13 +157,13 @@ public static class ProtobufGoogleHelper
 		}
 	}
 
-	public static byte[] SerializeObject(object _1)
+	public static byte[] SerializeObject(object p1)
 	{
 		try
 		{
-			if (_1 is IMessage)
+			if (p1 is IMessage)
 			{
-				return ((IMessage)_1).ToByteArray();
+				return ((IMessage)p1).ToByteArray();
 			}
 		}
 		catch (Exception arg)
@@ -174,11 +174,11 @@ public static class ProtobufGoogleHelper
 		return null;
 	}
 
-	public static byte[] SerializeObject<T>(T _1) where T : IMessage
+	public static byte[] SerializeObject<T>(T p1) where T : IMessage
 	{
 		try
 		{
-			return _1.ToByteArray();
+			return p1.ToByteArray();
 		}
 		catch (Exception arg)
 		{
@@ -187,28 +187,28 @@ public static class ProtobufGoogleHelper
 		}
 	}
 
-	public static int GetObjectSerializeSize(object _1)
+	public static int GetObjectSerializeSize(object p1)
 	{
-		if (_1 is IMessage)
+		if (p1 is IMessage)
 		{
-			return ((IMessage)_1).CalculateSize();
+			return ((IMessage)p1).CalculateSize();
 		}
 		return 0;
 	}
 
-	public static void SerializeList<T>(List<T> _1, Stream _1)
+	public static void SerializeList<T>(List<T> p1, Stream p2)
 	{
 		try
 		{
 			using MemoryStream memoryStream = new MemoryStream();
-			foreach (T item in _1)
+			foreach (T item in p1)
 			{
 				memoryStream.Position = 0L;
 				((IMessage)(object)item).WriteTo(memoryStream);
 				int num = (int)memoryStream.Position;
 				byte[] bytes = BitConverter.GetBytes(IPAddress.HostToNetworkOrder(num));
-				_1.Write(bytes, 0, bytes.Length);
-				_1.Write(memoryStream.ToArray(), 0, num);
+				p2.Write(bytes, 0, bytes.Length);
+				p2.Write(memoryStream.ToArray(), 0, num);
 			}
 		}
 		catch (Exception arg)

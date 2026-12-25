@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildBattleReportUITask(string _1) : UITask(typeof(GuildBattleReportUITask).Name)
+public class GuildBattleReportUITask(string p1) : UITask(typeof(GuildBattleReportUITask).Name)
 {
 	private GuildBattleReportUIController m_mainCtrl;
 
@@ -63,8 +63,8 @@ public class GuildBattleReportUITask(string _1) : UITask(typeof(GuildBattleRepor
 
 	public static void StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(GuildBattleReportUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentCustom);
+		UIIntentCustom p = new UIIntentCustom(typeof(GuildBattleReportUITask).Name);
+		UIManager.Instance.StartUITask(p);
 	}
 
 	protected override void InitAllUIControllers()
@@ -89,24 +89,24 @@ public class GuildBattleReportUITask(string _1) : UITask(typeof(GuildBattleRepor
 		{
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.GetShowUIProcess(), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				UpdateToggle(m_curToggle);
 			}
 		});
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		GuildNetworkUtil.UpdateGuildInfo(GuildDataSectionId.GuildBattleDS, _1);
+		GuildNetworkUtil.UpdateGuildInfo(GuildDataSectionId.GuildBattleDS, p2);
 	}
 
 	private void UpdateReplayView()
 	{
-		List<GuildBattleReportInfo> list = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null)?.GetAllBattleReports();
-		m_mainCtrl.UpdateReplayView(list);
+		List<GuildBattleReportInfo> p = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oyd() : null)?.GetAllBattleReports();
+		m_mainCtrl.UpdateReplayView(p);
 	}
 
 	private void UpdateRankView()
@@ -115,9 +115,9 @@ public class GuildBattleReportUITask(string _1) : UITask(typeof(GuildBattleRepor
 		{
 			m_battleRankConfigId = GuildBattleMainUIUtil.GetSeverSeasonId();
 			GuildBattleSeasonRecordReqNetTask guildBattleSeasonRecordReqNetTask = new GuildBattleSeasonRecordReqNetTask();
-			guildBattleSeasonRecordReqNetTask.EventOnStop += (Task task) =>
+			guildBattleSeasonRecordReqNetTask.EventOnStop += (Task p1) =>
 			{
-				GuildBattleSeasonRecordReqNetTask guildBattleSeasonRecordReqNetTask2 = task as GuildBattleSeasonRecordReqNetTask;
+				GuildBattleSeasonRecordReqNetTask guildBattleSeasonRecordReqNetTask2 = p1 as GuildBattleSeasonRecordReqNetTask;
 				if (guildBattleSeasonRecordReqNetTask2.Result != 0)
 				{
 					CommonUtility.ShowErrorCodeStringInfo(guildBattleSeasonRecordReqNetTask2.Result);
@@ -141,9 +141,9 @@ public class GuildBattleReportUITask(string _1) : UITask(typeof(GuildBattleRepor
 			m_battleStageConfigId = GuildBattleMainUIUtil.GetSeverSeasonId();
 			m_battleStage = GuildBattleMainUIUtil.GetStage();
 			GuildBattleSeasonStageReqNetTask guildBattleSeasonStageReqNetTask = new GuildBattleSeasonStageReqNetTask();
-			guildBattleSeasonStageReqNetTask.EventOnStop += (Task task) =>
+			guildBattleSeasonStageReqNetTask.EventOnStop += (Task p1) =>
 			{
-				GuildBattleSeasonStageReqNetTask guildBattleSeasonStageReqNetTask2 = task as GuildBattleSeasonStageReqNetTask;
+				GuildBattleSeasonStageReqNetTask guildBattleSeasonStageReqNetTask2 = p1 as GuildBattleSeasonStageReqNetTask;
 				if (guildBattleSeasonStageReqNetTask2.Result != 0)
 				{
 					CommonUtility.ShowErrorCodeStringInfo(guildBattleSeasonStageReqNetTask2.Result);
@@ -160,18 +160,18 @@ public class GuildBattleReportUITask(string _1) : UITask(typeof(GuildBattleRepor
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Pause();
 	}
 
-	private void OnToggleBtnClickCb(ENReportToggleType _1)
+	private void OnToggleBtnClickCb(ENReportToggleType p1)
 	{
-		m_curToggle = _1;
-		UpdateToggle(_1);
+		m_curToggle = p1;
+		UpdateToggle(p1);
 	}
 
-	private void UpdateToggle(ENReportToggleType _1)
+	private void UpdateToggle(ENReportToggleType p1)
 	{
 		switch (m_curToggle)
 		{
@@ -187,9 +187,9 @@ public class GuildBattleReportUITask(string _1) : UITask(typeof(GuildBattleRepor
 		}
 	}
 
-	private void OnReplayInfo(GuildBattleReportInfo _1)
+	private void OnReplayInfo(GuildBattleReportInfo p1)
 	{
-		GuildBattleUtil.ReplayGuildBattleReport(_1, (bool flag) =>
+		GuildBattleUtil.ReplayGuildBattleReport(p1, (bool flag) =>
 		{
 			if (!flag)
 			{
@@ -198,24 +198,24 @@ public class GuildBattleReportUITask(string _1) : UITask(typeof(GuildBattleRepor
 		});
 	}
 
-	private int SeasonRecordSortFun(GuildBattleSeasonRecord _1, GuildBattleSeasonRecord _1)
+	private int SeasonRecordSortFun(GuildBattleSeasonRecord p1, GuildBattleSeasonRecord p2)
 	{
-		if (_1.SeasonStartDate != _1.SeasonStartDate)
+		if (p1.SeasonStartDate != p2.SeasonStartDate)
 		{
-			if (_1.SeasonStartDate <= _1.SeasonStartDate)
+			if (p1.SeasonStartDate <= p2.SeasonStartDate)
 			{
 				return 1;
 			}
 			return -1;
 		}
-		return _1.SeasonId - _1.SeasonId;
+		return p1.SeasonId - p2.SeasonId;
 	}
 
-	private int StageRecordSortFun(GuildBattleStageRecordInfo _1, GuildBattleStageRecordInfo _1)
+	private int StageRecordSortFun(GuildBattleStageRecordInfo p1, GuildBattleStageRecordInfo p2)
 	{
-		if (_1.Stage != _1.Stage)
+		if (p1.Stage != p2.Stage)
 		{
-			if (_1.Stage <= _1.Stage)
+			if (p1.Stage <= p2.Stage)
 			{
 				return 1;
 			}
@@ -224,37 +224,37 @@ public class GuildBattleReportUITask(string _1) : UITask(typeof(GuildBattleRepor
 		return 0;
 	}
 
-	private void OnEventOnPlayerItemClickCb(string _1)
+	private void OnEventOnPlayerItemClickCb(string p1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && !(_1 == projectUPlayerContext.GamePlayer._0024ojD()))
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && !(p1 == projectUPlayerContext.GamePlayer._0024qkD()))
 		{
-			GuildBattleMainUIUtil.ShowPlayerSimpleInfoUITask(_1);
+			GuildBattleMainUIUtil.ShowPlayerSimpleInfoUITask(p1);
 		}
 	}
 
-	private void OnRemindBtnClick(UIControllerBase _1)
+	private void OnRemindBtnClick(UIControllerBase p1)
 	{
-		m_remindCtrl.m_stateCtrl.SetToUIStateExtra("Show", false, false);
-		IEnumerable<GuildMemberInfo> enumerable = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null)?._0024BBC();
-		m_remindCtrl.UpdateRemindView(enumerable);
+		m_remindCtrl.m_stateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
+		IEnumerable<GuildMemberInfo> p2 = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oyd() : null)?._0024WcC();
+		m_remindCtrl.UpdateRemindView(p2);
 	}
 
-	private void OnRemindItemClick(GuildMemberInfo _1)
+	private void OnRemindItemClick(GuildMemberInfo p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
-		if (guild == null || _1 == null)
+		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024oyd() : null);
+		if (guild == null || p1 == null)
 		{
 			return;
 		}
-		int _2 = 0;
-		guild._0024UbC(projectUPlayerContext.GamePlayer._0024ojD(), _1.UserId, out _2);
-		if (_2 != 0)
+		int p2 = 0;
+		guild._0024PcC(projectUPlayerContext.GamePlayer._0024qkD(), p1.UserId, out p2);
+		if (p2 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
-		GuildBattleUrgentReqNetTask guildBattleUrgentReqNetTask = new GuildBattleUrgentReqNetTask(_1.UserId);
+		GuildBattleUrgentReqNetTask guildBattleUrgentReqNetTask = new GuildBattleUrgentReqNetTask(p1.UserId);
 		guildBattleUrgentReqNetTask.EventOnStop += (Task task) =>
 		{
 			GuildBattleUrgentReqNetTask guildBattleUrgentReqNetTask2 = task as GuildBattleUrgentReqNetTask;
@@ -262,13 +262,13 @@ public class GuildBattleReportUITask(string _1) : UITask(typeof(GuildBattleRepor
 			{
 				CommonUtility.ShowErrorCodeStringInfo(guildBattleUrgentReqNetTask2.Result);
 			}
-			IEnumerable<GuildMemberInfo> enumerable = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext2) ? projectUPlayerContext2.GamePlayer._0024mxd() : null)?._0024BBC();
-			m_remindCtrl.UpdateRemindView(enumerable, _1: false);
+			IEnumerable<GuildMemberInfo> p3 = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext2) ? projectUPlayerContext2.GamePlayer._0024oyd() : null)?._0024WcC();
+			m_remindCtrl.UpdateRemindView(p3, p2: false);
 		};
 		guildBattleUrgentReqNetTask.Start();
 	}
 
-	private void OnRemindAllBtnClick(UIControllerBase _1)
+	private void OnRemindAllBtnClick(UIControllerBase p1)
 	{
 		if (!CanRemindAll())
 		{
@@ -282,8 +282,8 @@ public class GuildBattleReportUITask(string _1) : UITask(typeof(GuildBattleRepor
 			{
 				CommonUtility.ShowErrorCodeStringInfo(guildBattleUrgentAllReqNetTask2.Result);
 			}
-			IEnumerable<GuildMemberInfo> enumerable = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null)?._0024BBC();
-			m_remindCtrl.UpdateRemindView(enumerable, _1: false);
+			IEnumerable<GuildMemberInfo> p2 = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oyd() : null)?._0024WcC();
+			m_remindCtrl.UpdateRemindView(p2, p2: false);
 		};
 		guildBattleUrgentAllReqNetTask.Start();
 	}
@@ -291,16 +291,16 @@ public class GuildBattleReportUITask(string _1) : UITask(typeof(GuildBattleRepor
 	public static bool CanRemindAll()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
-		IEnumerable<GuildMemberInfo> enumerable = guild?._0024BBC();
+		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024oyd() : null);
+		IEnumerable<GuildMemberInfo> enumerable = guild?._0024WcC();
 		if (enumerable == null || enumerable.Count() < 1)
 		{
 			return false;
 		}
-		int  = 0;
+		int p = 0;
 		foreach (GuildMemberInfo item in enumerable)
 		{
-			if (guild._0024UbC(projectUPlayerContext.GamePlayer._0024ojD(), item.UserId, out ))
+			if (guild._0024PcC(projectUPlayerContext.GamePlayer._0024qkD(), item.UserId, out p))
 			{
 				return true;
 			}

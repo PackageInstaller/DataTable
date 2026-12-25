@@ -22,24 +22,24 @@ public class NewCharacterManager
 
 	private NewCharacterPass m_newCharacterPass;
 
-	public static void TestCharacterOutline(bool _1)
+	public static void TestCharacterOutline(bool p1)
 	{
-		m_characterOutlineEnable = _1;
+		m_characterOutlineEnable = p1;
 	}
 
-	public static void TestPostOutline(bool _1)
+	public static void TestPostOutline(bool p1)
 	{
-		m_outlineEnable = _1;
+		m_outlineEnable = p1;
 	}
 
-	public static void TestBirghtenEffect(bool _1)
+	public static void TestBirghtenEffect(bool p1)
 	{
-		m_birghtenEffectEnable = _1;
+		m_birghtenEffectEnable = p1;
 	}
 
-	public static void TestBirghtenEffectQualityMode(int _1)
+	public static void TestBirghtenEffectQualityMode(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 0:
 			m_brightenEffectQualityMode = NewCharacterPass.BrightenQualityMode.High;
@@ -53,56 +53,56 @@ public class NewCharacterManager
 		}
 	}
 
-	public void Init(NewCharacterPass _1, Camera _1)
+	public void Init(NewCharacterPass p1, Camera p2)
 	{
-		m_newCharacterPass = _1;
+		m_newCharacterPass = p1;
 		if (m_newCharacterPass != null)
 		{
-			m_newCharacterPass.Init(_1 ?? Camera.main);
+			m_newCharacterPass.Init(p2 ?? Camera.main);
 			m_newCharacterPass.EnableCharacterOutline = m_characterOutlineEnable;
 			m_newCharacterPass.EnablePostOutline = m_outlineEnable;
 			m_newCharacterPass.EnableBrightenEffect = m_birghtenEffectEnable;
 			m_newCharacterPass.UpdateBrightenQualityMode = m_brightenEffectQualityMode;
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.Character_Materail_Change, SetDataDirty);
+		Singleton<EventManager>.Instance._0024wob(EventID.Character_Materail_Change, SetDataDirty);
 	}
 
-	public void AddActor(int _1, ActorBase _1)
+	public void AddActor(int p1, ActorBase p2)
 	{
-		if (!m_actorDict.ContainsKey(_1) && (!(m_newCharacterPass == null) || Singleton<BJCustomShadowMananger>.Instance.GetCustomShadowEnabled()) && !(_1 == null))
+		if (!m_actorDict.ContainsKey(p1) && (!(m_newCharacterPass == null) || Singleton<BJCustomShadowMananger>.Instance.GetCustomShadowEnabled()) && !(p2 == null))
 		{
-			AddToDict(_1, GetRenderers(_1.gameObject));
+			AddToDict(p1, GetRenderers(p2.gameObject));
 			m_isDataDirty = true;
 		}
 	}
 
-	public void AddActor(int _1, GameObject _1)
+	public void AddActor(int p1, GameObject p2)
 	{
-		if (!m_actorDict.ContainsKey(_1) && (!(m_newCharacterPass == null) || Singleton<BJCustomShadowMananger>.Instance.GetCustomShadowEnabled()) && !(_1 == null))
+		if (!m_actorDict.ContainsKey(p1) && (!(m_newCharacterPass == null) || Singleton<BJCustomShadowMananger>.Instance.GetCustomShadowEnabled()) && !(p2 == null))
 		{
-			AddToDict(_1, GetRenderers(_1));
+			AddToDict(p1, GetRenderers(p2));
 			m_isDataDirty = true;
 		}
 	}
 
-	private Renderer[] GetRenderers(GameObject _1)
+	private Renderer[] GetRenderers(GameObject p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		return _1.GetComponentsInChildren<Renderer>(includeInactive: true);
+		return p1.GetComponentsInChildren<Renderer>(includeInactive: true);
 	}
 
-	private void AddToDict(int _1, Renderer[] _1)
+	private void AddToDict(int p1, Renderer[] p2)
 	{
-		if (!m_actorDict.TryGetValue(_1, out var value))
+		if (!m_actorDict.TryGetValue(p1, out var value))
 		{
 			value = new List<Renderer>();
-			m_actorDict.set_Item(_1, value);
+			m_actorDict.set_Item(p1, value);
 		}
 		value.Clear();
-		foreach (Renderer renderer in _1)
+		foreach (Renderer renderer in p2)
 		{
 			if (!(renderer == null))
 			{
@@ -111,11 +111,11 @@ public class NewCharacterManager
 		}
 	}
 
-	public void RemoveActor(int _1)
+	public void RemoveActor(int p1)
 	{
-		if (m_actorDict.ContainsKey(_1) && (!(m_newCharacterPass == null) || Singleton<BJCustomShadowMananger>.Instance.GetCustomShadowEnabled()))
+		if (m_actorDict.ContainsKey(p1) && (!(m_newCharacterPass == null) || Singleton<BJCustomShadowMananger>.Instance.GetCustomShadowEnabled()))
 		{
-			m_actorDict.Remove(_1);
+			m_actorDict.Remove(p1);
 			m_isDataDirty = true;
 		}
 	}
@@ -154,6 +154,6 @@ public class NewCharacterManager
 	{
 		m_actorDict.Clear();
 		m_newCharacterPass = null;
-		Singleton<EventManager>.Instance._0024SNb(EventID.Character_Materail_Change, SetDataDirty);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Character_Materail_Change, SetDataDirty);
 	}
 }

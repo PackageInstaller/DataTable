@@ -44,16 +44,16 @@ public class EquipItemUIController : UIControllerBase
 		m_staticActor = null;
 	}
 
-	public void UpdateView(StaticActor _1, CharacterEquipInfo _1)
+	public void UpdateView(StaticActor p1, CharacterEquipInfo p2)
 	{
-		m_staticActor = _1;
-		m_equipBagItem = _1;
-		if (_1 != null)
+		m_staticActor = p1;
+		m_equipBagItem = p2;
+		if (p2 != null)
 		{
-			ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1.ScrollId);
+			ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(p2.ScrollId);
 			if (configDataEnchantmentScrollInfo != null)
 			{
-				m_iconImage.SetActiveSafely(_1: true);
+				m_iconImage.SetActiveSafely(p2: true);
 				m_iconImage.sprite = AssetUtility.GetSprite(configDataEnchantmentScrollInfo.Icon);
 				switch (configDataEnchantmentScrollInfo.Rarity)
 				{
@@ -73,18 +73,18 @@ public class EquipItemUIController : UIControllerBase
 			}
 			else
 			{
-				m_iconImage.SetActiveSafely(_1: false);
+				m_iconImage.SetActiveSafely(p2: false);
 				m_qualityImage.SetToUIStateExtra("N");
 			}
 		}
 		else
 		{
-			m_iconImage.SetActiveSafely(_1: false);
+			m_iconImage.SetActiveSafely(p2: false);
 			m_qualityImage.SetToUIStateExtra("N");
 		}
 	}
 
-	private void OnButtonClickCallBack(UIControllerBase _1)
+	private void OnButtonClickCallBack(UIControllerBase p1)
 	{
 		if (m_onClickEquip != null && m_equipBagItem != null)
 		{

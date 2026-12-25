@@ -17,21 +17,21 @@ public class OPATPanelAppointUIController : OPATPanelBaseUIController
 
 	public Text m_timeTxt;
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		if (_1 != null)
+		base.UpdateInfo(p1);
+		if (p1 != null)
 		{
-			ActivityParam activityParam = _1._0024QIe().OperationalActivityParms.get_Item(0);
-			OperateActivityUIUtil.SetItemGroup(m_rewardItemGroup, _1, _1._0024QIe().OperationalActivityParms.get_Item(0));
-			m_numTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityAppointment), activityParam.P1);
-			OperateActivityUIUtil.CanMissionGetReward(_1, activityParam);
-			bool flag = OperateActivityUIUtil.GetMissionStatus(_1, activityParam) == OperationalActivityMissionStatus.GetReward;
-			string text = (flag ? "Grey" : "Normal");
+			ActivityParam activityParam = p1._0024Fke().OperationalActivityParms.get_Item(0);
+			OperateActivityUIUtil.SetItemGroup(m_rewardItemGroup, p1, p1._0024Fke().OperationalActivityParms.get_Item(0));
+			m_numTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityAppointment), activityParam.P1);
+			OperateActivityUIUtil.CanMissionGetReward(p1, activityParam);
+			bool flag = OperateActivityUIUtil.GetMissionStatus(p1, activityParam) == OperationalActivityMissionStatus.GetReward;
+			string p2 = (flag ? "Grey" : "Normal");
 			m_getBtn.GetComponent<Button>().interactable = !flag;
-			m_getBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(text);
-			m_getBtn.transform.Find("Text").GetComponent<Text>().text = ((!flag) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GetBtnText) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_GotBtnText));
-			m_timeTxt.text = OperateActivityUIUtil.GetTimeStr(_1);
+			m_getBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(p2);
+			m_getBtn.transform.Find("Text").GetComponent<Text>().text = ((!flag) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_GetBtnText) : ConfigDataUtils._0024thb(StringTableId.StringTableId_GotBtnText));
+			m_timeTxt.text = OperateActivityUIUtil.GetTimeStr(p1);
 		}
 	}
 
@@ -49,7 +49,7 @@ public class OPATPanelAppointUIController : OPATPanelBaseUIController
 	{
 		if (m_onPanelItemClickCb != null)
 		{
-			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0));
+			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024Fke().OperationalActivityParms.get_Item(0));
 		}
 	}
 }

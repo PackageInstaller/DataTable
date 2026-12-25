@@ -4,22 +4,22 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class SelectWishJewelryDataContainer : SelectWishJewelryDataContainerBase, ISelectWishJewelryDataContainer, ISelectWishJewelryDataContainerBase
 {
-	private SelectWishJewelryDataSection _0024ggb;
+	private SelectWishJewelryDataSection _0024DGb;
 
-	public override void _0024xED(SelectWishJewelryDataSectionBase _1)
+	public override void _0024zFD(SelectWishJewelryDataSectionBase p1)
 	{
-		base._0024xED(_1);
-		_0024ggb = _1 as SelectWishJewelryDataSection;
+		base._0024zFD(p1);
+		_0024DGb = p1 as SelectWishJewelryDataSection;
 	}
 
-	public void _0024WED(WishJewelrySelectResultInfo _1)
+	public void _0024YFD(WishJewelrySelectResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		WishJewelryPoolInfo wishJewelryPoolInfo = _0024QfE(_1.PoolId, _1: true);
-		if (_1.IsSingle)
+		WishJewelryPoolInfo wishJewelryPoolInfo = _0024hGE(p1.PoolId, p2: true);
+		if (p1.IsSingle)
 		{
 			wishJewelryPoolInfo.SingleSelectedTimes++;
 		}
@@ -27,28 +27,28 @@ public sealed class SelectWishJewelryDataContainer : SelectWishJewelryDataContai
 		{
 			wishJewelryPoolInfo.FiveSelectedTimes++;
 		}
-		wishJewelryPoolInfo.CurGuaranteedTimes = _1.CurGuaranteedTimes;
-		wishJewelryPoolInfo.DoneGetTrackTimes = _1.DoneGetTrackTimes;
-		wishJewelryPoolInfo.CurTrackSSRTimes = _1.CurTrackSSRTimes;
-		if (_1.IncSelectedCoreItemIds != null)
+		wishJewelryPoolInfo.CurGuaranteedTimes = p1.CurGuaranteedTimes;
+		wishJewelryPoolInfo.DoneGetTrackTimes = p1.DoneGetTrackTimes;
+		wishJewelryPoolInfo.CurTrackSSRTimes = p1.CurTrackSSRTimes;
+		if (p1.IncSelectedCoreItemIds != null)
 		{
-			foreach (int incSelectedCoreItemId in _1.IncSelectedCoreItemIds)
+			foreach (int incSelectedCoreItemId in p1.IncSelectedCoreItemIds)
 			{
 				wishJewelryPoolInfo.SelectedCoreItemIds.Add(incSelectedCoreItemId);
 			}
 		}
-		if (_1.IncSelectedTrackItemIds != null)
+		if (p1.IncSelectedTrackItemIds != null)
 		{
-			foreach (int incSelectedTrackItemId in _1.IncSelectedTrackItemIds)
+			foreach (int incSelectedTrackItemId in p1.IncSelectedTrackItemIds)
 			{
 				wishJewelryPoolInfo.SelectedTrackItemIds.Add(incSelectedTrackItemId);
 			}
 		}
-		if (_1.IncSelectedRecordInfos != null)
+		if (p1.IncSelectedRecordInfos != null)
 		{
-			wishJewelryPoolInfo.SelectedRecordInfos.AddRange(_1.IncSelectedRecordInfos);
+			wishJewelryPoolInfo.SelectedRecordInfos.AddRange(p1.IncSelectedRecordInfos);
 		}
-		wishJewelryPoolInfo.LastSelectedTime = _1.LastSelectedTime;
-		wishJewelryPoolInfo.IsClosed = _1.IsClosed;
+		wishJewelryPoolInfo.LastSelectedTime = p1.LastSelectedTime;
+		wishJewelryPoolInfo.IsClosed = p1.IsClosed;
 	}
 }

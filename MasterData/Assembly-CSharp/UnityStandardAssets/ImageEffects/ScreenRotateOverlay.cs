@@ -46,7 +46,7 @@ public class ScreenRotateOverlay : PostEffectsBase
 
 	public override bool CheckResources()
 	{
-		CheckSupport(_1: false);
+		CheckSupport(p1: false);
 		m_material = CheckShaderAndCreateMaterial(m_shader, m_material);
 		if (!m_isSupported)
 		{
@@ -79,11 +79,11 @@ public class ScreenRotateOverlay : PostEffectsBase
 		}
 	}
 
-	protected void OnRenderImage(RenderTexture _1, RenderTexture _1)
+	protected void OnRenderImage(RenderTexture p1, RenderTexture p2)
 	{
 		if (!CheckResources() || m_material == null)
 		{
-			Graphics.Blit(_1, _1);
+			Graphics.Blit(p1, p2);
 			return;
 		}
 		m_currentDelayFrameCount--;
@@ -91,9 +91,9 @@ public class ScreenRotateOverlay : PostEffectsBase
 		{
 			if (m_renderTexture == null)
 			{
-				m_renderTexture = RenderTexture.GetTemporary(_1.width, _1.height, 0, _1.format);
-				Graphics.Blit(_1, m_renderTexture);
-				Graphics.Blit(_1, _1);
+				m_renderTexture = RenderTexture.GetTemporary(p1.width, p1.height, 0, p1.format);
+				Graphics.Blit(p1, m_renderTexture);
+				Graphics.Blit(p1, p2);
 				return;
 			}
 			m_currentRadian += m_radianSpeed;
@@ -101,9 +101,9 @@ public class ScreenRotateOverlay : PostEffectsBase
 			m_material.SetFloat(ShaderId_CurrentRadian, m_currentRadian);
 			m_material.SetTexture(ShaderId_CurrentTexture, m_renderTexture);
 			m_material.SetFloat(ShaderId_ScreenRatio, (float)m_renderTexture.width / (float)m_renderTexture.height);
-			RenderTexture temporary = RenderTexture.GetTemporary(_1.width, _1.height, 0, _1.format);
-			Graphics.Blit(_1, temporary, m_material, 0);
-			Graphics.Blit(temporary, _1, m_material, 1);
+			RenderTexture temporary = RenderTexture.GetTemporary(p1.width, p1.height, 0, p1.format);
+			Graphics.Blit(p1, temporary, m_material, 0);
+			Graphics.Blit(temporary, p2, m_material, 1);
 			Graphics.Blit(temporary, m_renderTexture, m_material, 1);
 			RenderTexture.ReleaseTemporary(temporary);
 			if (m_initFactor > 0f)
@@ -114,7 +114,7 @@ public class ScreenRotateOverlay : PostEffectsBase
 		}
 		else
 		{
-			Graphics.Blit((m_renderTexture != null) ? m_renderTexture : _1, _1);
+			Graphics.Blit((m_renderTexture != null) ? m_renderTexture : p1, p2);
 		}
 	}
 

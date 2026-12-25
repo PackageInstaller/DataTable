@@ -4,10 +4,10 @@ public class PVPLobbyRoomQuitReqNetTask : NetWorkTaskBase<PVPLobbyRoomQuitReqNet
 {
 	private readonly int roomId;
 
-	public PVPLobbyRoomQuitReqNetTask(int _1)
+	public PVPLobbyRoomQuitReqNetTask(int p1)
 	{
 		m_autoRetry = false;
-		roomId = _1;
+		roomId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -27,9 +27,9 @@ public class PVPLobbyRoomQuitReqNetTask : NetWorkTaskBase<PVPLobbyRoomQuitReqNet
 		m_playerContext.EventOnPVPLobbyRoomQuitAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -4,30 +4,30 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateBufMonster_HpLock : TearlessGateBufBase
 {
-	public TearlessGateBufMonster_HpLock(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	public TearlessGateBufMonster_HpLock(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public bool _0024MMc(TearlessGateDamageInfo _1, TearlessGateMonster _1)
+	public bool _0024ANc(TearlessGateDamageInfo p1, TearlessGateMonster p2)
 	{
-		if (!_0024epe())
+		if (!_0024tqe())
 		{
 			return false;
 		}
-		int num = _0024nMc();
-		int num2 = (int)Math.Floor((float)(_1._0024Bnc().MaxHp * num) / 10000f);
-		int hp = _1._0024Bnc().Hp;
-		if (hp - _1.Damage < num2)
+		int num = _0024bNc();
+		int num2 = (int)Math.Floor((float)(p2._0024PNc().MaxHp * num) / 10000f);
+		int hp = p2._0024PNc().Hp;
+		if (hp - p1.Damage < num2)
 		{
-			_1.Damage = Math.Max(0, hp - num2);
-			_1._0024ymb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_TriggerHpProtect);
-			_0024AMc();
+			p1.Damage = Math.Max(0, hp - num2);
+			p1._0024enb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_TriggerHpProtect);
+			_0024Onc();
 		}
 		return true;
 	}
 
-	public int _0024nMc()
+	public int _0024bNc()
 	{
 		return Config.P1;
 	}

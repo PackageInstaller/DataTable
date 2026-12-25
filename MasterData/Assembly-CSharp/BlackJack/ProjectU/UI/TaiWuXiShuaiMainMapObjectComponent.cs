@@ -27,10 +27,10 @@ internal sealed class TaiWuXiShuaiMainMapObjectComponent : TaiWuMapObjectLayerBa
 
 	private TaiWuXiShuaiMainMapLayer Layer => Owner as TaiWuXiShuaiMainMapLayer;
 
-	public void UpdateInfo(int _1, IReadOnlyList<TaiWuXiShuaiMainNodeViewData> _1, int _1)
+	public void UpdateInfo(int p1, IReadOnlyList<TaiWuXiShuaiMainNodeViewData> p2, int p3)
 	{
-		m_nodeList = _1;
-		m_selectedMasterNodeId = _1;
+		m_nodeList = p2;
+		m_selectedMasterNodeId = p3;
 	}
 
 	public override void Refresh()
@@ -59,19 +59,19 @@ internal sealed class TaiWuXiShuaiMainMapObjectComponent : TaiWuMapObjectLayerBa
 			if (!m_hasSetupCatchPool && Layer.CatchNodeTemplate != null)
 			{
 				m_catchNodePool.Setup(Layer.CatchNodeTemplate, gameObject);
-				Layer.CatchNodeTemplate.SetActiveSafely(_1: false);
+				Layer.CatchNodeTemplate.SetActiveSafely(p2: false);
 				m_hasSetupCatchPool = true;
 			}
 			if (!m_hasSetupMasterPool && Layer.MasterNodeTemplate != null)
 			{
 				m_masterNodePool.Setup(Layer.MasterNodeTemplate, gameObject);
-				Layer.MasterNodeTemplate.SetActiveSafely(_1: false);
+				Layer.MasterNodeTemplate.SetActiveSafely(p2: false);
 				m_hasSetupMasterPool = true;
 			}
 			if (!m_hasSetupTreasurePool && Layer.TreasureNodeTemplate != null)
 			{
 				m_treasureNodePool.Setup(Layer.TreasureNodeTemplate, gameObject);
-				Layer.TreasureNodeTemplate.SetActiveSafely(_1: false);
+				Layer.TreasureNodeTemplate.SetActiveSafely(p2: false);
 				m_hasSetupTreasurePool = true;
 			}
 		}
@@ -79,9 +79,9 @@ internal sealed class TaiWuXiShuaiMainMapObjectComponent : TaiWuMapObjectLayerBa
 
 	private void RefreshNodes()
 	{
-		int num = 0;
-		int num2 = 0;
-		int num3 = 0;
+		int p = 0;
+		int p2 = 0;
+		int p3 = 0;
 		if (m_nodeList != null)
 		{
 			for (int i = 0; i < m_nodeList.Count; i++)
@@ -89,52 +89,52 @@ internal sealed class TaiWuXiShuaiMainMapObjectComponent : TaiWuMapObjectLayerBa
 				TaiWuXiShuaiMainNodeViewData taiWuXiShuaiMainNodeViewData = m_nodeList.get_Item(i);
 				if (ShouldDisplayNode(taiWuXiShuaiMainNodeViewData))
 				{
-					bool ;
+					bool p5;
 					switch (taiWuXiShuaiMainNodeViewData.NodeType)
 					{
 					case TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Catch:
 					{
-						TaiWuXiShuaiMainCatchNodeUIController taiWuXiShuaiMainCatchNodeUIController = m_catchNodePool.Refresh(num++, out , Layer.MapObjectRoot.gameObject);
-						RefreshNodeCtrl(taiWuXiShuaiMainCatchNodeUIController, taiWuXiShuaiMainNodeViewData);
+						TaiWuXiShuaiMainCatchNodeUIController p7 = m_catchNodePool.Refresh(p++, out p5, Layer.MapObjectRoot.gameObject);
+						RefreshNodeCtrl(p7, taiWuXiShuaiMainNodeViewData);
 						break;
 					}
 					case TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Master:
 					{
-						TaiWuXiShuaiMainMasterNodeUIController taiWuXiShuaiMainMasterNodeUIController = m_masterNodePool.Refresh(num2++, out , Layer.MapObjectRoot.gameObject);
-						RefreshNodeCtrl(taiWuXiShuaiMainMasterNodeUIController, taiWuXiShuaiMainNodeViewData);
+						TaiWuXiShuaiMainMasterNodeUIController p6 = m_masterNodePool.Refresh(p2++, out p5, Layer.MapObjectRoot.gameObject);
+						RefreshNodeCtrl(p6, taiWuXiShuaiMainNodeViewData);
 						break;
 					}
 					case TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Treasure:
 					{
-						TaiWuXiShuaiMainTreasureNodeUIController taiWuXiShuaiMainTreasureNodeUIController = m_treasureNodePool.Refresh(num3++, out , Layer.MapObjectRoot.gameObject);
-						RefreshNodeCtrl(taiWuXiShuaiMainTreasureNodeUIController, taiWuXiShuaiMainNodeViewData);
+						TaiWuXiShuaiMainTreasureNodeUIController p4 = m_treasureNodePool.Refresh(p3++, out p5, Layer.MapObjectRoot.gameObject);
+						RefreshNodeCtrl(p4, taiWuXiShuaiMainNodeViewData);
 						break;
 					}
 					}
 				}
 			}
 		}
-		m_catchNodePool.DeactiveFrom(num);
-		m_masterNodePool.DeactiveFrom(num2);
-		m_treasureNodePool.DeactiveFrom(num3);
+		m_catchNodePool.DeactiveFrom(p);
+		m_masterNodePool.DeactiveFrom(p2);
+		m_treasureNodePool.DeactiveFrom(p3);
 		ResetInactiveNodeNames(m_catchNodePool.GetList());
 		ResetInactiveNodeNames(m_masterNodePool.GetList());
 		ResetInactiveNodeNames(m_treasureNodePool.GetList());
 	}
 
-	private void RefreshNodeCtrl(TaiWuXiShuaiMainNodeUIControllerBase _1, TaiWuXiShuaiMainNodeViewData _1)
+	private void RefreshNodeCtrl(TaiWuXiShuaiMainNodeUIControllerBase p1, TaiWuXiShuaiMainNodeViewData p2)
 	{
-		if (!(_1 == null) && !(Layer == null) && _1 != null)
+		if (!(p1 == null) && !(Layer == null) && p2 != null)
 		{
-			_1.gameObject.name = _1.NodeId.ToString();
-			_1.ActionOnClick = OnNodeClick;
-			_1.Refresh(_1, _1.NodeId == m_selectedMasterNodeId, Layer.GridComponent, Layer.MapObjectRoot);
+			p1.gameObject.name = p2.NodeId.ToString();
+			p1.ActionOnClick = OnNodeClick;
+			p1.Refresh(p2, p2.NodeId == m_selectedMasterNodeId, Layer.GridComponent, Layer.MapObjectRoot);
 		}
 	}
 
-	private static bool ShouldDisplayNode(TaiWuXiShuaiMainNodeViewData _1)
+	private static bool ShouldDisplayNode(TaiWuXiShuaiMainNodeViewData p1)
 	{
-		return TaiWuXiShuaiViewDataUtility.IsMainMapNodeVisible(_1);
+		return TaiWuXiShuaiViewDataUtility.IsMainMapNodeVisible(p1);
 	}
 
 	private void HideAllNodes()
@@ -147,15 +147,15 @@ internal sealed class TaiWuXiShuaiMainMapObjectComponent : TaiWuMapObjectLayerBa
 		ResetInactiveNodeNames(m_treasureNodePool.GetList());
 	}
 
-	private static void ResetInactiveNodeNames<T>(IReadOnlyList<T> _1) where T : TaiWuXiShuaiMainNodeUIControllerBase
+	private static void ResetInactiveNodeNames<T>(IReadOnlyList<T> p1) where T : TaiWuXiShuaiMainNodeUIControllerBase
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			T val = _1.get_Item(i);
+			T val = p1.get_Item(i);
 			if (val != null && !val.gameObject.activeSelf)
 			{
 				val.gameObject.name = "InactiveNode";
@@ -163,11 +163,11 @@ internal sealed class TaiWuXiShuaiMainMapObjectComponent : TaiWuMapObjectLayerBa
 		}
 	}
 
-	private void OnNodeClick(TaiWuXiShuaiMainNodeViewData _1)
+	private void OnNodeClick(TaiWuXiShuaiMainNodeViewData p1)
 	{
-		if (_1 != null && !(Layer == null) && _1.LinkageMapClientId == Layer.CurrentMapId)
+		if (p1 != null && !(Layer == null) && p1.LinkageMapClientId == Layer.CurrentMapId)
 		{
-			Layer.RaiseNodeClick(_1);
+			Layer.RaiseNodeClick(p1);
 		}
 	}
 }

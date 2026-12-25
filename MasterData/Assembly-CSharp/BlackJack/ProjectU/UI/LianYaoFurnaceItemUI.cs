@@ -78,63 +78,63 @@ public class LianYaoFurnaceItemUI : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_mainState = GetComponent<CommonUIStateController>();
 		m_mainBtn = GetComponent<ButtonEx>();
-		m_difficultyTipShowUIState.SetToUIStateExtra("Show", true);
+		m_difficultyTipShowUIState.SetToUIStateExtra("Show", p2: true);
 	}
 
-	public void BindOrderItemUI(GameObject _1)
+	public void BindOrderItemUI(GameObject p1)
 	{
-		GameObject gameObject = Object.Instantiate(_1, m_orderItemDummy.transform);
+		GameObject gameObject = Object.Instantiate(p1, m_orderItemDummy.transform);
 		gameObject.transform.localPosition = Vector3.zero;
 		m_orderItemUI = GameObjectUtility.AddControllerToGameObject<LianYaoOrderItemUI>(gameObject);
 	}
 
-	public void SetData(DemonRefiningFurnace _1)
+	public void SetData(DemonRefiningFurnace p1)
 	{
-		m_furnace = _1;
+		m_furnace = p1;
 		m_furnace.EventOnFurnaceStateUpdate += FurnaceStateUpdate;
 		m_orderItemUI.SetFurnaceItemData(m_furnace);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		if (_1 != m_isSelect)
+		if (p1 != m_isSelect)
 		{
-			m_mainState.SetToUIStateExtra(_1 ? "Select" : "Normal");
-			m_isSelect = _1;
+			m_mainState.SetToUIStateExtra(p1 ? "Select" : "Normal");
+			m_isSelect = p1;
 		}
 	}
 
-	public void FurnaceStateUpdate(DemonRefiningFurnace _1, DemonRefiningFurnace.State _1)
+	public void FurnaceStateUpdate(DemonRefiningFurnace p1, DemonRefiningFurnace.State p2)
 	{
-		switch (_1.m_state)
+		switch (p1.m_state)
 		{
 		case DemonRefiningFurnace.State.Idle:
-			m_bottomState.SetToUIStateExtra("Empty", true, false);
-			m_itemState.SetToUIStateExtra("EmptyOrDoing", true, false);
-			m_completeButton.SetActiveSafely(_1: false);
+			m_bottomState.SetToUIStateExtra("Empty", p2: true, p3: false);
+			m_itemState.SetToUIStateExtra("EmptyOrDoing", p2: true, p3: false);
+			m_completeButton.SetActiveSafely(p2: false);
 			break;
 		case DemonRefiningFurnace.State.Refining:
-			m_bottomState.SetToUIStateExtra("NormalCompleteOrDoing", true, false);
-			m_itemState.SetToUIStateExtra("EmptyOrDoing", true, false);
-			m_completeButton.SetActiveSafely(_1: false);
+			m_bottomState.SetToUIStateExtra("NormalCompleteOrDoing", p2: true, p3: false);
+			m_itemState.SetToUIStateExtra("EmptyOrDoing", p2: true, p3: false);
+			m_completeButton.SetActiveSafely(p2: false);
 			break;
 		case DemonRefiningFurnace.State.Complete:
-			m_bottomState.SetToUIStateExtra("NormalCompleteOrDoing", true, false);
-			m_itemState.SetToUIStateExtra("NormalComplete", true, false);
-			m_completeButton.SetActiveSafely(_1: true);
+			m_bottomState.SetToUIStateExtra("NormalCompleteOrDoing", p2: true, p3: false);
+			m_itemState.SetToUIStateExtra("NormalComplete", p2: true, p3: false);
+			m_completeButton.SetActiveSafely(p2: true);
 			break;
 		case DemonRefiningFurnace.State.Failure:
-			m_bottomState.SetToUIStateExtra("FireComplete", true, false);
-			m_itemState.SetToUIStateExtra("FireComplete", true, false);
-			m_completeButton.SetActiveSafely(_1: false);
+			m_bottomState.SetToUIStateExtra("FireComplete", p2: true, p3: false);
+			m_itemState.SetToUIStateExtra("FireComplete", p2: true, p3: false);
+			m_completeButton.SetActiveSafely(p2: false);
 			break;
 		}
 		RefreshFireLevelUI();
 	}
 
-	public void ShowChangeFireLevelUI(bool _1)
+	public void ShowChangeFireLevelUI(bool p1)
 	{
-		m_difficultyState.SetToUIStateExtra(_1 ? "Up" : "Down");
+		m_difficultyState.SetToUIStateExtra(p1 ? "Up" : "Down");
 		m_difficultyTipShowUIState.SetToUIStateExtra("Show");
 	}
 
@@ -142,28 +142,28 @@ public class LianYaoFurnaceItemUI : UIControllerBase
 	{
 		if (m_furnace.m_state == DemonRefiningFurnace.State.Idle)
 		{
-			m_fireLevelState.SetActiveSafely(_1: false);
+			m_fireLevelState.SetActiveSafely(p2: false);
 			return;
 		}
-		m_fireLevelState.SetActiveSafely(_1: true);
+		m_fireLevelState.SetActiveSafely(p2: true);
 		switch (m_furnace.m_fireLevel)
 		{
 		case RefineDemonFireLevel.RefineDemonFireLevel_LowFire:
-			m_fireLevelState.SetToUIStateExtra("Easy", true);
+			m_fireLevelState.SetToUIStateExtra("Easy", p2: true);
 			break;
 		case RefineDemonFireLevel.RefineDemonFireLevel_MediumFire:
-			m_fireLevelState.SetToUIStateExtra("Normal", true);
+			m_fireLevelState.SetToUIStateExtra("Normal", p2: true);
 			break;
 		case RefineDemonFireLevel.RefineDemonFireLevel_HighFire:
-			m_fireLevelState.SetToUIStateExtra("Difficult", true);
+			m_fireLevelState.SetToUIStateExtra("Difficult", p2: true);
 			break;
 		}
 		SetProgressStageUI();
 	}
 
-	public void ShowAddScoreUI(Rarity _1, int _1)
+	public void ShowAddScoreUI(Rarity p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case Rarity.Rarity_SSR:
 			m_scoreQualityState.SetToUIStateExtra("SSR");
@@ -178,7 +178,7 @@ public class LianYaoFurnaceItemUI : UIControllerBase
 			m_scoreQualityState.SetToUIStateExtra("N");
 			break;
 		}
-		m_addScoreText.text = $"+{_1.ToString()}";
+		m_addScoreText.text = $"+{p2.ToString()}";
 		m_scoreTipShowUIState.SetToUIStateExtra("Show");
 	}
 
@@ -186,32 +186,32 @@ public class LianYaoFurnaceItemUI : UIControllerBase
 	{
 		if (m_furnace.m_state == DemonRefiningFurnace.State.Idle)
 		{
-			m_fireLine1.SetActiveSafely(_1: false);
-			m_fireLine2.SetActiveSafely(_1: false);
-			m_fireLine3.SetActiveSafely(_1: false);
+			m_fireLine1.SetActiveSafely(p2: false);
+			m_fireLine2.SetActiveSafely(p2: false);
+			m_fireLine3.SetActiveSafely(p2: false);
 			return;
 		}
-		ConfigDataRefineDemonOrderRecipeFireInfo configDataRefineDemonOrderRecipeFireInfo = m_furnace._0024zRc();
-		m_fireLine1.SetActiveSafely(_1: true);
+		ConfigDataRefineDemonOrderRecipeFireInfo configDataRefineDemonOrderRecipeFireInfo = m_furnace._0024tSc();
+		m_fireLine1.SetActiveSafely(p2: true);
 		m_fireLine1.transform.localRotation = Quaternion.Euler(0f, 0f, 0f);
 		int num = 0;
 		switch (m_furnace.m_fireLevel)
 		{
 		case RefineDemonFireLevel.RefineDemonFireLevel_LowFire:
-			m_fireLine2.SetActiveSafely(_1: true);
-			m_fireLine3.SetActiveSafely(_1: false);
+			m_fireLine2.SetActiveSafely(p2: true);
+			m_fireLine3.SetActiveSafely(p2: false);
 			m_fireLine2.transform.localRotation = Quaternion.Euler(0f, 0f, 180f);
 			break;
 		case RefineDemonFireLevel.RefineDemonFireLevel_MediumFire:
-			m_fireLine2.SetActiveSafely(_1: true);
-			m_fireLine3.SetActiveSafely(_1: true);
+			m_fireLine2.SetActiveSafely(p2: true);
+			m_fireLine3.SetActiveSafely(p2: true);
 			num = LianYaoHelper.GetOverFireSeconds() + configDataRefineDemonOrderRecipeFireInfo.MediumFireRefineTime.get_Item(1);
 			m_fireLine2.transform.localRotation = Quaternion.Euler(0f, 0f, 360f * (float)configDataRefineDemonOrderRecipeFireInfo.MediumFireRefineTime.get_Item(0) / (float)num);
 			m_fireLine3.transform.localRotation = Quaternion.Euler(0f, 0f, 360f * (float)configDataRefineDemonOrderRecipeFireInfo.MediumFireRefineTime.get_Item(1) / (float)num);
 			break;
 		case RefineDemonFireLevel.RefineDemonFireLevel_HighFire:
-			m_fireLine2.SetActiveSafely(_1: true);
-			m_fireLine3.SetActiveSafely(_1: true);
+			m_fireLine2.SetActiveSafely(p2: true);
+			m_fireLine3.SetActiveSafely(p2: true);
 			num = LianYaoHelper.GetOverFireSeconds() + configDataRefineDemonOrderRecipeFireInfo.HighFireRefineTime.get_Item(1);
 			m_fireLine2.transform.localRotation = Quaternion.Euler(0f, 0f, 360f * (float)configDataRefineDemonOrderRecipeFireInfo.HighFireRefineTime.get_Item(0) / (float)num);
 			m_fireLine3.transform.localRotation = Quaternion.Euler(0f, 0f, 360f * (float)configDataRefineDemonOrderRecipeFireInfo.HighFireRefineTime.get_Item(1) / (float)num);
@@ -228,17 +228,17 @@ public class LianYaoFurnaceItemUI : UIControllerBase
 			m_progressBarImage.fillAmount = 0f;
 			break;
 		case DemonRefiningFurnace.State.Refining:
-			m_progressBarUIState.SetToUIStateExtra("Doing", false, false);
-			m_progressBarImage.fillAmount = (m_percent = m_furnace._0024yRc());
+			m_progressBarUIState.SetToUIStateExtra("Doing", p2: false, p3: false);
+			m_progressBarImage.fillAmount = (m_percent = m_furnace._0024sSc());
 			break;
 		case DemonRefiningFurnace.State.Complete:
-			m_progressBarUIState.SetToUIStateExtra("Complete", false, false);
-			m_progressBarImage.fillAmount = (m_percent = m_furnace._0024yRc());
-			m_completeButton.SetActiveSafely(m_furnace._0024VRc() != null);
+			m_progressBarUIState.SetToUIStateExtra("Complete", p2: false, p3: false);
+			m_progressBarImage.fillAmount = (m_percent = m_furnace._0024sSc());
+			m_completeButton.SetActiveSafely(m_furnace._0024PSc() != null);
 			break;
 		case DemonRefiningFurnace.State.Failure:
-			m_progressBarUIState.SetToUIStateExtra("Over", false, false);
-			m_progressBarImage.fillAmount = (m_percent = m_furnace._0024yRc());
+			m_progressBarUIState.SetToUIStateExtra("Over", p2: false, p3: false);
+			m_progressBarImage.fillAmount = (m_percent = m_furnace._0024sSc());
 			break;
 		}
 		RefreshTopUI();
@@ -251,7 +251,7 @@ public class LianYaoFurnaceItemUI : UIControllerBase
 			m_topState.SetToUIStateExtra("Empty");
 			return;
 		}
-		if (m_furnace._0024VRc() == null)
+		if (m_furnace._0024PSc() == null)
 		{
 			m_topState.SetToUIStateExtra("Cancel");
 			return;

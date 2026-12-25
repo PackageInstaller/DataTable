@@ -21,7 +21,7 @@ public class JianghuCollectNetTask : NetWorkTaskBase
 		{
 			bool result = false;
 			List<ItemInfo> list = new List<ItemInfo>();
-			UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CliqueAccumulateCollectRewardDropId), list);
+			UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CliqueAccumulateCollectRewardDropId), list);
 			foreach (ItemInfo item in list)
 			{
 				int num = 0;
@@ -44,14 +44,14 @@ public class JianghuCollectNetTask : NetWorkTaskBase
 
 	public List<BagItem> RewardList { get; set; }
 
-	public JianghuCollectNetTask(List<int> _1, int _1)
+	public JianghuCollectNetTask(List<int> p1, int p2)
 	{
 		m_cliqueTypeList.Clear();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			m_cliqueTypeList.Add((CliqueChallengeCliqueType)item);
 		}
-		m_materialIndex = _1;
+		m_materialIndex = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -71,10 +71,10 @@ public class JianghuCollectNetTask : NetWorkTaskBase
 		m_playerContext.EventOnCliqueChallengeCollectAck -= OnSweepAck;
 	}
 
-	private void OnSweepAck(int _1, List<CliqueChallengeCliqueType> _1, int _1, List<BagItem> _1)
+	private void OnSweepAck(int p1, List<CliqueChallengeCliqueType> p2, int p3, List<BagItem> p4)
 	{
-		Result = _1;
-		RewardList = new List<BagItem>(_1);
+		Result = p1;
+		RewardList = new List<BagItem>(p4);
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

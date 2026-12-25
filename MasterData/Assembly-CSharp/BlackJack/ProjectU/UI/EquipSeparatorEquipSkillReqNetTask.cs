@@ -15,13 +15,13 @@ public class EquipSeparatorEquipSkillReqNetTask : NetWorkTaskBase<EquipSeparator
 
 	public bool m_isEquip;
 
-	public EquipSeparatorEquipSkillReqNetTask(EquipSeparatorType _1, int _1, int _1, bool _1, bool _1)
+	public EquipSeparatorEquipSkillReqNetTask(EquipSeparatorType p1, int p2, int p3, bool p4, bool p5)
 	{
-		m_equipSeparatorType = _1;
-		m_charId = _1;
-		m_skillId = _1;
-		m_isPositiveSkill = _1;
-		m_isEquip = _1;
+		m_equipSeparatorType = p1;
+		m_charId = p2;
+		m_skillId = p3;
+		m_isPositiveSkill = p4;
+		m_isEquip = p5;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -42,9 +42,9 @@ public class EquipSeparatorEquipSkillReqNetTask : NetWorkTaskBase<EquipSeparator
 		return GameStaticVar.playerContext.SendEquipSeparatorEquipSkillReq(m_equipSeparatorType, m_charId, m_skillId, m_isPositiveSkill, m_isEquip);
 	}
 
-	protected void OnEquipSkillAck(int _1, EquipSeparatorType _1, int _1, int _1, bool _1, bool _1)
+	protected void OnEquipSkillAck(int p1, EquipSeparatorType p2, int p3, int p4, bool p5, bool p6)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

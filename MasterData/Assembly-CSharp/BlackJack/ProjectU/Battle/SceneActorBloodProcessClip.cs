@@ -10,12 +10,12 @@ public class SceneActorBloodProcessClip : ActionProcessClip
 	{
 		if (m_actionProcess is ActionProcessSceneActorBlood actionProcessSceneActorBlood)
 		{
-			List<int> list = null;
+			List<int> p = null;
 			if (actionProcessSceneActorBlood.m_actorIds.Count > 0)
 			{
-				list = actionProcessSceneActorBlood.m_actorIds;
+				p = actionProcessSceneActorBlood.m_actorIds;
 			}
-			BattlePerformUITask.Instance.ShowOrHideSceneBloodWithBattleEvent(actionProcessSceneActorBlood.m_isShowSceneBlood, list);
+			BattlePerformUITask.Instance.ShowOrHideSceneBloodWithBattleEvent(actionProcessSceneActorBlood.m_isShowSceneBlood, p);
 		}
 		End();
 	}

@@ -6,234 +6,234 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class GDTribulationDataContainerBase : IGDTribulationDataContainerBase
 {
-	private GDTribulationDataSectionBase _0024Msb;
+	private GDTribulationDataSectionBase _0024jSb;
 
-	public virtual void _0024KED(GDTribulationDataSectionBase _1)
+	public virtual void _0024MFD(GDTribulationDataSectionBase p1)
 	{
-		_0024Msb = _1;
+		_0024jSb = p1;
 	}
 
-	public List<GDTribulationEntryInfo> _0024vze()
+	public List<GDTribulationEntryInfo> _0024kAE()
 	{
-		return _0024Msb.m_entryInfos.Values.ToList();
+		return _0024jSb.m_entryInfos.Values.ToList();
 	}
 
-	public void _0024Vze(int _1)
+	public void _0024KAE(int p1)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
 		if (gDTribulationEntryInfo != null && !gDTribulationEntryInfo.ResidentConverted)
 		{
-			gDTribulationEntryInfo._0024Yib();
+			gDTribulationEntryInfo._0024Ejb();
 			gDTribulationEntryInfo.ResidentConverted = true;
-			_0024Msb._0024uGd();
+			_0024jSb._0024wHd();
 		}
 	}
 
-	public GDTribulationEntryInfo _0024wze(int _1)
+	public GDTribulationEntryInfo _0024lAE(int p1)
 	{
-		if (_0024Msb.m_entryInfos.TryGetValue(_1, out var value))
+		if (_0024jSb.m_entryInfos.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
 		return null;
 	}
 
-	public GDTribulationEntryInfo _0024Wze(int _1, DateTime _1, int _1, List<int> _1, List<int> _1, bool _1)
+	public GDTribulationEntryInfo _0024LAE(int p1, DateTime p2, int p3, List<int> p4, List<int> p5, bool p6)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
 		if (gDTribulationEntryInfo == null)
 		{
-			gDTribulationEntryInfo = new GDTribulationEntryInfo(_1);
-			_0024Msb.m_entryInfos.set_Item(gDTribulationEntryInfo.Id, gDTribulationEntryInfo);
+			gDTribulationEntryInfo = new GDTribulationEntryInfo(p1);
+			_0024jSb.m_entryInfos.set_Item(gDTribulationEntryInfo.Id, gDTribulationEntryInfo);
 		}
-		gDTribulationEntryInfo.ResidentConverted = _1;
-		gDTribulationEntryInfo.StartTime = _1;
+		gDTribulationEntryInfo.ResidentConverted = p6;
+		gDTribulationEntryInfo.StartTime = p2;
 		gDTribulationEntryInfo.FaBaoPointLastFreshTime = DateTime.MinValue;
 		gDTribulationEntryInfo.FaBaoPointTotal = 0;
 		gDTribulationEntryInfo.FaBaoPointUsed = 0;
-		gDTribulationEntryInfo.FaBaoLevel = _1;
-		if (_1 != null)
+		gDTribulationEntryInfo.FaBaoLevel = p3;
+		if (p4 != null)
 		{
-			gDTribulationEntryInfo.UnlockFaBaoSlotIds.AddRange(_1);
+			gDTribulationEntryInfo.UnlockFaBaoSlotIds.AddRange(p4);
 		}
-		if (_1 != null)
+		if (p5 != null)
 		{
-			foreach (int item in _1)
+			foreach (int item in p5)
 			{
 				GDTribulationSPCharInfo gDTribulationSPCharInfo = new GDTribulationSPCharInfo(item);
 				gDTribulationEntryInfo.SPCharInfos.set_Item(gDTribulationSPCharInfo.CharId, gDTribulationSPCharInfo);
 			}
 		}
-		_0024Msb._0024uGd();
+		_0024jSb._0024wHd();
 		return gDTribulationEntryInfo;
 	}
 
-	public void _0024xze(int _1, int _1)
+	public void _0024mAE(int p1, int p2)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
-		if (gDTribulationEntryInfo != null && !gDTribulationEntryInfo.SPCharInfos.ContainsKey(_1))
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
+		if (gDTribulationEntryInfo != null && !gDTribulationEntryInfo.SPCharInfos.ContainsKey(p2))
 		{
-			GDTribulationSPCharInfo gDTribulationSPCharInfo = new GDTribulationSPCharInfo(_1);
+			GDTribulationSPCharInfo gDTribulationSPCharInfo = new GDTribulationSPCharInfo(p2);
 			gDTribulationEntryInfo.SPCharInfos.set_Item(gDTribulationSPCharInfo.CharId, gDTribulationSPCharInfo);
-			_0024Msb._0024uGd();
+			_0024jSb._0024wHd();
 		}
 	}
 
-	public void _0024Xze(int _1, int _1, DateTime _1)
+	public void _0024MAE(int p1, int p2, DateTime p3)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
 		if (gDTribulationEntryInfo != null)
 		{
-			gDTribulationEntryInfo.FaBaoLevel += _1;
+			gDTribulationEntryInfo.FaBaoLevel += p2;
 			gDTribulationEntryInfo.FaBaoPointGiveTimes++;
-			gDTribulationEntryInfo.FaBaoPointLastFreshTime = _1;
-			_0024Msb._0024uGd();
+			gDTribulationEntryInfo.FaBaoPointLastFreshTime = p3;
+			_0024jSb._0024wHd();
 		}
 	}
 
-	public void _0024yze(int _1, int _1)
+	public void _0024nAE(int p1, int p2)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
-		if (gDTribulationEntryInfo != null && !gDTribulationEntryInfo.UnlockFaBaoSlotIds.Contains(_1))
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
+		if (gDTribulationEntryInfo != null && !gDTribulationEntryInfo.UnlockFaBaoSlotIds.Contains(p2))
 		{
-			gDTribulationEntryInfo.UnlockFaBaoSlotIds.Add(_1);
-			_0024Msb._0024uGd();
+			gDTribulationEntryInfo.UnlockFaBaoSlotIds.Add(p2);
+			_0024jSb._0024wHd();
 		}
 	}
 
-	public void _0024Yze(int _1, int _1, int _1)
+	public void _0024NAE(int p1, int p2, int p3)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
 		if (gDTribulationEntryInfo != null)
 		{
-			gDTribulationEntryInfo.StrengthLevelInfos.set_Item(_1, _1);
-			_0024Msb._0024uGd();
+			gDTribulationEntryInfo.StrengthLevelInfos.set_Item(p2, p3);
+			_0024jSb._0024wHd();
 		}
 	}
 
-	public void _0024zze(int _1, List<int> _1)
+	public void _0024oAE(int p1, List<int> p2)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
 		if (gDTribulationEntryInfo != null)
 		{
 			gDTribulationEntryInfo.UnlockFaBaoSlotIds.Clear();
-			if (_1 != null)
+			if (p2 != null)
 			{
-				gDTribulationEntryInfo.UnlockFaBaoSlotIds.AddRange(_1);
+				gDTribulationEntryInfo.UnlockFaBaoSlotIds.AddRange(p2);
 			}
-			_0024Msb._0024uGd();
+			_0024jSb._0024wHd();
 		}
 	}
 
-	public void _0024Zze(int _1)
+	public void _0024OAE(int p1)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
 		if (gDTribulationEntryInfo != null)
 		{
 			gDTribulationEntryInfo.StrengthLevelInfos.Clear();
-			_0024Msb._0024uGd();
+			_0024jSb._0024wHd();
 		}
 	}
 
-	public void _0024aZe(int _1, int _1)
+	public void _0024pAE(int p1, int p2)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
-		if (gDTribulationEntryInfo != null && gDTribulationEntryInfo.SPCharInfos.TryGetValue(_1, out var value))
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
+		if (gDTribulationEntryInfo != null && gDTribulationEntryInfo.SPCharInfos.TryGetValue(p2, out var value))
 		{
 			value.UpInnerCosts++;
-			_0024Msb._0024uGd();
+			_0024jSb._0024wHd();
 		}
 	}
 
-	public void _0024AZe(int _1, int _1, int _1)
+	public void _0024PAE(int p1, int p2, int p3)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
-		if (gDTribulationEntryInfo != null && gDTribulationEntryInfo.SPCharInfos.TryGetValue(_1, out var value))
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
+		if (gDTribulationEntryInfo != null && gDTribulationEntryInfo.SPCharInfos.TryGetValue(p2, out var value))
 		{
-			value.UpInnerCosts -= _1;
+			value.UpInnerCosts -= p3;
 			if (value.UpInnerCosts < 0)
 			{
 				value.UpInnerCosts = 0;
 			}
-			_0024Msb._0024uGd();
+			_0024jSb._0024wHd();
 		}
 	}
 
-	public void _0024bZe(int _1, int _1, int _1, bool _1)
+	public void _0024qAE(int p1, int p2, int p3, bool p4)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
-		if (gDTribulationEntryInfo == null || !gDTribulationEntryInfo.SPCharInfos.TryGetValue(_1, out var value))
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
+		if (gDTribulationEntryInfo == null || !gDTribulationEntryInfo.SPCharInfos.TryGetValue(p2, out var value))
 		{
 			return;
 		}
-		if (_1)
+		if (p4)
 		{
-			if (!value.Study3CActiveSkillIds.Contains(_1))
+			if (!value.Study3CActiveSkillIds.Contains(p3))
 			{
-				value.Study3CActiveSkillIds.Add(_1);
+				value.Study3CActiveSkillIds.Add(p3);
 			}
 		}
-		else if (!value.Study3CPassiveSkillIds.Contains(_1))
+		else if (!value.Study3CPassiveSkillIds.Contains(p3))
 		{
-			value.Study3CPassiveSkillIds.Add(_1);
+			value.Study3CPassiveSkillIds.Add(p3);
 		}
-		_0024Msb._0024uGd();
+		_0024jSb._0024wHd();
 	}
 
-	public bool _0024BZe(int _1, int _1, int _1, bool _1)
+	public bool _0024QAE(int p1, int p2, int p3, bool p4)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
 		if (gDTribulationEntryInfo == null)
 		{
 			return false;
 		}
-		if (!gDTribulationEntryInfo.SPCharInfos.TryGetValue(_1, out var value))
+		if (!gDTribulationEntryInfo.SPCharInfos.TryGetValue(p2, out var value))
 		{
 			return false;
 		}
-		if (_1)
+		if (p4)
 		{
-			if (!value.Study3CActiveSkillIds.Remove(_1))
+			if (!value.Study3CActiveSkillIds.Remove(p3))
 			{
 				return false;
 			}
 		}
-		else if (!value.Study3CPassiveSkillIds.Remove(_1))
+		else if (!value.Study3CPassiveSkillIds.Remove(p3))
 		{
 			return false;
 		}
-		_0024Msb._0024uGd();
+		_0024jSb._0024wHd();
 		return true;
 	}
 
-	public void _0024cZe(int _1, int _1, int _1, bool _1, List<int> _1)
+	public void _0024rAE(int p1, int p2, int p3, bool p4, List<int> p5)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
-		if (gDTribulationEntryInfo == null || !gDTribulationEntryInfo.SPCharInfos.TryGetValue(_1, out var value))
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
+		if (gDTribulationEntryInfo == null || !gDTribulationEntryInfo.SPCharInfos.TryGetValue(p2, out var value))
 		{
 			return;
 		}
 		int key = 0;
 		if (value.TreasureIdEquiped > 0)
 		{
-			key = _1;
+			key = p2;
 		}
-		int num = gDTribulationEntryInfo._0024Wib(_1);
-		if (_1)
+		int num = gDTribulationEntryInfo._0024Cjb(p3);
+		if (p4)
 		{
 			if (num > 0 && gDTribulationEntryInfo.SPCharInfos.TryGetValue(num, out var value2))
 			{
 				value2.TreasureIdEquiped = 0;
 			}
-			value.TreasureIdEquiped = _1;
+			value.TreasureIdEquiped = p3;
 		}
 		else
 		{
 			value.TreasureIdEquiped = 0;
 		}
-		if (_1 != null)
+		if (p5 != null)
 		{
-			foreach (int item in _1)
+			foreach (int item in p5)
 			{
 				if (!gDTribulationEntryInfo.LevelInfos.TryGetValue(item, out var value3))
 				{
@@ -253,13 +253,13 @@ public class GDTribulationDataContainerBase : IGDTribulationDataContainerBase
 				}
 			}
 		}
-		_0024Msb._0024uGd();
+		_0024jSb._0024wHd();
 	}
 
-	public void _0024CZe(int _1, int _1, List<int> _1)
+	public void _0024RAE(int p1, int p2, List<int> p3)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
-		if (gDTribulationEntryInfo == null || !gDTribulationEntryInfo.SPCharInfos.TryGetValue(_1, out var value))
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
+		if (gDTribulationEntryInfo == null || !gDTribulationEntryInfo.SPCharInfos.TryGetValue(p2, out var value))
 		{
 			return;
 		}
@@ -267,9 +267,9 @@ public class GDTribulationDataContainerBase : IGDTribulationDataContainerBase
 		value.UpInnerCosts = 0;
 		value.Study3CActiveSkillIds.Clear();
 		value.Study3CPassiveSkillIds.Clear();
-		if (_1 != null)
+		if (p3 != null)
 		{
-			foreach (int item in _1)
+			foreach (int item in p3)
 			{
 				if (!gDTribulationEntryInfo.LevelInfos.TryGetValue(item, out var value2))
 				{
@@ -278,7 +278,7 @@ public class GDTribulationDataContainerBase : IGDTribulationDataContainerBase
 				List<GDTribulationBattleRecordInfo> list = new List<GDTribulationBattleRecordInfo>();
 				foreach (GDTribulationBattleRecordInfo battleRecordInfo in value2.BattleRecordInfos)
 				{
-					if (battleRecordInfo.SPCharIds.ContainsKey(_1))
+					if (battleRecordInfo.SPCharIds.ContainsKey(p2))
 					{
 						list.Add(battleRecordInfo);
 					}
@@ -289,229 +289,229 @@ public class GDTribulationDataContainerBase : IGDTribulationDataContainerBase
 				}
 			}
 		}
-		_0024Msb._0024uGd();
+		_0024jSb._0024wHd();
 	}
 
-	public GDTribulationLevelInfo _0024dZe(int _1, int _1, bool _1 = false)
+	public GDTribulationLevelInfo _0024sAE(int p1, int p2, bool p3 = false)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
 		if (gDTribulationEntryInfo == null)
 		{
 			return null;
 		}
 		GDTribulationLevelInfo value = null;
-		if (!gDTribulationEntryInfo.LevelInfos.TryGetValue(_1, out value) && _1)
+		if (!gDTribulationEntryInfo.LevelInfos.TryGetValue(p2, out value) && p3)
 		{
-			value = new GDTribulationLevelInfo(_1);
+			value = new GDTribulationLevelInfo(p2);
 			gDTribulationEntryInfo.LevelInfos.set_Item(value.LevelID, value);
-			_0024Msb._0024uGd();
+			_0024jSb._0024wHd();
 		}
 		return value;
 	}
 
-	public void _0024DZe(int _1, int _1)
+	public void _0024SAE(int p1, int p2)
 	{
-		GDTribulationLevelInfo gDTribulationLevelInfo = _0024dZe(_1, _1, _1: true);
+		GDTribulationLevelInfo gDTribulationLevelInfo = _0024sAE(p1, p2, p3: true);
 		if (gDTribulationLevelInfo != null)
 		{
 			gDTribulationLevelInfo.FirstPass = true;
-			_0024Msb._0024uGd();
+			_0024jSb._0024wHd();
 		}
 	}
 
-	public void _0024eZe(int _1, int _1, GDTribulationBattleRecordInfo _1)
+	public void _0024tAE(int p1, int p2, GDTribulationBattleRecordInfo p3)
 	{
-		if (_1 != null)
+		if (p3 != null)
 		{
-			GDTribulationLevelInfo gDTribulationLevelInfo = _0024dZe(_1, _1, _1: true);
+			GDTribulationLevelInfo gDTribulationLevelInfo = _0024sAE(p1, p2, p3: true);
 			if (gDTribulationLevelInfo != null)
 			{
-				gDTribulationLevelInfo.BattleRecordInfos.Add(_1);
-				_0024Msb._0024uGd();
+				gDTribulationLevelInfo.BattleRecordInfos.Add(p3);
+				_0024jSb._0024wHd();
 			}
 		}
 	}
 
-	public void _0024EZe(int _1, int _1, int _1)
+	public void _0024TAE(int p1, int p2, int p3)
 	{
-		GDTribulationLevelInfo gDTribulationLevelInfo = _0024dZe(_1, _1, _1: true);
-		if (gDTribulationLevelInfo != null && _1 >= 0 && _1 < gDTribulationLevelInfo.BattleRecordInfos.Count)
+		GDTribulationLevelInfo gDTribulationLevelInfo = _0024sAE(p1, p2, p3: true);
+		if (gDTribulationLevelInfo != null && p3 >= 0 && p3 < gDTribulationLevelInfo.BattleRecordInfos.Count)
 		{
-			gDTribulationLevelInfo.BattleRecordInfos.RemoveAt(_1);
-			_0024Msb._0024uGd();
+			gDTribulationLevelInfo.BattleRecordInfos.RemoveAt(p3);
+			_0024jSb._0024wHd();
 		}
 	}
 
-	public void _0024fZe(int _1, int _1, List<int> _1)
+	public void _0024uAE(int p1, int p2, List<int> p3)
 	{
-		GDTribulationLevelInfo gDTribulationLevelInfo = _0024dZe(_1, _1, _1: true);
-		if (gDTribulationLevelInfo == null || _1 == null || _1.Count == 0)
+		GDTribulationLevelInfo gDTribulationLevelInfo = _0024sAE(p1, p2, p3: true);
+		if (gDTribulationLevelInfo == null || p3 == null || p3.Count == 0)
 		{
 			return;
 		}
-		foreach (int item in _1)
+		foreach (int item in p3)
 		{
 			if (!gDTribulationLevelInfo.LimitTreasureInfos.ContainsKey(item))
 			{
 				gDTribulationLevelInfo.LimitTreasureInfos.set_Item(item, false);
 			}
 		}
-		_0024Msb._0024uGd();
+		_0024jSb._0024wHd();
 	}
 
-	public void _0024FZe(int _1, int _1, int _1)
+	public void _0024UAE(int p1, int p2, int p3)
 	{
-		GDTribulationLevelInfo gDTribulationLevelInfo = _0024dZe(_1, _1, _1: true);
+		GDTribulationLevelInfo gDTribulationLevelInfo = _0024sAE(p1, p2, p3: true);
 		if (gDTribulationLevelInfo != null)
 		{
 			bool value = false;
-			if (!(!gDTribulationLevelInfo.LimitTreasureInfos.TryGetValue(_1, out value) | value))
+			if (!(!gDTribulationLevelInfo.LimitTreasureInfos.TryGetValue(p3, out value) | value))
 			{
-				gDTribulationLevelInfo.LimitTreasureInfos.set_Item(_1, true);
-				_0024Msb._0024uGd();
+				gDTribulationLevelInfo.LimitTreasureInfos.set_Item(p3, true);
+				_0024jSb._0024wHd();
 			}
 		}
 	}
 
-	public void _0024gZe(int _1, int _1)
+	public void _0024vAE(int p1, int p2)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
-		if (gDTribulationEntryInfo != null && _1 > 0 && gDTribulationEntryInfo.BossBattleTotalScoreMax < _1)
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
+		if (gDTribulationEntryInfo != null && p2 > 0 && gDTribulationEntryInfo.BossBattleTotalScoreMax < p2)
 		{
-			gDTribulationEntryInfo.BossBattleTotalScoreMax = _1;
-			_0024Msb._0024uGd();
+			gDTribulationEntryInfo.BossBattleTotalScoreMax = p2;
+			_0024jSb._0024wHd();
 		}
 	}
 
-	public void _0024GZe(int _1, int _1)
+	public void _0024VAE(int p1, int p2)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
-		if (gDTribulationEntryInfo != null && _1 > 0 && _1 > gDTribulationEntryInfo.BossBattleGetCreditStage)
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
+		if (gDTribulationEntryInfo != null && p2 > 0 && p2 > gDTribulationEntryInfo.BossBattleGetCreditStage)
 		{
-			gDTribulationEntryInfo.BossBattleGetCreditStage = _1;
-			_0024Msb._0024uGd();
+			gDTribulationEntryInfo.BossBattleGetCreditStage = p2;
+			_0024jSb._0024wHd();
 		}
 	}
 
-	public void _0024hZe(int _1, int _1)
+	public void _0024wAE(int p1, int p2)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
-		if (gDTribulationEntryInfo != null && _1 > 0 && gDTribulationEntryInfo.LeaderCharId != _1)
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
+		if (gDTribulationEntryInfo != null && p2 > 0 && gDTribulationEntryInfo.LeaderCharId != p2)
 		{
-			gDTribulationEntryInfo.LeaderCharId = _1;
-			_0024Msb._0024uGd();
+			gDTribulationEntryInfo.LeaderCharId = p2;
+			_0024jSb._0024wHd();
 		}
 	}
 
-	public int _0024HZe(int _1)
+	public int _0024WAE(int p1)
 	{
-		if (!_0024Msb.m_actInfos.TryGetValue(_1, out var value))
+		if (!_0024jSb.m_actInfos.TryGetValue(p1, out var value))
 		{
 			return 0;
 		}
 		return value.HisTurnCount;
 	}
 
-	public int _0024iZe(int _1, int _1)
+	public int _0024xAE(int p1, int p2)
 	{
-		if (_1 <= 0 || _1 == int.MaxValue)
+		if (p2 <= 0 || p2 == int.MaxValue)
 		{
 			return 0;
 		}
-		if (!_0024Msb.m_actInfos.TryGetValue(_1, out var value))
+		if (!_0024jSb.m_actInfos.TryGetValue(p1, out var value))
 		{
 			value = new GDTribulationChallengeActInfo();
-			value.HisTurnCount = _1;
-			_0024Msb.m_actInfos.set_Item(_1, value);
+			value.HisTurnCount = p2;
+			_0024jSb.m_actInfos.set_Item(p1, value);
 		}
 		if (value.HisTurnCount <= 0)
 		{
-			value.HisTurnCount = _1;
+			value.HisTurnCount = p2;
 		}
-		else if (_1 < value.HisTurnCount)
+		else if (p2 < value.HisTurnCount)
 		{
-			value.HisTurnCount = _1;
+			value.HisTurnCount = p2;
 		}
-		_0024Msb._0024uGd();
+		_0024jSb._0024wHd();
 		return value.HisTurnCount;
 	}
 
-	public GDTribulationChallengeActInfo _0024JZe(int _1, bool _1 = true)
+	public GDTribulationChallengeActInfo _0024YAE(int p1, bool p2 = true)
 	{
-		if (!_0024Msb.m_actInfos.TryGetValue(_1, out var value) && _1)
+		if (!_0024jSb.m_actInfos.TryGetValue(p1, out var value) && p2)
 		{
 			value = new GDTribulationChallengeActInfo();
-			_0024Msb.m_actInfos.set_Item(_1, value);
-			_0024Msb._0024uGd();
+			_0024jSb.m_actInfos.set_Item(p1, value);
+			_0024jSb._0024wHd();
 		}
 		return value;
 	}
 
-	public void _0024IZe(int _1, int _1)
+	public void _0024XAE(int p1, int p2)
 	{
-		_0024JZe(_1).RewardGet = _1;
-		_0024Msb._0024uGd();
+		_0024YAE(p1).RewardGet = p2;
+		_0024jSb._0024wHd();
 	}
 
-	public void _0024jZe(int _1)
+	public void _0024yAE(int p1)
 	{
-		_0024JZe(_1).PassOne = true;
-		_0024Msb._0024uGd();
+		_0024YAE(p1).PassOne = true;
+		_0024jSb._0024wHd();
 	}
 
-	public void _0024kZe(int _1, int _1)
+	public void _0024zAE(int p1, int p2)
 	{
-		GDTribulationLevelInfo gDTribulationLevelInfo = _0024dZe(_1, _1);
-		if (gDTribulationLevelInfo != null && gDTribulationLevelInfo.BattleRecordInfos != null && gDTribulationLevelInfo.BattleRecordInfos.Count != 0 && _1 == 1)
+		GDTribulationLevelInfo gDTribulationLevelInfo = _0024sAE(p1, p2);
+		if (gDTribulationLevelInfo != null && gDTribulationLevelInfo.BattleRecordInfos != null && gDTribulationLevelInfo.BattleRecordInfos.Count != 0 && p1 == 1)
 		{
 			for (int i = 1; i <= gDTribulationLevelInfo.BattleRecordInfos.Count; i++)
 			{
 				gDTribulationLevelInfo.BattleRecordInfos.get_Item(i - 1).Difficulty = i;
 			}
-			_0024Msb._0024uGd();
+			_0024jSb._0024wHd();
 		}
 	}
 
-	public void _0024KZe(int _1)
+	public void _0024ZAE(int p1)
 	{
-		_0024Msb.m_entryInfos.Remove(_1);
-		_0024Msb._0024uGd();
+		_0024jSb.m_entryInfos.Remove(p1);
+		_0024jSb._0024wHd();
 	}
 
-	public void _0024lZe(int _1, int _1)
+	public void _0024abE(int p1, int p2)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
 		if (gDTribulationEntryInfo == null)
 		{
 			return;
 		}
-		if (_1 > 0)
+		if (p2 > 0)
 		{
-			gDTribulationEntryInfo.FaBaoPointTotal += _1;
+			gDTribulationEntryInfo.FaBaoPointTotal += p2;
 		}
 		else
 		{
-			gDTribulationEntryInfo.FaBaoPointTotal += _1;
+			gDTribulationEntryInfo.FaBaoPointTotal += p2;
 			if (gDTribulationEntryInfo.FaBaoPointTotal < 0)
 			{
 				gDTribulationEntryInfo.FaBaoPointTotal = 0;
 			}
-			gDTribulationEntryInfo.FaBaoPointUsed += _1;
+			gDTribulationEntryInfo.FaBaoPointUsed += p2;
 			if (gDTribulationEntryInfo.FaBaoPointUsed < 0)
 			{
 				gDTribulationEntryInfo.FaBaoPointUsed = 0;
 			}
 		}
-		_0024Msb._0024uGd();
+		_0024jSb._0024wHd();
 	}
 
-	public void _0024LZe(int _1)
+	public void _0024AbE(int p1)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = _0024wze(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = _0024lAE(p1);
 		if (gDTribulationEntryInfo != null)
 		{
 			gDTribulationEntryInfo.LevelInfos.Clear();
-			_0024Msb._0024uGd();
+			_0024jSb._0024wHd();
 		}
 	}
 }

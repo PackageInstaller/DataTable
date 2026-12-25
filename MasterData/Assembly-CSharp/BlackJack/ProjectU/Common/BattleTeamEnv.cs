@@ -2,21 +2,21 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleTeamEnv : BattleTeamBase
 {
-	public BattleTeamEnv(int _1, BattleTeamType _1, IBattleTeamEnv _1)
-		: base(_1, _1, _1)
+	public BattleTeamEnv(int p1, BattleTeamType p2, IBattleTeamEnv p3)
+		: base(p1, p2, p3)
 	{
-		_0024OHA(ControllerId.ControllerId_None);
+		_0024diA(ControllerId.ControllerId_None);
 	}
 
-	public void _0024eIA()
+	public void _0024TIA()
 	{
 		foreach (BattleActorBase teamMember in m_teamMembers)
 		{
-			teamMember._0024dIC();
+			teamMember._0024zjC();
 		}
 	}
 
-	public override bool _0024quC()
+	public override bool _0024QvC()
 	{
 		return false;
 	}

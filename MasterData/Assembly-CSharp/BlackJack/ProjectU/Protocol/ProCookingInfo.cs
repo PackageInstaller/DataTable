@@ -72,14 +72,14 @@ public sealed class ProCookingInfo : IMessage<ProCookingInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public ProCookingInfo(ProCookingInfo _1)
+	public ProCookingInfo(ProCookingInfo p1)
 		: this()
 	{
-		FoodInfos_ = _1.FoodInfos_.Clone();
-		UnlockFoodIds_ = _1.UnlockFoodIds_.Clone();
-		UnlockSeasonings_ = _1.UnlockSeasonings_.Clone();
-		DailyCookingDeliciousCount_ = _1.DailyCookingDeliciousCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		FoodInfos_ = p1.FoodInfos_.Clone();
+		UnlockFoodIds_ = p1.UnlockFoodIds_.Clone();
+		UnlockSeasonings_ = p1.UnlockSeasonings_.Clone();
+		DailyCookingDeliciousCount_ = p1.DailyCookingDeliciousCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -89,39 +89,39 @@ public sealed class ProCookingInfo : IMessage<ProCookingInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCookingInfo);
+		return Equals(p1 as ProCookingInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCookingInfo _1)
+	public bool Equals(ProCookingInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!FoodInfos_.Equals(_1.FoodInfos_))
+		if (!FoodInfos_.Equals(p1.FoodInfos_))
 		{
 			return false;
 		}
-		if (!UnlockFoodIds_.Equals(_1.UnlockFoodIds_))
+		if (!UnlockFoodIds_.Equals(p1.UnlockFoodIds_))
 		{
 			return false;
 		}
-		if (!UnlockSeasonings_.Equals(_1.UnlockSeasonings_))
+		if (!UnlockSeasonings_.Equals(p1.UnlockSeasonings_))
 		{
 			return false;
 		}
-		if (DailyCookingDeliciousCount != _1.DailyCookingDeliciousCount)
+		if (DailyCookingDeliciousCount != p1.DailyCookingDeliciousCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -149,19 +149,19 @@ public sealed class ProCookingInfo : IMessage<ProCookingInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		FoodInfos_.WriteTo(_1, _repeated_FoodInfos_codec);
-		UnlockFoodIds_.WriteTo(_1, _repeated_UnlockFoodIds_codec);
-		UnlockSeasonings_.WriteTo(_1, _repeated_UnlockSeasonings_codec);
+		FoodInfos_.WriteTo(p1, _repeated_FoodInfos_codec);
+		UnlockFoodIds_.WriteTo(p1, _repeated_UnlockFoodIds_codec);
+		UnlockSeasonings_.WriteTo(p1, _repeated_UnlockSeasonings_codec);
 		if (DailyCookingDeliciousCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DailyCookingDeliciousCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DailyCookingDeliciousCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -184,45 +184,45 @@ public sealed class ProCookingInfo : IMessage<ProCookingInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCookingInfo _1)
+	public void MergeFrom(ProCookingInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			FoodInfos_.Add(_1.FoodInfos_);
-			UnlockFoodIds_.Add(_1.UnlockFoodIds_);
-			UnlockSeasonings_.Add(_1.UnlockSeasonings_);
-			if (_1.DailyCookingDeliciousCount != 0)
+			FoodInfos_.Add(p1.FoodInfos_);
+			UnlockFoodIds_.Add(p1.UnlockFoodIds_);
+			UnlockSeasonings_.Add(p1.UnlockSeasonings_);
+			if (p1.DailyCookingDeliciousCount != 0)
 			{
-				DailyCookingDeliciousCount = _1.DailyCookingDeliciousCount;
+				DailyCookingDeliciousCount = p1.DailyCookingDeliciousCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				FoodInfos_.AddEntriesFrom(_1, _repeated_FoodInfos_codec);
+				FoodInfos_.AddEntriesFrom(p1, _repeated_FoodInfos_codec);
 				break;
 			case 16u:
 			case 18u:
-				UnlockFoodIds_.AddEntriesFrom(_1, _repeated_UnlockFoodIds_codec);
+				UnlockFoodIds_.AddEntriesFrom(p1, _repeated_UnlockFoodIds_codec);
 				break;
 			case 24u:
 			case 26u:
-				UnlockSeasonings_.AddEntriesFrom(_1, _repeated_UnlockSeasonings_codec);
+				UnlockSeasonings_.AddEntriesFrom(p1, _repeated_UnlockSeasonings_codec);
 				break;
 			case 32u:
-				DailyCookingDeliciousCount = _1.ReadInt32();
+				DailyCookingDeliciousCount = p1.ReadInt32();
 				break;
 			}
 		}

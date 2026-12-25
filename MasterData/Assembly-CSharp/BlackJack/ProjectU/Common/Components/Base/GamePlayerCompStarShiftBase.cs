@@ -5,16 +5,16 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompStarShiftBase : GamePlayerCompBase, IGamePlayerCompStarShiftBase, IGamePlayerComp, IGamePlayerStarShiftBase, IGameEventPipeListener
 {
-	private IStarShiftDataContainerBase _0024spb;
+	private IStarShiftDataContainerBase _0024PPb;
 
-	private IGamePlayerCompFuncOpenBase _0024Spb;
+	private IGamePlayerCompFuncOpenBase _0024qPb;
 
-	private IGamePlayerCompCharacterBase _0024tpb;
+	private IGamePlayerCompCharacterBase _0024QPb;
 
-	private IGamePlayerCompEventPipeBase _0024Tpb;
+	private IGamePlayerCompEventPipeBase _0024rPb;
 
-	protected GamePlayerCompStarShiftBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompStarShiftBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -29,24 +29,24 @@ public abstract class GamePlayerCompStarShiftBase : GamePlayerCompBase, IGamePla
 		{
 			return false;
 		}
-		_0024spb = _0024fQB()._0024JQd();
-		_0024Spb = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		_0024tpb = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		_0024Tpb = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		_0024Tpb._0024PsD(this);
+		_0024PPb = _0024NrB()._0024LRd();
+		_0024qPb = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		_0024QPb = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		_0024rPb = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		_0024rPb._0024RtD(this);
 		return true;
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
-	public void OnEvent(GameEvent _1)
+	public void OnEvent(GameEvent p1)
 	{
-		if (_0024spb._0024QiE() && _1.m_eventId == GameEventIdDefine.CharacterLevelUpToLevel)
+		if (_0024PPb._0024hJE() && p1.m_eventId == GameEventIdDefine.CharacterLevelUpToLevel)
 		{
-			_0024ljc(_1 as GameEventDefault);
+			_0024zJc(p1 as GameEventDefault);
 		}
 	}
 
@@ -55,29 +55,29 @@ public abstract class GamePlayerCompStarShiftBase : GamePlayerCompBase, IGamePla
 		return new List<GameEventIdDefine> { GameEventIdDefine.CharacterLevelUpToLevel };
 	}
 
-	private ActorSignCultivateInfo _0024hjc(int _1)
+	private ActorSignCultivateInfo _0024vJc(int p1)
 	{
-		ActorSignCultivateInfo actorSignCultivateInfo = _0024spb._0024RiE(_1);
+		ActorSignCultivateInfo actorSignCultivateInfo = _0024PPb._0024iJE(p1);
 		if (actorSignCultivateInfo == null)
 		{
-			actorSignCultivateInfo = ActorSignCultivateInfo._0024jmb(_1);
-			_0024spb._0024siE(actorSignCultivateInfo);
+			actorSignCultivateInfo = ActorSignCultivateInfo._0024pMb(p1);
+			_0024PPb._0024IJE(actorSignCultivateInfo);
 		}
 		return actorSignCultivateInfo;
 	}
 
-	private void _0024Hjc(GameFunctionType _1)
+	private void _0024VJc(GameFunctionType p1)
 	{
-		if (_1 == GameFunctionType.GameFunctionType_StarShift && !_0024spb._0024QiE())
+		if (p1 == GameFunctionType.GameFunctionType_StarShift && !_0024PPb._0024hJE())
 		{
-			_0024ijc();
-			_0024spb._0024riE();
+			_0024wJc();
+			_0024PPb._0024HJE();
 		}
 	}
 
-	private void _0024ijc()
+	private void _0024wJc()
 	{
-		foreach (CharacterInfo item in _0024tpb._0024SmD())
+		foreach (CharacterInfo item in _0024QPb._0024UnD())
 		{
 			ActorSign actorSign = ActorSign.ActorSign_None;
 			if (item.CharacterData != null)
@@ -86,67 +86,67 @@ public abstract class GamePlayerCompStarShiftBase : GamePlayerCompBase, IGamePla
 			}
 			if (actorSign != ActorSign.ActorSign_None)
 			{
-				ActorSignCultivateInfo actorSignCultivateInfo = _0024hjc((int)actorSign);
-				actorSignCultivateInfo._0024Jmb(item.Level);
-				int num = 1;
-				int num2 = 0;
+				ActorSignCultivateInfo actorSignCultivateInfo = _0024vJc((int)actorSign);
+				actorSignCultivateInfo._0024PMb(item.Level);
+				int p = 1;
+				int num = 0;
 				if (item.Weapon != null)
 				{
-					num = item.Weapon.EnhanceLevel;
-					num2 = item.Weapon.Grade;
+					p = item.Weapon.EnhanceLevel;
+					num = item.Weapon.Grade;
 				}
-				actorSignCultivateInfo._0024kmb(num);
-				if (num2 > 4)
+				actorSignCultivateInfo._0024qMb(p);
+				if (num > 4)
 				{
-					num2 = 4;
+					num = 4;
 				}
-				actorSignCultivateInfo._0024Kmb(num2);
-				_0024Ijc(actorSignCultivateInfo, item.InnerPowerInfo);
-				_0024jjc(actorSignCultivateInfo, item.EquipInfos);
-				_0024kjc(actorSignCultivateInfo, item.m_listStarInfo.StargazingInfos);
-				_0024Kjc(actorSignCultivateInfo, item.m_listStarInfo.BigStarStepInfos);
+				actorSignCultivateInfo._0024QMb(num);
+				_0024WJc(actorSignCultivateInfo, item.InnerPowerInfo);
+				_0024xJc(actorSignCultivateInfo, item.EquipInfos);
+				_0024yJc(actorSignCultivateInfo, item.m_listStarInfo.StargazingInfos);
+				_0024YJc(actorSignCultivateInfo, item.m_listStarInfo.BigStarStepInfos);
 			}
 		}
 	}
 
-	private void _0024Ijc(ActorSignCultivateInfo _1, CharacterInnerPowerInfo _1)
+	private void _0024WJc(ActorSignCultivateInfo p1, CharacterInnerPowerInfo p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		foreach (KeyValuePair<InnerPowerBranch, int> item in _1.Branch2Level)
+		foreach (KeyValuePair<InnerPowerBranch, int> item in p2.Branch2Level)
 		{
-			_1._0024lmb((int)item.Key, item.Value);
+			p1._0024rMb((int)item.Key, item.Value);
 		}
 	}
 
-	private void _0024jjc(ActorSignCultivateInfo _1, Dictionary<CharacterEquipType, CharacterEquipInfo> _1)
+	private void _0024xJc(ActorSignCultivateInfo p1, Dictionary<CharacterEquipType, CharacterEquipInfo> p2)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p2 == null || p2.Count == 0)
 		{
 			return;
 		}
-		foreach (CharacterEquipInfo value in _1.Values)
+		foreach (CharacterEquipInfo value in p2.Values)
 		{
-			_1._0024Lmb((int)value.EquipType, value.Section);
+			p1._0024RMb((int)value.EquipType, value.Section);
 		}
 	}
 
-	private bool _0024Jjc(List<CharacterStargazingStepInfo> _1)
+	private bool _0024XJc(List<CharacterStargazingStepInfo> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
 		int num = 4;
-		if (_1.Count < num)
+		if (p1.Count < num)
 		{
 			return false;
 		}
 		for (int i = 0; i < num; i++)
 		{
-			if (!_1.get_Item(i)._0024Rgb())
+			if (!p1.get_Item(i)._0024XGb())
 			{
 				return false;
 			}
@@ -154,46 +154,46 @@ public abstract class GamePlayerCompStarShiftBase : GamePlayerCompBase, IGamePla
 		return true;
 	}
 
-	private void _0024kjc(ActorSignCultivateInfo _1, List<CharacterStargazingStepInfo> _1)
+	private void _0024yJc(ActorSignCultivateInfo p1, List<CharacterStargazingStepInfo> p2)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p2 == null || p2.Count == 0)
 		{
 			return;
 		}
 		int num = 4;
-		bool flag = _0024Jjc(_1);
-		for (int i = 0; i < _1.Count; i++)
+		bool flag = _0024XJc(p2);
+		for (int i = 0; i < p2.Count; i++)
 		{
-			int num2 = _1.get_Item(i).Level;
+			int p3 = p2.get_Item(i).Level;
 			if (i < num && !flag)
 			{
-				num2 = 0;
+				p3 = 0;
 			}
-			_1._0024mmb(i, num2);
+			p1._0024sMb(i, p3);
 		}
 	}
 
-	private void _0024Kjc(ActorSignCultivateInfo _1, List<CharacterStargazingStepInfo> _1)
+	private void _0024YJc(ActorSignCultivateInfo p1, List<CharacterStargazingStepInfo> p2)
 	{
-		if (_1 != null && _1.Count != 0)
+		if (p2 != null && p2.Count != 0)
 		{
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p2.Count; i++)
 			{
-				_1._0024Mmb(i, _1.get_Item(i).Level);
+				p1._0024SMb(i, p2.get_Item(i).Level);
 			}
 		}
 	}
 
-	private void _0024ljc(GameEventDefault _1)
+	private void _0024zJc(GameEventDefault p1)
 	{
-		if (_1 != null && _1.m_p4 != 400)
+		if (p1 != null && p1.m_p4 != 400)
 		{
-			int p = _1.m_p3;
-			ActorSignCultivateInfo actorSignCultivateInfo = _0024hjc(p);
-			int p2 = _1.m_p2;
-			if (actorSignCultivateInfo._0024Jmb(p2))
+			int p2 = p1.m_p3;
+			ActorSignCultivateInfo actorSignCultivateInfo = _0024vJc(p2);
+			int p3 = p1.m_p2;
+			if (actorSignCultivateInfo._0024PMb(p3))
 			{
-				_0024Tpb._0024QsD(new GameEventDefault(GameEventIdDefine.StarShiftCharacterLevelUp, p, p2, _1.m_p1));
+				_0024rPb._0024StD(new GameEventDefault(GameEventIdDefine.StarShiftCharacterLevelUp, p2, p3, p1.m_p1));
 			}
 		}
 	}

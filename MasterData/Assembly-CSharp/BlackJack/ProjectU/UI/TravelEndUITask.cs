@@ -12,7 +12,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
+public class TravelEndUITask(string p1) : UITask(typeof(TravelEndUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -45,12 +45,12 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool StartTask(TravelEndUIParam _1)
+	public static bool StartTask(TravelEndUIParam p1)
 	{
 		string name = typeof(TravelEndUITask).Name;
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(name);
-		uIIntentCustom.SetParam("data", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is TravelEndUITask))
+		uIIntentCustom.SetParam("data", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is TravelEndUITask))
 		{
 			Debug.LogError($"start {name} error!");
 			return false;
@@ -58,43 +58,43 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 		return true;
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[TravelEndUITask] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[TravelEndUITask] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[TravelEndUITask] {_1}");
+			Debug.Log($"[TravelEndUITask] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[TravelEndUITask] {_1}");
+		Debug.LogWarning($"[TravelEndUITask] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[TravelEndUITask] {_1}");
+		Debug.LogError($"[TravelEndUITask] {p1}");
 	}
 
-	public static void LogException(Exception _1, string _1 = "")
+	public static void LogException(Exception p1, string p2 = "")
 	{
-		Debug.LogError($"[TravelEndUITask] {_1}{_1.Message}");
+		Debug.LogError($"[TravelEndUITask] {p2}{p1.Message}");
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1);
+		InitData(p1);
 		GetPipeLineCtx().m_blockGlobalUIInput = false;
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -145,20 +145,20 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			m_uiCtrl.m_btnSkipAnim.SetActiveSafely(_1: true);
-			PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: true), _1: false, delegate
+			m_uiCtrl.m_btnSkipAnim.SetActiveSafely(p2: true);
+			PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: true), p2: false, (UIProcess p1, bool p2) =>
 			{
-				m_uiCtrl.m_btnSkipAnim.SetActiveSafely(_1: false);
+				m_uiCtrl.m_btnSkipAnim.SetActiveSafely(p2: false);
 			});
 		}
 		RefreshViews();
 	}
 
-	private void OnBlackBgButtonClick(UIControllerBase _1)
+	private void OnBlackBgButtonClick(UIControllerBase p1)
 	{
 	}
 
-	private void OnLogButtonClick(UIControllerBase _1)
+	private void OnLogButtonClick(UIControllerBase p1)
 	{
 		if (m_uiParam != null && m_uiParam.HistoryInfo != null)
 		{
@@ -172,18 +172,18 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 		}
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		Quit();
 	}
 
-	private void OnSkipAnimButtonClick(UIControllerBase _1)
+	private void OnSkipAnimButtonClick(UIControllerBase p1)
 	{
 		Log("Skip Show Anim");
 		m_uiCtrl.PlayShowPanelImmediately();
 	}
 
-	private void OnAgainButtonClick(UIControllerBase _1)
+	private void OnAgainButtonClick(UIControllerBase p1)
 	{
 		Log("Click Travel Again");
 		HomeTravelHistoryInfo historyInfo = m_uiParam.HistoryInfo;
@@ -223,34 +223,34 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeTravelLoc15);
 			LogError("Travel again failed! charIds count is 0");
 		}
-		else if (CheckCanTravelAgain(cityId, allSelectedHeroIds, allSelectedFoodIds, _1: true))
+		else if (CheckCanTravelAgain(cityId, allSelectedHeroIds, allSelectedFoodIds, p4: true))
 		{
 			SendTravelAgainRequest(cityId, allSelectedHeroIds, allSelectedFoodIds, characterIds, foodIds);
 		}
 	}
 
-	private bool CheckCanTravelAgain(int _1, List<int> _1, List<int> _1, bool _1)
+	private bool CheckCanTravelAgain(int p1, List<int> p2, List<int> p3, bool p4)
 	{
-		m_playerContext.GamePlayer._0024gBe(_1, _1, _1, out var _2);
-		if (_2 != 0)
+		m_playerContext.GamePlayer._0024iCe(p1, p2, p3, out var p5);
+		if (p5 != 0)
 		{
-			Log("charIds  is " + _1);
+			Log("charIds  is " + p2);
 			Log("m_uiParam.HistoryInfo is " + m_uiParam.HistoryInfo.CharacterIds);
-			if (!_1)
+			if (!p4)
 			{
 				return false;
 			}
-			switch (_2)
+			switch (p5)
 			{
 			case 10858:
-				TravelDispatchUITask.StartTask(new TravelDispatchUIParam(UIUtility.FindUITaskWithType<TravelUITask>().m_uiCtrl.FindWayPointView(_1), "TravelEndUITask", 2));
+				TravelDispatchUITask.StartTask(new TravelDispatchUIParam(UIUtility.FindUITaskWithType<TravelUITask>().m_uiCtrl.FindWayPointView(p1), "TravelEndUITask", 2));
 				break;
 			case 10844:
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p5);
 				Quit();
 				break;
 			default:
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p5);
 				break;
 			}
 			return false;
@@ -258,9 +258,9 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 		return true;
 	}
 
-	private void SendTravelAgainRequest(int _1, List<int> _1, List<int> _1, List<int> _1, List<int> _1)
+	private void SendTravelAgainRequest(int p1, List<int> p2, List<int> p3, List<int> p4, List<int> p5)
 	{
-		HomeTravelStartNetTask homeTravelStartNetTask = new HomeTravelStartNetTask(_1, _1, _1, _1, _1);
+		HomeTravelStartNetTask homeTravelStartNetTask = new HomeTravelStartNetTask(p1, p2, p3, p4, p5);
 		homeTravelStartNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is HomeTravelStartNetTask { IsNetworkError: false, Result: var result })
@@ -271,7 +271,7 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 					Quit();
 					Singleton<TimerManager>.Instance.Start(0.1f, () =>
 					{
-						Singleton<EventManager>.Instance._0024VNb(EventID.HomeTravel_RefreshCityMapByCityId, _1);
+						Singleton<EventManager>.Instance._0024BOb(EventID.HomeTravel_RefreshCityMapByCityId, p1);
 					});
 				}
 				else
@@ -287,23 +287,23 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 		homeTravelStartNetTask.Start();
 	}
 
-	private void InitData(UIIntent _1)
+	private void InitData(UIIntent p1)
 	{
-		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
+		UIIntentCustom uIIntentCustom = p1 as UIIntentCustom;
 		m_uiParam = uIIntentCustom.GetClassParam<TravelEndUIParam>("data");
-		m_travelBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		m_travelBuilding = m_playerContext.GamePlayer._0024bce<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 	}
 
 	public void Quit()
 	{
 		bool autoCompleteNext = m_uiParam != null && m_uiParam.AutoCompleteNext;
-		PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 			ReturnPrevUITask();
 			if (autoCompleteNext)
 			{
-				Singleton<EventManager>.Instance._0024vNb(EventID.HomeTravel_AutoCompleteNext);
+				Singleton<EventManager>.Instance._0024bOb(EventID.HomeTravel_AutoCompleteNext);
 			}
 		});
 	}
@@ -330,7 +330,7 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 		if (m_travelBuilding.IsCityLevelMax(cityId))
 		{
 			m_uiCtrl.SetCityExpSlider(1f);
-			m_uiCtrl.SetCityExpText(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTravelLoc11));
+			m_uiCtrl.SetCityExpText(ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeTravelLoc11));
 			return;
 		}
 		ConfigDataHomeTravelCityLevelInfo homeTravelCityLevelConf = ConfigDataLoader.Instance.GetHomeTravelCityLevelConf(cityId, cityInfo.Level);
@@ -355,7 +355,7 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 			int num = historyInfo.CharacterIds.get_Item(i);
 			HomeTravelCharacterInfo characterInfo = m_travelBuilding.GetCharacterInfo(num);
 			TravelEndHeroCard travelEndHeroCard = (m_uiCtrl.m_heroCards.IsIndexValid(i) ? m_uiCtrl.m_heroCards.get_Item(i) : m_uiCtrl.CreateHeroCard());
-			travelEndHeroCard.SetActive(_1: true);
+			travelEndHeroCard.SetActive(p1: true);
 			travelEndHeroCard.SetLeaderStyle(i == 0);
 			UIUtility.SetHeadIcon(travelEndHeroCard.m_imgHead, num);
 			travelEndHeroCard.SetLevelText(characterInfo.Level);
@@ -383,7 +383,7 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 			{
 				bool isNewAchievement = homeTravelEventTextHistoryInfo.IsNewAchievement;
 				TravelLogAchievementItem travelLogAchievementItem = ((!m_uiCtrl.m_achievementCards.IsIndexValid(i)) ? TravelLogAchievementItem.Create(m_uiCtrl.m_prefabAchievement, m_uiCtrl.m_achievementLayout.transform, m_uiCtrl.m_achievementCards) : m_uiCtrl.m_achievementCards.get_Item(i));
-				travelLogAchievementItem.SetActive(_1: true);
+				travelLogAchievementItem.SetActive(p1: true);
 				travelLogAchievementItem.Inflate(configDataHomeTravelAchievementInfo.GetLocTitle(), isNewAchievement);
 			}
 		}
@@ -393,16 +393,16 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 	public void RefreshRewards()
 	{
 		HomeTravelHistoryInfo historyInfo = m_uiParam.HistoryInfo;
-		List<ItemInfo> list = BagItemHelper._0024pLB(historyInfo.CityReward);
-		list.RemoveAll((ItemInfo itemInfo2) => itemInfo2.Count <= 0);
+		List<ItemInfo> list = BagItemHelper._0024XmB(historyInfo.CityReward);
+		list.RemoveAll((ItemInfo p1) => p1.Count <= 0);
 		List<ItemInfo> eventRewards = new List<ItemInfo>();
-		historyInfo.EventTextInfos.ForEach((HomeTravelEventTextHistoryInfo homeTravelEventTextHistoryInfo) =>
+		historyInfo.EventTextInfos.ForEach((HomeTravelEventTextHistoryInfo p1) =>
 		{
-			eventRewards.AddRange(homeTravelEventTextHistoryInfo.Reward);
+			eventRewards.AddRange(p1.Reward);
 		});
 		eventRewards.AddRange(historyInfo.CitySpecialReward);
-		eventRewards = BagItemHelper._0024pLB(eventRewards);
-		eventRewards.RemoveAll((ItemInfo itemInfo2) => itemInfo2.Count <= 0);
+		eventRewards = BagItemHelper._0024XmB(eventRewards);
+		eventRewards.RemoveAll((ItemInfo p1) => p1.Count <= 0);
 		int count = list.Count;
 		int count2 = eventRewards.Count;
 		int num = count + count2;
@@ -426,7 +426,7 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 			}
 			catch (Exception ex)
 			{
-				Log(ex.ToString(), _1: true);
+				Log(ex.ToString(), p2: true);
 			}
 			if (itemInfo != null)
 			{
@@ -437,10 +437,10 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 				}
 				else
 				{
-					rewardItemWithTagUIController = UIUtility.AttachRewardItemWithTagCtrl(m_uiCtrl.m_rewardLayout, true, true);
+					rewardItemWithTagUIController = UIUtility.AttachRewardItemWithTagCtrl(m_uiCtrl.m_rewardLayout, p2: true, p3: true);
 					m_uiCtrl.m_rewardTagCtrlList.Add(rewardItemWithTagUIController);
 				}
-				rewardItemWithTagUIController.SetActiveSafely(_1: true);
+				rewardItemWithTagUIController.SetActiveSafely(p2: true);
 				rewardItemWithTagUIController.Init();
 				rewardItemWithTagUIController.ItemCtrl.SetItemInfo(itemInfo);
 				rewardItemWithTagUIController.SetRewardState(eRewardState);
@@ -449,22 +449,22 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 		}
 		for (int num3 = num; num3 < m_uiCtrl.m_rewardTagCtrlList.Count; num3++)
 		{
-			m_uiCtrl.m_rewardTagCtrlList.get_Item(num3).SetActiveSafely(_1: false);
+			m_uiCtrl.m_rewardTagCtrlList.get_Item(num3).SetActiveSafely(p2: false);
 		}
 		m_uiCtrl.AdjustRewardLayout(num);
 	}
 
 	public void RefreshAgainBtn()
 	{
-		bool flag = true;
+		bool p = true;
 		if (m_uiParam.HistoryInfo.CustomId != 0)
 		{
 			ConfigDataHomeTravelFirstCustomInfo configDataHomeTravelFirstCustomInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelFirstCustomInfo(m_uiParam.HistoryInfo.CustomId);
 			if (configDataHomeTravelFirstCustomInfo != null && configDataHomeTravelFirstCustomInfo.ID == 1)
 			{
-				flag = false;
+				p = false;
 			}
 		}
-		m_uiCtrl.m_btnAgain.SetActiveSafely(flag);
+		m_uiCtrl.m_btnAgain.SetActiveSafely(p);
 	}
 }

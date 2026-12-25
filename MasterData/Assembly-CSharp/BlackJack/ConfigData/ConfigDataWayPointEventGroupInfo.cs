@@ -148,18 +148,18 @@ public sealed class ConfigDataWayPointEventGroupInfo : IMessage<ConfigDataWayPoi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWayPointEventGroupInfo(ConfigDataWayPointEventGroupInfo _1)
+	public ConfigDataWayPointEventGroupInfo(ConfigDataWayPointEventGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		Desc_ = _1.Desc_;
-		EventIds_ = _1.EventIds_.Clone();
-		ReleaseEventIds_ = _1.ReleaseEventIds_.Clone();
-		TotalTimesLimit_ = _1.TotalTimesLimit_;
-		DailyTimesLimit_ = _1.DailyTimesLimit_;
-		ActivityId_ = _1.ActivityId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		Desc_ = p1.Desc_;
+		EventIds_ = p1.EventIds_.Clone();
+		ReleaseEventIds_ = p1.ReleaseEventIds_.Clone();
+		TotalTimesLimit_ = p1.TotalTimesLimit_;
+		DailyTimesLimit_ = p1.DailyTimesLimit_;
+		ActivityId_ = p1.ActivityId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -169,55 +169,55 @@ public sealed class ConfigDataWayPointEventGroupInfo : IMessage<ConfigDataWayPoi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWayPointEventGroupInfo);
+		return Equals(p1 as ConfigDataWayPointEventGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWayPointEventGroupInfo _1)
+	public bool Equals(ConfigDataWayPointEventGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (Desc != _1.Desc)
+		if (Desc != p1.Desc)
 		{
 			return false;
 		}
-		if (!EventIds_.Equals(_1.EventIds_))
+		if (!EventIds_.Equals(p1.EventIds_))
 		{
 			return false;
 		}
-		if (!ReleaseEventIds_.Equals(_1.ReleaseEventIds_))
+		if (!ReleaseEventIds_.Equals(p1.ReleaseEventIds_))
 		{
 			return false;
 		}
-		if (TotalTimesLimit != _1.TotalTimesLimit)
+		if (TotalTimesLimit != p1.TotalTimesLimit)
 		{
 			return false;
 		}
-		if (DailyTimesLimit != _1.DailyTimesLimit)
+		if (DailyTimesLimit != p1.DailyTimesLimit)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,43 +264,43 @@ public sealed class ConfigDataWayPointEventGroupInfo : IMessage<ConfigDataWayPoi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (Desc.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Desc);
+			p1.WriteRawTag(34);
+			p1.WriteString(Desc);
 		}
-		EventIds_.WriteTo(_1, _repeated_EventIds_codec);
-		ReleaseEventIds_.WriteTo(_1, _repeated_ReleaseEventIds_codec);
+		EventIds_.WriteTo(p1, _repeated_EventIds_codec);
+		ReleaseEventIds_.WriteTo(p1, _repeated_ReleaseEventIds_codec);
 		if (TotalTimesLimit != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(TotalTimesLimit);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(TotalTimesLimit);
 		}
 		if (DailyTimesLimit != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(DailyTimesLimit);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(DailyTimesLimit);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ActivityId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,28 +342,28 @@ public sealed class ConfigDataWayPointEventGroupInfo : IMessage<ConfigDataWayPoi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWayPointEventGroupInfo _1)
+	public void MergeFrom(ConfigDataWayPointEventGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
-		if (_1.Desc.Length != 0)
+		if (p1.Desc.Length != 0)
 		{
-			Desc = _1.Desc;
+			Desc = p1.Desc;
 		}
 		if (EventIds_ == CommonFields.DefaultInts)
 		{
 			EventIds_ = CommonFields.TempInts;
-			EventIds_.Add(_1.EventIds_);
+			EventIds_.Add(p1.EventIds_);
 			if (EventIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -375,12 +375,12 @@ public sealed class ConfigDataWayPointEventGroupInfo : IMessage<ConfigDataWayPoi
 		}
 		else
 		{
-			EventIds_.Add(_1.EventIds_);
+			EventIds_.Add(p1.EventIds_);
 		}
 		if (ReleaseEventIds_ == CommonFields.DefaultInts)
 		{
 			ReleaseEventIds_ = CommonFields.TempInts;
-			ReleaseEventIds_.Add(_1.ReleaseEventIds_);
+			ReleaseEventIds_.Add(p1.ReleaseEventIds_);
 			if (ReleaseEventIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -392,49 +392,49 @@ public sealed class ConfigDataWayPointEventGroupInfo : IMessage<ConfigDataWayPoi
 		}
 		else
 		{
-			ReleaseEventIds_.Add(_1.ReleaseEventIds_);
+			ReleaseEventIds_.Add(p1.ReleaseEventIds_);
 		}
-		if (_1.TotalTimesLimit != 0)
+		if (p1.TotalTimesLimit != 0)
 		{
-			TotalTimesLimit = _1.TotalTimesLimit;
+			TotalTimesLimit = p1.TotalTimesLimit;
 		}
-		if (_1.DailyTimesLimit != 0)
+		if (p1.DailyTimesLimit != 0)
 		{
-			DailyTimesLimit = _1.DailyTimesLimit;
+			DailyTimesLimit = p1.DailyTimesLimit;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				Desc = string.Intern(_1.ReadString());
+				Desc = string.Intern(p1.ReadString());
 				break;
 			case 40u:
 			case 42u:
 				if (EventIds_ == CommonFields.DefaultInts)
 				{
 					EventIds_ = CommonFields.TempInts;
-					EventIds_.AddEntriesFrom(_1, _repeated_EventIds_codec);
+					EventIds_.AddEntriesFrom(p1, _repeated_EventIds_codec);
 					if (EventIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -446,7 +446,7 @@ public sealed class ConfigDataWayPointEventGroupInfo : IMessage<ConfigDataWayPoi
 				}
 				else
 				{
-					EventIds_.AddEntriesFrom(_1, _repeated_EventIds_codec);
+					EventIds_.AddEntriesFrom(p1, _repeated_EventIds_codec);
 				}
 				break;
 			case 48u:
@@ -454,7 +454,7 @@ public sealed class ConfigDataWayPointEventGroupInfo : IMessage<ConfigDataWayPoi
 				if (ReleaseEventIds_ == CommonFields.DefaultInts)
 				{
 					ReleaseEventIds_ = CommonFields.TempInts;
-					ReleaseEventIds_.AddEntriesFrom(_1, _repeated_ReleaseEventIds_codec);
+					ReleaseEventIds_.AddEntriesFrom(p1, _repeated_ReleaseEventIds_codec);
 					if (ReleaseEventIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -466,17 +466,17 @@ public sealed class ConfigDataWayPointEventGroupInfo : IMessage<ConfigDataWayPoi
 				}
 				else
 				{
-					ReleaseEventIds_.AddEntriesFrom(_1, _repeated_ReleaseEventIds_codec);
+					ReleaseEventIds_.AddEntriesFrom(p1, _repeated_ReleaseEventIds_codec);
 				}
 				break;
 			case 56u:
-				TotalTimesLimit = _1.ReadInt32();
+				TotalTimesLimit = p1.ReadInt32();
 				break;
 			case 64u:
-				DailyTimesLimit = _1.ReadInt32();
+				DailyTimesLimit = p1.ReadInt32();
 				break;
 			case 72u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			}
 		}

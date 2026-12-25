@@ -38,29 +38,29 @@ public class PeakArenaDetailDataUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PeakArenaDetailDataUITask StartTask(BattleResultDataCollection _1, Action _1 = null)
+	public static PeakArenaDetailDataUITask StartTask(BattleResultDataCollection p1, Action p2 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("PeakArenaDetailDataUITask");
-		uIIntentCustom.SetParam("Collection", _1);
-		uIIntentCustom.SetParam("actionOnEnd", _1);
+		uIIntentCustom.SetParam("Collection", p1);
+		uIIntentCustom.SetParam("actionOnEnd", p2);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as PeakArenaDetailDataUITask;
 	}
 
-	public PeakArenaDetailDataUITask(string _1)
+	public PeakArenaDetailDataUITask(string p1)
 		: base("PeakArenaDetailDataUITask")
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -78,7 +78,7 @@ public class PeakArenaDetailDataUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_collection);
 	}
@@ -94,18 +94,18 @@ public class PeakArenaDetailDataUITask : UITask
 		base.OnStop();
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_collection = _1.GetClassParam<BattleResultDataCollection>("Collection");
-			m_actionOnEnd = _1.GetClassParam<Action>("actionOnEnd");
+			m_collection = p1.GetClassParam<BattleResultDataCollection>("Collection");
+			m_actionOnEnd = p1.GetClassParam<Action>("actionOnEnd");
 		}
 	}
 
-	private void OnDetailCloseClick(UIControllerBase _1)
+	private void OnDetailCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

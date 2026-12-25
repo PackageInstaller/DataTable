@@ -7,7 +7,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SeasonAchievementDataUITask(string _1) : UITask(typeof(SeasonAchievementDataUITask).Name)
+public sealed class SeasonAchievementDataUITask(string p1) : UITask(typeof(SeasonAchievementDataUITask).Name)
 {
 	private SeasonAchievementDataUIController m_achieveCtrl;
 
@@ -38,18 +38,18 @@ public sealed class SeasonAchievementDataUITask(string _1) : UITask(typeof(Seaso
 
 	public static SeasonAchievementDataUITask StartUITask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom("SeasonAchievementDataUITask");
-		return UIManager.Instance.StartUITask(uIIntentCustom, true) as SeasonAchievementDataUITask;
+		UIIntentCustom p = new UIIntentCustom("SeasonAchievementDataUITask");
+		return UIManager.Instance.StartUITask(p, p2: true) as SeasonAchievementDataUITask;
 	}
 
-	private void ExtractParam(UIIntentCustom _1)
+	private void ExtractParam(UIIntentCustom p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		ExtractParam(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -62,10 +62,10 @@ public sealed class SeasonAchievementDataUITask(string _1) : UITask(typeof(Seaso
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		ExtractParam(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -118,15 +118,15 @@ public sealed class SeasonAchievementDataUITask(string _1) : UITask(typeof(Seaso
 		base.PostUpdateView();
 	}
 
-	private void OnBackBtnClick(List<int> _1)
+	private void OnBackBtnClick(List<int> p1)
 	{
-		int count = Math.Max(0, _1.Count - m_achieveCtrl.InitUnlockAchIds.Count);
+		int count = Math.Max(0, p1.Count - m_achieveCtrl.InitUnlockAchIds.Count);
 		List<int> second = m_achieveCtrl.InitUnlockAchIds.Concat(Enumerable.Repeat(0, count)).ToList();
-		if (!_1.SequenceEqual(second))
+		if (!p1.SequenceEqual(second))
 		{
 			MessageBox.Show(StringTableId.StringTableId_SeasonDataAchieveTagSaveTip, () =>
 			{
-				new PeakArenaAchieveTagSetReqNetTask(_1).Send((PeakArenaAchieveTagSetReqNetTask peakArenaAchieveTagSetReqNetTask) =>
+				new PeakArenaAchieveTagSetReqNetTask(p1).Send((PeakArenaAchieveTagSetReqNetTask peakArenaAchieveTagSetReqNetTask) =>
 				{
 					if (peakArenaAchieveTagSetReqNetTask != null && peakArenaAchieveTagSetReqNetTask.Result == 0)
 					{
@@ -144,13 +144,13 @@ public sealed class SeasonAchievementDataUITask(string _1) : UITask(typeof(Seaso
 		}
 	}
 
-	private void OnSaveBtnClick(List<int> _1)
+	private void OnSaveBtnClick(List<int> p1)
 	{
-		new PeakArenaAchieveTagSetReqNetTask(_1).Send((PeakArenaAchieveTagSetReqNetTask peakArenaAchieveTagSetReqNetTask) =>
+		new PeakArenaAchieveTagSetReqNetTask(p1).Send((PeakArenaAchieveTagSetReqNetTask peakArenaAchieveTagSetReqNetTask) =>
 		{
 			if (peakArenaAchieveTagSetReqNetTask != null && peakArenaAchieveTagSetReqNetTask.Result == 0)
 			{
-				m_achieveCtrl.ShowUI(false, true);
+				m_achieveCtrl.ShowUI(p1: false, p2: true);
 			}
 		});
 	}

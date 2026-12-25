@@ -5,17 +5,17 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorInnerPower
 {
-	int _0024VJC();
+	int _0024tKC();
 
-	List<int> _0024wJC();
+	List<int> _0024TKC();
 
-	bool _0024WJC();
+	bool _0024uKC();
 
-	List<ConfigDataInnerPowerUnitInfo> _0024xJC();
+	List<ConfigDataInnerPowerUnitInfo> _0024UKC();
 
-	bool _0024XJC();
+	bool _0024vKC();
 
-	ConfigDataInnerForceArcaneSkillInfo _0024yJC(int _1);
+	ConfigDataInnerForceArcaneSkillInfo _0024VKC(int p1);
 
-	bool _0024YJC();
+	bool _0024wKC();
 }

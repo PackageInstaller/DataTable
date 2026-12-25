@@ -28,33 +28,33 @@ public class CharacterSkinToggleUI : UIControllerBase
 
 	public const string m_resPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroPrefab_ABS/HeroSkinTogglePanel.prefab";
 
-	private void ShowToggle(bool _1)
+	private void ShowToggle(bool p1)
 	{
-		this.SetActiveSafely(_1);
-		if (_1)
+		this.SetActiveSafely(p1);
+		if (p1)
 		{
 			m_mainUIState.SetToUIStateExtra("Show");
 		}
 	}
 
-	public void ToggleKillEffect(CharacterSkinShowMode _1, bool _1 = false)
+	public void ToggleKillEffect(CharacterSkinShowMode p1, bool p2 = false)
 	{
-		m_skinButtonUIState.SetToUIStateExtra((_1 == CharacterSkinShowMode.CharcterShow) ? "Select" : "Unselect", _1);
-		m_effectButtonUIState.SetToUIStateExtra((_1 == CharacterSkinShowMode.KillEffectShow) ? "Select" : "Unselect", _1);
-		m_battleEffectState.SetToUIStateExtra((_1 == CharacterSkinShowMode.BattleEffectShow) ? "Select" : "Unselect", _1);
+		m_skinButtonUIState.SetToUIStateExtra((p1 == CharacterSkinShowMode.CharcterShow) ? "Select" : "Unselect", p2);
+		m_effectButtonUIState.SetToUIStateExtra((p1 == CharacterSkinShowMode.KillEffectShow) ? "Select" : "Unselect", p2);
+		m_battleEffectState.SetToUIStateExtra((p1 == CharacterSkinShowMode.BattleEffectShow) ? "Select" : "Unselect", p2);
 	}
 
-	public void UpdateToggleUI(CharacterSkinShowMode _1, CharacterMode _1, bool _1)
+	public void UpdateToggleUI(CharacterSkinShowMode p1, CharacterMode p2, bool p3)
 	{
-		if (_1 == CharacterMode.MyCharacter && (_1 == CharacterSkinShowMode.CharcterShow || _1 == CharacterSkinShowMode.KillEffectShow || _1 == CharacterSkinShowMode.BattleEffectShow))
+		if (p2 == CharacterMode.MyCharacter && (p1 == CharacterSkinShowMode.CharcterShow || p1 == CharacterSkinShowMode.KillEffectShow || p1 == CharacterSkinShowMode.BattleEffectShow))
 		{
-			ShowToggle(_1: true);
-			ToggleKillEffect(_1, _1: true);
+			ShowToggle(p1: true);
+			ToggleKillEffect(p1, p2: true);
 		}
 		else
 		{
-			ShowToggle(_1: false);
+			ShowToggle(p1: false);
 		}
-		m_battleEffectBtn.SetActiveSafely(_1);
+		m_battleEffectBtn.SetActiveSafely(p3);
 	}
 }

@@ -9,8 +9,8 @@ public class GuideActionStartUITask : GuideAction
 	protected override void OnHandle()
 	{
 		string param = GetParam<string>(0);
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, param);
-		UIManager.Instance.StartUITask(uIIntentReturnable, true);
+		UIIntentReturnable p = new UIIntentReturnable(null, param);
+		UIManager.Instance.StartUITask(p, p2: true);
 		End();
 	}
 }

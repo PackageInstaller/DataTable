@@ -22,14 +22,14 @@ public class HuanShouJieJinInfoUnlockCtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Show(bool _1)
+	public void Show(bool p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close");
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close");
 	}
 
-	public void UpdateInfo(ConfigDataSBSectHuanShouBaseInfo _1)
+	public void UpdateInfo(ConfigDataSBSectHuanShouBaseInfo p1)
 	{
-		string seasonLvName = HuanShouUtils.GetSeasonLvName(_1.UnlockSectLevel);
-		m_unlockText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg9), seasonLvName);
+		string seasonLvName = HuanShouUtils.GetSeasonLvName(p1.UnlockSectLevel);
+		m_unlockText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectMsg9), seasonLvName);
 	}
 }

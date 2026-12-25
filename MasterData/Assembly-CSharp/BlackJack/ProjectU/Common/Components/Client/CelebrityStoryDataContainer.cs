@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class CelebrityStoryDataContainer : CelebrityStoryDataContainerBase, ICelebrityStoryDataContainer, ICelebrityStoryDataContainerBase
 {
-	private CelebrityStoryDataSection _0024RFb;
+	private CelebrityStoryDataSection _0024pgb;
 
-	public override void _0024AED(CelebrityStoryDataSectionBase _1)
+	public override void _0024CFD(CelebrityStoryDataSectionBase p1)
 	{
-		base._0024AED(_1);
-		_0024RFb = _1 as CelebrityStoryDataSection;
+		base._0024CFD(p1);
+		_0024pgb = p1 as CelebrityStoryDataSection;
 	}
 }

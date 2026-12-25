@@ -5,34 +5,34 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBattleReportInfo : BattleReportInfoBase
 {
 	[CompilerGenerated]
-	private ulong _0024IIA;
+	private ulong _0024AjA;
 
 	[CompilerGenerated]
-	private GuildBattleReportBattleType _0024jIA;
+	private GuildBattleReportBattleType _0024bjA;
 
 	[CompilerGenerated]
-	private int _0024JIA;
+	private int _0024BjA;
 
 	[CompilerGenerated]
-	private GuildBattleReportAttackerInfo _0024kIA;
+	private GuildBattleReportAttackerInfo _0024cjA;
 
 	[CompilerGenerated]
-	private string _0024KIA;
+	private string _0024CjA;
 
 	[CompilerGenerated]
-	private string _0024lIA;
+	private string _0024djA;
 
 	public ulong GuildId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024IIA;
+			return _0024AjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IIA = value;
+			_0024AjA = value;
 		}
 	}
 
@@ -41,12 +41,12 @@ public class GuildBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024jIA;
+			return _0024bjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jIA = value;
+			_0024bjA = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class GuildBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024JIA;
+			return _0024BjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JIA = value;
+			_0024BjA = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class GuildBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024kIA;
+			return _0024cjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kIA = value;
+			_0024cjA = value;
 		}
 	}
 
@@ -83,12 +83,12 @@ public class GuildBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024KIA;
+			return _0024CjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KIA = value;
+			_0024CjA = value;
 		}
 	}
 
@@ -97,12 +97,12 @@ public class GuildBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024lIA;
+			return _0024djA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lIA = value;
+			_0024djA = value;
 		}
 	}
 }

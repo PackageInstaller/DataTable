@@ -14,26 +14,26 @@ public abstract class UnchartedDailyUITask : UITask
 
 	protected abstract UnchartedDailyUIController dailyUICtrl { get; }
 
-	public UnchartedDailyUITask(string _1)
-		: base(_1)
+	public UnchartedDailyUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected sealed override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected sealed override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseParam(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyseParam(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected sealed override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected sealed override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseParam(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyseParam(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	protected virtual void AnalyseParam(UIIntentCustom _1)
+	protected virtual void AnalyseParam(UIIntentCustom p1)
 	{
-		m_approachData = _1.GetClassParam<ItemGetApproachData>("approachData");
+		m_approachData = p1.GetClassParam<ItemGetApproachData>("approachData");
 	}
 
 	protected sealed override void InitAllUIControllers()
@@ -62,7 +62,7 @@ public abstract class UnchartedDailyUITask : UITask
 			dailyUICtrl.actionOnStartOrSweepError = OnStartOrSweepError;
 			dailyUICtrl.actionOnQuickButtonClick = OnQuickBtnClick;
 		}
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
 	}
 
 	protected virtual void UnregisterListener()
@@ -77,29 +77,29 @@ public abstract class UnchartedDailyUITask : UITask
 			dailyUICtrl.actionOnStartOrSweepError = null;
 			dailyUICtrl.actionOnQuickButtonClick = null;
 		}
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
 	}
 
-	private void OnUnchartedSweepComplete(int _1)
+	private void OnUnchartedSweepComplete(int p1)
 	{
-		if (_1 == (int)secretsType && dailyUICtrl != null)
+		if (p1 == (int)secretsType && dailyUICtrl != null)
 		{
 			dailyUICtrl.RefreshResourceGroup();
 			dailyUICtrl.RefreshTipState();
 		}
 	}
 
-	private void OnStartBtnClicked(UnchartedDailyGroupItemInfo _1)
+	private void OnStartBtnClicked(UnchartedDailyGroupItemInfo p1)
 	{
-		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, _1.battleSceneId))
+		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, p1.battleSceneId))
 		{
-			UnchartedUIUtility.SendStartSecretsDailyCopyNetTask(_1.secretsType, _1.id);
+			UnchartedUIUtility.SendStartSecretsDailyCopyNetTask(p1.secretsType, p1.id);
 		}
 	}
 
-	protected virtual void OnSweepBtnClicked(UnchartedDailyGroupItemInfo _1)
+	protected virtual void OnSweepBtnClicked(UnchartedDailyGroupItemInfo p1)
 	{
-		UnchartedUIUtility.SendSweepSecretsDailyCopyNetTask(_1.secretsType, _1.id, m_approachData);
+		UnchartedUIUtility.SendSweepSecretsDailyCopyNetTask(p1.secretsType, p1.id, m_approachData);
 	}
 
 	private void OnReturnBtnClicked()
@@ -133,9 +133,9 @@ public abstract class UnchartedDailyUITask : UITask
 		QuickEnterUITask.SetBelongUITask(this);
 	}
 
-	protected virtual void OnStartOrSweepError(int _1)
+	protected virtual void OnStartOrSweepError(int p1)
 	{
-		CommonUtility.ShowErroCodesStringInfoAndSpecial(_1);
+		CommonUtility.ShowErroCodesStringInfoAndSpecial(p1);
 	}
 
 	private void PauseAndReturnToPreUITask()
@@ -144,9 +144,9 @@ public abstract class UnchartedDailyUITask : UITask
 		ReturnPrevUITask();
 	}
 
-	protected static void SetApproachData(UIIntentCustom _1, ItemGetApproachData _1)
+	protected static void SetApproachData(UIIntentCustom p1, ItemGetApproachData p2)
 	{
-		_1.SetParam("approachData", _1);
+		p1.SetParam("approachData", p2);
 	}
 
 	protected abstract UnchartedGroupInfo GetCurGroupInfo();

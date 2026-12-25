@@ -88,14 +88,14 @@ public sealed class ConfigDataXianJianGenerateBuff : IMessage<ConfigDataXianJian
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXianJianGenerateBuff(ConfigDataXianJianGenerateBuff _1)
+	public ConfigDataXianJianGenerateBuff(ConfigDataXianJianGenerateBuff p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BuffGenerateList_ = _1.BuffGenerateList_.Clone();
-		Second_ = _1.Second_;
-		Group_ = _1.Group_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BuffGenerateList_ = p1.BuffGenerateList_.Clone();
+		Second_ = p1.Second_;
+		Group_ = p1.Group_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataXianJianGenerateBuff : IMessage<ConfigDataXianJian
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXianJianGenerateBuff);
+		return Equals(p1 as ConfigDataXianJianGenerateBuff);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXianJianGenerateBuff _1)
+	public bool Equals(ConfigDataXianJianGenerateBuff p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!BuffGenerateList_.Equals(_1.BuffGenerateList_))
+		if (!BuffGenerateList_.Equals(p1.BuffGenerateList_))
 		{
 			return false;
 		}
-		if (Second != _1.Second)
+		if (Second != p1.Second)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataXianJianGenerateBuff : IMessage<ConfigDataXianJian
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		BuffGenerateList_.WriteTo(_1, _repeated_BuffGenerateList_codec);
+		BuffGenerateList_.WriteTo(p1, _repeated_BuffGenerateList_codec);
 		if (Second != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Second);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Second);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Group);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,20 +220,20 @@ public sealed class ConfigDataXianJianGenerateBuff : IMessage<ConfigDataXianJian
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXianJianGenerateBuff _1)
+	public void MergeFrom(ConfigDataXianJianGenerateBuff p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (BuffGenerateList_ == CommonFields.DefaultXianJianGenerateBuffs)
 		{
 			BuffGenerateList_ = CommonFields.TempXianJianGenerateBuffs;
-			BuffGenerateList_.Add(_1.BuffGenerateList_);
+			BuffGenerateList_.Add(p1.BuffGenerateList_);
 			if (BuffGenerateList_.Count != 0)
 			{
 				CommonFields.TempXianJianGenerateBuffs = new RepeatedField<XianJianGenerateBuff>();
@@ -245,38 +245,38 @@ public sealed class ConfigDataXianJianGenerateBuff : IMessage<ConfigDataXianJian
 		}
 		else
 		{
-			BuffGenerateList_.Add(_1.BuffGenerateList_);
+			BuffGenerateList_.Add(p1.BuffGenerateList_);
 		}
-		if (_1.Second != 0)
+		if (p1.Second != 0)
 		{
-			Second = _1.Second;
+			Second = p1.Second;
 		}
-		if (_1.Group != 0)
+		if (p1.Group != 0)
 		{
-			Group = _1.Group;
+			Group = p1.Group;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (BuffGenerateList_ == CommonFields.DefaultXianJianGenerateBuffs)
 				{
 					BuffGenerateList_ = CommonFields.TempXianJianGenerateBuffs;
-					BuffGenerateList_.AddEntriesFrom(_1, _repeated_BuffGenerateList_codec);
+					BuffGenerateList_.AddEntriesFrom(p1, _repeated_BuffGenerateList_codec);
 					if (BuffGenerateList_.Count != 0)
 					{
 						CommonFields.TempXianJianGenerateBuffs = new RepeatedField<XianJianGenerateBuff>();
@@ -288,14 +288,14 @@ public sealed class ConfigDataXianJianGenerateBuff : IMessage<ConfigDataXianJian
 				}
 				else
 				{
-					BuffGenerateList_.AddEntriesFrom(_1, _repeated_BuffGenerateList_codec);
+					BuffGenerateList_.AddEntriesFrom(p1, _repeated_BuffGenerateList_codec);
 				}
 				break;
 			case 32u:
-				Second = _1.ReadInt32();
+				Second = p1.ReadInt32();
 				break;
 			case 40u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			}
 		}

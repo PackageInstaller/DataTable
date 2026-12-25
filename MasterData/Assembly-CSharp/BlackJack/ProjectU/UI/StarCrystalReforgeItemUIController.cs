@@ -34,23 +34,23 @@ public sealed class StarCrystalReforgeItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnClick);
 	}
 
-	public void SetData(int _1, bool _1)
+	public void SetData(int p1, bool p2)
 	{
-		CrystalId = _1;
-		ConfigDataStarCrystalInfo configDataStarCrystalInfo = ConfigDataLoader.Instance.GetConfigDataStarCrystalInfo(_1);
+		CrystalId = p1;
+		ConfigDataStarCrystalInfo configDataStarCrystalInfo = ConfigDataLoader.Instance.GetConfigDataStarCrystalInfo(p1);
 		m_icon.sprite = AssetUtility.GetSprite(configDataStarCrystalInfo.Icon);
 		m_background.sprite = AssetUtility.GetSprite(configDataStarCrystalInfo.RarityBg);
-		SetSelected(_1);
+		SetSelected(p2);
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
-		m_selected.SetActiveSafely(_1);
+		m_selected.SetActiveSafely(p1);
 	}
 
-	public void SetInteractable(bool _1)
+	public void SetInteractable(bool p1)
 	{
-		m_button.interactable = _1;
+		m_button.interactable = p1;
 	}
 
 	private void OnClick()

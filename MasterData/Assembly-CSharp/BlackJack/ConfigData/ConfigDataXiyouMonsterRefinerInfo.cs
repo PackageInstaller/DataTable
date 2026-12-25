@@ -101,7 +101,7 @@ public sealed class ConfigDataXiyouMonsterRefinerInfo : IMessage<ConfigDataXiyou
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024Shb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouMonsterRefinerInfo()
@@ -109,16 +109,16 @@ public sealed class ConfigDataXiyouMonsterRefinerInfo : IMessage<ConfigDataXiyou
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXiyouMonsterRefinerInfo(ConfigDataXiyouMonsterRefinerInfo _1)
+	public ConfigDataXiyouMonsterRefinerInfo(ConfigDataXiyouMonsterRefinerInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MaxHp_ = _1.MaxHp_;
-		ReplaceMonsterRefinerList_ = _1.ReplaceMonsterRefinerList_.Clone();
-		ExcludeRelicIdList_ = _1.ExcludeRelicIdList_.Clone();
-		ExcludeSouShenCardIdList_ = _1.ExcludeSouShenCardIdList_.Clone();
-		UnlockDescStrKey_ = _1.UnlockDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MaxHp_ = p1.MaxHp_;
+		ReplaceMonsterRefinerList_ = p1.ReplaceMonsterRefinerList_.Clone();
+		ExcludeRelicIdList_ = p1.ExcludeRelicIdList_.Clone();
+		ExcludeSouShenCardIdList_ = p1.ExcludeSouShenCardIdList_.Clone();
+		UnlockDescStrKey_ = p1.UnlockDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -128,47 +128,47 @@ public sealed class ConfigDataXiyouMonsterRefinerInfo : IMessage<ConfigDataXiyou
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXiyouMonsterRefinerInfo);
+		return Equals(p1 as ConfigDataXiyouMonsterRefinerInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXiyouMonsterRefinerInfo _1)
+	public bool Equals(ConfigDataXiyouMonsterRefinerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MaxHp != _1.MaxHp)
+		if (MaxHp != p1.MaxHp)
 		{
 			return false;
 		}
-		if (!ReplaceMonsterRefinerList_.Equals(_1.ReplaceMonsterRefinerList_))
+		if (!ReplaceMonsterRefinerList_.Equals(p1.ReplaceMonsterRefinerList_))
 		{
 			return false;
 		}
-		if (!ExcludeRelicIdList_.Equals(_1.ExcludeRelicIdList_))
+		if (!ExcludeRelicIdList_.Equals(p1.ExcludeRelicIdList_))
 		{
 			return false;
 		}
-		if (!ExcludeSouShenCardIdList_.Equals(_1.ExcludeSouShenCardIdList_))
+		if (!ExcludeSouShenCardIdList_.Equals(p1.ExcludeSouShenCardIdList_))
 		{
 			return false;
 		}
-		if (UnlockDescStrKey != _1.UnlockDescStrKey)
+		if (UnlockDescStrKey != p1.UnlockDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -204,29 +204,29 @@ public sealed class ConfigDataXiyouMonsterRefinerInfo : IMessage<ConfigDataXiyou
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MaxHp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MaxHp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MaxHp);
 		}
-		ReplaceMonsterRefinerList_.WriteTo(_1, _repeated_ReplaceMonsterRefinerList_codec);
-		ExcludeRelicIdList_.WriteTo(_1, _repeated_ExcludeRelicIdList_codec);
-		ExcludeSouShenCardIdList_.WriteTo(_1, _repeated_ExcludeSouShenCardIdList_codec);
+		ReplaceMonsterRefinerList_.WriteTo(p1, _repeated_ReplaceMonsterRefinerList_codec);
+		ExcludeRelicIdList_.WriteTo(p1, _repeated_ExcludeRelicIdList_codec);
+		ExcludeSouShenCardIdList_.WriteTo(p1, _repeated_ExcludeSouShenCardIdList_codec);
 		if (UnlockDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(UnlockDescStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(UnlockDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -257,24 +257,24 @@ public sealed class ConfigDataXiyouMonsterRefinerInfo : IMessage<ConfigDataXiyou
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXiyouMonsterRefinerInfo _1)
+	public void MergeFrom(ConfigDataXiyouMonsterRefinerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.MaxHp != 0)
+		if (p1.MaxHp != 0)
 		{
-			MaxHp = _1.MaxHp;
+			MaxHp = p1.MaxHp;
 		}
 		if (ReplaceMonsterRefinerList_ == CommonFields.DefaultInts)
 		{
 			ReplaceMonsterRefinerList_ = CommonFields.TempInts;
-			ReplaceMonsterRefinerList_.Add(_1.ReplaceMonsterRefinerList_);
+			ReplaceMonsterRefinerList_.Add(p1.ReplaceMonsterRefinerList_);
 			if (ReplaceMonsterRefinerList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -286,12 +286,12 @@ public sealed class ConfigDataXiyouMonsterRefinerInfo : IMessage<ConfigDataXiyou
 		}
 		else
 		{
-			ReplaceMonsterRefinerList_.Add(_1.ReplaceMonsterRefinerList_);
+			ReplaceMonsterRefinerList_.Add(p1.ReplaceMonsterRefinerList_);
 		}
 		if (ExcludeRelicIdList_ == CommonFields.DefaultInts)
 		{
 			ExcludeRelicIdList_ = CommonFields.TempInts;
-			ExcludeRelicIdList_.Add(_1.ExcludeRelicIdList_);
+			ExcludeRelicIdList_.Add(p1.ExcludeRelicIdList_);
 			if (ExcludeRelicIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -303,12 +303,12 @@ public sealed class ConfigDataXiyouMonsterRefinerInfo : IMessage<ConfigDataXiyou
 		}
 		else
 		{
-			ExcludeRelicIdList_.Add(_1.ExcludeRelicIdList_);
+			ExcludeRelicIdList_.Add(p1.ExcludeRelicIdList_);
 		}
 		if (ExcludeSouShenCardIdList_ == CommonFields.DefaultInts)
 		{
 			ExcludeSouShenCardIdList_ = CommonFields.TempInts;
-			ExcludeSouShenCardIdList_.Add(_1.ExcludeSouShenCardIdList_);
+			ExcludeSouShenCardIdList_.Add(p1.ExcludeSouShenCardIdList_);
 			if (ExcludeSouShenCardIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -320,38 +320,38 @@ public sealed class ConfigDataXiyouMonsterRefinerInfo : IMessage<ConfigDataXiyou
 		}
 		else
 		{
-			ExcludeSouShenCardIdList_.Add(_1.ExcludeSouShenCardIdList_);
+			ExcludeSouShenCardIdList_.Add(p1.ExcludeSouShenCardIdList_);
 		}
-		if (_1.UnlockDescStrKey.Length != 0)
+		if (p1.UnlockDescStrKey.Length != 0)
 		{
-			UnlockDescStrKey = _1.UnlockDescStrKey;
+			UnlockDescStrKey = p1.UnlockDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MaxHp = _1.ReadInt32();
+				MaxHp = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (ReplaceMonsterRefinerList_ == CommonFields.DefaultInts)
 				{
 					ReplaceMonsterRefinerList_ = CommonFields.TempInts;
-					ReplaceMonsterRefinerList_.AddEntriesFrom(_1, _repeated_ReplaceMonsterRefinerList_codec);
+					ReplaceMonsterRefinerList_.AddEntriesFrom(p1, _repeated_ReplaceMonsterRefinerList_codec);
 					if (ReplaceMonsterRefinerList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -363,7 +363,7 @@ public sealed class ConfigDataXiyouMonsterRefinerInfo : IMessage<ConfigDataXiyou
 				}
 				else
 				{
-					ReplaceMonsterRefinerList_.AddEntriesFrom(_1, _repeated_ReplaceMonsterRefinerList_codec);
+					ReplaceMonsterRefinerList_.AddEntriesFrom(p1, _repeated_ReplaceMonsterRefinerList_codec);
 				}
 				break;
 			case 40u:
@@ -371,7 +371,7 @@ public sealed class ConfigDataXiyouMonsterRefinerInfo : IMessage<ConfigDataXiyou
 				if (ExcludeRelicIdList_ == CommonFields.DefaultInts)
 				{
 					ExcludeRelicIdList_ = CommonFields.TempInts;
-					ExcludeRelicIdList_.AddEntriesFrom(_1, _repeated_ExcludeRelicIdList_codec);
+					ExcludeRelicIdList_.AddEntriesFrom(p1, _repeated_ExcludeRelicIdList_codec);
 					if (ExcludeRelicIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -383,7 +383,7 @@ public sealed class ConfigDataXiyouMonsterRefinerInfo : IMessage<ConfigDataXiyou
 				}
 				else
 				{
-					ExcludeRelicIdList_.AddEntriesFrom(_1, _repeated_ExcludeRelicIdList_codec);
+					ExcludeRelicIdList_.AddEntriesFrom(p1, _repeated_ExcludeRelicIdList_codec);
 				}
 				break;
 			case 48u:
@@ -391,7 +391,7 @@ public sealed class ConfigDataXiyouMonsterRefinerInfo : IMessage<ConfigDataXiyou
 				if (ExcludeSouShenCardIdList_ == CommonFields.DefaultInts)
 				{
 					ExcludeSouShenCardIdList_ = CommonFields.TempInts;
-					ExcludeSouShenCardIdList_.AddEntriesFrom(_1, _repeated_ExcludeSouShenCardIdList_codec);
+					ExcludeSouShenCardIdList_.AddEntriesFrom(p1, _repeated_ExcludeSouShenCardIdList_codec);
 					if (ExcludeSouShenCardIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -403,11 +403,11 @@ public sealed class ConfigDataXiyouMonsterRefinerInfo : IMessage<ConfigDataXiyou
 				}
 				else
 				{
-					ExcludeSouShenCardIdList_.AddEntriesFrom(_1, _repeated_ExcludeSouShenCardIdList_codec);
+					ExcludeSouShenCardIdList_.AddEntriesFrom(p1, _repeated_ExcludeSouShenCardIdList_codec);
 				}
 				break;
 			case 58u:
-				UnlockDescStrKey = string.Intern(_1.ReadString());
+				UnlockDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

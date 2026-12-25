@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class ProgressRewardInfo
 {
 	[CompilerGenerated]
-	private int _0024GoA;
+	private int _0024ZoA;
 
 	public List<int> ReceivedProgressList = new List<int>();
 
@@ -15,12 +15,12 @@ public class ProgressRewardInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GoA;
+			return _0024ZoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GoA = value;
+			_0024ZoA = value;
 		}
 	}
 }

@@ -8,7 +8,7 @@ using BlackJack.ProjectU.PlayerContext;
 
 namespace BlackJack.ProjectU.UI;
 
-public class StoreUIBuyTask(string _1) : UITask(typeof(StoreUIBuyTask).Name)
+public class StoreUIBuyTask(string p1) : UITask(typeof(StoreUIBuyTask).Name)
 {
 	private static Action<bool> m_onBuyResult;
 
@@ -47,78 +47,78 @@ public class StoreUIBuyTask(string _1) : UITask(typeof(StoreUIBuyTask).Name)
 
 	protected override LayerDesc[] LayerDescArray => m_layerDescArray;
 
-	public static void StartBuyTask(int _1, FixedStoreItem _1, Action<bool> _1 = null)
+	public static void StartBuyTask(int p1, FixedStoreItem p2, Action<bool> p3 = null)
 	{
-		ConfigDataItemInfo configDataItemInfo = ((_1 != null) ? ConfigDataLoader.Instance.GetConfigDataItemInfo(_1._0024MHb().ItemId) : null);
+		ConfigDataItemInfo configDataItemInfo = ((p2 != null) ? ConfigDataLoader.Instance.GetConfigDataItemInfo(p2._0024Sib().ItemId) : null);
 		if (configDataItemInfo == null)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNoConfig));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerNoConfig));
 			return;
 		}
-		m_onBuyResult = _1;
+		m_onBuyResult = p3;
 		if (configDataItemInfo.FunType == ItemFunType.ItemFunType_SelfSelectedBox)
 		{
-			BagGiftUITask.StartUITask(new BagItem(configDataItemInfo.ItemType, configDataItemInfo.ID, 1), null, BagGiftUITask.ItemUseType.Store, _1, _1).m_onBuyAction = OnBuySelectedBoxItem;
+			BagGiftUITask.StartUITask(new BagItem(configDataItemInfo.ItemType, configDataItemInfo.ID, 1), null, BagGiftUITask.ItemUseType.Store, p2, p1).m_onBuyAction = OnBuySelectedBoxItem;
 			return;
 		}
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(StoreUIBuyTask).Name);
-		uIIntentCustom.SetParam("storeId", _1);
-		uIIntentCustom.SetParam("storeItem", _1);
+		uIIntentCustom.SetParam("storeId", p1);
+		uIIntentCustom.SetParam("storeItem", p2);
 		UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 
-	private static void OnBuySelectedBoxItem(int _1, FixedStoreItem _1, int _1)
+	private static void OnBuySelectedBoxItem(int p1, FixedStoreItem p2, int p3)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			OnBuyConfirm(_1._0024mHb(), _1, _1);
+			OnBuyConfirm(p2._0024sib(), p3, p1);
 		}
 	}
 
-	private static bool OnBuyConfirm(int _1, int _1, int _1 = -1)
+	private static bool OnBuyConfirm(int p1, int p2, int p3 = -1)
 	{
-		int num = 1;
+		int p4 = 1;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(_1);
+		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(p2);
 		if (configDataStoreInfo == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
 		{
 			return false;
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024duD(_1);
+			FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024fvD(p2);
 			if (fixedStore == null)
 			{
 				return false;
 			}
-			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1);
+			FixedStoreItem fixedStoreItem = fixedStore._0024rIb(p1);
 			if (fixedStoreItem == null)
 			{
 				return false;
 			}
-			int _2 = int.MinValue;
-			if (projectUPlayerContext.GamePlayer._0024ywd(fixedStore, fixedStoreItem, num, out _2))
+			int p5 = int.MinValue;
+			if (projectUPlayerContext.GamePlayer._0024aXd(fixedStore, fixedStoreItem, p4, out p5))
 			{
-				OnBuyFixStoreItemConfirmImp(_1, fixedStoreItem, _1);
+				OnBuyFixStoreItemConfirmImp(p2, fixedStoreItem, p3);
 				return true;
 			}
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(_2));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(p5));
 		}
 		return false;
 	}
 
-	private static void OnBuyFixStoreItemConfirmImp(int _1, FixedStoreItem _1, int _1 = -1)
+	private static void OnBuyFixStoreItemConfirmImp(int p1, FixedStoreItem p2, int p3 = -1)
 	{
-		BuyFixStoreItemNetWork buyFixStoreItemNetWork = new BuyFixStoreItemNetWork(_1, _1, _1);
+		BuyFixStoreItemNetWork buyFixStoreItemNetWork = new BuyFixStoreItemNetWork(p1, p2, p3);
 		buyFixStoreItemNetWork.EventOnStop += OnBuyFixStoreItemAck;
 		buyFixStoreItemNetWork.Start();
 	}
 
-	private static void OnBuyFixStoreItemAck(Task _1)
+	private static void OnBuyFixStoreItemAck(Task p1)
 	{
-		if (!(_1 is BuyFixStoreItemNetWork buyFixStoreItemNetWork))
+		if (!(p1 is BuyFixStoreItemNetWork buyFixStoreItemNetWork))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildNetworkTypeError));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildNetworkTypeError));
 			if (m_onBuyResult != null)
 			{
 				m_onBuyResult(obj: false);
@@ -127,7 +127,7 @@ public class StoreUIBuyTask(string _1) : UITask(typeof(StoreUIBuyTask).Name)
 		}
 		if (buyFixStoreItemNetWork.Result != 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(buyFixStoreItemNetWork.Result));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(buyFixStoreItemNetWork.Result));
 		}
 		else
 		{
@@ -139,18 +139,18 @@ public class StoreUIBuyTask(string _1) : UITask(typeof(StoreUIBuyTask).Name)
 		}
 	}
 
-	private static void OnBuyRandomStoreItemConfirmImp(int _1, FixedStoreItem _1, int _1 = -1)
+	private static void OnBuyRandomStoreItemConfirmImp(int p1, FixedStoreItem p2, int p3 = -1)
 	{
-		BuyFixStoreItemNetWork buyFixStoreItemNetWork = new BuyFixStoreItemNetWork(_1, _1, _1);
+		BuyFixStoreItemNetWork buyFixStoreItemNetWork = new BuyFixStoreItemNetWork(p1, p2, p3);
 		buyFixStoreItemNetWork.EventOnStop += OnBuyFixStoreItemAck;
 		buyFixStoreItemNetWork.Start();
 	}
 
-	private static void OnBuyRandomStoreItemAck(Task _1)
+	private static void OnBuyRandomStoreItemAck(Task p1)
 	{
-		if (!(_1 is BuyFixStoreItemNetWork buyFixStoreItemNetWork))
+		if (!(p1 is BuyFixStoreItemNetWork buyFixStoreItemNetWork))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildNetworkTypeError));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildNetworkTypeError));
 			if (m_onBuyResult != null)
 			{
 				m_onBuyResult(obj: false);
@@ -159,7 +159,7 @@ public class StoreUIBuyTask(string _1) : UITask(typeof(StoreUIBuyTask).Name)
 		}
 		if (buyFixStoreItemNetWork.Result != 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(buyFixStoreItemNetWork.Result));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(buyFixStoreItemNetWork.Result));
 		}
 		else
 		{
@@ -179,16 +179,16 @@ public class StoreUIBuyTask(string _1) : UITask(typeof(StoreUIBuyTask).Name)
 		m_buyCtrl.m_onCloseCallbackAction = OnCloseBtnClick;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromPipeline(_1);
-		return base.OnStart(_1, _1);
+		InitFromPipeline(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromPipeline(_1);
-		return base.OnResume(_1, _1);
+		InitFromPipeline(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void UpdateView()
@@ -199,9 +199,9 @@ public class StoreUIBuyTask(string _1) : UITask(typeof(StoreUIBuyTask).Name)
 		}
 	}
 
-	private void InitFromPipeline(UIIntent _1)
+	private void InitFromPipeline(UIIntent p1)
 	{
-		if (_1 != null && _1 is UIIntentCustom uIIntentCustom)
+		if (p1 != null && p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_fixStoreItem = null;
 			m_storeId = 0;
@@ -210,9 +210,9 @@ public class StoreUIBuyTask(string _1) : UITask(typeof(StoreUIBuyTask).Name)
 		}
 	}
 
-	private bool OnBuyConfirmAck(int _1, int _1 = -1)
+	private bool OnBuyConfirmAck(int p1, int p2 = -1)
 	{
-		return OnBuyConfirm(_1, m_storeId, _1);
+		return OnBuyConfirm(p1, m_storeId, p2);
 	}
 
 	private void OnCloseBtnClick()

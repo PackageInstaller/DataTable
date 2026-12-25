@@ -22,12 +22,12 @@ public class PropertyCompareItemCtrl : UIControllerBase
 	[AutoBind("./ValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_txtValue;
 
-	public void ShowProp(PropertiesId _1, int _1)
+	public void ShowProp(PropertiesId p1, int p2)
 	{
 		m_stateCtrl.SetToUIStateExtra("Normal");
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		m_txtTitle.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-		string text = "+" + CharacterUtil.GetPropertyValueById((int)_1, _1);
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
+		m_txtTitle.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+		string text = "+" + CharacterUtil.GetPropertyValueById((int)p1, p2);
 		ConfigDataConstColor configDataConstColor = ConfigDataLoader.Instance.GetConfigDataConstColor(1);
 		if (configDataConstColor != null)
 		{
@@ -36,19 +36,19 @@ public class PropertyCompareItemCtrl : UIControllerBase
 		m_txtValue.text = text;
 	}
 
-	public void ShowPropCompare(PropertiesId _1, int _1, int _1)
+	public void ShowPropCompare(PropertiesId p1, int p2, int p3)
 	{
-		if (_1 == _1)
+		if (p2 == p3)
 		{
-			ShowProp(_1, _1);
+			ShowProp(p1, p2);
 			return;
 		}
 		m_stateCtrl.SetToUIStateExtra("Add");
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		m_txtTitle.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-		m_txtValue.text = "+" + CharacterUtil.GetPropertyValueById((int)_1, _1);
-		string text = "+" + CharacterUtil.GetPropertyValueById((int)_1, _1);
-		if (_1 > _1)
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
+		m_txtTitle.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+		m_txtValue.text = "+" + CharacterUtil.GetPropertyValueById((int)p1, p2);
+		string text = "+" + CharacterUtil.GetPropertyValueById((int)p1, p3);
+		if (p3 > p2)
 		{
 			ConfigDataConstColor configDataConstColor = ConfigDataLoader.Instance.GetConfigDataConstColor(1);
 			if (configDataConstColor != null)

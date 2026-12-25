@@ -89,21 +89,21 @@ public class LianYaoGameMainUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_mainUIState = GetComponent<CommonUIStateController>();
-		m_orderItemPrefabParent.SetActiveSafely(_1: false);
+		m_orderItemPrefabParent.SetActiveSafely(p2: false);
 		BindMatUIs();
 		BindFurnaceUIs();
 		m_orderItemPool.Setup(m_orderItemPrefab, m_orderListRoot.gameObject);
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public UIProcess UpdateFireLevel(int _1)
+	public UIProcess UpdateFireLevel(int p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_fureLevelUiState, _1.ToString());
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_fureLevelUiState, p1.ToString());
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -113,21 +113,21 @@ public class LianYaoGameMainUIController : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void AddOrderItemUI(RefineDemonOrder _1)
+	public void AddOrderItemUI(RefineDemonOrder p1)
 	{
-		Debug.Log($"AddOrderItemUI order: {_1}");
+		Debug.Log($"AddOrderItemUI order: {p1}");
 		LianYaoOrderItemUI lianYaoOrderItemUI = m_orderItemPool.Allocate();
 		m_orderItemUis.Add(lianYaoOrderItemUI);
 		lianYaoOrderItemUI.transform.SetAsLastSibling();
-		lianYaoOrderItemUI.SetOrderData(_1);
+		lianYaoOrderItemUI.SetOrderData(p1);
 		lianYaoOrderItemUI.PlayShowAnim();
 		lianYaoOrderItemUI.RefreshUI();
 	}
 
-	public void RemoveOrderItemUI(RefineDemonOrder _1)
+	public void RemoveOrderItemUI(RefineDemonOrder p1)
 	{
-		Debug.Log($"RemoveOrderItemUI order: {_1}");
-		LianYaoOrderItemUI orderItemUI = GetOrderItemUI(_1);
+		Debug.Log($"RemoveOrderItemUI order: {p1}");
+		LianYaoOrderItemUI orderItemUI = GetOrderItemUI(p1);
 		if (orderItemUI == null)
 		{
 			Debug.LogError("找不到订单物品UI");
@@ -246,11 +246,11 @@ public class LianYaoGameMainUIController : UIControllerBase
 		}
 	}
 
-	private LianYaoOrderItemUI GetOrderItemUI(RefineDemonOrder _1)
+	private LianYaoOrderItemUI GetOrderItemUI(RefineDemonOrder p1)
 	{
 		foreach (LianYaoOrderItemUI orderItemUi in m_orderItemUis)
 		{
-			if (orderItemUi.m_order == _1)
+			if (orderItemUi.m_order == p1)
 			{
 				return orderItemUi;
 			}

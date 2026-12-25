@@ -87,11 +87,11 @@ public class FaBaoSkillFunctionUIController : UIControllerBase
 		SetButtonClickListener("m_expandButton", OnExpandButtonClick);
 		m_parentTransform = transform.GetComponentInParent<Canvas>().GetComponent<RectTransform>();
 		m_canvasCamera = transform.GetComponentInParent<Camera>();
-		ShowOrCloseUI(false, true);
-		ExpandOrShrinkUI(false, true);
-		int num = BattleStaticVar.hostTeam._0024UuC();
-		string text = $"{10 - num}";
-		m_starGrayState.SetToUIStateExtra(text);
+		ShowOrCloseUI(p1: false, p2: true);
+		ExpandOrShrinkUI(p1: false, p2: true);
+		int num = BattleStaticVar.hostTeam._0024vvC();
+		string p = $"{10 - num}";
+		m_starGrayState.SetToUIStateExtra(p);
 	}
 
 	public override void Clear()
@@ -119,97 +119,97 @@ public class FaBaoSkillFunctionUIController : UIControllerBase
 		}
 	}
 
-	public void ShowAndUpdateInfoForFaBaoChallenge(bool _1)
+	public void ShowAndUpdateInfoForFaBaoChallenge(bool p1)
 	{
-		BattleActorFaBao battleActorFaBao = BattleHelper._0024yUb();
-		ShowAndUpdateInfoForSingleFaBaoActor(_1, battleActorFaBao);
+		BattleActorFaBao p2 = BattleHelper._0024FVb();
+		ShowAndUpdateInfoForSingleFaBaoActor(p1, p2);
 	}
 
-	public void ShowAndUpdateInfoForGDTribulation(bool _1)
+	public void ShowAndUpdateInfoForGDTribulation(bool p1)
 	{
-		BattleFaBaoHelper.TryGetFaBaoActorWithSlotId(1, out var _2);
-		ShowAndUpdateInfoForSingleFaBaoActor(_1, _2);
+		BattleFaBaoHelper.TryGetFaBaoActorWithSlotId(1, out var p2);
+		ShowAndUpdateInfoForSingleFaBaoActor(p1, p2);
 	}
 
-	private void ShowAndUpdateInfoForSingleFaBaoActor(bool _1, BattleActorFaBao _1)
+	private void ShowAndUpdateInfoForSingleFaBaoActor(bool p1, BattleActorFaBao p2)
 	{
-		int num = 1;
-		int num2 = BattleStaticVar.hostTeam._0024TuC();
-		int num3 = BattleStaticVar.hostTeam._0024UuC();
-		m_powerValueText.text = $"{num2.ToString()}/{num3.ToString()}";
-		m_powerProgressBarImage.fillAmount = (float)num2 * 1f / (float)num3;
-		if (_1)
+		int p3 = 1;
+		int num = BattleStaticVar.hostTeam._0024uvC();
+		int num2 = BattleStaticVar.hostTeam._0024vvC();
+		m_powerValueText.text = $"{num.ToString()}/{num2.ToString()}";
+		m_powerProgressBarImage.fillAmount = (float)num * 1f / (float)num2;
+		if (p1)
 		{
-			m_switchModeState.SetToUIStateExtra("Single", true);
-			m_skillItem1.UpdateBaseInfo(_1, _1: true, num);
+			m_switchModeState.SetToUIStateExtra("Single", p2: true);
+			m_skillItem1.UpdateBaseInfo(p2, p2: true, p3);
 		}
-		m_skillItem1.UpdateDynamicInfo(num2);
-		ExpandOrShrinkUI(_1: false, _1: true, _1);
+		m_skillItem1.UpdateDynamicInfo(num);
+		ExpandOrShrinkUI(p1: false, p2: true, p1);
 	}
 
-	public void ShowAndUpdateInfo(bool _1)
+	public void ShowAndUpdateInfo(bool p1)
 	{
-		BattleFaBaoHelper.DebugLogError("FaBaoSkillFunction ShowAndUpdateInfo isInit: " + _1);
-		if (BattleHelper._0024XUb())
+		BattleFaBaoHelper.DebugLogError("FaBaoSkillFunction ShowAndUpdateInfo isInit: " + p1);
+		if (BattleHelper._0024fVb())
 		{
-			ShowAndUpdateInfoForFaBaoChallenge(_1);
+			ShowAndUpdateInfoForFaBaoChallenge(p1);
 			return;
 		}
 		if (BattleStaticVar.battleType == BattleType.BattleType_GDTribulation)
 		{
-			ShowAndUpdateInfoForGDTribulation(_1);
+			ShowAndUpdateInfoForGDTribulation(p1);
 			return;
 		}
 		int unLockSlotCount = BattleFaBaoHelper.GetUnLockSlotCount();
-		int num = BattleStaticVar.hostTeam._0024TuC();
-		int num2 = BattleStaticVar.hostTeam._0024UuC();
-		m_powerValueText.text = $"{num.ToString()}/{num2.ToString()}";
-		m_starGroup.SetToUIStateExtra(num.ToString());
+		int p2 = BattleStaticVar.hostTeam._0024uvC();
+		int num = BattleStaticVar.hostTeam._0024vvC();
+		m_powerValueText.text = $"{p2.ToString()}/{num.ToString()}";
+		m_starGroup.SetToUIStateExtra(p2.ToString());
 		foreach (KeyValuePair<int, FaBaoSkillItemUIController> item in m_faBaoDic)
 		{
 			int key = item.Key;
 			if (m_faBaoDic.TryGetValue(key, out var value))
 			{
-				bool flag = BattleFaBaoHelper.TryGetFaBaoActorWithSlotId(key, out var _2);
-				if (_1)
+				bool p3 = BattleFaBaoHelper.TryGetFaBaoActorWithSlotId(key, out var p4);
+				if (p1)
 				{
-					value.UpdateBaseInfo(_2, flag, unLockSlotCount);
+					value.UpdateBaseInfo(p4, p3, unLockSlotCount);
 				}
-				value.UpdateDynamicInfo(num);
+				value.UpdateDynamicInfo(p2);
 			}
 		}
-		ExpandOrShrinkUI(_1: false, _1: true, _1);
+		ExpandOrShrinkUI(p1: false, p2: true, p1);
 	}
 
-	public void ExpandOrShrinkUI(bool _1, bool _1 = false, bool _1 = true)
+	public void ExpandOrShrinkUI(bool p1, bool p2 = false, bool p3 = true)
 	{
-		BattleFaBaoHelper.DebugLogError($"FaBaoSkillFunction.ExpandOrShrinkUI isExpand：{_1} {_1} {_1}");
-		m_isExpand = _1;
-		m_root.SetToUIStateExtra(_1 ? "Expand" : "Shrink", _1, _1);
-		if (BattleHelper._0024XUb() || BattleStaticVar.battleType == BattleType.BattleType_GDTribulation)
+		BattleFaBaoHelper.DebugLogError($"FaBaoSkillFunction.ExpandOrShrinkUI isExpand：{p1} {p2} {p3}");
+		m_isExpand = p1;
+		m_root.SetToUIStateExtra(p1 ? "Expand" : "Shrink", p2, p3);
+		if (BattleHelper._0024fVb() || BattleStaticVar.battleType == BattleType.BattleType_GDTribulation)
 		{
-			m_skillItem1.ExpandOrShrinkUI(_1, _1, _1);
+			m_skillItem1.ExpandOrShrinkUI(p1, p2, p3);
 		}
 		else
 		{
-			m_skillItem1.ExpandOrShrinkUI(_1, _1, _1);
-			m_skillItem2.ExpandOrShrinkUI(_1, _1, _1);
-			m_skillItem3.ExpandOrShrinkUI(_1, _1, _1);
+			m_skillItem1.ExpandOrShrinkUI(p1, p2, p3);
+			m_skillItem2.ExpandOrShrinkUI(p1, p2, p3);
+			m_skillItem3.ExpandOrShrinkUI(p1, p2, p3);
 		}
-		if (!_1)
+		if (!p1)
 		{
 			OnSkillLongPressEndCallBack();
 		}
 	}
 
-	public void ShowOrCloseUI(bool _1, bool _1 = false, bool _1 = true)
+	public void ShowOrCloseUI(bool p1, bool p2 = false, bool p3 = true)
 	{
-		m_isShow = _1;
-		BattleFaBaoHelper.DebugLogError($"FaBaoSkillFunction.ShowOrCloseUI isShow：{_1} {_1} {_1}");
-		m_mainUIState.SetToUIStateExtra(_1 ? "Show" : "Close", _1, _1);
+		m_isShow = p1;
+		BattleFaBaoHelper.DebugLogError($"FaBaoSkillFunction.ShowOrCloseUI isShow：{p1} {p2} {p3}");
+		m_mainUIState.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3);
 	}
 
-	private void OnExpandButtonClick(UIControllerBase _1)
+	private void OnExpandButtonClick(UIControllerBase p1)
 	{
 		if (BattleStaticVar.isHostTeamTrusteeship || Singleton<BattleWithdrawManager>.Instance.isWithdrawing)
 		{
@@ -219,42 +219,42 @@ public class FaBaoSkillFunctionUIController : UIControllerBase
 		BattleUITask uITask = BattleUITask.GetUITask();
 		if (uITask != null && uITask.IsHaveForceActionActor)
 		{
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectForceMoveActorTip);
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_SelectForceMoveActorTip);
 			BattleActorInfo highestPriorityForceMoveActorInfo = Singleton<BattleModeHandler>.Instance.GetHighestPriorityForceMoveActorInfo();
 			TipWindowUITask.ShowTipWindow(string.Format(format, (highestPriorityForceMoveActorInfo != null) ? highestPriorityForceMoveActorInfo.Name : ""));
 			BattleFaBaoHelper.DebugLogError("BattleUITask.OnFaBaoSkillButtonClick 强制行动 锁定点击");
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024vNb(EventID.FaBaoSkillFunctionUIExpandButtonClick);
-			ExpandOrShrinkUI(true, false, false);
+			Singleton<EventManager>.Instance._0024bOb(EventID.FaBaoSkillFunctionUIExpandButtonClick);
+			ExpandOrShrinkUI(p1: true, p2: false, p3: false);
 		}
 	}
 
-	private void OnClickSkillButton(BattleActorInfo _1, ISkill _1)
+	private void OnClickSkillButton(BattleActorInfo p1, ISkill p2)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			Singleton<EventManager>.Instance._0024wNb(EventID.FaBaoSkillFunctionUISkillButtonClick, _1, _1);
+			Singleton<EventManager>.Instance._0024cOb(EventID.FaBaoSkillFunctionUISkillButtonClick, p1, p2);
 		}
 	}
 
-	private void OnSkillLongPressBeginCallBack(IFaBaoActor _1, ISkill _1, BattleActorFaBao _1)
+	private void OnSkillLongPressBeginCallBack(IFaBaoActor p1, ISkill p2, BattleActorFaBao p3)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		Debug.Log("[fabao] FaBaoSkillFunctionUIController.OnSkillLongPressBeginCallBack SkillID: " + _1._0024XsC());
+		Debug.Log("[fabao] FaBaoSkillFunctionUIController.OnSkillLongPressBeginCallBack SkillID: " + p2._0024wtC());
 		if ((bool)m_faBaoSkillDescCtrl && RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, Input.mousePosition, m_canvasCamera, out var localPoint))
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				m_faBaoSkillDescCtrl.UpdateAndShowFaBaoSkillInfo(_1, _1, localPoint);
+				m_faBaoSkillDescCtrl.UpdateAndShowFaBaoSkillInfo(p1, p2, localPoint);
 			}
-			else if (_1 != null)
+			else if (p3 != null)
 			{
-				m_faBaoSkillDescCtrl.UpdateAndShowFaBaoSkillInfo(_1, _1, localPoint);
+				m_faBaoSkillDescCtrl.UpdateAndShowFaBaoSkillInfo(p3, p2, localPoint);
 			}
 		}
 	}
@@ -264,7 +264,7 @@ public class FaBaoSkillFunctionUIController : UIControllerBase
 		BattleFaBaoHelper.DebugLogError("FaBaoSkillFunctionUIController.OnSkillLongPressEndCallBack");
 		if (m_faBaoSkillDescCtrl != null)
 		{
-			m_faBaoSkillDescCtrl.ShowOrHideUI(_1: false);
+			m_faBaoSkillDescCtrl.ShowOrHideUI(p1: false);
 		}
 	}
 }

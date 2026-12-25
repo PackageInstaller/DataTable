@@ -7,128 +7,128 @@ public class SecretsDailyCopyDataContainerBase : ISecretsDailyCopyDataContainerB
 {
 	protected SecretsDailyCopyDataSectionBase m_dsBase;
 
-	public virtual void _0024qfE(SecretsDailyCopyDataSectionBase _1)
+	public virtual void _0024GGE(SecretsDailyCopyDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public bool _0024jfE(SecretsCopyType _1, int _1)
+	public bool _0024ZgE(SecretsCopyType p1, int p2)
 	{
-		return _0024nfE(_1).m_completedSections.Contains(_1);
+		return _0024DGE(p1).m_completedSections.Contains(p2);
 	}
 
-	public void _0024JfE(SecretsCopyType _1, int _1)
+	public void _0024aGE(SecretsCopyType p1, int p2)
 	{
-		SecretsDailyCopyInfo secretsDailyCopyInfo = _0024nfE(_1);
-		if (!secretsDailyCopyInfo.m_completedSections.Contains(_1))
+		SecretsDailyCopyInfo secretsDailyCopyInfo = _0024DGE(p1);
+		if (!secretsDailyCopyInfo.m_completedSections.Contains(p2))
 		{
-			secretsDailyCopyInfo.m_completedSections.Add(_1);
-			m_dsBase._0024uGd();
+			secretsDailyCopyInfo.m_completedSections.Add(p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public int _0024kfE()
+	public int _0024AGE()
 	{
 		return m_dsBase.m_dailySweepTimes;
 	}
 
-	public void _0024KfE(int _1)
+	public void _0024bGE(int p1)
 	{
-		if (m_dsBase.m_dailySweepTimes != _1)
+		if (m_dsBase.m_dailySweepTimes != p1)
 		{
-			m_dsBase.m_dailySweepTimes = _1;
-			m_dsBase._0024uGd();
+			m_dsBase.m_dailySweepTimes = p1;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public int _0024lfE(SecretsCopyType _1)
+	public int _0024BGE(SecretsCopyType p1)
 	{
-		return _0024nfE(_1).m_dailyRewardTimes;
+		return _0024DGE(p1).m_dailyRewardTimes;
 	}
 
-	public void _0024LfE(SecretsCopyType _1, int _1)
+	public void _0024cGE(SecretsCopyType p1, int p2)
 	{
-		SecretsDailyCopyInfo secretsDailyCopyInfo = _0024nfE(_1);
-		if (secretsDailyCopyInfo.m_dailyRewardTimes != _1)
+		SecretsDailyCopyInfo secretsDailyCopyInfo = _0024DGE(p1);
+		if (secretsDailyCopyInfo.m_dailyRewardTimes != p2)
 		{
-			secretsDailyCopyInfo.m_dailyRewardTimes = _1;
-			m_dsBase._0024uGd();
+			secretsDailyCopyInfo.m_dailyRewardTimes = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public int _0024mfE(SecretsCopyType _1)
+	public int _0024CGE(SecretsCopyType p1)
 	{
-		return _0024nfE(_1).m_dailyChallengeTimes;
+		return _0024DGE(p1).m_dailyChallengeTimes;
 	}
 
-	public void _0024MfE(SecretsCopyType _1, int _1)
+	public void _0024dGE(SecretsCopyType p1, int p2)
 	{
-		SecretsDailyCopyInfo secretsDailyCopyInfo = _0024nfE(_1);
-		if (secretsDailyCopyInfo.m_dailyChallengeTimes != _1)
+		SecretsDailyCopyInfo secretsDailyCopyInfo = _0024DGE(p1);
+		if (secretsDailyCopyInfo.m_dailyChallengeTimes != p2)
 		{
-			secretsDailyCopyInfo.m_dailyChallengeTimes = _1;
-			m_dsBase._0024uGd();
+			secretsDailyCopyInfo.m_dailyChallengeTimes = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public SecretsDailyCopyInfo _0024nfE(SecretsCopyType _1)
+	public SecretsDailyCopyInfo _0024DGE(SecretsCopyType p1)
 	{
-		if (!m_dsBase.m_dailyCopyInfos.TryGetValue(_1, out var value))
+		if (!m_dsBase.m_dailyCopyInfos.TryGetValue(p1, out var value))
 		{
 			value = new SecretsDailyCopyInfo
 			{
-				m_copyType = _1
+				m_copyType = p1
 			};
-			if (_1 == SecretsCopyType.SecretsCopyType_ArrestWarrant)
+			if (p1 == SecretsCopyType.SecretsCopyType_ArrestWarrant)
 			{
 				value.m_arrestWarrantInfo = new ArrestWarrantInfo();
 			}
-			m_dsBase.m_dailyCopyInfos.Add(_1, value);
-			m_dsBase._0024uGd();
+			m_dsBase.m_dailyCopyInfos.Add(p1, value);
+			m_dsBase._0024wHd();
 		}
 		return value;
 	}
 
-	public int _0024NfE(SecretsCopyType _1)
+	public int _0024eGE(SecretsCopyType p1)
 	{
-		return _0024nfE(_1).m_dailyRewardTimesNeverExpires;
+		return _0024DGE(p1).m_dailyRewardTimesNeverExpires;
 	}
 
-	public void _0024ofE(SecretsCopyType _1, int _1)
+	public void _0024EGE(SecretsCopyType p1, int p2)
 	{
-		SecretsDailyCopyInfo secretsDailyCopyInfo = _0024nfE(_1);
-		if (secretsDailyCopyInfo.m_dailyRewardTimesNeverExpires + _1 >= 0)
+		SecretsDailyCopyInfo secretsDailyCopyInfo = _0024DGE(p1);
+		if (secretsDailyCopyInfo.m_dailyRewardTimesNeverExpires + p2 >= 0)
 		{
-			secretsDailyCopyInfo.m_dailyRewardTimesNeverExpires += _1;
-			m_dsBase._0024uGd();
+			secretsDailyCopyInfo.m_dailyRewardTimesNeverExpires += p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public IEnumerable<SecretsDailyCopyInfo> _0024OfE()
+	public IEnumerable<SecretsDailyCopyInfo> _0024fGE()
 	{
 		return m_dsBase.m_dailyCopyInfos.Values;
 	}
 
-	public int _0024pfE(int _1)
+	public int _0024FGE(int p1)
 	{
-		SecretsDailyCopyInfo secretsDailyCopyInfo = _0024nfE(SecretsCopyType.SecretsCopyType_ArrestWarrant);
+		SecretsDailyCopyInfo secretsDailyCopyInfo = _0024DGE(SecretsCopyType.SecretsCopyType_ArrestWarrant);
 		if (secretsDailyCopyInfo.m_arrestWarrantInfo == null)
 		{
 			secretsDailyCopyInfo.m_arrestWarrantInfo = new ArrestWarrantInfo();
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
-		secretsDailyCopyInfo.m_arrestWarrantInfo.m_historyGoldNums.TryGetValue(_1, out var value);
+		secretsDailyCopyInfo.m_arrestWarrantInfo.m_historyGoldNums.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public void _0024PfE(int _1, int _1)
+	public void _0024gGE(int p1, int p2)
 	{
-		SecretsDailyCopyInfo secretsDailyCopyInfo = _0024nfE(SecretsCopyType.SecretsCopyType_ArrestWarrant);
+		SecretsDailyCopyInfo secretsDailyCopyInfo = _0024DGE(SecretsCopyType.SecretsCopyType_ArrestWarrant);
 		if (secretsDailyCopyInfo.m_arrestWarrantInfo == null)
 		{
 			secretsDailyCopyInfo.m_arrestWarrantInfo = new ArrestWarrantInfo();
 		}
-		secretsDailyCopyInfo.m_arrestWarrantInfo.m_historyGoldNums.set_Item(_1, _1);
-		m_dsBase._0024uGd();
+		secretsDailyCopyInfo.m_arrestWarrantInfo.m_historyGoldNums.set_Item(p1, p2);
+		m_dsBase._0024wHd();
 	}
 }

@@ -112,15 +112,15 @@ public sealed class ProXiyouShopEventItemInfo : IMessage<ProXiyouShopEventItemIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProXiyouShopEventItemInfo(ProXiyouShopEventItemInfo _1)
+	public ProXiyouShopEventItemInfo(ProXiyouShopEventItemInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Price_ = _1.Price_;
-		BuyTimes_ = _1.BuyTimes_;
-		BuyTimesMax_ = _1.BuyTimesMax_;
-		Relic_ = ((_1.Relic_ != null) ? _1.Relic_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Price_ = p1.Price_;
+		BuyTimes_ = p1.BuyTimes_;
+		BuyTimesMax_ = p1.BuyTimesMax_;
+		Relic_ = ((p1.Relic_ != null) ? p1.Relic_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProXiyouShopEventItemInfo : IMessage<ProXiyouShopEventItemIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProXiyouShopEventItemInfo);
+		return Equals(p1 as ProXiyouShopEventItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProXiyouShopEventItemInfo _1)
+	public bool Equals(ProXiyouShopEventItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (Price != _1.Price)
+		if (Price != p1.Price)
 		{
 			return false;
 		}
-		if (BuyTimes != _1.BuyTimes)
+		if (BuyTimes != p1.BuyTimes)
 		{
 			return false;
 		}
-		if (BuyTimesMax != _1.BuyTimesMax)
+		if (BuyTimesMax != p1.BuyTimesMax)
 		{
 			return false;
 		}
-		if (!object.Equals(Relic, _1.Relic))
+		if (!object.Equals(Relic, p1.Relic))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProXiyouShopEventItemInfo : IMessage<ProXiyouShopEventItemIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (Price != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Price);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Price);
 		}
 		if (BuyTimes != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BuyTimes);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BuyTimes);
 		}
 		if (BuyTimesMax != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BuyTimesMax);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BuyTimesMax);
 		}
 		if (Relic_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(Relic);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(Relic);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,68 +272,68 @@ public sealed class ProXiyouShopEventItemInfo : IMessage<ProXiyouShopEventItemIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProXiyouShopEventItemInfo _1)
+	public void MergeFrom(ProXiyouShopEventItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Id != 0)
+		if (p1.Id != 0)
 		{
-			Id = _1.Id;
+			Id = p1.Id;
 		}
-		if (_1.Price != 0)
+		if (p1.Price != 0)
 		{
-			Price = _1.Price;
+			Price = p1.Price;
 		}
-		if (_1.BuyTimes != 0)
+		if (p1.BuyTimes != 0)
 		{
-			BuyTimes = _1.BuyTimes;
+			BuyTimes = p1.BuyTimes;
 		}
-		if (_1.BuyTimesMax != 0)
+		if (p1.BuyTimesMax != 0)
 		{
-			BuyTimesMax = _1.BuyTimesMax;
+			BuyTimesMax = p1.BuyTimesMax;
 		}
-		if (_1.Relic_ != null)
+		if (p1.Relic_ != null)
 		{
 			if (Relic_ == null)
 			{
 				Relic_ = new ProXiyouRelicInfo();
 			}
-			Relic.MergeFrom(_1.Relic);
+			Relic.MergeFrom(p1.Relic);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				Price = _1.ReadInt32();
+				Price = p1.ReadInt32();
 				break;
 			case 24u:
-				BuyTimes = _1.ReadInt32();
+				BuyTimes = p1.ReadInt32();
 				break;
 			case 32u:
-				BuyTimesMax = _1.ReadInt32();
+				BuyTimesMax = p1.ReadInt32();
 				break;
 			case 42u:
 				if (Relic_ == null)
 				{
 					Relic_ = new ProXiyouRelicInfo();
 				}
-				_1.ReadMessage(Relic_);
+				p1.ReadMessage(Relic_);
 				break;
 			}
 		}

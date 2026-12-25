@@ -12,23 +12,23 @@ public abstract class OldRegionDataSectionBase : DataSection
 	public List<OldRegionHighestInfo> m_highestInfos = new List<OldRegionHighestInfo>();
 
 	[CompilerGenerated]
-	private bool _0024rtb;
+	private bool _0024NTb;
 
 	public bool m_isHighestInfosInit
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024rtb;
+			return _0024NTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rtb = value;
+			_0024NTb = value;
 		}
 	}
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_OldRegion;
 	}
@@ -40,88 +40,88 @@ public abstract class OldRegionDataSectionBase : DataSection
 		m_copyInfos.Clear();
 	}
 
-	public bool _0024CVc(int _1)
+	public bool _0024Xwc(int p1)
 	{
-		return m_passedLevelInfos.ContainsKey(_1);
+		return m_passedLevelInfos.ContainsKey(p1);
 	}
 
-	public void _0024dVc(int _1, int _1)
+	public void _0024ywc(int p1, int p2)
 	{
-		if (m_passedLevelInfos.TryGetValue(_1, out var value))
+		if (m_passedLevelInfos.TryGetValue(p1, out var value))
 		{
-			if (value.Score < _1)
+			if (value.Score < p2)
 			{
-				value.Score = _1;
-				_0024uGd();
+				value.Score = p2;
+				_0024wHd();
 			}
 		}
 		else
 		{
-			m_passedLevelInfos.set_Item(_1, new OldRegionLevelInfo
+			m_passedLevelInfos.set_Item(p1, new OldRegionLevelInfo
 			{
-				Id = _1,
-				Score = _1
+				Id = p1,
+				Score = p2
 			});
-			_0024uGd();
+			_0024wHd();
 		}
 	}
 
-	public int _0024DVc(int _1)
+	public int _0024Ywc(int p1)
 	{
-		if (m_passedLevelInfos.TryGetValue(_1, out var value))
+		if (m_passedLevelInfos.TryGetValue(p1, out var value))
 		{
 			return value.Score;
 		}
 		return 0;
 	}
 
-	public int _0024eVc(IEnumerable<int> _1)
+	public int _0024zwc(IEnumerable<int> p1)
 	{
 		int num = 0;
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			num += _0024DVc(item);
+			num += _0024Ywc(item);
 		}
 		return num;
 	}
 
-	public int _0024EVc(int _1)
+	public int _0024Zwc(int p1)
 	{
-		if (m_copyInfos.TryGetValue(_1, out var value))
+		if (m_copyInfos.TryGetValue(p1, out var value))
 		{
 			return value.Score;
 		}
 		return 0;
 	}
 
-	public IEnumerable<int> _0024fVc()
+	public IEnumerable<int> _0024aWc()
 	{
 		return m_passedLevelInfos.Keys;
 	}
 
-	public IEnumerable<OldRegionLevelInfo> _0024FVc()
+	public IEnumerable<OldRegionLevelInfo> _0024AWc()
 	{
 		return m_passedLevelInfos.Values;
 	}
 
-	public void _0024gVc(int _1, int _1)
+	public void _0024bWc(int p1, int p2)
 	{
-		if (m_copyInfos.TryGetValue(_1, out var value))
+		if (m_copyInfos.TryGetValue(p1, out var value))
 		{
-			if (value.Score < _1)
+			if (value.Score < p2)
 			{
-				value.Score = _1;
-				_0024uGd();
+				value.Score = p2;
+				_0024wHd();
 			}
 		}
 		else
 		{
-			m_copyInfos.set_Item(_1, new OldRegionCopyInfo
+			m_copyInfos.set_Item(p1, new OldRegionCopyInfo
 			{
-				Id = _1,
-				Score = _1
+				Id = p1,
+				Score = p2
 			});
-			_0024uGd();
+			_0024wHd();
 		}
 	}
 }

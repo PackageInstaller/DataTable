@@ -78,13 +78,13 @@ public sealed class ProSouShenMissionNPCInfo : IMessage<ProSouShenMissionNPCInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenMissionNPCInfo(ProSouShenMissionNPCInfo _1)
+	public ProSouShenMissionNPCInfo(ProSouShenMissionNPCInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Unlocked_ = _1.Unlocked_;
-		Completed_ = _1.Completed_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Unlocked_ = p1.Unlocked_;
+		Completed_ = p1.Completed_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProSouShenMissionNPCInfo : IMessage<ProSouShenMissionNPCInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenMissionNPCInfo);
+		return Equals(p1 as ProSouShenMissionNPCInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenMissionNPCInfo _1)
+	public bool Equals(ProSouShenMissionNPCInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (Unlocked != _1.Unlocked)
+		if (Unlocked != p1.Unlocked)
 		{
 			return false;
 		}
-		if (Completed != _1.Completed)
+		if (Completed != p1.Completed)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProSouShenMissionNPCInfo : IMessage<ProSouShenMissionNPCInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (Unlocked)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(Unlocked);
+			p1.WriteRawTag(16);
+			p1.WriteBool(Unlocked);
 		}
 		if (Completed)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(Completed);
+			p1.WriteRawTag(24);
+			p1.WriteBool(Completed);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProSouShenMissionNPCInfo : IMessage<ProSouShenMissionNPCInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenMissionNPCInfo _1)
+	public void MergeFrom(ProSouShenMissionNPCInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.Unlocked)
+			if (p1.Unlocked)
 			{
-				Unlocked = _1.Unlocked;
+				Unlocked = p1.Unlocked;
 			}
-			if (_1.Completed)
+			if (p1.Completed)
 			{
-				Completed = _1.Completed;
+				Completed = p1.Completed;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				Unlocked = _1.ReadBool();
+				Unlocked = p1.ReadBool();
 				break;
 			case 24u:
-				Completed = _1.ReadBool();
+				Completed = p1.ReadBool();
 				break;
 			}
 		}

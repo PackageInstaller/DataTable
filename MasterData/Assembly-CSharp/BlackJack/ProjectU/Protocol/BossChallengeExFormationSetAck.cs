@@ -105,15 +105,15 @@ public sealed class BossChallengeExFormationSetAck : IMessage<BossChallengeExFor
 	}
 
 	[DebuggerNonUserCode]
-	public BossChallengeExFormationSetAck(BossChallengeExFormationSetAck _1)
+	public BossChallengeExFormationSetAck(BossChallengeExFormationSetAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		LevelId_ = _1.LevelId_;
-		IsEquip_ = _1.IsEquip_;
-		CharIds_ = _1.CharIds_.Clone();
-		IsReset_ = _1.IsReset_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		LevelId_ = p1.LevelId_;
+		IsEquip_ = p1.IsEquip_;
+		CharIds_ = p1.CharIds_.Clone();
+		IsReset_ = p1.IsReset_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class BossChallengeExFormationSetAck : IMessage<BossChallengeExFor
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BossChallengeExFormationSetAck);
+		return Equals(p1 as BossChallengeExFormationSetAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BossChallengeExFormationSetAck _1)
+	public bool Equals(BossChallengeExFormationSetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (IsEquip != _1.IsEquip)
+		if (IsEquip != p1.IsEquip)
 		{
 			return false;
 		}
-		if (!CharIds_.Equals(_1.CharIds_))
+		if (!CharIds_.Equals(p1.CharIds_))
 		{
 			return false;
 		}
-		if (IsReset != _1.IsReset)
+		if (IsReset != p1.IsReset)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class BossChallengeExFormationSetAck : IMessage<BossChallengeExFor
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LevelId);
 		}
 		if (IsEquip)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsEquip);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsEquip);
 		}
-		CharIds_.WriteTo(_1, _repeated_CharIds_codec);
+		CharIds_.WriteTo(p1, _repeated_CharIds_codec);
 		if (IsReset)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsReset);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsReset);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,57 +255,57 @@ public sealed class BossChallengeExFormationSetAck : IMessage<BossChallengeExFor
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BossChallengeExFormationSetAck _1)
+	public void MergeFrom(BossChallengeExFormationSetAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.LevelId != 0)
+			if (p1.LevelId != 0)
 			{
-				LevelId = _1.LevelId;
+				LevelId = p1.LevelId;
 			}
-			if (_1.IsEquip)
+			if (p1.IsEquip)
 			{
-				IsEquip = _1.IsEquip;
+				IsEquip = p1.IsEquip;
 			}
-			CharIds_.Add(_1.CharIds_);
-			if (_1.IsReset)
+			CharIds_.Add(p1.CharIds_);
+			if (p1.IsReset)
 			{
-				IsReset = _1.IsReset;
+				IsReset = p1.IsReset;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 24u:
-				IsEquip = _1.ReadBool();
+				IsEquip = p1.ReadBool();
 				break;
 			case 32u:
 			case 34u:
-				CharIds_.AddEntriesFrom(_1, _repeated_CharIds_codec);
+				CharIds_.AddEntriesFrom(p1, _repeated_CharIds_codec);
 				break;
 			case 40u:
-				IsReset = _1.ReadBool();
+				IsReset = p1.ReadBool();
 				break;
 			}
 		}

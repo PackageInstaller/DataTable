@@ -8,9 +8,9 @@ public class MountainEventNodeSelectIndexNetTask : ProjectUNetWorkTansactionTask
 
 	public int index => m_index;
 
-	public MountainEventNodeSelectIndexNetTask(int _1)
+	public MountainEventNodeSelectIndexNetTask(int p1)
 	{
-		m_index = _1;
+		m_index = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -41,10 +41,10 @@ public class MountainEventNodeSelectIndexNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnMountainEventNodeSelectIndex(int _1, int _1)
+	private void OnMountainEventNodeSelectIndex(int p1, int p2)
 	{
-		m_result = _1;
-		m_index = _1;
+		m_result = p1;
+		m_index = p2;
 		OnTransactionComplete();
 	}
 }

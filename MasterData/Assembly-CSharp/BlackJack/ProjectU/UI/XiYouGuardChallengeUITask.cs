@@ -13,7 +13,7 @@ using IngameDebugConsole;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGuardChallengeUITask).Name)
+public sealed class XiYouGuardChallengeUITask(string p1) : UITask(typeof(XiYouGuardChallengeUITask).Name)
 {
 	private List<XiyouBossBattleInfo> m_bassBattleInfos;
 
@@ -65,19 +65,19 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool IsOpen(bool _1 = false)
+	public static bool IsOpen(bool p1 = false)
 	{
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_XiYouBossChallenge, out var _2))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_XiYouBossChallenge, out var p2))
 		{
-			if (_1)
+			if (p1)
 			{
-				TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+				TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			}
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024JFe())
+		if (!GameStaticVar.gamePlayer._0024uGe())
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_XiYouGuardChallengeUnlockTip);
 			}
@@ -87,10 +87,10 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 	}
 
 	[ConsoleMethod("xiyouchallenge", "打开西游首领挑战UITask", new string[] { })]
-	public static XiYouGuardChallengeUITask StartUITask(UIIntent _1)
+	public static XiYouGuardChallengeUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouGuardChallengeUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is XiYouGuardChallengeUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(XiYouGuardChallengeUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p2, p2: true) is XiYouGuardChallengeUITask result))
 		{
 			Debug.LogError("start XiYouGuardChallengeUITask error! ");
 			return null;
@@ -98,9 +98,9 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -113,9 +113,9 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -125,8 +125,8 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 
 	protected override void UpdateDataCache()
 	{
-		m_bassBattleInfos = GameStaticVar.gamePlayer._0024KFe().ToList();
-		m_recordInfos = GameStaticVar.gamePlayer._0024IFe().ToList();
+		m_bassBattleInfos = GameStaticVar.gamePlayer._0024vGe().ToList();
+		m_recordInfos = GameStaticVar.gamePlayer._0024tGe().ToList();
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -169,8 +169,8 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 
 	protected override void UpdateView()
 	{
-		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
-		m_mainUICtrl.ShowUI(m_bassBattleInfos, m_recordInfos, flag);
+		bool p = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
+		m_mainUICtrl.ShowUI(m_bassBattleInfos, m_recordInfos, p);
 	}
 
 	protected override void PostUpdateView()
@@ -182,9 +182,9 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 	{
 		m_mainUICtrl.CloseUI(() =>
 		{
-			ReturnPrevUITask((bool flag) =>
+			ReturnPrevUITask((bool p1) =>
 			{
-				if (flag)
+				if (p1)
 				{
 					Pause();
 				}
@@ -193,9 +193,9 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 	}
 
 	[ConsoleMethod("xiyoustartbossbattle", "西游首领挑战开始战斗", new string[] { })]
-	public static void OnStartChallenge(int _1, int _1)
+	public static void OnStartChallenge(int p1, int p2)
 	{
-		XiYouBossChallengeStartBattleNetTask xiYouBossChallengeStartBattleNetTask = new XiYouBossChallengeStartBattleNetTask(_1, _1);
+		XiYouBossChallengeStartBattleNetTask xiYouBossChallengeStartBattleNetTask = new XiYouBossChallengeStartBattleNetTask(p1, p2);
 		xiYouBossChallengeStartBattleNetTask.EventOnStop += (Task task) =>
 		{
 			XiYouBossChallengeStartBattleNetTask xiYouBossChallengeStartBattleNetTask2 = task as XiYouBossChallengeStartBattleNetTask;
@@ -205,7 +205,7 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 			}
 			else
 			{
-				ConfigDataXiyouBossChallengeInfo configDataXiyouBossChallengeInfo = ConfigDataLoader.Instance.GetConfigDataXiyouBossChallengeInfo(_1);
+				ConfigDataXiyouBossChallengeInfo configDataXiyouBossChallengeInfo = ConfigDataLoader.Instance.GetConfigDataXiyouBossChallengeInfo(p2);
 				if (configDataXiyouBossChallengeInfo != null)
 				{
 					Singleton<BattleManager>.Instance.StartBattle(configDataXiyouBossChallengeInfo.BattleSceneId);
@@ -217,7 +217,7 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 
 	private void OnRankBtnClick()
 	{
-		XiyouBossBattleInfo xiyouBossBattleInfo = GameStaticVar.gamePlayer._0024KFe().FirstOrDefault((XiyouBossBattleInfo xiyouBossBattleInfo2) => GameStaticVar.gamePlayer._0024kFe(xiyouBossBattleInfo2.Id));
+		XiyouBossBattleInfo xiyouBossBattleInfo = GameStaticVar.gamePlayer._0024vGe().FirstOrDefault((XiyouBossBattleInfo p1) => GameStaticVar.gamePlayer._0024UGe(p1.Id));
 		if (xiyouBossBattleInfo == null)
 		{
 			Debug.LogError("No Unlock BossBattleInfo");
@@ -228,24 +228,24 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 		UpdateRankingList(xiyouBossBattleInfo.Id);
 	}
 
-	private void OnRankTabChange(int _1)
+	private void OnRankTabChange(int p1)
 	{
-		UpdateRankingList(_1, _1: false);
+		UpdateRankingList(p1, p2: false);
 	}
 
-	private void UpdateRankingList(int _1, bool _1 = true)
+	private void UpdateRankingList(int p1, bool p2 = true)
 	{
-		string key = RankingListHelper._0024Ykb(m_rankingListType, _1);
-		m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(key);
-		List<int> unlockBossBattleIDs = (from xiyouBossBattleInfo in GameStaticVar.gamePlayer._0024KFe()
-			where GameStaticVar.gamePlayer._0024kFe(xiyouBossBattleInfo.Id)
+		string key = RankingListHelper._0024Elb(m_rankingListType, p1);
+		m_rankingListInfo = GameStaticVar.gamePlayer._0024NaD(key);
+		List<int> unlockBossBattleIDs = (from xiyouBossBattleInfo in GameStaticVar.gamePlayer._0024vGe()
+			where GameStaticVar.gamePlayer._0024UGe(xiyouBossBattleInfo.Id)
 			select xiyouBossBattleInfo.Id).ToList();
 		if (m_rankingListInfo != null)
 		{
-			m_rankCtrl.ShowRankingList(m_rankingListInfo, _1, unlockBossBattleIDs, m_rankingListType, _1);
+			m_rankCtrl.ShowRankingList(m_rankingListInfo, p1, unlockBossBattleIDs, m_rankingListType, p2);
 			return;
 		}
-		RankingListNetTask rankingListNetTask = new RankingListNetTask(m_rankingListType, _1);
+		RankingListNetTask rankingListNetTask = new RankingListNetTask(m_rankingListType, p1);
 		rankingListNetTask.EventOnStop += (Task task) =>
 		{
 			RankingListNetTask rankingListNetTask2 = task as RankingListNetTask;
@@ -255,8 +255,8 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 			}
 			else
 			{
-				m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(key);
-				m_rankCtrl.ShowRankingList(m_rankingListInfo, _1, unlockBossBattleIDs, m_rankingListType, _1);
+				m_rankingListInfo = GameStaticVar.gamePlayer._0024NaD(key);
+				m_rankCtrl.ShowRankingList(m_rankingListInfo, p1, unlockBossBattleIDs, m_rankingListType, p2);
 			}
 		};
 		rankingListNetTask.Start();

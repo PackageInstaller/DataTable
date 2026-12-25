@@ -13,13 +13,13 @@ public class CharacterListStarInfo
 	public List<CharacterStargazingStepInfo> BigStarStepInfos = new List<CharacterStargazingStepInfo>();
 
 	[CompilerGenerated]
-	private int _0024sCA;
+	private int _0024kdA;
 
 	[CompilerGenerated]
-	private bool _0024SCA;
+	private bool _0024KdA;
 
 	[CompilerGenerated]
-	private int _0024tCA;
+	private int _0024ldA;
 
 	public Dictionary<int, bool> StargazingLevelRewardStatus = new Dictionary<int, bool>();
 
@@ -28,12 +28,12 @@ public class CharacterListStarInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sCA;
+			return _0024kdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sCA = value;
+			_0024kdA = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class CharacterListStarInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SCA;
+			return _0024KdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SCA = value;
+			_0024KdA = value;
 		}
 	}
 
@@ -56,25 +56,25 @@ public class CharacterListStarInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tCA;
+			return _0024ldA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tCA = value;
+			_0024ldA = value;
 		}
 	}
 
-	public CharacterListStarInfo _0024tgb()
+	public CharacterListStarInfo _0024zGb()
 	{
 		CharacterListStarInfo info = new CharacterListStarInfo();
-		StargazingInfos.ForEach((CharacterStargazingStepInfo characterStargazingStepInfo) =>
+		StargazingInfos.ForEach((CharacterStargazingStepInfo p1) =>
 		{
-			info.StargazingInfos.Add(characterStargazingStepInfo._0024Igb());
+			info.StargazingInfos.Add(p1._0024OGb());
 		});
-		AchievementInfos.ForEach((CharacterAchievementInfo characterAchievementInfo) =>
+		AchievementInfos.ForEach((CharacterAchievementInfo p1) =>
 		{
-			info.AchievementInfos.Add(characterAchievementInfo._0024sgb());
+			info.AchievementInfos.Add(p1._0024yGb());
 		});
 		info.CollectReward = CollectReward;
 		info.Footprint = Footprint;
@@ -83,48 +83,48 @@ public class CharacterListStarInfo
 			info.StargazingLevelRewardStatus.set_Item(item.Key, item.Value);
 		}
 		info.SelectBigStarStepId = SelectBigStarStepId;
-		info.BigStarStepInfos.AddRange(BigStarStepInfos.Select((CharacterStargazingStepInfo characterStargazingStepInfo) => new CharacterStargazingStepInfo
+		info.BigStarStepInfos.AddRange(BigStarStepInfos.Select((CharacterStargazingStepInfo p1) => new CharacterStargazingStepInfo
 		{
-			StepId = characterStargazingStepInfo.StepId,
-			Level = characterStargazingStepInfo.Level
+			StepId = p1.StepId,
+			Level = p1.Level
 		}));
 		return info;
 	}
 
-	public static CharacterListStarInfo _0024Tgb(List<CharacterStargazingStepInfo> _1, List<CharacterStargazingStepInfo> _1, int _1)
+	public static CharacterListStarInfo _0024ZGb(List<CharacterStargazingStepInfo> p1, List<CharacterStargazingStepInfo> p2, int p3)
 	{
 		CharacterListStarInfo characterListStarInfo = new CharacterListStarInfo();
-		characterListStarInfo.StargazingInfos.AddRange(_1.Select((CharacterStargazingStepInfo characterStargazingStepInfo) => new CharacterStargazingStepInfo
+		characterListStarInfo.StargazingInfos.AddRange(p1.Select((CharacterStargazingStepInfo characterStargazingStepInfo) => new CharacterStargazingStepInfo
 		{
 			StepId = characterStargazingStepInfo.StepId,
 			Level = characterStargazingStepInfo.Level
 		}));
-		characterListStarInfo.BigStarStepInfos.AddRange(_1.Select((CharacterStargazingStepInfo characterStargazingStepInfo) => new CharacterStargazingStepInfo
+		characterListStarInfo.BigStarStepInfos.AddRange(p2.Select((CharacterStargazingStepInfo characterStargazingStepInfo) => new CharacterStargazingStepInfo
 		{
 			StepId = characterStargazingStepInfo.StepId,
 			Level = characterStargazingStepInfo.Level
 		}));
-		characterListStarInfo.SelectBigStarStepId = _1;
+		characterListStarInfo.SelectBigStarStepId = p3;
 		return characterListStarInfo;
 	}
 
-	public CharacterStargazingStepInfo _0024ugb()
+	public CharacterStargazingStepInfo _0024ahb()
 	{
 		if (SelectBigStarStepId != 0)
 		{
-			return BigStarStepInfos.Find((CharacterStargazingStepInfo characterStargazingStepInfo) => characterStargazingStepInfo.StepId == SelectBigStarStepId);
+			return BigStarStepInfos.Find((CharacterStargazingStepInfo p1) => p1.StepId == SelectBigStarStepId);
 		}
 		return null;
 	}
 
-	public int _0024Ugb()
+	public int _0024Ahb()
 	{
 		int totalLv = 0;
-		BigStarStepInfos.ForEach((CharacterStargazingStepInfo characterStargazingStepInfo) =>
+		BigStarStepInfos.ForEach((CharacterStargazingStepInfo p1) =>
 		{
-			if (characterStargazingStepInfo.Level > 0)
+			if (p1.Level > 0)
 			{
-				totalLv += characterStargazingStepInfo.Level;
+				totalLv += p1.Level;
 			}
 		});
 		return totalLv;

@@ -409,7 +409,7 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -424,7 +424,7 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string BuffId1DesStrKey
@@ -439,7 +439,7 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 		}
 	}
 
-	public string BuffId1Des => ConfigDataUtils._0024MGb(BuffId1DesStrKey);
+	public string BuffId1Des => ConfigDataUtils._0024Shb(BuffId1DesStrKey);
 
 	[DebuggerNonUserCode]
 	public string BuffId2DesStrKey
@@ -454,7 +454,7 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 		}
 	}
 
-	public string BuffId2Des => ConfigDataUtils._0024MGb(BuffId2DesStrKey);
+	public string BuffId2Des => ConfigDataUtils._0024Shb(BuffId2DesStrKey);
 
 	[DebuggerNonUserCode]
 	public string BuffId3DesStrKey
@@ -469,7 +469,7 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 		}
 	}
 
-	public string BuffId3Des => ConfigDataUtils._0024MGb(BuffId3DesStrKey);
+	public string BuffId3Des => ConfigDataUtils._0024Shb(BuffId3DesStrKey);
 
 	[DebuggerNonUserCode]
 	public string StoryStrKey
@@ -484,7 +484,7 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 		}
 	}
 
-	public string Story => ConfigDataUtils._0024MGb(StoryStrKey);
+	public string Story => ConfigDataUtils._0024Shb(StoryStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataWeaponGradeInfo()
@@ -492,37 +492,37 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWeaponGradeInfo(ConfigDataWeaponGradeInfo _1)
+	public ConfigDataWeaponGradeInfo(ConfigDataWeaponGradeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		Rarity_ = _1.Rarity_;
-		Next_ = _1.Next_;
-		NeedRecipeId_ = _1.NeedRecipeId_;
-		NeedItems_ = _1.NeedItems_.Clone();
-		NeedCharLevel_ = _1.NeedCharLevel_;
-		Porperties_ = _1.Porperties_.Clone();
-		ActorBuffId_ = _1.ActorBuffId_;
-		ActorBuffId1_ = _1.ActorBuffId1_;
-		ActorBuffId2_ = _1.ActorBuffId2_;
-		ActorBuffId3_ = _1.ActorBuffId3_;
-		ReplaceSkillId_ = _1.ReplaceSkillId_;
-		ReplaceIsActive_ = _1.ReplaceIsActive_;
-		BeReplaceSkillId_ = _1.BeReplaceSkillId_;
-		BeReplaceIsActive_ = _1.BeReplaceIsActive_;
-		BattlePower_ = _1.BattlePower_;
-		WeaponResIndex_ = _1.WeaponResIndex_;
-		Effect_ = _1.Effect_;
-		Icon_ = _1.Icon_;
-		Image_ = _1.Image_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		BuffId1DesStrKey_ = _1.BuffId1DesStrKey_;
-		BuffId2DesStrKey_ = _1.BuffId2DesStrKey_;
-		BuffId3DesStrKey_ = _1.BuffId3DesStrKey_;
-		StoryStrKey_ = _1.StoryStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		Rarity_ = p1.Rarity_;
+		Next_ = p1.Next_;
+		NeedRecipeId_ = p1.NeedRecipeId_;
+		NeedItems_ = p1.NeedItems_.Clone();
+		NeedCharLevel_ = p1.NeedCharLevel_;
+		Porperties_ = p1.Porperties_.Clone();
+		ActorBuffId_ = p1.ActorBuffId_;
+		ActorBuffId1_ = p1.ActorBuffId1_;
+		ActorBuffId2_ = p1.ActorBuffId2_;
+		ActorBuffId3_ = p1.ActorBuffId3_;
+		ReplaceSkillId_ = p1.ReplaceSkillId_;
+		ReplaceIsActive_ = p1.ReplaceIsActive_;
+		BeReplaceSkillId_ = p1.BeReplaceSkillId_;
+		BeReplaceIsActive_ = p1.BeReplaceIsActive_;
+		BattlePower_ = p1.BattlePower_;
+		WeaponResIndex_ = p1.WeaponResIndex_;
+		Effect_ = p1.Effect_;
+		Icon_ = p1.Icon_;
+		Image_ = p1.Image_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		BuffId1DesStrKey_ = p1.BuffId1DesStrKey_;
+		BuffId2DesStrKey_ = p1.BuffId2DesStrKey_;
+		BuffId3DesStrKey_ = p1.BuffId3DesStrKey_;
+		StoryStrKey_ = p1.StoryStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -532,131 +532,131 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWeaponGradeInfo);
+		return Equals(p1 as ConfigDataWeaponGradeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWeaponGradeInfo _1)
+	public bool Equals(ConfigDataWeaponGradeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (Next != _1.Next)
+		if (Next != p1.Next)
 		{
 			return false;
 		}
-		if (NeedRecipeId != _1.NeedRecipeId)
+		if (NeedRecipeId != p1.NeedRecipeId)
 		{
 			return false;
 		}
-		if (!NeedItems_.Equals(_1.NeedItems_))
+		if (!NeedItems_.Equals(p1.NeedItems_))
 		{
 			return false;
 		}
-		if (NeedCharLevel != _1.NeedCharLevel)
+		if (NeedCharLevel != p1.NeedCharLevel)
 		{
 			return false;
 		}
-		if (!Porperties_.Equals(_1.Porperties_))
+		if (!Porperties_.Equals(p1.Porperties_))
 		{
 			return false;
 		}
-		if (ActorBuffId != _1.ActorBuffId)
+		if (ActorBuffId != p1.ActorBuffId)
 		{
 			return false;
 		}
-		if (ActorBuffId1 != _1.ActorBuffId1)
+		if (ActorBuffId1 != p1.ActorBuffId1)
 		{
 			return false;
 		}
-		if (ActorBuffId2 != _1.ActorBuffId2)
+		if (ActorBuffId2 != p1.ActorBuffId2)
 		{
 			return false;
 		}
-		if (ActorBuffId3 != _1.ActorBuffId3)
+		if (ActorBuffId3 != p1.ActorBuffId3)
 		{
 			return false;
 		}
-		if (ReplaceSkillId != _1.ReplaceSkillId)
+		if (ReplaceSkillId != p1.ReplaceSkillId)
 		{
 			return false;
 		}
-		if (ReplaceIsActive != _1.ReplaceIsActive)
+		if (ReplaceIsActive != p1.ReplaceIsActive)
 		{
 			return false;
 		}
-		if (BeReplaceSkillId != _1.BeReplaceSkillId)
+		if (BeReplaceSkillId != p1.BeReplaceSkillId)
 		{
 			return false;
 		}
-		if (BeReplaceIsActive != _1.BeReplaceIsActive)
+		if (BeReplaceIsActive != p1.BeReplaceIsActive)
 		{
 			return false;
 		}
-		if (BattlePower != _1.BattlePower)
+		if (BattlePower != p1.BattlePower)
 		{
 			return false;
 		}
-		if (WeaponResIndex != _1.WeaponResIndex)
+		if (WeaponResIndex != p1.WeaponResIndex)
 		{
 			return false;
 		}
-		if (Effect != _1.Effect)
+		if (Effect != p1.Effect)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (Image != _1.Image)
+		if (Image != p1.Image)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (BuffId1DesStrKey != _1.BuffId1DesStrKey)
+		if (BuffId1DesStrKey != p1.BuffId1DesStrKey)
 		{
 			return false;
 		}
-		if (BuffId2DesStrKey != _1.BuffId2DesStrKey)
+		if (BuffId2DesStrKey != p1.BuffId2DesStrKey)
 		{
 			return false;
 		}
-		if (BuffId3DesStrKey != _1.BuffId3DesStrKey)
+		if (BuffId3DesStrKey != p1.BuffId3DesStrKey)
 		{
 			return false;
 		}
-		if (StoryStrKey != _1.StoryStrKey)
+		if (StoryStrKey != p1.StoryStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -779,138 +779,138 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Rarity);
 		}
 		if (Next != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Next);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Next);
 		}
 		if (NeedRecipeId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(NeedRecipeId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(NeedRecipeId);
 		}
-		NeedItems_.WriteTo(_1, _repeated_NeedItems_codec);
+		NeedItems_.WriteTo(p1, _repeated_NeedItems_codec);
 		if (NeedCharLevel != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(NeedCharLevel);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(NeedCharLevel);
 		}
-		Porperties_.WriteTo(_1, _repeated_Porperties_codec);
+		Porperties_.WriteTo(p1, _repeated_Porperties_codec);
 		if (ActorBuffId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(ActorBuffId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(ActorBuffId);
 		}
 		if (ActorBuffId1 != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(ActorBuffId1);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(ActorBuffId1);
 		}
 		if (ActorBuffId2 != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(ActorBuffId2);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(ActorBuffId2);
 		}
 		if (ActorBuffId3 != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(ActorBuffId3);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(ActorBuffId3);
 		}
 		if (ReplaceSkillId != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(ReplaceSkillId);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(ReplaceSkillId);
 		}
 		if (ReplaceIsActive)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteBool(ReplaceIsActive);
+			p1.WriteRawTag(120);
+			p1.WriteBool(ReplaceIsActive);
 		}
 		if (BeReplaceSkillId != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(BeReplaceSkillId);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(BeReplaceSkillId);
 		}
 		if (BeReplaceIsActive)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteBool(BeReplaceIsActive);
+			p1.WriteRawTag(136, 1);
+			p1.WriteBool(BeReplaceIsActive);
 		}
 		if (BattlePower != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(BattlePower);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(BattlePower);
 		}
 		if (WeaponResIndex != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(WeaponResIndex);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(WeaponResIndex);
 		}
 		if (Effect.Length != 0)
 		{
-			_1.WriteRawTag(162, 1);
-			_1.WriteString(Effect);
+			p1.WriteRawTag(162, 1);
+			p1.WriteString(Effect);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(170, 1);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(170, 1);
+			p1.WriteString(Icon);
 		}
 		if (Image.Length != 0)
 		{
-			_1.WriteRawTag(178, 1);
-			_1.WriteString(Image);
+			p1.WriteRawTag(178, 1);
+			p1.WriteString(Image);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(186, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(186, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(194, 1);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(194, 1);
+			p1.WriteString(DescStrKey);
 		}
 		if (BuffId1DesStrKey.Length != 0)
 		{
-			_1.WriteRawTag(202, 1);
-			_1.WriteString(BuffId1DesStrKey);
+			p1.WriteRawTag(202, 1);
+			p1.WriteString(BuffId1DesStrKey);
 		}
 		if (BuffId2DesStrKey.Length != 0)
 		{
-			_1.WriteRawTag(210, 1);
-			_1.WriteString(BuffId2DesStrKey);
+			p1.WriteRawTag(210, 1);
+			p1.WriteString(BuffId2DesStrKey);
 		}
 		if (BuffId3DesStrKey.Length != 0)
 		{
-			_1.WriteRawTag(218, 1);
-			_1.WriteString(BuffId3DesStrKey);
+			p1.WriteRawTag(218, 1);
+			p1.WriteString(BuffId3DesStrKey);
 		}
 		if (StoryStrKey.Length != 0)
 		{
-			_1.WriteRawTag(226, 1);
-			_1.WriteString(StoryStrKey);
+			p1.WriteRawTag(226, 1);
+			p1.WriteString(StoryStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -1028,36 +1028,36 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWeaponGradeInfo _1)
+	public void MergeFrom(ConfigDataWeaponGradeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.Rarity != Rarity.Rarity_None)
+		if (p1.Rarity != Rarity.Rarity_None)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
-		if (_1.Next != 0)
+		if (p1.Next != 0)
 		{
-			Next = _1.Next;
+			Next = p1.Next;
 		}
-		if (_1.NeedRecipeId != 0)
+		if (p1.NeedRecipeId != 0)
 		{
-			NeedRecipeId = _1.NeedRecipeId;
+			NeedRecipeId = p1.NeedRecipeId;
 		}
 		if (NeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			NeedItems_ = CommonFields.TempItemInfos;
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 			if (NeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -1069,16 +1069,16 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 		}
 		else
 		{
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 		}
-		if (_1.NeedCharLevel != 0)
+		if (p1.NeedCharLevel != 0)
 		{
-			NeedCharLevel = _1.NeedCharLevel;
+			NeedCharLevel = p1.NeedCharLevel;
 		}
 		if (Porperties_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			Porperties_ = CommonFields.TempCommonPropertyInfos;
-			Porperties_.Add(_1.Porperties_);
+			Porperties_.Add(p1.Porperties_);
 			if (Porperties_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -1090,118 +1090,118 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 		}
 		else
 		{
-			Porperties_.Add(_1.Porperties_);
+			Porperties_.Add(p1.Porperties_);
 		}
-		if (_1.ActorBuffId != 0)
+		if (p1.ActorBuffId != 0)
 		{
-			ActorBuffId = _1.ActorBuffId;
+			ActorBuffId = p1.ActorBuffId;
 		}
-		if (_1.ActorBuffId1 != 0)
+		if (p1.ActorBuffId1 != 0)
 		{
-			ActorBuffId1 = _1.ActorBuffId1;
+			ActorBuffId1 = p1.ActorBuffId1;
 		}
-		if (_1.ActorBuffId2 != 0)
+		if (p1.ActorBuffId2 != 0)
 		{
-			ActorBuffId2 = _1.ActorBuffId2;
+			ActorBuffId2 = p1.ActorBuffId2;
 		}
-		if (_1.ActorBuffId3 != 0)
+		if (p1.ActorBuffId3 != 0)
 		{
-			ActorBuffId3 = _1.ActorBuffId3;
+			ActorBuffId3 = p1.ActorBuffId3;
 		}
-		if (_1.ReplaceSkillId != 0)
+		if (p1.ReplaceSkillId != 0)
 		{
-			ReplaceSkillId = _1.ReplaceSkillId;
+			ReplaceSkillId = p1.ReplaceSkillId;
 		}
-		if (_1.ReplaceIsActive)
+		if (p1.ReplaceIsActive)
 		{
-			ReplaceIsActive = _1.ReplaceIsActive;
+			ReplaceIsActive = p1.ReplaceIsActive;
 		}
-		if (_1.BeReplaceSkillId != 0)
+		if (p1.BeReplaceSkillId != 0)
 		{
-			BeReplaceSkillId = _1.BeReplaceSkillId;
+			BeReplaceSkillId = p1.BeReplaceSkillId;
 		}
-		if (_1.BeReplaceIsActive)
+		if (p1.BeReplaceIsActive)
 		{
-			BeReplaceIsActive = _1.BeReplaceIsActive;
+			BeReplaceIsActive = p1.BeReplaceIsActive;
 		}
-		if (_1.BattlePower != 0)
+		if (p1.BattlePower != 0)
 		{
-			BattlePower = _1.BattlePower;
+			BattlePower = p1.BattlePower;
 		}
-		if (_1.WeaponResIndex != 0)
+		if (p1.WeaponResIndex != 0)
 		{
-			WeaponResIndex = _1.WeaponResIndex;
+			WeaponResIndex = p1.WeaponResIndex;
 		}
-		if (_1.Effect.Length != 0)
+		if (p1.Effect.Length != 0)
 		{
-			Effect = _1.Effect;
+			Effect = p1.Effect;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.Image.Length != 0)
+		if (p1.Image.Length != 0)
 		{
-			Image = _1.Image;
+			Image = p1.Image;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.BuffId1DesStrKey.Length != 0)
+		if (p1.BuffId1DesStrKey.Length != 0)
 		{
-			BuffId1DesStrKey = _1.BuffId1DesStrKey;
+			BuffId1DesStrKey = p1.BuffId1DesStrKey;
 		}
-		if (_1.BuffId2DesStrKey.Length != 0)
+		if (p1.BuffId2DesStrKey.Length != 0)
 		{
-			BuffId2DesStrKey = _1.BuffId2DesStrKey;
+			BuffId2DesStrKey = p1.BuffId2DesStrKey;
 		}
-		if (_1.BuffId3DesStrKey.Length != 0)
+		if (p1.BuffId3DesStrKey.Length != 0)
 		{
-			BuffId3DesStrKey = _1.BuffId3DesStrKey;
+			BuffId3DesStrKey = p1.BuffId3DesStrKey;
 		}
-		if (_1.StoryStrKey.Length != 0)
+		if (p1.StoryStrKey.Length != 0)
 		{
-			StoryStrKey = _1.StoryStrKey;
+			StoryStrKey = p1.StoryStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 40u:
-				Next = _1.ReadInt32();
+				Next = p1.ReadInt32();
 				break;
 			case 48u:
-				NeedRecipeId = _1.ReadInt32();
+				NeedRecipeId = p1.ReadInt32();
 				break;
 			case 58u:
 				if (NeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					NeedItems_ = CommonFields.TempItemInfos;
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 					if (NeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -1213,17 +1213,17 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 				}
 				else
 				{
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 				}
 				break;
 			case 64u:
-				NeedCharLevel = _1.ReadInt32();
+				NeedCharLevel = p1.ReadInt32();
 				break;
 			case 74u:
 				if (Porperties_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					Porperties_ = CommonFields.TempCommonPropertyInfos;
-					Porperties_.AddEntriesFrom(_1, _repeated_Porperties_codec);
+					Porperties_.AddEntriesFrom(p1, _repeated_Porperties_codec);
 					if (Porperties_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -1235,65 +1235,65 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 				}
 				else
 				{
-					Porperties_.AddEntriesFrom(_1, _repeated_Porperties_codec);
+					Porperties_.AddEntriesFrom(p1, _repeated_Porperties_codec);
 				}
 				break;
 			case 80u:
-				ActorBuffId = _1.ReadInt32();
+				ActorBuffId = p1.ReadInt32();
 				break;
 			case 88u:
-				ActorBuffId1 = _1.ReadInt32();
+				ActorBuffId1 = p1.ReadInt32();
 				break;
 			case 96u:
-				ActorBuffId2 = _1.ReadInt32();
+				ActorBuffId2 = p1.ReadInt32();
 				break;
 			case 104u:
-				ActorBuffId3 = _1.ReadInt32();
+				ActorBuffId3 = p1.ReadInt32();
 				break;
 			case 112u:
-				ReplaceSkillId = _1.ReadInt32();
+				ReplaceSkillId = p1.ReadInt32();
 				break;
 			case 120u:
-				ReplaceIsActive = _1.ReadBool();
+				ReplaceIsActive = p1.ReadBool();
 				break;
 			case 128u:
-				BeReplaceSkillId = _1.ReadInt32();
+				BeReplaceSkillId = p1.ReadInt32();
 				break;
 			case 136u:
-				BeReplaceIsActive = _1.ReadBool();
+				BeReplaceIsActive = p1.ReadBool();
 				break;
 			case 144u:
-				BattlePower = _1.ReadInt32();
+				BattlePower = p1.ReadInt32();
 				break;
 			case 152u:
-				WeaponResIndex = _1.ReadInt32();
+				WeaponResIndex = p1.ReadInt32();
 				break;
 			case 162u:
-				Effect = string.Intern(_1.ReadString());
+				Effect = string.Intern(p1.ReadString());
 				break;
 			case 170u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 178u:
-				Image = string.Intern(_1.ReadString());
+				Image = string.Intern(p1.ReadString());
 				break;
 			case 186u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 194u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 202u:
-				BuffId1DesStrKey = string.Intern(_1.ReadString());
+				BuffId1DesStrKey = string.Intern(p1.ReadString());
 				break;
 			case 210u:
-				BuffId2DesStrKey = string.Intern(_1.ReadString());
+				BuffId2DesStrKey = string.Intern(p1.ReadString());
 				break;
 			case 218u:
-				BuffId3DesStrKey = string.Intern(_1.ReadString());
+				BuffId3DesStrKey = string.Intern(p1.ReadString());
 				break;
 			case 226u:
-				StoryStrKey = string.Intern(_1.ReadString());
+				StoryStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -6,34 +6,34 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillPurchaseItem : ActorSkillBase
 {
-	public ActorSkillPurchaseItem(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillPurchaseItem(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	public override bool _0024CSC(out int _1, List<int> _1 = null)
+	public override bool _0024bTC(out int p1, List<int> p2 = null)
 	{
-		if (!base._0024CSC(out _1, _1))
+		if (!base._0024bTC(out p1, p2))
 		{
 			return false;
 		}
-		if (_1 != null && _1.Count > 0 && !m_env._0024gQC()._0024tfd(m_owner, _1, out _1))
+		if (p2 != null && p2.Count > 0 && !m_env._0024ERC()._0024vgd(m_owner, p2, out p1))
 		{
 			return false;
 		}
-		_1 = 0;
+		p1 = 0;
 		return true;
 	}
 
-	protected override void _0024RSC()
+	protected override void _0024rTC()
 	{
 	}
 
-	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024eTC(BattleGrid p1, bool p2 = false, List<int> p3 = null)
 	{
-		if (!m_env._0024gQC()._0024Tfd(m_owner, _1, out var _2))
+		if (!m_env._0024ERC()._0024Vgd(m_owner, p3, out var p4))
 		{
-			DebugUtility._0024rdb("DoPurchaseItemsInBattle failed, actor:{0}, skill:{1}, errCode:{2}, param:{3}", m_owner._0024AFC(), _0024XsC(), _2, _1.ToString(','));
+			DebugUtility._0024WDb("DoPurchaseItemsInBattle failed, actor:{0}, skill:{1}, errCode:{2}, param:{3}", m_owner._0024wgC(), _0024wtC(), p4, p3.ToString(','));
 		}
 	}
 }

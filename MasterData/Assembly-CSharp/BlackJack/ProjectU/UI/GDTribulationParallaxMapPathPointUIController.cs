@@ -39,67 +39,67 @@ public class GDTribulationParallaxMapPathPointUIController : UIControllerBase
 
 	public event Action<int> EventOnButtonClick;
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		ConfigId = _1;
+		ConfigId = p1;
 	}
 
-	public void UpdateItem(int _1, int _1, bool _1)
+	public void UpdateItem(int p1, int p2, bool p3)
 	{
-		m_entryId = _1;
+		m_entryId = p1;
 		if (ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(ConfigId) == null)
 		{
-			StopUnlockAni(_1: true);
-			gameObject.SetActiveSafely(_1: false);
-			UpdateSelectState(_1: false);
+			StopUnlockAni(p1: true);
+			gameObject.SetActiveSafely(p2: false);
+			UpdateSelectState(p1: false);
 			return;
 		}
-		bool flag = IsLevelPass(_1);
-		bool flag2 = IsLevelUnlock(_1);
-		gameObject.SetActiveSafely(_1: true);
-		UpdateSelectState(_1);
-		SyncPathPointState(_1, _1, flag, flag2);
+		bool p4 = IsLevelPass(p1);
+		bool p5 = IsLevelUnlock(p1);
+		gameObject.SetActiveSafely(p2: true);
+		UpdateSelectState(p3);
+		SyncPathPointState(p1, p2, p4, p5);
 		UpdateName();
 	}
 
-	public bool HasPendingUnlockAni(int _1, int _1)
+	public bool HasPendingUnlockAni(int p1, int p2)
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(ConfigId) == null)
 		{
 			return false;
 		}
-		bool flag = IsLevelPass(_1);
-		bool flag2 = IsLevelUnlock(_1);
-		if (ShouldPlayUnlockAni(_1, _1, flag, flag2))
+		bool p3 = IsLevelPass(p1);
+		bool p4 = IsLevelUnlock(p1);
+		if (ShouldPlayUnlockAni(p1, p2, p3, p4))
 		{
 			return CanPlayUnlockAni();
 		}
 		return false;
 	}
 
-	public void PlayProcessState(int _1, int _1, Action _1)
+	public void PlayProcessState(int p1, int p2, Action p3)
 	{
-		m_entryId = _1;
+		m_entryId = p1;
 		if (ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(ConfigId) == null)
 		{
-			StopUnlockAni(_1: true);
-			gameObject.SetActiveSafely(_1: false);
-			_1?.Invoke();
+			StopUnlockAni(p1: true);
+			gameObject.SetActiveSafely(p2: false);
+			p3?.Invoke();
 			return;
 		}
-		bool flag = IsLevelPass(_1);
-		bool flag2 = IsLevelUnlock(_1);
-		if (!CanPlayUnlockAni() || !ShouldPlayUnlockAni(_1, _1, flag, flag2))
+		bool flag = IsLevelPass(p1);
+		bool flag2 = IsLevelUnlock(p1);
+		if (!CanPlayUnlockAni() || !ShouldPlayUnlockAni(p1, p2, flag, flag2))
 		{
-			StopUnlockAni(_1: true);
+			StopUnlockAni(p1: true);
 			SetFinalPathPointState(flag, flag2);
-			GDTribulationMainUtil.SetPathPointUnlockAniPlayed(_1, ConfigId);
-			_1?.Invoke();
+			GDTribulationMainUtil.SetPathPointUnlockAniPlayed(p1, ConfigId);
+			p3?.Invoke();
 		}
 		else
 		{
-			gameObject.SetActiveSafely(_1: true);
-			PlayUnlockAni(_1);
+			gameObject.SetActiveSafely(p2: true);
+			PlayUnlockAni(p3);
 		}
 	}
 
@@ -108,65 +108,65 @@ public class GDTribulationParallaxMapPathPointUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		if (m_button != null)
 		{
-			SetButtonClickListener("m_button", delegate
+			SetButtonClickListener("m_button", (UIControllerBase p1) =>
 			{
 				OnButtonClick();
 			});
 		}
 	}
 
-	private void SyncPathPointState(int _1, int _1, bool _1, bool _1)
+	private void SyncPathPointState(int p1, int p2, bool p3, bool p4)
 	{
-		StopUnlockAni(_1: true);
-		if (ShouldPlayUnlockAni(_1, _1, _1, _1))
+		StopUnlockAni(p1: true);
+		if (ShouldPlayUnlockAni(p1, p2, p3, p4))
 		{
 			if (CanPlayUnlockAni())
 			{
 				SetPathPointState("Lock");
 				return;
 			}
-			SetFinalPathPointState(_1, _1);
-			GDTribulationMainUtil.SetPathPointUnlockAniPlayed(_1, ConfigId);
+			SetFinalPathPointState(p3, p4);
+			GDTribulationMainUtil.SetPathPointUnlockAniPlayed(p1, ConfigId);
 		}
 		else
 		{
-			SetFinalPathPointState(_1, _1);
+			SetFinalPathPointState(p3, p4);
 		}
 	}
 
-	private void PlayUnlockAni(Action _1)
+	private void PlayUnlockAni(Action p1)
 	{
 		if (m_isPlayingUnlockAni)
 		{
-			m_unlockAniEndAction = (Action)Delegate.Combine(m_unlockAniEndAction, _1);
+			m_unlockAniEndAction = (Action)Delegate.Combine(m_unlockAniEndAction, p1);
 			return;
 		}
 		m_isPlayingUnlockAni = true;
-		m_unlockAniEndAction = _1;
-		m_stateCtrl.SetToUIStateExtra("UnlockAni", _1: false, _1: false, OnUnlockAniEnd);
+		m_unlockAniEndAction = p1;
+		m_stateCtrl.SetToUIStateExtra("UnlockAni", p2: false, p3: false, OnUnlockAniEnd);
 	}
 
-	private void SetFinalPathPointState(bool _1, bool _1)
+	private void SetFinalPathPointState(bool p1, bool p2)
 	{
-		if (_1)
+		if (p1)
 		{
 			SetPathPointState("Pass");
 		}
 		else
 		{
-			SetPathPointState(_1 ? "Unlock" : "Lock");
+			SetPathPointState(p2 ? "Unlock" : "Lock");
 		}
 	}
 
-	private void SetPathPointState(string _1)
+	private void SetPathPointState(string p1)
 	{
-		if (m_stateCtrl != null && HasUIState(_1))
+		if (m_stateCtrl != null && HasUIState(p1))
 		{
-			m_stateCtrl.SetToUIStateExtra(_1);
+			m_stateCtrl.SetToUIStateExtra(p1);
 		}
 		else
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -175,25 +175,25 @@ public class GDTribulationParallaxMapPathPointUIController : UIControllerBase
 		return HasUIState("UnlockAni");
 	}
 
-	private bool HasUIState(string _1)
+	private bool HasUIState(string p1)
 	{
 		if (m_stateCtrl != null)
 		{
-			return m_stateCtrl.GetUIStateDescByName(_1) != null;
+			return m_stateCtrl.GetUIStateDescByName(p1) != null;
 		}
 		return false;
 	}
 
-	private bool ShouldPlayUnlockAni(int _1, int _1, bool _1, bool _1)
+	private bool ShouldPlayUnlockAni(int p1, int p2, bool p3, bool p4)
 	{
-		if (_1 || !_1 || GDTribulationMainUtil.HasPathPointUnlockAni(_1, ConfigId))
+		if (p3 || !p4 || GDTribulationMainUtil.HasPathPointUnlockAni(p1, ConfigId))
 		{
 			return false;
 		}
-		return ConfigId == _1;
+		return ConfigId == p2;
 	}
 
-	private void OnUnlockAniEnd(bool _1)
+	private void OnUnlockAniEnd(bool p1)
 	{
 		if (m_isPlayingUnlockAni)
 		{
@@ -204,7 +204,7 @@ public class GDTribulationParallaxMapPathPointUIController : UIControllerBase
 		}
 	}
 
-	private void StopUnlockAni(bool _1)
+	private void StopUnlockAni(bool p1)
 	{
 		if (!m_isPlayingUnlockAni)
 		{
@@ -212,7 +212,7 @@ public class GDTribulationParallaxMapPathPointUIController : UIControllerBase
 			return;
 		}
 		m_isPlayingUnlockAni = false;
-		if (_1)
+		if (p1)
 		{
 			InvokeUnlockAniEndAction();
 		}
@@ -236,9 +236,9 @@ public class GDTribulationParallaxMapPathPointUIController : UIControllerBase
 		m_nameText.SetTextSafely((configDataBattleSceneInfo != null) ? configDataBattleSceneInfo.SceneName : string.Empty);
 	}
 
-	private bool IsLevelPass(int _1)
+	private bool IsLevelPass(int p1)
 	{
-		if (!GDTribulationMainUtil.IsLevelUnlock(_1, ConfigId))
+		if (!GDTribulationMainUtil.IsLevelUnlock(p1, ConfigId))
 		{
 			return false;
 		}
@@ -249,19 +249,19 @@ public class GDTribulationParallaxMapPathPointUIController : UIControllerBase
 			{
 				return false;
 			}
-			int _2 = 0;
+			int p2 = 0;
 			if (configDataGDTribulationDialogInfo.HideCond != null && configDataGDTribulationDialogInfo.HideCond.Count != 0)
 			{
-				return GameStaticVar.gamePlayer._0024aPD(configDataGDTribulationDialogInfo.HideCond, out _2);
+				return GameStaticVar.gamePlayer._0024cQD(configDataGDTribulationDialogInfo.HideCond, out p2);
 			}
 			return false;
 		}
-		return GDTribulationMainUtil.IsLevelPass(_1, ConfigId);
+		return GDTribulationMainUtil.IsLevelPass(p1, ConfigId);
 	}
 
-	private bool IsLevelUnlock(int _1)
+	private bool IsLevelUnlock(int p1)
 	{
-		if (!GDTribulationMainUtil.IsLevelUnlock(_1, ConfigId))
+		if (!GDTribulationMainUtil.IsLevelUnlock(p1, ConfigId))
 		{
 			return false;
 		}
@@ -272,17 +272,17 @@ public class GDTribulationParallaxMapPathPointUIController : UIControllerBase
 			{
 				return false;
 			}
-			int _2 = 0;
-			return GameStaticVar.gamePlayer._0024aPD(configDataGDTribulationDialogInfo.ShowCond, out _2);
+			int p2 = 0;
+			return GameStaticVar.gamePlayer._0024cQD(configDataGDTribulationDialogInfo.ShowCond, out p2);
 		}
-		return GDTribulationMainUtil.IsLevelUnlock(_1, ConfigId);
+		return GDTribulationMainUtil.IsLevelUnlock(p1, ConfigId);
 	}
 
-	private void UpdateSelectState(bool _1)
+	private void UpdateSelectState(bool p1)
 	{
 		if (m_selectStateCtrl != null)
 		{
-			m_selectStateCtrl.SetToUIStateExtra(_1 ? "Select" : "UnSelect");
+			m_selectStateCtrl.SetToUIStateExtra(p1 ? "Select" : "UnSelect");
 		}
 	}
 

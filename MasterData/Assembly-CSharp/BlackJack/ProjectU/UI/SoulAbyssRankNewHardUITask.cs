@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SoulAbyssRankNewHardUITask(string _1) : SoulAbyssRankUITask(_1)
+public class SoulAbyssRankNewHardUITask(string p1) : SoulAbyssRankUITask(p1)
 {
 	private Dictionary<int, int> m_rankKeyToSceneIdDic = new Dictionary<int, int>();
 
@@ -36,15 +36,15 @@ public class SoulAbyssRankNewHardUITask(string _1) : SoulAbyssRankUITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartNewHardUITask(UIIntent _1, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartNewHardUITask(UIIntent p1, Action<bool> p2 = null, Action<bool> p3 = null)
 	{
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
-		if (SoulAbyssNewHardUtil.IsFuncOpen(_1: true) && abyssChallengeRoundInfo != null)
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024EhD();
+		if (SoulAbyssNewHardUtil.IsFuncOpen(p1: true) && abyssChallengeRoundInfo != null)
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SoulAbyssRankNewHardUITask).Name);
+			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SoulAbyssRankNewHardUITask).Name);
 			uIIntentReturnable.SetParam(SoulAbyssRankUITask.ParamKey_RankingType, ConfigDataAbysslChallengeExtInfo.Default.NewHardRankType);
 			uIIntentReturnable.SetParam(SoulAbyssRankUITask.ParamKey_RankingParam, abyssChallengeRoundInfo.RankTypeP1);
-			UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+			UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p2, p3: true, p3);
 		}
 	}
 
@@ -55,14 +55,14 @@ public class SoulAbyssRankNewHardUITask(string _1) : SoulAbyssRankUITask(_1)
 			m_rankKeyList.Clear();
 			m_rankInfoDic.Clear();
 			m_rankKeyToSceneIdDic.Clear();
-			AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
+			AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024EhD();
 			if (abyssChallengeRoundInfo != null && SoulAbyssNewHardUtil.IsFuncOpen() && abyssChallengeRoundInfo != null)
 			{
 				m_rankKeyList.Add(abyssChallengeRoundInfo.RankTypeP1);
 				m_rankInfoDic.set_Item(abyssChallengeRoundInfo.RankTypeP1, new List<RankingListType> { RankingListType.RankingListType_AbysslChallengeNewHard });
 				m_rankKeyToSceneIdDic.set_Item(abyssChallengeRoundInfo.RankTypeP1, abyssChallengeRoundInfo.SecondBattleSceneId);
 			}
-			Dictionary<int, int> dictionary = GameStaticVar.gamePlayer._0024PSd();
+			Dictionary<int, int> dictionary = GameStaticVar.gamePlayer._0024RTd();
 			if (dictionary != null)
 			{
 				foreach (ConfigDataAbysslChallengeBattleSceneInfo value in ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeBattleSceneInfo().Values)
@@ -86,8 +86,8 @@ public class SoulAbyssRankNewHardUITask(string _1) : SoulAbyssRankUITask(_1)
 				m_rankingListType = m_rankInfoDic.get_Item(m_levelId).get_Item(0);
 			}
 		}
-		string text = RankingListHelper._0024Ykb(m_rankingListType, m_levelId);
-		m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+		string p = RankingListHelper._0024Elb(m_rankingListType, m_levelId);
+		m_rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p);
 	}
 
 	protected override void UpdateView()

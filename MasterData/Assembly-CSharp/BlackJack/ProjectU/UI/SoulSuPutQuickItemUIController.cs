@@ -27,11 +27,11 @@ public class SoulSuPutQuickItemUIController : UIControllerBase
 	[AutoBind("./TitleText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_titleText;
 
-	public void ShowItem(PropertiesId _1, bool _1)
+	public void ShowItem(PropertiesId p1, bool p2)
 	{
-		m_propId = _1;
-		SetSelect(_1);
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
+		m_propId = p1;
+		SetSelect(p2);
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
 		if (configDataPropertiesInfo == null)
 		{
 			Debug.LogError("in  CharacterEquiptPropUIController , get conf error !");
@@ -41,10 +41,10 @@ public class SoulSuPutQuickItemUIController : UIControllerBase
 		m_titleText.text = configDataPropertiesInfo.Name;
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_isSel = _1;
-		m_ctrl.SetToUIStateExtra(_1 ? "Select" : "Unselect");
+		m_isSel = p1;
+		m_ctrl.SetToUIStateExtra(p1 ? "Select" : "Unselect");
 	}
 
 	protected override void OnBindFiledsCompleted()

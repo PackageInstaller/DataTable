@@ -38,26 +38,26 @@ public class CelebrifyStoryEndingsItemUICtrl : UIControllerBase
 
 	public virtual void Init()
 	{
-		m_scrollCtrl.Init(this, _1: false);
+		m_scrollCtrl.Init(this, p2: false);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollCtrl = m_scrollCtrl;
-		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, _1);
+		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, p1);
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		if (_1 > 0)
+		if (p2 > 0)
 		{
 			m_lockUIState.SetToUIStateExtra("Normal");
-			m_numText.SetTextSafely(_1);
-			m_endingsId = _1;
-			ConfigDataCelebrifyStoryEndInfo configDataCelebrifyStoryEndInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEndInfo(_1);
+			m_numText.SetTextSafely(p2);
+			m_endingsId = p1;
+			ConfigDataCelebrifyStoryEndInfo configDataCelebrifyStoryEndInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEndInfo(p1);
 			if (configDataCelebrifyStoryEndInfo == null)
 			{
-				Debug.LogError("CelebrifyStoryOriginInfo Error ID：" + _1);
+				Debug.LogError("CelebrifyStoryOriginInfo Error ID：" + p1);
 				return;
 			}
 			m_descText.SetTextSafely(configDataCelebrifyStoryEndInfo.EndDesc);

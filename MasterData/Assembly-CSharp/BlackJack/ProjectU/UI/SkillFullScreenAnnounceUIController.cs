@@ -47,8 +47,8 @@ public class SkillFullScreenAnnounceUIController : UIControllerBase
 		{
 			if (m_reinforceScreenUICtrl == null)
 			{
-				GameObject gameObject = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("ReinforceLaPingPrefab"), transform);
-				m_reinforceScreenUICtrl = gameObject.AddPrefabController<ReinforceFullScreenAnnounceUICtrl>();
+				GameObject p = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("ReinforceLaPingPrefab"), transform);
+				m_reinforceScreenUICtrl = p.AddPrefabController<ReinforceFullScreenAnnounceUICtrl>();
 				m_reinforceScreenUICtrl.ActionOnPlayEnd = TryFireEvent;
 			}
 			return m_reinforceScreenUICtrl;
@@ -58,15 +58,15 @@ public class SkillFullScreenAnnounceUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_smallSkillState.SetActiveSafely(_1: false);
-		m_bigSkillState.SetActiveSafely(_1: false);
+		m_smallSkillState.SetActiveSafely(p2: false);
+		m_bigSkillState.SetActiveSafely(p2: false);
 	}
 
-	public void DisplaySkillPullScreen(int _1, EAnnounceType _1, int _1, ProcessType _1, Action _1 = null)
+	public void DisplaySkillPullScreen(int p1, EAnnounceType p2, int p3, ProcessType p4, Action p5 = null)
 	{
 		TryFireEvent();
-		m_onEnd = _1;
-		switch (_1)
+		m_onEnd = p5;
+		switch (p2)
 		{
 		case EAnnounceType.None:
 			TryFireEvent();
@@ -74,47 +74,47 @@ public class SkillFullScreenAnnounceUIController : UIControllerBase
 		case EAnnounceType.SouShenCard:
 		{
 			AudioPlayUtility.PlaySoundIndependently("Play_ui_combat_avatar_02");
-			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
+			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p3);
 			m_skillName.text = configDataSouShenCardInfo.Name;
 			m_skillIcon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataSouShenCardInfo.RealIcon);
-			m_smallSkillState.SetActiveSafely(_1: true);
+			m_smallSkillState.SetActiveSafely(p2: true);
 			m_smallSkillState.SetToUIStateExtra("Show");
 			float maxTweenDurationByUIState = m_smallSkillState.GetMaxTweenDurationByUIState("Show");
 			m_timerId = Singleton<TimerManager>.Instance.Start(maxTweenDurationByUIState, TryFireEvent);
 			return;
 		}
 		}
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p3);
 		if (configDataSkillInfo == null)
 		{
 			TryFireEvent();
 			return;
 		}
-		PlayActorVoice(_1, _1);
+		PlayActorVoice(p1, p3);
 		switch (configDataSkillInfo.AnnounceFlag)
 		{
 		case 0:
 		{
 			AudioPlayUtility.PlaySoundIndependently("Play_ui_combat_avatar_01");
-			BattleActorInfo actor2 = BattleActorInfoManager.Instance.GetActor(_1);
+			BattleActorInfo actor2 = BattleActorInfoManager.Instance.GetActor(p1);
 			if (actor2 != null && actor2.CharacterShowInfo != null)
 			{
 				m_characterEyeImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(actor2.CharacterShowInfo.EyesImage);
 			}
-			m_skillBigName.text = GetSkillName(_1, _1);
-			string text2 = (TeamUtility.IsHostCamp(_1) ? "Left" : "Right");
-			m_bigSkillState.SetActiveSafely(_1: true);
-			m_bigSkillState.SetToUIStateExtra(text2);
-			float maxTweenDurationByUIState3 = m_bigSkillState.GetMaxTweenDurationByUIState(text2);
+			m_skillBigName.text = GetSkillName(p1, p3);
+			string p9 = (TeamUtility.IsHostCamp(p1) ? "Left" : "Right");
+			m_bigSkillState.SetActiveSafely(p2: true);
+			m_bigSkillState.SetToUIStateExtra(p9);
+			float maxTweenDurationByUIState3 = m_bigSkillState.GetMaxTweenDurationByUIState(p9);
 			m_timerId = Singleton<TimerManager>.Instance.Start(maxTweenDurationByUIState3, TryFireEvent);
 			break;
 		}
 		case 1:
 		{
 			AudioPlayUtility.PlaySoundIndependently("Play_ui_combat_avatar_02");
-			m_skillName.text = GetSkillName(_1, _1);
+			m_skillName.text = GetSkillName(p1, p3);
 			m_skillIcon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataSkillInfo.Icon);
-			m_smallSkillState.SetActiveSafely(_1: true);
+			m_smallSkillState.SetActiveSafely(p2: true);
 			m_smallSkillState.SetToUIStateExtra("Show");
 			float maxTweenDurationByUIState2 = m_smallSkillState.GetMaxTweenDurationByUIState("Show");
 			m_timerId = Singleton<TimerManager>.Instance.Start(maxTweenDurationByUIState2, TryFireEvent);
@@ -122,24 +122,24 @@ public class SkillFullScreenAnnounceUIController : UIControllerBase
 		}
 		case 2:
 		{
-			int num = 0;
-			string text = string.Empty;
-			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1);
+			int p6 = 0;
+			string p7 = string.Empty;
+			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(p1);
 			if (actor != null)
 			{
-				int num2 = BattleHelper._0024zub(actor.CharacterShowInfo, configDataSkillInfo, _1);
-				ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(num2);
+				int p8 = BattleHelper._0024Gvb(actor.CharacterShowInfo, configDataSkillInfo, p4);
+				ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(p8);
 				if (configDataDramaBehavior != null)
 				{
-					num = configDataDramaBehavior.SkillAnnounce3CTimelineId;
-					text = configDataDramaBehavior.Animation_3C;
+					p6 = configDataDramaBehavior.SkillAnnounce3CTimelineId;
+					p7 = configDataDramaBehavior.Animation_3C;
 				}
 			}
-			PlayWithDrama(_1, num, text);
+			PlayWithDrama(p1, p6, p7);
 			break;
 		}
 		case 3:
-			ReinforceUICtrl.UpdateView(_1, configDataSkillInfo);
+			ReinforceUICtrl.UpdateView(p1, configDataSkillInfo);
 			break;
 		default:
 			TryFireEvent();
@@ -147,13 +147,13 @@ public class SkillFullScreenAnnounceUIController : UIControllerBase
 		}
 	}
 
-	private void PlayWithDrama(int _1, int _1, string _1)
+	private void PlayWithDrama(int p1, int p2, string p3)
 	{
 		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Characters/Common_ABS/3CSkillAnnounceDrama.prefab");
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1);
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p1);
 		if (sceneActor == null || gameObject == null)
 		{
-			On3CSkillAnnounceTimelinePlayEnd(_1);
+			On3CSkillAnnounceTimelinePlayEnd(p2);
 			return;
 		}
 		Vector3 originPosition = sceneActor.transform.position;
@@ -171,17 +171,17 @@ public class SkillFullScreenAnnounceUIController : UIControllerBase
 		{
 			dramaPlayUnityTimeline.TargetPosition = timelineTargetPosition;
 			dramaPlayUnityTimeline.TargetEuler = timelineTargetEuler;
-			dramaPlayUnityTimeline.Set("TimelineId", _1);
+			dramaPlayUnityTimeline.Set("TimelineId", p2);
 			dramaPlayUnityTimeline.ParseData();
 		}
 		DramaPlayAnimation dramaPlayAnimation = dramaTimeline.FindDrama<DramaPlayAnimation>();
 		if (dramaPlayAnimation != null)
 		{
 			dramaPlayAnimation.actor = sceneActor;
-			if (_1 != string.Empty)
+			if (p3 != string.Empty)
 			{
-				dramaPlayAnimation.path = _1;
-				dramaPlayAnimation.replaceName = _1;
+				dramaPlayAnimation.path = p3;
+				dramaPlayAnimation.replaceName = p3;
 			}
 		}
 		List<DramaCallFunction> list = dramaTimeline.FindDramas<DramaCallFunction>();
@@ -191,10 +191,10 @@ public class SkillFullScreenAnnounceUIController : UIControllerBase
 			{
 				if (item.Tag.Equals("Start"))
 				{
-					item.SetAction(delegate
+					item.SetAction((Dictionary<string, object> dictionary) =>
 					{
-						Singleton<EventManager>.Instance._0024vNb(EventID.Battle_SkillAnnounceStart_3C);
-						Singleton<BattleSceneEffectManager>.Instance.ShowOrHideEffectWithActorId(_1, false, false);
+						Singleton<EventManager>.Instance._0024bOb(EventID.Battle_SkillAnnounceStart_3C);
+						Singleton<BattleSceneEffectManager>.Instance.ShowOrHideEffectWithActorId(p1, p2: false);
 						sceneActor.transform.position = timelineTargetPosition;
 						sceneActor.transform.rotation = Quaternion.Euler(timelineTargetEuler);
 					});
@@ -205,9 +205,9 @@ public class SkillFullScreenAnnounceUIController : UIControllerBase
 					{
 						continue;
 					}
-					item.SetAction(delegate
+					item.SetAction((Dictionary<string, object> dictionary) =>
 					{
-						Singleton<BattleSceneEffectManager>.Instance.ShowOrHideEffectWithActorId(_1, true, false);
+						Singleton<BattleSceneEffectManager>.Instance.ShowOrHideEffectWithActorId(p1, p2: true);
 						sceneActor.transform.position = originPosition;
 						sceneActor.transform.rotation = originRotation;
 						sceneActor.SetAnimatorTrigger("CutIdleImmTrigger");
@@ -222,20 +222,20 @@ public class SkillFullScreenAnnounceUIController : UIControllerBase
 		}
 		dramaTimeline.Start(() =>
 		{
-			Singleton<EventManager>.Instance._0024vNb(EventID.Battle_SkillAnnounceEnd_3C);
-			On3CSkillAnnounceTimelinePlayEnd(_1);
+			Singleton<EventManager>.Instance._0024bOb(EventID.Battle_SkillAnnounceEnd_3C);
+			On3CSkillAnnounceTimelinePlayEnd(p2);
 		});
 	}
 
-	private void On3CSkillAnnounceTimelinePlayEnd(int _1)
+	private void On3CSkillAnnounceTimelinePlayEnd(int p1)
 	{
 		TryFireEvent();
 	}
 
 	private void TryFireEvent()
 	{
-		m_smallSkillState.SetActiveSafely(_1: false);
-		m_bigSkillState.SetActiveSafely(_1: false);
+		m_smallSkillState.SetActiveSafely(p2: false);
+		m_bigSkillState.SetActiveSafely(p2: false);
 		Singleton<TimerManager>.Instance.Stop(m_timerId);
 		m_timerId = 0;
 		if (m_onEnd != null)
@@ -246,31 +246,31 @@ public class SkillFullScreenAnnounceUIController : UIControllerBase
 		}
 	}
 
-	private string GetSkillName(int _1, int _1)
+	private string GetSkillName(int p1, int p2)
 	{
 		string result = string.Empty;
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p2);
 		if (configDataSkillInfo != null)
 		{
 			if (string.IsNullOrEmpty(configDataSkillInfo.AnotherNameStrKey))
 			{
-				result = ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey);
+				result = ConfigDataUtils._0024Shb(configDataSkillInfo.NameStrKey);
 			}
 			else if (Singleton<BattleManager>.Instance.isReportReplay || BattleLocalManager.Instance.IsReplaying || BattleStaticVar.isSpectator)
 			{
-				result = ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey);
+				result = ConfigDataUtils._0024Shb(configDataSkillInfo.NameStrKey);
 			}
 			else
 			{
-				result = ((!TeamUtility.IsHostCamp(_1)) ? ConfigDataUtils._0024MGb(configDataSkillInfo.AnotherNameStrKey) : ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey));
+				result = ((!TeamUtility.IsHostCamp(p1)) ? ConfigDataUtils._0024Shb(configDataSkillInfo.AnotherNameStrKey) : ConfigDataUtils._0024Shb(configDataSkillInfo.NameStrKey));
 			}
 		}
 		return result;
 	}
 
-	private void PlayActorVoice(int _1, int _1)
+	private void PlayActorVoice(int p1, int p2)
 	{
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1);
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p1);
 		if (sceneActor == null || sceneActor.BattleActorInfo == null)
 		{
 			return;
@@ -283,7 +283,7 @@ public class SkillFullScreenAnnounceUIController : UIControllerBase
 		string text = string.Empty;
 		foreach (SpecifySkillVoiceInfo specifySkillVoice in characterShowInfo.SpecifySkillVoiceList)
 		{
-			if (specifySkillVoice.SkillId == _1)
+			if (specifySkillVoice.SkillId == p2)
 			{
 				text = specifySkillVoice.Voice;
 			}

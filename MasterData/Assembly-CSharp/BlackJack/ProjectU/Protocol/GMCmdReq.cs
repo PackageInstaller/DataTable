@@ -44,11 +44,11 @@ public sealed class GMCmdReq : IMessage<GMCmdReq>, IMessage, IEquatable<GMCmdReq
 	}
 
 	[DebuggerNonUserCode]
-	public GMCmdReq(GMCmdReq _1)
+	public GMCmdReq(GMCmdReq p1)
 		: this()
 	{
-		Cmd_ = _1.Cmd_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Cmd_ = p1.Cmd_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class GMCmdReq : IMessage<GMCmdReq>, IMessage, IEquatable<GMCmdReq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GMCmdReq);
+		return Equals(p1 as GMCmdReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GMCmdReq _1)
+	public bool Equals(GMCmdReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Cmd != _1.Cmd)
+		if (Cmd != p1.Cmd)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class GMCmdReq : IMessage<GMCmdReq>, IMessage, IEquatable<GMCmdReq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Cmd.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(Cmd);
+			p1.WriteRawTag(10);
+			p1.WriteString(Cmd);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class GMCmdReq : IMessage<GMCmdReq>, IMessage, IEquatable<GMCmdReq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GMCmdReq _1)
+	public void MergeFrom(GMCmdReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Cmd.Length != 0)
+			if (p1.Cmd.Length != 0)
 			{
-				Cmd = _1.Cmd;
+				Cmd = p1.Cmd;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				Cmd = _1.ReadString();
+				Cmd = p1.ReadString();
 			}
 		}
 	}

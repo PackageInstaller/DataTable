@@ -53,14 +53,14 @@ public class UnRealSea3DBLZCSceneItemInfo
 	{
 		get
 		{
-			int ;
+			int p;
 			if (ItemType == UnRealSea3DBLZCSceneItemType.SeaInfo)
 			{
-				if (GameStaticVar.gamePlayer._0024OzD(ConfigID))
+				if (GameStaticVar.gamePlayer._0024Qae(ConfigID))
 				{
 					return "complete";
 				}
-				if (!GameStaticVar.gamePlayer._0024PzD(ActivityID, ConfigID, out ))
+				if (!GameStaticVar.gamePlayer._0024Rae(ActivityID, ConfigID, out p))
 				{
 					return "lock";
 				}
@@ -68,9 +68,9 @@ public class UnRealSea3DBLZCSceneItemInfo
 			}
 			if (ItemType == UnRealSea3DBLZCSceneItemType.News)
 			{
-				if (!GameStaticVar.gamePlayer._0024wzD(ActivityID, ConfigID, out ))
+				if (!GameStaticVar.gamePlayer._0024yae(ActivityID, ConfigID, out p))
 				{
-					if ( == 7323)
+					if (p == 7323)
 					{
 						return "complete";
 					}
@@ -80,9 +80,9 @@ public class UnRealSea3DBLZCSceneItemInfo
 			}
 			if (ItemType == UnRealSea3DBLZCSceneItemType.Action)
 			{
-				if (!GameStaticVar.gamePlayer._0024xzD(ActivityID, ConfigID, out ))
+				if (!GameStaticVar.gamePlayer._0024zae(ActivityID, ConfigID, out p))
 				{
-					if ( == 7326)
+					if (p == 7326)
 					{
 						return "complete";
 					}

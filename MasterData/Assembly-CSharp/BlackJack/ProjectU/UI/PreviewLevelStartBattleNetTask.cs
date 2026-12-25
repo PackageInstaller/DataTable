@@ -6,10 +6,10 @@ public class PreviewLevelStartBattleNetTask : NetWorkTaskBase
 
 	private readonly int m_levelId;
 
-	public PreviewLevelStartBattleNetTask(int _1, int _1)
+	public PreviewLevelStartBattleNetTask(int p1, int p2)
 	{
-		m_cardPoolId = _1;
-		m_levelId = _1;
+		m_cardPoolId = p1;
+		m_levelId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,11 +29,11 @@ public class PreviewLevelStartBattleNetTask : NetWorkTaskBase
 		m_playerContext.EventOnPreviewLevelBattleStartAck -= OnBattleStartAck;
 	}
 
-	private void OnBattleStartAck(int _1, int _1, int _1)
+	private void OnBattleStartAck(int p1, int p2, int p3)
 	{
-		if (m_cardPoolId == _1 && m_levelId == _1)
+		if (m_cardPoolId == p2 && m_levelId == p3)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

@@ -5,18 +5,18 @@ namespace BlackJack.ProjectU.Common;
 
 public static class ConfigDataBattleSceneInfoExtensions
 {
-	public static int _0024jnA(this ConfigDataBattleSceneInfo _1, BattleTeamType _1)
+	public static int _0024znA(this ConfigDataBattleSceneInfo p1, BattleTeamType p2)
 	{
-		return _1.AttackTeamFormationGrids.Count;
+		return p1.AttackTeamFormationGrids.Count;
 	}
 
-	public static Dictionary<int, Grid2D> _0024JnA(this ConfigDataBattleSceneInfo _1, BattleTeamType _1)
+	public static Dictionary<int, Grid2D> _0024ZnA(this ConfigDataBattleSceneInfo p1, BattleTeamType p2)
 	{
 		Dictionary<int, Grid2D> dictionary = null;
 		new List<int>();
-		foreach (BattleSceneActorSetupInfo item in _1.CharActorSetups.FindAll((BattleSceneActorSetupInfo battleSceneActorSetupInfo) => battleSceneActorSetupInfo.TeamType == (int)_1))
+		foreach (BattleSceneActorSetupInfo item in p1.CharActorSetups.FindAll((BattleSceneActorSetupInfo battleSceneActorSetupInfo) => battleSceneActorSetupInfo.TeamType == (int)p2))
 		{
-			if (item.TeamType == (int)_1 && (item.SetupFlags & 1) == 0 && (item.SetupFlags & 4) != 0)
+			if (item.TeamType == (int)p2 && (item.SetupFlags & 1) == 0 && (item.SetupFlags & 4) != 0)
 			{
 				if (dictionary == null)
 				{
@@ -28,12 +28,12 @@ public static class ConfigDataBattleSceneInfoExtensions
 		return dictionary;
 	}
 
-	public static IEnumerable<int> _0024knA(this ConfigDataBattleSceneInfo _1, BattleTeamType _1)
+	public static IEnumerable<int> _0024aNA(this ConfigDataBattleSceneInfo p1, BattleTeamType p2)
 	{
 		List<int> list = new List<int>();
-		foreach (BattleSceneActorSetupInfo item in _1.CharActorSetups.FindAll((BattleSceneActorSetupInfo battleSceneActorSetupInfo) => battleSceneActorSetupInfo.TeamType == (int)_1))
+		foreach (BattleSceneActorSetupInfo item in p1.CharActorSetups.FindAll((BattleSceneActorSetupInfo battleSceneActorSetupInfo) => battleSceneActorSetupInfo.TeamType == (int)p2))
 		{
-			if (item.TeamType == (int)_1 && (item.SetupFlags & 1) == 0)
+			if (item.TeamType == (int)p2 && (item.SetupFlags & 1) == 0)
 			{
 				list.Add(item.CharacterId);
 			}
@@ -41,32 +41,32 @@ public static class ConfigDataBattleSceneInfoExtensions
 		return list;
 	}
 
-	public static bool _0024KnA(this ConfigDataBattleSceneInfo _1, int _1)
+	public static bool _0024ANA(this ConfigDataBattleSceneInfo p1, int p2)
 	{
-		if (_1 == 0)
+		if (p2 == 0)
 		{
 			return false;
 		}
-		return _1.CharActorSetups.Exists((BattleSceneActorSetupInfo battleSceneActorSetupInfo) => battleSceneActorSetupInfo.ActorId == _1 && (battleSceneActorSetupInfo.SetupFlags & 1) != 0);
+		return p1.CharActorSetups.Exists((BattleSceneActorSetupInfo battleSceneActorSetupInfo) => battleSceneActorSetupInfo.ActorId == p2 && (battleSceneActorSetupInfo.SetupFlags & 1) != 0);
 	}
 
-	public static int _0024lnA(this ConfigDataBattleSceneInfo _1, BattleTeamType _1, int _1)
+	public static int _0024bNA(this ConfigDataBattleSceneInfo p1, BattleTeamType p2, int p3)
 	{
-		return _1.CharActorSetups.Find((BattleSceneActorSetupInfo battleSceneActorSetupInfo) => battleSceneActorSetupInfo.TeamType == (int)_1 && battleSceneActorSetupInfo.CharacterId == _1)?.ActorId ?? 0;
+		return p1.CharActorSetups.Find((BattleSceneActorSetupInfo battleSceneActorSetupInfo) => battleSceneActorSetupInfo.TeamType == (int)p2 && battleSceneActorSetupInfo.CharacterId == p3)?.ActorId ?? 0;
 	}
 
-	public static Grid2D _0024LnA(this ConfigDataBattleSceneInfo _1, Grid2D _1)
+	public static Grid2D _0024BNA(this ConfigDataBattleSceneInfo p1, Grid2D p2)
 	{
-		foreach (ConfActorPose attackTeamFormationGrid in _1.AttackTeamFormationGrids)
+		foreach (ConfActorPose attackTeamFormationGrid in p1.AttackTeamFormationGrids)
 		{
-			if (attackTeamFormationGrid.X == _1.m_x && attackTeamFormationGrid.Y == _1.m_y)
+			if (attackTeamFormationGrid.X == p2.m_x && attackTeamFormationGrid.Y == p2.m_y)
 			{
 				return new Grid2D(attackTeamFormationGrid.DirX, attackTeamFormationGrid.DirY);
 			}
 		}
-		foreach (ConfActorPose defendTeamFormationGrid in _1.DefendTeamFormationGrids)
+		foreach (ConfActorPose defendTeamFormationGrid in p1.DefendTeamFormationGrids)
 		{
-			if (defendTeamFormationGrid.X == _1.m_x && defendTeamFormationGrid.Y == _1.m_y)
+			if (defendTeamFormationGrid.X == p2.m_x && defendTeamFormationGrid.Y == p2.m_y)
 			{
 				return new Grid2D(defendTeamFormationGrid.DirX, defendTeamFormationGrid.DirY);
 			}

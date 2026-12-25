@@ -39,22 +39,22 @@ public class PeakArenaBanPickRecord
 
 		public long[] operands;
 
-		public int GetOperandInt(int _1, int _1 = 0)
+		public int GetOperandInt(int p1, int p2 = 0)
 		{
-			if (operands != null && _1 >= 0 && _1 < operands.Length)
+			if (operands != null && p1 >= 0 && p1 < operands.Length)
 			{
-				return (int)operands[_1];
+				return (int)operands[p1];
 			}
-			return _1;
+			return p2;
 		}
 
-		public long GetOperandLong(int _1, long _1 = 0L)
+		public long GetOperandLong(int p1, long p2 = 0L)
 		{
-			if (operands != null && _1 >= 0 && _1 < operands.Length)
+			if (operands != null && p1 >= 0 && p1 < operands.Length)
 			{
-				return operands[_1];
+				return operands[p1];
 			}
-			return _1;
+			return p2;
 		}
 	}
 
@@ -111,17 +111,17 @@ public class PeakArenaBanPickRecord
 		PopulateRound(1);
 	}
 
-	private void PopulateRound(int _1)
+	private void PopulateRound(int p1)
 	{
-		if (rounds != null && rounds.Length > _1)
+		if (rounds != null && rounds.Length > p1)
 		{
-			if (rounds[_1] == null)
+			if (rounds[p1] == null)
 			{
-				rounds[_1] = new RoundInfo();
+				rounds[p1] = new RoundInfo();
 			}
-			RoundInfo roundInfo = rounds[_1];
+			RoundInfo roundInfo = rounds[p1];
 			int num = 0;
-			roundInfo.round = _1;
+			roundInfo.round = p1;
 			roundInfo.instructions = new Instruction[14];
 			roundInfo.instructions[num].opcode = "DF";
 			roundInfo.instructions[num++].operands = new long[1];
@@ -155,7 +155,7 @@ public class PeakArenaBanPickRecord
 			roundInfo.instructions[num++].operands = new long[2] { 9L, 10L };
 			roundInfo.instructions[num].opcode = "RP";
 			roundInfo.instructions[num++].operands = new long[1] { 10L };
-			switch (_1)
+			switch (p1)
 			{
 			case 0:
 				roundInfo.blueWinNum = 0;

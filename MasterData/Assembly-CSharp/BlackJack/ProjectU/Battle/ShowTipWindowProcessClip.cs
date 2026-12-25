@@ -13,7 +13,7 @@ public class ShowTipWindowProcessClip : ActionProcessClip
 			ConfigDataBattleString configDataBattleString = ConfigDataLoader.Instance.GetConfigDataBattleString(actionProcessShowTipWindow.m_battleStringId);
 			if (configDataBattleString != null)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024MGb(configDataBattleString.StringStrKey));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Shb(configDataBattleString.StringStrKey));
 			}
 		}
 		End();

@@ -58,26 +58,26 @@ public class MusicGameDebugUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public MusicGameDebugUIController DrawDebugLine(string _1, Color _1, Transform _1, Vector2 _1)
+	public MusicGameDebugUIController DrawDebugLine(string p1, Color p2, Transform p3, Vector2 p4)
 	{
-		_1 = $"debug${_1}";
-		GameObject gameObject = m_lines.Find((GameObject gameObject2) => gameObject2.name == _1);
+		p1 = $"debug${p1}";
+		GameObject gameObject = m_lines.Find((GameObject gameObject2) => gameObject2.name == p1);
 		if (gameObject == null)
 		{
-			gameObject = new GameObject(_1, typeof(Image));
+			gameObject = new GameObject(p1, typeof(Image));
 			m_lines.Add(gameObject);
 		}
 		Image orAddComponent = gameObject.GetOrAddComponent<Image>();
-		orAddComponent.color = _1;
+		orAddComponent.color = p2;
 		orAddComponent.raycastTarget = false;
 		gameObject.SetActive(value: true);
-		gameObject.transform.SetParent(_1, worldPositionStays: false);
+		gameObject.transform.SetParent(p3, worldPositionStays: false);
 		gameObject.transform.localScale = Vector3.one;
 		RectTransform rectTransform = gameObject.transform as RectTransform;
 		if ((bool)rectTransform)
 		{
 			rectTransform.sizeDelta = new Vector2(2f, 4000f);
-			rectTransform.anchoredPosition = _1;
+			rectTransform.anchoredPosition = p4;
 		}
 		return this;
 	}
@@ -90,14 +90,14 @@ public class MusicGameDebugUIController : UIControllerBase
 		}
 	}
 
-	public void CreateDebugSliderValue(Transform _1)
+	public void CreateDebugSliderValue(Transform p1)
 	{
 		string text = "debug$sliderText";
 		if (m_sliderTextGameObject == null)
 		{
 			m_sliderTextGameObject = new GameObject(text);
 		}
-		m_sliderTextGameObject.transform.SetParent(_1, worldPositionStays: false);
+		m_sliderTextGameObject.transform.SetParent(p1, worldPositionStays: false);
 		m_sliderTextGameObject.transform.localScale = Vector3.one;
 		m_sliderTextGameObject.SetActive(value: true);
 		Text text2 = m_sliderTextGameObject.GetComponent<Text>();
@@ -122,14 +122,14 @@ public class MusicGameDebugUIController : UIControllerBase
 		}
 	}
 
-	public void SetDebugSliderText(string _1)
+	public void SetDebugSliderText(string p1)
 	{
 		if (m_sliderTextGameObject != null)
 		{
 			Text component = m_sliderTextGameObject.GetComponent<Text>();
 			if (component != null)
 			{
-				component.text = _1;
+				component.text = p1;
 			}
 		}
 	}

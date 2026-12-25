@@ -41,26 +41,26 @@ public class SixXuanXuLevelTalismanSlotUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateView(SixXuanXuTalismanSlotViewData _1)
+	public void UpdateView(SixXuanXuTalismanSlotViewData p1)
 	{
-		m_viewData = _1;
-		gameObject.SetActiveSafely(_1 != null);
-		if (_1 != null)
+		m_viewData = p1;
+		gameObject.SetActiveSafely(p1 != null);
+		if (p1 != null)
 		{
-			ConfigDataSixXuanXuTalismanInfo talismanConfig = _1.TalismanConfig;
+			ConfigDataSixXuanXuTalismanInfo talismanConfig = p1.TalismanConfig;
 			bool flag = talismanConfig != null;
-			string text;
-			if (_1.IsUnlocked)
+			string p2;
+			if (p1.IsUnlocked)
 			{
-				text = (flag ? GetQualityStateName(talismanConfig.Rarity) : "None");
+				p2 = (flag ? GetQualityStateName(talismanConfig.Rarity) : "None");
 			}
 			else
 			{
-				text = "Lock";
+				p2 = "Lock";
 			}
 			if (m_stateCtrl != null)
 			{
-				m_stateCtrl.SetToUIStateExtra(text);
+				m_stateCtrl.SetToUIStateExtra(p2);
 			}
 			m_titleText.SetTextSafely(flag ? talismanConfig.Name : string.Empty);
 			m_icon.SetSpriteSafely(flag ? talismanConfig.Icon : string.Empty);
@@ -91,12 +91,12 @@ public class SixXuanXuLevelTalismanSlotUIController : UIControllerBase
 		{
 			return null;
 		}
-		return new UIPlayingEffectInfo(m_stateUnLockAniCtrl, text, false, true);
+		return new UIPlayingEffectInfo(m_stateUnLockAniCtrl, text, p3: false, p4: true);
 	}
 
-	private static string GetQualityStateName(Rarity _1)
+	private static string GetQualityStateName(Rarity p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case Rarity.Rarity_SR:
 			return "SR";
@@ -108,7 +108,7 @@ public class SixXuanXuLevelTalismanSlotUIController : UIControllerBase
 		}
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (m_viewData != null && EventOnClick != null)
 		{

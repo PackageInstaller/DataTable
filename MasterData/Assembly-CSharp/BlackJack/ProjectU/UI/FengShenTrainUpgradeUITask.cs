@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FengShenTrainUpgradeUITask(string _1) : UITask(_1)
+public class FengShenTrainUpgradeUITask(string p1) : UITask(p1)
 {
 	private FengShenTrainUpgradeUIController m_mainCtrl;
 
@@ -56,27 +56,27 @@ public class FengShenTrainUpgradeUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
 		if (FengShenGameUtil.CanOpen())
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FengShenTrainUpgradeUITask).Name);
-			UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+			UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(FengShenTrainUpgradeUITask).Name);
+			UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -111,7 +111,7 @@ public class FengShenTrainUpgradeUITask(string _1) : UITask(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_roundInfo = GameStaticVar.gamePlayer._0024jwd();
+			m_roundInfo = GameStaticVar.gamePlayer._0024lxd();
 		}
 	}
 
@@ -120,40 +120,40 @@ public class FengShenTrainUpgradeUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdatePanel(m_roundInfo.TrainingInfo, m_roundInfo.Gold);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnResultBackButtonClick(UIControllerBase _1)
+	private void OnResultBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_resultCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_resultCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			StartUpdatePipeLine();
 			SceneManager.Instance.PopLayer(m_layerArray[1]);
 		});
 	}
 
-	private void OnLevelUpButtonClick(int _1)
+	private void OnLevelUpButtonClick(int p1)
 	{
 		if (!FengShenGameUtil.CanOpen())
 		{
 			return;
 		}
-		ConfigDataFengShenTrainingInstructionInfo instructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(_1);
+		ConfigDataFengShenTrainingInstructionInfo instructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(p1);
 		if (instructionInfo == null || m_roundInfo.Gold < instructionInfo.UpgradeCostGold)
 		{
 			return;
 		}
-		FengShenTrainingInstructionUpgradeNetTask fengShenTrainingInstructionUpgradeNetTask = new FengShenTrainingInstructionUpgradeNetTask(_1);
+		FengShenTrainingInstructionUpgradeNetTask fengShenTrainingInstructionUpgradeNetTask = new FengShenTrainingInstructionUpgradeNetTask(p1);
 		fengShenTrainingInstructionUpgradeNetTask.EventOnStop += (Task task) =>
 		{
 			FengShenTrainingInstructionUpgradeNetTask fengShenTrainingInstructionUpgradeNetTask2 = task as FengShenTrainingInstructionUpgradeNetTask;
@@ -165,16 +165,16 @@ public class FengShenTrainUpgradeUITask(string _1) : UITask(_1)
 			else
 			{
 				SceneManager.Instance.PushLayer(m_layerArray[1]);
-				m_resultCtrl.UpdatePanel(_1, instructionInfo.NextLevel);
-				PlayUIProcess(m_resultCtrl.GetShowOrCloseUIProcess(_1: true));
+				m_resultCtrl.UpdatePanel(p1, instructionInfo.NextLevel);
+				PlayUIProcess(m_resultCtrl.GetShowOrCloseUIProcess(p1: true));
 			}
 		};
 		fengShenTrainingInstructionUpgradeNetTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()

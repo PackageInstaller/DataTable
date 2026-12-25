@@ -4,71 +4,71 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IWorldMapDataContainerBase
 {
-	void _0024vAE(WorldMapDataSectionBase _1);
+	void _0024kcE(WorldMapDataSectionBase p1);
 
-	int _0024VAE(int _1);
+	int _0024KcE(int p1);
 
-	void _0024wAE(int _1);
+	void _0024lcE(int p1);
 
-	int _0024WAE();
+	int _0024LcE();
 
-	void _0024xAE(int _1);
+	void _0024mcE(int p1);
 
-	int _0024XAE(int _1);
+	int _0024McE(int p1);
 
-	bool _0024yAE(int _1);
+	bool _0024ncE(int p1);
 
-	void _0024YAE(int _1);
+	void _0024NcE(int p1);
 
-	void _0024zAE(int _1);
+	void _0024ocE(int p1);
 
-	Dictionary<int, WayPointChapterInfo> _0024ZAE();
+	Dictionary<int, WayPointChapterInfo> _0024OcE();
 
-	void _0024abE(int _1);
+	void _0024pcE(int p1);
 
-	WayPointChapterInfo _0024AbE(int _1);
+	WayPointChapterInfo _0024PcE(int p1);
 
-	List<int> _0024bbE();
+	List<int> _0024qcE();
 
-	WorldWayPointEventInfo _0024BbE(int _1);
+	WorldWayPointEventInfo _0024QcE(int p1);
 
-	Dictionary<int, WorldWayPointEventInfo> _0024cbE();
+	Dictionary<int, WorldWayPointEventInfo> _0024rcE();
 
-	void _0024CbE(int _1);
+	void _0024RcE(int p1);
 
-	void _0024dbE();
+	void _0024scE();
 
-	WorldInfo _0024DbE(int _1);
+	WorldInfo _0024ScE(int p1);
 
-	Dictionary<int, WorldInfo> _0024ebE();
+	Dictionary<int, WorldInfo> _0024tcE();
 
-	void _0024EbE(WorldInfo _1);
+	void _0024TcE(WorldInfo p1);
 
-	void _0024fbE(int _1);
+	void _0024ucE(int p1);
 
-	void _0024FbE(int _1);
+	void _0024UcE(int p1);
 
-	void _0024gbE(RandomEvent _1);
+	void _0024vcE(RandomEvent p1);
 
-	RandomEvent _0024GbE(int _1, int _1);
+	RandomEvent _0024VcE(int p1, int p2);
 
-	List<RandomEvent> _0024hbE();
+	List<RandomEvent> _0024wcE();
 
-	void _0024HbE();
+	void _0024WcE();
 
-	void _0024ibE(List<ushort> _1);
+	void _0024xcE(List<ushort> p1);
 
-	List<ushort> _0024IbE();
+	List<ushort> _0024XcE();
 
-	void _0024jbE(ushort _1);
+	void _0024ycE(ushort p1);
 
-	int _0024JbE();
+	int _0024YcE();
 
-	int _0024kbE(RandomEventGroupType _1);
+	int _0024zcE(RandomEventGroupType p1);
 
-	void _0024KbE(int _1);
+	void _0024ZcE(int p1);
 
-	int _0024lbE(int _1);
+	int _0024aCE(int p1);
 
-	void _0024LbE(int _1, int _1);
+	void _0024ACE(int p1, int p2);
 }

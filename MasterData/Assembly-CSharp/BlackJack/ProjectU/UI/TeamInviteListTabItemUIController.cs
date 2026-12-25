@@ -29,16 +29,16 @@ public class TeamInviteListTabItemUIController : LockableToggleUIController
 		isLocked = false;
 	}
 
-	protected override void OnViewChanged(bool _1, bool _1)
+	protected override void OnViewChanged(bool p1, bool p2)
 	{
-		EState eState = (_1 ? EState.Disable : ((!_1) ? EState.Off : EState.On));
-		string stateName = GetStateName(eState);
-		m_mainStateCtrl.SetToUIStateExtra(stateName, false, false);
+		EState p3 = (p2 ? EState.Disable : ((!p1) ? EState.Off : EState.On));
+		string stateName = GetStateName(p3);
+		m_mainStateCtrl.SetToUIStateExtra(stateName, p2: false, p3: false);
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.On => "On", 
 			EState.Off => "Off", 

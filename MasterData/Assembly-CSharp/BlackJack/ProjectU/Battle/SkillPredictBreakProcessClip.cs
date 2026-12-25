@@ -13,7 +13,7 @@ public class SkillPredictBreakProcessClip : ActionProcessClip
 		}
 		Debug.LogError("技能预警打断：" + actionProcessSkillPredictBreak.m_skillPredictInfoId);
 		Singleton<BattlePredictManager>.Instance.RemovePredictEffect(actionProcessSkillPredictBreak.m_skillPredictInfoId);
-		Singleton<EventManager>.Instance._0024WNb(EventID.BattleEvent_BossSkillWarning, actionProcessSkillPredictBreak.m_skillPredictInfoId, _1: false, string.Empty);
+		Singleton<EventManager>.Instance._0024COb(EventID.BattleEvent_BossSkillWarning, actionProcessSkillPredictBreak.m_skillPredictInfoId, p3: false, string.Empty);
 		End();
 	}
 }

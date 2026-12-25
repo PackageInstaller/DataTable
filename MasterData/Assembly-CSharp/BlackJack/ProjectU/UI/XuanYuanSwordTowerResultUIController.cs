@@ -66,12 +66,12 @@ public class XuanYuanSwordTowerResultUIController : UIControllerBase
 		int curTalentPoint = XuanYuanSwordTowerClimbData.Instance.CurTalentPoint;
 		if (curUnlockDifficulty <= lastUnlockDifficulty)
 		{
-			m_unLockLevelRoot.SetActiveSafely(_1: false);
+			m_unLockLevelRoot.SetActiveSafely(p2: false);
 		}
 		else
 		{
 			m_unlockLevelText.text = curUnlockDifficulty.ToString();
-			m_unLockLevelRoot.SetActiveSafely(_1: true);
+			m_unLockLevelRoot.SetActiveSafely(p2: true);
 		}
 		ClimbTowerSingleGameInfo lastGameInfo = XuanYuanSwordTowerClimbData.Instance.LastGameInfo;
 		if (lastGameInfo != null)
@@ -112,34 +112,34 @@ public class XuanYuanSwordTowerResultUIController : UIControllerBase
 		m_mainStateCtrl.SetToUIStateExtra(flag ? "ShowSuccess" : "ShowDefeat");
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void OnItemGroupInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemGroupInit(GameObjectPool.PoolObjHolder p1)
 	{
-		XuanYuanSwordTowerResultItemGroupUIController xuanYuanSwordTowerResultItemGroupUIController = GameObjectUtility.AddControllerToGameObject<XuanYuanSwordTowerResultItemGroupUIController>(_1.obj);
-		_1.AddComponent(xuanYuanSwordTowerResultItemGroupUIController);
+		XuanYuanSwordTowerResultItemGroupUIController p2 = GameObjectUtility.AddControllerToGameObject<XuanYuanSwordTowerResultItemGroupUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(_1.obj);
+		CommonItemIconUIController commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(p1.obj);
 		commonItemIconUIController.RegisterDefaultItemClick();
-		_1.AddComponent(commonItemIconUIController);
+		p1.AddComponent(commonItemIconUIController);
 	}
 
-	private void OnSimpleInit(GameObjectPool.PoolObjHolder _1)
+	private void OnSimpleInit(GameObjectPool.PoolObjHolder p1)
 	{
-		XuanYuanSwordTowerResultItemUIController xuanYuanSwordTowerResultItemUIController = GameObjectUtility.AddControllerToGameObject<XuanYuanSwordTowerResultItemUIController>(_1.obj);
-		_1.AddComponent(xuanYuanSwordTowerResultItemUIController);
+		XuanYuanSwordTowerResultItemUIController p2 = GameObjectUtility.AddControllerToGameObject<XuanYuanSwordTowerResultItemUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
 	private void OnCloseBtnClicked()
@@ -150,13 +150,13 @@ public class XuanYuanSwordTowerResultUIController : UIControllerBase
 		}
 	}
 
-	private List<ItemInfo> GetItemInfoList(int _1, Dictionary<int, int> _1)
+	private List<ItemInfo> GetItemInfoList(int p1, Dictionary<int, int> p2)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
-		ConfigDataClimbTowerGameInfo configDataClimbTowerGameInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(_1);
+		ConfigDataClimbTowerGameInfo configDataClimbTowerGameInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(p1);
 		if (configDataClimbTowerGameInfo != null)
 		{
-			foreach (KeyValuePair<int, int> item2 in _1)
+			foreach (KeyValuePair<int, int> item2 in p2)
 			{
 				int key = item2.Key;
 				int value = item2.Value;

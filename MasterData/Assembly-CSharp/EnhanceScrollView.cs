@@ -80,9 +80,9 @@ public class EnhanceScrollView : MonoBehaviour
 
 	public static EnhanceScrollView GetInstance => instance;
 
-	public void EnableDrag(bool _1)
+	public void EnableDrag(bool p1)
 	{
-		if (!_1 && dragController != null)
+		if (!p1 && dragController != null)
 		{
 			dragController.enabled = false;
 		}
@@ -102,10 +102,10 @@ public class EnhanceScrollView : MonoBehaviour
 	{
 	}
 
-	public void Initlize(int _1)
+	public void Initlize(int p1)
 	{
 		m_isInit = true;
-		startCenterIndex = _1;
+		startCenterIndex = p1;
 		canChangeItem = true;
 		int count = listEnhanceItems.Count;
 		dFactor = ((!m_isFixFactor) ? ((float)Mathf.RoundToInt(1f / (float)count * 10000f) * 0.0001f) : dFactor);
@@ -121,7 +121,7 @@ public class EnhanceScrollView : MonoBehaviour
 			{
 				listEnhanceItems.get_Item(num2).CurveOffSetIndex = num2;
 				listEnhanceItems.get_Item(num2).CenterOffSet = dFactor * (float)(mCenterIndex - num);
-				listEnhanceItems.get_Item(num2).SetSelectState(_1: false);
+				listEnhanceItems.get_Item(num2).SetSelectState(p1: false);
 				UDragEnhanceView component = listEnhanceItems.get_Item(num2).gameObject.GetComponent<UDragEnhanceView>();
 				if (component != null)
 				{
@@ -148,25 +148,25 @@ public class EnhanceScrollView : MonoBehaviour
 		curCenterItem = listEnhanceItems.get_Item(startCenterIndex);
 		curHorizontalValue = 0.5f - curCenterItem.CenterOffSet;
 		LerpTweenToTarget(0f, curHorizontalValue);
-		EnableDrag(_1: true);
+		EnableDrag(p1: true);
 	}
 
-	private void LerpTweenToTarget(float _1, float _1, bool _1 = false)
+	private void LerpTweenToTarget(float p1, float p2, bool p3 = false)
 	{
-		if (!_1)
+		if (!p3)
 		{
 			SortEnhanceItem();
-			originHorizontalValue = _1;
-			UpdateEnhanceScrollView(_1);
+			originHorizontalValue = p2;
+			UpdateEnhanceScrollView(p2);
 			OnTweenOver();
 		}
 		else
 		{
-			originHorizontalValue = _1;
-			curHorizontalValue = _1;
+			originHorizontalValue = p1;
+			curHorizontalValue = p2;
 			mCurrentDuration = 0f;
 		}
-		enableLerpTween = _1;
+		enableLerpTween = p3;
 	}
 
 	public void DisableLerpTween()
@@ -174,27 +174,27 @@ public class EnhanceScrollView : MonoBehaviour
 		enableLerpTween = false;
 	}
 
-	public void UpdateEnhanceScrollView(float _1)
+	public void UpdateEnhanceScrollView(float p1)
 	{
 		for (int i = 0; i < listEnhanceItems.Count; i++)
 		{
 			EnhanceItem enhanceItem = listEnhanceItems.get_Item(i);
-			float xPosValue = GetXPosValue(_1, enhanceItem.CenterOffSet);
-			float scaleValue = GetScaleValue(_1, enhanceItem.CenterOffSet);
-			float num = depthCurve.Evaluate(_1 + enhanceItem.CenterOffSet);
+			float xPosValue = GetXPosValue(p1, enhanceItem.CenterOffSet);
+			float scaleValue = GetScaleValue(p1, enhanceItem.CenterOffSet);
+			float p2 = depthCurve.Evaluate(p1 + enhanceItem.CenterOffSet);
 			if (enableAlphaCurve)
 			{
-				float alphaValue = GetAlphaValue(_1, enhanceItem.CenterOffSet);
+				float alphaValue = GetAlphaValue(p1, enhanceItem.CenterOffSet);
 				enhanceItem.SetAlpha(alphaValue);
 			}
-			enhanceItem.UpdateScrollViewItems(xPosValue, num, depthFactor, listEnhanceItems.Count, yFixedPositionValue, scaleValue);
+			enhanceItem.UpdateScrollViewItems(xPosValue, p2, depthFactor, listEnhanceItems.Count, yFixedPositionValue, scaleValue);
 		}
 		List<EnhanceItem> list = new List<EnhanceItem>();
 		list.AddRange(listEnhanceItems);
-		list.Sort((EnhanceItem enhanceItem3, EnhanceItem enhanceItem2) => depthCurve.Evaluate(_1 + enhanceItem2.CenterOffSet).CompareTo(depthCurve.Evaluate(_1 + enhanceItem3.CenterOffSet)));
-		for (int num2 = 0; num2 < list.Count; num2++)
+		list.Sort((EnhanceItem enhanceItem3, EnhanceItem enhanceItem2) => depthCurve.Evaluate(p1 + enhanceItem2.CenterOffSet).CompareTo(depthCurve.Evaluate(p1 + enhanceItem3.CenterOffSet)));
+		for (int num = 0; num < list.Count; num++)
 		{
-			list.get_Item(num2).transform.SetSiblingIndex(0);
+			list.get_Item(num).transform.SetSiblingIndex(0);
 		}
 	}
 
@@ -219,8 +219,8 @@ public class EnhanceScrollView : MonoBehaviour
 			mCurrentDuration = lerpDuration;
 		}
 		float t = mCurrentDuration / lerpDuration;
-		float num = Mathf.Lerp(originHorizontalValue, curHorizontalValue, t);
-		UpdateEnhanceScrollView(num);
+		float p = Mathf.Lerp(originHorizontalValue, curHorizontalValue, t);
+		UpdateEnhanceScrollView(p);
 		if (mCurrentDuration >= lerpDuration)
 		{
 			canChangeItem = true;
@@ -236,41 +236,41 @@ public class EnhanceScrollView : MonoBehaviour
 			EnhanceItem enhanceItem = listEnhanceItems.get_Item(i);
 			if (enhanceItem != curCenterItem)
 			{
-				enhanceItem.SetSelectState(_1: false);
+				enhanceItem.SetSelectState(p1: false);
 			}
 		}
 		if (curCenterItem != null)
 		{
-			curCenterItem.SetSelectState(_1: true);
+			curCenterItem.SetSelectState(p1: true);
 		}
 	}
 
-	private float GetScaleValue(float _1, float _1)
+	private float GetScaleValue(float p1, float p2)
 	{
-		return scaleCurve.Evaluate(_1 + _1);
+		return scaleCurve.Evaluate(p1 + p2);
 	}
 
-	private float GetAlphaValue(float _1, float _1)
+	private float GetAlphaValue(float p1, float p2)
 	{
-		return alphaCurve.Evaluate(_1 + _1);
+		return alphaCurve.Evaluate(p1 + p2);
 	}
 
-	private float GetXPosValue(float _1, float _1)
+	private float GetXPosValue(float p1, float p2)
 	{
-		return positionCurve.Evaluate(_1 + _1) * totalHorizontalWidth - totalHorizontalWidth / 2f;
+		return positionCurve.Evaluate(p1 + p2) * totalHorizontalWidth - totalHorizontalWidth / 2f;
 	}
 
-	private int GetMoveCurveFactorCount(EnhanceItem _1, EnhanceItem _1)
+	private int GetMoveCurveFactorCount(EnhanceItem p1, EnhanceItem p2)
 	{
 		SortEnhanceItem();
-		return Mathf.Abs(Mathf.Abs(_1.RealIndex) - Mathf.Abs(_1.RealIndex));
+		return Mathf.Abs(Mathf.Abs(p2.RealIndex) - Mathf.Abs(p1.RealIndex));
 	}
 
-	public EnhanceItem GetItemByRealIndex(int _1)
+	public EnhanceItem GetItemByRealIndex(int p1)
 	{
 		for (int i = 0; i < listEnhanceItems.Count; i++)
 		{
-			if (i == _1)
+			if (i == p1)
 			{
 				return listEnhanceItems.get_Item(i);
 			}
@@ -278,9 +278,9 @@ public class EnhanceScrollView : MonoBehaviour
 		return null;
 	}
 
-	public static int SortPosition(EnhanceItem _1, EnhanceItem _1)
+	public static int SortPosition(EnhanceItem p1, EnhanceItem p2)
 	{
-		return _1.transform.localPosition.x.CompareTo(_1.transform.localPosition.x);
+		return p1.transform.localPosition.x.CompareTo(p2.transform.localPosition.x);
 	}
 
 	private void SortEnhanceItem()
@@ -292,24 +292,24 @@ public class EnhanceScrollView : MonoBehaviour
 		}
 	}
 
-	public void SetHorizontalTargetItemIndex(EnhanceItem _1)
+	public void SetHorizontalTargetItemIndex(EnhanceItem p1)
 	{
-		if (canChangeItem && !(curCenterItem == _1))
+		if (canChangeItem && !(curCenterItem == p1))
 		{
 			canChangeItem = false;
 			preCenterItem = curCenterItem;
-			curCenterItem = _1;
+			curCenterItem = p1;
 			float num = positionCurve.Evaluate(0.5f) * totalHorizontalWidth - totalHorizontalWidth / 2f;
 			bool flag = false;
-			if (_1.transform.localPosition.x > num)
+			if (p1.transform.localPosition.x > num)
 			{
 				flag = true;
 			}
-			int moveCurveFactorCount = GetMoveCurveFactorCount(preCenterItem, _1);
+			int moveCurveFactorCount = GetMoveCurveFactorCount(preCenterItem, p1);
 			float num2 = 0f;
 			num2 = ((!flag) ? (dFactor * (float)moveCurveFactorCount) : ((0f - dFactor) * (float)moveCurveFactorCount));
-			float num3 = curHorizontalValue;
-			LerpTweenToTarget(num3, curHorizontalValue + num2, _1: true);
+			float p2 = curHorizontalValue;
+			LerpTweenToTarget(p2, curHorizontalValue + num2, p3: true);
 		}
 	}
 
@@ -344,13 +344,13 @@ public class EnhanceScrollView : MonoBehaviour
 		preCenterItem = curCenterItem;
 	}
 
-	public void OnDragEnhanceViewMove(Vector2 _1)
+	public void OnDragEnhanceViewMove(Vector2 p1)
 	{
-		if (!(Mathf.Abs(_1.x) > 0f))
+		if (!(Mathf.Abs(p1.x) > 0f))
 		{
 			return;
 		}
-		curHorizontalValue += _1.x * factor;
+		curHorizontalValue += p1.x * factor;
 		if (!isRepeat)
 		{
 			if (curHorizontalValue > m_maxVerticalValue + m_intervalVerticalValue)
@@ -394,7 +394,7 @@ public class EnhanceScrollView : MonoBehaviour
 			}
 		}
 		curCenterItem = listEnhanceItems.get_Item(index);
-		LerpTweenToTarget(originHorizontalValue, num3, _1: true);
+		LerpTweenToTarget(originHorizontalValue, num3, p3: true);
 		canChangeItem = false;
 	}
 }

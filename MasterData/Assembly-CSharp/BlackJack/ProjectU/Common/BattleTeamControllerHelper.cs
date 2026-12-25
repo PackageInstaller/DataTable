@@ -8,12 +8,12 @@ public class BattleTeamControllerHelper
 
 	public const int RealPlayerControllerCountMaxOfSingleSide = 3;
 
-	public static ControllerId _0024Beb(BattleCamp _1, int _1)
+	public static ControllerId _0024hEb(BattleCamp p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case BattleCamp.Attack:
-			switch (_1)
+			switch (p2)
 			{
 			case 0:
 				return ControllerId.ControllerId_AttackPlayer0;
@@ -24,7 +24,7 @@ public class BattleTeamControllerHelper
 			}
 			break;
 		case BattleCamp.Defend:
-			switch (_1)
+			switch (p2)
 			{
 			case 0:
 				return ControllerId.ControllerId_DefendPlayer0;

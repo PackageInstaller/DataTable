@@ -206,7 +206,7 @@ public sealed class ConfigDataPetInfo : IMessage<ConfigDataPetInfo>, IMessage, I
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -221,7 +221,7 @@ public sealed class ConfigDataPetInfo : IMessage<ConfigDataPetInfo>, IMessage, I
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPetInfo()
@@ -229,22 +229,22 @@ public sealed class ConfigDataPetInfo : IMessage<ConfigDataPetInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPetInfo(ConfigDataPetInfo _1)
+	public ConfigDataPetInfo(ConfigDataPetInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Icon_ = _1.Icon_;
-		Image_ = _1.Image_;
-		Mode_ = _1.Mode_;
-		ModelScale_ = _1.ModelScale_;
-		Rarity_ = _1.Rarity_;
-		Platform_ = _1.Platform_.Clone();
-		ModelStagePosPoint_ = _1.ModelStagePosPoint_;
-		StageShowShadow_ = _1.StageShowShadow_;
-		IsHide_ = _1.IsHide_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Icon_ = p1.Icon_;
+		Image_ = p1.Image_;
+		Mode_ = p1.Mode_;
+		ModelScale_ = p1.ModelScale_;
+		Rarity_ = p1.Rarity_;
+		Platform_ = p1.Platform_.Clone();
+		ModelStagePosPoint_ = p1.ModelStagePosPoint_;
+		StageShowShadow_ = p1.StageShowShadow_;
+		IsHide_ = p1.IsHide_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -254,71 +254,71 @@ public sealed class ConfigDataPetInfo : IMessage<ConfigDataPetInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPetInfo);
+		return Equals(p1 as ConfigDataPetInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPetInfo _1)
+	public bool Equals(ConfigDataPetInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (Image != _1.Image)
+		if (Image != p1.Image)
 		{
 			return false;
 		}
-		if (Mode != _1.Mode)
+		if (Mode != p1.Mode)
 		{
 			return false;
 		}
-		if (ModelScale != _1.ModelScale)
+		if (ModelScale != p1.ModelScale)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (!Platform_.Equals(_1.Platform_))
+		if (!Platform_.Equals(p1.Platform_))
 		{
 			return false;
 		}
-		if (ModelStagePosPoint != _1.ModelStagePosPoint)
+		if (ModelStagePosPoint != p1.ModelStagePosPoint)
 		{
 			return false;
 		}
-		if (StageShowShadow != _1.StageShowShadow)
+		if (StageShowShadow != p1.StageShowShadow)
 		{
 			return false;
 		}
-		if (IsHide != _1.IsHide)
+		if (IsHide != p1.IsHide)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -384,67 +384,67 @@ public sealed class ConfigDataPetInfo : IMessage<ConfigDataPetInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(26);
+			p1.WriteString(Icon);
 		}
 		if (Image.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Image);
+			p1.WriteRawTag(34);
+			p1.WriteString(Image);
 		}
 		if (Mode.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Mode);
+			p1.WriteRawTag(42);
+			p1.WriteString(Mode);
 		}
 		if (ModelScale != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ModelScale);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ModelScale);
 		}
 		if (Rarity != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Rarity);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Rarity);
 		}
-		Platform_.WriteTo(_1, _repeated_Platform_codec);
+		Platform_.WriteTo(p1, _repeated_Platform_codec);
 		if (ModelStagePosPoint.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(ModelStagePosPoint);
+			p1.WriteRawTag(74);
+			p1.WriteString(ModelStagePosPoint);
 		}
 		if (StageShowShadow)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteBool(StageShowShadow);
+			p1.WriteRawTag(80);
+			p1.WriteBool(StageShowShadow);
 		}
 		if (IsHide)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteBool(IsHide);
+			p1.WriteRawTag(88);
+			p1.WriteBool(IsHide);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -505,40 +505,40 @@ public sealed class ConfigDataPetInfo : IMessage<ConfigDataPetInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPetInfo _1)
+	public void MergeFrom(ConfigDataPetInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.Image.Length != 0)
+		if (p1.Image.Length != 0)
 		{
-			Image = _1.Image;
+			Image = p1.Image;
 		}
-		if (_1.Mode.Length != 0)
+		if (p1.Mode.Length != 0)
 		{
-			Mode = _1.Mode;
+			Mode = p1.Mode;
 		}
-		if (_1.ModelScale != 0)
+		if (p1.ModelScale != 0)
 		{
-			ModelScale = _1.ModelScale;
+			ModelScale = p1.ModelScale;
 		}
-		if (_1.Rarity != 0)
+		if (p1.Rarity != 0)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
 		if (Platform_ == CommonFields.DefaultStrings)
 		{
 			Platform_ = CommonFields.TempStrings;
-			Platform_.Add(_1.Platform_);
+			Platform_.Add(p1.Platform_);
 			if (Platform_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -550,65 +550,65 @@ public sealed class ConfigDataPetInfo : IMessage<ConfigDataPetInfo>, IMessage, I
 		}
 		else
 		{
-			Platform_.Add(_1.Platform_);
+			Platform_.Add(p1.Platform_);
 		}
-		if (_1.ModelStagePosPoint.Length != 0)
+		if (p1.ModelStagePosPoint.Length != 0)
 		{
-			ModelStagePosPoint = _1.ModelStagePosPoint;
+			ModelStagePosPoint = p1.ModelStagePosPoint;
 		}
-		if (_1.StageShowShadow)
+		if (p1.StageShowShadow)
 		{
-			StageShowShadow = _1.StageShowShadow;
+			StageShowShadow = p1.StageShowShadow;
 		}
-		if (_1.IsHide)
+		if (p1.IsHide)
 		{
-			IsHide = _1.IsHide;
+			IsHide = p1.IsHide;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				Image = string.Intern(_1.ReadString());
+				Image = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				Mode = string.Intern(_1.ReadString());
+				Mode = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				ModelScale = _1.ReadInt32();
+				ModelScale = p1.ReadInt32();
 				break;
 			case 56u:
-				Rarity = _1.ReadInt32();
+				Rarity = p1.ReadInt32();
 				break;
 			case 66u:
 				if (Platform_ == CommonFields.DefaultStrings)
 				{
 					Platform_ = CommonFields.TempStrings;
-					Platform_.AddEntriesFrom(_1, _repeated_Platform_codec);
+					Platform_.AddEntriesFrom(p1, _repeated_Platform_codec);
 					if (Platform_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -620,23 +620,23 @@ public sealed class ConfigDataPetInfo : IMessage<ConfigDataPetInfo>, IMessage, I
 				}
 				else
 				{
-					Platform_.AddEntriesFrom(_1, _repeated_Platform_codec);
+					Platform_.AddEntriesFrom(p1, _repeated_Platform_codec);
 				}
 				break;
 			case 74u:
-				ModelStagePosPoint = string.Intern(_1.ReadString());
+				ModelStagePosPoint = string.Intern(p1.ReadString());
 				break;
 			case 80u:
-				StageShowShadow = _1.ReadBool();
+				StageShowShadow = p1.ReadBool();
 				break;
 			case 88u:
-				IsHide = _1.ReadBool();
+				IsHide = p1.ReadBool();
 				break;
 			case 98u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

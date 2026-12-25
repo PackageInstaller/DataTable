@@ -61,37 +61,37 @@ public class CrosswordDicItemUIController : UIControllerBase
 		m_dragCtrl.InitDragEvent(OnButtonDragStart, OnButtonDragging, OnButtonDragEnd, OnButtonClick);
 	}
 
-	public void Init(int _1, int _1, bool _1)
+	public void Init(int p1, int p2, bool p3)
 	{
-		m_wordId = _1;
-		m_index = _1;
-		m_unlock = _1;
-		ConfigDataCrosswordDictionaryInfo configDataCrosswordDictionaryInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordDictionaryInfo(_1);
+		m_wordId = p1;
+		m_index = p2;
+		m_unlock = p3;
+		ConfigDataCrosswordDictionaryInfo configDataCrosswordDictionaryInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordDictionaryInfo(p1);
 		if (configDataCrosswordDictionaryInfo != null)
 		{
 			m_text.SetTextSafely(configDataCrosswordDictionaryInfo.WordStr);
 		}
 	}
 
-	public void UpdateItem(bool _1, bool _1, bool _1, bool _1)
+	public void UpdateItem(bool p1, bool p2, bool p3, bool p4)
 	{
 		if (!m_unlock)
 		{
 			m_stateCtrl.SetToUIStateExtra("LockedFont");
 		}
-		else if (_1)
+		else if (p2)
 		{
 			m_stateCtrl.SetToUIStateExtra("SelectFont");
 		}
-		else if (_1)
+		else if (p3)
 		{
 			m_stateCtrl.SetToUIStateExtra("RightFont");
 		}
-		else if (_1)
+		else if (p4)
 		{
 			m_stateCtrl.SetToUIStateExtra("LockFont");
 		}
-		else if (_1)
+		else if (p1)
 		{
 			m_stateCtrl.SetToUIStateExtra("UsedFont");
 		}
@@ -117,19 +117,19 @@ public class CrosswordDicItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnButtonDragging(Vector2 _1)
+	private void OnButtonDragging(Vector2 p1)
 	{
 		if (EventOnItemDragging != null)
 		{
-			EventOnItemDragging(_1);
+			EventOnItemDragging(p1);
 		}
 	}
 
-	private void OnButtonDragEnd(Vector2 _1)
+	private void OnButtonDragEnd(Vector2 p1)
 	{
 		if (EventOnItemDragEnd != null)
 		{
-			EventOnItemDragEnd(_1);
+			EventOnItemDragEnd(p1);
 		}
 	}
 }

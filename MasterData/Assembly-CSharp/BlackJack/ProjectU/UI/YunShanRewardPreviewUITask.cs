@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class YunShanRewardPreviewUITask(string _1) : UITask(typeof(YunShanRewardPreviewUITask).Name)
+public class YunShanRewardPreviewUITask(string p1) : UITask(typeof(YunShanRewardPreviewUITask).Name)
 {
 	private List<ItemInfo> m_rewardList;
 
@@ -44,13 +44,13 @@ public class YunShanRewardPreviewUITask(string _1) : UITask(typeof(YunShanReward
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static YunShanRewardPreviewUITask StartUITask(UIIntent _1, int _1, Action _1 = null)
+	public static YunShanRewardPreviewUITask StartUITask(UIIntent p1, int p2, Action p3 = null)
 	{
 		if (!YunShanBigMapUIUtil.IsYunShanOpen())
 		{
 			return null;
 		}
-		ConfigDataYunShanAreaInfo configDataYunShanAreaInfo = ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(_1);
+		ConfigDataYunShanAreaInfo configDataYunShanAreaInfo = ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(p2);
 		if (configDataYunShanAreaInfo == null)
 		{
 			return null;
@@ -61,10 +61,10 @@ public class YunShanRewardPreviewUITask(string _1) : UITask(typeof(YunShanReward
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(YunShanRewardPreviewUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(YunShanRewardPreviewUITask).Name);
 		uIIntentReturnable.SetParam(Paramkey_RewardList, list);
-		uIIntentReturnable.SetParam(Paramkey_CloseAction, _1);
-		YunShanRewardPreviewUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as YunShanRewardPreviewUITask;
+		uIIntentReturnable.SetParam(Paramkey_CloseAction, p3);
+		YunShanRewardPreviewUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as YunShanRewardPreviewUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start YunShanRewardPreviewUITask failed.");
@@ -72,11 +72,11 @@ public class YunShanRewardPreviewUITask(string _1) : UITask(typeof(YunShanReward
 		return obj;
 	}
 
-	public static YunShanRewardPreviewUITask StartUITask(UIIntent _1, List<ItemInfo> _1)
+	public static YunShanRewardPreviewUITask StartUITask(UIIntent p1, List<ItemInfo> p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(YunShanRewardPreviewUITask).Name);
-		uIIntentReturnable.SetParam(Paramkey_RewardList, _1);
-		YunShanRewardPreviewUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as YunShanRewardPreviewUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(YunShanRewardPreviewUITask).Name);
+		uIIntentReturnable.SetParam(Paramkey_RewardList, p2);
+		YunShanRewardPreviewUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as YunShanRewardPreviewUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start YunShanRewardPreviewUITask failed.");
@@ -84,21 +84,21 @@ public class YunShanRewardPreviewUITask(string _1) : UITask(typeof(YunShanReward
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -153,14 +153,14 @@ public class YunShanRewardPreviewUITask(string _1) : UITask(typeof(YunShanReward
 		m_mainCtrl.UpdatePanel(m_rewardList);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("YunShanRewardPreviewUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -175,10 +175,10 @@ public class YunShanRewardPreviewUITask(string _1) : UITask(typeof(YunShanReward
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
 		m_closeAction = null;
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_rewardList = uIIntentCustom.GetClassParam<List<ItemInfo>>(Paramkey_RewardList);
 			m_closeAction = uIIntentCustom.GetClassParam<Action>(Paramkey_CloseAction);

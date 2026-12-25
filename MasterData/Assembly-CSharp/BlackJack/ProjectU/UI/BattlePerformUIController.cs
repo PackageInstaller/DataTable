@@ -31,19 +31,21 @@ public class BattlePerformUIController : UIControllerBase
 	[AutoBind("./SceneDamageRoot", AutoBindAttribute.InitState.NotInit, false)]
 	protected GameObject m_sceneDamageRoot;
 
+	public Transform ScreenEffectRoot => m_screenEffectRoot;
+
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
 		m_battleSceneBloodUIController = GameObjectUtility.AddControllerToGameObject<BattleSceneBloodUIController>(m_sceneBloodRoot);
 		m_announceUIController = GameObjectUtility.AddControllerToGameObject<BattleSceneSkillAnnounceUIController>(m_headAnnounceRoot);
 		m_sceneDamageUIController = GameObjectUtility.AddControllerToGameObject<BattleSceneBloodDamageUIController>(m_sceneDamageRoot);
-		Singleton<EventManager>.Instance._0024QNb<ActorDamageParam>(EventID.SceneBloodValueChange, EventOnSceneBloodChange);
+		Singleton<EventManager>.Instance._0024Wob<ActorDamageParam>(EventID.SceneBloodValueChange, EventOnSceneBloodChange);
 	}
 
 	public override void Clear()
 	{
 		base.Clear();
-		Singleton<EventManager>.Instance._0024tNb<ActorDamageParam>(EventID.SceneBloodValueChange, EventOnSceneBloodChange);
+		Singleton<EventManager>.Instance._0024zob<ActorDamageParam>(EventID.SceneBloodValueChange, EventOnSceneBloodChange);
 		if (m_battleSceneBloodUIController != null)
 		{
 			m_battleSceneBloodUIController.Clear();
@@ -59,29 +61,29 @@ public class BattlePerformUIController : UIControllerBase
 		PlayScreenEffect(0);
 	}
 
-	public void ShowOrHideActorSignState(bool _1, BattleActorInfo _1 = null, List<BattleGridInfo4Select> _1 = null, int _1 = -1)
+	public void ShowOrHideActorSignState(bool p1, BattleActorInfo p2 = null, List<BattleGridInfo4Select> p3 = null, int p4 = -1)
 	{
-		m_battleSceneBloodUIController.ShowOrHideActorSignState(_1, _1, _1, _1);
+		m_battleSceneBloodUIController.ShowOrHideActorSignState(p1, p2, p3, p4);
 	}
 
-	public void ShowOrHideSceneBloodWithBattleEvent(bool _1, List<int> _1 = null)
+	public void ShowOrHideSceneBloodWithBattleEvent(bool p1, List<int> p2 = null)
 	{
-		m_battleSceneBloodUIController.ShowOrHideSceneBloodWithBattleEvent(_1, _1);
+		m_battleSceneBloodUIController.ShowOrHideSceneBloodWithBattleEvent(p1, p2);
 	}
 
-	public void ShowAnnounce(int _1, EAnnounceType _1, int _1, int _1, Action _1 = null)
+	public void ShowAnnounce(int p1, EAnnounceType p2, int p3, int p4, Action p5 = null)
 	{
 		Action action = () =>
 		{
-			if (_1 != null)
+			if (p5 != null)
 			{
-				_1();
+				p5();
 			}
 		};
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1);
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p1);
 		if (m_announceUIController != null && sceneActor != null)
 		{
-			m_announceUIController.ShowAnnounce(sceneActor, _1, _1, _1, action);
+			m_announceUIController.ShowAnnounce(sceneActor, p2, p3, p4, action);
 		}
 		else
 		{
@@ -89,49 +91,49 @@ public class BattlePerformUIController : UIControllerBase
 		}
 	}
 
-	public void PlayScreenEffect(int _1, bool _1 = false)
+	public void PlayScreenEffect(int p1, bool p2 = false)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			foreach (Transform screenEffect in m_screenEffectList)
 			{
-				Singleton<ParticleManager>.Instance._0024COb(screenEffect);
+				Singleton<ParticleManager>.Instance._0024Ipb(screenEffect);
 			}
 			m_screenEffectList.Clear();
 			return;
 		}
-		Transform item = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+		Transform item = Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 		{
-			EfxId = _1,
+			EfxId = p1,
 			Offset = Vector3.zero,
 			Parent = m_screenEffectRoot,
-			AutoRelease = !_1
+			AutoRelease = !p2
 		});
-		if (_1)
+		if (p2)
 		{
 			m_screenEffectList.Add(item);
 		}
 	}
 
-	public void ShowOrHideScreenEffect(bool _1)
+	public void ShowOrHideScreenEffect(bool p1)
 	{
 		foreach (Transform screenEffect in m_screenEffectList)
 		{
-			screenEffect.SetActiveSafely(_1);
+			screenEffect.SetActiveSafely(p1);
 		}
 	}
 
-	private void EventOnSceneBloodChange(ActorDamageParam _1)
+	private void EventOnSceneBloodChange(ActorDamageParam p1)
 	{
 		if (!BattleUITask.IsShowBattleCombatUI())
 		{
-			if (_1.m_damageType == ActorDamageParam.DamageType.Exp)
+			if (p1.m_damageType == ActorDamageParam.DamageType.Exp)
 			{
-				m_sceneDamageUIController.ShowDamageText(_1);
+				m_sceneDamageUIController.ShowDamageText(p1);
 			}
-			else if (m_battleSceneBloodUIController.GetBloodSceneActorShowState(_1.m_actorId) && !_1.m_disableDamageNum && BattleSceneActorManager.Instance.GetSceneActor(_1.m_actorId) != null)
+			else if (m_battleSceneBloodUIController.GetBloodSceneActorShowState(p1.m_actorId) && !p1.m_disableDamageNum && BattleSceneActorManager.Instance.GetSceneActor(p1.m_actorId) != null)
 			{
-				m_sceneDamageUIController.ShowDamageText(_1);
+				m_sceneDamageUIController.ShowDamageText(p1);
 			}
 		}
 	}

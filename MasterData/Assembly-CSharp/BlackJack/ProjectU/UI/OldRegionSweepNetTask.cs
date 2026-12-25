@@ -14,9 +14,9 @@ public class OldRegionSweepNetTask : NetWorkTaskBase
 
 	public List<BagItem> AchievementRewards { get; private set; }
 
-	public OldRegionSweepNetTask(int _1)
+	public OldRegionSweepNetTask(int p1)
 	{
-		LevelId = _1;
+		LevelId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,12 +34,12 @@ public class OldRegionSweepNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnAck(int _1, int _1, List<BagItem> _1, List<BagItem> _1)
+	protected void OnAck(int p1, int p2, List<BagItem> p3, List<BagItem> p4)
 	{
-		Result = _1;
-		LevelId = _1;
-		PassRewards = _1;
-		AchievementRewards = _1;
+		Result = p1;
+		LevelId = p2;
+		PassRewards = p3;
+		AchievementRewards = p4;
 		OnTransactionComplete();
 	}
 
@@ -62,8 +62,8 @@ public class OldRegionSweepNetTask : NetWorkTaskBase
 		}
 		if (list.Count > 0)
 		{
-			list.RemoveAll((BagItem bagItem) => bagItem.m_count <= 0);
-			return BagItemHelper._0024MLB(list);
+			list.RemoveAll((BagItem p1) => p1.m_count <= 0);
+			return BagItemHelper._0024vmB(list);
 		}
 		return list;
 	}

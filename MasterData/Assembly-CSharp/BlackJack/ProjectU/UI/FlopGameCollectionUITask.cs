@@ -55,13 +55,13 @@ public class FlopGameCollectionUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FlopGameCollectionUITask StartTask(UIIntent _1, int _1 = 0, int _1 = 0, int _1 = 0, Action _1 = null)
+	public static FlopGameCollectionUITask StartTask(UIIntent p1, int p2 = 0, int p3 = 0, int p4 = 0, Action p5 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FlopGameCollectionUITask).Name);
-		uIIntentReturnable.SetParam("ActivityID", _1);
-		uIIntentReturnable.SetParam("Tab", _1);
-		uIIntentReturnable.SetParam("Series", _1);
-		FlopGameCollectionUITask flopGameCollectionUITask = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as FlopGameCollectionUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FlopGameCollectionUITask).Name);
+		uIIntentReturnable.SetParam("ActivityID", p2);
+		uIIntentReturnable.SetParam("Tab", p3);
+		uIIntentReturnable.SetParam("Series", p4);
+		FlopGameCollectionUITask flopGameCollectionUITask = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p5) as FlopGameCollectionUITask;
 		if (flopGameCollectionUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(FlopGameCollectionUITask).Name);
@@ -69,34 +69,34 @@ public class FlopGameCollectionUITask : UITask
 		return flopGameCollectionUITask;
 	}
 
-	public FlopGameCollectionUITask(string _1)
-		: base(_1)
+	public FlopGameCollectionUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_activityID = uIIntentCustom.GetStructParam<int>("ActivityID");
 			m_initTab = uIIntentCustom.GetStructParam<int>("Tab");
@@ -145,12 +145,12 @@ public class FlopGameCollectionUITask : UITask
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		m_playerContext.GamePlayer._0024xod(OnEventMissionCompleteWait);
+		m_playerContext.GamePlayer._0024zpd(OnEventMissionCompleteWait);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		m_playerContext.GamePlayer._0024Xod(OnEventMissionCompleteWait);
+		m_playerContext.GamePlayer._0024Zpd(OnEventMissionCompleteWait);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -194,72 +194,72 @@ public class FlopGameCollectionUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
-			m_mainCtrl.RefreshView(m_collectionData, m_initTab, _1: true);
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
+			m_mainCtrl.RefreshView(m_collectionData, m_initTab, p3: true);
 			m_mainCtrl.StartAtSeries(m_initSeries);
 		}
 		else
 		{
-			m_mainCtrl.RefreshView(m_collectionData, m_mainCtrl.currTab, _1: false);
+			m_mainCtrl.RefreshView(m_collectionData, m_mainCtrl.currTab, p3: false);
 		}
 		FlopGameUtils.UpdateCollectionRedPoint();
 	}
 
-	private void OnReturnBtnClick(UIControllerBase _1)
+	private void OnReturnBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 	}
 
-	private void OnEventGetCollectionSeriesReward(int _1)
+	private void OnEventGetCollectionSeriesReward(int p1)
 	{
-		SendMissionCompleteConfirmReq(_1, () =>
+		SendMissionCompleteConfirmReq(p1, () =>
 		{
 			UpdateData();
 			UpdateView();
 		});
 	}
 
-	private void OnEventGetCollectionItemReward(int _1)
+	private void OnEventGetCollectionItemReward(int p1)
 	{
-		SendMissionCompleteConfirmReq(_1, () =>
+		SendMissionCompleteConfirmReq(p1, () =>
 		{
 			UpdateData();
 			UpdateView();
 		});
 	}
 
-	private void SendMissionCompleteConfirmReq(int _1, Action _1)
+	private void SendMissionCompleteConfirmReq(int p1, Action p2)
 	{
-		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MissionLock, _1, false))
+		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MissionLock, p1, p3: false))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_GMTMissionLockTip);
 			return;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024mxD(_1);
-		if (GameStaticVar.gamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
+		ILBGamePlayerProcessingMissionBase p3 = m_playerContext.GamePlayer._0024oyD(p1);
+		if (GameStaticVar.gamePlayer._0024pYD(p3))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattlePassBagFullTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_BattlePassBagFullTip));
 			return;
 		}
-		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(_1);
-		missionCompletedConfirmReqNetTask.EventOnStop += (Task task) =>
+		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(p1);
+		missionCompletedConfirmReqNetTask.EventOnStop += (Task p4) =>
 		{
-			OnMissionCompletedConfirmAck(task, _1);
+			OnMissionCompletedConfirmAck(p4, p2);
 		};
 		missionCompletedConfirmReqNetTask.Start();
 	}
 
-	private void OnMissionCompletedConfirmAck(Task _1, Action _1)
+	private void OnMissionCompletedConfirmAck(Task p1, Action p2)
 	{
-		if (!(_1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
+		if (!(p1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
 		{
 			Debug.LogError("[FlopGameCollectionUITask]MissionCompletedConfirmReqNetTask == null");
 		}
@@ -273,7 +273,7 @@ public class FlopGameCollectionUITask : UITask
 			{
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask.Rewards);
 			}
-			_1?.Invoke();
+			p2?.Invoke();
 		}
 		else
 		{
@@ -281,13 +281,13 @@ public class FlopGameCollectionUITask : UITask
 		}
 	}
 
-	private void OnEventPreviewRewards(int _1)
+	private void OnEventPreviewRewards(int p1)
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out var _2);
-		PreviewRewardUITask.StartUITask(null, _2);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out var p2);
+		PreviewRewardUITask.StartUITask(null, p2);
 	}
 
-	private void OnEventMissionCompleteWait(ILBGamePlayerProcessingMissionBase _1)
+	private void OnEventMissionCompleteWait(ILBGamePlayerProcessingMissionBase p1)
 	{
 		Debug.Log($"[FlopGameCollectionUITask]OnEventMissionCompleteWait");
 		if ((bool)m_mainCtrl)

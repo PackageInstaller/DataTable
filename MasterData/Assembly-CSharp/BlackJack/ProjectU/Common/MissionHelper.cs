@@ -5,55 +5,55 @@ namespace BlackJack.ProjectU.Common;
 
 public static class MissionHelper
 {
-	public static bool _0024Qjb(MissionType _1)
+	public static bool _0024WJb(MissionType p1)
 	{
-		if (_1 != MissionType.MissionType_DailyMission && _1 != MissionType.MissionType_Camp && _1 != MissionType.MissionType_StrangeMazeDaily && _1 != MissionType.MissionType_MoziDaily && _1 != MissionType.MissionType_BuddhaDaily && _1 != MissionType.MissionType_BattlePassDaily && _1 != MissionType.MissionType_CliqueChallengeDaily && _1 != MissionType.MissionType_ActivityDaily && _1 != MissionType.MissionType_FishDaily && _1 != MissionType.MissionType_HiddenDaily)
+		if (p1 != MissionType.MissionType_DailyMission && p1 != MissionType.MissionType_Camp && p1 != MissionType.MissionType_StrangeMazeDaily && p1 != MissionType.MissionType_MoziDaily && p1 != MissionType.MissionType_BuddhaDaily && p1 != MissionType.MissionType_BattlePassDaily && p1 != MissionType.MissionType_CliqueChallengeDaily && p1 != MissionType.MissionType_ActivityDaily && p1 != MissionType.MissionType_FishDaily && p1 != MissionType.MissionType_HiddenDaily)
 		{
-			return _1 == MissionType.MissionType_HotSpringDaily;
+			return p1 == MissionType.MissionType_HotSpringDaily;
 		}
 		return true;
 	}
 
-	public static bool _0024rjb(MissionType _1)
+	public static bool _0024xJb(MissionType p1)
 	{
-		return _1 == MissionType.MissionType_TearlessGateWeekly;
+		return p1 == MissionType.MissionType_TearlessGateWeekly;
 	}
 
-	public static bool _0024Rjb(MissionType _1)
+	public static bool _0024XJb(MissionType p1)
 	{
-		if (_1 != MissionType.MissionType_Achievements)
+		if (p1 != MissionType.MissionType_Achievements)
 		{
-			return _1 == MissionType.MissionType_Challenge;
+			return p1 == MissionType.MissionType_Challenge;
 		}
 		return true;
 	}
 
-	public static bool _0024sjb(MissionType _1)
+	public static bool _0024yJb(MissionType p1)
 	{
-		if (_1 != MissionType.MissionType_ArenaChallenge)
+		if (p1 != MissionType.MissionType_ArenaChallenge)
 		{
-			return _1 == MissionType.MissionType_ArenaCopreation;
+			return p1 == MissionType.MissionType_ArenaCopreation;
 		}
 		return true;
 	}
 
-	public static bool _0024Sjb(MissionType _1)
+	public static bool _0024YJb(MissionType p1)
 	{
-		if (_1 != MissionType.MissionType_Hide && _1 != MissionType.MissionType_CliqueManual && _1 != MissionType.MissionType_TearlessGateFaBao)
+		if (p1 != MissionType.MissionType_Hide && p1 != MissionType.MissionType_CliqueManual && p1 != MissionType.MissionType_TearlessGateFaBao)
 		{
-			return _1 == MissionType.MissionType_PeakArenaAchieveTask;
+			return p1 == MissionType.MissionType_PeakArenaAchieveTask;
 		}
 		return true;
 	}
 
-	public static int _0024tjb(this ConfigDataMissionInfo _1, int _1)
+	public static int _0024zJb(this ConfigDataMissionInfo p1, int p2)
 	{
-		if (_1 >= _1.CompleteCondList.Count || _1 < 0)
+		if (p2 >= p1.CompleteCondList.Count || p2 < 0)
 		{
-			DebugUtility._0024rdb("GetCompleteCondMaxProgress condIndex overflow, id={0} condIndex={1}", _1.ID, _1);
+			DebugUtility._0024WDb("GetCompleteCondMaxProgress condIndex overflow, id={0} condIndex={1}", p1.ID, p2);
 			return int.MaxValue;
 		}
-		MissionCompleteCondInfo missionCompleteCondInfo = _1.CompleteCondList.get_Item(_1);
+		MissionCompleteCondInfo missionCompleteCondInfo = p1.CompleteCondList.get_Item(p2);
 		switch (missionCompleteCondInfo.CondType)
 		{
 		case MissionCompleteCondType.MissionCompleteCondType_PlayerLevel:
@@ -475,6 +475,12 @@ public static class MissionHelper
 		case MissionCompleteCondType.MissionCompleteCondType_SixXuanXuLevelPass:
 		case MissionCompleteCondType.MissionCompleteCondType_SixXuanXuBattleRate:
 			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_MajorBattleFieldOccupyGrid:
+		case MissionCompleteCondType.MissionCompleteCondType_MajorBattleFieldDefeatEnemy:
+		case MissionCompleteCondType.MissionCompleteCondType_MajorBattleFieldCompleteRun:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_MajorBattleFieldOccupiedGridCount:
+			return missionCompleteCondInfo.P2;
 		case MissionCompleteCondType.MissionCompleteCondType_TaiWuXiShuaiGetHandbook:
 		case MissionCompleteCondType.MissionCompleteCondType_TaiWuXiShuaiMasterWin:
 			return missionCompleteCondInfo.P1;
@@ -506,7 +512,7 @@ public static class MissionHelper
 		case MissionCompleteCondType.MissionCompleteCondType_SimulationGameShowTunes:
 			return missionCompleteCondInfo.P1;
 		default:
-			DebugUtility._0024rdb("GetCompleteCondMaxProgress Not Set, type={0}", missionCompleteCondInfo.CondType);
+			DebugUtility._0024WDb("GetCompleteCondMaxProgress Not Set, type={0}", missionCompleteCondInfo.CondType);
 			break;
 		case MissionCompleteCondType.MissionCompleteCondType_SeasonAccArenaWinTimes:
 		case MissionCompleteCondType.MissionCompleteCondType_SeasonAccArenaTimes:
@@ -515,8 +521,8 @@ public static class MissionHelper
 		return int.MaxValue;
 	}
 
-	public static bool _0024Tjb(this ConfigDataMissionInfo _1)
+	public static bool _0024ZJb(this ConfigDataMissionInfo p1)
 	{
-		return _1.IsGlobalMission();
+		return p1.IsGlobalMission();
 	}
 }

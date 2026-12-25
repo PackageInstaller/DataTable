@@ -74,7 +74,7 @@ public class BattleFaBaoItemDetailUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_backButton.enabled = false;
 		PointDescComponent pointDescComponent = GameObjectUtility.AddControllerToGameObject<PointDescComponent>(gameObject);
-		pointDescComponent.SetGameObject(gameObject, _1: true, null, m_detail);
+		pointDescComponent.SetGameObject(gameObject, p2: true, null, m_detail);
 		pointDescComponent.EventOnClose += () =>
 		{
 			if (EventOnClose != null)
@@ -98,56 +98,56 @@ public class BattleFaBaoItemDetailUIController : UIControllerBase
 		}
 	}
 
-	public void ShowAndUpdateInfo(IFaBaoActor _1)
+	public void ShowAndUpdateInfo(IFaBaoActor p1)
 	{
-		FaBaoActor = _1;
+		FaBaoActor = p1;
 		if (FaBaoActor == null)
 		{
 			HidePanel();
 			return;
 		}
-		ConfigDataFaBaoInfo configDataFaBaoInfo = FaBaoActor._0024Dpd();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = FaBaoActor._0024Fqd();
 		if (configDataFaBaoInfo != null)
 		{
-			m_nameText.text = ConfigDataUtils._0024MGb(configDataFaBaoInfo.NameStrKey);
-			_1._0024uNC(out var _2, out var _3);
-			if (_3 != null)
+			m_nameText.text = ConfigDataUtils._0024Shb(configDataFaBaoInfo.NameStrKey);
+			p1._0024SOC(out var p2, out var p3);
+			if (p3 != null)
 			{
-				m_powerCastText.text = _3.SkillEnergyCost.ToString();
+				m_powerCastText.text = p3.SkillEnergyCost.ToString();
 			}
-			if (_2 != null)
+			if (p2 != null)
 			{
-				m_typeInfoText.text = ConfigDataUtils._0024MGb(_2.SkillTypeDescStrKey);
-				UpdateSkillRangeInfo(_2.CastAreaFormType, _1: false);
-				m_cdInfoText.text = $"{_2.SkillCD}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
+				m_typeInfoText.text = ConfigDataUtils._0024Shb(p2.SkillTypeDescStrKey);
+				UpdateSkillRangeInfo(p2.CastAreaFormType, p2: false);
+				m_cdInfoText.text = $"{p2.SkillCD}{ConfigDataUtils._0024thb(StringTableId.StringTableId_TurnTip)}";
 				m_descText.text = BattleFaBaoHelper.GetFaBaoDescription(FaBaoActor);
 			}
-			m_hpValueText.text = FaBaoActor._0024qFC(PropertiesId.PropertiesId_HpMax_F).ToString();
-			m_atValueText.text = FaBaoActor._0024qFC(PropertiesId.PropertiesId_Attack_F).ToString();
-			m_dfValueText.text = FaBaoActor._0024qFC(PropertiesId.PropertiesId_PhysicDefend_F).ToString();
-			m_mgValueText.text = FaBaoActor._0024qFC(PropertiesId.PropertiesId_Spirit_F).ToString();
-			m_mdValueText.text = FaBaoActor._0024qFC(PropertiesId.PropertiesId_MagicDefend_F).ToString();
+			m_hpValueText.text = FaBaoActor._0024LGC(PropertiesId.PropertiesId_HpMax_F).ToString();
+			m_atValueText.text = FaBaoActor._0024LGC(PropertiesId.PropertiesId_Attack_F).ToString();
+			m_dfValueText.text = FaBaoActor._0024LGC(PropertiesId.PropertiesId_PhysicDefend_F).ToString();
+			m_mgValueText.text = FaBaoActor._0024LGC(PropertiesId.PropertiesId_Spirit_F).ToString();
+			m_mdValueText.text = FaBaoActor._0024LGC(PropertiesId.PropertiesId_MagicDefend_F).ToString();
 		}
 		bool flag = BattleFaBaoHelper.IsFaBaoEquipped(FaBaoActor);
 		m_equipButton.SetActiveSafely(!flag);
 		m_unloadButton.SetActiveSafely(flag);
-		m_mainUIState.SetActiveSafely(_1: true);
+		m_mainUIState.SetActiveSafely(p2: true);
 		m_mainUIState.SetToUIStateExtra("Show");
 		if (m_battleFaBaoItemBuffUIController != null)
 		{
-			m_battleFaBaoItemBuffUIController.ShowOrHidePanel(_1: false);
+			m_battleFaBaoItemBuffUIController.ShowOrHidePanel(p1: false);
 		}
 	}
 
-	private void UpdateSkillRangeInfo(SkillFormType _1, bool _1)
+	private void UpdateSkillRangeInfo(SkillFormType p1, bool p2)
 	{
 		m_rangeInfoText.text = "-";
 		foreach (KeyValuePair<int, ConfigDataSkillRangeInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSkillRangeInfo())
 		{
-			if (item.Value.SrcSkillFromType == _1)
+			if (item.Value.SrcSkillFromType == p1)
 			{
-				string text = (_1 ? item.Value.BossSkillEffectRangeStrKey : item.Value.SkillEffectRangeStrKey);
-				m_rangeInfoText.text = ConfigDataUtils._0024MGb(text);
+				string p3 = (p2 ? item.Value.BossSkillEffectRangeStrKey : item.Value.SkillEffectRangeStrKey);
+				m_rangeInfoText.text = ConfigDataUtils._0024Shb(p3);
 			}
 		}
 	}
@@ -155,27 +155,27 @@ public class BattleFaBaoItemDetailUIController : UIControllerBase
 	public void HidePanel()
 	{
 		FaBaoActor = null;
-		m_mainUIState.SetToUIStateExtra("Close", _1: false, _1: false, delegate
+		m_mainUIState.SetToUIStateExtra("Close", p2: false, p3: false, (bool p1) =>
 		{
-			m_mainUIState.SetActiveSafely(_1: false);
+			m_mainUIState.SetActiveSafely(p2: false);
 			if (m_battleFaBaoItemBuffUIController != null)
 			{
-				m_battleFaBaoItemBuffUIController.ShowOrHidePanel(_1: false);
+				m_battleFaBaoItemBuffUIController.ShowOrHidePanel(p1: false);
 			}
 		});
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("buff") && !string.IsNullOrEmpty(_1))
+		if (p1.Equals("buff") && !string.IsNullOrEmpty(p2))
 		{
-			if (int.TryParse(_1, out var result))
+			if (int.TryParse(p2, out var result))
 			{
 				m_battleFaBaoItemBuffUIController.UpdateInfo(result);
 			}
 			else
 			{
-				Debug.LogErrorFormat("buff format is error. value: " + _1);
+				Debug.LogErrorFormat("buff format is error. value: " + p2);
 			}
 		}
 	}

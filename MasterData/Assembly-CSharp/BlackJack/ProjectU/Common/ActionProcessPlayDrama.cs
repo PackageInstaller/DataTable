@@ -10,8 +10,8 @@ public class ActionProcessPlayDrama : ActionProcess
 
 	public bool m_isWithMove;
 
-	public ActionProcessPlayDrama(int _1)
-		: base(_1)
+	public ActionProcessPlayDrama(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_PlayDrama;
 	}

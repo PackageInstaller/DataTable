@@ -155,7 +155,7 @@ public sealed class ConfigDataStoreSweepInfo : IMessage<ConfigDataStoreSweepInfo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockTipStrKey
@@ -170,7 +170,7 @@ public sealed class ConfigDataStoreSweepInfo : IMessage<ConfigDataStoreSweepInfo
 		}
 	}
 
-	public string UnlockTip => ConfigDataUtils._0024MGb(UnlockTipStrKey);
+	public string UnlockTip => ConfigDataUtils._0024Shb(UnlockTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataStoreSweepInfo()
@@ -178,19 +178,19 @@ public sealed class ConfigDataStoreSweepInfo : IMessage<ConfigDataStoreSweepInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataStoreSweepInfo(ConfigDataStoreSweepInfo _1)
+	public ConfigDataStoreSweepInfo(ConfigDataStoreSweepInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		OpenCondition_ = _1.OpenCondition_.Clone();
-		GameFunType_ = _1.GameFunType_;
-		UseEnergy_ = _1.UseEnergy_;
-		DropId_ = _1.DropId_;
-		PlayerExp_ = _1.PlayerExp_;
-		CharExp_ = _1.CharExp_;
-		NameStrKey_ = _1.NameStrKey_;
-		UnlockTipStrKey_ = _1.UnlockTipStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		OpenCondition_ = p1.OpenCondition_.Clone();
+		GameFunType_ = p1.GameFunType_;
+		UseEnergy_ = p1.UseEnergy_;
+		DropId_ = p1.DropId_;
+		PlayerExp_ = p1.PlayerExp_;
+		CharExp_ = p1.CharExp_;
+		NameStrKey_ = p1.NameStrKey_;
+		UnlockTipStrKey_ = p1.UnlockTipStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -200,59 +200,59 @@ public sealed class ConfigDataStoreSweepInfo : IMessage<ConfigDataStoreSweepInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataStoreSweepInfo);
+		return Equals(p1 as ConfigDataStoreSweepInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataStoreSweepInfo _1)
+	public bool Equals(ConfigDataStoreSweepInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!OpenCondition_.Equals(_1.OpenCondition_))
+		if (!OpenCondition_.Equals(p1.OpenCondition_))
 		{
 			return false;
 		}
-		if (GameFunType != _1.GameFunType)
+		if (GameFunType != p1.GameFunType)
 		{
 			return false;
 		}
-		if (UseEnergy != _1.UseEnergy)
+		if (UseEnergy != p1.UseEnergy)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (CharExp != _1.CharExp)
+		if (CharExp != p1.CharExp)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (UnlockTipStrKey != _1.UnlockTipStrKey)
+		if (UnlockTipStrKey != p1.UnlockTipStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -306,52 +306,52 @@ public sealed class ConfigDataStoreSweepInfo : IMessage<ConfigDataStoreSweepInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		OpenCondition_.WriteTo(_1, _repeated_OpenCondition_codec);
+		OpenCondition_.WriteTo(p1, _repeated_OpenCondition_codec);
 		if (GameFunType != GameFunctionType.GameFunctionType_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)GameFunType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)GameFunType);
 		}
 		if (UseEnergy != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(UseEnergy);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(UseEnergy);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DropId);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(PlayerExp);
 		}
 		if (CharExp != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CharExp);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CharExp);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (UnlockTipStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(UnlockTipStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(UnlockTipStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -400,20 +400,20 @@ public sealed class ConfigDataStoreSweepInfo : IMessage<ConfigDataStoreSweepInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataStoreSweepInfo _1)
+	public void MergeFrom(ConfigDataStoreSweepInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (OpenCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			OpenCondition_ = CommonFields.TempConditionInfos;
-			OpenCondition_.Add(_1.OpenCondition_);
+			OpenCondition_.Add(p1.OpenCondition_);
 			if (OpenCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -425,58 +425,58 @@ public sealed class ConfigDataStoreSweepInfo : IMessage<ConfigDataStoreSweepInfo
 		}
 		else
 		{
-			OpenCondition_.Add(_1.OpenCondition_);
+			OpenCondition_.Add(p1.OpenCondition_);
 		}
-		if (_1.GameFunType != GameFunctionType.GameFunctionType_None)
+		if (p1.GameFunType != GameFunctionType.GameFunctionType_None)
 		{
-			GameFunType = _1.GameFunType;
+			GameFunType = p1.GameFunType;
 		}
-		if (_1.UseEnergy != 0)
+		if (p1.UseEnergy != 0)
 		{
-			UseEnergy = _1.UseEnergy;
+			UseEnergy = p1.UseEnergy;
 		}
-		if (_1.DropId != 0)
+		if (p1.DropId != 0)
 		{
-			DropId = _1.DropId;
+			DropId = p1.DropId;
 		}
-		if (_1.PlayerExp != 0)
+		if (p1.PlayerExp != 0)
 		{
-			PlayerExp = _1.PlayerExp;
+			PlayerExp = p1.PlayerExp;
 		}
-		if (_1.CharExp != 0)
+		if (p1.CharExp != 0)
 		{
-			CharExp = _1.CharExp;
+			CharExp = p1.CharExp;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.UnlockTipStrKey.Length != 0)
+		if (p1.UnlockTipStrKey.Length != 0)
 		{
-			UnlockTipStrKey = _1.UnlockTipStrKey;
+			UnlockTipStrKey = p1.UnlockTipStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (OpenCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					OpenCondition_ = CommonFields.TempConditionInfos;
-					OpenCondition_.AddEntriesFrom(_1, _repeated_OpenCondition_codec);
+					OpenCondition_.AddEntriesFrom(p1, _repeated_OpenCondition_codec);
 					if (OpenCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -488,29 +488,29 @@ public sealed class ConfigDataStoreSweepInfo : IMessage<ConfigDataStoreSweepInfo
 				}
 				else
 				{
-					OpenCondition_.AddEntriesFrom(_1, _repeated_OpenCondition_codec);
+					OpenCondition_.AddEntriesFrom(p1, _repeated_OpenCondition_codec);
 				}
 				break;
 			case 32u:
-				GameFunType_ = (GameFunctionType)_1.ReadEnum();
+				GameFunType_ = (GameFunctionType)p1.ReadEnum();
 				break;
 			case 40u:
-				UseEnergy = _1.ReadInt32();
+				UseEnergy = p1.ReadInt32();
 				break;
 			case 48u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			case 56u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 64u:
-				CharExp = _1.ReadInt32();
+				CharExp = p1.ReadInt32();
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				UnlockTipStrKey = string.Intern(_1.ReadString());
+				UnlockTipStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -44,11 +44,11 @@ public sealed class ProChatContentSharedBattleReportCommon : IMessage<ProChatCon
 	}
 
 	[DebuggerNonUserCode]
-	public ProChatContentSharedBattleReportCommon(ProChatContentSharedBattleReportCommon _1)
+	public ProChatContentSharedBattleReportCommon(ProChatContentSharedBattleReportCommon p1)
 		: this()
 	{
-		Report_ = ((_1.Report_ != null) ? _1.Report_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Report_ = ((p1.Report_ != null) ? p1.Report_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class ProChatContentSharedBattleReportCommon : IMessage<ProChatCon
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProChatContentSharedBattleReportCommon);
+		return Equals(p1 as ProChatContentSharedBattleReportCommon);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProChatContentSharedBattleReportCommon _1)
+	public bool Equals(ProChatContentSharedBattleReportCommon p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(Report, _1.Report))
+		if (!object.Equals(Report, p1.Report))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class ProChatContentSharedBattleReportCommon : IMessage<ProChatCon
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Report_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(Report);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(Report);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class ProChatContentSharedBattleReportCommon : IMessage<ProChatCon
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProChatContentSharedBattleReportCommon _1)
+	public void MergeFrom(ProChatContentSharedBattleReportCommon p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Report_ != null)
+		if (p1.Report_ != null)
 		{
 			if (Report_ == null)
 			{
 				Report_ = new ProBattleReportSharedCommonInfo();
 			}
-			Report.MergeFrom(_1.Report);
+			Report.MergeFrom(p1.Report);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (Report_ == null)
 			{
 				Report_ = new ProBattleReportSharedCommonInfo();
 			}
-			_1.ReadMessage(Report_);
+			p1.ReadMessage(Report_);
 		}
 	}
 }

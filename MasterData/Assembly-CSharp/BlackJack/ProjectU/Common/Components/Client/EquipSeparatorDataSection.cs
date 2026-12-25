@@ -6,15 +6,15 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class EquipSeparatorDataSection : EquipSeparatorDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		EquipSeparatorDataSectionNtf equipSeparatorDataSectionNtf = _1 as EquipSeparatorDataSectionNtf;
-		_0024Kcb((ushort)equipSeparatorDataSectionNtf.Version, (ushort)equipSeparatorDataSectionNtf.Version);
+		EquipSeparatorDataSectionNtf equipSeparatorDataSectionNtf = p1 as EquipSeparatorDataSectionNtf;
+		_0024PCb((ushort)equipSeparatorDataSectionNtf.Version, (ushort)equipSeparatorDataSectionNtf.Version);
 		foreach (ProEquipSeparatorEntityInfo allEntityInfo in equipSeparatorDataSectionNtf.AllEntityInfos)
 		{
-			EquipSeparatorEntityInfo equipSeparatorEntityInfo = PBTransformer._0024Lzb(allEntityInfo);
-			_0024vUc(equipSeparatorEntityInfo);
+			EquipSeparatorEntityInfo p2 = PBTransformer._0024tZb(allEntityInfo);
+			_0024qVc(p2);
 		}
 	}
 }

@@ -56,14 +56,14 @@ public class GuildBattleMainUITest : MonoBehaviour
 		}
 	}
 
-	public void ChangeStage(GuildBattleStage _1)
+	public void ChangeStage(GuildBattleStage p1)
 	{
-		m_stage = _1;
+		m_stage = p1;
 		Refresh();
 	}
 
-	public void ChangeApply(bool _1)
+	public void ChangeApply(bool p1)
 	{
-		m_isApply = _1;
+		m_isApply = p1;
 	}
 }

@@ -16,11 +16,11 @@ public abstract class IGCloudVoice : IGCloudVoiceExtension
 		}
 	}
 
-	public abstract int SetAppInfo(string _1, string _1, string _1);
+	public abstract int SetAppInfo(string p1, string p2, string p3);
 
 	public abstract int Init();
 
-	public abstract int SetMode(GCloudVoiceMode _1);
+	public abstract int SetMode(GCloudVoiceMode p1);
 
 	public abstract int Poll();
 
@@ -28,15 +28,15 @@ public abstract class IGCloudVoice : IGCloudVoiceExtension
 
 	public abstract int Resume();
 
-	public abstract int JoinTeamRoom(string _1, int _1);
+	public abstract int JoinTeamRoom(string p1, int p2);
 
-	public abstract int JoinRangeRoom(string _1, int _1);
+	public abstract int JoinRangeRoom(string p1, int p2);
 
-	public abstract int JoinNationalRoom(string _1, GCloudVoiceRole _1, int _1);
+	public abstract int JoinNationalRoom(string p1, GCloudVoiceRole p2, int p3);
 
-	public abstract int UpdateCoordinate(string _1, long _1, long _1, long _1, long _1);
+	public abstract int UpdateCoordinate(string p1, long p2, long p3, long p4, long p5);
 
-	public abstract int ChangeRole(GCloudVoiceRole _1, string _1 = "");
+	public abstract int ChangeRole(GCloudVoiceRole p1, string p2 = "");
 
 	public abstract int OpenMic();
 
@@ -46,29 +46,29 @@ public abstract class IGCloudVoice : IGCloudVoiceExtension
 
 	public abstract int CloseSpeaker();
 
-	public abstract int QuitRoom(string _1, int _1);
+	public abstract int QuitRoom(string p1, int p2);
 
-	public abstract int ApplyMessageKey(int _1);
+	public abstract int ApplyMessageKey(int p1);
 
-	public abstract int StartRecording(string _1);
+	public abstract int StartRecording(string p1);
 
 	public abstract int StopRecording();
 
-	public abstract int UploadRecordedFile(string _1, int _1);
+	public abstract int UploadRecordedFile(string p1, int p2);
 
-	public abstract int DownloadRecordedFile(string _1, string _1, int _1);
+	public abstract int DownloadRecordedFile(string p1, string p2, int p3);
 
-	public abstract int PlayRecordedFile(string _1);
+	public abstract int PlayRecordedFile(string p1);
 
 	public abstract int StopPlayFile();
 
-	public abstract int SpeechToText(string _1, int _1 = 0, int _1 = 6000);
+	public abstract int SpeechToText(string p1, int p2 = 0, int p3 = 6000);
 
-	public abstract int JoinTeamRoom(string _1, string _1, int _1, int _1);
+	public abstract int JoinTeamRoom(string p1, string p2, int p3, int p4);
 
-	public abstract int JoinNationalRoom(string _1, string _1, int _1, GCloudVoiceRole _1, int _1);
+	public abstract int JoinNationalRoom(string p1, string p2, int p3, GCloudVoiceRole p4, int p5);
 
-	public abstract int ApplyMessageKey(string _1, int _1, int _1);
+	public abstract int ApplyMessageKey(string p1, int p2, int p3);
 
-	public abstract int SpeechToText(string _1, string _1, int _1, int _1 = 0, int _1 = 6000);
+	public abstract int SpeechToText(string p1, string p2, int p3, int p4 = 0, int p5 = 6000);
 }

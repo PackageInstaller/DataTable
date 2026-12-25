@@ -27,14 +27,14 @@ public class AffixDescController : UIControllerBase
 		m_bgBtn.AddClickListener(OnBgBtnClick);
 	}
 
-	public void Show(int _1, Transform _1)
+	public void Show(int p1, Transform p2)
 	{
-		gameObject.transform.position = _1.transform.position;
-		ConfigDataAffixInfo configDataAffixInfo = ConfigDataLoader.Instance.GetConfigDataAffixInfo(_1);
+		gameObject.transform.position = p2.transform.position;
+		ConfigDataAffixInfo configDataAffixInfo = ConfigDataLoader.Instance.GetConfigDataAffixInfo(p1);
 		if (configDataAffixInfo != null)
 		{
-			m_title.SetTextSafely(ConfigDataUtils._0024MGb(configDataAffixInfo.NameStrKey));
-			m_desc.SetTextSafely(ConfigDataUtils._0024MGb(configDataAffixInfo.DescStrKey));
+			m_title.SetTextSafely(ConfigDataUtils._0024Shb(configDataAffixInfo.NameStrKey));
+			m_desc.SetTextSafely(ConfigDataUtils._0024Shb(configDataAffixInfo.DescStrKey));
 		}
 		else
 		{

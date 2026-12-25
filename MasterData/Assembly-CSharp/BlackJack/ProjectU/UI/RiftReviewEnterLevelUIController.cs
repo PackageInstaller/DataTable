@@ -96,16 +96,16 @@ public class RiftReviewEnterLevelUIController : UIControllerBase
 	[AutoBind("./BlackBGButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_bgButton;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataRiftReviewSectionInfo _1, RiftChapterDifficult _1)
+	public void UpdateView(ConfigDataRiftReviewSectionInfo p1, RiftChapterDifficult p2)
 	{
-		m_confSection = _1;
-		m_difficult = _1;
+		m_confSection = p1;
+		m_difficult = p2;
 		m_confLvConf = ConfigDataLoader.Instance.GetConfigDataRiftReviewLevelInfo(m_confSection.RiftLevelId);
 		m_panelState.SetToUIStateExtra("Show");
 		UpdateInfo();
@@ -115,25 +115,25 @@ public class RiftReviewEnterLevelUIController : UIControllerBase
 
 	private void UpdateInfo()
 	{
-		bool flag = GameStaticVar.gamePlayer._0024oce(m_confSection.ID);
+		bool flag = GameStaticVar.gamePlayer._0024qde(m_confSection.ID);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_confLvConf.BattleSceneId);
 		if (!string.IsNullOrEmpty(configDataBattleSceneInfo.MinMap))
 		{
 			m_mapImage.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
 		}
-		string text = ConfigDataUtils._0024MGb(m_confSection.DescStrKey);
+		string text = ConfigDataUtils._0024Shb(m_confSection.DescStrKey);
 		if (text.Contains("\\n"))
 		{
 			text = text.Replace("\\n", "\n");
 		}
 		m_descText.text = text;
-		m_nameText.text = ConfigDataUtils._0024MGb(m_confSection.NameStrKey);
-		m_difficultValueText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLevel) + RiftReviewUtils.GetDifficultConf(m_difficult).RecommendLevel;
-		m_stageLevelText.SetActiveSafely(_1: false);
-		m_passImage.SetActiveSafely(_1: false);
-		m_perfectImage.SetActiveSafely(_1: false);
+		m_nameText.text = ConfigDataUtils._0024Shb(m_confSection.NameStrKey);
+		m_difficultValueText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterLevel) + RiftReviewUtils.GetDifficultConf(m_difficult).RecommendLevel;
+		m_stageLevelText.SetActiveSafely(p2: false);
+		m_passImage.SetActiveSafely(p2: false);
+		m_perfectImage.SetActiveSafely(p2: false);
 		m_passImage.SetActiveSafely(flag);
-		m_winConditionText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_winConditionText.text = ConfigDataUtils._0024Shb(configDataBattleSceneInfo.AttackWinDescStrKey);
 		m_boxValueText.text = RiftUtils.GetCompleteBattleShowBoxNum(configDataBattleSceneInfo.BattleTreasureBoxIds) + "/" + configDataBattleSceneInfo.BattleTreasureBoxIds.Count;
 		int completeBattleShowAchNum = RiftUtils.GetCompleteBattleShowAchNum(configDataBattleSceneInfo.BattleAchievementIds);
 		int battleShowAchNum = RiftUtils.GetBattleShowAchNum(configDataBattleSceneInfo.BattleAchievementIds);
@@ -145,25 +145,25 @@ public class RiftReviewEnterLevelUIController : UIControllerBase
 
 	private void ShowDropItems()
 	{
-		int num = m_confLvConf.FirstRewardDropId;
-		if (GameStaticVar.gamePlayer._0024oce(m_confSection.ID))
+		int p = m_confLvConf.FirstRewardDropId;
+		if (GameStaticVar.gamePlayer._0024qde(m_confSection.ID))
 		{
-			num = 0;
+			p = 0;
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(num, out var );
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p, out var p2);
 		for (int i = 0; i < m_itemLst.Count; i++)
 		{
 			CommonItemIconUIController commonItemIconUIController = m_itemLst.get_Item(i);
-			if (i < .Count)
+			if (i < p2.Count)
 			{
-				BagItem bagItem = .get_Item(i);
-				commonItemIconUIController.SetActiveSafely(_1: true);
+				BagItem bagItem = p2.get_Item(i);
+				commonItemIconUIController.SetActiveSafely(p2: true);
 				commonItemIconUIController.SetItemInfo(bagItem, bagItem.m_count > 0);
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}
 			else
 			{
-				commonItemIconUIController.SetActiveSafely(_1: false);
+				commonItemIconUIController.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -187,9 +187,9 @@ public class RiftReviewEnterLevelUIController : UIControllerBase
 
 	private void OnCloseCb()
 	{
-		m_panelState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			if (EventOnClsoe != null)
 			{
 				EventOnClsoe();
@@ -211,7 +211,7 @@ public class RiftReviewEnterLevelUIController : UIControllerBase
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(battleSceneId);
 		if (configDataBattleSceneInfo != null)
 		{
-			AchievementUITask.Show(configDataBattleSceneInfo, _1: true, BattleType.BattleType_RiftReview);
+			AchievementUITask.Show(configDataBattleSceneInfo, p2: true, BattleType.BattleType_RiftReview);
 		}
 	}
 }

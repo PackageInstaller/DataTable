@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class AbysslChallengeDataContainer : AbysslChallengeDataContainerBase, IAbysslChallengeDataContainer, IAbysslChallengeDataContainerBase
 {
-	private AbysslChallengeDataSection _0024MFb;
+	private AbysslChallengeDataSection _0024kgb;
 
-	public override void _0024SeD(AbysslChallengeDataSectionBase _1)
+	public override void _0024UfD(AbysslChallengeDataSectionBase p1)
 	{
-		base._0024SeD(_1);
-		_0024MFb = _1 as AbysslChallengeDataSection;
+		base._0024UfD(p1);
+		_0024kgb = p1 as AbysslChallengeDataSection;
 	}
 }

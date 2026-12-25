@@ -17,8 +17,8 @@ public class CharFastUpgradeWeaponGradeUnitInfo : CharFastUpgradeUnitBaseInfo
 		}
 	}
 
-	public CharFastUpgradeWeaponGradeUnitInfo(CharacterFastUpgradeInfo _1)
-		: base(_1)
+	public CharFastUpgradeWeaponGradeUnitInfo(CharacterFastUpgradeInfo p1)
+		: base(p1)
 	{
 	}
 }

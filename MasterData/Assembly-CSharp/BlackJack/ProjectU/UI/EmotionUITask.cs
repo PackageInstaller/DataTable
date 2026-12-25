@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class EmotionUITask(string _1) : UITask(_1)
+public sealed class EmotionUITask(string p1) : UITask(p1)
 {
 	private EmotionUIController m_mainCtrl;
 
@@ -50,26 +50,26 @@ public sealed class EmotionUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static EmotionUITask StartEmotionUITaskInBattle(Vector2 _1)
+	public static EmotionUITask StartEmotionUITaskInBattle(Vector2 p1)
 	{
-		string text = string.Empty;
+		string p2 = string.Empty;
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			BattleCamp battleCamp = ((BattleStaticVar.hostTeamCamp == BattleCamp.Attack) ? BattleCamp.Defend : BattleCamp.Attack);
-			foreach (ControllerId item in Singleton<BattleManager>.Instance.mainBattle._0024bXC(battleCamp))
+			BattleCamp p3 = ((BattleStaticVar.hostTeamCamp == BattleCamp.Attack) ? BattleCamp.Defend : BattleCamp.Attack);
+			foreach (ControllerId item in Singleton<BattleManager>.Instance.mainBattle._0024BYC(p3))
 			{
-				FormationPlayerInfo formationPlayerInfo = Singleton<BattleManager>.Instance.mainBattle._0024UxC(item);
+				FormationPlayerInfo formationPlayerInfo = Singleton<BattleManager>.Instance.mainBattle._0024vyC(item);
 				if (formationPlayerInfo != null)
 				{
-					text = formationPlayerInfo.UserId;
+					p2 = formationPlayerInfo.UserId;
 					break;
 				}
 			}
 		}
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(EmotionUITask).Name);
-		uIIntentCustom.SetParam("TargetUserIdKey", text);
-		uIIntentCustom.SetParam("EmotionPositionKey", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is EmotionUITask result))
+		uIIntentCustom.SetParam("TargetUserIdKey", p2);
+		uIIntentCustom.SetParam("EmotionPositionKey", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is EmotionUITask result))
 		{
 			Debug.LogError("start EmotionUITask error! ");
 			return null;
@@ -79,37 +79,37 @@ public sealed class EmotionUITask(string _1) : UITask(_1)
 
 	public static void StopEmotionUITask()
 	{
-		UIManager.Instance.FindUITaskWithName(typeof(EmotionUITask).Name, _1: false)?.Pause();
+		UIManager.Instance.FindUITaskWithName(typeof(EmotionUITask).Name, p2: false)?.Pause();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_targetUserId = uIIntentCustom.GetClassParam<string>("TargetUserIdKey");
 			m_emotionPosition = uIIntentCustom.GetStructParam<Vector2>("EmotionPositionKey");
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_targetUserId = uIIntentCustom.GetClassParam<string>("TargetUserIdKey");
 			m_emotionPosition = uIIntentCustom.GetStructParam<Vector2>("EmotionPositionKey");
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_targetUserId = uIIntentCustom.GetClassParam<string>("TargetUserIdKey");
 			m_emotionPosition = uIIntentCustom.GetStructParam<Vector2>("EmotionPositionKey");
 		}
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void PostOnLoadAllResCompleted()
@@ -180,24 +180,24 @@ public sealed class EmotionUITask(string _1) : UITask(_1)
 		}
 		m_mainCtrl.Init(m_dynamicResCacheDict);
 		m_mainCtrl.SetEmotionPanelPosition(m_emotionPosition);
-		m_mainCtrl.ShowOrHideUI(true);
+		m_mainCtrl.ShowOrHideUI(p1: true);
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
-		m_mainCtrl.ShowOrHideUI(_1: false, delegate
+		m_mainCtrl.ShowOrHideUI(p1: false, (bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void EventOnTrySendEmotion(int _1)
+	private void EventOnTrySendEmotion(int p1)
 	{
 		if (m_isSending)
 		{
 			return;
 		}
-		PeakArenaExpressionReqNetTask peakArenaExpressionReqNetTask = new PeakArenaExpressionReqNetTask(m_targetUserId, _1);
+		PeakArenaExpressionReqNetTask peakArenaExpressionReqNetTask = new PeakArenaExpressionReqNetTask(m_targetUserId, p1);
 		peakArenaExpressionReqNetTask.EventOnStop += (Task task) =>
 		{
 			m_isSending = false;
@@ -212,7 +212,7 @@ public sealed class EmotionUITask(string _1) : UITask(_1)
 			else
 			{
 				OnCloseButtonClick(null);
-				Singleton<EventManager>.Instance._0024wNb(EventID.OnPeakArenaExpressionChatAck, m_playerContext.GamePlayer._0024ojD(), _1);
+				Singleton<EventManager>.Instance._0024cOb(EventID.OnPeakArenaExpressionChatAck, m_playerContext.GamePlayer._0024qkD(), p1);
 			}
 		};
 		peakArenaExpressionReqNetTask.Start();

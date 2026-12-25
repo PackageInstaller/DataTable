@@ -8,9 +8,9 @@ public class ActivityVoteResultNetTask : NetWorkTaskBase<ActivityVoteResultNetTa
 
 	public List<KeyValuePair<int, int>> VoteInfo { get; private set; }
 
-	public ActivityVoteResultNetTask(int _1)
+	public ActivityVoteResultNetTask(int p1)
 	{
-		m_id = _1;
+		m_id = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -30,13 +30,13 @@ public class ActivityVoteResultNetTask : NetWorkTaskBase<ActivityVoteResultNetTa
 		m_playerContext.EventOnVoteQueryResultAck -= OnAck;
 	}
 
-	private void OnAck(int _1, IDictionary<int, int> _1)
+	private void OnAck(int p1, IDictionary<int, int> p2)
 	{
-		Result = _1;
-		if (_1 != null)
+		Result = p1;
+		if (p2 != null)
 		{
 			VoteInfo = new List<KeyValuePair<int, int>>();
-			foreach (KeyValuePair<int, int> item in _1)
+			foreach (KeyValuePair<int, int> item in p2)
 			{
 				VoteInfo.Add(item);
 			}

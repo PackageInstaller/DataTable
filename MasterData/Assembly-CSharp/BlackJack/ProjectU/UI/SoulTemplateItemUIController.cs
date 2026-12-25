@@ -54,22 +54,22 @@ public class SoulTemplateItemUIController : UIControllerBase
 
 	public void UpdateTemplate()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 	}
 
 	public void HideTemplate()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
-	public void SetSelectState(bool _1)
+	public void SetSelectState(bool p1)
 	{
-		m_selectStateImg.SetActive(_1);
+		m_selectStateImg.SetActive(p1);
 	}
 
-	public void SetToggleState(bool _1)
+	public void SetToggleState(bool p1)
 	{
-		m_chooseToggle.isOn = _1;
+		m_chooseToggle.isOn = p1;
 	}
 
 	private void OnPreviewSelect()

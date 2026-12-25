@@ -11,7 +11,7 @@ using ProjectU.LogicComp.DataStruct;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SoulPackSetUITask(string _1) : UITask(typeof(SoulPackSetUITask).Name)
+public sealed class SoulPackSetUITask(string p1) : UITask(typeof(SoulPackSetUITask).Name)
 {
 	private WeaponInfo m_equipInfo;
 
@@ -50,13 +50,13 @@ public sealed class SoulPackSetUITask(string _1) : UITask(typeof(SoulPackSetUITa
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SoulPackSetUITask StartTask(WeaponInfo _1, UIIntent _1, CharacterDetailDataType _1 = CharacterDetailDataType.Normal, EquipSeparatorType _1 = EquipSeparatorType.EquipSeparatorType_Unknow, Action<bool> _1 = null)
+	public static SoulPackSetUITask StartTask(WeaponInfo p1, UIIntent p2, CharacterDetailDataType p3 = CharacterDetailDataType.Normal, EquipSeparatorType p4 = EquipSeparatorType.EquipSeparatorType_Unknow, Action<bool> p5 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SoulPackSetUITask).Name);
-		uIIntentReturnable.SetParam("WeaponInfo", _1);
-		uIIntentReturnable.SetParam("charType", _1);
-		uIIntentReturnable.SetParam("equipType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) is SoulPackSetUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(SoulPackSetUITask).Name);
+		uIIntentReturnable.SetParam("WeaponInfo", p1);
+		uIIntentReturnable.SetParam("charType", p3);
+		uIIntentReturnable.SetParam("equipType", p4);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p5) is SoulPackSetUITask result))
 		{
 			Debug.LogError("start SoulInsertUITask error! ");
 			return null;
@@ -64,11 +64,11 @@ public sealed class SoulPackSetUITask(string _1) : UITask(typeof(SoulPackSetUITa
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterEvent();
-		AnalyseIntent(_1);
-		return base.OnStart(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -83,24 +83,24 @@ public sealed class SoulPackSetUITask(string _1) : UITask(typeof(SoulPackSetUITa
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterEvent();
-		AnalyseIntent(_1);
-		return base.OnResume(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	public void RegisterEvent()
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnPlayerInfoInitEnd += PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	public void UnRegisterEvent()
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void PlayerContext_OnPlayerInfoInitEnd()
@@ -136,7 +136,7 @@ public sealed class SoulPackSetUITask(string _1) : UITask(typeof(SoulPackSetUITa
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		foreach (BagItem item in m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Soul))
+		foreach (BagItem item in m_playerContext.GamePlayer._0024Tud<BagItem>(ItemType.ItemType_Soul))
 		{
 			CollectSprite(list, UIUtility.GetItemIcon(item.m_itemId, item.m_type));
 		}
@@ -144,20 +144,20 @@ public sealed class SoulPackSetUITask(string _1) : UITask(typeof(SoulPackSetUITa
 		return list;
 	}
 
-	private void CollectWeaponSoul(List<string> _1)
+	private void CollectWeaponSoul(List<string> p1)
 	{
 		if (!(m_currIntent is UIIntentCustom uIIntentCustom))
 		{
 			return;
 		}
 		WeaponInfo classParam = uIIntentCustom.GetClassParam<WeaponInfo>("WeaponInfo");
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, classParam.CharacterId)._0024gMd();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, classParam.CharacterId)._0024iNd();
 		foreach (KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair in array)
 		{
 			SoulItemInfo value = keyValuePair.Value;
 			if (value != null)
 			{
-				CollectSprite(_1, UIUtility.GetItemIcon(value.m_itemId, value.m_type));
+				CollectSprite(p1, UIUtility.GetItemIcon(value.m_itemId, value.m_type));
 			}
 		}
 	}
@@ -211,8 +211,8 @@ public sealed class SoulPackSetUITask(string _1) : UITask(typeof(SoulPackSetUITa
 			{
 				PlayUIProcess(m_mainCtrl.CreateShowPanelState());
 				WeaponInfo classParam = uIIntentCustom.GetClassParam<WeaponInfo>("WeaponInfo");
-				WeaponInfo weaponInfo = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, classParam.CharacterId)._0024HMd();
-				m_mainCtrl.UpdateProp(weaponInfo, m_charDataType, m_equipType);
+				WeaponInfo p = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, classParam.CharacterId)._0024JNd();
+				m_mainCtrl.UpdateProp(p, m_charDataType, m_equipType);
 			}
 			if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 			{
@@ -232,32 +232,32 @@ public sealed class SoulPackSetUITask(string _1) : UITask(typeof(SoulPackSetUITa
 		ReturnPrevUITask();
 	}
 
-	private void SoulInsetUIController_OnExplain(UIControllerBase _1)
+	private void SoulInsetUIController_OnExplain(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SoulSetChange);
 	}
 
-	private void OnWatchSoulGetApproach(ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
+	private void OnWatchSoulGetApproach(ConfigDataSoulSuitInfo p1, List<SoulItemInfo> p2)
 	{
-		TongHunGetApproachUITask.StartUITask(_1, CurrentIntent, _1);
+		TongHunGetApproachUITask.StartUITask(p1, CurrentIntent, p2);
 	}
 
-	private void SoulPackSet_Del(int _1, int _1, long _1)
-	{
-	}
-
-	private void SoulPackSet_Create(int _1, int _1, long _1)
+	private void SoulPackSet_Del(int p1, int p2, long p3)
 	{
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void SoulPackSet_Create(int p1, int p2, long p3)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+	}
+
+	private void AnalyseIntent(UIIntent p1)
+	{
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_equipType = EquipSeparatorType.EquipSeparatorType_Unknow;
-			if (uIIntentCustom.TryGetParam("equipType", out var _2))
+			if (uIIntentCustom.TryGetParam("equipType", out var p2))
 			{
-				m_equipType = (EquipSeparatorType)_2;
+				m_equipType = (EquipSeparatorType)p2;
 			}
 			if (m_equipType != EquipSeparatorType.EquipSeparatorType_Unknow)
 			{

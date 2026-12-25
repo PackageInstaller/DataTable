@@ -14,7 +14,7 @@ using UtilityTools.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class LianYaoEntryUITask(string _1) : UITask(typeof(LianYaoEntryUITask).Name)
+public class LianYaoEntryUITask(string p1) : UITask(typeof(LianYaoEntryUITask).Name)
 {
 	private LianYaoEntryMainUIController m_mainUIController;
 
@@ -70,10 +70,10 @@ public class LianYaoEntryUITask(string _1) : UITask(typeof(LianYaoEntryUITask).N
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static LianYaoEntryUITask StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static LianYaoEntryUITask StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(LianYaoEntryUITask).Name);
-		LianYaoEntryUITask lianYaoEntryUITask = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as LianYaoEntryUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(LianYaoEntryUITask).Name);
+		LianYaoEntryUITask lianYaoEntryUITask = UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2) as LianYaoEntryUITask;
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Emotion_Humor_1");
 		if (lianYaoEntryUITask == null)
 		{
@@ -149,42 +149,42 @@ public class LianYaoEntryUITask(string _1) : UITask(typeof(LianYaoEntryUITask).N
 		if (pipeLineCtx.m_isTaskResume || pipeLineCtx.m_isInitPipeLine)
 		{
 			m_isSelectChallengeMission = true;
-			PlayUIProcess(m_mainUIController.ShowMainUI(_1: true));
-			m_bookUIController.m_mainUIState.SetToUIStateExtra("close", true);
+			PlayUIProcess(m_mainUIController.ShowMainUI(p1: true));
+			m_bookUIController.m_mainUIState.SetToUIStateExtra("close", p2: true);
 		}
 		LianYaoHelper.RefreshRedPoint();
 	}
 
-	private void OnReturnBtnClick(UIControllerBase _1)
+	private void OnReturnBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUIController.ShowMainUI(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUIController.ShowMainUI(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnStartLianYaoGameBtnClick(UIControllerBase _1)
+	private void OnStartLianYaoGameBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnStartLianYaoGameBtnClick");
-		LianYaoGameUITask.StartUITask(RefineDemonGameInstance._0024asc(GameStaticVar.gamePlayer, LianYaoHelper.GetEntryId(), new RandomFix64(new Fix64(UnityEngine.Random.Range(int.MinValue, int.MaxValue))), _1: false), m_currIntent, delegate
+		LianYaoGameUITask.StartUITask(RefineDemonGameInstance._0024uSc(GameStaticVar.gamePlayer, LianYaoHelper.GetEntryId(), new RandomFix64(new Fix64(UnityEngine.Random.Range(int.MinValue, int.MaxValue))), p4: false), m_currIntent, (bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnLianYaoGameIntroBtnClick(UIControllerBase _1)
+	private void OnLianYaoGameIntroBtnClick(UIControllerBase p1)
 	{
 		try
 		{
-			string[] array = ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_LianYaoGuideInfoImage).Split('/');
+			string[] array = ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_LianYaoGuideInfoImage).Split('/');
 			List<int> list = new List<int>();
 			string[] array2 = array;
 			foreach (string s in array2)
 			{
 				list.Add(int.Parse(s));
 			}
-			Singleton<EventManager>.Instance._0024VNb(EventID.GuideGraphicShow, list);
+			Singleton<EventManager>.Instance._0024BOb(EventID.GuideGraphicShow, list);
 		}
 		catch (Exception ex)
 		{
@@ -192,42 +192,42 @@ public class LianYaoEntryUITask(string _1) : UITask(typeof(LianYaoEntryUITask).N
 		}
 	}
 
-	private void OnLianYaoBookBtnClick(UIControllerBase _1)
+	private void OnLianYaoBookBtnClick(UIControllerBase p1)
 	{
 		m_isSelectChallengeMission = false;
 		m_currentMissionType = MissionType.MissionType_RefineDemonInfo;
-		m_bookUIController.SetToggleBtn(_1: false);
+		m_bookUIController.SetToggleBtn(p1: false);
 		UpdateMissionDataAndUI();
-		PlayUIProcess(m_bookUIController.ShowMainUI(_1: true));
-		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.EnterLianYaoDayRedPointParam);
-		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.EnterLianYaoDayRedPointParam, GameStaticVar.playerContext.GetCurrServerTime().DayOfYear);
+		PlayUIProcess(m_bookUIController.ShowMainUI(p1: true));
+		GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.EnterLianYaoDayRedPointParam);
+		GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.EnterLianYaoDayRedPointParam, GameStaticVar.playerContext.GetCurrServerTime().DayOfYear);
 		LianYaoHelper.RefreshRedPoint();
 	}
 
-	private void OnLianYaoBookUICloseBtnClick(UIControllerBase _1)
+	private void OnLianYaoBookUICloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_bookUIController.ShowMainUI(_1: false));
+		PlayUIProcess(m_bookUIController.ShowMainUI(p1: false));
 	}
 
-	private void OnLianYaoBookChallengeBtnClick(UIControllerBase _1)
+	private void OnLianYaoBookChallengeBtnClick(UIControllerBase p1)
 	{
-		m_bookUIController.SetToggleBtn(_1: true);
+		m_bookUIController.SetToggleBtn(p1: true);
 		m_currentMissionType = MissionType.MissionType_RefineDemonChallenge;
 		m_isSelectChallengeMission = true;
 		m_bookUIController.RefreshMissionScrollView(m_processingChallengeMissions, m_challengeCompletedMissions, m_currentMissionType);
 	}
 
-	private void OnLianYaoBookHandBookBtnClick(UIControllerBase _1)
+	private void OnLianYaoBookHandBookBtnClick(UIControllerBase p1)
 	{
-		m_bookUIController.SetToggleBtn(_1: false);
+		m_bookUIController.SetToggleBtn(p1: false);
 		m_currentMissionType = MissionType.MissionType_RefineDemonInfo;
 		m_isSelectChallengeMission = false;
 		m_bookUIController.RefreshMissionScrollView(m_processingHandBookMissions, m_handBookCompletedMissions, m_currentMissionType);
 	}
 
-	private void OnGetMissionRewardBtnClick(int _1)
+	private void OnGetMissionRewardBtnClick(int p1)
 	{
-		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(_1);
+		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(p1);
 		missionCompletedConfirmReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2))
@@ -240,14 +240,14 @@ public class LianYaoEntryUITask(string _1) : UITask(typeof(LianYaoEntryUITask).N
 			}
 			else if (missionCompletedConfirmReqNetTask2.Result == 0)
 			{
-				UpdateMissionDataAndUI(_1: false);
+				UpdateMissionDataAndUI(p1: false);
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask2.Rewards);
 			}
 		};
 		missionCompletedConfirmReqNetTask.Start();
 	}
 
-	private void OnRankListBtnClick(UIControllerBase _1)
+	private void OnRankListBtnClick(UIControllerBase p1)
 	{
 		CommonActivityRankUITask.StartUITask(m_currIntent, RankingListType.RankingListType_YunShanRefineDemon, LianYaoHelper.GetEntryId(), (bool flag) =>
 		{
@@ -258,40 +258,40 @@ public class LianYaoEntryUITask(string _1) : UITask(typeof(LianYaoEntryUITask).N
 		});
 	}
 
-	private void UpdateMissionDataAndUI(bool _1 = true)
+	private void UpdateMissionDataAndUI(bool p1 = true)
 	{
 		RefreshMissionData(MissionType.MissionType_RefineDemonChallenge, m_processingChallengeMissions, m_challengeCompletedMissions);
 		RefreshMissionData(MissionType.MissionType_RefineDemonInfo, m_processingHandBookMissions, m_handBookCompletedMissions);
 		if (m_isSelectChallengeMission)
 		{
-			m_bookUIController.RefreshMissionScrollView(m_processingChallengeMissions, m_challengeCompletedMissions, MissionType.MissionType_RefineDemonChallenge, _1);
+			m_bookUIController.RefreshMissionScrollView(m_processingChallengeMissions, m_challengeCompletedMissions, MissionType.MissionType_RefineDemonChallenge, p1);
 		}
 		else
 		{
-			m_bookUIController.RefreshMissionScrollView(m_processingHandBookMissions, m_handBookCompletedMissions, MissionType.MissionType_RefineDemonInfo, _1);
+			m_bookUIController.RefreshMissionScrollView(m_processingHandBookMissions, m_handBookCompletedMissions, MissionType.MissionType_RefineDemonInfo, p1);
 		}
 		LianYaoHelper.RefreshRedPoint();
 	}
 
-	private void RefreshMissionData(MissionType _1, List<ILBGamePlayerProcessingMissionBase> _1, List<int> _1)
+	private void RefreshMissionData(MissionType p1, List<ILBGamePlayerProcessingMissionBase> p2, List<int> p3)
 	{
-		_1.Clear();
-		_1.Clear();
+		p2.Clear();
+		p3.Clear();
 		int entryId = LianYaoHelper.GetEntryId();
 		ConfigDataRefineDemonEntryInfo configDataRefineDemonEntryInfo = ConfigDataLoader.Instance.GetConfigDataRefineDemonEntryInfo(entryId);
-		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = m_playerContext.GamePlayer._0024KxD();
-		foreach (int item in (_1 == MissionType.MissionType_RefineDemonInfo) ? configDataRefineDemonEntryInfo.InfoMissions : configDataRefineDemonEntryInfo.ChallengeMissions)
+		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = m_playerContext.GamePlayer._0024MyD();
+		foreach (int item in (p1 == MissionType.MissionType_RefineDemonInfo) ? configDataRefineDemonEntryInfo.InfoMissions : configDataRefineDemonEntryInfo.ChallengeMissions)
 		{
-			if (m_playerContext.GamePlayer._0024rxD(item))
+			if (m_playerContext.GamePlayer._0024tyD(item))
 			{
-				_1.Add(item);
+				p3.Add(item);
 				continue;
 			}
 			foreach (ILBGamePlayerProcessingMissionBase item2 in enumerable)
 			{
-				if (item2._0024SHe() == item)
+				if (item2._0024Hje() == item)
 				{
-					_1.Add(item2);
+					p2.Add(item2);
 				}
 			}
 		}

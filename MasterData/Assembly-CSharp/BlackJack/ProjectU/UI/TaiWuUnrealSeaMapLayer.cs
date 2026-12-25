@@ -57,62 +57,62 @@ internal sealed class TaiWuUnrealSeaMapLayer : TaiWuMapLayerBase
 
 	public override RectTransform RolesRoot => m_rolesRoot;
 
-	public void SetViewData(TaiWuUnrealSeaViewData _1)
+	public void SetViewData(TaiWuUnrealSeaViewData p1)
 	{
-		if (m_clientConfig != _1?.ClientConfig)
+		if (m_clientConfig != p1?.ClientConfig)
 		{
-			m_clientConfig = _1?.ClientConfig;
+			m_clientConfig = p1?.ClientConfig;
 			m_moveConfigDict.Clear();
 		}
-		GetUnrealSeaMapObjectComponent()?.UpdateInfo(_1);
+		GetUnrealSeaMapObjectComponent()?.UpdateInfo(p1);
 	}
 
-	public bool SelectBattleNode(TaiWuUnrealSeaNodeViewData _1)
+	public bool SelectBattleNode(TaiWuUnrealSeaNodeViewData p1)
 	{
-		return GetUnrealSeaMapObjectComponent()?.SelectBattleNode(_1) ?? false;
+		return GetUnrealSeaMapObjectComponent()?.SelectBattleNode(p1) ?? false;
 	}
 
-	public bool SelectDialogNode(TaiWuUnrealSeaNodeViewData _1)
+	public bool SelectDialogNode(TaiWuUnrealSeaNodeViewData p1)
 	{
-		return GetUnrealSeaMapObjectComponent()?.SelectDialogNode(_1) ?? false;
+		return GetUnrealSeaMapObjectComponent()?.SelectDialogNode(p1) ?? false;
 	}
 
-	public bool FocusNode(TaiWuUnrealSeaNodeViewData _1)
+	public bool FocusNode(TaiWuUnrealSeaNodeViewData p1)
 	{
-		return GetUnrealSeaMapObjectComponent()?.FocusNode(_1) ?? false;
+		return GetUnrealSeaMapObjectComponent()?.FocusNode(p1) ?? false;
 	}
 
-	public bool TryGetBattleNodeContext(TaiWuUnrealSeaNodeViewData _1, out TaiWuBattleChapterItemUIController _1)
+	public bool TryGetBattleNodeContext(TaiWuUnrealSeaNodeViewData p1, out TaiWuBattleChapterItemUIController p2)
 	{
-		_1 = null;
-		return GetUnrealSeaMapObjectComponent()?.TryGetBattleNodeContext(_1, out _1) ?? false;
+		p2 = null;
+		return GetUnrealSeaMapObjectComponent()?.TryGetBattleNodeContext(p1, out p2) ?? false;
 	}
 
-	public void PlaceRolesToNode(TaiWuUnrealSeaNodeViewData _1)
+	public void PlaceRolesToNode(TaiWuUnrealSeaNodeViewData p1)
 	{
-		GetUnrealSeaMapObjectComponent()?.PlaceRolesToNode(_1);
+		GetUnrealSeaMapObjectComponent()?.PlaceRolesToNode(p1);
 	}
 
-	public bool PlayRoleMove(TaiWuUnrealSeaNodeViewData _1, TaiWuUnrealSeaNodeViewData _1, Action _1)
+	public bool PlayRoleMove(TaiWuUnrealSeaNodeViewData p1, TaiWuUnrealSeaNodeViewData p2, Action p3)
 	{
-		return GetUnrealSeaMapObjectComponent()?.PlayRoleMove(_1, _1, _1) ?? false;
+		return GetUnrealSeaMapObjectComponent()?.PlayRoleMove(p1, p2, p3) ?? false;
 	}
 
-	public bool DebugPlayRoleMove(int _1, Vector2Int _1, Vector2Int _1)
+	public bool DebugPlayRoleMove(int p1, Vector2Int p2, Vector2Int p3)
 	{
-		return GetUnrealSeaMapObjectComponent()?.DebugPlayRoleMove(_1, _1, _1) ?? false;
+		return GetUnrealSeaMapObjectComponent()?.DebugPlayRoleMove(p1, p2, p3) ?? false;
 	}
 
-	public TaiWuMoveConfig GetMoveConfig(int _1)
+	public TaiWuMoveConfig GetMoveConfig(int p1)
 	{
-		if (_1 > 0 && m_moveConfigDict.TryGetValue(_1, out var value) && value != null)
+		if (p1 > 0 && m_moveConfigDict.TryGetValue(p1, out var value) && value != null)
 		{
 			return value;
 		}
-		value = FindMoveConfig(_1);
+		value = FindMoveConfig(p1);
 		if (value != null)
 		{
-			m_moveConfigDict.set_Item(_1, value);
+			m_moveConfigDict.set_Item(p1, value);
 			return value;
 		}
 		if (m_defaultMoveConfig == null && m_mapRoot != null)
@@ -126,33 +126,33 @@ internal sealed class TaiWuUnrealSeaMapLayer : TaiWuMapLayerBase
 		return m_defaultMoveConfig;
 	}
 
-	internal Transform FindMoveConfigNode(string _1)
+	internal Transform FindMoveConfigNode(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return null;
 		}
-		Transform transform = FindMoveConfigNode((gameObject != null) ? gameObject.transform : null, _1);
+		Transform transform = FindMoveConfigNode((gameObject != null) ? gameObject.transform : null, p1);
 		if (transform != null)
 		{
 			return transform;
 		}
-		transform = FindMoveConfigNode((m_mapRoot != null && m_mapRoot.transform.parent != null) ? m_mapRoot.transform.parent : null, _1);
+		transform = FindMoveConfigNode((m_mapRoot != null && m_mapRoot.transform.parent != null) ? m_mapRoot.transform.parent : null, p1);
 		if (transform != null)
 		{
 			return transform;
 		}
-		return FindMoveConfigNode((m_mapRoot != null) ? m_mapRoot.transform : null, _1);
+		return FindMoveConfigNode((m_mapRoot != null) ? m_mapRoot.transform : null, p1);
 	}
 
-	internal void RaiseBattleNodeClick(TaiWuUnrealSeaNodeViewData _1)
+	internal void RaiseBattleNodeClick(TaiWuUnrealSeaNodeViewData p1)
 	{
-		EventOnBattleNodeClick?.Invoke(_1);
+		EventOnBattleNodeClick?.Invoke(p1);
 	}
 
-	internal void RaiseDialogNodeClick(TaiWuUnrealSeaNodeViewData _1)
+	internal void RaiseDialogNodeClick(TaiWuUnrealSeaNodeViewData p1)
 	{
-		EventOnDialogNodeClick?.Invoke(_1);
+		EventOnDialogNodeClick?.Invoke(p1);
 	}
 
 	protected override void RegisterMapComponents()
@@ -168,9 +168,9 @@ internal sealed class TaiWuUnrealSeaMapLayer : TaiWuMapLayerBase
 		RegisterMapComponent(new TaiWuMapDebugComponent());
 	}
 
-	protected override void OnCurrentMapChanged(int _1)
+	protected override void OnCurrentMapChanged(int p1)
 	{
-		base.OnCurrentMapChanged(_1);
+		base.OnCurrentMapChanged(p1);
 		GetMapComponent<TaiWuMapRoleMoveComponent>()?.StopMove();
 		GetUnrealSeaMapObjectComponent()?.HideAllNodes();
 		GetMapComponent<TaiWuMapRoleComponent>()?.HideAllRoles();
@@ -189,9 +189,9 @@ internal sealed class TaiWuUnrealSeaMapLayer : TaiWuMapLayerBase
 		return GetMapComponent<TaiWuUnrealSeaMapObjectComponent>();
 	}
 
-	private TaiWuMoveConfig FindMoveConfig(int _1)
+	private TaiWuMoveConfig FindMoveConfig(int p1)
 	{
-		int mapIndex = GetMapIndex(_1);
+		int mapIndex = GetMapIndex(p1);
 		string moveConfigNodePath = GetMoveConfigNodePath(mapIndex);
 		if (!string.IsNullOrEmpty(moveConfigNodePath))
 		{
@@ -205,7 +205,7 @@ internal sealed class TaiWuUnrealSeaMapLayer : TaiWuMapLayerBase
 		return null;
 	}
 
-	private int GetMapIndex(int _1)
+	private int GetMapIndex(int p1)
 	{
 		if (m_clientConfig == null || m_clientConfig.MapIds == null)
 		{
@@ -213,7 +213,7 @@ internal sealed class TaiWuUnrealSeaMapLayer : TaiWuMapLayerBase
 		}
 		for (int i = 0; i < m_clientConfig.MapIds.Count; i++)
 		{
-			if (m_clientConfig.MapIds.get_Item(i) == _1)
+			if (m_clientConfig.MapIds.get_Item(i) == p1)
 			{
 				return i;
 			}
@@ -221,21 +221,21 @@ internal sealed class TaiWuUnrealSeaMapLayer : TaiWuMapLayerBase
 		return -1;
 	}
 
-	private string GetMoveConfigNodePath(int _1)
+	private string GetMoveConfigNodePath(int p1)
 	{
-		if (m_clientConfig == null || m_clientConfig.MapNodePaths == null || _1 < 0 || _1 >= m_clientConfig.MapNodePaths.Count)
+		if (m_clientConfig == null || m_clientConfig.MapNodePaths == null || p1 < 0 || p1 >= m_clientConfig.MapNodePaths.Count)
 		{
 			return string.Empty;
 		}
-		return m_clientConfig.MapNodePaths.get_Item(_1);
+		return m_clientConfig.MapNodePaths.get_Item(p1);
 	}
 
-	private static Transform FindMoveConfigNode(Transform _1, string _1)
+	private static Transform FindMoveConfigNode(Transform p1, string p2)
 	{
-		if (!(_1 != null))
+		if (!(p1 != null))
 		{
 			return null;
 		}
-		return TaiWuUnrealSeaUIUtility.FindChildByPath(_1, _1);
+		return TaiWuUnrealSeaUIUtility.FindChildByPath(p1, p2);
 	}
 }

@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class GreenSnakeEventListUITask(string _1) : UITask(typeof(GreenSnakeEventListUITask).Name)
+public sealed class GreenSnakeEventListUITask(string p1) : UITask(typeof(GreenSnakeEventListUITask).Name)
 {
 	private ILBOperationalActivityBase m_activityInfo;
 
@@ -46,18 +46,18 @@ public sealed class GreenSnakeEventListUITask(string _1) : UITask(typeof(GreenSn
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GreenSnakeEventListUITask StartTask(ConfigDataUnrealSeaBattleSectionInfo _1, OperationalActivityType _1)
+	public static GreenSnakeEventListUITask StartTask(ConfigDataUnrealSeaBattleSectionInfo p1, OperationalActivityType p2)
 	{
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(_1);
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p2);
 		if (activityInfo == null)
 		{
 			Debug.LogError("GreenSnakeEventListUITask input activityType has not valied activity");
 			return null;
 		}
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(GreenSnakeEventListUITask).Name);
-		uIIntentCustom.SetParam("ConfigDataUnrealSeaBattleSectionInfo", _1);
+		uIIntentCustom.SetParam("ConfigDataUnrealSeaBattleSectionInfo", p1);
 		uIIntentCustom.SetParam("ActivityInfo", activityInfo);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is GreenSnakeEventListUITask result))
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is GreenSnakeEventListUITask result))
 		{
 			Debug.LogError("start GreenSnakeEventListUITask error! ");
 			return null;
@@ -65,10 +65,10 @@ public sealed class GreenSnakeEventListUITask(string _1) : UITask(typeof(GreenSn
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InintFromIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InintFromIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -81,10 +81,10 @@ public sealed class GreenSnakeEventListUITask(string _1) : UITask(typeof(GreenSn
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InintFromIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InintFromIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -160,15 +160,15 @@ public sealed class GreenSnakeEventListUITask(string _1) : UITask(typeof(GreenSn
 	{
 	}
 
-	private void MainCtrlOnEventOnEnter(ConfigDataUnrealSeaLevelInfo _1)
+	private void MainCtrlOnEventOnEnter(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, _1.BattleSceneId))
+		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, p1.BattleSceneId))
 		{
 			if (IsActivityEnd)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
-			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZiD(_1.EnergySuccess))
+			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024BJD(p1.EnergySuccess))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
@@ -176,20 +176,20 @@ public sealed class GreenSnakeEventListUITask(string _1) : UITask(typeof(GreenSn
 			else
 			{
 				Stop();
-				new UnRealSeaBattleReqNetTask(m_activityInfo._0024pIe(), _1).Start();
+				new UnRealSeaBattleReqNetTask(m_activityInfo._0024eke(), p1).Start();
 			}
 		}
 	}
 
-	private void OnEventBless(GameObject _1, ConfigDataUnrealSeaLevelInfo _1)
+	private void OnEventBless(GameObject p1, ConfigDataUnrealSeaLevelInfo p2)
 	{
-		if (_1.Buff.Count == 0)
+		if (p2.Buff.Count == 0)
 		{
 			Debug.LogError("in OnEventBless,buff id is zero!");
 		}
 		else
 		{
-			CharacterBuffDescUITask.StartTask(_1, _1.Buff.get_Item(0));
+			CharacterBuffDescUITask.StartTask(p1, p2.Buff.get_Item(0));
 		}
 	}
 
@@ -198,61 +198,61 @@ public sealed class GreenSnakeEventListUITask(string _1) : UITask(typeof(GreenSn
 		Stop();
 	}
 
-	private void OnEventSweep(ConfigDataUnrealSeaLevelInfo _1)
+	private void OnEventSweep(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		StartSweepNetTask(_1);
+		StartSweepNetTask(p1);
 	}
 
 	private void OnSweepCb()
 	{
 		UpdateView();
-		Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+		Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 	}
 
-	public void StartSweepNetTask(ConfigDataUnrealSeaLevelInfo _1)
+	public void StartSweepNetTask(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		if (OperateActivityUIUtil.IsPastActivity(m_activityInfo._0024pIe()))
+		if (OperateActivityUIUtil.IsPastActivity(m_activityInfo._0024eke()))
 		{
 			return;
 		}
-		int _2;
+		int p2;
 		if (IsActivityEnd)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 		}
-		else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024vzD(m_activityInfo._0024pIe(), _1.ID, out _2))
+		else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024xae(m_activityInfo._0024eke(), p1.ID, out p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
-			if (_2 == 2005)
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
+			if (p2 == 2005)
 			{
 				BuyEnergyUITask.StartUITask();
 			}
 		}
 		else
 		{
-			UnRealSeaBattleSweepReqNetTask unRealSeaBattleSweepReqNetTask = new UnRealSeaBattleSweepReqNetTask(m_activityInfo._0024pIe(), _1);
+			UnRealSeaBattleSweepReqNetTask unRealSeaBattleSweepReqNetTask = new UnRealSeaBattleSweepReqNetTask(m_activityInfo._0024eke(), p1);
 			unRealSeaBattleSweepReqNetTask.EventOnUnrealSeaDlgRecRewardAck = OnRecSweepAck;
 			unRealSeaBattleSweepReqNetTask.Start();
 		}
 	}
 
-	public void OnRecSweepAck(int _1, int _1, List<BagItem> _1)
+	public void OnRecSweepAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p3);
 			UpdateView();
-			Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+			Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 		}
 	}
 
-	private void InintFromIntent(UIIntentCustom _1)
+	private void InintFromIntent(UIIntentCustom p1)
 	{
-		m_curPointNode = _1.GetClassParam<ConfigDataUnrealSeaBattleSectionInfo>("ConfigDataUnrealSeaBattleSectionInfo");
-		m_activityInfo = _1.GetClassParam<ILBOperationalActivityBase>("ActivityInfo");
+		m_curPointNode = p1.GetClassParam<ConfigDataUnrealSeaBattleSectionInfo>("ConfigDataUnrealSeaBattleSectionInfo");
+		m_activityInfo = p1.GetClassParam<ILBOperationalActivityBase>("ActivityInfo");
 	}
 }

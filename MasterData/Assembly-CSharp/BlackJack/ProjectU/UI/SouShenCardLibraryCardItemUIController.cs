@@ -51,7 +51,7 @@ public class SouShenCardLibraryCardItemUIController : UIControllerBase
 
 	public void Init()
 	{
-		m_scrollItemCtrl.Init(this, _1: false);
+		m_scrollItemCtrl.Init(this, p2: false);
 		EventOnButtonClick = null;
 		m_cardCtrl = m_cardRoot.GetComponentInChildren<SouShenCardSimpleShortItemUIController>();
 		m_cardCtrl.Init();
@@ -59,10 +59,10 @@ public class SouShenCardLibraryCardItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollItemCtrl = m_scrollItemCtrl;
-		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, _1);
+		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, p1);
 	}
 
 	public int GetIndex()
@@ -70,17 +70,17 @@ public class SouShenCardLibraryCardItemUIController : UIControllerBase
 		return m_scrollItemCtrl.ItemIndex;
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		m_cardId = _1;
-		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
+		m_cardId = p1;
+		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
 		ENSouShenCardGroupCardType eNCardType = SouShenUIUtility.GetENCardType(configDataSouShenCardInfo.CardType);
-		m_cardCtrl.UpdateItem(m_cardId, _1: false, _1: false, SouShenCardGroupEditUtil.HaveCard(_1, eNCardType), _1: true);
-		int _2 = 0;
-		m_composeObj.SetActiveSafely(GameStaticVar.gamePlayer._0024pEe(m_cardId, out _2));
-		m_selectedObj.SetActiveSafely(m_cardId == _1);
+		m_cardCtrl.UpdateItem(m_cardId, p2: false, p3: false, SouShenCardGroupEditUtil.HaveCard(p1, eNCardType), p5: true);
+		int p3 = 0;
+		m_composeObj.SetActiveSafely(GameStaticVar.gamePlayer._0024XFe(m_cardId, out p3));
+		m_selectedObj.SetActiveSafely(m_cardId == p2);
 		m_nameText.SetTextSafely(configDataSouShenCardInfo.Name);
-		int cardNum = SouShenCardGroupEditUtil.GetCardNum(_1, eNCardType);
+		int cardNum = SouShenCardGroupEditUtil.GetCardNum(p1, eNCardType);
 		m_countText.text = cardNum.ToString();
 		m_newTag.SetActiveSafely(cardNum > 0 && SouShenCardGroupEditUtil.HaveRedPoint(eNCardType, m_cardId));
 		if (cardNum > 0)

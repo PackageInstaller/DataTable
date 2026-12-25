@@ -9,9 +9,9 @@ public class FarmBatchCompleteNetTask : NetWorkTaskBase
 
 	public Dictionary<int, List<BagItem>> m_rewards;
 
-	public FarmBatchCompleteNetTask(int _1)
+	public FarmBatchCompleteNetTask(int p1)
 	{
-		m_buildingId = _1;
+		m_buildingId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,10 +32,10 @@ public class FarmBatchCompleteNetTask : NetWorkTaskBase
 		return m_playerContext.SendHomePlantBatchCompleteReq(m_buildingId);
 	}
 
-	private void OnConfirmBatchComplete(int _1, Dictionary<int, List<BagItem>> _1)
+	private void OnConfirmBatchComplete(int p1, Dictionary<int, List<BagItem>> p2)
 	{
-		Result = _1;
-		m_rewards = _1;
+		Result = p1;
+		m_rewards = p2;
 		OnTransactionComplete();
 	}
 }

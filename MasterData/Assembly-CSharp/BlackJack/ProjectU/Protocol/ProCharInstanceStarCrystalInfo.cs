@@ -37,11 +37,11 @@ public sealed class ProCharInstanceStarCrystalInfo : IMessage<ProCharInstanceSta
 	}
 
 	[DebuggerNonUserCode]
-	public ProCharInstanceStarCrystalInfo(ProCharInstanceStarCrystalInfo _1)
+	public ProCharInstanceStarCrystalInfo(ProCharInstanceStarCrystalInfo p1)
 		: this()
 	{
-		StarCrystalSlot_ = _1.StarCrystalSlot_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		StarCrystalSlot_ = p1.StarCrystalSlot_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class ProCharInstanceStarCrystalInfo : IMessage<ProCharInstanceSta
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCharInstanceStarCrystalInfo);
+		return Equals(p1 as ProCharInstanceStarCrystalInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCharInstanceStarCrystalInfo _1)
+	public bool Equals(ProCharInstanceStarCrystalInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!StarCrystalSlot_.Equals(_1.StarCrystalSlot_))
+		if (!StarCrystalSlot_.Equals(p1.StarCrystalSlot_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class ProCharInstanceStarCrystalInfo : IMessage<ProCharInstanceSta
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		StarCrystalSlot_.WriteTo(_1, _repeated_StarCrystalSlot_codec);
+		StarCrystalSlot_.WriteTo(p1, _repeated_StarCrystalSlot_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class ProCharInstanceStarCrystalInfo : IMessage<ProCharInstanceSta
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCharInstanceStarCrystalInfo _1)
+	public void MergeFrom(ProCharInstanceStarCrystalInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			StarCrystalSlot_.Add(_1.StarCrystalSlot_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			StarCrystalSlot_.Add(p1.StarCrystalSlot_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				StarCrystalSlot_.AddEntriesFrom(_1, _repeated_StarCrystalSlot_codec);
+				StarCrystalSlot_.AddEntriesFrom(p1, _repeated_StarCrystalSlot_codec);
 			}
 		}
 	}

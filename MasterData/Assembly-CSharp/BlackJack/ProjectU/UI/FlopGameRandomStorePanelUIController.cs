@@ -67,43 +67,43 @@ public class FlopGameRandomStorePanelUIController : UIControllerBase
 		SetButtonClickListener("m_buyButton", OnBuyButtonClicked);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdateView(FlopGameRandomStoreUITask.RandomStoreItemData _1, bool _1, List<ItemInfo> _1, Func<int, bool> _1, Action _1)
+	public void UpdateView(FlopGameRandomStoreUITask.RandomStoreItemData p1, bool p2, List<ItemInfo> p3, Func<int, bool> p4, Action p5)
 	{
-		m_rightGroup.SetToUIStateExtra("OptionalPackage", true);
-		m_countGroup.SetToUIStateExtra("Have", true);
-		m_buyButtonState.SetToUIStateExtra(_1 ? "Normal" : "Grey");
-		if (_1 == null)
+		m_rightGroup.SetToUIStateExtra("OptionalPackage", p2: true);
+		m_countGroup.SetToUIStateExtra("Have", p2: true);
+		m_buyButtonState.SetToUIStateExtra(p2 ? "Normal" : "Grey");
+		if (p1 == null)
 		{
-			_1();
+			p5();
 			return;
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.Config.ItemId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.Config.ItemId);
 		if (configDataItemInfo != null)
 		{
-			m_itemTitleText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
-			m_descText.text = FlopGameUtils.GetArtifactDesc(_1.Config.ItemId);
-			m_countText.text = _1.Config.Count.ToString();
+			m_itemTitleText.text = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
+			m_descText.text = FlopGameUtils.GetArtifactDesc(p1.Config.ItemId);
+			m_countText.text = p1.Config.Count.ToString();
 			m_itemImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			m_itemNum.text = GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType).ToString();
-			int num = GameStaticVar.gamePlayer._0024fce();
-			foreach (ItemInfo item in _1)
+			m_itemNum.text = GameStaticVar.gamePlayer._0024Sud(configDataItemInfo.ID, configDataItemInfo.ItemType).ToString();
+			int num = GameStaticVar.gamePlayer._0024hde();
+			foreach (ItemInfo item in p3)
 			{
 				UIUtility.SetItemIcon(m_costIconImage, item.ItemId, item.ItemType);
 				int num2 = Mathf.FloorToInt((float)(item.Count * num) / 100f);
 				m_costValueText.text = num2.ToString();
 				m_costTextGrey.text = num2.ToString();
 			}
-			Event_OnBuyButtonClickedCallBack = _1;
-			Event_OnCloseTask = _1;
+			Event_OnBuyButtonClickedCallBack = p4;
+			Event_OnCloseTask = p5;
 		}
 		else
 		{
-			_1();
+			p5();
 		}
 	}
 
@@ -113,7 +113,7 @@ public class FlopGameRandomStorePanelUIController : UIControllerBase
 		Event_OnCloseTask = null;
 	}
 
-	private void OnBuyButtonClicked(UIControllerBase _1)
+	private void OnBuyButtonClicked(UIControllerBase p1)
 	{
 		bool flag = true;
 		if (Event_OnBuyButtonClickedCallBack != null)

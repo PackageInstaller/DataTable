@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompPrestige : GamePlayerCompPrestigeBase, IGamePlayerCompPrestige, IGamePlayerComp, IGamePlayerPrestige, IGamePlayerPrestigeBase
 {
-	public GamePlayerCompPrestige(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompPrestige(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 }

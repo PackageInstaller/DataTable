@@ -10,78 +10,87 @@ public class ActorBufPropertiesModifyCombatByOtherCharacterProperties : ActorBuf
 
 	protected Fix64 m_cachedValue;
 
-	public ActorBufPropertiesModifyCombatByOtherCharacterProperties(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufPropertiesModifyCombatByOtherCharacterProperties(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	public override void _0024qlC(ActorBufBase p1)
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024jQ(), _0024JQ(), _0024kQ());
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
-		m_cachedValue = Fix64.Zero;
-		foreach (BattleActorBase item in _0024JkC())
+		base._0024qlC(p1);
+		if (p1 is ActorBufPropertiesModifyCombatByOtherCharacterProperties actorBufPropertiesModifyCombatByOtherCharacterProperties)
 		{
-			m_cachedValue += _0024gQ(item) * (Fix64)_0024GQ() / new Fix64(10000);
+			m_cachedValue = actorBufPropertiesModifyCombatByOtherCharacterProperties.m_cachedValue;
 		}
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	protected override void _0024flC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024kQ(), _0024KQ(), _0024lQ());
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
+		m_cachedValue = Fix64.Zero;
+		foreach (BattleActorBase item in _0024hlC())
+		{
+			m_cachedValue += _0024hQ(item) * (Fix64)_0024HQ() / new Fix64(10000);
+		}
 	}
 
-	protected override List<Grid2D> _0024kkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024ZkC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override bool _0024jKC(PropertiesId _1, out Fix64 _1)
+	protected override List<Grid2D> _0024HlC()
 	{
-		if (!_0024DQ(_1, out _1))
+		return m_bufEffectTargetsCollector._0024xlC();
+	}
+
+	protected override bool _0024GLC(PropertiesId p1, out Fix64 p2)
+	{
+		if (!_0024EQ(p1, out p2))
 		{
 			return false;
 		}
-		_1 = _0024eQ(_1);
+		p2 = _0024fQ(p2);
 		return true;
 	}
 
-	internal bool _0024DQ(PropertiesId _1, out Fix64 _1)
+	internal bool _0024EQ(PropertiesId p1, out Fix64 p2)
 	{
-		_1 = Fix64.Zero;
-		if (!_0024OKC())
+		p2 = Fix64.Zero;
+		if (!_0024mLC())
 		{
 			return false;
 		}
-		if (!_0024zkC())
+		if (!_0024WlC())
 		{
 			return false;
 		}
-		if (_1 == _0024DLC())
+		if (p1 == _0024bMC())
 		{
-			_1 = m_cachedValue;
+			p2 = m_cachedValue * _0024gLC(m_level - 1);
 			return true;
 		}
 		return false;
 	}
 
-	internal Fix64 _0024eQ(Fix64 _1)
+	internal Fix64 _0024fQ(Fix64 p1)
 	{
-		int num = _0024hQ();
+		int num = _0024iQ();
 		if (num > 0)
 		{
-			PropertiesId propertiesId = _0024iQ();
-			Fix64 fix = _0024KQ(m_owner, propertiesId) * ((Fix64)num / new Fix64(10000));
-			if (_1 > fix)
+			PropertiesId p2 = _0024jQ();
+			Fix64 fix = _0024LQ(m_owner, p2) * ((Fix64)num / new Fix64(10000));
+			if (p1 > fix)
 			{
-				_1 = fix;
+				p1 = fix;
 			}
 		}
-		return _1;
+		return p1;
 	}
 
-	internal bool _0024EQ()
+	internal bool _0024FQ()
 	{
 		if (m_confInfo.FuncParams.Count > 9)
 		{
@@ -90,25 +99,25 @@ public class ActorBufPropertiesModifyCombatByOtherCharacterProperties : ActorBuf
 		return false;
 	}
 
-	protected override PropertiesId _0024DLC()
+	protected override PropertiesId _0024bMC()
 	{
 		PropertiesId propertiesId = (PropertiesId)m_confInfo.FuncParams.get_Item(4);
 		if (PropertiesHelper.Instance.GetPropertiesInfoById(propertiesId).Algorithm != PropertiesALG.PropertiesALG_Add)
 		{
-			DebugUtility._0024rdb("ActorBufPropertiesModifyCombatByOtherCharacterProperties bufId:{0} propId {1} is not match PropertiesALG.PropertiesALG_Add", _0024wK(), propertiesId);
+			DebugUtility._0024WDb("ActorBufPropertiesModifyCombatByOtherCharacterProperties bufId:{0} propId {1} is not match PropertiesALG.PropertiesALG_Add", _0024wK(), propertiesId);
 		}
 		return propertiesId;
 	}
 
-	protected PropertiesId _0024fQ()
+	protected PropertiesId _0024gQ()
 	{
-		int num = m_confInfo.FuncParams.get_Item(3);
-		return _0024FQ(num);
+		int p = m_confInfo.FuncParams.get_Item(3);
+		return _0024GQ(p);
 	}
 
-	protected PropertiesId _0024FQ(int _1)
+	protected PropertiesId _0024GQ(int p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			1 => PropertiesId.PropertiesId_PhysicDefend_F, 
 			2 => PropertiesId.PropertiesId_MagicDefend_F, 
@@ -119,30 +128,30 @@ public class ActorBufPropertiesModifyCombatByOtherCharacterProperties : ActorBuf
 		};
 	}
 
-	protected Fix64 _0024gQ(BattleActorBase _1)
+	protected Fix64 _0024hQ(BattleActorBase p1)
 	{
 		Fix64 zero = Fix64.Zero;
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return zero;
 		}
-		PropertiesId propertiesId = _0024fQ();
-		zero = _0024KQ(_1, propertiesId);
-		DebugUtility._0024qdb("GerSrcPropertiesValue, src:{0}, result:{1}", _1._0024AFC(), zero);
+		PropertiesId p2 = _0024gQ();
+		zero = _0024LQ(p1, p2);
+		DebugUtility._0024VDb("GerSrcPropertiesValue, src:{0}, result:{1}", p1._0024wgC(), zero);
 		return zero;
 	}
 
-	protected int _0024GQ()
+	protected int _0024HQ()
 	{
 		return m_confInfo.FuncParams.get_Item(5);
 	}
 
-	protected int _0024hQ()
+	protected int _0024iQ()
 	{
 		return m_confInfo.FuncParams.get_Item(6);
 	}
 
-	protected bool _0024HQ()
+	protected bool _0024IQ()
 	{
 		if (m_confInfo.FuncParams.Count > 7)
 		{
@@ -151,42 +160,42 @@ public class ActorBufPropertiesModifyCombatByOtherCharacterProperties : ActorBuf
 		return false;
 	}
 
-	protected PropertiesId _0024iQ()
+	protected PropertiesId _0024jQ()
 	{
 		if (m_confInfo.FuncParams.Count > 8)
 		{
-			int num = m_confInfo.FuncParams.get_Item(8);
-			return _0024FQ(num);
+			int p = m_confInfo.FuncParams.get_Item(8);
+			return _0024GQ(p);
 		}
-		return _0024fQ();
+		return _0024gQ();
 	}
 
-	protected bool _0024IQ()
+	protected bool _0024JQ()
 	{
 		return false;
 	}
 
-	private int _0024jQ()
+	private int _0024kQ()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	private int _0024JQ()
+	private int _0024KQ()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024kQ()
+	private int _0024lQ()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected Fix64 _0024KQ(BattleActorBase _1, PropertiesId _1)
+	protected Fix64 _0024LQ(BattleActorBase p1, PropertiesId p2)
 	{
-		if ((_1 == m_owner) ? _0024IQ() : _0024HQ())
+		if ((p1 == m_owner) ? _0024JQ() : _0024IQ())
 		{
-			return _1._0024qFC(_1);
+			return p1._0024LGC(p2);
 		}
-		return _1._0024yi(_1);
+		return p1._0024yi(p2);
 	}
 }

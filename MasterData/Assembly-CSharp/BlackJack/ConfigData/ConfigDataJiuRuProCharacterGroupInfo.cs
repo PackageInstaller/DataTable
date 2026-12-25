@@ -192,22 +192,22 @@ public sealed class ConfigDataJiuRuProCharacterGroupInfo : IMessage<ConfigDataJi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataJiuRuProCharacterGroupInfo(ConfigDataJiuRuProCharacterGroupInfo _1)
+	public ConfigDataJiuRuProCharacterGroupInfo(ConfigDataJiuRuProCharacterGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharacterGroupType_ = _1.CharacterGroupType_;
-		NormalCharacterList_ = _1.NormalCharacterList_.Clone();
-		NormalCount_ = _1.NormalCount_;
-		RareCharacterList_ = _1.RareCharacterList_.Clone();
-		RareCount_ = _1.RareCount_;
-		HeroCharacterList_ = _1.HeroCharacterList_.Clone();
-		HeroCount_ = _1.HeroCount_;
-		FacilitieList_ = _1.FacilitieList_.Clone();
-		FacilitieCount_ = _1.FacilitieCount_;
-		RandomCharacterList_ = _1.RandomCharacterList_.Clone();
-		AffixId_ = _1.AffixId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharacterGroupType_ = p1.CharacterGroupType_;
+		NormalCharacterList_ = p1.NormalCharacterList_.Clone();
+		NormalCount_ = p1.NormalCount_;
+		RareCharacterList_ = p1.RareCharacterList_.Clone();
+		RareCount_ = p1.RareCount_;
+		HeroCharacterList_ = p1.HeroCharacterList_.Clone();
+		HeroCount_ = p1.HeroCount_;
+		FacilitieList_ = p1.FacilitieList_.Clone();
+		FacilitieCount_ = p1.FacilitieCount_;
+		RandomCharacterList_ = p1.RandomCharacterList_.Clone();
+		AffixId_ = p1.AffixId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -217,71 +217,71 @@ public sealed class ConfigDataJiuRuProCharacterGroupInfo : IMessage<ConfigDataJi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataJiuRuProCharacterGroupInfo);
+		return Equals(p1 as ConfigDataJiuRuProCharacterGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataJiuRuProCharacterGroupInfo _1)
+	public bool Equals(ConfigDataJiuRuProCharacterGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CharacterGroupType != _1.CharacterGroupType)
+		if (CharacterGroupType != p1.CharacterGroupType)
 		{
 			return false;
 		}
-		if (!NormalCharacterList_.Equals(_1.NormalCharacterList_))
+		if (!NormalCharacterList_.Equals(p1.NormalCharacterList_))
 		{
 			return false;
 		}
-		if (NormalCount != _1.NormalCount)
+		if (NormalCount != p1.NormalCount)
 		{
 			return false;
 		}
-		if (!RareCharacterList_.Equals(_1.RareCharacterList_))
+		if (!RareCharacterList_.Equals(p1.RareCharacterList_))
 		{
 			return false;
 		}
-		if (RareCount != _1.RareCount)
+		if (RareCount != p1.RareCount)
 		{
 			return false;
 		}
-		if (!HeroCharacterList_.Equals(_1.HeroCharacterList_))
+		if (!HeroCharacterList_.Equals(p1.HeroCharacterList_))
 		{
 			return false;
 		}
-		if (HeroCount != _1.HeroCount)
+		if (HeroCount != p1.HeroCount)
 		{
 			return false;
 		}
-		if (!FacilitieList_.Equals(_1.FacilitieList_))
+		if (!FacilitieList_.Equals(p1.FacilitieList_))
 		{
 			return false;
 		}
-		if (FacilitieCount != _1.FacilitieCount)
+		if (FacilitieCount != p1.FacilitieCount)
 		{
 			return false;
 		}
-		if (!RandomCharacterList_.Equals(_1.RandomCharacterList_))
+		if (!RandomCharacterList_.Equals(p1.RandomCharacterList_))
 		{
 			return false;
 		}
-		if (AffixId != _1.AffixId)
+		if (AffixId != p1.AffixId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -335,51 +335,51 @@ public sealed class ConfigDataJiuRuProCharacterGroupInfo : IMessage<ConfigDataJi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CharacterGroupType != JiuRuProCharacterGroupType.JiuRuProCharacterGroupType_Normal)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)CharacterGroupType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)CharacterGroupType);
 		}
-		NormalCharacterList_.WriteTo(_1, _repeated_NormalCharacterList_codec);
+		NormalCharacterList_.WriteTo(p1, _repeated_NormalCharacterList_codec);
 		if (NormalCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(NormalCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(NormalCount);
 		}
-		RareCharacterList_.WriteTo(_1, _repeated_RareCharacterList_codec);
+		RareCharacterList_.WriteTo(p1, _repeated_RareCharacterList_codec);
 		if (RareCount != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(RareCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(RareCount);
 		}
-		HeroCharacterList_.WriteTo(_1, _repeated_HeroCharacterList_codec);
+		HeroCharacterList_.WriteTo(p1, _repeated_HeroCharacterList_codec);
 		if (HeroCount != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(HeroCount);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(HeroCount);
 		}
-		FacilitieList_.WriteTo(_1, _repeated_FacilitieList_codec);
+		FacilitieList_.WriteTo(p1, _repeated_FacilitieList_codec);
 		if (FacilitieCount != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(FacilitieCount);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(FacilitieCount);
 		}
-		RandomCharacterList_.WriteTo(_1, _repeated_RandomCharacterList_codec);
+		RandomCharacterList_.WriteTo(p1, _repeated_RandomCharacterList_codec);
 		if (AffixId != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(AffixId);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(AffixId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -428,24 +428,24 @@ public sealed class ConfigDataJiuRuProCharacterGroupInfo : IMessage<ConfigDataJi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataJiuRuProCharacterGroupInfo _1)
+	public void MergeFrom(ConfigDataJiuRuProCharacterGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CharacterGroupType != JiuRuProCharacterGroupType.JiuRuProCharacterGroupType_Normal)
+		if (p1.CharacterGroupType != JiuRuProCharacterGroupType.JiuRuProCharacterGroupType_Normal)
 		{
-			CharacterGroupType = _1.CharacterGroupType;
+			CharacterGroupType = p1.CharacterGroupType;
 		}
 		if (NormalCharacterList_ == CommonFields.DefaultInts)
 		{
 			NormalCharacterList_ = CommonFields.TempInts;
-			NormalCharacterList_.Add(_1.NormalCharacterList_);
+			NormalCharacterList_.Add(p1.NormalCharacterList_);
 			if (NormalCharacterList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -457,16 +457,16 @@ public sealed class ConfigDataJiuRuProCharacterGroupInfo : IMessage<ConfigDataJi
 		}
 		else
 		{
-			NormalCharacterList_.Add(_1.NormalCharacterList_);
+			NormalCharacterList_.Add(p1.NormalCharacterList_);
 		}
-		if (_1.NormalCount != 0)
+		if (p1.NormalCount != 0)
 		{
-			NormalCount = _1.NormalCount;
+			NormalCount = p1.NormalCount;
 		}
 		if (RareCharacterList_ == CommonFields.DefaultInts)
 		{
 			RareCharacterList_ = CommonFields.TempInts;
-			RareCharacterList_.Add(_1.RareCharacterList_);
+			RareCharacterList_.Add(p1.RareCharacterList_);
 			if (RareCharacterList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -478,16 +478,16 @@ public sealed class ConfigDataJiuRuProCharacterGroupInfo : IMessage<ConfigDataJi
 		}
 		else
 		{
-			RareCharacterList_.Add(_1.RareCharacterList_);
+			RareCharacterList_.Add(p1.RareCharacterList_);
 		}
-		if (_1.RareCount != 0)
+		if (p1.RareCount != 0)
 		{
-			RareCount = _1.RareCount;
+			RareCount = p1.RareCount;
 		}
 		if (HeroCharacterList_ == CommonFields.DefaultInts)
 		{
 			HeroCharacterList_ = CommonFields.TempInts;
-			HeroCharacterList_.Add(_1.HeroCharacterList_);
+			HeroCharacterList_.Add(p1.HeroCharacterList_);
 			if (HeroCharacterList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -499,16 +499,16 @@ public sealed class ConfigDataJiuRuProCharacterGroupInfo : IMessage<ConfigDataJi
 		}
 		else
 		{
-			HeroCharacterList_.Add(_1.HeroCharacterList_);
+			HeroCharacterList_.Add(p1.HeroCharacterList_);
 		}
-		if (_1.HeroCount != 0)
+		if (p1.HeroCount != 0)
 		{
-			HeroCount = _1.HeroCount;
+			HeroCount = p1.HeroCount;
 		}
 		if (FacilitieList_ == CommonFields.DefaultInts)
 		{
 			FacilitieList_ = CommonFields.TempInts;
-			FacilitieList_.Add(_1.FacilitieList_);
+			FacilitieList_.Add(p1.FacilitieList_);
 			if (FacilitieList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -520,16 +520,16 @@ public sealed class ConfigDataJiuRuProCharacterGroupInfo : IMessage<ConfigDataJi
 		}
 		else
 		{
-			FacilitieList_.Add(_1.FacilitieList_);
+			FacilitieList_.Add(p1.FacilitieList_);
 		}
-		if (_1.FacilitieCount != 0)
+		if (p1.FacilitieCount != 0)
 		{
-			FacilitieCount = _1.FacilitieCount;
+			FacilitieCount = p1.FacilitieCount;
 		}
 		if (RandomCharacterList_ == CommonFields.DefaultInts)
 		{
 			RandomCharacterList_ = CommonFields.TempInts;
-			RandomCharacterList_.Add(_1.RandomCharacterList_);
+			RandomCharacterList_.Add(p1.RandomCharacterList_);
 			if (RandomCharacterList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -541,38 +541,38 @@ public sealed class ConfigDataJiuRuProCharacterGroupInfo : IMessage<ConfigDataJi
 		}
 		else
 		{
-			RandomCharacterList_.Add(_1.RandomCharacterList_);
+			RandomCharacterList_.Add(p1.RandomCharacterList_);
 		}
-		if (_1.AffixId != 0)
+		if (p1.AffixId != 0)
 		{
-			AffixId = _1.AffixId;
+			AffixId = p1.AffixId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CharacterGroupType_ = (JiuRuProCharacterGroupType)_1.ReadEnum();
+				CharacterGroupType_ = (JiuRuProCharacterGroupType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (NormalCharacterList_ == CommonFields.DefaultInts)
 				{
 					NormalCharacterList_ = CommonFields.TempInts;
-					NormalCharacterList_.AddEntriesFrom(_1, _repeated_NormalCharacterList_codec);
+					NormalCharacterList_.AddEntriesFrom(p1, _repeated_NormalCharacterList_codec);
 					if (NormalCharacterList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -584,18 +584,18 @@ public sealed class ConfigDataJiuRuProCharacterGroupInfo : IMessage<ConfigDataJi
 				}
 				else
 				{
-					NormalCharacterList_.AddEntriesFrom(_1, _repeated_NormalCharacterList_codec);
+					NormalCharacterList_.AddEntriesFrom(p1, _repeated_NormalCharacterList_codec);
 				}
 				break;
 			case 40u:
-				NormalCount = _1.ReadInt32();
+				NormalCount = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (RareCharacterList_ == CommonFields.DefaultInts)
 				{
 					RareCharacterList_ = CommonFields.TempInts;
-					RareCharacterList_.AddEntriesFrom(_1, _repeated_RareCharacterList_codec);
+					RareCharacterList_.AddEntriesFrom(p1, _repeated_RareCharacterList_codec);
 					if (RareCharacterList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -607,18 +607,18 @@ public sealed class ConfigDataJiuRuProCharacterGroupInfo : IMessage<ConfigDataJi
 				}
 				else
 				{
-					RareCharacterList_.AddEntriesFrom(_1, _repeated_RareCharacterList_codec);
+					RareCharacterList_.AddEntriesFrom(p1, _repeated_RareCharacterList_codec);
 				}
 				break;
 			case 56u:
-				RareCount = _1.ReadInt32();
+				RareCount = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (HeroCharacterList_ == CommonFields.DefaultInts)
 				{
 					HeroCharacterList_ = CommonFields.TempInts;
-					HeroCharacterList_.AddEntriesFrom(_1, _repeated_HeroCharacterList_codec);
+					HeroCharacterList_.AddEntriesFrom(p1, _repeated_HeroCharacterList_codec);
 					if (HeroCharacterList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -630,18 +630,18 @@ public sealed class ConfigDataJiuRuProCharacterGroupInfo : IMessage<ConfigDataJi
 				}
 				else
 				{
-					HeroCharacterList_.AddEntriesFrom(_1, _repeated_HeroCharacterList_codec);
+					HeroCharacterList_.AddEntriesFrom(p1, _repeated_HeroCharacterList_codec);
 				}
 				break;
 			case 72u:
-				HeroCount = _1.ReadInt32();
+				HeroCount = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
 				if (FacilitieList_ == CommonFields.DefaultInts)
 				{
 					FacilitieList_ = CommonFields.TempInts;
-					FacilitieList_.AddEntriesFrom(_1, _repeated_FacilitieList_codec);
+					FacilitieList_.AddEntriesFrom(p1, _repeated_FacilitieList_codec);
 					if (FacilitieList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -653,18 +653,18 @@ public sealed class ConfigDataJiuRuProCharacterGroupInfo : IMessage<ConfigDataJi
 				}
 				else
 				{
-					FacilitieList_.AddEntriesFrom(_1, _repeated_FacilitieList_codec);
+					FacilitieList_.AddEntriesFrom(p1, _repeated_FacilitieList_codec);
 				}
 				break;
 			case 88u:
-				FacilitieCount = _1.ReadInt32();
+				FacilitieCount = p1.ReadInt32();
 				break;
 			case 96u:
 			case 98u:
 				if (RandomCharacterList_ == CommonFields.DefaultInts)
 				{
 					RandomCharacterList_ = CommonFields.TempInts;
-					RandomCharacterList_.AddEntriesFrom(_1, _repeated_RandomCharacterList_codec);
+					RandomCharacterList_.AddEntriesFrom(p1, _repeated_RandomCharacterList_codec);
 					if (RandomCharacterList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -676,11 +676,11 @@ public sealed class ConfigDataJiuRuProCharacterGroupInfo : IMessage<ConfigDataJi
 				}
 				else
 				{
-					RandomCharacterList_.AddEntriesFrom(_1, _repeated_RandomCharacterList_codec);
+					RandomCharacterList_.AddEntriesFrom(p1, _repeated_RandomCharacterList_codec);
 				}
 				break;
 			case 104u:
-				AffixId = _1.ReadInt32();
+				AffixId = p1.ReadInt32();
 				break;
 			}
 		}

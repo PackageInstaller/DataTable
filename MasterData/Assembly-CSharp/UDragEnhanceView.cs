@@ -7,9 +7,9 @@ public class UDragEnhanceView : EventTrigger
 
 	protected bool m_isIndrag;
 
-	public void SetScrollView(EnhanceScrollView _1)
+	public void SetScrollView(EnhanceScrollView p1)
 	{
-		enhanceScrollView = _1;
+		enhanceScrollView = p1;
 	}
 
 	public bool Drag()
@@ -17,31 +17,31 @@ public class UDragEnhanceView : EventTrigger
 		return m_isIndrag;
 	}
 
-	public override void OnBeginDrag(PointerEventData _1)
+	public override void OnBeginDrag(PointerEventData p1)
 	{
-		base.OnBeginDrag(_1);
+		base.OnBeginDrag(p1);
 		if (enhanceScrollView != null)
 		{
 			enhanceScrollView.OnDragEnhanceViewBegin();
 		}
 	}
 
-	public override void OnDrag(PointerEventData _1)
+	public override void OnDrag(PointerEventData p1)
 	{
-		base.OnDrag(_1);
+		base.OnDrag(p1);
 		if (enhanceScrollView != null)
 		{
-			enhanceScrollView.OnDragEnhanceViewMove(_1.delta);
+			enhanceScrollView.OnDragEnhanceViewMove(p1.delta);
 		}
-		if (Mathf.Abs(_1.delta.x) > 0.5f)
+		if (Mathf.Abs(p1.delta.x) > 0.5f)
 		{
 			m_isIndrag = true;
 		}
 	}
 
-	public override void OnEndDrag(PointerEventData _1)
+	public override void OnEndDrag(PointerEventData p1)
 	{
-		base.OnEndDrag(_1);
+		base.OnEndDrag(p1);
 		if (enhanceScrollView != null)
 		{
 			enhanceScrollView.OnDragEnhanceViewEnd();

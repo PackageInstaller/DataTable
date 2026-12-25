@@ -8,10 +8,10 @@ public class DelegateMissionActorInfo
 
 	public int heropower;
 
-	public DelegateMissionActorInfo(int _1, int _1, int _1)
+	public DelegateMissionActorInfo(int p1, int p2, int p3)
 	{
-		heroid = _1;
-		herolevel = _1;
-		heropower = _1;
+		heroid = p1;
+		herolevel = p2;
+		heropower = p3;
 	}
 }

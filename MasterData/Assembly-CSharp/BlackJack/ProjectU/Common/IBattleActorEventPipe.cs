@@ -2,9 +2,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorEventPipe
 {
-	void _0024rFC(ILogicEventListener _1);
+	void _0024MGC(ILogicEventListener p1);
 
-	void _0024RFC(ILogicEventListener _1);
+	void _0024nGC(ILogicEventListener p1);
 
-	void _0024sFC(LogicEvent _1);
+	void _0024NGC(LogicEvent p1);
 }

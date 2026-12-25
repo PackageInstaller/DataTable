@@ -16,7 +16,7 @@ public class BattleResultRiftReviewDialogue : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_sectionId = RiftReviewUtils.GetAchievementDialogueConfigByBattleSceneID(Singleton<BattleManager>.Instance.mainBattle._0024ADd()).ID;
+		m_sectionId = RiftReviewUtils.GetAchievementDialogueConfigByBattleSceneID(Singleton<BattleManager>.Instance.mainBattle._0024CEd()).ID;
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()

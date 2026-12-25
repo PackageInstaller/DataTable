@@ -40,9 +40,9 @@ public class YunShanMapSceneController : YunShanMapSceneControllerBase
 
 	public event Action EventOnResumeAll;
 
-	public void Init(UnitySceneLayer _1, int _1)
+	public void Init(UnitySceneLayer p1, int p2)
 	{
-		foreach (GameObject unitySceneRootObj in _1.UnitySceneRootObjs)
+		foreach (GameObject unitySceneRootObj in p1.UnitySceneRootObjs)
 		{
 			if (unitySceneRootObj.name.Equals("Root"))
 			{
@@ -54,7 +54,7 @@ public class YunShanMapSceneController : YunShanMapSceneControllerBase
 				m_screenEffect = m_mainCamera.GetComponent<ScreenRotateOverlay>();
 			}
 		}
-		m_areaId = _1;
+		m_areaId = p2;
 		InitAllEvent();
 		UpdateAllEvent();
 		LoadActor("Assets/GameProject/RuntimeAssets/Scenes/YunShanSeries/Actor/Hero_ABS/HeroActor.prefab");
@@ -66,13 +66,13 @@ public class YunShanMapSceneController : YunShanMapSceneControllerBase
 		TickAllEvent();
 		if (m_heroCtrl != null && m_heroCtrl.IsMoving)
 		{
-			SaveHeroPosition(_1: false);
+			SaveHeroPosition(p1: false);
 		}
 	}
 
-	public void LoadActor(string _1)
+	public void LoadActor(string p1)
 	{
-		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(_1);
+		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(p1);
 		if (!(gameObject == null))
 		{
 			GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(gameObject, m_actorDummy);
@@ -86,34 +86,34 @@ public class YunShanMapSceneController : YunShanMapSceneControllerBase
 		}
 	}
 
-	public void SpawnHeroActor(bool _1)
+	public void SpawnHeroActor(bool p1)
 	{
-		if (Singleton<YunShanLocalDataManager>.Instance.GetPositionByAreaId(m_areaId, out var _2))
+		if (Singleton<YunShanLocalDataManager>.Instance.GetPositionByAreaId(m_areaId, out var p2))
 		{
-			if (_1)
+			if (p1)
 			{
-				Vector3 vector = _2;
+				Vector3 p3 = p2;
 				float num = float.MaxValue;
 				for (int i = 0; i < m_spawnPointRoot.childCount; i++)
 				{
 					Transform child = m_spawnPointRoot.GetChild(i);
-					float num2 = YunShanUIUtility.Distance(vector, child.position);
+					float num2 = YunShanUIUtility.Distance(p3, child.position);
 					if (num2 < num)
 					{
 						num = num2;
-						_2 = child.position;
+						p2 = child.position;
 					}
 				}
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_YunShanRespawnTips);
 			}
-			m_heroCtrl.SetPosition(_2);
+			m_heroCtrl.SetPosition(p2);
 		}
 		else
 		{
 			Vector3 position = m_actorDummy.position;
 			m_heroCtrl.SetPosition(position);
 		}
-		SaveHeroPosition(_1: true);
+		SaveHeroPosition(p1: true);
 	}
 
 	public void StopMoveActor()
@@ -124,25 +124,25 @@ public class YunShanMapSceneController : YunShanMapSceneControllerBase
 		}
 	}
 
-	public void StartMoveActor(Vector2 _1)
+	public void StartMoveActor(Vector2 p1)
 	{
 		if (!(m_heroCtrl == null))
 		{
-			m_heroCtrl.StartMove(_1);
+			m_heroCtrl.StartMove(p1);
 		}
 	}
 
-	public void OnClickTerrain(Vector3 _1)
+	public void OnClickTerrain(Vector3 p1)
 	{
-		m_heroCtrl.StartNavigation(_1);
+		m_heroCtrl.StartNavigation(p1);
 	}
 
-	private void SaveHeroPosition(bool _1)
+	private void SaveHeroPosition(bool p1)
 	{
 		Singleton<YunShanLocalDataManager>.Instance.SavePositionByAreaId(m_areaId, m_heroCtrl.Position);
-		if (_1)
+		if (p1)
 		{
-			Singleton<YunShanLocalDataManager>.Instance.Save(_1: true);
+			Singleton<YunShanLocalDataManager>.Instance.Save(p1: true);
 		}
 	}
 
@@ -159,10 +159,10 @@ public class YunShanMapSceneController : YunShanMapSceneControllerBase
 			{
 				if (!CheckEventValid(yunShanMapEventDesc.ConfigId))
 				{
-					yunShanMapEventDesc.SetActiveSafely(_1: false);
+					yunShanMapEventDesc.SetActiveSafely(p2: false);
 					continue;
 				}
-				yunShanMapEventDesc.SetActiveSafely(_1: true);
+				yunShanMapEventDesc.SetActiveSafely(p2: true);
 				m_eventControllers.Add(YunShanMapEventController.CreateEventController(yunShanMapEventDesc, this));
 			}
 			else if (yunShanMapEventDesc.gameObject.activeSelf)
@@ -193,7 +193,7 @@ public class YunShanMapSceneController : YunShanMapSceneControllerBase
 		}
 		foreach (YunShanMapEventControllerBase eventController2 in m_eventControllers)
 		{
-			if (!(eventController2 == null) && eventController2.IsActive && eventController2.IsEnable && eventController2.IsAutoTrigger && (m_lastHandleEventId != eventController2.EventId || m_lastResumeTime + eventController2.AutoTriggerCooldown < Time.realtimeSinceStartup) && HandleEvent(eventController2 as YunShanMapEventController, _1: true))
+			if (!(eventController2 == null) && eventController2.IsActive && eventController2.IsEnable && eventController2.IsAutoTrigger && (m_lastHandleEventId != eventController2.EventId || m_lastResumeTime + eventController2.AutoTriggerCooldown < Time.realtimeSinceStartup) && HandleEvent(eventController2 as YunShanMapEventController, p2: true))
 			{
 				break;
 			}
@@ -211,11 +211,11 @@ public class YunShanMapSceneController : YunShanMapSceneControllerBase
 				yunShanMapEventControllerBase.IsActive = yunShanMapEventControllerBase.CheckIsActive();
 				if (yunShanMapEventControllerBase.IsActive)
 				{
-					yunShanMapEventControllerBase.SetActiveSafely(_1: true);
+					yunShanMapEventControllerBase.SetActiveSafely(p2: true);
 				}
 				else
 				{
-					yunShanMapEventControllerBase.SetActiveSafely(_1: false);
+					yunShanMapEventControllerBase.SetActiveSafely(p2: false);
 					if (yunShanMapEventControllerBase.EventId != 0 && YunShanUIUtility.CheckEventFinished(entryId, yunShanMapEventControllerBase.EventId))
 					{
 						m_eventControllers.RemoveAt(num);
@@ -230,14 +230,14 @@ public class YunShanMapSceneController : YunShanMapSceneControllerBase
 		return ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(m_areaId)?.EntryId ?? 0;
 	}
 
-	private bool CheckEventValid(int _1)
+	private bool CheckEventValid(int p1)
 	{
-		ConfigDataYunShanEventInfo configDataYunShanEventInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEventInfo(_1);
+		ConfigDataYunShanEventInfo configDataYunShanEventInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEventInfo(p1);
 		if (configDataYunShanEventInfo == null || configDataYunShanEventInfo.Area != m_areaId)
 		{
 			return false;
 		}
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return true;
 		}
@@ -252,46 +252,46 @@ public class YunShanMapSceneController : YunShanMapSceneControllerBase
 				}
 			}
 		}
-		else if (!YunShanUIUtility.CheckEventFinished(entryId, _1))
+		else if (!YunShanUIUtility.CheckEventFinished(entryId, p1))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public bool HandleEvent(YunShanMapEventController _1, bool _1)
+	public bool HandleEvent(YunShanMapEventController p1, bool p2)
 	{
-		if (_1 == null || _1.TriggerType == YunShanEventTriggerType.YunShanEventTriggerType_None)
+		if (p1 == null || p1.TriggerType == YunShanEventTriggerType.YunShanEventTriggerType_None)
 		{
 			return false;
 		}
-		float num = YunShanUIUtility.Distance(_1.Position, m_heroCtrl.Position);
-		if ((_1 && (_1.CheckHeroIsInAutoTriggerCollider(m_heroCtrl.Position) || num < AutoTriggerHandleDistance)) || (!_1 && num < ClickHandleDistance))
+		float num = YunShanUIUtility.Distance(p1.Position, m_heroCtrl.Position);
+		if ((p2 && (p1.CheckHeroIsInAutoTriggerCollider(m_heroCtrl.Position) || num < AutoTriggerHandleDistance)) || (!p2 && num < ClickHandleDistance))
 		{
 			PauseAll("HandleEvent");
-			SaveHeroPosition(_1: true);
-			m_lastHandleEventId = _1.EventId;
-			if (_1 && _1.TriggerType == YunShanEventTriggerType.YunShanEventTriggerType_Battle)
+			SaveHeroPosition(p1: true);
+			m_lastHandleEventId = p1.EventId;
+			if (p2 && p1.TriggerType == YunShanEventTriggerType.YunShanEventTriggerType_Battle)
 			{
 				m_screenEffect.StartRotateOverlay();
 				AudioPlayUtility.PlaySoundIndependently("UI_YunHeShan_JinZhanDou");
-				UIManager.Instance.GlobalUIInputEnable("YunShanMapSceneController.HandleEvent", _1: false);
+				UIManager.Instance.GlobalUIInputEnable("YunShanMapSceneController.HandleEvent", p2: false);
 				Singleton<TimerManager>.Instance.Start(1f, () =>
 				{
-					UIManager.Instance.GlobalUIInputEnable("YunShanMapSceneController.HandleEvent", _1: true);
+					UIManager.Instance.GlobalUIInputEnable("YunShanMapSceneController.HandleEvent", p2: true);
 					if (EventOnHandleEvent != null)
 					{
-						EventOnHandleEvent(_1.EventId);
+						EventOnHandleEvent(p1.EventId);
 					}
 				});
 			}
 			else if (EventOnHandleEvent != null)
 			{
-				EventOnHandleEvent(_1.EventId);
+				EventOnHandleEvent(p1.EventId);
 			}
 			return true;
 		}
-		if (!_1)
+		if (!p2)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_YunShanDistanceTooFar);
 		}

@@ -45,26 +45,26 @@ public class MidAutumnActivityEntryUICtrl_OB33 : UIControllerBase
 
 	public event Action<GameFunctionType> EventOnFuncItemClicked;
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[MidAutumnActivityEntryUICtrl_OB33] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[MidAutumnActivityEntryUICtrl_OB33] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[MidAutumnActivityEntryUICtrl_OB33] {_1}");
+			Debug.Log($"[MidAutumnActivityEntryUICtrl_OB33] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[MidAutumnActivityEntryUICtrl_OB33] {_1}");
+		Debug.LogWarning($"[MidAutumnActivityEntryUICtrl_OB33] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[MidAutumnActivityEntryUICtrl_OB33] {_1}");
+		Debug.LogError($"[MidAutumnActivityEntryUICtrl_OB33] {p1}");
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -89,26 +89,26 @@ public class MidAutumnActivityEntryUICtrl_OB33 : UIControllerBase
 		m_funcItemCtrls = new List<MidAutumnActivityFuncItemController>();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SetBelongTask(MidAutumnActivityEntryUITask_OB33 _1)
+	public void SetBelongTask(MidAutumnActivityEntryUITask_OB33 p1)
 	{
-		m_belongTask = _1;
+		m_belongTask = p1;
 		if ((bool)m_currencyUICtrl)
 		{
-			m_currencyUICtrl.m_belongTask = _1;
+			m_currencyUICtrl.m_belongTask = p1;
 		}
 	}
 
-	private void OnFuncItemClick(GameFunctionType _1)
+	private void OnFuncItemClick(GameFunctionType p1)
 	{
 		if (EventOnFuncItemClicked != null)
 		{
-			EventOnFuncItemClicked(_1);
+			EventOnFuncItemClicked(p1);
 		}
 	}
 
@@ -120,17 +120,17 @@ public class MidAutumnActivityEntryUICtrl_OB33 : UIControllerBase
 		}
 	}
 
-	public void RefreshBookState(int _1)
+	public void RefreshBookState(int p1)
 	{
-		string text = string.Empty;
-		string text2 = string.Empty;
-		ConfigDataZhongQiuUIComplement configDataZhongQiuUIComplement = ConfigDataLoader.Instance.GetConfigDataZhongQiuUIComplement(_1);
+		string p2 = string.Empty;
+		string p3 = string.Empty;
+		ConfigDataZhongQiuUIComplement configDataZhongQiuUIComplement = ConfigDataLoader.Instance.GetConfigDataZhongQiuUIComplement(p1);
 		if (configDataZhongQiuUIComplement != null)
 		{
-			text = configDataZhongQiuUIComplement.GetLocBookTitle1();
-			text2 = configDataZhongQiuUIComplement.GetLocBookTitle2();
+			p2 = configDataZhongQiuUIComplement.GetLocBookTitle1();
+			p3 = configDataZhongQiuUIComplement.GetLocBookTitle2();
 		}
-		m_txtBookName.SetTextSafely(text);
-		m_txtBookHeroName.SetTextSafely(text2);
+		m_txtBookName.SetTextSafely(p2);
+		m_txtBookHeroName.SetTextSafely(p3);
 	}
 }

@@ -54,12 +54,12 @@ public sealed class SoulRemakeReq : IMessage<SoulRemakeReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public SoulRemakeReq(SoulRemakeReq _1)
+	public SoulRemakeReq(SoulRemakeReq p1)
 		: this()
 	{
-		SoulMaterialInsIds_ = _1.SoulMaterialInsIds_.Clone();
-		LockPropertyId_ = _1.LockPropertyId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SoulMaterialInsIds_ = p1.SoulMaterialInsIds_.Clone();
+		LockPropertyId_ = p1.LockPropertyId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class SoulRemakeReq : IMessage<SoulRemakeReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SoulRemakeReq);
+		return Equals(p1 as SoulRemakeReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SoulRemakeReq _1)
+	public bool Equals(SoulRemakeReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!SoulMaterialInsIds_.Equals(_1.SoulMaterialInsIds_))
+		if (!SoulMaterialInsIds_.Equals(p1.SoulMaterialInsIds_))
 		{
 			return false;
 		}
-		if (LockPropertyId != _1.LockPropertyId)
+		if (LockPropertyId != p1.LockPropertyId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class SoulRemakeReq : IMessage<SoulRemakeReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		SoulMaterialInsIds_.WriteTo(_1, _repeated_SoulMaterialInsIds_codec);
+		SoulMaterialInsIds_.WriteTo(p1, _repeated_SoulMaterialInsIds_codec);
 		if (LockPropertyId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LockPropertyId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LockPropertyId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,36 +150,36 @@ public sealed class SoulRemakeReq : IMessage<SoulRemakeReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SoulRemakeReq _1)
+	public void MergeFrom(SoulRemakeReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			SoulMaterialInsIds_.Add(_1.SoulMaterialInsIds_);
-			if (_1.LockPropertyId != 0)
+			SoulMaterialInsIds_.Add(p1.SoulMaterialInsIds_);
+			if (p1.LockPropertyId != 0)
 			{
-				LockPropertyId = _1.LockPropertyId;
+				LockPropertyId = p1.LockPropertyId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
 			case 10u:
-				SoulMaterialInsIds_.AddEntriesFrom(_1, _repeated_SoulMaterialInsIds_codec);
+				SoulMaterialInsIds_.AddEntriesFrom(p1, _repeated_SoulMaterialInsIds_codec);
 				break;
 			case 16u:
-				LockPropertyId = _1.ReadInt32();
+				LockPropertyId = p1.ReadInt32();
 				break;
 			}
 		}

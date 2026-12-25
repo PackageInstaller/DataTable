@@ -47,22 +47,22 @@ public class HappeningManager : Singleton<HappeningManager>
 
 	private ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public void StartWaypointEvent(int _1, WayPointInfo _1, WayPointInfo _1, bool _1 = false, Action _1 = null)
+	public void StartWaypointEvent(int p1, WayPointInfo p2, WayPointInfo p3, bool p4 = false, Action p5 = null)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			Debug.LogError("event is 0, error !");
 			return;
 		}
-		WayPointEventInfo info = new WayPointEventInfo(_1, _1);
-		m_happening.InitWayPointInfo(BattleType.BattleType_WayPointEvent, info, _1, _1, info.m_battleSceneId);
-		if (_1)
+		WayPointEventInfo info = new WayPointEventInfo(p1, p2);
+		m_happening.InitWayPointInfo(BattleType.BattleType_WayPointEvent, info, p2, p3, info.m_battleSceneId);
+		if (p4)
 		{
-			int _2 = 0;
-			if (!m_playerContext.GamePlayer._0024JWD(_1.m_id, _1, 0, out _2))
+			int p6 = 0;
+			if (!m_playerContext.GamePlayer._0024LXD(p2.m_id, p1, 0, out p6))
 			{
-				WorldMapUtil.HandlePlayerMoveError(_2, _1);
-				_1?.Invoke();
+				WorldMapUtil.HandlePlayerMoveError(p6, p1);
+				p5?.Invoke();
 				return;
 			}
 		}
@@ -75,7 +75,7 @@ public class HappeningManager : Singleton<HappeningManager>
 			ShowBattlePanel();
 			return;
 		case WayPointEventFuncType.WayPointEventFuncType_Monster:
-			WorldMapEnterSmallScenarioUITask.StartUITask(_1, () =>
+			WorldMapEnterSmallScenarioUITask.StartUITask(p1, () =>
 			{
 				StartHappening(BattleType.BattleType_WayPointEvent, info.m_battleSceneId, info.m_dialogInfoBefore);
 			});
@@ -85,10 +85,10 @@ public class HappeningManager : Singleton<HappeningManager>
 			StartHappening(BattleType.BattleType_WayPointEvent, info.m_battleSceneId, info.m_dialogInfoBefore);
 			return;
 		case WayPointEventFuncType.WayPointEventFuncType_Transfer:
-			MapTransferChange(_1, _1);
+			MapTransferChange(p1, p2);
 			return;
 		}
-		if (_1.Config.WayPointType == WayPointType.WayPointType_Mirror)
+		if (p2.Config.WayPointType == WayPointType.WayPointType_Mirror)
 		{
 			if (WorldMapTask.Instance() != null)
 			{
@@ -101,9 +101,9 @@ public class HappeningManager : Singleton<HappeningManager>
 		}
 	}
 
-	private void MapTransferChange(int _1, WayPointInfo _1)
+	private void MapTransferChange(int p1, WayPointInfo p2)
 	{
-		int funcTypeParam = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1).FuncTypeParam;
+		int funcTypeParam = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p1).FuncTypeParam;
 		ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(funcTypeParam);
 		if (configDataWorldMapInfo == null)
 		{
@@ -119,16 +119,16 @@ public class HappeningManager : Singleton<HappeningManager>
 		}
 	}
 
-	public void StartHappening(BattleType _1, int _1, ConfigDataDialogueInfo _1, int _1 = 0, bool _1 = false, bool _1 = false)
+	public void StartHappening(BattleType p1, int p2, ConfigDataDialogueInfo p3, int p4 = 0, bool p5 = false, bool p6 = false)
 	{
-		SetOncePerformanceEnable(_1: false);
-		m_happening.InitlizeDialogAndBattle(_1, _1, _1, _1, _1, _1);
+		SetOncePerformanceEnable(p1: false);
+		m_happening.InitlizeDialogAndBattle(p1, p2, p3, p4, p5, p6);
 		NextHappeningStep();
 	}
 
-	public void RecordBattleEndStep(BattleType _1, Dictionary<string, object> _1, bool _1)
+	public void RecordBattleEndStep(BattleType p1, Dictionary<string, object> p2, bool p3)
 	{
-		m_happening.RecordBattleEndStep(_1, _1, _1);
+		m_happening.RecordBattleEndStep(p1, p2, p3);
 	}
 
 	public void NextHappeningStep()
@@ -154,21 +154,21 @@ public class HappeningManager : Singleton<HappeningManager>
 		}
 	}
 
-	public void StartBattleHappening(BattleType _1, int _1, ConfigDataDialogueInfo _1 = null)
+	public void StartBattleHappening(BattleType p1, int p2, ConfigDataDialogueInfo p3 = null)
 	{
 		Happening happening = m_happening;
 		happening.Clear();
-		happening.m_battleType = _1;
-		happening.m_levelId = _1;
-		switch (_1)
+		happening.m_battleType = p1;
+		happening.m_levelId = p2;
+		switch (p1)
 		{
 		case BattleType.BattleType_Rift:
-			RiftUtils.SetRiftBattleSectionId(_1);
-			StartRiftBattleHappening(_1);
+			RiftUtils.SetRiftBattleSectionId(p2);
+			StartRiftBattleHappening(p2);
 			break;
 		case BattleType.BattleType_Level:
 		{
-			ConfigDataBattleLevelInfo configDataBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataBattleLevelInfo(_1);
+			ConfigDataBattleLevelInfo configDataBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataBattleLevelInfo(p2);
 			if (configDataBattleLevelInfo == null)
 			{
 				Debug.LogError("in WorldMapTask_happening, start battleLEvel Error !");
@@ -180,18 +180,18 @@ public class HappeningManager : Singleton<HappeningManager>
 			break;
 		}
 		case BattleType.BattleType_Halloween:
-			if (ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1) == null)
+			if (ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p2) == null)
 			{
 				Debug.LogError("in WorldMapTask_happening, start Halloween Error !");
 			}
 			else
 			{
-				StartHappening(_1, _1, null);
+				StartHappening(p1, p2, null);
 			}
 			break;
 		case BattleType.BattleType_MoziScenario:
 		{
-			ConfigDataMoziBattleSectionInfo configDataMoziBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataMoziBattleSectionInfo(_1);
+			ConfigDataMoziBattleSectionInfo configDataMoziBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataMoziBattleSectionInfo(p2);
 			if (configDataMoziBattleSectionInfo == null)
 			{
 				Debug.LogError("in WorldMapTask_happening, start MoziScenario Error !");
@@ -202,11 +202,11 @@ public class HappeningManager : Singleton<HappeningManager>
 			break;
 		}
 		case BattleType.BattleType_YiJianLu:
-			StartYiJianLuBattleHappening(_1);
+			StartYiJianLuBattleHappening(p2);
 			break;
 		case BattleType.BattleType_YunShan:
 		{
-			ConfigDataYunShanEventInfo configDataYunShanEventInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEventInfo(_1);
+			ConfigDataYunShanEventInfo configDataYunShanEventInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEventInfo(p2);
 			if (configDataYunShanEventInfo == null || configDataYunShanEventInfo.TriggerType != YunShanEventTriggerType.YunShanEventTriggerType_Battle)
 			{
 				Debug.LogError("in WorldMapTask_happening, start YunShan Error !");
@@ -219,65 +219,65 @@ public class HappeningManager : Singleton<HappeningManager>
 		case BattleType.BattleType_BaoQingTian:
 		case BattleType.BattleType_CliqueChallengeNormal:
 		case BattleType.BattleType_CliqueChallengeChallenge:
-			StartHappening(_1, _1, _1);
+			StartHappening(p1, p2, p3);
 			break;
 		case BattleType.BattleType_PreviewLevel:
-			StartHappening(_1, _1, _1);
+			StartHappening(p1, p2, p3);
 			break;
 		case BattleType.BattleType_SouShenMonsterRefiner:
 		case BattleType.BattleType_SouShenNormal:
 		case BattleType.BattleType_SouShenBoss:
-			StartHappening(_1, _1, _1);
+			StartHappening(p1, p2, p3);
 			break;
 		case BattleType.BattleType_RiftReview:
-			StartHappening(_1, _1, _1);
+			StartHappening(p1, p2, p3);
 			break;
 		case BattleType.BattleType_FengShen:
-			StartHappening(_1, _1, _1);
+			StartHappening(p1, p2, p3);
 			break;
 		case BattleType.BattleType_EightDiagram:
-			StartHappening(_1, _1, _1);
+			StartHappening(p1, p2, p3);
 			break;
 		case BattleType.BattleType_CloudGallery:
-			StartHappening(_1, _1, _1);
+			StartHappening(p1, p2, p3);
 			break;
 		case BattleType.BattleType_Crossword:
-			StartHappening(_1, _1, _1);
+			StartHappening(p1, p2, p3);
 			break;
 		case BattleType.BattleType_AbysslChallengeNewHard:
-			StartHappening(_1, _1, _1);
+			StartHappening(p1, p2, p3);
 			break;
 		default:
-			Debug.LogErrorFormat("BattleType:{0} do not treated in any way", _1.ToString());
-			StartHappening(_1, _1, _1);
+			Debug.LogErrorFormat("BattleType:{0} do not treated in any way", p1.ToString());
+			StartHappening(p1, p2, p3);
 			break;
 		}
 	}
 
-	public void StartUnRealSeaBattleHappening(ConfigDataUnrealSeaLevelInfo _1)
+	public void StartUnRealSeaBattleHappening(ConfigDataUnrealSeaLevelInfo p1)
 	{
 		Happening happening = m_happening;
 		happening.Clear();
 		happening.m_battleType = BattleType.BattleType_UnrealSea;
-		ConfigDataDialogueInfo configDataDialogueInfo = null;
-		if (_1 != null)
+		ConfigDataDialogueInfo p2 = null;
+		if (p1 != null)
 		{
-			configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(_1.DialogBeforeId);
+			p2 = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(p1.DialogBeforeId);
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("in WorldMapTask_happening, start battlesec Error !");
 		}
 		else
 		{
-			StartHappening(BattleType.BattleType_Level, _1.BattleSceneId, configDataDialogueInfo, _1.CutInVideoBefId);
+			StartHappening(BattleType.BattleType_Level, p1.BattleSceneId, p2, p1.CutInVideoBefId);
 		}
 	}
 
-	private void StartRiftBattleHappening(int _1)
+	private void StartRiftBattleHappening(int p1)
 	{
 		Happening happening = m_happening;
-		ConfigDataRiftSectionInfo confRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1);
+		ConfigDataRiftSectionInfo confRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(p1);
 		if (confRiftSectionInfo == null)
 		{
 			Debug.LogError("in StartRiftBattleHappening,confRiftSectionInfo is null ");
@@ -296,7 +296,7 @@ public class HappeningManager : Singleton<HappeningManager>
 				StartHappening(BattleType.BattleType_Rift, battleSceneId, ConfigDataLoader.Instance.GetConfigDataDialogueInfo(confRiftSectionInfo.DialogBeforeId2));
 				happening.m_stepEndAction = () =>
 				{
-					Singleton<EventManager>.Instance._0024vNb(EventID.Rift_OnSectionTypeDialogEnd);
+					Singleton<EventManager>.Instance._0024bOb(EventID.Rift_OnSectionTypeDialogEnd);
 					if (riftSectionStartNetTask.Rewards != null && riftSectionStartNetTask.Rewards.Count > 0)
 					{
 						ShowRewardUITask.StartUITask(riftSectionStartNetTask.Rewards);
@@ -310,12 +310,12 @@ public class HappeningManager : Singleton<HappeningManager>
 		}
 	}
 
-	private void StartYiJianLuBattleHappening(int _1)
+	private void StartYiJianLuBattleHappening(int p1)
 	{
-		ConfigDataSwordCompetitionPointInfo configDataSwordCompetitionPointInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(_1);
+		ConfigDataSwordCompetitionPointInfo configDataSwordCompetitionPointInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(p1);
 		if (configDataSwordCompetitionPointInfo == null)
 		{
-			Debug.LogErrorFormat("Start YiJianLuBattleHappening failed! levelId {0}", _1);
+			Debug.LogErrorFormat("Start YiJianLuBattleHappening failed! levelId {0}", p1);
 			return;
 		}
 		ConfigDataSwordCompetitionBattleInfo battleInfo = configDataSwordCompetitionPointInfo.BattleInfo;
@@ -330,50 +330,50 @@ public class HappeningManager : Singleton<HappeningManager>
 		StartHappening(BattleType.BattleType_YiJianLu, battleSceneId, beforeBattleDialogInfo, loadInVideoId);
 	}
 
-	public void StartHappeningWithOncePerformance(BattleType _1, int _1, ConfigDataDialogueInfo _1, int _1 = 0)
+	public void StartHappeningWithOncePerformance(BattleType p1, int p2, ConfigDataDialogueInfo p3, int p4 = 0)
 	{
-		SetOncePerformanceEnable(_1: true);
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1);
-		bool flag = IsDialogOrScenePlayed(configDataBattleSceneInfo.PreBattleSceneId, BossPerformanceEnum.Before_Scene);
-		bool flag2 = IsDialogOrScenePlayed(configDataBattleSceneInfo.PostBattleSceneId, BossPerformanceEnum.After_Scene);
-		if (IsDialogOrScenePlayed(_1?.ID ?? 0, BossPerformanceEnum.Before_Dialog))
+		SetOncePerformanceEnable(p1: true);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p2);
+		bool p5 = IsDialogOrScenePlayed(configDataBattleSceneInfo.PreBattleSceneId, BossPerformanceEnum.Before_Scene);
+		bool p6 = IsDialogOrScenePlayed(configDataBattleSceneInfo.PostBattleSceneId, BossPerformanceEnum.After_Scene);
+		if (IsDialogOrScenePlayed(p3?.ID ?? 0, BossPerformanceEnum.Before_Dialog))
 		{
-			_1 = null;
+			p3 = null;
 		}
-		m_happening.InitlizeDialogAndBattle(_1, _1, _1, _1, flag, flag2);
+		m_happening.InitlizeDialogAndBattle(p1, p2, p3, p4, p5, p6);
 		NextHappeningStep();
 	}
 
-	public static bool IsDialogOrScenePlayed(int _1, BossPerformanceEnum _1)
+	public static bool IsDialogOrScenePlayed(int p1, BossPerformanceEnum p2)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return true;
 		}
-		string arg = GameStaticVar.gamePlayer._0024ojD();
-		return PlayerPrefs.GetInt($"BATTLEONCEPERRFORMANCE_{arg}_{_1}_{_1}", 0) == 1;
+		string arg = GameStaticVar.gamePlayer._0024qkD();
+		return PlayerPrefs.GetInt($"BATTLEONCEPERRFORMANCE_{arg}_{p2}_{p1}", 0) == 1;
 	}
 
-	public static void SetDialogOrSceneIsPlayed(int _1, BossPerformanceEnum _1)
+	public static void SetDialogOrSceneIsPlayed(int p1, BossPerformanceEnum p2)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			string arg = GameStaticVar.gamePlayer._0024ojD();
-			PlayerPrefs.SetInt($"BATTLEONCEPERRFORMANCE_{arg}_{_1}_{_1}", 1);
+			string arg = GameStaticVar.gamePlayer._0024qkD();
+			PlayerPrefs.SetInt($"BATTLEONCEPERRFORMANCE_{arg}_{p2}_{p1}", 1);
 			PlayerPrefs.Save();
 		}
 	}
 
-	public static void SetOncePerformanceEnable(bool _1)
+	public static void SetOncePerformanceEnable(bool p1)
 	{
-		string arg = GameStaticVar.gamePlayer._0024ojD();
-		PlayerPrefs.SetInt($"BATTLEONCEPRERFORMANCEENABLE_{arg}", _1 ? 1 : 0);
+		string arg = GameStaticVar.gamePlayer._0024qkD();
+		PlayerPrefs.SetInt($"BATTLEONCEPRERFORMANCEENABLE_{arg}", p1 ? 1 : 0);
 		PlayerPrefs.Save();
 	}
 
 	public static bool IsOncePerformanceEnable()
 	{
-		string arg = GameStaticVar.gamePlayer._0024ojD();
+		string arg = GameStaticVar.gamePlayer._0024qkD();
 		return PlayerPrefs.GetInt($"BATTLEONCEPRERFORMANCEENABLE_{arg}", 0) == 1;
 	}
 
@@ -381,27 +381,27 @@ public class HappeningManager : Singleton<HappeningManager>
 	{
 		if (WorldMapTask.IsActive && WorldMapUtil.GetCurMapInfo().Type == WorldMapType.WorldMapType_Maze && (m_happening.m_eventInfo == null || m_happening.m_eventInfo.m_eventConfInfo.FuncType != WayPointEventFuncType.WayPointEventFuncType_Dialog) && WorldMapUtil.IsMapGroupBattleAndBoxEventComplete(WorldMapUtil.GetCurMapInfo().ID))
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MazeTip1), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_MazeTip1), () =>
 			{
 				ConfigDataWorldMapInfo curMapInfo = WorldMapUtil.GetCurMapInfo();
-				int num = ((curMapInfo.ReturnWorldMapId == 0) ? 1 : curMapInfo.ReturnWorldMapId);
-				WorldMapTask.Instance().ChangeWorldMap(num, WorldMapPipeType.MazeAndMapChange);
+				int p = ((curMapInfo.ReturnWorldMapId == 0) ? 1 : curMapInfo.ReturnWorldMapId);
+				WorldMapTask.Instance().ChangeWorldMap(p, WorldMapPipeType.MazeAndMapChange);
 			}, null);
 		}
 	}
 
-	public void StartRiftAttackNetTask(ConfigDataRiftSectionInfo _1, Action<RiftSectionStartNetTask> _1 = null)
+	public void StartRiftAttackNetTask(ConfigDataRiftSectionInfo p1, Action<RiftSectionStartNetTask> p2 = null)
 	{
-		RiftSectionStartNetTask riftSectionStartNetTask = new RiftSectionStartNetTask(_1.ID);
+		RiftSectionStartNetTask riftSectionStartNetTask = new RiftSectionStartNetTask(p1.ID);
 		riftSectionStartNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is RiftSectionStartNetTask { IsNetworkError: false } riftSectionStartNetTask2)
 			{
 				if (riftSectionStartNetTask2.Result == 0)
 				{
-					if (_1 != null)
+					if (p2 != null)
 					{
-						_1(riftSectionStartNetTask2);
+						p2(riftSectionStartNetTask2);
 					}
 				}
 				else
@@ -413,42 +413,42 @@ public class HappeningManager : Singleton<HappeningManager>
 		riftSectionStartNetTask.Start();
 	}
 
-	public void StartWayPointEventStartNetTask(int _1, int _1, int _1, Action<WayPointEventStartNetTask> _1 = null)
+	public void StartWayPointEventStartNetTask(int p1, int p2, int p3, Action<WayPointEventStartNetTask> p4 = null)
 	{
-		WayPointEventStartNetTask wayPointEventStartNetTask = new WayPointEventStartNetTask(_1, _1, _1);
+		WayPointEventStartNetTask wayPointEventStartNetTask = new WayPointEventStartNetTask(p1, p2, p3);
 		wayPointEventStartNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is WayPointEventStartNetTask { IsNetworkError: false } wayPointEventStartNetTask2)
 			{
 				if (wayPointEventStartNetTask2.Result == 0)
 				{
-					if (_1 != null)
+					if (p4 != null)
 					{
-						_1(wayPointEventStartNetTask2);
+						p4(wayPointEventStartNetTask2);
 					}
 				}
 				else
 				{
 					WorldMapUtil.HandlePlayerMoveError(wayPointEventStartNetTask2.Result);
-					Singleton<EventManager>.Instance._0024VNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
+					Singleton<EventManager>.Instance._0024BOb(EventID.WorldMap_OnMoveToPreWayPoint, p2: true);
 				}
 			}
 		};
 		wayPointEventStartNetTask.Start();
 	}
 
-	public void ChangeWorldMap(int _1, WorldMapPipeType _1 = WorldMapPipeType.MapChange, Action<WorldMapPipeType> _1 = null)
+	public void ChangeWorldMap(int p1, WorldMapPipeType p2 = WorldMapPipeType.MapChange, Action<WorldMapPipeType> p3 = null)
 	{
-		ChangeWorldMapNetTask changeWorldMapNetTask = new ChangeWorldMapNetTask(_1);
+		ChangeWorldMapNetTask changeWorldMapNetTask = new ChangeWorldMapNetTask(p1);
 		changeWorldMapNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is ChangeWorldMapNetTask { IsNetworkError: false } changeWorldMapNetTask2)
 			{
 				if (changeWorldMapNetTask2.Result == 0)
 				{
-					if (_1 != null)
+					if (p3 != null)
 					{
-						_1(_1);
+						p3(p2);
 					}
 				}
 				else
@@ -484,15 +484,15 @@ public class HappeningManager : Singleton<HappeningManager>
 	protected override void Init()
 	{
 		m_mapVarContent.Init();
-		m_playerContext.GamePlayer._0024gOd(OnChapterStateChanged);
+		m_playerContext.GamePlayer._0024iPd(OnChapterStateChanged);
 		foreach (KeyValuePair<int, ConfigDataUnLockWayPointNotification> item in ConfigDataLoader.Instance.GetAllConfigDataUnLockWayPointNotification())
 		{
 			foreach (UnLockWayPointIfno item2 in item.Value.UnLockInfo)
 			{
-				IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(item2.WayPointId);
+				IPointNode pointNode = m_playerContext.GamePlayer._0024lXD(item2.WayPointId);
 				if (pointNode != null)
 				{
-					pointNode._0024zME(OnPointEventOpen, item2.EventId);
+					pointNode._0024QoE(OnPointEventOpen, item2.EventId);
 				}
 				else
 				{
@@ -507,20 +507,20 @@ public class HappeningManager : Singleton<HappeningManager>
 		m_happening = null;
 		m_mapVarContent.UnInit();
 		m_mapVarContent = null;
-		m_playerContext.GamePlayer._0024GOd(OnChapterStateChanged);
+		m_playerContext.GamePlayer._0024IPd(OnChapterStateChanged);
 		foreach (UnLockWayPointIfno item in ConfigDataLoader.Instance.GetConfigDataUnLockWayPointNotification(1).UnLockInfo)
 		{
-			m_playerContext.GamePlayer._0024jWD(item.WayPointId)._0024ZME(OnPointEventOpen, item.EventId);
+			m_playerContext.GamePlayer._0024lXD(item.WayPointId)._0024roE(OnPointEventOpen, item.EventId);
 		}
 	}
 
-	public void OnChapterStateChanged(List<BlackJack.UtilityTools.Tuple<int, WorldChapterState, WorldChapterState>> _1)
+	public void OnChapterStateChanged(List<BlackJack.UtilityTools.Tuple<int, WorldChapterState, WorldChapterState>> p1)
 	{
-		m_mapVarContent.OnWayPointChapterStateChange(_1);
+		m_mapVarContent.OnWayPointChapterStateChange(p1);
 	}
 
-	private void OnPointEventOpen(IPointEvent _1)
+	private void OnPointEventOpen(IPointEvent p1)
 	{
-		m_mapVarContent.PointEventOpen(_1);
+		m_mapVarContent.PointEventOpen(p1);
 	}
 }

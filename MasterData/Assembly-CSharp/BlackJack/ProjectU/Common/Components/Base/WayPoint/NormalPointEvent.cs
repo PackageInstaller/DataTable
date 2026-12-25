@@ -2,23 +2,23 @@ namespace BlackJack.ProjectU.Common.Components.Base.WayPoint;
 
 public class NormalPointEvent : PointEventBase
 {
-	public NormalPointEvent(int _1, IEventDataContainer _1, IEventOwner _1)
-		: base(_1, _1, _1)
+	public NormalPointEvent(int p1, IEventDataContainer p2, IEventOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public override bool _0024JME()
+	public override bool _0024boE()
 	{
-		if (_0024kME(0))
+		if (_0024BoE(0))
 		{
 			return false;
 		}
-		int ;
-		return _0024jME(out );
+		int p;
+		return _0024AoE(out p);
 	}
 
-	public override bool _0024kME(byte _1 = 0)
+	public override bool _0024BoE(byte p1 = 0)
 	{
-		return m_dc._0024NKE(m_config.ID, _1);
+		return m_dc._0024fmE(m_config.ID, p1);
 	}
 }

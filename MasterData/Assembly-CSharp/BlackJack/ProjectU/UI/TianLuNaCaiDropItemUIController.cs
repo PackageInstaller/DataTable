@@ -41,42 +41,42 @@ public class TianLuNaCaiDropItemUIController : UIControllerBase
 
 	private float TotalDistance => Vector2.Distance(m_startPos, m_endPos);
 
-	public void SetAvatarObj(GameObject _1)
+	public void SetAvatarObj(GameObject p1)
 	{
-		_1.SetParent(m_monsterDummy);
-		_1.transform.localPosition = Vector3.zero;
-		m_spineActor = _1.GetComponent<SpineActor>();
-		m_graphic = _1.GetComponent<SkeletonGraphic>();
+		p1.SetParent(m_monsterDummy);
+		p1.transform.localPosition = Vector3.zero;
+		m_spineActor = p1.GetComponent<SpineActor>();
+		m_graphic = p1.GetComponent<SkeletonGraphic>();
 	}
 
-	public void InitInstance(int _1, Vector3 _1, Vector3 _1, float _1, int _1)
+	public void InitInstance(int p1, Vector3 p2, Vector3 p3, float p4, int p5)
 	{
-		m_id = _1;
-		m_speed = _1;
-		m_curHp = _1;
-		m_maxHp = _1;
-		RefreshHpBar(_1: false);
+		m_id = p1;
+		m_speed = p4;
+		m_curHp = p5;
+		m_maxHp = p5;
+		RefreshHpBar(p1: false);
 		m_transform = gameObject.transform;
-		m_startPos = _1;
-		m_transform.position = _1;
+		m_startPos = p2;
+		m_transform.position = p2;
 		Vector3 localPosition = m_transform.localPosition;
 		localPosition.z = 0f;
 		m_transform.localPosition = localPosition;
-		m_endPos = _1;
+		m_endPos = p3;
 		m_spineActor.Init();
 		PlayMoveAnime();
 	}
 
-	public void DeltaMove(float _1)
+	public void DeltaMove(float p1)
 	{
-		Vector3 vector = _1 * Direction * m_speed;
+		Vector3 vector = p1 * Direction * m_speed;
 		m_transform.position += vector;
 	}
 
-	public void TappedByPlayer(int _1)
+	public void TappedByPlayer(int p1)
 	{
-		m_curHp -= _1;
-		RefreshHpBar(_1: true);
+		m_curHp -= p1;
+		RefreshHpBar(p1: true);
 		PlayTappedAnime();
 	}
 
@@ -95,9 +95,9 @@ public class TianLuNaCaiDropItemUIController : UIControllerBase
 		return m_curHp > 0;
 	}
 
-	public void OnCollected(Action _1)
+	public void OnCollected(Action p1)
 	{
-		PlayCollectedAnime(_1);
+		PlayCollectedAnime(p1);
 	}
 
 	public void OnArrive()
@@ -105,31 +105,31 @@ public class TianLuNaCaiDropItemUIController : UIControllerBase
 		Clear();
 	}
 
-	private void RefreshHpBar(bool _1)
+	private void RefreshHpBar(bool p1)
 	{
-		m_hpGroup.SetActiveSafely(_1);
+		m_hpGroup.SetActiveSafely(p1);
 		m_hpImage.fillAmount = (float)m_curHp / (float)m_maxHp;
 	}
 
 	private void PlayTappedAnime()
 	{
 		AudioPlayUtility.PlayUISound("UI_TianLuNaCaiGame_Attacked", gameObject);
-		m_spineActor.Play("hurt", 0f, false);
+		m_spineActor.Play("hurt", 0f, p3: false);
 	}
 
-	private void PlayCollectedAnime(Action _1)
+	private void PlayCollectedAnime(Action p1)
 	{
 		HideHpBar();
-		m_spineActor.Play("dead", 0f, _1: false, _1);
+		m_spineActor.Play("dead", 0f, p3: false, p1);
 	}
 
 	private void PlayMoveAnime()
 	{
-		m_spineActor.Play("move", 0f, false);
+		m_spineActor.Play("move", 0f, p3: false);
 	}
 
 	private void HideHpBar()
 	{
-		m_hpGroup.SetActiveSafely(_1: false);
+		m_hpGroup.SetActiveSafely(p2: false);
 	}
 }

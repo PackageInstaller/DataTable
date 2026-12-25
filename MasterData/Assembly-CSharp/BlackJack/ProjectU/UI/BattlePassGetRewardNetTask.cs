@@ -29,10 +29,10 @@ public class BattlePassGetRewardNetTask : NetWorkTaskBase
 		m_playerContext.EventOnBattlePassGetRewardAck -= OnBattlePassGetRewardAck;
 	}
 
-	private void OnBattlePassGetRewardAck(int _1, int _1, int _1, List<BagItem> _1)
+	private void OnBattlePassGetRewardAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		RewardList = _1;
-		Result = _1;
+		RewardList = p4;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

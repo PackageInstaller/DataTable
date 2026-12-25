@@ -4,12 +4,12 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufAttachBufBySelfToFacilitieOnStage : ActorBufAttachBuf2Targets
 {
-	public ActorBufAttachBufBySelfToFacilitieOnStage(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAttachBufBySelfToFacilitieOnStage(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelfOnlyFacilitie(this, _0024mk(), _0024Mk(), _0024nk());
 	}
@@ -29,26 +29,26 @@ public class ActorBufAttachBufBySelfToFacilitieOnStage : ActorBufAttachBuf2Targe
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		base._0024ikC();
+		base._0024FlC();
 		int num = _0024Nk();
 		if (num <= 0)
 		{
 			return;
 		}
-		foreach (BattleActorBase item in _0024JkC())
+		foreach (BattleActorBase item in _0024hlC())
 		{
-			item._0024CAb(item._0024AFC(), num);
+			item._0024hbb(item._0024wgC(), num);
 		}
 	}
 
-	protected override int _0024NkC()
+	protected override int _0024llC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024okC()
+	protected override int _0024LlC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}

@@ -18,22 +18,22 @@ public class NetSerializer
 	{
 		public CallType Type;
 
-		public virtual void Init(MethodInfo _1, MethodInfo _1, CallType _1)
+		public virtual void Init(MethodInfo p1, MethodInfo p2, CallType p3)
 		{
-			Type = _1;
+			Type = p3;
 		}
 
-		public abstract void Read(T _1, NetDataReader _1);
+		public abstract void Read(T p1, NetDataReader p2);
 
-		public abstract void Write(T _1, NetDataWriter _1);
+		public abstract void Write(T p1, NetDataWriter p2);
 
-		public abstract void ReadArray(T _1, NetDataReader _1);
+		public abstract void ReadArray(T p1, NetDataReader p2);
 
-		public abstract void WriteArray(T _1, NetDataWriter _1);
+		public abstract void WriteArray(T p1, NetDataWriter p2);
 
-		public abstract void ReadList(T _1, NetDataReader _1);
+		public abstract void ReadList(T p1, NetDataReader p2);
 
-		public abstract void WriteList(T _1, NetDataWriter _1);
+		public abstract void WriteList(T p1, NetDataWriter p2);
 	}
 
 	private abstract class FastCallSpecific<TClass, TProperty> : FastCall<TClass>
@@ -50,84 +50,84 @@ public class NetSerializer
 
 		protected Action<TClass, List<TProperty>> SetterList;
 
-		public override void ReadArray(TClass _1, NetDataReader _1)
+		public override void ReadArray(TClass p1, NetDataReader p2)
 		{
 			throw new InvalidTypeException("Unsupported type: " + typeof(TProperty)?.ToString() + "[]");
 		}
 
-		public override void WriteArray(TClass _1, NetDataWriter _1)
+		public override void WriteArray(TClass p1, NetDataWriter p2)
 		{
 			throw new InvalidTypeException("Unsupported type: " + typeof(TProperty)?.ToString() + "[]");
 		}
 
-		public override void ReadList(TClass _1, NetDataReader _1)
+		public override void ReadList(TClass p1, NetDataReader p2)
 		{
 			throw new InvalidTypeException("Unsupported type: List<" + typeof(TProperty)?.ToString() + ">");
 		}
 
-		public override void WriteList(TClass _1, NetDataWriter _1)
+		public override void WriteList(TClass p1, NetDataWriter p2)
 		{
 			throw new InvalidTypeException("Unsupported type: List<" + typeof(TProperty)?.ToString() + ">");
 		}
 
-		protected TProperty[] ReadArrayHelper(TClass _1, NetDataReader _1)
+		protected TProperty[] ReadArrayHelper(TClass p1, NetDataReader p2)
 		{
-			ushort uShort = _1.GetUShort();
-			TProperty[] array = GetterArr(_1);
+			ushort uShort = p2.GetUShort();
+			TProperty[] array = GetterArr(p1);
 			array = ((array == null || array.Length != uShort) ? new TProperty[uShort] : array);
-			SetterArr(_1, array);
+			SetterArr(p1, array);
 			return array;
 		}
 
-		protected TProperty[] WriteArrayHelper(TClass _1, NetDataWriter _1)
+		protected TProperty[] WriteArrayHelper(TClass p1, NetDataWriter p2)
 		{
-			TProperty[] array = GetterArr(_1);
-			_1.Put((ushort)array.Length);
+			TProperty[] array = GetterArr(p1);
+			p2.Put((ushort)array.Length);
 			return array;
 		}
 
-		protected List<TProperty> ReadListHelper(TClass _1, NetDataReader _1, out int _1)
+		protected List<TProperty> ReadListHelper(TClass p1, NetDataReader p2, out int p3)
 		{
-			_1 = _1.GetUShort();
-			List<TProperty> list = GetterList(_1);
+			p3 = p2.GetUShort();
+			List<TProperty> list = GetterList(p1);
 			if (list == null)
 			{
-				list = new List<TProperty>(_1);
-				SetterList(_1, list);
+				list = new List<TProperty>(p3);
+				SetterList(p1, list);
 			}
 			return list;
 		}
 
-		protected List<TProperty> WriteListHelper(TClass _1, NetDataWriter _1, out int _1)
+		protected List<TProperty> WriteListHelper(TClass p1, NetDataWriter p2, out int p3)
 		{
-			List<TProperty> list = GetterList(_1);
+			List<TProperty> list = GetterList(p1);
 			if (list == null)
 			{
-				_1 = 0;
-				_1.Put(0);
+				p3 = 0;
+				p2.Put(0);
 				return null;
 			}
-			_1 = list.Count;
-			_1.Put((ushort)_1);
+			p3 = list.Count;
+			p2.Put((ushort)p3);
 			return list;
 		}
 
-		public override void Init(MethodInfo _1, MethodInfo _1, CallType _1)
+		public override void Init(MethodInfo p1, MethodInfo p2, CallType p3)
 		{
-			base.Init(_1, _1, _1);
-			switch (_1)
+			base.Init(p1, p2, p3);
+			switch (p3)
 			{
 			case CallType.Array:
-				GetterArr = (Func<TClass, TProperty[]>)Delegate.CreateDelegate(typeof(Func<TClass, TProperty[]>), _1);
-				SetterArr = (Action<TClass, TProperty[]>)Delegate.CreateDelegate(typeof(Action<TClass, TProperty[]>), _1);
+				GetterArr = (Func<TClass, TProperty[]>)Delegate.CreateDelegate(typeof(Func<TClass, TProperty[]>), p1);
+				SetterArr = (Action<TClass, TProperty[]>)Delegate.CreateDelegate(typeof(Action<TClass, TProperty[]>), p2);
 				break;
 			case CallType.List:
-				GetterList = (Func<TClass, List<TProperty>>)Delegate.CreateDelegate(typeof(Func<TClass, List<TProperty>>), _1);
-				SetterList = (Action<TClass, List<TProperty>>)Delegate.CreateDelegate(typeof(Action<TClass, List<TProperty>>), _1);
+				GetterList = (Func<TClass, List<TProperty>>)Delegate.CreateDelegate(typeof(Func<TClass, List<TProperty>>), p1);
+				SetterList = (Action<TClass, List<TProperty>>)Delegate.CreateDelegate(typeof(Action<TClass, List<TProperty>>), p2);
 				break;
 			default:
-				Getter = (Func<TClass, TProperty>)Delegate.CreateDelegate(typeof(Func<TClass, TProperty>), _1);
-				Setter = (Action<TClass, TProperty>)Delegate.CreateDelegate(typeof(Action<TClass, TProperty>), _1);
+				Getter = (Func<TClass, TProperty>)Delegate.CreateDelegate(typeof(Func<TClass, TProperty>), p1);
+				Setter = (Action<TClass, TProperty>)Delegate.CreateDelegate(typeof(Action<TClass, TProperty>), p2);
 				break;
 			}
 		}
@@ -135,37 +135,37 @@ public class NetSerializer
 
 	private abstract class FastCallSpecificAuto<TClass, TProperty> : FastCallSpecific<TClass, TProperty>
 	{
-		protected abstract void ElementRead(NetDataReader _1, out TProperty _1);
+		protected abstract void ElementRead(NetDataReader p1, out TProperty p2);
 
-		protected abstract void ElementWrite(NetDataWriter _1, ref TProperty _1);
+		protected abstract void ElementWrite(NetDataWriter p1, ref TProperty p2);
 
-		public override void Read(TClass _1, NetDataReader _1)
+		public override void Read(TClass p1, NetDataReader p2)
 		{
-			ElementRead(_1, out var _2);
-			Setter(_1, _2);
+			ElementRead(p2, out var p3);
+			Setter(p1, p3);
 		}
 
-		public override void Write(TClass _1, NetDataWriter _1)
+		public override void Write(TClass p1, NetDataWriter p2)
 		{
-			TProperty _2 = Getter(_1);
-			ElementWrite(_1, ref _2);
+			TProperty p3 = Getter(p1);
+			ElementWrite(p2, ref p3);
 		}
 
-		public override void ReadArray(TClass _1, NetDataReader _1)
+		public override void ReadArray(TClass p1, NetDataReader p2)
 		{
-			TProperty[] array = ReadArrayHelper(_1, _1);
+			TProperty[] array = ReadArrayHelper(p1, p2);
 			for (int i = 0; i < array.Length; i++)
 			{
-				ElementRead(_1, out array[i]);
+				ElementRead(p2, out array[i]);
 			}
 		}
 
-		public override void WriteArray(TClass _1, NetDataWriter _1)
+		public override void WriteArray(TClass p1, NetDataWriter p2)
 		{
-			TProperty[] array = WriteArrayHelper(_1, _1);
+			TProperty[] array = WriteArrayHelper(p1, p2);
 			for (int i = 0; i < array.Length; i++)
 			{
-				ElementWrite(_1, ref array[i]);
+				ElementWrite(p2, ref array[i]);
 			}
 		}
 	}
@@ -176,69 +176,69 @@ public class NetSerializer
 
 		private readonly Func<NetDataReader, TProperty> _reader;
 
-		public FastCallStatic(Action<NetDataWriter, TProperty> _1, Func<NetDataReader, TProperty> _1)
+		public FastCallStatic(Action<NetDataWriter, TProperty> p1, Func<NetDataReader, TProperty> p2)
 		{
-			_writer = _1;
-			_reader = _1;
+			_writer = p1;
+			_reader = p2;
 		}
 
-		public override void Read(TClass _1, NetDataReader _1)
+		public override void Read(TClass p1, NetDataReader p2)
 		{
-			Setter(_1, _reader(_1));
+			Setter(p1, _reader(p2));
 		}
 
-		public override void Write(TClass _1, NetDataWriter _1)
+		public override void Write(TClass p1, NetDataWriter p2)
 		{
-			_writer(_1, Getter(_1));
+			_writer(p2, Getter(p1));
 		}
 
-		public override void ReadList(TClass _1, NetDataReader _1)
+		public override void ReadList(TClass p1, NetDataReader p2)
 		{
-			List<TProperty> list = ReadListHelper(_1, _1, out var _2);
+			List<TProperty> list = ReadListHelper(p1, p2, out var p3);
 			int count = list.Count;
-			for (int i = 0; i < _2; i++)
+			for (int i = 0; i < p3; i++)
 			{
 				if (i < count)
 				{
-					list.set_Item(i, _reader(_1));
+					list.set_Item(i, _reader(p2));
 				}
 				else
 				{
-					list.Add(_reader(_1));
+					list.Add(_reader(p2));
 				}
 			}
-			if (_2 < count)
+			if (p3 < count)
 			{
-				list.RemoveRange(_2, count - _2);
+				list.RemoveRange(p3, count - p3);
 			}
 		}
 
-		public override void WriteList(TClass _1, NetDataWriter _1)
+		public override void WriteList(TClass p1, NetDataWriter p2)
 		{
-			List<TProperty> list = WriteListHelper(_1, _1, out var _2);
-			for (int i = 0; i < _2; i++)
+			List<TProperty> list = WriteListHelper(p1, p2, out var p3);
+			for (int i = 0; i < p3; i++)
 			{
-				_writer(_1, list.get_Item(i));
+				_writer(p2, list.get_Item(i));
 			}
 		}
 
-		public override void ReadArray(TClass _1, NetDataReader _1)
+		public override void ReadArray(TClass p1, NetDataReader p2)
 		{
-			TProperty[] array = ReadArrayHelper(_1, _1);
+			TProperty[] array = ReadArrayHelper(p1, p2);
 			int num = array.Length;
 			for (int i = 0; i < num; i++)
 			{
-				array[i] = _reader(_1);
+				array[i] = _reader(p2);
 			}
 		}
 
-		public override void WriteArray(TClass _1, NetDataWriter _1)
+		public override void WriteArray(TClass p1, NetDataWriter p2)
 		{
-			TProperty[] array = WriteArrayHelper(_1, _1);
+			TProperty[] array = WriteArrayHelper(p1, p2);
 			int num = array.Length;
 			for (int i = 0; i < num; i++)
 			{
-				_writer(_1, array[i]);
+				_writer(p2, array[i]);
 			}
 		}
 	}
@@ -247,26 +247,26 @@ public class NetSerializer
 	{
 		private TProperty _p;
 
-		public override void Read(TClass _1, NetDataReader _1)
+		public override void Read(TClass p1, NetDataReader p2)
 		{
-			_p.Deserialize(_1);
-			Setter(_1, _p);
+			_p.Deserialize(p2);
+			Setter(p1, _p);
 		}
 
-		public override void Write(TClass _1, NetDataWriter _1)
+		public override void Write(TClass p1, NetDataWriter p2)
 		{
-			_p = Getter(_1);
-			_p.Serialize(_1);
+			_p = Getter(p1);
+			_p.Serialize(p2);
 		}
 
-		public override void ReadList(TClass _1, NetDataReader _1)
+		public override void ReadList(TClass p1, NetDataReader p2)
 		{
-			List<TProperty> list = ReadListHelper(_1, _1, out var _2);
+			List<TProperty> list = ReadListHelper(p1, p2, out var p3);
 			int count = list.Count;
-			for (int i = 0; i < _2; i++)
+			for (int i = 0; i < p3; i++)
 			{
 				TProperty val = default;
-				val.Deserialize(_1);
+				val.Deserialize(p2);
 				if (i < count)
 				{
 					list.set_Item(i, val);
@@ -276,38 +276,38 @@ public class NetSerializer
 					list.Add(val);
 				}
 			}
-			if (_2 < count)
+			if (p3 < count)
 			{
-				list.RemoveRange(_2, count - _2);
+				list.RemoveRange(p3, count - p3);
 			}
 		}
 
-		public override void WriteList(TClass _1, NetDataWriter _1)
+		public override void WriteList(TClass p1, NetDataWriter p2)
 		{
-			List<TProperty> list = WriteListHelper(_1, _1, out var _2);
-			for (int i = 0; i < _2; i++)
+			List<TProperty> list = WriteListHelper(p1, p2, out var p3);
+			for (int i = 0; i < p3; i++)
 			{
-				list.get_Item(i).Serialize(_1);
+				list.get_Item(i).Serialize(p2);
 			}
 		}
 
-		public override void ReadArray(TClass _1, NetDataReader _1)
+		public override void ReadArray(TClass p1, NetDataReader p2)
 		{
-			TProperty[] array = ReadArrayHelper(_1, _1);
+			TProperty[] array = ReadArrayHelper(p1, p2);
 			int num = array.Length;
 			for (int i = 0; i < num; i++)
 			{
-				array[i].Deserialize(_1);
+				array[i].Deserialize(p2);
 			}
 		}
 
-		public override void WriteArray(TClass _1, NetDataWriter _1)
+		public override void WriteArray(TClass p1, NetDataWriter p2)
 		{
-			TProperty[] array = WriteArrayHelper(_1, _1);
+			TProperty[] array = WriteArrayHelper(p1, p2);
 			int num = array.Length;
 			for (int i = 0; i < num; i++)
 			{
-				array[i].Serialize(_1);
+				array[i].Serialize(p2);
 			}
 		}
 	}
@@ -316,351 +316,351 @@ public class NetSerializer
 	{
 		private readonly Func<TProperty> _constructor;
 
-		public FastCallClass(Func<TProperty> _1)
+		public FastCallClass(Func<TProperty> p1)
 		{
-			_constructor = _1;
+			_constructor = p1;
 		}
 
-		public override void Read(TClass _1, NetDataReader _1)
+		public override void Read(TClass p1, NetDataReader p2)
 		{
 			TProperty val = _constructor();
-			val.Deserialize(_1);
-			Setter(_1, val);
+			val.Deserialize(p2);
+			Setter(p1, val);
 		}
 
-		public override void Write(TClass _1, NetDataWriter _1)
+		public override void Write(TClass p1, NetDataWriter p2)
 		{
-			Getter(_1)?.Serialize(_1);
+			Getter(p1)?.Serialize(p2);
 		}
 
-		public override void ReadList(TClass _1, NetDataReader _1)
+		public override void ReadList(TClass p1, NetDataReader p2)
 		{
-			List<TProperty> list = ReadListHelper(_1, _1, out var _2);
+			List<TProperty> list = ReadListHelper(p1, p2, out var p3);
 			int count = list.Count;
-			for (int i = 0; i < _2; i++)
+			for (int i = 0; i < p3; i++)
 			{
 				if (i < count)
 				{
-					list.get_Item(i).Deserialize(_1);
+					list.get_Item(i).Deserialize(p2);
 					continue;
 				}
 				TProperty val = _constructor();
-				val.Deserialize(_1);
+				val.Deserialize(p2);
 				list.Add(val);
 			}
-			if (_2 < count)
+			if (p3 < count)
 			{
-				list.RemoveRange(_2, count - _2);
+				list.RemoveRange(p3, count - p3);
 			}
 		}
 
-		public override void WriteList(TClass _1, NetDataWriter _1)
+		public override void WriteList(TClass p1, NetDataWriter p2)
 		{
-			List<TProperty> list = WriteListHelper(_1, _1, out var _2);
-			for (int i = 0; i < _2; i++)
+			List<TProperty> list = WriteListHelper(p1, p2, out var p3);
+			for (int i = 0; i < p3; i++)
 			{
-				list.get_Item(i).Serialize(_1);
+				list.get_Item(i).Serialize(p2);
 			}
 		}
 
-		public override void ReadArray(TClass _1, NetDataReader _1)
+		public override void ReadArray(TClass p1, NetDataReader p2)
 		{
-			TProperty[] array = ReadArrayHelper(_1, _1);
+			TProperty[] array = ReadArrayHelper(p1, p2);
 			int num = array.Length;
 			for (int i = 0; i < num; i++)
 			{
 				array[i] = _constructor();
-				array[i].Deserialize(_1);
+				array[i].Deserialize(p2);
 			}
 		}
 
-		public override void WriteArray(TClass _1, NetDataWriter _1)
+		public override void WriteArray(TClass p1, NetDataWriter p2)
 		{
-			TProperty[] array = WriteArrayHelper(_1, _1);
+			TProperty[] array = WriteArrayHelper(p1, p2);
 			int num = array.Length;
 			for (int i = 0; i < num; i++)
 			{
-				array[i].Serialize(_1);
+				array[i].Serialize(p2);
 			}
 		}
 	}
 
 	private class IntSerializer<T> : FastCallSpecific<T, int>
 	{
-		public override void Read(T _1, NetDataReader _1)
+		public override void Read(T p1, NetDataReader p2)
 		{
-			Setter(_1, _1.GetInt());
+			Setter(p1, p2.GetInt());
 		}
 
-		public override void Write(T _1, NetDataWriter _1)
+		public override void Write(T p1, NetDataWriter p2)
 		{
-			_1.Put(Getter(_1));
+			p2.Put(Getter(p1));
 		}
 
-		public override void ReadArray(T _1, NetDataReader _1)
+		public override void ReadArray(T p1, NetDataReader p2)
 		{
-			SetterArr(_1, _1.GetIntArray());
+			SetterArr(p1, p2.GetIntArray());
 		}
 
-		public override void WriteArray(T _1, NetDataWriter _1)
+		public override void WriteArray(T p1, NetDataWriter p2)
 		{
-			_1.PutArray(GetterArr(_1));
+			p2.PutArray(GetterArr(p1));
 		}
 	}
 
 	private class UIntSerializer<T> : FastCallSpecific<T, uint>
 	{
-		public override void Read(T _1, NetDataReader _1)
+		public override void Read(T p1, NetDataReader p2)
 		{
-			Setter(_1, _1.GetUInt());
+			Setter(p1, p2.GetUInt());
 		}
 
-		public override void Write(T _1, NetDataWriter _1)
+		public override void Write(T p1, NetDataWriter p2)
 		{
-			_1.Put(Getter(_1));
+			p2.Put(Getter(p1));
 		}
 
-		public override void ReadArray(T _1, NetDataReader _1)
+		public override void ReadArray(T p1, NetDataReader p2)
 		{
-			SetterArr(_1, _1.GetUIntArray());
+			SetterArr(p1, p2.GetUIntArray());
 		}
 
-		public override void WriteArray(T _1, NetDataWriter _1)
+		public override void WriteArray(T p1, NetDataWriter p2)
 		{
-			_1.PutArray(GetterArr(_1));
+			p2.PutArray(GetterArr(p1));
 		}
 	}
 
 	private class ShortSerializer<T> : FastCallSpecific<T, short>
 	{
-		public override void Read(T _1, NetDataReader _1)
+		public override void Read(T p1, NetDataReader p2)
 		{
-			Setter(_1, _1.GetShort());
+			Setter(p1, p2.GetShort());
 		}
 
-		public override void Write(T _1, NetDataWriter _1)
+		public override void Write(T p1, NetDataWriter p2)
 		{
-			_1.Put(Getter(_1));
+			p2.Put(Getter(p1));
 		}
 
-		public override void ReadArray(T _1, NetDataReader _1)
+		public override void ReadArray(T p1, NetDataReader p2)
 		{
-			SetterArr(_1, _1.GetShortArray());
+			SetterArr(p1, p2.GetShortArray());
 		}
 
-		public override void WriteArray(T _1, NetDataWriter _1)
+		public override void WriteArray(T p1, NetDataWriter p2)
 		{
-			_1.PutArray(GetterArr(_1));
+			p2.PutArray(GetterArr(p1));
 		}
 	}
 
 	private class UShortSerializer<T> : FastCallSpecific<T, ushort>
 	{
-		public override void Read(T _1, NetDataReader _1)
+		public override void Read(T p1, NetDataReader p2)
 		{
-			Setter(_1, _1.GetUShort());
+			Setter(p1, p2.GetUShort());
 		}
 
-		public override void Write(T _1, NetDataWriter _1)
+		public override void Write(T p1, NetDataWriter p2)
 		{
-			_1.Put(Getter(_1));
+			p2.Put(Getter(p1));
 		}
 
-		public override void ReadArray(T _1, NetDataReader _1)
+		public override void ReadArray(T p1, NetDataReader p2)
 		{
-			SetterArr(_1, _1.GetUShortArray());
+			SetterArr(p1, p2.GetUShortArray());
 		}
 
-		public override void WriteArray(T _1, NetDataWriter _1)
+		public override void WriteArray(T p1, NetDataWriter p2)
 		{
-			_1.PutArray(GetterArr(_1));
+			p2.PutArray(GetterArr(p1));
 		}
 	}
 
 	private class LongSerializer<T> : FastCallSpecific<T, long>
 	{
-		public override void Read(T _1, NetDataReader _1)
+		public override void Read(T p1, NetDataReader p2)
 		{
-			Setter(_1, _1.GetLong());
+			Setter(p1, p2.GetLong());
 		}
 
-		public override void Write(T _1, NetDataWriter _1)
+		public override void Write(T p1, NetDataWriter p2)
 		{
-			_1.Put(Getter(_1));
+			p2.Put(Getter(p1));
 		}
 
-		public override void ReadArray(T _1, NetDataReader _1)
+		public override void ReadArray(T p1, NetDataReader p2)
 		{
-			SetterArr(_1, _1.GetLongArray());
+			SetterArr(p1, p2.GetLongArray());
 		}
 
-		public override void WriteArray(T _1, NetDataWriter _1)
+		public override void WriteArray(T p1, NetDataWriter p2)
 		{
-			_1.PutArray(GetterArr(_1));
+			p2.PutArray(GetterArr(p1));
 		}
 	}
 
 	private class ULongSerializer<T> : FastCallSpecific<T, ulong>
 	{
-		public override void Read(T _1, NetDataReader _1)
+		public override void Read(T p1, NetDataReader p2)
 		{
-			Setter(_1, _1.GetULong());
+			Setter(p1, p2.GetULong());
 		}
 
-		public override void Write(T _1, NetDataWriter _1)
+		public override void Write(T p1, NetDataWriter p2)
 		{
-			_1.Put(Getter(_1));
+			p2.Put(Getter(p1));
 		}
 
-		public override void ReadArray(T _1, NetDataReader _1)
+		public override void ReadArray(T p1, NetDataReader p2)
 		{
-			SetterArr(_1, _1.GetULongArray());
+			SetterArr(p1, p2.GetULongArray());
 		}
 
-		public override void WriteArray(T _1, NetDataWriter _1)
+		public override void WriteArray(T p1, NetDataWriter p2)
 		{
-			_1.PutArray(GetterArr(_1));
+			p2.PutArray(GetterArr(p1));
 		}
 	}
 
 	private class ByteSerializer<T> : FastCallSpecific<T, byte>
 	{
-		public override void Read(T _1, NetDataReader _1)
+		public override void Read(T p1, NetDataReader p2)
 		{
-			Setter(_1, _1.GetByte());
+			Setter(p1, p2.GetByte());
 		}
 
-		public override void Write(T _1, NetDataWriter _1)
+		public override void Write(T p1, NetDataWriter p2)
 		{
-			_1.Put(Getter(_1));
+			p2.Put(Getter(p1));
 		}
 
-		public override void ReadArray(T _1, NetDataReader _1)
+		public override void ReadArray(T p1, NetDataReader p2)
 		{
-			SetterArr(_1, _1.GetBytesWithLength());
+			SetterArr(p1, p2.GetBytesWithLength());
 		}
 
-		public override void WriteArray(T _1, NetDataWriter _1)
+		public override void WriteArray(T p1, NetDataWriter p2)
 		{
-			_1.PutBytesWithLength(GetterArr(_1));
+			p2.PutBytesWithLength(GetterArr(p1));
 		}
 	}
 
 	private class SByteSerializer<T> : FastCallSpecific<T, sbyte>
 	{
-		public override void Read(T _1, NetDataReader _1)
+		public override void Read(T p1, NetDataReader p2)
 		{
-			Setter(_1, _1.GetSByte());
+			Setter(p1, p2.GetSByte());
 		}
 
-		public override void Write(T _1, NetDataWriter _1)
+		public override void Write(T p1, NetDataWriter p2)
 		{
-			_1.Put(Getter(_1));
+			p2.Put(Getter(p1));
 		}
 
-		public override void ReadArray(T _1, NetDataReader _1)
+		public override void ReadArray(T p1, NetDataReader p2)
 		{
-			SetterArr(_1, _1.GetSBytesWithLength());
+			SetterArr(p1, p2.GetSBytesWithLength());
 		}
 
-		public override void WriteArray(T _1, NetDataWriter _1)
+		public override void WriteArray(T p1, NetDataWriter p2)
 		{
-			_1.PutSBytesWithLength(GetterArr(_1));
+			p2.PutSBytesWithLength(GetterArr(p1));
 		}
 	}
 
 	private class FloatSerializer<T> : FastCallSpecific<T, float>
 	{
-		public override void Read(T _1, NetDataReader _1)
+		public override void Read(T p1, NetDataReader p2)
 		{
-			Setter(_1, _1.GetFloat());
+			Setter(p1, p2.GetFloat());
 		}
 
-		public override void Write(T _1, NetDataWriter _1)
+		public override void Write(T p1, NetDataWriter p2)
 		{
-			_1.Put(Getter(_1));
+			p2.Put(Getter(p1));
 		}
 
-		public override void ReadArray(T _1, NetDataReader _1)
+		public override void ReadArray(T p1, NetDataReader p2)
 		{
-			SetterArr(_1, _1.GetFloatArray());
+			SetterArr(p1, p2.GetFloatArray());
 		}
 
-		public override void WriteArray(T _1, NetDataWriter _1)
+		public override void WriteArray(T p1, NetDataWriter p2)
 		{
-			_1.PutArray(GetterArr(_1));
+			p2.PutArray(GetterArr(p1));
 		}
 	}
 
 	private class DoubleSerializer<T> : FastCallSpecific<T, double>
 	{
-		public override void Read(T _1, NetDataReader _1)
+		public override void Read(T p1, NetDataReader p2)
 		{
-			Setter(_1, _1.GetDouble());
+			Setter(p1, p2.GetDouble());
 		}
 
-		public override void Write(T _1, NetDataWriter _1)
+		public override void Write(T p1, NetDataWriter p2)
 		{
-			_1.Put(Getter(_1));
+			p2.Put(Getter(p1));
 		}
 
-		public override void ReadArray(T _1, NetDataReader _1)
+		public override void ReadArray(T p1, NetDataReader p2)
 		{
-			SetterArr(_1, _1.GetDoubleArray());
+			SetterArr(p1, p2.GetDoubleArray());
 		}
 
-		public override void WriteArray(T _1, NetDataWriter _1)
+		public override void WriteArray(T p1, NetDataWriter p2)
 		{
-			_1.PutArray(GetterArr(_1));
+			p2.PutArray(GetterArr(p1));
 		}
 	}
 
 	private class BoolSerializer<T> : FastCallSpecific<T, bool>
 	{
-		public override void Read(T _1, NetDataReader _1)
+		public override void Read(T p1, NetDataReader p2)
 		{
-			Setter(_1, _1.GetBool());
+			Setter(p1, p2.GetBool());
 		}
 
-		public override void Write(T _1, NetDataWriter _1)
+		public override void Write(T p1, NetDataWriter p2)
 		{
-			_1.Put(Getter(_1));
+			p2.Put(Getter(p1));
 		}
 
-		public override void ReadArray(T _1, NetDataReader _1)
+		public override void ReadArray(T p1, NetDataReader p2)
 		{
-			SetterArr(_1, _1.GetBoolArray());
+			SetterArr(p1, p2.GetBoolArray());
 		}
 
-		public override void WriteArray(T _1, NetDataWriter _1)
+		public override void WriteArray(T p1, NetDataWriter p2)
 		{
-			_1.PutArray(GetterArr(_1));
+			p2.PutArray(GetterArr(p1));
 		}
 	}
 
 	private class CharSerializer<T> : FastCallSpecificAuto<T, char>
 	{
-		protected override void ElementWrite(NetDataWriter _1, ref char _1)
+		protected override void ElementWrite(NetDataWriter p1, ref char p2)
 		{
-			_1.Put(_1);
+			p1.Put(p2);
 		}
 
-		protected override void ElementRead(NetDataReader _1, out char _1)
+		protected override void ElementRead(NetDataReader p1, out char p2)
 		{
-			_1 = _1.GetChar();
+			p2 = p1.GetChar();
 		}
 	}
 
 	private class IPEndPointSerializer<T> : FastCallSpecificAuto<T, IPEndPoint>
 	{
-		protected override void ElementWrite(NetDataWriter _1, ref IPEndPoint _1)
+		protected override void ElementWrite(NetDataWriter p1, ref IPEndPoint p2)
 		{
-			_1.Put(_1);
+			p1.Put(p2);
 		}
 
-		protected override void ElementRead(NetDataReader _1, out IPEndPoint _1)
+		protected override void ElementRead(NetDataReader p1, out IPEndPoint p2)
 		{
-			_1 = _1.GetNetEndPoint();
+			p2 = p1.GetNetEndPoint();
 		}
 	}
 
@@ -668,29 +668,29 @@ public class NetSerializer
 	{
 		private readonly int _maxLength;
 
-		public StringSerializer(int _1)
+		public StringSerializer(int p1)
 		{
-			_maxLength = ((_1 > 0) ? _1 : 32767);
+			_maxLength = ((p1 > 0) ? p1 : 32767);
 		}
 
-		public override void Read(T _1, NetDataReader _1)
+		public override void Read(T p1, NetDataReader p2)
 		{
-			Setter(_1, _1.GetString(_maxLength));
+			Setter(p1, p2.GetString(_maxLength));
 		}
 
-		public override void Write(T _1, NetDataWriter _1)
+		public override void Write(T p1, NetDataWriter p2)
 		{
-			_1.Put(Getter(_1), _maxLength);
+			p2.Put(Getter(p1), _maxLength);
 		}
 
-		public override void ReadArray(T _1, NetDataReader _1)
+		public override void ReadArray(T p1, NetDataReader p2)
 		{
-			SetterArr(_1, _1.GetStringArray(_maxLength));
+			SetterArr(p1, p2.GetStringArray(_maxLength));
 		}
 
-		public override void WriteArray(T _1, NetDataWriter _1)
+		public override void WriteArray(T p1, NetDataWriter p2)
 		{
-			_1.PutArray(GetterArr(_1), _maxLength);
+			p2.PutArray(GetterArr(p1), _maxLength);
 		}
 	}
 
@@ -700,38 +700,38 @@ public class NetSerializer
 
 		protected readonly Type PropertyType;
 
-		public EnumByteSerializer(PropertyInfo _1, Type _1)
+		public EnumByteSerializer(PropertyInfo p1, Type p2)
 		{
-			Property = _1;
-			PropertyType = _1;
+			Property = p1;
+			PropertyType = p2;
 		}
 
-		public override void Read(T _1, NetDataReader _1)
+		public override void Read(T p1, NetDataReader p2)
 		{
-			Property.SetValue(_1, Enum.ToObject(PropertyType, _1.GetByte()), null);
+			Property.SetValue(p1, Enum.ToObject(PropertyType, p2.GetByte()), null);
 		}
 
-		public override void Write(T _1, NetDataWriter _1)
+		public override void Write(T p1, NetDataWriter p2)
 		{
-			_1.Put((byte)Property.GetValue(_1, null));
+			p2.Put((byte)Property.GetValue(p1, null));
 		}
 
-		public override void ReadArray(T _1, NetDataReader _1)
-		{
-			throw new InvalidTypeException("Unsupported type: Enum[]");
-		}
-
-		public override void WriteArray(T _1, NetDataWriter _1)
+		public override void ReadArray(T p1, NetDataReader p2)
 		{
 			throw new InvalidTypeException("Unsupported type: Enum[]");
 		}
 
-		public override void ReadList(T _1, NetDataReader _1)
+		public override void WriteArray(T p1, NetDataWriter p2)
+		{
+			throw new InvalidTypeException("Unsupported type: Enum[]");
+		}
+
+		public override void ReadList(T p1, NetDataReader p2)
 		{
 			throw new InvalidTypeException("Unsupported type: List<Enum>");
 		}
 
-		public override void WriteList(T _1, NetDataWriter _1)
+		public override void WriteList(T p1, NetDataWriter p2)
 		{
 			throw new InvalidTypeException("Unsupported type: List<Enum>");
 		}
@@ -739,19 +739,19 @@ public class NetSerializer
 
 	private class EnumIntSerializer<T> : EnumByteSerializer<T>
 	{
-		public EnumIntSerializer(PropertyInfo _1, Type _1)
-			: base(_1, _1)
+		public EnumIntSerializer(PropertyInfo p1, Type p2)
+			: base(p1, p2)
 		{
 		}
 
-		public override void Read(T _1, NetDataReader _1)
+		public override void Read(T p1, NetDataReader p2)
 		{
-			Property.SetValue(_1, Enum.ToObject(PropertyType, _1.GetInt()), null);
+			Property.SetValue(p1, Enum.ToObject(PropertyType, p2.GetInt()), null);
 		}
 
-		public override void Write(T _1, NetDataWriter _1)
+		public override void Write(T p1, NetDataWriter p2)
 		{
-			_1.Put((int)Property.GetValue(_1, null));
+			p2.Put((int)Property.GetValue(p1, null));
 		}
 	}
 
@@ -763,48 +763,48 @@ public class NetSerializer
 
 		private readonly int _membersCount;
 
-		public ClassInfo(List<FastCall<T>> _1)
+		public ClassInfo(List<FastCall<T>> p1)
 		{
-			_membersCount = _1.Count;
-			_serializers = _1.ToArray();
+			_membersCount = p1.Count;
+			_serializers = p1.ToArray();
 		}
 
-		public void Write(T _1, NetDataWriter _1)
+		public void Write(T p1, NetDataWriter p2)
 		{
 			for (int i = 0; i < _membersCount; i++)
 			{
 				FastCall<T> fastCall = _serializers[i];
 				if (fastCall.Type == CallType.Basic)
 				{
-					fastCall.Write(_1, _1);
+					fastCall.Write(p1, p2);
 				}
 				else if (fastCall.Type == CallType.Array)
 				{
-					fastCall.WriteArray(_1, _1);
+					fastCall.WriteArray(p1, p2);
 				}
 				else
 				{
-					fastCall.WriteList(_1, _1);
+					fastCall.WriteList(p1, p2);
 				}
 			}
 		}
 
-		public void Read(T _1, NetDataReader _1)
+		public void Read(T p1, NetDataReader p2)
 		{
 			for (int i = 0; i < _membersCount; i++)
 			{
 				FastCall<T> fastCall = _serializers[i];
 				if (fastCall.Type == CallType.Basic)
 				{
-					fastCall.Read(_1, _1);
+					fastCall.Read(p1, p2);
 				}
 				else if (fastCall.Type == CallType.Array)
 				{
-					fastCall.ReadArray(_1, _1);
+					fastCall.ReadArray(p1, p2);
 				}
 				else
 				{
-					fastCall.ReadList(_1, _1);
+					fastCall.ReadList(p1, p2);
 				}
 			}
 		}
@@ -827,9 +827,9 @@ public class NetSerializer
 	{
 		private readonly Func<TProperty> _constructor;
 
-		public CustomTypeClass(Func<TProperty> _1)
+		public CustomTypeClass(Func<TProperty> p1)
 		{
-			_constructor = _1;
+			_constructor = p1;
 		}
 
 		public override FastCall<T> Get<T>()
@@ -844,10 +844,10 @@ public class NetSerializer
 
 		private readonly Func<NetDataReader, TProperty> _reader;
 
-		public CustomTypeStatic(Action<NetDataWriter, TProperty> _1, Func<NetDataReader, TProperty> _1)
+		public CustomTypeStatic(Action<NetDataWriter, TProperty> p1, Func<NetDataReader, TProperty> p2)
 		{
-			_writer = _1;
-			_reader = _1;
+			_writer = p1;
+			_reader = p2;
 		}
 
 		public override FastCall<T> Get<T>()
@@ -867,14 +867,14 @@ public class NetSerializer
 		_registeredTypes.Add(typeof(T), new CustomTypeStruct<T>());
 	}
 
-	public void RegisterNestedType<T>(Func<T> _1) where T : class, INetSerializable
+	public void RegisterNestedType<T>(Func<T> p1) where T : class, INetSerializable
 	{
-		_registeredTypes.Add(typeof(T), new CustomTypeClass<T>(_1));
+		_registeredTypes.Add(typeof(T), new CustomTypeClass<T>(p1));
 	}
 
-	public void RegisterNestedType<T>(Action<NetDataWriter, T> _1, Func<NetDataReader, T> _1)
+	public void RegisterNestedType<T>(Action<NetDataWriter, T> p1, Func<NetDataReader, T> p2)
 	{
-		_registeredTypes.Add(typeof(T), new CustomTypeStatic<T>(_1, _1));
+		_registeredTypes.Add(typeof(T), new CustomTypeStatic<T>(p1, p2));
 	}
 
 	public NetSerializer()
@@ -882,9 +882,9 @@ public class NetSerializer
 	{
 	}
 
-	public NetSerializer(int _1)
+	public NetSerializer(int p1)
 	{
-		_maxStringLength = _1;
+		_maxStringLength = p1;
 	}
 
 	private ClassInfo<T> RegisterInternal<T>()
@@ -899,11 +899,11 @@ public class NetSerializer
 		{
 			Type propertyType = propertyInfo.PropertyType;
 			Type type = (propertyType.IsArray ? propertyType.GetElementType() : propertyType);
-			CallType callType = (propertyType.IsArray ? CallType.Array : CallType.Basic);
+			CallType p = (propertyType.IsArray ? CallType.Array : CallType.Basic);
 			if (propertyType.IsGenericType && propertyType.GetGenericTypeDefinition() == typeof(List<>))
 			{
 				type = propertyType.GetGenericArguments()[0];
-				callType = CallType.List;
+				p = CallType.List;
 			}
 			MethodInfo getMethod = propertyInfo.GetGetMethod();
 			MethodInfo setMethod = propertyInfo.GetSetMethod();
@@ -994,7 +994,7 @@ public class NetSerializer
 			}
 			if (fastCall != null)
 			{
-				fastCall.Init(getMethod, setMethod, callType);
+				fastCall.Init(getMethod, setMethod, p);
 				list.Add(fastCall);
 				continue;
 			}
@@ -1009,13 +1009,13 @@ public class NetSerializer
 		RegisterInternal<T>();
 	}
 
-	public T Deserialize<T>(NetDataReader _1) where T : class, new()
+	public T Deserialize<T>(NetDataReader p1) where T : class, new()
 	{
 		ClassInfo<T> classInfo = RegisterInternal<T>();
 		T val = new T();
 		try
 		{
-			classInfo.Read(val, _1);
+			classInfo.Read(val, p1);
 			return val;
 		}
 		catch
@@ -1024,12 +1024,12 @@ public class NetSerializer
 		}
 	}
 
-	public bool Deserialize<T>(NetDataReader _1, T _1) where T : class, new()
+	public bool Deserialize<T>(NetDataReader p1, T p2) where T : class, new()
 	{
 		ClassInfo<T> classInfo = RegisterInternal<T>();
 		try
 		{
-			classInfo.Read(_1, _1);
+			classInfo.Read(p2, p1);
 		}
 		catch
 		{
@@ -1038,19 +1038,19 @@ public class NetSerializer
 		return true;
 	}
 
-	public void Serialize<T>(NetDataWriter _1, T _1) where T : class, new()
+	public void Serialize<T>(NetDataWriter p1, T p2) where T : class, new()
 	{
-		RegisterInternal<T>().Write(_1, _1);
+		RegisterInternal<T>().Write(p2, p1);
 	}
 
-	public byte[] Serialize<T>(T _1) where T : class, new()
+	public byte[] Serialize<T>(T p1) where T : class, new()
 	{
 		if (_writer == null)
 		{
 			_writer = new NetDataWriter();
 		}
 		_writer.Reset();
-		Serialize(_writer, _1);
+		Serialize(_writer, p1);
 		return _writer.CopyData();
 	}
 }

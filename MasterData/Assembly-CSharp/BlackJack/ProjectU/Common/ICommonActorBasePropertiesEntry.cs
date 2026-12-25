@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorBasePropertiesEntry
 {
-	Fix64 _0024zNC();
+	Fix64 _0024XOC();
 
-	Fix64 _0024ZNC();
+	Fix64 _0024yOC();
 
-	Fix64 _0024aoC();
+	Fix64 _0024YOC();
 
-	Fix64 _0024AoC();
+	Fix64 _0024zOC();
 
-	Fix64 _0024boC();
+	Fix64 _0024ZOC();
 
-	Fix64 _0024BoC();
+	Fix64 _0024apC();
 }

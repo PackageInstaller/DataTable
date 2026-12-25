@@ -55,7 +55,7 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 
 	public const int CliqueFieldNumber = 10;
 
-	private static readonly FieldCodec<CliqueType> _repeated_Clique_codec = FieldCodec.ForEnum(82u, (CliqueType result) => (int)result, (int result) => (CliqueType)result);
+	private static readonly FieldCodec<CliqueType> _repeated_Clique_codec = FieldCodec.ForEnum(82u, (CliqueType p1) => (int)p1, (int p1) => (CliqueType)p1);
 
 	private RepeatedField<CliqueType> Clique_ = CommonFields.DefaultCliqueTypes;
 
@@ -488,7 +488,7 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string CharacterDescStrKey
@@ -503,7 +503,7 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 		}
 	}
 
-	public string CharacterDesc => ConfigDataUtils._0024MGb(CharacterDescStrKey);
+	public string CharacterDesc => ConfigDataUtils._0024Shb(CharacterDescStrKey);
 
 	public bool IsYongCharacter()
 	{
@@ -514,12 +514,12 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 		return false;
 	}
 
-	public Rarity GetRarity(int _1)
+	public Rarity GetRarity(int p1)
 	{
 		if (StarUpExtInfo != null)
 		{
 			int num = StarUpExtInfo.Count - 1;
-			while (num >= 0 && _1 < StarUpExtInfo.get_Item(num).Star)
+			while (num >= 0 && p1 < StarUpExtInfo.get_Item(num).Star)
 			{
 				num--;
 			}
@@ -537,41 +537,41 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterInfo(ConfigDataCharacterInfo _1)
+	public ConfigDataCharacterInfo(ConfigDataCharacterInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		Rarity_ = _1.Rarity_;
-		ActorSign_ = _1.ActorSign_;
-		Career_ = _1.Career_;
-		BloodFrameType_ = _1.BloodFrameType_;
-		Gender_ = _1.Gender_;
-		Ethnic_ = _1.Ethnic_;
-		Clique_ = _1.Clique_.Clone();
-		MoveType_ = _1.MoveType_;
-		InitActionValue_ = _1.InitActionValue_;
-		IsGiantism_ = _1.IsGiantism_;
-		DefaultBtName_ = _1.DefaultBtName_;
-		DefaultFeat_ = _1.DefaultFeat_;
-		DefaultOugiSkillId_ = _1.DefaultOugiSkillId_;
-		StarSkillIdList_ = _1.StarSkillIdList_.Clone();
-		InherentBufIds_ = _1.InherentBufIds_.Clone();
-		InitNormalSkillId_ = _1.InitNormalSkillId_;
-		InitSkillIdList_ = _1.InitSkillIdList_.Clone();
-		InitPassiveSkillIdList_ = _1.InitPassiveSkillIdList_.Clone();
-		PropertiesTemplateGroupIds_ = _1.PropertiesTemplateGroupIds_.Clone();
-		InitStar_ = _1.InitStar_;
-		DefaultWeaponGrade_ = _1.DefaultWeaponGrade_;
-		ShieldId_ = _1.ShieldId_;
-		CharacterShowId_ = _1.CharacterShowId_;
-		SummonOverrideShowIds_ = _1.SummonOverrideShowIds_.Clone();
-		CannotHitBack_ = _1.CannotHitBack_;
-		CannotRotate_ = _1.CannotRotate_;
-		GodDemonSlotInfoID_ = _1.GodDemonSlotInfoID_;
-		NameStrKey_ = _1.NameStrKey_;
-		CharacterDescStrKey_ = _1.CharacterDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		Rarity_ = p1.Rarity_;
+		ActorSign_ = p1.ActorSign_;
+		Career_ = p1.Career_;
+		BloodFrameType_ = p1.BloodFrameType_;
+		Gender_ = p1.Gender_;
+		Ethnic_ = p1.Ethnic_;
+		Clique_ = p1.Clique_.Clone();
+		MoveType_ = p1.MoveType_;
+		InitActionValue_ = p1.InitActionValue_;
+		IsGiantism_ = p1.IsGiantism_;
+		DefaultBtName_ = p1.DefaultBtName_;
+		DefaultFeat_ = p1.DefaultFeat_;
+		DefaultOugiSkillId_ = p1.DefaultOugiSkillId_;
+		StarSkillIdList_ = p1.StarSkillIdList_.Clone();
+		InherentBufIds_ = p1.InherentBufIds_.Clone();
+		InitNormalSkillId_ = p1.InitNormalSkillId_;
+		InitSkillIdList_ = p1.InitSkillIdList_.Clone();
+		InitPassiveSkillIdList_ = p1.InitPassiveSkillIdList_.Clone();
+		PropertiesTemplateGroupIds_ = p1.PropertiesTemplateGroupIds_.Clone();
+		InitStar_ = p1.InitStar_;
+		DefaultWeaponGrade_ = p1.DefaultWeaponGrade_;
+		ShieldId_ = p1.ShieldId_;
+		CharacterShowId_ = p1.CharacterShowId_;
+		SummonOverrideShowIds_ = p1.SummonOverrideShowIds_.Clone();
+		CannotHitBack_ = p1.CannotHitBack_;
+		CannotRotate_ = p1.CannotRotate_;
+		GodDemonSlotInfoID_ = p1.GodDemonSlotInfoID_;
+		NameStrKey_ = p1.NameStrKey_;
+		CharacterDescStrKey_ = p1.CharacterDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -581,147 +581,147 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterInfo);
+		return Equals(p1 as ConfigDataCharacterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterInfo _1)
+	public bool Equals(ConfigDataCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (ActorSign != _1.ActorSign)
+		if (ActorSign != p1.ActorSign)
 		{
 			return false;
 		}
-		if (Career != _1.Career)
+		if (Career != p1.Career)
 		{
 			return false;
 		}
-		if (BloodFrameType != _1.BloodFrameType)
+		if (BloodFrameType != p1.BloodFrameType)
 		{
 			return false;
 		}
-		if (Gender != _1.Gender)
+		if (Gender != p1.Gender)
 		{
 			return false;
 		}
-		if (Ethnic != _1.Ethnic)
+		if (Ethnic != p1.Ethnic)
 		{
 			return false;
 		}
-		if (!Clique_.Equals(_1.Clique_))
+		if (!Clique_.Equals(p1.Clique_))
 		{
 			return false;
 		}
-		if (MoveType != _1.MoveType)
+		if (MoveType != p1.MoveType)
 		{
 			return false;
 		}
-		if (InitActionValue != _1.InitActionValue)
+		if (InitActionValue != p1.InitActionValue)
 		{
 			return false;
 		}
-		if (IsGiantism != _1.IsGiantism)
+		if (IsGiantism != p1.IsGiantism)
 		{
 			return false;
 		}
-		if (DefaultBtName != _1.DefaultBtName)
+		if (DefaultBtName != p1.DefaultBtName)
 		{
 			return false;
 		}
-		if (DefaultFeat != _1.DefaultFeat)
+		if (DefaultFeat != p1.DefaultFeat)
 		{
 			return false;
 		}
-		if (DefaultOugiSkillId != _1.DefaultOugiSkillId)
+		if (DefaultOugiSkillId != p1.DefaultOugiSkillId)
 		{
 			return false;
 		}
-		if (!StarSkillIdList_.Equals(_1.StarSkillIdList_))
+		if (!StarSkillIdList_.Equals(p1.StarSkillIdList_))
 		{
 			return false;
 		}
-		if (!InherentBufIds_.Equals(_1.InherentBufIds_))
+		if (!InherentBufIds_.Equals(p1.InherentBufIds_))
 		{
 			return false;
 		}
-		if (InitNormalSkillId != _1.InitNormalSkillId)
+		if (InitNormalSkillId != p1.InitNormalSkillId)
 		{
 			return false;
 		}
-		if (!InitSkillIdList_.Equals(_1.InitSkillIdList_))
+		if (!InitSkillIdList_.Equals(p1.InitSkillIdList_))
 		{
 			return false;
 		}
-		if (!InitPassiveSkillIdList_.Equals(_1.InitPassiveSkillIdList_))
+		if (!InitPassiveSkillIdList_.Equals(p1.InitPassiveSkillIdList_))
 		{
 			return false;
 		}
-		if (!PropertiesTemplateGroupIds_.Equals(_1.PropertiesTemplateGroupIds_))
+		if (!PropertiesTemplateGroupIds_.Equals(p1.PropertiesTemplateGroupIds_))
 		{
 			return false;
 		}
-		if (InitStar != _1.InitStar)
+		if (InitStar != p1.InitStar)
 		{
 			return false;
 		}
-		if (DefaultWeaponGrade != _1.DefaultWeaponGrade)
+		if (DefaultWeaponGrade != p1.DefaultWeaponGrade)
 		{
 			return false;
 		}
-		if (ShieldId != _1.ShieldId)
+		if (ShieldId != p1.ShieldId)
 		{
 			return false;
 		}
-		if (CharacterShowId != _1.CharacterShowId)
+		if (CharacterShowId != p1.CharacterShowId)
 		{
 			return false;
 		}
-		if (!SummonOverrideShowIds_.Equals(_1.SummonOverrideShowIds_))
+		if (!SummonOverrideShowIds_.Equals(p1.SummonOverrideShowIds_))
 		{
 			return false;
 		}
-		if (CannotHitBack != _1.CannotHitBack)
+		if (CannotHitBack != p1.CannotHitBack)
 		{
 			return false;
 		}
-		if (CannotRotate != _1.CannotRotate)
+		if (CannotRotate != p1.CannotRotate)
 		{
 			return false;
 		}
-		if (GodDemonSlotInfoID != _1.GodDemonSlotInfoID)
+		if (GodDemonSlotInfoID != p1.GodDemonSlotInfoID)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (CharacterDescStrKey != _1.CharacterDescStrKey)
+		if (CharacterDescStrKey != p1.CharacterDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -845,138 +845,138 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Rarity);
 		}
 		if (ActorSign != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)ActorSign);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)ActorSign);
 		}
 		if (Career != CareerType.CareerType_Swordsman)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)Career);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)Career);
 		}
 		if (BloodFrameType != BloodFrameType.BloodFrameType_Normal)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteEnum((int)BloodFrameType);
+			p1.WriteRawTag(56);
+			p1.WriteEnum((int)BloodFrameType);
 		}
 		if (Gender != ActorGender.ActorGender_unknow)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)Gender);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)Gender);
 		}
 		if (Ethnic != EthnicType.EthnicType_Human)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteEnum((int)Ethnic);
+			p1.WriteRawTag(72);
+			p1.WriteEnum((int)Ethnic);
 		}
-		Clique_.WriteTo(_1, _repeated_Clique_codec);
+		Clique_.WriteTo(p1, _repeated_Clique_codec);
 		if (MoveType != MoveType.MoveType_Fly)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteEnum((int)MoveType);
+			p1.WriteRawTag(88);
+			p1.WriteEnum((int)MoveType);
 		}
 		if (InitActionValue != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(InitActionValue);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(InitActionValue);
 		}
 		if (IsGiantism)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteBool(IsGiantism);
+			p1.WriteRawTag(104);
+			p1.WriteBool(IsGiantism);
 		}
 		if (DefaultBtName.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(DefaultBtName);
+			p1.WriteRawTag(114);
+			p1.WriteString(DefaultBtName);
 		}
 		if (DefaultFeat != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(DefaultFeat);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(DefaultFeat);
 		}
 		if (DefaultOugiSkillId != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(DefaultOugiSkillId);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(DefaultOugiSkillId);
 		}
-		StarSkillIdList_.WriteTo(_1, _repeated_StarSkillIdList_codec);
-		InherentBufIds_.WriteTo(_1, _repeated_InherentBufIds_codec);
+		StarSkillIdList_.WriteTo(p1, _repeated_StarSkillIdList_codec);
+		InherentBufIds_.WriteTo(p1, _repeated_InherentBufIds_codec);
 		if (InitNormalSkillId != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(InitNormalSkillId);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(InitNormalSkillId);
 		}
-		InitSkillIdList_.WriteTo(_1, _repeated_InitSkillIdList_codec);
-		InitPassiveSkillIdList_.WriteTo(_1, _repeated_InitPassiveSkillIdList_codec);
-		PropertiesTemplateGroupIds_.WriteTo(_1, _repeated_PropertiesTemplateGroupIds_codec);
+		InitSkillIdList_.WriteTo(p1, _repeated_InitSkillIdList_codec);
+		InitPassiveSkillIdList_.WriteTo(p1, _repeated_InitPassiveSkillIdList_codec);
+		PropertiesTemplateGroupIds_.WriteTo(p1, _repeated_PropertiesTemplateGroupIds_codec);
 		if (InitStar != 0)
 		{
-			_1.WriteRawTag(184, 1);
-			_1.WriteInt32(InitStar);
+			p1.WriteRawTag(184, 1);
+			p1.WriteInt32(InitStar);
 		}
 		if (DefaultWeaponGrade != 0)
 		{
-			_1.WriteRawTag(192, 1);
-			_1.WriteInt32(DefaultWeaponGrade);
+			p1.WriteRawTag(192, 1);
+			p1.WriteInt32(DefaultWeaponGrade);
 		}
 		if (ShieldId != 0)
 		{
-			_1.WriteRawTag(200, 1);
-			_1.WriteInt32(ShieldId);
+			p1.WriteRawTag(200, 1);
+			p1.WriteInt32(ShieldId);
 		}
 		if (CharacterShowId != 0)
 		{
-			_1.WriteRawTag(208, 1);
-			_1.WriteInt32(CharacterShowId);
+			p1.WriteRawTag(208, 1);
+			p1.WriteInt32(CharacterShowId);
 		}
-		SummonOverrideShowIds_.WriteTo(_1, _repeated_SummonOverrideShowIds_codec);
+		SummonOverrideShowIds_.WriteTo(p1, _repeated_SummonOverrideShowIds_codec);
 		if (CannotHitBack)
 		{
-			_1.WriteRawTag(224, 1);
-			_1.WriteBool(CannotHitBack);
+			p1.WriteRawTag(224, 1);
+			p1.WriteBool(CannotHitBack);
 		}
 		if (CannotRotate)
 		{
-			_1.WriteRawTag(232, 1);
-			_1.WriteBool(CannotRotate);
+			p1.WriteRawTag(232, 1);
+			p1.WriteBool(CannotRotate);
 		}
 		if (GodDemonSlotInfoID != 0)
 		{
-			_1.WriteRawTag(240, 1);
-			_1.WriteInt32(GodDemonSlotInfoID);
+			p1.WriteRawTag(240, 1);
+			p1.WriteInt32(GodDemonSlotInfoID);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(250, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(250, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (CharacterDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 2);
-			_1.WriteString(CharacterDescStrKey);
+			p1.WriteRawTag(130, 2);
+			p1.WriteString(CharacterDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -1095,48 +1095,48 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterInfo _1)
+	public void MergeFrom(ConfigDataCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.Rarity != Rarity.Rarity_None)
+		if (p1.Rarity != Rarity.Rarity_None)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
-		if (_1.ActorSign != ActorSign.ActorSign_Unknow)
+		if (p1.ActorSign != ActorSign.ActorSign_Unknow)
 		{
-			ActorSign = _1.ActorSign;
+			ActorSign = p1.ActorSign;
 		}
-		if (_1.Career != CareerType.CareerType_Swordsman)
+		if (p1.Career != CareerType.CareerType_Swordsman)
 		{
-			Career = _1.Career;
+			Career = p1.Career;
 		}
-		if (_1.BloodFrameType != BloodFrameType.BloodFrameType_Normal)
+		if (p1.BloodFrameType != BloodFrameType.BloodFrameType_Normal)
 		{
-			BloodFrameType = _1.BloodFrameType;
+			BloodFrameType = p1.BloodFrameType;
 		}
-		if (_1.Gender != ActorGender.ActorGender_unknow)
+		if (p1.Gender != ActorGender.ActorGender_unknow)
 		{
-			Gender = _1.Gender;
+			Gender = p1.Gender;
 		}
-		if (_1.Ethnic != EthnicType.EthnicType_Human)
+		if (p1.Ethnic != EthnicType.EthnicType_Human)
 		{
-			Ethnic = _1.Ethnic;
+			Ethnic = p1.Ethnic;
 		}
 		if (Clique_ == CommonFields.DefaultCliqueTypes)
 		{
 			Clique_ = CommonFields.TempCliqueTypes;
-			Clique_.Add(_1.Clique_);
+			Clique_.Add(p1.Clique_);
 			if (Clique_.Count != 0)
 			{
 				CommonFields.TempCliqueTypes = new RepeatedField<CliqueType>();
@@ -1148,36 +1148,36 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 		}
 		else
 		{
-			Clique_.Add(_1.Clique_);
+			Clique_.Add(p1.Clique_);
 		}
-		if (_1.MoveType != MoveType.MoveType_Fly)
+		if (p1.MoveType != MoveType.MoveType_Fly)
 		{
-			MoveType = _1.MoveType;
+			MoveType = p1.MoveType;
 		}
-		if (_1.InitActionValue != 0)
+		if (p1.InitActionValue != 0)
 		{
-			InitActionValue = _1.InitActionValue;
+			InitActionValue = p1.InitActionValue;
 		}
-		if (_1.IsGiantism)
+		if (p1.IsGiantism)
 		{
-			IsGiantism = _1.IsGiantism;
+			IsGiantism = p1.IsGiantism;
 		}
-		if (_1.DefaultBtName.Length != 0)
+		if (p1.DefaultBtName.Length != 0)
 		{
-			DefaultBtName = _1.DefaultBtName;
+			DefaultBtName = p1.DefaultBtName;
 		}
-		if (_1.DefaultFeat != 0)
+		if (p1.DefaultFeat != 0)
 		{
-			DefaultFeat = _1.DefaultFeat;
+			DefaultFeat = p1.DefaultFeat;
 		}
-		if (_1.DefaultOugiSkillId != 0)
+		if (p1.DefaultOugiSkillId != 0)
 		{
-			DefaultOugiSkillId = _1.DefaultOugiSkillId;
+			DefaultOugiSkillId = p1.DefaultOugiSkillId;
 		}
 		if (StarSkillIdList_ == CommonFields.DefaultInts)
 		{
 			StarSkillIdList_ = CommonFields.TempInts;
-			StarSkillIdList_.Add(_1.StarSkillIdList_);
+			StarSkillIdList_.Add(p1.StarSkillIdList_);
 			if (StarSkillIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1189,12 +1189,12 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 		}
 		else
 		{
-			StarSkillIdList_.Add(_1.StarSkillIdList_);
+			StarSkillIdList_.Add(p1.StarSkillIdList_);
 		}
 		if (InherentBufIds_ == CommonFields.DefaultInts)
 		{
 			InherentBufIds_ = CommonFields.TempInts;
-			InherentBufIds_.Add(_1.InherentBufIds_);
+			InherentBufIds_.Add(p1.InherentBufIds_);
 			if (InherentBufIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1206,16 +1206,16 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 		}
 		else
 		{
-			InherentBufIds_.Add(_1.InherentBufIds_);
+			InherentBufIds_.Add(p1.InherentBufIds_);
 		}
-		if (_1.InitNormalSkillId != 0)
+		if (p1.InitNormalSkillId != 0)
 		{
-			InitNormalSkillId = _1.InitNormalSkillId;
+			InitNormalSkillId = p1.InitNormalSkillId;
 		}
 		if (InitSkillIdList_ == CommonFields.DefaultInts)
 		{
 			InitSkillIdList_ = CommonFields.TempInts;
-			InitSkillIdList_.Add(_1.InitSkillIdList_);
+			InitSkillIdList_.Add(p1.InitSkillIdList_);
 			if (InitSkillIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1227,12 +1227,12 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 		}
 		else
 		{
-			InitSkillIdList_.Add(_1.InitSkillIdList_);
+			InitSkillIdList_.Add(p1.InitSkillIdList_);
 		}
 		if (InitPassiveSkillIdList_ == CommonFields.DefaultInts)
 		{
 			InitPassiveSkillIdList_ = CommonFields.TempInts;
-			InitPassiveSkillIdList_.Add(_1.InitPassiveSkillIdList_);
+			InitPassiveSkillIdList_.Add(p1.InitPassiveSkillIdList_);
 			if (InitPassiveSkillIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1244,12 +1244,12 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 		}
 		else
 		{
-			InitPassiveSkillIdList_.Add(_1.InitPassiveSkillIdList_);
+			InitPassiveSkillIdList_.Add(p1.InitPassiveSkillIdList_);
 		}
 		if (PropertiesTemplateGroupIds_ == CommonFields.DefaultInts)
 		{
 			PropertiesTemplateGroupIds_ = CommonFields.TempInts;
-			PropertiesTemplateGroupIds_.Add(_1.PropertiesTemplateGroupIds_);
+			PropertiesTemplateGroupIds_.Add(p1.PropertiesTemplateGroupIds_);
 			if (PropertiesTemplateGroupIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1261,28 +1261,28 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 		}
 		else
 		{
-			PropertiesTemplateGroupIds_.Add(_1.PropertiesTemplateGroupIds_);
+			PropertiesTemplateGroupIds_.Add(p1.PropertiesTemplateGroupIds_);
 		}
-		if (_1.InitStar != 0)
+		if (p1.InitStar != 0)
 		{
-			InitStar = _1.InitStar;
+			InitStar = p1.InitStar;
 		}
-		if (_1.DefaultWeaponGrade != 0)
+		if (p1.DefaultWeaponGrade != 0)
 		{
-			DefaultWeaponGrade = _1.DefaultWeaponGrade;
+			DefaultWeaponGrade = p1.DefaultWeaponGrade;
 		}
-		if (_1.ShieldId != 0)
+		if (p1.ShieldId != 0)
 		{
-			ShieldId = _1.ShieldId;
+			ShieldId = p1.ShieldId;
 		}
-		if (_1.CharacterShowId != 0)
+		if (p1.CharacterShowId != 0)
 		{
-			CharacterShowId = _1.CharacterShowId;
+			CharacterShowId = p1.CharacterShowId;
 		}
 		if (SummonOverrideShowIds_ == CommonFields.DefaultSummonOverrideShowInfos)
 		{
 			SummonOverrideShowIds_ = CommonFields.TempSummonOverrideShowInfos;
-			SummonOverrideShowIds_.Add(_1.SummonOverrideShowIds_);
+			SummonOverrideShowIds_.Add(p1.SummonOverrideShowIds_);
 			if (SummonOverrideShowIds_.Count != 0)
 			{
 				CommonFields.TempSummonOverrideShowInfos = new RepeatedField<SummonOverrideShowInfo>();
@@ -1294,72 +1294,72 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 		}
 		else
 		{
-			SummonOverrideShowIds_.Add(_1.SummonOverrideShowIds_);
+			SummonOverrideShowIds_.Add(p1.SummonOverrideShowIds_);
 		}
-		if (_1.CannotHitBack)
+		if (p1.CannotHitBack)
 		{
-			CannotHitBack = _1.CannotHitBack;
+			CannotHitBack = p1.CannotHitBack;
 		}
-		if (_1.CannotRotate)
+		if (p1.CannotRotate)
 		{
-			CannotRotate = _1.CannotRotate;
+			CannotRotate = p1.CannotRotate;
 		}
-		if (_1.GodDemonSlotInfoID != 0)
+		if (p1.GodDemonSlotInfoID != 0)
 		{
-			GodDemonSlotInfoID = _1.GodDemonSlotInfoID;
+			GodDemonSlotInfoID = p1.GodDemonSlotInfoID;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.CharacterDescStrKey.Length != 0)
+		if (p1.CharacterDescStrKey.Length != 0)
 		{
-			CharacterDescStrKey = _1.CharacterDescStrKey;
+			CharacterDescStrKey = p1.CharacterDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 40u:
-				ActorSign_ = (ActorSign)_1.ReadEnum();
+				ActorSign_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 48u:
-				Career_ = (CareerType)_1.ReadEnum();
+				Career_ = (CareerType)p1.ReadEnum();
 				break;
 			case 56u:
-				BloodFrameType_ = (BloodFrameType)_1.ReadEnum();
+				BloodFrameType_ = (BloodFrameType)p1.ReadEnum();
 				break;
 			case 64u:
-				Gender_ = (ActorGender)_1.ReadEnum();
+				Gender_ = (ActorGender)p1.ReadEnum();
 				break;
 			case 72u:
-				Ethnic_ = (EthnicType)_1.ReadEnum();
+				Ethnic_ = (EthnicType)p1.ReadEnum();
 				break;
 			case 80u:
 			case 82u:
 				if (Clique_ == CommonFields.DefaultCliqueTypes)
 				{
 					Clique_ = CommonFields.TempCliqueTypes;
-					Clique_.AddEntriesFrom(_1, _repeated_Clique_codec);
+					Clique_.AddEntriesFrom(p1, _repeated_Clique_codec);
 					if (Clique_.Count != 0)
 					{
 						CommonFields.TempCliqueTypes = new RepeatedField<CliqueType>();
@@ -1371,33 +1371,33 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 				}
 				else
 				{
-					Clique_.AddEntriesFrom(_1, _repeated_Clique_codec);
+					Clique_.AddEntriesFrom(p1, _repeated_Clique_codec);
 				}
 				break;
 			case 88u:
-				MoveType_ = (MoveType)_1.ReadEnum();
+				MoveType_ = (MoveType)p1.ReadEnum();
 				break;
 			case 96u:
-				InitActionValue = _1.ReadInt32();
+				InitActionValue = p1.ReadInt32();
 				break;
 			case 104u:
-				IsGiantism = _1.ReadBool();
+				IsGiantism = p1.ReadBool();
 				break;
 			case 114u:
-				DefaultBtName = string.Intern(_1.ReadString());
+				DefaultBtName = string.Intern(p1.ReadString());
 				break;
 			case 120u:
-				DefaultFeat = _1.ReadInt32();
+				DefaultFeat = p1.ReadInt32();
 				break;
 			case 128u:
-				DefaultOugiSkillId = _1.ReadInt32();
+				DefaultOugiSkillId = p1.ReadInt32();
 				break;
 			case 136u:
 			case 138u:
 				if (StarSkillIdList_ == CommonFields.DefaultInts)
 				{
 					StarSkillIdList_ = CommonFields.TempInts;
-					StarSkillIdList_.AddEntriesFrom(_1, _repeated_StarSkillIdList_codec);
+					StarSkillIdList_.AddEntriesFrom(p1, _repeated_StarSkillIdList_codec);
 					if (StarSkillIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1409,7 +1409,7 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 				}
 				else
 				{
-					StarSkillIdList_.AddEntriesFrom(_1, _repeated_StarSkillIdList_codec);
+					StarSkillIdList_.AddEntriesFrom(p1, _repeated_StarSkillIdList_codec);
 				}
 				break;
 			case 144u:
@@ -1417,7 +1417,7 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 				if (InherentBufIds_ == CommonFields.DefaultInts)
 				{
 					InherentBufIds_ = CommonFields.TempInts;
-					InherentBufIds_.AddEntriesFrom(_1, _repeated_InherentBufIds_codec);
+					InherentBufIds_.AddEntriesFrom(p1, _repeated_InherentBufIds_codec);
 					if (InherentBufIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1429,18 +1429,18 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 				}
 				else
 				{
-					InherentBufIds_.AddEntriesFrom(_1, _repeated_InherentBufIds_codec);
+					InherentBufIds_.AddEntriesFrom(p1, _repeated_InherentBufIds_codec);
 				}
 				break;
 			case 152u:
-				InitNormalSkillId = _1.ReadInt32();
+				InitNormalSkillId = p1.ReadInt32();
 				break;
 			case 160u:
 			case 162u:
 				if (InitSkillIdList_ == CommonFields.DefaultInts)
 				{
 					InitSkillIdList_ = CommonFields.TempInts;
-					InitSkillIdList_.AddEntriesFrom(_1, _repeated_InitSkillIdList_codec);
+					InitSkillIdList_.AddEntriesFrom(p1, _repeated_InitSkillIdList_codec);
 					if (InitSkillIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1452,7 +1452,7 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 				}
 				else
 				{
-					InitSkillIdList_.AddEntriesFrom(_1, _repeated_InitSkillIdList_codec);
+					InitSkillIdList_.AddEntriesFrom(p1, _repeated_InitSkillIdList_codec);
 				}
 				break;
 			case 168u:
@@ -1460,7 +1460,7 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 				if (InitPassiveSkillIdList_ == CommonFields.DefaultInts)
 				{
 					InitPassiveSkillIdList_ = CommonFields.TempInts;
-					InitPassiveSkillIdList_.AddEntriesFrom(_1, _repeated_InitPassiveSkillIdList_codec);
+					InitPassiveSkillIdList_.AddEntriesFrom(p1, _repeated_InitPassiveSkillIdList_codec);
 					if (InitPassiveSkillIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1472,7 +1472,7 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 				}
 				else
 				{
-					InitPassiveSkillIdList_.AddEntriesFrom(_1, _repeated_InitPassiveSkillIdList_codec);
+					InitPassiveSkillIdList_.AddEntriesFrom(p1, _repeated_InitPassiveSkillIdList_codec);
 				}
 				break;
 			case 176u:
@@ -1480,7 +1480,7 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 				if (PropertiesTemplateGroupIds_ == CommonFields.DefaultInts)
 				{
 					PropertiesTemplateGroupIds_ = CommonFields.TempInts;
-					PropertiesTemplateGroupIds_.AddEntriesFrom(_1, _repeated_PropertiesTemplateGroupIds_codec);
+					PropertiesTemplateGroupIds_.AddEntriesFrom(p1, _repeated_PropertiesTemplateGroupIds_codec);
 					if (PropertiesTemplateGroupIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1492,26 +1492,26 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 				}
 				else
 				{
-					PropertiesTemplateGroupIds_.AddEntriesFrom(_1, _repeated_PropertiesTemplateGroupIds_codec);
+					PropertiesTemplateGroupIds_.AddEntriesFrom(p1, _repeated_PropertiesTemplateGroupIds_codec);
 				}
 				break;
 			case 184u:
-				InitStar = _1.ReadInt32();
+				InitStar = p1.ReadInt32();
 				break;
 			case 192u:
-				DefaultWeaponGrade = _1.ReadInt32();
+				DefaultWeaponGrade = p1.ReadInt32();
 				break;
 			case 200u:
-				ShieldId = _1.ReadInt32();
+				ShieldId = p1.ReadInt32();
 				break;
 			case 208u:
-				CharacterShowId = _1.ReadInt32();
+				CharacterShowId = p1.ReadInt32();
 				break;
 			case 218u:
 				if (SummonOverrideShowIds_ == CommonFields.DefaultSummonOverrideShowInfos)
 				{
 					SummonOverrideShowIds_ = CommonFields.TempSummonOverrideShowInfos;
-					SummonOverrideShowIds_.AddEntriesFrom(_1, _repeated_SummonOverrideShowIds_codec);
+					SummonOverrideShowIds_.AddEntriesFrom(p1, _repeated_SummonOverrideShowIds_codec);
 					if (SummonOverrideShowIds_.Count != 0)
 					{
 						CommonFields.TempSummonOverrideShowInfos = new RepeatedField<SummonOverrideShowInfo>();
@@ -1523,40 +1523,40 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 				}
 				else
 				{
-					SummonOverrideShowIds_.AddEntriesFrom(_1, _repeated_SummonOverrideShowIds_codec);
+					SummonOverrideShowIds_.AddEntriesFrom(p1, _repeated_SummonOverrideShowIds_codec);
 				}
 				break;
 			case 224u:
-				CannotHitBack = _1.ReadBool();
+				CannotHitBack = p1.ReadBool();
 				break;
 			case 232u:
-				CannotRotate = _1.ReadBool();
+				CannotRotate = p1.ReadBool();
 				break;
 			case 240u:
-				GodDemonSlotInfoID = _1.ReadInt32();
+				GodDemonSlotInfoID = p1.ReadInt32();
 				break;
 			case 250u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 258u:
-				CharacterDescStrKey = string.Intern(_1.ReadString());
+				CharacterDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}
 	}
 
-	public ConfigDataCharacterShowInfo GetCharacterShowInfo(int _1 = 0)
+	public ConfigDataCharacterShowInfo GetCharacterShowInfo(int p1 = 0)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			_1 = CharacterShowId;
+			p1 = CharacterShowId;
 		}
-		return ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(_1);
+		return ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(p1);
 	}
 
-	public string GetCharacterHeadIconPath(int _1 = 0)
+	public string GetCharacterHeadIconPath(int p1 = 0)
 	{
-		ConfigDataCharacterShowInfo characterShowInfo = GetCharacterShowInfo(_1);
+		ConfigDataCharacterShowInfo characterShowInfo = GetCharacterShowInfo(p1);
 		if (characterShowInfo == null)
 		{
 			return string.Empty;
@@ -1564,9 +1564,9 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 		return characterShowInfo.Head;
 	}
 
-	public string GetCharacterCircleHeadIconPath(int _1 = 0)
+	public string GetCharacterCircleHeadIconPath(int p1 = 0)
 	{
-		ConfigDataCharacterShowInfo characterShowInfo = GetCharacterShowInfo(_1);
+		ConfigDataCharacterShowInfo characterShowInfo = GetCharacterShowInfo(p1);
 		if (characterShowInfo == null)
 		{
 			return string.Empty;
@@ -1574,9 +1574,9 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 		return characterShowInfo.CircleHead;
 	}
 
-	public string GetCharacterNameImgPath(int _1 = 0)
+	public string GetCharacterNameImgPath(int p1 = 0)
 	{
-		ConfigDataCharacterShowInfo characterShowInfo = GetCharacterShowInfo(_1);
+		ConfigDataCharacterShowInfo characterShowInfo = GetCharacterShowInfo(p1);
 		if (characterShowInfo == null)
 		{
 			return string.Empty;
@@ -1584,7 +1584,7 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 		return characterShowInfo.NameImgPrefab;
 	}
 
-	public string GetSmallHeadRarityPath(int _1 = 0)
+	public string GetSmallHeadRarityPath(int p1 = 0)
 	{
 		ConfigDataRarityInfo configDataRarityInfo = ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)Rarity);
 		if (configDataRarityInfo == null)

@@ -33,23 +33,23 @@ public class SixXuanXuMainRankSummaryItemUIController : UIControllerBase
 	[AutoBind("./Normal/Num", AutoBindAttribute.InitState.NotInit, true)]
 	public Text m_damageText;
 
-	public void UpdateView(SixXuanXuRankSummaryViewData _1)
+	public void UpdateView(SixXuanXuRankSummaryViewData p1)
 	{
-		bool flag = _1 != null && _1.RankingInfo != null;
+		bool flag = p1 != null && p1.RankingInfo != null;
 		if (m_stateCtrl != null)
 		{
 			m_stateCtrl.SetToUIStateExtra(flag ? "Normal" : "None");
 		}
-		if (_1 != null && _1.RankingInfo != null)
+		if (p1 != null && p1.RankingInfo != null)
 		{
-			RankingListPlayerInfo rankingInfo = _1.RankingInfo;
+			RankingListPlayerInfo rankingInfo = p1.RankingInfo;
 			UserSummary userSummary = rankingInfo.UserSummary;
 			m_nameText.SetTextSafely((userSummary != null) ? userSummary.Name : string.Empty);
-			m_damageText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(rankingInfo.Score, false, false));
+			m_damageText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(rankingInfo.Score, p2: false, p3: false));
 			m_levelText.SetTextSafely((userSummary != null) ? userSummary.Level.ToString() : string.Empty);
 			if (userSummary != null)
 			{
-				UIUtility.SetPlayerHead(userSummary, m_headImage, m_rarityImage, m_headFrameDummy, _1: false);
+				UIUtility.SetPlayerHead(userSummary, m_headImage, m_rarityImage, m_headFrameDummy, p5: false);
 				UIUtility.SetPlayerNameplate(m_nameplateDummy, userSummary.EquipTitleId);
 			}
 		}

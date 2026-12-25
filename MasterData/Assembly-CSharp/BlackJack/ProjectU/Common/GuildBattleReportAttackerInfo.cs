@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBattleReportAttackerInfo : PlayerSimpleInfo
 {
 	[CompilerGenerated]
-	private int _0024iIA;
+	private int _0024ajA;
 
 	public int Score
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024iIA;
+			return _0024ajA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iIA = value;
+			_0024ajA = value;
 		}
 	}
 }

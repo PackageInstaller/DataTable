@@ -2,38 +2,38 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCommand : IBattleCommand, IRawBattleCommand
 {
-	private readonly IRawBattleCommand _0024xgA;
+	private readonly IRawBattleCommand _0024pGA;
 
-	private readonly int _0024XgA;
+	private readonly int _0024PGA;
 
-	public BattleCommand(IRawBattleCommand _1, int _1)
+	public BattleCommand(IRawBattleCommand p1, int p2)
 	{
-		_0024xgA = _1;
-		_0024XgA = _1;
+		_0024pGA = p1;
+		_0024PGA = p2;
 	}
 
-	public ControllerId _0024OHd()
+	public ControllerId _0024QId()
 	{
-		return _0024xgA._0024OHd();
+		return _0024pGA._0024QId();
 	}
 
-	public BattleCommandType _0024pHd()
+	public BattleCommandType _0024rId()
 	{
-		return _0024xgA._0024pHd();
+		return _0024pGA._0024rId();
 	}
 
-	public IRawBattleCommand _0024PHd()
+	public IRawBattleCommand _0024RId()
 	{
-		return _0024xgA;
+		return _0024pGA;
 	}
 
-	public int _0024qHd()
+	public int _0024sId()
 	{
-		return _0024XgA;
+		return _0024PGA;
 	}
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} StepNum:{_0024qHd()}";
+		return $"CommandType:{_0024rId()} ControllerId:{_0024QId()} StepNum:{_0024sId()}";
 	}
 }

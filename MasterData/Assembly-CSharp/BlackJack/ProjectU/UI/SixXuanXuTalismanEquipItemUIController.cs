@@ -59,74 +59,74 @@ public class SixXuanXuTalismanEquipItemUIController : ScrollItemBaseUIController
 		base.Clear();
 	}
 
-	public void UpdateView(int _1, int _1, bool _1 = false, bool _1 = false)
+	public void UpdateView(int p1, int p2, bool p3 = false, bool p4 = false)
 	{
-		m_entryId = _1;
-		m_talismanId = _1;
-		ConfigDataSixXuanXuTalismanInfo configDataSixXuanXuTalismanInfo = ((_1 > 0) ? ConfigDataLoader.Instance.GetConfigDataSixXuanXuTalismanInfo(_1) : null);
+		m_entryId = p1;
+		m_talismanId = p2;
+		ConfigDataSixXuanXuTalismanInfo configDataSixXuanXuTalismanInfo = ((p2 > 0) ? ConfigDataLoader.Instance.GetConfigDataSixXuanXuTalismanInfo(p2) : null);
 		if (configDataSixXuanXuTalismanInfo == null)
 		{
 			ClearEquipState();
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		UpdateTalismanItem(configDataSixXuanXuTalismanInfo);
 		m_isUnlocked = SixXuanXuUtil.IsTalismanUnlocked(m_entryId, m_talismanId);
-		m_canDrag = m_isUnlocked && !_1;
+		m_canDrag = m_isUnlocked && !p4;
 		m_unlockDescText.SetTextSafely((!m_isUnlocked) ? configDataSixXuanXuTalismanInfo.UnlockDesc : string.Empty);
-		m_equipMark.SetActiveSafely(_1);
+		m_equipMark.SetActiveSafely(p3);
 		if (m_stateCtrl != null)
 		{
 			CommonUIStateController stateCtrl = m_stateCtrl;
-			string text;
+			string p5;
 			if (m_isUnlocked)
 			{
-				text = (_1 ? "Unuse" : "Normal");
+				p5 = (p4 ? "Unuse" : "Normal");
 			}
 			else
 			{
-				text = "Lock";
+				p5 = "Lock";
 			}
-			stateCtrl.SetToUIStateExtra(text);
+			stateCtrl.SetToUIStateExtra(p5);
 		}
 	}
 
-	public void SetDarkMaskVisible(bool _1)
+	public void SetDarkMaskVisible(bool p1)
 	{
 		if (m_itemCtrl != null)
 		{
-			m_itemCtrl.SetDarkMaskVisible(_1);
+			m_itemCtrl.SetDarkMaskVisible(p1);
 		}
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
 		if (m_canDrag)
 		{
 			m_isDragging = true;
 			if (EventOnBeginDrag != null)
 			{
-				EventOnBeginDrag(this, _1);
+				EventOnBeginDrag(this, p1);
 			}
 		}
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 		if (m_isDragging && EventOnDrag != null)
 		{
-			EventOnDrag(this, _1);
+			EventOnDrag(this, p1);
 		}
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		if (m_isDragging)
 		{
 			m_isDragging = false;
 			if (EventOnEndDrag != null)
 			{
-				EventOnEndDrag(this, _1);
+				EventOnEndDrag(this, p1);
 			}
 		}
 	}
@@ -135,17 +135,17 @@ public class SixXuanXuTalismanEquipItemUIController : ScrollItemBaseUIController
 	{
 		m_isUnlocked = false;
 		m_canDrag = false;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		if (m_itemCtrl != null)
 		{
-			m_itemCtrl.gameObject.SetActiveSafely(_1: false);
-			m_itemCtrl.SetDarkMaskVisible(_1: false);
+			m_itemCtrl.gameObject.SetActiveSafely(p2: false);
+			m_itemCtrl.SetDarkMaskVisible(p1: false);
 		}
 		m_unlockDescText.SetTextSafely(string.Empty);
-		m_equipMark.SetActiveSafely(_1: false);
+		m_equipMark.SetActiveSafely(p2: false);
 	}
 
-	private void UpdateTalismanItem(ConfigDataSixXuanXuTalismanInfo _1)
+	private void UpdateTalismanItem(ConfigDataSixXuanXuTalismanInfo p1)
 	{
 		if (m_itemCtrl == null)
 		{
@@ -153,8 +153,8 @@ public class SixXuanXuTalismanEquipItemUIController : ScrollItemBaseUIController
 		}
 		if (!(m_itemCtrl == null))
 		{
-			m_itemCtrl.gameObject.SetActiveSafely(_1 != null);
-			m_itemCtrl.UpdateView(_1);
+			m_itemCtrl.gameObject.SetActiveSafely(p1 != null);
+			m_itemCtrl.UpdateView(p1);
 		}
 	}
 

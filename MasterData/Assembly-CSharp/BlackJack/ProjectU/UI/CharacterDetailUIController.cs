@@ -154,7 +154,7 @@ public class CharacterDetailUIController : UIControllerBase
 			m_jobButton = m_jobImage.gameObject.GetOrAddComponent<Button>();
 		}
 		m_jobButton.onClick.AddListener(OnJobCb);
-		m_conditionItem1.SetActiveSafely(_1: false);
+		m_conditionItem1.SetActiveSafely(p2: false);
 		m_assistCondPool.Setup(m_conditionItem1, m_heroGroup);
 		if (m_hunLianToggle != null)
 		{
@@ -167,9 +167,9 @@ public class CharacterDetailUIController : UIControllerBase
 		m_statusTalentDesc.OnLinkClick.AddListener(OnTalentPointClick);
 	}
 
-	public void UpdateCharacterStatusInfo(CharacterShowInfo _1, CharacterMode _1 = CharacterMode.MyCharacter)
+	public void UpdateCharacterStatusInfo(CharacterShowInfo p1, CharacterMode p2 = CharacterMode.MyCharacter)
 	{
-		if (_1.m_info == null)
+		if (p1.m_info == null)
 		{
 			Debug.LogError("in UpdateCharacterStatusInfo, get info error !");
 		}
@@ -179,42 +179,44 @@ public class CharacterDetailUIController : UIControllerBase
 			{
 				return;
 			}
-			StaticActor info = _1.m_info;
-			m_curInfo = _1;
+			StaticActor info = p1.m_info;
+			m_curInfo = p1;
 			string format = "{0}<size=30>/{1}</size>";
-			int num = projectUPlayerContext.GamePlayer._0024lud(_1.m_info._0024MIC());
-			string text = info._0024Dld() + " / " + projectUPlayerContext.GamePlayer._0024kud(_1.m_info._0024MIC());
-			float fillAmount = (float)info._0024Dld() / (float)projectUPlayerContext.GamePlayer._0024kud(_1.m_info._0024MIC());
-			if (_1 == CharacterMode.ShowOther)
+			int num = projectUPlayerContext.GamePlayer._0024nvd(p1.m_info._0024IJC());
+			int num2 = Math.Max(0, projectUPlayerContext.GamePlayer._0024mvd(p1.m_info._0024IJC()));
+			int num3 = Mathf.Clamp(info._0024Fmd(), 0, num2);
+			string text = num3 + " / " + num2;
+			float fillAmount = ((num2 > 0) ? ((float)num3 / (float)num2) : 0f);
+			if (p2 == CharacterMode.ShowOther)
 			{
 				num = ConfigDataPlayerLevelInfo.GetPlayerLevelMax();
-				text = info._0024Dld() + " / 0";
+				text = info._0024Fmd() + " / 0";
 				fillAmount = 0f;
 			}
-			format = string.Format(format, info._0024bFC(), num);
+			format = string.Format(format, info._0024WgC(), num);
 			m_statusLevel.text = format;
 			m_statusExpText.text = text;
 			m_statusExpBar.fillAmount = fillAmount;
-			ConfigDataCareerShowInfo careerShowInfo = ConfigDataLoader.Instance.GetCareerShowInfo(_1.m_confInfo.Career);
+			ConfigDataCareerShowInfo careerShowInfo = ConfigDataLoader.Instance.GetCareerShowInfo(p1.m_confInfo.Career);
 			if (careerShowInfo != null)
 			{
 				if (!string.IsNullOrEmpty(careerShowInfo.CareerImg))
 				{
 					m_jobImage.sprite = AssetUtility.GetSprite(careerShowInfo.CareerImg);
 				}
-				m_jobText.text = ConfigDataUtils._0024MGb(careerShowInfo.NameStrKey);
+				m_jobText.text = ConfigDataUtils._0024Shb(careerShowInfo.NameStrKey);
 			}
-			UpdateTalentInfo(_1);
-			UpdateSkillInfo(_1);
-			UpdateAttributeInfo(_1);
-			InitHeroPro(_1);
-			UpdateAssistToggle(_1);
-			UpdateBattleAssistInfo(_1);
-			UpdateStausByCharaterMode(_1);
+			UpdateTalentInfo(p1);
+			UpdateSkillInfo(p1);
+			UpdateAttributeInfo(p1);
+			InitHeroPro(p1);
+			UpdateAssistToggle(p1);
+			UpdateBattleAssistInfo(p1);
+			UpdateStausByCharaterMode(p2);
 		}
 	}
 
-	private void UpdateAttributeInfo(CharacterShowInfo _1)
+	private void UpdateAttributeInfo(CharacterShowInfo p1)
 	{
 		int childCount = m_statusAttributeObj.transform.childCount;
 		PropertiesId[] array = new PropertiesId[6]
@@ -226,7 +228,7 @@ public class CharacterDetailUIController : UIControllerBase
 			PropertiesId.PropertiesId_MagicDefend_F,
 			PropertiesId.PropertiesId_CriticalRate_F
 		};
-		StaticActor info = _1.m_info;
+		StaticActor info = p1.m_info;
 		for (int i = 0; i < array.Length; i++)
 		{
 			if (i < childCount)
@@ -234,32 +236,32 @@ public class CharacterDetailUIController : UIControllerBase
 				GameObjectUtility.AddControllerToGameObject<CharacterAttributeUIController>(m_statusAttributeObj.transform.GetChild(i).gameObject).UpdateAttributeItem(array[i], info);
 			}
 		}
-		ConfigDataSkillRangeInfo configDataSkillRangeInfo = info._0024Smd();
-		m_attackTypeText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
-		m_rangeValueText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
-		m_moveValueText.text = ((int)(long)info._0024WfC() / 1000).ToString();
-		m_moveTypeText.text = UIUtility.GetMoveTypeStr(info._0024MIC());
+		ConfigDataSkillRangeInfo configDataSkillRangeInfo = info._0024Und();
+		m_attackTypeText.text = ConfigDataUtils._0024Shb(configDataSkillRangeInfo.AttackTypeNameStrKey);
+		m_rangeValueText.text = ConfigDataUtils._0024Shb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
+		m_moveValueText.text = ((int)(long)info._0024sgC() / 1000).ToString();
+		m_moveTypeText.text = UIUtility.GetMoveTypeStr(info._0024IJC());
 	}
 
-	private void UpdateTalentInfo(CharacterShowInfo _1)
+	private void UpdateTalentInfo(CharacterShowInfo p1)
 	{
-		int num = _1.m_info._0024YoC();
+		int num = p1.m_info._0024xpC();
 		if (num != 0)
 		{
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(num);
-			m_statusTalentName.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey);
+			m_statusTalentName.text = ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.NameStrKey);
 			m_statusTalentIcon.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
 			if (m_statusTalentDesc != null)
 			{
-				m_statusTalentDesc.SetContentText(ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey));
+				m_statusTalentDesc.SetContentText(ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.DescStrKey));
 			}
 		}
 	}
 
-	private void InitHeroPro(CharacterShowInfo _1)
+	private void InitHeroPro(CharacterShowInfo p1)
 	{
 		string text = "None";
-		ActorSign actorSign = _1.m_confInfo.ActorSign;
+		ActorSign actorSign = p1.m_confInfo.ActorSign;
 		m_statusSignGroup.SetToUIStateExtra(actorSign switch
 		{
 			ActorSign.ActorSign_Fire => "Fire", 
@@ -275,32 +277,32 @@ public class CharacterDetailUIController : UIControllerBase
 		});
 	}
 
-	private void UpdateSkillInfo(CharacterShowInfo _1)
+	private void UpdateSkillInfo(CharacterShowInfo p1)
 	{
 		int num = 0;
 		int num2 = 0;
 		m_skillPool.Deactive();
 		int num3 = 3;
-		StaticActor info = _1.m_info;
-		foreach (int item in info._0024khC())
+		StaticActor info = p1.m_info;
+		foreach (int item in info._0024giC())
 		{
 			if (num >= num3)
 			{
 				break;
 			}
 			CharacterSkillItemUIController characterSkillItemUIController = CreateOrGetSkillItemCtrl();
-			characterSkillItemUIController.ShowSkillItemInfo(item, SkillTypeEnum.PositiveSkill, SkillStatus.Learned, _1: true, _1: false, UISkillStatus.Unknow, info);
+			characterSkillItemUIController.ShowSkillItemInfo(item, SkillTypeEnum.PositiveSkill, SkillStatus.Learned, p4: true, p5: false, UISkillStatus.Unknow, info);
 			num++;
 			num2 += characterSkillItemUIController.SkillCost;
 		}
-		foreach (int item2 in info._0024NhC())
+		foreach (int item2 in info._0024JiC())
 		{
 			if (num >= num3)
 			{
 				break;
 			}
 			CharacterSkillItemUIController characterSkillItemUIController2 = CreateOrGetSkillItemCtrl();
-			characterSkillItemUIController2.ShowSkillItemInfo(item2, SkillTypeEnum.PassiveSkill, SkillStatus.Learned, _1: true, _1: false, UISkillStatus.Unknow, info);
+			characterSkillItemUIController2.ShowSkillItemInfo(item2, SkillTypeEnum.PassiveSkill, SkillStatus.Learned, p4: true, p5: false, UISkillStatus.Unknow, info);
 			num++;
 			num2 += characterSkillItemUIController2.SkillCost;
 		}
@@ -311,15 +313,15 @@ public class CharacterDetailUIController : UIControllerBase
 				CreateOrGetSkillItemCtrl().ShowSkillItemInfo(0, SkillTypeEnum.PassiveSkill);
 			}
 		}
-		int num4 = info._0024RhC();
-		UIUtility.SetGameObjectChildrenActive(m_costBGGroup.gameObject, num4);
+		int p2 = info._0024NiC();
+		UIUtility.SetGameObjectChildrenActive(m_costBGGroup.gameObject, p2);
 		UIUtility.SetGameObjectChildrenActive(m_costImgGroup.gameObject, num2);
 	}
 
-	private void UpdateAssistToggle(CharacterShowInfo _1)
+	private void UpdateAssistToggle(CharacterShowInfo p1)
 	{
-		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(_1.m_info._0024MIC());
-		bool flag = GodDemonUIUtil.IsGodDemon(_1.m_confInfo.ActorSign);
+		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(p1.m_info._0024IJC());
+		bool flag = GodDemonUIUtil.IsGodDemon(p1.m_confInfo.ActorSign);
 		if (battleAssistByCharId > 0 && m_curDetailToggleShow == DetailToggleShow.BattleAssist)
 		{
 			m_formationToggle.isOn = true;
@@ -327,60 +329,60 @@ public class CharacterDetailUIController : UIControllerBase
 		else if (flag && m_curDetailToggleShow == DetailToggleShow.HunLian && null != m_hunLianToggle)
 		{
 			m_hunLianToggle.isOn = true;
-			UpdateHunlianInfo(_1: true);
+			UpdateHunlianInfo(p1: true);
 		}
 		else
 		{
 			m_talentToggle.isOn = true;
 		}
-		string text;
+		string p2;
 		if ((battleAssistByCharId > 0) & flag)
 		{
-			text = "Both3";
+			p2 = "Both3";
 		}
 		else if (flag)
 		{
-			text = "Both2";
+			p2 = "Both2";
 		}
 		else
 		{
-			text = ((battleAssistByCharId > 0) ? "Both" : "Talent");
+			p2 = ((battleAssistByCharId > 0) ? "Both" : "Talent");
 		}
-		m_toggleGroup.SetToUIStateExtra(text);
+		m_toggleGroup.SetToUIStateExtra(p2);
 		m_explainButton.SetActiveSafely(battleAssistByCharId > 0);
 	}
 
-	private void UpdateStausByCharaterMode(CharacterMode _1)
+	private void UpdateStausByCharaterMode(CharacterMode p1)
 	{
-		bool flag = _1 == CharacterMode.MyCharacter;
-		m_statusAddExpButton.SetActiveSafely(flag);
-		m_changeButton.SetActiveSafely(flag);
+		bool p2 = p1 == CharacterMode.MyCharacter;
+		m_statusAddExpButton.SetActiveSafely(p2);
+		m_changeButton.SetActiveSafely(p2);
 	}
 
-	private void UpdateBattleAssistInfo(CharacterShowInfo _1)
+	private void UpdateBattleAssistInfo(CharacterShowInfo p1)
 	{
 		m_assistCondPool.Deactive();
 		if (null == m_assistDescText || null == m_assistIconImage || null == m_assistNameText || null == m_assistTipTextGo)
 		{
 			return;
 		}
-		List<int> list = _1.m_info._0024wJC();
-		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(_1.m_info._0024MIC());
+		List<int> list = p1.m_info._0024TKC();
+		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(p1.m_info._0024IJC());
 		if (battleAssistByCharId == 0)
 		{
 			return;
 		}
-		int num = battleAssistByCharId;
-		ConfigDataBattleAssistInfo confAssist = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(num);
+		int p2 = battleAssistByCharId;
+		ConfigDataBattleAssistInfo confAssist = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p2);
 		if (!string.IsNullOrEmpty(confAssist.Icon))
 		{
 			m_assistIconImage.sprite = AssetUtility.GetSprite(confAssist.Icon);
 		}
-		m_assistNameText.text = ConfigDataUtils._0024MGb(confAssist.SceneNameStrKey);
-		m_assistDescText.text = ConfigDataUtils._0024MGb(confAssist.AssistDescStrKey);
+		m_assistNameText.text = ConfigDataUtils._0024Shb(confAssist.SceneNameStrKey);
+		m_assistDescText.text = ConfigDataUtils._0024Shb(confAssist.AssistDescStrKey);
 		m_assistTipTextGo.SetActiveSafely(list.Count == 0);
-		bool _2 = false;
-		BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController = m_assistCondPool.Allocate(out _2);
+		bool p3 = false;
+		BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController = m_assistCondPool.Allocate(out p3);
 		battleAssistConditionBaseItemUIController.UpdateInfo(confAssist.EyeCharacter);
 		Button btn = battleAssistConditionBaseItemUIController.gameObject.GetOrAddComponent<Button>();
 		btn.onClick.RemoveAllListeners();
@@ -398,7 +400,7 @@ public class CharacterDetailUIController : UIControllerBase
 			ConfigDataBattleAssistActiveCondInfo activeCondInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondInfo(activeCond);
 			if (activeCondInfo != null)
 			{
-				battleAssistConditionBaseItemUIController = m_assistCondPool.Allocate(out _2);
+				battleAssistConditionBaseItemUIController = m_assistCondPool.Allocate(out p3);
 				battleAssistConditionBaseItemUIController.UpdateInfo(activeCondInfo);
 				Button orAddComponent = battleAssistConditionBaseItemUIController.gameObject.GetOrAddComponent<Button>();
 				orAddComponent.onClick.RemoveAllListeners();
@@ -412,20 +414,20 @@ public class CharacterDetailUIController : UIControllerBase
 
 	private CharacterSkillItemUIController CreateOrGetSkillItemCtrl()
 	{
-		bool  = false;
-		CharacterSkillItemUIController characterSkillItemUIController = m_skillPool.Allocate(out );
-		if ()
+		bool p = false;
+		CharacterSkillItemUIController characterSkillItemUIController = m_skillPool.Allocate(out p);
+		if (p)
 		{
 			characterSkillItemUIController.EventOnSkillItemClick += OnSkillItemClick;
 		}
 		return characterSkillItemUIController;
 	}
 
-	private void OnSkillItemClick(CharacterSkillItemUIController _1, IStaticActor _1)
+	private void OnSkillItemClick(CharacterSkillItemUIController p1, IStaticActor p2)
 	{
-		if (_1.SkillId > 0 && EventOnShowSkillDesc != null)
+		if (p1.SkillId > 0 && EventOnShowSkillDesc != null)
 		{
-			EventOnShowSkillDesc(_1.SkillId, _1.SkillType);
+			EventOnShowSkillDesc(p1.SkillId, p1.SkillType);
 		}
 	}
 
@@ -458,9 +460,9 @@ public class CharacterDetailUIController : UIControllerBase
 		CharacterAssistInfoUITask.StartTask(null, m_curInfo.m_confInfo.ID);
 	}
 
-	public void UpdateHunlianInfo(bool _1)
+	public void UpdateHunlianInfo(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			if (null == m_hunLianCtrl)
 			{
@@ -478,25 +480,25 @@ public class CharacterDetailUIController : UIControllerBase
 		}
 	}
 
-	private void OnHunLianSlotClick(int _1, int _1)
+	private void OnHunLianSlotClick(int p1, int p2)
 	{
 		if (EventOnHunLianSlotClick != null)
 		{
-			EventOnHunLianSlotClick(_1, _1);
+			EventOnHunLianSlotClick(p1, p2);
 		}
 	}
 
-	private void OnTalentPointClick(string _1, string _1)
+	private void OnTalentPointClick(string p1, string p2)
 	{
 		int result2;
-		if (_1.Equals("skill"))
+		if (p1.Equals("skill"))
 		{
-			if (int.TryParse(_1, out var result) && EventOnShowSkillDesc != null)
+			if (int.TryParse(p2, out var result) && EventOnShowSkillDesc != null)
 			{
 				EventOnShowSkillDesc(result, SkillTypeEnum.PositiveSkill);
 			}
 		}
-		else if (_1.Equals("buff") && EventOnBufLinkCb != null && int.TryParse(_1, out result2) && EventOnBufLinkCb != null)
+		else if (p1.Equals("buff") && EventOnBufLinkCb != null && int.TryParse(p2, out result2) && EventOnBufLinkCb != null)
 		{
 			EventOnBufLinkCb(result2);
 		}

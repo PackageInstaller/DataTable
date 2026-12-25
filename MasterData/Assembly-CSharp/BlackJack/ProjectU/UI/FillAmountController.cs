@@ -85,19 +85,19 @@ public class FillAmountController : MonoBehaviour
 
 	public int maxValueInCurId => GetMaxValue(m_curId);
 
-	public void Ready(int _1, int _1)
+	public void Ready(int p1, int p2)
 	{
-		Ready(0, _1, 0, _1, 1);
+		Ready(0, p1, 0, p2, 1);
 	}
 
-	public void Ready(int _1, int _1, int _1, int _1, int _1)
+	public void Ready(int p1, int p2, int p3, int p4, int p5)
 	{
 		m_isEnd = false;
-		m_startValue = _1;
-		m_startId = _1;
-		m_endValue = _1;
-		m_endId = _1;
-		m_maxId = _1;
+		m_startValue = p2;
+		m_startId = p1;
+		m_endValue = p4;
+		m_endId = p3;
+		m_maxId = p5;
 		m_curId = m_startId;
 		m_curValue = m_startValue;
 		m_deltaValue = 0;
@@ -127,9 +127,9 @@ public class FillAmountController : MonoBehaviour
 		SetFillAmount((maxValue2 > 0) ? ((float)m_startValue / (float)GetMaxValue(m_startId)) : 1f);
 	}
 
-	public void Play(float _1)
+	public void Play(float p1)
 	{
-		m_totalTime = _1;
+		m_totalTime = p1;
 		m_isPaused = false;
 		if (m_deltaValue > 0)
 		{
@@ -149,51 +149,51 @@ public class FillAmountController : MonoBehaviour
 		Update();
 	}
 
-	private void SetDeltaText(int _1)
+	private void SetDeltaText(int p1)
 	{
 		if (m_deltaValueText != null)
 		{
-			m_deltaValueText.text = _1.ToString();
+			m_deltaValueText.text = p1.ToString();
 		}
 	}
 
-	private void SetCurValueText(int _1)
+	private void SetCurValueText(int p1)
 	{
 		if (m_curValueText != null)
 		{
-			m_curValueText.text = _1.ToString();
+			m_curValueText.text = p1.ToString();
 		}
 	}
 
-	private void SetMaxValueText(int _1)
+	private void SetMaxValueText(int p1)
 	{
 		if (m_maxValueText != null)
 		{
-			m_maxValueText.text = _1.ToString();
+			m_maxValueText.text = p1.ToString();
 		}
 	}
 
-	private void SetIdText(int _1)
+	private void SetIdText(int p1)
 	{
 		if (m_idText != null)
 		{
-			m_idText.text = _1.ToString();
+			m_idText.text = p1.ToString();
 		}
 	}
 
-	private void SetFillAmount(float _1)
+	private void SetFillAmount(float p1)
 	{
 		if (m_fillImage != null)
 		{
-			m_fillImage.fillAmount = _1;
+			m_fillImage.fillAmount = p1;
 		}
 	}
 
-	private int GetMaxValue(int _1)
+	private int GetMaxValue(int p1)
 	{
 		if (funcOnGetMaxValue != null)
 		{
-			return funcOnGetMaxValue(_1);
+			return funcOnGetMaxValue(p1);
 		}
 		return 0;
 	}
@@ -211,28 +211,28 @@ public class FillAmountController : MonoBehaviour
 		}
 		float num = m_curTime + Time.deltaTime;
 		bool flag = num >= m_totalTime;
-		float num2 = Mathf.Clamp01(num / m_totalTime);
-		float num3 = (float)m_deltaValue * GetValue(num2);
-		int num4 = (int)num3;
-		m_curValue = m_startValue + num4;
+		float p = Mathf.Clamp01(num / m_totalTime);
+		float num2 = (float)m_deltaValue * GetValue(p);
+		int num3 = (int)num2;
+		m_curValue = m_startValue + num3;
 		if (flag)
 		{
 			m_curValue = m_startValue + m_deltaValue;
 		}
-		SetDeltaText(num4);
+		SetDeltaText(num3);
 		bool flag2 = true;
 		if (m_stepValueList.Count > 1)
 		{
-			int num5 = m_stepValueList.get_Item(0);
-			int num6 = m_stepValueList.get_Item(1);
-			SetMaxValueText(num6 - num5);
-			if (m_curValue >= num6 && m_curId < m_maxId && m_curId < m_endId)
+			int num4 = m_stepValueList.get_Item(0);
+			int num5 = m_stepValueList.get_Item(1);
+			SetMaxValueText(num5 - num4);
+			if (m_curValue >= num5 && m_curId < m_maxId && m_curId < m_endId)
 			{
 				m_curId++;
 				SetIdText(m_curId);
 				m_stepValueList.RemoveAt(0);
 				SetFillAmount(1f);
-				if ((m_curValue == num6) & flag)
+				if ((m_curValue == num5) & flag)
 				{
 					flag2 = false;
 				}
@@ -249,19 +249,19 @@ public class FillAmountController : MonoBehaviour
 			else
 			{
 				float fillAmount = 0f;
-				bool flag3 = (double)Mathf.Abs(num6 - num5) < 0.0001;
+				bool flag3 = (double)Mathf.Abs(num5 - num4) < 0.0001;
 				if (m_curId == m_maxId)
 				{
-					SetCurValueText(num6);
+					SetCurValueText(num5);
 					fillAmount = 1f;
 				}
 				else
 				{
-					float num7 = (float)m_startValue + num3 - (float)num5;
-					SetCurValueText((int)num7);
+					float num6 = (float)m_startValue + num2 - (float)num4;
+					SetCurValueText((int)num6);
 					if (!flag3)
 					{
-						fillAmount = num7 / (float)(num6 - num5);
+						fillAmount = num6 / (float)(num5 - num4);
 					}
 				}
 				SetFillAmount(fillAmount);
@@ -283,35 +283,35 @@ public class FillAmountController : MonoBehaviour
 		}
 	}
 
-	private float GetValue(float _1)
+	private float GetValue(float p1)
 	{
 		return m_curveType switch
 		{
-			ECurveType.Linear => Linear(_1), 
-			ECurveType.SinHalf => SinHalf(_1), 
-			ECurveType.SinQuarter => SinQuarter(_1), 
-			ECurveType.CustomCurve => CustomCurve(_1), 
+			ECurveType.Linear => Linear(p1), 
+			ECurveType.SinHalf => SinHalf(p1), 
+			ECurveType.SinQuarter => SinQuarter(p1), 
+			ECurveType.CustomCurve => CustomCurve(p1), 
 			_ => 0f, 
 		};
 	}
 
-	private float CustomCurve(float _1)
+	private float CustomCurve(float p1)
 	{
-		return m_customCurve.Evaluate(_1);
+		return m_customCurve.Evaluate(p1);
 	}
 
-	private float Linear(float _1)
+	private float Linear(float p1)
 	{
-		return _1;
+		return p1;
 	}
 
-	private float SinQuarter(float _1)
+	private float SinQuarter(float p1)
 	{
-		return Mathf.Sin(_1 * (float)Math.PI / 2f);
+		return Mathf.Sin(p1 * (float)Math.PI / 2f);
 	}
 
-	private float SinHalf(float _1)
+	private float SinHalf(float p1)
 	{
-		return (0f - Mathf.Cos(_1 * (float)Math.PI)) / 2f + 0.5f;
+		return (0f - Mathf.Cos(p1 * (float)Math.PI)) / 2f + 0.5f;
 	}
 }

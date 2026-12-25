@@ -24,7 +24,7 @@ public sealed class Settings : IMessage<Settings>, IMessage, IEquatable<Settings
 	public static MessageParser<Settings> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(182);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(185);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class Settings : IMessage<Settings>, IMessage, IEquatable<Settings
 	}
 
 	[DebuggerNonUserCode]
-	public Settings(Settings _1)
+	public Settings(Settings p1)
 		: this()
 	{
-		SettingType_ = _1.SettingType_;
-		SettingValue_ = _1.SettingValue_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SettingType_ = p1.SettingType_;
+		SettingValue_ = p1.SettingValue_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class Settings : IMessage<Settings>, IMessage, IEquatable<Settings
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as Settings);
+		return Equals(p1 as Settings);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(Settings _1)
+	public bool Equals(Settings p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SettingType != _1.SettingType)
+		if (SettingType != p1.SettingType)
 		{
 			return false;
 		}
-		if (SettingValue != _1.SettingValue)
+		if (SettingValue != p1.SettingValue)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class Settings : IMessage<Settings>, IMessage, IEquatable<Settings
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SettingType != PVPLobbyRoomTagRulesType.PVPLobbyRoomTagRulesType_Unknow)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)SettingType);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)SettingType);
 		}
 		if (SettingValue != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SettingValue);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SettingValue);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class Settings : IMessage<Settings>, IMessage, IEquatable<Settings
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(Settings _1)
+	public void MergeFrom(Settings p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SettingType != PVPLobbyRoomTagRulesType.PVPLobbyRoomTagRulesType_Unknow)
+			if (p1.SettingType != PVPLobbyRoomTagRulesType.PVPLobbyRoomTagRulesType_Unknow)
 			{
-				SettingType = _1.SettingType;
+				SettingType = p1.SettingType;
 			}
-			if (_1.SettingValue != 0)
+			if (p1.SettingValue != 0)
 			{
-				SettingValue = _1.SettingValue;
+				SettingValue = p1.SettingValue;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SettingType_ = (PVPLobbyRoomTagRulesType)_1.ReadEnum();
+				SettingType_ = (PVPLobbyRoomTagRulesType)p1.ReadEnum();
 				break;
 			case 16u:
-				SettingValue = _1.ReadInt32();
+				SettingValue = p1.ReadInt32();
 				break;
 			}
 		}

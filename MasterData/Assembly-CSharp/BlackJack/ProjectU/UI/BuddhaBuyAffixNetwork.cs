@@ -9,11 +9,11 @@ public class BuddhaBuyAffixNetwork : NetWorkTaskBase
 
 	public int m_affixId { get; private set; }
 
-	public BuddhaBuyAffixNetwork(int _1, int _1)
-		: base(10f, true, false)
+	public BuddhaBuyAffixNetwork(int p1, int p2)
+		: base(10f, p2: true, p3: false)
 	{
-		m_buddhaId = _1;
-		m_affixId = _1;
+		m_buddhaId = p1;
+		m_affixId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -43,9 +43,9 @@ public class BuddhaBuyAffixNetwork : NetWorkTaskBase
 		}
 	}
 
-	private void OnEventBuddhaBuyAffix(int _1, int _1, int _1)
+	private void OnEventBuddhaBuyAffix(int p1, int p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

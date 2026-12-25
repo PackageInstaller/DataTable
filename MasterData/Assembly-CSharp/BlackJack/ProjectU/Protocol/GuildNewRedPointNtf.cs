@@ -44,11 +44,11 @@ public sealed class GuildNewRedPointNtf : IMessage<GuildNewRedPointNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public GuildNewRedPointNtf(GuildNewRedPointNtf _1)
+	public GuildNewRedPointNtf(GuildNewRedPointNtf p1)
 		: this()
 	{
-		RedPointInfo_ = ((_1.RedPointInfo_ != null) ? _1.RedPointInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RedPointInfo_ = ((p1.RedPointInfo_ != null) ? p1.RedPointInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class GuildNewRedPointNtf : IMessage<GuildNewRedPointNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildNewRedPointNtf);
+		return Equals(p1 as GuildNewRedPointNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildNewRedPointNtf _1)
+	public bool Equals(GuildNewRedPointNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(RedPointInfo, _1.RedPointInfo))
+		if (!object.Equals(RedPointInfo, p1.RedPointInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class GuildNewRedPointNtf : IMessage<GuildNewRedPointNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RedPointInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(RedPointInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(RedPointInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class GuildNewRedPointNtf : IMessage<GuildNewRedPointNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildNewRedPointNtf _1)
+	public void MergeFrom(GuildNewRedPointNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.RedPointInfo_ != null)
+		if (p1.RedPointInfo_ != null)
 		{
 			if (RedPointInfo_ == null)
 			{
 				RedPointInfo_ = new ProGuildRedPointInfo();
 			}
-			RedPointInfo.MergeFrom(_1.RedPointInfo);
+			RedPointInfo.MergeFrom(p1.RedPointInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 18)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (RedPointInfo_ == null)
 			{
 				RedPointInfo_ = new ProGuildRedPointInfo();
 			}
-			_1.ReadMessage(RedPointInfo_);
+			p1.ReadMessage(RedPointInfo_);
 		}
 	}
 }

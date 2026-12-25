@@ -6,171 +6,171 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorBufContainer
 {
-	ActorBufBase _0024mgC(int _1);
+	ActorBufBase _0024ihC(int p1);
 
-	ActorBufBase _0024MgC(int _1, BattleActorChar _1);
+	ActorBufBase _0024IhC(int p1, BattleActorChar p2);
 
-	ActorBufBase _0024pgC(int _1);
+	ActorBufBase _0024lhC(int p1);
 
-	List<ActorBufBase> _0024PgC();
+	List<ActorBufBase> _0024LhC();
 
-	List<ActorBufBase> _0024qgC();
+	List<ActorBufBase> _0024mhC();
 
-	List<ActorBufBase> _0024QgC();
+	List<ActorBufBase> _0024MhC();
 
-	IEnumerable<ActorBufBase> _0024rgC();
+	IEnumerable<ActorBufBase> _0024nhC();
 
-	List<ActorBufBase> _0024RgC(BufFuncType _1);
+	List<ActorBufBase> _0024NhC(BufFuncType p1);
 
-	List<T> _0024RgC<T>(BufFuncType _1) where T : ActorBufBase;
+	List<T> _0024NhC<T>(BufFuncType p1) where T : ActorBufBase;
 
-	IEnumerable<T> _0024sgC<T>(BufFuncType _1) where T : ActorBufBase;
+	IEnumerable<T> _0024ohC<T>(BufFuncType p1) where T : ActorBufBase;
 
-	int _0024SgC();
+	int _0024OhC();
 
-	void _0024tgC(BufFuncType _1, bool _1 = false);
+	void _0024phC(BufFuncType p1, bool p2 = false);
 
-	List<ActorBufBase> _0024TgC(List<BufFuncType> _1);
+	List<ActorBufBase> _0024PhC(List<BufFuncType> p1);
 
-	IEnumerable<ActorBufBase> _0024ugC(List<BufFuncType> _1);
+	IEnumerable<ActorBufBase> _0024qhC(List<BufFuncType> p1);
 
-	IEnumerable<ActorBufBase> _0024UgC(BufCategory _1);
+	IEnumerable<ActorBufBase> _0024QhC(BufCategory p1);
 
-	IEnumerable<ActorBufBase> _0024VgC(FightLogicFlag _1, bool _1 = true, List<BufCategory> _1 = null);
+	IEnumerable<ActorBufBase> _0024RhC(FightLogicFlag p1, bool p2 = true, List<BufCategory> p3 = null);
 
-	IEnumerable<ActorBufBase> _0024wgC();
+	IEnumerable<ActorBufBase> _0024shC();
 
-	IEnumerable<ActorBufBase> _0024WgC();
+	IEnumerable<ActorBufBase> _0024ShC();
 
-	ActorBufBase _0024xgC(ActorBufCreateAreaBySelfLocation _1);
+	ActorBufBase _0024thC(ActorBufCreateAreaBySelfLocation p1);
 
-	void _0024XgC(ActorBufCreateAreaBySelfLocation _1);
+	void _0024ThC(ActorBufCreateAreaBySelfLocation p1);
 
-	ActorBufBase _0024ygC(ActorBufAura _1);
+	ActorBufBase _0024uhC(ActorBufAura p1);
 
-	List<ActorBufBase> _0024vgC(int _1, List<ActorBufBase> _1 = null);
+	List<ActorBufBase> _0024rhC(int p1, List<ActorBufBase> p2 = null);
 
-	bool _0024bGC(FightLogicFlag _1, bool _1 = false);
+	bool _0024xhC(FightLogicFlag p1, bool p2 = false);
 
-	bool _0024BGC(bool _1, bool _1 = true);
+	bool _0024XhC(bool p1, bool p2 = true);
 
-	bool _0024cGC(FightLogicFlag _1, List<int> _1, bool _1 = true);
+	bool _0024yhC(FightLogicFlag p1, List<int> p2, bool p3 = true);
 
-	void _0024CGC(BufDetachPeriod _1);
+	void _0024YhC(BufDetachPeriod p1);
 
-	bool _0024dGC(int _1, int _1, bool _1, bool _1 = false);
+	bool _0024zhC(int p1, int p2, bool p3, bool p4 = false);
 
-	void _0024EGC(int _1, int _1, int _1, BufSrcType _1, BattleActorChar _1, ActorSkillBase _1, ActorPassiveSkill _1, ActorBufBase _1, bool _1 = false, BuffExtraLifeTimeSetByThisInfoWhenAttach _1 = null, bool _1 = true, bool _1 = true);
+	void _0024AHC(int p1, int p2, int p3, BufSrcType p4, BattleActorChar p5, ActorSkillBase p6, ActorPassiveSkill p7, ActorBufBase p8, bool p9 = false, BuffExtraLifeTimeSetByThisInfoWhenAttach p10 = null, bool p11 = true, bool p12 = true);
 
-	void _0024fGC(ActorBufBase _1);
+	void _0024bHC(ActorBufBase p1);
 
-	void _0024FGC(int _1);
+	void _0024BHC(int p1);
 
-	void _0024gGC(ActorBufBase _1, int _1);
+	void _0024cHC(ActorBufBase p1, int p2);
 
-	int _0024GGC(BufCategory _1, int _1, bool _1);
+	int _0024CHC(BufCategory p1, int p2, bool p3);
 
-	int _0024hGC(IEnumerable<BufCategory> _1, int _1, bool _1, BattleActorChar _1 = null, bool _1 = false);
+	int _0024dHC(IEnumerable<BufCategory> p1, int p2, bool p3, BattleActorChar p4 = null, bool p5 = false);
 
-	int _0024HGC(IEnumerable<BufCategory> _1, int _1, bool _1, BattleActorChar _1, bool _1, Func<ActorBufBase, bool> _1, bool _1 = false);
+	int _0024DHC(IEnumerable<BufCategory> p1, int p2, bool p3, BattleActorChar p4, bool p5, Func<ActorBufBase, bool> p6, bool p7 = false);
 
-	int _0024qGC(int _1, int _1, bool _1);
+	int _0024mHC(int p1, int p2, bool p3);
 
-	int _0024QGC(IEnumerable<BufCategory> _1, int _1, bool _1, BattleActorChar _1 = null);
+	int _0024MHC(IEnumerable<BufCategory> p1, int p2, bool p3, BattleActorChar p4 = null);
 
-	int _0024rGC(BattleActorBase _1, IEnumerable<BufCategory> _1, int _1, List<BattleActorBase> _1 = null);
+	int _0024nHC(BattleActorBase p1, IEnumerable<BufCategory> p2, int p3, List<BattleActorBase> p4 = null);
 
-	void _0024RGC(BattleActorBase _1, IEnumerable<BufCategory> _1, int _1);
+	void _0024NHC(BattleActorBase p1, IEnumerable<BufCategory> p2, int p3);
 
-	int _0024sGC(BattleActorBase _1, IEnumerable<BufCategory> _1, int _1);
+	int _0024cIe(BattleActorBase p1, IEnumerable<BufCategory> p2, int p3, bool p4 = false);
 
-	void _0024SGC();
+	void _0024OHC();
 
-	void _0024tGC(IEnumerable<int> _1);
+	void _0024pHC(IEnumerable<int> p1);
 
-	void _0024TGC();
+	void _0024PHC();
 
-	bool _0024UGC();
+	bool _0024QHC();
 
-	bool _0024vGC();
+	bool _0024rHC();
 
-	bool _0024VGC();
+	bool _0024RHC();
 
-	bool _0024wGC(BattleActorBase _1);
+	bool _0024sHC(BattleActorBase p1);
 
-	bool _0024WGC(BattleActorBase _1);
+	bool _0024SHC(BattleActorBase p1);
 
-	bool _0024xGC(BattleActorBase _1, bool _1 = false);
+	bool _0024tHC(BattleActorBase p1, bool p2 = false);
 
-	bool _0024XGC(BattleActorBase _1);
+	bool _0024THC(BattleActorBase p1);
 
-	bool _0024yGC();
+	bool _0024uHC();
 
-	bool _0024YGC();
+	bool _0024UHC();
 
-	void _0024ZGC();
+	void _0024VHC();
 
-	bool _0024ahC();
+	bool _0024wHC();
 
-	IEnumerable<ActorBufBase> _0024YgC();
+	IEnumerable<ActorBufBase> _0024UhC();
 
-	bool _0024zgC();
+	bool _0024vhC();
 
-	void _0024ZgC(bool _1 = true);
+	void _0024VhC(bool p1 = true);
 
-	List<ActorBufBase> _0024AGC();
+	List<ActorBufBase> _0024WhC();
 
-	bool _0024aGC();
+	bool _0024whC();
 
-	bool _0024AhC(BufCategory _1);
+	bool _0024WHC(BufCategory p1);
 
-	bool _0024bhC(BufCategory _1);
+	bool _0024xHC(BufCategory p1);
 
-	int _0024BhC(BufCategory _1);
+	int _0024XHC(BufCategory p1);
 
-	void _0024ngC();
+	void _0024jhC();
 
-	void _0024NgC();
+	void _0024JhC();
 
-	void _0024ogC();
+	void _0024khC();
 
-	void _0024OgC();
+	void _0024KhC();
 
-	int _0024DGC(int _1, bool _1 = false);
+	int _0024ZhC(int p1, bool p2 = false);
 
-	ActorBufExtraMove _0024eGC();
+	ActorBufExtraMove _0024aHC();
 
-	int _0024iGC(IEnumerable<BufCategory> _1, int _1, int _1, int _1, int _1, int _1, int _1);
+	int _0024eHC(IEnumerable<BufCategory> p1, int p2, int p3, int p4, int p5, int p6, int p7);
 
-	void _0024chC();
+	void _0024yHC();
 
-	int _0024IGC(IEnumerable<BufCategory> _1, int _1, int _1);
+	int _0024EHC(IEnumerable<BufCategory> p1, int p2, int p3);
 
-	void _0024jGC(int _1, int _1, int _1);
+	void _0024fHC(int p1, int p2, int p3);
 
-	List<BufCategory> _0024JGC();
+	List<BufCategory> _0024FHC();
 
-	void _0024kGC(int _1);
+	void _0024gHC(int p1);
 
-	void _0024KGC(BufSrcType _1, List<int> _1, List<int> _1);
+	void _0024GHC(BufSrcType p1, List<int> p2, List<int> p3);
 
-	void _0024lGC(ActorBufBase _1);
+	void _0024hHC(ActorBufBase p1);
 
-	void _0024LGC(ActorBufBase _1);
+	void _0024HHC(ActorBufBase p1);
 
-	void _0024mGC<T>(ref List<T> _1, Func<BattleGrid, BattleActorChar, bool> _1, bool _1, int _1) where T : IBattleGridWrapper, new();
+	void _0024iHC<T>(ref List<T> p1, Func<BattleGrid, BattleActorChar, bool> p2, bool p3, int p4) where T : IBattleGridWrapper, new();
 
-	bool _0024MGC(HealInfo _1);
+	bool _0024IHC(HealInfo p1);
 
-	void _0024nGC(IBufProvider _1);
+	void _0024jHC(IBufProvider p1);
 
-	void _0024NGC(BufSrcType _1, int _1);
+	void _0024JHC(BufSrcType p1, int p2);
 
-	void _0024oGC(IEnumerable<BufCategory> _1, int _1, int _1, bool _1, bool _1);
+	void _0024kHC(IEnumerable<BufCategory> p1, int p2, int p3, bool p4, bool p5);
 
-	bool _0024OGC(ActorBufBase _1, bool _1);
+	bool _0024KHC(ActorBufBase p1, bool p2);
 
-	void _0024pGC();
+	void _0024lHC();
 
-	void _0024PGC();
+	void _0024LHC();
 }

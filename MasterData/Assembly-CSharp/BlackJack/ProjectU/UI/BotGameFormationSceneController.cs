@@ -22,11 +22,11 @@ public class BotGameFormationSceneController : UIControllerBase
 
 		public GameObjectPoolIns Pool { get; private set; }
 
-		public DelayReleaseItem(float _1, GameObject _1, GameObjectPoolIns _1)
+		public DelayReleaseItem(float p1, GameObject p2, GameObjectPoolIns p3)
 		{
-			Time = _1;
-			ReleaseItem = _1;
-			Pool = _1;
+			Time = p1;
+			ReleaseItem = p2;
+			Pool = p3;
 		}
 
 		public void Clear()
@@ -36,7 +36,11 @@ public class BotGameFormationSceneController : UIControllerBase
 		}
 	}
 
-	private Dictionary<int, int> m_characterShowInfos;
+	private const string HiddenCharacterEffectPath = "Assets/GameProject/RuntimeAssets/Characters/Facilitie_ABS/Facilitie100125/Prefabs/Facilitie100125_shangyuan.prefab";
+
+	private readonly Dictionary<int, GameObject> m_hiddenEffects = new Dictionary<int, GameObject>();
+
+	private IReadOnlyDictionary<int, int> m_editableFormation;
 
 	private readonly Dictionary<int, NormalSceneActor> m_actorDic = new Dictionary<int, NormalSceneActor>();
 
@@ -88,11 +92,11 @@ public class BotGameFormationSceneController : UIControllerBase
 
 	public event Action<int> EventOnHeroClick;
 
-	public void InitPanel(List<GameObject> _1)
+	public void InitPanel(List<GameObject> p1)
 	{
 		m_camera = null;
 		m_sceneOverlay = null;
-		foreach (GameObject item in _1)
+		foreach (GameObject item in p1)
 		{
 			if (m_camera == null)
 			{
@@ -111,28 +115,27 @@ public class BotGameFormationSceneController : UIControllerBase
 				}
 			}
 		}
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX59_ABS/PlotFX/Prefab/FX_chuxian_1.prefab"), base.gameObject.transform);
-		m_actorAppearFxPool.Setup(gameObject, base.gameObject);
-		gameObject.SetActiveSafely(_1: false);
-		GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX59_ABS/PlotFX/Prefab/FX_chuxian_2.prefab"), base.gameObject.transform);
-		m_actorDisappearFxPool.Setup(gameObject2, base.gameObject);
-		gameObject2.SetActiveSafely(_1: false);
+		GameObject p2 = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX59_ABS/PlotFX/Prefab/FX_chuxian_1.prefab"), gameObject.transform);
+		m_actorAppearFxPool.Setup(p2, gameObject);
+		p2.SetActiveSafely(p2: false);
+		GameObject p3 = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX59_ABS/PlotFX/Prefab/FX_chuxian_2.prefab"), gameObject.transform);
+		m_actorDisappearFxPool.Setup(p3, gameObject);
+		p3.SetActiveSafely(p2: false);
 		SetCameraFOV();
 	}
 
-	public void UpdateCharacters(List<CharSimplestInfo> _1)
+	public void UpdateCharacters(List<CharSimplestInfo> p1, ICollection<int> p2 = null)
 	{
-		List<int> list = new List<int>();
-		list.AddRange(m_actorDic.Keys);
-		DespawnChar(list);
-		for (int i = 0; i < m_dummyParents.Count && i < _1.Count; i++)
+		m_editableFormation = null;
+		DespawnChar(new List<int>(m_actorDic.Keys));
+		for (int i = 0; i < m_dummyParents.Count; i++)
 		{
-			CharSimplestInfo valueSafely = _1.GetValueSafely(i);
-			int num = ((valueSafely != null) ? _1.get_Item(i).CharId : 0);
-			list.Remove(num);
-			if (valueSafely != null)
+			CharSimplestInfo valueSafely = p1.GetValueSafely(i);
+			bool flag = valueSafely != null && (valueSafely.CharId == 0 || (p2?.Contains(valueSafely.CharId) ?? false));
+			UpdateHiddenEffect(i, flag);
+			if (valueSafely != null && !flag)
 			{
-				CreateOrUpdateActor(num, valueSafely.SkinId, valueSafely.WeaponGrade, m_dummyParents.get_Item(i));
+				CreateOrUpdateActor(valueSafely.CharId, valueSafely.SkinId, valueSafely.WeaponGrade, m_dummyParents.get_Item(i));
 			}
 			m_setupEffects.get_Item(i).SetActiveSafely(valueSafely == null);
 		}
@@ -144,78 +147,114 @@ public class BotGameFormationSceneController : UIControllerBase
 		CloseOpponent3DInfoPanel();
 		foreach (GameObject setupEffect in m_setupEffects)
 		{
-			setupEffect.SetActiveSafely(_1: false);
+			setupEffect.SetActiveSafely(p2: false);
 		}
 		UpdateSceneOverLay();
 	}
 
-	public void ShowCharacter(int _1, CharSimplestInfo _1)
+	public void ShowCharacter(int p1, CharSimplestInfo p2)
 	{
-		if (_1 >= 0 && _1 < m_dummyParents.Count && _1 != null)
+		if (p1 >= 0 && p1 < m_dummyParents.Count && p2 != null)
 		{
-			CreateOrUpdateActor(_1.CharId, _1.SkinId, _1.WeaponGrade, m_dummyParents.get_Item(_1));
-			m_setupEffects.get_Item(_1).SetActiveSafely(_1: false);
+			UpdateHiddenEffect(p1, p2: false);
+			CreateOrUpdateActor(p2.CharId, p2.SkinId, p2.WeaponGrade, m_dummyParents.get_Item(p1));
+			m_setupEffects.get_Item(p1).SetActiveSafely(p2: false);
 			UpdateSceneOverLay();
 		}
 	}
 
-	public void UpdateCharacters(Dictionary<int, int> _1)
+	public void UpdateCharacters(Dictionary<int, int> p1, ICollection<int> p2 = null)
 	{
-		m_characterShowInfos = _1;
-		List<int> list = new List<int>();
-		list.AddRange(m_actorDic.Keys);
+		m_editableFormation = ((p2 == null) ? null : p1);
+		List<int> list = new List<int>(m_actorDic.Keys);
 		for (int i = 0; i < m_dummyParents.Count; i++)
 		{
-			int num = (_1.ContainsKey(i) ? _1.get_Item(i) : 0);
-			list.Remove(num);
-			StaticActor staticActor = GameStaticVar.gamePlayer._0024GsD(BotGameUtility.GetCurEquipSeparatorType(), num) as StaticActor;
+			p1.TryGetValue(i, out var value);
+			bool flag = value != 0 && (p2?.Contains(value) ?? false);
+			UpdateHiddenEffect(i, flag, m_editableFormation != null);
+			StaticActor staticActor = (flag ? null : (GameStaticVar.gamePlayer._0024ItD(BotGameUtility.GetCurEquipSeparatorType(), value) as StaticActor));
 			if (staticActor != null)
 			{
-				CreateOrUpdateActor(num, staticActor._0024NIC(), staticActor._0024RiC(), m_dummyParents.get_Item(i));
+				list.Remove(value);
+				CreateOrUpdateActor(value, staticActor._0024JJC(), staticActor._0024NjC(), m_dummyParents.get_Item(i));
 			}
-			m_setupEffects.get_Item(i).SetActiveSafely(staticActor == null);
+			m_setupEffects.get_Item(i).SetActiveSafely(!flag && staticActor == null);
 		}
 		DespawnChar(list);
 		UpdateSceneOverLay();
 	}
 
-	private void CreateOrUpdateActor(int _1, int _1, int _1, Transform _1)
+	private void UpdateHiddenEffect(int p1, bool p2, bool p3 = false)
 	{
-		if (_1 == 0)
+		m_hiddenEffects.TryGetValue(p1, out var value);
+		if (!p2)
+		{
+			if (m_hiddenEffects.Remove(p1))
+			{
+				value.SetActiveSafely(p2: false);
+				UnityEngine.Object.Destroy(value);
+			}
+		}
+		else
+		{
+			if (value != null)
+			{
+				return;
+			}
+			GameObject asset = AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/Characters/Facilitie_ABS/Facilitie100125/Prefabs/Facilitie100125_shangyuan.prefab");
+			if (asset != null)
+			{
+				value = GameObjectInstanteUtil.Instantiate(asset, m_dummyParents.get_Item(p1), p3: false);
+				if (p3)
+				{
+					value.layer = LayerMask.NameToLayer("3DUI");
+					BoxCollider boxCollider = value.AddComponent<BoxCollider>();
+					boxCollider.center = new Vector3(0f, 0.6f, 0f);
+					boxCollider.size = new Vector3(1f, 1.2f, 1f);
+					boxCollider.isTrigger = true;
+				}
+				m_hiddenEffects.set_Item(p1, value);
+			}
+		}
+	}
+
+	private void CreateOrUpdateActor(int p1, int p2, int p3, Transform p4)
+	{
+		if (p1 == 0)
 		{
 			return;
 		}
 		Transform transform = null;
-		if (!m_actorDic.ContainsKey(_1))
+		if (!m_actorDic.ContainsKey(p1))
 		{
-			m_actorDic.Add(_1, AddActor(_1, _1, _1, _1));
-			Collider componentInChildren = m_actorDic.get_Item(_1).GetComponentInChildren<Collider>();
+			m_actorDic.Add(p1, AddActor(p1, p2, p3, p4));
+			Collider componentInChildren = m_actorDic.get_Item(p1).GetComponentInChildren<Collider>();
 			if (componentInChildren != null)
 			{
 				componentInChildren.enabled = true;
 			}
 		}
-		else if (m_actorDic.ContainsKey(_1) && m_actorDic.get_Item(_1) != null)
+		else if (m_actorDic.ContainsKey(p1) && m_actorDic.get_Item(p1) != null)
 		{
-			transform = m_actorDic.get_Item(_1).transform.parent;
-			m_actorDic.get_Item(_1).transform.SetParent(_1);
-			m_actorDic.get_Item(_1).transform.localPosition = Vector3.zero;
-			m_actorDic.get_Item(_1).transform.localRotation = Quaternion.identity;
-			m_actorDic.get_Item(_1).transform.localScale = Vector3.one;
+			transform = m_actorDic.get_Item(p1).transform.parent;
+			m_actorDic.get_Item(p1).transform.SetParent(p4);
+			m_actorDic.get_Item(p1).transform.localPosition = Vector3.zero;
+			m_actorDic.get_Item(p1).transform.localRotation = Quaternion.identity;
+			m_actorDic.get_Item(p1).transform.localScale = Vector3.one;
 		}
-		PlayActorAnimation(m_actorDic.get_Item(_1), _1.gameObject);
-		if (transform == null || transform != _1)
+		PlayActorAnimation(m_actorDic.get_Item(p1), p4.gameObject);
+		if (transform == null || transform != p4)
 		{
-			bool _2 = false;
-			GameObject gameObject = m_actorAppearFxPool.Allocate(out _2, _1.gameObject);
-			float num = PlayFx(gameObject);
-			m_delayReleaseItems.Add(new DelayReleaseItem(num, gameObject, m_actorAppearFxPool));
+			bool p5 = false;
+			GameObject gameObject = m_actorAppearFxPool.Allocate(out p5, p4.gameObject);
+			float p6 = PlayFx(gameObject);
+			m_delayReleaseItems.Add(new DelayReleaseItem(p6, gameObject, m_actorAppearFxPool));
 		}
 	}
 
-	private void DespawnChar(List<int> _1)
+	private void DespawnChar(List<int> p1)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			if (!m_actorDic.ContainsKey(item))
 			{
@@ -233,17 +272,18 @@ public class BotGameFormationSceneController : UIControllerBase
 				SceneActorUtility.DespawnTransform(m_actorDic.get_Item(item).transform);
 			}
 			m_actorDic.Remove(item);
-			bool _2 = false;
-			GameObject gameObject = m_actorDisappearFxPool.Allocate(out _2, parent.gameObject);
-			float num = PlayFx(gameObject);
-			m_delayReleaseItems.Add(new DelayReleaseItem(num, gameObject, m_actorDisappearFxPool));
+			m_newCharacterManager.RemoveActor(item);
+			bool p2 = false;
+			GameObject gameObject = m_actorDisappearFxPool.Allocate(out p2, parent.gameObject);
+			float p3 = PlayFx(gameObject);
+			m_delayReleaseItems.Add(new DelayReleaseItem(p3, gameObject, m_actorDisappearFxPool));
 		}
 	}
 
-	private float PlayFx(GameObject _1)
+	private float PlayFx(GameObject p1)
 	{
-		_1.transform.localPosition = Vector3.zero;
-		ParticleSystem component = _1.FindChild("Efx").GetComponent<ParticleSystem>();
+		p1.transform.localPosition = Vector3.zero;
+		ParticleSystem component = p1.FindChild("Efx").GetComponent<ParticleSystem>();
 		if (component != null)
 		{
 			component.Play(withChildren: true);
@@ -275,6 +315,13 @@ public class BotGameFormationSceneController : UIControllerBase
 
 	public void CloseOpponent3DInfoPanel()
 	{
+		foreach (GameObject value in m_hiddenEffects.Values)
+		{
+			value.SetActiveSafely(p2: false);
+			UnityEngine.Object.Destroy(value);
+		}
+		m_hiddenEffects.Clear();
+		m_editableFormation = null;
 		if (m_actorDic.Count > 0)
 		{
 			foreach (KeyValuePair<int, NormalSceneActor> item in m_actorDic)
@@ -375,12 +422,23 @@ public class BotGameFormationSceneController : UIControllerBase
 		}
 	}
 
-	private void CastRay(Vector3 _1)
+	private void CastRay(Vector3 p1)
 	{
 		int layerMask = 1 << LayerMask.NameToLayer("3DUI");
-		if (!Physics.Raycast(m_camera.ScreenPointToRay(_1), out var hitInfo, 1000f, layerMask))
+		if (!Physics.Raycast(m_camera.ScreenPointToRay(p1), out var hitInfo, 1000f, layerMask))
 		{
 			return;
+		}
+		if (m_editableFormation != null)
+		{
+			foreach (KeyValuePair<int, GameObject> hiddenEffect in m_hiddenEffects)
+			{
+				if (hiddenEffect.Value != null && hitInfo.transform == hiddenEffect.Value.transform && m_editableFormation.TryGetValue(hiddenEffect.Key, out var value) && value != 0)
+				{
+					EventOnHeroClick?.Invoke(value);
+					return;
+				}
+			}
 		}
 		foreach (KeyValuePair<int, NormalSceneActor> item in m_actorDic)
 		{
@@ -411,26 +469,26 @@ public class BotGameFormationSceneController : UIControllerBase
 		}
 	}
 
-	private NormalSceneActor AddActor(int _1, int _1, int _1, Transform _1)
+	private NormalSceneActor AddActor(int p1, int p2, int p3, Transform p4)
 	{
-		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(_1, _1, _1, _1: false);
+		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(p1, p2, p4, p4: false);
 		NormalSceneActor orAddComponent = transform.gameObject.GetOrAddComponent<NormalSceneActor>();
-		orAddComponent.Initialize(_1, _1, _1);
+		orAddComponent.Initialize(p1, p3, p2);
 		transform.localPosition = Vector3.zero;
 		transform.localRotation = Quaternion.Euler(Vector3.zero);
-		UIUtility.SetColliderEnable(orAddComponent.gameObject, _1: false);
+		UIUtility.SetColliderEnable(orAddComponent.gameObject, p2: false);
 		orAddComponent.gameObject.SetLayer(LayerMask.NameToLayer("3DUI"));
-		m_newCharacterManager.AddActor(_1, orAddComponent);
+		m_newCharacterManager.AddActor(p1, orAddComponent);
 		return orAddComponent;
 	}
 
-	private void PlayActorAnimation(NormalSceneActor _1, GameObject _1)
+	private void PlayActorAnimation(NormalSceneActor p1, GameObject p2)
 	{
-		CharacterSlotSetting component = _1.GetComponent<CharacterSlotSetting>();
-		if (!(_1 == null) && !(_1 == null))
+		CharacterSlotSetting component = p2.GetComponent<CharacterSlotSetting>();
+		if (!(p1 == null) && !(p2 == null))
 		{
 			string animation = component.Animation;
-			Animator componentInChildren = _1.transform.GetComponentInChildren<Animator>();
+			Animator componentInChildren = p1.transform.GetComponentInChildren<Animator>();
 			if ((bool)componentInChildren)
 			{
 				componentInChildren.Play(animation);

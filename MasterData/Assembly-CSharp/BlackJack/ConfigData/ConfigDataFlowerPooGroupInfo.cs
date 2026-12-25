@@ -118,7 +118,7 @@ public sealed class ConfigDataFlowerPooGroupInfo : IMessage<ConfigDataFlowerPooG
 		}
 	}
 
-	public string GroupName => ConfigDataUtils._0024MGb(GroupNameStrKey);
+	public string GroupName => ConfigDataUtils._0024Shb(GroupNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockCondTipStrKey
@@ -133,7 +133,7 @@ public sealed class ConfigDataFlowerPooGroupInfo : IMessage<ConfigDataFlowerPooG
 		}
 	}
 
-	public string UnlockCondTip => ConfigDataUtils._0024MGb(UnlockCondTipStrKey);
+	public string UnlockCondTip => ConfigDataUtils._0024Shb(UnlockCondTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFlowerPooGroupInfo()
@@ -141,17 +141,17 @@ public sealed class ConfigDataFlowerPooGroupInfo : IMessage<ConfigDataFlowerPooG
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFlowerPooGroupInfo(ConfigDataFlowerPooGroupInfo _1)
+	public ConfigDataFlowerPooGroupInfo(ConfigDataFlowerPooGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NodeIds_ = _1.NodeIds_.Clone();
-		UnlockCond_ = _1.UnlockCond_.Clone();
-		NodeGroupName_ = _1.NodeGroupName_;
-		LineGroupName_ = _1.LineGroupName_;
-		GroupNameStrKey_ = _1.GroupNameStrKey_;
-		UnlockCondTipStrKey_ = _1.UnlockCondTipStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NodeIds_ = p1.NodeIds_.Clone();
+		UnlockCond_ = p1.UnlockCond_.Clone();
+		NodeGroupName_ = p1.NodeGroupName_;
+		LineGroupName_ = p1.LineGroupName_;
+		GroupNameStrKey_ = p1.GroupNameStrKey_;
+		UnlockCondTipStrKey_ = p1.UnlockCondTipStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -161,51 +161,51 @@ public sealed class ConfigDataFlowerPooGroupInfo : IMessage<ConfigDataFlowerPooG
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFlowerPooGroupInfo);
+		return Equals(p1 as ConfigDataFlowerPooGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFlowerPooGroupInfo _1)
+	public bool Equals(ConfigDataFlowerPooGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!NodeIds_.Equals(_1.NodeIds_))
+		if (!NodeIds_.Equals(p1.NodeIds_))
 		{
 			return false;
 		}
-		if (!UnlockCond_.Equals(_1.UnlockCond_))
+		if (!UnlockCond_.Equals(p1.UnlockCond_))
 		{
 			return false;
 		}
-		if (NodeGroupName != _1.NodeGroupName)
+		if (NodeGroupName != p1.NodeGroupName)
 		{
 			return false;
 		}
-		if (LineGroupName != _1.LineGroupName)
+		if (LineGroupName != p1.LineGroupName)
 		{
 			return false;
 		}
-		if (GroupNameStrKey != _1.GroupNameStrKey)
+		if (GroupNameStrKey != p1.GroupNameStrKey)
 		{
 			return false;
 		}
-		if (UnlockCondTipStrKey != _1.UnlockCondTipStrKey)
+		if (UnlockCondTipStrKey != p1.UnlockCondTipStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -248,38 +248,38 @@ public sealed class ConfigDataFlowerPooGroupInfo : IMessage<ConfigDataFlowerPooG
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		NodeIds_.WriteTo(_1, _repeated_NodeIds_codec);
-		UnlockCond_.WriteTo(_1, _repeated_UnlockCond_codec);
+		NodeIds_.WriteTo(p1, _repeated_NodeIds_codec);
+		UnlockCond_.WriteTo(p1, _repeated_UnlockCond_codec);
 		if (NodeGroupName.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(NodeGroupName);
+			p1.WriteRawTag(42);
+			p1.WriteString(NodeGroupName);
 		}
 		if (LineGroupName.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(LineGroupName);
+			p1.WriteRawTag(50);
+			p1.WriteString(LineGroupName);
 		}
 		if (GroupNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(GroupNameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(GroupNameStrKey);
 		}
 		if (UnlockCondTipStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(UnlockCondTipStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(UnlockCondTipStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -317,20 +317,20 @@ public sealed class ConfigDataFlowerPooGroupInfo : IMessage<ConfigDataFlowerPooG
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFlowerPooGroupInfo _1)
+	public void MergeFrom(ConfigDataFlowerPooGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (NodeIds_ == CommonFields.DefaultInts)
 		{
 			NodeIds_ = CommonFields.TempInts;
-			NodeIds_.Add(_1.NodeIds_);
+			NodeIds_.Add(p1.NodeIds_);
 			if (NodeIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -342,12 +342,12 @@ public sealed class ConfigDataFlowerPooGroupInfo : IMessage<ConfigDataFlowerPooG
 		}
 		else
 		{
-			NodeIds_.Add(_1.NodeIds_);
+			NodeIds_.Add(p1.NodeIds_);
 		}
 		if (UnlockCond_ == CommonFields.DefaultCondInfos)
 		{
 			UnlockCond_ = CommonFields.TempCondInfos;
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 			if (UnlockCond_.Count != 0)
 			{
 				CommonFields.TempCondInfos = new RepeatedField<CondInfo>();
@@ -359,47 +359,47 @@ public sealed class ConfigDataFlowerPooGroupInfo : IMessage<ConfigDataFlowerPooG
 		}
 		else
 		{
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 		}
-		if (_1.NodeGroupName.Length != 0)
+		if (p1.NodeGroupName.Length != 0)
 		{
-			NodeGroupName = _1.NodeGroupName;
+			NodeGroupName = p1.NodeGroupName;
 		}
-		if (_1.LineGroupName.Length != 0)
+		if (p1.LineGroupName.Length != 0)
 		{
-			LineGroupName = _1.LineGroupName;
+			LineGroupName = p1.LineGroupName;
 		}
-		if (_1.GroupNameStrKey.Length != 0)
+		if (p1.GroupNameStrKey.Length != 0)
 		{
-			GroupNameStrKey = _1.GroupNameStrKey;
+			GroupNameStrKey = p1.GroupNameStrKey;
 		}
-		if (_1.UnlockCondTipStrKey.Length != 0)
+		if (p1.UnlockCondTipStrKey.Length != 0)
 		{
-			UnlockCondTipStrKey = _1.UnlockCondTipStrKey;
+			UnlockCondTipStrKey = p1.UnlockCondTipStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (NodeIds_ == CommonFields.DefaultInts)
 				{
 					NodeIds_ = CommonFields.TempInts;
-					NodeIds_.AddEntriesFrom(_1, _repeated_NodeIds_codec);
+					NodeIds_.AddEntriesFrom(p1, _repeated_NodeIds_codec);
 					if (NodeIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -411,14 +411,14 @@ public sealed class ConfigDataFlowerPooGroupInfo : IMessage<ConfigDataFlowerPooG
 				}
 				else
 				{
-					NodeIds_.AddEntriesFrom(_1, _repeated_NodeIds_codec);
+					NodeIds_.AddEntriesFrom(p1, _repeated_NodeIds_codec);
 				}
 				break;
 			case 34u:
 				if (UnlockCond_ == CommonFields.DefaultCondInfos)
 				{
 					UnlockCond_ = CommonFields.TempCondInfos;
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 					if (UnlockCond_.Count != 0)
 					{
 						CommonFields.TempCondInfos = new RepeatedField<CondInfo>();
@@ -430,20 +430,20 @@ public sealed class ConfigDataFlowerPooGroupInfo : IMessage<ConfigDataFlowerPooG
 				}
 				else
 				{
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 				}
 				break;
 			case 42u:
-				NodeGroupName = string.Intern(_1.ReadString());
+				NodeGroupName = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				LineGroupName = string.Intern(_1.ReadString());
+				LineGroupName = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				GroupNameStrKey = string.Intern(_1.ReadString());
+				GroupNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				UnlockCondTipStrKey = string.Intern(_1.ReadString());
+				UnlockCondTipStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

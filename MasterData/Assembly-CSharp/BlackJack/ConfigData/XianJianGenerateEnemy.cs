@@ -24,7 +24,7 @@ public sealed class XianJianGenerateEnemy : IMessage<XianJianGenerateEnemy>, IMe
 	public static MessageParser<XianJianGenerateEnemy> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(237);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(242);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class XianJianGenerateEnemy : IMessage<XianJianGenerateEnemy>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public XianJianGenerateEnemy(XianJianGenerateEnemy _1)
+	public XianJianGenerateEnemy(XianJianGenerateEnemy p1)
 		: this()
 	{
-		EnemyID_ = _1.EnemyID_;
-		Second_ = _1.Second_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EnemyID_ = p1.EnemyID_;
+		Second_ = p1.Second_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class XianJianGenerateEnemy : IMessage<XianJianGenerateEnemy>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as XianJianGenerateEnemy);
+		return Equals(p1 as XianJianGenerateEnemy);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(XianJianGenerateEnemy _1)
+	public bool Equals(XianJianGenerateEnemy p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EnemyID != _1.EnemyID)
+		if (EnemyID != p1.EnemyID)
 		{
 			return false;
 		}
-		if (Second != _1.Second)
+		if (Second != p1.Second)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class XianJianGenerateEnemy : IMessage<XianJianGenerateEnemy>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EnemyID != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EnemyID);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EnemyID);
 		}
 		if (Second != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Second);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Second);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class XianJianGenerateEnemy : IMessage<XianJianGenerateEnemy>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(XianJianGenerateEnemy _1)
+	public void MergeFrom(XianJianGenerateEnemy p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EnemyID != 0)
+			if (p1.EnemyID != 0)
 			{
-				EnemyID = _1.EnemyID;
+				EnemyID = p1.EnemyID;
 			}
-			if (_1.Second != 0)
+			if (p1.Second != 0)
 			{
-				Second = _1.Second;
+				Second = p1.Second;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EnemyID = _1.ReadInt32();
+				EnemyID = p1.ReadInt32();
 				break;
 			case 16u:
-				Second = _1.ReadInt32();
+				Second = p1.ReadInt32();
 				break;
 			}
 		}

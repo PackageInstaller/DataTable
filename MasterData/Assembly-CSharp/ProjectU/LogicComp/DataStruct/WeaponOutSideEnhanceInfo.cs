@@ -12,7 +12,7 @@ public class WeaponOutSideEnhanceInfo
 
 	public List<int> BufIds { get; set; }
 
-	public static WeaponOutSideEnhanceInfo BuildFromFaBao(int _1, int _1, int _1)
+	public static WeaponOutSideEnhanceInfo BuildFromFaBao(int p1, int p2, int p3)
 	{
 		return new WeaponOutSideEnhanceInfo(GameFunctionType.GameFunctionType_FaBao)
 		{
@@ -20,37 +20,37 @@ public class WeaponOutSideEnhanceInfo
 			{
 				{
 					WeaponOutSideEnhanceExtKey.FaBaoEnhance_FaBaoId,
-					_1
+					p1
 				},
 				{
 					WeaponOutSideEnhanceExtKey.FaBaoEnhance_Level,
-					_1
+					p2
 				},
 				{
 					WeaponOutSideEnhanceExtKey.FaBaoEnhance_EnhanceSlotId,
-					_1
+					p3
 				}
 			}
 		};
 	}
 
-	public static WeaponOutSideEnhanceInfo BuildFromInstance(WeaponOutSideEnhanceInstanceInfo _1)
+	public static WeaponOutSideEnhanceInfo BuildFromInstance(WeaponOutSideEnhanceInstanceInfo p1)
 	{
-		WeaponOutSideEnhanceInfo weaponOutSideEnhanceInfo = new WeaponOutSideEnhanceInfo(_1.Source);
-		foreach (KeyValuePair<int, int> item in _1.SourceExtInfo)
+		WeaponOutSideEnhanceInfo weaponOutSideEnhanceInfo = new WeaponOutSideEnhanceInfo(p1.Source);
+		foreach (KeyValuePair<int, int> item in p1.SourceExtInfo)
 		{
 			weaponOutSideEnhanceInfo.SourceExtInfo.Add(item.Key, item.Value);
 		}
-		if (_1.BufIds.Count > 0)
+		if (p1.BufIds.Count > 0)
 		{
-			weaponOutSideEnhanceInfo.BufIds.AddRange(_1.BufIds);
+			weaponOutSideEnhanceInfo.BufIds.AddRange(p1.BufIds);
 		}
 		return weaponOutSideEnhanceInfo;
 	}
 
-	public WeaponOutSideEnhanceInfo(GameFunctionType _1)
+	public WeaponOutSideEnhanceInfo(GameFunctionType p1)
 	{
-		Source = _1;
+		Source = p1;
 		SourceExtInfo = new Dictionary<int, int>();
 		BufIds = new List<int>();
 	}

@@ -5,12 +5,12 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompDanmaku : GamePlayerCompDanmakuBase, IGamePlayerCompDanmaku, IGamePlayerCompDanmakuBase, IGamePlayerComp, IGamePlayerDanmakuBase, IGamePlayerDanmaku
 {
-	private IGamePlayerCompBasicCtx _0024fdb;
+	private IGamePlayerCompBasicCtx _0024CDb;
 
-	private LevelDanmaku _0024Fdb;
+	private LevelDanmaku _0024dDb;
 
-	public GamePlayerCompDanmaku(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompDanmaku(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -20,87 +20,87 @@ public class GamePlayerCompDanmaku : GamePlayerCompDanmakuBase, IGamePlayerCompD
 		{
 			return false;
 		}
-		_0024fdb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
+		_0024CDb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtx>("BasicCtx");
 		return true;
 	}
 
-	public LevelDanmaku _0024Rvd()
+	public LevelDanmaku _0024Twd()
 	{
-		if (_0024Fdb == null)
+		if (_0024dDb == null)
 		{
-			_0024Fdb = new LevelDanmaku();
+			_0024dDb = new LevelDanmaku();
 		}
-		return _0024Fdb;
+		return _0024dDb;
 	}
 
-	public void _0024svd(LevelDanmaku _1)
+	public void _0024uwd(LevelDanmaku p1)
 	{
-		_0024Fdb = _1;
-		_0024Fdb._0024QGb();
+		_0024dDb = p1;
+		_0024dDb._0024Whb();
 	}
 
-	public void _0024Svd(PostDanmakuEntry _1)
+	public void _0024Uwd(PostDanmakuEntry p1)
 	{
-		_0024niB(_1);
-		_0024Fdb._0024QGb();
+		_0024VIB(p1);
+		_0024dDb._0024Whb();
 	}
 
-	public void _0024tvd()
+	public void _0024vwd()
 	{
-		_0024Fdb = null;
+		_0024dDb = null;
 	}
 
-	private void _0024niB(PostDanmakuEntry _1)
+	private void _0024VIB(PostDanmakuEntry p1)
 	{
-		if (_0024Fdb != null)
+		if (_0024dDb != null)
 		{
-			TurnDanmaku turnDanmaku = _0024Fdb.TurnDanmakus.Find((TurnDanmaku turnDanmaku2) => turnDanmaku2.Turn == _1.Turn);
+			TurnDanmaku turnDanmaku = _0024dDb.TurnDanmakus.Find((TurnDanmaku turnDanmaku2) => turnDanmaku2.Turn == p1.Turn);
 			if (turnDanmaku == null)
 			{
-				_0024NiB(_1);
+				_0024wIB(p1);
 				return;
 			}
 			LinkedList<DanmakuEntry> entries = turnDanmaku.Entries;
 			DanmakuEntry danmakuEntry = null;
 			foreach (DanmakuEntry item in entries)
 			{
-				if (item.UserId == _0024fdb._0024ojD())
+				if (item.UserId == _0024CDb._0024qkD())
 				{
 					danmakuEntry = item;
 				}
 			}
 			if (danmakuEntry != null)
 			{
-				danmakuEntry.Content = _1.Content;
+				danmakuEntry.Content = p1.Content;
 				return;
 			}
-			DanmakuEntry value = _0024oiB(_1);
+			DanmakuEntry value = _0024WIB(p1);
 			entries.AddLast(value);
 		}
 		else
 		{
-			_0024Fdb = new LevelDanmaku();
-			_0024NiB(_1);
+			_0024dDb = new LevelDanmaku();
+			_0024wIB(p1);
 		}
 	}
 
-	private void _0024NiB(PostDanmakuEntry _1)
+	private void _0024wIB(PostDanmakuEntry p1)
 	{
 		TurnDanmaku turnDanmaku = new TurnDanmaku
 		{
-			Turn = _1.Turn
+			Turn = p1.Turn
 		};
-		DanmakuEntry value = _0024oiB(_1);
+		DanmakuEntry value = _0024WIB(p1);
 		turnDanmaku.Entries.AddLast(value);
-		_0024Fdb.TurnDanmakus.Add(turnDanmaku);
+		_0024dDb.TurnDanmakus.Add(turnDanmaku);
 	}
 
-	private DanmakuEntry _0024oiB(PostDanmakuEntry _1)
+	private DanmakuEntry _0024WIB(PostDanmakuEntry p1)
 	{
 		return new DanmakuEntry
 		{
-			Content = _1.Content,
-			UserId = _0024fdb._0024ojD()
+			Content = p1.Content,
+			UserId = _0024CDb._0024qkD()
 		};
 	}
 }

@@ -9,7 +9,7 @@ using UnityEngine.UI;
 
 namespace BlackJack.ProjectU.Scene;
 
-public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
+public abstract class ManualCamera(GameObject p1) : SingleCamera(p1)
 {
 	public class TouchStatus
 	{
@@ -131,7 +131,7 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 
 	public event Action<Vector2> EventOnTouchTap;
 
-	public override void Tick(float _1)
+	public override void Tick(float p1)
 	{
 		if (MainCamera == null)
 		{
@@ -139,7 +139,7 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 		}
 		if (IsSmoothMoving())
 		{
-			SmoothUpdateCameraPosition(_1);
+			SmoothUpdateCameraPosition(p1);
 		}
 		else
 		{
@@ -150,13 +150,13 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 		case CameraFollowMode.RangeProtect:
 			if (CameraSmoothRangeProtect())
 			{
-				m_position = Vector3.SmoothDamp(m_position, m_smoothMoveTargetPosition, ref m_smoothMoveVelocity, 0.1f, 1000f, _1);
+				m_position = Vector3.SmoothDamp(m_position, m_smoothMoveTargetPosition, ref m_smoothMoveVelocity, 0.1f, 1000f, p1);
 			}
 			break;
 		case CameraFollowMode.Follow:
 			if (CameraSmoothMove())
 			{
-				m_position = Vector3.SmoothDamp(m_position, m_smoothMoveTargetPosition, ref m_smoothMoveVelocity, 0.1f, 1000f, _1);
+				m_position = Vector3.SmoothDamp(m_position, m_smoothMoveTargetPosition, ref m_smoothMoveVelocity, 0.1f, 1000f, p1);
 			}
 			break;
 		}
@@ -178,8 +178,8 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 			m_minProtectRange = new Vector2(0.25f / MainCamera.aspect, 0.25f);
 			m_maxProtectRange = new Vector2(1f - 0.25f / MainCamera.aspect, 0.75f);
 		}
-		Singleton<EventManager>.Instance._0024rNb<TouchLockType, bool>(EventID.TouchClickLockEvent, ProcessLock4TouchClick);
-		Singleton<EventManager>.Instance._0024rNb<TouchLockType, bool>(EventID.TouchMoveLockEvent, ProcessLock4TouchMove);
+		Singleton<EventManager>.Instance._0024xob<TouchLockType, bool>(EventID.TouchClickLockEvent, ProcessLock4TouchClick);
+		Singleton<EventManager>.Instance._0024xob<TouchLockType, bool>(EventID.TouchMoveLockEvent, ProcessLock4TouchMove);
 	}
 
 	public override void Enable()
@@ -214,8 +214,8 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 			}
 			m_clickLocksContainer.Clear();
 		}
-		Singleton<EventManager>.Instance._0024TNb<TouchLockType, bool>(EventID.TouchClickLockEvent, ProcessLock4TouchClick);
-		Singleton<EventManager>.Instance._0024TNb<TouchLockType, bool>(EventID.TouchMoveLockEvent, ProcessLock4TouchMove);
+		Singleton<EventManager>.Instance._0024Zob<TouchLockType, bool>(EventID.TouchClickLockEvent, ProcessLock4TouchClick);
+		Singleton<EventManager>.Instance._0024Zob<TouchLockType, bool>(EventID.TouchMoveLockEvent, ProcessLock4TouchMove);
 		m_cameraFollowMode = CameraFollowMode.Default;
 		m_followActor = null;
 	}
@@ -227,20 +227,20 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 		m_cameraMoveEndAction = null;
 	}
 
-	public void SetCameraRoation(int _1)
+	public void SetCameraRoation(int p1)
 	{
 	}
 
-	public float SetCameraPosition(Vector3 _1, float _1, bool _1 = false, Action _1 = null, float _1 = 0f)
+	public float SetCameraPosition(Vector3 p1, float p2, bool p3 = false, Action p4 = null, float p5 = 0f)
 	{
-		if (_1 >= 0f)
+		if (p5 >= 0f)
 		{
-			_1.y = _1;
+			p1.y = p5;
 		}
-		FixLookAtPostion(ref _1);
-		if ((double)Vector3.Distance(_1, m_position) < 0.001)
+		FixLookAtPostion(ref p1);
+		if ((double)Vector3.Distance(p1, m_position) < 0.001)
 		{
-			_1?.Invoke();
+			p4?.Invoke();
 			return 0f;
 		}
 		CameraMoveEnd();
@@ -248,12 +248,12 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 		{
 			Debug.LogError("异常错误 请检查逻辑 m_cameraMoveEndAction!=null！");
 		}
-		m_cameraMoveEndAction = _1;
-		m_smoothMoveTargetPosition = _1;
+		m_cameraMoveEndAction = p4;
+		m_smoothMoveTargetPosition = p1;
 		m_smoothMoveStartPosition = m_position;
 		m_currentSmoothMoveTime = 0f;
 		m_smoothMoveTotalTime = 0f;
-		if (_1)
+		if (p3)
 		{
 			m_position = m_smoothMoveTargetPosition;
 			ApplyCameraPosition();
@@ -261,26 +261,26 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 		}
 		else
 		{
-			m_smoothMoveTotalTime = Mathf.Min(1f, GetCameraMoveTimeWithMoveSpeed((_1 > 1f) ? _1 : m_autoMoveSpeed));
+			m_smoothMoveTotalTime = Mathf.Min(1f, GetCameraMoveTimeWithMoveSpeed((p2 > 1f) ? p2 : m_autoMoveSpeed));
 		}
 		return m_smoothMoveTotalTime;
 	}
 
-	public float SetCameraPositionByTime(Vector3 _1, float _1, Action _1 = null)
+	public float SetCameraPositionByTime(Vector3 p1, float p2, Action p3 = null)
 	{
-		_1.y = 0f;
-		FixLookAtPostion(ref _1);
-		if ((double)Vector3.Distance(_1, m_position) < 0.001 || (double)Vector3.Distance(_1, m_smoothMoveTargetPosition) < 0.001)
+		p1.y = 0f;
+		FixLookAtPostion(ref p1);
+		if ((double)Vector3.Distance(p1, m_position) < 0.001 || (double)Vector3.Distance(p1, m_smoothMoveTargetPosition) < 0.001)
 		{
-			_1?.Invoke();
+			p3?.Invoke();
 			return 0f;
 		}
 		CameraMoveEnd();
-		m_cameraMoveEndAction = _1;
-		m_smoothMoveTargetPosition = _1;
+		m_cameraMoveEndAction = p3;
+		m_smoothMoveTargetPosition = p1;
 		m_smoothMoveStartPosition = m_position;
 		m_currentSmoothMoveTime = 0f;
-		m_smoothMoveTotalTime = _1;
+		m_smoothMoveTotalTime = p2;
 		return m_smoothMoveTotalTime;
 	}
 
@@ -288,15 +288,15 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 	{
 	}
 
-	public void SetFollowActorMode(Transform _1, CameraFollowMode _1 = CameraFollowMode.Default)
+	public void SetFollowActorMode(Transform p1, CameraFollowMode p2 = CameraFollowMode.Default)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_followActor = _1;
+			m_followActor = p1;
 			m_smoothMoveTargetPosition = m_position;
 		}
 		m_smoothMoveVelocity = Vector2.zero;
-		m_cameraFollowMode = _1;
+		m_cameraFollowMode = p2;
 	}
 
 	public virtual void UpdateCameraNoise()
@@ -313,7 +313,7 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 		}
 	}
 
-	protected bool UpdateTouch(float _1)
+	protected bool UpdateTouch(float p1)
 	{
 		bool result = false;
 		TouchFromFinger();
@@ -348,9 +348,9 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 				m_touchStatus[0].m_prevPosition = m_touchStatus[0].m_currentPosition;
 				m_touchStatus[1].m_prevPosition = m_touchStatus[1].m_currentPosition;
 			}
-			if (_1 > 0f)
+			if (p1 > 0f)
 			{
-				m_touchMoveVelocity = (position - m_position) / _1;
+				m_touchMoveVelocity = (position - m_position) / p1;
 			}
 			m_position = position;
 		}
@@ -359,9 +359,9 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 			float magnitude = m_touchMoveVelocity.magnitude;
 			if (magnitude > 0f)
 			{
-				float num4 = Mathf.Max(magnitude - magnitude * _1 * CameraConstDefine.m_cameraCancelManualMoveAcceleration, 0f);
+				float num4 = Mathf.Max(magnitude - magnitude * p1 * CameraConstDefine.m_cameraCancelManualMoveAcceleration, 0f);
 				m_touchMoveVelocity = m_touchMoveVelocity / magnitude * num4;
-				m_position += m_touchMoveVelocity * _1;
+				m_position += m_touchMoveVelocity * p1;
 			}
 		}
 		return result;
@@ -433,26 +433,26 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 		}
 	}
 
-	private bool IsFirstFingerTouchUI(int _1, Vector3 _1)
+	private bool IsFirstFingerTouchUI(int p1, Vector3 p2)
 	{
-		if (_1 == 0 && IsTouchUI(_1))
+		if (p1 == 0 && IsTouchUI(p2))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	private void FireTouchEvent(TouchStatus _1, TouchPhase _1)
+	private void FireTouchEvent(TouchStatus p1, TouchPhase p2)
 	{
-		if (!_1.m_pressed)
+		if (!p1.m_pressed)
 		{
 			return;
 		}
-		switch (_1)
+		switch (p2)
 		{
 		case TouchPhase.Begin:
 			m_touchPhase = TouchPhase.Possible;
-			_1.m_beginTimeStamp = Time.realtimeSinceStartup;
+			p1.m_beginTimeStamp = Time.realtimeSinceStartup;
 			break;
 		case TouchPhase.Moved:
 			if (m_touchPhase == TouchPhase.Begin || m_touchPhase == TouchPhase.Moved)
@@ -460,15 +460,15 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 				m_touchPhase = TouchPhase.Moved;
 				if (EventOnTouchMoved != null)
 				{
-					EventOnTouchMoved(_1.m_currentPosition);
+					EventOnTouchMoved(p1.m_currentPosition);
 				}
 			}
-			else if (m_touchPhase == TouchPhase.Possible && Vector2.Distance(_1.m_currentPosition, _1.m_beginPosition) > 0.01f)
+			else if (m_touchPhase == TouchPhase.Possible && Vector2.Distance(p1.m_currentPosition, p1.m_beginPosition) > 0.01f)
 			{
 				m_touchPhase = TouchPhase.Begin;
 				if (EventOnTouchBegan != null)
 				{
-					EventOnTouchBegan(_1.m_currentPosition);
+					EventOnTouchBegan(p1.m_currentPosition);
 				}
 			}
 			break;
@@ -478,36 +478,36 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 				m_touchPhase = TouchPhase.Ended;
 				if (EventOnTouchEnded != null)
 				{
-					EventOnTouchEnded(_1.m_currentPosition);
+					EventOnTouchEnded(p1.m_currentPosition);
 				}
 			}
-			if (Time.realtimeSinceStartup - _1.m_beginTimeStamp < 2f && Vector2.Distance(_1.m_currentPosition, _1.m_beginPosition) < 30f && IsEnableClick() && EventOnTouchTap != null)
+			if (Time.realtimeSinceStartup - p1.m_beginTimeStamp < 2f && Vector2.Distance(p1.m_currentPosition, p1.m_beginPosition) < 30f && IsEnableClick() && EventOnTouchTap != null)
 			{
-				EventOnTouchTap(_1.m_beginPosition);
+				EventOnTouchTap(p1.m_beginPosition);
 			}
 			break;
 		}
 	}
 
-	protected Vector2 ScreenPositionToViewPosition(Vector2 _1)
+	protected Vector2 ScreenPositionToViewPosition(Vector2 p1)
 	{
-		return new Vector2(_1.x / (float)Screen.width, _1.y / (float)Screen.height) * 2f * 10f * MainCamera.aspect;
+		return new Vector2(p1.x / (float)Screen.width, p1.y / (float)Screen.height) * 2f * 10f * MainCamera.aspect;
 	}
 
-	protected void UpdateCameraRotationValue(float _1, bool _1 = false)
+	protected void UpdateCameraRotationValue(float p1, bool p2 = false)
 	{
 		if ((double)m_rotationLerpTotalTime <= 1E-05)
 		{
 			m_root.transform.rotation = Quaternion.Euler(0f, m_targetRotation, 0f);
 			return;
 		}
-		if (_1)
+		if (p2)
 		{
 			m_currentRotationTime = m_rotationLerpTotalTime;
 		}
 		else
 		{
-			m_currentRotationTime += _1;
+			m_currentRotationTime += p1;
 		}
 		if (!(m_currentRotationTime - m_rotationLerpTotalTime > 0f))
 		{
@@ -519,9 +519,9 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 		}
 	}
 
-	protected void SmoothUpdateCameraPosition(float _1)
+	protected void SmoothUpdateCameraPosition(float p1)
 	{
-		m_currentSmoothMoveTime += _1;
+		m_currentSmoothMoveTime += p1;
 		float k = Mathf.Clamp01(m_currentSmoothMoveTime / m_smoothMoveTotalTime);
 		m_position = Vector3.LerpUnclamped(m_smoothMoveStartPosition, m_smoothMoveTargetPosition, Easing.Sinusoidal.InOut(k));
 		if (!IsSmoothMoving())
@@ -579,23 +579,23 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 		return true;
 	}
 
-	public void FixLookAtPostion(ref Vector3 _1)
+	public void FixLookAtPostion(ref Vector3 p1)
 	{
-		if (_1.x < m_logicSceneMapField.x)
+		if (p1.x < m_logicSceneMapField.x)
 		{
-			_1.x = m_logicSceneMapField.x;
+			p1.x = m_logicSceneMapField.x;
 		}
-		else if (_1.x > m_logicSceneMapField.x + m_logicSceneMapField.width)
+		else if (p1.x > m_logicSceneMapField.x + m_logicSceneMapField.width)
 		{
-			_1.x = m_logicSceneMapField.x + m_logicSceneMapField.width;
+			p1.x = m_logicSceneMapField.x + m_logicSceneMapField.width;
 		}
-		if (_1.z < m_logicSceneMapField.y)
+		if (p1.z < m_logicSceneMapField.y)
 		{
-			_1.z = m_logicSceneMapField.y;
+			p1.z = m_logicSceneMapField.y;
 		}
-		else if (_1.z > m_logicSceneMapField.y + m_logicSceneMapField.height)
+		else if (p1.z > m_logicSceneMapField.y + m_logicSceneMapField.height)
 		{
-			_1.z = m_logicSceneMapField.y + m_logicSceneMapField.height;
+			p1.z = m_logicSceneMapField.y + m_logicSceneMapField.height;
 		}
 	}
 
@@ -613,9 +613,9 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 		return m_currentRotationTime < m_rotationLerpTotalTime;
 	}
 
-	protected float GetCameraMoveTimeWithMoveSpeed(float _1)
+	protected float GetCameraMoveTimeWithMoveSpeed(float p1)
 	{
-		float num = Vector3.Distance(m_position, m_smoothMoveTargetPosition) / _1;
+		float num = Vector3.Distance(m_position, m_smoothMoveTargetPosition) / p1;
 		if (!(num > 0f))
 		{
 			return 0.01f;
@@ -623,34 +623,34 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 		return num;
 	}
 
-	protected Vector3 GetLogicMapReachablePos(Vector3 _1)
+	protected Vector3 GetLogicMapReachablePos(Vector3 p1)
 	{
-		if (_1.x < m_logicSceneMapField.x)
+		if (p1.x < m_logicSceneMapField.x)
 		{
-			_1.x = m_logicSceneMapField.x;
+			p1.x = m_logicSceneMapField.x;
 			m_touchMoveVelocity = Vector2.zero;
 		}
-		else if (_1.x > m_logicSceneMapField.x + m_logicSceneMapField.width)
+		else if (p1.x > m_logicSceneMapField.x + m_logicSceneMapField.width)
 		{
-			_1.x = m_logicSceneMapField.x + m_logicSceneMapField.width;
+			p1.x = m_logicSceneMapField.x + m_logicSceneMapField.width;
 			m_touchMoveVelocity = Vector2.zero;
 		}
-		if (_1.z < m_logicSceneMapField.y)
+		if (p1.z < m_logicSceneMapField.y)
 		{
-			_1.z = m_logicSceneMapField.y;
+			p1.z = m_logicSceneMapField.y;
 			m_touchMoveVelocity = Vector2.zero;
 		}
-		else if (_1.z > m_logicSceneMapField.y + m_logicSceneMapField.height)
+		else if (p1.z > m_logicSceneMapField.y + m_logicSceneMapField.height)
 		{
-			_1.z = m_logicSceneMapField.y + m_logicSceneMapField.height;
+			p1.z = m_logicSceneMapField.y + m_logicSceneMapField.height;
 			m_touchMoveVelocity = Vector2.zero;
 		}
-		return _1;
+		return p1;
 	}
 
-	protected Vector3 GetMapPhysicsPosition(Vector3 _1)
+	protected Vector3 GetMapPhysicsPosition(Vector3 p1)
 	{
-		return _1;
+		return p1;
 	}
 
 	protected virtual void UpdateLogicMapFieldRect()
@@ -666,7 +666,7 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 		return true;
 	}
 
-	private bool IsTouchUI(Vector2 _1)
+	private bool IsTouchUI(Vector2 p1)
 	{
 		if (m_eventSystem == null)
 		{
@@ -682,10 +682,10 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 			return true;
 		}
 		m_pointData.Reset();
-		m_pointData.position = _1;
+		m_pointData.position = p1;
 		m_raycastResults.Clear();
 		m_eventSystem.RaycastAll(m_pointData, m_raycastResults);
-		int num = Physics2D.OverlapPointNonAlloc(_1, hackResults);
+		int num = Physics2D.OverlapPointNonAlloc(p1, hackResults);
 		for (int i = 0; i < num; i++)
 		{
 			RaycastResult result = new RaycastResult
@@ -733,41 +733,41 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 		componentTypesToDenyPassThrough.Add(typeof(RawImage));
 	}
 
-	public void ProcessLock4TouchMove(TouchLockType _1, bool _1)
+	public void ProcessLock4TouchMove(TouchLockType p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			if (m_moveLocksContainer.Contains(_1))
+			if (m_moveLocksContainer.Contains(p1))
 			{
-				Debug.Log($"[Error] Camera Touch Move Lock State {_1} Is Exists, Add Failed!");
+				Debug.Log($"[Error] Camera Touch Move Lock State {p1} Is Exists, Add Failed!");
 			}
 			else
 			{
-				m_moveLocksContainer.Add(_1);
+				m_moveLocksContainer.Add(p1);
 			}
 		}
-		else if (m_moveLocksContainer.Contains(_1))
+		else if (m_moveLocksContainer.Contains(p1))
 		{
-			m_moveLocksContainer.Remove(_1);
+			m_moveLocksContainer.Remove(p1);
 		}
 	}
 
-	public void ProcessLock4TouchClick(TouchLockType _1, bool _1)
+	public void ProcessLock4TouchClick(TouchLockType p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			if (m_clickLocksContainer.Contains(_1))
+			if (m_clickLocksContainer.Contains(p1))
 			{
-				Debug.Log($"[Error] Camera Touch Click Lock State {_1} Is Exists, Add Failed!");
+				Debug.Log($"[Error] Camera Touch Click Lock State {p1} Is Exists, Add Failed!");
 			}
 			else
 			{
-				m_clickLocksContainer.Add(_1);
+				m_clickLocksContainer.Add(p1);
 			}
 		}
-		else if (m_clickLocksContainer.Contains(_1))
+		else if (m_clickLocksContainer.Contains(p1))
 		{
-			m_clickLocksContainer.Remove(_1);
+			m_clickLocksContainer.Remove(p1);
 		}
 	}
 

@@ -10,40 +10,40 @@ public class CommonActorCompStarCrystal : CommonActorCompBase, ICommonActorCompS
 
 	protected ActorCompStarCrystalPropertiesProvider m_compStarCrystalPropertiesProvider;
 
-	private Action _0024jk;
+	private Action _0024Jk;
 
-	public CommonActorCompStarCrystal(ICommonActorCompOwner _1, ICommonActorStarCrystalDataContainer _1)
-		: base(_1)
+	public CommonActorCompStarCrystal(ICommonActorCompOwner p1, ICommonActorStarCrystalDataContainer p2)
+		: base(p1)
 	{
-		m_starCrystalSlot = new Dictionary<int, int>(_1._0024VRC());
-		m_compStarCrystalPropertiesProvider = new ActorCompStarCrystalPropertiesProvider(_1, m_starCrystalSlot);
+		m_starCrystalSlot = new Dictionary<int, int>(p2._0024uSC());
+		m_compStarCrystalPropertiesProvider = new ActorCompStarCrystalPropertiesProvider(p1, m_starCrystalSlot);
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		base._0024dnC();
+		base._0024BoC();
 		if (m_compStarCrystalPropertiesProvider != null)
 		{
-			m_compStarCrystalPropertiesProvider._0024dnC();
-			m_owner._0024QGd()._0024VoC(m_compStarCrystalPropertiesProvider);
-			m_owner._0024hfC()._0024VoC(m_compStarCrystalPropertiesProvider);
+			m_compStarCrystalPropertiesProvider._0024BoC();
+			m_owner._0024SHd()._0024upC(m_compStarCrystalPropertiesProvider);
+			m_owner._0024CgC()._0024upC(m_compStarCrystalPropertiesProvider);
 		}
 		return true;
 	}
 
-	public Dictionary<int, int> _0024DOC()
+	public Dictionary<int, int> _0024cPC()
 	{
 		return m_starCrystalSlot;
 	}
 
-	public int _0024eOC(int _1)
+	public int _0024CPC(int p1)
 	{
 		int value = 0;
-		m_starCrystalSlot.TryGetValue(_1, out value);
+		m_starCrystalSlot.TryGetValue(p1, out value);
 		return value;
 	}
 
-	public int _0024EOC()
+	public int _0024dPC()
 	{
 		int num = 0;
 		foreach (KeyValuePair<int, int> item in m_starCrystalSlot)
@@ -57,41 +57,41 @@ public class CommonActorCompStarCrystal : CommonActorCompBase, ICommonActorCompS
 		return num;
 	}
 
-	public int _0024fOC(int _1, int _1)
+	public int _0024DPC(int p1, int p2)
 	{
 		int value = 0;
-		if (m_starCrystalSlot.TryGetValue(_1, out value))
+		if (m_starCrystalSlot.TryGetValue(p1, out value))
 		{
-			m_starCrystalSlot.set_Item(_1, _1);
+			m_starCrystalSlot.set_Item(p1, p2);
 		}
 		else
 		{
-			m_starCrystalSlot.Add(_1, _1);
+			m_starCrystalSlot.Add(p1, p2);
 		}
 		if (m_compStarCrystalPropertiesProvider != null)
 		{
-			m_compStarCrystalPropertiesProvider._0024zV();
+			m_compStarCrystalPropertiesProvider._0024Aw();
 		}
-		_0024FV();
+		_0024hV();
 		return 0;
 	}
 
-	public void _0024FOC(Action _1)
+	public void _0024ePC(Action p1)
 	{
-		_0024jk = (Action)Delegate.Combine(_0024jk, _1);
+		_0024Jk = (Action)Delegate.Combine(_0024Jk, p1);
 	}
 
-	protected void _0024FV()
+	protected void _0024hV()
 	{
-		if (_0024jk != null)
+		if (_0024Jk != null)
 		{
-			_0024jk();
+			_0024Jk();
 		}
 	}
 
-	public override void _0024LnC()
+	public override void _0024koC()
 	{
-		base._0024LnC();
-		m_compStarCrystalPropertiesProvider._0024LnC();
+		base._0024koC();
+		m_compStarCrystalPropertiesProvider._0024koC();
 	}
 }

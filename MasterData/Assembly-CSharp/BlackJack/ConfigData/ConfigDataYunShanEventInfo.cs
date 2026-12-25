@@ -285,11 +285,11 @@ public sealed class ConfigDataYunShanEventInfo : IMessage<ConfigDataYunShanEvent
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
-	public void SetAreaInfo(ConfigDataYunShanAreaInfo _1)
+	public void SetAreaInfo(ConfigDataYunShanAreaInfo p1)
 	{
-		m_areaInfo = _1;
+		m_areaInfo = p1;
 	}
 
 	public ConfigDataYunShanAreaInfo GetAreaInfo()
@@ -304,26 +304,26 @@ public sealed class ConfigDataYunShanEventInfo : IMessage<ConfigDataYunShanEvent
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataYunShanEventInfo(ConfigDataYunShanEventInfo _1)
+	public ConfigDataYunShanEventInfo(ConfigDataYunShanEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PreEventIds_ = _1.PreEventIds_.Clone();
-		DisapperEventIds_ = _1.DisapperEventIds_.Clone();
-		Area_ = _1.Area_;
-		TriggerType_ = _1.TriggerType_;
-		Param_ = _1.Param_;
-		IsProgress_ = _1.IsProgress_;
-		IsMaster_ = _1.IsMaster_;
-		Exp_ = _1.Exp_;
-		Reward_ = _1.Reward_;
-		JoinCharId_ = _1.JoinCharId_;
-		QuitCharId_ = _1.QuitCharId_;
-		DialogBeforeId_ = _1.DialogBeforeId_;
-		DialogAfterId_ = _1.DialogAfterId_;
-		BubbleResPath_ = _1.BubbleResPath_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PreEventIds_ = p1.PreEventIds_.Clone();
+		DisapperEventIds_ = p1.DisapperEventIds_.Clone();
+		Area_ = p1.Area_;
+		TriggerType_ = p1.TriggerType_;
+		Param_ = p1.Param_;
+		IsProgress_ = p1.IsProgress_;
+		IsMaster_ = p1.IsMaster_;
+		Exp_ = p1.Exp_;
+		Reward_ = p1.Reward_;
+		JoinCharId_ = p1.JoinCharId_;
+		QuitCharId_ = p1.QuitCharId_;
+		DialogBeforeId_ = p1.DialogBeforeId_;
+		DialogAfterId_ = p1.DialogAfterId_;
+		BubbleResPath_ = p1.BubbleResPath_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -333,87 +333,87 @@ public sealed class ConfigDataYunShanEventInfo : IMessage<ConfigDataYunShanEvent
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataYunShanEventInfo);
+		return Equals(p1 as ConfigDataYunShanEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataYunShanEventInfo _1)
+	public bool Equals(ConfigDataYunShanEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!PreEventIds_.Equals(_1.PreEventIds_))
+		if (!PreEventIds_.Equals(p1.PreEventIds_))
 		{
 			return false;
 		}
-		if (!DisapperEventIds_.Equals(_1.DisapperEventIds_))
+		if (!DisapperEventIds_.Equals(p1.DisapperEventIds_))
 		{
 			return false;
 		}
-		if (Area != _1.Area)
+		if (Area != p1.Area)
 		{
 			return false;
 		}
-		if (TriggerType != _1.TriggerType)
+		if (TriggerType != p1.TriggerType)
 		{
 			return false;
 		}
-		if (Param != _1.Param)
+		if (Param != p1.Param)
 		{
 			return false;
 		}
-		if (IsProgress != _1.IsProgress)
+		if (IsProgress != p1.IsProgress)
 		{
 			return false;
 		}
-		if (IsMaster != _1.IsMaster)
+		if (IsMaster != p1.IsMaster)
 		{
 			return false;
 		}
-		if (Exp != _1.Exp)
+		if (Exp != p1.Exp)
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (JoinCharId != _1.JoinCharId)
+		if (JoinCharId != p1.JoinCharId)
 		{
 			return false;
 		}
-		if (QuitCharId != _1.QuitCharId)
+		if (QuitCharId != p1.QuitCharId)
 		{
 			return false;
 		}
-		if (DialogBeforeId != _1.DialogBeforeId)
+		if (DialogBeforeId != p1.DialogBeforeId)
 		{
 			return false;
 		}
-		if (DialogAfterId != _1.DialogAfterId)
+		if (DialogAfterId != p1.DialogAfterId)
 		{
 			return false;
 		}
-		if (BubbleResPath != _1.BubbleResPath)
+		if (BubbleResPath != p1.BubbleResPath)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -492,83 +492,83 @@ public sealed class ConfigDataYunShanEventInfo : IMessage<ConfigDataYunShanEvent
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		PreEventIds_.WriteTo(_1, _repeated_PreEventIds_codec);
-		DisapperEventIds_.WriteTo(_1, _repeated_DisapperEventIds_codec);
+		PreEventIds_.WriteTo(p1, _repeated_PreEventIds_codec);
+		DisapperEventIds_.WriteTo(p1, _repeated_DisapperEventIds_codec);
 		if (Area != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Area);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Area);
 		}
 		if (TriggerType != YunShanEventTriggerType.YunShanEventTriggerType_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)TriggerType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)TriggerType);
 		}
 		if (Param != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Param);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Param);
 		}
 		if (IsProgress)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(IsProgress);
+			p1.WriteRawTag(64);
+			p1.WriteBool(IsProgress);
 		}
 		if (IsMaster)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(IsMaster);
+			p1.WriteRawTag(72);
+			p1.WriteBool(IsMaster);
 		}
 		if (Exp != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Exp);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Exp);
 		}
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(Reward);
 		}
 		if (JoinCharId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(JoinCharId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(JoinCharId);
 		}
 		if (QuitCharId != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(QuitCharId);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(QuitCharId);
 		}
 		if (DialogBeforeId != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(DialogBeforeId);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(DialogBeforeId);
 		}
 		if (DialogAfterId != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(DialogAfterId);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(DialogAfterId);
 		}
 		if (BubbleResPath.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(BubbleResPath);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(BubbleResPath);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -642,20 +642,20 @@ public sealed class ConfigDataYunShanEventInfo : IMessage<ConfigDataYunShanEvent
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataYunShanEventInfo _1)
+	public void MergeFrom(ConfigDataYunShanEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (PreEventIds_ == CommonFields.DefaultInts)
 		{
 			PreEventIds_ = CommonFields.TempInts;
-			PreEventIds_.Add(_1.PreEventIds_);
+			PreEventIds_.Add(p1.PreEventIds_);
 			if (PreEventIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -667,12 +667,12 @@ public sealed class ConfigDataYunShanEventInfo : IMessage<ConfigDataYunShanEvent
 		}
 		else
 		{
-			PreEventIds_.Add(_1.PreEventIds_);
+			PreEventIds_.Add(p1.PreEventIds_);
 		}
 		if (DisapperEventIds_ == CommonFields.DefaultInts)
 		{
 			DisapperEventIds_ = CommonFields.TempInts;
-			DisapperEventIds_.Add(_1.DisapperEventIds_);
+			DisapperEventIds_.Add(p1.DisapperEventIds_);
 			if (DisapperEventIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -684,83 +684,83 @@ public sealed class ConfigDataYunShanEventInfo : IMessage<ConfigDataYunShanEvent
 		}
 		else
 		{
-			DisapperEventIds_.Add(_1.DisapperEventIds_);
+			DisapperEventIds_.Add(p1.DisapperEventIds_);
 		}
-		if (_1.Area != 0)
+		if (p1.Area != 0)
 		{
-			Area = _1.Area;
+			Area = p1.Area;
 		}
-		if (_1.TriggerType != YunShanEventTriggerType.YunShanEventTriggerType_None)
+		if (p1.TriggerType != YunShanEventTriggerType.YunShanEventTriggerType_None)
 		{
-			TriggerType = _1.TriggerType;
+			TriggerType = p1.TriggerType;
 		}
-		if (_1.Param != 0)
+		if (p1.Param != 0)
 		{
-			Param = _1.Param;
+			Param = p1.Param;
 		}
-		if (_1.IsProgress)
+		if (p1.IsProgress)
 		{
-			IsProgress = _1.IsProgress;
+			IsProgress = p1.IsProgress;
 		}
-		if (_1.IsMaster)
+		if (p1.IsMaster)
 		{
-			IsMaster = _1.IsMaster;
+			IsMaster = p1.IsMaster;
 		}
-		if (_1.Exp != 0)
+		if (p1.Exp != 0)
 		{
-			Exp = _1.Exp;
+			Exp = p1.Exp;
 		}
-		if (_1.Reward != 0)
+		if (p1.Reward != 0)
 		{
-			Reward = _1.Reward;
+			Reward = p1.Reward;
 		}
-		if (_1.JoinCharId != 0)
+		if (p1.JoinCharId != 0)
 		{
-			JoinCharId = _1.JoinCharId;
+			JoinCharId = p1.JoinCharId;
 		}
-		if (_1.QuitCharId != 0)
+		if (p1.QuitCharId != 0)
 		{
-			QuitCharId = _1.QuitCharId;
+			QuitCharId = p1.QuitCharId;
 		}
-		if (_1.DialogBeforeId != 0)
+		if (p1.DialogBeforeId != 0)
 		{
-			DialogBeforeId = _1.DialogBeforeId;
+			DialogBeforeId = p1.DialogBeforeId;
 		}
-		if (_1.DialogAfterId != 0)
+		if (p1.DialogAfterId != 0)
 		{
-			DialogAfterId = _1.DialogAfterId;
+			DialogAfterId = p1.DialogAfterId;
 		}
-		if (_1.BubbleResPath.Length != 0)
+		if (p1.BubbleResPath.Length != 0)
 		{
-			BubbleResPath = _1.BubbleResPath;
+			BubbleResPath = p1.BubbleResPath;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (PreEventIds_ == CommonFields.DefaultInts)
 				{
 					PreEventIds_ = CommonFields.TempInts;
-					PreEventIds_.AddEntriesFrom(_1, _repeated_PreEventIds_codec);
+					PreEventIds_.AddEntriesFrom(p1, _repeated_PreEventIds_codec);
 					if (PreEventIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -772,7 +772,7 @@ public sealed class ConfigDataYunShanEventInfo : IMessage<ConfigDataYunShanEvent
 				}
 				else
 				{
-					PreEventIds_.AddEntriesFrom(_1, _repeated_PreEventIds_codec);
+					PreEventIds_.AddEntriesFrom(p1, _repeated_PreEventIds_codec);
 				}
 				break;
 			case 32u:
@@ -780,7 +780,7 @@ public sealed class ConfigDataYunShanEventInfo : IMessage<ConfigDataYunShanEvent
 				if (DisapperEventIds_ == CommonFields.DefaultInts)
 				{
 					DisapperEventIds_ = CommonFields.TempInts;
-					DisapperEventIds_.AddEntriesFrom(_1, _repeated_DisapperEventIds_codec);
+					DisapperEventIds_.AddEntriesFrom(p1, _repeated_DisapperEventIds_codec);
 					if (DisapperEventIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -792,47 +792,47 @@ public sealed class ConfigDataYunShanEventInfo : IMessage<ConfigDataYunShanEvent
 				}
 				else
 				{
-					DisapperEventIds_.AddEntriesFrom(_1, _repeated_DisapperEventIds_codec);
+					DisapperEventIds_.AddEntriesFrom(p1, _repeated_DisapperEventIds_codec);
 				}
 				break;
 			case 40u:
-				Area = _1.ReadInt32();
+				Area = p1.ReadInt32();
 				break;
 			case 48u:
-				TriggerType_ = (YunShanEventTriggerType)_1.ReadEnum();
+				TriggerType_ = (YunShanEventTriggerType)p1.ReadEnum();
 				break;
 			case 56u:
-				Param = _1.ReadInt32();
+				Param = p1.ReadInt32();
 				break;
 			case 64u:
-				IsProgress = _1.ReadBool();
+				IsProgress = p1.ReadBool();
 				break;
 			case 72u:
-				IsMaster = _1.ReadBool();
+				IsMaster = p1.ReadBool();
 				break;
 			case 80u:
-				Exp = _1.ReadInt32();
+				Exp = p1.ReadInt32();
 				break;
 			case 88u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 96u:
-				JoinCharId = _1.ReadInt32();
+				JoinCharId = p1.ReadInt32();
 				break;
 			case 104u:
-				QuitCharId = _1.ReadInt32();
+				QuitCharId = p1.ReadInt32();
 				break;
 			case 112u:
-				DialogBeforeId = _1.ReadInt32();
+				DialogBeforeId = p1.ReadInt32();
 				break;
 			case 120u:
-				DialogAfterId = _1.ReadInt32();
+				DialogAfterId = p1.ReadInt32();
 				break;
 			case 130u:
-				BubbleResPath = string.Intern(_1.ReadString());
+				BubbleResPath = string.Intern(p1.ReadString());
 				break;
 			case 138u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

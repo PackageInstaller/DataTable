@@ -37,31 +37,31 @@ public class JiuRuCompanionLevelItemUIController : UIControllerBase
 		SetButtonClickListener("m_button", OnButtonClick);
 	}
 
-	public void InitItem(JiuruCompanionEnterType _1)
+	public void InitItem(JiuruCompanionEnterType p1)
 	{
-		m_type = (int)_1;
+		m_type = (int)p1;
 		EventOnButtonClick = null;
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024pXd();
+		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024rYd();
 		JiuruCompanionEnterInfo jiuruCompanionEnterInfo = (dictionary.ContainsKey(m_type) ? dictionary.get_Item(m_type) : null);
 		bool flag = jiuruCompanionEnterInfo != null;
 		if (jiuruCompanionEnterInfo != null)
 		{
-			_1 = jiuruCompanionEnterInfo.DifficultyLevel;
-			_1 = jiuruCompanionEnterInfo.Grade;
+			p1 = jiuruCompanionEnterInfo.DifficultyLevel;
+			p2 = jiuruCompanionEnterInfo.Grade;
 		}
-		ConfigDataJiuruCompanionGradeInfo configDataJiuruCompanionGradeInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionGradeInfo(_1);
+		ConfigDataJiuruCompanionGradeInfo configDataJiuruCompanionGradeInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionGradeInfo(p2);
 		m_gradeText.SetTextSafely(configDataJiuruCompanionGradeInfo.Name);
-		m_levelText.SetTextSafely(_1);
+		m_levelText.SetTextSafely(p1);
 		m_selectStateCtrl.SetToUIStateExtra(flag ? "Finish" : "Normal");
-		string text = ((jiuruCompanionEnterInfo != null) ? ((jiuruCompanionEnterInfo.Grade % 10 + 1) / 2).ToString() : ((_1 % 10 + 1) / 2).ToString());
-		m_stateCtrl.SetToUIStateExtra(text);
+		string p3 = ((jiuruCompanionEnterInfo != null) ? ((jiuruCompanionEnterInfo.Grade % 10 + 1) / 2).ToString() : ((p2 % 10 + 1) / 2).ToString());
+		m_stateCtrl.SetToUIStateExtra(p3);
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (EventOnButtonClick != null)
 		{

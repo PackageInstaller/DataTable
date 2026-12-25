@@ -10,7 +10,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class WorldMapTimeUITask(string _1) : UITask(typeof(WorldMapTimeUITask).Name)
+public sealed class WorldMapTimeUITask(string p1) : UITask(typeof(WorldMapTimeUITask).Name)
 {
 	private WorldMapTimeUIController m_mainCtrl;
 
@@ -41,11 +41,11 @@ public sealed class WorldMapTimeUITask(string _1) : UITask(typeof(WorldMapTimeUI
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static WorldMapTimeUITask StartTask(UIIntent _1, WorldMapTimeUIType _1 = WorldMapTimeUIType.Transfer)
+	public static WorldMapTimeUITask StartTask(UIIntent p1, WorldMapTimeUIType p2 = WorldMapTimeUIType.Transfer)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(WorldMapTimeUITask).Name);
-		uIIntentReturnable.SetParam("WorldMapTimeUIType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is WorldMapTimeUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(WorldMapTimeUITask).Name);
+		uIIntentReturnable.SetParam("WorldMapTimeUIType", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is WorldMapTimeUITask result))
 		{
 			Debug.LogError("start WorldMapTimeUITask error! ");
 			return null;
@@ -53,10 +53,10 @@ public sealed class WorldMapTimeUITask(string _1) : UITask(typeof(WorldMapTimeUI
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InintFromIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InintFromIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -69,10 +69,10 @@ public sealed class WorldMapTimeUITask(string _1) : UITask(typeof(WorldMapTimeUI
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InintFromIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InintFromIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -124,13 +124,13 @@ public sealed class WorldMapTimeUITask(string _1) : UITask(typeof(WorldMapTimeUI
 		base.ClearAllContextAndRes();
 	}
 
-	private void MainCtrlOnEventOnChange(ConfigDataWorldGroupInfo _1)
+	private void MainCtrlOnEventOnChange(ConfigDataWorldGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		int iD = _1.ID;
+		int iD = p1.ID;
 		int groupId = WorldMapUtil.GetCurMapInfo().GroupId;
 		if (iD == groupId)
 		{
@@ -138,7 +138,7 @@ public sealed class WorldMapTimeUITask(string _1) : UITask(typeof(WorldMapTimeUI
 			return;
 		}
 		Pause();
-		ChangeWorldGroupNetTask changeWorldGroupNetTask = new ChangeWorldGroupNetTask(_1.ID);
+		ChangeWorldGroupNetTask changeWorldGroupNetTask = new ChangeWorldGroupNetTask(p1.ID);
 		changeWorldGroupNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is ChangeWorldGroupNetTask { IsNetworkError: false } changeWorldGroupNetTask2)
@@ -161,7 +161,7 @@ public sealed class WorldMapTimeUITask(string _1) : UITask(typeof(WorldMapTimeUI
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(m_uiType), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(m_uiType), p2: true, (UIProcess p1, bool p2) =>
 			{
 				OnProcessEnd();
 			});
@@ -173,14 +173,14 @@ public sealed class WorldMapTimeUITask(string _1) : UITask(typeof(WorldMapTimeUI
 	{
 	}
 
-	private void OnLeaveCb(UIControllerBase _1)
+	private void OnLeaveCb(UIControllerBase p1)
 	{
 		Stop();
 	}
 
-	private void InintFromIntent(UIIntentCustom _1)
+	private void InintFromIntent(UIIntentCustom p1)
 	{
-		m_uiType = _1.GetStructParam<WorldMapTimeUIType>("WorldMapTimeUIType");
+		m_uiType = p1.GetStructParam<WorldMapTimeUIType>("WorldMapTimeUIType");
 	}
 
 	private void OnProcessEnd()

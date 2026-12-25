@@ -14,9 +14,9 @@ public class BuildingDescUIController : UIControllerBase
 	[AutoBind("./TextGroup/Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_descText;
 
-	public void Refresh(ConfigDataHomeBuildingDescInfo _1)
+	public void Refresh(ConfigDataHomeBuildingDescInfo p1)
 	{
-		m_titleText.text = ConfigDataUtils._0024MGb(_1.TitleStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(_1.DescriptionStrKey);
+		m_titleText.text = ConfigDataUtils._0024Shb(p1.TitleStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(p1.DescriptionStrKey);
 	}
 }

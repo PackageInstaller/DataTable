@@ -22,18 +22,18 @@ public class PlantInfo
 	{
 	}
 
-	public PlantInfo(int _1, int _1, int _1, DateTime _1, DateTime _1)
+	public PlantInfo(int p1, int p2, int p3, DateTime p4, DateTime p5)
 	{
-		BuildingId = _1;
-		Index = _1;
-		SeedId = _1;
-		StartTime = _1.Ticks;
-		RipenTime = _1.Ticks;
+		BuildingId = p1;
+		Index = p2;
+		SeedId = p3;
+		StartTime = p4.Ticks;
+		RipenTime = p5.Ticks;
 	}
 
-	public bool IsRipe(DateTime _1)
+	public bool IsRipe(DateTime p1)
 	{
-		return GetRipenTime() <= _1;
+		return GetRipenTime() <= p1;
 	}
 
 	public DateTime GetRipenTime()
@@ -41,7 +41,7 @@ public class PlantInfo
 		return new DateTime(RipenTime);
 	}
 
-	public List<PlantSeedEventInfo> GenerateSeedEventInfos(Random _1)
+	public List<PlantSeedEventInfo> GenerateSeedEventInfos(Random p1)
 	{
 		List<PlantSeedEventInfo> list = new List<PlantSeedEventInfo>();
 		ConfigDataHomeSeedInfo configDataHomeSeedInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(SeedId);
@@ -55,9 +55,9 @@ public class PlantInfo
 			ConfigDataHomeSeedEventInfo configDataHomeSeedEventInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedEventInfo(seedEvent);
 			if (configDataHomeSeedEventInfo != null)
 			{
-				int num2 = _1.Next(configDataHomeSeedEventInfo.StartTimeRangeLeft, configDataHomeSeedEventInfo.StartTimeRangeRight);
+				int num2 = p1.Next(configDataHomeSeedEventInfo.StartTimeRangeLeft, configDataHomeSeedEventInfo.StartTimeRangeRight);
 				DateTime startTime = new DateTime(StartTime).AddSeconds((double)(num * num2) / 100.0);
-				int num3 = _1.Next(configDataHomeSeedEventInfo.EndTimeRangeLeft, configDataHomeSeedEventInfo.EndTimeRangeRight);
+				int num3 = p1.Next(configDataHomeSeedEventInfo.EndTimeRangeLeft, configDataHomeSeedEventInfo.EndTimeRangeRight);
 				DateTime endTime = new DateTime(StartTime).AddSeconds((double)(num * num3) / 100.0);
 				PlantSeedEventInfo plantSeedEventInfo = new PlantSeedEventInfo();
 				plantSeedEventInfo.Index = Index;

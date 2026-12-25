@@ -8,153 +8,153 @@ public abstract class ActorBufSyncBufBySelfBase : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	protected ActorBufSyncBufBySelfBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufSyncBufBySelfBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024mT(), _0024MT(), _0024nT(), _1: false, _0024PT());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024NT(), _0024oT(), _0024OT(), p5: false, _0024rT());
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		int num = _0024NT();
-		int num2 = m_owner._0024DGC(num, _1: true);
+		int p = _0024pT();
+		int num = m_owner._0024ZhC(p, p2: true);
 		Dictionary<BattleActorBase, int> dictionary = new Dictionary<BattleActorBase, int>();
-		dictionary.Add(m_owner, num2);
-		int num3 = num2;
-		int num4 = num2;
-		foreach (BattleActorBase item in _0024JkC())
+		dictionary.Add(m_owner, num);
+		int num2 = num;
+		int num3 = num;
+		foreach (BattleActorBase item in _0024hlC())
 		{
 			if (!dictionary.ContainsKey(item))
 			{
-				num2 = item._0024DGC(num, _1: true);
-				dictionary.Add(item, num2);
-				if (num2 > num4)
+				num = item._0024ZhC(p, p2: true);
+				dictionary.Add(item, num);
+				if (num > num3)
 				{
-					num4 = num2;
+					num3 = num;
 				}
-				if (num2 < num3)
+				if (num < num2)
 				{
-					num3 = num2;
+					num2 = num;
 				}
 			}
 		}
-		int num5 = ((_0024LT() == 0) ? num4 : num3);
-		int num6 = _0024OT();
-		int num7 = _0024pT();
+		int num4 = ((_0024nT() == 0) ? num3 : num2);
+		int num5 = _0024qT();
+		int num6 = _0024QT();
 		foreach (KeyValuePair<BattleActorBase, int> item2 in dictionary)
 		{
-			if (item2.Value == num5)
+			if (item2.Value == num4)
 			{
-				if (num6 > 0)
+				if (num5 > 0)
 				{
-					item2.Key._0024EGC(num6, 1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
+					item2.Key._0024AHC(num5, 1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
 				}
 				continue;
 			}
-			if (num5 > item2.Value)
+			if (num4 > item2.Value)
 			{
-				_0024lT(item2.Key, _0024oT(), num5 - item2.Value);
+				_0024MT(item2.Key, _0024PT(), num4 - item2.Value);
 			}
 			else
 			{
-				item2.Key._0024qGC(num, item2.Value - num5, _1: true);
+				item2.Key._0024mHC(p, item2.Value - num4, p3: true);
 			}
-			if (num7 > 0)
+			if (num6 > 0)
 			{
-				item2.Key._0024EGC(num7, 1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
+				item2.Key._0024AHC(num6, 1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
 			}
 		}
 	}
 
-	private void _0024lT(BattleActorBase _1, int _1, int _1)
+	private void _0024MT(BattleActorBase p1, int p2, int p3)
 	{
-		if (_1 <= 0)
+		if (p3 <= 0)
 		{
 			return;
 		}
-		ConfigDataBufRandomGroupInfo configDataBufRandomGroupInfo = ConfigDataLoader.Instance.GetConfigDataBufRandomGroupInfo(_1);
+		ConfigDataBufRandomGroupInfo configDataBufRandomGroupInfo = ConfigDataLoader.Instance.GetConfigDataBufRandomGroupInfo(p2);
 		if (configDataBufRandomGroupInfo == null)
 		{
-			DebugUtility._0024rdb("AttachBufRandomGroup failed, randomGroupInfo is null bufRandomGroupId:{0}", _1);
+			DebugUtility._0024WDb("AttachBufRandomGroup failed, randomGroupInfo is null bufRandomGroupId:{0}", p2);
 			return;
 		}
 		List<BufRandomItem> bufRandomItemList = new List<BufRandomItem>();
 		foreach (BufRandomItem bufRandomItem in configDataBufRandomGroupInfo.BufRandomItemList)
 		{
-			if (_1._0024mgC(bufRandomItem.Id) == null)
+			if (p1._0024ihC(bufRandomItem.Id) == null)
 			{
 				bufRandomItemList.Add(bufRandomItem);
 			}
 		}
 		List<int> list = new List<int>();
-		SelectByWeight._0024Uf((int num) => (bufRandomItemList.Count > num) ? bufRandomItemList.get_Item(num).Value : (-1), _1, (int num) => ((IBattleActorCompOwner)m_owner)._0024qsC()._0024Pfd(num), list);
+		SelectByWeight._0024Uf((int num) => (bufRandomItemList.Count > num) ? bufRandomItemList.get_Item(num).Value : (-1), p3, (int p4) => ((IBattleActorCompOwner)m_owner)._0024OtC()._0024Rgd(p4), list);
 		foreach (int item in list)
 		{
-			_1._0024EGC(bufRandomItemList.get_Item(item).Id, 1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
+			p1._0024AHC(bufRandomItemList.get_Item(item).Id, 1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
 		}
-	}
-
-	private int _0024LT()
-	{
-		return m_confInfo.FuncParams.get_Item(0);
-	}
-
-	private int _0024mT()
-	{
-		return m_confInfo.FuncParams.get_Item(1);
-	}
-
-	private int _0024MT()
-	{
-		return m_confInfo.FuncParams.get_Item(2);
 	}
 
 	private int _0024nT()
 	{
-		return m_confInfo.FuncParams.get_Item(3);
+		return m_confInfo.FuncParams.get_Item(0);
 	}
 
 	private int _0024NT()
 	{
-		return m_confInfo.FuncParams.get_Item(4);
+		return m_confInfo.FuncParams.get_Item(1);
 	}
 
 	private int _0024oT()
 	{
-		return m_confInfo.FuncParams.get_Item(5);
+		return m_confInfo.FuncParams.get_Item(2);
 	}
 
 	private int _0024OT()
 	{
-		return m_confInfo.FuncParams.get_Item(6);
+		return m_confInfo.FuncParams.get_Item(3);
 	}
 
 	private int _0024pT()
 	{
+		return m_confInfo.FuncParams.get_Item(4);
+	}
+
+	private int _0024PT()
+	{
+		return m_confInfo.FuncParams.get_Item(5);
+	}
+
+	private int _0024qT()
+	{
+		return m_confInfo.FuncParams.get_Item(6);
+	}
+
+	private int _0024QT()
+	{
 		return m_confInfo.FuncParams.get_Item(7);
 	}
 
-	private bool _0024PT()
+	private bool _0024rT()
 	{
 		if (m_confInfo.FuncParams.Count > 8)
 		{

@@ -15,18 +15,18 @@ public sealed class PinBallSlotMachine : IReadOnlyPinBallSlotMachine, IRaffleCap
 
 	private ConfigDataPinballSlotMachineInfo ConfInfo { get; }
 
-	public PinBallSlotMachine(int _1, int _1, IEnumerable<PinBallPrizePool> _1)
+	public PinBallSlotMachine(int p1, int p2, IEnumerable<PinBallPrizePool> p3)
 	{
-		MachineId = _1;
-		PinBallPrizePools = new List<PinBallPrizePool>(_1);
-		AffiliatedActivityId = _1;
+		MachineId = p1;
+		PinBallPrizePools = new List<PinBallPrizePool>(p3);
+		AffiliatedActivityId = p2;
 		ConfInfo = ConfigDataLoader.Instance.GetConfigDataPinballSlotMachineInfo(MachineId);
 	}
 
-	public PinBallSlotMachine(int _1, int _1)
+	public PinBallSlotMachine(int p1, int p2)
 	{
-		MachineId = _1;
-		AffiliatedActivityId = _1;
+		MachineId = p1;
+		AffiliatedActivityId = p2;
 		List<PinBallPrizePool> list = new List<PinBallPrizePool>();
 		foreach (int item in ConfigDataLoader.Instance.GetAllPrizePoolConfIdsByPinBallConfId(MachineId))
 		{
@@ -46,14 +46,14 @@ public sealed class PinBallSlotMachine : IReadOnlyPinBallSlotMachine, IRaffleCap
 		return AffiliatedActivityId;
 	}
 
-	public int GetPrizePoolLeftPrizeCount(int _1)
+	public int GetPrizePoolLeftPrizeCount(int p1)
 	{
-		return PinBallPrizePools.Find((PinBallPrizePool pinBallPrizePool) => pinBallPrizePool.Id == _1)?.GetAllLeftPrizeIds().Count() ?? (-1);
+		return PinBallPrizePools.Find((PinBallPrizePool pinBallPrizePool) => pinBallPrizePool.Id == p1)?.GetAllLeftPrizeIds().Count() ?? (-1);
 	}
 
-	public IEnumerable<int> GetPrizePoolLeftPrizeIds(int _1)
+	public IEnumerable<int> GetPrizePoolLeftPrizeIds(int p1)
 	{
-		PinBallPrizePool pinBallPrizePool = PinBallPrizePools.Find((PinBallPrizePool pinBallPrizePool2) => pinBallPrizePool2.Id == _1);
+		PinBallPrizePool pinBallPrizePool = PinBallPrizePools.Find((PinBallPrizePool pinBallPrizePool2) => pinBallPrizePool2.Id == p1);
 		if (pinBallPrizePool == null)
 		{
 			return Enumerable.Empty<int>();
@@ -61,40 +61,40 @@ public sealed class PinBallSlotMachine : IReadOnlyPinBallSlotMachine, IRaffleCap
 		return pinBallPrizePool.GetLeftGrandPrizeIds().Concat(pinBallPrizePool.GetLeftNormalPrizeIds());
 	}
 
-	public bool CanDrawPinBallWithCountInPrizePool(int _1, int _1)
+	public bool CanDrawPinBallWithCountInPrizePool(int p1, int p2)
 	{
-		return GetPrizePoolLeftPrizeCount(_1) >= _1;
+		return GetPrizePoolLeftPrizeCount(p2) >= p1;
 	}
 
-	public IReadyOnlyPinBallPrizePool GetReadyOnlyPinBallPrizePoolById(int _1)
+	public IReadyOnlyPinBallPrizePool GetReadyOnlyPinBallPrizePoolById(int p1)
 	{
-		return PinBallPrizePools.Find((PinBallPrizePool pinBallPrizePool) => pinBallPrizePool.Id == _1);
+		return PinBallPrizePools.Find((PinBallPrizePool pinBallPrizePool) => pinBallPrizePool.Id == p1);
 	}
 
-	public bool IsPrizePoolOpen(DateTime _1, DateTime _1, int _1)
+	public bool IsPrizePoolOpen(DateTime p1, DateTime p2, int p3)
 	{
-		PinBallPrizePool pinBallPrizePool = PinBallPrizePools.Find((PinBallPrizePool pinBallPrizePool2) => pinBallPrizePool2.Id == _1);
+		PinBallPrizePool pinBallPrizePool = PinBallPrizePools.Find((PinBallPrizePool pinBallPrizePool2) => pinBallPrizePool2.Id == p3);
 		if (pinBallPrizePool == null)
 		{
 			return false;
 		}
-		return _1.AddSeconds(pinBallPrizePool.GetStartTimeOffset()) <= _1;
+		return p2.AddSeconds(pinBallPrizePool.GetStartTimeOffset()) <= p1;
 	}
 
-	public IEnumerable<ItemInfo> GetDrawWithCountNeedMaterials(int _1)
+	public IEnumerable<ItemInfo> GetDrawWithCountNeedMaterials(int p1)
 	{
 		int drawUnitCount = ConfigDataLoader.Instance.GetConfigDataPinballSlotMachineInfo(MachineId).SignalRaffleMaxCout;
 		foreach (ItemInfo material in ConfInfo.Materials)
 		{
 			ItemInfo itemInfo = material.Copy();
-			itemInfo.Count *= _1 / drawUnitCount;
+			itemInfo.Count *= p1 / drawUnitCount;
 			yield return itemInfo;
 		}
 	}
 
-	public bool IsPrizePoolUnlocked(int _1)
+	public bool IsPrizePoolUnlocked(int p1)
 	{
-		return GetAllUnlockedPrizePoolIds().Contains(_1);
+		return GetAllUnlockedPrizePoolIds().Contains(p1);
 	}
 
 	public IList<int> GetAllUnlockedPrizePoolIds()
@@ -105,7 +105,7 @@ public sealed class PinBallSlotMachine : IReadOnlyPinBallSlotMachine, IRaffleCap
 		{
 			if (prizePoolId != startPrizePoolId)
 			{
-				PinBallPrizePool pinBallPrizePool = PinBallPrizePools.Find((PinBallPrizePool pinBallPrizePool2) => pinBallPrizePool2.ConfInfo.NextPrizePoolId == prizePoolId);
+				PinBallPrizePool pinBallPrizePool = PinBallPrizePools.Find((PinBallPrizePool p1) => p1.ConfInfo.NextPrizePoolId == prizePoolId);
 				if (pinBallPrizePool != null && pinBallPrizePool.CanUnlockNextPrizePool())
 				{
 					list.Add(prizePoolId);
@@ -115,12 +115,12 @@ public sealed class PinBallSlotMachine : IReadOnlyPinBallSlotMachine, IRaffleCap
 		return list;
 	}
 
-	public void OnDrawWithCountCompleted(IDictionary<int, int> _1, IEnumerable<PrizeRecord> _1, int _1)
+	public void OnDrawWithCountCompleted(IDictionary<int, int> p1, IEnumerable<PrizeRecord> p2, int p3)
 	{
-		PinBallPrizePool pinBallPrizePool = PinBallPrizePools.Find((PinBallPrizePool pinBallPrizePool2) => pinBallPrizePool2.Id == _1);
+		PinBallPrizePool pinBallPrizePool = PinBallPrizePools.Find((PinBallPrizePool pinBallPrizePool2) => pinBallPrizePool2.Id == p3);
 		Dictionary<int, int> alreadyGetGrandPrizeIdAndCount = pinBallPrizePool.AlreadyGetGrandPrizeIdAndCount;
 		Dictionary<int, int> alreadyGetNormalPrizeIdAndCount = pinBallPrizePool.AlreadyGetNormalPrizeIdAndCount;
-		foreach (KeyValuePair<int, int> item in _1)
+		foreach (KeyValuePair<int, int> item in p1)
 		{
 			int key = item.Key;
 			int value = item.Value;
@@ -141,11 +141,11 @@ public sealed class PinBallSlotMachine : IReadOnlyPinBallSlotMachine, IRaffleCap
 				alreadyGetNormalPrizeIdAndCount.Add(key, value);
 			}
 		}
-		pinBallPrizePool.PrizeRecords.AddRange(_1);
+		pinBallPrizePool.PrizeRecords.AddRange(p2);
 	}
 
-	public IEnumerable<ItemInfo> DrawWithCount(int _1, Random _1, out IDictionary<int, int> _1, out IEnumerable<PrizeRecord> _1, DateTime _1, int _1)
+	public IEnumerable<ItemInfo> DrawWithCount(int p1, Random p2, out IDictionary<int, int> p3, out IEnumerable<PrizeRecord> p4, DateTime p5, int p6)
 	{
-		return PinBallPrizePools.Find((PinBallPrizePool pinBallPrizePool) => pinBallPrizePool.Id == _1).DrawWithCount(_1, _1, out _1, out _1, _1);
+		return PinBallPrizePools.Find((PinBallPrizePool pinBallPrizePool) => pinBallPrizePool.Id == p6).DrawWithCount(p1, p2, out p3, out p4, p5);
 	}
 }

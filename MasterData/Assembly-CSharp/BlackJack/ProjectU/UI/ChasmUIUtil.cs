@@ -17,7 +17,7 @@ public static class ChasmUIUtil
 
 	private static List<int> m_clientNodeIds = new List<int>();
 
-	public static void UpdateGlobalChasmInfo(Action<bool> _1 = null)
+	public static void UpdateGlobalChasmInfo(Action<bool> p1 = null)
 	{
 		GetGlobalEventOfChasmInfoNetwork getGlobalEventOfChasmInfoNetwork = new GetGlobalEventOfChasmInfoNetwork();
 		getGlobalEventOfChasmInfoNetwork.EventOnStop += (Task task) =>
@@ -27,51 +27,51 @@ public static class ChasmUIUtil
 			{
 				CommonUtility.ShowErrorCodeStringInfo(getGlobalEventOfChasmInfoNetwork2.Result);
 			}
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1(getGlobalEventOfChasmInfoNetwork2 != null && getGlobalEventOfChasmInfoNetwork2.Result == 0);
+				p1(getGlobalEventOfChasmInfoNetwork2 != null && getGlobalEventOfChasmInfoNetwork2.Result == 0);
 			}
 		};
 		getGlobalEventOfChasmInfoNetwork.Start();
 	}
 
-	public static IChasmNodeBase GetNodeInfo(int _1)
+	public static IChasmNodeBase GetNodeInfo(int p1)
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024wud() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024yvd() == null)
 		{
 			return null;
 		}
-		return projectUPlayerContext.GamePlayer._0024wud()._0024zhd(_1);
+		return projectUPlayerContext.GamePlayer._0024yvd()._0024bId(p1);
 	}
 
-	public static bool IsNodeComplete(int _1)
+	public static bool IsNodeComplete(int p1)
 	{
-		return GetNodeInfo(_1)?._0024Shd() ?? false;
+		return GetNodeInfo(p1)?._0024Uid() ?? false;
 	}
 
-	public static bool CanNodeGetReward(int _1, out int _1)
+	public static bool CanNodeGetReward(int p1, out int p2)
 	{
-		_1 = 7801;
+		p2 = 7801;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IChasmNodeBase nodeInfo = GetNodeInfo(_1);
-		if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || projectUPlayerContext.GamePlayer._0024wud() == null)
+		IChasmNodeBase nodeInfo = GetNodeInfo(p1);
+		if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || projectUPlayerContext.GamePlayer._0024yvd() == null)
 		{
 			return false;
 		}
-		if (nodeInfo == null || !nodeInfo._0024uhd())
+		if (nodeInfo == null || !nodeInfo._0024wid())
 		{
 			return false;
 		}
-		return projectUPlayerContext.GamePlayer._0024UND(projectUPlayerContext.GamePlayer._0024wud()._0024eHd(), _1, out _1);
+		return projectUPlayerContext.GamePlayer._0024WOD(projectUPlayerContext.GamePlayer._0024yvd()._0024gId(), p1, out p2);
 	}
 
 	public static ConfigDataItemInfo GetItemConfig()
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024wud() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024yvd() == null)
 		{
 			return null;
 		}
-		return ConfigDataLoader.Instance.GetConfigDataItemInfo(projectUPlayerContext.GamePlayer._0024wud()._0024BHd().ItemId);
+		return ConfigDataLoader.Instance.GetConfigDataItemInfo(projectUPlayerContext.GamePlayer._0024yvd()._0024DId().ItemId);
 	}
 
 	public static IGlobalEventOfChasm GetChasm()
@@ -80,65 +80,65 @@ public static class ChasmUIUtil
 		{
 			return null;
 		}
-		return projectUPlayerContext.GamePlayer._0024wud();
+		return projectUPlayerContext.GamePlayer._0024yvd();
 	}
 
-	public static ConfigDataChasmNodeInfo GetNodeConfig(ENChasmNodeType _1, int _1)
+	public static ConfigDataChasmNodeInfo GetNodeConfig(ENChasmNodeType p1, int p2)
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024wud() == null || _1 < 0)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024yvd() == null || p2 < 0)
 		{
 			return null;
 		}
-		int num = projectUPlayerContext.GamePlayer._0024wud()._0024eHd();
-		ConfigDataChasmClientInfo configDataChasmClientInfo = ConfigDataLoader.Instance.GetConfigDataChasmClientInfo(num);
+		int p3 = projectUPlayerContext.GamePlayer._0024yvd()._0024gId();
+		ConfigDataChasmClientInfo configDataChasmClientInfo = ConfigDataLoader.Instance.GetConfigDataChasmClientInfo(p3);
 		if (configDataChasmClientInfo == null)
 		{
 			return null;
 		}
-		int num2 = 0;
-		switch (_1)
+		int p4 = 0;
+		switch (p1)
 		{
 		case ENChasmNodeType.Boss:
-			num2 = ((configDataChasmClientInfo.BossNodes.Count > _1) ? configDataChasmClientInfo.BossNodes.get_Item(_1) : 0);
+			p4 = ((configDataChasmClientInfo.BossNodes.Count > p2) ? configDataChasmClientInfo.BossNodes.get_Item(p2) : 0);
 			break;
 		case ENChasmNodeType.Dot:
-			num2 = ((configDataChasmClientInfo.ProgressNodes.Count > _1) ? configDataChasmClientInfo.ProgressNodes.get_Item(_1) : 0);
+			p4 = ((configDataChasmClientInfo.ProgressNodes.Count > p2) ? configDataChasmClientInfo.ProgressNodes.get_Item(p2) : 0);
 			break;
 		case ENChasmNodeType.Information:
-			num2 = ((configDataChasmClientInfo.InformationNodes.Count > _1) ? configDataChasmClientInfo.InformationNodes.get_Item(_1) : 0);
+			p4 = ((configDataChasmClientInfo.InformationNodes.Count > p2) ? configDataChasmClientInfo.InformationNodes.get_Item(p2) : 0);
 			break;
 		case ENChasmNodeType.SubMap:
-			num2 = ((configDataChasmClientInfo.MapNodes.Count > _1) ? configDataChasmClientInfo.MapNodes.get_Item(_1) : 0);
+			p4 = ((configDataChasmClientInfo.MapNodes.Count > p2) ? configDataChasmClientInfo.MapNodes.get_Item(p2) : 0);
 			break;
 		}
-		return ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(num2);
+		return ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(p4);
 	}
 
-	public static string GetChasmNodeUnlockHint(ConfigDataChasmNodeInfo _1)
+	public static string GetChasmNodeUnlockHint(ConfigDataChasmNodeInfo p1)
 	{
 		IGlobalEventOfChasm chasm = GetChasm();
-		IChasmNodeBase nodeInfo = GetNodeInfo(_1?.ID ?? 0);
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) || chasm == null || _1 == null || _1.ChasmNodeOpenCond.Count <= 0)
+		IChasmNodeBase nodeInfo = GetNodeInfo(p1?.ID ?? 0);
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) || chasm == null || p1 == null || p1.ChasmNodeOpenCond.Count <= 0)
 		{
 			return string.Empty;
 		}
-		int num = ((_1.ChasmNodeOpenCond.Count > 0) ? _1.ChasmNodeOpenCond.get_Item(0).P1 : 0);
-		DateTime? dateTime = nodeInfo._0024Uhd();
+		int num = ((p1.ChasmNodeOpenCond.Count > 0) ? p1.ChasmNodeOpenCond.get_Item(0).P1 : 0);
+		DateTime? dateTime = nodeInfo._0024Wid();
 		DateTime dateTime2 = (dateTime.HasValue ? dateTime.Value : DateTime.MaxValue);
-		string text = ((num > 0 && num <= chasm._0024BHd().MaxPoint) ? string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmScoreUnlock), num * 100 / chasm._0024BHd().MaxPoint) : string.Empty);
-		return (nodeInfo != null && num > chasm._0024BHd().MaxPoint) ? string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString3(dateTime2 - projectUPlayerContext.GetCurrServerTime(), "00:00:00")) : text;
+		string text = ((num > 0 && num <= chasm._0024DId().MaxPoint) ? string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmScoreUnlock), num * 100 / chasm._0024DId().MaxPoint) : string.Empty);
+		return (nodeInfo != null && num > chasm._0024DId().MaxPoint) ? string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString3(dateTime2 - projectUPlayerContext.GetCurrServerTime(), "00:00:00")) : text;
 	}
 
 	public static bool IsOldRegionOpen()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		IGlobalEventOfChasm chasm = GetChasm();
-		DateTime dateTime = projectUPlayerContext?.GetCurrServerTime() ?? DateTime.Now;
+		DateTime p = projectUPlayerContext?.GetCurrServerTime() ?? DateTime.Now;
 		if (projectUPlayerContext == null || chasm == null)
 		{
 			return false;
 		}
-		return chasm._0024dHd(dateTime);
+		return chasm._0024fId(p);
 	}
 
 	public static DateTime OldRegionOpenTime()
@@ -146,7 +146,7 @@ public static class ChasmUIUtil
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		IGlobalEventOfChasm chasm = GetChasm();
 		DateTime dateTime = projectUPlayerContext?.GetCurrServerTime() ?? DateTime.Now;
-		DateTime? dateTime2 = ((chasm != null && projectUPlayerContext != null) ? chasm._0024DHd() : new DateTime?(dateTime));
+		DateTime? dateTime2 = ((chasm != null && projectUPlayerContext != null) ? chasm._0024FId() : new DateTime?(dateTime));
 		if (!dateTime2.HasValue)
 		{
 			return dateTime;
@@ -154,30 +154,30 @@ public static class ChasmUIUtil
 		return dateTime2.Value;
 	}
 
-	public static bool CanOpen(bool _1 = true)
+	public static bool CanOpen(bool p1 = true)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		if (projectUPlayerContext.GamePlayer._0024wud() == null)
+		if (projectUPlayerContext.GamePlayer._0024yvd() == null)
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(7801);
 			}
 			return false;
 		}
-		return !UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_Chasm, _1);
+		return !UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_Chasm, p1);
 	}
 
-	public static bool NeedPlayMapOpenEffect(int _1)
+	public static bool NeedPlayMapOpenEffect(int p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		return !projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_Chasm, _1);
+		return !projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_Chasm, p1);
 	}
 
 	public static bool NeedpPlayMapAllOpenEffect()
@@ -186,31 +186,31 @@ public static class ChasmUIUtil
 		{
 			return false;
 		}
-		return !projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_Chasm, -1);
+		return !projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_Chasm, -1);
 	}
 
-	public static void SetMapOpenEffectRedPoint(int _1, bool _1 = false)
+	public static void SetMapOpenEffectRedPoint(int p1, bool p2 = false)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null, GamePlayer: var gamePlayer })
 		{
-			gamePlayer._0024Xzd(GameFunctionType.GameFunctionType_Chasm, _1 ? (-1) : _1);
+			gamePlayer._0024ZaD(GameFunctionType.GameFunctionType_Chasm, p2 ? (-1) : p1);
 		}
 	}
 
-	public static bool NeedPlayDialogEffect(int _1)
+	public static bool NeedPlayDialogEffect(int p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		return !projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_Chasm, _1);
+		return !projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_Chasm, p1);
 	}
 
-	public static void SetDialogEffectRedPoint(int _1)
+	public static void SetDialogEffectRedPoint(int p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_Chasm, _1);
+			projectUPlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_Chasm, p1);
 		}
 	}
 
@@ -223,7 +223,7 @@ public static class ChasmUIUtil
 			return;
 		}
 		m_clientNodeIds.Clear();
-		ConfigDataChasmClientInfo configDataChasmClientInfo = ConfigDataLoader.Instance.GetConfigDataChasmClientInfo(chasm._0024eHd());
+		ConfigDataChasmClientInfo configDataChasmClientInfo = ConfigDataLoader.Instance.GetConfigDataChasmClientInfo(chasm._0024gId());
 		if (configDataChasmClientInfo == null)
 		{
 			return;
@@ -250,19 +250,19 @@ public static class ChasmUIUtil
 			}
 		}
 		int num = 0;
-		int  = 0;
+		int p = 0;
 		for (int i = 0; i < m_clientNodeIds.Count; i++)
 		{
-			if (CanNodeGetReward(m_clientNodeIds.get_Item(i), out ))
+			if (CanNodeGetReward(m_clientNodeIds.get_Item(i), out p))
 			{
 				num++;
 			}
 		}
-		int itemId = chasm._0024BHd().ItemId;
+		int itemId = chasm._0024DId().ItemId;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemId);
-		int num2 = projectUPlayerContext.GamePlayer._0024Qtd(itemId, configDataItemInfo?.ItemType ?? ItemType.ItemType_Item);
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CHASM_SUBITEM, num2);
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CHASM, num + num2);
+		int num2 = projectUPlayerContext.GamePlayer._0024Sud(itemId, configDataItemInfo?.ItemType ?? ItemType.ItemType_Item);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_CHASM_SUBITEM, num2);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_CHASM, num + num2);
 	}
 
 	private static void RegistGuildNewRedPointListener()
@@ -274,10 +274,10 @@ public static class ChasmUIUtil
 		}
 	}
 
-	private static void OnChasmNodeCompletedNtf(int _1, int _1, bool _1)
+	private static void OnChasmNodeCompletedNtf(int p1, int p2, bool p3)
 	{
 		_ = GameManager.Instance.PlayerContext;
-		if (CanOpen(_1: false) && CampMapTask.IsActive)
+		if (CanOpen(p1: false) && CampMapTask.IsActive)
 		{
 			UpdateRedPoint();
 		}

@@ -23,14 +23,14 @@ public class JiuRuProMapCollectionPageUICtrl : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_mapItemPrefab.AddPrefabController<JiuRuProMapCollectionItemUICtrl>();
-		m_mapItemPrefab.SetActiveSafely(_1: false);
+		m_mapItemPrefab.SetActiveSafely(p2: false);
 		m_mapItemPool.Setup(m_mapItemPrefab, m_mapParent);
 	}
 
-	public void UpdateMapItem(List<int> _1)
+	public void UpdateMapItem(List<int> p1)
 	{
 		m_mapItemPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(item);
 			if (!m_mapSet.Contains(configDataBattleSceneInfo.MinMap))

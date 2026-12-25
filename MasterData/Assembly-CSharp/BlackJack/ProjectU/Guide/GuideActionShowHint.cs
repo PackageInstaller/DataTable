@@ -14,7 +14,7 @@ public class GuideActionShowHint : GuideAction
 		float param3 = GetParam<float>(2);
 		int param4 = GetParam<int>(3);
 		Debug.Log($"StartGuide: ShowGuideHint {param}, ({param2}, {param3}), {param4}");
-		Singleton<EventManager>.Instance._0024WNb(EventID.GuideHintShow, param, new Vector3(param2, param3, 0f), param4);
+		Singleton<EventManager>.Instance._0024COb(EventID.GuideHintShow, param, new Vector3(param2, param3, 0f), param4);
 		End();
 	}
 }

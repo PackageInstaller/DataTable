@@ -2,8 +2,8 @@ namespace BlackJack.ProjectU.UI;
 
 public sealed class DadaiUITask : UITask
 {
-	public DadaiUITask(string _1)
-		: base(_1)
+	public DadaiUITask(string p1)
+		: base(p1)
 	{
 	}
 }

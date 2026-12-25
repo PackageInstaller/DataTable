@@ -10,33 +10,33 @@ public class DramaSceneOverlayOpen : DramaBase
 
 	private float m_duration;
 
-	public override bool TryGet(string _1, ref float _1)
+	public override bool TryGet(string p1, ref float p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "fadeInTime":
-			_1 = m_fadeInTime;
+			p2 = m_fadeInTime;
 			return true;
 		case "fadeInIntensity":
-			_1 = m_fadeInIntensity;
+			p2 = m_fadeInIntensity;
 			return true;
 		default:
-			return base.TryGet(_1, ref _1);
+			return base.TryGet(p1, ref p2);
 		}
 	}
 
-	public override void Set(string _1, float _1)
+	public override void Set(string p1, float p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "fadeInTime":
-			m_fadeInTime = _1;
+			m_fadeInTime = p2;
 			break;
 		case "fadeInIntensity":
-			m_fadeInIntensity = _1;
+			m_fadeInIntensity = p2;
 			break;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -50,9 +50,9 @@ public class DramaSceneOverlayOpen : DramaBase
 		Singleton<BattleSceneManager>.Instance.StartSceneOverlay(m_fadeInIntensity, m_fadeInTime, SceneOverlayType.Drama);
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
-		m_duration += _1;
+		m_duration += p1;
 		if (m_duration >= m_fadeInTime)
 		{
 			mbCheckEnd = true;

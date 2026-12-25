@@ -52,9 +52,9 @@ public class SixXuanXuRankTeamDamageHeroUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateView(CharSimpleInfo _1)
+	public void UpdateView(CharSimpleInfo p1)
 	{
-		m_charInfo = _1;
+		m_charInfo = p1;
 		bool flag = m_charInfo != null && m_charInfo.CharId > 0;
 		m_stateCtrl.SetToUIStateExtra(flag ? "Common" : "None");
 		if (flag)

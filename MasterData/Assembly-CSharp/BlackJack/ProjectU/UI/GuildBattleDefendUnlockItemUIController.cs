@@ -104,7 +104,7 @@ public class GuildBattleDefendUnlockItemUIController : UIControllerBase
 		{
 			m_heroIconList.Add(GameObjectInstanteUtil.Instantiate(m_heroIconItem, m_heroIconRoot3.transform).GetComponent<GuildBattleDefendHeroIconUIController>());
 		}
-		guildBattleDefendHeroIconUIController.gameObject.SetActiveSafely(_1: false);
+		guildBattleDefendHeroIconUIController.gameObject.SetActiveSafely(p2: false);
 		m_crystalList.Clear();
 		m_crystalList.Add(GameObjectUtility.AddControllerToGameObject<GuildBattleDefendCrystalUIController>(m_progressGroup1));
 		m_crystalList.Add(GameObjectUtility.AddControllerToGameObject<GuildBattleDefendCrystalUIController>(m_progressGroup2));
@@ -117,31 +117,31 @@ public class GuildBattleDefendUnlockItemUIController : UIControllerBase
 		m_playBackButton.AddClickListener(OnPlayButtonClick);
 	}
 
-	public void UpdateItem(int _1, ulong _1, GuildBattleDefFormationSimpleInfo _1, bool _1 = false)
+	public void UpdateItem(int p1, ulong p2, GuildBattleDefFormationSimpleInfo p3, bool p4 = false)
 	{
-		GuildBattleAttackIndexInfo guildBattleAttackIndexInfo = GuildBattleUtil.GetGuildBattleAttackIndexInfo(_1);
-		ConfigDataGuildBattleDefFormationIndexInfo configDataGuildBattleDefFormationIndexInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleDefFormationIndexInfo(_1);
-		m_guildId = _1;
-		m_isHighScore = configDataGuildBattleDefFormationIndexInfo != null && configDataGuildBattleDefFormationIndexInfo.Distance >= ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildBattleDefendHighScore);
-		m_isBreak = _1 < guildBattleAttackIndexInfo.AttackIdx;
-		m_isSelected = _1 == guildBattleAttackIndexInfo.AttackIdx;
+		GuildBattleAttackIndexInfo guildBattleAttackIndexInfo = GuildBattleUtil.GetGuildBattleAttackIndexInfo(p2);
+		ConfigDataGuildBattleDefFormationIndexInfo configDataGuildBattleDefFormationIndexInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleDefFormationIndexInfo(p1);
+		m_guildId = p2;
+		m_isHighScore = configDataGuildBattleDefFormationIndexInfo != null && configDataGuildBattleDefFormationIndexInfo.Distance >= ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_GuildBattleDefendHighScore);
+		m_isBreak = p1 < guildBattleAttackIndexInfo.AttackIdx;
+		m_isSelected = p1 == guildBattleAttackIndexInfo.AttackIdx;
 		m_canCheckFormation = guildBattleAttackIndexInfo.AttackTimes > 0;
 		m_challengeTime = guildBattleAttackIndexInfo.AttackTimes;
 		m_isFighting = !string.IsNullOrEmpty(guildBattleAttackIndexInfo.AttackUserId);
-		UpdateItemState(_1);
+		UpdateItemState(p4);
 		m_scoreText.text = ((configDataGuildBattleDefFormationIndexInfo != null) ? configDataGuildBattleDefFormationIndexInfo.Distance.ToString() : "0");
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChallengeTip));
-		stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeTip), "<color=#B1532FFF>{0}</color>");
+		stringBuilder.Append(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChallengeTip));
+		stringBuilder.AppendFormat(ConfigDataUtils._0024thb(StringTableId.StringTableId_TimeTip), "<color=#B1532FFF>{0}</color>");
 		m_challengeTimeText.text = string.Format(stringBuilder.ToString(), m_isSelected ? m_challengeTime.ToString() : "0");
-		m_playBackButton.SetActiveSafely(GuildBattleUtil.GetLastBattleReportId(_1) != 0L && !m_isBreak && !m_isFighting);
-		if (_1 != null)
+		m_playBackButton.SetActiveSafely(GuildBattleUtil.GetLastBattleReportId(p2) != 0L && !m_isBreak && !m_isFighting);
+		if (p3 != null)
 		{
 			for (int i = 0; i < m_heroIconList.Count; i++)
 			{
-				if (_1.CharacterIds.Count > i && _1.CharacterIds.get_Item(i) != 0)
+				if (p3.CharacterIds.Count > i && p3.CharacterIds.get_Item(i) != 0)
 				{
-					m_heroIconList.get_Item(i).UpdateHeroIcon(_1.CharacterIds.get_Item(i));
+					m_heroIconList.get_Item(i).UpdateHeroIcon(p3.CharacterIds.get_Item(i));
 				}
 				else
 				{
@@ -149,15 +149,15 @@ public class GuildBattleDefendUnlockItemUIController : UIControllerBase
 				}
 				if (m_isBreak)
 				{
-					m_heroIconList.get_Item(i).SetIconBlack(_1: true);
+					m_heroIconList.get_Item(i).SetIconBlack(p1: true);
 				}
-				else if (_1.Index != guildBattleAttackIndexInfo.AttackIdx)
+				else if (p3.Index != guildBattleAttackIndexInfo.AttackIdx)
 				{
-					m_heroIconList.get_Item(i).SetIconBlack(_1: false);
+					m_heroIconList.get_Item(i).SetIconBlack(p1: false);
 				}
-				else if (_1.CharacterIds.Count > i && m_canCheckFormation)
+				else if (p3.CharacterIds.Count > i && m_canCheckFormation)
 				{
-					m_heroIconList.get_Item(i).SetIconBlack(guildBattleAttackIndexInfo.AttackCharacterKilledSet.Contains(_1.CharacterIds.get_Item(i)));
+					m_heroIconList.get_Item(i).SetIconBlack(guildBattleAttackIndexInfo.AttackCharacterKilledSet.Contains(p3.CharacterIds.get_Item(i)));
 				}
 				else
 				{
@@ -168,15 +168,15 @@ public class GuildBattleDefendUnlockItemUIController : UIControllerBase
 			{
 				if (m_isBreak)
 				{
-					m_crystalList.get_Item(j).UpdateItem(0, _1: true);
+					m_crystalList.get_Item(j).UpdateItem(0, p2: true);
 				}
-				else if (_1.Index != guildBattleAttackIndexInfo.AttackIdx)
+				else if (p3.Index != guildBattleAttackIndexInfo.AttackIdx)
 				{
-					m_crystalList.get_Item(j).UpdateItem(0, _1: false);
+					m_crystalList.get_Item(j).UpdateItem(0, p2: false);
 				}
 				else if (j < guildBattleAttackIndexInfo.AttackCrystalLostHpPercentList.Count && m_canCheckFormation)
 				{
-					m_crystalList.get_Item(j).UpdateItem(guildBattleAttackIndexInfo.AttackCrystalLostHpPercentList.get_Item(j), _1: false);
+					m_crystalList.get_Item(j).UpdateItem(guildBattleAttackIndexInfo.AttackCrystalLostHpPercentList.get_Item(j), p2: false);
 				}
 				else
 				{
@@ -215,25 +215,25 @@ public class GuildBattleDefendUnlockItemUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateItemState(bool _1 = false)
+	private void UpdateItemState(bool p1 = false)
 	{
 		CommonUIStateController fightStateCtrl = m_fightStateCtrl;
-		string text;
+		string p2;
 		if (m_isBreak)
 		{
-			text = "None";
+			p2 = "None";
 		}
 		else if (m_isFighting)
 		{
-			text = "InBattle";
+			p2 = "InBattle";
 		}
 		else
 		{
-			text = ((m_challengeTime > 0) ? "Challenge" : "None");
+			p2 = ((m_challengeTime > 0) ? "Challenge" : "None");
 		}
-		fightStateCtrl.SetToUIStateExtra(text);
+		fightStateCtrl.SetToUIStateExtra(p2);
 		string arg = (m_isHighScore ? "HighScore" : "LowScore");
-		string arg2 = ((m_isBreak && !_1) ? "Break" : string.Empty);
+		string arg2 = ((m_isBreak && !p1) ? "Break" : string.Empty);
 		m_scoreStateCtrl.SetToUIStateExtra($"{arg}{arg2}");
 		m_selectStateCtrl.SetToUIStateExtra(m_isSelected ? "Selected" : "None");
 	}

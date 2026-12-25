@@ -3,9 +3,9 @@ using UnityEngine;
 
 public class RedPointComponetTest : RedPointComponent
 {
-	protected override void OnNotifyChangeNum(RedPointNode _1)
+	protected override void OnNotifyChangeNum(RedPointNode p1)
 	{
-		if (_1.PointNum > 0)
+		if (p1.PointNum > 0)
 		{
 			gameObject.GetComponent<Renderer>().material.color = Color.red;
 		}
@@ -13,6 +13,6 @@ public class RedPointComponetTest : RedPointComponent
 		{
 			gameObject.GetComponent<Renderer>().material.color = Color.white;
 		}
-		base.OnNotifyChangeNum(_1);
+		base.OnNotifyChangeNum(p1);
 	}
 }

@@ -40,7 +40,7 @@ public class ChasmBossInfoUIController : ChasmNodeBaseUIController
 			return;
 		}
 		IChasmNodeBase nodeInfo = ChasmUIUtil.GetNodeInfo((m_nodeConfig != null) ? m_nodeConfig.ID : 0);
-		if (nodeInfo == null || !nodeInfo._0024Shd())
+		if (nodeInfo == null || !nodeInfo._0024Uid())
 		{
 			m_tickTime = -3600f;
 			return;
@@ -71,7 +71,7 @@ public class ChasmBossInfoUIController : ChasmNodeBaseUIController
 	{
 		m_tickTime = 0f;
 		IChasmNodeBase nodeInfo = ChasmUIUtil.GetNodeInfo((m_nodeConfig != null) ? m_nodeConfig.ID : 0);
-		bool flag = nodeInfo?._0024Shd() ?? false;
+		bool flag = nodeInfo?._0024Uid() ?? false;
 		bool flag2 = ChasmUIUtil.IsOldRegionOpen();
 		string text;
 		if (flag2)
@@ -91,25 +91,25 @@ public class ChasmBossInfoUIController : ChasmNodeBaseUIController
 		DateTime dateTime2 = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) ? projectUPlayerContext.GetCurrServerTime() : DateTime.Now);
 		RepeatedField<int> nodeParam = m_nodeConfig.NodeParam;
 		int num = 0;
-		int  = 0;
+		int p = 0;
 		for (int i = 0; i < nodeParam.Count; i++)
 		{
 			IChasmNodeBase nodeInfo2 = ChasmUIUtil.GetNodeInfo(nodeParam.get_Item(i));
 			if (nodeInfo2 != null)
 			{
-				num = ((num <= 0 && ChasmUIUtil.CanNodeGetReward(nodeInfo2._0024shd(), out )) ? nodeInfo2._0024shd() : num);
+				num = ((num <= 0 && ChasmUIUtil.CanNodeGetReward(nodeInfo2._0024uid(), out p)) ? nodeInfo2._0024uid() : num);
 			}
 		}
 		m_ctrlState.SetToUIStateExtra((flag2 && num > 0) ? "CanGet" : text);
-		m_timeText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock2), UIUtility.TimeSpanToString3(dateTime - dateTime2, "00:00:00"));
+		m_timeText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmBossUnlock2), UIUtility.TimeSpanToString3(dateTime - dateTime2, "00:00:00"));
 		ConfigDataChasmNodeInfo configDataChasmNodeInfo = ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(num);
 		if (configDataChasmNodeInfo != null)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataChasmNodeInfo.DropId, out var _2);
-			if (_2 != null && _2.Count > 0)
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataChasmNodeInfo.DropId, out var p2);
+			if (p2 != null && p2.Count > 0)
 			{
-				m_rewardIcon.sprite = AssetUtility.GetSprite(_2.get_Item(0).ItemConfig.ItemIcon);
-				m_rewardNumTxt.text = _2.get_Item(0).m_count.ToString();
+				m_rewardIcon.sprite = AssetUtility.GetSprite(p2.get_Item(0).ItemConfig.ItemIcon);
+				m_rewardNumTxt.text = p2.get_Item(0).m_count.ToString();
 			}
 		}
 	}

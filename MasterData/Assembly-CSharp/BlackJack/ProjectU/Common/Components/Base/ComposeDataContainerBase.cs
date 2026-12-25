@@ -4,36 +4,36 @@ public class ComposeDataContainerBase : IComposeDataContainerBase
 {
 	protected ComposeDataSectionBase m_dsBase;
 
-	public void _0024JSc(ComposeDataSectionBase _1)
+	public void _0024DTc(ComposeDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public int _0024Swe()
+	public int _0024HXe()
 	{
 		return m_dsBase.m_energyConsumeCount4Wakan;
 	}
 
-	public void _0024twe(int _1)
+	public void _0024iXe(int p1)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			m_dsBase.m_energyConsumeCount4Wakan += _1;
-			m_dsBase._0024uGd();
+			m_dsBase.m_energyConsumeCount4Wakan += p1;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public int _0024Twe()
+	public int GetSelectedTimes()
 	{
 		return m_dsBase.m_selectTimes;
 	}
 
-	public void _0024uwe(int _1)
+	public void _0024jXe(int p1)
 	{
-		if (m_dsBase.m_selectTimes != _1)
+		if (m_dsBase.m_selectTimes != p1)
 		{
-			m_dsBase.m_selectTimes = _1;
-			m_dsBase._0024uGd();
+			m_dsBase.m_selectTimes = p1;
+			m_dsBase._0024wHd();
 		}
 	}
 }

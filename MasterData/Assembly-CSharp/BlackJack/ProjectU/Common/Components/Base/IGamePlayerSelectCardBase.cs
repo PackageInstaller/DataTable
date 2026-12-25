@@ -5,35 +5,35 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerSelectCardBase
 {
-	bool _0024VWD(int _1, bool _1, DateTime _1, out SelectCardCostTypeResult _1, out int _1);
+	bool _0024XXD(int p1, bool p2, DateTime p3, out SelectCardCostTypeResult p4, out int p5);
 
-	bool _0024wWD(int _1, IReadOnlyList<int> _1, out int _1);
+	bool _0024yXD(int p1, IReadOnlyList<int> p2, out int p3);
 
-	bool _0024WWD(int _1, out int _1);
+	bool _0024YXD(int p1, out int p2);
 
-	SelectCardCostTypeResult _0024xWD(int _1, bool _1, DateTime _1);
+	SelectCardCostTypeResult _0024zXD(int p1, bool p2, DateTime p3);
 
-	bool _0024XWD(int _1);
+	bool _0024ZXD(int p1);
 
-	void _0024yWD(int _1);
+	void _0024ayD(int p1);
 
-	DateTime _0024YWD(int _1);
+	DateTime _0024AyD(int p1);
 
-	DateTime _0024zWD(int _1);
+	DateTime _0024byD(int p1);
 
-	bool _0024ZWD(int _1);
+	bool _0024ByD(int p1);
 
-	bool _0024AxD(int _1, bool _1, int _1, int _1, out int _1);
+	bool _0024CyD(int p1, bool p2, int p3, int p4, out int p5);
 
-	int _0024bxD(int _1);
+	int _0024dyD(int p1);
 
-	int _0024BxD(int _1, int _1, int _1);
+	int _0024DyD(int p1, int p2, int p3);
 
-	void _0024cxD(int _1);
+	void _0024eyD(int p1);
 
-	void _0024CxD(int _1, int _1, int _1);
+	void _0024EyD(int p1, int p2, int p3);
 
-	CardPoolInfo _0024axD(int _1);
+	CardPoolInfo _0024cyD(int p1);
 
-	bool _0024dxD(int _1, out int _1);
+	bool _0024fyD(int p1, out int p2);
 }

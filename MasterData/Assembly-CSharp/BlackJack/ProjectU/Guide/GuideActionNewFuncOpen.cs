@@ -24,11 +24,11 @@ public class GuideActionNewFuncOpen : GuideAction
 		}
 	}
 
-	public static GameFunctionType GetFuncType(string _1)
+	public static GameFunctionType GetFuncType(string p1)
 	{
-		if (!m_typeMap.TryGetValue(_1, out var value))
+		if (!m_typeMap.TryGetValue(p1, out var value))
 		{
-			Debug.LogError("StartGuide: Type配置错误: " + _1);
+			Debug.LogError("StartGuide: Type配置错误: " + p1);
 			return GameFunctionType.GameFunctionType_None;
 		}
 		return value;

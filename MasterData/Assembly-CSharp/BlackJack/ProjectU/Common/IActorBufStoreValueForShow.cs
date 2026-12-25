@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IActorBufStoreValueForShow
 {
-	int _0024bMC();
+	int _0024YnC();
 }

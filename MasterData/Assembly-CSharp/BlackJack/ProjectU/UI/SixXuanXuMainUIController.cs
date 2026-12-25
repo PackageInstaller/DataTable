@@ -14,6 +14,9 @@ public class SixXuanXuMainUIController : UIControllerBase
 {
 	private readonly List<SixXuanXuMainRankSummaryItemUIController> m_rankSummaryCtrls = new List<SixXuanXuMainRankSummaryItemUIController>();
 
+	[AutoBind("./Detail/BottomGroup/EntryButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_entryButton;
+
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_mainStateCtrl;
 
@@ -89,94 +92,109 @@ public class SixXuanXuMainUIController : UIControllerBase
 		AddRankSummaryCtrl(m_rankItem3);
 	}
 
+	public void UpdateEntryButton(bool p1)
+	{
+		m_entryButton.SetActiveSafely(p1);
+	}
+
 	public override void Clear()
 	{
 		m_rankSummaryCtrls.Clear();
 		base.Clear();
 	}
 
-	public void UpdateEntryView(ConfigDataSixXuanXuEntryInfo _1)
+	public void UpdateEntryView(ConfigDataSixXuanXuEntryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			SetTitle(_1.Name);
-			m_taStateCtrl.SetToUIStateExtra(GetActorSignStateName(_1.ActorSign));
-			m_descText.SetTextSafely(_1.EffectDesc);
-			bool flag = SixXuanXuUtil.HasLimitedMission(_1);
+			SetTitle(p1.Name);
+			ActorSign p2 = ((p1.ActorSignList.Count > 0) ? p1.ActorSignList.get_Item(0) : ActorSign.ActorSign_None);
+			m_taStateCtrl.SetToUIStateExtra(GetActorSignStateName(p2));
+			m_descText.SetTextSafely(p1.EffectDesc);
+			bool flag = SixXuanXuUtil.HasLimitedMission(p1);
 			m_taskButton.SetActiveSafely(flag);
 			m_talismanTimeLimitTag.SetActiveSafely(flag);
 			m_taskTimeLimitTag.SetActiveSafely(flag);
-			UpdateTaskRedPoint(_1);
-			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(_1.ActivityId);
+			UpdateTaskRedPoint(p1);
+			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p1.ActivityId);
 			string text = ((activityInfo != null) ? OperateActivityUIUtil.GetTimeStr(activityInfo) : string.Empty);
 			m_activityTimeText.SetTextSafely(text);
 			m_activityTimeText.SetActiveSafely(flag && !string.IsNullOrEmpty(text));
-			m_rankRoot.SetActiveSafely(SixXuanXuUtil.IsChallengeLevelTimeUnlock(_1.ID));
+			m_rankRoot.SetActiveSafely(SixXuanXuUtil.IsChallengeLevelTimeUnlock(p1.ID));
 		}
 	}
 
-	public void UpdateTaskRedPoint(ConfigDataSixXuanXuEntryInfo _1)
+	public void UpdateTaskRedPoint(ConfigDataSixXuanXuEntryInfo p1)
 	{
-		bool flag = SixXuanXuUtil.HasLimitedMission(_1);
-		m_taskRedPoint.SetActiveSafely(flag && SixXuanXuUtil.HasMissionRedPoint(_1));
+		bool flag = SixXuanXuUtil.HasLimitedMission(p1);
+		m_taskRedPoint.SetActiveSafely(flag && SixXuanXuUtil.HasMissionRedPoint(p1));
 	}
 
-	public void UpdateRankSummary(IList<RankingListPlayerInfo> _1)
+	public void UpdateRankSummary(IList<RankingListPlayerInfo> p1)
 	{
 		for (int i = 0; i < m_rankSummaryCtrls.Count; i++)
 		{
-			SixXuanXuRankSummaryViewData sixXuanXuRankSummaryViewData = ((_1 != null && i < _1.Count) ? new SixXuanXuRankSummaryViewData
+			SixXuanXuRankSummaryViewData p2 = ((p1 != null && i < p1.Count) ? new SixXuanXuRankSummaryViewData
 			{
 				Rank = i + 1,
-				RankingInfo = _1.get_Item(i)
+				RankingInfo = p1.get_Item(i)
 			} : null);
-			m_rankSummaryCtrls.get_Item(i).UpdateView(sixXuanXuRankSummaryViewData);
+			m_rankSummaryCtrls.get_Item(i).UpdateView(p2);
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(int _1, bool _1)
+	public UIProcess GetShowOrCloseUIProcess(int p1, bool p2)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p2 ? "Show" : "Close", p3: false, p4: true);
 		UIPlayingEffectInfo uIPlayingEffectInfo2 = null;
-		if (_1 && SixXuanXuUtil.IsChallengeLevelTimeUnlock(_1))
+		if (p2 && SixXuanXuUtil.IsChallengeLevelTimeUnlock(p1))
 		{
-			uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_rankRootCtrl, "Show", false, true);
+			uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_rankRootCtrl, "Show", p3: false, p4: true);
 		}
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo, uIPlayingEffectInfo2);
 	}
 
-	private void AddRankSummaryCtrl(GameObject _1)
+	private void AddRankSummaryCtrl(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			SixXuanXuMainRankSummaryItemUIController item = GameObjectUtility.AddControllerToGameObject<SixXuanXuMainRankSummaryItemUIController>(_1);
+			SixXuanXuMainRankSummaryItemUIController item = GameObjectUtility.AddControllerToGameObject<SixXuanXuMainRankSummaryItemUIController>(p1);
 			m_rankSummaryCtrls.Add(item);
 		}
 	}
 
-	private static string GetActorSignStateName(ActorSign _1)
+	private static string GetActorSignStateName(ActorSign p1)
 	{
-		return _1 switch
+		switch (p1)
 		{
-			ActorSign.ActorSign_Fire => "Orange", 
-			ActorSign.ActorSign_Electricity => "Green", 
-			ActorSign.ActorSign_Light => "Yellow", 
-			ActorSign.ActorSign_Shadow => "Purple", 
-			ActorSign.ActorSign_Dusk => "Greyblue", 
-			_ => "Blue", 
-		};
+		case ActorSign.ActorSign_Fire:
+			return "Orange";
+		case ActorSign.ActorSign_Electricity:
+			return "Green";
+		case ActorSign.ActorSign_Light:
+			return "Yellow";
+		case ActorSign.ActorSign_Shadow:
+			return "Purple";
+		case ActorSign.ActorSign_God:
+		case ActorSign.ActorSign_Demon:
+			return "ShenMo";
+		case ActorSign.ActorSign_Dusk:
+			return "Greyblue";
+		default:
+			return "Blue";
+		}
 	}
 
-	private void SetTitle(string _1)
+	private void SetTitle(string p1)
 	{
-		SetTitleText(m_titleText0, _1, 0);
-		SetTitleText(m_titleText1, _1, 1);
-		SetTitleText(m_titleText2, _1, 2);
-		SetTitleText(m_titleText3, _1, 3);
+		SetTitleText(m_titleText0, p1, 0);
+		SetTitleText(m_titleText1, p1, 1);
+		SetTitleText(m_titleText2, p1, 2);
+		SetTitleText(m_titleText3, p1, 3);
 	}
 
-	private void SetTitleText(Text _1, string _1, int _1)
+	private void SetTitleText(Text p1, string p2, int p3)
 	{
-		_1.SetTextSafely((!string.IsNullOrEmpty(_1) && _1 < _1.Length) ? _1.get_Chars(_1).ToString() : string.Empty);
+		p1.SetTextSafely((!string.IsNullOrEmpty(p2) && p3 < p2.Length) ? p2.get_Chars(p3).ToString() : string.Empty);
 	}
 }

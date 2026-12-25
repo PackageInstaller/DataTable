@@ -4,25 +4,25 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorSkill4Char : IBattleActorSkill
 {
-	ActorSkillNormalAttackBase _0024QIC();
+	ActorSkillNormalAttackBase _0024MJC();
 
-	List<BattleGridInfo4Select> _0024rIC(Grid2D _1);
+	List<BattleGridInfo4Select> _0024nJC(Grid2D p1);
 
-	List<BattleGridInfo4Attack> _0024RIC(Grid2D _1);
+	List<BattleGridInfo4Attack> _0024NJC(Grid2D p1);
 
-	List<BattleGridInfo4Select> _0024sIC(Grid2D _1, ActorSkillBase _1);
+	List<BattleGridInfo4Select> _0024oJC(Grid2D p1, ActorSkillBase p2);
 
-	List<BattleGridInfo4Attack> _0024SIC(Grid2D _1, ActorSkillBase _1);
+	List<BattleGridInfo4Attack> _0024OJC(Grid2D p1, ActorSkillBase p2);
 
-	ActorSkillBase _0024VIC(int _1, ActorBufBase _1);
+	ActorSkillBase _0024RJC(int p1, ActorBufBase p2);
 
-	BattleActorChar _0024wIC(BattleActorBase _1);
+	BattleActorChar _0024sJC(BattleActorBase p1);
 
-	BattleActorChar _0024WIC(BattleActorBase _1, bool _1);
+	BattleActorChar _0024SJC(BattleActorBase p1, bool p2);
 
-	CooperateAttackInfo _0024xIC();
+	CooperateAttackInfo _0024tJC();
 
-	BattleActorChar _0024XIC(BattleActorChar _1, ActorSkillBase _1, out ActorBufCooperateBase _1);
+	BattleActorChar _0024TJC(BattleActorChar p1, ActorSkillBase p2, out ActorBufCooperateBase p3);
 
-	void _0024yIC(int _1);
+	void _0024uJC(int p1);
 }

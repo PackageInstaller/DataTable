@@ -33,34 +33,34 @@ public class WorldMapStageActorCharacterController : WorldMapStageActorBaseContr
 
 	public int CharId => m_charId;
 
-	public static WorldMapStageActorCharacterController CreateStageActor(int _1, Transform _1, WorldMapTaskBase _1, int _1 = 0, bool _1 = true)
+	public static WorldMapStageActorCharacterController CreateStageActor(int p1, Transform p2, WorldMapTaskBase p3, int p4 = 0, bool p5 = true)
 	{
-		int num = GameStaticVar.playerContext.GetSkinId(_1);
-		if (!_1)
+		int p6 = GameStaticVar.playerContext.GetSkinId(p1);
+		if (!p5)
 		{
-			num = _1;
+			p6 = p4;
 		}
-		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(_1, num, _1, _1: false);
+		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(p1, p6, p2, p4: false);
 		transform.name = transform.name.Replace("(Clone)", "");
 		WorldMapStageActorCharacterController worldMapStageActorCharacterController = GameObjectUtility.AddControllerToGameObject<WorldMapStageActorCharacterController>(transform.gameObject);
 		worldMapStageActorCharacterController.Initialize();
-		worldMapStageActorCharacterController.InitInfo(_1, _1, _1, _1, _1);
+		worldMapStageActorCharacterController.InitInfo(p1, p2, p3, p4, p5);
 		return worldMapStageActorCharacterController;
 	}
 
-	public static WorldMapStageActorCharacterController CreatePetActor(ConfigDataPetInfo _1, Transform _1, WorldMapTaskBase _1)
+	public static WorldMapStageActorCharacterController CreatePetActor(ConfigDataPetInfo p1, Transform p2, WorldMapTaskBase p3)
 	{
-		GameObject resource = Singleton<LoaderManager>.Instance.GetResource<GameObject>(_1.Mode);
+		GameObject resource = Singleton<LoaderManager>.Instance.GetResource<GameObject>(p1.Mode);
 		if (resource == null)
 		{
 			return null;
 		}
 		WorldMapStageActorCharacterController worldMapStageActorCharacterController = GameObjectUtility.AddControllerToGameObject<WorldMapStageActorCharacterController>(GameObjectInstanteUtil.Instantiate(resource));
-		worldMapStageActorCharacterController.transform.SetParent(_1, worldPositionStays: false);
+		worldMapStageActorCharacterController.transform.SetParent(p2, worldPositionStays: false);
 		worldMapStageActorCharacterController.transform.localPosition = Vector3.zero;
 		worldMapStageActorCharacterController.transform.localScale = Vector3.one;
 		worldMapStageActorCharacterController.Initialize();
-		worldMapStageActorCharacterController.InitPetInfo(_1);
+		worldMapStageActorCharacterController.InitPetInfo(p1);
 		return worldMapStageActorCharacterController;
 	}
 
@@ -85,50 +85,50 @@ public class WorldMapStageActorCharacterController : WorldMapStageActorBaseContr
 		return m_normalSceneActor;
 	}
 
-	public void InitPetInfo(ConfigDataPetInfo _1)
+	public void InitPetInfo(ConfigDataPetInfo p1)
 	{
-		if (_1.ModelScale > 0)
+		if (p1.ModelScale > 0)
 		{
-			transform.localScale = Vector3.one * _1.ModelScale / 100f;
+			transform.localScale = Vector3.one * p1.ModelScale / 100f;
 		}
-		if (_1.StageShowShadow)
+		if (p1.StageShowShadow)
 		{
 			CreateShadow();
 		}
 		gameObject.SetLayer(LayerMask.NameToLayer("WorldMapStage"));
 	}
 
-	public void InitInfo(int _1, Transform _1, WorldMapTaskBase _1, int _1, bool _1 = true)
+	public void InitInfo(int p1, Transform p2, WorldMapTaskBase p3, int p4, bool p5 = true)
 	{
-		m_charId = _1;
-		m_mapTaskBase = _1;
+		m_charId = p1;
+		m_mapTaskBase = p3;
 		m_normalSceneActor = gameObject.GetOrAddComponent<NormalSceneActor>();
-		StaticActor staticActor = m_playerContext.GamePlayer._0024qmD(m_charId) as StaticActor;
-		if ((staticActor != null) & _1)
+		StaticActor staticActor = m_playerContext.GamePlayer._0024snD(m_charId) as StaticActor;
+		if ((staticActor != null) & p5)
 		{
-			m_normalSceneActor.Initialize(m_charId, staticActor._0024RiC(), staticActor._0024NIC());
+			m_normalSceneActor.Initialize(m_charId, staticActor._0024NjC(), staticActor._0024JJC());
 		}
 		else
 		{
-			m_normalSceneActor.Initialize(m_charId, 0, _1);
+			m_normalSceneActor.Initialize(m_charId, 0, p4);
 		}
 		CreateShadow();
 		gameObject.transform.localPosition = Vector3.zero;
 		gameObject.transform.localRotation = Quaternion.identity;
-		UpdateSkin(staticActor, _1, _1);
+		UpdateSkin(staticActor, p4, p5);
 		gameObject.SetLayer(LayerMask.NameToLayer("WorldMapStage"));
 	}
 
-	private void UpdateSkin(StaticActor _1, int _1, bool _1 = true)
+	private void UpdateSkin(StaticActor p1, int p2, bool p3 = true)
 	{
 		int num = 0;
-		if ((_1 != null) & _1)
+		if ((p1 != null) & p3)
 		{
-			num = _1._0024NIC();
+			num = p1._0024JJC();
 		}
 		else
 		{
-			num = _1;
+			num = p2;
 			if (num == 0 && ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_charId) != null)
 			{
 				num = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_charId).CharacterShowId;
@@ -160,7 +160,7 @@ public class WorldMapStageActorCharacterController : WorldMapStageActorBaseContr
 		return gameObject;
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if (m_mapTaskBase != null)
 		{
@@ -168,9 +168,9 @@ public class WorldMapStageActorCharacterController : WorldMapStageActorBaseContr
 		}
 	}
 
-	public void SetScale(float _1)
+	public void SetScale(float p1)
 	{
-		gameObject.transform.localScale = new Vector3(_1, _1, _1);
+		gameObject.transform.localScale = new Vector3(p1, p1, p1);
 	}
 
 	private void FixedUpdate()
@@ -193,12 +193,12 @@ public class WorldMapStageActorCharacterController : WorldMapStageActorBaseContr
 		}
 	}
 
-	public void SetCombatIdleAnim(bool _1)
+	public void SetCombatIdleAnim(bool p1)
 	{
 		if ((bool)m_animator && m_animator.gameObject.activeInHierarchy)
 		{
 			m_animator.ResetTrigger("RunTrigger");
-			if (_1)
+			if (p1)
 			{
 				m_animator.SetTrigger("NormalIdleTrigger");
 			}
@@ -246,23 +246,23 @@ public class WorldMapStageActorCharacterController : WorldMapStageActorBaseContr
 		}
 	}
 
-	private void SetDirection(float _1)
+	private void SetDirection(float p1)
 	{
 		if (!(m_animator == null) && m_animator.gameObject.activeInHierarchy)
 		{
 			float num = m_animator.GetFloat("Direction");
 			StopAllCoroutines();
-			if (!(Mathf.Abs(_1 - num) < 0.0001f))
+			if (!(Mathf.Abs(p1 - num) < 0.0001f))
 			{
 				float num2 = 0.2f;
-				m_addvalue = (_1 - num) / (num2 / Time.deltaTime);
+				m_addvalue = (p1 - num) / (num2 / Time.deltaTime);
 				m_animator.SetFloat("Direction", num + m_addvalue);
 				m_isDir = true;
 			}
 		}
 	}
 
-	public void PlayStepSound(AnimationEvent _1)
+	public void PlayStepSound(AnimationEvent p1)
 	{
 	}
 }

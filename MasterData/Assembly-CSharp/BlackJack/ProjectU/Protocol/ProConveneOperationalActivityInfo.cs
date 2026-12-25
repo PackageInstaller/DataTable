@@ -61,12 +61,12 @@ public sealed class ProConveneOperationalActivityInfo : IMessage<ProConveneOpera
 	}
 
 	[DebuggerNonUserCode]
-	public ProConveneOperationalActivityInfo(ProConveneOperationalActivityInfo _1)
+	public ProConveneOperationalActivityInfo(ProConveneOperationalActivityInfo p1)
 		: this()
 	{
-		ReceiveRewardIndexes_ = _1.ReceiveRewardIndexes_;
-		PlayerContribution_ = _1.PlayerContribution_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ReceiveRewardIndexes_ = p1.ReceiveRewardIndexes_;
+		PlayerContribution_ = p1.PlayerContribution_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProConveneOperationalActivityInfo : IMessage<ProConveneOpera
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProConveneOperationalActivityInfo);
+		return Equals(p1 as ProConveneOperationalActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProConveneOperationalActivityInfo _1)
+	public bool Equals(ProConveneOperationalActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ReceiveRewardIndexes != _1.ReceiveRewardIndexes)
+		if (ReceiveRewardIndexes != p1.ReceiveRewardIndexes)
 		{
 			return false;
 		}
-		if (PlayerContribution != _1.PlayerContribution)
+		if (PlayerContribution != p1.PlayerContribution)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProConveneOperationalActivityInfo : IMessage<ProConveneOpera
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ReceiveRewardIndexes != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ReceiveRewardIndexes);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ReceiveRewardIndexes);
 		}
 		if (PlayerContribution != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(PlayerContribution);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(PlayerContribution);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProConveneOperationalActivityInfo : IMessage<ProConveneOpera
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProConveneOperationalActivityInfo _1)
+	public void MergeFrom(ProConveneOperationalActivityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ReceiveRewardIndexes != 0)
+			if (p1.ReceiveRewardIndexes != 0)
 			{
-				ReceiveRewardIndexes = _1.ReceiveRewardIndexes;
+				ReceiveRewardIndexes = p1.ReceiveRewardIndexes;
 			}
-			if (_1.PlayerContribution != 0)
+			if (p1.PlayerContribution != 0)
 			{
-				PlayerContribution = _1.PlayerContribution;
+				PlayerContribution = p1.PlayerContribution;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ReceiveRewardIndexes = _1.ReadInt32();
+				ReceiveRewardIndexes = p1.ReadInt32();
 				break;
 			case 16u:
-				PlayerContribution = _1.ReadInt32();
+				PlayerContribution = p1.ReadInt32();
 				break;
 			}
 		}

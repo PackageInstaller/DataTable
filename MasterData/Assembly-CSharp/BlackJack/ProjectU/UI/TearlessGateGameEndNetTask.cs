@@ -32,10 +32,10 @@ public sealed class TearlessGateGameEndNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendTearlessGateGameFinishReq();
 	}
 
-	private void OnTearlessGateGameFinishAck(int _1, TearlessGateFinishStatInfo _1)
+	private void OnTearlessGateGameFinishAck(int p1, TearlessGateFinishStatInfo p2)
 	{
-		Result = _1;
-		m_stateInfo = _1;
+		Result = p1;
+		m_stateInfo = p2;
 		OnTransactionComplete();
 	}
 }

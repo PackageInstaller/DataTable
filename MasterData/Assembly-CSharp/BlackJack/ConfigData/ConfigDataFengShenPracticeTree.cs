@@ -142,20 +142,20 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFengShenPracticeTree(ConfigDataFengShenPracticeTree _1)
+	public ConfigDataFengShenPracticeTree(ConfigDataFengShenPracticeTree p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharId_ = _1.CharId_;
-		RoundId_ = _1.RoundId_;
-		Line1Nodes_ = _1.Line1Nodes_.Clone();
-		Line2Nodes_ = _1.Line2Nodes_.Clone();
-		Line3Nodes_ = _1.Line3Nodes_.Clone();
-		Line4Nodes_ = _1.Line4Nodes_.Clone();
-		Line12Nodes_ = _1.Line12Nodes_.Clone();
-		Line34Nodes_ = _1.Line34Nodes_.Clone();
-		Line1234Nodes_ = _1.Line1234Nodes_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharId_ = p1.CharId_;
+		RoundId_ = p1.RoundId_;
+		Line1Nodes_ = p1.Line1Nodes_.Clone();
+		Line2Nodes_ = p1.Line2Nodes_.Clone();
+		Line3Nodes_ = p1.Line3Nodes_.Clone();
+		Line4Nodes_ = p1.Line4Nodes_.Clone();
+		Line12Nodes_ = p1.Line12Nodes_.Clone();
+		Line34Nodes_ = p1.Line34Nodes_.Clone();
+		Line1234Nodes_ = p1.Line1234Nodes_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -165,63 +165,63 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFengShenPracticeTree);
+		return Equals(p1 as ConfigDataFengShenPracticeTree);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFengShenPracticeTree _1)
+	public bool Equals(ConfigDataFengShenPracticeTree p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (RoundId != _1.RoundId)
+		if (RoundId != p1.RoundId)
 		{
 			return false;
 		}
-		if (!Line1Nodes_.Equals(_1.Line1Nodes_))
+		if (!Line1Nodes_.Equals(p1.Line1Nodes_))
 		{
 			return false;
 		}
-		if (!Line2Nodes_.Equals(_1.Line2Nodes_))
+		if (!Line2Nodes_.Equals(p1.Line2Nodes_))
 		{
 			return false;
 		}
-		if (!Line3Nodes_.Equals(_1.Line3Nodes_))
+		if (!Line3Nodes_.Equals(p1.Line3Nodes_))
 		{
 			return false;
 		}
-		if (!Line4Nodes_.Equals(_1.Line4Nodes_))
+		if (!Line4Nodes_.Equals(p1.Line4Nodes_))
 		{
 			return false;
 		}
-		if (!Line12Nodes_.Equals(_1.Line12Nodes_))
+		if (!Line12Nodes_.Equals(p1.Line12Nodes_))
 		{
 			return false;
 		}
-		if (!Line34Nodes_.Equals(_1.Line34Nodes_))
+		if (!Line34Nodes_.Equals(p1.Line34Nodes_))
 		{
 			return false;
 		}
-		if (!Line1234Nodes_.Equals(_1.Line1234Nodes_))
+		if (!Line1234Nodes_.Equals(p1.Line1234Nodes_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -261,33 +261,33 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharId);
 		}
 		if (RoundId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RoundId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RoundId);
 		}
-		Line1Nodes_.WriteTo(_1, _repeated_Line1Nodes_codec);
-		Line2Nodes_.WriteTo(_1, _repeated_Line2Nodes_codec);
-		Line3Nodes_.WriteTo(_1, _repeated_Line3Nodes_codec);
-		Line4Nodes_.WriteTo(_1, _repeated_Line4Nodes_codec);
-		Line12Nodes_.WriteTo(_1, _repeated_Line12Nodes_codec);
-		Line34Nodes_.WriteTo(_1, _repeated_Line34Nodes_codec);
-		Line1234Nodes_.WriteTo(_1, _repeated_Line1234Nodes_codec);
+		Line1Nodes_.WriteTo(p1, _repeated_Line1Nodes_codec);
+		Line2Nodes_.WriteTo(p1, _repeated_Line2Nodes_codec);
+		Line3Nodes_.WriteTo(p1, _repeated_Line3Nodes_codec);
+		Line4Nodes_.WriteTo(p1, _repeated_Line4Nodes_codec);
+		Line12Nodes_.WriteTo(p1, _repeated_Line12Nodes_codec);
+		Line34Nodes_.WriteTo(p1, _repeated_Line34Nodes_codec);
+		Line1234Nodes_.WriteTo(p1, _repeated_Line1234Nodes_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -322,28 +322,28 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFengShenPracticeTree _1)
+	public void MergeFrom(ConfigDataFengShenPracticeTree p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		if (_1.RoundId != 0)
+		if (p1.RoundId != 0)
 		{
-			RoundId = _1.RoundId;
+			RoundId = p1.RoundId;
 		}
 		if (Line1Nodes_ == CommonFields.DefaultFengShenPracticeTreeNodes)
 		{
 			Line1Nodes_ = CommonFields.TempFengShenPracticeTreeNodes;
-			Line1Nodes_.Add(_1.Line1Nodes_);
+			Line1Nodes_.Add(p1.Line1Nodes_);
 			if (Line1Nodes_.Count != 0)
 			{
 				CommonFields.TempFengShenPracticeTreeNodes = new RepeatedField<FengShenPracticeTreeNode>();
@@ -355,12 +355,12 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 		}
 		else
 		{
-			Line1Nodes_.Add(_1.Line1Nodes_);
+			Line1Nodes_.Add(p1.Line1Nodes_);
 		}
 		if (Line2Nodes_ == CommonFields.DefaultFengShenPracticeTreeNodes)
 		{
 			Line2Nodes_ = CommonFields.TempFengShenPracticeTreeNodes;
-			Line2Nodes_.Add(_1.Line2Nodes_);
+			Line2Nodes_.Add(p1.Line2Nodes_);
 			if (Line2Nodes_.Count != 0)
 			{
 				CommonFields.TempFengShenPracticeTreeNodes = new RepeatedField<FengShenPracticeTreeNode>();
@@ -372,12 +372,12 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 		}
 		else
 		{
-			Line2Nodes_.Add(_1.Line2Nodes_);
+			Line2Nodes_.Add(p1.Line2Nodes_);
 		}
 		if (Line3Nodes_ == CommonFields.DefaultFengShenPracticeTreeNodes)
 		{
 			Line3Nodes_ = CommonFields.TempFengShenPracticeTreeNodes;
-			Line3Nodes_.Add(_1.Line3Nodes_);
+			Line3Nodes_.Add(p1.Line3Nodes_);
 			if (Line3Nodes_.Count != 0)
 			{
 				CommonFields.TempFengShenPracticeTreeNodes = new RepeatedField<FengShenPracticeTreeNode>();
@@ -389,12 +389,12 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 		}
 		else
 		{
-			Line3Nodes_.Add(_1.Line3Nodes_);
+			Line3Nodes_.Add(p1.Line3Nodes_);
 		}
 		if (Line4Nodes_ == CommonFields.DefaultFengShenPracticeTreeNodes)
 		{
 			Line4Nodes_ = CommonFields.TempFengShenPracticeTreeNodes;
-			Line4Nodes_.Add(_1.Line4Nodes_);
+			Line4Nodes_.Add(p1.Line4Nodes_);
 			if (Line4Nodes_.Count != 0)
 			{
 				CommonFields.TempFengShenPracticeTreeNodes = new RepeatedField<FengShenPracticeTreeNode>();
@@ -406,12 +406,12 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 		}
 		else
 		{
-			Line4Nodes_.Add(_1.Line4Nodes_);
+			Line4Nodes_.Add(p1.Line4Nodes_);
 		}
 		if (Line12Nodes_ == CommonFields.DefaultFengShenPracticeTreeNodes)
 		{
 			Line12Nodes_ = CommonFields.TempFengShenPracticeTreeNodes;
-			Line12Nodes_.Add(_1.Line12Nodes_);
+			Line12Nodes_.Add(p1.Line12Nodes_);
 			if (Line12Nodes_.Count != 0)
 			{
 				CommonFields.TempFengShenPracticeTreeNodes = new RepeatedField<FengShenPracticeTreeNode>();
@@ -423,12 +423,12 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 		}
 		else
 		{
-			Line12Nodes_.Add(_1.Line12Nodes_);
+			Line12Nodes_.Add(p1.Line12Nodes_);
 		}
 		if (Line34Nodes_ == CommonFields.DefaultFengShenPracticeTreeNodes)
 		{
 			Line34Nodes_ = CommonFields.TempFengShenPracticeTreeNodes;
-			Line34Nodes_.Add(_1.Line34Nodes_);
+			Line34Nodes_.Add(p1.Line34Nodes_);
 			if (Line34Nodes_.Count != 0)
 			{
 				CommonFields.TempFengShenPracticeTreeNodes = new RepeatedField<FengShenPracticeTreeNode>();
@@ -440,12 +440,12 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 		}
 		else
 		{
-			Line34Nodes_.Add(_1.Line34Nodes_);
+			Line34Nodes_.Add(p1.Line34Nodes_);
 		}
 		if (Line1234Nodes_ == CommonFields.DefaultFengShenPracticeTreeNodes)
 		{
 			Line1234Nodes_ = CommonFields.TempFengShenPracticeTreeNodes;
-			Line1234Nodes_.Add(_1.Line1234Nodes_);
+			Line1234Nodes_.Add(p1.Line1234Nodes_);
 			if (Line1234Nodes_.Count != 0)
 			{
 				CommonFields.TempFengShenPracticeTreeNodes = new RepeatedField<FengShenPracticeTreeNode>();
@@ -457,36 +457,36 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 		}
 		else
 		{
-			Line1234Nodes_.Add(_1.Line1234Nodes_);
+			Line1234Nodes_.Add(p1.Line1234Nodes_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 32u:
-				RoundId = _1.ReadInt32();
+				RoundId = p1.ReadInt32();
 				break;
 			case 42u:
 				if (Line1Nodes_ == CommonFields.DefaultFengShenPracticeTreeNodes)
 				{
 					Line1Nodes_ = CommonFields.TempFengShenPracticeTreeNodes;
-					Line1Nodes_.AddEntriesFrom(_1, _repeated_Line1Nodes_codec);
+					Line1Nodes_.AddEntriesFrom(p1, _repeated_Line1Nodes_codec);
 					if (Line1Nodes_.Count != 0)
 					{
 						CommonFields.TempFengShenPracticeTreeNodes = new RepeatedField<FengShenPracticeTreeNode>();
@@ -498,14 +498,14 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 				}
 				else
 				{
-					Line1Nodes_.AddEntriesFrom(_1, _repeated_Line1Nodes_codec);
+					Line1Nodes_.AddEntriesFrom(p1, _repeated_Line1Nodes_codec);
 				}
 				break;
 			case 50u:
 				if (Line2Nodes_ == CommonFields.DefaultFengShenPracticeTreeNodes)
 				{
 					Line2Nodes_ = CommonFields.TempFengShenPracticeTreeNodes;
-					Line2Nodes_.AddEntriesFrom(_1, _repeated_Line2Nodes_codec);
+					Line2Nodes_.AddEntriesFrom(p1, _repeated_Line2Nodes_codec);
 					if (Line2Nodes_.Count != 0)
 					{
 						CommonFields.TempFengShenPracticeTreeNodes = new RepeatedField<FengShenPracticeTreeNode>();
@@ -517,14 +517,14 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 				}
 				else
 				{
-					Line2Nodes_.AddEntriesFrom(_1, _repeated_Line2Nodes_codec);
+					Line2Nodes_.AddEntriesFrom(p1, _repeated_Line2Nodes_codec);
 				}
 				break;
 			case 58u:
 				if (Line3Nodes_ == CommonFields.DefaultFengShenPracticeTreeNodes)
 				{
 					Line3Nodes_ = CommonFields.TempFengShenPracticeTreeNodes;
-					Line3Nodes_.AddEntriesFrom(_1, _repeated_Line3Nodes_codec);
+					Line3Nodes_.AddEntriesFrom(p1, _repeated_Line3Nodes_codec);
 					if (Line3Nodes_.Count != 0)
 					{
 						CommonFields.TempFengShenPracticeTreeNodes = new RepeatedField<FengShenPracticeTreeNode>();
@@ -536,14 +536,14 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 				}
 				else
 				{
-					Line3Nodes_.AddEntriesFrom(_1, _repeated_Line3Nodes_codec);
+					Line3Nodes_.AddEntriesFrom(p1, _repeated_Line3Nodes_codec);
 				}
 				break;
 			case 66u:
 				if (Line4Nodes_ == CommonFields.DefaultFengShenPracticeTreeNodes)
 				{
 					Line4Nodes_ = CommonFields.TempFengShenPracticeTreeNodes;
-					Line4Nodes_.AddEntriesFrom(_1, _repeated_Line4Nodes_codec);
+					Line4Nodes_.AddEntriesFrom(p1, _repeated_Line4Nodes_codec);
 					if (Line4Nodes_.Count != 0)
 					{
 						CommonFields.TempFengShenPracticeTreeNodes = new RepeatedField<FengShenPracticeTreeNode>();
@@ -555,14 +555,14 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 				}
 				else
 				{
-					Line4Nodes_.AddEntriesFrom(_1, _repeated_Line4Nodes_codec);
+					Line4Nodes_.AddEntriesFrom(p1, _repeated_Line4Nodes_codec);
 				}
 				break;
 			case 74u:
 				if (Line12Nodes_ == CommonFields.DefaultFengShenPracticeTreeNodes)
 				{
 					Line12Nodes_ = CommonFields.TempFengShenPracticeTreeNodes;
-					Line12Nodes_.AddEntriesFrom(_1, _repeated_Line12Nodes_codec);
+					Line12Nodes_.AddEntriesFrom(p1, _repeated_Line12Nodes_codec);
 					if (Line12Nodes_.Count != 0)
 					{
 						CommonFields.TempFengShenPracticeTreeNodes = new RepeatedField<FengShenPracticeTreeNode>();
@@ -574,14 +574,14 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 				}
 				else
 				{
-					Line12Nodes_.AddEntriesFrom(_1, _repeated_Line12Nodes_codec);
+					Line12Nodes_.AddEntriesFrom(p1, _repeated_Line12Nodes_codec);
 				}
 				break;
 			case 82u:
 				if (Line34Nodes_ == CommonFields.DefaultFengShenPracticeTreeNodes)
 				{
 					Line34Nodes_ = CommonFields.TempFengShenPracticeTreeNodes;
-					Line34Nodes_.AddEntriesFrom(_1, _repeated_Line34Nodes_codec);
+					Line34Nodes_.AddEntriesFrom(p1, _repeated_Line34Nodes_codec);
 					if (Line34Nodes_.Count != 0)
 					{
 						CommonFields.TempFengShenPracticeTreeNodes = new RepeatedField<FengShenPracticeTreeNode>();
@@ -593,14 +593,14 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 				}
 				else
 				{
-					Line34Nodes_.AddEntriesFrom(_1, _repeated_Line34Nodes_codec);
+					Line34Nodes_.AddEntriesFrom(p1, _repeated_Line34Nodes_codec);
 				}
 				break;
 			case 90u:
 				if (Line1234Nodes_ == CommonFields.DefaultFengShenPracticeTreeNodes)
 				{
 					Line1234Nodes_ = CommonFields.TempFengShenPracticeTreeNodes;
-					Line1234Nodes_.AddEntriesFrom(_1, _repeated_Line1234Nodes_codec);
+					Line1234Nodes_.AddEntriesFrom(p1, _repeated_Line1234Nodes_codec);
 					if (Line1234Nodes_.Count != 0)
 					{
 						CommonFields.TempFengShenPracticeTreeNodes = new RepeatedField<FengShenPracticeTreeNode>();
@@ -612,7 +612,7 @@ public sealed class ConfigDataFengShenPracticeTree : IMessage<ConfigDataFengShen
 				}
 				else
 				{
-					Line1234Nodes_.AddEntriesFrom(_1, _repeated_Line1234Nodes_codec);
+					Line1234Nodes_.AddEntriesFrom(p1, _repeated_Line1234Nodes_codec);
 				}
 				break;
 			}

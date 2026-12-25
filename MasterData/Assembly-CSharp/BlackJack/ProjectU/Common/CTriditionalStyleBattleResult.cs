@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class CTriditionalStyleBattleResult
 {
 	[CompilerGenerated]
-	private int _0024HBA;
+	private int _0024ZBA;
 
 	[CompilerGenerated]
-	private bool _0024iBA;
+	private bool _0024acA;
 
 	[CompilerGenerated]
-	private readonly List<BagItem> _0024IBA;
+	private readonly List<BagItem> _0024AcA;
 
 	[CompilerGenerated]
-	private BattleResultStatInfo _0024jBA;
+	private BattleResultStatInfo _0024bcA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024HBA;
+			return _0024ZBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HBA = value;
+			_0024ZBA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class CTriditionalStyleBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024iBA;
+			return _0024acA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iBA = value;
+			_0024acA = value;
 		}
 	}
 
@@ -50,7 +50,7 @@ public class CTriditionalStyleBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024IBA;
+			return _0024AcA;
 		}
 	}
 
@@ -59,17 +59,17 @@ public class CTriditionalStyleBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024jBA;
+			return _0024bcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jBA = value;
+			_0024bcA = value;
 		}
 	}
 
 	public CTriditionalStyleBattleResult()
 	{
-		_0024IBA = new List<BagItem>();
+		_0024AcA = new List<BagItem>();
 	}
 }

@@ -11,10 +11,10 @@ public class TearlessGateHandbookGetChapterProgressRewardReqNetTask : PeakArenaN
 
 	public List<BagItem> reward { get; private set; }
 
-	public TearlessGateHandbookGetChapterProgressRewardReqNetTask(int _1, int _1)
+	public TearlessGateHandbookGetChapterProgressRewardReqNetTask(int p1, int p2)
 	{
-		chapterId = _1;
-		progress = _1;
+		chapterId = p1;
+		progress = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -34,10 +34,10 @@ public class TearlessGateHandbookGetChapterProgressRewardReqNetTask : PeakArenaN
 		m_playerContext.EventOnTearlessGateHandbookChapterProgressRewardReceiveAck -= OnReqProgressRewardAck;
 	}
 
-	private void OnReqProgressRewardAck(int _1, int _1, int _1, List<BagItem> _1)
+	private void OnReqProgressRewardAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		Result = _1;
-		reward = _1;
+		Result = p1;
+		reward = p4;
 		OnTransactionComplete();
 	}
 }

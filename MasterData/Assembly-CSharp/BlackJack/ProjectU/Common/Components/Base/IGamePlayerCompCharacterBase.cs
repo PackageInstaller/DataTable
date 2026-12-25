@@ -5,33 +5,33 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompCharacterBase : IGamePlayerCharacterBase, IGamePlayerComp
 {
-	void _0024jnD(int _1, int _1);
+	void _0024loD(int p1, int p2);
 
-	void _0024JnD(int _1, int _1, int _1, int _1);
+	void _0024LoD(int p1, int p2, int p3, int p4);
 
-	void _0024knD(int _1, int _1, int _1);
+	void _0024moD(int p1, int p2, int p3);
 
-	void _0024KnD(int _1);
+	void _0024MoD(int p1);
 
-	void _0024smD(int _1, int _1, GameFunctionType _1);
+	void _0024unD(int p1, int p2, GameFunctionType p3);
 
-	bool _0024YmD(CharacterInfo _1, GameFunctionType _1);
+	bool _0024AND(CharacterInfo p1, GameFunctionType p2);
 
-	List<IStaticActor> _0024zmD(int _1);
+	List<IStaticActor> _0024bND(int p1);
 
-	int _0024ZmD(int _1);
+	int _0024BND(int p1);
 
-	bool _0024AMD(int _1, ConfigDataShenlinjindanInfo _1, out int _1);
+	bool _0024CND(int p1, ConfigDataShenlinjindanInfo p2, out int p3);
 
-	int _0024DND(int _1);
+	int _0024FOD(int p1);
 
-	int _0024eND(int _1);
+	int _0024gOD(int p1);
 
-	int _0024END();
+	int _0024GOD();
 
-	void _0024OMD(int _1, int _1, int _1);
+	void _0024QND(int p1, int p2, int p3);
 
-	void _0024PnD(int _1);
+	void _0024RoD(int p1);
 
-	void _0024qnD(int _1);
+	void _0024soD(int p1);
 }

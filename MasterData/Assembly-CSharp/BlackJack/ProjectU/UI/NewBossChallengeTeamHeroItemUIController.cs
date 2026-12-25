@@ -43,32 +43,32 @@ public class NewBossChallengeTeamHeroItemUIController : ScrollItemBaseUIControll
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateView(StaticActor _1, BossChallengeExLevelInfo _1)
+	public void UpdateView(StaticActor p1, BossChallengeExLevelInfo p2)
 	{
-		Actor = _1;
-		m_stateCtrl.SetToUIStateExtra((_1 != null) ? "Locking" : "Normal");
-		if (_1 != null)
+		Actor = p1;
+		m_stateCtrl.SetToUIStateExtra((p2 != null) ? "Locking" : "Normal");
+		if (p2 != null)
 		{
-			m_levelDifficultyTxt.SetTextSafely(_1.ConfExLevelInfo.LevelDifficulty.ToString());
-			m_lockTrans.SetActiveSafely(_1.State == BossChallengeExLevelSate.Cleared);
+			m_levelDifficultyTxt.SetTextSafely(p2.ConfExLevelInfo.LevelDifficulty.ToString());
+			m_lockTrans.SetActiveSafely(p2.State == BossChallengeExLevelSate.Cleared);
 		}
-		UIUtility.SetSmallHeadIcon(m_headIconImage, m_qualityImage, _1._0024MIC());
-		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-		m_levelValueText.text = _1._0024bFC().ToString();
-		List<int> list = _1._0024wJC();
-		if (_1._0024WJC() && list.Count > 0)
+		UIUtility.SetSmallHeadIcon(m_headIconImage, m_qualityImage, p1._0024IJC());
+		ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
+		m_levelValueText.text = p1._0024WgC().ToString();
+		List<int> list = p1._0024TKC();
+		if (p1._0024uKC() && list.Count > 0)
 		{
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(list.get_Item(0));
 			m_battleAssitIconImage.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
-			m_battleAssitIconImage.SetActiveSafely(_1: true);
+			m_battleAssitIconImage.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_battleAssitIconImage.SetActiveSafely(_1: false);
+			m_battleAssitIconImage.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void UpdateSelect(int _1)
+	public void UpdateSelect(int p1)
 	{
 	}
 }

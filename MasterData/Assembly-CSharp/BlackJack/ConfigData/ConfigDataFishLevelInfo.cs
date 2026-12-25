@@ -217,7 +217,7 @@ public sealed class ConfigDataFishLevelInfo : IMessage<ConfigDataFishLevelInfo>,
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFishLevelInfo()
@@ -225,22 +225,22 @@ public sealed class ConfigDataFishLevelInfo : IMessage<ConfigDataFishLevelInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFishLevelInfo(ConfigDataFishLevelInfo _1)
+	public ConfigDataFishLevelInfo(ConfigDataFishLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MapId_ = _1.MapId_;
-		ICON_ = _1.ICON_;
-		LockTime_ = _1.LockTime_;
-		PreLevelId_ = _1.PreLevelId_;
-		UnlockConditionList_ = _1.UnlockConditionList_.Clone();
-		LimitTime_ = _1.LimitTime_;
-		AimScore_ = _1.AimScore_;
-		FishScore_ = _1.FishScore_;
-		FishScoreTime_ = _1.FishScoreTime_;
-		FishList_ = _1.FishList_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MapId_ = p1.MapId_;
+		ICON_ = p1.ICON_;
+		LockTime_ = p1.LockTime_;
+		PreLevelId_ = p1.PreLevelId_;
+		UnlockConditionList_ = p1.UnlockConditionList_.Clone();
+		LimitTime_ = p1.LimitTime_;
+		AimScore_ = p1.AimScore_;
+		FishScore_ = p1.FishScore_;
+		FishScoreTime_ = p1.FishScoreTime_;
+		FishList_ = p1.FishList_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -250,71 +250,71 @@ public sealed class ConfigDataFishLevelInfo : IMessage<ConfigDataFishLevelInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFishLevelInfo);
+		return Equals(p1 as ConfigDataFishLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFishLevelInfo _1)
+	public bool Equals(ConfigDataFishLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MapId != _1.MapId)
+		if (MapId != p1.MapId)
 		{
 			return false;
 		}
-		if (ICON != _1.ICON)
+		if (ICON != p1.ICON)
 		{
 			return false;
 		}
-		if (LockTime != _1.LockTime)
+		if (LockTime != p1.LockTime)
 		{
 			return false;
 		}
-		if (PreLevelId != _1.PreLevelId)
+		if (PreLevelId != p1.PreLevelId)
 		{
 			return false;
 		}
-		if (!UnlockConditionList_.Equals(_1.UnlockConditionList_))
+		if (!UnlockConditionList_.Equals(p1.UnlockConditionList_))
 		{
 			return false;
 		}
-		if (LimitTime != _1.LimitTime)
+		if (LimitTime != p1.LimitTime)
 		{
 			return false;
 		}
-		if (AimScore != _1.AimScore)
+		if (AimScore != p1.AimScore)
 		{
 			return false;
 		}
-		if (FishScore != _1.FishScore)
+		if (FishScore != p1.FishScore)
 		{
 			return false;
 		}
-		if (FishScoreTime != _1.FishScoreTime)
+		if (FishScoreTime != p1.FishScoreTime)
 		{
 			return false;
 		}
-		if (!FishList_.Equals(_1.FishList_))
+		if (!FishList_.Equals(p1.FishList_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -377,63 +377,63 @@ public sealed class ConfigDataFishLevelInfo : IMessage<ConfigDataFishLevelInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MapId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MapId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MapId);
 		}
 		if (ICON.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(ICON);
+			p1.WriteRawTag(34);
+			p1.WriteString(ICON);
 		}
 		if (LockTime.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(LockTime);
+			p1.WriteRawTag(42);
+			p1.WriteString(LockTime);
 		}
 		if (PreLevelId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(PreLevelId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(PreLevelId);
 		}
-		UnlockConditionList_.WriteTo(_1, _repeated_UnlockConditionList_codec);
+		UnlockConditionList_.WriteTo(p1, _repeated_UnlockConditionList_codec);
 		if (LimitTime != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(LimitTime);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(LimitTime);
 		}
 		if (AimScore != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(AimScore);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(AimScore);
 		}
 		if (FishScore != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(FishScore);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(FishScore);
 		}
 		if (FishScoreTime != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(FishScoreTime);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(FishScoreTime);
 		}
-		FishList_.WriteTo(_1, _repeated_FishList_codec);
+		FishList_.WriteTo(p1, _repeated_FishList_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -491,36 +491,36 @@ public sealed class ConfigDataFishLevelInfo : IMessage<ConfigDataFishLevelInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFishLevelInfo _1)
+	public void MergeFrom(ConfigDataFishLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.MapId != 0)
+		if (p1.MapId != 0)
 		{
-			MapId = _1.MapId;
+			MapId = p1.MapId;
 		}
-		if (_1.ICON.Length != 0)
+		if (p1.ICON.Length != 0)
 		{
-			ICON = _1.ICON;
+			ICON = p1.ICON;
 		}
-		if (_1.LockTime.Length != 0)
+		if (p1.LockTime.Length != 0)
 		{
-			LockTime = _1.LockTime;
+			LockTime = p1.LockTime;
 		}
-		if (_1.PreLevelId != 0)
+		if (p1.PreLevelId != 0)
 		{
-			PreLevelId = _1.PreLevelId;
+			PreLevelId = p1.PreLevelId;
 		}
 		if (UnlockConditionList_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockConditionList_ = CommonFields.TempConditionInfos;
-			UnlockConditionList_.Add(_1.UnlockConditionList_);
+			UnlockConditionList_.Add(p1.UnlockConditionList_);
 			if (UnlockConditionList_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -532,28 +532,28 @@ public sealed class ConfigDataFishLevelInfo : IMessage<ConfigDataFishLevelInfo>,
 		}
 		else
 		{
-			UnlockConditionList_.Add(_1.UnlockConditionList_);
+			UnlockConditionList_.Add(p1.UnlockConditionList_);
 		}
-		if (_1.LimitTime != 0)
+		if (p1.LimitTime != 0)
 		{
-			LimitTime = _1.LimitTime;
+			LimitTime = p1.LimitTime;
 		}
-		if (_1.AimScore != 0)
+		if (p1.AimScore != 0)
 		{
-			AimScore = _1.AimScore;
+			AimScore = p1.AimScore;
 		}
-		if (_1.FishScore != 0)
+		if (p1.FishScore != 0)
 		{
-			FishScore = _1.FishScore;
+			FishScore = p1.FishScore;
 		}
-		if (_1.FishScoreTime != 0)
+		if (p1.FishScoreTime != 0)
 		{
-			FishScoreTime = _1.FishScoreTime;
+			FishScoreTime = p1.FishScoreTime;
 		}
 		if (FishList_ == CommonFields.DefaultInts)
 		{
 			FishList_ = CommonFields.TempInts;
-			FishList_.Add(_1.FishList_);
+			FishList_.Add(p1.FishList_);
 			if (FishList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -565,46 +565,46 @@ public sealed class ConfigDataFishLevelInfo : IMessage<ConfigDataFishLevelInfo>,
 		}
 		else
 		{
-			FishList_.Add(_1.FishList_);
+			FishList_.Add(p1.FishList_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MapId = _1.ReadInt32();
+				MapId = p1.ReadInt32();
 				break;
 			case 34u:
-				ICON = string.Intern(_1.ReadString());
+				ICON = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				LockTime = string.Intern(_1.ReadString());
+				LockTime = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				PreLevelId = _1.ReadInt32();
+				PreLevelId = p1.ReadInt32();
 				break;
 			case 58u:
 				if (UnlockConditionList_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockConditionList_ = CommonFields.TempConditionInfos;
-					UnlockConditionList_.AddEntriesFrom(_1, _repeated_UnlockConditionList_codec);
+					UnlockConditionList_.AddEntriesFrom(p1, _repeated_UnlockConditionList_codec);
 					if (UnlockConditionList_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -616,27 +616,27 @@ public sealed class ConfigDataFishLevelInfo : IMessage<ConfigDataFishLevelInfo>,
 				}
 				else
 				{
-					UnlockConditionList_.AddEntriesFrom(_1, _repeated_UnlockConditionList_codec);
+					UnlockConditionList_.AddEntriesFrom(p1, _repeated_UnlockConditionList_codec);
 				}
 				break;
 			case 64u:
-				LimitTime = _1.ReadInt32();
+				LimitTime = p1.ReadInt32();
 				break;
 			case 72u:
-				AimScore = _1.ReadInt32();
+				AimScore = p1.ReadInt32();
 				break;
 			case 80u:
-				FishScore = _1.ReadInt32();
+				FishScore = p1.ReadInt32();
 				break;
 			case 88u:
-				FishScoreTime = _1.ReadInt32();
+				FishScoreTime = p1.ReadInt32();
 				break;
 			case 96u:
 			case 98u:
 				if (FishList_ == CommonFields.DefaultInts)
 				{
 					FishList_ = CommonFields.TempInts;
-					FishList_.AddEntriesFrom(_1, _repeated_FishList_codec);
+					FishList_.AddEntriesFrom(p1, _repeated_FishList_codec);
 					if (FishList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -648,11 +648,11 @@ public sealed class ConfigDataFishLevelInfo : IMessage<ConfigDataFishLevelInfo>,
 				}
 				else
 				{
-					FishList_.AddEntriesFrom(_1, _repeated_FishList_codec);
+					FishList_.AddEntriesFrom(p1, _repeated_FishList_codec);
 				}
 				break;
 			case 106u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

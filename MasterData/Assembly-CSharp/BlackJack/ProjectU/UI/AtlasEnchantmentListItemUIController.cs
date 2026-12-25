@@ -32,17 +32,17 @@ public class AtlasEnchantmentListItemUIController : ScrollItemBaseUIController
 	{
 	}
 
-	public void RefreshView(ConfigDataEnchantmentScrollInfo _1)
+	public void RefreshView(ConfigDataEnchantmentScrollInfo p1)
 	{
-		m_enchantmentInfo = _1;
-		m_stateCtrl.SetToUIStateExtra(AtlasUtils.IsAtlasItemOpen(_1.ID) ? "Normal" : "Unavailable");
-		m_iconImage.sprite = AssetUtility.GetSprite(_1.Icon);
-		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		AtlasUtils.SetAtlasEnchantmentRareBg(m_qualityBgImage, _1.Rarity);
+		m_enchantmentInfo = p1;
+		m_stateCtrl.SetToUIStateExtra(AtlasUtils.IsAtlasItemOpen(p1.ID) ? "Normal" : "Unavailable");
+		m_iconImage.sprite = AssetUtility.GetSprite(p1.Icon);
+		m_nameText.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		AtlasUtils.SetAtlasEnchantmentRareBg(m_qualityBgImage, p1.Rarity);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 }

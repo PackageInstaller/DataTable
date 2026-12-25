@@ -75,7 +75,7 @@ public class YunShanHeroStatusUIController : UIControllerBase
 			{
 				return 0;
 			}
-			return m_sActor._0024MIC();
+			return m_sActor._0024IJC();
 		}
 	}
 
@@ -107,10 +107,10 @@ public class YunShanHeroStatusUIController : UIControllerBase
 		m_sActor = null;
 	}
 
-	public void RefreshView(int _1, IStaticActor _1)
+	public void RefreshView(int p1, IStaticActor p2)
 	{
-		m_entryId = _1;
-		m_sActor = _1;
+		m_entryId = p1;
+		m_sActor = p2;
 		RefreshProfession();
 		RefreshProperty();
 		RefreshTalent();
@@ -121,21 +121,21 @@ public class YunShanHeroStatusUIController : UIControllerBase
 	{
 		if (m_sActor != null)
 		{
-			m_levelTxt.text = m_sActor._0024bFC().ToString();
-			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_sActor._0024cFC());
+			m_levelTxt.text = m_sActor._0024WgC().ToString();
+			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_sActor._0024XgC());
 			m_propertyIcon.sprite = ((configDataActorSignInfo != null) ? AssetUtility.GetSprite(configDataActorSignInfo.RectIconPath) : null);
-			ConfigDataCareerShowInfo careerShowInfo = ConfigDataLoader.Instance.GetCareerShowInfo(m_sActor._0024eFC());
+			ConfigDataCareerShowInfo careerShowInfo = ConfigDataLoader.Instance.GetCareerShowInfo(m_sActor._0024ZgC());
 			if (careerShowInfo != null)
 			{
 				m_jobIcon.sprite = AssetUtility.GetSprite(careerShowInfo.CareerImg);
-				m_jobTxt.text = ConfigDataUtils._0024MGb(careerShowInfo.NameStrKey);
+				m_jobTxt.text = ConfigDataUtils._0024Shb(careerShowInfo.NameStrKey);
 			}
-			ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_sActor._0024Smd();
+			ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_sActor._0024Und();
 			if (configDataSkillRangeInfo != null)
 			{
-				m_attackTypeTxt.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
-				m_attackDistanceTxt.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
-				m_moveDistanceTxt.text = ((int)(long)m_sActor._0024WfC() / 1000).ToString();
+				m_attackTypeTxt.text = ConfigDataUtils._0024Shb(configDataSkillRangeInfo.AttackTypeNameStrKey);
+				m_attackDistanceTxt.text = ConfigDataUtils._0024Shb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
+				m_moveDistanceTxt.text = ((int)(long)m_sActor._0024sgC() / 1000).ToString();
 			}
 		}
 	}
@@ -178,12 +178,12 @@ public class YunShanHeroStatusUIController : UIControllerBase
 	{
 		if (m_sActor != null)
 		{
-			int num = m_sActor._0024YoC();
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(num);
+			int p = m_sActor._0024xpC();
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(p);
 			if (configDataPassiveSkillInfo != null)
 			{
 				m_talentIcon.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
-				m_talentNameTxt.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey);
+				m_talentNameTxt.text = ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.NameStrKey);
 				m_talentDescTxt.SetContentText(configDataPassiveSkillInfo.Desc);
 			}
 		}
@@ -197,7 +197,7 @@ public class YunShanHeroStatusUIController : UIControllerBase
 		}
 		int num = 0;
 		int num2 = 0;
-		foreach (int item in m_sActor._0024khC())
+		foreach (int item in m_sActor._0024giC())
 		{
 			if (num2 < m_skillCtrlArr.Length)
 			{
@@ -208,7 +208,7 @@ public class YunShanHeroStatusUIController : UIControllerBase
 			}
 			break;
 		}
-		foreach (int item2 in m_sActor._0024NhC())
+		foreach (int item2 in m_sActor._0024JiC())
 		{
 			if (num2 < m_skillCtrlArr.Length)
 			{
@@ -226,7 +226,7 @@ public class YunShanHeroStatusUIController : UIControllerBase
 		UIUtility.SetGameObjectChildrenActive(m_skillCostGroup, num);
 	}
 
-	private void OnSkillChangeBtnClick(UIControllerBase _1)
+	private void OnSkillChangeBtnClick(UIControllerBase p1)
 	{
 		if (EventOnSkillChangeClick != null)
 		{
@@ -234,49 +234,49 @@ public class YunShanHeroStatusUIController : UIControllerBase
 		}
 	}
 
-	private void OnTalentBtnClick(UIControllerBase _1)
+	private void OnTalentBtnClick(UIControllerBase p1)
 	{
 		if (m_sActor != null)
 		{
-			OnEventSkillClick(m_sActor._0024YoC(), SkillTypeEnum.PassiveSkill);
+			OnEventSkillClick(m_sActor._0024xpC(), SkillTypeEnum.PassiveSkill);
 		}
 	}
 
-	private void OnSkillClick(CharacterSkillItemUIController _1, IStaticActor _1)
+	private void OnSkillClick(CharacterSkillItemUIController p1, IStaticActor p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			OnEventSkillClick(_1.SkillId, _1.SkillType);
+			OnEventSkillClick(p1.SkillId, p1.SkillType);
 		}
 	}
 
-	private void OnEventSkillClick(int _1, SkillTypeEnum _1)
+	private void OnEventSkillClick(int p1, SkillTypeEnum p2)
 	{
-		if (_1 > 0 && EventOnShowSkillDesc != null)
+		if (p1 > 0 && EventOnShowSkillDesc != null)
 		{
-			EventOnShowSkillDesc(_1, _1);
+			EventOnShowSkillDesc(p1, p2);
 		}
 	}
 
-	private void OnEventTalentTextLinkClick(string _1, string _1)
+	private void OnEventTalentTextLinkClick(string p1, string p2)
 	{
 		int result2;
-		if (_1.Equals("skill"))
+		if (p1.Equals("skill"))
 		{
-			if (int.TryParse(_1, out var result) && EventOnShowSkillDesc != null)
+			if (int.TryParse(p2, out var result) && EventOnShowSkillDesc != null)
 			{
 				EventOnShowSkillDesc(result, SkillTypeEnum.PositiveSkill);
 			}
 		}
-		else if (_1.Equals("buff") && int.TryParse(_1, out result2) && EventOnBufLinkCb != null)
+		else if (p1.Equals("buff") && int.TryParse(p2, out result2) && EventOnBufLinkCb != null)
 		{
 			EventOnBufLinkCb(result2);
 		}
 	}
 
-	private void InitSkillCtrls(int _1)
+	private void InitSkillCtrls(int p1)
 	{
-		m_skillCtrlArr = new CharacterSkillItemUIController[_1];
+		m_skillCtrlArr = new CharacterSkillItemUIController[p1];
 		GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillItemResPath);
 		for (int i = 0; i < m_skillCtrlArr.Length; i++)
 		{

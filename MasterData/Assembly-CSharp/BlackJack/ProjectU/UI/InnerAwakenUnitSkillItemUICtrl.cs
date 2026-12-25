@@ -34,31 +34,31 @@ public class InnerAwakenUnitSkillItemUICtrl : UIControllerBase
 		m_clickBtn.OnClick.AddListener(OnClick);
 	}
 
-	public void ShowSkillItemInfo(int _1, SkillTypeEnum _1, SkillStatus _1 = SkillStatus.Learned, IStaticActor _1 = null)
+	public void ShowSkillItemInfo(int p1, SkillTypeEnum p2, SkillStatus p3 = SkillStatus.Learned, IStaticActor p4 = null)
 	{
-		m_skillId = _1;
-		m_skillType = _1;
-		SkillStatus = _1;
-		m_staticActor = _1;
-		if (_1 <= 0)
+		m_skillId = p1;
+		m_skillType = p2;
+		SkillStatus = p3;
+		m_staticActor = p4;
+		if (p1 <= 0)
 		{
-			m_mainStateCtrl.SetToUIStateExtra("None1", true);
+			m_mainStateCtrl.SetToUIStateExtra("None1", p2: true);
 		}
 		else
 		{
-			SetSelectActive(_1: false);
+			SetSelectActive(p1: false);
 		}
 	}
 
-	public void SetSelectActive(bool _1)
+	public void SetSelectActive(bool p1)
 	{
 		if (SkillStatus == SkillStatus.Locked)
 		{
-			m_mainStateCtrl.SetToUIStateExtra(_1 ? "LockSelect" : "Lock", true);
+			m_mainStateCtrl.SetToUIStateExtra(p1 ? "LockSelect" : "Lock", p2: true);
 		}
 		else
 		{
-			m_mainStateCtrl.SetToUIStateExtra(_1 ? "Select" : "UnSelect", true);
+			m_mainStateCtrl.SetToUIStateExtra(p1 ? "Select" : "UnSelect", p2: true);
 		}
 	}
 

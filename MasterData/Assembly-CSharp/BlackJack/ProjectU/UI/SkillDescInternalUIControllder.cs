@@ -74,15 +74,15 @@ public class SkillDescInternalUIControllder : UIControllerBase
 	[AutoBind("./CostSpendText", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_costSpendText;
 
-	public void ShowSkillDesc(int _1, SkillTypeEnum _1, bool _1 = false)
+	public void ShowSkillDesc(int p1, SkillTypeEnum p2, bool p3 = false)
 	{
-		m_skillId = _1;
-		m_skillType = _1;
-		SkillUIInfo skillUIInfo = new SkillUIInfo(_1, _1);
-		Text text = (ShowFormatSkillDesc(skillUIInfo, _1) ? null : m_skillDesc);
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, m_costGroup, m_nameText, text, null, m_costSpendText);
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, m_cdText, m_typeText, m_skillRangeText, m_skillSelectRangeText);
-		gameObject.SetActiveSafely(_1: true);
+		m_skillId = p1;
+		m_skillType = p2;
+		SkillUIInfo p4 = new SkillUIInfo(p1, p2);
+		Text p5 = (ShowFormatSkillDesc(p4, p3) ? null : m_skillDesc);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p4, m_costGroup, m_nameText, p5, null, m_costSpendText);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p4, m_cdText, m_typeText, m_skillRangeText, m_skillSelectRangeText);
+		gameObject.SetActiveSafely(p2: true);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -101,26 +101,26 @@ public class SkillDescInternalUIControllder : UIControllerBase
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("skill") && EventOnLinkCb != null)
+		if (p1.Equals("skill") && EventOnLinkCb != null)
 		{
-			EventOnLinkCb(_1);
+			EventOnLinkCb(p2);
 		}
-		else if (_1.Equals("buff") && EventOnBufLinkCb != null)
+		else if (p1.Equals("buff") && EventOnBufLinkCb != null)
 		{
-			EventOnBufLinkCb(_1);
+			EventOnBufLinkCb(p2);
 		}
 	}
 
-	private bool ShowFormatSkillDesc(SkillUIInfo _1, bool _1 = false)
+	private bool ShowFormatSkillDesc(SkillUIInfo p1, bool p2 = false)
 	{
-		if (m_descState == null || m_formatDescCtrl == null || _1 == null)
+		if (m_descState == null || m_formatDescCtrl == null || p1 == null)
 		{
 			return false;
 		}
-		bool flag = !((_1.m_skillType == SkillTypeEnum.PassiveSkill) & _1);
-		if (!m_formatDescCtrl.ShowFormatDesc(_1.m_desc, _1.m_skillType, flag))
+		bool p3 = !((p1.m_skillType == SkillTypeEnum.PassiveSkill) & p2);
+		if (!m_formatDescCtrl.ShowFormatDesc(p1.m_desc, p1.m_skillType, p3))
 		{
 			m_descState.SetToUIStateExtra("Normal");
 			return false;

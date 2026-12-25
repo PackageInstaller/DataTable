@@ -29,16 +29,16 @@ public class BattleResultPeakArenaStarUIController : UIControllerBase
 
 	private Action m_actionOnLevelDownEnd;
 
-	public void Init(int _1, Action _1, Action _1)
+	public void Init(int p1, Action p2, Action p3)
 	{
-		m_id = _1;
-		m_actionOnLevelUpEnd = _1;
-		m_actionOnLevelDownEnd = _1;
+		m_id = p1;
+		m_actionOnLevelUpEnd = p2;
+		m_actionOnLevelDownEnd = p3;
 	}
 
 	public void PlayLevelUp()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Gain", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Gain", p2: false, p3: true, (bool p1) =>
 		{
 			NotifyLevelUpEnd();
 		});
@@ -46,21 +46,21 @@ public class BattleResultPeakArenaStarUIController : UIControllerBase
 
 	public void PlayLevelDown()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Lost", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Lost", p2: false, p3: true, (bool p1) =>
 		{
 			NotifyLevelDownEnd();
 		});
 	}
 
-	public void SetShowState(bool _1, bool _1)
+	public void SetShowState(bool p1, bool p2)
 	{
-		m_bgObj.SetActiveSafely(_1);
-		m_levelUpFx.SetActiveSafely(_1: false);
-		m_loseFx.SetActiveSafely(_1: false);
-		if (_1)
+		m_bgObj.SetActiveSafely(p1);
+		m_levelUpFx.SetActiveSafely(p2: false);
+		m_loseFx.SetActiveSafely(p2: false);
+		if (p1)
 		{
 			m_starImg.color = new Color(m_starImg.color.r, m_starImg.color.g, m_starImg.color.b, 1f);
-			m_starImg.SetActiveSafely(_1);
+			m_starImg.SetActiveSafely(p2);
 		}
 	}
 

@@ -5,5 +5,5 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompBackFlowBase : IGamePlayerComp, IGamePlayerBackFlowBase
 {
-	List<int> _0024IhD(BackFlowBlessFunType _1);
+	List<int> _0024KiD(BackFlowBlessFunType p1);
 }

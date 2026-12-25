@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITask).Name)
+public class JiuRuCompanionUITask(string p1) : UITask(typeof(JiuRuCompanionUITask).Name)
 {
 	private static string ParamKey_CompLevelId = "CompLevelId";
 
@@ -66,16 +66,16 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static JiuRuCompanionUITask StartUITask(UIIntent _1, int _1 = 0, int _1 = 0, Action<bool> _1 = null)
+	public static JiuRuCompanionUITask StartUITask(UIIntent p1, int p2 = 0, int p3 = 0, Action<bool> p4 = null)
 	{
-		if (!JiuRuCompanionUtils.IsOpen(_1: true))
+		if (!JiuRuCompanionUtils.IsOpen(p1: true))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(JiuRuCompanionUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_CompLevelId, _1);
-		uIIntentReturnable.SetParam(ParamKey_EnterLevel, _1);
-		JiuRuCompanionUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as JiuRuCompanionUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(JiuRuCompanionUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_CompLevelId, p3);
+		uIIntentReturnable.SetParam(ParamKey_EnterLevel, p2);
+		JiuRuCompanionUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p4) as JiuRuCompanionUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start JiuRuCompanionUITask failed.");
@@ -84,25 +84,25 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -148,8 +148,8 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_gradeList.Clear();
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_JiuruCompanion);
-			m_activityId = iLBOperationalActivityBase._0024pIe();
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_JiuruCompanion);
+			m_activityId = iLBOperationalActivityBase._0024eke();
 			foreach (ConfigDataJiuruCompanionGradeInfo value in ConfigDataLoader.Instance.GetAllConfigDataJiuruCompanionGradeInfo().Values)
 			{
 				if (value.ActivityId == m_activityId)
@@ -168,12 +168,12 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 			m_levelList.Sort();
 			if (!m_levelList.Contains(m_level))
 			{
-				m_level = GameStaticVar.gamePlayer._0024oXd();
+				m_level = GameStaticVar.gamePlayer._0024qYd();
 			}
 			if (!m_levelList.Contains(m_level))
 			{
 				m_level = 0;
-				int num = GameStaticVar.gamePlayer._0024uiD();
+				int num = GameStaticVar.gamePlayer._0024wjD();
 				foreach (int level in m_levelList)
 				{
 					if (num >= level && m_level < level)
@@ -184,7 +184,7 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 			}
 		}
 		int num2 = -1;
-		foreach (JiuruCompanionEnterInfo value3 in GameStaticVar.gamePlayer._0024pXd().Values)
+		foreach (JiuruCompanionEnterInfo value3 in GameStaticVar.gamePlayer._0024rYd().Values)
 		{
 			if (num2 < value3.Grade)
 			{
@@ -215,9 +215,9 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 		m_mainCtrl.UpdatePanel(m_level, m_grade);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true), _1: true, (UIProcess uIProcess, bool flag) =>
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
-				if (flag)
+				if (p2)
 				{
 					OnPlayGradeUpEffect();
 				}
@@ -229,26 +229,26 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuCompanionUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask(Pause);
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuCompanionUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_JiuruCompanion);
 	}
 
-	private void OnResetButtonClick(UIControllerBase _1)
+	private void OnResetButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuCompanionUITask.OnResetButtonClick");
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(m_activityId);
-		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(m_activityId);
+		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024jke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
@@ -262,11 +262,11 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 		}, null);
 	}
 
-	private void OnEquipSeparatorBtnClick(UIControllerBase _1)
+	private void OnEquipSeparatorBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuCompanionUITask.OnEquipSeparatorBtnClick");
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(m_activityId);
-		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(m_activityId);
+		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024jke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
@@ -280,20 +280,20 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 		});
 	}
 
-	private void OnLevelTabItemClick(int _1)
+	private void OnLevelTabItemClick(int p1)
 	{
 		Debug.Log("JiuRuCompanionUITask.OnLevelTabItemClick");
-		if (_1 != m_level)
+		if (p1 != m_level)
 		{
-			m_level = _1;
+			m_level = p1;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnLevelItemClick(int _1)
+	private void OnLevelItemClick(int p1)
 	{
 		Debug.Log("JiuRuCompanionUITask.OnLevelItemClick");
-		if (GameStaticVar.gamePlayer._0024pXd().ContainsKey(_1))
+		if (GameStaticVar.gamePlayer._0024rYd().ContainsKey(p1))
 		{
 			return;
 		}
@@ -301,7 +301,7 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 		ConfigDataJiuruCompanionDifficultyInfo configDataJiuruCompanionDifficultyInfo = null;
 		foreach (ConfigDataJiuruCompanionLevelInfo value in ConfigDataLoader.Instance.GetAllConfigDataJiuruCompanionLevelInfo().Values)
 		{
-			if (value.EnterType == (JiuruCompanionEnterType)_1)
+			if (value.EnterType == (JiuruCompanionEnterType)p1)
 			{
 				ConfigDataJiuruCompanionDifficultyInfo configDataJiuruCompanionDifficultyInfo2 = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionDifficultyInfo(value.DifficultyId);
 				if (configDataJiuruCompanionDifficultyInfo2.Level == m_level && configDataJiuruCompanionDifficultyInfo2.GradeId == m_grade)
@@ -323,8 +323,8 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 				JiuRuCompanionLevelDescUITask.StartUITask(m_currIntent, targetLevelInfo.ID);
 			}
 		};
-		int num = GameStaticVar.gamePlayer._0024oXd();
-		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024pXd();
+		int num = GameStaticVar.gamePlayer._0024qYd();
+		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024rYd();
 		if ((dictionary.Count == 0 && configDataJiuruCompanionDifficultyInfo.Level != m_levelList.Last()) || (dictionary.Count > 0 && configDataJiuruCompanionDifficultyInfo.Level < num))
 		{
 			MessageBox.Show(StringTableId.StringTableId_JiuRuCompanionChangeLevelTip1, () =>
@@ -358,16 +358,16 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 		}
 	}
 
-	private void OnLevelSweep(int _1, int _1, List<BagItem> _1)
+	private void OnLevelSweep(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
 			return;
 		}
-		m_compLevelId = _1;
-		if (_1 != null && _1.Count > 0)
+		m_compLevelId = p2;
+		if (p3 != null && p3.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1, _1: false, () =>
+			ShowRewardUITask.StartUITask(p3, p2: false, () =>
 			{
 				StartUpdatePipeLine();
 			});
@@ -394,7 +394,7 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 		m_compLevelId = 0;
 	}
 
-	private void SendResetNetTask(Action _1)
+	private void SendResetNetTask(Action p1)
 	{
 		JiuRuCompanionResetNetTask jiuRuCompanionResetNetTask = new JiuRuCompanionResetNetTask();
 		jiuRuCompanionResetNetTask.EventOnStop += (Task task) =>
@@ -405,18 +405,18 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 				{
 					Debug.LogError("JiuRuCompanionResetNetTask.IsNetworkError");
 				}
-				else if (jiuRuCompanionResetNetTask2.Result == 0 && _1 != null)
+				else if (jiuRuCompanionResetNetTask2.Result == 0 && p1 != null)
 				{
-					_1();
+					p1();
 				}
 			}
 		};
 		jiuRuCompanionResetNetTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_compLevelId = uIIntentCustom.GetStructParam<int>(ParamKey_CompLevelId);
 			m_level = uIIntentCustom.GetStructParam<int>(ParamKey_EnterLevel);

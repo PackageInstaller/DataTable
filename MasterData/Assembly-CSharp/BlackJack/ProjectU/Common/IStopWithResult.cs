@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStopWithResult
 {
-	string _0024ysd();
+	string _0024aTd();
 }

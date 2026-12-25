@@ -77,30 +77,30 @@ public class ArenaEntryUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		m_leaveBtnClickObj.SetActiveSafely(_1: true);
-		m_topEffectObj.SetActiveSafely(_1: true);
-		m_normalEffectObj.SetActiveSafely(_1: true);
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		m_leaveBtnClickObj.SetActiveSafely(p2: true);
+		m_topEffectObj.SetActiveSafely(p2: true);
+		m_normalEffectObj.SetActiveSafely(p2: true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
 	public UIProcess GetTopArenaUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_selectStateCtrl, "SelectTop", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_selectStateCtrl, "SelectTop", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
 	public UIProcess GetVsBtnUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_selectStateCtrl, "SelectVS", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_selectStateCtrl, "SelectVS", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
 	public UIProcess GetNormalArenaUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_selectStateCtrl, "SelectNormal", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_selectStateCtrl, "SelectNormal", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
@@ -108,74 +108,74 @@ public class ArenaEntryUIController : UIControllerBase
 	{
 		ShowPVPLobbyEntry();
 		PeakArenaUtils.RefreshCountDownTagState(m_countDownTag);
-		int num = playerCtx.GamePlayer._0024OZD();
+		int num = playerCtx.GamePlayer._0024QAe();
 		if (m_topOpenTimeTxt != null && num > 0)
 		{
 			ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(num);
 			if (configDataPeakArenaSeasonInfo != null && configDataPeakArenaSeasonInfo.StartDate.Year > 1970 && playerCtx.GetCurrServerTime() < configDataPeakArenaSeasonInfo.FinishDate)
 			{
-				string text = string.Format(StringTableId.StringTableId_PeakArenaSeasonNumber.GetString(), UIUtility.GetChineseNumbers(configDataPeakArenaSeasonInfo.PlayOffSeasonNum));
-				m_seasonNumTxt.SetTextSafely(text);
-				string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
-				m_topOpenTimeTxt.text = configDataPeakArenaSeasonInfo.StartDate.ToString(text2) + " - " + configDataPeakArenaSeasonInfo.FinishDate.ToString(text2);
-				SetTopOpenTimeActive(_1: true);
+				string p = string.Format(StringTableId.StringTableId_PeakArenaSeasonNumber.GetString(), UIUtility.GetChineseNumbers(configDataPeakArenaSeasonInfo.PlayOffSeasonNum));
+				m_seasonNumTxt.SetTextSafely(p);
+				string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
+				m_topOpenTimeTxt.text = configDataPeakArenaSeasonInfo.StartDate.ToString(text) + " - " + configDataPeakArenaSeasonInfo.FinishDate.ToString(text);
+				SetTopOpenTimeActive(p1: true);
 				return;
 			}
 		}
 		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo2 = PeakArenaUtils.NextSeasonCfg();
 		if (m_topOpenTimeTxt != null && configDataPeakArenaSeasonInfo2 != null)
 		{
-			string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
-			m_topOpenTimeTxt.text = configDataPeakArenaSeasonInfo2.StartDate.ToString(text3) + " - " + configDataPeakArenaSeasonInfo2.FinishDate.ToString(text3);
-			SetTopOpenTimeActive(_1: true);
+			string text2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
+			m_topOpenTimeTxt.text = configDataPeakArenaSeasonInfo2.StartDate.ToString(text2) + " - " + configDataPeakArenaSeasonInfo2.FinishDate.ToString(text2);
+			SetTopOpenTimeActive(p1: true);
 		}
 		else
 		{
-			SetTopOpenTimeActive(_1: false);
+			SetTopOpenTimeActive(p1: false);
 		}
 	}
 
-	private void SetTopOpenTimeActive(bool _1)
+	private void SetTopOpenTimeActive(bool p1)
 	{
 		if ((bool)m_topOpenTimeObj)
 		{
 			for (int i = 0; i < m_topOpenTimeObj.transform.childCount; i++)
 			{
-				m_topOpenTimeObj.transform.GetChild(i).SetActiveSafely(_1);
+				m_topOpenTimeObj.transform.GetChild(i).SetActiveSafely(p1);
 			}
 		}
 	}
 
-	private void SetVsBtnOpenTimeActive(bool _1)
+	private void SetVsBtnOpenTimeActive(bool p1)
 	{
 		if ((bool)m_vsOpenTimeObj)
 		{
 			for (int i = 0; i < m_vsOpenTimeObj.transform.childCount; i++)
 			{
-				m_vsOpenTimeObj.transform.GetChild(i).SetActiveSafely(_1);
+				m_vsOpenTimeObj.transform.GetChild(i).SetActiveSafely(p1);
 			}
 		}
 	}
 
 	private void ShowPVPLobbyEntry()
 	{
-		if (!GameStaticVar.gamePlayer._0024BUD(GameFunctionType.GameFunctionType_PVPLobby))
+		if (!GameStaticVar.gamePlayer._0024DVD(GameFunctionType.GameFunctionType_PVPLobby))
 		{
 			m_vsBtnState.SetToUIStateExtra("Lock");
-			SetVsBtnOpenTimeActive(_1: false);
+			SetVsBtnOpenTimeActive(p1: false);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024LCe())
+		if (!GameStaticVar.gamePlayer._0024uDe())
 		{
 			m_vsBtnState.SetToUIStateExtra("ActivityClosed");
-			SetVsBtnOpenTimeActive(_1: false);
+			SetVsBtnOpenTimeActive(p1: false);
 			return;
 		}
 		m_vsBtnState.SetToUIStateExtra("Normal");
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024uYD(OperationalActivityType.OperationalActivityType_PVPLobby, ActivtyOpenLimitFlag.InOperation).FirstOrDefault();
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
-		m_vsEffectObj.SetActiveSafely(_1: true);
-		SetVsBtnOpenTimeActive(_1: true);
-		m_vsOpenTimeText.SetTextSafely(iLBOperationalActivityBase._0024RIe().ToString(text) + " - " + iLBOperationalActivityBase._0024sIe().ToString(text));
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024wZD(OperationalActivityType.OperationalActivityType_PVPLobby, ActivtyOpenLimitFlag.InOperation).FirstOrDefault();
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
+		m_vsEffectObj.SetActiveSafely(p2: true);
+		SetVsBtnOpenTimeActive(p1: true);
+		m_vsOpenTimeText.SetTextSafely(iLBOperationalActivityBase._0024Gke().ToString(text) + " - " + iLBOperationalActivityBase._0024hke().ToString(text));
 	}
 }

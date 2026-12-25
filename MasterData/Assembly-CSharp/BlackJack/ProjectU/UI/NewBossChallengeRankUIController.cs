@@ -35,9 +35,9 @@ public class NewBossChallengeRankUIController : CommonActivityRankUIController
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateButtonState(RankingListType _1)
+	public void UpdateButtonState(RankingListType p1)
 	{
-		if (_1 == RankingListType.RankingListType_BossChallengeExTotalScore)
+		if (p1 == RankingListType.RankingListType_BossChallengeExTotalScore)
 		{
 			m_rewardViewButtonStateCtrl.SetToUIStateExtra("Show");
 		}
@@ -47,33 +47,33 @@ public class NewBossChallengeRankUIController : CommonActivityRankUIController
 		}
 	}
 
-	protected override void OnPoolObjectCreated(string _1, GameObject _1)
+	protected override void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		base.OnPoolObjectCreated(_1, _1);
-		BossChallengeRankItemUIController component = _1.GetComponent<BossChallengeRankItemUIController>();
+		base.OnPoolObjectCreated(p1, p2);
+		BossChallengeRankItemUIController component = p2.GetComponent<BossChallengeRankItemUIController>();
 		component.Init();
 		component.EventOnSquadDetailButtonClick += OnSquadDetailButtonClick;
 	}
 
-	public override void UpdateOtherInfo(RankingListType _1)
+	public override void UpdateOtherInfo(RankingListType p1)
 	{
-		m_remindTextGroup.SetActiveSafely(_1 != RankingListType.RankingListType_BossChallengeExTotalScore);
+		m_remindTextGroup.SetActiveSafely(p1 != RankingListType.RankingListType_BossChallengeExTotalScore);
 		if (m_remindText != null)
 		{
-			m_remindText.text = ((_1 == RankingListType.RankingListType_CliqueChallengeEnergyAct) ? StringTableId.StringTableId_FaBaoRankTip6.GetString() : StringTableId.StringTableId_FaBaoRankTip5.GetString());
+			m_remindText.text = ((p1 == RankingListType.RankingListType_CliqueChallengeEnergyAct) ? StringTableId.StringTableId_FaBaoRankTip6.GetString() : StringTableId.StringTableId_FaBaoRankTip5.GetString());
 		}
 	}
 
-	protected override void OnUIItemNeedFill(UIControllerBase _1)
+	protected override void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		base.OnUIItemNeedFill(_1);
+		base.OnUIItemNeedFill(p1);
 	}
 
-	private void OnSquadDetailButtonClick(UserSummary _1)
+	private void OnSquadDetailButtonClick(UserSummary p1)
 	{
 		if (EventOnSquadDetailButtonClick != null)
 		{
-			EventOnSquadDetailButtonClick(_1);
+			EventOnSquadDetailButtonClick(p1);
 		}
 	}
 }

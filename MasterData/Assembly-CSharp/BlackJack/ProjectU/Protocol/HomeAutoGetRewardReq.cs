@@ -27,10 +27,10 @@ public sealed class HomeAutoGetRewardReq : IMessage<HomeAutoGetRewardReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public HomeAutoGetRewardReq(HomeAutoGetRewardReq _1)
+	public HomeAutoGetRewardReq(HomeAutoGetRewardReq p1)
 		: this()
 	{
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -40,23 +40,23 @@ public sealed class HomeAutoGetRewardReq : IMessage<HomeAutoGetRewardReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as HomeAutoGetRewardReq);
+		return Equals(p1 as HomeAutoGetRewardReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(HomeAutoGetRewardReq _1)
+	public bool Equals(HomeAutoGetRewardReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -77,11 +77,11 @@ public sealed class HomeAutoGetRewardReq : IMessage<HomeAutoGetRewardReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -97,20 +97,20 @@ public sealed class HomeAutoGetRewardReq : IMessage<HomeAutoGetRewardReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(HomeAutoGetRewardReq _1)
+	public void MergeFrom(HomeAutoGetRewardReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
-		while (_1.ReadTag() != 0)
+		while (p1.ReadTag() != 0)
 		{
-			_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+			_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 		}
 	}
 }

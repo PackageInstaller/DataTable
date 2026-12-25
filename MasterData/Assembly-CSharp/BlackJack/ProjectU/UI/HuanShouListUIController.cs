@@ -199,9 +199,9 @@ public class HuanShouListUIController : UIControllerBase
 	{
 		get
 		{
-			if (m_huanShouBaseInfo == null || m_huanShouBaseInfo.ID != HuanShouPrefabIns._0024qme())
+			if (m_huanShouBaseInfo == null || m_huanShouBaseInfo.ID != HuanShouPrefabIns._0024fNe())
 			{
-				m_huanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(HuanShouPrefabIns._0024qme());
+				m_huanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(HuanShouPrefabIns._0024fNe());
 				return m_huanShouBaseInfo;
 			}
 			return m_huanShouBaseInfo;
@@ -212,17 +212,17 @@ public class HuanShouListUIController : UIControllerBase
 
 	public event Action<SBSectHuanShouCrystalPlanInfo, int> EventOnplateClickl;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(HuanShouListUITask.E_HuanShouType _1, List<SBSectHuanShouPrefabInstance> _1, List<SBSectHuanShouCrystalPlanInfo> _1, int _1)
+	public void UpdatePanel(HuanShouListUITask.E_HuanShouType p1, List<SBSectHuanShouPrefabInstance> p2, List<SBSectHuanShouCrystalPlanInfo> p3, int p4)
 	{
-		m_uiType = _1;
-		m_prefabInstances = _1;
-		m_planInfos = _1;
-		ShowList(_1);
+		m_uiType = p1;
+		m_prefabInstances = p2;
+		m_planInfos = p3;
+		ShowList(p4);
 		UpdateRightInfo();
 		UpdateDetail();
 	}
@@ -236,9 +236,9 @@ public class HuanShouListUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_skillPool.Setup(m_skill1.gameObject, m_skillGroup);
-		m_skill1.SetActiveSafely(_1: false);
+		m_skill1.SetActiveSafely(p2: false);
 		m_pool.Setup(m_plan1.gameObject, m_content);
-		m_plan1.SetActiveSafely(_1: false);
+		m_plan1.SetActiveSafely(p2: false);
 		CreateSingCtrl(m_fire);
 		CreateSingCtrl(m_electric);
 		CreateSingCtrl(m_ice);
@@ -254,7 +254,7 @@ public class HuanShouListUIController : UIControllerBase
 		m_heroWrap.Init(m_staticHeroWrap);
 		m_heroWrap.actionOnClick = OnActorClick;
 		m_termPool.Setup(m_verb1, m_ciTiaocontent);
-		m_verb1.SetActiveSafely(_1: false);
+		m_verb1.SetActiveSafely(p2: false);
 		m_giftImage.onClick.AddListener(OnTalentCb);
 		m_explainButton.onClick.AddListener(() =>
 		{
@@ -262,31 +262,31 @@ public class HuanShouListUIController : UIControllerBase
 		});
 	}
 
-	private void ShowList(int _1)
+	private void ShowList(int p1)
 	{
 		m_pool.Deactive();
 		int num = 0;
 		int num2 = -1;
 		foreach (SBSectHuanShouPrefabInstance prefabInstance in m_prefabInstances)
 		{
-			bool _2 = false;
-			HuanShouListHeadItemUIController huanShouListHeadItemUIController = m_pool.Allocate(out _2);
+			bool p2 = false;
+			HuanShouListHeadItemUIController huanShouListHeadItemUIController = m_pool.Allocate(out p2);
 			huanShouListHeadItemUIController.ShowItem(prefabInstance, num, m_uiType);
-			if (_2)
+			if (p2)
 			{
 				huanShouListHeadItemUIController.EventOnClick += ItemCtrlOnEventOnClick;
 			}
 			if (prefabInstance != null)
 			{
-				if (_1 >= 0)
+				if (p1 >= 0)
 				{
-					if (_1 == prefabInstance._0024yhc() && prefabInstance._0024qme() != 0)
+					if (p1 == prefabInstance._0024mic() && prefabInstance._0024fNe() != 0)
 					{
 						num2 = num;
 						m_curItem = huanShouListHeadItemUIController;
 					}
 				}
-				else if (m_curItem == null && prefabInstance._0024qme() != 0)
+				else if (m_curItem == null && prefabInstance._0024fNe() != 0)
 				{
 					num2 = num;
 					m_curItem = huanShouListHeadItemUIController;
@@ -296,11 +296,11 @@ public class HuanShouListUIController : UIControllerBase
 		}
 		if (m_curItem == null)
 		{
-			m_curItem = m_pool.GetList().Find((HuanShouListHeadItemUIController huanShouListHeadItemUIController2) => huanShouListHeadItemUIController2.m_huanShouInfo != null && huanShouListHeadItemUIController2.m_huanShouInfo._0024qme() != 0);
+			m_curItem = m_pool.GetList().Find((HuanShouListHeadItemUIController huanShouListHeadItemUIController2) => huanShouListHeadItemUIController2.m_huanShouInfo != null && huanShouListHeadItemUIController2.m_huanShouInfo._0024fNe() != 0);
 		}
 		if (m_curItem != null)
 		{
-			m_curItem.SetSelect(_1: true);
+			m_curItem.SetSelect(p1: true);
 		}
 		if (num2 > 0)
 		{
@@ -309,20 +309,20 @@ public class HuanShouListUIController : UIControllerBase
 		m_amountText.text = m_prefabInstances.FindAll((SBSectHuanShouPrefabInstance sBSectHuanShouPrefabInstance) => sBSectHuanShouPrefabInstance != null).Count + "/" + m_prefabInstances.Count;
 	}
 
-	private void ItemCtrlOnEventOnClick(HuanShouListHeadItemUIController _1)
+	private void ItemCtrlOnEventOnClick(HuanShouListHeadItemUIController p1)
 	{
-		if (_1.m_huanShouInfo == null)
+		if (p1.m_huanShouInfo == null)
 		{
 			if (EventOnEmptyItemClick != null)
 			{
-				EventOnEmptyItemClick(_1.m_huanShouInfo, _1.m_index);
+				EventOnEmptyItemClick(p1.m_huanShouInfo, p1.m_index);
 			}
 		}
-		else if (!(_1 == m_curItem))
+		else if (!(p1 == m_curItem))
 		{
-			m_curItem.SetSelect(_1: false);
-			m_curItem = _1;
-			m_curItem.SetSelect(_1: true);
+			m_curItem.SetSelect(p1: false);
+			m_curItem = p1;
+			m_curItem.SetSelect(p1: true);
 			UpdateRightInfo();
 			UpdateDetail();
 		}
@@ -347,19 +347,19 @@ public class HuanShouListUIController : UIControllerBase
 			ActorSign.ActorSign_Shadow,
 			ActorSign.ActorSign_Dusk
 		};
-		foreach (ActorSign actorSign in array)
+		foreach (ActorSign p in array)
 		{
 			if (num < m_addProp.Count)
 			{
-				m_addProp.get_Item(num).ShowProp(actorSign, HuanShouPrefabIns._0024AMe(actorSign));
+				m_addProp.get_Item(num).ShowProp(p, HuanShouPrefabIns._0024PNe(p));
 				num++;
 			}
 		}
 	}
 
-	private void CreateSingCtrl(GameObject _1)
+	private void CreateSingCtrl(GameObject p1)
 	{
-		HuanShouPropSignItemUIController item = GameObjectUtility.AddControllerToGameObject<HuanShouPropSignItemUIController>(_1);
+		HuanShouPropSignItemUIController item = GameObjectUtility.AddControllerToGameObject<HuanShouPropSignItemUIController>(p1);
 		m_addProp.Add(item);
 	}
 
@@ -376,26 +376,26 @@ public class HuanShouListUIController : UIControllerBase
 		};
 		for (int i = 0; i < array.Length; i++)
 		{
-			PropertiesId propertiesId = array[i];
-			m_basicProp.get_Item(i).ShowProp(propertiesId, HuanShouPrefabIns);
+			PropertiesId p = array[i];
+			m_basicProp.get_Item(i).ShowProp(p, HuanShouPrefabIns);
 		}
 	}
 
 	private void ShowTerms()
 	{
 		m_termPool.Deactive();
-		HuanShouUtils.GetCombineTerms(HuanShouPrefabIns._0024bMe(), ref m_outTermLst);
+		HuanShouUtils.GetCombineTerms(HuanShouPrefabIns._0024qNe(), ref m_outTermLst);
 		foreach (Turple<int, int, int> item in m_outTermLst)
 		{
-			bool  = false;
-			m_termPool.Allocate(out ).ShowItem(item.Elem2, item.Elem3, null);
+			bool p = false;
+			m_termPool.Allocate(out p).ShowItem(item.Elem2, item.Elem3, null);
 		}
 		m_totalVocabularyGroup.SetToUIStateExtra((m_outTermLst.Count > 0) ? "Normal" : "None");
 	}
 
-	private void CreatePropCtrl(GameObject _1)
+	private void CreatePropCtrl(GameObject p1)
 	{
-		HuanShouPropItemUIController item = GameObjectUtility.AddControllerToGameObject<HuanShouPropItemUIController>(_1);
+		HuanShouPropItemUIController item = GameObjectUtility.AddControllerToGameObject<HuanShouPropItemUIController>(p1);
 		m_basicProp.Add(item);
 	}
 
@@ -421,9 +421,9 @@ public class HuanShouListUIController : UIControllerBase
 			{
 				break;
 			}
-			HuanShouSkillItemUIController huanShouSkillItemUIController = m_skillPool.Allocate(out var );
+			HuanShouSkillItemUIController huanShouSkillItemUIController = m_skillPool.Allocate(out var p);
 			huanShouSkillItemUIController.ShowSkill(initSkillId, SkillTypeEnum.PositiveSkill);
-			if ()
+			if (p)
 			{
 				huanShouSkillItemUIController.EventOnSkill += SkillItemCtrlOnEvent;
 			}
@@ -435,9 +435,9 @@ public class HuanShouListUIController : UIControllerBase
 			{
 				break;
 			}
-			HuanShouSkillItemUIController huanShouSkillItemUIController2 = m_skillPool.Allocate(out var _2);
+			HuanShouSkillItemUIController huanShouSkillItemUIController2 = m_skillPool.Allocate(out var p2);
 			huanShouSkillItemUIController2.ShowSkill(initPassiveSkillId, SkillTypeEnum.PassiveSkill);
-			if (_2)
+			if (p2)
 			{
 				huanShouSkillItemUIController2.EventOnSkill += SkillItemCtrlOnEvent;
 			}
@@ -448,12 +448,12 @@ public class HuanShouListUIController : UIControllerBase
 	private void OnTalentCb()
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(ConfHuanShouInfo.CharId);
-		HuanShouSkillUITask.StartUITask(null, configDataCharacterInfo.StarSkillIdList.get_Item(0), SkillTypeEnum.PassiveSkill, true);
+		HuanShouSkillUITask.StartUITask(null, configDataCharacterInfo.StarSkillIdList.get_Item(0), SkillTypeEnum.PassiveSkill, p4: true);
 	}
 
-	private void SkillItemCtrlOnEvent(int _1, SkillTypeEnum _1)
+	private void SkillItemCtrlOnEvent(int p1, SkillTypeEnum p2)
 	{
-		HuanShouSkillUITask.StartUITask(null, _1, _1);
+		HuanShouSkillUITask.StartUITask(null, p1, p2);
 	}
 
 	private void UpdateDetail()
@@ -475,9 +475,9 @@ public class HuanShouListUIController : UIControllerBase
 		}
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(charId);
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
-		m_nameText.text = HuanShouUtils.GetPrefabName(HuanShouPrefabIns._0024Pme(), HuanShouPrefabIns._0024yhc());
-		m_levelText.text = HuanShouPrefabIns._0024Sme().ToString();
-		List<SBSectHuanShouPrefabInstance> list = GameStaticVar.gamePlayer._0024Ude().FindAll((SBSectHuanShouPrefabInstance sBSectHuanShouPrefabInstance) => sBSectHuanShouPrefabInstance != null && sBSectHuanShouPrefabInstance._0024qme() != 0);
+		m_nameText.text = HuanShouUtils.GetPrefabName(HuanShouPrefabIns._0024ENe(), HuanShouPrefabIns._0024mic());
+		m_levelText.text = HuanShouPrefabIns._0024HNe().ToString();
+		List<SBSectHuanShouPrefabInstance> list = GameStaticVar.gamePlayer._0024dEe().FindAll((SBSectHuanShouPrefabInstance p1) => p1 != null && p1._0024fNe() != 0);
 		m_regroupButton.SetActiveSafely(list.Count > 1 && m_uiType == HuanShouListUITask.E_HuanShouType.List);
 		m_moveText.text = HuanShouPrefabIns.HuanShouMoveRange();
 		if (configDataCharacterShowInfo != null && !string.IsNullOrEmpty(configDataCharacterShowInfo.NameImgPrefab))
@@ -498,33 +498,33 @@ public class HuanShouListUIController : UIControllerBase
 			UnityEngine.Object.DestroyImmediate(m_plateCtrl.gameObject);
 			m_plateCtrl = null;
 		}
-		int num = HuanShouPrefabIns._0024rme();
-		int planIdx = HuanShouPrefabIns._0024Qme();
-		int num2 = m_planInfos.FindIndex((SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo2) => sBSectHuanShouCrystalPlanInfo2.PlanIdx == planIdx);
+		int num = HuanShouPrefabIns._0024gNe();
+		int planIdx = HuanShouPrefabIns._0024FNe();
+		int num2 = m_planInfos.FindIndex((SBSectHuanShouCrystalPlanInfo p1) => p1.PlanIdx == planIdx);
 		if (num == 0)
 		{
-			m_leftButton.SetActiveSafely(_1: false);
-			m_rightButton.SetActiveSafely(_1: false);
+			m_leftButton.SetActiveSafely(p2: false);
+			m_rightButton.SetActiveSafely(p2: false);
 			m_descriptionPanel.SetToUIStateExtra("None");
-			m_addGroup.SetActiveSafely(_1: true);
+			m_addGroup.SetActiveSafely(p2: true);
 			m_leftButton.SetActiveSafely(num2 > 0);
 			m_rightButton.SetActiveSafely(num2 < m_planInfos.Count - 1);
 			return;
 		}
 		m_descriptionPanel.SetToUIStateExtra("Normal");
-		m_addGroup.SetActiveSafely(_1: true);
+		m_addGroup.SetActiveSafely(p2: true);
 		m_leftButton.SetActiveSafely(num2 > 0);
 		m_rightButton.SetActiveSafely(num2 < m_planInfos.Count - 1);
 		ConfigDataSBSectHuanShouCrystalPlateInfo configDataSBSectHuanShouCrystalPlateInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(num);
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataSBSectHuanShouCrystalPlateInfo.Icon);
-		m_descText.text = (HuanShouPrefabIns._0024Yhc() ? configDataSBSectHuanShouCrystalPlateInfo.FeatureTermStr : configDataSBSectHuanShouCrystalPlateInfo.ActiveConditionStr);
+		m_descText.text = (HuanShouPrefabIns._0024Mic() ? configDataSBSectHuanShouCrystalPlateInfo.FeatureTermStr : configDataSBSectHuanShouCrystalPlateInfo.ActiveConditionStr);
 		if (m_plateCtrl == null)
 		{
 			m_plateCtrl = HuanShouPlateUIController.CreateItemIcon(m_plateDummy.transform, configDataSBSectHuanShouCrystalPlateInfo);
 			HuanShouPlateUIController plateCtrl = m_plateCtrl;
 			plateCtrl.EventOnClick = (Action<SBSectHuanShouCrystalPlanInfo, int>)Delegate.Combine(plateCtrl.EventOnClick, new Action<SBSectHuanShouCrystalPlanInfo, int>(OnPlateClick));
 		}
-		SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo = GameStaticVar.gamePlayer._0024ude().get_Item(planIdx);
+		SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo = GameStaticVar.gamePlayer._0024CEe().get_Item(planIdx);
 		m_plateCtrl.ShowView(sBSectHuanShouCrystalPlanInfo);
 		m_planNameText.text = HuanShouUtils.GetPlanName(sBSectHuanShouCrystalPlanInfo.Name, planIdx);
 		bool flag = HuanShouUtils.IsCrystalPlateActive(sBSectHuanShouCrystalPlanInfo);
@@ -532,15 +532,15 @@ public class HuanShouListUIController : UIControllerBase
 		m_buffGroup.SetToUIStateExtra(flag ? "Normal" : "Gray");
 	}
 
-	private void OnActorClick(FlatActorWrap _1)
+	private void OnActorClick(FlatActorWrap p1)
 	{
 	}
 
-	private void OnPlateClick(SBSectHuanShouCrystalPlanInfo _1, int _1)
+	private void OnPlateClick(SBSectHuanShouCrystalPlanInfo p1, int p2)
 	{
 		if (EventOnplateClickl != null)
 		{
-			EventOnplateClickl(_1, _1);
+			EventOnplateClickl(p1, p2);
 		}
 	}
 }

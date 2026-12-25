@@ -4,39 +4,39 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerBotGameBase
 {
-	int _0024RkD();
+	int _0024TlD();
 
-	List<CharSimplestInfo> _0024skD(List<int> _1);
+	List<CharSimplestInfo> _0024ulD(List<int> p1);
 
-	List<CharInstanceInfo> _0024SkD();
+	List<CharInstanceInfo> _0024UlD();
 
-	bool _0024tkD(List<int> _1, out int _1);
+	bool _0024vlD(List<int> p1, out int p2);
 
-	bool _0024TkD(List<int> _1, out int _1);
+	bool _0024VlD(List<int> p1, out int p2);
 
-	bool _0024ukD(int _1, bool _1, out int _1);
+	bool _0024wlD(int p1, bool p2, out int p3);
 
-	BotGameGSEntryInfo _0024UkD();
+	BotGameGSEntryInfo _0024WlD();
 
-	void _0024vkD(BotGameSeasonRedisInfo _1);
+	void _0024xlD(BotGameSeasonRedisInfo p1);
 
-	BotGameSeasonRedisInfo _0024VkD();
+	BotGameSeasonRedisInfo _0024XlD();
 
-	void _0024wkD(BotGameBottedInfo _1);
+	void _0024ylD(BotGameBottedInfo p1);
 
-	BotGameBottedInfo _0024WkD();
+	BotGameBottedInfo _0024YlD();
 
-	bool _0024xkD(int _1, out int _1);
+	bool _0024zlD(int p1, out int p2);
 
-	bool _0024XkD(out int _1);
+	bool _0024ZlD(out int p1);
 
-	bool _0024ykD(int _1, out int _1);
+	bool _0024aLD(int p1, out int p2);
 
-	bool _0024YkD(int _1, out int _1);
+	bool _0024ALD(int p1, out int p2);
 
-	bool _0024zkD(out int _1);
+	bool _0024bLD(out int p1);
 
-	void _0024ZkD(BotGameAidLogInfo _1);
+	void _0024BLD(BotGameAidLogInfo p1);
 
-	List<BotGameAidLogInfo> _0024aKD();
+	List<BotGameAidLogInfo> _0024cLD();
 }

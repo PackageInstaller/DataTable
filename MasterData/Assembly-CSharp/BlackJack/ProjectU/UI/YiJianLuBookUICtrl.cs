@@ -94,53 +94,53 @@ public class YiJianLuBookUICtrl : UIControllerBase
 		HideAllAchievementCards();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (_1 == "HeroCardPool")
+		if (p1 == "HeroCardPool")
 		{
-			ScrollItemBaseUIController component = _1.GetComponent<ScrollItemBaseUIController>();
-			YiJianLuBookHeroCard component2 = _1.GetComponent<YiJianLuBookHeroCard>();
+			ScrollItemBaseUIController component = p2.GetComponent<ScrollItemBaseUIController>();
+			YiJianLuBookHeroCard component2 = p2.GetComponent<YiJianLuBookHeroCard>();
 			component.Init(component2);
 			component.EventOnUIItemClick = OnHeroCardClick;
 			component.EventOnUIItemNeedFill = OnHeroCardNeedFill;
 		}
 	}
 
-	private void OnHeroCardClick(UIControllerBase _1)
+	private void OnHeroCardClick(UIControllerBase p1)
 	{
-		YiJianLuBookHeroCard arg = _1 as YiJianLuBookHeroCard;
-		ScrollItemBaseUIController component = _1.gameObject.GetComponent<ScrollItemBaseUIController>();
+		YiJianLuBookHeroCard arg = p1 as YiJianLuBookHeroCard;
+		ScrollItemBaseUIController component = p1.gameObject.GetComponent<ScrollItemBaseUIController>();
 		if (EventOnHeroCardClick != null)
 		{
 			EventOnHeroCardClick(arg, component);
 		}
 	}
 
-	private void OnHeroCardNeedFill(UIControllerBase _1)
+	private void OnHeroCardNeedFill(UIControllerBase p1)
 	{
-		YiJianLuBookHeroCard yiJianLuBookHeroCard = _1 as YiJianLuBookHeroCard;
-		yiJianLuBookHeroCard.Initlize("YiJianLuBookHeroCard", _1: true);
-		ScrollItemBaseUIController component = _1.gameObject.GetComponent<ScrollItemBaseUIController>();
+		YiJianLuBookHeroCard yiJianLuBookHeroCard = p1 as YiJianLuBookHeroCard;
+		yiJianLuBookHeroCard.Initlize("YiJianLuBookHeroCard", p2: true);
+		ScrollItemBaseUIController component = p1.gameObject.GetComponent<ScrollItemBaseUIController>();
 		if (EventOnHeroCardNeedFill != null)
 		{
 			EventOnHeroCardNeedFill(yiJianLuBookHeroCard, component);
 		}
 	}
 
-	public void ShowHeroCards(List<ConfigDataSwordCompetitionCharacterInfo> _1)
+	public void ShowHeroCards(List<ConfigDataSwordCompetitionCharacterInfo> p1)
 	{
-		int totalCount = _1?.Count ?? 0;
+		int totalCount = p1?.Count ?? 0;
 		m_loopScrollRectHeros.totalCount = totalCount;
 		m_loopScrollRectHeros.RefillCells();
 	}
 
-	public YiJianLuBookHeroCard FindHeroCardByIndex(int _1)
+	public YiJianLuBookHeroCard FindHeroCardByIndex(int p1)
 	{
 		m_activeHeroCards = m_loopScrollRectHeros.GetActiveGameObjectListInContext(m_activeHeroCards);
 		foreach (GameObject activeHeroCard in m_activeHeroCards)
 		{
 			ScrollItemBaseUIController component = activeHeroCard.GetComponent<ScrollItemBaseUIController>();
-			if (component != null && component.ItemIndex == _1)
+			if (component != null && component.ItemIndex == p1)
 			{
 				return activeHeroCard.GetComponent<YiJianLuBookHeroCard>();
 			}
@@ -148,14 +148,14 @@ public class YiJianLuBookUICtrl : UIControllerBase
 		return null;
 	}
 
-	public void SelectOneHeroCard(int _1)
+	public void SelectOneHeroCard(int p1)
 	{
 		m_activeHeroCards = m_loopScrollRectHeros.GetActiveGameObjectListInContext(m_activeHeroCards);
 		foreach (GameObject activeHeroCard in m_activeHeroCards)
 		{
 			ScrollItemBaseUIController component = activeHeroCard.GetComponent<ScrollItemBaseUIController>();
 			YiJianLuBookHeroCard component2 = activeHeroCard.GetComponent<YiJianLuBookHeroCard>();
-			bool selectState = component != null && component.ItemIndex == _1;
+			bool selectState = component != null && component.ItemIndex == p1;
 			if (component2 != null)
 			{
 				component2.SetSelectState(selectState);
@@ -163,62 +163,62 @@ public class YiJianLuBookUICtrl : UIControllerBase
 		}
 	}
 
-	public void ShowHeroDetails(ConfigDataSwordCompetitionCharacterInfo _1)
+	public void ShowHeroDetails(ConfigDataSwordCompetitionCharacterInfo p1)
 	{
-		m_txtHeroName.SetTextSafely(_1.GetLocName());
-		m_titleGroup.SetActiveSafely(_1: true);
-		m_txtDesc.SetTextSafely(_1.GetLocDesc());
-		m_scrollRectDesc.SetActiveSafely(_1: true);
+		m_txtHeroName.SetTextSafely(p1.GetLocName());
+		m_titleGroup.SetActiveSafely(p2: true);
+		m_txtDesc.SetTextSafely(p1.GetLocDesc());
+		m_scrollRectDesc.SetActiveSafely(p2: true);
 		m_scrollRectDesc.StopMovement();
 		m_scrollRectDesc.ScrollToTop();
-		m_imgHeroPreview.SetActiveSafely(_1: true);
-		m_imgHeroPreview.SetSpriteSafely(AssetUtility.GetSprite(_1.HeadImage));
+		m_imgHeroPreview.SetActiveSafely(p2: true);
+		m_imgHeroPreview.SetSpriteSafely(AssetUtility.GetSprite(p1.HeadImage));
 	}
 
 	public void HideHeroDetails()
 	{
 		m_txtHeroName.SetTextSafely(string.Empty);
-		m_titleGroup.SetActiveSafely(_1: false);
+		m_titleGroup.SetActiveSafely(p2: false);
 		m_txtDesc.SetTextSafely(string.Empty);
-		m_scrollRectDesc.SetActiveSafely(_1: false);
-		m_imgHeroPreview.SetActiveSafely(_1: false);
+		m_scrollRectDesc.SetActiveSafely(p2: false);
+		m_imgHeroPreview.SetActiveSafely(p2: false);
 		m_imgHeroPreview.SetSpriteSafely(null);
 	}
 
 	public YiJianLuBookAchievementCard CreateAchievementCard()
 	{
 		YiJianLuBookAchievementCard yiJianLuBookAchievementCard = GameObjectUtility.AddControllerToGameObject<YiJianLuBookAchievementCard>(GameObjectInstanteUtil.Instantiate(m_prefabAchievementCard, m_layoutAchievement.transform));
-		yiJianLuBookAchievementCard.Initlize("YiJianLuBookAchievementCard", _1: true);
+		yiJianLuBookAchievementCard.Initlize("YiJianLuBookAchievementCard", p2: true);
 		m_achievementCards.Add(yiJianLuBookAchievementCard);
 		return yiJianLuBookAchievementCard;
 	}
 
-	public void ShowAchievementCards(List<ILBGamePlayerProcessingMissionBase> _1, List<ConfigDataMissionInfo> _1, Action<UIControllerBase> _1, bool _1)
+	public void ShowAchievementCards(List<ILBGamePlayerProcessingMissionBase> p1, List<ConfigDataMissionInfo> p2, Action<UIControllerBase> p3, bool p4)
 	{
-		int num = _1?.Count ?? 0;
+		int num = p1?.Count ?? 0;
 		for (int i = 0; i < num; i++)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _1.get_Item(i);
+			ILBGamePlayerProcessingMissionBase p5 = p1.get_Item(i);
 			YiJianLuBookAchievementCard yiJianLuBookAchievementCard = (m_achievementCards.IsIndexValid(i) ? m_achievementCards.get_Item(i) : CreateAchievementCard());
-			yiJianLuBookAchievementCard.Inflate(iLBGamePlayerProcessingMissionBase);
-			yiJianLuBookAchievementCard.SetGetRewardButtonClickListener(_1);
-			yiJianLuBookAchievementCard.SetActive(_1: true);
+			yiJianLuBookAchievementCard.Inflate(p5);
+			yiJianLuBookAchievementCard.SetGetRewardButtonClickListener(p3);
+			yiJianLuBookAchievementCard.SetActive(p1: true);
 		}
-		int num2 = _1?.Count ?? 0;
+		int num2 = p2?.Count ?? 0;
 		for (int j = 0; j < num2; j++)
 		{
-			ConfigDataMissionInfo configDataMissionInfo = _1.get_Item(j);
+			ConfigDataMissionInfo p6 = p2.get_Item(j);
 			int num3 = num + j;
 			YiJianLuBookAchievementCard yiJianLuBookAchievementCard2 = (m_achievementCards.IsIndexValid(num3) ? m_achievementCards.get_Item(num3) : CreateAchievementCard());
-			yiJianLuBookAchievementCard2.Inflate(configDataMissionInfo);
-			yiJianLuBookAchievementCard2.SetGetRewardButtonClickListener(_1);
-			yiJianLuBookAchievementCard2.SetActive(_1: true);
+			yiJianLuBookAchievementCard2.Inflate(p6);
+			yiJianLuBookAchievementCard2.SetGetRewardButtonClickListener(p3);
+			yiJianLuBookAchievementCard2.SetActive(p1: true);
 		}
 		for (int k = num + num2; k < m_achievementCards.Count; k++)
 		{
-			m_achievementCards.get_Item(k).SetActive(_1: false);
+			m_achievementCards.get_Item(k).SetActive(p1: false);
 		}
-		if (_1)
+		if (p4)
 		{
 			m_scrollRectAchievement.StopMovement();
 			m_scrollRectAchievement.ScrollToTop();
@@ -229,20 +229,20 @@ public class YiJianLuBookUICtrl : UIControllerBase
 	{
 		foreach (YiJianLuBookAchievementCard achievementCard in m_achievementCards)
 		{
-			achievementCard.SetActive(_1: false);
+			achievementCard.SetActive(p1: false);
 		}
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void RefreshActivityInfo()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter);
-		bool flag = iLBOperationalActivityBase?._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()) ?? false;
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter);
+		bool flag = iLBOperationalActivityBase?._0024kke(GameStaticVar.playerContext.GetCurrServerTime()) ?? false;
 		m_activityRoot.SetActiveSafely(flag);
 		if (!flag)
 		{
@@ -250,13 +250,13 @@ public class YiJianLuBookUICtrl : UIControllerBase
 		}
 		m_activityTimeText.SetTextSafely(OperateActivityUIUtil.GetTimeStr(iLBOperationalActivityBase));
 		m_activityRewardTimeText.SetTextSafely(OperateActivityUIUtil.GetRewardTimeStr(iLBOperationalActivityBase));
-		m_activityNameText.SetTextSafely(iLBOperationalActivityBase._0024QIe().Title);
-		ConfigDataAchievementActivityExtInfo configDataAchievementActivityExtInfo = ConfigDataLoader.Instance.GetConfigDataAchievementActivityExtInfo(iLBOperationalActivityBase._0024pIe());
+		m_activityNameText.SetTextSafely(iLBOperationalActivityBase._0024Fke().Title);
+		ConfigDataAchievementActivityExtInfo configDataAchievementActivityExtInfo = ConfigDataLoader.Instance.GetConfigDataAchievementActivityExtInfo(iLBOperationalActivityBase._0024eke());
 		int count = configDataAchievementActivityExtInfo.AchievementIds.Count;
 		int num = 0;
 		foreach (int achievementId in configDataAchievementActivityExtInfo.AchievementIds)
 		{
-			if (GameStaticVar.gamePlayer._0024wJd(achievementId))
+			if (GameStaticVar.gamePlayer._0024yKd(achievementId))
 			{
 				num++;
 			}

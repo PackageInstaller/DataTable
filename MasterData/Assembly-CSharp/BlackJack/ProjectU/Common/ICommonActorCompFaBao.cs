@@ -4,21 +4,21 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorCompFaBao : ICommonActorComp, ICommonActorFaBao, ICommonActorFaBaoBasic, ICommonActorFaBaoForge, ICommonActorFaBaoSoul
 {
-	ConfigDataFaBaoInfo _0024nNC();
+	ConfigDataFaBaoInfo _0024LOC();
 
-	void _0024NNC();
+	void _0024mOC();
 
-	void _0024oNC(int _1);
+	void _0024MOC(int p1);
 
-	void _0024ONC(int _1);
+	void _0024nOC(int p1);
 
-	void _0024pNC(int _1);
+	void _0024NOC(int p1);
 
-	void _0024PNC(int _1, int _1);
+	void _0024oOC(int p1, int p2);
 
-	void _0024qNC(int _1, int _1, int _1);
+	void _0024OOC(int p1, int p2, int p3);
 
-	void _0024QNC(int _1, int _1, int _1);
+	void _0024pOC(int p1, int p2, int p3);
 
-	void _0024rNC();
+	void _0024POC();
 }

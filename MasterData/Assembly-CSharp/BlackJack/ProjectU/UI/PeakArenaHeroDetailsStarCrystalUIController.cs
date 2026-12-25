@@ -43,52 +43,52 @@ public class PeakArenaHeroDetailsStarCrystalUIController : UIControllerBase
 		SetButtonClickListener("m_iconBtn", OnIconBtnClick);
 	}
 
-	public void RefreshView(int _1, int _1, int _1, bool _1)
+	public void RefreshView(int p1, int p2, int p3, bool p4)
 	{
-		CharId = _1;
-		UnitId = _1;
-		StarCrystalId = _1;
-		IsUnlock = _1;
-		if (!_1)
+		CharId = p1;
+		UnitId = p2;
+		StarCrystalId = p3;
+		IsUnlock = p4;
+		if (!p4)
 		{
-			m_rootStateCtrl.SetToUIStateExtra("Lock", true);
-			m_levelTxt.transform.parent.gameObject.SetActiveSafely(_1: false);
+			m_rootStateCtrl.SetToUIStateExtra("Lock", p2: true);
+			m_levelTxt.transform.parent.gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		if (_1 <= 0)
+		if (p3 <= 0)
 		{
-			m_rootStateCtrl.SetToUIStateExtra("Empty", true);
-			ConfigDataDivineWeaponEnhanceUnitLevelInfo unitLevelConf = ArtifactUtils.GetUnitLevelConf(_1, _1);
+			m_rootStateCtrl.SetToUIStateExtra("Empty", p2: true);
+			ConfigDataDivineWeaponEnhanceUnitLevelInfo unitLevelConf = ArtifactUtils.GetUnitLevelConf(p1, p2);
 			if (unitLevelConf != null)
 			{
 				m_slotDiImg.sprite = AssetUtility.GetSprite(unitLevelConf.OutIcon);
 			}
-			m_levelTxt.transform.parent.gameObject.SetActiveSafely(_1: false);
+			m_levelTxt.transform.parent.gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		m_rootStateCtrl.SetToUIStateExtra("Normal", true);
-		ConfigDataDivineWeaponEnhanceUnitLevelInfo unitLevelConf2 = ArtifactUtils.GetUnitLevelConf(_1, _1);
+		m_rootStateCtrl.SetToUIStateExtra("Normal", p2: true);
+		ConfigDataDivineWeaponEnhanceUnitLevelInfo unitLevelConf2 = ArtifactUtils.GetUnitLevelConf(p1, p2);
 		if (unitLevelConf2 != null)
 		{
 			m_slotDiImg.sprite = AssetUtility.GetSprite(unitLevelConf2.OutIcon);
 		}
-		ConfigDataStarCrystalInfo configDataStarCrystalInfo = ConfigDataLoader.Instance.GetConfigDataStarCrystalInfo(_1);
+		ConfigDataStarCrystalInfo configDataStarCrystalInfo = ConfigDataLoader.Instance.GetConfigDataStarCrystalInfo(p3);
 		if (configDataStarCrystalInfo != null)
 		{
 			m_iconImg.sprite = AssetUtility.GetSprite(configDataStarCrystalInfo.Icon);
 			m_slotImg.sprite = AssetUtility.GetSprite(configDataStarCrystalInfo.RarityBg);
 			m_levelTxt.text = configDataStarCrystalInfo.Level.ToString();
-			m_levelTxt.transform.parent.gameObject.SetActiveSafely(_1: true);
+			m_levelTxt.transform.parent.gameObject.SetActiveSafely(p2: true);
 		}
 		else
 		{
 			m_iconImg.sprite = null;
 			m_slotImg.sprite = null;
-			m_levelTxt.transform.parent.gameObject.SetActiveSafely(_1: false);
+			m_levelTxt.transform.parent.gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnIconBtnClick(UIControllerBase _1)
+	private void OnIconBtnClick(UIControllerBase p1)
 	{
 		if (EventOnIconClick != null)
 		{

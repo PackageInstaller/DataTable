@@ -10,8 +10,8 @@ public class SlowMotionClip : PlayableAsset, ITimelineClipAsset
 
 	public ClipCaps clipCaps => ClipCaps.None;
 
-	public override Playable CreatePlayable(PlayableGraph _1, GameObject _1)
+	public override Playable CreatePlayable(PlayableGraph p1, GameObject p2)
 	{
-		return ScriptPlayable<SlowMotionBehaviour>.Create(_1, template);
+		return ScriptPlayable<SlowMotionBehaviour>.Create(p1, template);
 	}
 }

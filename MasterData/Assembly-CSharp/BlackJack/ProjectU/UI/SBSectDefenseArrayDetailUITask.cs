@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SBSectDefenseArrayDetailUITask(string _1) : UITask(typeof(SBSectDefenseArrayDetailUITask).Name)
+public sealed class SBSectDefenseArrayDetailUITask(string p1) : UITask(typeof(SBSectDefenseArrayDetailUITask).Name)
 {
 	private SBSectDefenceInfo4Export m_defenseInfo;
 
@@ -39,27 +39,27 @@ public sealed class SBSectDefenseArrayDetailUITask(string _1) : UITask(typeof(SB
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SBSectDefenseArrayDetailUITask StartUITask(int _1, SBSectDefenceInfo4Export _1, UIIntent _1 = null, Action _1 = null)
+	public static SBSectDefenseArrayDetailUITask StartUITask(int p1, SBSectDefenceInfo4Export p2, UIIntent p3 = null, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectDefenseArrayDetailUITask).Name);
-		uIIntentReturnable.SetParam("SBSectDefenceInfo4Export", _1);
-		uIIntentReturnable.SetParam("MyCityLevel", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as SBSectDefenseArrayDetailUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(SBSectDefenseArrayDetailUITask).Name);
+		uIIntentReturnable.SetParam("SBSectDefenceInfo4Export", p2);
+		uIIntentReturnable.SetParam("MyCityLevel", p1);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) as SBSectDefenseArrayDetailUITask;
 	}
 
-	private void ExtractParam(UIIntent _1)
+	private void ExtractParam(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_defenseInfo = uIIntentCustom.GetClassParam<SBSectDefenceInfo4Export>("SBSectDefenceInfo4Export");
 			m_myCityLevel = uIIntentCustom.GetStructParam<int>("MyCityLevel");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnStart(_1, _1);
+		ExtractParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -72,10 +72,10 @@ public sealed class SBSectDefenseArrayDetailUITask(string _1) : UITask(typeof(SB
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnResume(_1, _1);
+		ExtractParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -126,14 +126,14 @@ public sealed class SBSectDefenseArrayDetailUITask(string _1) : UITask(typeof(SB
 	{
 	}
 
-	private void OnEnterOrCancel(bool _1, SBSectCityDefenceSimpleInfo _1)
+	private void OnEnterOrCancel(bool p1, SBSectCityDefenceSimpleInfo p2)
 	{
 		m_arrayDetailUICtrl.Close(() =>
 		{
-			if (_1)
+			if (p1)
 			{
-				UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(SBSectPrepareDefenseAttackUITask).Name);
-				SBSectFormationUIUtility.StartImportDefendFormation(_1, uITaskBase);
+				UITaskBase p3 = UIManager.Instance.FindUITaskWithName(typeof(SBSectPrepareDefenseAttackUITask).Name);
+				SBSectFormationUIUtility.StartImportDefendFormation(p2, p3);
 			}
 			Stop();
 		});

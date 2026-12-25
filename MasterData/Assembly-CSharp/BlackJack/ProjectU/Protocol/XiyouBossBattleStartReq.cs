@@ -61,12 +61,12 @@ public sealed class XiyouBossBattleStartReq : IMessage<XiyouBossBattleStartReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public XiyouBossBattleStartReq(XiyouBossBattleStartReq _1)
+	public XiyouBossBattleStartReq(XiyouBossBattleStartReq p1)
 		: this()
 	{
-		GameRecordId_ = _1.GameRecordId_;
-		BossId_ = _1.BossId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GameRecordId_ = p1.GameRecordId_;
+		BossId_ = p1.BossId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class XiyouBossBattleStartReq : IMessage<XiyouBossBattleStartReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as XiyouBossBattleStartReq);
+		return Equals(p1 as XiyouBossBattleStartReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(XiyouBossBattleStartReq _1)
+	public bool Equals(XiyouBossBattleStartReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GameRecordId != _1.GameRecordId)
+		if (GameRecordId != p1.GameRecordId)
 		{
 			return false;
 		}
-		if (BossId != _1.BossId)
+		if (BossId != p1.BossId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class XiyouBossBattleStartReq : IMessage<XiyouBossBattleStartReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GameRecordId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GameRecordId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GameRecordId);
 		}
 		if (BossId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BossId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BossId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class XiyouBossBattleStartReq : IMessage<XiyouBossBattleStartReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(XiyouBossBattleStartReq _1)
+	public void MergeFrom(XiyouBossBattleStartReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GameRecordId != 0)
+			if (p1.GameRecordId != 0)
 			{
-				GameRecordId = _1.GameRecordId;
+				GameRecordId = p1.GameRecordId;
 			}
-			if (_1.BossId != 0)
+			if (p1.BossId != 0)
 			{
-				BossId = _1.BossId;
+				BossId = p1.BossId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GameRecordId = _1.ReadInt32();
+				GameRecordId = p1.ReadInt32();
 				break;
 			case 16u:
-				BossId = _1.ReadInt32();
+				BossId = p1.ReadInt32();
 				break;
 			}
 		}

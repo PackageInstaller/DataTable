@@ -22827,6 +22827,32 @@
     "ValidCampSlotType": "CampSlotType_Common"
   },
   {
+    "ID": 2978,
+    "CharacterID": [
+      2978
+    ],
+    "AppearCondition": [
+      {
+        "CondType": "ConditionType_OwnCharacter",
+        "P1": 100203400
+      }
+    ],
+    "ValidCampSlotType": "CampSlotType_Common"
+  },
+  {
+    "ID": 2979,
+    "CharacterID": [
+      2979
+    ],
+    "AppearCondition": [
+      {
+        "CondType": "ConditionType_OwnCharacter",
+        "P1": 100203600
+      }
+    ],
+    "ValidCampSlotType": "CampSlotType_Common"
+  },
+  {
     "ID": 9999,
     "CharacterID": [
       9999

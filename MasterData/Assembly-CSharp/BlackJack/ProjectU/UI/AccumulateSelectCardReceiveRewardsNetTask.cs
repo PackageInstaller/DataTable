@@ -15,11 +15,11 @@ public class AccumulateSelectCardReceiveRewardsNetTask : NetWorkTaskBase<Accumul
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public AccumulateSelectCardReceiveRewardsNetTask(ulong _1, int _1, AccumulateSelectCardReceiveRewardType _1)
+	public AccumulateSelectCardReceiveRewardsNetTask(ulong p1, int p2, AccumulateSelectCardReceiveRewardType p3)
 	{
-		m_instanceId = _1;
-		m_relatedId = _1;
-		m_receiveRewardType = _1;
+		m_instanceId = p1;
+		m_relatedId = p2;
+		m_receiveRewardType = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -49,10 +49,10 @@ public class AccumulateSelectCardReceiveRewardsNetTask : NetWorkTaskBase<Accumul
 		}
 	}
 
-	private void OnAccumulateSelectCardReceiveRewardsAck(int _1, List<BagItem> _1)
+	private void OnAccumulateSelectCardReceiveRewardsAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p2;
 		OnTransactionComplete();
 	}
 }

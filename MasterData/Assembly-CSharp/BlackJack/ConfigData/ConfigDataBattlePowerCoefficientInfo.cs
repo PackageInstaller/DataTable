@@ -129,16 +129,16 @@ public sealed class ConfigDataBattlePowerCoefficientInfo : IMessage<ConfigDataBa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattlePowerCoefficientInfo(ConfigDataBattlePowerCoefficientInfo _1)
+	public ConfigDataBattlePowerCoefficientInfo(ConfigDataBattlePowerCoefficientInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Property_ = _1.Property_;
-		Plus_ = _1.Plus_;
-		Multiply_ = _1.Multiply_;
-		Divide_ = _1.Divide_;
-		Type_ = _1.Type_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Property_ = p1.Property_;
+		Plus_ = p1.Plus_;
+		Multiply_ = p1.Multiply_;
+		Divide_ = p1.Divide_;
+		Type_ = p1.Type_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ConfigDataBattlePowerCoefficientInfo : IMessage<ConfigDataBa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattlePowerCoefficientInfo);
+		return Equals(p1 as ConfigDataBattlePowerCoefficientInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattlePowerCoefficientInfo _1)
+	public bool Equals(ConfigDataBattlePowerCoefficientInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Property != _1.Property)
+		if (Property != p1.Property)
 		{
 			return false;
 		}
-		if (Plus != _1.Plus)
+		if (Plus != p1.Plus)
 		{
 			return false;
 		}
-		if (Multiply != _1.Multiply)
+		if (Multiply != p1.Multiply)
 		{
 			return false;
 		}
-		if (Divide != _1.Divide)
+		if (Divide != p1.Divide)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ConfigDataBattlePowerCoefficientInfo : IMessage<ConfigDataBa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Property != PropertiesId.PropertiesId_Level)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Property);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Property);
 		}
 		if (Plus != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Plus);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Plus);
 		}
 		if (Multiply != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Multiply);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Multiply);
 		}
 		if (Divide != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Divide);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Divide);
 		}
 		if (Type != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Type);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Type);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ConfigDataBattlePowerCoefficientInfo : IMessage<ConfigDataBa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattlePowerCoefficientInfo _1)
+	public void MergeFrom(ConfigDataBattlePowerCoefficientInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Property != PropertiesId.PropertiesId_Level)
+			if (p1.Property != PropertiesId.PropertiesId_Level)
 			{
-				Property = _1.Property;
+				Property = p1.Property;
 			}
-			if (_1.Plus != 0)
+			if (p1.Plus != 0)
 			{
-				Plus = _1.Plus;
+				Plus = p1.Plus;
 			}
-			if (_1.Multiply != 0)
+			if (p1.Multiply != 0)
 			{
-				Multiply = _1.Multiply;
+				Multiply = p1.Multiply;
 			}
-			if (_1.Divide != 0)
+			if (p1.Divide != 0)
 			{
-				Divide = _1.Divide;
+				Divide = p1.Divide;
 			}
-			if (_1.Type != 0)
+			if (p1.Type != 0)
 			{
-				Type = _1.Type;
+				Type = p1.Type;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Property_ = (PropertiesId)_1.ReadEnum();
+				Property_ = (PropertiesId)p1.ReadEnum();
 				break;
 			case 32u:
-				Plus = _1.ReadInt32();
+				Plus = p1.ReadInt32();
 				break;
 			case 40u:
-				Multiply = _1.ReadInt32();
+				Multiply = p1.ReadInt32();
 				break;
 			case 48u:
-				Divide = _1.ReadInt32();
+				Divide = p1.ReadInt32();
 				break;
 			case 56u:
-				Type = _1.ReadInt32();
+				Type = p1.ReadInt32();
 				break;
 			}
 		}

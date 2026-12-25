@@ -13,11 +13,11 @@ public class UnrealSeaAnniversaryNewGetRewardNetTask : NetWorkTaskBase<UnrealSea
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public UnrealSeaAnniversaryNewGetRewardNetTask(int _1, int _1)
+	public UnrealSeaAnniversaryNewGetRewardNetTask(int p1, int p2)
 	{
 		m_autoRetry = false;
-		m_activityId = _1;
-		m_newsId = _1;
+		m_activityId = p1;
+		m_newsId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -38,10 +38,10 @@ public class UnrealSeaAnniversaryNewGetRewardNetTask : NetWorkTaskBase<UnrealSea
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendUnrealSeaAnniversaryNewGetRewardReq(m_activityId, m_newsId);
 	}
 
-	private void OnUnrealSeaAnniversaryNewGetRewardAck(int _1, int _1, List<BagItem> _1)
+	private void OnUnrealSeaAnniversaryNewGetRewardAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p3;
 		OnTransactionComplete();
 	}
 }

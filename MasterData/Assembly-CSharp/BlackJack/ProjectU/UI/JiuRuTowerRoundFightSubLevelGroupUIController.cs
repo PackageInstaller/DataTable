@@ -23,7 +23,7 @@ public class JiuRuTowerRoundFightSubLevelGroupUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Init(GameObject _1, List<JiuRuTowerMoonUIController> _1)
+	public void Init(GameObject p1, List<JiuRuTowerMoonUIController> p2)
 	{
 		m_subLevelViewList.Clear();
 		foreach (GameObject child in m_dummyRoot.GetChildren())
@@ -31,12 +31,12 @@ public class JiuRuTowerRoundFightSubLevelGroupUIController : UIControllerBase
 			JiuRuTowerSubLevelViewUIController jiuRuTowerSubLevelViewUIController = child.GetComponentInChildren<JiuRuTowerSubLevelViewUIController>();
 			if (jiuRuTowerSubLevelViewUIController == null)
 			{
-				jiuRuTowerSubLevelViewUIController = UnityEngine.Object.Instantiate(_1, child.transform).GetComponent<JiuRuTowerSubLevelViewUIController>();
+				jiuRuTowerSubLevelViewUIController = UnityEngine.Object.Instantiate(p1, child.transform).GetComponent<JiuRuTowerSubLevelViewUIController>();
 			}
 			m_subLevelViewList.Add(jiuRuTowerSubLevelViewUIController);
 			jiuRuTowerSubLevelViewUIController.Init(OnDescButtonClick);
 		}
-		m_moonList = _1;
+		m_moonList = p2;
 		if (m_moonList.Count != m_subLevelViewList.Count)
 		{
 			Debug.LogError("JiuRuTowerRoundFightUITask moon count do not match dummy count");
@@ -44,34 +44,34 @@ public class JiuRuTowerRoundFightSubLevelGroupUIController : UIControllerBase
 		EventOnDescButtonClick = null;
 	}
 
-	private void OnDescButtonClick(int _1)
+	private void OnDescButtonClick(int p1)
 	{
 		if (EventOnDescButtonClick != null)
 		{
-			EventOnDescButtonClick(_1);
+			EventOnDescButtonClick(p1);
 		}
 	}
 
-	public void UpdatePanel(List<int> _1, Dictionary<int, bool> _1, bool _1 = false, int _1 = 0, bool _1 = false)
+	public void UpdatePanel(List<int> p1, Dictionary<int, bool> p2, bool p3 = false, int p4 = 0, bool p5 = false)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
 			if (i < m_moonList.Count && i < m_subLevelViewList.Count)
 			{
-				m_moonList.get_Item(i).UpdateItem(_1.get_Item(_1.get_Item(i)), _1: true, _1 && _1.get_Item(i) == _1);
-				m_subLevelViewList.get_Item(i).UpdateItem(_1.get_Item(_1.get_Item(i)), _1.get_Item(i), _1: true, _1, _1, _1);
+				m_moonList.get_Item(i).UpdateItem(p2.get_Item(p1.get_Item(i)), p2: true, p3 && p1.get_Item(i) == p4);
+				m_subLevelViewList.get_Item(i).UpdateItem(p2.get_Item(p1.get_Item(i)), p1.get_Item(i), p3: true, p3, p4, p5);
 			}
 		}
 	}
 
-	public void PlayUnlockAni(int _1, bool _1)
+	public void PlayUnlockAni(int p1, bool p2)
 	{
 		for (int i = 0; i < m_subLevelViewList.Count; i++)
 		{
-			if (i < m_moonList.Count && m_subLevelViewList.get_Item(i).SubLevelId == _1)
+			if (i < m_moonList.Count && m_subLevelViewList.get_Item(i).SubLevelId == p1)
 			{
-				m_moonList.get_Item(i).UpdateItem(true, false);
-				m_subLevelViewList.get_Item(i).UpdateItem(_1: true, _1, _1: false, _1: false, 0, _1);
+				m_moonList.get_Item(i).UpdateItem(p1: true, p2: false);
+				m_subLevelViewList.get_Item(i).UpdateItem(p1: true, p1, p3: false, p4: false, 0, p2);
 			}
 		}
 	}

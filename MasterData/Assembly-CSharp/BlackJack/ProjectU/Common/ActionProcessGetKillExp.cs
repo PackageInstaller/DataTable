@@ -14,8 +14,8 @@ public class ActionProcessGetKillExp : ActionProcess
 
 	public bool m_isFlush;
 
-	public ActionProcessGetKillExp(int _1)
-		: base(_1)
+	public ActionProcessGetKillExp(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_GetKillExp;
 	}

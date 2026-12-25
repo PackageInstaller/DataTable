@@ -5,20 +5,20 @@ namespace BlackJack.ProjectU.Common;
 
 public sealed class ActorBufMirrorSkill : ActorBufBase
 {
-	public ActorBufMirrorSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufMirrorSkill(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public static bool _0024BP(BattleActorChar _1, int _1)
+	public static bool _0024BP(BattleActorChar p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		foreach (ActorBufMirrorSkill item in _1._0024sgC<ActorBufMirrorSkill>(BufFuncType.BufFuncType_MirrorSkill))
+		foreach (ActorBufMirrorSkill item in p1._0024ohC<ActorBufMirrorSkill>(BufFuncType.BufFuncType_MirrorSkill))
 		{
-			if (item._0024zkC() && item._0024cP(_1))
+			if (item._0024WlC() && item._0024cP(p2))
 			{
 				return true;
 			}
@@ -26,73 +26,73 @@ public sealed class ActorBufMirrorSkill : ActorBufBase
 		return false;
 	}
 
-	private bool _0024cP(int _1)
+	private bool _0024cP(int p1)
 	{
-		return m_confInfo.FuncParams.Contains(_1);
+		return m_confInfo.FuncParams.Contains(p1);
 	}
 
-	public static MirrorSkillCastContext _0024CP(BattleActorChar _1, int _1, Grid2D _1, Grid2D _1, List<int> _1)
+	public static MirrorSkillCastContext _0024CP(BattleActorChar p1, int p2, Grid2D p3, Grid2D p4, List<int> p5)
 	{
-		if (_1 == null || _1._0024MFC() || _1._0024ojC() || _1._0024SFC() == null || !_0024BP(_1, _1))
+		if (p1 == null || p1._0024iGC() || p1._0024kkC() || p1._0024oGC() == null || !_0024BP(p1, p2))
 		{
 			return null;
 		}
-		List<BattleActorChar> list = _0024eP(_1);
+		List<BattleActorChar> list = _0024eP(p1);
 		if (list.Count == 0)
 		{
 			return null;
 		}
-		Grid2D grid2D = _1._0024lFC();
+		Grid2D p6 = p1._0024GGC();
 		MirrorSkillCastContext mirrorSkillCastContext = new MirrorSkillCastContext();
-		mirrorSkillCastContext.SkillId = _1;
-		mirrorSkillCastContext.HasSelectGrid1 = Grid2D._0024Bfb(_1, Grid2D.Null);
-		mirrorSkillCastContext.HasSelectGrid2 = Grid2D._0024Bfb(_1, Grid2D.Null);
-		mirrorSkillCastContext.SelectGridOffset1 = (mirrorSkillCastContext.HasSelectGrid1 ? Grid2D._0024Efb(_1, grid2D) : Grid2D.Null);
-		mirrorSkillCastContext.SelectGridOffset2 = (mirrorSkillCastContext.HasSelectGrid2 ? Grid2D._0024Efb(_1, grid2D) : Grid2D.Null);
-		mirrorSkillCastContext.SkillParamList = ((_1 == null) ? null : new List<int>(_1));
+		mirrorSkillCastContext.SkillId = p2;
+		mirrorSkillCastContext.HasSelectGrid1 = Grid2D._0024HFb(p3, Grid2D.Null);
+		mirrorSkillCastContext.HasSelectGrid2 = Grid2D._0024HFb(p4, Grid2D.Null);
+		mirrorSkillCastContext.SelectGridOffset1 = (mirrorSkillCastContext.HasSelectGrid1 ? Grid2D._0024KFb(p3, p6) : Grid2D.Null);
+		mirrorSkillCastContext.SelectGridOffset2 = (mirrorSkillCastContext.HasSelectGrid2 ? Grid2D._0024KFb(p4, p6) : Grid2D.Null);
+		mirrorSkillCastContext.SkillParamList = ((p5 == null) ? null : new List<int>(p5));
 		foreach (BattleActorChar item in list)
 		{
-			mirrorSkillCastContext.RelationActorIds.Add(item._0024AFC());
+			mirrorSkillCastContext.RelationActorIds.Add(item._0024wgC());
 		}
 		return mirrorSkillCastContext;
 	}
 
-	public static bool _0024dP(BattleActorChar _1, MirrorSkillCastContext _1, out ActorSkillBase _1, out BattleGrid _1, out BattleGrid _1, out int _1)
+	public static bool _0024dP(BattleActorChar p1, MirrorSkillCastContext p2, out ActorSkillBase p3, out BattleGrid p4, out BattleGrid p5, out int p6)
 	{
-		_1 = null;
-		_1 = null;
-		_1 = null;
-		_1 = 0;
-		if (_1 == null || _1 == null || _1._0024MFC() || _1._0024ojC() || _1._0024SFC() == null)
+		p3 = null;
+		p4 = null;
+		p5 = null;
+		p6 = 0;
+		if (p1 == null || p2 == null || p1._0024iGC() || p1._0024kkC() || p1._0024oGC() == null)
 		{
 			return false;
 		}
-		IBattleActorCompSkillEnv battleActorCompSkillEnv = ((IBattleActorCompOwner)_1)._0024usC();
-		_1 = ActorSkillFactory._0024xfA(_1.SkillId, battleActorCompSkillEnv);
-		if (_1 == null)
+		IBattleActorCompSkillEnv battleActorCompSkillEnv = ((IBattleActorCompOwner)p1)._0024StC();
+		p3 = ActorSkillFactory._0024CFA(p2.SkillId, battleActorCompSkillEnv);
+		if (p3 == null)
 		{
 			return false;
 		}
-		Grid2D grid2D = _1._0024lFC();
-		Grid2D grid2D2 = (_1.HasSelectGrid1 ? Grid2D._0024efb(grid2D, _1.SelectGridOffset1) : Grid2D.Null);
-		Grid2D grid2D3 = (_1.HasSelectGrid2 ? Grid2D._0024efb(grid2D, _1.SelectGridOffset2) : Grid2D.Null);
-		if (!_1._0024qtC(_1._0024SFC(), grid2D2, grid2D3, out _1))
+		Grid2D p7 = p1._0024GGC();
+		Grid2D grid2D = (p2.HasSelectGrid1 ? Grid2D._0024kFb(p7, p2.SelectGridOffset1) : Grid2D.Null);
+		Grid2D grid2D2 = (p2.HasSelectGrid2 ? Grid2D._0024kFb(p7, p2.SelectGridOffset2) : Grid2D.Null);
+		if (!p3._0024quC(p1._0024oGC(), grid2D, grid2D2, out p6))
 		{
-			_1 = null;
+			p3 = null;
 			return false;
 		}
-		_1 = (_1.HasSelectGrid1 ? battleActorCompSkillEnv._0024zTC(grid2D2) : null);
-		_1 = (_1.HasSelectGrid2 ? battleActorCompSkillEnv._0024zTC(grid2D3) : null);
+		p4 = (p2.HasSelectGrid1 ? battleActorCompSkillEnv._0024ZUC(grid2D) : null);
+		p5 = (p2.HasSelectGrid2 ? battleActorCompSkillEnv._0024ZUC(grid2D2) : null);
 		return true;
 	}
 
-	public static void _0024DP(BattleActorChar _1, MirrorSkillCastContext _1)
+	public static void _0024DP(BattleActorChar p1, MirrorSkillCastContext p2)
 	{
-		if (_1 == null || _1 == null || _1._0024MFC() || _1._0024ojC())
+		if (p1 == null || p2 == null || p1._0024iGC() || p1._0024kkC())
 		{
 			return;
 		}
-		FightCtx fightCtx = _1._0024kgC();
+		FightCtx fightCtx = p1._0024ghC();
 		if (fightCtx == null || fightCtx.IsMirrorSkillCasting)
 		{
 			return;
@@ -100,16 +100,16 @@ public sealed class ActorBufMirrorSkill : ActorBufBase
 		fightCtx.IsMirrorSkillCasting = true;
 		try
 		{
-			IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)_1)._0024qsC();
-			foreach (int relationActorId in _1.RelationActorIds)
+			IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)p1)._0024OtC();
+			foreach (int relationActorId in p2.RelationActorIds)
 			{
-				if (_1._0024MFC() || _1._0024ojC())
+				if (p1._0024iGC() || p1._0024kkC())
 				{
 					break;
 				}
-				if (_0024dP(battleActorEnv._0024Tdd(relationActorId) as BattleActorChar, _1, out var _2, out var _3, out var _4, out var _))
+				if (_0024dP(battleActorEnv._0024Ved(relationActorId) as BattleActorChar, p2, out var p3, out var p4, out var p5, out var _))
 				{
-					_0024fP(fightCtx, _2, _3, _4, _1.SkillParamList);
+					_0024fP(fightCtx, p3, p4, p5, p2.SkillParamList);
 				}
 			}
 		}
@@ -119,79 +119,79 @@ public sealed class ActorBufMirrorSkill : ActorBufBase
 		}
 	}
 
-	private static List<BattleActorChar> _0024eP(BattleActorChar _1)
+	private static List<BattleActorChar> _0024eP(BattleActorChar p1)
 	{
-		HashSet<int> hashSet = new HashSet<int>();
+		HashSet<int> p2 = new HashSet<int>();
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)_1)._0024qsC();
-		BattleActorChar battleActorChar = _1.Master;
-		if (battleActorChar == null && _1.MasterID > 0)
+		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)p1)._0024OtC();
+		BattleActorChar battleActorChar = p1.Master;
+		if (battleActorChar == null && p1.MasterID > 0)
 		{
-			battleActorChar = battleActorEnv._0024Tdd(_1.MasterID) as BattleActorChar;
+			battleActorChar = battleActorEnv._0024Ved(p1.MasterID) as BattleActorChar;
 		}
-		_0024EP(battleActorChar, hashSet, list);
+		_0024EP(battleActorChar, p2, list);
 		List<BattleActorChar> list2 = new List<BattleActorChar>();
-		foreach (BattleActorChar item in battleActorEnv._0024qUC())
+		foreach (BattleActorChar item in battleActorEnv._0024QVC())
 		{
-			if (item != null && item.MasterID == _1._0024AFC())
+			if (item != null && item.MasterID == p1._0024wgC())
 			{
 				list2.Add(item);
 			}
 		}
-		list2.Sort((BattleActorChar battleActorChar2, BattleActorChar battleActorChar3) => battleActorChar2._0024AFC().CompareTo(battleActorChar3._0024AFC()));
+		list2.Sort((BattleActorChar battleActorChar2, BattleActorChar battleActorChar3) => battleActorChar2._0024wgC().CompareTo(battleActorChar3._0024wgC()));
 		foreach (BattleActorChar item2 in list2)
 		{
-			_0024EP(item2, hashSet, list);
+			_0024EP(item2, p2, list);
 		}
 		return list;
 	}
 
-	private static void _0024EP(BattleActorChar _1, HashSet<int> _1, List<BattleActorChar> _1)
+	private static void _0024EP(BattleActorChar p1, HashSet<int> p2, List<BattleActorChar> p3)
 	{
-		if (_1 != null && !_1._0024MFC() && !_1._0024ojC() && _1._0024SFC() != null && _1.Add(_1._0024AFC()))
+		if (p1 != null && !p1._0024iGC() && !p1._0024kkC() && p1._0024oGC() != null && p2.Add(p1._0024wgC()))
 		{
-			_1.Add(_1);
+			p3.Add(p1);
 		}
 	}
 
-	private static void _0024fP(FightCtx _1, ActorSkillBase _1, BattleGrid _1, BattleGrid _1, List<int> _1)
+	private static void _0024fP(FightCtx p1, ActorSkillBase p2, BattleGrid p3, BattleGrid p4, List<int> p5)
 	{
-		BattleActionStage curStage = _1.CurStage;
-		AttackStage attackStage = _1.AttackStage;
-		CooperateAttackStage cooperateAttackStage = _1.CooperateAttackStage;
-		ActorSkillBase activeSkill = _1.ActiveSkill;
-		ActorSkillBase actionInitiatorActiveSkill = _1.ActionInitiatorActiveSkill;
-		ActorSkillBase curSkill = _1.CurSkill;
-		BattleActorChar actionInitiator = _1.ActionInitiator;
-		AttackInfo activeSkillAttackInfo = _1.ActiveSkillAttackInfo;
-		BattleActorChar battleActorChar = _1._0024ysC() as BattleActorChar;
-		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)battleActorChar)._0024qsC();
-		BattleActorChar battleActorChar2 = battleActorEnv._0024iDd() as BattleActorChar;
+		BattleActionStage curStage = p1.CurStage;
+		AttackStage attackStage = p1.AttackStage;
+		CooperateAttackStage cooperateAttackStage = p1.CooperateAttackStage;
+		ActorSkillBase activeSkill = p1.ActiveSkill;
+		ActorSkillBase actionInitiatorActiveSkill = p1.ActionInitiatorActiveSkill;
+		ActorSkillBase curSkill = p1.CurSkill;
+		BattleActorChar actionInitiator = p1.ActionInitiator;
+		AttackInfo activeSkillAttackInfo = p1.ActiveSkillAttackInfo;
+		BattleActorChar battleActorChar = p2._0024WtC() as BattleActorChar;
+		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)battleActorChar)._0024OtC();
+		BattleActorChar p6 = battleActorEnv._0024kEd() as BattleActorChar;
 		try
 		{
-			_1.CurStage = BattleActionStage.None;
-			_1.AttackStage = AttackStage.NormalAttackStage_None;
-			_1.CooperateAttackStage = CooperateAttackStage.None;
-			_1.ActiveSkill = _1;
-			_1.ActionInitiatorActiveSkill = _1;
-			_1.CurSkill = null;
-			_1.ActionInitiator = battleActorChar;
-			_1.ActiveSkillAttackInfo = null;
-			battleActorEnv._0024IDd(battleActorChar);
-			List<int> list = ((_1 == null) ? null : new List<int>(_1));
-			_1._0024lSC(_1, _1, out var _, null, _1: false, list);
+			p1.CurStage = BattleActionStage.None;
+			p1.AttackStage = AttackStage.NormalAttackStage_None;
+			p1.CooperateAttackStage = CooperateAttackStage.None;
+			p1.ActiveSkill = p2;
+			p1.ActionInitiatorActiveSkill = p2;
+			p1.CurSkill = null;
+			p1.ActionInitiator = battleActorChar;
+			p1.ActiveSkillAttackInfo = null;
+			battleActorEnv._0024KEd(battleActorChar);
+			List<int> p7 = ((p5 == null) ? null : new List<int>(p5));
+			p2._0024JTC(p3, p4, out var _, null, p5: false, p7);
 		}
 		finally
 		{
-			_1.CurStage = curStage;
-			_1.AttackStage = attackStage;
-			_1.CooperateAttackStage = cooperateAttackStage;
-			_1.ActiveSkill = activeSkill;
-			_1.ActionInitiatorActiveSkill = actionInitiatorActiveSkill;
-			_1.CurSkill = curSkill;
-			_1.ActionInitiator = actionInitiator;
-			_1.ActiveSkillAttackInfo = activeSkillAttackInfo;
-			battleActorEnv._0024IDd(battleActorChar2);
+			p1.CurStage = curStage;
+			p1.AttackStage = attackStage;
+			p1.CooperateAttackStage = cooperateAttackStage;
+			p1.ActiveSkill = activeSkill;
+			p1.ActionInitiatorActiveSkill = actionInitiatorActiveSkill;
+			p1.CurSkill = curSkill;
+			p1.ActionInitiator = actionInitiator;
+			p1.ActiveSkillAttackInfo = activeSkillAttackInfo;
+			battleActorEnv._0024KEd(p6);
 		}
 	}
 }

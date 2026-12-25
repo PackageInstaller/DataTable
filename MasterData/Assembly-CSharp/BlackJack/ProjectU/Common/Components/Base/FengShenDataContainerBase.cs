@@ -4,147 +4,147 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class FengShenDataContainerBase : IFengShenDataContainerBase
 {
-	private FengShenDataSectionBase _0024csb;
+	private FengShenDataSectionBase _0024Ysb;
 
-	public virtual void _0024jED(FengShenDataSectionBase _1)
+	public virtual void _0024lFD(FengShenDataSectionBase p1)
 	{
-		_0024csb = _1;
+		_0024Ysb = p1;
 	}
 
-	public void _0024gye()
+	public void _0024vze()
 	{
-		_0024csb._0024Jvc();
+		_0024Ysb._0024Ewc();
 	}
 
-	public void _0024Gye(int _1, int _1, int _1)
+	public void _0024Vze(int p1, int p2, int p3)
 	{
-		_0024csb.RoundInfo = new FengShenRoundInfo
+		_0024Ysb.RoundInfo = new FengShenRoundInfo
 		{
-			Round = _1,
+			Round = p1,
 			Schedule = -1,
-			ChiefId = _1,
-			TeamLevel = _1
+			ChiefId = p2,
+			TeamLevel = p3
 		};
-		_0024csb._0024uGd();
+		_0024Ysb._0024wHd();
 	}
 
-	public void _0024hye()
+	public void _0024wze()
 	{
-		_0024csb.RoundInfo = null;
-		_0024csb._0024uGd();
+		_0024Ysb.RoundInfo = null;
+		_0024Ysb._0024wHd();
 	}
 
-	public FengShenRoundInfo _0024Hye()
+	public FengShenRoundInfo _0024Wze()
 	{
-		return _0024csb.RoundInfo;
+		return _0024Ysb.RoundInfo;
 	}
 
-	public int _0024iye()
+	public int _0024xze()
 	{
-		return _0024Hye()?.Round ?? (-1);
+		return _0024Wze()?.Round ?? (-1);
 	}
 
-	public void _0024Iye(int _1)
+	public void _0024Xze(int p1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo != null)
 		{
-			fengShenRoundInfo.Loop = _1;
-			_0024csb._0024uGd();
+			fengShenRoundInfo.Loop = p1;
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024jye(int _1)
+	public void _0024yze(int p1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo != null)
 		{
-			fengShenRoundInfo.Schedule = _1;
-			_0024csb._0024uGd();
+			fengShenRoundInfo.Schedule = p1;
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024Jye(int _1)
+	public void _0024Yze(int p1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo != null)
 		{
-			fengShenRoundInfo.AssistId = _1;
-			fengShenRoundInfo.SelectedAssists.Add(_1);
-			_0024csb._0024uGd();
+			fengShenRoundInfo.AssistId = p1;
+			fengShenRoundInfo.SelectedAssists.Add(p1);
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024kye()
+	public void _0024zze()
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo != null)
 		{
 			fengShenRoundInfo.AssistId = 0;
-			_0024csb._0024uGd();
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public int _0024Kye()
+	public int _0024Zze()
 	{
-		return _0024Hye()?.TeamLevel ?? 1;
+		return _0024Wze()?.TeamLevel ?? 1;
 	}
 
-	public void _0024lye(out int _1, out int _1)
+	public void _0024aZe(out int p1, out int p2)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo == null)
 		{
-			_1 = 1;
-			_1 = 0;
+			p1 = 1;
+			p2 = 0;
 		}
 		else
 		{
-			_1 = fengShenRoundInfo.TeamLevel;
-			_1 = fengShenRoundInfo.Exp;
+			p1 = fengShenRoundInfo.TeamLevel;
+			p2 = fengShenRoundInfo.Exp;
 		}
 	}
 
-	public void _0024Lye(int _1, int _1)
+	public void _0024AZe(int p1, int p2)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo != null)
 		{
-			fengShenRoundInfo.TeamLevel = _1;
-			fengShenRoundInfo.Exp = _1;
-			_0024csb._0024uGd();
+			fengShenRoundInfo.TeamLevel = p1;
+			fengShenRoundInfo.Exp = p2;
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024mye(bool _1)
+	public void _0024bZe(bool p1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo != null)
 		{
-			fengShenRoundInfo.IsBattleWin = _1;
-			_0024csb._0024uGd();
+			fengShenRoundInfo.IsBattleWin = p1;
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public bool _0024Mye(int _1)
+	public bool _0024BZe(int p1)
 	{
-		return _0024Hye()?.Actors.ContainsKey(_1) ?? false;
+		return _0024Wze()?.Actors.ContainsKey(p1) ?? false;
 	}
 
-	public FengShenActorInfo _0024nye(int _1)
+	public FengShenActorInfo _0024cZe(int p1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo == null)
 		{
 			return null;
 		}
-		fengShenRoundInfo.Actors.TryGetValue(_1, out var value);
+		fengShenRoundInfo.Actors.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public IEnumerable<int> _0024Nye()
+	public IEnumerable<int> _0024CZe()
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo == null)
 		{
 			yield break;
@@ -155,47 +155,47 @@ public class FengShenDataContainerBase : IFengShenDataContainerBase
 		}
 	}
 
-	public void _0024oye(FengShenActorInfo _1)
+	public void _0024dZe(FengShenActorInfo p1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
-		if (fengShenRoundInfo != null && _1 != null)
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
+		if (fengShenRoundInfo != null && p1 != null)
 		{
-			fengShenRoundInfo.Actors.set_Item(_1.CharId, _1);
-			_0024csb._0024uGd();
+			fengShenRoundInfo.Actors.set_Item(p1.CharId, p1);
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024Oye(int _1)
+	public void _0024DZe(int p1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
-		if (fengShenRoundInfo != null && fengShenRoundInfo.Actors.Remove(_1))
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
+		if (fengShenRoundInfo != null && fengShenRoundInfo.Actors.Remove(p1))
 		{
-			_0024csb._0024uGd();
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024pye(int _1, int _1, bool _1)
+	public void _0024eZe(int p1, int p2, bool p3)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
-		if (fengShenRoundInfo != null && fengShenRoundInfo.Actors.TryGetValue(_1, out var value))
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
+		if (fengShenRoundInfo != null && fengShenRoundInfo.Actors.TryGetValue(p1, out var value))
 		{
-			(_1 ? value.Skills : value.PassiveSkills).Add(_1);
-			_0024csb._0024uGd();
+			(p3 ? value.Skills : value.PassiveSkills).Add(p2);
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024Pye(int _1, int _1, bool _1)
+	public void _0024EZe(int p1, int p2, bool p3)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
-		if (fengShenRoundInfo != null && fengShenRoundInfo.Actors.TryGetValue(_1, out var value) && (_1 ? value.Skills : value.PassiveSkills).Remove(_1))
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
+		if (fengShenRoundInfo != null && fengShenRoundInfo.Actors.TryGetValue(p1, out var value) && (p3 ? value.Skills : value.PassiveSkills).Remove(p2))
 		{
-			_0024csb._0024uGd();
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public IEnumerable<int> _0024qye()
+	public IEnumerable<int> _0024fZe()
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo == null)
 		{
 			yield break;
@@ -206,9 +206,9 @@ public class FengShenDataContainerBase : IFengShenDataContainerBase
 		}
 	}
 
-	public void _0024Qye(List<int> _1)
+	public void _0024FZe(List<int> p1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo != null)
 		{
 			bool flag = false;
@@ -217,34 +217,34 @@ public class FengShenDataContainerBase : IFengShenDataContainerBase
 				fengShenRoundInfo.SelectedFaBao.Clear();
 				flag = true;
 			}
-			if (_1 != null && _1.Count > 0)
+			if (p1 != null && p1.Count > 0)
 			{
-				fengShenRoundInfo.SelectedFaBao.AddRange(_1);
+				fengShenRoundInfo.SelectedFaBao.AddRange(p1);
 				flag = true;
 			}
 			if (flag)
 			{
-				_0024csb._0024uGd();
+				_0024Ysb._0024wHd();
 			}
 		}
 	}
 
-	public void _0024rye(int _1, int _1)
+	public void _0024gZe(int p1, int p2)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
-		if (fengShenRoundInfo != null && fengShenRoundInfo.GainedFaBao.Add(_1))
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
+		if (fengShenRoundInfo != null && fengShenRoundInfo.GainedFaBao.Add(p1))
 		{
-			if (fengShenRoundInfo.SelectedFaBao.Count < _1)
+			if (fengShenRoundInfo.SelectedFaBao.Count < p2)
 			{
-				fengShenRoundInfo.SelectedFaBao.Add(_1);
+				fengShenRoundInfo.SelectedFaBao.Add(p1);
 			}
-			_0024csb._0024uGd();
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public IEnumerable<int> _0024Rye()
+	public IEnumerable<int> _0024GZe()
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo == null)
 		{
 			yield break;
@@ -255,47 +255,47 @@ public class FengShenDataContainerBase : IFengShenDataContainerBase
 		}
 	}
 
-	public bool _0024sye(int _1)
+	public bool _0024hZe(int p1)
 	{
-		return _0024Hye()?.LearnedPracticeNodes.Contains(_1) ?? false;
+		return _0024Wze()?.LearnedPracticeNodes.Contains(p1) ?? false;
 	}
 
-	public void _0024Sye(int _1)
+	public void _0024HZe(int p1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
-		if (fengShenRoundInfo != null && fengShenRoundInfo.LearnedPracticeNodes.Add(_1))
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
+		if (fengShenRoundInfo != null && fengShenRoundInfo.LearnedPracticeNodes.Add(p1))
 		{
-			_0024csb._0024uGd();
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024tye(int _1)
+	public void _0024iZe(int p1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo != null)
 		{
-			fengShenRoundInfo.Gold += _1;
+			fengShenRoundInfo.Gold += p1;
 			if (fengShenRoundInfo.Gold < 0)
 			{
 				fengShenRoundInfo.Gold = 0;
 			}
-			_0024csb._0024uGd();
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024Tye(FengShenDailyExtraAddGoldEffectInfo _1)
+	public void _0024IZe(FengShenDailyExtraAddGoldEffectInfo p1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
-		if (fengShenRoundInfo != null && _1 != null)
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
+		if (fengShenRoundInfo != null && p1 != null)
 		{
-			fengShenRoundInfo.DailyExtraAddGoldInfos.Add(_1);
-			_0024csb._0024uGd();
+			fengShenRoundInfo.DailyExtraAddGoldInfos.Add(p1);
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024uye()
+	public void _0024jZe()
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo == null || fengShenRoundInfo.DailyExtraAddGoldInfos.Count == 0)
 		{
 			return;
@@ -316,162 +316,162 @@ public class FengShenDataContainerBase : IFengShenDataContainerBase
 		}
 		if (flag)
 		{
-			_0024csb._0024uGd();
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public FengShenTrainingInfo _0024Uye()
+	public FengShenTrainingInfo _0024JZe()
 	{
-		return _0024Hye()?.TrainingInfo;
+		return _0024Wze()?.TrainingInfo;
 	}
 
-	public void _0024vye(FengShenTrainingInfo _1)
+	public void _0024kZe(FengShenTrainingInfo p1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo != null)
 		{
-			fengShenRoundInfo.TrainingInfo = _1;
-			_0024csb._0024uGd();
+			fengShenRoundInfo.TrainingInfo = p1;
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024Vye(int _1, int _1)
+	public void _0024KZe(int p1, int p2)
 	{
-		FengShenTrainingInfo fengShenTrainingInfo = _0024Uye();
+		FengShenTrainingInfo fengShenTrainingInfo = _0024JZe();
 		if (fengShenTrainingInfo == null)
 		{
 			return;
 		}
 		foreach (FengShenTrainingInstructionInfo instructionInfo in fengShenTrainingInfo.InstructionInfos)
 		{
-			if (instructionInfo.Id == _1)
+			if (instructionInfo.Id == p1)
 			{
-				instructionInfo.Id = _1;
-				_0024csb._0024uGd();
+				instructionInfo.Id = p2;
+				_0024Ysb._0024wHd();
 				break;
 			}
 		}
 	}
 
-	public void _0024wye(FengShenTrainingInstructionInfo _1)
+	public void _0024lZe(FengShenTrainingInstructionInfo p1)
 	{
-		FengShenTrainingInfo fengShenTrainingInfo = _0024Uye();
+		FengShenTrainingInfo fengShenTrainingInfo = _0024JZe();
 		if (fengShenTrainingInfo != null)
 		{
-			fengShenTrainingInfo.InstructionInfos.Add(_1);
-			_0024csb._0024uGd();
+			fengShenTrainingInfo.InstructionInfos.Add(p1);
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024Wye(FengShenTrainingInstructionInfo _1)
+	public void _0024LZe(FengShenTrainingInstructionInfo p1)
 	{
-		FengShenTrainingInfo fengShenTrainingInfo = _0024Uye();
+		FengShenTrainingInfo fengShenTrainingInfo = _0024JZe();
 		if (fengShenTrainingInfo != null)
 		{
-			fengShenTrainingInfo.InstructionInfos.Remove(_1);
-			_0024csb._0024uGd();
+			fengShenTrainingInfo.InstructionInfos.Remove(p1);
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public int _0024xye(int _1)
+	public int _0024mZe(int p1)
 	{
-		if (_0024csb.m_chiefFinishedRound.TryGetValue(_1, out var value))
+		if (_0024Ysb.m_chiefFinishedRound.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
 		return 0;
 	}
 
-	public void _0024Xye(int _1, int _1)
+	public void _0024MZe(int p1, int p2)
 	{
-		_0024csb.m_chiefFinishedRound.set_Item(_1, _1);
-		_0024csb._0024uGd();
+		_0024Ysb.m_chiefFinishedRound.set_Item(p1, p2);
+		_0024Ysb._0024wHd();
 	}
 
-	public void _0024yye(FengShenMapEventInfo _1)
+	public void _0024nZe(FengShenMapEventInfo p1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo != null)
 		{
-			int num = fengShenRoundInfo.MapEvents.FindIndex((FengShenMapEventInfo fengShenMapEventInfo) => fengShenMapEventInfo.Id == _1.Id && fengShenMapEventInfo.Location == _1.Location);
+			int num = fengShenRoundInfo.MapEvents.FindIndex((FengShenMapEventInfo fengShenMapEventInfo) => fengShenMapEventInfo.Id == p1.Id && fengShenMapEventInfo.Location == p1.Location);
 			if (num == -1)
 			{
-				fengShenRoundInfo.MapEvents.Add(_1);
+				fengShenRoundInfo.MapEvents.Add(p1);
 			}
 			else
 			{
-				fengShenRoundInfo.MapEvents.set_Item(num, _1);
+				fengShenRoundInfo.MapEvents.set_Item(num, p1);
 			}
-			_0024csb._0024uGd();
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024Yye(int _1, int _1, bool _1)
+	public void _0024NZe(int p1, int p2, bool p3)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo != null)
 		{
-			int num = fengShenRoundInfo.MapEvents.FindIndex((FengShenMapEventInfo fengShenMapEventInfo2) => fengShenMapEventInfo2.Location == _1);
+			int num = fengShenRoundInfo.MapEvents.FindIndex((FengShenMapEventInfo fengShenMapEventInfo2) => fengShenMapEventInfo2.Location == p2);
 			if (num == -1)
 			{
 				FengShenMapEventInfo item = new FengShenMapEventInfo
 				{
-					Id = _1,
-					Location = _1,
-					IsFinished = _1
+					Id = p1,
+					Location = p2,
+					IsFinished = p3
 				};
 				fengShenRoundInfo.MapEvents.Add(item);
 			}
-			else if (_1 == 0)
+			else if (p1 == 0)
 			{
 				fengShenRoundInfo.MapEvents.RemoveAt(num);
 			}
 			else
 			{
 				FengShenMapEventInfo fengShenMapEventInfo = fengShenRoundInfo.MapEvents.get_Item(num);
-				fengShenMapEventInfo.Id = _1;
-				fengShenMapEventInfo.IsFinished = _1;
+				fengShenMapEventInfo.Id = p1;
+				fengShenMapEventInfo.IsFinished = p3;
 			}
-			_0024csb._0024uGd();
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024zye(IEnumerable<FengShenMapEventInfo> _1)
+	public void _0024oZe(IEnumerable<FengShenMapEventInfo> p1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo != null)
 		{
 			fengShenRoundInfo.MapEvents.Clear();
-			fengShenRoundInfo.MapEvents.AddRange(_1);
-			_0024csb._0024uGd();
+			fengShenRoundInfo.MapEvents.AddRange(p1);
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024Zye()
+	public void _0024OZe()
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo != null)
 		{
 			fengShenRoundInfo.MapEvents.Clear();
-			_0024csb._0024uGd();
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024aYe(int _1, int _1)
+	public void _0024pZe(int p1, int p2)
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo != null)
 		{
-			FengShenBattleScheduleInfo fengShenBattleScheduleInfo = new FengShenBattleScheduleInfo(_1);
-			fengShenBattleScheduleInfo.EffectGroupId = _1;
+			FengShenBattleScheduleInfo fengShenBattleScheduleInfo = new FengShenBattleScheduleInfo(p1);
+			fengShenBattleScheduleInfo.EffectGroupId = p2;
 			fengShenRoundInfo.BattleScheduleEvents.Add(fengShenBattleScheduleInfo);
-			_0024csb._0024uGd();
+			_0024Ysb._0024wHd();
 		}
 	}
 
-	public void _0024AYe()
+	public void _0024PZe()
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo == null)
 		{
 			return;
@@ -481,7 +481,7 @@ public class FengShenDataContainerBase : IFengShenDataContainerBase
 		{
 			int lifeTime = battleScheduleEvent.LifeTime - 1;
 			battleScheduleEvent.LifeTime = lifeTime;
-			if (!battleScheduleEvent._0024fHb())
+			if (!battleScheduleEvent._0024lib())
 			{
 				list.Add(battleScheduleEvent);
 			}
@@ -490,19 +490,19 @@ public class FengShenDataContainerBase : IFengShenDataContainerBase
 		{
 			fengShenRoundInfo.BattleScheduleEvents.Remove(item);
 		}
-		_0024csb._0024uGd();
+		_0024Ysb._0024wHd();
 	}
 
-	public IEnumerable<FengShenBattleScheduleInfo> _0024bYe()
+	public IEnumerable<FengShenBattleScheduleInfo> _0024qZe()
 	{
-		FengShenRoundInfo fengShenRoundInfo = _0024Hye();
+		FengShenRoundInfo fengShenRoundInfo = _0024Wze();
 		if (fengShenRoundInfo == null)
 		{
 			yield break;
 		}
 		foreach (FengShenBattleScheduleInfo battleScheduleEvent in fengShenRoundInfo.BattleScheduleEvents)
 		{
-			if (battleScheduleEvent._0024fHb())
+			if (battleScheduleEvent._0024lib())
 			{
 				yield return battleScheduleEvent;
 			}

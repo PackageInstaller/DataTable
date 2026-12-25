@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JiuRuTowerSubLevelUITask(string _1) : JiuRuTowerLevelDescBaseUITask(_1)
+public class JiuRuTowerSubLevelUITask(string p1) : JiuRuTowerLevelDescBaseUITask(p1)
 {
 	private JiuRuTowerSubLevelUIController m_mainCtrl;
 
@@ -48,7 +48,7 @@ public class JiuRuTowerSubLevelUITask(string _1) : JiuRuTowerLevelDescBaseUITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(JiuruTowerType _1, int _1, int _1)
+	public static void StartUITask(JiuruTowerType p1, int p2, int p3)
 	{
 		if (!JiuRuTowerUtil.IsJiuRuTowerOpen())
 		{
@@ -56,25 +56,25 @@ public class JiuRuTowerSubLevelUITask(string _1) : JiuRuTowerLevelDescBaseUITask
 			return;
 		}
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, TaskName);
-		uIIntentReturnable.SetParam("LevelId", _1);
-		uIIntentReturnable.SetParam("TowerType", _1);
-		uIIntentReturnable.SetParam("SubLevelId", _1);
+		uIIntentReturnable.SetParam("LevelId", p2);
+		uIIntentReturnable.SetParam("TowerType", p1);
+		uIIntentReturnable.SetParam("SubLevelId", p3);
 		if (!(UIManager.Instance.StartUITask(uIIntentReturnable) is JiuRuTowerSubLevelUITask))
 		{
 			Debug.LogError("JiuRuTowerSubLevelUITask.StartUITask start fail");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -116,7 +116,7 @@ public class JiuRuTowerSubLevelUITask(string _1) : JiuRuTowerLevelDescBaseUITask
 			m_subLevelIdList = m_curLevelInfo.SubLevelList;
 		}
 		m_characterIdList.Clear();
-		Dictionary<int, JiuruTowerFormationInfo> dictionary = m_playerContext.GamePlayer._0024hAe();
+		Dictionary<int, JiuruTowerFormationInfo> dictionary = m_playerContext.GamePlayer._0024jBe();
 		JiuruTowerFormationInfo value = null;
 		dictionary.TryGetValue(m_subLevelId, out value);
 		if (value != null)
@@ -133,11 +133,11 @@ public class JiuRuTowerSubLevelUITask(string _1) : JiuRuTowerLevelDescBaseUITask
 		m_mainCtrl.UpdateAffixDescPanel(configDataJiuruSubLevelInfo.AffixIdList, m_towerType);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_baseCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_baseCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnNextLevelButtonClick(UIControllerBase _1)
+	private void OnNextLevelButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuTowerSubLevelUITask.OnNextLevelButtonClick");
 		int num = m_subLevelIdList.IndexOf(m_subLevelId);
@@ -148,7 +148,7 @@ public class JiuRuTowerSubLevelUITask(string _1) : JiuRuTowerLevelDescBaseUITask
 		}
 	}
 
-	private void OnPreLevelButtonClick(UIControllerBase _1)
+	private void OnPreLevelButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuTowerSubLevelUITask.OnPreLevelButtonClick");
 		int num = m_subLevelIdList.IndexOf(m_subLevelId);
@@ -159,7 +159,7 @@ public class JiuRuTowerSubLevelUITask(string _1) : JiuRuTowerLevelDescBaseUITask
 		}
 	}
 
-	private void OnResetButtonClick(UIControllerBase _1)
+	private void OnResetButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuTowerSubLevelUITask.OnResetButtonClick");
 		if (JiuRuTowerUtil.IsLevelClear(m_curLevelId))
@@ -191,18 +191,18 @@ public class JiuRuTowerSubLevelUITask(string _1) : JiuRuTowerLevelDescBaseUITask
 		jiuRuTowerResetSubLevelFormationNetTask.Start();
 	}
 
-	protected override void OnBattleButtonClick(UIControllerBase _1)
+	protected override void OnBattleButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuTowerLevelDescBaseUITask.OnBattleButtonClick");
 		ConfigDataJiuruSubLevelInfo configDataJiuruSubLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruSubLevelInfo(m_subLevelId);
 		SendBattleStartNetTask(m_towerType, m_curLevelId, m_subLevelId, configDataJiuruSubLevelInfo.BattleSceneId);
 	}
 
-	protected new virtual void InitPipeLineCtx(UIIntent _1)
+	protected new virtual void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
-			base.InitPipeLineCtx(_1);
+			base.InitPipeLineCtx(p1);
 			m_subLevelId = uIIntentCustom.GetStructParam<int>("SubLevelId");
 		}
 	}

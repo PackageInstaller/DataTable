@@ -36,17 +36,17 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 			EventOnButtonClick = null;
 		}
 
-		public void UpdateItem(ItemInfo _1)
+		public void UpdateItem(ItemInfo p1)
 		{
-			m_itemInfo = _1;
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
+			m_itemInfo = p1;
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.ItemId);
 			m_image.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			long num = ((_1.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ajD((CurrencyType)_1.ItemId) : GameStaticVar.gamePlayer._0024Qtd(_1.ItemId, _1.ItemType));
-			string format = ((num >= _1.Count) ? "<size=48>{0}</size>/{1}" : "<color=#FD4C4CFF><size=48>{0}</size></color>/{1}");
-			m_valueText.text = string.Format(format, num, _1.Count);
+			long num = ((p1.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ckD((CurrencyType)p1.ItemId) : GameStaticVar.gamePlayer._0024Sud(p1.ItemId, p1.ItemType));
+			string format = ((num >= p1.Count) ? "<size=48>{0}</size>/{1}" : "<color=#FD4C4CFF><size=48>{0}</size></color>/{1}");
+			m_valueText.text = string.Format(format, num, p1.Count);
 		}
 
-		private void OnButtonClick(UIControllerBase _1)
+		private void OnButtonClick(UIControllerBase p1)
 		{
 			if (EventOnButtonClick != null)
 			{
@@ -66,34 +66,34 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 		[AutoBind("./ValueGroup/Symbol", AutoBindAttribute.InitState.NotInit, false)]
 		public GameObject m_addSymbol;
 
-		public void UpdateItem(ConfigDataCharPropertiesTemplate _1, PropertiesId _1)
+		public void UpdateItem(ConfigDataCharPropertiesTemplate p1, PropertiesId p2)
 		{
-			gameObject.SetActiveSafely(_1: false);
-			if (_1 == null)
+			gameObject.SetActiveSafely(p2: false);
+			if (p1 == null)
 			{
 				return;
 			}
-			foreach (CommonPropertyInfo properties in _1.PropertiesList)
+			foreach (CommonPropertyInfo properties in p1.PropertiesList)
 			{
-				if (properties.Id == _1)
+				if (properties.Id == p2)
 				{
-					m_valueText.gameObject.SetActiveSafely(_1: true);
-					m_addValueText.gameObject.SetActiveSafely(_1: false);
-					m_addSymbol.gameObject.SetActiveSafely(_1: false);
+					m_valueText.gameObject.SetActiveSafely(p2: true);
+					m_addValueText.gameObject.SetActiveSafely(p2: false);
+					m_addSymbol.gameObject.SetActiveSafely(p2: false);
 					m_valueText.text = properties.Value.ToString();
-					gameObject.SetActiveSafely(_1: true);
+					gameObject.SetActiveSafely(p2: true);
 					break;
 				}
 			}
 		}
 
-		public void UpdateValue(int _1)
+		public void UpdateValue(int p1)
 		{
-			gameObject.SetActiveSafely(_1: false);
-			m_valueText.text = _1.ToString();
-			m_valueText.gameObject.SetActiveSafely(_1: true);
-			m_addValueText.gameObject.SetActiveSafely(_1: false);
-			m_addSymbol.gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
+			m_valueText.text = p1.ToString();
+			m_valueText.gameObject.SetActiveSafely(p2: true);
+			m_addValueText.gameObject.SetActiveSafely(p2: false);
+			m_addSymbol.gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -125,21 +125,21 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 			m_skillCtrl.EventOnSkillItemClick += OnSkillItemClick;
 		}
 
-		public void UpdateItem(int _1, bool _1, int _1)
+		public void UpdateItem(int p1, bool p2, int p3)
 		{
-			m_stateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Lock");
-			m_skillCtrl.ShowSkillItemInfo(_1, SBSectMechanismUIUtil.GetSkillType(_1));
-			if (!_1)
+			m_stateCtrl.SetToUIStateExtra(p2 ? "Normal" : "Lock");
+			m_skillCtrl.ShowSkillItemInfo(p1, SBSectMechanismUIUtil.GetSkillType(p1));
+			if (!p2)
 			{
-				m_unlockText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectOrganSkillLockTip), UIUtility.GetChineseNumbers(_1));
+				m_unlockText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectOrganSkillLockTip), UIUtility.GetChineseNumbers(p3));
 			}
 		}
 
-		private void OnSkillItemClick(CharacterSkillItemUIController _1, IStaticActor _1)
+		private void OnSkillItemClick(CharacterSkillItemUIController p1, IStaticActor p2)
 		{
-			if (_1.SkillId > 0 && EventOnShowSkillDesc != null)
+			if (p1.SkillId > 0 && EventOnShowSkillDesc != null)
 			{
-				EventOnShowSkillDesc(_1.SkillId, _1.SkillType);
+				EventOnShowSkillDesc(p1.SkillId, p1.SkillType);
 			}
 		}
 	}
@@ -272,7 +272,7 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_organItemObj.SetActiveSafely(_1: false);
+		m_organItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_organItemObj);
 		GameObjectUtility.AddControllerToGameObject<SBSectMechanismOrganItemUIController>(m_organItemObj);
 		m_easyObjectPool.GetPoolInfoByName("OrganItem").prefab = m_organItemObj;
@@ -291,7 +291,7 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 		m_requestItemCtrl2.EventOnButtonClick += OnRequestItemClick;
 		GameObjectUtility.AddControllerToGameObject<SkillItemUICtrl>(m_skillObj);
 		m_skillItemPool.Setup(m_skillObj, m_skillRoot);
-		m_skillObj.SetActiveSafely(_1: false);
+		m_skillObj.SetActiveSafely(p2: false);
 		m_featureDescText.OnLinkClick.AddListener(OnContentLinkTextClick);
 	}
 
@@ -301,34 +301,34 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 		m_scrollRect.onValueChanged.RemoveListener(OnScrollDrag);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("OrganItem" != _1))
+		if (!("OrganItem" != p1))
 		{
-			SBSectMechanismOrganItemUIController component = _1.GetComponent<SBSectMechanismOrganItemUIController>();
+			SBSectMechanismOrganItemUIController component = p2.GetComponent<SBSectMechanismOrganItemUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnRewardItemFill);
 			component.EventOnclick += OnOrganItemClick;
 		}
 	}
 
-	public void UpdatePanel(int _1, List<int> _1, bool _1, Dictionary<int, int> _1)
+	public void UpdatePanel(int p1, List<int> p2, bool p3, Dictionary<int, int> p4)
 	{
-		m_organIdList = _1;
-		m_selectedOrganId = _1;
+		m_organIdList = p2;
+		m_selectedOrganId = p1;
 		m_scrollRect.totalCount = m_organIdList.Count;
-		m_scrollRect.RefillCells((!_1) ? m_scrollRect.StartItemIndex : 0, _1);
-		int num = GameStaticVar.gamePlayer._0024Hde(m_selectedOrganId);
-		int organLevel = SBSectMechanismUIUtil.GetOrganLevel(_1);
-		ConfigDataSelfBuildSectOrganInfo configDataSelfBuildSectOrganInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(_1);
-		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = SelfBuildSectHelper._0024xlb(_1, (organLevel == 0) ? 1 : organLevel);
+		m_scrollRect.RefillCells((!p3) ? m_scrollRect.StartItemIndex : 0, p3);
+		int num = GameStaticVar.gamePlayer._0024qee(m_selectedOrganId);
+		int organLevel = SBSectMechanismUIUtil.GetOrganLevel(p1);
+		ConfigDataSelfBuildSectOrganInfo configDataSelfBuildSectOrganInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(p1);
+		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = SelfBuildSectHelper._0024dmb(p1, (organLevel == 0) ? 1 : organLevel);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataSelfBuildSectOrganLevelInfo.CharacterId);
-		ConfigDataCharPropertiesTemplate configDataCharPropertiesTemplate = ((configDataCharacterInfo != null) ? ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(configDataCharacterInfo.PropertiesTemplateGroupIds.get_Item(0)) : null);
+		ConfigDataCharPropertiesTemplate p5 = ((configDataCharacterInfo != null) ? ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(configDataCharacterInfo.PropertiesTemplateGroupIds.get_Item(0)) : null);
 		ConfigDataFacilitieInfo configDataFacilitieInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(configDataSelfBuildSectOrganLevelInfo.FacilitieId);
 		bool flag = configDataCharacterInfo != null;
 		m_typeStateCtrl.SetToUIStateExtra(flag ? "Organ" : "Trap");
 		SBSectMechanismUIUtil.SetOrganTypeState(m_typeIconStateCtrl, configDataSelfBuildSectOrganInfo.Type);
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataSelfBuildSectOrganLevelInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataSelfBuildSectOrganLevelInfo.NameStrKey);
 		m_levelText.text = $"<size=54>{organLevel}</size>/{num}";
 		m_rangeText.text = configDataSelfBuildSectOrganInfo.Range.ToString();
 		m_costText.text = configDataSelfBuildSectOrganInfo.Cost.ToString();
@@ -346,19 +346,19 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 		m_levelStateCtrl.SetToUIStateExtra((organLevel == 0) ? "Lock" : "Normal");
 		if (flag)
 		{
-			m_hpPropCtrl.UpdateItem(configDataCharPropertiesTemplate, PropertiesId.PropertiesId_HpBaseMax);
-			m_countPropCtrl.UpdateValue(GameStaticVar.gamePlayer._0024ide(m_selectedOrganId));
-			m_dfPropCtrl.UpdateItem(configDataCharPropertiesTemplate, PropertiesId.PropertiesId_PhysicDefendBase);
-			m_atPropCtrl.UpdateItem(configDataCharPropertiesTemplate, PropertiesId.PropertiesId_AttackBase);
-			m_mdPropCtrl.UpdateItem(configDataCharPropertiesTemplate, PropertiesId.PropertiesId_MagicDefendBase);
-			m_maPropCtrl.UpdateItem(configDataCharPropertiesTemplate, PropertiesId.PropertiesId_SpiritBase);
+			m_hpPropCtrl.UpdateItem(p5, PropertiesId.PropertiesId_HpBaseMax);
+			m_countPropCtrl.UpdateValue(GameStaticVar.gamePlayer._0024Qee(m_selectedOrganId));
+			m_dfPropCtrl.UpdateItem(p5, PropertiesId.PropertiesId_PhysicDefendBase);
+			m_atPropCtrl.UpdateItem(p5, PropertiesId.PropertiesId_AttackBase);
+			m_mdPropCtrl.UpdateItem(p5, PropertiesId.PropertiesId_MagicDefendBase);
+			m_maPropCtrl.UpdateItem(p5, PropertiesId.PropertiesId_SpiritBase);
 		}
 		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(configDataSelfBuildSectOrganLevelInfo.Feature);
 		if (configDataPassiveSkillInfo != null)
 		{
-			m_featureDescText.SetContentText(ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey));
+			m_featureDescText.SetContentText(ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.DescStrKey));
 		}
-		List<int> organMaxLevelSkill = SBSectMechanismUIUtil.GetOrganMaxLevelSkill(_1);
+		List<int> organMaxLevelSkill = SBSectMechanismUIUtil.GetOrganMaxLevelSkill(p1);
 		bool flag2 = flag && organMaxLevelSkill != null && organMaxLevelSkill.Count > 0;
 		m_skillGroupRoot.SetToUIStateExtra(flag2 ? "Normal" : "NoSkill");
 		if (flag2)
@@ -366,15 +366,15 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 			m_skillItemPool.Deactive();
 			foreach (int item in organMaxLevelSkill)
 			{
-				SkillItemUICtrl skillItemUICtrl = m_skillItemPool.Allocate(out var _2);
-				if (_2)
+				SkillItemUICtrl skillItemUICtrl = m_skillItemPool.Allocate(out var p6);
+				if (p6)
 				{
 					skillItemUICtrl.Init();
 					skillItemUICtrl.EventOnShowSkillDesc += OnSkillItemClick;
 				}
-				if (_1.ContainsKey(item))
+				if (p4.ContainsKey(item))
 				{
-					skillItemUICtrl.UpdateItem(item, _1.get_Item(item) <= organLevel, _1.get_Item(item));
+					skillItemUICtrl.UpdateItem(item, p4.get_Item(item) <= organLevel, p4.get_Item(item));
 					continue;
 				}
 				Debug.LogErrorFormat("OrganSkillUnlockInfo do not contain skillId : {0}", item);
@@ -389,78 +389,78 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 		{
 			m_buttonGroupStateCtrl.SetToUIStateExtra("Lock");
 			ConfigDataSelfBuildSectOrganSurgeryInfo configDataSelfBuildSectOrganSurgeryInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganSurgeryInfo(configDataSelfBuildSectOrganInfo.UnlockConditions.get_Item(0).P1);
-			m_lockText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectOrganLockTip), ConfigDataUtils._0024MGb(configDataSelfBuildSectOrganSurgeryInfo.NameStrKey));
+			m_lockText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectOrganLockTip), ConfigDataUtils._0024Shb(configDataSelfBuildSectOrganSurgeryInfo.NameStrKey));
 			return;
 		}
 		m_buttonGroupStateCtrl.SetToUIStateExtra("Upgrade");
-		int _3 = 0;
-		bool flag3 = GameStaticVar.gamePlayer._0024aPD(configDataSelfBuildSectOrganLevelInfo.UpgradationConditions, out _3);
-		m_levelUpButtonStateCtrl.SetToUIStateExtra(GameStaticVar.gamePlayer._0024Gde(m_selectedOrganId, out _3) ? "Normal" : "Gray");
-		m_requestItemCtrl1.SetActiveSafely(_1: false);
-		m_requestItemCtrl2.SetActiveSafely(_1: false);
+		int p7 = 0;
+		bool flag3 = GameStaticVar.gamePlayer._0024cQD(configDataSelfBuildSectOrganLevelInfo.UpgradationConditions, out p7);
+		m_levelUpButtonStateCtrl.SetToUIStateExtra(GameStaticVar.gamePlayer._0024pee(m_selectedOrganId, out p7) ? "Normal" : "Gray");
+		m_requestItemCtrl1.SetActiveSafely(p2: false);
+		m_requestItemCtrl2.SetActiveSafely(p2: false);
 		if (configDataSelfBuildSectOrganLevelInfo.UpgradationCost.Count > 0)
 		{
-			m_requestItemCtrl1.SetActiveSafely(_1: true);
+			m_requestItemCtrl1.SetActiveSafely(p2: true);
 			m_requestItemCtrl1.UpdateItem(configDataSelfBuildSectOrganLevelInfo.UpgradationCost.get_Item(0));
 		}
 		if (configDataSelfBuildSectOrganLevelInfo.UpgradationCost.Count > 1)
 		{
-			m_requestItemCtrl2.SetActiveSafely(_1: true);
+			m_requestItemCtrl2.SetActiveSafely(p2: true);
 			m_requestItemCtrl2.UpdateItem(configDataSelfBuildSectOrganLevelInfo.UpgradationCost.get_Item(1));
 		}
-		m_conditionRoot.SetActiveSafely(_1: false);
+		m_conditionRoot.SetActiveSafely(p2: false);
 		if (!flag3)
 		{
-			m_conditionRoot.SetActiveSafely(_1: true);
+			m_conditionRoot.SetActiveSafely(p2: true);
 			ConfigDataSelfBuildSectOrganSurgeryInfo configDataSelfBuildSectOrganSurgeryInfo2 = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganSurgeryInfo(configDataSelfBuildSectOrganLevelInfo.UpgradationConditions.get_Item(0).P1);
-			m_conditionText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectOrganUpgradeConditionTip), ConfigDataUtils._0024MGb(configDataSelfBuildSectOrganSurgeryInfo2.NameStrKey));
+			m_conditionText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectOrganUpgradeConditionTip), ConfigDataUtils._0024Shb(configDataSelfBuildSectOrganSurgeryInfo2.NameStrKey));
 		}
 	}
 
-	private void OnScrollDrag(Vector2 _1)
+	private void OnScrollDrag(Vector2 p1)
 	{
 		RectTransform component = m_scrollRect.content.GetComponent<RectTransform>();
 		m_frameRootRect.anchoredPosition = component.anchoredPosition;
 	}
 
-	private void OnRewardItemFill(UIControllerBase _1)
+	private void OnRewardItemFill(UIControllerBase p1)
 	{
-		SBSectMechanismOrganItemUIController sBSectMechanismOrganItemUIController = _1 as SBSectMechanismOrganItemUIController;
+		SBSectMechanismOrganItemUIController sBSectMechanismOrganItemUIController = p1 as SBSectMechanismOrganItemUIController;
 		if (!(sBSectMechanismOrganItemUIController == null) && m_organIdList.IsIndexValid(sBSectMechanismOrganItemUIController.Index))
 		{
 			sBSectMechanismOrganItemUIController.UpdateItem(m_organIdList.get_Item(sBSectMechanismOrganItemUIController.Index), m_selectedOrganId);
 		}
 	}
 
-	private void OnOrganItemClick(int _1)
+	private void OnOrganItemClick(int p1)
 	{
 		if (EventOnOrganItemClick != null)
 		{
-			EventOnOrganItemClick(_1);
+			EventOnOrganItemClick(p1);
 		}
 	}
 
-	private void OnSkillItemClick(int _1, SkillTypeEnum _1)
+	private void OnSkillItemClick(int p1, SkillTypeEnum p2)
 	{
-		if (_1 > 0 && EventOnOrganSkillItemClick != null)
+		if (p1 > 0 && EventOnOrganSkillItemClick != null)
 		{
-			EventOnOrganSkillItemClick(_1, _1);
+			EventOnOrganSkillItemClick(p1, p2);
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
 		if (EventOnContentLinkTextClick != null)
 		{
-			EventOnContentLinkTextClick(_1, _1);
+			EventOnContentLinkTextClick(p1, p2);
 		}
 	}
 
-	private void OnRequestItemClick(int _1, GameObject _1)
+	private void OnRequestItemClick(int p1, GameObject p2)
 	{
 		if (EventOnRequestItemClick != null)
 		{
-			EventOnRequestItemClick(_1, _1);
+			EventOnRequestItemClick(p1, p2);
 		}
 	}
 }

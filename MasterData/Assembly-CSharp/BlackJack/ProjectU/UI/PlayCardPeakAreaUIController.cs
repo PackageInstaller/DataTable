@@ -38,10 +38,10 @@ public class PlayCardPeakAreaUIController : UIControllerBase
 	[AutoBind("./InfoGroup/RightGroup/Text (1)", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_winNumText;
 
-	public void UpdateView(BusinessCard _1)
+	public void UpdateView(BusinessCard p1)
 	{
-		m_businessCard = _1;
-		m_isMyself = m_businessCard.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024ojD());
+		m_businessCard = p1;
+		m_isMyself = m_businessCard.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024qkD());
 		ShowInternal();
 	}
 
@@ -64,7 +64,7 @@ public class PlayCardPeakAreaUIController : UIControllerBase
 		m_scoreText.text = peakArenaInfo.Score.ToString();
 		m_winNumText.text = peakArenaInfo.Wins.ToString();
 		m_scoreText.SetActiveSafely(peakArenaInfo.Grade >= 16);
-		PeakArenaUtils.AttachGradeIcon(peakArenaInfo.Grade, m_gradeIconDummy.transform, _1: true);
+		PeakArenaUtils.AttachGradeIcon(peakArenaInfo.Grade, m_gradeIconDummy.transform, p3: true);
 		int playOffRank = peakArenaInfo.PlayOffRank;
 		if (playOffRank == 0)
 		{
@@ -78,7 +78,7 @@ public class PlayCardPeakAreaUIController : UIControllerBase
 		else
 		{
 			m_topGroup.SetToUIStateExtra("Rank");
-			m_rankText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOGrade), playOffRank);
+			m_rankText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKOGrade), playOffRank);
 		}
 	}
 }

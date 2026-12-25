@@ -4,18 +4,18 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufDepriveAction : ActorBufTriggerable
 {
-	protected ActorBufDepriveAction(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufDepriveAction(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		if (m_owner._0024HFC())
+		if (m_owner._0024dGC())
 		{
-			m_owner._0024pFC();
-			m_owner._0024ljC(_1: true);
-			m_owner._0024aab(m_owner);
+			m_owner._0024KGC();
+			m_owner._0024hkC(p1: true);
+			m_owner._0024EAb(m_owner);
 		}
 	}
 }

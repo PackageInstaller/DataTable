@@ -24,7 +24,7 @@ public class ScreenRecorderUI : PrefabControllerBase, IBeginDragHandler, IEventS
 	private void OnDisable()
 	{
 		m_isOn = false;
-		ToggleScreenRecord(_1: false);
+		ToggleScreenRecord(p1: false);
 	}
 
 	private void Awake()
@@ -33,9 +33,9 @@ public class ScreenRecorderUI : PrefabControllerBase, IBeginDragHandler, IEventS
 		ToggleScreenRecord();
 	}
 
-	public void Init(bool _1)
+	public void Init(bool p1)
 	{
-		m_isOn = _1;
+		m_isOn = p1;
 		m_recordIndicator = GameObjectUtility.FindChildGameObject(gameObject, "RecordingIndicator");
 		m_recordTimerText = GameObjectUtility.FindChildComponent<Text>(gameObject, "TimeText");
 		m_screenRecordToggle = GameObjectUtility.FindChildComponent<Button>(gameObject, "Button");
@@ -49,14 +49,14 @@ public class ScreenRecorderUI : PrefabControllerBase, IBeginDragHandler, IEventS
 		ToggleScreenRecord();
 	}
 
-	private void ToggleScreenRecord(bool _1 = true)
+	private void ToggleScreenRecord(bool p1 = true)
 	{
 		if (!(m_recordIndicator == null))
 		{
 			CommonUIStateController component = gameObject.GetComponent<CommonUIStateController>();
-			if ((bool)component & _1)
+			if ((bool)component & p1)
 			{
-				component.SetToUIStateExtra(m_isOn ? "Open" : "Close", true);
+				component.SetToUIStateExtra(m_isOn ? "Open" : "Close", p2: true);
 			}
 			m_recordIndicator.SetActiveSafely(m_isOn);
 			m_recordTimerText.SetActiveSafely(m_isOn);
@@ -73,7 +73,7 @@ public class ScreenRecorderUI : PrefabControllerBase, IBeginDragHandler, IEventS
 		}
 	}
 
-	private string FormatRecordTimeString(float _1)
+	private string FormatRecordTimeString(float p1)
 	{
 		return $"{(int)m_recordTime / 60}:{(int)m_recordTime % 60}";
 	}
@@ -91,25 +91,25 @@ public class ScreenRecorderUI : PrefabControllerBase, IBeginDragHandler, IEventS
 		UpdateScreenRecord();
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
-		SetDraggedPosition(_1);
+		SetDraggedPosition(p1);
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
-		SetDraggedPosition(_1);
+		SetDraggedPosition(p1);
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
-		SetDraggedPosition(_1);
+		SetDraggedPosition(p1);
 	}
 
-	private void SetDraggedPosition(PointerEventData _1)
+	private void SetDraggedPosition(PointerEventData p1)
 	{
 		RectTransform component = gameObject.GetComponent<RectTransform>();
-		if (RectTransformUtility.ScreenPointToWorldPointInRectangle(component, _1.position, _1.pressEventCamera, out var worldPoint))
+		if (RectTransformUtility.ScreenPointToWorldPointInRectangle(component, p1.position, p1.pressEventCamera, out var worldPoint))
 		{
 			component.position = worldPoint;
 		}
@@ -117,12 +117,12 @@ public class ScreenRecorderUI : PrefabControllerBase, IBeginDragHandler, IEventS
 
 	private void StartRecord()
 	{
-		Singleton<SDKProxy>.Instance.ScreenRecord(_1: true);
+		Singleton<SDKProxy>.Instance.ScreenRecord(p1: true);
 	}
 
 	private void StopRecord()
 	{
-		Singleton<SDKProxy>.Instance.ScreenRecord(_1: false);
+		Singleton<SDKProxy>.Instance.ScreenRecord(p1: false);
 	}
 
 	private void UpdateScreenRecord()

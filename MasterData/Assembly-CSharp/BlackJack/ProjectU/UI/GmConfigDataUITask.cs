@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GmConfigDataUITask(string _1) : UITask(_1)
+public class GmConfigDataUITask(string p1) : UITask(p1)
 {
 	private List<GMCaptureFileInfo> m_compareCaptures;
 
@@ -54,8 +54,8 @@ public class GmConfigDataUITask(string _1) : UITask(_1)
 
 	public static GmConfigDataUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(GmConfigDataUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is GmConfigDataUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(GmConfigDataUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is GmConfigDataUITask result))
 		{
 			Debug.LogError("start GmConfigDataUITask error");
 			return null;
@@ -114,19 +114,19 @@ public class GmConfigDataUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Stop();
 		ReturnPrevUITask();
 	}
 
-	private void OnRefreshBtnClick(UIControllerBase _1)
+	private void OnRefreshBtnClick(UIControllerBase p1)
 	{
 		InitConfigDataInfo();
 		m_mainCtrl.UpdateConfigInfoUI(m_configDataLoadInfos, m_sortType);
 	}
 
-	private void OnCaptureBtnClick(UIControllerBase _1)
+	private void OnCaptureBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnCaptureBtnClick");
 		InitConfigDataInfo();
@@ -134,69 +134,69 @@ public class GmConfigDataUITask(string _1) : UITask(_1)
 		GMConfigDataHelper.Save(GMConfigCapture.Create(m_configDataLoadInfos.Values.ToList()));
 	}
 
-	private void OnConfigInfoBtnClick(UIControllerBase _1)
+	private void OnConfigInfoBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnConfigInfoBtnClick");
 		RefreshUIView(GMConfigUIViewType.ConfigInfo);
 	}
 
-	private void OnCaptureListBtnClick(UIControllerBase _1)
+	private void OnCaptureListBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnCaptureListBtnClick");
 		RefreshUIView(GMConfigUIViewType.CaptureList);
 	}
 
-	private void OnClearCaptureBtnClick(UIControllerBase _1)
+	private void OnClearCaptureBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnClearCaptureBtnClick");
 		GMConfigDataHelper.ClearCaptureFile();
 		RefreshUIView(m_viewType);
 	}
 
-	private void OnCompareCaptureBtnClick(UIControllerBase _1)
+	private void OnCompareCaptureBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnCompareCaptureBtnClick");
 		m_compareCaptures = m_mainCtrl.m_captureListUI.m_compareCaptures;
 		RefreshUIView(GMConfigUIViewType.CaptureCompare);
 	}
 
-	private void OnSortDropDownValueChange(int _1)
+	private void OnSortDropDownValueChange(int p1)
 	{
-		Debug.Log("OnSortDropDownValueChange" + _1);
-		m_sortType = (ConfigDataSortType)_1;
+		Debug.Log("OnSortDropDownValueChange" + p1);
+		m_sortType = (ConfigDataSortType)p1;
 		RefreshUIView(m_viewType);
 	}
 
-	private void RefreshUIView(GMConfigUIViewType _1)
+	private void RefreshUIView(GMConfigUIViewType p1)
 	{
-		m_viewType = _1;
-		m_mainCtrl.m_configInfo.SetActiveSafely(_1: false);
-		m_mainCtrl.m_captureListInfo.SetActiveSafely(_1: false);
-		m_mainCtrl.m_captureCompareInfo.SetActiveSafely(_1: false);
-		m_mainCtrl.m_refreshButton.SetActiveSafely(_1: false);
-		m_mainCtrl.m_sortDropdown.SetActiveSafely(_1: false);
-		m_mainCtrl.m_captureBtn.SetActiveSafely(_1: false);
-		m_mainCtrl.m_clearCaptureBtn.SetActiveSafely(_1: false);
-		m_mainCtrl.m_searchInputField.SetActiveSafely(_1: false);
+		m_viewType = p1;
+		m_mainCtrl.m_configInfo.SetActiveSafely(p2: false);
+		m_mainCtrl.m_captureListInfo.SetActiveSafely(p2: false);
+		m_mainCtrl.m_captureCompareInfo.SetActiveSafely(p2: false);
+		m_mainCtrl.m_refreshButton.SetActiveSafely(p2: false);
+		m_mainCtrl.m_sortDropdown.SetActiveSafely(p2: false);
+		m_mainCtrl.m_captureBtn.SetActiveSafely(p2: false);
+		m_mainCtrl.m_clearCaptureBtn.SetActiveSafely(p2: false);
+		m_mainCtrl.m_searchInputField.SetActiveSafely(p2: false);
 		switch (m_viewType)
 		{
 		case GMConfigUIViewType.ConfigInfo:
-			m_mainCtrl.m_configInfo.SetActiveSafely(_1: true);
-			m_mainCtrl.m_refreshButton.SetActiveSafely(_1: true);
-			m_mainCtrl.m_sortDropdown.SetActiveSafely(_1: true);
-			m_mainCtrl.m_captureBtn.SetActiveSafely(_1: true);
-			m_mainCtrl.m_searchInputField.SetActiveSafely(_1: true);
+			m_mainCtrl.m_configInfo.SetActiveSafely(p2: true);
+			m_mainCtrl.m_refreshButton.SetActiveSafely(p2: true);
+			m_mainCtrl.m_sortDropdown.SetActiveSafely(p2: true);
+			m_mainCtrl.m_captureBtn.SetActiveSafely(p2: true);
+			m_mainCtrl.m_searchInputField.SetActiveSafely(p2: true);
 			InitConfigDataInfo();
 			m_mainCtrl.UpdateConfigInfoUI(m_configDataLoadInfos, m_sortType);
 			break;
 		case GMConfigUIViewType.CaptureList:
-			m_mainCtrl.m_captureListInfo.SetActiveSafely(_1: true);
-			m_mainCtrl.m_clearCaptureBtn.SetActiveSafely(_1: true);
+			m_mainCtrl.m_captureListInfo.SetActiveSafely(p2: true);
+			m_mainCtrl.m_clearCaptureBtn.SetActiveSafely(p2: true);
 			m_mainCtrl.UpdateCaptureListUI();
 			break;
 		case GMConfigUIViewType.CaptureCompare:
-			m_mainCtrl.m_captureCompareInfo.SetActiveSafely(_1: true);
-			m_mainCtrl.m_sortDropdown.SetActiveSafely(_1: true);
+			m_mainCtrl.m_captureCompareInfo.SetActiveSafely(p2: true);
+			m_mainCtrl.m_sortDropdown.SetActiveSafely(p2: true);
 			m_mainCtrl.UpdateCompareCaptureUI(m_compareCaptures, m_sortType);
 			break;
 		}
@@ -225,9 +225,9 @@ public class GmConfigDataUITask(string _1) : UITask(_1)
 		if (m_configDataLoadInfos == null)
 		{
 			Regex regex = new Regex("m_ConfigData(.*?)Deserializer");
-			IEnumerable<FieldInfo> enumerable = from fieldInfo in type.GetFields(bindingAttr)
-				where regex.IsMatch(fieldInfo.Name)
-				select fieldInfo;
+			IEnumerable<FieldInfo> enumerable = from p1 in type.GetFields(bindingAttr)
+				where regex.IsMatch(p1.Name)
+				select p1;
 			m_configDataLoadInfos = new Dictionary<string, ConfigDataLoadInfo>();
 			foreach (FieldInfo item in enumerable)
 			{

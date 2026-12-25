@@ -8,7 +8,7 @@ using Google.Protobuf.Collections;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BuddhaMissionInfoUITask(string _1) : UITask(TaskName)
+public class BuddhaMissionInfoUITask(string p1) : UITask(TaskName)
 {
 	private int m_buddhaAffixLevelId;
 
@@ -47,20 +47,20 @@ public class BuddhaMissionInfoUITask(string _1) : UITask(TaskName)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartBuddhaMissionInfoUITask(UIIntent _1, int _1)
+	public static void StartBuddhaMissionInfoUITask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		uIIntentReturnable.SetParam(ParamKey_AffixLevelId, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
+		uIIntentReturnable.SetParam(ParamKey_AffixLevelId, p2);
 		if (!(UIManager.Instance.StartUITask(uIIntentReturnable) is BuddhaMissionInfoUITask))
 		{
 			Debug.LogError("BuddhaMissionInfoUITask.StartBuddhaMissionInfoUITask start fail");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -77,10 +77,10 @@ public class BuddhaMissionInfoUITask(string _1) : UITask(TaskName)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -168,13 +168,13 @@ public class BuddhaMissionInfoUITask(string _1) : UITask(TaskName)
 		m_mainCtrl.UpdateMissionInfo(m_buddhaAffixLevelId, m_leaderCharActor, m_enemyCharActorList);
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -183,9 +183,9 @@ public class BuddhaMissionInfoUITask(string _1) : UITask(TaskName)
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_buddhaAffixLevelId = uIIntentCustom.GetStructParam<int>(ParamKey_AffixLevelId);
 		}

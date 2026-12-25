@@ -60,13 +60,13 @@ public class BattleMenuUITask : UITask
 
 	public static void Show()
 	{
-		UIIntent uIIntent = new UIIntent(typeof(BattleMenuUITask).Name);
-		UIManager.Instance.StartUITask(uIIntent);
+		UIIntent p = new UIIntent(typeof(BattleMenuUITask).Name);
+		UIManager.Instance.StartUITask(p);
 	}
 
 	public static void StopUITask()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(BattleMenuUITask).Name, _1: false) is BattleMenuUITask battleMenuUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(BattleMenuUITask).Name, p2: false) is BattleMenuUITask battleMenuUITask)
 		{
 			if (!battleMenuUITask.m_isOpeningUI)
 			{
@@ -79,22 +79,22 @@ public class BattleMenuUITask : UITask
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		if (!BattleStaticVar.isOnlineBattle)
 		{
 			Singleton<BattleManager>.Instance.PauseProcess(ProcessHandlerState.EPauseId.BattleMenu);
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		if (!BattleStaticVar.isOnlineBattle)
 		{
 			Singleton<BattleManager>.Instance.PauseProcess(ProcessHandlerState.EPauseId.BattleMenu);
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -127,8 +127,8 @@ public class BattleMenuUITask : UITask
 		base.OnStop();
 	}
 
-	public BattleMenuUITask(string _1)
-		: base(_1)
+	public BattleMenuUITask(string p1)
+		: base(p1)
 	{
 	}
 
@@ -165,46 +165,46 @@ public class BattleMenuUITask : UITask
 	{
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			m_curSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
+			m_curSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024ied();
 			m_mainCtrl.UpdateView(m_curSceneInfo);
 		}
 	}
 
-	private void OnRetreatButtonClickCallBack(UIControllerBase _1)
+	private void OnRetreatButtonClickCallBack(UIControllerBase p1)
 	{
-		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_QuitBattle, out var _))
+		if (!m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_QuitBattle, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_QuitBattle);
 		}
 		else if (Singleton<BattleManager>.Instance.isReportReplay)
 		{
-			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaReportReplayExitTip), BattleRetreat, null);
+			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_ArenaReportReplayExitTip), BattleRetreat, null);
 		}
 		else if (BattleStaticVar.battleType == BattleType.BattleType_ArenaAttack)
 		{
-			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaEndBattle), BattleRetreat, null);
+			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_ArenaEndBattle), BattleRetreat, null);
 		}
 		else if (BattleStaticVar.battleType == BattleType.BattleType_GuildBattleAttack || BattleStaticVar.battleType == BattleType.BattleType_GuildBattlePveHero || BattleStaticVar.battleType == BattleType.BattleType_GuildBattlePveMonster)
 		{
-			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleQuitConfirm), BattleRetreat, null);
+			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleQuitConfirm), BattleRetreat, null);
 		}
 		else if ((BattleStaticVar.battleType == BattleType.BattleType_PeakArena || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaLobby || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaPlus || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaOldWorld) && BattleStaticVar.isSpectator)
 		{
 			m_messageBoxId = MessageBox.Show(StringTableId.StringTableId_StringTable_MsgBoxAudienceExitWatch, BattleRetreat, null);
 		}
-		else if (BattleStaticVar.battleType == BattleType.BattleType_AbysslChallenge || (BattleStaticVar.battleType == BattleType.BattleType_SouShenBoss && GameStaticVar.gamePlayer._0024IJd(1) == 1) || BattleStaticVar.battleType == BattleType.BattleType_XiyouBoss)
+		else if (BattleStaticVar.battleType == BattleType.BattleType_AbysslChallenge || (BattleStaticVar.battleType == BattleType.BattleType_SouShenBoss && GameStaticVar.gamePlayer._0024KKd(1) == 1) || BattleStaticVar.battleType == BattleType.BattleType_XiyouBoss)
 		{
-			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AbyssChallengeEndBattle), BattleRetreat, null);
+			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_AbyssChallengeEndBattle), BattleRetreat, null);
 		}
 		else if (BattleStaticVar.battleType == BattleType.BattleType_AbysslChallengeNewHard)
 		{
-			if (GameStaticVar.gamePlayer._0024OSd())
+			if (GameStaticVar.gamePlayer._0024QTd())
 			{
-				m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AbyssChallengeNewHardFirstHalfBattleRetreatTip), BattleRetreat, null);
+				m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_AbyssChallengeNewHardFirstHalfBattleRetreatTip), BattleRetreat, null);
 			}
 			else
 			{
-				m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AbyssChallengeEndBattle), BattleRetreat, null);
+				m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_AbyssChallengeEndBattle), BattleRetreat, null);
 			}
 		}
 		else if (BattleStaticVar.battleType == BattleType.BattleType_SixXuanXu)
@@ -213,41 +213,41 @@ public class BattleMenuUITask : UITask
 		}
 		else if (BattleStaticVar.battleType == BattleType.BattleType_TearlessGate)
 		{
-			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateTip3), BattleRetreat, null);
+			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_TearlessGateTip3), BattleRetreat, null);
 		}
 		else if (BattleStaticVar.battleType == BattleType.BattleType_SelfBuildSect)
 		{
 			m_messageBoxId = MessageBox.Show(StringTableId.StringTableId_SBSectBattleQuitConfirmTip.GetString(), BattleRetreat, null);
 		}
-		else if (BattleHelper._0024zUb())
+		else if (BattleHelper._0024GVb())
 		{
-			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AbyssChallengeEndBattle), BattleRetreat, null);
+			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_AbyssChallengeEndBattle), BattleRetreat, null);
 		}
 		else if (BattleStaticVar.isOnlineBattle || (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.curBattleStateType != EBattleStateType.Prepare))
 		{
-			int num = BattleHelper._0024eUb(BattleStaticVar.battleType);
+			int num = BattleHelper._0024Lvb(BattleStaticVar.battleType);
 			if (num > 0)
 			{
-				string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_EndBattleCostEnergy), num);
-				if (BattleStaticVar.isTeamUpMode && Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.curBattleStateType == EBattleStateType.MainBattleScene && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_TeamQuitVote, 0, false))
+				string p3 = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_EndBattleCostEnergy), num);
+				if (BattleStaticVar.isTeamUpMode && Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.curBattleStateType == EBattleStateType.MainBattleScene && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_TeamQuitVote, 0, p3: false))
 				{
-					string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleVote2Retreat);
-					string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleForce2Retreat);
-					m_messageBoxId = MessageBox.Show(text, BattleVoteRetreat, BattleRetreat, text2, text3, MessageBoxType.Normal, _1: true);
+					string p4 = ConfigDataUtils._0024thb(StringTableId.StringTableId_BattleVote2Retreat);
+					string p5 = ConfigDataUtils._0024thb(StringTableId.StringTableId_BattleForce2Retreat);
+					m_messageBoxId = MessageBox.Show(p3, BattleVoteRetreat, BattleRetreat, p4, p5, MessageBoxType.Normal, p7: true);
 				}
 				else
 				{
-					m_messageBoxId = MessageBox.Show(text, BattleRetreat, null);
+					m_messageBoxId = MessageBox.Show(p3, BattleRetreat, null);
 				}
 			}
 			else
 			{
-				m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_EndBattle), BattleRetreat, null);
+				m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_EndBattle), BattleRetreat, null);
 			}
 		}
 		else
 		{
-			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_EndBattle), BattleRetreat, null);
+			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_EndBattle), BattleRetreat, null);
 		}
 	}
 
@@ -255,9 +255,9 @@ public class BattleMenuUITask : UITask
 	{
 		if (SixXuanXuUtil.IsChallengeLevel(GetSixXuanXuCurrentBattleLevelInfo()))
 		{
-			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_AbyssChallengeEndBattle);
+			return ConfigDataUtils._0024thb(StringTableId.StringTableId_AbyssChallengeEndBattle);
 		}
-		return ConfigDataUtils._0024nGb(StringTableId.StringTableId_EndBattle);
+		return ConfigDataUtils._0024thb(StringTableId.StringTableId_EndBattle);
 	}
 
 	private ConfigDataSixXuanXuLevelInfo GetSixXuanXuCurrentBattleLevelInfo()
@@ -266,21 +266,21 @@ public class BattleMenuUITask : UITask
 		{
 			return null;
 		}
-		int num = GameStaticVar.gamePlayer._0024IJd(0);
-		return ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(num);
+		int p = GameStaticVar.gamePlayer._0024KKd(0);
+		return ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(p);
 	}
 
-	private void OnSettingButtonClickCallBack(UIControllerBase _1)
+	private void OnSettingButtonClickCallBack(UIControllerBase p1)
 	{
 		PlayerSettingUITask.StartTask(PlayerSettingUIController.SettingPanelType.Battle);
 	}
 
-	private void OnQuitButtonClickCallBack(UIControllerBase _1)
+	private void OnQuitButtonClickCallBack(UIControllerBase p1)
 	{
 		Pause();
 	}
 
-	private void OnAchieveButtonClickCallBack(UIControllerBase _1)
+	private void OnAchieveButtonClickCallBack(UIControllerBase p1)
 	{
 		if (BattleStaticVar.battleType == BattleType.BattleType_Crossword)
 		{
@@ -288,45 +288,45 @@ public class BattleMenuUITask : UITask
 		}
 		else
 		{
-			AchievementUITask.Show(m_curSceneInfo, _1: true, BattleStaticVar.battleType);
+			AchievementUITask.Show(m_curSceneInfo, p2: true, BattleStaticVar.battleType);
 		}
 	}
 
-	private void OnStrategyButtonClickCallBack(UIControllerBase _1)
+	private void OnStrategyButtonClickCallBack(UIControllerBase p1)
 	{
-		if (BattleHelper._0024KUb())
+		if (BattleHelper._0024svb())
 		{
 			m_liuYanBanUIController.UpdateViewWithSystemDanmu();
 			return;
 		}
 		BattleType battleType = BattleStaticVar.battleType;
-		int iD = Singleton<BattleManager>.Instance.mainBattle._0024gdd().ID;
+		int iD = Singleton<BattleManager>.Instance.mainBattle._0024ied().ID;
 		GetLevelDanmakuReqNetTask getLevelDanmakuReqNetTask = new GetLevelDanmakuReqNetTask((int)battleType, iD);
 		getLevelDanmakuReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is GetLevelDanmakuReqNetTask { IsNetworkError: false, Result: 0 })
 			{
-				m_liuYanBanUIController.UpdateViewWithUserDanmu(m_playerContext.GamePlayer._0024Rvd());
+				m_liuYanBanUIController.UpdateViewWithUserDanmu(m_playerContext.GamePlayer._0024Twd());
 			}
 		};
 		getLevelDanmakuReqNetTask.Start();
 	}
 
-	private void OnEntrustButtonClickCallBack(UIControllerBase _1)
+	private void OnEntrustButtonClickCallBack(UIControllerBase p1)
 	{
 		EntrustTipUITask.StartTask();
 	}
 
-	private void OnSecretButtonClickCallBack(UIControllerBase _1)
+	private void OnSecretButtonClickCallBack(UIControllerBase p1)
 	{
 		FlopGameBagUITask.StartUITask(CurrentIntent);
 	}
 
 	private void BattleVoteRetreat()
 	{
-		if (!m_playerContext.StartTeamQuitVote(BattleStaticVar.hostTeamControllerId, out var ))
+		if (!m_playerContext.StartTeamQuitVote(BattleStaticVar.hostTeamControllerId, out var p))
 		{
-			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p, TipWindowUITask.TipType.Normal);
 		}
 		else
 		{
@@ -346,7 +346,7 @@ public class BattleMenuUITask : UITask
 		}
 		else if ((BattleStaticVar.battleType == BattleType.BattleType_PeakArena || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaPlus || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaOldWorld || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaLobby) && BattleStaticVar.isSpectator)
 		{
-			new PeakArenaBattleLiveRoomQuitReqNetTask(GameStaticVar.gamePlayer._0024bae()).Send(delegate
+			new PeakArenaBattleLiveRoomQuitReqNetTask(GameStaticVar.gamePlayer._0024dbe()).Send((PeakArenaBattleLiveRoomQuitReqNetTask p1) =>
 			{
 				Singleton<BattleManager>.Instance.HandleWatchEnd();
 			});
@@ -359,9 +359,9 @@ public class BattleMenuUITask : UITask
 
 	private void HandlePlayerBattleRetreatByBattleType()
 	{
-		if (!m_playerContext.GiveUp(BattleStaticVar.hostTeamControllerId, out var ))
+		if (!m_playerContext.GiveUp(BattleStaticVar.hostTeamControllerId, out var p))
 		{
-			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p, TipWindowUITask.TipType.Normal);
 		}
 		Pause();
 	}

@@ -34,21 +34,21 @@ public class SmoothChangeHandlerContainer : MonoBehaviour
 		}
 	}
 
-	public void ChangeTo(float _1, float _1, float _1)
+	public void ChangeTo(float p1, float p2, float p3)
 	{
 		m_isRunning = true;
-		m_origin = _1;
-		m_target = _1;
-		m_duration = _1;
+		m_origin = p1;
+		m_target = p2;
+		m_duration = p3;
 		m_curTime = 0f;
 	}
 
-	private void SetProgress(float _1)
+	private void SetProgress(float p1)
 	{
-		m_progress = _1;
+		m_progress = p1;
 		foreach (SmoothChangeHandlerBase handler in m_handlerList)
 		{
-			handler.SetProgress(_1);
+			handler.SetProgress(p1);
 		}
 	}
 }

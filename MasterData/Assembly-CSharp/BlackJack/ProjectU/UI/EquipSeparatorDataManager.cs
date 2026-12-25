@@ -19,28 +19,28 @@ public class EquipSeparatorDataManager : Singleton<EquipSeparatorDataManager>
 		m_actorCache = new Dictionary<int, StaticActor>();
 	}
 
-	public void EnterEquipSeparator(EquipSeparatorType _1)
+	public void EnterEquipSeparator(EquipSeparatorType p1)
 	{
 		EquipSeparatorType equipSeparatorType = m_equipSeparatorType;
-		m_equipSeparatorType = _1;
-		if (equipSeparatorType != _1)
+		m_equipSeparatorType = p1;
+		if (equipSeparatorType != p1)
 		{
-			ClearDataCache(_1);
+			ClearDataCache(p1);
 		}
 	}
 
-	public void ClearDataCache(EquipSeparatorType _1)
+	public void ClearDataCache(EquipSeparatorType p1)
 	{
-		m_equipSeparatorType = _1;
+		m_equipSeparatorType = p1;
 		m_actorCache.Clear();
 	}
 
-	public StaticActor GetActor(int _1, bool _1 = false)
+	public StaticActor GetActor(int p1, bool p2 = false)
 	{
 		StaticActor value = null;
-		if (_1 || !m_actorCache.TryGetValue(_1, out value))
+		if (p2 || !m_actorCache.TryGetValue(p1, out value))
 		{
-			value = UpdateActor(_1);
+			value = UpdateActor(p1);
 		}
 		return value;
 	}
@@ -58,42 +58,42 @@ public class EquipSeparatorDataManager : Singleton<EquipSeparatorDataManager>
 		}
 	}
 
-	public StaticActor UpdateActor(int _1)
+	public StaticActor UpdateActor(int p1)
 	{
 		if (m_equipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
 			return null;
 		}
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return null;
 		}
-		if (!(GameStaticVar.gamePlayer._0024GsD(m_equipSeparatorType, _1) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024ItD(m_equipSeparatorType, p1) is StaticActor staticActor))
 		{
 			return null;
 		}
-		m_actorCache.set_Item(_1, staticActor);
+		m_actorCache.set_Item(p1, staticActor);
 		return staticActor;
 	}
 
-	public void ReloadAllActor(bool _1 = true)
+	public void ReloadAllActor(bool p1 = true)
 	{
 		if (m_equipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
 			return;
 		}
-		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024LVd(m_equipSeparatorType);
+		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024NWd(m_equipSeparatorType);
 		bool flag = enumerable.Count() != m_actorCache.Count;
-		if (!(_1 | flag))
+		if (!(p1 | flag))
 		{
 			return;
 		}
 		m_actorCache.Clear();
 		foreach (IStaticActor item in enumerable)
 		{
-			if (GameStaticVar.gamePlayer._0024GsD(m_equipSeparatorType, item._0024MIC()) is StaticActor staticActor)
+			if (GameStaticVar.gamePlayer._0024ItD(m_equipSeparatorType, item._0024IJC()) is StaticActor staticActor)
 			{
-				m_actorCache.Add(staticActor._0024MIC(), staticActor);
+				m_actorCache.Add(staticActor._0024IJC(), staticActor);
 			}
 		}
 	}

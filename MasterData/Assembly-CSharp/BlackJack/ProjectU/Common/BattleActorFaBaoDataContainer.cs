@@ -5,155 +5,155 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorFaBaoDataContainer : IBattleActorFaBaoDataContainer, ICommonActorFaBaoDataContainer, ICommonActorFaBaoBasicDataContainer, ICommonActorFaBaoForgeDataContainer, ICommonActorFaBaoSoulDataContainer, ICommonActorSkillDataContainer, ICommonActorBattlePowerDataContainer
 {
-	private readonly FaBaoInstanceInfo _0024do;
+	private readonly FaBaoInstanceInfo _0024Io;
 
-	private readonly ConfigDataFaBaoInfo _0024Do;
+	private readonly ConfigDataFaBaoInfo _0024jo;
 
-	private int _0024eo;
+	private int _0024Jo;
 
-	public BattleActorFaBaoDataContainer(FaBaoInstanceInfo _1, int _1)
+	public BattleActorFaBaoDataContainer(FaBaoInstanceInfo p1, int p2)
 	{
-		_0024do = _1;
-		_0024Do = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_0024do.FaBaoId);
-		_0024eo = _1;
+		_0024Io = p1;
+		_0024jo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_0024Io.FaBaoId);
+		_0024Jo = p2;
 	}
 
-	public ConfigDataFaBaoInfo _0024esC()
+	public ConfigDataFaBaoInfo _0024CtC()
 	{
-		return _0024Do;
+		return _0024jo;
 	}
 
-	public int _0024EsC()
+	public int _0024dtC()
 	{
-		return _0024do.FaBaoId;
+		return _0024Io.FaBaoId;
 	}
 
-	public bool _0024fsC()
+	public bool _0024DtC()
 	{
 		return true;
 	}
 
-	public int _0024FsC()
+	public int _0024etC()
 	{
-		if (_0024do.CurLevel == null)
+		if (_0024Io.CurLevel == null)
 		{
 			return 0;
 		}
-		return _0024do.CurLevel.Level;
+		return _0024Io.CurLevel.Level;
 	}
 
-	public bool _0024gsC(int _1)
+	public bool _0024EtC(int p1)
 	{
-		if (_0024do.CurLevel == null)
+		if (_0024Io.CurLevel == null)
 		{
 			return false;
 		}
 		FaBaoForgeSlotInfo value = null;
-		if (!_0024do.CurLevel.ForgeSlotInfos.TryGetValue(_1, out value))
+		if (!_0024Io.CurLevel.ForgeSlotInfos.TryGetValue(p1, out value))
 		{
 			return false;
 		}
 		return value.Actived;
 	}
 
-	public FaBaoForgeSlotInfo _0024GsC(int _1)
+	public FaBaoForgeSlotInfo _0024ftC(int p1)
 	{
-		if (_0024do.CurLevel == null)
+		if (_0024Io.CurLevel == null)
 		{
 			return null;
 		}
 		FaBaoForgeSlotInfo value = null;
-		if (!_0024do.CurLevel.ForgeSlotInfos.TryGetValue(_1, out value))
+		if (!_0024Io.CurLevel.ForgeSlotInfos.TryGetValue(p1, out value))
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public bool _0024hsC(int _1, out FaBaoSoulSlotInfo _1, out FaBaoSoulType _1)
+	public bool _0024FtC(int p1, out FaBaoSoulSlotInfo p2, out FaBaoSoulType p3)
 	{
-		_1 = null;
-		_1 = FaBaoSoulType.FaBaoSoulType_Linbao;
-		if (!_0024do.SoulSlotInfos.TryGetValue(_1, out var value))
+		p2 = null;
+		p3 = FaBaoSoulType.FaBaoSoulType_Linbao;
+		if (!_0024Io.SoulSlotInfos.TryGetValue(p1, out var value))
 		{
 			return false;
 		}
-		ConfigDataFaBaoSoulSlotInfo soulSlotInfoById = _0024Do.GetSoulSlotInfoById(_1);
+		ConfigDataFaBaoSoulSlotInfo soulSlotInfoById = _0024jo.GetSoulSlotInfoById(p1);
 		if (soulSlotInfoById == null)
 		{
 			return false;
 		}
-		_1 = value;
-		_1 = soulSlotInfoById.SlotType;
+		p2 = value;
+		p3 = soulSlotInfoById.SlotType;
 		return true;
 	}
 
-	public FaBaoInstanceInfo _0024HsC()
+	public FaBaoInstanceInfo _0024gtC()
 	{
-		return _0024do;
+		return _0024Io;
 	}
 
-	public int _0024isC()
+	public int _0024GtC()
 	{
-		return _0024eo;
+		return _0024Jo;
 	}
 
-	public string _0024IsC()
+	public string _0024htC()
 	{
-		return _0024do.BtName;
+		return _0024Io.BtName;
 	}
 
-	public IEnumerable<int> _0024QRC()
+	public IEnumerable<int> _0024pSC()
 	{
-		return _0024do.SkillIds;
+		return _0024Io.SkillIds;
 	}
 
-	public IEnumerable<int> _0024rRC()
+	public IEnumerable<int> _0024PSC()
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	public void _0024RRC(int _1)
+	public void _0024qSC(int p1)
 	{
 	}
 
-	public void _0024sRC(int _1)
+	public void _0024QSC(int p1)
 	{
 	}
 
-	public bool _0024SRC(int _1, int _1)
-	{
-		return true;
-	}
-
-	public void _0024tRC(int _1)
-	{
-	}
-
-	public void _0024TRC(int _1)
-	{
-	}
-
-	public bool _0024uRC(int _1, int _1)
+	public bool _0024rSC(int p1, int p2)
 	{
 		return true;
 	}
 
-	public List<int> _0024URC()
+	public void _0024RSC(int p1)
+	{
+	}
+
+	public void _0024sSC(int p1)
+	{
+	}
+
+	public bool _0024SSC(int p1, int p2)
+	{
+		return true;
+	}
+
+	public List<int> _0024tSC()
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	public void _0024vRC(int _1)
+	public void _0024TSC(int p1)
 	{
 	}
 
-	public int _0024CRC()
+	public int _0024bSC()
 	{
 		return 0;
 	}
 
-	public void _0024dRC(int _1)
+	public void _0024BSC(int p1)
 	{
 	}
 }

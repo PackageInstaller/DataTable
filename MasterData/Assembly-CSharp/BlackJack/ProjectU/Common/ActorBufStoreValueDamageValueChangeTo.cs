@@ -4,12 +4,12 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufStoreValueDamageValueChangeTo : ActorBufBase
 {
-	public ActorBufStoreValueDamageValueChangeTo(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufStoreValueDamageValueChangeTo(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public int _0024MS()
+	public int _0024NS()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}

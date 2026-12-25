@@ -71,13 +71,13 @@ public sealed class ProPeakArenaGlobalSeasonInfo : IMessage<ProPeakArenaGlobalSe
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaGlobalSeasonInfo(ProPeakArenaGlobalSeasonInfo _1)
+	public ProPeakArenaGlobalSeasonInfo(ProPeakArenaGlobalSeasonInfo p1)
 		: this()
 	{
-		Season_ = _1.Season_;
-		MatchupInfos_ = _1.MatchupInfos_.Clone();
-		SeasonEndTime_ = _1.SeasonEndTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Season_ = p1.Season_;
+		MatchupInfos_ = p1.MatchupInfos_.Clone();
+		SeasonEndTime_ = p1.SeasonEndTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProPeakArenaGlobalSeasonInfo : IMessage<ProPeakArenaGlobalSe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaGlobalSeasonInfo);
+		return Equals(p1 as ProPeakArenaGlobalSeasonInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaGlobalSeasonInfo _1)
+	public bool Equals(ProPeakArenaGlobalSeasonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Season != _1.Season)
+		if (Season != p1.Season)
 		{
 			return false;
 		}
-		if (!MatchupInfos_.Equals(_1.MatchupInfos_))
+		if (!MatchupInfos_.Equals(p1.MatchupInfos_))
 		{
 			return false;
 		}
-		if (SeasonEndTime != _1.SeasonEndTime)
+		if (SeasonEndTime != p1.SeasonEndTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProPeakArenaGlobalSeasonInfo : IMessage<ProPeakArenaGlobalSe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Season != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Season);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Season);
 		}
-		MatchupInfos_.WriteTo(_1, _repeated_MatchupInfos_codec);
+		MatchupInfos_.WriteTo(p1, _repeated_MatchupInfos_codec);
 		if (SeasonEndTime != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(SeasonEndTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(SeasonEndTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProPeakArenaGlobalSeasonInfo : IMessage<ProPeakArenaGlobalSe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaGlobalSeasonInfo _1)
+	public void MergeFrom(ProPeakArenaGlobalSeasonInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Season != 0)
+			if (p1.Season != 0)
 			{
-				Season = _1.Season;
+				Season = p1.Season;
 			}
-			MatchupInfos_.Add(_1.MatchupInfos_);
-			if (_1.SeasonEndTime != 0L)
+			MatchupInfos_.Add(p1.MatchupInfos_);
+			if (p1.SeasonEndTime != 0L)
 			{
-				SeasonEndTime = _1.SeasonEndTime;
+				SeasonEndTime = p1.SeasonEndTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Season = _1.ReadInt32();
+				Season = p1.ReadInt32();
 				break;
 			case 18u:
-				MatchupInfos_.AddEntriesFrom(_1, _repeated_MatchupInfos_codec);
+				MatchupInfos_.AddEntriesFrom(p1, _repeated_MatchupInfos_codec);
 				break;
 			case 24u:
-				SeasonEndTime = _1.ReadInt64();
+				SeasonEndTime = p1.ReadInt64();
 				break;
 			}
 		}

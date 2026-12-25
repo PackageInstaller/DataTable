@@ -58,37 +58,37 @@ public class SummonGiftUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_littleGiftPool.Setup(m_littleGiftItem, m_giftItemRoot);
 		m_bigGiftPool.Setup(m_bigGiftItem, m_giftItemRoot);
-		m_littleGiftItem.SetActiveSafely(_1: false);
-		m_bigGiftItem.SetActiveSafely(_1: false);
+		m_littleGiftItem.SetActiveSafely(p2: false);
+		m_bigGiftItem.SetActiveSafely(p2: false);
 		m_closeBtn.AddClickListener(OnCloseBtnClick);
-		Transform[] array = m_linesRoot.GetComponentsInChildren<Transform>().Remove(m_linesRoot.transform);
-		Transform[] array2 = m_dummyRoot.GetComponentsInChildren<Transform>().Remove(m_dummyRoot.transform);
+		Transform[] p = m_linesRoot.GetComponentsInChildren<Transform>().Remove(m_linesRoot.transform);
+		Transform[] p2 = m_dummyRoot.GetComponentsInChildren<Transform>().Remove(m_dummyRoot.transform);
 		Camera componentInParent = GetComponentInParent<Camera>();
 		if (componentInParent != null)
 		{
-			InitChain(array, array2, componentInParent);
+			InitChain(p, p2, componentInParent);
 		}
 	}
 
-	public void Show(List<SummonDropItem> _1, int _1, int _1)
+	public void Show(List<SummonDropItem> p1, int p2, int p3)
 	{
 		m_bigGiftPool.Deactive();
 		m_littleGiftPool.Deactive();
 		int num = 0;
 		foreach (ISummonUnit unit in m_itemChain)
 		{
-			unit.DummyTransform.SetActiveSafely(_1: false);
-			if (num >= _1.Count)
+			unit.DummyTransform.SetActiveSafely(p2: false);
+			if (num >= p1.Count)
 			{
 				continue;
 			}
-			unit.DummyTransform.SetActiveSafely(_1: true);
-			if (unit.UnitType == SummonUnitType.Gift && num < _1.Count && unit is GiftNode giftNode)
+			unit.DummyTransform.SetActiveSafely(p2: true);
+			if (unit.UnitType == SummonUnitType.Gift && num < p1.Count && unit is GiftNode giftNode)
 			{
 				SummonGiftItem summonGiftItem = (giftNode.IsBigGiftNode ? m_bigGiftPool.Allocate() : m_littleGiftPool.Allocate());
 				summonGiftItem.gameObject.SetParent(giftNode.DummyTransform.gameObject);
 				summonGiftItem.transform.localPosition = Vector3.zero;
-				SummonDropItem dropItemInfo = _1.get_Item(num);
+				SummonDropItem dropItemInfo = p1.get_Item(num);
 				summonGiftItem.FillInfo(dropItemInfo);
 				summonGiftItem.AvtionOnSummonGiftBtnClick = () =>
 				{
@@ -97,9 +97,9 @@ public class SummonGiftUIController : UIControllerBase
 				num++;
 			}
 		}
-		m_drawTimesText.SetTextSafely(_1);
+		m_drawTimesText.SetTextSafely(p2);
 		m_mainCtrl.SetToUIStateExtra("Show");
-		ConfigDataPresentFormShareGroupInfo configDataPresentFormShareGroupInfo = ConfigDataLoader.Instance.GetConfigDataPresentFormShareGroupInfo(_1);
+		ConfigDataPresentFormShareGroupInfo configDataPresentFormShareGroupInfo = ConfigDataLoader.Instance.GetConfigDataPresentFormShareGroupInfo(p3);
 		m_shareStateCtrl.SetToUIStateExtra((configDataPresentFormShareGroupInfo != null) ? "Show" : "Hide");
 		if (configDataPresentFormShareGroupInfo == null)
 		{
@@ -111,12 +111,12 @@ public class SummonGiftUIController : UIControllerBase
 			ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(cardPoolId);
 			stringBuilder.AppendFormat("[{0}]", configDataCardPoolInfo.Name);
 		}
-		m_shareTipText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardPresentShareTip), stringBuilder.ToString()));
+		m_shareTipText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SelectCardPresentShareTip), stringBuilder.ToString()));
 	}
 
-	public void Close(Action _1)
+	public void Close(Action p1)
 	{
-		_1?.Invoke();
+		p1?.Invoke();
 	}
 
 	private void OnCloseBtnClick()
@@ -127,14 +127,14 @@ public class SummonGiftUIController : UIControllerBase
 		}
 	}
 
-	private void InitChain(Transform[] _1, Transform[] _1, Camera _1)
+	private void InitChain(Transform[] p1, Transform[] p2, Camera p3)
 	{
-		if (_1.Length - _1.Length != 1)
+		if (p2.Length - p1.Length != 1)
 		{
 			Debug.LogWarning("dummyLines.count - dummyItems.count != 1");
 		}
-		Transform[] array = _1.OrderBy((Transform transform) => _1.WorldToScreenPoint(transform.position).x).ToArray();
-		Transform[] array2 = _1.OrderBy((Transform transform) => _1.WorldToScreenPoint(transform.position).x).ToArray();
+		Transform[] array = p1.OrderBy((Transform transform) => p3.WorldToScreenPoint(transform.position).x).ToArray();
+		Transform[] array2 = p2.OrderBy((Transform transform) => p3.WorldToScreenPoint(transform.position).x).ToArray();
 		m_itemChain.Clear();
 		for (int num = 0; num < Math.Max(array.Length, array2.Length); num++)
 		{

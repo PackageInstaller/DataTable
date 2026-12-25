@@ -1532,8 +1532,8 @@
       "CareerType_Rogue"
     ],
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Equip01_ABS/Equip_chuiyujueyun.png@Equip_chuiyujueyun",
-    "NameStrKey": "ST:273309",
-    "DescStrKey": "ST:273950"
+    "NameStrKey": "ST:273251",
+    "DescStrKey": "ST:274474"
   },
   {
     "ID": 431031000,
@@ -2798,8 +2798,33 @@
       "CareerType_Rider"
     ],
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Equip01_ABS/Equip_zhenxuehuqiu.png@Equip_zhenxuehuqiu",
-    "NameStrKey": "ST:273310",
-    "DescStrKey": "ST:273316"
+    "NameStrKey": "ST:273252",
+    "DescStrKey": "ST:273255"
+  },
+  {
+    "ID": 431035016,
+    "VersionTag": 75,
+    "Equip": "CharacterEquipType_Helmet",
+    "Rarity": "Rarity_SSR",
+    "ActorBuffId": 751335160,
+    "BattlePower": 850,
+    "TrinketType": [
+      "TrinketType_PhysDef",
+      "TrinketType_HP"
+    ],
+    "Careers": [
+      "CareerType_Guard",
+      "CareerType_Swordsman",
+      "CareerType_Assassin",
+      "CareerType_Rogue",
+      "CareerType_Warlock",
+      "CareerType_Physician",
+      "CareerType_Melee",
+      "CareerType_Rider"
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Equip01_ABS/Equip_shoumiantuntoukai.png@Equip_shoumiantuntoukai",
+    "NameStrKey": "ST:274119",
+    "DescStrKey": "ST:274323"
   },
   {
     "ID": 431041000,
@@ -3704,6 +3729,31 @@
     "DescStrKey": "ST:270669"
   },
   {
+    "ID": 431044017,
+    "VersionTag": 75,
+    "Equip": "CharacterEquipType_Hangings",
+    "Rarity": "Rarity_SSR",
+    "ActorBuffId": 751344170,
+    "BattlePower": 850,
+    "TrinketType": [
+      "TrinketType_MagicDef",
+      "TrinketType_HP"
+    ],
+    "Careers": [
+      "CareerType_Guard",
+      "CareerType_Swordsman",
+      "CareerType_Assassin",
+      "CareerType_Rogue",
+      "CareerType_Warlock",
+      "CareerType_Physician",
+      "CareerType_Melee",
+      "CareerType_Rider"
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Equip01_ABS/Equip_longshoudaigou.png@Equip_longshoudaigou",
+    "NameStrKey": "ST:274120",
+    "DescStrKey": "ST:274324"
+  },
+  {
     "ID": 431045000,
     "Equip": "CharacterEquipType_Hangings",
     "Rarity": "Rarity_SSR",
@@ -3994,8 +4044,8 @@
       "CareerType_Rider"
     ],
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Equip01_ABS/Equip_qingyunxiri.png@Equip_qingyunxiri",
-    "NameStrKey": "ST:273311",
-    "DescStrKey": "ST:273883"
+    "NameStrKey": "ST:273253",
+    "DescStrKey": "ST:273970"
   },
   {
     "ID": 431052000,
@@ -5801,6 +5851,30 @@
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Equip01_ABS/Equip_chushibiao.png@Equip_chushibiao",
     "NameStrKey": "ST:260316",
     "DescStrKey": "ST:260438"
+  },
+  {
+    "ID": 431055015,
+    "VersionTag": 75,
+    "Equip": "CharacterEquipType_Utensil",
+    "Rarity": "Rarity_SSR",
+    "ActorBuffId": 751355150,
+    "BattlePower": 850,
+    "TrinketType": [
+      "TrinketType_PhysAtk",
+      "TrinketType_MagicAtk",
+      "TrinketType_PhysDef",
+      "TrinketType_MagicDef",
+      "TrinketType_HP"
+    ],
+    "Careers": [
+      "CareerType_Swordsman",
+      "CareerType_Guard",
+      "CareerType_Melee",
+      "CareerType_Rider"
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Equip01_ABS/Equip_tangnihubo.png@Equip_tangnihubo",
+    "NameStrKey": "ST:274121",
+    "DescStrKey": "ST:274325"
   },
   {
     "ID": 431060001,

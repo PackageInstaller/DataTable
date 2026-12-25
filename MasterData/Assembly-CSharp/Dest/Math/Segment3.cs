@@ -12,54 +12,54 @@ public struct Segment3
 
 	public double Extent;
 
-	public Segment3(ref Vector3D _1, ref Vector3D _1)
+	public Segment3(ref Vector3D p1, ref Vector3D p2)
 	{
-		P0 = _1;
-		P1 = _1;
+		P0 = p1;
+		P1 = p2;
 		Center = (Direction = Vector3D.zero);
 		Extent = 0.0;
 		CalcCenterDirectionExtent();
 	}
 
-	public Segment3(Vector3D _1, Vector3D _1)
+	public Segment3(Vector3D p1, Vector3D p2)
 	{
-		P0 = _1;
-		P1 = _1;
+		P0 = p1;
+		P1 = p2;
 		Center = (Direction = Vector3D.zero);
 		Extent = 0.0;
 		CalcCenterDirectionExtent();
 	}
 
-	public Segment3(ref Vector3D _1, ref Vector3D _1, double _1)
+	public Segment3(ref Vector3D p1, ref Vector3D p2, double p3)
 	{
-		Center = _1;
-		Direction = _1;
-		Extent = _1;
+		Center = p1;
+		Direction = p2;
+		Extent = p3;
 		P0 = (P1 = Vector3D.zero);
 		CalcEndPoints();
 	}
 
-	public Segment3(Vector3D _1, Vector3D _1, double _1)
+	public Segment3(Vector3D p1, Vector3D p2, double p3)
 	{
-		Center = _1;
-		Direction = _1;
-		Extent = _1;
+		Center = p1;
+		Direction = p2;
+		Extent = p3;
 		P0 = (P1 = Vector3D.zero);
 		CalcEndPoints();
 	}
 
-	public void SetEndpoints(Vector3D _1, Vector3D _1)
+	public void SetEndpoints(Vector3D p1, Vector3D p2)
 	{
-		P0 = _1;
-		P1 = _1;
+		P0 = p1;
+		P1 = p2;
 		CalcCenterDirectionExtent();
 	}
 
-	public void SetCenterDirectionExtent(Vector3D _1, Vector3D _1, double _1)
+	public void SetCenterDirectionExtent(Vector3D p1, Vector3D p2, double p3)
 	{
-		Center = _1;
-		Direction = _1;
-		Extent = _1;
+		Center = p1;
+		Direction = p2;
+		Extent = p3;
 		CalcEndPoints();
 	}
 
@@ -79,20 +79,20 @@ public struct Segment3
 		P1 = Center + Extent * Direction;
 	}
 
-	public Vector3D Eval(double _1)
+	public Vector3D Eval(double p1)
 	{
-		return (1.0 - _1) * P0 + _1 * P1;
+		return (1.0 - p1) * P0 + p1 * P1;
 	}
 
-	public double DistanceTo(Vector3D _1)
+	public double DistanceTo(Vector3D p1)
 	{
-		return Distance.Point3Segment3(ref _1, ref this);
+		return Distance.Point3Segment3(ref p1, ref this);
 	}
 
-	public Vector3D Project(Vector3D _1)
+	public Vector3D Project(Vector3D p1)
 	{
-		Distance.SqrPoint3Segment3(ref _1, ref this, out var _2);
-		return _2;
+		Distance.SqrPoint3Segment3(ref p1, ref this, out var p2);
+		return p2;
 	}
 
 	public override string ToString()

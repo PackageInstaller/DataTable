@@ -41,32 +41,32 @@ public sealed class UnRealSeaItemUICtrl_V3 : UIControllerBase
 		m_btnClick.onClick.AddListener(OnClick);
 	}
 
-	public void SetCollapse(bool _1)
+	public void SetCollapse(bool p1)
 	{
 		_ = m_bIsLock;
 	}
 
-	public void Show(ConfigDataUnrealSeaInfo _1, int _1, bool _1 = false, bool _1 = false, bool _1 = false, bool _1 = false)
+	public void Show(ConfigDataUnrealSeaInfo p1, int p2, bool p3 = false, bool p4 = false, bool p5 = false, bool p6 = false)
 	{
-		m_imgLight.SetSpriteSafely(AssetUtility.GetAsset<Sprite>(_1.ImageBefore));
-		m_imgGrey.SetSpriteSafely(AssetUtility.GetAsset<Sprite>(_1.Image));
-		if (_1)
+		m_imgLight.SetSpriteSafely(AssetUtility.GetAsset<Sprite>(p1.ImageBefore));
+		m_imgGrey.SetSpriteSafely(AssetUtility.GetAsset<Sprite>(p1.Image));
+		if (p3)
 		{
-			m_uiState.SetToUIStateExtra("Grey", true);
+			m_uiState.SetToUIStateExtra("Grey", p2: true);
 		}
-		else if (!_1)
+		else if (!p4)
 		{
-			m_uiState.SetToUIStateExtra("Normal", true);
+			m_uiState.SetToUIStateExtra("Normal", p2: true);
 		}
 		else
 		{
-			m_uiState.SetToUIStateExtra("Alpha", true);
+			m_uiState.SetToUIStateExtra("Alpha", p2: true);
 		}
-		m_Cfg = _1;
-		m_bIsLock = _1;
+		m_Cfg = p1;
+		m_bIsLock = p3;
 		if (m_gofxRoot.childCount > 0)
 		{
-			int num = _1 % m_gofxRoot.childCount;
+			int num = p2 % m_gofxRoot.childCount;
 			for (int i = 0; i < m_gofxRoot.childCount; i++)
 			{
 				m_gofxRoot.GetChild(i).SetActiveSafely(i == num);
@@ -74,19 +74,19 @@ public sealed class UnRealSeaItemUICtrl_V3 : UIControllerBase
 		}
 	}
 
-	public void PlayShowState(float _1)
+	public void PlayShowState(float p1)
 	{
 		m_uiShowState.SetToUIStateExtra("Open");
-		m_uiShowState.SetActiveSafely(_1: false);
+		m_uiShowState.SetActiveSafely(p2: false);
 		StopAllCoroutines();
-		StartCoroutine(DelayPlayState(_1));
+		StartCoroutine(DelayPlayState(p1));
 	}
 
-	private IEnumerator DelayPlayState(float _1)
+	private IEnumerator DelayPlayState(float p1)
 	{
-		if (_1 > 0f)
+		if (p1 > 0f)
 		{
-			yield return new WaitForSecondsRealtime(_1);
+			yield return new WaitForSecondsRealtime(p1);
 		}
 		m_uiShowState.SetToUIStateExtra("Open");
 	}

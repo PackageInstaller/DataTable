@@ -10,10 +10,10 @@ public class GuildBattleGetBattleRecordReqNetTask : NetWorkTaskBase
 
 	public BattleRecord battleRecord { get; private set; }
 
-	public GuildBattleGetBattleRecordReqNetTask(ulong _1)
-		: base(10f, true, false)
+	public GuildBattleGetBattleRecordReqNetTask(ulong p1)
+		: base(10f, p2: true, p3: false)
 	{
-		m_instanceId = _1;
+		m_instanceId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -44,10 +44,10 @@ public class GuildBattleGetBattleRecordReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnGuildBattleInfoGetAck(int _1, ulong _1, BattleRecord _1)
+	private void OnGuildBattleInfoGetAck(int p1, ulong p2, BattleRecord p3)
 	{
-		Result = _1;
-		battleRecord = _1;
+		Result = p1;
+		battleRecord = p3;
 		OnTransactionComplete();
 	}
 }

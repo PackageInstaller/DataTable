@@ -44,30 +44,30 @@ public class CTriditionalStyleType2BufExplainUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_commonBufPool.Setup(m_commonBufItemObj, m_commonBufItemRoot);
-		m_commonBufItemObj.SetActiveSafely(_1: false);
+		m_commonBufItemObj.SetActiveSafely(p2: false);
 		m_charBufPool.Setup(m_charBufItemObj, m_charBufItemRoot);
-		m_charBufItemObj.SetActiveSafely(_1: false);
+		m_charBufItemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(Dictionary<int, List<int>> _1, List<int> _1)
+	public void UpdatePanel(Dictionary<int, List<int>> p1, List<int> p2)
 	{
 		m_charBufPool.Deactive();
-		if (_1.Count > 0)
+		if (p1.Count > 0)
 		{
 			m_styleStateCtrl.SetToUIStateExtra("Normal");
 			m_commonBufScrollRect.GetComponent<RectTransform>().SetHeight(405f);
-			foreach (KeyValuePair<int, List<int>> item in _1)
+			foreach (KeyValuePair<int, List<int>> item in p1)
 			{
 				foreach (int item2 in item.Value)
 				{
-					bool _2 = false;
-					CTriditionalStyleType2CharBufExplainItemUIController cTriditionalStyleType2CharBufExplainItemUIController = m_charBufPool.Allocate(out _2);
-					if (_2)
+					bool p3 = false;
+					CTriditionalStyleType2CharBufExplainItemUIController cTriditionalStyleType2CharBufExplainItemUIController = m_charBufPool.Allocate(out p3);
+					if (p3)
 					{
 						cTriditionalStyleType2CharBufExplainItemUIController.Init();
 					}
@@ -82,9 +82,9 @@ public class CTriditionalStyleType2BufExplainUIController : UIControllerBase
 		}
 		m_commonBufScrollRect.verticalNormalizedPosition = 1f;
 		int i = 0;
-		for (int num = _1?.Count ?? 0; i < num; i++)
+		for (int num = p2?.Count ?? 0; i < num; i++)
 		{
-			m_commonBufPool.Refresh(i, out var _).UpdateItem(_1.get_Item(i), i);
+			m_commonBufPool.Refresh(i, out var _).UpdateItem(p2.get_Item(i), i);
 		}
 		m_commonBufPool.DeactiveFrom(i);
 	}

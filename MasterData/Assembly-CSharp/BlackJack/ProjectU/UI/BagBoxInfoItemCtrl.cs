@@ -20,13 +20,13 @@ public class BagBoxInfoItemCtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_dummy.transform, true, false);
+		m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_dummy.transform, p2: true, p3: false);
 	}
 
-	public void UpdateInfo(ItemInfo _1)
+	public void UpdateInfo(ItemInfo p1)
 	{
-		m_itemCtrl.SetItemInfo(_1, _1.Count > 0);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
+		m_itemCtrl.SetItemInfo(p1, p1.Count > 0);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.ItemId);
 		m_nameText.text = configDataItemInfo.ItemName;
 	}
 }

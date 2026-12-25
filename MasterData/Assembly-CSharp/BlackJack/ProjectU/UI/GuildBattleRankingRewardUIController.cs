@@ -19,25 +19,25 @@ public class GuildBattleRankingRewardUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void InitItemPool(GameObject _1)
+	public void InitItemPool(GameObject p1)
 	{
-		GameObjectUtility.AddControllerToGameObject<GuildBattleScoreRankRewardItemUIController>(_1);
-		m_rewardItemPool.Setup(_1, m_rewardRoot);
+		GameObjectUtility.AddControllerToGameObject<GuildBattleScoreRankRewardItemUIController>(p1);
+		m_rewardItemPool.Setup(p1, m_rewardRoot);
 	}
 
-	public void UpdatePanel(GuildBattleGrade _1)
+	public void UpdatePanel(GuildBattleGrade p1)
 	{
-		List<int> gradeRankRewardDropGroupIdList = GuildBattleUtil.GetGradeRankRewardDropGroupIdList(_1);
+		List<int> gradeRankRewardDropGroupIdList = GuildBattleUtil.GetGradeRankRewardDropGroupIdList(p1);
 		m_rewardItemPool.Deactive();
 		for (int i = 0; i < gradeRankRewardDropGroupIdList.Count; i++)
 		{
-			bool _2 = false;
-			GuildBattleScoreRankRewardItemUIController guildBattleScoreRankRewardItemUIController = m_rewardItemPool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			GuildBattleScoreRankRewardItemUIController guildBattleScoreRankRewardItemUIController = m_rewardItemPool.Allocate(out p2);
+			if (p2)
 			{
 				guildBattleScoreRankRewardItemUIController.Init();
 			}
-			guildBattleScoreRankRewardItemUIController.UpdateItem(_1, i, GuildBattleUtil.GetRewardItemList(gradeRankRewardDropGroupIdList.get_Item(i)));
+			guildBattleScoreRankRewardItemUIController.UpdateItem(p1, i, GuildBattleUtil.GetRewardItemList(gradeRankRewardDropGroupIdList.get_Item(i)));
 		}
 	}
 }

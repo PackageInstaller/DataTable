@@ -15,13 +15,13 @@ public class EquipSeparatorEquipFabaoReqNetTask : NetWorkTaskBase<EquipSeparator
 
 	public bool m_isEquip;
 
-	public EquipSeparatorEquipFabaoReqNetTask(EquipSeparatorType _1, int _1, int _1, int _1, bool _1)
+	public EquipSeparatorEquipFabaoReqNetTask(EquipSeparatorType p1, int p2, int p3, int p4, bool p5)
 	{
-		m_equipSeparatorType = _1;
-		m_charId = _1;
-		m_fabaoId = _1;
-		m_enhanceslot = _1;
-		m_isEquip = _1;
+		m_equipSeparatorType = p1;
+		m_charId = p2;
+		m_fabaoId = p3;
+		m_enhanceslot = p4;
+		m_isEquip = p5;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -42,9 +42,9 @@ public class EquipSeparatorEquipFabaoReqNetTask : NetWorkTaskBase<EquipSeparator
 		return GameStaticVar.playerContext.SendEquipSeparatorEquipFabaoReq(m_equipSeparatorType, m_charId, m_fabaoId, m_enhanceslot, m_isEquip);
 	}
 
-	protected void OnEquipSkillAck(int _1, EquipSeparatorType _1, int _1, int _1, int _1, bool _1)
+	protected void OnEquipSkillAck(int p1, EquipSeparatorType p2, int p3, int p4, int p5, bool p6)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

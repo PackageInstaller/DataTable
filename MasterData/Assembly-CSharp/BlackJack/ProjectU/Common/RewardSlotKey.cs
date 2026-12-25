@@ -8,20 +8,20 @@ public struct RewardSlotKey : IEquatable<RewardSlotKey>
 
 	public int ProsperityId;
 
-	public bool Equals(RewardSlotKey _1)
+	public bool Equals(RewardSlotKey p1)
 	{
-		if (Difficulty == _1.Difficulty)
+		if (Difficulty == p1.Difficulty)
 		{
-			return ProsperityId == _1.ProsperityId;
+			return ProsperityId == p1.ProsperityId;
 		}
 		return false;
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (_1 is RewardSlotKey rewardSlotKey)
+		if (p1 is RewardSlotKey p2)
 		{
-			return Equals(rewardSlotKey);
+			return Equals(p2);
 		}
 		return false;
 	}

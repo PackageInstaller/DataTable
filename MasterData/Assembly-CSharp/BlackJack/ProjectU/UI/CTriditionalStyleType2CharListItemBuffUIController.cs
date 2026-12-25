@@ -32,13 +32,13 @@ public class CTriditionalStyleType2CharListItemBuffUIController : UIControllerBa
 		m_itemCtrl.RegisterDefaultItemClick();
 	}
 
-	public void UpdateBuf(int _1, string _1)
+	public void UpdateBuf(int p1, string p2)
 	{
-		m_titleText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpecialTreasureTip));
-		ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(_1);
+		m_titleText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_SpecialTreasureTip));
+		ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(p1);
 		if (configDataCTriditionalStyleBufInfo != null)
 		{
-			m_descText.SetTextSafely(_1);
+			m_descText.SetTextSafely(p2);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataCTriditionalStyleBufInfo.ItemId);
 			if (configDataItemInfo != null && m_itemCtrl != null)
 			{
@@ -48,14 +48,14 @@ public class CTriditionalStyleType2CharListItemBuffUIController : UIControllerBa
 		}
 	}
 
-	public void UpdateBattleAssist(int _1)
+	public void UpdateBattleAssist(int p1)
 	{
-		m_titleText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HeroStrengtheningTip));
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
+		m_titleText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_HeroStrengtheningTip));
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p1);
 		if (configDataBattleAssistInfo != null)
 		{
 			m_descText.SetTextSafely(configDataBattleAssistInfo.AssistDesc);
-			m_itemDummy.SetActiveSafely(_1: false);
+			m_itemDummy.SetActiveSafely(p2: false);
 		}
 	}
 }

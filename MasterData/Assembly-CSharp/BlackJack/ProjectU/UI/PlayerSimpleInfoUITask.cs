@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
+public class PlayerSimpleInfoUITask(string p1) : UITask(p1)
 {
 	public enum PlayerSimpleInfoFromType
 	{
@@ -90,22 +90,22 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 
 	public event Action<PlayerSimpleInfoUITask, UserSummary> EventOnReport;
 
-	public static void ShowPlayerSimpleInfoWithNet(string _1, Vector3 _1, PostionType _1 = PostionType.Right, UIIntent _1 = null, PlayerSimpleInfoFromType _1 = PlayerSimpleInfoFromType.Friend, Action _1 = null)
+	public static void ShowPlayerSimpleInfoWithNet(string p1, Vector3 p2, PostionType p3 = PostionType.Right, UIIntent p4 = null, PlayerSimpleInfoFromType p5 = PlayerSimpleInfoFromType.Friend, Action p6 = null)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (!(_1 != projectUPlayerContext.GamePlayer._0024ojD()))
+		if (!(p1 != projectUPlayerContext.GamePlayer._0024qkD()))
 		{
 			return;
 		}
-		BusinessCardGetNetTask netTask = new BusinessCardGetNetTask(_1);
+		BusinessCardGetNetTask netTask = new BusinessCardGetNetTask(p1);
 		netTask.EventOnStop += (Task task) =>
 		{
 			if ((task as BusinessCardGetNetTask).Result == 0)
 			{
-				ShowPlayerSimpleInfoPanel(netTask.BusinessCard.Summary, _1, _1, _1, _1);
-				if (_1 != null)
+				ShowPlayerSimpleInfoPanel(netTask.BusinessCard.Summary, p2, p3, p4, p5);
+				if (p6 != null)
 				{
-					_1();
+					p6();
 				}
 			}
 			else
@@ -116,21 +116,21 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 		netTask.Start();
 	}
 
-	public static PlayerSimpleInfoUITask ShowPlayerSimpleInfoPanel(UserSummary _1, Vector3 _1, PostionType _1 = PostionType.Right, UIIntent _1 = null, PlayerSimpleInfoFromType _1 = PlayerSimpleInfoFromType.Friend)
+	public static PlayerSimpleInfoUITask ShowPlayerSimpleInfoPanel(UserSummary p1, Vector3 p2, PostionType p3 = PostionType.Right, UIIntent p4 = null, PlayerSimpleInfoFromType p5 = PlayerSimpleInfoFromType.Friend)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(PlayerSimpleInfoUITask).Name);
-		uIIntentCustom.SetParam("PlayerSimpleInfoPanelPostion", _1);
-		uIIntentCustom.SetParam("PlayerSimpleInfoPanelType", _1);
-		uIIntentCustom.SetParam("PlayerSimpleInfoReturnToIntent", _1);
-		uIIntentCustom.SetParam("PlayerSimpleInfoSummar", _1);
-		uIIntentCustom.SetParam("PlayerSimplePanelFrom", _1);
-		return UIManager.Instance.StartUITask(uIIntentCustom, true) as PlayerSimpleInfoUITask;
+		uIIntentCustom.SetParam("PlayerSimpleInfoPanelPostion", p2);
+		uIIntentCustom.SetParam("PlayerSimpleInfoPanelType", p3);
+		uIIntentCustom.SetParam("PlayerSimpleInfoReturnToIntent", p4);
+		uIIntentCustom.SetParam("PlayerSimpleInfoSummar", p1);
+		uIIntentCustom.SetParam("PlayerSimplePanelFrom", p5);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as PlayerSimpleInfoUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnStart(_1, _1);
+		InitFromIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -144,10 +144,10 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnResume(_1, _1);
+		InitFromIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	public override void InitlizeBeforeManagerStartIt()
@@ -165,21 +165,21 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 		base.UpdateDataCache();
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
-			if (uIIntentCustom.TryGetParam("PlayerSimpleInfoPanelPostion", out var _2))
+			if (uIIntentCustom.TryGetParam("PlayerSimpleInfoPanelPostion", out var p2))
 			{
-				m_panelPos = (Vector3)_2;
+				m_panelPos = (Vector3)p2;
 			}
-			if (uIIntentCustom.TryGetParam("PlayerSimpleInfoPanelType", out var _3))
+			if (uIIntentCustom.TryGetParam("PlayerSimpleInfoPanelType", out var p3))
 			{
-				m_showPanelType = (PostionType)_3;
+				m_showPanelType = (PostionType)p3;
 			}
-			if (uIIntentCustom.TryGetParam("PlayerSimpleInfoReturnToIntent", out var _4))
+			if (uIIntentCustom.TryGetParam("PlayerSimpleInfoReturnToIntent", out var p4))
 			{
-				m_returnUITaskIntent = (UIIntent)_4;
+				m_returnUITaskIntent = (UIIntent)p4;
 			}
 			m_userSummary = uIIntentCustom.GetClassParam<UserSummary>("PlayerSimpleInfoSummar");
 			m_panelFromType = uIIntentCustom.GetStructParam<PlayerSimpleInfoFromType>("PlayerSimplePanelFrom");
@@ -253,13 +253,13 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 		{
 			if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 			{
-				m_mainCtrl.ShowOrHide(_1: true);
+				m_mainCtrl.ShowOrHide(p1: true);
 			}
-			bool flag = IsInBattle();
-			bool flag2 = false;
-			bool flag3 = false;
-			bool flag4 = m_playerContext.GamePlayer._0024EWd(m_userSummary.UserId);
-			m_mainCtrl.UpdatePlayerInfo(m_userSummary, flag4, flag3, flag, flag2, m_panelFromType);
+			bool p = IsInBattle();
+			bool p2 = false;
+			bool p3 = false;
+			bool p4 = m_playerContext.GamePlayer._0024GXd(m_userSummary.UserId);
+			m_mainCtrl.UpdatePlayerInfo(m_userSummary, p4, p3, p, p2, m_panelFromType);
 		}
 	}
 
@@ -267,7 +267,7 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 	{
 	}
 
-	private void PlayerSimpleInfoUIController_OnWatchCard(string _1)
+	private void PlayerSimpleInfoUIController_OnWatchCard(string p1)
 	{
 		if (EventOnBusinessCard != null)
 		{
@@ -283,38 +283,38 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 		{
 			EventOnPrivateChatButtonClick(m_userSummary);
 		}
-		Singleton<EventManager>.Instance._0024VNb(EventID.PlayerSimpleUI_PrivateChat, m_userSummary);
+		Singleton<EventManager>.Instance._0024BOb(EventID.PlayerSimpleUI_PrivateChat, m_userSummary);
 		ClosePanel();
 	}
 
-	private void PlayerSimpleInfoUIController_OnReport(UserSummary _1)
+	private void PlayerSimpleInfoUIController_OnReport(UserSummary p1)
 	{
 		if (EventOnReport != null)
 		{
-			EventOnReport(this, _1);
+			EventOnReport(this, p1);
 		}
 	}
 
-	private void PlayerSimpleInfoUIController_OnPvp(UserSummary _1)
+	private void PlayerSimpleInfoUIController_OnPvp(UserSummary p1)
 	{
 		if (!UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_FriendPVP))
 		{
-			WaitPVPReplyUITask.StartTaskWithNet(_1, (m_panelFromType == PlayerSimpleInfoFromType.Guide) ? ArenaBattleMode.Guild : ArenaBattleMode.Friend);
+			WaitPVPReplyUITask.StartTaskWithNet(p1, (m_panelFromType == PlayerSimpleInfoFromType.Guide) ? ArenaBattleMode.Guild : ArenaBattleMode.Friend);
 		}
 	}
 
-	private void PlayerSimpleInfoUIController_OnPeakArenaPVP(UserSummary _1, bool _1)
+	private void PlayerSimpleInfoUIController_OnPeakArenaPVP(UserSummary p1, bool p2)
 	{
-		PeakArenaUtils.ComparePracticeBattle(_1, ArenaBattleMode.Friend, _1);
+		PeakArenaUtils.ComparePracticeBattle(p1, ArenaBattleMode.Friend, p2);
 	}
 
-	private void PlayerSimpleInfoUIController_OnRecruit(UserSummary _1)
+	private void PlayerSimpleInfoUIController_OnRecruit(UserSummary p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		GuildSendInviteNetWork guildSendInviteNetWork = new GuildSendInviteNetWork(_1.UserId);
+		GuildSendInviteNetWork guildSendInviteNetWork = new GuildSendInviteNetWork(p1.UserId);
 		guildSendInviteNetWork.EventOnStop += (Task task) =>
 		{
 			if (task is GuildSendInviteNetWork guildSendInviteNetWork2)
@@ -332,18 +332,18 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 		guildSendInviteNetWork.Start();
 	}
 
-	private void PlayerSimpleInfoUIController_OnDeleteFriend(UserSummary _1)
+	private void PlayerSimpleInfoUIController_OnDeleteFriend(UserSummary p1)
 	{
-		m_deleteFriendUserID = _1.UserId;
-		MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Friend_ConfirmDeleteFriend), _1.Name), OnDeleteFreindDialogBoxCallback, null);
+		m_deleteFriendUserID = p1.UserId;
+		MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_Friend_ConfirmDeleteFriend), p1.Name), OnDeleteFreindDialogBoxCallback, null);
 	}
 
 	private void OnDeleteFreindDialogBoxCallback()
 	{
 		FriendDeleteNetTask friendDeleteNetTask = new FriendDeleteNetTask(m_deleteFriendUserID);
-		friendDeleteNetTask.EventOnStop += (Task task) =>
+		friendDeleteNetTask.EventOnStop += (Task p1) =>
 		{
-			FriendDeleteNetTask friendDeleteNetTask2 = task as FriendDeleteNetTask;
+			FriendDeleteNetTask friendDeleteNetTask2 = p1 as FriendDeleteNetTask;
 			if (friendDeleteNetTask2.Result == 0)
 			{
 				if (EventOnGetSocialRelation != null)
@@ -361,10 +361,10 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 		friendDeleteNetTask.Start();
 	}
 
-	private void PlayerSimpleInfoUIController_OnAddFriend(string _1)
+	private void PlayerSimpleInfoUIController_OnAddFriend(string p1)
 	{
 		m_friendAddList.Clear();
-		m_friendAddList.Add(_1);
+		m_friendAddList.Add(p1);
 		FriendAddNetTask friendAddNetTask = new FriendAddNetTask(m_friendAddList);
 		friendAddNetTask.EventOnStop += (Task task) =>
 		{
@@ -386,11 +386,11 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 		friendAddNetTask.Start();
 	}
 
-	private void PlayerSimpleInfoUIController_OnBlock(string _1)
+	private void PlayerSimpleInfoUIController_OnBlock(string p1)
 	{
-		if (m_playerContext.GamePlayer._0024ojD() != _1)
+		if (m_playerContext.GamePlayer._0024qkD() != p1)
 		{
-			PlayerBlockNetTask playerBlockNetTask = new PlayerBlockNetTask(_1);
+			PlayerBlockNetTask playerBlockNetTask = new PlayerBlockNetTask(p1);
 			playerBlockNetTask.EventOnStop += (Task task) =>
 			{
 				PlayerBlockNetTask playerBlockNetTask2 = task as PlayerBlockNetTask;
@@ -416,13 +416,13 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void PlayerSimpleInfoUIController_OnLike(string _1)
+	private void PlayerSimpleInfoUIController_OnLike(string p1)
 	{
 	}
 
 	private void PlayerSimpleInfoUIController_OnReturn()
 	{
-		m_mainCtrl.ShowOrHide(_1: false);
+		m_mainCtrl.ShowOrHide(p1: false);
 		ClosePanel();
 	}
 
@@ -480,6 +480,6 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 		{
 			EventOnClose(this);
 		}
-		Singleton<EventManager>.Instance._0024vNb(EventID.PlayerSimpleUI_Close);
+		Singleton<EventManager>.Instance._0024bOb(EventID.PlayerSimpleUI_Close);
 	}
 }

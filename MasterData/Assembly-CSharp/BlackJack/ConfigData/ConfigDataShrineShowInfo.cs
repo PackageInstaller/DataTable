@@ -109,7 +109,7 @@ public sealed class ConfigDataShrineShowInfo : IMessage<ConfigDataShrineShowInfo
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024MGb(WordsStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024Shb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataShrineShowInfo()
@@ -117,16 +117,16 @@ public sealed class ConfigDataShrineShowInfo : IMessage<ConfigDataShrineShowInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataShrineShowInfo(ConfigDataShrineShowInfo _1)
+	public ConfigDataShrineShowInfo(ConfigDataShrineShowInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockCondition_ = _1.UnlockCondition_.Clone();
-		CharacterID_ = _1.CharacterID_;
-		Transform_ = _1.Transform_.Clone();
-		Layer_ = _1.Layer_;
-		WordsStrKey_ = _1.WordsStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockCondition_ = p1.UnlockCondition_.Clone();
+		CharacterID_ = p1.CharacterID_;
+		Transform_ = p1.Transform_.Clone();
+		Layer_ = p1.Layer_;
+		WordsStrKey_ = p1.WordsStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -136,47 +136,47 @@ public sealed class ConfigDataShrineShowInfo : IMessage<ConfigDataShrineShowInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataShrineShowInfo);
+		return Equals(p1 as ConfigDataShrineShowInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataShrineShowInfo _1)
+	public bool Equals(ConfigDataShrineShowInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UnlockCondition_.Equals(_1.UnlockCondition_))
+		if (!UnlockCondition_.Equals(p1.UnlockCondition_))
 		{
 			return false;
 		}
-		if (CharacterID != _1.CharacterID)
+		if (CharacterID != p1.CharacterID)
 		{
 			return false;
 		}
-		if (!Transform_.Equals(_1.Transform_))
+		if (!Transform_.Equals(p1.Transform_))
 		{
 			return false;
 		}
-		if (Layer != _1.Layer)
+		if (Layer != p1.Layer)
 		{
 			return false;
 		}
-		if (WordsStrKey != _1.WordsStrKey)
+		if (WordsStrKey != p1.WordsStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -215,33 +215,33 @@ public sealed class ConfigDataShrineShowInfo : IMessage<ConfigDataShrineShowInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UnlockCondition_.WriteTo(_1, _repeated_UnlockCondition_codec);
+		UnlockCondition_.WriteTo(p1, _repeated_UnlockCondition_codec);
 		if (CharacterID != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CharacterID);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CharacterID);
 		}
-		Transform_.WriteTo(_1, _repeated_Transform_codec);
+		Transform_.WriteTo(p1, _repeated_Transform_codec);
 		if (Layer != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Layer);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Layer);
 		}
 		if (WordsStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(WordsStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(WordsStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -275,20 +275,20 @@ public sealed class ConfigDataShrineShowInfo : IMessage<ConfigDataShrineShowInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataShrineShowInfo _1)
+	public void MergeFrom(ConfigDataShrineShowInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UnlockCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockCondition_ = CommonFields.TempConditionInfos;
-			UnlockCondition_.Add(_1.UnlockCondition_);
+			UnlockCondition_.Add(p1.UnlockCondition_);
 			if (UnlockCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -300,16 +300,16 @@ public sealed class ConfigDataShrineShowInfo : IMessage<ConfigDataShrineShowInfo
 		}
 		else
 		{
-			UnlockCondition_.Add(_1.UnlockCondition_);
+			UnlockCondition_.Add(p1.UnlockCondition_);
 		}
-		if (_1.CharacterID != 0)
+		if (p1.CharacterID != 0)
 		{
-			CharacterID = _1.CharacterID;
+			CharacterID = p1.CharacterID;
 		}
 		if (Transform_ == CommonFields.DefaultTransformInfos)
 		{
 			Transform_ = CommonFields.TempTransformInfos;
-			Transform_.Add(_1.Transform_);
+			Transform_.Add(p1.Transform_);
 			if (Transform_.Count != 0)
 			{
 				CommonFields.TempTransformInfos = new RepeatedField<TransformInfo>();
@@ -321,38 +321,38 @@ public sealed class ConfigDataShrineShowInfo : IMessage<ConfigDataShrineShowInfo
 		}
 		else
 		{
-			Transform_.Add(_1.Transform_);
+			Transform_.Add(p1.Transform_);
 		}
-		if (_1.Layer != 0)
+		if (p1.Layer != 0)
 		{
-			Layer = _1.Layer;
+			Layer = p1.Layer;
 		}
-		if (_1.WordsStrKey.Length != 0)
+		if (p1.WordsStrKey.Length != 0)
 		{
-			WordsStrKey = _1.WordsStrKey;
+			WordsStrKey = p1.WordsStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (UnlockCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockCondition_ = CommonFields.TempConditionInfos;
-					UnlockCondition_.AddEntriesFrom(_1, _repeated_UnlockCondition_codec);
+					UnlockCondition_.AddEntriesFrom(p1, _repeated_UnlockCondition_codec);
 					if (UnlockCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -364,17 +364,17 @@ public sealed class ConfigDataShrineShowInfo : IMessage<ConfigDataShrineShowInfo
 				}
 				else
 				{
-					UnlockCondition_.AddEntriesFrom(_1, _repeated_UnlockCondition_codec);
+					UnlockCondition_.AddEntriesFrom(p1, _repeated_UnlockCondition_codec);
 				}
 				break;
 			case 32u:
-				CharacterID = _1.ReadInt32();
+				CharacterID = p1.ReadInt32();
 				break;
 			case 42u:
 				if (Transform_ == CommonFields.DefaultTransformInfos)
 				{
 					Transform_ = CommonFields.TempTransformInfos;
-					Transform_.AddEntriesFrom(_1, _repeated_Transform_codec);
+					Transform_.AddEntriesFrom(p1, _repeated_Transform_codec);
 					if (Transform_.Count != 0)
 					{
 						CommonFields.TempTransformInfos = new RepeatedField<TransformInfo>();
@@ -386,14 +386,14 @@ public sealed class ConfigDataShrineShowInfo : IMessage<ConfigDataShrineShowInfo
 				}
 				else
 				{
-					Transform_.AddEntriesFrom(_1, _repeated_Transform_codec);
+					Transform_.AddEntriesFrom(p1, _repeated_Transform_codec);
 				}
 				break;
 			case 48u:
-				Layer = _1.ReadInt32();
+				Layer = p1.ReadInt32();
 				break;
 			case 58u:
-				WordsStrKey = string.Intern(_1.ReadString());
+				WordsStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

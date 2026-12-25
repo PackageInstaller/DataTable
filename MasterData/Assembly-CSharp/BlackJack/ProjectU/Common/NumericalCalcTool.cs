@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 
 public static class NumericalCalcTool
 {
-	public static void _0024HmA(Fix64 _1, NumericalALG _1, Fix64 _1, out Fix64 _1)
+	public static void _0024XmA(Fix64 p1, NumericalALG p2, Fix64 p3, out Fix64 p4)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case NumericalALG.NumericalALG_Add:
-			_1 += _1;
+			p4 = p1 + p3;
 			break;
 		case NumericalALG.NumericalALG_Multi:
-			_1 *= _1;
+			p4 = p1 * p3;
 			break;
 		case NumericalALG.NumericalALG_Set:
-			_1 = _1;
+			p4 = p3;
 			break;
 		default:
-			_1 = _1;
+			p4 = p1;
 			break;
 		}
 	}
 
-	public static void _0024imA(Fix64 _1, NumericalALG _1, Fix64 _1, out Fix64 _1)
+	public static void _0024ymA(Fix64 p1, NumericalALG p2, Fix64 p3, out Fix64 p4)
 	{
-		_0024HmA(_1, _1, _1, out _1);
-		_1 = Fix64.Max(_1, Fix64.Zero);
+		_0024XmA(p1, p2, p3, out p4);
+		p4 = Fix64.Max(p4, Fix64.Zero);
 	}
 }

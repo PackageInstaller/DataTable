@@ -81,15 +81,15 @@ public sealed class TianDiZhanJiDataSectionNtf : IMessage<TianDiZhanJiDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public TianDiZhanJiDataSectionNtf(TianDiZhanJiDataSectionNtf _1)
+	public TianDiZhanJiDataSectionNtf(TianDiZhanJiDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		PickAffixIds_ = _1.PickAffixIds_.Clone();
-		EntryInfos_ = _1.EntryInfos_.Clone();
-		ChallengeLevelInfos_ = _1.ChallengeLevelInfos_.Clone();
-		ReceivedRewardIds_ = _1.ReceivedRewardIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		PickAffixIds_ = p1.PickAffixIds_.Clone();
+		EntryInfos_ = p1.EntryInfos_.Clone();
+		ChallengeLevelInfos_ = p1.ChallengeLevelInfos_.Clone();
+		ReceivedRewardIds_ = p1.ReceivedRewardIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -99,43 +99,43 @@ public sealed class TianDiZhanJiDataSectionNtf : IMessage<TianDiZhanJiDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TianDiZhanJiDataSectionNtf);
+		return Equals(p1 as TianDiZhanJiDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TianDiZhanJiDataSectionNtf _1)
+	public bool Equals(TianDiZhanJiDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!PickAffixIds_.Equals(_1.PickAffixIds_))
+		if (!PickAffixIds_.Equals(p1.PickAffixIds_))
 		{
 			return false;
 		}
-		if (!EntryInfos_.Equals(_1.EntryInfos_))
+		if (!EntryInfos_.Equals(p1.EntryInfos_))
 		{
 			return false;
 		}
-		if (!ChallengeLevelInfos_.Equals(_1.ChallengeLevelInfos_))
+		if (!ChallengeLevelInfos_.Equals(p1.ChallengeLevelInfos_))
 		{
 			return false;
 		}
-		if (!ReceivedRewardIds_.Equals(_1.ReceivedRewardIds_))
+		if (!ReceivedRewardIds_.Equals(p1.ReceivedRewardIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,20 +164,20 @@ public sealed class TianDiZhanJiDataSectionNtf : IMessage<TianDiZhanJiDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		PickAffixIds_.WriteTo(_1, _repeated_PickAffixIds_codec);
-		EntryInfos_.WriteTo(_1, _repeated_EntryInfos_codec);
-		ChallengeLevelInfos_.WriteTo(_1, _repeated_ChallengeLevelInfos_codec);
-		ReceivedRewardIds_.WriteTo(_1, _repeated_ReceivedRewardIds_codec);
+		PickAffixIds_.WriteTo(p1, _repeated_PickAffixIds_codec);
+		EntryInfos_.WriteTo(p1, _repeated_EntryInfos_codec);
+		ChallengeLevelInfos_.WriteTo(p1, _repeated_ChallengeLevelInfos_codec);
+		ReceivedRewardIds_.WriteTo(p1, _repeated_ReceivedRewardIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -201,49 +201,49 @@ public sealed class TianDiZhanJiDataSectionNtf : IMessage<TianDiZhanJiDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TianDiZhanJiDataSectionNtf _1)
+	public void MergeFrom(TianDiZhanJiDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			PickAffixIds_.Add(_1.PickAffixIds_);
-			EntryInfos_.Add(_1.EntryInfos_);
-			ChallengeLevelInfos_.Add(_1.ChallengeLevelInfos_);
-			ReceivedRewardIds_.Add(_1.ReceivedRewardIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			PickAffixIds_.Add(p1.PickAffixIds_);
+			EntryInfos_.Add(p1.EntryInfos_);
+			ChallengeLevelInfos_.Add(p1.ChallengeLevelInfos_);
+			ReceivedRewardIds_.Add(p1.ReceivedRewardIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
 			case 18u:
-				PickAffixIds_.AddEntriesFrom(_1, _repeated_PickAffixIds_codec);
+				PickAffixIds_.AddEntriesFrom(p1, _repeated_PickAffixIds_codec);
 				break;
 			case 26u:
-				EntryInfos_.AddEntriesFrom(_1, _repeated_EntryInfos_codec);
+				EntryInfos_.AddEntriesFrom(p1, _repeated_EntryInfos_codec);
 				break;
 			case 34u:
-				ChallengeLevelInfos_.AddEntriesFrom(_1, _repeated_ChallengeLevelInfos_codec);
+				ChallengeLevelInfos_.AddEntriesFrom(p1, _repeated_ChallengeLevelInfos_codec);
 				break;
 			case 40u:
 			case 42u:
-				ReceivedRewardIds_.AddEntriesFrom(_1, _repeated_ReceivedRewardIds_codec);
+				ReceivedRewardIds_.AddEntriesFrom(p1, _repeated_ReceivedRewardIds_codec);
 				break;
 			}
 		}

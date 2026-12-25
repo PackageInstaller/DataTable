@@ -61,12 +61,12 @@ public sealed class GuildBattleApplyReq : IMessage<GuildBattleApplyReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public GuildBattleApplyReq(GuildBattleApplyReq _1)
+	public GuildBattleApplyReq(GuildBattleApplyReq p1)
 		: this()
 	{
-		ApplyOrCancel_ = _1.ApplyOrCancel_;
-		ConfigId_ = _1.ConfigId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ApplyOrCancel_ = p1.ApplyOrCancel_;
+		ConfigId_ = p1.ConfigId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class GuildBattleApplyReq : IMessage<GuildBattleApplyReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildBattleApplyReq);
+		return Equals(p1 as GuildBattleApplyReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildBattleApplyReq _1)
+	public bool Equals(GuildBattleApplyReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ApplyOrCancel != _1.ApplyOrCancel)
+		if (ApplyOrCancel != p1.ApplyOrCancel)
 		{
 			return false;
 		}
-		if (ConfigId != _1.ConfigId)
+		if (ConfigId != p1.ConfigId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class GuildBattleApplyReq : IMessage<GuildBattleApplyReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ApplyOrCancel)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteBool(ApplyOrCancel);
+			p1.WriteRawTag(8);
+			p1.WriteBool(ApplyOrCancel);
 		}
 		if (ConfigId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ConfigId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ConfigId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class GuildBattleApplyReq : IMessage<GuildBattleApplyReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildBattleApplyReq _1)
+	public void MergeFrom(GuildBattleApplyReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ApplyOrCancel)
+			if (p1.ApplyOrCancel)
 			{
-				ApplyOrCancel = _1.ApplyOrCancel;
+				ApplyOrCancel = p1.ApplyOrCancel;
 			}
-			if (_1.ConfigId != 0)
+			if (p1.ConfigId != 0)
 			{
-				ConfigId = _1.ConfigId;
+				ConfigId = p1.ConfigId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ApplyOrCancel = _1.ReadBool();
+				ApplyOrCancel = p1.ReadBool();
 				break;
 			case 16u:
-				ConfigId = _1.ReadInt32();
+				ConfigId = p1.ReadInt32();
 				break;
 			}
 		}

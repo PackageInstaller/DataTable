@@ -30,12 +30,12 @@ public class JiuRuProRankRewardItemUIController : UIControllerBase
 	{
 		CommonItemIconUIController componentInChildren = m_rewardItemRoot.GetComponentInChildren<CommonItemIconUIController>();
 		m_itemPool.Setup(componentInChildren.gameObject, m_rewardItemRoot);
-		componentInChildren.SetActiveSafely(_1: false);
+		componentInChildren.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		ConfigDataJiuRuProRankRewardInfo configDataJiuRuProRankRewardInfo = ConfigDataLoader.Instance.GetConfigDataJiuRuProRankRewardInfo(_1);
+		ConfigDataJiuRuProRankRewardInfo configDataJiuRuProRankRewardInfo = ConfigDataLoader.Instance.GetConfigDataJiuRuProRankRewardInfo(p1);
 		if (configDataJiuRuProRankRewardInfo.RankRange.get_Item(1) > 0)
 		{
 			m_text.SetTextSafely($"{configDataJiuRuProRankRewardInfo.RankRange.get_Item(0)}-{configDataJiuRuProRankRewardInfo.RankRange.get_Item(1)}");
@@ -47,14 +47,14 @@ public class JiuRuProRankRewardItemUIController : UIControllerBase
 		m_itemPool.Deactive();
 		foreach (ItemInfo rewardInfo in configDataJiuRuProRankRewardInfo.RewardInfos)
 		{
-			bool _2 = false;
-			CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out p2);
+			if (p2)
 			{
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}
 			commonItemIconUIController.SetItemInfo(rewardInfo);
 		}
-		m_colorStateCtrl.SetToUIStateExtra((_1 % 2 == 0) ? "White" : "Normal");
+		m_colorStateCtrl.SetToUIStateExtra((p1 % 2 == 0) ? "White" : "Normal");
 	}
 }

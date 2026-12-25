@@ -17,24 +17,24 @@ public class CatBlindBoxMainUIController : UIControllerBase
 	{
 		private CatBoxGiftItemUIController[] m_ctrls;
 
-		public BigPrizeItemGroup(params GameObject[] _1)
+		public BigPrizeItemGroup(params GameObject[] p1)
 		{
-			m_ctrls = new CatBoxGiftItemUIController[_1.Length];
-			for (int i = 0; i < _1.Length; i++)
+			m_ctrls = new CatBoxGiftItemUIController[p1.Length];
+			for (int i = 0; i < p1.Length; i++)
 			{
-				CatBoxGiftItemUIController catBoxGiftItemUIController = GameObjectUtility.AddControllerToGameObject<CatBoxGiftItemUIController>(_1[i]);
+				CatBoxGiftItemUIController catBoxGiftItemUIController = GameObjectUtility.AddControllerToGameObject<CatBoxGiftItemUIController>(p1[i]);
 				m_ctrls[i] = catBoxGiftItemUIController;
 			}
 		}
 
-		public void FillPrizeItems(IEnumerable<CatBoxRewardItem> _1)
+		public void FillPrizeItems(IEnumerable<CatBoxRewardItem> p1)
 		{
-			CatBoxRewardItem[] array = _1.OrderByDescending((CatBoxRewardItem catBoxRewardItem) => catBoxRewardItem.IsGrandPrize).ToArray();
+			CatBoxRewardItem[] array = p1.OrderByDescending((CatBoxRewardItem catBoxRewardItem) => catBoxRewardItem.IsGrandPrize).ToArray();
 			for (int num = 0; num < m_ctrls.Length; num++)
 			{
 				if (num < array.Length)
 				{
-					m_ctrls[num].SetActiveSafely(_1: true);
+					m_ctrls[num].SetActiveSafely(p2: true);
 					m_ctrls[num].FillRewardItemInfo(array[num]);
 					GameObject go = m_ctrls[num].gameObject;
 					m_ctrls[num].ActionOnItemClick = (BagItem bagItem) =>
@@ -44,7 +44,7 @@ public class CatBlindBoxMainUIController : UIControllerBase
 				}
 				else
 				{
-					m_ctrls[num].SetActiveSafely(_1: false);
+					m_ctrls[num].SetActiveSafely(p2: false);
 				}
 			}
 		}
@@ -158,7 +158,7 @@ public class CatBlindBoxMainUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_rewardsPool.Setup(m_rewardItemPrefab, m_rewardItemRoot);
-		m_rewardItemPrefab.SetActiveSafely(_1: false);
+		m_rewardItemPrefab.SetActiveSafely(p2: false);
 		m_backBtn.AddClickListener(OnClose);
 		m_drawCardBtn.AddClickListener(OnDrawPrizeBtnClick);
 		m_rewardPreviewBtn.AddClickListener(OnRewardPreviewBtnClick);
@@ -178,72 +178,72 @@ public class CatBlindBoxMainUIController : UIControllerBase
 		}
 	}
 
-	public void Close(Action _1)
+	public void Close(Action p1)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	public UIProcess GetShowProcess(PrizePoolManager _1, bool _1)
+	public UIProcess GetShowProcess(PrizePoolManager p1, bool p2)
 	{
 		CustomUIProcess customUIProcess = UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
 		{
-			RefreshTopBottomInfo(_1);
-			m_currencyCtrl.FillContent(_1.CostItem);
-			m_bigPrizeItemGroup.FillPrizeItems(_1.CurrentPoolInfo.BigRewardItems);
-			m_countSliderCtrl.UpdateContent(_1.CostItem, _1.MaxDrawTimesOnce, _1.RemainPrizeAmount);
+			RefreshTopBottomInfo(p1);
+			m_currencyCtrl.FillContent(p1.CostItem);
+			m_bigPrizeItemGroup.FillPrizeItems(p1.CurrentPoolInfo.BigRewardItems);
+			m_countSliderCtrl.UpdateContent(p1.CostItem, p1.MaxDrawTimesOnce, p1.RemainPrizeAmount);
 			action?.Invoke(obj: true);
 		});
-		if (_1)
+		if (p2)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_drawEffectState, "Close", _1: true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_drawEffectState, "Close", p3: true);
 			UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_mainState, "Show");
-			CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo, uIPlayingEffectInfo2);
-			customUIProcess.AddChild(commonUIStateEffectProcess);
+			CommonUIStateEffectProcess p3 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo, uIPlayingEffectInfo2);
+			customUIProcess.AddChild(p3);
 		}
 		else
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo3 = new UIPlayingEffectInfo(m_drawEffectState, "Show", _1: true);
-			CommonUIStateEffectProcess commonUIStateEffectProcess2 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo3);
-			customUIProcess.AddChild(commonUIStateEffectProcess2);
+			UIPlayingEffectInfo uIPlayingEffectInfo3 = new UIPlayingEffectInfo(m_drawEffectState, "Show", p3: true);
+			CommonUIStateEffectProcess p4 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo3);
+			customUIProcess.AddChild(p4);
 			UIPlayingEffectInfo uIPlayingEffectInfo4 = new UIPlayingEffectInfo(m_drawEffectState, "Close");
-			UIPlayingEffectInfo uIPlayingEffectInfo5 = new UIPlayingEffectInfo(m_rewardBoxState, "Show", _1: true);
-			CommonUIStateEffectProcess commonUIStateEffectProcess3 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo4, uIPlayingEffectInfo5);
-			UIPlayingEffectInfo uIPlayingEffectInfo6 = new UIPlayingEffectInfo(m_drawCardBarState, "DrawCardPanel", false, true);
-			CommonUIStateEffectProcess commonUIStateEffectProcess4 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo6);
-			commonUIStateEffectProcess4.AddChild(commonUIStateEffectProcess3);
-			customUIProcess.AddChild(commonUIStateEffectProcess4);
+			UIPlayingEffectInfo uIPlayingEffectInfo5 = new UIPlayingEffectInfo(m_rewardBoxState, "Show", p3: true);
+			CommonUIStateEffectProcess p5 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo4, uIPlayingEffectInfo5);
+			UIPlayingEffectInfo uIPlayingEffectInfo6 = new UIPlayingEffectInfo(m_drawCardBarState, "DrawCardPanel", p3: false, p4: true);
+			CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo6);
+			commonUIStateEffectProcess.AddChild(p5);
+			customUIProcess.AddChild(commonUIStateEffectProcess);
 		}
-		CustomUIProcess customUIProcess2 = UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		CustomUIProcess p6 = UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p7) =>
 		{
-			RefreshRopeState(_1);
-			m_ropeGroupState.SetToUIStateExtra("Drop", _1: false, _1: true, action);
+			RefreshRopeState(p1);
+			m_ropeGroupState.SetToUIStateExtra("Drop", p2: false, p3: true, p7);
 		});
-		customUIProcess.AddChild(customUIProcess2);
+		customUIProcess.AddChild(p6);
 		return customUIProcess;
 	}
 
-	public CommonUIStateEffectProcess GetDrawProcess(List<BagItem> _1)
+	public CommonUIStateEffectProcess GetDrawProcess(List<BagItem> p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rewardBoxState, "Close", _1: true);
-		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_drawEffectState, "Show", false, true);
-		UIPlayingEffectInfo uIPlayingEffectInfo3 = new UIPlayingEffectInfo(m_drawCardBarState, "RandomBox", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rewardBoxState, "Close", p3: true);
+		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_drawEffectState, "Show", p3: false, p4: true);
+		UIPlayingEffectInfo uIPlayingEffectInfo3 = new UIPlayingEffectInfo(m_drawCardBarState, "RandomBox", p3: false, p4: true);
 		CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo2, uIPlayingEffectInfo, uIPlayingEffectInfo3);
 		int num;
-		for (int i = 0; i < _1.Count; i += num)
+		for (int i = 0; i < p1.Count; i += num)
 		{
-			num = Math.Min(9, _1.Count - i);
+			num = Math.Min(9, p1.Count - i);
 			if (num <= 0)
 			{
 				break;
 			}
-			List<BagItem> batchRewards = _1.GetRange(i, num);
-			CustomUIProcess customUIProcess = new CustomUIProcess((Action<bool> action) =>
+			List<BagItem> batchRewards = p1.GetRange(i, num);
+			CustomUIProcess p2 = new CustomUIProcess((Action<bool> action) =>
 			{
 				m_rewardsPool.Deactive();
 				foreach (BagItem item in batchRewards)
@@ -254,11 +254,11 @@ public class CatBlindBoxMainUIController : UIControllerBase
 				}
 				action?.Invoke(obj: true);
 			}, UIProcess.ProcessExecMode.Serial);
-			commonUIStateEffectProcess.AddChild(customUIProcess);
-			UIPlayingEffectInfo uIPlayingEffectInfo4 = new UIPlayingEffectInfo(m_rewardBarState, "In", false, true);
-			CommonUIStateEffectProcess commonUIStateEffectProcess2 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo4);
-			commonUIStateEffectProcess.AddChild(commonUIStateEffectProcess2);
-			CustomUIProcess customUIProcess2 = UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+			commonUIStateEffectProcess.AddChild(p2);
+			UIPlayingEffectInfo uIPlayingEffectInfo4 = new UIPlayingEffectInfo(m_rewardBarState, "In", p3: false, p4: true);
+			CommonUIStateEffectProcess p3 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo4);
+			commonUIStateEffectProcess.AddChild(p3);
+			CustomUIProcess p4 = UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
 			{
 				IEnumerable<CatBoxRewardIconItemController> ctrls = from catBoxRewardIconItemController in m_rewardItemRoot.GetComponentsInChildren<CatBoxRewardIconItemController>()
 					where catBoxRewardIconItemController.isActiveAndEnabled
@@ -266,7 +266,7 @@ public class CatBlindBoxMainUIController : UIControllerBase
 				int endCount = 0;
 				foreach (CatBoxRewardIconItemController item2 in ctrls)
 				{
-					item2.PlayShowCloseProcess(delegate
+					item2.PlayShowCloseProcess((bool flag) =>
 					{
 						endCount++;
 						if (endCount >= ctrls.Count() && action != null)
@@ -276,73 +276,73 @@ public class CatBlindBoxMainUIController : UIControllerBase
 					});
 				}
 			});
-			commonUIStateEffectProcess.AddChild(customUIProcess2);
-			UIPlayingEffectInfo uIPlayingEffectInfo5 = new UIPlayingEffectInfo(m_rewardBarState, "Out", false, true);
-			CommonUIStateEffectProcess commonUIStateEffectProcess3 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo5);
-			commonUIStateEffectProcess.AddChild(commonUIStateEffectProcess3);
+			commonUIStateEffectProcess.AddChild(p4);
+			UIPlayingEffectInfo uIPlayingEffectInfo5 = new UIPlayingEffectInfo(m_rewardBarState, "Out", p3: false, p4: true);
+			CommonUIStateEffectProcess p5 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo5);
+			commonUIStateEffectProcess.AddChild(p5);
 		}
 		return commonUIStateEffectProcess;
 	}
 
-	public UIProcess GetSwitchProcess(PrizePoolManager _1)
+	public UIProcess GetSwitchProcess(PrizePoolManager p1)
 	{
 		CommonUIStateEffectProcess commonUIStateEffectProcess = new CommonUIStateEffectProcess(new UIPlayingEffectInfo(m_rewardBoxState, "Close"), UIProcess.ProcessExecMode.Serial);
-		CustomUIProcess customUIProcess = new CustomUIProcess((Action<bool> action) =>
+		CustomUIProcess p2 = new CustomUIProcess((Action<bool> action) =>
 		{
-			RefreshTopBottomInfo(_1);
-			m_currencyCtrl.FillContent(_1.CostItem);
-			m_bigPrizeItemGroup.FillPrizeItems(_1.CurrentPoolInfo.BigRewardItems);
-			m_countSliderCtrl.UpdateContent(_1.CostItem, _1.MaxDrawTimesOnce, _1.RemainPrizeAmount);
+			RefreshTopBottomInfo(p1);
+			m_currencyCtrl.FillContent(p1.CostItem);
+			m_bigPrizeItemGroup.FillPrizeItems(p1.CurrentPoolInfo.BigRewardItems);
+			m_countSliderCtrl.UpdateContent(p1.CostItem, p1.MaxDrawTimesOnce, p1.RemainPrizeAmount);
 			action?.Invoke(obj: true);
 		}, UIProcess.ProcessExecMode.Serial);
-		commonUIStateEffectProcess.AddChild(customUIProcess);
-		CommonUIStateEffectProcess commonUIStateEffectProcess2 = new CommonUIStateEffectProcess(new UIPlayingEffectInfo(m_rewardBoxState, "Show"), UIProcess.ProcessExecMode.Serial);
-		commonUIStateEffectProcess.AddChild(commonUIStateEffectProcess2);
-		CustomUIProcess customUIProcess2 = new CustomUIProcess((Action<bool> action) =>
+		commonUIStateEffectProcess.AddChild(p2);
+		CommonUIStateEffectProcess p3 = new CommonUIStateEffectProcess(new UIPlayingEffectInfo(m_rewardBoxState, "Show"), UIProcess.ProcessExecMode.Serial);
+		commonUIStateEffectProcess.AddChild(p3);
+		CustomUIProcess p4 = new CustomUIProcess((Action<bool> p5) =>
 		{
-			RefreshRopeState(_1);
-			m_ropeGroupState.SetToUIStateExtra("Drop", _1: false, _1: true, action);
+			RefreshRopeState(p1);
+			m_ropeGroupState.SetToUIStateExtra("Drop", p2: false, p3: true, p5);
 		}, UIProcess.ProcessExecMode.Parallel);
-		commonUIStateEffectProcess.AddChild(customUIProcess2);
+		commonUIStateEffectProcess.AddChild(p4);
 		return commonUIStateEffectProcess;
 	}
 
-	private void RefreshRopeState(PrizePoolManager _1)
+	private void RefreshRopeState(PrizePoolManager p1)
 	{
-		m_prizePoolIds = _1.LinkedPoolInfos.Select((PrizePoolInfo prizePoolInfo) => prizePoolInfo.PoolId).ToArray();
-		m_ropeState.SetActiveSafely(_1: true);
+		m_prizePoolIds = p1.LinkedPoolInfos.Select((PrizePoolInfo prizePoolInfo) => prizePoolInfo.PoolId).ToArray();
+		m_ropeState.SetActiveSafely(p2: true);
 		for (int num = 0; num < m_ropeGroup.childCount; num++)
 		{
 			Transform child = m_ropeGroup.GetChild(num);
 			if (num >= m_prizePoolIds.Length)
 			{
-				child.SetActiveSafely(_1: false);
+				child.SetActiveSafely(p2: false);
 				continue;
 			}
-			child.SetActiveSafely(_1: true);
-			child.GetComponent<CommonUIStateController>().SetToUIStateExtra((_1.CurrentPoolInfo.PoolId == m_prizePoolIds[num]) ? "SelectedImage" : "Unselected");
+			child.SetActiveSafely(p2: true);
+			child.GetComponent<CommonUIStateController>().SetToUIStateExtra((p1.CurrentPoolInfo.PoolId == m_prizePoolIds[num]) ? "SelectedImage" : "Unselected");
 		}
 	}
 
-	private void OnRopeClick(int _1)
+	private void OnRopeClick(int p1)
 	{
-		if (m_prizePoolIds == null || _1 >= m_prizePoolIds.Length)
+		if (m_prizePoolIds == null || p1 >= m_prizePoolIds.Length)
 		{
-			Debug.LogError("childIdx ", _1, " out of m_prizePoolIds.Length");
+			Debug.LogError("childIdx ", p1, " out of m_prizePoolIds.Length");
 		}
 		else if (ActionOnSwitchRewardPool != null)
 		{
-			ActionOnSwitchRewardPool(m_prizePoolIds[_1]);
+			ActionOnSwitchRewardPool(m_prizePoolIds[p1]);
 		}
 	}
 
-	private void RefreshTopBottomInfo(PrizePoolManager _1)
+	private void RefreshTopBottomInfo(PrizePoolManager p1)
 	{
-		m_currentPoolInfo = _1.CurrentPoolInfo;
-		string text = ConfigDataUtils._0024MGb(_1.CurrentPoolInfo.ConfigDataPrizePoolInfo.RemarkStrKey);
-		m_poolTitleText.SetTextSafely(text);
-		m_drawCardBtnState.SetToUIStateExtra((_1.RemainPrizeAmount > 0) ? "Normal" : "Gray");
-		m_topCenterCurrencyRemain.SetTextSafely(_1.CurrentPoolInfo.RemainLittlePrizeAmount);
+		m_currentPoolInfo = p1.CurrentPoolInfo;
+		string p2 = ConfigDataUtils._0024Shb(p1.CurrentPoolInfo.ConfigDataPrizePoolInfo.RemarkStrKey);
+		m_poolTitleText.SetTextSafely(p2);
+		m_drawCardBtnState.SetToUIStateExtra((p1.RemainPrizeAmount > 0) ? "Normal" : "Gray");
+		m_topCenterCurrencyRemain.SetTextSafely(p1.CurrentPoolInfo.RemainLittlePrizeAmount);
 	}
 
 	private void OnClose()
@@ -393,11 +393,11 @@ public class CatBlindBoxMainUIController : UIControllerBase
 		}
 	}
 
-	private void OnCostItemClick(int _1)
+	private void OnCostItemClick(int p1)
 	{
 		if (ActionOnCostItemClick != null)
 		{
-			ActionOnCostItemClick(_1);
+			ActionOnCostItemClick(p1);
 		}
 	}
 }

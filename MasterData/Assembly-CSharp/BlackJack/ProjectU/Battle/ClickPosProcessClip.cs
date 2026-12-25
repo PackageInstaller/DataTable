@@ -26,15 +26,15 @@ public class ClickPosProcessClip : ActionProcessClip
 			return;
 		}
 		Grid2D gridPos = action.m_pos;
-		int num = action.m_owner._0024AFC();
-		BattleActorInfo actorInfo = BattleActorInfoManager.Instance.GetActor(num);
+		int p = action.m_owner._0024wgC();
+		BattleActorInfo actorInfo = BattleActorInfoManager.Instance.GetActor(p);
 		ActorSkillBase skill = action.m_skill;
 		if (actorInfo == null || skill == null)
 		{
 			End();
 			return;
 		}
-		if (Grid2D._0024bfb(action.m_originPos, gridPos))
+		if (Grid2D._0024hFb(action.m_originPos, gridPos))
 		{
 			End();
 			return;
@@ -54,14 +54,14 @@ public class ClickPosProcessClip : ActionProcessClip
 			return;
 		}
 		ActionProcessClickPos actionProcessClickPos = m_actionProcess as ActionProcessClickPos;
-		int num = actionProcessClickPos.m_owner._0024AFC();
-		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(num);
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(actionProcessClickPos.m_skill._0024XsC());
-		if ((!actionProcessClickPos.m_skill._0024nCA() && !actionProcessClickPos.m_skill._0024LSC()) || BattleUtility.CanShowPerformance(actor, configDataSkillInfo))
+		int p = actionProcessClickPos.m_owner._0024wgC();
+		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(p);
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(actionProcessClickPos.m_skill._0024wtC());
+		if ((!actionProcessClickPos.m_skill._0024sCA() && !actionProcessClickPos.m_skill._0024kTC()) || BattleUtility.CanShowPerformance(actor, configDataSkillInfo))
 		{
 			Singleton<BattleModeHandler>.Instance.TryToClosePreBattleActorInfo();
 		}
-		Singleton<BattleModeHandler>.Instance.ActionEnd(_1: false);
+		Singleton<BattleModeHandler>.Instance.ActionEnd(p1: false);
 		End();
 	}
 }

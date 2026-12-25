@@ -3,7 +3,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CharacterNewUITask(string _1) : UITask(typeof(CharacterNewUITask).Name)
+public class CharacterNewUITask(string p1) : UITask(typeof(CharacterNewUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -32,11 +32,11 @@ public class CharacterNewUITask(string _1) : UITask(typeof(CharacterNewUITask).N
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CharacterNewUITask StartTask(int _1, UIIntent _1)
+	public static CharacterNewUITask StartTask(int p1, UIIntent p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CharacterNewUITask).Name);
-		uIIntentReturnable.SetParam("CharID", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is CharacterNewUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(CharacterNewUITask).Name);
+		uIIntentReturnable.SetParam("CharID", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is CharacterNewUITask result))
 		{
 			Debug.LogError("start CharacterNewUITask error! ");
 			return null;

@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common;
 public class BotGamePreviewBotItemInfo
 {
 	[CompilerGenerated]
-	private BotGameDisplayInfo _0024GAA;
+	private BotGameDisplayInfo _0024YAA;
 
 	[CompilerGenerated]
-	private int _0024hAA;
+	private int _0024zAA;
 
 	[CompilerGenerated]
-	private int _0024HAA;
+	private int _0024ZAA;
 
 	[CompilerGenerated]
-	private int _0024iAA;
+	private int _0024abA;
 
 	[CompilerGenerated]
-	private int _0024IAA;
+	private int _0024AbA;
 
 	public BotGameDisplayInfo DisplayInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024GAA;
+			return _0024YAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GAA = value;
+			_0024YAA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class BotGamePreviewBotItemInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hAA;
+			return _0024zAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hAA = value;
+			_0024zAA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class BotGamePreviewBotItemInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HAA;
+			return _0024ZAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HAA = value;
+			_0024ZAA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class BotGamePreviewBotItemInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024iAA;
+			return _0024abA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iAA = value;
+			_0024abA = value;
 		}
 	}
 
@@ -80,12 +80,12 @@ public class BotGamePreviewBotItemInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024IAA;
+			return _0024AbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IAA = value;
+			_0024AbA = value;
 		}
 	}
 }

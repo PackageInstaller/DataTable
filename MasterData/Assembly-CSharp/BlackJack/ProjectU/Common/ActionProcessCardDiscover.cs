@@ -13,8 +13,8 @@ public class ActionProcessCardDiscover : ActionProcess
 
 	public int m_selectCardId;
 
-	public ActionProcessCardDiscover(int _1)
-		: base(_1)
+	public ActionProcessCardDiscover(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_CardDiscover;
 	}

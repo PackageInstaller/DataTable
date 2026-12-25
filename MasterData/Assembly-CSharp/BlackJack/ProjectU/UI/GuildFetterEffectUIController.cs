@@ -30,16 +30,16 @@ public class GuildFetterEffectUIController : UIControllerBase
 
 		private event Action<FetterEffectItemUIController, int> EventOnClick;
 
-		public void UpdateView(ConfigDataGuildFetterInfo _1)
+		public void UpdateView(ConfigDataGuildFetterInfo p1)
 		{
-			m_guildFetterInfo = _1;
+			m_guildFetterInfo = p1;
 			m_icon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(m_guildFetterInfo.FetterIcon);
-			m_selectImage.SetActiveSafely(_1: false);
+			m_selectImage.SetActiveSafely(p2: false);
 		}
 
-		public void SetSelectState(bool _1)
+		public void SetSelectState(bool p1)
 		{
-			m_selectImage.SetActiveSafely(_1);
+			m_selectImage.SetActiveSafely(p1);
 		}
 
 		public void Init()
@@ -50,14 +50,14 @@ public class GuildFetterEffectUIController : UIControllerBase
 			m_button.OnClick.AddListener(OnClick);
 		}
 
-		public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+		public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 		{
-			ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+			ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 		}
 
-		public void RegisterClickEvent(Action<FetterEffectItemUIController, int> _1)
+		public void RegisterClickEvent(Action<FetterEffectItemUIController, int> p1)
 		{
-			EventOnClick = _1;
+			EventOnClick = p1;
 		}
 
 		private void OnClick()
@@ -80,17 +80,17 @@ public class GuildFetterEffectUIController : UIControllerBase
 		[AutoBind("./ScrollRect/ViewPort/Desc/Text", AutoBindAttribute.InitState.NotInit, false)]
 		protected Text m_desc;
 
-		public void UpdateView(ConfigDataGuildBattleFetterInfo _1)
+		public void UpdateView(ConfigDataGuildBattleFetterInfo p1)
 		{
-			gameObject.SetActiveSafely(_1: true);
-			m_title.text = _1.Title;
-			m_level.text = _1.UnlockActorCount.ToString();
-			m_desc.text = _1.Description;
+			gameObject.SetActiveSafely(p2: true);
+			m_title.text = p1.Title;
+			m_level.text = p1.UnlockActorCount.ToString();
+			m_desc.text = p1.Description;
 		}
 
 		public void Hide()
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -129,7 +129,7 @@ public class GuildFetterEffectUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_fetterItem);
 		GameObjectUtility.AddControllerToGameObject<FetterEffectItemUIController>(m_fetterItem);
-		m_fetterItem.SetActiveSafely(_1: false);
+		m_fetterItem.SetActiveSafely(p2: false);
 		m_fetterEasyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_fetterEasyObjectPool.CreatePools();
 	}
@@ -138,14 +138,14 @@ public class GuildFetterEffectUIController : UIControllerBase
 	{
 		base.Clear();
 		ClearData();
-		m_itemCtrlList.ForEach((FetterEffectItemUIController fetterEffectItemUIController) =>
+		m_itemCtrlList.ForEach((FetterEffectItemUIController p1) =>
 		{
-			fetterEffectItemUIController.Clear();
+			p1.Clear();
 		});
 		m_itemCtrlList.Clear();
-		m_fetterDescCtrlList.ForEach((FetterEffectDescItemUIController fetterEffectDescItemUIController) =>
+		m_fetterDescCtrlList.ForEach((FetterEffectDescItemUIController p1) =>
 		{
-			fetterEffectDescItemUIController.Clear();
+			p1.Clear();
 		});
 		m_fetterDescCtrlList.Clear();
 	}
@@ -181,18 +181,18 @@ public class GuildFetterEffectUIController : UIControllerBase
 		m_fetterVerticalScrollRect.RefillCells();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		FetterEffectItemUIController component = _1.gameObject.GetComponent<FetterEffectItemUIController>();
+		FetterEffectItemUIController component = p2.gameObject.GetComponent<FetterEffectItemUIController>();
 		component.Init();
 		component.RegisterItemNeedFillEvent(OnItemNeedFill);
 		component.RegisterClickEvent(OnFetterItemClick);
 		m_itemCtrlList.Add(component);
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		FetterEffectItemUIController fetterEffectItemUIController = _1 as FetterEffectItemUIController;
+		FetterEffectItemUIController fetterEffectItemUIController = p1 as FetterEffectItemUIController;
 		if (!(fetterEffectItemUIController == null))
 		{
 			int itemIndex = fetterEffectItemUIController.ScrollItemCtrl.ItemIndex;
@@ -211,36 +211,36 @@ public class GuildFetterEffectUIController : UIControllerBase
 		}
 	}
 
-	private void OnFetterItemClick(FetterEffectItemUIController _1, int _1)
+	private void OnFetterItemClick(FetterEffectItemUIController p1, int p2)
 	{
 		m_itemCtrlList.ForEach((FetterEffectItemUIController fetterEffectItemUIController) =>
 		{
-			fetterEffectItemUIController.SetSelectState(_1: false);
+			fetterEffectItemUIController.SetSelectState(p1: false);
 		});
-		_1.SetSelectState(_1: true);
-		UpdateFetterDescInfo(_1);
+		p1.SetSelectState(p1: true);
+		UpdateFetterDescInfo(p2);
 	}
 
-	private void UpdateFetterDescInfo(int _1)
+	private void UpdateFetterDescInfo(int p1)
 	{
-		ConfigDataGuildFetterInfo configDataGuildFetterInfo = ConfigDataLoader.Instance.GetConfigDataGuildFetterInfo(_1);
+		ConfigDataGuildFetterInfo configDataGuildFetterInfo = ConfigDataLoader.Instance.GetConfigDataGuildFetterInfo(p1);
 		m_nameText.text = ((configDataGuildFetterInfo != null) ? configDataGuildFetterInfo.FetterName : string.Empty);
 		m_fetterDescCtrlList.ForEach((FetterEffectDescItemUIController fetterEffectDescItemUIController) =>
 		{
 			fetterEffectDescItemUIController.Hide();
 		});
-		if (m_guildFetterInfoDic.ContainsKey(_1))
+		if (m_guildFetterInfoDic.ContainsKey(p1))
 		{
-			for (int num = 0; num < m_guildFetterInfoDic.get_Item(_1).Count; num++)
+			for (int num = 0; num < m_guildFetterInfoDic.get_Item(p1).Count; num++)
 			{
 				if (m_fetterDescCtrlList.Count <= num)
 				{
 					FetterEffectDescItemUIController item = GameObjectUtility.AddControllerToGameObject<FetterEffectDescItemUIController>(GameObjectInstanteUtil.Instantiate(m_skillDescItem, m_content));
 					m_fetterDescCtrlList.Add(item);
 				}
-				m_fetterDescCtrlList.get_Item(num).UpdateView(m_guildFetterInfoDic.get_Item(_1).get_Item(num));
+				m_fetterDescCtrlList.get_Item(num).UpdateView(m_guildFetterInfoDic.get_Item(p1).get_Item(num));
 			}
 		}
-		m_currentSelectFetterId = _1;
+		m_currentSelectFetterId = p1;
 	}
 }

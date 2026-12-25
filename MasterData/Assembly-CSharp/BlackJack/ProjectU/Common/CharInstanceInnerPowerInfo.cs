@@ -16,27 +16,27 @@ public class CharInstanceInnerPowerInfo
 		Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support2, 0);
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is CharInstanceInnerPowerInfo charInstanceInnerPowerInfo))
+		if (!(p1 is CharInstanceInnerPowerInfo charInstanceInnerPowerInfo))
 		{
 			return false;
 		}
 		if (charInstanceInnerPowerInfo.Branch2Level.Count != Branch2Level.Count)
 		{
-			DebugUtility._0024rdb("CharInstanceInnerPowerInfo::Equals Branch2Level.Count:{0} other.Branch2Level.Count:{1}", Branch2Level.Count, charInstanceInnerPowerInfo.Branch2Level.Count);
+			DebugUtility._0024WDb("CharInstanceInnerPowerInfo::Equals Branch2Level.Count:{0} other.Branch2Level.Count:{1}", Branch2Level.Count, charInstanceInnerPowerInfo.Branch2Level.Count);
 			return false;
 		}
 		foreach (KeyValuePair<InnerPowerBranch, int> item in Branch2Level)
 		{
 			if (!charInstanceInnerPowerInfo.Branch2Level.ContainsKey(item.Key))
 			{
-				DebugUtility._0024rdb("CharInstanceInnerPowerInfo::Equals !other.Branch2Level.ContainsKey(branch.Key)");
+				DebugUtility._0024WDb("CharInstanceInnerPowerInfo::Equals !other.Branch2Level.ContainsKey(branch.Key)");
 				return false;
 			}
 			if (charInstanceInnerPowerInfo.Branch2Level.get_Item(item.Key) != item.Value)
 			{
-				DebugUtility._0024rdb("CharInstanceInnerPowerInfo::Equals breach{0} this:{1} other:{2}", item.Key, item.Value, charInstanceInnerPowerInfo.Branch2Level.get_Item(item.Key));
+				DebugUtility._0024WDb("CharInstanceInnerPowerInfo::Equals breach{0} this:{1} other:{2}", item.Key, item.Value, charInstanceInnerPowerInfo.Branch2Level.get_Item(item.Key));
 				return false;
 			}
 		}
@@ -52,14 +52,14 @@ public class CharInstanceInnerPowerInfo
 		return base.GetHashCode();
 	}
 
-	public CharInstanceInnerPowerInfo _0024wFb()
+	public CharInstanceInnerPowerInfo _0024cGb()
 	{
 		CharInstanceInnerPowerInfo charInstanceInnerPowerInfo = new CharInstanceInnerPowerInfo();
 		foreach (KeyValuePair<InnerPowerBranch, int> item in Branch2Level)
 		{
 			charInstanceInnerPowerInfo.Branch2Level.set_Item(item.Key, item.Value);
 		}
-		charInstanceInnerPowerInfo.InnerForceInfo = InnerForceInfo._0024WFb();
+		charInstanceInnerPowerInfo.InnerForceInfo = InnerForceInfo._0024CGb();
 		return charInstanceInnerPowerInfo;
 	}
 }

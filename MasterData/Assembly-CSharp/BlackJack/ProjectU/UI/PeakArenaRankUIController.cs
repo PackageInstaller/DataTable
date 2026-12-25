@@ -53,11 +53,11 @@ public class PeakArenaRankUIController : UIControllerBase
 	public void StartShow()
 	{
 		mScoreRankItemList.ClearItem();
-		mEmptyObj.SetActiveSafely(_1: true);
+		mEmptyObj.SetActiveSafely(p2: true);
 		RealTimePVPGetTopPlayersNetTask realTimePVPGetTopPlayersNetTask = new RealTimePVPGetTopPlayersNetTask(22);
-		realTimePVPGetTopPlayersNetTask.EventOnStop += (Task task) =>
+		realTimePVPGetTopPlayersNetTask.EventOnStop += (Task p1) =>
 		{
-			RealTimePVPGetTopPlayersNetTask realTimePVPGetTopPlayersNetTask2 = task as RealTimePVPGetTopPlayersNetTask;
+			RealTimePVPGetTopPlayersNetTask realTimePVPGetTopPlayersNetTask2 = p1 as RealTimePVPGetTopPlayersNetTask;
 			if (realTimePVPGetTopPlayersNetTask2 == null || realTimePVPGetTopPlayersNetTask2.Result != 0)
 			{
 				TipWindowUITask.ShowTipWindow(realTimePVPGetTopPlayersNetTask2.Result, TipWindowUITask.TipType.Normal);
@@ -70,41 +70,41 @@ public class PeakArenaRankUIController : UIControllerBase
 		realTimePVPGetTopPlayersNetTask.Start();
 	}
 
-	public void UpdateContent(List<PeakArenaRankListUserSummary> _1, int _1)
+	public void UpdateContent(List<PeakArenaRankListUserSummary> p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			mScoreRankItemList.CreateItem().SetPlayer(_1.get_Item(i), i);
+			mScoreRankItemList.CreateItem().SetPlayer(p1.get_Item(i), i);
 		}
-		mEmptyObj.SetActiveSafely(_1.Count <= 0);
+		mEmptyObj.SetActiveSafely(p1.Count <= 0);
 		if (SelfItem != null)
 		{
-			PeakArenaPlayerInfo peakArenaPlayerInfo = projectUPlayerContext.GamePlayer._0024AFD();
-			SelfInfo.UserSummary = projectUPlayerContext.GamePlayer._0024gyD();
+			PeakArenaPlayerInfo peakArenaPlayerInfo = projectUPlayerContext.GamePlayer._0024CGD();
+			SelfInfo.UserSummary = projectUPlayerContext.GamePlayer._0024izD();
 			if (peakArenaPlayerInfo != null)
 			{
 				SelfInfo.Grade = peakArenaPlayerInfo.Grade;
 				SelfInfo.Score = peakArenaPlayerInfo.Score;
 				SelfInfo.Star = peakArenaPlayerInfo.Star;
 			}
-			SelfItem.SetPlayer(SelfInfo, _1, _1: true);
+			SelfItem.SetPlayer(SelfInfo, p2, p3: true);
 		}
 	}
 
 	public UIProcess CreateShowUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Open", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Open", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateCloseUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 

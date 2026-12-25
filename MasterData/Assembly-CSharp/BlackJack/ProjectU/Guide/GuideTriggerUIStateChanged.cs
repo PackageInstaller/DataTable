@@ -29,10 +29,10 @@ public class GuideTriggerUIStateChanged : GuideTrigger
 		CommonUIStateController.EventOnSetStateEnd -= OnSetStateEnd;
 	}
 
-	private void OnSetStateEnd(CommonUIStateController _1, string _1)
+	private void OnSetStateEnd(CommonUIStateController p1, string p2)
 	{
-		m_stateCtrl = _1;
-		m_stateName = _1;
+		m_stateCtrl = p1;
+		m_stateName = p2;
 		TryTrigger();
 	}
 

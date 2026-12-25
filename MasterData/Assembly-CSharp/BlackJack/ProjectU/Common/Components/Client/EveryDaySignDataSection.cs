@@ -6,15 +6,15 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class EveryDaySignDataSection : EveryDaySignDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
-		EveryDaySignDataSectionNtf everyDaySignDataSectionNtf = _1 as EveryDaySignDataSectionNtf;
-		_0024Kcb((ushort)everyDaySignDataSectionNtf.Version, (ushort)everyDaySignDataSectionNtf.Version);
-		EveryDaySignInfo everyDaySignInfo = new EveryDaySignInfo
+		EveryDaySignDataSectionNtf everyDaySignDataSectionNtf = p1 as EveryDaySignDataSectionNtf;
+		_0024PCb((ushort)everyDaySignDataSectionNtf.Version, (ushort)everyDaySignDataSectionNtf.Version);
+		EveryDaySignInfo p2 = new EveryDaySignInfo
 		{
 			m_signedDays = everyDaySignDataSectionNtf.SignedDays,
 			m_signedDateTime = new DateTime(everyDaySignDataSectionNtf.SignedYear, everyDaySignDataSectionNtf.SignedMonth, everyDaySignDataSectionNtf.SignedDay)
 		};
-		_0024zUc(everyDaySignInfo);
+		_0024uVc(p2);
 	}
 }

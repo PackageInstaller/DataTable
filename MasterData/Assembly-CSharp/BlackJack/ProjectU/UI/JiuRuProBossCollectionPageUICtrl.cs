@@ -30,21 +30,21 @@ public class JiuRuProBossCollectionPageUICtrl : UIControllerBase
 		m_bossItemPool.Setup(m_bossItemPrefab, m_bossParent);
 	}
 
-	public IEnumerator UpdateView(List<int> _1, List<int> _1)
+	public IEnumerator UpdateView(List<int> p1, List<int> p2)
 	{
-		if (_1 == null || _1.Count == 0 || _1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0 || p2 == null || p2.Count == 0)
 		{
 			yield break;
 		}
 		m_bossItemPool.Deactive();
 		int i = 0;
 		int j = 0;
-		while (i + 1 < _1.Count && j < _1.Count)
+		while (i + 1 < p1.Count && j < p2.Count)
 		{
 			JiuRuProBossCollectionItemUICtrl jiuRuProBossCollectionItemUICtrl = m_bossItemPool.Allocate();
 			jiuRuProBossCollectionItemUICtrl.EventOnBossBtnClick += OnBossBtnClick;
 			jiuRuProBossCollectionItemUICtrl.EventOnBossDescBtnClick += OnBossDescBtnClick;
-			jiuRuProBossCollectionItemUICtrl.UpdateCharInfo(_1.get_Item(i), _1.get_Item(i + 1), _1.get_Item(j));
+			jiuRuProBossCollectionItemUICtrl.UpdateCharInfo(p1.get_Item(i), p1.get_Item(i + 1), p2.get_Item(j));
 			i += 2;
 			int num = j + 1;
 			j = num;
@@ -55,25 +55,25 @@ public class JiuRuProBossCollectionPageUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnBossBtnClick(int _1)
+	private void OnBossBtnClick(int p1)
 	{
 		if (EventOnBossBtnClick != null)
 		{
-			EventOnBossBtnClick(_1);
+			EventOnBossBtnClick(p1);
 		}
 	}
 
-	public void SetEventOnBossBtnClick(Action<int> _1)
+	public void SetEventOnBossBtnClick(Action<int> p1)
 	{
-		EventOnBossBtnClick -= _1;
-		EventOnBossBtnClick += _1;
+		EventOnBossBtnClick -= p1;
+		EventOnBossBtnClick += p1;
 	}
 
-	private void OnBossDescBtnClick(int _1)
+	private void OnBossDescBtnClick(int p1)
 	{
 		if (EventOnBossDescBtnClick != null)
 		{
-			EventOnBossDescBtnClick(_1);
+			EventOnBossDescBtnClick(p1);
 		}
 	}
 }

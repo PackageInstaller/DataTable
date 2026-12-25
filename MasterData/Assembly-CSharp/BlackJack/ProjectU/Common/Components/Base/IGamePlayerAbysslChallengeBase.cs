@@ -6,51 +6,51 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerAbysslChallengeBase
 {
-	bool _0024rFD();
+	bool _0024tGD();
 
-	T _0024RFD<T>(int _1) where T : IAbysslChallengeLevelBase;
+	T _0024TGD<T>(int p1) where T : IAbysslChallengeLevelBase;
 
-	IEnumerable<T> _0024sFD<T>() where T : IAbysslChallengeLevelBase;
+	IEnumerable<T> _0024uGD<T>() where T : IAbysslChallengeLevelBase;
 
-	int _0024SFD();
+	int _0024UGD();
 
-	int _0024tFD();
+	int _0024vGD();
 
-	void _0024wFD(AbysslChallengeOpenLevelInfo _1);
+	void _0024yGD(AbysslChallengeOpenLevelInfo p1);
 
-	bool _0024WFD(int _1, out int _1);
+	bool _0024YGD(int p1, out int p2);
 
-	bool _0024xFD(int _1, out int _1);
+	bool _0024zGD(int p1, out int p2);
 
-	void _0024XFD(int _1);
+	void _0024ZGD(int p1);
 
-	void _0024yFD(int _1, BattleRecord _1, BattleResultStatInfo _1);
+	void _0024ahD(int p1, BattleRecord p2, BattleResultStatInfo p3);
 
-	bool _0024YFD(int _1, int _1, out int _1);
+	bool _0024AhD(int p1, int p2, out int p3);
 
-	void _0024zFD(int _1, int _1);
+	void _0024bhD(int p1, int p2);
 
-	void _0024cgD(AbyssChallengeRoundGlobalInfo _1);
+	void _0024ehD(AbyssChallengeRoundGlobalInfo p1);
 
-	AbyssChallengeRoundInfo _0024CgD();
+	AbyssChallengeRoundInfo _0024EhD();
 
-	int _0024egD();
+	int _0024ghD();
 
-	int _0024EgD(bool _1);
+	int _0024GhD(bool p1);
 
-	bool _0024dgD(int _1, bool _1, out int _1);
+	bool _0024fhD(int p1, bool p2, out int p3);
 
-	bool _0024DgD(int _1, int _1, int _1, out int _1);
+	bool _0024FhD(int p1, int p2, int p3, out int p4);
 
-	IEnumerable<int> _0024ggD();
+	IEnumerable<int> _0024ihD();
 
-	int _0024FgD(int _1);
+	int _0024HhD(int p1);
 
-	bool _0024GgD(int _1, out int _1);
+	bool _0024IhD(int p1, out int p2);
 
-	bool _0024igD(int _1, int _1, out int _1);
+	bool _0024khD(int p1, int p2, out int p3);
 
-	WeekDropInfo _0024hgD(ConfigDataAbysslChallengeSweepInfo _1, DateTime _1);
+	WeekDropInfo _0024jhD(ConfigDataAbysslChallengeSweepInfo p1, DateTime p2);
 
-	int _0024HgD();
+	int _0024JhD();
 }

@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerSwordCompetitionBase
 {
-	bool _0024pBe(int _1, out int _1);
+	bool _0024rCe(int p1, out int p2);
 
-	bool _0024PBe(int _1, out int _1);
+	bool _0024RCe(int p1, out int p2);
 
-	bool _0024qBe(int _1, out int _1);
+	bool _0024sCe(int p1, out int p2);
 
-	bool _0024QBe(int _1);
+	bool _0024SCe(int p1);
 
-	bool _0024rBe(int _1, List<BagItem> _1, out int _1);
+	bool _0024tCe(int p1, List<BagItem> p2, out int p3);
 
-	int _0024RBe();
+	int _0024TCe();
 }

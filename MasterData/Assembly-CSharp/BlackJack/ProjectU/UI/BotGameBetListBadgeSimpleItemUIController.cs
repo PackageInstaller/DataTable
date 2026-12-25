@@ -39,9 +39,9 @@ public class BotGameBetListBadgeSimpleItemUIController : UIControllerBase
 		_ => m_iconImage1, 
 	};
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_resInfo = ConfigDataLoader.Instance.GetConfigDataBotGameJoinModeResInfo(_1);
+		m_resInfo = ConfigDataLoader.Instance.GetConfigDataBotGameJoinModeResInfo(p1);
 		if (m_resInfo != null)
 		{
 			m_stateCtrl.SetToUIStateExtra(m_resInfo.Type.ToString());

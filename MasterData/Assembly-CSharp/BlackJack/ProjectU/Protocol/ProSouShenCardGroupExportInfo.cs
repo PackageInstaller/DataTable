@@ -81,15 +81,15 @@ public sealed class ProSouShenCardGroupExportInfo : IMessage<ProSouShenCardGroup
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenCardGroupExportInfo(ProSouShenCardGroupExportInfo _1)
+	public ProSouShenCardGroupExportInfo(ProSouShenCardGroupExportInfo p1)
 		: this()
 	{
-		MonsterRefinerId_ = _1.MonsterRefinerId_;
-		CharacterCards_ = _1.CharacterCards_.Clone();
-		MonsterCardIds_ = _1.MonsterCardIds_.Clone();
-		SpellCardIds_ = _1.SpellCardIds_.Clone();
-		MonsterRefinerSkillIds_ = _1.MonsterRefinerSkillIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MonsterRefinerId_ = p1.MonsterRefinerId_;
+		CharacterCards_ = p1.CharacterCards_.Clone();
+		MonsterCardIds_ = p1.MonsterCardIds_.Clone();
+		SpellCardIds_ = p1.SpellCardIds_.Clone();
+		MonsterRefinerSkillIds_ = p1.MonsterRefinerSkillIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -99,43 +99,43 @@ public sealed class ProSouShenCardGroupExportInfo : IMessage<ProSouShenCardGroup
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenCardGroupExportInfo);
+		return Equals(p1 as ProSouShenCardGroupExportInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenCardGroupExportInfo _1)
+	public bool Equals(ProSouShenCardGroupExportInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MonsterRefinerId != _1.MonsterRefinerId)
+		if (MonsterRefinerId != p1.MonsterRefinerId)
 		{
 			return false;
 		}
-		if (!CharacterCards_.Equals(_1.CharacterCards_))
+		if (!CharacterCards_.Equals(p1.CharacterCards_))
 		{
 			return false;
 		}
-		if (!MonsterCardIds_.Equals(_1.MonsterCardIds_))
+		if (!MonsterCardIds_.Equals(p1.MonsterCardIds_))
 		{
 			return false;
 		}
-		if (!SpellCardIds_.Equals(_1.SpellCardIds_))
+		if (!SpellCardIds_.Equals(p1.SpellCardIds_))
 		{
 			return false;
 		}
-		if (!MonsterRefinerSkillIds_.Equals(_1.MonsterRefinerSkillIds_))
+		if (!MonsterRefinerSkillIds_.Equals(p1.MonsterRefinerSkillIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,20 +164,20 @@ public sealed class ProSouShenCardGroupExportInfo : IMessage<ProSouShenCardGroup
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MonsterRefinerId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MonsterRefinerId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MonsterRefinerId);
 		}
-		CharacterCards_.WriteTo(_1, _repeated_CharacterCards_codec);
-		MonsterCardIds_.WriteTo(_1, _repeated_MonsterCardIds_codec);
-		SpellCardIds_.WriteTo(_1, _repeated_SpellCardIds_codec);
-		MonsterRefinerSkillIds_.WriteTo(_1, _repeated_MonsterRefinerSkillIds_codec);
+		CharacterCards_.WriteTo(p1, _repeated_CharacterCards_codec);
+		MonsterCardIds_.WriteTo(p1, _repeated_MonsterCardIds_codec);
+		SpellCardIds_.WriteTo(p1, _repeated_SpellCardIds_codec);
+		MonsterRefinerSkillIds_.WriteTo(p1, _repeated_MonsterRefinerSkillIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -201,48 +201,48 @@ public sealed class ProSouShenCardGroupExportInfo : IMessage<ProSouShenCardGroup
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenCardGroupExportInfo _1)
+	public void MergeFrom(ProSouShenCardGroupExportInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MonsterRefinerId != 0)
+			if (p1.MonsterRefinerId != 0)
 			{
-				MonsterRefinerId = _1.MonsterRefinerId;
+				MonsterRefinerId = p1.MonsterRefinerId;
 			}
-			CharacterCards_.Add(_1.CharacterCards_);
-			MonsterCardIds_.Add(_1.MonsterCardIds_);
-			SpellCardIds_.Add(_1.SpellCardIds_);
-			MonsterRefinerSkillIds_.Add(_1.MonsterRefinerSkillIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CharacterCards_.Add(p1.CharacterCards_);
+			MonsterCardIds_.Add(p1.MonsterCardIds_);
+			SpellCardIds_.Add(p1.SpellCardIds_);
+			MonsterRefinerSkillIds_.Add(p1.MonsterRefinerSkillIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MonsterRefinerId = _1.ReadInt32();
+				MonsterRefinerId = p1.ReadInt32();
 				break;
 			case 18u:
-				CharacterCards_.AddEntriesFrom(_1, _repeated_CharacterCards_codec);
+				CharacterCards_.AddEntriesFrom(p1, _repeated_CharacterCards_codec);
 				break;
 			case 26u:
-				MonsterCardIds_.AddEntriesFrom(_1, _repeated_MonsterCardIds_codec);
+				MonsterCardIds_.AddEntriesFrom(p1, _repeated_MonsterCardIds_codec);
 				break;
 			case 34u:
-				SpellCardIds_.AddEntriesFrom(_1, _repeated_SpellCardIds_codec);
+				SpellCardIds_.AddEntriesFrom(p1, _repeated_SpellCardIds_codec);
 				break;
 			case 40u:
 			case 42u:
-				MonsterRefinerSkillIds_.AddEntriesFrom(_1, _repeated_MonsterRefinerSkillIds_codec);
+				MonsterRefinerSkillIds_.AddEntriesFrom(p1, _repeated_MonsterRefinerSkillIds_codec);
 				break;
 			}
 		}

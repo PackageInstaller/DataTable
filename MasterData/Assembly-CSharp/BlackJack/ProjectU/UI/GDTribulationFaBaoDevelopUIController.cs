@@ -169,10 +169,10 @@ public class GDTribulationFaBaoDevelopUIController : UIControllerBase
 		}
 	}
 
-	public void ShowUI(ConfigDataGDTribulationEntryInfo _1, IFaBaoActor _1, bool _1)
+	public void ShowUI(ConfigDataGDTribulationEntryInfo p1, IFaBaoActor p2, bool p3)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Show", !_1);
-		m_GDfabaoConf = ConfigDataLoader.Instance.GetConfigDataGDTribulationFaBaoSetupInfo(_1.FaBaoSetup);
+		m_mainStateCtrl.SetToUIStateExtra("Show", !p3);
+		m_GDfabaoConf = ConfigDataLoader.Instance.GetConfigDataGDTribulationFaBaoSetupInfo(p1.FaBaoSetup);
 		if (m_GDfabaoConf != null)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_GDfabaoConf.SlotPointItemId);
@@ -185,10 +185,10 @@ public class GDTribulationFaBaoDevelopUIController : UIControllerBase
 			{
 				m_fabaoStrengthPointIcon.SetSpriteSafely(configDataItemInfo2.ItemIcon);
 			}
-			m_entryInfo = GameStaticVar.gamePlayer._0024xWd(_1.ID);
-			ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024Dpd();
-			m_fabaoSlotPointRemainCount.SetTextSafely(GDTribulationMainUtil.GetRemainSlotPointCount(_1.ID));
-			m_fabaoStrengthPointRemainCount.SetTextSafely(GDTribulationMainUtil.GetRemainStrengthPointCount(_1.ID));
+			m_entryInfo = GameStaticVar.gamePlayer._0024zXd(p1.ID);
+			ConfigDataFaBaoInfo configDataFaBaoInfo = p2._0024Fqd();
+			m_fabaoSlotPointRemainCount.SetTextSafely(GDTribulationMainUtil.GetRemainSlotPointCount(p1.ID));
+			m_fabaoStrengthPointRemainCount.SetTextSafely(GDTribulationMainUtil.GetRemainStrengthPointCount(p1.ID));
 			if (!string.IsNullOrEmpty(configDataFaBaoInfo.SmallIcon))
 			{
 				m_fabaoIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataFaBaoInfo.SmallIcon));
@@ -196,20 +196,20 @@ public class GDTribulationFaBaoDevelopUIController : UIControllerBase
 				m_fabaoPropertyIcon.SetSpriteSafely(configDataActorSignInfo.SmallRectIconPath);
 				m_fabaoPropertyIconBig.SetSpriteSafely(configDataActorSignInfo.SmallRectIconPath);
 			}
-			int num = GameStaticVar.gamePlayer._0024Cxd(m_entryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_SKillFaBaoPoint);
-			m_fabaoSkillEnergyCost.SetTextSafely(num);
+			int p4 = GameStaticVar.gamePlayer._0024Eyd(m_entryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_SKillFaBaoPoint);
+			m_fabaoSkillEnergyCost.SetTextSafely(p4);
 			string arg = configDataFaBaoInfo.Name.Substring(0, 1);
 			string arg2 = configDataFaBaoInfo.Name.Substring(1);
 			m_fabaoName.SetTextSafely($"{arg}<size=74>{arg2}</size>");
 			m_fabaoNameBig.SetTextSafely($"{arg}<size=74>{arg2}</size>");
-			int num2 = m_entryInfo._0024wib();
-			m_fabaoLevel.SetTextSafely(UIUtility.GetComplexChineseNumber(num2));
-			m_fabaoUnlockCountState.SetToUIStateExtra((num2 == 0) ? "None" : "Common");
+			int num = m_entryInfo._0024cjb();
+			m_fabaoLevel.SetTextSafely(UIUtility.GetComplexChineseNumber(num));
+			m_fabaoUnlockCountState.SetToUIStateExtra((num == 0) ? "None" : "Common");
 			if (m_updateTextCoroutine != null)
 			{
 				StopCoroutine(m_updateTextCoroutine);
 			}
-			if (!string.IsNullOrEmpty(GDTribulationMainUtil.GetFabaoNextFreshTime(_1.ID)))
+			if (!string.IsNullOrEmpty(GDTribulationMainUtil.GetFabaoNextFreshTime(p1.ID)))
 			{
 				m_updateTextCoroutine = StartCoroutine(UpdateTextCoroutine());
 			}
@@ -217,82 +217,82 @@ public class GDTribulationFaBaoDevelopUIController : UIControllerBase
 			{
 				m_fabaoUpgradeAfterTime.gameObject.SetActive(value: false);
 			}
-			m_fabaoEffect.SetTextSafely(GDTribulationMainUtil.GetFabaoCharExtDesc(_1.ID));
+			m_fabaoEffect.SetTextSafely(GDTribulationMainUtil.GetFabaoCharExtDesc(p1.ID));
 			ShowModules(m_GDfabaoConf, m_entryInfo);
-			ShowProps(_1);
-			UpdateFaBaoPoint(_1.ID);
+			ShowProps(p2);
+			UpdateFaBaoPoint(p1.ID);
 		}
 	}
 
-	public void UpdateFaBaoPoint(int _1)
+	public void UpdateFaBaoPoint(int p1)
 	{
-		m_fabaoSlotPointRemainCount.SetTextSafely(GDTribulationMainUtil.GetRemainSlotPointCount(_1));
-		m_fabaoStrengthPointRemainCount.SetTextSafely(GDTribulationMainUtil.GetRemainStrengthPointCount(_1));
+		m_fabaoSlotPointRemainCount.SetTextSafely(GDTribulationMainUtil.GetRemainSlotPointCount(p1));
+		m_fabaoStrengthPointRemainCount.SetTextSafely(GDTribulationMainUtil.GetRemainStrengthPointCount(p1));
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	public void ShowModuleUnlockAnim(int _1, Action _1 = null)
+	public void ShowModuleUnlockAnim(int p1, Action p2 = null)
 	{
-		m_fabaoSlotNodes.Find((GDTribulationFaBaoSlotNodeUIController gDTribulationFaBaoSlotNodeUIController) => gDTribulationFaBaoSlotNodeUIController.FaBaoId == _1)?.UpdateNodeInfo(_1, GDTribulationFaBaoUnlockState.GrowUp);
-		_1?.Invoke();
+		m_fabaoSlotNodes.Find((GDTribulationFaBaoSlotNodeUIController gDTribulationFaBaoSlotNodeUIController) => gDTribulationFaBaoSlotNodeUIController.FaBaoId == p1)?.UpdateNodeInfo(p1, GDTribulationFaBaoUnlockState.GrowUp);
+		p2?.Invoke();
 	}
 
-	public void ShowStrengthAnim(int _1, Action _1 = null)
+	public void ShowStrengthAnim(int p1, Action p2 = null)
 	{
-		if (_1 == 5)
+		if (p1 == 5)
 		{
-			m_upgradeEffect.SetToUIStateExtra("Show", _1: false, _1: true, (bool flag) =>
+			m_upgradeEffect.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 			{
-				if (flag && _1 != null)
+				if (flag && p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		}
 		else
 		{
-			m_fabaoStrengthNodes.Find((GDTribulationFaBaoStrengthNodePointUIController gDTribulationFaBaoStrengthNodePointUIController) => gDTribulationFaBaoStrengthNodePointUIController.StrengthType == (GDTribulationFabaoStrengthType)_1)?.UpdateNodeState(GDTribulationFaBaoUnlockState.GrowUp);
+			m_fabaoStrengthNodes.Find((GDTribulationFaBaoStrengthNodePointUIController gDTribulationFaBaoStrengthNodePointUIController) => gDTribulationFaBaoStrengthNodePointUIController.StrengthType == (GDTribulationFabaoStrengthType)p1)?.UpdateNodeState(GDTribulationFaBaoUnlockState.GrowUp);
 		}
 	}
 
-	private void ShowModules(ConfigDataGDTribulationFaBaoSetupInfo _1, GDTribulationEntryInfo _1)
+	private void ShowModules(ConfigDataGDTribulationFaBaoSetupInfo p1, GDTribulationEntryInfo p2)
 	{
-		for (int i = 0; i < _1.FaBaoSlotIds.Count; i++)
+		for (int i = 0; i < p1.FaBaoSlotIds.Count; i++)
 		{
-			int num = _1.FaBaoSlotIds.get_Item(i);
+			int num = p1.FaBaoSlotIds.get_Item(i);
 			if (i < m_fabaoSlotNodes.Count)
 			{
 				GDTribulationFaBaoSlotNodeUIController gDTribulationFaBaoSlotNodeUIController = m_fabaoSlotNodes.get_Item(i);
-				GDTribulationFaBaoUnlockState gDTribulationFaBaoUnlockState = (_1.UnlockFaBaoSlotIds.Contains(num) ? GDTribulationFaBaoUnlockState.Common : GDTribulationFaBaoUnlockState.Lock);
-				gDTribulationFaBaoSlotNodeUIController.UpdateNodeInfo(num, gDTribulationFaBaoUnlockState);
+				GDTribulationFaBaoUnlockState p3 = (p2.UnlockFaBaoSlotIds.Contains(num) ? GDTribulationFaBaoUnlockState.Common : GDTribulationFaBaoUnlockState.Lock);
+				gDTribulationFaBaoSlotNodeUIController.UpdateNodeInfo(num, p3);
 			}
 		}
-		for (int j = 0; j < _1.FaBaoStrengthIds.Count; j++)
+		for (int j = 0; j < p1.FaBaoStrengthIds.Count; j++)
 		{
-			int num2 = _1.FaBaoStrengthIds.get_Item(j);
-			ConfigDataGDTribulationFabaoStrengthInfo configDataGDTribulationFabaoStrengthInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationFabaoStrengthInfo(num2);
+			int p4 = p1.FaBaoStrengthIds.get_Item(j);
+			ConfigDataGDTribulationFabaoStrengthInfo configDataGDTribulationFabaoStrengthInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationFabaoStrengthInfo(p4);
 			if (configDataGDTribulationFabaoStrengthInfo != null)
 			{
-				_1.StrengthLevelInfos.TryGetValue((int)configDataGDTribulationFabaoStrengthInfo.SType, out var value);
+				p2.StrengthLevelInfos.TryGetValue((int)configDataGDTribulationFabaoStrengthInfo.SType, out var value);
 				if (j < m_fabaoStrengthNodes.Count)
 				{
-					m_fabaoStrengthNodes.get_Item(j).UpdateNodeInfo(num2, value, _1.StrengthPointItemId);
+					m_fabaoStrengthNodes.get_Item(j).UpdateNodeInfo(p4, value, p1.StrengthPointItemId);
 				}
 			}
 		}
 	}
 
-	private void ShowProps(IFaBaoActor _1)
+	private void ShowProps(IFaBaoActor p1)
 	{
 		PropertiesId[] array = new PropertiesId[5]
 		{
@@ -302,13 +302,13 @@ public class GDTribulationFaBaoDevelopUIController : UIControllerBase
 			PropertiesId.PropertiesId_PhysicDefend_F,
 			PropertiesId.PropertiesId_MagicDefend_F
 		};
-		int num = _1._0024RNC();
+		int p2 = p1._0024qOC();
 		for (int i = 0; i < array.Length; i++)
 		{
 			PropertiesId propertiesId = array[i];
 			FaBaoMainPropUIController faBaoMainPropUIController = m_propList.get_Item(i);
-			Fix64 fix = _1._0024qFC(propertiesId);
-			faBaoMainPropUIController.ShowProp(num, propertiesId, fix);
+			Fix64 p3 = p1._0024LGC(propertiesId);
+			faBaoMainPropUIController.ShowProp(p2, propertiesId, p3);
 		}
 	}
 
@@ -341,19 +341,19 @@ public class GDTribulationFaBaoDevelopUIController : UIControllerBase
 		}
 	}
 
-	private void OnSlotNodeClick(int _1)
+	private void OnSlotNodeClick(int p1)
 	{
 		if (ActionOnFaBaoModuleClick != null)
 		{
-			ActionOnFaBaoModuleClick(_1);
+			ActionOnFaBaoModuleClick(p1);
 		}
 	}
 
-	private void OnStrengthNodeClick(int _1)
+	private void OnStrengthNodeClick(int p1)
 	{
 		if (ActionOnFaBaoModuleClick != null)
 		{
-			ActionOnFaBaoStrengthClick(_1);
+			ActionOnFaBaoStrengthClick(p1);
 		}
 	}
 
@@ -378,17 +378,17 @@ public class GDTribulationFaBaoDevelopUIController : UIControllerBase
 	private IEnumerator UpdateTextCoroutine()
 	{
 		m_fabaoUpgradeAfterTime.gameObject.SetActive(value: true);
-		int faBaoLevel = m_entryInfo._0024wib();
+		int faBaoLevel = m_entryInfo._0024cjb();
 		string fabaoNextFreshTime = GDTribulationMainUtil.GetFabaoNextFreshTime(m_entryInfo.Id);
 		while (!string.IsNullOrEmpty(fabaoNextFreshTime))
 		{
-			string text = StringTableId.StringTableId_GDFabaoNextUpgradeTime.GetString() + " " + fabaoNextFreshTime;
-			m_fabaoUpgradeAfterTime.SetTextSafely(text);
+			string p = StringTableId.StringTableId_GDFabaoNextUpgradeTime.GetString() + " " + fabaoNextFreshTime;
+			m_fabaoUpgradeAfterTime.SetTextSafely(p);
 			yield return new WaitForSeconds(1f);
-			if (m_entryInfo._0024wib() > faBaoLevel)
+			if (m_entryInfo._0024cjb() > faBaoLevel)
 			{
 				ActionOnFaBaoLevelUp?.Invoke();
-				faBaoLevel = m_entryInfo._0024wib();
+				faBaoLevel = m_entryInfo._0024cjb();
 			}
 			fabaoNextFreshTime = GDTribulationMainUtil.GetFabaoNextFreshTime(m_entryInfo.Id);
 		}

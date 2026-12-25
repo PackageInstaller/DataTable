@@ -218,43 +218,43 @@ public class UIDissolve : BaseMaterialEffect, IMaterialModifier
 
 	public EffectPlayer effectPlayer => m_Player ?? (m_Player = new EffectPlayer());
 
-	public override Hash128 GetMaterialHash(Material _1)
+	public override Hash128 GetMaterialHash(Material p1)
 	{
-		if (!isActiveAndEnabled || !_1 || !_1.shader)
+		if (!isActiveAndEnabled || !p1 || !p1.shader)
 		{
 			return BaseMaterialEffect.k_InvalidHash;
 		}
 		uint u32_ = (uint)((int)m_ColorMode << 6);
 		uint instanceID = (uint)transitionTexture.GetInstanceID();
-		return new Hash128((uint)_1.GetInstanceID(), u32_, instanceID, 0u);
+		return new Hash128((uint)p1.GetInstanceID(), u32_, instanceID, 0u);
 	}
 
-	public override void ModifyMaterial(Material _1, Graphic _1)
+	public override void ModifyMaterial(Material p1, Graphic p2)
 	{
-		GraphicConnector.FindConnector(_1);
-		string text = "UIDissolve.shader";
-		_1.shader = GetShader(text);
-		SetShaderVariants(_1, m_ColorMode);
-		_1.SetTexture(k_TransitionTexId, transitionTexture);
-		paramTex.RegisterMaterial(_1);
+		GraphicConnector.FindConnector(p2);
+		string p3 = "UIDissolve.shader";
+		p1.shader = GetShader(p3);
+		SetShaderVariants(p1, m_ColorMode);
+		p1.SetTexture(k_TransitionTexId, transitionTexture);
+		paramTex.RegisterMaterial(p1);
 	}
 
-	public override void ModifyMesh(VertexHelper _1, Graphic _1)
+	public override void ModifyMesh(VertexHelper p1, Graphic p2)
 	{
 		if (isActiveAndEnabled)
 		{
 			float normalizedIndex = paramTex.GetNormalizedIndex(this);
 			Texture texture = transitionTexture;
-			float num = ((m_KeepAspectRatio && (bool)texture) ? ((float)texture.width / (float)texture.height) : (-1f));
-			Rect rect = m_EffectArea.GetEffectArea(_1, rectTransform.rect, num);
+			float p3 = ((m_KeepAspectRatio && (bool)texture) ? ((float)texture.width / (float)texture.height) : (-1f));
+			Rect p4 = m_EffectArea.GetEffectArea(p1, rectTransform.rect, p3);
 			UIVertex vertex = default;
-			int currentVertCount = _1.currentVertCount;
+			int currentVertCount = p1.currentVertCount;
 			for (int i = 0; i < currentVertCount; i++)
 			{
-				_1.PopulateUIVertex(ref vertex, i);
-				connector.GetPositionFactor(m_EffectArea, i, rect, vertex.position, out var _2, out var _3);
-				vertex.uv0 = new Vector2(UIEffectPacker.ToFloat(vertex.uv0.x, vertex.uv0.y), UIEffectPacker.ToFloat(_2, _3, normalizedIndex));
-				_1.SetUIVertex(vertex, i);
+				p1.PopulateUIVertex(ref vertex, i);
+				connector.GetPositionFactor(m_EffectArea, i, p4, vertex.position, out var p5, out var p6);
+				vertex.uv0 = new Vector2(UIEffectPacker.ToFloat(vertex.uv0.x, vertex.uv0.y), UIEffectPacker.ToFloat(p5, p6, normalizedIndex));
+				p1.SetUIVertex(vertex, i);
 			}
 		}
 	}
@@ -285,22 +285,22 @@ public class UIDissolve : BaseMaterialEffect, IMaterialModifier
 		}
 	}
 
-	public void Play(bool _1 = true)
+	public void Play(bool p1 = true)
 	{
-		effectPlayer.Play(_1);
+		effectPlayer.Play(p1);
 	}
 
-	public void Stop(bool _1 = true)
+	public void Stop(bool p1 = true)
 	{
-		effectPlayer.Stop(_1);
+		effectPlayer.Stop(p1);
 	}
 
 	protected override void OnEnable()
 	{
 		base.OnEnable();
-		effectPlayer.OnEnable((float num) =>
+		effectPlayer.OnEnable((float p1) =>
 		{
-			effectFactor = (m_Reverse ? (1f - num) : num);
+			effectFactor = (m_Reverse ? (1f - p1) : p1);
 		});
 	}
 

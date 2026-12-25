@@ -10,23 +10,23 @@ public abstract class BuddhaDataSectionBase : DataSection
 	public List<BuddhaHighestInfo> m_buddhaHighestInfos = new List<BuddhaHighestInfo>();
 
 	[CompilerGenerated]
-	private bool _0024Itb;
+	private bool _0024fTb;
 
 	public bool m_isHighestInfosInit
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Itb;
+			return _0024fTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Itb = value;
+			_0024fTb = value;
 		}
 	}
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Buddha;
 	}

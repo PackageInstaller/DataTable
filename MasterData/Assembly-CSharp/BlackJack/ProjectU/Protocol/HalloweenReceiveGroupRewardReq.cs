@@ -44,11 +44,11 @@ public sealed class HalloweenReceiveGroupRewardReq : IMessage<HalloweenReceiveGr
 	}
 
 	[DebuggerNonUserCode]
-	public HalloweenReceiveGroupRewardReq(HalloweenReceiveGroupRewardReq _1)
+	public HalloweenReceiveGroupRewardReq(HalloweenReceiveGroupRewardReq p1)
 		: this()
 	{
-		GroupId_ = _1.GroupId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GroupId_ = p1.GroupId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class HalloweenReceiveGroupRewardReq : IMessage<HalloweenReceiveGr
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as HalloweenReceiveGroupRewardReq);
+		return Equals(p1 as HalloweenReceiveGroupRewardReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(HalloweenReceiveGroupRewardReq _1)
+	public bool Equals(HalloweenReceiveGroupRewardReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class HalloweenReceiveGroupRewardReq : IMessage<HalloweenReceiveGr
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GroupId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class HalloweenReceiveGroupRewardReq : IMessage<HalloweenReceiveGr
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(HalloweenReceiveGroupRewardReq _1)
+	public void MergeFrom(HalloweenReceiveGroupRewardReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GroupId != 0)
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 			}
 		}
 	}

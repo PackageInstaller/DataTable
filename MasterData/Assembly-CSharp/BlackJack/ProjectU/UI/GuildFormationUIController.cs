@@ -42,41 +42,41 @@ public class GuildFormationUIController : FormationUIControllerBase
 		base.OnBindFiledsCompleted();
 		if (m_guildBattleFetterUIController == null)
 		{
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("GuildBattleFetterUIPrefab"), m_margin);
-			m_guildBattleFetterUIController = GameObjectUtility.AddControllerToGameObject<GuildBattleFetterUIController>(gameObject);
-			m_guildBattleFetterUIController.UpdateTitleText(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDefendFetter));
-			m_guildBattleFetterUIController.UpdateFetterButtonUIState(_1: false);
+			GameObject p = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("GuildBattleFetterUIPrefab"), m_margin);
+			m_guildBattleFetterUIController = GameObjectUtility.AddControllerToGameObject<GuildBattleFetterUIController>(p);
+			m_guildBattleFetterUIController.UpdateTitleText(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildDefendFetter));
+			m_guildBattleFetterUIController.UpdateFetterButtonUIState(p1: false);
 			m_guildBattleFetterUIController.Show();
 		}
 	}
 
-	public override void EnableOrDisableButton(bool _1)
+	public override void EnableOrDisableButton(bool p1)
 	{
-		base.EnableOrDisableButton(_1);
-		m_saveButton.interactable = _1;
-		m_backButton.interactable = _1;
-		m_battleTypeButton.interactable = _1;
+		base.EnableOrDisableButton(p1);
+		m_saveButton.interactable = p1;
+		m_backButton.interactable = p1;
+		m_battleTypeButton.interactable = p1;
 	}
 
-	public void UpdateBattleAssistInfo(int _1)
+	public void UpdateBattleAssistInfo(int p1)
 	{
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p1);
 		if (configDataBattleAssistInfo != null)
 		{
-			m_battleBufRoot.SetActiveSafely(_1: true);
-			m_mapNameText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey);
-			m_bufDescText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
+			m_battleBufRoot.SetActiveSafely(p2: true);
+			m_mapNameText.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.SceneNameStrKey);
+			m_bufDescText.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.AssistDescStrKey);
 		}
 		else
 		{
-			m_battleBufRoot.SetActiveSafely(_1: false);
+			m_battleBufRoot.SetActiveSafely(p2: false);
 		}
 	}
 
-	protected override bool CheckCharacterValid(FormationStaticActor _1)
+	protected override bool CheckCharacterValid(FormationStaticActor p1)
 	{
-		int characterId = _1.CharacterId;
-		if (m_formationedActors.Exists((FormationStaticActor formationStaticActor) => formationStaticActor.IsSameActor(_1)))
+		int characterId = p1.CharacterId;
+		if (m_formationedActors.Exists((FormationStaticActor formationStaticActor) => formationStaticActor.IsSameActor(p1)))
 		{
 			return false;
 		}
@@ -85,20 +85,20 @@ public class GuildFormationUIController : FormationUIControllerBase
 		{
 			return false;
 		}
-		if (!PropertyCheck(configDataCharacterInfo.ActorSign) || !CheckCareer(configDataCharacterInfo.Career) || !CheckRarity(_1.m_staticActor._0024EFC(), _1.CharacterId))
+		if (!PropertyCheck(configDataCharacterInfo.ActorSign) || !CheckCareer(configDataCharacterInfo.Career) || !CheckRarity(p1.m_staticActor._0024aGC(), p1.CharacterId))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override void UpdateFormationWinCondition(string _1)
+	public override void UpdateFormationWinCondition(string p1)
 	{
-		m_conditionText.text = _1;
+		m_conditionText.text = p1;
 	}
 
-	public void UpdateGuildFetterInfo(List<int> _1)
+	public void UpdateGuildFetterInfo(List<int> p1)
 	{
-		m_guildBattleFetterUIController.UpdateView(_1);
+		m_guildBattleFetterUIController.UpdateView(p1);
 	}
 }

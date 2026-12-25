@@ -67,7 +67,7 @@ public class BattleAutoCastSkillManager : Singleton<BattleAutoCastSkillManager>
 	protected override void Init()
 	{
 		base.Init();
-		Debug.DisableLog(_1: true);
+		Debug.DisableLog(p1: true);
 		if (Singleton<EZ_PoolManager>.HasInstance)
 		{
 			Singleton<EZ_PoolManager>.Instance.autoAddMissingPrefabPool = false;
@@ -75,8 +75,8 @@ public class BattleAutoCastSkillManager : Singleton<BattleAutoCastSkillManager>
 		}
 		m_curSkillIds = new List<int>();
 		List<SceneActorBase> sceneActors = BattleSceneActorManager.Instance.GetSceneActors(ActorType.Actor);
-		SceneActorBase sceneActorBase = sceneActors.Find((SceneActorBase sceneActorBase2) => sceneActorBase2.BattleActorInfo != null && sceneActorBase2.BattleActorInfo.TeamType != BattleTeamType.TeamA);
-		m_friendActor = sceneActors.Find((SceneActorBase sceneActorBase2) => sceneActorBase2.BattleActorInfo != null && sceneActorBase2.BattleActorInfo.CharacterId == 199999999);
+		SceneActorBase sceneActorBase = sceneActors.Find((SceneActorBase p1) => p1.BattleActorInfo != null && p1.BattleActorInfo.TeamType != BattleTeamType.TeamA);
+		m_friendActor = sceneActors.Find((SceneActorBase p1) => p1.BattleActorInfo != null && p1.BattleActorInfo.CharacterId == 199999999);
 		m_friendActorInfo = m_friendActor.BattleActorInfo;
 		m_friendWorldPos = m_friendActor.transform.position;
 		m_hitterActorInfo = sceneActorBase.BattleActorInfo;
@@ -95,7 +95,7 @@ public class BattleAutoCastSkillManager : Singleton<BattleAutoCastSkillManager>
 	{
 		base.UnInit();
 		m_coroutine.CancelAll();
-		Debug.DisableLog(_1: false);
+		Debug.DisableLog(p1: false);
 		if (Singleton<EZ_PoolManager>.HasInstance)
 		{
 			Singleton<EZ_PoolManager>.Instance.autoAddMissingPrefabPool = true;
@@ -103,24 +103,24 @@ public class BattleAutoCastSkillManager : Singleton<BattleAutoCastSkillManager>
 		}
 	}
 
-	public void Begin(List<IStaticActor> _1, List<IFaBaoActor> _1)
+	public void Begin(List<IStaticActor> p1, List<IFaBaoActor> p2)
 	{
 		if (Singleton<BattleManager>.Instance.curBattleStateType != EBattleStateType.MainBattleScene)
 		{
 			TipWindowUITask.ShowTipWindow("点击上阵后再点击释放技能");
 			return;
 		}
-		m_allStaticActors = _1;
-		m_allFaBaoActors = _1;
+		m_allStaticActors = p1;
+		m_allFaBaoActors = p2;
 		m_curSkillIndex = 0;
 		m_curActorIndex = 0;
 		m_state = State.Running;
 		m_coroutine.StartCorutine(BeginImpl);
 	}
 
-	public void ChangeState(bool _1)
+	public void ChangeState(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_state = State.Pause;
 		}
@@ -208,7 +208,7 @@ public class BattleAutoCastSkillManager : Singleton<BattleAutoCastSkillManager>
 
 	private IEnumerator UpdateCurrentActor()
 	{
-		int ;
+		int p;
 		if (m_allFaBaoActors.Count > 0)
 		{
 			if (m_curActorIndex < m_allFaBaoActors.Count)
@@ -216,10 +216,10 @@ public class BattleAutoCastSkillManager : Singleton<BattleAutoCastSkillManager>
 				IFaBaoActor faBaoActor = m_allFaBaoActors.get_Item(m_curActorIndex);
 				if (m_curActorInfo != null && m_curActorInfo.BattleActor is BattleActorFaBao battleActorFaBao)
 				{
-					GameStaticVar.playerContext.RemoveFaBaoActorInFormation(ControllerId.ControllerId_AttackPlayer0, battleActorFaBao._0024Hj(), out );
+					GameStaticVar.playerContext.RemoveFaBaoActorInFormation(ControllerId.ControllerId_AttackPlayer0, battleActorFaBao._0024Hj(), out p);
 				}
-				GameStaticVar.playerContext.SetFaBaoActorInFormation(ControllerId.ControllerId_AttackPlayer0, faBaoActor._0024Zpd(), 1, out );
-				m_curActorInfo = BattleActorInfoManager.Instance.GetFaBaoActorInfo(faBaoActor._0024RNC());
+				GameStaticVar.playerContext.SetFaBaoActorInFormation(ControllerId.ControllerId_AttackPlayer0, faBaoActor._0024BQd(), 1, out p);
+				m_curActorInfo = BattleActorInfoManager.Instance.GetFaBaoActorInfo(faBaoActor._0024qOC());
 				yield break;
 			}
 			m_allFaBaoActors.Clear();
@@ -232,15 +232,15 @@ public class BattleAutoCastSkillManager : Singleton<BattleAutoCastSkillManager>
 			yield break;
 		}
 		IStaticActor staticActor = m_allStaticActors.get_Item(m_curActorIndex);
-		staticActor._0024Pmd();
-		staticActor._0024lhC(staticActor._0024MhC().ToList());
+		staticActor._0024Rnd();
+		staticActor._0024hiC(staticActor._0024IiC().ToList());
 		if (m_curActorInfo != null)
 		{
-			GameStaticVar.playerContext.RemovePlayerActorInFormation(ControllerId.ControllerId_AttackPlayer0, m_curActorInfo.ActorId, out );
+			GameStaticVar.playerContext.RemovePlayerActorInFormation(ControllerId.ControllerId_AttackPlayer0, m_curActorInfo.ActorId, out p);
 		}
-		if (!GameStaticVar.playerContext.SetPlayerActorInFormation(ControllerId.ControllerId_AttackPlayer0, staticActor._0024MLD(), m_fixedGrid2D, out ))
+		if (!GameStaticVar.playerContext.SetPlayerActorInFormation(ControllerId.ControllerId_AttackPlayer0, staticActor._0024OMD(), m_fixedGrid2D, out p))
 		{
-			LogError($"UpdateCurrentActor error curActorIndex = {m_curActorIndex}, charactorId = {staticActor._0024MIC()}");
+			LogError($"UpdateCurrentActor error curActorIndex = {m_curActorIndex}, charactorId = {staticActor._0024IJC()}");
 		}
 		SceneActorBase sceneActor = null;
 		while (sceneActor == null)
@@ -266,7 +266,7 @@ public class BattleAutoCastSkillManager : Singleton<BattleAutoCastSkillManager>
 		ActorSkillNormalAttackBase normalSkill = m_curActorInfo.NormalSkill;
 		if (normalSkill != null)
 		{
-			m_curSkillIds.Add(normalSkill._0024XsC());
+			m_curSkillIds.Add(normalSkill._0024wtC());
 		}
 		List<SkillWrap> positiveSkills = m_curActorInfo.PositiveSkills;
 		int count = positiveSkills.Count;
@@ -315,23 +315,23 @@ public class BattleAutoCastSkillManager : Singleton<BattleAutoCastSkillManager>
 			Next();
 			yield break;
 		}
-		Grid2D grid2D = m_hitterActorInfo.Location;
+		Grid2D p = m_hitterActorInfo.Location;
 		if (configDataSkillInfo.GridSelectCond.ContainsForSkillTargetGridSelectCondType(SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_Friendly) || configDataSkillInfo.GridSelectCond.ContainsForSkillTargetGridSelectCondType(SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_FriendlyExceptSelf) || configDataSkillInfo.GridSelectCond.ContainsForSkillTargetGridSelectCondType(SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_FriendlyActionEnd) || configDataSkillInfo.GridSelectCond.ContainsForSkillTargetGridSelectCondType(SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_SameTeamType) || configDataSkillInfo.GridSelectCond.ContainsForSkillTargetGridSelectCondType(SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_SameTeamType) || configDataSkillInfo.GridSelectCond.ContainsForSkillTargetGridSelectCondType(SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_FriendlyExceptSelfAndNotFriendly))
 		{
-			grid2D = m_friendActorInfo.Location;
+			p = m_friendActorInfo.Location;
 		}
 		else if (configDataSkillInfo.GridSelectCond.ContainsForSkillTargetGridSelectCondType(SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_OpenSpace) || configDataSkillInfo.GridSelectCond.ContainsForSkillTargetGridSelectCondType(SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_OpenSpaceNearFriendly) || configDataSkillInfo.GridSelectCond.ContainsForSkillTargetGridSelectCondType(SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_OpenSpace3by3))
 		{
-			grid2D = m_emptyGrid2D;
+			p = m_emptyGrid2D;
 		}
 		int deviceLimitMemory2 = GameManager.GetDeviceLimitMemory();
 		Log(StrExt.Format("[skillMemory]|begin|actor={0}|skill={1}|memory={2}", m_curActorInfo.CharacterId, num, deviceLimitMemory2));
 		BattleActorChar battleActor = m_curActorInfo.BattleActor;
-		if (battleActor._0024thC(num) == null)
+		if (battleActor._0024piC(num) == null)
 		{
-			battleActor._0024aHC(num);
+			battleActor._0024wiC(num);
 		}
-		if (!m_curActorInfo._0024kTb(num, grid2D, m_emptyGrid2D, out var _))
+		if (!m_curActorInfo._0024Rub(num, p, m_emptyGrid2D, out var _))
 		{
 			LogError("has error; next");
 			Next();
@@ -394,43 +394,43 @@ public class BattleAutoCastSkillManager : Singleton<BattleAutoCastSkillManager>
 	private void ResetDefaultData()
 	{
 		m_friendActor.transform.position = m_friendWorldPos;
-		m_friendActorInfo._0024Ntb(m_friendGrid);
+		m_friendActorInfo._0024vTb(m_friendGrid);
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(m_emptyGrid2D, ActorType.Facilitie);
 		if (sceneActor != null && sceneActor.BattleActorInfo != null && sceneActor.BattleActorInfo.BattleActor != null)
 		{
-			sceneActor.BattleActorInfo.BattleActor._0024OjC();
+			sceneActor.BattleActorInfo.BattleActor._0024KkC();
 			RemoveSceneActor(sceneActor.ActorId);
 		}
 		sceneActor = BattleSceneActorManager.Instance.GetSceneActor(m_emptyGrid2D, ActorType.Actor);
 		if (sceneActor != null && sceneActor.BattleActorInfo != null && sceneActor.BattleActorInfo.BattleActor != null && sceneActor.BattleActorInfo != m_curActorInfo && sceneActor.BattleActorInfo != m_friendActorInfo)
 		{
-			sceneActor.BattleActorInfo.BattleActor._0024OjC();
+			sceneActor.BattleActorInfo.BattleActor._0024KkC();
 			RemoveSceneActor(sceneActor.ActorId);
 		}
 	}
 
-	private void RemoveSceneActor(int _1)
+	private void RemoveSceneActor(int p1)
 	{
-		GameStaticVar.playerContext.RemovePlayerActorInFormation(ControllerId.ControllerId_AttackPlayer0, _1, out var _);
-		BattleSceneActorManager.Instance.RemoveSceneActor(_1);
-		BattleActorInfoManager.Instance.RemoveBattleActorInfo(_1);
+		GameStaticVar.playerContext.RemovePlayerActorInFormation(ControllerId.ControllerId_AttackPlayer0, p1, out var _);
+		BattleSceneActorManager.Instance.RemoveSceneActor(p1);
+		BattleActorInfoManager.Instance.RemoveBattleActorInfo(p1);
 	}
 
-	private void LogError(string _1)
+	private void LogError(string p1)
 	{
-		Debug.DisableLog(_1: false);
+		Debug.DisableLog(p1: false);
 		m_stringBuilder.Empty();
-		m_stringBuilder.Append(m_logTitle).Append(_1);
+		m_stringBuilder.Append(m_logTitle).Append(p1);
 		Debug.LogError(m_stringBuilder.ToString());
-		Debug.DisableLog(_1: true);
+		Debug.DisableLog(p1: true);
 	}
 
-	private void Log(string _1)
+	private void Log(string p1)
 	{
-		Debug.DisableLog(_1: false);
+		Debug.DisableLog(p1: false);
 		m_stringBuilder.Empty();
-		m_stringBuilder.Append(m_logTitle).Append(_1);
+		m_stringBuilder.Append(m_logTitle).Append(p1);
 		Debug.Log(m_stringBuilder.ToString());
-		Debug.DisableLog(_1: true);
+		Debug.DisableLog(p1: true);
 	}
 }

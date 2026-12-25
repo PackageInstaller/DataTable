@@ -26,26 +26,26 @@ public class NoticeUIController : UIControllerBase
 	[AutoBind("./SmallNoticPanel", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_smallNoticeObj;
 
-	public void ShowMarquee(string _1, bool _1 = false)
+	public void ShowMarquee(string p1, bool p2 = false)
 	{
-		if (string.IsNullOrEmpty(_1) || (_1 && m_waitingNotices.Contains(_1)))
+		if (string.IsNullOrEmpty(p1) || (p2 && m_waitingNotices.Contains(p1)))
 		{
 			return;
 		}
-		m_waitingNotices.Add(_1);
+		m_waitingNotices.Add(p1);
 		if (!m_noticeTextCtrl.IsShowNotice || !m_noticeTextCtrl.gameObject.activeInHierarchy)
 		{
 			m_noticeTextCtrl.ClearText();
-			m_stateCtrl.SetToUIStateExtra("ShowBig", _1: false, _1: true, delegate
+			m_stateCtrl.SetToUIStateExtra("ShowBig", p2: false, p3: true, (bool flag) =>
 			{
-				m_noticeTextCtrl.ShowNoticeText(_1);
+				m_noticeTextCtrl.ShowNoticeText(p1);
 			});
 		}
 	}
 
-	public void ShowChatNotice(string _1)
+	public void ShowChatNotice(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return;
 		}
@@ -53,13 +53,13 @@ public class NoticeUIController : UIControllerBase
 		{
 			m_waitingChatNotices.RemoveAt(0);
 		}
-		m_waitingChatNotices.Add(_1);
+		m_waitingChatNotices.Add(p1);
 		if (!m_noticeChatTextCtrl.IsShowNotice || !m_noticeChatTextCtrl.gameObject.activeInHierarchy)
 		{
 			m_noticeChatTextCtrl.ClearText();
-			m_stateCtrl.SetToUIStateExtra("ShowSmall", _1: false, _1: true, delegate
+			m_stateCtrl.SetToUIStateExtra("ShowSmall", p2: false, p3: true, (bool flag) =>
 			{
-				m_noticeChatTextCtrl.ShowNoticeText(_1);
+				m_noticeChatTextCtrl.ShowNoticeText(p1);
 			});
 		}
 	}
@@ -91,13 +91,13 @@ public class NoticeUIController : UIControllerBase
 	{
 		if (m_waitingNotices.Count != 0)
 		{
-			string text = m_waitingNotices.get_Item(0);
-			m_noticeTextCtrl.ShowNoticeText(text);
+			string p = m_waitingNotices.get_Item(0);
+			m_noticeTextCtrl.ShowNoticeText(p);
 		}
 		else
 		{
 			m_noticeTextCtrl.m_isTotalEnd = true;
-			m_noticeTextCtrl.SetActiveSafely(_1: false);
+			m_noticeTextCtrl.SetActiveSafely(p2: false);
 			m_noticeTextCtrl.ClearText();
 		}
 	}
@@ -114,13 +114,13 @@ public class NoticeUIController : UIControllerBase
 	{
 		if (m_waitingChatNotices.Count != 0)
 		{
-			string text = m_waitingChatNotices.get_Item(0);
-			m_noticeChatTextCtrl.ShowNoticeText(text);
+			string p = m_waitingChatNotices.get_Item(0);
+			m_noticeChatTextCtrl.ShowNoticeText(p);
 		}
 		else
 		{
 			m_noticeChatTextCtrl.m_isTotalEnd = true;
-			m_noticeChatTextCtrl.SetActiveSafely(_1: false);
+			m_noticeChatTextCtrl.SetActiveSafely(p2: false);
 			m_noticeChatTextCtrl.ClearText();
 		}
 	}

@@ -62,7 +62,7 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 
 	public override void LoadAllData()
 	{
-		m_cookingInterface = GameStaticVar.gamePlayer._0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
+		m_cookingInterface = GameStaticVar.gamePlayer._0024bce<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
 		m_cookingGameContext.m_dishCfg = ConfigDataLoader.Instance.GetConfigDataFoodInfo(m_dishId);
 		m_cookingGameContext.m_recipeIngredients = MiniGameUtility.GetIngredientInfosByDishId(m_cookingGameContext.m_dishCfg.Materials);
 		m_cookingGameContext.m_jammingIngredients = MiniGameUtility.GetIngredientInfosByDishId(m_cookingGameContext.m_dishCfg.JammingIngredients);
@@ -85,10 +85,10 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 		return 1;
 	}
 
-	public override void TickPerSecond(int _1, int _1)
+	public override void TickPerSecond(int p1, int p2)
 	{
-		TickGenerateIngredients(_1);
-		m_controller.SetCountDownTime(_1);
+		TickGenerateIngredients(p2);
+		m_controller.SetCountDownTime(p1);
 	}
 
 	public override void StartGame()
@@ -98,11 +98,11 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 		m_cookingGameContext.m_dishProgress.Value = 0;
 		m_controller.SetCountDownTime((int)m_commonCtx.m_countDownSeconds.Value);
 		m_controller.SetProgressCount(m_cookingGameContext.m_dishProgress.Value, m_cookingGameContext.m_dishCfg.TargetKnackCount);
-		UIProcess uIProcess = (m_cookingGameContext.m_canCookSpecialDish ? m_controller.CreateBattleProcess() : m_controller.CreateBattleWithOutDownSpineProcess());
-		PlayUIProcess(uIProcess, _1: true, delegate
+		UIProcess p = (m_cookingGameContext.m_canCookSpecialDish ? m_controller.CreateBattleProcess() : m_controller.CreateBattleWithOutDownSpineProcess());
+		PlayUIProcess(p, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			m_state = GameState.Running;
-			m_commonCtx.m_gameStartTimeStamp = GameStaticVar.gamePlayer._0024NTd();
+			m_commonCtx.m_gameStartTimeStamp = GameStaticVar.gamePlayer._0024PUd();
 			m_commonCtx.m_gameCostUnitySeconds = 0f;
 		});
 	}
@@ -128,26 +128,26 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 		HomeBGMHelper.PlayHomeBGM();
 	}
 
-	private bool OnCollectIngredient(CookingGameIngredientUIController _1)
+	private bool OnCollectIngredient(CookingGameIngredientUIController p1)
 	{
-		int ingredientId = _1.GetIngredientId();
-		if (_1.GetIngredientType() == IngredientType.Food)
+		int ingredientId = p1.GetIngredientId();
+		if (p1.GetIngredientType() == IngredientType.Food)
 		{
 			return HandleFoodIngredient(ingredientId);
 		}
-		if (_1.GetIngredientType() == IngredientType.Season)
+		if (p1.GetIngredientType() == IngredientType.Season)
 		{
 			return HandleSeasonIngredient(ingredientId);
 		}
 		return false;
 	}
 
-	private bool HandleSeasonIngredient(int _1)
+	private bool HandleSeasonIngredient(int p1)
 	{
 		int count = m_cookingGameContext.m_dishCfg.NeedSeasoningSequqnce.Count;
 		if (m_cookingGameContext.m_chosenSeasoning.Count < count)
 		{
-			m_cookingGameContext.m_chosenSeasoning.Add((HomeCookingSeasoningType)_1);
+			m_cookingGameContext.m_chosenSeasoning.Add((HomeCookingSeasoningType)p1);
 		}
 		int curSeasonIndex = m_controller.GetCurSeasonIndex();
 		List<HomeCookingSeasoningType> needSeasoningList = m_cookingGameContext.m_needSeasoningList;
@@ -155,13 +155,13 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 		{
 			return false;
 		}
-		m_controller.SetSelectedSeasoning(_1, (int)m_cookingGameContext.m_needSeasoningList.get_Item(curSeasonIndex));
+		m_controller.SetSelectedSeasoning(p1, (int)m_cookingGameContext.m_needSeasoningList.get_Item(curSeasonIndex));
 		return true;
 	}
 
-	private bool HandleFoodIngredient(int _1)
+	private bool HandleFoodIngredient(int p1)
 	{
-		ConfigDataIngredientInfo configDataIngredientInfo = ConfigDataLoader.Instance.GetConfigDataIngredientInfo(_1);
+		ConfigDataIngredientInfo configDataIngredientInfo = ConfigDataLoader.Instance.GetConfigDataIngredientInfo(p1);
 		if (m_cookingGameContext.m_jammingIngredients.Contains(configDataIngredientInfo))
 		{
 			MiniGameUtility.ClearAllIngredientStatus(m_cookingGameContext.m_ingredientChosenStatus);
@@ -176,7 +176,7 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 			if (MiniGameUtility.CheckAllIngredientsCollected(m_cookingGameContext.m_ingredientChosenStatus))
 			{
 				PostAllIngredientsCollected();
-				m_controller.PlayMenuWiggle(delegate
+				m_controller.PlayMenuWiggle((bool flag) =>
 				{
 					m_controller.SetIngredientsBoardStatus(m_cookingGameContext.m_ingredientChosenStatus);
 				});
@@ -189,7 +189,7 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 			}
 			return true;
 		}
-		Debug.LogErrorFormat("ingredientId {0} passed in does not exist in both lists", _1);
+		Debug.LogErrorFormat("ingredientId {0} passed in does not exist in both lists", p1);
 		return false;
 	}
 
@@ -202,27 +202,27 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 		m_controller.SetKnackCountText(knackCountText);
 	}
 
-	private void TickGenerateIngredients(int _1)
+	private void TickGenerateIngredients(int p1)
 	{
-		int num;
-		if (_1 <= 5)
+		int p2;
+		if (p1 <= 5)
 		{
-			num = m_cookingGameContext.m_generateRule.StageOneTotalIngredientCount;
+			p2 = m_cookingGameContext.m_generateRule.StageOneTotalIngredientCount;
 		}
 		else
 		{
-			num = ((_1 > 20) ? m_cookingGameContext.m_generateRule.StageThreeTotalIngredientCount : m_cookingGameContext.m_generateRule.StageTwoTotalIngredientCount);
+			p2 = ((p1 > 20) ? m_cookingGameContext.m_generateRule.StageThreeTotalIngredientCount : m_cookingGameContext.m_generateRule.StageTwoTotalIngredientCount);
 		}
-		m_corutineHelper.StartCorutine(GenerateIngredientCoroutine(num));
+		m_corutineHelper.StartCorutine(GenerateIngredientCoroutine(p2));
 		if (m_cookingGameContext.m_canCookSpecialDish)
 		{
 			m_corutineHelper.StartCorutine(GenerateSeasoning());
 		}
 	}
 
-	private IEnumerator GenerateIngredientCoroutine(int _1)
+	private IEnumerator GenerateIngredientCoroutine(int p1)
 	{
-		for (int i = 0; i < _1; i++)
+		for (int i = 0; i < p1; i++)
 		{
 			int randomId = MiniGameUtility.GetRandomId(m_random, m_cookingGameContext.m_ingredientWeightPairCollection);
 			int randomNumber = m_randomFix64.GetRandomNumber(new List<int> { 0, 1 });
@@ -239,15 +239,15 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 		yield return new WaitForSeconds(1f);
 	}
 
-	public CookingMiniGameUITask(string _1)
-		: base(_1)
+	public CookingMiniGameUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	public static void StartUITask(UIIntent _1, int _1)
+	public static void StartUITask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CookingMiniGameUITask).Name);
-		uIIntentReturnable.SetParam(s_dishIdKey, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CookingMiniGameUITask).Name);
+		uIIntentReturnable.SetParam(s_dishIdKey, p2);
 		if (UIManager.Instance.StartUITask(uIIntentReturnable) == null)
 		{
 			Debug.LogError("CookingMiniGameUITask has failed");
@@ -260,31 +260,31 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 		Tick();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, _1: false);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, p3: false);
 		m_state = GameState.ReadyToStart;
-		GetParams(_1);
-		return base.OnStart(_1, _1);
+		GetParams(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, _1: false);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, p3: false);
 		m_state = GameState.ReadyToStart;
-		GetParams(_1);
-		return base.OnResume(_1, _1);
+		GetParams(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
 	{
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, _1: true);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, p3: true);
 		base.OnPause();
 	}
 
 	protected override void OnStop()
 	{
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, _1: true);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, p3: true);
 		base.OnStop();
 	}
 
@@ -331,13 +331,13 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 		AudioPlayUtility.PlayBackGroundMusic("BGM_None");
 		if (!m_cookingGameContext.m_canCookSpecialDish)
 		{
-			m_controller.SetSeasoningObjectState(_1: false);
+			m_controller.SetSeasoningObjectState(p1: false);
 		}
 		else
 		{
-			m_controller.SetSeasoningObjectState(_1: true);
+			m_controller.SetSeasoningObjectState(p1: true);
 		}
-		PlayUIProcess(m_controller.CreateRoundProcess(), _1: true, delegate
+		PlayUIProcess(m_controller.CreateRoundProcess(), p2: true, (UIProcess p1, bool p2) =>
 		{
 			m_controller.SetKnackCountText(m_cookingGameContext.m_playerProficiencyEnterGame);
 			m_controller.SetIngredientsBoard(m_cookingGameContext.m_recipeIngredients);
@@ -359,13 +359,13 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 		CompleteCookingGameNetTask completeCookingGameNetTask = new CompleteCookingGameNetTask(m_dishId, m_cookingGameContext.m_dishProgress.Value, m_cookingGameContext.m_chosenSeasoning);
 		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(m_dishId);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataFoodInfo.SolidFoodId);
-		m_energyValueBeforeGameCommit = GameStaticVar.gamePlayer._0024rtd(configDataItemInfo.ItemType, configDataItemInfo.ID);
-		completeCookingGameNetTask.EventOnStop += (Task task) =>
+		m_energyValueBeforeGameCommit = GameStaticVar.gamePlayer._0024tud(configDataItemInfo.ItemType, configDataItemInfo.ID);
+		completeCookingGameNetTask.EventOnStop += (Task p1) =>
 		{
-			CompleteCookingGameNetTask completeCookingGameNetTask2 = task as CompleteCookingGameNetTask;
+			CompleteCookingGameNetTask completeCookingGameNetTask2 = p1 as CompleteCookingGameNetTask;
 			if (completeCookingGameNetTask2.Result == 0)
 			{
-				PlayUIProcess(m_controller.CreateGameOverProcess(), _1: true, delegate
+				PlayUIProcess(m_controller.CreateGameOverProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 				{
 					CookingResultUITask.StartUITask(m_dishId, m_cookingGameContext.m_dishProgress.Value, m_cookingGameContext.m_playerProficiencyEnterGame, m_energyValueBeforeGameCommit, m_cookingGameContext.m_chosenSeasoning);
 				});
@@ -385,7 +385,7 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 		CloseGameUI();
 	}
 
-	private void OnCloseGameButtonClosed(UIControllerBase _1)
+	private void OnCloseGameButtonClosed(UIControllerBase p1)
 	{
 		m_state = GameState.Pause;
 		MessageBox.Show(StringTableId.StringTableId_HomeTip14, () =>
@@ -409,19 +409,19 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 		m_controller.SetButtonClickListener("m_closeButton", OnCloseGameButtonClosed);
 		m_controller.EventOnIngredientCollected += OnCollectIngredient;
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected += OnNetDisconnect;
-		Singleton<EventManager>.Instance._0024qNb(EventID.HomeCooking_ResultPopupCloses, OnResultPanelClose);
+		Singleton<EventManager>.Instance._0024wob(EventID.HomeCooking_ResultPopupCloses, OnResultPanelClose);
 	}
 
 	private void UnRegisterListener()
 	{
 		m_controller.EventOnIngredientCollected -= OnCollectIngredient;
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected -= OnNetDisconnect;
-		Singleton<EventManager>.Instance._0024SNb(EventID.HomeCooking_ResultPopupCloses, OnResultPanelClose);
+		Singleton<EventManager>.Instance._0024Yob(EventID.HomeCooking_ResultPopupCloses, OnResultPanelClose);
 	}
 
-	private void GetParams(UIIntent _1)
+	private void GetParams(UIIntent p1)
 	{
-		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
+		UIIntentCustom uIIntentCustom = p1 as UIIntentCustom;
 		m_dishId = uIIntentCustom.GetStructParam<int>(s_dishIdKey);
 	}
 }

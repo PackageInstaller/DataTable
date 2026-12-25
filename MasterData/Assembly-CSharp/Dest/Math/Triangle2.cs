@@ -10,11 +10,11 @@ public struct Triangle2
 
 	public Vector2D V2;
 
-	public Vector2D this[int _1]
+	public Vector2D this[int p1]
 	{
 		get
 		{
-			return _1 switch
+			return p1 switch
 			{
 				0 => V0, 
 				1 => V1, 
@@ -24,7 +24,7 @@ public struct Triangle2
 		}
 		set
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case 0:
 				V0 = value;
@@ -39,23 +39,23 @@ public struct Triangle2
 		}
 	}
 
-	public Triangle2(ref Vector2D _1, ref Vector2D _1, ref Vector2D _1)
+	public Triangle2(ref Vector2D p1, ref Vector2D p2, ref Vector2D p3)
 	{
-		V0 = _1;
-		V1 = _1;
-		V2 = _1;
+		V0 = p1;
+		V1 = p2;
+		V2 = p3;
 	}
 
-	public Triangle2(Vector2D _1, Vector2D _1, Vector2D _1)
+	public Triangle2(Vector2D p1, Vector2D p2, Vector2D p3)
 	{
-		V0 = _1;
-		V1 = _1;
-		V2 = _1;
+		V0 = p1;
+		V1 = p2;
+		V2 = p3;
 	}
 
-	public Vector2D CalcEdge(int _1)
+	public Vector2D CalcEdge(int p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			0 => V1 - V0, 
 			1 => V2 - V1, 
@@ -69,14 +69,14 @@ public struct Triangle2
 		return V1.x * V2.y + V0.x * V1.y + V2.x * V0.y - V1.x * V0.y - V2.x * V1.y - V0.x * V2.y;
 	}
 
-	public Orientations CalcOrientation(double _1 = 1E-05)
+	public Orientations CalcOrientation(double p1 = 1E-05)
 	{
 		double num = CalcDeterminant();
-		if (num > _1)
+		if (num > p1)
 		{
 			return Orientations.CCW;
 		}
-		if (num < 0.0 - _1)
+		if (num < 0.0 - p1)
 		{
 			return Orientations.CW;
 		}
@@ -88,14 +88,14 @@ public struct Triangle2
 		return 0.5 * System.Math.Abs(CalcDeterminant());
 	}
 
-	public static double CalcArea(ref Vector2D _1, ref Vector2D _1, ref Vector2D _1)
+	public static double CalcArea(ref Vector2D p1, ref Vector2D p2, ref Vector2D p3)
 	{
-		return 0.5 * System.Math.Abs(_1.x * _1.y + _1.x * _1.y + _1.x * _1.y - _1.x * _1.y - _1.x * _1.y - _1.x * _1.y);
+		return 0.5 * System.Math.Abs(p2.x * p3.y + p1.x * p2.y + p3.x * p1.y - p2.x * p1.y - p3.x * p2.y - p1.x * p3.y);
 	}
 
-	public static double CalcArea(Vector2D _1, Vector2D _1, Vector2D _1)
+	public static double CalcArea(Vector2D p1, Vector2D p2, Vector2D p3)
 	{
-		return 0.5 * System.Math.Abs(_1.x * _1.y + _1.x * _1.y + _1.x * _1.y - _1.x * _1.y - _1.x * _1.y - _1.x * _1.y);
+		return 0.5 * System.Math.Abs(p2.x * p3.y + p1.x * p2.y + p3.x * p1.y - p2.x * p1.y - p3.x * p2.y - p1.x * p3.y);
 	}
 
 	public Vector3D CalcAnglesDeg()
@@ -117,16 +117,16 @@ public struct Triangle2
 		return result;
 	}
 
-	public static Vector3D CalcAnglesDeg(ref Vector2D _1, ref Vector2D _1, ref Vector2D _1)
+	public static Vector3D CalcAnglesDeg(ref Vector2D p1, ref Vector2D p2, ref Vector2D p3)
 	{
-		double num = _1.x - _1.x;
-		double num2 = _1.y - _1.y;
+		double num = p3.x - p2.x;
+		double num2 = p3.y - p2.y;
 		double num3 = num * num + num2 * num2;
-		double num4 = _1.x - _1.x;
-		num2 = _1.y - _1.y;
+		double num4 = p3.x - p1.x;
+		num2 = p3.y - p1.y;
 		double num5 = num4 * num4 + num2 * num2;
-		double num6 = _1.x - _1.x;
-		num2 = _1.y - _1.y;
+		double num6 = p2.x - p1.x;
+		num2 = p2.y - p1.y;
 		double num7 = num6 * num6 + num2 * num2;
 		double num8 = 2.0 * System.Math.Sqrt(num7);
 		Vector3D result = default;
@@ -136,9 +136,9 @@ public struct Triangle2
 		return result;
 	}
 
-	public static Vector3D CalcAnglesDeg(Vector2D _1, Vector2D _1, Vector2D _1)
+	public static Vector3D CalcAnglesDeg(Vector2D p1, Vector2D p2, Vector2D p3)
 	{
-		return CalcAnglesDeg(ref _1, ref _1, ref _1);
+		return CalcAnglesDeg(ref p1, ref p2, ref p3);
 	}
 
 	public Vector3D CalcAnglesRad()
@@ -160,16 +160,16 @@ public struct Triangle2
 		return result;
 	}
 
-	public static Vector3D CalcAnglesRad(ref Vector2D _1, ref Vector2D _1, ref Vector2D _1)
+	public static Vector3D CalcAnglesRad(ref Vector2D p1, ref Vector2D p2, ref Vector2D p3)
 	{
-		double num = _1.x - _1.x;
-		double num2 = _1.y - _1.y;
+		double num = p3.x - p2.x;
+		double num2 = p3.y - p2.y;
 		double num3 = num * num + num2 * num2;
-		double num4 = _1.x - _1.x;
-		num2 = _1.y - _1.y;
+		double num4 = p3.x - p1.x;
+		num2 = p3.y - p1.y;
 		double num5 = num4 * num4 + num2 * num2;
-		double num6 = _1.x - _1.x;
-		num2 = _1.y - _1.y;
+		double num6 = p2.x - p1.x;
+		num2 = p2.y - p1.y;
 		double num7 = num6 * num6 + num2 * num2;
 		double num8 = 2.0 * System.Math.Sqrt(num7);
 		Vector3D result = default;
@@ -179,79 +179,79 @@ public struct Triangle2
 		return result;
 	}
 
-	public static Vector3D CalcAnglesRad(Vector2D _1, Vector2D _1, Vector2D _1)
+	public static Vector3D CalcAnglesRad(Vector2D p1, Vector2D p2, Vector2D p3)
 	{
-		return CalcAnglesRad(ref _1, ref _1, ref _1);
+		return CalcAnglesRad(ref p1, ref p2, ref p3);
 	}
 
-	public Vector2D EvalBarycentric(double _1, double _1)
+	public Vector2D EvalBarycentric(double p1, double p2)
 	{
-		double num = 1.0 - _1 - _1;
-		return _1 * V0 + _1 * V1 + num * V2;
+		double num = 1.0 - p1 - p2;
+		return p1 * V0 + p2 * V1 + num * V2;
 	}
 
-	public Vector2D EvalBarycentric(ref Vector3D _1)
+	public Vector2D EvalBarycentric(ref Vector3D p1)
 	{
-		return _1.x * V0 + _1.y * V1 + _1.z * V2;
+		return p1.x * V0 + p1.y * V1 + p1.z * V2;
 	}
 
-	public Vector2D EvalBarycentric(Vector3D _1)
+	public Vector2D EvalBarycentric(Vector3D p1)
 	{
-		return _1.x * V0 + _1.y * V1 + _1.z * V2;
+		return p1.x * V0 + p1.y * V1 + p1.z * V2;
 	}
 
-	public static void CalcBarycentricCoords(ref Vector2D _1, ref Vector2D _1, ref Vector2D _1, ref Vector2D _1, out Vector3D _1)
+	public static void CalcBarycentricCoords(ref Vector2D p1, ref Vector2D p2, ref Vector2D p3, ref Vector2D p4, out Vector3D p5)
 	{
-		Vector2D _2 = _1 - _1;
-		Vector2D _3 = _1 - _1;
-		Vector2D _4 = _1 - _1;
-		double num = Vector2Dex.Dot(ref _2, ref _2);
-		double num2 = Vector2Dex.Dot(ref _2, ref _3);
-		double num3 = Vector2Dex.Dot(ref _3, ref _3);
-		double num4 = Vector2Dex.Dot(ref _4, ref _2);
-		double num5 = Vector2Dex.Dot(ref _4, ref _3);
+		Vector2D p6 = p3 - p2;
+		Vector2D p7 = p4 - p2;
+		Vector2D p8 = p1 - p2;
+		double num = Vector2Dex.Dot(ref p6, ref p6);
+		double num2 = Vector2Dex.Dot(ref p6, ref p7);
+		double num3 = Vector2Dex.Dot(ref p7, ref p7);
+		double num4 = Vector2Dex.Dot(ref p8, ref p6);
+		double num5 = Vector2Dex.Dot(ref p8, ref p7);
 		double num6 = 1.0 / (num * num3 - num2 * num2);
-		_1 = default;
-		_1.y = (num3 * num4 - num2 * num5) * num6;
-		_1.z = (num * num5 - num2 * num4) * num6;
-		_1.x = 1.0 - _1.y - _1.z;
+		p5 = default;
+		p5.y = (num3 * num4 - num2 * num5) * num6;
+		p5.z = (num * num5 - num2 * num4) * num6;
+		p5.x = 1.0 - p5.y - p5.z;
 	}
 
-	public Vector3D CalcBarycentricCoords(ref Vector2D _1)
+	public Vector3D CalcBarycentricCoords(ref Vector2D p1)
 	{
-		CalcBarycentricCoords(ref _1, ref V0, ref V1, ref V2, out var _2);
-		return _2;
+		CalcBarycentricCoords(ref p1, ref V0, ref V1, ref V2, out var p2);
+		return p2;
 	}
 
-	public Vector3D CalcBarycentricCoords(Vector2D _1)
+	public Vector3D CalcBarycentricCoords(Vector2D p1)
 	{
-		CalcBarycentricCoords(ref _1, ref V0, ref V1, ref V2, out var _2);
-		return _2;
+		CalcBarycentricCoords(ref p1, ref V0, ref V1, ref V2, out var p2);
+		return p2;
 	}
 
-	public double DistanceTo(Vector2D _1)
+	public double DistanceTo(Vector2D p1)
 	{
-		return Distance.Point2Triangle2(ref _1, ref this);
+		return Distance.Point2Triangle2(ref p1, ref this);
 	}
 
-	public int QuerySideCCW(Vector2D _1, double _1 = 1E-05)
+	public int QuerySideCCW(Vector2D p1, double p2 = 1E-05)
 	{
-		double num = (_1.x - V0.x) * (V1.y - V0.y) - (_1.y - V0.y) * (V1.x - V0.x);
-		if (num > _1)
+		double num = (p1.x - V0.x) * (V1.y - V0.y) - (p1.y - V0.y) * (V1.x - V0.x);
+		if (num > p2)
 		{
 			return 1;
 		}
-		double num2 = (_1.x - V1.x) * (V2.y - V1.y) - (_1.y - V1.y) * (V2.x - V1.x);
-		if (num2 > _1)
+		double num2 = (p1.x - V1.x) * (V2.y - V1.y) - (p1.y - V1.y) * (V2.x - V1.x);
+		if (num2 > p2)
 		{
 			return 1;
 		}
-		double num3 = (_1.x - V2.x) * (V0.y - V2.y) - (_1.y - V2.y) * (V0.x - V2.x);
-		if (num3 > _1)
+		double num3 = (p1.x - V2.x) * (V0.y - V2.y) - (p1.y - V2.y) * (V0.x - V2.x);
+		if (num3 > p2)
 		{
 			return 1;
 		}
-		double num4 = 0.0 - _1;
+		double num4 = 0.0 - p2;
 		if (!(num < num4) || !(num2 < num4) || !(num3 < num4))
 		{
 			return 0;
@@ -259,96 +259,96 @@ public struct Triangle2
 		return -1;
 	}
 
-	public int QuerySideCW(Vector2D _1, double _1 = 1E-05)
+	public int QuerySideCW(Vector2D p1, double p2 = 1E-05)
 	{
-		double num = 0.0 - _1;
-		double num2 = (_1.x - V0.x) * (V1.y - V0.y) - (_1.y - V0.y) * (V1.x - V0.x);
+		double num = 0.0 - p2;
+		double num2 = (p1.x - V0.x) * (V1.y - V0.y) - (p1.y - V0.y) * (V1.x - V0.x);
 		if (num2 < num)
 		{
 			return 1;
 		}
-		double num3 = (_1.x - V1.x) * (V2.y - V1.y) - (_1.y - V1.y) * (V2.x - V1.x);
+		double num3 = (p1.x - V1.x) * (V2.y - V1.y) - (p1.y - V1.y) * (V2.x - V1.x);
 		if (num3 < num)
 		{
 			return 1;
 		}
-		double num4 = (_1.x - V2.x) * (V0.y - V2.y) - (_1.y - V2.y) * (V0.x - V2.x);
+		double num4 = (p1.x - V2.x) * (V0.y - V2.y) - (p1.y - V2.y) * (V0.x - V2.x);
 		if (num4 < num)
 		{
 			return 1;
 		}
-		if (!(num2 > _1) || !(num3 > _1) || !(num4 > _1))
+		if (!(num2 > p2) || !(num3 > p2) || !(num4 > p2))
 		{
 			return 0;
 		}
 		return -1;
 	}
 
-	public Vector2D Project(Vector2D _1)
+	public Vector2D Project(Vector2D p1)
 	{
-		Distance.SqrPoint2Triangle2(ref _1, ref this, out var _2);
-		return _2;
+		Distance.SqrPoint2Triangle2(ref p1, ref this, out var p2);
+		return p2;
 	}
 
-	public bool Contains(ref Vector2D _1)
+	public bool Contains(ref Vector2D p1)
 	{
-		bool flag = (_1.x - V1.x) * (V0.y - V1.y) - (_1.y - V1.y) * (V0.x - V1.x) < 0.0;
-		bool flag2 = (_1.x - V2.x) * (V1.y - V2.y) - (_1.y - V2.y) * (V1.x - V2.x) < 0.0;
+		bool flag = (p1.x - V1.x) * (V0.y - V1.y) - (p1.y - V1.y) * (V0.x - V1.x) < 0.0;
+		bool flag2 = (p1.x - V2.x) * (V1.y - V2.y) - (p1.y - V2.y) * (V1.x - V2.x) < 0.0;
 		if (flag != flag2)
 		{
 			return false;
 		}
-		bool flag3 = (_1.x - V0.x) * (V2.y - V0.y) - (_1.y - V0.y) * (V2.x - V0.x) < 0.0;
+		bool flag3 = (p1.x - V0.x) * (V2.y - V0.y) - (p1.y - V0.y) * (V2.x - V0.x) < 0.0;
 		return flag2 == flag3;
 	}
 
-	public bool Contains(Vector2D _1)
+	public bool Contains(Vector2D p1)
 	{
-		return Contains(ref _1);
+		return Contains(ref p1);
 	}
 
-	public bool ContainsCCW(ref Vector2D _1)
+	public bool ContainsCCW(ref Vector2D p1)
 	{
-		if ((_1.x - V0.x) * (V1.y - V0.y) - (_1.y - V0.y) * (V1.x - V0.x) > 0.0)
+		if ((p1.x - V0.x) * (V1.y - V0.y) - (p1.y - V0.y) * (V1.x - V0.x) > 0.0)
 		{
 			return false;
 		}
-		if ((_1.x - V1.x) * (V2.y - V1.y) - (_1.y - V1.y) * (V2.x - V1.x) > 0.0)
+		if ((p1.x - V1.x) * (V2.y - V1.y) - (p1.y - V1.y) * (V2.x - V1.x) > 0.0)
 		{
 			return false;
 		}
-		if ((_1.x - V2.x) * (V0.y - V2.y) - (_1.y - V2.y) * (V0.x - V2.x) > 0.0)
+		if ((p1.x - V2.x) * (V0.y - V2.y) - (p1.y - V2.y) * (V0.x - V2.x) > 0.0)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool ContainsCCW(Vector2D _1)
+	public bool ContainsCCW(Vector2D p1)
 	{
-		return ContainsCCW(ref _1);
+		return ContainsCCW(ref p1);
 	}
 
-	public bool ContainsCW(ref Vector2D _1)
+	public bool ContainsCW(ref Vector2D p1)
 	{
-		if ((_1.x - V0.x) * (V1.y - V0.y) - (_1.y - V0.y) * (V1.x - V0.x) < 0.0)
+		if ((p1.x - V0.x) * (V1.y - V0.y) - (p1.y - V0.y) * (V1.x - V0.x) < 0.0)
 		{
 			return false;
 		}
-		if ((_1.x - V1.x) * (V2.y - V1.y) - (_1.y - V1.y) * (V2.x - V1.x) < 0.0)
+		if ((p1.x - V1.x) * (V2.y - V1.y) - (p1.y - V1.y) * (V2.x - V1.x) < 0.0)
 		{
 			return false;
 		}
-		if ((_1.x - V2.x) * (V0.y - V2.y) - (_1.y - V2.y) * (V0.x - V2.x) < 0.0)
+		if ((p1.x - V2.x) * (V0.y - V2.y) - (p1.y - V2.y) * (V0.x - V2.x) < 0.0)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool ContainsCW(Vector2D _1)
+	public bool ContainsCW(Vector2D p1)
 	{
-		return ContainsCW(ref _1);
+		return ContainsCW(ref p1);
 	}
 
 	public override string ToString()

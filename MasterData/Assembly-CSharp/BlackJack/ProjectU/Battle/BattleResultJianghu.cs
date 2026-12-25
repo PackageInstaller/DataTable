@@ -16,9 +16,9 @@ public class BattleResultJianghu : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_cliqueChallengeType = GameStaticVar.gamePlayer._0024IJd(0);
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(1);
-		m_isFistPass = GameStaticVar.gamePlayer._0024IJd(2);
+		m_cliqueChallengeType = GameStaticVar.gamePlayer._0024KKd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(1);
+		m_isFistPass = GameStaticVar.gamePlayer._0024KKd(2);
 	}
 
 	protected override bool IsLevelCompleted()
@@ -39,9 +39,9 @@ public class BattleResultJianghu : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		JianghuStartBattleNetTask jianghuStartBattleNetTask = _1 as JianghuStartBattleNetTask;
+		JianghuStartBattleNetTask jianghuStartBattleNetTask = p1 as JianghuStartBattleNetTask;
 		HandleRestartBattleNetTask(jianghuStartBattleNetTask.IsNetworkError, jianghuStartBattleNetTask.Result);
 	}
 

@@ -58,20 +58,20 @@ public class XuanYuanEventSkillReplacePanelUIController : UIControllerBase
 
 	public int m_treasureId { get; private set; }
 
-	public void Show(int _1, int _1, int _1)
+	public void Show(int p1, int p2, int p3)
 	{
-		m_treasureId = _1;
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
-		ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
-		SkillTypeEnum skillTypeEnum = ((configDataSkillInfo != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
-		ConfigDataSkillInfo configDataSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
-		ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
-		SkillTypeEnum skillTypeEnum2 = ((configDataSkillInfo2 != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
-		SkillUIInfo skillUIInfo = new SkillUIInfo(_1, skillTypeEnum);
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, null, m_nameText, m_skillDesc);
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, m_cdText, m_typeText, m_skillRangeText, m_skillSelectRangeText);
-		SkillUIInfo skillUIInfo2 = new SkillUIInfo(_1, skillTypeEnum2);
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo2, null, m_nameTextR, m_skillDescR);
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo2, m_cdTextR, m_typeTextR, m_skillRangeTextR, m_skillSelectRangeTextR);
+		m_treasureId = p3;
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
+		ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1);
+		SkillTypeEnum p4 = ((configDataSkillInfo != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
+		ConfigDataSkillInfo configDataSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p2);
+		ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p2);
+		SkillTypeEnum p5 = ((configDataSkillInfo2 != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
+		SkillUIInfo p6 = new SkillUIInfo(p1, p4);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p6, null, m_nameText, m_skillDesc);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p6, m_cdText, m_typeText, m_skillRangeText, m_skillSelectRangeText);
+		SkillUIInfo p7 = new SkillUIInfo(p2, p5);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p7, null, m_nameTextR, m_skillDescR);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p7, m_cdTextR, m_typeTextR, m_skillRangeTextR, m_skillSelectRangeTextR);
 	}
 }

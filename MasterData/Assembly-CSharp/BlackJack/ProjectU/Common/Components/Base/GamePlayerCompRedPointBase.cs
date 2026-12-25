@@ -9,8 +9,8 @@ public abstract class GamePlayerCompRedPointBase : GamePlayerCompBase, IGamePlay
 
 	protected IGamePlayerCompBasicCtxBase m_compBasicBase;
 
-	protected GamePlayerCompRedPointBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompRedPointBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -25,72 +25,72 @@ public abstract class GamePlayerCompRedPointBase : GamePlayerCompBase, IGamePlay
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024uQd();
-		m_compBasicBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_dcBase = _0024NrB()._0024wRd();
+		m_compBasicBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
 		return true;
 	}
 
-	public bool _0024vCe()
+	public bool _0024Dee()
 	{
-		return m_dcBase._0024MEE();
+		return m_dcBase._0024dgE();
 	}
 
-	public RedPointCharSetUpInfo _0024VCe()
+	public RedPointCharSetUpInfo _0024eee()
 	{
-		return m_dcBase._0024nEE();
+		return m_dcBase._0024DgE();
 	}
 
-	public bool _0024wCe(int _1, out bool _1, out bool _1, out Dictionary<int, bool> _1)
+	public bool _0024Eee(int p1, out bool p2, out bool p3, out Dictionary<int, bool> p4)
 	{
-		RedPointCharSetUpInfo redPointCharSetUpInfo = m_dcBase._0024nEE();
-		_1 = redPointCharSetUpInfo.CloseAllCharsRedPoint;
-		_1 = new Dictionary<int, bool>();
-		_1 = false;
-		if (!redPointCharSetUpInfo.SpecialCharsRedPoint.TryGetValue(_1, out _1))
+		RedPointCharSetUpInfo redPointCharSetUpInfo = m_dcBase._0024DgE();
+		p2 = redPointCharSetUpInfo.CloseAllCharsRedPoint;
+		p4 = new Dictionary<int, bool>();
+		p3 = false;
+		if (!redPointCharSetUpInfo.SpecialCharsRedPoint.TryGetValue(p1, out p3))
 		{
 			return false;
 		}
-		if (redPointCharSetUpInfo.CharSetupInfo.TryGetValue(_1, out var value) && value != null)
+		if (redPointCharSetUpInfo.CharSetupInfo.TryGetValue(p1, out var value) && value != null)
 		{
 			foreach (KeyValuePair<int, bool> item in value)
 			{
-				_1.set_Item(item.Key, item.Value);
+				p4.set_Item(item.Key, item.Value);
 			}
 		}
 		return true;
 	}
 
-	public bool _0024WCe(RedPointCharSetUpInfo _1, out int _1)
+	public bool _0024fee(RedPointCharSetUpInfo p1, out int p2)
 	{
-		_1 = 0;
-		if (_1 == null)
+		p2 = 0;
+		if (p1 == null)
 		{
-			_1 = -33;
+			p2 = -33;
 			return false;
 		}
-		if (_1.CharSetupInfo.Count != _1.SpecialCharsRedPoint.Count)
+		if (p1.CharSetupInfo.Count != p1.SpecialCharsRedPoint.Count)
 		{
-			_1 = -33;
+			p2 = -33;
 			return false;
 		}
-		foreach (KeyValuePair<int, Dictionary<int, bool>> item in _1.CharSetupInfo)
+		foreach (KeyValuePair<int, Dictionary<int, bool>> item in p1.CharSetupInfo)
 		{
-			if (!_1.SpecialCharsRedPoint.ContainsKey(item.Key))
+			if (!p1.SpecialCharsRedPoint.ContainsKey(item.Key))
 			{
-				_1 = -33;
+				p2 = -33;
 				return false;
 			}
 			Dictionary<int, bool> value = item.Value;
 			if (value == null || value.Count != RedPointCharSetUpInfo.s_supportedRedPoint.Count)
 			{
-				_1 = -33;
+				p2 = -33;
 				return false;
 			}
 			foreach (KeyValuePair<int, bool> item2 in value)
 			{
 				if (!RedPointCharSetUpInfo.s_supportedRedPoint.Contains((GameFunctionType)item2.Key))
 				{
-					_1 = -33;
+					p2 = -33;
 					return false;
 				}
 			}
@@ -98,11 +98,11 @@ public abstract class GamePlayerCompRedPointBase : GamePlayerCompBase, IGamePlay
 		return true;
 	}
 
-	public void _0024xCe(RedPointCharSetUpInfo _1)
+	public void _0024Fee(RedPointCharSetUpInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_dcBase._0024NEE(_1);
+			m_dcBase._0024egE(p1);
 		}
 	}
 }

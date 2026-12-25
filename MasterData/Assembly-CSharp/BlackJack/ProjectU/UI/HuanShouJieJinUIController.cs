@@ -42,25 +42,25 @@ public class HuanShouJieJinUIController : UIControllerBase
 
 	public SBSectHuanShouCrystalPlanInfo CurHuanShouPlanInfo => m_leftCtrl.CurHuanShouPlanInfo;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(HuanShouJieJinUITask.E_JieJinUIType _1, int _1 = 0, HuanShouListUITask.E_HuanShouType _1 = HuanShouListUITask.E_HuanShouType.List, int _1 = -1)
+	public void UpdatePanel(HuanShouJieJinUITask.E_JieJinUIType p1, int p2 = 0, HuanShouListUITask.E_HuanShouType p3 = HuanShouListUITask.E_HuanShouType.List, int p4 = -1)
 	{
-		m_uiType = _1;
-		m_huanShouType = _1;
-		m_leftCtrl.UpdatePanel(_1, _1);
+		m_uiType = p1;
+		m_huanShouType = p3;
+		m_leftCtrl.UpdatePanel(p1, p2);
 		m_propCtrl.UpdateRightInfo(CurHuanShouPlanInfo);
 		m_jieJinCenterCtrl.UpdatePanel(CurHuanShouPlanInfo, m_huanShouType);
-		m_turnButton.SetActiveSafely(_1: false);
-		if (_1 >= 0)
+		m_turnButton.SetActiveSafely(p2: false);
+		if (p4 >= 0)
 		{
-			SBSectHuanShouPrefabInstance valueSafely = GameStaticVar.gamePlayer._0024Ude().GetValueSafely(_1);
-			if (valueSafely != null && valueSafely._0024Qme() != CurHuanShouPlanInfo.PlanIdx)
+			SBSectHuanShouPrefabInstance valueSafely = GameStaticVar.gamePlayer._0024dEe().GetValueSafely(p4);
+			if (valueSafely != null && valueSafely._0024FNe() != CurHuanShouPlanInfo.PlanIdx)
 			{
-				m_turnButton.SetActiveSafely(_1: true);
+				m_turnButton.SetActiveSafely(p2: true);
 			}
 		}
 	}

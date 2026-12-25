@@ -114,29 +114,29 @@ public sealed class HomeDailyUIController : UIControllerBase
 
 	public HomeTravelCharacterInfo HomeCharInfo { get; private set; }
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "ShowNone", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "ShowNone", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateCloseProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1, HomeDiaryUIMode _1 = HomeDiaryUIMode.Diary, HomeGiftType _1 = HomeGiftType.HomeGiftType_None)
+	public void UpdateView(int p1, HomeDiaryUIMode p2 = HomeDiaryUIMode.Diary, HomeGiftType p3 = HomeGiftType.HomeGiftType_None)
 	{
-		m_charId = _1;
-		m_staticActor = GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
-		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		m_charId = p1;
+		m_staticActor = GameStaticVar.gamePlayer._0024snD(p1) as StaticActor;
+		m_homeBuilding = GameStaticVar.gamePlayer._0024bce<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		HomeCharInfo = m_homeBuilding.GetCharacterInfo(m_charId);
-		m_giftType = _1;
+		m_giftType = p3;
 		m_giftCtrl.SetQuenchBtnUp();
 		ShowActor();
 		UpdateTitle();
-		ChgUIMode(_1);
+		ChgUIMode(p2);
 		UpdateToggle();
 		UpdateDlg();
 	}
@@ -157,10 +157,10 @@ public sealed class HomeDailyUIController : UIControllerBase
 		ChgUIMode(m_uiMode);
 	}
 
-	public void UpdateDialog(int _1)
+	public void UpdateDialog(int p1)
 	{
-		int _2 = 0;
-		if (!(m_dialogCtrl != null) || GameStaticVar.gamePlayer._0024Qbe(m_charId, out _2) || !m_dialogCtrl.CanPlay)
+		int p2 = 0;
+		if (!(m_dialogCtrl != null) || GameStaticVar.gamePlayer._0024Sce(m_charId, out p2) || !m_dialogCtrl.CanPlay)
 		{
 			return;
 		}
@@ -169,18 +169,18 @@ public sealed class HomeDailyUIController : UIControllerBase
 			ConfigDataHomeCharacterGiveGiftInfo configDataHomeCharacterGiveGiftInfo = ConfigDataLoader.Instance.GetConfigDataHomeCharacterGiveGiftInfo(m_charId);
 			if (configDataHomeCharacterGiveGiftInfo != null)
 			{
-				CharacterDialogUIController.DialogShowState dialogShowState;
-				if (configDataHomeCharacterGiveGiftInfo.LoveList.Contains(_1))
+				CharacterDialogUIController.DialogShowState p3;
+				if (configDataHomeCharacterGiveGiftInfo.LoveList.Contains(p1))
 				{
-					dialogShowState = CharacterDialogUIController.DialogShowState.HomeDailyLike;
+					p3 = CharacterDialogUIController.DialogShowState.HomeDailyLike;
 				}
 				else
 				{
-					dialogShowState = ((!configDataHomeCharacterGiveGiftInfo.DisagreeableList.Contains(_1)) ? CharacterDialogUIController.DialogShowState.HomeDailyNormal : CharacterDialogUIController.DialogShowState.HomeDailyDislike);
+					p3 = ((!configDataHomeCharacterGiveGiftInfo.DisagreeableList.Contains(p1)) ? CharacterDialogUIController.DialogShowState.HomeDailyNormal : CharacterDialogUIController.DialogShowState.HomeDailyDislike);
 				}
-				m_dialogCtrl.InitDialog(m_charId, dialogShowState, m_charDummy);
-				float num = m_dialogCtrl.PlayOneRandomPerformance();
-				Singleton<TimerManager>.Instance.Start(num, () =>
+				m_dialogCtrl.InitDialog(m_charId, p3, m_charDummy);
+				float p4 = m_dialogCtrl.PlayOneRandomPerformance();
+				Singleton<TimerManager>.Instance.Start(p4, () =>
 				{
 					UpdateDlg();
 				});
@@ -194,10 +194,10 @@ public sealed class HomeDailyUIController : UIControllerBase
 
 	private void ShowLevelUpEff()
 	{
-		m_progressBarBase.SetActiveSafely(_1: true);
+		m_progressBarBase.SetActiveSafely(p2: true);
 		Singleton<TimerManager>.Instance.Start(0.5f, () =>
 		{
-			m_progressBarBase.SetActiveSafely(_1: false);
+			m_progressBarBase.SetActiveSafely(p2: false);
 		});
 	}
 
@@ -216,20 +216,20 @@ public sealed class HomeDailyUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_sortToggle.actionOnSelectionChanged = ActionOnModeChanged;
-		m_sortToggle._0024USb(m_item1);
-		m_sortToggle._0024USb(m_item2);
+		m_sortToggle._0024cTb(m_item1);
+		m_sortToggle._0024cTb(m_item2);
 		m_charDummy.Init(m_charImg);
 		m_dailyCtrl = GameObjectUtility.AddControllerToGameObject<HomeDailyInternalUIController>(m_detail1);
 		m_giftCtrl = GameObjectUtility.AddControllerToGameObject<HomeHeroGiftInternalUIController>(m_detail2);
 		m_dialogCtrl = GameObjectUtility.AddControllerToGameObject<CharacterDialogUIController>(m_dialog2);
 	}
 
-	private void ChgUIMode(HomeDiaryUIMode _1)
+	private void ChgUIMode(HomeDiaryUIMode p1)
 	{
-		m_detail1.SetActiveSafely(_1: false);
-		m_detail2.SetActiveSafely(_1: false);
-		m_none.SetActiveSafely(_1: false);
-		m_uiMode = _1;
+		m_detail1.SetActiveSafely(p2: false);
+		m_detail2.SetActiveSafely(p2: false);
+		m_none.SetActiveSafely(p2: false);
+		m_uiMode = p1;
 		if (m_uiMode == HomeDiaryUIMode.Diary)
 		{
 			UpdateDailyMission();
@@ -246,8 +246,8 @@ public sealed class HomeDailyUIController : UIControllerBase
 		m_prePercent = GetCurPercent();
 		m_progressBar.fillAmount = m_prePercent;
 		m_preLevel = HomeCharInfo.Level;
-		m_specialty1.SetActiveSafely(_1: false);
-		m_specialty2.SetActiveSafely(_1: false);
+		m_specialty1.SetActiveSafely(p2: false);
+		m_specialty2.SetActiveSafely(p2: false);
 		ConfigDataHomeTravelCharacterInfo configDataHomeTravelCharacterInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelCharacterInfo(m_charId);
 		int num = 0;
 		if (configDataHomeTravelCharacterInfo == null)
@@ -274,7 +274,7 @@ public sealed class HomeDailyUIController : UIControllerBase
 
 	private void UpdateBasicInfo()
 	{
-		m_nameText.text = ConfigDataUtils._0024MGb(m_staticActor._0024Old().NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(m_staticActor._0024Qmd().NameStrKey);
 		m_textNUM1.text = HomeCharInfo.Level + "/" + ConfigDataLoader.Instance.GetAllConfigDataHomeTravelCharacterLevelInfo().Count;
 		m_textNUM2.text = HomeCharInfo.Exp + "/" + HomeCharInfo.GetNextLevelNeedExp();
 	}
@@ -289,28 +289,28 @@ public sealed class HomeDailyUIController : UIControllerBase
 		return (float)HomeCharInfo.Exp / (float)HomeCharInfo.GetNextLevelNeedExp();
 	}
 
-	private void SetFunSpecial(ConfigDataHomeTravelCharacterTagTextInfo _1, GameObject _1)
+	private void SetFunSpecial(ConfigDataHomeTravelCharacterTagTextInfo p1, GameObject p2)
 	{
-		_1.SetActiveSafely(_1: true);
-		UIUtility.FindChildComponent<Text>(_1, "Text", _1: false).text = _1.Text;
+		p2.SetActiveSafely(p2: true);
+		UIUtility.FindChildComponent<Text>(p2, "Text", p3: false).text = p1.Text;
 	}
 
 	public void UpdateToggle()
 	{
-		m_sortToggle._0024tSb((m_uiMode == HomeDiaryUIMode.Diary) ? m_item1 : m_item2, true, false);
+		m_sortToggle._0024ATb((m_uiMode == HomeDiaryUIMode.Diary) ? m_item1 : m_item2, p2: true, p3: false);
 	}
 
 	private void ShowActor()
 	{
-		m_charDummy.SetActor(m_staticActor._0024NIC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
+		m_charDummy.SetActor(m_staticActor._0024JJC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
 		m_charDummy.SetNormalColor();
 		m_charDummy.Stop(0f);
 	}
 
 	private void UpdateDlg()
 	{
-		bool flag = GameStaticVar.gamePlayer._0024Qbe(m_charId, out var _);
-		m_dialog.SetActiveSafely(flag);
+		bool p = GameStaticVar.gamePlayer._0024Sce(m_charId, out var _);
+		m_dialog.SetActiveSafely(p);
 		m_dialogText.text = "";
 		ConfigDataHomeCharacterGiveGiftInfo configDataHomeCharacterGiveGiftInfo = ConfigDataLoader.Instance.GetConfigDataHomeCharacterGiveGiftInfo(m_charId);
 		if (configDataHomeCharacterGiveGiftInfo != null)
@@ -319,14 +319,14 @@ public sealed class HomeDailyUIController : UIControllerBase
 		}
 	}
 
-	private void ActionOnModeChanged(ToggleStateBtnUIController _1)
+	private void ActionOnModeChanged(ToggleStateBtnUIController p1)
 	{
 		HomeDiaryUIMode homeDiaryUIMode = HomeDiaryUIMode.Diary;
-		if (_1 == m_item1)
+		if (p1 == m_item1)
 		{
 			homeDiaryUIMode = HomeDiaryUIMode.Diary;
 		}
-		else if (_1 == m_item2)
+		else if (p1 == m_item2)
 		{
 			homeDiaryUIMode = HomeDiaryUIMode.Gift;
 		}
@@ -339,19 +339,19 @@ public sealed class HomeDailyUIController : UIControllerBase
 	private void UpdateDailyMission()
 	{
 		int dailyMission = HomeCharInfo.DailyMission;
-		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = m_staticActor._0024kKd(dailyMission);
-		if (iLBStaticActorProcessingAchievement == null || (iLBStaticActorProcessingAchievement._0024EKd() && iLBStaticActorProcessingAchievement._0024fKd()) || HomeUtility.GetHomeReputationLeftCount() <= 0)
+		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = m_staticActor._0024mLd(dailyMission);
+		if (iLBStaticActorProcessingAchievement == null || (iLBStaticActorProcessingAchievement._0024GLd() && iLBStaticActorProcessingAchievement._0024hLd()) || HomeUtility.GetHomeReputationLeftCount() <= 0)
 		{
-			m_none.SetActiveSafely(_1: true);
+			m_none.SetActiveSafely(p2: true);
 			return;
 		}
-		m_detail1.SetActiveSafely(_1: true);
+		m_detail1.SetActiveSafely(p2: true);
 		m_dailyCtrl.ShowView(m_staticActor, HomeCharInfo);
 	}
 
 	private void UpdateGift()
 	{
-		m_detail2.SetActiveSafely(_1: true);
+		m_detail2.SetActiveSafely(p2: true);
 		m_giftCtrl.ShowView(m_staticActor, HomeCharInfo, m_giftType);
 		m_giftType = HomeGiftType.HomeGiftType_None;
 	}

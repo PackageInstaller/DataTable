@@ -7,43 +7,43 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameAidLogInfo
 {
 	[CompilerGenerated]
-	private ulong _0024RbA;
+	private ulong _0024JBA;
 
 	[CompilerGenerated]
-	private string _0024sbA;
+	private string _0024kBA;
 
 	[CompilerGenerated]
-	private string _0024SbA;
+	private string _0024KBA;
 
 	[CompilerGenerated]
-	private int _0024tbA;
+	private int _0024lBA;
 
 	[CompilerGenerated]
-	private string _0024TbA;
+	private string _0024LBA;
 
 	[CompilerGenerated]
-	private List<int> _0024ubA;
+	private List<int> _0024mBA;
 
 	[CompilerGenerated]
-	private int _0024UbA;
+	private int _0024MBA;
 
 	[CompilerGenerated]
-	private int _0024vbA;
+	private int _0024nBA;
 
 	[CompilerGenerated]
-	private DateTime _0024VbA;
+	private DateTime _0024NBA;
 
 	public ulong Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024RbA;
+			return _0024JBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RbA = value;
+			_0024JBA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class BotGameAidLogInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sbA;
+			return _0024kBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sbA = value;
+			_0024kBA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class BotGameAidLogInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SbA;
+			return _0024KBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SbA = value;
+			_0024KBA = value;
 		}
 	}
 
@@ -80,12 +80,12 @@ public class BotGameAidLogInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tbA;
+			return _0024lBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tbA = value;
+			_0024lBA = value;
 		}
 	}
 
@@ -94,12 +94,12 @@ public class BotGameAidLogInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TbA;
+			return _0024LBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TbA = value;
+			_0024LBA = value;
 		}
 	}
 
@@ -108,12 +108,12 @@ public class BotGameAidLogInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ubA;
+			return _0024mBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ubA = value;
+			_0024mBA = value;
 		}
 	}
 
@@ -122,12 +122,12 @@ public class BotGameAidLogInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UbA;
+			return _0024MBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UbA = value;
+			_0024MBA = value;
 		}
 	}
 
@@ -136,12 +136,12 @@ public class BotGameAidLogInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vbA;
+			return _0024nBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vbA = value;
+			_0024nBA = value;
 		}
 	}
 
@@ -150,12 +150,12 @@ public class BotGameAidLogInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VbA;
+			return _0024NBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VbA = value;
+			_0024NBA = value;
 		}
 	}
 

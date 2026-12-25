@@ -17,9 +17,9 @@ public class GDChallengeBattleTeamHeroUICtrl : UIControllerBase
 	[AutoBind("./CharImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_charImage;
 
-	public void UpdateView(CharSimpleInfo _1, bool _1)
+	public void UpdateView(CharSimpleInfo p1, bool p2)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "SP" : "Normal");
-		UIUtility.SetSmallHeadIconWithCharSimpleInfo(m_charImage, m_rarityImage, _1);
+		m_stateCtrl.SetToUIStateExtra(p2 ? "SP" : "Normal");
+		UIUtility.SetSmallHeadIconWithCharSimpleInfo(m_charImage, m_rarityImage, p1);
 	}
 }

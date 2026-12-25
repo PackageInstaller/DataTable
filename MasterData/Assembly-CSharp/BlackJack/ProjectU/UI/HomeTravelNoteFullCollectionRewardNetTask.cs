@@ -13,9 +13,9 @@ public class HomeTravelNoteFullCollectionRewardNetTask : NetWorkTaskBase
 
 	public List<BagItem> RespBagItems { get; private set; }
 
-	public HomeTravelNoteFullCollectionRewardNetTask(int _1)
+	public HomeTravelNoteFullCollectionRewardNetTask(int p1)
 	{
-		m_noteId = _1;
+		m_noteId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,11 +33,11 @@ public class HomeTravelNoteFullCollectionRewardNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnAck(int _1, int _1, List<BagItem> _1)
+	protected void OnAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		RespNoteId = _1;
-		RespBagItems = _1;
+		Result = p1;
+		RespNoteId = p2;
+		RespBagItems = p3;
 		OnTransactionComplete();
 	}
 

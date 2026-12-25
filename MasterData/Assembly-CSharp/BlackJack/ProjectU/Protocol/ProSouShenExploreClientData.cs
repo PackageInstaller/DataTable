@@ -130,16 +130,16 @@ public sealed class ProSouShenExploreClientData : IMessage<ProSouShenExploreClie
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenExploreClientData(ProSouShenExploreClientData _1)
+	public ProSouShenExploreClientData(ProSouShenExploreClientData p1)
 		: this()
 	{
-		AreaId_ = _1.AreaId_;
-		PlaceId_ = _1.PlaceId_;
-		X_ = _1.X_;
-		Y_ = _1.Y_;
-		Z_ = _1.Z_;
-		Time_ = _1.Time_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		AreaId_ = p1.AreaId_;
+		PlaceId_ = p1.PlaceId_;
+		X_ = p1.X_;
+		Y_ = p1.Y_;
+		Z_ = p1.Z_;
+		Time_ = p1.Time_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -149,47 +149,47 @@ public sealed class ProSouShenExploreClientData : IMessage<ProSouShenExploreClie
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenExploreClientData);
+		return Equals(p1 as ProSouShenExploreClientData);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenExploreClientData _1)
+	public bool Equals(ProSouShenExploreClientData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (AreaId != _1.AreaId)
+		if (AreaId != p1.AreaId)
 		{
 			return false;
 		}
-		if (PlaceId != _1.PlaceId)
+		if (PlaceId != p1.PlaceId)
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(X, _1.X))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(X, p1.X))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Y, _1.Y))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Y, p1.Y))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Z, _1.Z))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Z, p1.Z))
 		{
 			return false;
 		}
-		if (Time != _1.Time)
+		if (Time != p1.Time)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -234,41 +234,41 @@ public sealed class ProSouShenExploreClientData : IMessage<ProSouShenExploreClie
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (AreaId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(AreaId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(AreaId);
 		}
 		if (PlaceId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(PlaceId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(PlaceId);
 		}
 		if (X != 0f)
 		{
-			_1.WriteRawTag(29);
-			_1.WriteFloat(X);
+			p1.WriteRawTag(29);
+			p1.WriteFloat(X);
 		}
 		if (Y != 0f)
 		{
-			_1.WriteRawTag(37);
-			_1.WriteFloat(Y);
+			p1.WriteRawTag(37);
+			p1.WriteFloat(Y);
 		}
 		if (Z != 0f)
 		{
-			_1.WriteRawTag(45);
-			_1.WriteFloat(Z);
+			p1.WriteRawTag(45);
+			p1.WriteFloat(Z);
 		}
 		if (Time != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(Time);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(Time);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -308,66 +308,66 @@ public sealed class ProSouShenExploreClientData : IMessage<ProSouShenExploreClie
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenExploreClientData _1)
+	public void MergeFrom(ProSouShenExploreClientData p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.AreaId != 0)
+			if (p1.AreaId != 0)
 			{
-				AreaId = _1.AreaId;
+				AreaId = p1.AreaId;
 			}
-			if (_1.PlaceId != 0)
+			if (p1.PlaceId != 0)
 			{
-				PlaceId = _1.PlaceId;
+				PlaceId = p1.PlaceId;
 			}
-			if (_1.X != 0f)
+			if (p1.X != 0f)
 			{
-				X = _1.X;
+				X = p1.X;
 			}
-			if (_1.Y != 0f)
+			if (p1.Y != 0f)
 			{
-				Y = _1.Y;
+				Y = p1.Y;
 			}
-			if (_1.Z != 0f)
+			if (p1.Z != 0f)
 			{
-				Z = _1.Z;
+				Z = p1.Z;
 			}
-			if (_1.Time != 0L)
+			if (p1.Time != 0L)
 			{
-				Time = _1.Time;
+				Time = p1.Time;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				AreaId = _1.ReadInt32();
+				AreaId = p1.ReadInt32();
 				break;
 			case 16u:
-				PlaceId = _1.ReadInt32();
+				PlaceId = p1.ReadInt32();
 				break;
 			case 29u:
-				X = _1.ReadFloat();
+				X = p1.ReadFloat();
 				break;
 			case 37u:
-				Y = _1.ReadFloat();
+				Y = p1.ReadFloat();
 				break;
 			case 45u:
-				Z = _1.ReadFloat();
+				Z = p1.ReadFloat();
 				break;
 			case 48u:
-				Time = _1.ReadInt64();
+				Time = p1.ReadInt64();
 				break;
 			}
 		}

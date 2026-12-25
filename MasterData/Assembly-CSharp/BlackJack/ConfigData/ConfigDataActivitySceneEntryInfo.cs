@@ -80,14 +80,14 @@ public sealed class ConfigDataActivitySceneEntryInfo : IMessage<ConfigDataActivi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataActivitySceneEntryInfo(ConfigDataActivitySceneEntryInfo _1)
+	public ConfigDataActivitySceneEntryInfo(ConfigDataActivitySceneEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PosInfos_ = _1.PosInfos_.Clone();
-		FunTypeList_ = _1.FunTypeList_.Clone();
-		BGMusic_ = _1.BGMusic_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PosInfos_ = p1.PosInfos_.Clone();
+		FunTypeList_ = p1.FunTypeList_.Clone();
+		BGMusic_ = p1.BGMusic_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class ConfigDataActivitySceneEntryInfo : IMessage<ConfigDataActivi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataActivitySceneEntryInfo);
+		return Equals(p1 as ConfigDataActivitySceneEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataActivitySceneEntryInfo _1)
+	public bool Equals(ConfigDataActivitySceneEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!PosInfos_.Equals(_1.PosInfos_))
+		if (!PosInfos_.Equals(p1.PosInfos_))
 		{
 			return false;
 		}
-		if (!FunTypeList_.Equals(_1.FunTypeList_))
+		if (!FunTypeList_.Equals(p1.FunTypeList_))
 		{
 			return false;
 		}
-		if (BGMusic != _1.BGMusic)
+		if (BGMusic != p1.BGMusic)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class ConfigDataActivitySceneEntryInfo : IMessage<ConfigDataActivi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		PosInfos_.WriteTo(_1, _repeated_PosInfos_codec);
-		FunTypeList_.WriteTo(_1, _repeated_FunTypeList_codec);
+		PosInfos_.WriteTo(p1, _repeated_PosInfos_codec);
+		FunTypeList_.WriteTo(p1, _repeated_FunTypeList_codec);
 		if (BGMusic.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(BGMusic);
+			p1.WriteRawTag(42);
+			p1.WriteString(BGMusic);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,20 +202,20 @@ public sealed class ConfigDataActivitySceneEntryInfo : IMessage<ConfigDataActivi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataActivitySceneEntryInfo _1)
+	public void MergeFrom(ConfigDataActivitySceneEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (PosInfos_ == CommonFields.DefaultInts)
 		{
 			PosInfos_ = CommonFields.TempInts;
-			PosInfos_.Add(_1.PosInfos_);
+			PosInfos_.Add(p1.PosInfos_);
 			if (PosInfos_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -227,12 +227,12 @@ public sealed class ConfigDataActivitySceneEntryInfo : IMessage<ConfigDataActivi
 		}
 		else
 		{
-			PosInfos_.Add(_1.PosInfos_);
+			PosInfos_.Add(p1.PosInfos_);
 		}
 		if (FunTypeList_ == CommonFields.DefaultInts)
 		{
 			FunTypeList_ = CommonFields.TempInts;
-			FunTypeList_.Add(_1.FunTypeList_);
+			FunTypeList_.Add(p1.FunTypeList_);
 			if (FunTypeList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -244,35 +244,35 @@ public sealed class ConfigDataActivitySceneEntryInfo : IMessage<ConfigDataActivi
 		}
 		else
 		{
-			FunTypeList_.Add(_1.FunTypeList_);
+			FunTypeList_.Add(p1.FunTypeList_);
 		}
-		if (_1.BGMusic.Length != 0)
+		if (p1.BGMusic.Length != 0)
 		{
-			BGMusic = _1.BGMusic;
+			BGMusic = p1.BGMusic;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (PosInfos_ == CommonFields.DefaultInts)
 				{
 					PosInfos_ = CommonFields.TempInts;
-					PosInfos_.AddEntriesFrom(_1, _repeated_PosInfos_codec);
+					PosInfos_.AddEntriesFrom(p1, _repeated_PosInfos_codec);
 					if (PosInfos_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -284,7 +284,7 @@ public sealed class ConfigDataActivitySceneEntryInfo : IMessage<ConfigDataActivi
 				}
 				else
 				{
-					PosInfos_.AddEntriesFrom(_1, _repeated_PosInfos_codec);
+					PosInfos_.AddEntriesFrom(p1, _repeated_PosInfos_codec);
 				}
 				break;
 			case 32u:
@@ -292,7 +292,7 @@ public sealed class ConfigDataActivitySceneEntryInfo : IMessage<ConfigDataActivi
 				if (FunTypeList_ == CommonFields.DefaultInts)
 				{
 					FunTypeList_ = CommonFields.TempInts;
-					FunTypeList_.AddEntriesFrom(_1, _repeated_FunTypeList_codec);
+					FunTypeList_.AddEntriesFrom(p1, _repeated_FunTypeList_codec);
 					if (FunTypeList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -304,11 +304,11 @@ public sealed class ConfigDataActivitySceneEntryInfo : IMessage<ConfigDataActivi
 				}
 				else
 				{
-					FunTypeList_.AddEntriesFrom(_1, _repeated_FunTypeList_codec);
+					FunTypeList_.AddEntriesFrom(p1, _repeated_FunTypeList_codec);
 				}
 				break;
 			case 42u:
-				BGMusic = string.Intern(_1.ReadString());
+				BGMusic = string.Intern(p1.ReadString());
 				break;
 			}
 		}

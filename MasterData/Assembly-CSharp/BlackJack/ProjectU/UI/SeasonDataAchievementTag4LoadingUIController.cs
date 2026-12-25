@@ -16,16 +16,16 @@ public class SeasonDataAchievementTag4LoadingUIController : UIControllerBase
 
 	public int TagId { get; private set; }
 
-	public void UpdateInfo(int _1)
+	public void UpdateInfo(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
-		TagId = _1;
-		ConfigDataPeakArenaAchieveTagInfo configDataPeakArenaAchieveTagInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaAchieveTagInfo(_1);
+		gameObject.SetActiveSafely(p2: true);
+		TagId = p1;
+		ConfigDataPeakArenaAchieveTagInfo configDataPeakArenaAchieveTagInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaAchieveTagInfo(p1);
 		if (!string.IsNullOrEmpty(configDataPeakArenaAchieveTagInfo.TagImage))
 		{
 			m_tagImg.SetSpriteSafely(AssetUtility.GetSprite(configDataPeakArenaAchieveTagInfo.TagImage));

@@ -104,36 +104,36 @@ public class BattlePassMissionUIController : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_missionItemPrefab);
 		GameObjectUtility.AddControllerToGameObject<BattlePassMissionItemUIController>(m_missionItemPrefab);
 		m_easyObjectPool.GetPoolInfoByName("MissionItemPrefab").prefab = m_missionItemPrefab;
-		m_missionItemPrefab.SetActiveSafely(_1: false);
+		m_missionItemPrefab.SetActiveSafely(p2: false);
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
 		m_tabList.Clear();
 		GameObjectUtility.AddControllerToGameObject<BattlePassMissionTabUIController>(m_tabPrefab);
 		m_tabObjectPool.Setup(m_tabPrefab, m_tabRoot);
-		m_tabPrefab.SetActiveSafely(_1: false);
+		m_tabPrefab.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<BattlePassTabGreyItemUIController>(m_tabGreyPrefab);
 		m_tabGreyObjectPool.Setup(m_tabGreyPrefab, m_tabGreyRoot);
-		m_tabGreyPrefab.SetActiveSafely(_1: false);
+		m_tabGreyPrefab.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrHideUIProcess(bool _1, bool _1 = false)
+	public UIProcess GetShowOrHideUIProcess(bool p1, bool p2 = false)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtl, _1 ? "Show" : "Close", _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtl, p1 ? "Show" : "Close", p2));
 	}
 
-	public void UpdatePanel(MissionType _1, List<MissionType> _1, List<ILBGamePlayerProcessingMissionBase> _1, List<ConfigDataMissionInfo> _1)
+	public void UpdatePanel(MissionType p1, List<MissionType> p2, List<ILBGamePlayerProcessingMissionBase> p3, List<ConfigDataMissionInfo> p4)
 	{
-		m_missionType = _1;
-		m_titleText.text = ConfigDataUtils._0024nGb(GetMissionTypeStringTableId(_1));
-		UpdateTab(_1, _1);
-		UpdateMissionList(_1, _1);
+		m_missionType = p1;
+		m_titleText.text = ConfigDataUtils._0024thb(GetMissionTypeStringTableId(p1));
+		UpdateTab(p1, p2);
+		UpdateMissionList(p3, p4);
 	}
 
-	public void InitTabListMissionType(List<MissionType> _1)
+	public void InitTabListMissionType(List<MissionType> p1)
 	{
 		for (int i = 0; i < m_tabList.Count; i++)
 		{
-			m_tabList.get_Item(i).CurMissionType = _1.get_Item(i);
+			m_tabList.get_Item(i).CurMissionType = p1.get_Item(i);
 		}
 	}
 
@@ -144,10 +144,10 @@ public class BattlePassMissionUIController : UIControllerBase
 		m_itemListContent.anchoredPosition = anchoredPosition;
 	}
 
-	public void UpdateMissionList(List<ILBGamePlayerProcessingMissionBase> _1, List<ConfigDataMissionInfo> _1)
+	public void UpdateMissionList(List<ILBGamePlayerProcessingMissionBase> p1, List<ConfigDataMissionInfo> p2)
 	{
-		m_processingMissionList = _1;
-		m_completedMissionList = _1;
+		m_processingMissionList = p1;
+		m_completedMissionList = p2;
 		m_scrollRect.totalCount = m_processingMissionList.Count + m_completedMissionList.Count;
 		m_scrollRect.RefillCells();
 		if (m_allMissionCompStateCtrl != null)
@@ -156,69 +156,69 @@ public class BattlePassMissionUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateTab(MissionType _1, List<MissionType> _1)
+	private void UpdateTab(MissionType p1, List<MissionType> p2)
 	{
-		if (m_tabList.Count != _1.Count)
+		if (m_tabList.Count != p2.Count)
 		{
 			m_tabObjectPool.Deactive();
 			m_tabGreyObjectPool.Deactive();
-			foreach (MissionType item in _1)
+			foreach (MissionType item in p2)
 			{
-				bool _2 = false;
-				BattlePassMissionTabUIController battlePassMissionTabUIController = m_tabObjectPool.Allocate(out _2);
-				BattlePassTabGreyItemUIController battlePassTabGreyItemUIController = m_tabGreyObjectPool.Allocate(out _2);
-				string text = ConfigDataUtils._0024nGb(GetMissionTypeStringTableId(item));
+				bool p3 = false;
+				BattlePassMissionTabUIController battlePassMissionTabUIController = m_tabObjectPool.Allocate(out p3);
+				BattlePassTabGreyItemUIController battlePassTabGreyItemUIController = m_tabGreyObjectPool.Allocate(out p3);
+				string text = ConfigDataUtils._0024thb(GetMissionTypeStringTableId(item));
 				battlePassTabGreyItemUIController.UpdatePanel(text);
 				battlePassMissionTabUIController.Init();
 				battlePassMissionTabUIController.EventOnSwitchMissionType += OnMissionTabClick;
 				battlePassMissionTabUIController.UpdateTab(item, text);
-				battlePassMissionTabUIController.SetSelected(_1 == item);
+				battlePassMissionTabUIController.SetSelected(p1 == item);
 				m_tabList.Add(battlePassMissionTabUIController);
 				RedPointComponent component = battlePassMissionTabUIController.GetComponent<RedPointComponent>();
 				component.mDynamicParams = new List<string> { item.ToString() };
-				component._0024Fpb();
+				component._0024nPb();
 			}
 		}
 		else
 		{
 			foreach (BattlePassMissionTabUIController tab in m_tabList)
 			{
-				tab.SetSelected(_1 == tab.CurMissionType);
+				tab.SetSelected(p1 == tab.CurMissionType);
 			}
 		}
-		UpdateRemainTime(_1);
-		UpdateExpGetProgress(_1);
+		UpdateRemainTime(p1);
+		UpdateExpGetProgress(p1);
 	}
 
-	private void UpdateRemainTime(MissionType _1)
+	private void UpdateRemainTime(MissionType p1)
 	{
-		if (_1 != MissionType.MissionType_BattlePassWeekly && _1 != MissionType.MissionType_BattlePass)
+		if (p1 != MissionType.MissionType_BattlePassWeekly && p1 != MissionType.MissionType_BattlePass)
 		{
-			m_limitedTimeTip.SetActiveSafely(_1: false);
+			m_limitedTimeTip.SetActiveSafely(p2: false);
 			return;
 		}
-		m_limitedTimeTip.SetActiveSafely(_1: true);
-		string arg = ((_1 == MissionType.MissionType_BattlePass) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattlePassMissionTipStr) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattlePassWeeklyMissionTipStr));
-		DateTime nextMissionRefreshTime = BattlePassUtil.GetNextMissionRefreshTime(_1);
-		string arg2 = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), nextMissionRefreshTime.Month, nextMissionRefreshTime.Day);
-		string format = ((_1 == MissionType.MissionType_BattlePass) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeEndTip) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeRefreshTip));
+		m_limitedTimeTip.SetActiveSafely(p2: true);
+		string arg = ((p1 == MissionType.MissionType_BattlePass) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_BattlePassMissionTipStr) : ConfigDataUtils._0024thb(StringTableId.StringTableId_BattlePassWeeklyMissionTipStr));
+		DateTime nextMissionRefreshTime = BattlePassUtil.GetNextMissionRefreshTime(p1);
+		string arg2 = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), nextMissionRefreshTime.Month, nextMissionRefreshTime.Day);
+		string format = ((p1 == MissionType.MissionType_BattlePass) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_TimeEndTip) : ConfigDataUtils._0024thb(StringTableId.StringTableId_TimeRefreshTip));
 		m_limitedTimeText.text = string.Format(format, arg, arg2);
 		m_remainTimeText.text = UIUtility.TimeSpanToString(nextMissionRefreshTime - PlayerContext.GetCurrServerTime());
 	}
 
-	private void UpdateExpGetProgress(MissionType _1)
+	private void UpdateExpGetProgress(MissionType p1)
 	{
-		m_expProgressGO.SetActiveSafely(_1: false);
-		if (_1 != MissionType.MissionType_BattlePass)
+		m_expProgressGO.SetActiveSafely(p2: false);
+		if (p1 != MissionType.MissionType_BattlePass)
 		{
-			m_expProgressGO.SetActiveSafely(_1: true);
+			m_expProgressGO.SetActiveSafely(p2: true);
 			m_expProgressText.text = BattlePassUtil.GetBattlePassWeekExpGetProgressStr();
 		}
 	}
 
-	private StringTableId GetMissionTypeStringTableId(MissionType _1)
+	private StringTableId GetMissionTypeStringTableId(MissionType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			MissionType.MissionType_BattlePassDaily => StringTableId.StringTableId_DailyMissionTabStr, 
 			MissionType.MissionType_BattlePassWeekly => StringTableId.StringTableId_WeeklyMissionTabStr, 
@@ -227,11 +227,11 @@ public class BattlePassMissionUIController : UIControllerBase
 		};
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("MissionItemPrefab" != _1))
+		if (!("MissionItemPrefab" != p1))
 		{
-			BattlePassMissionItemUIController component = _1.GetComponent<BattlePassMissionItemUIController>();
+			BattlePassMissionItemUIController component = p2.GetComponent<BattlePassMissionItemUIController>();
 			component.Init();
 			component.RegisterItemGetRewardEvent(OnGetRewardButtonClick);
 			component.RegisterItemGoToButtonClickEvent(OnMissionItemGoToButtonClickCallBack);
@@ -239,17 +239,17 @@ public class BattlePassMissionUIController : UIControllerBase
 		}
 	}
 
-	private void OnGetRewardButtonClick(int _1)
+	private void OnGetRewardButtonClick(int p1)
 	{
 		if (EventOnGetRewardButtonClick != null)
 		{
-			EventOnGetRewardButtonClick(_1);
+			EventOnGetRewardButtonClick(p1);
 		}
 	}
 
-	private void OnMissionItemFill(UIControllerBase _1)
+	private void OnMissionItemFill(UIControllerBase p1)
 	{
-		BattlePassMissionItemUIController battlePassMissionItemUIController = _1 as BattlePassMissionItemUIController;
+		BattlePassMissionItemUIController battlePassMissionItemUIController = p1 as BattlePassMissionItemUIController;
 		battlePassMissionItemUIController.RegisterItemGetRewardEvent(OnGetRewardButtonClick);
 		if (!(battlePassMissionItemUIController != null))
 		{
@@ -258,8 +258,8 @@ public class BattlePassMissionUIController : UIControllerBase
 		int itemIndex = battlePassMissionItemUIController.ScrollItemCtrl.ItemIndex;
 		if (itemIndex < m_processingMissionList.Count)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_processingMissionList.get_Item(itemIndex);
-			battlePassMissionItemUIController.UpdateView(iLBGamePlayerProcessingMissionBase);
+			ILBGamePlayerProcessingMissionBase p2 = m_processingMissionList.get_Item(itemIndex);
+			battlePassMissionItemUIController.UpdateView(p2);
 			return;
 		}
 		if (itemIndex < m_processingMissionList.Count + m_completedMissionList.Count)
@@ -270,19 +270,19 @@ public class BattlePassMissionUIController : UIControllerBase
 		throw new IndexOutOfRangeException("BattlePassMissionUIController.OnMissionItemFill index error！");
 	}
 
-	private void OnMissionTabClick(MissionType _1)
+	private void OnMissionTabClick(MissionType p1)
 	{
 		if (EventOnSwitchMissionType != null)
 		{
-			EventOnSwitchMissionType(_1);
+			EventOnSwitchMissionType(p1);
 		}
 	}
 
-	private void OnMissionItemGoToButtonClickCallBack(int _1)
+	private void OnMissionItemGoToButtonClickCallBack(int p1)
 	{
 		if (EventOnMissionItemGoToButtonClickCallBack != null)
 		{
-			EventOnMissionItemGoToButtonClickCallBack(_1);
+			EventOnMissionItemGoToButtonClickCallBack(p1);
 		}
 	}
 }

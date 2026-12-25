@@ -37,10 +37,10 @@ public class GuildBattleGetSeasonRewardNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	private void OnNetTaskAck(int _1, List<BagItem> _1)
+	private void OnNetTaskAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		RewardList = _1;
+		Result = p1;
+		RewardList = p2;
 		Stop();
 	}
 }

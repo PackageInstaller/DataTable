@@ -94,7 +94,7 @@ public sealed class ConfigDataGuildFetterInfo : IMessage<ConfigDataGuildFetterIn
 		}
 	}
 
-	public string FetterName => ConfigDataUtils._0024MGb(FetterNameStrKey);
+	public string FetterName => ConfigDataUtils._0024Shb(FetterNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string FetterPropertyNameStrKey
@@ -109,7 +109,7 @@ public sealed class ConfigDataGuildFetterInfo : IMessage<ConfigDataGuildFetterIn
 		}
 	}
 
-	public string FetterPropertyName => ConfigDataUtils._0024MGb(FetterPropertyNameStrKey);
+	public string FetterPropertyName => ConfigDataUtils._0024Shb(FetterPropertyNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGuildFetterInfo()
@@ -117,15 +117,15 @@ public sealed class ConfigDataGuildFetterInfo : IMessage<ConfigDataGuildFetterIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGuildFetterInfo(ConfigDataGuildFetterInfo _1)
+	public ConfigDataGuildFetterInfo(ConfigDataGuildFetterInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FetterIcon_ = _1.FetterIcon_;
-		FetterPropertyIcon_ = _1.FetterPropertyIcon_;
-		FetterNameStrKey_ = _1.FetterNameStrKey_;
-		FetterPropertyNameStrKey_ = _1.FetterPropertyNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FetterIcon_ = p1.FetterIcon_;
+		FetterPropertyIcon_ = p1.FetterPropertyIcon_;
+		FetterNameStrKey_ = p1.FetterNameStrKey_;
+		FetterPropertyNameStrKey_ = p1.FetterPropertyNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -135,43 +135,43 @@ public sealed class ConfigDataGuildFetterInfo : IMessage<ConfigDataGuildFetterIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGuildFetterInfo);
+		return Equals(p1 as ConfigDataGuildFetterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGuildFetterInfo _1)
+	public bool Equals(ConfigDataGuildFetterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FetterIcon != _1.FetterIcon)
+		if (FetterIcon != p1.FetterIcon)
 		{
 			return false;
 		}
-		if (FetterPropertyIcon != _1.FetterPropertyIcon)
+		if (FetterPropertyIcon != p1.FetterPropertyIcon)
 		{
 			return false;
 		}
-		if (FetterNameStrKey != _1.FetterNameStrKey)
+		if (FetterNameStrKey != p1.FetterNameStrKey)
 		{
 			return false;
 		}
-		if (FetterPropertyNameStrKey != _1.FetterPropertyNameStrKey)
+		if (FetterPropertyNameStrKey != p1.FetterPropertyNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,36 +212,36 @@ public sealed class ConfigDataGuildFetterInfo : IMessage<ConfigDataGuildFetterIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FetterIcon.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(FetterIcon);
+			p1.WriteRawTag(26);
+			p1.WriteString(FetterIcon);
 		}
 		if (FetterPropertyIcon.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(FetterPropertyIcon);
+			p1.WriteRawTag(34);
+			p1.WriteString(FetterPropertyIcon);
 		}
 		if (FetterNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(FetterNameStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(FetterNameStrKey);
 		}
 		if (FetterPropertyNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(FetterPropertyNameStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(FetterPropertyNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -277,59 +277,59 @@ public sealed class ConfigDataGuildFetterInfo : IMessage<ConfigDataGuildFetterIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGuildFetterInfo _1)
+	public void MergeFrom(ConfigDataGuildFetterInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.FetterIcon.Length != 0)
+			if (p1.FetterIcon.Length != 0)
 			{
-				FetterIcon = _1.FetterIcon;
+				FetterIcon = p1.FetterIcon;
 			}
-			if (_1.FetterPropertyIcon.Length != 0)
+			if (p1.FetterPropertyIcon.Length != 0)
 			{
-				FetterPropertyIcon = _1.FetterPropertyIcon;
+				FetterPropertyIcon = p1.FetterPropertyIcon;
 			}
-			if (_1.FetterNameStrKey.Length != 0)
+			if (p1.FetterNameStrKey.Length != 0)
 			{
-				FetterNameStrKey = _1.FetterNameStrKey;
+				FetterNameStrKey = p1.FetterNameStrKey;
 			}
-			if (_1.FetterPropertyNameStrKey.Length != 0)
+			if (p1.FetterPropertyNameStrKey.Length != 0)
 			{
-				FetterPropertyNameStrKey = _1.FetterPropertyNameStrKey;
+				FetterPropertyNameStrKey = p1.FetterPropertyNameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				FetterIcon = string.Intern(_1.ReadString());
+				FetterIcon = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				FetterPropertyIcon = string.Intern(_1.ReadString());
+				FetterPropertyIcon = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				FetterNameStrKey = string.Intern(_1.ReadString());
+				FetterNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				FetterPropertyNameStrKey = string.Intern(_1.ReadString());
+				FetterPropertyNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

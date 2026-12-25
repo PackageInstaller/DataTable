@@ -54,12 +54,12 @@ public sealed class ConfigDataCardItemsInfo : IMessage<ConfigDataCardItemsInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCardItemsInfo(ConfigDataCardItemsInfo _1)
+	public ConfigDataCardItemsInfo(ConfigDataCardItemsInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CardItems_ = _1.CardItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CardItems_ = p1.CardItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ConfigDataCardItemsInfo : IMessage<ConfigDataCardItemsInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCardItemsInfo);
+		return Equals(p1 as ConfigDataCardItemsInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCardItemsInfo _1)
+	public bool Equals(ConfigDataCardItemsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!CardItems_.Equals(_1.CardItems_))
+		if (!CardItems_.Equals(p1.CardItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ConfigDataCardItemsInfo : IMessage<ConfigDataCardItemsInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		CardItems_.WriteTo(_1, _repeated_CardItems_codec);
+		CardItems_.WriteTo(p1, _repeated_CardItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,20 +150,20 @@ public sealed class ConfigDataCardItemsInfo : IMessage<ConfigDataCardItemsInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCardItemsInfo _1)
+	public void MergeFrom(ConfigDataCardItemsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (CardItems_ == CommonFields.DefaultItemInfos)
 		{
 			CardItems_ = CommonFields.TempItemInfos;
-			CardItems_.Add(_1.CardItems_);
+			CardItems_.Add(p1.CardItems_);
 			if (CardItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -175,30 +175,30 @@ public sealed class ConfigDataCardItemsInfo : IMessage<ConfigDataCardItemsInfo>,
 		}
 		else
 		{
-			CardItems_.Add(_1.CardItems_);
+			CardItems_.Add(p1.CardItems_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (CardItems_ == CommonFields.DefaultItemInfos)
 				{
 					CardItems_ = CommonFields.TempItemInfos;
-					CardItems_.AddEntriesFrom(_1, _repeated_CardItems_codec);
+					CardItems_.AddEntriesFrom(p1, _repeated_CardItems_codec);
 					if (CardItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -210,7 +210,7 @@ public sealed class ConfigDataCardItemsInfo : IMessage<ConfigDataCardItemsInfo>,
 				}
 				else
 				{
-					CardItems_.AddEntriesFrom(_1, _repeated_CardItems_codec);
+					CardItems_.AddEntriesFrom(p1, _repeated_CardItems_codec);
 				}
 				break;
 			}

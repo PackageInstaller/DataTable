@@ -4,14 +4,14 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufActiveCondTargetIsSummon : ActorBufActiveCondWithActionCtx
 {
-	public ActorBufActiveCondTargetIsSummon(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondTargetIsSummon(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
@@ -21,13 +21,13 @@ public class ActorBufActiveCondTargetIsSummon : ActorBufActiveCondWithActionCtx
 			return false;
 		}
 		BattleActorBase battleActorBase = null;
-		if (activeSkill._0024ysC() != _1._0024al())
+		if (activeSkill._0024WtC() != p1._0024al())
 		{
-			battleActorBase = activeSkill._0024ysC();
+			battleActorBase = activeSkill._0024WtC();
 		}
-		else if (activeSkill._0024XeA().Count > 0)
+		else if (activeSkill._0024cEA().Count > 0)
 		{
-			battleActorBase = activeSkill._0024XeA().get_Item(0);
+			battleActorBase = activeSkill._0024cEA().get_Item(0);
 		}
 		if (battleActorBase == null)
 		{

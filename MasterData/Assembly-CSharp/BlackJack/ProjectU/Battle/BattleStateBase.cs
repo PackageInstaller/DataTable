@@ -49,7 +49,7 @@ public abstract class BattleStateBase
 			{
 				return null;
 			}
-			return battleInstance._0024gdd();
+			return battleInstance._0024ied();
 		}
 	}
 
@@ -59,9 +59,9 @@ public abstract class BattleStateBase
 
 	public virtual bool isBusy => isLoadingOrUnloading;
 
-	public void Init(BattleStateMachine _1)
+	public void Init(BattleStateMachine p1)
 	{
-		m_stateMachine = _1;
+		m_stateMachine = p1;
 		m_loader = CreateLoader();
 		m_loader.Init(this);
 		OnInit();
@@ -76,9 +76,9 @@ public abstract class BattleStateBase
 		OnUninit();
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
-		OnTick(_1);
+		OnTick(p1);
 	}
 
 	public void Reset()
@@ -87,47 +87,47 @@ public abstract class BattleStateBase
 		OnReset();
 	}
 
-	public void SetBattle(BattleBase _1, BattleEventListener _1)
+	public void SetBattle(BattleBase p1, BattleEventListener p2)
 	{
-		m_battleInstance = _1;
+		m_battleInstance = p1;
 		OnSetBattle();
-		m_listener = _1;
+		m_listener = p2;
 		if (m_listener != null)
 		{
 			OnSetListener();
 		}
 	}
 
-	public void Enter(object[] _1, Action<BattleStateBase> _1)
+	public void Enter(object[] p1, Action<BattleStateBase> p2)
 	{
-		m_actionOnLoadEnd = _1;
-		OnEnter(_1);
-		m_loader.StartLoad(_1, OnLoadEnd);
-		OnPostEnter(_1);
+		m_actionOnLoadEnd = p2;
+		OnEnter(p1);
+		m_loader.StartLoad(p1, OnLoadEnd);
+		OnPostEnter(p1);
 	}
 
-	public void Exit(object[] _1, Action<BattleStateBase> _1)
+	public void Exit(object[] p1, Action<BattleStateBase> p2)
 	{
-		m_actionOnUnloadEnd = _1;
-		OnExit(_1);
+		m_actionOnUnloadEnd = p2;
+		OnExit(p1);
 		if (needShowLoadViewOnExit && !BattleLocalManager.Instance.IsReplaying)
 		{
-			Action action = () =>
+			Action p3 = () =>
 			{
-				m_loader.StartUnload(_1, OnUnloadEnd);
+				m_loader.StartUnload(p1, OnUnloadEnd);
 			};
-			LoadingUITask.StartLoadingUITask(LoadingType.Black, action);
+			LoadingUITask.StartLoadingUITask(LoadingType.Black, p3);
 		}
 		else
 		{
-			m_loader.StartUnload(_1, OnUnloadEnd);
+			m_loader.StartUnload(p1, OnUnloadEnd);
 		}
-		OnPostExit(_1);
+		OnPostExit(p1);
 	}
 
 	protected virtual void OnLoadEnd()
 	{
-		if ((battleSceneConfig == null || !battleSceneConfig._0024Vub()) && !Singleton<BattleManager>.Instance.needResultAfterPostStart)
+		if ((battleSceneConfig == null || !battleSceneConfig._0024dvb()) && !Singleton<BattleManager>.Instance.needResultAfterPostStart)
 		{
 			LoadingUITask.StopLoadingUITask(OnLoadingViewCloseEnd);
 		}
@@ -161,19 +161,19 @@ public abstract class BattleStateBase
 
 	protected abstract BattleStateLoader CreateLoader();
 
-	protected virtual void OnEnter(object[] _1)
+	protected virtual void OnEnter(object[] p1)
 	{
 	}
 
-	protected virtual void OnPostEnter(object[] _1)
+	protected virtual void OnPostEnter(object[] p1)
 	{
 	}
 
-	protected virtual void OnExit(object[] _1)
+	protected virtual void OnExit(object[] p1)
 	{
 	}
 
-	protected virtual void OnPostExit(object[] _1)
+	protected virtual void OnPostExit(object[] p1)
 	{
 	}
 
@@ -197,7 +197,7 @@ public abstract class BattleStateBase
 	{
 	}
 
-	protected virtual void OnTick(float _1)
+	protected virtual void OnTick(float p1)
 	{
 	}
 

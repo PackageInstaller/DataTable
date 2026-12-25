@@ -69,30 +69,30 @@ public class StoreSkinPanel : StoreNormalPanel<StoreSkinWareItem, SkinWareItemDa
 		}
 	}
 
-	private void OnItemCreated(GameObject _1, bool _1)
+	private void OnItemCreated(GameObject p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			StoreSkinWareItem ctrl = GameObjectUtility.AddControllerToGameObject<StoreSkinWareItem>(_1);
-			_1.GetComponent<PoolObject>().EventOnScrollCellIndex += (int num) =>
+			StoreSkinWareItem ctrl = GameObjectUtility.AddControllerToGameObject<StoreSkinWareItem>(p1);
+			p1.GetComponent<PoolObject>().EventOnScrollCellIndex += (int p3) =>
 			{
-				FillItem(ctrl, num);
+				FillItem(ctrl, p3);
 			};
 		}
 	}
 
-	public void FillItem(StoreSkinWareItem _1, int _1)
+	public void FillItem(StoreSkinWareItem p1, int p2)
 	{
-		if (_1 >= 0 && _1 < m_itemdts.Count)
+		if (p2 >= 0 && p2 < m_itemdts.Count)
 		{
-			_1.FillItem(m_itemdts.get_Item(_1));
+			p1.FillItem(m_itemdts.get_Item(p2));
 		}
 	}
 
-	public void UpdateContent(int _1 = 0)
+	public void UpdateContent(int p1 = 0)
 	{
-		filterTabId = _1;
-		gameObject.SetActiveSafely(_1: true);
+		filterTabId = p1;
+		gameObject.SetActiveSafely(p2: true);
 		UpdateView();
 	}
 
@@ -102,13 +102,18 @@ public class StoreSkinPanel : StoreNormalPanel<StoreSkinWareItem, SkinWareItemDa
 		UpdateView();
 	}
 
-	public static bool IsValidSkinGood(FixedStoreItem _1)
+	public static bool IsValidSkinGood(FixedStoreItem p1)
 	{
-		if (string.IsNullOrEmpty(_1.Cfg.ShowEndTimeStr))
+		ConfigDataCharacterSkinInfo characterSkinInfo = GetCharacterSkinInfo(p1);
+		if (characterSkinInfo != null && GameStaticVar.gamePlayer._0024ZQe(characterSkinInfo.OwnCharShowInfo.OwnerCharId, characterSkinInfo.ID))
+		{
+			return false;
+		}
+		if (string.IsNullOrEmpty(p1.Cfg.ShowEndTimeStr))
 		{
 			return true;
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1._0024MHb().ItemId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1._0024Sib().ItemId);
 		if (configDataItemInfo == null)
 		{
 			return false;
@@ -117,53 +122,58 @@ public class StoreSkinPanel : StoreNormalPanel<StoreSkinWareItem, SkinWareItemDa
 		{
 			return false;
 		}
-		int num = configDataItemInfo.FunParams.get_Item(0);
-		if (ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(num) == null)
+		int p2 = configDataItemInfo.FunParams.get_Item(0);
+		if (ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(p2) == null)
 		{
 			return false;
 		}
-		return StoreGoldPanel.IsShouldShow(_1);
+		return StoreGoldPanel.IsShouldShow(p1);
 	}
 
-	public static void UpdateRedPoint(int _1 = -1)
+	public static void UpdateRedPoint(int p1 = -1)
 	{
-		FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD(5);
+		FixedStore fixedStore = GameStaticVar.gamePlayer._0024fvD(5);
 		if (fixedStore == null)
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_SKIN, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_STORE_SKIN, 0);
 			return;
 		}
-		foreach (int validSkinStoreItemId in GetValidSkinStoreItemIds())
+		foreach (int item in from fixedStoreItem2 in fixedStore._0024qIb()
+			select fixedStoreItem2._0024sib())
 		{
-			FixedStoreItem fixedStoreItem = fixedStore._0024lib(validSkinStoreItemId);
+			FixedStoreItem fixedStoreItem = fixedStore._0024rIb(item);
 			if (fixedStoreItem == null || string.IsNullOrEmpty(fixedStoreItem.Cfg.NewStateEndTimeStr))
 			{
 				continue;
 			}
 			ConfigDataCharacterSkinInfo characterSkinInfo = GetCharacterSkinInfo(fixedStoreItem);
-			int subTabIndex = characterSkinInfo.SubTabIndex;
-			string text = Singleton<RedPointSystem>.Instance._0024Spb(RedPointSystem.E_UIList.E_MAIN_STORE_SKIN_ITEM, subTabIndex, fixedStoreItem._0024mHb());
-			DateTime result;
-			if (GameStaticVar.gamePlayer._0024dMD(characterSkinInfo.ID))
+			if (characterSkinInfo == null)
 			{
-				Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
+				continue;
+			}
+			int subTabIndex = characterSkinInfo.SubTabIndex;
+			string p2 = Singleton<RedPointSystem>.Instance._0024aqb(RedPointSystem.E_UIList.E_MAIN_STORE_SKIN_ITEM, subTabIndex, fixedStoreItem._0024sib());
+			DateTime result;
+			if (!IsValidSkinGood(fixedStoreItem) || GameStaticVar.gamePlayer._0024fND(characterSkinInfo.ID))
+			{
+				Singleton<RedPointSystem>.Instance._0024WPb(p2, 0);
 			}
 			else if (DateTime.TryParse(fixedStoreItem.Cfg.NewStateEndTimeStr, out result))
 			{
-				int _2;
-				if (_1 >= 0 && characterSkinInfo.SubTabIndex == _1)
+				int p3;
+				if (p1 >= 0 && characterSkinInfo.SubTabIndex == p1)
 				{
-					Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
-					GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_CharacterSkinShop, fixedStoreItem._0024mHb());
-					GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_CharacterSkinShop, fixedStoreItem._0024mHb(), (int)result.Ticks);
+					Singleton<RedPointSystem>.Instance._0024WPb(p2, 0);
+					GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_CharacterSkinShop, fixedStoreItem._0024sib());
+					GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_CharacterSkinShop, fixedStoreItem._0024sib(), (int)result.Ticks);
 				}
-				else if (!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_CharacterSkinShop, fixedStoreItem._0024mHb(), out _2) || _2 != (int)result.Ticks)
+				else if (!GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_CharacterSkinShop, fixedStoreItem._0024sib(), out p3) || p3 != (int)result.Ticks)
 				{
-					Singleton<RedPointSystem>.Instance._0024ppb(text, 1);
+					Singleton<RedPointSystem>.Instance._0024WPb(p2, 1);
 				}
 				else
 				{
-					Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
+					Singleton<RedPointSystem>.Instance._0024WPb(p2, 0);
 				}
 			}
 		}
@@ -173,10 +183,10 @@ public class StoreSkinPanel : StoreNormalPanel<StoreSkinWareItem, SkinWareItemDa
 	{
 		UpdateRedPoint(filterTabId);
 		List<SkinWareItemData> skinItemData = GetSkinItemData(filterTabId);
-		skinItemData.Sort((SkinWareItemData skinWareItemData, SkinWareItemData skinWareItemData2) =>
+		skinItemData.Sort((SkinWareItemData p1, SkinWareItemData p2) =>
 		{
-			bool flag = skinWareItemData.GoldItemDt.sellout || PlayerContext.GamePlayer._0024CMD(skinWareItemData.ItemCfg.ID);
-			bool flag2 = skinWareItemData2.GoldItemDt.sellout || PlayerContext.GamePlayer._0024CMD(skinWareItemData2.ItemCfg.ID);
+			bool flag = p1.GoldItemDt.sellout || PlayerContext.GamePlayer._0024END(p1.ItemCfg.ID);
+			bool flag2 = p2.GoldItemDt.sellout || PlayerContext.GamePlayer._0024END(p2.ItemCfg.ID);
 			if (flag && !flag2)
 			{
 				return 1;
@@ -185,15 +195,15 @@ public class StoreSkinPanel : StoreNormalPanel<StoreSkinWareItem, SkinWareItemDa
 			{
 				return -1;
 			}
-			int num2 = skinWareItemData.GoldItemDt.itemfix.Cfg.UISort - skinWareItemData2.GoldItemDt.itemfix.Cfg.UISort;
+			int num2 = p1.GoldItemDt.itemfix.Cfg.UISort - p2.GoldItemDt.itemfix.Cfg.UISort;
 			if (num2 != 0)
 			{
 				return num2;
 			}
-			double totalSeconds = (skinWareItemData.EndShowTime - skinWareItemData2.EndShowTime).TotalSeconds;
+			double totalSeconds = (p1.EndShowTime - p2.EndShowTime).TotalSeconds;
 			if (totalSeconds == 0.0)
 			{
-				return skinWareItemData.GoldItemDt.storeitemIdx - skinWareItemData2.GoldItemDt.storeitemIdx;
+				return p1.GoldItemDt.storeitemIdx - p2.GoldItemDt.storeitemIdx;
 			}
 			return (totalSeconds > 0.0) ? 1 : (-1);
 		});
@@ -218,67 +228,67 @@ public class StoreSkinPanel : StoreNormalPanel<StoreSkinWareItem, SkinWareItemDa
 
 	private static IEnumerable<int> GetValidSkinStoreItemIds()
 	{
-		FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD(5);
+		FixedStore fixedStore = GameStaticVar.gamePlayer._0024fvD(5);
 		if (fixedStore == null)
 		{
 			return Enumerable.Empty<int>();
 		}
-		return from fixedStoreItem in fixedStore._0024kib().Where(IsValidSkinGood)
-			select fixedStoreItem._0024mHb();
+		return from p1 in fixedStore._0024qIb().Where(IsValidSkinGood)
+			select p1._0024sib();
 	}
 
-	private static ConfigDataCharacterSkinInfo GetCharacterSkinInfo(FixedStoreItem _1)
+	private static ConfigDataCharacterSkinInfo GetCharacterSkinInfo(FixedStoreItem p1)
 	{
-		if (GameStaticVar.gamePlayer._0024duD(5) == null)
+		if (GameStaticVar.gamePlayer._0024fvD(5) == null)
 		{
 			return null;
 		}
 		ConfigDataCharacterSkinInfo result = null;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1._0024MHb().ItemId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1._0024Sib().ItemId);
 		if (configDataItemInfo != null && configDataItemInfo.FunType == ItemFunType.ItemFunType_AddCharacterSkin && configDataItemInfo.FunParams.Count > 0)
 		{
-			int num = configDataItemInfo.FunParams.get_Item(0);
-			result = ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(num);
+			int p2 = configDataItemInfo.FunParams.get_Item(0);
+			result = ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(p2);
 		}
 		return result;
 	}
 
-	private List<SkinWareItemData> GetSkinItemData(int _1 = 0)
+	private List<SkinWareItemData> GetSkinItemData(int p1 = 0)
 	{
 		List<SkinWareItemData> list = new List<SkinWareItemData>();
-		FixedStore fixedStore = PlayerContext.GamePlayer._0024duD(5);
+		FixedStore fixedStore = PlayerContext.GamePlayer._0024fvD(5);
 		if (fixedStore == null)
 		{
 			return list;
 		}
-		DateTime dateTime = PlayerContext.GamePlayer._0024NTd();
+		DateTime p2 = PlayerContext.GamePlayer._0024PUd();
 		int num = 0;
 		foreach (int validSkinStoreItemId in GetValidSkinStoreItemIds())
 		{
-			FixedStoreItem fixedStoreItem = fixedStore._0024lib(validSkinStoreItemId);
+			FixedStoreItem fixedStoreItem = fixedStore._0024rIb(validSkinStoreItemId);
 			ConfigDataCharacterSkinInfo characterSkinInfo = GetCharacterSkinInfo(fixedStoreItem);
-			if (characterSkinInfo != null && characterSkinInfo.SubTabIndex == _1)
+			if (characterSkinInfo != null && characterSkinInfo.SubTabIndex == p1)
 			{
 				list.Add(new SkinWareItemData
 				{
 					GoldItemDt = new GoldWareItemData
 					{
-						currencyType = fixedStoreItem._0024nHb(),
-						info = fixedStoreItem._0024MHb(),
-						price = fixedStoreItem._0024NHb(dateTime),
-						storeitemId = fixedStoreItem._0024mHb(),
+						currencyType = fixedStoreItem._0024tib(),
+						info = fixedStoreItem._0024Sib(),
+						price = fixedStoreItem._0024Tib(p2),
+						storeitemId = fixedStoreItem._0024sib(),
 						storeitemIdx = num++,
-						showrefresh = fixedStoreItem._0024XHb(),
-						refreshTime = fixedStoreItem._0024yHb(),
-						limittimes = fixedStoreItem._0024THb(),
-						maxtimes = fixedStoreItem._0024uHb(),
+						showrefresh = fixedStoreItem._0024DIb(),
+						refreshTime = fixedStoreItem._0024eIb(),
+						limittimes = fixedStoreItem._0024Zib(),
+						maxtimes = fixedStoreItem._0024aIb(),
 						refreshType = fixedStoreItem.RefreshType,
 						resetParam = fixedStoreItem.ResetParam,
 						lockedType = fixedStoreItem.LockType,
-						lockParam1 = fixedStoreItem._0024dib(),
-						lockLevel = fixedStoreItem._0024Dib(),
-						normalprice = fixedStoreItem._0024tHb(),
-						hasdiscount = fixedStoreItem._0024PHb(dateTime),
+						lockParam1 = fixedStoreItem._0024jIb(),
+						lockLevel = fixedStoreItem._0024JIb(),
+						normalprice = fixedStoreItem._0024zib(),
+						hasdiscount = fixedStoreItem._0024Vib(p2),
 						itemfix = fixedStoreItem
 					},
 					ItemCfg = characterSkinInfo,
@@ -289,17 +299,17 @@ public class StoreSkinPanel : StoreNormalPanel<StoreSkinWareItem, SkinWareItemDa
 		return list;
 	}
 
-	public static bool HasAnyValidGoods(int _1 = 0)
+	public static bool HasAnyValidGoods(int p1 = 0)
 	{
-		FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD(5);
+		FixedStore fixedStore = GameStaticVar.gamePlayer._0024fvD(5);
 		if (fixedStore == null)
 		{
 			return false;
 		}
 		foreach (int validSkinStoreItemId in GetValidSkinStoreItemIds())
 		{
-			ConfigDataCharacterSkinInfo characterSkinInfo = GetCharacterSkinInfo(fixedStore._0024lib(validSkinStoreItemId));
-			if (characterSkinInfo != null && characterSkinInfo.SubTabIndex == _1)
+			ConfigDataCharacterSkinInfo characterSkinInfo = GetCharacterSkinInfo(fixedStore._0024rIb(validSkinStoreItemId));
+			if (characterSkinInfo != null && characterSkinInfo.SubTabIndex == p1)
 			{
 				return true;
 			}
@@ -307,7 +317,7 @@ public class StoreSkinPanel : StoreNormalPanel<StoreSkinWareItem, SkinWareItemDa
 		return false;
 	}
 
-	public bool HasValidGoods(int _1, ref string _1)
+	public bool HasValidGoods(int p1, ref string p2)
 	{
 		return false;
 	}

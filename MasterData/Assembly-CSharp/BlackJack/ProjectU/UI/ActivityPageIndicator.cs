@@ -17,11 +17,11 @@ public class ActivityPageIndicator : UIControllerBase
 	[AutoBind("./PointItem", AutoBindAttribute.InitState.NotInit, false)]
 	private CommonUIStateController m_pointItem;
 
-	public void Reset(int _1)
+	public void Reset(int p1)
 	{
 		m_pointCtrls.Clear();
 		int childCount = root.transform.childCount;
-		int num = _1 - childCount;
+		int num = p1 - childCount;
 		if (num > 0)
 		{
 			for (int i = 0; i < num; i++)
@@ -45,18 +45,18 @@ public class ActivityPageIndicator : UIControllerBase
 		}
 	}
 
-	public void SetOn(int _1)
+	public void SetOn(int p1)
 	{
-		if (m_pointCtrls.Count <= _1)
+		if (m_pointCtrls.Count <= p1)
 		{
 			return;
 		}
 		foreach (CommonUIStateController pointCtrl in m_pointCtrls)
 		{
-			pointCtrl.SetToUIStateExtra("Unselect", true);
+			pointCtrl.SetToUIStateExtra("Unselect", p2: true);
 		}
-		m_pointCtrls.get_Item(_1).SetToUIStateExtra("Select", true);
-		m_oldIndex = _1;
+		m_pointCtrls.get_Item(p1).SetToUIStateExtra("Select", p2: true);
+		m_oldIndex = p1;
 	}
 
 	public void RefreshState()

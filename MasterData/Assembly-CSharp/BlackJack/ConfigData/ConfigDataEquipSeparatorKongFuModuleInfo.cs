@@ -86,28 +86,28 @@ public sealed class ConfigDataEquipSeparatorKongFuModuleInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
-	public static Dictionary<int, ConfigDataEquipSeparatorKongFuSetupInfo> GetGroupInfoForInit(int _1)
+	public static Dictionary<int, ConfigDataEquipSeparatorKongFuSetupInfo> GetGroupInfoForInit(int p1)
 	{
 		Dictionary<int, ConfigDataEquipSeparatorKongFuSetupInfo> value = null;
-		if (!s_kongFuGroups.TryGetValue(_1, out value))
+		if (!s_kongFuGroups.TryGetValue(p1, out value))
 		{
 			value = new Dictionary<int, ConfigDataEquipSeparatorKongFuSetupInfo>();
-			s_kongFuGroups.set_Item(_1, value);
+			s_kongFuGroups.set_Item(p1, value);
 		}
 		return value;
 	}
 
-	public static ConfigDataEquipSeparatorKongFuSetupInfo GetKongFuSetup(int _1, int _1)
+	public static ConfigDataEquipSeparatorKongFuSetupInfo GetKongFuSetup(int p1, int p2)
 	{
 		Dictionary<int, ConfigDataEquipSeparatorKongFuSetupInfo> value = null;
-		if (!s_kongFuGroups.TryGetValue(_1, out value))
+		if (!s_kongFuGroups.TryGetValue(p1, out value))
 		{
 			return null;
 		}
 		ConfigDataEquipSeparatorKongFuSetupInfo value2 = null;
-		if (!value.TryGetValue(_1, out value2))
+		if (!value.TryGetValue(p2, out value2))
 		{
 			return null;
 		}
@@ -125,14 +125,14 @@ public sealed class ConfigDataEquipSeparatorKongFuModuleInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataEquipSeparatorKongFuModuleInfo(ConfigDataEquipSeparatorKongFuModuleInfo _1)
+	public ConfigDataEquipSeparatorKongFuModuleInfo(ConfigDataEquipSeparatorKongFuModuleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		KongFuGroupId_ = _1.KongFuGroupId_;
-		CharacterIds_ = _1.CharacterIds_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		KongFuGroupId_ = p1.KongFuGroupId_;
+		CharacterIds_ = p1.CharacterIds_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -142,39 +142,39 @@ public sealed class ConfigDataEquipSeparatorKongFuModuleInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataEquipSeparatorKongFuModuleInfo);
+		return Equals(p1 as ConfigDataEquipSeparatorKongFuModuleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataEquipSeparatorKongFuModuleInfo _1)
+	public bool Equals(ConfigDataEquipSeparatorKongFuModuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (KongFuGroupId != _1.KongFuGroupId)
+		if (KongFuGroupId != p1.KongFuGroupId)
 		{
 			return false;
 		}
-		if (!CharacterIds_.Equals(_1.CharacterIds_))
+		if (!CharacterIds_.Equals(p1.CharacterIds_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -208,27 +208,27 @@ public sealed class ConfigDataEquipSeparatorKongFuModuleInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (KongFuGroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(KongFuGroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(KongFuGroupId);
 		}
-		CharacterIds_.WriteTo(_1, _repeated_CharacterIds_codec);
+		CharacterIds_.WriteTo(p1, _repeated_CharacterIds_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -257,24 +257,24 @@ public sealed class ConfigDataEquipSeparatorKongFuModuleInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataEquipSeparatorKongFuModuleInfo _1)
+	public void MergeFrom(ConfigDataEquipSeparatorKongFuModuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.KongFuGroupId != 0)
+		if (p1.KongFuGroupId != 0)
 		{
-			KongFuGroupId = _1.KongFuGroupId;
+			KongFuGroupId = p1.KongFuGroupId;
 		}
 		if (CharacterIds_ == CommonFields.DefaultInts)
 		{
 			CharacterIds_ = CommonFields.TempInts;
-			CharacterIds_.Add(_1.CharacterIds_);
+			CharacterIds_.Add(p1.CharacterIds_);
 			if (CharacterIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -286,38 +286,38 @@ public sealed class ConfigDataEquipSeparatorKongFuModuleInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			CharacterIds_.Add(_1.CharacterIds_);
+			CharacterIds_.Add(p1.CharacterIds_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				KongFuGroupId = _1.ReadInt32();
+				KongFuGroupId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (CharacterIds_ == CommonFields.DefaultInts)
 				{
 					CharacterIds_ = CommonFields.TempInts;
-					CharacterIds_.AddEntriesFrom(_1, _repeated_CharacterIds_codec);
+					CharacterIds_.AddEntriesFrom(p1, _repeated_CharacterIds_codec);
 					if (CharacterIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -329,11 +329,11 @@ public sealed class ConfigDataEquipSeparatorKongFuModuleInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					CharacterIds_.AddEntriesFrom(_1, _repeated_CharacterIds_codec);
+					CharacterIds_.AddEntriesFrom(p1, _repeated_CharacterIds_codec);
 				}
 				break;
 			case 42u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -22,7 +22,7 @@ public class LoopEffectProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		int num = actionProcessLoopEffect.m_srcActor._0024AFC();
+		int p = actionProcessLoopEffect.m_srcActor._0024wgC();
 		if (actionProcessLoopEffect.m_isAdd)
 		{
 			if (actionProcessLoopEffect.m_tgtActor == null)
@@ -31,9 +31,9 @@ public class LoopEffectProcessClip : ActionProcessClip
 				End();
 				return;
 			}
-			int num2 = actionProcessLoopEffect.m_tgtActor._0024AFC();
-			BattleSceneActor sceneActor = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneActor>(num);
-			SceneActorBase sceneActor2 = BattleSceneActorManager.Instance.GetSceneActor<SceneActorBase>(num2);
+			int p2 = actionProcessLoopEffect.m_tgtActor._0024wgC();
+			BattleSceneActor sceneActor = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneActor>(p);
+			SceneActorBase sceneActor2 = BattleSceneActorManager.Instance.GetSceneActor<SceneActorBase>(p2);
 			if (sceneActor == null || sceneActor2 == null)
 			{
 				Debug.LogError("srcActor or tgtActor is null");
@@ -41,39 +41,39 @@ public class LoopEffectProcessClip : ActionProcessClip
 				return;
 			}
 			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(actionProcessLoopEffect.m_bufId);
-			int num3 = ChainId;
+			int num = ChainId;
 			if (configDataActorBufInfo != null && configDataActorBufInfo.ChainEffect > 0)
 			{
-				num3 = configDataActorBufInfo.ChainEffect;
+				num = configDataActorBufInfo.ChainEffect;
 			}
-			ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(num3);
+			ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(num);
 			if (configDataCharacterEffectInfo == null)
 			{
-				Debug.LogError($"config {num3} is null");
+				Debug.LogError($"config {num} is null");
 				End();
 				return;
 			}
-			Vector3 to = ((sceneActor2.BoneBinder == null) ? sceneActor2.transform.position : sceneActor2.BoneBinder._0024Jub(configDataCharacterEffectInfo.CharacterSocketType).position);
-			BattleLineData battleLineData = new BattleLineData
+			Vector3 to = ((sceneActor2.BoneBinder == null) ? sceneActor2.transform.position : sceneActor2.BoneBinder._0024rUb(configDataCharacterEffectInfo.CharacterSocketType).position);
+			BattleLineData p3 = new BattleLineData
 			{
 				m_fromId = sceneActor.ActorId,
-				m_from = sceneActor.BoneBinder._0024Jub(configDataCharacterEffectInfo.CharacterSocketType).position,
+				m_from = sceneActor.BoneBinder._0024rUb(configDataCharacterEffectInfo.CharacterSocketType).position,
 				m_toId = sceneActor2.ActorId,
 				m_to = to,
 				m_effectId = ChainId
 			};
 			GameObject resource = Singleton<LoaderManager>.Instance.GetResource<GameObject>(configDataCharacterEffectInfo.ResPath);
-			Singleton<BattleSceneEffectManager>.Instance.PlayChainEffect(resource.transform, battleLineData, sceneActor.ActorId, MapType.E_MAIN, null, BufInstanceId(num, actionProcessLoopEffect.m_bufInstanceId));
+			Singleton<BattleSceneEffectManager>.Instance.PlayChainEffect(resource.transform, p3, sceneActor.ActorId, MapType.E_MAIN, null, BufInstanceId(p, actionProcessLoopEffect.m_bufInstanceId));
 		}
 		else
 		{
-			Singleton<BattleSceneEffectManager>.Instance.RemoveEffect(BufInstanceId(num, actionProcessLoopEffect.m_bufInstanceId));
+			Singleton<BattleSceneEffectManager>.Instance.RemoveEffect(BufInstanceId(p, actionProcessLoopEffect.m_bufInstanceId));
 		}
 		End();
 	}
 
-	private int BufInstanceId(int _1, int _1)
+	private int BufInstanceId(int p1, int p2)
 	{
-		return _1 * 10000 + _1;
+		return p1 * 10000 + p2;
 	}
 }

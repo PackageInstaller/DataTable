@@ -78,13 +78,13 @@ public sealed class PushInfoInitReq : IMessage<PushInfoInitReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public PushInfoInitReq(PushInfoInitReq _1)
+	public PushInfoInitReq(PushInfoInitReq p1)
 		: this()
 	{
-		DeviceType_ = _1.DeviceType_;
-		ChannelId_ = _1.ChannelId_;
-		Token_ = _1.Token_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		DeviceType_ = p1.DeviceType_;
+		ChannelId_ = p1.ChannelId_;
+		Token_ = p1.Token_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class PushInfoInitReq : IMessage<PushInfoInitReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PushInfoInitReq);
+		return Equals(p1 as PushInfoInitReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PushInfoInitReq _1)
+	public bool Equals(PushInfoInitReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (DeviceType != _1.DeviceType)
+		if (DeviceType != p1.DeviceType)
 		{
 			return false;
 		}
-		if (ChannelId != _1.ChannelId)
+		if (ChannelId != p1.ChannelId)
 		{
 			return false;
 		}
-		if (Token != _1.Token)
+		if (Token != p1.Token)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class PushInfoInitReq : IMessage<PushInfoInitReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (DeviceType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(DeviceType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(DeviceType);
 		}
 		if (ChannelId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(ChannelId);
+			p1.WriteRawTag(18);
+			p1.WriteString(ChannelId);
 		}
 		if (Token.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Token);
+			p1.WriteRawTag(26);
+			p1.WriteString(Token);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class PushInfoInitReq : IMessage<PushInfoInitReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PushInfoInitReq _1)
+	public void MergeFrom(PushInfoInitReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.DeviceType != 0)
+			if (p1.DeviceType != 0)
 			{
-				DeviceType = _1.DeviceType;
+				DeviceType = p1.DeviceType;
 			}
-			if (_1.ChannelId.Length != 0)
+			if (p1.ChannelId.Length != 0)
 			{
-				ChannelId = _1.ChannelId;
+				ChannelId = p1.ChannelId;
 			}
-			if (_1.Token.Length != 0)
+			if (p1.Token.Length != 0)
 			{
-				Token = _1.Token;
+				Token = p1.Token;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				DeviceType = _1.ReadInt32();
+				DeviceType = p1.ReadInt32();
 				break;
 			case 18u:
-				ChannelId = _1.ReadString();
+				ChannelId = p1.ReadString();
 				break;
 			case 26u:
-				Token = _1.ReadString();
+				Token = p1.ReadString();
 				break;
 			}
 		}

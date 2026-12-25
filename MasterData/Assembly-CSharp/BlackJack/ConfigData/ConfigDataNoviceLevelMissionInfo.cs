@@ -83,9 +83,9 @@ public sealed class ConfigDataNoviceLevelMissionInfo : IMessage<ConfigDataNovice
 	[DebuggerNonUserCode]
 	public RepeatedField<int> RecommendedGift => RecommendedGift_;
 
-	public static void SetMinLevelRequire(int _1)
+	public static void SetMinLevelRequire(int p1)
 	{
-		m_minLevelRequire = _1;
+		m_minLevelRequire = p1;
 	}
 
 	public static int GetMinLevelRequire()
@@ -94,18 +94,18 @@ public sealed class ConfigDataNoviceLevelMissionInfo : IMessage<ConfigDataNovice
 		return m_minLevelRequire;
 	}
 
-	public static void AddMission2Level(int _1, int _1)
+	public static void AddMission2Level(int p1, int p2)
 	{
-		if (!m_mission2Level.ContainsKey(_1))
+		if (!m_mission2Level.ContainsKey(p1))
 		{
-			m_mission2Level.Add(_1, _1);
+			m_mission2Level.Add(p1, p2);
 		}
 	}
 
-	public static int GetLevelByMissionId(int _1)
+	public static int GetLevelByMissionId(int p1)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataNoviceLevelMissionInfo();
-		if (!m_mission2Level.TryGetValue(_1, out var value))
+		if (!m_mission2Level.TryGetValue(p1, out var value))
 		{
 			return int.MaxValue;
 		}
@@ -118,14 +118,14 @@ public sealed class ConfigDataNoviceLevelMissionInfo : IMessage<ConfigDataNovice
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataNoviceLevelMissionInfo(ConfigDataNoviceLevelMissionInfo _1)
+	public ConfigDataNoviceLevelMissionInfo(ConfigDataNoviceLevelMissionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		AcceptQuest_ = _1.AcceptQuest_.Clone();
-		FreeGift_ = _1.FreeGift_;
-		RecommendedGift_ = _1.RecommendedGift_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		AcceptQuest_ = p1.AcceptQuest_.Clone();
+		FreeGift_ = p1.FreeGift_;
+		RecommendedGift_ = p1.RecommendedGift_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -135,39 +135,39 @@ public sealed class ConfigDataNoviceLevelMissionInfo : IMessage<ConfigDataNovice
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataNoviceLevelMissionInfo);
+		return Equals(p1 as ConfigDataNoviceLevelMissionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataNoviceLevelMissionInfo _1)
+	public bool Equals(ConfigDataNoviceLevelMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!AcceptQuest_.Equals(_1.AcceptQuest_))
+		if (!AcceptQuest_.Equals(p1.AcceptQuest_))
 		{
 			return false;
 		}
-		if (FreeGift != _1.FreeGift)
+		if (FreeGift != p1.FreeGift)
 		{
 			return false;
 		}
-		if (!RecommendedGift_.Equals(_1.RecommendedGift_))
+		if (!RecommendedGift_.Equals(p1.RecommendedGift_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -198,23 +198,23 @@ public sealed class ConfigDataNoviceLevelMissionInfo : IMessage<ConfigDataNovice
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		AcceptQuest_.WriteTo(_1, _repeated_AcceptQuest_codec);
+		AcceptQuest_.WriteTo(p1, _repeated_AcceptQuest_codec);
 		if (FreeGift != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FreeGift);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FreeGift);
 		}
-		RecommendedGift_.WriteTo(_1, _repeated_RecommendedGift_codec);
+		RecommendedGift_.WriteTo(p1, _repeated_RecommendedGift_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -240,20 +240,20 @@ public sealed class ConfigDataNoviceLevelMissionInfo : IMessage<ConfigDataNovice
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataNoviceLevelMissionInfo _1)
+	public void MergeFrom(ConfigDataNoviceLevelMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (AcceptQuest_ == CommonFields.DefaultInts)
 		{
 			AcceptQuest_ = CommonFields.TempInts;
-			AcceptQuest_.Add(_1.AcceptQuest_);
+			AcceptQuest_.Add(p1.AcceptQuest_);
 			if (AcceptQuest_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -265,16 +265,16 @@ public sealed class ConfigDataNoviceLevelMissionInfo : IMessage<ConfigDataNovice
 		}
 		else
 		{
-			AcceptQuest_.Add(_1.AcceptQuest_);
+			AcceptQuest_.Add(p1.AcceptQuest_);
 		}
-		if (_1.FreeGift != 0)
+		if (p1.FreeGift != 0)
 		{
-			FreeGift = _1.FreeGift;
+			FreeGift = p1.FreeGift;
 		}
 		if (RecommendedGift_ == CommonFields.DefaultInts)
 		{
 			RecommendedGift_ = CommonFields.TempInts;
-			RecommendedGift_.Add(_1.RecommendedGift_);
+			RecommendedGift_.Add(p1.RecommendedGift_);
 			if (RecommendedGift_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -286,31 +286,31 @@ public sealed class ConfigDataNoviceLevelMissionInfo : IMessage<ConfigDataNovice
 		}
 		else
 		{
-			RecommendedGift_.Add(_1.RecommendedGift_);
+			RecommendedGift_.Add(p1.RecommendedGift_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (AcceptQuest_ == CommonFields.DefaultInts)
 				{
 					AcceptQuest_ = CommonFields.TempInts;
-					AcceptQuest_.AddEntriesFrom(_1, _repeated_AcceptQuest_codec);
+					AcceptQuest_.AddEntriesFrom(p1, _repeated_AcceptQuest_codec);
 					if (AcceptQuest_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -322,18 +322,18 @@ public sealed class ConfigDataNoviceLevelMissionInfo : IMessage<ConfigDataNovice
 				}
 				else
 				{
-					AcceptQuest_.AddEntriesFrom(_1, _repeated_AcceptQuest_codec);
+					AcceptQuest_.AddEntriesFrom(p1, _repeated_AcceptQuest_codec);
 				}
 				break;
 			case 32u:
-				FreeGift = _1.ReadInt32();
+				FreeGift = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (RecommendedGift_ == CommonFields.DefaultInts)
 				{
 					RecommendedGift_ = CommonFields.TempInts;
-					RecommendedGift_.AddEntriesFrom(_1, _repeated_RecommendedGift_codec);
+					RecommendedGift_.AddEntriesFrom(p1, _repeated_RecommendedGift_codec);
 					if (RecommendedGift_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -345,7 +345,7 @@ public sealed class ConfigDataNoviceLevelMissionInfo : IMessage<ConfigDataNovice
 				}
 				else
 				{
-					RecommendedGift_.AddEntriesFrom(_1, _repeated_RecommendedGift_codec);
+					RecommendedGift_.AddEntriesFrom(p1, _repeated_RecommendedGift_codec);
 				}
 				break;
 			}

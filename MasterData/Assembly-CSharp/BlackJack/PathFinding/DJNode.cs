@@ -8,18 +8,18 @@ public class DJNode
 
 	public List<DJLink> m_links;
 
-	public DJNode(int _1, List<DJLink> _1 = null)
+	public DJNode(int p1, List<DJLink> p2 = null)
 	{
-		m_id = _1;
-		m_links = _1;
+		m_id = p1;
+		m_links = p2;
 	}
 
-	public void AddLink(DJLink _1)
+	public void AddLink(DJLink p1)
 	{
 		if (m_links == null)
 		{
 			m_links = new List<DJLink>();
 		}
-		m_links.Add(_1);
+		m_links.Add(p1);
 	}
 }

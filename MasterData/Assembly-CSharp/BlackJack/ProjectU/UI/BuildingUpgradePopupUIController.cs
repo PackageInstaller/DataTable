@@ -61,56 +61,56 @@ public class BuildingUpgradePopupUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public UIProcess CreateUIProcess(string _1)
+	public UIProcess CreateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, p1);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void RefreshTime(HomeBuildingType _1)
+	public void RefreshTime(HomeBuildingType p1)
 	{
-		TimeSpan timeSpan = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(_1).LevelUpEndTime - GameStaticVar.gamePlayer._0024NTd();
-		m_remainingTimeText.text = UIUtility.TimeSpanToStringHMS(timeSpan);
+		TimeSpan p2 = GameStaticVar.gamePlayer._0024bce<HomeBuilding>(p1).LevelUpEndTime - GameStaticVar.gamePlayer._0024PUd();
+		m_remainingTimeText.text = UIUtility.TimeSpanToStringHMS(p2);
 	}
 
-	public void UpdateView(ConfigDataHomeBuildingInfo _1, ConfigDataHomeBuildingLevelInfo _1, HomeBuildingType _1, UIIntent _1)
+	public void UpdateView(ConfigDataHomeBuildingInfo p1, ConfigDataHomeBuildingLevelInfo p2, HomeBuildingType p3, UIIntent p4)
 	{
-		m_titleText.text = _1.BuildingName;
-		m_buildingDesc.text = ConfigDataUtils._0024MGb(_1.BuildingDescStrKey);
-		m_buildingLevelDesc.text = ConfigDataUtils._0024MGb(_1.BuildingLevelFuncDescStrKey);
-		m_bgImage.sprite = AssetUtility.GetSprite(_1.MainPageBuildingIconPath);
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(_1);
-		ChangeState(homeBuilding, _1);
+		m_titleText.text = p1.BuildingName;
+		m_buildingDesc.text = ConfigDataUtils._0024Shb(p1.BuildingDescStrKey);
+		m_buildingLevelDesc.text = ConfigDataUtils._0024Shb(p2.BuildingLevelFuncDescStrKey);
+		m_bgImage.sprite = AssetUtility.GetSprite(p2.MainPageBuildingIconPath);
+		HomeBuilding p5 = GameStaticVar.gamePlayer._0024bce<HomeBuilding>(p3);
+		ChangeState(p5, p2);
 	}
 
-	public void ChangeState(HomeBuilding _1, ConfigDataHomeBuildingLevelInfo _1)
+	public void ChangeState(HomeBuilding p1, ConfigDataHomeBuildingLevelInfo p2)
 	{
-		m_buildingInterface = _1;
-		string text;
-		string text2;
-		if (m_buildingInterface.IsInLevelUp() && !m_buildingInterface.IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024NTd()))
+		m_buildingInterface = p1;
+		string p3;
+		string p4;
+		if (m_buildingInterface.IsInLevelUp() && !m_buildingInterface.IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024PUd()))
 		{
-			text = "Upgrading";
-			text2 = "TimeRemain";
+			p3 = "Upgrading";
+			p4 = "TimeRemain";
 		}
-		else if (m_buildingInterface.IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024NTd()))
+		else if (m_buildingInterface.IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024PUd()))
 		{
 			Debug.Log("BuildingUpgradePopUpUIController :: UpgradeCompleted");
-			text = "None";
-			text2 = "Compelete";
+			p3 = "None";
+			p4 = "Compelete";
 		}
 		else
 		{
-			text = ((!HomeUpgradeUtility.IsNeedMaterialSufficient(_1.Materials, out var _)) ? "None" : "AvailavleUpdate");
-			text2 = "Upgrade";
+			p3 = ((!HomeUpgradeUtility.IsNeedMaterialSufficient(p2.Materials, out var _)) ? "None" : "AvailavleUpdate");
+			p4 = "Upgrade";
 		}
 		if (m_buildingInterface.IsBuildingLevelMax())
 		{
-			text = "None";
-			text2 = "FullLevel";
+			p3 = "None";
+			p4 = "FullLevel";
 		}
-		m_avaliableUpdateGroup.SetToUIStateExtra(text, false, false);
-		m_bottomSection.SetToUIStateExtra(text2, false, false);
+		m_avaliableUpdateGroup.SetToUIStateExtra(p3, p2: false, p3: false);
+		m_bottomSection.SetToUIStateExtra(p4, p2: false, p3: false);
 	}
 
 	public override void Clear()

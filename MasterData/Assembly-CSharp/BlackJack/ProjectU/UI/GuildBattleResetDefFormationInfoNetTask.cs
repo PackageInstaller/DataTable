@@ -9,10 +9,10 @@ public class GuildBattleResetDefFormationInfoNetTask : NetWorkTaskBase
 
 	private bool m_isManage;
 
-	public GuildBattleResetDefFormationInfoNetTask(int _1, bool _1)
+	public GuildBattleResetDefFormationInfoNetTask(int p1, bool p2)
 	{
-		m_index = _1;
-		m_isManage = _1;
+		m_index = p1;
+		m_isManage = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -43,9 +43,9 @@ public class GuildBattleResetDefFormationInfoNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	private void OnRestAck(int _1, int _1)
+	private void OnRestAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 }

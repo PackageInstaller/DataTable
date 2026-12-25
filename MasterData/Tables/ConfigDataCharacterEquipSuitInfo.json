@@ -7794,6 +7794,86 @@
     "Section": 12
   },
   {
+    "ID": 30203401,
+    "Section": 4,
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMaxMult_S",
+        "Value": 1000
+      }
+    ],
+    "NameStrKey": "ST:75049",
+    "DescStrKey": "ST:75052"
+  },
+  {
+    "ID": 30203402,
+    "Section": 7,
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBaseMult_S",
+        "Value": 1000
+      },
+      {
+        "Id": "PropertiesId_MagicDefendBaseMult_S",
+        "Value": 1000
+      }
+    ],
+    "NameStrKey": "ST:75050",
+    "DescStrKey": "ST:75053"
+  },
+  {
+    "ID": 30203403,
+    "Section": 10,
+    "ActorBuffId": 751200030,
+    "BattlePower": 300,
+    "NameStrKey": "ST:75051",
+    "DescStrKey": "ST:75054"
+  },
+  {
+    "ID": 30203404,
+    "Section": 12
+  },
+  {
+    "ID": 30203601,
+    "Section": 4,
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMaxMult_S",
+        "Value": 1000
+      }
+    ],
+    "NameStrKey": "ST:75049",
+    "DescStrKey": "ST:75052"
+  },
+  {
+    "ID": 30203602,
+    "Section": 7,
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBaseMult_S",
+        "Value": 1000
+      },
+      {
+        "Id": "PropertiesId_MagicDefendBaseMult_S",
+        "Value": 1000
+      }
+    ],
+    "NameStrKey": "ST:75050",
+    "DescStrKey": "ST:75053"
+  },
+  {
+    "ID": 30203603,
+    "Section": 10,
+    "ActorBuffId": 751200070,
+    "BattlePower": 300,
+    "NameStrKey": "ST:75051",
+    "DescStrKey": "ST:75055"
+  },
+  {
+    "ID": 30203604,
+    "Section": 12
+  },
+  {
     "ID": 30250001,
     "Section": 4,
     "Properties": [

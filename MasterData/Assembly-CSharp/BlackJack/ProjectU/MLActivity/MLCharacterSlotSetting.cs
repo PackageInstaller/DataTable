@@ -49,17 +49,17 @@ public class MLCharacterSlotSetting : MonoBehaviour
 		if (!string.IsNullOrEmpty(IdleAnimation))
 		{
 			mCharacterShow.AniPlayer.MaintainAnimation = IdleAnimation;
-			mCharacterShow.AniPlayer._0024lNb();
+			mCharacterShow.AniPlayer._0024rob();
 		}
 	}
 
-	public MLCharacter GetClickChr(Transform _1)
+	public MLCharacter GetClickChr(Transform p1)
 	{
 		if (mCharacterShow.GetShowCharObj == null)
 		{
 			return null;
 		}
-		if (transform == mCharacterShow.GetShowCharObj.transform || _1.IsChildOf(mCharacterShow.GetShowCharObj.transform))
+		if (transform == mCharacterShow.GetShowCharObj.transform || p1.IsChildOf(mCharacterShow.GetShowCharObj.transform))
 		{
 			return mCharacterShow;
 		}
@@ -83,7 +83,7 @@ public class MLCharacterSlotSetting : MonoBehaviour
 	{
 		if (!string.IsNullOrEmpty(UnLockAnimation))
 		{
-			mCharacterShow.AniPlayer._0024kNb(UnLockAnimation);
+			mCharacterShow.AniPlayer._0024qob(UnLockAnimation);
 		}
 	}
 

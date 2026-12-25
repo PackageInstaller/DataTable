@@ -112,15 +112,15 @@ public sealed class ConfigDataArenaRankRewardInfo : IMessage<ConfigDataArenaRank
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataArenaRankRewardInfo(ConfigDataArenaRankRewardInfo _1)
+	public ConfigDataArenaRankRewardInfo(ConfigDataArenaRankRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		HighRank_ = _1.HighRank_;
-		LowRank_ = _1.LowRank_;
-		MailTemplateId_ = _1.MailTemplateId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		HighRank_ = p1.HighRank_;
+		LowRank_ = p1.LowRank_;
+		MailTemplateId_ = p1.MailTemplateId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataArenaRankRewardInfo : IMessage<ConfigDataArenaRank
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataArenaRankRewardInfo);
+		return Equals(p1 as ConfigDataArenaRankRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataArenaRankRewardInfo _1)
+	public bool Equals(ConfigDataArenaRankRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (HighRank != _1.HighRank)
+		if (HighRank != p1.HighRank)
 		{
 			return false;
 		}
-		if (LowRank != _1.LowRank)
+		if (LowRank != p1.LowRank)
 		{
 			return false;
 		}
-		if (MailTemplateId != _1.MailTemplateId)
+		if (MailTemplateId != p1.MailTemplateId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataArenaRankRewardInfo : IMessage<ConfigDataArenaRank
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (HighRank != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(HighRank);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(HighRank);
 		}
 		if (LowRank != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(LowRank);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(LowRank);
 		}
 		if (MailTemplateId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MailTemplateId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MailTemplateId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataArenaRankRewardInfo : IMessage<ConfigDataArenaRank
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataArenaRankRewardInfo _1)
+	public void MergeFrom(ConfigDataArenaRankRewardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.HighRank != 0)
+			if (p1.HighRank != 0)
 			{
-				HighRank = _1.HighRank;
+				HighRank = p1.HighRank;
 			}
-			if (_1.LowRank != 0)
+			if (p1.LowRank != 0)
 			{
-				LowRank = _1.LowRank;
+				LowRank = p1.LowRank;
 			}
-			if (_1.MailTemplateId != 0)
+			if (p1.MailTemplateId != 0)
 			{
-				MailTemplateId = _1.MailTemplateId;
+				MailTemplateId = p1.MailTemplateId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				HighRank = _1.ReadInt32();
+				HighRank = p1.ReadInt32();
 				break;
 			case 40u:
-				LowRank = _1.ReadInt32();
+				LowRank = p1.ReadInt32();
 				break;
 			case 48u:
-				MailTemplateId = _1.ReadInt32();
+				MailTemplateId = p1.ReadInt32();
 				break;
 			}
 		}

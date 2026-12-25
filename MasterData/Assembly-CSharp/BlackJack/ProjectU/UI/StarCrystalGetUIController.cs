@@ -23,18 +23,18 @@ public sealed class StarCrystalGetUIController : UIControllerBase
 	[AutoBind("./Detail/TipGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_goItemRoot;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(StarCrystalSlotType _1)
+	public void UpdateView(StarCrystalSlotType p1)
 	{
 		m_itemList.ClearItem();
-		List<ConfigDataItemInfo> _2 = new List<ConfigDataItemInfo>();
-		StarCrystalUtils.GetStarCrystalItemCfgs(ref _2, _1);
-		foreach (ConfigDataItemInfo item in _2)
+		List<ConfigDataItemInfo> p2 = new List<ConfigDataItemInfo>();
+		StarCrystalUtils.GetStarCrystalItemCfgs(ref p2, p1);
+		foreach (ConfigDataItemInfo item in p2)
 		{
 			m_itemList.CreateItem().ShowItem(item);
 		}

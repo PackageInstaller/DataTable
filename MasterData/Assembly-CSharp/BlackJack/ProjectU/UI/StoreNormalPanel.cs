@@ -40,28 +40,28 @@ public class StoreNormalPanel<T, D> : UIControllerBase where T : StoreItem<D>
 
 	public ProjectUPlayerContext PlayerContext => GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 
-	public void Create(GameObject _1, GameObject _1, GameObject _1, GameObject _1, GameObject _1, int _1, int _1 = 32, Action<GameObject, bool> _1 = null)
+	public void Create(GameObject p1, GameObject p2, GameObject p3, GameObject p4, GameObject p5, int p6, int p7 = 32, Action<GameObject, bool> p8 = null)
 	{
-		m_iItemColumnCount = _1;
-		m_ItemShelvesRoot = _1;
-		m_ItemShelvesProtype = _1;
-		m_ItemRoot = _1;
-		m_ItemProtype = _1;
-		m_ItemList.Create(_1, m_ItemRoot.transform, m_ItemProtype, _1, _1: false, _1);
-		if (_1 != null)
+		m_iItemColumnCount = p6;
+		m_ItemShelvesRoot = p1;
+		m_ItemShelvesProtype = p2;
+		m_ItemRoot = p4;
+		m_ItemProtype = p5;
+		m_ItemList.Create(p3, m_ItemRoot.transform, m_ItemProtype, p7, p5: false, p8);
+		if (p1 != null)
 		{
-			m_ItemShelvesList.Create(_1, _1.transform, _1, _1 / _1 + 1);
+			m_ItemShelvesList.Create(p1, p1.transform, p2, p7 / p6 + 1);
 		}
 	}
 
-	public void CreateeGeer(Animator[] _1, ScrollRect _1)
+	public void CreateeGeer(Animator[] p1, ScrollRect p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			m_grigtweenAnimators.Clear();
-			for (int i = 0; i < _1.Length; i++)
+			for (int i = 0; i < p1.Length; i++)
 			{
-				m_grigtweenAnimators.Add(_1[i]);
+				m_grigtweenAnimators.Add(p1[i]);
 			}
 			if (m_contentscrollrc != null)
 			{
@@ -69,24 +69,24 @@ public class StoreNormalPanel<T, D> : UIControllerBase where T : StoreItem<D>
 			}
 			m_contentscrollrc = new ScrollDragByScrollRc
 			{
-				mRc = _1
+				mRc = p2
 			};
 			if (m_contentscrollrc != null)
 			{
 				m_contentscrollrc.evt.AddListener(OnScroll);
 			}
-			EnableWheel(false);
+			EnableWheel(p1: false);
 		}
 	}
 
-	public void CreateeGeer(Animator[] _1, LoopScrollRect _1)
+	public void CreateeGeer(Animator[] p1, LoopScrollRect p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			m_grigtweenAnimators.Clear();
-			for (int i = 0; i < _1.Length; i++)
+			for (int i = 0; i < p1.Length; i++)
 			{
-				m_grigtweenAnimators.Add(_1[i]);
+				m_grigtweenAnimators.Add(p1[i]);
 			}
 			if (m_contentscrollrc != null)
 			{
@@ -94,13 +94,13 @@ public class StoreNormalPanel<T, D> : UIControllerBase where T : StoreItem<D>
 			}
 			m_contentscrollrc = new ScrollDragByLoopScrollRc
 			{
-				mRc = _1
+				mRc = p2
 			};
 			if (m_contentscrollrc != null)
 			{
 				m_contentscrollrc.evt.AddListener(OnScroll);
 			}
-			EnableWheel(false);
+			EnableWheel(p1: false);
 		}
 	}
 
@@ -112,13 +112,13 @@ public class StoreNormalPanel<T, D> : UIControllerBase where T : StoreItem<D>
 		}
 	}
 
-	public void OnScroll(Vector2 _1)
+	public void OnScroll(Vector2 p1)
 	{
-		EnableWheel(_1: true, m_contentscrollrc.velocity.y);
+		EnableWheel(p1: true, m_contentscrollrc.velocity.y);
 		m_fgrigTimeScroll = 0.2f;
 	}
 
-	public virtual void SelectGoods(int _1)
+	public virtual void SelectGoods(int p1)
 	{
 	}
 
@@ -126,23 +126,23 @@ public class StoreNormalPanel<T, D> : UIControllerBase where T : StoreItem<D>
 	{
 	}
 
-	public void FillContent(List<D> _1)
+	public void FillContent(List<D> p1)
 	{
 		m_ItemList.ClearItem();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			m_ItemList.CreateItem().FillItem(_1.get_Item(i));
+			m_ItemList.CreateItem().FillItem(p1.get_Item(i));
 		}
-		FillShelve(_1.Count);
+		FillShelve(p1.Count);
 	}
 
-	public void FillShelve(int _1)
+	public void FillShelve(int p1)
 	{
 		m_ItemShelvesList.ClearItem();
 		int num = 0;
 		if (m_ItemShelvesRoot != null && m_iItemColumnCount > 0)
 		{
-			num = (int)Math.Ceiling((float)_1 / (float)m_iItemColumnCount);
+			num = (int)Math.Ceiling((float)p1 / (float)m_iItemColumnCount);
 		}
 		for (int i = 0; i < num; i++)
 		{
@@ -150,7 +150,7 @@ public class StoreNormalPanel<T, D> : UIControllerBase where T : StoreItem<D>
 		}
 	}
 
-	public void EnableWheel(bool _1, float _1 = 0f)
+	public void EnableWheel(bool p1, float p2 = 0f)
 	{
 		if (m_grigtweenAnimators.Count == 0)
 		{
@@ -158,7 +158,7 @@ public class StoreNormalPanel<T, D> : UIControllerBase where T : StoreItem<D>
 		}
 		foreach (Animator grigtweenAnimator in m_grigtweenAnimators)
 		{
-			if (!_1)
+			if (!p1)
 			{
 				grigtweenAnimator.StopPlayback();
 				grigtweenAnimator.enabled = false;
@@ -169,7 +169,7 @@ public class StoreNormalPanel<T, D> : UIControllerBase where T : StoreItem<D>
 			}
 			grigtweenAnimator.enabled = true;
 			grigtweenAnimator.StartPlayback();
-			float f = (grigtweenAnimator.speed = Mathf.Clamp(_1 / 800f, -3f, 3f));
+			float f = (grigtweenAnimator.speed = Mathf.Clamp(p2 / 800f, -3f, 3f));
 			if ((double)Mathf.Abs(f) < 0.1)
 			{
 				if (m_isGearScrollingSoundPlaying)
@@ -198,7 +198,7 @@ public class StoreNormalPanel<T, D> : UIControllerBase where T : StoreItem<D>
 			m_fgrigTimeScroll -= Time.deltaTime;
 			if (m_fgrigTimeScroll < 0f)
 			{
-				EnableWheel(false);
+				EnableWheel(p1: false);
 			}
 		}
 	}

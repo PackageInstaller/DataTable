@@ -42,24 +42,24 @@ public class GuildActorItemUIController : UIControllerBase, IBeginDragHandler, I
 
 	public event Action<PointerEventData> EventOnDrop;
 
-	public void Initialize(int _1)
+	public void Initialize(int p1)
 	{
 		IsValid = true;
-		Index = _1;
+		Index = p1;
 	}
 
-	public bool UpdateView(int _1)
+	public bool UpdateView(int p1)
 	{
-		CharacterId = _1;
+		CharacterId = p1;
 		CharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(CharacterId);
 		if (CharacterInfo != null)
 		{
 			UIUtility.SetSmallHeadIcon(m_heroImage, m_rarityImage, CharacterId);
-			ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-			m_rectTransform.SetActiveSafely(_1: true);
+			ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
+			m_rectTransform.SetActiveSafely(p2: true);
 			return true;
 		}
-		m_rectTransform.SetActiveSafely(_1: false);
+		m_rectTransform.SetActiveSafely(p2: false);
 		return false;
 	}
 
@@ -67,10 +67,10 @@ public class GuildActorItemUIController : UIControllerBase, IBeginDragHandler, I
 	{
 		IsValid = false;
 		CharacterId = 0;
-		m_rectTransform.SetActiveSafely(_1: false);
+		m_rectTransform.SetActiveSafely(p2: false);
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
 		if (m_button != null)
 		{
@@ -78,11 +78,11 @@ public class GuildActorItemUIController : UIControllerBase, IBeginDragHandler, I
 		}
 		if (CharacterId != 0 && EventOnBeginDrag != null)
 		{
-			EventOnBeginDrag(CharacterId, Index, _1);
+			EventOnBeginDrag(CharacterId, Index, p1);
 		}
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		if (m_button != null)
 		{
@@ -90,23 +90,23 @@ public class GuildActorItemUIController : UIControllerBase, IBeginDragHandler, I
 		}
 		if (CharacterId != 0 && EventOnEndDrag != null)
 		{
-			EventOnEndDrag(_1);
+			EventOnEndDrag(p1);
 		}
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 		if (CharacterId != 0 && EventOnDrag != null)
 		{
-			EventOnDrag(_1);
+			EventOnDrag(p1);
 		}
 	}
 
-	public void OnDrop(PointerEventData _1)
+	public void OnDrop(PointerEventData p1)
 	{
 		if (CharacterId != 0 && EventOnDrop != null)
 		{
-			EventOnDrop(_1);
+			EventOnDrop(p1);
 		}
 	}
 }

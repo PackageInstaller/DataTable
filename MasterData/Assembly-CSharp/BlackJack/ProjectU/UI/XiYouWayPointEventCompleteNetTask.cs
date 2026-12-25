@@ -9,10 +9,10 @@ public class XiYouWayPointEventCompleteNetTask : NetWorkTaskBase<XiYouWayPointEv
 
 	private readonly List<int> m_paramList;
 
-	public XiYouWayPointEventCompleteNetTask(int _1 = 0, List<int> _1 = null)
+	public XiYouWayPointEventCompleteNetTask(int p1 = 0, List<int> p2 = null)
 	{
-		m_chooseIndex = _1;
-		m_paramList = _1;
+		m_chooseIndex = p1;
+		m_paramList = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class XiYouWayPointEventCompleteNetTask : NetWorkTaskBase<XiYouWayPointEv
 		m_playerContext.EventOnXiyouWayPointCompleteEventAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1, List<int> _1, XiyouEventInfo _1)
+	private void OnAck(int p1, int p2, List<int> p3, XiyouEventInfo p4)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

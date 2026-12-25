@@ -7,7 +7,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.Camp;
 
-public class CampCamera(GameObject _1) : ManualCamera(_1)
+public class CampCamera(GameObject p1) : ManualCamera(p1)
 {
 	public bool m_isNeedResume;
 
@@ -68,39 +68,39 @@ public class CampCamera(GameObject _1) : ManualCamera(_1)
 		Enable();
 	}
 
-	public void SetCampCameraDefaultZoomPosition(bool _1 = false, Action _1 = null)
+	public void SetCampCameraDefaultZoomPosition(bool p1 = false, Action p2 = null)
 	{
 		m_cameraZoomDollyCart.m_XDamping = 0f;
 		m_cameraZoomDollyCart.m_YDamping = 0f;
 		m_cameraZoomDollyCart.m_ZDamping = 0f;
-		if (_1)
+		if (p1)
 		{
 			m_currentZoomValue = m_defaultZoomValue;
 			m_currentSmoothZoomTime = m_smoothZoomTotalTime;
 		}
 		else
 		{
-			m_onCameraZoomEnd = _1;
+			m_onCameraZoomEnd = p2;
 			m_currentZoomValue = m_minZoomValue;
 			m_currentSmoothZoomTime = 0f;
 		}
 		ApplyCameraZoomValue();
 	}
 
-	public void SetCampCameraZoomNormalPosition(float _1, bool _1 = false, Action _1 = null)
+	public void SetCampCameraZoomNormalPosition(float p1, bool p2 = false, Action p3 = null)
 	{
 		m_cameraZoomDollyCart.m_XDamping = 0f;
 		m_cameraZoomDollyCart.m_YDamping = 0f;
 		m_cameraZoomDollyCart.m_ZDamping = 0f;
-		float currentZoomValue = m_minZoomValue + (m_maxZoomValue - m_minZoomValue) * _1;
-		if (_1)
+		float currentZoomValue = m_minZoomValue + (m_maxZoomValue - m_minZoomValue) * p1;
+		if (p2)
 		{
 			m_currentZoomValue = currentZoomValue;
 			m_currentSmoothZoomTime = m_smoothZoomTotalTime + 1f;
 		}
 		else
 		{
-			m_onCameraZoomEnd = _1;
+			m_onCameraZoomEnd = p3;
 			m_currentZoomValue = m_minZoomValue;
 			m_currentSmoothZoomTime = 0f;
 		}
@@ -116,25 +116,25 @@ public class CampCamera(GameObject _1) : ManualCamera(_1)
 	public override void Reset()
 	{
 		base.Reset();
-		SetCampCameraDefaultZoomPosition(true);
+		SetCampCameraDefaultZoomPosition(p1: true);
 	}
 
-	public override void Tick(float _1)
+	public override void Tick(float p1)
 	{
 		if (MainCamera == null || !MainCamera.enabled)
 		{
 			return;
 		}
 		UpdateManualMoveSpeedFactor();
-		SmoothUpdateCameraZoomValue(_1);
-		if (!IsSmoothZooming() && UpdateTouch(_1))
+		SmoothUpdateCameraZoomValue(p1);
+		if (!IsSmoothZooming() && UpdateTouch(p1))
 		{
 			m_touchMoveVelocity = Vector3.zero;
 			RangeCheckAndResume();
 		}
 		if (m_isNeedResume)
 		{
-			SmoothUpdateCameraPosition(_1);
+			SmoothUpdateCameraPosition(p1);
 		}
 		if (m_aimTransform != null)
 		{
@@ -170,7 +170,7 @@ public class CampCamera(GameObject _1) : ManualCamera(_1)
 		EventOnTouchTap -= OnEventOnTouchTap;
 	}
 
-	public void FocusTo(GameObject _1)
+	public void FocusTo(GameObject p1)
 	{
 		m_currentZoomValue = m_minZoomValue;
 	}
@@ -249,7 +249,7 @@ public class CampCamera(GameObject _1) : ManualCamera(_1)
 		return false;
 	}
 
-	protected void SmoothUpdateCameraZoomValue(float _1)
+	protected void SmoothUpdateCameraZoomValue(float p1)
 	{
 		if (!IsSmoothZooming())
 		{
@@ -265,15 +265,15 @@ public class CampCamera(GameObject _1) : ManualCamera(_1)
 		}
 		else
 		{
-			m_currentSmoothZoomTime += _1;
+			m_currentSmoothZoomTime += p1;
 			float k = Mathf.Clamp01(m_currentSmoothZoomTime / m_smoothZoomTotalTime);
 			m_currentZoomValue = Mathf.LerpUnclamped(m_minZoomValue, m_defaultZoomValue, Easing.Sinusoidal.InOut(k));
 		}
 	}
 
-	private void OnEventOnTouchTap(Vector2 _1)
+	private void OnEventOnTouchTap(Vector2 p1)
 	{
-		Vector3 position = MainCamera.ScreenToViewportPoint(new Vector3(_1.x, _1.y, 0f));
+		Vector3 position = MainCamera.ScreenToViewportPoint(new Vector3(p1.x, p1.y, 0f));
 		position.z = MainCamera.nearClipPlane;
 		Vector3 normalized = (MainCamera.ViewportToWorldPoint(position) - MainCamera.transform.position).normalized;
 		Ray ray = new Ray(MainCamera.transform.position, normalized);
@@ -286,7 +286,7 @@ public class CampCamera(GameObject _1) : ManualCamera(_1)
 		}
 		if (flag)
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.CampCameraClick, hitInfo.transform);
+			Singleton<EventManager>.Instance._0024BOb(EventID.CampCameraClick, hitInfo.transform);
 		}
 	}
 

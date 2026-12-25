@@ -5,29 +5,15 @@ namespace BlackJack.ProjectU.Common;
 public class LogicEventHomologySyncBrotherSkillCd : LogicEvent
 {
 	[CompilerGenerated]
-	private int _0024NK;
-
-	[CompilerGenerated]
 	private int _0024oK;
 
 	[CompilerGenerated]
-	private bool _0024OK;
+	private int _0024OK;
+
+	[CompilerGenerated]
+	private bool _0024pK;
 
 	public int SkillId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024NK;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024NK = value;
-		}
-	}
-
-	public int Cd
 	{
 		[CompilerGenerated]
 		get
@@ -41,7 +27,7 @@ public class LogicEventHomologySyncBrotherSkillCd : LogicEvent
 		}
 	}
 
-	public bool IsImmuneRemoveCdOnActionExec
+	public int Cd
 	{
 		[CompilerGenerated]
 		get
@@ -55,12 +41,26 @@ public class LogicEventHomologySyncBrotherSkillCd : LogicEvent
 		}
 	}
 
-	public LogicEventHomologySyncBrotherSkillCd(int _1, int _1, bool _1)
+	public bool IsImmuneRemoveCdOnActionExec
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024pK;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024pK = value;
+		}
+	}
+
+	public LogicEventHomologySyncBrotherSkillCd(int p1, int p2, bool p3)
 	{
 		m_eventCategory = LogicEventCategory.LogicEventCategory_SkillAndBattle;
 		m_eventId = LogicEventIDDefine.LogicEventIDDefine_HomologySyncBrotherSkillCd;
-		SkillId = _1;
-		Cd = _1;
-		IsImmuneRemoveCdOnActionExec = _1;
+		SkillId = p1;
+		Cd = p2;
+		IsImmuneRemoveCdOnActionExec = p3;
 	}
 }

@@ -71,13 +71,13 @@ public sealed class ConfigDataSelfBuildSectDailyForceRewardInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectDailyForceRewardInfo(ConfigDataSelfBuildSectDailyForceRewardInfo _1)
+	public ConfigDataSelfBuildSectDailyForceRewardInfo(ConfigDataSelfBuildSectDailyForceRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ForceRange_ = _1.ForceRange_.Clone();
-		RewardMailTemplateId_ = _1.RewardMailTemplateId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ForceRange_ = p1.ForceRange_.Clone();
+		RewardMailTemplateId_ = p1.RewardMailTemplateId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ConfigDataSelfBuildSectDailyForceRewardInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectDailyForceRewardInfo);
+		return Equals(p1 as ConfigDataSelfBuildSectDailyForceRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectDailyForceRewardInfo _1)
+	public bool Equals(ConfigDataSelfBuildSectDailyForceRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ForceRange_.Equals(_1.ForceRange_))
+		if (!ForceRange_.Equals(p1.ForceRange_))
 		{
 			return false;
 		}
-		if (RewardMailTemplateId != _1.RewardMailTemplateId)
+		if (RewardMailTemplateId != p1.RewardMailTemplateId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ConfigDataSelfBuildSectDailyForceRewardInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ForceRange_.WriteTo(_1, _repeated_ForceRange_codec);
+		ForceRange_.WriteTo(p1, _repeated_ForceRange_codec);
 		if (RewardMailTemplateId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RewardMailTemplateId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RewardMailTemplateId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,20 +185,20 @@ public sealed class ConfigDataSelfBuildSectDailyForceRewardInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectDailyForceRewardInfo _1)
+	public void MergeFrom(ConfigDataSelfBuildSectDailyForceRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ForceRange_ == CommonFields.DefaultInts)
 		{
 			ForceRange_ = CommonFields.TempInts;
-			ForceRange_.Add(_1.ForceRange_);
+			ForceRange_.Add(p1.ForceRange_);
 			if (ForceRange_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -210,35 +210,35 @@ public sealed class ConfigDataSelfBuildSectDailyForceRewardInfo : IMessage<Confi
 		}
 		else
 		{
-			ForceRange_.Add(_1.ForceRange_);
+			ForceRange_.Add(p1.ForceRange_);
 		}
-		if (_1.RewardMailTemplateId != 0)
+		if (p1.RewardMailTemplateId != 0)
 		{
-			RewardMailTemplateId = _1.RewardMailTemplateId;
+			RewardMailTemplateId = p1.RewardMailTemplateId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (ForceRange_ == CommonFields.DefaultInts)
 				{
 					ForceRange_ = CommonFields.TempInts;
-					ForceRange_.AddEntriesFrom(_1, _repeated_ForceRange_codec);
+					ForceRange_.AddEntriesFrom(p1, _repeated_ForceRange_codec);
 					if (ForceRange_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -250,11 +250,11 @@ public sealed class ConfigDataSelfBuildSectDailyForceRewardInfo : IMessage<Confi
 				}
 				else
 				{
-					ForceRange_.AddEntriesFrom(_1, _repeated_ForceRange_codec);
+					ForceRange_.AddEntriesFrom(p1, _repeated_ForceRange_codec);
 				}
 				break;
 			case 32u:
-				RewardMailTemplateId = _1.ReadInt32();
+				RewardMailTemplateId = p1.ReadInt32();
 				break;
 			}
 		}

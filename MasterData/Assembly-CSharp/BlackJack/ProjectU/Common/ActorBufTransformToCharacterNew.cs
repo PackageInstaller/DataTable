@@ -3,104 +3,108 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorBufTransformToCharacterNew(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufTriggerable(_1, _1, _1, _1)
+public class ActorBufTransformToCharacterNew(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufTriggerable(p1, p2, p3, p4)
 {
-	private readonly List<int> _0024Mj = new List<int>();
-
 	private readonly List<int> _0024nj = new List<int>();
 
-	protected override void _0024ikC()
-	{
-		_0024Iu();
-	}
+	private readonly List<int> _0024Nj = new List<int>();
 
-	public override void _0024IkC(BattleActorChar _1)
-	{
-		base._0024IkC(_1);
-		_0024tkC();
-	}
-
-	public override void _0024LkC()
+	protected override void _0024FlC()
 	{
 		_0024ku();
-		base._0024LkC();
 	}
 
-	protected void _0024Iu()
+	public override void _0024glC(BattleActorChar p1)
 	{
-		int num = _0024mu();
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
+		base._0024glC(p1);
+		_0024QlC();
+	}
+
+	public override void _0024jlC()
+	{
+		_0024Lu();
+		base._0024jlC();
+	}
+
+	protected void _0024ku()
+	{
+		int p = _0024Nu();
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p);
 		if (configDataCharacterInfo == null)
 		{
 			return;
 		}
-		bool flag = _0024lu();
+		bool flag = _0024Mu();
 		if (flag)
 		{
-			m_owner._0024ogC();
+			m_owner._0024khC();
 		}
 		m_owner._0024AI(configDataCharacterInfo.ActorSign);
 		m_owner._0024bI(configDataCharacterInfo.Career);
 		m_owner._0024Cj(configDataCharacterInfo.MoveType);
-		_0024Ku();
-		BtName btName = BTNameExtensions._0024cYA(configDataCharacterInfo.DefaultBtName);
+		bool flag2 = _0024mu();
+		BtName btName = BTNameExtensions._0024wYA(configDataCharacterInfo.DefaultBtName);
 		if (btName != BtName.BtName_Null)
 		{
-			m_owner._0024ZHC(btName);
+			m_owner._0024VIC(btName);
 		}
-		int num2 = m_owner._0024MIC();
-		int num3 = CharacterInfo._0024Ngb(num2, m_owner._0024BFC());
-		int num4 = CharacterInfo._0024Ngb(num, m_owner._0024BFC());
-		_0024ju(num3, num4);
-		ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num2);
-		m_owner._0024KGC(BufSrcType.Inherent, configDataCharacterInfo2.InherentBufIds, configDataCharacterInfo.InherentBufIds);
-		m_owner._0024yIC(configDataCharacterInfo.InitNormalSkillId);
-		foreach (ActorSkillBase item in m_owner._0024FhC())
+		int p2 = m_owner._0024IJC();
+		int p3 = CharacterInfo._0024TGb(p2, m_owner._0024xgC());
+		int p4 = CharacterInfo._0024TGb(p, m_owner._0024xgC());
+		_0024Ku(p3, p4);
+		ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2);
+		m_owner._0024GHC(BufSrcType.Inherent, configDataCharacterInfo2.InherentBufIds, configDataCharacterInfo.InherentBufIds);
+		m_owner._0024uJC(configDataCharacterInfo.InitNormalSkillId);
+		foreach (ActorSkillBase item in m_owner._0024BiC())
 		{
-			if (item._0024XsC() != m_owner._0024jhC())
+			if (item._0024wtC() != m_owner._0024fiC())
 			{
-				_0024Mj.Add(item._0024XsC());
+				_0024nj.Add(item._0024wtC());
 			}
 		}
-		m_owner._0024eHC(_0024Mj, configDataCharacterInfo.InitSkillIdList);
-		foreach (ActorPassiveSkill item2 in m_owner._0024uHC())
+		m_owner._0024aIC(_0024nj, configDataCharacterInfo.InitSkillIdList);
+		foreach (ActorPassiveSkill item2 in m_owner._0024qIC())
 		{
-			_0024nj.Add(item2._0024XsC());
+			_0024Nj.Add(item2._0024wtC());
 		}
-		m_owner._0024EHC(_0024nj, configDataCharacterInfo.InitPassiveSkillIdList);
+		m_owner._0024AIC(_0024Nj, configDataCharacterInfo.InitPassiveSkillIdList);
 		m_owner._0024II(configDataCharacterInfo.PropertiesTemplateGroupIds);
 		if (flag)
 		{
-			m_owner._0024OgC();
+			m_owner._0024KhC();
 		}
-		_0024Ju(_1: false);
-		int num5 = 1;
-		m_owner._0024oFC(num5);
-		_0024El()._0024qab(m_owner, num5);
-		ActorSign value = m_owner._0024cFC();
-		m_owner._0024Sab(m_owner._0024AFC(), value);
-		_0024Lu();
-	}
-
-	private void _0024ju(int _1, int _1)
-	{
-		if (_1 != _1)
+		_0024lu(p1: false);
+		int num = 1;
+		m_owner._0024JGC(num);
+		_0024El()._0024UAb(m_owner, num);
+		ActorSign value = m_owner._0024XgC();
+		m_owner._0024xAb(m_owner._0024wgC(), value);
+		_0024nu();
+		if (flag2)
 		{
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
-			List<int> list = ((configDataPassiveSkillInfo == null) ? EnumerableEmptyRefs.EmptyListInts : configDataPassiveSkillInfo.BufIds);
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
-			List<int> list2 = ((configDataPassiveSkillInfo2 == null) ? EnumerableEmptyRefs.EmptyListInts : configDataPassiveSkillInfo2.BufIds);
-			m_owner._0024KGC(BufSrcType.TalentPassiveSkill, list, list2);
+			_0024El()._0024Ngd();
 		}
 	}
 
-	private void _0024Ju(bool _1)
+	private void _0024Ku(int p1, int p2)
 	{
-		if (m_owner._0024tiC())
+		if (p1 != p2)
+		{
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1);
+			List<int> p3 = ((configDataPassiveSkillInfo == null) ? EnumerableEmptyRefs.EmptyListInts : configDataPassiveSkillInfo.BufIds);
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p2);
+			List<int> p4 = ((configDataPassiveSkillInfo2 == null) ? EnumerableEmptyRefs.EmptyListInts : configDataPassiveSkillInfo2.BufIds);
+			m_owner._0024GHC(BufSrcType.TalentPassiveSkill, p3, p4);
+		}
+	}
+
+	private void _0024lu(bool p1)
+	{
+		if (m_owner._0024pjC())
 		{
 			return;
 		}
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = m_owner._0024siC();
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = m_owner._0024ojC();
 		if (configDataWeaponGradeInfo == null)
 		{
 			return;
@@ -109,98 +113,104 @@ public class ActorBufTransformToCharacterNew(int _1, ConfigDataActorBufInfo _1, 
 		List<int> list2 = new List<int>();
 		if (configDataWeaponGradeInfo.ActorBuffId1 != 0)
 		{
-			if (_1)
+			if (p1)
 			{
-				list.Add(_0024Mu());
+				list.Add(_0024ou());
 				list2.Add(configDataWeaponGradeInfo.ActorBuffId1);
 			}
 			else
 			{
 				list.Add(configDataWeaponGradeInfo.ActorBuffId1);
-				list2.Add(_0024Mu());
+				list2.Add(_0024ou());
 			}
 		}
 		if (configDataWeaponGradeInfo.ActorBuffId2 != 0)
 		{
-			if (_1)
+			if (p1)
 			{
-				list.Add(_0024nu());
+				list.Add(_0024Ou());
 				list2.Add(configDataWeaponGradeInfo.ActorBuffId2);
 			}
 			else
 			{
 				list.Add(configDataWeaponGradeInfo.ActorBuffId2);
-				list2.Add(_0024nu());
+				list2.Add(_0024Ou());
 			}
 		}
 		if (configDataWeaponGradeInfo.ActorBuffId3 != 0)
 		{
-			if (_1)
+			if (p1)
 			{
-				list.Add(_0024Nu());
+				list.Add(_0024pu());
 				list2.Add(configDataWeaponGradeInfo.ActorBuffId3);
 			}
 			else
 			{
 				list.Add(configDataWeaponGradeInfo.ActorBuffId3);
-				list2.Add(_0024Nu());
+				list2.Add(_0024pu());
 			}
 		}
-		m_owner._0024KGC(BufSrcType.Weapon, list, list2);
+		m_owner._0024GHC(BufSrcType.Weapon, list, list2);
 	}
 
-	protected void _0024ku()
+	protected void _0024Lu()
 	{
-		bool flag = _0024lu();
+		bool flag = _0024Mu();
 		if (flag)
 		{
-			m_owner._0024ogC();
+			m_owner._0024khC();
 		}
 		m_owner._0024AI(null);
 		m_owner._0024bI(null);
 		m_owner._0024Cj(null);
-		_0024Ku();
-		m_owner._0024ZHC(BtName.BtName_Null);
-		int num = _0024mu();
-		int num2 = m_owner._0024MIC();
-		int num3 = CharacterInfo._0024Ngb(num, m_owner._0024BFC());
-		int num4 = CharacterInfo._0024Ngb(num2, m_owner._0024BFC());
-		_0024ju(num3, num4);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
-		ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num2);
-		m_owner._0024KGC(BufSrcType.Inherent, configDataCharacterInfo.InherentBufIds, configDataCharacterInfo2.InherentBufIds);
-		m_owner._0024yIC(configDataCharacterInfo2.InitNormalSkillId);
-		m_owner._0024eHC(configDataCharacterInfo.InitSkillIdList, _0024Mj);
-		m_owner._0024EHC(configDataCharacterInfo.InitPassiveSkillIdList, _0024nj);
+		bool flag2 = _0024mu();
+		m_owner._0024VIC(BtName.BtName_Null);
+		int p = _0024Nu();
+		int p2 = m_owner._0024IJC();
+		int p3 = CharacterInfo._0024TGb(p, m_owner._0024xgC());
+		int p4 = CharacterInfo._0024TGb(p2, m_owner._0024xgC());
+		_0024Ku(p3, p4);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p);
+		ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2);
+		m_owner._0024GHC(BufSrcType.Inherent, configDataCharacterInfo.InherentBufIds, configDataCharacterInfo2.InherentBufIds);
+		m_owner._0024uJC(configDataCharacterInfo2.InitNormalSkillId);
+		m_owner._0024aIC(configDataCharacterInfo.InitSkillIdList, _0024nj);
+		m_owner._0024AIC(configDataCharacterInfo.InitPassiveSkillIdList, _0024Nj);
 		m_owner._0024II(null);
 		if (flag)
 		{
-			m_owner._0024OgC();
+			m_owner._0024KhC();
 		}
-		_0024Ju(_1: true);
-		int num5 = 0;
-		m_owner._0024oFC(num5);
-		_0024El()._0024qab(m_owner, num5);
-		m_owner._0024Sab(m_owner._0024AFC(), configDataCharacterInfo2.ActorSign);
+		_0024lu(p1: true);
+		int num = 0;
+		m_owner._0024JGC(num);
+		_0024El()._0024UAb(m_owner, num);
+		m_owner._0024xAb(m_owner._0024wgC(), configDataCharacterInfo2.ActorSign);
+		if (flag2)
+		{
+			_0024El()._0024Ngd();
+		}
 	}
 
-	private void _0024Ku()
+	private bool _0024mu()
 	{
-		BattleGrid battleGrid = m_owner._0024SFC();
+		BattleGrid battleGrid = m_owner._0024oGC();
+		Grid2D p = m_owner._0024GGC();
 		if (!m_owner._0024NI(battleGrid))
 		{
-			BattleGrid battleGrid2 = m_owner._0024dj(battleGrid._0024DH());
-			BattlePassiveMoveHelper._0024bCb(_0024El(), m_owner, battleGrid2, false, false);
+			BattleGrid p2 = m_owner._0024dj(battleGrid._0024DH());
+			BattlePassiveMoveHelper._0024gdb(_0024El(), m_owner, p2, p4: false, p5: false);
 		}
+		return Grid2D._0024HFb(m_owner._0024GGC(), p);
 	}
 
-	private bool _0024lu()
+	private bool _0024Mu()
 	{
 		if (!m_owner._0024Di())
 		{
 			return false;
 		}
-		BattleTeamBase battleTeamBase = m_owner._0024GFC();
+		BattleTeamBase battleTeamBase = m_owner._0024cGC();
 		if (battleTeamBase == null)
 		{
 			return false;
@@ -209,7 +219,7 @@ public class ActorBufTransformToCharacterNew(int _1, ConfigDataActorBufInfo _1, 
 		{
 			return false;
 		}
-		foreach (int item in battleBase._0024qcd(battleTeamBase._0024NHA()))
+		foreach (int item in battleBase._0024rdd(battleTeamBase._0024ciA()))
 		{
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(item);
 			if (configDataBattleAssistInfo != null && configDataBattleAssistInfo.AssistType == BattleAssistType.BattleAssistType_ReinforceSkill)
@@ -220,16 +230,16 @@ public class ActorBufTransformToCharacterNew(int _1, ConfigDataActorBufInfo _1, 
 		return false;
 	}
 
-	private void _0024Lu()
+	private void _0024nu()
 	{
-		ActorSkillBase actionInitiatorActiveSkill = _0024El()._0024Udd().ActionInitiatorActiveSkill;
-		if (actionInitiatorActiveSkill != null && actionInitiatorActiveSkill._0024ysC() == m_owner)
+		ActorSkillBase actionInitiatorActiveSkill = _0024El()._0024Wed().ActionInitiatorActiveSkill;
+		if (actionInitiatorActiveSkill != null && actionInitiatorActiveSkill._0024WtC() == m_owner)
 		{
-			actionInitiatorActiveSkill._0024YdA();
+			actionInitiatorActiveSkill._0024DDA();
 		}
 	}
 
-	private int _0024mu()
+	private int _0024Nu()
 	{
 		if (m_confInfo.FuncParams.Count > 0)
 		{
@@ -238,17 +248,17 @@ public class ActorBufTransformToCharacterNew(int _1, ConfigDataActorBufInfo _1, 
 		return 0;
 	}
 
-	private int _0024Mu()
+	private int _0024ou()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024nu()
+	private int _0024Ou()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	private int _0024Nu()
+	private int _0024pu()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}

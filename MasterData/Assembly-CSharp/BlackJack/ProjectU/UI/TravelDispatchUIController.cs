@@ -49,32 +49,32 @@ public class TravelDispatchUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_currencyGameObjects = new GameObject[2] { m_material1, m_material2 };
-		Array.ForEach(m_currencyGameObjects, (GameObject gameObject) =>
+		Array.ForEach(m_currencyGameObjects, (GameObject p1) =>
 		{
-			gameObject.SetActive(value: false);
+			p1.SetActive(value: false);
 		});
 		m_currencyCardsDict = new Dictionary<int, TravelCurrencyCard>(m_currencyGameObjects.Length);
 	}
 
-	public void InitCurrencyCards(int[] _1, Action<TravelCurrencyCard, int> _1)
+	public void InitCurrencyCards(int[] p1, Action<TravelCurrencyCard, int> p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		int num = _1.Length;
+		int num = p1.Length;
 		for (int i = 0; i < num; i++)
 		{
 			if (!m_currencyGameObjects.IsIndexValid(i))
 			{
 				continue;
 			}
-			int itemId = _1[i];
+			int itemId = p1[i];
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemId);
 			TravelCurrencyCard travelCurrencyCard = GameObjectUtility.AddControllerToGameObject<TravelCurrencyCard>(m_currencyGameObjects[i]);
-			travelCurrencyCard.SetActive(_1: true);
+			travelCurrencyCard.SetActive(p1: true);
 			travelCurrencyCard.SetIcon(configDataItemInfo);
-			if (_1 == null)
+			if (p2 == null)
 			{
 				travelCurrencyCard.SetRootBtnClickListener(null);
 			}
@@ -82,38 +82,38 @@ public class TravelDispatchUIController : UIControllerBase
 			{
 				travelCurrencyCard.SetRootBtnClickListener((UIControllerBase uIControllerBase) =>
 				{
-					_1(uIControllerBase as TravelCurrencyCard, itemId);
+					p2(uIControllerBase as TravelCurrencyCard, itemId);
 				});
 			}
 			m_currencyCardsDict.Add(itemId, travelCurrencyCard);
 		}
 		for (int num2 = num; num2 < m_currencyGameObjects.Length; num2++)
 		{
-			m_currencyGameObjects[num2].SetActiveSafely(_1: false);
+			m_currencyGameObjects[num2].SetActiveSafely(p2: false);
 		}
 	}
 
-	public TravelCurrencyCard GetCurrencyCard(int _1)
+	public TravelCurrencyCard GetCurrencyCard(int p1)
 	{
-		m_currencyCardsDict.TryGetValue(_1, out var value);
+		m_currencyCardsDict.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public void RefreshCurrencyCard(int _1)
+	public void RefreshCurrencyCard(int p1)
 	{
-		TravelCurrencyCard currencyCard = GetCurrencyCard(_1);
+		TravelCurrencyCard currencyCard = GetCurrencyCard(p1);
 		if (!(currencyCard == null))
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 			int num = 0;
 			int num2 = 0;
 			if (configDataItemInfo != null)
 			{
-				num = m_playerContext.GamePlayer._0024GHD(configDataItemInfo.ItemType, _1);
-				num2 = m_playerContext.GamePlayer._0024rtd(configDataItemInfo.ItemType, _1);
+				num = m_playerContext.GamePlayer._0024IID(configDataItemInfo.ItemType, p1);
+				num2 = m_playerContext.GamePlayer._0024tud(configDataItemInfo.ItemType, p1);
 			}
 			string amountText;
-			if (_1 == 402081001)
+			if (p1 == 402081001)
 			{
 				amountText = num2.ToString();
 			}

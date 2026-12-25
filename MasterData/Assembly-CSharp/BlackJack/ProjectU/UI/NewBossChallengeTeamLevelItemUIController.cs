@@ -49,36 +49,36 @@ public class NewBossChallengeTeamLevelItemUIController : ScrollItemBaseUIControl
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateView(int _1, BossChallengeExLevelInfo _1, StaticActor _1)
+	public void UpdateView(int p1, BossChallengeExLevelInfo p2, StaticActor p3)
 	{
-		LevelId = _1;
-		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
+		LevelId = p1;
+		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p1);
 		m_difficultyTxt.SetTextSafely(configDataBossChallengeExLevelInfo.LevelDifficulty.ToString());
 		m_difficultyCtrl.SetToUIStateExtra((configDataBossChallengeExLevelInfo.LevelType == BossChallengeExLevelType.BossChallengeExLevelType_Easy) ? "Low" : "High");
-		m_headCtrl.SetToUIStateExtra((_1 != null) ? "Normal" : "Empty");
-		m_completeGroup.SetActiveSafely(_1.State == BossChallengeExLevelSate.Cleared);
-		if (_1 != null)
+		m_headCtrl.SetToUIStateExtra((p3 != null) ? "Normal" : "Empty");
+		m_completeGroup.SetActiveSafely(p2.State == BossChallengeExLevelSate.Cleared);
+		if (p3 != null)
 		{
-			int num = _1._0024MIC();
-			UIUtility.SetSmallHeadIcon(m_headIconImage, m_qualityImage, num);
-			ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-			m_levelValueText.text = _1._0024bFC().ToString();
-			List<int> list = _1._0024wJC();
-			if (_1._0024WJC() && list.Count > 0)
+			int p4 = p3._0024IJC();
+			UIUtility.SetSmallHeadIcon(m_headIconImage, m_qualityImage, p4);
+			ActorSignCareerCtrl.SetInfo(p3, m_propertyDummy);
+			m_levelValueText.text = p3._0024WgC().ToString();
+			List<int> list = p3._0024TKC();
+			if (p3._0024uKC() && list.Count > 0)
 			{
 				ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(list.get_Item(0));
 				m_battleAssitIconImage.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
-				m_battleAssitIconImage.SetActiveSafely(_1: true);
+				m_battleAssitIconImage.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_battleAssitIconImage.SetActiveSafely(_1: false);
+				m_battleAssitIconImage.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	public void UpdateSelect(int _1)
+	public void UpdateSelect(int p1)
 	{
-		m_stateCtrl.SetToUIStateExtra((_1 == LevelId) ? "Select" : "Unselect");
+		m_stateCtrl.SetToUIStateExtra((p1 == LevelId) ? "Select" : "Unselect");
 	}
 }

@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CharacterFiltrateUITask(string _1) : UITask(typeof(CharacterFiltrateUITask).Name)
+public class CharacterFiltrateUITask(string p1) : UITask(typeof(CharacterFiltrateUITask).Name)
 {
 	private static string ParamKey_CharFiltrateInfo = "CharFiltrateInfo";
 
@@ -48,17 +48,17 @@ public class CharacterFiltrateUITask(string _1) : UITask(typeof(CharacterFiltrat
 
 	private event Action EventOnConfirmReturn;
 
-	public static CharacterFiltrateUITask StartUITask(UIIntent _1, CharFiltrateInfo _1, List<Type> _1, Action _1)
+	public static CharacterFiltrateUITask StartUITask(UIIntent p1, CharFiltrateInfo p2, List<Type> p3, Action p4)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CharacterFiltrateUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_CharFiltrateInfo, _1);
-		uIIntentReturnable.SetParam(ParamKey_FiltrateTypeList, _1);
-		uIIntentReturnable.SetParam(ParamKey_ActionOnConfirmReturn, _1);
-		CharacterFiltrateUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as CharacterFiltrateUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CharacterFiltrateUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_CharFiltrateInfo, p2);
+		uIIntentReturnable.SetParam(ParamKey_FiltrateTypeList, p3);
+		uIIntentReturnable.SetParam(ParamKey_ActionOnConfirmReturn, p4);
+		CharacterFiltrateUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as CharacterFiltrateUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start CharacterFiltrateUITask failed.");
@@ -66,22 +66,22 @@ public class CharacterFiltrateUITask(string _1) : UITask(typeof(CharacterFiltrat
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -134,14 +134,14 @@ public class CharacterFiltrateUITask(string _1) : UITask(typeof(CharacterFiltrat
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.InitPanel();
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CharacterFiltrateUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_currIntent is UIIntentReturnable { PrevTaskIntent: not null })
 			{
@@ -151,43 +151,43 @@ public class CharacterFiltrateUITask(string _1) : UITask(typeof(CharacterFiltrat
 		});
 	}
 
-	private void OnFiltrateTypeEnumButtonClick(Type _1, int _1)
+	private void OnFiltrateTypeEnumButtonClick(Type p1, int p2)
 	{
 		Debug.Log("CharacterFiltrateUITask.OnFiltrateTypeEnumButtonClick");
-		if (m_filtrateInfo.IsFiltrateTypeSingleChoose(_1))
+		if (m_filtrateInfo.IsFiltrateTypeSingleChoose(p1))
 		{
-			if (!m_filtrateInfo.ContainsValue(_1, _1))
+			if (!m_filtrateInfo.ContainsValue(p1, p2))
 			{
-				m_filtrateInfo.RemoveValue(_1);
-				m_filtrateInfo.AddValue(_1, _1);
+				m_filtrateInfo.RemoveValue(p1);
+				m_filtrateInfo.AddValue(p1, p2);
 			}
 		}
-		else if (m_filtrateInfo.ContainsValue(_1, _1))
+		else if (m_filtrateInfo.ContainsValue(p1, p2))
 		{
-			m_filtrateInfo.RemoveValue(_1, _1);
+			m_filtrateInfo.RemoveValue(p1, p2);
 		}
 		else
 		{
-			m_filtrateInfo.AddValue(_1, _1);
+			m_filtrateInfo.AddValue(p1, p2);
 		}
 		StartUpdatePipeLine();
 	}
 
-	private void OnFiltrateTypeClearButtonClick(Type _1)
+	private void OnFiltrateTypeClearButtonClick(Type p1)
 	{
 		Debug.Log("CharacterFiltrateUITask.OnFiltrateTypeClearButtonClick");
-		m_filtrateInfo.RemoveValue(_1);
+		m_filtrateInfo.RemoveValue(p1);
 		StartUpdatePipeLine();
 	}
 
-	private void OnClearButtonClick(UIControllerBase _1)
+	private void OnClearButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CharacterFiltrateUITask.OnFiltrateTypeEnumButtonClick");
 		m_filtrateInfo.ClearValue();
 		StartUpdatePipeLine();
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CharacterFiltrateUITask.OnConfirmButtonClick");
 		m_outFiltrateInfo.Copy(m_filtrateInfo);
@@ -199,9 +199,9 @@ public class CharacterFiltrateUITask(string _1) : UITask(typeof(CharacterFiltrat
 		OnBackButtonClick(null);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_outFiltrateInfo = uIIntentCustom.GetClassParam<CharFiltrateInfo>(ParamKey_CharFiltrateInfo);
 			m_filtrateInfo.Copy(m_outFiltrateInfo);

@@ -61,12 +61,12 @@ public sealed class FengShenPracticeTreeNode : IMessage<FengShenPracticeTreeNode
 	}
 
 	[DebuggerNonUserCode]
-	public FengShenPracticeTreeNode(FengShenPracticeTreeNode _1)
+	public FengShenPracticeTreeNode(FengShenPracticeTreeNode p1)
 		: this()
 	{
-		Layer_ = _1.Layer_;
-		NodeId_ = _1.NodeId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Layer_ = p1.Layer_;
+		NodeId_ = p1.NodeId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class FengShenPracticeTreeNode : IMessage<FengShenPracticeTreeNode
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FengShenPracticeTreeNode);
+		return Equals(p1 as FengShenPracticeTreeNode);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FengShenPracticeTreeNode _1)
+	public bool Equals(FengShenPracticeTreeNode p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Layer != _1.Layer)
+		if (Layer != p1.Layer)
 		{
 			return false;
 		}
-		if (NodeId != _1.NodeId)
+		if (NodeId != p1.NodeId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class FengShenPracticeTreeNode : IMessage<FengShenPracticeTreeNode
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Layer != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Layer);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Layer);
 		}
 		if (NodeId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(NodeId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(NodeId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class FengShenPracticeTreeNode : IMessage<FengShenPracticeTreeNode
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FengShenPracticeTreeNode _1)
+	public void MergeFrom(FengShenPracticeTreeNode p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Layer != 0)
+			if (p1.Layer != 0)
 			{
-				Layer = _1.Layer;
+				Layer = p1.Layer;
 			}
-			if (_1.NodeId != 0)
+			if (p1.NodeId != 0)
 			{
-				NodeId = _1.NodeId;
+				NodeId = p1.NodeId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Layer = _1.ReadInt32();
+				Layer = p1.ReadInt32();
 				break;
 			case 16u:
-				NodeId = _1.ReadInt32();
+				NodeId = p1.ReadInt32();
 				break;
 			}
 		}

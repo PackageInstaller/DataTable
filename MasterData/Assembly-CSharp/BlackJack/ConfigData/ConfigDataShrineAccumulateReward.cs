@@ -90,7 +90,7 @@ public sealed class ConfigDataShrineAccumulateReward : IMessage<ConfigDataShrine
 		}
 	}
 
-	public string Words => ConfigDataUtils._0024MGb(WordsStrKey);
+	public string Words => ConfigDataUtils._0024Shb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataShrineAccumulateReward()
@@ -98,14 +98,14 @@ public sealed class ConfigDataShrineAccumulateReward : IMessage<ConfigDataShrine
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataShrineAccumulateReward(ConfigDataShrineAccumulateReward _1)
+	public ConfigDataShrineAccumulateReward(ConfigDataShrineAccumulateReward p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Count_ = _1.Count_;
-		RewardID_ = _1.RewardID_;
-		WordsStrKey_ = _1.WordsStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Count_ = p1.Count_;
+		RewardID_ = p1.RewardID_;
+		WordsStrKey_ = p1.WordsStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,39 +115,39 @@ public sealed class ConfigDataShrineAccumulateReward : IMessage<ConfigDataShrine
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataShrineAccumulateReward);
+		return Equals(p1 as ConfigDataShrineAccumulateReward);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataShrineAccumulateReward _1)
+	public bool Equals(ConfigDataShrineAccumulateReward p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Count != _1.Count)
+		if (Count != p1.Count)
 		{
 			return false;
 		}
-		if (RewardID != _1.RewardID)
+		if (RewardID != p1.RewardID)
 		{
 			return false;
 		}
-		if (WordsStrKey != _1.WordsStrKey)
+		if (WordsStrKey != p1.WordsStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,31 +184,31 @@ public sealed class ConfigDataShrineAccumulateReward : IMessage<ConfigDataShrine
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Count != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Count);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Count);
 		}
 		if (RewardID != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RewardID);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RewardID);
 		}
 		if (WordsStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(WordsStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(WordsStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -240,52 +240,52 @@ public sealed class ConfigDataShrineAccumulateReward : IMessage<ConfigDataShrine
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataShrineAccumulateReward _1)
+	public void MergeFrom(ConfigDataShrineAccumulateReward p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Count != 0)
+			if (p1.Count != 0)
 			{
-				Count = _1.Count;
+				Count = p1.Count;
 			}
-			if (_1.RewardID != 0)
+			if (p1.RewardID != 0)
 			{
-				RewardID = _1.RewardID;
+				RewardID = p1.RewardID;
 			}
-			if (_1.WordsStrKey.Length != 0)
+			if (p1.WordsStrKey.Length != 0)
 			{
-				WordsStrKey = _1.WordsStrKey;
+				WordsStrKey = p1.WordsStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Count = _1.ReadInt32();
+				Count = p1.ReadInt32();
 				break;
 			case 32u:
-				RewardID = _1.ReadInt32();
+				RewardID = p1.ReadInt32();
 				break;
 			case 42u:
-				WordsStrKey = string.Intern(_1.ReadString());
+				WordsStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

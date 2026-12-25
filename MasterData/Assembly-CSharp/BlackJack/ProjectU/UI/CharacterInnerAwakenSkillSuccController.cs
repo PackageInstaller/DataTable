@@ -34,17 +34,17 @@ public class CharacterInnerAwakenSkillSuccController : UIControllerBase
 		});
 	}
 
-	public void UpdateView(int _1, int _1, int _1, SkillTypeEnum _1)
+	public void UpdateView(int p1, int p2, int p3, SkillTypeEnum p4)
 	{
 		m_stateCtrl.SetToUIStateExtra("Show");
-		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(_1, _1);
+		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(p1, p2);
 		if (configDataInnerForceArcaneSkillInfo != null)
 		{
-			SkillUIInfo skillUIInfo = new SkillUIInfo(_1, _1);
-			IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(_1);
+			SkillUIInfo skillUIInfo = new SkillUIInfo(p3, p4);
+			IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(p1);
 			m_skillIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(staticActor, skillUIInfo.m_icon));
 			m_nameTxt.text = skillUIInfo.m_name;
-			m_levelTxt.text = ((_1 == configDataInnerForceArcaneSkillInfo.Skill2) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerForceSkill2) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerForceSkill1));
+			m_levelTxt.text = ((p3 == configDataInnerForceArcaneSkillInfo.Skill2) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerForceSkill2) : ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerForceSkill1));
 		}
 	}
 }

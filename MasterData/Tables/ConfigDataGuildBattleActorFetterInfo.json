@@ -1758,6 +1758,24 @@
     "IsShow": true
   },
   {
+    "ID": 100203400,
+    "FetterAttrList": [
+      "GuildBattleFetterAttrType_God",
+      "GuildBattleFetterAttrType_Rider",
+      "GuildBattleFetterAttrType_Male"
+    ],
+    "IsShow": true
+  },
+  {
+    "ID": 100203600,
+    "FetterAttrList": [
+      "GuildBattleFetterAttrType_Shadow",
+      "GuildBattleFetterAttrType_Guard",
+      "GuildBattleFetterAttrType_Male"
+    ],
+    "IsShow": true
+  },
+  {
     "ID": 100250000,
     "FetterAttrList": [
       "GuildBattleFetterAttrType_Light",

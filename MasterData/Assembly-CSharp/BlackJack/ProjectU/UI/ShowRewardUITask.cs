@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ShowRewardUITask(string _1) : UITask(typeof(ShowRewardUITask).Name)
+public sealed class ShowRewardUITask(string p1) : UITask(typeof(ShowRewardUITask).Name)
 {
 	private bool m_canClick;
 
@@ -72,11 +72,11 @@ public sealed class ShowRewardUITask(string _1) : UITask(typeof(ShowRewardUITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ShowRewardUITask StartUITask(List<BagItem> _1, bool _1 = false, Action _1 = null, bool _1 = true, bool _1 = true, string _1 = "Normal")
+	public static ShowRewardUITask StartUITask(List<BagItem> p1, bool p2 = false, Action p3 = null, bool p4 = true, bool p5 = true, string p6 = "Normal")
 	{
 		List<BagItem> list = new List<BagItem>();
 		List<BagItem> list2 = new List<BagItem>();
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
 			if (item.m_type == ItemType.ItemType_SouShenOriginalCard)
 			{
@@ -94,17 +94,17 @@ public sealed class ShowRewardUITask(string _1) : UITask(typeof(ShowRewardUITask
 			{
 				list3.Add(item2.ItemConfig.FunParams.get_Item(0));
 			}
-			SouShenLotteryUITask.StartTask(list3, list3, _1: false, _1);
+			SouShenLotteryUITask.StartTask(list3, list3, p3: false, p3);
 			return null;
 		}
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ShowRewardUITask).Name);
-		uIIntentCustom.SetParam(Param_Items, _1);
-		uIIntentCustom.SetParam(Param_IsFirst, _1);
-		uIIntentCustom.SetParam(Param_OnFinished, _1);
-		uIIntentCustom.SetParam(Param_CanItemClick, _1);
-		uIIntentCustom.SetParam(Param_IsSort, _1);
-		uIIntentCustom.SetParam(Param_ModeType, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is ShowRewardUITask result))
+		uIIntentCustom.SetParam(Param_Items, p1);
+		uIIntentCustom.SetParam(Param_IsFirst, p2);
+		uIIntentCustom.SetParam(Param_OnFinished, p3);
+		uIIntentCustom.SetParam(Param_CanItemClick, p4);
+		uIIntentCustom.SetParam(Param_IsSort, p5);
+		uIIntentCustom.SetParam(Param_ModeType, p6);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is ShowRewardUITask result))
 		{
 			Debug.LogError("start ShowRewardUITask error! ");
 			return null;
@@ -112,10 +112,10 @@ public sealed class ShowRewardUITask(string _1) : UITask(typeof(ShowRewardUITask
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitDataFromIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -128,10 +128,10 @@ public sealed class ShowRewardUITask(string _1) : UITask(typeof(ShowRewardUITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitDataFromIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -220,12 +220,12 @@ public sealed class ShowRewardUITask(string _1) : UITask(typeof(ShowRewardUITask
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
 			m_canClick = false;
-			m_mainCtrl.SetCloseBtnTextActive(_1: false);
+			m_mainCtrl.SetCloseBtnTextActive(p1: false);
 			m_mainCtrl.UpdateModeType(m_currMode);
-			m_mainCtrl.PlayRewardState(_1: false, m_isFirstReward, () =>
+			m_mainCtrl.PlayRewardState(p1: false, m_isFirstReward, () =>
 			{
 				m_mainCtrl.UpdateRewardBg(m_showItems);
-				m_mainCtrl.SetCloseBtnTextActive(_1: true);
+				m_mainCtrl.SetCloseBtnTextActive(p1: true);
 				m_canClick = true;
 			});
 		}
@@ -241,8 +241,8 @@ public sealed class ShowRewardUITask(string _1) : UITask(typeof(ShowRewardUITask
 	{
 		if (!m_mainCtrl.m_clickBtnText.activeSelf)
 		{
-			m_mainCtrl.SetCloseBtnTextActive(_1: true);
-			m_mainCtrl.PlayRewardState(_1: true, m_isFirstReward);
+			m_mainCtrl.SetCloseBtnTextActive(p1: true);
+			m_mainCtrl.PlayRewardState(p1: true, m_isFirstReward);
 			m_delayCloseTime = 0.45f;
 		}
 		else
@@ -253,7 +253,7 @@ public sealed class ShowRewardUITask(string _1) : UITask(typeof(ShowRewardUITask
 			}
 			m_mainCtrl.CleanInfo();
 			Pause();
-			m_mainCtrl.gameObject.SetActiveSafely(_1: false);
+			m_mainCtrl.gameObject.SetActiveSafely(p2: false);
 			if (m_souShenCards.Count > 0)
 			{
 				List<int> list = new List<int>(8);
@@ -261,7 +261,7 @@ public sealed class ShowRewardUITask(string _1) : UITask(typeof(ShowRewardUITask
 				{
 					list.Add(souShenCard.ItemConfig.FunParams.get_Item(0));
 				}
-				SouShenLotteryUITask.StartTask(list, list, _1: false, m_actionOnFinished);
+				SouShenLotteryUITask.StartTask(list, list, p3: false, m_actionOnFinished);
 			}
 			else if (m_actionOnFinished != null)
 			{
@@ -293,7 +293,7 @@ public sealed class ShowRewardUITask(string _1) : UITask(typeof(ShowRewardUITask
 	{
 		MessageBox.Show(StringTableId.StringTableId_CampNewUnlockTip, () =>
 		{
-			ChangeCampUITask.StartTask(null, true);
+			ChangeCampUITask.StartTask(null, p2: true);
 		}, null);
 	}
 
@@ -309,28 +309,28 @@ public sealed class ShowRewardUITask(string _1) : UITask(typeof(ShowRewardUITask
 		return false;
 	}
 
-	private void InitDataFromIntent(UIIntentCustom _1)
+	private void InitDataFromIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_isFirstReward = _1.GetStructParam<bool>(Param_IsFirst);
-			List<BagItem> classParam = _1.GetClassParam<List<BagItem>>(Param_Items);
+			m_isFirstReward = p1.GetStructParam<bool>(Param_IsFirst);
+			List<BagItem> classParam = p1.GetClassParam<List<BagItem>>(Param_Items);
 			FliterBagItems(classParam);
-			m_actionOnFinished = _1.GetClassParam<Action>(Param_OnFinished);
-			m_canItemClick = _1.GetStructParam<bool>(Param_CanItemClick);
-			m_isSort = _1.GetStructParam<bool>(Param_IsSort);
-			m_currMode = _1.GetClassParam<string>(Param_ModeType);
+			m_actionOnFinished = p1.GetClassParam<Action>(Param_OnFinished);
+			m_canItemClick = p1.GetStructParam<bool>(Param_CanItemClick);
+			m_isSort = p1.GetStructParam<bool>(Param_IsSort);
+			m_currMode = p1.GetClassParam<string>(Param_ModeType);
 		}
 	}
 
-	private void FliterBagItems(List<BagItem> _1)
+	private void FliterBagItems(List<BagItem> p1)
 	{
 		m_showItems.Clear();
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return;
 		}
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
 			if (item.ItemConfig != null && item.ItemConfig.DirectUse)
 			{

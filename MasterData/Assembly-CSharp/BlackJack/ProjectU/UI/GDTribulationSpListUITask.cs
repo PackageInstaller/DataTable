@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GDTribulationSpListUITask(string _1) : UITask(_1)
+public class GDTribulationSpListUITask(string p1) : UITask(p1)
 {
 	private static string ParamKey_EntryId = "EntryId";
 
@@ -42,26 +42,26 @@ public class GDTribulationSpListUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(int _1, UIIntent _1, Action<bool> _1 = null)
+	public static void StartUITask(int p1, UIIntent p2, Action<bool> p3 = null)
 	{
-		if (GDTribulationMainUtil.IsFuncOpen(_1, _1: true))
+		if (GDTribulationMainUtil.IsFuncOpen(p1, p2: true))
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GDTribulationSpListUITask).Name);
-			uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
-			UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(GDTribulationSpListUITask).Name);
+			uIIntentReturnable.SetParam(ParamKey_EntryId, p1);
+			UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -110,11 +110,11 @@ public class GDTribulationSpListUITask(string _1) : UITask(_1)
 					ShowRewardUITask.StartUITask(new List<BagItem>
 					{
 						new BagItem(configDataItemInfo.ItemType, configDataItemInfo.ID, sPCharsReturnSpPoint)
-					}, _1: false, null, _1: true, _1: true, "ItemReturn");
+					}, p2: false, null, p4: true, p5: true, "ItemReturn");
 					GDTribulationSpUtil.UpdateSpCharacterSpPoint(m_entryId);
 				}
 			}
-			PlayUIProcess(m_mainCtrl.GetShowUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowUIProcess(p1: true));
 		}
 		if (configDataGDTribulationEntryInfo != null)
 		{
@@ -122,46 +122,46 @@ public class GDTribulationSpListUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		m_mainCtrl.DestroyPainting();
 		ReturnPrevUITask();
-		Singleton<EventManager>.Instance._0024vNb(EventID.GDTribulation_RefreshSpInfo);
-		PlayUIProcess(m_mainCtrl.GetCloseUIProcess(), _1: true, delegate
+		Singleton<EventManager>.Instance._0024bOb(EventID.GDTribulation_RefreshSpInfo);
+		PlayUIProcess(m_mainCtrl.GetCloseUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnCharItemClick(int _1)
+	private void OnCharItemClick(int p1)
 	{
-		if (_1 > 0 && GDTribulationMainUtil.IsFuncOpen(m_entryId, _1: true))
+		if (p1 > 0 && GDTribulationMainUtil.IsFuncOpen(m_entryId, p2: true))
 		{
-			StaticActor staticActor = EquipSeparatorWrapper.GetStaticActor(_1);
+			StaticActor staticActor = EquipSeparatorWrapper.GetStaticActor(p1);
 			if (staticActor == null)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_GDTSpCharacterNull.GetString());
 			}
-			else if (GDTribulationSPCharacterUITask.StartUITask(m_currIntent, m_entryId, _1) != null)
+			else if (GDTribulationSPCharacterUITask.StartUITask(m_currIntent, m_entryId, p1) != null)
 			{
 				Pause();
 			}
 		}
 	}
 
-	private void OnGetPath(ItemType _1, int _1)
+	private void OnGetPath(ItemType p1, int p2)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, m_currIntent);
+		ItemGetApproachUITask.StartUITask(p1, p2, m_currIntent);
 	}
 
-	private void OnFunctionClick(UIControllerBase _1)
+	private void OnFunctionClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_GDTribulationSPChar);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 		}

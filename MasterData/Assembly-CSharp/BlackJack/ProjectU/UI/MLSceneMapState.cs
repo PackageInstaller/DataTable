@@ -34,7 +34,7 @@ public class MLSceneMapState : MapBaseState
 		base.OnExit();
 	}
 
-	private IEnumerator OnEnterMLSceneCoroutine(int _1, UIIntent _1 = null)
+	private IEnumerator OnEnterMLSceneCoroutine(int p1, UIIntent p2 = null)
 	{
 		if (!(UIManager.Instance.FindUITaskWithName(typeof(LoadingUITask).Name) is LoadingUITask { State: Task.TaskState.Running }))
 		{
@@ -45,7 +45,7 @@ public class MLSceneMapState : MapBaseState
 			}
 		}
 		yield return CommonUITask.Instance.OnReleaseAssetWhenEnterCamp();
-		MultiplexLinearActivityMapTask sceneTask = MultiplexLinearActivityMapTask.StartTask(_1);
+		MultiplexLinearActivityMapTask sceneTask = MultiplexLinearActivityMapTask.StartTask(p1);
 		if (sceneTask == null)
 		{
 			LoadingUITask.StopLoadingUITask();
@@ -56,14 +56,14 @@ public class MLSceneMapState : MapBaseState
 			yield return 0;
 		}
 		CommonUITask.Instance.InitWhenEnterMap();
-		GuideUITask guideUITask = GuideUITask.StartTask(null);
-		yield return WaitUITask._0024Etb(guideUITask, WaitUITaskNtfType.LoadComplete);
+		GuideUITask p3 = GuideUITask.StartTask(null);
+		yield return WaitUITask._0024mTb(p3, WaitUITaskNtfType.LoadComplete);
 		MLActivityHudTask hudtask = sceneTask.StartHudUITask();
 		while (!hudtask.IsLayerInStack())
 		{
 			yield return 0;
 		}
-		MultiplexLinearActivityUITask wldtask = sceneTask.StartUITask(_1);
+		MultiplexLinearActivityUITask wldtask = sceneTask.StartUITask(p2);
 		while (!wldtask.IsLayerInStack())
 		{
 			yield return 0;

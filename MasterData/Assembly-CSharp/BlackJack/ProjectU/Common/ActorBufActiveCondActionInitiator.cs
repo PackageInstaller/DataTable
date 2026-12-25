@@ -4,13 +4,13 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufActiveCondActionInitiator : ActorBufActiveCondBase
 {
-	public ActorBufActiveCondActionInitiator(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondActionInitiator(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		return _1._0024El()._0024iDd() == _1._0024al();
+		return p1._0024El()._0024kEd() == p1._0024al();
 	}
 }

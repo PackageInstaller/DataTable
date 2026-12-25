@@ -33,21 +33,21 @@ public class PeakArenaGradeUpUIController : UIControllerBase
 		m_closeBtn.onClick.AddListener(OnCloseBtnClicked);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		PeakArenaUtils.AttachGradeIcon(_1, m_attachRoot.transform, _1: true);
-		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(_1);
+		PeakArenaUtils.AttachGradeIcon(p1, m_attachRoot.transform, p3: true);
+		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(p1);
 		if (configDataPeakArenaDanInfo != null)
 		{
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CongratulationPeakArenaGradeUp);
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_CongratulationPeakArenaGradeUp);
 			m_remindText.text = string.Format(format, configDataPeakArenaDanInfo.Name);
 			m_remindText.enabled = true;
-			m_starStateCtrl.SetActiveSafely(_1: true);
+			m_starStateCtrl.SetActiveSafely(p2: true);
 			m_starStateCtrl.SetToUIStateExtra(configDataPeakArenaDanInfo.BaselineStar.ToString());
 		}
 		else
 		{
-			m_starStateCtrl.SetActiveSafely(_1: false);
+			m_starStateCtrl.SetActiveSafely(p2: false);
 			m_remindText.enabled = false;
 		}
 	}
@@ -57,13 +57,13 @@ public class PeakArenaGradeUpUIController : UIControllerBase
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

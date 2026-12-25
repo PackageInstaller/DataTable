@@ -12,8 +12,8 @@ public class CharacterWeaponLevelConditionInfo : DelegateSingleParamBoolConditio
 		AddParamInfo(EDelegateConditionParamType.Number);
 	}
 
-	public override bool Check(IStaticActor _1)
+	public override bool Check(IStaticActor p1)
 	{
-		return _1._0024QiC() >= GetParam(0);
+		return p1._0024MjC() >= GetParam(0);
 	}
 }

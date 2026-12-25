@@ -129,16 +129,16 @@ public sealed class EquipSeparatorEquipSoulAck : IMessage<EquipSeparatorEquipSou
 	}
 
 	[DebuggerNonUserCode]
-	public EquipSeparatorEquipSoulAck(EquipSeparatorEquipSoulAck _1)
+	public EquipSeparatorEquipSoulAck(EquipSeparatorEquipSoulAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		ESType_ = _1.ESType_;
-		CharId_ = _1.CharId_;
-		SoulInstanceId_ = _1.SoulInstanceId_;
-		SlotIndex_ = _1.SlotIndex_;
-		Equip_ = _1.Equip_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		ESType_ = p1.ESType_;
+		CharId_ = p1.CharId_;
+		SoulInstanceId_ = p1.SoulInstanceId_;
+		SlotIndex_ = p1.SlotIndex_;
+		Equip_ = p1.Equip_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class EquipSeparatorEquipSoulAck : IMessage<EquipSeparatorEquipSou
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as EquipSeparatorEquipSoulAck);
+		return Equals(p1 as EquipSeparatorEquipSoulAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(EquipSeparatorEquipSoulAck _1)
+	public bool Equals(EquipSeparatorEquipSoulAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (ESType != _1.ESType)
+		if (ESType != p1.ESType)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (SoulInstanceId != _1.SoulInstanceId)
+		if (SoulInstanceId != p1.SoulInstanceId)
 		{
 			return false;
 		}
-		if (SlotIndex != _1.SlotIndex)
+		if (SlotIndex != p1.SlotIndex)
 		{
 			return false;
 		}
-		if (Equip != _1.Equip)
+		if (Equip != p1.Equip)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class EquipSeparatorEquipSoulAck : IMessage<EquipSeparatorEquipSou
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (ESType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ESType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ESType);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharId);
 		}
 		if (SoulInstanceId != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(SoulInstanceId);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(SoulInstanceId);
 		}
 		if (SlotIndex != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SlotIndex);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SlotIndex);
 		}
 		if (Equip)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(Equip);
+			p1.WriteRawTag(48);
+			p1.WriteBool(Equip);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class EquipSeparatorEquipSoulAck : IMessage<EquipSeparatorEquipSou
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(EquipSeparatorEquipSoulAck _1)
+	public void MergeFrom(EquipSeparatorEquipSoulAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.ESType != 0)
+			if (p1.ESType != 0)
 			{
-				ESType = _1.ESType;
+				ESType = p1.ESType;
 			}
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.SoulInstanceId != 0L)
+			if (p1.SoulInstanceId != 0L)
 			{
-				SoulInstanceId = _1.SoulInstanceId;
+				SoulInstanceId = p1.SoulInstanceId;
 			}
-			if (_1.SlotIndex != 0)
+			if (p1.SlotIndex != 0)
 			{
-				SlotIndex = _1.SlotIndex;
+				SlotIndex = p1.SlotIndex;
 			}
-			if (_1.Equip)
+			if (p1.Equip)
 			{
-				Equip = _1.Equip;
+				Equip = p1.Equip;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				ESType = _1.ReadInt32();
+				ESType = p1.ReadInt32();
 				break;
 			case 24u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 32u:
-				SoulInstanceId = _1.ReadInt64();
+				SoulInstanceId = p1.ReadInt64();
 				break;
 			case 40u:
-				SlotIndex = _1.ReadInt32();
+				SlotIndex = p1.ReadInt32();
 				break;
 			case 48u:
-				Equip = _1.ReadBool();
+				Equip = p1.ReadBool();
 				break;
 			}
 		}

@@ -139,17 +139,17 @@ public sealed class ConfigDataXianJianGenerateEnemy : IMessage<ConfigDataXianJia
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXianJianGenerateEnemy(ConfigDataXianJianGenerateEnemy _1)
+	public ConfigDataXianJianGenerateEnemy(ConfigDataXianJianGenerateEnemy p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		StageOneTotalHP_ = _1.StageOneTotalHP_;
-		StageTwoTotalHP_ = _1.StageTwoTotalHP_;
-		StageThreeTotalHP_ = _1.StageThreeTotalHP_;
-		Level_ = _1.Level_;
-		Group_ = _1.Group_;
-		SpawnRule_ = _1.SpawnRule_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		StageOneTotalHP_ = p1.StageOneTotalHP_;
+		StageTwoTotalHP_ = p1.StageTwoTotalHP_;
+		StageThreeTotalHP_ = p1.StageThreeTotalHP_;
+		Level_ = p1.Level_;
+		Group_ = p1.Group_;
+		SpawnRule_ = p1.SpawnRule_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -159,51 +159,51 @@ public sealed class ConfigDataXianJianGenerateEnemy : IMessage<ConfigDataXianJia
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXianJianGenerateEnemy);
+		return Equals(p1 as ConfigDataXianJianGenerateEnemy);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXianJianGenerateEnemy _1)
+	public bool Equals(ConfigDataXianJianGenerateEnemy p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (StageOneTotalHP != _1.StageOneTotalHP)
+		if (StageOneTotalHP != p1.StageOneTotalHP)
 		{
 			return false;
 		}
-		if (StageTwoTotalHP != _1.StageTwoTotalHP)
+		if (StageTwoTotalHP != p1.StageTwoTotalHP)
 		{
 			return false;
 		}
-		if (StageThreeTotalHP != _1.StageThreeTotalHP)
+		if (StageThreeTotalHP != p1.StageThreeTotalHP)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		if (!SpawnRule_.Equals(_1.SpawnRule_))
+		if (!SpawnRule_.Equals(p1.SpawnRule_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -249,42 +249,42 @@ public sealed class ConfigDataXianJianGenerateEnemy : IMessage<ConfigDataXianJia
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (StageOneTotalHP != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(StageOneTotalHP);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(StageOneTotalHP);
 		}
 		if (StageTwoTotalHP != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StageTwoTotalHP);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StageTwoTotalHP);
 		}
 		if (StageThreeTotalHP != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(StageThreeTotalHP);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(StageThreeTotalHP);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Level);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Group);
 		}
-		SpawnRule_.WriteTo(_1, _repeated_SpawnRule_codec);
+		SpawnRule_.WriteTo(p1, _repeated_SpawnRule_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -325,40 +325,40 @@ public sealed class ConfigDataXianJianGenerateEnemy : IMessage<ConfigDataXianJia
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXianJianGenerateEnemy _1)
+	public void MergeFrom(ConfigDataXianJianGenerateEnemy p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.StageOneTotalHP != 0)
+		if (p1.StageOneTotalHP != 0)
 		{
-			StageOneTotalHP = _1.StageOneTotalHP;
+			StageOneTotalHP = p1.StageOneTotalHP;
 		}
-		if (_1.StageTwoTotalHP != 0)
+		if (p1.StageTwoTotalHP != 0)
 		{
-			StageTwoTotalHP = _1.StageTwoTotalHP;
+			StageTwoTotalHP = p1.StageTwoTotalHP;
 		}
-		if (_1.StageThreeTotalHP != 0)
+		if (p1.StageThreeTotalHP != 0)
 		{
-			StageThreeTotalHP = _1.StageThreeTotalHP;
+			StageThreeTotalHP = p1.StageThreeTotalHP;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.Group != 0)
+		if (p1.Group != 0)
 		{
-			Group = _1.Group;
+			Group = p1.Group;
 		}
 		if (SpawnRule_ == CommonFields.DefaultXianJianGenerateEnemys)
 		{
 			SpawnRule_ = CommonFields.TempXianJianGenerateEnemys;
-			SpawnRule_.Add(_1.SpawnRule_);
+			SpawnRule_.Add(p1.SpawnRule_);
 			if (SpawnRule_.Count != 0)
 			{
 				CommonFields.TempXianJianGenerateEnemys = new RepeatedField<XianJianGenerateEnemy>();
@@ -370,45 +370,45 @@ public sealed class ConfigDataXianJianGenerateEnemy : IMessage<ConfigDataXianJia
 		}
 		else
 		{
-			SpawnRule_.Add(_1.SpawnRule_);
+			SpawnRule_.Add(p1.SpawnRule_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				StageOneTotalHP = _1.ReadInt32();
+				StageOneTotalHP = p1.ReadInt32();
 				break;
 			case 32u:
-				StageTwoTotalHP = _1.ReadInt32();
+				StageTwoTotalHP = p1.ReadInt32();
 				break;
 			case 40u:
-				StageThreeTotalHP = _1.ReadInt32();
+				StageThreeTotalHP = p1.ReadInt32();
 				break;
 			case 48u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 56u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			case 66u:
 				if (SpawnRule_ == CommonFields.DefaultXianJianGenerateEnemys)
 				{
 					SpawnRule_ = CommonFields.TempXianJianGenerateEnemys;
-					SpawnRule_.AddEntriesFrom(_1, _repeated_SpawnRule_codec);
+					SpawnRule_.AddEntriesFrom(p1, _repeated_SpawnRule_codec);
 					if (SpawnRule_.Count != 0)
 					{
 						CommonFields.TempXianJianGenerateEnemys = new RepeatedField<XianJianGenerateEnemy>();
@@ -420,7 +420,7 @@ public sealed class ConfigDataXianJianGenerateEnemy : IMessage<ConfigDataXianJia
 				}
 				else
 				{
-					SpawnRule_.AddEntriesFrom(_1, _repeated_SpawnRule_codec);
+					SpawnRule_.AddEntriesFrom(p1, _repeated_SpawnRule_codec);
 				}
 				break;
 			}

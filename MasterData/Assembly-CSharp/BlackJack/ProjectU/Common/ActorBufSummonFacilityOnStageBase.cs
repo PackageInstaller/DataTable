@@ -4,21 +4,21 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufSummonFacilityOnStageBase : ActorBufSummonFacility
 {
-	protected ActorBufSummonFacilityOnStageBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufSummonFacilityOnStageBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override Grid2D? _0024LMC(BattleActorBase _1)
+	protected override Grid2D? _0024kNC(BattleActorBase p1)
 	{
-		if (_0024nMC())
+		if (_0024LNC())
 		{
 			return null;
 		}
-		return base._0024LMC(_1);
+		return base._0024kNC(p1);
 	}
 
-	protected override bool _0024mMC()
+	protected override bool _0024KNC()
 	{
 		if (m_confInfo.FuncParams.Count > 4)
 		{
@@ -27,7 +27,7 @@ public abstract class ActorBufSummonFacilityOnStageBase : ActorBufSummonFacility
 		return false;
 	}
 
-	protected override bool _0024HMC()
+	protected override bool _0024FNC()
 	{
 		if (m_confInfo.FuncParams.Count > 5)
 		{
@@ -36,7 +36,7 @@ public abstract class ActorBufSummonFacilityOnStageBase : ActorBufSummonFacility
 		return false;
 	}
 
-	protected override int _0024iMC()
+	protected override int _0024gNC()
 	{
 		if (m_confInfo.FuncParams.Count > 6)
 		{
@@ -45,7 +45,7 @@ public abstract class ActorBufSummonFacilityOnStageBase : ActorBufSummonFacility
 		return 0;
 	}
 
-	protected override bool _0024IMC()
+	protected override bool _0024GNC()
 	{
 		if (m_confInfo.FuncParams.Count > 7)
 		{
@@ -54,7 +54,7 @@ public abstract class ActorBufSummonFacilityOnStageBase : ActorBufSummonFacility
 		return false;
 	}
 
-	protected override bool _0024MMC()
+	protected override bool _0024lNC()
 	{
 		if (m_confInfo.FuncParams.Count > 8)
 		{
@@ -63,7 +63,7 @@ public abstract class ActorBufSummonFacilityOnStageBase : ActorBufSummonFacility
 		return false;
 	}
 
-	protected override bool _0024nMC()
+	protected override bool _0024LNC()
 	{
 		if (m_confInfo.FuncParams.Count > 9)
 		{

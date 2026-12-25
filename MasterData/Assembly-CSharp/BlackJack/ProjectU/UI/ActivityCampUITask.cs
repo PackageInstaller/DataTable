@@ -13,7 +13,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class ActivityCampUITask(string _1) : UITask(_1)
+public class ActivityCampUITask(string p1) : UITask(p1)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -44,23 +44,23 @@ public class ActivityCampUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ActivityCampUITask StartTask(UIIntent _1)
+	public static ActivityCampUITask StartTask(UIIntent p1)
 	{
 		Debug.Log($"ActivityCampUITask StartTask\r\n{new StackTrace()}");
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ActivityCampUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as ActivityCampUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(ActivityCampUITask).Name);
+		return UIManager.Instance.StartUITask(p2, p2: true) as ActivityCampUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -74,10 +74,10 @@ public class ActivityCampUITask(string _1) : UITask(_1)
 		base.OnPause();
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -128,59 +128,59 @@ public class ActivityCampUITask(string _1) : UITask(_1)
 		Singleton<FunctionOpenManager>.Instance.RefreshUI(m_ctrl.gameObject.name);
 	}
 
-	public new void ShowOrHideLayer(bool _1, SceneLayerBase _1 = null)
+	public new void ShowOrHideLayer(bool p1, SceneLayerBase p2 = null)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1 = MainLayer;
+			p2 = MainLayer;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
-			if (_1.State != SceneLayerBase.LayerState.InStack)
+			if (p2.State != SceneLayerBase.LayerState.InStack)
 			{
-				SceneManager.Instance.PushLayer(_1);
+				SceneManager.Instance.PushLayer(p2);
 			}
 		}
-		else if (_1.State == SceneLayerBase.LayerState.InStack)
+		else if (p2.State == SceneLayerBase.LayerState.InStack)
 		{
-			SceneManager.Instance.PopLayer(_1);
+			SceneManager.Instance.PopLayer(p2);
 		}
 	}
 
-	public void ShowUIState(Action<UIProcess, bool> _1 = null)
+	public void ShowUIState(Action<UIProcess, bool> p1 = null)
 	{
 		if (MainLayer.State != SceneLayerBase.LayerState.InStack || State != TaskState.Running)
 		{
 			return;
 		}
-		PlayUIProcessSafe(m_ctrl.CreateShowUIProcess(), delegate
+		PlayUIProcessSafe(m_ctrl.CreateShowUIProcess(), (UIProcess uIProcess, bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1(null, arg2: true);
+				p1(null, arg2: true);
 			}
 		});
 	}
 
-	private void PlayUIProcessSafe(UIProcess _1, Action<UIProcess, bool> _1 = null)
+	private void PlayUIProcessSafe(UIProcess p1, Action<UIProcess, bool> p2 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlayUIProcess(_1, _1: true, _1);
+			PlayUIProcess(p1, p2: true, p2);
 		}
 	}
 
-	private void OnClose(UIControllerBase _1)
+	private void OnClose(UIControllerBase p1)
 	{
 		if (WorldMapUtil.GetCurMapInfo().Type == WorldMapType.WorldMapType_XianJian)
 		{
-			int num = 16;
-			ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(num);
-			Singleton<HappeningManager>.Instance.ChangeWorldMap(configDataWorldMapInfo.ReturnWorldMapId, WorldMapPipeType.MapChange, delegate
+			int p2 = 16;
+			ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p2);
+			Singleton<HappeningManager>.Instance.ChangeWorldMap(configDataWorldMapInfo.ReturnWorldMapId, WorldMapPipeType.MapChange, (WorldMapPipeType worldMapPipeType) =>
 			{
 				MapTask.Close();
 			});
@@ -197,7 +197,7 @@ public class ActivityCampUITask(string _1) : UITask(_1)
 		});
 	}
 
-	public void OnGotoWorld(UIControllerBase _1)
+	public void OnGotoWorld(UIControllerBase p1)
 	{
 		if (MapTask.CheckCanLeaveCamp() && WorldMapUtil.CheckQianNvOpen())
 		{
@@ -205,17 +205,17 @@ public class ActivityCampUITask(string _1) : UITask(_1)
 		}
 	}
 
-	public void OpenUnRealSea(int _1)
+	public void OpenUnRealSea(int p1)
 	{
 		if (MapTask.CheckCanLeaveCamp() && WorldMapUtil.CheckQianNvOpen())
 		{
-			UnRealSeaManualUITask_V3.StartUITask(ActivityCampMapTask.CurrentActivityID(), _1, CurrentIntent);
+			UnRealSeaManualUITask_V3.StartUITask(ActivityCampMapTask.CurrentActivityID(), p1, CurrentIntent);
 		}
 	}
 
-	public void OnChallenge(UIControllerBase _1)
+	public void OnChallenge(UIControllerBase p1)
 	{
-		if (!XianJianChallengeUtils.CheckXianJianChallenge(_1: true))
+		if (!XianJianChallengeUtils.CheckXianJianChallenge(p1: true))
 		{
 			AudioPlayUtility.PlayUISound("UI_General_ButtonClick_6");
 			return;
@@ -225,18 +225,18 @@ public class ActivityCampUITask(string _1) : UITask(_1)
 		XianJianChallengeUITask.StartUITask(m_currIntent);
 	}
 
-	public void OnSelectCard(UIControllerBase _1)
+	public void OnSelectCard(UIControllerBase p1)
 	{
 		m_ctrl.ResetSelectCardRedPoint();
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_QianNv);
-		if (activityInfo == null || activityInfo._0024QIe() == null || activityInfo._0024QIe().OperationalActivityParms.Count == 0)
+		if (activityInfo == null || activityInfo._0024Fke() == null || activityInfo._0024Fke().OperationalActivityParms.Count == 0)
 		{
 			Debug.LogError("activitycamp == null || activitycamp.GetConfig() == null || activitycamp.GetConfig().OperationalActivityParms.Count == 0");
 			return;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityInfo._0024QIe();
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityInfo._0024Fke();
 		int selectCardPoolId = ((OperateActivityUIUtil.IsActivityOpen(activityInfo) && configDataOperationalActivityInfo.OperationalActivityParms.Count > 0) ? configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P2 : 0);
-		if (selectCardPoolId > 0 && activityInfo._0024QIe().ActivityType == OperationalActivityType.OperationalActivityType_QianNv && GameStaticVar.gamePlayer._0024dxD(selectCardPoolId, out var _))
+		if (selectCardPoolId > 0 && activityInfo._0024Fke().ActivityType == OperationalActivityType.OperationalActivityType_QianNv && GameStaticVar.gamePlayer._0024fyD(selectCardPoolId, out var _))
 		{
 			MessageBox.Show(StringTableId.StringTableId_ManualUnlockCardPoolTip, () =>
 			{
@@ -253,7 +253,7 @@ public class ActivityCampUITask(string _1) : UITask(_1)
 					}
 					else
 					{
-						if (GameStaticVar.gamePlayer._0024zWD(selectCardPoolId) <= GameStaticVar.playerContext.GetCurrServerTime())
+						if (GameStaticVar.gamePlayer._0024byD(selectCardPoolId) <= GameStaticVar.playerContext.GetCurrServerTime())
 						{
 							selectCardPoolId = 0;
 						}
@@ -269,7 +269,7 @@ public class ActivityCampUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void JumpToSelectCardUI(int _1)
+	private void JumpToSelectCardUI(int p1)
 	{
 		Pause();
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
@@ -277,11 +277,11 @@ public class ActivityCampUITask(string _1) : UITask(_1)
 			SelectCardUITask.StartTask(CurrentIntent, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(SelectCardUITask));
-			}, _1);
+			}, p1);
 		});
 	}
 
-	public void OnDiaryCb(UIControllerBase _1)
+	public void OnDiaryCb(UIControllerBase p1)
 	{
 		if (WorldMapUtil.CheckXianJianOpen())
 		{
@@ -289,7 +289,7 @@ public class ActivityCampUITask(string _1) : UITask(_1)
 		}
 	}
 
-	public void OnGoStoryCb(UIControllerBase _1)
+	public void OnGoStoryCb(UIControllerBase p1)
 	{
 		ActivityCampMemoryUITask.StartUITask(CurrentIntent);
 	}

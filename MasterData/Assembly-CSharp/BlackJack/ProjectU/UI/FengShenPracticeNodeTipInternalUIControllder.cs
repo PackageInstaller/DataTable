@@ -43,20 +43,19 @@ public class FengShenPracticeNodeTipInternalUIControllder : UIControllerBase
 	[AutoBind("./CostSpendText", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_costSpendText;
 
-	public void ShowSkillDesc(int _1)
+	public void ShowSkillDesc(int p1)
 	{
-		m_nodeId = _1;
-		ConfigDataFengShenPracticeNodeInfo configDataFengShenPracticeNodeInfo = ConfigDataLoader.Instance.GetConfigDataFengShenPracticeNodeInfo(_1);
+		m_nodeId = p1;
+		ConfigDataFengShenPracticeNodeInfo configDataFengShenPracticeNodeInfo = ConfigDataLoader.Instance.GetConfigDataFengShenPracticeNodeInfo(p1);
 		if (configDataFengShenPracticeNodeInfo != null)
 		{
 			m_nameText.SetTextSafely(configDataFengShenPracticeNodeInfo.Name);
-			string text = ConfigDataUtils._0024MGb(configDataFengShenPracticeNodeInfo.DescStrKey);
+			string text = ConfigDataUtils._0024Shb(configDataFengShenPracticeNodeInfo.DescStrKey);
 			m_skillDesc.text = text;
 			if (configDataFengShenPracticeNodeInfo.UnlockFaBaoId != 0)
 			{
 				ConfigDataSkillInfo skillInfoByFaBaoId = FengShenGameUtil.GetSkillInfoByFaBaoId(configDataFengShenPracticeNodeInfo.UnlockFaBaoId);
-				SkillTypeEnum skillType = SBSectMechanismUIUtil.GetSkillType(skillInfoByFaBaoId.ID);
-				SkillUIInfo skillUIInfo = new SkillUIInfo(skillInfoByFaBaoId.ID, skillType);
+				SkillUIInfo skillUIInfo = new SkillUIInfo(p2: SBSectMechanismUIUtil.GetSkillType(skillInfoByFaBaoId.ID), p1: skillInfoByFaBaoId.ID);
 				m_typeText.text = skillUIInfo.m_typeValue;
 				m_cdText.text = skillUIInfo.m_cdValue;
 				m_skillSelectRangeText.text = skillUIInfo.m_selectRangleValue;
@@ -64,17 +63,17 @@ public class FengShenPracticeNodeTipInternalUIControllder : UIControllerBase
 			}
 			else
 			{
-				string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenPassiveSkillTip);
+				string text2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_FengShenPassiveSkillTip);
 				m_typeText.text = text2;
 				string text3 = "-";
 				m_cdText.text = text3;
 				m_skillSelectRangeText.text = text3;
 				m_skillRangeText.text = text3;
 			}
-			m_costSpendText.SetActiveSafely(_1: false);
-			m_costGroup.SetActiveSafely(_1: false);
-			m_buttonGroup.SetActiveSafely(_1: false);
-			gameObject.SetActiveSafely(_1: true);
+			m_costSpendText.SetActiveSafely(p2: false);
+			m_costGroup.SetActiveSafely(p2: false);
+			m_buttonGroup.SetActiveSafely(p2: false);
+			gameObject.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -87,15 +86,15 @@ public class FengShenPracticeNodeTipInternalUIControllder : UIControllerBase
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("skill") && EventOnLinkCb != null)
+		if (p1.Equals("skill") && EventOnLinkCb != null)
 		{
-			EventOnLinkCb(_1);
+			EventOnLinkCb(p2);
 		}
-		else if (_1.Equals("buff") && EventOnBufLinkCb != null)
+		else if (p1.Equals("buff") && EventOnBufLinkCb != null)
 		{
-			EventOnBufLinkCb(_1);
+			EventOnBufLinkCb(p2);
 		}
 	}
 }

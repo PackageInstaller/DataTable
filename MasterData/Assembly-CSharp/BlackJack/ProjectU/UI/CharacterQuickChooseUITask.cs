@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CharacterQuickChooseUITask(string _1) : UITask(typeof(CharacterQuickChooseUITask).Name)
+public class CharacterQuickChooseUITask(string p1) : UITask(typeof(CharacterQuickChooseUITask).Name)
 {
 	public enum CharQuickType
 	{
@@ -45,24 +45,24 @@ public class CharacterQuickChooseUITask(string _1) : UITask(typeof(CharacterQuic
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CharacterQuickChooseUITask StartUITask(CharQuickType _1, int _1, UIIntent _1, Action _1 = null)
+	public static CharacterQuickChooseUITask StartUITask(CharQuickType p1, int p2, UIIntent p3, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CharacterQuickChooseUITask).Name);
-		uIIntentReturnable.SetParam("CharQuickType", _1);
-		uIIntentReturnable.SetParam("CharId", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(CharacterQuickChooseUITask).Name);
+		uIIntentReturnable.SetParam("CharQuickType", p1);
+		uIIntentReturnable.SetParam("CharId", p2);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as CharacterQuickChooseUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -101,13 +101,13 @@ public class CharacterQuickChooseUITask(string _1) : UITask(typeof(CharacterQuic
 		m_mainCtrl.UpdatePanel(m_quickType, m_charId);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -116,18 +116,18 @@ public class CharacterQuickChooseUITask(string _1) : UITask(typeof(CharacterQuic
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_quickType = uIIntentCustom.GetStructParam<CharQuickType>("CharQuickType");
 			m_charId = uIIntentCustom.GetStructParam<int>("CharId");
 		}
 	}
 
-	private void CharChg(CharacterShowInfo _1)
+	private void CharChg(CharacterShowInfo p1)
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.QuickChgChar, _1.m_info._0024MIC());
+		Singleton<EventManager>.Instance._0024BOb(EventID.QuickChgChar, p1.m_info._0024IJC());
 		Pause();
 	}
 }

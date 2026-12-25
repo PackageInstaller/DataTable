@@ -36,9 +36,9 @@ public abstract class PrefabResourceContainerBase : MonoBehaviour
 
 	protected bool m_isRecachedAllAssets;
 
-	public bool TryGetAsset(string _1, out UnityEngine.Object _1)
+	public bool TryGetAsset(string p1, out UnityEngine.Object p2)
 	{
-		_1 = null;
+		p2 = null;
 		if (!Application.isEditor || (GameManager.Instance != null && GameManager.Instance.GameClientSetting.ResourcesSetting.LoadAssetFromBundleInEditor))
 		{
 			if (m_assetCacheList == null)
@@ -47,48 +47,48 @@ public abstract class PrefabResourceContainerBase : MonoBehaviour
 			}
 			foreach (AssetCacheItem assetCache in m_assetCacheList)
 			{
-				if (assetCache.Name == _1)
+				if (assetCache.Name == p1)
 				{
-					_1 = assetCache.RuntimeAssetCache;
+					p2 = assetCache.RuntimeAssetCache;
 					return true;
 				}
 			}
 			return false;
 		}
-		AssetCacheItem cacheItemFromList = GetCacheItemFromList(_1);
+		AssetCacheItem cacheItemFromList = GetCacheItemFromList(p1);
 		if (cacheItemFromList != null)
 		{
-			_1 = cacheItemFromList.Asset;
+			p2 = cacheItemFromList.Asset;
 			return true;
 		}
 		return false;
 	}
 
-	public UnityEngine.Object GetAsset(string _1)
+	public UnityEngine.Object GetAsset(string p1)
 	{
-		if (TryGetAsset(_1, out var _2))
+		if (TryGetAsset(p1, out var p2))
 		{
-			return _2;
+			return p2;
 		}
 		return null;
 	}
 
-	public T GetAsset<T>(string _1) where T : UnityEngine.Object
+	public T GetAsset<T>(string p1) where T : UnityEngine.Object
 	{
-		return GetAsset(_1) as T;
+		return GetAsset(p1) as T;
 	}
 
-	public IEnumerable GetAssetAsync(string _1, Action<UnityEngine.Object> _1, bool _1 = false)
+	public IEnumerable GetAssetAsync(string p1, Action<UnityEngine.Object> p2, bool p3 = false)
 	{
-		if (TryGetAsset(_1, out var asset))
+		if (TryGetAsset(p1, out var asset))
 		{
-			_1(asset);
+			p2(asset);
 			yield break;
 		}
-		AssetCacheItem item = GetCacheItemFromList(_1);
+		AssetCacheItem item = GetCacheItemFromList(p1);
 		if (item == null)
 		{
-			_1(null);
+			p2(null);
 			yield break;
 		}
 		if (m_rawAssetCacheDict == null)
@@ -100,7 +100,7 @@ public abstract class PrefabResourceContainerBase : MonoBehaviour
 			IEnumerator iter = ResourceManager.Instance.LoadAsset(item.AssetPath, (string text, UnityEngine.Object obj) =>
 			{
 				asset = obj;
-			}, _1: false, _1);
+			}, p3: false, p3);
 			while (iter.MoveNext())
 			{
 				yield return null;
@@ -108,15 +108,15 @@ public abstract class PrefabResourceContainerBase : MonoBehaviour
 			item.RuntimeAssetCache = asset;
 			m_assetCacheList.Add(item);
 			m_rawAssetCacheDict.set_Item(item.AssetPath, asset);
-			_1(asset);
+			p2(asset);
 		}
 		else
 		{
-			_1(item.Asset);
+			p2(item.Asset);
 		}
 	}
 
-	public IEnumerable StartLazyLoadBackground(bool _1 = true)
+	public IEnumerable StartLazyLoadBackground(bool p1 = true)
 	{
 		HashSet<string> hashSet = new HashSet<string>();
 		foreach (AssetCacheItem asset in AssetList)
@@ -126,24 +126,24 @@ public abstract class PrefabResourceContainerBase : MonoBehaviour
 				hashSet.Add(asset.AssetPath);
 			}
 		}
-		IEnumerator iter = LoadAndCacheAsset(hashSet, _1);
+		IEnumerator iter = LoadAndCacheAsset(hashSet, p1);
 		while (iter.MoveNext())
 		{
 			yield return null;
 		}
 	}
 
-	public IEnumerable StartLazyLoadBackground(List<string> _1, bool _1 = true)
+	public IEnumerable StartLazyLoadBackground(List<string> p1, bool p2 = true)
 	{
 		HashSet<string> hashSet = new HashSet<string>();
 		foreach (AssetCacheItem asset in AssetList)
 		{
-			if (asset.LazyLoad && asset.RuntimeAssetCache == null && !string.IsNullOrEmpty(asset.AssetPath) && _1.Contains(asset.Name))
+			if (asset.LazyLoad && asset.RuntimeAssetCache == null && !string.IsNullOrEmpty(asset.AssetPath) && p1.Contains(asset.Name))
 			{
 				hashSet.Add(asset.AssetPath);
 			}
 		}
-		IEnumerator iter = LoadAndCacheAsset(hashSet, _1);
+		IEnumerator iter = LoadAndCacheAsset(hashSet, p2);
 		while (iter.MoveNext())
 		{
 			yield return null;
@@ -167,16 +167,16 @@ public abstract class PrefabResourceContainerBase : MonoBehaviour
 				hashSet.Add(asset.AssetPath);
 			}
 		}
-		IEnumerator iter = LoadAndCacheAsset(hashSet, _1: false);
+		IEnumerator iter = LoadAndCacheAsset(hashSet, p2: false);
 		while (iter.MoveNext())
 		{
 			yield return null;
 		}
 	}
 
-	protected IEnumerator LoadAndCacheAsset(HashSet<string> _1, bool _1)
+	protected IEnumerator LoadAndCacheAsset(HashSet<string> p1, bool p2)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			yield break;
 		}
@@ -185,10 +185,10 @@ public abstract class PrefabResourceContainerBase : MonoBehaviour
 			m_rawAssetCacheDict = new Dictionary<string, UnityEngine.Object>();
 		}
 		bool isLoadAssetsEnd = false;
-		ResourceManager.Instance.StartLoadAssetsCorutine(_1, m_rawAssetCacheDict, () =>
+		ResourceManager.Instance.StartLoadAssetsCorutine(p1, m_rawAssetCacheDict, () =>
 		{
 			isLoadAssetsEnd = true;
-		}, _1);
+		}, p2);
 		while (!isLoadAssetsEnd)
 		{
 			yield return null;
@@ -207,11 +207,11 @@ public abstract class PrefabResourceContainerBase : MonoBehaviour
 		}
 	}
 
-	private AssetCacheItem GetCacheItemFromList(string _1)
+	private AssetCacheItem GetCacheItemFromList(string p1)
 	{
 		foreach (AssetCacheItem asset in AssetList)
 		{
-			if (asset.Name == _1)
+			if (asset.Name == p1)
 			{
 				return asset;
 			}

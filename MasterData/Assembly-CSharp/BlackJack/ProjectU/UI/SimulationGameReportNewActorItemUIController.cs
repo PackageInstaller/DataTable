@@ -14,9 +14,9 @@ public class SimulationGameReportNewActorItemUIController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_text;
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		ConfigDataSimulationGameActorInfo configDataSimulationGameActorInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameActorInfo(_1);
+		ConfigDataSimulationGameActorInfo configDataSimulationGameActorInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameActorInfo(p1);
 		if (configDataSimulationGameActorInfo != null)
 		{
 			m_headIconImage.SetSpriteSafely(UIUtility.GetPlayerSmallHeadIconImageName(configDataSimulationGameActorInfo.CharId));

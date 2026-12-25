@@ -6,11 +6,11 @@ namespace ProjectU.LogicComp.Comp.Client;
 
 public interface IGlobalEventOfChasm : IGlobalEventOfChasmBase
 {
-	void UpdateGlobalEventOfChasm(ProChasmInfo _1);
+	void UpdateGlobalEventOfChasm(ProChasmInfo p1);
 
 	IEnumerable<ChasmSubmitInfo> GetChasmSubmitItemInfos();
 
-	void AddChasmSubmitItemInfo(ChasmSubmitInfo _1);
+	void AddChasmSubmitItemInfo(ChasmSubmitInfo p1);
 
 	void ClearChasmSubmitItemInfos();
 

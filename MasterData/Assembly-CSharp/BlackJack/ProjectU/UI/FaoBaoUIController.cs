@@ -5,7 +5,6 @@ using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
 using BlackJack.ProjectU.Utility;
-using FixMath.NET;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -134,17 +133,17 @@ public class FaoBaoUIController : UIControllerBase
 
 	public event Action<FaBaoActor, ConfigDataFaBaoForgeSlotInfo> EventOnFaBaoLingJiClick;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdateView(int _1, FaoBaoUITask.FaBaoUIType _1)
+	public void UpdateView(int p1, FaoBaoUITask.FaBaoUIType p2)
 	{
-		m_faBaoId = _1;
-		m_uiType = _1;
-		CurFaBaoConf = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_1);
-		CurFaBaoActor = GameStaticVar.gamePlayer._0024WsD(_1) as FaBaoActor;
+		m_faBaoId = p1;
+		m_uiType = p2;
+		CurFaBaoConf = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(p1);
+		CurFaBaoActor = GameStaticVar.gamePlayer._0024YtD(p1) as FaBaoActor;
 		if (CurFaBaoActor == null)
 		{
 			Debug.LogError("In UpdateView, CurFaBaoActor is null ~~~ ");
@@ -157,13 +156,13 @@ public class FaoBaoUIController : UIControllerBase
 		UpdateCurrency();
 		UpdateBottomBtnGroup();
 		UpdateRedPoints();
-		m_addButtonSp.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FaBaoLinbaoFragmentExchange, _1: false));
+		m_addButtonSp.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FaBaoLinbaoFragmentExchange, p2: false));
 	}
 
 	public void UpdateRedPoints()
 	{
-		m_item1RedCmp._0024Fpb();
-		m_item1RedCmp._0024Gpb(0, CurFaBaoConf.ID.ToString());
+		m_item1RedCmp._0024nPb();
+		m_item1RedCmp._0024oPb(0, CurFaBaoConf.ID.ToString());
 		m_item2RedPoint.SetActiveSafely(FaBaoUtility.IsFaBaoJuHuaShowRedPoint(CurFaBaoActor));
 		m_item3RedPoint.SetActiveSafely(FaBaoUtility.ClientIsFaBaoFuMoShowRedPoint(CurFaBaoActor));
 		m_button1RedPoint.SetActiveSafely(FaBaoUtility.IsFaBaoLingBaoExtractShowRedPoint());
@@ -184,7 +183,7 @@ public class FaoBaoUIController : UIControllerBase
 		AddLinBao(m_item3, FaoBaoUITask.FaBaoUIType.Magic);
 		foreach (ToggleStateBtnUIController toggle in m_toggleList)
 		{
-			m_toggleGroup._0024USb(toggle);
+			m_toggleGroup._0024cTb(toggle);
 		}
 		OnAddPropCtrl();
 		m_soulCtrl = GameObjectUtility.AddControllerToGameObject<FaBaoSoulUIController>(m_itemGroupSoul);
@@ -208,10 +207,10 @@ public class FaoBaoUIController : UIControllerBase
 		m_fuMoCtrl.Clear();
 	}
 
-	private void AddLinBao(ToggleStateBtnUIController _1, FaoBaoUITask.FaBaoUIType _1)
+	private void AddLinBao(ToggleStateBtnUIController p1, FaoBaoUITask.FaBaoUIType p2)
 	{
-		m_toggleList.Add(_1);
-		_1._0024xSb(_1);
+		m_toggleList.Add(p1);
+		p1._0024ETb(p2);
 	}
 
 	private void OnAddPropCtrl()
@@ -223,19 +222,19 @@ public class FaoBaoUIController : UIControllerBase
 		}
 	}
 
-	private void OnEventFaBaoLingJiClick(FaBaoActor _1, ConfigDataFaBaoForgeSlotInfo _1)
+	private void OnEventFaBaoLingJiClick(FaBaoActor p1, ConfigDataFaBaoForgeSlotInfo p2)
 	{
 		if (EventOnFaBaoLingJiClick != null)
 		{
-			EventOnFaBaoLingJiClick(_1, _1);
+			EventOnFaBaoLingJiClick(p1, p2);
 		}
 	}
 
-	private void OnEventFaBaoJuHua(FaBaoActor _1)
+	private void OnEventFaBaoJuHua(FaBaoActor p1)
 	{
 		if (EventOnFaBaoJuHua != null)
 		{
-			EventOnFaBaoJuHua(_1);
+			EventOnFaBaoJuHua(p1);
 		}
 	}
 
@@ -246,30 +245,30 @@ public class FaoBaoUIController : UIControllerBase
 			Debug.LogError("In ShowFaBaoDetail, get conf error!!!");
 			return;
 		}
-		m_nameText.text = ConfigDataUtils._0024MGb(CurFaBaoConf.NameStrKey);
-		m_levelText.text = UIUtility.GetComplexChineseNumber(CurFaBaoActor._0024sNC());
+		m_nameText.text = ConfigDataUtils._0024Shb(CurFaBaoConf.NameStrKey);
+		m_levelText.text = UIUtility.GetComplexChineseNumber(CurFaBaoActor._0024QOC());
 		CreateFaBaoSpine();
-		m_fire.SetActiveSafely(_1: false);
+		m_fire.SetActiveSafely(p2: false);
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)CurFaBaoConf.ActorSign);
 		if (configDataActorSignInfo != null && CurFaBaoConf.ActorSign != ActorSign.ActorSign_None)
 		{
-			m_fire.SetActiveSafely(_1: true);
+			m_fire.SetActiveSafely(p2: true);
 			m_fire.sprite = AssetUtility.GetSprite(configDataActorSignInfo.SmallRectIconPath);
 		}
 	}
 
 	private void UpdateToggle()
 	{
-		ToggleStateBtnUIController toggleStateBtnUIController = m_item1;
+		ToggleStateBtnUIController p = m_item1;
 		if (m_uiType == FaoBaoUITask.FaBaoUIType.Hua)
 		{
-			toggleStateBtnUIController = m_item2;
+			p = m_item2;
 		}
 		else if (m_uiType == FaoBaoUITask.FaBaoUIType.Magic)
 		{
-			toggleStateBtnUIController = m_item3;
+			p = m_item3;
 		}
-		m_toggleGroup._0024tSb(toggleStateBtnUIController, true, false);
+		m_toggleGroup._0024ATb(p, p2: true, p3: false);
 	}
 
 	private void CreateFaBaoSpine()
@@ -307,15 +306,13 @@ public class FaoBaoUIController : UIControllerBase
 		for (int i = 0; i < array.Length; i++)
 		{
 			PropertiesId propertiesId = array[i];
-			FaBaoMainPropUIController faBaoMainPropUIController = m_propList.get_Item(i);
-			Fix64 fix = CurFaBaoActor._0024qFC(propertiesId);
-			faBaoMainPropUIController.ShowProp(CurFaBaoActor._0024RNC(), propertiesId, fix);
+			m_propList.get_Item(i).ShowProp(p3: CurFaBaoActor._0024LGC(propertiesId), p1: CurFaBaoActor._0024qOC(), p2: propertiesId);
 		}
 	}
 
-	private void ActionOnModeChanged(ToggleStateBtnUIController _1)
+	private void ActionOnModeChanged(ToggleStateBtnUIController p1)
 	{
-		FaoBaoUITask.FaBaoUIType uiType = (FaoBaoUITask.FaBaoUIType)_1._0024XSb();
+		FaoBaoUITask.FaBaoUIType uiType = (FaoBaoUITask.FaBaoUIType)p1._0024fTb();
 		if (uiType == m_uiType)
 		{
 			return;
@@ -335,25 +332,25 @@ public class FaoBaoUIController : UIControllerBase
 
 	private void ShowDetailToggle()
 	{
-		m_soulCtrl.SetActiveSafely(_1: false);
-		m_juHuaCtrl.SetActiveSafely(_1: false);
-		m_fuMoCtrl.SetActiveSafely(_1: false);
+		m_soulCtrl.SetActiveSafely(p2: false);
+		m_juHuaCtrl.SetActiveSafely(p2: false);
+		m_fuMoCtrl.SetActiveSafely(p2: false);
 		if (m_uiType == FaoBaoUITask.FaBaoUIType.Soul)
 		{
-			m_detailToggleStateCtrl.SetToUIStateExtra("Soul", false, false);
-			m_soulCtrl.SetActiveSafely(_1: true);
+			m_detailToggleStateCtrl.SetToUIStateExtra("Soul", p2: false, p3: false);
+			m_soulCtrl.SetActiveSafely(p2: true);
 			m_soulCtrl.ShowView(CurFaBaoActor);
 		}
 		else if (m_uiType == FaoBaoUITask.FaBaoUIType.Hua)
 		{
-			m_detailToggleStateCtrl.SetToUIStateExtra("Hua", false, false);
-			m_juHuaCtrl.SetActiveSafely(_1: true);
+			m_detailToggleStateCtrl.SetToUIStateExtra("Hua", p2: false, p3: false);
+			m_juHuaCtrl.SetActiveSafely(p2: true);
 			m_juHuaCtrl.RefreshView(CurFaBaoActor);
 		}
 		else if (m_uiType == FaoBaoUITask.FaBaoUIType.Magic)
 		{
-			m_detailToggleStateCtrl.SetToUIStateExtra("Magic", false, false);
-			m_fuMoCtrl.SetActiveSafely(_1: true);
+			m_detailToggleStateCtrl.SetToUIStateExtra("Magic", p2: false, p3: false);
+			m_fuMoCtrl.SetActiveSafely(p2: true);
 			m_fuMoCtrl.RefreshView(CurFaBaoActor);
 		}
 	}
@@ -361,15 +358,15 @@ public class FaoBaoUIController : UIControllerBase
 	private void UpdateCurrency()
 	{
 		List<int> list = new List<int>();
-		list.Add(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoMatPointId));
-		list.Add(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoLinbaoMaterialId));
+		list.Add(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_FaBaoMatPointId));
+		list.Add(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_FaBaoLinbaoMaterialId));
 		m_itemCtrl.RefreshItems(list);
-		m_currency1Txt.text = CurFaBaoActor._0024fpd().ToString();
+		m_currency1Txt.text = CurFaBaoActor._0024hqd().ToString();
 	}
 
-	private void OnPastActivityCurrencyItemClick(int _1, ItemType _1)
+	private void OnPastActivityCurrencyItemClick(int p1, ItemType p2)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, m_belongTask.CurrentIntent);
+		ItemGetApproachUITask.StartUITask(p2, p1, m_belongTask.CurrentIntent);
 	}
 
 	private void OnShowExangeClick()
@@ -382,10 +379,10 @@ public class FaoBaoUIController : UIControllerBase
 
 	private void UpdateBottomBtnGroup()
 	{
-		m_button1NumTxt.text = GameStaticVar.gamePlayer._0024aSD().ToString();
-		m_buttonBag.SetActiveSafely(GameStaticVar.gamePlayer._0024vsD(out var ));
-		m_button1.SetActiveSafely(GameStaticVar.gamePlayer._0024vsD(out ));
-		m_item3.SetActiveSafely(GameStaticVar.gamePlayer._0024VsD(out ));
+		m_button1NumTxt.text = GameStaticVar.gamePlayer._0024cTD().ToString();
+		m_buttonBag.SetActiveSafely(GameStaticVar.gamePlayer._0024xtD(out var p));
+		m_button1.SetActiveSafely(GameStaticVar.gamePlayer._0024xtD(out p));
+		m_item3.SetActiveSafely(GameStaticVar.gamePlayer._0024XtD(out p));
 	}
 
 	public string GetBgStr()
@@ -401,18 +398,18 @@ public class FaoBaoUIController : UIControllerBase
 		return "Fumo";
 	}
 
-	public void ShowOutAni(Action _1)
+	public void ShowOutAni(Action p1)
 	{
-		string text = GetBgStr() + "_03";
-		m_bgActor.Play(text, 0f, _1: false, _1);
+		string p2 = GetBgStr() + "_03";
+		m_bgActor.Play(p2, 0f, p3: false, p1);
 	}
 
-	public void ShowInAni(Action _1)
+	public void ShowInAni(Action p1)
 	{
 		string str = GetBgStr();
-		m_bgActor.Play(str + "_01", 0f, _1: false, () =>
+		m_bgActor.Play(str + "_01", 0f, p3: false, () =>
 		{
-			m_bgActor.Play(str + "_02", 0f, _1: true, _1);
+			m_bgActor.Play(str + "_02", 0f, p3: true, p1);
 		});
 	}
 }

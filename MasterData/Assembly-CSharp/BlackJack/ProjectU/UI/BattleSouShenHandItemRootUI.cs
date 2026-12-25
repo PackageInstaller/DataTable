@@ -39,62 +39,62 @@ public class BattleSouShenHandItemRootUI : UIControllerBase, IDragHandler, IEven
 		m_internalUI = BattleSouShenHandItemInternalUI.Create(m_cardItemDummy.transform);
 	}
 
-	public static BattleSouShenHandItemRootUI Create(Transform _1)
+	public static BattleSouShenHandItemRootUI Create(Transform p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<BattleSouShenHandItemRootUI>(Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/CardFxShortCardUIPrefab.prefab"), _1));
+		return GameObjectUtility.AddControllerToGameObject<BattleSouShenHandItemRootUI>(Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/CardFxShortCardUIPrefab.prefab"), p1));
 	}
 
-	public void SetSelect(bool _1, bool _1 = false)
+	public void SetSelect(bool p1, bool p2 = false)
 	{
 	}
 
-	public void SetData(ControllerId _1, BattleSouShenCard _1, bool _1, bool _1, CardRecord _1 = null)
+	public void SetData(ControllerId p1, BattleSouShenCard p2, bool p3, bool p4, CardRecord p5 = null)
 	{
-		m_isHandCard = _1;
-		if (_1 || m_cardInstanceInfo == null || m_cardInstanceInfo.CardInstanceId != _1._0024sLA())
+		m_isHandCard = p4;
+		if (p3 || m_cardInstanceInfo == null || m_cardInstanceInfo.CardInstanceId != p2._0024imA())
 		{
-			m_cardInstanceInfo = new BattleCardInstanceInfo(_1, _1, _1);
+			m_cardInstanceInfo = new BattleCardInstanceInfo(p2, p1, p5);
 		}
-		m_internalUI.m_tipsButton.SetActiveSafely(_1: false);
+		m_internalUI.m_tipsButton.SetActiveSafely(p2: false);
 		RefreshUI();
 	}
 
-	public void SetData(ControllerId _1, int _1, bool _1, bool _1, CardRecord _1 = null)
+	public void SetData(ControllerId p1, int p2, bool p3, bool p4, CardRecord p5 = null)
 	{
-		m_isHandCard = _1;
-		if (_1 || m_cardInstanceInfo == null || m_cardInstanceInfo.CardInstanceId != _1)
+		m_isHandCard = p4;
+		if (p3 || m_cardInstanceInfo == null || m_cardInstanceInfo.CardInstanceId != p2)
 		{
-			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024bVC(_1, _1);
+			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024BWC(p1, p2);
 			if (battleSouShenCard == null)
 			{
-				Debug.LogError($"cardObj==null cardInstanceId:{_1}");
+				Debug.LogError($"cardObj==null cardInstanceId:{p2}");
 				return;
 			}
-			m_cardInstanceInfo = new BattleCardInstanceInfo(_1, battleSouShenCard._0024rLA(), _1, _1);
+			m_cardInstanceInfo = new BattleCardInstanceInfo(p2, battleSouShenCard._0024hmA(), p1, p5);
 		}
-		m_internalUI.m_tipsButton.SetActiveSafely(_1: false);
+		m_internalUI.m_tipsButton.SetActiveSafely(p2: false);
 		RefreshUI();
 	}
 
 	public void SetAsFatigueDamageCard()
 	{
-		m_internalUI.m_tipsButton.SetActiveSafely(_1: false);
-		m_mainUIState.SetToUIStateExtra("Normal", true, false);
+		m_internalUI.m_tipsButton.SetActiveSafely(p2: false);
+		m_mainUIState.SetToUIStateExtra("Normal", p2: true, p3: false);
 		m_internalUI.SetAsFatigueDamageCard();
 	}
 
-	public void RefreshUI(bool _1 = false)
+	public void RefreshUI(bool p1 = false)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_cardInstanceInfo.UpdateViewData();
 		}
-		m_mainUIState.SetToUIStateExtra(m_cardInstanceInfo.IsFume ? "Fume" : "Normal", true, false);
+		m_mainUIState.SetToUIStateExtra(m_cardInstanceInfo.IsFume ? "Fume" : "Normal", p2: true, p3: false);
 		m_internalUI.RefreshUI(m_cardInstanceInfo, m_isHandCard);
 		Transform transform = m_transform.parent.transform.Find("DeclineFeeEffect");
 		if ((bool)transform)
 		{
-			transform.SetActiveSafely(_1: true);
+			transform.SetActiveSafely(p2: true);
 			transform.localScale = (m_cardInstanceInfo.IsTempReduceCost ? Vector3.one : Vector3.zero);
 			transform.transform.SetAsLastSibling();
 		}
@@ -105,34 +105,34 @@ public class BattleSouShenHandItemRootUI : UIControllerBase, IDragHandler, IEven
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_mainUIState, "SmashDown"));
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 		if (CanDrag())
 		{
-			Vector2 vector = BattleCardGameHelper.GetCurrentTouchPosition();
-			Singleton<EventManager>.Instance._0024wNb(EventID.SouShenBattleHandCardOnDrag, this, vector);
+			Vector2 p2 = BattleCardGameHelper.GetCurrentTouchPosition();
+			Singleton<EventManager>.Instance._0024cOb(EventID.SouShenBattleHandCardOnDrag, this, p2);
 		}
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
 		if (CanDrag())
 		{
-			Vector2 vector = BattleCardGameHelper.GetCurrentTouchPosition();
-			Singleton<EventManager>.Instance._0024wNb(EventID.SouShenBattleHandCardDragBegin, this, vector);
+			Vector2 p2 = BattleCardGameHelper.GetCurrentTouchPosition();
+			Singleton<EventManager>.Instance._0024cOb(EventID.SouShenBattleHandCardDragBegin, this, p2);
 		}
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		if (CanDrag())
 		{
-			Vector2 vector = BattleCardGameHelper.GetCurrentTouchPosition();
-			Singleton<EventManager>.Instance._0024wNb(EventID.SouShenBattleHandCardDragEnd, this, vector);
+			Vector2 p2 = BattleCardGameHelper.GetCurrentTouchPosition();
+			Singleton<EventManager>.Instance._0024cOb(EventID.SouShenBattleHandCardDragEnd, this, p2);
 		}
 	}
 
-	public void SetRectPosition(Vector2 _1)
+	public void SetRectPosition(Vector2 p1)
 	{
 		if (m_parentTransform == null)
 		{
@@ -142,7 +142,7 @@ public class BattleSouShenHandItemRootUI : UIControllerBase, IDragHandler, IEven
 		{
 			m_canvasCamera = transform.GetComponentInParent<Camera>();
 		}
-		if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, _1, m_canvasCamera, out var localPoint))
+		if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, p1, m_canvasCamera, out var localPoint))
 		{
 			m_transform.anchoredPosition = localPoint;
 		}

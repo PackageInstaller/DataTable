@@ -6,211 +6,211 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerBasicCtxBase
 {
-	string _0024nTd();
+	string _0024pUd();
 
-	string _0024tiD();
+	string _0024vjD();
 
-	int _0024TiD();
+	int _0024VjD();
 
-	int _0024uiD();
+	int _0024wjD();
 
-	int _0024UiD();
+	int _0024WjD();
 
-	int _0024viD();
+	int _0024xjD();
 
-	int _0024ViD();
+	int _0024XjD();
 
-	long _0024wiD();
+	long _0024yjD();
 
-	int _0024WiD();
+	int _0024YjD();
 
-	int _0024xiD();
+	int _0024zjD();
 
-	long _0024XiD();
+	long _0024ZjD();
 
-	int _0024yiD();
+	int _0024aJD();
 
-	IEnumerable<int> _0024BJD();
+	IEnumerable<int> _0024DKD();
 
-	IEnumerable<int> _0024cJD();
+	IEnumerable<int> _0024eKD();
 
-	IEnumerable<int> _0024CJD();
+	IEnumerable<int> _0024EKD();
 
-	IEnumerable<int> _0024dJD();
+	IEnumerable<int> _0024fKD();
 
-	int _0024YiD();
+	int _0024AJD();
 
-	int _0024ziD();
+	int _0024bJD();
 
-	bool _0024ZiD(int _1);
+	bool _0024BJD(int p1);
 
-	int _0024aID();
+	int _0024cJD();
 
-	int _0024AID();
+	int _0024CJD();
 
-	DateTime _0024bID();
+	DateTime _0024dJD();
 
-	bool _0024BID();
+	bool _0024DJD();
 
-	DateTime _0024XID();
+	DateTime _0024ZJD();
 
-	DateTime _0024yID();
+	DateTime _0024akD();
 
-	DateTime _0024YID();
+	DateTime _0024AkD();
 
-	long _0024ajD(CurrencyType _1);
+	long _0024ckD(CurrencyType p1);
 
-	Dictionary<CurrencyType, long> _0024AjD();
+	Dictionary<CurrencyType, long> _0024CkD();
 
-	string _0024ojD();
+	string _0024qkD();
 
-	bool _0024xID();
+	bool _0024zJD();
 
-	void _0024OjD();
+	void _0024QkD();
 
-	DateTime _0024pjD();
+	DateTime _0024rkD();
 
-	DateTime _0024cID();
+	DateTime _0024eJD();
 
-	DateTime _0024CID();
+	DateTime _0024EJD();
 
-	DateTime _0024NTd();
+	DateTime _0024PUd();
 
-	DayOfWeek _0024dID();
+	DayOfWeek _0024fJD();
 
-	DateTime _0024DID(DateTime _1);
+	DateTime _0024FJD(DateTime p1);
 
-	long _0024eID(CurrencyType _1, long _1, GameFunctionType _1, string _1 = null, bool _1 = false, string _1 = null);
+	long _0024gJD(CurrencyType p1, long p2, GameFunctionType p3, string p4 = null, bool p5 = false, string p6 = null);
 
-	long _0024fID(CurrencyType _1);
+	long _0024hJD(CurrencyType p1);
 
-	long _0024FID(CurrencyType _1);
+	long _0024HJD(CurrencyType p1);
 
-	void _0024gID(int _1);
+	void _0024iJD(int p1);
 
-	long _0024GID();
+	long _0024IJD();
 
-	bool _0024hID(int _1, int _1, out int _1);
+	bool _0024jJD(int p1, int p2, out int p3);
 
-	bool _0024HID(int _1, out int _1);
+	bool _0024JJD(int p1, out int p2);
 
-	bool _0024iID(int _1, out int _1);
+	bool _0024kJD(int p1, out int p2);
 
-	bool _0024IID(int _1, out int _1);
+	bool _0024KJD(int p1, out int p2);
 
-	bool _0024jID(int _1, out int _1);
+	bool _0024lJD(int p1, out int p2);
 
-	int _0024JID();
+	int _0024LJD();
 
-	bool _0024kID(int _1, out int _1);
+	bool _0024mJD(int p1, out int p2);
 
-	bool _0024wID(int _1);
+	bool _0024yJD(int p1);
 
-	IEnumerable<int> _0024QID();
+	IEnumerable<int> _0024SJD();
 
-	bool _0024rID(List<int> _1, out int _1);
+	bool _0024tJD(List<int> p1, out int p2);
 
-	void _0024MjD(IEnumerable<GameFunctionType> _1);
+	void _0024OkD(IEnumerable<GameFunctionType> p1);
 
-	void _0024njD(IEnumerable<GameFunctionType> _1);
+	void _0024pkD(IEnumerable<GameFunctionType> p1);
 
-	bool _0024RID(GameFunctionType _1);
+	bool _0024TJD(GameFunctionType p1);
 
-	IEnumerable<int> _0024sID();
+	IEnumerable<int> _0024uJD();
 
-	DateTime _0024TID();
+	DateTime _0024VJD();
 
-	int _0024uID();
+	int _0024wJD();
 
-	bool _0024UID(out int _1);
+	bool _0024WJD(out int p1);
 
-	bool _0024vID(out int _1);
+	bool _0024xJD(out int p1);
 
-	int _0024VID();
+	int _0024XJD();
 
-	bool _0024eJD(string _1, bool _1, out int _1);
+	bool _0024gKD(string p1, bool p2, out int p3);
 
-	bool _0024EJD();
+	bool _0024GKD();
 
-	bool _0024fJD();
+	bool _0024hKD();
 
-	void _0024FJD();
+	void _0024HKD();
 
-	int _0024gJD();
+	int _0024iKD();
 
-	void _0024OID(DateTime _1);
+	void _0024QJD(DateTime p1);
 
-	DateTime _0024pID();
+	DateTime _0024rJD();
 
-	void _0024PID(DateTime _1);
+	void _0024RJD(DateTime p1);
 
-	DateTime _0024qID();
+	DateTime _0024sJD();
 
-	long _0024GJD(CurrencyType _1);
+	long _0024IKD(CurrencyType p1);
 
-	long _0024hJD(CurrencyType _1);
+	long _0024jKD(CurrencyType p1);
 
-	int _0024EID(CurrencyType _1);
+	int _0024GJD(CurrencyType p1);
 
-	void _0024ejD(DateTime _1, bool _1);
+	void _0024gkD(DateTime p1, bool p2);
 
-	void _0024EjD(bool _1);
+	void _0024GkD(bool p1);
 
-	bool _0024fjD();
+	bool _0024hkD();
 
-	int _0024FjD();
+	int _0024HkD();
 
-	BattleType _0024gjD();
+	BattleType _0024ikD();
 
-	int _0024GjD();
+	int _0024IkD();
 
-	void _0024hjD(BattleType _1, int _1, int _1);
+	void _0024jkD(BattleType p1, int p2, int p3);
 
-	void _0024HjD(DateTime _1);
+	void _0024JkD(DateTime p1);
 
-	void _0024ijD();
+	void _0024kkD();
 
-	NoviceSpeedBuffInfo _0024IjD();
+	NoviceSpeedBuffInfo _0024KkD();
 
-	bool _0024jjD();
+	bool _0024lkD();
 
-	bool _0024JjD(PeakArenaFlag _1, out int _1);
+	bool _0024LkD(PeakArenaFlag p1, out int p2);
 
-	bool _0024kjD(PeakArenaFlag _1, out int _1);
+	bool _0024mkD(PeakArenaFlag p1, out int p2);
 
-	bool _0024KjD(PeakArenaFlag _1);
+	bool _0024MkD(PeakArenaFlag p1);
 
-	IEnumerable<int> _0024ljD();
+	IEnumerable<int> _0024nkD();
 
-	bool _0024PjD(CurrencyType _1, long _1);
+	bool _0024RkD(CurrencyType p1, long p2);
 
-	IList<int> _0024qjD();
+	IList<int> _0024skD();
 
-	IDictionary<int, DateTime> _0024QjD();
+	IDictionary<int, DateTime> _0024SkD();
 
-	IDictionary<Rarity, int> _0024YjD();
+	IDictionary<Rarity, int> _0024AKD();
 
-	IList<KeyValuePair<int, DateTime>> _0024zjD();
+	IList<KeyValuePair<int, DateTime>> _0024bKD();
 
-	bool _0024ZjD(bool _1, out int _1);
+	bool _0024BKD(bool p1, out int p2);
 
-	PlayerLostRewardRetrievalInfo _0024aJD();
+	PlayerLostRewardRetrievalInfo _0024cKD();
 
-	void _0024BjD(int _1, GameFunctionType _1, bool _1 = false, string _1 = null);
+	void _0024DkD(int p1, GameFunctionType p2, bool p3 = false, string p4 = null);
 
-	void _0024cjD(int _1, GameFunctionType _1, bool _1 = false, string _1 = null);
+	void _0024ekD(int p1, GameFunctionType p2, bool p3 = false, string p4 = null);
 
-	void _0024CjD(List<KeyValuePair<CharacterShowSwitchType, bool>> _1);
+	void _0024EkD(List<KeyValuePair<CharacterShowSwitchType, bool>> p1);
 
-	bool _0024yjD(CharacterShowSwitchType _1);
+	bool _0024aKD(CharacterShowSwitchType p1);
 
-	int _0024SjD();
+	int _0024UkD();
 
-	HashSet<int> _0024ujD();
+	HashSet<int> _0024wkD();
 
-	int _0024iJD();
+	int _0024kKD();
 
-	PlayerBasicRedPointInfo _0024UjD();
+	PlayerBasicRedPointInfo _0024WkD();
 
-	void _0024vjD(List<int> _1, out int _1);
+	void _0024xkD(List<int> p1, out int p2);
 }

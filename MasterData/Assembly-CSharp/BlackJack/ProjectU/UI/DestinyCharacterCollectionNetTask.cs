@@ -12,9 +12,9 @@ public class DestinyCharacterCollectionNetTask : NetWorkTaskBase
 
 	public event Action<int, int, List<BagItem>> EventOnGetCharacterCollectionRewardAck;
 
-	public DestinyCharacterCollectionNetTask(int _1)
+	public DestinyCharacterCollectionNetTask(int p1)
 	{
-		m_ChrID = _1;
+		m_ChrID = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,11 +32,11 @@ public class DestinyCharacterCollectionNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCharacterCollectionRwdAck(int _1, int _1, List<BagItem> _1)
+	private void OnCharacterCollectionRwdAck(int p1, int p2, List<BagItem> p3)
 	{
 		if (EventOnGetCharacterCollectionRewardAck != null)
 		{
-			EventOnGetCharacterCollectionRewardAck(_1, _1, _1);
+			EventOnGetCharacterCollectionRewardAck(p1, p2, p3);
 		}
 		Stop();
 	}

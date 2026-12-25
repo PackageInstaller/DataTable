@@ -6,10 +6,10 @@ public class BattleEventOnBuffSpread : BattleEvent
 
 	public int SpreadCount => (int)m_params[1];
 
-	public BattleEventOnBuffSpread(int _1, int _1)
+	public BattleEventOnBuffSpread(int p1, int p2)
 	{
 		m_type = BattleEventType.BattleEventType_OnBuffSpread;
-		m_params[0] = _1;
-		m_params[1] = _1;
+		m_params[0] = p1;
+		m_params[1] = p2;
 	}
 }

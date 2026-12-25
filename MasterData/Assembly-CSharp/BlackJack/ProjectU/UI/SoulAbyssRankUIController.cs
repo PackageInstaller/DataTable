@@ -74,26 +74,26 @@ public class SoulAbyssRankUIController : AbyssChallengeRankingListUIController
 		m_newRankTabCtrl.Init(OnRankTabClick);
 		GameObjectUtility.AddControllerToGameObject<AbyssChallengeRankTabItemController>(m_oldTabObj);
 		m_oldRankTabPool.Setup(m_oldTabObj, m_rankTabRoot);
-		m_oldTabObj.SetActiveSafely(_1: false);
+		m_oldTabObj.SetActiveSafely(p2: false);
 	}
 
-	public void Close(Action _1)
+	public void Close(Action p1)
 	{
 		m_LevelPassInfoCtrl.Hide();
-		StateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		StateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	public void ShowRankingList(RankingListInfo _1, RankingListType _1, int _1)
+	public void ShowRankingList(RankingListInfo p1, RankingListType p2, int p3)
 	{
-		ShowRankingList(_1, _1);
-		UpdateRankTabState(_1);
-		if (_1 == null)
+		ShowRankingList(p1, p2);
+		UpdateRankTabState(p3);
+		if (p1 == null)
 		{
 			AbyssChallengeRankingListItemController abyssChallengeRankingListItemController = m_selfItemCtrl as AbyssChallengeRankingListItemController;
 			if (abyssChallengeRankingListItemController != null)
@@ -103,69 +103,69 @@ public class SoulAbyssRankUIController : AbyssChallengeRankingListUIController
 		}
 	}
 
-	public void RefreshModeTab(RankingListType _1, List<RankingListType> _1)
+	public void RefreshModeTab(RankingListType p1, List<RankingListType> p2)
 	{
 		m_oldRankTabPool.Deactive();
-		m_newRankTabCtrl.SetActiveSafely(_1: false);
-		if (_1.Count <= 1)
+		m_newRankTabCtrl.SetActiveSafely(p2: false);
+		if (p2.Count <= 1)
 		{
 			return;
 		}
-		m_newRankTabCtrl.SetActiveSafely(_1: true);
-		m_newRankTabCtrl.UpdateItem(_1.get_Item(0), _1: false, _1 == _1.get_Item(0));
-		for (int i = 1; i < _1.Count; i++)
+		m_newRankTabCtrl.SetActiveSafely(p2: true);
+		m_newRankTabCtrl.UpdateItem(p2.get_Item(0), p2: false, p1 == p2.get_Item(0));
+		for (int i = 1; i < p2.Count; i++)
 		{
-			bool _2 = false;
-			AbyssChallengeRankTabItemController abyssChallengeRankTabItemController = m_oldRankTabPool.Allocate(out _2);
-			if (_2)
+			bool p3 = false;
+			AbyssChallengeRankTabItemController abyssChallengeRankTabItemController = m_oldRankTabPool.Allocate(out p3);
+			if (p3)
 			{
 				abyssChallengeRankTabItemController.Init(OnRankTabClick);
 			}
-			abyssChallengeRankTabItemController.UpdateItem(_1.get_Item(i), _1: true, _1 == _1.get_Item(i));
+			abyssChallengeRankTabItemController.UpdateItem(p2.get_Item(i), p2: true, p1 == p2.get_Item(i));
 		}
 	}
 
-	public void ShowCompletedLevelInfo(List<CharSimpleInfo> _1, List<PlayerTeamBattleFormationInfo.ReInforceItem> _1)
+	public void ShowCompletedLevelInfo(List<CharSimpleInfo> p1, List<PlayerTeamBattleFormationInfo.ReInforceItem> p2)
 	{
-		m_LevelPassInfoCtrl.Show(_1, _1);
+		m_LevelPassInfoCtrl.Show(p1, p2);
 	}
 
-	public void ShowCompletedLevelInfo(AbysslChallengeNewHardCompletedInfo _1)
+	public void ShowCompletedLevelInfo(AbysslChallengeNewHardCompletedInfo p1)
 	{
-		m_LevelPassInfoCtrl.Show(_1.CharSimpleInfos, _1.ReInforceSkills);
+		m_LevelPassInfoCtrl.Show(p1.CharSimpleInfos, p1.ReInforceSkills);
 	}
 
-	protected void OnToggleChange(int _1)
+	protected void OnToggleChange(int p1)
 	{
 		if (ActionOnRankLevelChange != null)
 		{
-			ActionOnRankLevelChange(_1);
+			ActionOnRankLevelChange(p1);
 		}
 	}
 
-	private void UpdateRankTabState(int _1)
+	private void UpdateRankTabState(int p1)
 	{
 		foreach (SoulAbyssRankLevelToggleCtrl toggle in m_toggleList)
 		{
-			toggle.RefreshToggle(_1);
+			toggle.RefreshToggle(p1);
 		}
 		m_LevelPassInfoCtrl.Hide();
 	}
 
-	public virtual void BuildToggles(List<int> _1)
+	public virtual void BuildToggles(List<int> p1)
 	{
 		m_toggleList.Clear();
 		m_ToggleBtnPool.Deactive();
-		for (int i = 0; i < _1.Count && i < _1.Count; i++)
+		for (int i = 0; i < p1.Count && i < p1.Count; i++)
 		{
-			bool _2 = false;
-			SoulAbyssRankLevelToggleCtrl soulAbyssRankLevelToggleCtrl = m_ToggleBtnPool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			SoulAbyssRankLevelToggleCtrl soulAbyssRankLevelToggleCtrl = m_ToggleBtnPool.Allocate(out p2);
+			if (p2)
 			{
 				soulAbyssRankLevelToggleCtrl.Init(OnToggleChange);
 			}
-			IAbysslChallengeLevel abysslChallengeLevel = GameStaticVar.gamePlayer._0024RFD<IAbysslChallengeLevel>(_1.get_Item(i));
-			soulAbyssRankLevelToggleCtrl.UpdateToggle(i, _1.get_Item(i), (abysslChallengeLevel != null) ? abysslChallengeLevel._0024HmE().Name : "");
+			IAbysslChallengeLevel abysslChallengeLevel = GameStaticVar.gamePlayer._0024TGD<IAbysslChallengeLevel>(p1.get_Item(i));
+			soulAbyssRankLevelToggleCtrl.UpdateToggle(i, p1.get_Item(i), (abysslChallengeLevel != null) ? abysslChallengeLevel._0024znE().Name : "");
 			m_toggleList.Add(soulAbyssRankLevelToggleCtrl);
 		}
 	}
@@ -178,40 +178,40 @@ public class SoulAbyssRankUIController : AbyssChallengeRankingListUIController
 		}
 	}
 
-	private void OnStrongCharClick(RankingListPlayerInfo _1)
+	private void OnStrongCharClick(RankingListPlayerInfo p1)
 	{
-		if (_1 == m_showingPlayerInfo && m_LevelPassInfoCtrl.IsShow())
+		if (p1 == m_showingPlayerInfo && m_LevelPassInfoCtrl.IsShow())
 		{
 			m_LevelPassInfoCtrl.Hide();
 		}
 		else if (ActionOnQueryLevelPassInfo != null)
 		{
-			ActionOnQueryLevelPassInfo(_1);
-			m_showingPlayerInfo = _1;
+			ActionOnQueryLevelPassInfo(p1);
+			m_showingPlayerInfo = p1;
 		}
 	}
 
-	private void OnPassHeroIconClick(int _1)
+	private void OnPassHeroIconClick(int p1)
 	{
 		if (ActionOnPassHeroIconClick != null && m_showingPlayerInfo != null && m_showingPlayerInfo.UserSummary != null)
 		{
-			ActionOnPassHeroIconClick(m_showingPlayerInfo.UserSummary.UserId, _1);
+			ActionOnPassHeroIconClick(m_showingPlayerInfo.UserSummary.UserId, p1);
 		}
 	}
 
-	private void OnPlayerItemClick(int _1)
+	private void OnPlayerItemClick(int p1)
 	{
 		if (ActionOnPlayerItemClick != null)
 		{
-			ActionOnPlayerItemClick(_1);
+			ActionOnPlayerItemClick(p1);
 		}
 	}
 
-	private void OnRankTabClick(RankingListType _1)
+	private void OnRankTabClick(RankingListType p1)
 	{
 		if (ActionOnRankTabClick != null)
 		{
-			ActionOnRankTabClick(_1);
+			ActionOnRankTabClick(p1);
 		}
 	}
 }

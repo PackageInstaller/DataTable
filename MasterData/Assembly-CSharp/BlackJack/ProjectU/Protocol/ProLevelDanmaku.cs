@@ -37,11 +37,11 @@ public sealed class ProLevelDanmaku : IMessage<ProLevelDanmaku>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public ProLevelDanmaku(ProLevelDanmaku _1)
+	public ProLevelDanmaku(ProLevelDanmaku p1)
 		: this()
 	{
-		TurnDanmakus_ = _1.TurnDanmakus_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TurnDanmakus_ = p1.TurnDanmakus_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class ProLevelDanmaku : IMessage<ProLevelDanmaku>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProLevelDanmaku);
+		return Equals(p1 as ProLevelDanmaku);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProLevelDanmaku _1)
+	public bool Equals(ProLevelDanmaku p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!TurnDanmakus_.Equals(_1.TurnDanmakus_))
+		if (!TurnDanmakus_.Equals(p1.TurnDanmakus_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class ProLevelDanmaku : IMessage<ProLevelDanmaku>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		TurnDanmakus_.WriteTo(_1, _repeated_TurnDanmakus_codec);
+		TurnDanmakus_.WriteTo(p1, _repeated_TurnDanmakus_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class ProLevelDanmaku : IMessage<ProLevelDanmaku>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProLevelDanmaku _1)
+	public void MergeFrom(ProLevelDanmaku p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			TurnDanmakus_.Add(_1.TurnDanmakus_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			TurnDanmakus_.Add(p1.TurnDanmakus_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				TurnDanmakus_.AddEntriesFrom(_1, _repeated_TurnDanmakus_codec);
+				TurnDanmakus_.AddEntriesFrom(p1, _repeated_TurnDanmakus_codec);
 			}
 		}
 	}

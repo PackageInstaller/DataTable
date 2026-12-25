@@ -31,9 +31,9 @@ public class EnchantmentFiltrateUIController : UIControllerBase
 
 	public event Action<Type> EventOnTypeClearButtonClick;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	public void InitPanel()
@@ -41,11 +41,11 @@ public class EnchantmentFiltrateUIController : UIControllerBase
 		m_filtrateTypeItemRoot.transform.localPosition = Vector3.zero;
 	}
 
-	public void UpdatePanel(EnchantmentFiltrateInfo _1, List<Type> _1)
+	public void UpdatePanel(EnchantmentFiltrateInfo p1, List<Type> p2)
 	{
 		foreach (EnchantmentFiltrateTypeItemUIController typeItem in m_typeItemList)
 		{
-			typeItem.UpdateItem(_1, _1.Contains(typeItem.FiltrateType));
+			typeItem.UpdateItem(p1, p2.Contains(typeItem.FiltrateType));
 		}
 	}
 
@@ -67,25 +67,25 @@ public class EnchantmentFiltrateUIController : UIControllerBase
 			}
 			else
 			{
-				child.SetActiveSafely(_1: false);
+				child.SetActiveSafely(p2: false);
 			}
 			num++;
 		}
 	}
 
-	private void OnEnumButtonClick(Type _1, int _1)
+	private void OnEnumButtonClick(Type p1, int p2)
 	{
 		if (EventOnEnumButtonClick != null)
 		{
-			EventOnEnumButtonClick(_1, _1);
+			EventOnEnumButtonClick(p1, p2);
 		}
 	}
 
-	private void OnTypeClearButtonClick(Type _1)
+	private void OnTypeClearButtonClick(Type p1)
 	{
 		if (EventOnTypeClearButtonClick != null)
 		{
-			EventOnTypeClearButtonClick(_1);
+			EventOnTypeClearButtonClick(p1);
 		}
 	}
 }

@@ -63,42 +63,42 @@ public class DelegateSlotItemUIController : UIControllerBase
 		m_receiveBtn.onClick.AddListener(OnReceiveBtnClicked);
 	}
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		int num = _1 + 1;
-		ConfigDataDelegateMissionSlotInfo configDataDelegateMissionSlotInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionSlotInfo(num);
+		int p2 = p1 + 1;
+		ConfigDataDelegateMissionSlotInfo configDataDelegateMissionSlotInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionSlotInfo(p2);
 		if (configDataDelegateMissionSlotInfo != null)
 		{
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Delegate_SlotUnlockLevel);
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_Delegate_SlotUnlockLevel);
 			m_unlockLevelText.text = string.Format(format, configDataDelegateMissionSlotInfo.Level);
 		}
 	}
 
-	public void UpdateView(bool _1, ILBProcessingDelegateMissionBase _1, bool _1 = false)
+	public void UpdateView(bool p1, ILBProcessingDelegateMissionBase p2, bool p3 = false)
 	{
-		m_mission = _1;
-		EState eState = AnalyzeState(_1, _1);
-		SetState(eState, _1);
-		UpdateViewInternal(_1);
+		m_mission = p2;
+		EState p4 = AnalyzeState(p1, p2);
+		SetState(p4, p3);
+		UpdateViewInternal(p2);
 	}
 
-	public void UpdateView(bool _1, WaitCooperateDelegateMissionInfo _1, bool _1 = false)
+	public void UpdateView(bool p1, WaitCooperateDelegateMissionInfo p2, bool p3 = false)
 	{
-		EState eState = ((_1 != null) ? EState.Wait : EState.Normal);
-		SetState(eState, _1);
-		UpdateViewInternal(_1);
+		EState p4 = ((p2 != null) ? EState.Wait : EState.Normal);
+		SetState(p4, p3);
+		UpdateViewInternal(p2);
 	}
 
-	private void UpdateViewInternal(ILBProcessingDelegateMissionBase _1)
+	private void UpdateViewInternal(ILBProcessingDelegateMissionBase p1)
 	{
 		if (m_state == EState.Dispatching)
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				m_completeTime = _1._0024VqD();
-				ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1._0024uqD());
-				m_nameText.text = ((configDataDelegateMissionInfo != null) ? ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.NameStrKey) : string.Empty);
-				UIUtility.SetHeadIcon(m_heroImage, _1._0024yqD());
+				m_completeTime = p1._0024XrD();
+				ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1._0024wrD());
+				m_nameText.text = ((configDataDelegateMissionInfo != null) ? ConfigDataUtils._0024Shb(configDataDelegateMissionInfo.NameStrKey) : string.Empty);
+				UIUtility.SetHeadIcon(m_heroImage, p1._0024aRD());
 				UpdateLeftTime();
 			}
 			else
@@ -109,16 +109,16 @@ public class DelegateSlotItemUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateViewInternal(WaitCooperateDelegateMissionInfo _1)
+	private void UpdateViewInternal(WaitCooperateDelegateMissionInfo p1)
 	{
 		if (m_state == EState.Wait)
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
 				m_completeTime = default;
-				ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1.m_id);
-				m_nameText.text = ((configDataDelegateMissionInfo != null) ? ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.NameStrKey) : string.Empty);
-				UIUtility.SetHeadIcon(m_heroImage, _1.m_characters.GetValueSafely(0, 0));
+				ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1.m_id);
+				m_nameText.text = ((configDataDelegateMissionInfo != null) ? ConfigDataUtils._0024Shb(configDataDelegateMissionInfo.NameStrKey) : string.Empty);
+				UIUtility.SetHeadIcon(m_heroImage, p1.m_characters.GetValueSafely(0, 0));
 				UpdateLeftTime();
 			}
 			else
@@ -129,20 +129,20 @@ public class DelegateSlotItemUIController : UIControllerBase
 		}
 	}
 
-	private void SetState(EState _1, bool _1 = false)
+	private void SetState(EState p1, bool p2 = false)
 	{
-		m_state = _1;
+		m_state = p1;
 		m_isClickable = false;
-		string stateName = GetStateName(_1);
+		string stateName = GetStateName(p1);
 		if (!string.IsNullOrEmpty(stateName))
 		{
-			m_mainStateCtrl.SetToUIStateExtra(stateName, _1, _1: false, OnAnimFinished);
+			m_mainStateCtrl.SetToUIStateExtra(stateName, p2, p3: false, OnAnimFinished);
 		}
 	}
 
-	private void OnAnimFinished(bool _1)
+	private void OnAnimFinished(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_isClickable = true;
 		}
@@ -164,26 +164,26 @@ public class DelegateSlotItemUIController : UIControllerBase
 		}
 	}
 
-	private EState AnalyzeState(bool _1, ILBProcessingDelegateMissionBase _1)
+	private EState AnalyzeState(bool p1, ILBProcessingDelegateMissionBase p2)
 	{
-		if (_1)
+		if (p1)
 		{
 			return EState.Lock;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return EState.Normal;
 		}
-		if (_1._0024XqD())
+		if (p2._0024ZrD())
 		{
 			return EState.Complete;
 		}
 		return EState.Dispatching;
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.Normal => "Dispatch", 
 			EState.Lock => "Lock", 

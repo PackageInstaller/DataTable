@@ -33,16 +33,16 @@ public class WorldMapLoadState : MapBaseState
 		m_corutineHelper.StartCorutine(OnLoadWorldMapCoroutine());
 	}
 
-	public void SetEnterMapParam(int _1, int _1, bool _1 = true)
+	public void SetEnterMapParam(int p1, int p2, bool p3 = true)
 	{
-		m_eventId = _1;
-		m_worldMapId = _1;
-		m_stopLoading = _1;
+		m_eventId = p1;
+		m_worldMapId = p2;
+		m_stopLoading = p3;
 	}
 
-	public void SetStopLoading(bool _1)
+	public void SetStopLoading(bool p1)
 	{
-		m_stopLoading = _1;
+		m_stopLoading = p1;
 	}
 
 	private void StopPreScene()
@@ -64,14 +64,14 @@ public class WorldMapLoadState : MapBaseState
 			yield return new WaitForSecondsRealtime(8f);
 		}
 		yield return LoadWorldMapScene();
-		Singleton<EventManager>.Instance._0024vNb(EventID.Common_WorldMap_OnloadComplete);
+		Singleton<EventManager>.Instance._0024bOb(EventID.Common_WorldMap_OnloadComplete);
 		base.OnEnter();
 	}
 
 	private IEnumerator LoadPreUI()
 	{
-		LoadingUITask loadingUITask = LoadingUITask.StartLoadingUITask(LoadingType.Normal);
-		yield return WaitUITask._0024Etb(loadingUITask, WaitUITaskNtfType.LoadComplete);
+		LoadingUITask p = LoadingUITask.StartLoadingUITask(LoadingType.Normal);
+		yield return WaitUITask._0024mTb(p, WaitUITaskNtfType.LoadComplete);
 		if (!s_enableReleaseMemory)
 		{
 			yield return new WaitSeconds(1.1f);
@@ -83,8 +83,8 @@ public class WorldMapLoadState : MapBaseState
 			yield return new WaitSeconds(1.1f);
 			yield return ite;
 		}
-		GuideUITask guideUITask = GuideUITask.StartTask(null);
-		yield return WaitUITask._0024Etb(guideUITask, WaitUITaskNtfType.LoadComplete);
+		GuideUITask p2 = GuideUITask.StartTask(null);
+		yield return WaitUITask._0024mTb(p2, WaitUITaskNtfType.LoadComplete);
 	}
 
 	private IEnumerator LoadWorldMapScene()
@@ -93,14 +93,14 @@ public class WorldMapLoadState : MapBaseState
 		if (WorldMapTask.Instance() == null)
 		{
 			sceMapTask = WorldMapTask.StartTask();
-			yield return WaitSceneTask._0024itb(sceMapTask, WaitUITaskNtfType.LoadComplete);
+			yield return WaitSceneTask._0024PTb(sceMapTask, WaitUITaskNtfType.LoadComplete);
 		}
 		else
 		{
 			sceMapTask = WorldMapTask.StartTask();
 		}
-		WorldMapUITask worldMapUITask = sceMapTask.StartWorldMapUITask();
-		yield return WaitUITask._0024Etb(worldMapUITask, WaitUITaskNtfType.LoadComplete);
+		WorldMapUITask p = sceMapTask.StartWorldMapUITask();
+		yield return WaitUITask._0024mTb(p, WaitUITaskNtfType.LoadComplete);
 		CommonUITask.Instance.InitWhenEnterMap();
 		sceMapTask.EnterWorldMapNextStep();
 		if (CommonUITask.Instance.InitShowSubTask != null)
@@ -108,7 +108,7 @@ public class WorldMapLoadState : MapBaseState
 			UITaskBase initShowSubTask = CommonUITask.Instance.InitShowSubTask;
 			if (initShowSubTask != null)
 			{
-				yield return WaitUITask._0024Etb(initShowSubTask, WaitUITaskNtfType.LoadComplete);
+				yield return WaitUITask._0024mTb(initShowSubTask, WaitUITaskNtfType.LoadComplete);
 			}
 			CommonUITask.Instance.InitShowSubTask = null;
 		}
@@ -125,7 +125,7 @@ public class WorldMapLoadState : MapBaseState
 
 	private void OnLoadFinished()
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnLoadStateEnd);
+		Singleton<EventManager>.Instance._0024bOb(EventID.WorldMap_OnLoadStateEnd);
 	}
 
 	public override void OnExit()

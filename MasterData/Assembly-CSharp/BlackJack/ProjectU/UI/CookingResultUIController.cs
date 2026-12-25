@@ -52,58 +52,58 @@ public class CookingResultUIController : UIControllerBase
 	[AutoBind("./ShowEndButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_clickToContinueButton;
 
-	public UIProcess CreatePararellUIProcess(string _1, string _1)
+	public UIProcess CreatePararellUIProcess(string p1, string p2)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, _1);
-		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_centerState, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, p1);
+		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_centerState, p2);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo, uIPlayingEffectInfo2);
 	}
 
-	public UIProcess CreateUIProcess(string _1)
+	public UIProcess CreateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, p1);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	private UIProcess CreateCenterStateUIProcess(string _1)
+	private UIProcess CreateCenterStateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_centerState, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_centerState, p1);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(CookingHomeBuilding _1, ConfigDataFoodInfo _1, int _1, int _1, bool _1, E_CookingResultPageStatus _1 = E_CookingResultPageStatus.Normal)
+	public void UpdateView(CookingHomeBuilding p1, ConfigDataFoodInfo p2, int p3, int p4, bool p5, E_CookingResultPageStatus p6 = E_CookingResultPageStatus.Normal)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ID);
-		m_levelText.text = $"{_1.GetFoodKnackCount(_1.ID)}/{_1.MaxKnack}";
-		float fillAmount = (float)_1.GetFoodKnackCount(_1.ID) / (float)_1.MaxKnack;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2.ID);
+		m_levelText.text = $"{p1.GetFoodKnackCount(p2.ID)}/{p2.MaxKnack}";
+		float fillAmount = (float)p1.GetFoodKnackCount(p2.ID) / (float)p2.MaxKnack;
 		m_progessBar.fillAmount = fillAmount;
-		m_knackCountText.text = _1.ToString();
-		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.SolidFoodId);
+		m_knackCountText.text = p3.ToString();
+		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2.SolidFoodId);
 		m_energyImage.sprite = AssetUtility.GetSprite(configDataItemInfo2.ItemIcon);
-		int num = GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo2.ID, configDataItemInfo2.ItemType) - _1;
-		m_energyText.text = $"{_1} + {num}";
+		int num = GameStaticVar.gamePlayer._0024Sud(configDataItemInfo2.ID, configDataItemInfo2.ItemType) - p4;
+		m_energyText.text = $"{p4} + {num}";
 		Sprite sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		ConfigDataItemInfo configDataItemInfo3 = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.DeliciousFoodId);
+		ConfigDataItemInfo configDataItemInfo3 = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2.DeliciousFoodId);
 		Sprite sprite2 = AssetUtility.GetSprite(configDataItemInfo3.ItemIcon);
 		m_normalDishIcon = sprite;
 		m_specialDishIcon = sprite2;
-		ChangeUnlockImageByStatus(_1);
+		ChangeUnlockImageByStatus(p6);
 		m_dishImage.sprite = sprite;
-		if (_1)
+		if (p5)
 		{
-			m_specialItemText.text = ConfigDataUtils._0024MGb(configDataItemInfo3.ItemNameStrKey);
+			m_specialItemText.text = ConfigDataUtils._0024Shb(configDataItemInfo3.ItemNameStrKey);
 			m_specialGroupImage.sprite = sprite2;
 		}
 		else
 		{
-			m_specialItemText.text = ConfigDataUtils._0024MGb(_1.DishNameStrKey);
+			m_specialItemText.text = ConfigDataUtils._0024Shb(p2.DishNameStrKey);
 			m_specialGroupImage.sprite = sprite;
 		}
 	}
 
-	public UIProcess ChangeCenterGroupState(E_CookingResultPageStatus _1)
+	public UIProcess ChangeCenterGroupState(E_CookingResultPageStatus p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			E_CookingResultPageStatus.Normal => CreateCenterStateUIProcess("Normal"), 
 			E_CookingResultPageStatus.UnlockAutoCook => CreateCenterStateUIProcess("UnLockFastCook"), 
@@ -112,9 +112,9 @@ public class CookingResultUIController : UIControllerBase
 		};
 	}
 
-	public void DirectPlayCenterGroupState(E_CookingResultPageStatus _1, Action<bool> _1)
+	public void DirectPlayCenterGroupState(E_CookingResultPageStatus p1, Action<bool> p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case E_CookingResultPageStatus.Normal:
 			m_centerState.SetToUIStateExtra("Normal");
@@ -128,10 +128,10 @@ public class CookingResultUIController : UIControllerBase
 		}
 	}
 
-	public string GetCenterStateName(E_CookingResultPageStatus _1)
+	public string GetCenterStateName(E_CookingResultPageStatus p1)
 	{
 		string result = string.Empty;
-		switch (_1)
+		switch (p1)
 		{
 		case E_CookingResultPageStatus.Normal:
 			result = "Normal";
@@ -146,9 +146,9 @@ public class CookingResultUIController : UIControllerBase
 		return result;
 	}
 
-	public void ChangeUnlockImageByStatus(E_CookingResultPageStatus _1)
+	public void ChangeUnlockImageByStatus(E_CookingResultPageStatus p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case E_CookingResultPageStatus.Normal:
 			m_centerUnlockIcon.sprite = m_normalDishIcon;

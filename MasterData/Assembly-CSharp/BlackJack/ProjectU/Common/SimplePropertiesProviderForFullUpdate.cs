@@ -5,16 +5,16 @@ namespace BlackJack.ProjectU.Common;
 
 public sealed class SimplePropertiesProviderForFullUpdate : CommonPropertiesProvider
 {
-	public SimplePropertiesProviderForFullUpdate(IEnumerable<CommonPropertyInfo> _1)
+	public SimplePropertiesProviderForFullUpdate(IEnumerable<CommonPropertyInfo> p1)
 	{
-		_0024wbb(_1);
+		_0024bcb(p1);
 	}
 
-	public void _0024wbb(IEnumerable<CommonPropertyInfo> _1)
+	public void _0024bcb(IEnumerable<CommonPropertyInfo> p1)
 	{
-		_0024rbb();
-		_0024qbb(_1);
-		_0024pbb();
+		_0024wBb();
+		_0024vBb(p1);
+		_0024uBb();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);

@@ -27,29 +27,29 @@ internal sealed class TaiWuXiShuaiMainNodeViewData
 
 	public TaiWuXiShuaiNodeType NodeType { get; private set; }
 
-	public TaiWuXiShuaiMainNodeViewData(int _1, int _1, int _1, TaiWuXiShuaiNodeType _1)
+	public TaiWuXiShuaiMainNodeViewData(int p1, int p2, int p3, TaiWuXiShuaiNodeType p4)
 	{
-		EntryId = _1;
-		MapId = _1;
-		NodeId = _1;
-		NodeType = _1;
+		EntryId = p1;
+		MapId = p2;
+		NodeId = p3;
+		NodeType = p4;
 	}
 
-	public bool IsOpen(out int _1)
+	public bool IsOpen(out int p1)
 	{
 		if (NodeType == TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Catch)
 		{
-			return GameStaticVar.gamePlayer._0024SEe(EntryId, MapId, NodeId, out _1);
+			return GameStaticVar.gamePlayer._0024bge(EntryId, MapId, NodeId, out p1);
 		}
 		if (NodeType == TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Master)
 		{
-			return GameStaticVar.gamePlayer._0024yEe(EntryId, MapId, NodeId, out _1);
+			return GameStaticVar.gamePlayer._0024Gge(EntryId, MapId, NodeId, out p1);
 		}
 		if (NodeType == TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Treasure)
 		{
-			return GameStaticVar.gamePlayer._0024YEe(EntryId, MapId, NodeId, out _1);
+			return GameStaticVar.gamePlayer._0024hge(EntryId, MapId, NodeId, out p1);
 		}
-		return GameStaticVar.gamePlayer._0024sEe(EntryId, MapId, out _1);
+		return GameStaticVar.gamePlayer._0024Age(EntryId, MapId, out p1);
 	}
 
 	public TaiWuXiShuaiMainNodeDisplayState GetDisplayState()
@@ -58,7 +58,7 @@ internal sealed class TaiWuXiShuaiMainNodeViewData
 		{
 			return TaiWuXiShuaiMainNodeDisplayState.Locked;
 		}
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024afe(EntryId);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024Ige(EntryId);
 		if (NodeType == TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Catch)
 		{
 			int catchNodeRemainCount = TaiWuXiShuaiViewDataUtility.GetCatchNodeRemainCount(EntryId, NodeId);
@@ -134,7 +134,7 @@ internal sealed class TaiWuXiShuaiMainNodeViewData
 		{
 			return false;
 		}
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024afe(EntryId);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024Ige(EntryId);
 		if (taiWuXiShuaiEntryInfo != null && taiWuXiShuaiEntryInfo.PassedMasterNodeIds != null)
 		{
 			return taiWuXiShuaiEntryInfo.PassedMasterNodeIds.ContainsKey(NodeId);

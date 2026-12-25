@@ -54,12 +54,12 @@ public sealed class ProTearlessGateReviveCharacterEventResultInfo : IMessage<Pro
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateReviveCharacterEventResultInfo(ProTearlessGateReviveCharacterEventResultInfo _1)
+	public ProTearlessGateReviveCharacterEventResultInfo(ProTearlessGateReviveCharacterEventResultInfo p1)
 		: this()
 	{
-		BasicEventResultInfo_ = ((_1.BasicEventResultInfo_ != null) ? _1.BasicEventResultInfo_.Clone() : null);
-		ReviveCharIdList_ = _1.ReviveCharIdList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BasicEventResultInfo_ = ((p1.BasicEventResultInfo_ != null) ? p1.BasicEventResultInfo_.Clone() : null);
+		ReviveCharIdList_ = p1.ReviveCharIdList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProTearlessGateReviveCharacterEventResultInfo : IMessage<Pro
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateReviveCharacterEventResultInfo);
+		return Equals(p1 as ProTearlessGateReviveCharacterEventResultInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateReviveCharacterEventResultInfo _1)
+	public bool Equals(ProTearlessGateReviveCharacterEventResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(BasicEventResultInfo, _1.BasicEventResultInfo))
+		if (!object.Equals(BasicEventResultInfo, p1.BasicEventResultInfo))
 		{
 			return false;
 		}
-		if (!ReviveCharIdList_.Equals(_1.ReviveCharIdList_))
+		if (!ReviveCharIdList_.Equals(p1.ReviveCharIdList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProTearlessGateReviveCharacterEventResultInfo : IMessage<Pro
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BasicEventResultInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(BasicEventResultInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(BasicEventResultInfo);
 		}
-		ReviveCharIdList_.WriteTo(_1, _repeated_ReviveCharIdList_codec);
+		ReviveCharIdList_.WriteTo(p1, _repeated_ReviveCharIdList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,45 +150,45 @@ public sealed class ProTearlessGateReviveCharacterEventResultInfo : IMessage<Pro
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateReviveCharacterEventResultInfo _1)
+	public void MergeFrom(ProTearlessGateReviveCharacterEventResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BasicEventResultInfo_ != null)
+		if (p1.BasicEventResultInfo_ != null)
 		{
 			if (BasicEventResultInfo_ == null)
 			{
 				BasicEventResultInfo_ = new ProTearlessGateEventResultInfo();
 			}
-			BasicEventResultInfo.MergeFrom(_1.BasicEventResultInfo);
+			BasicEventResultInfo.MergeFrom(p1.BasicEventResultInfo);
 		}
-		ReviveCharIdList_.Add(_1.ReviveCharIdList_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		ReviveCharIdList_.Add(p1.ReviveCharIdList_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (BasicEventResultInfo_ == null)
 				{
 					BasicEventResultInfo_ = new ProTearlessGateEventResultInfo();
 				}
-				_1.ReadMessage(BasicEventResultInfo_);
+				p1.ReadMessage(BasicEventResultInfo_);
 				break;
 			case 16u:
 			case 18u:
-				ReviveCharIdList_.AddEntriesFrom(_1, _repeated_ReviveCharIdList_codec);
+				ReviveCharIdList_.AddEntriesFrom(p1, _repeated_ReviveCharIdList_codec);
 				break;
 			}
 		}

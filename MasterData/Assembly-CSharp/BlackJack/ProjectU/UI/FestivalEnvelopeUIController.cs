@@ -46,15 +46,15 @@ public sealed class FestivalEnvelopeUIController : UIControllerBase
 	[AutoBind("./Detail/RightGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_rightGroup;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void ShowView()
 	{
-		m_receiveWordInfo = GameStaticVar.gamePlayer._0024RuD().ToList();
+		m_receiveWordInfo = GameStaticVar.gamePlayer._0024TvD().ToList();
 		UpdateBtn();
 		ShowList();
 	}
@@ -64,9 +64,9 @@ public sealed class FestivalEnvelopeUIController : UIControllerBase
 		m_curIndex = 0;
 	}
 
-	public void SetPageChg(Action _1)
+	public void SetPageChg(Action p1)
 	{
-		m_curItemCtrl.SetShowState(_1);
+		m_curItemCtrl.SetShowState(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -81,32 +81,32 @@ public sealed class FestivalEnvelopeUIController : UIControllerBase
 	{
 		m_leftImage.SetActiveSafely(m_receiveWordInfo.Count > 1 && m_curIndex > 0);
 		m_rightImage.SetActiveSafely(m_receiveWordInfo.Count > 1 && m_curIndex < m_receiveWordInfo.Count - 1);
-		int num = GameStaticVar.gamePlayer._0024VuD();
-		ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(num);
-		int num2 = configDataSpringFestivalInfo.WordsAuspiciousReceiveWordLimit + configDataSpringFestivalInfo.WordsAuspiciousSystemGiveWordCount;
-		m_valueText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringFestivalTip3), GameStaticVar.gamePlayer._0024TuD() + "/" + num2);
+		int p = GameStaticVar.gamePlayer._0024XvD();
+		ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(p);
+		int num = configDataSpringFestivalInfo.WordsAuspiciousReceiveWordLimit + configDataSpringFestivalInfo.WordsAuspiciousSystemGiveWordCount;
+		m_valueText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SpringFestivalTip3), GameStaticVar.gamePlayer._0024VvD() + "/" + num);
 	}
 
 	private void ShowList()
 	{
-		ReceiveWordInfo receiveWordInfo = m_receiveWordInfo.get_Item(m_curIndex);
-		m_curItemCtrl.ShowItem(receiveWordInfo);
+		ReceiveWordInfo p = m_receiveWordInfo.get_Item(m_curIndex);
+		m_curItemCtrl.ShowItem(p);
 		UIUtility.SetGameObjectChildrenActive(m_leftGroup, 0);
 		UIUtility.SetGameObjectChildrenActive(m_rightGroup, 0);
-		int num = m_receiveWordInfo.Count - 1 - m_curIndex;
+		int p2 = m_receiveWordInfo.Count - 1 - m_curIndex;
 		int curIndex = m_curIndex;
-		SetGroupVis(m_leftGroup, num);
+		SetGroupVis(m_leftGroup, p2);
 		SetGroupVis(m_rightGroup, curIndex);
 	}
 
-	private void SetGroupVis(GameObject _1, int _1)
+	private void SetGroupVis(GameObject p1, int p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			int childCount = _1.transform.childCount;
+			int childCount = p1.transform.childCount;
 			for (int i = 0; i < childCount; i++)
 			{
-				_1.transform.GetChild(childCount - i - 1).gameObject.SetActiveSafely(i < _1);
+				p1.transform.GetChild(childCount - i - 1).gameObject.SetActiveSafely(i < p2);
 			}
 		}
 	}

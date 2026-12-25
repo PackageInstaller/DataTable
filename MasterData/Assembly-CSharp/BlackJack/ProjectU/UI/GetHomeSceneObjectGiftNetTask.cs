@@ -12,14 +12,14 @@ public sealed class GetHomeSceneObjectGiftNetTask : NetWorkTaskBase
 
 	public List<BagItem> m_rewardItems;
 
-	public GetHomeSceneObjectGiftNetTask(HomeSceneCustsomizePosType _1)
+	public GetHomeSceneObjectGiftNetTask(HomeSceneCustsomizePosType p1)
 	{
-		m_pos.Add((int)_1);
+		m_pos.Add((int)p1);
 	}
 
-	public GetHomeSceneObjectGiftNetTask(List<int> _1)
+	public GetHomeSceneObjectGiftNetTask(List<int> p1)
 	{
-		m_pos = _1;
+		m_pos = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -46,10 +46,10 @@ public sealed class GetHomeSceneObjectGiftNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendGetHomeSceneObjectGiftReq(m_pos);
 	}
 
-	private void OnPutOffHomeSceneCustomizeObjectAck(int _1, List<BagItem> _1)
+	private void OnPutOffHomeSceneCustomizeObjectAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_rewardItems = _1;
+		Result = p1;
+		m_rewardItems = p2;
 		OnTransactionComplete();
 	}
 }

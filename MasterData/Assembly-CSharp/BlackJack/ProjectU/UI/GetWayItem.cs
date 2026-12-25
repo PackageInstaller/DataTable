@@ -14,12 +14,12 @@ public class GetWayItem : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_txtDesc;
 
-	public void Show(GetPathData _1)
+	public void Show(GetPathData p1)
 	{
-		ConfigDataNameForGetPathType configDataNameForGetPathType = ConfigDataLoader.Instance.GetConfigDataNameForGetPathType(_1.Name);
+		ConfigDataNameForGetPathType configDataNameForGetPathType = ConfigDataLoader.Instance.GetConfigDataNameForGetPathType(p1.Name);
 		if (configDataNameForGetPathType != null)
 		{
-			m_txtDesc.text = ConfigDataUtils._0024MGb(configDataNameForGetPathType.NameStrKey);
+			m_txtDesc.text = ConfigDataUtils._0024Shb(configDataNameForGetPathType.NameStrKey);
 		}
 	}
 }

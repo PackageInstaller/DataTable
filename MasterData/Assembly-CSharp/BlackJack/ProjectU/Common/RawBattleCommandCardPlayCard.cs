@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandCardPlayCard : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024RGA;
+	private int _0024JhA;
 
 	[CompilerGenerated]
-	private Grid2D _0024sGA;
+	private Grid2D _0024khA;
 
 	[CompilerGenerated]
-	private Grid2D _0024SGA;
+	private Grid2D _0024KhA;
 
 	[CompilerGenerated]
-	private int _0024tGA;
+	private int _0024lhA;
 
 	[CompilerGenerated]
-	private int _0024TGA;
+	private int _0024LhA;
 
 	public int FightStep
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024RGA;
+			return _0024JhA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024RGA = value;
+			_0024JhA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class RawBattleCommandCardPlayCard : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024sGA;
+			return _0024khA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sGA = value;
+			_0024khA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class RawBattleCommandCardPlayCard : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024SGA;
+			return _0024KhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SGA = value;
+			_0024KhA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class RawBattleCommandCardPlayCard : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024tGA;
+			return _0024lhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tGA = value;
+			_0024lhA = value;
 		}
 	}
 
@@ -80,27 +80,27 @@ public class RawBattleCommandCardPlayCard : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024TGA;
+			return _0024LhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TGA = value;
+			_0024LhA = value;
 		}
 	}
 
-	public RawBattleCommandCardPlayCard(ControllerId _1, int _1, Grid2D _1, Grid2D _1, int _1, int _1)
-		: base(_1, BattleCommandType.CardPlayCard)
+	public RawBattleCommandCardPlayCard(ControllerId p1, int p2, Grid2D p3, Grid2D p4, int p5, int p6)
+		: base(p1, BattleCommandType.CardPlayCard)
 	{
-		FightStep = _1;
-		Pos1 = _1;
-		Pos2 = _1;
-		CardInstanceId = _1;
-		ExtraIntParam = _1;
+		FightStep = p2;
+		Pos1 = p3;
+		Pos2 = p4;
+		CardInstanceId = p5;
+		ExtraIntParam = p6;
 	}
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} Pos1:{Pos1.ToString()} Pos2:{Pos2.ToString()}, CardInstanceId:{CardInstanceId} ExtraIntParam:{ExtraIntParam}";
+		return $"CommandType:{_0024rId()} ControllerId:{_0024QId()} Pos1:{Pos1.ToString()} Pos2:{Pos2.ToString()}, CardInstanceId:{CardInstanceId} ExtraIntParam:{ExtraIntParam}";
 	}
 }

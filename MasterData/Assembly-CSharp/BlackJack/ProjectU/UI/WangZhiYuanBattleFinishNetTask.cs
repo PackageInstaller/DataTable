@@ -9,10 +9,10 @@ public class WangZhiYuanBattleFinishNetTask : BattleFinishedNetTask
 
 	public BattleRecord Record { get; private set; }
 
-	public WangZhiYuanBattleFinishNetTask(int _1, BattleRecord _1)
+	public WangZhiYuanBattleFinishNetTask(int p1, BattleRecord p2)
 	{
-		LevelId = _1;
-		Record = _1;
+		LevelId = p1;
+		Record = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,10 +32,10 @@ public class WangZhiYuanBattleFinishNetTask : BattleFinishedNetTask
 		m_playerContext.EventOnAbyssReappearBattleFinishAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		m_result = _1;
-		Result = _1;
+		m_result = p1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

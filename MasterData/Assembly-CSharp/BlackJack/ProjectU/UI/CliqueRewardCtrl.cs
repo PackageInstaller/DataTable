@@ -58,11 +58,11 @@ public class CliqueRewardCtrl : UIControllerBase
 		itemDummys = new Transform[4] { m_itemDummy1, m_itemDummy2, m_itemDummy3, m_itemDummy4 };
 	}
 
-	public void ShowMission(ConfigDataCliqueMission _1, bool _1)
+	public void ShowMission(ConfigDataCliqueMission p1, bool p2)
 	{
 		m_uiState.SetToUIStateExtra("Show");
-		Cfg = _1;
-		if (_1)
+		Cfg = p1;
+		if (p2)
 		{
 			m_uibtnState.SetToUIStateExtra("Normal");
 		}
@@ -72,11 +72,11 @@ public class CliqueRewardCtrl : UIControllerBase
 		}
 		if (CampBookUITask.Instance != null)
 		{
-			CampBookUITask.Instance.SetBottomCtrlActive(_1: false);
+			CampBookUITask.Instance.SetBottomCtrlActive(p1: false);
 		}
-		m_titleTxt.text = ConfigDataUtils._0024MGb(Cfg.NameStrKey);
-		m_tipTxt.text = ConfigDataUtils._0024MGb(Cfg.TipsStrKey);
-		m_desTxt.text = ConfigDataUtils._0024MGb(Cfg.DesStrKey);
+		m_titleTxt.text = ConfigDataUtils._0024Shb(Cfg.NameStrKey);
+		m_tipTxt.text = ConfigDataUtils._0024Shb(Cfg.TipsStrKey);
+		m_desTxt.text = ConfigDataUtils._0024Shb(Cfg.DesStrKey);
 		for (int i = 0; i < itemDummys.Length; i++)
 		{
 			if (itemDummys[i] != null)
@@ -92,8 +92,8 @@ public class CliqueRewardCtrl : UIControllerBase
 				}
 			}
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(Cfg.Reward, out var _2);
-		for (int j = 0; j < _2.Count && j < itemDummys.Length; j++)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(Cfg.Reward, out var p3);
+		for (int j = 0; j < p3.Count && j < itemDummys.Length; j++)
 		{
 			if (itemDummys[j] != null)
 			{
@@ -109,7 +109,7 @@ public class CliqueRewardCtrl : UIControllerBase
 					gameObject.transform.SetParent(itemDummys[j].transform, worldPositionStays: false);
 					commonItemIconUIController2 = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
 				}
-				commonItemIconUIController2.SetItemInfo(_2.get_Item(j));
+				commonItemIconUIController2.SetItemInfo(p3.get_Item(j));
 				commonItemIconUIController2.RegisterDefaultItemClick();
 			}
 		}
@@ -126,7 +126,7 @@ public class CliqueRewardCtrl : UIControllerBase
 		m_uiState.SetToUIStateExtra("Close");
 		if (CampBookUITask.Instance != null)
 		{
-			CampBookUITask.Instance.SetBottomCtrlActive(_1: true);
+			CampBookUITask.Instance.SetBottomCtrlActive(p1: true);
 		}
 	}
 }

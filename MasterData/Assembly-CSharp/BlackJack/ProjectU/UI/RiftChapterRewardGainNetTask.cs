@@ -16,10 +16,10 @@ public sealed class RiftChapterRewardGainNetTask : BattleFinishedNetTask
 
 	public List<BagItem> BagItems => m_bagItems;
 
-	public RiftChapterRewardGainNetTask(int _1, int _1)
+	public RiftChapterRewardGainNetTask(int p1, int p2)
 	{
-		m_chapterId = _1;
-		m_index = _1;
+		m_chapterId = p1;
+		m_index = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,12 +40,12 @@ public sealed class RiftChapterRewardGainNetTask : BattleFinishedNetTask
 		}
 	}
 
-	private void EventOnRiftChapterRewardGain(int _1, int _1, int _1, List<BagItem> _1)
+	private void EventOnRiftChapterRewardGain(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		m_result = _1;
-		m_chapterId = _1;
-		m_index = _1;
-		m_bagItems = _1;
+		m_result = p1;
+		m_chapterId = p2;
+		m_index = p3;
+		m_bagItems = p4;
 		Stop();
 	}
 

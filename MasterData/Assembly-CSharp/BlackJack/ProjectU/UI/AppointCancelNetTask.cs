@@ -31,9 +31,9 @@ public class AppointCancelNetTask : NetWorkTaskBase
 		return GameStaticVar.playerContext.SendAppointCancelReq();
 	}
 
-	protected void OnAppointCancelAck(int _1)
+	protected void OnAppointCancelAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

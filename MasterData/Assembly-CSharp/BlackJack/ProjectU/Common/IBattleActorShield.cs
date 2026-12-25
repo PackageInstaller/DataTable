@@ -2,33 +2,33 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorShield
 {
-	bool _0024VjC();
+	bool _0024TkC();
 
-	bool _0024wjC();
+	bool _0024ukC();
 
-	bool _0024WjC();
+	bool _0024UkC();
 
-	int _0024xjC();
+	int _0024vkC();
 
-	int _0024XjC();
+	int _0024VkC();
 
-	int _0024yjC();
+	int _0024wkC();
 
-	void _0024YjC(int _1);
+	void _0024WkC(int p1);
 
-	int _0024zjC();
+	int _0024xkC();
 
-	void _0024ZjC();
+	void _0024XkC();
 
-	int _0024aJC(HealInfo _1);
+	int _0024ykC(HealInfo p1);
 
-	int _0024AJC();
+	int _0024YkC();
 
-	void _0024bJC(int _1);
+	void _0024zkC(int p1);
 
-	void _0024BJC(int _1);
+	void _0024ZkC(int p1);
 
-	void _0024cJC();
+	void _0024aKC();
 
-	void _0024CJC();
+	void _0024ZGC();
 }

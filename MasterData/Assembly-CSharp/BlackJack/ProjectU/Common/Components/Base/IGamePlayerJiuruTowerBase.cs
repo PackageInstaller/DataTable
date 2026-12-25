@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerJiuruTowerBase
 {
-	bool _0024dAe();
+	bool _0024fBe();
 
-	bool _0024DAe(JiuruTowerType _1);
+	bool _0024FBe(JiuruTowerType p1);
 
-	bool _0024eAe(JiuruTowerType _1, int _1, int _1, out int _1);
+	bool _0024gBe(JiuruTowerType p1, int p2, int p3, out int p4);
 
-	bool _0024EAe(int _1, out int _1);
+	bool _0024GBe(int p1, out int p2);
 
-	bool _0024fAe(JiuruTowerType _1, int _1, out int _1);
+	bool _0024hBe(JiuruTowerType p1, int p2, out int p3);
 
-	bool _0024FAe(int _1);
+	bool _0024HBe(int p1);
 
-	int _0024gAe(JiuruTowerType _1);
+	int _0024iBe(JiuruTowerType p1);
 
-	int _0024GAe(JiuruTowerType _1);
+	int _0024IBe(JiuruTowerType p1);
 
-	Dictionary<int, JiuruTowerFormationInfo> _0024hAe();
+	Dictionary<int, JiuruTowerFormationInfo> _0024jBe();
 
-	int _0024HAe(JiuruTowerType _1);
+	int _0024JBe(JiuruTowerType p1);
 
-	int _0024iAe();
+	int _0024kBe();
 }

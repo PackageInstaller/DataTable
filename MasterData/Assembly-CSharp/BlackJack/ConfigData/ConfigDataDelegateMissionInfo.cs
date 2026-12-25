@@ -574,7 +574,7 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -589,7 +589,7 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDelegateMissionInfo()
@@ -597,46 +597,46 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDelegateMissionInfo(ConfigDataDelegateMissionInfo _1)
+	public ConfigDataDelegateMissionInfo(ConfigDataDelegateMissionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		District_ = _1.District_;
-		SortID_ = _1.SortID_;
-		Type_ = _1.Type_;
-		IsDisposable_ = _1.IsDisposable_;
-		Quality_ = _1.Quality_;
-		IsActivate_ = _1.IsActivate_;
-		UnlockConditions_ = _1.UnlockConditions_.Clone();
-		OperationalConnectID_ = _1.OperationalConnectID_;
-		MissionShowType_ = _1.MissionShowType_;
-		MissionShowParam1_ = _1.MissionShowParam1_;
-		MissionShowParam2_ = _1.MissionShowParam2_;
-		DailyLimit_ = _1.DailyLimit_;
-		CompleteTime_ = _1.CompleteTime_;
-		CharacterRarityLimit_ = _1.CharacterRarityLimit_;
-		CharacterCountLimit_ = _1.CharacterCountLimit_;
-		AcceptCondList_ = _1.AcceptCondList_.Clone();
-		AssistCondList_ = _1.AssistCondList_.Clone();
-		CharacterExp_ = _1.CharacterExp_;
-		Gold_ = _1.Gold_;
-		Prestige_ = _1.Prestige_;
-		DropIcon_ = _1.DropIcon_;
-		FirstDrop_ = _1.FirstDrop_;
-		CompletedDrop_ = _1.CompletedDrop_;
-		CharacterFregment_ = _1.CharacterFregment_;
-		BonusCond1_ = _1.BonusCond1_.Clone();
-		BonusDropReward1_ = _1.BonusDropReward1_;
-		BonusCharacterFregment1_ = _1.BonusCharacterFregment1_;
-		BonusCond2_ = _1.BonusCond2_.Clone();
-		BonusDropReward2_ = _1.BonusDropReward2_;
-		BonusCharacterFregment2_ = _1.BonusCharacterFregment2_;
-		BonusCond3_ = _1.BonusCond3_.Clone();
-		BonusDropReward3_ = _1.BonusDropReward3_;
-		BonusCharacterFregment3_ = _1.BonusCharacterFregment3_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		District_ = p1.District_;
+		SortID_ = p1.SortID_;
+		Type_ = p1.Type_;
+		IsDisposable_ = p1.IsDisposable_;
+		Quality_ = p1.Quality_;
+		IsActivate_ = p1.IsActivate_;
+		UnlockConditions_ = p1.UnlockConditions_.Clone();
+		OperationalConnectID_ = p1.OperationalConnectID_;
+		MissionShowType_ = p1.MissionShowType_;
+		MissionShowParam1_ = p1.MissionShowParam1_;
+		MissionShowParam2_ = p1.MissionShowParam2_;
+		DailyLimit_ = p1.DailyLimit_;
+		CompleteTime_ = p1.CompleteTime_;
+		CharacterRarityLimit_ = p1.CharacterRarityLimit_;
+		CharacterCountLimit_ = p1.CharacterCountLimit_;
+		AcceptCondList_ = p1.AcceptCondList_.Clone();
+		AssistCondList_ = p1.AssistCondList_.Clone();
+		CharacterExp_ = p1.CharacterExp_;
+		Gold_ = p1.Gold_;
+		Prestige_ = p1.Prestige_;
+		DropIcon_ = p1.DropIcon_;
+		FirstDrop_ = p1.FirstDrop_;
+		CompletedDrop_ = p1.CompletedDrop_;
+		CharacterFregment_ = p1.CharacterFregment_;
+		BonusCond1_ = p1.BonusCond1_.Clone();
+		BonusDropReward1_ = p1.BonusDropReward1_;
+		BonusCharacterFregment1_ = p1.BonusCharacterFregment1_;
+		BonusCond2_ = p1.BonusCond2_.Clone();
+		BonusDropReward2_ = p1.BonusDropReward2_;
+		BonusCharacterFregment2_ = p1.BonusCharacterFregment2_;
+		BonusCond3_ = p1.BonusCond3_.Clone();
+		BonusDropReward3_ = p1.BonusDropReward3_;
+		BonusCharacterFregment3_ = p1.BonusCharacterFregment3_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -646,167 +646,167 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDelegateMissionInfo);
+		return Equals(p1 as ConfigDataDelegateMissionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDelegateMissionInfo _1)
+	public bool Equals(ConfigDataDelegateMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (District != _1.District)
+		if (District != p1.District)
 		{
 			return false;
 		}
-		if (SortID != _1.SortID)
+		if (SortID != p1.SortID)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (IsDisposable != _1.IsDisposable)
+		if (IsDisposable != p1.IsDisposable)
 		{
 			return false;
 		}
-		if (Quality != _1.Quality)
+		if (Quality != p1.Quality)
 		{
 			return false;
 		}
-		if (IsActivate != _1.IsActivate)
+		if (IsActivate != p1.IsActivate)
 		{
 			return false;
 		}
-		if (!UnlockConditions_.Equals(_1.UnlockConditions_))
+		if (!UnlockConditions_.Equals(p1.UnlockConditions_))
 		{
 			return false;
 		}
-		if (OperationalConnectID != _1.OperationalConnectID)
+		if (OperationalConnectID != p1.OperationalConnectID)
 		{
 			return false;
 		}
-		if (MissionShowType != _1.MissionShowType)
+		if (MissionShowType != p1.MissionShowType)
 		{
 			return false;
 		}
-		if (MissionShowParam1 != _1.MissionShowParam1)
+		if (MissionShowParam1 != p1.MissionShowParam1)
 		{
 			return false;
 		}
-		if (MissionShowParam2 != _1.MissionShowParam2)
+		if (MissionShowParam2 != p1.MissionShowParam2)
 		{
 			return false;
 		}
-		if (DailyLimit != _1.DailyLimit)
+		if (DailyLimit != p1.DailyLimit)
 		{
 			return false;
 		}
-		if (CompleteTime != _1.CompleteTime)
+		if (CompleteTime != p1.CompleteTime)
 		{
 			return false;
 		}
-		if (CharacterRarityLimit != _1.CharacterRarityLimit)
+		if (CharacterRarityLimit != p1.CharacterRarityLimit)
 		{
 			return false;
 		}
-		if (CharacterCountLimit != _1.CharacterCountLimit)
+		if (CharacterCountLimit != p1.CharacterCountLimit)
 		{
 			return false;
 		}
-		if (!AcceptCondList_.Equals(_1.AcceptCondList_))
+		if (!AcceptCondList_.Equals(p1.AcceptCondList_))
 		{
 			return false;
 		}
-		if (!AssistCondList_.Equals(_1.AssistCondList_))
+		if (!AssistCondList_.Equals(p1.AssistCondList_))
 		{
 			return false;
 		}
-		if (CharacterExp != _1.CharacterExp)
+		if (CharacterExp != p1.CharacterExp)
 		{
 			return false;
 		}
-		if (Gold != _1.Gold)
+		if (Gold != p1.Gold)
 		{
 			return false;
 		}
-		if (Prestige != _1.Prestige)
+		if (Prestige != p1.Prestige)
 		{
 			return false;
 		}
-		if (DropIcon != _1.DropIcon)
+		if (DropIcon != p1.DropIcon)
 		{
 			return false;
 		}
-		if (FirstDrop != _1.FirstDrop)
+		if (FirstDrop != p1.FirstDrop)
 		{
 			return false;
 		}
-		if (CompletedDrop != _1.CompletedDrop)
+		if (CompletedDrop != p1.CompletedDrop)
 		{
 			return false;
 		}
-		if (CharacterFregment != _1.CharacterFregment)
+		if (CharacterFregment != p1.CharacterFregment)
 		{
 			return false;
 		}
-		if (!BonusCond1_.Equals(_1.BonusCond1_))
+		if (!BonusCond1_.Equals(p1.BonusCond1_))
 		{
 			return false;
 		}
-		if (BonusDropReward1 != _1.BonusDropReward1)
+		if (BonusDropReward1 != p1.BonusDropReward1)
 		{
 			return false;
 		}
-		if (BonusCharacterFregment1 != _1.BonusCharacterFregment1)
+		if (BonusCharacterFregment1 != p1.BonusCharacterFregment1)
 		{
 			return false;
 		}
-		if (!BonusCond2_.Equals(_1.BonusCond2_))
+		if (!BonusCond2_.Equals(p1.BonusCond2_))
 		{
 			return false;
 		}
-		if (BonusDropReward2 != _1.BonusDropReward2)
+		if (BonusDropReward2 != p1.BonusDropReward2)
 		{
 			return false;
 		}
-		if (BonusCharacterFregment2 != _1.BonusCharacterFregment2)
+		if (BonusCharacterFregment2 != p1.BonusCharacterFregment2)
 		{
 			return false;
 		}
-		if (!BonusCond3_.Equals(_1.BonusCond3_))
+		if (!BonusCond3_.Equals(p1.BonusCond3_))
 		{
 			return false;
 		}
-		if (BonusDropReward3 != _1.BonusDropReward3)
+		if (BonusDropReward3 != p1.BonusDropReward3)
 		{
 			return false;
 		}
-		if (BonusCharacterFregment3 != _1.BonusCharacterFregment3)
+		if (BonusCharacterFregment3 != p1.BonusCharacterFregment3)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -953,167 +953,167 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (District != DistrictType.DistrictType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)District);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)District);
 		}
 		if (SortID != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SortID);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SortID);
 		}
 		if (Type != DelegateType.DelegateType_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)Type);
 		}
 		if (IsDisposable)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsDisposable);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsDisposable);
 		}
 		if (Quality != DelegateQualityType.DelegateQualityType_None)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteEnum((int)Quality);
+			p1.WriteRawTag(56);
+			p1.WriteEnum((int)Quality);
 		}
 		if (IsActivate != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(IsActivate);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(IsActivate);
 		}
-		UnlockConditions_.WriteTo(_1, _repeated_UnlockConditions_codec);
+		UnlockConditions_.WriteTo(p1, _repeated_UnlockConditions_codec);
 		if (OperationalConnectID != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(OperationalConnectID);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(OperationalConnectID);
 		}
 		if (MissionShowType != MissionShowType.MissionShowType_None)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteEnum((int)MissionShowType);
+			p1.WriteRawTag(88);
+			p1.WriteEnum((int)MissionShowType);
 		}
 		if (MissionShowParam1 != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(MissionShowParam1);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(MissionShowParam1);
 		}
 		if (MissionShowParam2 != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(MissionShowParam2);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(MissionShowParam2);
 		}
 		if (DailyLimit != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(DailyLimit);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(DailyLimit);
 		}
 		if (CompleteTime != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(CompleteTime);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(CompleteTime);
 		}
 		if (CharacterRarityLimit != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteEnum((int)CharacterRarityLimit);
+			p1.WriteRawTag(128, 1);
+			p1.WriteEnum((int)CharacterRarityLimit);
 		}
 		if (CharacterCountLimit != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(CharacterCountLimit);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(CharacterCountLimit);
 		}
-		AcceptCondList_.WriteTo(_1, _repeated_AcceptCondList_codec);
-		AssistCondList_.WriteTo(_1, _repeated_AssistCondList_codec);
+		AcceptCondList_.WriteTo(p1, _repeated_AcceptCondList_codec);
+		AssistCondList_.WriteTo(p1, _repeated_AssistCondList_codec);
 		if (CharacterExp != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(CharacterExp);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(CharacterExp);
 		}
 		if (Gold != 0)
 		{
-			_1.WriteRawTag(168, 1);
-			_1.WriteInt32(Gold);
+			p1.WriteRawTag(168, 1);
+			p1.WriteInt32(Gold);
 		}
 		if (Prestige != 0)
 		{
-			_1.WriteRawTag(176, 1);
-			_1.WriteInt32(Prestige);
+			p1.WriteRawTag(176, 1);
+			p1.WriteInt32(Prestige);
 		}
 		if (DropIcon.Length != 0)
 		{
-			_1.WriteRawTag(186, 1);
-			_1.WriteString(DropIcon);
+			p1.WriteRawTag(186, 1);
+			p1.WriteString(DropIcon);
 		}
 		if (FirstDrop != 0)
 		{
-			_1.WriteRawTag(192, 1);
-			_1.WriteInt32(FirstDrop);
+			p1.WriteRawTag(192, 1);
+			p1.WriteInt32(FirstDrop);
 		}
 		if (CompletedDrop != 0)
 		{
-			_1.WriteRawTag(200, 1);
-			_1.WriteInt32(CompletedDrop);
+			p1.WriteRawTag(200, 1);
+			p1.WriteInt32(CompletedDrop);
 		}
 		if (CharacterFregment != 0)
 		{
-			_1.WriteRawTag(208, 1);
-			_1.WriteInt32(CharacterFregment);
+			p1.WriteRawTag(208, 1);
+			p1.WriteInt32(CharacterFregment);
 		}
-		BonusCond1_.WriteTo(_1, _repeated_BonusCond1_codec);
+		BonusCond1_.WriteTo(p1, _repeated_BonusCond1_codec);
 		if (BonusDropReward1 != 0)
 		{
-			_1.WriteRawTag(224, 1);
-			_1.WriteInt32(BonusDropReward1);
+			p1.WriteRawTag(224, 1);
+			p1.WriteInt32(BonusDropReward1);
 		}
 		if (BonusCharacterFregment1 != 0)
 		{
-			_1.WriteRawTag(232, 1);
-			_1.WriteInt32(BonusCharacterFregment1);
+			p1.WriteRawTag(232, 1);
+			p1.WriteInt32(BonusCharacterFregment1);
 		}
-		BonusCond2_.WriteTo(_1, _repeated_BonusCond2_codec);
+		BonusCond2_.WriteTo(p1, _repeated_BonusCond2_codec);
 		if (BonusDropReward2 != 0)
 		{
-			_1.WriteRawTag(248, 1);
-			_1.WriteInt32(BonusDropReward2);
+			p1.WriteRawTag(248, 1);
+			p1.WriteInt32(BonusDropReward2);
 		}
 		if (BonusCharacterFregment2 != 0)
 		{
-			_1.WriteRawTag(128, 2);
-			_1.WriteInt32(BonusCharacterFregment2);
+			p1.WriteRawTag(128, 2);
+			p1.WriteInt32(BonusCharacterFregment2);
 		}
-		BonusCond3_.WriteTo(_1, _repeated_BonusCond3_codec);
+		BonusCond3_.WriteTo(p1, _repeated_BonusCond3_codec);
 		if (BonusDropReward3 != 0)
 		{
-			_1.WriteRawTag(144, 2);
-			_1.WriteInt32(BonusDropReward3);
+			p1.WriteRawTag(144, 2);
+			p1.WriteInt32(BonusDropReward3);
 		}
 		if (BonusCharacterFregment3 != 0)
 		{
-			_1.WriteRawTag(152, 2);
-			_1.WriteInt32(BonusCharacterFregment3);
+			p1.WriteRawTag(152, 2);
+			p1.WriteInt32(BonusCharacterFregment3);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(162, 2);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(162, 2);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(170, 2);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(170, 2);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -1255,44 +1255,44 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDelegateMissionInfo _1)
+	public void MergeFrom(ConfigDataDelegateMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.District != DistrictType.DistrictType_None)
+		if (p1.District != DistrictType.DistrictType_None)
 		{
-			District = _1.District;
+			District = p1.District;
 		}
-		if (_1.SortID != 0)
+		if (p1.SortID != 0)
 		{
-			SortID = _1.SortID;
+			SortID = p1.SortID;
 		}
-		if (_1.Type != DelegateType.DelegateType_None)
+		if (p1.Type != DelegateType.DelegateType_None)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
-		if (_1.IsDisposable)
+		if (p1.IsDisposable)
 		{
-			IsDisposable = _1.IsDisposable;
+			IsDisposable = p1.IsDisposable;
 		}
-		if (_1.Quality != DelegateQualityType.DelegateQualityType_None)
+		if (p1.Quality != DelegateQualityType.DelegateQualityType_None)
 		{
-			Quality = _1.Quality;
+			Quality = p1.Quality;
 		}
-		if (_1.IsActivate != 0)
+		if (p1.IsActivate != 0)
 		{
-			IsActivate = _1.IsActivate;
+			IsActivate = p1.IsActivate;
 		}
 		if (UnlockConditions_ == CommonFields.DefaultDelegateUnlockCondInfos)
 		{
 			UnlockConditions_ = CommonFields.TempDelegateUnlockCondInfos;
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 			if (UnlockConditions_.Count != 0)
 			{
 				CommonFields.TempDelegateUnlockCondInfos = new RepeatedField<DelegateUnlockCondInfo>();
@@ -1304,44 +1304,44 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 		}
 		else
 		{
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 		}
-		if (_1.OperationalConnectID != 0)
+		if (p1.OperationalConnectID != 0)
 		{
-			OperationalConnectID = _1.OperationalConnectID;
+			OperationalConnectID = p1.OperationalConnectID;
 		}
-		if (_1.MissionShowType != MissionShowType.MissionShowType_None)
+		if (p1.MissionShowType != MissionShowType.MissionShowType_None)
 		{
-			MissionShowType = _1.MissionShowType;
+			MissionShowType = p1.MissionShowType;
 		}
-		if (_1.MissionShowParam1 != 0)
+		if (p1.MissionShowParam1 != 0)
 		{
-			MissionShowParam1 = _1.MissionShowParam1;
+			MissionShowParam1 = p1.MissionShowParam1;
 		}
-		if (_1.MissionShowParam2 != 0)
+		if (p1.MissionShowParam2 != 0)
 		{
-			MissionShowParam2 = _1.MissionShowParam2;
+			MissionShowParam2 = p1.MissionShowParam2;
 		}
-		if (_1.DailyLimit != 0)
+		if (p1.DailyLimit != 0)
 		{
-			DailyLimit = _1.DailyLimit;
+			DailyLimit = p1.DailyLimit;
 		}
-		if (_1.CompleteTime != 0)
+		if (p1.CompleteTime != 0)
 		{
-			CompleteTime = _1.CompleteTime;
+			CompleteTime = p1.CompleteTime;
 		}
-		if (_1.CharacterRarityLimit != Rarity.Rarity_None)
+		if (p1.CharacterRarityLimit != Rarity.Rarity_None)
 		{
-			CharacterRarityLimit = _1.CharacterRarityLimit;
+			CharacterRarityLimit = p1.CharacterRarityLimit;
 		}
-		if (_1.CharacterCountLimit != 0)
+		if (p1.CharacterCountLimit != 0)
 		{
-			CharacterCountLimit = _1.CharacterCountLimit;
+			CharacterCountLimit = p1.CharacterCountLimit;
 		}
 		if (AcceptCondList_ == CommonFields.DefaultDelegateAcceptCondInfos)
 		{
 			AcceptCondList_ = CommonFields.TempDelegateAcceptCondInfos;
-			AcceptCondList_.Add(_1.AcceptCondList_);
+			AcceptCondList_.Add(p1.AcceptCondList_);
 			if (AcceptCondList_.Count != 0)
 			{
 				CommonFields.TempDelegateAcceptCondInfos = new RepeatedField<DelegateAcceptCondInfo>();
@@ -1353,12 +1353,12 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 		}
 		else
 		{
-			AcceptCondList_.Add(_1.AcceptCondList_);
+			AcceptCondList_.Add(p1.AcceptCondList_);
 		}
 		if (AssistCondList_ == CommonFields.DefaultDelegateAcceptCondInfos)
 		{
 			AssistCondList_ = CommonFields.TempDelegateAcceptCondInfos;
-			AssistCondList_.Add(_1.AssistCondList_);
+			AssistCondList_.Add(p1.AssistCondList_);
 			if (AssistCondList_.Count != 0)
 			{
 				CommonFields.TempDelegateAcceptCondInfos = new RepeatedField<DelegateAcceptCondInfo>();
@@ -1370,40 +1370,40 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 		}
 		else
 		{
-			AssistCondList_.Add(_1.AssistCondList_);
+			AssistCondList_.Add(p1.AssistCondList_);
 		}
-		if (_1.CharacterExp != 0)
+		if (p1.CharacterExp != 0)
 		{
-			CharacterExp = _1.CharacterExp;
+			CharacterExp = p1.CharacterExp;
 		}
-		if (_1.Gold != 0)
+		if (p1.Gold != 0)
 		{
-			Gold = _1.Gold;
+			Gold = p1.Gold;
 		}
-		if (_1.Prestige != 0)
+		if (p1.Prestige != 0)
 		{
-			Prestige = _1.Prestige;
+			Prestige = p1.Prestige;
 		}
-		if (_1.DropIcon.Length != 0)
+		if (p1.DropIcon.Length != 0)
 		{
-			DropIcon = _1.DropIcon;
+			DropIcon = p1.DropIcon;
 		}
-		if (_1.FirstDrop != 0)
+		if (p1.FirstDrop != 0)
 		{
-			FirstDrop = _1.FirstDrop;
+			FirstDrop = p1.FirstDrop;
 		}
-		if (_1.CompletedDrop != 0)
+		if (p1.CompletedDrop != 0)
 		{
-			CompletedDrop = _1.CompletedDrop;
+			CompletedDrop = p1.CompletedDrop;
 		}
-		if (_1.CharacterFregment != 0)
+		if (p1.CharacterFregment != 0)
 		{
-			CharacterFregment = _1.CharacterFregment;
+			CharacterFregment = p1.CharacterFregment;
 		}
 		if (BonusCond1_ == CommonFields.DefaultDelegateAcceptCondInfos)
 		{
 			BonusCond1_ = CommonFields.TempDelegateAcceptCondInfos;
-			BonusCond1_.Add(_1.BonusCond1_);
+			BonusCond1_.Add(p1.BonusCond1_);
 			if (BonusCond1_.Count != 0)
 			{
 				CommonFields.TempDelegateAcceptCondInfos = new RepeatedField<DelegateAcceptCondInfo>();
@@ -1415,20 +1415,20 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 		}
 		else
 		{
-			BonusCond1_.Add(_1.BonusCond1_);
+			BonusCond1_.Add(p1.BonusCond1_);
 		}
-		if (_1.BonusDropReward1 != 0)
+		if (p1.BonusDropReward1 != 0)
 		{
-			BonusDropReward1 = _1.BonusDropReward1;
+			BonusDropReward1 = p1.BonusDropReward1;
 		}
-		if (_1.BonusCharacterFregment1 != 0)
+		if (p1.BonusCharacterFregment1 != 0)
 		{
-			BonusCharacterFregment1 = _1.BonusCharacterFregment1;
+			BonusCharacterFregment1 = p1.BonusCharacterFregment1;
 		}
 		if (BonusCond2_ == CommonFields.DefaultDelegateAcceptCondInfos)
 		{
 			BonusCond2_ = CommonFields.TempDelegateAcceptCondInfos;
-			BonusCond2_.Add(_1.BonusCond2_);
+			BonusCond2_.Add(p1.BonusCond2_);
 			if (BonusCond2_.Count != 0)
 			{
 				CommonFields.TempDelegateAcceptCondInfos = new RepeatedField<DelegateAcceptCondInfo>();
@@ -1440,20 +1440,20 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 		}
 		else
 		{
-			BonusCond2_.Add(_1.BonusCond2_);
+			BonusCond2_.Add(p1.BonusCond2_);
 		}
-		if (_1.BonusDropReward2 != 0)
+		if (p1.BonusDropReward2 != 0)
 		{
-			BonusDropReward2 = _1.BonusDropReward2;
+			BonusDropReward2 = p1.BonusDropReward2;
 		}
-		if (_1.BonusCharacterFregment2 != 0)
+		if (p1.BonusCharacterFregment2 != 0)
 		{
-			BonusCharacterFregment2 = _1.BonusCharacterFregment2;
+			BonusCharacterFregment2 = p1.BonusCharacterFregment2;
 		}
 		if (BonusCond3_ == CommonFields.DefaultDelegateAcceptCondInfos)
 		{
 			BonusCond3_ = CommonFields.TempDelegateAcceptCondInfos;
-			BonusCond3_.Add(_1.BonusCond3_);
+			BonusCond3_.Add(p1.BonusCond3_);
 			if (BonusCond3_.Count != 0)
 			{
 				CommonFields.TempDelegateAcceptCondInfos = new RepeatedField<DelegateAcceptCondInfo>();
@@ -1465,64 +1465,64 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 		}
 		else
 		{
-			BonusCond3_.Add(_1.BonusCond3_);
+			BonusCond3_.Add(p1.BonusCond3_);
 		}
-		if (_1.BonusDropReward3 != 0)
+		if (p1.BonusDropReward3 != 0)
 		{
-			BonusDropReward3 = _1.BonusDropReward3;
+			BonusDropReward3 = p1.BonusDropReward3;
 		}
-		if (_1.BonusCharacterFregment3 != 0)
+		if (p1.BonusCharacterFregment3 != 0)
 		{
-			BonusCharacterFregment3 = _1.BonusCharacterFregment3;
+			BonusCharacterFregment3 = p1.BonusCharacterFregment3;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				District_ = (DistrictType)_1.ReadEnum();
+				District_ = (DistrictType)p1.ReadEnum();
 				break;
 			case 32u:
-				SortID = _1.ReadInt32();
+				SortID = p1.ReadInt32();
 				break;
 			case 40u:
-				Type_ = (DelegateType)_1.ReadEnum();
+				Type_ = (DelegateType)p1.ReadEnum();
 				break;
 			case 48u:
-				IsDisposable = _1.ReadBool();
+				IsDisposable = p1.ReadBool();
 				break;
 			case 56u:
-				Quality_ = (DelegateQualityType)_1.ReadEnum();
+				Quality_ = (DelegateQualityType)p1.ReadEnum();
 				break;
 			case 64u:
-				IsActivate = _1.ReadInt32();
+				IsActivate = p1.ReadInt32();
 				break;
 			case 74u:
 				if (UnlockConditions_ == CommonFields.DefaultDelegateUnlockCondInfos)
 				{
 					UnlockConditions_ = CommonFields.TempDelegateUnlockCondInfos;
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 					if (UnlockConditions_.Count != 0)
 					{
 						CommonFields.TempDelegateUnlockCondInfos = new RepeatedField<DelegateUnlockCondInfo>();
@@ -1534,38 +1534,38 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 				}
 				else
 				{
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 				}
 				break;
 			case 80u:
-				OperationalConnectID = _1.ReadInt32();
+				OperationalConnectID = p1.ReadInt32();
 				break;
 			case 88u:
-				MissionShowType_ = (MissionShowType)_1.ReadEnum();
+				MissionShowType_ = (MissionShowType)p1.ReadEnum();
 				break;
 			case 96u:
-				MissionShowParam1 = _1.ReadInt32();
+				MissionShowParam1 = p1.ReadInt32();
 				break;
 			case 104u:
-				MissionShowParam2 = _1.ReadInt32();
+				MissionShowParam2 = p1.ReadInt32();
 				break;
 			case 112u:
-				DailyLimit = _1.ReadInt32();
+				DailyLimit = p1.ReadInt32();
 				break;
 			case 120u:
-				CompleteTime = _1.ReadInt32();
+				CompleteTime = p1.ReadInt32();
 				break;
 			case 128u:
-				CharacterRarityLimit_ = (Rarity)_1.ReadEnum();
+				CharacterRarityLimit_ = (Rarity)p1.ReadEnum();
 				break;
 			case 136u:
-				CharacterCountLimit = _1.ReadInt32();
+				CharacterCountLimit = p1.ReadInt32();
 				break;
 			case 146u:
 				if (AcceptCondList_ == CommonFields.DefaultDelegateAcceptCondInfos)
 				{
 					AcceptCondList_ = CommonFields.TempDelegateAcceptCondInfos;
-					AcceptCondList_.AddEntriesFrom(_1, _repeated_AcceptCondList_codec);
+					AcceptCondList_.AddEntriesFrom(p1, _repeated_AcceptCondList_codec);
 					if (AcceptCondList_.Count != 0)
 					{
 						CommonFields.TempDelegateAcceptCondInfos = new RepeatedField<DelegateAcceptCondInfo>();
@@ -1577,14 +1577,14 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 				}
 				else
 				{
-					AcceptCondList_.AddEntriesFrom(_1, _repeated_AcceptCondList_codec);
+					AcceptCondList_.AddEntriesFrom(p1, _repeated_AcceptCondList_codec);
 				}
 				break;
 			case 154u:
 				if (AssistCondList_ == CommonFields.DefaultDelegateAcceptCondInfos)
 				{
 					AssistCondList_ = CommonFields.TempDelegateAcceptCondInfos;
-					AssistCondList_.AddEntriesFrom(_1, _repeated_AssistCondList_codec);
+					AssistCondList_.AddEntriesFrom(p1, _repeated_AssistCondList_codec);
 					if (AssistCondList_.Count != 0)
 					{
 						CommonFields.TempDelegateAcceptCondInfos = new RepeatedField<DelegateAcceptCondInfo>();
@@ -1596,35 +1596,35 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 				}
 				else
 				{
-					AssistCondList_.AddEntriesFrom(_1, _repeated_AssistCondList_codec);
+					AssistCondList_.AddEntriesFrom(p1, _repeated_AssistCondList_codec);
 				}
 				break;
 			case 160u:
-				CharacterExp = _1.ReadInt32();
+				CharacterExp = p1.ReadInt32();
 				break;
 			case 168u:
-				Gold = _1.ReadInt32();
+				Gold = p1.ReadInt32();
 				break;
 			case 176u:
-				Prestige = _1.ReadInt32();
+				Prestige = p1.ReadInt32();
 				break;
 			case 186u:
-				DropIcon = string.Intern(_1.ReadString());
+				DropIcon = string.Intern(p1.ReadString());
 				break;
 			case 192u:
-				FirstDrop = _1.ReadInt32();
+				FirstDrop = p1.ReadInt32();
 				break;
 			case 200u:
-				CompletedDrop = _1.ReadInt32();
+				CompletedDrop = p1.ReadInt32();
 				break;
 			case 208u:
-				CharacterFregment = _1.ReadInt32();
+				CharacterFregment = p1.ReadInt32();
 				break;
 			case 218u:
 				if (BonusCond1_ == CommonFields.DefaultDelegateAcceptCondInfos)
 				{
 					BonusCond1_ = CommonFields.TempDelegateAcceptCondInfos;
-					BonusCond1_.AddEntriesFrom(_1, _repeated_BonusCond1_codec);
+					BonusCond1_.AddEntriesFrom(p1, _repeated_BonusCond1_codec);
 					if (BonusCond1_.Count != 0)
 					{
 						CommonFields.TempDelegateAcceptCondInfos = new RepeatedField<DelegateAcceptCondInfo>();
@@ -1636,20 +1636,20 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 				}
 				else
 				{
-					BonusCond1_.AddEntriesFrom(_1, _repeated_BonusCond1_codec);
+					BonusCond1_.AddEntriesFrom(p1, _repeated_BonusCond1_codec);
 				}
 				break;
 			case 224u:
-				BonusDropReward1 = _1.ReadInt32();
+				BonusDropReward1 = p1.ReadInt32();
 				break;
 			case 232u:
-				BonusCharacterFregment1 = _1.ReadInt32();
+				BonusCharacterFregment1 = p1.ReadInt32();
 				break;
 			case 242u:
 				if (BonusCond2_ == CommonFields.DefaultDelegateAcceptCondInfos)
 				{
 					BonusCond2_ = CommonFields.TempDelegateAcceptCondInfos;
-					BonusCond2_.AddEntriesFrom(_1, _repeated_BonusCond2_codec);
+					BonusCond2_.AddEntriesFrom(p1, _repeated_BonusCond2_codec);
 					if (BonusCond2_.Count != 0)
 					{
 						CommonFields.TempDelegateAcceptCondInfos = new RepeatedField<DelegateAcceptCondInfo>();
@@ -1661,20 +1661,20 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 				}
 				else
 				{
-					BonusCond2_.AddEntriesFrom(_1, _repeated_BonusCond2_codec);
+					BonusCond2_.AddEntriesFrom(p1, _repeated_BonusCond2_codec);
 				}
 				break;
 			case 248u:
-				BonusDropReward2 = _1.ReadInt32();
+				BonusDropReward2 = p1.ReadInt32();
 				break;
 			case 256u:
-				BonusCharacterFregment2 = _1.ReadInt32();
+				BonusCharacterFregment2 = p1.ReadInt32();
 				break;
 			case 266u:
 				if (BonusCond3_ == CommonFields.DefaultDelegateAcceptCondInfos)
 				{
 					BonusCond3_ = CommonFields.TempDelegateAcceptCondInfos;
-					BonusCond3_.AddEntriesFrom(_1, _repeated_BonusCond3_codec);
+					BonusCond3_.AddEntriesFrom(p1, _repeated_BonusCond3_codec);
 					if (BonusCond3_.Count != 0)
 					{
 						CommonFields.TempDelegateAcceptCondInfos = new RepeatedField<DelegateAcceptCondInfo>();
@@ -1686,20 +1686,20 @@ public sealed class ConfigDataDelegateMissionInfo : IMessage<ConfigDataDelegateM
 				}
 				else
 				{
-					BonusCond3_.AddEntriesFrom(_1, _repeated_BonusCond3_codec);
+					BonusCond3_.AddEntriesFrom(p1, _repeated_BonusCond3_codec);
 				}
 				break;
 			case 272u:
-				BonusDropReward3 = _1.ReadInt32();
+				BonusDropReward3 = p1.ReadInt32();
 				break;
 			case 280u:
-				BonusCharacterFregment3 = _1.ReadInt32();
+				BonusCharacterFregment3 = p1.ReadInt32();
 				break;
 			case 290u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 298u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

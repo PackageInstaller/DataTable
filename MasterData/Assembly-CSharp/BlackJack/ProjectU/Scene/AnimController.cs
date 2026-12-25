@@ -57,31 +57,31 @@ public class AnimController
 
 	public virtual string combatIdleClipName => "Combat_Idle";
 
-	public float PlayState(string _1, bool _1 = false, float _1 = 0f, float _1 = 0f)
+	public float PlayState(string p1, bool p2 = false, float p3 = 0f, float p4 = 0f)
 	{
 		m_delayPlayTimer.Reset();
-		return OnPlayState(_1, _1, _1, _1);
+		return OnPlayState(p1, p2, p3, p4);
 	}
 
-	protected virtual float OnPlayState(string _1, bool _1 = false, float _1 = 0f, float _1 = 0f)
+	protected virtual float OnPlayState(string p1, bool p2 = false, float p3 = 0f, float p4 = 0f)
 	{
 		return 0f;
 	}
 
-	public void DelayPlayState(float _1, string _1, bool _1 = false, float _1 = 0f)
+	public void DelayPlayState(float p1, string p2, bool p3 = false, float p4 = 0f)
 	{
-		m_delayPlayTimer.Start(_1, () =>
+		m_delayPlayTimer.Start(p1, () =>
 		{
-			PlayState(_1, _1, _1);
+			PlayState(p2, p3, p4);
 		});
 	}
 
-	public virtual void Tick(float _1)
+	public virtual void Tick(float p1)
 	{
-		m_delayPlayTimer.Tick(_1);
+		m_delayPlayTimer.Tick(p1);
 		if (m_dramaAnimSpeedRecoverTime > float.Epsilon)
 		{
-			m_dramaAnimSpeedRecoverTime -= _1 * speed;
+			m_dramaAnimSpeedRecoverTime -= p1 * speed;
 			if (m_dramaAnimSpeedRecoverTime <= float.Epsilon)
 			{
 				m_dramaAnimSpeed = 1f;
@@ -115,39 +115,39 @@ public class AnimController
 		m_delayPlayTimer.Reset();
 	}
 
-	private void OnAnimSpeedStackTopChanged(PriorityStack<float> _1)
+	private void OnAnimSpeedStackTopChanged(PriorityStack<float> p1)
 	{
 		RefreshAnimSpeed();
 	}
 
-	public virtual void SetClipOverrideName(string _1, EIdleOverridePriority _1, string _1)
+	public virtual void SetClipOverrideName(string p1, EIdleOverridePriority p2, string p3)
 	{
 	}
 
-	public virtual bool CanReplaceClip(string _1, string _1)
-	{
-		return false;
-	}
-
-	public virtual void InitAnimationClipList(IList<AnimationClip> _1, bool _1, List<string> _1 = null)
-	{
-	}
-
-	public virtual void ResetClipOverrideName(string _1, EIdleOverridePriority _1)
-	{
-	}
-
-	public virtual bool ReplaceOverClipToInit(string _1)
+	public virtual bool CanReplaceClip(string p1, string p2)
 	{
 		return false;
 	}
 
-	public virtual bool ReplaceOverClip(string _1, string _1)
+	public virtual void InitAnimationClipList(IList<AnimationClip> p1, bool p2, List<string> p3 = null)
+	{
+	}
+
+	public virtual void ResetClipOverrideName(string p1, EIdleOverridePriority p2)
+	{
+	}
+
+	public virtual bool ReplaceOverClipToInit(string p1)
 	{
 		return false;
 	}
 
-	public virtual float PlayDummyClip(string _1, bool _1 = false, float _1 = 0f, EDummyReturnType _1 = EDummyReturnType.None)
+	public virtual bool ReplaceOverClip(string p1, string p2)
+	{
+		return false;
+	}
+
+	public virtual float PlayDummyClip(string p1, bool p2 = false, float p3 = 0f, EDummyReturnType p4 = EDummyReturnType.None)
 	{
 		return 0f;
 	}
@@ -156,12 +156,12 @@ public class AnimController
 	{
 	}
 
-	public void SetDramaAnimationSpeed(float _1, float _1)
+	public void SetDramaAnimationSpeed(float p1, float p2)
 	{
-		if (_1 > float.Epsilon)
+		if (p2 > float.Epsilon)
 		{
-			m_dramaAnimSpeed = _1;
-			m_dramaAnimSpeedRecoverTime = _1;
+			m_dramaAnimSpeed = p1;
+			m_dramaAnimSpeedRecoverTime = p2;
 			RefreshAnimSpeed();
 		}
 		else
@@ -181,28 +181,28 @@ public class AnimController
 	{
 	}
 
-	public virtual bool HasParam(string _1)
+	public virtual bool HasParam(string p1)
 	{
 		return false;
 	}
 
-	public virtual void SetTrigger(string _1)
+	public virtual void SetTrigger(string p1)
 	{
 	}
 
-	public virtual void ResetTrigger(string _1)
+	public virtual void ResetTrigger(string p1)
 	{
 	}
 
-	public virtual void SetParam(string _1, bool _1)
+	public virtual void SetParam(string p1, bool p2)
 	{
 	}
 
-	public virtual void SetParam(string _1, float _1)
+	public virtual void SetParam(string p1, float p2)
 	{
 	}
 
-	public virtual bool GetParam(string _1)
+	public virtual bool GetParam(string p1)
 	{
 		return false;
 	}
@@ -212,29 +212,29 @@ public class AnimController
 		return false;
 	}
 
-	public void RegisterAnimChanged(Action _1)
+	public void RegisterAnimChanged(Action p1)
 	{
-		m_actionOnAnimChanged = (Action)Delegate.Combine(m_actionOnAnimChanged, _1);
+		m_actionOnAnimChanged = (Action)Delegate.Combine(m_actionOnAnimChanged, p1);
 	}
 
-	public void UnRegisterAnimChanged(Action _1)
+	public void UnRegisterAnimChanged(Action p1)
 	{
-		m_actionOnAnimChanged = (Action)Delegate.Remove(m_actionOnAnimChanged, _1);
+		m_actionOnAnimChanged = (Action)Delegate.Remove(m_actionOnAnimChanged, p1);
 	}
 
-	public virtual bool IsInTransition(int _1)
+	public virtual bool IsInTransition(int p1)
 	{
 		return false;
 	}
 
-	public void SetSpeed(EActorAnimSpeedPriority _1, float _1)
+	public void SetSpeed(EActorAnimSpeedPriority p1, float p2)
 	{
-		m_animSpeedStack.AddItem((int)_1, _1);
+		m_animSpeedStack.AddItem((int)p1, p2);
 	}
 
-	public void ResetSpeed(EActorAnimSpeedPriority _1)
+	public void ResetSpeed(EActorAnimSpeedPriority p1)
 	{
-		m_animSpeedStack.Remove((int)_1);
+		m_animSpeedStack.Remove((int)p1);
 	}
 
 	public virtual void SaveState()
@@ -245,7 +245,7 @@ public class AnimController
 	{
 	}
 
-	public virtual bool IsCurAnimatorStateName(string _1, int _1)
+	public virtual bool IsCurAnimatorStateName(string p1, int p2)
 	{
 		return false;
 	}

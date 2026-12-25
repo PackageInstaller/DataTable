@@ -8,30 +8,30 @@ public class DateRange
 
 	public DateTime End { get; private set; }
 
-	public DateRange(DateTime _1, DateTime _1)
+	public DateRange(DateTime p1, DateTime p2)
 	{
-		if (_1 > _1)
+		if (p1 > p2)
 		{
 			throw new ArgumentException("start >= end");
 		}
-		Start = _1;
-		End = _1;
+		Start = p1;
+		End = p2;
 	}
 
-	public bool Includes(DateTime _1)
+	public bool Includes(DateTime p1)
 	{
-		if (Start <= _1)
+		if (Start <= p1)
 		{
-			return _1 <= End;
+			return p1 <= End;
 		}
 		return false;
 	}
 
-	public bool Includes(DateRange _1)
+	public bool Includes(DateRange p1)
 	{
-		if (Start <= _1.Start)
+		if (Start <= p1.Start)
 		{
-			return _1.End <= End;
+			return p1.End <= End;
 		}
 		return false;
 	}

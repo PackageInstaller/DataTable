@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 
 public static class TianDiJourneyMilestoneItemGenHelper
 {
-	public static TianDiJourneyMilestoneItem _0024SMb(params string[] _1)
+	public static TianDiJourneyMilestoneItem _0024Ynb(params string[] p1)
 	{
-		if (_1.Length < 3)
+		if (p1.Length < 3)
 		{
 			return null;
 		}
-		if (!int.TryParse(_1[0], out var result))
+		if (!int.TryParse(p1[0], out var result))
 		{
 			return null;
 		}
 		TianDiJourneyMilestoneType tianDiJourneyMilestoneType = (TianDiJourneyMilestoneType)result;
-		if (!DateTime.TryParse(_1[1], out var result2))
+		if (!DateTime.TryParse(p1[1], out var result2))
 		{
 			return null;
 		}
-		if (!int.TryParse(_1[2], out var result3))
+		if (!int.TryParse(p1[2], out var result3))
 		{
 			return null;
 		}
@@ -39,9 +39,9 @@ public static class TianDiJourneyMilestoneItemGenHelper
 			tianDiJourneyMilestoneItem_Collect.MilestoneItemType = tianDiJourneyMilestoneType;
 			tianDiJourneyMilestoneItem_Collect.ReachTime = result2;
 			tianDiJourneyMilestoneItem_Collect.KeyId = result3;
-			if (_1.Length > 3)
+			if (p1.Length > 3)
 			{
-				tianDiJourneyMilestoneItem_Collect.CollectCount = int.Parse(_1[3]);
+				tianDiJourneyMilestoneItem_Collect.CollectCount = int.Parse(p1[3]);
 			}
 			return tianDiJourneyMilestoneItem_Collect;
 		}
@@ -51,12 +51,12 @@ public static class TianDiJourneyMilestoneItemGenHelper
 			tianDiJourneyMilestoneItem_CliqueChallenge.MilestoneItemType = tianDiJourneyMilestoneType;
 			tianDiJourneyMilestoneItem_CliqueChallenge.ReachTime = result2;
 			tianDiJourneyMilestoneItem_CliqueChallenge.KeyId = result3;
-			if (_1.Length < 5)
+			if (p1.Length < 5)
 			{
 				return null;
 			}
-			tianDiJourneyMilestoneItem_CliqueChallenge.CliqueType = int.Parse(_1[3]);
-			tianDiJourneyMilestoneItem_CliqueChallenge.Mode = int.Parse(_1[4]);
+			tianDiJourneyMilestoneItem_CliqueChallenge.CliqueType = int.Parse(p1[3]);
+			tianDiJourneyMilestoneItem_CliqueChallenge.Mode = int.Parse(p1[4]);
 			return tianDiJourneyMilestoneItem_CliqueChallenge;
 		}
 		default:

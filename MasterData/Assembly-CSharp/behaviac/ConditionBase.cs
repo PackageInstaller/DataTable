@@ -6,12 +6,12 @@ public abstract class ConditionBase : BehaviorNode
 	{
 	}
 
-	public override bool _0024NYc(Agent _1, BehaviorTask _1)
+	public override bool _0024IZc(Agent p1, BehaviorTask p2)
 	{
-		if (!(_1._0024rD() is ConditionBase))
+		if (!(p2._0024rD() is ConditionBase))
 		{
 			return false;
 		}
-		return base._0024NYc(_1, _1);
+		return base._0024IZc(p1, p2);
 	}
 }

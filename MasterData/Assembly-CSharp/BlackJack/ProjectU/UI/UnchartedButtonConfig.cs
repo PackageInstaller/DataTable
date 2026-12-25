@@ -41,8 +41,8 @@ public abstract class UnchartedButtonConfig : MonoBehaviour
 	{
 		get
 		{
-			int ;
-			return GameStaticVar.gamePlayer._0024bUD(gameFuncType, out );
+			int p;
+			return GameStaticVar.gamePlayer._0024dVD(gameFuncType, out p);
 		}
 	}
 
@@ -72,18 +72,18 @@ public abstract class UnchartedButtonConfig : MonoBehaviour
 	{
 	}
 
-	protected void RefreshByState(EState _1, DateTime _1 = default(DateTime), DateTime _1 = default(DateTime))
+	protected void RefreshByState(EState p1, DateTime p2 = default(DateTime), DateTime p3 = default(DateTime))
 	{
 		m_showObjList.Clear();
 		m_allObjList.Clear();
 		m_allObjList.AddRange(m_prepareObjList);
 		m_allObjList.AddRange(m_duringObjList);
 		m_allObjList.AddRange(m_rewardObjList);
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityShowEndTime);
-		string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityRewardEndTime);
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityShowEndTime);
+		string format2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityRewardEndTime);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
 		m_timeText.enabled = true;
-		switch (_1)
+		switch (p1)
 		{
 		case EState.Prepare:
 			m_timeText.enabled = false;
@@ -92,12 +92,12 @@ public abstract class UnchartedButtonConfig : MonoBehaviour
 		case EState.During:
 			m_timeText.enabled = true;
 			m_showObjList.AddRange(m_duringObjList);
-			m_timeText.text = string.Format(format, _1.ToString(text), _1.ToString(text));
+			m_timeText.text = string.Format(format, p2.ToString(text), p3.ToString(text));
 			break;
 		case EState.Reward:
 			m_timeText.enabled = true;
 			m_showObjList.AddRange(m_rewardObjList);
-			m_timeText.text = string.Format(format2, _1.ToString(text));
+			m_timeText.text = string.Format(format2, p2.ToString(text));
 			break;
 		default:
 			m_timeText.enabled = false;

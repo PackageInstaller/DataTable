@@ -11,31 +11,31 @@ public class AbstractDumper : IDumper
 
 	public Dictionary<string, object> dumpHierarchy()
 	{
-		return dumpHierarchyImpl(getRoot(), _1: true);
+		return dumpHierarchyImpl(getRoot(), p2: true);
 	}
 
-	public Dictionary<string, object> dumpHierarchy(bool _1)
+	public Dictionary<string, object> dumpHierarchy(bool p1)
 	{
-		return dumpHierarchyImpl(getRoot(), _1);
+		return dumpHierarchyImpl(getRoot(), p1);
 	}
 
-	private Dictionary<string, object> dumpHierarchyImpl(AbstractNode _1, bool _1)
+	private Dictionary<string, object> dumpHierarchyImpl(AbstractNode p1, bool p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		Dictionary<string, object> value = _1.enumerateAttrs();
+		Dictionary<string, object> value = p1.enumerateAttrs();
 		Dictionary<string, object> dictionary = new Dictionary<string, object>();
-		string value2 = (string)_1.getAttr("name");
+		string value2 = (string)p1.getAttr("name");
 		dictionary.Add("name", value2);
 		dictionary.Add("payload", value);
 		List<object> list = new List<object>();
-		foreach (AbstractNode child in _1.getChildren())
+		foreach (AbstractNode child in p1.getChildren())
 		{
-			if (!_1 || (bool)child.getAttr("visible"))
+			if (!p2 || (bool)child.getAttr("visible"))
 			{
-				list.Add(dumpHierarchyImpl(child, _1));
+				list.Add(dumpHierarchyImpl(child, p2));
 			}
 		}
 		if (list.Count > 0)

@@ -33,19 +33,19 @@ public class PVPLobbyRoomSettingsMapItemCtrl : UIControllerBase
 		m_selectBtn.onClick.AddListener(OnMapSelectBtnClick);
 	}
 
-	public void UpdateItem(int _1, bool _1)
+	public void UpdateItem(int p1, bool p2)
 	{
-		m_battleSceneId = _1;
-		m_selectState = _1;
+		m_battleSceneId = p1;
+		m_selectState = p2;
 		ConfigDataPVPLobbyBattleSceneInfo configDataPVPLobbyBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataPVPLobbyBattleSceneInfo(m_battleSceneId);
 		m_mapNameText.SetTextSafely(configDataPVPLobbyBattleSceneInfo.MapName);
 		m_mapImage.sprite = AssetUtility.GetSprite(configDataPVPLobbyBattleSceneInfo.MapImage);
 		SetSelectState(m_selectState);
 	}
 
-	public void SetSelectState(bool _1)
+	public void SetSelectState(bool p1)
 	{
-		m_selectState = _1;
+		m_selectState = p1;
 		m_stateCtrl.SetToUIStateExtra(m_selectState ? "Selected" : "Normal");
 	}
 

@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class TestUITask(string _1) : UITask(_1)
+public class TestUITask(string p1) : UITask(p1)
 {
 	private int m_attackCardId;
 
@@ -44,10 +44,10 @@ public class TestUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(Action<bool> _1 = null)
+	public static void StartUITask(Action<bool> p1 = null)
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(TestUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentCustom, _1: false, _1: false, null, _1);
+		UIIntentCustom p2 = new UIIntentCustom(typeof(TestUITask).Name);
+		UIManager.Instance.StartUITask(p2, p2: false, p3: false, null, p1);
 	}
 
 	public static void StopUITask()
@@ -85,12 +85,12 @@ public class TestUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdateInfo();
 	}
 
-	private void CloseButtonOnClick(UIControllerBase _1)
+	private void CloseButtonOnClick(UIControllerBase p1)
 	{
 		Stop();
 	}
 
-	private void BattlePVPButtonOnClick(UIControllerBase _1)
+	private void BattlePVPButtonOnClick(UIControllerBase p1)
 	{
 		if (!int.TryParse(m_mainCtrl.GetInputFieldValue(), out var sceneId))
 		{
@@ -101,8 +101,8 @@ public class TestUITask(string _1) : UITask(_1)
 			MessageBox.Show($"是否进入场景:{sceneId}", () =>
 			{
 				StopUITask();
-				m_playerContext.GamePlayer._0024JJd(BattleType.BattleType_GMTest);
-				Singleton<BattleManager>.Instance.StartBattle(sceneId, _1: true);
+				m_playerContext.GamePlayer._0024LKd(BattleType.BattleType_GMTest);
+				Singleton<BattleManager>.Instance.StartBattle(sceneId, p2: true);
 			}, null);
 		}
 		else
@@ -111,13 +111,13 @@ public class TestUITask(string _1) : UITask(_1)
 		}
 	}
 
-	public void OnPeakPVPClick(UIControllerBase _1)
+	public void OnPeakPVPClick(UIControllerBase p1)
 	{
 		StopUITask();
 		PeakArenaUITask.StartUITask(m_currIntent);
 	}
 
-	public void OnSouShenPVPClick(UIControllerBase _1)
+	public void OnSouShenPVPClick(UIControllerBase p1)
 	{
 		StopUITask();
 		new SouShenPvpStartMatchNetTask(0, 161000035, 1).Send((SouShenPvpStartMatchNetTask souShenPvpStartMatchNetTask) =>
@@ -134,7 +134,7 @@ public class TestUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnAttackEquipSeparatorClick(UIControllerBase _1)
+	private void OnAttackEquipSeparatorClick(UIControllerBase p1)
 	{
 		new EquipSeparatorEnterReqNetTask(EquipSeparatorType.EquipSeparatorType_PVPTestAttack).Send(null);
 		EquipSeparatorMainUITask.StartUITask(EquipSeparatorType.EquipSeparatorType_PVPTestAttack, m_currIntent, (bool flag) =>
@@ -146,7 +146,7 @@ public class TestUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnDefendEquipSeparatorClick(UIControllerBase _1)
+	private void OnDefendEquipSeparatorClick(UIControllerBase p1)
 	{
 		new EquipSeparatorEnterReqNetTask(EquipSeparatorType.EquipSeparatorType_PVPTestDefend).Send(null);
 		EquipSeparatorMainUITask.StartUITask(EquipSeparatorType.EquipSeparatorType_PVPTestDefend, m_currIntent, (bool flag) =>
@@ -158,7 +158,7 @@ public class TestUITask(string _1) : UITask(_1)
 		});
 	}
 
-	public void OnSouShenGMClick(UIControllerBase _1)
+	public void OnSouShenGMClick(UIControllerBase p1)
 	{
 		m_soushenBattleID = m_mainCtrl.GetSouShenSceneId();
 		if (ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_soushenBattleID) == null)
@@ -169,7 +169,7 @@ public class TestUITask(string _1) : UITask(_1)
 		Pause();
 		SouShenCardGroupSelectUITask.StartUITask(null, ENSouShenCardGroupSelectSourceType.Battle, (int attackCardId) =>
 		{
-			EnableUIInput(false, false);
+			EnableUIInput(p1: false, p2: false);
 			m_attackCardId = attackCardId;
 			Singleton<TimerManager>.Instance.Start(1f, SouShenGMSelectDefendCardGroup);
 		});
@@ -177,10 +177,10 @@ public class TestUITask(string _1) : UITask(_1)
 
 	private void SouShenGMSelectDefendCardGroup()
 	{
-		EnableUIInput(true, true);
-		SouShenCardGroupSelectUITask.StartUITask(null, ENSouShenCardGroupSelectSourceType.Battle, (int defendCardId) =>
+		EnableUIInput(p1: true, p2: true);
+		SouShenCardGroupSelectUITask.StartUITask(null, ENSouShenCardGroupSelectSourceType.Battle, (int p1) =>
 		{
-			m_defendCardId = defendCardId;
+			m_defendCardId = p1;
 			SouShenGMEnterBattle();
 		});
 	}
@@ -196,9 +196,9 @@ public class TestUITask(string _1) : UITask(_1)
 		{
 			StopUITask();
 			IGamePlayer gamePlayer = m_playerContext.GamePlayer;
-			gamePlayer._0024BBD(m_attackCardId);
-			gamePlayer._0024JJd(BattleType.BattleType_SouShenMonsterRefiner, m_soushenBattleID, 0, 0, 3, m_defendCardId, 0);
-			Singleton<BattleManager>.Instance.StartBattle(m_soushenBattleID, _1: true);
+			gamePlayer._0024DCD(m_attackCardId);
+			gamePlayer._0024LKd(BattleType.BattleType_SouShenMonsterRefiner, m_soushenBattleID, 0, 0, 3, m_defendCardId, 0);
+			Singleton<BattleManager>.Instance.StartBattle(m_soushenBattleID, p2: true);
 		}, null);
 	}
 }

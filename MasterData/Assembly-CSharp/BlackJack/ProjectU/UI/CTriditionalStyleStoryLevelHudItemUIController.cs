@@ -20,34 +20,34 @@ public class CTriditionalStyleStoryLevelHudItemUIController : UIControllerBase
 	[AutoBind("./WayPointItem/TitleGroup/Text", AutoBindAttribute.InitState.NotInit, true)]
 	public Text m_nameText;
 
-	public void UpdateItem(int _1, GameObject _1, Camera _1)
+	public void UpdateItem(int p1, GameObject p2, Camera p3)
 	{
-		m_sceneCamera = _1;
-		m_hudRoot = _1;
-		m_mapPointId = _1;
-		ConfigDataUnrealSeaCTriditionalStyleMapPointInfo configDataUnrealSeaCTriditionalStyleMapPointInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaCTriditionalStyleMapPointInfo(_1);
+		m_sceneCamera = p3;
+		m_hudRoot = p2;
+		m_mapPointId = p1;
+		ConfigDataUnrealSeaCTriditionalStyleMapPointInfo configDataUnrealSeaCTriditionalStyleMapPointInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaCTriditionalStyleMapPointInfo(p1);
 		if (configDataUnrealSeaCTriditionalStyleMapPointInfo != null)
 		{
 			m_nameText.SetTextSafely(configDataUnrealSeaCTriditionalStyleMapPointInfo.MapPointName);
 			if (m_stateCtrl != null)
 			{
-				m_stateCtrl.SetToUIStateExtra("Show", true, false);
+				m_stateCtrl.SetToUIStateExtra("Show", p2: true, p3: false);
 			}
 		}
 	}
 
-	public virtual void ShowOrHideItem(int _1)
+	public virtual void ShowOrHideItem(int p1)
 	{
 		ConfigDataUnrealSeaCTriditionalStyleMapPointInfo configDataUnrealSeaCTriditionalStyleMapPointInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaCTriditionalStyleMapPointInfo(m_mapPointId);
 		if (configDataUnrealSeaCTriditionalStyleMapPointInfo != null && !(m_stateCtrl == null))
 		{
 			if (configDataUnrealSeaCTriditionalStyleMapPointInfo.GroupName == string.Empty)
 			{
-				m_stateCtrl.SetToUIStateExtra("Show", false, false);
+				m_stateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
 			}
 			else
 			{
-				m_stateCtrl.SetToUIStateExtra((_1 == m_mapPointId) ? "Show" : "Hide", false, false);
+				m_stateCtrl.SetToUIStateExtra((p1 == m_mapPointId) ? "Show" : "Hide", p2: false, p3: false);
 			}
 		}
 	}

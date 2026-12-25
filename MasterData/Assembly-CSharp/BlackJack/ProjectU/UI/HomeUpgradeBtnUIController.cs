@@ -36,26 +36,26 @@ public class HomeUpgradeBtnUIController : UIControllerBase
 
 	public HomeBuildingType HomeBuildingType { get; private set; }
 
-	public static HomeUpgradeBtnUIController CreateItemIcon(Transform _1, UIIntent _1, HomeBuildingType _1, Action _1)
+	public static HomeUpgradeBtnUIController CreateItemIcon(Transform p1, UIIntent p2, HomeBuildingType p3, Action p4)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_homeCommonUpgradeBtnUIResPath), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_homeCommonUpgradeBtnUIResPath), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		HomeUpgradeBtnUIController homeUpgradeBtnUIController = GameObjectUtility.AddControllerToGameObject<HomeUpgradeBtnUIController>(gameObject);
-		homeUpgradeBtnUIController.Initlize(typeof(HomeUpgradeBtnUIController).Name, _1: true);
-		homeUpgradeBtnUIController.SetInfo(_1, _1);
-		homeUpgradeBtnUIController.SetGoAction(_1);
+		homeUpgradeBtnUIController.Initlize(typeof(HomeUpgradeBtnUIController).Name, p2: true);
+		homeUpgradeBtnUIController.SetInfo(p2, p3);
+		homeUpgradeBtnUIController.SetGoAction(p4);
 		return homeUpgradeBtnUIController;
 	}
 
-	public static HomeUpgradeBtnUIController CreateItemIcon(Transform _1, int _1 = 0)
+	public static HomeUpgradeBtnUIController CreateItemIcon(Transform p1, int p2 = 0)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_homeCommonUpgradeBtnUIResPath), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_homeCommonUpgradeBtnUIResPath), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		HomeUpgradeBtnUIController homeUpgradeBtnUIController = GameObjectUtility.AddControllerToGameObject<HomeUpgradeBtnUIController>(gameObject);
-		homeUpgradeBtnUIController.Initlize(typeof(HomeUpgradeBtnUIController).Name, _1: true);
-		homeUpgradeBtnUIController.ShowLevel(_1);
+		homeUpgradeBtnUIController.Initlize(typeof(HomeUpgradeBtnUIController).Name, p2: true);
+		homeUpgradeBtnUIController.ShowLevel(p2);
 		return homeUpgradeBtnUIController;
 	}
 
@@ -63,19 +63,19 @@ public class HomeUpgradeBtnUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_bt.onClick.AddListener(OnClickCb);
-		Singleton<EventManager>.Instance._0024QNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
+		Singleton<EventManager>.Instance._0024Wob<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
 		GameStaticVar.playerContext.EventOnHomeBuildingUpgradeCancelAck += PlayerContextOnEventOnHomeBuildingUpgradeCancelAck;
 	}
 
-	private void PlayerContextOnEventOnHomeBuildingUpgradeCancelAck(int _1, int _1, List<BagItem> _1)
+	private void PlayerContextOnEventOnHomeBuildingUpgradeCancelAck(int p1, int p2, List<BagItem> p3)
 	{
 		UpdateStatus();
 	}
 
-	public void ShowLevel(int _1)
+	public void ShowLevel(int p1)
 	{
 		m_uiStateCtrl.SetToUIStateExtra("Normal");
-		m_levelText.text = UIUtility.GetComplexChineseNumber(_1);
+		m_levelText.text = UIUtility.GetComplexChineseNumber(p1);
 	}
 
 	private new void OnDestroy()
@@ -84,25 +84,25 @@ public class HomeUpgradeBtnUIController : UIControllerBase
 		{
 			GameStaticVar.playerContext.EventOnHomeBuildingUpgradeCancelAck -= PlayerContextOnEventOnHomeBuildingUpgradeCancelAck;
 		}
-		Singleton<EventManager>.Instance._0024tNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
+		Singleton<EventManager>.Instance._0024zob<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
 		GoAction = null;
 	}
 
-	public void SetInfo(UIIntent _1, HomeBuildingType _1)
+	public void SetInfo(UIIntent p1, HomeBuildingType p2)
 	{
-		Intent = _1;
-		HomeBuildingType = _1;
+		Intent = p1;
+		HomeBuildingType = p2;
 		UpdateStatus();
 	}
 
-	public void SetGoAction(Action _1)
+	public void SetGoAction(Action p1)
 	{
-		GoAction = _1;
+		GoAction = p1;
 	}
 
 	public void UpdateStatus()
 	{
-		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(HomeBuildingType);
+		m_homeBuilding = GameStaticVar.gamePlayer._0024bce<HomeBuilding>(HomeBuildingType);
 		if (m_homeBuilding == null)
 		{
 			Debug.LogWarning("HomeUpgradeBtnUIController type: " + HomeBuildingType.ToString() + " is null !!!");
@@ -115,42 +115,42 @@ public class HomeUpgradeBtnUIController : UIControllerBase
 	private void ShowInternal()
 	{
 		m_levelText.text = UIUtility.GetComplexChineseNumber(m_homeBuilding.Level);
-		string text = "Normal";
+		string p = "Normal";
 		HomeBuildingState state = m_homeBuilding.GetState(GameStaticVar.playerContext.GetCurrServerTime());
 		if (m_homeBuilding.Level == m_homeBuilding.GetMaxLevel())
 		{
-			m_uiStateCtrl.SetToUIStateExtra(text);
+			m_uiStateCtrl.SetToUIStateExtra(p);
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		if (state == HomeBuildingState.InLevelUp)
 		{
-			text = "CountDown";
+			p = "CountDown";
 			SetTimeTxt();
 		}
 		else
 		{
-			text = "Normal";
-			int  = 0;
-			if (GameStaticVar.gamePlayer._0024abe(m_homeBuilding.GetId(), out ))
+			p = "Normal";
+			int p2 = 0;
+			if (GameStaticVar.gamePlayer._0024cce(m_homeBuilding.GetId(), out p2))
 			{
-				text = "Upgrade";
+				p = "Upgrade";
 			}
 		}
-		m_uiStateCtrl.SetToUIStateExtra(text);
+		m_uiStateCtrl.SetToUIStateExtra(p);
 	}
 
 	private void SetTimeTxt()
 	{
-		TimeSpan timeSpan = m_homeBuilding.LevelUpEndTime - GameStaticVar.playerContext.GetCurrServerTime();
-		m_timeText.text = UIUtility.TimeSpanToStringHMS(timeSpan);
+		TimeSpan p = m_homeBuilding.LevelUpEndTime - GameStaticVar.playerContext.GetCurrServerTime();
+		m_timeText.text = UIUtility.TimeSpanToStringHMS(p);
 	}
 
 	private void UpdateRedPoint()
 	{
-		int  = 0;
-		bool flag = GameStaticVar.gamePlayer._0024abe(m_homeBuilding.GetId(), out );
-		m_redMark.SetActiveSafely(flag);
+		int p = 0;
+		bool p2 = GameStaticVar.gamePlayer._0024cce(m_homeBuilding.GetId(), out p);
+		m_redMark.SetActiveSafely(p2);
 	}
 
 	private void OnClickCb()
@@ -173,7 +173,7 @@ public class HomeUpgradeBtnUIController : UIControllerBase
 		}
 	}
 
-	private void HomeBuildingUpgrade(HomeBuildingType _1)
+	private void HomeBuildingUpgrade(HomeBuildingType p1)
 	{
 		UpdateStatus();
 	}

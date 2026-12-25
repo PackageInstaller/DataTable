@@ -71,13 +71,13 @@ public sealed class ProSouShenPVPInfo : IMessage<ProSouShenPVPInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenPVPInfo(ProSouShenPVPInfo _1)
+	public ProSouShenPVPInfo(ProSouShenPVPInfo p1)
 		: this()
 	{
-		WeekFirstWinState_ = _1.WeekFirstWinState_;
-		WeekFirstWinDate_ = _1.WeekFirstWinDate_;
-		BattleReports_ = _1.BattleReports_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		WeekFirstWinState_ = p1.WeekFirstWinState_;
+		WeekFirstWinDate_ = p1.WeekFirstWinDate_;
+		BattleReports_ = p1.BattleReports_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProSouShenPVPInfo : IMessage<ProSouShenPVPInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenPVPInfo);
+		return Equals(p1 as ProSouShenPVPInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenPVPInfo _1)
+	public bool Equals(ProSouShenPVPInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (WeekFirstWinState != _1.WeekFirstWinState)
+		if (WeekFirstWinState != p1.WeekFirstWinState)
 		{
 			return false;
 		}
-		if (WeekFirstWinDate != _1.WeekFirstWinDate)
+		if (WeekFirstWinDate != p1.WeekFirstWinDate)
 		{
 			return false;
 		}
-		if (!BattleReports_.Equals(_1.BattleReports_))
+		if (!BattleReports_.Equals(p1.BattleReports_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProSouShenPVPInfo : IMessage<ProSouShenPVPInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (WeekFirstWinState != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(WeekFirstWinState);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(WeekFirstWinState);
 		}
 		if (WeekFirstWinDate != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(WeekFirstWinDate);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(WeekFirstWinDate);
 		}
-		BattleReports_.WriteTo(_1, _repeated_BattleReports_codec);
+		BattleReports_.WriteTo(p1, _repeated_BattleReports_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProSouShenPVPInfo : IMessage<ProSouShenPVPInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenPVPInfo _1)
+	public void MergeFrom(ProSouShenPVPInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.WeekFirstWinState != 0)
+			if (p1.WeekFirstWinState != 0)
 			{
-				WeekFirstWinState = _1.WeekFirstWinState;
+				WeekFirstWinState = p1.WeekFirstWinState;
 			}
-			if (_1.WeekFirstWinDate != 0L)
+			if (p1.WeekFirstWinDate != 0L)
 			{
-				WeekFirstWinDate = _1.WeekFirstWinDate;
+				WeekFirstWinDate = p1.WeekFirstWinDate;
 			}
-			BattleReports_.Add(_1.BattleReports_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			BattleReports_.Add(p1.BattleReports_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				WeekFirstWinState = _1.ReadInt32();
+				WeekFirstWinState = p1.ReadInt32();
 				break;
 			case 16u:
-				WeekFirstWinDate = _1.ReadInt64();
+				WeekFirstWinDate = p1.ReadInt64();
 				break;
 			case 26u:
-				BattleReports_.AddEntriesFrom(_1, _repeated_BattleReports_codec);
+				BattleReports_.AddEntriesFrom(p1, _repeated_BattleReports_codec);
 				break;
 			}
 		}

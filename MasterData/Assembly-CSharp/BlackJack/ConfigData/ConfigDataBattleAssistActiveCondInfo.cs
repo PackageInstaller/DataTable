@@ -141,7 +141,7 @@ public sealed class ConfigDataBattleAssistActiveCondInfo : IMessage<ConfigDataBa
 		}
 	}
 
-	public string ConditionDesc => ConfigDataUtils._0024MGb(ConditionDescStrKey);
+	public string ConditionDesc => ConfigDataUtils._0024Shb(ConditionDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBattleAssistActiveCondInfo()
@@ -149,17 +149,17 @@ public sealed class ConfigDataBattleAssistActiveCondInfo : IMessage<ConfigDataBa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleAssistActiveCondInfo(ConfigDataBattleAssistActiveCondInfo _1)
+	public ConfigDataBattleAssistActiveCondInfo(ConfigDataBattleAssistActiveCondInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActiveCondType_ = _1.ActiveCondType_;
-		CondParam1_ = _1.CondParam1_;
-		CondParam2_ = _1.CondParam2_;
-		CondParam3_ = _1.CondParam3_;
-		Icon_ = _1.Icon_;
-		ConditionDescStrKey_ = _1.ConditionDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActiveCondType_ = p1.ActiveCondType_;
+		CondParam1_ = p1.CondParam1_;
+		CondParam2_ = p1.CondParam2_;
+		CondParam3_ = p1.CondParam3_;
+		Icon_ = p1.Icon_;
+		ConditionDescStrKey_ = p1.ConditionDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -169,51 +169,51 @@ public sealed class ConfigDataBattleAssistActiveCondInfo : IMessage<ConfigDataBa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleAssistActiveCondInfo);
+		return Equals(p1 as ConfigDataBattleAssistActiveCondInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleAssistActiveCondInfo _1)
+	public bool Equals(ConfigDataBattleAssistActiveCondInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActiveCondType != _1.ActiveCondType)
+		if (ActiveCondType != p1.ActiveCondType)
 		{
 			return false;
 		}
-		if (CondParam1 != _1.CondParam1)
+		if (CondParam1 != p1.CondParam1)
 		{
 			return false;
 		}
-		if (CondParam2 != _1.CondParam2)
+		if (CondParam2 != p1.CondParam2)
 		{
 			return false;
 		}
-		if (CondParam3 != _1.CondParam3)
+		if (CondParam3 != p1.CondParam3)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (ConditionDescStrKey != _1.ConditionDescStrKey)
+		if (ConditionDescStrKey != p1.ConditionDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -262,46 +262,46 @@ public sealed class ConfigDataBattleAssistActiveCondInfo : IMessage<ConfigDataBa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActiveCondType != BattleAssistActiveCondType.BattleAssistActiveCondType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ActiveCondType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ActiveCondType);
 		}
 		if (CondParam1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CondParam1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CondParam1);
 		}
 		if (CondParam2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CondParam2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CondParam2);
 		}
 		if (CondParam3 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(CondParam3);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(CondParam3);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(58);
+			p1.WriteString(Icon);
 		}
 		if (ConditionDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(ConditionDescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(ConditionDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -345,73 +345,73 @@ public sealed class ConfigDataBattleAssistActiveCondInfo : IMessage<ConfigDataBa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleAssistActiveCondInfo _1)
+	public void MergeFrom(ConfigDataBattleAssistActiveCondInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ActiveCondType != BattleAssistActiveCondType.BattleAssistActiveCondType_Unknow)
+			if (p1.ActiveCondType != BattleAssistActiveCondType.BattleAssistActiveCondType_Unknow)
 			{
-				ActiveCondType = _1.ActiveCondType;
+				ActiveCondType = p1.ActiveCondType;
 			}
-			if (_1.CondParam1 != 0)
+			if (p1.CondParam1 != 0)
 			{
-				CondParam1 = _1.CondParam1;
+				CondParam1 = p1.CondParam1;
 			}
-			if (_1.CondParam2 != 0)
+			if (p1.CondParam2 != 0)
 			{
-				CondParam2 = _1.CondParam2;
+				CondParam2 = p1.CondParam2;
 			}
-			if (_1.CondParam3 != 0)
+			if (p1.CondParam3 != 0)
 			{
-				CondParam3 = _1.CondParam3;
+				CondParam3 = p1.CondParam3;
 			}
-			if (_1.Icon.Length != 0)
+			if (p1.Icon.Length != 0)
 			{
-				Icon = _1.Icon;
+				Icon = p1.Icon;
 			}
-			if (_1.ConditionDescStrKey.Length != 0)
+			if (p1.ConditionDescStrKey.Length != 0)
 			{
-				ConditionDescStrKey = _1.ConditionDescStrKey;
+				ConditionDescStrKey = p1.ConditionDescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActiveCondType_ = (BattleAssistActiveCondType)_1.ReadEnum();
+				ActiveCondType_ = (BattleAssistActiveCondType)p1.ReadEnum();
 				break;
 			case 32u:
-				CondParam1 = _1.ReadInt32();
+				CondParam1 = p1.ReadInt32();
 				break;
 			case 40u:
-				CondParam2 = _1.ReadInt32();
+				CondParam2 = p1.ReadInt32();
 				break;
 			case 48u:
-				CondParam3 = _1.ReadInt32();
+				CondParam3 = p1.ReadInt32();
 				break;
 			case 58u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				ConditionDescStrKey = string.Intern(_1.ReadString());
+				ConditionDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

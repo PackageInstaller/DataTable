@@ -89,15 +89,15 @@ public sealed class CheckCharacterClientServerConsistencyReq : IMessage<CheckCha
 	}
 
 	[DebuggerNonUserCode]
-	public CheckCharacterClientServerConsistencyReq(CheckCharacterClientServerConsistencyReq _1)
+	public CheckCharacterClientServerConsistencyReq(CheckCharacterClientServerConsistencyReq p1)
 		: this()
 	{
-		Members_ = _1.Members_.Clone();
-		BattleSceneId_ = _1.BattleSceneId_;
-		FabaoItems_ = _1.FabaoItems_.Clone();
-		HuanShouItem_ = ((_1.HuanShouItem_ != null) ? _1.HuanShouItem_.Clone() : null);
-		ReInforceItems_ = _1.ReInforceItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Members_ = p1.Members_.Clone();
+		BattleSceneId_ = p1.BattleSceneId_;
+		FabaoItems_ = p1.FabaoItems_.Clone();
+		HuanShouItem_ = ((p1.HuanShouItem_ != null) ? p1.HuanShouItem_.Clone() : null);
+		ReInforceItems_ = p1.ReInforceItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -107,43 +107,43 @@ public sealed class CheckCharacterClientServerConsistencyReq : IMessage<CheckCha
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CheckCharacterClientServerConsistencyReq);
+		return Equals(p1 as CheckCharacterClientServerConsistencyReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CheckCharacterClientServerConsistencyReq _1)
+	public bool Equals(CheckCharacterClientServerConsistencyReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!Members_.Equals(_1.Members_))
+		if (!Members_.Equals(p1.Members_))
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (!FabaoItems_.Equals(_1.FabaoItems_))
+		if (!FabaoItems_.Equals(p1.FabaoItems_))
 		{
 			return false;
 		}
-		if (!object.Equals(HuanShouItem, _1.HuanShouItem))
+		if (!object.Equals(HuanShouItem, p1.HuanShouItem))
 		{
 			return false;
 		}
-		if (!ReInforceItems_.Equals(_1.ReInforceItems_))
+		if (!ReInforceItems_.Equals(p1.ReInforceItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -175,24 +175,24 @@ public sealed class CheckCharacterClientServerConsistencyReq : IMessage<CheckCha
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		Members_.WriteTo(_1, _repeated_Members_codec);
+		Members_.WriteTo(p1, _repeated_Members_codec);
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BattleSceneId);
 		}
-		FabaoItems_.WriteTo(_1, _repeated_FabaoItems_codec);
+		FabaoItems_.WriteTo(p1, _repeated_FabaoItems_codec);
 		if (HuanShouItem_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(HuanShouItem);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(HuanShouItem);
 		}
-		ReInforceItems_.WriteTo(_1, _repeated_ReInforceItems_codec);
+		ReInforceItems_.WriteTo(p1, _repeated_ReInforceItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -219,59 +219,59 @@ public sealed class CheckCharacterClientServerConsistencyReq : IMessage<CheckCha
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CheckCharacterClientServerConsistencyReq _1)
+	public void MergeFrom(CheckCharacterClientServerConsistencyReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		Members_.Add(_1.Members_);
-		if (_1.BattleSceneId != 0)
+		Members_.Add(p1.Members_);
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		FabaoItems_.Add(_1.FabaoItems_);
-		if (_1.HuanShouItem_ != null)
+		FabaoItems_.Add(p1.FabaoItems_);
+		if (p1.HuanShouItem_ != null)
 		{
 			if (HuanShouItem_ == null)
 			{
 				HuanShouItem_ = new ProPlayerTeamBattleFormationHuanShouItem();
 			}
-			HuanShouItem.MergeFrom(_1.HuanShouItem);
+			HuanShouItem.MergeFrom(p1.HuanShouItem);
 		}
-		ReInforceItems_.Add(_1.ReInforceItems_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		ReInforceItems_.Add(p1.ReInforceItems_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				Members_.AddEntriesFrom(_1, _repeated_Members_codec);
+				Members_.AddEntriesFrom(p1, _repeated_Members_codec);
 				break;
 			case 16u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 26u:
-				FabaoItems_.AddEntriesFrom(_1, _repeated_FabaoItems_codec);
+				FabaoItems_.AddEntriesFrom(p1, _repeated_FabaoItems_codec);
 				break;
 			case 34u:
 				if (HuanShouItem_ == null)
 				{
 					HuanShouItem_ = new ProPlayerTeamBattleFormationHuanShouItem();
 				}
-				_1.ReadMessage(HuanShouItem_);
+				p1.ReadMessage(HuanShouItem_);
 				break;
 			case 42u:
-				ReInforceItems_.AddEntriesFrom(_1, _repeated_ReInforceItems_codec);
+				ReInforceItems_.AddEntriesFrom(p1, _repeated_ReInforceItems_codec);
 				break;
 			}
 		}

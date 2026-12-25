@@ -11,11 +11,11 @@ public class EquipSeparatorBigStarSelectReqNetTask : NetWorkTaskBase<EquipSepara
 
 	public int m_stepId;
 
-	public EquipSeparatorBigStarSelectReqNetTask(EquipSeparatorType _1, int _1, int _1)
+	public EquipSeparatorBigStarSelectReqNetTask(EquipSeparatorType p1, int p2, int p3)
 	{
-		m_equipSeparatorType = _1;
-		m_charId = _1;
-		m_stepId = _1;
+		m_equipSeparatorType = p1;
+		m_charId = p2;
+		m_stepId = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,9 +36,9 @@ public class EquipSeparatorBigStarSelectReqNetTask : NetWorkTaskBase<EquipSepara
 		return GameStaticVar.playerContext.SendEquipSeparatorBigStarSelectReq(m_equipSeparatorType, m_charId, m_stepId);
 	}
 
-	protected void OnEquipSkillAck(int _1, EquipSeparatorType _1, int _1, int _1)
+	protected void OnEquipSkillAck(int p1, EquipSeparatorType p2, int p3, int p4)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

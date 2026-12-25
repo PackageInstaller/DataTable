@@ -38,33 +38,33 @@ public class OperationalNoticeDummyUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_leftBtn.OnClick.AddListener(OnLeftBtnClick);
 		m_rightBtn.OnClick.AddListener(OnRightBtnClick);
-		m_leftBtn.SetActiveSafely(_1: false);
-		m_rightBtn.SetActiveSafely(_1: false);
+		m_leftBtn.SetActiveSafely(p2: false);
+		m_rightBtn.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateNotice(List<LBShareOperationalActivityBase> _1, bool _1 = false)
+	public void UpdateNotice(List<LBShareOperationalActivityBase> p1, bool p2 = false)
 	{
 		m_showList.Clear();
-		m_showList.AddRange(_1);
-		ShowNoticeByIndex(0, _1);
+		m_showList.AddRange(p1);
+		ShowNoticeByIndex(0, p2);
 	}
 
-	private void ShowNoticeByIndex(int _1, bool _1)
+	private void ShowNoticeByIndex(int p1, bool p2)
 	{
-		if (m_showList.Count <= _1)
+		if (m_showList.Count <= p1)
 		{
 			return;
 		}
-		m_showIndex = _1;
-		LBShareOperationalActivityBase lBShareOperationalActivityBase = m_showList.get_Item(_1);
-		m_showInstanceId = lBShareOperationalActivityBase._0024PIe();
+		m_showIndex = p1;
+		LBShareOperationalActivityBase lBShareOperationalActivityBase = m_showList.get_Item(p1);
+		m_showInstanceId = lBShareOperationalActivityBase._0024Eke();
 		if (m_showedListMap.ContainsKey(m_showInstanceId))
 		{
-			m_showedListMap.get_Item(m_showInstanceId).UpdateView(m_showInstanceId, _1, m_showedListMap.Count >= m_showList.Count, OnNoticePanelShowEnd);
+			m_showedListMap.get_Item(m_showInstanceId).UpdateView(m_showInstanceId, p2, m_showedListMap.Count >= m_showList.Count, OnNoticePanelShowEnd);
 			return;
 		}
 		string text = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/AcitivtyNoticePrefab_ABS/PopUpPrefab_Template.prefab";
-		RepeatedField<ActivityParam> repeatedField = ((lBShareOperationalActivityBase != null && lBShareOperationalActivityBase._0024QIe() != null) ? lBShareOperationalActivityBase._0024QIe().OperationalActivityParms : null);
+		RepeatedField<ActivityParam> repeatedField = ((lBShareOperationalActivityBase != null && lBShareOperationalActivityBase._0024Fke() != null) ? lBShareOperationalActivityBase._0024Fke().OperationalActivityParms : null);
 		int num = ((repeatedField != null && repeatedField.Count > 0) ? repeatedField.get_Item(0).P1 : (-1));
 		ConfigDataShareActivityInfo configDataShareActivityInfo = ((num >= 0) ? ConfigDataLoader.Instance.GetConfigDataShareActivityInfo(num) : null);
 		GameObject asset = AssetUtility.GetAsset<GameObject>((configDataShareActivityInfo != null) ? configDataShareActivityInfo.StaticImage : text);
@@ -76,7 +76,7 @@ public class OperationalNoticeDummyUIController : UIControllerBase
 		m_showedListMap.set_Item(m_showInstanceId, operationalNoticeUIController);
 		operationalNoticeUIController.SetButtonClickListener("m_bgCloseBtn", CloseBtnCb);
 		operationalNoticeUIController.SetButtonClickListener("m_shareBtn", OpenShareBtnCb);
-		operationalNoticeUIController.UpdateView(m_showInstanceId, _1, m_showedListMap.Count >= m_showList.Count, OnNoticePanelShowEnd);
+		operationalNoticeUIController.UpdateView(m_showInstanceId, p2, m_showedListMap.Count >= m_showList.Count, OnNoticePanelShowEnd);
 	}
 
 	private void OnNoticePanelShowEnd()
@@ -88,16 +88,16 @@ public class OperationalNoticeDummyUIController : UIControllerBase
 		UpdateLeftRightBtn();
 	}
 
-	private void OpenShareBtnCb(UIControllerBase _1)
+	private void OpenShareBtnCb(UIControllerBase p1)
 	{
-		OperationalNoticeUIController operationalNoticeUIController = _1 as OperationalNoticeUIController;
+		OperationalNoticeUIController operationalNoticeUIController = p1 as OperationalNoticeUIController;
 		if (!(null == operationalNoticeUIController) && EventOnShareBtnClick != null)
 		{
 			EventOnShareBtnClick(operationalNoticeUIController.m_instanceId);
 		}
 	}
 
-	private void CloseBtnCb(UIControllerBase _1)
+	private void CloseBtnCb(UIControllerBase p1)
 	{
 		if (EventOnCloseBtnClick != null && m_showedListMap.Count >= m_showList.Count)
 		{
@@ -107,8 +107,8 @@ public class OperationalNoticeDummyUIController : UIControllerBase
 
 	public void OnShareCaptureStart()
 	{
-		m_leftBtn.SetActiveSafely(_1: false);
-		m_rightBtn.SetActiveSafely(_1: false);
+		m_leftBtn.SetActiveSafely(p2: false);
+		m_rightBtn.SetActiveSafely(p2: false);
 		if (m_showedListMap.ContainsKey(m_showInstanceId))
 		{
 			m_showedListMap.get_Item(m_showInstanceId).OnShareCaptureStart();
@@ -126,19 +126,19 @@ public class OperationalNoticeDummyUIController : UIControllerBase
 
 	private void OnLeftBtnClick()
 	{
-		ShowNoticeByIndex(m_showIndex - 1, _1: false);
+		ShowNoticeByIndex(m_showIndex - 1, p2: false);
 	}
 
 	private void OnRightBtnClick()
 	{
-		ShowNoticeByIndex(m_showIndex + 1, _1: false);
+		ShowNoticeByIndex(m_showIndex + 1, p2: false);
 	}
 
 	private void UpdateLeftRightBtn()
 	{
-		bool flag = m_showList.Count > 1 && m_showIndex > 0;
-		bool flag2 = m_showList.Count > 1 && m_showIndex < m_showList.Count - 1;
-		m_leftBtn.SetActiveSafely(flag);
-		m_rightBtn.SetActiveSafely(flag2);
+		bool p = m_showList.Count > 1 && m_showIndex > 0;
+		bool p2 = m_showList.Count > 1 && m_showIndex < m_showList.Count - 1;
+		m_leftBtn.SetActiveSafely(p);
+		m_rightBtn.SetActiveSafely(p2);
 	}
 }

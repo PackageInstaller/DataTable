@@ -3,53 +3,53 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public abstract class ActorBufPassiveMoveFacilitieBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufTriggerable(_1, _1, _1, _1)
+public abstract class ActorBufPassiveMoveFacilitieBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufTriggerable(p1, p2, p3, p4)
 {
-	private readonly List<BattleActorFacilitie> _0024QI = new List<BattleActorFacilitie>();
+	private readonly List<BattleActorFacilitie> _0024rI = new List<BattleActorFacilitie>();
 
-	private readonly List<BattleActorBase> _0024rI = new List<BattleActorBase>();
+	private readonly List<BattleActorBase> _0024RI = new List<BattleActorBase>();
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		_0024lq();
-		return _0024QI.Count > 0;
+		_0024Lq();
+		return _0024rI.Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		ActorSkillBase actorSkillBase = _0024pq();
+		ActorSkillBase actorSkillBase = _0024Pq();
 		if (actorSkillBase == null)
 		{
-			_0024QI.Clear();
+			_0024rI.Clear();
 			return;
 		}
-		_0024Mq(actorSkillBase);
-		foreach (BattleActorFacilitie item in _0024QI)
+		_0024nq(actorSkillBase);
+		foreach (BattleActorFacilitie item in _0024rI)
 		{
-			_0024nq(actorSkillBase, item, out var , out var _2);
-			if ()
+			_0024Nq(actorSkillBase, item, out var p, out var p2);
+			if (p)
 			{
-				_0024Oq(item, _0024sq());
+				_0024pq(item, _0024Sq());
 			}
-			if (_2)
+			if (p2)
 			{
-				_0024Oq(item, _0024Sq());
+				_0024pq(item, _0024tq());
 			}
 		}
-		_0024QI.Clear();
+		_0024rI.Clear();
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
+	{
+		_0024RI.Clear();
+		_0024RI.AddRange(_0024rI);
+		return _0024RI;
+	}
+
+	private void _0024Lq()
 	{
 		_0024rI.Clear();
-		_0024rI.AddRange(_0024QI);
-		return _0024rI;
-	}
-
-	private void _0024lq()
-	{
-		_0024QI.Clear();
-		IEnumerable<BattleGrid> enumerable = _0024Lq();
+		IEnumerable<BattleGrid> enumerable = _0024mq();
 		if (enumerable == null)
 		{
 			return;
@@ -61,10 +61,10 @@ public abstract class ActorBufPassiveMoveFacilitieBase(int _1, ConfigDataActorBu
 				continue;
 			}
 			BattleActorFacilitie battleActorFacilitie = item._0024oH();
-			if (_0024mq(battleActorFacilitie))
+			if (_0024Mq(battleActorFacilitie))
 			{
-				_0024QI.Add(battleActorFacilitie);
-				if (_0024Qq() > 0 && _0024QI.Count >= _0024Qq())
+				_0024rI.Add(battleActorFacilitie);
+				if (_0024rq() > 0 && _0024rI.Count >= _0024rq())
 				{
 					break;
 				}
@@ -72,124 +72,124 @@ public abstract class ActorBufPassiveMoveFacilitieBase(int _1, ConfigDataActorBu
 		}
 	}
 
-	private IEnumerable<BattleGrid> _0024Lq()
+	private IEnumerable<BattleGrid> _0024mq()
 	{
-		if (_0024Pq() == -2)
+		if (_0024qq() == -2)
 		{
-			return _0024pq()?._0024aEA();
+			return _0024Pq()?._0024EEA();
 		}
-		return SkillFormHelper._0024ay(_0024El(), m_owner._0024SFC(), m_owner._0024LFC(), _0024Pq());
+		return SkillFormHelper._0024Cy(_0024El(), m_owner._0024oGC(), m_owner._0024hGC(), _0024qq());
 	}
 
-	private bool _0024mq(BattleActorFacilitie _1)
+	private bool _0024Mq(BattleActorFacilitie p1)
 	{
-		if (_1 == null || _0024QI.Contains(_1))
+		if (p1 == null || _0024rI.Contains(p1))
 		{
 			return false;
 		}
-		if (_1._0024MFC() || _1._0024ojC())
+		if (p1._0024iGC() || p1._0024kkC())
 		{
 			return false;
 		}
-		if (_1._0024VBA())
+		if (p1._0024AcA())
 		{
 			return false;
 		}
-		int num = _0024qq();
-		if (num != 0 && !ActorBufTargetFilter._0024vT(m_owner, _1, num, this))
+		int num = _0024Qq();
+		if (num != 0 && !ActorBufTargetFilter._0024vx(m_owner, p1, num, this))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private void _0024Mq(ActorSkillBase _1)
+	private void _0024nq(ActorSkillBase p1)
 	{
-		Grid2D? grid2D = _0024oq(_1);
+		Grid2D? grid2D = _0024Oq(p1);
 		if (!grid2D.HasValue)
 		{
 			return;
 		}
 		Grid2D dir = grid2D.Value;
-		_0024QI.Sort((BattleActorFacilitie battleActorFacilitie, BattleActorFacilitie battleActorFacilitie2) =>
+		_0024rI.Sort((BattleActorFacilitie battleActorFacilitie, BattleActorFacilitie battleActorFacilitie2) =>
 		{
-			Grid2D grid2D2 = battleActorFacilitie._0024lFC();
-			Grid2D grid2D3 = battleActorFacilitie2._0024lFC();
+			Grid2D grid2D2 = battleActorFacilitie._0024GGC();
+			Grid2D grid2D3 = battleActorFacilitie2._0024GGC();
 			int num = grid2D2.m_x * dir.m_x + grid2D2.m_y * dir.m_y;
 			int num2 = grid2D3.m_x * dir.m_x + grid2D3.m_y * dir.m_y;
 			if (num > num2)
 			{
 				return -1;
 			}
-			return (num < num2) ? 1 : (grid2D2._0024yEb() - grid2D3._0024yEb());
+			return (num < num2) ? 1 : (grid2D2._0024eFb() - grid2D3._0024eFb());
 		});
 	}
 
-	private bool _0024nq(ActorSkillBase _1, BattleActorFacilitie _1, out bool _1, out bool _1)
+	private bool _0024Nq(ActorSkillBase p1, BattleActorFacilitie p2, out bool p3, out bool p4)
 	{
-		_1 = false;
-		_1 = false;
-		Grid2D? grid2D = _0024oq(_1);
+		p3 = false;
+		p4 = false;
+		Grid2D? grid2D = _0024Oq(p1);
 		if (!grid2D.HasValue)
 		{
 			return false;
 		}
-		if (_1._0024bGC(FightLogicFlag.FightLogicFlag_PassiveMoveImmune))
+		if (p2._0024xhC(FightLogicFlag.FightLogicFlag_PassiveMoveImmune))
 		{
-			_1 = true;
+			p4 = true;
 			return false;
 		}
-		BattleGrid battleGrid = _0024Nq(_1, grid2D.Value, out _1);
+		BattleGrid battleGrid = _0024oq(p2, grid2D.Value, out p3);
 		if (battleGrid == null)
 		{
 			return false;
 		}
-		_0024El()._0024fed(_1, battleGrid._0024DH(), null, _1: true);
-		_1._0024oBA(battleGrid);
-		_1._0024XZA(_1, battleGrid._0024DH(), _1: true, 0, 0);
-		_1._0024IiC(_1);
+		_0024El()._0024hfd(p2, battleGrid._0024DH(), null, p4: true);
+		p2._0024tBA(battleGrid);
+		p2._0024cAb(p2, battleGrid._0024DH(), p4: true, 0, 0);
+		p2._0024EjC(p2);
 		return true;
 	}
 
-	private BattleGrid _0024Nq(BattleActorFacilitie _1, Grid2D _1, out bool _1)
+	private BattleGrid _0024oq(BattleActorFacilitie p1, Grid2D p2, out bool p3)
 	{
-		_1 = false;
+		p3 = false;
 		BattleGrid result = null;
 		IBattleCompOwner battleCompOwner = (IBattleCompOwner)_0024El();
-		for (int i = 1; i <= _0024Rq(); i++)
+		for (int i = 1; i <= _0024sq(); i++)
 		{
-			Grid2D grid2D = new Grid2D(_1._0024lFC().m_x + _1.m_x * i, _1._0024lFC().m_y + _1.m_y * i);
-			BattleGrid battleGrid = _0024El()._0024tEd(grid2D);
+			Grid2D p4 = new Grid2D(p1._0024GGC().m_x + p2.m_x * i, p1._0024GGC().m_y + p2.m_y * i);
+			BattleGrid battleGrid = _0024El()._0024vFd(p4);
 			if (battleGrid == null)
 			{
-				_1 = true;
+				p3 = true;
 				break;
 			}
 			BattleActorChar battleActorChar = battleGrid._0024JH();
-			if (battleActorChar != null && !battleActorChar._0024ojC())
+			if (battleActorChar != null && !battleActorChar._0024kkC())
 			{
-				_1 = true;
+				p3 = true;
 				break;
 			}
-			if (BattleCompActorContainer._0024ejA(BattleDir.BattleDir_Up, battleGrid._0024DH(), _1.Config, null, battleCompOwner._0024QCd(), null, _1._0024ZfC(), _1.Master))
+			if (BattleCompActorContainer._0024ujA(BattleDir.BattleDir_Up, battleGrid._0024DH(), p1.Config, null, battleCompOwner._0024SDd(), null, p1._0024vgC(), p1.Master))
 			{
 				result = battleGrid;
 				continue;
 			}
-			_1 = true;
+			p3 = true;
 			break;
 		}
 		return result;
 	}
 
-	private Grid2D? _0024oq(ActorSkillBase _1)
+	private Grid2D? _0024Oq(ActorSkillBase p1)
 	{
-		Grid2D? grid2D = _1._0024NeA();
+		Grid2D? grid2D = p1._0024seA();
 		if (!grid2D.HasValue)
 		{
 			return null;
 		}
-		switch (_0024rq())
+		switch (_0024Rq())
 		{
 		case PassiveMoveType.PassiveMoveType_Push:
 		case PassiveMoveType.PassiveMoveType_PushBySkillDirection:
@@ -201,17 +201,17 @@ public abstract class ActorBufPassiveMoveFacilitieBase(int _1, ConfigDataActorBu
 		}
 	}
 
-	private void _0024Oq(BattleActorFacilitie _1, int? _1)
+	private void _0024pq(BattleActorFacilitie p1, int? p2)
 	{
-		if (_1.HasValue && _1 != 0 && _1 != -1)
+		if (p2.HasValue && p2 != 0 && p2 != -1)
 		{
-			_1._0024EGC(_1.Value, 1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
+			p1._0024AHC(p2.Value, 1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
 		}
 	}
 
-	private ActorSkillBase _0024pq()
+	private ActorSkillBase _0024Pq()
 	{
-		FightCtx fightCtx = _0024El()._0024Udd();
+		FightCtx fightCtx = _0024El()._0024Wed();
 		if (fightCtx.ActionInitiatorActiveSkill != null)
 		{
 			return fightCtx.ActionInitiatorActiveSkill;
@@ -219,47 +219,47 @@ public abstract class ActorBufPassiveMoveFacilitieBase(int _1, ConfigDataActorBu
 		return fightCtx.ActiveSkill;
 	}
 
-	private int _0024Pq()
+	private int _0024qq()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	private int _0024qq()
+	private int _0024Qq()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024Qq()
+	private int _0024rq()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	private PassiveMoveType _0024rq()
+	private PassiveMoveType _0024Rq()
 	{
 		return (PassiveMoveType)m_confInfo.FuncParams.get_Item(3);
 	}
 
-	private int _0024Rq()
+	private int _0024sq()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	private int? _0024sq()
-	{
-		return _0024tq(5);
-	}
-
 	private int? _0024Sq()
 	{
-		return _0024tq(6);
+		return _0024Tq(5);
 	}
 
-	private int? _0024tq(int _1)
+	private int? _0024tq()
 	{
-		if (m_confInfo.FuncParams.Count <= _1 || m_confInfo.FuncParams.get_Item(_1) == -1 || m_confInfo.FuncParams.get_Item(_1) == 0)
+		return _0024Tq(6);
+	}
+
+	private int? _0024Tq(int p1)
+	{
+		if (m_confInfo.FuncParams.Count <= p1 || m_confInfo.FuncParams.get_Item(p1) == -1 || m_confInfo.FuncParams.get_Item(p1) == 0)
 		{
 			return null;
 		}
-		return m_confInfo.FuncParams.get_Item(_1);
+		return m_confInfo.FuncParams.get_Item(p1);
 	}
 }

@@ -32,23 +32,23 @@ public abstract class SweepInstanceBase
 
 	protected int SweepTotalCount => m_sweepTotalCount;
 
-	protected SweepInstanceBase(ItemGetApproachData _1)
+	protected SweepInstanceBase(ItemGetApproachData p1)
 	{
 		BattleResultCollectionPool battleResultCollectionPool = new BattleResultCollectionPool();
 		m_battleResultPool = battleResultCollectionPool.BattleResultPool;
-		m_itemGetApproachData = _1;
+		m_itemGetApproachData = p1;
 	}
 
-	public void StartSweep(int _1, Action<bool, int, bool, BattleResultDataCollection> _1 = null)
+	public void StartSweep(int p1, Action<bool, int, bool, BattleResultDataCollection> p2 = null)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return;
 		}
-		m_sweepTotalCount = _1;
+		m_sweepTotalCount = p1;
 		if (!PreCheck(() =>
 		{
-			StartSweep(_1, _1);
+			StartSweep(p1, p2);
 		}))
 		{
 			return;
@@ -57,12 +57,12 @@ public abstract class SweepInstanceBase
 		battleResultDataCollection.Init();
 		m_runningDatas.Add(battleResultDataCollection);
 		Debug.Log("Need Sweep Count:" + m_sweepTotalCount);
-		SendSweepNetTask(_1, (bool flag, int arg) =>
+		SendSweepNetTask(p1, (bool flag, int arg) =>
 		{
 			if (flag)
 			{
-				Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
-				Singleton<EventManager>.Instance._0024vNb(EventID.RepetitiveSweepComplete);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
+				Singleton<EventManager>.Instance._0024bOb(EventID.RepetitiveSweepComplete);
 				UpdateData();
 				UpdateTotalBattleResult();
 			}
@@ -70,18 +70,18 @@ public abstract class SweepInstanceBase
 			{
 				ClearRunningData();
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(flag, arg, _1 > 1, TotalResultCollection);
+				p2(flag, arg, p1 > 1, TotalResultCollection);
 			}
 		});
 	}
 
-	private bool PreCheck(Action _1)
+	private bool PreCheck(Action p1)
 	{
-		if (!CanSweepSpecifiedTimes(m_sweepTotalCount, out var supplementItemCount, out var _2))
+		if (!CanSweepSpecifiedTimes(m_sweepTotalCount, out var supplementItemCount, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2);
+			TipWindowUITask.ShowTipWindow(p2);
 			return false;
 		}
 		if (supplementItemCount > 0)
@@ -90,9 +90,9 @@ public abstract class SweepInstanceBase
 			{
 				SupplementSweepTimes(supplementItemCount, (bool flag) =>
 				{
-					if (flag && _1 != null)
+					if (flag && p1 != null)
 					{
-						_1();
+						p1();
 					}
 				});
 			}, null);
@@ -107,7 +107,7 @@ public abstract class SweepInstanceBase
 		{
 			MessageBox.Show(string.Format(StringTableId.StringTableId_ContinuousSweepNoEnergy.GetString(), lackOfEnergy), () =>
 			{
-				BuyEnergyUITask.StartUITask(lackOfEnergy, _1: true);
+				BuyEnergyUITask.StartUITask(lackOfEnergy, p2: true);
 			}, null);
 			return false;
 		}
@@ -130,15 +130,15 @@ public abstract class SweepInstanceBase
 		for (int i = 1; i < m_datas.Count; i++)
 		{
 			BattleResultDataCollection battleResultDataCollection2 = m_datas.get_Item(i);
-			bool ;
+			bool p;
 			foreach (BagItem normalReward in battleResultDataCollection2.normalRewardList)
 			{
-				Merge(battleResultDataCollection.normalRewardList, normalReward, out );
+				Merge(battleResultDataCollection.normalRewardList, normalReward, out p);
 			}
 			foreach (BagItem dailyReward in battleResultDataCollection2.dailyRewardList)
 			{
-				BagItem key = Merge(battleResultDataCollection.dailyRewardList, dailyReward, out );
-				if ()
+				BagItem key = Merge(battleResultDataCollection.dailyRewardList, dailyReward, out p);
+				if (p)
 				{
 					m_itemStatesDict.set_Item(key, RewardItemWithTagUIController.ERewardState.Daily);
 				}
@@ -146,8 +146,8 @@ public abstract class SweepInstanceBase
 			}
 			foreach (BagItem newbeeReward in battleResultDataCollection2.newbeeRewardList)
 			{
-				BagItem key2 = Merge(battleResultDataCollection.newbeeRewardList, newbeeReward, out );
-				if ()
+				BagItem key2 = Merge(battleResultDataCollection.newbeeRewardList, newbeeReward, out p);
+				if (p)
 				{
 					m_itemStatesDict.set_Item(key2, RewardItemWithTagUIController.ERewardState.Newbee);
 				}
@@ -155,8 +155,8 @@ public abstract class SweepInstanceBase
 			}
 			foreach (BagItem blessReward in battleResultDataCollection2.blessRewardList)
 			{
-				BagItem key3 = Merge(battleResultDataCollection.blessRewardList, blessReward, out );
-				if ()
+				BagItem key3 = Merge(battleResultDataCollection.blessRewardList, blessReward, out p);
+				if (p)
 				{
 					m_itemStatesDict.set_Item(key3, RewardItemWithTagUIController.ERewardState.Bless);
 				}
@@ -165,28 +165,28 @@ public abstract class SweepInstanceBase
 		}
 	}
 
-	private BagItem Merge(List<BagItem> _1, BagItem _1, out bool _1)
+	private BagItem Merge(List<BagItem> p1, BagItem p2, out bool p3)
 	{
-		BagItem bagItem = _1.Find((BagItem bagItem2) => bagItem2.m_itemId == _1.m_itemId && bagItem2.ItemConfig.ItemType == _1.ItemConfig.ItemType);
-		_1 = bagItem == null;
-		if (_1 is SoulItemInfo)
+		BagItem bagItem = p1.Find((BagItem bagItem2) => bagItem2.m_itemId == p2.m_itemId && bagItem2.ItemConfig.ItemType == p2.ItemConfig.ItemType);
+		p3 = bagItem == null;
+		if (p2 is SoulItemInfo)
 		{
-			_1.Add(_1);
+			p1.Add(p2);
 		}
-		else if (_1)
+		else if (p3)
 		{
-			_1.Add(_1._0024dhd());
+			p1.Add(p2._0024fid());
 		}
 		else
 		{
-			bagItem.m_count += _1.m_count;
+			bagItem.m_count += p2.m_count;
 		}
-		_1.Sort(UIUtility.OnBagItemSort);
-		if (!_1)
+		p1.Sort(UIUtility.OnBagItemSort);
+		if (!p3)
 		{
 			return bagItem;
 		}
-		return _1;
+		return p2;
 	}
 
 	public int GetTotalExpDiff()
@@ -194,19 +194,19 @@ public abstract class SweepInstanceBase
 		return GetNthExp(0);
 	}
 
-	public int GetNthExp(int _1)
+	public int GetNthExp(int p1)
 	{
-		if (_1 < 0 || _1 >= m_datas.Count)
+		if (p1 < 0 || p1 >= m_datas.Count)
 		{
 			return 0;
 		}
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		BattleResultDataCollection battleResultDataCollection = m_datas.get_Item(_1);
-		if (_1 == 0 || _1 == m_datas.Count - 1)
+		BattleResultDataCollection battleResultDataCollection = m_datas.get_Item(p1);
+		if (p1 == 0 || p1 == m_datas.Count - 1)
 		{
-			return LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, gamePlayer._0024uiD(), gamePlayer._0024viD(), battleResultDataCollection.prePlayerLevel, battleResultDataCollection.prePlayerExp);
+			return LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, gamePlayer._0024wjD(), gamePlayer._0024xjD(), battleResultDataCollection.prePlayerLevel, battleResultDataCollection.prePlayerExp);
 		}
-		BattleResultDataCollection battleResultDataCollection2 = m_datas.get_Item(_1 + 1);
+		BattleResultDataCollection battleResultDataCollection2 = m_datas.get_Item(p1 + 1);
 		return LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, battleResultDataCollection2.prePlayerLevel, battleResultDataCollection2.prePlayerExp, battleResultDataCollection.prePlayerLevel, battleResultDataCollection.prePlayerExp);
 	}
 
@@ -234,7 +234,7 @@ public abstract class SweepInstanceBase
 		return 32767;
 	}
 
-	protected virtual bool HasEnoughSweepTicket(int _1)
+	protected virtual bool HasEnoughSweepTicket(int p1)
 	{
 		return true;
 	}
@@ -249,43 +249,43 @@ public abstract class SweepInstanceBase
 		return string.Empty;
 	}
 
-	protected virtual bool CanSweepSpecifiedTimes(int _1, out int _1, out string _1)
+	protected virtual bool CanSweepSpecifiedTimes(int p1, out int p2, out string p3)
 	{
-		_1 = 0;
-		bool flag = _1 <= GetSweepDailyLimitLeft();
-		_1 = (flag ? string.Empty : StringTableId.StringTableId_ContinuousSweepInstanceCountNotEnough.GetString());
+		p2 = 0;
+		bool flag = p1 <= GetSweepDailyLimitLeft();
+		p3 = (flag ? string.Empty : StringTableId.StringTableId_ContinuousSweepInstanceCountNotEnough.GetString());
 		return flag;
 	}
 
-	protected virtual void SupplementSweepTimes(int _1, Action<bool> _1)
+	protected virtual void SupplementSweepTimes(int p1, Action<bool> p2)
 	{
-		_1?.Invoke(obj: false);
+		p2?.Invoke(obj: false);
 	}
 
-	public virtual int GetTotalEnergyNeeded(int _1)
+	public virtual int GetTotalEnergyNeeded(int p1)
 	{
 		throw new NotImplementedException();
 	}
 
-	private bool HashEnoughEnergy(int _1, out int _1)
+	private bool HashEnoughEnergy(int p1, out int p2)
 	{
-		int totalEnergyNeeded = GetTotalEnergyNeeded(_1);
-		int num = GameStaticVar.gamePlayer._0024YiD();
+		int totalEnergyNeeded = GetTotalEnergyNeeded(p1);
+		int num = GameStaticVar.gamePlayer._0024AJD();
 		bool flag = num >= totalEnergyNeeded;
-		_1 = ((!flag) ? (totalEnergyNeeded - num) : 0);
+		p2 = ((!flag) ? (totalEnergyNeeded - num) : 0);
 		return flag;
 	}
 
-	protected virtual void OnSweepSuccess(bool _1, int _1 = 0)
+	protected virtual void OnSweepSuccess(bool p1, int p2 = 0)
 	{
 	}
 
-	protected void SendSweepNetTask(int _1, Action<bool, int> _1)
+	protected void SendSweepNetTask(int p1, Action<bool, int> p2)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			Debug.Log("Batch Sweep Finshed all");
-			_1(arg1: true, 0);
+			p2(arg1: true, 0);
 			return;
 		}
 		BattleResultDataCollection battleResult = m_battleResultPool.Get();
@@ -297,7 +297,7 @@ public abstract class SweepInstanceBase
 				if (num == 0)
 				{
 					m_runningDatas.Add(battleResult);
-					_1(arg1: true, 0);
+					p2(arg1: true, 0);
 				}
 			});
 			return;
@@ -307,11 +307,11 @@ public abstract class SweepInstanceBase
 			if (num == 0)
 			{
 				m_runningDatas.Add(battleResult);
-				SendSweepNetTask(_1 - 1, _1);
+				SendSweepNetTask(p1 - 1, p2);
 			}
 			else
 			{
-				_1(m_sweepTotalCount != _1, num);
+				p2(m_sweepTotalCount != p1, num);
 			}
 		});
 	}
@@ -324,12 +324,12 @@ public abstract class SweepInstanceBase
 		}
 	}
 
-	protected virtual void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
+	protected virtual void SendSingleSweepNetTask(BattleResultDataCollection p1, Action<int> p2)
 	{
 		throw new NotImplementedException();
 	}
 
-	protected virtual void SendMultiSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
+	protected virtual void SendMultiSweepNetTask(BattleResultDataCollection p1, Action<int> p2)
 	{
 	}
 }

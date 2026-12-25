@@ -300,11 +300,11 @@ public sealed class ConfigDataYunShanRepeatInfo : IMessage<ConfigDataYunShanRepe
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
-	public void SetAreaInfo(ConfigDataYunShanAreaInfo _1)
+	public void SetAreaInfo(ConfigDataYunShanAreaInfo p1)
 	{
-		m_areaInfo = _1;
+		m_areaInfo = p1;
 	}
 
 	public ConfigDataYunShanAreaInfo GetAreaInfo()
@@ -319,26 +319,26 @@ public sealed class ConfigDataYunShanRepeatInfo : IMessage<ConfigDataYunShanRepe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataYunShanRepeatInfo(ConfigDataYunShanRepeatInfo _1)
+	public ConfigDataYunShanRepeatInfo(ConfigDataYunShanRepeatInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Level_ = _1.Level_;
-		Area_ = _1.Area_;
-		PreUnlockId_ = _1.PreUnlockId_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		IsLoop_ = _1.IsLoop_;
-		SweepItemId_ = _1.SweepItemId_;
-		FirstUseEnergy_ = _1.FirstUseEnergy_;
-		UseEnergy_ = _1.UseEnergy_;
-		FirstDropId_ = _1.FirstDropId_;
-		DropId_ = _1.DropId_;
-		FirstPlayerExp_ = _1.FirstPlayerExp_;
-		PlayerExp_ = _1.PlayerExp_;
-		FirstCharExp_ = _1.FirstCharExp_;
-		CharExp_ = _1.CharExp_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Level_ = p1.Level_;
+		Area_ = p1.Area_;
+		PreUnlockId_ = p1.PreUnlockId_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		IsLoop_ = p1.IsLoop_;
+		SweepItemId_ = p1.SweepItemId_;
+		FirstUseEnergy_ = p1.FirstUseEnergy_;
+		UseEnergy_ = p1.UseEnergy_;
+		FirstDropId_ = p1.FirstDropId_;
+		DropId_ = p1.DropId_;
+		FirstPlayerExp_ = p1.FirstPlayerExp_;
+		PlayerExp_ = p1.PlayerExp_;
+		FirstCharExp_ = p1.FirstCharExp_;
+		CharExp_ = p1.CharExp_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -348,87 +348,87 @@ public sealed class ConfigDataYunShanRepeatInfo : IMessage<ConfigDataYunShanRepe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataYunShanRepeatInfo);
+		return Equals(p1 as ConfigDataYunShanRepeatInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataYunShanRepeatInfo _1)
+	public bool Equals(ConfigDataYunShanRepeatInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Area != _1.Area)
+		if (Area != p1.Area)
 		{
 			return false;
 		}
-		if (PreUnlockId != _1.PreUnlockId)
+		if (PreUnlockId != p1.PreUnlockId)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (IsLoop != _1.IsLoop)
+		if (IsLoop != p1.IsLoop)
 		{
 			return false;
 		}
-		if (SweepItemId != _1.SweepItemId)
+		if (SweepItemId != p1.SweepItemId)
 		{
 			return false;
 		}
-		if (FirstUseEnergy != _1.FirstUseEnergy)
+		if (FirstUseEnergy != p1.FirstUseEnergy)
 		{
 			return false;
 		}
-		if (UseEnergy != _1.UseEnergy)
+		if (UseEnergy != p1.UseEnergy)
 		{
 			return false;
 		}
-		if (FirstDropId != _1.FirstDropId)
+		if (FirstDropId != p1.FirstDropId)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		if (FirstPlayerExp != _1.FirstPlayerExp)
+		if (FirstPlayerExp != p1.FirstPlayerExp)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (FirstCharExp != _1.FirstCharExp)
+		if (FirstCharExp != p1.FirstCharExp)
 		{
 			return false;
 		}
-		if (CharExp != _1.CharExp)
+		if (CharExp != p1.CharExp)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -513,91 +513,91 @@ public sealed class ConfigDataYunShanRepeatInfo : IMessage<ConfigDataYunShanRepe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Level);
 		}
 		if (Area != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Area);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Area);
 		}
 		if (PreUnlockId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PreUnlockId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PreUnlockId);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (IsLoop)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsLoop);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsLoop);
 		}
 		if (SweepItemId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SweepItemId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SweepItemId);
 		}
 		if (FirstUseEnergy != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(FirstUseEnergy);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(FirstUseEnergy);
 		}
 		if (UseEnergy != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(UseEnergy);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(UseEnergy);
 		}
 		if (FirstDropId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(FirstDropId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(FirstDropId);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(DropId);
 		}
 		if (FirstPlayerExp != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(FirstPlayerExp);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(FirstPlayerExp);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(PlayerExp);
 		}
 		if (FirstCharExp != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(FirstCharExp);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(FirstCharExp);
 		}
 		if (CharExp != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(CharExp);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(CharExp);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -677,136 +677,136 @@ public sealed class ConfigDataYunShanRepeatInfo : IMessage<ConfigDataYunShanRepe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataYunShanRepeatInfo _1)
+	public void MergeFrom(ConfigDataYunShanRepeatInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.Area != 0)
+			if (p1.Area != 0)
 			{
-				Area = _1.Area;
+				Area = p1.Area;
 			}
-			if (_1.PreUnlockId != 0)
+			if (p1.PreUnlockId != 0)
 			{
-				PreUnlockId = _1.PreUnlockId;
+				PreUnlockId = p1.PreUnlockId;
 			}
-			if (_1.BattleSceneId != 0)
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			if (_1.IsLoop)
+			if (p1.IsLoop)
 			{
-				IsLoop = _1.IsLoop;
+				IsLoop = p1.IsLoop;
 			}
-			if (_1.SweepItemId != 0)
+			if (p1.SweepItemId != 0)
 			{
-				SweepItemId = _1.SweepItemId;
+				SweepItemId = p1.SweepItemId;
 			}
-			if (_1.FirstUseEnergy != 0)
+			if (p1.FirstUseEnergy != 0)
 			{
-				FirstUseEnergy = _1.FirstUseEnergy;
+				FirstUseEnergy = p1.FirstUseEnergy;
 			}
-			if (_1.UseEnergy != 0)
+			if (p1.UseEnergy != 0)
 			{
-				UseEnergy = _1.UseEnergy;
+				UseEnergy = p1.UseEnergy;
 			}
-			if (_1.FirstDropId != 0)
+			if (p1.FirstDropId != 0)
 			{
-				FirstDropId = _1.FirstDropId;
+				FirstDropId = p1.FirstDropId;
 			}
-			if (_1.DropId != 0)
+			if (p1.DropId != 0)
 			{
-				DropId = _1.DropId;
+				DropId = p1.DropId;
 			}
-			if (_1.FirstPlayerExp != 0)
+			if (p1.FirstPlayerExp != 0)
 			{
-				FirstPlayerExp = _1.FirstPlayerExp;
+				FirstPlayerExp = p1.FirstPlayerExp;
 			}
-			if (_1.PlayerExp != 0)
+			if (p1.PlayerExp != 0)
 			{
-				PlayerExp = _1.PlayerExp;
+				PlayerExp = p1.PlayerExp;
 			}
-			if (_1.FirstCharExp != 0)
+			if (p1.FirstCharExp != 0)
 			{
-				FirstCharExp = _1.FirstCharExp;
+				FirstCharExp = p1.FirstCharExp;
 			}
-			if (_1.CharExp != 0)
+			if (p1.CharExp != 0)
 			{
-				CharExp = _1.CharExp;
+				CharExp = p1.CharExp;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 32u:
-				Area = _1.ReadInt32();
+				Area = p1.ReadInt32();
 				break;
 			case 40u:
-				PreUnlockId = _1.ReadInt32();
+				PreUnlockId = p1.ReadInt32();
 				break;
 			case 48u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 56u:
-				IsLoop = _1.ReadBool();
+				IsLoop = p1.ReadBool();
 				break;
 			case 64u:
-				SweepItemId = _1.ReadInt32();
+				SweepItemId = p1.ReadInt32();
 				break;
 			case 72u:
-				FirstUseEnergy = _1.ReadInt32();
+				FirstUseEnergy = p1.ReadInt32();
 				break;
 			case 80u:
-				UseEnergy = _1.ReadInt32();
+				UseEnergy = p1.ReadInt32();
 				break;
 			case 88u:
-				FirstDropId = _1.ReadInt32();
+				FirstDropId = p1.ReadInt32();
 				break;
 			case 96u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			case 104u:
-				FirstPlayerExp = _1.ReadInt32();
+				FirstPlayerExp = p1.ReadInt32();
 				break;
 			case 112u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 120u:
-				FirstCharExp = _1.ReadInt32();
+				FirstCharExp = p1.ReadInt32();
 				break;
 			case 128u:
-				CharExp = _1.ReadInt32();
+				CharExp = p1.ReadInt32();
 				break;
 			case 138u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

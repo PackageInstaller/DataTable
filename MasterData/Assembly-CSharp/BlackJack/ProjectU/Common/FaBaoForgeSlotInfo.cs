@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class FaBaoForgeSlotInfo
 {
 	[CompilerGenerated]
-	private int _0024sEA;
+	private int _0024kfA;
 
 	[CompilerGenerated]
-	private bool _0024SEA;
+	private bool _0024KfA;
 
 	public int SlotId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024sEA;
+			return _0024kfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sEA = value;
+			_0024kfA = value;
 		}
 	}
 
@@ -29,16 +29,16 @@ public class FaBaoForgeSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SEA;
+			return _0024KfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SEA = value;
+			_0024KfA = value;
 		}
 	}
 
-	public FaBaoForgeSlotInfo _0024Zhb()
+	public FaBaoForgeSlotInfo _0024Fib()
 	{
 		return new FaBaoForgeSlotInfo
 		{
@@ -47,18 +47,18 @@ public class FaBaoForgeSlotInfo
 		};
 	}
 
-	public static FaBaoForgeSlotInfo _0024aHb(int _1)
+	public static FaBaoForgeSlotInfo _0024gib(int p1)
 	{
 		return new FaBaoForgeSlotInfo
 		{
-			SlotId = _1,
+			SlotId = p1,
 			Actived = false
 		};
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is FaBaoForgeSlotInfo faBaoForgeSlotInfo))
+		if (!(p1 is FaBaoForgeSlotInfo faBaoForgeSlotInfo))
 		{
 			return false;
 		}

@@ -54,12 +54,12 @@ public sealed class TearlessGateLevelStoreRefreshAck : IMessage<TearlessGateLeve
 	}
 
 	[DebuggerNonUserCode]
-	public TearlessGateLevelStoreRefreshAck(TearlessGateLevelStoreRefreshAck _1)
+	public TearlessGateLevelStoreRefreshAck(TearlessGateLevelStoreRefreshAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		StoreItems_ = _1.StoreItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		StoreItems_ = p1.StoreItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class TearlessGateLevelStoreRefreshAck : IMessage<TearlessGateLeve
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TearlessGateLevelStoreRefreshAck);
+		return Equals(p1 as TearlessGateLevelStoreRefreshAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TearlessGateLevelStoreRefreshAck _1)
+	public bool Equals(TearlessGateLevelStoreRefreshAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!StoreItems_.Equals(_1.StoreItems_))
+		if (!StoreItems_.Equals(p1.StoreItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class TearlessGateLevelStoreRefreshAck : IMessage<TearlessGateLeve
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
-		StoreItems_.WriteTo(_1, _repeated_StoreItems_codec);
+		StoreItems_.WriteTo(p1, _repeated_StoreItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class TearlessGateLevelStoreRefreshAck : IMessage<TearlessGateLeve
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TearlessGateLevelStoreRefreshAck _1)
+	public void MergeFrom(TearlessGateLevelStoreRefreshAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			StoreItems_.Add(_1.StoreItems_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			StoreItems_.Add(p1.StoreItems_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
-				StoreItems_.AddEntriesFrom(_1, _repeated_StoreItems_codec);
+				StoreItems_.AddEntriesFrom(p1, _repeated_StoreItems_codec);
 				break;
 			}
 		}

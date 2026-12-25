@@ -56,12 +56,12 @@ public class RechargeRebateSelectUIController : UIControllerBase
 		m_itemPool.Setup(m_itemProto, m_itemProtoRoot);
 	}
 
-	public void Show(int _1, EmbedMissionInfoForClient _1)
+	public void Show(int p1, EmbedMissionInfoForClient p2)
 	{
-		ConfigDataRechargeRebatesMultiRewardsInfo configDataRechargeRebatesMultiRewardsInfo = ConfigDataLoader.Instance.GetConfigDataRechargeRebatesMultiRewardsInfo(_1);
+		ConfigDataRechargeRebatesMultiRewardsInfo configDataRechargeRebatesMultiRewardsInfo = ConfigDataLoader.Instance.GetConfigDataRechargeRebatesMultiRewardsInfo(p1);
 		if (configDataRechargeRebatesMultiRewardsInfo == null)
 		{
-			Debug.LogError("RechargeRebatesMultiRewardsInfo is null: " + _1);
+			Debug.LogError("RechargeRebatesMultiRewardsInfo is null: " + p1);
 			return;
 		}
 		m_itemIconUICtrls.Clear();
@@ -70,67 +70,67 @@ public class RechargeRebateSelectUIController : UIControllerBase
 		m_itemPool.Deactive();
 		for (int i = 0; i < configDataRechargeRebatesMultiRewardsInfo.MultiRewards.Count; i++)
 		{
-			int num = configDataRechargeRebatesMultiRewardsInfo.MultiRewards.get_Item(i);
+			int p3 = configDataRechargeRebatesMultiRewardsInfo.MultiRewards.get_Item(i);
 			RechargeRebateItemUIController rechargeRebateItemUIController = m_itemPool.Allocate();
-			string text = ((i < array.Length) ? array[i] : string.Empty);
-			rechargeRebateItemUIController.FillInfo(num, text);
-			bool flag = CanSelfSkinBoxOpen(rechargeRebateItemUIController.RewardBagItem);
-			rechargeRebateItemUIController.UpdateSelectedState(m_selectedRewardId == rechargeRebateItemUIController.DropId, flag);
+			string p4 = ((i < array.Length) ? array[i] : string.Empty);
+			rechargeRebateItemUIController.FillInfo(p3, p4);
+			bool p5 = CanSelfSkinBoxOpen(rechargeRebateItemUIController.RewardBagItem);
+			rechargeRebateItemUIController.UpdateSelectedState(m_selectedRewardId == rechargeRebateItemUIController.DropId, p5);
 			rechargeRebateItemUIController.ActionOnRewardSelect = OnRewardClicked;
 			m_itemIconUICtrls.Add(rechargeRebateItemUIController);
 		}
-		string text2 = string.Format(StringTableId.StringTableId_RechargeRebatesProgress.GetString(), (float)_1.Progress / 100f, (float)_1.MaxProgress / 100f);
-		m_progressText.SetTextSafely(text2);
-		m_missionComplete = _1.Status == OperationalActivityMissionStatus.Completed;
+		string p6 = string.Format(StringTableId.StringTableId_RechargeRebatesProgress.GetString(), (float)p2.Progress / 100f, (float)p2.MaxProgress / 100f);
+		m_progressText.SetTextSafely(p6);
+		m_missionComplete = p2.Status == OperationalActivityMissionStatus.Completed;
 		if (m_btnConfirmState != null)
 		{
-			bool flag2 = m_missionComplete && configDataRechargeRebatesMultiRewardsInfo.MultiRewards.Contains(m_selectedRewardId);
-			m_btnConfirmState.SetToUIStateExtra(flag2 ? "Normal" : "Grey");
+			bool flag = m_missionComplete && configDataRechargeRebatesMultiRewardsInfo.MultiRewards.Contains(m_selectedRewardId);
+			m_btnConfirmState.SetToUIStateExtra(flag ? "Normal" : "Grey");
 		}
 		m_titleText.SetTextSafely(configDataRechargeRebatesMultiRewardsInfo.Title);
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void Close(Action _1)
+	public void Close(Action p1)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private bool CanSelfSkinBoxOpen(BagItem _1)
+	private bool CanSelfSkinBoxOpen(BagItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1.ItemConfig.FunType == ItemFunType.ItemFunType_SelfTreasureBox || _1.ItemConfig.FunType == ItemFunType.ItemFunType_SelfSkinBox)
+		if (p1.ItemConfig.FunType == ItemFunType.ItemFunType_SelfTreasureBox || p1.ItemConfig.FunType == ItemFunType.ItemFunType_SelfSkinBox)
 		{
-			ConfigDataTreasureBoxItemInfo configDataTreasureBoxItemInfo = ConfigDataLoader.Instance.GetConfigDataTreasureBoxItemInfo(_1.m_itemId);
+			ConfigDataTreasureBoxItemInfo configDataTreasureBoxItemInfo = ConfigDataLoader.Instance.GetConfigDataTreasureBoxItemInfo(p1.m_itemId);
 			if (configDataTreasureBoxItemInfo == null || configDataTreasureBoxItemInfo.Items.IsNullOrEmpty())
 			{
 				return true;
 			}
 			return HaveUnGetSkin(configDataTreasureBoxItemInfo.Items, configDataTreasureBoxItemInfo.SelectCount);
 		}
-		if (_1.ItemConfig.FunType == ItemFunType.ItemFunType_TreasureBox)
+		if (p1.ItemConfig.FunType == ItemFunType.ItemFunType_TreasureBox)
 		{
 			List<ItemInfo> list = new List<ItemInfo>();
-			UIUtility.AddItemInfoToListByDropGroup(_1.ItemConfig.FunParams.get_Item(0), list);
+			UIUtility.AddItemInfoToListByDropGroup(p1.ItemConfig.FunParams.get_Item(0), list);
 			return HaveUnGetSkin(list);
 		}
 		return true;
 	}
 
-	private static bool HaveUnGetSkin(IEnumerable<ItemInfo> _1, int _1 = 1)
+	private static bool HaveUnGetSkin(IEnumerable<ItemInfo> p1, int p2 = 1)
 	{
 		int num = 0;
 		int num2 = 0;
-		foreach (ItemInfo item in _1)
+		foreach (ItemInfo item in p1)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.ItemId);
 			if (configDataItemInfo == null)
@@ -149,13 +149,13 @@ public class RechargeRebateSelectUIController : UIControllerBase
 			if (configDataCharacterSkinInfo != null)
 			{
 				num++;
-				if (GameStaticVar.gamePlayer._0024CMD(configDataCharacterSkinInfo.ID))
+				if (GameStaticVar.gamePlayer._0024END(configDataCharacterSkinInfo.ID))
 				{
 					num2++;
 				}
 			}
 		}
-		return num - num2 >= _1;
+		return num - num2 >= p2;
 	}
 
 	private void OnConfirm()
@@ -174,15 +174,15 @@ public class RechargeRebateSelectUIController : UIControllerBase
 		}
 	}
 
-	private void OnRewardClicked(RechargeRebateItemUIController _1)
+	private void OnRewardClicked(RechargeRebateItemUIController p1)
 	{
-		if (!_1.CanSelect)
+		if (!p1.CanSelect)
 		{
-			if (_1.RewardBagItem.ItemConfig.FunType == ItemFunType.ItemFunType_SelfTreasureBox || _1.RewardBagItem.ItemConfig.FunType == ItemFunType.ItemFunType_SelfSkinBox)
+			if (p1.RewardBagItem.ItemConfig.FunType == ItemFunType.ItemFunType_SelfTreasureBox || p1.RewardBagItem.ItemConfig.FunType == ItemFunType.ItemFunType_SelfSkinBox)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SelfSkinBoxAlreadyGetTip);
 			}
-			else if (_1.RewardBagItem.ItemConfig.FunType == ItemFunType.ItemFunType_TreasureBox)
+			else if (p1.RewardBagItem.ItemConfig.FunType == ItemFunType.ItemFunType_TreasureBox)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SelectBoxSkinNotGetTip);
 			}
@@ -194,9 +194,9 @@ public class RechargeRebateSelectUIController : UIControllerBase
 		}
 		foreach (RechargeRebateItemUIController itemIconUICtrl in m_itemIconUICtrls)
 		{
-			itemIconUICtrl.UpdateSelectedState(itemIconUICtrl.DropId == _1.DropId, itemIconUICtrl.CanSelect);
+			itemIconUICtrl.UpdateSelectedState(itemIconUICtrl.DropId == p1.DropId, itemIconUICtrl.CanSelect);
 		}
-		m_selectedRewardId = _1.DropId;
+		m_selectedRewardId = p1.DropId;
 		m_btnConfirmState.SetToUIStateExtra(m_missionComplete ? "Normal" : "Grey");
 	}
 }

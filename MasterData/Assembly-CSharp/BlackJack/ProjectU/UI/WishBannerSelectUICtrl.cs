@@ -144,12 +144,12 @@ public class WishBannerSelectUICtrl : UIControllerBase
 		}
 	}
 
-	public void Show(ConfigDataCardPoolInfo _1, List<int> _1)
+	public void Show(ConfigDataCardPoolInfo p1, List<int> p2)
 	{
-		iMaxCount = _1.CustomCount;
-		mCfg = _1;
+		iMaxCount = p1.CustomCount;
+		mCfg = p1;
 		mWishChar.Clear();
-		mWishChar.AddRange(_1);
+		mWishChar.AddRange(p2);
 		m_allActorSigns = GetAllActorSign();
 		if (IsConfirmWishButtonEnable(mCfg))
 		{
@@ -161,53 +161,53 @@ public class WishBannerSelectUICtrl : UIControllerBase
 			OnSelectSign(m_allActorSigns.FirstOrDefault());
 			UpdateWishCountText();
 			m_btnConfirm.GetComponent<CommonUIStateController>().SetToUIStateExtra("Normal");
-			IEnumerable<int> orderedRecCombIds = RecCombineUITask.GetOrderedRecCombIds(_1.ID);
+			IEnumerable<int> orderedRecCombIds = RecCombineUITask.GetOrderedRecCombIds(p1.ID);
 			m_btnRec.SetActiveSafely(orderedRecCombIds?.Any() ?? false);
 		}
 		else
 		{
-			if (string.IsNullOrEmpty(_1.WishPoolBGImg))
+			if (string.IsNullOrEmpty(p1.WishPoolBGImg))
 			{
-				m_bgCharImg.SetActiveSafely(_1: false);
+				m_bgCharImg.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				m_bgCharImg.SetActiveSafely(_1: true);
-				Sprite sprite = AssetUtility.GetSprite(_1.WishPoolBGImg);
+				m_bgCharImg.SetActiveSafely(p2: true);
+				Sprite sprite = AssetUtility.GetSprite(p1.WishPoolBGImg);
 				m_bgCharImg.SetSpriteSafely(sprite);
 			}
 			m_stateCtrl.SetToUIStateExtra("Rule");
 			if (m_stateBanner != null)
 			{
-				m_stateBanner.SetToUIStateExtra(mCfg.StateDesc, true);
+				m_stateBanner.SetToUIStateExtra(mCfg.StateDesc, p2: true);
 			}
 		}
 	}
 
 	private ActorSign[] GetAllActorSign()
 	{
-		return (from result in mCfg.CustomCandidateCardIds.Select((int num) =>
+		return (from p1 in mCfg.CustomCandidateCardIds.Select((int p1) =>
 			{
-				ConfigDataCardItemsInfo configDataCardItemsInfo = ConfigDataLoader.Instance.GetConfigDataCardItemsInfo(num);
+				ConfigDataCardItemsInfo configDataCardItemsInfo = ConfigDataLoader.Instance.GetConfigDataCardItemsInfo(p1);
 				if (configDataCardItemsInfo == null || configDataCardItemsInfo.CardItems.Count == 0)
 				{
 					return ActorSign.ActorSign_Unknow;
 				}
 				return (configDataCardItemsInfo.CardItems.get_Item(0).ItemType == ItemType.ItemType_Character) ? (ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataCardItemsInfo.CardItems.get_Item(0).ItemId)?.ActorSign ?? ActorSign.ActorSign_Unknow) : ActorSign.ActorSign_Unknow;
 			}).Distinct()
-			where result != ActorSign.ActorSign_Unknow
-			orderby result
-			select result).ToArray();
+			where p1 != ActorSign.ActorSign_Unknow
+			orderby p1
+			select p1).ToArray();
 	}
 
-	public void OnSelectSign(ActorSign _1)
+	public void OnSelectSign(ActorSign p1)
 	{
-		if (!m_allActorSigns.Contains(_1))
+		if (!m_allActorSigns.Contains(p1))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_WishSignNotInclude);
 			return;
 		}
-		ValidToggleFlag = (int)_1;
+		ValidToggleFlag = (int)p1;
 		UpdateBtnState();
 		UpdateList();
 	}
@@ -217,7 +217,7 @@ public class WishBannerSelectUICtrl : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra("Rule");
 		if (m_stateBanner != null)
 		{
-			m_stateBanner.SetToUIStateExtra(mCfg.StateDesc, true);
+			m_stateBanner.SetToUIStateExtra(mCfg.StateDesc, p2: true);
 		}
 	}
 
@@ -229,24 +229,24 @@ public class WishBannerSelectUICtrl : UIControllerBase
 			m_chooseTitleState.SetToUIStateExtra(mCfg.ChooseTitleState);
 		}
 		OnSelectSign(m_allActorSigns.FirstOrDefault());
-		string text = mWishChar.Count.ToString();
+		string p = mWishChar.Count.ToString();
 		if (!IsConfirmWishButtonEnable(mCfg))
 		{
-			UIUtility.AddColorTag(text, Color.red);
+			UIUtility.AddColorTag(p, Color.red);
 			m_btnConfirm.GetComponent<CommonUIStateController>().SetToUIStateExtra("Grey");
 		}
 		else
 		{
 			m_btnConfirm.GetComponent<CommonUIStateController>().SetToUIStateExtra("Normal");
 		}
-		UpdateWishCountText(text);
+		UpdateWishCountText(p);
 	}
 
 	public void OnConfirm()
 	{
 		if (!IsConfirmWishButtonEnable(mCfg))
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardWishWarning1), iMaxCount - mWishChar.Count));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SelectCardWishWarning1), iMaxCount - mWishChar.Count));
 		}
 		else
 		{
@@ -254,36 +254,36 @@ public class WishBannerSelectUICtrl : UIControllerBase
 			{
 				return;
 			}
-			string text = "";
+			string p = "";
 			string arg = "";
 			string arg2 = "";
 			for (int i = 0; i < mWishChar.Count; i++)
 			{
-				int num = WishBannerUICtrl.ConverCardItemToHeroID(mWishChar.get_Item(i));
-				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
+				int p2 = WishBannerUICtrl.ConverCardItemToHeroID(mWishChar.get_Item(i));
+				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2);
 				if (configDataCharacterInfo != null)
 				{
 					if (i != 0)
 					{
-						arg2 = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+						arg2 = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 						break;
 					}
-					arg = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+					arg = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 				}
 			}
 			if (!IsWishForCustomActivePool(mCfg))
 			{
-				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardWishSelect), arg, arg2);
+				p = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SelectCardWishSelect), arg, arg2);
 			}
 			else if (mWishChar.Count == 1)
 			{
-				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardWishSelectForCustomActivePool1), arg);
+				p = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SelectCardWishSelectForCustomActivePool1), arg);
 			}
 			else if (mWishChar.Count == 2)
 			{
-				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardWishSelectForCustomActivePool2), arg, arg2);
+				p = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SelectCardWishSelectForCustomActivePool2), arg, arg2);
 			}
-			MessageBox.Show(text, () =>
+			MessageBox.Show(p, () =>
 			{
 				OnConfirmAction(mWishChar);
 			}, () =>
@@ -301,21 +301,21 @@ public class WishBannerSelectUICtrl : UIControllerBase
 			CommonUIStateController component = actorSignBtn.Key.GetComponent<CommonUIStateController>();
 			if (component.GetUIStateDescByName("Gray") != null)
 			{
-				string text;
+				string p;
 				if (m_allActorSigns.Contains(value))
 				{
-					text = (flag ? "Select" : "Unselect");
+					p = (flag ? "Select" : "Unselect");
 				}
 				else
 				{
-					text = "Gray";
+					p = "Gray";
 				}
-				component.SetToUIStateExtra(text, true);
-				actorSignBtn.Key.SetActiveSafely(_1: true);
+				component.SetToUIStateExtra(p, p2: true);
+				actorSignBtn.Key.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				component.SetToUIStateExtra(flag ? "Select" : "Unselect", true);
+				component.SetToUIStateExtra(flag ? "Select" : "Unselect", p2: true);
 				actorSignBtn.Key.SetActiveSafely(m_allActorSigns.Contains(value));
 			}
 		}
@@ -346,9 +346,9 @@ public class WishBannerSelectUICtrl : UIControllerBase
 					m_confInfo = configDataCharacterInfo,
 					m_growInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(configDataCharacterInfo.ID)
 				}, i, CharacterListItemUIController.CharacterListItemType.Cfg);
-				characterListItemUIController.EventOnHeroItemClick = (CharacterListItemUIController characterListItemUIController2) =>
+				characterListItemUIController.EventOnHeroItemClick = (CharacterListItemUIController p2) =>
 				{
-					HeroIconClick(characterListItemUIController2, carditemID);
+					HeroIconClick(p2, carditemID);
 				};
 				characterListItemUIController.transform.SetParent(m_heroRoot);
 				characterListItemUIController.SetSelect(mWishChar.Contains(carditemID));
@@ -356,41 +356,41 @@ public class WishBannerSelectUICtrl : UIControllerBase
 		}
 	}
 
-	public void HeroIconClick(CharacterListItemUIController _1, int _1)
+	public void HeroIconClick(CharacterListItemUIController p1, int p2)
 	{
-		if (mWishChar.Contains(_1))
+		if (mWishChar.Contains(p2))
 		{
-			SetChar(_1, _1, _1: false);
+			SetChar(p1, p2, p3: false);
 		}
 		else if (mWishChar.Count < iMaxCount)
 		{
-			SetChar(_1, _1, _1: true);
+			SetChar(p1, p2, p3: true);
 		}
 	}
 
-	public void SetChar(CharacterListItemUIController _1, int _1, bool _1)
+	public void SetChar(CharacterListItemUIController p1, int p2, bool p3)
 	{
-		if (_1)
+		if (p3)
 		{
-			mWishChar.Add(_1);
-			_1.SetSelect(_1: true);
+			mWishChar.Add(p2);
+			p1.SetSelect(p1: true);
 		}
 		else
 		{
-			mWishChar.Remove(_1);
-			_1.SetSelect(_1: false);
+			mWishChar.Remove(p2);
+			p1.SetSelect(p1: false);
 		}
-		string text = mWishChar.Count.ToString();
+		string p4 = mWishChar.Count.ToString();
 		if (!IsConfirmWishButtonEnable(mCfg))
 		{
-			text = UIUtility.AddColorTag(text, Color.red);
+			p4 = UIUtility.AddColorTag(p4, Color.red);
 			m_btnConfirm.GetComponent<CommonUIStateController>().SetToUIStateExtra("Grey");
 		}
 		else
 		{
 			m_btnConfirm.GetComponent<CommonUIStateController>().SetToUIStateExtra("Normal");
 		}
-		UpdateWishCountText(text);
+		UpdateWishCountText(p4);
 	}
 
 	private void OnRecBtnClick()
@@ -398,51 +398,51 @@ public class WishBannerSelectUICtrl : UIControllerBase
 		RecCombineUITask.StartRecCombineUITask(mCfg.ID);
 	}
 
-	private bool IsConfirmWishButtonEnable(ConfigDataCardPoolInfo _1)
+	private bool IsConfirmWishButtonEnable(ConfigDataCardPoolInfo p1)
 	{
-		if (_1 == null || !_1.IsCustom)
+		if (p1 == null || !p1.IsCustom)
 		{
 			return false;
 		}
-		if (_1.CustomActivePool.Count != 0)
+		if (p1.CustomActivePool.Count != 0)
 		{
-			if (mWishChar.Count == _1.CustomCount || mWishChar.Count == _1.CustomSelectCountForActivePool)
+			if (mWishChar.Count == p1.CustomCount || mWishChar.Count == p1.CustomSelectCountForActivePool)
 			{
 				return true;
 			}
 		}
-		else if (mWishChar.Count == _1.CustomCount)
+		else if (mWishChar.Count == p1.CustomCount)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	private bool IsWishForCustomActivePool(ConfigDataCardPoolInfo _1)
+	private bool IsWishForCustomActivePool(ConfigDataCardPoolInfo p1)
 	{
-		if (_1 == null || _1.CustomActivePool.Count == 0)
+		if (p1 == null || p1.CustomActivePool.Count == 0)
 		{
 			return false;
 		}
-		return _1.CustomCount != _1.CustomSelectCountForActivePool;
+		return p1.CustomCount != p1.CustomSelectCountForActivePool;
 	}
 
-	private void UpdateWishCountText(string _1 = null)
+	private void UpdateWishCountText(string p1 = null)
 	{
-		string text = $"{_1 ?? mWishChar.Count.ToString()}/{iMaxCount}";
-		m_txtCount.SetTextSafely(text);
+		string p2 = $"{p1 ?? mWishChar.Count.ToString()}/{iMaxCount}";
+		m_txtCount.SetTextSafely(p2);
 		if (IsWishForCustomActivePool(mCfg) && null != m_txtCountStateCtrl)
 		{
-			string text2;
+			string p3;
 			if (mWishChar.Count != 0)
 			{
-				text2 = ((mWishChar.Count == 1) ? "Count1" : "Count2");
+				p3 = ((mWishChar.Count == 1) ? "Count1" : "Count2");
 			}
 			else
 			{
-				text2 = "Count0";
+				p3 = "Count0";
 			}
-			m_txtCountStateCtrl.SetToUIStateExtra(text2);
+			m_txtCountStateCtrl.SetToUIStateExtra(p3);
 		}
 	}
 }

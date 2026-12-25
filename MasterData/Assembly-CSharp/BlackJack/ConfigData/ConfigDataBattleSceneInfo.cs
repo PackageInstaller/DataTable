@@ -1184,7 +1184,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 	}
 
-	public string SceneName => ConfigDataUtils._0024MGb(SceneNameStrKey);
+	public string SceneName => ConfigDataUtils._0024Shb(SceneNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string AttackWinDescStrKey
@@ -1199,7 +1199,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 	}
 
-	public string AttackWinDesc => ConfigDataUtils._0024MGb(AttackWinDescStrKey);
+	public string AttackWinDesc => ConfigDataUtils._0024Shb(AttackWinDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DefendLoseDescStrKey
@@ -1214,7 +1214,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 	}
 
-	public string DefendWinDesc => ConfigDataUtils._0024MGb(DefendLoseDescStrKey);
+	public string DefendWinDesc => ConfigDataUtils._0024Shb(DefendLoseDescStrKey);
 
 	private void GetAttackWinCondGroupsClient()
 	{
@@ -1315,22 +1315,22 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 	}
 
-	public ConfActorPose GetAttackSetupPositionByIndex(int _1)
+	public ConfActorPose GetAttackSetupPositionByIndex(int p1)
 	{
-		if (AttackTeamFormationGrids.Count <= _1)
+		if (AttackTeamFormationGrids.Count <= p1)
 		{
 			return null;
 		}
-		return AttackTeamFormationGrids.get_Item(_1);
+		return AttackTeamFormationGrids.get_Item(p1);
 	}
 
-	public ConfActorPose GetDefendSetupPositionByIndex(int _1)
+	public ConfActorPose GetDefendSetupPositionByIndex(int p1)
 	{
-		if (DefendTeamFormationGrids.Count <= _1)
+		if (DefendTeamFormationGrids.Count <= p1)
 		{
 			return null;
 		}
-		return DefendTeamFormationGrids.get_Item(_1);
+		return DefendTeamFormationGrids.get_Item(p1);
 	}
 
 	[DebuggerNonUserCode]
@@ -1339,87 +1339,87 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleSceneInfo(ConfigDataBattleSceneInfo _1)
+	public ConfigDataBattleSceneInfo(ConfigDataBattleSceneInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		Strategy_ = _1.Strategy_;
-		BattleRule_ = _1.BattleRule_;
-		TeamActionPriority_ = _1.TeamActionPriority_;
-		TurnMax_ = _1.TurnMax_;
-		AttackFormationCondIds_ = _1.AttackFormationCondIds_.Clone();
-		DefendFormationCondIds_ = _1.DefendFormationCondIds_.Clone();
-		AttackWinCondGroupIds_ = _1.AttackWinCondGroupIds_.Clone();
-		DefendWinCondGroupIds_ = _1.DefendWinCondGroupIds_.Clone();
-		AttackStaticActorPoolId_ = _1.AttackStaticActorPoolId_;
-		DefendStaticActorPoolId_ = _1.DefendStaticActorPoolId_;
-		AttackBatteAssistId_ = _1.AttackBatteAssistId_;
-		DefendBatteAssistId_ = _1.DefendBatteAssistId_;
-		AttackTeamFormationMin_ = _1.AttackTeamFormationMin_;
-		AttackTeamFormationMax_ = _1.AttackTeamFormationMax_;
-		DefendTeamFormationMin_ = _1.DefendTeamFormationMin_;
-		DefendTeamFormationMax_ = _1.DefendTeamFormationMax_;
-		AttackTeamFormationGrids_ = _1.AttackTeamFormationGrids_.Clone();
-		DefendTeamFormationGrids_ = _1.DefendTeamFormationGrids_.Clone();
-		AttackTeamBanCharList_ = _1.AttackTeamBanCharList_.Clone();
-		DefendTeamBanCharList_ = _1.DefendTeamBanCharList_.Clone();
-		CharActorSetups_ = _1.CharActorSetups_.Clone();
-		FaciliteActorSetups_ = _1.FaciliteActorSetups_.Clone();
-		GridBuffSetups_ = _1.GridBuffSetups_.Clone();
-		SceneObjectList_ = _1.SceneObjectList_.Clone();
-		RefreshGroup_ = _1.RefreshGroup_.Clone();
-		TriggerActorSetups_ = _1.TriggerActorSetups_.Clone();
-		TeamAIInfo_ = _1.TeamAIInfo_.Clone();
-		ChangeTeamIdByPositions_ = _1.ChangeTeamIdByPositions_.Clone();
-		BattleMapId_ = _1.BattleMapId_;
-		BattleMapZoneIds_ = _1.BattleMapZoneIds_;
-		DefaultNpcLevel_ = _1.DefaultNpcLevel_;
-		BattleMapResPath_ = _1.BattleMapResPath_;
-		BattleEventTriggerInfos_ = _1.BattleEventTriggerInfos_.Clone();
-		BattleAchievementIds_ = _1.BattleAchievementIds_.Clone();
-		BattleTreasureBoxIds_ = _1.BattleTreasureBoxIds_.Clone();
-		IsNeedStarStat_ = _1.IsNeedStarStat_;
-		StarTurnMax_ = _1.StarTurnMax_;
-		StarDeadMax_ = _1.StarDeadMax_;
-		PreBattleSceneId_ = _1.PreBattleSceneId_;
-		PostBattleSceneId_ = _1.PostBattleSceneId_;
-		SceneActionGroupId_ = _1.SceneActionGroupId_;
-		IsCanSkipSceneAction_ = _1.IsCanSkipSceneAction_;
-		SkipMessageID_ = _1.SkipMessageID_;
-		CameraVisions_ = _1.CameraVisions_.Clone();
-		CameraDefaultPosition_ = _1.CameraDefaultPosition_.Clone();
-		IsSkipInit_ = _1.IsSkipInit_;
-		IsSkipBattle_ = _1.IsSkipBattle_;
-		IsHideAutoBattle_ = _1.IsHideAutoBattle_;
-		SceneEclipse_ = _1.SceneEclipse_;
-		AttackTeamBGM_ = _1.AttackTeamBGM_;
-		DefendTeamBGM_ = _1.DefendTeamBGM_;
-		FormationBGM_ = _1.FormationBGM_;
-		MinMap_ = _1.MinMap_;
-		SkipSettlement_ = _1.SkipSettlement_;
-		CanAutoContinue_ = _1.CanAutoContinue_;
-		CustomLoadingUI_ = _1.CustomLoadingUI_.Clone();
-		HasPveWarFog_ = _1.HasPveWarFog_;
-		PveWarFogConfig_ = _1.PveWarFogConfig_.Clone();
-		OnlyForwardBackward_ = _1.OnlyForwardBackward_.Clone();
-		CrushingBlowFlag_ = _1.CrushingBlowFlag_;
-		IsOpenNpcStatistics_ = _1.IsOpenNpcStatistics_;
-		BattleStatCondIds_ = _1.BattleStatCondIds_.Clone();
-		IsOpenNoviceBuff_ = _1.IsOpenNoviceBuff_;
-		IsFaBaoSkillOpen_ = _1.IsFaBaoSkillOpen_;
-		FaBaoEnergyRecoverCount_ = _1.FaBaoEnergyRecoverCount_;
-		IsHuanShouOpen_ = _1.IsHuanShouOpen_;
-		AutoBattleType_ = _1.AutoBattleType_;
-		CombatSpeedLimit_ = _1.CombatSpeedLimit_;
-		CombatAniModeLimit_ = _1.CombatAniModeLimit_;
-		Maps_ = _1.Maps_.Clone();
-		PostProcessIndex_ = _1.PostProcessIndex_;
-		BigBloodBossId_ = _1.BigBloodBossId_;
-		SceneNameStrKey_ = _1.SceneNameStrKey_;
-		AttackWinDescStrKey_ = _1.AttackWinDescStrKey_;
-		DefendLoseDescStrKey_ = _1.DefendLoseDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		Strategy_ = p1.Strategy_;
+		BattleRule_ = p1.BattleRule_;
+		TeamActionPriority_ = p1.TeamActionPriority_;
+		TurnMax_ = p1.TurnMax_;
+		AttackFormationCondIds_ = p1.AttackFormationCondIds_.Clone();
+		DefendFormationCondIds_ = p1.DefendFormationCondIds_.Clone();
+		AttackWinCondGroupIds_ = p1.AttackWinCondGroupIds_.Clone();
+		DefendWinCondGroupIds_ = p1.DefendWinCondGroupIds_.Clone();
+		AttackStaticActorPoolId_ = p1.AttackStaticActorPoolId_;
+		DefendStaticActorPoolId_ = p1.DefendStaticActorPoolId_;
+		AttackBatteAssistId_ = p1.AttackBatteAssistId_;
+		DefendBatteAssistId_ = p1.DefendBatteAssistId_;
+		AttackTeamFormationMin_ = p1.AttackTeamFormationMin_;
+		AttackTeamFormationMax_ = p1.AttackTeamFormationMax_;
+		DefendTeamFormationMin_ = p1.DefendTeamFormationMin_;
+		DefendTeamFormationMax_ = p1.DefendTeamFormationMax_;
+		AttackTeamFormationGrids_ = p1.AttackTeamFormationGrids_.Clone();
+		DefendTeamFormationGrids_ = p1.DefendTeamFormationGrids_.Clone();
+		AttackTeamBanCharList_ = p1.AttackTeamBanCharList_.Clone();
+		DefendTeamBanCharList_ = p1.DefendTeamBanCharList_.Clone();
+		CharActorSetups_ = p1.CharActorSetups_.Clone();
+		FaciliteActorSetups_ = p1.FaciliteActorSetups_.Clone();
+		GridBuffSetups_ = p1.GridBuffSetups_.Clone();
+		SceneObjectList_ = p1.SceneObjectList_.Clone();
+		RefreshGroup_ = p1.RefreshGroup_.Clone();
+		TriggerActorSetups_ = p1.TriggerActorSetups_.Clone();
+		TeamAIInfo_ = p1.TeamAIInfo_.Clone();
+		ChangeTeamIdByPositions_ = p1.ChangeTeamIdByPositions_.Clone();
+		BattleMapId_ = p1.BattleMapId_;
+		BattleMapZoneIds_ = p1.BattleMapZoneIds_;
+		DefaultNpcLevel_ = p1.DefaultNpcLevel_;
+		BattleMapResPath_ = p1.BattleMapResPath_;
+		BattleEventTriggerInfos_ = p1.BattleEventTriggerInfos_.Clone();
+		BattleAchievementIds_ = p1.BattleAchievementIds_.Clone();
+		BattleTreasureBoxIds_ = p1.BattleTreasureBoxIds_.Clone();
+		IsNeedStarStat_ = p1.IsNeedStarStat_;
+		StarTurnMax_ = p1.StarTurnMax_;
+		StarDeadMax_ = p1.StarDeadMax_;
+		PreBattleSceneId_ = p1.PreBattleSceneId_;
+		PostBattleSceneId_ = p1.PostBattleSceneId_;
+		SceneActionGroupId_ = p1.SceneActionGroupId_;
+		IsCanSkipSceneAction_ = p1.IsCanSkipSceneAction_;
+		SkipMessageID_ = p1.SkipMessageID_;
+		CameraVisions_ = p1.CameraVisions_.Clone();
+		CameraDefaultPosition_ = p1.CameraDefaultPosition_.Clone();
+		IsSkipInit_ = p1.IsSkipInit_;
+		IsSkipBattle_ = p1.IsSkipBattle_;
+		IsHideAutoBattle_ = p1.IsHideAutoBattle_;
+		SceneEclipse_ = p1.SceneEclipse_;
+		AttackTeamBGM_ = p1.AttackTeamBGM_;
+		DefendTeamBGM_ = p1.DefendTeamBGM_;
+		FormationBGM_ = p1.FormationBGM_;
+		MinMap_ = p1.MinMap_;
+		SkipSettlement_ = p1.SkipSettlement_;
+		CanAutoContinue_ = p1.CanAutoContinue_;
+		CustomLoadingUI_ = p1.CustomLoadingUI_.Clone();
+		HasPveWarFog_ = p1.HasPveWarFog_;
+		PveWarFogConfig_ = p1.PveWarFogConfig_.Clone();
+		OnlyForwardBackward_ = p1.OnlyForwardBackward_.Clone();
+		CrushingBlowFlag_ = p1.CrushingBlowFlag_;
+		IsOpenNpcStatistics_ = p1.IsOpenNpcStatistics_;
+		BattleStatCondIds_ = p1.BattleStatCondIds_.Clone();
+		IsOpenNoviceBuff_ = p1.IsOpenNoviceBuff_;
+		IsFaBaoSkillOpen_ = p1.IsFaBaoSkillOpen_;
+		FaBaoEnergyRecoverCount_ = p1.FaBaoEnergyRecoverCount_;
+		IsHuanShouOpen_ = p1.IsHuanShouOpen_;
+		AutoBattleType_ = p1.AutoBattleType_;
+		CombatSpeedLimit_ = p1.CombatSpeedLimit_;
+		CombatAniModeLimit_ = p1.CombatAniModeLimit_;
+		Maps_ = p1.Maps_.Clone();
+		PostProcessIndex_ = p1.PostProcessIndex_;
+		BigBloodBossId_ = p1.BigBloodBossId_;
+		SceneNameStrKey_ = p1.SceneNameStrKey_;
+		AttackWinDescStrKey_ = p1.AttackWinDescStrKey_;
+		DefendLoseDescStrKey_ = p1.DefendLoseDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -1429,331 +1429,331 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleSceneInfo);
+		return Equals(p1 as ConfigDataBattleSceneInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleSceneInfo _1)
+	public bool Equals(ConfigDataBattleSceneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (Strategy != _1.Strategy)
+		if (Strategy != p1.Strategy)
 		{
 			return false;
 		}
-		if (BattleRule != _1.BattleRule)
+		if (BattleRule != p1.BattleRule)
 		{
 			return false;
 		}
-		if (TeamActionPriority != _1.TeamActionPriority)
+		if (TeamActionPriority != p1.TeamActionPriority)
 		{
 			return false;
 		}
-		if (TurnMax != _1.TurnMax)
+		if (TurnMax != p1.TurnMax)
 		{
 			return false;
 		}
-		if (!AttackFormationCondIds_.Equals(_1.AttackFormationCondIds_))
+		if (!AttackFormationCondIds_.Equals(p1.AttackFormationCondIds_))
 		{
 			return false;
 		}
-		if (!DefendFormationCondIds_.Equals(_1.DefendFormationCondIds_))
+		if (!DefendFormationCondIds_.Equals(p1.DefendFormationCondIds_))
 		{
 			return false;
 		}
-		if (!AttackWinCondGroupIds_.Equals(_1.AttackWinCondGroupIds_))
+		if (!AttackWinCondGroupIds_.Equals(p1.AttackWinCondGroupIds_))
 		{
 			return false;
 		}
-		if (!DefendWinCondGroupIds_.Equals(_1.DefendWinCondGroupIds_))
+		if (!DefendWinCondGroupIds_.Equals(p1.DefendWinCondGroupIds_))
 		{
 			return false;
 		}
-		if (AttackStaticActorPoolId != _1.AttackStaticActorPoolId)
+		if (AttackStaticActorPoolId != p1.AttackStaticActorPoolId)
 		{
 			return false;
 		}
-		if (DefendStaticActorPoolId != _1.DefendStaticActorPoolId)
+		if (DefendStaticActorPoolId != p1.DefendStaticActorPoolId)
 		{
 			return false;
 		}
-		if (AttackBatteAssistId != _1.AttackBatteAssistId)
+		if (AttackBatteAssistId != p1.AttackBatteAssistId)
 		{
 			return false;
 		}
-		if (DefendBatteAssistId != _1.DefendBatteAssistId)
+		if (DefendBatteAssistId != p1.DefendBatteAssistId)
 		{
 			return false;
 		}
-		if (AttackTeamFormationMin != _1.AttackTeamFormationMin)
+		if (AttackTeamFormationMin != p1.AttackTeamFormationMin)
 		{
 			return false;
 		}
-		if (AttackTeamFormationMax != _1.AttackTeamFormationMax)
+		if (AttackTeamFormationMax != p1.AttackTeamFormationMax)
 		{
 			return false;
 		}
-		if (DefendTeamFormationMin != _1.DefendTeamFormationMin)
+		if (DefendTeamFormationMin != p1.DefendTeamFormationMin)
 		{
 			return false;
 		}
-		if (DefendTeamFormationMax != _1.DefendTeamFormationMax)
+		if (DefendTeamFormationMax != p1.DefendTeamFormationMax)
 		{
 			return false;
 		}
-		if (!AttackTeamFormationGrids_.Equals(_1.AttackTeamFormationGrids_))
+		if (!AttackTeamFormationGrids_.Equals(p1.AttackTeamFormationGrids_))
 		{
 			return false;
 		}
-		if (!DefendTeamFormationGrids_.Equals(_1.DefendTeamFormationGrids_))
+		if (!DefendTeamFormationGrids_.Equals(p1.DefendTeamFormationGrids_))
 		{
 			return false;
 		}
-		if (!AttackTeamBanCharList_.Equals(_1.AttackTeamBanCharList_))
+		if (!AttackTeamBanCharList_.Equals(p1.AttackTeamBanCharList_))
 		{
 			return false;
 		}
-		if (!DefendTeamBanCharList_.Equals(_1.DefendTeamBanCharList_))
+		if (!DefendTeamBanCharList_.Equals(p1.DefendTeamBanCharList_))
 		{
 			return false;
 		}
-		if (!CharActorSetups_.Equals(_1.CharActorSetups_))
+		if (!CharActorSetups_.Equals(p1.CharActorSetups_))
 		{
 			return false;
 		}
-		if (!FaciliteActorSetups_.Equals(_1.FaciliteActorSetups_))
+		if (!FaciliteActorSetups_.Equals(p1.FaciliteActorSetups_))
 		{
 			return false;
 		}
-		if (!GridBuffSetups_.Equals(_1.GridBuffSetups_))
+		if (!GridBuffSetups_.Equals(p1.GridBuffSetups_))
 		{
 			return false;
 		}
-		if (!SceneObjectList_.Equals(_1.SceneObjectList_))
+		if (!SceneObjectList_.Equals(p1.SceneObjectList_))
 		{
 			return false;
 		}
-		if (!RefreshGroup_.Equals(_1.RefreshGroup_))
+		if (!RefreshGroup_.Equals(p1.RefreshGroup_))
 		{
 			return false;
 		}
-		if (!TriggerActorSetups_.Equals(_1.TriggerActorSetups_))
+		if (!TriggerActorSetups_.Equals(p1.TriggerActorSetups_))
 		{
 			return false;
 		}
-		if (!TeamAIInfo_.Equals(_1.TeamAIInfo_))
+		if (!TeamAIInfo_.Equals(p1.TeamAIInfo_))
 		{
 			return false;
 		}
-		if (!ChangeTeamIdByPositions_.Equals(_1.ChangeTeamIdByPositions_))
+		if (!ChangeTeamIdByPositions_.Equals(p1.ChangeTeamIdByPositions_))
 		{
 			return false;
 		}
-		if (BattleMapId != _1.BattleMapId)
+		if (BattleMapId != p1.BattleMapId)
 		{
 			return false;
 		}
-		if (BattleMapZoneIds != _1.BattleMapZoneIds)
+		if (BattleMapZoneIds != p1.BattleMapZoneIds)
 		{
 			return false;
 		}
-		if (DefaultNpcLevel != _1.DefaultNpcLevel)
+		if (DefaultNpcLevel != p1.DefaultNpcLevel)
 		{
 			return false;
 		}
-		if (BattleMapResPath != _1.BattleMapResPath)
+		if (BattleMapResPath != p1.BattleMapResPath)
 		{
 			return false;
 		}
-		if (!BattleEventTriggerInfos_.Equals(_1.BattleEventTriggerInfos_))
+		if (!BattleEventTriggerInfos_.Equals(p1.BattleEventTriggerInfos_))
 		{
 			return false;
 		}
-		if (!BattleAchievementIds_.Equals(_1.BattleAchievementIds_))
+		if (!BattleAchievementIds_.Equals(p1.BattleAchievementIds_))
 		{
 			return false;
 		}
-		if (!BattleTreasureBoxIds_.Equals(_1.BattleTreasureBoxIds_))
+		if (!BattleTreasureBoxIds_.Equals(p1.BattleTreasureBoxIds_))
 		{
 			return false;
 		}
-		if (IsNeedStarStat != _1.IsNeedStarStat)
+		if (IsNeedStarStat != p1.IsNeedStarStat)
 		{
 			return false;
 		}
-		if (StarTurnMax != _1.StarTurnMax)
+		if (StarTurnMax != p1.StarTurnMax)
 		{
 			return false;
 		}
-		if (StarDeadMax != _1.StarDeadMax)
+		if (StarDeadMax != p1.StarDeadMax)
 		{
 			return false;
 		}
-		if (PreBattleSceneId != _1.PreBattleSceneId)
+		if (PreBattleSceneId != p1.PreBattleSceneId)
 		{
 			return false;
 		}
-		if (PostBattleSceneId != _1.PostBattleSceneId)
+		if (PostBattleSceneId != p1.PostBattleSceneId)
 		{
 			return false;
 		}
-		if (SceneActionGroupId != _1.SceneActionGroupId)
+		if (SceneActionGroupId != p1.SceneActionGroupId)
 		{
 			return false;
 		}
-		if (IsCanSkipSceneAction != _1.IsCanSkipSceneAction)
+		if (IsCanSkipSceneAction != p1.IsCanSkipSceneAction)
 		{
 			return false;
 		}
-		if (SkipMessageID != _1.SkipMessageID)
+		if (SkipMessageID != p1.SkipMessageID)
 		{
 			return false;
 		}
-		if (!CameraVisions_.Equals(_1.CameraVisions_))
+		if (!CameraVisions_.Equals(p1.CameraVisions_))
 		{
 			return false;
 		}
-		if (!CameraDefaultPosition_.Equals(_1.CameraDefaultPosition_))
+		if (!CameraDefaultPosition_.Equals(p1.CameraDefaultPosition_))
 		{
 			return false;
 		}
-		if (IsSkipInit != _1.IsSkipInit)
+		if (IsSkipInit != p1.IsSkipInit)
 		{
 			return false;
 		}
-		if (IsSkipBattle != _1.IsSkipBattle)
+		if (IsSkipBattle != p1.IsSkipBattle)
 		{
 			return false;
 		}
-		if (IsHideAutoBattle != _1.IsHideAutoBattle)
+		if (IsHideAutoBattle != p1.IsHideAutoBattle)
 		{
 			return false;
 		}
-		if (SceneEclipse != _1.SceneEclipse)
+		if (SceneEclipse != p1.SceneEclipse)
 		{
 			return false;
 		}
-		if (AttackTeamBGM != _1.AttackTeamBGM)
+		if (AttackTeamBGM != p1.AttackTeamBGM)
 		{
 			return false;
 		}
-		if (DefendTeamBGM != _1.DefendTeamBGM)
+		if (DefendTeamBGM != p1.DefendTeamBGM)
 		{
 			return false;
 		}
-		if (FormationBGM != _1.FormationBGM)
+		if (FormationBGM != p1.FormationBGM)
 		{
 			return false;
 		}
-		if (MinMap != _1.MinMap)
+		if (MinMap != p1.MinMap)
 		{
 			return false;
 		}
-		if (SkipSettlement != _1.SkipSettlement)
+		if (SkipSettlement != p1.SkipSettlement)
 		{
 			return false;
 		}
-		if (CanAutoContinue != _1.CanAutoContinue)
+		if (CanAutoContinue != p1.CanAutoContinue)
 		{
 			return false;
 		}
-		if (!CustomLoadingUI_.Equals(_1.CustomLoadingUI_))
+		if (!CustomLoadingUI_.Equals(p1.CustomLoadingUI_))
 		{
 			return false;
 		}
-		if (HasPveWarFog != _1.HasPveWarFog)
+		if (HasPveWarFog != p1.HasPveWarFog)
 		{
 			return false;
 		}
-		if (!PveWarFogConfig_.Equals(_1.PveWarFogConfig_))
+		if (!PveWarFogConfig_.Equals(p1.PveWarFogConfig_))
 		{
 			return false;
 		}
-		if (!OnlyForwardBackward_.Equals(_1.OnlyForwardBackward_))
+		if (!OnlyForwardBackward_.Equals(p1.OnlyForwardBackward_))
 		{
 			return false;
 		}
-		if (CrushingBlowFlag != _1.CrushingBlowFlag)
+		if (CrushingBlowFlag != p1.CrushingBlowFlag)
 		{
 			return false;
 		}
-		if (IsOpenNpcStatistics != _1.IsOpenNpcStatistics)
+		if (IsOpenNpcStatistics != p1.IsOpenNpcStatistics)
 		{
 			return false;
 		}
-		if (!BattleStatCondIds_.Equals(_1.BattleStatCondIds_))
+		if (!BattleStatCondIds_.Equals(p1.BattleStatCondIds_))
 		{
 			return false;
 		}
-		if (IsOpenNoviceBuff != _1.IsOpenNoviceBuff)
+		if (IsOpenNoviceBuff != p1.IsOpenNoviceBuff)
 		{
 			return false;
 		}
-		if (IsFaBaoSkillOpen != _1.IsFaBaoSkillOpen)
+		if (IsFaBaoSkillOpen != p1.IsFaBaoSkillOpen)
 		{
 			return false;
 		}
-		if (FaBaoEnergyRecoverCount != _1.FaBaoEnergyRecoverCount)
+		if (FaBaoEnergyRecoverCount != p1.FaBaoEnergyRecoverCount)
 		{
 			return false;
 		}
-		if (IsHuanShouOpen != _1.IsHuanShouOpen)
+		if (IsHuanShouOpen != p1.IsHuanShouOpen)
 		{
 			return false;
 		}
-		if (AutoBattleType != _1.AutoBattleType)
+		if (AutoBattleType != p1.AutoBattleType)
 		{
 			return false;
 		}
-		if (CombatSpeedLimit != _1.CombatSpeedLimit)
+		if (CombatSpeedLimit != p1.CombatSpeedLimit)
 		{
 			return false;
 		}
-		if (CombatAniModeLimit != _1.CombatAniModeLimit)
+		if (CombatAniModeLimit != p1.CombatAniModeLimit)
 		{
 			return false;
 		}
-		if (!Maps_.Equals(_1.Maps_))
+		if (!Maps_.Equals(p1.Maps_))
 		{
 			return false;
 		}
-		if (PostProcessIndex != _1.PostProcessIndex)
+		if (PostProcessIndex != p1.PostProcessIndex)
 		{
 			return false;
 		}
-		if (BigBloodBossId != _1.BigBloodBossId)
+		if (BigBloodBossId != p1.BigBloodBossId)
 		{
 			return false;
 		}
-		if (SceneNameStrKey != _1.SceneNameStrKey)
+		if (SceneNameStrKey != p1.SceneNameStrKey)
 		{
 			return false;
 		}
-		if (AttackWinDescStrKey != _1.AttackWinDescStrKey)
+		if (AttackWinDescStrKey != p1.AttackWinDescStrKey)
 		{
 			return false;
 		}
-		if (DefendLoseDescStrKey != _1.DefendLoseDescStrKey)
+		if (DefendLoseDescStrKey != p1.DefendLoseDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -2004,292 +2004,292 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (Strategy != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Strategy);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Strategy);
 		}
 		if (BattleRule != BattleRuleType.BattleRuleType_Normal)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)BattleRule);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)BattleRule);
 		}
 		if (TeamActionPriority != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TeamActionPriority);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TeamActionPriority);
 		}
 		if (TurnMax != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(TurnMax);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(TurnMax);
 		}
-		AttackFormationCondIds_.WriteTo(_1, _repeated_AttackFormationCondIds_codec);
-		DefendFormationCondIds_.WriteTo(_1, _repeated_DefendFormationCondIds_codec);
-		AttackWinCondGroupIds_.WriteTo(_1, _repeated_AttackWinCondGroupIds_codec);
-		DefendWinCondGroupIds_.WriteTo(_1, _repeated_DefendWinCondGroupIds_codec);
+		AttackFormationCondIds_.WriteTo(p1, _repeated_AttackFormationCondIds_codec);
+		DefendFormationCondIds_.WriteTo(p1, _repeated_DefendFormationCondIds_codec);
+		AttackWinCondGroupIds_.WriteTo(p1, _repeated_AttackWinCondGroupIds_codec);
+		DefendWinCondGroupIds_.WriteTo(p1, _repeated_DefendWinCondGroupIds_codec);
 		if (AttackStaticActorPoolId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(AttackStaticActorPoolId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(AttackStaticActorPoolId);
 		}
 		if (DefendStaticActorPoolId != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(DefendStaticActorPoolId);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(DefendStaticActorPoolId);
 		}
 		if (AttackBatteAssistId != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(AttackBatteAssistId);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(AttackBatteAssistId);
 		}
 		if (DefendBatteAssistId != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(DefendBatteAssistId);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(DefendBatteAssistId);
 		}
 		if (AttackTeamFormationMin != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(AttackTeamFormationMin);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(AttackTeamFormationMin);
 		}
 		if (AttackTeamFormationMax != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(AttackTeamFormationMax);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(AttackTeamFormationMax);
 		}
 		if (DefendTeamFormationMin != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(DefendTeamFormationMin);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(DefendTeamFormationMin);
 		}
 		if (DefendTeamFormationMax != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(DefendTeamFormationMax);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(DefendTeamFormationMax);
 		}
-		AttackTeamFormationGrids_.WriteTo(_1, _repeated_AttackTeamFormationGrids_codec);
-		DefendTeamFormationGrids_.WriteTo(_1, _repeated_DefendTeamFormationGrids_codec);
-		AttackTeamBanCharList_.WriteTo(_1, _repeated_AttackTeamBanCharList_codec);
-		DefendTeamBanCharList_.WriteTo(_1, _repeated_DefendTeamBanCharList_codec);
-		CharActorSetups_.WriteTo(_1, _repeated_CharActorSetups_codec);
-		FaciliteActorSetups_.WriteTo(_1, _repeated_FaciliteActorSetups_codec);
-		GridBuffSetups_.WriteTo(_1, _repeated_GridBuffSetups_codec);
-		SceneObjectList_.WriteTo(_1, _repeated_SceneObjectList_codec);
-		RefreshGroup_.WriteTo(_1, _repeated_RefreshGroup_codec);
-		TriggerActorSetups_.WriteTo(_1, _repeated_TriggerActorSetups_codec);
-		TeamAIInfo_.WriteTo(_1, _repeated_TeamAIInfo_codec);
-		ChangeTeamIdByPositions_.WriteTo(_1, _repeated_ChangeTeamIdByPositions_codec);
+		AttackTeamFormationGrids_.WriteTo(p1, _repeated_AttackTeamFormationGrids_codec);
+		DefendTeamFormationGrids_.WriteTo(p1, _repeated_DefendTeamFormationGrids_codec);
+		AttackTeamBanCharList_.WriteTo(p1, _repeated_AttackTeamBanCharList_codec);
+		DefendTeamBanCharList_.WriteTo(p1, _repeated_DefendTeamBanCharList_codec);
+		CharActorSetups_.WriteTo(p1, _repeated_CharActorSetups_codec);
+		FaciliteActorSetups_.WriteTo(p1, _repeated_FaciliteActorSetups_codec);
+		GridBuffSetups_.WriteTo(p1, _repeated_GridBuffSetups_codec);
+		SceneObjectList_.WriteTo(p1, _repeated_SceneObjectList_codec);
+		RefreshGroup_.WriteTo(p1, _repeated_RefreshGroup_codec);
+		TriggerActorSetups_.WriteTo(p1, _repeated_TriggerActorSetups_codec);
+		TeamAIInfo_.WriteTo(p1, _repeated_TeamAIInfo_codec);
+		ChangeTeamIdByPositions_.WriteTo(p1, _repeated_ChangeTeamIdByPositions_codec);
 		if (BattleMapId != 0)
 		{
-			_1.WriteRawTag(128, 2);
-			_1.WriteInt32(BattleMapId);
+			p1.WriteRawTag(128, 2);
+			p1.WriteInt32(BattleMapId);
 		}
 		if (BattleMapZoneIds != 0)
 		{
-			_1.WriteRawTag(136, 2);
-			_1.WriteInt32(BattleMapZoneIds);
+			p1.WriteRawTag(136, 2);
+			p1.WriteInt32(BattleMapZoneIds);
 		}
 		if (DefaultNpcLevel != 0)
 		{
-			_1.WriteRawTag(144, 2);
-			_1.WriteInt32(DefaultNpcLevel);
+			p1.WriteRawTag(144, 2);
+			p1.WriteInt32(DefaultNpcLevel);
 		}
 		if (BattleMapResPath.Length != 0)
 		{
-			_1.WriteRawTag(154, 2);
-			_1.WriteString(BattleMapResPath);
+			p1.WriteRawTag(154, 2);
+			p1.WriteString(BattleMapResPath);
 		}
-		BattleEventTriggerInfos_.WriteTo(_1, _repeated_BattleEventTriggerInfos_codec);
-		BattleAchievementIds_.WriteTo(_1, _repeated_BattleAchievementIds_codec);
-		BattleTreasureBoxIds_.WriteTo(_1, _repeated_BattleTreasureBoxIds_codec);
+		BattleEventTriggerInfos_.WriteTo(p1, _repeated_BattleEventTriggerInfos_codec);
+		BattleAchievementIds_.WriteTo(p1, _repeated_BattleAchievementIds_codec);
+		BattleTreasureBoxIds_.WriteTo(p1, _repeated_BattleTreasureBoxIds_codec);
 		if (IsNeedStarStat)
 		{
-			_1.WriteRawTag(184, 2);
-			_1.WriteBool(IsNeedStarStat);
+			p1.WriteRawTag(184, 2);
+			p1.WriteBool(IsNeedStarStat);
 		}
 		if (StarTurnMax != 0)
 		{
-			_1.WriteRawTag(192, 2);
-			_1.WriteInt32(StarTurnMax);
+			p1.WriteRawTag(192, 2);
+			p1.WriteInt32(StarTurnMax);
 		}
 		if (StarDeadMax != 0)
 		{
-			_1.WriteRawTag(200, 2);
-			_1.WriteInt32(StarDeadMax);
+			p1.WriteRawTag(200, 2);
+			p1.WriteInt32(StarDeadMax);
 		}
 		if (PreBattleSceneId != 0)
 		{
-			_1.WriteRawTag(208, 2);
-			_1.WriteInt32(PreBattleSceneId);
+			p1.WriteRawTag(208, 2);
+			p1.WriteInt32(PreBattleSceneId);
 		}
 		if (PostBattleSceneId != 0)
 		{
-			_1.WriteRawTag(216, 2);
-			_1.WriteInt32(PostBattleSceneId);
+			p1.WriteRawTag(216, 2);
+			p1.WriteInt32(PostBattleSceneId);
 		}
 		if (SceneActionGroupId != 0)
 		{
-			_1.WriteRawTag(224, 2);
-			_1.WriteInt32(SceneActionGroupId);
+			p1.WriteRawTag(224, 2);
+			p1.WriteInt32(SceneActionGroupId);
 		}
 		if (IsCanSkipSceneAction)
 		{
-			_1.WriteRawTag(232, 2);
-			_1.WriteBool(IsCanSkipSceneAction);
+			p1.WriteRawTag(232, 2);
+			p1.WriteBool(IsCanSkipSceneAction);
 		}
 		if (SkipMessageID != 0)
 		{
-			_1.WriteRawTag(240, 2);
-			_1.WriteInt32(SkipMessageID);
+			p1.WriteRawTag(240, 2);
+			p1.WriteInt32(SkipMessageID);
 		}
-		CameraVisions_.WriteTo(_1, _repeated_CameraVisions_codec);
-		CameraDefaultPosition_.WriteTo(_1, _repeated_CameraDefaultPosition_codec);
+		CameraVisions_.WriteTo(p1, _repeated_CameraVisions_codec);
+		CameraDefaultPosition_.WriteTo(p1, _repeated_CameraDefaultPosition_codec);
 		if (IsSkipInit)
 		{
-			_1.WriteRawTag(136, 3);
-			_1.WriteBool(IsSkipInit);
+			p1.WriteRawTag(136, 3);
+			p1.WriteBool(IsSkipInit);
 		}
 		if (IsSkipBattle)
 		{
-			_1.WriteRawTag(144, 3);
-			_1.WriteBool(IsSkipBattle);
+			p1.WriteRawTag(144, 3);
+			p1.WriteBool(IsSkipBattle);
 		}
 		if (IsHideAutoBattle)
 		{
-			_1.WriteRawTag(152, 3);
-			_1.WriteBool(IsHideAutoBattle);
+			p1.WriteRawTag(152, 3);
+			p1.WriteBool(IsHideAutoBattle);
 		}
 		if (SceneEclipse != 0)
 		{
-			_1.WriteRawTag(160, 3);
-			_1.WriteInt32(SceneEclipse);
+			p1.WriteRawTag(160, 3);
+			p1.WriteInt32(SceneEclipse);
 		}
 		if (AttackTeamBGM.Length != 0)
 		{
-			_1.WriteRawTag(170, 3);
-			_1.WriteString(AttackTeamBGM);
+			p1.WriteRawTag(170, 3);
+			p1.WriteString(AttackTeamBGM);
 		}
 		if (DefendTeamBGM.Length != 0)
 		{
-			_1.WriteRawTag(178, 3);
-			_1.WriteString(DefendTeamBGM);
+			p1.WriteRawTag(178, 3);
+			p1.WriteString(DefendTeamBGM);
 		}
 		if (FormationBGM.Length != 0)
 		{
-			_1.WriteRawTag(186, 3);
-			_1.WriteString(FormationBGM);
+			p1.WriteRawTag(186, 3);
+			p1.WriteString(FormationBGM);
 		}
 		if (MinMap.Length != 0)
 		{
-			_1.WriteRawTag(194, 3);
-			_1.WriteString(MinMap);
+			p1.WriteRawTag(194, 3);
+			p1.WriteString(MinMap);
 		}
 		if (SkipSettlement)
 		{
-			_1.WriteRawTag(200, 3);
-			_1.WriteBool(SkipSettlement);
+			p1.WriteRawTag(200, 3);
+			p1.WriteBool(SkipSettlement);
 		}
 		if (CanAutoContinue)
 		{
-			_1.WriteRawTag(208, 3);
-			_1.WriteBool(CanAutoContinue);
+			p1.WriteRawTag(208, 3);
+			p1.WriteBool(CanAutoContinue);
 		}
-		CustomLoadingUI_.WriteTo(_1, _repeated_CustomLoadingUI_codec);
+		CustomLoadingUI_.WriteTo(p1, _repeated_CustomLoadingUI_codec);
 		if (HasPveWarFog)
 		{
-			_1.WriteRawTag(224, 3);
-			_1.WriteBool(HasPveWarFog);
+			p1.WriteRawTag(224, 3);
+			p1.WriteBool(HasPveWarFog);
 		}
-		PveWarFogConfig_.WriteTo(_1, _repeated_PveWarFogConfig_codec);
-		OnlyForwardBackward_.WriteTo(_1, _repeated_OnlyForwardBackward_codec);
+		PveWarFogConfig_.WriteTo(p1, _repeated_PveWarFogConfig_codec);
+		OnlyForwardBackward_.WriteTo(p1, _repeated_OnlyForwardBackward_codec);
 		if (CrushingBlowFlag)
 		{
-			_1.WriteRawTag(248, 3);
-			_1.WriteBool(CrushingBlowFlag);
+			p1.WriteRawTag(248, 3);
+			p1.WriteBool(CrushingBlowFlag);
 		}
 		if (IsOpenNpcStatistics)
 		{
-			_1.WriteRawTag(128, 4);
-			_1.WriteBool(IsOpenNpcStatistics);
+			p1.WriteRawTag(128, 4);
+			p1.WriteBool(IsOpenNpcStatistics);
 		}
-		BattleStatCondIds_.WriteTo(_1, _repeated_BattleStatCondIds_codec);
+		BattleStatCondIds_.WriteTo(p1, _repeated_BattleStatCondIds_codec);
 		if (IsOpenNoviceBuff)
 		{
-			_1.WriteRawTag(144, 4);
-			_1.WriteBool(IsOpenNoviceBuff);
+			p1.WriteRawTag(144, 4);
+			p1.WriteBool(IsOpenNoviceBuff);
 		}
 		if (IsFaBaoSkillOpen)
 		{
-			_1.WriteRawTag(152, 4);
-			_1.WriteBool(IsFaBaoSkillOpen);
+			p1.WriteRawTag(152, 4);
+			p1.WriteBool(IsFaBaoSkillOpen);
 		}
 		if (FaBaoEnergyRecoverCount != 0)
 		{
-			_1.WriteRawTag(160, 4);
-			_1.WriteInt32(FaBaoEnergyRecoverCount);
+			p1.WriteRawTag(160, 4);
+			p1.WriteInt32(FaBaoEnergyRecoverCount);
 		}
 		if (IsHuanShouOpen)
 		{
-			_1.WriteRawTag(168, 4);
-			_1.WriteBool(IsHuanShouOpen);
+			p1.WriteRawTag(168, 4);
+			p1.WriteBool(IsHuanShouOpen);
 		}
 		if (AutoBattleType != BattleAutoPlayType.BattleAutoPlayType_Normal)
 		{
-			_1.WriteRawTag(176, 4);
-			_1.WriteEnum((int)AutoBattleType);
+			p1.WriteRawTag(176, 4);
+			p1.WriteEnum((int)AutoBattleType);
 		}
 		if (CombatSpeedLimit != 0)
 		{
-			_1.WriteRawTag(184, 4);
-			_1.WriteInt32(CombatSpeedLimit);
+			p1.WriteRawTag(184, 4);
+			p1.WriteInt32(CombatSpeedLimit);
 		}
 		if (CombatAniModeLimit != 0)
 		{
-			_1.WriteRawTag(192, 4);
-			_1.WriteInt32(CombatAniModeLimit);
+			p1.WriteRawTag(192, 4);
+			p1.WriteInt32(CombatAniModeLimit);
 		}
-		Maps_.WriteTo(_1, _repeated_Maps_codec);
+		Maps_.WriteTo(p1, _repeated_Maps_codec);
 		if (PostProcessIndex != 0)
 		{
-			_1.WriteRawTag(208, 4);
-			_1.WriteInt32(PostProcessIndex);
+			p1.WriteRawTag(208, 4);
+			p1.WriteInt32(PostProcessIndex);
 		}
 		if (BigBloodBossId != 0)
 		{
-			_1.WriteRawTag(216, 4);
-			_1.WriteInt32(BigBloodBossId);
+			p1.WriteRawTag(216, 4);
+			p1.WriteInt32(BigBloodBossId);
 		}
 		if (SceneNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(226, 4);
-			_1.WriteString(SceneNameStrKey);
+			p1.WriteRawTag(226, 4);
+			p1.WriteString(SceneNameStrKey);
 		}
 		if (AttackWinDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(234, 4);
-			_1.WriteString(AttackWinDescStrKey);
+			p1.WriteRawTag(234, 4);
+			p1.WriteString(AttackWinDescStrKey);
 		}
 		if (DefendLoseDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(242, 4);
-			_1.WriteString(DefendLoseDescStrKey);
+			p1.WriteRawTag(242, 4);
+			p1.WriteString(DefendLoseDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -2535,40 +2535,40 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleSceneInfo _1)
+	public void MergeFrom(ConfigDataBattleSceneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.Strategy != 0)
+		if (p1.Strategy != 0)
 		{
-			Strategy = _1.Strategy;
+			Strategy = p1.Strategy;
 		}
-		if (_1.BattleRule != BattleRuleType.BattleRuleType_Normal)
+		if (p1.BattleRule != BattleRuleType.BattleRuleType_Normal)
 		{
-			BattleRule = _1.BattleRule;
+			BattleRule = p1.BattleRule;
 		}
-		if (_1.TeamActionPriority != 0)
+		if (p1.TeamActionPriority != 0)
 		{
-			TeamActionPriority = _1.TeamActionPriority;
+			TeamActionPriority = p1.TeamActionPriority;
 		}
-		if (_1.TurnMax != 0)
+		if (p1.TurnMax != 0)
 		{
-			TurnMax = _1.TurnMax;
+			TurnMax = p1.TurnMax;
 		}
 		if (AttackFormationCondIds_ == CommonFields.DefaultInts)
 		{
 			AttackFormationCondIds_ = CommonFields.TempInts;
-			AttackFormationCondIds_.Add(_1.AttackFormationCondIds_);
+			AttackFormationCondIds_.Add(p1.AttackFormationCondIds_);
 			if (AttackFormationCondIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2580,12 +2580,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			AttackFormationCondIds_.Add(_1.AttackFormationCondIds_);
+			AttackFormationCondIds_.Add(p1.AttackFormationCondIds_);
 		}
 		if (DefendFormationCondIds_ == CommonFields.DefaultInts)
 		{
 			DefendFormationCondIds_ = CommonFields.TempInts;
-			DefendFormationCondIds_.Add(_1.DefendFormationCondIds_);
+			DefendFormationCondIds_.Add(p1.DefendFormationCondIds_);
 			if (DefendFormationCondIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2597,12 +2597,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			DefendFormationCondIds_.Add(_1.DefendFormationCondIds_);
+			DefendFormationCondIds_.Add(p1.DefendFormationCondIds_);
 		}
 		if (AttackWinCondGroupIds_ == CommonFields.DefaultInts)
 		{
 			AttackWinCondGroupIds_ = CommonFields.TempInts;
-			AttackWinCondGroupIds_.Add(_1.AttackWinCondGroupIds_);
+			AttackWinCondGroupIds_.Add(p1.AttackWinCondGroupIds_);
 			if (AttackWinCondGroupIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2614,12 +2614,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			AttackWinCondGroupIds_.Add(_1.AttackWinCondGroupIds_);
+			AttackWinCondGroupIds_.Add(p1.AttackWinCondGroupIds_);
 		}
 		if (DefendWinCondGroupIds_ == CommonFields.DefaultInts)
 		{
 			DefendWinCondGroupIds_ = CommonFields.TempInts;
-			DefendWinCondGroupIds_.Add(_1.DefendWinCondGroupIds_);
+			DefendWinCondGroupIds_.Add(p1.DefendWinCondGroupIds_);
 			if (DefendWinCondGroupIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2631,44 +2631,44 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			DefendWinCondGroupIds_.Add(_1.DefendWinCondGroupIds_);
+			DefendWinCondGroupIds_.Add(p1.DefendWinCondGroupIds_);
 		}
-		if (_1.AttackStaticActorPoolId != 0)
+		if (p1.AttackStaticActorPoolId != 0)
 		{
-			AttackStaticActorPoolId = _1.AttackStaticActorPoolId;
+			AttackStaticActorPoolId = p1.AttackStaticActorPoolId;
 		}
-		if (_1.DefendStaticActorPoolId != 0)
+		if (p1.DefendStaticActorPoolId != 0)
 		{
-			DefendStaticActorPoolId = _1.DefendStaticActorPoolId;
+			DefendStaticActorPoolId = p1.DefendStaticActorPoolId;
 		}
-		if (_1.AttackBatteAssistId != 0)
+		if (p1.AttackBatteAssistId != 0)
 		{
-			AttackBatteAssistId = _1.AttackBatteAssistId;
+			AttackBatteAssistId = p1.AttackBatteAssistId;
 		}
-		if (_1.DefendBatteAssistId != 0)
+		if (p1.DefendBatteAssistId != 0)
 		{
-			DefendBatteAssistId = _1.DefendBatteAssistId;
+			DefendBatteAssistId = p1.DefendBatteAssistId;
 		}
-		if (_1.AttackTeamFormationMin != 0)
+		if (p1.AttackTeamFormationMin != 0)
 		{
-			AttackTeamFormationMin = _1.AttackTeamFormationMin;
+			AttackTeamFormationMin = p1.AttackTeamFormationMin;
 		}
-		if (_1.AttackTeamFormationMax != 0)
+		if (p1.AttackTeamFormationMax != 0)
 		{
-			AttackTeamFormationMax = _1.AttackTeamFormationMax;
+			AttackTeamFormationMax = p1.AttackTeamFormationMax;
 		}
-		if (_1.DefendTeamFormationMin != 0)
+		if (p1.DefendTeamFormationMin != 0)
 		{
-			DefendTeamFormationMin = _1.DefendTeamFormationMin;
+			DefendTeamFormationMin = p1.DefendTeamFormationMin;
 		}
-		if (_1.DefendTeamFormationMax != 0)
+		if (p1.DefendTeamFormationMax != 0)
 		{
-			DefendTeamFormationMax = _1.DefendTeamFormationMax;
+			DefendTeamFormationMax = p1.DefendTeamFormationMax;
 		}
 		if (AttackTeamFormationGrids_ == CommonFields.DefaultConfActorPoses)
 		{
 			AttackTeamFormationGrids_ = CommonFields.TempConfActorPoses;
-			AttackTeamFormationGrids_.Add(_1.AttackTeamFormationGrids_);
+			AttackTeamFormationGrids_.Add(p1.AttackTeamFormationGrids_);
 			if (AttackTeamFormationGrids_.Count != 0)
 			{
 				CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -2680,12 +2680,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			AttackTeamFormationGrids_.Add(_1.AttackTeamFormationGrids_);
+			AttackTeamFormationGrids_.Add(p1.AttackTeamFormationGrids_);
 		}
 		if (DefendTeamFormationGrids_ == CommonFields.DefaultConfActorPoses)
 		{
 			DefendTeamFormationGrids_ = CommonFields.TempConfActorPoses;
-			DefendTeamFormationGrids_.Add(_1.DefendTeamFormationGrids_);
+			DefendTeamFormationGrids_.Add(p1.DefendTeamFormationGrids_);
 			if (DefendTeamFormationGrids_.Count != 0)
 			{
 				CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -2697,12 +2697,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			DefendTeamFormationGrids_.Add(_1.DefendTeamFormationGrids_);
+			DefendTeamFormationGrids_.Add(p1.DefendTeamFormationGrids_);
 		}
 		if (AttackTeamBanCharList_ == CommonFields.DefaultInts)
 		{
 			AttackTeamBanCharList_ = CommonFields.TempInts;
-			AttackTeamBanCharList_.Add(_1.AttackTeamBanCharList_);
+			AttackTeamBanCharList_.Add(p1.AttackTeamBanCharList_);
 			if (AttackTeamBanCharList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2714,12 +2714,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			AttackTeamBanCharList_.Add(_1.AttackTeamBanCharList_);
+			AttackTeamBanCharList_.Add(p1.AttackTeamBanCharList_);
 		}
 		if (DefendTeamBanCharList_ == CommonFields.DefaultInts)
 		{
 			DefendTeamBanCharList_ = CommonFields.TempInts;
-			DefendTeamBanCharList_.Add(_1.DefendTeamBanCharList_);
+			DefendTeamBanCharList_.Add(p1.DefendTeamBanCharList_);
 			if (DefendTeamBanCharList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2731,12 +2731,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			DefendTeamBanCharList_.Add(_1.DefendTeamBanCharList_);
+			DefendTeamBanCharList_.Add(p1.DefendTeamBanCharList_);
 		}
 		if (CharActorSetups_ == CommonFields.DefaultBattleSceneActorSetupInfos)
 		{
 			CharActorSetups_ = CommonFields.TempBattleSceneActorSetupInfos;
-			CharActorSetups_.Add(_1.CharActorSetups_);
+			CharActorSetups_.Add(p1.CharActorSetups_);
 			if (CharActorSetups_.Count != 0)
 			{
 				CommonFields.TempBattleSceneActorSetupInfos = new RepeatedField<BattleSceneActorSetupInfo>();
@@ -2748,12 +2748,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			CharActorSetups_.Add(_1.CharActorSetups_);
+			CharActorSetups_.Add(p1.CharActorSetups_);
 		}
 		if (FaciliteActorSetups_ == CommonFields.DefaultBattleSceneFaciliteActorSetupInfos)
 		{
 			FaciliteActorSetups_ = CommonFields.TempBattleSceneFaciliteActorSetupInfos;
-			FaciliteActorSetups_.Add(_1.FaciliteActorSetups_);
+			FaciliteActorSetups_.Add(p1.FaciliteActorSetups_);
 			if (FaciliteActorSetups_.Count != 0)
 			{
 				CommonFields.TempBattleSceneFaciliteActorSetupInfos = new RepeatedField<BattleSceneFaciliteActorSetupInfo>();
@@ -2765,12 +2765,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			FaciliteActorSetups_.Add(_1.FaciliteActorSetups_);
+			FaciliteActorSetups_.Add(p1.FaciliteActorSetups_);
 		}
 		if (GridBuffSetups_ == CommonFields.DefaultBattleSceneGridBuffSetupInfos)
 		{
 			GridBuffSetups_ = CommonFields.TempBattleSceneGridBuffSetupInfos;
-			GridBuffSetups_.Add(_1.GridBuffSetups_);
+			GridBuffSetups_.Add(p1.GridBuffSetups_);
 			if (GridBuffSetups_.Count != 0)
 			{
 				CommonFields.TempBattleSceneGridBuffSetupInfos = new RepeatedField<BattleSceneGridBuffSetupInfo>();
@@ -2782,12 +2782,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			GridBuffSetups_.Add(_1.GridBuffSetups_);
+			GridBuffSetups_.Add(p1.GridBuffSetups_);
 		}
 		if (SceneObjectList_ == CommonFields.DefaultBattleSceneObjectInfos)
 		{
 			SceneObjectList_ = CommonFields.TempBattleSceneObjectInfos;
-			SceneObjectList_.Add(_1.SceneObjectList_);
+			SceneObjectList_.Add(p1.SceneObjectList_);
 			if (SceneObjectList_.Count != 0)
 			{
 				CommonFields.TempBattleSceneObjectInfos = new RepeatedField<BattleSceneObjectInfo>();
@@ -2799,12 +2799,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			SceneObjectList_.Add(_1.SceneObjectList_);
+			SceneObjectList_.Add(p1.SceneObjectList_);
 		}
 		if (RefreshGroup_ == CommonFields.DefaultInts)
 		{
 			RefreshGroup_ = CommonFields.TempInts;
-			RefreshGroup_.Add(_1.RefreshGroup_);
+			RefreshGroup_.Add(p1.RefreshGroup_);
 			if (RefreshGroup_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2816,12 +2816,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			RefreshGroup_.Add(_1.RefreshGroup_);
+			RefreshGroup_.Add(p1.RefreshGroup_);
 		}
 		if (TriggerActorSetups_ == CommonFields.DefaultBattleSceneTriggerActorSetupInfos)
 		{
 			TriggerActorSetups_ = CommonFields.TempBattleSceneTriggerActorSetupInfos;
-			TriggerActorSetups_.Add(_1.TriggerActorSetups_);
+			TriggerActorSetups_.Add(p1.TriggerActorSetups_);
 			if (TriggerActorSetups_.Count != 0)
 			{
 				CommonFields.TempBattleSceneTriggerActorSetupInfos = new RepeatedField<BattleSceneTriggerActorSetupInfo>();
@@ -2833,12 +2833,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			TriggerActorSetups_.Add(_1.TriggerActorSetups_);
+			TriggerActorSetups_.Add(p1.TriggerActorSetups_);
 		}
 		if (TeamAIInfo_ == CommonFields.DefaultTeamAIInfos)
 		{
 			TeamAIInfo_ = CommonFields.TempTeamAIInfos;
-			TeamAIInfo_.Add(_1.TeamAIInfo_);
+			TeamAIInfo_.Add(p1.TeamAIInfo_);
 			if (TeamAIInfo_.Count != 0)
 			{
 				CommonFields.TempTeamAIInfos = new RepeatedField<TeamAIInfo>();
@@ -2850,12 +2850,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			TeamAIInfo_.Add(_1.TeamAIInfo_);
+			TeamAIInfo_.Add(p1.TeamAIInfo_);
 		}
 		if (ChangeTeamIdByPositions_ == CommonFields.DefaultChangeTeamIdByPositionInfos)
 		{
 			ChangeTeamIdByPositions_ = CommonFields.TempChangeTeamIdByPositionInfos;
-			ChangeTeamIdByPositions_.Add(_1.ChangeTeamIdByPositions_);
+			ChangeTeamIdByPositions_.Add(p1.ChangeTeamIdByPositions_);
 			if (ChangeTeamIdByPositions_.Count != 0)
 			{
 				CommonFields.TempChangeTeamIdByPositionInfos = new RepeatedField<ChangeTeamIdByPositionInfo>();
@@ -2867,28 +2867,28 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			ChangeTeamIdByPositions_.Add(_1.ChangeTeamIdByPositions_);
+			ChangeTeamIdByPositions_.Add(p1.ChangeTeamIdByPositions_);
 		}
-		if (_1.BattleMapId != 0)
+		if (p1.BattleMapId != 0)
 		{
-			BattleMapId = _1.BattleMapId;
+			BattleMapId = p1.BattleMapId;
 		}
-		if (_1.BattleMapZoneIds != 0)
+		if (p1.BattleMapZoneIds != 0)
 		{
-			BattleMapZoneIds = _1.BattleMapZoneIds;
+			BattleMapZoneIds = p1.BattleMapZoneIds;
 		}
-		if (_1.DefaultNpcLevel != 0)
+		if (p1.DefaultNpcLevel != 0)
 		{
-			DefaultNpcLevel = _1.DefaultNpcLevel;
+			DefaultNpcLevel = p1.DefaultNpcLevel;
 		}
-		if (_1.BattleMapResPath.Length != 0)
+		if (p1.BattleMapResPath.Length != 0)
 		{
-			BattleMapResPath = _1.BattleMapResPath;
+			BattleMapResPath = p1.BattleMapResPath;
 		}
 		if (BattleEventTriggerInfos_ == CommonFields.DefaultInts)
 		{
 			BattleEventTriggerInfos_ = CommonFields.TempInts;
-			BattleEventTriggerInfos_.Add(_1.BattleEventTriggerInfos_);
+			BattleEventTriggerInfos_.Add(p1.BattleEventTriggerInfos_);
 			if (BattleEventTriggerInfos_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2900,12 +2900,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			BattleEventTriggerInfos_.Add(_1.BattleEventTriggerInfos_);
+			BattleEventTriggerInfos_.Add(p1.BattleEventTriggerInfos_);
 		}
 		if (BattleAchievementIds_ == CommonFields.DefaultInts)
 		{
 			BattleAchievementIds_ = CommonFields.TempInts;
-			BattleAchievementIds_.Add(_1.BattleAchievementIds_);
+			BattleAchievementIds_.Add(p1.BattleAchievementIds_);
 			if (BattleAchievementIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2917,12 +2917,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			BattleAchievementIds_.Add(_1.BattleAchievementIds_);
+			BattleAchievementIds_.Add(p1.BattleAchievementIds_);
 		}
 		if (BattleTreasureBoxIds_ == CommonFields.DefaultInts)
 		{
 			BattleTreasureBoxIds_ = CommonFields.TempInts;
-			BattleTreasureBoxIds_.Add(_1.BattleTreasureBoxIds_);
+			BattleTreasureBoxIds_.Add(p1.BattleTreasureBoxIds_);
 			if (BattleTreasureBoxIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2934,44 +2934,44 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			BattleTreasureBoxIds_.Add(_1.BattleTreasureBoxIds_);
+			BattleTreasureBoxIds_.Add(p1.BattleTreasureBoxIds_);
 		}
-		if (_1.IsNeedStarStat)
+		if (p1.IsNeedStarStat)
 		{
-			IsNeedStarStat = _1.IsNeedStarStat;
+			IsNeedStarStat = p1.IsNeedStarStat;
 		}
-		if (_1.StarTurnMax != 0)
+		if (p1.StarTurnMax != 0)
 		{
-			StarTurnMax = _1.StarTurnMax;
+			StarTurnMax = p1.StarTurnMax;
 		}
-		if (_1.StarDeadMax != 0)
+		if (p1.StarDeadMax != 0)
 		{
-			StarDeadMax = _1.StarDeadMax;
+			StarDeadMax = p1.StarDeadMax;
 		}
-		if (_1.PreBattleSceneId != 0)
+		if (p1.PreBattleSceneId != 0)
 		{
-			PreBattleSceneId = _1.PreBattleSceneId;
+			PreBattleSceneId = p1.PreBattleSceneId;
 		}
-		if (_1.PostBattleSceneId != 0)
+		if (p1.PostBattleSceneId != 0)
 		{
-			PostBattleSceneId = _1.PostBattleSceneId;
+			PostBattleSceneId = p1.PostBattleSceneId;
 		}
-		if (_1.SceneActionGroupId != 0)
+		if (p1.SceneActionGroupId != 0)
 		{
-			SceneActionGroupId = _1.SceneActionGroupId;
+			SceneActionGroupId = p1.SceneActionGroupId;
 		}
-		if (_1.IsCanSkipSceneAction)
+		if (p1.IsCanSkipSceneAction)
 		{
-			IsCanSkipSceneAction = _1.IsCanSkipSceneAction;
+			IsCanSkipSceneAction = p1.IsCanSkipSceneAction;
 		}
-		if (_1.SkipMessageID != 0)
+		if (p1.SkipMessageID != 0)
 		{
-			SkipMessageID = _1.SkipMessageID;
+			SkipMessageID = p1.SkipMessageID;
 		}
 		if (CameraVisions_ == CommonFields.DefaultInts)
 		{
 			CameraVisions_ = CommonFields.TempInts;
-			CameraVisions_.Add(_1.CameraVisions_);
+			CameraVisions_.Add(p1.CameraVisions_);
 			if (CameraVisions_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2983,12 +2983,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			CameraVisions_.Add(_1.CameraVisions_);
+			CameraVisions_.Add(p1.CameraVisions_);
 		}
 		if (CameraDefaultPosition_ == CommonFields.DefaultInts)
 		{
 			CameraDefaultPosition_ = CommonFields.TempInts;
-			CameraDefaultPosition_.Add(_1.CameraDefaultPosition_);
+			CameraDefaultPosition_.Add(p1.CameraDefaultPosition_);
 			if (CameraDefaultPosition_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3000,52 +3000,52 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			CameraDefaultPosition_.Add(_1.CameraDefaultPosition_);
+			CameraDefaultPosition_.Add(p1.CameraDefaultPosition_);
 		}
-		if (_1.IsSkipInit)
+		if (p1.IsSkipInit)
 		{
-			IsSkipInit = _1.IsSkipInit;
+			IsSkipInit = p1.IsSkipInit;
 		}
-		if (_1.IsSkipBattle)
+		if (p1.IsSkipBattle)
 		{
-			IsSkipBattle = _1.IsSkipBattle;
+			IsSkipBattle = p1.IsSkipBattle;
 		}
-		if (_1.IsHideAutoBattle)
+		if (p1.IsHideAutoBattle)
 		{
-			IsHideAutoBattle = _1.IsHideAutoBattle;
+			IsHideAutoBattle = p1.IsHideAutoBattle;
 		}
-		if (_1.SceneEclipse != 0)
+		if (p1.SceneEclipse != 0)
 		{
-			SceneEclipse = _1.SceneEclipse;
+			SceneEclipse = p1.SceneEclipse;
 		}
-		if (_1.AttackTeamBGM.Length != 0)
+		if (p1.AttackTeamBGM.Length != 0)
 		{
-			AttackTeamBGM = _1.AttackTeamBGM;
+			AttackTeamBGM = p1.AttackTeamBGM;
 		}
-		if (_1.DefendTeamBGM.Length != 0)
+		if (p1.DefendTeamBGM.Length != 0)
 		{
-			DefendTeamBGM = _1.DefendTeamBGM;
+			DefendTeamBGM = p1.DefendTeamBGM;
 		}
-		if (_1.FormationBGM.Length != 0)
+		if (p1.FormationBGM.Length != 0)
 		{
-			FormationBGM = _1.FormationBGM;
+			FormationBGM = p1.FormationBGM;
 		}
-		if (_1.MinMap.Length != 0)
+		if (p1.MinMap.Length != 0)
 		{
-			MinMap = _1.MinMap;
+			MinMap = p1.MinMap;
 		}
-		if (_1.SkipSettlement)
+		if (p1.SkipSettlement)
 		{
-			SkipSettlement = _1.SkipSettlement;
+			SkipSettlement = p1.SkipSettlement;
 		}
-		if (_1.CanAutoContinue)
+		if (p1.CanAutoContinue)
 		{
-			CanAutoContinue = _1.CanAutoContinue;
+			CanAutoContinue = p1.CanAutoContinue;
 		}
 		if (CustomLoadingUI_ == CommonFields.DefaultInts)
 		{
 			CustomLoadingUI_ = CommonFields.TempInts;
-			CustomLoadingUI_.Add(_1.CustomLoadingUI_);
+			CustomLoadingUI_.Add(p1.CustomLoadingUI_);
 			if (CustomLoadingUI_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3057,16 +3057,16 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			CustomLoadingUI_.Add(_1.CustomLoadingUI_);
+			CustomLoadingUI_.Add(p1.CustomLoadingUI_);
 		}
-		if (_1.HasPveWarFog)
+		if (p1.HasPveWarFog)
 		{
-			HasPveWarFog = _1.HasPveWarFog;
+			HasPveWarFog = p1.HasPveWarFog;
 		}
 		if (PveWarFogConfig_ == CommonFields.DefaultInts)
 		{
 			PveWarFogConfig_ = CommonFields.TempInts;
-			PveWarFogConfig_.Add(_1.PveWarFogConfig_);
+			PveWarFogConfig_.Add(p1.PveWarFogConfig_);
 			if (PveWarFogConfig_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3078,12 +3078,12 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			PveWarFogConfig_.Add(_1.PveWarFogConfig_);
+			PveWarFogConfig_.Add(p1.PveWarFogConfig_);
 		}
 		if (OnlyForwardBackward_ == CommonFields.DefaultInts)
 		{
 			OnlyForwardBackward_ = CommonFields.TempInts;
-			OnlyForwardBackward_.Add(_1.OnlyForwardBackward_);
+			OnlyForwardBackward_.Add(p1.OnlyForwardBackward_);
 			if (OnlyForwardBackward_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3095,20 +3095,20 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			OnlyForwardBackward_.Add(_1.OnlyForwardBackward_);
+			OnlyForwardBackward_.Add(p1.OnlyForwardBackward_);
 		}
-		if (_1.CrushingBlowFlag)
+		if (p1.CrushingBlowFlag)
 		{
-			CrushingBlowFlag = _1.CrushingBlowFlag;
+			CrushingBlowFlag = p1.CrushingBlowFlag;
 		}
-		if (_1.IsOpenNpcStatistics)
+		if (p1.IsOpenNpcStatistics)
 		{
-			IsOpenNpcStatistics = _1.IsOpenNpcStatistics;
+			IsOpenNpcStatistics = p1.IsOpenNpcStatistics;
 		}
 		if (BattleStatCondIds_ == CommonFields.DefaultInts)
 		{
 			BattleStatCondIds_ = CommonFields.TempInts;
-			BattleStatCondIds_.Add(_1.BattleStatCondIds_);
+			BattleStatCondIds_.Add(p1.BattleStatCondIds_);
 			if (BattleStatCondIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3120,40 +3120,40 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			BattleStatCondIds_.Add(_1.BattleStatCondIds_);
+			BattleStatCondIds_.Add(p1.BattleStatCondIds_);
 		}
-		if (_1.IsOpenNoviceBuff)
+		if (p1.IsOpenNoviceBuff)
 		{
-			IsOpenNoviceBuff = _1.IsOpenNoviceBuff;
+			IsOpenNoviceBuff = p1.IsOpenNoviceBuff;
 		}
-		if (_1.IsFaBaoSkillOpen)
+		if (p1.IsFaBaoSkillOpen)
 		{
-			IsFaBaoSkillOpen = _1.IsFaBaoSkillOpen;
+			IsFaBaoSkillOpen = p1.IsFaBaoSkillOpen;
 		}
-		if (_1.FaBaoEnergyRecoverCount != 0)
+		if (p1.FaBaoEnergyRecoverCount != 0)
 		{
-			FaBaoEnergyRecoverCount = _1.FaBaoEnergyRecoverCount;
+			FaBaoEnergyRecoverCount = p1.FaBaoEnergyRecoverCount;
 		}
-		if (_1.IsHuanShouOpen)
+		if (p1.IsHuanShouOpen)
 		{
-			IsHuanShouOpen = _1.IsHuanShouOpen;
+			IsHuanShouOpen = p1.IsHuanShouOpen;
 		}
-		if (_1.AutoBattleType != BattleAutoPlayType.BattleAutoPlayType_Normal)
+		if (p1.AutoBattleType != BattleAutoPlayType.BattleAutoPlayType_Normal)
 		{
-			AutoBattleType = _1.AutoBattleType;
+			AutoBattleType = p1.AutoBattleType;
 		}
-		if (_1.CombatSpeedLimit != 0)
+		if (p1.CombatSpeedLimit != 0)
 		{
-			CombatSpeedLimit = _1.CombatSpeedLimit;
+			CombatSpeedLimit = p1.CombatSpeedLimit;
 		}
-		if (_1.CombatAniModeLimit != 0)
+		if (p1.CombatAniModeLimit != 0)
 		{
-			CombatAniModeLimit = _1.CombatAniModeLimit;
+			CombatAniModeLimit = p1.CombatAniModeLimit;
 		}
 		if (Maps_ == CommonFields.DefaultInts)
 		{
 			Maps_ = CommonFields.TempInts;
-			Maps_.Add(_1.Maps_);
+			Maps_.Add(p1.Maps_);
 			if (Maps_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3165,66 +3165,66 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 		else
 		{
-			Maps_.Add(_1.Maps_);
+			Maps_.Add(p1.Maps_);
 		}
-		if (_1.PostProcessIndex != 0)
+		if (p1.PostProcessIndex != 0)
 		{
-			PostProcessIndex = _1.PostProcessIndex;
+			PostProcessIndex = p1.PostProcessIndex;
 		}
-		if (_1.BigBloodBossId != 0)
+		if (p1.BigBloodBossId != 0)
 		{
-			BigBloodBossId = _1.BigBloodBossId;
+			BigBloodBossId = p1.BigBloodBossId;
 		}
-		if (_1.SceneNameStrKey.Length != 0)
+		if (p1.SceneNameStrKey.Length != 0)
 		{
-			SceneNameStrKey = _1.SceneNameStrKey;
+			SceneNameStrKey = p1.SceneNameStrKey;
 		}
-		if (_1.AttackWinDescStrKey.Length != 0)
+		if (p1.AttackWinDescStrKey.Length != 0)
 		{
-			AttackWinDescStrKey = _1.AttackWinDescStrKey;
+			AttackWinDescStrKey = p1.AttackWinDescStrKey;
 		}
-		if (_1.DefendLoseDescStrKey.Length != 0)
+		if (p1.DefendLoseDescStrKey.Length != 0)
 		{
-			DefendLoseDescStrKey = _1.DefendLoseDescStrKey;
+			DefendLoseDescStrKey = p1.DefendLoseDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				Strategy = _1.ReadInt32();
+				Strategy = p1.ReadInt32();
 				break;
 			case 40u:
-				BattleRule_ = (BattleRuleType)_1.ReadEnum();
+				BattleRule_ = (BattleRuleType)p1.ReadEnum();
 				break;
 			case 48u:
-				TeamActionPriority = _1.ReadInt32();
+				TeamActionPriority = p1.ReadInt32();
 				break;
 			case 56u:
-				TurnMax = _1.ReadInt32();
+				TurnMax = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (AttackFormationCondIds_ == CommonFields.DefaultInts)
 				{
 					AttackFormationCondIds_ = CommonFields.TempInts;
-					AttackFormationCondIds_.AddEntriesFrom(_1, _repeated_AttackFormationCondIds_codec);
+					AttackFormationCondIds_.AddEntriesFrom(p1, _repeated_AttackFormationCondIds_codec);
 					if (AttackFormationCondIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3236,7 +3236,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					AttackFormationCondIds_.AddEntriesFrom(_1, _repeated_AttackFormationCondIds_codec);
+					AttackFormationCondIds_.AddEntriesFrom(p1, _repeated_AttackFormationCondIds_codec);
 				}
 				break;
 			case 72u:
@@ -3244,7 +3244,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				if (DefendFormationCondIds_ == CommonFields.DefaultInts)
 				{
 					DefendFormationCondIds_ = CommonFields.TempInts;
-					DefendFormationCondIds_.AddEntriesFrom(_1, _repeated_DefendFormationCondIds_codec);
+					DefendFormationCondIds_.AddEntriesFrom(p1, _repeated_DefendFormationCondIds_codec);
 					if (DefendFormationCondIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3256,7 +3256,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					DefendFormationCondIds_.AddEntriesFrom(_1, _repeated_DefendFormationCondIds_codec);
+					DefendFormationCondIds_.AddEntriesFrom(p1, _repeated_DefendFormationCondIds_codec);
 				}
 				break;
 			case 80u:
@@ -3264,7 +3264,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				if (AttackWinCondGroupIds_ == CommonFields.DefaultInts)
 				{
 					AttackWinCondGroupIds_ = CommonFields.TempInts;
-					AttackWinCondGroupIds_.AddEntriesFrom(_1, _repeated_AttackWinCondGroupIds_codec);
+					AttackWinCondGroupIds_.AddEntriesFrom(p1, _repeated_AttackWinCondGroupIds_codec);
 					if (AttackWinCondGroupIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3276,7 +3276,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					AttackWinCondGroupIds_.AddEntriesFrom(_1, _repeated_AttackWinCondGroupIds_codec);
+					AttackWinCondGroupIds_.AddEntriesFrom(p1, _repeated_AttackWinCondGroupIds_codec);
 				}
 				break;
 			case 88u:
@@ -3284,7 +3284,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				if (DefendWinCondGroupIds_ == CommonFields.DefaultInts)
 				{
 					DefendWinCondGroupIds_ = CommonFields.TempInts;
-					DefendWinCondGroupIds_.AddEntriesFrom(_1, _repeated_DefendWinCondGroupIds_codec);
+					DefendWinCondGroupIds_.AddEntriesFrom(p1, _repeated_DefendWinCondGroupIds_codec);
 					if (DefendWinCondGroupIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3296,38 +3296,38 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					DefendWinCondGroupIds_.AddEntriesFrom(_1, _repeated_DefendWinCondGroupIds_codec);
+					DefendWinCondGroupIds_.AddEntriesFrom(p1, _repeated_DefendWinCondGroupIds_codec);
 				}
 				break;
 			case 96u:
-				AttackStaticActorPoolId = _1.ReadInt32();
+				AttackStaticActorPoolId = p1.ReadInt32();
 				break;
 			case 104u:
-				DefendStaticActorPoolId = _1.ReadInt32();
+				DefendStaticActorPoolId = p1.ReadInt32();
 				break;
 			case 112u:
-				AttackBatteAssistId = _1.ReadInt32();
+				AttackBatteAssistId = p1.ReadInt32();
 				break;
 			case 120u:
-				DefendBatteAssistId = _1.ReadInt32();
+				DefendBatteAssistId = p1.ReadInt32();
 				break;
 			case 128u:
-				AttackTeamFormationMin = _1.ReadInt32();
+				AttackTeamFormationMin = p1.ReadInt32();
 				break;
 			case 136u:
-				AttackTeamFormationMax = _1.ReadInt32();
+				AttackTeamFormationMax = p1.ReadInt32();
 				break;
 			case 144u:
-				DefendTeamFormationMin = _1.ReadInt32();
+				DefendTeamFormationMin = p1.ReadInt32();
 				break;
 			case 152u:
-				DefendTeamFormationMax = _1.ReadInt32();
+				DefendTeamFormationMax = p1.ReadInt32();
 				break;
 			case 162u:
 				if (AttackTeamFormationGrids_ == CommonFields.DefaultConfActorPoses)
 				{
 					AttackTeamFormationGrids_ = CommonFields.TempConfActorPoses;
-					AttackTeamFormationGrids_.AddEntriesFrom(_1, _repeated_AttackTeamFormationGrids_codec);
+					AttackTeamFormationGrids_.AddEntriesFrom(p1, _repeated_AttackTeamFormationGrids_codec);
 					if (AttackTeamFormationGrids_.Count != 0)
 					{
 						CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -3339,14 +3339,14 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					AttackTeamFormationGrids_.AddEntriesFrom(_1, _repeated_AttackTeamFormationGrids_codec);
+					AttackTeamFormationGrids_.AddEntriesFrom(p1, _repeated_AttackTeamFormationGrids_codec);
 				}
 				break;
 			case 170u:
 				if (DefendTeamFormationGrids_ == CommonFields.DefaultConfActorPoses)
 				{
 					DefendTeamFormationGrids_ = CommonFields.TempConfActorPoses;
-					DefendTeamFormationGrids_.AddEntriesFrom(_1, _repeated_DefendTeamFormationGrids_codec);
+					DefendTeamFormationGrids_.AddEntriesFrom(p1, _repeated_DefendTeamFormationGrids_codec);
 					if (DefendTeamFormationGrids_.Count != 0)
 					{
 						CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -3358,7 +3358,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					DefendTeamFormationGrids_.AddEntriesFrom(_1, _repeated_DefendTeamFormationGrids_codec);
+					DefendTeamFormationGrids_.AddEntriesFrom(p1, _repeated_DefendTeamFormationGrids_codec);
 				}
 				break;
 			case 176u:
@@ -3366,7 +3366,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				if (AttackTeamBanCharList_ == CommonFields.DefaultInts)
 				{
 					AttackTeamBanCharList_ = CommonFields.TempInts;
-					AttackTeamBanCharList_.AddEntriesFrom(_1, _repeated_AttackTeamBanCharList_codec);
+					AttackTeamBanCharList_.AddEntriesFrom(p1, _repeated_AttackTeamBanCharList_codec);
 					if (AttackTeamBanCharList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3378,7 +3378,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					AttackTeamBanCharList_.AddEntriesFrom(_1, _repeated_AttackTeamBanCharList_codec);
+					AttackTeamBanCharList_.AddEntriesFrom(p1, _repeated_AttackTeamBanCharList_codec);
 				}
 				break;
 			case 184u:
@@ -3386,7 +3386,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				if (DefendTeamBanCharList_ == CommonFields.DefaultInts)
 				{
 					DefendTeamBanCharList_ = CommonFields.TempInts;
-					DefendTeamBanCharList_.AddEntriesFrom(_1, _repeated_DefendTeamBanCharList_codec);
+					DefendTeamBanCharList_.AddEntriesFrom(p1, _repeated_DefendTeamBanCharList_codec);
 					if (DefendTeamBanCharList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3398,14 +3398,14 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					DefendTeamBanCharList_.AddEntriesFrom(_1, _repeated_DefendTeamBanCharList_codec);
+					DefendTeamBanCharList_.AddEntriesFrom(p1, _repeated_DefendTeamBanCharList_codec);
 				}
 				break;
 			case 194u:
 				if (CharActorSetups_ == CommonFields.DefaultBattleSceneActorSetupInfos)
 				{
 					CharActorSetups_ = CommonFields.TempBattleSceneActorSetupInfos;
-					CharActorSetups_.AddEntriesFrom(_1, _repeated_CharActorSetups_codec);
+					CharActorSetups_.AddEntriesFrom(p1, _repeated_CharActorSetups_codec);
 					if (CharActorSetups_.Count != 0)
 					{
 						CommonFields.TempBattleSceneActorSetupInfos = new RepeatedField<BattleSceneActorSetupInfo>();
@@ -3417,14 +3417,14 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					CharActorSetups_.AddEntriesFrom(_1, _repeated_CharActorSetups_codec);
+					CharActorSetups_.AddEntriesFrom(p1, _repeated_CharActorSetups_codec);
 				}
 				break;
 			case 202u:
 				if (FaciliteActorSetups_ == CommonFields.DefaultBattleSceneFaciliteActorSetupInfos)
 				{
 					FaciliteActorSetups_ = CommonFields.TempBattleSceneFaciliteActorSetupInfos;
-					FaciliteActorSetups_.AddEntriesFrom(_1, _repeated_FaciliteActorSetups_codec);
+					FaciliteActorSetups_.AddEntriesFrom(p1, _repeated_FaciliteActorSetups_codec);
 					if (FaciliteActorSetups_.Count != 0)
 					{
 						CommonFields.TempBattleSceneFaciliteActorSetupInfos = new RepeatedField<BattleSceneFaciliteActorSetupInfo>();
@@ -3436,14 +3436,14 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					FaciliteActorSetups_.AddEntriesFrom(_1, _repeated_FaciliteActorSetups_codec);
+					FaciliteActorSetups_.AddEntriesFrom(p1, _repeated_FaciliteActorSetups_codec);
 				}
 				break;
 			case 210u:
 				if (GridBuffSetups_ == CommonFields.DefaultBattleSceneGridBuffSetupInfos)
 				{
 					GridBuffSetups_ = CommonFields.TempBattleSceneGridBuffSetupInfos;
-					GridBuffSetups_.AddEntriesFrom(_1, _repeated_GridBuffSetups_codec);
+					GridBuffSetups_.AddEntriesFrom(p1, _repeated_GridBuffSetups_codec);
 					if (GridBuffSetups_.Count != 0)
 					{
 						CommonFields.TempBattleSceneGridBuffSetupInfos = new RepeatedField<BattleSceneGridBuffSetupInfo>();
@@ -3455,14 +3455,14 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					GridBuffSetups_.AddEntriesFrom(_1, _repeated_GridBuffSetups_codec);
+					GridBuffSetups_.AddEntriesFrom(p1, _repeated_GridBuffSetups_codec);
 				}
 				break;
 			case 218u:
 				if (SceneObjectList_ == CommonFields.DefaultBattleSceneObjectInfos)
 				{
 					SceneObjectList_ = CommonFields.TempBattleSceneObjectInfos;
-					SceneObjectList_.AddEntriesFrom(_1, _repeated_SceneObjectList_codec);
+					SceneObjectList_.AddEntriesFrom(p1, _repeated_SceneObjectList_codec);
 					if (SceneObjectList_.Count != 0)
 					{
 						CommonFields.TempBattleSceneObjectInfos = new RepeatedField<BattleSceneObjectInfo>();
@@ -3474,7 +3474,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					SceneObjectList_.AddEntriesFrom(_1, _repeated_SceneObjectList_codec);
+					SceneObjectList_.AddEntriesFrom(p1, _repeated_SceneObjectList_codec);
 				}
 				break;
 			case 224u:
@@ -3482,7 +3482,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				if (RefreshGroup_ == CommonFields.DefaultInts)
 				{
 					RefreshGroup_ = CommonFields.TempInts;
-					RefreshGroup_.AddEntriesFrom(_1, _repeated_RefreshGroup_codec);
+					RefreshGroup_.AddEntriesFrom(p1, _repeated_RefreshGroup_codec);
 					if (RefreshGroup_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3494,14 +3494,14 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					RefreshGroup_.AddEntriesFrom(_1, _repeated_RefreshGroup_codec);
+					RefreshGroup_.AddEntriesFrom(p1, _repeated_RefreshGroup_codec);
 				}
 				break;
 			case 234u:
 				if (TriggerActorSetups_ == CommonFields.DefaultBattleSceneTriggerActorSetupInfos)
 				{
 					TriggerActorSetups_ = CommonFields.TempBattleSceneTriggerActorSetupInfos;
-					TriggerActorSetups_.AddEntriesFrom(_1, _repeated_TriggerActorSetups_codec);
+					TriggerActorSetups_.AddEntriesFrom(p1, _repeated_TriggerActorSetups_codec);
 					if (TriggerActorSetups_.Count != 0)
 					{
 						CommonFields.TempBattleSceneTriggerActorSetupInfos = new RepeatedField<BattleSceneTriggerActorSetupInfo>();
@@ -3513,14 +3513,14 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					TriggerActorSetups_.AddEntriesFrom(_1, _repeated_TriggerActorSetups_codec);
+					TriggerActorSetups_.AddEntriesFrom(p1, _repeated_TriggerActorSetups_codec);
 				}
 				break;
 			case 242u:
 				if (TeamAIInfo_ == CommonFields.DefaultTeamAIInfos)
 				{
 					TeamAIInfo_ = CommonFields.TempTeamAIInfos;
-					TeamAIInfo_.AddEntriesFrom(_1, _repeated_TeamAIInfo_codec);
+					TeamAIInfo_.AddEntriesFrom(p1, _repeated_TeamAIInfo_codec);
 					if (TeamAIInfo_.Count != 0)
 					{
 						CommonFields.TempTeamAIInfos = new RepeatedField<TeamAIInfo>();
@@ -3532,14 +3532,14 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					TeamAIInfo_.AddEntriesFrom(_1, _repeated_TeamAIInfo_codec);
+					TeamAIInfo_.AddEntriesFrom(p1, _repeated_TeamAIInfo_codec);
 				}
 				break;
 			case 250u:
 				if (ChangeTeamIdByPositions_ == CommonFields.DefaultChangeTeamIdByPositionInfos)
 				{
 					ChangeTeamIdByPositions_ = CommonFields.TempChangeTeamIdByPositionInfos;
-					ChangeTeamIdByPositions_.AddEntriesFrom(_1, _repeated_ChangeTeamIdByPositions_codec);
+					ChangeTeamIdByPositions_.AddEntriesFrom(p1, _repeated_ChangeTeamIdByPositions_codec);
 					if (ChangeTeamIdByPositions_.Count != 0)
 					{
 						CommonFields.TempChangeTeamIdByPositionInfos = new RepeatedField<ChangeTeamIdByPositionInfo>();
@@ -3551,27 +3551,27 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					ChangeTeamIdByPositions_.AddEntriesFrom(_1, _repeated_ChangeTeamIdByPositions_codec);
+					ChangeTeamIdByPositions_.AddEntriesFrom(p1, _repeated_ChangeTeamIdByPositions_codec);
 				}
 				break;
 			case 256u:
-				BattleMapId = _1.ReadInt32();
+				BattleMapId = p1.ReadInt32();
 				break;
 			case 264u:
-				BattleMapZoneIds = _1.ReadInt32();
+				BattleMapZoneIds = p1.ReadInt32();
 				break;
 			case 272u:
-				DefaultNpcLevel = _1.ReadInt32();
+				DefaultNpcLevel = p1.ReadInt32();
 				break;
 			case 282u:
-				BattleMapResPath = string.Intern(_1.ReadString());
+				BattleMapResPath = string.Intern(p1.ReadString());
 				break;
 			case 288u:
 			case 290u:
 				if (BattleEventTriggerInfos_ == CommonFields.DefaultInts)
 				{
 					BattleEventTriggerInfos_ = CommonFields.TempInts;
-					BattleEventTriggerInfos_.AddEntriesFrom(_1, _repeated_BattleEventTriggerInfos_codec);
+					BattleEventTriggerInfos_.AddEntriesFrom(p1, _repeated_BattleEventTriggerInfos_codec);
 					if (BattleEventTriggerInfos_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3583,7 +3583,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					BattleEventTriggerInfos_.AddEntriesFrom(_1, _repeated_BattleEventTriggerInfos_codec);
+					BattleEventTriggerInfos_.AddEntriesFrom(p1, _repeated_BattleEventTriggerInfos_codec);
 				}
 				break;
 			case 296u:
@@ -3591,7 +3591,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				if (BattleAchievementIds_ == CommonFields.DefaultInts)
 				{
 					BattleAchievementIds_ = CommonFields.TempInts;
-					BattleAchievementIds_.AddEntriesFrom(_1, _repeated_BattleAchievementIds_codec);
+					BattleAchievementIds_.AddEntriesFrom(p1, _repeated_BattleAchievementIds_codec);
 					if (BattleAchievementIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3603,7 +3603,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					BattleAchievementIds_.AddEntriesFrom(_1, _repeated_BattleAchievementIds_codec);
+					BattleAchievementIds_.AddEntriesFrom(p1, _repeated_BattleAchievementIds_codec);
 				}
 				break;
 			case 304u:
@@ -3611,7 +3611,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				if (BattleTreasureBoxIds_ == CommonFields.DefaultInts)
 				{
 					BattleTreasureBoxIds_ = CommonFields.TempInts;
-					BattleTreasureBoxIds_.AddEntriesFrom(_1, _repeated_BattleTreasureBoxIds_codec);
+					BattleTreasureBoxIds_.AddEntriesFrom(p1, _repeated_BattleTreasureBoxIds_codec);
 					if (BattleTreasureBoxIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3623,39 +3623,39 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					BattleTreasureBoxIds_.AddEntriesFrom(_1, _repeated_BattleTreasureBoxIds_codec);
+					BattleTreasureBoxIds_.AddEntriesFrom(p1, _repeated_BattleTreasureBoxIds_codec);
 				}
 				break;
 			case 312u:
-				IsNeedStarStat = _1.ReadBool();
+				IsNeedStarStat = p1.ReadBool();
 				break;
 			case 320u:
-				StarTurnMax = _1.ReadInt32();
+				StarTurnMax = p1.ReadInt32();
 				break;
 			case 328u:
-				StarDeadMax = _1.ReadInt32();
+				StarDeadMax = p1.ReadInt32();
 				break;
 			case 336u:
-				PreBattleSceneId = _1.ReadInt32();
+				PreBattleSceneId = p1.ReadInt32();
 				break;
 			case 344u:
-				PostBattleSceneId = _1.ReadInt32();
+				PostBattleSceneId = p1.ReadInt32();
 				break;
 			case 352u:
-				SceneActionGroupId = _1.ReadInt32();
+				SceneActionGroupId = p1.ReadInt32();
 				break;
 			case 360u:
-				IsCanSkipSceneAction = _1.ReadBool();
+				IsCanSkipSceneAction = p1.ReadBool();
 				break;
 			case 368u:
-				SkipMessageID = _1.ReadInt32();
+				SkipMessageID = p1.ReadInt32();
 				break;
 			case 376u:
 			case 378u:
 				if (CameraVisions_ == CommonFields.DefaultInts)
 				{
 					CameraVisions_ = CommonFields.TempInts;
-					CameraVisions_.AddEntriesFrom(_1, _repeated_CameraVisions_codec);
+					CameraVisions_.AddEntriesFrom(p1, _repeated_CameraVisions_codec);
 					if (CameraVisions_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3667,7 +3667,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					CameraVisions_.AddEntriesFrom(_1, _repeated_CameraVisions_codec);
+					CameraVisions_.AddEntriesFrom(p1, _repeated_CameraVisions_codec);
 				}
 				break;
 			case 384u:
@@ -3675,7 +3675,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				if (CameraDefaultPosition_ == CommonFields.DefaultInts)
 				{
 					CameraDefaultPosition_ = CommonFields.TempInts;
-					CameraDefaultPosition_.AddEntriesFrom(_1, _repeated_CameraDefaultPosition_codec);
+					CameraDefaultPosition_.AddEntriesFrom(p1, _repeated_CameraDefaultPosition_codec);
 					if (CameraDefaultPosition_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3687,45 +3687,45 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					CameraDefaultPosition_.AddEntriesFrom(_1, _repeated_CameraDefaultPosition_codec);
+					CameraDefaultPosition_.AddEntriesFrom(p1, _repeated_CameraDefaultPosition_codec);
 				}
 				break;
 			case 392u:
-				IsSkipInit = _1.ReadBool();
+				IsSkipInit = p1.ReadBool();
 				break;
 			case 400u:
-				IsSkipBattle = _1.ReadBool();
+				IsSkipBattle = p1.ReadBool();
 				break;
 			case 408u:
-				IsHideAutoBattle = _1.ReadBool();
+				IsHideAutoBattle = p1.ReadBool();
 				break;
 			case 416u:
-				SceneEclipse = _1.ReadInt32();
+				SceneEclipse = p1.ReadInt32();
 				break;
 			case 426u:
-				AttackTeamBGM = string.Intern(_1.ReadString());
+				AttackTeamBGM = string.Intern(p1.ReadString());
 				break;
 			case 434u:
-				DefendTeamBGM = string.Intern(_1.ReadString());
+				DefendTeamBGM = string.Intern(p1.ReadString());
 				break;
 			case 442u:
-				FormationBGM = string.Intern(_1.ReadString());
+				FormationBGM = string.Intern(p1.ReadString());
 				break;
 			case 450u:
-				MinMap = string.Intern(_1.ReadString());
+				MinMap = string.Intern(p1.ReadString());
 				break;
 			case 456u:
-				SkipSettlement = _1.ReadBool();
+				SkipSettlement = p1.ReadBool();
 				break;
 			case 464u:
-				CanAutoContinue = _1.ReadBool();
+				CanAutoContinue = p1.ReadBool();
 				break;
 			case 472u:
 			case 474u:
 				if (CustomLoadingUI_ == CommonFields.DefaultInts)
 				{
 					CustomLoadingUI_ = CommonFields.TempInts;
-					CustomLoadingUI_.AddEntriesFrom(_1, _repeated_CustomLoadingUI_codec);
+					CustomLoadingUI_.AddEntriesFrom(p1, _repeated_CustomLoadingUI_codec);
 					if (CustomLoadingUI_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3737,18 +3737,18 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					CustomLoadingUI_.AddEntriesFrom(_1, _repeated_CustomLoadingUI_codec);
+					CustomLoadingUI_.AddEntriesFrom(p1, _repeated_CustomLoadingUI_codec);
 				}
 				break;
 			case 480u:
-				HasPveWarFog = _1.ReadBool();
+				HasPveWarFog = p1.ReadBool();
 				break;
 			case 488u:
 			case 490u:
 				if (PveWarFogConfig_ == CommonFields.DefaultInts)
 				{
 					PveWarFogConfig_ = CommonFields.TempInts;
-					PveWarFogConfig_.AddEntriesFrom(_1, _repeated_PveWarFogConfig_codec);
+					PveWarFogConfig_.AddEntriesFrom(p1, _repeated_PveWarFogConfig_codec);
 					if (PveWarFogConfig_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3760,7 +3760,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					PveWarFogConfig_.AddEntriesFrom(_1, _repeated_PveWarFogConfig_codec);
+					PveWarFogConfig_.AddEntriesFrom(p1, _repeated_PveWarFogConfig_codec);
 				}
 				break;
 			case 496u:
@@ -3768,7 +3768,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				if (OnlyForwardBackward_ == CommonFields.DefaultInts)
 				{
 					OnlyForwardBackward_ = CommonFields.TempInts;
-					OnlyForwardBackward_.AddEntriesFrom(_1, _repeated_OnlyForwardBackward_codec);
+					OnlyForwardBackward_.AddEntriesFrom(p1, _repeated_OnlyForwardBackward_codec);
 					if (OnlyForwardBackward_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3780,21 +3780,21 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					OnlyForwardBackward_.AddEntriesFrom(_1, _repeated_OnlyForwardBackward_codec);
+					OnlyForwardBackward_.AddEntriesFrom(p1, _repeated_OnlyForwardBackward_codec);
 				}
 				break;
 			case 504u:
-				CrushingBlowFlag = _1.ReadBool();
+				CrushingBlowFlag = p1.ReadBool();
 				break;
 			case 512u:
-				IsOpenNpcStatistics = _1.ReadBool();
+				IsOpenNpcStatistics = p1.ReadBool();
 				break;
 			case 520u:
 			case 522u:
 				if (BattleStatCondIds_ == CommonFields.DefaultInts)
 				{
 					BattleStatCondIds_ = CommonFields.TempInts;
-					BattleStatCondIds_.AddEntriesFrom(_1, _repeated_BattleStatCondIds_codec);
+					BattleStatCondIds_.AddEntriesFrom(p1, _repeated_BattleStatCondIds_codec);
 					if (BattleStatCondIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3806,36 +3806,36 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					BattleStatCondIds_.AddEntriesFrom(_1, _repeated_BattleStatCondIds_codec);
+					BattleStatCondIds_.AddEntriesFrom(p1, _repeated_BattleStatCondIds_codec);
 				}
 				break;
 			case 528u:
-				IsOpenNoviceBuff = _1.ReadBool();
+				IsOpenNoviceBuff = p1.ReadBool();
 				break;
 			case 536u:
-				IsFaBaoSkillOpen = _1.ReadBool();
+				IsFaBaoSkillOpen = p1.ReadBool();
 				break;
 			case 544u:
-				FaBaoEnergyRecoverCount = _1.ReadInt32();
+				FaBaoEnergyRecoverCount = p1.ReadInt32();
 				break;
 			case 552u:
-				IsHuanShouOpen = _1.ReadBool();
+				IsHuanShouOpen = p1.ReadBool();
 				break;
 			case 560u:
-				AutoBattleType_ = (BattleAutoPlayType)_1.ReadEnum();
+				AutoBattleType_ = (BattleAutoPlayType)p1.ReadEnum();
 				break;
 			case 568u:
-				CombatSpeedLimit = _1.ReadInt32();
+				CombatSpeedLimit = p1.ReadInt32();
 				break;
 			case 576u:
-				CombatAniModeLimit = _1.ReadInt32();
+				CombatAniModeLimit = p1.ReadInt32();
 				break;
 			case 584u:
 			case 586u:
 				if (Maps_ == CommonFields.DefaultInts)
 				{
 					Maps_ = CommonFields.TempInts;
-					Maps_.AddEntriesFrom(_1, _repeated_Maps_codec);
+					Maps_.AddEntriesFrom(p1, _repeated_Maps_codec);
 					if (Maps_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3847,23 +3847,23 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 				}
 				else
 				{
-					Maps_.AddEntriesFrom(_1, _repeated_Maps_codec);
+					Maps_.AddEntriesFrom(p1, _repeated_Maps_codec);
 				}
 				break;
 			case 592u:
-				PostProcessIndex = _1.ReadInt32();
+				PostProcessIndex = p1.ReadInt32();
 				break;
 			case 600u:
-				BigBloodBossId = _1.ReadInt32();
+				BigBloodBossId = p1.ReadInt32();
 				break;
 			case 610u:
-				SceneNameStrKey = string.Intern(_1.ReadString());
+				SceneNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 618u:
-				AttackWinDescStrKey = string.Intern(_1.ReadString());
+				AttackWinDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 626u:
-				DefendLoseDescStrKey = string.Intern(_1.ReadString());
+				DefendLoseDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

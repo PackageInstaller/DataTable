@@ -28,21 +28,21 @@ public sealed class ShowRewardListUIController : UIControllerBase
 
 	public event Action EventOnCloseCb;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateReward(List<ShowRewardListInfo> _1)
+	public void UpdateReward(List<ShowRewardListInfo> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("in ShowRewardUIController, UpdateReward error!");
 		}
 		else
 		{
-			ShowList(_1);
+			ShowList(p1);
 		}
 	}
 
@@ -50,15 +50,15 @@ public sealed class ShowRewardListUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_itemPool.Setup(m_part3, m_content);
-		m_part3.SetActiveSafely(_1: false);
+		m_part3.SetActiveSafely(p2: false);
 	}
 
-	private void ShowList(List<ShowRewardListInfo> _1)
+	private void ShowList(List<ShowRewardListInfo> p1)
 	{
-		foreach (ShowRewardListInfo item in _1)
+		foreach (ShowRewardListInfo item in p1)
 		{
-			bool _2 = false;
-			m_itemPool.Allocate(out _2).UpdateView(item);
+			bool p2 = false;
+			m_itemPool.Allocate(out p2).UpdateView(item);
 		}
 	}
 }

@@ -112,15 +112,15 @@ public sealed class ProMusicGameSongPlayResult : IMessage<ProMusicGameSongPlayRe
 	}
 
 	[DebuggerNonUserCode]
-	public ProMusicGameSongPlayResult(ProMusicGameSongPlayResult _1)
+	public ProMusicGameSongPlayResult(ProMusicGameSongPlayResult p1)
 		: this()
 	{
-		SongConfId_ = _1.SongConfId_;
-		Score_ = _1.Score_;
-		BatterCount_ = _1.BatterCount_;
-		BlowCount_ = _1.BlowCount_;
-		Evaluation_ = _1.Evaluation_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SongConfId_ = p1.SongConfId_;
+		Score_ = p1.Score_;
+		BatterCount_ = p1.BatterCount_;
+		BlowCount_ = p1.BlowCount_;
+		Evaluation_ = p1.Evaluation_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProMusicGameSongPlayResult : IMessage<ProMusicGameSongPlayRe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProMusicGameSongPlayResult);
+		return Equals(p1 as ProMusicGameSongPlayResult);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProMusicGameSongPlayResult _1)
+	public bool Equals(ProMusicGameSongPlayResult p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SongConfId != _1.SongConfId)
+		if (SongConfId != p1.SongConfId)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (BatterCount != _1.BatterCount)
+		if (BatterCount != p1.BatterCount)
 		{
 			return false;
 		}
-		if (BlowCount != _1.BlowCount)
+		if (BlowCount != p1.BlowCount)
 		{
 			return false;
 		}
-		if (Evaluation != _1.Evaluation)
+		if (Evaluation != p1.Evaluation)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProMusicGameSongPlayResult : IMessage<ProMusicGameSongPlayRe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SongConfId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SongConfId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SongConfId);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Score);
 		}
 		if (BatterCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BatterCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BatterCount);
 		}
 		if (BlowCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BlowCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BlowCount);
 		}
 		if (Evaluation != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Evaluation);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Evaluation);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ProMusicGameSongPlayResult : IMessage<ProMusicGameSongPlayRe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProMusicGameSongPlayResult _1)
+	public void MergeFrom(ProMusicGameSongPlayResult p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SongConfId != 0)
+			if (p1.SongConfId != 0)
 			{
-				SongConfId = _1.SongConfId;
+				SongConfId = p1.SongConfId;
 			}
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			if (_1.BatterCount != 0)
+			if (p1.BatterCount != 0)
 			{
-				BatterCount = _1.BatterCount;
+				BatterCount = p1.BatterCount;
 			}
-			if (_1.BlowCount != 0)
+			if (p1.BlowCount != 0)
 			{
-				BlowCount = _1.BlowCount;
+				BlowCount = p1.BlowCount;
 			}
-			if (_1.Evaluation != 0)
+			if (p1.Evaluation != 0)
 			{
-				Evaluation = _1.Evaluation;
+				Evaluation = p1.Evaluation;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SongConfId = _1.ReadInt32();
+				SongConfId = p1.ReadInt32();
 				break;
 			case 16u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 24u:
-				BatterCount = _1.ReadInt32();
+				BatterCount = p1.ReadInt32();
 				break;
 			case 32u:
-				BlowCount = _1.ReadInt32();
+				BlowCount = p1.ReadInt32();
 				break;
 			case 40u:
-				Evaluation = _1.ReadInt32();
+				Evaluation = p1.ReadInt32();
 				break;
 			}
 		}

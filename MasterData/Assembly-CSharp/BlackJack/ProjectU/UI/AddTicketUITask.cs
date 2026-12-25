@@ -1,5 +1,6 @@
 using System;
 using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
@@ -38,11 +39,11 @@ public class AddTicketUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static AddTicketUITask StartTask(AddTicketContext _1)
+	public static AddTicketUITask StartTask(AddTicketContext p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(AddTicketUITask).Name);
-		uIIntentCustom.SetParam("context", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is AddTicketUITask result))
+		uIIntentCustom.SetParam("context", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is AddTicketUITask result))
 		{
 			Debug.LogError("start AddTicketUITask error! ");
 			return null;
@@ -50,26 +51,26 @@ public class AddTicketUITask : UITask
 		return result;
 	}
 
-	public AddTicketUITask(string _1)
-		: base(_1)
+	public AddTicketUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_context = _1.GetClassParam<AddTicketContext>("context");
+		m_context = p1.GetClassParam<AddTicketContext>("context");
 	}
 
 	protected override void InitAllUIControllers()
@@ -111,11 +112,11 @@ public class AddTicketUITask : UITask
 	private void OnAddBtnClicked()
 	{
 		ItemUseNetTask netTask = new ItemUseNetTask(m_context.itemId, ItemType.ItemType_Item, m_context.needItemCount);
-		netTask.EventOnStop += delegate
+		netTask.EventOnStop += (Task p1) =>
 		{
 			if (!netTask.IsNetworkError && netTask.Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024VNb(EventID.UnchartedSweepComplete, (int)m_context.secretsType);
+				Singleton<EventManager>.Instance._0024BOb(EventID.UnchartedSweepComplete, (int)m_context.secretsType);
 				m_mainCtrl.PlayClose(Pause);
 			}
 			else

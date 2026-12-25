@@ -154,7 +154,7 @@ public sealed class ConfigDataCTriditionalStyleLevelInfo : IMessage<ConfigDataCT
 		}
 	}
 
-	public string LevelName => ConfigDataUtils._0024MGb(LevelNameStrKey);
+	public string LevelName => ConfigDataUtils._0024Shb(LevelNameStrKey);
 
 	public IList<int> GetInitSecretItemBufs()
 	{
@@ -171,18 +171,18 @@ public sealed class ConfigDataCTriditionalStyleLevelInfo : IMessage<ConfigDataCT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCTriditionalStyleLevelInfo(ConfigDataCTriditionalStyleLevelInfo _1)
+	public ConfigDataCTriditionalStyleLevelInfo(ConfigDataCTriditionalStyleLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LevelType_ = _1.LevelType_;
-		PreLevelId_ = _1.PreLevelId_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		FirstPassDropId_ = _1.FirstPassDropId_;
-		WinMinScore_ = _1.WinMinScore_;
-		BufGroupList_ = _1.BufGroupList_.Clone();
-		LevelNameStrKey_ = _1.LevelNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LevelType_ = p1.LevelType_;
+		PreLevelId_ = p1.PreLevelId_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		FirstPassDropId_ = p1.FirstPassDropId_;
+		WinMinScore_ = p1.WinMinScore_;
+		BufGroupList_ = p1.BufGroupList_.Clone();
+		LevelNameStrKey_ = p1.LevelNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -192,55 +192,55 @@ public sealed class ConfigDataCTriditionalStyleLevelInfo : IMessage<ConfigDataCT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCTriditionalStyleLevelInfo);
+		return Equals(p1 as ConfigDataCTriditionalStyleLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCTriditionalStyleLevelInfo _1)
+	public bool Equals(ConfigDataCTriditionalStyleLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (LevelType != _1.LevelType)
+		if (LevelType != p1.LevelType)
 		{
 			return false;
 		}
-		if (PreLevelId != _1.PreLevelId)
+		if (PreLevelId != p1.PreLevelId)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (FirstPassDropId != _1.FirstPassDropId)
+		if (FirstPassDropId != p1.FirstPassDropId)
 		{
 			return false;
 		}
-		if (WinMinScore != _1.WinMinScore)
+		if (WinMinScore != p1.WinMinScore)
 		{
 			return false;
 		}
-		if (!BufGroupList_.Equals(_1.BufGroupList_))
+		if (!BufGroupList_.Equals(p1.BufGroupList_))
 		{
 			return false;
 		}
-		if (LevelNameStrKey != _1.LevelNameStrKey)
+		if (LevelNameStrKey != p1.LevelNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -290,47 +290,47 @@ public sealed class ConfigDataCTriditionalStyleLevelInfo : IMessage<ConfigDataCT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LevelType != CTriditionalStyleLevelType.CTriditionalStyleLevelType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)LevelType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)LevelType);
 		}
 		if (PreLevelId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PreLevelId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PreLevelId);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (FirstPassDropId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FirstPassDropId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FirstPassDropId);
 		}
 		if (WinMinScore != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(WinMinScore);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(WinMinScore);
 		}
-		BufGroupList_.WriteTo(_1, _repeated_BufGroupList_codec);
+		BufGroupList_.WriteTo(p1, _repeated_BufGroupList_codec);
 		if (LevelNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(LevelNameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(LevelNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -375,40 +375,40 @@ public sealed class ConfigDataCTriditionalStyleLevelInfo : IMessage<ConfigDataCT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCTriditionalStyleLevelInfo _1)
+	public void MergeFrom(ConfigDataCTriditionalStyleLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.LevelType != CTriditionalStyleLevelType.CTriditionalStyleLevelType_Unknow)
+		if (p1.LevelType != CTriditionalStyleLevelType.CTriditionalStyleLevelType_Unknow)
 		{
-			LevelType = _1.LevelType;
+			LevelType = p1.LevelType;
 		}
-		if (_1.PreLevelId != 0)
+		if (p1.PreLevelId != 0)
 		{
-			PreLevelId = _1.PreLevelId;
+			PreLevelId = p1.PreLevelId;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.FirstPassDropId != 0)
+		if (p1.FirstPassDropId != 0)
 		{
-			FirstPassDropId = _1.FirstPassDropId;
+			FirstPassDropId = p1.FirstPassDropId;
 		}
-		if (_1.WinMinScore != 0)
+		if (p1.WinMinScore != 0)
 		{
-			WinMinScore = _1.WinMinScore;
+			WinMinScore = p1.WinMinScore;
 		}
 		if (BufGroupList_ == CommonFields.DefaultInts)
 		{
 			BufGroupList_ = CommonFields.TempInts;
-			BufGroupList_.Add(_1.BufGroupList_);
+			BufGroupList_.Add(p1.BufGroupList_);
 			if (BufGroupList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -420,50 +420,50 @@ public sealed class ConfigDataCTriditionalStyleLevelInfo : IMessage<ConfigDataCT
 		}
 		else
 		{
-			BufGroupList_.Add(_1.BufGroupList_);
+			BufGroupList_.Add(p1.BufGroupList_);
 		}
-		if (_1.LevelNameStrKey.Length != 0)
+		if (p1.LevelNameStrKey.Length != 0)
 		{
-			LevelNameStrKey = _1.LevelNameStrKey;
+			LevelNameStrKey = p1.LevelNameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelType_ = (CTriditionalStyleLevelType)_1.ReadEnum();
+				LevelType_ = (CTriditionalStyleLevelType)p1.ReadEnum();
 				break;
 			case 32u:
-				PreLevelId = _1.ReadInt32();
+				PreLevelId = p1.ReadInt32();
 				break;
 			case 40u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 48u:
-				FirstPassDropId = _1.ReadInt32();
+				FirstPassDropId = p1.ReadInt32();
 				break;
 			case 56u:
-				WinMinScore = _1.ReadInt32();
+				WinMinScore = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (BufGroupList_ == CommonFields.DefaultInts)
 				{
 					BufGroupList_ = CommonFields.TempInts;
-					BufGroupList_.AddEntriesFrom(_1, _repeated_BufGroupList_codec);
+					BufGroupList_.AddEntriesFrom(p1, _repeated_BufGroupList_codec);
 					if (BufGroupList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -475,11 +475,11 @@ public sealed class ConfigDataCTriditionalStyleLevelInfo : IMessage<ConfigDataCT
 				}
 				else
 				{
-					BufGroupList_.AddEntriesFrom(_1, _repeated_BufGroupList_codec);
+					BufGroupList_.AddEntriesFrom(p1, _repeated_BufGroupList_codec);
 				}
 				break;
 			case 74u:
-				LevelNameStrKey = string.Intern(_1.ReadString());
+				LevelNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

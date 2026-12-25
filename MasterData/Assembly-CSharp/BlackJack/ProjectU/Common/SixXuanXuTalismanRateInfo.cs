@@ -8,9 +8,9 @@ public class SixXuanXuTalismanRateInfo
 
 	public int m_finalDamageRate;
 
-	public SixXuanXuTalismanRateInfo(int _1, int _1)
+	public SixXuanXuTalismanRateInfo(int p1, int p2)
 	{
-		m_talismanId = _1;
-		m_modifyDamageRate = _1;
+		m_talismanId = p1;
+		m_modifyDamageRate = p2;
 	}
 }

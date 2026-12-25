@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandCardCastMonsterRefinerSpell : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024wGA;
+	private int _0024ohA;
 
 	[CompilerGenerated]
-	private Grid2D _0024WGA;
+	private Grid2D _0024OhA;
 
 	[CompilerGenerated]
-	private Grid2D _0024xGA;
+	private Grid2D _0024phA;
 
 	[CompilerGenerated]
-	private int _0024XGA;
+	private int _0024PhA;
 
 	public int FightStep
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024wGA;
+			return _0024ohA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024wGA = value;
+			_0024ohA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class RawBattleCommandCardCastMonsterRefinerSpell : AbstractRawBattleComm
 		[CompilerGenerated]
 		get
 		{
-			return _0024WGA;
+			return _0024OhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WGA = value;
+			_0024OhA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class RawBattleCommandCardCastMonsterRefinerSpell : AbstractRawBattleComm
 		[CompilerGenerated]
 		get
 		{
-			return _0024xGA;
+			return _0024phA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xGA = value;
+			_0024phA = value;
 		}
 	}
 
@@ -63,26 +63,26 @@ public class RawBattleCommandCardCastMonsterRefinerSpell : AbstractRawBattleComm
 		[CompilerGenerated]
 		get
 		{
-			return _0024XGA;
+			return _0024PhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XGA = value;
+			_0024PhA = value;
 		}
 	}
 
-	public RawBattleCommandCardCastMonsterRefinerSpell(ControllerId _1, int _1, Grid2D _1, Grid2D _1, int _1)
-		: base(_1, BattleCommandType.CardCastMonsterRefinerSpell)
+	public RawBattleCommandCardCastMonsterRefinerSpell(ControllerId p1, int p2, Grid2D p3, Grid2D p4, int p5)
+		: base(p1, BattleCommandType.CardCastMonsterRefinerSpell)
 	{
-		FightStep = _1;
-		Pos1 = _1;
-		Pos2 = _1;
-		ExtraIntParam = _1;
+		FightStep = p2;
+		Pos1 = p3;
+		Pos2 = p4;
+		ExtraIntParam = p5;
 	}
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} Pos1:{Pos1.ToString()} Pos2:{Pos2.ToString()} ExtraIntParam={ExtraIntParam}";
+		return $"CommandType:{_0024rId()} ControllerId:{_0024QId()} Pos1:{Pos1.ToString()} Pos2:{Pos2.ToString()} ExtraIntParam={ExtraIntParam}";
 	}
 }

@@ -51,16 +51,16 @@ public class ChasmCommitUIController : UIControllerBase
 
 	public void Show()
 	{
-		m_stateCtrl.SetToUIStateExtra("Show", false, false);
+		m_stateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
 		int itemCount = GetItemCount();
 		m_confirmBtnCtrl.SetToUIStateExtra((itemCount > 0) ? "Normal" : "Grey");
 		m_numTxt.text = itemCount.ToString();
-		m_descTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmExchange);
+		m_descTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmExchange);
 		ConfigDataItemInfo itemConfig = ChasmUIUtil.GetItemConfig();
 		IGlobalEventOfChasm chasm = ChasmUIUtil.GetChasm();
 		m_icon.sprite = ((itemConfig != null) ? AssetUtility.GetSprite(itemConfig.ItemIcon) : m_icon.sprite);
-		m_currecyCtrl.SetToUIStateExtra((chasm != null && chasm.IsShowDoubleSubmitPoint() && chasm._0024Zhd() < 100) ? "DoubleGet" : "Normal");
-		m_pathTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmDonate);
+		m_currecyCtrl.SetToUIStateExtra((chasm != null && chasm.IsShowDoubleSubmitPoint() && chasm._0024BId() < 100) ? "DoubleGet" : "Normal");
+		m_pathTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmDonate);
 	}
 
 	private void OnConfirmBtnClick()
@@ -84,6 +84,6 @@ public class ChasmCommitUIController : UIControllerBase
 		{
 			return 0;
 		}
-		return projectUPlayerContext.GamePlayer._0024Qtd(itemConfig.ID, itemConfig.ItemType);
+		return projectUPlayerContext.GamePlayer._0024Sud(itemConfig.ID, itemConfig.ItemType);
 	}
 }

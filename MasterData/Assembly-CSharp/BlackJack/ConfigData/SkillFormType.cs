@@ -204,6 +204,8 @@ public enum SkillFormType
 	SkillFormType_Line1 = 98,
 	[OriginalName("SkillFormType_GuardForm")]
 	SkillFormType_GuardForm = 99,
+	[OriginalName("SkillFormType_TargetDirFullLine")]
+	SkillFormType_TargetDirFullLine = 100,
 	[OriginalName("SkillFormType_Rhombus1to1")]
 	SkillFormType_Rhombus1to1 = 101,
 	[OriginalName("SkillFormType_Line5by5")]
@@ -327,5 +329,27 @@ public enum SkillFormType
 	[OriginalName("SkillFormType_Diagonal8")]
 	SkillFormType_Diagonal8 = 167,
 	[OriginalName("SkillFormType_Diagonal9")]
-	SkillFormType_Diagonal9 = 168
+	SkillFormType_Diagonal9 = 168,
+	[OriginalName("SkillFormType_Line1by5Include")]
+	SkillFormType_Line1by5Include = 169,
+	[OriginalName("SkillFormType_Line2by5Include")]
+	SkillFormType_Line2by5Include = 170,
+	[OriginalName("SkillFormType_Line3by5Include")]
+	SkillFormType_Line3by5Include = 171,
+	[OriginalName("SkillFormType_Line4by5Include")]
+	SkillFormType_Line4by5Include = 172,
+	[OriginalName("SkillFormType_Line5by5Include")]
+	SkillFormType_Line5by5Include = 173,
+	[OriginalName("SkillFormType_Line6by5Include")]
+	SkillFormType_Line6by5Include = 174,
+	[OriginalName("SkillFormType_Line7by5Include")]
+	SkillFormType_Line7by5Include = 175,
+	[OriginalName("SkillFormType_Line1by3ExtraLogicLine1by1")]
+	SkillFormType_Line1by3ExtraLogicLine1by1 = 176,
+	[OriginalName("SkillFormType_Line2by3ExtraLogicLine2by1")]
+	SkillFormType_Line2by3ExtraLogicLine2by1 = 177,
+	[OriginalName("SkillFormType_Line6by3ExtraLogicLine6by1")]
+	SkillFormType_Line6by3ExtraLogicLine6by1 = 178,
+	[OriginalName("SkillFormType_Line7by3ExtraLogicLine7by1")]
+	SkillFormType_Line7by3ExtraLogicLine7by1 = 179
 }

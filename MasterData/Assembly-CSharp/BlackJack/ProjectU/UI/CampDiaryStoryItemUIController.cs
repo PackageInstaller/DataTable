@@ -52,17 +52,17 @@ public class CampDiaryStoryItemUIController : UIControllerBase
 
 	public event Action<CampDiaryStoryItemUIController> EventOnClock;
 
-	public void ShowScenarioGroupView(ConfigDataCampDiaryScenarioGroup _1)
+	public void ShowScenarioGroupView(ConfigDataCampDiaryScenarioGroup p1)
 	{
-		m_scenarioGroupConf = _1;
-		IsOpen = CampDiaryUtils.IsScenarioGroupOpen(_1.ID);
+		m_scenarioGroupConf = p1;
+		IsOpen = CampDiaryUtils.IsScenarioGroupOpen(p1.ID);
 		UpdateGroupItem();
 	}
 
 	public void UpdateGroupItem()
 	{
 		IsOpen = CampDiaryUtils.IsScenarioGroupOpen(m_scenarioGroupConf.ID);
-		m_nameText.text = ConfigDataUtils._0024MGb(m_scenarioGroupConf.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(m_scenarioGroupConf.NameStrKey);
 		m_infoTitleText.text = "";
 		bool flag = CampDiaryUtils.IsScenarioGroupComplete(m_scenarioGroupConf.ID);
 		if (!IsOpen)
@@ -76,11 +76,11 @@ public class CampDiaryStoryItemUIController : UIControllerBase
 		UpdateRedPoint();
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
 		if (IsOpen)
 		{
-			m_isSelect = _1;
+			m_isSelect = p1;
 			m_directionCtrl.SetToUIStateExtra(m_isSelect ? "Right" : "Left");
 		}
 	}
@@ -93,14 +93,14 @@ public class CampDiaryStoryItemUIController : UIControllerBase
 
 	private void UpdateRedPoint()
 	{
-		m_redPointGroup.SetActiveSafely(_1: true);
-		m_chapter.SetActiveSafely(_1: false);
-		m_story.SetActiveSafely(_1: true);
+		m_redPointGroup.SetActiveSafely(p2: true);
+		m_chapter.SetActiveSafely(p2: false);
+		m_story.SetActiveSafely(p2: true);
 		RedPointComponent component = m_story.GetComponent<RedPointComponent>();
 		if ((bool)component)
 		{
-			component._0024Gpb(0, m_scenarioGroupConf.ID.ToString());
-			component._0024Fpb();
+			component._0024oPb(0, m_scenarioGroupConf.ID.ToString());
+			component._0024nPb();
 		}
 	}
 

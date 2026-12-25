@@ -14,9 +14,9 @@ public class HuanShouPrayNetTask : NetWorkTaskBase
 
 	public List<BagItem> ItemList { get; set; }
 
-	public HuanShouPrayNetTask(int _1)
+	public HuanShouPrayNetTask(int p1)
 	{
-		m_prayPointId = _1;
+		m_prayPointId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -36,10 +36,10 @@ public class HuanShouPrayNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSBSectHuanShouPrayAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, List<BagItem> _1)
+	private void OnNetAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		ItemList = _1;
+		Result = p1;
+		ItemList = p2;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

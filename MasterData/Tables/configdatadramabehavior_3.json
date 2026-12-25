@@ -1,5 +1,17 @@
 [
   {
+    "ID": 611054041,
+    "ReturnToIdle": true,
+    "Path": "Assets/GameProject/RuntimeAssets/Characters/Common_ABS/SkillBounceDrama.prefab",
+    "FlyObjetId": [
+      1054020
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 611054040
+  },
+  {
     "ID": 611054042,
     "ExtraDramaBehaviorIds": [
       611054041
@@ -3636,21 +3648,5 @@
       100
     ],
     "SkillSound": 611072010
-  },
-  {
-    "ID": 611072011,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill01_3C",
-    "CastEffect": [
-      107200021,
-      107200022,
-      107200023
-    ],
-    "BloodDamageShow": [
-      100
-    ],
-    "SkillSound": 611072011,
-    "SkillAnnounce3CTimelineId": 10720010
   }
 ]

@@ -33,33 +33,33 @@ public sealed class TaiWuXiShuaiBattleResultUICtrl : UIControllerBase
 
 		private TaiWuXiShuaiCricketSpine m_enemySpine;
 
-		public MatchView(GameObject _1, Image _1, Text _1, GameObject _1, Image _1, Text _1, GameObject _1)
+		public MatchView(GameObject p1, Image p2, Text p3, GameObject p4, Image p5, Text p6, GameObject p7)
 		{
-			m_root = _1;
-			m_selfIcon = _1;
-			m_selfName = _1;
-			m_selfWin = _1;
-			m_enemyIcon = _1;
-			m_enemyName = _1;
-			m_enemyWin = _1;
+			m_root = p1;
+			m_selfIcon = p2;
+			m_selfName = p3;
+			m_selfWin = p4;
+			m_enemyIcon = p5;
+			m_enemyName = p6;
+			m_enemyWin = p7;
 			m_selfIcon.enabled = false;
 			m_enemyIcon.enabled = false;
 		}
 
-		public void Show(TaiWuXiShuaiBattleCricketSnapshot _1, TaiWuXiShuaiBattleCricketSnapshot _1, bool _1)
+		public void Show(TaiWuXiShuaiBattleCricketSnapshot p1, TaiWuXiShuaiBattleCricketSnapshot p2, bool p3)
 		{
-			m_root.SetActiveSafely(_1: true);
-			m_selfName.text = TaiWuXiShuaiUIUtility.GetCricketName(_1);
-			m_enemyName.text = TaiWuXiShuaiUIUtility.GetCricketName(_1);
-			m_selfSpine = RefreshSpine(m_selfSpine, m_selfIcon.transform, _1);
-			m_enemySpine = RefreshSpine(m_enemySpine, m_enemyIcon.transform, _1);
-			m_selfWin.SetActiveSafely(_1);
-			m_enemyWin.SetActiveSafely(!_1);
+			m_root.SetActiveSafely(p2: true);
+			m_selfName.text = TaiWuXiShuaiUIUtility.GetCricketName(p1);
+			m_enemyName.text = TaiWuXiShuaiUIUtility.GetCricketName(p2);
+			m_selfSpine = RefreshSpine(m_selfSpine, m_selfIcon.transform, p1);
+			m_enemySpine = RefreshSpine(m_enemySpine, m_enemyIcon.transform, p2);
+			m_selfWin.SetActiveSafely(p3);
+			m_enemyWin.SetActiveSafely(!p3);
 		}
 
 		public void Hide()
 		{
-			m_root.SetActiveSafely(_1: false);
+			m_root.SetActiveSafely(p2: false);
 		}
 
 		public void Clear()
@@ -68,38 +68,38 @@ public sealed class TaiWuXiShuaiBattleResultUICtrl : UIControllerBase
 			DeSpawnSpine(ref m_enemySpine);
 		}
 
-		private static TaiWuXiShuaiCricketSpine RefreshSpine(TaiWuXiShuaiCricketSpine _1, Transform _1, TaiWuXiShuaiBattleCricketSnapshot _1)
+		private static TaiWuXiShuaiCricketSpine RefreshSpine(TaiWuXiShuaiCricketSpine p1, Transform p2, TaiWuXiShuaiBattleCricketSnapshot p3)
 		{
-			if (_1 == null)
+			if (p3 == null)
 			{
-				DeSpawnSpine(ref _1);
+				DeSpawnSpine(ref p1);
 				return null;
 			}
-			if (_1 == null)
+			if (p1 == null)
 			{
-				_1 = TaiWuXiShuaiUIUtility.SpawnOrDeSpawnCricketSpine(_1);
+				p1 = TaiWuXiShuaiUIUtility.SpawnOrDeSpawnCricketSpine(p2);
 			}
-			if (_1 == null)
+			if (p1 == null)
 			{
 				return null;
 			}
-			_1.transform.localScale = Vector3.one * 0.2f;
-			if (!_1.SetData(_1))
+			p1.transform.localScale = Vector3.one * 0.2f;
+			if (!p1.SetData(p3))
 			{
-				_1.SetActiveSafely(_1: false);
-				return _1;
+				p1.SetActiveSafely(p2: false);
+				return p1;
 			}
-			_1.SetActiveSafely(_1: true);
-			_1.PlayIdle();
-			return _1;
+			p1.SetActiveSafely(p2: true);
+			p1.PlayIdle();
+			return p1;
 		}
 
-		private static void DeSpawnSpine(ref TaiWuXiShuaiCricketSpine _1)
+		private static void DeSpawnSpine(ref TaiWuXiShuaiCricketSpine p1)
 		{
-			if (!(_1 == null))
+			if (!(p1 == null))
 			{
-				TaiWuXiShuaiUIUtility.SpawnOrDeSpawnCricketSpine(null, _1.transform);
-				_1 = null;
+				TaiWuXiShuaiUIUtility.SpawnOrDeSpawnCricketSpine(null, p1.transform);
+				p1 = null;
 			}
 		}
 	}
@@ -212,14 +212,14 @@ public sealed class TaiWuXiShuaiBattleResultUICtrl : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_closeButton.onClick.AddListener(OnCloseButtonClick);
-		SetInputEnabled(_1: false);
+		SetInputEnabled(p1: false);
 		m_matchViews.Clear();
 		m_matchViews.Add(new MatchView(m_matchRoot1, m_selfIcon1, m_selfName1, m_selfWin1, m_enemyIcon1, m_enemyName1, m_enemyWin1));
 		m_matchViews.Add(new MatchView(m_matchRoot2, m_selfIcon2, m_selfName2, m_selfWin2, m_enemyIcon2, m_enemyName2, m_enemyWin2));
 		m_matchViews.Add(new MatchView(m_matchRoot3, m_selfIcon3, m_selfName3, m_selfWin3, m_enemyIcon3, m_enemyName3, m_enemyWin3));
-		m_rewardItemCtrls[0] = UIUtility.AttachCommonItemIconCtrl(m_rewardDummy1.transform, true, true);
-		m_rewardItemCtrls[1] = UIUtility.AttachCommonItemIconCtrl(m_rewardDummy2.transform, true, true);
-		m_rewardItemCtrls[2] = UIUtility.AttachCommonItemIconCtrl(m_rewardDummy3.transform, true, true);
+		m_rewardItemCtrls[0] = UIUtility.AttachCommonItemIconCtrl(m_rewardDummy1.transform, p2: true, p3: true);
+		m_rewardItemCtrls[1] = UIUtility.AttachCommonItemIconCtrl(m_rewardDummy2.transform, p2: true, p3: true);
+		m_rewardItemCtrls[2] = UIUtility.AttachCommonItemIconCtrl(m_rewardDummy3.transform, p2: true, p3: true);
 	}
 
 	public override void Clear()
@@ -231,15 +231,15 @@ public sealed class TaiWuXiShuaiBattleResultUICtrl : UIControllerBase
 		m_closeButton.onClick.RemoveListener(OnCloseButtonClick);
 		ActionOnClose = null;
 		m_isClosing = false;
-		SetInputEnabled(_1: false);
+		SetInputEnabled(p1: false);
 		base.Clear();
 	}
 
-	public void Show(TaiWuXiShuaiDuelFlowContext _1)
+	public void Show(TaiWuXiShuaiDuelFlowContext p1)
 	{
-		m_isWin = (_1?.BattleCalcResult?.SettlementResult)?.IsWin ?? false;
+		m_isWin = (p1?.BattleCalcResult?.SettlementResult)?.IsWin ?? false;
 		m_isClosing = false;
-		SetInputEnabled(_1: false);
+		SetInputEnabled(p1: false);
 		string text = (m_isWin ? "WinShow" : "LoseShow");
 		if (m_stateController != null && m_stateController.GetUIStateDescByName(text) != null)
 		{
@@ -247,28 +247,28 @@ public sealed class TaiWuXiShuaiBattleResultUICtrl : UIControllerBase
 		}
 		else
 		{
-			SetInputEnabled(_1: true);
+			SetInputEnabled(p1: true);
 		}
-		RefreshMatches(_1?.BattleCalcResult);
-		bool flag = RefreshRewards(_1, m_isWin);
+		RefreshMatches(p1?.BattleCalcResult);
+		bool flag = RefreshRewards(p1, m_isWin);
 		m_rewardRoot.SetActiveSafely(flag);
 		m_noRewardRoot.SetActiveSafely(!flag);
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
 		if (!m_isClosing)
 		{
 			m_isClosing = true;
-			SetInputEnabled(_1: false);
+			SetInputEnabled(p1: false);
 			string text = (m_isWin ? "WinClose" : "LoseClose");
 			if (m_stateController != null && m_stateController.GetUIStateDescByName(text) != null)
 			{
-				UIUtility.SetUIStateClose(m_stateController, text, _1, SetInputEnabled);
+				UIUtility.SetUIStateClose(m_stateController, text, p1, SetInputEnabled);
 			}
 			else
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		}
 	}
@@ -277,15 +277,15 @@ public sealed class TaiWuXiShuaiBattleResultUICtrl : UIControllerBase
 	{
 		if (m_canClose && !m_isClosing)
 		{
-			SetInputEnabled(_1: false);
+			SetInputEnabled(p1: false);
 			ActionOnClose?.Invoke();
 		}
 	}
 
-	private void RefreshMatches(TaiWuXiShuaiBattleCalcResult _1)
+	private void RefreshMatches(TaiWuXiShuaiBattleCalcResult p1)
 	{
-		TaiWuXiShuaiBattleReplayResult taiWuXiShuaiBattleReplayResult = _1?.ReplayResult;
-		TaiWuXiShuaiBattleSettlementResult taiWuXiShuaiBattleSettlementResult = _1?.SettlementResult;
+		TaiWuXiShuaiBattleReplayResult taiWuXiShuaiBattleReplayResult = p1?.ReplayResult;
+		TaiWuXiShuaiBattleSettlementResult taiWuXiShuaiBattleSettlementResult = p1?.SettlementResult;
 		int num = ((taiWuXiShuaiBattleSettlementResult != null) ? Math.Min(m_matchViews.Count, taiWuXiShuaiBattleSettlementResult.CompletedMatchCount) : 0);
 		for (int i = 0; i < m_matchViews.Count; i++)
 		{
@@ -297,17 +297,17 @@ public sealed class TaiWuXiShuaiBattleResultUICtrl : UIControllerBase
 			int matchIndex = i + 1;
 			TaiWuXiShuaiBattleReplayMatchResult taiWuXiShuaiBattleReplayMatchResult = taiWuXiShuaiBattleReplayResult?.MatchResults?.Find((TaiWuXiShuaiBattleReplayMatchResult taiWuXiShuaiBattleReplayMatchResult2) => taiWuXiShuaiBattleReplayMatchResult2.MatchIndex == matchIndex);
 			TaiWuXiShuaiBattleSettlementMatchInfo taiWuXiShuaiBattleSettlementMatchInfo = taiWuXiShuaiBattleSettlementResult.MatchInfos?.Find((TaiWuXiShuaiBattleSettlementMatchInfo taiWuXiShuaiBattleSettlementMatchInfo2) => taiWuXiShuaiBattleSettlementMatchInfo2.MatchIndex == matchIndex);
-			TaiWuXiShuaiBattleCricketSnapshot taiWuXiShuaiBattleCricketSnapshot = FindCricket(taiWuXiShuaiBattleReplayResult?.SelfCrickets, taiWuXiShuaiBattleReplayMatchResult?.SelfRuntimeId ?? 0, taiWuXiShuaiBattleSettlementMatchInfo?.SelfCricketUid ?? 0, 0);
-			TaiWuXiShuaiBattleCricketSnapshot taiWuXiShuaiBattleCricketSnapshot2 = FindCricket(taiWuXiShuaiBattleReplayResult?.EnemyCrickets, taiWuXiShuaiBattleReplayMatchResult?.EnemyRuntimeId ?? 0, 0L, taiWuXiShuaiBattleSettlementMatchInfo?.EnemyCricketIndex ?? 0);
-			bool flag = taiWuXiShuaiBattleSettlementMatchInfo?.IsSelfWin ?? taiWuXiShuaiBattleReplayMatchResult?.IsSelfWin ?? false;
-			m_matchViews.get_Item(i).Show(taiWuXiShuaiBattleCricketSnapshot, taiWuXiShuaiBattleCricketSnapshot2, flag);
+			TaiWuXiShuaiBattleCricketSnapshot p2 = FindCricket(taiWuXiShuaiBattleReplayResult?.SelfCrickets, taiWuXiShuaiBattleReplayMatchResult?.SelfRuntimeId ?? 0, taiWuXiShuaiBattleSettlementMatchInfo?.SelfCricketUid ?? 0, 0);
+			TaiWuXiShuaiBattleCricketSnapshot p3 = FindCricket(taiWuXiShuaiBattleReplayResult?.EnemyCrickets, taiWuXiShuaiBattleReplayMatchResult?.EnemyRuntimeId ?? 0, 0L, taiWuXiShuaiBattleSettlementMatchInfo?.EnemyCricketIndex ?? 0);
+			bool p4 = taiWuXiShuaiBattleSettlementMatchInfo?.IsSelfWin ?? taiWuXiShuaiBattleReplayMatchResult?.IsSelfWin ?? false;
+			m_matchViews.get_Item(i).Show(p2, p3, p4);
 		}
 	}
 
-	private bool RefreshRewards(TaiWuXiShuaiDuelFlowContext _1, bool _1)
+	private bool RefreshRewards(TaiWuXiShuaiDuelFlowContext p1, bool p2)
 	{
-		List<BagItem> list = _1?.Rewards;
-		bool flag = _1 && _1 != null && _1.IsFirstPass && list != null && list.Count > 0;
+		List<BagItem> list = p1?.Rewards;
+		bool flag = p2 && p1 != null && p1.IsFirstPass && list != null && list.Count > 0;
 		for (int i = 0; i < m_rewardItemCtrls.Length; i++)
 		{
 			CommonItemIconUIController commonItemIconUIController = m_rewardItemCtrls[i];
@@ -324,31 +324,31 @@ public sealed class TaiWuXiShuaiBattleResultUICtrl : UIControllerBase
 		return flag;
 	}
 
-	private static TaiWuXiShuaiBattleCricketSnapshot FindCricket(List<TaiWuXiShuaiBattleCricketSnapshot> _1, long _1, long _1, int _1)
+	private static TaiWuXiShuaiBattleCricketSnapshot FindCricket(List<TaiWuXiShuaiBattleCricketSnapshot> p1, long p2, long p3, int p4)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
 		TaiWuXiShuaiBattleCricketSnapshot taiWuXiShuaiBattleCricketSnapshot = null;
-		if (_1 != 0L)
+		if (p2 != 0L)
 		{
-			taiWuXiShuaiBattleCricketSnapshot = _1.Find((TaiWuXiShuaiBattleCricketSnapshot taiWuXiShuaiBattleCricketSnapshot2) => taiWuXiShuaiBattleCricketSnapshot2.RuntimeId == _1);
+			taiWuXiShuaiBattleCricketSnapshot = p1.Find((TaiWuXiShuaiBattleCricketSnapshot taiWuXiShuaiBattleCricketSnapshot2) => taiWuXiShuaiBattleCricketSnapshot2.RuntimeId == p2);
 		}
-		if (taiWuXiShuaiBattleCricketSnapshot == null && _1 != 0L)
+		if (taiWuXiShuaiBattleCricketSnapshot == null && p3 != 0L)
 		{
-			taiWuXiShuaiBattleCricketSnapshot = _1.Find((TaiWuXiShuaiBattleCricketSnapshot taiWuXiShuaiBattleCricketSnapshot2) => taiWuXiShuaiBattleCricketSnapshot2.CricketUid == _1);
+			taiWuXiShuaiBattleCricketSnapshot = p1.Find((TaiWuXiShuaiBattleCricketSnapshot taiWuXiShuaiBattleCricketSnapshot2) => taiWuXiShuaiBattleCricketSnapshot2.CricketUid == p3);
 		}
-		if (taiWuXiShuaiBattleCricketSnapshot == null && _1 > 0 && _1 <= _1.Count)
+		if (taiWuXiShuaiBattleCricketSnapshot == null && p4 > 0 && p4 <= p1.Count)
 		{
-			taiWuXiShuaiBattleCricketSnapshot = _1.get_Item(_1 - 1);
+			taiWuXiShuaiBattleCricketSnapshot = p1.get_Item(p4 - 1);
 		}
 		return taiWuXiShuaiBattleCricketSnapshot;
 	}
 
-	private void SetInputEnabled(bool _1)
+	private void SetInputEnabled(bool p1)
 	{
-		m_canClose = _1 && !m_isClosing;
+		m_canClose = p1 && !m_isClosing;
 		if (m_closeButton != null)
 		{
 			m_closeButton.interactable = m_canClose;

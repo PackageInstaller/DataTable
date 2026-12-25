@@ -25,8 +25,8 @@ public class SelectCardUIShareCtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_PlayerName.text = PlayerContext.GamePlayer._0024tiD();
+		m_PlayerName.text = PlayerContext.GamePlayer._0024vjD();
 		m_ServerName.text = LoginUITask.GetCurrentSelectServerInfo().m_serverName;
-		m_LevelTxt.text = PlayerContext.GamePlayer._0024uiD().ToString();
+		m_LevelTxt.text = PlayerContext.GamePlayer._0024wjD().ToString();
 	}
 }

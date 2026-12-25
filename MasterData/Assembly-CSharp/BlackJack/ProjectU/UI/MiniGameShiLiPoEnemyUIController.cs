@@ -57,9 +57,9 @@ public class MiniGameShiLiPoEnemyUIController : UIControllerBase
 	[AutoBind("./BloodBarGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_hpGroup;
 
-	public void InitEnemy(int _1, Vector3 _1, Vector3 _1, float _1, int _1, bool _1)
+	public void InitEnemy(int p1, Vector3 p2, Vector3 p3, float p4, int p5, bool p6)
 	{
-		if (_1)
+		if (p6)
 		{
 			OnShowIceBuffSpine();
 		}
@@ -67,35 +67,35 @@ public class MiniGameShiLiPoEnemyUIController : UIControllerBase
 		{
 			OnHideIceBuffSpine();
 		}
-		m_buffHitSpineActor.gameObject.SetActiveSafely(_1: false);
+		m_buffHitSpineActor.gameObject.SetActiveSafely(p2: false);
 		m_transform = gameObject.transform;
-		m_enemyId = _1;
-		SetStartPos(_1);
-		SetTargetPos(_1);
+		m_enemyId = p1;
+		SetStartPos(p2);
+		SetTargetPos(p3);
 		m_moveDirection = Vector3.Normalize(m_targetPos - m_startPos);
 		m_totalDistance = Vector2.Distance(m_startPos, m_targetPos);
-		SetSpeed(_1);
-		InitHp(_1);
+		SetSpeed(p4);
+		InitHp(p5);
 		m_isAlive = true;
 		m_enemySpineActor.Init();
 		PlayMoveAnim();
 	}
 
-	public void SetEnemyObj(GameObjectPool _1, GameObject _1, GameObjectPool _1)
+	public void SetEnemyObj(GameObjectPool p1, GameObject p2, GameObjectPool p3)
 	{
-		m_enemyObjectPool = _1;
-		m_isBuff = _1 == null;
-		m_monsterObjectPool = _1;
-		_1.SetParent(m_monsterDummy);
-		_1.transform.localPosition = Vector3.zero;
-		m_enemySpineActor = _1.GetComponent<SpineActor>();
-		m_enemyGraphic = _1.GetComponent<SkeletonGraphic>();
+		m_enemyObjectPool = p1;
+		m_isBuff = p1 == null;
+		m_monsterObjectPool = p3;
+		p2.SetParent(m_monsterDummy);
+		p2.transform.localPosition = Vector3.zero;
+		m_enemySpineActor = p2.GetComponent<SpineActor>();
+		m_enemyGraphic = p2.GetComponent<SkeletonGraphic>();
 	}
 
-	public void DeltaMove(float _1, int _1)
+	public void DeltaMove(float p1, int p2)
 	{
-		m_afterBonusSpeed = (float)(-_1 * 10 + 100) * m_baseSpeed / 300f;
-		Vector2 vector = m_afterBonusSpeed * _1 * m_moveDirection;
+		m_afterBonusSpeed = (float)(-p2 * 10 + 100) * m_baseSpeed / 300f;
+		Vector2 vector = m_afterBonusSpeed * p1 * m_moveDirection;
 		m_transform.position += (Vector3)vector;
 	}
 
@@ -104,9 +104,9 @@ public class MiniGameShiLiPoEnemyUIController : UIControllerBase
 		return m_isAlive;
 	}
 
-	public void BeAttacked(int _1)
+	public void BeAttacked(int p1)
 	{
-		m_currentHp -= _1;
+		m_currentHp -= p1;
 		m_currentHp = Mathf.Max(0, m_currentHp);
 		RefreshHPBar();
 		if (m_currentHp == 0)
@@ -121,7 +121,7 @@ public class MiniGameShiLiPoEnemyUIController : UIControllerBase
 		return Vector2.Distance(m_transform.position, m_startPos) >= m_totalDistance;
 	}
 
-	public void OnKilled(List<MiniGameShiLiPoEnemyUIController> _1)
+	public void OnKilled(List<MiniGameShiLiPoEnemyUIController> p1)
 	{
 		PlayDeadAnim(() =>
 		{
@@ -129,27 +129,27 @@ public class MiniGameShiLiPoEnemyUIController : UIControllerBase
 		});
 	}
 
-	public void OnArrive(List<MiniGameShiLiPoEnemyUIController> _1)
+	public void OnArrive(List<MiniGameShiLiPoEnemyUIController> p1)
 	{
 		Clear();
 	}
 
-	public void InitBuffSpine(GameObject _1, GameObject _1)
+	public void InitBuffSpine(GameObject p1, GameObject p2)
 	{
-		GameObject gameObject = UnityEngine.Object.Instantiate(_1, m_monsterDummy.transform);
+		GameObject gameObject = UnityEngine.Object.Instantiate(p1, m_monsterDummy.transform);
 		m_buffHitSpineActor = gameObject.GetComponent<SpineActor>();
-		m_buffHitSpineActor.gameObject.SetActiveSafely(_1: false);
-		GameObject gameObject2 = UnityEngine.Object.Instantiate(_1, m_monsterDummy.transform);
+		m_buffHitSpineActor.gameObject.SetActiveSafely(p2: false);
+		GameObject gameObject2 = UnityEngine.Object.Instantiate(p2, m_monsterDummy.transform);
 		m_buffIceSpineActor = gameObject2.GetComponent<SpineActor>();
 	}
 
 	public void OnShowHitBuffSpine()
 	{
-		m_buffHitSpineActor.gameObject.SetActiveSafely(_1: true);
+		m_buffHitSpineActor.gameObject.SetActiveSafely(p2: true);
 		m_buffHitSpineActor.transform.SetAsLastSibling();
 		m_buffHitSpineActor.Init();
 		StartCoroutine(ShowBuffHitCoroutine());
-		m_buffHitSpineActor.Play("CriticalHit", 0f, _1: false, () =>
+		m_buffHitSpineActor.Play("CriticalHit", 0f, p3: false, () =>
 		{
 		});
 	}
@@ -157,45 +157,45 @@ public class MiniGameShiLiPoEnemyUIController : UIControllerBase
 	private IEnumerator ShowBuffHitCoroutine()
 	{
 		yield return new WaitForSeconds(0.267f);
-		m_buffHitSpineActor.gameObject.SetActiveSafely(_1: false);
+		m_buffHitSpineActor.gameObject.SetActiveSafely(p2: false);
 	}
 
 	public void OnShowIceBuffSpine()
 	{
 		m_buffIceSpineActor.Init();
 		m_buffIceSpineActor.transform.SetAsLastSibling();
-		m_buffIceSpineActor.Play("iceDebuff", 0f, true);
+		m_buffIceSpineActor.Play("iceDebuff", 0f, p3: true);
 	}
 
 	public void OnHideIceBuffSpine()
 	{
-		m_buffIceSpineActor.Play("idle", 0f, true);
+		m_buffIceSpineActor.Play("idle", 0f, p3: true);
 	}
 
-	private void SetSpeed(float _1)
+	private void SetSpeed(float p1)
 	{
-		m_baseSpeed = _1;
+		m_baseSpeed = p1;
 	}
 
-	private void SetStartPos(Vector3 _1)
+	private void SetStartPos(Vector3 p1)
 	{
-		m_startPos = _1;
+		m_startPos = p1;
 		gameObject.transform.position = m_startPos;
 		Vector3 localPosition = gameObject.transform.localPosition;
 		localPosition.z = 0f;
 		gameObject.transform.localPosition = localPosition;
 	}
 
-	private void SetTargetPos(Vector3 _1)
+	private void SetTargetPos(Vector3 p1)
 	{
-		m_targetPos = _1;
+		m_targetPos = p1;
 	}
 
-	private void InitHp(int _1)
+	private void InitHp(int p1)
 	{
-		m_maxHp = _1;
-		m_currentHp = _1;
-		m_hpGroup.SetActiveSafely(_1: true);
+		m_maxHp = p1;
+		m_currentHp = p1;
+		m_hpGroup.SetActiveSafely(p2: true);
 		RefreshHPBar();
 	}
 
@@ -206,24 +206,24 @@ public class MiniGameShiLiPoEnemyUIController : UIControllerBase
 
 	private void PlayMoveAnim()
 	{
-		m_enemySpineActor.Play("move", 0f, false);
+		m_enemySpineActor.Play("move", 0f, p3: false);
 	}
 
-	private void PlayHurtAnim(Action _1 = null)
+	private void PlayHurtAnim(Action p1 = null)
 	{
-		m_enemySpineActor.Play("hurt", 0f, _1: false, _1);
+		m_enemySpineActor.Play("hurt", 0f, p3: false, p1);
 	}
 
-	private void PlayDeadAnim(Action _1 = null)
+	private void PlayDeadAnim(Action p1 = null)
 	{
 		StartCoroutine(HideHPGroup());
-		m_enemySpineActor.Play("dead", 0f, _1: false, _1);
+		m_enemySpineActor.Play("dead", 0f, p3: false, p1);
 	}
 
 	private IEnumerator HideHPGroup()
 	{
 		yield return new WaitForSeconds(0.2f);
-		m_hpGroup.SetActiveSafely(_1: false);
+		m_hpGroup.SetActiveSafely(p2: false);
 	}
 
 	private new void Clear()

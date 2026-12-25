@@ -5,37 +5,37 @@ namespace BlackJack.ProjectU.Common;
 
 public class CondBufFormationFetterFilter : CondBufFilterBase, ICondBufFilter
 {
-	private bool _0024TV;
+	private bool _0024kw;
 
-	private ConfigDataCondBufInfo _0024uV;
+	private ConfigDataCondBufInfo _0024Kw;
 
-	public CondBufFormationFetterFilter(IBattleCompOwner _1, List<int> _1)
-		: base(_1, _1)
+	public CondBufFormationFetterFilter(IBattleCompOwner p1, List<int> p2)
+		: base(p1, p2)
 	{
 	}
 
-	public List<int> _0024KFd(BattleActorChar _1)
+	public List<int> _0024MGd(BattleActorChar p1)
 	{
-		BattleTeamBase battleTeamBase = _1._0024GFC();
-		if (battleTeamBase == null || battleTeamBase._0024hHA() != BattleTeamType.TeamA)
+		BattleTeamBase battleTeamBase = p1._0024cGC();
+		if (battleTeamBase == null || battleTeamBase._0024VHA() != BattleTeamType.TeamA)
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
 		}
-		if (!_0024TV)
+		if (!_0024kw)
 		{
-			_0024GzA(_1);
+			_0024lZA(p1);
 		}
-		if (_0024uV == null || _0024uV.Param1 != (int)_1._0024cFC())
+		if (_0024Kw == null || _0024Kw.Param1 != (int)p1._0024XgC())
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
 		}
-		return _0024uV.BuffList;
+		return _0024Kw.BuffList;
 	}
 
-	private void _0024GzA(BattleActorChar _1)
+	private void _0024lZA(BattleActorChar p1)
 	{
-		List<int> list = m_owner._0024RCd()._0024SxC(_1._0024UJC());
-		foreach (int item in _0024FzA())
+		List<int> list = m_owner._0024TDd()._0024tyC(p1._0024sKC());
+		foreach (int item in _0024kZA())
 		{
 			ConfigDataCondBufInfo configDataCondBufInfo = ConfigDataLoader.Instance.GetConfigDataCondBufInfo(item);
 			if (configDataCondBufInfo.BuffList.Count == 0)
@@ -53,16 +53,16 @@ public class CondBufFormationFetterFilter : CondBufFilterBase, ICondBufFilter
 			}
 			if (num >= configDataCondBufInfo.Param2)
 			{
-				if (_0024uV == null)
+				if (_0024Kw == null)
 				{
-					_0024uV = configDataCondBufInfo;
+					_0024Kw = configDataCondBufInfo;
 				}
-				else if (configDataCondBufInfo.Param2 >= _0024uV.Param2 && (configDataCondBufInfo.Param2 > _0024uV.Param2 || configDataCondBufInfo.ID > _0024uV.ID))
+				else if (configDataCondBufInfo.Param2 >= _0024Kw.Param2 && (configDataCondBufInfo.Param2 > _0024Kw.Param2 || configDataCondBufInfo.ID > _0024Kw.ID))
 				{
-					_0024uV = configDataCondBufInfo;
+					_0024Kw = configDataCondBufInfo;
 				}
 			}
 		}
-		_0024TV = true;
+		_0024kw = true;
 	}
 }

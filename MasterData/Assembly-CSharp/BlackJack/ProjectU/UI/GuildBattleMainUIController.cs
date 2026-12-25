@@ -141,9 +141,9 @@ public class GuildBattleMainUIController : UIControllerBase
 		SetButtonClickListener("m_targetBtn", OnTargetBtnClickCb);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	public void PipelineStart()
@@ -161,14 +161,14 @@ public class GuildBattleMainUIController : UIControllerBase
 		m_battleGroupCtrl.UpdateGuildDefendStates();
 	}
 
-	public void UpdateGuildPositons(bool _1)
+	public void UpdateGuildPositons(bool p1)
 	{
-		m_battleGroupCtrl.UpdateGuildPositons(_1);
+		m_battleGroupCtrl.UpdateGuildPositons(p1);
 	}
 
-	public void GuildPositionAnimating(Action _1)
+	public void GuildPositionAnimating(Action p1)
 	{
-		m_battleGroupCtrl.GuildPositionAnimating(_1);
+		m_battleGroupCtrl.GuildPositionAnimating(p1);
 	}
 
 	public void UpdatePVEItems()
@@ -186,7 +186,7 @@ public class GuildBattleMainUIController : UIControllerBase
 	private void UpdateFog()
 	{
 		bool flag = GuildBattleMainUIUtil.isInvalidStage() || GuildBattleMainUIUtil.isMatch();
-		m_fogUIState.SetToUIStateExtra(flag ? "In" : "Out", false, false);
+		m_fogUIState.SetToUIStateExtra(flag ? "In" : "Out", p2: false, p3: false);
 	}
 
 	private void UpdateApplyInfo()
@@ -201,7 +201,7 @@ public class GuildBattleMainUIController : UIControllerBase
 		}
 		if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			projectUPlayerContext.GamePlayer._0024mxd();
+			projectUPlayerContext.GamePlayer._0024oyd();
 		}
 		ConfigDataGuildBattleInfo guildBattleConfig = GuildBattleMainUIUtil.GetGuildBattleConfig();
 		GuildBattleStage stage = GuildBattleMainUIUtil.GetStage();
@@ -212,9 +212,9 @@ public class GuildBattleMainUIController : UIControllerBase
 				m_stateCtrl.SetToUIStateExtra("Registed");
 				maxValue = projectUPlayerContext?.GetCurrServerTime() ?? maxValue;
 				minValue = GuildBattleMainUIUtil.GetNextSeasonStartTime();
-				empty = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleNextGuildHint);
+				empty = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleNextGuildHint);
 				m_timeUICtrl.UpdateTimer(maxValue, minValue, empty);
-				m_applyTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageApply);
+				m_applyTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleMainStageApply);
 			}
 			else
 			{
@@ -230,8 +230,8 @@ public class GuildBattleMainUIController : UIControllerBase
 		{
 			m_gmText.transform.parent.SetActiveSafely(GuildBattleMainUIUtil.m_showDebugInfo == 1);
 		}
-		bool flag = GuildBattleMainUIUtil.isAfterMatch() && !GuildBattleMainUIUtil.isBattleFinish() && GuildUIUtil.IsMeChairOrVice();
-		m_attackInstructionBtn.SetActiveSafely(flag);
+		bool p = GuildBattleMainUIUtil.isAfterMatch() && !GuildBattleMainUIUtil.isBattleFinish() && GuildUIUtil.IsMeChairOrVice();
+		m_attackInstructionBtn.SetActiveSafely(p);
 		m_attackInstructionRedMark.SetActiveSafely(GuildBattleMainUIUtil.isBattle() && GuildBattleMainUIUtil.GetLastInstructionSeasonId() != GuildBattleMainUIUtil.GetSeasonId());
 	}
 
@@ -243,32 +243,32 @@ public class GuildBattleMainUIController : UIControllerBase
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			projectUPlayerContext.GamePlayer._0024mxd();
+			projectUPlayerContext.GamePlayer._0024oyd();
 		}
 		ConfigDataGuildBattleInfo guildBattleConfig = GuildBattleMainUIUtil.GetGuildBattleConfig();
 		string text = string.Empty;
-		string text2 = string.Empty;
+		string p = string.Empty;
 		if (GuildBattleMainUIUtil.isMatch())
 		{
 			m_stateCtrl.SetToUIStateExtra("Registed");
 			dateTime = guildBattleConfig?.StartTime ?? dateTime;
 			dateTime2 = guildBattleConfig?.DeployStartTime ?? dateTime2;
-			text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleNextGuildHint);
-			m_applyTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageMatch);
+			p = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleNextGuildHint);
+			m_applyTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleMainStageMatch);
 		}
 		else if (GuildBattleMainUIUtil.isDeploy())
 		{
 			m_stateCtrl.SetToUIStateExtra("Preparation");
 			dateTime = guildBattleConfig?.DeployStartTime ?? dateTime;
 			dateTime2 = guildBattleConfig?.DeployFinishTime ?? dateTime2;
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DefendSettingStage);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_DefendSettingStage);
 		}
 		else if (GuildBattleMainUIUtil.isDeployFinish())
 		{
 			m_stateCtrl.SetToUIStateExtra("Preparation");
 			dateTime = guildBattleConfig?.DeployFinishTime ?? dateTime;
 			dateTime2 = guildBattleConfig?.Battle1StartTime ?? dateTime2;
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMiddleBalance);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleMiddleBalance);
 		}
 		else if (GuildBattleMainUIUtil.isBattle())
 		{
@@ -278,22 +278,22 @@ public class GuildBattleMainUIController : UIControllerBase
 			case GuildBattleStage.Battle_1:
 				dateTime = guildBattleConfig?.Battle1StartTime ?? dateTime;
 				dateTime2 = guildBattleConfig?.Battle2StartTime ?? dateTime2;
-				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleBattle), UIUtility.GetSingleChineseNumber(1));
+				text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleBattle), UIUtility.GetSingleChineseNumber(1));
 				break;
 			case GuildBattleStage.Battle_2:
 				dateTime = guildBattleConfig?.Battle2StartTime ?? dateTime;
 				dateTime2 = guildBattleConfig?.Battle3StartTime ?? dateTime2;
-				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleBattle), UIUtility.GetSingleChineseNumber(2));
+				text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleBattle), UIUtility.GetSingleChineseNumber(2));
 				break;
 			case GuildBattleStage.Battle_3:
 				dateTime = guildBattleConfig?.Battle3StartTime ?? dateTime;
 				dateTime2 = guildBattleConfig?.Battle4StartTime ?? dateTime2;
-				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleBattle), UIUtility.GetSingleChineseNumber(3));
+				text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleBattle), UIUtility.GetSingleChineseNumber(3));
 				break;
 			case GuildBattleStage.Battle_4:
 				dateTime = guildBattleConfig?.Battle4StartTime ?? dateTime;
 				dateTime2 = guildBattleConfig?.BalanceStartTime ?? dateTime2;
-				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleBattle), UIUtility.GetSingleChineseNumber(4));
+				text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleBattle), UIUtility.GetSingleChineseNumber(4));
 				break;
 			}
 		}
@@ -302,11 +302,11 @@ public class GuildBattleMainUIController : UIControllerBase
 			m_stateCtrl.SetToUIStateExtra("FightStage");
 			dateTime = guildBattleConfig?.BalanceStartTime ?? dateTime;
 			dateTime2 = guildBattleConfig?.FinishTime ?? dateTime2;
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleBalance);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleBalance);
 		}
 		if (dateTime2 != DateTime.MinValue)
 		{
-			m_timeUICtrl.StartTimer(dateTime, dateTime2, text2);
+			m_timeUICtrl.StartTimer(dateTime, dateTime2, p);
 		}
 		if (!string.IsNullOrEmpty(text))
 		{
@@ -320,8 +320,8 @@ public class GuildBattleMainUIController : UIControllerBase
 			}
 		}
 		bool flag = GuildBattleMainUIUtil.isInvalidStage() || GuildBattleMainUIUtil.isMatch();
-		int num = (flag ? null : projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo())?.ScoreInfo.Score ?? 0;
-		m_rankTxt.text = ((flag || num <= 0) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_None) : MyRank().ToString());
+		int num = (flag ? null : projectUPlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo())?.ScoreInfo.Score ?? 0;
+		m_rankTxt.text = ((flag || num <= 0) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_None) : MyRank().ToString());
 		m_scoreTxt.text = num.ToString();
 	}
 
@@ -341,31 +341,31 @@ public class GuildBattleMainUIController : UIControllerBase
 		m_battleGroupCtrl.UpdateView(stage);
 	}
 
-	private void OnTeamIconClick(GuildExpeditionTeamInfo _1, bool _1, int _1)
+	private void OnTeamIconClick(GuildExpeditionTeamInfo p1, bool p2, int p3)
 	{
 		if (EventOnTeamIconClick != null)
 		{
-			EventOnTeamIconClick(_1, _1, _1);
+			EventOnTeamIconClick(p1, p2, p3);
 		}
 	}
 
-	private void OnGuildItemClickCb(bool _1, GuildBattleStage _1, int _1)
+	private void OnGuildItemClickCb(bool p1, GuildBattleStage p2, int p3)
 	{
 		if (EventOnGuildItemClick != null)
 		{
-			EventOnGuildItemClick(_1, _1, _1);
+			EventOnGuildItemClick(p1, p2, p3);
 		}
 	}
 
-	private void OnNPCItemClickCb(int _1, string _1)
+	private void OnNPCItemClickCb(int p1, string p2)
 	{
 		if (EventOnNPCItemClick != null)
 		{
-			EventOnNPCItemClick(_1, _1);
+			EventOnNPCItemClick(p1, p2);
 		}
 	}
 
-	private void OnEndGroupClickCb(UIControllerBase _1)
+	private void OnEndGroupClickCb(UIControllerBase p1)
 	{
 		m_endGroupClickCount++;
 		CommonUIStateController commonUIStateController = ((null != m_endBtn) ? m_endBtn.GetComponent<CommonUIStateController>() : null);
@@ -381,12 +381,12 @@ public class GuildBattleMainUIController : UIControllerBase
 		}
 	}
 
-	private void OnScoreBtnClickCb(UIControllerBase _1)
+	private void OnScoreBtnClickCb(UIControllerBase p1)
 	{
 		GuildBattleUtil.ShowScoreItemDesc(m_scoreTxt.gameObject);
 	}
 
-	private void OnTargetBtnClickCb(UIControllerBase _1)
+	private void OnTargetBtnClickCb(UIControllerBase p1)
 	{
 		if (m_battleGroup.horizontalNormalizedPosition < 0.95f)
 		{
@@ -396,7 +396,7 @@ public class GuildBattleMainUIController : UIControllerBase
 
 	private int MyRank()
 	{
-		if (!GuildBattleMainUIUtil.IsInGuild(_1: false))
+		if (!GuildBattleMainUIUtil.IsInGuild(p1: false))
 		{
 			return 0;
 		}
@@ -409,8 +409,8 @@ public class GuildBattleMainUIController : UIControllerBase
 			m_entityLst = new List<IGuildBattleBalanceUnit>();
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo();
-		GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo();
+		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = projectUPlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityStaticInfo();
+		GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = projectUPlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo();
 		m_myEntity.GuildInfo = guildBattleEntityStaticInfo.BasicInfo.GuildInfo;
 		m_myEntity.GradeScore = guildBattleEntityStaticInfo.BasicInfo.GradeScore;
 		m_myEntity.Score = guildBattleEntityDynamicInfo.ScoreInfo.Score;
@@ -420,11 +420,11 @@ public class GuildBattleMainUIController : UIControllerBase
 		m_myEntity.SeasonTotalScore = guildBattleEntityDynamicInfo.ScoreInfo.SeasonTotalScore;
 		m_entityLst.Clear();
 		m_entityLst.Add(m_myEntity);
-		for (int i = 0; i < projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList.Count; i++)
+		for (int i = 0; i < projectUPlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList.Count; i++)
 		{
-			m_entityLst.Add(projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList.get_Item(i));
+			m_entityLst.Add(projectUPlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList.get_Item(i));
 		}
-		GuildBattleHelper._0024xIb(m_entityLst);
+		GuildBattleHelper._0024dJb(m_entityLst);
 		return m_entityLst.IndexOf(m_myEntity) + 1;
 	}
 }

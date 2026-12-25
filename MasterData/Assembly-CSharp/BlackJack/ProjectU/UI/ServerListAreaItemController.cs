@@ -30,20 +30,20 @@ public class ServerListAreaItemController : UIControllerBase
 		SetButtonClickListener("m_confirm", OnConfirm);
 	}
 
-	public void UpdateInfo(LoginUIServerInfo.AreaInfo _1)
+	public void UpdateInfo(LoginUIServerInfo.AreaInfo p1)
 	{
-		m_areaInfo = _1;
-		m_areaName.text = _1.m_areaName;
+		m_areaInfo = p1;
+		m_areaName.text = p1.m_areaName;
 	}
 
-	public void Select(int _1)
+	public void Select(int p1)
 	{
-		Select(m_areaInfo.m_areaId == _1);
+		Select(m_areaInfo.m_areaId == p1);
 	}
 
-	public void Select(bool _1)
+	public void Select(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_uiState.SetToUIStateExtra("Select");
 		}
@@ -53,7 +53,7 @@ public class ServerListAreaItemController : UIControllerBase
 		}
 	}
 
-	private void OnConfirm(UIControllerBase _1)
+	private void OnConfirm(UIControllerBase p1)
 	{
 		if (EventOnAreaSelected != null)
 		{

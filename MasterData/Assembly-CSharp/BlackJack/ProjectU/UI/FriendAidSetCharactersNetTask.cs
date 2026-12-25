@@ -8,10 +8,10 @@ public sealed class FriendAidSetCharactersNetTask : NetWorkTaskBase
 {
 	private List<int> m_charIdLst = new List<int>();
 
-	public FriendAidSetCharactersNetTask(List<int> _1)
+	public FriendAidSetCharactersNetTask(List<int> p1)
 	{
 		m_charIdLst.Clear();
-		m_charIdLst.AddRange(_1);
+		m_charIdLst.AddRange(p1);
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -35,9 +35,9 @@ public sealed class FriendAidSetCharactersNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendFriendAidSetCharactersReq(m_charIdLst);
 	}
 
-	protected void OnBattlePracticeDeclineAck(int _1)
+	protected void OnBattlePracticeDeclineAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

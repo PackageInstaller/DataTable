@@ -109,16 +109,16 @@ public sealed class ConfigDataWorldGroupInfo : IMessage<ConfigDataWorldGroupInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWorldGroupInfo(ConfigDataWorldGroupInfo _1)
+	public ConfigDataWorldGroupInfo(ConfigDataWorldGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		Desc_ = _1.Desc_;
-		Progress_ = _1.Progress_.Clone();
-		BattleEventProgress_ = _1.BattleEventProgress_.Clone();
-		TreasureBoxEventProgress_ = _1.TreasureBoxEventProgress_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		Desc_ = p1.Desc_;
+		Progress_ = p1.Progress_.Clone();
+		BattleEventProgress_ = p1.BattleEventProgress_.Clone();
+		TreasureBoxEventProgress_ = p1.TreasureBoxEventProgress_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -128,47 +128,47 @@ public sealed class ConfigDataWorldGroupInfo : IMessage<ConfigDataWorldGroupInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWorldGroupInfo);
+		return Equals(p1 as ConfigDataWorldGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWorldGroupInfo _1)
+	public bool Equals(ConfigDataWorldGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (Desc != _1.Desc)
+		if (Desc != p1.Desc)
 		{
 			return false;
 		}
-		if (!Progress_.Equals(_1.Progress_))
+		if (!Progress_.Equals(p1.Progress_))
 		{
 			return false;
 		}
-		if (!BattleEventProgress_.Equals(_1.BattleEventProgress_))
+		if (!BattleEventProgress_.Equals(p1.BattleEventProgress_))
 		{
 			return false;
 		}
-		if (!TreasureBoxEventProgress_.Equals(_1.TreasureBoxEventProgress_))
+		if (!TreasureBoxEventProgress_.Equals(p1.TreasureBoxEventProgress_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -204,29 +204,29 @@ public sealed class ConfigDataWorldGroupInfo : IMessage<ConfigDataWorldGroupInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (Desc.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Desc);
+			p1.WriteRawTag(34);
+			p1.WriteString(Desc);
 		}
-		Progress_.WriteTo(_1, _repeated_Progress_codec);
-		BattleEventProgress_.WriteTo(_1, _repeated_BattleEventProgress_codec);
-		TreasureBoxEventProgress_.WriteTo(_1, _repeated_TreasureBoxEventProgress_codec);
+		Progress_.WriteTo(p1, _repeated_Progress_codec);
+		BattleEventProgress_.WriteTo(p1, _repeated_BattleEventProgress_codec);
+		TreasureBoxEventProgress_.WriteTo(p1, _repeated_TreasureBoxEventProgress_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -257,28 +257,28 @@ public sealed class ConfigDataWorldGroupInfo : IMessage<ConfigDataWorldGroupInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWorldGroupInfo _1)
+	public void MergeFrom(ConfigDataWorldGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
-		if (_1.Desc.Length != 0)
+		if (p1.Desc.Length != 0)
 		{
-			Desc = _1.Desc;
+			Desc = p1.Desc;
 		}
 		if (Progress_ == CommonFields.DefaultIntPairs)
 		{
 			Progress_ = CommonFields.TempIntPairs;
-			Progress_.Add(_1.Progress_);
+			Progress_.Add(p1.Progress_);
 			if (Progress_.Count != 0)
 			{
 				CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -290,12 +290,12 @@ public sealed class ConfigDataWorldGroupInfo : IMessage<ConfigDataWorldGroupInfo
 		}
 		else
 		{
-			Progress_.Add(_1.Progress_);
+			Progress_.Add(p1.Progress_);
 		}
 		if (BattleEventProgress_ == CommonFields.DefaultInts)
 		{
 			BattleEventProgress_ = CommonFields.TempInts;
-			BattleEventProgress_.Add(_1.BattleEventProgress_);
+			BattleEventProgress_.Add(p1.BattleEventProgress_);
 			if (BattleEventProgress_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -307,12 +307,12 @@ public sealed class ConfigDataWorldGroupInfo : IMessage<ConfigDataWorldGroupInfo
 		}
 		else
 		{
-			BattleEventProgress_.Add(_1.BattleEventProgress_);
+			BattleEventProgress_.Add(p1.BattleEventProgress_);
 		}
 		if (TreasureBoxEventProgress_ == CommonFields.DefaultInts)
 		{
 			TreasureBoxEventProgress_ = CommonFields.TempInts;
-			TreasureBoxEventProgress_.Add(_1.TreasureBoxEventProgress_);
+			TreasureBoxEventProgress_.Add(p1.TreasureBoxEventProgress_);
 			if (TreasureBoxEventProgress_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -324,36 +324,36 @@ public sealed class ConfigDataWorldGroupInfo : IMessage<ConfigDataWorldGroupInfo
 		}
 		else
 		{
-			TreasureBoxEventProgress_.Add(_1.TreasureBoxEventProgress_);
+			TreasureBoxEventProgress_.Add(p1.TreasureBoxEventProgress_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				Desc = string.Intern(_1.ReadString());
+				Desc = string.Intern(p1.ReadString());
 				break;
 			case 42u:
 				if (Progress_ == CommonFields.DefaultIntPairs)
 				{
 					Progress_ = CommonFields.TempIntPairs;
-					Progress_.AddEntriesFrom(_1, _repeated_Progress_codec);
+					Progress_.AddEntriesFrom(p1, _repeated_Progress_codec);
 					if (Progress_.Count != 0)
 					{
 						CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -365,7 +365,7 @@ public sealed class ConfigDataWorldGroupInfo : IMessage<ConfigDataWorldGroupInfo
 				}
 				else
 				{
-					Progress_.AddEntriesFrom(_1, _repeated_Progress_codec);
+					Progress_.AddEntriesFrom(p1, _repeated_Progress_codec);
 				}
 				break;
 			case 48u:
@@ -373,7 +373,7 @@ public sealed class ConfigDataWorldGroupInfo : IMessage<ConfigDataWorldGroupInfo
 				if (BattleEventProgress_ == CommonFields.DefaultInts)
 				{
 					BattleEventProgress_ = CommonFields.TempInts;
-					BattleEventProgress_.AddEntriesFrom(_1, _repeated_BattleEventProgress_codec);
+					BattleEventProgress_.AddEntriesFrom(p1, _repeated_BattleEventProgress_codec);
 					if (BattleEventProgress_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -385,7 +385,7 @@ public sealed class ConfigDataWorldGroupInfo : IMessage<ConfigDataWorldGroupInfo
 				}
 				else
 				{
-					BattleEventProgress_.AddEntriesFrom(_1, _repeated_BattleEventProgress_codec);
+					BattleEventProgress_.AddEntriesFrom(p1, _repeated_BattleEventProgress_codec);
 				}
 				break;
 			case 56u:
@@ -393,7 +393,7 @@ public sealed class ConfigDataWorldGroupInfo : IMessage<ConfigDataWorldGroupInfo
 				if (TreasureBoxEventProgress_ == CommonFields.DefaultInts)
 				{
 					TreasureBoxEventProgress_ = CommonFields.TempInts;
-					TreasureBoxEventProgress_.AddEntriesFrom(_1, _repeated_TreasureBoxEventProgress_codec);
+					TreasureBoxEventProgress_.AddEntriesFrom(p1, _repeated_TreasureBoxEventProgress_codec);
 					if (TreasureBoxEventProgress_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -405,7 +405,7 @@ public sealed class ConfigDataWorldGroupInfo : IMessage<ConfigDataWorldGroupInfo
 				}
 				else
 				{
-					TreasureBoxEventProgress_.AddEntriesFrom(_1, _repeated_TreasureBoxEventProgress_codec);
+					TreasureBoxEventProgress_.AddEntriesFrom(p1, _repeated_TreasureBoxEventProgress_codec);
 				}
 				break;
 			}

@@ -17,22 +17,22 @@ public class FormationCheckCharacterReqNetTask : BattleNetTaskBase
 
 	private readonly List<PlayerTeamBattleFormationInfo.ReInforceItem> m_reinforceItems = new List<PlayerTeamBattleFormationInfo.ReInforceItem>();
 
-	public FormationCheckCharacterReqNetTask(int _1, List<PlayerTeamBattleFormationInfo.Item> _1, List<PlayerTeamBattleFormationInfo.FaBaoItem> _1, PlayerTeamBattleFormationInfo.HuanShouItem _1, List<PlayerTeamBattleFormationInfo.ReInforceItem> _1)
+	public FormationCheckCharacterReqNetTask(int p1, List<PlayerTeamBattleFormationInfo.Item> p2, List<PlayerTeamBattleFormationInfo.FaBaoItem> p3, PlayerTeamBattleFormationInfo.HuanShouItem p4, List<PlayerTeamBattleFormationInfo.ReInforceItem> p5)
 	{
-		m_battleSceneId = _1;
-		if (_1 != null)
+		m_battleSceneId = p1;
+		if (p2 != null)
 		{
-			m_members.AddRange(_1);
+			m_members.AddRange(p2);
 		}
-		if (_1 != null)
+		if (p3 != null)
 		{
-			m_faBaoItems.AddRange(_1);
+			m_faBaoItems.AddRange(p3);
 		}
-		if (_1 != null)
+		if (p5 != null)
 		{
-			m_reinforceItems.AddRange(_1);
+			m_reinforceItems.AddRange(p5);
 		}
-		m_huanShouItem = _1;
+		m_huanShouItem = p4;
 	}
 
 	protected override void RegisterNetworkEvent()

@@ -10,9 +10,9 @@ public class JianghuStarNumUIController : UIControllerBase
 	[AutoBind("./StarGroup0", AutoBindAttribute.InitState.NotInit, false)]
 	private CommonUIStateController m_starGroup0;
 
-	public void SetStarNumber(int _1)
+	public void SetStarNumber(int p1)
 	{
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
-		m_starGroup0.SetToUIStateExtra(staticActor._0024BFC().ToString());
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
+		m_starGroup0.SetToUIStateExtra(staticActor._0024xgC().ToString());
 	}
 }

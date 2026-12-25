@@ -40,11 +40,11 @@ public class GuildBattleDefendSettingUIController : GuildBattleDefendSettingBase
 		base.OnBindFiledsCompleted();
 	}
 
-	protected override void OnPoolObjectCreated(string _1, GameObject _1)
+	protected override void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("GuildBattleDefendSettingItem" != _1))
+		if (!("GuildBattleDefendSettingItem" != p1))
 		{
-			GuildBattleDefendSettingItemUIController component = _1.GetComponent<GuildBattleDefendSettingItemUIController>();
+			GuildBattleDefendSettingItemUIController component = p2.GetComponent<GuildBattleDefendSettingItemUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnRewardItemFill);
 			component.EventOnEditButtonClick += OnEditButtonClick;
@@ -56,21 +56,21 @@ public class GuildBattleDefendSettingUIController : GuildBattleDefendSettingBase
 		}
 	}
 
-	protected override void OnRewardItemFill(UIControllerBase _1)
+	protected override void OnRewardItemFill(UIControllerBase p1)
 	{
-		GuildBattleDefendSettingItemUIController guildBattleDefendSettingItemUIController = _1 as GuildBattleDefendSettingItemUIController;
+		GuildBattleDefendSettingItemUIController guildBattleDefendSettingItemUIController = p1 as GuildBattleDefendSettingItemUIController;
 		if (!(guildBattleDefendSettingItemUIController == null) && m_formationInfoList.Count > guildBattleDefendSettingItemUIController.Index && m_formationInfoList.Count > 0)
 		{
-			guildBattleDefendSettingItemUIController.UpdateItem(m_formationInfoList.get_Item(guildBattleDefendSettingItemUIController.Index), GuildBattleUtil.CanEditDefFormation(), m_selectIndex == guildBattleDefendSettingItemUIController.Index, false, true);
+			guildBattleDefendSettingItemUIController.UpdateItem(m_formationInfoList.get_Item(guildBattleDefendSettingItemUIController.Index), GuildBattleUtil.CanEditDefFormation(), m_selectIndex == guildBattleDefendSettingItemUIController.Index, p4: false);
 		}
 	}
 
-	public override void UpdatePanel(List<GuildBattleDefFormationSimpleInfo> _1, bool _1)
+	public override void UpdatePanel(List<GuildBattleDefFormationSimpleInfo> p1, bool p2)
 	{
-		base.UpdatePanel(_1, _1);
+		base.UpdatePanel(p1, p2);
 		GuildBattleAttackIndexInfo guildBattleAttackIndexInfo = GuildBattleUtil.GetGuildBattleAttackIndexInfo(0uL);
 		int num = 0;
-		foreach (GuildBattleDefFormationSimpleInfo item in _1)
+		foreach (GuildBattleDefFormationSimpleInfo item in p1)
 		{
 			if (item != null && (guildBattleAttackIndexInfo == null || guildBattleAttackIndexInfo.AttackIdx <= item.Index))
 			{
@@ -95,43 +95,43 @@ public class GuildBattleDefendSettingUIController : GuildBattleDefendSettingBase
 		return m_selectIndex = ((attackIdx >= m_formationInfoList.Count) ? (m_formationInfoList.Count - 1) : attackIdx);
 	}
 
-	private void OnEditButtonClick(int _1)
+	private void OnEditButtonClick(int p1)
 	{
 		if (EventOnEditButtonClick != null)
 		{
-			EventOnEditButtonClick(_1);
+			EventOnEditButtonClick(p1);
 		}
 	}
 
-	private void OnCancelButtonClick(int _1)
+	private void OnCancelButtonClick(int p1)
 	{
 		if (EventOnCancelButtonClick != null)
 		{
-			EventOnCancelButtonClick(_1);
+			EventOnCancelButtonClick(p1);
 		}
 	}
 
-	private void OnDeployButtonClick(int _1)
+	private void OnDeployButtonClick(int p1)
 	{
 		if (EventOnDeployButtonClick != null)
 		{
-			EventOnDeployButtonClick(_1);
+			EventOnDeployButtonClick(p1);
 		}
 	}
 
-	private void OnSimulationButtonClick(int _1)
+	private void OnSimulationButtonClick(int p1)
 	{
 		if (EventOnSimulationButtonClick != null)
 		{
-			EventOnSimulationButtonClick(_1);
+			EventOnSimulationButtonClick(p1);
 		}
 	}
 
-	private void OnReplayButtonClick(int _1)
+	private void OnReplayButtonClick(int p1)
 	{
 		if (EventOnReplayButtonClick != null)
 		{
-			EventOnReplayButtonClick(_1);
+			EventOnReplayButtonClick(p1);
 		}
 	}
 }

@@ -48,56 +48,56 @@ public class SouShenDrawCardUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartTask(Action<bool> _1 = null)
+	public static void StartTask(Action<bool> p1 = null)
 	{
-		DrawCard((bool flag, List<int> list) =>
+		DrawCard((bool flag, List<int> p2) =>
 		{
 			if (flag)
 			{
 				UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SouShenDrawCardUITask).Name);
-				uIIntentCustom.SetParam("p0", list);
-				Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
-				UIManager.Instance.StartUITask(uIIntentCustom, _1: false, _1: false, null, _1);
+				uIIntentCustom.SetParam("p0", p2);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
+				UIManager.Instance.StartUITask(uIIntentCustom, p2: false, p3: false, null, p1);
 			}
-			else if (_1 != null)
+			else if (p1 != null)
 			{
-				_1(obj: false);
+				p1(obj: false);
 			}
 		});
 	}
 
-	private static void DrawCard(Action<bool, List<int>> _1)
+	private static void DrawCard(Action<bool, List<int>> p1)
 	{
-		int num = GameStaticVar.gamePlayer._0024cEe();
-		SouShenDrawCardNetTask netTask = new SouShenDrawCardNetTask(num);
+		int p2 = GameStaticVar.gamePlayer._0024KFe();
+		SouShenDrawCardNetTask netTask = new SouShenDrawCardNetTask(p2);
 		netTask.EventOnStop += (Task task) =>
 		{
 			SouShenDrawCardNetTask souShenDrawCardNetTask = task as SouShenDrawCardNetTask;
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1(netTask.Result == 0, souShenDrawCardNetTask.Cards);
+				p1(netTask.Result == 0, souShenDrawCardNetTask.Cards);
 			}
 		};
 		netTask.Start();
 	}
 
-	public SouShenDrawCardUITask(string _1)
+	public SouShenDrawCardUITask(string p1)
 		: base(typeof(SouShenDrawCardUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_showAni = true;
-		AnalyzeParam(_1);
-		return base.OnStart(_1, _1);
+		AnalyzeParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		m_showAni = true;
-		AnalyzeParam(_1);
-		return base.OnResume(_1, _1);
+		AnalyzeParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -129,7 +129,7 @@ public class SouShenDrawCardUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_mainCtrl.SetActiveSafely(_1: false);
+			m_mainCtrl.SetActiveSafely(p2: false);
 			LockUITask.ShowLockUI(LockUIType.GameLock);
 			MonoSingleton<TimelineManager>.Instance.PlayTimeline(m_timeLineId, Vector3.zero, Vector3.zero, DirectorWrapMode.None, PlayTimelineEnd);
 		}
@@ -140,9 +140,9 @@ public class SouShenDrawCardUITask : UITask
 		m_mainCtrl.UpdateView(m_cardData);
 	}
 
-	private void AnalyzeParam(UIIntent _1)
+	private void AnalyzeParam(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			List<int> classParam = uIIntentCustom.GetClassParam<List<int>>("p0");
 			UpdateCardData(classParam);
@@ -150,61 +150,61 @@ public class SouShenDrawCardUITask : UITask
 		}
 	}
 
-	private void PlayTimelineEnd(int _1)
+	private void PlayTimelineEnd(int p1)
 	{
-		m_mainCtrl.SetActiveSafely(_1: true);
+		m_mainCtrl.SetActiveSafely(p2: true);
 		LockUITask.HideLockUI();
 		if (m_showAni)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(), _1: true, OnMainShowEnd);
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(), p2: true, OnMainShowEnd);
 		}
 		m_showAni = false;
 	}
 
-	private void UpdateCardData(List<int> _1)
+	private void UpdateCardData(List<int> p1)
 	{
 		m_cardData.Clear();
-		m_cardData.AddRange(_1);
+		m_cardData.AddRange(p1);
 	}
 
-	private void OnMainShowEnd(UIProcess _1, bool _1)
+	private void OnMainShowEnd(UIProcess p1, bool p2)
 	{
-		EnableUIInput(false, false);
+		EnableUIInput(p1: false, p2: false);
 		m_mainCtrl.PlayCardAni(CardPlayEnd);
 	}
 
 	private void CardPlayEnd()
 	{
-		EnableUIInput(true, true);
+		EnableUIInput(p1: true, p2: true);
 	}
 
-	private void OnJumpOverClick(UIControllerBase _1)
+	private void OnJumpOverClick(UIControllerBase p1)
 	{
 		m_mainCtrl.JumpCardAni();
 	}
 
-	private void OnContinueClick(UIControllerBase _1)
+	private void OnContinueClick(UIControllerBase p1)
 	{
-		if (GameStaticVar.gamePlayer._0024cEe() > 0)
+		if (GameStaticVar.gamePlayer._0024KFe() > 0)
 		{
 			DrawCard(DrawCardEnd);
 		}
 	}
 
-	private void DrawCardEnd(bool _1, List<int> _1)
+	private void DrawCardEnd(bool p1, List<int> p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			UpdateCardData(_1);
+			UpdateCardData(p2);
 			m_showAni = true;
-			StartUpdatePipeLine(null, true);
-			Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+			StartUpdatePipeLine(null, p2: true);
+			Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 		}
 	}
 
-	private void OnOkClick(UIControllerBase _1)
+	private void OnOkClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

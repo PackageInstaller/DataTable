@@ -8,9 +8,9 @@ public class DreamSealStartBattleNetTask : NetWorkTaskBase
 {
 	private readonly int m_levelID;
 
-	public DreamSealStartBattleNetTask(int _1)
+	public DreamSealStartBattleNetTask(int p1)
 	{
-		m_levelID = _1;
+		m_levelID = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -31,7 +31,7 @@ public class DreamSealStartBattleNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnRecBattleStart(int _1, int _1)
+	private void OnRecBattleStart(int p1, int p2)
 	{
 		Stop();
 	}

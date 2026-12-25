@@ -63,38 +63,38 @@ public class UpgradeItemInputCtrl : UIControllerBase
 		m_slideCount.onValueChanged.AddListener(OnSlideChange);
 		m_btnConfirm.onClick.AddListener(OnConfirm);
 		m_btnFull.onClick.AddListener(OnFull);
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_itemRoot.transform);
-		PrefabControllerCreater.CreateAllControllers(gameObject);
-		itemCtrl = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_itemRoot.transform);
+		PrefabControllerCreater.CreateAllControllers(p);
+		itemCtrl = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(p);
 		m_btnBack.onClick.AddListener(OnClose);
 	}
 
-	public void Show(BagItem _1, int _1, int _1, int _1)
+	public void Show(BagItem p1, int p2, int p3, int p4)
 	{
-		itemCtrl.SetItemInfo(_1, _1: false, CharacterDetailDataType.Normal);
+		itemCtrl.SetItemInfo(p1, p2: false);
 		itemCtrl.RegisterDefaultItemClick();
 		m_panelState.SetToUIStateExtra("Show");
-		m_curItem = _1;
-		m_countTxt.text = _1.m_count.ToString();
-		m_txtName.text = ConfigDataUtils._0024MGb(_1.ItemConfig.ItemNameStrKey);
-		m_curCount = _1;
-		m_perexp = _1;
-		m_maxcount = _1;
+		m_curItem = p1;
+		m_countTxt.text = p1.m_count.ToString();
+		m_txtName.text = ConfigDataUtils._0024Shb(p1.ItemConfig.ItemNameStrKey);
+		m_curCount = p2;
+		m_perexp = p3;
+		m_maxcount = p4;
 		bLockCount = true;
-		m_slideCount.value = (float)_1 / (float)_1.m_count;
+		m_slideCount.value = (float)p2 / (float)p1.m_count;
 		bLockCount = false;
 		m_valueTxt.text = m_perexp.ToString();
-		m_usecountTxt.text = $"{_1}/{_1.m_count}";
+		m_usecountTxt.text = $"{p2}/{p1.m_count}";
 	}
 
-	private void OnSlideChange(float _1)
+	private void OnSlideChange(float p1)
 	{
 		if (bLockCount)
 		{
 			return;
 		}
 		int curCount = m_curCount;
-		m_curCount = (int)Math.Ceiling(_1 * (float)m_curItem.m_count);
+		m_curCount = (int)Math.Ceiling(p1 * (float)m_curItem.m_count);
 		if (m_curCount > m_maxcount)
 		{
 			m_curCount = m_maxcount;

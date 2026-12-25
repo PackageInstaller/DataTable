@@ -9,23 +9,23 @@ public class CommentDataSectionBase : DataSection
 
 	protected readonly Dictionary<int, PlayerCharCommentEntry> m_commentEntries = new Dictionary<int, PlayerCharCommentEntry>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Comment;
 	}
 
-	public bool _0024oUc(DateTime _1)
+	public bool _0024jVc(DateTime p1)
 	{
 		if (m_bannedTime != DateTime.MinValue)
 		{
-			return m_bannedTime >= _1;
+			return m_bannedTime >= p1;
 		}
 		return false;
 	}
 
-	public PlayerCharCommentEntry _0024OUc(int _1)
+	public PlayerCharCommentEntry _0024JVc(int p1)
 	{
-		m_commentEntries.TryGetValue(_1, out var value);
+		m_commentEntries.TryGetValue(p1, out var value);
 		return value;
 	}
 }

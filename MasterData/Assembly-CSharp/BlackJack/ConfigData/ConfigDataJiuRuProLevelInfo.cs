@@ -131,16 +131,16 @@ public sealed class ConfigDataJiuRuProLevelInfo : IMessage<ConfigDataJiuRuProLev
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataJiuRuProLevelInfo(ConfigDataJiuRuProLevelInfo _1)
+	public ConfigDataJiuRuProLevelInfo(ConfigDataJiuRuProLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LevelNum_ = _1.LevelNum_;
-		GroupId_ = _1.GroupId_;
-		LevelRuleId_ = _1.LevelRuleId_;
-		AffixNum_ = _1.AffixNum_;
-		IsNode_ = _1.IsNode_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LevelNum_ = p1.LevelNum_;
+		GroupId_ = p1.GroupId_;
+		LevelRuleId_ = p1.LevelRuleId_;
+		AffixNum_ = p1.AffixNum_;
+		IsNode_ = p1.IsNode_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -150,47 +150,47 @@ public sealed class ConfigDataJiuRuProLevelInfo : IMessage<ConfigDataJiuRuProLev
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataJiuRuProLevelInfo);
+		return Equals(p1 as ConfigDataJiuRuProLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataJiuRuProLevelInfo _1)
+	public bool Equals(ConfigDataJiuRuProLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (LevelNum != _1.LevelNum)
+		if (LevelNum != p1.LevelNum)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (LevelRuleId != _1.LevelRuleId)
+		if (LevelRuleId != p1.LevelRuleId)
 		{
 			return false;
 		}
-		if (AffixNum != _1.AffixNum)
+		if (AffixNum != p1.AffixNum)
 		{
 			return false;
 		}
-		if (IsNode != _1.IsNode)
+		if (IsNode != p1.IsNode)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -235,41 +235,41 @@ public sealed class ConfigDataJiuRuProLevelInfo : IMessage<ConfigDataJiuRuProLev
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LevelNum != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LevelNum);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LevelNum);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(GroupId);
 		}
 		if (LevelRuleId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(LevelRuleId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(LevelRuleId);
 		}
 		if (AffixNum != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(AffixNum);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(AffixNum);
 		}
 		if (IsNode)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsNode);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsNode);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -309,66 +309,66 @@ public sealed class ConfigDataJiuRuProLevelInfo : IMessage<ConfigDataJiuRuProLev
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataJiuRuProLevelInfo _1)
+	public void MergeFrom(ConfigDataJiuRuProLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.LevelNum != 0)
+			if (p1.LevelNum != 0)
 			{
-				LevelNum = _1.LevelNum;
+				LevelNum = p1.LevelNum;
 			}
-			if (_1.GroupId != 0)
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			if (_1.LevelRuleId != 0)
+			if (p1.LevelRuleId != 0)
 			{
-				LevelRuleId = _1.LevelRuleId;
+				LevelRuleId = p1.LevelRuleId;
 			}
-			if (_1.AffixNum != 0)
+			if (p1.AffixNum != 0)
 			{
-				AffixNum = _1.AffixNum;
+				AffixNum = p1.AffixNum;
 			}
-			if (_1.IsNode)
+			if (p1.IsNode)
 			{
-				IsNode = _1.IsNode;
+				IsNode = p1.IsNode;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelNum = _1.ReadInt32();
+				LevelNum = p1.ReadInt32();
 				break;
 			case 32u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 40u:
-				LevelRuleId = _1.ReadInt32();
+				LevelRuleId = p1.ReadInt32();
 				break;
 			case 48u:
-				AffixNum = _1.ReadInt32();
+				AffixNum = p1.ReadInt32();
 				break;
 			case 56u:
-				IsNode = _1.ReadBool();
+				IsNode = p1.ReadBool();
 				break;
 			}
 		}

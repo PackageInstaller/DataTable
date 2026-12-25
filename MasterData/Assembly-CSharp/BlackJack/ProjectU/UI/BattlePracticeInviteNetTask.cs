@@ -17,13 +17,13 @@ public class BattlePracticeInviteNetTask : NetWorkTaskBase
 
 	public int OverdueTime { get; set; }
 
-	public BattlePracticeInviteNetTask(string _1, int _1, int _1 = 17, int _1 = 0, int _1 = 0)
+	public BattlePracticeInviteNetTask(string p1, int p2, int p3 = 17, int p4 = 0, int p5 = 0)
 	{
-		m_targetUserId = _1;
-		m_practiceMode = _1;
-		m_battleType = _1;
-		m_battleMode = _1;
-		m_sceneId = _1;
+		m_targetUserId = p1;
+		m_practiceMode = p2;
+		m_battleType = p3;
+		m_battleMode = p4;
+		m_sceneId = p5;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -47,10 +47,10 @@ public class BattlePracticeInviteNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendArenaBattleInviteReq(m_targetUserId, m_practiceMode, m_battleType, m_battleMode, m_sceneId);
 	}
 
-	protected void OnBattlePracticeInviteAck(int _1, int _1)
+	protected void OnBattlePracticeInviteAck(int p1, int p2)
 	{
-		Result = _1;
-		OverdueTime = _1;
+		Result = p1;
+		OverdueTime = p2;
 		OnTransactionComplete();
 	}
 }

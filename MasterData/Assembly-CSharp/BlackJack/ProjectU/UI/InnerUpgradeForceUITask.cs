@@ -41,29 +41,29 @@ public class InnerUpgradeForceUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_controllerArray;
 
-	public static void StartTask(int _1, bool _1 = false, UIIntent _1 = null)
+	public static void StartTask(int p1, bool p2 = false, UIIntent p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "InnerUpgradeForceUITask");
-		uIIntentReturnable.SetParam("charId", _1);
-		uIIntentReturnable.SetParam("showOpenResult", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, "InnerUpgradeForceUITask");
+		uIIntentReturnable.SetParam("charId", p1);
+		uIIntentReturnable.SetParam("showOpenResult", p2);
 		UIManager.Instance.StartUITask(uIIntentReturnable);
 	}
 
-	public InnerUpgradeForceUITask(string _1)
-		: base(_1)
+	public InnerUpgradeForceUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeline(_1);
-		return base.OnResume(_1, _1);
+		InitPipeline(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeline(_1);
-		return base.OnStart(_1, _1);
+		InitPipeline(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void UpdateView()
@@ -71,7 +71,7 @@ public class InnerUpgradeForceUITask : UITask
 		UIIntentCustom uIIntentCustom = m_currIntent as UIIntentCustom;
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_charId, m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume);
 		if (uIIntentCustom.GetStructParam<bool>("showOpenResult"))
@@ -90,15 +90,15 @@ public class InnerUpgradeForceUITask : UITask
 		m_mainCtrl.EventLightUnitBtnClick += OnInnerForceRefinedUnitLight;
 	}
 
-	private void InitPipeline(UIIntent _1)
+	private void InitPipeline(UIIntent p1)
 	{
-		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
+		UIIntentCustom uIIntentCustom = p1 as UIIntentCustom;
 		m_charId = uIIntentCustom.GetStructParam<int>("charId");
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			m_mainCtrl.Close();
 			Pause();
@@ -106,12 +106,12 @@ public class InnerUpgradeForceUITask : UITask
 		});
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_InnerForce);
 	}
 
-	private void OnInnerForceRefinedUnitLight(int _1)
+	private void OnInnerForceRefinedUnitLight(int p1)
 	{
 		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(m_charId);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
@@ -119,25 +119,25 @@ public class InnerUpgradeForceUITask : UITask
 		{
 			return;
 		}
-		int _2 = 0;
-		bool flag = projectUPlayerContext.GamePlayer._0024GnD(m_charId, _1, out _2);
-		Debug.Log("InnerUpgrade OnInnerForceRefinedUnitLight errCode=" + _2 + " canLight=" + flag + " slotId=" + _1 + " charId=" + m_charId);
+		int p2 = 0;
+		bool flag = projectUPlayerContext.GamePlayer._0024IoD(m_charId, p1, out p2);
+		Debug.Log("InnerUpgrade OnInnerForceRefinedUnitLight errCode=" + p2 + " canLight=" + flag + " slotId=" + p1 + " charId=" + m_charId);
 		if (flag)
 		{
-			CharacterInnerForceRefinedUnitLightNetTask characterInnerForceRefinedUnitLightNetTask = new CharacterInnerForceRefinedUnitLightNetTask(m_charId, _1);
+			CharacterInnerForceRefinedUnitLightNetTask characterInnerForceRefinedUnitLightNetTask = new CharacterInnerForceRefinedUnitLightNetTask(m_charId, p1);
 			characterInnerForceRefinedUnitLightNetTask.EventOnStop += (Task task) =>
 			{
 				CharacterInnerForceRefinedUnitLightNetTask characterInnerForceRefinedUnitLightNetTask2 = task as CharacterInnerForceRefinedUnitLightNetTask;
 				if (characterInnerForceRefinedUnitLightNetTask2.Result == 0)
 				{
 					AudioPlayUtility.PlaySoundIndependently("Play_ui_system01_yingling_wunei_click_03huayun");
-					m_mainCtrl.UpdateProperties(_1);
-					EnableUIInput(false, false);
-					m_mainCtrl.ShowActiveState(_1, () =>
+					m_mainCtrl.UpdateProperties(p1);
+					EnableUIInput(p1: false, p2: false);
+					m_mainCtrl.ShowActiveState(p1, () =>
 					{
 						if (State == TaskState.Running)
 						{
-							EnableUIInput(true, true);
+							EnableUIInput(p1: true, p2: true);
 							m_mainCtrl.UpdateSlots();
 							CheckOpenRefinedCompleteUITask();
 						}
@@ -152,14 +152,14 @@ public class InnerUpgradeForceUITask : UITask
 		}
 		else
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 		}
 	}
 
 	private void CheckOpenRefinedCompleteUITask()
 	{
-		InnerForceRefinedInfo innerForceRefinedInfo = InnerFakeStaticActorHelper.GetStaticActor(m_charId)?._0024bmd();
-		if (innerForceRefinedInfo == null || !innerForceRefinedInfo._0024ejb())
+		InnerForceRefinedInfo innerForceRefinedInfo = InnerFakeStaticActorHelper.GetStaticActor(m_charId)?._0024dnd();
+		if (innerForceRefinedInfo == null || !innerForceRefinedInfo._0024kJb())
 		{
 			return;
 		}
@@ -169,10 +169,10 @@ public class InnerUpgradeForceUITask : UITask
 			InnerUpgradeForceCompleteUITask.StartTask(m_charId, m_currIntent);
 			return;
 		}
-		UIProcess uIProcess = m_mainCtrl.CreateLeftOutProcess();
-		PlayUIProcess(uIProcess, _1: true, delegate
+		UIProcess p = m_mainCtrl.CreateLeftOutProcess();
+		PlayUIProcess(p, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
-			m_mainCtrl.m_leftoutState.gameObject.SetActiveSafely(_1: false);
+			m_mainCtrl.m_leftoutState.gameObject.SetActiveSafely(p2: false);
 			InnerUpgradeForceCompleteUITask.StartTask(m_charId, m_currIntent);
 		});
 	}

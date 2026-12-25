@@ -9,9 +9,9 @@ public abstract class HomeActorBase : PrefabControllerBase
 {
 	public Animator m_animator;
 
-	public static T Create<T>(int _1, GameObject _1, int _1 = 0) where T : class
+	public static T Create<T>(int p1, GameObject p2, int p3 = 0) where T : class
 	{
-		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(_1, 0, _1, _1.transform);
+		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(p1, 0, p3, p2.transform);
 		normalSceneActor.name = normalSceneActor.name.Replace("(Clone)", "");
 		normalSceneActor.transform.localPosition = Vector3.zero;
 		normalSceneActor.transform.localRotation = Quaternion.Euler(Vector3.zero);
@@ -42,23 +42,23 @@ public abstract class HomeActorBase : PrefabControllerBase
 	{
 	}
 
-	public float PlayAnimation(string _1, bool _1 = true, float _1 = 0f)
+	public float PlayAnimation(string p1, bool p2 = true, float p3 = 0f)
 	{
 		if (m_animator == null)
 		{
 			return 0f;
 		}
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return 0f;
 		}
-		if (_1)
+		if (p2)
 		{
-			m_animator.CrossFade(_1, 0.2f);
+			m_animator.CrossFade(p1, 0.2f);
 			m_animator.Update(0f);
 			return m_animator.GetNextAnimatorStateInfo(0).length + 1f;
 		}
-		m_animator.Play(_1, 0, _1);
+		m_animator.Play(p1, 0, p3);
 		return m_animator.GetCurrentAnimatorStateInfo(0).length + 0.8f;
 	}
 }

@@ -4,33 +4,33 @@ namespace behaviac;
 
 public class CompareValue_ProjectU_BT_CastSkillStayGridSelectType : ICompareValue<CastSkillStayGridSelectType>
 {
-	public override bool _0024Dyc(CastSkillStayGridSelectType _1, CastSkillStayGridSelectType _1)
+	public override bool _0024YYc(CastSkillStayGridSelectType p1, CastSkillStayGridSelectType p2)
 	{
-		return _1 == _1;
+		return p1 == p2;
 	}
 
-	public override bool _0024eyc(CastSkillStayGridSelectType _1, CastSkillStayGridSelectType _1)
+	public override bool _0024zYc(CastSkillStayGridSelectType p1, CastSkillStayGridSelectType p2)
 	{
-		return _1 != _1;
+		return p1 != p2;
 	}
 
-	public override bool _0024Eyc(CastSkillStayGridSelectType _1, CastSkillStayGridSelectType _1)
+	public override bool _0024ZYc(CastSkillStayGridSelectType p1, CastSkillStayGridSelectType p2)
 	{
-		return _1 > _1;
+		return p1 > p2;
 	}
 
-	public override bool _0024fyc(CastSkillStayGridSelectType _1, CastSkillStayGridSelectType _1)
+	public override bool _0024azc(CastSkillStayGridSelectType p1, CastSkillStayGridSelectType p2)
 	{
-		return _1 >= _1;
+		return p1 >= p2;
 	}
 
-	public override bool _0024Fyc(CastSkillStayGridSelectType _1, CastSkillStayGridSelectType _1)
+	public override bool _0024Azc(CastSkillStayGridSelectType p1, CastSkillStayGridSelectType p2)
 	{
-		return _1 < _1;
+		return p1 < p2;
 	}
 
-	public override bool _0024gyc(CastSkillStayGridSelectType _1, CastSkillStayGridSelectType _1)
+	public override bool _0024bzc(CastSkillStayGridSelectType p1, CastSkillStayGridSelectType p2)
 	{
-		return _1 <= _1;
+		return p1 <= p2;
 	}
 }

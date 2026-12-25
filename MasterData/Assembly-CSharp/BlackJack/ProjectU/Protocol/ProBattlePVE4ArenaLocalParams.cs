@@ -44,11 +44,11 @@ public sealed class ProBattlePVE4ArenaLocalParams : IMessage<ProBattlePVE4ArenaL
 	}
 
 	[DebuggerNonUserCode]
-	public ProBattlePVE4ArenaLocalParams(ProBattlePVE4ArenaLocalParams _1)
+	public ProBattlePVE4ArenaLocalParams(ProBattlePVE4ArenaLocalParams p1)
 		: this()
 	{
-		IsAutoBattle_ = _1.IsAutoBattle_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		IsAutoBattle_ = p1.IsAutoBattle_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class ProBattlePVE4ArenaLocalParams : IMessage<ProBattlePVE4ArenaL
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBattlePVE4ArenaLocalParams);
+		return Equals(p1 as ProBattlePVE4ArenaLocalParams);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBattlePVE4ArenaLocalParams _1)
+	public bool Equals(ProBattlePVE4ArenaLocalParams p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (IsAutoBattle != _1.IsAutoBattle)
+		if (IsAutoBattle != p1.IsAutoBattle)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class ProBattlePVE4ArenaLocalParams : IMessage<ProBattlePVE4ArenaL
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (IsAutoBattle)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsAutoBattle);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsAutoBattle);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class ProBattlePVE4ArenaLocalParams : IMessage<ProBattlePVE4ArenaL
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBattlePVE4ArenaLocalParams _1)
+	public void MergeFrom(ProBattlePVE4ArenaLocalParams p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.IsAutoBattle)
+			if (p1.IsAutoBattle)
 			{
-				IsAutoBattle = _1.IsAutoBattle;
+				IsAutoBattle = p1.IsAutoBattle;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 16)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				IsAutoBattle = _1.ReadBool();
+				IsAutoBattle = p1.ReadBool();
 			}
 		}
 	}

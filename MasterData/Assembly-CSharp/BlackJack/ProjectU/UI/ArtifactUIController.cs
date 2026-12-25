@@ -153,63 +153,63 @@ public class ArtifactUIController : UIControllerBase
 
 	public StaticActor StaticActor { get; set; }
 
-	public WeaponInfo WeaponInfo => StaticActor._0024HMd();
+	public WeaponInfo WeaponInfo => StaticActor._0024JNd();
 
 	public event Action<ArtifactItemBaseUIController> EventOnItemClick;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "ShowFirst", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "ShowFirst", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(StaticActor _1, CharacterMode _1)
+	public void UpdateView(StaticActor p1, CharacterMode p2)
 	{
-		m_charId = _1._0024MIC();
-		StaticActor = _1;
+		m_charId = p1._0024IJC();
+		StaticActor = p1;
 		UpdateItems();
-		m_charSwitchButton.SetActiveSafely(_1 == CharacterMode.MyCharacter);
+		m_charSwitchButton.SetActiveSafely(p2 == CharacterMode.MyCharacter);
 		m_qirenTxt.text = BagUtilty.GetItemNum(402022001, ItemType.ItemType_Material).ToString();
-		SpecificMaterialUtility.HaveExclusiveDivineWeaponMaterial(m_charId, out var _2, out var _3);
-		if (_3 != null && _3.Length != 0)
+		SpecificMaterialUtility.HaveExclusiveDivineWeaponMaterial(m_charId, out var p3, out var p4);
+		if (p4 != null && p4.Length != 0)
 		{
-			m_qirenZhuanShuBtn.SetActiveSafely(_1: true);
-			if (_3.Length != 0)
+			m_qirenZhuanShuBtn.SetActiveSafely(p2: true);
+			if (p4.Length != 0)
 			{
-				m_qirenZhuanShuImg.SetSpriteSafely(UIUtility.GetItemIcon(_3[0], ItemType.ItemType_Item));
+				m_qirenZhuanShuImg.SetSpriteSafely(UIUtility.GetItemIcon(p4[0], ItemType.ItemType_Item));
 			}
-			m_qirenZhuanShuTxt.SetTextSafely(_2);
+			m_qirenZhuanShuTxt.SetTextSafely(p3);
 		}
 		else
 		{
-			m_qirenZhuanShuBtn.SetActiveSafely(_1: false);
+			m_qirenZhuanShuBtn.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void ShowOpeningState(ConfigDataDivineWeaponEnhanceUnitInfo _1, Action<ConfigDataDivineWeaponEnhanceUnitInfo> _1)
+	public void ShowOpeningState(ConfigDataDivineWeaponEnhanceUnitInfo p1, Action<ConfigDataDivineWeaponEnhanceUnitInfo> p2)
 	{
 		ArtifactItemBaseUIController artifactItemBaseUIController = null;
 		foreach (ArtifactItemBaseUIController item in m_listCtrl)
 		{
-			if (item.UnitInfoConf.Equals(_1))
+			if (item.UnitInfoConf.Equals(p1))
 			{
 				artifactItemBaseUIController = item;
 				break;
 			}
 		}
-		if (m_mainItemCtrl.UnitInfoConf.Equals(_1))
+		if (m_mainItemCtrl.UnitInfoConf.Equals(p1))
 		{
 			artifactItemBaseUIController = m_mainItemCtrl;
 		}
-		m_tmpUnitConf = _1;
+		m_tmpUnitConf = p1;
 		m_tmpCtrl = artifactItemBaseUIController;
 		if (artifactItemBaseUIController != null)
 		{
-			artifactItemBaseUIController.ShowOpeningState(_1, _1);
+			artifactItemBaseUIController.ShowOpeningState(p2, p1);
 		}
 		else
 		{
-			_1?.Invoke(_1);
+			p2?.Invoke(p1);
 		}
 	}
 
@@ -218,29 +218,29 @@ public class ArtifactUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_mainItemCtrl = GameObjectUtility.AddControllerToGameObject<ArtifactMainItemUIController>(m_slotCenter.gameObject);
 		m_mainItemCtrl.EventOnItemClick = CtrlOnEventOnItemClick;
-		m_slotSmall.SetActiveSafely(_1: false);
-		m_slotBig.SetActiveSafely(_1: false);
+		m_slotSmall.SetActiveSafely(p2: false);
+		m_slotBig.SetActiveSafely(p2: false);
 		m_scrollViewGroupNew.Init(m_bgScrollView, m_bgContent, m_detail.transform);
 		m_grayArr = new GameObject[3] { m_lineGrayGroup1, m_lineGrayGroup2, m_lineGrayGroup3 };
 		m_objArr = new GameObject[3] { m_lineGroup1, m_lineGroup2, m_lineGroup3 };
 		m_effObjArr = new GameObject[3] { m_effectLineGroup1, m_effectLineGroup2, m_effectLineGroup3 };
-		m_showEndButton.SetActiveSafely(_1: false);
+		m_showEndButton.SetActiveSafely(p2: false);
 		m_qirenBtn.onClick.AddListener(OnQirenBtnClick);
 		m_qirenZhuanShuBtn.onClick.AddListener(OnQirenBtnClick);
 	}
 
-	public void SetBgScrollNormationEnable(bool _1)
+	public void SetBgScrollNormationEnable(bool p1)
 	{
-		m_scrollViewGroupNew.EnableBgScrollRectNormal = _1;
+		m_scrollViewGroupNew.EnableBgScrollRectNormal = p1;
 	}
 
 	private void UpdateItems()
 	{
-		Dictionary<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> enhanceGroupInfoDic = StaticActor._0024tNd()._0024uld().EnhanceGroupInfoDic;
+		Dictionary<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> enhanceGroupInfoDic = StaticActor._0024vOd()._0024wmd().EnhanceGroupInfoDic;
 		if (enhanceGroupInfoDic.TryGetValue(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, out var value) && value.Count > 0)
 		{
-			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = value.get_Item(0);
-			m_mainItemCtrl.ShowItem(configDataDivineWeaponEnhanceUnitInfo, StaticActor);
+			ConfigDataDivineWeaponEnhanceUnitInfo p = value.get_Item(0);
+			m_mainItemCtrl.ShowItem(p, StaticActor);
 		}
 		m_listCtrl.Clear();
 		int num = 0;
@@ -268,18 +268,18 @@ public class ArtifactUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateGroupInfo(List<ConfigDataDivineWeaponEnhanceUnitInfo> _1, GameObject _1, int _1)
+	private void UpdateGroupInfo(List<ConfigDataDivineWeaponEnhanceUnitInfo> p1, GameObject p2, int p3)
 	{
 		List<ConfigDataDivineWeaponEnhanceUnitInfo> list = new List<ConfigDataDivineWeaponEnhanceUnitInfo>();
-		list.AddRange(_1);
+		list.AddRange(p1);
 		list.Sort(FrameListItemCompare);
-		UpdateSingleGroup(_1, list, _1);
+		UpdateSingleGroup(p3, list, p2);
 	}
 
-	private int FrameListItemCompare(ConfigDataDivineWeaponEnhanceUnitInfo _1, ConfigDataDivineWeaponEnhanceUnitInfo _1)
+	private int FrameListItemCompare(ConfigDataDivineWeaponEnhanceUnitInfo p1, ConfigDataDivineWeaponEnhanceUnitInfo p2)
 	{
-		int num = _1.Index - _1.Index;
-		int result = _1.ID - _1.ID;
+		int num = p1.Index - p2.Index;
+		int result = p1.ID - p2.ID;
 		if (num != 0)
 		{
 			return num;
@@ -287,18 +287,18 @@ public class ArtifactUIController : UIControllerBase
 		return result;
 	}
 
-	private void UpdateSingleGroup(int _1, List<ConfigDataDivineWeaponEnhanceUnitInfo> _1, GameObject _1)
+	private void UpdateSingleGroup(int p1, List<ConfigDataDivineWeaponEnhanceUnitInfo> p2, GameObject p3)
 	{
-		int childCount = _1.transform.childCount;
-		for (int i = 0; i < _1.Count && i < childCount; i++)
+		int childCount = p3.transform.childCount;
+		for (int i = 0; i < p2.Count && i < childCount; i++)
 		{
-			Transform child = _1.transform.GetChild(i);
-			bool _2 = false;
-			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = _1.get_Item(i);
-			ArtifactItemBaseUIController artifactItemBaseUIController = CreateOrGetItemCtrlByUnitId(configDataDivineWeaponEnhanceUnitInfo, child.gameObject, _1, ref _2);
-			artifactItemBaseUIController.ShowItem(configDataDivineWeaponEnhanceUnitInfo, StaticActor);
-			ShowLineOpen(_1, i, artifactItemBaseUIController.GetEnhanceUnitInfoLevel() > 0);
-			if (_2)
+			Transform child = p3.transform.GetChild(i);
+			bool p4 = false;
+			ConfigDataDivineWeaponEnhanceUnitInfo p5 = p2.get_Item(i);
+			ArtifactItemBaseUIController artifactItemBaseUIController = CreateOrGetItemCtrlByUnitId(p5, child.gameObject, p1, ref p4);
+			artifactItemBaseUIController.ShowItem(p5, StaticActor);
+			ShowLineOpen(p1, i, artifactItemBaseUIController.GetEnhanceUnitInfoLevel() > 0);
+			if (p4)
 			{
 				artifactItemBaseUIController.EventOnItemClick = CtrlOnEventOnItemClick;
 			}
@@ -306,45 +306,45 @@ public class ArtifactUIController : UIControllerBase
 		}
 	}
 
-	private ArtifactItemBaseUIController CreateOrGetItemCtrlByUnitId(ConfigDataDivineWeaponEnhanceUnitInfo _1, GameObject _1, int _1, ref bool _1)
+	private ArtifactItemBaseUIController CreateOrGetItemCtrlByUnitId(ConfigDataDivineWeaponEnhanceUnitInfo p1, GameObject p2, int p3, ref bool p4)
 	{
-		_1 = false;
+		p4 = false;
 		ArtifactItemBaseUIController artifactItemBaseUIController = null;
-		artifactItemBaseUIController = _1.GetComponentInChildren<ArtifactItemBaseUIController>();
+		artifactItemBaseUIController = p2.GetComponentInChildren<ArtifactItemBaseUIController>();
 		if (artifactItemBaseUIController != null)
 		{
 			return artifactItemBaseUIController;
 		}
-		_1 = true;
-		DivineWeaponEnhanceUnitType unitType = _1.UnitType;
+		p4 = true;
+		DivineWeaponEnhanceUnitType unitType = p1.UnitType;
 		if (unitType == DivineWeaponEnhanceUnitType.DivineWeaponEnhanceUnitType_PropertyUnit)
 		{
-			return CreateItem<ArtifactItemSmallUIController>(GetSlotObj(_1, unitType), _1, _1);
+			return CreateItem<ArtifactItemSmallUIController>(GetSlotObj(p3, unitType), p1, p2);
 		}
-		return CreateItem<ArtifactItemBigUIController>(GetSlotObj(_1, unitType), _1, _1);
+		return CreateItem<ArtifactItemBigUIController>(GetSlotObj(p3, unitType), p1, p2);
 	}
 
-	private T CreateItem<T>(GameObject _1, ConfigDataDivineWeaponEnhanceUnitInfo _1, GameObject _1) where T : ArtifactItemBaseUIController
+	private T CreateItem<T>(GameObject p1, ConfigDataDivineWeaponEnhanceUnitInfo p2, GameObject p3) where T : ArtifactItemBaseUIController
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(_1);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(p1);
 		T result = GameObjectUtility.AddControllerToGameObject<T>(gameObject);
-		gameObject.transform.SetParent(_1.transform, worldPositionStays: false);
+		gameObject.transform.SetParent(p3.transform, worldPositionStays: false);
 		gameObject.transform.localPosition = Vector3.zero;
 		return result;
 	}
 
-	private GameObject GetSlotObj(int _1, DivineWeaponEnhanceUnitType _1)
+	private GameObject GetSlotObj(int p1, DivineWeaponEnhanceUnitType p2)
 	{
-		if (_1 == DivineWeaponEnhanceUnitType.DivineWeaponEnhanceUnitType_PropertyUnit)
+		if (p2 == DivineWeaponEnhanceUnitType.DivineWeaponEnhanceUnitType_PropertyUnit)
 		{
-			return _1 switch
+			return p1 switch
 			{
 				0 => m_slotSmallBlue.gameObject, 
 				1 => m_slotSmallYellow.gameObject, 
 				_ => m_slotSmallRed.gameObject, 
 			};
 		}
-		return _1 switch
+		return p1 switch
 		{
 			0 => m_slotBigBlue.gameObject, 
 			1 => m_slotBigYellow.gameObject, 
@@ -352,54 +352,54 @@ public class ArtifactUIController : UIControllerBase
 		};
 	}
 
-	private void CtrlOnEventOnItemClick(ArtifactItemBaseUIController _1)
+	private void CtrlOnEventOnItemClick(ArtifactItemBaseUIController p1)
 	{
 		if (EventOnItemClick != null)
 		{
-			EventOnItemClick(_1);
+			EventOnItemClick(p1);
 		}
 	}
 
-	private void ShowLineOpen(int _1, int _1, bool _1)
+	private void ShowLineOpen(int p1, int p2, bool p3)
 	{
-		m_lineGrayContent.SetActiveSafely(_1: true);
-		m_lineColorGroup.SetActiveSafely(_1: true);
-		if (_1 < 2)
+		m_lineGrayContent.SetActiveSafely(p2: true);
+		m_lineColorGroup.SetActiveSafely(p2: true);
+		if (p2 < 2)
 		{
-			SetLineGroupIndexOpen(_1, _1, _1);
+			SetLineGroupIndexOpen(p1, p2, p3);
 		}
-		else if (_1 == 2)
+		else if (p2 == 2)
 		{
-			SetLineGroupIndexOpen(_1, _1, _1);
-			SetLineGroupIndexOpen(_1, _1 + 1, _1);
+			SetLineGroupIndexOpen(p1, p2, p3);
+			SetLineGroupIndexOpen(p1, p2 + 1, p3);
 		}
 		else
 		{
-			SetLineGroupIndexOpen(_1, _1 + 1, _1);
+			SetLineGroupIndexOpen(p1, p2 + 1, p3);
 		}
 	}
 
-	private void SetLineGroupIndexOpen(int _1, int _1, bool _1)
+	private void SetLineGroupIndexOpen(int p1, int p2, bool p3)
 	{
-		if (_1 >= m_grayArr.Length)
+		if (p1 >= m_grayArr.Length)
 		{
 			Debug.LogError("In ShowLineGroup, error !!!");
 			return;
 		}
-		GameObject gameObject = m_grayArr[_1];
-		GameObject gameObject2 = m_objArr[_1];
-		GameObject gameObject3 = m_effObjArr[_1];
-		if (_1 >= gameObject.transform.childCount)
+		GameObject gameObject = m_grayArr[p1];
+		GameObject gameObject2 = m_objArr[p1];
+		GameObject gameObject3 = m_effObjArr[p1];
+		if (p2 >= gameObject.transform.childCount)
 		{
 			Debug.Log("In ShowLineGroup, ShowLineGroup  !!!");
 			return;
 		}
-		Transform child = gameObject.transform.GetChild(_1);
-		Transform child2 = gameObject2.transform.GetChild(_1);
-		Transform child3 = gameObject3.transform.GetChild(_1);
-		child.SetActiveSafely(!_1);
-		child2.SetActiveSafely(_1);
-		child3.SetActiveSafely(_1);
+		Transform child = gameObject.transform.GetChild(p2);
+		Transform child2 = gameObject2.transform.GetChild(p2);
+		Transform child3 = gameObject3.transform.GetChild(p2);
+		child.SetActiveSafely(!p3);
+		child2.SetActiveSafely(p3);
+		child3.SetActiveSafely(p3);
 	}
 
 	private void OnQirenBtnClick()

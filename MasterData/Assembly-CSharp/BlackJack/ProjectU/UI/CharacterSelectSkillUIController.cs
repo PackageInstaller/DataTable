@@ -86,12 +86,12 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 
 	public event Action<int, int, bool, bool, string> EventOnHeroSkillsSelect;
 
-	public void UpdateCharacterView(CharacterShowInfo _1, CharacterSelectChgType _1 = CharacterSelectChgType.Change, string _1 = null, EquipSeparatorType _1 = EquipSeparatorType.EquipSeparatorType_Unknow)
+	public void UpdateCharacterView(CharacterShowInfo p1, CharacterSelectChgType p2 = CharacterSelectChgType.Change, string p3 = null, EquipSeparatorType p4 = EquipSeparatorType.EquipSeparatorType_Unknow)
 	{
-		m_characterShowInfo = _1;
-		m_selectChgType = _1;
-		m_userId = _1;
-		m_equipSeparatorType = _1;
+		m_characterShowInfo = p1;
+		m_selectChgType = p2;
+		m_userId = p3;
+		m_equipSeparatorType = p4;
 		if (m_characterShowInfo == null || m_characterShowInfo.m_info == null)
 		{
 			Debug.LogError("in CharacterSelectSkillUIController, m_characterShowInfo is null !");
@@ -102,7 +102,7 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		UpdateActorSkillList();
 		if (!m_isPlayShow)
 		{
-			m_panelState.SetToUIStateExtra("Show", false, false);
+			m_panelState.SetToUIStateExtra("Show", p2: false, p3: false);
 		}
 		m_isPlayShow = true;
 		m_curSkillItemCtrl = null;
@@ -125,12 +125,12 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillDescResPath));
 		m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(gameObject);
 		gameObject.transform.SetParent(m_skillDescDummy.transform, worldPositionStays: false);
-		m_skillDescCtrl.SetActiveSafely(_1: false);
+		m_skillDescCtrl.SetActiveSafely(p2: false);
 		m_skillDescCtrl.EventOnClose += CloseSkillDesc;
 		m_skillDescCtrl.EventOnEquiptOrRemoveSkill += OnEquiptOrPutoffCb;
 		m_pointPoolIns.Setup(m_listScrollPointItem, m_listScrollPointContent.gameObject);
-		m_listScrollPointContent.SetActiveSafely(_1: true);
-		m_listScrollRect.onValueChanged.AddListener(delegate
+		m_listScrollPointContent.SetActiveSafely(p2: true);
+		m_listScrollRect.onValueChanged.AddListener((Vector2 p1) =>
 		{
 			RectTransform component = m_listScrollPointContent.GetComponent<RectTransform>();
 			RectTransform component2 = m_scrollContentTra.GetComponent<RectTransform>();
@@ -142,11 +142,11 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 	{
 		StaticActor info = m_characterShowInfo.m_info;
 		m_hasSkillItemPool.Deactive();
-		foreach (int item in info._0024khC())
+		foreach (int item in info._0024giC())
 		{
-			CharacterSkillItemUIController characterSkillItemUIController = m_hasSkillItemPool.Allocate(out var );
-			characterSkillItemUIController.ShowSkillItemInfo(item, SkillTypeEnum.PositiveSkill, SkillStatus.Learned, _1: true, _1: false, UISkillStatus.Unknow, info);
-			if ()
+			CharacterSkillItemUIController characterSkillItemUIController = m_hasSkillItemPool.Allocate(out var p);
+			characterSkillItemUIController.ShowSkillItemInfo(item, SkillTypeEnum.PositiveSkill, SkillStatus.Learned, p4: true, p5: false, UISkillStatus.Unknow, info);
+			if (p)
 			{
 				characterSkillItemUIController.EventOnSkillItemClick += OnSkillItemClick;
 			}
@@ -155,11 +155,11 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 				m_curEquipt3cSkill = item;
 			}
 		}
-		foreach (int item2 in info._0024NhC())
+		foreach (int item2 in info._0024JiC())
 		{
-			CharacterSkillItemUIController characterSkillItemUIController2 = m_hasSkillItemPool.Allocate(out var _2);
-			characterSkillItemUIController2.ShowSkillItemInfo(item2, SkillTypeEnum.PassiveSkill, SkillStatus.Learned, _1: true, _1: false, UISkillStatus.Unknow, info);
-			if (_2)
+			CharacterSkillItemUIController characterSkillItemUIController2 = m_hasSkillItemPool.Allocate(out var p2);
+			characterSkillItemUIController2.ShowSkillItemInfo(item2, SkillTypeEnum.PassiveSkill, SkillStatus.Learned, p4: true, p5: false, UISkillStatus.Unknow, info);
+			if (p2)
 			{
 				characterSkillItemUIController2.EventOnSkillItemClick += OnSkillItemClick;
 			}
@@ -168,17 +168,17 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 				m_curEquipt3cSkill = item2;
 			}
 		}
-		int num = 3 - info._0024khC().Count();
-		num -= info._0024NhC().Count();
+		int num = 3 - info._0024giC().Count();
+		num -= info._0024JiC().Count();
 		if (num <= 0)
 		{
 			return;
 		}
 		for (int i = 0; i < num; i++)
 		{
-			CharacterSkillItemUIController characterSkillItemUIController3 = m_hasSkillItemPool.Allocate(out var _3);
-			characterSkillItemUIController3.ShowSkillItemInfo(0, SkillTypeEnum.PositiveSkill, SkillStatus.Learned, _1: true, _1: false, UISkillStatus.Unknow, info);
-			if (_3)
+			CharacterSkillItemUIController characterSkillItemUIController3 = m_hasSkillItemPool.Allocate(out var p3);
+			characterSkillItemUIController3.ShowSkillItemInfo(0, SkillTypeEnum.PositiveSkill, SkillStatus.Learned, p4: true, p5: false, UISkillStatus.Unknow, info);
+			if (p3)
 			{
 				characterSkillItemUIController3.EventOnSkillItemClick += OnSkillItemClick;
 			}
@@ -200,8 +200,8 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		{
 			m_allKindSkillIds.Sort(SortAllKindSkillNormal);
 		}
-		List<int> list = info._0024khC().ToList();
-		List<int> list2 = info._0024NhC().ToList();
+		List<int> list = info._0024giC().ToList();
+		List<int> list2 = info._0024JiC().ToList();
 		for (int i = 0; i < m_allKindSkillIds.Count; i++)
 		{
 			int num = m_allKindSkillIds.get_Item(i);
@@ -211,30 +211,30 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		ShowLeftBg();
 	}
 
-	private int SortAllKindSkillNormal(int _1, int _1)
+	private int SortAllKindSkillNormal(int p1, int p2)
 	{
-		bool flag = m_allSkills.Contains(_1);
-		bool flag2 = m_allSkills.Contains(_1);
+		bool flag = m_allSkills.Contains(p1);
+		bool flag2 = m_allSkills.Contains(p2);
 		bool flag3 = false;
 		if (flag)
 		{
-			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
 			flag3 = configDataSkillInfo != null && configDataSkillInfo.SkillPointsCost == 3;
 		}
 		else
 		{
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1);
 			flag3 = configDataPassiveSkillInfo != null && configDataPassiveSkillInfo.SkillPointsCost == 3;
 		}
 		bool flag4 = false;
 		if (flag2)
 		{
-			ConfigDataSkillInfo configDataSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+			ConfigDataSkillInfo configDataSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p2);
 			flag4 = configDataSkillInfo2 != null && configDataSkillInfo2.SkillPointsCost == 3;
 		}
 		else
 		{
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p2);
 			flag4 = configDataPassiveSkillInfo2 != null && configDataPassiveSkillInfo2.SkillPointsCost == 3;
 		}
 		if (flag3 != flag4)
@@ -253,13 +253,13 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 			}
 			return -1;
 		}
-		return _1 - _1;
+		return p1 - p2;
 	}
 
-	private int SortAllKindSkillFengShen(int _1, int _1)
+	private int SortAllKindSkillFengShen(int p1, int p2)
 	{
-		bool flag = FengShenGameUtil.IsSkillUnlock(_1, m_characterShowInfo.m_info._0024MIC());
-		bool flag2 = FengShenGameUtil.IsSkillUnlock(_1, m_characterShowInfo.m_info._0024MIC());
+		bool flag = FengShenGameUtil.IsSkillUnlock(p1, m_characterShowInfo.m_info._0024IJC());
+		bool flag2 = FengShenGameUtil.IsSkillUnlock(p2, m_characterShowInfo.m_info._0024IJC());
 		if (flag != flag2)
 		{
 			if (!flag)
@@ -270,30 +270,30 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		}
 		if (!flag)
 		{
-			int skillUnlockLevel = FengShenGameUtil.GetSkillUnlockLevel(_1, m_characterShowInfo.m_info._0024MIC());
-			int skillUnlockLevel2 = FengShenGameUtil.GetSkillUnlockLevel(_1, m_characterShowInfo.m_info._0024MIC());
+			int skillUnlockLevel = FengShenGameUtil.GetSkillUnlockLevel(p1, m_characterShowInfo.m_info._0024IJC());
+			int skillUnlockLevel2 = FengShenGameUtil.GetSkillUnlockLevel(p2, m_characterShowInfo.m_info._0024IJC());
 			return skillUnlockLevel - skillUnlockLevel2;
 		}
-		return SortAllKindSkillNormal(_1, _1);
+		return SortAllKindSkillNormal(p1, p2);
 	}
 
-	private void ShowItemSkill(int _1, SkillTypeEnum _1, List<int> _1)
+	private void ShowItemSkill(int p1, SkillTypeEnum p2, List<int> p3)
 	{
 		StaticActor info = m_characterShowInfo.m_info;
-		CharacterSkillItemUIController characterSkillItemUIController = m_detailItemPool.Allocate(out var _2);
-		bool flag = IsSkillCantEquip(_1 == SkillTypeEnum.PositiveSkill, _1);
-		bool flag2 = _1.Contains(_1);
-		SkillStatus skillStatus = ((!(flag | flag2)) ? SkillStatus.Unlocked : SkillStatus.Learned);
-		UISkillStatus uISkillStatus = UISkillStatus.Unknow;
-		if ((m_selectChgType == CharacterSelectChgType.FengShenPreview || m_selectChgType == CharacterSelectChgType.FengShen) && !FengShenGameUtil.IsSkillUnlock(_1, info._0024MIC()))
+		CharacterSkillItemUIController characterSkillItemUIController = m_detailItemPool.Allocate(out var p4);
+		bool flag = IsSkillCantEquip(p2 == SkillTypeEnum.PositiveSkill, p1);
+		bool flag2 = p3.Contains(p1);
+		SkillStatus p5 = ((!(flag | flag2)) ? SkillStatus.Unlocked : SkillStatus.Learned);
+		UISkillStatus p6 = UISkillStatus.Unknow;
+		if ((m_selectChgType == CharacterSelectChgType.FengShenPreview || m_selectChgType == CharacterSelectChgType.FengShen) && !FengShenGameUtil.IsSkillUnlock(p1, info._0024IJC()))
 		{
-			characterSkillItemUIController.SetUnlockCondtion(string.Format(StringTableId.StringTableId_SoulPropUnLock.GetString(), FengShenGameUtil.GetSkillUnlockLevel(_1, info._0024MIC())));
-			uISkillStatus = UISkillStatus.LockCondition;
+			characterSkillItemUIController.SetUnlockCondtion(string.Format(StringTableId.StringTableId_SoulPropUnLock.GetString(), FengShenGameUtil.GetSkillUnlockLevel(p1, info._0024IJC())));
+			p6 = UISkillStatus.LockCondition;
 		}
-		characterSkillItemUIController.ShowSkillItemInfo(_1, _1, skillStatus, _1: true, _1: false, uISkillStatus, info);
+		characterSkillItemUIController.ShowSkillItemInfo(p1, p2, p5, p4: true, p5: false, p6, info);
 		characterSkillItemUIController.SetCheckImgActive(flag2);
-		characterSkillItemUIController.SetCostGroupActive(_1: true);
-		if (_2)
+		characterSkillItemUIController.SetCostGroupActive(p1: true);
+		if (p4)
 		{
 			characterSkillItemUIController.EventOnSkillItemClick += OnSkillItemClick;
 		}
@@ -310,20 +310,20 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		{
 			return;
 		}
-		m_maxInnerPoint = info._0024RhC();
+		m_maxInnerPoint = info._0024NiC();
 		if (m_selectChgType == CharacterSelectChgType.YunShan)
 		{
-			ConfigDataYunShanCharSkillInfo.GetCharSkills(info._0024MIC(), info._0024bFC(), ref m_allSkills, ref m_passitiveSkill);
+			ConfigDataYunShanCharSkillInfo.GetCharSkills(info._0024IJC(), info._0024WgC(), ref m_allSkills, ref m_passitiveSkill);
 			return;
 		}
 		if (m_selectChgType == CharacterSelectChgType.FengShen || m_selectChgType == CharacterSelectChgType.FengShenPreview)
 		{
-			FengShenGameUtil.GetAllSkillIds(_1: true, info._0024MIC(), ref m_allSkills);
-			FengShenGameUtil.GetAllSkillIds(_1: false, info._0024MIC(), ref m_passitiveSkill);
+			FengShenGameUtil.GetAllSkillIds(p1: true, info._0024IJC(), ref m_allSkills);
+			FengShenGameUtil.GetAllSkillIds(p1: false, info._0024IJC(), ref m_passitiveSkill);
 			return;
 		}
-		m_allSkills = info._0024MhC().ToList();
-		m_passitiveSkill = info._0024QhC().ToList();
+		m_allSkills = info._0024IiC().ToList();
+		m_passitiveSkill = info._0024MiC().ToList();
 		if (m_equipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
 			EquipSeparatorWrapper.GetCustomSkillInfo(info, ref m_allSkills, ref m_passitiveSkill, ref m_maxInnerPoint);
@@ -344,35 +344,35 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		}
 		for (int i = 0; i < num5; i++)
 		{
-			CharacterSkillItemUIController characterSkillItemUIController = m_detailItemPool.Allocate(out var );
-			characterSkillItemUIController.ShowSkillItemInfo(0, SkillTypeEnum.PositiveSkill, SkillStatus.Learned, _1: false, _1: false, UISkillStatus.Unknow, info);
-			if ()
+			CharacterSkillItemUIController characterSkillItemUIController = m_detailItemPool.Allocate(out var p);
+			characterSkillItemUIController.ShowSkillItemInfo(0, SkillTypeEnum.PositiveSkill, SkillStatus.Learned, p4: false, p5: false, UISkillStatus.Unknow, info);
+			if (p)
 			{
 				characterSkillItemUIController.EventOnSkillItemClick += OnSkillItemClick;
 			}
 		}
 	}
 
-	private bool IsSkillCantEquip(bool _1, int _1)
+	private bool IsSkillCantEquip(bool p1, int p2)
 	{
 		StaticActor info = m_characterShowInfo.m_info;
-		int _2 = 0;
+		int p3 = 0;
 		bool flag = false;
-		flag = ((m_equipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow) ? (!info._0024shC(_1, _1, out _2)) : (!EquipSeparatorWrapper.CheckSkillConflict(info, _1, _1, out _2)));
+		flag = ((m_equipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow) ? (!info._0024oiC(p1, p2, out p3)) : (!EquipSeparatorWrapper.CheckSkillConflict(info, p2, p1, out p3)));
 		if (m_selectChgType == CharacterSelectChgType.FengShen)
 		{
-			flag &= FengShenGameUtil.IsSkillUnlock(_1, m_characterShowInfo.m_info._0024MIC());
+			flag &= FengShenGameUtil.IsSkillUnlock(p2, m_characterShowInfo.m_info._0024IJC());
 		}
 		return flag;
 	}
 
-	private bool IsSkilllockCondition(bool _1, int _1)
+	private bool IsSkilllockCondition(bool p1, int p2)
 	{
 		_ = m_characterShowInfo.m_info;
 		bool result = false;
 		if (m_selectChgType == CharacterSelectChgType.FengShen)
 		{
-			result = !FengShenGameUtil.IsSkillUnlock(_1, m_characterShowInfo.m_info._0024MIC());
+			result = !FengShenGameUtil.IsSkillUnlock(p2, m_characterShowInfo.m_info._0024IJC());
 		}
 		return result;
 	}
@@ -389,62 +389,62 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 
 	private void UpdateSkillCost()
 	{
-		int num = CalcTotalCostFromSkillList();
-		UIUtility.SetGameObjectChildrenActive(m_costGroup.gameObject, num);
+		int p = CalcTotalCostFromSkillList();
+		UIUtility.SetGameObjectChildrenActive(m_costGroup.gameObject, p);
 		UIUtility.SetGameObjectChildrenActive(m_costBGGroup.gameObject, m_maxInnerPoint);
 	}
 
-	private CharacterSkillItemUIController CreateOrGetSkillItemCtrl(GameObject _1)
+	private CharacterSkillItemUIController CreateOrGetSkillItemCtrl(GameObject p1)
 	{
-		CharacterSkillItemUIController characterSkillItemUIController = _1.GetComponent<CharacterSkillItemUIController>();
+		CharacterSkillItemUIController characterSkillItemUIController = p1.GetComponent<CharacterSkillItemUIController>();
 		if (characterSkillItemUIController == null)
 		{
-			characterSkillItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterSkillItemUIController>(_1);
+			characterSkillItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterSkillItemUIController>(p1);
 			characterSkillItemUIController.EventOnSkillItemClick += OnSkillItemClick;
 		}
 		return characterSkillItemUIController;
 	}
 
-	private void OnSkillItemClick(CharacterSkillItemUIController _1, IStaticActor _1)
+	private void OnSkillItemClick(CharacterSkillItemUIController p1, IStaticActor p2)
 	{
-		if (!(m_skillDescCtrl == null) && _1.SkillId > 0)
+		if (!(m_skillDescCtrl == null) && p1.SkillId > 0)
 		{
 			if (m_curSkillItemCtrl != null)
 			{
-				m_curSkillItemCtrl.SetSelectActive(_1: false);
-				m_curSkillItemCtrl.SetCostGroupActive(_1: true);
+				m_curSkillItemCtrl.SetSelectActive(p1: false);
+				m_curSkillItemCtrl.SetCostGroupActive(p1: true);
 			}
-			_1.SetSelectActive(_1: true);
-			_1.SetCostGroupActive(_1: true);
-			m_curSkillItemCtrl = _1;
-			m_skillDescCtrl.ShowSkillDesc(_1.SkillId, _1.SkillType);
-			bool flag = IsInSelect(_1.SkillId, _1.SkillType);
-			bool flag2 = true;
+			p1.SetSelectActive(p1: true);
+			p1.SetCostGroupActive(p1: true);
+			m_curSkillItemCtrl = p1;
+			m_skillDescCtrl.ShowSkillDesc(p1.SkillId, p1.SkillType);
+			bool p3 = IsInSelect(p1.SkillId, p1.SkillType);
+			bool flag = true;
 			switch (m_selectChgType)
 			{
 			case CharacterSelectChgType.FengShenPreview:
-				flag2 = false;
+				flag = false;
 				break;
 			case CharacterSelectChgType.FengShen:
-				flag2 = !IsSkilllockCondition(_1.SkillType == SkillTypeEnum.PositiveSkill, _1.SkillId);
+				flag = !IsSkilllockCondition(p1.SkillType == SkillTypeEnum.PositiveSkill, p1.SkillId);
 				break;
 			}
-			if (flag2)
+			if (flag)
 			{
-				m_skillDescCtrl.ShowEquiptBtnGroup(flag);
+				m_skillDescCtrl.ShowEquiptBtnGroup(p3);
 			}
 		}
 	}
 
 	private void CloseSkillDesc()
 	{
-		m_skillDescCtrl.SetActiveSafely(_1: false);
+		m_skillDescCtrl.SetActiveSafely(p2: false);
 	}
 
-	private void OnQuitCb(UIControllerBase _1)
+	private void OnQuitCb(UIControllerBase p1)
 	{
 		m_isPlayShow = false;
-		m_panelState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (EventOnClose != null)
 			{
@@ -460,14 +460,14 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ChooseOneShill);
 			return;
 		}
-		int num = m_characterShowInfo.m_info._0024MIC();
+		int p = m_characterShowInfo.m_info._0024IJC();
 		int skillId = m_curSkillItemCtrl.SkillId;
 		SkillTypeEnum skillType = m_curSkillItemCtrl.SkillType;
 		bool flag = IsInSelect(skillId, skillType);
-		OnSkillSelect(num, skillId, skillType, !flag);
+		OnSkillSelect(p, skillId, skillType, !flag);
 	}
 
-	private bool CanSelectSkill(int _1, SkillTypeEnum _1, bool _1)
+	private bool CanSelectSkill(int p1, SkillTypeEnum p2, bool p3)
 	{
 		if (m_selectChgType == CharacterSelectChgType.YunShan)
 		{
@@ -477,29 +477,29 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		{
 			return true;
 		}
-		StaticActorSourceFromType staticActorSourceFromType = m_characterShowInfo.m_info._0024oLD();
+		StaticActorSourceFromType staticActorSourceFromType = m_characterShowInfo.m_info._0024qMD();
 		bool flag = staticActorSourceFromType == StaticActorSourceFromType.BotGameAid || staticActorSourceFromType == StaticActorSourceFromType.FriendAid;
-		int _2;
+		int p4;
 		if (m_equipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow && !flag)
 		{
-			bool flag2 = EquipSeparatorWrapper.CanSelectSkill(m_characterShowInfo.m_info, _1, _1 == SkillTypeEnum.PositiveSkill, _1, out _2);
+			bool flag2 = EquipSeparatorWrapper.CanSelectSkill(m_characterShowInfo.m_info, p1, p2 == SkillTypeEnum.PositiveSkill, p3, out p4);
 			if (!flag2)
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p4);
 			}
 			return flag2;
 		}
-		if (_1 && !m_characterShowInfo.m_info._0024Mmd(_1 == SkillTypeEnum.PositiveSkill, _1, out _2))
+		if (p3 && !m_characterShowInfo.m_info._0024Ond(p2 == SkillTypeEnum.PositiveSkill, p1, out p4))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p4);
 			return false;
 		}
 		return true;
 	}
 
-	private void OnSkillSelect(int _1, int _1, SkillTypeEnum _1, bool _1)
+	private void OnSkillSelect(int p1, int p2, SkillTypeEnum p3, bool p4)
 	{
-		if (!CanSelectSkill(_1, _1, _1))
+		if (!CanSelectSkill(p2, p3, p4))
 		{
 			return;
 		}
@@ -507,90 +507,90 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		{
 			if (EventOnHeroSkillsSelect != null)
 			{
-				EventOnHeroSkillsSelect(_1, _1, _1 == SkillTypeEnum.PositiveSkill, _1, m_userId);
+				EventOnHeroSkillsSelect(p1, p2, p3 == SkillTypeEnum.PositiveSkill, p4, m_userId);
 			}
 			return;
 		}
-		bool flag = _1 == SkillTypeEnum.PositiveSkill;
-		if (_1)
+		bool flag = p3 == SkillTypeEnum.PositiveSkill;
+		if (p4)
 		{
 			switch (m_selectChgType)
 			{
 			case CharacterSelectChgType.Mercenary:
-				StartMercenaryEquipSkillReqNetTask(_1, _1, flag);
+				StartMercenaryEquipSkillReqNetTask(p1, p2, flag);
 				return;
 			case CharacterSelectChgType.YunShan:
-				StartYunShanEquipSkillReqNetTask(_1, _1, flag);
+				StartYunShanEquipSkillReqNetTask(p1, p2, flag);
 				return;
 			case CharacterSelectChgType.Pvp:
-				StartPvpEquipSkillReqNetTask(_1, _1, flag, _1: false);
+				StartPvpEquipSkillReqNetTask(p1, p2, flag, p4: false);
 				return;
 			case CharacterSelectChgType.PvpBattle:
-				StartPvpEquipSkillReqNetTask(_1, _1, flag, _1: true);
+				StartPvpEquipSkillReqNetTask(p1, p2, flag, p4: true);
 				return;
 			case CharacterSelectChgType.SBSect:
-				StartSBSectEquipSkillReqNetTask(_1, _1, flag, _1: false);
+				StartSBSectEquipSkillReqNetTask(p1, p2, flag, p4: false);
 				return;
 			case CharacterSelectChgType.SBSectBattle:
-				StartSBSectEquipSkillReqNetTask(_1, _1, flag, _1: true);
+				StartSBSectEquipSkillReqNetTask(p1, p2, flag, p4: true);
 				return;
 			case CharacterSelectChgType.EquipSeparator:
-				StartEquipSeparatorEquipSkillReqNetTask(m_equipSeparatorType, _1, _1, flag, _1: true);
+				StartEquipSeparatorEquipSkillReqNetTask(m_equipSeparatorType, p1, p2, flag, p5: true);
 				return;
 			case CharacterSelectChgType.FengShen:
-				StartFengShenEquipSkillReqNetTask(_1, _1, flag);
+				StartFengShenEquipSkillReqNetTask(p1, p2, flag);
 				return;
 			}
 			if (flag)
 			{
-				StartEquipActiveSkillNetTask(_1, _1);
+				StartEquipActiveSkillNetTask(p1, p2);
 			}
 			else
 			{
-				StartEquipPassiveSkillNetTask(_1, _1);
+				StartEquipPassiveSkillNetTask(p1, p2);
 			}
 			return;
 		}
 		switch (m_selectChgType)
 		{
 		case CharacterSelectChgType.Mercenary:
-			StartMercenaryUnequipSkillReqNetTask(_1, _1, flag);
+			StartMercenaryUnequipSkillReqNetTask(p1, p2, flag);
 			return;
 		case CharacterSelectChgType.YunShan:
-			StartYunShanUnequipSkillReqNetTask(_1, _1, flag);
+			StartYunShanUnequipSkillReqNetTask(p1, p2, flag);
 			return;
 		case CharacterSelectChgType.Pvp:
-			StartPvpUnEquipSkillReqNetTask(_1, _1, flag, _1: false);
+			StartPvpUnEquipSkillReqNetTask(p1, p2, flag, p4: false);
 			return;
 		case CharacterSelectChgType.PvpBattle:
-			StartPvpUnEquipSkillReqNetTask(_1, _1, flag, _1: true);
+			StartPvpUnEquipSkillReqNetTask(p1, p2, flag, p4: true);
 			return;
 		case CharacterSelectChgType.SBSect:
-			StartSBSectUnEquipSkillReqNetTask(_1, _1, flag, _1: false);
+			StartSBSectUnEquipSkillReqNetTask(p1, p2, flag, p4: false);
 			return;
 		case CharacterSelectChgType.SBSectBattle:
-			StartSBSectUnEquipSkillReqNetTask(_1, _1, flag, _1: true);
+			StartSBSectUnEquipSkillReqNetTask(p1, p2, flag, p4: true);
 			return;
 		case CharacterSelectChgType.EquipSeparator:
-			StartEquipSeparatorEquipSkillReqNetTask(m_equipSeparatorType, _1, _1, flag, _1: false);
+			StartEquipSeparatorEquipSkillReqNetTask(m_equipSeparatorType, p1, p2, flag, p5: false);
 			return;
 		case CharacterSelectChgType.FengShen:
-			StartFengShenUnequipSkillReqNetTask(_1, _1, flag);
+			StartFengShenUnequipSkillReqNetTask(p1, p2, flag);
 			return;
 		}
 		if (flag)
 		{
-			StartUnequipActiveSkillNetTask(_1, _1);
+			StartUnequipActiveSkillNetTask(p1, p2);
 		}
 		else
 		{
-			StartUnequipPassiveSkillNetTask(_1, _1);
+			StartUnequipPassiveSkillNetTask(p1, p2);
 		}
 	}
 
-	private void StartEquipActiveSkillNetTask(int _1, int _1)
+	private void StartEquipActiveSkillNetTask(int p1, int p2)
 	{
-		EquipActiveSkillNetTask equipActiveSkillNetTask = new EquipActiveSkillNetTask(_1, _1);
+		EquipActiveSkillNetTask equipActiveSkillNetTask = new EquipActiveSkillNetTask(p1, p2);
 		equipActiveSkillNetTask.EventOnStop += (Task task) =>
 		{
 			EquipActiveSkillNetTask equipActiveSkillNetTask2 = task as EquipActiveSkillNetTask;
@@ -598,7 +598,7 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 			{
 				if (EventOnHeroSkillsSelect != null)
 				{
-					EventOnHeroSkillsSelect(_1, _1, arg3: true, arg4: true, m_userId);
+					EventOnHeroSkillsSelect(p1, p2, arg3: true, arg4: true, m_userId);
 				}
 			}
 			else
@@ -609,9 +609,9 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		equipActiveSkillNetTask.Start();
 	}
 
-	private void StartUnequipActiveSkillNetTask(int _1, int _1)
+	private void StartUnequipActiveSkillNetTask(int p1, int p2)
 	{
-		UnequipActiveSkillNetTask unequipActiveSkillNetTask = new UnequipActiveSkillNetTask(_1, _1);
+		UnequipActiveSkillNetTask unequipActiveSkillNetTask = new UnequipActiveSkillNetTask(p1, p2);
 		unequipActiveSkillNetTask.EventOnStop += (Task task) =>
 		{
 			UnequipActiveSkillNetTask unequipActiveSkillNetTask2 = task as UnequipActiveSkillNetTask;
@@ -619,7 +619,7 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 			{
 				if (EventOnHeroSkillsSelect != null)
 				{
-					EventOnHeroSkillsSelect(_1, _1, arg3: true, arg4: false, m_userId);
+					EventOnHeroSkillsSelect(p1, p2, arg3: true, arg4: false, m_userId);
 				}
 			}
 			else
@@ -630,9 +630,9 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		unequipActiveSkillNetTask.Start();
 	}
 
-	private void StartEquipPassiveSkillNetTask(int _1, int _1)
+	private void StartEquipPassiveSkillNetTask(int p1, int p2)
 	{
-		EuqipPassiveSkillNetTask euqipPassiveSkillNetTask = new EuqipPassiveSkillNetTask(_1, _1);
+		EuqipPassiveSkillNetTask euqipPassiveSkillNetTask = new EuqipPassiveSkillNetTask(p1, p2);
 		euqipPassiveSkillNetTask.EventOnStop += (Task task) =>
 		{
 			EuqipPassiveSkillNetTask euqipPassiveSkillNetTask2 = task as EuqipPassiveSkillNetTask;
@@ -640,7 +640,7 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 			{
 				if (EventOnHeroSkillsSelect != null)
 				{
-					EventOnHeroSkillsSelect(_1, _1, arg3: false, arg4: true, m_userId);
+					EventOnHeroSkillsSelect(p1, p2, arg3: false, arg4: true, m_userId);
 				}
 			}
 			else
@@ -651,9 +651,9 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		euqipPassiveSkillNetTask.Start();
 	}
 
-	private void StartUnequipPassiveSkillNetTask(int _1, int _1)
+	private void StartUnequipPassiveSkillNetTask(int p1, int p2)
 	{
-		UnequipPassiveSkillNetTask unequipPassiveSkillNetTask = new UnequipPassiveSkillNetTask(_1, _1);
+		UnequipPassiveSkillNetTask unequipPassiveSkillNetTask = new UnequipPassiveSkillNetTask(p1, p2);
 		unequipPassiveSkillNetTask.EventOnStop += (Task task) =>
 		{
 			UnequipPassiveSkillNetTask unequipPassiveSkillNetTask2 = task as UnequipPassiveSkillNetTask;
@@ -661,7 +661,7 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 			{
 				if (EventOnHeroSkillsSelect != null)
 				{
-					EventOnHeroSkillsSelect(_1, _1, arg3: false, arg4: false, m_userId);
+					EventOnHeroSkillsSelect(p1, p2, arg3: false, arg4: false, m_userId);
 				}
 			}
 			else
@@ -672,9 +672,9 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		unequipPassiveSkillNetTask.Start();
 	}
 
-	private void StartMercenaryEquipSkillReqNetTask(int _1, int _1, bool _1)
+	private void StartMercenaryEquipSkillReqNetTask(int p1, int p2, bool p3)
 	{
-		new PeakArenaMercenaryEquipSkillReqNetTask(_1, _1, _1).Send((PeakArenaMercenaryEquipSkillReqNetTask peakArenaMercenaryEquipSkillReqNetTask) =>
+		new PeakArenaMercenaryEquipSkillReqNetTask(p1, p2, p3).Send((PeakArenaMercenaryEquipSkillReqNetTask peakArenaMercenaryEquipSkillReqNetTask) =>
 		{
 			if (peakArenaMercenaryEquipSkillReqNetTask.Result == 0)
 			{
@@ -690,9 +690,9 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		});
 	}
 
-	private void StartMercenaryUnequipSkillReqNetTask(int _1, int _1, bool _1)
+	private void StartMercenaryUnequipSkillReqNetTask(int p1, int p2, bool p3)
 	{
-		new PeakArenaMercenaryUnequipSkillReqNetTask(_1, _1, _1).Send((PeakArenaMercenaryUnequipSkillReqNetTask peakArenaMercenaryUnequipSkillReqNetTask) =>
+		new PeakArenaMercenaryUnequipSkillReqNetTask(p1, p2, p3).Send((PeakArenaMercenaryUnequipSkillReqNetTask peakArenaMercenaryUnequipSkillReqNetTask) =>
 		{
 			if (peakArenaMercenaryUnequipSkillReqNetTask.Result == 0)
 			{
@@ -708,9 +708,9 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		});
 	}
 
-	private void StartYunShanEquipSkillReqNetTask(int _1, int _1, bool _1)
+	private void StartYunShanEquipSkillReqNetTask(int p1, int p2, bool p3)
 	{
-		new YunShanEquipSkillReqNetTask(YunShanBigMapUIUtil.GetCurActivityEntryId(), _1, _1, _1).Send((YunShanEquipSkillReqNetTask yunShanEquipSkillReqNetTask) =>
+		new YunShanEquipSkillReqNetTask(YunShanBigMapUIUtil.GetCurActivityEntryId(), p1, p2, p3).Send((YunShanEquipSkillReqNetTask yunShanEquipSkillReqNetTask) =>
 		{
 			if (yunShanEquipSkillReqNetTask.Result == 0)
 			{
@@ -726,9 +726,9 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		});
 	}
 
-	private void StartYunShanUnequipSkillReqNetTask(int _1, int _1, bool _1)
+	private void StartYunShanUnequipSkillReqNetTask(int p1, int p2, bool p3)
 	{
-		new YunShanUnequipSkillReqNetTask(YunShanBigMapUIUtil.GetCurActivityEntryId(), _1, _1, _1).Send((YunShanUnequipSkillReqNetTask yunShanUnequipSkillReqNetTask) =>
+		new YunShanUnequipSkillReqNetTask(YunShanBigMapUIUtil.GetCurActivityEntryId(), p1, p2, p3).Send((YunShanUnequipSkillReqNetTask yunShanUnequipSkillReqNetTask) =>
 		{
 			if (yunShanUnequipSkillReqNetTask.Result == 0)
 			{
@@ -744,21 +744,21 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		});
 	}
 
-	private void StartPvpEquipSkillReqNetTask(int _1, int _1, bool _1, bool _1)
+	private void StartPvpEquipSkillReqNetTask(int p1, int p2, bool p3, bool p4)
 	{
-		if (!GameStaticVar.gamePlayer._0024ePD())
+		if (!GameStaticVar.gamePlayer._0024gQD())
 		{
-			if (_1)
+			if (p3)
 			{
-				StartEquipActiveSkillNetTask(_1, _1);
+				StartEquipActiveSkillNetTask(p1, p2);
 			}
 			else
 			{
-				StartEquipPassiveSkillNetTask(_1, _1);
+				StartEquipPassiveSkillNetTask(p1, p2);
 			}
 			return;
 		}
-		new CustomizedCharEquipSkillReqNetTask(_1, _1, _1, _1).Send((CustomizedCharEquipSkillReqNetTask customizedCharEquipSkillReqNetTask) =>
+		new CustomizedCharEquipSkillReqNetTask(p1, p2, p3, p4).Send((CustomizedCharEquipSkillReqNetTask customizedCharEquipSkillReqNetTask) =>
 		{
 			if (customizedCharEquipSkillReqNetTask.Result == 0 && EventOnHeroSkillsSelect != null)
 			{
@@ -767,21 +767,21 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		});
 	}
 
-	private void StartPvpUnEquipSkillReqNetTask(int _1, int _1, bool _1, bool _1)
+	private void StartPvpUnEquipSkillReqNetTask(int p1, int p2, bool p3, bool p4)
 	{
-		if (!GameStaticVar.gamePlayer._0024ePD())
+		if (!GameStaticVar.gamePlayer._0024gQD())
 		{
-			if (_1)
+			if (p3)
 			{
-				StartUnequipActiveSkillNetTask(_1, _1);
+				StartUnequipActiveSkillNetTask(p1, p2);
 			}
 			else
 			{
-				StartUnequipPassiveSkillNetTask(_1, _1);
+				StartUnequipPassiveSkillNetTask(p1, p2);
 			}
 			return;
 		}
-		new CustomizedCharUnEquipSkillReqNetTask(_1, _1, _1, _1).Send((CustomizedCharUnEquipSkillReqNetTask customizedCharUnEquipSkillReqNetTask) =>
+		new CustomizedCharUnEquipSkillReqNetTask(p1, p2, p3, p4).Send((CustomizedCharUnEquipSkillReqNetTask customizedCharUnEquipSkillReqNetTask) =>
 		{
 			if (customizedCharUnEquipSkillReqNetTask.Result == 0 && EventOnHeroSkillsSelect != null)
 			{
@@ -790,9 +790,9 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		});
 	}
 
-	private void StartSBSectEquipSkillReqNetTask(int _1, int _1, bool _1, bool _1)
+	private void StartSBSectEquipSkillReqNetTask(int p1, int p2, bool p3, bool p4)
 	{
-		new SBSectCharEquipSkillReqNetTask(_1, _1, _1, _1).Send((SBSectCharEquipSkillReqNetTask sBSectCharEquipSkillReqNetTask) =>
+		new SBSectCharEquipSkillReqNetTask(p1, p2, p3, p4).Send((SBSectCharEquipSkillReqNetTask sBSectCharEquipSkillReqNetTask) =>
 		{
 			if (sBSectCharEquipSkillReqNetTask.Result == 0 && EventOnHeroSkillsSelect != null)
 			{
@@ -801,9 +801,9 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		});
 	}
 
-	private void StartSBSectUnEquipSkillReqNetTask(int _1, int _1, bool _1, bool _1)
+	private void StartSBSectUnEquipSkillReqNetTask(int p1, int p2, bool p3, bool p4)
 	{
-		new SBSectCharUnEquipSkillReqNetTask(_1, _1, _1, _1).Send((SBSectCharUnEquipSkillReqNetTask sBSectCharUnEquipSkillReqNetTask) =>
+		new SBSectCharUnEquipSkillReqNetTask(p1, p2, p3, p4).Send((SBSectCharUnEquipSkillReqNetTask sBSectCharUnEquipSkillReqNetTask) =>
 		{
 			if (sBSectCharUnEquipSkillReqNetTask.Result == 0 && EventOnHeroSkillsSelect != null)
 			{
@@ -812,13 +812,13 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		});
 	}
 
-	private void StartEquipSeparatorEquipSkillReqNetTask(EquipSeparatorType _1, int _1, int _1, bool _1, bool _1)
+	private void StartEquipSeparatorEquipSkillReqNetTask(EquipSeparatorType p1, int p2, int p3, bool p4, bool p5)
 	{
-		new EquipSeparatorEquipSkillReqNetTask(_1, _1, _1, _1, _1).Send((EquipSeparatorEquipSkillReqNetTask equipSeparatorEquipSkillReqNetTask) =>
+		new EquipSeparatorEquipSkillReqNetTask(p1, p2, p3, p4, p5).Send((EquipSeparatorEquipSkillReqNetTask equipSeparatorEquipSkillReqNetTask) =>
 		{
 			if (equipSeparatorEquipSkillReqNetTask.Result == 0)
 			{
-				Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(_1);
+				Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(p2);
 				if (EventOnHeroSkillsSelect != null)
 				{
 					EventOnHeroSkillsSelect(equipSeparatorEquipSkillReqNetTask.m_charId, equipSeparatorEquipSkillReqNetTask.m_skillId, equipSeparatorEquipSkillReqNetTask.m_isPositiveSkill, equipSeparatorEquipSkillReqNetTask.m_isEquip, m_userId);
@@ -827,9 +827,9 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		});
 	}
 
-	private void StartFengShenEquipSkillReqNetTask(int _1, int _1, bool _1)
+	private void StartFengShenEquipSkillReqNetTask(int p1, int p2, bool p3)
 	{
-		new FengShenEquipSkillReqNetTask(_1, _1, _1).Send((FengShenEquipSkillReqNetTask fengShenEquipSkillReqNetTask) =>
+		new FengShenEquipSkillReqNetTask(p1, p2, p3).Send((FengShenEquipSkillReqNetTask fengShenEquipSkillReqNetTask) =>
 		{
 			if (fengShenEquipSkillReqNetTask.Result == 0 && EventOnHeroSkillsSelect != null)
 			{
@@ -838,9 +838,9 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		});
 	}
 
-	private void StartFengShenUnequipSkillReqNetTask(int _1, int _1, bool _1)
+	private void StartFengShenUnequipSkillReqNetTask(int p1, int p2, bool p3)
 	{
-		new FengShenUnequipSkillReqNetTask(_1, _1, _1).Send((FengShenUnequipSkillReqNetTask fengShenUnequipSkillReqNetTask) =>
+		new FengShenUnequipSkillReqNetTask(p1, p2, p3).Send((FengShenUnequipSkillReqNetTask fengShenUnequipSkillReqNetTask) =>
 		{
 			if (fengShenUnequipSkillReqNetTask.Result == 0 && EventOnHeroSkillsSelect != null)
 			{
@@ -849,17 +849,17 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 		});
 	}
 
-	private bool IsInSelect(int _1, SkillTypeEnum _1)
+	private bool IsInSelect(int p1, SkillTypeEnum p2)
 	{
 		StaticActor info = m_characterShowInfo.m_info;
 		bool result = false;
-		switch (_1)
+		switch (p2)
 		{
 		case SkillTypeEnum.PassiveSkill:
-			result = info._0024NhC().Contains(_1);
+			result = info._0024JiC().Contains(p1);
 			break;
 		case SkillTypeEnum.PositiveSkill:
-			result = info._0024khC().Contains(_1);
+			result = info._0024giC().Contains(p1);
 			break;
 		}
 		return result;
@@ -869,12 +869,12 @@ public sealed class CharacterSelectSkillUIController : UIControllerBase
 	{
 		int num = 0;
 		StaticActor info = m_characterShowInfo.m_info;
-		foreach (int item in info._0024khC())
+		foreach (int item in info._0024giC())
 		{
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(item);
 			num += configDataSkillInfo.SkillPointsCost;
 		}
-		foreach (int item2 in info._0024NhC())
+		foreach (int item2 in info._0024JiC())
 		{
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(item2);
 			num += configDataPassiveSkillInfo.SkillPointsCost;

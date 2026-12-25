@@ -27,24 +27,24 @@ public class PeakArenaPlusBPHeroPoolUIController : UIControllerBase
 		m_heroCtrlPool.Setup(m_heroProto, m_heroContentRoot);
 	}
 
-	public void UpdateUI(List<PeakArenaHeroUIData> _1, bool _1)
+	public void UpdateUI(List<PeakArenaHeroUIData> p1, bool p2)
 	{
-		RefreshHeroes(_1, _1);
+		RefreshHeroes(p1, p2);
 		RefreshBottom();
 	}
 
-	public void UpdateHeroState(PeakArenaHeroUIData _1)
+	public void UpdateHeroState(PeakArenaHeroUIData p1)
 	{
-		m_heroCtrlPool.GetList().Find((PeakArenaPlusBPHeroUIController peakArenaPlusBPHeroUIController) => peakArenaPlusBPHeroUIController.gameObject.activeSelf && peakArenaPlusBPHeroUIController.HeroUIData.heroData.heroId == _1.heroData.heroId).UpdateHeroState(_1);
+		m_heroCtrlPool.GetList().Find((PeakArenaPlusBPHeroUIController peakArenaPlusBPHeroUIController) => peakArenaPlusBPHeroUIController.gameObject.activeSelf && peakArenaPlusBPHeroUIController.HeroUIData.heroData.heroId == p1.heroData.heroId).UpdateHeroState(p1);
 	}
 
-	public void RefreshHeroes(List<PeakArenaHeroUIData> _1, bool _1)
+	public void RefreshHeroes(List<PeakArenaHeroUIData> p1, bool p2)
 	{
 		m_heroCtrlPool.Deactive();
-		foreach (PeakArenaHeroUIData item in _1)
+		foreach (PeakArenaHeroUIData item in p1)
 		{
 			PeakArenaPlusBPHeroUIController peakArenaPlusBPHeroUIController = m_heroCtrlPool.Allocate();
-			peakArenaPlusBPHeroUIController.UpdateHeroInfo(item, _1);
+			peakArenaPlusBPHeroUIController.UpdateHeroInfo(item, p2);
 			peakArenaPlusBPHeroUIController.ActionOnHeroClick = (PeakArenaHeroUIData obj) =>
 			{
 				if (ActionOnHeroClick != null)

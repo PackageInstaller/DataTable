@@ -7,9 +7,9 @@ public class PlayerUnblockNetTask : NetWorkTaskBase
 {
 	private string m_userID;
 
-	public PlayerUnblockNetTask(string _1)
+	public PlayerUnblockNetTask(string p1)
 	{
-		m_userID = _1;
+		m_userID = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,9 +36,9 @@ public class PlayerUnblockNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendPlayerUnblockReq(m_userID);
 	}
 
-	protected void OnPlayerUnblockAck(int _1)
+	protected void OnPlayerUnblockAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

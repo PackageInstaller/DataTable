@@ -13,11 +13,11 @@ public class GDLimitTreasureGetNetTask : NetWorkTaskBase<GDLimitTreasureGetNetTa
 
 	public List<BagItem> Reward { get; private set; }
 
-	public GDLimitTreasureGetNetTask(int _1, int _1, int _1)
+	public GDLimitTreasureGetNetTask(int p1, int p2, int p3)
 	{
-		m_entryId = _1;
-		m_levelId = _1;
-		m_treasureId = _1;
+		m_entryId = p1;
+		m_levelId = p2;
+		m_treasureId = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -37,10 +37,10 @@ public class GDLimitTreasureGetNetTask : NetWorkTaskBase<GDLimitTreasureGetNetTa
 		m_playerContext.EventOnGDTribulationLimitTreasureGetAck -= OnAck;
 	}
 
-	private void OnAck(int _1, List<BagItem> _1)
+	private void OnAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Reward = _1;
+		Result = p1;
+		Reward = p2;
 		OnTransactionComplete();
 	}
 }

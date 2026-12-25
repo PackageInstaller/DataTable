@@ -57,17 +57,17 @@ public class EmotionUIController : UIControllerBase
 		m_pointGroupUIController.Clear();
 	}
 
-	public void ShowOrHideUI(bool _1, Action<bool> _1 = null)
+	public void ShowOrHideUI(bool p1, Action<bool> p2 = null)
 	{
-		m_commonUIState.SetToUIStateExtra(_1 ? "Show" : "Close", _1: false, _1: true, _1);
+		m_commonUIState.SetToUIStateExtra(p1 ? "Show" : "Close", p2: false, p3: true, p2);
 	}
 
-	public void SetEmotionPanelPosition(Vector2 _1)
+	public void SetEmotionPanelPosition(Vector2 p1)
 	{
-		m_rectTransform.anchoredPosition = _1;
+		m_rectTransform.anchoredPosition = p1;
 	}
 
-	public void Init(Dictionary<string, UnityEngine.Object> _1)
+	public void Init(Dictionary<string, UnityEngine.Object> p1)
 	{
 		foreach (EmotionItemUIController emotionItem in m_emotionItems)
 		{
@@ -81,9 +81,9 @@ public class EmotionUIController : UIControllerBase
 				EmotionItemUIController item = GameObjectUtility.AddControllerToGameObject<EmotionItemUIController>(GameObjectInstanteUtil.Instantiate(m_emotionItem, m_content));
 				m_emotionItems.Add(item);
 			}
-			if (_1.ContainsKey(item2.Value.IconPath))
+			if (p1.ContainsKey(item2.Value.IconPath))
 			{
-				m_emotionItems.get_Item(num).UpdateInfo(item2.Value, _1.get_Item(item2.Value.IconPath));
+				m_emotionItems.get_Item(num).UpdateInfo(item2.Value, p1.get_Item(item2.Value.IconPath));
 			}
 			else
 			{
@@ -96,11 +96,11 @@ public class EmotionUIController : UIControllerBase
 		m_pointGroupUIController.Initialize(m_horizontalScrollRectPage.PageCount, m_horizontalScrollRectPage.CurrentPageIndex);
 	}
 
-	private void OnEmotionItemClick(int _1)
+	private void OnEmotionItemClick(int p1)
 	{
 		if (EventOnTrySendEmotion != null)
 		{
-			EventOnTrySendEmotion(_1);
+			EventOnTrySendEmotion(p1);
 		}
 	}
 }

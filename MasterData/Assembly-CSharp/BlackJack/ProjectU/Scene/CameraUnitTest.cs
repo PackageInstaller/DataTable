@@ -19,8 +19,8 @@ public class CameraUnitTest : MonoBehaviour
 	{
 		if (Input.GetKeyDown(KeyCode.M))
 		{
-			Vector3 vector = new Vector3(Random.Range(0, 10), 0f, Random.Range(0, 10));
-			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(vector);
+			Vector3 p = new Vector3(Random.Range(0, 10), 0f, Random.Range(0, 10));
+			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(p);
 		}
 		ActorMoveControl();
 	}

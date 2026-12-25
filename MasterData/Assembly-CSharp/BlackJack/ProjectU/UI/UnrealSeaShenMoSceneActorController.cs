@@ -33,12 +33,12 @@ public class UnrealSeaShenMoSceneActorController
 
 	public NormalSceneActor Actor { get; private set; }
 
-	public UnrealSeaShenMoSceneActorController(ShenMoActorInfo _1, NormalSceneActor _1)
+	public UnrealSeaShenMoSceneActorController(ShenMoActorInfo p1, NormalSceneActor p2)
 	{
-		ActorId = _1.ActorId;
-		Animation = _1.Animation;
-		PosName = _1.PosName;
-		Actor = _1;
+		ActorId = p1.ActorId;
+		Animation = p1.Animation;
+		PosName = p1.PosName;
+		Actor = p2;
 		m_animator = Actor.gameObject.GetComponent<Animator>();
 		RuntimeAnimatorController runtimeAnimatorController = (m_initAnimOverCtrl = m_animator.runtimeAnimatorController);
 		if (runtimeAnimatorController == null)
@@ -100,9 +100,9 @@ public class UnrealSeaShenMoSceneActorController
 		m_animator.runtimeAnimatorController = m_initAnimOverCtrl;
 	}
 
-	public float Play(AnimationClip _1)
+	public float Play(AnimationClip p1)
 	{
-		m_animOverCtrl.set_Item(m_stateName, _1);
+		m_animOverCtrl.set_Item(m_stateName, p1);
 		m_animator.Play(m_stateName);
 		m_animator.Update(0f);
 		return m_animator.GetCurrentAnimatorStateInfo(0).length * m_animator.speed / Time.timeScale;
@@ -113,7 +113,7 @@ public class UnrealSeaShenMoSceneActorController
 		SetFxAlphaValue(1f);
 	}
 
-	public void SetFxAlphaValue(float _1)
+	public void SetFxAlphaValue(float p1)
 	{
 		foreach (ParticleSystem item in m_particleSystem)
 		{
@@ -124,11 +124,11 @@ public class UnrealSeaShenMoSceneActorController
 			for (int i = 0; i < alphaKeys.Length; i++)
 			{
 				float valueSafely = m_fxAlphaValueDic.get_Item(item.transform.name).GetValueSafely(i, 0f);
-				alphaKeys[i].alpha = Mathf.Clamp(_1, 0f, valueSafely);
+				alphaKeys[i].alpha = Mathf.Clamp(p1, 0f, valueSafely);
 			}
 			color.gradient.alphaKeys = alphaKeys;
 			colorOverLifetime.color = color;
-			if (Math.Abs(_1 - 1f) < float.Epsilon)
+			if (Math.Abs(p1 - 1f) < float.Epsilon)
 			{
 				colorOverLifetime.enabled = m_fxAlphaEnableDic.get_Item(item.gameObject.transform.name);
 			}

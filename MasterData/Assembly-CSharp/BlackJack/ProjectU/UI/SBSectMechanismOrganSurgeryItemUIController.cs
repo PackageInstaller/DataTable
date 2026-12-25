@@ -41,31 +41,31 @@ public class SBSectMechanismOrganSurgeryItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_id = _1;
-		SBSectOrganSurgeryState sBSectOrganSurgeryState = GameStaticVar.gamePlayer._0024Ide(m_id);
+		m_id = p1;
+		SBSectOrganSurgeryState sBSectOrganSurgeryState = GameStaticVar.gamePlayer._0024ree(m_id);
 		bool flag = sBSectOrganSurgeryState == SBSectOrganSurgeryState.SBSectOrganSurgeryState_Confidential;
 		bool flag2 = sBSectOrganSurgeryState == SBSectOrganSurgeryState.SBSectOrganSurgeryState_Lock;
 		bool flag3 = sBSectOrganSurgeryState == SBSectOrganSurgeryState.SBSectOrganSurgeryState_Grasp;
 		CommonUIStateController mainStateCtrl = m_mainStateCtrl;
-		string text;
+		string p2;
 		if (flag2)
 		{
-			text = "Lock";
+			p2 = "Lock";
 		}
 		else if (flag)
 		{
-			text = "Serect";
+			p2 = "Serect";
 		}
 		else
 		{
-			text = (flag3 ? "Learned" : "Normal");
+			p2 = (flag3 ? "Learned" : "Normal");
 		}
-		mainStateCtrl.SetToUIStateExtra(text);
+		mainStateCtrl.SetToUIStateExtra(p2);
 		ConfigDataSelfBuildSectOrganSurgeryInfo configDataSelfBuildSectOrganSurgeryInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganSurgeryInfo(m_id);
 		m_image.sprite = AssetUtility.GetSprite(flag ? SBSectMechanismUIUtil.GetSecretOrganSurgeryIconPath : configDataSelfBuildSectOrganSurgeryInfo.IconPath);
-		m_nameText.text = ConfigDataUtils._0024MGb(flag ? configDataSelfBuildSectOrganSurgeryInfo.SecretNameStrKey : configDataSelfBuildSectOrganSurgeryInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(flag ? configDataSelfBuildSectOrganSurgeryInfo.SecretNameStrKey : configDataSelfBuildSectOrganSurgeryInfo.NameStrKey);
 		m_rarityImage.sprite = AssetUtility.GetSprite(ConstDefine.StoreItemRarityBg[(int)(configDataSelfBuildSectOrganSurgeryInfo.Rarity - 1)]);
 		RedPointComponent component = gameObject.GetComponent<RedPointComponent>();
 		if (component != null)
@@ -79,7 +79,7 @@ public class SBSectMechanismOrganSurgeryItemUIController : UIControllerBase
 				component.mDynamicParams.Clear();
 			}
 			component.mDynamicParams.Add(m_id.ToString());
-			component._0024Fpb();
+			component._0024nPb();
 		}
 	}
 

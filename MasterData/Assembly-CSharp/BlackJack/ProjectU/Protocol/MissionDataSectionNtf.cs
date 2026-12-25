@@ -217,23 +217,23 @@ public sealed class MissionDataSectionNtf : IMessage<MissionDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public MissionDataSectionNtf(MissionDataSectionNtf _1)
+	public MissionDataSectionNtf(MissionDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		CompletedMissions_ = _1.CompletedMissions_.Clone();
-		ProcessingMissions_ = _1.ProcessingMissions_.Clone();
-		InstanceSeed_ = _1.InstanceSeed_;
-		NoviceMissionInfos_ = _1.NoviceMissionInfos_.Clone();
-		AchievementCompleteCount_ = _1.AchievementCompleteCount_;
-		PlayerLevelForLvReward_ = _1.PlayerLevelForLvReward_;
-		BattlePassWeeklyMissionNextRefreshTime_ = _1.BattlePassWeeklyMissionNextRefreshTime_;
-		WeeklyMissionNextRefreshTime_ = _1.WeeklyMissionNextRefreshTime_;
-		NoviceLevelMission_ = ((_1.NoviceLevelMission_ != null) ? _1.NoviceLevelMission_.Clone() : null);
-		SBSectWeeklyMissionNextRefreshTime_ = _1.SBSectWeeklyMissionNextRefreshTime_;
-		DailyMissionScore_ = _1.DailyMissionScore_;
-		DailyMissionScoreRewards_ = _1.DailyMissionScoreRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		CompletedMissions_ = p1.CompletedMissions_.Clone();
+		ProcessingMissions_ = p1.ProcessingMissions_.Clone();
+		InstanceSeed_ = p1.InstanceSeed_;
+		NoviceMissionInfos_ = p1.NoviceMissionInfos_.Clone();
+		AchievementCompleteCount_ = p1.AchievementCompleteCount_;
+		PlayerLevelForLvReward_ = p1.PlayerLevelForLvReward_;
+		BattlePassWeeklyMissionNextRefreshTime_ = p1.BattlePassWeeklyMissionNextRefreshTime_;
+		WeeklyMissionNextRefreshTime_ = p1.WeeklyMissionNextRefreshTime_;
+		NoviceLevelMission_ = ((p1.NoviceLevelMission_ != null) ? p1.NoviceLevelMission_.Clone() : null);
+		SBSectWeeklyMissionNextRefreshTime_ = p1.SBSectWeeklyMissionNextRefreshTime_;
+		DailyMissionScore_ = p1.DailyMissionScore_;
+		DailyMissionScoreRewards_ = p1.DailyMissionScoreRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -243,75 +243,75 @@ public sealed class MissionDataSectionNtf : IMessage<MissionDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as MissionDataSectionNtf);
+		return Equals(p1 as MissionDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(MissionDataSectionNtf _1)
+	public bool Equals(MissionDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!CompletedMissions_.Equals(_1.CompletedMissions_))
+		if (!CompletedMissions_.Equals(p1.CompletedMissions_))
 		{
 			return false;
 		}
-		if (!ProcessingMissions_.Equals(_1.ProcessingMissions_))
+		if (!ProcessingMissions_.Equals(p1.ProcessingMissions_))
 		{
 			return false;
 		}
-		if (InstanceSeed != _1.InstanceSeed)
+		if (InstanceSeed != p1.InstanceSeed)
 		{
 			return false;
 		}
-		if (!NoviceMissionInfos_.Equals(_1.NoviceMissionInfos_))
+		if (!NoviceMissionInfos_.Equals(p1.NoviceMissionInfos_))
 		{
 			return false;
 		}
-		if (AchievementCompleteCount != _1.AchievementCompleteCount)
+		if (AchievementCompleteCount != p1.AchievementCompleteCount)
 		{
 			return false;
 		}
-		if (PlayerLevelForLvReward != _1.PlayerLevelForLvReward)
+		if (PlayerLevelForLvReward != p1.PlayerLevelForLvReward)
 		{
 			return false;
 		}
-		if (BattlePassWeeklyMissionNextRefreshTime != _1.BattlePassWeeklyMissionNextRefreshTime)
+		if (BattlePassWeeklyMissionNextRefreshTime != p1.BattlePassWeeklyMissionNextRefreshTime)
 		{
 			return false;
 		}
-		if (WeeklyMissionNextRefreshTime != _1.WeeklyMissionNextRefreshTime)
+		if (WeeklyMissionNextRefreshTime != p1.WeeklyMissionNextRefreshTime)
 		{
 			return false;
 		}
-		if (!object.Equals(NoviceLevelMission, _1.NoviceLevelMission))
+		if (!object.Equals(NoviceLevelMission, p1.NoviceLevelMission))
 		{
 			return false;
 		}
-		if (SBSectWeeklyMissionNextRefreshTime != _1.SBSectWeeklyMissionNextRefreshTime)
+		if (SBSectWeeklyMissionNextRefreshTime != p1.SBSectWeeklyMissionNextRefreshTime)
 		{
 			return false;
 		}
-		if (DailyMissionScore != _1.DailyMissionScore)
+		if (DailyMissionScore != p1.DailyMissionScore)
 		{
 			return false;
 		}
-		if (!DailyMissionScoreRewards_.Equals(_1.DailyMissionScoreRewards_))
+		if (!DailyMissionScoreRewards_.Equals(p1.DailyMissionScoreRewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -372,60 +372,60 @@ public sealed class MissionDataSectionNtf : IMessage<MissionDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		CompletedMissions_.WriteTo(_1, _repeated_CompletedMissions_codec);
-		ProcessingMissions_.WriteTo(_1, _repeated_ProcessingMissions_codec);
+		CompletedMissions_.WriteTo(p1, _repeated_CompletedMissions_codec);
+		ProcessingMissions_.WriteTo(p1, _repeated_ProcessingMissions_codec);
 		if (InstanceSeed != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(InstanceSeed);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(InstanceSeed);
 		}
-		NoviceMissionInfos_.WriteTo(_1, _repeated_NoviceMissionInfos_codec);
+		NoviceMissionInfos_.WriteTo(p1, _repeated_NoviceMissionInfos_codec);
 		if (AchievementCompleteCount != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(AchievementCompleteCount);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(AchievementCompleteCount);
 		}
 		if (PlayerLevelForLvReward != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(PlayerLevelForLvReward);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(PlayerLevelForLvReward);
 		}
 		if (BattlePassWeeklyMissionNextRefreshTime != 0L)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt64(BattlePassWeeklyMissionNextRefreshTime);
+			p1.WriteRawTag(64);
+			p1.WriteInt64(BattlePassWeeklyMissionNextRefreshTime);
 		}
 		if (WeeklyMissionNextRefreshTime != 0L)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt64(WeeklyMissionNextRefreshTime);
+			p1.WriteRawTag(72);
+			p1.WriteInt64(WeeklyMissionNextRefreshTime);
 		}
 		if (NoviceLevelMission_ != null)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteMessage(NoviceLevelMission);
+			p1.WriteRawTag(82);
+			p1.WriteMessage(NoviceLevelMission);
 		}
 		if (SBSectWeeklyMissionNextRefreshTime != 0L)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt64(SBSectWeeklyMissionNextRefreshTime);
+			p1.WriteRawTag(88);
+			p1.WriteInt64(SBSectWeeklyMissionNextRefreshTime);
 		}
 		if (DailyMissionScore != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(DailyMissionScore);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(DailyMissionScore);
 		}
-		DailyMissionScoreRewards_.WriteTo(_1, _repeated_DailyMissionScoreRewards_codec);
+		DailyMissionScoreRewards_.WriteTo(p1, _repeated_DailyMissionScoreRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -481,114 +481,114 @@ public sealed class MissionDataSectionNtf : IMessage<MissionDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(MissionDataSectionNtf _1)
+	public void MergeFrom(MissionDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		CompletedMissions_.Add(_1.CompletedMissions_);
-		ProcessingMissions_.Add(_1.ProcessingMissions_);
-		if (_1.InstanceSeed != 0)
+		CompletedMissions_.Add(p1.CompletedMissions_);
+		ProcessingMissions_.Add(p1.ProcessingMissions_);
+		if (p1.InstanceSeed != 0)
 		{
-			InstanceSeed = _1.InstanceSeed;
+			InstanceSeed = p1.InstanceSeed;
 		}
-		NoviceMissionInfos_.Add(_1.NoviceMissionInfos_);
-		if (_1.AchievementCompleteCount != 0)
+		NoviceMissionInfos_.Add(p1.NoviceMissionInfos_);
+		if (p1.AchievementCompleteCount != 0)
 		{
-			AchievementCompleteCount = _1.AchievementCompleteCount;
+			AchievementCompleteCount = p1.AchievementCompleteCount;
 		}
-		if (_1.PlayerLevelForLvReward != 0)
+		if (p1.PlayerLevelForLvReward != 0)
 		{
-			PlayerLevelForLvReward = _1.PlayerLevelForLvReward;
+			PlayerLevelForLvReward = p1.PlayerLevelForLvReward;
 		}
-		if (_1.BattlePassWeeklyMissionNextRefreshTime != 0L)
+		if (p1.BattlePassWeeklyMissionNextRefreshTime != 0L)
 		{
-			BattlePassWeeklyMissionNextRefreshTime = _1.BattlePassWeeklyMissionNextRefreshTime;
+			BattlePassWeeklyMissionNextRefreshTime = p1.BattlePassWeeklyMissionNextRefreshTime;
 		}
-		if (_1.WeeklyMissionNextRefreshTime != 0L)
+		if (p1.WeeklyMissionNextRefreshTime != 0L)
 		{
-			WeeklyMissionNextRefreshTime = _1.WeeklyMissionNextRefreshTime;
+			WeeklyMissionNextRefreshTime = p1.WeeklyMissionNextRefreshTime;
 		}
-		if (_1.NoviceLevelMission_ != null)
+		if (p1.NoviceLevelMission_ != null)
 		{
 			if (NoviceLevelMission_ == null)
 			{
 				NoviceLevelMission_ = new ProNoviceLevelMissionInfo();
 			}
-			NoviceLevelMission.MergeFrom(_1.NoviceLevelMission);
+			NoviceLevelMission.MergeFrom(p1.NoviceLevelMission);
 		}
-		if (_1.SBSectWeeklyMissionNextRefreshTime != 0L)
+		if (p1.SBSectWeeklyMissionNextRefreshTime != 0L)
 		{
-			SBSectWeeklyMissionNextRefreshTime = _1.SBSectWeeklyMissionNextRefreshTime;
+			SBSectWeeklyMissionNextRefreshTime = p1.SBSectWeeklyMissionNextRefreshTime;
 		}
-		if (_1.DailyMissionScore != 0)
+		if (p1.DailyMissionScore != 0)
 		{
-			DailyMissionScore = _1.DailyMissionScore;
+			DailyMissionScore = p1.DailyMissionScore;
 		}
-		DailyMissionScoreRewards_.Add(_1.DailyMissionScoreRewards_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		DailyMissionScoreRewards_.Add(p1.DailyMissionScoreRewards_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
 			case 18u:
-				CompletedMissions_.AddEntriesFrom(_1, _repeated_CompletedMissions_codec);
+				CompletedMissions_.AddEntriesFrom(p1, _repeated_CompletedMissions_codec);
 				break;
 			case 26u:
-				ProcessingMissions_.AddEntriesFrom(_1, _repeated_ProcessingMissions_codec);
+				ProcessingMissions_.AddEntriesFrom(p1, _repeated_ProcessingMissions_codec);
 				break;
 			case 32u:
-				InstanceSeed = _1.ReadInt32();
+				InstanceSeed = p1.ReadInt32();
 				break;
 			case 42u:
-				NoviceMissionInfos_.AddEntriesFrom(_1, _repeated_NoviceMissionInfos_codec);
+				NoviceMissionInfos_.AddEntriesFrom(p1, _repeated_NoviceMissionInfos_codec);
 				break;
 			case 48u:
-				AchievementCompleteCount = _1.ReadInt32();
+				AchievementCompleteCount = p1.ReadInt32();
 				break;
 			case 56u:
-				PlayerLevelForLvReward = _1.ReadInt32();
+				PlayerLevelForLvReward = p1.ReadInt32();
 				break;
 			case 64u:
-				BattlePassWeeklyMissionNextRefreshTime = _1.ReadInt64();
+				BattlePassWeeklyMissionNextRefreshTime = p1.ReadInt64();
 				break;
 			case 72u:
-				WeeklyMissionNextRefreshTime = _1.ReadInt64();
+				WeeklyMissionNextRefreshTime = p1.ReadInt64();
 				break;
 			case 82u:
 				if (NoviceLevelMission_ == null)
 				{
 					NoviceLevelMission_ = new ProNoviceLevelMissionInfo();
 				}
-				_1.ReadMessage(NoviceLevelMission_);
+				p1.ReadMessage(NoviceLevelMission_);
 				break;
 			case 88u:
-				SBSectWeeklyMissionNextRefreshTime = _1.ReadInt64();
+				SBSectWeeklyMissionNextRefreshTime = p1.ReadInt64();
 				break;
 			case 96u:
-				DailyMissionScore = _1.ReadInt32();
+				DailyMissionScore = p1.ReadInt32();
 				break;
 			case 104u:
 			case 106u:
-				DailyMissionScoreRewards_.AddEntriesFrom(_1, _repeated_DailyMissionScoreRewards_codec);
+				DailyMissionScoreRewards_.AddEntriesFrom(p1, _repeated_DailyMissionScoreRewards_codec);
 				break;
 			}
 		}

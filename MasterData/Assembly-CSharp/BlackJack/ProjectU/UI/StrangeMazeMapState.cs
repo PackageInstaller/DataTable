@@ -22,19 +22,19 @@ public class StrangeMazeMapState : MapBaseState
 		m_state = WorldMapOrEnterBattleState.NewStrangeMaze;
 	}
 
-	public void SetEnterMapParam(bool _1, Action _1)
+	public void SetEnterMapParam(bool p1, Action p2)
 	{
-		m_stopLoading = _1;
-		m_enterEndAction = _1;
+		m_stopLoading = p1;
+		m_enterEndAction = p2;
 	}
 
 	public override void OnEnter()
 	{
 		int num = 7;
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_StrangeMaze);
-		if (activityInfo != null && activityInfo._0024QIe().ActivitionParam1 != 0)
+		if (activityInfo != null && activityInfo._0024Fke().ActivitionParam1 != 0)
 		{
-			num = activityInfo._0024QIe().ActivitionParam1;
+			num = activityInfo._0024Fke().ActivitionParam1;
 		}
 		if (WorldMapUtil.GetCurMapId() == num)
 		{
@@ -43,7 +43,7 @@ public class StrangeMazeMapState : MapBaseState
 			return;
 		}
 		StopPreScene();
-		Singleton<HappeningManager>.Instance.ChangeWorldMap(num, WorldMapPipeType.MapChange, delegate
+		Singleton<HappeningManager>.Instance.ChangeWorldMap(num, WorldMapPipeType.MapChange, (WorldMapPipeType p1) =>
 		{
 			StopPreScene();
 			m_corutineHelper.StartCorutine(OnLoadWorldMapCortine());
@@ -83,11 +83,11 @@ public class StrangeMazeMapState : MapBaseState
 
 	private IEnumerator LoadPreUI()
 	{
-		LoadingUITask loadingUITask = LoadingUITask.StartLoadingUITask(LoadingType.Normal);
-		yield return WaitUITask._0024Etb(loadingUITask, WaitUITaskNtfType.LoadComplete);
+		LoadingUITask p = LoadingUITask.StartLoadingUITask(LoadingType.Normal);
+		yield return WaitUITask._0024mTb(p, WaitUITaskNtfType.LoadComplete);
 		yield return new WaitSeconds(1.1f);
-		GuideUITask guideUITask = GuideUITask.StartTask(null);
-		yield return WaitUITask._0024Etb(guideUITask, WaitUITaskNtfType.LoadComplete);
+		GuideUITask p2 = GuideUITask.StartTask(null);
+		yield return WaitUITask._0024mTb(p2, WaitUITaskNtfType.LoadComplete);
 	}
 
 	private IEnumerator LoadMazeScene()
@@ -96,15 +96,15 @@ public class StrangeMazeMapState : MapBaseState
 		if (WorldMapStrangeMapTask.Instance() == null)
 		{
 			sceMapTask = WorldMapStrangeMapTask.StartTask();
-			yield return WaitSceneTask._0024itb(sceMapTask, WaitUITaskNtfType.LoadComplete);
+			yield return WaitSceneTask._0024PTb(sceMapTask, WaitUITaskNtfType.LoadComplete);
 		}
 		else
 		{
 			sceMapTask = WorldMapStrangeMapTask.StartTask();
 		}
 		yield return 1;
-		WorldMapNewStrangeMazeUITask worldMapNewStrangeMazeUITask = sceMapTask.StartMazeMapUITask();
-		yield return WaitUITask._0024Etb(worldMapNewStrangeMazeUITask, WaitUITaskNtfType.LoadComplete);
+		WorldMapNewStrangeMazeUITask p = sceMapTask.StartMazeMapUITask();
+		yield return WaitUITask._0024mTb(p, WaitUITaskNtfType.LoadComplete);
 		sceMapTask.EnterWorldMapNextStep();
 		yield return 1;
 		if (m_stopLoading)

@@ -51,23 +51,23 @@ public class FaBaoLingBaoTipUIController : UIControllerBase
 		m_iconCtrl = null;
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(int _1, GameObject _1)
+	public void RefreshView(int p1, GameObject p2)
 	{
-		m_lingBaoId = _1;
-		UIUtility.RefreshTipPos(m_panelGroup.transform as RectTransform, _1.transform as RectTransform, 0f, false, true, true);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		m_lingBaoId = p1;
+		UIUtility.RefreshTipPos(m_panelGroup.transform as RectTransform, p2.transform as RectTransform, 0f, p4: false, p5: true, p6: true);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo != null)
 		{
-			m_titleTxt.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
-			m_descTxt.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey);
+			m_titleTxt.text = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
+			m_descTxt.text = ConfigDataUtils._0024Shb(configDataItemInfo.ItemDescStrKey);
 		}
 		m_descScrollRect.verticalNormalizedPosition = 1f;
-		m_iconCtrl.ShowItem(_1);
+		m_iconCtrl.ShowItem(p1);
 	}
 }

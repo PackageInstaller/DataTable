@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.CommonDefine.CommonDefine;
 
 public sealed class MountainHomeBuilding : HomeBuilding, IMountainHomeBuilding, IHomeBuilding
 {
-	public MountainHomeBuilding(int _1, int _1, DateTime _1)
-		: base(_1, _1, _1)
+	public MountainHomeBuilding(int p1, int p2, DateTime p3)
+		: base(p1, p2, p3)
 	{
 	}
 

@@ -48,21 +48,21 @@ public class JianghuPracticeEventHeroListUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_pool.Init(OnActorItemInit);
 		m_sortButton.onClick.AddListener(OnSortBtnClicked);
-		Singleton<EventManager>.Instance._0024rNb<int, bool>(EventID.JiangHuPracticeActorItemSlotClicked, OnActorItemClickInternal);
+		Singleton<EventManager>.Instance._0024xob<int, bool>(EventID.JiangHuPracticeActorItemSlotClicked, OnActorItemClickInternal);
 	}
 
 	public void UnRegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024TNb<int, bool>(EventID.JiangHuPracticeActorItemSlotClicked, OnActorItemClickInternal);
+		Singleton<EventManager>.Instance._0024Zob<int, bool>(EventID.JiangHuPracticeActorItemSlotClicked, OnActorItemClickInternal);
 	}
 
-	public void RefreshList(JianghuPracticeEditEventHeroGroupCtrl _1, JianghuPracticeDataModel _1, ConfigDataCliqueChallengeEventInfo _1, IEnumerable<int> _1)
+	public void RefreshList(JianghuPracticeEditEventHeroGroupCtrl p1, JianghuPracticeDataModel p2, ConfigDataCliqueChallengeEventInfo p3, IEnumerable<int> p4)
 	{
-		m_heroGroupCtrl = _1;
-		m_allActors = _1.ProvideAllSelectableActorsByType(_1.CliqueType);
-		m_model = _1;
-		m_eventCfg = _1;
-		m_occupiedActors = _1;
+		m_heroGroupCtrl = p1;
+		m_allActors = p2.ProvideAllSelectableActorsByType(p3.CliqueType);
+		m_model = p2;
+		m_eventCfg = p3;
+		m_occupiedActors = p4;
 		m_model.GetEventInfo(m_eventCfg.ID);
 		List<int> curActorIdGroup = m_heroGroupCtrl.GetCurActorIdGroup();
 		m_itemCtrlList.Clear();
@@ -73,7 +73,7 @@ public class JianghuPracticeEventHeroListUICtrl : UIControllerBase
 			JiangHuActorUIController jiangHuActorUIController = m_pool.FetchComponent<JiangHuActorUIController>();
 			jiangHuActorUIController.UpdateView(allActor);
 			jiangHuActorUIController.SetActorDelegateState(curActorIdGroup.Contains(allActor));
-			jiangHuActorUIController.SetActorOccupiedState(allActor, _1);
+			jiangHuActorUIController.SetActorOccupiedState(allActor, p4);
 			m_itemCtrlList.Add(jiangHuActorUIController);
 		}
 		m_scrollRect.verticalNormalizedPosition = 1f;
@@ -86,11 +86,11 @@ public class JianghuPracticeEventHeroListUICtrl : UIControllerBase
 		switch (m_sortType)
 		{
 		case ESortType.Quality:
-			m_sortText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_StarLv);
+			m_sortText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Character_StarLv);
 			m_allActors.Sort(HeroSortCriteria.OnSortByStarLevel);
 			break;
 		case ESortType.Condition:
-			m_sortText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Delegate_ConditionFit);
+			m_sortText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Delegate_ConditionFit);
 			m_allActors.Sort(HeroSortCriteria.OnSortByCondition);
 			break;
 		}
@@ -108,28 +108,28 @@ public class JianghuPracticeEventHeroListUICtrl : UIControllerBase
 		RefreshList(m_heroGroupCtrl, m_model, m_eventCfg, m_occupiedActors);
 	}
 
-	private void OnActorItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnActorItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		JiangHuActorUIController jiangHuActorUIController = GameObjectUtility.AddControllerToGameObject<JiangHuActorUIController>(_1.obj);
+		JiangHuActorUIController jiangHuActorUIController = GameObjectUtility.AddControllerToGameObject<JiangHuActorUIController>(p1.obj);
 		jiangHuActorUIController.actionOnClicked = (Action<int>)Delegate.Combine(jiangHuActorUIController.actionOnClicked, new Action<int>(OnActorItemClick));
-		_1.AddComponent(jiangHuActorUIController);
+		p1.AddComponent(jiangHuActorUIController);
 	}
 
-	private void OnActorItemClick(int _1)
+	private void OnActorItemClick(int p1)
 	{
 		foreach (JiangHuActorUIController itemCtrl in m_itemCtrlList)
 		{
-			if (itemCtrl.actorId == _1 && itemCtrl.isOccupied)
+			if (itemCtrl.actorId == p1 && itemCtrl.isOccupied)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_JianghuEventHeroOccupied);
 				return;
 			}
 		}
 		List<int> curActorIdGroup = m_heroGroupCtrl.GetCurActorIdGroup();
-		OnActorItemClickInternal(_1, curActorIdGroup.Contains(_1));
+		OnActorItemClickInternal(p1, curActorIdGroup.Contains(p1));
 	}
 
-	private void OnActorItemClickInternal(int _1, bool _1)
+	private void OnActorItemClickInternal(int p1, bool p2)
 	{
 		if (!gameObject.activeInHierarchy || m_heroGroupCtrl == null)
 		{
@@ -141,26 +141,26 @@ public class JianghuPracticeEventHeroListUICtrl : UIControllerBase
 		for (int i = 0; i < allSlots.Count; i++)
 		{
 			DelegateActorSlotUIController delegateActorSlotUIController = allSlots.get_Item(i);
-			if (_1)
+			if (p2)
 			{
-				if (!delegateActorSlotUIController.isEmpty && _1 == delegateActorSlotUIController.actorId)
+				if (!delegateActorSlotUIController.isEmpty && p1 == delegateActorSlotUIController.actorId)
 				{
 					delegateActorSlotUIController.SetEmptyNormal();
-					allStarNums.get_Item(i).SetActiveSafely(_1: false);
+					allStarNums.get_Item(i).SetActiveSafely(p2: false);
 					flag = true;
 					break;
 				}
 			}
 			else if (delegateActorSlotUIController.isEmpty)
 			{
-				delegateActorSlotUIController.SetActorNormal(_1);
-				allStarNums.get_Item(i).SetActiveSafely(_1: true);
-				allStarNums.get_Item(i).SetStarNumber(_1);
+				delegateActorSlotUIController.SetActorNormal(p1);
+				allStarNums.get_Item(i).SetActiveSafely(p2: true);
+				allStarNums.get_Item(i).SetStarNumber(p1);
 				flag = true;
 				break;
 			}
 		}
-		m_heroGroupCtrl.UpdateLoadStatus(_1: true);
+		m_heroGroupCtrl.UpdateLoadStatus(p1: true);
 		if (flag)
 		{
 			UpdateSelectionState();
@@ -184,17 +184,17 @@ public class JianghuPracticeEventHeroListUICtrl : UIControllerBase
 			{
 				if (curActorIdGroup.Contains(itemCtrl.actorId))
 				{
-					itemCtrl.SetActorDelegateState(_1: true);
+					itemCtrl.SetActorDelegateState(p1: true);
 				}
 				else
 				{
-					itemCtrl.SetActorDelegateState(_1: false);
+					itemCtrl.SetActorDelegateState(p1: false);
 				}
 			}
 		}
 	}
 
-	public int OnCalcActorConditionFit(int _1)
+	public int OnCalcActorConditionFit(int p1)
 	{
 		if (m_eventCfg == null)
 		{
@@ -204,13 +204,13 @@ public class JianghuPracticeEventHeroListUICtrl : UIControllerBase
 		foreach (int completeCond in m_eventCfg.CompleteCondList)
 		{
 			ConfigDataLoader.Instance.GetConfigDataCliqueChallengeEventCompleteInfo(completeCond);
-			bool flag = m_model.CheckEventCompletedConditions(completeCond, _1, out var _);
+			bool flag = m_model.CheckEventCompletedConditions(completeCond, p1, out var _);
 			num += (flag ? 1 : 0);
 		}
 		return num;
 	}
 
-	public int OnCalcActorConditionFitWeight(int _1)
+	public int OnCalcActorConditionFitWeight(int p1)
 	{
 		if (m_eventCfg == null)
 		{
@@ -221,7 +221,7 @@ public class JianghuPracticeEventHeroListUICtrl : UIControllerBase
 		foreach (int completeCond in m_eventCfg.CompleteCondList)
 		{
 			ConfigDataLoader.Instance.GetConfigDataCliqueChallengeEventCompleteInfo(completeCond);
-			bool flag = m_model.CheckEventCompletedConditions(completeCond, _1, out var _);
+			bool flag = m_model.CheckEventCompletedConditions(completeCond, p1, out var _);
 			num += (flag ? num2 : 0);
 			num2 /= 2;
 		}

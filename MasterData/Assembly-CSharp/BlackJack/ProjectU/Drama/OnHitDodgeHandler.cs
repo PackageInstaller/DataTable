@@ -30,8 +30,8 @@ public class OnHitDodgeHandler : OnHitCombatHandler
 
 	protected override string DramaTag => "Dodge_";
 
-	public OnHitDodgeHandler(DramaBase _1)
-		: base(_1)
+	public OnHitDodgeHandler(DramaBase p1)
+		: base(p1)
 	{
 	}
 
@@ -49,10 +49,10 @@ public class OnHitDodgeHandler : OnHitCombatHandler
 		m_moveLength = hitBehaviourInfo.motionUnit.m_motionDistance;
 		m_needDefToAtt = m_isLastHit && isSwitchCamp && nextBattleProcessType == ProcessType.ProcessType_NormalFightBack;
 		AnimationClip randomHitAnimationClip = GetRandomHitAnimationClip(bloodChangeWrap.IsScenePerformance);
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024oub((randomHitAnimationClip != null) ? randomHitAnimationClip.name : string.Empty);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024VUb((randomHitAnimationClip != null) ? randomHitAnimationClip.name : string.Empty);
 		if (dramaSequenceAnimationWrap == null)
 		{
-			dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024oub(ConstDefine.m_hitAnimationClipName);
+			dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024VUb(ConstDefine.m_hitAnimationClipName);
 		}
 		if (dramaSequenceAnimationWrap == null)
 		{
@@ -79,10 +79,10 @@ public class OnHitDodgeHandler : OnHitCombatHandler
 				}
 			}
 		}
-		dramaTimeline.FindDramas<DramaScaleTime>().ForEach((DramaScaleTime dramaScaleTime) =>
+		dramaTimeline.FindDramas<DramaScaleTime>().ForEach((DramaScaleTime p1) =>
 		{
-			dramaScaleTime.Set("mute", _1: true);
-			dramaScaleTime.ParseData();
+			p1.Set("mute", p2: true);
+			p1.ParseData();
 		});
 		List<DramaPlayAnimation> list = dramaTimeline.FindDramas<DramaPlayAnimation>();
 		if (list != null)
@@ -116,11 +116,11 @@ public class OnHitDodgeHandler : OnHitCombatHandler
 		});
 	}
 
-	private AnimationClip GetRandomHitAnimationClip(bool _1)
+	private AnimationClip GetRandomHitAnimationClip(bool p1)
 	{
 		CharacterMotionsSetting characterMotionParams = m_hitter.CharacterMotionParams;
 		List<MotionParams> list;
-		if (_1)
+		if (p1)
 		{
 			list = characterMotionParams.m_dodgeSceneActs;
 		}

@@ -4,10 +4,10 @@ namespace BlackJack.ProjectU.UI;
 
 public static class FlopGameProcessFactory
 {
-	public static FlopGameAction CreateActionByType(TearlessGateGridType _1)
+	public static FlopGameAction CreateActionByType(TearlessGateGridType p1)
 	{
 		FlopGameAction result = null;
-		switch (_1)
+		switch (p1)
 		{
 		case TearlessGateGridType.Dialog:
 			result = new FlopGameDialogueAction();
@@ -28,10 +28,10 @@ public static class FlopGameProcessFactory
 		return result;
 	}
 
-	public static FlopGameAction CreateActionByResultType(TearlessGateResultType _1)
+	public static FlopGameAction CreateActionByResultType(TearlessGateResultType p1)
 	{
 		FlopGameAction flopGameAction = null;
-		return _1 switch
+		return p1 switch
 		{
 			TearlessGateResultType.Destination => (FlopGameAction)new FlopGameDestionAction(), 
 			TearlessGateResultType.Drop => new FlopGameTreasureBoxAction(), 

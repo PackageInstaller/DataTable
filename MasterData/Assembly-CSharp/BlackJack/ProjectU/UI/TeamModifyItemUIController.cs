@@ -37,21 +37,21 @@ public class TeamModifyItemUIController : UIControllerBase
 		m_btn.onClick.AddListener(OnBtnClicked);
 	}
 
-	public void UpdateView(int _1, string _1)
+	public void UpdateView(int p1, string p2)
 	{
-		m_index = _1;
-		m_text1.text = _1;
-		m_text2.text = _1;
+		m_index = p1;
+		m_text1.text = p2;
+		m_text2.text = p2;
 	}
 
-	public void SetState(EState _1)
+	public void SetState(EState p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(GetStateName(_1));
+		m_mainStateCtrl.SetToUIStateExtra(GetStateName(p1));
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.Normal => "Normal", 
 			EState.Selected => "Selected", 

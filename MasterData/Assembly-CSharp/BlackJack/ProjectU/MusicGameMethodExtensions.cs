@@ -9,27 +9,27 @@ namespace BlackJack.ProjectU;
 
 public static class MusicGameMethodExtensions
 {
-	public static float GetSongDuration(this ConfigDataMusicalSongInfo _1)
+	public static float GetSongDuration(this ConfigDataMusicalSongInfo p1)
 	{
-		return Mathf.Max(0f, AudioPlayUtility.GetEventLength(_1.MusicRes));
+		return Mathf.Max(0f, AudioPlayUtility.GetEventLength(p1.MusicRes));
 	}
 
-	public static string GetMusicalNoteSoundEffect(this ConfigDataMusicalSongInfo _1, MusicalNoteType _1, MusicGamePointerEvt _1)
+	public static string GetMusicalNoteSoundEffect(this ConfigDataMusicalSongInfo p1, MusicalNoteType p2, MusicGamePointerEvt p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		if (_1 == MusicGamePointerEvt.None)
+		if (p3 == MusicGamePointerEvt.None)
 		{
 			return string.Empty;
 		}
-		ConfigDataMusicalNoteSoundEffectVO configDataMusicalNoteSoundEffectVO = ConfigDataLoader.Instance.GetConfigDataMusicalNoteSoundEffectVO(_1.SoundEffectID);
+		ConfigDataMusicalNoteSoundEffectVO configDataMusicalNoteSoundEffectVO = ConfigDataLoader.Instance.GetConfigDataMusicalNoteSoundEffectVO(p1.SoundEffectID);
 		if (configDataMusicalNoteSoundEffectVO == null)
 		{
 			return string.Empty;
 		}
-		switch (_1)
+		switch (p2)
 		{
 		case MusicalNoteType.MusicalNoteType_Left:
 			return configDataMusicalNoteSoundEffectVO.Left;
@@ -42,7 +42,7 @@ public static class MusicGameMethodExtensions
 		case MusicalNoteType.MusicalNoteType_ComboRight:
 			return configDataMusicalNoteSoundEffectVO.ComboRight;
 		case MusicalNoteType.MusicalNoteType_LeftLong:
-			switch (_1)
+			switch (p3)
 			{
 			case MusicGamePointerEvt.Down:
 				return configDataMusicalNoteSoundEffectVO.LeftLongDown;
@@ -51,7 +51,7 @@ public static class MusicGameMethodExtensions
 			}
 			break;
 		case MusicalNoteType.MusicalNoteType_RightLong:
-			switch (_1)
+			switch (p3)
 			{
 			case MusicGamePointerEvt.Down:
 				return configDataMusicalNoteSoundEffectVO.RightLongDown;
@@ -63,9 +63,9 @@ public static class MusicGameMethodExtensions
 		return string.Empty;
 	}
 
-	public static MusicalNoteType GetMusicalNoteType(this MusicGameMarkerData _1)
+	public static MusicalNoteType GetMusicalNoteType(this MusicGameMarkerData p1)
 	{
-		return _1.note switch
+		return p1.note switch
 		{
 			MusicGameNote.Left => MusicalNoteType.MusicalNoteType_Left, 
 			MusicGameNote.Right => MusicalNoteType.MusicalNoteType_Right, 
@@ -74,43 +74,43 @@ public static class MusicGameMethodExtensions
 			MusicGameNote.ComboRight => MusicalNoteType.MusicalNoteType_ComboRight, 
 			MusicGameNote.LeftLong => MusicalNoteType.MusicalNoteType_LeftLong, 
 			MusicGameNote.RightLong => MusicalNoteType.MusicalNoteType_RightLong, 
-			_ => throw new InvalidCastException($"can not cast 'RhythmTool.MusicGameNote.{_1.note.ToString()}' to 'BlackJack.ConfigData.MusicalNoteType'!"), 
+			_ => throw new InvalidCastException($"can not cast 'RhythmTool.MusicGameNote.{p1.note.ToString()}' to 'BlackJack.ConfigData.MusicalNoteType'!"), 
 		};
 	}
 
-	public static float GetArriveTs(this ConfigDataMusicalNoteInfo _1)
+	public static float GetArriveTs(this ConfigDataMusicalNoteInfo p1)
 	{
 		float result = 0f;
-		float.TryParse(_1.ArriveTs, out result);
+		float.TryParse(p1.ArriveTs, out result);
 		return result;
 	}
 
-	public static float GetDuration(this ConfigDataMusicalNoteInfo _1)
+	public static float GetDuration(this ConfigDataMusicalNoteInfo p1)
 	{
 		float result = 0f;
-		float.TryParse(_1.Duration, out result);
+		float.TryParse(p1.Duration, out result);
 		return result;
 	}
 
-	public static float GetStayEndTs(this ConfigDataMusicalNoteInfo _1)
+	public static float GetStayEndTs(this ConfigDataMusicalNoteInfo p1)
 	{
 		float result = 0f;
-		float.TryParse(_1.StayEndTs, out result);
+		float.TryParse(p1.StayEndTs, out result);
 		return result;
 	}
 
-	public static float GetNormalizedPercent(this ConfigDataMusicalEvaluateJudge _1)
+	public static float GetNormalizedPercent(this ConfigDataMusicalEvaluateJudge p1)
 	{
-		return (float)Mathf.Clamp(_1.Percent, 0, 100) * 0.01f;
+		return (float)Mathf.Clamp(p1.Percent, 0, 100) * 0.01f;
 	}
 
-	public static int GetRangeMaxValue(this ConfigDataComboScoreInfo _1)
+	public static int GetRangeMaxValue(this ConfigDataComboScoreInfo p1)
 	{
-		return _1.ExcellentScore;
+		return p1.ExcellentScore;
 	}
 
-	public static float GetNormalizedPercent(this ConfigDataTrackEvaluateJudge _1)
+	public static float GetNormalizedPercent(this ConfigDataTrackEvaluateJudge p1)
 	{
-		return (float)_1.Percent * 0.01f;
+		return (float)p1.Percent * 0.01f;
 	}
 }

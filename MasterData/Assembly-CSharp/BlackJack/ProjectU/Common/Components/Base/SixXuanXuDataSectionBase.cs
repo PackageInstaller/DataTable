@@ -11,16 +11,16 @@ public abstract class SixXuanXuDataSectionBase : DataSection
 		m_entryInfos.Clear();
 	}
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_SixXuanXu;
 	}
 
-	public void _0024yVc(int _1)
+	public void _0024tWc(int p1)
 	{
-		if (m_entryInfos.Remove(_1))
+		if (m_entryInfos.Remove(p1))
 		{
-			_0024uGd();
+			_0024wHd();
 		}
 	}
 }

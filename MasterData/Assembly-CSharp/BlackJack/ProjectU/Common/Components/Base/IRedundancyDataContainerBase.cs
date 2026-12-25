@@ -2,9 +2,9 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IRedundancyDataContainerBase
 {
-	UserSimpleInfo _0024oEE();
+	UserSimpleInfo _0024EgE();
 
-	void _0024OEE(int _1);
+	void _0024fgE(int p1);
 
-	void _0024pEE(string _1);
+	void _0024FgE(string p1);
 }

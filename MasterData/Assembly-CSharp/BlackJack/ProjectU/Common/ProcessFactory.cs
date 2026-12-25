@@ -7,483 +7,486 @@ namespace BlackJack.ProjectU.Common;
 
 public static class ProcessFactory
 {
-	private static readonly ActionProcessBlockBar _0024yw = new ActionProcessBlockBar(-1);
+	private static readonly ActionProcessBlockBar _0024OW = new ActionProcessBlockBar(-1);
 
-	private static int _0024Yw;
+	private static int _0024pW;
 
-	public static ActionProcess _0024qZA(ProcessType _1)
+	public static ActionProcess _0024Uab(ProcessType p1)
 	{
-		int num = _0024rZA();
+		int p2 = _0024Vab();
 		ActionProcess result = null;
-		switch (_1)
+		switch (p1)
 		{
+		case ProcessType.ProcessType_SupplyCountUpdate:
+			result = new ActionProcessSupplyCountUpdate(p2);
+			break;
 		case ProcessType.ProcessType_ResetPose:
-			result = new ActionProcessResetPose(num);
+			result = new ActionProcessResetPose(p2);
 			break;
 		case ProcessType.ProcessType_Move:
-			result = new ActionProcessMove(num);
+			result = new ActionProcessMove(p2);
 			break;
 		case ProcessType.ProcessType_Wait:
-			result = new ActionProcessWait(num);
+			result = new ActionProcessWait(p2);
 			break;
 		case ProcessType.ProcessType_OnHit:
-			result = new ActionProcessOnHit(num);
+			result = new ActionProcessOnHit(p2);
 			break;
 		case ProcessType.ProcessType_Heal:
-			result = new ActionProcessHeal(num);
+			result = new ActionProcessHeal(p2);
 			break;
 		case ProcessType.ProcessType_Immune:
-			result = new ActionProcessImmune(num);
+			result = new ActionProcessImmune(p2);
 			break;
 		case ProcessType.ProcessType_Dead:
-			result = new ActionProcessDead(num);
+			result = new ActionProcessDead(p2);
 			break;
 		case ProcessType.ProcessType_NormalAttack:
-			result = new ActionProcessNormalAttack(num);
+			result = new ActionProcessNormalAttack(p2);
 			break;
 		case ProcessType.ProcessType_NormalAttackFast:
-			result = new ActionProcessNormalAttackFast(num);
+			result = new ActionProcessNormalAttackFast(p2);
 			break;
 		case ProcessType.ProcessType_NormalDoubleHit:
-			result = new ActionProcessNormalDoubleHit(num);
+			result = new ActionProcessNormalDoubleHit(p2);
 			break;
 		case ProcessType.ProcessType_NormalChasingStrike:
-			result = new ActionProcessNormalChasingStrike(num);
+			result = new ActionProcessNormalChasingStrike(p2);
 			break;
 		case ProcessType.ProcessType_NormalChasingStrikeFast:
-			result = new ActionProcessNormalChasingStrikeFast(num);
+			result = new ActionProcessNormalChasingStrikeFast(p2);
 			break;
 		case ProcessType.ProcessType_NormalFightBack:
-			result = new ActionProcessNormalFightBack(num);
+			result = new ActionProcessNormalFightBack(p2);
 			break;
 		case ProcessType.ProcessType_CastSkill:
-			result = new ActionProcessCastSkill(num);
+			result = new ActionProcessCastSkill(p2);
 			break;
 		case ProcessType.ProcessType_AttachBuf:
-			result = new ActionProcessAttachBuf(num);
+			result = new ActionProcessAttachBuf(p2);
 			break;
 		case ProcessType.ProcessType_DetachBuf:
-			result = new ActionProcessDetachBuf(num);
+			result = new ActionProcessDetachBuf(p2);
 			break;
 		case ProcessType.ProcessType_BlockBar:
-			result = _0024yw;
+			result = _0024OW;
 			break;
 		case ProcessType.ProcessType_TurnDir:
-			result = new ActionProcessTurnDir(num);
+			result = new ActionProcessTurnDir(p2);
 			break;
 		case ProcessType.ProcessType_SkillHead:
-			result = new ActionProcessSkillHead(num);
+			result = new ActionProcessSkillHead(p2);
 			break;
 		case ProcessType.ProcessType_PassiveMove:
-			result = new ActionProcessPassiveMove(num);
+			result = new ActionProcessPassiveMove(p2);
 			break;
 		case ProcessType.ProcessType_CooperateAttack:
-			result = new ActionProcessCooperateProcess(num);
+			result = new ActionProcessCooperateProcess(p2);
 			break;
 		case ProcessType.ProcessType_ExtraMove:
-			result = new ActionProcessExtraMove(num);
+			result = new ActionProcessExtraMove(p2);
 			break;
 		case ProcessType.ProcessType_ExtraAction:
-			result = new ActionProcessExtraAction(num);
+			result = new ActionProcessExtraAction(p2);
 			break;
 		case ProcessType.ProcessType_ActionEnd:
-			result = new ActionProcessActionEnd(num);
+			result = new ActionProcessActionEnd(p2);
 			break;
 		case ProcessType.ProcessType_SkillTail:
-			result = new ActionProcessSkillTail(num);
+			result = new ActionProcessSkillTail(p2);
 			break;
 		case ProcessType.ProcessType_BufTriggerAnnounce:
-			result = new ActionProcessBufTriggerAnnounce(num);
+			result = new ActionProcessBufTriggerAnnounce(p2);
 			break;
 		case ProcessType.ProcessType_CameraShake:
-			result = new ActionProcessCameraShake(num);
+			result = new ActionProcessCameraShake(p2);
 			break;
 		case ProcessType.ProcessType_Teleport:
-			result = new ActionProcessTeleport(num);
+			result = new ActionProcessTeleport(p2);
 			break;
 		case ProcessType.ProcessType_Summon:
-			result = new ActionProcessSummon(num);
+			result = new ActionProcessSummon(p2);
 			break;
 		case ProcessType.ProcessType_SummonOnceStart:
-			result = new ActionProcessSummonOnceStart(num);
+			result = new ActionProcessSummonOnceStart(p2);
 			break;
 		case ProcessType.ProcessType_SummonOnceEnd:
-			result = new ActionProcessSummonOnceEnd(num);
+			result = new ActionProcessSummonOnceEnd(p2);
 			break;
 		case ProcessType.ProcessType_SummonGroupStart:
-			result = new ActionProcessSummonGroupStart(num);
+			result = new ActionProcessSummonGroupStart(p2);
 			break;
 		case ProcessType.ProcessType_SummonGroupEnd:
-			result = new ActionProcessSummonGroupEnd(num);
+			result = new ActionProcessSummonGroupEnd(p2);
 			break;
 		case ProcessType.ProcessType_SkillPipelineBegin:
-			result = new ActionProcessSkillPipeLineBegin(num);
+			result = new ActionProcessSkillPipeLineBegin(p2);
 			break;
 		case ProcessType.ProcessType_SkillPipelineEnd:
-			result = new ActionProcessSkillPipeLineEnd(num);
+			result = new ActionProcessSkillPipeLineEnd(p2);
 			break;
 		case ProcessType.ProcessType_AttackBegin:
-			result = new ActionProcessAttackBegin(num);
+			result = new ActionProcessAttackBegin(p2);
 			break;
 		case ProcessType.ProcessType_AttackEnd:
-			result = new ActionProcessAttackEnd(num);
+			result = new ActionProcessAttackEnd(p2);
 			break;
 		case ProcessType.ProcessType_BufTriggerAroundAttackBegin:
-			result = new ActionProcessBufTriggerAroundAttackBegin(num);
+			result = new ActionProcessBufTriggerAroundAttackBegin(p2);
 			break;
 		case ProcessType.ProcessType_BufTriggerAroundAttackEnd:
-			result = new ActionProcessBufTriggerAroundAttackEnd(num);
+			result = new ActionProcessBufTriggerAroundAttackEnd(p2);
 			break;
 		case ProcessType.ProcessType_BufTriggerAnnounceGroupBegin:
-			result = new ActionProcessBufTriggerAnnounceGroupBegin(num);
+			result = new ActionProcessBufTriggerAnnounceGroupBegin(p2);
 			break;
 		case ProcessType.ProcessType_BufTriggerAnnounceGroupEnd:
-			result = new ActionProcessBufTriggerAnnounceGroupEnd(num);
+			result = new ActionProcessBufTriggerAnnounceGroupEnd(p2);
 			break;
 		case ProcessType.ProcessType_Dialog:
-			result = new ActionProcessDialog(num);
+			result = new ActionProcessDialog(p2);
 			break;
 		case ProcessType.ProcessType_CameraFocusPositionByTime:
-			result = new ActionProcessCameraFocusPositionByTime(num);
+			result = new ActionProcessCameraFocusPositionByTime(p2);
 			break;
 		case ProcessType.ProcessType_CameraFocusPosition:
-			result = new ActionProcessCameraFocusPosition(num);
+			result = new ActionProcessCameraFocusPosition(p2);
 			break;
 		case ProcessType.ProcessType_CameraFocusActor:
-			result = new ActionProcessCameraFocusActor(num);
+			result = new ActionProcessCameraFocusActor(p2);
 			break;
 		case ProcessType.ProcessType_ActorAnimation:
-			result = new ActionProcessActorAnimation(num);
+			result = new ActionProcessActorAnimation(p2);
 			break;
 		case ProcessType.ProcessType_SceneActionBegin:
-			result = new ActionProcessSceneActionBegin(num);
+			result = new ActionProcessSceneActionBegin(p2);
 			break;
 		case ProcessType.ProcessType_SceneActionEnd:
-			result = new ActionProcessSceneActionEnd(num);
+			result = new ActionProcessSceneActionEnd(p2);
 			break;
 		case ProcessType.ProcessType_FadeIn:
-			result = new ActionProcessFadeIn(num);
+			result = new ActionProcessFadeIn(p2);
 			break;
 		case ProcessType.ProcessType_FadeOut:
-			result = new ActionProcessFadeOut(num);
+			result = new ActionProcessFadeOut(p2);
 			break;
 		case ProcessType.ProcessType_PlayMusic:
-			result = new ActionProcessPlayMusic(num);
+			result = new ActionProcessPlayMusic(p2);
 			break;
 		case ProcessType.ProcessType_ActorAnimationEnd:
-			result = new ActionProcessActorAnimationEnd(num);
+			result = new ActionProcessActorAnimationEnd(p2);
 			break;
 		case ProcessType.ProcessType_Delay:
-			result = new ActionProcessDelay(num);
+			result = new ActionProcessDelay(p2);
 			break;
 		case ProcessType.ProcessType_MorphAnimation:
-			result = new ActionProcessMorphAnimation(num);
+			result = new ActionProcessMorphAnimation(p2);
 			break;
 		case ProcessType.ProcessType_MorphAnimationQueue:
-			result = new ActionProcessMorphAnimationQueue(num);
+			result = new ActionProcessMorphAnimationQueue(p2);
 			break;
 		case ProcessType.ProcessType_TimeLine:
-			result = new ActionProcessTimeLine(num);
+			result = new ActionProcessTimeLine(p2);
 			break;
 		case ProcessType.ProcessType_SceneObjSetActive:
-			result = new ActionProcessSceneObjSetActive(num);
+			result = new ActionProcessSceneObjSetActive(p2);
 			break;
 		case ProcessType.ProcessType_SceneObjSetPosition:
-			result = new ActionProcessSceneObjSetPosition(num);
+			result = new ActionProcessSceneObjSetPosition(p2);
 			break;
 		case ProcessType.ProcessType_SceneObjSetRotation:
-			result = new ActionProcessSceneObjSetRotation(num);
+			result = new ActionProcessSceneObjSetRotation(p2);
 			break;
 		case ProcessType.ProcessType_CameraFollow:
-			result = new ActionProcessCameraFollow(num);
+			result = new ActionProcessCameraFollow(p2);
 			break;
 		case ProcessType.ProcessType_Retreat:
-			result = new ActionProcessRetreat(num);
+			result = new ActionProcessRetreat(p2);
 			break;
 		case ProcessType.ProcessType_TerrainEffect:
-			result = new ActionProcessTerrainEffect(num);
+			result = new ActionProcessTerrainEffect(p2);
 			break;
 		case ProcessType.ProcessType_ActorEffect:
-			result = new ActionProcessActorEffect(num);
+			result = new ActionProcessActorEffect(p2);
 			break;
 		case ProcessType.ProcessType_PlaySound:
-			result = new ActionProcessPlaySound(num);
+			result = new ActionProcessPlaySound(p2);
 			break;
 		case ProcessType.ProcessType_BindFaceTarget:
-			result = new ActionProcessBindFaceTarget(num);
+			result = new ActionProcessBindFaceTarget(p2);
 			break;
 		case ProcessType.ProcessType_UnBindFaceTarget:
-			result = new ActionProcessUnBindFaceTarget(num);
+			result = new ActionProcessUnBindFaceTarget(p2);
 			break;
 		case ProcessType.ProcessType_CloseLoadingUI:
-			result = new ActionProcessCloseLoadingUI(num);
+			result = new ActionProcessCloseLoadingUI(p2);
 			break;
 		case ProcessType.ProcessType_CameraFadeIn:
-			result = new ActionProcessCameraFadeIn(num);
+			result = new ActionProcessCameraFadeIn(p2);
 			break;
 		case ProcessType.ProcessType_CameraFadeOut:
-			result = new ActionProcessCameraFadeOut(num);
+			result = new ActionProcessCameraFadeOut(p2);
 			break;
 		case ProcessType.ProcessType_CutSceneBegin:
-			result = new ActionProcessCutSceneBegin(num);
+			result = new ActionProcessCutSceneBegin(p2);
 			break;
 		case ProcessType.ProcessType_CutSceneEnd:
-			result = new ActionProcessCutSceneEnd(num);
+			result = new ActionProcessCutSceneEnd(p2);
 			break;
 		case ProcessType.ProcessType_BattleTreasureBoxGained:
-			result = new ActionProcessBattleTreasureBoxGained(num);
+			result = new ActionProcessBattleTreasureBoxGained(p2);
 			break;
 		case ProcessType.ProcessType_ExtraActive:
-			result = new ActionProcessExtraActive(num);
+			result = new ActionProcessExtraActive(p2);
 			break;
 		case ProcessType.ProcessType_TeamActive:
-			result = new ActionProcessTeamActive(num);
+			result = new ActionProcessTeamActive(p2);
 			break;
 		case ProcessType.ProcessType_DefaultActionActorActive:
-			result = new ActionProcessDefaultActionActorActive(num);
+			result = new ActionProcessDefaultActionActorActive(p2);
 			break;
 		case ProcessType.ProcessType_InnerSkillHead:
-			result = new ActionProcessInnerSkillHead(num);
+			result = new ActionProcessInnerSkillHead(p2);
 			break;
 		case ProcessType.ProcessType_InnerSkillTail:
-			result = new ActionProcessInnerSkillTail(num);
+			result = new ActionProcessInnerSkillTail(p2);
 			break;
 		case ProcessType.ProcessType_FacilitieChangeState:
-			result = new ActionProcessFacilitieChangeState(num);
+			result = new ActionProcessFacilitieChangeState(p2);
 			break;
 		case ProcessType.ProcessType_ShieldRestore:
-			result = new ActionProcessShieldRestore(num);
+			result = new ActionProcessShieldRestore(p2);
 			break;
 		case ProcessType.ProcessType_ShieldBroken:
-			result = new ActionProcessShieldBroken(num);
+			result = new ActionProcessShieldBroken(p2);
 			break;
 		case ProcessType.ProcessType_SkillPredictBreak:
-			result = new ActionProcessSkillPredictBreak(num);
+			result = new ActionProcessSkillPredictBreak(p2);
 			break;
 		case ProcessType.ProcessType_SkillPredictStart:
-			result = new ActionProcessSkillPredictStart(num);
+			result = new ActionProcessSkillPredictStart(p2);
 			break;
 		case ProcessType.ProcessType_SkillPredictEnd:
-			result = new ActionProcessSkillPredictEnd(num);
+			result = new ActionProcessSkillPredictEnd(p2);
 			break;
 		case ProcessType.ProcessType_Replace:
-			result = new ActionProcessReplace(num);
+			result = new ActionProcessReplace(p2);
 			break;
 		case ProcessType.ProcessType_Revive:
-			result = new ActionProcessRevive(num);
+			result = new ActionProcessRevive(p2);
 			break;
 		case ProcessType.ProcessType_SceneEclipse:
-			result = new ActionProcessSceneEclipse(num);
+			result = new ActionProcessSceneEclipse(p2);
 			break;
 		case ProcessType.ProcessType_SceneActorBlood:
-			result = new ActionProcessSceneActorBlood(num);
+			result = new ActionProcessSceneActorBlood(p2);
 			break;
 		case ProcessType.ProcessType_ResumeActorMaterial:
-			result = new ActionProcessResumeActorMaterial(num);
+			result = new ActionProcessResumeActorMaterial(p2);
 			break;
 		case ProcessType.ProcessType_ChangeTeam:
-			result = new ActionProcessChangeTeam(num);
+			result = new ActionProcessChangeTeam(p2);
 			break;
 		case ProcessType.ProcessType_BattleCampActionStart:
-			result = new ActionProcessBattleCampActionStart(num);
+			result = new ActionProcessBattleCampActionStart(p2);
 			break;
 		case ProcessType.ProcessType_ChangeWinCondAndDesc:
-			result = new ActionProcessChangeWinCondAndDesc(num);
+			result = new ActionProcessChangeWinCondAndDesc(p2);
 			break;
 		case ProcessType.ProcessType_Jump:
-			result = new ActionProcessJump(num);
+			result = new ActionProcessJump(p2);
 			break;
 		case ProcessType.ProcessType_BattleActorPropSnapshot:
-			result = new ActionProcessBattleActorPropSnapshot(num);
+			result = new ActionProcessBattleActorPropSnapshot(p2);
 			break;
 		case ProcessType.ProcessType_ShowTipWindow:
-			result = new ActionProcessShowTipWindow(num);
+			result = new ActionProcessShowTipWindow(p2);
 			break;
 		case ProcessType.ProcessType_BuffLevel:
-			result = new ActionProcessBufLevel(num);
+			result = new ActionProcessBufLevel(p2);
 			break;
 		case ProcessType.ProcessType_ExchangePosition:
-			result = new ActionProcessExchangePosition(num);
+			result = new ActionProcessExchangePosition(p2);
 			break;
 		case ProcessType.ProcessType_Metamorphosis:
-			result = new ActionProcessMetamorphosis(num);
+			result = new ActionProcessMetamorphosis(p2);
 			break;
 		case ProcessType.ProcessType_SceneRectEclipse:
-			result = new ActionProcessSceneRectEclipse(num);
+			result = new ActionProcessSceneRectEclipse(p2);
 			break;
 		case ProcessType.ProcessType_HpMaxUpdate:
-			result = new ActionProcessHpMaxUpdate(num);
+			result = new ActionProcessHpMaxUpdate(p2);
 			break;
 		case ProcessType.ProcessType_ScreenEffect:
-			result = new ActionProcessScreenEffect(num);
+			result = new ActionProcessScreenEffect(p2);
 			break;
 		case ProcessType.ProcessType_ChangeBgm:
-			result = new ActionProcessChangeBgm(num);
+			result = new ActionProcessChangeBgm(p2);
 			break;
 		case ProcessType.ProcessType_ChangeOverrideAnim:
-			result = new ActionProcessChangeOverrideAnim(num);
+			result = new ActionProcessChangeOverrideAnim(p2);
 			break;
 		case ProcessType.ProcessType_ResetOverrideAnim:
-			result = new ActionProcessResetOverrideAnim(num);
+			result = new ActionProcessResetOverrideAnim(p2);
 			break;
 		case ProcessType.ProcessType_ChangeMoveSpeedRate:
-			result = new ActionProcessChangeMoveSpeedRate(num);
+			result = new ActionProcessChangeMoveSpeedRate(p2);
 			break;
 		case ProcessType.ProcessType_ResetMoveSpeedRate:
-			result = new ActionProcessResetMoveSpeedRate(num);
+			result = new ActionProcessResetMoveSpeedRate(p2);
 			break;
 		case ProcessType.ProcessType_WeatherLevel:
-			result = new ActionProcessWeatherBufLevelUp(num);
+			result = new ActionProcessWeatherBufLevelUp(p2);
 			break;
 		case ProcessType.ProcessType_EnclosureLevel:
-			result = new ActionProcessEnclosureBufLevelUp(num);
+			result = new ActionProcessEnclosureBufLevelUp(p2);
 			break;
 		case ProcessType.ProcessType_ActorBuffStoreValueChange:
-			result = new ActionProcessActorBuffStoreValueChange(num);
+			result = new ActionProcessActorBuffStoreValueChange(p2);
 			break;
 		case ProcessType.ProcessType_PveWarFog:
-			result = new ActionProcessPveWarFog(num);
+			result = new ActionProcessPveWarFog(p2);
 			break;
 		case ProcessType.ProcessType_OnlyForwardBackward:
-			result = new ActionProcessOnlyForwardBackward(num);
+			result = new ActionProcessOnlyForwardBackward(p2);
 			break;
 		case ProcessType.ProcessType_BattleActorSignChange:
-			result = new ActionProcessBattleActorSignChange(num);
+			result = new ActionProcessBattleActorSignChange(p2);
 			break;
 		case ProcessType.ProcessType_ShieldLifeTimeUpdate:
-			result = new ActionProcessShieldLifeTimeUpdate(num);
+			result = new ActionProcessShieldLifeTimeUpdate(p2);
 			break;
 		case ProcessType.ProcessType_FacilitieChangeVisible:
-			result = new ActionProcessFacilitieChangeVisible(num);
+			result = new ActionProcessFacilitieChangeVisible(p2);
 			break;
 		case ProcessType.ProcessType_LoopEffect:
-			result = new ActionProcessLoopEffect(num);
+			result = new ActionProcessLoopEffect(p2);
 			break;
 		case ProcessType.ProcessType_FacilitieVanish:
-			result = new ActionProcessFacilitieVanish(num);
+			result = new ActionProcessFacilitieVanish(p2);
 			break;
 		case ProcessType.ProcessType_SkillStageBegin:
-			result = new ActionProcessSkillStageBegin(num);
+			result = new ActionProcessSkillStageBegin(p2);
 			break;
 		case ProcessType.ProcessType_SkillStageEnd:
-			result = new ActionProcessSkillStageEnd(num);
+			result = new ActionProcessSkillStageEnd(p2);
 			break;
 		case ProcessType.ProcessType_ActionPointUpdate:
-			result = new ActionProcessActionPointUpdate(num);
+			result = new ActionProcessActionPointUpdate(p2);
 			break;
 		case ProcessType.ProcessType_Popup:
-			result = new ActionProcessPopup(num);
+			result = new ActionProcessPopup(p2);
 			break;
 		case ProcessType.ProcessType_PutCardIntoHand:
-			result = new ActionProcessPutCardIntoHand(num);
+			result = new ActionProcessPutCardIntoHand(p2);
 			break;
 		case ProcessType.ProcessType_CardDiscard:
-			result = new ActionProcessCardDiscard(num);
+			result = new ActionProcessCardDiscard(p2);
 			break;
 		case ProcessType.ProcessType_PlayCard:
-			result = new ActionProcessPlayCard(num);
+			result = new ActionProcessPlayCard(p2);
 			break;
 		case ProcessType.ProcessType_PlayCardEnd:
-			result = new ActionProcessPlayCardEnd(num);
+			result = new ActionProcessPlayCardEnd(p2);
 			break;
 		case ProcessType.ProcessType_ProcessParallelBegin:
-			result = new ActionProcessParallelBegin(num);
+			result = new ActionProcessParallelBegin(p2);
 			break;
 		case ProcessType.ProcessType_ProcessParallelEnd:
-			result = new ActionProcessParallelEnd(num);
+			result = new ActionProcessParallelEnd(p2);
 			break;
 		case ProcessType.ProcessType_HandCardRemove:
-			result = new ActionProcessHandCardRemove(num);
+			result = new ActionProcessHandCardRemove(p2);
 			break;
 		case ProcessType.ProcessType_CardManaCostUpdate:
-			result = new ActionProcessCardManaCostUpdate(num);
+			result = new ActionProcessCardManaCostUpdate(p2);
 			break;
 		case ProcessType.ProcessType_MonsterRefinerManaUpdate:
-			result = new ActionProcessMonsterRefinerManaUpdate(num);
+			result = new ActionProcessMonsterRefinerManaUpdate(p2);
 			break;
 		case ProcessType.ProcessType_MonsterRefinerUseSpell:
-			result = new ActionProcessMonsterRefinerUseSpell(num);
+			result = new ActionProcessMonsterRefinerUseSpell(p2);
 			break;
 		case ProcessType.ProcessType_MonsterRefinerUseSpellEnd:
-			result = new ActionProcessMonsterRefinerUseSpellEnd(num);
+			result = new ActionProcessMonsterRefinerUseSpellEnd(p2);
 			break;
 		case ProcessType.ProcessType_PutCardIntoLib:
-			result = new ActionProcessPutCardIntoLib(num);
+			result = new ActionProcessPutCardIntoLib(p2);
 			break;
 		case ProcessType.ProcessType_PutHandCardIntoLib:
-			result = new ActionProcessPutHandCardIntoLib(num);
+			result = new ActionProcessPutHandCardIntoLib(p2);
 			break;
 		case ProcessType.ProcessType_BatchReplaceHandCard:
-			result = new ActionProcessBatchReplaceHandCard(num);
+			result = new ActionProcessBatchReplaceHandCard(p2);
 			break;
 		case ProcessType.ProcessType_CardDiscover:
-			result = new ActionProcessCardDiscover(num);
+			result = new ActionProcessCardDiscover(p2);
 			break;
 		case ProcessType.ProcessType_DamageToMonsterRefiner:
-			result = new ActionProcessDamageToMonsterRefiner(num);
+			result = new ActionProcessDamageToMonsterRefiner(p2);
 			break;
 		case ProcessType.ProcessType_Projectile:
-			result = new ActionProcessProjectile(num);
+			result = new ActionProcessProjectile(p2);
 			break;
 		case ProcessType.ProcessType_SemiTransparent:
-			result = new ActionProcessSemiTransparent(num);
+			result = new ActionProcessSemiTransparent(p2);
 			break;
 		case ProcessType.ProcessType_SouShen_FatigueDamage:
-			result = new ActionProcessSouShenFatigueDamage(num);
+			result = new ActionProcessSouShenFatigueDamage(p2);
 			break;
 		case ProcessType.ProcessType_PlayDrama:
-			result = new ActionProcessPlayDrama(num);
+			result = new ActionProcessPlayDrama(p2);
 			break;
 		case ProcessType.ProcessType_ChangeMap:
-			result = new ActionProcessChangeMap(num);
+			result = new ActionProcessChangeMap(p2);
 			break;
 		case ProcessType.ProcessType_UpdatePostProcess:
-			result = new ActionProcessUpdatePostProcess(num);
+			result = new ActionProcessUpdatePostProcess(p2);
 			break;
 		case ProcessType.ProcessType_ChangeMoralePoint:
-			result = new ActionProcessChangeMoralePoint(num);
+			result = new ActionProcessChangeMoralePoint(p2);
 			break;
 		case ProcessType.ProcessType_ShowExtraHpBarEfx:
-			result = new ActionProcessShowExtraHpBarEfx(num);
+			result = new ActionProcessShowExtraHpBarEfx(p2);
 			break;
 		case ProcessType.ProcessType_ExtraHpBarMaxUpdate:
-			result = new ActionProcessExtraHpBarMaxUpdate(num);
+			result = new ActionProcessExtraHpBarMaxUpdate(p2);
 			break;
 		case ProcessType.ProcessType_ShowExtraHpBarExtraSkill:
-			result = new ActionProcessShowExtraHpBarExtraSkill(num);
+			result = new ActionProcessShowExtraHpBarExtraSkill(p2);
 			break;
 		case ProcessType.ProcessType_PlayVideo:
-			result = new ActionProcessPlayVideo(num);
+			result = new ActionProcessPlayVideo(p2);
 			break;
 		case ProcessType.ProcessType_ClickPos:
-			result = new ActionProcessClickPos(num);
+			result = new ActionProcessClickPos(p2);
 			break;
 		case ProcessType.ProcessType_GetKillExp:
-			result = new ActionProcessGetKillExp(num);
+			result = new ActionProcessGetKillExp(p2);
 			break;
 		case ProcessType.ProcessType_StartNextWave:
-			result = new ActionProcessStartNextWave(num);
+			result = new ActionProcessStartNextWave(p2);
 			break;
 		case ProcessType.ProcessType_SelectBuff:
-			result = new ActionProcessSelectBuff(num);
+			result = new ActionProcessSelectBuff(p2);
 			break;
 		case ProcessType.ProcessType_RiderShiChange:
-			result = new ActionProcessRiderShiChange(num);
+			result = new ActionProcessRiderShiChange(p2);
 			break;
 		case ProcessType.ProcessType_ChangeMoraleBar:
-			result = new ActionProcessChangeMoraleBar(num);
+			result = new ActionProcessChangeMoraleBar(p2);
 			break;
 		case ProcessType.ProcessType_ProcessInMainBattleScene:
-			result = new ActionProcessInMainBattleScene(num);
+			result = new ActionProcessInMainBattleScene(p2);
 			break;
 		case ProcessType.ProcessType_SixXuanXuTalismanShow:
-			result = new ActionProcessSixXuanXuTalismanShow(num);
+			result = new ActionProcessSixXuanXuTalismanShow(p2);
 			break;
 		case ProcessType.ProcessType_SixXuanXuTalismanTask:
-			result = new ActionProcessSixXuanXuTalismanTask(num);
+			result = new ActionProcessSixXuanXuTalismanTask(p2);
 			break;
 		default:
-			throw new ArgumentOutOfRangeException("type", _1, null);
+			throw new ArgumentOutOfRangeException("type", p1, null);
 		case ProcessType.ProcessType_None:
 		case ProcessType.ProcessType_CameraFade:
 			break;
@@ -491,13 +494,13 @@ public static class ProcessFactory
 		return result;
 	}
 
-	public static T _0024QZA<T>(ProcessType _1) where T : ActionProcess
+	public static T _0024vab<T>(ProcessType p1) where T : ActionProcess
 	{
-		return _0024qZA(_1) as T;
+		return _0024Uab(p1) as T;
 	}
 
-	private static int _0024rZA()
+	private static int _0024Vab()
 	{
-		return Interlocked.Increment(ref _0024Yw);
+		return Interlocked.Increment(ref _0024pW);
 	}
 }

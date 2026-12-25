@@ -7,9 +7,9 @@ public class TearlessGateFacultyStudyNetTask : NetWorkTaskBase
 {
 	public int FacultyId { get; private set; }
 
-	public TearlessGateFacultyStudyNetTask(int _1)
+	public TearlessGateFacultyStudyNetTask(int p1)
 	{
-		FacultyId = _1;
+		FacultyId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,10 +36,10 @@ public class TearlessGateFacultyStudyNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendTearlessGateFacultyStudyReq(FacultyId);
 	}
 
-	private void OnAck(int _1, int _1)
+	private void OnAck(int p1, int p2)
 	{
-		Result = _1;
-		FacultyId = _1;
+		Result = p1;
+		FacultyId = p2;
 		OnTransactionComplete();
 	}
 }

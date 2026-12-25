@@ -21,32 +21,32 @@ public class GDTribulationRankListItemController : RankingListItemController
 	[AutoBind("./Item/YuLan/ItemGroup", AutoBindAttribute.InitState.NotInit, true)]
 	public Transform m_yulanItemsGroup;
 
-	protected override void ShowPlayerInfoImp(UserSummary _1, RankingListType _1, int _1, string _1)
+	protected override void ShowPlayerInfoImp(UserSummary p1, RankingListType p2, int p3, string p4)
 	{
-		base.ShowPlayerInfoImp(_1, _1, _1, _1);
-		m_serverName.SetTextSafely(FriendUtils.GetServerNameByUserId(_1.UserId));
-		m_yulanTrans.SetActiveSafely(_1: false);
+		base.ShowPlayerInfoImp(p1, p2, p3, p4);
+		m_serverName.SetTextSafely(FriendUtils.GetServerNameByUserId(p1.UserId));
+		m_yulanTrans.SetActiveSafely(p2: false);
 	}
 
-	public override void ShowSelfInfo(RankingListType _1, RankingListInfo _1)
+	public override void ShowSelfInfo(RankingListType p1, RankingListInfo p2)
 	{
-		base.ShowSelfInfo(_1, _1);
-		m_yulanTrans.SetActiveSafely(_1: false);
+		base.ShowSelfInfo(p1, p2);
+		m_yulanTrans.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateItem(ConfigDataGDTribulationSeasonRankRewardInfo _1)
+	public void UpdateItem(ConfigDataGDTribulationSeasonRankRewardInfo p1)
 	{
-		m_yulanTrans.SetActiveSafely(_1 != null);
-		if (_1 != null)
+		m_yulanTrans.SetActiveSafely(p1 != null);
+		if (p1 != null)
 		{
-			UpdateRewardItems(_1.RewardMailTemplateId);
+			UpdateRewardItems(p1.RewardMailTemplateId);
 		}
 	}
 
-	private void UpdateRewardItems(int _1)
+	private void UpdateRewardItems(int p1)
 	{
 		m_tempList.Clear();
-		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(_1);
+		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(p1);
 		if (configDataMailInfo != null && configDataMailInfo.Attachments != null && configDataMailInfo.Attachments.Count > 0)
 		{
 			m_tempList.AddRange(configDataMailInfo.Attachments);

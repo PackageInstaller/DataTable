@@ -18,12 +18,12 @@ public class JiuRuProMapCollectionItemUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateMapItem(string _1, string _1)
+	public void UpdateMapItem(string p1, string p2)
 	{
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
-			m_mapImage.sprite = AssetUtility.GetSprite(_1);
+			m_mapImage.sprite = AssetUtility.GetSprite(p1);
 		}
-		m_mapNameText.SetTextSafely(_1);
+		m_mapNameText.SetTextSafely(p2);
 	}
 }

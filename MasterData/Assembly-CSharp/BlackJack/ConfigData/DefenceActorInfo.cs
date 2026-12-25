@@ -95,14 +95,14 @@ public sealed class DefenceActorInfo : IMessage<DefenceActorInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public DefenceActorInfo(DefenceActorInfo _1)
+	public DefenceActorInfo(DefenceActorInfo p1)
 		: this()
 	{
-		CharId_ = _1.CharId_;
-		X_ = _1.X_;
-		Y_ = _1.Y_;
-		ActionValue_ = _1.ActionValue_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharId_ = p1.CharId_;
+		X_ = p1.X_;
+		Y_ = p1.Y_;
+		ActionValue_ = p1.ActionValue_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class DefenceActorInfo : IMessage<DefenceActorInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as DefenceActorInfo);
+		return Equals(p1 as DefenceActorInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(DefenceActorInfo _1)
+	public bool Equals(DefenceActorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (X != _1.X)
+		if (X != p1.X)
 		{
 			return false;
 		}
-		if (Y != _1.Y)
+		if (Y != p1.Y)
 		{
 			return false;
 		}
-		if (ActionValue != _1.ActionValue)
+		if (ActionValue != p1.ActionValue)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class DefenceActorInfo : IMessage<DefenceActorInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharId);
 		}
 		if (X != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(X);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(X);
 		}
 		if (Y != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Y);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Y);
 		}
 		if (ActionValue != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ActionValue);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ActionValue);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class DefenceActorInfo : IMessage<DefenceActorInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(DefenceActorInfo _1)
+	public void MergeFrom(DefenceActorInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.X != 0)
+			if (p1.X != 0)
 			{
-				X = _1.X;
+				X = p1.X;
 			}
-			if (_1.Y != 0)
+			if (p1.Y != 0)
 			{
-				Y = _1.Y;
+				Y = p1.Y;
 			}
-			if (_1.ActionValue != 0)
+			if (p1.ActionValue != 0)
 			{
-				ActionValue = _1.ActionValue;
+				ActionValue = p1.ActionValue;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 16u:
-				X = _1.ReadInt32();
+				X = p1.ReadInt32();
 				break;
 			case 24u:
-				Y = _1.ReadInt32();
+				Y = p1.ReadInt32();
 				break;
 			case 32u:
-				ActionValue = _1.ReadInt32();
+				ActionValue = p1.ReadInt32();
 				break;
 			}
 		}

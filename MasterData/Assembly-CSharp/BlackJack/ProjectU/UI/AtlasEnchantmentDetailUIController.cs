@@ -90,30 +90,30 @@ public class AtlasEnchantmentDetailUIController : UIControllerBase
 		m_suitNameText.OnLinkClick.AddListener(OnContentLinkTextClick);
 	}
 
-	public void RefreshEnchantment(int _1, EAtlasDetailToggle _1)
+	public void RefreshEnchantment(int p1, EAtlasDetailToggle p2)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case EAtlasDetailToggle.EnchantmentDetail:
-			RefreshEnchantmentDetail(_1);
+			RefreshEnchantmentDetail(p1);
 			break;
 		case EAtlasDetailToggle.EnchantmentRecommandHero:
-			RefreshEnchantmentRecommand(_1);
+			RefreshEnchantmentRecommand(p1);
 			break;
 		}
 	}
 
-	public void RefreshEnchantmentDetail(int _1)
+	public void RefreshEnchantmentDetail(int p1)
 	{
-		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1);
+		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(p1);
 		m_iconImage1.sprite = AssetUtility.GetSprite(configDataEnchantmentScrollInfo.Icon);
-		m_nameText1.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.NameStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.DescStrKey);
+		m_nameText1.text = ConfigDataUtils._0024Shb(configDataEnchantmentScrollInfo.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataEnchantmentScrollInfo.DescStrKey);
 		UIUtility.SetRareImg(m_qualityImage1, configDataEnchantmentScrollInfo.Rarity);
 		AtlasUtils.SetAtlasEnchantmentRareBg(m_qualityBg1, configDataEnchantmentScrollInfo.Rarity);
 		foreach (Image equipJobImage in m_equipJobImageList)
 		{
-			equipJobImage.transform.parent.SetActiveSafely(_1: false);
+			equipJobImage.transform.parent.SetActiveSafely(p2: false);
 		}
 		int num = 0;
 		foreach (CareerType career in configDataEnchantmentScrollInfo.Careers)
@@ -126,39 +126,39 @@ public class AtlasEnchantmentDetailUIController : UIControllerBase
 			if (careerShowInfo != null)
 			{
 				Image image = m_equipJobImageList.get_Item(num);
-				image.transform.parent.SetActiveSafely(_1: true);
+				image.transform.parent.SetActiveSafely(p2: true);
 				image.sprite = AssetUtility.GetSprite(careerShowInfo.CareerImg);
 				num++;
 			}
 		}
 		m_jobStateCtrl.SetToUIStateExtra((configDataEnchantmentScrollInfo.Careers.Count > m_equipJobImageList.Count) ? "AllCareer" : "Normal");
 		m_equipIconImage.sprite = AssetUtility.GetSprite(CharacterUIUtility.GetEquipTypeImg(configDataEnchantmentScrollInfo.Equip));
-		ConfigDataJewelrySuitInfo configDataJewelrySuitInfo = ConfigDataLoader.Instance.JewelrySuitInfoGet(_1);
+		ConfigDataJewelrySuitInfo configDataJewelrySuitInfo = ConfigDataLoader.Instance.JewelrySuitInfoGet(p1);
 		bool flag = configDataJewelrySuitInfo != null;
 		m_suitTitleText.SetActiveSafely(flag);
 		m_suitNameText.SetActiveSafely(flag);
 		if (flag)
 		{
-			m_suitNameText.SetContentText($"「<link type=JewelrySuitInfo value={configDataJewelrySuitInfo.ID} bgcolor=#3a85ffff>{ConfigDataUtils._0024MGb(configDataJewelrySuitInfo.NameStrKey)}</link>」");
+			m_suitNameText.SetContentText($"「<link type=JewelrySuitInfo value={configDataJewelrySuitInfo.ID} bgcolor=#3a85ffff>{ConfigDataUtils._0024Shb(configDataJewelrySuitInfo.NameStrKey)}</link>」");
 		}
 	}
 
-	public void RefreshEnchantmentRecommand(int _1)
+	public void RefreshEnchantmentRecommand(int p1)
 	{
-		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1);
+		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(p1);
 		m_iconImage2.sprite = AssetUtility.GetSprite(configDataEnchantmentScrollInfo.Icon);
-		m_nameText2.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.NameStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.DescStrKey);
+		m_nameText2.text = ConfigDataUtils._0024Shb(configDataEnchantmentScrollInfo.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataEnchantmentScrollInfo.DescStrKey);
 		UIUtility.SetRareImg(m_qualityImage2, configDataEnchantmentScrollInfo.Rarity);
 		AtlasUtils.SetAtlasEnchantmentRareBg(m_qualityBg2, configDataEnchantmentScrollInfo.Rarity);
 		m_suitableHeroItemPool.Deactive();
-		ConfigDataEnchantmentScrollSuitableCharacters configDataEnchantmentScrollSuitableCharacters = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollSuitableCharacters(_1);
+		ConfigDataEnchantmentScrollSuitableCharacters configDataEnchantmentScrollSuitableCharacters = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollSuitableCharacters(p1);
 		if (configDataEnchantmentScrollSuitableCharacters != null)
 		{
 			for (int i = 0; i < configDataEnchantmentScrollSuitableCharacters.SuitableCharacterList.Count; i++)
 			{
-				EnchantmentScrollSuitableCharacterList enchantmentScrollSuitableCharacterList = configDataEnchantmentScrollSuitableCharacters.SuitableCharacterList.get_Item(i);
-				m_suitableHeroItemPool.Allocate().Initialize(i, enchantmentScrollSuitableCharacterList);
+				EnchantmentScrollSuitableCharacterList p2 = configDataEnchantmentScrollSuitableCharacters.SuitableCharacterList.get_Item(i);
+				m_suitableHeroItemPool.Allocate().Initialize(i, p2);
 			}
 		}
 		bool flag = configDataEnchantmentScrollSuitableCharacters != null && configDataEnchantmentScrollSuitableCharacters.SuitableCharacterList.Count > 0;
@@ -166,9 +166,9 @@ public class AtlasEnchantmentDetailUIController : UIControllerBase
 		m_noneGroup.SetActiveSafely(!flag);
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("JewelrySuitInfo") && int.TryParse(_1, out var result) && ConfigDataLoader.Instance.GetConfigDataJewelrySuitInfo(result) != null)
+		if (p1.Equals("JewelrySuitInfo") && int.TryParse(p2, out var result) && ConfigDataLoader.Instance.GetConfigDataJewelrySuitInfo(result) != null)
 		{
 			EnchantmentTipUITask.StartUITask(result, null, m_tipLocationObj, 1);
 		}

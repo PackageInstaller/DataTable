@@ -13,9 +13,9 @@ public class UIGraphicGrayComponent : MonoBehaviour
 		ResetToNormal();
 	}
 
-	public void SetGrayState(bool _1)
+	public void SetGrayState(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			Gray();
 		}
@@ -27,17 +27,17 @@ public class UIGraphicGrayComponent : MonoBehaviour
 
 	public void ResetToNormal()
 	{
-		m_graphics.ForEach((Graphic graphic) =>
+		m_graphics.ForEach((Graphic p1) =>
 		{
-			graphic.material = null;
+			p1.material = null;
 		});
 	}
 
 	public void Gray()
 	{
-		m_graphics.ForEach((Graphic graphic) =>
+		m_graphics.ForEach((Graphic p1) =>
 		{
-			graphic.material = m_uiGrayMaterial;
+			p1.material = m_uiGrayMaterial;
 		});
 	}
 }

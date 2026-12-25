@@ -32,7 +32,7 @@ public static class NewStrangeMazeUtils
 		}
 		foreach (KeyValuePair<int, ConfigDataStrangeMazeInfo> item in ConfigDataLoader.Instance.GetAllConfigDataStrangeMazeInfo())
 		{
-			if (item.Value.ActivityId == activityInfo._0024pIe())
+			if (item.Value.ActivityId == activityInfo._0024eke())
 			{
 				return item.Value;
 			}
@@ -60,30 +60,30 @@ public static class NewStrangeMazeUtils
 		bool result = false;
 		if (!IsOpen())
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STRANGEMAZE_MISSION_DAILY, 0);
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STRANGEMAZE_MISSION_CHALLENGE, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_STRANGEMAZE_MISSION_DAILY, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_STRANGEMAZE_MISSION_CHALLENGE, 0);
 			return false;
 		}
 		bool flag = false;
-		foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024lxD(MissionType.MissionType_StrangeMazeDaily).ToList())
+		foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024nyD(MissionType.MissionType_StrangeMazeDaily).ToList())
 		{
-			if (item._0024tHe())
+			if (item._0024ije())
 			{
 				result = true;
 				flag = true;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STRANGEMAZE_MISSION_DAILY, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_STRANGEMAZE_MISSION_DAILY, flag ? 1 : 0);
 		flag = false;
-		foreach (ILBGamePlayerProcessingMissionBase item2 in playerContext.GamePlayer._0024lxD(MissionType.MissionType_StrangeMazeChallenge).ToList())
+		foreach (ILBGamePlayerProcessingMissionBase item2 in playerContext.GamePlayer._0024nyD(MissionType.MissionType_StrangeMazeChallenge).ToList())
 		{
-			if (item2._0024tHe())
+			if (item2._0024ije())
 			{
 				result = true;
 				flag = true;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STRANGEMAZE_MISSION_CHALLENGE, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_STRANGEMAZE_MISSION_CHALLENGE, flag ? 1 : 0);
 		return result;
 	}
 
@@ -94,14 +94,14 @@ public static class NewStrangeMazeUtils
 		{
 			return false;
 		}
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_NewYear, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_NewYear, p2: false))
 		{
 			return false;
 		}
 		DateTime newYearEnterTime = LocalUserConfig.Instance.Data.NewYearEnterTime;
 		DateTime currServerTime = playerContext.GetCurrServerTime();
-		ILBOperationalActivityBase iLBOperationalActivityBase = playerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_StrangeMaze);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024tIe(currServerTime))
+		ILBOperationalActivityBase iLBOperationalActivityBase = playerContext.GamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_StrangeMaze);
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024ike(currServerTime))
 		{
 			if (newYearEnterTime.Day != currServerTime.Day)
 			{
@@ -123,10 +123,10 @@ public static class NewStrangeMazeUtils
 		{
 			return false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = playerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_StrangeMaze);
+		ILBOperationalActivityBase iLBOperationalActivityBase = playerContext.GamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_StrangeMaze);
 		DateTime currServerTime = playerContext.GetCurrServerTime();
 		DateTime newYearEnterTime = LocalUserConfig.Instance.Data.NewYearEnterTime;
-		if (iLBOperationalActivityBase != null && !iLBOperationalActivityBase._0024tIe(newYearEnterTime) && iLBOperationalActivityBase._0024tIe(currServerTime))
+		if (iLBOperationalActivityBase != null && !iLBOperationalActivityBase._0024ike(newYearEnterTime) && iLBOperationalActivityBase._0024ike(currServerTime))
 		{
 			return true;
 		}
@@ -140,32 +140,32 @@ public static class NewStrangeMazeUtils
 		{
 			return false;
 		}
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_NewYear, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_NewYear, p2: false))
 		{
 			return false;
 		}
 		DateTime currServerTime = playerContext.GetCurrServerTime();
-		ILBOperationalActivityBase iLBOperationalActivityBase = playerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_StrangeMaze);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024tIe(currServerTime))
+		ILBOperationalActivityBase iLBOperationalActivityBase = playerContext.GamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_StrangeMaze);
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024ike(currServerTime))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static bool HasExchangeNewGood(int _1)
+	public static bool HasExchangeNewGood(int p1)
 	{
-		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(_1);
+		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(p1);
 		if (!recycleStoreInstanceId.HasValue)
 		{
 			return false;
 		}
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Axd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null)
 		{
 			return false;
 		}
-		foreach (ExchangeStoreItem item in exchangeStore._0024vhb())
+		foreach (ExchangeStoreItem item in exchangeStore._0024bib())
 		{
 			if (IsExchangeItemNew(item))
 			{
@@ -175,7 +175,7 @@ public static class NewStrangeMazeUtils
 		return false;
 	}
 
-	public static bool IsExchangeItemNew(ExchangeStoreItem _1)
+	public static bool IsExchangeItemNew(ExchangeStoreItem p1)
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		if (playerContext == null)
@@ -183,49 +183,49 @@ public static class NewStrangeMazeUtils
 			return false;
 		}
 		int dayOfYear = playerContext.GetCurrServerTime().DayOfYear;
-		int playerBuyMinLevel = _1._0024Hhb().PlayerBuyMinLevel;
-		int num = GameStaticVar.gamePlayer._0024uiD();
-		if (_1._0024ohb() == StoreItemUnlockType.StoreItemUnlockType_None && num >= playerBuyMinLevel)
+		int playerBuyMinLevel = p1._0024NHb().PlayerBuyMinLevel;
+		int num = GameStaticVar.gamePlayer._0024wjD();
+		if (p1._0024uHb() == StoreItemUnlockType.StoreItemUnlockType_None && num >= playerBuyMinLevel)
 		{
-			if (_1._0024Lhb())
+			if (p1._0024RHb())
 			{
 				return false;
 			}
-			int _2 = 0;
-			if (playerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_ExchangeStore, _1._0024hhb(), out _2))
+			int p2 = 0;
+			if (playerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_ExchangeStore, p1._0024nHb(), out p2))
 			{
-				if (_2 == 0)
+				if (p2 == 0)
 				{
 					return true;
 				}
-				return _2 != dayOfYear;
+				return p2 != dayOfYear;
 			}
 			return true;
 		}
 		return false;
 	}
 
-	public static void AddExchangeItemNew(ExchangeStoreItem _1)
+	public static void AddExchangeItemNew(ExchangeStoreItem p1)
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		if (playerContext == null || _1._0024Lhb() || _1._0024ohb() != StoreItemUnlockType.StoreItemUnlockType_None)
+		if (playerContext == null || p1._0024RHb() || p1._0024uHb() != StoreItemUnlockType.StoreItemUnlockType_None)
 		{
 			return;
 		}
-		int playerBuyMinLevel = _1._0024Hhb().PlayerBuyMinLevel;
-		if (GameStaticVar.gamePlayer._0024uiD() >= playerBuyMinLevel)
+		int playerBuyMinLevel = p1._0024NHb().PlayerBuyMinLevel;
+		if (GameStaticVar.gamePlayer._0024wjD() >= playerBuyMinLevel)
 		{
 			int dayOfYear = playerContext.GetCurrServerTime().DayOfYear;
-			int num = _1._0024hhb();
-			int _2 = 0;
-			if (playerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_ExchangeStore, num, out _2))
+			int p2 = p1._0024nHb();
+			int p3 = 0;
+			if (playerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_ExchangeStore, p2, out p3))
 			{
-				playerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_ExchangeStore, num);
-				playerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_ExchangeStore, num, dayOfYear);
+				playerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_ExchangeStore, p2);
+				playerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_ExchangeStore, p2, dayOfYear);
 			}
 			else
 			{
-				playerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_ExchangeStore, num, dayOfYear);
+				playerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_ExchangeStore, p2, dayOfYear);
 			}
 		}
 	}

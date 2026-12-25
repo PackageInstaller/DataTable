@@ -25,26 +25,26 @@ public class SBVBeastScrollItemUIInFormation : UIControllerBase
 	[AutoBind("./SkillItem/IconImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_panImage;
 
-	public void RefreshUI(SBSectHuanShouPrefabInstance _1)
+	public void RefreshUI(SBSectHuanShouPrefabInstance p1)
 	{
-		m_huanShouPrefabInstance = _1;
-		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_huanShouPrefabInstance._0024qme());
+		m_huanShouPrefabInstance = p1;
+		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_huanShouPrefabInstance._0024fNe());
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataSBSectHuanShouBaseInfo.CharId);
 		m_beastImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath());
-		int num = _1._0024rme();
+		int num = p1._0024gNe();
 		if (num == 0)
 		{
-			m_panImage.SetActiveSafely(_1: false);
+			m_panImage.SetActiveSafely(p2: false);
 			return;
 		}
-		m_panImage.SetActiveSafely(_1: true);
+		m_panImage.SetActiveSafely(p2: true);
 		ConfigDataSBSectHuanShouCrystalPlateInfo configDataSBSectHuanShouCrystalPlateInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(num);
 		m_panImage.sprite = AssetUtility.GetSprite(configDataSBSectHuanShouCrystalPlateInfo.Icon);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_mainUIState.SetToUIStateExtra(_1 ? "Select" : "Unselect", true);
-		m_isSelected = _1;
+		m_mainUIState.SetToUIStateExtra(p1 ? "Select" : "Unselect", p2: true);
+		m_isSelected = p1;
 	}
 }

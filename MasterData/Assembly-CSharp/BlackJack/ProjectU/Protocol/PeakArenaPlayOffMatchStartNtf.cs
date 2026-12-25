@@ -44,11 +44,11 @@ public sealed class PeakArenaPlayOffMatchStartNtf : IMessage<PeakArenaPlayOffMat
 	}
 
 	[DebuggerNonUserCode]
-	public PeakArenaPlayOffMatchStartNtf(PeakArenaPlayOffMatchStartNtf _1)
+	public PeakArenaPlayOffMatchStartNtf(PeakArenaPlayOffMatchStartNtf p1)
 		: this()
 	{
-		msg_ = _1.msg_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		msg_ = p1.msg_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class PeakArenaPlayOffMatchStartNtf : IMessage<PeakArenaPlayOffMat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PeakArenaPlayOffMatchStartNtf);
+		return Equals(p1 as PeakArenaPlayOffMatchStartNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PeakArenaPlayOffMatchStartNtf _1)
+	public bool Equals(PeakArenaPlayOffMatchStartNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (msg != _1.msg)
+		if (msg != p1.msg)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class PeakArenaPlayOffMatchStartNtf : IMessage<PeakArenaPlayOffMat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (msg.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(msg);
+			p1.WriteRawTag(10);
+			p1.WriteString(msg);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class PeakArenaPlayOffMatchStartNtf : IMessage<PeakArenaPlayOffMat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PeakArenaPlayOffMatchStartNtf _1)
+	public void MergeFrom(PeakArenaPlayOffMatchStartNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.msg.Length != 0)
+			if (p1.msg.Length != 0)
 			{
-				msg = _1.msg;
+				msg = p1.msg;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				msg = _1.ReadString();
+				msg = p1.ReadString();
 			}
 		}
 	}

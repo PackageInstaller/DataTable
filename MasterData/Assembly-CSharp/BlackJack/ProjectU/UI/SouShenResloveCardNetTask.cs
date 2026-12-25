@@ -6,9 +6,9 @@ public class SouShenResloveCardNetTask : NetWorkTaskBase
 {
 	private List<int> m_cardIdList;
 
-	public SouShenResloveCardNetTask(List<int> _1)
+	public SouShenResloveCardNetTask(List<int> p1)
 	{
-		m_cardIdList = _1;
+		m_cardIdList = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -28,9 +28,9 @@ public class SouShenResloveCardNetTask : NetWorkTaskBase
 		m_playerContext.EventSouShenCardDecomposeAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

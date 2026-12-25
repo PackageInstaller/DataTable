@@ -81,9 +81,9 @@ public class WinPlatWindow : Singleton<WinPlatWindow>
 		return false;
 	}
 
-	public bool ShowMsgBox(string _1, string _1)
+	public bool ShowMsgBox(string p1, string p2)
 	{
-		if (WinLibsWrapper.MessageBox(m_windowHandle, _1, _1, 1u) == 2)
+		if (WinLibsWrapper.MessageBox(m_windowHandle, p1, p2, 1u) == 2)
 		{
 			return false;
 		}
@@ -118,23 +118,23 @@ public class WinPlatWindow : Singleton<WinPlatWindow>
 		return true;
 	}
 
-	public bool MoveResizeWin(int _1, int _1, int _1, int _1)
+	public bool MoveResizeWin(int p1, int p2, int p3, int p4)
 	{
-		return WinLibsWrapper.MoveWindow(m_windowHandle, _1, _1, _1, _1, _1: true);
+		return WinLibsWrapper.MoveWindow(m_windowHandle, p1, p2, p3, p4, p6: true);
 	}
 
-	public bool TryGetWindowRect(out WinLibsWrapper.Rect _1)
+	public bool TryGetWindowRect(out WinLibsWrapper.Rect p1)
 	{
-		if (WinLibsWrapper.GetWindowRect(m_windowHandle, out _1))
+		if (WinLibsWrapper.GetWindowRect(m_windowHandle, out p1))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public bool TryGetClientRect(out WinLibsWrapper.Rect _1)
+	public bool TryGetClientRect(out WinLibsWrapper.Rect p1)
 	{
-		if (WinLibsWrapper.GetClientRect(m_windowHandle, out _1))
+		if (WinLibsWrapper.GetClientRect(m_windowHandle, out p1))
 		{
 			return true;
 		}
@@ -169,9 +169,9 @@ public class WinPlatWindow : Singleton<WinPlatWindow>
 
 	public WinLibsWrapper.Rect GetWindowRectEx()
 	{
-		int num = Marshal.SizeOf(typeof(Rect));
-		WinLibsWrapper.DwmGetWindowAttribute(m_windowHandle, 9, out var , num);
-		return ;
+		int p = Marshal.SizeOf(typeof(Rect));
+		WinLibsWrapper.DwmGetWindowAttribute(m_windowHandle, 9, out var p2, p);
+		return p2;
 	}
 
 	public override string ToString()
@@ -195,13 +195,13 @@ public class WinPlatWindow : Singleton<WinPlatWindow>
 	}
 
 	[MonoPInvokeCallback(typeof(WinLibsWrapper.WndProcDelegate))]
-	private static IntPtr WinProc(IntPtr _1, uint _1, IntPtr _1, IntPtr _1)
+	private static IntPtr WinProc(IntPtr p1, uint p2, IntPtr p3, IntPtr p4)
 	{
 		IntPtr zero = IntPtr.Zero;
 		int num = 0;
-		if (_1 == 274)
+		if (p2 == 274)
 		{
-			num = _1.ToInt32() & 0xFFF0;
+			num = p3.ToInt32() & 0xFFF0;
 			if (num == 61536)
 			{
 				if (EventOnCloseWindow != null)
@@ -214,8 +214,8 @@ public class WinPlatWindow : Singleton<WinPlatWindow>
 				return zero;
 			}
 		}
-		zero = WinLibsWrapper.CallWindowProc(m_oldWinProcHandle, _1, _1, _1, _1);
-		if (_1 == 274)
+		zero = WinLibsWrapper.CallWindowProc(m_oldWinProcHandle, p1, p2, p3, p4);
+		if (p2 == 274)
 		{
 			switch (num)
 			{
@@ -237,9 +237,9 @@ public class WinPlatWindow : Singleton<WinPlatWindow>
 	}
 
 	[MonoPInvokeCallback(typeof(WinLibsWrapper.WinEventDelegate))]
-	private static void WinEventCallback(IntPtr _1, uint _1, IntPtr _1, int _1, int _1, uint _1, uint _1)
+	private static void WinEventCallback(IntPtr p1, uint p2, IntPtr p3, int p4, int p5, uint p6, uint p7)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case 10u:
 			if (EventOnMoveResizeWindow != null)
@@ -262,13 +262,13 @@ public class WinPlatWindow : Singleton<WinPlatWindow>
 	}
 
 	[MonoPInvokeCallback(typeof(WinLibsWrapper.EnumWindowsProc))]
-	private static bool EnumProc(IntPtr _1, IntPtr _1)
+	private static bool EnumProc(IntPtr p1, IntPtr p2)
 	{
 		StringBuilder stringBuilder = new StringBuilder("UnityWndClass".Length + 1);
-		WinLibsWrapper.GetClassName(_1, stringBuilder, stringBuilder.Capacity);
+		WinLibsWrapper.GetClassName(p1, stringBuilder, stringBuilder.Capacity);
 		if (stringBuilder.ToString() == "UnityWndClass")
 		{
-			m_windowHandle = _1;
+			m_windowHandle = p1;
 			return false;
 		}
 		return true;

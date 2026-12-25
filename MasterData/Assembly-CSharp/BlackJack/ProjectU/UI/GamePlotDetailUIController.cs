@@ -79,26 +79,26 @@ internal class GamePlotDetailUIController : UIControllerBase
 		}
 	}
 
-	public void ShowUI(int _1)
+	public void ShowUI(int p1)
 	{
-		FillDetailInfo(_1);
+		FillDetailInfo(p1);
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseUI(Action _1)
+	public void CloseUI(Action p1)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
 
-	public void FillDetailInfo(int _1)
+	public void FillDetailInfo(int p1)
 	{
-		ConfigDataStorySumItemInfo configDataStorySumItemInfo = ConfigDataLoader.Instance.GetConfigDataStorySumItemInfo(_1);
+		ConfigDataStorySumItemInfo configDataStorySumItemInfo = ConfigDataLoader.Instance.GetConfigDataStorySumItemInfo(p1);
 		if (configDataStorySumItemInfo == null)
 		{
 			return;
@@ -118,7 +118,7 @@ internal class GamePlotDetailUIController : UIControllerBase
 			m_bg.rectTransform.SetLocalScaleX(configDataStorySumItemInfo.AdjustPos.get_Item(0).scaleX);
 			m_bg.rectTransform.SetLocalScaleY(configDataStorySumItemInfo.AdjustPos.get_Item(0).scaleY);
 		}
-		List<StorySummarySpecialItemInfo> list = GameStaticVar.gamePlayer._0024wcD(_1);
+		List<StorySummarySpecialItemInfo> list = GameStaticVar.gamePlayer._0024ydD(p1);
 		for (int i = 0; i < m_rewardItemsDummy.Count; i++)
 		{
 			CommonItemIconUIController commonItemIconUIController = m_rewardItemsDummy.get_Item(i).GetComponentInChildren<CommonItemIconUIController>();
@@ -126,7 +126,7 @@ internal class GamePlotDetailUIController : UIControllerBase
 			{
 				if (commonItemIconUIController != null)
 				{
-					commonItemIconUIController.SetActiveSafely(_1: false);
+					commonItemIconUIController.SetActiveSafely(p2: false);
 				}
 				continue;
 			}
@@ -139,7 +139,7 @@ internal class GamePlotDetailUIController : UIControllerBase
 			}
 			commonItemIconUIController.SetItemInfo(new BagItem(configDataItemInfo.ItemType, configDataItemInfo.ID));
 			commonItemIconUIController.SetItemCountStr($"{storySummarySpecialItemInfo.GotNums}/{storySummarySpecialItemInfo.TotalNums}");
-			commonItemIconUIController.SetActiveSafely(_1: true);
+			commonItemIconUIController.SetActiveSafely(p2: true);
 			if (storySummarySpecialItemInfo.GotNums >= storySummarySpecialItemInfo.TotalNums && storySummarySpecialItemInfo.TotalNums > 0)
 			{
 				commonItemIconUIController.ShowTakenState();

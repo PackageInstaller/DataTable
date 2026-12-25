@@ -14,10 +14,10 @@ public class UnRealSeaDialogueFinishNetTask : NetWorkTaskBase
 
 	private int m_iID;
 
-	public UnRealSeaDialogueFinishNetTask(int _1, int _1)
+	public UnRealSeaDialogueFinishNetTask(int p1, int p2)
 	{
-		m_activityId = _1;
-		m_iID = _1;
+		m_activityId = p1;
+		m_iID = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -35,11 +35,11 @@ public class UnRealSeaDialogueFinishNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnUnrealSeaDlgRecRewardAck(int _1, int _1, int _1, List<BagItem> _1)
+	private void OnUnrealSeaDlgRecRewardAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
 		if (EventOnUnrealSeaDlgRecRewardAck != null)
 		{
-			EventOnUnrealSeaDlgRecRewardAck(_1, _1, _1);
+			EventOnUnrealSeaDlgRecRewardAck(p1, p3, p4);
 		}
 		Stop();
 	}

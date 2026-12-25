@@ -4,7 +4,7 @@ namespace ProjectU.LogicComp.DC.Base;
 
 public interface IRandomStoresDataContainerBase
 {
-	RandomStore GetRandomStore(int _1);
+	RandomStore GetRandomStore(int p1);
 
 	void ResetManualRefreshCountOfAllRandomStores();
 }

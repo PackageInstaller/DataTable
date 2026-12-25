@@ -31,23 +31,23 @@ public class JianghuCollectLimitInfoTipUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(CliqueChallengeCollectLimitOpenInfo _1)
+	public void UpdatePanel(CliqueChallengeCollectLimitOpenInfo p1)
 	{
-		ConfigDataCliqueChallengeCollectLimitOpenInfo configDataCliqueChallengeCollectLimitOpenInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCollectLimitOpenInfo(_1.Source);
-		m_descText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JianghuCollectLimitDescTip), configDataCliqueChallengeCollectLimitOpenInfo.ShowCollectNum));
-		UpdateTime(_1);
+		ConfigDataCliqueChallengeCollectLimitOpenInfo configDataCliqueChallengeCollectLimitOpenInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCollectLimitOpenInfo(p1.Source);
+		m_descText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_JianghuCollectLimitDescTip), configDataCliqueChallengeCollectLimitOpenInfo.ShowCollectNum));
+		UpdateTime(p1);
 	}
 
-	public void UpdateTime(CliqueChallengeCollectLimitOpenInfo _1)
+	public void UpdateTime(CliqueChallengeCollectLimitOpenInfo p1)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RemainTimeTip));
-		stringBuilder.Append(UIUtility.TimeSpanToString(_1.EndDate - GameStaticVar.playerContext.GetCurrServerTime()));
+		stringBuilder.Append(ConfigDataUtils._0024thb(StringTableId.StringTableId_RemainTimeTip));
+		stringBuilder.Append(UIUtility.TimeSpanToString(p1.EndDate - GameStaticVar.playerContext.GetCurrServerTime()));
 		m_leftTimeText.SetTextSafely(stringBuilder.ToString());
 	}
 }

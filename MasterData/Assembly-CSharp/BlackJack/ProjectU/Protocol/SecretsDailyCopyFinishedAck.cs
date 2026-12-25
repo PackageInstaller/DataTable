@@ -175,21 +175,21 @@ public sealed class SecretsDailyCopyFinishedAck : IMessage<SecretsDailyCopyFinis
 	}
 
 	[DebuggerNonUserCode]
-	public SecretsDailyCopyFinishedAck(SecretsDailyCopyFinishedAck _1)
+	public SecretsDailyCopyFinishedAck(SecretsDailyCopyFinishedAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CopyType_ = _1.CopyType_;
-		SectionId_ = _1.SectionId_;
-		IsWin_ = _1.IsWin_;
-		BattleTreasures_ = _1.BattleTreasures_.Clone();
-		AchievementIds_ = _1.AchievementIds_.Clone();
-		CompletedRewards_ = _1.CompletedRewards_.Clone();
-		DailyRewards_ = _1.DailyRewards_.Clone();
-		CliqueMissionId_ = _1.CliqueMissionId_;
-		NoviceSpeedRewards_ = _1.NoviceSpeedRewards_.Clone();
-		FriendRewardInfo_ = ((_1.FriendRewardInfo_ != null) ? _1.FriendRewardInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CopyType_ = p1.CopyType_;
+		SectionId_ = p1.SectionId_;
+		IsWin_ = p1.IsWin_;
+		BattleTreasures_ = p1.BattleTreasures_.Clone();
+		AchievementIds_ = p1.AchievementIds_.Clone();
+		CompletedRewards_ = p1.CompletedRewards_.Clone();
+		DailyRewards_ = p1.DailyRewards_.Clone();
+		CliqueMissionId_ = p1.CliqueMissionId_;
+		NoviceSpeedRewards_ = p1.NoviceSpeedRewards_.Clone();
+		FriendRewardInfo_ = ((p1.FriendRewardInfo_ != null) ? p1.FriendRewardInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -199,67 +199,67 @@ public sealed class SecretsDailyCopyFinishedAck : IMessage<SecretsDailyCopyFinis
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SecretsDailyCopyFinishedAck);
+		return Equals(p1 as SecretsDailyCopyFinishedAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SecretsDailyCopyFinishedAck _1)
+	public bool Equals(SecretsDailyCopyFinishedAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CopyType != _1.CopyType)
+		if (CopyType != p1.CopyType)
 		{
 			return false;
 		}
-		if (SectionId != _1.SectionId)
+		if (SectionId != p1.SectionId)
 		{
 			return false;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (!BattleTreasures_.Equals(_1.BattleTreasures_))
+		if (!BattleTreasures_.Equals(p1.BattleTreasures_))
 		{
 			return false;
 		}
-		if (!AchievementIds_.Equals(_1.AchievementIds_))
+		if (!AchievementIds_.Equals(p1.AchievementIds_))
 		{
 			return false;
 		}
-		if (!CompletedRewards_.Equals(_1.CompletedRewards_))
+		if (!CompletedRewards_.Equals(p1.CompletedRewards_))
 		{
 			return false;
 		}
-		if (!DailyRewards_.Equals(_1.DailyRewards_))
+		if (!DailyRewards_.Equals(p1.DailyRewards_))
 		{
 			return false;
 		}
-		if (CliqueMissionId != _1.CliqueMissionId)
+		if (CliqueMissionId != p1.CliqueMissionId)
 		{
 			return false;
 		}
-		if (!NoviceSpeedRewards_.Equals(_1.NoviceSpeedRewards_))
+		if (!NoviceSpeedRewards_.Equals(p1.NoviceSpeedRewards_))
 		{
 			return false;
 		}
-		if (!object.Equals(FriendRewardInfo, _1.FriendRewardInfo))
+		if (!object.Equals(FriendRewardInfo, p1.FriendRewardInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -309,46 +309,46 @@ public sealed class SecretsDailyCopyFinishedAck : IMessage<SecretsDailyCopyFinis
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CopyType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CopyType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CopyType);
 		}
 		if (SectionId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SectionId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SectionId);
 		}
 		if (IsWin)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsWin);
 		}
-		BattleTreasures_.WriteTo(_1, _repeated_BattleTreasures_codec);
-		AchievementIds_.WriteTo(_1, _repeated_AchievementIds_codec);
-		CompletedRewards_.WriteTo(_1, _repeated_CompletedRewards_codec);
-		DailyRewards_.WriteTo(_1, _repeated_DailyRewards_codec);
+		BattleTreasures_.WriteTo(p1, _repeated_BattleTreasures_codec);
+		AchievementIds_.WriteTo(p1, _repeated_AchievementIds_codec);
+		CompletedRewards_.WriteTo(p1, _repeated_CompletedRewards_codec);
+		DailyRewards_.WriteTo(p1, _repeated_DailyRewards_codec);
 		if (CliqueMissionId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(CliqueMissionId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(CliqueMissionId);
 		}
-		NoviceSpeedRewards_.WriteTo(_1, _repeated_NoviceSpeedRewards_codec);
+		NoviceSpeedRewards_.WriteTo(p1, _repeated_NoviceSpeedRewards_codec);
 		if (FriendRewardInfo_ != null)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteMessage(FriendRewardInfo);
+			p1.WriteRawTag(90);
+			p1.WriteMessage(FriendRewardInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -393,97 +393,97 @@ public sealed class SecretsDailyCopyFinishedAck : IMessage<SecretsDailyCopyFinis
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SecretsDailyCopyFinishedAck _1)
+	public void MergeFrom(SecretsDailyCopyFinishedAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.CopyType != 0)
+		if (p1.CopyType != 0)
 		{
-			CopyType = _1.CopyType;
+			CopyType = p1.CopyType;
 		}
-		if (_1.SectionId != 0)
+		if (p1.SectionId != 0)
 		{
-			SectionId = _1.SectionId;
+			SectionId = p1.SectionId;
 		}
-		if (_1.IsWin)
+		if (p1.IsWin)
 		{
-			IsWin = _1.IsWin;
+			IsWin = p1.IsWin;
 		}
-		BattleTreasures_.Add(_1.BattleTreasures_);
-		AchievementIds_.Add(_1.AchievementIds_);
-		CompletedRewards_.Add(_1.CompletedRewards_);
-		DailyRewards_.Add(_1.DailyRewards_);
-		if (_1.CliqueMissionId != 0)
+		BattleTreasures_.Add(p1.BattleTreasures_);
+		AchievementIds_.Add(p1.AchievementIds_);
+		CompletedRewards_.Add(p1.CompletedRewards_);
+		DailyRewards_.Add(p1.DailyRewards_);
+		if (p1.CliqueMissionId != 0)
 		{
-			CliqueMissionId = _1.CliqueMissionId;
+			CliqueMissionId = p1.CliqueMissionId;
 		}
-		NoviceSpeedRewards_.Add(_1.NoviceSpeedRewards_);
-		if (_1.FriendRewardInfo_ != null)
+		NoviceSpeedRewards_.Add(p1.NoviceSpeedRewards_);
+		if (p1.FriendRewardInfo_ != null)
 		{
 			if (FriendRewardInfo_ == null)
 			{
 				FriendRewardInfo_ = new ProFriendAidRewardInfo();
 			}
-			FriendRewardInfo.MergeFrom(_1.FriendRewardInfo);
+			FriendRewardInfo.MergeFrom(p1.FriendRewardInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CopyType = _1.ReadInt32();
+				CopyType = p1.ReadInt32();
 				break;
 			case 24u:
-				SectionId = _1.ReadInt32();
+				SectionId = p1.ReadInt32();
 				break;
 			case 32u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 40u:
 			case 42u:
-				BattleTreasures_.AddEntriesFrom(_1, _repeated_BattleTreasures_codec);
+				BattleTreasures_.AddEntriesFrom(p1, _repeated_BattleTreasures_codec);
 				break;
 			case 48u:
 			case 50u:
-				AchievementIds_.AddEntriesFrom(_1, _repeated_AchievementIds_codec);
+				AchievementIds_.AddEntriesFrom(p1, _repeated_AchievementIds_codec);
 				break;
 			case 58u:
-				CompletedRewards_.AddEntriesFrom(_1, _repeated_CompletedRewards_codec);
+				CompletedRewards_.AddEntriesFrom(p1, _repeated_CompletedRewards_codec);
 				break;
 			case 66u:
-				DailyRewards_.AddEntriesFrom(_1, _repeated_DailyRewards_codec);
+				DailyRewards_.AddEntriesFrom(p1, _repeated_DailyRewards_codec);
 				break;
 			case 72u:
-				CliqueMissionId = _1.ReadInt32();
+				CliqueMissionId = p1.ReadInt32();
 				break;
 			case 82u:
-				NoviceSpeedRewards_.AddEntriesFrom(_1, _repeated_NoviceSpeedRewards_codec);
+				NoviceSpeedRewards_.AddEntriesFrom(p1, _repeated_NoviceSpeedRewards_codec);
 				break;
 			case 90u:
 				if (FriendRewardInfo_ == null)
 				{
 					FriendRewardInfo_ = new ProFriendAidRewardInfo();
 				}
-				_1.ReadMessage(FriendRewardInfo_);
+				p1.ReadMessage(FriendRewardInfo_);
 				break;
 			}
 		}

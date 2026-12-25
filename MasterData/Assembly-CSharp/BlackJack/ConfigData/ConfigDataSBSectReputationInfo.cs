@@ -162,7 +162,7 @@ public sealed class ConfigDataSBSectReputationInfo : IMessage<ConfigDataSBSectRe
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string LevelNameStrKey
@@ -177,7 +177,7 @@ public sealed class ConfigDataSBSectReputationInfo : IMessage<ConfigDataSBSectRe
 		}
 	}
 
-	public string LevelName => ConfigDataUtils._0024MGb(LevelNameStrKey);
+	public string LevelName => ConfigDataUtils._0024Shb(LevelNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescStrKey
@@ -192,48 +192,48 @@ public sealed class ConfigDataSBSectReputationInfo : IMessage<ConfigDataSBSectRe
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024Shb(UnlockDescStrKey);
 
-	public static ConfigDataSBSectReputationSeasonInfo GetSBSectReputationSeasonInfo(int _1)
+	public static ConfigDataSBSectReputationSeasonInfo GetSBSectReputationSeasonInfo(int p1)
 	{
-		if (!ReputationSeasonId2SeasonInfoMap.TryGetValue(_1, out var value))
+		if (!ReputationSeasonId2SeasonInfoMap.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public static int GetSBSectReputationLevelReward(int _1, int _1)
+	public static int GetSBSectReputationLevelReward(int p1, int p2)
 	{
-		ConfigDataSBSectReputationSeasonInfo sBSectReputationSeasonInfo = GetSBSectReputationSeasonInfo(_1);
+		ConfigDataSBSectReputationSeasonInfo sBSectReputationSeasonInfo = GetSBSectReputationSeasonInfo(p1);
 		if (sBSectReputationSeasonInfo == null)
 		{
 			return 0;
 		}
-		if (_1 >= sBSectReputationSeasonInfo.MaxLevelReputationInfo.Level)
+		if (p2 >= sBSectReputationSeasonInfo.MaxLevelReputationInfo.Level)
 		{
 			return sBSectReputationSeasonInfo.MaxLevelReputationInfo.Reward;
 		}
-		if (sBSectReputationSeasonInfo.ReputationLevelInfoMap.TryGetValue(_1, out var value))
+		if (sBSectReputationSeasonInfo.ReputationLevelInfoMap.TryGetValue(p2, out var value))
 		{
 			return value.Reward;
 		}
 		return 0;
 	}
 
-	public static List<SBSReputationUnlockInfo> GetSBSectReputationUnlockInfos(int _1, int _1, int _1)
+	public static List<SBSReputationUnlockInfo> GetSBSectReputationUnlockInfos(int p1, int p2, int p3)
 	{
-		if (_1 <= _1)
+		if (p3 <= p2)
 		{
 			return null;
 		}
-		ConfigDataSBSectReputationSeasonInfo sBSectReputationSeasonInfo = GetSBSectReputationSeasonInfo(_1);
+		ConfigDataSBSectReputationSeasonInfo sBSectReputationSeasonInfo = GetSBSectReputationSeasonInfo(p1);
 		if (sBSectReputationSeasonInfo == null)
 		{
 			return null;
 		}
 		List<SBSReputationUnlockInfo> list = null;
-		for (int i = _1 + 1; i <= _1 && (sBSectReputationSeasonInfo.MaxLevelReputationInfo == null || i < sBSectReputationSeasonInfo.MaxLevelReputationInfo.Level); i++)
+		for (int i = p2 + 1; i <= p3 && (sBSectReputationSeasonInfo.MaxLevelReputationInfo == null || i < sBSectReputationSeasonInfo.MaxLevelReputationInfo.Level); i++)
 		{
 			if (sBSectReputationSeasonInfo.ReputationLevelInfoMap.TryGetValue(i, out var value) && value.UnlockFunction.Count > 0)
 			{
@@ -253,20 +253,20 @@ public sealed class ConfigDataSBSectReputationInfo : IMessage<ConfigDataSBSectRe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSBSectReputationInfo(ConfigDataSBSectReputationInfo _1)
+	public ConfigDataSBSectReputationInfo(ConfigDataSBSectReputationInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SeasonId_ = _1.SeasonId_;
-		Level_ = _1.Level_;
-		Exp_ = _1.Exp_;
-		Reward_ = _1.Reward_;
-		UnlockFunction_ = _1.UnlockFunction_.Clone();
-		Quality_ = _1.Quality_;
-		NameStrKey_ = _1.NameStrKey_;
-		LevelNameStrKey_ = _1.LevelNameStrKey_;
-		UnlockDescStrKey_ = _1.UnlockDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SeasonId_ = p1.SeasonId_;
+		Level_ = p1.Level_;
+		Exp_ = p1.Exp_;
+		Reward_ = p1.Reward_;
+		UnlockFunction_ = p1.UnlockFunction_.Clone();
+		Quality_ = p1.Quality_;
+		NameStrKey_ = p1.NameStrKey_;
+		LevelNameStrKey_ = p1.LevelNameStrKey_;
+		UnlockDescStrKey_ = p1.UnlockDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -276,63 +276,63 @@ public sealed class ConfigDataSBSectReputationInfo : IMessage<ConfigDataSBSectRe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSBSectReputationInfo);
+		return Equals(p1 as ConfigDataSBSectReputationInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSBSectReputationInfo _1)
+	public bool Equals(ConfigDataSBSectReputationInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Exp != _1.Exp)
+		if (Exp != p1.Exp)
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (!UnlockFunction_.Equals(_1.UnlockFunction_))
+		if (!UnlockFunction_.Equals(p1.UnlockFunction_))
 		{
 			return false;
 		}
-		if (Quality != _1.Quality)
+		if (Quality != p1.Quality)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (LevelNameStrKey != _1.LevelNameStrKey)
+		if (LevelNameStrKey != p1.LevelNameStrKey)
 		{
 			return false;
 		}
-		if (UnlockDescStrKey != _1.UnlockDescStrKey)
+		if (UnlockDescStrKey != p1.UnlockDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -390,57 +390,57 @@ public sealed class ConfigDataSBSectReputationInfo : IMessage<ConfigDataSBSectRe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SeasonId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (Exp != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Exp);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Exp);
 		}
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Reward);
 		}
-		UnlockFunction_.WriteTo(_1, _repeated_UnlockFunction_codec);
+		UnlockFunction_.WriteTo(p1, _repeated_UnlockFunction_codec);
 		if (Quality.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(Quality);
+			p1.WriteRawTag(66);
+			p1.WriteString(Quality);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (LevelNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(LevelNameStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(LevelNameStrKey);
 		}
 		if (UnlockDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(UnlockDescStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(UnlockDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -493,36 +493,36 @@ public sealed class ConfigDataSBSectReputationInfo : IMessage<ConfigDataSBSectRe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSBSectReputationInfo _1)
+	public void MergeFrom(ConfigDataSBSectReputationInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SeasonId != 0)
+		if (p1.SeasonId != 0)
 		{
-			SeasonId = _1.SeasonId;
+			SeasonId = p1.SeasonId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.Exp != 0)
+		if (p1.Exp != 0)
 		{
-			Exp = _1.Exp;
+			Exp = p1.Exp;
 		}
-		if (_1.Reward != 0)
+		if (p1.Reward != 0)
 		{
-			Reward = _1.Reward;
+			Reward = p1.Reward;
 		}
 		if (UnlockFunction_ == CommonFields.DefaultSBSReputationUnlockInfos)
 		{
 			UnlockFunction_ = CommonFields.TempSBSReputationUnlockInfos;
-			UnlockFunction_.Add(_1.UnlockFunction_);
+			UnlockFunction_.Add(p1.UnlockFunction_);
 			if (UnlockFunction_.Count != 0)
 			{
 				CommonFields.TempSBSReputationUnlockInfos = new RepeatedField<SBSReputationUnlockInfo>();
@@ -534,58 +534,58 @@ public sealed class ConfigDataSBSectReputationInfo : IMessage<ConfigDataSBSectRe
 		}
 		else
 		{
-			UnlockFunction_.Add(_1.UnlockFunction_);
+			UnlockFunction_.Add(p1.UnlockFunction_);
 		}
-		if (_1.Quality.Length != 0)
+		if (p1.Quality.Length != 0)
 		{
-			Quality = _1.Quality;
+			Quality = p1.Quality;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.LevelNameStrKey.Length != 0)
+		if (p1.LevelNameStrKey.Length != 0)
 		{
-			LevelNameStrKey = _1.LevelNameStrKey;
+			LevelNameStrKey = p1.LevelNameStrKey;
 		}
-		if (_1.UnlockDescStrKey.Length != 0)
+		if (p1.UnlockDescStrKey.Length != 0)
 		{
-			UnlockDescStrKey = _1.UnlockDescStrKey;
+			UnlockDescStrKey = p1.UnlockDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				Exp = _1.ReadInt32();
+				Exp = p1.ReadInt32();
 				break;
 			case 48u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 58u:
 				if (UnlockFunction_ == CommonFields.DefaultSBSReputationUnlockInfos)
 				{
 					UnlockFunction_ = CommonFields.TempSBSReputationUnlockInfos;
-					UnlockFunction_.AddEntriesFrom(_1, _repeated_UnlockFunction_codec);
+					UnlockFunction_.AddEntriesFrom(p1, _repeated_UnlockFunction_codec);
 					if (UnlockFunction_.Count != 0)
 					{
 						CommonFields.TempSBSReputationUnlockInfos = new RepeatedField<SBSReputationUnlockInfo>();
@@ -597,20 +597,20 @@ public sealed class ConfigDataSBSectReputationInfo : IMessage<ConfigDataSBSectRe
 				}
 				else
 				{
-					UnlockFunction_.AddEntriesFrom(_1, _repeated_UnlockFunction_codec);
+					UnlockFunction_.AddEntriesFrom(p1, _repeated_UnlockFunction_codec);
 				}
 				break;
 			case 66u:
-				Quality = string.Intern(_1.ReadString());
+				Quality = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				LevelNameStrKey = string.Intern(_1.ReadString());
+				LevelNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				UnlockDescStrKey = string.Intern(_1.ReadString());
+				UnlockDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

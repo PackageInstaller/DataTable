@@ -8,8 +8,8 @@ public class ActionProcessCooperateProcess : ActionProcessAttackBase
 
 	public CooperateType m_cooperateType;
 
-	public ActionProcessCooperateProcess(int _1)
-		: base(_1)
+	public ActionProcessCooperateProcess(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_CooperateAttack;
 	}

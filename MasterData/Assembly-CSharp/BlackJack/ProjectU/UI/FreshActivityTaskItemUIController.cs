@@ -48,15 +48,15 @@ public sealed class FreshActivityTaskItemUIController : UIControllerBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 
-	public void ShowProcessingTask(int _1, Func<MissionCompleteCondInfo, bool> _1)
+	public void ShowProcessingTask(int p1, Func<MissionCompleteCondInfo, bool> p2)
 	{
 		m_commonUIState.SetToUIStateExtra("GoTo");
-		ongotomission = _1;
+		ongotomission = p2;
 		m_curProcessingMission = null;
-		m_curMission = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
+		m_curMission = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p1);
 		if (m_curMission != null)
 		{
-			string text = ConfigDataUtils._0024MGb(m_curMission.TitleStrKey);
+			string text = ConfigDataUtils._0024Shb(m_curMission.TitleStrKey);
 			m_txtName.text = text;
 			m_txtValue1.text = "0";
 			m_txtValue2.text = "1";
@@ -69,9 +69,9 @@ public sealed class FreshActivityTaskItemUIController : UIControllerBase
 		UpdateRewardItem();
 	}
 
-	public void ShowProcessingTask(ILBGamePlayerProcessingMissionBase _1, Func<MissionCompleteCondInfo, bool> _1)
+	public void ShowProcessingTask(ILBGamePlayerProcessingMissionBase p1, Func<MissionCompleteCondInfo, bool> p2)
 	{
-		if (_1._0024tHe())
+		if (p1._0024ije())
 		{
 			ongotomission = null;
 			m_commonUIState.SetToUIStateExtra("Get");
@@ -79,25 +79,25 @@ public sealed class FreshActivityTaskItemUIController : UIControllerBase
 		else
 		{
 			m_commonUIState.SetToUIStateExtra("GoTo");
-			ongotomission = _1;
+			ongotomission = p2;
 		}
-		m_curProcessingMission = _1;
-		m_curMission = _1._0024RHe();
+		m_curProcessingMission = p1;
+		m_curMission = p1._0024Gje();
 		if (m_curMission != null)
 		{
-			string text = ConfigDataUtils._0024MGb(m_curMission.TitleStrKey);
+			string text = ConfigDataUtils._0024Shb(m_curMission.TitleStrKey);
 			m_txtName.text = text;
-			if (_1._0024RHe().CompleteCondList.Count > 0)
+			if (p1._0024Gje().CompleteCondList.Count > 0)
 			{
-				m_txtValue1.text = _1._0024THe().ToString();
-				m_txtValue2.text = _1._0024uHe().ToString();
+				m_txtValue1.text = p1._0024Ije().ToString();
+				m_txtValue2.text = p1._0024jje().ToString();
 			}
 			else
 			{
 				m_txtValue1.text = "0";
 				m_txtValue2.text = "0";
 			}
-			m_missionConfigId = _1._0024SHe();
+			m_missionConfigId = p1._0024Hje();
 		}
 		else
 		{
@@ -107,16 +107,16 @@ public sealed class FreshActivityTaskItemUIController : UIControllerBase
 		UpdateRewardItem();
 	}
 
-	public void ShowFinishTask(int _1)
+	public void ShowFinishTask(int p1)
 	{
 		m_curProcessingMission = null;
 		m_commonUIState.SetToUIStateExtra("Got");
 		int num = Time.frameCount % 3 + 1;
 		m_uistateImgGot.SetToUIStateExtra(num.ToString());
-		m_curMission = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
+		m_curMission = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p1);
 		if (m_curMission != null)
 		{
-			string text = ConfigDataUtils._0024MGb(m_curMission.TitleStrKey);
+			string text = ConfigDataUtils._0024Shb(m_curMission.TitleStrKey);
 			m_txtName.text = text;
 		}
 		else
@@ -126,11 +126,11 @@ public sealed class FreshActivityTaskItemUIController : UIControllerBase
 		UpdateRewardItem();
 	}
 
-	public void OnMissionGetAck(ILBGamePlayerProcessingMissionBase _1)
+	public void OnMissionGetAck(ILBGamePlayerProcessingMissionBase p1)
 	{
-		if (m_curProcessingMission != null && m_curProcessingMission._0024SHe() == _1._0024SHe())
+		if (m_curProcessingMission != null && m_curProcessingMission._0024Hje() == p1._0024Hje())
 		{
-			ShowFinishTask(_1._0024SHe());
+			ShowFinishTask(p1._0024Hje());
 		}
 	}
 
@@ -149,14 +149,14 @@ public sealed class FreshActivityTaskItemUIController : UIControllerBase
 			commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
 		}
 		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(m_curMission.DropReward);
-		commonItemIconUIController.SetActiveSafely(_1: false);
+		commonItemIconUIController.SetActiveSafely(p2: false);
 		if (configDataDropGroupInfo != null)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataDropGroupInfo.ID, out var );
-			if (.Count > 0)
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataDropGroupInfo.ID, out var p);
+			if (p.Count > 0)
 			{
-				commonItemIconUIController.SetActiveSafely(_1: true);
-				commonItemIconUIController.SetItemInfo(.get_Item(0));
+				commonItemIconUIController.SetActiveSafely(p2: true);
+				commonItemIconUIController.SetItemInfo(p.get_Item(0));
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}
 		}
@@ -177,7 +177,7 @@ public sealed class FreshActivityTaskItemUIController : UIControllerBase
 		}
 		if (m_curProcessingMission != null)
 		{
-			if (m_curProcessingMission._0024RHe().CompleteCondList.Count > 0 && m_curProcessingMission._0024THe() < m_curProcessingMission._0024uHe())
+			if (m_curProcessingMission._0024Gje().CompleteCondList.Count > 0 && m_curProcessingMission._0024Ije() < m_curProcessingMission._0024jje())
 			{
 				ongotomission(m_curMission.CompleteCondList.get_Item(0));
 			}

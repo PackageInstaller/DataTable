@@ -14,8 +14,8 @@ public class GamePlayerCompCharacter : GamePlayerCompCharacterBase, IGamePlayerC
 
 	protected IGamePlayerCompUseItem m_compUseItem;
 
-	public GamePlayerCompCharacter(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompCharacter(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -29,20 +29,20 @@ public class GamePlayerCompCharacter : GamePlayerCompCharacterBase, IGamePlayerC
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		m_compBag = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
-		m_compUseItem = _0024fQB()._0024ypD<IGamePlayerCompUseItem>("UserItem");
+		m_compBag = _0024NrB()._0024aQD<IGamePlayerCompBag>("Bag");
+		m_compUseItem = _0024NrB()._0024aQD<IGamePlayerCompUseItem>("UserItem");
 		return true;
 	}
 
-	public int _0024kud(int _1)
+	public int _0024mvd(int p1)
 	{
-		CharacterInfo characterInfo = _0024omD(_1);
+		CharacterInfo characterInfo = _0024qnD(p1);
 		if (characterInfo == null)
 		{
 			return 0;
@@ -50,17 +50,17 @@ public class GamePlayerCompCharacter : GamePlayerCompCharacterBase, IGamePlayerC
 		return ConfigDataLoader.Instance.GetConfigDataCharacterLevelInfo(characterInfo.Level)?.Exp ?? 0;
 	}
 
-	public bool _0024Kud(int _1)
+	public bool _0024Mvd(int p1)
 	{
-		CharacterInfo characterInfo = _0024omD(_1);
+		CharacterInfo characterInfo = _0024qnD(p1);
 		if (characterInfo == null)
 		{
 			return false;
 		}
-		return _0024lud(_1) == characterInfo.Level;
+		return _0024nvd(p1) == characterInfo.Level;
 	}
 
-	public int _0024lud(int _1)
+	public int _0024nvd(int p1)
 	{
 		Dictionary<int, ConfigDataCharacterLevelInfo> allConfigDataCharacterLevelInfo = ConfigDataLoader.Instance.GetAllConfigDataCharacterLevelInfo();
 		int num = int.MinValue;
@@ -71,7 +71,7 @@ public class GamePlayerCompCharacter : GamePlayerCompCharacterBase, IGamePlayerC
 				num = item.Key;
 			}
 		}
-		int num2 = m_compBasicBase._0024uiD();
+		int num2 = m_compBasicBase._0024wjD();
 		if (num2 < num)
 		{
 			return num2 + 1;
@@ -79,66 +79,66 @@ public class GamePlayerCompCharacter : GamePlayerCompCharacterBase, IGamePlayerC
 		return num2;
 	}
 
-	public void _0024Lud(int _1, List<BagItem> _1)
+	public void _0024Nvd(int p1, List<BagItem> p2)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p2 == null || p2.Count == 0)
 		{
 			return;
 		}
-		_1 = BagItemHelper._0024MLB(_1);
-		foreach (BagItem item in _1)
+		p2 = BagItemHelper._0024vmB(p2);
+		foreach (BagItem item in p2)
 		{
-			m_compUseItem._0024iDD(item.m_type, item.m_itemId, item.InstanceId, item.m_count, new List<int> { _1 }, _1: false, GameFunctionType.GameFunctionType_CharacterAddExpLevelUP, string.Empty);
+			m_compUseItem._0024kED(item.m_type, item.m_itemId, item.InstanceId, item.m_count, new List<int> { p1 }, p6: false, GameFunctionType.GameFunctionType_CharacterAddExpLevelUP, string.Empty);
 		}
 	}
 
-	public bool _0024giB(int _1, CharacterEquipType _1, int _1, ref List<CommonPropertyInfo> _1, out int _1)
+	public bool _0024OIB(int p1, CharacterEquipType p2, int p3, ref List<CommonPropertyInfo> p4, out int p5)
 	{
-		_1 = 0;
+		p5 = 0;
 		return true;
 	}
 
-	protected override void _0024mud(int _1, int _1)
+	protected override void _0024ovd(int p1, int p2)
 	{
-		base._0024mud(_1, _1);
-		if (_0024fOB(_1, _1))
+		base._0024ovd(p1, p2);
+		if (_0024NpB(p1, p2))
 		{
-			int startGradeId = _0024qmD(_1)._0024HMd().Config.StartGradeId;
+			int startGradeId = _0024snD(p1)._0024JNd().Config.StartGradeId;
 			ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = ConfigDataLoader.Instance.GetConfigDataWeaponGradeInfo(startGradeId);
-			BagItem[] array = new BagItem[1]
+			BagItem[] p3 = new BagItem[1]
 			{
 				new BagItem(ItemType.ItemType_WeaponRecipe, configDataWeaponGradeInfo.NeedRecipeId, 1)
 			};
-			m_compBag._0024Ptd(array);
+			m_compBag._0024Rud(p3);
 		}
 	}
 
-	public bool _0024Mud(int _1, int _1, int _1, IEnumerable<BagItem> _1, int _1, int _1)
+	public bool _0024Ovd(int p1, int p2, int p3, IEnumerable<BagItem> p4, int p5, int p6)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
-		list.AddRange(_0024lpB(_1, (StarCrystalSlotType)_1, _1));
-		foreach (BagItem item in _1)
+		list.AddRange(_0024TPB(p1, (StarCrystalSlotType)p5, p3));
+		foreach (BagItem item in p4)
 		{
 			for (int i = 0; i < item.m_count; i++)
 			{
-				list.AddRange(_0024lpB(_1, (StarCrystalSlotType)_1, item.m_itemId));
+				list.AddRange(_0024TPB(p1, (StarCrystalSlotType)p5, item.m_itemId));
 			}
 		}
-		List<int> list2 = m_compBagBase._0024jiD(_1, (StarCrystalSlotType)_1);
-		int num = m_compBagBase._0024JiD((StarCrystalSlotType)_1);
+		List<int> list2 = m_compBagBase._0024ljD(p1, (StarCrystalSlotType)p5);
+		int num = m_compBagBase._0024LjD((StarCrystalSlotType)p5);
 		int num2 = 0;
 		foreach (ItemInfo item2 in list)
 		{
 			if (list2.Contains(item2.ItemId))
 			{
-				m_compBagBase._0024LiD(_1, (StarCrystalSlotType)_1, item2.Count, GameFunctionType.GameFunctionType_StarCrystal);
+				m_compBagBase._0024NjD(p1, (StarCrystalSlotType)p5, item2.Count, GameFunctionType.GameFunctionType_StarCrystal);
 			}
 			else
 			{
-				m_compBagBase._0024MhD(item2.ItemType, item2.ItemId, item2.Count, GameFunctionType.GameFunctionType_StarCrystal);
+				m_compBagBase._0024OiD(item2.ItemType, item2.ItemId, item2.Count, GameFunctionType.GameFunctionType_StarCrystal);
 				if (num == item2.ItemId)
 				{
-					_0024JOB(_1, (StarCrystalSlotType)_1, item2.Count);
+					_0024spB(p1, (StarCrystalSlotType)p5, item2.Count);
 				}
 			}
 			if (item2.ItemType == ItemType.ItemType_Material)
@@ -146,226 +146,226 @@ public class GamePlayerCompCharacter : GamePlayerCompCharacterBase, IGamePlayerC
 				num2 += item2.Count;
 			}
 		}
-		IStaticActor staticActor = _0024qmD(_1);
+		IStaticActor staticActor = _0024snD(p1);
 		if (staticActor == null)
 		{
-			DebugUtility._0024rdb("OnCharacterStarCrystalCondenseAck can not find char . charId：{0}", _1);
+			DebugUtility._0024WDb("OnCharacterStarCrystalCondenseAck can not find char . charId：{0}", p1);
 			return false;
 		}
-		int _2 = 0;
-		staticActor._0024xmd(_1, 0, out _2);
-		staticActor._0024wmd(_1, _1, out _2);
-		staticActor._0024zmd(num2);
+		int p7 = 0;
+		staticActor._0024znd(p5, 0, out p7);
+		staticActor._0024ynd(p2, p6, out p7);
+		staticActor._0024bNd(num2);
 		return true;
 	}
 
-	public void _0024nud(int _1, int _1, int _1)
+	public void _0024pvd(int p1, int p2, int p3)
 	{
-		_0024LpB(_1, _1, _1);
+		_0024uPB(p1, p2, p3);
 	}
 
-	public void _0024Nud(int _1, int _1, int _1, int _1, int _1, int _1, int _1)
+	public void _0024Pvd(int p1, int p2, int p3, int p4, int p5, int p6, int p7)
 	{
-		List<int> list = m_compBagBase._0024jiD(_1, (StarCrystalSlotType)_1);
-		int num = m_compBagBase._0024JiD((StarCrystalSlotType)_1);
-		foreach (ItemInfo item in _0024lpB(_1, (StarCrystalSlotType)_1, _1))
+		List<int> list = m_compBagBase._0024ljD(p1, (StarCrystalSlotType)p3);
+		int num = m_compBagBase._0024LjD((StarCrystalSlotType)p3);
+		foreach (ItemInfo item in _0024TPB(p1, (StarCrystalSlotType)p3, p4))
 		{
 			if (list.Contains(item.ItemId))
 			{
-				m_compBagBase._0024LiD(_1, (StarCrystalSlotType)_1, item.Count, GameFunctionType.GameFunctionType_StarCrystal);
+				m_compBagBase._0024NjD(p1, (StarCrystalSlotType)p3, item.Count, GameFunctionType.GameFunctionType_StarCrystal);
 				continue;
 			}
-			m_compBagBase._0024MhD(item.ItemType, item.ItemId, item.Count, GameFunctionType.GameFunctionType_StarCrystal);
+			m_compBagBase._0024OiD(item.ItemType, item.ItemId, item.Count, GameFunctionType.GameFunctionType_StarCrystal);
 			if (num == item.ItemId)
 			{
-				_0024JOB(_1, (StarCrystalSlotType)_1, item.Count);
+				_0024spB(p1, (StarCrystalSlotType)p3, item.Count);
 			}
 		}
-		IStaticActor staticActor = _0024qmD(_1);
+		IStaticActor staticActor = _0024snD(p1);
 		if (staticActor == null)
 		{
-			DebugUtility._0024rdb("OnCharacterStarCrystalCondenseAck can not find char . charId：{0}", _1);
+			DebugUtility._0024WDb("OnCharacterStarCrystalCondenseAck can not find char . charId：{0}", p1);
 			return;
 		}
-		int _2 = 0;
-		staticActor._0024xmd(_1, _1, out _2);
-		int num2 = _1;
-		if (_1 != 0)
+		int p8 = 0;
+		staticActor._0024znd(p3, p7, out p8);
+		int p9 = p5;
+		if (p6 != 0)
 		{
-			num2 = _1;
+			p9 = p6;
 		}
-		staticActor._0024wmd(_1, num2, out _2);
-		staticActor._0024zmd(1);
+		staticActor._0024ynd(p2, p9, out p8);
+		staticActor._0024bNd(1);
 	}
 
-	public void _0024oud(int _1, int _1)
+	public void _0024qvd(int p1, int p2)
 	{
-		_0024qmD(_1)?._0024mld(_1);
-		_0024eMD(_1, out var _2, out var _);
-		if (_2 != 0)
+		_0024snD(p1)?._0024omd(p2);
+		_0024gND(p2, out var p3, out var _);
+		if (p3 != 0)
 		{
-			m_compBag._0024MhD(ItemType.ItemType_Item, _2, 1, GameFunctionType.GameFunctionType_CharacterList);
+			m_compBag._0024OiD(ItemType.ItemType_Item, p3, 1, GameFunctionType.GameFunctionType_CharacterList);
 		}
 	}
 
-	public void _0024Oud(int _1, int _1, int _1)
+	public void _0024Qvd(int p1, int p2, int p3)
 	{
-		_0024OMD(_1, _1, _1);
+		_0024QND(p1, p2, p3);
 	}
 
-	public void _0024pud(int _1, int _1)
+	public void _0024rvd(int p1, int p2)
 	{
-		_0024HpB(_1, _1);
+		_0024qPB(p1, p2);
 	}
 
-	public IEnumerable<ConfigDataDivineWeaponEnhanceUnitLevelInfo> _0024Pud(int _1, DivineWeaponEnhanceGroupType _1, int _1, int _1)
+	public IEnumerable<ConfigDataDivineWeaponEnhanceUnitLevelInfo> _0024Rvd(int p1, DivineWeaponEnhanceGroupType p2, int p3, int p4)
 	{
-		IStaticActor staticActor = _0024qmD(_1);
+		IStaticActor staticActor = _0024snD(p1);
 		if (staticActor == null)
 		{
 			return Enumerable.Empty<ConfigDataDivineWeaponEnhanceUnitLevelInfo>();
 		}
-		CharacterDivineWeaponInfo characterDivineWeaponInfo = staticActor._0024yld();
-		return _0024oOB(characterDivineWeaponInfo, _1, _1, _1);
+		CharacterDivineWeaponInfo p5 = staticActor._0024aMd();
+		return _0024WpB(p5, p2, p3, p4);
 	}
 
-	public bool _0024qud(int _1, int _1, List<BagItem> _1, out int _1)
+	public bool _0024svd(int p1, int p2, List<BagItem> p3, out int p4)
 	{
-		_1 = 0;
-		if (!_0024NOB(_1, _1, out _1))
+		p4 = 0;
+		if (!_0024wpB(p1, p2, out p4))
 		{
 			return false;
 		}
-		m_compBag._0024Ptd(_1);
+		m_compBag._0024Rud(p3);
 		return true;
 	}
 
-	public bool _0024Qud(int _1, List<int> _1, List<BagItem> _1, out int _1)
+	public bool _0024Svd(int p1, List<int> p2, List<BagItem> p3, out int p4)
 	{
-		_1 = 0;
-		foreach (int item in _1)
+		p4 = 0;
+		foreach (int item in p2)
 		{
-			if (!_0024NOB(_1, item, out _1))
+			if (!_0024wpB(p1, item, out p4))
 			{
 				return false;
 			}
 		}
-		m_compBag._0024Ptd(_1);
+		m_compBag._0024Rud(p3);
 		return true;
 	}
 
-	public void _0024rud(int _1, int _1, List<BagItem> _1)
+	public void _0024tvd(int p1, int p2, List<BagItem> p3)
 	{
-		m_compBag._0024Ptd(_1);
-		_0024nOB(_1, _1);
+		m_compBag._0024Rud(p3);
+		_0024VpB(p1, p2);
 	}
 
-	public void _0024Rud(int _1)
+	public void _0024Tvd(int p1)
 	{
-		IStaticActor staticActor = m_compSelfBuildSectBase._0024yde(_1);
+		IStaticActor staticActor = m_compSelfBuildSectBase._0024GEe(p1);
 		if (staticActor != null)
 		{
-			staticActor._0024bFC();
-			m_charId2Actors.set_Item(_1, staticActor);
+			staticActor._0024WgC();
+			m_charId2Actors.set_Item(p1, staticActor);
 		}
 	}
 
-	public void _0024sud(int _1)
+	public void _0024uvd(int p1)
 	{
+		int p2 = 0;
+		IStaticActor staticActor = _0024snD(p1);
+		if (staticActor != null)
+		{
+			p2 = staticActor._0024JJC();
+		}
 		int num = 0;
-		IStaticActor staticActor = _0024qmD(_1);
-		if (staticActor != null)
-		{
-			num = staticActor._0024NIC();
-		}
-		int num2 = 0;
-		ConfigDataSouShenCharacterCardInfo characterCardByCharId = ConfigDataSouShenCharacterCardInfo.GetCharacterCardByCharId(_1);
+		ConfigDataSouShenCharacterCardInfo characterCardByCharId = ConfigDataSouShenCharacterCardInfo.GetCharacterCardByCharId(p1);
 		if (characterCardByCharId != null)
 		{
 			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(characterCardByCharId.ID);
 			if (configDataSouShenCardInfo != null)
 			{
-				num2 = configDataSouShenCardInfo.InitCost;
+				num = configDataSouShenCardInfo.InitCost;
 			}
 		}
-		int num3 = 0;
-		foreach (int item in staticActor._0024khC())
+		int num2 = 0;
+		foreach (int item in staticActor._0024giC())
 		{
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(item);
 			if (configDataSkillInfo != null)
 			{
-				num3 += configDataSkillInfo.SkillPointsCost;
+				num2 += configDataSkillInfo.SkillPointsCost;
 			}
 		}
-		foreach (int item2 in staticActor._0024NhC())
+		foreach (int item2 in staticActor._0024JiC())
 		{
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(item2);
 			if (configDataPassiveSkillInfo != null)
 			{
-				num3 += configDataPassiveSkillInfo.SkillPointsCost;
+				num2 += configDataPassiveSkillInfo.SkillPointsCost;
 			}
 		}
-		num2 += num3 * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost;
-		staticActor = SouShenCharacterHelper._0024YjB(_1, num, num2);
-		staticActor._0024bFC();
-		m_charId2Actors.set_Item(_1, staticActor);
+		num += num2 * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost;
+		staticActor = SouShenCharacterHelper._0024hkB(p1, p2, num);
+		staticActor._0024WgC();
+		m_charId2Actors.set_Item(p1, staticActor);
 	}
 
-	public void _0024Sud(IStaticActor _1)
+	public void _0024Uvd(IStaticActor p1)
 	{
-		m_charId2Actors.set_Item(_1._0024MIC(), _1);
+		m_charId2Actors.set_Item(p1._0024IJC(), p1);
 	}
 
-	public void _0024tud(int _1, bool _1, int _1, int _1, out int _1)
+	public void _0024vvd(int p1, bool p2, int p3, int p4, out int p5)
 	{
-		_0024FpB(_1, _1, _1, _1, out _1);
+		_0024oPB(p1, p2, p3, p4, out p5);
 	}
 
-	public bool _0024Tud(int _1, int _1)
+	public bool _0024Vvd(int p1, int p2)
 	{
-		ConfigDataCharacterKillEffectInfo configDataCharacterKillEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterKillEffectInfo(_1);
+		ConfigDataCharacterKillEffectInfo configDataCharacterKillEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterKillEffectInfo(p2);
 		if (configDataCharacterKillEffectInfo == null)
 		{
-			DebugUtility._0024rdb("ConfigDataCharacterKillEffectInfo ID: {0} is null!", _1);
+			DebugUtility._0024WDb("ConfigDataCharacterKillEffectInfo ID: {0} is null!", p2);
 			return false;
 		}
-		if (configDataCharacterKillEffectInfo.KillEffectType == KillEffectType.KillEffectType_Privilege && !configDataCharacterKillEffectInfo.OwnerCharIdList.Contains(_1))
+		if (configDataCharacterKillEffectInfo.KillEffectType == KillEffectType.KillEffectType_Privilege && !configDataCharacterKillEffectInfo.OwnerCharIdList.Contains(p1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024uud(int _1)
+	public bool _0024wvd(int p1)
 	{
-		return _0024onD(_1) != null;
+		return _0024qoD(p1) != null;
 	}
 
-	public int _0024Uud(int _1)
+	public int _0024Wvd(int p1)
 	{
-		if (!m_killEffectId2CharIdSet.ContainsKey(_1))
+		if (!m_killEffectId2CharIdSet.ContainsKey(p1))
 		{
 			return 0;
 		}
-		return m_killEffectId2CharIdSet.get_Item(_1).FirstOrDefault();
+		return m_killEffectId2CharIdSet.get_Item(p1).FirstOrDefault();
 	}
 
-	public HashSet<int> _0024vud(int _1)
+	public HashSet<int> _0024xvd(int p1)
 	{
-		if (!m_killEffectId2CharIdSet.ContainsKey(_1))
+		if (!m_killEffectId2CharIdSet.ContainsKey(p1))
 		{
 			return null;
 		}
-		return m_killEffectId2CharIdSet.get_Item(_1);
+		return m_killEffectId2CharIdSet.get_Item(p1);
 	}
 
-	public void _0024Vud(int _1, List<BagItem> _1)
+	public void _0024Xvd(int p1, List<BagItem> p2)
 	{
-		IStaticActor staticActor = _0024qmD(_1);
+		IStaticActor staticActor = _0024snD(p1);
 		if (staticActor != null)
 		{
-			staticActor._0024mKd(-staticActor._0024LKd(), GameFunctionType.GameFunctionType_RecycleCharacterFootprint, _1.ToString());
-			m_compBag._0024Ptd(_1);
+			staticActor._0024oLd(-staticActor._0024NLd(), GameFunctionType.GameFunctionType_RecycleCharacterFootprint, p1.ToString());
+			m_compBag._0024Rud(p2);
 		}
 	}
 }

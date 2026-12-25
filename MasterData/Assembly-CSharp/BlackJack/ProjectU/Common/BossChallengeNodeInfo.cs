@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class BossChallengeNodeInfo
 {
 	[CompilerGenerated]
-	private int _0024QaA;
+	private int _0024IAA;
 
 	[CompilerGenerated]
-	private int _0024raA;
+	private int _0024jAA;
 
 	public HashSet<int> UsedCharIds = new HashSet<int>();
 
@@ -18,12 +18,12 @@ public class BossChallengeNodeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QaA;
+			return _0024IAA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024QaA = value;
+			_0024IAA = value;
 		}
 	}
 
@@ -32,26 +32,26 @@ public class BossChallengeNodeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024raA;
+			return _0024jAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024raA = value;
+			_0024jAA = value;
 		}
 	}
 
-	public BossChallengeNodeInfo(int _1, int _1, IEnumerable<int> _1)
+	public BossChallengeNodeInfo(int p1, int p2, IEnumerable<int> p3)
 	{
-		NodeId = _1;
-		NodeScore = _1;
-		foreach (int item in _1)
+		NodeId = p1;
+		NodeScore = p2;
+		foreach (int item in p3)
 		{
 			UsedCharIds.Add(item);
 		}
 	}
 
-	public void _0024Jfb()
+	public void _0024PFb()
 	{
 		NodeScore = 0;
 		UsedCharIds.Clear();

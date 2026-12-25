@@ -86,7 +86,7 @@ public class BattleResultRewardUIController : BattleResultProcessUIController
 		if (m_canClick)
 		{
 			m_canClick = false;
-			m_continueBtn.SetActiveSafely(_1: false);
+			m_continueBtn.SetActiveSafely(p2: false);
 			PlayClose(() =>
 			{
 				Debug.Log("[ResultReward]End");
@@ -95,35 +95,35 @@ public class BattleResultRewardUIController : BattleResultProcessUIController
 		}
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		BattleResultRewardItemUIController battleResultRewardItemUIController = GameObjectUtility.AddControllerToGameObject<BattleResultRewardItemUIController>(_1.obj);
-		_1.AddComponent(battleResultRewardItemUIController);
+		BattleResultRewardItemUIController p2 = GameObjectUtility.AddControllerToGameObject<BattleResultRewardItemUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
 	protected override void OnStartProcess()
 	{
 		gameObject.SetActive(value: true);
 		AudioPlayUtility.PlaySoundIndependently("Play_ui_combat_itemgain_01");
-		m_mainStateCtrl.SetToUIStateExtra(m_showStateName, _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra(m_showStateName, p2: false, p3: true, (bool p1) =>
 		{
 			Debug.Log("[ResultReward]OnStartProcess m_canClick = true");
 			m_canClick = true;
 		});
-		m_continueCtrl.SetActiveSafely(BattleHelper._0024LUb());
+		m_continueCtrl.SetActiveSafely(BattleHelper._0024tvb());
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
 		m_itemPool.ReleaseAll();
 		m_smallItemPool.ReleaseAll();
 		m_dotPool.ReleaseAll();
 		m_rewardCtrlList.Clear();
-		if (_1.dailyRewardList.Count > 0)
+		if (p1.dailyRewardList.Count > 0)
 		{
 			m_showStateName = "ShowDaily";
 		}
-		else if (_1.isWinBefore)
+		else if (p1.isWinBefore)
 		{
 			m_showStateName = "ShowNormal";
 		}
@@ -132,27 +132,27 @@ public class BattleResultRewardUIController : BattleResultProcessUIController
 			m_showStateName = "ShowFirst";
 		}
 		int num = 0;
-		num += _1.normalRewardList.Count;
-		num += _1.dailyRewardList.Count;
-		num += _1.teamRewardList.Count;
-		num += _1.achieveRewardList.Count;
-		num += _1.buddhaHighRewardList.Count;
-		num += _1.treasureRewardList.Count;
-		num += _1.newbeeRewardList.Count;
-		m_canStart = num > 0 && _1.needShowReward;
+		num += p1.normalRewardList.Count;
+		num += p1.dailyRewardList.Count;
+		num += p1.teamRewardList.Count;
+		num += p1.achieveRewardList.Count;
+		num += p1.buddhaHighRewardList.Count;
+		num += p1.treasureRewardList.Count;
+		num += p1.newbeeRewardList.Count;
+		m_canStart = num > 0 && p1.needShowReward;
 		if (m_canStart)
 		{
-			GetPoolSizeStateName(num, out var _2, out var _3, out var _4, out var _5);
-			m_gridStateCtrl.SetToUIStateExtra(_5);
-			int num2 = _3 * (_4 + 1);
-			int _6 = 0;
-			AddItemList(_1.normalRewardList, _2, RewardItemWithTagUIController.ERewardState.None, _4, ref _6);
-			AddItemList(_1.dailyRewardList, _2, RewardItemWithTagUIController.ERewardState.None, _4, ref _6);
-			AddItemList(_1.teamRewardList, _2, RewardItemWithTagUIController.ERewardState.Team, _4, ref _6);
-			AddItemList(_1.buddhaHighRewardList, _2, RewardItemWithTagUIController.ERewardState.BuddhaHigh, _4, ref _6);
-			AddItemList(_1.achieveRewardList, _2, RewardItemWithTagUIController.ERewardState.Achieve, _4, ref _6);
-			AddItemList(_1.treasureRewardList, _2, RewardItemWithTagUIController.ERewardState.Treasure, _4, ref _6);
-			AddItemList(_1.newbeeRewardList, _2, RewardItemWithTagUIController.ERewardState.Newbee, _4, ref _6);
+			GetPoolSizeStateName(num, out var p2, out var p3, out var p4, out var p5);
+			m_gridStateCtrl.SetToUIStateExtra(p5);
+			int num2 = p3 * (p4 + 1);
+			int p6 = 0;
+			AddItemList(p1.normalRewardList, p2, RewardItemWithTagUIController.ERewardState.None, p4, ref p6);
+			AddItemList(p1.dailyRewardList, p2, RewardItemWithTagUIController.ERewardState.None, p4, ref p6);
+			AddItemList(p1.teamRewardList, p2, RewardItemWithTagUIController.ERewardState.Team, p4, ref p6);
+			AddItemList(p1.buddhaHighRewardList, p2, RewardItemWithTagUIController.ERewardState.BuddhaHigh, p4, ref p6);
+			AddItemList(p1.achieveRewardList, p2, RewardItemWithTagUIController.ERewardState.Achieve, p4, ref p6);
+			AddItemList(p1.treasureRewardList, p2, RewardItemWithTagUIController.ERewardState.Treasure, p4, ref p6);
+			AddItemList(p1.newbeeRewardList, p2, RewardItemWithTagUIController.ERewardState.Newbee, p4, ref p6);
 			for (int i = 0; i < num2; i++)
 			{
 				m_dotPool.Fetch();
@@ -160,14 +160,14 @@ public class BattleResultRewardUIController : BattleResultProcessUIController
 		}
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
 		CommonUITask.Instance.HideItemDescView();
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -178,39 +178,39 @@ public class BattleResultRewardUIController : BattleResultProcessUIController
 		m_continueCtrl.ResetState();
 	}
 
-	private void AddItemList(List<BagItem> _1, GameObjectPool _1, RewardItemWithTagUIController.ERewardState _1, int _1, ref int _1)
+	private void AddItemList(List<BagItem> p1, GameObjectPool p2, RewardItemWithTagUIController.ERewardState p3, int p4, ref int p5)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			BattleResultRewardItemUIController battleResultRewardItemUIController = _1.FetchComponent<BattleResultRewardItemUIController>();
-			battleResultRewardItemUIController.SetItem(_1.get_Item(i));
-			battleResultRewardItemUIController.SetRewardState(_1);
-			battleResultRewardItemUIController.ShowListUpState(IsUpOnShowItem(_1, _1));
+			BattleResultRewardItemUIController battleResultRewardItemUIController = p2.FetchComponent<BattleResultRewardItemUIController>();
+			battleResultRewardItemUIController.SetItem(p1.get_Item(i));
+			battleResultRewardItemUIController.SetRewardState(p3);
+			battleResultRewardItemUIController.ShowListUpState(IsUpOnShowItem(p4, p5));
 			m_rewardCtrlList.Add(battleResultRewardItemUIController);
-			_1++;
+			p5++;
 		}
 	}
 
-	private void GetPoolSizeStateName(int _1, out GameObjectPool _1, out int _1, out int _1, out string _1)
+	private void GetPoolSizeStateName(int p1, out GameObjectPool p2, out int p3, out int p4, out string p5)
 	{
-		if (_1 <= 5)
+		if (p1 <= 5)
 		{
-			_1 = m_smallItemPool;
-			_1 = 5;
-			_1 = 1;
-			_1 = "Small";
+			p2 = m_smallItemPool;
+			p4 = 5;
+			p3 = 1;
+			p5 = "Small";
 		}
 		else
 		{
-			_1 = m_itemPool;
-			_1 = m_gridComponent.constraintCount;
-			_1 = Mathf.Max(Mathf.CeilToInt((float)_1 / (float)_1), 2);
-			_1 = "Normal";
+			p2 = m_itemPool;
+			p4 = m_gridComponent.constraintCount;
+			p3 = Mathf.Max(Mathf.CeilToInt((float)p1 / (float)p4), 2);
+			p5 = "Normal";
 		}
 	}
 
-	private bool IsUpOnShowItem(int _1, int _1)
+	private bool IsUpOnShowItem(int p1, int p2)
 	{
-		return _1 % _1 % 2 == 0;
+		return p2 % p1 % 2 == 0;
 	}
 }

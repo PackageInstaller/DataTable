@@ -48,9 +48,9 @@ public class CommonActivityAchievementUIController : UIControllerBase
 
 	public event Action<int> EventOnGetRewardButtonClick;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -58,7 +58,7 @@ public class CommonActivityAchievementUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObject gameObject = UnityEngine.Object.Instantiate(m_missionItemPrefab);
 		gameObject.transform.SetParent(m_missionItemRoot.transform, worldPositionStays: false);
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(gameObject);
 		GameObjectUtility.AddControllerToGameObject<CommonActivityAchievementItemUIController>(gameObject);
 		m_easyObjectPool.GetPoolInfoByName("AchievementItem").prefab = gameObject;
@@ -66,31 +66,31 @@ public class CommonActivityAchievementUIController : UIControllerBase
 		m_easyObjectPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("AchievementItem" != _1))
+		if (!("AchievementItem" != p1))
 		{
-			CommonActivityAchievementItemUIController component = _1.GetComponent<CommonActivityAchievementItemUIController>();
-			component.Init(_1: false);
+			CommonActivityAchievementItemUIController component = p2.GetComponent<CommonActivityAchievementItemUIController>();
+			component.Init(p1: false);
 			component.RegisterItemGetRewardEvent(OnGetRewardButtonClick);
 			component.RegisterItemNeedFillEvent(OnMissionItemFill);
 		}
 	}
 
-	public void UpdateInfo(List<ILBGamePlayerProcessingMissionBase> _1, List<ConfigDataMissionInfo> _1, bool _1 = false)
+	public void UpdateInfo(List<ILBGamePlayerProcessingMissionBase> p1, List<ConfigDataMissionInfo> p2, bool p3 = false)
 	{
-		m_processingMissionList = _1;
-		m_completedMissionList = _1;
+		m_processingMissionList = p1;
+		m_completedMissionList = p2;
 		bool flag = false;
-		foreach (ILBGamePlayerProcessingMissionBase item in _1)
+		foreach (ILBGamePlayerProcessingMissionBase item in p1)
 		{
-			if (item._0024tHe())
+			if (item._0024ije())
 			{
 				flag = true;
 				break;
 			}
 		}
-		m_getAllButton.SetActiveSafely(flag & _1);
+		m_getAllButton.SetActiveSafely(flag & p3);
 		UpdateTab();
 		UpdateMissionList();
 	}
@@ -105,14 +105,14 @@ public class CommonActivityAchievementUIController : UIControllerBase
 		m_scrollRect.RefillCells();
 	}
 
-	public void SetTitle(string _1)
+	public void SetTitle(string p1)
 	{
-		m_txtTitle.GetComponent<Text>().SetTextSafely(_1);
+		m_txtTitle.GetComponent<Text>().SetTextSafely(p1);
 	}
 
-	private void OnMissionItemFill(UIControllerBase _1)
+	private void OnMissionItemFill(UIControllerBase p1)
 	{
-		CommonActivityAchievementItemUIController commonActivityAchievementItemUIController = _1 as CommonActivityAchievementItemUIController;
+		CommonActivityAchievementItemUIController commonActivityAchievementItemUIController = p1 as CommonActivityAchievementItemUIController;
 		if (commonActivityAchievementItemUIController != null)
 		{
 			int index = commonActivityAchievementItemUIController.GetIndex();
@@ -128,11 +128,11 @@ public class CommonActivityAchievementUIController : UIControllerBase
 		}
 	}
 
-	private void OnGetRewardButtonClick(int _1)
+	private void OnGetRewardButtonClick(int p1)
 	{
 		if (EventOnGetRewardButtonClick != null)
 		{
-			EventOnGetRewardButtonClick(_1);
+			EventOnGetRewardButtonClick(p1);
 		}
 	}
 }

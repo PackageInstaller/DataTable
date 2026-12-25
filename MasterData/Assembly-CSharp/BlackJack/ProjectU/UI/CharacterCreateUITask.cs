@@ -13,7 +13,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CharacterCreateUITask(string _1) : UITask(typeof(CharacterCreateUITask).Name)
+public sealed class CharacterCreateUITask(string p1) : UITask(typeof(CharacterCreateUITask).Name)
 {
 	private CharacterCreateUIController m_mainCtrl;
 
@@ -46,8 +46,8 @@ public sealed class CharacterCreateUITask(string _1) : UITask(typeof(CharacterCr
 
 	public static CharacterCreateUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CharacterCreateUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom) is CharacterCreateUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(CharacterCreateUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p) is CharacterCreateUITask result))
 		{
 			Debug.LogError("start CharacterCreateUITask error! ");
 			return null;
@@ -55,10 +55,10 @@ public sealed class CharacterCreateUITask(string _1) : UITask(typeof(CharacterCr
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		UnityEngine.Random.InitState((int)(DateTime.Now.Ticks - new DateTime(1970, 1, 1).Ticks));
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -100,25 +100,25 @@ public sealed class CharacterCreateUITask(string _1) : UITask(typeof(CharacterCr
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: true));
 		}
 	}
 
-	private void OnRandomNameCb(UIControllerBase _1)
+	private void OnRandomNameCb(UIControllerBase p1)
 	{
 		AudioPlayUtility.PlaySoundIndependently("Play_ui_Generic_chouqian_click");
-		CharacterCreateUIController obj = _1 as CharacterCreateUIController;
+		CharacterCreateUIController obj = p1 as CharacterCreateUIController;
 		RandNameHelper randNameHelper = new RandNameHelper();
 		obj.m_inputName.text = randNameHelper._0024sf();
 	}
 
-	private void OnConfirmButtonCb(UIControllerBase _1)
+	private void OnConfirmButtonCb(UIControllerBase p1)
 	{
 		if (!IsUIInputEnable)
 		{
 			return;
 		}
-		CharacterCreateUIController characterCreateUIController = _1 as CharacterCreateUIController;
+		CharacterCreateUIController characterCreateUIController = p1 as CharacterCreateUIController;
 		string text = characterCreateUIController.m_inputName.text;
 		if (string.IsNullOrEmpty(text))
 		{
@@ -130,7 +130,7 @@ public sealed class CharacterCreateUITask(string _1) : UITask(typeof(CharacterCr
 			return;
 		}
 		text = CommonUtility.FilterEmoji(text);
-		if (Singleton<SensitiveWordManager>.Instance._0024ldb("", text))
+		if (Singleton<SensitiveWordManager>.Instance._0024QDb("", text))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(-7);
 		}
@@ -140,11 +140,11 @@ public sealed class CharacterCreateUITask(string _1) : UITask(typeof(CharacterCr
 		}
 	}
 
-	public void StartCreateCharacterReq(string _1)
+	public void StartCreateCharacterReq(string p1)
 	{
 		Debug.Log("Press Create Character !!!");
-		EnableUIInput(_1: false);
-		CreateCharacterReqNetTask createCharacterReqNetTask = new CreateCharacterReqNetTask(_1);
+		EnableUIInput(p1: false);
+		CreateCharacterReqNetTask createCharacterReqNetTask = new CreateCharacterReqNetTask(p1);
 		createCharacterReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is CreateCharacterReqNetTask createCharacterReqNetTask2)
@@ -159,7 +159,7 @@ public sealed class CharacterCreateUITask(string _1) : UITask(typeof(CharacterCr
 					{
 						Debug.LogError("---显示创建失败---" + createCharacterReqNetTask2.Result);
 					}
-					EnableUIInput(_1: true);
+					EnableUIInput(p1: true);
 					CommonUtility.ShowErrorCodeStringInfo(createCharacterReqNetTask2.Result);
 				}
 			}
@@ -170,9 +170,9 @@ public sealed class CharacterCreateUITask(string _1) : UITask(typeof(CharacterCr
 	private void StartPlayerInfoInitReq()
 	{
 		PlayerInfoInitReqNetTask playerInfoInitReqNetTask = new PlayerInfoInitReqNetTask();
-		playerInfoInitReqNetTask.EventOnStop += (Task task) =>
+		playerInfoInitReqNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is PlayerInfoInitReqNetTask { ReqResultState: PlayerInfoInitReqNetTask.ResultState.InitEnd })
+			if (p1 is PlayerInfoInitReqNetTask { ReqResultState: PlayerInfoInitReqNetTask.ResultState.InitEnd })
 			{
 				if (Singleton<SDKProxy>.Instance.IsInit)
 				{
@@ -186,7 +186,7 @@ public sealed class CharacterCreateUITask(string _1) : UITask(typeof(CharacterCr
 			}
 			else
 			{
-				EnableUIInput(_1: true);
+				EnableUIInput(p1: true);
 			}
 		};
 		playerInfoInitReqNetTask.Start();
@@ -200,7 +200,7 @@ public sealed class CharacterCreateUITask(string _1) : UITask(typeof(CharacterCr
 		Singleton<RedPointListener>.CreateInstance();
 		GuideUITask.StartTask(null);
 		Stop();
-		PlayerPrefs.SetInt($"NeedPlayOpening_{(PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024ojD()}", 1);
+		PlayerPrefs.SetInt($"NeedPlayOpening_{(PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024qkD()}", 1);
 		PlayerPrefs.Save();
 		Singleton<OpenSceneCreator>.Instance.EnterOpenScene(20100100);
 	}

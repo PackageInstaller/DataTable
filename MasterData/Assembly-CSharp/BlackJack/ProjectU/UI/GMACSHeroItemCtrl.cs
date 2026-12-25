@@ -35,12 +35,12 @@ public class GMACSHeroItemCtrl : ScrollItemBaseUIController
 		m_deleteButton.onClick.AddListener(OnDeleteClick);
 	}
 
-	public void UpdateInfo(GMAutoCaskSkillInfo _1)
+	public void UpdateInfo(GMAutoCaskSkillInfo p1)
 	{
-		m_id = _1.id;
-		m_isSelected = _1.state;
+		m_id = p1.id;
+		m_isSelected = p1.state;
 		m_idTxt.text = m_id.ToString();
-		m_nameTxt.text = _1.name;
+		m_nameTxt.text = p1.name;
 		UpdateSelectState();
 	}
 

@@ -5,9 +5,9 @@ namespace ProjectU.LogicComp.DC.Client;
 
 public interface IRandomStoresDataContainer : IRandomStoresDataContainerBase
 {
-	void OnRandomStoreGet(RandomStore _1);
+	void OnRandomStoreGet(RandomStore p1);
 
-	void OnRandomStoreRefresh(RandomStore _1);
+	void OnRandomStoreRefresh(RandomStore p1);
 
-	void OnBuyItemFromRandomStore(int _1, int _1);
+	void OnBuyItemFromRandomStore(int p1, int p2);
 }

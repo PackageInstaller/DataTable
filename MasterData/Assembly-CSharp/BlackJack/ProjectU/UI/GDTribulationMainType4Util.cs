@@ -7,9 +7,9 @@ namespace BlackJack.ProjectU.UI;
 
 public static class GDTribulationMainType4Util
 {
-	public static GDTribulationMainType4SceneType GetOpenSceneType(int _1)
+	public static GDTribulationMainType4SceneType GetOpenSceneType(int p1)
 	{
-		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(_1);
+		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(p1);
 		if (configDataGDTribulationLevelInfo != null)
 		{
 			return GetSceneType(configDataGDTribulationLevelInfo);
@@ -17,40 +17,40 @@ public static class GDTribulationMainType4Util
 		return GDTribulationMainType4SceneType.QianShan;
 	}
 
-	public static GDTribulationMainType4SceneType GetDefaultOpenGroundSceneType(int _1)
+	public static GDTribulationMainType4SceneType GetDefaultOpenGroundSceneType(int p1)
 	{
-		GetProgressLevelIds(_1, out var _2, out var _3);
-		if (TryGetGroundSceneType(_1, _3, _1: true, out var _4))
+		GetProgressLevelIds(p1, out var p2, out var p3);
+		if (TryGetGroundSceneType(p1, p3, p3: true, out var p4))
 		{
-			return _4;
+			return p4;
 		}
-		if (TryGetGroundSceneType(_1, _2, _1: false, out var _5))
+		if (TryGetGroundSceneType(p1, p2, p3: false, out var p5))
 		{
-			return _5;
+			return p5;
 		}
-		if (!IsHouShanUnlocked(_1))
+		if (!IsHouShanUnlocked(p1))
 		{
 			return GDTribulationMainType4SceneType.QianShan;
 		}
 		return GDTribulationMainType4SceneType.HouShan;
 	}
 
-	public static IEnumerable<int> GetSceneLevelIds(int _1, GDTribulationMainType4SceneType _1)
+	public static IEnumerable<int> GetSceneLevelIds(int p1, GDTribulationMainType4SceneType p2)
 	{
-		return EnumerateGroundLevelIdsForScene(_1, _1, _1: true);
+		return EnumerateGroundLevelIdsForScene(p1, p2, p3: true);
 	}
 
-	public static int GetDefaultSelectLevelIdOfScene(int _1, GDTribulationMainType4SceneType _1)
+	public static int GetDefaultSelectLevelIdOfScene(int p1, GDTribulationMainType4SceneType p2)
 	{
 		int num = 0;
 		int num2 = 0;
-		foreach (int item in EnumerateGroundLevelIdsForScene(_1, _1, _1: false))
+		foreach (int item in EnumerateGroundLevelIdsForScene(p1, p2, p3: false))
 		{
 			if (num <= 0)
 			{
 				num = item;
 			}
-			if (GDTribulationMainUtil.IsLevelUnlock(_1, item))
+			if (GDTribulationMainUtil.IsLevelUnlock(p1, item))
 			{
 				num2 = item;
 			}
@@ -62,11 +62,11 @@ public static class GDTribulationMainType4Util
 		return num;
 	}
 
-	public static bool IsHouShanUnlocked(int _1)
+	public static bool IsHouShanUnlocked(int p1)
 	{
-		foreach (int item in EnumerateGroundLevelIdsForScene(_1, GDTribulationMainType4SceneType.HouShan, _1: false))
+		foreach (int item in EnumerateGroundLevelIdsForScene(p1, GDTribulationMainType4SceneType.HouShan, p3: false))
 		{
-			if (GDTribulationMainUtil.IsLevelUnlock(_1, item))
+			if (GDTribulationMainUtil.IsLevelUnlock(p1, item))
 			{
 				return true;
 			}
@@ -74,9 +74,9 @@ public static class GDTribulationMainType4Util
 		return false;
 	}
 
-	public static int GetFirstBossLevelId(int _1)
+	public static int GetFirstBossLevelId(int p1)
 	{
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1);
 		if (configDataGDTribulationEntryInfo == null)
 		{
 			return 0;
@@ -96,22 +96,22 @@ public static class GDTribulationMainType4Util
 		return 0;
 	}
 
-	public static bool IsBossUnlocked(int _1)
+	public static bool IsBossUnlocked(int p1)
 	{
-		int firstBossLevelId = GetFirstBossLevelId(_1);
+		int firstBossLevelId = GetFirstBossLevelId(p1);
 		if (firstBossLevelId > 0)
 		{
-			return GDTribulationMainUtil.IsLevelUnlock(_1, firstBossLevelId);
+			return GDTribulationMainUtil.IsLevelUnlock(p1, firstBossLevelId);
 		}
 		return false;
 	}
 
-	public static void GetProgressLevelIds(int _1, out int _1, out int _1)
+	public static void GetProgressLevelIds(int p1, out int p2, out int p3)
 	{
-		_1 = 0;
-		_1 = int.MaxValue;
+		p2 = 0;
+		p3 = int.MaxValue;
 		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = null;
-		foreach (int item in EnumerateGameplayLevelIds(_1))
+		foreach (int item in EnumerateGameplayLevelIds(p1))
 		{
 			ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(item);
 			if (configDataGDTribulationLevelInfo2 == null)
@@ -122,51 +122,51 @@ public static class GDTribulationMainType4Util
 			{
 				configDataGDTribulationLevelInfo = configDataGDTribulationLevelInfo2;
 			}
-			if (GDTribulationMainUtil.IsLevelPass(_1, item))
+			if (GDTribulationMainUtil.IsLevelPass(p1, item))
 			{
-				ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo3 = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(_1);
+				ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo3 = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(p2);
 				if (configDataGDTribulationLevelInfo3 == null || !IsBossSceneLevel(configDataGDTribulationLevelInfo3))
 				{
-					_1 = item;
+					p2 = item;
 				}
 			}
-			else if (_1 == int.MaxValue)
+			else if (p3 == int.MaxValue)
 			{
-				_1 = item;
+				p3 = item;
 			}
 		}
-		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo4 = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(_1);
+		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo4 = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(p2);
 		if (configDataGDTribulationLevelInfo4 != null && IsBossSceneLevel(configDataGDTribulationLevelInfo4) && configDataGDTribulationLevelInfo != null)
 		{
-			_1 = configDataGDTribulationLevelInfo.ID;
-			_1 = int.MaxValue;
+			p2 = configDataGDTribulationLevelInfo.ID;
+			p3 = int.MaxValue;
 		}
 	}
 
-	public static bool IsChallengeLevelNotCompleted(int _1)
+	public static bool IsChallengeLevelNotCompleted(int p1)
 	{
-		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(_1);
+		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(p1);
 		if (configDataGDTribulationLevelInfo == null || configDataGDTribulationLevelInfo.LevelType != GDTribulationLevelType.GDTribulationLevelType_ChallengeBattle || configDataGDTribulationLevelInfo.ChallengeBattleInfo == null || configDataGDTribulationLevelInfo.ChallengeBattleInfo.BattleSceneIDS == null || configDataGDTribulationLevelInfo.ChallengeBattleInfo.BattleSceneIDS.Count == 0)
 		{
 			return false;
 		}
-		GDTribulationLevelInfo gDTribulationLevelInfo = GDTribulationMainUtil.GetGDTribulationLevelInfo(_1);
-		int num = configDataGDTribulationLevelInfo.ChallengeBattleInfo.BattleSceneIDS.Max((GDChallengeLevelInfo gDChallengeLevelInfo) => gDChallengeLevelInfo.Diff);
+		GDTribulationLevelInfo gDTribulationLevelInfo = GDTribulationMainUtil.GetGDTribulationLevelInfo(p1);
+		int p2 = configDataGDTribulationLevelInfo.ChallengeBattleInfo.BattleSceneIDS.Max((GDChallengeLevelInfo gDChallengeLevelInfo) => gDChallengeLevelInfo.Diff);
 		if (gDTribulationLevelInfo != null)
 		{
-			return !gDTribulationLevelInfo._0024AIb(num);
+			return !gDTribulationLevelInfo._0024Gjb(p2);
 		}
 		return true;
 	}
 
-	private static IEnumerable<int> EnumerateGameplayLevelIds(int _1)
+	private static IEnumerable<int> EnumerateGameplayLevelIds(int p1)
 	{
-		return EnumerateLevelIds(_1, true, false);
+		return EnumerateLevelIds(p1, p2: true, p3: false);
 	}
 
-	private static IEnumerable<int> EnumerateGroundLevelIdsForScene(int _1, GDTribulationMainType4SceneType _1, bool _1)
+	private static IEnumerable<int> EnumerateGroundLevelIdsForScene(int p1, GDTribulationMainType4SceneType p2, bool p3)
 	{
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1);
 		if (configDataGDTribulationEntryInfo == null)
 		{
 			yield break;
@@ -174,62 +174,62 @@ public static class GDTribulationMainType4Util
 		foreach (int leveld in configDataGDTribulationEntryInfo.Levelds)
 		{
 			ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(leveld);
-			if (configDataGDTribulationLevelInfo != null && (configDataGDTribulationLevelInfo.LevelType != GDTribulationLevelType.GDTribulationLevelType_Dialog || _1) && GetSceneType(configDataGDTribulationLevelInfo) == _1)
+			if (configDataGDTribulationLevelInfo != null && (configDataGDTribulationLevelInfo.LevelType != GDTribulationLevelType.GDTribulationLevelType_Dialog || p3) && GetSceneType(configDataGDTribulationLevelInfo) == p2)
 			{
 				yield return leveld;
 			}
 		}
 	}
 
-	private static GDTribulationMainType4SceneType GetSceneType(ConfigDataGDTribulationLevelInfo _1)
+	private static GDTribulationMainType4SceneType GetSceneType(ConfigDataGDTribulationLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return GDTribulationMainType4SceneType.QianShan;
 		}
-		if (_1.MapIndex == 2)
+		if (p1.MapIndex == 2)
 		{
 			return GDTribulationMainType4SceneType.HouShan;
 		}
-		if (_1.MapIndex == 3 || _1.LevelType == GDTribulationLevelType.GDTribulationLevelType_BossBattle)
+		if (p1.MapIndex == 3 || p1.LevelType == GDTribulationLevelType.GDTribulationLevelType_BossBattle)
 		{
 			return GDTribulationMainType4SceneType.Boss;
 		}
 		return GDTribulationMainType4SceneType.QianShan;
 	}
 
-	private static bool IsBossSceneLevel(ConfigDataGDTribulationLevelInfo _1)
+	private static bool IsBossSceneLevel(ConfigDataGDTribulationLevelInfo p1)
 	{
-		return GetSceneType(_1) == GDTribulationMainType4SceneType.Boss;
+		return GetSceneType(p1) == GDTribulationMainType4SceneType.Boss;
 	}
 
-	private static bool TryGetGroundSceneType(int _1, int _1, bool _1, out GDTribulationMainType4SceneType _1)
+	private static bool TryGetGroundSceneType(int p1, int p2, bool p3, out GDTribulationMainType4SceneType p4)
 	{
-		_1 = GDTribulationMainType4SceneType.QianShan;
-		if (_1 <= 0 || _1 == int.MaxValue)
+		p4 = GDTribulationMainType4SceneType.QianShan;
+		if (p2 <= 0 || p2 == int.MaxValue)
 		{
 			return false;
 		}
-		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(_1);
+		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(p2);
 		if (configDataGDTribulationLevelInfo == null || configDataGDTribulationLevelInfo.LevelType == GDTribulationLevelType.GDTribulationLevelType_Dialog || IsBossSceneLevel(configDataGDTribulationLevelInfo))
 		{
 			return false;
 		}
-		if (_1 && !GDTribulationMainUtil.IsLevelUnlock(_1, _1))
+		if (p3 && !GDTribulationMainUtil.IsLevelUnlock(p1, p2))
 		{
 			return false;
 		}
-		_1 = GetSceneType(configDataGDTribulationLevelInfo);
-		if (_1 != GDTribulationMainType4SceneType.QianShan)
+		p4 = GetSceneType(configDataGDTribulationLevelInfo);
+		if (p4 != GDTribulationMainType4SceneType.QianShan)
 		{
-			return _1 == GDTribulationMainType4SceneType.HouShan;
+			return p4 == GDTribulationMainType4SceneType.HouShan;
 		}
 		return true;
 	}
 
-	private static IEnumerable<int> EnumerateLevelIds(int _1, bool _1, bool _1)
+	private static IEnumerable<int> EnumerateLevelIds(int p1, bool p2, bool p3)
 	{
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1);
 		if (configDataGDTribulationEntryInfo == null)
 		{
 			yield break;
@@ -237,7 +237,7 @@ public static class GDTribulationMainType4Util
 		foreach (int leveld in configDataGDTribulationEntryInfo.Levelds)
 		{
 			ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(leveld);
-			if (configDataGDTribulationLevelInfo != null && (_1 || configDataGDTribulationLevelInfo.LevelType != GDTribulationLevelType.GDTribulationLevelType_Dialog) && (_1 || !IsBossSceneLevel(configDataGDTribulationLevelInfo)))
+			if (configDataGDTribulationLevelInfo != null && (p3 || configDataGDTribulationLevelInfo.LevelType != GDTribulationLevelType.GDTribulationLevelType_Dialog) && (p2 || !IsBossSceneLevel(configDataGDTribulationLevelInfo)))
 			{
 				yield return leveld;
 			}

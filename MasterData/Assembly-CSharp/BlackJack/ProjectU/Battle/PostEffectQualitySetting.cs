@@ -26,23 +26,23 @@ public class PostEffectQualitySetting : MonoBehaviour, IQualityInterface
 		RemoveQualityChange();
 	}
 
-	public void ChangeQuality(int _1)
+	public void ChangeQuality(int p1)
 	{
 		if (!(m_postProcessLayer == null))
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case 0:
 				m_postProcessLayer.enabled = false;
-				ToggleBloom(_1: false);
+				ToggleBloom(p1: false);
 				break;
 			case 1:
 				m_postProcessLayer.enabled = true;
-				ToggleBloom(_1: true);
+				ToggleBloom(p1: true);
 				break;
 			case 2:
 				m_postProcessLayer.enabled = true;
-				ToggleBloom(_1: true);
+				ToggleBloom(p1: true);
 				break;
 			}
 		}
@@ -60,22 +60,22 @@ public class PostEffectQualitySetting : MonoBehaviour, IQualityInterface
 		return null;
 	}
 
-	private void ToggleBloom(bool _1)
+	private void ToggleBloom(bool p1)
 	{
 		Bloom bloom = FindBloomSetting();
 		if (bloom != null)
 		{
-			bloom.enabled.Override(_1);
+			bloom.enabled.Override(p1);
 		}
 	}
 
 	public void RegisterQualityChange()
 	{
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.Quality_Change, ChangeQuality);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.Quality_Change, ChangeQuality);
 	}
 
 	public void RemoveQualityChange()
 	{
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.Quality_Change, ChangeQuality);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.Quality_Change, ChangeQuality);
 	}
 }

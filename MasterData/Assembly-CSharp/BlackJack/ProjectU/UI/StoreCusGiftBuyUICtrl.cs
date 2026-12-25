@@ -70,9 +70,9 @@ public class StoreCusGiftBuyUICtrl : UIControllerBase
 			}
 			mChooseItemListCtrls[i] = GameObjectUtility.AddControllerToGameObject<CusGiftChooseCtrl>(m_goItemRoot.GetChild(i).gameObject);
 			int idx = i;
-			mChooseItemListCtrls[i].OnSelItem = (int num) =>
+			mChooseItemListCtrls[i].OnSelItem = (int p1) =>
 			{
-				OnChooseItem(idx, num);
+				OnChooseItem(idx, p1);
 			};
 		}
 		mFixItemCtrl = GameObjectUtility.AddControllerToGameObject<CusGiftChooseItemCtrl>(m_goFixItemRoot);
@@ -83,50 +83,50 @@ public class StoreCusGiftBuyUICtrl : UIControllerBase
 		mBuyCtrl.m_btn.AddClickListener(OnBuy);
 	}
 
-	private void OnChooseItem(int _1, int _1)
+	private void OnChooseItem(int p1, int p2)
 	{
-		if (_1 >= 3 || _1 < 0)
+		if (p1 >= 3 || p1 < 0)
 		{
 			return;
 		}
-		mSelIdx[_1] = _1;
+		mSelIdx[p1] = p2;
 		UpdateChooseContent();
 		ConfigDataCollectionParamInfo configDataCollectionParamInfo = ConfigDataLoader.Instance.GetConfigDataCollectionParamInfo(mCfg.ID);
-		if (configDataCollectionParamInfo != null && _1 < configDataCollectionParamInfo.AllChoices.Count && _1 < configDataCollectionParamInfo.AllChoices.get_Item(_1).Count && _1 < mChooseItemCtrls.Length)
+		if (configDataCollectionParamInfo != null && p1 < configDataCollectionParamInfo.AllChoices.Count && p2 < configDataCollectionParamInfo.AllChoices.get_Item(p1).Count && p1 < mChooseItemCtrls.Length)
 		{
-			ItemInfo itemInfo = configDataCollectionParamInfo.AllChoices.get_Item(_1).get_Item(_1);
+			ItemInfo itemInfo = configDataCollectionParamInfo.AllChoices.get_Item(p1).get_Item(p2);
 			if (itemInfo != null)
 			{
-				CommonItemIconUIController.ShowDefaultItemClickDesc(itemInfo.ItemType, itemInfo.ItemId, mChooseItemCtrls[_1].gameObject);
+				CommonItemIconUIController.ShowDefaultItemClickDesc(itemInfo.ItemType, itemInfo.ItemId, mChooseItemCtrls[p1].gameObject);
 				CommonUITask.Instance.AddPointDescComponent();
-				CommonUITask.Instance.ShowReturnBgImage(_1: true);
+				CommonUITask.Instance.ShowReturnBgImage(p1: true);
 			}
 		}
 	}
 
-	public void ShowGift(GiftWareItemData _1, int[] _1)
+	public void ShowGift(GiftWareItemData p1, int[] p2)
 	{
 		m_commonUIState.SetToUIStateExtra("Show");
-		m_txtTitle.SetTextSafely(ConfigDataUtils._0024MGb(_1.ItemCfg.NameStrKey));
-		mFixItemCtrl.ShowItem(_1.ItemCfg.Reward.get_Item(0).ItemType, _1.ItemCfg.Reward.get_Item(0).ItemId, _1.ItemCfg.Reward.get_Item(0).Count, OnItemClick);
-		mCfg = _1.ItemCfg;
+		m_txtTitle.SetTextSafely(ConfigDataUtils._0024Shb(p1.ItemCfg.NameStrKey));
+		mFixItemCtrl.ShowItem(p1.ItemCfg.Reward.get_Item(0).ItemType, p1.ItemCfg.Reward.get_Item(0).ItemId, p1.ItemCfg.Reward.get_Item(0).Count, OnItemClick);
+		mCfg = p1.ItemCfg;
 		ConfigDataCollectionParamInfo configDataCollectionParamInfo = ConfigDataLoader.Instance.GetConfigDataCollectionParamInfo(mCfg.ID);
 		for (int i = 0; i < sMaxCount; i++)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				mSelIdx[i] = _1[i];
+				mSelIdx[i] = p2[i];
 			}
 			else
 			{
 				mSelIdx[i] = -1;
 			}
-			mChooseItemListCtrls[i].SetActiveSafely(_1: false);
+			mChooseItemListCtrls[i].SetActiveSafely(p2: false);
 			if (i < configDataCollectionParamInfo.AllChoices.Count)
 			{
-				List<ItemInfo> list = configDataCollectionParamInfo.AllChoices.get_Item(i);
-				mChooseItemListCtrls[i].SetActiveSafely(_1: true);
-				mChooseItemListCtrls[i].ShowItems(list, mSelIdx[i]);
+				List<ItemInfo> p3 = configDataCollectionParamInfo.AllChoices.get_Item(i);
+				mChooseItemListCtrls[i].SetActiveSafely(p2: true);
+				mChooseItemListCtrls[i].ShowItems(p3, mSelIdx[i]);
 			}
 		}
 		UpdateChooseContent();
@@ -139,7 +139,7 @@ public class StoreCusGiftBuyUICtrl : UIControllerBase
 		for (int i = 0; i < sMaxCount; i++)
 		{
 			mChooseItemCtrls[i].ShowEmpty();
-			mChooseItemCtrls[i].SetActiveSafely(_1: false);
+			mChooseItemCtrls[i].SetActiveSafely(p2: false);
 			if (i >= configDataCollectionParamInfo.AllChoices.Count)
 			{
 				continue;
@@ -149,7 +149,7 @@ public class StoreCusGiftBuyUICtrl : UIControllerBase
 			{
 				continue;
 			}
-			mChooseItemCtrls[i].SetActiveSafely(_1: true);
+			mChooseItemCtrls[i].SetActiveSafely(p2: true);
 			if (mSelIdx[i] < 0 && list.Count > 0)
 			{
 				m_canBuy = false;
@@ -164,13 +164,13 @@ public class StoreCusGiftBuyUICtrl : UIControllerBase
 		mBuyCtrl.ShowItem(mCfg, m_canBuy);
 	}
 
-	public void OnClose(Action _1, bool _1)
+	public void OnClose(Action p1, bool p2)
 	{
-		m_commonUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_commonUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			_1();
+			p1();
 		});
-		if (_1 && OnBuyConfirm != null)
+		if (p2 && OnBuyConfirm != null)
 		{
 			OnBuyConfirm(mSelIdx, arg2: false, "");
 		}
@@ -194,14 +194,14 @@ public class StoreCusGiftBuyUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (!(null == commonItemIconUIController))
 		{
-			CommonItemIconUIController.ShowDefaultItemClickDesc(commonItemIconUIController.ItemType, commonItemIconUIController.ItemId, _1.gameObject);
+			CommonItemIconUIController.ShowDefaultItemClickDesc(commonItemIconUIController.ItemType, commonItemIconUIController.ItemId, p1.gameObject);
 			CommonUITask.Instance.AddPointDescComponent();
-			CommonUITask.Instance.ShowReturnBgImage(_1: true);
+			CommonUITask.Instance.ShowReturnBgImage(p1: true);
 		}
 	}
 

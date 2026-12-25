@@ -208,22 +208,22 @@ public sealed class ProAbyssChallengeCurRoundInfo : IMessage<ProAbyssChallengeCu
 	}
 
 	[DebuggerNonUserCode]
-	public ProAbyssChallengeCurRoundInfo(ProAbyssChallengeCurRoundInfo _1)
+	public ProAbyssChallengeCurRoundInfo(ProAbyssChallengeCurRoundInfo p1)
 		: this()
 	{
-		BaseInfo_ = ((_1.BaseInfo_ != null) ? _1.BaseInfo_.Clone() : null);
-		FirstHalfPass_ = _1.FirstHalfPass_;
-		FirstHalfRewardGet_ = _1.FirstHalfRewardGet_;
-		FirstHalfCharSimpleInfos_ = _1.FirstHalfCharSimpleInfos_.Clone();
-		FirstHalfAchievementIds_ = _1.FirstHalfAchievementIds_.Clone();
-		SecondTopDamage_ = _1.SecondTopDamage_;
-		SecondFormationCharIds_ = _1.SecondFormationCharIds_.Clone();
-		SecondCompetedInfo_ = ((_1.SecondCompetedInfo_ != null) ? _1.SecondCompetedInfo_.Clone() : null);
-		WeekSweepTimes_ = _1.WeekSweepTimes_;
-		TotalSweepTimes_ = _1.TotalSweepTimes_;
-		SweepRewardNum_ = _1.SweepRewardNum_;
-		NextWeeklyRefreshTime_ = _1.NextWeeklyRefreshTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BaseInfo_ = ((p1.BaseInfo_ != null) ? p1.BaseInfo_.Clone() : null);
+		FirstHalfPass_ = p1.FirstHalfPass_;
+		FirstHalfRewardGet_ = p1.FirstHalfRewardGet_;
+		FirstHalfCharSimpleInfos_ = p1.FirstHalfCharSimpleInfos_.Clone();
+		FirstHalfAchievementIds_ = p1.FirstHalfAchievementIds_.Clone();
+		SecondTopDamage_ = p1.SecondTopDamage_;
+		SecondFormationCharIds_ = p1.SecondFormationCharIds_.Clone();
+		SecondCompetedInfo_ = ((p1.SecondCompetedInfo_ != null) ? p1.SecondCompetedInfo_.Clone() : null);
+		WeekSweepTimes_ = p1.WeekSweepTimes_;
+		TotalSweepTimes_ = p1.TotalSweepTimes_;
+		SweepRewardNum_ = p1.SweepRewardNum_;
+		NextWeeklyRefreshTime_ = p1.NextWeeklyRefreshTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,71 +233,71 @@ public sealed class ProAbyssChallengeCurRoundInfo : IMessage<ProAbyssChallengeCu
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProAbyssChallengeCurRoundInfo);
+		return Equals(p1 as ProAbyssChallengeCurRoundInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProAbyssChallengeCurRoundInfo _1)
+	public bool Equals(ProAbyssChallengeCurRoundInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(BaseInfo, _1.BaseInfo))
+		if (!object.Equals(BaseInfo, p1.BaseInfo))
 		{
 			return false;
 		}
-		if (FirstHalfPass != _1.FirstHalfPass)
+		if (FirstHalfPass != p1.FirstHalfPass)
 		{
 			return false;
 		}
-		if (FirstHalfRewardGet != _1.FirstHalfRewardGet)
+		if (FirstHalfRewardGet != p1.FirstHalfRewardGet)
 		{
 			return false;
 		}
-		if (!FirstHalfCharSimpleInfos_.Equals(_1.FirstHalfCharSimpleInfos_))
+		if (!FirstHalfCharSimpleInfos_.Equals(p1.FirstHalfCharSimpleInfos_))
 		{
 			return false;
 		}
-		if (!FirstHalfAchievementIds_.Equals(_1.FirstHalfAchievementIds_))
+		if (!FirstHalfAchievementIds_.Equals(p1.FirstHalfAchievementIds_))
 		{
 			return false;
 		}
-		if (SecondTopDamage != _1.SecondTopDamage)
+		if (SecondTopDamage != p1.SecondTopDamage)
 		{
 			return false;
 		}
-		if (!SecondFormationCharIds_.Equals(_1.SecondFormationCharIds_))
+		if (!SecondFormationCharIds_.Equals(p1.SecondFormationCharIds_))
 		{
 			return false;
 		}
-		if (!object.Equals(SecondCompetedInfo, _1.SecondCompetedInfo))
+		if (!object.Equals(SecondCompetedInfo, p1.SecondCompetedInfo))
 		{
 			return false;
 		}
-		if (WeekSweepTimes != _1.WeekSweepTimes)
+		if (WeekSweepTimes != p1.WeekSweepTimes)
 		{
 			return false;
 		}
-		if (TotalSweepTimes != _1.TotalSweepTimes)
+		if (TotalSweepTimes != p1.TotalSweepTimes)
 		{
 			return false;
 		}
-		if (SweepRewardNum != _1.SweepRewardNum)
+		if (SweepRewardNum != p1.SweepRewardNum)
 		{
 			return false;
 		}
-		if (NextWeeklyRefreshTime != _1.NextWeeklyRefreshTime)
+		if (NextWeeklyRefreshTime != p1.NextWeeklyRefreshTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -357,59 +357,59 @@ public sealed class ProAbyssChallengeCurRoundInfo : IMessage<ProAbyssChallengeCu
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BaseInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(BaseInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(BaseInfo);
 		}
 		if (FirstHalfPass)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(FirstHalfPass);
+			p1.WriteRawTag(16);
+			p1.WriteBool(FirstHalfPass);
 		}
 		if (FirstHalfRewardGet)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(FirstHalfRewardGet);
+			p1.WriteRawTag(24);
+			p1.WriteBool(FirstHalfRewardGet);
 		}
-		FirstHalfCharSimpleInfos_.WriteTo(_1, _repeated_FirstHalfCharSimpleInfos_codec);
-		FirstHalfAchievementIds_.WriteTo(_1, _repeated_FirstHalfAchievementIds_codec);
+		FirstHalfCharSimpleInfos_.WriteTo(p1, _repeated_FirstHalfCharSimpleInfos_codec);
+		FirstHalfAchievementIds_.WriteTo(p1, _repeated_FirstHalfAchievementIds_codec);
 		if (SecondTopDamage != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SecondTopDamage);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SecondTopDamage);
 		}
-		SecondFormationCharIds_.WriteTo(_1, _repeated_SecondFormationCharIds_codec);
+		SecondFormationCharIds_.WriteTo(p1, _repeated_SecondFormationCharIds_codec);
 		if (SecondCompetedInfo_ != null)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteMessage(SecondCompetedInfo);
+			p1.WriteRawTag(66);
+			p1.WriteMessage(SecondCompetedInfo);
 		}
 		if (WeekSweepTimes != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(WeekSweepTimes);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(WeekSweepTimes);
 		}
 		if (TotalSweepTimes != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(TotalSweepTimes);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(TotalSweepTimes);
 		}
 		if (SweepRewardNum != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(SweepRewardNum);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(SweepRewardNum);
 		}
 		if (NextWeeklyRefreshTime != 0L)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt64(NextWeeklyRefreshTime);
+			p1.WriteRawTag(96);
+			p1.WriteInt64(NextWeeklyRefreshTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -464,118 +464,118 @@ public sealed class ProAbyssChallengeCurRoundInfo : IMessage<ProAbyssChallengeCu
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProAbyssChallengeCurRoundInfo _1)
+	public void MergeFrom(ProAbyssChallengeCurRoundInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BaseInfo_ != null)
+		if (p1.BaseInfo_ != null)
 		{
 			if (BaseInfo_ == null)
 			{
 				BaseInfo_ = new ProAbyssChallengeRoundGlobalInfo();
 			}
-			BaseInfo.MergeFrom(_1.BaseInfo);
+			BaseInfo.MergeFrom(p1.BaseInfo);
 		}
-		if (_1.FirstHalfPass)
+		if (p1.FirstHalfPass)
 		{
-			FirstHalfPass = _1.FirstHalfPass;
+			FirstHalfPass = p1.FirstHalfPass;
 		}
-		if (_1.FirstHalfRewardGet)
+		if (p1.FirstHalfRewardGet)
 		{
-			FirstHalfRewardGet = _1.FirstHalfRewardGet;
+			FirstHalfRewardGet = p1.FirstHalfRewardGet;
 		}
-		FirstHalfCharSimpleInfos_.Add(_1.FirstHalfCharSimpleInfos_);
-		FirstHalfAchievementIds_.Add(_1.FirstHalfAchievementIds_);
-		if (_1.SecondTopDamage != 0)
+		FirstHalfCharSimpleInfos_.Add(p1.FirstHalfCharSimpleInfos_);
+		FirstHalfAchievementIds_.Add(p1.FirstHalfAchievementIds_);
+		if (p1.SecondTopDamage != 0)
 		{
-			SecondTopDamage = _1.SecondTopDamage;
+			SecondTopDamage = p1.SecondTopDamage;
 		}
-		SecondFormationCharIds_.Add(_1.SecondFormationCharIds_);
-		if (_1.SecondCompetedInfo_ != null)
+		SecondFormationCharIds_.Add(p1.SecondFormationCharIds_);
+		if (p1.SecondCompetedInfo_ != null)
 		{
 			if (SecondCompetedInfo_ == null)
 			{
 				SecondCompetedInfo_ = new ProAbysslChallengeNewHardCompletedInfo();
 			}
-			SecondCompetedInfo.MergeFrom(_1.SecondCompetedInfo);
+			SecondCompetedInfo.MergeFrom(p1.SecondCompetedInfo);
 		}
-		if (_1.WeekSweepTimes != 0)
+		if (p1.WeekSweepTimes != 0)
 		{
-			WeekSweepTimes = _1.WeekSweepTimes;
+			WeekSweepTimes = p1.WeekSweepTimes;
 		}
-		if (_1.TotalSweepTimes != 0)
+		if (p1.TotalSweepTimes != 0)
 		{
-			TotalSweepTimes = _1.TotalSweepTimes;
+			TotalSweepTimes = p1.TotalSweepTimes;
 		}
-		if (_1.SweepRewardNum != 0)
+		if (p1.SweepRewardNum != 0)
 		{
-			SweepRewardNum = _1.SweepRewardNum;
+			SweepRewardNum = p1.SweepRewardNum;
 		}
-		if (_1.NextWeeklyRefreshTime != 0L)
+		if (p1.NextWeeklyRefreshTime != 0L)
 		{
-			NextWeeklyRefreshTime = _1.NextWeeklyRefreshTime;
+			NextWeeklyRefreshTime = p1.NextWeeklyRefreshTime;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (BaseInfo_ == null)
 				{
 					BaseInfo_ = new ProAbyssChallengeRoundGlobalInfo();
 				}
-				_1.ReadMessage(BaseInfo_);
+				p1.ReadMessage(BaseInfo_);
 				break;
 			case 16u:
-				FirstHalfPass = _1.ReadBool();
+				FirstHalfPass = p1.ReadBool();
 				break;
 			case 24u:
-				FirstHalfRewardGet = _1.ReadBool();
+				FirstHalfRewardGet = p1.ReadBool();
 				break;
 			case 34u:
-				FirstHalfCharSimpleInfos_.AddEntriesFrom(_1, _repeated_FirstHalfCharSimpleInfos_codec);
+				FirstHalfCharSimpleInfos_.AddEntriesFrom(p1, _repeated_FirstHalfCharSimpleInfos_codec);
 				break;
 			case 40u:
 			case 42u:
-				FirstHalfAchievementIds_.AddEntriesFrom(_1, _repeated_FirstHalfAchievementIds_codec);
+				FirstHalfAchievementIds_.AddEntriesFrom(p1, _repeated_FirstHalfAchievementIds_codec);
 				break;
 			case 48u:
-				SecondTopDamage = _1.ReadInt32();
+				SecondTopDamage = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
-				SecondFormationCharIds_.AddEntriesFrom(_1, _repeated_SecondFormationCharIds_codec);
+				SecondFormationCharIds_.AddEntriesFrom(p1, _repeated_SecondFormationCharIds_codec);
 				break;
 			case 66u:
 				if (SecondCompetedInfo_ == null)
 				{
 					SecondCompetedInfo_ = new ProAbysslChallengeNewHardCompletedInfo();
 				}
-				_1.ReadMessage(SecondCompetedInfo_);
+				p1.ReadMessage(SecondCompetedInfo_);
 				break;
 			case 72u:
-				WeekSweepTimes = _1.ReadInt32();
+				WeekSweepTimes = p1.ReadInt32();
 				break;
 			case 80u:
-				TotalSweepTimes = _1.ReadInt32();
+				TotalSweepTimes = p1.ReadInt32();
 				break;
 			case 88u:
-				SweepRewardNum = _1.ReadInt32();
+				SweepRewardNum = p1.ReadInt32();
 				break;
 			case 96u:
-				NextWeeklyRefreshTime = _1.ReadInt64();
+				NextWeeklyRefreshTime = p1.ReadInt64();
 				break;
 			}
 		}

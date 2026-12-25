@@ -10,10 +10,10 @@ public class FriendGroupCreateNetTask : NetWorkTaskBase
 
 	private List<string> m_userIDList;
 
-	public FriendGroupCreateNetTask(string _1, List<string> _1)
+	public FriendGroupCreateNetTask(string p1, List<string> p2)
 	{
-		m_groupNmae = _1;
-		m_userIDList = new List<string>(_1);
+		m_groupNmae = p1;
+		m_userIDList = new List<string>(p2);
 	}
 
 	protected override void RegisterNetworkEvent()

@@ -8,7 +8,7 @@ public abstract class ResourceDataSectionBase : DataSection
 {
 	protected List<MonthCard> m_monthCards = new List<MonthCard>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Resource;
 	}
@@ -18,49 +18,49 @@ public abstract class ResourceDataSectionBase : DataSection
 		m_monthCards.Clear();
 	}
 
-	public void _0024pVc(int _1, DateTime _1)
+	public void _0024kWc(int p1, DateTime p2)
 	{
-		MonthCard monthCard = _0024qVc(_1);
+		MonthCard monthCard = _0024lWc(p1);
 		if (monthCard == null)
 		{
 			monthCard = new MonthCard();
-			monthCard.CardId = _1;
+			monthCard.CardId = p1;
 			m_monthCards.Add(monthCard);
 		}
-		monthCard.ExpiredTime = _1;
+		monthCard.ExpiredTime = p2;
 		monthCard.IsSendBeforeExpireMail = false;
 		monthCard.IsSendAfterExpireMail = false;
 		m_monthCards.Sort((MonthCard monthCard2, MonthCard monthCard3) => TimeCaculate.AscendTimeCallBack(monthCard2.ExpiredTime, monthCard3.ExpiredTime));
-		_0024uGd();
+		_0024wHd();
 	}
 
-	public void _0024PVc(int _1)
+	public void _0024KWc(int p1)
 	{
-		MonthCard monthCard = _0024qVc(_1);
+		MonthCard monthCard = _0024lWc(p1);
 		if (monthCard != null)
 		{
 			monthCard.ExpiredTime = DateTime.MinValue;
 			m_monthCards.Sort((MonthCard monthCard2, MonthCard monthCard3) => TimeCaculate.AscendTimeCallBack(monthCard2.ExpiredTime, monthCard3.ExpiredTime));
-			_0024uGd();
+			_0024wHd();
 		}
 	}
 
-	public MonthCard _0024qVc(int _1)
+	public MonthCard _0024lWc(int p1)
 	{
-		return m_monthCards.Find((MonthCard monthCard) => monthCard.CardId == _1);
+		return m_monthCards.Find((MonthCard monthCard) => monthCard.CardId == p1);
 	}
 
-	public List<MonthCard> _0024QVc()
+	public List<MonthCard> _0024LWc()
 	{
 		return m_monthCards;
 	}
 
-	public IEnumerable<MonthCard> _0024rVc(DateTime _1)
+	public IEnumerable<MonthCard> _0024mWc(DateTime p1)
 	{
 		List<MonthCard> list = new List<MonthCard>();
 		foreach (MonthCard monthCard in m_monthCards)
 		{
-			if (monthCard.ExpiredTime > _1)
+			if (monthCard.ExpiredTime > p1)
 			{
 				list.Add(monthCard);
 			}

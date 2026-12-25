@@ -70,7 +70,7 @@ public sealed class ConfigDataRechargeRebatesMultiRewardsInfo : IMessage<ConfigD
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024Shb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string RewardTitlesStrKey
@@ -85,7 +85,7 @@ public sealed class ConfigDataRechargeRebatesMultiRewardsInfo : IMessage<ConfigD
 		}
 	}
 
-	public string RewardTitles => ConfigDataUtils._0024MGb(RewardTitlesStrKey);
+	public string RewardTitles => ConfigDataUtils._0024Shb(RewardTitlesStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRechargeRebatesMultiRewardsInfo()
@@ -93,14 +93,14 @@ public sealed class ConfigDataRechargeRebatesMultiRewardsInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRechargeRebatesMultiRewardsInfo(ConfigDataRechargeRebatesMultiRewardsInfo _1)
+	public ConfigDataRechargeRebatesMultiRewardsInfo(ConfigDataRechargeRebatesMultiRewardsInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MultiRewards_ = _1.MultiRewards_.Clone();
-		TitleStrKey_ = _1.TitleStrKey_;
-		RewardTitlesStrKey_ = _1.RewardTitlesStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MultiRewards_ = p1.MultiRewards_.Clone();
+		TitleStrKey_ = p1.TitleStrKey_;
+		RewardTitlesStrKey_ = p1.RewardTitlesStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -110,39 +110,39 @@ public sealed class ConfigDataRechargeRebatesMultiRewardsInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRechargeRebatesMultiRewardsInfo);
+		return Equals(p1 as ConfigDataRechargeRebatesMultiRewardsInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRechargeRebatesMultiRewardsInfo _1)
+	public bool Equals(ConfigDataRechargeRebatesMultiRewardsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!MultiRewards_.Equals(_1.MultiRewards_))
+		if (!MultiRewards_.Equals(p1.MultiRewards_))
 		{
 			return false;
 		}
-		if (TitleStrKey != _1.TitleStrKey)
+		if (TitleStrKey != p1.TitleStrKey)
 		{
 			return false;
 		}
-		if (RewardTitlesStrKey != _1.RewardTitlesStrKey)
+		if (RewardTitlesStrKey != p1.RewardTitlesStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -176,27 +176,27 @@ public sealed class ConfigDataRechargeRebatesMultiRewardsInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		MultiRewards_.WriteTo(_1, _repeated_MultiRewards_codec);
+		MultiRewards_.WriteTo(p1, _repeated_MultiRewards_codec);
 		if (TitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(TitleStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(TitleStrKey);
 		}
 		if (RewardTitlesStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(RewardTitlesStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(RewardTitlesStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -225,20 +225,20 @@ public sealed class ConfigDataRechargeRebatesMultiRewardsInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRechargeRebatesMultiRewardsInfo _1)
+	public void MergeFrom(ConfigDataRechargeRebatesMultiRewardsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (MultiRewards_ == CommonFields.DefaultInts)
 		{
 			MultiRewards_ = CommonFields.TempInts;
-			MultiRewards_.Add(_1.MultiRewards_);
+			MultiRewards_.Add(p1.MultiRewards_);
 			if (MultiRewards_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -250,39 +250,39 @@ public sealed class ConfigDataRechargeRebatesMultiRewardsInfo : IMessage<ConfigD
 		}
 		else
 		{
-			MultiRewards_.Add(_1.MultiRewards_);
+			MultiRewards_.Add(p1.MultiRewards_);
 		}
-		if (_1.TitleStrKey.Length != 0)
+		if (p1.TitleStrKey.Length != 0)
 		{
-			TitleStrKey = _1.TitleStrKey;
+			TitleStrKey = p1.TitleStrKey;
 		}
-		if (_1.RewardTitlesStrKey.Length != 0)
+		if (p1.RewardTitlesStrKey.Length != 0)
 		{
-			RewardTitlesStrKey = _1.RewardTitlesStrKey;
+			RewardTitlesStrKey = p1.RewardTitlesStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (MultiRewards_ == CommonFields.DefaultInts)
 				{
 					MultiRewards_ = CommonFields.TempInts;
-					MultiRewards_.AddEntriesFrom(_1, _repeated_MultiRewards_codec);
+					MultiRewards_.AddEntriesFrom(p1, _repeated_MultiRewards_codec);
 					if (MultiRewards_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -294,14 +294,14 @@ public sealed class ConfigDataRechargeRebatesMultiRewardsInfo : IMessage<ConfigD
 				}
 				else
 				{
-					MultiRewards_.AddEntriesFrom(_1, _repeated_MultiRewards_codec);
+					MultiRewards_.AddEntriesFrom(p1, _repeated_MultiRewards_codec);
 				}
 				break;
 			case 34u:
-				TitleStrKey = string.Intern(_1.ReadString());
+				TitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				RewardTitlesStrKey = string.Intern(_1.ReadString());
+				RewardTitlesStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

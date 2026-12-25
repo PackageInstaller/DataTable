@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerJiuRuProBase
 {
-	ConfigDataJiuRuProEntryInfo _0024aCe();
+	ConfigDataJiuRuProEntryInfo _0024cDe();
 
-	bool _0024ACe(int _1, int _1, List<int> _1, out int _1);
+	bool _0024CDe(int p1, int p2, List<int> p3, out int p4);
 
-	JiuRuProEntryInfo _0024sce();
+	JiuRuProEntryInfo _0024ude();
 
-	int _0024Sce();
+	int _0024Ude();
 }

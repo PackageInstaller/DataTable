@@ -9,9 +9,9 @@ public class BuildingUpgradeCancelNetTask : NetWorkTaskBase
 
 	public List<BagItem> m_backMaterials;
 
-	public BuildingUpgradeCancelNetTask(int _1)
+	public BuildingUpgradeCancelNetTask(int p1)
 	{
-		m_buildingId = _1;
+		m_buildingId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -26,11 +26,11 @@ public class BuildingUpgradeCancelNetTask : NetWorkTaskBase
 		m_playerContext.EventOnHomeBuildingUpgradeCancelAck -= OnUpgradeCancelAck;
 	}
 
-	private void OnUpgradeCancelAck(int _1, int _1, List<BagItem> _1)
+	private void OnUpgradeCancelAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		m_buildingId = _1;
-		m_backMaterials = _1;
+		Result = p1;
+		m_buildingId = p2;
+		m_backMaterials = p3;
 		OnTransactionComplete();
 	}
 

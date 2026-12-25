@@ -38,16 +38,16 @@ public sealed class TaiWuLinkageTransitionUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartTransitionPipeline(UIIntent _1, Type _1, Action _1, Action _1)
+	public static void StartTransitionPipeline(UIIntent p1, Type p2, Action p3, Action p4)
 	{
-		if (!s_isTransitionPipelineRunning && !(_1 == null) && _1 != null && _1 != null)
+		if (!s_isTransitionPipelineRunning && !(p2 == null) && p3 != null && p4 != null)
 		{
 			s_isTransitionPipelineRunning = true;
-			UIManager.Instance.GlobalUIInputEnable("TaiWuLinkageTransition", _1: false);
-			string state1Name = GetStateNameByTaskName(_1.Name, 1);
-			string state2Name = GetStateNameByTaskName(_1.Name, 2);
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TaiWuLinkageTransitionUITask).Name);
-			if (UIManager.Instance.StartUITask(uIIntentReturnable, _1: false, _1: false, null, (bool flag) =>
+			UIManager.Instance.GlobalUIInputEnable("TaiWuLinkageTransition", p2: false);
+			string state1Name = GetStateNameByTaskName(p2.Name, 1);
+			string state2Name = GetStateNameByTaskName(p2.Name, 2);
+			UIIntentReturnable p5 = new UIIntentReturnable(p1, typeof(TaiWuLinkageTransitionUITask).Name);
+			if (UIManager.Instance.StartUITask(p5, p2: false, p3: false, null, (bool flag) =>
 			{
 				TaiWuLinkageTransitionUITask taiWuLinkageTransitionUITask = (flag ? UIUtility.FindUITaskWithType<TaiWuLinkageTransitionUITask>() : null);
 				if (taiWuLinkageTransitionUITask == null)
@@ -56,7 +56,7 @@ public sealed class TaiWuLinkageTransitionUITask : UITask
 				}
 				else
 				{
-					taiWuLinkageTransitionUITask.PlayTransitionFlow(_1, _1, _1, state1Name, state2Name);
+					taiWuLinkageTransitionUITask.PlayTransitionFlow(p2, p3, p4, state1Name, state2Name);
 				}
 			}) == null && s_isTransitionPipelineRunning)
 			{
@@ -65,7 +65,7 @@ public sealed class TaiWuLinkageTransitionUITask : UITask
 		}
 	}
 
-	public TaiWuLinkageTransitionUITask(string _1)
+	public TaiWuLinkageTransitionUITask(string p1)
 		: base(typeof(TaiWuLinkageTransitionUITask).Name)
 	{
 	}
@@ -95,13 +95,13 @@ public sealed class TaiWuLinkageTransitionUITask : UITask
 		}
 	}
 
-	private void PlayTransitionFlow(Type _1, Action _1, Action _1, string _1, string _1)
+	private void PlayTransitionFlow(Type p1, Action p2, Action p3, string p4, string p5)
 	{
-		UIProcess uIProcess = ProjectUUIProcessFactory.CreateWaitUITaskLoadAllResCompletedProcess(_1, _1);
-		UIProcess uIProcess2 = ProjectUUIProcessFactory.CreateActionProcess(_1);
-		UIProcess uIProcess3 = ProjectUUIProcessFactory.CreateOpenUITaskProcess(_1, _1);
-		UIProcess uIProcess4 = ProjectUUIProcessFactory.Serial(ProjectUUIProcessFactory.Parallel(uIProcess, m_mainCtrl.CreateTransitionStateProcess(_1)), ProjectUUIProcessFactory.Parallel(uIProcess2, uIProcess3), m_mainCtrl.CreateTransitionStateProcess(_1));
-		PlayUIProcess(uIProcess4, _1: true, delegate
+		UIProcess uIProcess = ProjectUUIProcessFactory.CreateWaitUITaskLoadAllResCompletedProcess(p1, p3);
+		UIProcess uIProcess2 = ProjectUUIProcessFactory.CreateActionProcess(p2);
+		UIProcess uIProcess3 = ProjectUUIProcessFactory.CreateOpenUITaskProcess(p1, p3);
+		UIProcess p6 = ProjectUUIProcessFactory.Serial(ProjectUUIProcessFactory.Parallel(uIProcess, m_mainCtrl.CreateTransitionStateProcess(p4)), ProjectUUIProcessFactory.Parallel(uIProcess2, uIProcess3), m_mainCtrl.CreateTransitionStateProcess(p5));
+		PlayUIProcess(p6, p2: true, (UIProcess uIProcess4, bool flag) =>
 		{
 			EndTransition();
 			Stop();
@@ -113,23 +113,23 @@ public sealed class TaiWuLinkageTransitionUITask : UITask
 		if (s_isTransitionPipelineRunning)
 		{
 			s_isTransitionPipelineRunning = false;
-			UIManager.Instance.GlobalUIInputEnable("TaiWuLinkageTransition", _1: true);
+			UIManager.Instance.GlobalUIInputEnable("TaiWuLinkageTransition", p2: true);
 		}
 	}
 
-	private static string GetStateNameByTaskName(string _1, int _1)
+	private static string GetStateNameByTaskName(string p1, int p2)
 	{
-		if (_1 == typeof(TaiWuUnrealSeaUITask).Name)
+		if (p1 == typeof(TaiWuUnrealSeaUITask).Name)
 		{
-			if (_1 != 1)
+			if (p2 != 1)
 			{
 				return "ButterflyClose";
 			}
 			return "ButterflyShow";
 		}
-		if (_1 == typeof(TaiWuXiShuaiMainUITask).Name)
+		if (p1 == typeof(TaiWuXiShuaiMainUITask).Name)
 		{
-			if (_1 != 1)
+			if (p2 != 1)
 			{
 				return "XiShuaiClose";
 			}

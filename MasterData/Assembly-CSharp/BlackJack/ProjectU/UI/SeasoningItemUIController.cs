@@ -20,15 +20,15 @@ public class SeasoningItemUIController : UIControllerBase
 		m_state.SetToUIStateExtra("Empty");
 	}
 
-	public void UpdateSeasoning(ConfigDataCookingSeasoningInfo _1, bool _1)
+	public void UpdateSeasoning(ConfigDataCookingSeasoningInfo p1, bool p2)
 	{
-		m_state.SetToUIStateExtra(_1 ? "Selected" : "Error");
-		m_icon.sprite = AssetUtility.GetSprite(_1.SeasoningImagePath);
+		m_state.SetToUIStateExtra(p2 ? "Selected" : "Error");
+		m_icon.sprite = AssetUtility.GetSprite(p1.SeasoningImagePath);
 	}
 
-	public void UpdateSilhouetteSeasoning(ConfigDataCookingSeasoningInfo _1)
+	public void UpdateSilhouetteSeasoning(ConfigDataCookingSeasoningInfo p1)
 	{
 		m_state.SetToUIStateExtra("Normal");
-		m_icon.sprite = AssetUtility.GetSprite(_1.SilhouetteImagePath);
+		m_icon.sprite = AssetUtility.GetSprite(p1.SilhouetteImagePath);
 	}
 }

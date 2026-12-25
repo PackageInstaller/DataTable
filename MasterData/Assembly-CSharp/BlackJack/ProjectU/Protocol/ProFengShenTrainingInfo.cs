@@ -116,18 +116,18 @@ public sealed class ProFengShenTrainingInfo : IMessage<ProFengShenTrainingInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProFengShenTrainingInfo(ProFengShenTrainingInfo _1)
+	public ProFengShenTrainingInfo(ProFengShenTrainingInfo p1)
 		: this()
 	{
-		Properties_ = _1.Properties_.Clone();
-		InstructionInfos_ = _1.InstructionInfos_.Clone();
-		ExecInstructionInfos_ = _1.ExecInstructionInfos_.Clone();
-		TrainingBufIds_ = _1.TrainingBufIds_.Clone();
-		UsedTrainingBufId_ = _1.UsedTrainingBufId_;
-		EventBufs_ = _1.EventBufs_.Clone();
-		TrainingEventCD_ = _1.TrainingEventCD_;
-		PropertiesDailyBase_ = _1.PropertiesDailyBase_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Properties_ = p1.Properties_.Clone();
+		InstructionInfos_ = p1.InstructionInfos_.Clone();
+		ExecInstructionInfos_ = p1.ExecInstructionInfos_.Clone();
+		TrainingBufIds_ = p1.TrainingBufIds_.Clone();
+		UsedTrainingBufId_ = p1.UsedTrainingBufId_;
+		EventBufs_ = p1.EventBufs_.Clone();
+		TrainingEventCD_ = p1.TrainingEventCD_;
+		PropertiesDailyBase_ = p1.PropertiesDailyBase_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -137,55 +137,55 @@ public sealed class ProFengShenTrainingInfo : IMessage<ProFengShenTrainingInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFengShenTrainingInfo);
+		return Equals(p1 as ProFengShenTrainingInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFengShenTrainingInfo _1)
+	public bool Equals(ProFengShenTrainingInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!Properties.Equals(_1.Properties))
+		if (!Properties.Equals(p1.Properties))
 		{
 			return false;
 		}
-		if (!InstructionInfos_.Equals(_1.InstructionInfos_))
+		if (!InstructionInfos_.Equals(p1.InstructionInfos_))
 		{
 			return false;
 		}
-		if (!ExecInstructionInfos_.Equals(_1.ExecInstructionInfos_))
+		if (!ExecInstructionInfos_.Equals(p1.ExecInstructionInfos_))
 		{
 			return false;
 		}
-		if (!TrainingBufIds_.Equals(_1.TrainingBufIds_))
+		if (!TrainingBufIds_.Equals(p1.TrainingBufIds_))
 		{
 			return false;
 		}
-		if (UsedTrainingBufId != _1.UsedTrainingBufId)
+		if (UsedTrainingBufId != p1.UsedTrainingBufId)
 		{
 			return false;
 		}
-		if (!EventBufs_.Equals(_1.EventBufs_))
+		if (!EventBufs_.Equals(p1.EventBufs_))
 		{
 			return false;
 		}
-		if (TrainingEventCD != _1.TrainingEventCD)
+		if (TrainingEventCD != p1.TrainingEventCD)
 		{
 			return false;
 		}
-		if (!PropertiesDailyBase.Equals(_1.PropertiesDailyBase))
+		if (!PropertiesDailyBase.Equals(p1.PropertiesDailyBase))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -220,27 +220,27 @@ public sealed class ProFengShenTrainingInfo : IMessage<ProFengShenTrainingInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		Properties_.WriteTo(_1, _map_Properties_codec);
-		InstructionInfos_.WriteTo(_1, _repeated_InstructionInfos_codec);
-		ExecInstructionInfos_.WriteTo(_1, _repeated_ExecInstructionInfos_codec);
-		TrainingBufIds_.WriteTo(_1, _repeated_TrainingBufIds_codec);
+		Properties_.WriteTo(p1, _map_Properties_codec);
+		InstructionInfos_.WriteTo(p1, _repeated_InstructionInfos_codec);
+		ExecInstructionInfos_.WriteTo(p1, _repeated_ExecInstructionInfos_codec);
+		TrainingBufIds_.WriteTo(p1, _repeated_TrainingBufIds_codec);
 		if (UsedTrainingBufId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(UsedTrainingBufId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(UsedTrainingBufId);
 		}
-		EventBufs_.WriteTo(_1, _repeated_EventBufs_codec);
+		EventBufs_.WriteTo(p1, _repeated_EventBufs_codec);
 		if (TrainingEventCD != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(TrainingEventCD);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(TrainingEventCD);
 		}
-		PropertiesDailyBase_.WriteTo(_1, _map_PropertiesDailyBase_codec);
+		PropertiesDailyBase_.WriteTo(p1, _map_PropertiesDailyBase_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -270,63 +270,63 @@ public sealed class ProFengShenTrainingInfo : IMessage<ProFengShenTrainingInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFengShenTrainingInfo _1)
+	public void MergeFrom(ProFengShenTrainingInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Properties_.Add(_1.Properties_);
-			InstructionInfos_.Add(_1.InstructionInfos_);
-			ExecInstructionInfos_.Add(_1.ExecInstructionInfos_);
-			TrainingBufIds_.Add(_1.TrainingBufIds_);
-			if (_1.UsedTrainingBufId != 0)
+			Properties_.Add(p1.Properties_);
+			InstructionInfos_.Add(p1.InstructionInfos_);
+			ExecInstructionInfos_.Add(p1.ExecInstructionInfos_);
+			TrainingBufIds_.Add(p1.TrainingBufIds_);
+			if (p1.UsedTrainingBufId != 0)
 			{
-				UsedTrainingBufId = _1.UsedTrainingBufId;
+				UsedTrainingBufId = p1.UsedTrainingBufId;
 			}
-			EventBufs_.Add(_1.EventBufs_);
-			if (_1.TrainingEventCD != 0)
+			EventBufs_.Add(p1.EventBufs_);
+			if (p1.TrainingEventCD != 0)
 			{
-				TrainingEventCD = _1.TrainingEventCD;
+				TrainingEventCD = p1.TrainingEventCD;
 			}
-			PropertiesDailyBase_.Add(_1.PropertiesDailyBase_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			PropertiesDailyBase_.Add(p1.PropertiesDailyBase_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				Properties_.AddEntriesFrom(_1, _map_Properties_codec);
+				Properties_.AddEntriesFrom(p1, _map_Properties_codec);
 				break;
 			case 18u:
-				InstructionInfos_.AddEntriesFrom(_1, _repeated_InstructionInfos_codec);
+				InstructionInfos_.AddEntriesFrom(p1, _repeated_InstructionInfos_codec);
 				break;
 			case 26u:
-				ExecInstructionInfos_.AddEntriesFrom(_1, _repeated_ExecInstructionInfos_codec);
+				ExecInstructionInfos_.AddEntriesFrom(p1, _repeated_ExecInstructionInfos_codec);
 				break;
 			case 32u:
 			case 34u:
-				TrainingBufIds_.AddEntriesFrom(_1, _repeated_TrainingBufIds_codec);
+				TrainingBufIds_.AddEntriesFrom(p1, _repeated_TrainingBufIds_codec);
 				break;
 			case 40u:
-				UsedTrainingBufId = _1.ReadInt32();
+				UsedTrainingBufId = p1.ReadInt32();
 				break;
 			case 50u:
-				EventBufs_.AddEntriesFrom(_1, _repeated_EventBufs_codec);
+				EventBufs_.AddEntriesFrom(p1, _repeated_EventBufs_codec);
 				break;
 			case 56u:
-				TrainingEventCD = _1.ReadInt32();
+				TrainingEventCD = p1.ReadInt32();
 				break;
 			case 66u:
-				PropertiesDailyBase_.AddEntriesFrom(_1, _map_PropertiesDailyBase_codec);
+				PropertiesDailyBase_.AddEntriesFrom(p1, _map_PropertiesDailyBase_codec);
 				break;
 			}
 		}

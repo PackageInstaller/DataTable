@@ -59,10 +59,10 @@ public class FishGameBlockActor : UIControllerBase
 	[AutoBind("./FuBiaoImage", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_fuBiaoImage;
 
-	public void Init(ConfigDataFishInfo _1)
+	public void Init(ConfigDataFishInfo p1)
 	{
 		m_gameConf = ConfigDataLoader.Instance.GetConfigDataFishGameInfo(1);
-		m_fishConf = _1;
+		m_fishConf = p1;
 		m_addSpeed = m_gameConf.AddSpeed;
 		m_minusSpeed = m_gameConf.MinusSpeed;
 		m_clickSpeed = m_gameConf.ClickSpeed;
@@ -88,9 +88,9 @@ public class FishGameBlockActor : UIControllerBase
 		AudioPlayUtility.Stop3DSound("UI_XinNian_ShouGan_WuYouFanKang", null, 150);
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
-		OnTick(_1);
+		OnTick(p1);
 	}
 
 	public void AddPower()
@@ -102,35 +102,35 @@ public class FishGameBlockActor : UIControllerBase
 		AudioPlayUtility.PlaySoundIndependently("UI_XinNian_ShouGan_WuYouFanKang");
 	}
 
-	public void SetLongPress(bool _1)
+	public void SetLongPress(bool p1)
 	{
-		m_isLongPress = _1;
+		m_isLongPress = p1;
 	}
 
-	public bool IsFishInRect(Transform _1)
+	public bool IsFishInRect(Transform p1)
 	{
-		if (Mathf.Abs((m_rectTransform.localPosition - _1.transform.localPosition).y) < 74f)
+		if (Mathf.Abs((m_rectTransform.localPosition - p1.transform.localPosition).y) < 74f)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public void SetState(bool _1)
+	public void SetState(bool p1)
 	{
-		m_ctrl.SetToUIStateExtra(_1 ? "FullAlpha" : "HalfAlpha", true, false);
-		m_fuBiaoImage.SetToUIStateExtra(_1 ? "In" : "Out", true, false);
+		m_ctrl.SetToUIStateExtra(p1 ? "FullAlpha" : "HalfAlpha", p2: true, p3: false);
+		m_fuBiaoImage.SetToUIStateExtra(p1 ? "In" : "Out", p2: true, p3: false);
 	}
 
-	private void OnTick(float _1)
+	private void OnTick(float p1)
 	{
 		if (m_isStart)
 		{
-			UpdateSpeed(_1);
+			UpdateSpeed(p1);
 		}
 	}
 
-	private void UpdateSpeed(float _1)
+	private void UpdateSpeed(float p1)
 	{
 		int num = IsInPos();
 		float num2 = 0f;
@@ -143,13 +143,13 @@ public class FishGameBlockActor : UIControllerBase
 				break;
 			}
 			num2 = (0f - m_minusSpeed) * m_minusSpeedRate;
-			m_speed += num2 * _1;
+			m_speed += num2 * p1;
 			break;
 		case -1:
 			if (m_isLongPress)
 			{
 				num2 = m_addSpeed * m_addSpeedRate;
-				m_speed += num2 * _1;
+				m_speed += num2 * p1;
 			}
 			else if (m_speed <= 0f)
 			{
@@ -172,26 +172,26 @@ public class FishGameBlockActor : UIControllerBase
 			{
 				num2 = ((!(m_speed > 0f)) ? (0f - m_minusSpeed) : ((0f - m_minusSpeed) * m_minusSpeedRate));
 			}
-			m_speed += num2 * _1;
+			m_speed += num2 * p1;
 			break;
 		}
-		UpdatePos(_1, num);
+		UpdatePos(p1, num);
 	}
 
-	private void UpdatePos(float _1, int _1)
+	private void UpdatePos(float p1, int p2)
 	{
-		if ((_1 == 1 && m_speed > 0f) || m_rectTransform.anchoredPosition.y > mYMax)
+		if ((p2 == 1 && m_speed > 0f) || m_rectTransform.anchoredPosition.y > mYMax)
 		{
 			Debug.Log("isTop");
 			m_rectTransform.anchoredPosition = m_maxVector3;
 			return;
 		}
-		if (_1 == -1 && m_speed < 0f)
+		if (p2 == -1 && m_speed < 0f)
 		{
 			m_rectTransform.anchoredPosition = m_minector3;
 			return;
 		}
-		m_deltPos.y = m_speed * _1;
+		m_deltPos.y = m_speed * p1;
 		Vector2 anchoredPosition = m_rectTransform.anchoredPosition + new Vector2(0f, m_deltPos.y);
 		if (anchoredPosition.y > mYMax)
 		{

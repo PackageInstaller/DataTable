@@ -51,20 +51,20 @@ public class CommandLineModuleResourceManager : CommandLineModule
 		CommandLineCore.Print(stringBuilder.ToString());
 	}
 
-	private void BundleCache(string[] _1)
+	private void BundleCache(string[] p1)
 	{
 		CommandLineCore.Print(ResourceManager.Instance.PrintBundleCache());
 	}
 
-	private void UnloadAB(string[] _1)
+	private void UnloadAB(string[] p1)
 	{
 		ResourceManager.Instance.UnloadAllBundle("CommondLine.UnloadAB");
 		ResourceManager.Instance.UnloadUnusedResourceAll();
 	}
 
-	private void ShowLoadedAB(string[] _1)
+	private void ShowLoadedAB(string[] p1)
 	{
-		switch (int.Parse(_1[2]))
+		switch (int.Parse(p1[2]))
 		{
 		case 0:
 			ResourceManager.Instance.ClearLoadedBundle();
@@ -75,37 +75,37 @@ public class CommandLineModuleResourceManager : CommandLineModule
 		}
 	}
 
-	private void LowMemory(string[] _1)
+	private void LowMemory(string[] p1)
 	{
 		PDSDK.Instance.onMemoryWarning("123");
 	}
 
-	private void OpenCollectResLog(string[] _1)
+	private void OpenCollectResLog(string[] p1)
 	{
 		if (ResourceManager.Instance != null)
 		{
-			int num = int.Parse(_1[2]);
+			int num = int.Parse(p1[2]);
 			ResourceManager.Instance.CollectResourceLogOpen = num == 1;
 			PlayerPrefs.SetInt("opencollectlog", num);
 			PlayerPrefs.Save();
 		}
 	}
 
-	private void PrintCurResInfo(string[] _1)
+	private void PrintCurResInfo(string[] p1)
 	{
-		if (_1.Length != 0)
+		if (p1.Length != 0)
 		{
-			Debug.Log("ResInfo Tag: " + _1[0]);
+			Debug.Log("ResInfo Tag: " + p1[0]);
 		}
 		ResourceManager.Instance.OutputCachedAssetInfo();
 		UIManager.Instance.OutputUITaskInfo();
 	}
 
-	private void SwallowMemory(string[] _1)
+	private void SwallowMemory(string[] p1)
 	{
 	}
 
-	private void HandleLowMemory(string[] _1)
+	private void HandleLowMemory(string[] p1)
 	{
 		if (ResourceManager.Instance != null)
 		{
@@ -113,17 +113,17 @@ public class CommandLineModuleResourceManager : CommandLineModule
 		}
 	}
 
-	private void NewReleaseMemory(string[] _1)
+	private void NewReleaseMemory(string[] p1)
 	{
 		if (ResourceManager.Instance != null)
 		{
-			ResourceManager.Instance.useLegacyReleaseMemory = _1.Length < 3 || _1[2] != "1";
+			ResourceManager.Instance.useLegacyReleaseMemory = p1.Length < 3 || p1[2] != "1";
 		}
 	}
 
-	private void EnableMemoryOptimize(string[] _1)
+	private void EnableMemoryOptimize(string[] p1)
 	{
-		bool flag = _1.Length > 2 && _1[2] == "1";
+		bool flag = p1.Length > 2 && p1[2] == "1";
 		CommandLineCore.Print("EnableMemoryOptimize:" + flag);
 		if (flag)
 		{
@@ -145,13 +145,13 @@ public class CommandLineModuleResourceManager : CommandLineModule
 		}
 	}
 
-	private void EnableMotionsLowMemory(string[] _1)
+	private void EnableMotionsLowMemory(string[] p1)
 	{
 		CharacterMotionsSetting.m_lowMemory = !CharacterMotionsSetting.m_lowMemory;
 		CommandLineCore.Print("EnableMotionsLowMemory:" + CharacterMotionsSetting.m_lowMemory);
 	}
 
-	private void ClearBattleData(string[] _1)
+	private void ClearBattleData(string[] p1)
 	{
 		if (Singleton<AnimClipLoader>.HasInstance)
 		{
@@ -169,29 +169,29 @@ public class CommandLineModuleResourceManager : CommandLineModule
 		CommandLineCore.Print("ClearBattleData finished");
 	}
 
-	private void ClearDeadActor(string[] _1)
+	private void ClearDeadActor(string[] p1)
 	{
 		CharacterMotionsSetting.m_clearDeadActor = !CharacterMotionsSetting.m_clearDeadActor;
 		CommandLineCore.Print("ClearDeadActor:" + CharacterMotionsSetting.m_clearDeadActor);
 	}
 
-	private void EnableAnimLoader(string[] _1)
+	private void EnableAnimLoader(string[] p1)
 	{
 		Singleton<AnimClipLoader>.Instance.SetLoaderEnable(!Singleton<AnimClipLoader>.Instance.IsUseLoader);
 		CommandLineCore.Print("EnableAnimLoader:" + Singleton<AnimClipLoader>.Instance.IsUseLoader);
 	}
 
-	private void ClearStringBytesCache(string[] _1)
+	private void ClearStringBytesCache(string[] p1)
 	{
 		StringCacheFinder.ClearCache();
 		CommandLineCore.Print("ClearStringBytesCache finished");
 	}
 
-	private void DeepGc(string[] _1)
+	private void DeepGc(string[] p1)
 	{
-		if (_1.Length >= 3)
+		if (p1.Length >= 3)
 		{
-			if (int.TryParse(_1[2], out var _))
+			if (int.TryParse(p1[2], out var _))
 			{
 				if (m_gcCoroutine != null)
 				{
@@ -223,18 +223,18 @@ public class CommandLineModuleResourceManager : CommandLineModule
 		CommandLineCore.Print("DeepGc finished gc");
 	}
 
-	private void DisableLog(string[] _1)
+	private void DisableLog(string[] p1)
 	{
-		if (_1.Length > 2)
+		if (p1.Length > 2)
 		{
-			if (_1[2] == "1")
+			if (p1[2] == "1")
 			{
-				Debug.DisableLog(_1: true);
+				Debug.DisableLog(p1: true);
 				CommandLineCore.Print("禁用Log开启");
 			}
 			else
 			{
-				Debug.DisableLog(_1: false);
+				Debug.DisableLog(p1: false);
 				CommandLineCore.Print("禁用Log关闭");
 			}
 		}

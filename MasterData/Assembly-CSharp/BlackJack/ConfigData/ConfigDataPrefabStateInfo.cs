@@ -95,14 +95,14 @@ public sealed class ConfigDataPrefabStateInfo : IMessage<ConfigDataPrefabStateIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPrefabStateInfo(ConfigDataPrefabStateInfo _1)
+	public ConfigDataPrefabStateInfo(ConfigDataPrefabStateInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Prefab_ = _1.Prefab_;
-		State_ = _1.State_;
-		IsLoop_ = _1.IsLoop_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Prefab_ = p1.Prefab_;
+		State_ = p1.State_;
+		IsLoop_ = p1.IsLoop_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataPrefabStateInfo : IMessage<ConfigDataPrefabStateIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPrefabStateInfo);
+		return Equals(p1 as ConfigDataPrefabStateInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPrefabStateInfo _1)
+	public bool Equals(ConfigDataPrefabStateInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Prefab != _1.Prefab)
+		if (Prefab != p1.Prefab)
 		{
 			return false;
 		}
-		if (State != _1.State)
+		if (State != p1.State)
 		{
 			return false;
 		}
-		if (IsLoop != _1.IsLoop)
+		if (IsLoop != p1.IsLoop)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataPrefabStateInfo : IMessage<ConfigDataPrefabStateIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Prefab.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Prefab);
+			p1.WriteRawTag(26);
+			p1.WriteString(Prefab);
 		}
 		if (State.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(State);
+			p1.WriteRawTag(34);
+			p1.WriteString(State);
 		}
 		if (IsLoop)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsLoop);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsLoop);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataPrefabStateInfo : IMessage<ConfigDataPrefabStateIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPrefabStateInfo _1)
+	public void MergeFrom(ConfigDataPrefabStateInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Prefab.Length != 0)
+			if (p1.Prefab.Length != 0)
 			{
-				Prefab = _1.Prefab;
+				Prefab = p1.Prefab;
 			}
-			if (_1.State.Length != 0)
+			if (p1.State.Length != 0)
 			{
-				State = _1.State;
+				State = p1.State;
 			}
-			if (_1.IsLoop)
+			if (p1.IsLoop)
 			{
-				IsLoop = _1.IsLoop;
+				IsLoop = p1.IsLoop;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Prefab = string.Intern(_1.ReadString());
+				Prefab = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				State = string.Intern(_1.ReadString());
+				State = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				IsLoop = _1.ReadBool();
+				IsLoop = p1.ReadBool();
 				break;
 			}
 		}

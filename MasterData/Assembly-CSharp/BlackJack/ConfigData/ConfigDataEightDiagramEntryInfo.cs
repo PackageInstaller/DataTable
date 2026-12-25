@@ -122,7 +122,7 @@ public sealed class ConfigDataEightDiagramEntryInfo : IMessage<ConfigDataEightDi
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataEightDiagramEntryInfo()
@@ -130,17 +130,17 @@ public sealed class ConfigDataEightDiagramEntryInfo : IMessage<ConfigDataEightDi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataEightDiagramEntryInfo(ConfigDataEightDiagramEntryInfo _1)
+	public ConfigDataEightDiagramEntryInfo(ConfigDataEightDiagramEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityId_ = _1.ActivityId_;
-		AssistList_ = _1.AssistList_.Clone();
-		LevelList_ = _1.LevelList_.Clone();
-		AssistLockEffectValue_ = _1.AssistLockEffectValue_.Clone();
-		HardLevel_ = _1.HardLevel_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityId_ = p1.ActivityId_;
+		AssistList_ = p1.AssistList_.Clone();
+		LevelList_ = p1.LevelList_.Clone();
+		AssistLockEffectValue_ = p1.AssistLockEffectValue_.Clone();
+		HardLevel_ = p1.HardLevel_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -150,51 +150,51 @@ public sealed class ConfigDataEightDiagramEntryInfo : IMessage<ConfigDataEightDi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataEightDiagramEntryInfo);
+		return Equals(p1 as ConfigDataEightDiagramEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataEightDiagramEntryInfo _1)
+	public bool Equals(ConfigDataEightDiagramEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (!AssistList_.Equals(_1.AssistList_))
+		if (!AssistList_.Equals(p1.AssistList_))
 		{
 			return false;
 		}
-		if (!LevelList_.Equals(_1.LevelList_))
+		if (!LevelList_.Equals(p1.LevelList_))
 		{
 			return false;
 		}
-		if (!AssistLockEffectValue_.Equals(_1.AssistLockEffectValue_))
+		if (!AssistLockEffectValue_.Equals(p1.AssistLockEffectValue_))
 		{
 			return false;
 		}
-		if (HardLevel != _1.HardLevel)
+		if (HardLevel != p1.HardLevel)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -234,34 +234,34 @@ public sealed class ConfigDataEightDiagramEntryInfo : IMessage<ConfigDataEightDi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityId);
 		}
-		AssistList_.WriteTo(_1, _repeated_AssistList_codec);
-		LevelList_.WriteTo(_1, _repeated_LevelList_codec);
-		AssistLockEffectValue_.WriteTo(_1, _repeated_AssistLockEffectValue_codec);
+		AssistList_.WriteTo(p1, _repeated_AssistList_codec);
+		LevelList_.WriteTo(p1, _repeated_LevelList_codec);
+		AssistLockEffectValue_.WriteTo(p1, _repeated_AssistLockEffectValue_codec);
 		if (HardLevel != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(HardLevel);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(HardLevel);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -296,24 +296,24 @@ public sealed class ConfigDataEightDiagramEntryInfo : IMessage<ConfigDataEightDi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataEightDiagramEntryInfo _1)
+	public void MergeFrom(ConfigDataEightDiagramEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
 		if (AssistList_ == CommonFields.DefaultInts)
 		{
 			AssistList_ = CommonFields.TempInts;
-			AssistList_.Add(_1.AssistList_);
+			AssistList_.Add(p1.AssistList_);
 			if (AssistList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -325,12 +325,12 @@ public sealed class ConfigDataEightDiagramEntryInfo : IMessage<ConfigDataEightDi
 		}
 		else
 		{
-			AssistList_.Add(_1.AssistList_);
+			AssistList_.Add(p1.AssistList_);
 		}
 		if (LevelList_ == CommonFields.DefaultInts)
 		{
 			LevelList_ = CommonFields.TempInts;
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 			if (LevelList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -342,12 +342,12 @@ public sealed class ConfigDataEightDiagramEntryInfo : IMessage<ConfigDataEightDi
 		}
 		else
 		{
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 		}
 		if (AssistLockEffectValue_ == CommonFields.DefaultInts)
 		{
 			AssistLockEffectValue_ = CommonFields.TempInts;
-			AssistLockEffectValue_.Add(_1.AssistLockEffectValue_);
+			AssistLockEffectValue_.Add(p1.AssistLockEffectValue_);
 			if (AssistLockEffectValue_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -359,42 +359,42 @@ public sealed class ConfigDataEightDiagramEntryInfo : IMessage<ConfigDataEightDi
 		}
 		else
 		{
-			AssistLockEffectValue_.Add(_1.AssistLockEffectValue_);
+			AssistLockEffectValue_.Add(p1.AssistLockEffectValue_);
 		}
-		if (_1.HardLevel != 0)
+		if (p1.HardLevel != 0)
 		{
-			HardLevel = _1.HardLevel;
+			HardLevel = p1.HardLevel;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (AssistList_ == CommonFields.DefaultInts)
 				{
 					AssistList_ = CommonFields.TempInts;
-					AssistList_.AddEntriesFrom(_1, _repeated_AssistList_codec);
+					AssistList_.AddEntriesFrom(p1, _repeated_AssistList_codec);
 					if (AssistList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -406,7 +406,7 @@ public sealed class ConfigDataEightDiagramEntryInfo : IMessage<ConfigDataEightDi
 				}
 				else
 				{
-					AssistList_.AddEntriesFrom(_1, _repeated_AssistList_codec);
+					AssistList_.AddEntriesFrom(p1, _repeated_AssistList_codec);
 				}
 				break;
 			case 40u:
@@ -414,7 +414,7 @@ public sealed class ConfigDataEightDiagramEntryInfo : IMessage<ConfigDataEightDi
 				if (LevelList_ == CommonFields.DefaultInts)
 				{
 					LevelList_ = CommonFields.TempInts;
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 					if (LevelList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -426,7 +426,7 @@ public sealed class ConfigDataEightDiagramEntryInfo : IMessage<ConfigDataEightDi
 				}
 				else
 				{
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 				}
 				break;
 			case 48u:
@@ -434,7 +434,7 @@ public sealed class ConfigDataEightDiagramEntryInfo : IMessage<ConfigDataEightDi
 				if (AssistLockEffectValue_ == CommonFields.DefaultInts)
 				{
 					AssistLockEffectValue_ = CommonFields.TempInts;
-					AssistLockEffectValue_.AddEntriesFrom(_1, _repeated_AssistLockEffectValue_codec);
+					AssistLockEffectValue_.AddEntriesFrom(p1, _repeated_AssistLockEffectValue_codec);
 					if (AssistLockEffectValue_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -446,14 +446,14 @@ public sealed class ConfigDataEightDiagramEntryInfo : IMessage<ConfigDataEightDi
 				}
 				else
 				{
-					AssistLockEffectValue_.AddEntriesFrom(_1, _repeated_AssistLockEffectValue_codec);
+					AssistLockEffectValue_.AddEntriesFrom(p1, _repeated_AssistLockEffectValue_codec);
 				}
 				break;
 			case 56u:
-				HardLevel = _1.ReadInt32();
+				HardLevel = p1.ReadInt32();
 				break;
 			case 66u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

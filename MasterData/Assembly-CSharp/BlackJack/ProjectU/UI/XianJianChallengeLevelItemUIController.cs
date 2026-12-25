@@ -29,9 +29,9 @@ public class XianJianChallengeLevelItemUIController : UIControllerBase
 
 	public event Action<ConfigDataBossChallengeLevelInfo> EventOnEnter;
 
-	public void ShowItem(ConfigDataBossChallengeLevelInfo _1)
+	public void ShowItem(ConfigDataBossChallengeLevelInfo p1)
 	{
-		m_challengeLevelConf = _1;
+		m_challengeLevelConf = p1;
 		m_showState.SetToUIStateExtra("Show");
 		ShowInternal();
 	}

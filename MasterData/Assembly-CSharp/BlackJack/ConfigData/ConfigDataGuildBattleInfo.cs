@@ -299,25 +299,25 @@ public sealed class ConfigDataGuildBattleInfo : IMessage<ConfigDataGuildBattleIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGuildBattleInfo(ConfigDataGuildBattleInfo _1)
+	public ConfigDataGuildBattleInfo(ConfigDataGuildBattleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SeasonId_ = _1.SeasonId_;
-		StrStartTime_ = _1.StrStartTime_;
-		SSFinishTime_ = _1.SSFinishTime_;
-		SSApplyStartTime_ = _1.SSApplyStartTime_;
-		SSApplyFinishTime_ = _1.SSApplyFinishTime_;
-		SSMatchStartTime_ = _1.SSMatchStartTime_;
-		SSDeployStartTime_ = _1.SSDeployStartTime_;
-		SSDeployFinishTime_ = _1.SSDeployFinishTime_;
-		SSBattle1StartTime_ = _1.SSBattle1StartTime_;
-		SSBattle2StartTime_ = _1.SSBattle2StartTime_;
-		SSBattle3StartTime_ = _1.SSBattle3StartTime_;
-		SSBattle4StartTime_ = _1.SSBattle4StartTime_;
-		SSBalanceStartTime_ = _1.SSBalanceStartTime_;
-		HeroLevelDebuff_ = _1.HeroLevelDebuff_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SeasonId_ = p1.SeasonId_;
+		StrStartTime_ = p1.StrStartTime_;
+		SSFinishTime_ = p1.SSFinishTime_;
+		SSApplyStartTime_ = p1.SSApplyStartTime_;
+		SSApplyFinishTime_ = p1.SSApplyFinishTime_;
+		SSMatchStartTime_ = p1.SSMatchStartTime_;
+		SSDeployStartTime_ = p1.SSDeployStartTime_;
+		SSDeployFinishTime_ = p1.SSDeployFinishTime_;
+		SSBattle1StartTime_ = p1.SSBattle1StartTime_;
+		SSBattle2StartTime_ = p1.SSBattle2StartTime_;
+		SSBattle3StartTime_ = p1.SSBattle3StartTime_;
+		SSBattle4StartTime_ = p1.SSBattle4StartTime_;
+		SSBalanceStartTime_ = p1.SSBalanceStartTime_;
+		HeroLevelDebuff_ = p1.HeroLevelDebuff_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -327,83 +327,83 @@ public sealed class ConfigDataGuildBattleInfo : IMessage<ConfigDataGuildBattleIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGuildBattleInfo);
+		return Equals(p1 as ConfigDataGuildBattleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGuildBattleInfo _1)
+	public bool Equals(ConfigDataGuildBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (StrStartTime != _1.StrStartTime)
+		if (StrStartTime != p1.StrStartTime)
 		{
 			return false;
 		}
-		if (SSFinishTime != _1.SSFinishTime)
+		if (SSFinishTime != p1.SSFinishTime)
 		{
 			return false;
 		}
-		if (SSApplyStartTime != _1.SSApplyStartTime)
+		if (SSApplyStartTime != p1.SSApplyStartTime)
 		{
 			return false;
 		}
-		if (SSApplyFinishTime != _1.SSApplyFinishTime)
+		if (SSApplyFinishTime != p1.SSApplyFinishTime)
 		{
 			return false;
 		}
-		if (SSMatchStartTime != _1.SSMatchStartTime)
+		if (SSMatchStartTime != p1.SSMatchStartTime)
 		{
 			return false;
 		}
-		if (SSDeployStartTime != _1.SSDeployStartTime)
+		if (SSDeployStartTime != p1.SSDeployStartTime)
 		{
 			return false;
 		}
-		if (SSDeployFinishTime != _1.SSDeployFinishTime)
+		if (SSDeployFinishTime != p1.SSDeployFinishTime)
 		{
 			return false;
 		}
-		if (SSBattle1StartTime != _1.SSBattle1StartTime)
+		if (SSBattle1StartTime != p1.SSBattle1StartTime)
 		{
 			return false;
 		}
-		if (SSBattle2StartTime != _1.SSBattle2StartTime)
+		if (SSBattle2StartTime != p1.SSBattle2StartTime)
 		{
 			return false;
 		}
-		if (SSBattle3StartTime != _1.SSBattle3StartTime)
+		if (SSBattle3StartTime != p1.SSBattle3StartTime)
 		{
 			return false;
 		}
-		if (SSBattle4StartTime != _1.SSBattle4StartTime)
+		if (SSBattle4StartTime != p1.SSBattle4StartTime)
 		{
 			return false;
 		}
-		if (SSBalanceStartTime != _1.SSBalanceStartTime)
+		if (SSBalanceStartTime != p1.SSBalanceStartTime)
 		{
 			return false;
 		}
-		if (!HeroLevelDebuff_.Equals(_1.HeroLevelDebuff_))
+		if (!HeroLevelDebuff_.Equals(p1.HeroLevelDebuff_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -481,82 +481,82 @@ public sealed class ConfigDataGuildBattleInfo : IMessage<ConfigDataGuildBattleIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SeasonId);
 		}
 		if (StrStartTime.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(StrStartTime);
+			p1.WriteRawTag(34);
+			p1.WriteString(StrStartTime);
 		}
 		if (SSFinishTime != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SSFinishTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SSFinishTime);
 		}
 		if (SSApplyStartTime != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SSApplyStartTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SSApplyStartTime);
 		}
 		if (SSApplyFinishTime != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(SSApplyFinishTime);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(SSApplyFinishTime);
 		}
 		if (SSMatchStartTime != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SSMatchStartTime);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SSMatchStartTime);
 		}
 		if (SSDeployStartTime != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SSDeployStartTime);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SSDeployStartTime);
 		}
 		if (SSDeployFinishTime != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(SSDeployFinishTime);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(SSDeployFinishTime);
 		}
 		if (SSBattle1StartTime != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(SSBattle1StartTime);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(SSBattle1StartTime);
 		}
 		if (SSBattle2StartTime != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(SSBattle2StartTime);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(SSBattle2StartTime);
 		}
 		if (SSBattle3StartTime != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(SSBattle3StartTime);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(SSBattle3StartTime);
 		}
 		if (SSBattle4StartTime != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(SSBattle4StartTime);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(SSBattle4StartTime);
 		}
 		if (SSBalanceStartTime != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(SSBalanceStartTime);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(SSBalanceStartTime);
 		}
-		HeroLevelDebuff_.WriteTo(_1, _repeated_HeroLevelDebuff_codec);
+		HeroLevelDebuff_.WriteTo(p1, _repeated_HeroLevelDebuff_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -629,72 +629,72 @@ public sealed class ConfigDataGuildBattleInfo : IMessage<ConfigDataGuildBattleIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGuildBattleInfo _1)
+	public void MergeFrom(ConfigDataGuildBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SeasonId != 0)
+		if (p1.SeasonId != 0)
 		{
-			SeasonId = _1.SeasonId;
+			SeasonId = p1.SeasonId;
 		}
-		if (_1.StrStartTime.Length != 0)
+		if (p1.StrStartTime.Length != 0)
 		{
-			StrStartTime = _1.StrStartTime;
+			StrStartTime = p1.StrStartTime;
 		}
-		if (_1.SSFinishTime != 0)
+		if (p1.SSFinishTime != 0)
 		{
-			SSFinishTime = _1.SSFinishTime;
+			SSFinishTime = p1.SSFinishTime;
 		}
-		if (_1.SSApplyStartTime != 0)
+		if (p1.SSApplyStartTime != 0)
 		{
-			SSApplyStartTime = _1.SSApplyStartTime;
+			SSApplyStartTime = p1.SSApplyStartTime;
 		}
-		if (_1.SSApplyFinishTime != 0)
+		if (p1.SSApplyFinishTime != 0)
 		{
-			SSApplyFinishTime = _1.SSApplyFinishTime;
+			SSApplyFinishTime = p1.SSApplyFinishTime;
 		}
-		if (_1.SSMatchStartTime != 0)
+		if (p1.SSMatchStartTime != 0)
 		{
-			SSMatchStartTime = _1.SSMatchStartTime;
+			SSMatchStartTime = p1.SSMatchStartTime;
 		}
-		if (_1.SSDeployStartTime != 0)
+		if (p1.SSDeployStartTime != 0)
 		{
-			SSDeployStartTime = _1.SSDeployStartTime;
+			SSDeployStartTime = p1.SSDeployStartTime;
 		}
-		if (_1.SSDeployFinishTime != 0)
+		if (p1.SSDeployFinishTime != 0)
 		{
-			SSDeployFinishTime = _1.SSDeployFinishTime;
+			SSDeployFinishTime = p1.SSDeployFinishTime;
 		}
-		if (_1.SSBattle1StartTime != 0)
+		if (p1.SSBattle1StartTime != 0)
 		{
-			SSBattle1StartTime = _1.SSBattle1StartTime;
+			SSBattle1StartTime = p1.SSBattle1StartTime;
 		}
-		if (_1.SSBattle2StartTime != 0)
+		if (p1.SSBattle2StartTime != 0)
 		{
-			SSBattle2StartTime = _1.SSBattle2StartTime;
+			SSBattle2StartTime = p1.SSBattle2StartTime;
 		}
-		if (_1.SSBattle3StartTime != 0)
+		if (p1.SSBattle3StartTime != 0)
 		{
-			SSBattle3StartTime = _1.SSBattle3StartTime;
+			SSBattle3StartTime = p1.SSBattle3StartTime;
 		}
-		if (_1.SSBattle4StartTime != 0)
+		if (p1.SSBattle4StartTime != 0)
 		{
-			SSBattle4StartTime = _1.SSBattle4StartTime;
+			SSBattle4StartTime = p1.SSBattle4StartTime;
 		}
-		if (_1.SSBalanceStartTime != 0)
+		if (p1.SSBalanceStartTime != 0)
 		{
-			SSBalanceStartTime = _1.SSBalanceStartTime;
+			SSBalanceStartTime = p1.SSBalanceStartTime;
 		}
 		if (HeroLevelDebuff_ == CommonFields.DefaultInts)
 		{
 			HeroLevelDebuff_ = CommonFields.TempInts;
-			HeroLevelDebuff_.Add(_1.HeroLevelDebuff_);
+			HeroLevelDebuff_.Add(p1.HeroLevelDebuff_);
 			if (HeroLevelDebuff_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -706,70 +706,70 @@ public sealed class ConfigDataGuildBattleInfo : IMessage<ConfigDataGuildBattleIn
 		}
 		else
 		{
-			HeroLevelDebuff_.Add(_1.HeroLevelDebuff_);
+			HeroLevelDebuff_.Add(p1.HeroLevelDebuff_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 34u:
-				StrStartTime = string.Intern(_1.ReadString());
+				StrStartTime = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				SSFinishTime = _1.ReadInt32();
+				SSFinishTime = p1.ReadInt32();
 				break;
 			case 48u:
-				SSApplyStartTime = _1.ReadInt32();
+				SSApplyStartTime = p1.ReadInt32();
 				break;
 			case 56u:
-				SSApplyFinishTime = _1.ReadInt32();
+				SSApplyFinishTime = p1.ReadInt32();
 				break;
 			case 64u:
-				SSMatchStartTime = _1.ReadInt32();
+				SSMatchStartTime = p1.ReadInt32();
 				break;
 			case 72u:
-				SSDeployStartTime = _1.ReadInt32();
+				SSDeployStartTime = p1.ReadInt32();
 				break;
 			case 80u:
-				SSDeployFinishTime = _1.ReadInt32();
+				SSDeployFinishTime = p1.ReadInt32();
 				break;
 			case 88u:
-				SSBattle1StartTime = _1.ReadInt32();
+				SSBattle1StartTime = p1.ReadInt32();
 				break;
 			case 96u:
-				SSBattle2StartTime = _1.ReadInt32();
+				SSBattle2StartTime = p1.ReadInt32();
 				break;
 			case 104u:
-				SSBattle3StartTime = _1.ReadInt32();
+				SSBattle3StartTime = p1.ReadInt32();
 				break;
 			case 112u:
-				SSBattle4StartTime = _1.ReadInt32();
+				SSBattle4StartTime = p1.ReadInt32();
 				break;
 			case 120u:
-				SSBalanceStartTime = _1.ReadInt32();
+				SSBalanceStartTime = p1.ReadInt32();
 				break;
 			case 128u:
 			case 130u:
 				if (HeroLevelDebuff_ == CommonFields.DefaultInts)
 				{
 					HeroLevelDebuff_ = CommonFields.TempInts;
-					HeroLevelDebuff_.AddEntriesFrom(_1, _repeated_HeroLevelDebuff_codec);
+					HeroLevelDebuff_.AddEntriesFrom(p1, _repeated_HeroLevelDebuff_codec);
 					if (HeroLevelDebuff_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -781,7 +781,7 @@ public sealed class ConfigDataGuildBattleInfo : IMessage<ConfigDataGuildBattleIn
 				}
 				else
 				{
-					HeroLevelDebuff_.AddEntriesFrom(_1, _repeated_HeroLevelDebuff_codec);
+					HeroLevelDebuff_.AddEntriesFrom(p1, _repeated_HeroLevelDebuff_codec);
 				}
 				break;
 			}

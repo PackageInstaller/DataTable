@@ -19,9 +19,9 @@ public class SBSectCharacterLeaveReqNetTask : PeakArenaNetTaskBase<SBSectCharact
 		m_playerContext.EventOnSBSectCharacterLeaveAck -= OnReqSBSectCharacterLeaveAck;
 	}
 
-	private void OnReqSBSectCharacterLeaveAck(int _1)
+	private void OnReqSBSectCharacterLeaveAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

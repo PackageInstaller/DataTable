@@ -1,5 +1,24 @@
 [
   {
+    "ID": 103704,
+    "Type": "CharacterAchievementType_DivineWeapon",
+    "CompleteType": "CharacterAchievementCompleteType_WeaponGrade",
+    "P1": 4,
+    "GoToFunction": "GameFunctionType_ItemCompose",
+    "GoToFunctionP1": 2,
+    "GoToFunctionP2": 4,
+    "NameStrKey": "ST:116285",
+    "AchieveDescStrKey": "ST:144011"
+  },
+  {
+    "ID": 103705,
+    "Type": "CharacterAchievementType_DivineWeapon",
+    "CompleteType": "CharacterAchievementCompleteType_WeaponGrade",
+    "P1": 6,
+    "NameStrKey": "ST:116286",
+    "AchieveDescStrKey": "ST:120419"
+  },
+  {
     "ID": 103711,
     "Type": "CharacterAchievementType_DivineWeapon",
     "CompleteType": "CharacterAchievementCompleteType_WeaponGrade",
@@ -2801,27 +2820,5 @@
     "P2": 111612,
     "NameStrKey": "ST:258818",
     "AchieveDescStrKey": "ST:258822"
-  },
-  {
-    "ID": 111602,
-    "Type": "CharacterAchievementType_DivineWeapon",
-    "CompleteType": "CharacterAchievementCompleteType_DivineWeaponDialogComplete",
-    "P1": 93098841,
-    "NameStrKey": "ST:114786",
-    "AchieveDescStrKey": "ST:118518"
-  },
-  {
-    "ID": 111603,
-    "Type": "CharacterAchievementType_DivineWeapon",
-    "CompleteType": "CharacterAchievementCompleteType_AccDelegateGruop",
-    "P1": 1,
-    "P2": 2910001,
-    "P3": 2910002,
-    "P4": 2910003,
-    "DropReward": 311111630,
-    "GoToFunction": "GameFunctionType_DelegateMission",
-    "GoToFunctionP1": 6,
-    "NameStrKey": "ST:116284",
-    "AchieveDescStrKey": "ST:119550"
   }
 ]

@@ -13,13 +13,13 @@ public class IngredientItemUIController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	private CommonUIStateController m_state;
 
-	public void SetBg(string _1)
+	public void SetBg(string p1)
 	{
-		m_bg.sprite = AssetUtility.GetSprite(_1);
+		m_bg.sprite = AssetUtility.GetSprite(p1);
 	}
 
-	public void SetState(bool _1)
+	public void SetState(bool p1)
 	{
-		m_state.SetToUIStateExtra(_1 ? "Selected" : "Normal");
+		m_state.SetToUIStateExtra(p1 ? "Selected" : "Normal");
 	}
 }

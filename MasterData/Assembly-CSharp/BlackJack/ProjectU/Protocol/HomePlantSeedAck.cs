@@ -71,13 +71,13 @@ public sealed class HomePlantSeedAck : IMessage<HomePlantSeedAck>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public HomePlantSeedAck(HomePlantSeedAck _1)
+	public HomePlantSeedAck(HomePlantSeedAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		PlantInfo_ = ((_1.PlantInfo_ != null) ? _1.PlantInfo_.Clone() : null);
-		Events_ = _1.Events_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		PlantInfo_ = ((p1.PlantInfo_ != null) ? p1.PlantInfo_.Clone() : null);
+		Events_ = p1.Events_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class HomePlantSeedAck : IMessage<HomePlantSeedAck>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as HomePlantSeedAck);
+		return Equals(p1 as HomePlantSeedAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(HomePlantSeedAck _1)
+	public bool Equals(HomePlantSeedAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(PlantInfo, _1.PlantInfo))
+		if (!object.Equals(PlantInfo, p1.PlantInfo))
 		{
 			return false;
 		}
-		if (!Events_.Equals(_1.Events_))
+		if (!Events_.Equals(p1.Events_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class HomePlantSeedAck : IMessage<HomePlantSeedAck>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (PlantInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(PlantInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(PlantInfo);
 		}
-		Events_.WriteTo(_1, _repeated_Events_codec);
+		Events_.WriteTo(p1, _repeated_Events_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,51 +185,51 @@ public sealed class HomePlantSeedAck : IMessage<HomePlantSeedAck>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(HomePlantSeedAck _1)
+	public void MergeFrom(HomePlantSeedAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.PlantInfo_ != null)
+		if (p1.PlantInfo_ != null)
 		{
 			if (PlantInfo_ == null)
 			{
 				PlantInfo_ = new ProHomePlantInfo();
 			}
-			PlantInfo.MergeFrom(_1.PlantInfo);
+			PlantInfo.MergeFrom(p1.PlantInfo);
 		}
-		Events_.Add(_1.Events_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		Events_.Add(p1.Events_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
 				if (PlantInfo_ == null)
 				{
 					PlantInfo_ = new ProHomePlantInfo();
 				}
-				_1.ReadMessage(PlantInfo_);
+				p1.ReadMessage(PlantInfo_);
 				break;
 			case 26u:
-				Events_.AddEntriesFrom(_1, _repeated_Events_codec);
+				Events_.AddEntriesFrom(p1, _repeated_Events_codec);
 				break;
 			}
 		}

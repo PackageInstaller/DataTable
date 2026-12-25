@@ -4,10 +4,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompTeam : GamePlayerCompTeamBase, IGamePlayerCompTeam, IGamePlayerCompTeamBase, IGamePlayerComp, IGamePlayerTeamBase, IGamePlayerTeam
 {
-	private SectionTeam _0024Vfb;
+	private SectionTeam _0024tFb;
 
-	public GamePlayerCompTeam(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompTeam(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -20,35 +20,35 @@ public class GamePlayerCompTeam : GamePlayerCompTeamBase, IGamePlayerCompTeam, I
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override void _0024ICD()
+	public override void _0024KDD()
 	{
-		base._0024ICD();
-		_0024Vfb = null;
+		base._0024KDD();
+		_0024tFb = null;
 	}
 
-	public ISectionTeam _0024jCD()
+	public ISectionTeam _0024lDD()
 	{
-		return _0024Vfb;
+		return _0024tFb;
 	}
 
-	public void _0024JCD(SectionTeam _1)
+	public void _0024LDD(SectionTeam p1)
 	{
-		_0024Vfb = _1;
+		_0024tFb = p1;
 		m_teamSimpleInfo = new TeamSimpleInfo
 		{
-			GameFunctionType = _1.FunctionType,
-			SectionId = _1.SectionId,
-			TeamId = _1.InstanceId,
-			Authority = _1.Setting.Authority
+			GameFunctionType = p1.FunctionType,
+			SectionId = p1.SectionId,
+			TeamId = p1.InstanceId,
+			Authority = p1.Setting.Authority
 		};
 	}
 }

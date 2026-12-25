@@ -44,48 +44,48 @@ public class BFMissionItemUIController : MonoBehaviour
 		m_txtValue2 = transform.Find("CountTextGroup/DenominatorText").GetComponent<Text>();
 	}
 
-	public void UpdateInfo(int _1, Action<int> _1)
+	public void UpdateInfo(int p1, Action<int> p2)
 	{
-		m_eventOnClick = _1;
-		m_curMission = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
-		bool flag = OperateBackFlowUtil.CanGetMissionReward(_1);
-		bool flag2 = OperateBackFlowUtil.IsMissionComplete(_1);
+		m_eventOnClick = p2;
+		m_curMission = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p1);
+		bool flag = OperateBackFlowUtil.CanGetMissionReward(p1);
+		bool flag2 = OperateBackFlowUtil.IsMissionComplete(p1);
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || m_curMission == null)
 		{
 			return;
 		}
 		CommonUIStateController btnStateCtrl = m_btnStateCtrl;
-		string text;
+		string p3;
 		if (flag2)
 		{
-			text = "Got";
+			p3 = "Got";
 		}
 		else
 		{
-			text = (flag ? "Normal" : "Goto");
+			p3 = (flag ? "Normal" : "Goto");
 		}
-		btnStateCtrl.SetToUIStateExtra(text);
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(_1);
-		int num = m_curMission._0024tjb(0);
+		btnStateCtrl.SetToUIStateExtra(p3);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024oyD(p1);
+		int num = m_curMission._0024zJb(0);
 		bool flag3 = m_curMission.CompleteCondList.Count > 0 && !IsNotGotoMission(m_curMission.CompleteCondList.get_Item(0));
-		bool flag4 = flag2 || flag || flag3;
-		m_btnGet.SetActiveSafely(flag4);
+		bool p4 = flag2 || flag || flag3;
+		m_btnGet.SetActiveSafely(p4);
 		Text txtValue = m_txtValue1;
-		string text2;
+		string text;
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			text2 = iLBGamePlayerProcessingMissionBase._0024THe().ToString();
+			text = iLBGamePlayerProcessingMissionBase._0024Ije().ToString();
 		}
 		else
 		{
-			text2 = ((flag2 | flag) ? num.ToString() : "0");
+			text = ((flag2 | flag) ? num.ToString() : "0");
 		}
-		txtValue.text = text2;
+		txtValue.text = text;
 		m_txtValue2.text = num.ToString();
 		if (m_curMission != null)
 		{
-			string text3 = ConfigDataUtils._0024MGb(m_curMission.TitleStrKey);
-			m_txtName.text = text3;
+			string text2 = ConfigDataUtils._0024Shb(m_curMission.TitleStrKey);
+			m_txtName.text = text2;
 		}
 		CommonItemIconUIController commonItemIconUIController = null;
 		if (m_itemshow.transform.childCount > 0)
@@ -99,23 +99,23 @@ public class BFMissionItemUIController : MonoBehaviour
 			gameObject.transform.SetParent(m_itemshow.transform, worldPositionStays: false);
 			commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
 		}
-		commonItemIconUIController.SetActiveSafely(_1: false);
+		commonItemIconUIController.SetActiveSafely(p2: false);
 		if (m_curMission != null)
 		{
 			m_temBagItems.Clear();
 			CommonLogicUtil.ConvertDropIdToBagItemBaseImp(m_curMission.DropReward, m_temBagItems);
 			if (m_temBagItems.Count > 0)
 			{
-				commonItemIconUIController.SetActiveSafely(_1: true);
+				commonItemIconUIController.SetActiveSafely(p2: true);
 				commonItemIconUIController.SetItemInfo(m_temBagItems.get_Item(0));
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}
 		}
 	}
 
-	private bool IsNotGotoMission(MissionCompleteCondInfo _1)
+	private bool IsNotGotoMission(MissionCompleteCondInfo p1)
 	{
-		return _1.CondType == MissionCompleteCondType.MissionCompleteCondType_PlayerLoginDays;
+		return p1.CondType == MissionCompleteCondType.MissionCompleteCondType_PlayerLoginDays;
 	}
 
 	private void OnBtnClick()

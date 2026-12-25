@@ -12,7 +12,7 @@ public class BattleResultMoziBoss : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_bossBattleId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_bossBattleId = GameStaticVar.gamePlayer._0024KKd(0);
 	}
 
 	protected override bool IsLevelCompleted()
@@ -31,9 +31,9 @@ public class BattleResultMoziBoss : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(MoziRoadBossBattleStartNetTask _1)
+	protected void OnNetTaskEnd(MoziRoadBossBattleStartNetTask p1)
 	{
-		HandleRestartBattleNetTask(_1.IsNetworkError, _1.Result);
+		HandleRestartBattleNetTask(p1.IsNetworkError, p1.Result);
 	}
 
 	protected override void OnStartResult()

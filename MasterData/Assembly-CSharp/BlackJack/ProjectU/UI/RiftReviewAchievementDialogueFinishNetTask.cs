@@ -7,9 +7,9 @@ public class RiftReviewAchievementDialogueFinishNetTask : NetWorkTaskBase
 {
 	private int m_dialogueID;
 
-	public RiftReviewAchievementDialogueFinishNetTask(int _1)
+	public RiftReviewAchievementDialogueFinishNetTask(int p1)
 	{
-		m_dialogueID = _1;
+		m_dialogueID = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,9 +36,9 @@ public class RiftReviewAchievementDialogueFinishNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendRiftReviewAchievementDialogueFinishReq(m_dialogueID);
 	}
 
-	private void OnRiftReviewBattleSectionFinished(int _1, int _1)
+	private void OnRiftReviewBattleSectionFinished(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 }

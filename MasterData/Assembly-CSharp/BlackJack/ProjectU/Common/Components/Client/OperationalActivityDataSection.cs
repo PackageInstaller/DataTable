@@ -6,19 +6,19 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class OperationalActivityDataSection : OperationalActivityDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		OperationalActivityDataSectionNtf operationalActivityDataSectionNtf = _1 as OperationalActivityDataSectionNtf;
+		OperationalActivityDataSectionNtf operationalActivityDataSectionNtf = p1 as OperationalActivityDataSectionNtf;
 		foreach (ProOperationalActivityInfo info in operationalActivityDataSectionNtf.Infos)
 		{
-			OperationalActivityInfoBase operationalActivityInfoBase = PBTransformer._0024hcB(info);
+			OperationalActivityInfoBase operationalActivityInfoBase = PBTransformer._0024OCB(info);
 			if (operationalActivityInfoBase != null)
 			{
 				m_operationalActivityInfos.Add(operationalActivityInfoBase);
 			}
 		}
 		m_isBackFlowClosed = operationalActivityDataSectionNtf.IsBackFlowClosed;
-		_0024Kcb((ushort)operationalActivityDataSectionNtf.Version, (ushort)operationalActivityDataSectionNtf.Version);
+		_0024PCb((ushort)operationalActivityDataSectionNtf.Version, (ushort)operationalActivityDataSectionNtf.Version);
 	}
 }

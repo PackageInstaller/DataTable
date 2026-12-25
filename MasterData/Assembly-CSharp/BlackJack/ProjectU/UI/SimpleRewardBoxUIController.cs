@@ -18,16 +18,16 @@ public class SimpleRewardBoxUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Init(Action<int> _1)
+	public void Init(Action<int> p1)
 	{
 		EventOnButtonClick = null;
-		EventOnButtonClick += _1;
+		EventOnButtonClick += p1;
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_index = _1;
+		m_index = p1;
 	}
 
 	private void OnButtonClick()

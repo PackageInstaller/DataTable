@@ -67,9 +67,9 @@ public class ComposeEnchantFliterUIController : UIControllerBase
 
 	public event Action<EnchantmentResonanceInfoFliter> EventOnConfrim;
 
-	public void UpdateView(EnchantmentResonanceInfoFliter _1)
+	public void UpdateView(EnchantmentResonanceInfoFliter p1)
 	{
-		m_infoFliter = _1;
+		m_infoFliter = p1;
 		m_panelStateCtrl.SetToUIStateExtra("Show");
 		UpdateAllBtnState();
 	}
@@ -113,12 +113,12 @@ public class ComposeEnchantFliterUIController : UIControllerBase
 		SetSingleBtnState(m_receiptNo, m_infoFliter.m_noReceipe);
 	}
 
-	private void SetSingleBtnState(Button _1, bool _1)
+	private void SetSingleBtnState(Button p1, bool p2)
 	{
-		CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
+		CommonUIStateController component = p1.GetComponent<CommonUIStateController>();
 		if ((bool)component)
 		{
-			component.SetToUIStateExtra(_1 ? "Select" : "Unselect", true);
+			component.SetToUIStateExtra(p2 ? "Select" : "Unselect", p2: true);
 		}
 	}
 
@@ -127,43 +127,43 @@ public class ComposeEnchantFliterUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_rarityAll.onClick.AddListener(() =>
 		{
-			SeRarity(_1: true, Rarity.Rarity_None);
+			SeRarity(p1: true, Rarity.Rarity_None);
 		});
 		m_raritySsr.onClick.AddListener(() =>
 		{
-			SeRarity(_1: false, Rarity.Rarity_SSR);
+			SeRarity(p1: false, Rarity.Rarity_SSR);
 		});
 		m_raritySr.onClick.AddListener(() =>
 		{
-			SeRarity(_1: false, Rarity.Rarity_SR);
+			SeRarity(p1: false, Rarity.Rarity_SR);
 		});
 		m_rarityR.onClick.AddListener(() =>
 		{
-			SeRarity(_1: false, Rarity.Rarity_R);
+			SeRarity(p1: false, Rarity.Rarity_R);
 		});
 		m_rarityN.onClick.AddListener(() =>
 		{
-			SeRarity(_1: false, Rarity.Rarity_N);
+			SeRarity(p1: false, Rarity.Rarity_N);
 		});
 		m_equiptAll.onClick.AddListener(() =>
 		{
-			SetEquiptType(_1: true, CharacterEquipType.CharacterEquipType_Cuirass);
+			SetEquiptType(p1: true, CharacterEquipType.CharacterEquipType_Cuirass);
 		});
 		m_equiptHead.onClick.AddListener(() =>
 		{
-			SetEquiptType(_1: false, CharacterEquipType.CharacterEquipType_Cuirass);
+			SetEquiptType(p1: false, CharacterEquipType.CharacterEquipType_Cuirass);
 		});
 		m_equiptBody.onClick.AddListener(() =>
 		{
-			SetEquiptType(_1: false, CharacterEquipType.CharacterEquipType_Helmet);
+			SetEquiptType(p1: false, CharacterEquipType.CharacterEquipType_Helmet);
 		});
 		m_equiptwaist.onClick.AddListener(() =>
 		{
-			SetEquiptType(_1: false, CharacterEquipType.CharacterEquipType_Hangings);
+			SetEquiptType(p1: false, CharacterEquipType.CharacterEquipType_Hangings);
 		});
 		m_equiptHand.onClick.AddListener(() =>
 		{
-			SetEquiptType(_1: false, CharacterEquipType.CharacterEquipType_Utensil);
+			SetEquiptType(p1: false, CharacterEquipType.CharacterEquipType_Utensil);
 		});
 		m_receiptAll.onClick.AddListener(OnReceiptAll);
 		m_receiptMat.onClick.AddListener(OnReceiptMatEnough);
@@ -173,9 +173,9 @@ public class ComposeEnchantFliterUIController : UIControllerBase
 		m_confirmButton.onClick.AddListener(OnConfirmCb);
 	}
 
-	private void SeRarity(bool _1, Rarity _1)
+	private void SeRarity(bool p1, Rarity p2)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_infoFliter.m_rarityAll = true;
 			m_infoFliter.m_raritySSR = false;
@@ -186,7 +186,7 @@ public class ComposeEnchantFliterUIController : UIControllerBase
 		else
 		{
 			m_infoFliter.m_rarityAll = false;
-			switch (_1)
+			switch (p2)
 			{
 			case Rarity.Rarity_SSR:
 				m_infoFliter.m_raritySSR = !m_infoFliter.m_raritySSR;
@@ -209,9 +209,9 @@ public class ComposeEnchantFliterUIController : UIControllerBase
 		UpdateAllBtnState();
 	}
 
-	private void SetEquiptType(bool _1, CharacterEquipType _1)
+	private void SetEquiptType(bool p1, CharacterEquipType p2)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_infoFliter.m_characterEquipAll = true;
 			m_infoFliter.m_characterCuirass = false;
@@ -222,7 +222,7 @@ public class ComposeEnchantFliterUIController : UIControllerBase
 		else
 		{
 			m_infoFliter.m_characterEquipAll = false;
-			switch (_1)
+			switch (p2)
 			{
 			case CharacterEquipType.CharacterEquipType_Cuirass:
 				m_infoFliter.m_characterCuirass = !m_infoFliter.m_characterCuirass;
@@ -288,7 +288,7 @@ public class ComposeEnchantFliterUIController : UIControllerBase
 	private void ClosePanel()
 	{
 		m_panelStateCtrl.SetToUIStateExtra("Close");
-		m_panelStateCtrl.SetActiveSafely(_1: false);
+		m_panelStateCtrl.SetActiveSafely(p2: false);
 	}
 
 	private void OnConfirmCb()

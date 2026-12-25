@@ -29,7 +29,7 @@ public class TravelBookCard : BaseTravelBookCard
 		m_imgBook.sprite = null;
 	}
 
-	public void Inflate(int _1, int _1)
+	public void Inflate(int p1, int p2)
 	{
 		if (NoteVO == null)
 		{
@@ -37,20 +37,20 @@ public class TravelBookCard : BaseTravelBookCard
 			return;
 		}
 		m_txtName.text = NoteVO.GetLocName();
-		SetTextProgress(_1, _1);
+		SetTextProgress(p1, p2);
 		m_imgBook.sprite = AssetUtility.GetSprite(NoteVO.BookImg);
 		m_imgBook.SetAlpha((m_imgBook.sprite == null) ? 0.1f : 1f);
 	}
 
-	public void SetTextProgress(int _1, int _1)
+	public void SetTextProgress(int p1, int p2)
 	{
-		m_txtNum.text = _1 + "/" + _1;
-		m_txtNum.gameObject.SetActiveSafely(_1 <= 0 || _1 < _1);
-		m_txtEnd.gameObject.SetActiveSafely(_1 > 0 && _1 >= _1);
+		m_txtNum.text = p1 + "/" + p2;
+		m_txtNum.gameObject.SetActiveSafely(p2 <= 0 || p1 < p2);
+		m_txtEnd.gameObject.SetActiveSafely(p2 > 0 && p1 >= p2);
 	}
 
-	public void SetRedPointActive(bool _1)
+	public void SetRedPointActive(bool p1)
 	{
-		m_redpoint.SetActiveSafely(_1);
+		m_redpoint.SetActiveSafely(p1);
 	}
 }

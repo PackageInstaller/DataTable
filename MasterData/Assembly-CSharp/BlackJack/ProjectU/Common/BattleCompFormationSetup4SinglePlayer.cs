@@ -4,47 +4,47 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompFormationSetup4SinglePlayer : BattleCompFormationSetupBase
 {
-	public BattleCompFormationSetup4SinglePlayer(IBattleCompOwner _1, List<PlayerTeamBattleFormationInfo> _1, uint _1)
-		: base(_1, _1, _1)
+	public BattleCompFormationSetup4SinglePlayer(IBattleCompOwner p1, List<PlayerTeamBattleFormationInfo> p2, uint p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
 		if (m_playerInitFormations.Count != 1)
 		{
-			DebugUtility._0024rdb("BattleCompFormationSetup4SinglePlayer::Init fail m_playerInitFormations.Count != 1");
+			DebugUtility._0024WDb("BattleCompFormationSetup4SinglePlayer::Init fail m_playerInitFormations.Count != 1");
 			return false;
 		}
 		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = m_playerInitFormations.get_Item(0);
 		if (playerTeamBattleFormationInfo.m_battleCamp != BattleCamp.Attack)
 		{
-			DebugUtility._0024rdb("BattleCompFormationSetup4SinglePlayer::Init fail playerInitFormation.m_battleCamp != BattleCamp.Attack");
+			DebugUtility._0024WDb("BattleCompFormationSetup4SinglePlayer::Init fail playerInitFormation.m_battleCamp != BattleCamp.Attack");
 			return false;
 		}
 		if (playerTeamBattleFormationInfo.m_controllerId != ControllerId.ControllerId_AttackPlayer0)
 		{
-			DebugUtility._0024rdb("BattleCompFormationSetup4SinglePlayer::Init fail playerInitFormation.m_controllerId != ControllerId.ControllerId_AttackPlayer0");
+			DebugUtility._0024WDb("BattleCompFormationSetup4SinglePlayer::Init fail playerInitFormation.m_controllerId != ControllerId.ControllerId_AttackPlayer0");
 			return false;
 		}
 		return true;
 	}
 
-	public override bool _0024OxC(BattleTeamPlayer _1)
+	public override bool _0024pyC(BattleTeamPlayer p1)
 	{
-		return _0024dMA(_1) >= _0024zXC();
+		return _0024tMA(p1) >= _0024ZYC();
 	}
 
-	public override bool _0024pxC(BattleTeamPlayer _1)
+	public override bool _0024PyC(BattleTeamPlayer p1)
 	{
-		return _0024dMA(_1, _1: true) >= 3;
+		return _0024tMA(p1, p2: true) >= 3;
 	}
 
-	protected override List<BattleTeamPlayer> _0024PxC()
+	protected override List<BattleTeamPlayer> _0024qyC()
 	{
 		if (m_curWorkingTeamList.Count == 0 && m_attackPlayerTeamList.Count > 0)
 		{
@@ -53,21 +53,21 @@ public class BattleCompFormationSetup4SinglePlayer : BattleCompFormationSetupBas
 		return null;
 	}
 
-	protected override bool _0024qxC(BattleTeamPlayer _1)
+	protected override bool _0024QyC(BattleTeamPlayer p1)
 	{
-		if (_1._0024hHA()._0024iyA())
+		if (p1._0024VHA()._0024cYA())
 		{
-			if (_0024dMA(_1) <= _0024zXC())
+			if (_0024tMA(p1) <= _0024ZYC())
 			{
-				return _0024dMA(_1) >= m_compBasicCtx._0024dDC().AttackTeamFormationMin;
+				return _0024tMA(p1) >= m_compBasicCtx._0024yeC().AttackTeamFormationMin;
 			}
 			return false;
 		}
-		if (_1._0024hHA()._0024IyA())
+		if (p1._0024VHA()._0024CYA())
 		{
-			if (_0024dMA(_1) <= _0024ZXC())
+			if (_0024tMA(p1) <= _0024azC())
 			{
-				return _0024dMA(_1) >= m_compBasicCtx._0024dDC().DefendTeamFormationMin;
+				return _0024tMA(p1) >= m_compBasicCtx._0024yeC().DefendTeamFormationMin;
 			}
 			return false;
 		}

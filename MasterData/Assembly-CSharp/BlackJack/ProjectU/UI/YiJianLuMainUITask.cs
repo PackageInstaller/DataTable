@@ -15,7 +15,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).Name)
+public class YiJianLuMainUITask(string p1) : UITask(typeof(YiJianLuMainUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -67,13 +67,13 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 
 	public CurrencyItemUIController m_energyCtrl => m_uiCtrl.m_energyCtrl;
 
-	public static YiJianLuMainUITask StartTask(UIIntent _1, YiJianLuPage _1 = YiJianLuPage.Entry, int _1 = -1, Action _1 = null)
+	public static YiJianLuMainUITask StartTask(UIIntent p1, YiJianLuPage p2 = YiJianLuPage.Entry, int p3 = -1, Action p4 = null)
 	{
 		string name = typeof(YiJianLuMainUITask).Name;
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, name);
-		uIIntentReturnable.SetParam("page", _1);
-		uIIntentReturnable.SetParam("intentLevelId", _1);
-		YiJianLuMainUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as YiJianLuMainUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, name);
+		uIIntentReturnable.SetParam("page", p2);
+		uIIntentReturnable.SetParam("intentLevelId", p3);
+		YiJianLuMainUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) as YiJianLuMainUITask;
 		if (obj == null)
 		{
 			Debug.LogError($"start {name} error!");
@@ -81,11 +81,11 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		return obj;
 	}
 
-	public static YiJianLuMainUITask OpenYiJianLuUIThroughCampBook(YiJianLuPage _1 = YiJianLuPage.Entry, int _1 = -1)
+	public static YiJianLuMainUITask OpenYiJianLuUIThroughCampBook(YiJianLuPage p1 = YiJianLuPage.Entry, int p2 = -1)
 	{
 		CampBookUITask campBookUITask = CampBookUITask.StartUITask(WorldMapUITask.Instance.CurrentIntent, GameFunctionType.GameFunctionType_YiJianLu);
 		WorldMapUITask.Instance.Pause();
-		return StartTask(campBookUITask.CurrentIntent, _1, _1);
+		return StartTask(campBookUITask.CurrentIntent, p1, p2);
 	}
 
 	public void EnsureOutsideLayers()
@@ -94,12 +94,12 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		{
 			if (WorldMapUITask.Instance != null)
 			{
-				WorldMapUITask.Instance.ShowOrHideLayer(false);
+				WorldMapUITask.Instance.ShowOrHideLayer(p1: false);
 				WorldMapUITask.Instance.Pause();
 			}
 			if (CampMapTask.Instance != null)
 			{
-				CampMapTask.Instance.m_mapHudTask.ShowOrHideLayer(false);
+				CampMapTask.Instance.m_mapHudTask.ShowOrHideLayer(p1: false);
 				CampMapTask.PauseHudUITask();
 			}
 		}
@@ -109,35 +109,35 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		}
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[YiJianLuMainUITask] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[YiJianLuMainUITask] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[YiJianLuMainUITask] {_1}");
+			Debug.Log($"[YiJianLuMainUITask] {p1}");
 		}
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[YiJianLuMainUITask] {_1}");
+		Debug.LogError($"[YiJianLuMainUITask] {p1}");
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1, _1: true);
+		InitData(p1, p2: true);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1, _1: false);
+		InitData(p1, p2: false);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -150,9 +150,9 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		base.OnPause();
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -205,7 +205,7 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		m_levelGraphUICtrl = m_uiCtrlArray[1] as YiJianLuLevelGraphUICtrl;
 		m_levelGraphUICtrl.EventOnNodeViewClicked += OnLevelNodeViewClicked;
 		m_levelGraphUICtrl.Init(m_levelNodeManager);
-		m_playerContext.GamePlayer._0024lod(OnEnergyChanged);
+		m_playerContext.GamePlayer._0024npd(OnEnergyChanged);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -215,7 +215,7 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		{
 			m_levelGraphUICtrl.EventOnNodeViewClicked -= OnLevelNodeViewClicked;
 		}
-		m_playerContext.GamePlayer._0024Lod(OnEnergyChanged);
+		m_playerContext.GamePlayer._0024Npd(OnEnergyChanged);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -239,14 +239,14 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		{
 			if (m_page == YiJianLuPage.Entry)
 			{
-				PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: true), _1: true, delegate
+				PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 				{
-					m_uiCtrl.SwitchPage(YiJianLuPage.Entry, false);
+					m_uiCtrl.SwitchPage(YiJianLuPage.Entry, p2: false);
 				});
 			}
 			else if (m_page == YiJianLuPage.LevelGraph)
 			{
-				m_uiCtrl.SwitchPage(YiJianLuPage.LevelGraph, _1: false, delegate
+				m_uiCtrl.SwitchPage(YiJianLuPage.LevelGraph, p2: false, (bool p1) =>
 				{
 					m_levelGraphUICtrl.ScrollToNodeViewGroupByLevelId((m_selectLevelInfo == null) ? (-1) : m_selectLevelInfo.ID);
 				});
@@ -265,7 +265,7 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		m_timeTicker -= Time.unscaledDeltaTime;
 		if (m_timeTicker < 0.0001f)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter);
 			if (iLBOperationalActivityBase != null)
 			{
 				m_activityInfo = iLBOperationalActivityBase;
@@ -274,7 +274,7 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		}
 	}
 
-	private void OnStoreButtonClick(UIControllerBase _1)
+	private void OnStoreButtonClick(UIControllerBase p1)
 	{
 		int storeId = YiJianLuHelper.GetStoreId(m_chapterId);
 		if (storeId != 0)
@@ -287,30 +287,30 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		}
 	}
 
-	public void OnCloseBtnClick(UIControllerBase _1)
+	public void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Quit();
 	}
 
-	public void OnEntryBtnClick(UIControllerBase _1)
+	public void OnEntryBtnClick(UIControllerBase p1)
 	{
-		if (YiJianLuHelper.CheckOpen(_1: true))
+		if (YiJianLuHelper.CheckOpen(p1: true))
 		{
 			if (m_chapterId == -1)
 			{
-				Log("No available chapter!", _1: true);
+				Log("No available chapter!", p2: true);
 				TipWindowUITask.ShowTipWindow("No available chapter!");
 			}
 			else
 			{
 				m_page = YiJianLuPage.LevelGraph;
-				m_uiCtrl.SwitchPage(m_page, true);
-				RefreshViews(_1: true);
+				m_uiCtrl.SwitchPage(m_page, p2: true);
+				RefreshViews(p1: true);
 			}
 		}
 	}
 
-	public void OnBookBtnClick(UIControllerBase _1)
+	public void OnBookBtnClick(UIControllerBase p1)
 	{
 		YiJianLuBookUITask.StartTask(new YiJianLuBookUIParam
 		{
@@ -318,34 +318,34 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		});
 	}
 
-	public void OnBookAchievementGetReward(int _1)
+	public void OnBookAchievementGetReward(int p1)
 	{
 		RefreshBookAchievementRedPoint();
 	}
 
-	public void OnSelectChapterBtnClick(UIControllerBase _1)
+	public void OnSelectChapterBtnClick(UIControllerBase p1)
 	{
 		YiJianLuChapterSelectUITask.StartTask(new YiJianLuChapterSelectUIParam
 		{
 			OnChapterSelect = OnChapterSelect
 		});
-		YiJianLuHelper.CheckActivity((m_activityInfo != null) ? m_activityInfo._0024pIe() : 0);
-		RefreshWeekGuide(_1: false);
+		YiJianLuHelper.CheckActivity((m_activityInfo != null) ? m_activityInfo._0024eke() : 0);
+		RefreshWeekGuide(p1: false);
 	}
 
-	public void OnChapterSelect(int _1)
+	public void OnChapterSelect(int p1)
 	{
-		SaveChapterId(_1, (int num) =>
+		SaveChapterId(p1, (int p2) =>
 		{
-			ConfigDataSwordCompetitionChapterInfo configDataSwordCompetitionChapterInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionChapterInfo(num);
-			FillLevelNodeManager(configDataSwordCompetitionChapterInfo, _1: true);
-			RefreshViews(_1: true);
+			ConfigDataSwordCompetitionChapterInfo configDataSwordCompetitionChapterInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionChapterInfo(p2);
+			FillLevelNodeManager(configDataSwordCompetitionChapterInfo, p2: true);
+			RefreshViews(p1: true);
 		});
 	}
 
-	public void OnLevelNodeViewClicked(YiJianLuLevelNodeView _1)
+	public void OnLevelNodeViewClicked(YiJianLuLevelNodeView p1)
 	{
-		YiJianLuLevelNodeVO nodeVO = _1.NodeVO;
+		YiJianLuLevelNodeVO nodeVO = p1.NodeVO;
 		if (nodeVO == null)
 		{
 			return;
@@ -359,28 +359,28 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 			{
 				m_selectLevelInfo = levelInfo;
 				m_uiCtrl.ShowLevelInfo(m_selectLevelInfo);
-				m_levelGraphUICtrl.SelectOneNodeView(m_selectLevelInfo.ID, _1: false);
+				m_levelGraphUICtrl.SelectOneNodeView(m_selectLevelInfo.ID, p2: false);
 			}
 		}
 	}
 
-	public void OnEnergyChanged(int _1, int _1)
+	public void OnEnergyChanged(int p1, int p2)
 	{
 		m_energyCtrl.ShowEnergy();
 	}
 
-	public void OnStartLevelBtnClick(UIControllerBase _1)
+	public void OnStartLevelBtnClick(UIControllerBase p1)
 	{
-		if (m_selectLevelInfo == null || !YiJianLuHelper.CheckOpen(_1: true))
+		if (m_selectLevelInfo == null || !YiJianLuHelper.CheckOpen(p1: true))
 		{
 			return;
 		}
 		int iD = m_selectLevelInfo.ID;
-		bool flag = m_playerContext.GamePlayer._0024pBe(iD, out var _2);
-		Log($"Start level {iD} {m_selectLevelInfo.Name}, code {_2}");
+		bool flag = m_playerContext.GamePlayer._0024rCe(iD, out var p2);
+		Log($"Start level {iD} {m_selectLevelInfo.Name}, code {p2}");
 		if (!flag)
 		{
-			CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
+			CommonUtility.ShowErroCodesStringInfoAndSpecial(p2);
 			return;
 		}
 		switch (m_selectLevelInfo.SwordCompetitionType)
@@ -394,9 +394,9 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		}
 	}
 
-	public void OnDialogLevelStartResp(Task _1)
+	public void OnDialogLevelStartResp(Task p1)
 	{
-		if (_1 is YiJianLuLevelStartNetTask { IsNetworkError: false, Result: var result } yiJianLuLevelStartNetTask)
+		if (p1 is YiJianLuLevelStartNetTask { IsNetworkError: false, Result: var result } yiJianLuLevelStartNetTask)
 		{
 			if (result == 0)
 			{
@@ -408,7 +408,7 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 					ShowRewardUITask.StartUITask(yiJianLuLevelStartNetTask.Rewards);
 				}
 				m_selectLevelInfo = m_levelNodeManager.FindDefaultDisplayLevelNodeInfo();
-				RefreshViews(_1: true);
+				RefreshViews(p1: true);
 			}
 			else
 			{
@@ -421,19 +421,19 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		}
 	}
 
-	public void InitData(UIIntent _1, bool _1)
+	public void InitData(UIIntent p1, bool p2)
 	{
-		Log("InitData isInit " + _1);
-		if (_1)
+		Log("InitData isInit " + p2);
+		if (p2)
 		{
-			m_page = (_1 as UIIntentCustom).GetStructParam<YiJianLuPage>("page");
+			m_page = (p1 as UIIntentCustom).GetStructParam<YiJianLuPage>("page");
 		}
-		LoadChapterId(_1);
+		LoadChapterId(p2);
 	}
 
-	public void SaveChapterId(int _1, Action<int> _1)
+	public void SaveChapterId(int p1, Action<int> p2)
 	{
-		YiJianLuSelectChapterNetTask yiJianLuSelectChapterNetTask = new YiJianLuSelectChapterNetTask(_1);
+		YiJianLuSelectChapterNetTask yiJianLuSelectChapterNetTask = new YiJianLuSelectChapterNetTask(p1);
 		yiJianLuSelectChapterNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is YiJianLuSelectChapterNetTask { IsNetworkError: false, Result: var result } yiJianLuSelectChapterNetTask2)
@@ -441,9 +441,9 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 				if (result == 0)
 				{
 					m_chapterId = yiJianLuSelectChapterNetTask2.ChapterId;
-					if (_1 != null)
+					if (p2 != null)
 					{
-						_1(yiJianLuSelectChapterNetTask2.ChapterId);
+						p2(yiJianLuSelectChapterNetTask2.ChapterId);
 					}
 					Log($"Save chapter {m_chapterId} OK");
 				}
@@ -460,28 +460,28 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		yiJianLuSelectChapterNetTask.Start();
 	}
 
-	public void LoadChapterId(bool _1)
+	public void LoadChapterId(bool p1)
 	{
 		List<ConfigDataSwordCompetitionChapterInfo> displayChapterInfos = YiJianLuHelper.GetDisplayChapterInfos();
 		if (displayChapterInfos.IsNullOrEmpty())
 		{
-			Log("Load chapter but empty chapterDataList", _1: true);
+			Log("Load chapter but empty chapterDataList", p2: true);
 			m_chapterId = -1;
-			FillLevelNodeManager(null, _1);
+			FillLevelNodeManager(null, p1);
 			return;
 		}
-		m_chapterId = m_playerContext.GamePlayer._0024RBe();
+		m_chapterId = m_playerContext.GamePlayer._0024TCe();
 		Log($"Load chapter {m_chapterId}");
 		ConfigDataSwordCompetitionChapterInfo configDataSwordCompetitionChapterInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionChapterInfo(m_chapterId);
 		if (configDataSwordCompetitionChapterInfo == null || !configDataSwordCompetitionChapterInfo.IsOpened || !YiJianLuHelper.IsChapterUnlock(configDataSwordCompetitionChapterInfo))
 		{
-			Log($"Load chapter {m_chapterId} invalid, auto redirect...", _1: true);
-			ConfigDataSwordCompetitionChapterInfo configDataSwordCompetitionChapterInfo2 = displayChapterInfos.FirstOrDefault((ConfigDataSwordCompetitionChapterInfo configDataSwordCompetitionChapterInfo3) => YiJianLuHelper.IsChapterUnlock(configDataSwordCompetitionChapterInfo3));
+			Log($"Load chapter {m_chapterId} invalid, auto redirect...", p2: true);
+			ConfigDataSwordCompetitionChapterInfo configDataSwordCompetitionChapterInfo2 = displayChapterInfos.FirstOrDefault((ConfigDataSwordCompetitionChapterInfo p2) => YiJianLuHelper.IsChapterUnlock(p2));
 			if (configDataSwordCompetitionChapterInfo2 != null)
 			{
-				SaveChapterId(configDataSwordCompetitionChapterInfo2.ID, (int num) =>
+				SaveChapterId(configDataSwordCompetitionChapterInfo2.ID, (int p2) =>
 				{
-					FillLevelNodeManager(ConfigDataLoader.Instance.GetConfigDataSwordCompetitionChapterInfo(num), _1);
+					FillLevelNodeManager(ConfigDataLoader.Instance.GetConfigDataSwordCompetitionChapterInfo(p2), p1);
 				});
 			}
 			else
@@ -489,71 +489,71 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 				m_chapterId = -1;
 			}
 		}
-		FillLevelNodeManager(configDataSwordCompetitionChapterInfo, _1);
+		FillLevelNodeManager(configDataSwordCompetitionChapterInfo, p1);
 	}
 
-	private void FillLevelNodeManager(ConfigDataSwordCompetitionChapterInfo _1, bool _1)
+	private void FillLevelNodeManager(ConfigDataSwordCompetitionChapterInfo p1, bool p2)
 	{
-		List<ConfigDataSwordCompetitionPointInfo> levelInfos = _1.GetLevelInfos();
+		List<ConfigDataSwordCompetitionPointInfo> levelInfos = p1.GetLevelInfos();
 		m_levelNodeManager.Fill(levelInfos);
-		if (_1)
+		if (p2)
 		{
 			m_selectLevelInfo = m_levelNodeManager.FindDefaultDisplayLevelNodeInfo();
 		}
 	}
 
-	public void StartLevelByDialog(ConfigDataSwordCompetitionPointInfo _1)
+	public void StartLevelByDialog(ConfigDataSwordCompetitionPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		int levelId = _1.ID;
-		if (ConfigDataLoader.Instance.GetConfigDataDialogueInfo(_1.DialogPointId) == null)
+		int levelId = p1.ID;
+		if (ConfigDataLoader.Instance.GetConfigDataDialogueInfo(p1.DialogPointId) == null)
 		{
-			string text = $"Not exist DialogueInfo config '{_1.DialogPointId}'!";
-			Log(text, _1: true);
-			TipWindowUITask.ShowTipWindow(text);
+			string p2 = $"Not exist DialogueInfo config '{p1.DialogPointId}'!";
+			Log(p2, p2: true);
+			TipWindowUITask.ShowTipWindow(p2);
 			return;
 		}
-		ConfigDataCutInVideo beforeBattleVideoInfo = _1.GetBeforeBattleVideoInfo();
+		ConfigDataCutInVideo beforeBattleVideoInfo = p1.GetBeforeBattleVideoInfo();
 		if (beforeBattleVideoInfo != null)
 		{
 			CommonUITask.Instance.m_videoCtrl.StartPlayVideo(beforeBattleVideoInfo, () =>
 			{
-				Log($"Finish beforeVideo, level {levelId} {_1.Name}");
-				PlayDialog(_1);
+				Log($"Finish beforeVideo, level {levelId} {p1.Name}");
+				PlayDialog(p1);
 			});
 		}
 		else
 		{
-			PlayDialog(_1);
+			PlayDialog(p1);
 		}
 	}
 
-	private void PlayDialog(ConfigDataSwordCompetitionPointInfo _1)
+	private void PlayDialog(ConfigDataSwordCompetitionPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		int levelId = _1.ID;
-		int dialogPointId = _1.DialogPointId;
-		Action<int> sendRequest = (int num) =>
+		int levelId = p1.ID;
+		int dialogPointId = p1.DialogPointId;
+		Action<int> sendRequest = (int p2) =>
 		{
-			YiJianLuLevelStartNetTask yiJianLuLevelStartNetTask = new YiJianLuLevelStartNetTask(num);
+			YiJianLuLevelStartNetTask yiJianLuLevelStartNetTask = new YiJianLuLevelStartNetTask(p2);
 			yiJianLuLevelStartNetTask.EventOnStop += OnDialogLevelStartResp;
 			yiJianLuLevelStartNetTask.Start();
 		};
 		DialogUITask.StartDialogUITask(dialogPointId, DialogCallType.Normal, (int num) =>
 		{
-			Log($"Finish dialogue, level {levelId} {_1.Name}, optionIndex {num}");
-			ConfigDataCutInVideo afterBattleVideoInfo = _1.GetAfterBattleVideoInfo();
+			Log($"Finish dialogue, level {levelId} {p1.Name}, optionIndex {num}");
+			ConfigDataCutInVideo afterBattleVideoInfo = p1.GetAfterBattleVideoInfo();
 			if (afterBattleVideoInfo != null)
 			{
 				CommonUITask.Instance.m_videoCtrl.StartPlayVideo(afterBattleVideoInfo, () =>
 				{
-					Log($"Finish afterVideo, level {levelId} {_1.Name}");
+					Log($"Finish afterVideo, level {levelId} {p1.Name}");
 					sendRequest(levelId);
 				});
 			}
@@ -564,26 +564,26 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		});
 	}
 
-	public void StartLevelByBattle(ConfigDataSwordCompetitionPointInfo _1)
+	public void StartLevelByBattle(ConfigDataSwordCompetitionPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		ConfigDataSwordCompetitionBattleInfo battleInfo = _1.BattleInfo;
+		ConfigDataSwordCompetitionBattleInfo battleInfo = p1.BattleInfo;
 		if (battleInfo == null)
 		{
-			string text = $"Not exist SwordCompetitionBattleInfo config '{_1.SwordCompetitionBattleId}'!";
-			Log(text, _1: true);
-			TipWindowUITask.ShowTipWindow(text);
+			string p2 = $"Not exist SwordCompetitionBattleInfo config '{p1.SwordCompetitionBattleId}'!";
+			Log(p2, p2: true);
+			TipWindowUITask.ShowTipWindow(p2);
 			return;
 		}
 		int battleSceneId = battleInfo.BattleSceneId;
-		int iD = _1.ID;
+		int iD = p1.ID;
 		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, battleSceneId))
 		{
-			int num = ((!YiJianLuHelper.IsLevelCompleted(_1)) ? battleInfo.FirstEnergySuccess : battleInfo.EnergySuccess);
-			if (!m_playerContext.GamePlayer._0024ZiD(num))
+			int p3 = ((!YiJianLuHelper.IsLevelCompleted(p1)) ? battleInfo.FirstEnergySuccess : battleInfo.EnergySuccess);
+			if (!m_playerContext.GamePlayer._0024BJD(p3))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
@@ -606,22 +606,22 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		ReturnPrevUITask();
 	}
 
-	public void RefreshViews(bool _1)
+	public void RefreshViews(bool p1)
 	{
 		m_energyCtrl.ShowEnergy();
 		ConfigDataSwordCompetitionChapterInfo configDataSwordCompetitionChapterInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionChapterInfo(m_chapterId);
 		m_uiCtrl.ShowChapterInfo(configDataSwordCompetitionChapterInfo, m_page);
 		if (m_levelNodeManager.IsEmpty())
 		{
-			Log("m_levelNodeManager IsEmpty!", _1: true);
+			Log("m_levelNodeManager IsEmpty!", p2: true);
 			m_uiCtrl.HideLevelInfo();
 			m_levelGraphUICtrl.HideAllGroups();
 		}
 		else
 		{
 			m_uiCtrl.ShowLevelInfo(m_selectLevelInfo);
-			int num = ((m_selectLevelInfo == null) ? (-1) : m_selectLevelInfo.ID);
-			m_levelGraphUICtrl.ShowGroups(num, _1);
+			int p2 = ((m_selectLevelInfo == null) ? (-1) : m_selectLevelInfo.ID);
+			m_levelGraphUICtrl.ShowGroups(p2, p1);
 		}
 		RefreshAllRedPoints();
 		RefreshWeekGuide(m_page != YiJianLuPage.Entry);
@@ -630,13 +630,13 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 	public void RefreshAllRedPoints()
 	{
 		RefreshBookAchievementRedPoint();
-		m_uiCtrl.m_storeRedMark.SetActiveSafely(m_activityInfo != null && StrangeMazeUtil.HasExchangeNewGood(m_activityInfo._0024pIe()));
+		m_uiCtrl.m_storeRedMark.SetActiveSafely(m_activityInfo != null && StrangeMazeUtil.HasExchangeNewGood(m_activityInfo._0024eke()));
 	}
 
 	public void RefreshBookAchievementRedPoint()
 	{
 		bool flag = YiJianLuHelper.HasYiJianLuBookAchievementRedPoint();
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_YIJIANLU_BOOK, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_YIJIANLU_BOOK, flag ? 1 : 0);
 		m_uiCtrl.m_redPointBook.SetActiveSafely(flag);
 	}
 
@@ -647,8 +647,8 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_YiJianLu");
 	}
 
-	private void RefreshWeekGuide(bool _1)
+	private void RefreshWeekGuide(bool p1)
 	{
-		m_uiCtrl.m_weekGuideRoot.SetActiveSafely(_1 && !YiJianLuHelper.IsActivityCheck((m_activityInfo != null) ? m_activityInfo._0024pIe() : 0));
+		m_uiCtrl.m_weekGuideRoot.SetActiveSafely(p1 && !YiJianLuHelper.IsActivityCheck((m_activityInfo != null) ? m_activityInfo._0024eke() : 0));
 	}
 }

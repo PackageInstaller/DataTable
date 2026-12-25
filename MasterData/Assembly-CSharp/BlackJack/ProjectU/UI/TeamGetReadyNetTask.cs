@@ -34,9 +34,9 @@ public class TeamGetReadyNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnTeamGetReadyAck(int _1)
+	private void OnTeamGetReadyAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

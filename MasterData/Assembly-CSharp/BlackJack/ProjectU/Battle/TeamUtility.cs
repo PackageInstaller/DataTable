@@ -7,12 +7,12 @@ public static class TeamUtility
 {
 	public static BattleTeamType GetHostTeamType()
 	{
-		return GetHostTeam()?._0024hHA() ?? BattleTeamType.Invalid;
+		return GetHostTeam()?._0024VHA() ?? BattleTeamType.Invalid;
 	}
 
 	public static int GetHostTeamId()
 	{
-		return GetHostTeam()?._0024GHA() ?? (-1);
+		return GetHostTeam()?._0024vHA() ?? (-1);
 	}
 
 	public static BattleTeamBase GetHostTeam()
@@ -20,210 +20,210 @@ public static class TeamUtility
 		return BattleStaticVar.hostTeam;
 	}
 
-	public static bool IsHostTeamId(int _1)
+	public static bool IsHostTeamId(int p1)
 	{
-		return _1 == GetHostTeamId();
+		return p1 == GetHostTeamId();
 	}
 
-	public static bool IsHostTeamActorId(int _1)
+	public static bool IsHostTeamActorId(int p1)
 	{
-		return IsHostTeamActor(BattleActorInfoManager.Instance.GetActor(_1));
+		return IsHostTeamActor(BattleActorInfoManager.Instance.GetActor(p1));
 	}
 
-	public static bool IsHostTeamActor(BattleActorInfo _1)
+	public static bool IsHostTeamActor(BattleActorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		return _1.TeamId == GetHostTeamId();
+		return p1.TeamId == GetHostTeamId();
 	}
 
-	public static bool IsHostTeam(BattleTeamBase _1)
+	public static bool IsHostTeam(BattleTeamBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		return _1._0024GHA() == GetHostTeamId();
+		return p1._0024vHA() == GetHostTeamId();
 	}
 
-	public static bool IsHostTeamType(BattleTeamType _1)
+	public static bool IsHostTeamType(BattleTeamType p1)
 	{
-		return _1 == GetHostTeamType();
+		return p1 == GetHostTeamType();
 	}
 
-	public static bool IsNpcTeamType(BattleTeamType _1)
+	public static bool IsNpcTeamType(BattleTeamType p1)
 	{
-		if (_1 != BattleTeamType.TeamANpc && _1 != BattleTeamType.TeamBNpc)
+		if (p1 != BattleTeamType.TeamANpc && p1 != BattleTeamType.TeamBNpc)
 		{
-			return _1 == BattleTeamType.TeamCNpc;
+			return p1 == BattleTeamType.TeamCNpc;
 		}
 		return true;
 	}
 
-	public static bool IsFriendTeamType(BattleTeamType _1)
+	public static bool IsFriendTeamType(BattleTeamType p1)
 	{
-		return IsFriendTeamType(_1, GetHostTeamType());
+		return IsFriendTeamType(p1, GetHostTeamType());
 	}
 
-	public static bool IsFriendTeamPlayerTeamType(BattleTeamType _1)
+	public static bool IsFriendTeamPlayerTeamType(BattleTeamType p1)
 	{
-		if (IsFriendTeamType(_1, GetHostTeamType()))
+		if (IsFriendTeamType(p1, GetHostTeamType()))
 		{
-			return !IsNpcTeamType(_1);
+			return !IsNpcTeamType(p1);
 		}
 		return false;
 	}
 
-	public static bool IsFriendTeamNpcTeamType(BattleTeamType _1)
+	public static bool IsFriendTeamNpcTeamType(BattleTeamType p1)
 	{
-		if (IsFriendTeamType(_1, GetHostTeamType()))
+		if (IsFriendTeamType(p1, GetHostTeamType()))
 		{
-			return IsNpcTeamType(_1);
+			return IsNpcTeamType(p1);
 		}
 		return false;
 	}
 
-	public static bool IsEnemyTeamPlayerTeamType(BattleTeamType _1)
+	public static bool IsEnemyTeamPlayerTeamType(BattleTeamType p1)
 	{
-		if (!IsFriendTeamType(_1, GetHostTeamType()))
+		if (!IsFriendTeamType(p1, GetHostTeamType()))
 		{
-			return !IsNpcTeamType(_1);
+			return !IsNpcTeamType(p1);
 		}
 		return false;
 	}
 
-	public static bool IsEnemyTeamNpcTeamType(BattleTeamType _1)
+	public static bool IsEnemyTeamNpcTeamType(BattleTeamType p1)
 	{
-		if (!IsFriendTeamType(_1, GetHostTeamType()))
+		if (!IsFriendTeamType(p1, GetHostTeamType()))
 		{
-			return IsNpcTeamType(_1);
+			return IsNpcTeamType(p1);
 		}
 		return false;
 	}
 
-	public static bool IsFriendTeamType(BattleTeamType _1, BattleTeamType _1)
+	public static bool IsFriendTeamType(BattleTeamType p1, BattleTeamType p2)
 	{
-		if (AnalizeTeamType(_1, out var _2, out var _) && AnalizeTeamType(_1, out var _4, out var _))
+		if (AnalizeTeamType(p1, out var p3, out var _) && AnalizeTeamType(p2, out var p5, out var _))
 		{
-			return _2 == _4;
+			return p3 == p5;
 		}
 		return false;
 	}
 
-	public static bool IsNpcActorId(int _1)
+	public static bool IsNpcActorId(int p1)
 	{
-		return IsNpcTeamType(GetActorTeamType(_1));
+		return IsNpcTeamType(GetActorTeamType(p1));
 	}
 
-	public static bool IsFriendTeamActorId(int _1)
+	public static bool IsFriendTeamActorId(int p1)
 	{
-		return IsFriendTeamType(GetActorTeamType(_1), GetHostTeamType());
+		return IsFriendTeamType(GetActorTeamType(p1), GetHostTeamType());
 	}
 
-	public static bool IsFriendTeamPlayerActorId(int _1)
+	public static bool IsFriendTeamPlayerActorId(int p1)
 	{
-		if (IsFriendTeamType(GetActorTeamType(_1), GetHostTeamType()))
+		if (IsFriendTeamType(GetActorTeamType(p1), GetHostTeamType()))
 		{
-			return !IsNpcActorId(_1);
+			return !IsNpcActorId(p1);
 		}
 		return false;
 	}
 
-	public static bool IsFriendTeamNpcActorId(int _1)
+	public static bool IsFriendTeamNpcActorId(int p1)
 	{
-		if (IsFriendTeamType(GetActorTeamType(_1), GetHostTeamType()))
+		if (IsFriendTeamType(GetActorTeamType(p1), GetHostTeamType()))
 		{
-			return IsNpcActorId(_1);
+			return IsNpcActorId(p1);
 		}
 		return false;
 	}
 
-	public static bool IsEnemyTeamPlayerActorId(int _1)
+	public static bool IsEnemyTeamPlayerActorId(int p1)
 	{
-		if (!IsFriendTeamType(GetActorTeamType(_1), GetHostTeamType()))
+		if (!IsFriendTeamType(GetActorTeamType(p1), GetHostTeamType()))
 		{
-			return !IsNpcActorId(_1);
+			return !IsNpcActorId(p1);
 		}
 		return false;
 	}
 
-	public static bool IsEnemyTeamNpcActorId(int _1)
+	public static bool IsEnemyTeamNpcActorId(int p1)
 	{
-		if (!IsFriendTeamType(GetActorTeamType(_1), GetHostTeamType()))
+		if (!IsFriendTeamType(GetActorTeamType(p1), GetHostTeamType()))
 		{
-			return IsNpcActorId(_1);
+			return IsNpcActorId(p1);
 		}
 		return false;
 	}
 
-	public static bool IsFriendTeamActorId(int _1, int _1)
+	public static bool IsFriendTeamActorId(int p1, int p2)
 	{
-		BattleTeamType actorTeamType = GetActorTeamType(_1);
-		BattleTeamType actorTeamType2 = GetActorTeamType(_1);
-		if (AnalizeTeamType(actorTeamType, out var _2, out var _) && AnalizeTeamType(actorTeamType2, out var _4, out var _))
+		BattleTeamType actorTeamType = GetActorTeamType(p1);
+		BattleTeamType actorTeamType2 = GetActorTeamType(p2);
+		if (AnalizeTeamType(actorTeamType, out var p3, out var _) && AnalizeTeamType(actorTeamType2, out var p5, out var _))
 		{
-			return _2 == _4;
+			return p3 == p5;
 		}
 		return false;
 	}
 
-	public static BattleTeamType GetActorTeamType(int _1)
+	public static BattleTeamType GetActorTeamType(int p1)
 	{
-		return BattleActorInfoManager.Instance.GetActor(_1)?.TeamType ?? BattleTeamType.Invalid;
+		return BattleActorInfoManager.Instance.GetActor(p1)?.TeamType ?? BattleTeamType.Invalid;
 	}
 
-	private static bool AnalizeTeamType(BattleTeamType _1, out BattleTeamType _1, out bool _1)
+	private static bool AnalizeTeamType(BattleTeamType p1, out BattleTeamType p2, out bool p3)
 	{
-		_1 = IsNpcTeamType(_1);
-		_1 = _1;
-		switch (_1)
+		p3 = IsNpcTeamType(p1);
+		p2 = p1;
+		switch (p1)
 		{
 		case BattleTeamType.TeamA:
 		case BattleTeamType.TeamANpc:
-			_1 = BattleTeamType.TeamA;
+			p2 = BattleTeamType.TeamA;
 			return true;
 		case BattleTeamType.TeamB:
 		case BattleTeamType.TeamBNpc:
-			_1 = BattleTeamType.TeamB;
+			p2 = BattleTeamType.TeamB;
 			return true;
 		case BattleTeamType.TeamC:
 		case BattleTeamType.TeamCNpc:
-			_1 = BattleTeamType.TeamC;
+			p2 = BattleTeamType.TeamC;
 			return true;
 		default:
 			return false;
 		}
 	}
 
-	public static bool IsSameTeam(int _1, int _1)
+	public static bool IsSameTeam(int p1, int p2)
 	{
-		if (AnalizeTeamType(GetActorTeamType(_1), out var _2, out var _3) && AnalizeTeamType(GetActorTeamType(_1), out var _4, out _3))
+		if (AnalizeTeamType(GetActorTeamType(p1), out var p3, out var p4) && AnalizeTeamType(GetActorTeamType(p2), out var p5, out p4))
 		{
-			return _2 == _4;
+			return p3 == p5;
 		}
 		return false;
 	}
 
-	public static bool IsTeamCamp(BattleTeamType _1, BattleCamp _1)
+	public static bool IsTeamCamp(BattleTeamType p1, BattleCamp p2)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case BattleCamp.Attack:
-			if (_1 == BattleTeamType.TeamA || _1 == BattleTeamType.TeamANpc)
+			if (p1 == BattleTeamType.TeamA || p1 == BattleTeamType.TeamANpc)
 			{
 				return true;
 			}
 			break;
 		case BattleCamp.Defend:
-			if (_1 == BattleTeamType.TeamB || _1 == BattleTeamType.TeamBNpc)
+			if (p1 == BattleTeamType.TeamB || p1 == BattleTeamType.TeamBNpc)
 			{
 				return true;
 			}
 			break;
 		case BattleCamp.Neutral:
-			if (_1 == BattleTeamType.TeamC || _1 == BattleTeamType.TeamCNpc)
+			if (p1 == BattleTeamType.TeamC || p1 == BattleTeamType.TeamCNpc)
 			{
 				return true;
 			}
@@ -232,21 +232,21 @@ public static class TeamUtility
 		return false;
 	}
 
-	public static bool IsHostCamp(int _1)
+	public static bool IsHostCamp(int p1)
 	{
-		if (!IsHostTeamActorId(_1))
+		if (!IsHostTeamActorId(p1))
 		{
-			return IsFriendTeamActorId(_1);
+			return IsFriendTeamActorId(p1);
 		}
 		return true;
 	}
 
-	public static List<int> GetFormulationListOfActorTeam(BattleActorInfo _1)
+	public static List<int> GetFormulationListOfActorTeam(BattleActorInfo p1)
 	{
-		if (_1 == null || Singleton<BattleManager>.Instance.mainBattle == null)
+		if (p1 == null || Singleton<BattleManager>.Instance.mainBattle == null)
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
 		}
-		return _1.BattleActor._0024Ej();
+		return p1.BattleActor._0024Ej();
 	}
 }

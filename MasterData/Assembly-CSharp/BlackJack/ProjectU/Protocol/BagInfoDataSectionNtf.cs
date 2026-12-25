@@ -124,18 +124,18 @@ public sealed class BagInfoDataSectionNtf : IMessage<BagInfoDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public BagInfoDataSectionNtf(BagInfoDataSectionNtf _1)
+	public BagInfoDataSectionNtf(BagInfoDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		BagItemInfos_ = _1.BagItemInfos_.Clone();
-		WaitSelectItemInfos_ = _1.WaitSelectItemInfos_.Clone();
-		SoulRedefineLuckValue_ = _1.SoulRedefineLuckValue_;
-		SoulExtraCapacity_ = _1.SoulExtraCapacity_;
-		Handbook_ = _1.Handbook_.Clone();
-		SoulLabels_ = _1.SoulLabels_.Clone();
-		LockedFragmentIds_ = _1.LockedFragmentIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		BagItemInfos_ = p1.BagItemInfos_.Clone();
+		WaitSelectItemInfos_ = p1.WaitSelectItemInfos_.Clone();
+		SoulRedefineLuckValue_ = p1.SoulRedefineLuckValue_;
+		SoulExtraCapacity_ = p1.SoulExtraCapacity_;
+		Handbook_ = p1.Handbook_.Clone();
+		SoulLabels_ = p1.SoulLabels_.Clone();
+		LockedFragmentIds_ = p1.LockedFragmentIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,55 +145,55 @@ public sealed class BagInfoDataSectionNtf : IMessage<BagInfoDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BagInfoDataSectionNtf);
+		return Equals(p1 as BagInfoDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BagInfoDataSectionNtf _1)
+	public bool Equals(BagInfoDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!BagItemInfos_.Equals(_1.BagItemInfos_))
+		if (!BagItemInfos_.Equals(p1.BagItemInfos_))
 		{
 			return false;
 		}
-		if (!WaitSelectItemInfos_.Equals(_1.WaitSelectItemInfos_))
+		if (!WaitSelectItemInfos_.Equals(p1.WaitSelectItemInfos_))
 		{
 			return false;
 		}
-		if (SoulRedefineLuckValue != _1.SoulRedefineLuckValue)
+		if (SoulRedefineLuckValue != p1.SoulRedefineLuckValue)
 		{
 			return false;
 		}
-		if (SoulExtraCapacity != _1.SoulExtraCapacity)
+		if (SoulExtraCapacity != p1.SoulExtraCapacity)
 		{
 			return false;
 		}
-		if (!Handbook.Equals(_1.Handbook))
+		if (!Handbook.Equals(p1.Handbook))
 		{
 			return false;
 		}
-		if (!SoulLabels.Equals(_1.SoulLabels))
+		if (!SoulLabels.Equals(p1.SoulLabels))
 		{
 			return false;
 		}
-		if (!LockedFragmentIds_.Equals(_1.LockedFragmentIds_))
+		if (!LockedFragmentIds_.Equals(p1.LockedFragmentIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -231,31 +231,31 @@ public sealed class BagInfoDataSectionNtf : IMessage<BagInfoDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		BagItemInfos_.WriteTo(_1, _repeated_BagItemInfos_codec);
-		WaitSelectItemInfos_.WriteTo(_1, _repeated_WaitSelectItemInfos_codec);
+		BagItemInfos_.WriteTo(p1, _repeated_BagItemInfos_codec);
+		WaitSelectItemInfos_.WriteTo(p1, _repeated_WaitSelectItemInfos_codec);
 		if (SoulRedefineLuckValue != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SoulRedefineLuckValue);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SoulRedefineLuckValue);
 		}
 		if (SoulExtraCapacity != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SoulExtraCapacity);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SoulExtraCapacity);
 		}
-		Handbook_.WriteTo(_1, _map_Handbook_codec);
-		SoulLabels_.WriteTo(_1, _map_SoulLabels_codec);
-		LockedFragmentIds_.WriteTo(_1, _repeated_LockedFragmentIds_codec);
+		Handbook_.WriteTo(p1, _map_Handbook_codec);
+		SoulLabels_.WriteTo(p1, _map_SoulLabels_codec);
+		LockedFragmentIds_.WriteTo(p1, _repeated_LockedFragmentIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -288,66 +288,66 @@ public sealed class BagInfoDataSectionNtf : IMessage<BagInfoDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BagInfoDataSectionNtf _1)
+	public void MergeFrom(BagInfoDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			BagItemInfos_.Add(_1.BagItemInfos_);
-			WaitSelectItemInfos_.Add(_1.WaitSelectItemInfos_);
-			if (_1.SoulRedefineLuckValue != 0)
+			BagItemInfos_.Add(p1.BagItemInfos_);
+			WaitSelectItemInfos_.Add(p1.WaitSelectItemInfos_);
+			if (p1.SoulRedefineLuckValue != 0)
 			{
-				SoulRedefineLuckValue = _1.SoulRedefineLuckValue;
+				SoulRedefineLuckValue = p1.SoulRedefineLuckValue;
 			}
-			if (_1.SoulExtraCapacity != 0)
+			if (p1.SoulExtraCapacity != 0)
 			{
-				SoulExtraCapacity = _1.SoulExtraCapacity;
+				SoulExtraCapacity = p1.SoulExtraCapacity;
 			}
-			Handbook_.Add(_1.Handbook_);
-			SoulLabels_.Add(_1.SoulLabels_);
-			LockedFragmentIds_.Add(_1.LockedFragmentIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Handbook_.Add(p1.Handbook_);
+			SoulLabels_.Add(p1.SoulLabels_);
+			LockedFragmentIds_.Add(p1.LockedFragmentIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				BagItemInfos_.AddEntriesFrom(_1, _repeated_BagItemInfos_codec);
+				BagItemInfos_.AddEntriesFrom(p1, _repeated_BagItemInfos_codec);
 				break;
 			case 26u:
-				WaitSelectItemInfos_.AddEntriesFrom(_1, _repeated_WaitSelectItemInfos_codec);
+				WaitSelectItemInfos_.AddEntriesFrom(p1, _repeated_WaitSelectItemInfos_codec);
 				break;
 			case 32u:
-				SoulRedefineLuckValue = _1.ReadInt32();
+				SoulRedefineLuckValue = p1.ReadInt32();
 				break;
 			case 40u:
-				SoulExtraCapacity = _1.ReadInt32();
+				SoulExtraCapacity = p1.ReadInt32();
 				break;
 			case 66u:
-				Handbook_.AddEntriesFrom(_1, _map_Handbook_codec);
+				Handbook_.AddEntriesFrom(p1, _map_Handbook_codec);
 				break;
 			case 74u:
-				SoulLabels_.AddEntriesFrom(_1, _map_SoulLabels_codec);
+				SoulLabels_.AddEntriesFrom(p1, _map_SoulLabels_codec);
 				break;
 			case 80u:
 			case 82u:
-				LockedFragmentIds_.AddEntriesFrom(_1, _repeated_LockedFragmentIds_codec);
+				LockedFragmentIds_.AddEntriesFrom(p1, _repeated_LockedFragmentIds_codec);
 				break;
 			}
 		}

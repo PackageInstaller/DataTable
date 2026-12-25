@@ -69,77 +69,77 @@ public class PeakArenaBuildTeamItemUIController : UIControllerBase
 		m_deleteBtn.onClick.AddListener(OnDeleteClick);
 	}
 
-	public void UpdateView(int _1, PeakArenaBuildTeamUIController.TeamHeroUIData _1, PeakArenaBuildTeamUIController.TeamTab _1, EquipSeparatorType _1)
+	public void UpdateView(int p1, PeakArenaBuildTeamUIController.TeamHeroUIData p2, PeakArenaBuildTeamUIController.TeamTab p3, EquipSeparatorType p4)
 	{
-		m_itemIndex = _1;
-		m_data = _1;
-		if (_1 == null || _1.sActor == null)
+		m_itemIndex = p1;
+		m_data = p2;
+		if (p2 == null || p2.sActor == null)
 		{
 			m_charId = 0;
 			SetUIState(PeakArenaBuildTeamUIController.HeroTab.None);
-			m_deleteBtn.SetActiveSafely(_1: false);
+			m_deleteBtn.SetActiveSafely(p2: false);
 			return;
 		}
-		m_deleteBtn.SetActiveSafely(_1: true);
-		m_charId = _1.sActor._0024MIC();
-		SetRarity(_1.sActor._0024EFC(), m_charId);
-		SetUIState(_1.source);
+		m_deleteBtn.SetActiveSafely(p2: true);
+		m_charId = p2.sActor._0024IJC();
+		SetRarity(p2.sActor._0024aGC(), m_charId);
+		SetUIState(p2.source);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_charId);
 		if (configDataCharacterInfo != null)
 		{
-			m_heroIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(_1.sActor._0024NIC()));
-			m_levelTxt.text = _1.sActor._0024bFC().ToString();
-			ActorSignCareerCtrl.SetInfo(_1.sActor, m_propertyDummy);
+			m_heroIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(p2.sActor._0024JJC()));
+			m_levelTxt.text = p2.sActor._0024WgC().ToString();
+			ActorSignCareerCtrl.SetInfo(p2.sActor, m_propertyDummy);
 		}
-		bool flag = _1 != PeakArenaBuildTeamUIController.TeamTab.ReinforceTeam && _1 != PeakArenaBuildTeamUIController.TeamTab.ReinforceTeamPlus && _1.source == PeakArenaBuildTeamUIController.HeroTab.MyHero && _1.BeJoinedWhichGodDemonCharId(_1) > 0;
+		bool flag = p3 != PeakArenaBuildTeamUIController.TeamTab.ReinforceTeam && p3 != PeakArenaBuildTeamUIController.TeamTab.ReinforceTeamPlus && p2.source == PeakArenaBuildTeamUIController.HeroTab.MyHero && p2.BeJoinedWhichGodDemonCharId(p4) > 0;
 		m_linkHeroObj.SetActiveSafely(flag);
 		if (flag)
 		{
-			UIUtility.SetSmallHeadIcon(m_linkHeroHeader, m_linkHeroQuality, _1.BeJoinedWhichGodDemonCharId(_1));
+			UIUtility.SetSmallHeadIcon(m_linkHeroHeader, m_linkHeroQuality, p2.BeJoinedWhichGodDemonCharId(p4));
 		}
 	}
 
-	private void SetRarity(Rarity _1, int _1)
+	private void SetRarity(Rarity p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case Rarity.Rarity_N:
-			m_rarityStateCtrl.SetToUIStateExtra("N", true, false);
+			m_rarityStateCtrl.SetToUIStateExtra("N", p2: true, p3: false);
 			break;
 		case Rarity.Rarity_R:
-			m_rarityStateCtrl.SetToUIStateExtra("R", true, false);
+			m_rarityStateCtrl.SetToUIStateExtra("R", p2: true, p3: false);
 			break;
 		case Rarity.Rarity_SR:
-			m_rarityStateCtrl.SetToUIStateExtra("SR", true, false);
+			m_rarityStateCtrl.SetToUIStateExtra("SR", p2: true, p3: false);
 			break;
 		case Rarity.Rarity_SSR:
-			m_rarityStateCtrl.SetToUIStateExtra(CharacterUtil.IsURLCollectionChr(_1) ? "LLR" : "SSR", true, false);
+			m_rarityStateCtrl.SetToUIStateExtra(CharacterUtil.IsURLCollectionChr(p2) ? "LLR" : "SSR", p2: true, p3: false);
 			break;
 		default:
-			m_rarityStateCtrl.SetToUIStateExtra("N", true, false);
+			m_rarityStateCtrl.SetToUIStateExtra("N", p2: true, p3: false);
 			break;
 		}
 	}
 
-	private void SetUIState(PeakArenaBuildTeamUIController.HeroTab _1)
+	private void SetUIState(PeakArenaBuildTeamUIController.HeroTab p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case PeakArenaBuildTeamUIController.HeroTab.None:
-			m_rootStateCtrl.SetToUIStateExtra("None", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("None", p2: true, p3: false);
 			break;
 		case PeakArenaBuildTeamUIController.HeroTab.MyHero:
-			m_rootStateCtrl.SetToUIStateExtra("Normal", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
 			break;
 		case PeakArenaBuildTeamUIController.HeroTab.Mercenary:
-			m_rootStateCtrl.SetToUIStateExtra("Mercenary", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("Mercenary", p2: true, p3: false);
 			break;
 		default:
-			m_rootStateCtrl.SetToUIStateExtra("None", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("None", p2: true, p3: false);
 			break;
 		}
 		EquipSeparatorType equipSeparatorType = Singleton<EquipSeparatorDataManager>.Instance.GetEquipSeparatorType();
-		m_lackTipObj.SetActiveSafely(_1 == PeakArenaBuildTeamUIController.HeroTab.MyHero && GameStaticVar.gamePlayer._0024qVd(equipSeparatorType, m_charId, out var _, out var _, out var _));
+		m_lackTipObj.SetActiveSafely(p1 == PeakArenaBuildTeamUIController.HeroTab.MyHero && GameStaticVar.gamePlayer._0024sWd(equipSeparatorType, m_charId, out var _, out var _, out var _));
 	}
 
 	private void OnActorItemClick()

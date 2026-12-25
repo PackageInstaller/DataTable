@@ -19,7 +19,7 @@ public sealed class ConfigDataCollectionBadgeRuleInfo : IMessage<ConfigDataColle
 
 	public const int MissionTypesFieldNumber = 3;
 
-	private static readonly FieldCodec<MissionType> _repeated_MissionTypes_codec = FieldCodec.ForEnum(26u, (MissionType result) => (int)result, (int result) => (MissionType)result);
+	private static readonly FieldCodec<MissionType> _repeated_MissionTypes_codec = FieldCodec.ForEnum(26u, (MissionType p1) => (int)p1, (int p1) => (MissionType)p1);
 
 	private RepeatedField<MissionType> MissionTypes_ = CommonFields.DefaultMissionTypes;
 
@@ -54,12 +54,12 @@ public sealed class ConfigDataCollectionBadgeRuleInfo : IMessage<ConfigDataColle
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCollectionBadgeRuleInfo(ConfigDataCollectionBadgeRuleInfo _1)
+	public ConfigDataCollectionBadgeRuleInfo(ConfigDataCollectionBadgeRuleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MissionTypes_ = _1.MissionTypes_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MissionTypes_ = p1.MissionTypes_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ConfigDataCollectionBadgeRuleInfo : IMessage<ConfigDataColle
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCollectionBadgeRuleInfo);
+		return Equals(p1 as ConfigDataCollectionBadgeRuleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCollectionBadgeRuleInfo _1)
+	public bool Equals(ConfigDataCollectionBadgeRuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!MissionTypes_.Equals(_1.MissionTypes_))
+		if (!MissionTypes_.Equals(p1.MissionTypes_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ConfigDataCollectionBadgeRuleInfo : IMessage<ConfigDataColle
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		MissionTypes_.WriteTo(_1, _repeated_MissionTypes_codec);
+		MissionTypes_.WriteTo(p1, _repeated_MissionTypes_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,20 +150,20 @@ public sealed class ConfigDataCollectionBadgeRuleInfo : IMessage<ConfigDataColle
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCollectionBadgeRuleInfo _1)
+	public void MergeFrom(ConfigDataCollectionBadgeRuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (MissionTypes_ == CommonFields.DefaultMissionTypes)
 		{
 			MissionTypes_ = CommonFields.TempMissionTypes;
-			MissionTypes_.Add(_1.MissionTypes_);
+			MissionTypes_.Add(p1.MissionTypes_);
 			if (MissionTypes_.Count != 0)
 			{
 				CommonFields.TempMissionTypes = new RepeatedField<MissionType>();
@@ -175,31 +175,31 @@ public sealed class ConfigDataCollectionBadgeRuleInfo : IMessage<ConfigDataColle
 		}
 		else
 		{
-			MissionTypes_.Add(_1.MissionTypes_);
+			MissionTypes_.Add(p1.MissionTypes_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (MissionTypes_ == CommonFields.DefaultMissionTypes)
 				{
 					MissionTypes_ = CommonFields.TempMissionTypes;
-					MissionTypes_.AddEntriesFrom(_1, _repeated_MissionTypes_codec);
+					MissionTypes_.AddEntriesFrom(p1, _repeated_MissionTypes_codec);
 					if (MissionTypes_.Count != 0)
 					{
 						CommonFields.TempMissionTypes = new RepeatedField<MissionType>();
@@ -211,7 +211,7 @@ public sealed class ConfigDataCollectionBadgeRuleInfo : IMessage<ConfigDataColle
 				}
 				else
 				{
-					MissionTypes_.AddEntriesFrom(_1, _repeated_MissionTypes_codec);
+					MissionTypes_.AddEntriesFrom(p1, _repeated_MissionTypes_codec);
 				}
 				break;
 			}

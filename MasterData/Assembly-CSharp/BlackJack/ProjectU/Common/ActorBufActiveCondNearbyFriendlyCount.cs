@@ -11,17 +11,17 @@ public class ActorBufActiveCondNearbyFriendlyCount : ActorBufActiveCondBase
 
 	protected readonly int m_condCount;
 
-	public ActorBufActiveCondNearbyFriendlyCount(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondNearbyFriendlyCount(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		m_range = _1.CondParam1;
-		m_operator = _1.CondParam2;
-		m_condCount = _1.CondParam3;
+		m_range = p1.CondParam1;
+		m_operator = p1.CondParam2;
+		m_condCount = p1.CondParam3;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		int num = _1._0024al()._0024xFC(m_range);
-		return PropertyCompare._0024mf(m_operator, num, m_condCount);
+		int p2 = p1._0024al()._0024SGC(m_range);
+		return PropertyCompare._0024mf(m_operator, p2, m_condCount);
 	}
 }

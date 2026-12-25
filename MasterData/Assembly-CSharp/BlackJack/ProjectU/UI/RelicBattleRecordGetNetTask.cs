@@ -19,13 +19,13 @@ public class RelicBattleRecordGetNetTask : NetWorkTaskBase
 
 	public List<RelicBattleCompletedInfo> SkillDamageCompInfos { get; private set; }
 
-	public RelicBattleRecordGetNetTask(List<string> _1, int _1, int _1, int _1, bool _1 = true)
-		: base(10f, _1: false, _1)
+	public RelicBattleRecordGetNetTask(List<string> p1, int p2, int p3, int p4, bool p5 = true)
+		: base(10f, p2: false, p5)
 	{
-		m_userIdList = _1;
-		m_entryId = _1;
-		m_completeType = _1;
-		m_rType = _1;
+		m_userIdList = p1;
+		m_entryId = p2;
+		m_completeType = p4;
+		m_rType = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -45,16 +45,16 @@ public class RelicBattleRecordGetNetTask : NetWorkTaskBase
 		m_playerContext.EventOnRelicBattleRecordGetAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1, int _1, List<RelicBattleCompletedInfo> _1, List<RelicBattleCompletedInfo> _1, List<RelicBattleCompletedInfo> _1)
+	private void OnAck(int p1, int p2, int p3, List<RelicBattleCompletedInfo> p4, List<RelicBattleCompletedInfo> p5, List<RelicBattleCompletedInfo> p6)
 	{
-		Result = _1;
-		if (_1 != 0)
+		Result = p1;
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 		}
-		TotalDamageCompInfos = _1;
-		CharDamageCompInfos = _1;
-		SkillDamageCompInfos = _1;
+		TotalDamageCompInfos = p4;
+		CharDamageCompInfos = p5;
+		SkillDamageCompInfos = p6;
 		OnTransactionComplete();
 	}
 }

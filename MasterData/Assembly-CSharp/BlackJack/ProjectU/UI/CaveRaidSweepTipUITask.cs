@@ -51,20 +51,20 @@ public class CaveRaidSweepTipUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool CanSweepLevel(int _1)
+	public static bool CanSweepLevel(int p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		if (gamePlayer == null || gamePlayer._0024nyd() < _1)
+		if (gamePlayer == null || gamePlayer._0024pzd() < p1)
 		{
 			return false;
 		}
-		MountainHomeBuilding mountainHomeBuilding = gamePlayer._0024zAe<MountainHomeBuilding>(HomeBuildingType.HomeBuildingType_Mountain);
+		MountainHomeBuilding mountainHomeBuilding = gamePlayer._0024bce<MountainHomeBuilding>(HomeBuildingType.HomeBuildingType_Mountain);
 		if (mountainHomeBuilding == null)
 		{
 			return false;
 		}
-		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_MountainSweepNeedHomeBuildingLevel;
-		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
+		ConfigableConstId p2 = ConfigableConstId.ConfigableConstId_MountainSweepNeedHomeBuildingLevel;
+		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(p2);
 		if (mountainHomeBuilding.GetLevel() < configDataConfigableConstInt)
 		{
 			return false;
@@ -79,8 +79,8 @@ public class CaveRaidSweepTipUITask : UITask
 		{
 			return false;
 		}
-		int num = GameStaticVar.gamePlayer._0024Iyd();
-		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(num);
+		int p = GameStaticVar.gamePlayer._0024Kzd();
+		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(p);
 		if (configDataMountainInfo == null)
 		{
 			return false;
@@ -94,19 +94,19 @@ public class CaveRaidSweepTipUITask : UITask
 		{
 			return false;
 		}
-		GameStaticVar.gamePlayer._0024Myd();
-		int num = GameStaticVar.gamePlayer._0024Iyd();
-		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(num);
+		GameStaticVar.gamePlayer._0024Ozd();
+		int p = GameStaticVar.gamePlayer._0024Kzd();
+		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(p);
 		if (configDataMountainInfo == null)
 		{
 			return false;
 		}
-		int num2 = 0;
+		int num = 0;
 		foreach (ConfigDataMountainChapterInfo chapter in configDataMountainInfo.Chapters)
 		{
-			num2 += chapter.Nodes.Count;
+			num += chapter.Nodes.Count;
 		}
-		return GameStaticVar.gamePlayer._0024kyd() == num2 - 1;
+		return GameStaticVar.gamePlayer._0024mzd() == num - 1;
 	}
 
 	public static int GetSweepEnergy()
@@ -115,21 +115,21 @@ public class CaveRaidSweepTipUITask : UITask
 		{
 			return 0;
 		}
-		return GetSweepEnergy(GameStaticVar.gamePlayer._0024Iyd());
+		return GetSweepEnergy(GameStaticVar.gamePlayer._0024Kzd());
 	}
 
-	public static int GetSweepEnergy(int _1)
+	public static int GetSweepEnergy(int p1)
 	{
 		if (GameStaticVar.gamePlayer == null)
 		{
 			return 0;
 		}
-		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(_1);
+		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(p1);
 		if (configDataMountainInfo == null)
 		{
 			return 0;
 		}
-		int num = GameStaticVar.gamePlayer._0024kyd();
+		int num = GameStaticVar.gamePlayer._0024mzd();
 		int num2 = 0;
 		int num3 = 0;
 		foreach (ConfigDataMountainChapterInfo chapter in configDataMountainInfo.Chapters)
@@ -147,37 +147,37 @@ public class CaveRaidSweepTipUITask : UITask
 		return num2;
 	}
 
-	public static CaveRaidSweepTipUITask StartTask(int _1, UIIntent _1, Mode _1 = Mode.Sweep, Action<int> _1 = null)
+	public static CaveRaidSweepTipUITask StartTask(int p1, UIIntent p2, Mode p3 = Mode.Sweep, Action<int> p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "CaveRaidSweepTipUITask");
-		uIIntentReturnable.SetParam("id", _1);
-		uIIntentReturnable.SetParam("0", _1);
-		uIIntentReturnable.SetParam("1", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as CaveRaidSweepTipUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, "CaveRaidSweepTipUITask");
+		uIIntentReturnable.SetParam("id", p1);
+		uIIntentReturnable.SetParam("0", p3);
+		uIIntentReturnable.SetParam("1", p4);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as CaveRaidSweepTipUITask;
 	}
 
-	public CaveRaidSweepTipUITask(string _1)
-		: base(_1)
+	public CaveRaidSweepTipUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_mountainId = _1.GetStructParam<int>("id");
-		m_mode = _1.GetStructParam<Mode>("0");
-		m_onOkAction = _1.GetClassParam<Action<int>>("1");
+		m_mountainId = p1.GetStructParam<int>("id");
+		m_mode = p1.GetStructParam<Mode>("0");
+		m_onOkAction = p1.GetClassParam<Action<int>>("1");
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -202,14 +202,14 @@ public class CaveRaidSweepTipUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_mountainId, m_mode);
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -218,7 +218,7 @@ public class CaveRaidSweepTipUITask : UITask
 		});
 	}
 
-	private void OnFightBtnClicked(UIControllerBase _1)
+	private void OnFightBtnClicked(UIControllerBase p1)
 	{
 		switch (m_mode)
 		{
@@ -237,16 +237,16 @@ public class CaveRaidSweepTipUITask : UITask
 
 	private static void StartCaveRaidScrollUITask()
 	{
-		Action action = () =>
+		Action p = () =>
 		{
 			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(CaveRaidSelectUITask).Name);
 			UIManager.Instance.PauseUITask(uITaskBase.Name);
-			CaveRaidScrollUITask.StartTask(uITaskBase.CurrentIntent, _1: false, null);
+			CaveRaidScrollUITask.StartTask(uITaskBase.CurrentIntent, p2: false, null);
 		};
-		LoadingUITask.StartLoadingUITask(LoadingType.Normal, action);
+		LoadingUITask.StartLoadingUITask(LoadingType.Normal, p);
 	}
 
-	private void OnSweepBtnClicked(UIControllerBase _1)
+	private void OnSweepBtnClicked(UIControllerBase p1)
 	{
 		switch (m_mode)
 		{
@@ -257,7 +257,7 @@ public class CaveRaidSweepTipUITask : UITask
 			{
 				break;
 			}
-			if (gamePlayer._0024YiD() < GetSweepEnergy(m_mountainId))
+			if (gamePlayer._0024AJD() < GetSweepEnergy(m_mountainId))
 			{
 				BuyEnergyUITask.StartUITask();
 				Stop();
@@ -278,7 +278,7 @@ public class CaveRaidSweepTipUITask : UITask
 		case Mode.Reward:
 		{
 			ConfigDataOldWorldClassicWeeklyRewardInfo configDataOldWorldClassicWeeklyRewardInfo = ConfigDataLoader.Instance.GetConfigDataOldWorldClassicWeeklyRewardInfo(m_mountainId);
-			int num = m_playerContext.GamePlayer._0024YiD();
+			int num = m_playerContext.GamePlayer._0024AJD();
 			if (configDataOldWorldClassicWeeklyRewardInfo.TreasureBoxEnergyCost > num)
 			{
 				BuyEnergyUITask.StartUITask(configDataOldWorldClassicWeeklyRewardInfo.TreasureBoxEnergyCost - num);
@@ -301,7 +301,7 @@ public class CaveRaidSweepTipUITask : UITask
 		{
 			if (netTask.Result == 0)
 			{
-				CaveRaidResultUITask.StartTask(SweepEndCallBack, _1: false);
+				CaveRaidResultUITask.StartTask(SweepEndCallBack, p2: false);
 			}
 			else if (UIManager.Instance.FindUITaskWithName("CaveRaidScrollUITask") is CaveRaidScrollUITask { State: TaskState.Running })
 			{
@@ -320,16 +320,16 @@ public class CaveRaidSweepTipUITask : UITask
 		{
 			CaveRaidScrollUITask scrollTask = UIManager.Instance.FindUITaskWithName("CaveRaidScrollUITask") as CaveRaidScrollUITask;
 			CaveRaidSelectUITask caveRaidSelectUITask = UIManager.Instance.FindUITaskWithName("CaveRaidSelectUITask") as CaveRaidSelectUITask;
-			UIIntent uIIntent = null;
+			UIIntent p = null;
 			if (scrollTask != null && scrollTask.State == TaskState.Running)
 			{
-				uIIntent = scrollTask.CurrentIntent;
+				p = scrollTask.CurrentIntent;
 			}
 			else if (caveRaidSelectUITask != null && caveRaidSelectUITask.State == TaskState.Running)
 			{
-				uIIntent = caveRaidSelectUITask.CurrentIntent;
+				p = caveRaidSelectUITask.CurrentIntent;
 			}
-			BagFullTipUITask.StartBagFullTipUITask(BagType.BagType_EnchantmentScroll, uIIntent, () =>
+			BagFullTipUITask.StartBagFullTipUITask(BagType.BagType_EnchantmentScroll, p, () =>
 			{
 				if (scrollTask != null && scrollTask.State == TaskState.Running)
 				{

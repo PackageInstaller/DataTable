@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ArtifactNewQuestUITask(string _1) : UITask(typeof(ArtifactNewQuestUITask).Name)
+public sealed class ArtifactNewQuestUITask(string p1) : UITask(typeof(ArtifactNewQuestUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -41,12 +41,12 @@ public sealed class ArtifactNewQuestUITask(string _1) : UITask(typeof(ArtifactNe
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ArtifactNewQuestUITask StartUITask(int _1, int _1)
+	public static ArtifactNewQuestUITask StartUITask(int p1, int p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ArtifactNewQuestUITask).Name);
-		uIIntentCustom.SetParam("CharId", _1);
-		uIIntentCustom.SetParam("AchId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is ArtifactNewQuestUITask result))
+		uIIntentCustom.SetParam("CharId", p1);
+		uIIntentCustom.SetParam("AchId", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is ArtifactNewQuestUITask result))
 		{
 			Debug.LogError("start ArtifactUpgradeTipUITask error! ");
 			return null;
@@ -64,10 +64,10 @@ public sealed class ArtifactNewQuestUITask(string _1) : UITask(typeof(ArtifactNe
 		return uITaskBase.State == TaskState.Running;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -80,10 +80,10 @@ public sealed class ArtifactNewQuestUITask(string _1) : UITask(typeof(ArtifactNe
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -127,7 +127,7 @@ public sealed class ArtifactNewQuestUITask(string _1) : UITask(typeof(ArtifactNe
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 			{
 				ProcessEnd();
 			});
@@ -153,12 +153,12 @@ public sealed class ArtifactNewQuestUITask(string _1) : UITask(typeof(ArtifactNe
 	{
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_charId = _1.GetStructParam<int>("CharId");
-			m_achId = _1.GetStructParam<int>("AchId");
+			m_charId = p1.GetStructParam<int>("CharId");
+			m_achId = p1.GetStructParam<int>("AchId");
 		}
 	}
 }

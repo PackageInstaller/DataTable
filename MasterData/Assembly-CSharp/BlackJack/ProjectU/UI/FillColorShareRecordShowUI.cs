@@ -46,27 +46,27 @@ public class FillColorShareRecordShowUI : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_mainUIState = GetComponent<CommonUIStateController>();
-		GameObject gameObject = Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/DunHuangPrefab_ABS/DunHuangBGUIPrefab.prefab"), m_imageDummy.transform);
-		m_bguiController = GameObjectUtility.AddControllerToGameObject<FillColorBGUIController>(gameObject);
+		GameObject p = Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/DunHuangPrefab_ABS/DunHuangBGUIPrefab.prefab"), m_imageDummy.transform);
+		m_bguiController = GameObjectUtility.AddControllerToGameObject<FillColorBGUIController>(p);
 		m_bguiController.Init(FillColorWallPaintingUIController.MuralMode.Share);
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
-		Debug.Log($"RefreshUI bigMuralId:{_1}");
-		m_bigMuralId = _1;
-		m_bguiController.ShowBigMural(_1, _1: true);
+		Debug.Log($"RefreshUI bigMuralId:{p1}");
+		m_bigMuralId = p1;
+		m_bguiController.ShowBigMural(p1, p2: true);
 		RefreshLeftRightBtnUI();
 		RefreshShareRewardUI();
 	}
 
-	public void SwitchBigMural(bool _1)
+	public void SwitchBigMural(bool p1)
 	{
 		if (m_canShareBigMuralList.Count <= 1)
 		{
@@ -76,7 +76,7 @@ public class FillColorShareRecordShowUI : UIControllerBase
 		int count = m_canShareBigMuralList.Count;
 		int num = m_canShareBigMuralList.IndexOf(m_bigMuralId);
 		int index = 0;
-		if (_1)
+		if (p1)
 		{
 			if (num == 0)
 			{
@@ -96,27 +96,27 @@ public class FillColorShareRecordShowUI : UIControllerBase
 			index = num + 1;
 		}
 		m_bigMuralId = m_canShareBigMuralList.get_Item(index);
-		m_bguiController.ShowBigMural(m_bigMuralId, _1: true);
+		m_bguiController.ShowBigMural(m_bigMuralId, p2: true);
 		RefreshLeftRightBtnUI();
-		Debug.Log($"SwitchBigMural turnLeft:{_1} bigMuralId:{m_bigMuralId}");
+		Debug.Log($"SwitchBigMural turnLeft:{p1} bigMuralId:{m_bigMuralId}");
 	}
 
-	public void HideUIForShare(bool _1)
+	public void HideUIForShare(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_backButton.SetActiveSafely(_1: false);
-			m_shareButton.SetActiveSafely(_1: false);
-			m_previousButton.SetActiveSafely(_1: false);
-			m_nextButton.SetActiveSafely(_1: false);
-			m_firstShareReward.SetActiveSafely(_1: false);
+			m_backButton.SetActiveSafely(p2: false);
+			m_shareButton.SetActiveSafely(p2: false);
+			m_previousButton.SetActiveSafely(p2: false);
+			m_nextButton.SetActiveSafely(p2: false);
+			m_firstShareReward.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_backButton.SetActiveSafely(_1: true);
-			m_shareButton.SetActiveSafely(_1: true);
-			m_previousButton.SetActiveSafely(_1: true);
-			m_nextButton.SetActiveSafely(_1: true);
+			m_backButton.SetActiveSafely(p2: true);
+			m_shareButton.SetActiveSafely(p2: true);
+			m_previousButton.SetActiveSafely(p2: true);
+			m_nextButton.SetActiveSafely(p2: true);
 			RefreshShareRewardUI();
 		}
 	}
@@ -133,8 +133,8 @@ public class FillColorShareRecordShowUI : UIControllerBase
 		}
 		if (m_canShareBigMuralList.Count == 0)
 		{
-			m_previousButton.SetActiveSafely(_1: false);
-			m_nextButton.SetActiveSafely(_1: false);
+			m_previousButton.SetActiveSafely(p2: false);
+			m_nextButton.SetActiveSafely(p2: false);
 		}
 		else
 		{
@@ -148,13 +148,13 @@ public class FillColorShareRecordShowUI : UIControllerBase
 	{
 		if (DunHuangHelper.HasAnyMuralShared(DunHuangHelper.GetDunHuangActivityId()))
 		{
-			m_firstShareReward.SetActiveSafely(_1: false);
-			m_shareButton.GetComponent<CommonUIStateController>().SetToUIStateExtra("baocun", true);
+			m_firstShareReward.SetActiveSafely(p2: false);
+			m_shareButton.GetComponent<CommonUIStateController>().SetToUIStateExtra("baocun", p2: true);
 		}
 		else
 		{
-			m_firstShareReward.SetActiveSafely(_1: false);
-			m_shareButton.GetComponent<CommonUIStateController>().SetToUIStateExtra("baocun", true);
+			m_firstShareReward.SetActiveSafely(p2: false);
+			m_shareButton.GetComponent<CommonUIStateController>().SetToUIStateExtra("baocun", p2: true);
 		}
 	}
 }

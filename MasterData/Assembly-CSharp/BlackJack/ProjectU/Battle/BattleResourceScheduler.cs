@@ -46,21 +46,21 @@ public sealed class BattleResourceScheduler : Singleton<BattleResourceScheduler>
 
 		private bool m_success;
 
-		public ResourceWaiter(List<ResourceEntry> _1, bool _1, Action<bool> _1)
+		public ResourceWaiter(List<ResourceEntry> p1, bool p2, Action<bool> p3)
 		{
-			m_success = _1;
-			m_onCompleted = _1;
-			for (int i = 0; i < _1.Count; i++)
+			m_success = p2;
+			m_onCompleted = p3;
+			for (int i = 0; i < p1.Count; i++)
 			{
-				m_pendingKeys.Add(_1.get_Item(i).Request.Key);
+				m_pendingKeys.Add(p1.get_Item(i).Request.Key);
 			}
 		}
 
-		public void Complete(string _1, bool _1)
+		public void Complete(string p1, bool p2)
 		{
-			if (m_pendingKeys.Remove(_1))
+			if (m_pendingKeys.Remove(p1))
 			{
-				m_success &= _1;
+				m_success &= p2;
 				if (m_pendingKeys.Count == 0 && m_onCompleted != null)
 				{
 					Action<bool> onCompleted = m_onCompleted;
@@ -89,24 +89,24 @@ public sealed class BattleResourceScheduler : Singleton<BattleResourceScheduler>
 
 	private int m_peakCacheCount;
 
-	public void Prefetch(BattleResourcePlan _1)
+	public void Prefetch(BattleResourcePlan p1)
 	{
-		if (_1 == null || _1.RequestVersion <= 0 || (m_prefetchedPlanVersions.TryGetValue(_1.BatchId, out var value) && value == _1.RequestVersion))
+		if (p1 == null || p1.RequestVersion <= 0 || (m_prefetchedPlanVersions.TryGetValue(p1.BatchId, out var value) && value == p1.RequestVersion))
 		{
 			return;
 		}
-		m_prefetchedPlanVersions.set_Item(_1.BatchId, _1.RequestVersion);
+		m_prefetchedPlanVersions.set_Item(p1.BatchId, p1.RequestVersion);
 		ResourceLoadTask resourceLoadTask = new ResourceLoadTask();
 		resourceLoadTask.Generation = m_generation;
-		resourceLoadTask.Plan = _1;
+		resourceLoadTask.Plan = p1;
 		int num = 0;
-		for (int i = 0; i < _1.Requests.Count; i++)
+		for (int i = 0; i < p1.Requests.Count; i++)
 		{
-			BattleResourceRequest battleResourceRequest = _1.Requests.get_Item(i);
+			BattleResourceRequest battleResourceRequest = p1.Requests.get_Item(i);
 			m_declaredPaths.Add(battleResourceRequest.Path);
 			if (m_entries.TryGetValue(battleResourceRequest.Key, out var value2))
 			{
-				value2.Plan = _1;
+				value2.Plan = p1;
 				if (value2.State == BattleResourceState.Ready)
 				{
 					resourceLoadTask.CacheHitCount++;
@@ -123,7 +123,7 @@ public sealed class BattleResourceScheduler : Singleton<BattleResourceScheduler>
 			else
 			{
 				UnityEngine.Object cachedResource = GetCachedResource(battleResourceRequest);
-				value2 = CreateEntry(battleResourceRequest, _1, (cachedResource == null) ? BattleResourceState.Loading : BattleResourceState.Ready);
+				value2 = CreateEntry(battleResourceRequest, p1, (cachedResource == null) ? BattleResourceState.Loading : BattleResourceState.Ready);
 				if (cachedResource != null)
 				{
 					Singleton<BattleResourceCache>.Instance.Add(battleResourceRequest.Path, cachedResource);
@@ -136,7 +136,7 @@ public sealed class BattleResourceScheduler : Singleton<BattleResourceScheduler>
 				}
 			}
 		}
-		Debug.Log($"[BattleResourcePlan] batch={_1.BatchId} process={_1.ProcessName} skill={_1.SkillId} actor={_1.ActorId} total={_1.Requests.Count} blocking={_1.BlockingCount} optional={_1.OptionalCount} warmup={_1.WarmupCount} cacheHit={resourceLoadTask.CacheHitCount} inflightHit={resourceLoadTask.InflightHitCount} failed={num}");
+		Debug.Log($"[BattleResourcePlan] batch={p1.BatchId} process={p1.ProcessName} skill={p1.SkillId} actor={p1.ActorId} total={p1.Requests.Count} blocking={p1.BlockingCount} optional={p1.OptionalCount} warmup={p1.WarmupCount} cacheHit={resourceLoadTask.CacheHitCount} inflightHit={resourceLoadTask.InflightHitCount} failed={num}");
 		if (resourceLoadTask.Entries.Count > 0)
 		{
 			m_loadTasks.Enqueue(resourceLoadTask);
@@ -144,19 +144,19 @@ public sealed class BattleResourceScheduler : Singleton<BattleResourceScheduler>
 		}
 	}
 
-	public int WaitForBlocking(BattleResourcePlan _1, Action<bool> _1)
+	public int WaitForBlocking(BattleResourcePlan p1, Action<bool> p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1?.Invoke(obj: true);
+			p2?.Invoke(obj: true);
 			return 0;
 		}
-		Prefetch(_1);
+		Prefetch(p1);
 		List<ResourceEntry> list = new List<ResourceEntry>();
 		bool flag = true;
-		for (int i = 0; i < _1.Requests.Count; i++)
+		for (int i = 0; i < p1.Requests.Count; i++)
 		{
-			BattleResourceRequest battleResourceRequest = _1.Requests.get_Item(i);
+			BattleResourceRequest battleResourceRequest = p1.Requests.get_Item(i);
 			if (battleResourceRequest.Priority == BattleResourcePriority.Blocking)
 			{
 				if (!m_entries.TryGetValue(battleResourceRequest.Key, out var value) || value.State == BattleResourceState.Failed)
@@ -171,10 +171,10 @@ public sealed class BattleResourceScheduler : Singleton<BattleResourceScheduler>
 		}
 		if (list.Count == 0)
 		{
-			_1?.Invoke(flag);
+			p2?.Invoke(flag);
 			return 0;
 		}
-		ResourceWaiter item = new ResourceWaiter(list, flag, _1);
+		ResourceWaiter item = new ResourceWaiter(list, flag, p2);
 		for (int j = 0; j < list.Count; j++)
 		{
 			list.get_Item(j).Waiters.Add(item);
@@ -182,15 +182,15 @@ public sealed class BattleResourceScheduler : Singleton<BattleResourceScheduler>
 		return list.Count;
 	}
 
-	public bool HasPendingBlocking(BattleResourcePlan _1)
+	public bool HasPendingBlocking(BattleResourcePlan p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		for (int i = 0; i < _1.Requests.Count; i++)
+		for (int i = 0; i < p1.Requests.Count; i++)
 		{
-			BattleResourceRequest battleResourceRequest = _1.Requests.get_Item(i);
+			BattleResourceRequest battleResourceRequest = p1.Requests.get_Item(i);
 			if (battleResourceRequest.Priority == BattleResourcePriority.Blocking && (!m_entries.TryGetValue(battleResourceRequest.Key, out var value) || value.State != BattleResourceState.Ready))
 			{
 				return true;
@@ -199,36 +199,36 @@ public sealed class BattleResourceScheduler : Singleton<BattleResourceScheduler>
 		return false;
 	}
 
-	public bool TryGetResource<T>(string _1, out T _1) where T : UnityEngine.Object
+	public bool TryGetResource<T>(string p1, out T p2) where T : UnityEngine.Object
 	{
-		return Singleton<BattleResourceCache>.Instance.TryGet<T>(_1, out _1);
+		return Singleton<BattleResourceCache>.Instance.TryGet<T>(p1, out p2);
 	}
 
-	public void RegisterSyncResource(string _1, UnityEngine.Object _1)
+	public void RegisterSyncResource(string p1, UnityEngine.Object p2)
 	{
-		if (string.IsNullOrEmpty(_1) || _1 == null)
+		if (string.IsNullOrEmpty(p1) || p2 == null)
 		{
 			return;
 		}
-		Singleton<BattleResourceCache>.Instance.Add(_1, _1);
-		if (!m_pathEntries.TryGetValue(_1, out var value))
+		Singleton<BattleResourceCache>.Instance.Add(p1, p2);
+		if (!m_pathEntries.TryGetValue(p1, out var value))
 		{
 			return;
 		}
 		for (int i = 0; i < value.Count; i++)
 		{
 			ResourceEntry resourceEntry = value.get_Item(i);
-			if (resourceEntry.Request.AssetType.IsInstanceOfType(_1))
+			if (resourceEntry.Request.AssetType.IsInstanceOfType(p2))
 			{
 				resourceEntry.State = BattleResourceState.Ready;
-				NotifyEntry(resourceEntry, _1: true);
+				NotifyEntry(resourceEntry, p2: true);
 			}
 		}
 	}
 
-	public void LogSyncFallback(string _1, string _1)
+	public void LogSyncFallback(string p1, string p2)
 	{
-		if (!string.IsNullOrEmpty(_1) && m_pathEntries.TryGetValue(_1, out var value) && value.Count > 0)
+		if (!string.IsNullOrEmpty(p1) && m_pathEntries.TryGetValue(p1, out var value) && value.Count > 0)
 		{
 			_ = value.get_Item(0).Plan;
 			_ = value.get_Item(0).State;
@@ -249,33 +249,33 @@ public sealed class BattleResourceScheduler : Singleton<BattleResourceScheduler>
 		Singleton<BattleResourceCache>.Instance.Clear();
 	}
 
-	private ResourceEntry CreateEntry(BattleResourceRequest _1, BattleResourcePlan _1, BattleResourceState _1)
+	private ResourceEntry CreateEntry(BattleResourceRequest p1, BattleResourcePlan p2, BattleResourceState p3)
 	{
 		ResourceEntry resourceEntry = new ResourceEntry();
-		resourceEntry.Request = _1;
-		resourceEntry.Plan = _1;
-		resourceEntry.State = _1;
-		m_entries.Add(_1.Key, resourceEntry);
-		if (!m_pathEntries.TryGetValue(_1.Path, out var value))
+		resourceEntry.Request = p1;
+		resourceEntry.Plan = p2;
+		resourceEntry.State = p3;
+		m_entries.Add(p1.Key, resourceEntry);
+		if (!m_pathEntries.TryGetValue(p1.Path, out var value))
 		{
 			value = new List<ResourceEntry>();
-			m_pathEntries.Add(_1.Path, value);
+			m_pathEntries.Add(p1.Path, value);
 		}
 		value.Add(resourceEntry);
 		return resourceEntry;
 	}
 
-	private UnityEngine.Object GetCachedResource(BattleResourceRequest _1)
+	private UnityEngine.Object GetCachedResource(BattleResourceRequest p1)
 	{
-		UnityEngine.Object _2 = MonoSingleton<CharacterResourceManager>.Instance.GetResource<UnityEngine.Object>(_1.Path);
-		if (_2 != null && _1.AssetType.IsInstanceOfType(_2))
+		UnityEngine.Object p2 = MonoSingleton<CharacterResourceManager>.Instance.GetResource<UnityEngine.Object>(p1.Path);
+		if (p2 != null && p1.AssetType.IsInstanceOfType(p2))
 		{
-			return _2;
+			return p2;
 		}
-		if (Singleton<BattleResourceCache>.Instance.Contains(_1.Path, _1.AssetType))
+		if (Singleton<BattleResourceCache>.Instance.Contains(p1.Path, p1.AssetType))
 		{
-			Singleton<BattleResourceCache>.Instance.TryGet<UnityEngine.Object>(_1.Path, out _2);
-			return _2;
+			Singleton<BattleResourceCache>.Instance.TryGet<UnityEngine.Object>(p1.Path, out p2);
+			return p2;
 		}
 		return null;
 	}
@@ -296,7 +296,7 @@ public sealed class BattleResourceScheduler : Singleton<BattleResourceScheduler>
 				ResourceManager.Instance.StartLoadAssetsCorutineEx(loadTask.Paths, loadTask.Results, () =>
 				{
 					OnLoadTaskCompleted(loadTask);
-				}, _1: true);
+				}, p4: true);
 			}
 			catch (Exception ex)
 			{
@@ -306,18 +306,18 @@ public sealed class BattleResourceScheduler : Singleton<BattleResourceScheduler>
 		}
 	}
 
-	private void OnLoadTaskCompleted(ResourceLoadTask _1)
+	private void OnLoadTaskCompleted(ResourceLoadTask p1)
 	{
-		if (_1.Generation != m_generation)
+		if (p1.Generation != m_generation)
 		{
 			return;
 		}
 		int num = 0;
 		int num2 = 0;
-		for (int i = 0; i < _1.Entries.Count; i++)
+		for (int i = 0; i < p1.Entries.Count; i++)
 		{
-			ResourceEntry resourceEntry = _1.Entries.get_Item(i);
-			bool flag = _1.Results.TryGetValue(resourceEntry.Request.Path, out var value) && value != null && resourceEntry.Request.AssetType.IsInstanceOfType(value);
+			ResourceEntry resourceEntry = p1.Entries.get_Item(i);
+			bool flag = p1.Results.TryGetValue(resourceEntry.Request.Path, out var value) && value != null && resourceEntry.Request.AssetType.IsInstanceOfType(value);
 			if (!flag && Singleton<BattleResourceCache>.Instance.Contains(resourceEntry.Request.Path, resourceEntry.Request.AssetType))
 			{
 				Singleton<BattleResourceCache>.Instance.TryGet<UnityEngine.Object>(resourceEntry.Request.Path, out value);
@@ -333,7 +333,7 @@ public sealed class BattleResourceScheduler : Singleton<BattleResourceScheduler>
 			{
 				resourceEntry.State = BattleResourceState.Failed;
 				num2++;
-				Debug.LogWarningFormat("[BattleResourceFailed] batch={0} path={1} type={2} source={3}", _1.Plan.BatchId, resourceEntry.Request.Path, resourceEntry.Request.AssetType.Name, (resourceEntry.Request.Sources.Count > 0) ? resourceEntry.Request.Sources.get_Item(0) : string.Empty);
+				Debug.LogWarningFormat("[BattleResourceFailed] batch={0} path={1} type={2} source={3}", p1.Plan.BatchId, resourceEntry.Request.Path, resourceEntry.Request.AssetType.Name, (resourceEntry.Request.Sources.Count > 0) ? resourceEntry.Request.Sources.get_Item(0) : string.Empty);
 			}
 			NotifyEntry(resourceEntry, flag);
 		}
@@ -341,18 +341,18 @@ public sealed class BattleResourceScheduler : Singleton<BattleResourceScheduler>
 		{
 			m_peakCacheCount = Singleton<BattleResourceCache>.Instance.Count;
 		}
-		float num3 = (Time.realtimeSinceStartup - _1.StartTime) * 1000f;
-		Debug.Log($"[BattleResourceReady] batch={_1.Plan.BatchId} cacheHit={_1.CacheHitCount} inflightHit={_1.InflightHitCount} loaded={num} failed={num2} loadMs={num3:F1} cacheCount={Singleton<BattleResourceCache>.Instance.Count}");
+		float num3 = (Time.realtimeSinceStartup - p1.StartTime) * 1000f;
+		Debug.Log($"[BattleResourceReady] batch={p1.Plan.BatchId} cacheHit={p1.CacheHitCount} inflightHit={p1.InflightHitCount} loaded={num} failed={num2} loadMs={num3:F1} cacheCount={Singleton<BattleResourceCache>.Instance.Count}");
 		m_activeLoadTaskCount--;
 		StartPendingLoadTasks();
 	}
 
-	private void NotifyEntry(ResourceEntry _1, bool _1)
+	private void NotifyEntry(ResourceEntry p1, bool p2)
 	{
-		for (int i = 0; i < _1.Waiters.Count; i++)
+		for (int i = 0; i < p1.Waiters.Count; i++)
 		{
-			_1.Waiters.get_Item(i).Complete(_1.Request.Key, _1);
+			p1.Waiters.get_Item(i).Complete(p1.Request.Key, p2);
 		}
-		_1.Waiters.Clear();
+		p1.Waiters.Clear();
 	}
 }

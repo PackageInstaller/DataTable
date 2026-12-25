@@ -40,38 +40,38 @@ public class FormationConfirmTipUIController : UIControllerBase
 		SetButtonClickListener("m_toggle", OnFormationToggleButtonClick);
 		SetButtonClickListener("m_confirmButton", OnFormationConfirmButtonClick);
 		SetButtonClickListener("m_cancelButton", OnFormationCancelButtonClick);
-		m_listItem.SetActiveSafely(_1: false);
-		m_mainUIState.SetActiveSafely(_1: false);
+		m_listItem.SetActiveSafely(p2: false);
+		m_mainUIState.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateInfo(List<string> _1, Action _1)
+	public void UpdateInfo(List<string> p1, Action p2)
 	{
-		EventOnConfirmButtonClick = _1;
+		EventOnConfirmButtonClick = p2;
 		m_tipItems.ForEach((ConfirmTipUIController confirmTipUIController) =>
 		{
 			confirmTipUIController.Hide();
 		});
-		for (int num = 0; num < _1.Count; num++)
+		for (int num = 0; num < p1.Count; num++)
 		{
 			if (num >= m_tipItems.Count)
 			{
 				ConfirmTipUIController item = GameObjectUtility.AddControllerToGameObject<ConfirmTipUIController>(GameObjectInstanteUtil.Instantiate(m_listItem, m_parent));
 				m_tipItems.Add(item);
 			}
-			m_tipItems.get_Item(num).UpdateInfo(_1.get_Item(num));
+			m_tipItems.get_Item(num).UpdateInfo(p1.get_Item(num));
 		}
 		m_toggleUIState.SetToUIStateExtra("Unselect");
 		m_mainUIState.SetToUIStateExtra("Show");
 	}
 
-	private void OnFormationToggleButtonClick(UIControllerBase _1)
+	private void OnFormationToggleButtonClick(UIControllerBase p1)
 	{
 		bool flag = MessageBox.NeedConfirm(ENMessageBoxConfirmMask.BattleAssistNotActive);
 		m_toggleUIState.SetToUIStateExtra(flag ? "Select" : "Unselect");
 		MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.BattleAssistNotActive, !flag);
 	}
 
-	private void OnFormationConfirmButtonClick(UIControllerBase _1)
+	private void OnFormationConfirmButtonClick(UIControllerBase p1)
 	{
 		if (EventOnConfirmButtonClick != null)
 		{
@@ -81,7 +81,7 @@ public class FormationConfirmTipUIController : UIControllerBase
 		m_mainUIState.SetToUIStateExtra("Close");
 	}
 
-	private void OnFormationCancelButtonClick(UIControllerBase _1)
+	private void OnFormationCancelButtonClick(UIControllerBase p1)
 	{
 		m_mainUIState.SetToUIStateExtra("Close");
 	}

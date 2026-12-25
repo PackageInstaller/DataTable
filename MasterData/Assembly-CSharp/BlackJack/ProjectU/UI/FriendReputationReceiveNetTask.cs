@@ -7,9 +7,9 @@ public class FriendReputationReceiveNetTask : NetWorkTaskBase
 {
 	private string m_targetUserId;
 
-	public FriendReputationReceiveNetTask(string _1)
+	public FriendReputationReceiveNetTask(string p1)
 	{
-		m_targetUserId = _1;
+		m_targetUserId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public class FriendReputationReceiveNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendFriendRecvReputationReq(m_targetUserId);
 	}
 
-	protected void OnFriendReputationReceiveAck(int _1, string _1)
+	protected void OnFriendReputationReceiveAck(int p1, string p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

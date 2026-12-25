@@ -95,14 +95,14 @@ public sealed class ConfigDataDiceAroundRewardInfo : IMessage<ConfigDataDiceArou
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDiceAroundRewardInfo(ConfigDataDiceAroundRewardInfo _1)
+	public ConfigDataDiceAroundRewardInfo(ConfigDataDiceAroundRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Around_ = _1.Around_;
-		Reward_ = _1.Reward_;
-		OperationID_ = _1.OperationID_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Around_ = p1.Around_;
+		Reward_ = p1.Reward_;
+		OperationID_ = p1.OperationID_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataDiceAroundRewardInfo : IMessage<ConfigDataDiceArou
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDiceAroundRewardInfo);
+		return Equals(p1 as ConfigDataDiceAroundRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDiceAroundRewardInfo _1)
+	public bool Equals(ConfigDataDiceAroundRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Around != _1.Around)
+		if (Around != p1.Around)
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (OperationID != _1.OperationID)
+		if (OperationID != p1.OperationID)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataDiceAroundRewardInfo : IMessage<ConfigDataDiceArou
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Around != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Around);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Around);
 		}
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Reward);
 		}
 		if (OperationID != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(OperationID);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(OperationID);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataDiceAroundRewardInfo : IMessage<ConfigDataDiceArou
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDiceAroundRewardInfo _1)
+	public void MergeFrom(ConfigDataDiceAroundRewardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Around != 0)
+			if (p1.Around != 0)
 			{
-				Around = _1.Around;
+				Around = p1.Around;
 			}
-			if (_1.Reward != 0)
+			if (p1.Reward != 0)
 			{
-				Reward = _1.Reward;
+				Reward = p1.Reward;
 			}
-			if (_1.OperationID != 0)
+			if (p1.OperationID != 0)
 			{
-				OperationID = _1.OperationID;
+				OperationID = p1.OperationID;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Around = _1.ReadInt32();
+				Around = p1.ReadInt32();
 				break;
 			case 32u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 40u:
-				OperationID = _1.ReadInt32();
+				OperationID = p1.ReadInt32();
 				break;
 			}
 		}

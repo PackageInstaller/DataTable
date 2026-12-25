@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.WorldMap;
 
 public class XianJianMapPlayerController : WorldMapPlayerController
 {
-	public static XianJianMapPlayerController CreateXianJianMapPlayerController(int _1, Transform _1, WorldMapTaskBase _1)
+	public static XianJianMapPlayerController CreateXianJianMapPlayerController(int p1, Transform p2, WorldMapTaskBase p3)
 	{
 		GameObject resource = Singleton<LoaderManager>.Instance.GetResource<GameObject>("Assets/GameProject/RuntimeAssets/Scenes/WorldMap/World/Prefab/WorldMap_Player_02.prefab");
 		if (resource == null)
@@ -14,8 +14,8 @@ public class XianJianMapPlayerController : WorldMapPlayerController
 			Debug.LogError("in CreateMapPlayerController , asset error !");
 			return null;
 		}
-		XianJianMapPlayerController xianJianMapPlayerController = GameObjectUtility.AddControllerToGameObject<XianJianMapPlayerController>(GameObjectUtility.CreateObject(resource, _1).gameObject);
-		xianJianMapPlayerController.Init(_1);
+		XianJianMapPlayerController xianJianMapPlayerController = GameObjectUtility.AddControllerToGameObject<XianJianMapPlayerController>(GameObjectUtility.CreateObject(resource, p2).gameObject);
+		xianJianMapPlayerController.Init(p3);
 		return xianJianMapPlayerController;
 	}
 

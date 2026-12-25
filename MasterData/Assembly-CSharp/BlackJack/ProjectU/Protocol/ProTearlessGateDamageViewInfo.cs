@@ -78,13 +78,13 @@ public sealed class ProTearlessGateDamageViewInfo : IMessage<ProTearlessGateDama
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateDamageViewInfo(ProTearlessGateDamageViewInfo _1)
+	public ProTearlessGateDamageViewInfo(ProTearlessGateDamageViewInfo p1)
 		: this()
 	{
-		Damage_ = ((_1.Damage_ != null) ? _1.Damage_.Clone() : null);
-		CurrHp_ = _1.CurrHp_;
-		MaxHp_ = _1.MaxHp_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Damage_ = ((p1.Damage_ != null) ? p1.Damage_.Clone() : null);
+		CurrHp_ = p1.CurrHp_;
+		MaxHp_ = p1.MaxHp_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProTearlessGateDamageViewInfo : IMessage<ProTearlessGateDama
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateDamageViewInfo);
+		return Equals(p1 as ProTearlessGateDamageViewInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateDamageViewInfo _1)
+	public bool Equals(ProTearlessGateDamageViewInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(Damage, _1.Damage))
+		if (!object.Equals(Damage, p1.Damage))
 		{
 			return false;
 		}
-		if (CurrHp != _1.CurrHp)
+		if (CurrHp != p1.CurrHp)
 		{
 			return false;
 		}
-		if (MaxHp != _1.MaxHp)
+		if (MaxHp != p1.MaxHp)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProTearlessGateDamageViewInfo : IMessage<ProTearlessGateDama
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Damage_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(Damage);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(Damage);
 		}
 		if (CurrHp != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CurrHp);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CurrHp);
 		}
 		if (MaxHp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MaxHp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MaxHp);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class ProTearlessGateDamageViewInfo : IMessage<ProTearlessGateDama
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateDamageViewInfo _1)
+	public void MergeFrom(ProTearlessGateDamageViewInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Damage_ != null)
+		if (p1.Damage_ != null)
 		{
 			if (Damage_ == null)
 			{
 				Damage_ = new ProTearlessGateDamageInfo();
 			}
-			Damage.MergeFrom(_1.Damage);
+			Damage.MergeFrom(p1.Damage);
 		}
-		if (_1.CurrHp != 0)
+		if (p1.CurrHp != 0)
 		{
-			CurrHp = _1.CurrHp;
+			CurrHp = p1.CurrHp;
 		}
-		if (_1.MaxHp != 0)
+		if (p1.MaxHp != 0)
 		{
-			MaxHp = _1.MaxHp;
+			MaxHp = p1.MaxHp;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (Damage_ == null)
 				{
 					Damage_ = new ProTearlessGateDamageInfo();
 				}
-				_1.ReadMessage(Damage_);
+				p1.ReadMessage(Damage_);
 				break;
 			case 16u:
-				CurrHp = _1.ReadInt32();
+				CurrHp = p1.ReadInt32();
 				break;
 			case 24u:
-				MaxHp = _1.ReadInt32();
+				MaxHp = p1.ReadInt32();
 				break;
 			}
 		}

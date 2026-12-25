@@ -100,7 +100,7 @@ public sealed class ConfigDataTearlessGateLevelInfo : IMessage<ConfigDataTearles
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateLevelInfo()
@@ -108,15 +108,15 @@ public sealed class ConfigDataTearlessGateLevelInfo : IMessage<ConfigDataTearles
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateLevelInfo(ConfigDataTearlessGateLevelInfo _1)
+	public ConfigDataTearlessGateLevelInfo(ConfigDataTearlessGateLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PerfectExplorationEventId_ = _1.PerfectExplorationEventId_;
-		Bg_ = _1.Bg_;
-		GridMaterial_ = _1.GridMaterial_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PerfectExplorationEventId_ = p1.PerfectExplorationEventId_;
+		Bg_ = p1.Bg_;
+		GridMaterial_ = p1.GridMaterial_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -126,43 +126,43 @@ public sealed class ConfigDataTearlessGateLevelInfo : IMessage<ConfigDataTearles
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateLevelInfo);
+		return Equals(p1 as ConfigDataTearlessGateLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateLevelInfo _1)
+	public bool Equals(ConfigDataTearlessGateLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PerfectExplorationEventId != _1.PerfectExplorationEventId)
+		if (PerfectExplorationEventId != p1.PerfectExplorationEventId)
 		{
 			return false;
 		}
-		if (Bg != _1.Bg)
+		if (Bg != p1.Bg)
 		{
 			return false;
 		}
-		if (!GridMaterial_.Equals(_1.GridMaterial_))
+		if (!GridMaterial_.Equals(p1.GridMaterial_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -200,32 +200,32 @@ public sealed class ConfigDataTearlessGateLevelInfo : IMessage<ConfigDataTearles
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PerfectExplorationEventId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PerfectExplorationEventId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PerfectExplorationEventId);
 		}
 		if (Bg.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Bg);
+			p1.WriteRawTag(34);
+			p1.WriteString(Bg);
 		}
-		GridMaterial_.WriteTo(_1, _repeated_GridMaterial_codec);
+		GridMaterial_.WriteTo(p1, _repeated_GridMaterial_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -258,28 +258,28 @@ public sealed class ConfigDataTearlessGateLevelInfo : IMessage<ConfigDataTearles
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateLevelInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.PerfectExplorationEventId != 0)
+		if (p1.PerfectExplorationEventId != 0)
 		{
-			PerfectExplorationEventId = _1.PerfectExplorationEventId;
+			PerfectExplorationEventId = p1.PerfectExplorationEventId;
 		}
-		if (_1.Bg.Length != 0)
+		if (p1.Bg.Length != 0)
 		{
-			Bg = _1.Bg;
+			Bg = p1.Bg;
 		}
 		if (GridMaterial_ == CommonFields.DefaultGridMatInfos)
 		{
 			GridMaterial_ = CommonFields.TempGridMatInfos;
-			GridMaterial_.Add(_1.GridMaterial_);
+			GridMaterial_.Add(p1.GridMaterial_);
 			if (GridMaterial_.Count != 0)
 			{
 				CommonFields.TempGridMatInfos = new RepeatedField<GridMatInfo>();
@@ -291,40 +291,40 @@ public sealed class ConfigDataTearlessGateLevelInfo : IMessage<ConfigDataTearles
 		}
 		else
 		{
-			GridMaterial_.Add(_1.GridMaterial_);
+			GridMaterial_.Add(p1.GridMaterial_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PerfectExplorationEventId = _1.ReadInt32();
+				PerfectExplorationEventId = p1.ReadInt32();
 				break;
 			case 34u:
-				Bg = string.Intern(_1.ReadString());
+				Bg = string.Intern(p1.ReadString());
 				break;
 			case 42u:
 				if (GridMaterial_ == CommonFields.DefaultGridMatInfos)
 				{
 					GridMaterial_ = CommonFields.TempGridMatInfos;
-					GridMaterial_.AddEntriesFrom(_1, _repeated_GridMaterial_codec);
+					GridMaterial_.AddEntriesFrom(p1, _repeated_GridMaterial_codec);
 					if (GridMaterial_.Count != 0)
 					{
 						CommonFields.TempGridMatInfos = new RepeatedField<GridMatInfo>();
@@ -336,11 +336,11 @@ public sealed class ConfigDataTearlessGateLevelInfo : IMessage<ConfigDataTearles
 				}
 				else
 				{
-					GridMaterial_.AddEntriesFrom(_1, _repeated_GridMaterial_codec);
+					GridMaterial_.AddEntriesFrom(p1, _repeated_GridMaterial_codec);
 				}
 				break;
 			case 50u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

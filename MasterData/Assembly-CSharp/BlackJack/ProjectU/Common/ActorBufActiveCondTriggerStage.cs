@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufActiveCondTriggerStage : ActorBufActiveCondWithActionCtx
 {
-	private readonly BattleStageType _0024Yh;
+	private readonly BattleStageType _0024zh;
 
-	private static readonly Dictionary<BattleStageType, BattleActionStage> _0024zh = new Dictionary<BattleStageType, BattleActionStage>
+	private static readonly Dictionary<BattleStageType, BattleActionStage> _0024Zh = new Dictionary<BattleStageType, BattleActionStage>
 	{
 		{
 			BattleStageType.BattleStageType_BeforeActionExec,
@@ -23,7 +23,7 @@ public class ActorBufActiveCondTriggerStage : ActorBufActiveCondWithActionCtx
 		}
 	};
 
-	private static readonly Dictionary<BattleStageType, BattleActionStage> _0024Zh = new Dictionary<BattleStageType, BattleActionStage>
+	private static readonly Dictionary<BattleStageType, BattleActionStage> _0024aH = new Dictionary<BattleStageType, BattleActionStage>
 	{
 		{
 			BattleStageType.BattleStageType_BattleTurnStart,
@@ -39,22 +39,22 @@ public class ActorBufActiveCondTriggerStage : ActorBufActiveCondWithActionCtx
 		}
 	};
 
-	public ActorBufActiveCondTriggerStage(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondTriggerStage(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024Yh = (BattleStageType)_1.CondParam1;
+		_0024zh = (BattleStageType)p1.CondParam1;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
-		BattleActorChar battleActorChar = _1._0024al();
-		if (BattleStageType.BattleStageType_CampStart == _0024Yh)
+		BattleActorChar battleActorChar = p1._0024al();
+		if (BattleStageType.BattleStageType_CampStart == _0024zh)
 		{
-			BattleCamp battleCamp = battleActorChar._0024GFC()._0024NHA();
+			BattleCamp battleCamp = battleActorChar._0024cGC()._0024ciA();
 			if (_0024tj().CurStage == BattleActionStage.AttackCampStart)
 			{
 				return battleCamp == BattleCamp.Attack;
@@ -70,7 +70,7 @@ public class ActorBufActiveCondTriggerStage : ActorBufActiveCondWithActionCtx
 		}
 		else
 		{
-			if (_0024zh.TryGetValue(_0024Yh, out var value))
+			if (_0024Zh.TryGetValue(_0024zh, out var value))
 			{
 				if (_0024tj().ActionInitiator == battleActorChar)
 				{
@@ -78,7 +78,7 @@ public class ActorBufActiveCondTriggerStage : ActorBufActiveCondWithActionCtx
 				}
 				return false;
 			}
-			if (_0024Zh.TryGetValue(_0024Yh, out value))
+			if (_0024aH.TryGetValue(_0024zh, out value))
 			{
 				return _0024tj().CurStage == value;
 			}

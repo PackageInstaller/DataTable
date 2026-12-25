@@ -20,11 +20,11 @@ public class UnRealSeaBattleNetTask : BattleFinishedNetTask
 
 	public List<BagItem> AchievementRewards { get; private set; }
 
-	public UnRealSeaBattleNetTask(int _1, int _1, BattleRecord _1)
+	public UnRealSeaBattleNetTask(int p1, int p2, BattleRecord p3)
 	{
-		m_activityId = _1;
-		m_record = _1;
-		m_levelID = _1;
+		m_activityId = p1;
+		m_record = p3;
+		m_levelID = p2;
 		m_autoRetry = true;
 	}
 
@@ -56,12 +56,12 @@ public class UnRealSeaBattleNetTask : BattleFinishedNetTask
 		return false;
 	}
 
-	private void OnBattleFinishAck(int _1, int _1, List<int> _1, List<BagItem> _1, List<BagItem> _1)
+	private void OnBattleFinishAck(int p1, int p2, List<int> p3, List<BagItem> p4, List<BagItem> p5)
 	{
-		m_result = _1;
-		Rewards = _1;
-		Achievements = _1;
-		AchievementRewards = _1;
+		m_result = p1;
+		Rewards = p4;
+		Achievements = p3;
+		AchievementRewards = p5;
 		Stop();
 	}
 }

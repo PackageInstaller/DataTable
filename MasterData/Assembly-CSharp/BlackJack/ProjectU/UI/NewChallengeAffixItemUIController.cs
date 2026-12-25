@@ -22,9 +22,9 @@ public class NewChallengeAffixItemUIController : UIControllerBase
 
 	public event Action<NewChallengeAffixItemUIController> OnClick;
 
-	public void ShowView(ConfigDataAffixInfo _1)
+	public void ShowView(ConfigDataAffixInfo p1)
 	{
-		m_affixInfoConf = _1;
+		m_affixInfoConf = p1;
 		ShowInternal();
 	}
 
@@ -36,7 +36,7 @@ public class NewChallengeAffixItemUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		m_text.text = ConfigDataUtils._0024MGb(m_affixInfoConf.NameStrKey);
+		m_text.text = ConfigDataUtils._0024Shb(m_affixInfoConf.NameStrKey);
 		m_ctrl.SetToUIStateExtra("White");
 	}
 

@@ -12,11 +12,11 @@ public sealed class CharacterOneClickLearnInnerPowerNetTask : NetWorkTaskBase
 
 	public int DestUnitId { get; private set; }
 
-	public CharacterOneClickLearnInnerPowerNetTask(int _1, InnerPowerBranch _1, int _1)
+	public CharacterOneClickLearnInnerPowerNetTask(int p1, InnerPowerBranch p2, int p3)
 	{
-		CharId = _1;
-		m_branch = _1;
-		DestUnitId = _1;
+		CharId = p1;
+		m_branch = p2;
+		DestUnitId = p3;
 		m_autoRetry = false;
 	}
 
@@ -38,10 +38,10 @@ public sealed class CharacterOneClickLearnInnerPowerNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnLearnInnerPower(int _1, int _1)
+	private void OnLearnInnerPower(int p1, int p2)
 	{
-		Result = _1;
-		DestUnitId = _1;
+		Result = p1;
+		DestUnitId = p2;
 		Stop();
 	}
 

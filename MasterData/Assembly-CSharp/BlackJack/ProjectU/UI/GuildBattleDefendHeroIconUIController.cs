@@ -14,20 +14,20 @@ public class GuildBattleDefendHeroIconUIController : SimpleHeroIconUIController
 
 	public void UpdateUnknownIcon()
 	{
-		m_emptyImage.SetActiveSafely(_1: false);
-		m_bgIcon.SetActiveSafely(_1: false);
-		m_heroIconImage.SetActiveSafely(_1: false);
+		m_emptyImage.SetActiveSafely(p2: false);
+		m_bgIcon.SetActiveSafely(p2: false);
+		m_heroIconImage.SetActiveSafely(p2: false);
 		if (m_unknownImage != null)
 		{
-			m_unknownImage.SetActiveSafely(_1: true);
+			m_unknownImage.SetActiveSafely(p2: true);
 		}
 	}
 
-	public void SetIconBlack(bool _1)
+	public void SetIconBlack(bool p1)
 	{
 		if (!m_emptyImage.activeSelf)
 		{
-			m_stateCtrl.SetToUIStateExtra(_1 ? "Dark" : "Hero");
+			m_stateCtrl.SetToUIStateExtra(p1 ? "Dark" : "Hero");
 		}
 	}
 }

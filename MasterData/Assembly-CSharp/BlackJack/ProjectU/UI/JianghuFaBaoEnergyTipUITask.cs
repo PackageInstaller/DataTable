@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JianghuFaBaoEnergyTipUITask(string _1) : UITask(typeof(JianghuFaBaoEnergyTipUITask).Name)
+public class JianghuFaBaoEnergyTipUITask(string p1) : UITask(typeof(JianghuFaBaoEnergyTipUITask).Name)
 {
 	private static string ParamKey_EnergyId = "EnergyId";
 
@@ -47,16 +47,16 @@ public class JianghuFaBaoEnergyTipUITask(string _1) : UITask(typeof(JianghuFaBao
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static JianghuFaBaoEnergyTipUITask StartUITask(int _1, GameObject _1, int _1 = 0)
+	public static JianghuFaBaoEnergyTipUITask StartUITask(int p1, GameObject p2, int p3 = 0)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataFaBaoAttachEnergyInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataFaBaoAttachEnergyInfo(p1) == null)
 		{
 			return null;
 		}
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(JianghuFaBaoEnergyTipUITask).Name);
-		uIIntentCustom.SetParam(ParamKey_EnergyId, _1);
-		uIIntentCustom.SetParam(ParamKey_PosObj, _1);
-		uIIntentCustom.SetParam(ParamKey_PosType, _1);
+		uIIntentCustom.SetParam(ParamKey_EnergyId, p1);
+		uIIntentCustom.SetParam(ParamKey_PosObj, p2);
+		uIIntentCustom.SetParam(ParamKey_PosType, p3);
 		JianghuFaBaoEnergyTipUITask obj = UIManager.Instance.StartUITask(uIIntentCustom) as JianghuFaBaoEnergyTipUITask;
 		if (obj == null)
 		{
@@ -65,22 +65,22 @@ public class JianghuFaBaoEnergyTipUITask(string _1) : UITask(typeof(JianghuFaBao
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -125,22 +125,22 @@ public class JianghuFaBaoEnergyTipUITask(string _1) : UITask(typeof(JianghuFaBao
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.UpdatePos(m_posObj, m_posType);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuFaBaoEnergyTipUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_energyId = uIIntentCustom.GetStructParam<int>(ParamKey_EnergyId);
 			m_posType = uIIntentCustom.GetStructParam<int>(ParamKey_PosType);

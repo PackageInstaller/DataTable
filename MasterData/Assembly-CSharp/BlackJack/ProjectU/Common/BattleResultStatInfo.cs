@@ -41,6 +41,8 @@ public class BattleResultStatInfo
 
 	public int m_sixXuanXuMaxBattleRate;
 
+	public int m_majorBattleFieldRemainingSupply;
+
 	public override string ToString()
 	{
 		StringBuilder stringBuilder = new StringBuilder();
@@ -77,19 +79,19 @@ public class BattleResultStatInfo
 		return stringBuilder.ToString();
 	}
 
-	public static int _0024kEb(BattleRecord _1, BattleTeamType _1)
+	public static int _0024qfb(BattleRecord p1, BattleTeamType p2)
 	{
 		int num = 0;
 		int num2 = 0;
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 0;
 		}
-		List<FightCmd> fightCmdList = _1.m_fightCmdList;
+		List<FightCmd> fightCmdList = p1.m_fightCmdList;
 		for (int i = 0; i < fightCmdList.Count; i++)
 		{
 			FightCmd fightCmd = fightCmdList.get_Item(i);
-			if (fightCmd.m_cmdType != FightCmdType.Choose && fightCmd.m_cmdType != FightCmdType.GiveUp && fightCmd.m_extraInfo.m_battleTeamType == _1)
+			if (fightCmd.m_cmdType != FightCmdType.Choose && fightCmd.m_cmdType != FightCmdType.GiveUp && fightCmd.m_extraInfo.m_battleTeamType == p2)
 			{
 				if (fightCmd.m_extraInfo.m_curTurn != num2)
 				{
@@ -102,15 +104,15 @@ public class BattleResultStatInfo
 		return num;
 	}
 
-	public int _0024KEb()
+	public int _0024Qfb()
 	{
 		return m_deadAttackerCharIds.Count;
 	}
 
-	public List<int> _0024lEb(string _1)
+	public List<int> _0024rfb(string p1)
 	{
 		List<int> list = new List<int>();
-		if (m_userId2FormationCharIds.TryGetValue(_1, out var value))
+		if (m_userId2FormationCharIds.TryGetValue(p1, out var value))
 		{
 			foreach (int item in value)
 			{
@@ -123,9 +125,9 @@ public class BattleResultStatInfo
 		return list;
 	}
 
-	public IEnumerable<int> _0024LEb(string _1)
+	public IEnumerable<int> _0024Rfb(string p1)
 	{
-		if (!m_userId2FormationCharIds.TryGetValue(_1, out var value))
+		if (!m_userId2FormationCharIds.TryGetValue(p1, out var value))
 		{
 			yield break;
 		}
@@ -135,20 +137,21 @@ public class BattleResultStatInfo
 		}
 	}
 
-	public int _0024mEb(string _1)
+	public int _0024sfb(string p1)
 	{
-		if (m_userId2FormationCharIds.TryGetValue(_1, out var value))
+		if (m_userId2FormationCharIds.TryGetValue(p1, out var value))
 		{
 			return value.Count;
 		}
 		return 0;
 	}
 
-	public BattleStatisticsInfo _0024MEb()
+	public BattleStatisticsInfo _0024Sfb()
 	{
 		BattleStatisticsInfo battleStatisticsInfo = new BattleStatisticsInfo
 		{
-			BattleTurnCount = m_battleTurnCount
+			BattleTurnCount = m_battleTurnCount,
+			MajorBattleFieldRemainingSupply = m_majorBattleFieldRemainingSupply
 		};
 		foreach (KeyValuePair<string, PlayerBattleStatistics> userId2BattleStatistic in m_userId2BattleStatistics)
 		{
@@ -168,30 +171,30 @@ public class BattleResultStatInfo
 		}
 		if (m_cTriditionalStyleStatisticsInfo != null)
 		{
-			battleStatisticsInfo.CTriditionalStyleStatisticsInfo = m_cTriditionalStyleStatisticsInfo._0024Web();
+			battleStatisticsInfo.CTriditionalStyleStatisticsInfo = m_cTriditionalStyleStatisticsInfo._0024Cfb();
 		}
 		return battleStatisticsInfo;
 	}
 
-	public int _0024nEb(string _1)
+	public int _0024tfb(string p1)
 	{
-		return m_userId2BattleStatistics._0024Seb(_1);
+		return m_userId2BattleStatistics._0024YEb(p1);
 	}
 
-	public int _0024NEb(string _1)
+	public int _0024Tfb(string p1)
 	{
-		return m_userId2BattleStatistics._0024teb(_1);
+		return m_userId2BattleStatistics._0024zEb(p1);
 	}
 
-	public bool _0024oEb(out int _1)
+	public bool _0024ufb(out int p1)
 	{
 		foreach (ActorHpRemainWhenBattleEnd actorHpRemainWhenBattleEndInfo in m_actorHpRemainWhenBattleEndInfos)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(actorHpRemainWhenBattleEndInfo.CharId);
 			if (configDataCharacterInfo.Career == CareerType.CareerType_Boss)
 			{
-				DebugUtility._0024qdb("BattleResultStateInfo::TryGetBossRemainHpPercent from m_actorHpRemainWhenBattleEndInfos BossID:{0}, HpRemainPercent:{1}", configDataCharacterInfo.ID, actorHpRemainWhenBattleEndInfo.HpRemainPercent);
-				_1 = actorHpRemainWhenBattleEndInfo.HpRemainPercent;
+				DebugUtility._0024VDb("BattleResultStateInfo::TryGetBossRemainHpPercent from m_actorHpRemainWhenBattleEndInfos BossID:{0}, HpRemainPercent:{1}", configDataCharacterInfo.ID, actorHpRemainWhenBattleEndInfo.HpRemainPercent);
+				p1 = actorHpRemainWhenBattleEndInfo.HpRemainPercent;
 				return true;
 			}
 		}
@@ -200,25 +203,25 @@ public class BattleResultStatInfo
 			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(attackerKillEnemy);
 			if (configDataCharacterInfo2.Career == CareerType.CareerType_Boss)
 			{
-				DebugUtility._0024qdb("BattleResultStateInfo::TryGetBossRemainHpPercent from m_attackerKillEnemyList BossID:{0}", configDataCharacterInfo2.ID);
-				_1 = 0;
+				DebugUtility._0024VDb("BattleResultStateInfo::TryGetBossRemainHpPercent from m_attackerKillEnemyList BossID:{0}", configDataCharacterInfo2.ID);
+				p1 = 0;
 				return true;
 			}
 		}
-		_1 = 0;
+		p1 = 0;
 		return false;
 	}
 
-	public int _0024OEb(string _1)
+	public int _0024Ufb(string p1)
 	{
-		if (!m_userId2BattleStatistics.TryGetValue(_1, out var value))
+		if (!m_userId2BattleStatistics.TryGetValue(p1, out var value))
 		{
 			return 0;
 		}
 		int num = 0;
 		foreach (CharacterBattleStatistics chacterBattleStatisticsInfo in value.ChacterBattleStatisticsInfos)
 		{
-			if (chacterBattleStatisticsInfo._0024tEb())
+			if (chacterBattleStatisticsInfo._0024zfb())
 			{
 				num++;
 			}
@@ -226,16 +229,16 @@ public class BattleResultStatInfo
 		return num;
 	}
 
-	public int _0024pEb(string _1)
+	public int _0024vfb(string p1)
 	{
-		if (!m_userId2BattleStatistics.TryGetValue(_1, out var value))
+		if (!m_userId2BattleStatistics.TryGetValue(p1, out var value))
 		{
 			return 0;
 		}
 		int num = 0;
 		foreach (CharacterBattleStatistics chacterBattleStatisticsInfo in value.ChacterBattleStatisticsInfos)
 		{
-			int num2 = chacterBattleStatisticsInfo._0024TEb();
+			int num2 = chacterBattleStatisticsInfo._0024Zfb();
 			if (num2 > num)
 			{
 				num = num2;

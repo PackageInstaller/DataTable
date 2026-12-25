@@ -42,12 +42,12 @@ public class CampDialogueListItem : UIControllerBase
 		IconObjs[4] = m_Think;
 	}
 
-	public void ShowDialogue(ConfigDataOperationInCamp _1)
+	public void ShowDialogue(ConfigDataOperationInCamp p1)
 	{
-		string[] array = ConfigDataUtils._0024MGb(_1.Title2StrKey).Split('|');
+		string[] array = ConfigDataUtils._0024Shb(p1.Title2StrKey).Split('|');
 		if (array.Length <= 1)
 		{
-			m_txtTitle.text = ConfigDataUtils._0024MGb(_1.Title2StrKey);
+			m_txtTitle.text = ConfigDataUtils._0024Shb(p1.Title2StrKey);
 		}
 		else
 		{
@@ -55,9 +55,9 @@ public class CampDialogueListItem : UIControllerBase
 		}
 		for (int i = 0; i < IconObjs.Length; i++)
 		{
-			IconObjs[i].SetActiveSafely(i == (int)_1.ShowType);
+			IconObjs[i].SetActiveSafely(i == (int)p1.ShowType);
 		}
-		if (_1.ShowType == DialogueShowTypeEnum.DialogueShowTypeEnum_Master || _1.ShowType == DialogueShowTypeEnum.DialogueShowTypeEnum_Branch)
+		if (p1.ShowType == DialogueShowTypeEnum.DialogueShowTypeEnum_Master || p1.ShowType == DialogueShowTypeEnum.DialogueShowTypeEnum_Branch)
 		{
 			m_uiState.SetToUIStateExtra("Yellow");
 		}
@@ -67,12 +67,12 @@ public class CampDialogueListItem : UIControllerBase
 		}
 	}
 
-	public void ShowActivityDialogue(ConfigDataActivityOperationInCamp _1)
+	public void ShowActivityDialogue(ConfigDataActivityOperationInCamp p1)
 	{
-		string[] array = _1.Title.Split('|');
+		string[] array = p1.Title.Split('|');
 		if (array.Length <= 1)
 		{
-			m_txtTitle.text = _1.Title;
+			m_txtTitle.text = p1.Title;
 		}
 		else
 		{
@@ -80,9 +80,9 @@ public class CampDialogueListItem : UIControllerBase
 		}
 		for (int i = 0; i < IconObjs.Length; i++)
 		{
-			IconObjs[i].SetActiveSafely(i == (int)_1.ShowType);
+			IconObjs[i].SetActiveSafely(i == (int)p1.ShowType);
 		}
-		if (_1.ShowType == ActivityDialogueShowTypeEnum.ActivityDialogueShowTypeEnum_Master || _1.ShowType == ActivityDialogueShowTypeEnum.ActivityDialogueShowTypeEnum_Branch)
+		if (p1.ShowType == ActivityDialogueShowTypeEnum.ActivityDialogueShowTypeEnum_Master || p1.ShowType == ActivityDialogueShowTypeEnum.ActivityDialogueShowTypeEnum_Branch)
 		{
 			m_uiState.SetToUIStateExtra("Yellow");
 		}

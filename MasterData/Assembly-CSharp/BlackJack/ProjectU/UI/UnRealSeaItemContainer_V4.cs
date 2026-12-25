@@ -36,43 +36,43 @@ public class UnRealSeaItemContainer_V4 : UIControllerBase
 		base.OnBindFiledsCompleted();
 		mDetailCtrl = GameObjectUtility.AddControllerToGameObject<UnRealSeaDetailUICtrl_V4>(m_DetailObj);
 		m_ItemCtrl = GameObjectUtility.AddControllerToGameObject<UnRealSeaBookCoverUICtrl_V4>(m_ItemObj);
-		mDetailCtrl.SetActiveSafely(_1: false);
+		mDetailCtrl.SetActiveSafely(p2: false);
 		m_fCollapseWidth = m_ItemCtrl.GetComponent<LayoutElement>().preferredWidth;
 		m_fExpandWidth = m_ItemCtrl.GetComponent<LayoutElement>().preferredWidth + mDetailCtrl.GetComponent<LayoutElement>().preferredWidth;
 	}
 
-	public void SetRootControl(UnRealSeaUIController_V4 _1)
+	public void SetRootControl(UnRealSeaUIController_V4 p1)
 	{
-		rootCtrl = _1;
-		mDetailCtrl.SetRootControl(_1);
+		rootCtrl = p1;
+		mDetailCtrl.SetRootControl(p1);
 	}
 
-	public void SetExpand(bool _1)
+	public void SetExpand(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_uiState.SetToUIStateExtra("Show", false, false);
+			m_uiState.SetToUIStateExtra("Show", p2: false, p3: false);
 		}
 		else
 		{
-			m_uiState.SetToUIStateExtra("Close", true, false);
+			m_uiState.SetToUIStateExtra("Close", p2: true, p3: false);
 		}
 	}
 
-	public void PlayShowState(float _1)
+	public void PlayShowState(float p1)
 	{
-		m_ItemCtrl.SetActiveSafely(_1: false);
+		m_ItemCtrl.SetActiveSafely(p2: false);
 		StopAllCoroutines();
-		StartCoroutine(DelayPlayState(_1));
+		StartCoroutine(DelayPlayState(p1));
 	}
 
-	private IEnumerator DelayPlayState(float _1)
+	private IEnumerator DelayPlayState(float p1)
 	{
-		if (_1 > 0f)
+		if (p1 > 0f)
 		{
-			yield return new WaitForSecondsRealtime(_1);
+			yield return new WaitForSecondsRealtime(p1);
 		}
-		m_ItemCtrl.SetActiveSafely(_1: true);
+		m_ItemCtrl.SetActiveSafely(p2: true);
 		m_ItemCtrl.m_uiShowState.SetToUIStateExtra("Open");
 	}
 

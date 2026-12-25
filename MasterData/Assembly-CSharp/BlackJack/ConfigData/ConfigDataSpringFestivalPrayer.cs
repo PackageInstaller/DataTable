@@ -89,57 +89,57 @@ public sealed class ConfigDataSpringFestivalPrayer : IMessage<ConfigDataSpringFe
 	[DebuggerNonUserCode]
 	public RepeatedField<int> MissionIdPool => MissionIdPool_;
 
-	public static void Init(ConfigDataSpringFestivalPrayer _1)
+	public static void Init(ConfigDataSpringFestivalPrayer p1)
 	{
 		if (m_festiveId2Infos == null)
 		{
 			m_festiveId2Infos = new Dictionary<int, Dictionary<int, ConfigDataSpringFestivalPrayer>>();
 		}
-		if (!m_festiveId2Infos.TryGetValue(_1.SpringFestivalId, out var value))
+		if (!m_festiveId2Infos.TryGetValue(p1.SpringFestivalId, out var value))
 		{
 			value = new Dictionary<int, ConfigDataSpringFestivalPrayer>();
-			m_festiveId2Infos.Add(_1.SpringFestivalId, value);
+			m_festiveId2Infos.Add(p1.SpringFestivalId, value);
 		}
-		if (!value.ContainsKey(_1.Day))
+		if (!value.ContainsKey(p1.Day))
 		{
-			value.Add(_1.Day, _1);
+			value.Add(p1.Day, p1);
 		}
 	}
 
-	public static Dictionary<int, ConfigDataSpringFestivalPrayer> GetAllConfig(int _1)
+	public static Dictionary<int, ConfigDataSpringFestivalPrayer> GetAllConfig(int p1)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataSpringFestivalPrayer();
 		if (m_festiveId2Infos == null)
 		{
 			return null;
 		}
-		m_festiveId2Infos.TryGetValue(_1, out var value);
+		m_festiveId2Infos.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public static ConfigDataSpringFestivalPrayer GetConfig(int _1, int _1)
+	public static ConfigDataSpringFestivalPrayer GetConfig(int p1, int p2)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataSpringFestivalPrayer();
 		if (m_festiveId2Infos == null)
 		{
 			return null;
 		}
-		if (!m_festiveId2Infos.TryGetValue(_1, out var value))
+		if (!m_festiveId2Infos.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
-		value.TryGetValue(_1, out var value2);
+		value.TryGetValue(p2, out var value2);
 		return value2;
 	}
 
-	public static int GetMaxCount(int _1)
+	public static int GetMaxCount(int p1)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataSpringFestivalPrayer();
 		if (m_festiveId2Infos == null)
 		{
 			return 0;
 		}
-		if (!m_festiveId2Infos.TryGetValue(_1, out var value))
+		if (!m_festiveId2Infos.TryGetValue(p1, out var value))
 		{
 			return 0;
 		}
@@ -158,14 +158,14 @@ public sealed class ConfigDataSpringFestivalPrayer : IMessage<ConfigDataSpringFe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSpringFestivalPrayer(ConfigDataSpringFestivalPrayer _1)
+	public ConfigDataSpringFestivalPrayer(ConfigDataSpringFestivalPrayer p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Day_ = _1.Day_;
-		SpringFestivalId_ = _1.SpringFestivalId_;
-		MissionIdPool_ = _1.MissionIdPool_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Day_ = p1.Day_;
+		SpringFestivalId_ = p1.SpringFestivalId_;
+		MissionIdPool_ = p1.MissionIdPool_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -175,39 +175,39 @@ public sealed class ConfigDataSpringFestivalPrayer : IMessage<ConfigDataSpringFe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSpringFestivalPrayer);
+		return Equals(p1 as ConfigDataSpringFestivalPrayer);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSpringFestivalPrayer _1)
+	public bool Equals(ConfigDataSpringFestivalPrayer p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Day != _1.Day)
+		if (Day != p1.Day)
 		{
 			return false;
 		}
-		if (SpringFestivalId != _1.SpringFestivalId)
+		if (SpringFestivalId != p1.SpringFestivalId)
 		{
 			return false;
 		}
-		if (!MissionIdPool_.Equals(_1.MissionIdPool_))
+		if (!MissionIdPool_.Equals(p1.MissionIdPool_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -241,27 +241,27 @@ public sealed class ConfigDataSpringFestivalPrayer : IMessage<ConfigDataSpringFe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Day != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Day);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Day);
 		}
 		if (SpringFestivalId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SpringFestivalId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SpringFestivalId);
 		}
-		MissionIdPool_.WriteTo(_1, _repeated_MissionIdPool_codec);
+		MissionIdPool_.WriteTo(p1, _repeated_MissionIdPool_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,28 +290,28 @@ public sealed class ConfigDataSpringFestivalPrayer : IMessage<ConfigDataSpringFe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSpringFestivalPrayer _1)
+	public void MergeFrom(ConfigDataSpringFestivalPrayer p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Day != 0)
+		if (p1.Day != 0)
 		{
-			Day = _1.Day;
+			Day = p1.Day;
 		}
-		if (_1.SpringFestivalId != 0)
+		if (p1.SpringFestivalId != 0)
 		{
-			SpringFestivalId = _1.SpringFestivalId;
+			SpringFestivalId = p1.SpringFestivalId;
 		}
 		if (MissionIdPool_ == CommonFields.DefaultInts)
 		{
 			MissionIdPool_ = CommonFields.TempInts;
-			MissionIdPool_.Add(_1.MissionIdPool_);
+			MissionIdPool_.Add(p1.MissionIdPool_);
 			if (MissionIdPool_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -323,37 +323,37 @@ public sealed class ConfigDataSpringFestivalPrayer : IMessage<ConfigDataSpringFe
 		}
 		else
 		{
-			MissionIdPool_.Add(_1.MissionIdPool_);
+			MissionIdPool_.Add(p1.MissionIdPool_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Day = _1.ReadInt32();
+				Day = p1.ReadInt32();
 				break;
 			case 32u:
-				SpringFestivalId = _1.ReadInt32();
+				SpringFestivalId = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (MissionIdPool_ == CommonFields.DefaultInts)
 				{
 					MissionIdPool_ = CommonFields.TempInts;
-					MissionIdPool_.AddEntriesFrom(_1, _repeated_MissionIdPool_codec);
+					MissionIdPool_.AddEntriesFrom(p1, _repeated_MissionIdPool_codec);
 					if (MissionIdPool_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -365,7 +365,7 @@ public sealed class ConfigDataSpringFestivalPrayer : IMessage<ConfigDataSpringFe
 				}
 				else
 				{
-					MissionIdPool_.AddEntriesFrom(_1, _repeated_MissionIdPool_codec);
+					MissionIdPool_.AddEntriesFrom(p1, _repeated_MissionIdPool_codec);
 				}
 				break;
 			}

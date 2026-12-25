@@ -6,12 +6,12 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompResource : GamePlayerCompResourceBase, IGamePlayerCompResource, IGamePlayerResource, IGamePlayerResourceBase, IGamePlayerCompResourceBase, IGamePlayerComp
 {
-	private IGamePlayerCompBasicCtx _0024bEb;
+	private IGamePlayerCompBasicCtx _0024YEb;
 
-	private IResourceDataContainer _0024BEb;
+	private IResourceDataContainer _0024zEb;
 
-	public GamePlayerCompResource(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompResource(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -21,26 +21,26 @@ public sealed class GamePlayerCompResource : GamePlayerCompResourceBase, IGamePl
 		{
 			return false;
 		}
-		_0024bEb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
-		_0024BEb = _0024fQB()._0024Nqd() as IResourceDataContainer;
+		_0024YEb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtx>("BasicCtx");
+		_0024zEb = _0024NrB()._0024Prd() as IResourceDataContainer;
 		return true;
 	}
 
-	public void _0024nZd(int _1, DateTime _1)
+	public void _0024pAD(int p1, DateTime p2)
 	{
-		DateTime dateTime = _0024bEb._0024NTd();
-		if (_1 <= dateTime)
+		DateTime dateTime = _0024YEb._0024PUd();
+		if (p2 <= dateTime)
 		{
-			_0024mKe(_1);
+			_0024bme(p1);
 		}
 		else
 		{
-			_0024LKe(_1, _1);
+			_0024Ame(p1, p2);
 		}
 	}
 
-	public int _0024NZd()
+	public int _0024PAD()
 	{
-		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_RegretTimesPreFight) + _0024bZD(MonthCardEffectType.MonthCardEffectType_RegretTimes) + _0024fQB()._0024XpD(RectificationFunctionType.AddRegretChess);
+		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_RegretTimesPreFight) + _0024dAe(MonthCardEffectType.MonthCardEffectType_RegretTimes) + _0024NrB()._0024ZqD(RectificationFunctionType.AddRegretChess);
 	}
 }

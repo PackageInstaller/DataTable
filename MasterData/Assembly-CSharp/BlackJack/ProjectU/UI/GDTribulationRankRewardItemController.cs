@@ -25,7 +25,7 @@ public class GDTribulationRankRewardItemController : ScrollItemBaseUIController
 	[AutoBind("./ItemGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public Transform m_itemParent;
 
-	public void UpdateItem(ConfigDataGDTribulationSeasonRankRewardInfo _1)
+	public void UpdateItem(ConfigDataGDTribulationSeasonRankRewardInfo p1)
 	{
 		int itemIndex = ItemIndex;
 		m_styleCtrl.SetToUIStateExtra((itemIndex % 2 == 0) ? "White" : "Empty");
@@ -33,17 +33,17 @@ public class GDTribulationRankRewardItemController : ScrollItemBaseUIController
 		if (text == "Common")
 		{
 			string empty = string.Empty;
-			empty = ((_1.RankRange.Count <= 1 || _1.RankRange.Contains(-1)) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotInRank) : (_1.RankRange.get_Item(0) + "-" + _1.RankRange.get_Item(1)));
+			empty = ((p1.RankRange.Count <= 1 || p1.RankRange.Contains(-1)) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_NotInRank) : (p1.RankRange.get_Item(0) + "-" + p1.RankRange.get_Item(1)));
 			m_numTxt.text = empty;
 		}
 		m_numCtrl.SetToUIStateExtra(text);
-		UpdateRewardItems(_1.RewardMailTemplateId);
+		UpdateRewardItems(p1.RewardMailTemplateId);
 	}
 
-	private void UpdateRewardItems(int _1)
+	private void UpdateRewardItems(int p1)
 	{
 		m_tempList.Clear();
-		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(_1);
+		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(p1);
 		if (configDataMailInfo != null && configDataMailInfo.Attachments != null && configDataMailInfo.Attachments.Count > 0)
 		{
 			m_tempList.AddRange(configDataMailInfo.Attachments);

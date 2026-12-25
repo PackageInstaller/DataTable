@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ExchangeItemBuyUITask(string _1) : UITask(typeof(ExchangeItemBuyUITask).Name)
+public sealed class ExchangeItemBuyUITask(string p1) : UITask(typeof(ExchangeItemBuyUITask).Name)
 {
 	private static string ParamStoreItemObj = "StoreItemCtrl";
 
@@ -43,12 +43,12 @@ public sealed class ExchangeItemBuyUITask(string _1) : UITask(typeof(ExchangeIte
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ExchangeItemBuyUITask StartTask(object _1, int _1 = 1, Func<int, bool> _1 = null)
+	public static ExchangeItemBuyUITask StartTask(object p1, int p2 = 1, Func<int, bool> p3 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ExchangeItemBuyUITask).Name);
-		uIIntentCustom.SetParam(ParamStoreItemObj, _1);
-		uIIntentCustom.SetParam(ParamStoreItemOnBuy, _1);
-		uIIntentCustom.SetParam(ParamStoreItemMaxCount, _1);
+		uIIntentCustom.SetParam(ParamStoreItemObj, p1);
+		uIIntentCustom.SetParam(ParamStoreItemOnBuy, p3);
+		uIIntentCustom.SetParam(ParamStoreItemMaxCount, p2);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as ExchangeItemBuyUITask;
 	}
 
@@ -56,20 +56,20 @@ public sealed class ExchangeItemBuyUITask(string _1) : UITask(typeof(ExchangeIte
 	{
 		UIIntentCustom obj = m_currIntent as UIIntentCustom;
 		int structParam = obj.GetStructParam<int>(ParamStoreItemMaxCount);
-		if (obj.TryGetParam(ParamStoreItemObj, out var ))
+		if (obj.TryGetParam(ParamStoreItemObj, out var p))
 		{
-			if ( is ExchangeStoreItem)
+			if (p is ExchangeStoreItem)
 			{
-				m_mainCtrl.ShowExchangeItem((ExchangeStoreItem), structParam);
+				m_mainCtrl.ShowExchangeItem((ExchangeStoreItem)p, structParam);
 			}
-			else if ( is FixedStoreItem)
+			else if (p is FixedStoreItem)
 			{
-				m_mainCtrl.ShowExchangeItem((FixedStoreItem), structParam);
+				m_mainCtrl.ShowExchangeItem((FixedStoreItem)p, structParam);
 			}
 		}
-		if (obj.TryGetParam(ParamStoreItemOnBuy, out var _2))
+		if (obj.TryGetParam(ParamStoreItemOnBuy, out var p2))
 		{
-			m_mainCtrl.OnBuyConfirm = (Func<int, bool>)_2;
+			m_mainCtrl.OnBuyConfirm = (Func<int, bool>)p2;
 		}
 	}
 
@@ -93,7 +93,7 @@ public sealed class ExchangeItemBuyUITask(string _1) : UITask(typeof(ExchangeIte
 		base.InitLayerStateOnLoadAllResCompleted();
 	}
 
-	public void OnCloseUI(UIControllerBase _1)
+	public void OnCloseUI(UIControllerBase p1)
 	{
 		m_mainCtrl.OnClose(Pause);
 	}

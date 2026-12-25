@@ -17,16 +17,16 @@ public class GDTribulationLevelDetailRewardItemUIController : UIControllerBase
 	[AutoBind("./ItemDummy", AutoBindAttribute.InitState.NotInit, false)]
 	public Transform m_itemDummy;
 
-	public void UpdateItem(ItemInfo _1, bool _1)
+	public void UpdateItem(ItemInfo p1, bool p2)
 	{
-		if (_1 == null || m_itemCtrl == null)
+		if (p1 == null || m_itemCtrl == null)
 		{
 			m_stateCtrl.SetToUIStateExtra("Empty");
 			return;
 		}
-		m_itemCtrl.SetActiveSafely(_1: true);
-		m_itemCtrl.SetItemInfo(_1, _1.Count > 0);
-		if (_1)
+		m_itemCtrl.SetActiveSafely(p2: true);
+		m_itemCtrl.SetItemInfo(p1, p1.Count > 0);
+		if (p2)
 		{
 			m_itemCtrl.ShowGreyState();
 			m_stateCtrl.SetToUIStateExtra("Got");
@@ -55,7 +55,7 @@ public class GDTribulationLevelDetailRewardItemUIController : UIControllerBase
 			if (m_itemCtrl != null)
 			{
 				m_itemCtrl.RegisterDefaultItemClick();
-				m_itemCtrl.SetActiveSafely(_1: false);
+				m_itemCtrl.SetActiveSafely(p2: false);
 			}
 		}
 	}

@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSelectUITask).Name)
+public class XYSCharacterSelectUITask(string p1) : UITask(typeof(XYSCharacterSelectUITask).Name)
 {
 	private enum SelectUIState
 	{
@@ -66,9 +66,9 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static XYSCharacterSelectUITask StartUITask(UIIntentReturnable _1, Action _1 = null)
+	public static XYSCharacterSelectUITask StartUITask(UIIntentReturnable p1, Action p2 = null)
 	{
-		if (!(UIManager.Instance.StartUITask(_1, _1: true, _1: false, _1) is XYSCharacterSelectUITask result))
+		if (!(UIManager.Instance.StartUITask(p1, p2: true, p3: false, p2) is XYSCharacterSelectUITask result))
 		{
 			Debug.LogError("start XYSCharacterSelectUITask Error!");
 			return null;
@@ -82,25 +82,25 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		UIUtility.SetLayerProperty(MainLayer, 100);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_currPipeLineCtx = GetPipeLineCtx();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		m_currPipeLineCtx = GetPipeLineCtx();
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		m_currPipeLineCtx = GetPipeLineCtx();
-		InitPipeLineCtx(_1);
-		return base.OnNewIntent(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void UpdateView()
@@ -117,7 +117,7 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		AutomationInitUIControllers();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
 		m_playerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		m_selectHeroNum = 3;
@@ -151,7 +151,7 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		m_mainController.SetButtonClickListener("m_backButton", OnBackBtnClick);
 		m_mainController.EventOnHeroItemClick += OnHeroItemClick;
 		m_mainController.EventOnHeroItemDetailBtnClick += OnHeroItemDetailBtnClick;
-		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 		m_mainController.SetButtonClickListener("m_filterButton", OnSortBtnClick);
 		m_mainController.SetButtonClickListener("m_closeButton", OnCloseBtnClick);
 	}
@@ -160,7 +160,7 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 	{
 		m_mainController.EventOnHeroItemClick -= OnHeroItemClick;
 		m_mainController.EventOnHeroItemDetailBtnClick -= OnHeroItemDetailBtnClick;
-		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void OnReconnectPlayerInfoInitEnd()
@@ -171,12 +171,12 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		}
 	}
 
-	private void OnConfirmBtnClick(UIControllerBase _1)
+	private void OnConfirmBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("确认选人按钮点击");
 		if (m_selectHeroInfos.Count != m_selectHeroNum)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanTowerSelectCharacter));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanTowerSelectCharacter));
 			return;
 		}
 		List<int> list = new List<int>();
@@ -200,10 +200,10 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		});
 	}
 
-	private void OnHeroItemClick(BaseHeroItemUIController _1)
+	private void OnHeroItemClick(BaseHeroItemUIController p1)
 	{
 		Debug.Log("XYS HeroItem Click");
-		XYSHeroItemUIController xYSHeroItemUIController = _1 as XYSHeroItemUIController;
+		XYSHeroItemUIController xYSHeroItemUIController = p1 as XYSHeroItemUIController;
 		if (xYSHeroItemUIController == null)
 		{
 			Debug.LogError("heroController is null!");
@@ -214,7 +214,7 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		}
 	}
 
-	private void OnHeroItemDetailBtnClick(XYSHeroItemUIController _1)
+	private void OnHeroItemDetailBtnClick(XYSHeroItemUIController p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
@@ -222,14 +222,14 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 			Pause();
 			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(m_currIntent, typeof(XYSTeamDetailUITask).Name);
 			uIIntentReturnable.SetParam("IsInTowerClimb", 0);
-			uIIntentReturnable.SetParam("SelectCharId", _1.m_heroItemInfo.CharId);
+			uIIntentReturnable.SetParam("SelectCharId", p1.m_heroItemInfo.CharId);
 			XYSTeamDetailUITask.StartUITask(uIIntentReturnable);
 		}, FadeStyle.Black, -1f, 0f);
 	}
 
-	private void OnBackBtnClick(UIControllerBase _1)
+	private void OnBackBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainController.CreateCloseUIProcess(), _1: true, delegate
+		PlayUIProcess(m_mainController.CreateCloseUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			m_selectUIState = SelectUIState.Closed;
 			Pause();
@@ -237,9 +237,9 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		});
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainController.CreateCloseUIProcess(), _1: true, delegate
+		PlayUIProcess(m_mainController.CreateCloseUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			m_selectUIState = SelectUIState.Closed;
 			Pause();
@@ -248,7 +248,7 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		});
 	}
 
-	private void OnSortBtnClick(UIControllerBase _1)
+	private void OnSortBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnSortBtnClick");
 		if (m_sortBtnState == SortBtnState.Default)
@@ -263,40 +263,40 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		{
 			m_sortBtnState = SortBtnState.Default;
 		}
-		SortAndRefreshHeroListUI(_1: true);
+		SortAndRefreshHeroListUI(p1: true);
 	}
 
-	private void SelectHeroItemUI(XYSHeroItemUIController _1, bool _1)
+	private void SelectHeroItemUI(XYSHeroItemUIController p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
 			if (m_selectHeroInfos.Count == 3)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanTowerSelectCharacter));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanTowerSelectCharacter));
 				return;
 			}
-			if (_1.m_heroItemInfo.HeroItemState == HeroItemState.Lock)
+			if (p1.m_heroItemInfo.HeroItemState == HeroItemState.Lock)
 			{
-				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ClimbTowerCharacterUnlockInfo);
+				string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_ClimbTowerCharacterUnlockInfo);
 				int towerId = XuanYuanSwordTowerClimbData.Instance.TowerId;
 				foreach (ClimbTowerActorUnlockCondition item in ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(towerId).ActorUnlockCondition)
 				{
-					if (item.ActorId == _1.m_heroItemInfo.CharId)
+					if (item.ActorId == p1.m_heroItemInfo.CharId)
 					{
 						TipWindowUITask.ShowTipWindow(string.Format(format, item.FinishCount.ToString()));
 						return;
 					}
 				}
-				Debug.LogError($"找不到towerId:{towerId.ToString()} charId:{_1.m_heroItemInfo.CharId.ToString()} 的解锁条件配置");
+				Debug.LogError($"找不到towerId:{towerId.ToString()} charId:{p1.m_heroItemInfo.CharId.ToString()} 的解锁条件配置");
 				return;
 			}
-			m_selectHeroInfos.Add(_1.m_heroItemInfo as XYSHeroInfo);
-			_1.SetSelect(_1: true);
+			m_selectHeroInfos.Add(p1.m_heroItemInfo as XYSHeroInfo);
+			p1.SetSelect(p1: true);
 		}
 		else
 		{
-			m_selectHeroInfos.Remove(_1.m_heroItemInfo as XYSHeroInfo);
-			_1.SetSelect(_1: false);
+			m_selectHeroInfos.Remove(p1.m_heroItemInfo as XYSHeroInfo);
+			p1.SetSelect(p1: false);
 		}
 		m_mainController.SetTeamSelectNum(m_selectHeroInfos.Count, m_selectHeroNum);
 	}
@@ -308,19 +308,19 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		int actorPool = ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(XuanYuanSwordTowerClimbData.Instance.TowerId).ActorPool;
 		foreach (int filterParam in ConfigDataLoader.Instance.GetConfigDataStaticActorPoolInfo(actorPool).FilterParams)
 		{
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024PUd(XuanYuanSwordTowerClimbData.Instance.TowerId, filterParam);
-			if (m_playerContext.GamePlayer._0024qUd(XuanYuanSwordTowerClimbData.Instance.TowerId, filterParam))
+			IStaticActor p = m_playerContext.GamePlayer._0024RVd(XuanYuanSwordTowerClimbData.Instance.TowerId, filterParam);
+			if (m_playerContext.GamePlayer._0024sVd(XuanYuanSwordTowerClimbData.Instance.TowerId, filterParam))
 			{
-				m_heroInfos.Add(new XYSHeroInfo(staticActor, XuanYuanSwordTowerClimbData.Instance.TowerId));
+				m_heroInfos.Add(new XYSHeroInfo(p, XuanYuanSwordTowerClimbData.Instance.TowerId));
 			}
 			else
 			{
-				m_heroInfos.Add(new XYSHeroInfo(staticActor, XuanYuanSwordTowerClimbData.Instance.TowerId, HeroItemState.Lock));
+				m_heroInfos.Add(new XYSHeroInfo(p, XuanYuanSwordTowerClimbData.Instance.TowerId, HeroItemState.Lock));
 			}
 		}
 		Debug.Log($"选人角色数量：{m_heroInfos.Count.ToString()}");
 		m_sortBtnState = SortBtnState.Default;
-		SortAndRefreshHeroListUI(_1: false);
+		SortAndRefreshHeroListUI(p1: false);
 		m_selectHeroInfos.Clear();
 		SelectHeroDefault();
 		PlayUIProcess(m_mainController.CreateShowUIProcess());
@@ -331,14 +331,14 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 	{
 		for (int i = 0; i < 3; i++)
 		{
-			SelectHeroItemUI(m_mainController.m_heroItemUIControllers.get_Item(i), _1: true);
+			SelectHeroItemUI(m_mainController.m_heroItemUIControllers.get_Item(i), p2: true);
 		}
 	}
 
-	private void SortHeroList(SortBtnState _1)
+	private void SortHeroList(SortBtnState p1)
 	{
-		Debug.Log($"SortHeroList {_1.ToString()}");
-		m_sortBtnState = _1;
+		Debug.Log($"SortHeroList {p1.ToString()}");
+		m_sortBtnState = p1;
 		m_heroInfos.Sort((XYSHeroInfo xYSHeroInfo, XYSHeroInfo xYSHeroInfo2) =>
 		{
 			int num = Mathf.Clamp(xYSHeroInfo.CharId - xYSHeroInfo2.CharId, -1, 1);
@@ -361,7 +361,7 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		});
 	}
 
-	private void SortAndRefreshHeroListUI(bool _1)
+	private void SortAndRefreshHeroListUI(bool p1)
 	{
 		Debug.Log($"SortAndRefreshHeroListUI sortState: {m_sortBtnState.ToString()}");
 		try
@@ -372,7 +372,7 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		{
 			Debug.LogError(ex.ToString());
 		}
-		if (_1)
+		if (p1)
 		{
 			m_mainController.UpdateScrollView(m_heroInfos, GetSortBtnTextBySortState(), m_selectHeroInfos);
 		}
@@ -387,12 +387,12 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		string text = null;
 		if (m_sortBtnState == SortBtnState.Default)
 		{
-			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_Default);
+			return ConfigDataUtils._0024thb(StringTableId.StringTableId_Default);
 		}
 		if (m_sortBtnState == SortBtnState.Career)
 		{
-			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditTypeCareer);
+			return ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditTypeCareer);
 		}
-		return ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditTypeSign);
+		return ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditTypeSign);
 	}
 }

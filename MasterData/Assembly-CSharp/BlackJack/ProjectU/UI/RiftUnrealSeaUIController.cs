@@ -92,38 +92,38 @@ public class RiftUnrealSeaUIController : UIControllerBase
 		m_currencyCtrl = GameObjectUtility.AddControllerToGameObject<CommonCurrencyItemsUIController>(m_currencyRoot);
 		GameObjectUtility.AddControllerToGameObject<RiftUnrealSeaChapterItemUIController>(m_chapterObj);
 		m_chapterItemPool.Setup(m_chapterObj, m_chapterListRoot.gameObject);
-		m_chapterObj.SetActiveSafely(_1: false);
+		m_chapterObj.SetActiveSafely(p2: false);
 		m_levelPanelCtrl = GameObjectUtility.AddControllerToGameObject<RiftUnrealSeaLevelListUIController>(m_levelPanelObj);
 		m_levelPanelCtrl.EventOnLevelItemClick += OnLevelItemClick;
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void InitPanel(int _1, int _1, ILBOperationalActivityBase _1)
+	public void InitPanel(int p1, int p2, ILBOperationalActivityBase p3)
 	{
 		m_currencyCtrl.Init(0, null);
-		ConfigDataRiftUnrealSeaInfo configDataRiftUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataRiftUnrealSeaInfo(_1);
+		ConfigDataRiftUnrealSeaInfo configDataRiftUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataRiftUnrealSeaInfo(p1);
 		m_chapterItemPool.Deactive();
 		m_chapterItemList.Clear();
 		foreach (ConfigDataRiftUnrealSeaChapterInfo value in ConfigDataLoader.Instance.GetAllConfigDataRiftUnrealSeaChapterInfo().Values)
 		{
-			if (value.EntryId == _1)
+			if (value.EntryId == p1)
 			{
-				bool _2 = false;
-				RiftUnrealSeaChapterItemUIController riftUnrealSeaChapterItemUIController = m_chapterItemPool.Allocate(out _2);
-				if (_2)
+				bool p4 = false;
+				RiftUnrealSeaChapterItemUIController riftUnrealSeaChapterItemUIController = m_chapterItemPool.Allocate(out p4);
+				if (p4)
 				{
 					riftUnrealSeaChapterItemUIController.Init();
 					riftUnrealSeaChapterItemUIController.EventOnChapterClick += OnChapterItemClick;
 				}
-				riftUnrealSeaChapterItemUIController.UpdateItem(_1._0024pIe(), value.ID);
+				riftUnrealSeaChapterItemUIController.UpdateItem(p3._0024eke(), value.ID);
 				m_chapterItemList.Add(riftUnrealSeaChapterItemUIController);
 			}
 		}
-		RiftUnrealSeaChapterItemUIController riftUnrealSeaChapterItemUIController2 = m_chapterItemList.Find((RiftUnrealSeaChapterItemUIController riftUnrealSeaChapterItemUIController3) => riftUnrealSeaChapterItemUIController3.ChapterId == _1);
+		RiftUnrealSeaChapterItemUIController riftUnrealSeaChapterItemUIController2 = m_chapterItemList.Find((RiftUnrealSeaChapterItemUIController riftUnrealSeaChapterItemUIController3) => riftUnrealSeaChapterItemUIController3.ChapterId == p2);
 		if (riftUnrealSeaChapterItemUIController2 != null)
 		{
 			float x = GetTargetPosX(riftUnrealSeaChapterItemUIController2.ChapterId) * -1f;
@@ -137,11 +137,11 @@ public class RiftUnrealSeaUIController : UIControllerBase
 			anchoredPosition2.x = 0f;
 			m_chapterListRoot.anchoredPosition = anchoredPosition2;
 		}
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
-		m_activityTimeText.SetTextSafely($"{_1._0024RIe().ToString(text)}-{_1._0024sIe().ToString(text)}");
-		m_rewardTimeText.SetTextSafely($"{_1._0024rIe().ToString(text)}-{_1._0024SIe().ToString(text)}");
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
+		m_activityTimeText.SetTextSafely($"{p3._0024Gke().ToString(text)}-{p3._0024hke().ToString(text)}");
+		m_rewardTimeText.SetTextSafely($"{p3._0024gke().ToString(text)}-{p3._0024Hke().ToString(text)}");
 		m_nameText.SetTextSafely(configDataRiftUnrealSeaInfo.Name);
-		m_levelPanelCtrl.ShowOrHidePanel(false, true);
+		m_levelPanelCtrl.ShowOrHidePanel(p1: false, p2: true);
 		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorTypeInfo((int)configDataRiftUnrealSeaInfo.EquipSeparatorType);
 		m_equipSeparatorChuanGongObj.SetActiveSafely(configDataEquipSeparatorTypeInfo != null && configDataEquipSeparatorTypeInfo.CharKongFu > 0);
 	}
@@ -162,9 +162,9 @@ public class RiftUnrealSeaUIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePanel(int _1, int _1, int _1, int _1, List<int> _1, int _1, int _1, bool _1)
+	public void UpdatePanel(int p1, int p2, int p3, int p4, List<int> p5, int p6, int p7, bool p8)
 	{
-		if (_1 != 0)
+		if (p3 != 0)
 		{
 			int num = 0;
 			foreach (RiftUnrealSeaChapterItemUIController chapterItem in m_chapterItemList)
@@ -172,56 +172,56 @@ public class RiftUnrealSeaUIController : UIControllerBase
 				chapterItem.RefreshItem();
 				chapterItem.transform.SetSiblingIndex(num);
 				num++;
-				if (_1 == chapterItem.ChapterId)
+				if (p3 == chapterItem.ChapterId)
 				{
 					m_levelPanelCtrl.transform.SetSiblingIndex(num);
-					m_levelPanelCtrl.UpdateLevelList(_1, _1, _1, _1, _1);
-					m_levelPanelCtrl.ShowOrHidePanel(true, false);
+					m_levelPanelCtrl.UpdateLevelList(p1, p2, p3, p4, p5);
+					m_levelPanelCtrl.ShowOrHidePanel(p1: true, p2: false);
 					num++;
 				}
 			}
 		}
 		else
 		{
-			m_levelPanelCtrl.ShowOrHidePanel(_1: false, _1);
+			m_levelPanelCtrl.ShowOrHidePanel(p1: false, p8);
 		}
-		m_achievementText.SetTextSafely($"{_1}/{_1}");
+		m_achievementText.SetTextSafely($"{p7}/{p6}");
 		m_currencyCtrl.Refresh();
-		m_shopRedPoint.SetActiveSafely(StrangeMazeUtil.HasExchangeNewGood(_1));
+		m_shopRedPoint.SetActiveSafely(StrangeMazeUtil.HasExchangeNewGood(p1));
 	}
 
-	public void UpdateRedPoint(bool _1)
+	public void UpdateRedPoint(bool p1)
 	{
 		foreach (RiftUnrealSeaChapterItemUIController chapterItem in m_chapterItemList)
 		{
-			chapterItem.UpdateRedPoint(_1);
+			chapterItem.UpdateRedPoint(p1);
 		}
 	}
 
-	public RiftUnrealSeaChapterItemUIController GetSelectCatalogueItem(int _1)
+	public RiftUnrealSeaChapterItemUIController GetSelectCatalogueItem(int p1)
 	{
-		return m_chapterItemList.Find((RiftUnrealSeaChapterItemUIController riftUnrealSeaChapterItemUIController) => riftUnrealSeaChapterItemUIController.ChapterId == _1);
+		return m_chapterItemList.Find((RiftUnrealSeaChapterItemUIController riftUnrealSeaChapterItemUIController) => riftUnrealSeaChapterItemUIController.ChapterId == p1);
 	}
 
-	public void SetChapterItemToCenter(int _1, Action _1)
+	public void SetChapterItemToCenter(int p1, Action p2)
 	{
-		StartCoroutine(DoSetChapterItemToCenter(_1, _1));
+		StartCoroutine(DoSetChapterItemToCenter(p1, p2));
 	}
 
-	public void SetLevelItemToCenter(int _1)
+	public void SetLevelItemToCenter(int p1)
 	{
 	}
 
-	private IEnumerator DoSetChapterItemToCenter(int _1, Action _1)
+	private IEnumerator DoSetChapterItemToCenter(int p1, Action p2)
 	{
-		if (m_chapterItemList.Find((RiftUnrealSeaChapterItemUIController riftUnrealSeaChapterItemUIController) => riftUnrealSeaChapterItemUIController.ChapterId == _1) == null)
+		if (m_chapterItemList.Find((RiftUnrealSeaChapterItemUIController riftUnrealSeaChapterItemUIController) => riftUnrealSeaChapterItemUIController.ChapterId == p1) == null)
 		{
 			yield break;
 		}
-		float targetPosx = GetTargetPosX(_1) * -1f;
+		float targetPosx = GetTargetPosX(p1) * -1f;
 		if (Mathf.Approximately(m_chapterListRoot.anchoredPosition.x, targetPosx))
 		{
-			_1?.Invoke();
+			p2?.Invoke();
 			yield break;
 		}
 		float startPosX = m_chapterListRoot.anchoredPosition.x;
@@ -240,12 +240,12 @@ public class RiftUnrealSeaUIController : UIControllerBase
 		Vector2 anchoredPosition2 = m_chapterListRoot.anchoredPosition;
 		anchoredPosition2.x = targetPosx;
 		m_chapterListRoot.anchoredPosition = anchoredPosition2;
-		_1?.Invoke();
+		p2?.Invoke();
 	}
 
-	private float GetTargetPosX(int _1)
+	private float GetTargetPosX(int p1)
 	{
-		RiftUnrealSeaChapterItemUIController riftUnrealSeaChapterItemUIController = m_chapterItemList.Find((RiftUnrealSeaChapterItemUIController riftUnrealSeaChapterItemUIController2) => riftUnrealSeaChapterItemUIController2.ChapterId == _1);
+		RiftUnrealSeaChapterItemUIController riftUnrealSeaChapterItemUIController = m_chapterItemList.Find((RiftUnrealSeaChapterItemUIController riftUnrealSeaChapterItemUIController2) => riftUnrealSeaChapterItemUIController2.ChapterId == p1);
 		if (riftUnrealSeaChapterItemUIController == null)
 		{
 			return 0f;
@@ -260,19 +260,19 @@ public class RiftUnrealSeaUIController : UIControllerBase
 		return num2;
 	}
 
-	private void OnChapterItemClick(int _1)
+	private void OnChapterItemClick(int p1)
 	{
 		if (EventOnChapterClick != null)
 		{
-			EventOnChapterClick(_1);
+			EventOnChapterClick(p1);
 		}
 	}
 
-	private void OnLevelItemClick(int _1, int _1, int _1)
+	private void OnLevelItemClick(int p1, int p2, int p3)
 	{
 		if (EventOnLevelItemClick != null)
 		{
-			EventOnLevelItemClick(_1, _1, _1);
+			EventOnLevelItemClick(p1, p2, p3);
 		}
 	}
 }

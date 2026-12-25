@@ -21,18 +21,18 @@ public class SBSectFormationUIController : FormationUIControllerBase
 
 		public int TotalCount { get; private set; }
 
-		public OrganInfo(ConfigDataSelfBuildSectOrganInfo _1, int _1, int _1)
+		public OrganInfo(ConfigDataSelfBuildSectOrganInfo p1, int p2, int p3)
 		{
-			Info = _1;
-			UsedCount = _1;
-			TotalCount = _1;
+			Info = p1;
+			UsedCount = p2;
+			TotalCount = p3;
 		}
 
-		public void Replace(ConfigDataSelfBuildSectOrganInfo _1, int _1, int _1)
+		public void Replace(ConfigDataSelfBuildSectOrganInfo p1, int p2, int p3)
 		{
-			Info = _1;
-			UsedCount = _1;
-			TotalCount = _1;
+			Info = p1;
+			UsedCount = p2;
+			TotalCount = p3;
 		}
 	}
 
@@ -128,24 +128,24 @@ public class SBSectFormationUIController : FormationUIControllerBase
 		{
 			GameObject gameObject = GameObjectInstanteUtil.Instantiate(poolInfoByName.prefab, m_dragingRoot.transform);
 			m_followOrganItemCtrl = gameObject.GetComponent<SBSectFormationOrganItemUIController>();
-			m_followOrganItemCtrl.SetActiveSafely(_1: false);
+			m_followOrganItemCtrl.SetActiveSafely(p2: false);
 		}
 		m_typeItemPool.Setup(m_typeItemTemplate, m_typeItemTemplate.transform.parent.gameObject);
 	}
 
-	protected override bool CheckIsLockedFormationCharId(int _1)
+	protected override bool CheckIsLockedFormationCharId(int p1)
 	{
-		return SBSectFormationUIUtility.CheckIsLockedFormationCharId(m_cityLevelInfo.CityId, _1);
+		return SBSectFormationUIUtility.CheckIsLockedFormationCharId(m_cityLevelInfo.CityId, p1);
 	}
 
-	public void UpdateOrganList(bool _1)
+	public void UpdateOrganList(bool p1)
 	{
-		m_organListStateCtrl.SetToUIStateExtra(m_isShowOrgan ? "Organ" : "Hero", false, false);
+		m_organListStateCtrl.SetToUIStateExtra(m_isShowOrgan ? "Organ" : "Hero", p2: false, p3: false);
 		if (!m_isShowOrgan)
 		{
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
 			m_typeScrollRect.ScrollToTop();
 		}
@@ -156,7 +156,7 @@ public class SBSectFormationUIController : FormationUIControllerBase
 			{
 				continue;
 			}
-			int num = GameStaticVar.gamePlayer._0024ide(item.Key);
+			int num = GameStaticVar.gamePlayer._0024Qee(item.Key);
 			if (num > 0)
 			{
 				int value = 0;
@@ -201,8 +201,8 @@ public class SBSectFormationUIController : FormationUIControllerBase
 				{
 					m_selectedOrganTypeId = item2.Key;
 				}
-				SBSectFormationTypeItemUIController sBSectFormationTypeItemUIController = m_typeItemPool.Allocate(out var _2);
-				if (_2)
+				SBSectFormationTypeItemUIController sBSectFormationTypeItemUIController = m_typeItemPool.Allocate(out var p2);
+				if (p2)
 				{
 					sBSectFormationTypeItemUIController.SetButtonClickListener("m_button", OnClickOrganTypeItem);
 				}
@@ -215,15 +215,15 @@ public class SBSectFormationUIController : FormationUIControllerBase
 			value4 = 0;
 		}
 		m_organLoopScrollRect.totalCount = value4;
-		m_organLoopScrollRect.RefillCells((!_1) ? m_organLoopScrollRect.StartItemIndex : 0, _1);
+		m_organLoopScrollRect.RefillCells((!p1) ? m_organLoopScrollRect.StartItemIndex : 0, p1);
 	}
 
-	public void UpdateOrganContent(Dictionary<int, int> _1, int _1)
+	public void UpdateOrganContent(Dictionary<int, int> p1, int p2)
 	{
-		m_formationOrganId2CountDic = _1;
-		m_maxOrganCost = _1;
+		m_formationOrganId2CountDic = p1;
+		m_maxOrganCost = p2;
 		m_currentOrganCost = 0;
-		foreach (KeyValuePair<int, int> item in _1)
+		foreach (KeyValuePair<int, int> item in p1)
 		{
 			ConfigDataSelfBuildSectOrganInfo configDataSelfBuildSectOrganInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(item.Key);
 			if (configDataSelfBuildSectOrganInfo != null)
@@ -232,58 +232,58 @@ public class SBSectFormationUIController : FormationUIControllerBase
 			}
 		}
 		m_organCostText.text = m_currentOrganCost + "/" + m_maxOrganCost;
-		UpdateOrganList(_1: false);
+		UpdateOrganList(p1: false);
 	}
 
-	public void UpdateStrategyInfo(int _1)
+	public void UpdateStrategyInfo(int p1)
 	{
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p1);
 		m_strategyDescText.text = configDataBattleAssistInfo?.AssistDesc;
 	}
 
-	public override void UpdateFormationWinCondition(string _1)
+	public override void UpdateFormationWinCondition(string p1)
 	{
-		m_conditionText.text = _1;
+		m_conditionText.text = p1;
 	}
 
-	public void SetCityLevelInfo(ConfigDataSelfBuildSectCityLevelInfo _1)
+	public void SetCityLevelInfo(ConfigDataSelfBuildSectCityLevelInfo p1)
 	{
-		m_cityLevelInfo = _1;
+		m_cityLevelInfo = p1;
 	}
 
-	public void SetDragOrganItemInfo(int _1)
+	public void SetDragOrganItemInfo(int p1)
 	{
 		m_uiCamera = null;
-		m_followOrganItemCtrl.UpdateView(_1, 0, 1);
-		m_followOrganItemCtrl.SetActiveSafely(_1: true);
+		m_followOrganItemCtrl.UpdateView(p1, 0, 1);
+		m_followOrganItemCtrl.SetActiveSafely(p2: true);
 	}
 
 	public void ReleaseDragOrganItem()
 	{
-		m_followOrganItemCtrl.SetActiveSafely(_1: false);
+		m_followOrganItemCtrl.SetActiveSafely(p2: false);
 	}
 
-	public void SetDragOrganItemPos(Vector2 _1)
+	public void SetDragOrganItemPos(Vector2 p1)
 	{
 		Transform transform = m_followOrganItemCtrl.transform;
 		if (m_uiCamera == null)
 		{
 			m_uiCamera = GetComponentInParent<Camera>();
 		}
-		if (RectTransformUtility.ScreenPointToWorldPointInRectangle(transform.parent as RectTransform, _1, m_uiCamera, out var worldPoint))
+		if (RectTransformUtility.ScreenPointToWorldPointInRectangle(transform.parent as RectTransform, p1, m_uiCamera, out var worldPoint))
 		{
 			transform.position = worldPoint;
 		}
 	}
 
-	public bool CheckDragIsDrop(Vector2 _1)
+	public bool CheckDragIsDrop(Vector2 p1)
 	{
-		return RectTransformUtility.RectangleContainsScreenPoint(m_dragDropArea, _1, GetComponentInParent<Camera>());
+		return RectTransformUtility.RectangleContainsScreenPoint(m_dragDropArea, p1, GetComponentInParent<Camera>());
 	}
 
-	private void OnCreateOrganObject(string _1, GameObject _1)
+	private void OnCreateOrganObject(string p1, GameObject p2)
 	{
-		SBSectFormationOrganItemUIController component = _1.gameObject.GetComponent<SBSectFormationOrganItemUIController>();
+		SBSectFormationOrganItemUIController component = p2.gameObject.GetComponent<SBSectFormationOrganItemUIController>();
 		component.Init(component);
 		component.RegisterItemClickEvent(OnClickOrganItem);
 		component.RegisterItemNeedFillEvent(OnFillOrganItem);
@@ -294,18 +294,18 @@ public class SBSectFormationUIController : FormationUIControllerBase
 		m_actorCtrlList.Add(component);
 	}
 
-	private void OnClickOrganItem(UIControllerBase _1)
+	private void OnClickOrganItem(UIControllerBase p1)
 	{
-		SBSectFormationOrganItemUIController sBSectFormationOrganItemUIController = _1 as SBSectFormationOrganItemUIController;
+		SBSectFormationOrganItemUIController sBSectFormationOrganItemUIController = p1 as SBSectFormationOrganItemUIController;
 		if (!(sBSectFormationOrganItemUIController == null) && EventOnClickOrganItem != null)
 		{
 			EventOnClickOrganItem(sBSectFormationOrganItemUIController.LevelInfo);
 		}
 	}
 
-	private void OnFillOrganItem(UIControllerBase _1)
+	private void OnFillOrganItem(UIControllerBase p1)
 	{
-		SBSectFormationOrganItemUIController sBSectFormationOrganItemUIController = _1 as SBSectFormationOrganItemUIController;
+		SBSectFormationOrganItemUIController sBSectFormationOrganItemUIController = p1 as SBSectFormationOrganItemUIController;
 		if (!(sBSectFormationOrganItemUIController == null))
 		{
 			int itemIndex = sBSectFormationOrganItemUIController.ItemIndex;
@@ -317,51 +317,51 @@ public class SBSectFormationUIController : FormationUIControllerBase
 		}
 	}
 
-	private void OnOrganItemDragBegin(SBSectFormationOrganItemUIController _1)
+	private void OnOrganItemDragBegin(SBSectFormationOrganItemUIController p1)
 	{
 		if (!m_isShowOrgan)
 		{
 			return;
 		}
-		if (_1.OrganInfo.Cost + m_currentOrganCost > m_maxOrganCost)
+		if (p1.OrganInfo.Cost + m_currentOrganCost > m_maxOrganCost)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SBSectFormationPointExceedTip);
 			return;
 		}
-		m_lastDragOrganItemCtrl = _1;
-		m_lastDragOrganItemCtrl.SetStateOnDrag(_1: true);
+		m_lastDragOrganItemCtrl = p1;
+		m_lastDragOrganItemCtrl.SetStateOnDrag(p1: true);
 		SetDragOrganItemInfo(m_lastDragOrganItemCtrl.OrganInfo.ID);
 		if (EventOnOrganItemDragBegin != null)
 		{
-			EventOnOrganItemDragBegin(_1.LevelInfo);
+			EventOnOrganItemDragBegin(p1.LevelInfo);
 		}
 	}
 
-	private void OnOrganItemDrag(SBSectFormationOrganItemUIController _1, Vector2 _1)
+	private void OnOrganItemDrag(SBSectFormationOrganItemUIController p1, Vector2 p2)
 	{
 		if (!(m_lastDragOrganItemCtrl == null) && m_isShowOrgan)
 		{
-			SetDragOrganItemPos(_1);
+			SetDragOrganItemPos(p2);
 		}
 	}
 
-	private void OnOrganItemDragEnd(SBSectFormationOrganItemUIController _1, Vector2 _1)
+	private void OnOrganItemDragEnd(SBSectFormationOrganItemUIController p1, Vector2 p2)
 	{
 		if (!(m_lastDragOrganItemCtrl == null) && m_isShowOrgan)
 		{
-			m_lastDragOrganItemCtrl.SetStateOnDrag(_1: false);
+			m_lastDragOrganItemCtrl.SetStateOnDrag(p1: false);
 			m_lastDragOrganItemCtrl = null;
 			ReleaseDragOrganItem();
 			if (EventOnOrganItemDragEnd != null)
 			{
-				EventOnOrganItemDragEnd(_1);
+				EventOnOrganItemDragEnd(p2);
 			}
 		}
 	}
 
-	private void OnClickOrganTypeItem(UIControllerBase _1)
+	private void OnClickOrganTypeItem(UIControllerBase p1)
 	{
-		SBSectFormationTypeItemUIController sBSectFormationTypeItemUIController = _1 as SBSectFormationTypeItemUIController;
+		SBSectFormationTypeItemUIController sBSectFormationTypeItemUIController = p1 as SBSectFormationTypeItemUIController;
 		if (sBSectFormationTypeItemUIController == null || m_selectedOrganTypeId == sBSectFormationTypeItemUIController.TypeInfo.ID)
 		{
 			return;
@@ -370,22 +370,22 @@ public class SBSectFormationUIController : FormationUIControllerBase
 		{
 			if (item.TypeInfo.ID == m_selectedOrganTypeId)
 			{
-				item.SetSelected(_1: false);
+				item.SetSelected(p1: false);
 				break;
 			}
 		}
-		sBSectFormationTypeItemUIController.SetSelected(_1: true);
+		sBSectFormationTypeItemUIController.SetSelected(p1: true);
 		m_selectedOrganTypeId = sBSectFormationTypeItemUIController.TypeInfo.ID;
-		UpdateOrganList(_1: true);
+		UpdateOrganList(p1: true);
 	}
 
 	private void OnClickChangeMode()
 	{
 		m_isShowOrgan = !m_isShowOrgan;
-		UpdateOrganList(_1: true);
+		UpdateOrganList(p1: true);
 		if (!m_isShowOrgan)
 		{
-			UpdateFormationCharList(_1: true);
+			UpdateFormationCharList(p1: true);
 		}
 	}
 }

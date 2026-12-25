@@ -2,10 +2,10 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorBufSummonFacilityBySelfBeforeCastSkill : ActorBufSummonFacilityBySelf
+public class ActorBufSummonFacilityBySelfBeforeCastSkill : ActorBufSummonFacilityBySelfOnStageBase
 {
-	public ActorBufSummonFacilityBySelfBeforeCastSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufSummonFacilityBySelfBeforeCastSkill(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 }

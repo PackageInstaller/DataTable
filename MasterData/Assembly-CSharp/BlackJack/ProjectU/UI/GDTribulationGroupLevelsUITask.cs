@@ -7,7 +7,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GDTribulationGroupLevelsUITask(string _1) : UITask(typeof(GDTribulationGroupLevelsUITask).Name)
+public class GDTribulationGroupLevelsUITask(string p1) : UITask(typeof(GDTribulationGroupLevelsUITask).Name)
 {
 	private static string ParamKey_EntryId = "EntryId";
 
@@ -44,16 +44,16 @@ public class GDTribulationGroupLevelsUITask(string _1) : UITask(typeof(GDTribula
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GDTribulationGroupLevelsUITask StartUITask(int _1, int _1, UIIntent _1)
+	public static GDTribulationGroupLevelsUITask StartUITask(int p1, int p2, UIIntent p3)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1) == null)
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GDTribulationGroupLevelsUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
-		uIIntentReturnable.SetParam(ParamKey_GroupId, _1);
-		GDTribulationGroupLevelsUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as GDTribulationGroupLevelsUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(GDTribulationGroupLevelsUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_EntryId, p1);
+		uIIntentReturnable.SetParam(ParamKey_GroupId, p2);
+		GDTribulationGroupLevelsUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as GDTribulationGroupLevelsUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start GDTribulationGroupLevelsUITask failed.");
@@ -61,21 +61,21 @@ public class GDTribulationGroupLevelsUITask(string _1) : UITask(typeof(GDTribula
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -121,51 +121,51 @@ public class GDTribulationGroupLevelsUITask(string _1) : UITask(typeof(GDTribula
 		m_mainCtrl.UpdatePanel(m_entryId, m_groupId);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GDTribulationGroupLevelsUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnBattleClick(ConfigDataGDTribulationLevelInfo _1)
+	private void OnBattleClick(ConfigDataGDTribulationLevelInfo p1)
 	{
-		GDBattleStartNetTask gDBattleStartNetTask = new GDBattleStartNetTask(_1.EntryId, _1.ID);
-		Action<GDBattleStartNetTask> action = (GDBattleStartNetTask gDBattleStartNetTask2) =>
+		GDBattleStartNetTask gDBattleStartNetTask = new GDBattleStartNetTask(p1.EntryId, p1.ID);
+		Action<GDBattleStartNetTask> p2 = (GDBattleStartNetTask gDBattleStartNetTask2) =>
 		{
 			if (gDBattleStartNetTask2 != null && gDBattleStartNetTask2.Result == 0)
 			{
-				ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(_1.NormalBattleInfo.DeforeDialogueId);
-				ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.NormalBattleInfo.BattleSceneID);
+				ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(p1.NormalBattleInfo.DeforeDialogueId);
+				ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.NormalBattleInfo.BattleSceneID);
 				Singleton<HappeningManager>.Instance.StartHappening(BattleType.BattleType_GDTribulation, configDataBattleSceneInfo.ID, configDataDialogueInfo);
-				BattleStaticVar.PreIntent = GDTribulationMainUtil.GetBattleReturnIntent(_1.EntryId);
+				BattleStaticVar.PreIntent = GDTribulationMainUtil.GetBattleReturnIntent(p1.EntryId);
 			}
 		};
-		gDBattleStartNetTask.Send(action);
+		gDBattleStartNetTask.Send(p2);
 	}
 
-	private void OnAchieveClick(ConfigDataGDTribulationLevelInfo _1)
+	private void OnAchieveClick(ConfigDataGDTribulationLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.NormalBattleInfo.BattleSceneID);
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.NormalBattleInfo.BattleSceneID);
 			if (configDataBattleSceneInfo != null)
 			{
-				AchievementUITask.Show(configDataBattleSceneInfo, _1: true, BattleType.BattleType_GDTribulation);
+				AchievementUITask.Show(configDataBattleSceneInfo, p2: true, BattleType.BattleType_GDTribulation);
 			}
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 			m_groupId = uIIntentCustom.GetStructParam<int>(ParamKey_GroupId);

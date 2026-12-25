@@ -15,8 +15,8 @@ internal class SoulAbyssRewardItemController : UIControllerBase
 		m_iconItem.RegisterDefaultItemClick();
 	}
 
-	public void FillItem(BagItem _1)
+	public void FillItem(BagItem p1)
 	{
-		m_iconItem.SetItemInfo(_1, _1: false, CharacterDetailDataType.Normal);
+		m_iconItem.SetItemInfo(p1, p2: false);
 	}
 }

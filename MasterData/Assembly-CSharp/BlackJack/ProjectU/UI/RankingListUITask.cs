@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class RankingListUITask(string _1) : UITask(_1)
+public class RankingListUITask(string p1) : UITask(p1)
 {
 	protected enum ENPipelineMask
 	{
@@ -68,32 +68,32 @@ public class RankingListUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static RankingListUITask StartTask(RankingListType _1 = RankingListType.RankingListType_ChampionChar, UIIntent _1 = null, Action _1 = null)
+	public static RankingListUITask StartTask(RankingListType p1 = RankingListType.RankingListType_ChampionChar, UIIntent p2 = null, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(RankingListUITask).Name);
-		uIIntentReturnable.SetParam(s_rankingList, _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as RankingListUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(RankingListUITask).Name);
+		uIIntentReturnable.SetParam(s_rankingList, p1);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) as RankingListUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_currPipeLineCtx = GetPipeLineCtx();
-		InitPipleLine(_1);
+		InitPipleLine(p1);
 		HandleUIAudioChange();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipleLine(_1);
+		InitPipleLine(p1);
 		HandleUIAudioChange();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudioChange();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -105,14 +105,14 @@ public class RankingListUITask(string _1) : UITask(_1)
 	protected virtual void InitCtrllers()
 	{
 		m_toggleCtrller = MainLayer.LayerPrefabRoot.AddComponent<RankingListTogglePanelController>();
-		RankingListUIType[] array = new RankingListUIType[4]
+		RankingListUIType[] p = new RankingListUIType[4]
 		{
 			RankingListUIType.Battle,
 			RankingListUIType.Rift,
 			RankingListUIType.Campsite,
 			RankingListUIType.Guild
 		};
-		RankingListType[][] array2 = new RankingListType[4][]
+		RankingListType[][] p2 = new RankingListType[4][]
 		{
 			new RankingListType[4]
 			{
@@ -129,7 +129,7 @@ public class RankingListUITask(string _1) : UITask(_1)
 			new RankingListType[1] { RankingListType.RankingListType_CampsitePlayerLevel },
 			new RankingListType[1] { RankingListType.RankingListType_GuildBattlePower }
 		};
-		m_toggleCtrller.InitBigAndSmallToggles<RankingListToggleBigItemController, RankingListToggleChildItemController>(array, array2, OnSelectRankingList);
+		m_toggleCtrller.InitBigAndSmallToggles<RankingListToggleBigItemController, RankingListToggleChildItemController>(p, p2, OnSelectRankingList);
 		m_rankCtrller = m_uiCtrlArray[0] as RankingListUIController;
 		m_rankCtrller.EventOnPlayerItemClick += OnEventOnPlayerItemClickCb;
 		m_rankCtrller.EventOnPlayerStrongCharClick = OnEventOnPlayerStrongCharClickCb;
@@ -167,11 +167,11 @@ public class RankingListUITask(string _1) : UITask(_1)
 		}
 		if (m_currPipeLineCtx.IsNeedUpdate(1))
 		{
-			ShowContent(structParam, _1: false);
+			ShowContent(structParam, p2: false);
 		}
 		if (m_currPipeLineCtx.IsNeedUpdate(3))
 		{
-			ShowContent(structParam, _1: true);
+			ShowContent(structParam, p2: true);
 		}
 		if (null != m_playerCurrency)
 		{
@@ -179,23 +179,23 @@ public class RankingListUITask(string _1) : UITask(_1)
 		}
 	}
 
-	protected void InitPipleLine(UIIntent _1)
+	protected void InitPipleLine(UIIntent p1)
 	{
-		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
+		UIIntentCustom uIIntentCustom = p1 as UIIntentCustom;
 		m_rankingListType = uIIntentCustom.GetStructParam<RankingListType>(s_rankingList);
 		m_rankingParam = 0;
 		m_currPipeLineCtx.SetUpdateMask(new int[1]);
 		m_currPipeLineCtx.AddUpdateMask(2);
 	}
 
-	private void UpdateRankingList(RankingListType _1)
+	private void UpdateRankingList(RankingListType p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		string text = RankingListHelper._0024Ykb(_1);
-		RankingListInfo rankingListInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024Lzd(text) : null);
+		string p2 = RankingListHelper._0024Elb(p1);
+		RankingListInfo rankingListInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024NaD(p2) : null);
 		if (rankingListInfo == null)
 		{
-			RankingListNetTask rankingListNetTask = new RankingListNetTask(_1);
+			RankingListNetTask rankingListNetTask = new RankingListNetTask(p1);
 			rankingListNetTask.EventOnStop += (Task task) =>
 			{
 				RankingListNetTask rankingListNetTask2 = task as RankingListNetTask;
@@ -213,70 +213,70 @@ public class RankingListUITask(string _1) : UITask(_1)
 		}
 		else
 		{
-			ShowContent(_1, _1: false);
+			ShowContent(p1, p2: false);
 		}
 	}
 
-	protected void StartShowContentPipeline(RankingListType _1)
+	protected void StartShowContentPipeline(RankingListType p1)
 	{
-		(m_currIntent as UIIntentCustom).SetParam(s_rankingList, _1);
+		(m_currIntent as UIIntentCustom).SetParam(s_rankingList, p1);
 		m_currPipeLineCtx.SetUpdateMask(1);
 		StartUpdatePipeLine();
 	}
 
-	protected void StartShowContenErrortPipeline(RankingListType _1)
+	protected void StartShowContenErrortPipeline(RankingListType p1)
 	{
-		(m_currIntent as UIIntentCustom).SetParam(s_rankingList, _1);
+		(m_currIntent as UIIntentCustom).SetParam(s_rankingList, p1);
 		m_currPipeLineCtx.SetUpdateMask(3);
 		StartUpdatePipeLine();
 	}
 
-	private void ShowContent(RankingListType _1, bool _1)
+	private void ShowContent(RankingListType p1, bool p2)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		string text = RankingListHelper._0024Ykb(_1);
-		RankingListInfo rankingListInfo = ((!_1 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024Lzd(text) : null);
-		m_rankCtrller.ShowRankingList(rankingListInfo, _1);
+		string p3 = RankingListHelper._0024Elb(p1);
+		RankingListInfo p4 = ((!p2 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024NaD(p3) : null);
+		m_rankCtrller.ShowRankingList(p4, p1);
 	}
 
-	protected void OnSelectRankingList(RankingListType _1, int _1)
+	protected void OnSelectRankingList(RankingListType p1, int p2)
 	{
-		(m_currIntent as UIIntentCustom).SetParam(s_rankingList, _1);
+		(m_currIntent as UIIntentCustom).SetParam(s_rankingList, p1);
 		m_currPipeLineCtx.SetUpdateMask(new int[1]);
-		if (m_rankingListType != _1)
+		if (m_rankingListType != p1)
 		{
 			m_currPipeLineCtx.AddUpdateMask(2);
 		}
-		m_rankingListType = _1;
-		m_rankingParam = _1;
+		m_rankingListType = p1;
+		m_rankingParam = p2;
 		Debug.Log($"rank OnSelectRankingList {m_rankingListType} {m_rankingParam}");
 		StartUpdatePipeLine();
 	}
 
-	protected void OnCloseBtnClick(UIControllerBase _1)
+	protected void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Stop();
 		ReturnPrevUITask();
 	}
 
-	protected void OnEventOnPlayerStrongCharClickCb(RankingListPlayerInfo _1)
+	protected void OnEventOnPlayerStrongCharClickCb(RankingListPlayerInfo p1)
 	{
-		if (_1 == null || _1.UserSummary == null)
+		if (p1 == null || p1.UserSummary == null)
 		{
-			Debug.LogWarning($"RankingList {m_rankingListType} PlayerClick userSummary Error score={_1?.Score ?? 0}");
+			Debug.LogWarning($"RankingList {m_rankingListType} PlayerClick userSummary Error score={p1?.Score ?? 0}");
 		}
 		else
 		{
-			CharacterSinlgeDetailUITask.ShowCharacterSingleDetailInfo(_1.UserSummary.UserId, _1.UserSummary.ChampionCharId);
+			CharacterSinlgeDetailUITask.ShowCharacterSingleDetailInfo(p1.UserSummary.UserId, p1.UserSummary.ChampionCharId);
 		}
 	}
 
-	protected void OnEventOnPlayerItemClickCb(int _1)
+	protected void OnEventOnPlayerItemClickCb(int p1)
 	{
-		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(m_rankingListType, _1);
+		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(m_rankingListType, p1);
 		if (playerSummaryInfo == null)
 		{
-			Debug.LogWarning($"RankingList {m_rankingListType} PlayerClick userSummary Error index={_1}");
+			Debug.LogWarning($"RankingList {m_rankingListType} PlayerClick userSummary Error index={p1}");
 		}
 		else
 		{
@@ -284,11 +284,11 @@ public class RankingListUITask(string _1) : UITask(_1)
 		}
 	}
 
-	protected void OnEventOnShowPlayerSummary(UserSummary _1)
+	protected void OnEventOnShowPlayerSummary(UserSummary p1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && p1 != null && !(p1.UserId == projectUPlayerContext.GamePlayer._0024qkD()))
 		{
-			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, Vector3.zero, PostionType.Left, m_currIntent);
+			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(p1, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)
 			{
 				playerSimpleInfoUITask.EventOnClose += PlayerSimpleInfoUITask_OnClose;
@@ -317,21 +317,21 @@ public class RankingListUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
 			uIIntentCustom.SetParam(s_notUpdate, true);
 		}
-		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, p2.UserId);
 	}
 }

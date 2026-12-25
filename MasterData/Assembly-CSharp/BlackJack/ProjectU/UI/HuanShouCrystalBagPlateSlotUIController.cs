@@ -34,18 +34,18 @@ public class HuanShouCrystalBagPlateSlotUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void Refresh(int _1, bool _1)
+	public void Refresh(int p1, bool p2)
 	{
-		m_index = _1;
-		SetSelect(_1);
+		m_index = p1;
+		SetSelect(p2);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectObj.SetActiveSafely(_1);
+		m_selectObj.SetActiveSafely(p1);
 	}
 
-	private void OnSlotClick(UIControllerBase _1)
+	private void OnSlotClick(UIControllerBase p1)
 	{
 		if (EventOnSlotClick != null)
 		{

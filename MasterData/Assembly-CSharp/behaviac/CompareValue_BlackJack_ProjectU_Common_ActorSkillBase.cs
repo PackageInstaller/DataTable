@@ -4,13 +4,13 @@ namespace behaviac;
 
 public class CompareValue_BlackJack_ProjectU_Common_ActorSkillBase : ICompareValue<ActorSkillBase>
 {
-	public override bool _0024Dyc(ActorSkillBase _1, ActorSkillBase _1)
+	public override bool _0024YYc(ActorSkillBase p1, ActorSkillBase p2)
 	{
-		return _1 == _1;
+		return p1 == p2;
 	}
 
-	public override bool _0024eyc(ActorSkillBase _1, ActorSkillBase _1)
+	public override bool _0024zYc(ActorSkillBase p1, ActorSkillBase p2)
 	{
-		return !_0024Dyc(_1, _1);
+		return !_0024YYc(p1, p2);
 	}
 }

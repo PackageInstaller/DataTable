@@ -7,9 +7,9 @@ public class FriendLeaveChatGroupNetTask : NetWorkTaskBase
 {
 	private string m_chatGroupID;
 
-	public FriendLeaveChatGroupNetTask(string _1)
+	public FriendLeaveChatGroupNetTask(string p1)
 	{
-		m_chatGroupID = _1;
+		m_chatGroupID = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -31,9 +31,9 @@ public class FriendLeaveChatGroupNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	protected void OnLeaveChatGroupAck(int _1)
+	protected void OnLeaveChatGroupAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

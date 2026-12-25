@@ -46,17 +46,17 @@ public sealed class AdventureEventLstUIControl : UIControllerBase
 
 	public void Hide()
 	{
-		m_panelState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		});
 	}
 
 	public void UpdateView()
 	{
 		ClearItem();
-		List<RandomEvent> list = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ODD();
-		list.Sort((RandomEvent randomEvent, RandomEvent randomEvent2) => (int)(randomEvent.ExpiredTime - randomEvent2.ExpiredTime));
+		List<RandomEvent> list = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024QED();
+		list.Sort((RandomEvent p1, RandomEvent p2) => (int)(p1.ExpiredTime - p2.ExpiredTime));
 		foreach (RandomEvent item in list)
 		{
 			RandomEvent curevt = item;
@@ -78,31 +78,31 @@ public sealed class AdventureEventLstUIControl : UIControllerBase
 		UpdateSweepButton();
 	}
 
-	private void HandleEventCtrlWithCheckBagFull(ConfigDataWayPointEventInfo _1, RandomEvent _1)
+	private void HandleEventCtrlWithCheckBagFull(ConfigDataWayPointEventInfo p1, RandomEvent p2)
 	{
-		List<int> list = CommonLogicUtil.CheckAdventureWayPointEventBagFull(_1.RewardDropId);
+		List<int> list = CommonLogicUtil.CheckAdventureWayPointEventBagFull(p1.RewardDropId);
 		if (list.Count <= 0)
 		{
-			HandleEventCtrl(_1, _1);
+			HandleEventCtrl(p1, p2);
 			return;
 		}
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(list.get_Item(0));
-		MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_WayPointEventItemFullTip), ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey), ConfigDataUtils._0024MGb(_1.NameStrKey), ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey)), () =>
+		MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_WayPointEventItemFullTip), ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey), ConfigDataUtils._0024Shb(p1.NameStrKey), ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey)), () =>
 		{
-			HandleEventCtrl(_1, _1);
-		}, null, MessageBoxType.Normal, _1: true);
+			HandleEventCtrl(p1, p2);
+		}, null, MessageBoxType.Normal, p5: true);
 	}
 
-	private void HandleEventCtrl(ConfigDataWayPointEventInfo _1, RandomEvent _1)
+	private void HandleEventCtrl(ConfigDataWayPointEventInfo p1, RandomEvent p2)
 	{
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int _2 = 0;
-		if (!obj.GamePlayer._0024JWD(_1.WayPointId, _1.ID, 0, out _2))
+		int p3 = 0;
+		if (!obj.GamePlayer._0024LXD(p2.WayPointId, p1.ID, 0, out p3))
 		{
-			WorldMapUtil.HandlePlayerMoveError(_2);
+			WorldMapUtil.HandlePlayerMoveError(p3);
 			return;
 		}
-		int wayPointId = _1.WayPointId;
+		int wayPointId = p2.WayPointId;
 		if (WorldMapUtil.GetWorldMapIdByWayPointId(wayPointId) == WorldMapUtil.GetCurMapInfo().ID)
 		{
 			WorldMapEventActorController curevt = WorldMapTask.Instance().GetEventActorCtrlById(wayPointId);
@@ -110,9 +110,9 @@ public sealed class AdventureEventLstUIControl : UIControllerBase
 			{
 				return;
 			}
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				WayPointEventInfo wayPointEventInfo = new WayPointEventInfo(_1.ID, null);
+				WayPointEventInfo wayPointEventInfo = new WayPointEventInfo(p1.ID, null);
 				if (wayPointEventInfo.m_battleSceneId != 0 && UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, wayPointEventInfo.m_battleSceneId))
 				{
 					return;
@@ -164,7 +164,7 @@ public sealed class AdventureEventLstUIControl : UIControllerBase
 		}
 		if (m_itemTemplate != null)
 		{
-			m_itemTemplate.SetActiveSafely(_1: false);
+			m_itemTemplate.SetActiveSafely(p2: false);
 		}
 		SetButtonClickListener("m_sweepButton", OnSweepButtonClicked);
 	}
@@ -186,19 +186,19 @@ public sealed class AdventureEventLstUIControl : UIControllerBase
 
 	private void UpdateSweepButton()
 	{
-		int  = 0;
-		bool flag = GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SweepFortuitousWayPoint, out );
+		int p = 0;
+		bool flag = GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_SweepFortuitousWayPoint, out p);
 		m_sweepButton.SetActiveSafely(flag);
 		if (flag)
 		{
 			List<RandomEvent> sweepList = AdventureEventSweepUtils.GetSweepList();
 			m_sweepButtonStateController.SetToUIStateExtra((sweepList.Count > 0) ? "Normal" : "Grey");
-			ConfigDataRandomEventSweepRuleInfo configDataRandomEventSweepRuleInfo = ConfigDataLoader.Instance.GetConfigDataRandomEventSweepRuleInfo(GameStaticVar.gamePlayer._0024uiD());
+			ConfigDataRandomEventSweepRuleInfo configDataRandomEventSweepRuleInfo = ConfigDataLoader.Instance.GetConfigDataRandomEventSweepRuleInfo(GameStaticVar.gamePlayer._0024wjD());
 			m_sweepLevelValue.text = ((configDataRandomEventSweepRuleInfo != null) ? configDataRandomEventSweepRuleInfo.SweepLevel.ToString() : "0");
 		}
 	}
 
-	private void OnSweepButtonClicked(UIControllerBase _1)
+	private void OnSweepButtonClicked(UIControllerBase p1)
 	{
 		if (m_sweepButtonStateController != null && !m_sweepButtonStateController.CheckCurrentUIState("Grey"))
 		{

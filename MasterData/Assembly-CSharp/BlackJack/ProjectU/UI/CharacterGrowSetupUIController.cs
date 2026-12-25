@@ -47,31 +47,31 @@ public sealed class CharacterGrowSetupUIController : UIControllerBase
 	[AutoBind("./Detail/Toggle2/Toggle/SelectImage", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_ignoreSelectObj;
 
-	public UIProcess CreateShowPanelState(bool _1 = true)
+	public UIProcess CreateShowPanelState(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(StaticActor _1)
+	public void UpdateView(StaticActor p1)
 	{
-		m_staticActor = _1;
+		m_staticActor = p1;
 		bool flag = CharacterUtil.IsCharRedPointAllBtnClose();
-		bool flag2 = CharacterUtil.IsCharRedPointCloseByAllBtnLocalData(_1._0024MIC());
+		bool flag2 = CharacterUtil.IsCharRedPointCloseByAllBtnLocalData(p1._0024IJC());
 		m_ignoreBtn.interactable = flag;
 		m_ignoreSelectObj.SetActiveSafely(!flag2);
 		m_closeAllStateCtrl.SetToUIStateExtra(flag ? "Select" : "Unselect");
 		CommonUIStateController ignoreStateCtrl = m_ignoreStateCtrl;
-		string text;
+		string p2;
 		if (flag)
 		{
-			text = (flag2 ? "Unselect" : "Select");
+			p2 = (flag2 ? "Unselect" : "Select");
 		}
 		else
 		{
-			text = "Grey";
+			p2 = "Grey";
 		}
-		ignoreStateCtrl.SetToUIStateExtra(text);
+		ignoreStateCtrl.SetToUIStateExtra(p2);
 		UpdateList();
 	}
 
@@ -80,9 +80,9 @@ public sealed class CharacterGrowSetupUIController : UIControllerBase
 		m_itemPool.Deactive();
 		foreach (GameFunctionType func in m_funcList)
 		{
-			bool  = false;
-			CharacterGrowSetupItemUIController characterGrowSetupItemUIController = m_itemPool.Allocate(out );
-			if ()
+			bool p = false;
+			CharacterGrowSetupItemUIController characterGrowSetupItemUIController = m_itemPool.Allocate(out p);
+			if (p)
 			{
 				characterGrowSetupItemUIController.EventOnItemClick += OnItemClick;
 			}
@@ -90,13 +90,13 @@ public sealed class CharacterGrowSetupUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemClick(StaticActor _1, GameFunctionType _1, bool _1)
+	private void OnItemClick(StaticActor p1, GameFunctionType p2, bool p3)
 	{
-		if (UIUtility.CheckFunctionOpen(_1))
+		if (UIUtility.CheckFunctionOpen(p2))
 		{
-			CharacterUtil.SetCharGameFuncSel(_1, _1, !_1);
+			CharacterUtil.SetCharGameFuncSel(p1, p2, !p3);
 			UpdateList();
-			CharacterUtil.UpdateShowRedPoint(_1);
+			CharacterUtil.UpdateShowRedPoint(p1);
 		}
 	}
 
@@ -104,7 +104,7 @@ public sealed class CharacterGrowSetupUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_itemPool.Setup(m_listItem, m_content);
-		m_listItem.SetActiveSafely(_1: false);
+		m_listItem.SetActiveSafely(p2: false);
 		m_funcList.Add(GameFunctionType.GameFunctionType_CharacterCompose);
 		m_funcList.Add(GameFunctionType.GameFunctionType_InnerPower);
 		m_funcList.Add(GameFunctionType.GameFunctionType_WeaponEnhance);

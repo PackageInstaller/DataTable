@@ -64,25 +64,25 @@ public class BotGameBetListItemUIController : UIControllerBase
 		SetButtonClickListener("m_detailButton", OnDetailButtonClick);
 		GameObjectUtility.AddControllerToGameObject<BotGameBetListBadgeSimpleItemUIController>(m_badgeItem);
 		m_badgeItemPool.Setup(m_badgeItem, m_badgeRoot);
-		m_badgeItem.SetActiveSafely(_1: false);
+		m_badgeItem.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateItem(int _1, string _1, UserSummary _1, BotGameDisplayInfo _1, int _1)
+	public void UpdateItem(int p1, string p2, UserSummary p3, BotGameDisplayInfo p4, int p5)
 	{
-		m_userId = _1;
-		UIUtility.SetPlayerHead(_1, m_charImage, m_rarityImage, m_frameImage, _1: false);
-		m_nameText.text = _1.Name;
-		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.EquipTitleId);
-		m_levelText.SetTextSafely(_1.Level);
-		m_botRoot.SetActiveSafely(_1 > 0);
-		m_botText.SetTextSafely(_1);
-		List<int> botGameDisPlayJoinModeSortIdList = BotGameUtility.GetBotGameDisPlayJoinModeSortIdList(_1);
+		m_userId = p2;
+		UIUtility.SetPlayerHead(p3, m_charImage, m_rarityImage, m_frameImage, p5: false);
+		m_nameText.text = p3.Name;
+		UIUtility.SetPlayerNameplate(m_nameTagDummy, p3.EquipTitleId);
+		m_levelText.SetTextSafely(p3.Level);
+		m_botRoot.SetActiveSafely(p5 > 0);
+		m_botText.SetTextSafely(p5);
+		List<int> botGameDisPlayJoinModeSortIdList = BotGameUtility.GetBotGameDisPlayJoinModeSortIdList(p4);
 		m_badgeItemPool.Deactive();
 		int num = 0;
 		foreach (int item in botGameDisPlayJoinModeSortIdList)
 		{
 			ConfigDataLoader.Instance.GetConfigDataBotGameJoinModeInfo(item);
-			List<int> botGameJoinModeInfoRankKeyList = BotGameUtility.GetBotGameJoinModeInfoRankKeyList(_1.JoinModeInfos.get_Item(item));
+			List<int> botGameJoinModeInfoRankKeyList = BotGameUtility.GetBotGameJoinModeInfoRankKeyList(p4.JoinModeInfos.get_Item(item));
 			for (int i = 0; i < botGameJoinModeInfoRankKeyList.Count; i++)
 			{
 				if (num >= 16)
@@ -100,11 +100,11 @@ public class BotGameBetListItemUIController : UIControllerBase
 		}
 		m_stateCtrl.SetToUIStateExtra((num > 0) ? "Normal" : "None");
 		List<int> list = new List<int>();
-		list.AddRange(_1.MissionTitles);
-		list.Sort((int num2, int num3) =>
+		list.AddRange(p4.MissionTitles);
+		list.Sort((int p6, int p7) =>
 		{
-			ConfigDataBotGameMissionInfo configDataBotGameMissionInfo2 = ConfigDataLoader.Instance.GetConfigDataBotGameMissionInfo(num2);
-			return ConfigDataLoader.Instance.GetConfigDataBotGameMissionInfo(num3).TitleWeight - configDataBotGameMissionInfo2.TitleWeight;
+			ConfigDataBotGameMissionInfo configDataBotGameMissionInfo2 = ConfigDataLoader.Instance.GetConfigDataBotGameMissionInfo(p6);
+			return ConfigDataLoader.Instance.GetConfigDataBotGameMissionInfo(p7).TitleWeight - configDataBotGameMissionInfo2.TitleWeight;
 		});
 		ConfigDataBotGameMissionInfo configDataBotGameMissionInfo = ConfigDataLoader.Instance.GetConfigDataBotGameMissionInfo(list.GetValueSafely(0, 0));
 		m_missionImage.SetActiveSafely(configDataBotGameMissionInfo != null);
@@ -112,29 +112,29 @@ public class BotGameBetListItemUIController : UIControllerBase
 		{
 			m_missionImage.sprite = AssetUtility.GetSprite(configDataBotGameMissionInfo.Icon);
 		}
-		if (GMManager.Instance != null && GMManager.Instance._0024dob())
+		if (GMManager.Instance != null && GMManager.Instance._0024jOb())
 		{
-			ShowJoinModeInfoToLog(_1, _1, _1);
+			ShowJoinModeInfoToLog(p1, p3, p4);
 		}
 	}
 
-	public static void ShowJoinModeInfoToLog(int _1, UserSummary _1, BotGameDisplayInfo _1)
+	public static void ShowJoinModeInfoToLog(int p1, UserSummary p2, BotGameDisplayInfo p3)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
 		stringBuilder.Append("下注玩法投注列表信息:  UserId:");
-		stringBuilder.Append(_1.UserId);
+		stringBuilder.Append(p2.UserId);
 		stringBuilder.Append(" 用户名:");
-		stringBuilder.Append(_1.Name);
+		stringBuilder.Append(p2.Name);
 		stringBuilder.Append(" 名次:");
-		stringBuilder.Append((_1 + 1).ToString());
+		stringBuilder.Append((p1 + 1).ToString());
 		stringBuilder.Append(" ");
-		List<int> botGameDisPlayJoinModeSortIdList = BotGameUtility.GetBotGameDisPlayJoinModeSortIdList(_1);
+		List<int> botGameDisPlayJoinModeSortIdList = BotGameUtility.GetBotGameDisPlayJoinModeSortIdList(p3);
 		float num = 0f;
 		foreach (int item in botGameDisPlayJoinModeSortIdList)
 		{
 			float num2 = 0f;
-			BotGameJoinModeInfo botGameJoinModeInfo = _1.JoinModeInfos.get_Item(item);
-			List<int> botGameJoinModeInfoRankKeyList = BotGameUtility.GetBotGameJoinModeInfoRankKeyList(botGameJoinModeInfo, _1: false);
+			BotGameJoinModeInfo botGameJoinModeInfo = p3.JoinModeInfos.get_Item(item);
+			List<int> botGameJoinModeInfoRankKeyList = BotGameUtility.GetBotGameJoinModeInfoRankKeyList(botGameJoinModeInfo, p2: false);
 			if (botGameJoinModeInfoRankKeyList.Count <= 0)
 			{
 				continue;
@@ -168,7 +168,7 @@ public class BotGameBetListItemUIController : UIControllerBase
 		Debug.Log(stringBuilder.ToString());
 	}
 
-	private void OnDetailButtonClick(UIControllerBase _1)
+	private void OnDetailButtonClick(UIControllerBase p1)
 	{
 		if (EventOnDetailButtonClick != null)
 		{

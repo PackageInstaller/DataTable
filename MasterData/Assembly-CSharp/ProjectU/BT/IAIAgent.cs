@@ -5,111 +5,111 @@ namespace ProjectU.BT;
 
 public interface IAIAgent : ICastSkillAIAgent
 {
-	BattleGrid _0024Kzc();
+	BattleGrid GetRandomBattleGridFromMaxCostBattleGrids();
 
-	BattleActorChar _0024lzc(List<BattleActorChar> _1);
+	BattleActorChar FindNearestActor(List<BattleActorChar> p1);
 
-	void _0024Lzc();
+	void UpdateTeamHatredActors();
 
-	void _0024mzc();
+	void UpdateTargetActors();
 
-	BattleGrid _0024Mzc();
+	BattleGrid GetSafeGrid();
 
-	int _0024nzc();
+	int GetDependentHealthPercentByTeamMember();
 
-	BattleTeamType _0024Nzc();
+	BattleTeamType GetDependentBattleTeamTypeByTeamMember();
 
-	bool _0024ozc(ref ActorSkillBase _1);
+	bool GetNextSkillByAll(ref ActorSkillBase p1);
 
-	bool _0024Ozc(ref ActorSkillBase _1);
+	bool GetNextSkillByExtra(ref ActorSkillBase p1);
 
-	List<BattleActorChar> _0024pzc();
+	List<BattleActorChar> GetTeamHatredActors();
 
-	List<BattleActorChar> _0024Pzc();
+	List<BattleActorChar> GetTargetActors();
 
-	BattleTeamType _0024qzc();
+	BattleTeamType GetDependentBattleTeamTypeByTeam();
 
-	BattleTeamType _0024Qzc();
+	BattleTeamType GetDependentBufBattleTeamTypeByTeam();
 
-	int _0024rzc();
+	int GetDependentBufIdByTeam();
 
-	bool _0024Rzc();
+	bool HasDependentBufByTeam();
 
-	BattleActorChar _0024szc();
+	BattleActorChar GetDependentBufByTeamActor();
 
-	bool _0024Szc();
+	bool _0024NaC();
 
-	BattleGrid _0024tzc();
+	BattleGrid GetGuardGrid();
 
-	int _0024Tzc();
+	int GetEscapeHealthPercent();
 
-	bool _0024uzc();
+	bool IsExtraMove();
 
-	bool _0024Uzc();
+	bool IsAttackInEscape();
 
-	void _0024vzc(BattleGrid _1);
+	void GenerateWaitCmd(BattleGrid p1);
 
-	BattleGrid _0024Vzc();
+	BattleGrid GetCurrGrid();
 
-	BattleActorChar _0024wzc();
+	BattleActorChar GetRushActor();
 
-	bool _0024Wzc();
+	bool IsFreedomFireWhenRush();
 
-	bool _0024xzc();
+	bool IsEnterAlterRange();
 
-	BattleActorChar _0024Xzc();
+	BattleActorChar GetTeamMemberFollowActor();
 
-	bool _0024yzc();
+	bool IsFollowFirst();
 
-	bool _0024Yzc();
+	bool IsAttackFirst();
 
-	bool _0024zzc();
+	bool IsFreedomFireWhenFollow();
 
-	bool _0024Zzc();
+	bool IsMoveFirst();
 
-	bool _0024aZc();
+	bool IsFreedomFireWhenMove();
 
-	bool _0024AZc();
+	bool IsFreedomFire();
 
-	BattleGrid _0024bZc(BattleGrid _1);
+	BattleGrid Move2DestGrid(BattleGrid p1);
 
-	BattleGrid _0024BZc();
+	BattleGrid Move2TeammateActor();
 
-	BattleGrid _0024cZc();
+	BattleGrid Move2FriendlyActor();
 
-	BattleGrid _0024CZc();
+	BattleGrid Move2EnemyActor();
 
-	BattleGrid _0024dZc(List<BattleGrid> _1);
+	BattleGrid Move2DestZone(List<BattleGrid> p1);
 
-	BattleGrid _0024DZc();
+	BattleGrid Move2MostFriendlyActor();
 
-	BattleGrid _0024eZc(BattleActorChar _1);
+	BattleGrid Move2DestActor(BattleActorChar p1);
 
-	List<BattleGrid> _0024EZc();
+	List<BattleGrid> GetDestZoneGridsByTeamMember();
 
-	bool _0024fZc(ActorSkillBase _1, BattleGrid _1, BattleActorChar _1, List<BattleActorChar> _1, ref List<SkillCastPreview> _1);
+	bool CanCastSkill(ActorSkillBase p1, BattleGrid p2, BattleActorChar p3, List<BattleActorChar> p4, ref List<SkillCastPreview> p5);
 
-	BattleActorChar _0024FZc();
+	BattleActorChar GetTeamFollowActor();
 
-	List<BattleGrid> _0024gZc();
+	List<BattleGrid> GetDestZoneGridsByTeam();
 
-	int _0024GZc();
+	int GetDependentHealthPercentByTeam();
 
-	List<BattleActorChar> _0024hZc();
+	List<BattleActorChar> GetTeamFirstAttackActors();
 
-	BattleActorChar _0024HZc();
+	BattleActorChar GetNearestEnemyActor();
 
-	BattleActorChar _0024iZc();
+	BattleActorChar GetNearestFriendlyActor();
 
-	BattleActorChar _0024IZc(BattleTeamType _1);
+	BattleActorChar GetNearestActorByTeam(BattleTeamType p1);
 
-	bool _0024jZc();
+	bool ExistsEnemyActor();
 
-	bool _0024JZc();
+	bool ExistsTeammateActor();
 
-	bool _0024kZc();
+	bool ExistsFriendlyActor();
 
-	bool _0024KZc();
+	bool HasAttackActorInTeamNormalAttackRange();
 
-	BattleGrid _0024lZc();
+	BattleGrid Get3By3Grid();
 }

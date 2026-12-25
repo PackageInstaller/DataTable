@@ -25,23 +25,23 @@ public class ObjectPool<T> : IDisposable, IObjectPool<T> where T : class
 
 	public int CountActive => CountAll - CountInactive;
 
-	public ObjectPool(Func<T> _1, Action<T> _1 = null, Action<T> _1 = null, Action<T> _1 = null, bool _1 = true, int _1 = 10, int _1 = 10000)
+	public ObjectPool(Func<T> p1, Action<T> p2 = null, Action<T> p3 = null, Action<T> p4 = null, bool p5 = true, int p6 = 10, int p7 = 10000)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("createFunc");
 		}
-		if (_1 <= 0)
+		if (p7 <= 0)
 		{
 			throw new ArgumentException("max size error");
 		}
-		m_stack = new Stack<T>(_1);
-		m_createFunc = _1;
-		m_actionOnGet = _1;
-		m_actionOnRelease = _1;
-		m_actionOnDestroy = _1;
-		m_collectionCheck = _1;
-		m_maxSize = _1;
+		m_stack = new Stack<T>(p6);
+		m_createFunc = p1;
+		m_actionOnGet = p2;
+		m_actionOnRelease = p3;
+		m_actionOnDestroy = p4;
+		m_collectionCheck = p5;
+		m_maxSize = p7;
 	}
 
 	public T Get()
@@ -64,31 +64,31 @@ public class ObjectPool<T> : IDisposable, IObjectPool<T> where T : class
 		return val;
 	}
 
-	public void Release(T _1)
+	public void Release(T p1)
 	{
-		if (m_collectionCheck && m_stack.Count > 0 && m_stack.Contains(_1))
+		if (m_collectionCheck && m_stack.Count > 0 && m_stack.Contains(p1))
 		{
 			throw new InvalidOperationException("already in pool");
 		}
 		if (m_actionOnRelease != null)
 		{
-			m_actionOnRelease(_1);
+			m_actionOnRelease(p1);
 		}
 		if (CountInactive < m_maxSize)
 		{
-			m_stack.Push(_1);
+			m_stack.Push(p1);
 			return;
 		}
 		if (m_actionOnDestroy != null)
 		{
-			m_actionOnDestroy(_1);
+			m_actionOnDestroy(p1);
 		}
 		CountAll--;
 	}
 
-	public PooledObject<T> Get(out T _1)
+	public PooledObject<T> Get(out T p1)
 	{
-		return new PooledObject<T>(_1 = Get(), this);
+		return new PooledObject<T>(p1 = Get(), this);
 	}
 
 	public void Dispose()

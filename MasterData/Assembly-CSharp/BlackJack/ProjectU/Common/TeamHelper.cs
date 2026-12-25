@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class TeamHelper
 {
-	private static readonly List<GameFunctionType> _0024dtA = new List<GameFunctionType>
+	private static readonly List<GameFunctionType> _0024wtA = new List<GameFunctionType>
 	{
 		GameFunctionType.GameFunctionType_CreateLife,
 		GameFunctionType.GameFunctionType_SpiritLight,
@@ -13,21 +13,21 @@ public static class TeamHelper
 		GameFunctionType.GameFunctionType_OldRegionTeamBattle
 	};
 
-	public static int _0024Rmb(GameFunctionType _1, int _1)
+	public static int _0024XMb(GameFunctionType p1, int p2)
 	{
-		return _1 switch
+		return p1 switch
 		{
-			GameFunctionType.GameFunctionType_CreateLife => ConfigDataLoader.Instance.GetConfigDataCreateLifeLevelInfo(_1).TeamBattleSceneId, 
-			GameFunctionType.GameFunctionType_SpiritLight => ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(_1).TeamBattleSceneId, 
-			GameFunctionType.GameFunctionType_ExpInstance => ConfigDataLoader.Instance.GetConfigDataExpInstanceLevelInfo(_1).TeamBattleSceneId, 
-			GameFunctionType.GameFunctionType_OldRegionTeamBattle => ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(_1).TeamBattleSceneId, 
+			GameFunctionType.GameFunctionType_CreateLife => ConfigDataLoader.Instance.GetConfigDataCreateLifeLevelInfo(p2).TeamBattleSceneId, 
+			GameFunctionType.GameFunctionType_SpiritLight => ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(p2).TeamBattleSceneId, 
+			GameFunctionType.GameFunctionType_ExpInstance => ConfigDataLoader.Instance.GetConfigDataExpInstanceLevelInfo(p2).TeamBattleSceneId, 
+			GameFunctionType.GameFunctionType_OldRegionTeamBattle => ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(p2).TeamBattleSceneId, 
 			_ => 0, 
 		};
 	}
 
-	public static BattleType _0024smb(GameFunctionType _1)
+	public static BattleType _0024yMb(GameFunctionType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			GameFunctionType.GameFunctionType_CreateLife => BattleType.BattleType_SecretsCreateLife, 
 			GameFunctionType.GameFunctionType_SpiritLight => BattleType.BattleType_SecretsSpiritLight, 
@@ -38,9 +38,9 @@ public static class TeamHelper
 		};
 	}
 
-	public static GameFunctionType _0024Smb(BattleType _1)
+	public static GameFunctionType _0024YMb(BattleType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			BattleType.BattleType_SecretsCreateLife => GameFunctionType.GameFunctionType_CreateLife, 
 			BattleType.BattleType_SecretsSpiritLight => GameFunctionType.GameFunctionType_SpiritLight, 
@@ -51,8 +51,8 @@ public static class TeamHelper
 		};
 	}
 
-	public static List<GameFunctionType> _0024tmb()
+	public static List<GameFunctionType> _0024zMb()
 	{
-		return _0024dtA;
+		return _0024wtA;
 	}
 }

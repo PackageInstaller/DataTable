@@ -4,19 +4,19 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IShareBookDataContainerBase
 {
-	void _0024JGE(int _1, bool _1, List<int> _1);
+	void _0024aiE(int p1, bool p2, List<int> p3);
 
-	void _0024kGE();
+	void _0024AiE();
 
-	bool _0024KGE(int _1);
+	bool _0024biE(int p1);
 
-	IEnumerable<int> _0024lGE();
+	IEnumerable<int> _0024BiE();
 
-	void _0024LGE(int _1);
+	void _0024ciE(int p1);
 
-	void _0024mGE();
+	void _0024CiE();
 
-	int _0024MGE(int _1, out int _1);
+	int _0024diE(int p1, out int p2);
 
-	IEnumerable<int> _0024nGE();
+	IEnumerable<int> _0024DiE();
 }

@@ -7,9 +7,9 @@ public sealed class HomeBuildingUpgradeCompleteNetTask : NetWorkTaskBase
 {
 	private int m_buildingId;
 
-	public HomeBuildingUpgradeCompleteNetTask(int _1)
+	public HomeBuildingUpgradeCompleteNetTask(int p1)
 	{
-		m_buildingId = _1;
+		m_buildingId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,9 +36,9 @@ public sealed class HomeBuildingUpgradeCompleteNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendHomeBuildingUpgradeCompleteReq(m_buildingId);
 	}
 
-	private void OnHomeBuildingUpgradeCompleteAck(int _1, int _1)
+	private void OnHomeBuildingUpgradeCompleteAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

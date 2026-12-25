@@ -49,42 +49,42 @@ public class SixXuanXuRankUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, int _1 = 0, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, int p2 = 0, Action<bool> p3 = null, Action<bool> p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SixXuanXuRankUITask).Name);
-		uIIntentReturnable.SetParam("EntryId", _1);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SixXuanXuRankUITask).Name);
+		uIIntentReturnable.SetParam("EntryId", p2);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p3, p3: true, p4);
 	}
 
-	public SixXuanXuRankUITask(string _1)
-		: base(_1)
+	public SixXuanXuRankUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RefreshEntryConfigs();
 		if (!EnsureValidEntryId())
 		{
-			_1?.Invoke(obj: false);
+			p2?.Invoke(obj: false);
 		}
 		else
 		{
-			CommonActivityRankUITask.SendRankingListReq(m_rankType, m_entryId, _1);
+			CommonActivityRankUITask.SendRankingListReq(m_rankType, m_entryId, p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -124,8 +124,8 @@ public class SixXuanXuRankUITask : UITask
 
 	protected override void UpdateDataCache()
 	{
-		string text = RankingListHelper._0024Ykb(m_rankType, m_entryId);
-		m_rankingListInfo = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024Lzd(text) : null);
+		string p = RankingListHelper._0024Elb(m_rankType, m_entryId);
+		m_rankingListInfo = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024NaD(p) : null);
 	}
 
 	protected override void UpdateView()
@@ -139,14 +139,14 @@ public class SixXuanXuRankUITask : UITask
 			m_mainCtrl.UpdateRank(m_rankType, m_entryId, m_rankingListInfo);
 			if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 			{
-				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			}
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>("EntryId");
 		}
@@ -158,7 +158,7 @@ public class SixXuanXuRankUITask : UITask
 		HashSet<int> hashSet = new HashSet<int>();
 		if (GameStaticVar.gamePlayer != null)
 		{
-			IEnumerable<SixXuanXuEntryInfo> enumerable = GameStaticVar.gamePlayer._0024BbD();
+			IEnumerable<SixXuanXuEntryInfo> enumerable = GameStaticVar.gamePlayer._0024DcD();
 			if (enumerable != null)
 			{
 				foreach (SixXuanXuEntryInfo item in enumerable)
@@ -192,7 +192,7 @@ public class SixXuanXuRankUITask : UITask
 				}
 			}
 		}
-		m_entryConfigs.Sort((ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo2, ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo3) => configDataSixXuanXuEntryInfo2.ID.CompareTo(configDataSixXuanXuEntryInfo3.ID));
+		m_entryConfigs.Sort((ConfigDataSixXuanXuEntryInfo p1, ConfigDataSixXuanXuEntryInfo p2) => p1.ID.CompareTo(p2.ID));
 	}
 
 	private bool EnsureValidEntryId()
@@ -201,20 +201,20 @@ public class SixXuanXuRankUITask : UITask
 		{
 			return false;
 		}
-		if (m_entryConfigs.All((ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo) => configDataSixXuanXuEntryInfo.ID != m_entryId))
+		if (m_entryConfigs.All((ConfigDataSixXuanXuEntryInfo p1) => p1.ID != m_entryId))
 		{
 			m_entryId = m_entryConfigs.get_Item(m_entryConfigs.Count - 1).ID;
 		}
 		return m_entryId > 0;
 	}
 
-	private void OnEntryToggleClick(int _1)
+	private void OnEntryToggleClick(int p1)
 	{
-		if (m_entryId == _1)
+		if (m_entryId == p1)
 		{
 			return;
 		}
-		m_entryId = _1;
+		m_entryId = p1;
 		CommonActivityRankUITask.SendRankingListReq(m_rankType, m_entryId, (bool flag) =>
 		{
 			if (flag)
@@ -224,14 +224,14 @@ public class SixXuanXuRankUITask : UITask
 		});
 	}
 
-	private void OnDetailBtnClick(RankingListPlayerInfo _1)
+	private void OnDetailBtnClick(RankingListPlayerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_RelicBattleRankNoRecordTip);
 			return;
 		}
-		UserSummary userSummary = _1.UserSummary;
+		UserSummary userSummary = p1.UserSummary;
 		if (userSummary == null || string.IsNullOrEmpty(userSummary.UserId))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_RelicBattleRankNoRecordTip);
@@ -264,10 +264,10 @@ public class SixXuanXuRankUITask : UITask
 		sixXuanXuRankDetailQueryNetTask.Start();
 	}
 
-	private void OnRankingListItemClick(int _1)
+	private void OnRankingListItemClick(int p1)
 	{
-		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(m_rankType, _1, m_entryId);
-		if (playerSummaryInfo != null && GameStaticVar.gamePlayer != null && !(playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024ojD()))
+		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(m_rankType, p1, m_entryId);
+		if (playerSummaryInfo != null && GameStaticVar.gamePlayer != null && !(playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024qkD()))
 		{
 			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(playerSummaryInfo, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)
@@ -278,31 +278,31 @@ public class SixXuanXuRankUITask : UITask
 		}
 	}
 
-	private void OnHeroItemClick(CharSimpleInfo _1)
+	private void OnHeroItemClick(CharSimpleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			CharacterSinlgeDetailUITask.StartUITask(_1, null, false);
+			CharacterSinlgeDetailUITask.StartUITask(p1, null, p3: false);
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
-		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, p2.UserId);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

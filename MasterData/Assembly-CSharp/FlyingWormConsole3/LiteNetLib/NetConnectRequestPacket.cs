@@ -16,52 +16,52 @@ internal sealed class NetConnectRequestPacket
 
 	public readonly NetDataReader Data;
 
-	private NetConnectRequestPacket(long _1, byte _1, byte[] _1, NetDataReader _1)
+	private NetConnectRequestPacket(long p1, byte p2, byte[] p3, NetDataReader p4)
 	{
-		ConnectionTime = _1;
-		ConnectionNumber = _1;
-		TargetAddress = _1;
-		Data = _1;
+		ConnectionTime = p1;
+		ConnectionNumber = p2;
+		TargetAddress = p3;
+		Data = p4;
 	}
 
-	public static int GetProtocolId(NetPacket _1)
+	public static int GetProtocolId(NetPacket p1)
 	{
-		return BitConverter.ToInt32(_1.RawData, 1);
+		return BitConverter.ToInt32(p1.RawData, 1);
 	}
 
-	public static NetConnectRequestPacket FromData(NetPacket _1)
+	public static NetConnectRequestPacket FromData(NetPacket p1)
 	{
-		if (_1.ConnectionNumber >= 4)
+		if (p1.ConnectionNumber >= 4)
 		{
 			return null;
 		}
-		long num = BitConverter.ToInt64(_1.RawData, 5);
-		int num2 = _1.RawData[13];
-		if (num2 != 16 && num2 != 28)
+		long p2 = BitConverter.ToInt64(p1.RawData, 5);
+		int num = p1.RawData[13];
+		if (num != 16 && num != 28)
 		{
 			return null;
 		}
-		byte[] array = new byte[num2];
-		Buffer.BlockCopy(_1.RawData, 14, array, 0, num2);
+		byte[] array = new byte[num];
+		Buffer.BlockCopy(p1.RawData, 14, array, 0, num);
 		NetDataReader netDataReader = new NetDataReader(null, 0, 0);
-		if (_1.Size > 14 + num2)
+		if (p1.Size > 14 + num)
 		{
-			netDataReader.SetSource(_1.RawData, 14 + num2, _1.Size);
+			netDataReader.SetSource(p1.RawData, 14 + num, p1.Size);
 		}
-		return new NetConnectRequestPacket(num, _1.ConnectionNumber, array, netDataReader);
+		return new NetConnectRequestPacket(p2, p1.ConnectionNumber, array, netDataReader);
 	}
 
-	public static NetPacket Make(NetDataWriter _1, SocketAddress _1, long _1)
+	public static NetPacket Make(NetDataWriter p1, SocketAddress p2, long p3)
 	{
-		NetPacket netPacket = new NetPacket(PacketProperty.ConnectRequest, _1.Length + _1.Size);
+		NetPacket netPacket = new NetPacket(PacketProperty.ConnectRequest, p1.Length + p2.Size);
 		FastBitConverter.GetBytes(netPacket.RawData, 1, 11);
-		FastBitConverter.GetBytes(netPacket.RawData, 5, _1);
-		netPacket.RawData[13] = (byte)_1.Size;
-		for (int i = 0; i < _1.Size; i++)
+		FastBitConverter.GetBytes(netPacket.RawData, 5, p3);
+		netPacket.RawData[13] = (byte)p2.Size;
+		for (int i = 0; i < p2.Size; i++)
 		{
-			netPacket.RawData[14 + i] = _1.get_Item(i);
+			netPacket.RawData[14 + i] = p2.get_Item(i);
 		}
-		Buffer.BlockCopy(_1.Data, 0, netPacket.RawData, 14 + _1.Size, _1.Length);
+		Buffer.BlockCopy(p1.Data, 0, netPacket.RawData, 14 + p2.Size, p1.Length);
 		return netPacket;
 	}
 }

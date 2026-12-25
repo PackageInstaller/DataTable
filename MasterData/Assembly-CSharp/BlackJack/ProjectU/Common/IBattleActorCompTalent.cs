@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorCompTalent : IBattleActorComp, ICommonActorComp, IBattleActorTalent
 {
-	void _0024qQC(IEnumerable<int> _1);
+	void _0024ORC(IEnumerable<int> p1);
 
-	void _0024QQC();
+	void _0024pRC();
 }

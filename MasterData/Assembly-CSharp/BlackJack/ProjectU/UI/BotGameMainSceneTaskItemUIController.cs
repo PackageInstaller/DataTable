@@ -24,28 +24,28 @@ public class BotGameMainSceneTaskItemUIController : UIControllerBase, IPointerCl
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateView(int _1, BotGameSeasonStage _1)
+	public void UpdateView(int p1, BotGameSeasonStage p2)
 	{
-		m_taskId = _1;
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+		m_taskId = p1;
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
 		bool flag = false;
 		bool value = false;
-		int _2;
-		if (_1 < BotGameSeasonStage.BattleStage)
+		int p3;
+		if (p2 < BotGameSeasonStage.BattleStage)
 		{
-			flag = GameStaticVar.gamePlayer._0024xkD(_1, out _2);
-			botGameGSEntryInfo?.MissionRewardGet.TryGetValue(_1, out value);
+			flag = GameStaticVar.gamePlayer._0024zlD(p1, out p3);
+			botGameGSEntryInfo?.MissionRewardGet.TryGetValue(p1, out value);
 		}
 		else
 		{
-			flag = GameStaticVar.gamePlayer._0024YkD(_1, out _2);
-			botGameGSEntryInfo?.BattleMissionRewardGet.TryGetValue(_1, out value);
+			flag = GameStaticVar.gamePlayer._0024ALD(p1, out p3);
+			botGameGSEntryInfo?.BattleMissionRewardGet.TryGetValue(p1, out value);
 		}
 		m_HongDian.SetActiveSafely(flag);
 		m_Lingqu.SetActiveSafely(value);
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		Debug.Log("OnPointerClick " + transform.name);
 		if (EventOnClick != null)

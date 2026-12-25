@@ -14,13 +14,13 @@ public class BattleResultPreviewLevel : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_cardPoolId = GameStaticVar.gamePlayer._0024IJd(0);
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(1);
+		m_cardPoolId = GameStaticVar.gamePlayer._0024KKd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(1);
 	}
 
 	protected override bool IsLevelCompleted()
 	{
-		return GameStaticVar.gamePlayer._0024Mce(m_levelId);
+		return GameStaticVar.gamePlayer._0024Ode(m_levelId);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -36,9 +36,9 @@ public class BattleResultPreviewLevel : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		PreviewLevelStartBattleNetTask previewLevelStartBattleNetTask = _1 as PreviewLevelStartBattleNetTask;
+		PreviewLevelStartBattleNetTask previewLevelStartBattleNetTask = p1 as PreviewLevelStartBattleNetTask;
 		HandleRestartBattleNetTask(previewLevelStartBattleNetTask.IsNetworkError, previewLevelStartBattleNetTask.Result);
 	}
 

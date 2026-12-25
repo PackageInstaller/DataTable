@@ -8,6 +8,6 @@ public class GuideConditionCanStartArena : GuideCondition
 {
 	protected override bool OnCheck()
 	{
-		return ArenaHelper._0024iDb(_1: false) == GetParam<bool>(0);
+		return ArenaHelper._0024Neb(p1: false) == GetParam<bool>(0);
 	}
 }

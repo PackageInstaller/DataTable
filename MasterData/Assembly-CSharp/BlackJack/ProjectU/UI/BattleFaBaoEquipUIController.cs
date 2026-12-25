@@ -106,16 +106,16 @@ public class BattleFaBaoEquipUIController : UIControllerBase
 		m_propertyCtrlList.Add(GameObjectUtility.AddControllerToGameObject<BattleFaBaoPropertyUIController>(m_iconGroup4));
 		m_propertyCtrlList.Add(GameObjectUtility.AddControllerToGameObject<BattleFaBaoPropertyUIController>(m_iconGroup5));
 		m_propertiesMaxValue.Clear();
-		m_propertiesMaxValue.Add(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoHpMax));
-		m_propertiesMaxValue.Add(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoPhysicAttackMax));
-		m_propertiesMaxValue.Add(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoPhysicDefendMax));
-		m_propertiesMaxValue.Add(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoMagicAttackMax));
-		m_propertiesMaxValue.Add(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoMagicDefendMax));
+		m_propertiesMaxValue.Add(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_FaBaoHpMax));
+		m_propertiesMaxValue.Add(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_FaBaoPhysicAttackMax));
+		m_propertiesMaxValue.Add(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_FaBaoPhysicDefendMax));
+		m_propertiesMaxValue.Add(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_FaBaoMagicAttackMax));
+		m_propertiesMaxValue.Add(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_FaBaoMagicDefendMax));
 		m_faBaoItemDetail = GameObjectUtility.AddControllerToGameObject<BattleFaBaoItemDetailUIController>(m_descPanel);
 		m_faBaoItemDetail.EventOnClose += FaBaoItemDetailPanelCloseButtonClick;
 		m_faBaoItemDetail.SetButtonClickListener("m_equipButton", FaBaoItemEquipButtonClick);
 		m_faBaoItemDetail.SetButtonClickListener("m_unloadButton", FaBaoItemUnloadButtonClick);
-		m_itemPrefab.SetActiveSafely(_1: false);
+		m_itemPrefab.SetActiveSafely(p2: false);
 		SetButtonClickListener("m_explainButton", null);
 		SetButtonClickListener("m_blackBGButton", null);
 	}
@@ -154,59 +154,59 @@ public class BattleFaBaoEquipUIController : UIControllerBase
 		UpdateFaBaoItemInfo();
 	}
 
-	public void HidePanel(Action _1)
+	public void HidePanel(Action p1)
 	{
-		m_mainUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			m_mainUIState.SetActiveSafely(_1: false);
-			if (_1 != null)
+			m_mainUIState.SetActiveSafely(p2: false);
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
 	private void UpdateTitleInfo()
 	{
-		int num = GameStaticVar.gamePlayer._0024gwd();
-		ConfigDataFaBaoCarry configDataFaBaoCarry = ConfigDataLoader.Instance.GetConfigDataFaBaoCarry(num);
-		int num2 = 0;
+		int p = GameStaticVar.gamePlayer._0024ixd();
+		ConfigDataFaBaoCarry configDataFaBaoCarry = ConfigDataLoader.Instance.GetConfigDataFaBaoCarry(p);
+		int p2 = 0;
 		if (Singleton<BattleManager>.Instance != null && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			num2 = Singleton<BattleManager>.Instance.mainBattle._0024ADd();
+			p2 = Singleton<BattleManager>.Instance.mainBattle._0024CEd();
 		}
-		FaBaoFormationSetupActor faBaoFormationSetupActor = GameStaticVar.gamePlayer._0024ewd(num2);
-		bool flag = false;
+		FaBaoFormationSetupActor faBaoFormationSetupActor = GameStaticVar.gamePlayer._0024gxd(p2);
+		bool p3 = false;
 		foreach (ConfigDataFaBaoCarryInfo carrySlot in configDataFaBaoCarry.CarrySlots)
 		{
-			bool flag2 = GameStaticVar.gamePlayer._0024DSD(carrySlot.SlotId);
-			int num3 = GameStaticVar.gamePlayer._0024eSD(carrySlot.SlotId);
-			int num4 = faBaoFormationSetupActor._0024tiB(carrySlot.SlotId);
-			string text = $"{num4 * 100 / 10000}%";
-			flag = num4 - faBaoFormationSetupActor._0024tiB(carrySlot.SlotId, _1: false) > 0;
+			bool flag = GameStaticVar.gamePlayer._0024FTD(carrySlot.SlotId);
+			int num = GameStaticVar.gamePlayer._0024gTD(carrySlot.SlotId);
+			int num2 = faBaoFormationSetupActor._0024BjB(carrySlot.SlotId);
+			string text = $"{num2 * 100 / 10000}%";
+			p3 = num2 - faBaoFormationSetupActor._0024BjB(carrySlot.SlotId, p2: false) > 0;
 			switch (carrySlot.SlotId)
 			{
 			case 1:
-				m_first.SetActiveSafely(flag2);
-				if (flag2)
+				m_first.SetActiveSafely(flag);
+				if (flag)
 				{
-					m_first.SetToUIStateExtra((num3 > 0) ? "Activate" : "Inactivate");
+					m_first.SetToUIStateExtra((num > 0) ? "Activate" : "Inactivate");
 				}
 				m_firstNumText.text = text;
 				break;
 			case 2:
-				m_second.SetActiveSafely(flag2);
-				if (flag2)
+				m_second.SetActiveSafely(flag);
+				if (flag)
 				{
-					m_second.SetToUIStateExtra((num3 > 0) ? "Activate" : "Inactivate");
+					m_second.SetToUIStateExtra((num > 0) ? "Activate" : "Inactivate");
 				}
 				m_secondNumText.text = text;
 				break;
 			case 3:
-				m_third.SetActiveSafely(flag2);
-				if (flag2)
+				m_third.SetActiveSafely(flag);
+				if (flag)
 				{
-					m_third.SetToUIStateExtra((num3 > 0) ? "Activate" : "Inactivate");
+					m_third.SetToUIStateExtra((num > 0) ? "Activate" : "Inactivate");
 				}
 				m_thirdNumText.text = text;
 				break;
@@ -214,28 +214,28 @@ public class BattleFaBaoEquipUIController : UIControllerBase
 		}
 		if (faBaoFormationSetupActor != null)
 		{
-			m_initPowerValueText.text = $"{faBaoFormationSetupActor._0024siB()}/{faBaoFormationSetupActor._0024SiB()}";
+			m_initPowerValueText.text = $"{faBaoFormationSetupActor._0024AjB()}/{faBaoFormationSetupActor._0024bjB()}";
 			for (int i = 0; i < m_propertiesIds.Count; i++)
 			{
-				faBaoFormationSetupActor._0024QiB(1, m_propertiesIds.get_Item(i), _1: false, out var );
-				int num5 = (int)(long);
-				faBaoFormationSetupActor._0024QiB(2, m_propertiesIds.get_Item(i), _1: false, out );
-				int num6 = (int)(long);
-				faBaoFormationSetupActor._0024QiB(3, m_propertiesIds.get_Item(i), _1: false, out );
-				int num7 = (int)(long);
-				m_propertyCtrlList.get_Item(i).UpdateInfo(num5, num6, num7, m_propertiesMaxValue.get_Item(i));
-				Fix64 fix = faBaoFormationSetupActor._0024RiB(1, m_propertiesIds.get_Item(i));
-				Fix64 fix2 = faBaoFormationSetupActor._0024RiB(2, m_propertiesIds.get_Item(i));
-				Fix64 fix3 = faBaoFormationSetupActor._0024RiB(3, m_propertiesIds.get_Item(i));
-				int num8 = num5 * (int)(long)fix + num6 * (int)(long)fix2 + num7 * (int)(long)fix3;
-				faBaoFormationSetupActor._0024riB(1, m_propertiesIds.get_Item(i), out var _2);
-				int num9 = (int)(long)_2;
-				faBaoFormationSetupActor._0024riB(2, m_propertiesIds.get_Item(i), out _2);
-				int num10 = (int)(long)_2;
-				faBaoFormationSetupActor._0024riB(3, m_propertiesIds.get_Item(i), out _2);
-				int num11 = (int)(long)_2;
-				faBaoFormationSetupActor._0024qiB(m_propertiesIds.get_Item(i), out var _);
-				m_propertyCtrlList.get_Item(i).UpdateExtra(num9, num10, num11, m_propertiesMaxValue.get_Item(i) + num8, flag);
+				faBaoFormationSetupActor._0024zIB(1, m_propertiesIds.get_Item(i), p3: false, out var p4);
+				int num3 = (int)(long)p4;
+				faBaoFormationSetupActor._0024zIB(2, m_propertiesIds.get_Item(i), p3: false, out p4);
+				int num4 = (int)(long)p4;
+				faBaoFormationSetupActor._0024zIB(3, m_propertiesIds.get_Item(i), p3: false, out p4);
+				int num5 = (int)(long)p4;
+				m_propertyCtrlList.get_Item(i).UpdateInfo(num3, num4, num5, m_propertiesMaxValue.get_Item(i));
+				Fix64 fix = faBaoFormationSetupActor._0024ajB(1, m_propertiesIds.get_Item(i));
+				Fix64 fix2 = faBaoFormationSetupActor._0024ajB(2, m_propertiesIds.get_Item(i));
+				Fix64 fix3 = faBaoFormationSetupActor._0024ajB(3, m_propertiesIds.get_Item(i));
+				int num6 = num3 * (int)(long)fix + num4 * (int)(long)fix2 + num5 * (int)(long)fix3;
+				faBaoFormationSetupActor._0024ZIB(1, m_propertiesIds.get_Item(i), out var p5);
+				int p6 = (int)(long)p5;
+				faBaoFormationSetupActor._0024ZIB(2, m_propertiesIds.get_Item(i), out p5);
+				int p7 = (int)(long)p5;
+				faBaoFormationSetupActor._0024ZIB(3, m_propertiesIds.get_Item(i), out p5);
+				int p8 = (int)(long)p5;
+				faBaoFormationSetupActor._0024YIB(m_propertiesIds.get_Item(i), out var _);
+				m_propertyCtrlList.get_Item(i).UpdateExtra(p6, p7, p8, m_propertiesMaxValue.get_Item(i) + num6, p3);
 			}
 		}
 	}
@@ -246,7 +246,7 @@ public class BattleFaBaoEquipUIController : UIControllerBase
 		{
 			faBaoItem.Hide();
 		}
-		IEnumerable<IFaBaoActor> enumerable = GameStaticVar.gamePlayer._0024wsD();
+		IEnumerable<IFaBaoActor> enumerable = GameStaticVar.gamePlayer._0024ytD();
 		int num = 0;
 		foreach (IFaBaoActor item2 in enumerable)
 		{
@@ -260,22 +260,22 @@ public class BattleFaBaoEquipUIController : UIControllerBase
 		m_noneGroup.SetActiveSafely(m_faBaoItemList.Count == 0);
 	}
 
-	private void EventOnFaBaoItemClick(IFaBaoActor _1)
+	private void EventOnFaBaoItemClick(IFaBaoActor p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		foreach (BattleFaBaoItemUIController faBaoItem in m_faBaoItemList)
 		{
-			if (_1 != faBaoItem.FaBaoActor)
+			if (p1 != faBaoItem.FaBaoActor)
 			{
-				faBaoItem.UpdateSelectState(_1: false);
+				faBaoItem.UpdateSelectState(p1: false);
 			}
 		}
 		if (m_faBaoItemDetail != null)
 		{
-			m_faBaoItemDetail.ShowAndUpdateInfo(_1);
+			m_faBaoItemDetail.ShowAndUpdateInfo(p1);
 		}
 	}
 
@@ -287,13 +287,13 @@ public class BattleFaBaoEquipUIController : UIControllerBase
 		}
 		foreach (BattleFaBaoItemUIController faBaoItem in m_faBaoItemList)
 		{
-			faBaoItem.UpdateSelectState(_1: false);
+			faBaoItem.UpdateSelectState(p1: false);
 		}
 	}
 
-	private void FaBaoItemEquipButtonClick(UIControllerBase _1)
+	private void FaBaoItemEquipButtonClick(UIControllerBase p1)
 	{
-		BattleFaBaoItemDetailUIController battleFaBaoItemDetailUIController = _1 as BattleFaBaoItemDetailUIController;
+		BattleFaBaoItemDetailUIController battleFaBaoItemDetailUIController = p1 as BattleFaBaoItemDetailUIController;
 		if (battleFaBaoItemDetailUIController != null)
 		{
 			if (EventOnEquipButtonClick != null)
@@ -304,9 +304,9 @@ public class BattleFaBaoEquipUIController : UIControllerBase
 		}
 	}
 
-	private void FaBaoItemUnloadButtonClick(UIControllerBase _1)
+	private void FaBaoItemUnloadButtonClick(UIControllerBase p1)
 	{
-		BattleFaBaoItemDetailUIController battleFaBaoItemDetailUIController = _1 as BattleFaBaoItemDetailUIController;
+		BattleFaBaoItemDetailUIController battleFaBaoItemDetailUIController = p1 as BattleFaBaoItemDetailUIController;
 		if (battleFaBaoItemDetailUIController != null)
 		{
 			if (EventOnUnloadButtonClick != null)

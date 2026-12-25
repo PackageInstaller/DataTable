@@ -5,41 +5,41 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillDisplaceToFacilitie : ActorSkillNonNormalAttackBase
 {
-	private BattleGrid _0024OO;
+	private BattleGrid _0024wO;
 
-	public ActorSkillDisplaceToFacilitie(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillDisplaceToFacilitie(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected override bool _0024KSC(BattleGrid _1)
+	protected override bool _0024jTC(BattleGrid p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		return _0024ISC(_1);
+		return _0024hTC(p1);
 	}
 
-	protected override Grid2D _0024atC()
+	protected override Grid2D _0024auC()
 	{
 		if (m_skillPipeSelectGrid2 == null || m_skillPipeSelectGrid == null)
 		{
-			return base._0024atC();
+			return base._0024auC();
 		}
-		return Grid2D._0024Efb(m_skillPipeSelectGrid2._0024DH(), m_skillPipeSelectGrid._0024DH());
+		return Grid2D._0024KFb(m_skillPipeSelectGrid2._0024DH(), m_skillPipeSelectGrid._0024DH());
 	}
 
-	protected override BattleDir _0024KtC(BattleGrid _1, BattleGrid _1)
+	protected override BattleDir _0024KuC(BattleGrid p1, BattleGrid p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
-			return base._0024KtC(_1, null);
+			return base._0024KuC(p1, null);
 		}
-		return _1._0024DH()._0024ifb(_1._0024DH());
+		return p1._0024DH()._0024oFb(p2._0024DH());
 	}
 
-	protected override bool _0024ISC(BattleGrid _1)
+	protected override bool _0024hTC(BattleGrid p1)
 	{
 		if (m_conf.GridSelectCond2.Count == 0)
 		{
@@ -49,47 +49,47 @@ public class ActorSkillDisplaceToFacilitie : ActorSkillNonNormalAttackBase
 		{
 			return false;
 		}
-		return _0024iSC(_1, null);
+		return _0024GTC(p1, null);
 	}
 
-	protected override bool _0024GSC(BattleGrid _1)
+	protected override bool _0024fTC(BattleGrid p1)
 	{
-		if (!base._0024GSC(_1))
+		if (!base._0024fTC(p1))
 		{
 			return false;
 		}
-		return _0024vfA(_1._0024oH());
+		return _0024aFA(p1._0024oH());
 	}
 
-	public override bool _0024qtC(BattleGrid _1, Grid2D _1, Grid2D _1, out int _1)
+	public override bool _0024quC(BattleGrid p1, Grid2D p2, Grid2D p3, out int p4)
 	{
-		if (!base._0024qtC(_1, _1, _1, out _1))
+		if (!base._0024quC(p1, p2, p3, out p4))
 		{
 			return false;
 		}
-		if (_0024mEA(_1, _1))
+		if (_0024rEA(p2, p3))
 		{
-			_1 = 0;
+			p4 = 0;
 			return true;
 		}
-		_1 = 1032;
+		p4 = 1032;
 		return false;
 	}
 
-	protected override BattleGrid _0024ltC(BattleGrid _1, BattleGrid _1)
+	protected override BattleGrid _0024luC(BattleGrid p1, BattleGrid p2)
 	{
-		return _1;
+		return p1;
 	}
 
-	protected override bool _0024iSC(BattleGrid _1, BattleActorBase _1, BattleGrid _1 = null)
+	protected override bool _0024GTC(BattleGrid p1, BattleActorBase p2, BattleGrid p3 = null)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
-			return base._0024iSC(_1, _1);
+			return base._0024GTC(p1, p2);
 		}
 		foreach (SkillTargetGridSelectCondType item in m_conf.GridSelectCond2)
 		{
-			if (item == SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_Dir && !_0024LEA(_1, _1._0024DH()))
+			if (item == SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_Dir && !_0024QEA(p1, p3._0024DH()))
 			{
 				return false;
 			}
@@ -97,36 +97,36 @@ public class ActorSkillDisplaceToFacilitie : ActorSkillNonNormalAttackBase
 		return true;
 	}
 
-	protected override Grid2D _0024PtC(Grid2D? _1 = null)
+	protected override Grid2D _0024PuC(Grid2D? p1 = null)
 	{
-		if (_1.HasValue)
+		if (p1.HasValue)
 		{
-			return _1.Value;
+			return p1.Value;
 		}
 		if (m_skillPipeSelectGrid != null)
 		{
 			return m_skillPipeSelectGrid._0024DH();
 		}
-		return m_owner._0024lFC();
+		return m_owner._0024GGC();
 	}
 
-	public override void _0024NtC(List<BattleGridInfo4Attack> _1, BattleGrid _1, BattleGrid _1)
+	public override void _0024NuC(List<BattleGridInfo4Attack> p1, BattleGrid p2, BattleGrid p3)
 	{
-		_0024OO = null;
-		if (_1 == null || _1.Count == 0)
+		_0024wO = null;
+		if (p1 == null || p1.Count == 0)
 		{
 			return;
 		}
-		BattleActorFacilitie battleActorFacilitie = _1._0024oH();
+		BattleActorFacilitie battleActorFacilitie = p2._0024oH();
 		if (battleActorFacilitie == null)
 		{
 			return;
 		}
-		IBattleCompMap battleCompMap = ((IBattleCompOwner)_0024rdA())._0024QCd();
+		IBattleCompMap p4 = ((IBattleCompOwner)_0024wdA())._0024SDd();
 		List<BattleGridInfo4Attack> list = new List<BattleGridInfo4Attack>();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			BattleGridInfo4Attack item = _1.get_Item(i);
+			BattleGridInfo4Attack item = p1.get_Item(i);
 			BattleGrid battleGrid = item.m_battleGrid;
 			if (battleGrid == null)
 			{
@@ -136,11 +136,11 @@ public class ActorSkillDisplaceToFacilitie : ActorSkillNonNormalAttackBase
 			BattleActorFacilitie battleActorFacilitie2 = battleGrid._0024oH();
 			if (battleActorChar != null)
 			{
-				if (!BattleTeamTypeRelationship._0024hyA(m_owner, battleActorChar))
+				if (!BattleTeamTypeRelationship._0024bYA(m_owner, battleActorChar))
 				{
 					item.m_attackable = true;
 				}
-				if (battleGrid != _1)
+				if (battleGrid != p2)
 				{
 					list.Add(item);
 				}
@@ -148,49 +148,49 @@ public class ActorSkillDisplaceToFacilitie : ActorSkillNonNormalAttackBase
 			}
 			if (battleActorFacilitie2 != null)
 			{
-				if (battleGrid != _1)
+				if (battleGrid != p2)
 				{
 					list.Add(item);
 				}
 				break;
 			}
-			if (!BattleCompActorContainer._0024ejA(BattleDir.BattleDir_Up, battleGrid._0024DH(), battleActorFacilitie.Config, null, battleCompMap, null, battleActorFacilitie._0024ZfC(), battleActorFacilitie.Master))
+			if (!BattleCompActorContainer._0024ujA(BattleDir.BattleDir_Up, battleGrid._0024DH(), battleActorFacilitie.Config, null, p4, null, battleActorFacilitie._0024vgC(), battleActorFacilitie.Master))
 			{
 				break;
 			}
-			_0024OO = battleGrid;
+			_0024wO = battleGrid;
 			list.Add(item);
 		}
-		_1.Clear();
-		_1.AddRange(list);
+		p1.Clear();
+		p1.AddRange(list);
 	}
 
-	protected override void _0024wSC(bool _1)
+	protected override void _0024wTC(bool p1)
 	{
-		if (_0024OO != null && m_skillPipeSelectGrid != null)
+		if (_0024wO != null && m_skillPipeSelectGrid != null)
 		{
 			BattleActorFacilitie battleActorFacilitie = m_skillPipeSelectGrid._0024oH();
 			if (battleActorFacilitie != null)
 			{
-				BattleGrid battleGrid = _0024OO;
-				((IBattleCompOwner)_0024rdA())._0024QCd()._0024heC(battleActorFacilitie, battleGrid._0024DH(), null, true, false);
-				battleActorFacilitie._0024oBA(battleGrid);
-				battleActorFacilitie._0024XZA(battleActorFacilitie, battleGrid._0024DH(), _1: true, 0, 0);
-				battleActorFacilitie._0024IiC(battleActorFacilitie);
+				BattleGrid battleGrid = _0024wO;
+				((IBattleCompOwner)_0024wdA())._0024SDd()._0024CfC(battleActorFacilitie, battleGrid._0024DH(), null, p4: true);
+				battleActorFacilitie._0024tBA(battleGrid);
+				battleActorFacilitie._0024cAb(battleActorFacilitie, battleGrid._0024DH(), p4: true, 0, 0);
+				battleActorFacilitie._0024EjC(battleActorFacilitie);
 			}
 		}
 	}
 
-	private bool _0024vfA(BattleActorFacilitie _1)
+	private bool _0024aFA(BattleActorFacilitie p1)
 	{
-		if (_1 == null || _1._0024VBA())
+		if (p1 == null || p1._0024AcA())
 		{
 			return false;
 		}
-		BattleTeamType battleTeamType = _1._0024gFC();
-		if (!battleTeamType._0024iyA())
+		BattleTeamType p2 = p1._0024BGC();
+		if (!p2._0024cYA())
 		{
-			return battleTeamType._0024IyA();
+			return p2._0024CYA();
 		}
 		return true;
 	}

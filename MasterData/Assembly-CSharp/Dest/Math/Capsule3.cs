@@ -6,15 +6,15 @@ public struct Capsule3
 
 	public double Radius;
 
-	public Capsule3(ref Segment3 _1, double _1)
+	public Capsule3(ref Segment3 p1, double p2)
 	{
-		Segment = _1;
-		Radius = _1;
+		Segment = p1;
+		Radius = p2;
 	}
 
-	public Capsule3(Segment3 _1, double _1)
+	public Capsule3(Segment3 p1, double p2)
 	{
-		Segment = _1;
-		Radius = _1;
+		Segment = p1;
+		Radius = p2;
 	}
 }

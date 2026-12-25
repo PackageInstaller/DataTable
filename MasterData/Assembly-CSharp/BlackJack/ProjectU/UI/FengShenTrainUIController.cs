@@ -206,57 +206,57 @@ public class FengShenTrainUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void InitPanel(FengShenRoundInfo _1, FengShenTrainingInfo _1, int _1, List<FengShenTrainingInstructionInfo> _1, List<FengShenTrainingInstructionInfo> _1)
+	public void InitPanel(FengShenRoundInfo p1, FengShenTrainingInfo p2, int p3, List<FengShenTrainingInstructionInfo> p4, List<FengShenTrainingInstructionInfo> p5)
 	{
 		ClearRes();
-		m_roundInfo = _1;
-		m_trainInfo = _1;
+		m_roundInfo = p1;
+		m_trainInfo = p2;
 		for (int i = 1; i <= m_propItemList.Count; i++)
 		{
-			m_propItemList.get_Item(i - 1).Init((FengShenTrainingPropertyType)i, _1.Properties.get_Item((FengShenTrainingPropertyType)i));
+			m_propItemList.get_Item(i - 1).Init((FengShenTrainingPropertyType)i, p2.Properties.get_Item((FengShenTrainingPropertyType)i));
 		}
-		m_moraleCtrl.InitItem(_1.Properties.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale));
+		m_moraleCtrl.InitItem(p2.Properties.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale));
 		ConfigDataFengShenRoundChiefRelationInfo relationInfo = ConfigDataFengShenRoundChiefRelationInfo.GetRelationInfo(m_roundInfo.Round, m_roundInfo.ChiefId);
-		m_chiefActorWarp.SetActor(_1.ChiefId, EFlatActorRootType.FengShen);
+		m_chiefActorWarp.SetActor(p1.ChiefId, EFlatActorRootType.FengShen);
 		for (int j = 0; j < m_soliderWrapList.Count; j++)
 		{
 			if (j < relationInfo.Soldiers.Count)
 			{
-				m_soliderWrapList.get_Item(j).SetActiveSafely(_1: true);
+				m_soliderWrapList.get_Item(j).SetActiveSafely(p2: true);
 				m_soliderWrapList.get_Item(j).SetActor(relationInfo.Soldiers.get_Item(j), EFlatActorRootType.FengShen);
 			}
 			else
 			{
-				m_soliderWrapList.get_Item(j).SetActiveSafely(_1: false);
+				m_soliderWrapList.get_Item(j).SetActiveSafely(p2: false);
 			}
 		}
 		for (int k = 0; k < m_trainCommandList.Count; k++)
 		{
-			m_trainCommandList.get_Item(k).InitItem((k < _1.Count) ? _1.get_Item(k) : null, k);
+			m_trainCommandList.get_Item(k).InitItem((k < p4.Count) ? p4.get_Item(k) : null, k);
 		}
 		for (int l = 0; l < m_rewardCommandList.Count; l++)
 		{
-			m_rewardCommandList.get_Item(l).InitItem((l < _1.Count) ? _1.get_Item(l) : null, l);
+			m_rewardCommandList.get_Item(l).InitItem((l < p5.Count) ? p5.get_Item(l) : null, l);
 		}
-		InitTargetSkill(_1);
+		InitTargetSkill(p3);
 		m_eventGroupCtrl.InitEventEffectInfo(m_trainInfo);
 	}
 
-	public void InitTargetSkill(int _1)
+	public void InitTargetSkill(int p1)
 	{
-		ConfigDataFengShenPracticeNodeInfo configDataFengShenPracticeNodeInfo = ConfigDataLoader.Instance.GetConfigDataFengShenPracticeNodeInfo(_1);
-		if (_1 == 0 || configDataFengShenPracticeNodeInfo == null)
+		ConfigDataFengShenPracticeNodeInfo configDataFengShenPracticeNodeInfo = ConfigDataLoader.Instance.GetConfigDataFengShenPracticeNodeInfo(p1);
+		if (p1 == 0 || configDataFengShenPracticeNodeInfo == null)
 		{
 			m_targetSkillStateCtrl.SetToUIStateExtra("Empty");
 			{
 				foreach (FengShenTrainTargetSkillPropItemUIController targetSkillProp in m_targetSkillPropList)
 				{
-					targetSkillProp.InitItem(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Charm, _1: true, 0);
+					targetSkillProp.InitItem(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Charm, p2: true, 0);
 					targetSkillProp.UpdateItem(0);
 				}
 				return;
@@ -270,22 +270,22 @@ public class FengShenTrainUIController : UIControllerBase
 			if (num < configDataFengShenPracticeNodeInfo.NeedTrainingProperty.Count)
 			{
 				FengShenTrainingProperty fengShenTrainingProperty = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(num);
-				targetSkillProp2.InitItem(fengShenTrainingProperty.Type, _1: false, fengShenTrainingProperty.Value);
+				targetSkillProp2.InitItem(fengShenTrainingProperty.Type, p2: false, fengShenTrainingProperty.Value);
 				targetSkillProp2.UpdateItem(m_trainInfo.Properties.get_Item(fengShenTrainingProperty.Type));
 			}
 			else
 			{
-				targetSkillProp2.InitItem(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Charm, _1: true, 0);
+				targetSkillProp2.InitItem(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Charm, p2: true, 0);
 				targetSkillProp2.UpdateItem(0);
 			}
 			num++;
 		}
 	}
 
-	private void CreateCharacterSpine(int _1, GameObject _1)
+	private void CreateCharacterSpine(int p1, GameObject p2)
 	{
-		_1.SetActiveSafely(_1: false);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		p2.SetActiveSafely(p2: false);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo == null)
 		{
 			return;
@@ -296,32 +296,32 @@ public class FengShenTrainUIController : UIControllerBase
 			GameObject asset = AssetUtility.GetAsset<GameObject>(configDataCharacterShowInfo.Spine);
 			if (asset != null)
 			{
-				_1.SetActiveSafely(_1: true);
-				GameObject item = UnityEngine.Object.Instantiate(asset, _1.transform);
+				p2.SetActiveSafely(p2: true);
+				GameObject item = UnityEngine.Object.Instantiate(asset, p2.transform);
 				m_spineList.Add(item);
 			}
 		}
 	}
 
-	public void UpdatePanel(Dictionary<FengShenTrainingPropertyType, int> _1, List<FengShenTrainingInstructionInfo> _1)
+	public void UpdatePanel(Dictionary<FengShenTrainingPropertyType, int> p1, List<FengShenTrainingInstructionInfo> p2)
 	{
 		for (int i = 0; i < m_propItemList.Count; i++)
 		{
-			m_propItemList.get_Item(i).UpdateItem(_1.get_Item(m_propItemList.get_Item(i).PropertyType), _1: true);
+			m_propItemList.get_Item(i).UpdateItem(p1.get_Item(m_propItemList.get_Item(i).PropertyType), p2: true);
 		}
-		m_moraleCtrl.UpdateItem(_1.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale), _1: true, m_lowMoraleTip, _1: true);
+		m_moraleCtrl.UpdateItem(p1.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale), p2: true, m_lowMoraleTip, p4: true);
 		ConfigDataFengShenEffectGroupInfo configDataFengShenEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(m_trainInfo.UsedTrainingSkillId);
 		CommonUIStateController assistantStateCtrl = m_assistantStateCtrl;
-		string text;
+		string p3;
 		if (FengShenEventUtil.IsTrainAssistLock())
 		{
-			text = "Lock";
+			p3 = "Lock";
 		}
 		else
 		{
-			text = ((configDataFengShenEffectGroupInfo != null) ? "Normal" : "Empty");
+			p3 = ((configDataFengShenEffectGroupInfo != null) ? "Normal" : "Empty");
 		}
-		assistantStateCtrl.SetToUIStateExtra(text);
+		assistantStateCtrl.SetToUIStateExtra(p3);
 		if (configDataFengShenEffectGroupInfo != null)
 		{
 			m_assistantImage.sprite = UIUtility.GetHeadIconWithSkin(m_roundInfo.AssistId);
@@ -330,7 +330,7 @@ public class FengShenTrainUIController : UIControllerBase
 		}
 		for (int j = 0; j < m_scheduleList.Count; j++)
 		{
-			m_scheduleList.get_Item(j).UpdateItem((j < _1.Count) ? _1.get_Item(j) : null);
+			m_scheduleList.get_Item(j).UpdateItem((j < p2.Count) ? p2.get_Item(j) : null);
 		}
 		foreach (FengShenTrainCommandItemUIController trainCommand in m_trainCommandList)
 		{
@@ -341,24 +341,24 @@ public class FengShenTrainUIController : UIControllerBase
 			rewardCommand.UpdateItem();
 		}
 		int num = 0;
-		foreach (FengShenTrainingInstructionInfo item in _1)
+		foreach (FengShenTrainingInstructionInfo item in p2)
 		{
 			if (item != null)
 			{
 				num++;
 			}
 		}
-		m_trainButtonStateCtrl.SetToUIStateExtra((num == _1.Count) ? "Normal" : "Gray");
-		m_trainCommandCountText.SetTextSafely($"{num}/{_1.Count}");
+		m_trainButtonStateCtrl.SetToUIStateExtra((num == p2.Count) ? "Normal" : "Gray");
+		m_trainCommandCountText.SetTextSafely($"{num}/{p2.Count}");
 	}
 
-	public void UpdateScheduleEfficient(List<int> _1)
+	public void UpdateScheduleEfficient(List<int> p1)
 	{
 		for (int i = 0; i < m_scheduleList.Count; i++)
 		{
-			if (i < _1.Count)
+			if (i < p1.Count)
 			{
-				m_scheduleList.get_Item(i).UpdateEfficient(_1.get_Item(i));
+				m_scheduleList.get_Item(i).UpdateEfficient(p1.get_Item(i));
 			}
 			else
 			{
@@ -367,13 +367,13 @@ public class FengShenTrainUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateTrainCommandEfficientInfo(List<int> _1)
+	public void UpdateTrainCommandEfficientInfo(List<int> p1)
 	{
 		for (int i = 0; i < m_trainCommandList.Count; i++)
 		{
-			if (i < _1.Count)
+			if (i < p1.Count)
 			{
-				m_trainCommandList.get_Item(i).UpdateEfficient(_1.get_Item(i));
+				m_trainCommandList.get_Item(i).UpdateEfficient(p1.get_Item(i));
 			}
 			else
 			{
@@ -387,47 +387,47 @@ public class FengShenTrainUIController : UIControllerBase
 		return m_commandTrainStateCtrl.CheckCurrentUIState("Selected");
 	}
 
-	public void SetCommandListState(bool _1, bool _1, int _1)
+	public void SetCommandListState(bool p1, bool p2, int p3)
 	{
-		m_commandTrainStateCtrl.SetToUIStateExtra(_1 ? "Selected" : "Unselect", _1);
-		m_commandRewardStateCtrl.SetToUIStateExtra((!_1) ? "Selected" : "Unselect", _1);
-		m_commandTrainListStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1, _1: true, (bool flag) =>
+		m_commandTrainStateCtrl.SetToUIStateExtra(p1 ? "Selected" : "Unselect", p2);
+		m_commandRewardStateCtrl.SetToUIStateExtra((!p1) ? "Selected" : "Unselect", p2);
+		m_commandTrainListStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				m_commandTrainListStateCtrl.gameObject.SetActiveSafely(_1);
+				m_commandTrainListStateCtrl.gameObject.SetActiveSafely(p1);
 			}
 		});
-		m_commandRewardListStateCtrl.SetToUIStateExtra((!_1) ? (Mathf.Min(_1, m_rewardCommandList.Count) + "Show") : (_1 + "Close"), _1, _1: true, (bool flag) =>
+		m_commandRewardListStateCtrl.SetToUIStateExtra((!p1) ? (Mathf.Min(p3, m_rewardCommandList.Count) + "Show") : (p3 + "Close"), p2, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				m_commandRewardListStateCtrl.gameObject.SetActiveSafely(!_1);
+				m_commandRewardListStateCtrl.gameObject.SetActiveSafely(!p1);
 			}
 		});
 	}
 
-	private void OnTrainCommandItemClick(int _1)
+	private void OnTrainCommandItemClick(int p1)
 	{
 		if (EventOnTrainCommandItemClick != null)
 		{
-			EventOnTrainCommandItemClick(_1);
+			EventOnTrainCommandItemClick(p1);
 		}
 	}
 
-	private void OnRewardCommandItemClick(int _1)
+	private void OnRewardCommandItemClick(int p1)
 	{
 		if (EventOnRewardCommandItemClick != null)
 		{
-			EventOnRewardCommandItemClick(_1);
+			EventOnRewardCommandItemClick(p1);
 		}
 	}
 
-	private void OnScheduleItemClick(int _1)
+	private void OnScheduleItemClick(int p1)
 	{
 		if (EventOnScheduleItemClick != null)
 		{
-			EventOnScheduleItemClick(_1);
+			EventOnScheduleItemClick(p1);
 		}
 	}
 }

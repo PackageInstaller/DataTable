@@ -4,54 +4,54 @@ namespace BlackJack.ProjectU.Common;
 
 public class Battle4SinglePlayer : BattleBase
 {
-	private int _0024lV;
+	private int _0024Bw;
 
-	private int _0024LV;
+	private int _0024cw;
 
-	public Battle4SinglePlayer(IPropertiesCalculaterPool _1 = null)
-		: base(_1)
+	public Battle4SinglePlayer(IPropertiesCalculaterPool p1 = null)
+		: base(p1)
 	{
 	}
 
-	protected override bool _0024bCd(BattleInitInfo _1)
+	protected override bool _0024dDd(BattleInitInfo p1)
 	{
-		if (m_battleType == BattleType.BattleType_GDTribulation && _1.m_battleParams.Count > 2)
+		if (m_battleType == BattleType.BattleType_GDTribulation && p1.m_battleParams.Count > 2)
 		{
-			_0024lV = _1.m_battleParams.get_Item(1);
-			_0024LV = _1.m_battleParams.get_Item(2);
+			_0024Bw = p1.m_battleParams.get_Item(1);
+			_0024cw = p1.m_battleParams.get_Item(2);
 		}
-		return base._0024bCd(_1);
+		return base._0024dDd(p1);
 	}
 
-	protected override BattleCompFormationSetupBase _0024Xcd()
+	protected override BattleCompFormationSetupBase _0024Zdd()
 	{
-		if (m_battleType == BattleType.BattleType_GDTribulation && _0024LV > 0)
+		if (m_battleType == BattleType.BattleType_GDTribulation && _0024cw > 0)
 		{
-			return new BattleCompFormationSetupGDTribulation(this, m_playerTeamInitFormations, m_formationConfirmTimeout, _0024lV, _0024LV);
+			return new BattleCompFormationSetupGDTribulation(this, m_playerTeamInitFormations, m_formationConfirmTimeout, _0024Bw, _0024cw);
 		}
 		return new BattleCompFormationSetup4SinglePlayer(this, m_playerTeamInitFormations, m_formationConfirmTimeout);
 	}
 
-	protected override BattleCompFightBase _0024ycd()
+	protected override BattleCompFightBase _0024aDd()
 	{
 		return new BattleCompFight4PVE(this, m_playerTeamInputTimeout);
 	}
 
-	protected override BattleCompParticularBufProvider _0024NCd()
+	protected override BattleCompParticularBufProvider _0024PDd()
 	{
 		if (m_battleType == BattleType.BattleType_RiftReview)
 		{
 			return new BattleCompParticularBufProvider4RiftReview(this, m_attackCampParticularBufInfos, m_defendCampParticularBufInfos);
 		}
-		return base._0024NCd();
+		return base._0024PDd();
 	}
 
-	public override void _0024wDd(bool _1)
+	public override void _0024yEd(bool p1)
 	{
-		m_compReferee._0024Mad(_1);
+		m_compReferee._0024Nbd(p1);
 	}
 
-	public override bool _0024Zcd()
+	public override bool _0024BDd()
 	{
 		return false;
 	}

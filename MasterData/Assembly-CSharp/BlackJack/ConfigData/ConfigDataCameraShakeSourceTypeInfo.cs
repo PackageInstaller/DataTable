@@ -71,13 +71,13 @@ public sealed class ConfigDataCameraShakeSourceTypeInfo : IMessage<ConfigDataCam
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCameraShakeSourceTypeInfo(ConfigDataCameraShakeSourceTypeInfo _1)
+	public ConfigDataCameraShakeSourceTypeInfo(ConfigDataCameraShakeSourceTypeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Params_ = _1.Params_.Clone();
-		IncludeZ_ = _1.IncludeZ_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Params_ = p1.Params_.Clone();
+		IncludeZ_ = p1.IncludeZ_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ConfigDataCameraShakeSourceTypeInfo : IMessage<ConfigDataCam
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCameraShakeSourceTypeInfo);
+		return Equals(p1 as ConfigDataCameraShakeSourceTypeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCameraShakeSourceTypeInfo _1)
+	public bool Equals(ConfigDataCameraShakeSourceTypeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Params_.Equals(_1.Params_))
+		if (!Params_.Equals(p1.Params_))
 		{
 			return false;
 		}
-		if (IncludeZ != _1.IncludeZ)
+		if (IncludeZ != p1.IncludeZ)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ConfigDataCameraShakeSourceTypeInfo : IMessage<ConfigDataCam
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Params_.WriteTo(_1, _repeated_Params_codec);
+		Params_.WriteTo(p1, _repeated_Params_codec);
 		if (IncludeZ)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IncludeZ);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IncludeZ);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,20 +185,20 @@ public sealed class ConfigDataCameraShakeSourceTypeInfo : IMessage<ConfigDataCam
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCameraShakeSourceTypeInfo _1)
+	public void MergeFrom(ConfigDataCameraShakeSourceTypeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Params_ == CommonFields.DefaultConfigParamss)
 		{
 			Params_ = CommonFields.TempConfigParamss;
-			Params_.Add(_1.Params_);
+			Params_.Add(p1.Params_);
 			if (Params_.Count != 0)
 			{
 				CommonFields.TempConfigParamss = new RepeatedField<ConfigParams>();
@@ -210,34 +210,34 @@ public sealed class ConfigDataCameraShakeSourceTypeInfo : IMessage<ConfigDataCam
 		}
 		else
 		{
-			Params_.Add(_1.Params_);
+			Params_.Add(p1.Params_);
 		}
-		if (_1.IncludeZ)
+		if (p1.IncludeZ)
 		{
-			IncludeZ = _1.IncludeZ;
+			IncludeZ = p1.IncludeZ;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (Params_ == CommonFields.DefaultConfigParamss)
 				{
 					Params_ = CommonFields.TempConfigParamss;
-					Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+					Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 					if (Params_.Count != 0)
 					{
 						CommonFields.TempConfigParamss = new RepeatedField<ConfigParams>();
@@ -249,11 +249,11 @@ public sealed class ConfigDataCameraShakeSourceTypeInfo : IMessage<ConfigDataCam
 				}
 				else
 				{
-					Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+					Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 				}
 				break;
 			case 32u:
-				IncludeZ = _1.ReadBool();
+				IncludeZ = p1.ReadBool();
 				break;
 			}
 		}

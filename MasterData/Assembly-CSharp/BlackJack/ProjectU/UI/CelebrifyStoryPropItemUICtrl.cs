@@ -44,50 +44,50 @@ public class CelebrifyStoryPropItemUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		m_type = (CelebrifyStoryOriginPropType)_1;
+		m_type = (CelebrifyStoryOriginPropType)p1;
 		m_val = 0;
 		m_valText.SetTextSafely(0);
 		m_addOneBtn.onClick.AddListener(OnAddOneBtnClick);
 		m_addTenBtn.onClick.AddListener(OnAddTenBtnClick);
 		m_subOneBtn.onClick.AddListener(OnSubOneBtnClick);
-		SetButtonLongPressingListener("m_addOneBtn", delegate
+		SetButtonLongPressingListener("m_addOneBtn", (UIControllerBase uIControllerBase) =>
 		{
 			OnAddOneBtnClick();
 		});
-		SetButtonLongPressingListener("m_addTenBtn", delegate
+		SetButtonLongPressingListener("m_addTenBtn", (UIControllerBase uIControllerBase) =>
 		{
 			OnAddTenBtnClick();
 		});
-		SetButtonLongPressingListener("m_subOneBtn", delegate
+		SetButtonLongPressingListener("m_subOneBtn", (UIControllerBase uIControllerBase) =>
 		{
 			OnSubOneBtnClick();
 		});
 	}
 
-	public void UpdatePropVal(int _1)
+	public void UpdatePropVal(int p1)
 	{
-		m_val = _1;
-		m_valText.SetTextSafely(_1);
+		m_val = p1;
+		m_valText.SetTextSafely(p1);
 	}
 
-	public void SetAddOneBtnState(bool _1)
+	public void SetAddOneBtnState(bool p1)
 	{
-		m_addOneBtn.interactable = _1;
-		m_addOneState.SetToUIStateExtra(_1 ? "Normal" : "Grey");
+		m_addOneBtn.interactable = p1;
+		m_addOneState.SetToUIStateExtra(p1 ? "Normal" : "Grey");
 	}
 
-	public void SetAddTenBtnState(bool _1)
+	public void SetAddTenBtnState(bool p1)
 	{
-		m_addTenBtn.interactable = _1;
-		m_addTenState.SetToUIStateExtra(_1 ? "Normal" : "Grey");
+		m_addTenBtn.interactable = p1;
+		m_addTenState.SetToUIStateExtra(p1 ? "Normal" : "Grey");
 	}
 
-	public void SetSubOneBtnState(bool _1)
+	public void SetSubOneBtnState(bool p1)
 	{
-		m_subOneBtn.interactable = _1;
-		m_subOneState.SetToUIStateExtra(_1 ? "Normal" : "Grey");
+		m_subOneBtn.interactable = p1;
+		m_subOneState.SetToUIStateExtra(p1 ? "Normal" : "Grey");
 	}
 
 	private void OnAddOneBtnClick()

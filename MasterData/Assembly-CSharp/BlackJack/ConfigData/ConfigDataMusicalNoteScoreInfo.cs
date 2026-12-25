@@ -112,15 +112,15 @@ public sealed class ConfigDataMusicalNoteScoreInfo : IMessage<ConfigDataMusicalN
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMusicalNoteScoreInfo(ConfigDataMusicalNoteScoreInfo _1)
+	public ConfigDataMusicalNoteScoreInfo(ConfigDataMusicalNoteScoreInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NoteType_ = _1.NoteType_;
-		ExcellentScore_ = _1.ExcellentScore_;
-		PerfectScore_ = _1.PerfectScore_;
-		GoodScore_ = _1.GoodScore_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NoteType_ = p1.NoteType_;
+		ExcellentScore_ = p1.ExcellentScore_;
+		PerfectScore_ = p1.PerfectScore_;
+		GoodScore_ = p1.GoodScore_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataMusicalNoteScoreInfo : IMessage<ConfigDataMusicalN
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMusicalNoteScoreInfo);
+		return Equals(p1 as ConfigDataMusicalNoteScoreInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMusicalNoteScoreInfo _1)
+	public bool Equals(ConfigDataMusicalNoteScoreInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NoteType != _1.NoteType)
+		if (NoteType != p1.NoteType)
 		{
 			return false;
 		}
-		if (ExcellentScore != _1.ExcellentScore)
+		if (ExcellentScore != p1.ExcellentScore)
 		{
 			return false;
 		}
-		if (PerfectScore != _1.PerfectScore)
+		if (PerfectScore != p1.PerfectScore)
 		{
 			return false;
 		}
-		if (GoodScore != _1.GoodScore)
+		if (GoodScore != p1.GoodScore)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataMusicalNoteScoreInfo : IMessage<ConfigDataMusicalN
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NoteType != MusicalNoteType.MusicalNoteType_Left)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)NoteType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)NoteType);
 		}
 		if (ExcellentScore != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ExcellentScore);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ExcellentScore);
 		}
 		if (PerfectScore != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PerfectScore);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PerfectScore);
 		}
 		if (GoodScore != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(GoodScore);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(GoodScore);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataMusicalNoteScoreInfo : IMessage<ConfigDataMusicalN
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMusicalNoteScoreInfo _1)
+	public void MergeFrom(ConfigDataMusicalNoteScoreInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.NoteType != MusicalNoteType.MusicalNoteType_Left)
+			if (p1.NoteType != MusicalNoteType.MusicalNoteType_Left)
 			{
-				NoteType = _1.NoteType;
+				NoteType = p1.NoteType;
 			}
-			if (_1.ExcellentScore != 0)
+			if (p1.ExcellentScore != 0)
 			{
-				ExcellentScore = _1.ExcellentScore;
+				ExcellentScore = p1.ExcellentScore;
 			}
-			if (_1.PerfectScore != 0)
+			if (p1.PerfectScore != 0)
 			{
-				PerfectScore = _1.PerfectScore;
+				PerfectScore = p1.PerfectScore;
 			}
-			if (_1.GoodScore != 0)
+			if (p1.GoodScore != 0)
 			{
-				GoodScore = _1.GoodScore;
+				GoodScore = p1.GoodScore;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				NoteType_ = (MusicalNoteType)_1.ReadEnum();
+				NoteType_ = (MusicalNoteType)p1.ReadEnum();
 				break;
 			case 32u:
-				ExcellentScore = _1.ReadInt32();
+				ExcellentScore = p1.ReadInt32();
 				break;
 			case 40u:
-				PerfectScore = _1.ReadInt32();
+				PerfectScore = p1.ReadInt32();
 				break;
 			case 48u:
-				GoodScore = _1.ReadInt32();
+				GoodScore = p1.ReadInt32();
 				break;
 			}
 		}

@@ -78,13 +78,13 @@ public sealed class ConfigDataChasmPointInfo : IMessage<ConfigDataChasmPointInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataChasmPointInfo(ConfigDataChasmPointInfo _1)
+	public ConfigDataChasmPointInfo(ConfigDataChasmPointInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SystemPoint_ = _1.SystemPoint_;
-		PlayerPoint_ = _1.PlayerPoint_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SystemPoint_ = p1.SystemPoint_;
+		PlayerPoint_ = p1.PlayerPoint_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ConfigDataChasmPointInfo : IMessage<ConfigDataChasmPointInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataChasmPointInfo);
+		return Equals(p1 as ConfigDataChasmPointInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataChasmPointInfo _1)
+	public bool Equals(ConfigDataChasmPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SystemPoint != _1.SystemPoint)
+		if (SystemPoint != p1.SystemPoint)
 		{
 			return false;
 		}
-		if (PlayerPoint != _1.PlayerPoint)
+		if (PlayerPoint != p1.PlayerPoint)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ConfigDataChasmPointInfo : IMessage<ConfigDataChasmPointInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SystemPoint != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SystemPoint);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SystemPoint);
 		}
 		if (PlayerPoint.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(PlayerPoint);
+			p1.WriteRawTag(34);
+			p1.WriteString(PlayerPoint);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ConfigDataChasmPointInfo : IMessage<ConfigDataChasmPointInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataChasmPointInfo _1)
+	public void MergeFrom(ConfigDataChasmPointInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.SystemPoint != 0)
+			if (p1.SystemPoint != 0)
 			{
-				SystemPoint = _1.SystemPoint;
+				SystemPoint = p1.SystemPoint;
 			}
-			if (_1.PlayerPoint.Length != 0)
+			if (p1.PlayerPoint.Length != 0)
 			{
-				PlayerPoint = _1.PlayerPoint;
+				PlayerPoint = p1.PlayerPoint;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SystemPoint = _1.ReadInt32();
+				SystemPoint = p1.ReadInt32();
 				break;
 			case 34u:
-				PlayerPoint = string.Intern(_1.ReadString());
+				PlayerPoint = string.Intern(p1.ReadString());
 				break;
 			}
 		}

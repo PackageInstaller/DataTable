@@ -8,36 +8,36 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompExchangeStoreBase : GamePlayerCompBase, IGamePlayerCompExchangeStoreBase, IGamePlayerComp, IGamePlayerExchangeStoreBase, IGameEventPipeListener
 {
-	private IGamePlayerCompBagBase _0024Ckb;
+	private IGamePlayerCompBagBase _0024aKb;
 
-	private IGamePlayerCompBasicCtxBase _0024dkb;
+	private IGamePlayerCompBasicCtxBase _0024AKb;
 
-	private IGamePlayerCompPrestigeBase _0024Dkb;
+	private IGamePlayerCompPrestigeBase _0024bKb;
 
-	private IGamePlayerCompWorldMapBase _0024ekb;
+	private IGamePlayerCompWorldMapBase _0024BKb;
 
-	private IGamePlayerCompPeakArenaBase _0024Ekb;
+	private IGamePlayerCompPeakArenaBase _0024cKb;
 
-	private IGamePlayerCompHomeBase _0024fkb;
+	private IGamePlayerCompHomeBase _0024CKb;
 
-	private IGamePlayerCompRiftBase _0024Fkb;
+	private IGamePlayerCompRiftBase _0024dKb;
 
-	private IGamePlayerCompSecretsDailyCopyBase _0024gkb;
+	private IGamePlayerCompSecretsDailyCopyBase _0024DKb;
 
-	private IGamePlayerCompEventPipeBase _0024Gkb;
+	private IGamePlayerCompEventPipeBase _0024eKb;
 
-	private IGamePlayerCompOperationalActivityBase _0024hkb;
+	private IGamePlayerCompOperationalActivityBase _0024EKb;
 
-	private IGamePlayerCompDataStatisticsBase _0024Hkb;
+	private IGamePlayerCompDataStatisticsBase _0024fKb;
 
-	private IGamePlayerCompFuncOpenBase _0024ikb;
+	private IGamePlayerCompFuncOpenBase _0024FKb;
 
-	private IGamePlayerCompConditionBase _0024Ikb;
+	private IGamePlayerCompConditionBase _0024gKb;
 
-	private IExchangeStoreDataContainerBase _0024jkb;
+	private IExchangeStoreDataContainerBase _0024GKb;
 
-	protected GamePlayerCompExchangeStoreBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompExchangeStoreBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -52,251 +52,251 @@ public abstract class GamePlayerCompExchangeStoreBase : GamePlayerCompBase, IGam
 		{
 			return false;
 		}
-		_0024Ckb = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
-		_0024dkb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		_0024ekb = _0024fQB()._0024ypD<IGamePlayerCompWorldMapBase>("WorldMap");
-		_0024Dkb = _0024fQB()._0024ypD<IGamePlayerCompPrestigeBase>("Prestige");
-		_0024Gkb = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		_0024hkb = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		_0024Ekb = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		_0024ikb = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		_0024fkb = _0024fQB()._0024ypD<IGamePlayerCompHomeBase>("Home");
-		_0024Fkb = _0024fQB()._0024ypD<IGamePlayerCompRiftBase>("Rift");
-		_0024gkb = _0024fQB()._0024ypD<IGamePlayerCompSecretsDailyCopyBase>("SecretsDailyCopy");
-		_0024Hkb = _0024fQB()._0024ypD<IGamePlayerCompDataStatisticsBase>("DataStatistics");
-		_0024Ikb = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
-		_0024jkb = _0024fQB()._0024Qqd();
-		_0024Gkb._0024PsD(this);
+		_0024aKb = _0024NrB()._0024aQD<IGamePlayerCompBagBase>("Bag");
+		_0024AKb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		_0024BKb = _0024NrB()._0024aQD<IGamePlayerCompWorldMapBase>("WorldMap");
+		_0024bKb = _0024NrB()._0024aQD<IGamePlayerCompPrestigeBase>("Prestige");
+		_0024eKb = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		_0024EKb = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		_0024cKb = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		_0024FKb = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		_0024CKb = _0024NrB()._0024aQD<IGamePlayerCompHomeBase>("Home");
+		_0024dKb = _0024NrB()._0024aQD<IGamePlayerCompRiftBase>("Rift");
+		_0024DKb = _0024NrB()._0024aQD<IGamePlayerCompSecretsDailyCopyBase>("SecretsDailyCopy");
+		_0024fKb = _0024NrB()._0024aQD<IGamePlayerCompDataStatisticsBase>("DataStatistics");
+		_0024gKb = _0024NrB()._0024aQD<IGamePlayerCompConditionBase>("Condition");
+		_0024GKb = _0024NrB()._0024Srd();
+		_0024eKb._0024RtD(this);
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		_0024zsB();
-		_0024aSB();
+		_0024HtB();
+		_0024ItB();
 		return true;
 	}
 
-	public bool _0024SsD(int _1, int _1, int _1, out ExchangeStoreItem _1, out int _1)
+	public bool _0024UtD(int p1, int p2, int p3, out ExchangeStoreItem p4, out int p5)
 	{
-		_1 = null;
-		if (_0024Ckb._0024RhD())
+		p4 = null;
+		if (_0024aKb._0024TiD())
 		{
-			_1 = 3001;
+			p5 = 3001;
 			return false;
 		}
-		ExchangeStore exchangeStore = _0024jkb._0024qXe(_1);
+		ExchangeStore exchangeStore = _0024GKb._0024fze(p1);
 		if (exchangeStore == null)
 		{
-			_1 = 5000;
+			p5 = 5000;
 			return false;
 		}
 		if (exchangeStore.Conf.Disable)
 		{
-			_1 = 5014;
+			p5 = 5014;
 			return false;
 		}
 		if (exchangeStore.Conf.ActivityID != 0)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = _0024hkb._0024VYD(exchangeStore.Conf.ActivityID);
-			if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024VIe(_0024dkb._0024NTd()))
+			ILBOperationalActivityBase iLBOperationalActivityBase = _0024EKb._0024XZD(exchangeStore.Conf.ActivityID);
+			if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024Kke(_0024AKb._0024PUd()))
 			{
-				_1 = 5010;
+				p5 = 5010;
 				return false;
 			}
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_OmnipotentExchangeStoreID) == _1 && !_0024ikb._0024bUD(GameFunctionType.GameFunctionType_OmnipotentExchangeStore, out _1))
+		if (ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_OmnipotentExchangeStoreID) == p1 && !_0024FKb._0024dVD(GameFunctionType.GameFunctionType_OmnipotentExchangeStore, out p5))
 		{
 			return false;
 		}
-		_1 = exchangeStore._0024Vhb(_1);
-		if (_1 == null)
+		p4 = exchangeStore._0024Bib(p2);
+		if (p4 == null)
 		{
-			_1 = 5001;
+			p5 = 5001;
 			return false;
 		}
-		ItemType itemType = _1._0024ihb().ItemType;
-		if (itemType == ItemType.ItemType_Soul && _0024Ckb._0024QhD(BagType.BagType_Soul))
+		ItemType itemType = p4._0024oHb().ItemType;
+		if (itemType == ItemType.ItemType_Soul && _0024aKb._0024SiD(BagType.BagType_Soul))
 		{
-			_1 = 3015;
+			p5 = 3015;
 			return false;
 		}
-		if (itemType == ItemType.ItemType_EnchantmentScroll && _0024Ckb._0024QhD(BagType.BagType_EnchantmentScroll))
+		if (itemType == ItemType.ItemType_EnchantmentScroll && _0024aKb._0024SiD(BagType.BagType_EnchantmentScroll))
 		{
-			_1 = 3018;
+			p5 = 3018;
 			return false;
 		}
-		int num = _0024dkb._0024uiD();
-		if (!_1._0024Thb(num, _1, out _1))
+		int p6 = _0024AKb._0024wjD();
+		if (!p4._0024ZHb(p6, p3, out p5))
 		{
 			return false;
 		}
-		foreach (ItemInfo item in _1._0024Ihb())
+		foreach (ItemInfo item in p4._0024OHb())
 		{
-			if (!_0024Ckb._0024WhD(item.ItemType, item.ItemId, item.Count * _1))
+			if (!_0024aKb._0024YiD(item.ItemType, item.ItemId, item.Count * p3))
 			{
-				_1 = 5603;
+				p5 = 5603;
 				return false;
 			}
 		}
-		_1 = 0;
+		p5 = 0;
 		return true;
 	}
 
-	public bool _0024tsD(int _1, Dictionary<int, int> _1, out Dictionary<int, ItemInfo> _1, out Dictionary<int, ItemInfo> _1, out int _1)
+	public bool _0024vtD(int p1, Dictionary<int, int> p2, out Dictionary<int, ItemInfo> p3, out Dictionary<int, ItemInfo> p4, out int p5)
 	{
-		_1 = new Dictionary<int, ItemInfo>();
-		_1 = new Dictionary<int, ItemInfo>();
-		if (_0024Ckb._0024RhD())
+		p3 = new Dictionary<int, ItemInfo>();
+		p4 = new Dictionary<int, ItemInfo>();
+		if (_0024aKb._0024TiD())
 		{
-			_1 = 3001;
+			p5 = 3001;
 			return false;
 		}
-		ExchangeStore exchangeStore = _0024jkb._0024qXe(_1);
+		ExchangeStore exchangeStore = _0024GKb._0024fze(p1);
 		if (exchangeStore == null)
 		{
-			_1 = 5000;
+			p5 = 5000;
 			return false;
 		}
 		if (exchangeStore.Conf.Disable)
 		{
-			_1 = 5014;
+			p5 = 5014;
 			return false;
 		}
 		if (exchangeStore.Conf.ActivityID != 0)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = _0024hkb._0024VYD(exchangeStore.Conf.ActivityID);
-			if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024VIe(_0024dkb._0024NTd()))
+			ILBOperationalActivityBase iLBOperationalActivityBase = _0024EKb._0024XZD(exchangeStore.Conf.ActivityID);
+			if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024Kke(_0024AKb._0024PUd()))
 			{
-				_1 = 5010;
+				p5 = 5010;
 				return false;
 			}
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_OmnipotentExchangeStoreID) == _1 && !_0024ikb._0024bUD(GameFunctionType.GameFunctionType_OmnipotentExchangeStore, out _1))
+		if (ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_OmnipotentExchangeStoreID) == p1 && !_0024FKb._0024dVD(GameFunctionType.GameFunctionType_OmnipotentExchangeStore, out p5))
 		{
 			return false;
 		}
-		int num = _0024dkb._0024uiD();
-		foreach (KeyValuePair<int, int> item in _1)
+		int p6 = _0024AKb._0024wjD();
+		foreach (KeyValuePair<int, int> item in p2)
 		{
-			ExchangeStoreItem exchangeStoreItem = exchangeStore._0024Vhb(item.Key);
+			ExchangeStoreItem exchangeStoreItem = exchangeStore._0024Bib(item.Key);
 			if (exchangeStoreItem == null)
 			{
-				_1 = 5001;
+				p5 = 5001;
 				return false;
 			}
-			ItemType itemType = exchangeStoreItem._0024ihb().ItemType;
-			if (itemType == ItemType.ItemType_Soul && _0024Ckb._0024QhD(BagType.BagType_Soul))
+			ItemType itemType = exchangeStoreItem._0024oHb().ItemType;
+			if (itemType == ItemType.ItemType_Soul && _0024aKb._0024SiD(BagType.BagType_Soul))
 			{
-				_1 = 3015;
+				p5 = 3015;
 				return false;
 			}
-			if (itemType == ItemType.ItemType_EnchantmentScroll && _0024Ckb._0024QhD(BagType.BagType_EnchantmentScroll))
+			if (itemType == ItemType.ItemType_EnchantmentScroll && _0024aKb._0024SiD(BagType.BagType_EnchantmentScroll))
 			{
-				_1 = 3018;
+				p5 = 3018;
 				return false;
 			}
-			if (!exchangeStoreItem._0024Thb(num, item.Value, out _1))
+			if (!exchangeStoreItem._0024ZHb(p6, item.Value, out p5))
 			{
 				return false;
 			}
-			foreach (ItemInfo item2 in exchangeStoreItem._0024Ihb())
+			foreach (ItemInfo item2 in exchangeStoreItem._0024OHb())
 			{
-				if (_1.ContainsKey(item2.ItemId))
+				if (p3.ContainsKey(item2.ItemId))
 				{
-					_1.get_Item(item2.ItemId).Count += item2.Count * item.Value;
+					p3.get_Item(item2.ItemId).Count += item2.Count * item.Value;
 				}
 				else
 				{
-					_1.set_Item(item2.ItemId, item2 * item.Value);
+					p3.set_Item(item2.ItemId, item2 * item.Value);
 				}
 			}
-			ItemInfo itemInfo = exchangeStoreItem._0024ihb();
-			if (_1.ContainsKey(itemInfo.ItemId))
+			ItemInfo itemInfo = exchangeStoreItem._0024oHb();
+			if (p4.ContainsKey(itemInfo.ItemId))
 			{
-				_1.get_Item(itemInfo.ItemId).Count += itemInfo.Count * item.Value;
+				p4.get_Item(itemInfo.ItemId).Count += itemInfo.Count * item.Value;
 			}
 			else
 			{
-				_1.set_Item(itemInfo.ItemId, itemInfo * item.Value);
+				p4.set_Item(itemInfo.ItemId, itemInfo * item.Value);
 			}
 		}
-		foreach (KeyValuePair<int, ItemInfo> item3 in _1)
+		foreach (KeyValuePair<int, ItemInfo> item3 in p3)
 		{
-			if (!_0024Ckb._0024WhD(item3.Value.ItemType, item3.Value.ItemId, item3.Value.Count))
+			if (!_0024aKb._0024YiD(item3.Value.ItemType, item3.Value.ItemId, item3.Value.Count))
 			{
-				_1 = 5603;
+				p5 = 5603;
 				return false;
 			}
 		}
-		_1 = 0;
+		p5 = 0;
 		return true;
 	}
 
-	public bool _0024TsD(int _1, out int _1)
+	public bool _0024VtD(int p1, out int p2)
 	{
-		_1 = 0;
-		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(_1);
+		p2 = 0;
+		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(p1);
 		if (configDataStoreInfo == null)
 		{
-			_1 = 5000;
+			p2 = 5000;
 			return false;
 		}
 		if (configDataStoreInfo.Disable)
 		{
-			_1 = 5014;
+			p2 = 5014;
 			return false;
 		}
 		ConfigDataStoreSweepInfo configDataStoreSweepInfo = ConfigDataLoader.Instance.GetConfigDataStoreSweepInfo(configDataStoreInfo.SweepId);
 		if (configDataStoreSweepInfo == null)
 		{
-			_1 = 5012;
+			p2 = 5012;
 			return false;
 		}
 		if (configDataStoreInfo.ActivityID > 0)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = _0024hkb._0024VYD(configDataStoreInfo.ActivityID);
+			ILBOperationalActivityBase iLBOperationalActivityBase = _0024EKb._0024XZD(configDataStoreInfo.ActivityID);
 			if (iLBOperationalActivityBase == null)
 			{
-				_1 = 5013;
+				p2 = 5013;
 				return false;
 			}
-			DateTime dateTime = _0024dkb._0024NTd();
-			if (!iLBOperationalActivityBase._0024VIe(dateTime))
+			DateTime p3 = _0024AKb._0024PUd();
+			if (!iLBOperationalActivityBase._0024Kke(p3))
 			{
-				_1 = 5010;
+				p2 = 5010;
 				return false;
 			}
-			if (iLBOperationalActivityBase._0024uIe(dateTime))
+			if (iLBOperationalActivityBase._0024jke(p3))
 			{
-				_1 = 5011;
+				p2 = 5011;
 				return false;
 			}
 		}
-		if (configDataStoreSweepInfo.OpenCondition != null && configDataStoreSweepInfo.OpenCondition.Count > 0 && !_0024Ikb._0024aPD(configDataStoreSweepInfo.OpenCondition, out _1))
+		if (configDataStoreSweepInfo.OpenCondition != null && configDataStoreSweepInfo.OpenCondition.Count > 0 && !_0024gKb._0024cQD(configDataStoreSweepInfo.OpenCondition, out p2))
 		{
 			return false;
 		}
-		if (_0024Ckb._0024RhD())
+		if (_0024aKb._0024TiD())
 		{
-			_1 = 3001;
+			p2 = 3001;
 			return false;
 		}
-		if (configDataStoreSweepInfo.UseEnergy > 0 && !_0024dkb._0024ZiD(configDataStoreSweepInfo.UseEnergy))
+		if (configDataStoreSweepInfo.UseEnergy > 0 && !_0024AKb._0024BJD(configDataStoreSweepInfo.UseEnergy))
 		{
-			_1 = 2005;
+			p2 = 2005;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024xsB(int _1)
+	protected void _0024FtB(int p1)
 	{
-		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(_1);
+		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(p1);
 		if (configDataStoreInfo == null)
 		{
 			return;
@@ -306,18 +306,18 @@ public abstract class GamePlayerCompExchangeStoreBase : GamePlayerCompBase, IGam
 		{
 			if (configDataStoreSweepInfo.PlayerExp > 0)
 			{
-				_0024dkb._0024bjD(configDataStoreSweepInfo.PlayerExp, GameFunctionType.GameFunctionType_ExchangeStore, configDataStoreInfo.SweepId.ToString());
+				_0024AKb._0024dkD(configDataStoreSweepInfo.PlayerExp, GameFunctionType.GameFunctionType_ExchangeStore, configDataStoreInfo.SweepId.ToString());
 			}
 			if (configDataStoreSweepInfo.UseEnergy > 0)
 			{
-				_0024dkb._0024BjD(-configDataStoreSweepInfo.UseEnergy, GameFunctionType.GameFunctionType_ExchangeStore, _1: false, configDataStoreInfo.SweepId.ToString());
+				_0024AKb._0024DkD(-configDataStoreSweepInfo.UseEnergy, GameFunctionType.GameFunctionType_ExchangeStore, p3: false, configDataStoreInfo.SweepId.ToString());
 			}
 		}
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
@@ -335,9 +335,9 @@ public abstract class GamePlayerCompExchangeStoreBase : GamePlayerCompBase, IGam
 		};
 	}
 
-	public void OnEvent(GameEvent _1)
+	public void OnEvent(GameEvent p1)
 	{
-		switch (_1.m_eventId)
+		switch (p1.m_eventId)
 		{
 		case GameEventIdDefine.PlayerLevelUp:
 		case GameEventIdDefine.RiftSectionPass:
@@ -346,194 +346,194 @@ public abstract class GamePlayerCompExchangeStoreBase : GamePlayerCompBase, IGam
 		case GameEventIdDefine.CompleteWayPointEvent:
 		case GameEventIdDefine.PeakArenaGradeUp:
 		case GameEventIdDefine.HomeStoreLevelUpgrade:
-			_0024zsB();
-			_0024aSB();
+			_0024HtB();
+			_0024ItB();
 			break;
 		case GameEventIdDefine.OperationalActivityRemoved:
-			_0024XsB(((GameEventDefault)_1).m_p1);
+			_0024gtB(((GameEventDefault)p1).m_p1);
 			break;
 		case GameEventIdDefine.EnergyChange:
-			_0024BSB(((GameEventDefault)_1).m_p1);
+			_0024ktB(((GameEventDefault)p1).m_p1);
 			break;
 		}
 	}
 
-	private void _0024XsB(int _1)
+	private void _0024gtB(int p1)
 	{
-		_0024YsB(_1);
-		_0024ysB(_1);
+		_0024htB(p1);
+		_0024GtB(p1);
 	}
 
-	private void _0024ysB(int _1)
+	private void _0024GtB(int p1)
 	{
-		ConfigDataStoreInfo configDataStoreInfo = _0024CSB(_1, StoreType.StoreType_Exchange);
+		ConfigDataStoreInfo configDataStoreInfo = _0024ltB(p1, StoreType.StoreType_Exchange);
 		if (configDataStoreInfo != null)
 		{
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1);
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(p1);
 			if (configDataOperationalActivityInfo != null && configDataOperationalActivityInfo.ActivityType == OperationalActivityType.OperationalActivityType_BackFlow && configDataStoreInfo.Type == StoreType.StoreType_Exchange)
 			{
-				_0024Hkb._0024NPD(StatisticalDataType.CurrencyGot, 23, 0L);
+				_0024fKb._0024PQD(StatisticalDataType.CurrencyGot, 23, 0L);
 			}
 		}
 	}
 
-	private void _0024YsB(int _1)
+	private void _0024htB(int p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataStoreInfo> item in ConfigDataLoader.Instance.GetAllConfigDataStoreInfo())
 		{
-			if (item.Value.ActivityID == _1)
+			if (item.Value.ActivityID == p1)
 			{
-				_0024UsD(item.Key, out var _);
+				_0024WtD(item.Key, out var _);
 			}
 		}
 	}
 
-	public void _0024usD(int _1)
+	public void _0024wtD(int p1)
 	{
-		_0024jkb._0024QXe(_1);
-		_0024jkb._0024rXe(_1);
+		_0024GKb._0024Fze(p1);
+		_0024GKb._0024gze(p1);
 	}
 
-	private void _0024zsB()
+	private void _0024HtB()
 	{
-		foreach (ExchangeStore item in _0024jkb._0024PXe())
+		foreach (ExchangeStore item in _0024GKb._0024Eze())
 		{
-			_0024ZsB(item);
+			_0024itB(item);
 		}
 	}
 
-	private void _0024ZsB(ExchangeStore _1)
+	private void _0024itB(ExchangeStore p1)
 	{
-		foreach (ExchangeStoreItem item in _1._0024vhb())
+		foreach (ExchangeStoreItem item in p1._0024bib())
 		{
 			bool flag = false;
-			switch (item._0024nhb())
+			switch (item._0024tHb())
 			{
 			case StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel:
-				flag = (int)_0024Dkb._0024IxD((DistrictType)item._0024Nhb()) < item._0024Ohb();
+				flag = (int)_0024bKb._0024KyD((DistrictType)item._0024THb()) < item._0024UHb();
 				break;
 			case StoreItemUnlockType.StoreItemUnlockType_PlayerLevel:
-				flag = _0024dkb._0024uiD() < item._0024Nhb();
+				flag = _0024AKb._0024wjD() < item._0024THb();
 				break;
 			case StoreItemUnlockType.StoreItemUnlockType_WayPointEvent:
-				flag = !_0024ekb._0024dWD(item._0024Nhb());
+				flag = !_0024BKb._0024fXD(item._0024THb());
 				break;
 			case StoreItemUnlockType.StoreItemUnlockType_BuildingLevel:
 			{
-				IHomeBuilding homeBuilding = _0024fkb._0024ZAe<IHomeBuilding>(item._0024Nhb());
+				IHomeBuilding homeBuilding = _0024CKb._0024Bce<IHomeBuilding>(item._0024THb());
 				if (homeBuilding != null)
 				{
-					flag = homeBuilding.GetLevel() < item._0024Ohb();
+					flag = homeBuilding.GetLevel() < item._0024UHb();
 				}
 				break;
 			}
 			case StoreItemUnlockType.StoreItemUnlockType_Rift:
-				flag = !_0024Fkb._0024RWD(item._0024Nhb());
+				flag = !_0024dKb._0024TXD(item._0024THb());
 				break;
 			case StoreItemUnlockType.StoreItemUnlockType_SpiritLight:
-				flag = !_0024gkb._0024YXD(SecretsCopyType.SecretsCopyType_SpiritLight, item._0024Nhb());
+				flag = !_0024DKb._0024AzD(SecretsCopyType.SecretsCopyType_SpiritLight, item._0024THb());
 				break;
 			}
 			if (flag)
 			{
-				item._0024Phb(item._0024nhb());
+				item._0024VHb(item._0024tHb());
 			}
 			else
 			{
-				item._0024phb();
+				item._0024vHb();
 			}
 		}
 	}
 
-	protected void _0024aSB()
+	protected void _0024ItB()
 	{
-		foreach (ExchangeStore item in _0024jkb._0024PXe())
+		foreach (ExchangeStore item in _0024GKb._0024Eze())
 		{
-			_0024ASB(item);
+			_0024jtB(item);
 		}
 	}
 
-	protected void _0024ASB(ExchangeStore _1)
+	protected void _0024jtB(ExchangeStore p1)
 	{
-		foreach (ExchangeStoreItem item in _1._0024vhb())
+		foreach (ExchangeStoreItem item in p1._0024bib())
 		{
 			bool flag = false;
-			switch (item._0024Qhb())
+			switch (item._0024WHb())
 			{
 			case StoreItemShowType.StoreItemShowType_None:
 				flag = true;
 				break;
 			case StoreItemShowType.StoreItemShowType_PrestigeLevel:
-				flag = (int)_0024Dkb._0024IxD((DistrictType)item._0024rhb()) >= item._0024Rhb();
+				flag = (int)_0024bKb._0024KyD((DistrictType)item._0024xHb()) >= item._0024XHb();
 				break;
 			case StoreItemShowType.StoreItemShowType_PlayerLevel:
-				flag = _0024dkb._0024uiD() >= item._0024rhb();
+				flag = _0024AKb._0024wjD() >= item._0024xHb();
 				break;
 			case StoreItemShowType.StoreItemShowType_WayPointEvent:
-				flag = _0024ekb._0024dWD(item._0024rhb());
+				flag = _0024BKb._0024fXD(item._0024xHb());
 				break;
 			case StoreItemShowType.StoreItemShowType_BuildingLevel:
 			{
-				IHomeBuilding homeBuilding = _0024fkb._0024ZAe<IHomeBuilding>(item._0024rhb());
+				IHomeBuilding homeBuilding = _0024CKb._0024Bce<IHomeBuilding>(item._0024xHb());
 				if (homeBuilding != null)
 				{
-					flag = homeBuilding.GetLevel() >= item._0024Rhb();
+					flag = homeBuilding.GetLevel() >= item._0024XHb();
 				}
 				break;
 			}
 			case StoreItemShowType.StoreItemShowType_NewPlayer:
 			{
-				int num = item._0024rhb();
-				DateTime dateTime = _0024dkb._0024DID(_0024dkb._0024cID()).AddDays(num);
-				flag = _0024dkb._0024NTd() < dateTime;
+				int num = item._0024xHb();
+				DateTime dateTime = _0024AKb._0024FJD(_0024AKb._0024eJD()).AddDays(num);
+				flag = _0024AKb._0024PUd() < dateTime;
 				break;
 			}
 			case StoreItemShowType.StoreItemShowType_BackFlowOfflineDays:
-				if (!_0024hkb._0024azD() && _0024hkb._0024UYD(OperationalActivityType.OperationalActivityType_BackFlow, ActivtyOpenLimitFlag.InOperation) is ILBBackFlowOperationalActivityBase iLBBackFlowOperationalActivityBase)
+				if (!_0024EKb._0024cae() && _0024EKb._0024WZD(OperationalActivityType.OperationalActivityType_BackFlow, ActivtyOpenLimitFlag.InOperation) is ILBBackFlowOperationalActivityBase iLBBackFlowOperationalActivityBase)
 				{
-					int offlineDays = iLBBackFlowOperationalActivityBase._0024fIe().OfflineDays;
-					flag = item._0024Hhb().StoreItemShowParam1 <= offlineDays && offlineDays < item._0024Hhb().StoreItemShowParam2;
+					int offlineDays = iLBBackFlowOperationalActivityBase._0024uJe().OfflineDays;
+					flag = item._0024NHb().StoreItemShowParam1 <= offlineDays && offlineDays < item._0024NHb().StoreItemShowParam2;
 				}
 				break;
 			}
 			if (flag)
 			{
-				item._0024thb();
+				item._0024zHb();
 			}
 			else
 			{
-				item._0024Shb();
+				item._0024YHb();
 			}
 		}
 	}
 
-	private void _0024bSB()
+	private void _0024JtB()
 	{
 		foreach (KeyValuePair<int, ConfigDataStoreInfo> item in ConfigDataLoader.Instance.GetAllConfigDataStoreInfo())
 		{
 			int activityID = item.Value.ActivityID;
-			if (activityID != 0 && _0024hkb._0024VYD(activityID) == null)
+			if (activityID != 0 && _0024EKb._0024XZD(activityID) == null)
 			{
-				_0024UsD(item.Value.ID, out var _);
+				_0024WtD(item.Value.ID, out var _);
 			}
 		}
 	}
 
-	protected virtual bool _0024UsD(int _1, out int _1)
+	protected virtual bool _0024WtD(int p1, out int p2)
 	{
-		_1 = 0;
-		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(_1);
+		p2 = 0;
+		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(p1);
 		List<ItemInfo> list = new List<ItemInfo>();
 		foreach (ExchangeItemInfo item in configDataStoreInfo.ItemRecycleRule)
 		{
 			int num = 0;
 			if (item.ItemType == ItemType.ItemType_Currency)
 			{
-				num = (int)_0024dkb._0024ajD((CurrencyType)item.ItemId);
+				num = (int)_0024AKb._0024ckD((CurrencyType)item.ItemId);
 			}
 			else
 			{
-				BagItem bagItem = _0024Ckb._0024jhD<BagItem>(item.ItemType, item.ItemId);
+				BagItem bagItem = _0024aKb._0024liD<BagItem>(item.ItemType, item.ItemId);
 				if (bagItem != null)
 				{
 					num = bagItem.m_count;
@@ -541,7 +541,7 @@ public abstract class GamePlayerCompExchangeStoreBase : GamePlayerCompBase, IGam
 			}
 			if (num > 0)
 			{
-				_1 += num * item.GoldRate;
+				p2 += num * item.GoldRate;
 				list.Add(new ItemInfo
 				{
 					ItemType = item.ItemType,
@@ -554,58 +554,58 @@ public abstract class GamePlayerCompExchangeStoreBase : GamePlayerCompBase, IGam
 		{
 			return false;
 		}
-		_0024Ckb._0024PhD(list, GameFunctionType.GameFunctionType_ExchangeStoreRecycle, _1.ToString());
+		_0024aKb._0024RiD(list, GameFunctionType.GameFunctionType_ExchangeStoreRecycle, p1.ToString());
 		return true;
 	}
 
-	protected void _0024BSB(int _1)
+	protected void _0024ktB(int p1)
 	{
-		if (_1 >= 0)
+		if (p1 >= 0)
 		{
 			return;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = _0024hkb._0024xYD(OperationalActivityType.OperationalActivityType_BackFlow);
-		if (iLBOperationalActivityBase != null && _0024CSB(iLBOperationalActivityBase._0024pIe(), StoreType.StoreType_Exchange) != null)
+		ILBOperationalActivityBase iLBOperationalActivityBase = _0024EKb._0024zZD(OperationalActivityType.OperationalActivityType_BackFlow);
+		if (iLBOperationalActivityBase != null && _0024ltB(iLBOperationalActivityBase._0024eke(), StoreType.StoreType_Exchange) != null)
 		{
-			int num = -_1;
+			int num = -p1;
 			int num2 = 0;
-			int num3 = 0;
-			ConfigDataBackFlowActivity configDataBackFlowActivity = OperationalActivityHelper._0024Wjb(iLBOperationalActivityBase._0024pIe(), BackFlowType.BackFlowType_ExchangeStore);
+			int p2 = 0;
+			ConfigDataBackFlowActivity configDataBackFlowActivity = OperationalActivityHelper._0024Ckb(iLBOperationalActivityBase._0024eke(), BackFlowType.BackFlowType_ExchangeStore);
 			if (configDataBackFlowActivity != null && configDataBackFlowActivity.OperationalActivityParms.Count > 0)
 			{
 				num2 = configDataBackFlowActivity.OperationalActivityParms.get_Item(0).P1;
-				num3 = configDataBackFlowActivity.OperationalActivityParms.get_Item(0).P2;
+				p2 = configDataBackFlowActivity.OperationalActivityParms.get_Item(0).P2;
 			}
-			int num4 = 0;
-			int num5 = (int)_0024Hkb._0024oPD(StatisticalDataType.EnergyConsume);
-			if (num5 < num2)
+			int num3 = 0;
+			int num4 = (int)_0024fKb._0024qQD(StatisticalDataType.EnergyConsume);
+			if (num4 < num2)
 			{
-				num4 = Math.Min(num2 - num5, num);
+				num3 = Math.Min(num2 - num4, num);
 			}
-			int num6 = num - num4;
-			_0024cSB(num4, num3);
-			_0024cSB(num6, 1);
+			int p3 = num - num3;
+			_0024KtB(num3, p2);
+			_0024KtB(p3, 1);
 		}
 	}
 
-	private void _0024cSB(int _1, int _1)
+	private void _0024KtB(int p1, int p2)
 	{
-		if (_1 > 0 && _1 > 0)
+		if (p1 > 0 && p2 > 0)
 		{
-			_0024dkb._0024eID(CurrencyType.CurrencyType_BackFlow, _1 * _1, GameFunctionType.GameFunctionType_ExchangeStore);
+			_0024AKb._0024gJD(CurrencyType.CurrencyType_BackFlow, p1 * p2, GameFunctionType.GameFunctionType_ExchangeStore);
 		}
 	}
 
-	protected ConfigDataStoreInfo _0024CSB(int _1, StoreType _1)
+	protected ConfigDataStoreInfo _0024ltB(int p1, StoreType p2)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return null;
 		}
 		foreach (KeyValuePair<int, ConfigDataStoreInfo> item in ConfigDataLoader.Instance.GetAllConfigDataStoreInfo())
 		{
 			ConfigDataStoreInfo value = item.Value;
-			if (value.Type == _1 && value.ActivityID == _1)
+			if (value.Type == p2 && value.ActivityID == p1)
 			{
 				return value;
 			}

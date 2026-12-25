@@ -89,19 +89,19 @@ public class SimpleJoystick : MonoBehaviour, IBeginDragHandler, IEventSystemHand
 		}
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if (!m_isDragging)
 		{
-			PassClickEvent(_1, ExecuteEvents.pointerClickHandler);
+			PassClickEvent(p1, ExecuteEvents.pointerClickHandler);
 		}
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
 		if (!m_isStaticRoot)
 		{
-			Vector2 uIPosition = GetUIPosition(m_joyStickRoot.parent as RectTransform, _1.pressPosition);
+			Vector2 uIPosition = GetUIPosition(m_joyStickRoot.parent as RectTransform, p1.pressPosition);
 			m_joyStickRoot.anchoredPosition = uIPosition;
 		}
 		m_isDragging = true;
@@ -112,9 +112,9 @@ public class SimpleJoystick : MonoBehaviour, IBeginDragHandler, IEventSystemHand
 		}
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
-		Vector2 uIPosition = GetUIPosition(m_joyStickRoot, _1.position);
+		Vector2 uIPosition = GetUIPosition(m_joyStickRoot, p1.position);
 		Vector2 normalized = uIPosition.normalized;
 		Vector2 anchoredPosition = ((uIPosition.sqrMagnitude > m_radius * m_radius) ? (normalized * m_radius) : uIPosition);
 		m_joyStickCenter.anchoredPosition = anchoredPosition;
@@ -124,7 +124,7 @@ public class SimpleJoystick : MonoBehaviour, IBeginDragHandler, IEventSystemHand
 		}
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		m_isDragging = false;
 		if (EventOnDragEnd != null)
@@ -143,9 +143,9 @@ public class SimpleJoystick : MonoBehaviour, IBeginDragHandler, IEventSystemHand
 		}
 	}
 
-	public void OnKeyboardDrag(Vector2 _1)
+	public void OnKeyboardDrag(Vector2 p1)
 	{
-		Vector2 normalized = _1.normalized;
+		Vector2 normalized = p1.normalized;
 		Vector2 anchoredPosition = normalized * m_radius;
 		m_joyStickCenter.anchoredPosition = anchoredPosition;
 		if (EventOnDrag != null)
@@ -169,26 +169,26 @@ public class SimpleJoystick : MonoBehaviour, IBeginDragHandler, IEventSystemHand
 		m_joyStickCenter.anchoredPosition = Vector2.zero;
 	}
 
-	private Vector2 GetUIPosition(RectTransform _1, Vector2 _1)
+	private Vector2 GetUIPosition(RectTransform p1, Vector2 p2)
 	{
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(_1, _1, m_uiCamera, out var localPoint);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(p1, p2, m_uiCamera, out var localPoint);
 		return localPoint;
 	}
 
-	public void PassClickEvent(PointerEventData _1, ExecuteEvents.EventFunction<IPointerClickHandler> _1)
+	public void PassClickEvent(PointerEventData p1, ExecuteEvents.EventFunction<IPointerClickHandler> p2)
 	{
 		if (EventSystem.current == null)
 		{
 			return;
 		}
 		m_tempRaycastResults.Clear();
-		EventSystem.current.RaycastAll(_1, m_tempRaycastResults);
-		GameObject gameObject = _1.pointerCurrentRaycast.gameObject;
+		EventSystem.current.RaycastAll(p1, m_tempRaycastResults);
+		GameObject gameObject = p1.pointerCurrentRaycast.gameObject;
 		foreach (RaycastResult tempRaycastResult in m_tempRaycastResults)
 		{
 			if (gameObject != tempRaycastResult.gameObject && !tempRaycastResult.gameObject.transform.IsChildOf(base.gameObject.transform))
 			{
-				ExecuteEvents.ExecuteHierarchy(tempRaycastResult.gameObject, _1, _1);
+				ExecuteEvents.ExecuteHierarchy(tempRaycastResult.gameObject, p1, p2);
 				break;
 			}
 		}

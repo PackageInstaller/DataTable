@@ -499,7 +499,7 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -514,7 +514,7 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCliqueChallengeLevelInfo()
@@ -522,41 +522,41 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCliqueChallengeLevelInfo(ConfigDataCliqueChallengeLevelInfo _1)
+	public ConfigDataCliqueChallengeLevelInfo(ConfigDataCliqueChallengeLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CliqueType_ = _1.CliqueType_;
-		LevelType_ = _1.LevelType_;
-		Level_ = _1.Level_;
-		UILevel_ = _1.UILevel_;
-		UnlockCond_ = _1.UnlockCond_.Clone();
-		StartTimeStr_ = _1.StartTimeStr_;
-		EnergyCost_ = _1.EnergyCost_;
-		PlayerExp_ = _1.PlayerExp_;
-		CharExp_ = _1.CharExp_;
-		FirstPassDropId_ = _1.FirstPassDropId_;
-		SweepPlayerExp_ = _1.SweepPlayerExp_;
-		SweepEnergyCost_ = _1.SweepEnergyCost_;
-		SweepDropList_ = _1.SweepDropList_.Clone();
-		SweapRareDropRate_ = _1.SweapRareDropRate_;
-		SweapRareDropId_ = _1.SweapRareDropId_;
-		CollectDropList_ = _1.CollectDropList_.Clone();
-		CollectRareDropRate_ = _1.CollectRareDropRate_;
-		CollectRareDropId_ = _1.CollectRareDropId_;
-		LimitOpenDropId_ = _1.LimitOpenDropId_.Clone();
-		ActivityDropId_ = _1.ActivityDropId_.Clone();
-		EventId_ = _1.EventId_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		BattleAssistId_ = _1.BattleAssistId_;
-		IsBossLevel_ = _1.IsBossLevel_;
-		IsBigPathPoint_ = _1.IsBigPathPoint_;
-		DialogBeforBattleeId_ = _1.DialogBeforBattleeId_;
-		DialogAfterBattleId_ = _1.DialogAfterBattleId_;
-		BgResPath_ = _1.BgResPath_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CliqueType_ = p1.CliqueType_;
+		LevelType_ = p1.LevelType_;
+		Level_ = p1.Level_;
+		UILevel_ = p1.UILevel_;
+		UnlockCond_ = p1.UnlockCond_.Clone();
+		StartTimeStr_ = p1.StartTimeStr_;
+		EnergyCost_ = p1.EnergyCost_;
+		PlayerExp_ = p1.PlayerExp_;
+		CharExp_ = p1.CharExp_;
+		FirstPassDropId_ = p1.FirstPassDropId_;
+		SweepPlayerExp_ = p1.SweepPlayerExp_;
+		SweepEnergyCost_ = p1.SweepEnergyCost_;
+		SweepDropList_ = p1.SweepDropList_.Clone();
+		SweapRareDropRate_ = p1.SweapRareDropRate_;
+		SweapRareDropId_ = p1.SweapRareDropId_;
+		CollectDropList_ = p1.CollectDropList_.Clone();
+		CollectRareDropRate_ = p1.CollectRareDropRate_;
+		CollectRareDropId_ = p1.CollectRareDropId_;
+		LimitOpenDropId_ = p1.LimitOpenDropId_.Clone();
+		ActivityDropId_ = p1.ActivityDropId_.Clone();
+		EventId_ = p1.EventId_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		BattleAssistId_ = p1.BattleAssistId_;
+		IsBossLevel_ = p1.IsBossLevel_;
+		IsBigPathPoint_ = p1.IsBigPathPoint_;
+		DialogBeforBattleeId_ = p1.DialogBeforBattleeId_;
+		DialogAfterBattleId_ = p1.DialogAfterBattleId_;
+		BgResPath_ = p1.BgResPath_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -566,147 +566,147 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCliqueChallengeLevelInfo);
+		return Equals(p1 as ConfigDataCliqueChallengeLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCliqueChallengeLevelInfo _1)
+	public bool Equals(ConfigDataCliqueChallengeLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CliqueType != _1.CliqueType)
+		if (CliqueType != p1.CliqueType)
 		{
 			return false;
 		}
-		if (LevelType != _1.LevelType)
+		if (LevelType != p1.LevelType)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (UILevel != _1.UILevel)
+		if (UILevel != p1.UILevel)
 		{
 			return false;
 		}
-		if (!UnlockCond_.Equals(_1.UnlockCond_))
+		if (!UnlockCond_.Equals(p1.UnlockCond_))
 		{
 			return false;
 		}
-		if (StartTimeStr != _1.StartTimeStr)
+		if (StartTimeStr != p1.StartTimeStr)
 		{
 			return false;
 		}
-		if (EnergyCost != _1.EnergyCost)
+		if (EnergyCost != p1.EnergyCost)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (CharExp != _1.CharExp)
+		if (CharExp != p1.CharExp)
 		{
 			return false;
 		}
-		if (FirstPassDropId != _1.FirstPassDropId)
+		if (FirstPassDropId != p1.FirstPassDropId)
 		{
 			return false;
 		}
-		if (SweepPlayerExp != _1.SweepPlayerExp)
+		if (SweepPlayerExp != p1.SweepPlayerExp)
 		{
 			return false;
 		}
-		if (SweepEnergyCost != _1.SweepEnergyCost)
+		if (SweepEnergyCost != p1.SweepEnergyCost)
 		{
 			return false;
 		}
-		if (!SweepDropList_.Equals(_1.SweepDropList_))
+		if (!SweepDropList_.Equals(p1.SweepDropList_))
 		{
 			return false;
 		}
-		if (SweapRareDropRate != _1.SweapRareDropRate)
+		if (SweapRareDropRate != p1.SweapRareDropRate)
 		{
 			return false;
 		}
-		if (SweapRareDropId != _1.SweapRareDropId)
+		if (SweapRareDropId != p1.SweapRareDropId)
 		{
 			return false;
 		}
-		if (!CollectDropList_.Equals(_1.CollectDropList_))
+		if (!CollectDropList_.Equals(p1.CollectDropList_))
 		{
 			return false;
 		}
-		if (CollectRareDropRate != _1.CollectRareDropRate)
+		if (CollectRareDropRate != p1.CollectRareDropRate)
 		{
 			return false;
 		}
-		if (CollectRareDropId != _1.CollectRareDropId)
+		if (CollectRareDropId != p1.CollectRareDropId)
 		{
 			return false;
 		}
-		if (!LimitOpenDropId_.Equals(_1.LimitOpenDropId_))
+		if (!LimitOpenDropId_.Equals(p1.LimitOpenDropId_))
 		{
 			return false;
 		}
-		if (!ActivityDropId_.Equals(_1.ActivityDropId_))
+		if (!ActivityDropId_.Equals(p1.ActivityDropId_))
 		{
 			return false;
 		}
-		if (EventId != _1.EventId)
+		if (EventId != p1.EventId)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (BattleAssistId != _1.BattleAssistId)
+		if (BattleAssistId != p1.BattleAssistId)
 		{
 			return false;
 		}
-		if (IsBossLevel != _1.IsBossLevel)
+		if (IsBossLevel != p1.IsBossLevel)
 		{
 			return false;
 		}
-		if (IsBigPathPoint != _1.IsBigPathPoint)
+		if (IsBigPathPoint != p1.IsBigPathPoint)
 		{
 			return false;
 		}
-		if (DialogBeforBattleeId != _1.DialogBeforBattleeId)
+		if (DialogBeforBattleeId != p1.DialogBeforBattleeId)
 		{
 			return false;
 		}
-		if (DialogAfterBattleId != _1.DialogAfterBattleId)
+		if (DialogAfterBattleId != p1.DialogAfterBattleId)
 		{
 			return false;
 		}
-		if (BgResPath != _1.BgResPath)
+		if (BgResPath != p1.BgResPath)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -836,146 +836,146 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CliqueType != CliqueChallengeCliqueType.CliqueChallengeCliqueType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)CliqueType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)CliqueType);
 		}
 		if (LevelType != CliqueChallengeLevelType.CliqueChallengeLevelType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)LevelType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)LevelType);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Level);
 		}
 		if (UILevel != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(UILevel);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(UILevel);
 		}
-		UnlockCond_.WriteTo(_1, _repeated_UnlockCond_codec);
+		UnlockCond_.WriteTo(p1, _repeated_UnlockCond_codec);
 		if (StartTimeStr.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(StartTimeStr);
+			p1.WriteRawTag(66);
+			p1.WriteString(StartTimeStr);
 		}
 		if (EnergyCost != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(EnergyCost);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(EnergyCost);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(PlayerExp);
 		}
 		if (CharExp != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(CharExp);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(CharExp);
 		}
 		if (FirstPassDropId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(FirstPassDropId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(FirstPassDropId);
 		}
 		if (SweepPlayerExp != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(SweepPlayerExp);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(SweepPlayerExp);
 		}
 		if (SweepEnergyCost != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(SweepEnergyCost);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(SweepEnergyCost);
 		}
-		SweepDropList_.WriteTo(_1, _repeated_SweepDropList_codec);
+		SweepDropList_.WriteTo(p1, _repeated_SweepDropList_codec);
 		if (SweapRareDropRate != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(SweapRareDropRate);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(SweapRareDropRate);
 		}
 		if (SweapRareDropId != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(SweapRareDropId);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(SweapRareDropId);
 		}
-		CollectDropList_.WriteTo(_1, _repeated_CollectDropList_codec);
+		CollectDropList_.WriteTo(p1, _repeated_CollectDropList_codec);
 		if (CollectRareDropRate != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(CollectRareDropRate);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(CollectRareDropRate);
 		}
 		if (CollectRareDropId != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(CollectRareDropId);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(CollectRareDropId);
 		}
-		LimitOpenDropId_.WriteTo(_1, _repeated_LimitOpenDropId_codec);
-		ActivityDropId_.WriteTo(_1, _repeated_ActivityDropId_codec);
+		LimitOpenDropId_.WriteTo(p1, _repeated_LimitOpenDropId_codec);
+		ActivityDropId_.WriteTo(p1, _repeated_ActivityDropId_codec);
 		if (EventId != 0)
 		{
-			_1.WriteRawTag(184, 1);
-			_1.WriteInt32(EventId);
+			p1.WriteRawTag(184, 1);
+			p1.WriteInt32(EventId);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(192, 1);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(192, 1);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (BattleAssistId != 0)
 		{
-			_1.WriteRawTag(200, 1);
-			_1.WriteInt32(BattleAssistId);
+			p1.WriteRawTag(200, 1);
+			p1.WriteInt32(BattleAssistId);
 		}
 		if (IsBossLevel)
 		{
-			_1.WriteRawTag(208, 1);
-			_1.WriteBool(IsBossLevel);
+			p1.WriteRawTag(208, 1);
+			p1.WriteBool(IsBossLevel);
 		}
 		if (IsBigPathPoint)
 		{
-			_1.WriteRawTag(216, 1);
-			_1.WriteBool(IsBigPathPoint);
+			p1.WriteRawTag(216, 1);
+			p1.WriteBool(IsBigPathPoint);
 		}
 		if (DialogBeforBattleeId != 0)
 		{
-			_1.WriteRawTag(224, 1);
-			_1.WriteInt32(DialogBeforBattleeId);
+			p1.WriteRawTag(224, 1);
+			p1.WriteInt32(DialogBeforBattleeId);
 		}
 		if (DialogAfterBattleId != 0)
 		{
-			_1.WriteRawTag(232, 1);
-			_1.WriteInt32(DialogAfterBattleId);
+			p1.WriteRawTag(232, 1);
+			p1.WriteInt32(DialogAfterBattleId);
 		}
 		if (BgResPath.Length != 0)
 		{
-			_1.WriteRawTag(242, 1);
-			_1.WriteString(BgResPath);
+			p1.WriteRawTag(242, 1);
+			p1.WriteString(BgResPath);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(250, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(250, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 2);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(130, 2);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -1100,36 +1100,36 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCliqueChallengeLevelInfo _1)
+	public void MergeFrom(ConfigDataCliqueChallengeLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CliqueType != CliqueChallengeCliqueType.CliqueChallengeCliqueType_Unknow)
+		if (p1.CliqueType != CliqueChallengeCliqueType.CliqueChallengeCliqueType_Unknow)
 		{
-			CliqueType = _1.CliqueType;
+			CliqueType = p1.CliqueType;
 		}
-		if (_1.LevelType != CliqueChallengeLevelType.CliqueChallengeLevelType_Unknow)
+		if (p1.LevelType != CliqueChallengeLevelType.CliqueChallengeLevelType_Unknow)
 		{
-			LevelType = _1.LevelType;
+			LevelType = p1.LevelType;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.UILevel != 0)
+		if (p1.UILevel != 0)
 		{
-			UILevel = _1.UILevel;
+			UILevel = p1.UILevel;
 		}
 		if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockCond_ = CommonFields.TempConditionInfos;
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 			if (UnlockCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1141,40 +1141,40 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 		}
 		else
 		{
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 		}
-		if (_1.StartTimeStr.Length != 0)
+		if (p1.StartTimeStr.Length != 0)
 		{
-			StartTimeStr = _1.StartTimeStr;
+			StartTimeStr = p1.StartTimeStr;
 		}
-		if (_1.EnergyCost != 0)
+		if (p1.EnergyCost != 0)
 		{
-			EnergyCost = _1.EnergyCost;
+			EnergyCost = p1.EnergyCost;
 		}
-		if (_1.PlayerExp != 0)
+		if (p1.PlayerExp != 0)
 		{
-			PlayerExp = _1.PlayerExp;
+			PlayerExp = p1.PlayerExp;
 		}
-		if (_1.CharExp != 0)
+		if (p1.CharExp != 0)
 		{
-			CharExp = _1.CharExp;
+			CharExp = p1.CharExp;
 		}
-		if (_1.FirstPassDropId != 0)
+		if (p1.FirstPassDropId != 0)
 		{
-			FirstPassDropId = _1.FirstPassDropId;
+			FirstPassDropId = p1.FirstPassDropId;
 		}
-		if (_1.SweepPlayerExp != 0)
+		if (p1.SweepPlayerExp != 0)
 		{
-			SweepPlayerExp = _1.SweepPlayerExp;
+			SweepPlayerExp = p1.SweepPlayerExp;
 		}
-		if (_1.SweepEnergyCost != 0)
+		if (p1.SweepEnergyCost != 0)
 		{
-			SweepEnergyCost = _1.SweepEnergyCost;
+			SweepEnergyCost = p1.SweepEnergyCost;
 		}
 		if (SweepDropList_ == CommonFields.DefaultInts)
 		{
 			SweepDropList_ = CommonFields.TempInts;
-			SweepDropList_.Add(_1.SweepDropList_);
+			SweepDropList_.Add(p1.SweepDropList_);
 			if (SweepDropList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1186,20 +1186,20 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 		}
 		else
 		{
-			SweepDropList_.Add(_1.SweepDropList_);
+			SweepDropList_.Add(p1.SweepDropList_);
 		}
-		if (_1.SweapRareDropRate != 0)
+		if (p1.SweapRareDropRate != 0)
 		{
-			SweapRareDropRate = _1.SweapRareDropRate;
+			SweapRareDropRate = p1.SweapRareDropRate;
 		}
-		if (_1.SweapRareDropId != 0)
+		if (p1.SweapRareDropId != 0)
 		{
-			SweapRareDropId = _1.SweapRareDropId;
+			SweapRareDropId = p1.SweapRareDropId;
 		}
 		if (CollectDropList_ == CommonFields.DefaultInts)
 		{
 			CollectDropList_ = CommonFields.TempInts;
-			CollectDropList_.Add(_1.CollectDropList_);
+			CollectDropList_.Add(p1.CollectDropList_);
 			if (CollectDropList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1211,20 +1211,20 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 		}
 		else
 		{
-			CollectDropList_.Add(_1.CollectDropList_);
+			CollectDropList_.Add(p1.CollectDropList_);
 		}
-		if (_1.CollectRareDropRate != 0)
+		if (p1.CollectRareDropRate != 0)
 		{
-			CollectRareDropRate = _1.CollectRareDropRate;
+			CollectRareDropRate = p1.CollectRareDropRate;
 		}
-		if (_1.CollectRareDropId != 0)
+		if (p1.CollectRareDropId != 0)
 		{
-			CollectRareDropId = _1.CollectRareDropId;
+			CollectRareDropId = p1.CollectRareDropId;
 		}
 		if (LimitOpenDropId_ == CommonFields.DefaultInts)
 		{
 			LimitOpenDropId_ = CommonFields.TempInts;
-			LimitOpenDropId_.Add(_1.LimitOpenDropId_);
+			LimitOpenDropId_.Add(p1.LimitOpenDropId_);
 			if (LimitOpenDropId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1236,12 +1236,12 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 		}
 		else
 		{
-			LimitOpenDropId_.Add(_1.LimitOpenDropId_);
+			LimitOpenDropId_.Add(p1.LimitOpenDropId_);
 		}
 		if (ActivityDropId_ == CommonFields.DefaultInts)
 		{
 			ActivityDropId_ = CommonFields.TempInts;
-			ActivityDropId_.Add(_1.ActivityDropId_);
+			ActivityDropId_.Add(p1.ActivityDropId_);
 			if (ActivityDropId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1253,82 +1253,82 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 		}
 		else
 		{
-			ActivityDropId_.Add(_1.ActivityDropId_);
+			ActivityDropId_.Add(p1.ActivityDropId_);
 		}
-		if (_1.EventId != 0)
+		if (p1.EventId != 0)
 		{
-			EventId = _1.EventId;
+			EventId = p1.EventId;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.BattleAssistId != 0)
+		if (p1.BattleAssistId != 0)
 		{
-			BattleAssistId = _1.BattleAssistId;
+			BattleAssistId = p1.BattleAssistId;
 		}
-		if (_1.IsBossLevel)
+		if (p1.IsBossLevel)
 		{
-			IsBossLevel = _1.IsBossLevel;
+			IsBossLevel = p1.IsBossLevel;
 		}
-		if (_1.IsBigPathPoint)
+		if (p1.IsBigPathPoint)
 		{
-			IsBigPathPoint = _1.IsBigPathPoint;
+			IsBigPathPoint = p1.IsBigPathPoint;
 		}
-		if (_1.DialogBeforBattleeId != 0)
+		if (p1.DialogBeforBattleeId != 0)
 		{
-			DialogBeforBattleeId = _1.DialogBeforBattleeId;
+			DialogBeforBattleeId = p1.DialogBeforBattleeId;
 		}
-		if (_1.DialogAfterBattleId != 0)
+		if (p1.DialogAfterBattleId != 0)
 		{
-			DialogAfterBattleId = _1.DialogAfterBattleId;
+			DialogAfterBattleId = p1.DialogAfterBattleId;
 		}
-		if (_1.BgResPath.Length != 0)
+		if (p1.BgResPath.Length != 0)
 		{
-			BgResPath = _1.BgResPath;
+			BgResPath = p1.BgResPath;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CliqueType_ = (CliqueChallengeCliqueType)_1.ReadEnum();
+				CliqueType_ = (CliqueChallengeCliqueType)p1.ReadEnum();
 				break;
 			case 32u:
-				LevelType_ = (CliqueChallengeLevelType)_1.ReadEnum();
+				LevelType_ = (CliqueChallengeLevelType)p1.ReadEnum();
 				break;
 			case 40u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 48u:
-				UILevel = _1.ReadInt32();
+				UILevel = p1.ReadInt32();
 				break;
 			case 58u:
 				if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockCond_ = CommonFields.TempConditionInfos;
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 					if (UnlockCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1340,36 +1340,36 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 				}
 				else
 				{
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 				}
 				break;
 			case 66u:
-				StartTimeStr = string.Intern(_1.ReadString());
+				StartTimeStr = string.Intern(p1.ReadString());
 				break;
 			case 72u:
-				EnergyCost = _1.ReadInt32();
+				EnergyCost = p1.ReadInt32();
 				break;
 			case 80u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 88u:
-				CharExp = _1.ReadInt32();
+				CharExp = p1.ReadInt32();
 				break;
 			case 96u:
-				FirstPassDropId = _1.ReadInt32();
+				FirstPassDropId = p1.ReadInt32();
 				break;
 			case 104u:
-				SweepPlayerExp = _1.ReadInt32();
+				SweepPlayerExp = p1.ReadInt32();
 				break;
 			case 112u:
-				SweepEnergyCost = _1.ReadInt32();
+				SweepEnergyCost = p1.ReadInt32();
 				break;
 			case 120u:
 			case 122u:
 				if (SweepDropList_ == CommonFields.DefaultInts)
 				{
 					SweepDropList_ = CommonFields.TempInts;
-					SweepDropList_.AddEntriesFrom(_1, _repeated_SweepDropList_codec);
+					SweepDropList_.AddEntriesFrom(p1, _repeated_SweepDropList_codec);
 					if (SweepDropList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1381,21 +1381,21 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 				}
 				else
 				{
-					SweepDropList_.AddEntriesFrom(_1, _repeated_SweepDropList_codec);
+					SweepDropList_.AddEntriesFrom(p1, _repeated_SweepDropList_codec);
 				}
 				break;
 			case 128u:
-				SweapRareDropRate = _1.ReadInt32();
+				SweapRareDropRate = p1.ReadInt32();
 				break;
 			case 136u:
-				SweapRareDropId = _1.ReadInt32();
+				SweapRareDropId = p1.ReadInt32();
 				break;
 			case 144u:
 			case 146u:
 				if (CollectDropList_ == CommonFields.DefaultInts)
 				{
 					CollectDropList_ = CommonFields.TempInts;
-					CollectDropList_.AddEntriesFrom(_1, _repeated_CollectDropList_codec);
+					CollectDropList_.AddEntriesFrom(p1, _repeated_CollectDropList_codec);
 					if (CollectDropList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1407,21 +1407,21 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 				}
 				else
 				{
-					CollectDropList_.AddEntriesFrom(_1, _repeated_CollectDropList_codec);
+					CollectDropList_.AddEntriesFrom(p1, _repeated_CollectDropList_codec);
 				}
 				break;
 			case 152u:
-				CollectRareDropRate = _1.ReadInt32();
+				CollectRareDropRate = p1.ReadInt32();
 				break;
 			case 160u:
-				CollectRareDropId = _1.ReadInt32();
+				CollectRareDropId = p1.ReadInt32();
 				break;
 			case 168u:
 			case 170u:
 				if (LimitOpenDropId_ == CommonFields.DefaultInts)
 				{
 					LimitOpenDropId_ = CommonFields.TempInts;
-					LimitOpenDropId_.AddEntriesFrom(_1, _repeated_LimitOpenDropId_codec);
+					LimitOpenDropId_.AddEntriesFrom(p1, _repeated_LimitOpenDropId_codec);
 					if (LimitOpenDropId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1433,7 +1433,7 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 				}
 				else
 				{
-					LimitOpenDropId_.AddEntriesFrom(_1, _repeated_LimitOpenDropId_codec);
+					LimitOpenDropId_.AddEntriesFrom(p1, _repeated_LimitOpenDropId_codec);
 				}
 				break;
 			case 176u:
@@ -1441,7 +1441,7 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 				if (ActivityDropId_ == CommonFields.DefaultInts)
 				{
 					ActivityDropId_ = CommonFields.TempInts;
-					ActivityDropId_.AddEntriesFrom(_1, _repeated_ActivityDropId_codec);
+					ActivityDropId_.AddEntriesFrom(p1, _repeated_ActivityDropId_codec);
 					if (ActivityDropId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1453,38 +1453,38 @@ public sealed class ConfigDataCliqueChallengeLevelInfo : IMessage<ConfigDataCliq
 				}
 				else
 				{
-					ActivityDropId_.AddEntriesFrom(_1, _repeated_ActivityDropId_codec);
+					ActivityDropId_.AddEntriesFrom(p1, _repeated_ActivityDropId_codec);
 				}
 				break;
 			case 184u:
-				EventId = _1.ReadInt32();
+				EventId = p1.ReadInt32();
 				break;
 			case 192u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 200u:
-				BattleAssistId = _1.ReadInt32();
+				BattleAssistId = p1.ReadInt32();
 				break;
 			case 208u:
-				IsBossLevel = _1.ReadBool();
+				IsBossLevel = p1.ReadBool();
 				break;
 			case 216u:
-				IsBigPathPoint = _1.ReadBool();
+				IsBigPathPoint = p1.ReadBool();
 				break;
 			case 224u:
-				DialogBeforBattleeId = _1.ReadInt32();
+				DialogBeforBattleeId = p1.ReadInt32();
 				break;
 			case 232u:
-				DialogAfterBattleId = _1.ReadInt32();
+				DialogAfterBattleId = p1.ReadInt32();
 				break;
 			case 242u:
-				BgResPath = string.Intern(_1.ReadString());
+				BgResPath = string.Intern(p1.ReadString());
 				break;
 			case 250u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 258u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

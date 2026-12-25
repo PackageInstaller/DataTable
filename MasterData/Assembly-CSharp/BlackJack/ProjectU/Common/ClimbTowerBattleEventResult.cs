@@ -6,27 +6,27 @@ namespace BlackJack.ProjectU.Common;
 public class ClimbTowerBattleEventResult
 {
 	[CompilerGenerated]
-	private bool _0024lDA;
+	private bool _0024deA;
 
 	public List<BagItem> CompletedRewards = new List<BagItem>();
 
 	[CompilerGenerated]
-	private BattleRecord _0024LDA;
+	private BattleRecord _0024DeA;
 
 	[CompilerGenerated]
-	private BattleResultStatInfo _0024mDA;
+	private BattleResultStatInfo _0024eeA;
 
 	public bool IsWin
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024lDA;
+			return _0024deA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lDA = value;
+			_0024deA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class ClimbTowerBattleEventResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024LDA;
+			return _0024DeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LDA = value;
+			_0024DeA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class ClimbTowerBattleEventResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024mDA;
+			return _0024eeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mDA = value;
+			_0024eeA = value;
 		}
 	}
 }

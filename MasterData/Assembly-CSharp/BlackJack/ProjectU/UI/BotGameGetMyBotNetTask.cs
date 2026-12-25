@@ -25,10 +25,10 @@ public class BotGameGetMyBotNetTask : NetWorkTaskBase<BotGameGetMyBotNetTask>
 		m_playerContext.EventOnBotGameGetMyBotInfoAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, BotGameBottedInfo _1)
+	private void OnNetAck(int p1, BotGameBottedInfo p2)
 	{
-		Result = _1;
-		BottedInfo = _1;
+		Result = p1;
+		BottedInfo = p2;
 		OnTransactionComplete();
 	}
 }

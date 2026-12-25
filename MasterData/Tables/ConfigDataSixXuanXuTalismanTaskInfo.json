@@ -92,5 +92,58 @@
       30000
     ],
     "ProgressScope": "TalismanTaskProgressScope_BattleTurn"
+  },
+  {
+    "ID": 750005,
+    "TaskType": "TalismanTaskType_DamageFlagCount",
+    "Params": [
+      384,
+      0,
+      3,
+      0
+    ],
+    "ProgressScope": "TalismanTaskProgressScope_Battle"
+  },
+  {
+    "ID": 750012,
+    "TaskType": "TalismanTaskType_CastSkillGroupCount",
+    "Params": [
+      721,
+      0,
+      3,
+      3
+    ],
+    "ProgressScope": "TalismanTaskProgressScope_Battle"
+  },
+  {
+    "ID": 750025,
+    "TaskType": "TalismanTaskType_CastSkillGroupCount",
+    "Params": [
+      722,
+      0,
+      3,
+      2
+    ],
+    "ProgressScope": "TalismanTaskProgressScope_Battle"
+  },
+  {
+    "ID": 750032,
+    "TaskType": "TalismanTaskType_CastSkillGroupCount",
+    "Params": [
+      720,
+      0,
+      3,
+      1
+    ],
+    "ProgressScope": "TalismanTaskProgressScope_Battle"
+  },
+  {
+    "ID": 750042,
+    "TaskType": "TalismanTaskType_LingMaiGuanZhuCompare",
+    "Params": [
+      0,
+      50000
+    ],
+    "ProgressScope": "TalismanTaskProgressScope_Battle"
   }
 ]

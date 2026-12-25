@@ -40,17 +40,17 @@ public class GuildBattleDefendSettingManageUIController : GuildBattleDefendSetti
 		m_exchangeItemCtrl2 = UnityEngine.Object.Instantiate(m_itemObj, m_exChangeContent.transform).GetComponent<GuildBattleDefendSettingItemUIController>();
 		m_exchangeItemCtrl1.Init();
 		m_exchangeItemCtrl2.Init();
-		m_exChangeContent.SetActiveSafely(_1: false);
+		m_exChangeContent.SetActiveSafely(p2: false);
 	}
 
-	public override UIProcess GetShowOrCloseUIProcess(bool _1)
+	public override UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_centerScrollView, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_centerScrollView, p1 ? "Show" : "Close"));
 	}
 
-	public void ExchangeItem(int _1)
+	public void ExchangeItem(int p1)
 	{
-		if (_1 >= m_formationInfoList.Count - 1)
+		if (p1 >= m_formationInfoList.Count - 1)
 		{
 			return;
 		}
@@ -63,11 +63,11 @@ public class GuildBattleDefendSettingManageUIController : GuildBattleDefendSetti
 		GuildBattleDefendSettingItemUIController[] array = componentsInChildren;
 		foreach (GuildBattleDefendSettingItemUIController guildBattleDefendSettingItemUIController3 in array)
 		{
-			if (guildBattleDefendSettingItemUIController3.Index == _1)
+			if (guildBattleDefendSettingItemUIController3.Index == p1)
 			{
 				guildBattleDefendSettingItemUIController = guildBattleDefendSettingItemUIController3;
 			}
-			else if (guildBattleDefendSettingItemUIController3.Index == _1 + 1)
+			else if (guildBattleDefendSettingItemUIController3.Index == p1 + 1)
 			{
 				guildBattleDefendSettingItemUIController2 = guildBattleDefendSettingItemUIController3;
 			}
@@ -76,8 +76,8 @@ public class GuildBattleDefendSettingManageUIController : GuildBattleDefendSetti
 		{
 			return;
 		}
-		m_exchangeItemCtrl1.m_scrollItemCtrl.ItemIndex = _1 + 1;
-		m_exchangeItemCtrl2.m_scrollItemCtrl.ItemIndex = _1;
+		m_exchangeItemCtrl1.m_scrollItemCtrl.ItemIndex = p1 + 1;
+		m_exchangeItemCtrl2.m_scrollItemCtrl.ItemIndex = p1;
 		OnRewardItemFill(m_exchangeItemCtrl1);
 		OnRewardItemFill(m_exchangeItemCtrl2);
 		float spacing = content.GetComponent<VerticalLayoutGroup>().spacing;
@@ -95,12 +95,12 @@ public class GuildBattleDefendSettingManageUIController : GuildBattleDefendSetti
 		RectTransform component2 = m_exchangeItemCtrl2.gameObject.GetComponent<RectTransform>();
 		component.anchoredPosition = vector;
 		component2.anchoredPosition = vector2;
-		m_exChangeContent.SetActiveSafely(_1: true);
+		m_exChangeContent.SetActiveSafely(p2: true);
 		guildBattleDefendSettingItemUIController.HideItem();
 		guildBattleDefendSettingItemUIController2.HideItem();
 		m_exchangeCtrl.ExchangeItem(component, component2, spacing, () =>
 		{
-			m_exChangeContent.SetActiveSafely(_1: false);
+			m_exChangeContent.SetActiveSafely(p2: false);
 			if (EventOnExchangeAniEndClick != null)
 			{
 				EventOnExchangeAniEndClick();
@@ -108,11 +108,11 @@ public class GuildBattleDefendSettingManageUIController : GuildBattleDefendSetti
 		});
 	}
 
-	protected override void OnPoolObjectCreated(string _1, GameObject _1)
+	protected override void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("GuildBattleDefendSettingItem" != _1))
+		if (!("GuildBattleDefendSettingItem" != p1))
 		{
-			GuildBattleDefendSettingItemUIController component = _1.GetComponent<GuildBattleDefendSettingItemUIController>();
+			GuildBattleDefendSettingItemUIController component = p2.GetComponent<GuildBattleDefendSettingItemUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnRewardItemFill);
 			component.EventOnSwapButtonClick += OnSwapButtonClick;
@@ -121,12 +121,12 @@ public class GuildBattleDefendSettingManageUIController : GuildBattleDefendSetti
 		}
 	}
 
-	private new void OnRewardItemFill(UIControllerBase _1)
+	private new void OnRewardItemFill(UIControllerBase p1)
 	{
-		GuildBattleDefendSettingItemUIController guildBattleDefendSettingItemUIController = _1 as GuildBattleDefendSettingItemUIController;
+		GuildBattleDefendSettingItemUIController guildBattleDefendSettingItemUIController = p1 as GuildBattleDefendSettingItemUIController;
 		if (!(guildBattleDefendSettingItemUIController == null) && m_formationInfoList.Count > guildBattleDefendSettingItemUIController.Index)
 		{
-			guildBattleDefendSettingItemUIController.UpdateItem(m_formationInfoList.get_Item(guildBattleDefendSettingItemUIController.Index), GuildBattleUtil.CanEditDefFormation(), m_selectIndex == guildBattleDefendSettingItemUIController.Index, true, true);
+			guildBattleDefendSettingItemUIController.UpdateItem(m_formationInfoList.get_Item(guildBattleDefendSettingItemUIController.Index), GuildBattleUtil.CanEditDefFormation(), m_selectIndex == guildBattleDefendSettingItemUIController.Index, p4: true);
 		}
 	}
 
@@ -144,19 +144,19 @@ public class GuildBattleDefendSettingManageUIController : GuildBattleDefendSetti
 		return 0;
 	}
 
-	private void OnSwapButtonClick(bool _1, int _1)
+	private void OnSwapButtonClick(bool p1, int p2)
 	{
 		if (EventOnSwapButtonClick != null)
 		{
-			EventOnSwapButtonClick(_1, _1);
+			EventOnSwapButtonClick(p1, p2);
 		}
 	}
 
-	private void OnCancelButtonClick(int _1)
+	private void OnCancelButtonClick(int p1)
 	{
 		if (EventOnCancelButtonClick != null)
 		{
-			EventOnCancelButtonClick(_1);
+			EventOnCancelButtonClick(p1);
 		}
 	}
 }

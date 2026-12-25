@@ -6,9 +6,9 @@ public class SBSectShiTuRelationReadyReqNetTask : PeakArenaNetTaskBase<SBSectShi
 {
 	public Dictionary<int, int> slot2CharIdDic { get; private set; }
 
-	public SBSectShiTuRelationReadyReqNetTask(Dictionary<int, int> _1)
+	public SBSectShiTuRelationReadyReqNetTask(Dictionary<int, int> p1)
 	{
-		slot2CharIdDic = _1;
+		slot2CharIdDic = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -28,9 +28,9 @@ public class SBSectShiTuRelationReadyReqNetTask : PeakArenaNetTaskBase<SBSectShi
 		m_playerContext.EventOnSBSectShiTuRelationReadyAck -= OnReqSBSectShiTuRelationReadyAck;
 	}
 
-	private void OnReqSBSectShiTuRelationReadyAck(int _1)
+	private void OnReqSBSectShiTuRelationReadyAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

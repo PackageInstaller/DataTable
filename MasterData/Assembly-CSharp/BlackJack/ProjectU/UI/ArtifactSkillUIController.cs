@@ -52,58 +52,58 @@ public sealed class ArtifactSkillUIController : UIControllerBase
 	[AutoBind("./Detail/CloseButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_closeButton;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1, ConfigDataDivineWeaponEnhanceUnitInfo _1)
+	public void UpdateView(int p1, ConfigDataDivineWeaponEnhanceUnitInfo p2)
 	{
 		m_slotSum = -1;
-		UpdateBasic(_1, _1);
-		ShowList(_1, _1);
+		UpdateBasic(p1, p2);
+		ShowList(p1, p2);
 		UpdateProp();
 	}
 
-	public void UpdateOtherView(int _1, ConfigDataDivineWeaponEnhanceUnitInfo _1, CharSimpleInfo _1)
+	public void UpdateOtherView(int p1, ConfigDataDivineWeaponEnhanceUnitInfo p2, CharSimpleInfo p3)
 	{
 		m_slotSum = -1;
-		UpdateOtherBasic(_1, _1, _1);
-		UpdateOtherList(_1, _1, _1);
+		UpdateOtherBasic(p1, p2, p3);
+		UpdateOtherList(p1, p2, p3);
 		UpdateProp();
 	}
 
-	public void UpdateOtherView(int _1, ConfigDataDivineWeaponEnhanceUnitInfo _1, CharDivineWeaponSimpleInfo _1, CharInstanceStarCrystalInfo _1)
+	public void UpdateOtherView(int p1, ConfigDataDivineWeaponEnhanceUnitInfo p2, CharDivineWeaponSimpleInfo p3, CharInstanceStarCrystalInfo p4)
 	{
 		m_slotSum = -1;
-		UpdateOtherBasic(_1, _1, _1, _1);
-		UpdateOtherList(_1, _1, _1);
+		UpdateOtherBasic(p1, p2, p3, p4);
+		UpdateOtherList(p1, p2, p3);
 		UpdateProp();
 	}
 
-	public void UpdateFakeActorView(int _1, ConfigDataDivineWeaponEnhanceUnitInfo _1)
+	public void UpdateFakeActorView(int p1, ConfigDataDivineWeaponEnhanceUnitInfo p2)
 	{
 		m_slotSum = -1;
-		if (_1 != null)
+		if (p2 != null)
 		{
-			int num = ((!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor) || staticActor._0024coC() <= 0) ? 1 : staticActor._0024coC());
-			ConfigDataDivineWeaponEnhanceUnitLevelInfo configDataDivineWeaponEnhanceUnitLevelInfo = ((_1.UnitLevelInfos.Count >= num) ? _1.UnitLevelInfos.get_Item(num - 1) : null);
-			m_nameText.text = ((configDataDivineWeaponEnhanceUnitLevelInfo != null) ? ConfigDataUtils._0024MGb(configDataDivineWeaponEnhanceUnitLevelInfo.NameStrKey) : ConfigDataUtils._0024MGb(_1.NameStrKey));
-			ShowList(_1, _1);
+			int num = ((!(GameStaticVar.gamePlayer._0024snD(p1) is StaticActor staticActor) || staticActor._0024ApC() <= 0) ? 1 : staticActor._0024ApC());
+			ConfigDataDivineWeaponEnhanceUnitLevelInfo configDataDivineWeaponEnhanceUnitLevelInfo = ((p2.UnitLevelInfos.Count >= num) ? p2.UnitLevelInfos.get_Item(num - 1) : null);
+			m_nameText.text = ((configDataDivineWeaponEnhanceUnitLevelInfo != null) ? ConfigDataUtils._0024Shb(configDataDivineWeaponEnhanceUnitLevelInfo.NameStrKey) : ConfigDataUtils._0024Shb(p2.NameStrKey));
+			ShowList(p1, p2);
 			if (m_curSkillCtrl != null)
 			{
-				m_descItem1Text.text = ConfigDataUtils._0024MGb(m_curSkillCtrl.ConfUnitLevelInfo.UnlockDescStrKey);
+				m_descItem1Text.text = ConfigDataUtils._0024Shb(m_curSkillCtrl.ConfUnitLevelInfo.UnlockDescStrKey);
 			}
 			UpdateProp();
 		}
 	}
 
-	public void UpdateOtherView(StaticActor _1, ConfigDataDivineWeaponEnhanceUnitInfo _1)
+	public void UpdateOtherView(StaticActor p1, ConfigDataDivineWeaponEnhanceUnitInfo p2)
 	{
 		m_slotSum = -1;
-		UpdateOtherBasic(_1._0024MIC(), _1, _1._0024LoB(), _1._0024moB());
-		UpdateOtherList(_1._0024MIC(), _1, _1._0024LoB());
+		UpdateOtherBasic(p1._0024IJC(), p2, p1._0024uOB(), p1._0024UOB());
+		UpdateOtherList(p1._0024IJC(), p2, p1._0024uOB());
 		UpdateProp();
 	}
 
@@ -111,13 +111,13 @@ public sealed class ArtifactSkillUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_poolItems.Setup(m_slotBig.gameObject, m_itemGroup);
-		m_slotBig.SetActiveSafely(_1: false);
+		m_slotBig.SetActiveSafely(p2: false);
 	}
 
-	public int GetStarCrystalSlotLevelSum(Dictionary<int, int> _1)
+	public int GetStarCrystalSlotLevelSum(Dictionary<int, int> p1)
 	{
 		int num = 0;
-		foreach (KeyValuePair<int, int> item in _1)
+		foreach (KeyValuePair<int, int> item in p1)
 		{
 			ConfigDataStarCrystalInfo configDataStarCrystalInfo = ConfigDataLoader.Instance.GetConfigDataStarCrystalInfo(item.Value);
 			if (configDataStarCrystalInfo != null)
@@ -128,46 +128,46 @@ public sealed class ArtifactSkillUIController : UIControllerBase
 		return num;
 	}
 
-	private void UpdateBasic(int _1, ConfigDataDivineWeaponEnhanceUnitInfo _1)
+	private void UpdateBasic(int p1, ConfigDataDivineWeaponEnhanceUnitInfo p2)
 	{
-		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024snD(p1) is StaticActor staticActor))
 		{
 			Debug.LogError("in ShowItem, staticActor is null!");
 			return;
 		}
-		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = staticActor._0024Tld(_1.ID);
-		int num = ((staticActor._0024coC() <= 0) ? 1 : staticActor._0024coC());
-		string text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = staticActor._0024Vmd(p2.ID);
+		int num = ((staticActor._0024ApC() <= 0) ? 1 : staticActor._0024ApC());
+		string text = ConfigDataUtils._0024Shb(p2.NameStrKey);
 		if (num > 0)
 		{
-			text = ConfigDataUtils._0024MGb(characterDivineWeaponEnhanceUnitInfo.GetLevelConf(num).NameStrKey);
+			text = ConfigDataUtils._0024Shb(characterDivineWeaponEnhanceUnitInfo.GetLevelConf(num).NameStrKey);
 		}
 		m_nameText.text = text;
-		m_slotSum = staticActor._0024EOC();
+		m_slotSum = staticActor._0024dPC();
 	}
 
-	private void UpdateOtherBasic(int _1, ConfigDataDivineWeaponEnhanceUnitInfo _1, CharSimpleInfo _1)
+	private void UpdateOtherBasic(int p1, ConfigDataDivineWeaponEnhanceUnitInfo p2, CharSimpleInfo p3)
 	{
-		if (_1 != null)
+		if (p3 != null)
 		{
-			UpdateOtherBasic(_1, _1, _1.DivineWeaponSimpleInfo, _1.CharInstanceStarCrystalInfo);
+			UpdateOtherBasic(p1, p2, p3.DivineWeaponSimpleInfo, p3.CharInstanceStarCrystalInfo);
 		}
 	}
 
-	private void UpdateOtherBasic(int _1, ConfigDataDivineWeaponEnhanceUnitInfo _1, CharDivineWeaponSimpleInfo _1, CharInstanceStarCrystalInfo _1)
+	private void UpdateOtherBasic(int p1, ConfigDataDivineWeaponEnhanceUnitInfo p2, CharDivineWeaponSimpleInfo p3, CharInstanceStarCrystalInfo p4)
 	{
-		int num = ((_1.SkillUnitLevel <= 0) ? 1 : _1.SkillUnitLevel);
-		string text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		int num = ((p3.SkillUnitLevel <= 0) ? 1 : p3.SkillUnitLevel);
+		string text = ConfigDataUtils._0024Shb(p2.NameStrKey);
 		if (num > 0)
 		{
-			text = ConfigDataUtils._0024MGb(_1.UnitLevelInfos.get_Item(num - 1).NameStrKey);
+			text = ConfigDataUtils._0024Shb(p2.UnitLevelInfos.get_Item(num - 1).NameStrKey);
 		}
 		m_nameText.text = text;
 		if (m_curSkillCtrl != null)
 		{
-			m_descItem1Text.text = ConfigDataUtils._0024MGb(m_curSkillCtrl.ConfUnitLevelInfo.UnlockDescStrKey);
+			m_descItem1Text.text = ConfigDataUtils._0024Shb(m_curSkillCtrl.ConfUnitLevelInfo.UnlockDescStrKey);
 		}
-		m_slotSum = GetStarCrystalSlotLevelSum(_1.StarCrystalSlot);
+		m_slotSum = GetStarCrystalSlotLevelSum(p4.StarCrystalSlot);
 	}
 
 	private void UpdateProp()
@@ -177,76 +177,76 @@ public sealed class ArtifactSkillUIController : UIControllerBase
 			Debug.LogError("in UpdateProp, get prop error !");
 			return;
 		}
-		m_descItem2Text.text = ConfigDataUtils._0024MGb(m_curSkillCtrl.ConfUnitLevelInfo.DescStrKey);
+		m_descItem2Text.text = ConfigDataUtils._0024Shb(m_curSkillCtrl.ConfUnitLevelInfo.DescStrKey);
 		m_tip.SetActiveSafely(!m_curSkillCtrl.IsUnlock);
-		string text = ConfigDataUtils._0024MGb(m_curSkillCtrl.ConfUnitLevelInfo.UnlockDescStrKey);
+		string text = ConfigDataUtils._0024Shb(m_curSkillCtrl.ConfUnitLevelInfo.UnlockDescStrKey);
 		if (m_slotSum > 0)
 		{
-			string text2 = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterGrowSetupTip8), m_slotSum);
+			string text2 = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterGrowSetupTip8), m_slotSum);
 			text += text2;
 		}
 		m_descItem1Text.text = text;
 	}
 
-	private void ShowList(int _1, ConfigDataDivineWeaponEnhanceUnitInfo _1)
+	private void ShowList(int p1, ConfigDataDivineWeaponEnhanceUnitInfo p2)
 	{
 		m_poolItems.Deactive();
-		StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
-		List<ConfigDataDivineWeaponEnhanceUnitLevelInfo> unitLevelInfos = _1.UnitLevelInfos;
-		int num = ((staticActor == null || staticActor._0024coC() <= 0) ? 1 : staticActor._0024coC());
-		int num2 = staticActor?._0024coC() ?? 0;
+		StaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1) as StaticActor;
+		List<ConfigDataDivineWeaponEnhanceUnitLevelInfo> unitLevelInfos = p2.UnitLevelInfos;
+		int num = ((staticActor == null || staticActor._0024ApC() <= 0) ? 1 : staticActor._0024ApC());
+		int p3 = staticActor?._0024ApC() ?? 0;
 		foreach (ConfigDataDivineWeaponEnhanceUnitLevelInfo item in unitLevelInfos)
 		{
-			bool _2 = false;
-			ArtifactSkillIconUIController artifactSkillIconUIController = m_poolItems.Allocate(out _2);
-			bool flag = false;
+			bool p4 = false;
+			ArtifactSkillIconUIController artifactSkillIconUIController = m_poolItems.Allocate(out p4);
+			bool p5 = false;
 			if (m_curSkillCtrl == null && num == item.Level)
 			{
 				m_curSkillCtrl = artifactSkillIconUIController;
-				flag = true;
+				p5 = true;
 			}
-			artifactSkillIconUIController.ShowItem(_1, item, flag, num2);
+			artifactSkillIconUIController.ShowItem(p1, item, p5, p3);
 			artifactSkillIconUIController.OnActionClickCb = OnActionClickCb;
 		}
 	}
 
-	private void UpdateOtherList(int _1, ConfigDataDivineWeaponEnhanceUnitInfo _1, CharSimpleInfo _1)
+	private void UpdateOtherList(int p1, ConfigDataDivineWeaponEnhanceUnitInfo p2, CharSimpleInfo p3)
 	{
-		if (_1 != null)
+		if (p3 != null)
 		{
-			UpdateOtherList(_1, _1, _1.DivineWeaponSimpleInfo);
+			UpdateOtherList(p1, p2, p3.DivineWeaponSimpleInfo);
 		}
 	}
 
-	private void UpdateOtherList(int _1, ConfigDataDivineWeaponEnhanceUnitInfo _1, CharDivineWeaponSimpleInfo _1)
+	private void UpdateOtherList(int p1, ConfigDataDivineWeaponEnhanceUnitInfo p2, CharDivineWeaponSimpleInfo p3)
 	{
 		m_poolItems.Deactive();
-		int num = ((_1.SkillUnitLevel <= 0) ? 1 : _1.SkillUnitLevel);
-		foreach (ConfigDataDivineWeaponEnhanceUnitLevelInfo unitLevelInfo in _1.UnitLevelInfos)
+		int num = ((p3.SkillUnitLevel <= 0) ? 1 : p3.SkillUnitLevel);
+		foreach (ConfigDataDivineWeaponEnhanceUnitLevelInfo unitLevelInfo in p2.UnitLevelInfos)
 		{
-			bool _2 = false;
-			ArtifactSkillIconUIController artifactSkillIconUIController = m_poolItems.Allocate(out _2);
-			bool flag = false;
+			bool p4 = false;
+			ArtifactSkillIconUIController artifactSkillIconUIController = m_poolItems.Allocate(out p4);
+			bool p5 = false;
 			if (m_curSkillCtrl == null && num == unitLevelInfo.Level)
 			{
 				m_curSkillCtrl = artifactSkillIconUIController;
-				flag = true;
+				p5 = true;
 			}
-			artifactSkillIconUIController.ShowItem(_1, unitLevelInfo, flag, _1.SkillUnitLevel);
+			artifactSkillIconUIController.ShowItem(p1, unitLevelInfo, p5, p3.SkillUnitLevel);
 			artifactSkillIconUIController.OnActionClickCb = OnActionClickCb;
 		}
 	}
 
-	private void OnActionClickCb(ArtifactSkillIconUIController _1)
+	private void OnActionClickCb(ArtifactSkillIconUIController p1)
 	{
-		if (!(_1 == m_curSkillCtrl))
+		if (!(p1 == m_curSkillCtrl))
 		{
 			if ((bool)m_curSkillCtrl)
 			{
-				m_curSkillCtrl.SetSelect(_1: false);
+				m_curSkillCtrl.SetSelect(p1: false);
 			}
-			m_curSkillCtrl = _1;
-			m_curSkillCtrl.SetSelect(_1: true);
+			m_curSkillCtrl = p1;
+			m_curSkillCtrl.SetSelect(p1: true);
 			UpdateProp();
 		}
 	}

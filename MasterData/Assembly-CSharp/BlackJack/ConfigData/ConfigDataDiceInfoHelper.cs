@@ -18,137 +18,137 @@ public static class ConfigDataDiceInfoHelper
 
 	private static Dictionary<int, DiceActivityInfo> m_activitList = new Dictionary<int, DiceActivityInfo>();
 
-	public static void AddDiceActivity(ConfigDataDiceTableSetting _1)
+	public static void AddDiceActivity(ConfigDataDiceTableSetting p1)
 	{
-		int activityID = _1.ActivityID;
+		int activityID = p1.ActivityID;
 		if (activityID != 0)
 		{
 			DiceActivityInfo diceActivityInfo = new DiceActivityInfo();
-			diceActivityInfo.DiceConsumeItemInfos.AddRange(_1.DiceConsumeItemInfos);
+			diceActivityInfo.DiceConsumeItemInfos.AddRange(p1.DiceConsumeItemInfos);
 			m_activitList.Add(activityID, diceActivityInfo);
 		}
 	}
 
-	public static void AddDiceAroundReward(ConfigDataDiceAroundRewardInfo _1)
+	public static void AddDiceAroundReward(ConfigDataDiceAroundRewardInfo p1)
 	{
-		int operationID = _1.OperationID;
+		int operationID = p1.OperationID;
 		if (m_activitList.TryGetValue(operationID, out var value))
 		{
-			value.AroundRewardInfos.Add(_1.Around, _1);
+			value.AroundRewardInfos.Add(p1.Around, p1);
 		}
 	}
 
-	public static void AddDiceReward(int _1, ConfigDataDiceTableRewardInfo _1, int _1)
+	public static void AddDiceReward(int p1, ConfigDataDiceTableRewardInfo p2, int p3)
 	{
-		int operationID = _1.OperationID;
+		int operationID = p2.OperationID;
 		if (m_activitList.TryGetValue(operationID, out var value))
 		{
 			if (value.DiceRewardInfos == null)
 			{
-				value.DiceRewardInfos = new ConfigDataDiceTableRewardInfo[_1];
+				value.DiceRewardInfos = new ConfigDataDiceTableRewardInfo[p3];
 			}
-			value.DiceRewardInfos[_1] = _1;
+			value.DiceRewardInfos[p1] = p2;
 		}
 	}
 
-	public static void AddDiceLuckItem(int _1, int _1)
+	public static void AddDiceLuckItem(int p1, int p2)
 	{
-		if (m_activitList.TryGetValue(_1, out var value))
+		if (m_activitList.TryGetValue(p1, out var value))
 		{
-			value.LuckItemIds.Add(_1);
+			value.LuckItemIds.Add(p2);
 		}
 	}
 
-	public static ConfigDataDiceAroundRewardInfo GetAroundRewardInfo(int _1, int _1)
+	public static ConfigDataDiceAroundRewardInfo GetAroundRewardInfo(int p1, int p2)
 	{
-		if (!m_activitList.TryGetValue(_1, out var value))
+		if (!m_activitList.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
-		if (!value.AroundRewardInfos.TryGetValue(_1, out var value2))
+		if (!value.AroundRewardInfos.TryGetValue(p2, out var value2))
 		{
 			return null;
 		}
 		return value2;
 	}
 
-	public static bool IsActivityValid(int _1)
+	public static bool IsActivityValid(int p1)
 	{
-		return m_activitList.ContainsKey(_1);
+		return m_activitList.ContainsKey(p1);
 	}
 
-	public static int GetNextLuckyItem(int _1, int _1, out int _1, out int _1, out bool _1)
+	public static int GetNextLuckyItem(int p1, int p2, out int p3, out int p4, out bool p5)
 	{
-		_1 = 0;
-		_1 = 0;
-		_1 = false;
-		if (!m_activitList.TryGetValue(_1, out var value))
+		p3 = 0;
+		p4 = 0;
+		p5 = false;
+		if (!m_activitList.TryGetValue(p1, out var value))
 		{
 			return 0;
 		}
 		int num = value.DiceRewardInfos.Length;
-		if (_1 >= num)
+		if (p2 >= num)
 		{
-			_1 %= num;
+			p2 %= num;
 		}
-		for (int i = _1 + 1; i < num; i++)
+		for (int i = p2 + 1; i < num; i++)
 		{
-			_1++;
+			p3++;
 			ConfigDataDiceTableRewardInfo configDataDiceTableRewardInfo = value.DiceRewardInfos[i];
 			if (configDataDiceTableRewardInfo.IsLuckyItem == 1)
 			{
-				_1 = configDataDiceTableRewardInfo.SlotIndex;
+				p4 = configDataDiceTableRewardInfo.SlotIndex;
 				return configDataDiceTableRewardInfo.Reward;
 			}
 		}
-		for (int j = 0; j <= _1; j++)
+		for (int j = 0; j <= p2; j++)
 		{
-			_1++;
+			p3++;
 			ConfigDataDiceTableRewardInfo configDataDiceTableRewardInfo2 = value.DiceRewardInfos[j];
 			if (configDataDiceTableRewardInfo2.IsLuckyItem == 1)
 			{
-				_1 = configDataDiceTableRewardInfo2.SlotIndex;
-				_1 = true;
+				p4 = configDataDiceTableRewardInfo2.SlotIndex;
+				p5 = true;
 				return configDataDiceTableRewardInfo2.Reward;
 			}
 		}
 		return 0;
 	}
 
-	public static ConfigDataDiceTableRewardInfo GetNextItem(int _1, int _1, int _1, out int _1, out bool _1)
+	public static ConfigDataDiceTableRewardInfo GetNextItem(int p1, int p2, int p3, out int p4, out bool p5)
 	{
-		if (!m_activitList.TryGetValue(_1, out var value))
+		if (!m_activitList.TryGetValue(p1, out var value))
 		{
-			_1 = 0;
-			_1 = false;
+			p4 = 0;
+			p5 = false;
 			return null;
 		}
 		int num = value.DiceRewardInfos.Length;
-		if (_1 + _1 >= num)
+		if (p2 + p3 >= num)
 		{
-			_1 = (_1 + _1) % num;
-			_1 = true;
+			p4 = (p2 + p3) % num;
+			p5 = true;
 		}
 		else
 		{
-			_1 += _1;
-			_1 = false;
+			p4 = p2 + p3;
+			p5 = false;
 		}
-		return value.DiceRewardInfos[_1];
+		return value.DiceRewardInfos[p4];
 	}
 
-	public static bool IsLuckyItem(int _1, int _1)
+	public static bool IsLuckyItem(int p1, int p2)
 	{
-		if (!m_activitList.TryGetValue(_1, out var value))
+		if (!m_activitList.TryGetValue(p1, out var value))
 		{
 			return false;
 		}
-		return value.LuckItemIds.IndexOf(_1) >= 0;
+		return value.LuckItemIds.IndexOf(p2) >= 0;
 	}
 
-	public static IEnumerable<ItemInfo> GetDiceConsumeItemInfos(int _1)
+	public static IEnumerable<ItemInfo> GetDiceConsumeItemInfos(int p1)
 	{
-		if (!m_activitList.TryGetValue(_1, out var value))
+		if (!m_activitList.TryGetValue(p1, out var value))
 		{
 			return Enumerable.Empty<ItemInfo>();
 		}

@@ -88,14 +88,14 @@ public sealed class ConfigDataDialogMonitorInfo : IMessage<ConfigDataDialogMonit
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDialogMonitorInfo(ConfigDataDialogMonitorInfo _1)
+	public ConfigDataDialogMonitorInfo(ConfigDataDialogMonitorInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FireEventId_ = _1.FireEventId_;
-		IsComplete_ = _1.IsComplete_;
-		DialogIdList_ = _1.DialogIdList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FireEventId_ = p1.FireEventId_;
+		IsComplete_ = p1.IsComplete_;
+		DialogIdList_ = p1.DialogIdList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataDialogMonitorInfo : IMessage<ConfigDataDialogMonit
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDialogMonitorInfo);
+		return Equals(p1 as ConfigDataDialogMonitorInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDialogMonitorInfo _1)
+	public bool Equals(ConfigDataDialogMonitorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FireEventId != _1.FireEventId)
+		if (FireEventId != p1.FireEventId)
 		{
 			return false;
 		}
-		if (IsComplete != _1.IsComplete)
+		if (IsComplete != p1.IsComplete)
 		{
 			return false;
 		}
-		if (!DialogIdList_.Equals(_1.DialogIdList_))
+		if (!DialogIdList_.Equals(p1.DialogIdList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataDialogMonitorInfo : IMessage<ConfigDataDialogMonit
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FireEventId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FireEventId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FireEventId);
 		}
 		if (IsComplete)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsComplete);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsComplete);
 		}
-		DialogIdList_.WriteTo(_1, _repeated_DialogIdList_codec);
+		DialogIdList_.WriteTo(p1, _repeated_DialogIdList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,28 +220,28 @@ public sealed class ConfigDataDialogMonitorInfo : IMessage<ConfigDataDialogMonit
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDialogMonitorInfo _1)
+	public void MergeFrom(ConfigDataDialogMonitorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.FireEventId != 0)
+		if (p1.FireEventId != 0)
 		{
-			FireEventId = _1.FireEventId;
+			FireEventId = p1.FireEventId;
 		}
-		if (_1.IsComplete)
+		if (p1.IsComplete)
 		{
-			IsComplete = _1.IsComplete;
+			IsComplete = p1.IsComplete;
 		}
 		if (DialogIdList_ == CommonFields.DefaultInts)
 		{
 			DialogIdList_ = CommonFields.TempInts;
-			DialogIdList_.Add(_1.DialogIdList_);
+			DialogIdList_.Add(p1.DialogIdList_);
 			if (DialogIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -253,37 +253,37 @@ public sealed class ConfigDataDialogMonitorInfo : IMessage<ConfigDataDialogMonit
 		}
 		else
 		{
-			DialogIdList_.Add(_1.DialogIdList_);
+			DialogIdList_.Add(p1.DialogIdList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FireEventId = _1.ReadInt32();
+				FireEventId = p1.ReadInt32();
 				break;
 			case 32u:
-				IsComplete = _1.ReadBool();
+				IsComplete = p1.ReadBool();
 				break;
 			case 40u:
 			case 42u:
 				if (DialogIdList_ == CommonFields.DefaultInts)
 				{
 					DialogIdList_ = CommonFields.TempInts;
-					DialogIdList_.AddEntriesFrom(_1, _repeated_DialogIdList_codec);
+					DialogIdList_.AddEntriesFrom(p1, _repeated_DialogIdList_codec);
 					if (DialogIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -295,7 +295,7 @@ public sealed class ConfigDataDialogMonitorInfo : IMessage<ConfigDataDialogMonit
 				}
 				else
 				{
-					DialogIdList_.AddEntriesFrom(_1, _repeated_DialogIdList_codec);
+					DialogIdList_.AddEntriesFrom(p1, _repeated_DialogIdList_codec);
 				}
 				break;
 			}

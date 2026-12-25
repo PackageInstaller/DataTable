@@ -58,22 +58,22 @@ internal class TaiWuXiShuaiCricketItemUIController : UIControllerBase
 		DeSpawnSpine();
 	}
 
-	public virtual void Refresh(TaiWuXiShuaiCricketInfo _1)
+	public virtual void Refresh(TaiWuXiShuaiCricketInfo p1)
 	{
-		m_cricketInfo = _1;
-		bool flag = _1 != null;
+		m_cricketInfo = p1;
+		bool flag = p1 != null;
 		SetState(flag ? "Normal" : "Empty");
-		SetQualityState(flag ? TaiWuXiShuaiUIUtility.GetCricketQualityStateName(_1.Grade) : string.Empty);
+		SetQualityState(flag ? TaiWuXiShuaiUIUtility.GetCricketQualityStateName(p1.Grade) : string.Empty);
 		if (!flag)
 		{
 			DeSpawnSpine();
-			SetInteractable(_1: false);
+			SetInteractable(p1: false);
 			return;
 		}
 		EnsureCricketSpine();
 		if (m_cricketSpine != null)
 		{
-			if (m_cricketSpine.SetData(_1))
+			if (m_cricketSpine.SetData(p1))
 			{
 				m_cricketSpine.PlayIdle();
 			}
@@ -85,21 +85,21 @@ internal class TaiWuXiShuaiCricketItemUIController : UIControllerBase
 		SetInteractable(flag);
 	}
 
-	public void SetInteractable(bool _1)
+	public void SetInteractable(bool p1)
 	{
 		if (m_button != null)
 		{
-			m_button.interactable = _1 && m_cricketInfo != null;
+			m_button.interactable = p1 && m_cricketInfo != null;
 		}
 	}
 
-	public float PlayAnimation(string _1, bool _1 = false)
+	public float PlayAnimation(string p1, bool p2 = false)
 	{
 		if (!(m_cricketSpine != null))
 		{
 			return 0f;
 		}
-		return m_cricketSpine.PlayAnimation(_1, _1);
+		return m_cricketSpine.PlayAnimation(p1, p2);
 	}
 
 	public void PlayIdle()
@@ -107,14 +107,14 @@ internal class TaiWuXiShuaiCricketItemUIController : UIControllerBase
 		m_cricketSpine?.PlayIdle();
 	}
 
-	public void SetAnimationSpeed(float _1)
+	public void SetAnimationSpeed(float p1)
 	{
-		m_cricketSpine?.SetAnimationSpeed(_1);
+		m_cricketSpine?.SetAnimationSpeed(p1);
 	}
 
-	public void SetSpineColor(Color _1)
+	public void SetSpineColor(Color p1)
 	{
-		m_cricketSpine?.SetSpineColor(_1);
+		m_cricketSpine?.SetSpineColor(p1);
 	}
 
 	public void DeSpawnSpine()
@@ -134,23 +134,23 @@ internal class TaiWuXiShuaiCricketItemUIController : UIControllerBase
 		}
 	}
 
-	private bool SetState(string _1)
+	private bool SetState(string p1)
 	{
-		if (m_state == null || m_state.GetUIStateDescByName(_1) == null)
+		if (m_state == null || m_state.GetUIStateDescByName(p1) == null)
 		{
 			return false;
 		}
-		m_state.SetToUIStateExtra(_1);
+		m_state.SetToUIStateExtra(p1);
 		return true;
 	}
 
-	private bool SetQualityState(string _1)
+	private bool SetQualityState(string p1)
 	{
-		if (string.IsNullOrEmpty(_1) || m_qualityState == null || m_qualityState.GetUIStateDescByName(_1) == null)
+		if (string.IsNullOrEmpty(p1) || m_qualityState == null || m_qualityState.GetUIStateDescByName(p1) == null)
 		{
 			return false;
 		}
-		m_qualityState.SetToUIStateExtra(_1);
+		m_qualityState.SetToUIStateExtra(p1);
 		return true;
 	}
 

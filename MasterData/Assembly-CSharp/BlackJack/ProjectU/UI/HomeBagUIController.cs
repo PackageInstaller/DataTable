@@ -75,17 +75,17 @@ public sealed class HomeBagUIController : UIControllerBase
 
 	public event Action<ItemType> EventToggleCb;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ItemType _1, List<BagItem> _1, BagItem _1)
+	public void UpdateView(ItemType p1, List<BagItem> p2, BagItem p3)
 	{
-		m_itemType = _1;
-		m_curbagItem = _1;
-		m_bagCache = _1;
+		m_itemType = p1;
+		m_curbagItem = p3;
+		m_bagCache = p2;
 		ShowMatList();
 		UpdateBagList();
 		UpdateSortState();
@@ -123,12 +123,12 @@ public sealed class HomeBagUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_toggleGroup.actionOnSelectionChanged = ActionOnSelectionChanged;
-		m_toggleGroup._0024USb(m_itemButton);
-		m_toggleGroup._0024USb(m_foodButton);
-		m_itemButton._0024wSb(_1: true);
+		m_toggleGroup._0024cTb(m_itemButton);
+		m_toggleGroup._0024cTb(m_foodButton);
+		m_itemButton._0024DTb(p1: true);
 		m_pattenLeftImgInsPool.Setup(m_bordItem, m_bordContent);
 		InitLoopScrollViewRect();
-		m_loopScrollView.onValueChanged.AddListener(delegate
+		m_loopScrollView.onValueChanged.AddListener((Vector2 p1) =>
 		{
 			RectTransform component = m_bordContent.GetComponent<RectTransform>();
 			RectTransform component2 = m_content.GetComponent<RectTransform>();
@@ -144,8 +144,8 @@ public sealed class HomeBagUIController : UIControllerBase
 		m_listItemPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_listItemPool.CreatePools();
 		m_matPool.Setup(m_material1.gameObject, m_resourceGroup);
-		m_material1.SetActiveSafely(_1: false);
-		m_shopItem.SetActiveSafely(_1: false);
+		m_material1.SetActiveSafely(p2: false);
+		m_shopItem.SetActiveSafely(p2: false);
 	}
 
 	private void UpdatePatternScrollViewRect()
@@ -158,18 +158,18 @@ public sealed class HomeBagUIController : UIControllerBase
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		HomeBagUIItemController component = _1.gameObject.GetComponent<HomeBagUIItemController>();
+		HomeBagUIItemController component = p2.gameObject.GetComponent<HomeBagUIItemController>();
 		component.Init();
 		component.RegisterItemClickEvent(OnBagItemClick);
 		component.RegisterItemNeedFillEvent(OnBagItemNeedFill);
 		m_itemCtrlList.Add(component);
 	}
 
-	private void OnBagItemClick(UIControllerBase _1)
+	private void OnBagItemClick(UIControllerBase p1)
 	{
-		HomeBagUIItemController homeBagUIItemController = _1 as HomeBagUIItemController;
+		HomeBagUIItemController homeBagUIItemController = p1 as HomeBagUIItemController;
 		if (!(homeBagUIItemController == null) && homeBagUIItemController.BagItem != null)
 		{
 			CommonUITask.Instance.ShowItemDescView(homeBagUIItemController.BagItem.m_type, homeBagUIItemController.BagItem.m_itemId, homeBagUIItemController.gameObject);
@@ -177,9 +177,9 @@ public sealed class HomeBagUIController : UIControllerBase
 		}
 	}
 
-	private void OnBagItemNeedFill(UIControllerBase _1)
+	private void OnBagItemNeedFill(UIControllerBase p1)
 	{
-		HomeBagUIItemController homeBagUIItemController = _1 as HomeBagUIItemController;
+		HomeBagUIItemController homeBagUIItemController = p1 as HomeBagUIItemController;
 		if (homeBagUIItemController == null)
 		{
 			return;
@@ -200,22 +200,22 @@ public sealed class HomeBagUIController : UIControllerBase
 	{
 		if (m_itemType == ItemType.ItemType_HomeSceneCustomizeObject)
 		{
-			m_toggleGroup._0024tSb(m_itemButton, true, false);
+			m_toggleGroup._0024ATb(m_itemButton, p2: true, p3: false);
 		}
 		else if (m_itemType == ItemType.ItemType_HomeFood)
 		{
-			m_toggleGroup._0024tSb(m_foodButton, true, false);
+			m_toggleGroup._0024ATb(m_foodButton, p2: true, p3: false);
 		}
 	}
 
-	private void ActionOnSelectionChanged(ToggleStateBtnUIController _1)
+	private void ActionOnSelectionChanged(ToggleStateBtnUIController p1)
 	{
 		ItemType obj = ItemType.ItemType_HomeIngredient;
-		if (_1 == m_itemButton)
+		if (p1 == m_itemButton)
 		{
 			obj = ItemType.ItemType_HomeGift;
 		}
-		else if (_1 == m_foodButton)
+		else if (p1 == m_foodButton)
 		{
 			obj = ItemType.ItemType_HomeIngredient;
 		}
@@ -228,13 +228,13 @@ public sealed class HomeBagUIController : UIControllerBase
 	private void ShowMatList()
 	{
 		m_matPool.Deactive();
-		List<BagItem> list = GameStaticVar.gamePlayer._0024Rtd<BagItem>(ItemType.ItemType_HomeMaterial).ToList();
+		List<BagItem> list = GameStaticVar.gamePlayer._0024Tud<BagItem>(ItemType.ItemType_HomeMaterial).ToList();
 		list.Sort(SortBagItems);
 		foreach (BagItem item in list)
 		{
-			bool  = false;
-			HomeBagMatItemUIController homeBagMatItemUIController = m_matPool.Allocate(out );
-			if ()
+			bool p = false;
+			HomeBagMatItemUIController homeBagMatItemUIController = m_matPool.Allocate(out p);
+			if (p)
 			{
 				homeBagMatItemUIController.OnClick = OnMatClick;
 			}
@@ -242,14 +242,14 @@ public sealed class HomeBagUIController : UIControllerBase
 		}
 	}
 
-	private int SortBagItems(BagItem _1, BagItem _1)
+	private int SortBagItems(BagItem p1, BagItem p2)
 	{
-		return _1.m_itemId - _1.m_itemId;
+		return p1.m_itemId - p2.m_itemId;
 	}
 
-	private void OnMatClick(HomeBagMatItemUIController _1)
+	private void OnMatClick(HomeBagMatItemUIController p1)
 	{
-		CommonUITask.Instance.ShowItemDescView(_1.m_bagItem.m_type, _1.m_bagItem.m_itemId, _1.gameObject);
+		CommonUITask.Instance.ShowItemDescView(p1.m_bagItem.m_type, p1.m_bagItem.m_itemId, p1.gameObject);
 	}
 
 	private void OnExplainCb()

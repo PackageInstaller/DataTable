@@ -1,0 +1,67 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum UserGuideTriggerType
+{
+	[OriginalName("UserGuideTriggerType_Empty")]
+	UserGuideTriggerType_Empty,
+	[OriginalName("UserGuideTriggerType_ObjectActiveChanged")]
+	UserGuideTriggerType_ObjectActiveChanged,
+	[OriginalName("UserGuideTriggerType_GuideStepFinished")]
+	UserGuideTriggerType_GuideStepFinished,
+	[OriginalName("UserGuideTriggerType_GuideGroupFinished")]
+	UserGuideTriggerType_GuideGroupFinished,
+	[OriginalName("UserGuideTriggerType_UIStateChanged")]
+	UserGuideTriggerType_UIStateChanged,
+	[OriginalName("UserGuideTriggerType_BattleActorSelected")]
+	UserGuideTriggerType_BattleActorSelected,
+	[OriginalName("UserGuideTriggerType_BattleActorMoveEnded")]
+	UserGuideTriggerType_BattleActorMoveEnded,
+	[OriginalName("UserGuideTriggerType_UITaskPreStarted")]
+	UserGuideTriggerType_UITaskPreStarted,
+	[OriginalName("UserGuideTriggerType_UITaskStarted")]
+	UserGuideTriggerType_UITaskStarted,
+	[OriginalName("UserGuideTriggerType_UITaskStoped")]
+	UserGuideTriggerType_UITaskStoped,
+	[OriginalName("UserGuideTriggerType_BattleStarted")]
+	UserGuideTriggerType_BattleStarted,
+	[OriginalName("UserGuideTriggerType_BattleEnded")]
+	UserGuideTriggerType_BattleEnded,
+	[OriginalName("UserGuideTriggerType_TurnChanged")]
+	UserGuideTriggerType_TurnChanged,
+	[OriginalName("UserGuideTriggerType_EnterWorldMap")]
+	UserGuideTriggerType_EnterWorldMap,
+	[OriginalName("UserGuideTriggerType_EnterCamp")]
+	UserGuideTriggerType_EnterCamp,
+	[OriginalName("UserGuideTriggerType_EnterCampOrWorldMap")]
+	UserGuideTriggerType_EnterCampOrWorldMap,
+	[OriginalName("UserGuideTriggerType_EnterXianjianCamp")]
+	UserGuideTriggerType_EnterXianjianCamp,
+	[OriginalName("UserGuideTriggerType_MainBattleStarted")]
+	UserGuideTriggerType_MainBattleStarted,
+	[OriginalName("UserGuideTriggerType_CampEventFinished")]
+	UserGuideTriggerType_CampEventFinished,
+	[OriginalName("UserGuideTriggerType_XianJianCampEventFinished")]
+	UserGuideTriggerType_XianJianCampEventFinished,
+	[OriginalName("UserGuideTriggerType_WayPointEventFinished")]
+	UserGuideTriggerType_WayPointEventFinished,
+	[OriginalName("UserGuideTriggerType_BattleActorActionEnded")]
+	UserGuideTriggerType_BattleActorActionEnded,
+	[OriginalName("UserGuideTriggerType_CharacterListPanelOpen")]
+	UserGuideTriggerType_CharacterListPanelOpen,
+	[OriginalName("UserGuideTriggerType_CharacterListDetailPanelChanged")]
+	UserGuideTriggerType_CharacterListDetailPanelChanged,
+	[OriginalName("UserGuideTriggerType_EnterHome")]
+	UserGuideTriggerType_EnterHome,
+	[OriginalName("UserGuideTriggerType_YunShanEventFinished")]
+	UserGuideTriggerType_YunShanEventFinished,
+	[OriginalName("UserGuideTriggerType_SouShenEventFinished")]
+	UserGuideTriggerType_SouShenEventFinished,
+	[OriginalName("UserGuideTriggerType_TickTrigger")]
+	UserGuideTriggerType_TickTrigger,
+	[OriginalName("UserGuideTriggerType_BattlePrepareState")]
+	UserGuideTriggerType_BattlePrepareState,
+	[OriginalName("UserGuideTriggerType_CustomGameGuideTrigger")]
+	UserGuideTriggerType_CustomGameGuideTrigger
+}

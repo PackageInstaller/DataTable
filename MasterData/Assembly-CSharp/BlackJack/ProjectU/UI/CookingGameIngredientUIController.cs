@@ -33,34 +33,34 @@ public class CookingGameIngredientUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void InitCtrl(int _1, int _1, IngredientType _1, GameObject _1, Vector3 _1, Location _1)
+	public void InitCtrl(int p1, int p2, IngredientType p3, GameObject p4, Vector3 p5, Location p6)
 	{
-		m_id = _1;
-		m_speedCoefficient = _1;
-		m_type = _1;
-		m_speed = MiniGameUtility.GetRandomizedSpeed(_1);
+		m_id = p1;
+		m_speedCoefficient = p2;
+		m_type = p3;
+		m_speed = MiniGameUtility.GetRandomizedSpeed(p6);
 		m_isCollected = false;
-		gameObject.SetParent(_1);
-		gameObject.transform.localPosition = MiniGameUtility.GetRandomizedStartPosition(_1);
+		gameObject.SetParent(p4);
+		gameObject.transform.localPosition = MiniGameUtility.GetRandomizedStartPosition(p5);
 		Vector3 localPosition = gameObject.transform.localPosition;
 		localPosition.z = 0f;
 		gameObject.transform.localPosition = localPosition;
 	}
 
-	public void SetSpineObj(GameObjectPool.PoolObjHolder _1)
+	public void SetSpineObj(GameObjectPool.PoolObjHolder p1)
 	{
-		GameObject obj = _1.obj;
+		GameObject obj = p1.obj;
 		obj.SetParent(m_monsterDummy);
 		obj.transform.localPosition = Vector3.zero;
 		m_spineActor = obj.GetComponent<SpineActor>();
 		m_graphic = obj.GetComponent<SkeletonGraphic>();
 		m_spineActor.Init();
-		m_spineActor.Play("idle", 0f, false);
+		m_spineActor.Play("idle", 0f, p3: false);
 	}
 
-	public void DeltaMove(float _1)
+	public void DeltaMove(float p1)
 	{
-		float num = _1 * (float)(m_speedCoefficient / 10);
+		float num = p1 * (float)(m_speedCoefficient / 10);
 		m_speed.y += Physics.gravity.y * num;
 		float x = m_speed.x * num;
 		float y = m_speed.y * num + 0.5f * Physics.gravity.y * Mathf.Pow(num, 2f);
@@ -82,7 +82,7 @@ public class CookingGameIngredientUIController : UIControllerBase
 		return false;
 	}
 
-	public void TappedByPlayer(int _1)
+	public void TappedByPlayer(int p1)
 	{
 		if (m_type == IngredientType.Food)
 		{
@@ -110,15 +110,15 @@ public class CookingGameIngredientUIController : UIControllerBase
 		return m_spineActor.gameObject;
 	}
 
-	public void OnCollceted(Action _1, bool _1, Vector3 _1)
+	public void OnCollceted(Action p1, bool p2, Vector3 p3)
 	{
-		if (_1)
+		if (p2)
 		{
-			PlayHurtThenFallAnimation(_1, _1);
+			PlayHurtThenFallAnimation(p1, p3);
 		}
 		else
 		{
-			PlayHurtAnimation(_1);
+			PlayHurtAnimation(p1);
 		}
 	}
 
@@ -127,17 +127,17 @@ public class CookingGameIngredientUIController : UIControllerBase
 		Clear();
 	}
 
-	private void PlayHurtAnimation(Action _1)
+	private void PlayHurtAnimation(Action p1)
 	{
-		m_spineActor.Play("hurt", 0f, _1: false, _1);
+		m_spineActor.Play("hurt", 0f, p3: false, p1);
 	}
 
-	private void PlayHurtThenFallAnimation(Action _1, Vector3 _1)
+	private void PlayHurtThenFallAnimation(Action p1, Vector3 p2)
 	{
-		m_spineActor.Play("hurt", 0f, _1: false, () =>
+		m_spineActor.Play("hurt", 0f, p3: false, () =>
 		{
-			transform.localPosition = _1;
-			m_spineActor.Play("fall", 0f, _1: false, _1);
+			transform.localPosition = p2;
+			m_spineActor.Play("fall", 0f, p3: false, p1);
 		});
 	}
 }

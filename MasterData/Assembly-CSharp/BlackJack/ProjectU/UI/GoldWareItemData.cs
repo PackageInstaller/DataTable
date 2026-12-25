@@ -48,7 +48,7 @@ public struct GoldWareItemData
 		{
 			if (itemfix != null)
 			{
-				return itemfix._0024wHb();
+				return itemfix._0024cIb();
 			}
 			if (itemrandom != null)
 			{

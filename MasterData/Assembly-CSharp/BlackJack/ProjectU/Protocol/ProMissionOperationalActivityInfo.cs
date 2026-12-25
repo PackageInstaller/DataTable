@@ -37,11 +37,11 @@ public sealed class ProMissionOperationalActivityInfo : IMessage<ProMissionOpera
 	}
 
 	[DebuggerNonUserCode]
-	public ProMissionOperationalActivityInfo(ProMissionOperationalActivityInfo _1)
+	public ProMissionOperationalActivityInfo(ProMissionOperationalActivityInfo p1)
 		: this()
 	{
-		Missions_ = _1.Missions_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Missions_ = p1.Missions_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class ProMissionOperationalActivityInfo : IMessage<ProMissionOpera
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProMissionOperationalActivityInfo);
+		return Equals(p1 as ProMissionOperationalActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProMissionOperationalActivityInfo _1)
+	public bool Equals(ProMissionOperationalActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!Missions_.Equals(_1.Missions_))
+		if (!Missions_.Equals(p1.Missions_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class ProMissionOperationalActivityInfo : IMessage<ProMissionOpera
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		Missions_.WriteTo(_1, _repeated_Missions_codec);
+		Missions_.WriteTo(p1, _repeated_Missions_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class ProMissionOperationalActivityInfo : IMessage<ProMissionOpera
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProMissionOperationalActivityInfo _1)
+	public void MergeFrom(ProMissionOperationalActivityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Missions_.Add(_1.Missions_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Missions_.Add(p1.Missions_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				Missions_.AddEntriesFrom(_1, _repeated_Missions_codec);
+				Missions_.AddEntriesFrom(p1, _repeated_Missions_codec);
 			}
 		}
 	}

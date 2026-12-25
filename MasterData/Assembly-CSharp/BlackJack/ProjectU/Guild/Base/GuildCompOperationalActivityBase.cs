@@ -6,10 +6,10 @@ public abstract class GuildCompOperationalActivityBase : GuildCompBase, IGuildCo
 
 	protected IGuildCompBasicBase m_compBasicBase;
 
-	protected GuildCompOperationalActivityBase(IGuildCompOwner _1, IGuildOperationalActivityDataContainerBase _1)
-		: base(_1)
+	protected GuildCompOperationalActivityBase(IGuildCompOwner p1, IGuildOperationalActivityDataContainerBase p2)
+		: base(p1)
 	{
-		m_dcBase = _1;
+		m_dcBase = p2;
 	}
 
 	public override bool Init()
@@ -18,12 +18,12 @@ public abstract class GuildCompOperationalActivityBase : GuildCompBase, IGuildCo
 		{
 			return false;
 		}
-		m_compBasicBase = m_owner._0024hcC();
+		m_compBasicBase = m_owner._0024cdC();
 		return true;
 	}
 
-	public int _0024ecC(ulong _1)
+	public int _0024zCC(ulong p1)
 	{
-		return m_dcBase._0024SdC(_1);
+		return m_dcBase._0024NeC(p1);
 	}
 }

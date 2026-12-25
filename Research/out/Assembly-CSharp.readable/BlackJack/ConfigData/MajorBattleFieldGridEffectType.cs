@@ -1,0 +1,23 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum MajorBattleFieldGridEffectType
+{
+	[OriginalName("MajorBattleFieldGridEffectType_Unknow")]
+	MajorBattleFieldGridEffectType_Unknow,
+	[OriginalName("MajorBattleFieldGridEffectType_CaptureSupplyDelta")]
+	MajorBattleFieldGridEffectType_CaptureSupplyDelta,
+	[OriginalName("MajorBattleFieldGridEffectType_UnoccupiedTargetEffect")]
+	MajorBattleFieldGridEffectType_UnoccupiedTargetEffect,
+	[OriginalName("MajorBattleFieldGridEffectType_GarrisonEffect")]
+	MajorBattleFieldGridEffectType_GarrisonEffect,
+	[OriginalName("MajorBattleFieldGridEffectType_CaptureSceneOverride")]
+	MajorBattleFieldGridEffectType_CaptureSceneOverride,
+	[OriginalName("MajorBattleFieldGridEffectType_BattleTurnSupplyCostDelta")]
+	MajorBattleFieldGridEffectType_BattleTurnSupplyCostDelta,
+	[OriginalName("MajorBattleFieldGridEffectType_UnoccupiedBattleEffect")]
+	MajorBattleFieldGridEffectType_UnoccupiedBattleEffect,
+	[OriginalName("MajorBattleFieldGridEffectType_UnoccupiedEnemySupport")]
+	MajorBattleFieldGridEffectType_UnoccupiedEnemySupport
+}

@@ -32,7 +32,7 @@ public sealed class RecycleInfo : IMessage<RecycleInfo>, IMessage, IEquatable<Re
 	public static MessageParser<RecycleInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(170);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(173);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -95,14 +95,14 @@ public sealed class RecycleInfo : IMessage<RecycleInfo>, IMessage, IEquatable<Re
 	}
 
 	[DebuggerNonUserCode]
-	public RecycleInfo(RecycleInfo _1)
+	public RecycleInfo(RecycleInfo p1)
 		: this()
 	{
-		MaterialItemId_ = _1.MaterialItemId_;
-		ItemType_ = _1.ItemType_;
-		ItemId_ = _1.ItemId_;
-		Count_ = _1.Count_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MaterialItemId_ = p1.MaterialItemId_;
+		ItemType_ = p1.ItemType_;
+		ItemId_ = p1.ItemId_;
+		Count_ = p1.Count_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class RecycleInfo : IMessage<RecycleInfo>, IMessage, IEquatable<Re
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as RecycleInfo);
+		return Equals(p1 as RecycleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(RecycleInfo _1)
+	public bool Equals(RecycleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MaterialItemId != _1.MaterialItemId)
+		if (MaterialItemId != p1.MaterialItemId)
 		{
 			return false;
 		}
-		if (ItemType != _1.ItemType)
+		if (ItemType != p1.ItemType)
 		{
 			return false;
 		}
-		if (ItemId != _1.ItemId)
+		if (ItemId != p1.ItemId)
 		{
 			return false;
 		}
-		if (Count != _1.Count)
+		if (Count != p1.Count)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class RecycleInfo : IMessage<RecycleInfo>, IMessage, IEquatable<Re
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MaterialItemId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MaterialItemId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MaterialItemId);
 		}
 		if (ItemType != ItemType.ItemType_Unknow)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteEnum((int)ItemType);
+			p1.WriteRawTag(16);
+			p1.WriteEnum((int)ItemType);
 		}
 		if (ItemId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ItemId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ItemId);
 		}
 		if (Count != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Count);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Count);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class RecycleInfo : IMessage<RecycleInfo>, IMessage, IEquatable<Re
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(RecycleInfo _1)
+	public void MergeFrom(RecycleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MaterialItemId != 0)
+			if (p1.MaterialItemId != 0)
 			{
-				MaterialItemId = _1.MaterialItemId;
+				MaterialItemId = p1.MaterialItemId;
 			}
-			if (_1.ItemType != ItemType.ItemType_Unknow)
+			if (p1.ItemType != ItemType.ItemType_Unknow)
 			{
-				ItemType = _1.ItemType;
+				ItemType = p1.ItemType;
 			}
-			if (_1.ItemId != 0)
+			if (p1.ItemId != 0)
 			{
-				ItemId = _1.ItemId;
+				ItemId = p1.ItemId;
 			}
-			if (_1.Count != 0)
+			if (p1.Count != 0)
 			{
-				Count = _1.Count;
+				Count = p1.Count;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MaterialItemId = _1.ReadInt32();
+				MaterialItemId = p1.ReadInt32();
 				break;
 			case 16u:
-				ItemType_ = (ItemType)_1.ReadEnum();
+				ItemType_ = (ItemType)p1.ReadEnum();
 				break;
 			case 24u:
-				ItemId = _1.ReadInt32();
+				ItemId = p1.ReadInt32();
 				break;
 			case 32u:
-				Count = _1.ReadInt32();
+				Count = p1.ReadInt32();
 				break;
 			}
 		}

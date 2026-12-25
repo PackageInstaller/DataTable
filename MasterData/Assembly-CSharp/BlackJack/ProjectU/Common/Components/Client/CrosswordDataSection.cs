@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class CrosswordDataSection : CrosswordDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		CrosswordDataSectionNtf crosswordDataSectionNtf = _1 as CrosswordDataSectionNtf;
-		_0024Kcb((ushort)crosswordDataSectionNtf.Version, (ushort)crosswordDataSectionNtf.Version);
+		CrosswordDataSectionNtf crosswordDataSectionNtf = p1 as CrosswordDataSectionNtf;
+		_0024PCb((ushort)crosswordDataSectionNtf.Version, (ushort)crosswordDataSectionNtf.Version);
 		foreach (int crosswordAnswerId in crosswordDataSectionNtf.CrosswordAnswerIds)
 		{
 			m_answerIds.Add(crosswordAnswerId);

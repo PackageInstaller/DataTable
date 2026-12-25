@@ -71,13 +71,13 @@ public sealed class GetBattleReportWallInfoAck : IMessage<GetBattleReportWallInf
 	}
 
 	[DebuggerNonUserCode]
-	public GetBattleReportWallInfoAck(GetBattleReportWallInfoAck _1)
+	public GetBattleReportWallInfoAck(GetBattleReportWallInfoAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		DailyInfos_ = _1.DailyInfos_.Clone();
-		WeeklyInfo_ = ((_1.WeeklyInfo_ != null) ? _1.WeeklyInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		DailyInfos_ = p1.DailyInfos_.Clone();
+		WeeklyInfo_ = ((p1.WeeklyInfo_ != null) ? p1.WeeklyInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class GetBattleReportWallInfoAck : IMessage<GetBattleReportWallInf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GetBattleReportWallInfoAck);
+		return Equals(p1 as GetBattleReportWallInfoAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GetBattleReportWallInfoAck _1)
+	public bool Equals(GetBattleReportWallInfoAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!DailyInfos_.Equals(_1.DailyInfos_))
+		if (!DailyInfos_.Equals(p1.DailyInfos_))
 		{
 			return false;
 		}
-		if (!object.Equals(WeeklyInfo, _1.WeeklyInfo))
+		if (!object.Equals(WeeklyInfo, p1.WeeklyInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class GetBattleReportWallInfoAck : IMessage<GetBattleReportWallInf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
-		DailyInfos_.WriteTo(_1, _repeated_DailyInfos_codec);
+		DailyInfos_.WriteTo(p1, _repeated_DailyInfos_codec);
 		if (WeeklyInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(WeeklyInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(WeeklyInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,51 +185,51 @@ public sealed class GetBattleReportWallInfoAck : IMessage<GetBattleReportWallInf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GetBattleReportWallInfoAck _1)
+	public void MergeFrom(GetBattleReportWallInfoAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		DailyInfos_.Add(_1.DailyInfos_);
-		if (_1.WeeklyInfo_ != null)
+		DailyInfos_.Add(p1.DailyInfos_);
+		if (p1.WeeklyInfo_ != null)
 		{
 			if (WeeklyInfo_ == null)
 			{
 				WeeklyInfo_ = new ProBattleReportWallWeeklyInfo();
 			}
-			WeeklyInfo.MergeFrom(_1.WeeklyInfo);
+			WeeklyInfo.MergeFrom(p1.WeeklyInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
-				DailyInfos_.AddEntriesFrom(_1, _repeated_DailyInfos_codec);
+				DailyInfos_.AddEntriesFrom(p1, _repeated_DailyInfos_codec);
 				break;
 			case 26u:
 				if (WeeklyInfo_ == null)
 				{
 					WeeklyInfo_ = new ProBattleReportWallWeeklyInfo();
 				}
-				_1.ReadMessage(WeeklyInfo_);
+				p1.ReadMessage(WeeklyInfo_);
 				break;
 			}
 		}

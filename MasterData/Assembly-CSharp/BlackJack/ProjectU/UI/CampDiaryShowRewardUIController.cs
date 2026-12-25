@@ -34,9 +34,9 @@ public class CampDiaryShowRewardUIController : UIControllerBase
 
 	protected ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -45,7 +45,7 @@ public class CampDiaryShowRewardUIController : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra("Show");
 		m_rewardNext.Clear();
 		m_rewardHad.Clear();
-		int num = m_playerContext.GamePlayer._0024ulD();
+		int num = m_playerContext.GamePlayer._0024wmD();
 		Dictionary<int, ConfigDataPlayerCampLevelInfo> allConfigDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetAllConfigDataPlayerCampLevelInfo();
 		int num2 = 0;
 		foreach (KeyValuePair<int, ConfigDataPlayerCampLevelInfo> item in allConfigDataPlayerCampLevelInfo)
@@ -68,18 +68,18 @@ public class CampDiaryShowRewardUIController : UIControllerBase
 		}
 		foreach (ConfigDataPlayerCampLevelInfo item3 in m_rewardNext)
 		{
-			bool  = false;
+			bool p = false;
 			if (item3.Reward > 0)
 			{
-				m_pool.Allocate(out ).UpdateView(item3);
+				m_pool.Allocate(out p).UpdateView(item3);
 			}
 		}
 		foreach (ConfigDataPlayerCampLevelInfo item4 in m_rewardHad)
 		{
-			bool _2 = false;
+			bool p2 = false;
 			if (item4.Reward > 0)
 			{
-				m_pool.Allocate(out _2).UpdateView(item4);
+				m_pool.Allocate(out p2).UpdateView(item4);
 			}
 		}
 	}
@@ -87,6 +87,6 @@ public class CampDiaryShowRewardUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		m_pool.Setup(m_part3, m_content);
-		m_part3.SetActiveSafely(_1: false);
+		m_part3.SetActiveSafely(p2: false);
 	}
 }

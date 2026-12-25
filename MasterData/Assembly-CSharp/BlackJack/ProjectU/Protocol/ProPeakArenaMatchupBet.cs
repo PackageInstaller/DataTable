@@ -95,14 +95,14 @@ public sealed class ProPeakArenaMatchupBet : IMessage<ProPeakArenaMatchupBet>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaMatchupBet(ProPeakArenaMatchupBet _1)
+	public ProPeakArenaMatchupBet(ProPeakArenaMatchupBet p1)
 		: this()
 	{
-		MatchupId_ = _1.MatchupId_;
-		UserId_ = _1.UserId_;
-		Jetton_ = _1.Jetton_;
-		Settled_ = _1.Settled_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MatchupId_ = p1.MatchupId_;
+		UserId_ = p1.UserId_;
+		Jetton_ = p1.Jetton_;
+		Settled_ = p1.Settled_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProPeakArenaMatchupBet : IMessage<ProPeakArenaMatchupBet>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaMatchupBet);
+		return Equals(p1 as ProPeakArenaMatchupBet);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaMatchupBet _1)
+	public bool Equals(ProPeakArenaMatchupBet p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MatchupId != _1.MatchupId)
+		if (MatchupId != p1.MatchupId)
 		{
 			return false;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (Jetton != _1.Jetton)
+		if (Jetton != p1.Jetton)
 		{
 			return false;
 		}
-		if (Settled != _1.Settled)
+		if (Settled != p1.Settled)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProPeakArenaMatchupBet : IMessage<ProPeakArenaMatchupBet>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MatchupId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MatchupId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MatchupId);
 		}
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(18);
+			p1.WriteString(UserId);
 		}
 		if (Jetton != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Jetton);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Jetton);
 		}
 		if (Settled)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(Settled);
+			p1.WriteRawTag(32);
+			p1.WriteBool(Settled);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProPeakArenaMatchupBet : IMessage<ProPeakArenaMatchupBet>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaMatchupBet _1)
+	public void MergeFrom(ProPeakArenaMatchupBet p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MatchupId != 0)
+			if (p1.MatchupId != 0)
 			{
-				MatchupId = _1.MatchupId;
+				MatchupId = p1.MatchupId;
 			}
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.Jetton != 0)
+			if (p1.Jetton != 0)
 			{
-				Jetton = _1.Jetton;
+				Jetton = p1.Jetton;
 			}
-			if (_1.Settled)
+			if (p1.Settled)
 			{
-				Settled = _1.Settled;
+				Settled = p1.Settled;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MatchupId = _1.ReadInt32();
+				MatchupId = p1.ReadInt32();
 				break;
 			case 18u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 24u:
-				Jetton = _1.ReadInt32();
+				Jetton = p1.ReadInt32();
 				break;
 			case 32u:
-				Settled = _1.ReadBool();
+				Settled = p1.ReadBool();
 				break;
 			}
 		}

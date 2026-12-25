@@ -89,15 +89,15 @@ public sealed class ConfigDataCelebrifyStoryConditionInfo : IMessage<ConfigDataC
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCelebrifyStoryConditionInfo(ConfigDataCelebrifyStoryConditionInfo _1)
+	public ConfigDataCelebrifyStoryConditionInfo(ConfigDataCelebrifyStoryConditionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PropConds_ = _1.PropConds_.Clone();
-		EventConds_ = _1.EventConds_.Clone();
-		GameTimes_ = _1.GameTimes_;
-		OriginConds_ = _1.OriginConds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PropConds_ = p1.PropConds_.Clone();
+		EventConds_ = p1.EventConds_.Clone();
+		GameTimes_ = p1.GameTimes_;
+		OriginConds_ = p1.OriginConds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -107,43 +107,43 @@ public sealed class ConfigDataCelebrifyStoryConditionInfo : IMessage<ConfigDataC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCelebrifyStoryConditionInfo);
+		return Equals(p1 as ConfigDataCelebrifyStoryConditionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCelebrifyStoryConditionInfo _1)
+	public bool Equals(ConfigDataCelebrifyStoryConditionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!PropConds_.Equals(_1.PropConds_))
+		if (!PropConds_.Equals(p1.PropConds_))
 		{
 			return false;
 		}
-		if (!EventConds_.Equals(_1.EventConds_))
+		if (!EventConds_.Equals(p1.EventConds_))
 		{
 			return false;
 		}
-		if (GameTimes != _1.GameTimes)
+		if (GameTimes != p1.GameTimes)
 		{
 			return false;
 		}
-		if (!OriginConds_.Equals(_1.OriginConds_))
+		if (!OriginConds_.Equals(p1.OriginConds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -175,24 +175,24 @@ public sealed class ConfigDataCelebrifyStoryConditionInfo : IMessage<ConfigDataC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		PropConds_.WriteTo(_1, _repeated_PropConds_codec);
-		EventConds_.WriteTo(_1, _repeated_EventConds_codec);
+		PropConds_.WriteTo(p1, _repeated_PropConds_codec);
+		EventConds_.WriteTo(p1, _repeated_EventConds_codec);
 		if (GameTimes != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GameTimes);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GameTimes);
 		}
-		OriginConds_.WriteTo(_1, _repeated_OriginConds_codec);
+		OriginConds_.WriteTo(p1, _repeated_OriginConds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -219,20 +219,20 @@ public sealed class ConfigDataCelebrifyStoryConditionInfo : IMessage<ConfigDataC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCelebrifyStoryConditionInfo _1)
+	public void MergeFrom(ConfigDataCelebrifyStoryConditionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (PropConds_ == CommonFields.DefaultCSPropCondInfos)
 		{
 			PropConds_ = CommonFields.TempCSPropCondInfos;
-			PropConds_.Add(_1.PropConds_);
+			PropConds_.Add(p1.PropConds_);
 			if (PropConds_.Count != 0)
 			{
 				CommonFields.TempCSPropCondInfos = new RepeatedField<CSPropCondInfo>();
@@ -244,12 +244,12 @@ public sealed class ConfigDataCelebrifyStoryConditionInfo : IMessage<ConfigDataC
 		}
 		else
 		{
-			PropConds_.Add(_1.PropConds_);
+			PropConds_.Add(p1.PropConds_);
 		}
 		if (EventConds_ == CommonFields.DefaultCSEventCondInfos)
 		{
 			EventConds_ = CommonFields.TempCSEventCondInfos;
-			EventConds_.Add(_1.EventConds_);
+			EventConds_.Add(p1.EventConds_);
 			if (EventConds_.Count != 0)
 			{
 				CommonFields.TempCSEventCondInfos = new RepeatedField<CSEventCondInfo>();
@@ -261,16 +261,16 @@ public sealed class ConfigDataCelebrifyStoryConditionInfo : IMessage<ConfigDataC
 		}
 		else
 		{
-			EventConds_.Add(_1.EventConds_);
+			EventConds_.Add(p1.EventConds_);
 		}
-		if (_1.GameTimes != 0)
+		if (p1.GameTimes != 0)
 		{
-			GameTimes = _1.GameTimes;
+			GameTimes = p1.GameTimes;
 		}
 		if (OriginConds_ == CommonFields.DefaultCSOriginCondInfos)
 		{
 			OriginConds_ = CommonFields.TempCSOriginCondInfos;
-			OriginConds_.Add(_1.OriginConds_);
+			OriginConds_.Add(p1.OriginConds_);
 			if (OriginConds_.Count != 0)
 			{
 				CommonFields.TempCSOriginCondInfos = new RepeatedField<CSOriginCondInfo>();
@@ -282,30 +282,30 @@ public sealed class ConfigDataCelebrifyStoryConditionInfo : IMessage<ConfigDataC
 		}
 		else
 		{
-			OriginConds_.Add(_1.OriginConds_);
+			OriginConds_.Add(p1.OriginConds_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (PropConds_ == CommonFields.DefaultCSPropCondInfos)
 				{
 					PropConds_ = CommonFields.TempCSPropCondInfos;
-					PropConds_.AddEntriesFrom(_1, _repeated_PropConds_codec);
+					PropConds_.AddEntriesFrom(p1, _repeated_PropConds_codec);
 					if (PropConds_.Count != 0)
 					{
 						CommonFields.TempCSPropCondInfos = new RepeatedField<CSPropCondInfo>();
@@ -317,14 +317,14 @@ public sealed class ConfigDataCelebrifyStoryConditionInfo : IMessage<ConfigDataC
 				}
 				else
 				{
-					PropConds_.AddEntriesFrom(_1, _repeated_PropConds_codec);
+					PropConds_.AddEntriesFrom(p1, _repeated_PropConds_codec);
 				}
 				break;
 			case 34u:
 				if (EventConds_ == CommonFields.DefaultCSEventCondInfos)
 				{
 					EventConds_ = CommonFields.TempCSEventCondInfos;
-					EventConds_.AddEntriesFrom(_1, _repeated_EventConds_codec);
+					EventConds_.AddEntriesFrom(p1, _repeated_EventConds_codec);
 					if (EventConds_.Count != 0)
 					{
 						CommonFields.TempCSEventCondInfos = new RepeatedField<CSEventCondInfo>();
@@ -336,17 +336,17 @@ public sealed class ConfigDataCelebrifyStoryConditionInfo : IMessage<ConfigDataC
 				}
 				else
 				{
-					EventConds_.AddEntriesFrom(_1, _repeated_EventConds_codec);
+					EventConds_.AddEntriesFrom(p1, _repeated_EventConds_codec);
 				}
 				break;
 			case 40u:
-				GameTimes = _1.ReadInt32();
+				GameTimes = p1.ReadInt32();
 				break;
 			case 50u:
 				if (OriginConds_ == CommonFields.DefaultCSOriginCondInfos)
 				{
 					OriginConds_ = CommonFields.TempCSOriginCondInfos;
-					OriginConds_.AddEntriesFrom(_1, _repeated_OriginConds_codec);
+					OriginConds_.AddEntriesFrom(p1, _repeated_OriginConds_codec);
 					if (OriginConds_.Count != 0)
 					{
 						CommonFields.TempCSOriginCondInfos = new RepeatedField<CSOriginCondInfo>();
@@ -358,7 +358,7 @@ public sealed class ConfigDataCelebrifyStoryConditionInfo : IMessage<ConfigDataC
 				}
 				else
 				{
-					OriginConds_.AddEntriesFrom(_1, _repeated_OriginConds_codec);
+					OriginConds_.AddEntriesFrom(p1, _repeated_OriginConds_codec);
 				}
 				break;
 			}

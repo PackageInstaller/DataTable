@@ -33,32 +33,32 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 
 	protected IOperateLog m_operateLog;
 
-	public GamePlayerCompSecretsDailyCopyBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompSecretsDailyCopyBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override void _0024ZVd()
+	public override void _0024Bxd()
 	{
-		base._0024ZVd();
+		base._0024Bxd();
 		if (m_compBasicCtxBase != null)
 		{
 			m_compBasicCtxBase.EventOnDailyRefresh -= () =>
 			{
-				m_dc._0024KfE(0);
-				foreach (SecretsDailyCopyInfo item in m_dc._0024OfE())
+				m_dc._0024bGE(0);
+				foreach (SecretsDailyCopyInfo item in m_dc._0024fGE())
 				{
-					_0024Dle(item.m_copyType);
-					m_dc._0024MfE(item.m_copyType, 0);
+					_0024Sme(item.m_copyType);
+					m_dc._0024dGE(item.m_copyType, 0);
 				}
-				_0024Lfc();
+				_0024ZFc();
 			};
 		}
 		if (m_compResourceBase != null)
 		{
-			m_compResourceBase.MonthCardValidEvent -= delegate
+			m_compResourceBase.MonthCardValidEvent -= (int p1, bool p2) =>
 			{
-				_0024Lfc(_1: true);
+				_0024ZFc(p1: true);
 			};
 		}
 	}
@@ -69,42 +69,42 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		{
 			return false;
 		}
-		m_dc = _0024fQB()._0024Eqd();
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
-		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		m_compDataStatisticsBase = _0024fQB()._0024ypD<IGamePlayerCompDataStatisticsBase>("DataStatistics");
-		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
-		m_compCliqueManualBase = _0024fQB()._0024ypD<IGamePlayerCompCliqueManualBase>("CliqueManual");
-		m_compResourceBase = _0024fQB()._0024ypD<IGamePlayerCompResourceBase>("Resource");
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
-		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compMissionBase = _0024fQB()._0024ypD<IGamePlayerCompMissionBase>("Mission");
-		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_dc = _0024NrB()._0024Grd();
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compBattleBase = _0024NrB()._0024aQD<IGamePlayerCompBattleBase>("Battle");
+		m_compCharacterBase = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		m_compDataStatisticsBase = _0024NrB()._0024aQD<IGamePlayerCompDataStatisticsBase>("DataStatistics");
+		m_compFuncOpenBase = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compBagBase = _0024NrB()._0024aQD<IGamePlayerCompBagBase>("Bag");
+		m_compCliqueManualBase = _0024NrB()._0024aQD<IGamePlayerCompCliqueManualBase>("CliqueManual");
+		m_compResourceBase = _0024NrB()._0024aQD<IGamePlayerCompResourceBase>("Resource");
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
+		m_compOperationalActivityBase = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compMissionBase = _0024NrB()._0024aQD<IGamePlayerCompMissionBase>("Mission");
+		m_compEventPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024Ikd(this);
+		m_compBattleBase._0024Kld(this);
 		m_compBasicCtxBase.EventOnDailyRefresh += () =>
 		{
-			m_dc._0024KfE(0);
-			foreach (SecretsDailyCopyInfo item in m_dc._0024OfE())
+			m_dc._0024bGE(0);
+			foreach (SecretsDailyCopyInfo item in m_dc._0024fGE())
 			{
-				_0024Dle(item.m_copyType);
-				m_dc._0024MfE(item.m_copyType, 0);
+				_0024Sme(item.m_copyType);
+				m_dc._0024dGE(item.m_copyType, 0);
 			}
-			_0024Lfc();
+			_0024ZFc();
 		};
-		m_compResourceBase.MonthCardValidEvent += delegate
+		m_compResourceBase.MonthCardValidEvent += (int p1, bool p2) =>
 		{
-			_0024Lfc(_1: true);
+			_0024ZFc(p1: true);
 		};
 		return true;
 	}
@@ -114,21 +114,21 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		return "SecretsDailyCopy";
 	}
 
-	public bool _0024VXD(SecretsCopyType _1)
+	public bool _0024XYD(SecretsCopyType p1)
 	{
-		return (int)_1 / 100 == 1;
+		return (int)p1 / 100 == 1;
 	}
 
-	public List<int> _0024wXD(SecretsCopyType _1)
+	public List<int> _0024yYD(SecretsCopyType p1)
 	{
-		if (!_0024VXD(_1))
+		if (!_0024XYD(p1))
 		{
 			return null;
 		}
 		List<int> list = new List<int>();
-		DayOfWeek dayOfWeek = m_compBasicCtxBase._0024dID();
+		DayOfWeek dayOfWeek = m_compBasicCtxBase._0024fJD();
 		int item = (int)((dayOfWeek == DayOfWeek.Sunday) ? ((DayOfWeek)7) : dayOfWeek);
-		switch (_1)
+		switch (p1)
 		{
 		case SecretsCopyType.SecretsCopyType_CreateLife:
 			foreach (KeyValuePair<int, ConfigDataCreateLifeInfo> item2 in ConfigDataLoader.Instance.GetAllConfigDataCreateLifeInfo())
@@ -164,23 +164,23 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		return list;
 	}
 
-	public bool _0024WXD(SecretsCopyType _1, int _1)
+	public bool _0024YYD(SecretsCopyType p1, int p2)
 	{
-		if (!_0024VXD(_1))
+		if (!_0024XYD(p1))
 		{
 			return false;
 		}
-		List<int> list = _0024wXD(_1);
-		if (list == null || !list.Contains(_1))
+		List<int> list = _0024yYD(p1);
+		if (list == null || !list.Contains(p2))
 		{
 			return false;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case SecretsCopyType.SecretsCopyType_CreateLife:
 		{
-			ConfigDataCreateLifeLevelInfo configDataCreateLifeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCreateLifeLevelInfo(_1);
-			if (configDataCreateLifeLevelInfo != null && (configDataCreateLifeLevelInfo.PreLevel == 0 || (configDataCreateLifeLevelInfo.PreLevel > 0 && _0024YXD(_1, configDataCreateLifeLevelInfo.PreLevel))))
+			ConfigDataCreateLifeLevelInfo configDataCreateLifeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCreateLifeLevelInfo(p2);
+			if (configDataCreateLifeLevelInfo != null && (configDataCreateLifeLevelInfo.PreLevel == 0 || (configDataCreateLifeLevelInfo.PreLevel > 0 && _0024AzD(p1, configDataCreateLifeLevelInfo.PreLevel))))
 			{
 				return true;
 			}
@@ -188,11 +188,11 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		}
 		case SecretsCopyType.SecretsCopyType_SpiritLight:
 		{
-			ConfigDataSpiritLightLevelInfo configDataSpiritLightLevelInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(_1);
+			ConfigDataSpiritLightLevelInfo configDataSpiritLightLevelInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(p2);
 			if (configDataSpiritLightLevelInfo != null)
 			{
-				bool num = configDataSpiritLightLevelInfo.PreLevel == 0 || (configDataSpiritLightLevelInfo.PreLevel > 0 && _0024YXD(_1, configDataSpiritLightLevelInfo.PreLevel));
-				bool flag = configDataSpiritLightLevelInfo.OpenPlayerLevel == 0 || (configDataSpiritLightLevelInfo.OpenPlayerLevel > 0 && m_compBasicCtxBase._0024uiD() >= configDataSpiritLightLevelInfo.OpenPlayerLevel);
+				bool num = configDataSpiritLightLevelInfo.PreLevel == 0 || (configDataSpiritLightLevelInfo.PreLevel > 0 && _0024AzD(p1, configDataSpiritLightLevelInfo.PreLevel));
+				bool flag = configDataSpiritLightLevelInfo.OpenPlayerLevel == 0 || (configDataSpiritLightLevelInfo.OpenPlayerLevel > 0 && m_compBasicCtxBase._0024wjD() >= configDataSpiritLightLevelInfo.OpenPlayerLevel);
 				if (num & flag)
 				{
 					return true;
@@ -202,8 +202,8 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		}
 		case SecretsCopyType.SecretsCopyType_ArrestWarrant:
 		{
-			ConfigDataArrestWarrantLevelInfo configDataArrestWarrantLevelInfo = ConfigDataLoader.Instance.GetConfigDataArrestWarrantLevelInfo(_1);
-			if (configDataArrestWarrantLevelInfo != null && (configDataArrestWarrantLevelInfo.OpenPlayerLevel == 0 || (configDataArrestWarrantLevelInfo.OpenPlayerLevel > 0 && m_compBasicCtxBase._0024uiD() >= configDataArrestWarrantLevelInfo.OpenPlayerLevel)))
+			ConfigDataArrestWarrantLevelInfo configDataArrestWarrantLevelInfo = ConfigDataLoader.Instance.GetConfigDataArrestWarrantLevelInfo(p2);
+			if (configDataArrestWarrantLevelInfo != null && (configDataArrestWarrantLevelInfo.OpenPlayerLevel == 0 || (configDataArrestWarrantLevelInfo.OpenPlayerLevel > 0 && m_compBasicCtxBase._0024wjD() >= configDataArrestWarrantLevelInfo.OpenPlayerLevel)))
 			{
 				return true;
 			}
@@ -211,8 +211,8 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		}
 		case SecretsCopyType.SecretsCopyType_ExpInstance:
 		{
-			ConfigDataExpInstanceLevelInfo configDataExpInstanceLevelInfo = ConfigDataLoader.Instance.GetConfigDataExpInstanceLevelInfo(_1);
-			if (configDataExpInstanceLevelInfo != null && (configDataExpInstanceLevelInfo.OpenPlayerLevel == 0 || (configDataExpInstanceLevelInfo.OpenPlayerLevel > 0 && m_compBasicCtxBase._0024uiD() >= configDataExpInstanceLevelInfo.OpenPlayerLevel)))
+			ConfigDataExpInstanceLevelInfo configDataExpInstanceLevelInfo = ConfigDataLoader.Instance.GetConfigDataExpInstanceLevelInfo(p2);
+			if (configDataExpInstanceLevelInfo != null && (configDataExpInstanceLevelInfo.OpenPlayerLevel == 0 || (configDataExpInstanceLevelInfo.OpenPlayerLevel > 0 && m_compBasicCtxBase._0024wjD() >= configDataExpInstanceLevelInfo.OpenPlayerLevel)))
 			{
 				return true;
 			}
@@ -222,21 +222,21 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		return false;
 	}
 
-	public List<int> _0024xXD(SecretsCopyType _1)
+	public List<int> _0024zYD(SecretsCopyType p1)
 	{
 		List<int> list = new List<int>();
-		List<int> list2 = _0024wXD(_1);
+		List<int> list2 = _0024yYD(p1);
 		if (list2 == null || list2.Count == 0)
 		{
 			return list;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case SecretsCopyType.SecretsCopyType_CreateLife:
 			foreach (int item in list2)
 			{
 				ConfigDataCreateLifeLevelInfo configDataCreateLifeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCreateLifeLevelInfo(item);
-				if (configDataCreateLifeLevelInfo != null && (configDataCreateLifeLevelInfo.PreLevel == 0 || (configDataCreateLifeLevelInfo.PreLevel > 0 && _0024YXD(_1, configDataCreateLifeLevelInfo.PreLevel))))
+				if (configDataCreateLifeLevelInfo != null && (configDataCreateLifeLevelInfo.PreLevel == 0 || (configDataCreateLifeLevelInfo.PreLevel > 0 && _0024AzD(p1, configDataCreateLifeLevelInfo.PreLevel))))
 				{
 					list.Add(item);
 				}
@@ -248,8 +248,8 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 				ConfigDataSpiritLightLevelInfo configDataSpiritLightLevelInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(item2);
 				if (configDataSpiritLightLevelInfo != null)
 				{
-					bool num = configDataSpiritLightLevelInfo.PreLevel == 0 || (configDataSpiritLightLevelInfo.PreLevel > 0 && _0024YXD(_1, configDataSpiritLightLevelInfo.PreLevel));
-					bool flag = configDataSpiritLightLevelInfo.OpenPlayerLevel == 0 || (configDataSpiritLightLevelInfo.OpenPlayerLevel > 0 && m_compBasicCtxBase._0024uiD() >= configDataSpiritLightLevelInfo.OpenPlayerLevel);
+					bool num = configDataSpiritLightLevelInfo.PreLevel == 0 || (configDataSpiritLightLevelInfo.PreLevel > 0 && _0024AzD(p1, configDataSpiritLightLevelInfo.PreLevel));
+					bool flag = configDataSpiritLightLevelInfo.OpenPlayerLevel == 0 || (configDataSpiritLightLevelInfo.OpenPlayerLevel > 0 && m_compBasicCtxBase._0024wjD() >= configDataSpiritLightLevelInfo.OpenPlayerLevel);
 					if (num & flag)
 					{
 						list.Add(item2);
@@ -261,7 +261,7 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 			foreach (int item3 in list2)
 			{
 				ConfigDataArrestWarrantLevelInfo configDataArrestWarrantLevelInfo = ConfigDataLoader.Instance.GetConfigDataArrestWarrantLevelInfo(item3);
-				if (configDataArrestWarrantLevelInfo != null && (configDataArrestWarrantLevelInfo.OpenPlayerLevel == 0 || (configDataArrestWarrantLevelInfo.OpenPlayerLevel > 0 && m_compBasicCtxBase._0024uiD() >= configDataArrestWarrantLevelInfo.OpenPlayerLevel)))
+				if (configDataArrestWarrantLevelInfo != null && (configDataArrestWarrantLevelInfo.OpenPlayerLevel == 0 || (configDataArrestWarrantLevelInfo.OpenPlayerLevel > 0 && m_compBasicCtxBase._0024wjD() >= configDataArrestWarrantLevelInfo.OpenPlayerLevel)))
 				{
 					list.Add(item3);
 				}
@@ -271,7 +271,7 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 			foreach (int item4 in list2)
 			{
 				ConfigDataExpInstanceLevelInfo configDataExpInstanceLevelInfo = ConfigDataLoader.Instance.GetConfigDataExpInstanceLevelInfo(item4);
-				if (configDataExpInstanceLevelInfo != null && (configDataExpInstanceLevelInfo.OpenPlayerLevel == 0 || (configDataExpInstanceLevelInfo.OpenPlayerLevel > 0 && m_compBasicCtxBase._0024uiD() >= configDataExpInstanceLevelInfo.OpenPlayerLevel)))
+				if (configDataExpInstanceLevelInfo != null && (configDataExpInstanceLevelInfo.OpenPlayerLevel == 0 || (configDataExpInstanceLevelInfo.OpenPlayerLevel > 0 && m_compBasicCtxBase._0024wjD() >= configDataExpInstanceLevelInfo.OpenPlayerLevel)))
 				{
 					list.Add(item4);
 				}
@@ -281,88 +281,88 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		return list;
 	}
 
-	public bool _0024XXD(SecretsCopyType _1, int _1, out int _1, int _1 = 0)
+	public bool _0024ZYD(SecretsCopyType p1, int p2, out int p3, int p4 = 0)
 	{
-		_1 = 0;
-		if (!_0024hfc(_1, _1, out _1))
+		p3 = 0;
+		if (!_0024vFc(p1, p2, out p3))
 		{
 			return false;
 		}
-		if (_1 > 0 && !m_compCliqueManualBase._0024mpD(_1, out _1, out var _))
+		if (p4 > 0 && !m_compCliqueManualBase._0024oqD(p4, out p3, out var _))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024yXD(SecretsCopyType _1, int _1, bool _1, out int _1)
+	public bool _0024azD(SecretsCopyType p1, int p2, bool p3, out int p4)
 	{
-		_1 = 0;
-		if (!_0024hfc(_1, _1, out _1))
+		p4 = 0;
+		if (!_0024vFc(p1, p2, out p4))
 		{
 			return false;
 		}
-		if (_1 == SecretsCopyType.SecretsCopyType_CaveRaid)
+		if (p1 == SecretsCopyType.SecretsCopyType_CaveRaid)
 		{
-			_1 = 5106;
+			p4 = 5106;
 			return false;
 		}
-		if (!_0024YXD(_1, _1))
+		if (!_0024AzD(p1, p2))
 		{
-			_1 = 5102;
+			p4 = 5102;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024YXD(SecretsCopyType _1, int _1)
+	public bool _0024AzD(SecretsCopyType p1, int p2)
 	{
-		return m_dc._0024jfE(_1, _1);
+		return m_dc._0024ZgE(p1, p2);
 	}
 
-	public int _0024zXD(SecretsCopyType _1)
+	public int _0024bzD(SecretsCopyType p1)
 	{
-		if (!_0024VXD(_1))
+		if (!_0024XYD(p1))
 		{
 			return 0;
 		}
-		ConfigDataSecretsDailyInfo secretsDailyInfo = ConfigDataLoader.Instance.GetSecretsDailyInfo(_1);
+		ConfigDataSecretsDailyInfo secretsDailyInfo = ConfigDataLoader.Instance.GetSecretsDailyInfo(p1);
 		if (secretsDailyInfo == null)
 		{
 			return 0;
 		}
-		return secretsDailyInfo.DailyRewardsTimes + _0024ifc(secretsDailyInfo) + _0024Hfc(_1);
+		return secretsDailyInfo.DailyRewardsTimes + _0024wFc(secretsDailyInfo) + _0024VFc(p1);
 	}
 
-	public int _0024ZXD(SecretsCopyType _1)
+	public int _0024BzD(SecretsCopyType p1)
 	{
 		return 0;
 	}
 
-	public int _0024ayD()
+	public int _0024czD()
 	{
-		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_SecretsDailySweepTimes) + _0024Ifc();
+		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_SecretsDailySweepTimes) + _0024WFc();
 	}
 
-	public int _0024AyD()
+	public int _0024CzD()
 	{
-		return _0024ayD();
+		return _0024czD();
 	}
 
-	public int _0024byD(SecretsCopyType _1)
+	public int _0024dzD(SecretsCopyType p1)
 	{
-		return m_dc._0024mfE(_1);
+		return m_dc._0024CGE(p1);
 	}
 
-	public int _0024ByD(SecretsCopyType _1)
+	public int _0024DzD(SecretsCopyType p1)
 	{
-		ConfigDataSecretsDailyInfo secretsDailyInfo = ConfigDataLoader.Instance.GetSecretsDailyInfo(_1);
+		ConfigDataSecretsDailyInfo secretsDailyInfo = ConfigDataLoader.Instance.GetSecretsDailyInfo(p1);
 		if (secretsDailyInfo != null && secretsDailyInfo.TicketItemId > 0)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(secretsDailyInfo.TicketItemId);
 			if (configDataItemInfo != null)
 			{
-				BagItem bagItem = m_compBagBase._0024jhD<BagItem>(configDataItemInfo.ItemType, secretsDailyInfo.TicketItemId);
+				BagItem bagItem = m_compBagBase._0024liD<BagItem>(configDataItemInfo.ItemType, secretsDailyInfo.TicketItemId);
 				if (bagItem != null)
 				{
 					return bagItem.m_count;
@@ -372,26 +372,26 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		return 0;
 	}
 
-	public bool _0024cyD(SecretsCopyType _1, int _1)
+	public bool _0024ezD(SecretsCopyType p1, int p2)
 	{
-		return !_0024YXD(_1, _1);
+		return !_0024AzD(p1, p2);
 	}
 
-	public int _0024CyD(int _1)
+	public int _0024EzD(int p1)
 	{
-		return m_dc._0024pfE(_1);
+		return m_dc._0024FGE(p1);
 	}
 
-	public void _0024Dle(SecretsCopyType _1)
+	public void _0024Sme(SecretsCopyType p1)
 	{
-		m_dc._0024LfE(_1, 0);
+		m_dc._0024cGE(p1, 0);
 	}
 
-	public bool _0024ele(SecretsCopyType _1)
+	public bool _0024tme(SecretsCopyType p1)
 	{
-		IGamePlayerCompEventPipeBase gamePlayerCompEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		IGamePlayerCompEventPipeBase gamePlayerCompEventPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
 		HashSet<int> hashSet = new HashSet<int>();
-		switch (_1)
+		switch (p1)
 		{
 		case SecretsCopyType.SecretsCopyType_CreateLife:
 			foreach (KeyValuePair<int, ConfigDataCreateLifeInfo> item in ConfigDataLoader.Instance.GetAllConfigDataCreateLifeInfo())
@@ -428,112 +428,112 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		}
 		foreach (int item5 in hashSet)
 		{
-			m_dc._0024JfE(_1, item5);
-			gamePlayerCompEventPipeBase._0024QsD(new EnumableGameEvent(GameEventIdDefine.SecretsVictory, (int)_1, item5));
+			m_dc._0024aGE(p1, item5);
+			gamePlayerCompEventPipeBase._0024StD(new EnumableGameEvent(GameEventIdDefine.SecretsVictory, (int)p1, item5));
 		}
 		return true;
 	}
 
-	public bool _0024Ele(SecretsCopyType _1, int _1)
+	public bool _0024Tme(SecretsCopyType p1, int p2)
 	{
 		bool flag = false;
-		if (!_0024VXD(_1))
+		if (!_0024XYD(p1))
 		{
 			return false;
 		}
-		if (!_0024jfc(_1, _1))
+		if (!_0024xFc(p1, p2))
 		{
 			return false;
 		}
-		if ((uint)(_1 - 100) <= 3u)
+		if ((uint)(p1 - 100) <= 3u)
 		{
-			m_dc._0024JfE(_1, _1);
+			m_dc._0024aGE(p1, p2);
 			flag = true;
 		}
 		if (flag)
 		{
-			_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new EnumableGameEvent(GameEventIdDefine.SecretsVictory, (int)_1, _1));
+			_0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe")._0024StD(new EnumableGameEvent(GameEventIdDefine.SecretsVictory, (int)p1, p2));
 		}
 		return flag;
 	}
 
-	protected bool _0024hfc(SecretsCopyType _1, int _1, out int _1)
+	protected bool _0024vFc(SecretsCopyType p1, int p2, out int p3)
 	{
-		_1 = 0;
-		if (!_0024VXD(_1))
+		p3 = 0;
+		if (!_0024XYD(p1))
 		{
-			_1 = 5100;
+			p3 = 5100;
 			return false;
 		}
-		if (!_0024jfc(_1, _1))
+		if (!_0024xFc(p1, p2))
 		{
-			_1 = 5100;
+			p3 = 5100;
 			return false;
 		}
-		if (!_0024WXD(_1, _1))
+		if (!_0024YYD(p1, p2))
 		{
-			_1 = 5103;
+			p3 = 5103;
 			return false;
 		}
-		SecretsDailyCopyCalcConfigInfo secretsDailyCopyCalcConfigInfo = _0024dyD(_1, _1);
-		if (secretsDailyCopyCalcConfigInfo.m_energySuccess > 0 && !m_compBasicCtxBase._0024ZiD(secretsDailyCopyCalcConfigInfo.m_energySuccess))
+		SecretsDailyCopyCalcConfigInfo secretsDailyCopyCalcConfigInfo = _0024fzD(p1, p2);
+		if (secretsDailyCopyCalcConfigInfo.m_energySuccess > 0 && !m_compBasicCtxBase._0024BJD(secretsDailyCopyCalcConfigInfo.m_energySuccess))
 		{
-			_1 = 5105;
+			p3 = 5105;
 			return false;
 		}
-		if (m_compBagBase._0024RhD())
+		if (m_compBagBase._0024TiD())
 		{
-			_1 = 3001;
+			p3 = 3001;
 			return false;
 		}
-		if (_1 == SecretsCopyType.SecretsCopyType_CreateLife && m_compBagBase._0024QhD(BagType.BagType_Soul))
+		if (p1 == SecretsCopyType.SecretsCopyType_CreateLife && m_compBagBase._0024SiD(BagType.BagType_Soul))
 		{
-			_1 = 3015;
+			p3 = 3015;
 			return false;
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024cbe())
 		{
-			_1 = 8946;
+			p3 = 8946;
 			return false;
 		}
 		return true;
 	}
 
-	public int _0024Hfc(SecretsCopyType _1)
+	public int _0024VFc(SecretsCopyType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
-			SecretsCopyType.SecretsCopyType_CreateLife => m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_CreateLifeRewardTimes), 
-			SecretsCopyType.SecretsCopyType_SpiritLight => m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_SpiritLightRewardTimes), 
-			SecretsCopyType.SecretsCopyType_ExpInstance => m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_ExpInstanceRewardTimes), 
+			SecretsCopyType.SecretsCopyType_CreateLife => m_compResourceBase._0024dAe(MonthCardEffectType.MonthCardEffectType_CreateLifeRewardTimes), 
+			SecretsCopyType.SecretsCopyType_SpiritLight => m_compResourceBase._0024dAe(MonthCardEffectType.MonthCardEffectType_SpiritLightRewardTimes), 
+			SecretsCopyType.SecretsCopyType_ExpInstance => m_compResourceBase._0024dAe(MonthCardEffectType.MonthCardEffectType_ExpInstanceRewardTimes), 
 			_ => 0, 
 		};
 	}
 
-	private int _0024ifc(ConfigDataSecretsDailyInfo _1)
+	private int _0024wFc(ConfigDataSecretsDailyInfo p1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(_1.ActivityDailyRewardsId);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(m_compBasicCtxBase._0024NTd()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024XZD(p1.ActivityDailyRewardsId);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024ike(m_compBasicCtxBase._0024PUd()))
 		{
 			return 0;
 		}
-		return _1.ActivityDailyRewardsTimes;
+		return p1.ActivityDailyRewardsTimes;
 	}
 
-	public int _0024Ifc()
+	public int _0024WFc()
 	{
-		return m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_SecretsDailySweepTime) + _0024fQB()._0024XpD(RectificationFunctionType.AddSecretsSweepCount);
+		return m_compResourceBase._0024dAe(MonthCardEffectType.MonthCardEffectType_SecretsDailySweepTime) + _0024NrB()._0024ZqD(RectificationFunctionType.AddSecretsSweepCount);
 	}
 
-	public SecretsDailyCopyCalcConfigInfo _0024dyD(SecretsCopyType _1, int _1)
+	public SecretsDailyCopyCalcConfigInfo _0024fzD(SecretsCopyType p1, int p2)
 	{
 		SecretsDailyCopyCalcConfigInfo result = default;
-		switch (_1)
+		switch (p1)
 		{
 		case SecretsCopyType.SecretsCopyType_CreateLife:
 		{
-			ConfigDataCreateLifeLevelInfo configDataCreateLifeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCreateLifeLevelInfo(_1);
+			ConfigDataCreateLifeLevelInfo configDataCreateLifeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCreateLifeLevelInfo(p2);
 			if (configDataCreateLifeLevelInfo == null)
 			{
 				break;
@@ -582,7 +582,7 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		}
 		case SecretsCopyType.SecretsCopyType_SpiritLight:
 		{
-			ConfigDataSpiritLightLevelInfo configDataSpiritLightLevelInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(_1);
+			ConfigDataSpiritLightLevelInfo configDataSpiritLightLevelInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(p2);
 			if (configDataSpiritLightLevelInfo == null)
 			{
 				break;
@@ -635,7 +635,7 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		}
 		case SecretsCopyType.SecretsCopyType_ArrestWarrant:
 		{
-			ConfigDataArrestWarrantLevelInfo configDataArrestWarrantLevelInfo = ConfigDataLoader.Instance.GetConfigDataArrestWarrantLevelInfo(_1);
+			ConfigDataArrestWarrantLevelInfo configDataArrestWarrantLevelInfo = ConfigDataLoader.Instance.GetConfigDataArrestWarrantLevelInfo(p2);
 			if (configDataArrestWarrantLevelInfo != null)
 			{
 				result.m_energySuccess = configDataArrestWarrantLevelInfo.EnergySuccess;
@@ -653,7 +653,7 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		}
 		case SecretsCopyType.SecretsCopyType_ExpInstance:
 		{
-			ConfigDataExpInstanceLevelInfo configDataExpInstanceLevelInfo = ConfigDataLoader.Instance.GetConfigDataExpInstanceLevelInfo(_1);
+			ConfigDataExpInstanceLevelInfo configDataExpInstanceLevelInfo = ConfigDataLoader.Instance.GetConfigDataExpInstanceLevelInfo(p2);
 			if (configDataExpInstanceLevelInfo != null)
 			{
 				result.m_energySuccess = configDataExpInstanceLevelInfo.EnergySuccess;
@@ -678,13 +678,13 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		return result;
 	}
 
-	protected bool _0024jfc(SecretsCopyType _1, int _1)
+	protected bool _0024xFc(SecretsCopyType p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case SecretsCopyType.SecretsCopyType_CreateLife:
 		{
-			ConfigDataCreateLifeLevelInfo configDataCreateLifeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCreateLifeLevelInfo(_1);
+			ConfigDataCreateLifeLevelInfo configDataCreateLifeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCreateLifeLevelInfo(p2);
 			if (configDataCreateLifeLevelInfo != null && configDataCreateLifeLevelInfo.m_battleInfo != null)
 			{
 				return true;
@@ -693,7 +693,7 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		}
 		case SecretsCopyType.SecretsCopyType_SpiritLight:
 		{
-			ConfigDataSpiritLightLevelInfo configDataSpiritLightLevelInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(_1);
+			ConfigDataSpiritLightLevelInfo configDataSpiritLightLevelInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(p2);
 			if (configDataSpiritLightLevelInfo != null && configDataSpiritLightLevelInfo.m_battleInfo != null)
 			{
 				return true;
@@ -702,7 +702,7 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		}
 		case SecretsCopyType.SecretsCopyType_ArrestWarrant:
 		{
-			ConfigDataArrestWarrantLevelInfo configDataArrestWarrantLevelInfo = ConfigDataLoader.Instance.GetConfigDataArrestWarrantLevelInfo(_1);
+			ConfigDataArrestWarrantLevelInfo configDataArrestWarrantLevelInfo = ConfigDataLoader.Instance.GetConfigDataArrestWarrantLevelInfo(p2);
 			if (configDataArrestWarrantLevelInfo != null && configDataArrestWarrantLevelInfo.m_battleInfo != null)
 			{
 				return true;
@@ -710,7 +710,7 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 			break;
 		}
 		case SecretsCopyType.SecretsCopyType_ExpInstance:
-			if (ConfigDataLoader.Instance.GetConfigDataExpInstanceLevelInfo(_1) != null)
+			if (ConfigDataLoader.Instance.GetConfigDataExpInstanceLevelInfo(p2) != null)
 			{
 				return true;
 			}
@@ -719,20 +719,20 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		return false;
 	}
 
-	protected int _0024Jfc(SecretsCopyType _1, int _1, int _1 = 0)
+	protected int _0024XFc(SecretsCopyType p1, int p2, int p3 = 0)
 	{
-		int _2;
-		int _3;
-		switch (_1)
+		int p4;
+		int p5;
+		switch (p1)
 		{
 		case SecretsCopyType.SecretsCopyType_CreateLife:
 		{
-			if (_1 > 0)
+			if (p3 > 0)
 			{
-				m_compCliqueManualBase._0024mpD(_1, out _2, out _3);
-				return _3;
+				m_compCliqueManualBase._0024oqD(p3, out p4, out p5);
+				return p5;
 			}
-			ConfigDataCreateLifeLevelInfo configDataCreateLifeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCreateLifeLevelInfo(_1);
+			ConfigDataCreateLifeLevelInfo configDataCreateLifeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCreateLifeLevelInfo(p2);
 			if (configDataCreateLifeLevelInfo != null && configDataCreateLifeLevelInfo.m_battleInfo != null)
 			{
 				return configDataCreateLifeLevelInfo.BattleSceneId;
@@ -741,12 +741,12 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		}
 		case SecretsCopyType.SecretsCopyType_SpiritLight:
 		{
-			if (_1 > 0)
+			if (p3 > 0)
 			{
-				m_compCliqueManualBase._0024mpD(_1, out _2, out _3);
-				return _3;
+				m_compCliqueManualBase._0024oqD(p3, out p4, out p5);
+				return p5;
 			}
-			ConfigDataSpiritLightLevelInfo configDataSpiritLightLevelInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(_1);
+			ConfigDataSpiritLightLevelInfo configDataSpiritLightLevelInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(p2);
 			if (configDataSpiritLightLevelInfo != null && configDataSpiritLightLevelInfo.m_battleInfo != null)
 			{
 				return configDataSpiritLightLevelInfo.BattleSceneId;
@@ -755,7 +755,7 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		}
 		case SecretsCopyType.SecretsCopyType_ArrestWarrant:
 		{
-			ConfigDataArrestWarrantLevelInfo configDataArrestWarrantLevelInfo = ConfigDataLoader.Instance.GetConfigDataArrestWarrantLevelInfo(_1);
+			ConfigDataArrestWarrantLevelInfo configDataArrestWarrantLevelInfo = ConfigDataLoader.Instance.GetConfigDataArrestWarrantLevelInfo(p2);
 			if (configDataArrestWarrantLevelInfo != null && configDataArrestWarrantLevelInfo.m_battleInfo != null)
 			{
 				return configDataArrestWarrantLevelInfo.BattleSceneId;
@@ -764,7 +764,7 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		}
 		case SecretsCopyType.SecretsCopyType_ExpInstance:
 		{
-			ConfigDataExpInstanceLevelInfo configDataExpInstanceLevelInfo = ConfigDataLoader.Instance.GetConfigDataExpInstanceLevelInfo(_1);
+			ConfigDataExpInstanceLevelInfo configDataExpInstanceLevelInfo = ConfigDataLoader.Instance.GetConfigDataExpInstanceLevelInfo(p2);
 			if (configDataExpInstanceLevelInfo != null)
 			{
 				return configDataExpInstanceLevelInfo.BattleSceneId;
@@ -772,18 +772,18 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 			break;
 		}
 		}
-		throw new Exception($"DailyCopyBattleSceneId error SecretsCopyType:{_1}, sectionId:{_1}");
+		throw new Exception($"DailyCopyBattleSceneId error SecretsCopyType:{p1}, sectionId:{p2}");
 	}
 
-	protected int _0024kfc(int _1, List<int> _1)
+	protected int _0024yFc(int p1, List<int> p2)
 	{
-		ConfigDataArrestWarrantLevelInfo configDataArrestWarrantLevelInfo = ConfigDataLoader.Instance.GetConfigDataArrestWarrantLevelInfo(_1);
-		if (configDataArrestWarrantLevelInfo == null || _1 == null || _1.Count == 0)
+		ConfigDataArrestWarrantLevelInfo configDataArrestWarrantLevelInfo = ConfigDataLoader.Instance.GetConfigDataArrestWarrantLevelInfo(p1);
+		if (configDataArrestWarrantLevelInfo == null || p2 == null || p2.Count == 0)
 		{
 			return 0;
 		}
 		int num = 0;
-		foreach (int charId in _1)
+		foreach (int charId in p2)
 		{
 			ConfigDataBanditInfo configDataBanditInfo = configDataArrestWarrantLevelInfo.m_banditInfos.Find((ConfigDataBanditInfo configDataBanditInfo2) => configDataBanditInfo2.CharId == charId);
 			if (configDataBanditInfo != null)
@@ -794,15 +794,15 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		return num;
 	}
 
-	protected int _0024Kfc(int _1, List<int> _1)
+	protected int _0024YFc(int p1, List<int> p2)
 	{
-		ConfigDataArrestWarrantLevelInfo configDataArrestWarrantLevelInfo = ConfigDataLoader.Instance.GetConfigDataArrestWarrantLevelInfo(_1);
-		if (configDataArrestWarrantLevelInfo == null || _1 == null || _1.Count == 0)
+		ConfigDataArrestWarrantLevelInfo configDataArrestWarrantLevelInfo = ConfigDataLoader.Instance.GetConfigDataArrestWarrantLevelInfo(p1);
+		if (configDataArrestWarrantLevelInfo == null || p2 == null || p2.Count == 0)
 		{
 			return 0;
 		}
 		int num = 0;
-		foreach (int charId in _1)
+		foreach (int charId in p2)
 		{
 			if (configDataArrestWarrantLevelInfo.m_banditInfos.Find((ConfigDataBanditInfo configDataBanditInfo) => configDataBanditInfo.CharId == charId) != null)
 			{
@@ -812,52 +812,52 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		return num;
 	}
 
-	protected void _0024lfc(SecretsCopyType _1, int _1, int _1 = 0)
+	protected void _0024zFc(SecretsCopyType p1, int p2, int p3 = 0)
 	{
-		int num = _0024Jfc(_1, _1, _1);
-		m_compBattleBase._0024JJd(_1._0024nKb(), _1, num, _1);
-		m_operateLog.OutputFightOperateLog(_1, _1._0024nKb(), BattleControlType.BattleControlType_Mone, BattleResult.Start);
+		int num = _0024XFc(p1, p2, p3);
+		m_compBattleBase._0024LKd(p1._0024tlb(), p2, num, p3);
+		m_operateLog.OutputFightOperateLog(p2, p1._0024tlb(), BattleControlType.BattleControlType_Mone, BattleResult.Start);
 	}
 
-	public void _0024fle(SecretsCopyType _1, int _1, bool _1, List<int> _1, List<int> _1, List<int> _1, List<int> _1, bool _1, bool _1, bool _1, bool _1, int _1 = 0)
+	public void _0024ume(SecretsCopyType p1, int p2, bool p3, List<int> p4, List<int> p5, List<int> p6, List<int> p7, bool p8, bool p9, bool p10, bool p11, int p12 = 0)
 	{
-		SecretsDailyCopyCalcConfigInfo secretsDailyCopyCalcConfigInfo = _0024dyD(_1, _1);
-		bool flag = _0024cyD(_1, _1);
-		IGamePlayerCompEventPipeBase gamePlayerCompEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		if (_1)
+		SecretsDailyCopyCalcConfigInfo secretsDailyCopyCalcConfigInfo = _0024fzD(p1, p2);
+		bool flag = _0024ezD(p1, p2);
+		IGamePlayerCompEventPipeBase gamePlayerCompEventPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		if (p3)
 		{
-			if (!_1 && !_1)
+			if (!p8 && !p10)
 			{
-				if (_1 != null)
+				if (p6 != null)
 				{
-					foreach (int item in _1)
+					foreach (int item in p6)
 					{
-						m_compBattleBase._0024zJd(item);
+						m_compBattleBase._0024bld(item);
 					}
 				}
-				if (_1 != null)
+				if (p7 != null)
 				{
-					foreach (int item2 in _1)
+					foreach (int item2 in p7)
 					{
-						m_compBattleBase._0024WJd(item2);
+						m_compBattleBase._0024YKd(item2);
 					}
 				}
 			}
-			m_compBasicCtxBase._0024BjD(-secretsDailyCopyCalcConfigInfo.m_energySuccess, _1._0024MKb(), _1: true, _1.ToString());
-			m_compBasicCtxBase._0024bjD(secretsDailyCopyCalcConfigInfo.m_addPlayerExp, _1._0024MKb(), _1.ToString());
+			m_compBasicCtxBase._0024DkD(-secretsDailyCopyCalcConfigInfo.m_energySuccess, p1._0024Slb(), p3: true, p2.ToString());
+			m_compBasicCtxBase._0024dkD(secretsDailyCopyCalcConfigInfo.m_addPlayerExp, p1._0024Slb(), p2.ToString());
 			int num = 0;
-			if (_1 == SecretsCopyType.SecretsCopyType_ArrestWarrant)
+			if (p1 == SecretsCopyType.SecretsCopyType_ArrestWarrant)
 			{
-				if (_1)
+				if (p8)
 				{
-					num = _0024CyD(_1);
+					num = _0024EzD(p2);
 				}
 				else
 				{
-					num = _0024kfc(_1, _1);
-					if (num > _0024CyD(_1))
+					num = _0024yFc(p2, p5);
+					if (num > _0024EzD(p2))
 					{
-						m_dc._0024PfE(_1, num);
+						m_dc._0024gGE(p2, num);
 					}
 				}
 			}
@@ -867,203 +867,203 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 			}
 			if (num > 0)
 			{
-				m_compBasicCtxBase._0024eID(CurrencyType.CurrencyType_Gold, num, _1._0024MKb(), _1.ToString());
+				m_compBasicCtxBase._0024gJD(CurrencyType.CurrencyType_Gold, num, p1._0024Slb(), p2.ToString());
 			}
-			if (_1 != null && _1.Count > 0)
+			if (p4 != null && p4.Count > 0)
 			{
-				foreach (int item3 in _1)
+				foreach (int item3 in p4)
 				{
-					m_compCharacterBase._0024smD(item3, secretsDailyCopyCalcConfigInfo.m_addCharExp, _1._0024MKb());
+					m_compCharacterBase._0024unD(item3, secretsDailyCopyCalcConfigInfo.m_addCharExp, p1._0024Slb());
 				}
 			}
-			if (!_1)
+			if (!p10)
 			{
-				m_dc._0024JfE(_1, _1);
+				m_dc._0024aGE(p1, p2);
 			}
-			if (!_1 && (!flag | _1) && _0024ZXD(_1) > 0)
+			if (!p11 && (!flag | p10) && _0024BzD(p1) > 0)
 			{
-				_0024DyD(_1);
+				_0024FzD(p1);
 			}
-			if (_1 && !_1)
+			if (p8 && !p9)
 			{
-				m_dc._0024KfE(m_dc._0024kfE() + 1);
+				m_dc._0024bGE(m_dc._0024AGE() + 1);
 			}
-			gamePlayerCompEventPipeBase._0024QsD(new EnumableGameEvent(GameEventIdDefine.SecretsVictory, (int)_1, _1, _1 ? 1 : 0, _1 ? 1 : 0, 0, 0, _1));
+			gamePlayerCompEventPipeBase._0024StD(new EnumableGameEvent(GameEventIdDefine.SecretsVictory, (int)p1, p2, p8 ? 1 : 0, p10 ? 1 : 0, 0, 0, p4));
 		}
 		else
 		{
-			m_compBasicCtxBase._0024BjD(-secretsDailyCopyCalcConfigInfo.m_energyFail, _1._0024MKb(), _1: true, _1.ToString());
+			m_compBasicCtxBase._0024DkD(-secretsDailyCopyCalcConfigInfo.m_energyFail, p1._0024Slb(), p3: true, p2.ToString());
 		}
-		m_dc._0024MfE(_1, m_dc._0024mfE(_1) + 1);
-		if (_1 == SecretsCopyType.SecretsCopyType_ArrestWarrant)
+		m_dc._0024dGE(p1, m_dc._0024CGE(p1) + 1);
+		if (p1 == SecretsCopyType.SecretsCopyType_ArrestWarrant)
 		{
-			int num2 = _0024Kfc(_1, _1);
+			int num2 = _0024YFc(p2, p5);
 			if (num2 > 0)
 			{
-				gamePlayerCompEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ArrestWarrantDefeat, num2));
+				gamePlayerCompEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.ArrestWarrantDefeat, num2));
 			}
 		}
-		if (!_1)
+		if (!p8)
 		{
-			m_compBattleBase._0024pJd();
+			m_compBattleBase._0024rKd();
 		}
 	}
 
-	public void _0024Fle(SecretsCopyType _1, int _1)
+	public void _0024Ume(SecretsCopyType p1, int p2)
 	{
-		m_dc._0024ofE(_1, _1);
+		m_dc._0024EGE(p1, p2);
 	}
 
-	public void _0024DyD(SecretsCopyType _1)
+	public void _0024FzD(SecretsCopyType p1)
 	{
-		int num = m_dc._0024lfE(_1);
-		if (_0024zXD(_1) > num)
+		int num = m_dc._0024BGE(p1);
+		if (_0024bzD(p1) > num)
 		{
-			m_dc._0024LfE(_1, num + 1);
+			m_dc._0024cGE(p1, num + 1);
 			return;
 		}
-		if (m_dc._0024NfE(_1) > 0)
+		if (m_dc._0024eGE(p1) > 0)
 		{
-			m_dc._0024ofE(_1, -1);
+			m_dc._0024EGE(p1, -1);
 			return;
 		}
-		_0024HQB("GamePlayerCompSecretsDailyCopyBase::ReduceSecretsDailyRewardTimes GetSecretsDailyRemainRewardTimes Err. totalTime={0} remainTimes={1}", _0024zXD(_1), _0024ZXD(_1));
+		_0024qrB("GamePlayerCompSecretsDailyCopyBase::ReduceSecretsDailyRewardTimes GetSecretsDailyRemainRewardTimes Err. totalTime={0} remainTimes={1}", _0024bzD(p1), _0024BzD(p1));
 	}
 
-	protected void _0024Lfc(bool _1 = false)
+	protected void _0024ZFc(bool p1 = false)
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_MonthCardArrestWarrantDailyTaskInc);
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(configDataConfigableConstInt);
 		if (configDataConfigableConstInt <= 0 || configDataMissionInfo == null)
 		{
-			_0024HQB("UpdateMonthCardArrestWarrantTask - MonthCardArrestWarrantDailyTaskInc const value not defined, or missioninfo not defined");
+			_0024qrB("UpdateMonthCardArrestWarrantTask - MonthCardArrestWarrantDailyTaskInc const value not defined, or missioninfo not defined");
 			return;
 		}
 		bool flag = false;
-		if (m_compMissionBase._0024MXD(configDataConfigableConstInt))
+		if (m_compMissionBase._0024OYD(configDataConfigableConstInt))
 		{
 			flag = true;
 		}
-		else if (m_compMissionBase._0024rxD(configDataConfigableConstInt))
+		else if (m_compMissionBase._0024tyD(configDataConfigableConstInt))
 		{
 			flag = true;
 		}
 		if (flag)
 		{
-			if (_1)
+			if (p1)
 			{
 				return;
 			}
-			m_compMissionBase._0024uhe(configDataConfigableConstInt);
+			m_compMissionBase._0024jIe(configDataConfigableConstInt);
 			flag = false;
 		}
-		if (m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_ArrestWarrantDailyTaskInc) <= 0)
+		if (m_compResourceBase._0024dAe(MonthCardEffectType.MonthCardEffectType_ArrestWarrantDailyTaskInc) <= 0)
 		{
 			return;
 		}
-		if (!m_compMissionBase._0024TXD(configDataConfigableConstInt, out var _, out var _3, _1: false))
+		if (!m_compMissionBase._0024VYD(configDataConfigableConstInt, out var _, out var p3, p4: false))
 		{
-			if (_3 != 4601)
+			if (p3 != 4601)
 			{
-				_0024HQB("UpdateMonthCardArrestWarrantTask mission:{0} Accept failed, err:{1}", configDataConfigableConstInt, _3);
+				_0024qrB("UpdateMonthCardArrestWarrantTask mission:{0} Accept failed, err:{1}", configDataConfigableConstInt, p3);
 			}
 		}
 		else
 		{
-			_0024gQB("UpdateMonthCardArrestWarrantTask mission:{0} accepted", configDataConfigableConstInt);
+			_0024OrB("UpdateMonthCardArrestWarrantTask mission:{0} accepted", configDataConfigableConstInt);
 		}
 	}
 
-	public bool _0024eyD(int _1, int _1, out int _1)
+	public bool _0024gzD(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		ConfigDataSpiritLightInfo configDataSpiritLightInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightInfo(_1);
+		p3 = 0;
+		ConfigDataSpiritLightInfo configDataSpiritLightInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightInfo(p1);
 		if (configDataSpiritLightInfo == null)
 		{
-			_1 = -33;
+			p3 = -33;
 			return false;
 		}
-		if (_1 <= 0)
+		if (p2 <= 0)
 		{
-			_1 = -33;
+			p3 = -33;
 			return false;
 		}
-		int num = configDataSpiritLightInfo.SweepEnergy * _1;
-		if (!m_compBasicCtxBase._0024ZiD(num))
+		int p4 = configDataSpiritLightInfo.SweepEnergy * p2;
+		if (!m_compBasicCtxBase._0024BJD(p4))
 		{
-			_1 = 2005;
+			p3 = 2005;
 			return false;
 		}
-		if (m_compBagBase._0024RhD())
+		if (m_compBagBase._0024TiD())
 		{
-			_1 = 3001;
+			p3 = 3001;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024mfc(int _1, int _1)
+	protected void _0024agc(int p1, int p2)
 	{
-		ConfigDataSpiritLightInfo configDataSpiritLightInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightInfo(_1);
-		int num = _1 * configDataSpiritLightInfo.SweepEnergy;
-		m_compBasicCtxBase._0024BjD(-num, SecretsCopyType.SecretsCopyType_SpiritLight._0024MKb(), _1: true, _1.ToString());
+		ConfigDataSpiritLightInfo configDataSpiritLightInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightInfo(p1);
+		int num = p2 * configDataSpiritLightInfo.SweepEnergy;
+		m_compBasicCtxBase._0024DkD(-num, SecretsCopyType.SecretsCopyType_SpiritLight._0024Slb(), p3: true, p1.ToString());
 		if (configDataSpiritLightInfo.PlayerExp > 0)
 		{
-			m_compBasicCtxBase._0024bjD(_1 * configDataSpiritLightInfo.PlayerExp, GameFunctionType.GameFunctionType_SecretsDailySweep, _1.ToString());
+			m_compBasicCtxBase._0024dkD(p2 * configDataSpiritLightInfo.PlayerExp, GameFunctionType.GameFunctionType_SecretsDailySweep, p1.ToString());
 		}
-		m_compEventPipeBase._0024QsD(new EnumableGameEvent(GameEventIdDefine.SecretsVictory, 101));
+		m_compEventPipeBase._0024StD(new EnumableGameEvent(GameEventIdDefine.SecretsVictory, 101));
 	}
 
-	public bool _0024EyD(out int _1, out int _1)
+	public bool _0024GzD(out int p1, out int p2)
 	{
-		_1 = 0;
-		_1 = 0;
+		p1 = 0;
+		p2 = 0;
 		foreach (KeyValuePair<int, ConfigDataSpiritLightInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSpiritLightInfo())
 		{
 			foreach (int level in item.Value.LevelList)
 			{
-				_1++;
-				if (m_dc._0024jfE(SecretsCopyType.SecretsCopyType_SpiritLight, level))
+				p2++;
+				if (m_dc._0024ZgE(SecretsCopyType.SecretsCopyType_SpiritLight, level))
 				{
-					_1++;
+					p1++;
 				}
 			}
 		}
 		return true;
 	}
 
-	public bool _0024fyD(out int _1, out int _1)
+	public bool _0024hzD(out int p1, out int p2)
 	{
-		_1 = 0;
-		_1 = 0;
+		p1 = 0;
+		p2 = 0;
 		foreach (KeyValuePair<int, ConfigDataExpInstanceLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataExpInstanceLevelInfo())
 		{
-			_1++;
-			if (m_dc._0024jfE(SecretsCopyType.SecretsCopyType_ExpInstance, item.Key))
+			p2++;
+			if (m_dc._0024ZgE(SecretsCopyType.SecretsCopyType_ExpInstance, item.Key))
 			{
-				_1++;
+				p1++;
 			}
 		}
 		return true;
 	}
 
-	protected virtual void _0024gle()
+	protected virtual void _0024vme()
 	{
-		m_dc._0024KfE(0);
-		foreach (SecretsDailyCopyInfo item in m_dc._0024OfE())
+		m_dc._0024bGE(0);
+		foreach (SecretsDailyCopyInfo item in m_dc._0024fGE())
 		{
-			_0024Dle(item.m_copyType);
-			m_dc._0024MfE(item.m_copyType, 0);
+			_0024Sme(item.m_copyType);
+			m_dc._0024dGE(item.m_copyType, 0);
 		}
-		_0024Lfc();
+		_0024ZFc();
 	}
 
-	protected void _0024Mfc(int _1, bool _1)
+	protected void _0024Agc(int p1, bool p2)
 	{
-		_0024Lfc(_1: true);
+		_0024ZFc(p1: true);
 	}
 
-	private IEnumerable<BattleType> _0024Gle()
+	private IEnumerable<BattleType> _0024Vme()
 	{
 		return new List<BattleType>
 		{
@@ -1074,177 +1074,177 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		};
 	}
 
-	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Pkd()
+	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Rld()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Gle
-		return this._0024Gle();
+		//ILSpy generated this explicit interface implementation from .override directive in $Vme
+		return this._0024Vme();
 	}
 
-	private bool _0024hle(BattleType _1, out int _1)
+	private bool _0024wme(BattleType p1, out int p2)
 	{
-		if (_1 == BattleType.BattleType_SecretsCreateLife || _1 == BattleType.BattleType_SecretsSpiritLight || _1 == BattleType.BattleType_ExpInstance || _1 == BattleType.BattleType_SecretsArrestWarrant)
+		if (p1 == BattleType.BattleType_SecretsCreateLife || p1 == BattleType.BattleType_SecretsSpiritLight || p1 == BattleType.BattleType_ExpInstance || p1 == BattleType.BattleType_SecretsArrestWarrant)
 		{
-			_1 = 0;
+			p2 = 0;
 			return true;
 		}
-		_1 = 4181;
+		p2 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024sld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $hle
-		return this._0024hle(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $wme
+		return this._0024wme(p1, out p2);
 	}
 
-	private IEnumerable<int> _0024Hle(BattleType _1)
+	private IEnumerable<int> _0024Wme(BattleType p1)
 	{
 		return null;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Sld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Hle
-		return this._0024Hle(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Wme
+		return this._0024Wme(p1);
 	}
 
-	private BattleBase _0024ile(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024xme(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		return new Battle4SinglePlayer(_1);
+		return new Battle4SinglePlayer(p2);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024tld(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ile
-		return this._0024ile(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $xme
+		return this._0024xme(p1, p2);
 	}
 
-	private void _0024Ile(BattleType _1)
+	private void _0024Xme(BattleType p1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Tld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Ile
-		this._0024Ile(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Xme
+		this._0024Xme(p1);
 	}
 
-	private void _0024jle(BattleType _1, out int _1)
+	private void _0024yme(BattleType p1, out int p2)
 	{
-		_1 = 0;
-		if ((uint)(_1 - 6) <= 1u || _1 == BattleType.BattleType_ExpInstance)
+		p2 = 0;
+		if ((uint)(p1 - 6) <= 1u || p1 == BattleType.BattleType_ExpInstance)
 		{
-			GameFunctionType gameFunctionType = TeamHelper._0024Smb(_1);
-			int num = m_compBattleBase._0024IJd(0);
-			SecretsCopyType secretsCopyType = SecretsCopyTypeExtensions._0024oKb(gameFunctionType);
-			_1 = _0024dyD(secretsCopyType, num).m_energyGiveUp;
+			GameFunctionType p3 = TeamHelper._0024YMb(p1);
+			int p4 = m_compBattleBase._0024KKd(0);
+			SecretsCopyType p5 = SecretsCopyTypeExtensions._0024ulb(p3);
+			p2 = _0024fzD(p5, p4).m_energyGiveUp;
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024uld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $jle
-		this._0024jle(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $yme
+		this._0024yme(p1, out p2);
 	}
 
-	private BattleCamp _0024Jle(BattleType _1)
+	private BattleCamp _0024Yme(BattleType p1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Uld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Jle
-		return this._0024Jle(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Yme
+		return this._0024Yme(p1);
 	}
 
-	private bool _0024kle(BattleType _1)
+	private bool _0024zme(BattleType p1)
 	{
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
+	bool ICustomizedProviderForBattle._0024vld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $kle
-		return this._0024kle(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $zme
+		return this._0024zme(p1);
 	}
 
-	private bool _0024Kle(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	private bool _0024Zme(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	bool ICustomizedProviderForBattle._0024Vld(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Kle
-		return this._0024Kle(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Zme
+		return this._0024Zme(p1, p2, out p3);
 	}
 
-	public bool _0024wjd(BattleType _1)
+	public bool _0024ykd(BattleType p1)
 	{
 		return false;
 	}
 
-	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	public bool _0024Ykd(BattleType p1, int p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024lle(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	private void _0024aMe(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024wld(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $lle
-		this._0024lle(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $aMe
+		this._0024aMe(p1, ref p2, ref p3, ref p4, ref p5);
 	}
 
-	private void _0024Lle(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	private void _0024AMe(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
-		SecretsCopyType secretsCopyType = SecretsCopyTypeExtensions._0024NKb(_1);
+		SecretsCopyType secretsCopyType = SecretsCopyTypeExtensions._0024Tlb(p1);
 		if (secretsCopyType == SecretsCopyType.SecretsCopyType_None)
 		{
 			return;
 		}
 		int num = 0;
 		int num2 = 0;
-		int[] array = m_compBattleBase._0024jJd();
+		int[] array = m_compBattleBase._0024lKd();
 		if (array.Length != 0)
 		{
 			num = array[0];
 			if (array.Length >= 2)
 			{
-				_1 = array[1];
+				p3 = array[1];
 			}
 			if (array.Length >= 3)
 			{
 				num2 = array[2];
 			}
 		}
-		if (num == 0 && _1.Length != 0)
+		if (num == 0 && p4.Length != 0)
 		{
-			num = _1[0];
+			num = p4[0];
 		}
 		if (num == 0)
 		{
-			_0024hQB("GetBattleCustomizedPlayerEnvInfo {0} param count invalid", _1);
+			_0024PrB("GetBattleCustomizedPlayerEnvInfo {0} param count invalid", p1);
 		}
 		else
 		{
-			if (num2 > 0 || !_0024YXD(secretsCopyType, num))
+			if (num2 > 0 || !_0024AzD(secretsCopyType, num))
 			{
 				return;
 			}
 			List<int> list = new List<int>();
-			SecretsDailyCopyCalcConfigInfo secretsDailyCopyCalcConfigInfo = _0024dyD(secretsCopyType, num);
+			SecretsDailyCopyCalcConfigInfo secretsDailyCopyCalcConfigInfo = _0024fzD(secretsCopyType, num);
 			if (secretsDailyCopyCalcConfigInfo.m_buffs != null)
 			{
 				list.AddRange(secretsDailyCopyCalcConfigInfo.m_buffs);
 			}
 			foreach (int item in list)
 			{
-				_1.EnvBuffs.Add(new PlayerEnvironmentInfo.BuffInfo
+				p2.EnvBuffs.Add(new PlayerEnvironmentInfo.BuffInfo
 				{
 					BuffId = item,
 					SrcType = BufSrcType.SecretsCompleted
@@ -1253,40 +1253,40 @@ public class GamePlayerCompSecretsDailyCopyBase : GamePlayerCompBase, IGamePlaye
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	void ICustomizedProviderForBattle._0024Wld(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Lle
-		this._0024Lle(_1, ref _1, ref _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $AMe
+		this._0024AMe(p1, ref p2, ref p3, p4);
 	}
 
-	private void _0024mle(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
-	{
-	}
-
-	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $mle
-		this._0024mle(_1, _1, ref _1, ref _1);
-	}
-
-	private void _0024Mle(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024bMe(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Mle
-		this._0024Mle(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $bMe
+		this._0024bMe(p1, p2, ref p3, ref p4);
 	}
 
-	private IEnumerable<int> _0024nle(BattleType _1)
+	private void _0024BMe(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
+	{
+	}
+
+	void ICustomizedProviderForBattle._0024Xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $BMe
+		this._0024BMe(p1, p2, ref p3, ref p4);
+	}
+
+	private IEnumerable<int> _0024cMe(BattleType p1)
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024yld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $nle
-		return this._0024nle(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $cMe
+		return this._0024cMe(p1);
 	}
 }

@@ -6,10 +6,10 @@ public class ReinforceUnlockNetTask : NetWorkTaskBase<ReinforceUnlockNetTask>
 
 	private int m_reinforceId;
 
-	public ReinforceUnlockNetTask(int _1, int _1)
+	public ReinforceUnlockNetTask(int p1, int p2)
 	{
-		m_charId = _1;
-		m_reinforceId = _1;
+		m_charId = p1;
+		m_reinforceId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,9 +29,9 @@ public class ReinforceUnlockNetTask : NetWorkTaskBase<ReinforceUnlockNetTask>
 		m_playerContext.EventOnCharacterReInforceUnlockAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

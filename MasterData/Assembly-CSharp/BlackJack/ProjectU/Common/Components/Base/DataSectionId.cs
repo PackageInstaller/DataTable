@@ -106,5 +106,6 @@ public enum DataSectionId
 	DataSectionId_SimulationGame,
 	DataSectionId_WuDaoCup,
 	DataSectionId_SixXuanXu,
-	DataSectionId_TaiWuXiShuai
+	DataSectionId_TaiWuXiShuai,
+	DataSectionId_MajorBattleField
 }

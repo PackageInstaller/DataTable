@@ -5,87 +5,87 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerFriendBase
 {
-	bool _0024EWd(string _1);
+	bool _0024GXd(string p1);
 
-	uint _0024huD();
+	uint _0024jvD();
 
-	uint _0024HuD(uint _1);
+	uint _0024JvD(uint p1);
 
-	void _0024iuD(string _1);
+	void _0024kvD(string p1);
 
-	BusinessCardInfoSet _0024IuD();
+	BusinessCardInfoSet _0024KvD();
 
-	void _0024EuD(string _1);
+	void _0024GvD(string p1);
 
-	bool _0024fuD(string _1, out int _1);
+	bool _0024hvD(string p1, out int p2);
 
-	bool _0024FuD(string _1);
+	bool _0024HvD(string p1);
 
-	bool _0024guD(string _1);
+	bool _0024ivD(string p1);
 
-	bool _0024GuD(string _1, out int _1);
+	bool _0024IvD(string p1, out int p2);
 
-	bool _0024juD(Dictionary<BusinessCardDisPlayCharacterSite, int> _1, out int _1);
+	bool _0024lvD(Dictionary<BusinessCardDisPlayCharacterSite, int> p1, out int p2);
 
-	bool _0024JuD(string _1, out int _1);
+	bool _0024LvD(string p1, out int p2);
 
-	void _0024kuD(string _1);
+	void _0024mvD(string p1);
 
-	void _0024NWd(int _1);
+	void _0024PXd(int p1);
 
-	bool _0024KuD(string _1, out int _1);
+	bool _0024MvD(string p1, out int p2);
 
-	bool _0024luD(string _1);
+	bool _0024nvD(string p1);
 
-	void _0024LuD(string _1);
+	void _0024NvD(string p1);
 
-	bool _0024muD(out int _1);
+	bool _0024ovD(out int p1);
 
-	bool _0024nuD(CoupletsScrollType _1, int _1, int _1, out int _1);
+	bool _0024pvD(CoupletsScrollType p1, int p2, int p3, out int p4);
 
-	bool _0024NuD(out int _1);
+	bool _0024PvD(out int p1);
 
-	bool _0024ouD(int _1, out int _1);
+	bool _0024qvD(int p1, out int p2);
 
-	bool _0024OuD(out int _1);
+	bool _0024QvD(out int p1);
 
-	bool _0024puD(string _1, int _1, out int _1);
+	bool _0024rvD(string p1, int p2, out int p3);
 
-	CoupletsInfo _0024PuD();
+	CoupletsInfo _0024RvD();
 
-	IEnumerable<int> _0024quD();
+	IEnumerable<int> _0024svD();
 
-	IEnumerable<KeyValuePair<int, int>> _0024QuD();
+	IEnumerable<KeyValuePair<int, int>> _0024SvD();
 
-	int _0024ruD();
+	int _0024tvD();
 
-	IEnumerable<ReceiveWordInfo> _0024RuD();
+	IEnumerable<ReceiveWordInfo> _0024TvD();
 
-	IEnumerable<int> _0024suD();
+	IEnumerable<int> _0024uvD();
 
-	IEnumerable<string> _0024SuD();
+	IEnumerable<string> _0024UvD();
 
-	bool _0024tuD(string _1);
+	bool _0024vvD(string p1);
 
-	int _0024TuD();
+	int _0024VvD();
 
-	void _0024uuD(int _1);
+	void _0024wvD(int p1);
 
-	void _0024UuD(List<ReceiveWordInfo> _1);
+	void _0024WvD(List<ReceiveWordInfo> p1);
 
-	void _0024vuD(int _1, List<ReceiveWordInfo> _1);
+	void _0024xvD(int p1, List<ReceiveWordInfo> p2);
 
-	int _0024VuD();
+	int _0024XvD();
 
-	List<int> _0024wuD();
+	List<int> _0024yvD();
 
-	bool _0024WuD(List<int> _1, out int _1);
+	bool _0024YvD(List<int> p1, out int p2);
 
-	bool _0024xuD(string _1, int _1, out int _1);
+	bool _0024zvD(string p1, int p2, out int p3);
 
-	bool _0024XuD(string _1, int _1, out int _1);
+	bool _0024ZvD(string p1, int p2, out int p3);
 
-	long _0024yuD(long _1);
+	long _0024aVD(long p1);
 
-	int _0024YuD();
+	int _0024AVD();
 }

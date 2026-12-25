@@ -93,10 +93,10 @@ public class SpiritLightUIController : UnchartedDailyUIController
 		m_toggleGroup.actionOnSelectionChanged = OnToggleSelectionChanged;
 	}
 
-	private void InitTabCtrl(GameObject _1, int _1)
+	private void InitTabCtrl(GameObject p1, int p2)
 	{
-		SpiritLightTabItemUIController spiritLightTabItemUIController = GameObjectUtility.AddControllerToGameObject<SpiritLightTabItemUIController>(_1);
-		spiritLightTabItemUIController.UpdateView(Singleton<UnchartedManager>.Instance.GetGroupInfo(GameFunctionType.GameFunctionType_SpiritLight, _1) as SpiritLightGroupInfo);
+		SpiritLightTabItemUIController spiritLightTabItemUIController = GameObjectUtility.AddControllerToGameObject<SpiritLightTabItemUIController>(p1);
+		spiritLightTabItemUIController.UpdateView(Singleton<UnchartedManager>.Instance.GetGroupInfo(GameFunctionType.GameFunctionType_SpiritLight, p2) as SpiritLightGroupInfo);
 		m_tabTimeList.Add(spiritLightTabItemUIController);
 		m_toggleGroup.AddToggle(spiritLightTabItemUIController);
 	}
@@ -119,37 +119,37 @@ public class SpiritLightUIController : UnchartedDailyUIController
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	protected override UnchartedDailyTrainItemUIController AddItemComponent(GameObject _1)
+	protected override UnchartedDailyTrainItemUIController AddItemComponent(GameObject p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<SpiritLightTrainItemUIController>(_1);
+		return GameObjectUtility.AddControllerToGameObject<SpiritLightTrainItemUIController>(p1);
 	}
 
-	private void OnToggleSelectionChanged(int _1)
+	private void OnToggleSelectionChanged(int p1)
 	{
 		m_selectedGroupInfo = null;
-		SpiritLightTabItemUIController valueSafelyByLast = m_tabTimeList.GetValueSafelyByLast(_1);
+		SpiritLightTabItemUIController valueSafelyByLast = m_tabTimeList.GetValueSafelyByLast(p1);
 		if (valueSafelyByLast != null)
 		{
 			m_selectedGroupInfo = valueSafelyByLast.groupInfo;
 		}
-		RefreshItemList(m_selectedGroupInfo, _1: true);
+		RefreshItemList(m_selectedGroupInfo, p2: true);
 	}
 
-	public void Select(int _1)
+	public void Select(int p1)
 	{
-		List<int> list = GameStaticVar.gamePlayer._0024wXD(SecretsCopyType.SecretsCopyType_SpiritLight);
+		List<int> p2 = GameStaticVar.gamePlayer._0024yYD(SecretsCopyType.SecretsCopyType_SpiritLight);
 		bool flag = false;
-		UnchartedGroupInfo unchartedGroupInfo = m_groupInfoList.Find((UnchartedGroupInfo unchartedGroupInfo2) => unchartedGroupInfo2.id == _1);
+		UnchartedGroupInfo unchartedGroupInfo = m_groupInfoList.Find((UnchartedGroupInfo unchartedGroupInfo2) => unchartedGroupInfo2.id == p1);
 		if (unchartedGroupInfo != null)
 		{
-			unchartedGroupInfo.UpdateState(list);
+			unchartedGroupInfo.UpdateState(p2);
 			flag = unchartedGroupInfo.isOpened;
 		}
 		if (!flag)
 		{
 			foreach (UnchartedGroupInfo groupInfo in m_groupInfoList)
 			{
-				groupInfo.UpdateState(list);
+				groupInfo.UpdateState(p2);
 				if (groupInfo.isOpened)
 				{
 					unchartedGroupInfo = groupInfo;
@@ -157,12 +157,12 @@ public class SpiritLightUIController : UnchartedDailyUIController
 				}
 			}
 		}
-		int num = -1;
+		int p3 = -1;
 		if (unchartedGroupInfo != null)
 		{
-			num = m_groupInfoList.IndexOf(unchartedGroupInfo);
+			p3 = m_groupInfoList.IndexOf(unchartedGroupInfo);
 		}
-		m_toggleGroup.Select(num, _1: true);
+		m_toggleGroup.Select(p3, p2: true);
 	}
 
 	public void UpdateRedMark()

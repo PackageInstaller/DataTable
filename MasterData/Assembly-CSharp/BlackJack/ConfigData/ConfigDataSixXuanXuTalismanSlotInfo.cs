@@ -100,7 +100,7 @@ public sealed class ConfigDataSixXuanXuTalismanSlotInfo : IMessage<ConfigDataSix
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024Shb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSixXuanXuTalismanSlotInfo()
@@ -108,15 +108,15 @@ public sealed class ConfigDataSixXuanXuTalismanSlotInfo : IMessage<ConfigDataSix
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSixXuanXuTalismanSlotInfo(ConfigDataSixXuanXuTalismanSlotInfo _1)
+	public ConfigDataSixXuanXuTalismanSlotInfo(ConfigDataSixXuanXuTalismanSlotInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupId_ = _1.GroupId_;
-		SlotNum_ = _1.SlotNum_;
-		UnlockConditions_ = _1.UnlockConditions_.Clone();
-		UnlockDescStrKey_ = _1.UnlockDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupId_ = p1.GroupId_;
+		SlotNum_ = p1.SlotNum_;
+		UnlockConditions_ = p1.UnlockConditions_.Clone();
+		UnlockDescStrKey_ = p1.UnlockDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -126,43 +126,43 @@ public sealed class ConfigDataSixXuanXuTalismanSlotInfo : IMessage<ConfigDataSix
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSixXuanXuTalismanSlotInfo);
+		return Equals(p1 as ConfigDataSixXuanXuTalismanSlotInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSixXuanXuTalismanSlotInfo _1)
+	public bool Equals(ConfigDataSixXuanXuTalismanSlotInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (SlotNum != _1.SlotNum)
+		if (SlotNum != p1.SlotNum)
 		{
 			return false;
 		}
-		if (!UnlockConditions_.Equals(_1.UnlockConditions_))
+		if (!UnlockConditions_.Equals(p1.UnlockConditions_))
 		{
 			return false;
 		}
-		if (UnlockDescStrKey != _1.UnlockDescStrKey)
+		if (UnlockDescStrKey != p1.UnlockDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -200,32 +200,32 @@ public sealed class ConfigDataSixXuanXuTalismanSlotInfo : IMessage<ConfigDataSix
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupId);
 		}
 		if (SlotNum != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SlotNum);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SlotNum);
 		}
-		UnlockConditions_.WriteTo(_1, _repeated_UnlockConditions_codec);
+		UnlockConditions_.WriteTo(p1, _repeated_UnlockConditions_codec);
 		if (UnlockDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(UnlockDescStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(UnlockDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -258,28 +258,28 @@ public sealed class ConfigDataSixXuanXuTalismanSlotInfo : IMessage<ConfigDataSix
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSixXuanXuTalismanSlotInfo _1)
+	public void MergeFrom(ConfigDataSixXuanXuTalismanSlotInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
-		if (_1.SlotNum != 0)
+		if (p1.SlotNum != 0)
 		{
-			SlotNum = _1.SlotNum;
+			SlotNum = p1.SlotNum;
 		}
 		if (UnlockConditions_ == CommonFields.DefaultSixXuanXuConditions)
 		{
 			UnlockConditions_ = CommonFields.TempSixXuanXuConditions;
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 			if (UnlockConditions_.Count != 0)
 			{
 				CommonFields.TempSixXuanXuConditions = new RepeatedField<SixXuanXuCondition>();
@@ -291,40 +291,40 @@ public sealed class ConfigDataSixXuanXuTalismanSlotInfo : IMessage<ConfigDataSix
 		}
 		else
 		{
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 		}
-		if (_1.UnlockDescStrKey.Length != 0)
+		if (p1.UnlockDescStrKey.Length != 0)
 		{
-			UnlockDescStrKey = _1.UnlockDescStrKey;
+			UnlockDescStrKey = p1.UnlockDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				SlotNum = _1.ReadInt32();
+				SlotNum = p1.ReadInt32();
 				break;
 			case 42u:
 				if (UnlockConditions_ == CommonFields.DefaultSixXuanXuConditions)
 				{
 					UnlockConditions_ = CommonFields.TempSixXuanXuConditions;
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 					if (UnlockConditions_.Count != 0)
 					{
 						CommonFields.TempSixXuanXuConditions = new RepeatedField<SixXuanXuCondition>();
@@ -336,11 +336,11 @@ public sealed class ConfigDataSixXuanXuTalismanSlotInfo : IMessage<ConfigDataSix
 				}
 				else
 				{
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 				}
 				break;
 			case 50u:
-				UnlockDescStrKey = string.Intern(_1.ReadString());
+				UnlockDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

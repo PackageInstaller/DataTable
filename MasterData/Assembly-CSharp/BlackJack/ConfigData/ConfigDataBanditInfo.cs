@@ -129,16 +129,16 @@ public sealed class ConfigDataBanditInfo : IMessage<ConfigDataBanditInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBanditInfo(ConfigDataBanditInfo _1)
+	public ConfigDataBanditInfo(ConfigDataBanditInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharId_ = _1.CharId_;
-		Gold_ = _1.Gold_;
-		Rarity_ = _1.Rarity_;
-		IconResource_ = _1.IconResource_;
-		IsBoss_ = _1.IsBoss_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharId_ = p1.CharId_;
+		Gold_ = p1.Gold_;
+		Rarity_ = p1.Rarity_;
+		IconResource_ = p1.IconResource_;
+		IsBoss_ = p1.IsBoss_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ConfigDataBanditInfo : IMessage<ConfigDataBanditInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBanditInfo);
+		return Equals(p1 as ConfigDataBanditInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBanditInfo _1)
+	public bool Equals(ConfigDataBanditInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (Gold != _1.Gold)
+		if (Gold != p1.Gold)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (IconResource != _1.IconResource)
+		if (IconResource != p1.IconResource)
 		{
 			return false;
 		}
-		if (IsBoss != _1.IsBoss)
+		if (IsBoss != p1.IsBoss)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ConfigDataBanditInfo : IMessage<ConfigDataBanditInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharId);
 		}
 		if (Gold != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Gold);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Gold);
 		}
 		if (Rarity != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Rarity);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Rarity);
 		}
 		if (IconResource.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(IconResource);
+			p1.WriteRawTag(50);
+			p1.WriteString(IconResource);
 		}
 		if (IsBoss)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsBoss);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsBoss);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ConfigDataBanditInfo : IMessage<ConfigDataBanditInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBanditInfo _1)
+	public void MergeFrom(ConfigDataBanditInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.Gold != 0)
+			if (p1.Gold != 0)
 			{
-				Gold = _1.Gold;
+				Gold = p1.Gold;
 			}
-			if (_1.Rarity != 0)
+			if (p1.Rarity != 0)
 			{
-				Rarity = _1.Rarity;
+				Rarity = p1.Rarity;
 			}
-			if (_1.IconResource.Length != 0)
+			if (p1.IconResource.Length != 0)
 			{
-				IconResource = _1.IconResource;
+				IconResource = p1.IconResource;
 			}
-			if (_1.IsBoss)
+			if (p1.IsBoss)
 			{
-				IsBoss = _1.IsBoss;
+				IsBoss = p1.IsBoss;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 32u:
-				Gold = _1.ReadInt32();
+				Gold = p1.ReadInt32();
 				break;
 			case 40u:
-				Rarity = _1.ReadInt32();
+				Rarity = p1.ReadInt32();
 				break;
 			case 50u:
-				IconResource = string.Intern(_1.ReadString());
+				IconResource = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				IsBoss = _1.ReadBool();
+				IsBoss = p1.ReadBool();
 				break;
 			}
 		}

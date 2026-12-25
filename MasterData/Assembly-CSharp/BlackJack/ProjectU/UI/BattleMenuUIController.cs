@@ -74,35 +74,35 @@ public class BattleMenuUIController : UIControllerBase
 		m_loseConditionUIController = GameObjectUtility.AddControllerToGameObject<ConditionUIController>(m_loseConditionGroup);
 	}
 
-	public void UpdateView(ConfigDataBattleSceneInfo _1)
+	public void UpdateView(ConfigDataBattleSceneInfo p1)
 	{
 		m_mainUIState.SetToUIStateExtra("Show");
 		UpdateAchievement();
 		UpdateSecretButtonState();
-		UpdateTitle(_1);
-		m_prefectConditionUIController.UpdateView(_1);
+		UpdateTitle(p1);
+		m_prefectConditionUIController.UpdateView(p1);
 		m_entrustButton.SetActiveSafely(UnchartedUIUtility.NeedShowEntrustBtn());
-		m_strategyButton.SetActiveSafely(BattleHelper._0024jUb());
-		IBattleCompReferee battleCompReferee = Singleton<BattleManager>.Instance.mainBattle._0024UCd();
+		m_strategyButton.SetActiveSafely(BattleHelper._0024Qvb());
+		IBattleCompReferee battleCompReferee = Singleton<BattleManager>.Instance.mainBattle._0024WDd();
 		if (battleCompReferee != null)
 		{
-			string text = battleCompReferee._0024Pad();
-			string text2 = battleCompReferee._0024Qad();
-			if (!BattleHelper._0024MUb())
+			string p2 = battleCompReferee._0024Qbd();
+			string p3 = battleCompReferee._0024Rbd();
+			if (!BattleHelper._0024uvb())
 			{
-				text = (TeamUtility.IsFriendTeamType(BattleTeamType.TeamA) ? battleCompReferee._0024Pad() : battleCompReferee._0024Qad());
-				text2 = (TeamUtility.IsFriendTeamType(BattleTeamType.TeamA) ? battleCompReferee._0024Qad() : battleCompReferee._0024Pad());
+				p2 = (TeamUtility.IsFriendTeamType(BattleTeamType.TeamA) ? battleCompReferee._0024Qbd() : battleCompReferee._0024Rbd());
+				p3 = (TeamUtility.IsFriendTeamType(BattleTeamType.TeamA) ? battleCompReferee._0024Rbd() : battleCompReferee._0024Qbd());
 			}
-			m_winConditionUIController.UpdateView(text);
-			m_loseConditionUIController.UpdateView(text2);
-			m_winConditionDebugText.SetActiveSafely(_1: false);
-			m_loseConditionDebugText.SetActiveSafely(_1: false);
+			m_winConditionUIController.UpdateView(p2);
+			m_loseConditionUIController.UpdateView(p3);
+			m_winConditionDebugText.SetActiveSafely(p2: false);
+			m_loseConditionDebugText.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void UpdateTitle(ConfigDataBattleSceneInfo _1)
+	private void UpdateTitle(ConfigDataBattleSceneInfo p1)
 	{
-		string text = ConfigDataUtils._0024MGb(_1.SceneNameStrKey);
+		string text = ConfigDataUtils._0024Shb(p1.SceneNameStrKey);
 		m_titleText.text = text;
 	}
 
@@ -112,7 +112,7 @@ public class BattleMenuUIController : UIControllerBase
 		int num2 = 0;
 		if (BattleStaticVar.isInMainBattleState || BattleStaticVar.isInPrepareState)
 		{
-			List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024avb(BattleStaticVar.mainBattle._0024gdd(), BattleStaticVar.battleType);
+			List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024HVb(BattleStaticVar.mainBattle._0024ied(), BattleStaticVar.battleType);
 			if (list != null)
 			{
 				foreach (ConfigDataBattleAchievementInfo item in list)
@@ -128,7 +128,7 @@ public class BattleMenuUIController : UIControllerBase
 				}
 			}
 		}
-		m_achieveButton.SetActiveSafely(UIUtility.CanShowAchievement(BattleStaticVar.battleType, _1: false) && num > 0);
+		m_achieveButton.SetActiveSafely(UIUtility.CanShowAchievement(BattleStaticVar.battleType, p2: false) && num > 0);
 		m_achievementText.text = ((num > 0) ? $"{num2}/{num}" : string.Empty);
 	}
 

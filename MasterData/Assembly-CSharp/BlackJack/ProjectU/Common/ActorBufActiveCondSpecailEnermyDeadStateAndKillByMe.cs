@@ -6,33 +6,33 @@ public class ActorBufActiveCondSpecailEnermyDeadStateAndKillByMe : ActorBufActiv
 {
 	private readonly int _0024lh;
 
-	public ActorBufActiveCondSpecailEnermyDeadStateAndKillByMe(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondSpecailEnermyDeadStateAndKillByMe(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024lh = _1.CondParam1;
+		_0024lh = p1.CondParam1;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			DebugUtility._0024rdb("ActorBufActiveCondAnyEnermyDeadState: 1");
+			DebugUtility._0024WDb("ActorBufActiveCondAnyEnermyDeadState: 1");
 			return false;
 		}
-		if (_1._0024al() == null)
+		if (p1._0024al() == null)
 		{
-			DebugUtility._0024rdb("ActorBufActiveCondAnyEnermyDeadState: 2 " + _1._0024wK());
+			DebugUtility._0024WDb("ActorBufActiveCondAnyEnermyDeadState: 2 " + p1._0024wK());
 			return false;
 		}
-		FightCtx fightCtx = _1._0024al()._0024kgC();
+		FightCtx fightCtx = p1._0024al()._0024ghC();
 		if (fightCtx == null)
 		{
-			DebugUtility._0024rdb("ActorBufActiveCondAnyEnermyDeadState: 3 " + _1._0024wK());
+			DebugUtility._0024WDb("ActorBufActiveCondAnyEnermyDeadState: 3 " + p1._0024wK());
 			return false;
 		}
 		foreach (DamageInfo item in fightCtx.ListDeadDamageInfo)
 		{
-			if (!BattleTeamTypeRelationship._0024hyA(_1._0024al(), item.m_destActor) && (item.m_destActor._0024Ji() == _1._0024al() || item.m_destActor._0024ki() == _1._0024al()) && ActorBufTargetFilter._0024vT(_1._0024al(), item.m_destActor, _0024lh, _1))
+			if (!BattleTeamTypeRelationship._0024bYA(p1._0024al(), item.m_destActor) && (item.m_destActor._0024Ji() == p1._0024al() || item.m_destActor._0024ki() == p1._0024al()) && ActorBufTargetFilter._0024vx(p1._0024al(), item.m_destActor, _0024lh, p1))
 			{
 				return true;
 			}

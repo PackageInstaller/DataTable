@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class BattleSouShenNpcCardActionInfo
 {
 	[CompilerGenerated]
-	private int _0024WQ;
+	private int _0024Gr;
 
 	[CompilerGenerated]
-	private bool _0024xQ;
+	private bool _0024hr;
 
 	public ConfigDataSouShenBattlePlayerCardActionInfo Conf;
 
@@ -18,12 +18,12 @@ public class BattleSouShenNpcCardActionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WQ;
+			return _0024Gr;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024WQ = value;
+			_0024Gr = value;
 		}
 	}
 
@@ -32,22 +32,22 @@ public class BattleSouShenNpcCardActionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xQ;
+			return _0024hr;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xQ = value;
+			_0024hr = value;
 		}
 	}
 
-	public BattleSouShenNpcCardActionInfo(int _1)
+	public BattleSouShenNpcCardActionInfo(int p1)
 	{
-		Id = _1;
-		Conf = ConfigDataLoader.Instance.GetConfigDataSouShenBattlePlayerCardActionInfo(_1);
+		Id = p1;
+		Conf = ConfigDataLoader.Instance.GetConfigDataSouShenBattlePlayerCardActionInfo(p1);
 	}
 
-	public SouShenBattlePlayerCardActionType _0024qKA()
+	public SouShenBattlePlayerCardActionType _0024glA()
 	{
 		return Conf.ActionType;
 	}

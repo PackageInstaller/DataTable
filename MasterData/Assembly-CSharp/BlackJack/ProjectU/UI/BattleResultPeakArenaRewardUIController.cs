@@ -58,41 +58,41 @@ public class BattleResultPeakArenaRewardUIController : BattleResultProcessUICont
 		m_scrollCtrl = GameObjectUtility.AddControllerToGameObject<BattleResultPeakArenaHotScrollUIController>(m_scrollRoot);
 		m_scrollCtrl.actionOnLevelUp = OnScrollCtrlLevelUp;
 		m_scrollCtrl.actionOnEnd = OnScrollCtrlEnd;
-		this.SetActiveSafely(_1: false);
+		this.SetActiveSafely(p2: false);
 	}
 
 	protected override void OnStartProcess()
 	{
-		this.SetActiveSafely(_1: true);
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		this.SetActiveSafely(p2: true);
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 			OnShowEnd();
 		});
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
 		m_isScrolling = false;
-		m_collection = _1;
-		m_levelCtrl.Ready(_1.peakArenaResultFeatureData.prePeakArenaGrade, _1.peakArenaResultFeatureData.prePeakArenaStar, _1.peakArenaResultFeatureData.prePeakArenaScore);
-		m_scrollCtrl.Ready(_1.peakArenaResultFeatureData.prePeakArenaGrade, _1.peakArenaResultFeatureData.prePeakArenaHotExp, _1.peakArenaResultFeatureData.curPeakArenaHotExp, _1.peakArenaResultFeatureData.deltaPeakArenaHotExp, _1.peakArenaResultFeatureData.peakArenaHotExpLevelUp);
-		RefreshRankProtectUI(_1);
-		if (_1.isWin && _1.continueWinCount > 1)
+		m_collection = p1;
+		m_levelCtrl.Ready(p1.peakArenaResultFeatureData.prePeakArenaGrade, p1.peakArenaResultFeatureData.prePeakArenaStar, p1.peakArenaResultFeatureData.prePeakArenaScore);
+		m_scrollCtrl.Ready(p1.peakArenaResultFeatureData.prePeakArenaGrade, p1.peakArenaResultFeatureData.prePeakArenaHotExp, p1.peakArenaResultFeatureData.curPeakArenaHotExp, p1.peakArenaResultFeatureData.deltaPeakArenaHotExp, p1.peakArenaResultFeatureData.peakArenaHotExpLevelUp);
+		RefreshRankProtectUI(p1);
+		if (p1.isWin && p1.continueWinCount > 1)
 		{
-			m_streakState.SetActiveSafely(_1: true);
+			m_streakState.SetActiveSafely(p2: true);
 			m_streakState.SetToUIStateExtra("Steak");
-			m_streakText.text = _1.continueWinCount.ToString();
+			m_streakText.text = p1.continueWinCount.ToString();
 		}
 		else
 		{
-			m_streakState.SetActiveSafely(_1: false);
+			m_streakState.SetActiveSafely(p2: false);
 		}
-		m_extraScoreText.SetActiveSafely(_1: false);
-		if (_1.GetIntParam("extraScore", out var _2) && _2 > 0)
+		m_extraScoreText.SetActiveSafely(p2: false);
+		if (p1.GetIntParam("extraScore", out var p2) && p2 > 0)
 		{
-			m_extraScoreText.SetActiveSafely(_1: true);
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TopArenaExtraScoreContent);
-			format = string.Format(format, _2);
+			m_extraScoreText.SetActiveSafely(p2: true);
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_TopArenaExtraScoreContent);
+			format = string.Format(format, p2);
 			m_extraScoreText.SetTextSafely(format);
 		}
 	}
@@ -107,20 +107,20 @@ public class BattleResultPeakArenaRewardUIController : BattleResultProcessUICont
 		if (m_canClick)
 		{
 			m_canClick = false;
-			m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 			{
 				End();
 			});
 		}
 	}
 
-	private void OnLevelCtrlEnd(bool _1)
+	private void OnLevelCtrlEnd(bool p1)
 	{
-		if (m_isScrolling & _1)
+		if (m_isScrolling & p1)
 		{
 			m_scrollCtrl.Resume();
 		}
-		else if (_1)
+		else if (p1)
 		{
 			m_isScrolling = true;
 			m_scrollCtrl.Play();
@@ -131,17 +131,17 @@ public class BattleResultPeakArenaRewardUIController : BattleResultProcessUICont
 		}
 	}
 
-	private void OnGradeChange(int _1, int _1)
+	private void OnGradeChange(int p1, int p2)
 	{
-		if (_1 > _1)
+		if (p2 > p1)
 		{
-			PeakArenaGradeUpUITask.StartTask(_1, () =>
+			PeakArenaGradeUpUITask.StartTask(p2, () =>
 			{
 				m_levelCtrl.Continue();
 			});
 			return;
 		}
-		m_streakState.SetActiveSafely(_1: true);
+		m_streakState.SetActiveSafely(p2: true);
 		m_streakState.SetToUIStateExtra("Decline");
 		m_levelDownState.SetToUIStateExtra("Show");
 		m_levelCtrl.Continue();
@@ -157,14 +157,14 @@ public class BattleResultPeakArenaRewardUIController : BattleResultProcessUICont
 		m_canClick = true;
 	}
 
-	private void RefreshRankProtectUI(BattleResultDataCollection _1)
+	private void RefreshRankProtectUI(BattleResultDataCollection p1)
 	{
-		if (_1.isWin || GameStaticVar.gamePlayer._0024bXD() == 0)
+		if (p1.isWin || GameStaticVar.gamePlayer._0024dYD() == 0)
 		{
-			m_portectText.SetActiveSafely(_1: false);
+			m_portectText.SetActiveSafely(p2: false);
 			return;
 		}
 		m_portectText.text = StringTableId.StringTableId_CourseArenaCardProtected.GetString();
-		m_portectText.SetActiveSafely(_1: true);
+		m_portectText.SetActiveSafely(p2: true);
 	}
 }

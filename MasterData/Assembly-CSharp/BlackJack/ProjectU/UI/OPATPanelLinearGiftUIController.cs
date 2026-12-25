@@ -29,44 +29,44 @@ public class OPATPanelLinearGiftUIController : OPATPanelBaseUIController
 		Transform child = m_content.GetChild(0);
 		m_giftPool = new GameObjectPoolIns();
 		m_giftPool.Setup(child.gameObject, m_content.gameObject);
-		child.SetActiveSafely(_1: false);
+		child.SetActiveSafely(p2: false);
 	}
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		if (!(_1 is LBLinearGiftOperationalActivityBase lBLinearGiftOperationalActivityBase))
+		base.UpdateInfo(p1);
+		if (!(p1 is LBLinearGiftOperationalActivityBase lBLinearGiftOperationalActivityBase))
 		{
 			return;
 		}
 		if (null != m_timeTxt)
 		{
-			m_timeTxt.text = OperateActivityUIUtil.GetTimeStr(_1);
+			m_timeTxt.text = OperateActivityUIUtil.GetTimeStr(p1);
 		}
 		m_giftPool.Deactive();
-		List<LinearGiftItem> list = lBLinearGiftOperationalActivityBase._0024dje();
-		bool _2 = false;
+		List<LinearGiftItem> list = lBLinearGiftOperationalActivityBase._0024ske();
+		bool p2 = false;
 		int num = int.MaxValue;
 		for (int i = 0; i < list.Count - 1; i++)
 		{
 			LinearGiftItem linearGiftItem = list.get_Item(i);
-			GameObject gameObject = m_giftPool.Allocate(out _2);
-			if (_2)
+			GameObject gameObject = m_giftPool.Allocate(out p2);
+			if (p2)
 			{
 				gameObject.AddComponent<OPATLinearGiftUnitUIController>();
 			}
 			OPATLinearGiftUnitUIController component = gameObject.GetComponent<OPATLinearGiftUnitUIController>();
-			if (_2)
+			if (p2)
 			{
 				component.m_onPanelItemClickCb = m_onPanelItemClickCb;
 			}
-			component.UpdateView(_1._0024PIe(), linearGiftItem);
+			component.UpdateView(p1._0024Eke(), linearGiftItem);
 			if (!linearGiftItem.HasBought && linearGiftItem.IsUnlocked && !OperateActivityUIUtil.IsGiftExpired(linearGiftItem.GiftId) && num > i)
 			{
 				num = i;
 			}
 		}
-		m_finalGiftUnitCtrl.UpdateView(_1._0024PIe(), list.get_Item(list.Count - 1));
+		m_finalGiftUnitCtrl.UpdateView(p1._0024Eke(), list.get_Item(list.Count - 1));
 		if (m_finalGiftUnitCtrl.m_onPanelItemClickCb == null)
 		{
 			m_finalGiftUnitCtrl.m_onPanelItemClickCb = m_onPanelItemClickCb;

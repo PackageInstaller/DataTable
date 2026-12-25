@@ -56,28 +56,28 @@ public class PeakArenaKORewardItem : UIControllerBase
 			{
 				PeakArenaKORewardBonusItem peakArenaKORewardBonusItem = m_BonusItemLst.CreateItem();
 				peakArenaKORewardBonusItem.Create(configDataMailInfo.Attachments.get_Item(i));
-				peakArenaKORewardBonusItem.Show(_1: false);
+				peakArenaKORewardBonusItem.Show(p1: false);
 			}
 		}
 	}
 
-	public void Create(ConfigDataPeakArenaPlayOffRankingRewardInfo _1)
+	public void Create(ConfigDataPeakArenaPlayOffRankingRewardInfo p1)
 	{
-		this.SetActiveSafely(_1: true);
-		m_cfg = _1;
+		this.SetActiveSafely(p2: true);
+		m_cfg = p1;
 	}
 
-	public void SetNormal(bool _1)
+	public void SetNormal(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_panelState.SetToUIStateExtra("HighLight", true);
+			m_panelState.SetToUIStateExtra("HighLight", p2: true);
 		}
 		else
 		{
-			m_panelState.SetToUIStateExtra("Normal", true);
+			m_panelState.SetToUIStateExtra("Normal", p2: true);
 		}
 		m_itemBonusState.SetToUIStateExtra("Normal");
-		m_goIconRoot.SetActiveSafely(_1: false);
+		m_goIconRoot.SetActiveSafely(p2: false);
 	}
 }

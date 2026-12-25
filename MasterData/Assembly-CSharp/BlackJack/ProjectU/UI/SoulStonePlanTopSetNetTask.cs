@@ -9,10 +9,10 @@ public sealed class SoulStonePlanTopSetNetTask : NetWorkTaskBase
 
 	public bool m_bTop;
 
-	public SoulStonePlanTopSetNetTask(int _1, bool _1)
+	public SoulStonePlanTopSetNetTask(int p1, bool p2)
 	{
-		m_instanceId = _1;
-		m_bTop = _1;
+		m_instanceId = p1;
+		m_bTop = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public sealed class SoulStonePlanTopSetNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnSoulPlanRemove(int _1)
+	private void OnSoulPlanRemove(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

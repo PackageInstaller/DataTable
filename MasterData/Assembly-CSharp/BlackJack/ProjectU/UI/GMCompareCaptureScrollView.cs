@@ -22,32 +22,32 @@ public class GMCompareCaptureScrollView : UIControllerBase
 		m_objectPool = GetComponent<EasyObjectPool>();
 		m_objectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_objectPool.CreatePools();
-		m_objectPool.poolInfo[0].prefab.SetActiveSafely(_1: false);
+		m_objectPool.poolInfo[0].prefab.SetActiveSafely(p2: false);
 	}
 
-	public void ShowItemList(List<GMCompareConfigInfo> _1)
+	public void ShowItemList(List<GMCompareConfigInfo> p1)
 	{
-		m_compareConfigInfos = _1;
+		m_compareConfigInfos = p1;
 		m_loopVerticalScrollRect.totalCount = m_compareConfigInfos.Count;
 		m_loopVerticalScrollRect.RefillCells();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		GMCompareConfigDataItemUI gMCompareConfigDataItemUI = GameObjectUtility.AddControllerToGameObject<GMCompareConfigDataItemUI>(_1);
+		GMCompareConfigDataItemUI gMCompareConfigDataItemUI = GameObjectUtility.AddControllerToGameObject<GMCompareConfigDataItemUI>(p2);
 		gMCompareConfigDataItemUI.Init(gMCompareConfigDataItemUI);
 		gMCompareConfigDataItemUI.EventOnUIItemNeedFill = OnUIItemNeedFill;
 	}
 
-	private void OnUIItemNeedFill(UIControllerBase _1)
+	private void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		GMCompareConfigDataItemUI gMCompareConfigDataItemUI = _1 as GMCompareConfigDataItemUI;
+		GMCompareConfigDataItemUI gMCompareConfigDataItemUI = p1 as GMCompareConfigDataItemUI;
 		if (gMCompareConfigDataItemUI.ItemIndex >= m_compareConfigInfos.Count)
 		{
-			gMCompareConfigDataItemUI.SetActiveSafely(_1: false);
+			gMCompareConfigDataItemUI.SetActiveSafely(p2: false);
 			return;
 		}
-		gMCompareConfigDataItemUI.SetActiveSafely(_1: true);
+		gMCompareConfigDataItemUI.SetActiveSafely(p2: true);
 		gMCompareConfigDataItemUI.SetItemData(m_compareConfigInfos.get_Item(gMCompareConfigDataItemUI.ItemIndex));
 	}
 }

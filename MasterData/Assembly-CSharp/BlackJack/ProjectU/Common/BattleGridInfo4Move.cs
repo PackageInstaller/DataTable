@@ -8,12 +8,12 @@ public struct BattleGridInfo4Move : IEquatable<BattleGridInfo4Move>
 
 	public bool m_stayable;
 
-	public bool Equals(BattleGridInfo4Move _1)
+	public bool Equals(BattleGridInfo4Move p1)
 	{
-		if (m_battleGrid != _1.m_battleGrid)
+		if (m_battleGrid != p1.m_battleGrid)
 		{
 			return false;
 		}
-		return m_stayable == _1.m_stayable;
+		return m_stayable == p1.m_stayable;
 	}
 }

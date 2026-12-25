@@ -153,7 +153,7 @@ public class YunShanHeroInfoUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_heroPrefab.SetActiveSafely(_1: false);
+		m_heroPrefab.SetActiveSafely(p2: false);
 		SetButtonClickListener("m_statusTabBtn", OnStatusTabClick);
 		SetButtonClickListener("m_huJiaTabBtn", OnHuJiaTabClick);
 		m_statusCtrl = GameObjectUtility.AddControllerToGameObject<YunShanHeroStatusUIController>(m_statusRoot);
@@ -205,91 +205,91 @@ public class YunShanHeroInfoUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(int _1, int _1, YunShanHeroInfoUITask.UITab _1)
+	public void RefreshView(int p1, int p2, YunShanHeroInfoUITask.UITab p3)
 	{
-		m_entryId = _1;
+		m_entryId = p1;
 		m_uiTab = YunShanHeroInfoUITask.UITab.BasicInfo;
 		m_currHeroIndex = 0;
-		UpdateData(_1);
-		SetSelectTab(_1, _1: false);
-		SetSelectHero(_1);
+		UpdateData(p1);
+		SetSelectTab(p3, p2: false);
+		SetSelectHero(p2);
 		RefreshHeroList();
 		RefreshHeroSpine();
 		RefreshTabs();
-		RefreshTabPanel(_1: true);
+		RefreshTabPanel(p1: true);
 	}
 
 	public void RefreshRight()
 	{
 		RefreshTabs();
-		RefreshTabPanel(_1: false);
+		RefreshTabPanel(p1: false);
 	}
 
-	public void ShowSkillDesc(int _1, SkillTypeEnum _1)
+	public void ShowSkillDesc(int p1, SkillTypeEnum p2)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
 			if (m_skillDescCtrl == null)
 			{
-				GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillDescResPath), transform);
-				m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(gameObject);
+				GameObject p3 = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillDescResPath), transform);
+				m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(p3);
 			}
 			if (m_skillDescCtrl != null)
 			{
-				m_skillDescCtrl.ShowSkillDesc(_1, _1);
+				m_skillDescCtrl.ShowSkillDesc(p1, p2);
 			}
 		}
 	}
 
-	public void ShowBufDesc(int _1)
+	public void ShowBufDesc(int p1)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
 			if (m_skillDescCtrl == null)
 			{
-				GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillDescResPath), transform);
-				m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(gameObject);
+				GameObject p2 = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillDescResPath), transform);
+				m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(p2);
 			}
 			if (m_skillDescCtrl != null)
 			{
-				m_skillDescCtrl.ShowSingleBufDesc(_1);
+				m_skillDescCtrl.ShowSingleBufDesc(p1);
 			}
 		}
 	}
 
-	private void RefreshHeroList(bool _1 = true)
+	private void RefreshHeroList(bool p1 = true)
 	{
-		bool flag = IsHuJiaUnlock();
+		bool p2 = IsHuJiaUnlock();
 		int num = currCharId;
 		int i;
 		for (i = 0; i < m_heroDatas.Count; i++)
 		{
 			YunShanHeroInfoListItemUIController orCreateHeroCtrl = GetOrCreateHeroCtrl(i);
-			orCreateHeroCtrl.SetActiveSafely(_1: true);
-			orCreateHeroCtrl.RefreshView(i, m_entryId, m_heroDatas.get_Item(i), flag);
+			orCreateHeroCtrl.SetActiveSafely(p2: true);
+			orCreateHeroCtrl.RefreshView(i, m_entryId, m_heroDatas.get_Item(i), p2);
 			orCreateHeroCtrl.SetSelect(num == m_heroDatas.get_Item(i).charId);
 		}
 		for (; i < m_heroCtrls.Count; i++)
 		{
-			m_heroCtrls.get_Item(i).SetActiveSafely(_1: false);
+			m_heroCtrls.get_Item(i).SetActiveSafely(p2: false);
 		}
-		if (m_heroListView.enabled & _1)
+		if (m_heroListView.enabled & p1)
 		{
 			m_heroListView.verticalNormalizedPosition = 1f;
 		}
 	}
 
-	private YunShanHeroInfoListItemUIController GetOrCreateHeroCtrl(int _1)
+	private YunShanHeroInfoListItemUIController GetOrCreateHeroCtrl(int p1)
 	{
-		if (_1 < m_heroCtrls.Count)
+		if (p1 < m_heroCtrls.Count)
 		{
-			return m_heroCtrls.get_Item(_1);
+			return m_heroCtrls.get_Item(p1);
 		}
 		YunShanHeroInfoListItemUIController yunShanHeroInfoListItemUIController = GameObjectUtility.AddControllerToGameObject<YunShanHeroInfoListItemUIController>(GameObjectInstanteUtil.Instantiate(m_heroPrefab, m_heroListViewContent.transform));
 		yunShanHeroInfoListItemUIController.EventOnItemClick += OnHeroItemClick;
@@ -309,7 +309,7 @@ public class YunShanHeroInfoUIController : UIControllerBase
 		{
 			return;
 		}
-		m_heroWrap.SetActor(heroUIData.actor._0024NIC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow, EFlatActorType.Spine);
+		m_heroWrap.SetActor(heroUIData.actor._0024JJC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow, EFlatActorType.Spine);
 		m_heroWrap.SetNormalColor();
 		if (m_heroNameObj != null)
 		{
@@ -330,78 +330,78 @@ public class YunShanHeroInfoUIController : UIControllerBase
 
 	private void RefreshTabs()
 	{
-		m_statusTabBtnStateCtrl.SetToUIStateExtra((m_uiTab == YunShanHeroInfoUITask.UITab.BasicInfo) ? "Activate" : "Inactive", false, false);
+		m_statusTabBtnStateCtrl.SetToUIStateExtra((m_uiTab == YunShanHeroInfoUITask.UITab.BasicInfo) ? "Activate" : "Inactive", p2: false, p3: false);
 		if (IsHuJiaUnlock())
 		{
-			m_huJiaTabBtnStateCtrl.SetToUIStateExtra((m_uiTab == YunShanHeroInfoUITask.UITab.HuJia) ? "Activate" : "Inactive", false, false);
+			m_huJiaTabBtnStateCtrl.SetToUIStateExtra((m_uiTab == YunShanHeroInfoUITask.UITab.HuJia) ? "Activate" : "Inactive", p2: false, p3: false);
 		}
 		else
 		{
-			m_huJiaTabBtnStateCtrl.SetToUIStateExtra("lock", false, false);
+			m_huJiaTabBtnStateCtrl.SetToUIStateExtra("lock", p2: false, p3: false);
 		}
 		m_huJiaTabBtnRedPointObj.SetActiveSafely(YunShanUIUtility.IsGuardShowRedPoint(m_entryId));
 	}
 
-	private void RefreshTabPanel(bool _1)
+	private void RefreshTabPanel(bool p1)
 	{
-		IStaticActor staticActor = currHeroData?.actor;
+		IStaticActor p2 = currHeroData?.actor;
 		switch (m_uiTab)
 		{
 		case YunShanHeroInfoUITask.UITab.BasicInfo:
-			m_rightRootStateCtrl.SetToUIStateExtra("Detail1", false, false);
-			m_statusCtrl.RefreshView(m_entryId, staticActor);
+			m_rightRootStateCtrl.SetToUIStateExtra("Detail1", p2: false, p3: false);
+			m_statusCtrl.RefreshView(m_entryId, p2);
 			break;
 		case YunShanHeroInfoUITask.UITab.HuJia:
-			m_rightRootStateCtrl.SetToUIStateExtra("Detail2", false, false);
-			m_huJiaCtrl.RefreshView(m_entryId, staticActor, m_haveHuJiaDatas, _1);
+			m_rightRootStateCtrl.SetToUIStateExtra("Detail2", p2: false, p3: false);
+			m_huJiaCtrl.RefreshView(m_entryId, p2, m_haveHuJiaDatas, p1);
 			break;
 		}
 	}
 
-	private void OnStatusTabClick(UIControllerBase _1)
+	private void OnStatusTabClick(UIControllerBase p1)
 	{
-		if (m_uiTab != YunShanHeroInfoUITask.UITab.BasicInfo && SetSelectTab(YunShanHeroInfoUITask.UITab.BasicInfo, _1: true))
+		if (m_uiTab != YunShanHeroInfoUITask.UITab.BasicInfo && SetSelectTab(YunShanHeroInfoUITask.UITab.BasicInfo, p2: true))
 		{
 			RefreshTabs();
-			RefreshTabPanel(_1: true);
+			RefreshTabPanel(p1: true);
 		}
 	}
 
-	private void OnHuJiaTabClick(UIControllerBase _1)
+	private void OnHuJiaTabClick(UIControllerBase p1)
 	{
-		if (YunShanHeroInfoUITask.UITab.HuJia != m_uiTab && SetSelectTab(YunShanHeroInfoUITask.UITab.HuJia, _1: true))
+		if (YunShanHeroInfoUITask.UITab.HuJia != m_uiTab && SetSelectTab(YunShanHeroInfoUITask.UITab.HuJia, p2: true))
 		{
 			RefreshTabs();
-			RefreshTabPanel(_1: true);
+			RefreshTabPanel(p1: true);
 		}
 	}
 
-	private void OnEventCharChangeSkillClick(IStaticActor _1)
+	private void OnEventCharChangeSkillClick(IStaticActor p1)
 	{
 		if (EventOnSkillChangeClick != null)
 		{
-			EventOnSkillChangeClick(_1);
+			EventOnSkillChangeClick(p1);
 		}
 	}
 
-	private void OnHeroItemClick(YunShanHeroInfoListItemUIController _1)
+	private void OnHeroItemClick(YunShanHeroInfoListItemUIController p1)
 	{
-		if (_1.itemIndex != m_currHeroIndex)
+		if (p1.itemIndex != m_currHeroIndex)
 		{
-			m_currHeroIndex = _1.itemIndex;
-			RefreshHeroList(_1: false);
+			m_currHeroIndex = p1.itemIndex;
+			RefreshHeroList(p1: false);
 			RefreshHeroSpine();
-			RefreshTabPanel(_1: true);
+			RefreshTabPanel(p1: true);
 		}
 	}
 
-	private void OnEventEquipHuJia(int _1, ushort _1, int _1)
+	private void OnEventEquipHuJia(int p1, ushort p2, int p3)
 	{
-		if (!CanEquipHuJia(_1, _1, _1, _1: true))
+		if (!CanEquipHuJia(p1, p2, p3, p4: true))
 		{
 			return;
 		}
-		HuJiaUIData huJiaUIData = m_haveHuJiaDatas.Find((HuJiaUIData huJiaUIData2) => huJiaUIData2.instanceId == _1);
+		HuJiaUIData huJiaUIData = m_haveHuJiaDatas.Find((HuJiaUIData huJiaUIData2) => huJiaUIData2.instanceId == p3);
 		if (huJiaUIData == null || huJiaUIData.guardInfo == null)
 		{
 			return;
@@ -410,65 +410,65 @@ public class YunShanHeroInfoUIController : UIControllerBase
 		{
 			MessageBox.Show(StringTableId.StringTableId_YunShanHuJiaChangeConfirm, () =>
 			{
-				ReqEquipHuJia(_1, _1, _1);
+				ReqEquipHuJia(p1, p2, p3);
 			}, null);
 		}
 		else
 		{
-			ReqEquipHuJia(_1, _1, _1);
+			ReqEquipHuJia(p1, p2, p3);
 		}
 	}
 
-	private void ReqEquipHuJia(int _1, ushort _1, int _1)
+	private void ReqEquipHuJia(int p1, ushort p2, int p3)
 	{
-		new YunShanEquipGuardReqNetTask(m_entryId, _1, _1, _1).Send((YunShanEquipGuardReqNetTask yunShanEquipGuardReqNetTask) =>
+		new YunShanEquipGuardReqNetTask(m_entryId, p1, p2, p3).Send((YunShanEquipGuardReqNetTask yunShanEquipGuardReqNetTask) =>
 		{
 			if (yunShanEquipGuardReqNetTask.Result == 0)
 			{
 				UpdateData(m_entryId);
-				RefreshHeroList(_1: false);
+				RefreshHeroList(p1: false);
 				RefreshTabs();
-				RefreshTabPanel(_1: false);
-				Singleton<EventManager>.Instance._0024VNb(EventID.YunShan_HeroEscortChanged, _1);
+				RefreshTabPanel(p1: false);
+				Singleton<EventManager>.Instance._0024BOb(EventID.YunShan_HeroEscortChanged, p1);
 			}
 		});
 	}
 
-	private void OnEventUnequipHuJia(int _1, ushort _1)
+	private void OnEventUnequipHuJia(int p1, ushort p2)
 	{
-		if (!CanUnequipHuJia(_1, _1, _1: true))
+		if (!CanUnequipHuJia(p1, p2, p3: true))
 		{
 			return;
 		}
-		new YunShanUnequipGuardReqNetTask(m_entryId, _1, _1).Send((YunShanUnequipGuardReqNetTask yunShanUnequipGuardReqNetTask) =>
+		new YunShanUnequipGuardReqNetTask(m_entryId, p1, p2).Send((YunShanUnequipGuardReqNetTask yunShanUnequipGuardReqNetTask) =>
 		{
 			if (yunShanUnequipGuardReqNetTask.Result == 0)
 			{
 				UpdateData(m_entryId);
-				RefreshHeroList(_1: false);
+				RefreshHeroList(p1: false);
 				RefreshTabs();
-				RefreshTabPanel(_1: false);
-				Singleton<EventManager>.Instance._0024VNb(EventID.YunShan_HeroEscortChanged, _1);
+				RefreshTabPanel(p1: false);
+				Singleton<EventManager>.Instance._0024BOb(EventID.YunShan_HeroEscortChanged, p1);
 			}
 		});
 	}
 
-	private void UpdateData(int _1)
+	private void UpdateData(int p1)
 	{
 		m_heroDatas.Clear();
-		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024PFe(_1))
+		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024ahe(p1))
 		{
 			if (item != null)
 			{
 				HeroUIData heroUIData = new HeroUIData();
 				heroUIData.actor = item;
-				heroUIData.charId = item._0024MIC();
+				heroUIData.charId = item._0024IJC();
 				m_heroDatas.Add(heroUIData);
-				YunShanUIUtility.GetGuardInfo(_1, heroUIData.charId, out heroUIData.guard1, out heroUIData.guard2);
+				YunShanUIUtility.GetGuardInfo(p1, heroUIData.charId, out heroUIData.guard1, out heroUIData.guard2);
 			}
 		}
 		m_haveHuJiaDatas.Clear();
-		foreach (YunShanGuardInfo item2 in GameStaticVar.gamePlayer._0024NeD(_1))
+		foreach (YunShanGuardInfo item2 in GameStaticVar.gamePlayer._0024PfD(p1))
 		{
 			if (item2 != null)
 			{
@@ -481,27 +481,27 @@ public class YunShanHeroInfoUIController : UIControllerBase
 		}
 	}
 
-	private bool IsHuJiaUnlock(bool _1 = false)
+	private bool IsHuJiaUnlock(bool p1 = false)
 	{
-		return YunShanUIUtility.IsGuardUnlock(m_entryId, _1);
+		return YunShanUIUtility.IsGuardUnlock(m_entryId, p1);
 	}
 
-	private bool SetSelectTab(YunShanHeroInfoUITask.UITab _1, bool _1)
+	private bool SetSelectTab(YunShanHeroInfoUITask.UITab p1, bool p2)
 	{
-		if (_1 == YunShanHeroInfoUITask.UITab.HuJia && !IsHuJiaUnlock(_1))
+		if (p1 == YunShanHeroInfoUITask.UITab.HuJia && !IsHuJiaUnlock(p2))
 		{
 			m_uiTab = YunShanHeroInfoUITask.UITab.BasicInfo;
 			return false;
 		}
-		m_uiTab = _1;
+		m_uiTab = p1;
 		return true;
 	}
 
-	private void SetSelectHero(int _1)
+	private void SetSelectHero(int p1)
 	{
 		for (int i = 0; i < m_heroDatas.Count; i++)
 		{
-			if (_1 == m_heroDatas.get_Item(i).charId)
+			if (p1 == m_heroDatas.get_Item(i).charId)
 			{
 				m_currHeroIndex = i;
 				break;
@@ -509,22 +509,22 @@ public class YunShanHeroInfoUIController : UIControllerBase
 		}
 	}
 
-	private bool CanEquipHuJia(int _1, ushort _1, int _1, bool _1)
+	private bool CanEquipHuJia(int p1, ushort p2, int p3, bool p4)
 	{
-		if (!YunShanBigMapUIUtil.IsYunShanOpen(_1))
+		if (!YunShanBigMapUIUtil.IsYunShanOpen(p4))
 		{
 			return false;
 		}
-		if (!YunShanUIUtility.IsGuardUnlock(m_entryId, _1))
+		if (!YunShanUIUtility.IsGuardUnlock(m_entryId, p4))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private bool CanUnequipHuJia(int _1, ushort _1, bool _1)
+	private bool CanUnequipHuJia(int p1, ushort p2, bool p3)
 	{
-		if (!YunShanBigMapUIUtil.IsYunShanOpen(_1))
+		if (!YunShanBigMapUIUtil.IsYunShanOpen(p3))
 		{
 			return false;
 		}

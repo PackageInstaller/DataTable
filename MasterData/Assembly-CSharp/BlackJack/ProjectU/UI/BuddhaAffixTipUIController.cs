@@ -51,40 +51,40 @@ public class BuddhaAffixTipUIController : UIControllerBase
 		m_affixCtrl = GameObjectUtility.AddControllerToGameObject<BuddhaAffixItemUIController>(m_affixItem);
 	}
 
-	public void ShowAffix(int _1, int _1, BuddhaParameterComp _1)
+	public void ShowAffix(int p1, int p2, BuddhaParameterComp p3)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		m_affixId = _1;
-		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(_1);
+		gameObject.SetActiveSafely(p2: true);
+		m_affixId = p2;
+		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(p2);
 		if (configDataBuddhaAffixInfo == null)
 		{
 			return;
 		}
-		BuddhaUnitInfo buddhaInfo = BuddhaUIUtil.GetBuddhaInfo(_1);
-		bool flag = null == _1 || _1.IsAffixUnlockDepend(m_affixId);
-		m_affixCtrl.SetAffixInfoForTipUI(_1, _1, _1);
-		m_affixDescTxt.text = ConfigDataUtils._0024MGb(configDataBuddhaAffixInfo.BuddhaAffixInfoStrKey);
+		BuddhaUnitInfo buddhaInfo = BuddhaUIUtil.GetBuddhaInfo(p1);
+		bool flag = null == p3 || p3.IsAffixUnlockDepend(m_affixId);
+		m_affixCtrl.SetAffixInfoForTipUI(p2, p1, p3);
+		m_affixDescTxt.text = ConfigDataUtils._0024Shb(configDataBuddhaAffixInfo.BuddhaAffixInfoStrKey);
 		bool flag2 = configDataBuddhaAffixInfo.Price <= 0 || !flag;
 		m_itemCtrl.SetToUIStateExtra(flag2 ? "Level" : "Buy");
 		if (flag2)
 		{
-			string text = ((!flag) ? ConfigDataUtils._0024NGb(8023) : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuddhaTips1), configDataBuddhaAffixInfo.UnlockScore));
+			string text = ((!flag) ? ConfigDataUtils._0024Thb(8023) : string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_BuddhaTips1), configDataBuddhaAffixInfo.UnlockScore));
 			m_levelTxt.text = text;
 			return;
 		}
 		string format = "<color=#FF0000FF>{0}</color>";
 		string format2 = "<color=#FFEFDDFF>{0}</color>";
 		m_priceTxt.text = ((buddhaInfo != null && buddhaInfo.SupportPoint >= configDataBuddhaAffixInfo.Price) ? string.Format(format2, configDataBuddhaAffixInfo.Price) : string.Format(format, configDataBuddhaAffixInfo.Price));
-		ConfigDataItemInfo buddhaSurportItemCnf = BuddhaUIUtil.GetBuddhaSurportItemCnf(BuddhaUIUtil.GetBuddhaCityConfig(_1).ID);
+		ConfigDataItemInfo buddhaSurportItemCnf = BuddhaUIUtil.GetBuddhaSurportItemCnf(BuddhaUIUtil.GetBuddhaCityConfig(p1).ID);
 		if (buddhaSurportItemCnf != null)
 		{
 			m_consumeImage.sprite = AssetUtility.GetSprite(buddhaSurportItemCnf.ItemIcon);
 		}
 	}
 
-	public UIProcess CreateUIProcess(string _1)
+	public UIProcess CreateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 

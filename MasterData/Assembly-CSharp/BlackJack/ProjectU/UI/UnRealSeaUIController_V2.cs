@@ -39,9 +39,9 @@ public sealed class UnRealSeaUIController_V2 : UIControllerBase
 
 	public event Action EventOnBossChallengeButtonClick;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -67,10 +67,10 @@ public sealed class UnRealSeaUIController_V2 : UIControllerBase
 		base.Clear();
 	}
 
-	public void SetBelongUITask(UnRealSeaManualUITask_V2 _1)
+	public void SetBelongUITask(UnRealSeaManualUITask_V2 p1)
 	{
-		m_belongtask = _1;
-		m_currencyCtrl.m_belongTask = _1;
+		m_belongtask = p1;
+		m_currencyCtrl.m_belongTask = p1;
 	}
 
 	public void Show()

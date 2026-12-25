@@ -11,10 +11,10 @@ public class DunHuangMuralRepairPaintNetTask : NetWorkTaskBase
 
 	private int m_areaId;
 
-	public DunHuangMuralRepairPaintNetTask(int _1, List<DunHuangMuralRegionInfo> _1)
+	public DunHuangMuralRepairPaintNetTask(int p1, List<DunHuangMuralRegionInfo> p2)
 	{
-		m_areaId = _1;
-		m_regionColors = _1;
+		m_areaId = p1;
+		m_regionColors = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,9 +32,9 @@ public class DunHuangMuralRepairPaintNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnDunHuangMuralRepairPaintInfoAck(int _1)
+	protected void OnDunHuangMuralRepairPaintInfoAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

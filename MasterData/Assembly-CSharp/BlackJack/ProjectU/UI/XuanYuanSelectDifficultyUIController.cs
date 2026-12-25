@@ -77,9 +77,9 @@ public class XuanYuanSelectDifficultyUIController : UIControllerBase
 
 	public bool IsRestrictOpen { get; private set; }
 
-	public UIProcess CreateUIProcess(string _1)
+	public UIProcess CreateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -94,36 +94,36 @@ public class XuanYuanSelectDifficultyUIController : UIControllerBase
 		m_content.GetChild(0).gameObject.AddComponent<XuanYuanSelectDifficultyItemUIController>();
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_difficulty = _1;
+		m_difficulty = p1;
 		FillTotalDifficultyItems();
 		UpdateDifficultyState();
 	}
 
-	private void OnLeftBtnClick(UIControllerBase _1)
+	private void OnLeftBtnClick(UIControllerBase p1)
 	{
 		m_difficulty = Mathf.Max(0, m_difficulty - 1);
 		UpdateDifficultyState();
 	}
 
-	private void OnRightBtnClick(UIControllerBase _1)
+	private void OnRightBtnClick(UIControllerBase p1)
 	{
 		m_difficulty = Mathf.Min(m_difficulty + 1, GetMaxDifficulty());
 		UpdateDifficultyState();
 	}
 
-	private void OnRestrictBtnClick(UIControllerBase _1)
+	private void OnRestrictBtnClick(UIControllerBase p1)
 	{
 		UpdateRestrictOpen(!IsRestrictOpen);
 	}
 
-	private void OnEffect1BtnClick(UIControllerBase _1)
+	private void OnEffect1BtnClick(UIControllerBase p1)
 	{
-		CommonItemIconUIController.ShowDefaultItemClickDesc(ItemType.ItemType_Item, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ClimbTowerTalentItemID), m_effectBtn1.gameObject);
+		CommonItemIconUIController.ShowDefaultItemClickDesc(ItemType.ItemType_Item, ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ClimbTowerTalentItemID), m_effectBtn1.gameObject);
 	}
 
-	private void OnEffect2BtnClick(UIControllerBase _1)
+	private void OnEffect2BtnClick(UIControllerBase p1)
 	{
 	}
 
@@ -137,8 +137,8 @@ public class XuanYuanSelectDifficultyUIController : UIControllerBase
 		bool flag2 = m_difficulty >= maxDifficulty;
 		m_LeftBtn.interactable = !flag;
 		m_rightBtn.interactable = !flag2;
-		m_LeftBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag ? "Gray" : "Normal", true, false);
-		m_rightBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag2 ? "Gray" : "Normal", true, false);
+		m_LeftBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag ? "Gray" : "Normal", p2: true, p3: false);
+		m_rightBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag2 ? "Gray" : "Normal", p2: true, p3: false);
 		UpdateRestrict();
 		UpdateDifficultyItemState();
 		UpdateDifficultyEffect();
@@ -151,12 +151,12 @@ public class XuanYuanSelectDifficultyUIController : UIControllerBase
 		{
 			for (int i = count; i < m_content.childCount; i++)
 			{
-				m_content.GetChild(i).SetActiveSafely(_1: false);
+				m_content.GetChild(i).SetActiveSafely(p2: false);
 			}
 		}
 		for (int j = 0; j < m_content.childCount && j < count; j++)
 		{
-			m_content.GetChild(j).SetActiveSafely(_1: true);
+			m_content.GetChild(j).SetActiveSafely(p2: true);
 		}
 		Transform child = m_content.GetChild(0);
 		int num = count - m_content.childCount;
@@ -210,7 +210,7 @@ public class XuanYuanSelectDifficultyUIController : UIControllerBase
 		}
 		int count = ConfigDataLoader.Instance.GetAllConfigDataClimbTowerDifficultyInfo().Count;
 		int towerId = XuanYuanSwordTowerClimbData.Instance.TowerId;
-		int b = projectUPlayerContext.GamePlayer._0024ooD(towerId);
+		int b = projectUPlayerContext.GamePlayer._0024qpD(towerId);
 		return Mathf.Min(count, b);
 	}
 
@@ -221,7 +221,7 @@ public class XuanYuanSelectDifficultyUIController : UIControllerBase
 			return 0;
 		}
 		int towerId = XuanYuanSwordTowerClimbData.Instance.TowerId;
-		return projectUPlayerContext.GamePlayer._0024ooD(towerId);
+		return projectUPlayerContext.GamePlayer._0024qpD(towerId);
 	}
 
 	private void UpdateRestrict()
@@ -230,12 +230,12 @@ public class XuanYuanSelectDifficultyUIController : UIControllerBase
 		UpdateRestrictOpen(num > 0);
 	}
 
-	private void UpdateRestrictOpen(bool _1)
+	private void UpdateRestrictOpen(bool p1)
 	{
 		bool flag = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(m_difficulty)?.OpenLimitator ?? false;
 		ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(m_difficulty);
-		IsRestrictOpen = _1 & flag;
-		m_restrictState.SetToUIStateExtra(flag ? "RestrictUnlock" : "RestrictLock", true, false);
+		IsRestrictOpen = p1 & flag;
+		m_restrictState.SetToUIStateExtra(flag ? "RestrictUnlock" : "RestrictLock", p2: true, p3: false);
 		if (null != m_unlockDifficulty && configDataClimbTowerDifficultyInfo != null)
 		{
 			m_unlockDifficulty.text = configDataClimbTowerDifficultyInfo.UnlockDifficulty.ToString();
@@ -243,17 +243,17 @@ public class XuanYuanSelectDifficultyUIController : UIControllerBase
 		}
 		if (!flag)
 		{
-			m_restrictBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra("Close", true);
+			m_restrictBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra("Close", p2: true);
 			return;
 		}
 		List<int> selectRestrictIds = XuanYuanSwordTowerClimbData.Instance.SelectRestrictIds;
 		int num = selectRestrictIds?.Count ?? 0;
-		m_restrictBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(IsRestrictOpen ? "Open" : "Close", true);
+		m_restrictBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(IsRestrictOpen ? "Open" : "Close", p2: true);
 		if (IsRestrictOpen)
 		{
-			m_skillBtn1.GetComponent<CommonUIStateController>().SetToUIStateExtra((num > 0) ? "Skill" : "None", true, false);
-			m_skillBtn2.GetComponent<CommonUIStateController>().SetToUIStateExtra((num > 1) ? "Skill" : "None", true, false);
-			m_skillBtn3.GetComponent<CommonUIStateController>().SetToUIStateExtra((num > 2) ? "Skill" : "None", true, false);
+			m_skillBtn1.GetComponent<CommonUIStateController>().SetToUIStateExtra((num > 0) ? "Skill" : "None", p2: true, p3: false);
+			m_skillBtn2.GetComponent<CommonUIStateController>().SetToUIStateExtra((num > 1) ? "Skill" : "None", p2: true, p3: false);
+			m_skillBtn3.GetComponent<CommonUIStateController>().SetToUIStateExtra((num > 2) ? "Skill" : "None", p2: true, p3: false);
 			if (num > 0)
 			{
 				UpdateRestrictImage(m_skillBtn1.transform.Find("Image").GetComponent<Image>(), selectRestrictIds.get_Item(0));
@@ -269,13 +269,13 @@ public class XuanYuanSelectDifficultyUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateRestrictImage(Image _1, int _1)
+	private void UpdateRestrictImage(Image p1, int p2)
 	{
-		ConfigDataClimbTowerLimitatorInfo configDataClimbTowerLimitatorInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerLimitatorInfo(_1);
+		ConfigDataClimbTowerLimitatorInfo configDataClimbTowerLimitatorInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerLimitatorInfo(p2);
 		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ((configDataClimbTowerLimitatorInfo != null) ? ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(configDataClimbTowerLimitatorInfo.Param) : null);
-		if (configDataBattleAssistInfo != null && !(null == _1))
+		if (configDataBattleAssistInfo != null && !(null == p1))
 		{
-			_1.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
+			p1.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
 		}
 	}
 
@@ -284,7 +284,7 @@ public class XuanYuanSelectDifficultyUIController : UIControllerBase
 		ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(m_difficulty);
 		int num = ((configDataClimbTowerDifficultyInfo != null) ? (configDataClimbTowerDifficultyInfo.TalentPointAddition / 100) : 0);
 		int num2 = ((configDataClimbTowerDifficultyInfo != null) ? (configDataClimbTowerDifficultyInfo.CurrencyAddition / 100) : 0);
-		m_effectTxt1.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordDifficultyAddHint1), num + "%");
-		m_effectTxt2.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordDifficultyAddHint2), num2 + "%");
+		m_effectTxt1.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanSwordDifficultyAddHint1), num + "%");
+		m_effectTxt2.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanSwordDifficultyAddHint2), num2 + "%");
 	}
 }

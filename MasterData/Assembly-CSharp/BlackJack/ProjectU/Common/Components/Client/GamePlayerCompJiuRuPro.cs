@@ -5,10 +5,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompJiuRuPro : GamePlayerCompJiuRuProBase, IGamePlayerCompJiuRuPro, IGamePlayerCompJiuRuProBase, IGamePlayerComp, IGamePlayerJiuRuProBase, IGamePlayerJiuRuPro
 {
-	private IJiuRuProDataContainer _0024ODb;
+	private IJiuRuProDataContainer _0024meb;
 
-	public GamePlayerCompJiuRuPro(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompJiuRuPro(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -18,21 +18,21 @@ public sealed class GamePlayerCompJiuRuPro : GamePlayerCompJiuRuProBase, IGamePl
 		{
 			return false;
 		}
-		_0024ODb = _0024fQB()._0024sQd() as IJiuRuProDataContainer;
+		_0024meb = _0024NrB()._0024uRd() as IJiuRuProDataContainer;
 		return true;
 	}
 
-	public void _0024lXd(int _1, int _1, List<int> _1, int _1)
+	public void _0024nYd(int p1, int p2, List<int> p3, int p4)
 	{
-		_0024LYB(_1, _1, _1, _1);
+		_0024xzB(p1, p2, p3, p4);
 	}
 
-	public void _0024LXd(int _1, int _1, int _1, int _1, BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024NYd(int p1, int p2, int p3, int p4, BattleRecord p5, BattleResultStatInfo p6)
 	{
-		JiuRuProEntryInfo jiuRuProEntryInfo = _0024lYB();
+		JiuRuProEntryInfo jiuRuProEntryInfo = _0024WzB();
 		if (jiuRuProEntryInfo != null)
 		{
-			_0024mYB(jiuRuProEntryInfo.EntryId, _1, _1, _1, _1.m_battleSceneId, _1, _1);
+			_0024XzB(jiuRuProEntryInfo.EntryId, p2, p3, p4, p5.m_battleSceneId, p5, p6);
 		}
 	}
 }

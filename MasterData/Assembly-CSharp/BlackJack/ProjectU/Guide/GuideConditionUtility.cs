@@ -52,11 +52,11 @@ public static class GuideConditionUtility
 		m_GuideConditionMap.Add(35, new GuideConditionCanShowDianCangBox());
 	}
 
-	public static bool CheckCondition(UserGuideTriggerConditionType _1, string _1, string _1)
+	public static bool CheckCondition(UserGuideTriggerConditionType p1, string p2, string p3)
 	{
-		if (m_GuideConditionMap.TryGetValue((int)_1, out var value))
+		if (m_GuideConditionMap.TryGetValue((int)p1, out var value))
 		{
-			return value.Check(_1, _1);
+			return value.Check(p2, p3);
 		}
 		return false;
 	}

@@ -95,14 +95,14 @@ public sealed class RankingListInfoQueryAck : IMessage<RankingListInfoQueryAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public RankingListInfoQueryAck(RankingListInfoQueryAck _1)
+	public RankingListInfoQueryAck(RankingListInfoQueryAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		RankingListType_ = _1.RankingListType_;
-		P1_ = _1.P1_;
-		RankingListInfo_ = ((_1.RankingListInfo_ != null) ? _1.RankingListInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		RankingListType_ = p1.RankingListType_;
+		P1_ = p1.P1_;
+		RankingListInfo_ = ((p1.RankingListInfo_ != null) ? p1.RankingListInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class RankingListInfoQueryAck : IMessage<RankingListInfoQueryAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as RankingListInfoQueryAck);
+		return Equals(p1 as RankingListInfoQueryAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(RankingListInfoQueryAck _1)
+	public bool Equals(RankingListInfoQueryAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (RankingListType != _1.RankingListType)
+		if (RankingListType != p1.RankingListType)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (!object.Equals(RankingListInfo, _1.RankingListInfo))
+		if (!object.Equals(RankingListInfo, p1.RankingListInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class RankingListInfoQueryAck : IMessage<RankingListInfoQueryAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (RankingListType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(RankingListType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(RankingListType);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(P1);
 		}
 		if (RankingListInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(RankingListInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(RankingListInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,61 +237,61 @@ public sealed class RankingListInfoQueryAck : IMessage<RankingListInfoQueryAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(RankingListInfoQueryAck _1)
+	public void MergeFrom(RankingListInfoQueryAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.RankingListType != 0)
+		if (p1.RankingListType != 0)
 		{
-			RankingListType = _1.RankingListType;
+			RankingListType = p1.RankingListType;
 		}
-		if (_1.P1 != 0)
+		if (p1.P1 != 0)
 		{
-			P1 = _1.P1;
+			P1 = p1.P1;
 		}
-		if (_1.RankingListInfo_ != null)
+		if (p1.RankingListInfo_ != null)
 		{
 			if (RankingListInfo_ == null)
 			{
 				RankingListInfo_ = new ProRankingListInfo();
 			}
-			RankingListInfo.MergeFrom(_1.RankingListInfo);
+			RankingListInfo.MergeFrom(p1.RankingListInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				RankingListType = _1.ReadInt32();
+				RankingListType = p1.ReadInt32();
 				break;
 			case 24u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 34u:
 				if (RankingListInfo_ == null)
 				{
 					RankingListInfo_ = new ProRankingListInfo();
 				}
-				_1.ReadMessage(RankingListInfo_);
+				p1.ReadMessage(RankingListInfo_);
 				break;
 			}
 		}

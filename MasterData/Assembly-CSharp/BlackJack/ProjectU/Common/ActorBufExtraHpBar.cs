@@ -6,7 +6,7 @@ using ProjectU.LogicBase.Utility;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorBufExtraHpBar(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufPropertiesModifyCombatSingle(_1, _1, _1, _1)
+public class ActorBufExtraHpBar(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufPropertiesModifyCombatSingle(p1, p2, p3, p4)
 {
 	protected class ExtraHpBarTriggerItem
 	{
@@ -21,13 +21,13 @@ public class ActorBufExtraHpBar(int _1, ConfigDataActorBufInfo _1, int _1, int _
 
 		public readonly List<ExtraHpBarTriggerItem> m_hpTriggerItems = new List<ExtraHpBarTriggerItem>();
 
-		public static ExtraHpBarInfo _0024vO(ConfigDataExtraHpBarInfo _1)
+		public static ExtraHpBarInfo _0024vO(ConfigDataExtraHpBarInfo p1)
 		{
 			ExtraHpBarInfo extraHpBarInfo = new ExtraHpBarInfo
 			{
-				m_config = _1
+				m_config = p1
 			};
-			foreach (int hpTriggerItem in _1.HpTriggerItems)
+			foreach (int hpTriggerItem in p1.HpTriggerItems)
 			{
 				ConfigDataExtraHpBarTriggerItem configDataExtraHpBarTriggerItem = ConfigDataLoader.Instance.GetConfigDataExtraHpBarTriggerItem(hpTriggerItem);
 				if (configDataExtraHpBarTriggerItem != null)
@@ -61,25 +61,25 @@ public class ActorBufExtraHpBar(int _1, ConfigDataActorBufInfo _1, int _1, int _
 
 	protected int m_extraHpBarTotalCount;
 
-	public override bool _0024OKC()
+	public override bool _0024mLC()
 	{
 		return m_isProvideProperties;
 	}
 
-	protected override PropertiesId _0024DLC()
+	protected override PropertiesId _0024bMC()
 	{
 		return PropertiesId.PropertiesId_HpAdditional_D;
 	}
 
-	protected override Fix64 _0024eLC()
+	protected override Fix64 _0024BMC()
 	{
 		return m_hpAdditionalD;
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		base._0024HkC();
-		int num = m_owner._0024MIC();
+		base._0024flC();
+		int num = m_owner._0024IJC();
 		ConfigDataExtraHpBarCharacterInfo configDataExtraHpBarCharacterInfo = ConfigDataLoader.Instance.GetConfigDataExtraHpBarCharacterInfo(num);
 		if (configDataExtraHpBarCharacterInfo == null || !configDataExtraHpBarCharacterInfo.ExtraHpBufId.Contains(_0024wK()))
 		{
@@ -95,7 +95,7 @@ public class ActorBufExtraHpBar(int _1, ConfigDataActorBufInfo _1, int _1, int _
 			}
 		}
 		m_extraHpBarTotalCount = m_extraHpBarList.Count;
-		m_hpMaxBase = m_owner._0024zFC();
+		m_hpMaxBase = m_owner._0024UGC();
 		_0024QO();
 		foreach (KeyValuePair<int, ConfigDataExtraHpBarEfxShowInfo> item in ConfigDataLoader.Instance.GetAllConfigDataExtraHpBarEfxShowInfo())
 		{
@@ -108,7 +108,7 @@ public class ActorBufExtraHpBar(int _1, ConfigDataActorBufInfo _1, int _1, int _
 		_0024tO();
 		_0024TO();
 		int num2 = m_hpMaxBase + (int)(long)m_hpAdditionalD;
-		m_owner._0024Qab(m_owner, num2, num2);
+		m_owner._0024vAb(m_owner, num2, num2);
 	}
 
 	private bool _0024QO()
@@ -122,7 +122,7 @@ public class ActorBufExtraHpBar(int _1, ConfigDataActorBufInfo _1, int _1, int _
 		}
 		if (m_curExtraHpBarInfo != null)
 		{
-			((IBattleActorCompOwner)m_owner)._0024qsC()._0024ufd(m_curExtraHpBarInfo.m_config.SceneActionGroupIdWhenHpLost);
+			((IBattleActorCompOwner)m_owner)._0024OtC()._0024wgd(m_curExtraHpBarInfo.m_config.SceneActionGroupIdWhenHpLost);
 			m_hpMaxBase = _0024rO();
 		}
 		m_curExtraHpBarInfo = m_extraHpBarList.Dequeue();
@@ -132,7 +132,7 @@ public class ActorBufExtraHpBar(int _1, ConfigDataActorBufInfo _1, int _1, int _
 
 	private int _0024rO()
 	{
-		int num = m_owner._0024zFC() - (int)(long)m_hpAdditionalD;
+		int num = m_owner._0024UGC() - (int)(long)m_hpAdditionalD;
 		if (num <= 0)
 		{
 			return 1;
@@ -140,29 +140,29 @@ public class ActorBufExtraHpBar(int _1, ConfigDataActorBufInfo _1, int _1, int _
 		return num;
 	}
 
-	public bool _0024RO(ref int _1)
+	public bool _0024RO(ref int p1)
 	{
 		int num = m_owner.GetCurrHp();
 		bool flag = false;
 		bool result;
 		while (true)
 		{
-			if (num > _1)
+			if (num > p1)
 			{
-				num -= _1;
+				num -= p1;
 				_0024sO(num);
-				_1 = 0;
+				p1 = 0;
 				result = true;
 				break;
 			}
-			_1 -= num;
+			p1 -= num;
 			num = 0;
 			_0024sO(num);
 			bool flag2 = m_curExtraHpBarInfo != null;
 			bool flag3 = _0024QO();
 			if (flag2)
 			{
-				_0024El()._0024rfd(new BattleEventOnBossLoseHpPoint(m_owner));
+				_0024El()._0024tgd(new BattleEventOnBossLoseHpPoint(m_owner));
 			}
 			if (!flag3)
 			{
@@ -170,55 +170,55 @@ public class ActorBufExtraHpBar(int _1, ConfigDataActorBufInfo _1, int _1, int _
 				result = false;
 				break;
 			}
-			m_owner._0024rfC();
-			num = m_owner._0024zFC();
+			m_owner._0024MgC();
+			num = m_owner._0024UGC();
 			flag = true;
 		}
-		m_owner._0024agC(num);
+		m_owner._0024VGC(num);
 		if (flag)
 		{
-			int num2 = m_owner._0024zFC();
-			m_owner._0024Qab(m_owner, num2, num);
+			int p2 = m_owner._0024UGC();
+			m_owner._0024vAb(m_owner, p2, num);
 		}
 		_0024tO();
 		_0024TO();
 		return result;
 	}
 
-	protected void _0024sO(int _1)
+	protected void _0024sO(int p1)
 	{
 		if (m_curExtraHpBarInfo == null)
 		{
 			return;
 		}
-		int num = m_owner._0024zFC();
-		int num2 = (int)(long)((Fix64)_1 / (Fix64)num * Formula.Fix64_10000);
-		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)m_owner)._0024qsC();
+		int num = m_owner._0024UGC();
+		int num2 = (int)(long)((Fix64)p1 / (Fix64)num * Formula.Fix64_10000);
+		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)m_owner)._0024OtC();
 		foreach (ExtraHpBarTriggerItem hpTriggerItem in m_curExtraHpBarInfo.m_hpTriggerItems)
 		{
 			if (!hpTriggerItem.m_isTrigger && num2 <= hpTriggerItem.m_config.HpPercent)
 			{
 				hpTriggerItem.m_isTrigger = true;
-				battleActorEnv._0024ufd(hpTriggerItem.m_config.TriggerSceneActionGroupId);
+				battleActorEnv._0024wgd(hpTriggerItem.m_config.TriggerSceneActionGroupId);
 			}
 		}
 	}
 
-	protected bool _0024SO(ConfigDataExtraHpBarShowCondInfo _1)
+	protected bool _0024SO(ConfigDataExtraHpBarShowCondInfo p1)
 	{
-		switch (_1.ActiveCondType)
+		switch (p1.ActiveCondType)
 		{
 		case ExtraHpBarShowCondType.ExtraHpBarShowCondType_None:
 			return true;
 		case ExtraHpBarShowCondType.ExtraHpBarShowCondType_ExtraHpBarCount:
 		{
-			int num = _0024uO();
-			return PropertyCompare._0024Mf((PropertyCompare.CompareOperator)_1.CondParam1, num, _1.CondParam2);
+			int p2 = _0024uO();
+			return PropertyCompare._0024Mf((PropertyCompare.CompareOperator)p1.CondParam1, p2, p1.CondParam2);
 		}
 		case ExtraHpBarShowCondType.ExtraHpBarShowCondType_MainHpBarPercent:
 		{
 			int hpPercent = m_owner.GetHpPercent();
-			return PropertyCompare._0024Mf((PropertyCompare.CompareOperator)_1.CondParam1, hpPercent, _1.CondParam2);
+			return PropertyCompare._0024Mf((PropertyCompare.CompareOperator)p1.CondParam1, hpPercent, p1.CondParam2);
 		}
 		default:
 			return false;
@@ -238,7 +238,7 @@ public class ActorBufExtraHpBar(int _1, ConfigDataActorBufInfo _1, int _1, int _
 		if (m_isExtraBarEfxShow != flag)
 		{
 			m_isExtraBarEfxShow = flag;
-			((IBattleActorCompOwner)m_owner)._0024qsC()._0024fAb(flag);
+			((IBattleActorCompOwner)m_owner)._0024OtC()._0024kbb(flag);
 		}
 	}
 
@@ -264,7 +264,7 @@ public class ActorBufExtraHpBar(int _1, ConfigDataActorBufInfo _1, int _1, int _
 		}
 		if (flag)
 		{
-			((IBattleActorCompOwner)m_owner)._0024qsC()._0024gAb(m_curExtraHpBarInfo.m_config.ExtraSkillId, m_isExtraBarSkillShow);
+			((IBattleActorCompOwner)m_owner)._0024OtC()._0024lbb(m_curExtraHpBarInfo.m_config.ExtraSkillId, m_isExtraBarSkillShow);
 		}
 	}
 

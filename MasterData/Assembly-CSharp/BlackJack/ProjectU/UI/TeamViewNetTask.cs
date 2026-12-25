@@ -17,11 +17,11 @@ public class TeamViewNetTask : ProjectUNetWorkTansactionTask
 
 	public List<ISectionTeam> teamList => m_teamList;
 
-	public TeamViewNetTask(GameFunctionType _1, int _1, int _1)
+	public TeamViewNetTask(GameFunctionType p1, int p2, int p3)
 	{
-		m_functionType = _1;
-		m_chapterId = _1;
-		m_sectionId = _1;
+		m_functionType = p1;
+		m_chapterId = p2;
+		m_sectionId = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -52,10 +52,10 @@ public class TeamViewNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnTeamViewAck(int _1, List<ISectionTeam> _1)
+	private void OnTeamViewAck(int p1, List<ISectionTeam> p2)
 	{
-		m_result = _1;
-		m_teamList = _1;
+		m_result = p1;
+		m_teamList = p2;
 		OnTransactionComplete();
 	}
 }

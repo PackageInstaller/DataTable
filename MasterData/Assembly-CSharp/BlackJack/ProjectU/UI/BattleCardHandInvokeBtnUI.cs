@@ -30,14 +30,14 @@ public class BattleCardHandInvokeBtnUI : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public static BattleCardHandInvokeBtnUI Create(Transform _1)
+	public static BattleCardHandInvokeBtnUI Create(Transform p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<BattleCardHandInvokeBtnUI>(Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SearchGodButton.prefab"), _1));
+		return GameObjectUtility.AddControllerToGameObject<BattleCardHandInvokeBtnUI>(Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SearchGodButton.prefab"), p1));
 	}
 
-	public void ShowOrHide(bool _1, bool _1)
+	public void ShowOrHide(bool p1, bool p2)
 	{
-		m_mainUIState.SetToUIStateExtra(_1 ? "Show" : "Close", _1, false);
+		m_mainUIState.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3: false);
 	}
 
 	public void UpdateUI()

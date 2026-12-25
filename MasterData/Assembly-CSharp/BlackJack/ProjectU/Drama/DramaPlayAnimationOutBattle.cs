@@ -57,17 +57,17 @@ public class DramaPlayAnimationOutBattle : DramaBase
 		}
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
-		m_duration -= _1;
+		m_duration -= p1;
 		if (m_duration <= 0f)
 		{
 			mbCheckEnd = true;
 		}
 	}
 
-	public void SetActor(NormalSceneActor _1)
+	public void SetActor(NormalSceneActor p1)
 	{
-		m_actor = _1;
+		m_actor = p1;
 	}
 }

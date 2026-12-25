@@ -52,13 +52,13 @@ public class GMAutoCaskSkillUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GMAutoCaskSkillUITask StartTask(UIIntent _1 = null)
+	public static GMAutoCaskSkillUITask StartTask(UIIntent p1 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GMAutoCaskSkillUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable) as GMAutoCaskSkillUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(GMAutoCaskSkillUITask).Name);
+		return UIManager.Instance.StartUITask(p2) as GMAutoCaskSkillUITask;
 	}
 
-	public GMAutoCaskSkillUITask(string _1)
+	public GMAutoCaskSkillUITask(string p1)
 		: base(typeof(GMAutoCaskSkillUITask).Name)
 	{
 	}
@@ -103,21 +103,21 @@ public class GMAutoCaskSkillUITask : UITask
 		m_heroData.Clear();
 		m_fabaoData.Clear();
 		GMAutoCaskSkillInfo item = default;
-		foreach (IStaticActor item3 in GameStaticVar.gamePlayer._0024QmD())
+		foreach (IStaticActor item3 in GameStaticVar.gamePlayer._0024SnD())
 		{
-			if (item3._0024MIC() != 199999999)
+			if (item3._0024IJC() != 199999999)
 			{
-				item.id = item3._0024MIC();
-				item.name = item3._0024Old().Name;
+				item.id = item3._0024IJC();
+				item.name = item3._0024Qmd().Name;
 				item.state = false;
 				m_heroData.Add(item);
 			}
 		}
 		GMAutoCaskSkillInfo item2 = default;
-		foreach (IFaBaoActor item4 in GameStaticVar.gamePlayer._0024wsD())
+		foreach (IFaBaoActor item4 in GameStaticVar.gamePlayer._0024ytD())
 		{
-			item2.id = item4._0024RNC();
-			item2.name = item4._0024Dpd().Name;
+			item2.id = item4._0024qOC();
+			item2.name = item4._0024Fqd().Name;
 			item2.state = false;
 			m_fabaoData.Add(item2);
 		}
@@ -136,39 +136,39 @@ public class GMAutoCaskSkillUITask : UITask
 		m_selectIndex = 0;
 	}
 
-	private void OnItemSelectClick(int _1, bool _1)
+	private void OnItemSelectClick(int p1, bool p2)
 	{
 		if (m_type == Type.hero)
 		{
-			ChangeDataInList(m_heroData, _1, !_1);
+			ChangeDataInList(m_heroData, p1, !p2);
 		}
 		else
 		{
-			ChangeDataInList(m_fabaoData, _1, !_1);
+			ChangeDataInList(m_fabaoData, p1, !p2);
 		}
 	}
 
-	private void ChangeDataInList(List<GMAutoCaskSkillInfo> _1, int _1, bool _1)
+	private void ChangeDataInList(List<GMAutoCaskSkillInfo> p1, int p2, bool p3)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (_1.get_Item(i).id == _1)
+			if (p1.get_Item(i).id == p2)
 			{
-				GMAutoCaskSkillInfo value = _1.get_Item(i);
-				value.state = _1;
-				_1.set_Item(i, value);
+				GMAutoCaskSkillInfo value = p1.get_Item(i);
+				value.state = p3;
+				p1.set_Item(i, value);
 				m_selectIndex = i;
 				break;
 			}
 		}
 	}
 
-	private void OnBackClick(UIControllerBase _1)
+	private void OnBackClick(UIControllerBase p1)
 	{
 		Pause();
 	}
 
-	private void OnHeroClick(UIControllerBase _1)
+	private void OnHeroClick(UIControllerBase p1)
 	{
 		if (m_type != Type.hero)
 		{
@@ -177,7 +177,7 @@ public class GMAutoCaskSkillUITask : UITask
 		}
 	}
 
-	private void OnFabaoClick(UIControllerBase _1)
+	private void OnFabaoClick(UIControllerBase p1)
 	{
 		if (m_type != Type.fabao)
 		{
@@ -186,50 +186,50 @@ public class GMAutoCaskSkillUITask : UITask
 		}
 	}
 
-	private void OnSelectAllClick(UIControllerBase _1)
+	private void OnSelectAllClick(UIControllerBase p1)
 	{
 		if (m_type == Type.hero)
 		{
-			ChangeAllState(m_heroData, _1: true);
+			ChangeAllState(m_heroData, p2: true);
 		}
 		else
 		{
-			ChangeAllState(m_fabaoData, _1: true);
+			ChangeAllState(m_fabaoData, p2: true);
 		}
 		StartUpdatePipeLine();
 	}
 
-	private void OnUnSelectAllClick(UIControllerBase _1)
+	private void OnUnSelectAllClick(UIControllerBase p1)
 	{
 		if (m_type == Type.hero)
 		{
-			ChangeAllState(m_heroData, _1: false);
+			ChangeAllState(m_heroData, p2: false);
 		}
 		else
 		{
-			ChangeAllState(m_fabaoData, _1: false);
+			ChangeAllState(m_fabaoData, p2: false);
 		}
 		StartUpdatePipeLine();
 	}
 
-	private void ChangeAllState(List<GMAutoCaskSkillInfo> _1, bool _1)
+	private void ChangeAllState(List<GMAutoCaskSkillInfo> p1, bool p2)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			GMAutoCaskSkillInfo value = _1.get_Item(i);
-			value.state = _1;
-			_1.set_Item(i, value);
+			GMAutoCaskSkillInfo value = p1.get_Item(i);
+			value.state = p2;
+			p1.set_Item(i, value);
 		}
 	}
 
-	private void OnPauseClick(UIControllerBase _1)
+	private void OnPauseClick(UIControllerBase p1)
 	{
-		bool flag = BattleAutoCastSkillManager.IsInAutoPlaying();
-		Singleton<BattleAutoCastSkillManager>.Instance.ChangeState(flag);
+		bool p2 = BattleAutoCastSkillManager.IsInAutoPlaying();
+		Singleton<BattleAutoCastSkillManager>.Instance.ChangeState(p2);
 		Stop();
 	}
 
-	private void OnBeginClick(UIControllerBase _1)
+	private void OnBeginClick(UIControllerBase p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		List<IStaticActor> list = new List<IStaticActor>();
@@ -237,7 +237,7 @@ public class GMAutoCaskSkillUITask : UITask
 		{
 			if (heroDatum.state)
 			{
-				list.Add(gamePlayer._0024qmD(heroDatum.id));
+				list.Add(gamePlayer._0024snD(heroDatum.id));
 			}
 		}
 		List<IFaBaoActor> list2 = new List<IFaBaoActor>();
@@ -245,7 +245,7 @@ public class GMAutoCaskSkillUITask : UITask
 		{
 			if (fabaoDatum.state)
 			{
-				list2.Add(gamePlayer._0024WsD(fabaoDatum.id));
+				list2.Add(gamePlayer._0024YtD(fabaoDatum.id));
 			}
 		}
 		if (!list.IsNullOrEmpty() || !list2.IsNullOrEmpty())

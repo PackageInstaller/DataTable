@@ -13,9 +13,9 @@ public class DecomposeNetTask : NetWorkTaskBase
 
 	public List<BagItem> RewardItems => m_rewardItems;
 
-	public DecomposeNetTask(List<BagItem> _1)
+	public DecomposeNetTask(List<BagItem> p1)
 	{
-		m_items = _1;
+		m_items = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,11 +36,11 @@ public class DecomposeNetTask : NetWorkTaskBase
 		return m_playerContext.SendDecomposeReq(m_items);
 	}
 
-	private void OnDecomposeAck(int _1, List<BagItem> _1, int _1)
+	private void OnDecomposeAck(int p1, List<BagItem> p2, int p3)
 	{
-		Result = _1;
-		m_rewardItems = _1;
-		m_gold = _1;
+		Result = p1;
+		m_rewardItems = p2;
+		m_gold = p3;
 		OnTransactionComplete();
 	}
 }

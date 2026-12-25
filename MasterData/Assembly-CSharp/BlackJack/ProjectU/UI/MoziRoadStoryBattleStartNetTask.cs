@@ -9,9 +9,9 @@ public class MoziRoadStoryBattleStartNetTask : MoziRoadNetTaskBase<MoziRoadStory
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public MoziRoadStoryBattleStartNetTask(int _1)
+	public MoziRoadStoryBattleStartNetTask(int p1)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,10 +31,10 @@ public class MoziRoadStoryBattleStartNetTask : MoziRoadNetTaskBase<MoziRoadStory
 		m_playerContext.EventOnMotseStoryBattleStart -= OnStoryBattleStartAck;
 	}
 
-	private void OnStoryBattleStartAck(int _1, int _1, List<BagItem> _1)
+	private void OnStoryBattleStartAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p3;
 		OnTransactionComplete();
 	}
 }

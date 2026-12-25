@@ -24,10 +24,10 @@ public class BattleResultGuildBattleAttack : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_targetGuildId = GameStaticVar.gamePlayer._0024tAe()?.TargetGuildId ?? 0;
-		m_attackIndex = GameStaticVar.gamePlayer._0024IJd(0);
-		m_teamIndex = GameStaticVar.gamePlayer._0024IJd(1);
-		m_battleTypeTag = GameStaticVar.gamePlayer._0024IJd(2);
+		m_targetGuildId = GameStaticVar.gamePlayer._0024vBe()?.TargetGuildId ?? 0;
+		m_attackIndex = GameStaticVar.gamePlayer._0024KKd(0);
+		m_teamIndex = GameStaticVar.gamePlayer._0024KKd(1);
+		m_battleTypeTag = GameStaticVar.gamePlayer._0024KKd(2);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -48,9 +48,9 @@ public class BattleResultGuildBattleAttack : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		NetWorkTaskBase netWorkTaskBase = _1 as NetWorkTaskBase;
+		NetWorkTaskBase netWorkTaskBase = p1 as NetWorkTaskBase;
 		HandleRestartBattleNetTask(netWorkTaskBase.IsNetworkError, netWorkTaskBase.Result);
 	}
 

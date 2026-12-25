@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateStoreItem
 {
 	[CompilerGenerated]
-	private int _0024duA;
+	private int _0024wuA;
 
 	[CompilerGenerated]
-	private int _0024DuA;
+	private int _0024WuA;
 
 	[CompilerGenerated]
-	private int _0024euA;
+	private int _0024xuA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024duA;
+			return _0024wuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024duA = value;
+			_0024wuA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class TearlessGateStoreItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024DuA;
+			return _0024WuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DuA = value;
+			_0024WuA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class TearlessGateStoreItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024euA;
+			return _0024xuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024euA = value;
+			_0024xuA = value;
 		}
 	}
 }

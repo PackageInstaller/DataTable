@@ -8,13 +8,13 @@ namespace behaviac;
 
 public static class StringUtils
 {
-	private static bool _0024vC(string _1, int _1, ref int _1)
+	private static bool _0024vC(string p1, int p2, ref int p3)
 	{
 		bool flag = false;
-		int length = _1.Length;
-		while (_1 < length)
+		int length = p1.Length;
+		while (p2 < length)
 		{
-			char c = _1.get_Chars(_1++);
+			char c = p1.get_Chars(p2++);
 			if (char.IsDigit(c))
 			{
 				flag = true;
@@ -25,12 +25,12 @@ public static class StringUtils
 				break;
 			}
 			int num = 0;
-			for (int i = _1; i < length; i++)
+			for (int i = p2; i < length; i++)
 			{
-				char c2 = _1.get_Chars(i);
+				char c2 = p1.get_Chars(i);
 				if (c2 == ';' && num == 0)
 				{
-					_1 = i;
+					p3 = i;
 					break;
 				}
 				switch (c2)
@@ -48,18 +48,18 @@ public static class StringUtils
 		return false;
 	}
 
-	private static int _0024VC(string _1, int _1)
+	private static int _0024VC(string p1, int p2)
 	{
-		if (!string.IsNullOrEmpty(_1) && _1.get_Chars(_1) == '{')
+		if (!string.IsNullOrEmpty(p1) && p1.get_Chars(p2) == '{')
 		{
 			int num = 0;
-			for (int i = _1; i < _1.Length; i++)
+			for (int i = p2; i < p1.Length; i++)
 			{
-				if (_1.get_Chars(i) == '{')
+				if (p1.get_Chars(i) == '{')
 				{
 					num++;
 				}
-				else if (_1.get_Chars(i) == '}' && --num == 0)
+				else if (p1.get_Chars(i) == '}' && --num == 0)
 				{
 					return i;
 				}
@@ -68,44 +68,44 @@ public static class StringUtils
 		return -1;
 	}
 
-	public static List<string> _0024wC(string _1)
+	public static List<string> _0024wC(string p1)
 	{
 		List<string> list = new List<string>();
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return list;
 		}
-		int num = _0024VC(_1, 0);
+		int num = _0024VC(p1, 0);
 		int num2 = 1;
-		int _2 = _1.IndexOf(';', num2);
-		while (_2 != -1)
+		int p2 = p1.IndexOf(';', num2);
+		while (p2 != -1)
 		{
-			if (_2 > num2)
+			if (p2 > num2)
 			{
-				int num3 = _1.IndexOf('=', num2);
+				int num3 = p1.IndexOf('=', num2);
 				int length = num3 - num2;
-				_1.Substring(num2, length);
+				p1.Substring(num2, length);
 				string item;
-				if (_1.get_Chars(num3 + 1) != '{')
+				if (p1.get_Chars(num3 + 1) != '{')
 				{
-					length = _2 - num3 - 1;
-					_0024vC(_1, num3 + 1, ref _2);
-					length = _2 - num3 - 1;
-					item = _1.Substring(num3 + 1, length);
+					length = p2 - num3 - 1;
+					_0024vC(p1, num3 + 1, ref p2);
+					length = p2 - num3 - 1;
+					item = p1.Substring(num3 + 1, length);
 				}
 				else
 				{
 					int num4 = 0;
 					num4 += num3 + 1;
-					length = _0024VC(_1, num4) - num4 + 1;
-					item = _1.Substring(num3 + 1, length);
-					_2 = num3 + 1 + length;
+					length = _0024VC(p1, num4) - num4 + 1;
+					item = p1.Substring(num3 + 1, length);
+					p2 = num3 + 1 + length;
 				}
 				list.Add(item);
 			}
-			num2 = _2 + 1;
-			_2 = _1.IndexOf(';', num2);
-			if (_2 > num)
+			num2 = p2 + 1;
+			p2 = p1.IndexOf(';', num2);
+			if (p2 > num)
 			{
 				break;
 			}
@@ -113,11 +113,11 @@ public static class StringUtils
 		return list;
 	}
 
-	private static object _0024WC(Type _1, string _1)
+	private static object _0024WC(Type p1, string p2)
 	{
-		object obj = Activator.CreateInstance(_1);
+		object obj = Activator.CreateInstance(p1);
 		Dictionary<string, FieldInfo> dictionary = new Dictionary<string, FieldInfo>();
-		FieldInfo[] fields = _1.GetFields(BindingFlags.DeclaredOnly | BindingFlags.Instance | BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic);
+		FieldInfo[] fields = p1.GetFields(BindingFlags.DeclaredOnly | BindingFlags.Instance | BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic);
 		foreach (FieldInfo fieldInfo in fields)
 		{
 			if (!fieldInfo.IsLiteral)
@@ -125,49 +125,49 @@ public static class StringUtils
 				dictionary.Add(fieldInfo.Name, fieldInfo);
 			}
 		}
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p2))
 		{
 			return obj;
 		}
-		int num = _0024VC(_1, 0);
+		int num = _0024VC(p2, 0);
 		int num2 = 1;
-		int _2 = _1.IndexOf(';', num2);
-		while (_2 != -1)
+		int p3 = p2.IndexOf(';', num2);
+		while (p3 != -1)
 		{
-			if (_2 > num2)
+			if (p3 > num2)
 			{
-				int num3 = _1.IndexOf('=', num2);
+				int num3 = p2.IndexOf('=', num2);
 				int length = num3 - num2;
-				string key = _1.Substring(num2, length);
-				string text;
-				if (_1.get_Chars(num3 + 1) != '{')
+				string key = p2.Substring(num2, length);
+				string p4;
+				if (p2.get_Chars(num3 + 1) != '{')
 				{
-					length = _2 - num3 - 1;
-					_0024vC(_1, num3 + 1, ref _2);
-					length = _2 - num3 - 1;
-					text = _1.Substring(num3 + 1, length);
+					length = p3 - num3 - 1;
+					_0024vC(p2, num3 + 1, ref p3);
+					length = p3 - num3 - 1;
+					p4 = p2.Substring(num3 + 1, length);
 				}
 				else
 				{
 					int num4 = 0;
 					num4 += num3 + 1;
-					length = _0024VC(_1, num4) - num4 + 1;
-					text = _1.Substring(num3 + 1, length);
-					_2 = num3 + 1 + length;
+					length = _0024VC(p2, num4) - num4 + 1;
+					p4 = p2.Substring(num3 + 1, length);
+					p3 = num3 + 1 + length;
 				}
 				if (dictionary.ContainsKey(key))
 				{
 					FieldInfo fieldInfo2 = dictionary.get_Item(key);
 					if (fieldInfo2 != null)
 					{
-						object value = _0024yC(fieldInfo2.FieldType, text, _1: false);
+						object value = _0024yC(fieldInfo2.FieldType, p4, p3: false);
 						fieldInfo2.SetValue(obj, value);
 					}
 				}
 			}
-			num2 = _2 + 1;
-			_2 = _1.IndexOf(';', num2);
-			if (_2 > num)
+			num2 = p3 + 1;
+			p3 = p2.IndexOf(';', num2);
+			if (p3 > num)
 			{
 				break;
 			}
@@ -175,89 +175,89 @@ public static class StringUtils
 		return obj;
 	}
 
-	private static object _0024xC(Type _1, string _1)
+	private static object _0024xC(Type p1, string p2)
 	{
-		IList list = (IList)Activator.CreateInstance(typeof(List<>).MakeGenericType(_1));
-		if (string.IsNullOrEmpty(_1))
+		IList list = (IList)Activator.CreateInstance(typeof(List<>).MakeGenericType(p1));
+		if (string.IsNullOrEmpty(p2))
 		{
 			return list;
 		}
-		int num = _1.IndexOf(':');
-		int.Parse(_1.Substring(0, num));
+		int num = p2.IndexOf(':');
+		int.Parse(p2.Substring(0, num));
 		int num2 = num + 1;
 		int startIndex = num2;
-		if (num2 < _1.Length && _1.get_Chars(num2) == '{')
+		if (num2 < p2.Length && p2.get_Chars(num2) == '{')
 		{
-			startIndex = _0024VC(_1, num2);
+			startIndex = _0024VC(p2, num2);
 		}
-		for (startIndex = _1.IndexOf('|', startIndex); startIndex != -1; startIndex = _1.IndexOf('|', startIndex))
+		for (startIndex = p2.IndexOf('|', startIndex); startIndex != -1; startIndex = p2.IndexOf('|', startIndex))
 		{
 			int length = startIndex - num2;
-			string text = _1.Substring(num2, length);
-			object value = _0024yC(_1, text, _1: false);
+			string p3 = p2.Substring(num2, length);
+			object value = _0024yC(p1, p3, p3: false);
 			list.Add(value);
 			num2 = startIndex + 1;
-			startIndex = ((num2 >= _1.Length || _1.get_Chars(num2) != '{') ? num2 : _0024VC(_1, num2));
+			startIndex = ((num2 >= p2.Length || p2.get_Chars(num2) != '{') ? num2 : _0024VC(p2, num2));
 		}
-		if (num2 < _1.Length)
+		if (num2 < p2.Length)
 		{
-			int length2 = _1.Length - num2;
-			string text2 = _1.Substring(num2, length2);
-			object value2 = _0024yC(_1, text2, _1: false);
+			int length2 = p2.Length - num2;
+			string p4 = p2.Substring(num2, length2);
+			object value2 = _0024yC(p1, p4, p3: false);
 			list.Add(value2);
 		}
 		return list;
 	}
 
-	public static bool _0024XC(string _1)
+	public static bool _0024XC(string p1)
 	{
-		if (string.IsNullOrEmpty(_1) || (_1.get_Chars(0) == '"' && _1.get_Chars(1) == '"'))
+		if (string.IsNullOrEmpty(p1) || (p1.get_Chars(0) == '"' && p1.get_Chars(1) == '"'))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static object _0024yC(Type _1, string _1, bool _1)
+	public static object _0024yC(Type p1, string p2, bool p3)
 	{
-		if (!string.IsNullOrEmpty(_1) && _1 == "null")
+		if (!string.IsNullOrEmpty(p2) && p2 == "null")
 		{
 			return null;
 		}
-		if (_1.IsByRef)
+		if (p1.IsByRef)
 		{
-			_1 = _1.GetElementType();
+			p1 = p1.GetElementType();
 		}
-		bool flag = Utils._0024MC(_1);
+		bool flag = Utils._0024MC(p1);
 		object obj = null;
-		if (_1 | flag)
+		if (p3 | flag)
 		{
 			if (flag)
 			{
-				return _0024xC(_1.GetGenericArguments()[0], _1);
+				return _0024xC(p1.GetGenericArguments()[0], p2);
 			}
-			return _0024xC(_1, _1);
+			return _0024xC(p1, p2);
 		}
-		if (_1 == typeof(IProperty))
+		if (p1 == typeof(IProperty))
 		{
-			return AgentMeta._0024vB(_1);
+			return AgentMeta._0024vB(p2);
 		}
-		if (Utils._0024nC(_1))
+		if (Utils._0024nC(p1))
 		{
-			return _0024WC(_1, _1);
+			return _0024WC(p1, p2);
 		}
-		return Utils._0024iC(_1, _1);
+		return Utils._0024iC(p1, p2);
 	}
 
-	public static string _0024YC(object _1)
+	public static string _0024YC(object p1)
 	{
 		string text = "";
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Type type = _1.GetType();
+			Type type = p1.GetType();
 			if (Utils._0024MC(type))
 			{
-				IList list = _1 as IList;
+				IList list = p1 as IList;
 				text = $"{list.Count}:";
 				if (list.Count > 0)
 				{
@@ -274,7 +274,7 @@ public static class StringUtils
 			{
 				if (Utils._0024pC(type))
 				{
-					text = $"{_1.GetHashCode():x08}";
+					text = $"{p1.GetHashCode():x08}";
 				}
 				else
 				{
@@ -284,7 +284,7 @@ public static class StringUtils
 					{
 						if (!fieldInfo.IsLiteral && !fieldInfo.IsInitOnly)
 						{
-							string arg3 = _0024YC(fieldInfo.GetValue(_1));
+							string arg3 = _0024YC(fieldInfo.GetValue(p1));
 							text += $"{fieldInfo.Name}={arg3};";
 						}
 					}
@@ -293,7 +293,7 @@ public static class StringUtils
 			}
 			else
 			{
-				text = _1.ToString();
+				text = p1.ToString();
 			}
 		}
 		else
@@ -303,25 +303,25 @@ public static class StringUtils
 		return text;
 	}
 
-	public static string _0024zC(string _1)
+	public static string _0024zC(string p1)
 	{
-		return Path.GetExtension(_1);
+		return Path.GetExtension(p1);
 	}
 
-	public static int _0024ZC(string _1, char _1, ref string _1)
+	public static int _0024ZC(string p1, char p2, ref string p3)
 	{
-		int num = _1.IndexOf(_1);
+		int num = p1.IndexOf(p2);
 		if (num != -1)
 		{
-			_1 = _1.Substring(0, num);
+			p3 = p1.Substring(0, num);
 			return num;
 		}
 		return -1;
 	}
 
-	public static string _0024ad(string _1)
+	public static string _0024ad(string p1)
 	{
-		string text = _1;
+		string text = p1;
 		if (text.StartsWith("&quot;"))
 		{
 			text = text.Replace("&quot;", "\"");
@@ -329,32 +329,32 @@ public static class StringUtils
 		return text;
 	}
 
-	public static List<string> _0024Ad(ref string _1)
+	public static List<string> _0024Ad(ref string p1)
 	{
 		List<string> list = new List<string>();
-		_1 = _0024ad(_1);
-		if (_1.StartsWith("\"") && _1.EndsWith("\""))
+		p1 = _0024ad(p1);
+		if (p1.StartsWith("\"") && p1.EndsWith("\""))
 		{
-			list.Add(_1);
+			list.Add(p1);
 			return list;
 		}
-		if (_1.StartsWith("const string "))
+		if (p1.StartsWith("const string "))
 		{
 			list.Add("const");
 			list.Add("string");
-			string text = _1.Substring(13);
-			text = _0024ad(text);
-			list.Add(text);
-			_1 = "const string " + text;
+			string p2 = p1.Substring(13);
+			p2 = _0024ad(p2);
+			list.Add(p2);
+			p1 = "const string " + p2;
 			return list;
 		}
-		int num = 0;
+		int p3 = 0;
 		int i = 0;
 		bool flag = false;
-		for (; i < _1.Length; i++)
+		for (; i < p1.Length; i++)
 		{
 			bool flag2 = false;
-			char c = _1.get_Chars(i);
+			char c = p1.get_Chars(i);
 			if (c == ' ' && !flag)
 			{
 				flag2 = true;
@@ -375,36 +375,36 @@ public static class StringUtils
 			}
 			if (flag2)
 			{
-				string item = _0024bd(_1, num, i);
+				string item = _0024bd(p1, p3, i);
 				list.Add(item);
-				num = i + 1;
+				p3 = i + 1;
 			}
 		}
-		string text2 = _0024bd(_1, num, i);
-		if (text2.Length > 0)
+		string text = _0024bd(p1, p3, i);
+		if (text.Length > 0)
 		{
-			list.Add(text2);
+			list.Add(text);
 		}
 		return list;
 	}
 
-	private static string _0024bd(string _1, int _1, int _1)
+	private static string _0024bd(string p1, int p2, int p3)
 	{
 		string text = "";
-		int num = _1;
-		while (num < _1)
+		int num = p2;
+		while (num < p3)
 		{
-			text += _1.get_Chars(num++);
+			text += p1.get_Chars(num++);
 		}
 		return text;
 	}
 
-	public static bool _0024Bd(Type _1, string _1, ref string _1, Dictionary<string, IInstanceMember> _1)
+	public static bool _0024Bd(Type p1, string p2, ref string p3, Dictionary<string, IInstanceMember> p4)
 	{
 		int num = 0;
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p2.Length; i++)
 		{
-			switch (_1.get_Chars(i))
+			switch (p2.get_Chars(i))
 			{
 			case ';':
 			case '{':
@@ -413,7 +413,7 @@ public static class StringUtils
 				int num3 = num;
 				while (num3 <= i)
 				{
-					_1 += _1.get_Chars(num3++);
+					p3 += p2.get_Chars(num3++);
 				}
 				num = i + 1;
 				break;
@@ -422,32 +422,32 @@ public static class StringUtils
 			{
 				string text = "";
 				int num2 = num;
-				while (_1.get_Chars(num2) != '=')
+				while (p2.get_Chars(num2) != '=')
 				{
-					text += _1.get_Chars(num2++);
+					text += p2.get_Chars(num2++);
 				}
 				num2++;
-				string text2 = _1.Substring(num2);
-				string text3 = "";
-				while (_1.get_Chars(num2) != ' ')
+				string p5 = p2.Substring(num2);
+				string text2 = "";
+				while (p2.get_Chars(num2) != ' ')
 				{
-					text3 += _1.get_Chars(num2++);
+					text2 += p2.get_Chars(num2++);
 				}
-				if (text3 == "static")
+				if (text2 == "static")
 				{
 					num2++;
-					while (_1.get_Chars(num2) != ' ')
+					while (p2.get_Chars(num2) != ' ')
 					{
-						text3 += _1.get_Chars(num2++);
+						text2 += p2.get_Chars(num2++);
 					}
 				}
-				string text4 = "";
+				string text3 = "";
 				i++;
-				while (_1.get_Chars(i) != ';')
+				while (p2.get_Chars(i) != ';')
 				{
-					text4 += _1.get_Chars(i++);
+					text3 += p2.get_Chars(i++);
 				}
-				_1.set_Item(text, AgentMeta._0024vB(text2));
+				p4.set_Item(text, AgentMeta._0024vB(p5));
 				num = i + 1;
 				break;
 			}

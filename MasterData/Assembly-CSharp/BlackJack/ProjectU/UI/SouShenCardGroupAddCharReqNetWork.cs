@@ -18,12 +18,12 @@ internal class SouShenCardGroupAddCharReqNetWork : NetWorkTaskBase
 
 	private List<int> m_serverPassiveIds;
 
-	public SouShenCardGroupAddCharReqNetWork(int _1, int _1, List<int> _1, List<int> _1)
+	public SouShenCardGroupAddCharReqNetWork(int p1, int p2, List<int> p3, List<int> p4)
 	{
-		m_groupId = _1;
-		m_cardId = _1;
-		m_localActiveIds.AddRange(_1);
-		m_localPassiveIds.AddRange(_1);
+		m_groupId = p1;
+		m_cardId = p2;
+		m_localActiveIds.AddRange(p3);
+		m_localPassiveIds.AddRange(p4);
 	}
 
 	protected override bool StartNetWorking()
@@ -54,11 +54,11 @@ internal class SouShenCardGroupAddCharReqNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1, List<int> _1, List<int> _1)
+	private void OnAck(int p1, List<int> p2, List<int> p3)
 	{
-		Result = _1;
-		m_serverActiveIds = _1;
-		m_serverPassiveIds = _1;
+		Result = p1;
+		m_serverActiveIds = p2;
+		m_serverPassiveIds = p3;
 		OnTransactionComplete();
 	}
 

@@ -32,28 +32,28 @@ public class XiYouChallengeRewardItemUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_rewardIconCtrls[0] = CommonItemIconUIController.CreateItemIcon(m_reward1Dummy.transform, null, true, true);
-		m_rewardIconCtrls[1] = CommonItemIconUIController.CreateItemIcon(m_reward2Dummy.transform, null, true, true);
-		m_rewardIconCtrls[2] = CommonItemIconUIController.CreateItemIcon(m_reward3Dummy.transform, null, true, true);
+		m_rewardIconCtrls[0] = CommonItemIconUIController.CreateItemIcon(m_reward1Dummy.transform, null, p3: true, p4: true);
+		m_rewardIconCtrls[1] = CommonItemIconUIController.CreateItemIcon(m_reward2Dummy.transform, null, p3: true, p4: true);
+		m_rewardIconCtrls[2] = CommonItemIconUIController.CreateItemIcon(m_reward3Dummy.transform, null, p3: true, p4: true);
 	}
 
-	public void FillInfo(DamageRewardInfo _1, bool _1)
+	public void FillInfo(DamageRewardInfo p1, bool p2)
 	{
-		m_finishState.SetActive(_1);
-		m_rewardRarityState.SetToUIStateExtra(UIUtility.GetRarityStateName((Rarity)_1.Rarity));
-		string formatDamageNum = SoulAbyssUtility.GetFormatDamageNum(_1.Damage);
+		m_finishState.SetActive(p2);
+		m_rewardRarityState.SetToUIStateExtra(UIUtility.GetRarityStateName((Rarity)p1.Rarity));
+		string formatDamageNum = SoulAbyssUtility.GetFormatDamageNum(p1.Damage);
 		m_targetDamageText.SetTextSafely(formatDamageNum);
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.DropId, out var _2);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1.DropId, out var p3);
 		for (int i = 0; i < m_rewardIconCtrls.Length; i++)
 		{
-			if (i >= _2.Count)
+			if (i >= p3.Count)
 			{
 				m_rewardIconCtrls[i].gameObject.SetActive(value: false);
 				continue;
 			}
 			m_rewardIconCtrls[i].gameObject.SetActive(value: true);
-			m_rewardIconCtrls[i].SetItemInfo(_2.get_Item(i));
-			if (_1)
+			m_rewardIconCtrls[i].SetItemInfo(p3.get_Item(i));
+			if (p2)
 			{
 				m_rewardIconCtrls[i].ShowTakenState();
 			}

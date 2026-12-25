@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IActorBufTriggerableWhenAttachBuf
 {
-	void _0024TkC(ActorBufBase _1);
+	void _0024rlC(ActorBufBase p1);
 
-	int _0024ukC();
+	int _0024RlC();
 }

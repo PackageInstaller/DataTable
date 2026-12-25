@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Guild.Client;
 
 public interface IGuildActivity
 {
-	void OnGuildMemberExpeditionNtf(string _1, ulong _1, int _1, int _1, IEnumerable<int> _1);
+	void OnGuildMemberExpeditionNtf(string p1, ulong p2, int p3, int p4, IEnumerable<int> p5);
 }

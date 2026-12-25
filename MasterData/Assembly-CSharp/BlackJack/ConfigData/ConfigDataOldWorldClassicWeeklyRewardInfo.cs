@@ -131,17 +131,17 @@ public sealed class ConfigDataOldWorldClassicWeeklyRewardInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataOldWorldClassicWeeklyRewardInfo(ConfigDataOldWorldClassicWeeklyRewardInfo _1)
+	public ConfigDataOldWorldClassicWeeklyRewardInfo(ConfigDataOldWorldClassicWeeklyRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TreasureBox_ = _1.TreasureBox_.Clone();
-		TreasureBoxEnergyCost_ = _1.TreasureBoxEnergyCost_;
-		TreasureBoxPlayerExp_ = _1.TreasureBoxPlayerExp_;
-		CurrencyList_ = _1.CurrencyList_.Clone();
-		ConsumeEnergy_ = _1.ConsumeEnergy_;
-		PlayerExp_ = _1.PlayerExp_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TreasureBox_ = p1.TreasureBox_.Clone();
+		TreasureBoxEnergyCost_ = p1.TreasureBoxEnergyCost_;
+		TreasureBoxPlayerExp_ = p1.TreasureBoxPlayerExp_;
+		CurrencyList_ = p1.CurrencyList_.Clone();
+		ConsumeEnergy_ = p1.ConsumeEnergy_;
+		PlayerExp_ = p1.PlayerExp_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,51 +151,51 @@ public sealed class ConfigDataOldWorldClassicWeeklyRewardInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataOldWorldClassicWeeklyRewardInfo);
+		return Equals(p1 as ConfigDataOldWorldClassicWeeklyRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataOldWorldClassicWeeklyRewardInfo _1)
+	public bool Equals(ConfigDataOldWorldClassicWeeklyRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!TreasureBox_.Equals(_1.TreasureBox_))
+		if (!TreasureBox_.Equals(p1.TreasureBox_))
 		{
 			return false;
 		}
-		if (TreasureBoxEnergyCost != _1.TreasureBoxEnergyCost)
+		if (TreasureBoxEnergyCost != p1.TreasureBoxEnergyCost)
 		{
 			return false;
 		}
-		if (TreasureBoxPlayerExp != _1.TreasureBoxPlayerExp)
+		if (TreasureBoxPlayerExp != p1.TreasureBoxPlayerExp)
 		{
 			return false;
 		}
-		if (!CurrencyList_.Equals(_1.CurrencyList_))
+		if (!CurrencyList_.Equals(p1.CurrencyList_))
 		{
 			return false;
 		}
-		if (ConsumeEnergy != _1.ConsumeEnergy)
+		if (ConsumeEnergy != p1.ConsumeEnergy)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,38 +238,38 @@ public sealed class ConfigDataOldWorldClassicWeeklyRewardInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		TreasureBox_.WriteTo(_1, _repeated_TreasureBox_codec);
+		TreasureBox_.WriteTo(p1, _repeated_TreasureBox_codec);
 		if (TreasureBoxEnergyCost != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TreasureBoxEnergyCost);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TreasureBoxEnergyCost);
 		}
 		if (TreasureBoxPlayerExp != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(TreasureBoxPlayerExp);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(TreasureBoxPlayerExp);
 		}
-		CurrencyList_.WriteTo(_1, _repeated_CurrencyList_codec);
+		CurrencyList_.WriteTo(p1, _repeated_CurrencyList_codec);
 		if (ConsumeEnergy != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ConsumeEnergy);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ConsumeEnergy);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(PlayerExp);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,20 +307,20 @@ public sealed class ConfigDataOldWorldClassicWeeklyRewardInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataOldWorldClassicWeeklyRewardInfo _1)
+	public void MergeFrom(ConfigDataOldWorldClassicWeeklyRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (TreasureBox_ == CommonFields.DefaultInts)
 		{
 			TreasureBox_ = CommonFields.TempInts;
-			TreasureBox_.Add(_1.TreasureBox_);
+			TreasureBox_.Add(p1.TreasureBox_);
 			if (TreasureBox_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -332,20 +332,20 @@ public sealed class ConfigDataOldWorldClassicWeeklyRewardInfo : IMessage<ConfigD
 		}
 		else
 		{
-			TreasureBox_.Add(_1.TreasureBox_);
+			TreasureBox_.Add(p1.TreasureBox_);
 		}
-		if (_1.TreasureBoxEnergyCost != 0)
+		if (p1.TreasureBoxEnergyCost != 0)
 		{
-			TreasureBoxEnergyCost = _1.TreasureBoxEnergyCost;
+			TreasureBoxEnergyCost = p1.TreasureBoxEnergyCost;
 		}
-		if (_1.TreasureBoxPlayerExp != 0)
+		if (p1.TreasureBoxPlayerExp != 0)
 		{
-			TreasureBoxPlayerExp = _1.TreasureBoxPlayerExp;
+			TreasureBoxPlayerExp = p1.TreasureBoxPlayerExp;
 		}
 		if (CurrencyList_ == CommonFields.DefaultItemInfos)
 		{
 			CurrencyList_ = CommonFields.TempItemInfos;
-			CurrencyList_.Add(_1.CurrencyList_);
+			CurrencyList_.Add(p1.CurrencyList_);
 			if (CurrencyList_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -357,39 +357,39 @@ public sealed class ConfigDataOldWorldClassicWeeklyRewardInfo : IMessage<ConfigD
 		}
 		else
 		{
-			CurrencyList_.Add(_1.CurrencyList_);
+			CurrencyList_.Add(p1.CurrencyList_);
 		}
-		if (_1.ConsumeEnergy != 0)
+		if (p1.ConsumeEnergy != 0)
 		{
-			ConsumeEnergy = _1.ConsumeEnergy;
+			ConsumeEnergy = p1.ConsumeEnergy;
 		}
-		if (_1.PlayerExp != 0)
+		if (p1.PlayerExp != 0)
 		{
-			PlayerExp = _1.PlayerExp;
+			PlayerExp = p1.PlayerExp;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (TreasureBox_ == CommonFields.DefaultInts)
 				{
 					TreasureBox_ = CommonFields.TempInts;
-					TreasureBox_.AddEntriesFrom(_1, _repeated_TreasureBox_codec);
+					TreasureBox_.AddEntriesFrom(p1, _repeated_TreasureBox_codec);
 					if (TreasureBox_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -401,20 +401,20 @@ public sealed class ConfigDataOldWorldClassicWeeklyRewardInfo : IMessage<ConfigD
 				}
 				else
 				{
-					TreasureBox_.AddEntriesFrom(_1, _repeated_TreasureBox_codec);
+					TreasureBox_.AddEntriesFrom(p1, _repeated_TreasureBox_codec);
 				}
 				break;
 			case 32u:
-				TreasureBoxEnergyCost = _1.ReadInt32();
+				TreasureBoxEnergyCost = p1.ReadInt32();
 				break;
 			case 40u:
-				TreasureBoxPlayerExp = _1.ReadInt32();
+				TreasureBoxPlayerExp = p1.ReadInt32();
 				break;
 			case 50u:
 				if (CurrencyList_ == CommonFields.DefaultItemInfos)
 				{
 					CurrencyList_ = CommonFields.TempItemInfos;
-					CurrencyList_.AddEntriesFrom(_1, _repeated_CurrencyList_codec);
+					CurrencyList_.AddEntriesFrom(p1, _repeated_CurrencyList_codec);
 					if (CurrencyList_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -426,14 +426,14 @@ public sealed class ConfigDataOldWorldClassicWeeklyRewardInfo : IMessage<ConfigD
 				}
 				else
 				{
-					CurrencyList_.AddEntriesFrom(_1, _repeated_CurrencyList_codec);
+					CurrencyList_.AddEntriesFrom(p1, _repeated_CurrencyList_codec);
 				}
 				break;
 			case 56u:
-				ConsumeEnergy = _1.ReadInt32();
+				ConsumeEnergy = p1.ReadInt32();
 				break;
 			case 64u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			}
 		}

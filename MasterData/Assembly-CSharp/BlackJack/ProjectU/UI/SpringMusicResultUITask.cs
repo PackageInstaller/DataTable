@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SpringMusicResultUITask(string _1) : UITask(typeof(SpringMusicResultUITask).Name)
+public class SpringMusicResultUITask(string p1) : UITask(typeof(SpringMusicResultUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -38,12 +38,12 @@ public class SpringMusicResultUITask(string _1) : UITask(typeof(SpringMusicResul
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SpringMusicResultUITask StartTask(SpringMusicResultUIParam _1)
+	public static SpringMusicResultUITask StartTask(SpringMusicResultUIParam p1)
 	{
 		string name = typeof(SpringMusicResultUITask).Name;
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(name);
-		uIIntentCustom.SetParam("data", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is SpringMusicResultUITask result))
+		uIIntentCustom.SetParam("data", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is SpringMusicResultUITask result))
 		{
 			Debug.LogError("start " + name + " error!");
 			return null;
@@ -51,10 +51,10 @@ public class SpringMusicResultUITask(string _1) : UITask(typeof(SpringMusicResul
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1);
-		return base.OnStart(_1, _1);
+		InitData(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -67,10 +67,10 @@ public class SpringMusicResultUITask(string _1) : UITask(typeof(SpringMusicResul
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1);
-		return base.OnResume(_1, _1);
+		InitData(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -125,7 +125,7 @@ public class SpringMusicResultUITask(string _1) : UITask(typeof(SpringMusicResul
 		{
 			PlayUIProcess(m_uiCtrl.CreateShowUIProcess());
 		}
-		m_uiCtrl.m_txtName.SetTextSafely(ConfigDataUtils._0024MGb(m_data.SongInfo.NameLocKey));
+		m_uiCtrl.m_txtName.SetTextSafely(ConfigDataUtils._0024Shb(m_data.SongInfo.NameLocKey));
 		m_uiCtrl.m_difficultyStateGroup.SetToUIStateExtra((m_data.SongInfo.Difficulty == MusicalDifficultyType.MusicalDifficultyType_Easy) ? "Easy" : "Hard");
 		m_uiCtrl.m_txtExcellent.SetTextSafely(m_data.ExcellentCount.ToString());
 		m_uiCtrl.m_txtPerfect.SetTextSafely(m_data.PerfectCount.ToString());
@@ -141,9 +141,9 @@ public class SpringMusicResultUITask(string _1) : UITask(typeof(SpringMusicResul
 	{
 	}
 
-	private void OnContinueButtonClick(UIControllerBase _1)
+	private void OnContinueButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_uiCtrl.CreateHideUIProcess(), _1: true, delegate
+		PlayUIProcess(m_uiCtrl.CreateHideUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			if (m_data != null && m_data.OnContinue != null)
@@ -153,9 +153,9 @@ public class SpringMusicResultUITask(string _1) : UITask(typeof(SpringMusicResul
 		});
 	}
 
-	private void OnRetryButtonClick(UIControllerBase _1)
+	private void OnRetryButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_uiCtrl.CreateHideUIProcess(), _1: true, delegate
+		PlayUIProcess(m_uiCtrl.CreateHideUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			if (m_data != null && m_data.OnRetry != null)
@@ -165,9 +165,9 @@ public class SpringMusicResultUITask(string _1) : UITask(typeof(SpringMusicResul
 		});
 	}
 
-	private void OnQuitButtonClick(UIControllerBase _1)
+	private void OnQuitButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_uiCtrl.CreateHideUIProcess(), _1: true, delegate
+		PlayUIProcess(m_uiCtrl.CreateHideUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			if (m_data != null && m_data.OnQuit != null)
@@ -177,9 +177,9 @@ public class SpringMusicResultUITask(string _1) : UITask(typeof(SpringMusicResul
 		});
 	}
 
-	private void InitData(UIIntent _1)
+	private void InitData(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_data = uIIntentCustom.GetClassParam<SpringMusicResultUIParam>("data");
 		}

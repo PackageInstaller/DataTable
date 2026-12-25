@@ -7,9 +7,9 @@ public class SelectedPeakArenaIndexSetNetTask : NetWorkTaskBase
 {
 	private int m_peakArenaIndex;
 
-	public SelectedPeakArenaIndexSetNetTask(int _1)
+	public SelectedPeakArenaIndexSetNetTask(int p1)
 	{
-		m_peakArenaIndex = _1;
+		m_peakArenaIndex = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public class SelectedPeakArenaIndexSetNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendSelectedPeakArenaIndexSetReq(m_peakArenaIndex);
 	}
 
-	protected void OnPetSetAck(int _1)
+	protected void OnPetSetAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

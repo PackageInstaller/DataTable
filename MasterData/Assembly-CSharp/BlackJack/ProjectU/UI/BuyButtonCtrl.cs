@@ -38,89 +38,89 @@ public class BuyButtonCtrl : UIControllerBase
 	[AutoBind("./ExchangeText", AutoBindAttribute.InitState.Inactive, true)]
 	public Text m_exchangeText;
 
-	public void ShowVoucher(BagItem _1)
+	public void ShowVoucher(BagItem p1)
 	{
-		m_goVoucher.SetActiveSafely(_1: true);
-		m_txtVoucher.SetActiveSafely(_1: true);
-		m_goMoney.SetActiveSafely(_1: false);
-		m_imgCurrency.SetActiveSafely(_1: false);
-		m_txtPriceGrey.SetActiveSafely(_1: false);
-		m_txtPrice.SetActiveSafely(_1: false);
-		m_exchangeText.SetActiveSafely(_1: false);
-		m_gofree.SetActiveSafely(_1: false);
+		m_goVoucher.SetActiveSafely(p2: true);
+		m_txtVoucher.SetActiveSafely(p2: true);
+		m_goMoney.SetActiveSafely(p2: false);
+		m_imgCurrency.SetActiveSafely(p2: false);
+		m_txtPriceGrey.SetActiveSafely(p2: false);
+		m_txtPrice.SetActiveSafely(p2: false);
+		m_exchangeText.SetActiveSafely(p2: false);
+		m_gofree.SetActiveSafely(p2: false);
 	}
 
-	public void CheckShowVoucher(ConfigDataGiftStoreItemInfo _1)
+	public void CheckShowVoucher(ConfigDataGiftStoreItemInfo p1)
 	{
-		m_goVoucher.SetActiveSafely(_1: false);
-		m_txtVoucher.SetActiveSafely(_1: false);
-		GameDoPay.PDSDKGetGoods().FindIndex((GameDoPay.PDSDKGood pDSDKGood) => pDSDKGood.m_registerID == _1.GoodsRegisterId);
+		m_goVoucher.SetActiveSafely(p2: false);
+		m_txtVoucher.SetActiveSafely(p2: false);
+		GameDoPay.PDSDKGetGoods().FindIndex((GameDoPay.PDSDKGood pDSDKGood) => pDSDKGood.m_registerID == p1.GoodsRegisterId);
 	}
 
-	public void ShowBuyPrice(CurrencyType _1, double _1, string _1 = "NTD", bool _1 = false)
+	public void ShowBuyPrice(CurrencyType p1, double p2, string p3 = "NTD", bool p4 = false)
 	{
-		m_txtPrice.SetActiveSafely(_1: false);
-		m_txtPriceGrey.SetActiveSafely(_1: false);
-		m_gofree.SetActiveSafely(_1: false);
-		if (_1 == CurrencyType.CurrencyType_Unknow)
+		m_txtPrice.SetActiveSafely(p2: false);
+		m_txtPriceGrey.SetActiveSafely(p2: false);
+		m_gofree.SetActiveSafely(p2: false);
+		if (p1 == CurrencyType.CurrencyType_Unknow)
 		{
 			m_buyBtnState.SetToUIStateExtra("Normal");
-			m_txtPrice.SetActiveSafely(_1: true);
-			m_goMoney.SetActiveSafely(_1: true);
-			m_imgCurrency.SetActiveSafely(_1: false);
-			if (_1 - (double)(int)_1 != 0.0)
+			m_txtPrice.SetActiveSafely(p2: true);
+			m_goMoney.SetActiveSafely(p2: true);
+			m_imgCurrency.SetActiveSafely(p2: false);
+			if (p2 - (double)(int)p2 != 0.0)
 			{
 				Text txtPriceGrey = m_txtPriceGrey;
-				string text = (m_txtPrice.text = _1.ToString("0.##"));
+				string text = (m_txtPrice.text = p2.ToString("0.##"));
 				txtPriceGrey.text = text;
 			}
 			else
 			{
 				Text txtPriceGrey2 = m_txtPriceGrey;
-				string text = (m_txtPrice.text = ((int)_1).ToString());
+				string text = (m_txtPrice.text = ((int)p2).ToString());
 				txtPriceGrey2.text = text;
-				if (((_1 == 0.0) & _1) && m_gofree != null)
+				if (((p2 == 0.0) & p4) && m_gofree != null)
 				{
-					m_gofree.SetActiveSafely(_1: true);
-					m_goMoney.SetActiveSafely(_1: false);
-					m_txtPrice.SetActiveSafely(_1: false);
+					m_gofree.SetActiveSafely(p2: true);
+					m_goMoney.SetActiveSafely(p2: false);
+					m_txtPrice.SetActiveSafely(p2: false);
 				}
 			}
 		}
 		else
 		{
-			string text4 = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)_1);
+			string text4 = BagItemHelper._0024SmB(ItemType.ItemType_Currency, (int)p1);
 			if (!string.IsNullOrEmpty(text4))
 			{
 				m_imgCurrency.sprite = AssetUtility.GetSprite(text4);
 			}
-			if (_1 <= 0.0 && null != m_gofree)
+			if (p2 <= 0.0 && null != m_gofree)
 			{
 				m_buyBtnState.SetToUIStateExtra("Normal");
-				m_gofree.SetActiveSafely(_1: true);
-				m_goMoney.SetActiveSafely(_1: false);
-				m_txtPrice.SetActiveSafely(_1: false);
+				m_gofree.SetActiveSafely(p2: true);
+				m_goMoney.SetActiveSafely(p2: false);
+				m_txtPrice.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				if (UIUtility.GetCurrencyLeft(_1, (int)_1) < 0)
+				if (UIUtility.GetCurrencyLeft(p1, (int)p2) < 0)
 				{
 					m_buyBtnState.SetToUIStateExtra("Grey");
-					m_txtPriceGrey.SetActiveSafely(_1: true);
+					m_txtPriceGrey.SetActiveSafely(p2: true);
 				}
 				else
 				{
 					m_buyBtnState.SetToUIStateExtra("Normal");
-					m_txtPrice.SetActiveSafely(_1: true);
+					m_txtPrice.SetActiveSafely(p2: true);
 				}
 				Text txtPriceGrey3 = m_txtPriceGrey;
-				string text = (m_txtPrice.text = ((int)_1).ToString());
+				string text = (m_txtPrice.text = ((int)p2).ToString());
 				txtPriceGrey3.text = text;
-				m_goMoney.SetActiveSafely(_1: false);
-				m_imgCurrency.SetActiveSafely(_1: true);
+				m_goMoney.SetActiveSafely(p2: false);
+				m_imgCurrency.SetActiveSafely(p2: true);
 			}
 		}
-		m_goVoucher.SetActiveSafely(_1: false);
-		m_txtVoucher.SetActiveSafely(_1: false);
+		m_goVoucher.SetActiveSafely(p2: false);
+		m_txtVoucher.SetActiveSafely(p2: false);
 	}
 }

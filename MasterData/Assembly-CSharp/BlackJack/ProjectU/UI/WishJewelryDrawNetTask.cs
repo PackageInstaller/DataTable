@@ -16,11 +16,11 @@ public class WishJewelryDrawNetTask : NetWorkTaskBase
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public WishJewelryDrawNetTask(int _1, int _1, bool _1)
+	public WishJewelryDrawNetTask(int p1, int p2, bool p3)
 	{
-		m_activityId = _1;
-		m_poolId = _1;
-		m_isSingle = _1;
+		m_activityId = p1;
+		m_poolId = p2;
+		m_isSingle = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -40,14 +40,14 @@ public class WishJewelryDrawNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSelectWishJewelryAck -= OnAck;
 	}
 
-	private void OnAck(int _1, WishJewelrySelectResultInfo _1)
+	private void OnAck(int p1, WishJewelrySelectResultInfo p2)
 	{
-		Result = _1;
+		Result = p1;
 		Rewards = new List<BagItem>();
 		GotItems = new List<int>();
-		if (_1 != null && _1.IncSelectedRecordInfos != null)
+		if (p2 != null && p2.IncSelectedRecordInfos != null)
 		{
-			foreach (WishJewelrySelectRecordInfo incSelectedRecordInfo in _1.IncSelectedRecordInfos)
+			foreach (WishJewelrySelectRecordInfo incSelectedRecordInfo in p2.IncSelectedRecordInfos)
 			{
 				ConfigDataWishJewelryItemInfo configDataWishJewelryItemInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryItemInfo(incSelectedRecordInfo.WishJewelryItemId);
 				GotItems.Add(incSelectedRecordInfo.WishJewelryItemId);

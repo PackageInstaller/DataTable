@@ -33,27 +33,27 @@ public class BotGameBattleRecordUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BotGameBattleRecordUITask StartTask(UIIntent _1 = null)
+	public static BotGameBattleRecordUITask StartTask(UIIntent p1 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "BotGameBattleRecordUITask");
-		return UIManager.Instance.StartUITask(uIIntentReturnable) as BotGameBattleRecordUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, "BotGameBattleRecordUITask");
+		return UIManager.Instance.StartUITask(p2) as BotGameBattleRecordUITask;
 	}
 
-	public BotGameBattleRecordUITask(string _1)
+	public BotGameBattleRecordUITask(string p1)
 		: base("BotGameBattleRecordUITask")
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -71,7 +71,7 @@ public class BotGameBattleRecordUITask : UITask
 	{
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
 	}
 }

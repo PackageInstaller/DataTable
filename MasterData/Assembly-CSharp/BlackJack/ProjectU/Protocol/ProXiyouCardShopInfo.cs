@@ -88,14 +88,14 @@ public sealed class ProXiyouCardShopInfo : IMessage<ProXiyouCardShopInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProXiyouCardShopInfo(ProXiyouCardShopInfo _1)
+	public ProXiyouCardShopInfo(ProXiyouCardShopInfo p1)
 		: this()
 	{
-		OpenedPackInfo_ = ((_1.OpenedPackInfo_ != null) ? _1.OpenedPackInfo_.Clone() : null);
-		PackCoinCount_ = _1.PackCoinCount_;
-		PackId2Count_ = _1.PackId2Count_.Clone();
-		CustomizeCardTimes_ = _1.CustomizeCardTimes_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		OpenedPackInfo_ = ((p1.OpenedPackInfo_ != null) ? p1.OpenedPackInfo_.Clone() : null);
+		PackCoinCount_ = p1.PackCoinCount_;
+		PackId2Count_ = p1.PackId2Count_.Clone();
+		CustomizeCardTimes_ = p1.CustomizeCardTimes_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProXiyouCardShopInfo : IMessage<ProXiyouCardShopInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProXiyouCardShopInfo);
+		return Equals(p1 as ProXiyouCardShopInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProXiyouCardShopInfo _1)
+	public bool Equals(ProXiyouCardShopInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(OpenedPackInfo, _1.OpenedPackInfo))
+		if (!object.Equals(OpenedPackInfo, p1.OpenedPackInfo))
 		{
 			return false;
 		}
-		if (PackCoinCount != _1.PackCoinCount)
+		if (PackCoinCount != p1.PackCoinCount)
 		{
 			return false;
 		}
-		if (!PackId2Count.Equals(_1.PackId2Count))
+		if (!PackId2Count.Equals(p1.PackId2Count))
 		{
 			return false;
 		}
-		if (CustomizeCardTimes != _1.CustomizeCardTimes)
+		if (CustomizeCardTimes != p1.CustomizeCardTimes)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProXiyouCardShopInfo : IMessage<ProXiyouCardShopInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (OpenedPackInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(OpenedPackInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(OpenedPackInfo);
 		}
 		if (PackCoinCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(PackCoinCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(PackCoinCount);
 		}
-		PackId2Count_.WriteTo(_1, _map_PackId2Count_codec);
+		PackId2Count_.WriteTo(p1, _map_PackId2Count_codec);
 		if (CustomizeCardTimes != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CustomizeCardTimes);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CustomizeCardTimes);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,58 +220,58 @@ public sealed class ProXiyouCardShopInfo : IMessage<ProXiyouCardShopInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProXiyouCardShopInfo _1)
+	public void MergeFrom(ProXiyouCardShopInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.OpenedPackInfo_ != null)
+		if (p1.OpenedPackInfo_ != null)
 		{
 			if (OpenedPackInfo_ == null)
 			{
 				OpenedPackInfo_ = new ProXiyouOpenedCardPackInfo();
 			}
-			OpenedPackInfo.MergeFrom(_1.OpenedPackInfo);
+			OpenedPackInfo.MergeFrom(p1.OpenedPackInfo);
 		}
-		if (_1.PackCoinCount != 0)
+		if (p1.PackCoinCount != 0)
 		{
-			PackCoinCount = _1.PackCoinCount;
+			PackCoinCount = p1.PackCoinCount;
 		}
-		PackId2Count_.Add(_1.PackId2Count_);
-		if (_1.CustomizeCardTimes != 0)
+		PackId2Count_.Add(p1.PackId2Count_);
+		if (p1.CustomizeCardTimes != 0)
 		{
-			CustomizeCardTimes = _1.CustomizeCardTimes;
+			CustomizeCardTimes = p1.CustomizeCardTimes;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (OpenedPackInfo_ == null)
 				{
 					OpenedPackInfo_ = new ProXiyouOpenedCardPackInfo();
 				}
-				_1.ReadMessage(OpenedPackInfo_);
+				p1.ReadMessage(OpenedPackInfo_);
 				break;
 			case 16u:
-				PackCoinCount = _1.ReadInt32();
+				PackCoinCount = p1.ReadInt32();
 				break;
 			case 26u:
-				PackId2Count_.AddEntriesFrom(_1, _map_PackId2Count_codec);
+				PackId2Count_.AddEntriesFrom(p1, _map_PackId2Count_codec);
 				break;
 			case 32u:
-				CustomizeCardTimes = _1.ReadInt32();
+				CustomizeCardTimes = p1.ReadInt32();
 				break;
 			}
 		}

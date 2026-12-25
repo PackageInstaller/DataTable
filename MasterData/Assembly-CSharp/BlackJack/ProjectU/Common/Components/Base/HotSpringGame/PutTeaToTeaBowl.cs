@@ -7,18 +7,18 @@ public class PutTeaToTeaBowl : Command
 {
 	public TeaCup.TeaType m_teaType;
 
-	public override void _0024anE(GameInstance _1)
+	public override void _0024RoE(GameInstance p1)
 	{
-		if (!_1.m_gameContext.m_enableTeaWish)
+		if (!p1.m_gameContext.m_enableTeaWish)
 		{
-			DebugUtility._0024rdb("未开启茶类愿望");
+			DebugUtility._0024WDb("未开启茶类愿望");
 			return;
 		}
-		_1.m_gameContext.m_hotSpringTeaBowl._0024zWc(new TeaCup
+		p1.m_gameContext.m_hotSpringTeaBowl._0024uXc(new TeaCup
 		{
 			m_teaType = m_teaType,
 			m_state = TeaCup.State.Init
 		});
-		_1._0024cWc(_1._0024AWc<TeaBurnStartEvent>());
+		p1._0024xxc(p1._0024Vxc<TeaBurnStartEvent>());
 	}
 }

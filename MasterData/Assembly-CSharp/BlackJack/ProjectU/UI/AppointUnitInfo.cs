@@ -30,9 +30,9 @@ public class AppointUnitInfo
 
 	public List<AppointLevelInfo> m_unlockInfos = new List<AppointLevelInfo>();
 
-	public AppointUnitInfo(ConfigDataAppointInfo _1)
+	public AppointUnitInfo(ConfigDataAppointInfo p1)
 	{
-		m_config = _1;
+		m_config = p1;
 		m_isComplete = false;
 		Init();
 	}
@@ -43,7 +43,7 @@ public class AppointUnitInfo
 		RepeatedField<int> relatedLevelIdList = m_config.RelatedLevelIdList;
 		m_isComplete = false;
 		m_isOpen = false;
-		if (!UIUtility.CheckFunctionOpen(functionType, _1: false))
+		if (!UIUtility.CheckFunctionOpen(functionType, p2: false))
 		{
 			return;
 		}
@@ -51,8 +51,8 @@ public class AppointUnitInfo
 		m_energyCost = m_config.EnergyCost;
 		if (m_config.RelatedLevelIdList.Count == 0)
 		{
-			int  = 0;
-			m_isComplete = GameStaticVar.gamePlayer._0024aPD(m_config.UnlockCond, out );
+			int p = 0;
+			m_isComplete = GameStaticVar.gamePlayer._0024cQD(m_config.UnlockCond, out p);
 			m_isOpen = m_isComplete;
 			return;
 		}
@@ -65,9 +65,9 @@ public class AppointUnitInfo
 			case GameFunctionType.GameFunctionType_CreateLife:
 			case GameFunctionType.GameFunctionType_ExpInstance:
 			{
-				SecretsCopyType secretsCopyType = SecretsCopyTypeExtensions._0024oKb(functionType);
-				flag = GameStaticVar.gamePlayer._0024YXD(secretsCopyType, item2);
-				bool flag2 = GameStaticVar.gamePlayer._0024WXD(secretsCopyType, item2);
+				SecretsCopyType p3 = SecretsCopyTypeExtensions._0024ulb(functionType);
+				flag = GameStaticVar.gamePlayer._0024AzD(p3, item2);
+				bool flag2 = GameStaticVar.gamePlayer._0024YYD(p3, item2);
 				if (flag)
 				{
 					m_isComplete = true;
@@ -87,8 +87,8 @@ public class AppointUnitInfo
 					break;
 				}
 				ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(configDataRiftLevelInfo.SectionId);
-				RiftChapterBehavieInfo riftChapterBehavieInfo = GameStaticVar.gamePlayer._0024RZd(configDataRiftSectionInfo.ChapterInfo.ID);
-				RiftSectionBehavieInfo riftSectionInfo = RiftUtils.GetRiftSectionInfo(configDataRiftSectionInfo.ID, riftChapterBehavieInfo);
+				RiftChapterBehavieInfo p2 = GameStaticVar.gamePlayer._0024TAD(configDataRiftSectionInfo.ChapterInfo.ID);
+				RiftSectionBehavieInfo riftSectionInfo = RiftUtils.GetRiftSectionInfo(configDataRiftSectionInfo.ID, p2);
 				flag = riftSectionInfo.m_isCompleted;
 				bool isUnlock = riftSectionInfo.m_isUnlock;
 				if (flag)

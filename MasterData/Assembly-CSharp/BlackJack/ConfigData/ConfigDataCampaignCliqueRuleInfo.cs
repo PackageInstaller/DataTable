@@ -54,12 +54,12 @@ public sealed class ConfigDataCampaignCliqueRuleInfo : IMessage<ConfigDataCampai
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCampaignCliqueRuleInfo(ConfigDataCampaignCliqueRuleInfo _1)
+	public ConfigDataCampaignCliqueRuleInfo(ConfigDataCampaignCliqueRuleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ExcludetEventIds_ = _1.ExcludetEventIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ExcludetEventIds_ = p1.ExcludetEventIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ConfigDataCampaignCliqueRuleInfo : IMessage<ConfigDataCampai
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCampaignCliqueRuleInfo);
+		return Equals(p1 as ConfigDataCampaignCliqueRuleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCampaignCliqueRuleInfo _1)
+	public bool Equals(ConfigDataCampaignCliqueRuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ExcludetEventIds_.Equals(_1.ExcludetEventIds_))
+		if (!ExcludetEventIds_.Equals(p1.ExcludetEventIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ConfigDataCampaignCliqueRuleInfo : IMessage<ConfigDataCampai
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ExcludetEventIds_.WriteTo(_1, _repeated_ExcludetEventIds_codec);
+		ExcludetEventIds_.WriteTo(p1, _repeated_ExcludetEventIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,20 +150,20 @@ public sealed class ConfigDataCampaignCliqueRuleInfo : IMessage<ConfigDataCampai
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCampaignCliqueRuleInfo _1)
+	public void MergeFrom(ConfigDataCampaignCliqueRuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ExcludetEventIds_ == CommonFields.DefaultInts)
 		{
 			ExcludetEventIds_ = CommonFields.TempInts;
-			ExcludetEventIds_.Add(_1.ExcludetEventIds_);
+			ExcludetEventIds_.Add(p1.ExcludetEventIds_);
 			if (ExcludetEventIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -175,31 +175,31 @@ public sealed class ConfigDataCampaignCliqueRuleInfo : IMessage<ConfigDataCampai
 		}
 		else
 		{
-			ExcludetEventIds_.Add(_1.ExcludetEventIds_);
+			ExcludetEventIds_.Add(p1.ExcludetEventIds_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (ExcludetEventIds_ == CommonFields.DefaultInts)
 				{
 					ExcludetEventIds_ = CommonFields.TempInts;
-					ExcludetEventIds_.AddEntriesFrom(_1, _repeated_ExcludetEventIds_codec);
+					ExcludetEventIds_.AddEntriesFrom(p1, _repeated_ExcludetEventIds_codec);
 					if (ExcludetEventIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -211,7 +211,7 @@ public sealed class ConfigDataCampaignCliqueRuleInfo : IMessage<ConfigDataCampai
 				}
 				else
 				{
-					ExcludetEventIds_.AddEntriesFrom(_1, _repeated_ExcludetEventIds_codec);
+					ExcludetEventIds_.AddEntriesFrom(p1, _repeated_ExcludetEventIds_codec);
 				}
 				break;
 			}

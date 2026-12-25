@@ -51,32 +51,32 @@ public class CTriditionalStyleType2SelectTreasureUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<CTriditionStyleSelectBufItemUIController>(m_treasureObj);
 		m_treasureItemPool.Setup(m_treasureObj, m_treasureRoot);
-		m_treasureObj.SetActiveSafely(_1: false);
+		m_treasureObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<CTriditionalStyleType2EnvItemUIController>(m_envItemObj);
 		m_envItemPool.Setup(m_envItemObj, m_envItemRoot);
-		m_envItemObj.SetActiveSafely(_1: false);
+		m_envItemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, List<int> _1)
+	public void UpdatePanel(int p1, List<int> p2)
 	{
-		ConfigDataCTriditionalStyleEntryExtInfo configDataCTriditionalStyleEntryExtInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleEntryExtInfo(_1);
+		ConfigDataCTriditionalStyleEntryExtInfo configDataCTriditionalStyleEntryExtInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleEntryExtInfo(p1);
 		m_envItemPool.Deactive();
 		foreach (int initAssistId in configDataCTriditionalStyleEntryExtInfo.InitAssistIds)
 		{
-			bool _2 = false;
-			m_envItemPool.Allocate(out _2).UpdateItem(initAssistId);
+			bool p3 = false;
+			m_envItemPool.Allocate(out p3).UpdateItem(initAssistId);
 		}
 		m_treasureItemPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			bool _3 = false;
-			CTriditionStyleSelectBufItemUIController cTriditionStyleSelectBufItemUIController = m_treasureItemPool.Allocate(out _3);
-			if (_3)
+			bool p4 = false;
+			CTriditionStyleSelectBufItemUIController cTriditionStyleSelectBufItemUIController = m_treasureItemPool.Allocate(out p4);
+			if (p4)
 			{
 				cTriditionStyleSelectBufItemUIController.Init(OnTreasureItemClick);
 			}
@@ -84,23 +84,23 @@ public class CTriditionalStyleType2SelectTreasureUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateSelectState(int _1)
+	public void UpdateSelectState(int p1)
 	{
 		foreach (CTriditionStyleSelectBufItemUIController item in m_treasureItemPool.GetList())
 		{
 			if (item.gameObject.activeSelf)
 			{
-				item.UpdateSelect(_1);
+				item.UpdateSelect(p1);
 			}
 		}
-		m_fightButtonStateCtrl.SetToUIStateExtra((_1 != 0) ? "Normal" : "Gray");
+		m_fightButtonStateCtrl.SetToUIStateExtra((p1 != 0) ? "Normal" : "Gray");
 	}
 
-	private void OnTreasureItemClick(int _1)
+	private void OnTreasureItemClick(int p1)
 	{
 		if (EventOnTreasureItemClick != null)
 		{
-			EventOnTreasureItemClick(_1);
+			EventOnTreasureItemClick(p1);
 		}
 	}
 }

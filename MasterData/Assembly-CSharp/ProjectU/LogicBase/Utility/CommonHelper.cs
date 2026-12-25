@@ -4,15 +4,15 @@ namespace ProjectU.LogicBase.Utility;
 
 public static class CommonHelper
 {
-	public static bool _0024af(List<int> _1, List<int> _1)
+	public static bool _0024af(List<int> p1, List<int> p2)
 	{
-		if (_1.Count != _1.Count)
+		if (p1.Count != p2.Count)
 		{
 			return false;
 		}
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			if (!_1.Contains(item))
+			if (!p2.Contains(item))
 			{
 				return false;
 			}
@@ -20,15 +20,15 @@ public static class CommonHelper
 		return true;
 	}
 
-	public static bool _0024Af(this List<int> _1, List<int> _1)
+	public static bool _0024Af(this List<int> p1, List<int> p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return false;
 		}
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			if (!_1.Contains(item))
+			if (!p1.Contains(item))
 			{
 				return false;
 			}
@@ -36,15 +36,15 @@ public static class CommonHelper
 		return true;
 	}
 
-	public static bool _0024bf(this List<int> _1, List<int> _1)
+	public static bool _0024bf(this List<int> p1, List<int> p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return false;
 		}
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			if (_1.Contains(item))
+			if (p1.Contains(item))
 			{
 				return false;
 			}

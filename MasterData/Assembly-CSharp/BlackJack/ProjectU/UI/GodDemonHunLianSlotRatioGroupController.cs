@@ -35,81 +35,81 @@ public class GodDemonHunLianSlotRatioGroupController : UIControllerBase
 	[AutoBind("./Defense/AddValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_daddValueTxt;
 
-	public void UpdateView(StaticActor _1, List<int> _1)
+	public void UpdateView(StaticActor p1, List<int> p2)
 	{
-		bool flag = GodDemonUIUtil.GetAttackSlotAddCharNum(_1) > 0;
-		bool flag2 = GodDemonUIUtil.GetDefenseSlotAddCharNum(_1) > 0;
+		bool flag = GodDemonUIUtil.GetAttackSlotAddCharNum(p1) > 0;
+		bool flag2 = GodDemonUIUtil.GetDefenseSlotAddCharNum(p1) > 0;
 		m_attackStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Empty");
 		m_defenseStateCtrl.SetToUIStateExtra(flag2 ? "Normal" : "Empty");
 		if (flag)
 		{
-			ActorSign attackSlotAddSignRestraint = GodDemonUIUtil.GetAttackSlotAddSignRestraint(_1);
+			ActorSign attackSlotAddSignRestraint = GodDemonUIUtil.GetAttackSlotAddSignRestraint(p1);
 			m_apropertyImg.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(attackSlotAddSignRestraint));
-			m_avalueTxt.text = GodDemonUIUtil.GetAttackPercent(_1._0024cFC(), attackSlotAddSignRestraint);
-			int attackSlotAddRatio = GodDemonUIUtil.GetAttackSlotAddRatio(_1, _1);
+			m_avalueTxt.text = GodDemonUIUtil.GetAttackPercent(p1._0024XgC(), attackSlotAddSignRestraint);
+			int attackSlotAddRatio = GodDemonUIUtil.GetAttackSlotAddRatio(p1, p2);
 			m_aaddValueTxt.text = GodDemonUIUtil.GetPercentValue(attackSlotAddRatio);
 		}
 		if (flag2)
 		{
-			ActorSign defenseSlotAddSignRestriant = GodDemonUIUtil.GetDefenseSlotAddSignRestriant(_1);
+			ActorSign defenseSlotAddSignRestriant = GodDemonUIUtil.GetDefenseSlotAddSignRestriant(p1);
 			m_dpropertyImg.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(defenseSlotAddSignRestriant));
-			m_dvalueTxt.text = GodDemonUIUtil.GetAttackPercent(defenseSlotAddSignRestriant, _1._0024cFC());
-			int defenseSlotAddRatio = GodDemonUIUtil.GetDefenseSlotAddRatio(_1, _1);
+			m_dvalueTxt.text = GodDemonUIUtil.GetAttackPercent(defenseSlotAddSignRestriant, p1._0024XgC());
+			int defenseSlotAddRatio = GodDemonUIUtil.GetDefenseSlotAddRatio(p1, p2);
 			m_daddValueTxt.text = GodDemonUIUtil.GetPercentValue(defenseSlotAddRatio);
 		}
 	}
 
-	public void UpdateView(CharSimpleInfo _1)
+	public void UpdateView(CharSimpleInfo p1)
 	{
-		bool flag = GodDemonUIUtil.GetAttackSlotAddCharNum(_1) > 0;
-		bool flag2 = GodDemonUIUtil.GetDefenseSlotAddCharNum(_1) > 0;
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharId);
+		bool flag = GodDemonUIUtil.GetAttackSlotAddCharNum(p1) > 0;
+		bool flag2 = GodDemonUIUtil.GetDefenseSlotAddCharNum(p1) > 0;
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.CharId);
 		m_attackStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Empty");
 		m_defenseStateCtrl.SetToUIStateExtra(flag2 ? "Normal" : "Empty");
 		if (flag)
 		{
-			ActorSign attackSlotAddSignRestraint = GodDemonUIUtil.GetAttackSlotAddSignRestraint(_1);
-			m_apropertyImg.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(attackSlotAddSignRestraint));
-			m_avalueTxt.text = GodDemonUIUtil.GetAttackPercent(configDataCharacterInfo.ActorSign, attackSlotAddSignRestraint);
-			int attackSlotAddRatio = GodDemonUIUtil.GetAttackSlotAddRatio(_1);
-			m_aaddValueTxt.text = GodDemonUIUtil.GetPercentValue(attackSlotAddRatio);
-		}
-		if (flag2)
-		{
-			ActorSign defenseSlotAddSignRestriant = GodDemonUIUtil.GetDefenseSlotAddSignRestriant(_1);
-			m_dpropertyImg.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(defenseSlotAddSignRestriant));
-			m_dvalueTxt.text = GodDemonUIUtil.GetAttackPercent(defenseSlotAddSignRestriant, configDataCharacterInfo.ActorSign);
-			int defenseSlotAddRatio = GodDemonUIUtil.GetDefenseSlotAddRatio(_1);
-			m_daddValueTxt.text = GodDemonUIUtil.GetPercentValue(defenseSlotAddRatio);
-		}
-	}
-
-	public void UpdateView(BattleActorChar _1, List<int> _1)
-	{
-		bool flag = GodDemonUIUtil.GetAttackSlotAddCharNum(_1) > 0;
-		bool flag2 = GodDemonUIUtil.GetDefenseSlotAddCharNum(_1) > 0;
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1._0024MIC());
-		m_attackStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Empty");
-		m_defenseStateCtrl.SetToUIStateExtra(flag2 ? "Normal" : "Empty");
-		if (flag)
-		{
-			ActorSign attackSlotAddSignRestraint = GodDemonUIUtil.GetAttackSlotAddSignRestraint(_1);
+			ActorSign attackSlotAddSignRestraint = GodDemonUIUtil.GetAttackSlotAddSignRestraint(p1);
 			m_apropertyImg.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(attackSlotAddSignRestraint));
 			m_avalueTxt.text = GodDemonUIUtil.GetAttackPercent(configDataCharacterInfo.ActorSign, attackSlotAddSignRestraint);
-			int attackSlotAddRatio = GodDemonUIUtil.GetAttackSlotAddRatio(_1, _1);
+			int attackSlotAddRatio = GodDemonUIUtil.GetAttackSlotAddRatio(p1);
 			m_aaddValueTxt.text = GodDemonUIUtil.GetPercentValue(attackSlotAddRatio);
 		}
 		if (flag2)
 		{
-			ActorSign defenseSlotAddSignRestriant = GodDemonUIUtil.GetDefenseSlotAddSignRestriant(_1);
+			ActorSign defenseSlotAddSignRestriant = GodDemonUIUtil.GetDefenseSlotAddSignRestriant(p1);
 			m_dpropertyImg.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(defenseSlotAddSignRestriant));
 			m_dvalueTxt.text = GodDemonUIUtil.GetAttackPercent(defenseSlotAddSignRestriant, configDataCharacterInfo.ActorSign);
-			int defenseSlotAddRatio = GodDemonUIUtil.GetDefenseSlotAddRatio(_1, _1);
+			int defenseSlotAddRatio = GodDemonUIUtil.GetDefenseSlotAddRatio(p1);
 			m_daddValueTxt.text = GodDemonUIUtil.GetPercentValue(defenseSlotAddRatio);
 		}
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(BattleActorChar p1, List<int> p2)
+	{
+		bool flag = GodDemonUIUtil.GetAttackSlotAddCharNum(p1) > 0;
+		bool flag2 = GodDemonUIUtil.GetDefenseSlotAddCharNum(p1) > 0;
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1._0024IJC());
+		m_attackStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Empty");
+		m_defenseStateCtrl.SetToUIStateExtra(flag2 ? "Normal" : "Empty");
+		if (flag)
+		{
+			ActorSign attackSlotAddSignRestraint = GodDemonUIUtil.GetAttackSlotAddSignRestraint(p1);
+			m_apropertyImg.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(attackSlotAddSignRestraint));
+			m_avalueTxt.text = GodDemonUIUtil.GetAttackPercent(configDataCharacterInfo.ActorSign, attackSlotAddSignRestraint);
+			int attackSlotAddRatio = GodDemonUIUtil.GetAttackSlotAddRatio(p1, p2);
+			m_aaddValueTxt.text = GodDemonUIUtil.GetPercentValue(attackSlotAddRatio);
+		}
+		if (flag2)
+		{
+			ActorSign defenseSlotAddSignRestriant = GodDemonUIUtil.GetDefenseSlotAddSignRestriant(p1);
+			m_dpropertyImg.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(defenseSlotAddSignRestriant));
+			m_dvalueTxt.text = GodDemonUIUtil.GetAttackPercent(defenseSlotAddSignRestriant, configDataCharacterInfo.ActorSign);
+			int defenseSlotAddRatio = GodDemonUIUtil.GetDefenseSlotAddRatio(p1, p2);
+			m_daddValueTxt.text = GodDemonUIUtil.GetPercentValue(defenseSlotAddRatio);
+		}
+	}
+
+	public void UpdateView(int p1)
 	{
 		m_attackStateCtrl.SetToUIStateExtra("Empty");
 		m_defenseStateCtrl.SetToUIStateExtra("Empty");

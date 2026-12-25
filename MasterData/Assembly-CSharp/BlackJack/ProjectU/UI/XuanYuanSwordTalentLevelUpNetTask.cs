@@ -10,9 +10,9 @@ public class XuanYuanSwordTalentLevelUpNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public XuanYuanSwordTalentLevelUpNetTask(int _1)
+	public XuanYuanSwordTalentLevelUpNetTask(int p1)
 	{
-		m_talentId = _1;
+		m_talentId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class XuanYuanSwordTalentLevelUpNetTask : NetWorkTaskBase
 		m_playerContext.EventOnClimbTowerUnlockTalentAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, int _1)
+	private void OnNetAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

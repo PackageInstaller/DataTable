@@ -14,26 +14,26 @@ public class GuideTriggerBattleEnded : GuideTrigger
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024QNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, OnBattleEnded);
+		Singleton<EventManager>.Instance._0024Wob<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, OnBattleEnded);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024tNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, OnBattleEnded);
+		Singleton<EventManager>.Instance._0024zob<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, OnBattleEnded);
 	}
 
 	protected override void OnSetTrigger()
 	{
-		Singleton<GuideManager>.Instance.SetEnableInput(EGuideEnableInputType.All, _1: true);
+		Singleton<GuideManager>.Instance.SetEnableInput(EGuideEnableInputType.All, p2: true);
 	}
 
-	private void OnBattleEnded(BattleResultDataCollection _1)
+	private void OnBattleEnded(BattleResultDataCollection p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_battleId = _1.battleConfigId;
-			m_isWin = _1.isWin;
+			m_battleId = p1.battleConfigId;
+			m_isWin = p1.isWin;
 			TryTrigger();
 		}
 	}

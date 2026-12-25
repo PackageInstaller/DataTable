@@ -20,9 +20,9 @@ public class FlopGameRandomStoreCurrencyUIController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_valueText;
 
-	public void InitItem(int _1)
+	public void InitItem(int p1)
 	{
-		m_itemConfig = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		m_itemConfig = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (m_itemConfig != null)
 		{
 			UIUtility.SetItemIcon(m_coinIcon, m_itemConfig.ID, m_itemConfig.ItemType);
@@ -32,6 +32,6 @@ public class FlopGameRandomStoreCurrencyUIController : UIControllerBase
 
 	public void UpdateView()
 	{
-		m_valueText.text = GameStaticVar.gamePlayer._0024Qtd(m_itemConfig.ID, m_itemConfig.ItemType).ToString();
+		m_valueText.text = GameStaticVar.gamePlayer._0024Sud(m_itemConfig.ID, m_itemConfig.ItemType).ToString();
 	}
 }

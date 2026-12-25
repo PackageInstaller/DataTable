@@ -121,17 +121,17 @@ public class BjAdvancedAmbient : MonoBehaviour
 		BuildPositionArray();
 	}
 
-	private void OnTriggerEnter(Collider _1)
+	private void OnTriggerEnter(Collider p1)
 	{
-		if (IsWwiseInit() && m_ambientTriggerMode == AmbientTriggerMode.TriggerEnterExit && !(_1.gameObject != BjWwiseHelper.GetDefaultAudioListenerGo()))
+		if (IsWwiseInit() && m_ambientTriggerMode == AmbientTriggerMode.TriggerEnterExit && !(p1.gameObject != BjWwiseHelper.GetDefaultAudioListenerGo()))
 		{
 			PlaySound();
 		}
 	}
 
-	private void OnTriggerExit(Collider _1)
+	private void OnTriggerExit(Collider p1)
 	{
-		if (IsWwiseInit() && m_ambientTriggerMode == AmbientTriggerMode.TriggerEnterExit && !(_1.gameObject != BjWwiseHelper.GetDefaultAudioListenerGo()))
+		if (IsWwiseInit() && m_ambientTriggerMode == AmbientTriggerMode.TriggerEnterExit && !(p1.gameObject != BjWwiseHelper.GetDefaultAudioListenerGo()))
 		{
 			StopSound();
 		}

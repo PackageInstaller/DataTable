@@ -9,7 +9,7 @@ public class ScrollViewEventHandler : MonoBehaviour, IPointerDownHandler, IEvent
 {
 	public event Action EventOnScrollViewClick;
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
 		if (EventOnScrollViewClick != null)
 		{

@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 public class CharFastUpgradeLevelUnitInfo : CharFastUpgradeUnitBaseInfo
 {
 	[CompilerGenerated]
-	private int _0024tcA;
+	private int _0024lCA;
 
 	public override int TargetLevel => Owner.TargetLevelConf.ID;
 
@@ -14,17 +14,17 @@ public class CharFastUpgradeLevelUnitInfo : CharFastUpgradeUnitBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tcA;
+			return _0024lCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tcA = value;
+			_0024lCA = value;
 		}
 	}
 
-	public CharFastUpgradeLevelUnitInfo(CharacterFastUpgradeInfo _1)
-		: base(_1)
+	public CharFastUpgradeLevelUnitInfo(CharacterFastUpgradeInfo p1)
+		: base(p1)
 	{
 	}
 }

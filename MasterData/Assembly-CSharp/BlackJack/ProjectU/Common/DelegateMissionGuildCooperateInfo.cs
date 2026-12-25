@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class DelegateMissionGuildCooperateInfo
 {
 	[CompilerGenerated]
-	private ulong _0024oeA;
+	private ulong _0024gEA;
 
 	[CompilerGenerated]
-	private string _0024OeA;
+	private string _0024GEA;
 
 	public ulong Seq
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024oeA;
+			return _0024gEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oeA = value;
+			_0024gEA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class DelegateMissionGuildCooperateInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OeA;
+			return _0024GEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OeA = value;
+			_0024GEA = value;
 		}
 	}
 }

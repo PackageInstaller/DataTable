@@ -75,11 +75,11 @@ public class CrosswordMapNodeItemUIController : UIControllerBase
 		gameObject.AddComponent<CrosswordDragCtrl>();
 	}
 
-	public void InitInfo(int _1)
+	public void InitInfo(int p1)
 	{
 		m_dragCtrl = gameObject.GetComponent<CrosswordDragCtrl>();
 		m_dragCtrl.InitDragEvent(OnButtonDragStart, OnButtonDragging, OnButtonDragEnd, OnButtonClick);
-		m_nodeId = _1;
+		m_nodeId = p1;
 		ConfigDataCrosswordMapNodeInfo configDataCrosswordMapNodeInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordMapNodeInfo(m_nodeId);
 		m_wordId = configDataCrosswordMapNodeInfo?.WordId ?? 0;
 		m_wordIndex = -1;
@@ -101,42 +101,42 @@ public class CrosswordMapNodeItemUIController : UIControllerBase
 		m_text.SetTextSafely(configDataCrosswordDictionaryInfo.WordStr);
 	}
 
-	public void UpdateItem(int _1, int _1, bool _1, bool _1, bool _1, bool _1 = true)
+	public void UpdateItem(int p1, int p2, bool p3, bool p4, bool p5, bool p6 = true)
 	{
 		if (IsFix)
 		{
-			m_rightEffectObj.SetActiveSafely((_1 & _1) && !m_stateCtrl.CheckCurrentUIState("RightFont2"));
+			m_rightEffectObj.SetActiveSafely((p4 & p6) && !m_stateCtrl.CheckCurrentUIState("RightFont2"));
 			CommonUIStateController stateCtrl = m_stateCtrl;
-			string text;
-			if (_1)
+			string p7;
+			if (p4)
 			{
-				text = "RightFont2";
+				p7 = "RightFont2";
 			}
 			else
 			{
-				text = (_1 ? "LockFont2" : "NormalFont");
+				p7 = (p3 ? "LockFont2" : "NormalFont");
 			}
-			stateCtrl.SetToUIStateExtra(text);
+			stateCtrl.SetToUIStateExtra(p7);
 			return;
 		}
 		int wordId = m_wordId;
-		m_wordId = _1;
-		m_wordIndex = _1;
-		m_rightEffectObj.SetActiveSafely(_1: false);
+		m_wordId = p1;
+		m_wordIndex = p2;
+		m_rightEffectObj.SetActiveSafely(p2: false);
 		ConfigDataCrosswordDictionaryInfo configDataCrosswordDictionaryInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordDictionaryInfo(m_wordId);
 		if (configDataCrosswordDictionaryInfo != null)
 		{
 			m_text.SetTextSafely(configDataCrosswordDictionaryInfo.WordStr);
-			if (_1)
+			if (p5)
 			{
 				m_stateCtrl.SetToUIStateExtra("DragFont");
 				return;
 			}
-			if ((_1 & _1) && !m_stateCtrl.CheckCurrentUIState("RightFont") && wordId != m_wordId)
+			if ((p4 & p6) && !m_stateCtrl.CheckCurrentUIState("RightFont") && wordId != m_wordId)
 			{
-				m_rightEffectObj.SetActiveSafely(_1: true);
+				m_rightEffectObj.SetActiveSafely(p2: true);
 			}
-			m_stateCtrl.SetToUIStateExtra(_1 ? "RightFont" : "LockFont");
+			m_stateCtrl.SetToUIStateExtra(p4 ? "RightFont" : "LockFont");
 		}
 		else
 		{
@@ -161,19 +161,19 @@ public class CrosswordMapNodeItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnButtonDragging(Vector2 _1)
+	private void OnButtonDragging(Vector2 p1)
 	{
 		if (!IsFix && !IsEmpty && EventOnItemDragging != null)
 		{
-			EventOnItemDragging(_1);
+			EventOnItemDragging(p1);
 		}
 	}
 
-	private void OnButtonDragEnd(Vector2 _1)
+	private void OnButtonDragEnd(Vector2 p1)
 	{
 		if (!IsFix && !IsEmpty && EventOnItemDragEnd != null)
 		{
-			EventOnItemDragEnd(_1);
+			EventOnItemDragEnd(p1);
 		}
 	}
 }

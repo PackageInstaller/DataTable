@@ -9,9 +9,9 @@ public sealed class ConfirmEnchantmentResultNetTask : NetWorkTaskBase
 
 	public bool Apply => m_apply;
 
-	public ConfirmEnchantmentResultNetTask(bool _1)
+	public ConfirmEnchantmentResultNetTask(bool p1)
 	{
-		m_apply = _1;
+		m_apply = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,10 +32,10 @@ public sealed class ConfirmEnchantmentResultNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnConfirmEnchantmentResultAck(int _1, bool _1)
+	private void OnConfirmEnchantmentResultAck(int p1, bool p2)
 	{
-		Result = _1;
-		m_apply = _1;
+		Result = p1;
+		m_apply = p2;
 		Stop();
 	}
 

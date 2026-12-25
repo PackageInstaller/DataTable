@@ -4,34 +4,34 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class SouShenDataContainer : SouShenDataContainerBase, ISouShenDataContainer, ISouShenDataContainerBase
 {
-	private SouShenDataSection _0024Kgb;
+	private SouShenDataSection _0024iGb;
 
-	public override void _0024gfD(SouShenDataSectionBase _1)
+	public override void _0024igD(SouShenDataSectionBase p1)
 	{
-		base._0024gfD(_1);
-		_0024Kgb = _1 as SouShenDataSection;
+		base._0024igD(p1);
+		_0024iGb = p1 as SouShenDataSection;
 	}
 
-	public void _0024efD(int _1)
+	public void _0024ggD(int p1)
 	{
-		_0024Kgb.GuildHallInfo.DLCTime = new SouShenTimeInfo(_1);
+		_0024iGb.GuildHallInfo.DLCTime = new SouShenTimeInfo(p1);
 	}
 
-	public void _0024EfD(SouShenCardGroupInfo _1)
+	public void _0024GgD(SouShenCardGroupInfo p1)
 	{
-		_0024Kgb.GuildHallInfo.CardGroups.set_Item(_1.GroupId, _1);
+		_0024iGb.GuildHallInfo.CardGroups.set_Item(p1.GroupId, p1);
 	}
 
-	public bool _0024ffD(int _1, out SouShenExploreClientData _1)
+	public bool _0024hgD(int p1, out SouShenExploreClientData p2)
 	{
-		return _0024Kgb.ExploreClientDatas.TryGetValue(_1, out _1);
+		return _0024iGb.ExploreClientDatas.TryGetValue(p1, out p2);
 	}
 
-	public void _0024FfD(SouShenCardPoolInfo _1)
+	public void _0024HgD(SouShenCardPoolInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_0024Kgb.SelectCardInfo.CardPools.set_Item(_1.Id, _1);
+			_0024iGb.SelectCardInfo.CardPools.set_Item(p1.Id, p1);
 		}
 	}
 }

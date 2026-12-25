@@ -5,40 +5,40 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaSideCharInfo
 {
 	[CompilerGenerated]
-	private int _0024RMA;
+	private int _0024KnA;
 
 	[CompilerGenerated]
-	private int _0024sMA;
+	private int _0024lnA;
 
 	[CompilerGenerated]
-	private int _0024SMA;
+	private int _0024LnA;
 
 	[CompilerGenerated]
-	private int _0024tMA;
+	private int _0024mnA;
 
 	[CompilerGenerated]
-	private int _0024TMA;
+	private int _0024MnA;
 
 	[CompilerGenerated]
-	private int _0024uMA;
+	private int _0024nnA;
 
 	[CompilerGenerated]
-	private int _0024UMA;
+	private int _0024NnA;
 
 	[CompilerGenerated]
-	private int _0024vMA;
+	private int _0024onA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024RMA;
+			return _0024KnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RMA = value;
+			_0024KnA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class PeakArenaSideCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sMA;
+			return _0024lnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sMA = value;
+			_0024lnA = value;
 		}
 	}
 
@@ -61,12 +61,12 @@ public class PeakArenaSideCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SMA;
+			return _0024LnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SMA = value;
+			_0024LnA = value;
 		}
 	}
 
@@ -75,12 +75,12 @@ public class PeakArenaSideCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tMA;
+			return _0024mnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tMA = value;
+			_0024mnA = value;
 		}
 	}
 
@@ -89,12 +89,12 @@ public class PeakArenaSideCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TMA;
+			return _0024MnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TMA = value;
+			_0024MnA = value;
 		}
 	}
 
@@ -103,12 +103,12 @@ public class PeakArenaSideCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024uMA;
+			return _0024nnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uMA = value;
+			_0024nnA = value;
 		}
 	}
 
@@ -117,12 +117,12 @@ public class PeakArenaSideCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UMA;
+			return _0024NnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UMA = value;
+			_0024NnA = value;
 		}
 	}
 
@@ -131,12 +131,12 @@ public class PeakArenaSideCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vMA;
+			return _0024onA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vMA = value;
+			_0024onA = value;
 		}
 	}
 

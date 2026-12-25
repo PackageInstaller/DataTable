@@ -78,13 +78,13 @@ public sealed class ConfigDataHomeTravelCharacterLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeTravelCharacterLevelInfo(ConfigDataHomeTravelCharacterLevelInfo _1)
+	public ConfigDataHomeTravelCharacterLevelInfo(ConfigDataHomeTravelCharacterLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NextLevelNeedExp_ = _1.NextLevelNeedExp_;
-		TravelTime_ = _1.TravelTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NextLevelNeedExp_ = p1.NextLevelNeedExp_;
+		TravelTime_ = p1.TravelTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ConfigDataHomeTravelCharacterLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeTravelCharacterLevelInfo);
+		return Equals(p1 as ConfigDataHomeTravelCharacterLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeTravelCharacterLevelInfo _1)
+	public bool Equals(ConfigDataHomeTravelCharacterLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NextLevelNeedExp != _1.NextLevelNeedExp)
+		if (NextLevelNeedExp != p1.NextLevelNeedExp)
 		{
 			return false;
 		}
-		if (TravelTime != _1.TravelTime)
+		if (TravelTime != p1.TravelTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ConfigDataHomeTravelCharacterLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NextLevelNeedExp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(NextLevelNeedExp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(NextLevelNeedExp);
 		}
 		if (TravelTime != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TravelTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TravelTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ConfigDataHomeTravelCharacterLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeTravelCharacterLevelInfo _1)
+	public void MergeFrom(ConfigDataHomeTravelCharacterLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.NextLevelNeedExp != 0)
+			if (p1.NextLevelNeedExp != 0)
 			{
-				NextLevelNeedExp = _1.NextLevelNeedExp;
+				NextLevelNeedExp = p1.NextLevelNeedExp;
 			}
-			if (_1.TravelTime != 0)
+			if (p1.TravelTime != 0)
 			{
-				TravelTime = _1.TravelTime;
+				TravelTime = p1.TravelTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				NextLevelNeedExp = _1.ReadInt32();
+				NextLevelNeedExp = p1.ReadInt32();
 				break;
 			case 32u:
-				TravelTime = _1.ReadInt32();
+				TravelTime = p1.ReadInt32();
 				break;
 			}
 		}

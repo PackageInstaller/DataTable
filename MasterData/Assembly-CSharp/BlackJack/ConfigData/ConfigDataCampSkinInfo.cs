@@ -129,16 +129,16 @@ public sealed class ConfigDataCampSkinInfo : IMessage<ConfigDataCampSkinInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCampSkinInfo(ConfigDataCampSkinInfo _1)
+	public ConfigDataCampSkinInfo(ConfigDataCampSkinInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		ReplaceID_ = _1.ReplaceID_;
-		Scene_ = _1.Scene_;
-		Bgm_ = _1.Bgm_;
-		Priority_ = _1.Priority_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		ReplaceID_ = p1.ReplaceID_;
+		Scene_ = p1.Scene_;
+		Bgm_ = p1.Bgm_;
+		Priority_ = p1.Priority_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ConfigDataCampSkinInfo : IMessage<ConfigDataCampSkinInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCampSkinInfo);
+		return Equals(p1 as ConfigDataCampSkinInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCampSkinInfo _1)
+	public bool Equals(ConfigDataCampSkinInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (ReplaceID != _1.ReplaceID)
+		if (ReplaceID != p1.ReplaceID)
 		{
 			return false;
 		}
-		if (Scene != _1.Scene)
+		if (Scene != p1.Scene)
 		{
 			return false;
 		}
-		if (Bgm != _1.Bgm)
+		if (Bgm != p1.Bgm)
 		{
 			return false;
 		}
-		if (Priority != _1.Priority)
+		if (Priority != p1.Priority)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ConfigDataCampSkinInfo : IMessage<ConfigDataCampSkinInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (ReplaceID != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ReplaceID);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ReplaceID);
 		}
 		if (Scene.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Scene);
+			p1.WriteRawTag(42);
+			p1.WriteString(Scene);
 		}
 		if (Bgm.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Bgm);
+			p1.WriteRawTag(50);
+			p1.WriteString(Bgm);
 		}
 		if (Priority != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Priority);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Priority);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ConfigDataCampSkinInfo : IMessage<ConfigDataCampSkinInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCampSkinInfo _1)
+	public void MergeFrom(ConfigDataCampSkinInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.ReplaceID != 0)
+			if (p1.ReplaceID != 0)
 			{
-				ReplaceID = _1.ReplaceID;
+				ReplaceID = p1.ReplaceID;
 			}
-			if (_1.Scene.Length != 0)
+			if (p1.Scene.Length != 0)
 			{
-				Scene = _1.Scene;
+				Scene = p1.Scene;
 			}
-			if (_1.Bgm.Length != 0)
+			if (p1.Bgm.Length != 0)
 			{
-				Bgm = _1.Bgm;
+				Bgm = p1.Bgm;
 			}
-			if (_1.Priority != 0)
+			if (p1.Priority != 0)
 			{
-				Priority = _1.Priority;
+				Priority = p1.Priority;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				ReplaceID = _1.ReadInt32();
+				ReplaceID = p1.ReadInt32();
 				break;
 			case 42u:
-				Scene = string.Intern(_1.ReadString());
+				Scene = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				Bgm = string.Intern(_1.ReadString());
+				Bgm = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				Priority = _1.ReadInt32();
+				Priority = p1.ReadInt32();
 				break;
 			}
 		}

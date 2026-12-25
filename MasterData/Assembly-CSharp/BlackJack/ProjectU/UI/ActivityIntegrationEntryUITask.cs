@@ -11,7 +11,7 @@ using BlackJack.UtilityTools;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ActivityIntegrationEntryUITask(string _1) : UITask(typeof(ActivityIntegrationEntryUITask).Name)
+public sealed class ActivityIntegrationEntryUITask(string p1) : UITask(typeof(ActivityIntegrationEntryUITask).Name)
 {
 	public static bool StartRecordIntentPath;
 
@@ -50,32 +50,32 @@ public sealed class ActivityIntegrationEntryUITask(string _1) : UITask(typeof(Ac
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ActivityIntegrationEntryUITask StartUITask(int _1, UIIntent _1, Action<bool> _1 = null)
+	public static ActivityIntegrationEntryUITask StartUITask(int p1, UIIntent p2, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ActivityIntegrationEntryUITask).Name);
-		uIIntentReturnable.SetParam("entryId", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(ActivityIntegrationEntryUITask).Name);
+		uIIntentReturnable.SetParam("entryId", p1);
 		AudioPlayUtility.PlaySoundIndependently("UI_ShuYingHengXie_ButtonClick");
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as ActivityIntegrationEntryUITask;
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) as ActivityIntegrationEntryUITask;
 	}
 
-	private void ExtractParams(UIIntent _1)
+	private void ExtractParams(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>("entryId");
 			Debug.Log("ActivityIntegrationEntryUITask ExtractParams m_entryId: " + m_entryId);
 			if (m_entryId == 0)
 			{
-				m_entryId = GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault()?._0024QIe().OperationalActivityParms.get_Item(0).P2 ?? 1;
+				m_entryId = GameStaticVar.gamePlayer._0024VZD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault()?._0024Fke().OperationalActivityParms.get_Item(0).P2 ?? 1;
 			}
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		ExtractParams(_1);
-		return base.OnStart(_1, _1);
+		ExtractParams(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -88,11 +88,11 @@ public sealed class ActivityIntegrationEntryUITask(string _1) : UITask(typeof(Ac
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		ExtractParams(_1);
-		return base.OnResume(_1, _1);
+		ExtractParams(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -160,9 +160,9 @@ public sealed class ActivityIntegrationEntryUITask(string _1) : UITask(typeof(Ac
 		base.PostUpdateView();
 		ActivityIntegrationEntryUtility.UpdateRedPoint(m_entryId);
 		StartRecordIntentPath = true;
-		new GamePloEntryNetTask(0).Send((GamePloEntryNetTask gamePloEntryNetTask) =>
+		new GamePloEntryNetTask(0).Send((GamePloEntryNetTask p1) =>
 		{
-			if (gamePloEntryNetTask.Result == 0)
+			if (p1.Result == 0)
 			{
 				Dictionary<int, ConfigDataStorySumCatalogInfo> allConfigDataStorySumCatalogInfo = ConfigDataLoader.Instance.GetAllConfigDataStorySumCatalogInfo();
 				if (allConfigDataStorySumCatalogInfo != null && allConfigDataStorySumCatalogInfo.Count != 0)
@@ -177,7 +177,7 @@ public sealed class ActivityIntegrationEntryUITask(string _1) : UITask(typeof(Ac
 						{
 							foreach (int itemId in item.Value.ItemIds)
 							{
-								List<StorySummarySpecialItemInfo> list = GameStaticVar.gamePlayer._0024wcD(itemId);
+								List<StorySummarySpecialItemInfo> list = GameStaticVar.gamePlayer._0024ydD(itemId);
 								if (list != null && list.Count != 0)
 								{
 									foreach (StorySummarySpecialItemInfo item2 in list)
@@ -242,61 +242,61 @@ public sealed class ActivityIntegrationEntryUITask(string _1) : UITask(typeof(Ac
 		});
 	}
 
-	private void OnGotoBtnClick(JumpInfo _1)
+	private void OnGotoBtnClick(JumpInfo p1)
 	{
-		switch (_1.IntegrationActivityJumpType)
+		switch (p1.IntegrationActivityJumpType)
 		{
 		case IntegrationActivityJumpType.IntegrationActivityJumpType_Activity:
 		{
-			StringTableId stringTableId = StringTableId.StringTableId_ActivityNotOpen;
-			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(_1.JumpId);
+			StringTableId p2 = StringTableId.StringTableId_ActivityNotOpen;
+			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p1.JumpId);
 			if (activityInfo == null)
 			{
-				ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1.JumpId);
+				ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(p1.JumpId);
 				if (configDataOperationalActivityInfo != null && configDataOperationalActivityInfo.ActivityType == OperationalActivityType.OperationalActivityType_SelectCard)
 				{
-					stringTableId = StringTableId.StringTableId_SelectHeroNotOpen;
+					p2 = StringTableId.StringTableId_SelectHeroNotOpen;
 				}
-				TipWindowUITask.ShowTipWindow(stringTableId);
+				TipWindowUITask.ShowTipWindow(p2);
 				break;
 			}
-			GameFunctionType gameFunctionType = GameStaticVar.gamePlayer._0024lAe(activityInfo._0024qIe());
-			if (gameFunctionType != GameFunctionType.GameFunctionType_OperationalActivity && !GameStaticVar.gamePlayer._0024bUD(gameFunctionType, out var _))
+			GameFunctionType gameFunctionType = GameStaticVar.gamePlayer._0024nBe(activityInfo._0024fke());
+			if (gameFunctionType != GameFunctionType.GameFunctionType_OperationalActivity && !GameStaticVar.gamePlayer._0024dVD(gameFunctionType, out var _))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(gameFunctionType);
 				break;
 			}
 			if (!OperateActivityUIUtil.IsActivityOpen(activityInfo))
 			{
-				if (activityInfo._0024qIe() == OperationalActivityType.OperationalActivityType_SelectCard)
+				if (activityInfo._0024fke() == OperationalActivityType.OperationalActivityType_SelectCard)
 				{
-					stringTableId = StringTableId.StringTableId_SelectHeroNotOpen;
+					p2 = StringTableId.StringTableId_SelectHeroNotOpen;
 				}
-				TipWindowUITask.ShowTipWindow(stringTableId);
+				TipWindowUITask.ShowTipWindow(p2);
 				break;
 			}
-			if (GameStaticVar.gamePlayer._0024uiD() < activityInfo._0024QIe().ShowPlayerLevel && activityInfo._0024QIe().ShowPlayerLevel <= GameStaticVar.gamePlayer._0024UiD())
+			if (GameStaticVar.gamePlayer._0024wjD() < activityInfo._0024Fke().ShowPlayerLevel && activityInfo._0024Fke().ShowPlayerLevel <= GameStaticVar.gamePlayer._0024WjD())
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnLockChrAchieve), activityInfo._0024QIe().ShowPlayerLevel));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnLockChrAchieve), activityInfo._0024Fke().ShowPlayerLevel));
 				break;
 			}
-			ActivityParam activityParam = null;
-			if (activityInfo._0024QIe().OperationalActivityParms.Count > 0)
+			ActivityParam p4 = null;
+			if (activityInfo._0024Fke().OperationalActivityParms.Count > 0)
 			{
-				activityParam = activityInfo._0024QIe().OperationalActivityParms.get_Item(0);
+				p4 = activityInfo._0024Fke().OperationalActivityParms.get_Item(0);
 			}
-			OperateActivityUIUtil.OperateActivityJump(activityInfo, activityParam, CurrentIntent, Stop);
+			OperateActivityUIUtil.OperateActivityJump(activityInfo, p4, CurrentIntent, Stop);
 			break;
 		}
 		case IntegrationActivityJumpType.IntegrationActivityJumpType_BossChallenge:
-			if (XianJianChallengeUtils.CheckXianJianChallenge(_1: true))
+			if (XianJianChallengeUtils.CheckXianJianChallenge(p1: true))
 			{
 				XianJianChallengeUITask.StartUITask(CurrentIntent);
 				Stop();
 			}
 			break;
 		case IntegrationActivityJumpType.IntegrationActivityJumpType_SoulAbyssNewHard:
-			if (SoulAbyssNewHardUtil.IsFuncOpen(_1: true))
+			if (SoulAbyssNewHardUtil.IsFuncOpen(p1: true))
 			{
 				SoulAbyssNewHardUITask.StartUITask(CurrentIntent);
 				Stop();
@@ -307,18 +307,18 @@ public sealed class ActivityIntegrationEntryUITask(string _1) : UITask(typeof(Ac
 
 	private void OnGamePlotEntryBtnClick()
 	{
-		GamePlotEntranceUITask.StartUITask(CurrentIntent, (bool flag) =>
+		GamePlotEntranceUITask.StartUITask(CurrentIntent, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				Pause();
 			}
 		});
 	}
 
-	private void OnShiLunBtnClick(UIControllerBase _1 = null)
+	private void OnShiLunBtnClick(UIControllerBase p1 = null)
 	{
-		if (ArenaHelper._0024iDb(true, true) && ArenaHelper._0024lDb())
+		if (ArenaHelper._0024Neb(p1: true, p2: true) && ArenaHelper._0024Qeb())
 		{
 			ArenaRewardUITask.StartUITask(ArenaRewardTabType.ShiLun);
 		}
@@ -326,11 +326,11 @@ public sealed class ActivityIntegrationEntryUITask(string _1) : UITask(typeof(Ac
 
 	private void HandleUIAudio()
 	{
-		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_YueLuoShenHeng");
+		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_AoRanGe");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 	}
 
-	private void OnPreBattleClick(UIControllerBase _1)
+	private void OnPreBattleClick(UIControllerBase p1)
 	{
 		if (!m_cardLevelGroup.IsNullOrEmpty())
 		{
@@ -338,7 +338,7 @@ public sealed class ActivityIntegrationEntryUITask(string _1) : UITask(typeof(Ac
 		}
 	}
 
-	private void OnShopBtnClick(UIControllerBase _1)
+	private void OnShopBtnClick(UIControllerBase p1)
 	{
 		if (m_jumpConf.StoreID <= 0)
 		{

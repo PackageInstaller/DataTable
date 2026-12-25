@@ -8,32 +8,32 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompGiftStoreBase : GamePlayerCompBase, IGamePlayerCompGiftStoreBase, IGamePlayerComp, IGamePlayerGiftStoreBase, IGameEventPipeListener
 {
-	private IGiftStoreDataContainerBase _0024lmb;
+	private IGiftStoreDataContainerBase _0024IMb;
 
-	private IGamePlayerCompBasicCtxBase _0024Lmb;
+	private IGamePlayerCompBasicCtxBase _0024jMb;
 
-	private IGamePlayerCompResourceBase _0024mmb;
+	private IGamePlayerCompResourceBase _0024JMb;
 
-	private IGamePlayerCompBattlePassBase _0024Mmb;
+	private IGamePlayerCompBattlePassBase _0024kMb;
 
-	private IGamePlayerCompPrestigeBase _0024nmb;
+	private IGamePlayerCompPrestigeBase _0024KMb;
 
-	private IGamePlayerCompWorldMapBase _0024Nmb;
+	private IGamePlayerCompWorldMapBase _0024lMb;
 
-	private IGamePlayerCompHomeBase _0024omb;
+	private IGamePlayerCompHomeBase _0024LMb;
 
-	private IGamePlayerCompOperationalActivityBase _0024Omb;
+	private IGamePlayerCompOperationalActivityBase _0024mMb;
 
 	protected IGamePlayerCompEventPipeBase m_compEventPipeBase;
 
-	private IGamePlayerCompFundBase _0024pmb;
+	private IGamePlayerCompFundBase _0024MMb;
 
-	private IGamePlayerCompMissionBase _0024Pmb;
+	private IGamePlayerCompMissionBase _0024nMb;
 
 	protected IGamePlayerCompBagBase m_compBagBase;
 
-	protected GamePlayerCompGiftStoreBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompGiftStoreBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -48,40 +48,40 @@ public abstract class GamePlayerCompGiftStoreBase : GamePlayerCompBase, IGamePla
 		{
 			return false;
 		}
-		_0024lmb = _0024fQB()._0024oqd();
-		_0024Lmb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		_0024mmb = _0024fQB()._0024ypD<IGamePlayerCompResourceBase>("Resource");
-		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		_0024Mmb = _0024fQB()._0024ypD<IGamePlayerCompBattlePassBase>("BattlePass");
-		_0024Omb = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		_0024pmb = _0024fQB()._0024ypD<IGamePlayerCompFundBase>("Fund");
-		_0024nmb = _0024fQB()._0024ypD<IGamePlayerCompPrestigeBase>("Prestige");
-		_0024Nmb = _0024fQB()._0024ypD<IGamePlayerCompWorldMapBase>("WorldMap");
-		_0024omb = _0024fQB()._0024ypD<IGamePlayerCompHomeBase>("Home");
-		_0024Pmb = _0024fQB()._0024ypD<IGamePlayerCompMissionBase>("Mission");
-		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
-		m_compEventPipeBase._0024PsD(this);
+		_0024IMb = _0024NrB()._0024qrd();
+		_0024jMb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		_0024JMb = _0024NrB()._0024aQD<IGamePlayerCompResourceBase>("Resource");
+		m_compEventPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		_0024kMb = _0024NrB()._0024aQD<IGamePlayerCompBattlePassBase>("BattlePass");
+		_0024mMb = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		_0024MMb = _0024NrB()._0024aQD<IGamePlayerCompFundBase>("Fund");
+		_0024KMb = _0024NrB()._0024aQD<IGamePlayerCompPrestigeBase>("Prestige");
+		_0024lMb = _0024NrB()._0024aQD<IGamePlayerCompWorldMapBase>("WorldMap");
+		_0024LMb = _0024NrB()._0024aQD<IGamePlayerCompHomeBase>("Home");
+		_0024nMb = _0024NrB()._0024aQD<IGamePlayerCompMissionBase>("Mission");
+		m_compBagBase = _0024NrB()._0024aQD<IGamePlayerCompBagBase>("Bag");
+		m_compEventPipeBase._0024RtD(this);
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		_0024Lmb.EventOnDailyRefresh += () =>
+		_0024jMb.EventOnDailyRefresh += () =>
 		{
-			DateTime dateTime = _0024Lmb._0024NTd();
-			_0024tXB(dateTime);
-			_0024TXB(dateTime);
+			DateTime p = _0024jMb._0024PUd();
+			_0024EYB(p);
+			_0024fYB(p);
 		};
 		return true;
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
@@ -93,167 +93,167 @@ public abstract class GamePlayerCompGiftStoreBase : GamePlayerCompBase, IGamePla
 		};
 	}
 
-	public void OnEvent(GameEvent _1)
+	public void OnEvent(GameEvent p1)
 	{
-		if (GameEventIdDefine.BattlePassStart == _1.m_eventId)
+		if (GameEventIdDefine.BattlePassStart == p1.m_eventId)
 		{
-			_0024uXB(_1 as GameEventDefault);
+			_0024FYB(p1 as GameEventDefault);
 		}
-		else if (GameEventIdDefine.FundIdChanged == _1.m_eventId)
+		else if (GameEventIdDefine.FundIdChanged == p1.m_eventId)
 		{
-			_0024UXB(_1 as GameEventDefault);
+			_0024gYB(p1 as GameEventDefault);
 		}
 	}
 
-	public GiftStoreItem _0024lzD(int _1)
+	public GiftStoreItem _0024nae(int p1)
 	{
-		return _0024lmb._0024nZe(_1);
+		return _0024IMb._0024cbE(p1);
 	}
 
-	public int _0024mzD(int _1)
+	public int _0024oae(int p1)
 	{
-		ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1);
+		ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p1);
 		if (configDataGiftStoreItemInfo == null)
 		{
 			return 0;
 		}
 		int giftParams = configDataGiftStoreItemInfo.GiftParams1;
-		return _0024mmb._0024nKe(giftParams);
+		return _0024JMb._0024cme(giftParams);
 	}
 
-	private bool _0024pXB(ConfigDataGiftStoreItemInfo _1)
+	private bool _0024AYB(ConfigDataGiftStoreItemInfo p1)
 	{
 		bool result = true;
-		switch (_1.StoreItemUnlockType)
+		switch (p1.StoreItemUnlockType)
 		{
 		case StoreItemUnlockType.StoreItemUnlockType_None:
 			result = false;
 			break;
 		case StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel:
-			result = (int)_0024nmb._0024IxD((DistrictType)_1.StoreItemUnlockParam1) < _1.StoreItemUnlockParam2;
+			result = (int)_0024KMb._0024KyD((DistrictType)p1.StoreItemUnlockParam1) < p1.StoreItemUnlockParam2;
 			break;
 		case StoreItemUnlockType.StoreItemUnlockType_PlayerLevel:
-			result = _0024Lmb._0024uiD() < _1.StoreItemUnlockParam1;
+			result = _0024jMb._0024wjD() < p1.StoreItemUnlockParam1;
 			break;
 		case StoreItemUnlockType.StoreItemUnlockType_WayPointEvent:
-			result = !_0024Nmb._0024dWD(_1.StoreItemUnlockParam1);
+			result = !_0024lMb._0024fXD(p1.StoreItemUnlockParam1);
 			break;
 		case StoreItemUnlockType.StoreItemUnlockType_BuildingLevel:
 		{
-			IHomeBuilding homeBuilding = _0024omb._0024ZAe<IHomeBuilding>(_1.StoreItemUnlockParam1);
+			IHomeBuilding homeBuilding = _0024LMb._0024Bce<IHomeBuilding>(p1.StoreItemUnlockParam1);
 			if (homeBuilding != null)
 			{
-				result = homeBuilding.GetLevel() < _1.StoreItemUnlockParam2;
+				result = homeBuilding.GetLevel() < p1.StoreItemUnlockParam2;
 			}
 			break;
 		}
 		case StoreItemUnlockType.StoreItemUnlockType_NewPlayer:
 		{
-			int storeItemUnlockParam = _1.StoreItemUnlockParam1;
-			DateTime dateTime = _0024Lmb._0024DID(_0024Lmb._0024cID()).AddDays(storeItemUnlockParam);
-			result = _0024Lmb._0024NTd() >= dateTime;
+			int storeItemUnlockParam = p1.StoreItemUnlockParam1;
+			DateTime dateTime = _0024jMb._0024FJD(_0024jMb._0024eJD()).AddDays(storeItemUnlockParam);
+			result = _0024jMb._0024PUd() >= dateTime;
 			break;
 		}
 		}
 		return result;
 	}
 
-	protected bool _0024PXB(ConfigDataGiftStoreItemInfo _1)
+	protected bool _0024bYB(ConfigDataGiftStoreItemInfo p1)
 	{
 		bool result = false;
-		switch (_1.StoreItemShowType)
+		switch (p1.StoreItemShowType)
 		{
 		case StoreItemShowType.StoreItemShowType_None:
 			result = true;
 			break;
 		case StoreItemShowType.StoreItemShowType_PrestigeLevel:
-			result = (int)_0024nmb._0024IxD((DistrictType)_1.StoreItemShowParam1) >= _1.StoreItemShowParam2;
+			result = (int)_0024KMb._0024KyD((DistrictType)p1.StoreItemShowParam1) >= p1.StoreItemShowParam2;
 			break;
 		case StoreItemShowType.StoreItemShowType_PlayerLevel:
-			result = _0024Lmb._0024uiD() >= _1.StoreItemShowParam1;
+			result = _0024jMb._0024wjD() >= p1.StoreItemShowParam1;
 			break;
 		case StoreItemShowType.StoreItemShowType_WayPointEvent:
-			result = _0024Nmb._0024dWD(_1.StoreItemShowParam1);
+			result = _0024lMb._0024fXD(p1.StoreItemShowParam1);
 			break;
 		case StoreItemShowType.StoreItemShowType_BuildingLevel:
 		{
-			IHomeBuilding homeBuilding = _0024omb._0024ZAe<IHomeBuilding>(_1.StoreItemShowParam1);
+			IHomeBuilding homeBuilding = _0024LMb._0024Bce<IHomeBuilding>(p1.StoreItemShowParam1);
 			if (homeBuilding != null)
 			{
-				result = homeBuilding.GetLevel() >= _1.StoreItemShowParam2;
+				result = homeBuilding.GetLevel() >= p1.StoreItemShowParam2;
 			}
 			break;
 		}
 		case StoreItemShowType.StoreItemShowType_NewPlayer:
 		{
-			int storeItemShowParam = _1.StoreItemShowParam1;
-			DateTime dateTime = _0024Lmb._0024DID(_0024Lmb._0024cID()).AddDays(storeItemShowParam);
-			result = _0024Lmb._0024NTd() < dateTime;
+			int storeItemShowParam = p1.StoreItemShowParam1;
+			DateTime dateTime = _0024jMb._0024FJD(_0024jMb._0024eJD()).AddDays(storeItemShowParam);
+			result = _0024jMb._0024PUd() < dateTime;
 			break;
 		}
 		case StoreItemShowType.StoreItemShowType_BackFlowOfflineDays:
-			if (!_0024Omb._0024azD() && _0024Omb._0024UYD(OperationalActivityType.OperationalActivityType_BackFlow, ActivtyOpenLimitFlag.InOperation) is ILBBackFlowOperationalActivityBase iLBBackFlowOperationalActivityBase)
+			if (!_0024mMb._0024cae() && _0024mMb._0024WZD(OperationalActivityType.OperationalActivityType_BackFlow, ActivtyOpenLimitFlag.InOperation) is ILBBackFlowOperationalActivityBase iLBBackFlowOperationalActivityBase)
 			{
-				int offlineDays = iLBBackFlowOperationalActivityBase._0024fIe().OfflineDays;
-				result = _1.StoreItemShowParam1 <= offlineDays && offlineDays < _1.StoreItemShowParam2;
+				int offlineDays = iLBBackFlowOperationalActivityBase._0024uJe().OfflineDays;
+				result = p1.StoreItemShowParam1 <= offlineDays && offlineDays < p1.StoreItemShowParam2;
 			}
 			break;
 		}
 		return result;
 	}
 
-	public virtual bool _0024LzD(int _1, out int _1)
+	public virtual bool _0024Nae(int p1, out int p2)
 	{
-		ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1);
+		ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p1);
 		if (configDataGiftStoreItemInfo == null)
 		{
-			_1 = 7102;
+			p2 = 7102;
 			return false;
 		}
-		if (_0024pXB(configDataGiftStoreItemInfo))
+		if (_0024AYB(configDataGiftStoreItemInfo))
 		{
-			_1 = 7115;
+			p2 = 7115;
 			return false;
 		}
-		if (!_0024PXB(configDataGiftStoreItemInfo))
+		if (!_0024bYB(configDataGiftStoreItemInfo))
 		{
-			_1 = 5001;
+			p2 = 5001;
 			return false;
 		}
-		if (_0024Lmb._0024uiD() < configDataGiftStoreItemInfo.PlayerBuyMinLevel)
+		if (_0024jMb._0024wjD() < configDataGiftStoreItemInfo.PlayerBuyMinLevel)
 		{
-			_1 = 7103;
+			p2 = 7103;
 			return false;
 		}
-		DateTime dateTime = _0024Lmb._0024NTd();
-		if (!_0024vXB(configDataGiftStoreItemInfo.ShowStartDateTime, configDataGiftStoreItemInfo.ShowEndDateTime, dateTime))
+		DateTime dateTime = _0024jMb._0024PUd();
+		if (!_0024GYB(configDataGiftStoreItemInfo.ShowStartDateTime, configDataGiftStoreItemInfo.ShowEndDateTime, dateTime))
 		{
-			_1 = 7107;
+			p2 = 7107;
 			return false;
 		}
 		if (configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_MonthCard)
 		{
 			int giftParams = configDataGiftStoreItemInfo.GiftParams1;
-			if (_0024mmb._0024nKe(giftParams) >= configDataGiftStoreItemInfo.Count)
+			if (_0024JMb._0024cme(giftParams) >= configDataGiftStoreItemInfo.Count)
 			{
-				_1 = 7108;
+				p2 = 7108;
 				return false;
 			}
 		}
 		else
 		{
-			GiftStoreItem giftStoreItem = _0024lzD(_1);
+			GiftStoreItem giftStoreItem = _0024nae(p1);
 			if (configDataGiftStoreItemInfo.SubGroup != 0)
 			{
 				if (giftStoreItem != null && giftStoreItem.NextRefreshTime > dateTime && configDataGiftStoreItemInfo.Count != 0 && configDataGiftStoreItemInfo.Count <= giftStoreItem.BoughtNum)
 				{
-					_1 = 7106;
+					p2 = 7106;
 					return false;
 				}
-				GiftStoreItem giftStoreItem2 = _0024lmb._0024nZe(configDataGiftStoreItemInfo.SubGroup);
+				GiftStoreItem giftStoreItem2 = _0024IMb._0024cbE(configDataGiftStoreItemInfo.SubGroup);
 				if (giftStoreItem2 != null && giftStoreItem2.NextRefreshTime > dateTime && giftStoreItem2.BoughtNum > 0)
 				{
-					_1 = 7109;
+					p2 = 7109;
 					return false;
 				}
 			}
@@ -261,268 +261,268 @@ public abstract class GamePlayerCompGiftStoreBase : GamePlayerCompBase, IGamePla
 			{
 				if (giftStoreItem != null && giftStoreItem.NextRefreshTime > dateTime && configDataGiftStoreItemInfo.Count != 0 && configDataGiftStoreItemInfo.Count <= giftStoreItem.BoughtNum)
 				{
-					_1 = 7109;
+					p2 = 7109;
 					return false;
 				}
-				GiftStoreItem giftStoreItem3 = _0024lmb._0024nZe(configDataGiftStoreItemInfo.Group);
+				GiftStoreItem giftStoreItem3 = _0024IMb._0024cbE(configDataGiftStoreItemInfo.Group);
 				if (giftStoreItem3 != null && giftStoreItem3.NextRefreshTime > dateTime && giftStoreItem3.BoughtNum > 0)
 				{
-					_1 = 7110;
+					p2 = 7110;
 					return false;
 				}
 			}
 			else if (giftStoreItem != null && giftStoreItem.NextRefreshTime > dateTime && configDataGiftStoreItemInfo.Count != 0 && configDataGiftStoreItemInfo.Count <= giftStoreItem.BoughtNum)
 			{
-				_1 = 7104;
+				p2 = 7104;
 				return false;
 			}
 			if (configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_BattlePass)
 			{
-				if (!_0024QXB(configDataGiftStoreItemInfo, out _1))
+				if (!_0024cYB(configDataGiftStoreItemInfo, out p2))
 				{
 					return false;
 				}
 			}
-			else if (configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_Fund && !_0024qXB(configDataGiftStoreItemInfo, out _1))
+			else if (configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_Fund && !_0024BYB(configDataGiftStoreItemInfo, out p2))
 			{
 				return false;
 			}
 			if (configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_RechargeSign)
 			{
-				if (!_0024rXB(configDataGiftStoreItemInfo, out _1))
+				if (!_0024CYB(configDataGiftStoreItemInfo, out p2))
 				{
 					return false;
 				}
 			}
-			else if (configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_NoviceLevelMission && !_0024RXB(configDataGiftStoreItemInfo, out _1))
+			else if (configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_NoviceLevelMission && !_0024dYB(configDataGiftStoreItemInfo, out p2))
 			{
 				return false;
 			}
-			if ((configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_BackFlow || configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_BackFlowCardPool) && !_0024sXB(configDataGiftStoreItemInfo, out _1))
+			if ((configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_BackFlow || configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_BackFlowCardPool) && !_0024DYB(configDataGiftStoreItemInfo, out p2))
 			{
 				return false;
 			}
-			if (configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_LinearActivity && !_0024SXB(configDataGiftStoreItemInfo, out _1))
+			if (configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_LinearActivity && !_0024eYB(configDataGiftStoreItemInfo, out p2))
 			{
 				return false;
 			}
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024nzD(int _1, out int _1)
+	public bool _0024pae(int p1, out int p2)
 	{
-		if (!_0024LzD(_1, out _1))
+		if (!_0024Nae(p1, out p2))
 		{
 			return false;
 		}
-		ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1);
+		ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p1);
 		if (configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_MonthCard)
 		{
 			ConfigDataMonthCardInfo configDataMonthCardInfo = ConfigDataLoader.Instance.GetConfigDataMonthCardInfo(configDataGiftStoreItemInfo.GiftParams1);
 			if (configDataMonthCardInfo == null)
 			{
-				_1 = 7401;
+				p2 = 7401;
 				return false;
 			}
 			if (configDataMonthCardInfo.NeedItems.Count == 0)
 			{
-				_1 = 7123;
+				p2 = 7123;
 				return false;
 			}
 			foreach (ItemInfo needItem in configDataMonthCardInfo.NeedItems)
 			{
-				if (!m_compBagBase._0024WhD(needItem.ItemType, needItem.ItemId, needItem.Count))
+				if (!m_compBagBase._0024YiD(needItem.ItemType, needItem.ItemId, needItem.Count))
 				{
-					_1 = 5002;
+					p2 = 5002;
 					return false;
 				}
 			}
 			return true;
 		}
-		_1 = 7123;
+		p2 = 7123;
 		return false;
 	}
 
-	private bool _0024qXB(ConfigDataGiftStoreItemInfo _1, out int _1)
+	private bool _0024BYB(ConfigDataGiftStoreItemInfo p1, out int p2)
 	{
-		FundInfo fundInfo = _0024pmb._0024dUD();
+		FundInfo fundInfo = _0024MMb._0024fVD();
 		if (fundInfo.Id <= 0)
 		{
-			_1 = 7114;
+			p2 = 7114;
 			return false;
 		}
 		ConfigDataFundInfo configDataFundInfo = ConfigDataLoader.Instance.GetConfigDataFundInfo(fundInfo.Id);
-		ILBOperationalActivityBase iLBOperationalActivityBase = _0024Omb._0024VYD(configDataFundInfo.ActivityId);
+		ILBOperationalActivityBase iLBOperationalActivityBase = _0024mMb._0024XZD(configDataFundInfo.ActivityId);
 		if (iLBOperationalActivityBase == null)
 		{
-			_1 = 7114;
+			p2 = 7114;
 			return false;
 		}
-		DateTime dateTime = _0024Lmb._0024NTd();
-		if (dateTime < iLBOperationalActivityBase._0024RIe() || dateTime > iLBOperationalActivityBase._0024sIe())
+		DateTime dateTime = _0024jMb._0024PUd();
+		if (dateTime < iLBOperationalActivityBase._0024Gke() || dateTime > iLBOperationalActivityBase._0024hke())
 		{
-			_1 = 7114;
+			p2 = 7114;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	protected virtual void _0024YFe()
+	protected virtual void _0024jhe()
 	{
-		DateTime dateTime = _0024Lmb._0024NTd();
-		_0024tXB(dateTime);
-		_0024TXB(dateTime);
+		DateTime p = _0024jMb._0024PUd();
+		_0024EYB(p);
+		_0024fYB(p);
 	}
 
-	protected bool _0024QXB(ConfigDataGiftStoreItemInfo _1, out int _1)
+	protected bool _0024cYB(ConfigDataGiftStoreItemInfo p1, out int p2)
 	{
-		int num = _0024Mmb._0024NJD();
+		int num = _0024kMb._0024PKD();
 		if (num == 0)
 		{
-			_1 = 7111;
+			p2 = 7111;
 			return false;
 		}
-		DateTime dateTime = _0024Lmb._0024NTd();
+		DateTime dateTime = _0024jMb._0024PUd();
 		ConfigDataBattlePassInfo configDataBattlePassInfo = ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(num);
-		ILBOperationalActivityBase iLBOperationalActivityBase = _0024Omb._0024VYD(configDataBattlePassInfo.ActivityId);
+		ILBOperationalActivityBase iLBOperationalActivityBase = _0024mMb._0024XZD(configDataBattlePassInfo.ActivityId);
 		if (iLBOperationalActivityBase == null)
 		{
-			_1 = 7111;
+			p2 = 7111;
 			return false;
 		}
-		if (dateTime < iLBOperationalActivityBase._0024rIe() || dateTime > iLBOperationalActivityBase._0024SIe())
+		if (dateTime < iLBOperationalActivityBase._0024gke() || dateTime > iLBOperationalActivityBase._0024Hke())
 		{
-			_1 = 7111;
+			p2 = 7111;
 			return false;
 		}
-		if (_1.GiftParams1 != 0 && _0024lmb._0024nZe(_1.GiftParams1) == null)
+		if (p1.GiftParams1 != 0 && _0024IMb._0024cbE(p1.GiftParams1) == null)
 		{
-			_1 = 7112;
+			p2 = 7112;
 			return false;
 		}
-		if (_1.GiftParams2 != 0 && _0024lmb._0024nZe(_1.GiftParams2) != null)
+		if (p1.GiftParams2 != 0 && _0024IMb._0024cbE(p1.GiftParams2) != null)
 		{
-			_1 = 7113;
+			p2 = 7113;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	protected bool _0024rXB(ConfigDataGiftStoreItemInfo _1, out int _1)
+	protected bool _0024CYB(ConfigDataGiftStoreItemInfo p1, out int p2)
 	{
-		if (_1.GiftType != GiftType.GiftType_RechargeSign)
+		if (p1.GiftType != GiftType.GiftType_RechargeSign)
 		{
-			_1 = int.MinValue;
+			p2 = int.MinValue;
 			return false;
 		}
-		DateTime dateTime = _0024Lmb._0024NTd();
-		if (!(_0024Omb._0024xYD(OperationalActivityType.OperationalActivityType_RechargeSign) is LBRechargeSignOperationalActivityBase lBRechargeSignOperationalActivityBase))
+		DateTime p3 = _0024jMb._0024PUd();
+		if (!(_0024mMb._0024zZD(OperationalActivityType.OperationalActivityType_RechargeSign) is LBRechargeSignOperationalActivityBase lBRechargeSignOperationalActivityBase))
 		{
-			_1 = 6906;
+			p2 = 6906;
 			return false;
 		}
-		if (!lBRechargeSignOperationalActivityBase._0024tIe(dateTime))
+		if (!lBRechargeSignOperationalActivityBase._0024ike(p3))
 		{
-			_1 = 6907;
+			p2 = 6907;
 			return false;
 		}
-		if (lBRechargeSignOperationalActivityBase._0024Eje(_1.GiftParams1))
+		if (lBRechargeSignOperationalActivityBase._0024Tke(p1.GiftParams1))
 		{
-			_1 = 7120;
+			p2 = 7120;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	protected bool _0024RXB(ConfigDataGiftStoreItemInfo _1, out int _1)
+	protected bool _0024dYB(ConfigDataGiftStoreItemInfo p1, out int p2)
 	{
-		return _0024Pmb._0024OxD(out _1);
+		return _0024nMb._0024QyD(out p2);
 	}
 
-	protected bool _0024sXB(ConfigDataGiftStoreItemInfo _1, out int _1)
+	protected bool _0024DYB(ConfigDataGiftStoreItemInfo p1, out int p2)
 	{
-		if (_1.GiftType != GiftType.GiftType_BackFlow && _1.GiftType != GiftType.GiftType_BackFlowCardPool)
+		if (p1.GiftType != GiftType.GiftType_BackFlow && p1.GiftType != GiftType.GiftType_BackFlowCardPool)
 		{
-			_1 = int.MinValue;
+			p2 = int.MinValue;
 			return false;
 		}
-		if (_0024Omb._0024azD())
+		if (_0024mMb._0024cae())
 		{
-			_1 = 6924;
+			p2 = 6924;
 			return false;
 		}
-		DateTime dateTime = _0024Lmb._0024NTd();
-		ILBOperationalActivityBase iLBOperationalActivityBase = _0024Omb._0024xYD(OperationalActivityType.OperationalActivityType_BackFlow);
+		DateTime dateTime = _0024jMb._0024PUd();
+		ILBOperationalActivityBase iLBOperationalActivityBase = _0024mMb._0024zZD(OperationalActivityType.OperationalActivityType_BackFlow);
 		if (iLBOperationalActivityBase == null)
 		{
-			_1 = 6906;
+			p2 = 6906;
 			return false;
 		}
-		if (!iLBOperationalActivityBase._0024tIe(dateTime))
+		if (!iLBOperationalActivityBase._0024ike(dateTime))
 		{
-			_1 = 6907;
+			p2 = 6907;
 			return false;
 		}
-		if (_1.GiftType == GiftType.GiftType_BackFlow)
+		if (p1.GiftType == GiftType.GiftType_BackFlow)
 		{
-			ConfigDataBackFlowActivity configDataBackFlowActivity = OperationalActivityHelper._0024Wjb(iLBOperationalActivityBase._0024pIe(), BackFlowType.BackFlowType_Gift);
+			ConfigDataBackFlowActivity configDataBackFlowActivity = OperationalActivityHelper._0024Ckb(iLBOperationalActivityBase._0024eke(), BackFlowType.BackFlowType_Gift);
 			if (configDataBackFlowActivity == null)
 			{
-				_1 = 13203;
+				p2 = 13203;
 				return false;
 			}
-			if (configDataBackFlowActivity.OperationalActivityParms.All((ActivityParam activityParam) => activityParam.P1 != _1.ID))
+			if (configDataBackFlowActivity.OperationalActivityParms.All((ActivityParam activityParam) => activityParam.P1 != p1.ID))
 			{
-				_1 = 13204;
+				p2 = 13204;
 				return false;
 			}
 		}
-		if (_1.GiftType == GiftType.GiftType_BackFlowCardPool)
+		if (p1.GiftType == GiftType.GiftType_BackFlowCardPool)
 		{
-			ConfigDataBackFlowActivity backFlowActivityInfo = ConfigDataLoader.Instance.GetBackFlowActivityInfo(iLBOperationalActivityBase._0024pIe(), BackFlowType.BackFlowType_SelectCardGift);
+			ConfigDataBackFlowActivity backFlowActivityInfo = ConfigDataLoader.Instance.GetBackFlowActivityInfo(iLBOperationalActivityBase._0024eke(), BackFlowType.BackFlowType_SelectCardGift);
 			if (backFlowActivityInfo == null)
 			{
-				_1 = -111;
+				p2 = -111;
 				return false;
 			}
-			if (!backFlowActivityInfo.OperationalActivityParms.Exists((ActivityParam activityParam) => activityParam.P1 == _1.ID))
+			if (!backFlowActivityInfo.OperationalActivityParms.Exists((ActivityParam activityParam) => activityParam.P1 == p1.ID))
 			{
-				_1 = -111;
+				p2 = -111;
 				return false;
 			}
-			ConfigDataBackFlowCardPoolGiftItemInfo configDataBackFlowCardPoolGiftItemInfo = ConfigDataLoader.Instance.GetConfigDataBackFlowCardPoolGiftItemInfo(_1.GiftParams1);
-			DateTime dateTime2 = UnnaturalTimeCalculator._0024vMb(iLBOperationalActivityBase._0024RIe()).AddDays(configDataBackFlowCardPoolGiftItemInfo.LimitDays);
+			ConfigDataBackFlowCardPoolGiftItemInfo configDataBackFlowCardPoolGiftItemInfo = ConfigDataLoader.Instance.GetConfigDataBackFlowCardPoolGiftItemInfo(p1.GiftParams1);
+			DateTime dateTime2 = UnnaturalTimeCalculator._0024bNb(iLBOperationalActivityBase._0024Gke()).AddDays(configDataBackFlowCardPoolGiftItemInfo.LimitDays);
 			if (dateTime >= dateTime2)
 			{
-				_1 = 7107;
+				p2 = 7107;
 				return false;
 			}
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	protected bool _0024SXB(ConfigDataGiftStoreItemInfo _1, out int _1)
+	protected bool _0024eYB(ConfigDataGiftStoreItemInfo p1, out int p2)
 	{
-		if (_1.GiftType != GiftType.GiftType_LinearActivity)
+		if (p1.GiftType != GiftType.GiftType_LinearActivity)
 		{
-			_1 = int.MinValue;
+			p2 = int.MinValue;
 			return false;
 		}
-		DateTime dateTime = _0024Lmb._0024NTd();
-		IEnumerable<ILBOperationalActivityBase> enumerable = _0024Omb._0024TYD(OperationalActivityType.OperationalActivityType_LinearGift);
+		DateTime p3 = _0024jMb._0024PUd();
+		IEnumerable<ILBOperationalActivityBase> enumerable = _0024mMb._0024VZD(OperationalActivityType.OperationalActivityType_LinearGift);
 		ILBLinearGiftOperationalActivityBase iLBLinearGiftOperationalActivityBase = null;
 		LinearGiftItem linearGiftItem = null;
 		foreach (ILBOperationalActivityBase item in enumerable)
 		{
 			if (item is LBLinearGiftOperationalActivityBase lBLinearGiftOperationalActivityBase)
 			{
-				LinearGiftItem linearGiftItem2 = lBLinearGiftOperationalActivityBase._0024dje().Find((LinearGiftItem linearGiftItem3) => linearGiftItem3.GiftId == _1.ID);
+				LinearGiftItem linearGiftItem2 = lBLinearGiftOperationalActivityBase._0024ske().Find((LinearGiftItem linearGiftItem3) => linearGiftItem3.GiftId == p1.ID);
 				if (linearGiftItem2 != null)
 				{
 					iLBLinearGiftOperationalActivityBase = lBLinearGiftOperationalActivityBase;
@@ -533,113 +533,113 @@ public abstract class GamePlayerCompGiftStoreBase : GamePlayerCompBase, IGamePla
 		}
 		if (iLBLinearGiftOperationalActivityBase == null)
 		{
-			_1 = 6906;
+			p2 = 6906;
 			return false;
 		}
-		if (!iLBLinearGiftOperationalActivityBase._0024tIe(dateTime))
+		if (!iLBLinearGiftOperationalActivityBase._0024ike(p3))
 		{
-			_1 = 6907;
+			p2 = 6907;
 			return false;
 		}
 		if (!linearGiftItem.IsUnlocked)
 		{
-			_1 = 7112;
+			p2 = 7112;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private void _0024tXB(DateTime _1)
+	private void _0024EYB(DateTime p1)
 	{
 		HashSet<int> hashSet = new HashSet<int>();
-		foreach (GiftStoreItem item in _0024lmb._0024mZe())
+		foreach (GiftStoreItem item in _0024IMb._0024bbE())
 		{
 			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(item.Id);
 			if (configDataGiftStoreItemInfo == null)
 			{
 				hashSet.Add(item.Id);
 			}
-			else if (configDataGiftStoreItemInfo.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_DiscontinuousFixedTime && item.NextRefreshTime <= _1)
+			else if (configDataGiftStoreItemInfo.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_DiscontinuousFixedTime && item.NextRefreshTime <= p1)
 			{
 				hashSet.Add(item.Id);
 			}
 		}
 		if (hashSet.Count > 0)
 		{
-			_0024lmb._0024oZe(hashSet);
+			_0024IMb._0024dbE(hashSet);
 		}
 	}
 
-	private void _0024TXB(DateTime _1)
+	private void _0024fYB(DateTime p1)
 	{
-		foreach (GiftStoreItem item in _0024lmb._0024mZe())
+		foreach (GiftStoreItem item in _0024IMb._0024bbE())
 		{
 			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(item.Id);
-			if (configDataGiftStoreItemInfo != null && !(item.NextRefreshTime > _1))
+			if (configDataGiftStoreItemInfo != null && !(item.NextRefreshTime > p1))
 			{
-				DateTime dateTime = StoreItemRefreshHelper._0024pdb(configDataGiftStoreItemInfo.StoreItemRefreshType, configDataGiftStoreItemInfo.StoreItemRefreshParam, _1, item.NextRefreshTime.Ticks);
-				_0024lmb._0024NZe(item.Id, dateTime);
+				DateTime p2 = StoreItemRefreshHelper._0024UDb(configDataGiftStoreItemInfo.StoreItemRefreshType, configDataGiftStoreItemInfo.StoreItemRefreshParam, p1, item.NextRefreshTime.Ticks);
+				_0024IMb._0024CbE(item.Id, p2);
 			}
 		}
 	}
 
-	private void _0024uXB(GameEventDefault _1)
+	private void _0024FYB(GameEventDefault p1)
 	{
-		int p = _1.m_p1;
-		IEnumerable<GiftStoreItem> enumerable = _0024lmb._0024mZe();
+		int p2 = p1.m_p1;
+		IEnumerable<GiftStoreItem> enumerable = _0024IMb._0024bbE();
 		List<int> list = new List<int>();
 		foreach (GiftStoreItem item in enumerable)
 		{
 			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(item.Id);
 			if (configDataGiftStoreItemInfo == null)
 			{
-				_0024gQB("GamePlayerCompGiftStore::OnNewBattlePassSeasonStart invalid conf, itemId:{0}", item.Id);
+				_0024OrB("GamePlayerCompGiftStore::OnNewBattlePassSeasonStart invalid conf, itemId:{0}", item.Id);
 				list.Add(item.Id);
 			}
 			else if (configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_BattlePass)
 			{
-				_0024gQB("GamePlayerCompGiftStore::OnNewBattlePassSeasonStart is old season item, itemId:{0},userId:{1},currSeasonId:{2}", configDataGiftStoreItemInfo.ID, _0024Lmb._0024ojD(), p);
+				_0024OrB("GamePlayerCompGiftStore::OnNewBattlePassSeasonStart is old season item, itemId:{0},userId:{1},currSeasonId:{2}", configDataGiftStoreItemInfo.ID, _0024jMb._0024qkD(), p2);
 				list.Add(item.Id);
 			}
 		}
-		_0024lmb._0024oZe(list);
+		_0024IMb._0024dbE(list);
 	}
 
-	private void _0024UXB(GameEventDefault _1)
+	private void _0024gYB(GameEventDefault p1)
 	{
-		int p = _1.m_p1;
-		IEnumerable<GiftStoreItem> enumerable = _0024lmb._0024mZe();
+		int p2 = p1.m_p1;
+		IEnumerable<GiftStoreItem> enumerable = _0024IMb._0024bbE();
 		List<int> list = new List<int>();
 		foreach (GiftStoreItem item in enumerable)
 		{
 			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(item.Id);
 			if (configDataGiftStoreItemInfo == null)
 			{
-				_0024gQB("GamePlayerCompGiftStore::OnFundSeasonStart invalid conf, itemId:{0}", item.Id);
+				_0024OrB("GamePlayerCompGiftStore::OnFundSeasonStart invalid conf, itemId:{0}", item.Id);
 				list.Add(item.Id);
 			}
 			else if (configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_Fund)
 			{
-				_0024gQB("GamePlayerCompGiftStore::OnFundSeasonStart is old season item, itemId:{0},userId:{1},currSeasonId:{2}", configDataGiftStoreItemInfo.ID, _0024Lmb._0024ojD(), p);
+				_0024OrB("GamePlayerCompGiftStore::OnFundSeasonStart is old season item, itemId:{0},userId:{1},currSeasonId:{2}", configDataGiftStoreItemInfo.ID, _0024jMb._0024qkD(), p2);
 				list.Add(item.Id);
 			}
 		}
-		_0024lmb._0024oZe(list);
+		_0024IMb._0024dbE(list);
 	}
 
-	protected bool _0024vXB(DateTime _1, DateTime _1, DateTime _1)
+	protected bool _0024GYB(DateTime p1, DateTime p2, DateTime p3)
 	{
-		if (_1 < _1 || _1 >= _1)
+		if (p3 < p1 || p3 >= p2)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024MzD(int _1)
+	public void _0024Oae(int p1)
 	{
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1);
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(p1);
 		if (configDataOperationalActivityInfo == null)
 		{
 			return;
@@ -653,7 +653,7 @@ public abstract class GamePlayerCompGiftStoreBase : GamePlayerCompBase, IGamePla
 			foreach (KeyValuePair<int, ConfigDataBackFlowActivity> item in ConfigDataLoader.Instance.GetAllConfigDataBackFlowActivity())
 			{
 				ConfigDataBackFlowActivity value = item.Value;
-				if (value.BackFlowID != _1 || (value.ActivityType != BackFlowType.BackFlowType_Gift && value.ActivityType != BackFlowType.BackFlowType_SelectCardGift))
+				if (value.BackFlowID != p1 || (value.ActivityType != BackFlowType.BackFlowType_Gift && value.ActivityType != BackFlowType.BackFlowType_SelectCardGift))
 				{
 					continue;
 				}
@@ -673,11 +673,11 @@ public abstract class GamePlayerCompGiftStoreBase : GamePlayerCompBase, IGamePla
 			}
 			break;
 		}
-		_0024lmb._0024oZe(list);
+		_0024IMb._0024dbE(list);
 	}
 
-	protected void _0024VXB(int _1)
+	protected void _0024hYB(int p1)
 	{
-		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.BuyItemFromGiftStore, _1));
+		m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.BuyItemFromGiftStore, p1));
 	}
 }

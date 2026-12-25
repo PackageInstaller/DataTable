@@ -12,11 +12,11 @@ public class TitleWayPointView : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_btnReward.gameObject.SetActiveSafely(_1: false);
+		m_btnReward.gameObject.SetActiveSafely(p2: false);
 	}
 
-	public void SetRewardButtonClickListener(Action<UIControllerBase> _1)
+	public void SetRewardButtonClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btnReward", _1);
+		SetButtonClickListener("m_btnReward", p1);
 	}
 }

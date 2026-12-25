@@ -19,42 +19,42 @@ public abstract class PointEventBase : IPointEvent
 	protected ConfigDataWayPointEventInfo m_config;
 
 	[CompilerGenerated]
-	private Action<IPointEvent> _0024OTb;
+	private Action<IPointEvent> _0024lub;
 
 	[CompilerGenerated]
-	private Action<IPointEvent> _0024pTb;
+	private Action<IPointEvent> _0024Lub;
 
 	[CompilerGenerated]
-	private Action<IPointEvent> _0024PTb;
+	private Action<IPointEvent> _0024mub;
 
 	[CompilerGenerated]
-	private Action<IPointEvent> _0024qTb;
+	private Action<IPointEvent> _0024Mub;
 
 	public event Action<IPointEvent> m_lowCompleteCallBack
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action<IPointEvent> action = _0024OTb;
+			Action<IPointEvent> action = _0024lub;
 			Action<IPointEvent> action2;
 			do
 			{
 				action2 = action;
 				Action<IPointEvent> value2 = (Action<IPointEvent>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024OTb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024lub, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<IPointEvent> action = _0024OTb;
+			Action<IPointEvent> action = _0024lub;
 			Action<IPointEvent> action2;
 			do
 			{
 				action2 = action;
 				Action<IPointEvent> value2 = (Action<IPointEvent>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024OTb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024lub, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -65,26 +65,26 @@ public abstract class PointEventBase : IPointEvent
 		[CompilerGenerated]
 		add
 		{
-			Action<IPointEvent> action = _0024pTb;
+			Action<IPointEvent> action = _0024Lub;
 			Action<IPointEvent> action2;
 			do
 			{
 				action2 = action;
 				Action<IPointEvent> value2 = (Action<IPointEvent>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024pTb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Lub, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<IPointEvent> action = _0024pTb;
+			Action<IPointEvent> action = _0024Lub;
 			Action<IPointEvent> action2;
 			do
 			{
 				action2 = action;
 				Action<IPointEvent> value2 = (Action<IPointEvent>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024pTb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Lub, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -95,26 +95,26 @@ public abstract class PointEventBase : IPointEvent
 		[CompilerGenerated]
 		add
 		{
-			Action<IPointEvent> action = _0024PTb;
+			Action<IPointEvent> action = _0024mub;
 			Action<IPointEvent> action2;
 			do
 			{
 				action2 = action;
 				Action<IPointEvent> value2 = (Action<IPointEvent>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024PTb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024mub, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<IPointEvent> action = _0024PTb;
+			Action<IPointEvent> action = _0024mub;
 			Action<IPointEvent> action2;
 			do
 			{
 				action2 = action;
 				Action<IPointEvent> value2 = (Action<IPointEvent>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024PTb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024mub, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -125,49 +125,49 @@ public abstract class PointEventBase : IPointEvent
 		[CompilerGenerated]
 		add
 		{
-			Action<IPointEvent> action = _0024qTb;
+			Action<IPointEvent> action = _0024Mub;
 			Action<IPointEvent> action2;
 			do
 			{
 				action2 = action;
 				Action<IPointEvent> value2 = (Action<IPointEvent>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024qTb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Mub, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<IPointEvent> action = _0024qTb;
+			Action<IPointEvent> action = _0024Mub;
 			Action<IPointEvent> action2;
 			do
 			{
 				action2 = action;
 				Action<IPointEvent> value2 = (Action<IPointEvent>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024qTb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Mub, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	protected PointEventBase(int _1, IEventDataContainer _1, IEventOwner _1)
+	protected PointEventBase(int p1, IEventDataContainer p2, IEventOwner p3)
 	{
-		m_owner = _1;
-		m_dc = _1;
-		m_config = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1);
+		m_owner = p3;
+		m_dc = p2;
+		m_config = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p1);
 	}
 
-	public virtual bool _0024jME(out int _1, int _1 = 0)
+	public virtual bool _0024AoE(out int p1, int p2 = 0)
 	{
-		if (!m_owner._0024IME()._0024hqe(m_config.UnlockCondition, out _1))
+		if (!m_owner._0024aoE()._0024wre(m_config.UnlockCondition, out p1))
 		{
 			return false;
 		}
-		if (TimesLimitEventDecorate._0024rwc(m_config.ID))
+		if (TimesLimitEventDecorate._0024mxc(m_config.ID))
 		{
 			return true;
 		}
-		if (OptionEventDecorate._0024nwc(m_config.ID))
+		if (OptionEventDecorate._0024ixc(m_config.ID))
 		{
 			return true;
 		}
@@ -175,46 +175,46 @@ public abstract class PointEventBase : IPointEvent
 		{
 			return true;
 		}
-		if (m_dc._0024NKE(m_config.ID, _1))
+		if (m_dc._0024fmE(m_config.ID, p2))
 		{
-			_1 = 3114;
+			p1 = 3114;
 			return false;
 		}
 		return true;
 	}
 
-	public abstract bool _0024JME();
+	public abstract bool _0024boE();
 
-	public abstract bool _0024kME(byte _1 = 0);
+	public abstract bool _0024BoE(byte p1 = 0);
 
-	public int _0024KME()
+	public int _0024coE()
 	{
 		return m_config.GetWayPointId();
 	}
 
-	public virtual void _0024lME(int _1)
+	public virtual void _0024CoE(int p1)
 	{
-		m_dc._0024QKE(m_config.ID);
-		if (_1 != 0)
+		m_dc._0024imE(m_config.ID);
+		if (p1 != 0)
 		{
-			m_dc._0024rKE(m_config.ID, _1);
+			m_dc._0024ImE(m_config.ID, p1);
 		}
-		_0024kwc();
+		_0024fxc();
 	}
 
-	public void _0024MME()
+	public void _0024eoE()
 	{
-		if (!m_isOpen && _0024jME(out var _))
+		if (!m_isOpen && _0024AoE(out var _))
 		{
 			m_isOpen = true;
-			if (_0024qTb != null)
+			if (_0024Mub != null)
 			{
-				_0024qTb(this);
+				_0024Mub(this);
 			}
 		}
 	}
 
-	public virtual T _0024oME<T>() where T : class, IPointEvent
+	public virtual T _0024FoE<T>() where T : class, IPointEvent
 	{
 		if (this is T)
 		{
@@ -223,61 +223,61 @@ public abstract class PointEventBase : IPointEvent
 		return null;
 	}
 
-	public void _0024OME(Action<IPointEvent> _1, EventCompleteCalBackPriority _1)
+	public void _0024goE(Action<IPointEvent> p1, EventCompleteCalBackPriority p2)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case EventCompleteCalBackPriority.High:
-			m_highCompleteCallBack += _1;
+			m_highCompleteCallBack += p1;
 			break;
 		case EventCompleteCalBackPriority.Middle:
-			m_middleCompleteCallBack += _1;
+			m_middleCompleteCallBack += p1;
 			break;
 		case EventCompleteCalBackPriority.Low:
-			m_lowCompleteCallBack += _1;
+			m_lowCompleteCallBack += p1;
 			break;
 		}
 	}
 
-	public void _0024pME(Action<IPointEvent> _1, EventCompleteCalBackPriority _1)
+	public void _0024GoE(Action<IPointEvent> p1, EventCompleteCalBackPriority p2)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case EventCompleteCalBackPriority.High:
-			m_highCompleteCallBack -= _1;
+			m_highCompleteCallBack -= p1;
 			break;
 		case EventCompleteCalBackPriority.Middle:
-			m_middleCompleteCallBack -= _1;
+			m_middleCompleteCallBack -= p1;
 			break;
 		case EventCompleteCalBackPriority.Low:
-			m_lowCompleteCallBack -= _1;
+			m_lowCompleteCallBack -= p1;
 			break;
 		}
 	}
 
-	public void _0024PME(Action<IPointEvent> _1)
+	public void _0024hoE(Action<IPointEvent> p1)
 	{
-		m_eventOpen += _1;
+		m_eventOpen += p1;
 	}
 
-	public void _0024qME(Action<IPointEvent> _1)
+	public void _0024HoE(Action<IPointEvent> p1)
 	{
-		m_eventOpen -= _1;
+		m_eventOpen -= p1;
 	}
 
-	public IEventDataContainer _0024nME()
+	public IEventDataContainer _0024EoE()
 	{
 		return m_dc;
 	}
 
-	public IEventOwner _0024NME()
+	public IEventOwner _0024foE()
 	{
 		return m_owner;
 	}
 
-	public WorldWayPointEventInfo _0024LME()
+	public WorldWayPointEventInfo _0024doE()
 	{
-		m_info = m_dc._0024BbE(m_config.ID);
+		m_info = m_dc._0024QcE(m_config.ID);
 		if (m_info == null)
 		{
 			m_info = new WorldWayPointEventInfo(m_config.ID);
@@ -285,28 +285,28 @@ public abstract class PointEventBase : IPointEvent
 		return m_info;
 	}
 
-	public ConfigDataWayPointEventInfo _0024mME()
+	public ConfigDataWayPointEventInfo _0024DoE()
 	{
 		return m_config;
 	}
 
-	protected void _0024kwc()
+	protected void _0024fxc()
 	{
-		if (_0024PTb != null)
+		if (_0024mub != null)
 		{
-			_0024PTb(this);
+			_0024mub(this);
 		}
-		if (_0024pTb != null)
+		if (_0024Lub != null)
 		{
-			_0024pTb(this);
+			_0024Lub(this);
 		}
-		if (_0024OTb != null)
+		if (_0024lub != null)
 		{
-			_0024OTb(this);
+			_0024lub(this);
 		}
 	}
 
-	protected ConfigDataWayPointEventGroupInfo _0024Kwc()
+	protected ConfigDataWayPointEventGroupInfo _0024Fxc()
 	{
 		foreach (KeyValuePair<int, ConfigDataWayPointEventGroupInfo> item in ConfigDataLoader.Instance.GetAllConfigDataWayPointEventGroupInfo())
 		{

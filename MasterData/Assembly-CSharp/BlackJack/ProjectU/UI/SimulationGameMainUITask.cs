@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SimulationGameMainUITask(string _1) : UITask(typeof(SimulationGameMainUITask).Name)
+public sealed class SimulationGameMainUITask(string p1) : UITask(typeof(SimulationGameMainUITask).Name)
 {
 	private SimulationGameMainUIController m_mainCtrl;
 
@@ -48,10 +48,10 @@ public sealed class SimulationGameMainUITask(string _1) : UITask(typeof(Simulati
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SimulationGameMainUITask StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static SimulationGameMainUITask StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "SimulationGameMainUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) is SimulationGameMainUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, "SimulationGameMainUITask");
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2) is SimulationGameMainUITask result))
 		{
 			Debug.LogError("start SimulationGameMainUITask error! ");
 			return null;
@@ -59,9 +59,9 @@ public sealed class SimulationGameMainUITask(string _1) : UITask(typeof(Simulati
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -76,9 +76,9 @@ public sealed class SimulationGameMainUITask(string _1) : UITask(typeof(Simulati
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -88,13 +88,13 @@ public sealed class SimulationGameMainUITask(string _1) : UITask(typeof(Simulati
 
 	protected override void UpdateDataCache()
 	{
-		m_entryId = SimulationGameUtility.GetSimulationGameEntryId(_1: true);
-		m_gameInfo = GameStaticVar.gamePlayer._0024Eee(m_entryId);
-		new SimulationGameGetExpectedIncomeNetTask(m_entryId).Send((SimulationGameGetExpectedIncomeNetTask simulationGameGetExpectedIncomeNetTask) =>
+		m_entryId = SimulationGameUtility.GetSimulationGameEntryId(p1: true);
+		m_gameInfo = GameStaticVar.gamePlayer._0024nfe(m_entryId);
+		new SimulationGameGetExpectedIncomeNetTask(m_entryId).Send((SimulationGameGetExpectedIncomeNetTask p1) =>
 		{
-			if (simulationGameGetExpectedIncomeNetTask.Result == 0)
+			if (p1.Result == 0)
 			{
-				m_expectIncome = simulationGameGetExpectedIncomeNetTask.ExpectedIncome;
+				m_expectIncome = p1.ExpectedIncome;
 			}
 			else
 			{
@@ -133,7 +133,7 @@ public sealed class SimulationGameMainUITask(string _1) : UITask(typeof(Simulati
 		m_mainCtrl = m_uiCtrlArray[0] as SimulationGameMainUIController;
 		if (m_mainCtrl != null)
 		{
-			m_mainCtrl.SetButtonClickListener("m_closeButton", OnBackCb);
+			m_mainCtrl.m_stageCtrl.SetButtonClickListener("m_closeButton", OnBackCb);
 			m_mainCtrl.SetButtonClickListener("m_explainButton", OnExplainCb);
 			m_mainCtrl.SetButtonClickListener("m_performanceTuneButton", OnPerformanceTuneCb);
 			m_mainCtrl.SetButtonClickListener("m_buildingButton", OnBuildingCb);
@@ -161,11 +161,11 @@ public sealed class SimulationGameMainUITask(string _1) : UITask(typeof(Simulati
 		if (flag)
 		{
 			SimulationGameUtility.LoadPlayedTunes();
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: true));
-			PlayUIProcess(m_mainCtrl.CreatePerformanceState(_1: false));
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: true));
+			PlayUIProcess(m_mainCtrl.CreatePerformanceState(p1: false));
 		}
 		SimulationGameUtility.RefreshAllRedPoint();
-		m_gameInfo = GameStaticVar.gamePlayer._0024Eee(m_entryId);
+		m_gameInfo = GameStaticVar.gamePlayer._0024nfe(m_entryId);
 		m_mainCtrl.UpdateView(m_gameInfo, flag, m_expectIncome);
 	}
 
@@ -177,55 +177,55 @@ public sealed class SimulationGameMainUITask(string _1) : UITask(typeof(Simulati
 		}
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnExplainCb(UIControllerBase _1)
+	private void OnExplainCb(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SimulationGame);
 	}
 
-	private void OnPerformanceTuneCb(UIControllerBase _1)
+	private void OnPerformanceTuneCb(UIControllerBase p1)
 	{
-		if (SimulationGameUtility.CanEnterSimulationGame(_1: true))
+		if (SimulationGameUtility.CanEnterSimulationGame(p1: true))
 		{
 			SimulationGamePerformanceTuneUITask.StartUITask(m_currIntent);
 		}
 	}
 
-	private void OnBuildingCb(UIControllerBase _1)
+	private void OnBuildingCb(UIControllerBase p1)
 	{
-		if (SimulationGameUtility.CanEnterSimulationGame(_1: true))
+		if (SimulationGameUtility.CanEnterSimulationGame(p1: true))
 		{
 			SimulationGameBuildingUpgradeUITask.StartUITask(m_currIntent);
 		}
 	}
 
-	private void OnActorCb(UIControllerBase _1)
+	private void OnActorCb(UIControllerBase p1)
 	{
-		if (SimulationGameUtility.CanEnterSimulationGame(_1: true))
+		if (SimulationGameUtility.CanEnterSimulationGame(p1: true))
 		{
 			SimulationGameActorListUITask.StartUITask(m_currIntent);
 		}
 	}
 
-	private void OnCommentCb(UIControllerBase _1)
+	private void OnCommentCb(UIControllerBase p1)
 	{
-		if (SimulationGameUtility.CanEnterSimulationGame(_1: true))
+		if (SimulationGameUtility.CanEnterSimulationGame(p1: true))
 		{
 			SimulationGameCommentUITask.StartUITask(m_currIntent);
 		}
 	}
 
-	private void OnTaskCb(UIControllerBase _1)
+	private void OnTaskCb(UIControllerBase p1)
 	{
-		if (SimulationGameUtility.CanEnterSimulationGame(_1: true))
+		if (SimulationGameUtility.CanEnterSimulationGame(p1: true))
 		{
 			SimulationGameInfo simulationGameInfo = SimulationGameUtility.GetSimulationGameInfo();
 			CommonActivityAchievementUITask.StartUITask(m_currIntent, simulationGameInfo.Conf.TaskIds, null, () =>
@@ -235,13 +235,13 @@ public sealed class SimulationGameMainUITask(string _1) : UITask(typeof(Simulati
 		}
 	}
 
-	private void OnIncomeDetailCb(UIControllerBase _1)
+	private void OnIncomeDetailCb(UIControllerBase p1)
 	{
 	}
 
-	private void OnOpenMarketCb(UIControllerBase _1)
+	private void OnOpenMarketCb(UIControllerBase p1)
 	{
-		if (SimulationGameUtility.CanEnterSimulationGame(_1: true) && SimulationGameUtility.CanOperateSimulationGame(_1: true, m_entryId) && m_gameInfo != null && !m_gameInfo._0024zlb())
+		if (SimulationGameUtility.CanEnterSimulationGame(p1: true) && SimulationGameUtility.CanOperateSimulationGame(p1: true, m_entryId) && m_gameInfo != null && !m_gameInfo._0024fmb())
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataSimulationGameFameInfo(m_gameInfo.CurFameInfo) == null)
 			{
@@ -258,7 +258,7 @@ public sealed class SimulationGameMainUITask(string _1) : UITask(typeof(Simulati
 	{
 		if (m_lastOperateInfo != null)
 		{
-			SimulationGameReportUITask.StartUITask(m_currIntent, m_entryId, m_oldFameIdBeforeOperate, m_lastOperateInfo, delegate
+			SimulationGameReportUITask.StartUITask(m_currIntent, m_entryId, m_oldFameIdBeforeOperate, m_lastOperateInfo, (bool p1) =>
 			{
 				Pause();
 			});
@@ -275,23 +275,23 @@ public sealed class SimulationGameMainUITask(string _1) : UITask(typeof(Simulati
 		new SimulationGameOperateNetTask(m_entryId).Send(OnOperateNetTaskEnd);
 	}
 
-	private void OnOperateNetTaskEnd(NetWorkTaskBase _1)
+	private void OnOperateNetTaskEnd(NetWorkTaskBase p1)
 	{
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Debug.LogError($"[SimulationGameMainUITask] OnOperateNetTaskEnd: result = {_1.Result}");
-			CommonUtility.ShowErrorCodeStringInfo(_1.Result);
+			Debug.LogError($"[SimulationGameMainUITask] OnOperateNetTaskEnd: result = {p1.Result}");
+			CommonUtility.ShowErrorCodeStringInfo(p1.Result);
 			StartUpdatePipeLine();
 			return;
 		}
-		if (_1 is SimulationGameOperateNetTask simulationGameOperateNetTask)
+		if (p1 is SimulationGameOperateNetTask simulationGameOperateNetTask)
 		{
 			m_lastOperateInfo = simulationGameOperateNetTask.OperateInfo;
 		}
 		if (ConfigDataLoader.Instance.GetConfigDataSimulationGameFameInfo(m_gameInfo.CurFameInfo) != null)
 		{
 			AudioPlayUtility.PlayBackGroundMusic("BGM_XiYouPYX_BGM_Slow");
-			PlayUIProcess(m_mainCtrl.CreatePerformanceState(_1: true), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreatePerformanceState(p1: true), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				m_mainCtrl.StartPerformance(m_lastOperateInfo, m_expectIncome);
 			});

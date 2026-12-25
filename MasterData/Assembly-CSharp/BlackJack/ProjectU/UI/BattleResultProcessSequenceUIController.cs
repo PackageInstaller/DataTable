@@ -12,7 +12,7 @@ public class BattleResultProcessSequenceUIController : BattleResultProcessUICont
 		m_sequence.actionOnEnd = OnSequenceEnd;
 	}
 
-	protected virtual void OnSequenceEnd(IBattleResultProcess _1)
+	protected virtual void OnSequenceEnd(IBattleResultProcess p1)
 	{
 		End();
 	}
@@ -32,8 +32,8 @@ public class BattleResultProcessSequenceUIController : BattleResultProcessUICont
 		m_sequence.SkipProcess();
 	}
 
-	public void AddProcess(IBattleResultProcess _1)
+	public void AddProcess(IBattleResultProcess p1)
 	{
-		m_sequence.AddProcess(_1);
+		m_sequence.AddProcess(p1);
 	}
 }

@@ -96,57 +96,57 @@ public class DestinyUIHeroFettersPropPanel : UIControllerBase
 		m_uiState.SetToUIStateExtra("Show");
 	}
 
-	public void ShowCfg(ConfigDataCharacterFettersGroupInfo _1)
+	public void ShowCfg(ConfigDataCharacterFettersGroupInfo p1)
 	{
-		m_Cfg = _1;
+		m_Cfg = p1;
 		m_heroItems.ClearItem();
 		int num = 0;
 		for (int i = 0; i < m_Cfg.Characters.Count; i++)
 		{
 			DestinyUIHeroFettersItem destinyUIHeroFettersItem = m_heroItems.CreateItem();
-			IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(m_Cfg.Characters.get_Item(i));
+			IStaticActor staticActor = PlayerContext.GamePlayer._0024snD(m_Cfg.Characters.get_Item(i));
 			destinyUIHeroFettersItem.Show(m_Cfg.Characters.get_Item(i), staticActor);
 			if (staticActor != null)
 			{
-				num += staticActor._0024BFC();
+				num += staticActor._0024xgC();
 			}
 		}
 		m_iTotalStarCount = num;
-		m_TitleText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		m_DescText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
+		m_TitleText.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		m_DescText.text = ConfigDataUtils._0024Shb(p1.DescStrKey);
 		m_StarText.text = num.ToString();
-		CharacterFetterInfo characterFetterInfo = PlayerContext.GamePlayer._0024KMD(_1.ID);
+		CharacterFetterInfo characterFetterInfo = PlayerContext.GamePlayer._0024MND(p1.ID);
 		int num2 = 0;
 		int num3 = 0;
 		int num4 = 0;
 		int num5 = 0;
 		if (characterFetterInfo.StarIndex >= 0)
 		{
-			num2 = _1.ConditionInfo.get_Item(characterFetterInfo.StarIndex).PropertyGroupId;
+			num2 = p1.ConditionInfo.get_Item(characterFetterInfo.StarIndex).PropertyGroupId;
 			num4 = characterFetterInfo.StarIndex;
-			if (characterFetterInfo.StarIndex + 1 < _1.ConditionInfo.Count)
+			if (characterFetterInfo.StarIndex + 1 < p1.ConditionInfo.Count)
 			{
 				num5 = characterFetterInfo.StarIndex + 1;
-				num3 = _1.ConditionInfo.get_Item(characterFetterInfo.StarIndex + 1).PropertyGroupId;
+				num3 = p1.ConditionInfo.get_Item(characterFetterInfo.StarIndex + 1).PropertyGroupId;
 			}
 		}
-		else if (_1.ConditionInfo.Count > 0)
+		else if (p1.ConditionInfo.Count > 0)
 		{
-			num3 = _1.ConditionInfo.get_Item(0).PropertyGroupId;
+			num3 = p1.ConditionInfo.get_Item(0).PropertyGroupId;
 			num5 = 0;
 		}
 		m_iActiveLevel = characterFetterInfo.StarIndex + 1;
 		if (num2 > 0)
 		{
-			m_propCur.SetActiveSafely(_1: true);
-			m_propDesCur.SetActiveSafely(_1: true);
+			m_propCur.SetActiveSafely(p2: true);
+			m_propDesCur.SetActiveSafely(p2: true);
 			ConfigDataCommonPropertyGroupInfo configDataCommonPropertyGroupInfo = ConfigDataLoader.Instance.GetConfigDataCommonPropertyGroupInfo(num2);
 			if (configDataCommonPropertyGroupInfo != null)
 			{
 				if (configDataCommonPropertyGroupInfo.Properties.Count > 0)
 				{
 					ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)configDataCommonPropertyGroupInfo.Properties.get_Item(0).Id);
-					m_txtProp1.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey) + " + " + CharacterUtil.GetPropertyValueById((int)configDataCommonPropertyGroupInfo.Properties.get_Item(0).Id, configDataCommonPropertyGroupInfo.Properties.get_Item(0).Value);
+					m_txtProp1.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey) + " + " + CharacterUtil.GetPropertyValueById((int)configDataCommonPropertyGroupInfo.Properties.get_Item(0).Id, configDataCommonPropertyGroupInfo.Properties.get_Item(0).Value);
 				}
 				else
 				{
@@ -155,34 +155,34 @@ public class DestinyUIHeroFettersPropPanel : UIControllerBase
 				if (configDataCommonPropertyGroupInfo.Properties.Count > 1)
 				{
 					ConfigDataPropertiesInfo configDataPropertiesInfo2 = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)configDataCommonPropertyGroupInfo.Properties.get_Item(1).Id);
-					m_txtProp2.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo2.NameStrKey) + " + " + CharacterUtil.GetPropertyValueById((int)configDataCommonPropertyGroupInfo.Properties.get_Item(1).Id, configDataCommonPropertyGroupInfo.Properties.get_Item(1).Value);
+					m_txtProp2.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo2.NameStrKey) + " + " + CharacterUtil.GetPropertyValueById((int)configDataCommonPropertyGroupInfo.Properties.get_Item(1).Id, configDataCommonPropertyGroupInfo.Properties.get_Item(1).Value);
 				}
 				else
 				{
 					m_txtProp2.text = "";
 				}
 			}
-			m_txtTitle1.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FetterLevel), num4 + 1);
-			m_txtTitle2.text = _1.ConditionInfo.get_Item(num4).P1.ToString();
+			m_txtTitle1.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_FetterLevel), num4 + 1);
+			m_txtTitle2.text = p1.ConditionInfo.get_Item(num4).P1.ToString();
 		}
 		else
 		{
-			m_propCur.SetActiveSafely(_1: false);
-			m_propDesCur.SetActiveSafely(_1: false);
+			m_propCur.SetActiveSafely(p2: false);
+			m_propDesCur.SetActiveSafely(p2: false);
 		}
 		if (num3 > 0)
 		{
-			m_propNext.SetActiveSafely(_1: true);
-			m_propDesNext.SetActiveSafely(_1: true);
-			m_txtnextTitle1.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FetterLevel), num5 + 1);
-			m_txtnextTitle2.text = _1.ConditionInfo.get_Item(num5).P1.ToString();
+			m_propNext.SetActiveSafely(p2: true);
+			m_propDesNext.SetActiveSafely(p2: true);
+			m_txtnextTitle1.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_FetterLevel), num5 + 1);
+			m_txtnextTitle2.text = p1.ConditionInfo.get_Item(num5).P1.ToString();
 			ConfigDataCommonPropertyGroupInfo configDataCommonPropertyGroupInfo2 = ConfigDataLoader.Instance.GetConfigDataCommonPropertyGroupInfo(num3);
 			if (configDataCommonPropertyGroupInfo2 != null)
 			{
 				if (configDataCommonPropertyGroupInfo2.Properties.Count > 0)
 				{
 					ConfigDataPropertiesInfo configDataPropertiesInfo3 = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)configDataCommonPropertyGroupInfo2.Properties.get_Item(0).Id);
-					m_txtnextProp1.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo3.NameStrKey) + " + " + CharacterUtil.GetPropertyValueById((int)configDataCommonPropertyGroupInfo2.Properties.get_Item(0).Id, configDataCommonPropertyGroupInfo2.Properties.get_Item(0).Value);
+					m_txtnextProp1.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo3.NameStrKey) + " + " + CharacterUtil.GetPropertyValueById((int)configDataCommonPropertyGroupInfo2.Properties.get_Item(0).Id, configDataCommonPropertyGroupInfo2.Properties.get_Item(0).Value);
 				}
 				else
 				{
@@ -191,7 +191,7 @@ public class DestinyUIHeroFettersPropPanel : UIControllerBase
 				if (configDataCommonPropertyGroupInfo2.Properties.Count > 1)
 				{
 					ConfigDataPropertiesInfo configDataPropertiesInfo4 = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)configDataCommonPropertyGroupInfo2.Properties.get_Item(1).Id);
-					m_txtnextProp2.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo4.NameStrKey) + " + " + CharacterUtil.GetPropertyValueById((int)configDataCommonPropertyGroupInfo2.Properties.get_Item(1).Id, configDataCommonPropertyGroupInfo2.Properties.get_Item(1).Value);
+					m_txtnextProp2.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo4.NameStrKey) + " + " + CharacterUtil.GetPropertyValueById((int)configDataCommonPropertyGroupInfo2.Properties.get_Item(1).Id, configDataCommonPropertyGroupInfo2.Properties.get_Item(1).Value);
 				}
 				else
 				{
@@ -201,8 +201,8 @@ public class DestinyUIHeroFettersPropPanel : UIControllerBase
 		}
 		else
 		{
-			m_propNext.SetActiveSafely(_1: false);
-			m_propDesNext.SetActiveSafely(_1: false);
+			m_propNext.SetActiveSafely(p2: false);
+			m_propDesNext.SetActiveSafely(p2: false);
 		}
 	}
 }

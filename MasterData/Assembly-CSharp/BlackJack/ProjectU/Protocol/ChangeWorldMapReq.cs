@@ -44,11 +44,11 @@ public sealed class ChangeWorldMapReq : IMessage<ChangeWorldMapReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ChangeWorldMapReq(ChangeWorldMapReq _1)
+	public ChangeWorldMapReq(ChangeWorldMapReq p1)
 		: this()
 	{
-		TargetWorldId_ = _1.TargetWorldId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TargetWorldId_ = p1.TargetWorldId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class ChangeWorldMapReq : IMessage<ChangeWorldMapReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ChangeWorldMapReq);
+		return Equals(p1 as ChangeWorldMapReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ChangeWorldMapReq _1)
+	public bool Equals(ChangeWorldMapReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TargetWorldId != _1.TargetWorldId)
+		if (TargetWorldId != p1.TargetWorldId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class ChangeWorldMapReq : IMessage<ChangeWorldMapReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TargetWorldId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TargetWorldId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TargetWorldId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class ChangeWorldMapReq : IMessage<ChangeWorldMapReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ChangeWorldMapReq _1)
+	public void MergeFrom(ChangeWorldMapReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TargetWorldId != 0)
+			if (p1.TargetWorldId != 0)
 			{
-				TargetWorldId = _1.TargetWorldId;
+				TargetWorldId = p1.TargetWorldId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 16)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				TargetWorldId = _1.ReadInt32();
+				TargetWorldId = p1.ReadInt32();
 			}
 		}
 	}

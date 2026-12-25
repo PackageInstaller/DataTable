@@ -63,13 +63,13 @@ public sealed class SoulSuhunReq : IMessage<SoulSuhunReq>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public SoulSuhunReq(SoulSuhunReq _1)
+	public SoulSuhunReq(SoulSuhunReq p1)
 		: this()
 	{
-		SelectedSoulInstanceIds_ = _1.SelectedSoulInstanceIds_.Clone();
-		LockedPropertys_ = _1.LockedPropertys_.Clone();
-		IsSlimMode_ = _1.IsSlimMode_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SelectedSoulInstanceIds_ = p1.SelectedSoulInstanceIds_.Clone();
+		LockedPropertys_ = p1.LockedPropertys_.Clone();
+		IsSlimMode_ = p1.IsSlimMode_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class SoulSuhunReq : IMessage<SoulSuhunReq>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SoulSuhunReq);
+		return Equals(p1 as SoulSuhunReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SoulSuhunReq _1)
+	public bool Equals(SoulSuhunReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!SelectedSoulInstanceIds_.Equals(_1.SelectedSoulInstanceIds_))
+		if (!SelectedSoulInstanceIds_.Equals(p1.SelectedSoulInstanceIds_))
 		{
 			return false;
 		}
-		if (!LockedPropertys_.Equals(_1.LockedPropertys_))
+		if (!LockedPropertys_.Equals(p1.LockedPropertys_))
 		{
 			return false;
 		}
-		if (IsSlimMode != _1.IsSlimMode)
+		if (IsSlimMode != p1.IsSlimMode)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class SoulSuhunReq : IMessage<SoulSuhunReq>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		SelectedSoulInstanceIds_.WriteTo(_1, _repeated_SelectedSoulInstanceIds_codec);
-		LockedPropertys_.WriteTo(_1, _repeated_LockedPropertys_codec);
+		SelectedSoulInstanceIds_.WriteTo(p1, _repeated_SelectedSoulInstanceIds_codec);
+		LockedPropertys_.WriteTo(p1, _repeated_LockedPropertys_codec);
 		if (IsSlimMode)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsSlimMode);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsSlimMode);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,41 +167,41 @@ public sealed class SoulSuhunReq : IMessage<SoulSuhunReq>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SoulSuhunReq _1)
+	public void MergeFrom(SoulSuhunReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			SelectedSoulInstanceIds_.Add(_1.SelectedSoulInstanceIds_);
-			LockedPropertys_.Add(_1.LockedPropertys_);
-			if (_1.IsSlimMode)
+			SelectedSoulInstanceIds_.Add(p1.SelectedSoulInstanceIds_);
+			LockedPropertys_.Add(p1.LockedPropertys_);
+			if (p1.IsSlimMode)
 			{
-				IsSlimMode = _1.IsSlimMode;
+				IsSlimMode = p1.IsSlimMode;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
 			case 10u:
-				SelectedSoulInstanceIds_.AddEntriesFrom(_1, _repeated_SelectedSoulInstanceIds_codec);
+				SelectedSoulInstanceIds_.AddEntriesFrom(p1, _repeated_SelectedSoulInstanceIds_codec);
 				break;
 			case 16u:
 			case 18u:
-				LockedPropertys_.AddEntriesFrom(_1, _repeated_LockedPropertys_codec);
+				LockedPropertys_.AddEntriesFrom(p1, _repeated_LockedPropertys_codec);
 				break;
 			case 24u:
-				IsSlimMode = _1.ReadBool();
+				IsSlimMode = p1.ReadBool();
 				break;
 			}
 		}

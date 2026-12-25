@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class MonthCard
 {
 	[CompilerGenerated]
-	private int _0024SOA;
+	private int _0024LpA;
 
 	[CompilerGenerated]
-	private DateTime _0024tOA;
+	private DateTime _0024mpA;
 
 	[CompilerGenerated]
-	private bool _0024TOA;
+	private bool _0024MpA;
 
 	[CompilerGenerated]
-	private bool _0024uOA;
+	private bool _0024npA;
 
 	public int CardId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024SOA;
+			return _0024LpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SOA = value;
+			_0024LpA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class MonthCard
 		[CompilerGenerated]
 		get
 		{
-			return _0024tOA;
+			return _0024mpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tOA = value;
+			_0024mpA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class MonthCard
 		[CompilerGenerated]
 		get
 		{
-			return _0024TOA;
+			return _0024MpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TOA = value;
+			_0024MpA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class MonthCard
 		[CompilerGenerated]
 		get
 		{
-			return _0024uOA;
+			return _0024npA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uOA = value;
+			_0024npA = value;
 		}
 	}
 }

@@ -216,7 +216,7 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 		}
 	}
 
-	public string BuildingLevelFuncDesc => ConfigDataUtils._0024MGb(BuildingLevelFuncDescStrKey);
+	public string BuildingLevelFuncDesc => ConfigDataUtils._0024Shb(BuildingLevelFuncDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string ConditioStringStrKey
@@ -231,7 +231,7 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 		}
 	}
 
-	public string ConditionString => ConfigDataUtils._0024MGb(ConditioStringStrKey);
+	public string ConditionString => ConfigDataUtils._0024Shb(ConditioStringStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeBuildingLevelInfo()
@@ -239,24 +239,24 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeBuildingLevelInfo(ConfigDataHomeBuildingLevelInfo _1)
+	public ConfigDataHomeBuildingLevelInfo(ConfigDataHomeBuildingLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BuildingId_ = _1.BuildingId_;
-		Level_ = _1.Level_;
-		Model_ = _1.Model_;
-		UpgradeModel_ = _1.UpgradeModel_;
-		Materials_ = _1.Materials_.Clone();
-		NeedTime_ = _1.NeedTime_;
-		Conditions_ = _1.Conditions_.Clone();
-		Functions_ = _1.Functions_.Clone();
-		BuildingIconPath_ = _1.BuildingIconPath_;
-		BuildingDescGroupPerLevel_ = _1.BuildingDescGroupPerLevel_.Clone();
-		MainPageBuildingIconPath_ = _1.MainPageBuildingIconPath_;
-		BuildingLevelFuncDescStrKey_ = _1.BuildingLevelFuncDescStrKey_;
-		ConditioStringStrKey_ = _1.ConditioStringStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BuildingId_ = p1.BuildingId_;
+		Level_ = p1.Level_;
+		Model_ = p1.Model_;
+		UpgradeModel_ = p1.UpgradeModel_;
+		Materials_ = p1.Materials_.Clone();
+		NeedTime_ = p1.NeedTime_;
+		Conditions_ = p1.Conditions_.Clone();
+		Functions_ = p1.Functions_.Clone();
+		BuildingIconPath_ = p1.BuildingIconPath_;
+		BuildingDescGroupPerLevel_ = p1.BuildingDescGroupPerLevel_.Clone();
+		MainPageBuildingIconPath_ = p1.MainPageBuildingIconPath_;
+		BuildingLevelFuncDescStrKey_ = p1.BuildingLevelFuncDescStrKey_;
+		ConditioStringStrKey_ = p1.ConditioStringStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -266,79 +266,79 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeBuildingLevelInfo);
+		return Equals(p1 as ConfigDataHomeBuildingLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeBuildingLevelInfo _1)
+	public bool Equals(ConfigDataHomeBuildingLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BuildingId != _1.BuildingId)
+		if (BuildingId != p1.BuildingId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Model != _1.Model)
+		if (Model != p1.Model)
 		{
 			return false;
 		}
-		if (UpgradeModel != _1.UpgradeModel)
+		if (UpgradeModel != p1.UpgradeModel)
 		{
 			return false;
 		}
-		if (!Materials_.Equals(_1.Materials_))
+		if (!Materials_.Equals(p1.Materials_))
 		{
 			return false;
 		}
-		if (NeedTime != _1.NeedTime)
+		if (NeedTime != p1.NeedTime)
 		{
 			return false;
 		}
-		if (!Conditions_.Equals(_1.Conditions_))
+		if (!Conditions_.Equals(p1.Conditions_))
 		{
 			return false;
 		}
-		if (!Functions_.Equals(_1.Functions_))
+		if (!Functions_.Equals(p1.Functions_))
 		{
 			return false;
 		}
-		if (BuildingIconPath != _1.BuildingIconPath)
+		if (BuildingIconPath != p1.BuildingIconPath)
 		{
 			return false;
 		}
-		if (!BuildingDescGroupPerLevel_.Equals(_1.BuildingDescGroupPerLevel_))
+		if (!BuildingDescGroupPerLevel_.Equals(p1.BuildingDescGroupPerLevel_))
 		{
 			return false;
 		}
-		if (MainPageBuildingIconPath != _1.MainPageBuildingIconPath)
+		if (MainPageBuildingIconPath != p1.MainPageBuildingIconPath)
 		{
 			return false;
 		}
-		if (BuildingLevelFuncDescStrKey != _1.BuildingLevelFuncDescStrKey)
+		if (BuildingLevelFuncDescStrKey != p1.BuildingLevelFuncDescStrKey)
 		{
 			return false;
 		}
-		if (ConditioStringStrKey != _1.ConditioStringStrKey)
+		if (ConditioStringStrKey != p1.ConditioStringStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -403,65 +403,65 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BuildingId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BuildingId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BuildingId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (Model.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Model);
+			p1.WriteRawTag(42);
+			p1.WriteString(Model);
 		}
 		if (UpgradeModel.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(UpgradeModel);
+			p1.WriteRawTag(50);
+			p1.WriteString(UpgradeModel);
 		}
-		Materials_.WriteTo(_1, _repeated_Materials_codec);
+		Materials_.WriteTo(p1, _repeated_Materials_codec);
 		if (NeedTime != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(NeedTime);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(NeedTime);
 		}
-		Conditions_.WriteTo(_1, _repeated_Conditions_codec);
-		Functions_.WriteTo(_1, _repeated_Functions_codec);
+		Conditions_.WriteTo(p1, _repeated_Conditions_codec);
+		Functions_.WriteTo(p1, _repeated_Functions_codec);
 		if (BuildingIconPath.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(BuildingIconPath);
+			p1.WriteRawTag(90);
+			p1.WriteString(BuildingIconPath);
 		}
-		BuildingDescGroupPerLevel_.WriteTo(_1, _repeated_BuildingDescGroupPerLevel_codec);
+		BuildingDescGroupPerLevel_.WriteTo(p1, _repeated_BuildingDescGroupPerLevel_codec);
 		if (MainPageBuildingIconPath.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(MainPageBuildingIconPath);
+			p1.WriteRawTag(106);
+			p1.WriteString(MainPageBuildingIconPath);
 		}
 		if (BuildingLevelFuncDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(BuildingLevelFuncDescStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(BuildingLevelFuncDescStrKey);
 		}
 		if (ConditioStringStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(ConditioStringStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(ConditioStringStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -521,36 +521,36 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeBuildingLevelInfo _1)
+	public void MergeFrom(ConfigDataHomeBuildingLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.BuildingId != 0)
+		if (p1.BuildingId != 0)
 		{
-			BuildingId = _1.BuildingId;
+			BuildingId = p1.BuildingId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.Model.Length != 0)
+		if (p1.Model.Length != 0)
 		{
-			Model = _1.Model;
+			Model = p1.Model;
 		}
-		if (_1.UpgradeModel.Length != 0)
+		if (p1.UpgradeModel.Length != 0)
 		{
-			UpgradeModel = _1.UpgradeModel;
+			UpgradeModel = p1.UpgradeModel;
 		}
 		if (Materials_ == CommonFields.DefaultItemInfos)
 		{
 			Materials_ = CommonFields.TempItemInfos;
-			Materials_.Add(_1.Materials_);
+			Materials_.Add(p1.Materials_);
 			if (Materials_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -562,16 +562,16 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 		}
 		else
 		{
-			Materials_.Add(_1.Materials_);
+			Materials_.Add(p1.Materials_);
 		}
-		if (_1.NeedTime != 0)
+		if (p1.NeedTime != 0)
 		{
-			NeedTime = _1.NeedTime;
+			NeedTime = p1.NeedTime;
 		}
 		if (Conditions_ == CommonFields.DefaultConditionInfos)
 		{
 			Conditions_ = CommonFields.TempConditionInfos;
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 			if (Conditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -583,12 +583,12 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 		}
 		else
 		{
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 		}
 		if (Functions_ == CommonFields.DefaultHomeBuildingFunctionInfos)
 		{
 			Functions_ = CommonFields.TempHomeBuildingFunctionInfos;
-			Functions_.Add(_1.Functions_);
+			Functions_.Add(p1.Functions_);
 			if (Functions_.Count != 0)
 			{
 				CommonFields.TempHomeBuildingFunctionInfos = new RepeatedField<HomeBuildingFunctionInfo>();
@@ -600,16 +600,16 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 		}
 		else
 		{
-			Functions_.Add(_1.Functions_);
+			Functions_.Add(p1.Functions_);
 		}
-		if (_1.BuildingIconPath.Length != 0)
+		if (p1.BuildingIconPath.Length != 0)
 		{
-			BuildingIconPath = _1.BuildingIconPath;
+			BuildingIconPath = p1.BuildingIconPath;
 		}
 		if (BuildingDescGroupPerLevel_ == CommonFields.DefaultInts)
 		{
 			BuildingDescGroupPerLevel_ = CommonFields.TempInts;
-			BuildingDescGroupPerLevel_.Add(_1.BuildingDescGroupPerLevel_);
+			BuildingDescGroupPerLevel_.Add(p1.BuildingDescGroupPerLevel_);
 			if (BuildingDescGroupPerLevel_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -621,54 +621,54 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 		}
 		else
 		{
-			BuildingDescGroupPerLevel_.Add(_1.BuildingDescGroupPerLevel_);
+			BuildingDescGroupPerLevel_.Add(p1.BuildingDescGroupPerLevel_);
 		}
-		if (_1.MainPageBuildingIconPath.Length != 0)
+		if (p1.MainPageBuildingIconPath.Length != 0)
 		{
-			MainPageBuildingIconPath = _1.MainPageBuildingIconPath;
+			MainPageBuildingIconPath = p1.MainPageBuildingIconPath;
 		}
-		if (_1.BuildingLevelFuncDescStrKey.Length != 0)
+		if (p1.BuildingLevelFuncDescStrKey.Length != 0)
 		{
-			BuildingLevelFuncDescStrKey = _1.BuildingLevelFuncDescStrKey;
+			BuildingLevelFuncDescStrKey = p1.BuildingLevelFuncDescStrKey;
 		}
-		if (_1.ConditioStringStrKey.Length != 0)
+		if (p1.ConditioStringStrKey.Length != 0)
 		{
-			ConditioStringStrKey = _1.ConditioStringStrKey;
+			ConditioStringStrKey = p1.ConditioStringStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BuildingId = _1.ReadInt32();
+				BuildingId = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 42u:
-				Model = string.Intern(_1.ReadString());
+				Model = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				UpgradeModel = string.Intern(_1.ReadString());
+				UpgradeModel = string.Intern(p1.ReadString());
 				break;
 			case 58u:
 				if (Materials_ == CommonFields.DefaultItemInfos)
 				{
 					Materials_ = CommonFields.TempItemInfos;
-					Materials_.AddEntriesFrom(_1, _repeated_Materials_codec);
+					Materials_.AddEntriesFrom(p1, _repeated_Materials_codec);
 					if (Materials_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -680,17 +680,17 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 				}
 				else
 				{
-					Materials_.AddEntriesFrom(_1, _repeated_Materials_codec);
+					Materials_.AddEntriesFrom(p1, _repeated_Materials_codec);
 				}
 				break;
 			case 64u:
-				NeedTime = _1.ReadInt32();
+				NeedTime = p1.ReadInt32();
 				break;
 			case 74u:
 				if (Conditions_ == CommonFields.DefaultConditionInfos)
 				{
 					Conditions_ = CommonFields.TempConditionInfos;
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 					if (Conditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -702,14 +702,14 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 				}
 				else
 				{
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 				}
 				break;
 			case 82u:
 				if (Functions_ == CommonFields.DefaultHomeBuildingFunctionInfos)
 				{
 					Functions_ = CommonFields.TempHomeBuildingFunctionInfos;
-					Functions_.AddEntriesFrom(_1, _repeated_Functions_codec);
+					Functions_.AddEntriesFrom(p1, _repeated_Functions_codec);
 					if (Functions_.Count != 0)
 					{
 						CommonFields.TempHomeBuildingFunctionInfos = new RepeatedField<HomeBuildingFunctionInfo>();
@@ -721,18 +721,18 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 				}
 				else
 				{
-					Functions_.AddEntriesFrom(_1, _repeated_Functions_codec);
+					Functions_.AddEntriesFrom(p1, _repeated_Functions_codec);
 				}
 				break;
 			case 90u:
-				BuildingIconPath = string.Intern(_1.ReadString());
+				BuildingIconPath = string.Intern(p1.ReadString());
 				break;
 			case 96u:
 			case 98u:
 				if (BuildingDescGroupPerLevel_ == CommonFields.DefaultInts)
 				{
 					BuildingDescGroupPerLevel_ = CommonFields.TempInts;
-					BuildingDescGroupPerLevel_.AddEntriesFrom(_1, _repeated_BuildingDescGroupPerLevel_codec);
+					BuildingDescGroupPerLevel_.AddEntriesFrom(p1, _repeated_BuildingDescGroupPerLevel_codec);
 					if (BuildingDescGroupPerLevel_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -744,17 +744,17 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 				}
 				else
 				{
-					BuildingDescGroupPerLevel_.AddEntriesFrom(_1, _repeated_BuildingDescGroupPerLevel_codec);
+					BuildingDescGroupPerLevel_.AddEntriesFrom(p1, _repeated_BuildingDescGroupPerLevel_codec);
 				}
 				break;
 			case 106u:
-				MainPageBuildingIconPath = string.Intern(_1.ReadString());
+				MainPageBuildingIconPath = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				BuildingLevelFuncDescStrKey = string.Intern(_1.ReadString());
+				BuildingLevelFuncDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				ConditioStringStrKey = string.Intern(_1.ReadString());
+				ConditioStringStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

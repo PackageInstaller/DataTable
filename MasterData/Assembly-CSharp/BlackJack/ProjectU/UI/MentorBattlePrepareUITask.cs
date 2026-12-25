@@ -7,7 +7,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class MentorBattlePrepareUITask(string _1) : UITask(typeof(MentorBattlePrepareUITask).Name)
+public sealed class MentorBattlePrepareUITask(string p1) : UITask(typeof(MentorBattlePrepareUITask).Name)
 {
 	private int m_hallMentorId;
 
@@ -38,25 +38,25 @@ public sealed class MentorBattlePrepareUITask(string _1) : UITask(typeof(MentorB
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static MentorBattlePrepareUITask StartUITask(int _1, UIIntent _1, Action<bool> _1 = null)
+	public static MentorBattlePrepareUITask StartUITask(int p1, UIIntent p2, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(MentorBattlePrepareUITask).Name);
-		uIIntentReturnable.SetParam("hallMentorId", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: false, _1: false, null, _1) as MentorBattlePrepareUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(MentorBattlePrepareUITask).Name);
+		uIIntentReturnable.SetParam("hallMentorId", p1);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: false, p3: false, null, p3) as MentorBattlePrepareUITask;
 	}
 
-	private void ExtractParam(UIIntent _1)
+	private void ExtractParam(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom)
+		if (p1 is UIIntentCustom)
 		{
-			m_hallMentorId = ((UIIntentCustom)_1).GetStructParam<int>("hallMentorId");
+			m_hallMentorId = ((UIIntentCustom)p1).GetStructParam<int>("hallMentorId");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnStart(_1, _1);
+		ExtractParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -69,10 +69,10 @@ public sealed class MentorBattlePrepareUITask(string _1) : UITask(typeof(MentorB
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnResume(_1, _1);
+		ExtractParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -138,10 +138,10 @@ public sealed class MentorBattlePrepareUITask(string _1) : UITask(typeof(MentorB
 		});
 	}
 
-	private void OnAttackBtnClick(int _1)
+	private void OnAttackBtnClick(int p1)
 	{
 		Debug.Log("MentorBattlePrepareUITask.OnAttackBtnClick");
-		MentorBattleStartNetTask mentorBattleStartNetTask = new MentorBattleStartNetTask(_1);
+		MentorBattleStartNetTask mentorBattleStartNetTask = new MentorBattleStartNetTask(p1);
 		mentorBattleStartNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is MentorBattleStartNetTask mentorBattleStartNetTask2)
@@ -152,10 +152,10 @@ public sealed class MentorBattlePrepareUITask(string _1) : UITask(typeof(MentorB
 				}
 				else
 				{
-					ConfigDataSouShenGuildHallMonsterRefinerInfo configDataSouShenGuildHallMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenGuildHallMonsterRefinerInfo(_1);
+					ConfigDataSouShenGuildHallMonsterRefinerInfo configDataSouShenGuildHallMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenGuildHallMonsterRefinerInfo(p1);
 					if (configDataSouShenGuildHallMonsterRefinerInfo == null)
 					{
-						Debug.LogError("hallMonsterRefinerCfg == null:" + _1);
+						Debug.LogError("hallMonsterRefinerCfg == null:" + p1);
 					}
 					else
 					{
@@ -167,9 +167,9 @@ public sealed class MentorBattlePrepareUITask(string _1) : UITask(typeof(MentorB
 		mentorBattleStartNetTask.Start();
 	}
 
-	private void OnCardDetailBtnClick(int _1)
+	private void OnCardDetailBtnClick(int p1)
 	{
 		Debug.Log("MentorBattlePrepareUITask.OnCardDetailBtnClick");
-		SouShenCardDetailUITask.StartUITask(CurrentIntent, 0, _1);
+		SouShenCardDetailUITask.StartUITask(CurrentIntent, 0, p1);
 	}
 }

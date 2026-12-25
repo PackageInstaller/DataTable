@@ -6,11 +6,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class SelfBuildSectDataSection : SelfBuildSectDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		SelfBuildSectDataSectionNtf selfBuildSectDataSectionNtf = _1 as SelfBuildSectDataSectionNtf;
-		_0024Kcb((ushort)selfBuildSectDataSectionNtf.Version, (ushort)selfBuildSectDataSectionNtf.Version);
+		SelfBuildSectDataSectionNtf selfBuildSectDataSectionNtf = p1 as SelfBuildSectDataSectionNtf;
+		_0024PCb((ushort)selfBuildSectDataSectionNtf.Version, (ushort)selfBuildSectDataSectionNtf.Version);
 		ServerSeasonId = selfBuildSectDataSectionNtf.ServerSeasonId;
 		ServerSeasonStage = (SBSectSeasonStage)selfBuildSectDataSectionNtf.ServerSeasonStage;
 		Force = selfBuildSectDataSectionNtf.Force;
@@ -18,8 +18,8 @@ public sealed class SelfBuildSectDataSection : SelfBuildSectDataSectionBase, ICl
 		SBSectInited = selfBuildSectDataSectionNtf.SBSectInited;
 		foreach (ProSBSectCharacterInfo sectChar in selfBuildSectDataSectionNtf.SectCharList)
 		{
-			SBSectCharacterInfo sBSectCharacterInfo = PBTransformer._0024zDB(sectChar);
-			_0024wVc(sBSectCharacterInfo);
+			SBSectCharacterInfo p2 = PBTransformer._0024GEB(sectChar);
+			_0024rWc(p2);
 		}
 		HomeStyleId = selfBuildSectDataSectionNtf.HomeStyleId;
 		if (selfBuildSectDataSectionNtf.HomeStyleIds.Count > 0)
@@ -48,24 +48,24 @@ public sealed class SelfBuildSectDataSection : SelfBuildSectDataSectionBase, ICl
 		ShiTuRelationIsReady = selfBuildSectDataSectionNtf.ShiTuRelationIsReady;
 		if (selfBuildSectDataSectionNtf.CustomizedActorInfo != null)
 		{
-			CustomizedActorInfo = PBTransformer._0024yDB(selfBuildSectDataSectionNtf.CustomizedActorInfo);
+			CustomizedActorInfo = PBTransformer._0024FEB(selfBuildSectDataSectionNtf.CustomizedActorInfo);
 		}
 		if (selfBuildSectDataSectionNtf.CurSeasonInfo != null)
 		{
-			SeasonInfo = PBTransformer._0024AeB(selfBuildSectDataSectionNtf.CurSeasonInfo);
+			SeasonInfo = PBTransformer._0024iEB(selfBuildSectDataSectionNtf.CurSeasonInfo);
 		}
 		ReputationClaimedLevel = selfBuildSectDataSectionNtf.ReputationClaimedLevel;
 		foreach (ProSBSectOrganSurgeryInfo organSurgeryInfo in selfBuildSectDataSectionNtf.OrganSurgeryInfos)
 		{
-			m_organSurgeryInfos.Add(PBTransformer._0024oeB(organSurgeryInfo));
+			m_organSurgeryInfos.Add(PBTransformer._0024VEB(organSurgeryInfo));
 		}
 		foreach (ProSBSectOrganInfo organInfo in selfBuildSectDataSectionNtf.OrganInfos)
 		{
-			m_organInfos.Add(PBTransformer._0024peB(organInfo));
+			m_organInfos.Add(PBTransformer._0024WEB(organInfo));
 		}
 		if (selfBuildSectDataSectionNtf.HuanShouCommonInfo != null)
 		{
-			HuanShouCommonInfo = PBTransformer._0024AEB(selfBuildSectDataSectionNtf.HuanShouCommonInfo);
+			HuanShouCommonInfo = PBTransformer._0024ifB(selfBuildSectDataSectionNtf.HuanShouCommonInfo);
 		}
 	}
 }

@@ -81,7 +81,7 @@ public sealed class ConfigDataBattleCharacterPopupInfo : IMessage<ConfigDataBatt
 		}
 	}
 
-	public string Desc1 => ConfigDataUtils._0024MGb(Desc1StrKey);
+	public string Desc1 => ConfigDataUtils._0024Shb(Desc1StrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc2StrKey
@@ -96,7 +96,7 @@ public sealed class ConfigDataBattleCharacterPopupInfo : IMessage<ConfigDataBatt
 		}
 	}
 
-	public string Desc2 => ConfigDataUtils._0024MGb(Desc2StrKey);
+	public string Desc2 => ConfigDataUtils._0024Shb(Desc2StrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc3StrKey
@@ -111,7 +111,7 @@ public sealed class ConfigDataBattleCharacterPopupInfo : IMessage<ConfigDataBatt
 		}
 	}
 
-	public string Desc3 => ConfigDataUtils._0024MGb(Desc3StrKey);
+	public string Desc3 => ConfigDataUtils._0024Shb(Desc3StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBattleCharacterPopupInfo()
@@ -119,15 +119,15 @@ public sealed class ConfigDataBattleCharacterPopupInfo : IMessage<ConfigDataBatt
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleCharacterPopupInfo(ConfigDataBattleCharacterPopupInfo _1)
+	public ConfigDataBattleCharacterPopupInfo(ConfigDataBattleCharacterPopupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharacterId_ = _1.CharacterId_;
-		Desc1StrKey_ = _1.Desc1StrKey_;
-		Desc2StrKey_ = _1.Desc2StrKey_;
-		Desc3StrKey_ = _1.Desc3StrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharacterId_ = p1.CharacterId_;
+		Desc1StrKey_ = p1.Desc1StrKey_;
+		Desc2StrKey_ = p1.Desc2StrKey_;
+		Desc3StrKey_ = p1.Desc3StrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -137,43 +137,43 @@ public sealed class ConfigDataBattleCharacterPopupInfo : IMessage<ConfigDataBatt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleCharacterPopupInfo);
+		return Equals(p1 as ConfigDataBattleCharacterPopupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleCharacterPopupInfo _1)
+	public bool Equals(ConfigDataBattleCharacterPopupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (Desc1StrKey != _1.Desc1StrKey)
+		if (Desc1StrKey != p1.Desc1StrKey)
 		{
 			return false;
 		}
-		if (Desc2StrKey != _1.Desc2StrKey)
+		if (Desc2StrKey != p1.Desc2StrKey)
 		{
 			return false;
 		}
-		if (Desc3StrKey != _1.Desc3StrKey)
+		if (Desc3StrKey != p1.Desc3StrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -214,36 +214,36 @@ public sealed class ConfigDataBattleCharacterPopupInfo : IMessage<ConfigDataBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharacterId);
 		}
 		if (Desc1StrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Desc1StrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(Desc1StrKey);
 		}
 		if (Desc2StrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Desc2StrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(Desc2StrKey);
 		}
 		if (Desc3StrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Desc3StrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(Desc3StrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -279,59 +279,59 @@ public sealed class ConfigDataBattleCharacterPopupInfo : IMessage<ConfigDataBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleCharacterPopupInfo _1)
+	public void MergeFrom(ConfigDataBattleCharacterPopupInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.CharacterId != 0)
+			if (p1.CharacterId != 0)
 			{
-				CharacterId = _1.CharacterId;
+				CharacterId = p1.CharacterId;
 			}
-			if (_1.Desc1StrKey.Length != 0)
+			if (p1.Desc1StrKey.Length != 0)
 			{
-				Desc1StrKey = _1.Desc1StrKey;
+				Desc1StrKey = p1.Desc1StrKey;
 			}
-			if (_1.Desc2StrKey.Length != 0)
+			if (p1.Desc2StrKey.Length != 0)
 			{
-				Desc2StrKey = _1.Desc2StrKey;
+				Desc2StrKey = p1.Desc2StrKey;
 			}
-			if (_1.Desc3StrKey.Length != 0)
+			if (p1.Desc3StrKey.Length != 0)
 			{
-				Desc3StrKey = _1.Desc3StrKey;
+				Desc3StrKey = p1.Desc3StrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 34u:
-				Desc1StrKey = string.Intern(_1.ReadString());
+				Desc1StrKey = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				Desc2StrKey = string.Intern(_1.ReadString());
+				Desc2StrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				Desc3StrKey = string.Intern(_1.ReadString());
+				Desc3StrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

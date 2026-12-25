@@ -37,13 +37,13 @@ public class BattleFormationFaBaoGroupItemUIController : UIControllerBase
 		m_faBaoBtn.onClick.AddListener(OnFabaoClick);
 	}
 
-	public void UpdateInfo(bool _1, int _1, int _1)
+	public void UpdateInfo(bool p1, int p2, int p3)
 	{
-		m_isSlotUnlock = _1;
-		m_slotId = _1;
-		if (_1)
+		m_isSlotUnlock = p1;
+		m_slotId = p3;
+		if (p1)
 		{
-			IFaBaoActor faBaoActor = GameStaticVar.gamePlayer._0024WsD(_1);
+			IFaBaoActor faBaoActor = GameStaticVar.gamePlayer._0024YtD(p2);
 			if (faBaoActor == null)
 			{
 				m_faBaoSkillUIState.SetToUIStateExtra("Empty");
@@ -51,14 +51,14 @@ public class BattleFormationFaBaoGroupItemUIController : UIControllerBase
 			}
 			m_faBaoSkillUIState.SetToUIStateExtra("Normal");
 			m_skillIcon.sprite = null;
-			faBaoActor._0024uNC(out var _2, out var _3);
-			if (_2 != null)
+			faBaoActor._0024SOC(out var p4, out var p5);
+			if (p4 != null)
 			{
-				m_skillIcon.sprite = AssetUtility.GetSprite(_2.Icon);
+				m_skillIcon.sprite = AssetUtility.GetSprite(p4.Icon);
 			}
-			if (_3 != null)
+			if (p5 != null)
 			{
-				m_costValueText.text = _3.SkillEnergyCost.ToString();
+				m_costValueText.text = p5.SkillEnergyCost.ToString();
 			}
 		}
 		else
@@ -67,24 +67,24 @@ public class BattleFormationFaBaoGroupItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateInfoForFaBaoChallenge(BattleActorFaBao _1)
+	public void UpdateInfoForFaBaoChallenge(BattleActorFaBao p1)
 	{
 		m_faBaoSkillUIState.SetToUIStateExtra("Normal");
 		m_skillIcon.sprite = null;
-		ConfigDataSkillInfo skillInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_1._0024Hj()).GetLevelInfo(_1._0024hj().CurLevel.Level).SkillInfo;
+		ConfigDataSkillInfo skillInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(p1._0024Hj()).GetLevelInfo(p1._0024hj().CurLevel.Level).SkillInfo;
 		if (skillInfo != null)
 		{
 			m_skillIcon.sprite = AssetUtility.GetSprite(skillInfo.Icon);
 		}
-		m_fabaoActor = _1;
-		_1._0024KJC()._0024uNC(out var _, out var _3);
-		m_costValueText.text = _3.SkillEnergyCost.ToString();
-		m_fabaoSkill = _1._0024thC(skillInfo.ID);
+		m_fabaoActor = p1;
+		p1._0024iKC()._0024SOC(out var _, out var p3);
+		m_costValueText.text = p3.SkillEnergyCost.ToString();
+		m_fabaoSkill = p1._0024piC(skillInfo.ID);
 	}
 
 	private void OnFabaoClick()
 	{
-		if (BattleHelper._0024XUb())
+		if (BattleHelper._0024fVb())
 		{
 			OnFaBaoClickForFaBaoChallenge();
 			return;
@@ -97,13 +97,13 @@ public class BattleFormationFaBaoGroupItemUIController : UIControllerBase
 		ConfigDataFaBaoCarryInfo configDataFaBaoCarryInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoCarryInfo(m_slotId);
 		if (configDataFaBaoCarryInfo != null)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024MGb(configDataFaBaoCarryInfo.UnLockTipStrKey));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Shb(configDataFaBaoCarryInfo.UnLockTipStrKey));
 		}
 	}
 
 	private void OnFaBaoClickForFaBaoChallenge()
 	{
-		if (BattleHelper._0024XUb())
+		if (BattleHelper._0024fVb())
 		{
 			if (!m_fabaoDesUI)
 			{

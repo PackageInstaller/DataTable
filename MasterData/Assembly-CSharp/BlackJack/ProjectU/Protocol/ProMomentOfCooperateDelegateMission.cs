@@ -61,12 +61,12 @@ public sealed class ProMomentOfCooperateDelegateMission : IMessage<ProMomentOfCo
 	}
 
 	[DebuggerNonUserCode]
-	public ProMomentOfCooperateDelegateMission(ProMomentOfCooperateDelegateMission _1)
+	public ProMomentOfCooperateDelegateMission(ProMomentOfCooperateDelegateMission p1)
 		: this()
 	{
-		DelegateMissionId_ = _1.DelegateMissionId_;
-		AssistUser_ = _1.AssistUser_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		DelegateMissionId_ = p1.DelegateMissionId_;
+		AssistUser_ = p1.AssistUser_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProMomentOfCooperateDelegateMission : IMessage<ProMomentOfCo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProMomentOfCooperateDelegateMission);
+		return Equals(p1 as ProMomentOfCooperateDelegateMission);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProMomentOfCooperateDelegateMission _1)
+	public bool Equals(ProMomentOfCooperateDelegateMission p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (DelegateMissionId != _1.DelegateMissionId)
+		if (DelegateMissionId != p1.DelegateMissionId)
 		{
 			return false;
 		}
-		if (AssistUser != _1.AssistUser)
+		if (AssistUser != p1.AssistUser)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProMomentOfCooperateDelegateMission : IMessage<ProMomentOfCo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (DelegateMissionId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(DelegateMissionId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(DelegateMissionId);
 		}
 		if (AssistUser.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(AssistUser);
+			p1.WriteRawTag(18);
+			p1.WriteString(AssistUser);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProMomentOfCooperateDelegateMission : IMessage<ProMomentOfCo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProMomentOfCooperateDelegateMission _1)
+	public void MergeFrom(ProMomentOfCooperateDelegateMission p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.DelegateMissionId != 0)
+			if (p1.DelegateMissionId != 0)
 			{
-				DelegateMissionId = _1.DelegateMissionId;
+				DelegateMissionId = p1.DelegateMissionId;
 			}
-			if (_1.AssistUser.Length != 0)
+			if (p1.AssistUser.Length != 0)
 			{
-				AssistUser = _1.AssistUser;
+				AssistUser = p1.AssistUser;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				DelegateMissionId = _1.ReadInt32();
+				DelegateMissionId = p1.ReadInt32();
 				break;
 			case 18u:
-				AssistUser = _1.ReadString();
+				AssistUser = p1.ReadString();
 				break;
 			}
 		}

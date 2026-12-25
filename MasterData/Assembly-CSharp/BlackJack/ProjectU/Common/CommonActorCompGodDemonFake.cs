@@ -5,111 +5,111 @@ namespace BlackJack.ProjectU.Common;
 
 public class CommonActorCompGodDemonFake : ICommonActorCompGodDemon, ICommonActorComp, ICommonActorGodDemon
 {
-	public bool _0024dnC()
+	public bool _0024BoC()
 	{
 		return true;
 	}
 
-	public bool _0024DnC()
+	public bool _0024coC()
 	{
 		return true;
 	}
 
-	public bool _0024UiC()
+	public bool _0024QjC()
 	{
 		return false;
 	}
 
-	public CharInstanceGodDemonRefInfo _0024GoC()
+	public CharInstanceGodDemonRefInfo _0024fpC()
 	{
 		return null;
 	}
 
-	public ConfigDataCharacterBaseGodDemonInfo _0024viC()
+	public ConfigDataCharacterBaseGodDemonInfo _0024rjC()
 	{
 		return null;
 	}
 
-	public bool _0024ViC(bool _1, int _1, out int _1)
+	public bool _0024RjC(bool p1, int p2, out int p3)
 	{
-		_1 = 15151;
+		p3 = 15151;
 		return false;
 	}
 
-	public int _0024wiC(bool _1, int _1)
+	public int _0024sjC(bool p1, int p2)
 	{
 		return 0;
 	}
 
-	public int _0024WiC(bool _1, int _1)
+	public int _0024SjC(bool p1, int p2)
 	{
 		return 0;
 	}
 
-	public Dictionary<ActorSign, int> _0024hoC(bool _1, List<int> _1)
+	public Dictionary<ActorSign, int> _0024FpC(bool p1, List<int> p2)
 	{
 		return new Dictionary<ActorSign, int>(EqualityComparer.s_actorSignComparer);
 	}
 
-	public bool _0024xiC(bool _1, out ActorSign _1)
+	public bool _0024tjC(bool p1, out ActorSign p2)
 	{
-		_1 = ActorSign.ActorSign_Fire;
+		p2 = ActorSign.ActorSign_Fire;
 		return false;
 	}
 
-	public int _0024XiC(bool _1, List<int> _1 = null)
+	public int _0024TjC(bool p1, List<int> p2 = null)
 	{
 		return 0;
 	}
 
-	public bool _0024HoC(bool _1, List<int> _1, out int _1)
+	public bool _0024gpC(bool p1, List<int> p2, out int p3)
 	{
-		_1 = 0;
+		p3 = 0;
 		return false;
 	}
 
-	public int _0024yiC(bool _1, List<int> _1, ActorSign _1)
+	public int _0024ujC(bool p1, List<int> p2, ActorSign p3)
 	{
 		return 0;
 	}
 
-	public bool _0024aIC(bool _1, int _1, int _1, int _1, out int _1)
+	public bool _0024wjC(bool p1, int p2, int p3, int p4, out int p5)
 	{
-		_1 = 15151;
+		p5 = 15151;
 		return false;
 	}
 
-	public int _0024AIC(bool _1, int _1, int _1, int _1)
+	public int _0024WjC(bool p1, int p2, int p3, int p4)
 	{
 		return 0;
 	}
 
-	public void _0024bIC(int _1)
+	public void _0024xjC(int p1)
 	{
 	}
 
-	public IEnumerable<int> _0024BIC()
+	public IEnumerable<int> _0024XjC()
 	{
 		yield break;
 	}
 
-	public int _0024cIC(int _1, int _1, out int _1)
+	public int _0024yjC(int p1, int p2, out int p3)
 	{
-		_1 = 15151;
+		p3 = 15151;
 		return 0;
 	}
 
-	public List<int> _0024YiC(bool _1)
+	public List<int> _0024UjC(bool p1)
 	{
 		return new List<int>();
 	}
 
-	public List<int> _0024ziC(bool _1)
+	public List<int> _0024vjC(bool p1)
 	{
 		return new List<int>();
 	}
 
-	public void _0024ZiC(bool _1, ActorSign? _1, int? _1)
+	public void _0024CIe(bool p1, ActorSign? p2, int? p3, Dictionary<ActorSign, int> p4 = null, int? p5 = null)
 	{
 	}
 }

@@ -167,21 +167,21 @@ public sealed class CampDataSectionNtf : IMessage<CampDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public CampDataSectionNtf(CampDataSectionNtf _1)
+	public CampDataSectionNtf(CampDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		PlayerLevel_ = _1.PlayerLevel_;
-		PlayerExp_ = _1.PlayerExp_;
-		StageId2PlayedTimes_ = _1.StageId2PlayedTimes_.Clone();
-		OperateInCampBits_ = _1.OperateInCampBits_.Clone();
-		OperateInCampId2Index_ = _1.OperateInCampId2Index_.Clone();
-		CharInCampGroup_ = _1.CharInCampGroup_.Clone();
-		RewardReceivedCampGroup_ = _1.RewardReceivedCampGroup_.Clone();
-		SelectedCampId_ = _1.SelectedCampId_;
-		UnlockCampIds_ = _1.UnlockCampIds_.Clone();
-		CurrentMusicId_ = _1.CurrentMusicId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		PlayerLevel_ = p1.PlayerLevel_;
+		PlayerExp_ = p1.PlayerExp_;
+		StageId2PlayedTimes_ = p1.StageId2PlayedTimes_.Clone();
+		OperateInCampBits_ = p1.OperateInCampBits_.Clone();
+		OperateInCampId2Index_ = p1.OperateInCampId2Index_.Clone();
+		CharInCampGroup_ = p1.CharInCampGroup_.Clone();
+		RewardReceivedCampGroup_ = p1.RewardReceivedCampGroup_.Clone();
+		SelectedCampId_ = p1.SelectedCampId_;
+		UnlockCampIds_ = p1.UnlockCampIds_.Clone();
+		CurrentMusicId_ = p1.CurrentMusicId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -191,67 +191,67 @@ public sealed class CampDataSectionNtf : IMessage<CampDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CampDataSectionNtf);
+		return Equals(p1 as CampDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CampDataSectionNtf _1)
+	public bool Equals(CampDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (PlayerLevel != _1.PlayerLevel)
+		if (PlayerLevel != p1.PlayerLevel)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (!StageId2PlayedTimes_.Equals(_1.StageId2PlayedTimes_))
+		if (!StageId2PlayedTimes_.Equals(p1.StageId2PlayedTimes_))
 		{
 			return false;
 		}
-		if (!OperateInCampBits_.Equals(_1.OperateInCampBits_))
+		if (!OperateInCampBits_.Equals(p1.OperateInCampBits_))
 		{
 			return false;
 		}
-		if (!OperateInCampId2Index_.Equals(_1.OperateInCampId2Index_))
+		if (!OperateInCampId2Index_.Equals(p1.OperateInCampId2Index_))
 		{
 			return false;
 		}
-		if (!CharInCampGroup_.Equals(_1.CharInCampGroup_))
+		if (!CharInCampGroup_.Equals(p1.CharInCampGroup_))
 		{
 			return false;
 		}
-		if (!RewardReceivedCampGroup_.Equals(_1.RewardReceivedCampGroup_))
+		if (!RewardReceivedCampGroup_.Equals(p1.RewardReceivedCampGroup_))
 		{
 			return false;
 		}
-		if (SelectedCampId != _1.SelectedCampId)
+		if (SelectedCampId != p1.SelectedCampId)
 		{
 			return false;
 		}
-		if (!UnlockCampIds_.Equals(_1.UnlockCampIds_))
+		if (!UnlockCampIds_.Equals(p1.UnlockCampIds_))
 		{
 			return false;
 		}
-		if (CurrentMusicId != _1.CurrentMusicId)
+		if (CurrentMusicId != p1.CurrentMusicId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -298,42 +298,42 @@ public sealed class CampDataSectionNtf : IMessage<CampDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
 		if (PlayerLevel != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(PlayerLevel);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(PlayerLevel);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PlayerExp);
 		}
-		StageId2PlayedTimes_.WriteTo(_1, _repeated_StageId2PlayedTimes_codec);
-		OperateInCampBits_.WriteTo(_1, _repeated_OperateInCampBits_codec);
-		OperateInCampId2Index_.WriteTo(_1, _repeated_OperateInCampId2Index_codec);
-		CharInCampGroup_.WriteTo(_1, _repeated_CharInCampGroup_codec);
-		RewardReceivedCampGroup_.WriteTo(_1, _repeated_RewardReceivedCampGroup_codec);
+		StageId2PlayedTimes_.WriteTo(p1, _repeated_StageId2PlayedTimes_codec);
+		OperateInCampBits_.WriteTo(p1, _repeated_OperateInCampBits_codec);
+		OperateInCampId2Index_.WriteTo(p1, _repeated_OperateInCampId2Index_codec);
+		CharInCampGroup_.WriteTo(p1, _repeated_CharInCampGroup_codec);
+		RewardReceivedCampGroup_.WriteTo(p1, _repeated_RewardReceivedCampGroup_codec);
 		if (SelectedCampId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SelectedCampId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SelectedCampId);
 		}
-		UnlockCampIds_.WriteTo(_1, _repeated_UnlockCampIds_codec);
+		UnlockCampIds_.WriteTo(p1, _repeated_UnlockCampIds_codec);
 		if (CurrentMusicId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(CurrentMusicId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(CurrentMusicId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -375,87 +375,87 @@ public sealed class CampDataSectionNtf : IMessage<CampDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CampDataSectionNtf _1)
+	public void MergeFrom(CampDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.PlayerLevel != 0)
+			if (p1.PlayerLevel != 0)
 			{
-				PlayerLevel = _1.PlayerLevel;
+				PlayerLevel = p1.PlayerLevel;
 			}
-			if (_1.PlayerExp != 0)
+			if (p1.PlayerExp != 0)
 			{
-				PlayerExp = _1.PlayerExp;
+				PlayerExp = p1.PlayerExp;
 			}
-			StageId2PlayedTimes_.Add(_1.StageId2PlayedTimes_);
-			OperateInCampBits_.Add(_1.OperateInCampBits_);
-			OperateInCampId2Index_.Add(_1.OperateInCampId2Index_);
-			CharInCampGroup_.Add(_1.CharInCampGroup_);
-			RewardReceivedCampGroup_.Add(_1.RewardReceivedCampGroup_);
-			if (_1.SelectedCampId != 0)
+			StageId2PlayedTimes_.Add(p1.StageId2PlayedTimes_);
+			OperateInCampBits_.Add(p1.OperateInCampBits_);
+			OperateInCampId2Index_.Add(p1.OperateInCampId2Index_);
+			CharInCampGroup_.Add(p1.CharInCampGroup_);
+			RewardReceivedCampGroup_.Add(p1.RewardReceivedCampGroup_);
+			if (p1.SelectedCampId != 0)
 			{
-				SelectedCampId = _1.SelectedCampId;
+				SelectedCampId = p1.SelectedCampId;
 			}
-			UnlockCampIds_.Add(_1.UnlockCampIds_);
-			if (_1.CurrentMusicId != 0)
+			UnlockCampIds_.Add(p1.UnlockCampIds_);
+			if (p1.CurrentMusicId != 0)
 			{
-				CurrentMusicId = _1.CurrentMusicId;
+				CurrentMusicId = p1.CurrentMusicId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 16u:
-				PlayerLevel = _1.ReadInt32();
+				PlayerLevel = p1.ReadInt32();
 				break;
 			case 24u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 34u:
-				StageId2PlayedTimes_.AddEntriesFrom(_1, _repeated_StageId2PlayedTimes_codec);
+				StageId2PlayedTimes_.AddEntriesFrom(p1, _repeated_StageId2PlayedTimes_codec);
 				break;
 			case 40u:
 			case 42u:
-				OperateInCampBits_.AddEntriesFrom(_1, _repeated_OperateInCampBits_codec);
+				OperateInCampBits_.AddEntriesFrom(p1, _repeated_OperateInCampBits_codec);
 				break;
 			case 50u:
-				OperateInCampId2Index_.AddEntriesFrom(_1, _repeated_OperateInCampId2Index_codec);
+				OperateInCampId2Index_.AddEntriesFrom(p1, _repeated_OperateInCampId2Index_codec);
 				break;
 			case 56u:
 			case 58u:
-				CharInCampGroup_.AddEntriesFrom(_1, _repeated_CharInCampGroup_codec);
+				CharInCampGroup_.AddEntriesFrom(p1, _repeated_CharInCampGroup_codec);
 				break;
 			case 64u:
 			case 66u:
-				RewardReceivedCampGroup_.AddEntriesFrom(_1, _repeated_RewardReceivedCampGroup_codec);
+				RewardReceivedCampGroup_.AddEntriesFrom(p1, _repeated_RewardReceivedCampGroup_codec);
 				break;
 			case 72u:
-				SelectedCampId = _1.ReadInt32();
+				SelectedCampId = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
-				UnlockCampIds_.AddEntriesFrom(_1, _repeated_UnlockCampIds_codec);
+				UnlockCampIds_.AddEntriesFrom(p1, _repeated_UnlockCampIds_codec);
 				break;
 			case 88u:
-				CurrentMusicId = _1.ReadInt32();
+				CurrentMusicId = p1.ReadInt32();
 				break;
 			}
 		}

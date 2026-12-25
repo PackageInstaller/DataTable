@@ -1,4 +1,5 @@
 using System;
+using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ProjectU.Utility;
 using UnityEngine;
 
@@ -13,22 +14,22 @@ public class FlopGameMissionTabBarGroup
 
 	public FlopGameMissionDarkTabBar DarkBar { get; private set; }
 
-	public FlopGameMissionTabBarGroup(FlopGameMissionTab _1, GameObject _1, GameObject _1)
+	public FlopGameMissionTabBarGroup(FlopGameMissionTab p1, GameObject p2, GameObject p3)
 	{
-		Tab = _1;
-		HighlightBar = GameObjectUtility.AddControllerToGameObject<FlopGameMissionHighlightTabBar>(_1);
-		HighlightBar.Initlize("FlopGameMissionHighlightTabBar", _1: true);
-		DarkBar = GameObjectUtility.AddControllerToGameObject<FlopGameMissionDarkTabBar>(_1);
-		DarkBar.Initlize("FlopGameMissionDarkTabBar", _1: true);
+		Tab = p1;
+		HighlightBar = GameObjectUtility.AddControllerToGameObject<FlopGameMissionHighlightTabBar>(p2);
+		HighlightBar.Initlize("FlopGameMissionHighlightTabBar", p2: true);
+		DarkBar = GameObjectUtility.AddControllerToGameObject<FlopGameMissionDarkTabBar>(p3);
+		DarkBar.Initlize("FlopGameMissionDarkTabBar", p2: true);
 	}
 
-	public void SetHighlightBarClick(Action<FlopGameMissionTabBarGroup> _1)
+	public void SetHighlightBarClick(Action<FlopGameMissionTabBarGroup> p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			HighlightBar.SetBtnClick(delegate
+			HighlightBar.SetBtnClick((UIControllerBase uIControllerBase) =>
 			{
-				_1(this);
+				p1(this);
 			});
 		}
 		else
@@ -37,13 +38,13 @@ public class FlopGameMissionTabBarGroup
 		}
 	}
 
-	public void SetDarkBarClick(Action<FlopGameMissionTabBarGroup> _1)
+	public void SetDarkBarClick(Action<FlopGameMissionTabBarGroup> p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			DarkBar.SetBtnClick(delegate
+			DarkBar.SetBtnClick((UIControllerBase uIControllerBase) =>
 			{
-				_1(this);
+				p1(this);
 			});
 		}
 		else
@@ -54,19 +55,19 @@ public class FlopGameMissionTabBarGroup
 
 	public void Select()
 	{
-		HighlightBar.SetActive(_1: true);
-		DarkBar.SetActive(_1: false);
+		HighlightBar.SetActive(p1: true);
+		DarkBar.SetActive(p1: false);
 	}
 
 	public void UnSelect()
 	{
-		DarkBar.SetActive(_1: true);
-		HighlightBar.SetActive(_1: false);
+		DarkBar.SetActive(p1: true);
+		HighlightBar.SetActive(p1: false);
 	}
 
-	public void SetRedPointActive(bool _1)
+	public void SetRedPointActive(bool p1)
 	{
-		HighlightBar.SetRedPointActive(_1);
-		DarkBar.SetRedPointActive(_1);
+		HighlightBar.SetRedPointActive(p1);
+		DarkBar.SetRedPointActive(p1);
 	}
 }

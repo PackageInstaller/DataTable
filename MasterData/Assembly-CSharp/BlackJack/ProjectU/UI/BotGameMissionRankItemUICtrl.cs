@@ -50,15 +50,15 @@ public class BotGameMissionRankItemUICtrl : UIControllerBase
 		});
 	}
 
-	public void FillInfo(UserSummary _1)
+	public void FillInfo(UserSummary p1)
 	{
-		m_userSummary = _1;
-		UIUtility.SetPlayerHead(_1, m_charImg, m_rarityImg, m_headerFrameDummy, _1: false);
-		UIUtility.SetPlayerNameplate(m_namePlate, _1.EquipTitleId);
-		m_level.SetTextSafely(_1.Level.ToString());
-		m_nameText.SetTextSafely(_1.Name);
-		m_selfNameText.SetTextSafely(_1.Name);
-		bool flag = _1.UserId == GameStaticVar.gamePlayer._0024ojD();
+		m_userSummary = p1;
+		UIUtility.SetPlayerHead(p1, m_charImg, m_rarityImg, m_headerFrameDummy, p5: false);
+		UIUtility.SetPlayerNameplate(m_namePlate, p1.EquipTitleId);
+		m_level.SetTextSafely(p1.Level.ToString());
+		m_nameText.SetTextSafely(p1.Name);
+		m_selfNameText.SetTextSafely(p1.Name);
+		bool flag = p1.UserId == GameStaticVar.gamePlayer._0024qkD();
 		m_nameState.SetToUIStateExtra(flag ? "Self" : "Normal");
 	}
 }

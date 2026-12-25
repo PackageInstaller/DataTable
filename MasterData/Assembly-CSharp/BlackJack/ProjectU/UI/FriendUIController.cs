@@ -234,21 +234,21 @@ public sealed class FriendUIController : UIControllerBase
 
 	public UIProcess CreateUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public UIProcess GetFriendHelperCloseProcess(bool _1 = false)
+	public UIProcess GetFriendHelperCloseProcess(bool p1 = false)
 	{
-		return m_friendHelperCtrl.GetFriendHelperCloseProcess(_1);
+		return m_friendHelperCtrl.GetFriendHelperCloseProcess(p1);
 	}
 
-	public void InitViews(int _1)
+	public void InitViews(int p1)
 	{
 		SetSendAllFriendshipPointButtonState();
 		SetGetAllFriendshipPointButtonState();
 		SetFriendshipPointButtonsVisible(FriendUITask.IsFriendshipGivingFunctionOpen());
-		m_friendHelperToggle.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FriendAssistance, _1: false));
+		m_friendHelperToggle.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FriendAssistance, p2: false));
 	}
 
 	public void SetPanelScrollViewReset()
@@ -256,14 +256,14 @@ public sealed class FriendUIController : UIControllerBase
 		m_friendScrollView.GetComponent<ScrollRect>().normalizedPosition = new Vector2(0f, 1f);
 	}
 
-	public void SetScrollViewActive(bool _1)
+	public void SetScrollViewActive(bool p1)
 	{
-		m_friendScrollViewContent.SetActiveSafely(_1);
+		m_friendScrollViewContent.SetActiveSafely(p1);
 	}
 
-	public void SetFirstToggleOn(FriendPanelType _1 = FriendPanelType.Friend)
+	public void SetFirstToggleOn(FriendPanelType p1 = FriendPanelType.Friend)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case FriendPanelType.AcrossServerFriend:
 			m_acrossServerToggle.isOn = true;
@@ -277,131 +277,131 @@ public sealed class FriendUIController : UIControllerBase
 		}
 	}
 
-	public void SetFriendshipPointButtonsVisible(bool _1)
+	public void SetFriendshipPointButtonsVisible(bool p1)
 	{
-		m_sendAllButton.SetActiveSafely(_1);
-		m_receiveAllButton.SetActiveSafely(_1);
+		m_sendAllButton.SetActiveSafely(p1);
+		m_receiveAllButton.SetActiveSafely(p1);
 	}
 
-	public void SetSendAllFriendshipPointButtonInteractable(bool _1)
+	public void SetSendAllFriendshipPointButtonInteractable(bool p1)
 	{
 		CommonUIStateController component = m_sendAllButton.GetComponent<CommonUIStateController>();
 		if ((bool)component)
 		{
-			component.SetToUIStateExtra(_1 ? "Normal" : "Grey");
+			component.SetToUIStateExtra(p1 ? "Normal" : "Grey");
 		}
-		m_sendAllButton.interactable = _1;
+		m_sendAllButton.interactable = p1;
 	}
 
-	public void SetReceiveAllFriendshipPointButtonInteractable(bool _1, bool _1)
+	public void SetReceiveAllFriendshipPointButtonInteractable(bool p1, bool p2)
 	{
 		CommonUIStateController component = m_receiveAllButton.GetComponent<CommonUIStateController>();
 		if ((bool)component)
 		{
-			component.SetToUIStateExtra(_1 ? "Normal" : "Grey");
+			component.SetToUIStateExtra(p2 ? "Normal" : "Grey");
 		}
-		m_receiveAllButton.interactable = _1;
+		m_receiveAllButton.interactable = p1;
 	}
 
-	public void SetFriendPanel(List<UserSummary> _1)
+	public void SetFriendPanel(List<UserSummary> p1)
 	{
-		m_friendTypeObj.SetActiveSafely(_1: true);
-		m_friendTypeCount.text = _1.Count + "/" + ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxFriendsCount);
-		m_friendTypeTitle.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FriendTip1);
-		_1.Sort(FriendUIController_Sort);
-		SetBasicBigFriendInfo(m_friendScrollViewContent, _1, FriendInfoType.Friend);
+		m_friendTypeObj.SetActiveSafely(p2: true);
+		m_friendTypeCount.text = p1.Count + "/" + ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_MaxFriendsCount);
+		m_friendTypeTitle.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_FriendTip1);
+		p1.Sort(FriendUIController_Sort);
+		SetBasicBigFriendInfo(m_friendScrollViewContent, p1, FriendInfoType.Friend);
 		if (FriendUITask.IsFriendshipGivingFunctionOpen())
 		{
 			SetSendAllFriendshipPointButtonState();
 			SetGetAllFriendshipPointButtonState();
-			SetFriendshipPointButtonsVisible(_1: true);
+			SetFriendshipPointButtonsVisible(p1: true);
 		}
 		else
 		{
-			SetFriendshipPointButtonsVisible(_1: false);
+			SetFriendshipPointButtonsVisible(p1: false);
 		}
-		m_friendScrollView.SetActiveSafely(_1.Count != 0);
-		m_noneGroup.SetActiveSafely(_1.Count == 0);
+		m_friendScrollView.SetActiveSafely(p1.Count != 0);
+		m_noneGroup.SetActiveSafely(p1.Count == 0);
 	}
 
-	public void SetAcrossServerFriendPanel(List<UserSummary> _1)
+	public void SetAcrossServerFriendPanel(List<UserSummary> p1)
 	{
-		m_friendTypeObj.SetActiveSafely(_1: true);
-		m_friendTypeTitle.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FriendTip2);
-		m_friendTypeCount.text = _1.Count + "/" + ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxFriendsCount);
-		_1.Sort(FriendUIController_Sort);
-		SetBasicBigFriendInfo(m_friendScrollViewContent, _1, FriendInfoType.AcrossServerFriend);
-		SetFriendshipPointButtonsVisible(_1: false);
-		m_friendScrollView.SetActiveSafely(_1.Count != 0);
-		m_noneGroup.SetActiveSafely(_1.Count == 0);
+		m_friendTypeObj.SetActiveSafely(p2: true);
+		m_friendTypeTitle.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_FriendTip2);
+		m_friendTypeCount.text = p1.Count + "/" + ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_MaxFriendsCount);
+		p1.Sort(FriendUIController_Sort);
+		SetBasicBigFriendInfo(m_friendScrollViewContent, p1, FriendInfoType.AcrossServerFriend);
+		SetFriendshipPointButtonsVisible(p1: false);
+		m_friendScrollView.SetActiveSafely(p1.Count != 0);
+		m_noneGroup.SetActiveSafely(p1.Count == 0);
 	}
 
-	public void SetRecentPanel(List<UserSummary> _1)
+	public void SetRecentPanel(List<UserSummary> p1)
 	{
-		m_friendTypeObj.SetActiveSafely(_1: false);
-		_1.Sort(FriendUIController_Sort);
-		SetBasicBigFriendInfo(m_friendScrollViewContent, _1, FriendInfoType.Recent);
-		SetFriendshipPointButtonsVisible(_1: false);
-		m_friendScrollView.SetActiveSafely(_1.Count != 0);
-		m_noneGroup.SetActiveSafely(_1.Count == 0);
+		m_friendTypeObj.SetActiveSafely(p2: false);
+		p1.Sort(FriendUIController_Sort);
+		SetBasicBigFriendInfo(m_friendScrollViewContent, p1, FriendInfoType.Recent);
+		SetFriendshipPointButtonsVisible(p1: false);
+		m_friendScrollView.SetActiveSafely(p1.Count != 0);
+		m_noneGroup.SetActiveSafely(p1.Count == 0);
 	}
 
 	public void SetAddFriendPanel()
 	{
 		m_addFriendPanelInputText.text = string.Empty;
 		ProjectUPlayerContext projectUPlayerContext = ((ProjectUGameManager)GameManager.Instance).PlayerContext as ProjectUPlayerContext;
-		m_currentChannelID = projectUPlayerContext.GetBornChannelIdFromUserId(projectUPlayerContext.GamePlayer._0024ojD());
+		m_currentChannelID = projectUPlayerContext.GetBornChannelIdFromUserId(projectUPlayerContext.GamePlayer._0024qkD());
 		m_addFriendPanelServerNameText.text = LoginUITask.GetCurrentSelectServerInfo().m_serverName;
 		m_addFriendPanelServerNameText2.text = LoginUITask.GetCurrentSelectServerInfo().m_serverName;
 	}
 
-	public void ShowFriendShipPointTip(string _1)
+	public void ShowFriendShipPointTip(string p1)
 	{
-		TipWindowUITask.ShowTipWindow(_1);
+		TipWindowUITask.ShowTipWindow(p1);
 	}
 
-	public void SetShieldPanel(List<UserSummary> _1)
+	public void SetShieldPanel(List<UserSummary> p1)
 	{
-		m_shieldPanelShieldCount.text = _1.Count + "/" + ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxBlacklist);
-		SetBasicSmallFriendInfo(m_shieldPanelScrollViewContent, _1, FriendInfoType.Shield);
+		m_shieldPanelShieldCount.text = p1.Count + "/" + ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_MaxBlacklist);
+		SetBasicSmallFriendInfo(m_shieldPanelScrollViewContent, p1, FriendInfoType.Shield);
 		m_shieldPanelScrollView.GetComponent<ScrollRect>().normalizedPosition = Vector2.one;
-		m_shieldEmptyDesc.SetActiveSafely(_1.Count == 0);
+		m_shieldEmptyDesc.SetActiveSafely(p1.Count == 0);
 	}
 
-	public void SetFindFriendList(List<UserSummary> _1)
+	public void SetFindFriendList(List<UserSummary> p1)
 	{
 		m_isFindFriend = true;
 		m_isRecommendFriend = false;
 		m_addFriendPanelFindFriendTextGameObject.SetActive(value: true);
 		m_addFriendPanelRecommendTextGameObject.SetActive(value: false);
 		UpdateFriendPanelChangeButton();
-		if (_1.Count > 0)
+		if (p1.Count > 0)
 		{
 			m_addFriendPanelNotFindFriendGameObject.SetActive(value: false);
-			SetBasicSmallFriendInfo(m_addFriendPanelRecommendScrollViewContent, _1, FriendInfoType.AddFriend);
+			SetBasicSmallFriendInfo(m_addFriendPanelRecommendScrollViewContent, p1, FriendInfoType.AddFriend);
 			m_addFriendPanelRecommendScrollView.GetComponent<ScrollRect>().normalizedPosition = Vector2.one;
 		}
 		else
 		{
 			m_addFriendPanelNotFindFriendGameObject.SetActive(value: true);
-			SetBasicSmallFriendInfo(m_addFriendPanelRecommendScrollViewContent, _1, FriendInfoType.AddFriend);
+			SetBasicSmallFriendInfo(m_addFriendPanelRecommendScrollViewContent, p1, FriendInfoType.AddFriend);
 			m_addFriendPanelRecommendScrollView.GetComponent<ScrollRect>().normalizedPosition = Vector2.one;
 		}
 	}
 
-	public void SetRecommendFriendsList(List<UserSummary> _1)
+	public void SetRecommendFriendsList(List<UserSummary> p1)
 	{
 		m_isFindFriend = false;
 		m_isRecommendFriend = true;
 		m_addFriendPanelNotFindFriendGameObject.SetActive(value: false);
 		UpdateFriendPanelChangeButton();
-		if (_1 != null)
+		if (p1 != null)
 		{
 			m_recommendFriendList.Clear();
-			m_recommendFriendList.AddRange(_1);
+			m_recommendFriendList.AddRange(p1);
 			m_addFriendPanelFindFriendTextGameObject.SetActive(value: false);
 			m_addFriendPanelRecommendTextGameObject.SetActive(value: true);
-			SetBasicSmallFriendInfo(m_addFriendPanelRecommendScrollViewContent, _1, FriendInfoType.RecommendFriend);
+			SetBasicSmallFriendInfo(m_addFriendPanelRecommendScrollViewContent, p1, FriendInfoType.RecommendFriend);
 			m_addFriendPanelRecommendScrollView.GetComponent<ScrollRect>().normalizedPosition = Vector2.one;
 		}
 	}
@@ -411,15 +411,15 @@ public sealed class FriendUIController : UIControllerBase
 		m_addFriendPanelChangeButton.SetActiveSafely(!m_isFindFriend);
 	}
 
-	public void SetApplyFriendsList(List<UserSummary> _1)
+	public void SetApplyFriendsList(List<UserSummary> p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			m_applyFriendList.Clear();
-			m_applyFriendList.AddRange(_1);
-			SetBasicSmallFriendInfo(m_addFriendPanelApplyScrollViewContent, _1, FriendInfoType.FriendApply);
+			m_applyFriendList.AddRange(p1);
+			SetBasicSmallFriendInfo(m_addFriendPanelApplyScrollViewContent, p1, FriendInfoType.FriendApply);
 			m_addFriendPanelApplyScrollView.GetComponent<ScrollRect>().normalizedPosition = Vector2.one;
-			m_applyGroup.SetToUIStateExtra((_1.Count > 0) ? "Have" : "None");
+			m_applyGroup.SetToUIStateExtra((p1.Count > 0) ? "Have" : "None");
 		}
 	}
 
@@ -433,14 +433,14 @@ public sealed class FriendUIController : UIControllerBase
 		m_friendHelperCtrl.UpdateFriendHelperInfo();
 	}
 
-	public void ToggleFriendHelperMode(bool _1)
+	public void ToggleFriendHelperMode(bool p1)
 	{
-		m_buttonGroup.SetActiveSafely(!_1);
-		m_friendHelperCtrl.SetActiveSafely(_1);
-		if (_1)
+		m_buttonGroup.SetActiveSafely(!p1);
+		m_friendHelperCtrl.SetActiveSafely(p1);
+		if (p1)
 		{
-			m_friendScrollView.SetActiveSafely(_1: false);
-			m_noneGroup.SetActiveSafely(_1: false);
+			m_friendScrollView.SetActiveSafely(p2: false);
+			m_noneGroup.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -469,22 +469,22 @@ public sealed class FriendUIController : UIControllerBase
 		m_serverInfoCtrl = GameObjectUtility.AddControllerToGameObject<FriendServerListUIController>(m_playerListScrollView.gameObject);
 		m_serverInfoCtrl.EventOnClick += FriendServerInfoUIController_OnItemClick;
 		m_frinedBgIns.Setup(m_underPatternItem, m_patternGroup);
-		m_friendScrollView.onValueChanged.AddListener(delegate
+		m_friendScrollView.onValueChanged.AddListener((Vector2 p1) =>
 		{
 			RectTransform component = m_patternGroup.GetComponent<RectTransform>();
 			RectTransform component2 = m_friendScrollViewContent.GetComponent<RectTransform>();
 			component.anchoredPosition = component2.anchoredPosition;
 		});
-		m_underPatternItem.SetActiveSafely(_1: false);
+		m_underPatternItem.SetActiveSafely(p2: false);
 		m_friendHelperCtrl = GameObjectUtility.AddControllerToGameObject<FriendHelperUIController>(m_friendHelperGroup);
 	}
 
-	private int FriendUIController_Sort(UserSummary _1, UserSummary _1)
+	private int FriendUIController_Sort(UserSummary p1, UserSummary p2)
 	{
-		int num = (_1.Online ? 1 : 0);
-		int num2 = (_1.Online ? 1 : 0) - num;
-		int num3 = _1.AllCharBattlePower - _1.AllCharBattlePower;
-		TimeSpan timeSpan = _1.LogoutTime - _1.LogoutTime;
+		int num = (p1.Online ? 1 : 0);
+		int num2 = (p2.Online ? 1 : 0) - num;
+		int num3 = p2.AllCharBattlePower - p1.AllCharBattlePower;
+		TimeSpan timeSpan = p2.LogoutTime - p1.LogoutTime;
 		int result = 1;
 		if (num2 != 0)
 		{
@@ -501,14 +501,14 @@ public sealed class FriendUIController : UIControllerBase
 		return result;
 	}
 
-	private void SetBasicBigFriendInfo(GameObject _1, List<UserSummary> _1, FriendInfoType _1, bool _1 = false)
+	private void SetBasicBigFriendInfo(GameObject p1, List<UserSummary> p2, FriendInfoType p3, bool p4 = false)
 	{
-		int childCount = _1.transform.childCount;
+		int childCount = p1.transform.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
-			_1.transform.GetChild(i).gameObject.SetActive(value: false);
+			p1.transform.GetChild(i).gameObject.SetActive(value: false);
 		}
-		int count = _1.Count;
+		int count = p2.Count;
 		for (int j = 0; j < count; j++)
 		{
 			FriendBigItemUIController friendBigItemUIController = null;
@@ -524,13 +524,13 @@ public sealed class FriendUIController : UIControllerBase
 				friendBigItemUIController.EventOnSendFriendShipPoints += OnSendFriendshipPointButtonClick;
 				friendBigItemUIController.EventOnGetFriendShipPoints += OnGetFriendshipPointButtonClick;
 				friendBigItemUIController.EventOnFriendShipPointsDone += OnFriendshipPointDoneButtonClick;
-				gameObject.transform.SetParent(_1.transform, worldPositionStays: false);
+				gameObject.transform.SetParent(p1.transform, worldPositionStays: false);
 			}
 			else
 			{
-				friendBigItemUIController = _1.transform.GetChild(j).GetComponent<FriendBigItemUIController>();
+				friendBigItemUIController = p1.transform.GetChild(j).GetComponent<FriendBigItemUIController>();
 			}
-			friendBigItemUIController.SetFriendInfo(_1.get_Item(j), _1, _1);
+			friendBigItemUIController.SetFriendInfo(p2.get_Item(j), p3, p4);
 			friendBigItemUIController.gameObject.SetActive(value: true);
 		}
 		m_frinedBgIns.Deactive();
@@ -541,38 +541,38 @@ public sealed class FriendUIController : UIControllerBase
 		}
 		for (int k = 0; k < num; k++)
 		{
-			bool _2 = false;
-			m_frinedBgIns.Allocate(out _2);
+			bool p5 = false;
+			m_frinedBgIns.Allocate(out p5);
 		}
 	}
 
-	private void SetBasicSmallFriendInfo(GameObject _1, List<UserSummary> _1, FriendInfoType _1, int _1 = 0)
+	private void SetBasicSmallFriendInfo(GameObject p1, List<UserSummary> p2, FriendInfoType p3, int p4 = 0)
 	{
-		int childCount = _1.transform.childCount;
+		int childCount = p1.transform.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
-			_1.transform.GetChild(i).gameObject.SetActive(value: false);
+			p1.transform.GetChild(i).gameObject.SetActive(value: false);
 		}
-		int count = _1.Count;
+		int count = p2.Count;
 		for (int j = 0; j < count; j++)
 		{
 			FriendSmallItemUIController friendSmallItemUIController = null;
-			friendSmallItemUIController = ((j < childCount) ? _1.transform.GetChild(j).GetComponent<FriendSmallItemUIController>() : CreateSmallFriendItem(_1));
-			friendSmallItemUIController.SetFriendInfo(_1.get_Item(j), _1);
+			friendSmallItemUIController = ((j < childCount) ? p1.transform.GetChild(j).GetComponent<FriendSmallItemUIController>() : CreateSmallFriendItem(p1));
+			friendSmallItemUIController.SetFriendInfo(p2.get_Item(j), p3);
 			friendSmallItemUIController.gameObject.SetActive(value: true);
 		}
-		if (count < _1)
+		if (count < p4)
 		{
-			for (int k = count; k < _1; k++)
+			for (int k = count; k < p4; k++)
 			{
 				FriendSmallItemUIController friendSmallItemUIController2 = null;
-				friendSmallItemUIController2 = ((k < childCount) ? _1.transform.GetChild(k).GetComponent<FriendSmallItemUIController>() : CreateSmallFriendItem(_1));
-				friendSmallItemUIController2.SetFriendInfo(null, _1);
+				friendSmallItemUIController2 = ((k < childCount) ? p1.transform.GetChild(k).GetComponent<FriendSmallItemUIController>() : CreateSmallFriendItem(p1));
+				friendSmallItemUIController2.SetFriendInfo(null, p3);
 			}
 		}
 	}
 
-	private FriendSmallItemUIController CreateSmallFriendItem(GameObject _1)
+	private FriendSmallItemUIController CreateSmallFriendItem(GameObject p1)
 	{
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_friendSmallItemPrefab);
 		FriendSmallItemUIController friendSmallItemUIController = GameObjectUtility.AddControllerToGameObject<FriendSmallItemUIController>(gameObject);
@@ -583,61 +583,61 @@ public sealed class FriendUIController : UIControllerBase
 		friendSmallItemUIController.EventOnDisagree += OnFriendApplyDeclineButtonClick;
 		friendSmallItemUIController.EventOnSelectToggleValueChanged += OnInviteFriendToGroupToggleValueChanged;
 		friendSmallItemUIController.EventOnUnblock += FriendSmallItem_OnUnblockButtonCb;
-		gameObject.transform.SetParent(_1.transform, worldPositionStays: false);
+		gameObject.transform.SetParent(p1.transform, worldPositionStays: false);
 		return friendSmallItemUIController;
 	}
 
 	private void SetSendAllFriendshipPointButtonState()
 	{
-		bool sendAllFriendshipPointButtonInteractable = (((ProjectUGameManager)GameManager.Instance).PlayerContext as ProjectUPlayerContext).GamePlayer._0024nWd(out var );
-		Debug.Log("设置‘全部赠送按钮’状态，CanGiveReputationAll " + );
+		bool sendAllFriendshipPointButtonInteractable = (((ProjectUGameManager)GameManager.Instance).PlayerContext as ProjectUPlayerContext).GamePlayer._0024pXd(out var p);
+		Debug.Log("设置‘全部赠送按钮’状态，CanGiveReputationAll " + p);
 		SetSendAllFriendshipPointButtonInteractable(sendAllFriendshipPointButtonInteractable);
 	}
 
 	private void SetGetAllFriendshipPointButtonState()
 	{
-		bool flag = (((ProjectUGameManager)GameManager.Instance).PlayerContext as ProjectUPlayerContext).GamePlayer._0024muD(out var );
-		Debug.Log("设置‘全部领取按钮’状态，CanReceiveReputationAll " + );
-		bool flag2 = flag;
-		bool flag3 = flag;
-		if (!flag &&  == 4156)
+		bool flag = (((ProjectUGameManager)GameManager.Instance).PlayerContext as ProjectUPlayerContext).GamePlayer._0024ovD(out var p);
+		Debug.Log("设置‘全部领取按钮’状态，CanReceiveReputationAll " + p);
+		bool p2 = flag;
+		bool p3 = flag;
+		if (!flag && p == 4156)
 		{
-			flag2 = true;
-			flag3 = false;
+			p2 = true;
+			p3 = false;
 		}
-		SetReceiveAllFriendshipPointButtonInteractable(flag2, flag3);
+		SetReceiveAllFriendshipPointButtonInteractable(p2, p3);
 	}
 
-	private void OnFriendToggle(bool _1)
+	private void OnFriendToggle(bool p1)
 	{
-		if (_1 && EventOnShowPanel != null)
+		if (p1 && EventOnShowPanel != null)
 		{
 			EventOnShowPanel(FriendPanelType.Friend);
 			SetPanelScrollViewReset();
 		}
 	}
 
-	private void OnAcrossServerToggle(bool _1)
+	private void OnAcrossServerToggle(bool p1)
 	{
-		if (_1 && EventOnShowPanel != null)
+		if (p1 && EventOnShowPanel != null)
 		{
 			EventOnShowPanel(FriendPanelType.AcrossServerFriend);
 			SetPanelScrollViewReset();
 		}
 	}
 
-	private void OnRecentToggle(bool _1)
+	private void OnRecentToggle(bool p1)
 	{
-		if (_1 && EventOnShowPanel != null)
+		if (p1 && EventOnShowPanel != null)
 		{
 			EventOnShowPanel(FriendPanelType.Recent);
 			SetPanelScrollViewReset();
 		}
 	}
 
-	private void OnFriendHelperToggle(bool _1)
+	private void OnFriendHelperToggle(bool p1)
 	{
-		if (_1 && EventOnShowPanel != null)
+		if (p1 && EventOnShowPanel != null)
 		{
 			EventOnShowPanel(FriendPanelType.FriendHelper);
 		}
@@ -672,7 +672,7 @@ public sealed class FriendUIController : UIControllerBase
 	private void OnShieldPanelCloseButtonClick()
 	{
 		m_shieldPanelUIStateController.SetToUIStateExtra("Close");
-		m_shieldPanelUIStateController.SetActiveSafely(_1: false);
+		m_shieldPanelUIStateController.SetActiveSafely(p2: false);
 	}
 
 	public void OnAddFriendButtonClick()
@@ -687,7 +687,7 @@ public sealed class FriendUIController : UIControllerBase
 		}
 		SetAddFriendPanel();
 		m_addFriendPanelUIStateController.SetToUIStateExtra("Show");
-		m_addFriendSwitchUIStateController.SetToUIStateExtra("AddFriend", true);
+		m_addFriendSwitchUIStateController.SetToUIStateExtra("AddFriend", p2: true);
 	}
 
 	private void OnAddFriendPanelCloseButtonClick()
@@ -705,7 +705,7 @@ public sealed class FriendUIController : UIControllerBase
 			EventOnShowPanel(FriendPanelType.Recent);
 		}
 		m_addFriendPanelUIStateController.SetToUIStateExtra("Close");
-		m_addFriendPanelUIStateController.SetActiveSafely(_1: false);
+		m_addFriendPanelUIStateController.SetActiveSafely(p2: false);
 	}
 
 	private void OnSelectServerButtonClick()
@@ -713,7 +713,7 @@ public sealed class FriendUIController : UIControllerBase
 		CommonUIStateController component = m_addFriendPanelSelectServerButton.GetComponent<CommonUIStateController>();
 		if (m_addFriendSwitchUIStateController.GetCurrentUIState() != null && m_addFriendSwitchUIStateController.GetCurrentUIState().StateName != "AddFriend")
 		{
-			m_addFriendSwitchUIStateController.SetToUIStateExtra("AddFriend", true);
+			m_addFriendSwitchUIStateController.SetToUIStateExtra("AddFriend", p2: true);
 			if ((bool)component)
 			{
 				component.SetToUIStateExtra("Grey");
@@ -731,13 +731,13 @@ public sealed class FriendUIController : UIControllerBase
 		}
 	}
 
-	private void FriendServerInfoUIController_OnItemClick(LoginUIServerInfo.ServerInfo _1)
+	private void FriendServerInfoUIController_OnItemClick(LoginUIServerInfo.ServerInfo p1)
 	{
-		m_addFriendSwitchUIStateController.SetToUIStateExtra("AddFriend", true);
+		m_addFriendSwitchUIStateController.SetToUIStateExtra("AddFriend", p2: true);
 		UpdateFriendPanelChangeButton();
-		m_currentChannelID = _1.m_bornChannelId;
-		m_addFriendPanelServerNameText.text = _1.m_serverName;
-		m_addFriendPanelServerNameText2.text = _1.m_serverName;
+		m_currentChannelID = p1.m_bornChannelId;
+		m_addFriendPanelServerNameText.text = p1.m_serverName;
+		m_addFriendPanelServerNameText2.text = p1.m_serverName;
 		CommonUIStateController component = m_addFriendPanelSelectServerButton.GetComponent<CommonUIStateController>();
 		if ((bool)component)
 		{
@@ -839,123 +839,123 @@ public sealed class FriendUIController : UIControllerBase
 		}
 	}
 
-	private void OnPlayerItemButtonClick(FriendBigItemUIController _1)
+	private void OnPlayerItemButtonClick(FriendBigItemUIController p1)
 	{
 		if (EventOnShowPlayerSimpleInfo != null)
 		{
-			EventOnShowPlayerSimpleInfo(_1.GetUserSummy(), _1.GetPlayerSimpleInfoPos(), _1.GetSimpleInfoPostionType());
+			EventOnShowPlayerSimpleInfo(p1.GetUserSummy(), p1.GetPlayerSimpleInfoPos(), p1.GetSimpleInfoPostionType());
 		}
 	}
 
-	private void OnPlayerItemButtonClick(FriendSmallItemUIController _1)
+	private void OnPlayerItemButtonClick(FriendSmallItemUIController p1)
 	{
 		if (EventOnShowPlayerSimpleInfo != null)
 		{
-			EventOnShowPlayerSimpleInfo(_1.GetUserSummy(), _1.GetPlayerSimpleInfoPos(), _1.GetSimpleInfoPostionType());
+			EventOnShowPlayerSimpleInfo(p1.GetUserSummy(), p1.GetPlayerSimpleInfoPos(), p1.GetSimpleInfoPostionType());
 		}
 	}
 
-	private void OnItemAddFriendButtonClick(FriendBigItemUIController _1)
+	private void OnItemAddFriendButtonClick(FriendBigItemUIController p1)
 	{
 		if (EventOnAddFriend != null)
 		{
 			m_friendAddList.Clear();
-			m_friendAddList.Add(_1.GetUserID());
+			m_friendAddList.Add(p1.GetUserID());
 			EventOnAddFriend(m_friendAddList);
 		}
 	}
 
-	private void OnItemKickFromGroupButtonClick(FriendBigItemUIController _1)
+	private void OnItemKickFromGroupButtonClick(FriendBigItemUIController p1)
 	{
 	}
 
-	private void OnUnblockPlayerButtonClick(FriendBigItemUIController _1)
+	private void OnUnblockPlayerButtonClick(FriendBigItemUIController p1)
 	{
 		if (EventOnUnblockPlayer != null)
 		{
-			EventOnUnblockPlayer(_1.GetUserID());
+			EventOnUnblockPlayer(p1.GetUserID());
 		}
 	}
 
-	private void OnChatButtonClick(FriendBigItemUIController _1)
+	private void OnChatButtonClick(FriendBigItemUIController p1)
 	{
 		if (EventOnChat != null)
 		{
-			EventOnChat(_1.GetUserSummy());
+			EventOnChat(p1.GetUserSummy());
 		}
 	}
 
-	private void OnSendFriendshipPointButtonClick(FriendBigItemUIController _1)
+	private void OnSendFriendshipPointButtonClick(FriendBigItemUIController p1)
 	{
 		if (EventOnSendFriendshipPoint != null)
 		{
-			EventOnSendFriendshipPoint(_1.GetUserID());
+			EventOnSendFriendshipPoint(p1.GetUserID());
 		}
 	}
 
-	private void OnGetFriendshipPointButtonClick(FriendBigItemUIController _1)
+	private void OnGetFriendshipPointButtonClick(FriendBigItemUIController p1)
 	{
 		if (EventOnGetFriendshipPoint != null)
 		{
-			EventOnGetFriendshipPoint(_1.GetUserID());
+			EventOnGetFriendshipPoint(p1.GetUserID());
 		}
 	}
 
-	private void OnFriendshipPointDoneButtonClick(FriendBigItemUIController _1)
+	private void OnFriendshipPointDoneButtonClick(FriendBigItemUIController p1)
 	{
 		if (EventOnFinishStateFriendshipPoint != null)
 		{
-			EventOnFinishStateFriendshipPoint(_1.GetUserID());
+			EventOnFinishStateFriendshipPoint(p1.GetUserID());
 		}
 	}
 
-	private void OnItemAddFriendButtonClick(FriendSmallItemUIController _1)
+	private void OnItemAddFriendButtonClick(FriendSmallItemUIController p1)
 	{
 		if (EventOnAddFriend != null)
 		{
 			m_friendAddList.Clear();
-			m_friendAddList.Add(_1.GetUserID());
+			m_friendAddList.Add(p1.GetUserID());
 			EventOnAddFriend(m_friendAddList);
 		}
 	}
 
-	private void OnChatButtonClick(FriendSmallItemUIController _1)
+	private void OnChatButtonClick(FriendSmallItemUIController p1)
 	{
 		if (EventOnChat != null)
 		{
-			EventOnChat(_1.GetUserSummy());
+			EventOnChat(p1.GetUserSummy());
 		}
 	}
 
-	private void OnFriendApplyAceeptButtonClick(FriendSmallItemUIController _1)
+	private void OnFriendApplyAceeptButtonClick(FriendSmallItemUIController p1)
 	{
 		if (EventOnFriendApplyAceept != null)
 		{
 			m_friendApplyAcceptList.Clear();
-			m_friendApplyAcceptList.Add(_1.GetUserID());
+			m_friendApplyAcceptList.Add(p1.GetUserID());
 			EventOnFriendApplyAceept(m_friendApplyAcceptList);
 		}
 	}
 
-	private void OnFriendApplyDeclineButtonClick(FriendSmallItemUIController _1)
+	private void OnFriendApplyDeclineButtonClick(FriendSmallItemUIController p1)
 	{
 		if (EventOnFriendApplyDecline != null)
 		{
 			m_friendApplyDeclineList.Clear();
-			m_friendApplyDeclineList.Add(_1.GetUserID());
+			m_friendApplyDeclineList.Add(p1.GetUserID());
 			EventOnFriendApplyDecline(m_friendApplyDeclineList);
 		}
 	}
 
-	private void OnInviteFriendToGroupToggleValueChanged(bool _1, FriendSmallItemUIController _1)
+	private void OnInviteFriendToGroupToggleValueChanged(bool p1, FriendSmallItemUIController p2)
 	{
 	}
 
-	private void FriendSmallItem_OnUnblockButtonCb(FriendSmallItemUIController _1)
+	private void FriendSmallItem_OnUnblockButtonCb(FriendSmallItemUIController p1)
 	{
 		if (EventOnUnblockPlayer != null)
 		{
-			EventOnUnblockPlayer(_1.GetUserID());
+			EventOnUnblockPlayer(p1.GetUserID());
 		}
 	}
 }

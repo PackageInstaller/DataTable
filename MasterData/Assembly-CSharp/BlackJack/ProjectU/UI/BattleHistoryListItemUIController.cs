@@ -56,7 +56,7 @@ public class BattleHistoryListItemUIController : UIControllerBase
 		{
 			component.EventOnScrollCellIndex += ScrollCellIndex;
 		}
-		m_heroPrefab.SetActiveSafely(_1: false);
+		m_heroPrefab.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -68,9 +68,9 @@ public class BattleHistoryListItemUIController : UIControllerBase
 		m_data = null;
 	}
 
-	public void RefreshView(BattleHistoryUITask.RecordUIData _1)
+	public void RefreshView(BattleHistoryUITask.RecordUIData p1)
 	{
-		m_data = _1;
+		m_data = p1;
 		RefreshPower();
 		RefreshHeroList();
 	}
@@ -84,7 +84,7 @@ public class BattleHistoryListItemUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshHeroList(bool _1 = true)
+	private void RefreshHeroList(bool p1 = true)
 	{
 		List<PassLevelRecordCharInfo> list = ((m_data != null && m_data.info != null) ? m_data.info.CharInfoList : null);
 		int i = 0;
@@ -93,41 +93,41 @@ public class BattleHistoryListItemUIController : UIControllerBase
 			for (; i < list.Count; i++)
 			{
 				BattleHistoryHeroItemUIController orCreateHeroCtrl = GetOrCreateHeroCtrl(i);
-				orCreateHeroCtrl.SetActiveSafely(_1: true);
+				orCreateHeroCtrl.SetActiveSafely(p2: true);
 				orCreateHeroCtrl.RefreshView(list.get_Item(i));
 			}
 		}
 		for (; i < m_heroCtrls.Count; i++)
 		{
-			m_heroCtrls.get_Item(i).SetActiveSafely(_1: false);
+			m_heroCtrls.get_Item(i).SetActiveSafely(p2: false);
 		}
-		if (m_heroListView.enabled & _1)
+		if (m_heroListView.enabled & p1)
 		{
 			m_heroListView.horizontalNormalizedPosition = 0f;
 		}
 	}
 
-	private BattleHistoryHeroItemUIController GetOrCreateHeroCtrl(int _1)
+	private BattleHistoryHeroItemUIController GetOrCreateHeroCtrl(int p1)
 	{
-		if (_1 < m_heroCtrls.Count)
+		if (p1 < m_heroCtrls.Count)
 		{
-			return m_heroCtrls.get_Item(_1);
+			return m_heroCtrls.get_Item(p1);
 		}
 		BattleHistoryHeroItemUIController battleHistoryHeroItemUIController = GameObjectUtility.AddControllerToGameObject<BattleHistoryHeroItemUIController>(GameObjectInstanteUtil.Instantiate(m_heroPrefab, m_content.transform));
 		m_heroCtrls.Add(battleHistoryHeroItemUIController);
 		return battleHistoryHeroItemUIController;
 	}
 
-	private void ScrollCellIndex(int _1)
+	private void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnItemUpdate != null)
 		{
 			EventOnItemUpdate(this);
 		}
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
 		if (EventOnItemClick != null)
 		{
@@ -135,7 +135,7 @@ public class BattleHistoryListItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnReplayBtnClick(UIControllerBase _1)
+	private void OnReplayBtnClick(UIControllerBase p1)
 	{
 		if (EventOnReplayBtnClick != null)
 		{

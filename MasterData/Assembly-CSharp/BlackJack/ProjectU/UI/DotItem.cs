@@ -8,15 +8,15 @@ public class DotItem : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_State;
 
-	public void SetCurrent(bool _1)
+	public void SetCurrent(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_State.SetToUIStateExtra("Activate", true);
+			m_State.SetToUIStateExtra("Activate", p2: true);
 		}
 		else
 		{
-			m_State.SetToUIStateExtra("Inactivate", true);
+			m_State.SetToUIStateExtra("Inactivate", p2: true);
 		}
 	}
 }

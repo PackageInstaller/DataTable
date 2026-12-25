@@ -6,10 +6,10 @@ public class SouShenComposeCardNetTask : NetWorkTaskBase
 {
 	private int m_cardId;
 
-	public SouShenComposeCardNetTask(int _1)
+	public SouShenComposeCardNetTask(int p1)
 	{
 		m_autoRetry = false;
-		m_cardId = _1;
+		m_cardId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,9 +29,9 @@ public class SouShenComposeCardNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSouShenComposeCardAck -= OnNetTaskAck;
 	}
 
-	private void OnNetTaskAck(int _1, int _1)
+	private void OnNetTaskAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

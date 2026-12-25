@@ -49,8 +49,8 @@ public class XunTianJiEnterUITask : UITask
 			ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(key);
 			if (configDataUnrealSeaSetting != null)
 			{
-				ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(configDataUnrealSeaSetting.ActivityID);
-				if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
+				ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(configDataUnrealSeaSetting.ActivityID);
+				if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024kke(GameStaticVar.playerContext.GetCurrServerTime()))
 				{
 					return true;
 				}
@@ -61,43 +61,43 @@ public class XunTianJiEnterUITask : UITask
 
 	public static float GetProcess()
 	{
-		int  = 0;
-		int _2 = 0;
-		GameStaticVar.gamePlayer._0024WcD(30200, out , out _2);
-		if ( != 0)
+		int p = 0;
+		int p2 = 0;
+		GameStaticVar.gamePlayer._0024YdD(30200, out p, out p2);
+		if (p != 0)
 		{
-			return (float)_2 / (float);
+			return (float)p2 / (float)p;
 		}
 		return 0f;
 	}
 
-	public static bool IsOpen(bool _1 = false)
+	public static bool IsOpen(bool p1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_TianDiCollect, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_TianDiCollect, out var _))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_TianDiCollect);
 			}
 			result = false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_XunTianJiEnter, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_XunTianJiEnter, p1))
 		{
 			result = false;
 		}
 		return result;
 	}
 
-	public XunTianJiEnterUITask(string _1)
+	public XunTianJiEnterUITask(string p1)
 		: base(typeof(XunTianJiEnterUITask).Name)
 	{
 	}
 
-	public static XunTianJiEnterUITask StartUITask(UIIntent _1)
+	public static XunTianJiEnterUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XunTianJiEnterUITask).Name);
-		XunTianJiEnterUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as XunTianJiEnterUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(XunTianJiEnterUITask).Name);
+		XunTianJiEnterUITask obj = UIManager.Instance.StartUITask(p2, p2: true) as XunTianJiEnterUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start XunTianJiEnterUITask failed.");
@@ -105,22 +105,22 @@ public class XunTianJiEnterUITask : UITask
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -168,17 +168,17 @@ public class XunTianJiEnterUITask : UITask
 		m_mainCtrl.UpdatePanel();
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XunTianJiEnterUITask.OnBackButtonClick");
-		UIProcess showOrCloseUIProcess = m_mainCtrl.GetShowOrCloseUIProcess(_1: false);
+		UIProcess showOrCloseUIProcess = m_mainCtrl.GetShowOrCloseUIProcess(p1: false);
 		if (showOrCloseUIProcess != null)
 		{
-			PlayUIProcess(showOrCloseUIProcess, _1: true, delegate
+			PlayUIProcess(showOrCloseUIProcess, p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				ReturnPrevUITask();
 				Pause();
@@ -191,24 +191,24 @@ public class XunTianJiEnterUITask : UITask
 		}
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XunTianJiEnterUITask.OnDescButtonClick");
 	}
 
-	private void OnItemClick(int _1)
+	private void OnItemClick(int p1)
 	{
 		Debug.Log("XunTianJiEnterUITask.OnItemClick");
-		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
-		if (ConfigDataLoader.Instance.GetConfigDataTianDiCollectXunTianJiInfo(_1) != null)
+		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p1);
+		if (ConfigDataLoader.Instance.GetConfigDataTianDiCollectXunTianJiInfo(p1) != null)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(configDataUnrealSeaSetting.ActivityID);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(configDataUnrealSeaSetting.ActivityID);
 			if (iLBOperationalActivityBase == null)
 			{
 				UnRealSeaManualUITask_V5.StartUITask(configDataUnrealSeaSetting.ActivityID, 0, m_currIntent);
 				Pause();
 			}
-			else if (!iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
+			else if (!iLBOperationalActivityBase._0024kke(GameStaticVar.playerContext.GetCurrServerTime()))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
@@ -224,9 +224,9 @@ public class XunTianJiEnterUITask : UITask
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()

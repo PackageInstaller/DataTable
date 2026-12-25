@@ -61,12 +61,12 @@ public sealed class CStoryAgeRangeInfo : IMessage<CStoryAgeRangeInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public CStoryAgeRangeInfo(CStoryAgeRangeInfo _1)
+	public CStoryAgeRangeInfo(CStoryAgeRangeInfo p1)
 		: this()
 	{
-		MinAge_ = _1.MinAge_;
-		MaxAge_ = _1.MaxAge_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MinAge_ = p1.MinAge_;
+		MaxAge_ = p1.MaxAge_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class CStoryAgeRangeInfo : IMessage<CStoryAgeRangeInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CStoryAgeRangeInfo);
+		return Equals(p1 as CStoryAgeRangeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CStoryAgeRangeInfo _1)
+	public bool Equals(CStoryAgeRangeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MinAge != _1.MinAge)
+		if (MinAge != p1.MinAge)
 		{
 			return false;
 		}
-		if (MaxAge != _1.MaxAge)
+		if (MaxAge != p1.MaxAge)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class CStoryAgeRangeInfo : IMessage<CStoryAgeRangeInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MinAge != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MinAge);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MinAge);
 		}
 		if (MaxAge != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(MaxAge);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(MaxAge);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class CStoryAgeRangeInfo : IMessage<CStoryAgeRangeInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CStoryAgeRangeInfo _1)
+	public void MergeFrom(CStoryAgeRangeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MinAge != 0)
+			if (p1.MinAge != 0)
 			{
-				MinAge = _1.MinAge;
+				MinAge = p1.MinAge;
 			}
-			if (_1.MaxAge != 0)
+			if (p1.MaxAge != 0)
 			{
-				MaxAge = _1.MaxAge;
+				MaxAge = p1.MaxAge;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MinAge = _1.ReadInt32();
+				MinAge = p1.ReadInt32();
 				break;
 			case 16u:
-				MaxAge = _1.ReadInt32();
+				MaxAge = p1.ReadInt32();
 				break;
 			}
 		}

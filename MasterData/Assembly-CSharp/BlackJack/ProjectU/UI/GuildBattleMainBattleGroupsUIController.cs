@@ -107,50 +107,50 @@ public class GuildBattleMainBattleGroupsUIController : MonoBehaviour
 		}
 	}
 
-	public void UpdateView(GuildBattleStage _1)
+	public void UpdateView(GuildBattleStage p1)
 	{
-		m_stage = _1;
+		m_stage = p1;
 		Transform child = m_guildGroup.GetChild(m_myGuildIdx);
-		child.SetActiveSafely(_1: true);
-		child.GetComponent<GuildBattleMainGuildUIController>().UpdateView(_1, _1: true, OnGuildItemClickCb);
+		child.SetActiveSafely(p2: true);
+		child.GetComponent<GuildBattleMainGuildUIController>().UpdateView(p1, p2: true, OnGuildItemClickCb);
 		if (GuildBattleMainUIUtil.isAfterMatch())
 		{
 			int num = Mathf.Min(m_guildGroup.childCount, GuildBattleMainUIUtil.GetBattleGuildNum());
 			for (int i = m_otherGuildStartIdx; i < num; i++)
 			{
-				m_guildGroup.GetChild(i).SetActiveSafely(_1: true);
+				m_guildGroup.GetChild(i).SetActiveSafely(p2: true);
 			}
 			for (int j = num; j < m_guildGroup.childCount; j++)
 			{
-				m_guildGroup.GetChild(j).SetActiveSafely(_1: false);
+				m_guildGroup.GetChild(j).SetActiveSafely(p2: false);
 			}
 			for (int k = m_otherGuildStartIdx; k < num; k++)
 			{
-				m_guildGroup.GetChild(k).GetComponent<GuildBattleMainGuildUIController>().UpdateView(_1, _1: false, OnGuildItemClickCb);
+				m_guildGroup.GetChild(k).GetComponent<GuildBattleMainGuildUIController>().UpdateView(p1, p2: false, OnGuildItemClickCb);
 			}
 		}
 		else
 		{
 			for (int l = m_otherGuildStartIdx; l < m_guildGroup.childCount; l++)
 			{
-				m_guildGroup.GetChild(l).SetActiveSafely(_1: false);
+				m_guildGroup.GetChild(l).SetActiveSafely(p2: false);
 			}
 		}
-		m_NPCGroup.SetActiveSafely(_1: false);
+		m_NPCGroup.SetActiveSafely(p2: false);
 		UpdateGuildDefendStates();
 	}
 
-	public void UpdateGuildPositons(bool _1)
+	public void UpdateGuildPositons(bool p1)
 	{
 		List<int> lastDistances = GuildBattleMainUIUtil.GetLastDistances();
 		UpdateGuildsRank();
-		if (_1 && lastDistances != null && lastDistances.Count > 0)
+		if (p1 && lastDistances != null && lastDistances.Count > 0)
 		{
 			m_posCalculator.Calculate(lastDistances, null);
-			UpdateGuildPos(_1: true, _1: true, m_posCalculator.GetPositionResults());
+			UpdateGuildPos(p1: true, p2: true, m_posCalculator.GetPositionResults());
 			m_posCalculator.Calculate(CurDistances, m_curRanks);
 			UpdateStartPosition();
-			UpdateGuildPos(_1: true, _1: true, m_startPositons);
+			UpdateGuildPos(p1: true, p2: true, m_startPositons);
 		}
 		else
 		{
@@ -160,16 +160,16 @@ public class GuildBattleMainBattleGroupsUIController : MonoBehaviour
 			{
 				positionResults.set_Item(1, new Vector2(positionResults.get_Item(1).x, positionResults.get_Item(1).y + 100f));
 			}
-			UpdateGuildPos(_1: true, _1: true, positionResults);
+			UpdateGuildPos(p1: true, p2: true, positionResults);
 			SetPVEItems();
 		}
 		UpdateGuildSRankState();
 		UpdateScrollHorizontal(MyGuildPosXToScrollPercent);
 	}
 
-	public void GuildPositionAnimating(Action _1 = null)
+	public void GuildPositionAnimating(Action p1 = null)
 	{
-		EventOnGuildMoveEnd = _1;
+		EventOnGuildMoveEnd = p1;
 		m_movingStartTime = Time.realtimeSinceStartup;
 		List<Vector2> positionResults = m_posCalculator.GetPositionResults();
 		int num = positionResults?.Count ?? 0;
@@ -260,33 +260,33 @@ public class GuildBattleMainBattleGroupsUIController : MonoBehaviour
 		}
 	}
 
-	private void OnGuildItemClickCb(bool _1, GuildBattleStage _1, int _1)
+	private void OnGuildItemClickCb(bool p1, GuildBattleStage p2, int p3)
 	{
 		if (EventOnGuildItemClick != null)
 		{
-			EventOnGuildItemClick(_1, _1, _1);
+			EventOnGuildItemClick(p1, p2, p3);
 		}
 	}
 
-	private void OnNPCItemClickCb(int _1, string _1)
+	private void OnNPCItemClickCb(int p1, string p2)
 	{
 		if (EventOnNPCItemClick != null)
 		{
-			EventOnNPCItemClick(_1, _1);
+			EventOnNPCItemClick(p1, p2);
 		}
 	}
 
-	private void UpdateGuildPos(bool _1, bool _1, List<Vector2> _1)
+	private void UpdateGuildPos(bool p1, bool p2, List<Vector2> p3)
 	{
 		m_guildGroup.GetChild(m_myGuildIdx);
-		if (_1 != null)
+		if (p3 != null)
 		{
-			int num = Mathf.Min(m_guildGroup.childCount, _1.Count);
+			int num = Mathf.Min(m_guildGroup.childCount, p3.Count);
 			for (int i = 0; i < num; i++)
 			{
 				Vector2 anchoredPosition = m_guildGroup.GetChild(i).GetComponent<RectTransform>().anchoredPosition;
-				float x = (_1 ? _1.get_Item(i).x : anchoredPosition.x);
-				float y = (_1 ? _1.get_Item(i).y : anchoredPosition.y);
+				float x = (p1 ? p3.get_Item(i).x : anchoredPosition.x);
+				float y = (p2 ? p3.get_Item(i).y : anchoredPosition.y);
 				m_guildGroup.GetChild(i).GetComponent<RectTransform>().anchoredPosition = new Vector2(x, y);
 				m_guildGroupInstruction.GetChild(i).GetComponent<RectTransform>().anchoredPosition = new Vector2(x, y);
 			}
@@ -310,9 +310,9 @@ public class GuildBattleMainBattleGroupsUIController : MonoBehaviour
 		}
 	}
 
-	private void UpdateScrollHorizontal(float _1)
+	private void UpdateScrollHorizontal(float p1)
 	{
-		m_scroll.horizontalNormalizedPosition = _1;
+		m_scroll.horizontalNormalizedPosition = p1;
 		GuildBattleMainUITest battleMainUITest = GuildBattleMainUIUtil.GetBattleMainUITest();
 		if (null != battleMainUITest)
 		{
@@ -320,23 +320,23 @@ public class GuildBattleMainBattleGroupsUIController : MonoBehaviour
 		}
 	}
 
-	private void MovingGuildsPos(List<Vector2> _1, List<Vector2> _1)
+	private void MovingGuildsPos(List<Vector2> p1, List<Vector2> p2)
 	{
-		if (_1 == null || _1 == null || _1.Count != _1.Count || _1.Count < 1)
+		if (p1 == null || p2 == null || p1.Count != p2.Count || p1.Count < 1)
 		{
 			MoveGuildPosEnd();
 			return;
 		}
-		int a = _1?.Count ?? 0;
+		int a = p2?.Count ?? 0;
 		a = Mathf.Min(a, m_guildGroup.childCount);
 		float num = 1f;
 		num = ((!(Time.realtimeSinceStartup < m_movingStartTime)) ? ((Time.realtimeSinceStartup - m_movingStartTime) / m_movingDuration) : 1.2f);
 		for (int i = 0; i < a; i++)
 		{
-			Vector2 anchoredPosition = Vector2.Lerp(_1.get_Item(i), _1.get_Item(i), num);
-			if (Mathf.Abs(anchoredPosition.x - _1.get_Item(i).x) <= (float)GuildBattleMainUIUtil.GetBattleRandomHalf())
+			Vector2 anchoredPosition = Vector2.Lerp(p1.get_Item(i), p2.get_Item(i), num);
+			if (Mathf.Abs(anchoredPosition.x - p2.get_Item(i).x) <= (float)GuildBattleMainUIUtil.GetBattleRandomHalf())
 			{
-				anchoredPosition = _1.get_Item(i);
+				anchoredPosition = p2.get_Item(i);
 			}
 			m_guildGroup.GetChild(i).GetComponent<RectTransform>().anchoredPosition = anchoredPosition;
 			m_guildGroupInstruction.GetChild(i).GetComponent<RectTransform>().anchoredPosition = anchoredPosition;
@@ -348,35 +348,35 @@ public class GuildBattleMainBattleGroupsUIController : MonoBehaviour
 		}
 	}
 
-	private void MovingGuildsXPosOneByOne(List<Vector2> _1, List<GuildBattleScoreAndPostion> _1)
+	private void MovingGuildsXPosOneByOne(List<Vector2> p1, List<GuildBattleScoreAndPostion> p2)
 	{
-		if (_1 == null || _1 == null || _1.Count != _1.Count || _1.Count < 1)
+		if (p1 == null || p2 == null || p1.Count != p2.Count || p1.Count < 1)
 		{
 			MoveGuildPosEnd();
 			return;
 		}
-		int a = _1?.Count ?? 0;
+		int a = p2?.Count ?? 0;
 		a = Mathf.Min(a, m_guildGroup.childCount);
 		float num = Time.realtimeSinceStartup - m_movingStartTime;
 		for (int i = 0; i < a; i++)
 		{
 			float num2 = (float)i * m_movingDuration;
 			float num3 = (float)(i + 1) * m_movingDuration;
-			int initIdx = _1.get_Item(i).m_initIdx;
+			int initIdx = p2.get_Item(i).m_initIdx;
 			if (num < num2)
 			{
 				continue;
 			}
 			if (num >= num3)
 			{
-				m_guildGroup.GetChild(initIdx).GetComponent<RectTransform>().anchoredPosition = _1.get_Item(i).m_position;
-				m_guildGroupInstruction.GetChild(initIdx).GetComponent<RectTransform>().anchoredPosition = _1.get_Item(i).m_position;
+				m_guildGroup.GetChild(initIdx).GetComponent<RectTransform>().anchoredPosition = p2.get_Item(i).m_position;
+				m_guildGroupInstruction.GetChild(initIdx).GetComponent<RectTransform>().anchoredPosition = p2.get_Item(i).m_position;
 				continue;
 			}
 			float t = (num - num2) / m_movingDuration;
-			float x = Mathf.Lerp(_1.get_Item(initIdx).x, _1.get_Item(i).m_position.x, t);
-			m_guildGroup.GetChild(initIdx).GetComponent<RectTransform>().anchoredPosition = new Vector2(x, _1.get_Item(i).m_position.y);
-			m_guildGroupInstruction.GetChild(initIdx).GetComponent<RectTransform>().anchoredPosition = new Vector2(x, _1.get_Item(i).m_position.y);
+			float x = Mathf.Lerp(p1.get_Item(initIdx).x, p2.get_Item(i).m_position.x, t);
+			m_guildGroup.GetChild(initIdx).GetComponent<RectTransform>().anchoredPosition = new Vector2(x, p2.get_Item(i).m_position.y);
+			m_guildGroupInstruction.GetChild(initIdx).GetComponent<RectTransform>().anchoredPosition = new Vector2(x, p2.get_Item(i).m_position.y);
 			if (initIdx == m_myGuildIdx)
 			{
 				UpdateScrollHorizontal(MyGuildPosXToScrollPercent);
@@ -410,8 +410,8 @@ public class GuildBattleMainBattleGroupsUIController : MonoBehaviour
 			for (int i = 0; i < m_guildGroup.childCount; i++)
 			{
 				GuildBattleMainGuildUIController component = m_guildGroup.GetChild(i).GetComponent<GuildBattleMainGuildUIController>();
-				int num = ((m_curRanks != null && m_curRanks.Count > i) ? m_curRanks.get_Item(i) : i);
-				component.UpdateRankState(stage, num, curDistances.get_Item(i));
+				int p = ((m_curRanks != null && m_curRanks.Count > i) ? m_curRanks.get_Item(i) : i);
+				component.UpdateRankState(stage, p, curDistances.get_Item(i));
 			}
 		}
 	}
@@ -447,8 +447,8 @@ public class GuildBattleMainBattleGroupsUIController : MonoBehaviour
 			m_entityLst = new List<IGuildBattleBalanceUnit>();
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo();
-		GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo();
+		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = projectUPlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityStaticInfo();
+		GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = projectUPlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo();
 		m_myEntity.GuildInfo = guildBattleEntityStaticInfo.BasicInfo.GuildInfo;
 		m_myEntity.GradeScore = guildBattleEntityStaticInfo.BasicInfo.GradeScore;
 		m_myEntity.Score = guildBattleEntityDynamicInfo.ScoreInfo.Score;
@@ -458,11 +458,11 @@ public class GuildBattleMainBattleGroupsUIController : MonoBehaviour
 		m_myEntity.SeasonTotalScore = guildBattleEntityDynamicInfo.ScoreInfo.SeasonTotalScore;
 		m_entityLst.Clear();
 		m_entityLst.Add(m_myEntity);
-		for (int i = 0; i < projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList.Count; i++)
+		for (int i = 0; i < projectUPlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList.Count; i++)
 		{
-			m_entityLst.Add(projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList.get_Item(i));
+			m_entityLst.Add(projectUPlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList.get_Item(i));
 		}
-		GuildBattleHelper._0024XIb(m_entityLst);
+		GuildBattleHelper._0024DJb(m_entityLst);
 	}
 
 	private void UpdateGuildsRank()
@@ -480,7 +480,7 @@ public class GuildBattleMainBattleGroupsUIController : MonoBehaviour
 		for (int i = 0; i < m_guildGroup.childCount; i++)
 		{
 			GuildBattleMainGuildUIController ctrl = m_guildGroup.GetChild(i).GetComponent<GuildBattleMainGuildUIController>();
-			int item = ((m_entityLst != null) ? m_entityLst.FindIndex((IGuildBattleBalanceUnit guildBattleBalanceUnit) => guildBattleBalanceUnit.GuildId == ctrl.guildId) : i);
+			int item = ((m_entityLst != null) ? m_entityLst.FindIndex((IGuildBattleBalanceUnit p1) => p1.GuildId == ctrl.guildId) : i);
 			m_curRanks.Add(item);
 		}
 	}
@@ -493,15 +493,15 @@ public class GuildBattleMainBattleGroupsUIController : MonoBehaviour
 		}
 	}
 
-	private void CheckAndPlayWalkAnimation(List<Vector2> _1, List<Vector2> _1)
+	private void CheckAndPlayWalkAnimation(List<Vector2> p1, List<Vector2> p2)
 	{
-		if (_1 == null || _1 == null || _1.Count != _1.Count || _1.Count < 1)
+		if (p1 == null || p2 == null || p1.Count != p2.Count || p1.Count < 1)
 		{
 			return;
 		}
-		for (int i = 0; i < m_guildGroup.childCount && i < _1.Count; i++)
+		for (int i = 0; i < m_guildGroup.childCount && i < p1.Count; i++)
 		{
-			if (_1.get_Item(i).x + 1f < _1.get_Item(i).x)
+			if (p1.get_Item(i).x + 1f < p2.get_Item(i).x)
 			{
 				m_guildGroup.GetChild(i).GetComponent<GuildBattleMainGuildUIController>().PlayWalkAnimation();
 			}

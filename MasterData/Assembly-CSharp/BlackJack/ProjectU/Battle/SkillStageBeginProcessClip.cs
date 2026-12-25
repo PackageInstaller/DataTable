@@ -8,7 +8,7 @@ public class SkillStageBeginProcessClip : ActionProcessClip
 		{
 			End();
 		}
-		else if (!SkillStageHelper.PlaySkillStageOnStartOrEndDrama(_1: true, this, m_actionProcess, delegate
+		else if (!SkillStageHelper.PlaySkillStageOnStartOrEndDrama(p1: true, this, m_actionProcess, (int p1, int p2) =>
 		{
 			End();
 		}))

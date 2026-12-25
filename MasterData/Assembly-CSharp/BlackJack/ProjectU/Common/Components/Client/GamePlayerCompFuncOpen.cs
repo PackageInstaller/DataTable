@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompFuncOpen : GamePlayerCompFuncOpenBase, IGamePlayerCompFuncOpen, IGamePlayerCompFuncOpenBase, IGamePlayerComp, IGamePlayerFuncOpenBase, IGamePlayerFuncOpen
 {
-	public GamePlayerCompFuncOpen(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompFuncOpen(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 }

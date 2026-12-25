@@ -17,20 +17,20 @@ public class BattleResultRelicBattle : BattleResultLocal
 	protected override void OnInit()
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		m_entryId = gamePlayer._0024FZd();
-		m_levelId = gamePlayer._0024gZd();
+		m_entryId = gamePlayer._0024HAD();
+		m_levelId = gamePlayer._0024iAD();
 	}
 
 	protected override void OnStartResult()
 	{
-		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle is Battle4Relic battle4Relic && battle4Relic._0024bFd(out var , out var _2))
+		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle is Battle4Relic battle4Relic && battle4Relic._0024dGd(out var p, out var p2))
 		{
 			RelicBattleEntryInfo entryIInfo = RelicBattleMainUtil.GetEntryIInfo(m_entryId);
 			ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleLevelInfo(m_levelId);
-			m_collection.SetIntParam("relicTotalNew", (entryIInfo == null ||  > entryIInfo._0024JKb(configDataRelicBattleLevelInfo.Difficulty)) ? 1 : 0);
-			m_collection.SetIntParam("relicMaxNew", (entryIInfo == null || _2 > entryIInfo._0024kKb(configDataRelicBattleLevelInfo.Difficulty)) ? 1 : 0);
-			m_collection.SetIntParam("relicTotalDamage", );
-			m_collection.SetIntParam("relicMaxDamage", _2);
+			m_collection.SetIntParam("relicTotalNew", (entryIInfo == null || p > entryIInfo._0024Plb(configDataRelicBattleLevelInfo.Difficulty)) ? 1 : 0);
+			m_collection.SetIntParam("relicMaxNew", (entryIInfo == null || p2 > entryIInfo._0024qlb(configDataRelicBattleLevelInfo.Difficulty)) ? 1 : 0);
+			m_collection.SetIntParam("relicTotalDamage", p);
+			m_collection.SetIntParam("relicMaxDamage", p2);
 		}
 		base.OnStartResult();
 	}
@@ -48,9 +48,9 @@ public class BattleResultRelicBattle : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		RelicBattleStartNetTask relicBattleStartNetTask = _1 as RelicBattleStartNetTask;
+		RelicBattleStartNetTask relicBattleStartNetTask = p1 as RelicBattleStartNetTask;
 		HandleRestartBattleNetTask(relicBattleStartNetTask.IsNetworkError, relicBattleStartNetTask.Result);
 	}
 

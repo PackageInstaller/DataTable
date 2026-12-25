@@ -7,9 +7,9 @@ public class FriendDeleteNetTask : NetWorkTaskBase
 {
 	private string m_userID;
 
-	public FriendDeleteNetTask(string _1)
+	public FriendDeleteNetTask(string p1)
 	{
-		m_userID = _1;
+		m_userID = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,9 +36,9 @@ public class FriendDeleteNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendFriendDeleteReq(m_userID);
 	}
 
-	protected void OnFriendDeleteAck(int _1)
+	protected void OnFriendDeleteAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

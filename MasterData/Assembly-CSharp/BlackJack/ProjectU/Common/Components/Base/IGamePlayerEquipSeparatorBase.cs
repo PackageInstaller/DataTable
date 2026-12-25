@@ -5,39 +5,43 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerEquipSeparatorBase
 {
-	bool _0024YRD(EquipSeparatorType _1, out int _1);
+	bool _0024AtD(EquipSeparatorType p1, out int p2);
 
-	bool _0024zRD(EquipSeparatorType _1, out int _1);
+	List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024TOE(EquipSeparatorType p1);
 
-	bool _0024AsD(EquipSeparatorType _1, int _1, int _1, bool _1, bool _1, out int _1);
+	void _0024uOE(EquipSeparatorType p1, List<PlayerTeamBattleFormationInfo.ReInforceItem> p2);
 
-	bool _0024bsD(EquipSeparatorType _1, int _1, out int _1, out int _1, out List<int> _1, out List<int> _1);
+	bool _0024btD(EquipSeparatorType p1, out int p2);
 
-	bool _0024BsD(EquipSeparatorType _1, int _1);
+	bool _0024CtD(EquipSeparatorType p1, int p2, int p3, bool p4, bool p5, out int p6);
 
-	bool _0024csD(EquipSeparatorType _1, int _1, int _1, long _1, bool _1, out int _1);
+	bool _0024dtD(EquipSeparatorType p1, int p2, out int p3, out int p4, out List<int> p5, out List<int> p6);
 
-	bool _0024CsD(EquipSeparatorType _1, int _1, long _1, int _1, bool _1, out int _1);
+	bool _0024DtD(EquipSeparatorType p1, int p2);
 
-	bool _0024dsD(EquipSeparatorType _1, int _1, int _1, int _1, bool _1, out int _1);
+	bool _0024etD(EquipSeparatorType p1, int p2, int p3, long p4, bool p5, out int p6);
 
-	bool _0024DsD(EquipSeparatorType _1, int _1, int _1, out int _1);
+	bool _0024EtD(EquipSeparatorType p1, int p2, long p3, int p4, bool p5, out int p6);
 
-	bool _0024esD(EquipSeparatorType _1, int _1, int _1, out int _1);
+	bool _0024ftD(EquipSeparatorType p1, int p2, int p3, int p4, bool p5, out int p6);
 
-	bool _0024EsD(EquipSeparatorType _1, int _1, int _1, out int _1);
+	bool _0024FtD(EquipSeparatorType p1, int p2, int p3, out int p4);
 
-	bool _0024fsD(EquipSeparatorType _1, int _1, bool _1, ref int _1, int _1, out int _1);
+	bool _0024gtD(EquipSeparatorType p1, int p2, int p3, out int p4);
 
-	int _0024FsD(EquipSeparatorType _1, int _1);
+	bool _0024GtD(EquipSeparatorType p1, int p2, int p3, out int p4);
 
-	InstanceBagItem _0024gsD(EquipSeparatorType _1, List<InstanceBagItem> _1);
+	bool _0024htD(EquipSeparatorType p1, int p2, bool p3, ref int p4, int p5, out int p6);
 
-	bool _0024ZRD(EquipSeparatorType _1, out int _1);
+	int _0024HtD(EquipSeparatorType p1, int p2);
 
-	bool _0024asD(EquipSeparatorType _1, int _1, out int _1);
+	InstanceBagItem _0024itD(EquipSeparatorType p1, List<InstanceBagItem> p2);
 
-	IStaticActor _0024GsD(EquipSeparatorType _1, int _1);
+	bool _0024BtD(EquipSeparatorType p1, out int p2);
 
-	List<int> _0024hsD(EquipSeparatorType _1);
+	bool _0024ctD(EquipSeparatorType p1, int p2, out int p3);
+
+	IStaticActor _0024ItD(EquipSeparatorType p1, int p2);
+
+	List<int> _0024jtD(EquipSeparatorType p1);
 }

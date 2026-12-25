@@ -16,9 +16,9 @@ public class DelegateCompleteMissionNetTask : ProjectUNetWorkTansactionTask
 
 	public List<BagItem> bonusRewardList => m_bonusRewardList;
 
-	public DelegateCompleteMissionNetTask(int _1)
+	public DelegateCompleteMissionNetTask(int p1)
 	{
-		m_missionConfigId = _1;
+		m_missionConfigId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -49,11 +49,11 @@ public class DelegateCompleteMissionNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnGetCompletedDelegateMissionRewardAck(int _1, List<BagItem> _1, List<BagItem> _1)
+	private void OnGetCompletedDelegateMissionRewardAck(int p1, List<BagItem> p2, List<BagItem> p3)
 	{
-		m_result = _1;
-		m_rewardList = _1;
-		m_bonusRewardList = _1;
+		m_result = p1;
+		m_rewardList = p2;
+		m_bonusRewardList = p3;
 		OnTransactionComplete();
 	}
 }

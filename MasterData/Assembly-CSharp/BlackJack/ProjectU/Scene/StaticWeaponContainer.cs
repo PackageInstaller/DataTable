@@ -24,11 +24,11 @@ public class StaticWeaponContainer : MonoBehaviour
 		ShowWeapon(m_defaultValidIndex);
 	}
 
-	public void ShowWeapon(int _1)
+	public void ShowWeapon(int p1)
 	{
-		if (_1 > m_weapons.Count)
+		if (p1 > m_weapons.Count)
 		{
-			_1 = 0;
+			p1 = 0;
 		}
 		foreach (StaticWeaponInfo weapon in m_weapons)
 		{
@@ -40,14 +40,14 @@ public class StaticWeaponContainer : MonoBehaviour
 				}
 				else
 				{
-					weaponComponent.SetActiveSafely(_1: false);
+					weaponComponent.SetActiveSafely(p2: false);
 				}
 			}
 		}
 		StaticWeaponInfo staticWeaponInfo = null;
 		foreach (StaticWeaponInfo weapon2 in m_weapons)
 		{
-			if (weapon2.m_id == _1)
+			if (weapon2.m_id == p1)
 			{
 				staticWeaponInfo = weapon2;
 				break;
@@ -55,7 +55,7 @@ public class StaticWeaponContainer : MonoBehaviour
 		}
 		if (staticWeaponInfo == null)
 		{
-			Debug.LogError($"[Weapon] {gameObject.name}: 不合法的静态武器id: {_1}");
+			Debug.LogError($"[Weapon] {gameObject.name}: 不合法的静态武器id: {p1}");
 			return;
 		}
 		foreach (Transform weaponComponent2 in staticWeaponInfo.m_weaponComponents)
@@ -66,7 +66,7 @@ public class StaticWeaponContainer : MonoBehaviour
 			}
 			else
 			{
-				weaponComponent2.SetActiveSafely(_1: true);
+				weaponComponent2.SetActiveSafely(p2: true);
 			}
 		}
 	}

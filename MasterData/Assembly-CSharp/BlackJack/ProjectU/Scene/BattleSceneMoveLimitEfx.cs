@@ -28,13 +28,13 @@ public class BattleSceneMoveLimitEfx
 
 	private bool m_isViewInited;
 
-	public void Init(ConfigDataBattleSceneInfo _1)
+	public void Init(ConfigDataBattleSceneInfo p1)
 	{
-		if (_1.OnlyForwardBackward.GetValueSafely(0, 0) > 0)
+		if (p1.OnlyForwardBackward.GetValueSafely(0, 0) > 0)
 		{
-			m_efxId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_OnlyForwardBackwardDefaultLimitEfxId);
-			int valueSafely = _1.OnlyForwardBackward.GetValueSafely(2, 0);
-			int valueSafely2 = _1.OnlyForwardBackward.GetValueSafely(3, 0);
+			m_efxId = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_OnlyForwardBackwardDefaultLimitEfxId);
+			int valueSafely = p1.OnlyForwardBackward.GetValueSafely(2, 0);
+			int valueSafely2 = p1.OnlyForwardBackward.GetValueSafely(3, 0);
 			m_efxSize = new Vector2(valueSafely, valueSafely2);
 		}
 	}
@@ -50,50 +50,50 @@ public class BattleSceneMoveLimitEfx
 		UnInitView();
 	}
 
-	public void SetEfxActive(bool _1)
+	public void SetEfxActive(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			InitView();
 		}
-		m_view.SetActiveSafely(_1);
+		m_view.SetActiveSafely(p1);
 	}
 
-	public void SetEfxPos(Vector3 _1)
+	public void SetEfxPos(Vector3 p1)
 	{
 		InitView();
 		if (m_view != null)
 		{
-			m_view.transform.position = _1;
+			m_view.transform.position = p1;
 		}
 	}
 
-	public void SetEfxPos(Grid2D _1)
+	public void SetEfxPos(Grid2D p1)
 	{
-		SetEfxPos(Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(_1));
+		SetEfxPos(Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(p1));
 	}
 
-	public void StartMove(Grid2D _1, bool _1, Action _1)
+	public void StartMove(Grid2D p1, bool p2, Action p3)
 	{
-		m_actionOnEnd = _1;
-		if (Grid2D._0024bfb(_1, Grid2D.Null))
+		m_actionOnEnd = p3;
+		if (Grid2D._0024hFb(p1, Grid2D.Null))
 		{
-			SetEfxActive(_1: false);
-			m_curGridPos = _1;
+			SetEfxActive(p1: false);
+			m_curGridPos = p1;
 			m_isLerping = false;
 			NotifyOnEnd();
 		}
-		else if (!_1 || Grid2D._0024bfb(m_curGridPos, Grid2D.Null) || Grid2D._0024bfb(m_curGridPos, _1))
+		else if (!p2 || Grid2D._0024hFb(m_curGridPos, Grid2D.Null) || Grid2D._0024hFb(m_curGridPos, p1))
 		{
-			SetEfxActive(_1: true);
-			m_curGridPos = _1;
+			SetEfxActive(p1: true);
+			m_curGridPos = p1;
 			m_isLerping = false;
-			SetEfxPos(_1);
+			SetEfxPos(p1);
 			NotifyOnEnd();
 		}
 		else
 		{
-			m_targetGridPos = _1;
+			m_targetGridPos = p1;
 			m_isLerping = true;
 			m_curTime = 0f;
 		}
@@ -142,12 +142,12 @@ public class BattleSceneMoveLimitEfx
 		}
 	}
 
-	private void OnTick(float _1)
+	private void OnTick(float p1)
 	{
 		if (m_isLerping)
 		{
 			bool flag = false;
-			m_curTime += _1;
+			m_curTime += p1;
 			float moveLimitEfxMoveTime = BattlePipelineTimeSetting.Instance.m_moveLimitEfxMoveTime;
 			if (m_curTime >= moveLimitEfxMoveTime)
 			{

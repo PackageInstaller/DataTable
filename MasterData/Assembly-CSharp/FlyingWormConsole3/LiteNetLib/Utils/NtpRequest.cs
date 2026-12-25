@@ -19,23 +19,23 @@ internal sealed class NtpRequest
 
 	public bool NeedToKill => _killTime >= 10000;
 
-	public NtpRequest(IPEndPoint _1)
+	public NtpRequest(IPEndPoint p1)
 	{
-		_ntpEndPoint = _1;
+		_ntpEndPoint = p1;
 	}
 
-	public bool Send(NetSocket _1, int _1)
+	public bool Send(NetSocket p1, int p2)
 	{
-		_resendTime += _1;
-		_killTime += _1;
+		_resendTime += p2;
+		_killTime += p2;
 		if (_resendTime < 1000)
 		{
 			return false;
 		}
-		SocketError _2 = SocketError.Success;
+		SocketError p3 = SocketError.Success;
 		NtpPacket ntpPacket = new NtpPacket();
-		int num = _1.SendTo(ntpPacket.Bytes, 0, ntpPacket.Bytes.Length, _ntpEndPoint, ref _2);
-		if (_2 == SocketError.Success)
+		int num = p1.SendTo(ntpPacket.Bytes, 0, ntpPacket.Bytes.Length, _ntpEndPoint, ref p3);
+		if (p3 == SocketError.Success)
 		{
 			return num == ntpPacket.Bytes.Length;
 		}

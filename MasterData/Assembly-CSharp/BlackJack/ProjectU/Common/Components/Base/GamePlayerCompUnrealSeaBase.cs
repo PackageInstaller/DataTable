@@ -33,8 +33,8 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 
 	protected IOperateLog m_operateLog;
 
-	public GamePlayerCompUnrealSeaBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompUnrealSeaBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -49,46 +49,46 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024pqd();
-		m_compGameFunBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
-		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
-		m_compBasicBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compCharBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compULRBoxBase = _0024fQB()._0024ypD<IGamePlayerCompULRBoxBase>("ULRBox");
-		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
+		m_dcBase = _0024NrB()._0024rrd();
+		m_compGameFunBase = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compBattleBase = _0024NrB()._0024aQD<IGamePlayerCompBattleBase>("Battle");
+		m_compBagBase = _0024NrB()._0024aQD<IGamePlayerCompBagBase>("Bag");
+		m_compBasicBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compCharBase = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		m_compOperationalActivityBase = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compFuncOpenBase = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compULRBoxBase = _0024NrB()._0024aQD<IGamePlayerCompULRBoxBase>("ULRBox");
+		m_compConditionBase = _0024NrB()._0024aQD<IGamePlayerCompConditionBase>("Condition");
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024Ikd(this);
+		m_compBattleBase._0024Kld(this);
 		return true;
 	}
 
-	public bool _0024ozD(int _1)
+	public bool _0024qae(int p1)
 	{
-		return m_dcBase._0024HKE().Contains(_1);
+		return m_dcBase._0024zLE().Contains(p1);
 	}
 
-	public bool _0024OzD(int _1)
+	public bool _0024Qae(int p1)
 	{
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p1);
 		if (configDataUnrealSeaInfo == null)
 		{
 			return false;
 		}
 		if (configDataUnrealSeaInfo.IsLineModeSupport())
 		{
-			foreach (KeyValuePair<LineSectionInfo, bool> item in _0024XzD(_1))
+			foreach (KeyValuePair<LineSectionInfo, bool> item in _0024Zae(p1))
 			{
 				if (!item.Value)
 				{
@@ -100,29 +100,29 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 		if (configDataUnrealSeaInfo.BattleSectionId > 0)
 		{
 			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(configDataUnrealSeaInfo.BattleSectionId);
-			return _0024ozD(configDataUnrealSeaBattleSectionInfo.CompleteLevel);
+			return _0024qae(configDataUnrealSeaBattleSectionInfo.CompleteLevel);
 		}
-		if (configDataUnrealSeaInfo.DialogSectionId > 0 && !m_dcBase._0024FKE().Contains(configDataUnrealSeaInfo.DialogSectionId))
+		if (configDataUnrealSeaInfo.DialogSectionId > 0 && !m_dcBase._0024xLE().Contains(configDataUnrealSeaInfo.DialogSectionId))
 		{
 			return false;
 		}
-		if (configDataUnrealSeaInfo.TreasureBoxSectionId > 0 && !m_dcBase._0024GKE().Contains(configDataUnrealSeaInfo.TreasureBoxSectionId))
+		if (configDataUnrealSeaInfo.TreasureBoxSectionId > 0 && !m_dcBase._0024yLE().Contains(configDataUnrealSeaInfo.TreasureBoxSectionId))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024pzD(int _1)
+	public bool _0024rae(int p1)
 	{
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p1);
 		if (configDataUnrealSeaInfo == null)
 		{
 			return false;
 		}
 		if (configDataUnrealSeaInfo.IsLineModeSupport())
 		{
-			foreach (KeyValuePair<LineSectionInfo, bool> item in _0024XzD(_1))
+			foreach (KeyValuePair<LineSectionInfo, bool> item in _0024Zae(p1))
 			{
 				if (!item.Value)
 				{
@@ -136,12 +136,12 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(configDataUnrealSeaInfo.BattleSectionId);
 			if (configDataUnrealSeaBattleSectionInfo.TianDiJourneyCompleteLevelIds.Count == 0)
 			{
-				return _0024ozD(configDataUnrealSeaBattleSectionInfo.CompleteLevel);
+				return _0024qae(configDataUnrealSeaBattleSectionInfo.CompleteLevel);
 			}
 			bool result = true;
 			foreach (int tianDiJourneyCompleteLevelId in configDataUnrealSeaBattleSectionInfo.TianDiJourneyCompleteLevelIds)
 			{
-				if (!_0024ozD(tianDiJourneyCompleteLevelId))
+				if (!_0024qae(tianDiJourneyCompleteLevelId))
 				{
 					result = false;
 					break;
@@ -149,115 +149,115 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 			}
 			return result;
 		}
-		if (configDataUnrealSeaInfo.DialogSectionId > 0 && !m_dcBase._0024FKE().Contains(configDataUnrealSeaInfo.DialogSectionId))
+		if (configDataUnrealSeaInfo.DialogSectionId > 0 && !m_dcBase._0024xLE().Contains(configDataUnrealSeaInfo.DialogSectionId))
 		{
 			return false;
 		}
-		if (configDataUnrealSeaInfo.TreasureBoxSectionId > 0 && !m_dcBase._0024GKE().Contains(configDataUnrealSeaInfo.TreasureBoxSectionId))
+		if (configDataUnrealSeaInfo.TreasureBoxSectionId > 0 && !m_dcBase._0024yLE().Contains(configDataUnrealSeaInfo.TreasureBoxSectionId))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private bool _0024Qpc(int _1, int _1)
+	private bool _0024Kqc(int p1, int p2)
 	{
-		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(_1, out var value))
+		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(p1, out var value))
 		{
 			return false;
 		}
-		if (value.StartID <= _1)
+		if (value.StartID <= p2)
 		{
-			return _1 <= value.EndID;
+			return p2 <= value.EndID;
 		}
 		return false;
 	}
 
-	public bool _0024NzD(int _1, out int _1)
+	public bool _0024Pae(int p1, out int p2)
 	{
-		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(_1, out var _))
+		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(p1, out var _))
 		{
-			_1 = 7309;
+			p2 = 7309;
 			return false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024XZD(p1);
 		if (iLBOperationalActivityBase == null)
 		{
-			_1 = 7309;
+			p2 = 7309;
 			return false;
 		}
-		if (!iLBOperationalActivityBase._0024XIe())
+		if (!iLBOperationalActivityBase._0024Mke())
 		{
-			_1 = 6955;
+			p2 = 6955;
 			return false;
 		}
-		DateTime dateTime = m_compBasicBase._0024NTd();
-		if (dateTime < iLBOperationalActivityBase._0024RIe())
+		DateTime dateTime = m_compBasicBase._0024PUd();
+		if (dateTime < iLBOperationalActivityBase._0024Gke())
 		{
-			_1 = 6915;
+			p2 = 6915;
 			return false;
 		}
-		if (dateTime > iLBOperationalActivityBase._0024sIe())
+		if (dateTime > iLBOperationalActivityBase._0024hke())
 		{
-			_1 = 7311;
+			p2 = 7311;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024PzD(int _1, int _1, out int _1)
+	public bool _0024Rae(int p1, int p2, out int p3)
 	{
-		if (!_0024Qpc(_1, _1))
+		if (!_0024Kqc(p1, p2))
 		{
-			_1 = 7308;
+			p3 = 7308;
 			return false;
 		}
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p2);
 		if (configDataUnrealSeaInfo == null)
 		{
-			_1 = 7308;
+			p3 = 7308;
 			return false;
 		}
-		ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(_1, out var value);
+		ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(p1, out var value);
 		ConfigDataTianDiCollectXunTianJiInfo configDataTianDiCollectXunTianJiInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectXunTianJiInfo(value.ID);
 		ConfigDataTianDiCollectGodDemonStoryInfo configDataTianDiCollectGodDemonStoryInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectGodDemonStoryInfo(value.ID);
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024XZD(p1);
 		if (iLBOperationalActivityBase == null && configDataTianDiCollectXunTianJiInfo == null && configDataTianDiCollectGodDemonStoryInfo == null)
 		{
-			_1 = 7309;
+			p3 = 7309;
 			return false;
 		}
 		if (iLBOperationalActivityBase != null)
 		{
-			if (!iLBOperationalActivityBase._0024XIe())
+			if (!iLBOperationalActivityBase._0024Mke())
 			{
-				_1 = 6955;
+				p3 = 6955;
 				return false;
 			}
-			DateTime dateTime = iLBOperationalActivityBase._0024RIe();
-			DateTime dateTime2 = m_compBasicBase._0024NTd();
+			DateTime dateTime = iLBOperationalActivityBase._0024Gke();
+			DateTime dateTime2 = m_compBasicBase._0024PUd();
 			if (configDataUnrealSeaInfo.DaysSinceFuncOpen == 0)
 			{
 				if (dateTime2 < dateTime)
 				{
-					_1 = 7310;
+					p3 = 7310;
 					return false;
 				}
 			}
 			else
 			{
-				DateTime dateTime3 = dateTime.AddDays(configDataUnrealSeaInfo.DaysSinceFuncOpen);
-				DateTime dateTime4 = m_compBasicBase._0024DID(dateTime3);
-				if (dateTime2 < dateTime4)
+				DateTime p4 = dateTime.AddDays(configDataUnrealSeaInfo.DaysSinceFuncOpen);
+				DateTime dateTime3 = m_compBasicBase._0024FJD(p4);
+				if (dateTime2 < dateTime3)
 				{
-					_1 = 7310;
+					p3 = 7310;
 					return false;
 				}
 			}
-			if (dateTime2 > iLBOperationalActivityBase._0024sIe())
+			if (dateTime2 > iLBOperationalActivityBase._0024hke())
 			{
-				_1 = 7311;
+				p3 = 7311;
 				return false;
 			}
 		}
@@ -265,89 +265,89 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 		{
 			foreach (int item in configDataUnrealSeaInfo.PreSection)
 			{
-				if (item > 0 && !_0024OzD(item))
+				if (item > 0 && !_0024Qae(item))
 				{
-					_1 = 7303;
+					p3 = 7303;
 					return false;
 				}
 			}
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	protected bool _0024rpc(int _1)
+	protected bool _0024lqc(int p1)
 	{
-		if (!m_compGameFunBase._0024bUD(GameFunctionType.GameFunctionType_ULRBox, out var _))
+		if (!m_compGameFunBase._0024dVD(GameFunctionType.GameFunctionType_ULRBox, out var _))
 		{
 			return false;
 		}
-		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(_1, out var _))
+		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(p1, out var _))
 		{
 			return false;
 		}
-		if (ConfigDataULRBoxInfo.GetULRBoxOfActivityId(_1) == null)
+		if (ConfigDataULRBoxInfo.GetULRBoxOfActivityId(p1) == null)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024qzD(int _1, int _1, out int _1)
+	public bool _0024sae(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		if (!_0024Qpc(_1, _1))
+		p3 = 0;
+		if (!_0024Kqc(p1, p2))
 		{
-			_1 = 7308;
+			p3 = 7308;
 			return false;
 		}
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p2);
 		if (configDataUnrealSeaInfo == null)
 		{
-			_1 = 7308;
+			p3 = 7308;
 			return false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(_1);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024tIe(m_compBasicBase._0024NTd()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024XZD(p1);
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024ike(m_compBasicBase._0024PUd()))
 		{
-			DateTime dateTime = iLBOperationalActivityBase._0024RIe();
-			DateTime dateTime2 = m_compBasicBase._0024NTd();
+			DateTime dateTime = iLBOperationalActivityBase._0024Gke();
+			DateTime dateTime2 = m_compBasicBase._0024PUd();
 			if (configDataUnrealSeaInfo.DaysSinceFuncOpen == 0)
 			{
 				if (dateTime2 < dateTime)
 				{
-					_1 = 7310;
+					p3 = 7310;
 					return false;
 				}
 			}
 			else
 			{
-				DateTime dateTime3 = dateTime.AddDays(configDataUnrealSeaInfo.DaysSinceFuncOpen);
-				DateTime dateTime4 = m_compBasicBase._0024DID(dateTime3);
-				if (dateTime2 < dateTime4)
+				DateTime p4 = dateTime.AddDays(configDataUnrealSeaInfo.DaysSinceFuncOpen);
+				DateTime dateTime3 = m_compBasicBase._0024FJD(p4);
+				if (dateTime2 < dateTime3)
 				{
-					_1 = 7310;
+					p3 = 7310;
 					return false;
 				}
 			}
 		}
 		else
 		{
-			ConfigDataULRBoxInfo uLRBoxOfActivityId = ConfigDataULRBoxInfo.GetULRBoxOfActivityId(_1);
+			ConfigDataULRBoxInfo uLRBoxOfActivityId = ConfigDataULRBoxInfo.GetULRBoxOfActivityId(p1);
 			if (uLRBoxOfActivityId == null)
 			{
-				_1 = 7318;
+				p3 = 7318;
 				return false;
 			}
 			int iD = uLRBoxOfActivityId.ID;
-			if (!m_compULRBoxBase._0024LPe(iD, _1))
+			if (!m_compULRBoxBase._0024Are(iD, p1))
 			{
-				_1 = 7318;
+				p3 = 7318;
 				return false;
 			}
-			if (uLRBoxOfActivityId.BoxStory != null && m_compBasicBase._0024NTd() < uLRBoxOfActivityId.BoxStory.BeginTime)
+			if (uLRBoxOfActivityId.BoxStory != null && m_compBasicBase._0024PUd() < uLRBoxOfActivityId.BoxStory.BeginTime)
 			{
-				_1 = 7321;
+				p3 = 7321;
 				return false;
 			}
 		}
@@ -355,9 +355,9 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 		{
 			foreach (int item in configDataUnrealSeaInfo.PreSection)
 			{
-				if (item > 0 && !_0024OzD(item))
+				if (item > 0 && !_0024Qae(item))
 				{
-					_1 = 7303;
+					p3 = 7303;
 					return false;
 				}
 			}
@@ -365,9 +365,9 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 		return true;
 	}
 
-	protected bool _0024Rpc(int _1)
+	protected bool _0024Lqc(int p1)
 	{
-		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(_1, out var value))
+		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(p1, out var value))
 		{
 			return false;
 		}
@@ -377,39 +377,39 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 		{
 			return false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(_1);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024tIe(m_compBasicBase._0024NTd()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024XZD(p1);
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024ike(m_compBasicBase._0024PUd()))
 		{
 			return false;
 		}
-		if (!m_compGameFunBase._0024bUD(GameFunctionType.GameFunctionType_TianDiCollect, out var _))
+		if (!m_compGameFunBase._0024dVD(GameFunctionType.GameFunctionType_TianDiCollect, out var _))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024QzD(int _1, int _1, out int _1)
+	public bool _0024Sae(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		if (!_0024Qpc(_1, _1))
+		p3 = 0;
+		if (!_0024Kqc(p1, p2))
 		{
-			_1 = 7308;
+			p3 = 7308;
 			return false;
 		}
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p2);
 		if (configDataUnrealSeaInfo == null)
 		{
-			_1 = 7308;
+			p3 = 7308;
 			return false;
 		}
 		if (configDataUnrealSeaInfo.PreSection != null)
 		{
 			foreach (int item in configDataUnrealSeaInfo.PreSection)
 			{
-				if (item > 0 && !_0024OzD(item))
+				if (item > 0 && !_0024Qae(item))
 				{
-					_1 = 7303;
+					p3 = 7303;
 					return false;
 				}
 			}
@@ -417,9 +417,9 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 		return true;
 	}
 
-	public IEnumerable<int> _0024rzD(int _1)
+	public IEnumerable<int> _0024tae(int p1)
 	{
-		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
+		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p1);
 		if (configDataUnrealSeaLevelInfo == null)
 		{
 			return EnumerableEmptyRefs.EmptyInts;
@@ -432,7 +432,7 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 		List<int> list = new List<int>();
 		foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 		{
-			if (m_compBattleBase._0024wJd(battleAchievementId))
+			if (m_compBattleBase._0024yKd(battleAchievementId))
 			{
 				list.Add(battleAchievementId);
 			}
@@ -440,126 +440,126 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 		return list;
 	}
 
-	public void _0024RzD(int _1, int _1)
+	public void _0024Tae(int p1, int p2)
 	{
-		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
-		m_compBattleBase._0024JJd(BattleType.BattleType_UnrealSea, _1, _1, configDataUnrealSeaLevelInfo.BattleSceneId);
-		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_UnrealSea, BattleControlType.BattleControlType_Mone, BattleResult.Start);
+		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p2);
+		m_compBattleBase._0024LKd(BattleType.BattleType_UnrealSea, p2, p1, configDataUnrealSeaLevelInfo.BattleSceneId);
+		m_operateLog.OutputFightOperateLog(p2, BattleType.BattleType_UnrealSea, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 	}
 
-	public void _0024szD(int _1, bool _1, List<int> _1, List<int> _1, BattleRecord _1, BattleStatisticsInfo _1)
+	public void _0024uae(int p1, bool p2, List<int> p3, List<int> p4, BattleRecord p5, BattleStatisticsInfo p6)
 	{
-		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
-		if (_1)
+		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p1);
+		if (p2)
 		{
-			if (m_dcBase._0024HKE().Contains(_1))
+			if (m_dcBase._0024zLE().Contains(p1))
 			{
-				m_compBasicBase._0024BjD(-configDataUnrealSeaLevelInfo.EnergySuccess, GameFunctionType.GameFunctionType_UnrealSeaBattle, _1: true, _1.ToString());
-				m_compBasicBase._0024bjD(configDataUnrealSeaLevelInfo.PlayerExp, GameFunctionType.GameFunctionType_UnrealSeaBattle, _1.ToString());
-				if (_1 != null)
+				m_compBasicBase._0024DkD(-configDataUnrealSeaLevelInfo.EnergySuccess, GameFunctionType.GameFunctionType_UnrealSeaBattle, p3: true, p1.ToString());
+				m_compBasicBase._0024dkD(configDataUnrealSeaLevelInfo.PlayerExp, GameFunctionType.GameFunctionType_UnrealSeaBattle, p1.ToString());
+				if (p3 != null)
 				{
-					foreach (int item in _1)
+					foreach (int item in p3)
 					{
-						m_compCharBase._0024smD(item, configDataUnrealSeaLevelInfo.CharExp, GameFunctionType.GameFunctionType_UnrealSeaBattle);
+						m_compCharBase._0024unD(item, configDataUnrealSeaLevelInfo.CharExp, GameFunctionType.GameFunctionType_UnrealSeaBattle);
 					}
 				}
 			}
 			else
 			{
-				m_dcBase._0024hKE(_1);
-				m_compBasicBase._0024BjD(-configDataUnrealSeaLevelInfo.FirstEnergySuccess, GameFunctionType.GameFunctionType_UnrealSeaBattle, _1: true, _1.ToString());
-				m_compBasicBase._0024bjD(configDataUnrealSeaLevelInfo.FirstPlayerExp, GameFunctionType.GameFunctionType_UnrealSeaBattle, _1.ToString());
-				if (_1 != null)
+				m_dcBase._0024YLE(p1);
+				m_compBasicBase._0024DkD(-configDataUnrealSeaLevelInfo.FirstEnergySuccess, GameFunctionType.GameFunctionType_UnrealSeaBattle, p3: true, p1.ToString());
+				m_compBasicBase._0024dkD(configDataUnrealSeaLevelInfo.FirstPlayerExp, GameFunctionType.GameFunctionType_UnrealSeaBattle, p1.ToString());
+				if (p3 != null)
 				{
-					foreach (int item2 in _1)
+					foreach (int item2 in p3)
 					{
-						m_compCharBase._0024smD(item2, configDataUnrealSeaLevelInfo.FirstCharExp, GameFunctionType.GameFunctionType_UnrealSeaBattle);
+						m_compCharBase._0024unD(item2, configDataUnrealSeaLevelInfo.FirstCharExp, GameFunctionType.GameFunctionType_UnrealSeaBattle);
 					}
 				}
 			}
-			if (_1 != null)
+			if (p4 != null)
 			{
-				foreach (int item3 in _1)
+				foreach (int item3 in p4)
 				{
-					m_compBattleBase._0024WJd(item3);
+					m_compBattleBase._0024YKd(item3);
 				}
-				_0024gQB("{0} unreal sea complete {1} achievement ids: {2}", m_compBasicBase._0024ojD(), _1, _1.ToString('|'));
+				_0024OrB("{0} unreal sea complete {1} achievement ids: {2}", m_compBasicBase._0024qkD(), p1, p4.ToString('|'));
 			}
 			int iD = configDataUnrealSeaLevelInfo.Belong.Belong.ID;
-			if (_0024OzD(iD))
+			if (_0024Qae(iD))
 			{
-				GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.UnrealSeaSectionComplete, iD);
-				m_compPipeBase._0024QsD(gameEventDefault);
+				GameEventDefault p7 = new GameEventDefault(GameEventIdDefine.UnrealSeaSectionComplete, iD);
+				m_compPipeBase._0024StD(p7);
 			}
-			GameEventDefault gameEventDefault2 = new GameEventDefault(GameEventIdDefine.UnrealSeaBattleLevelCompelte, _1);
-			m_compPipeBase._0024QsD(gameEventDefault2);
-			if (_1 != null)
+			GameEventDefault p8 = new GameEventDefault(GameEventIdDefine.UnrealSeaBattleLevelCompelte, p1);
+			m_compPipeBase._0024StD(p8);
+			if (p5 != null)
 			{
-				m_compBattleBase._0024Ckd(BattleType.BattleType_UnrealSea, _1, _1);
+				m_compBattleBase._0024Eld(BattleType.BattleType_UnrealSea, p5, p6);
 			}
 		}
 		else
 		{
-			m_compBasicBase._0024BjD(-configDataUnrealSeaLevelInfo.EnergyFail, GameFunctionType.GameFunctionType_UnrealSeaBattle, _1: true, _1.ToString());
+			m_compBasicBase._0024DkD(-configDataUnrealSeaLevelInfo.EnergyFail, GameFunctionType.GameFunctionType_UnrealSeaBattle, p3: true, p1.ToString());
 		}
-		m_operateLog.OutputActivityUnrealSea(UnrealSeaSectionType.UnrealSeaSectionType_Battle, _1, _1 ? 2 : 3);
-		if (_1 != null)
+		m_operateLog.OutputActivityUnrealSea(UnrealSeaSectionType.UnrealSeaSectionType_Battle, p1, p2 ? 2 : 3);
+		if (p5 != null)
 		{
-			m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_UnrealSea, _1.m_controlTypes.get_Item(0), _1 ? BattleResult.Win : BattleResult.Fail, _1, _1);
+			m_operateLog.OutputFightOperateLog(p1, BattleType.BattleType_UnrealSea, p5.m_controlTypes.get_Item(0), p2 ? BattleResult.Win : BattleResult.Fail, p5, p6);
 		}
-		m_compBattleBase._0024pJd();
+		m_compBattleBase._0024rKd();
 	}
 
-	public void _0024SzD(int _1)
+	public void _0024Uae(int p1)
 	{
-		if (!m_dcBase._0024FKE().Contains(_1))
+		if (!m_dcBase._0024xLE().Contains(p1))
 		{
-			m_dcBase._0024fKE(_1);
-			ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(_1);
-			m_compBasicBase._0024bjD(configDataUnrealSeaDialogSectionInfo.PlayerExpReward, GameFunctionType.GameFunctionType_UnrealSeaBattle, _1.ToString());
+			m_dcBase._0024WLE(p1);
+			ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(p1);
+			m_compBasicBase._0024dkD(configDataUnrealSeaDialogSectionInfo.PlayerExpReward, GameFunctionType.GameFunctionType_UnrealSeaBattle, p1.ToString());
 			int iD = configDataUnrealSeaDialogSectionInfo.Belong.ID;
-			if (_0024OzD(iD))
+			if (_0024Qae(iD))
 			{
-				GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.UnrealSeaSectionComplete, configDataUnrealSeaDialogSectionInfo.Belong.ID);
-				m_compPipeBase._0024QsD(gameEventDefault);
+				GameEventDefault p2 = new GameEventDefault(GameEventIdDefine.UnrealSeaSectionComplete, configDataUnrealSeaDialogSectionInfo.Belong.ID);
+				m_compPipeBase._0024StD(p2);
 			}
 		}
-		m_operateLog.OutputActivityUnrealSea(UnrealSeaSectionType.UnrealSeaSectionType_Dialog, _1, 2);
+		m_operateLog.OutputActivityUnrealSea(UnrealSeaSectionType.UnrealSeaSectionType_Dialog, p1, 2);
 	}
 
-	public void _0024tzD(int _1)
+	public void _0024vae(int p1)
 	{
-		if (!m_dcBase._0024GKE().Contains(_1))
+		if (!m_dcBase._0024yLE().Contains(p1))
 		{
-			m_dcBase._0024gKE(_1);
-			ConfigDataUnrealSeaTreasureBoxSectionInfo configDataUnrealSeaTreasureBoxSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaTreasureBoxSectionInfo(_1);
+			m_dcBase._0024XLE(p1);
+			ConfigDataUnrealSeaTreasureBoxSectionInfo configDataUnrealSeaTreasureBoxSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaTreasureBoxSectionInfo(p1);
 			int iD = configDataUnrealSeaTreasureBoxSectionInfo.Belong.ID;
-			if (_0024OzD(iD))
+			if (_0024Qae(iD))
 			{
-				GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.UnrealSeaSectionComplete, configDataUnrealSeaTreasureBoxSectionInfo.Belong.ID);
-				m_compPipeBase._0024QsD(gameEventDefault);
+				GameEventDefault p2 = new GameEventDefault(GameEventIdDefine.UnrealSeaSectionComplete, configDataUnrealSeaTreasureBoxSectionInfo.Belong.ID);
+				m_compPipeBase._0024StD(p2);
 			}
 		}
-		m_operateLog.OutputActivityUnrealSea(UnrealSeaSectionType.UnrealSeaSectionType_TreasureBox, _1, 2);
+		m_operateLog.OutputActivityUnrealSea(UnrealSeaSectionType.UnrealSeaSectionType_TreasureBox, p1, 2);
 	}
 
-	public bool _0024TzD(int _1)
+	public bool _0024Vae(int p1)
 	{
-		return m_dcBase._0024IKE().Contains(_1);
+		return m_dcBase._0024amE().Contains(p1);
 	}
 
-	public void _0024uzD(int _1)
+	public void _0024wae(int p1)
 	{
-		m_dcBase._0024iKE(_1);
+		m_dcBase._0024ZLE(p1);
 	}
 
-	public int _0024UzD(int _1)
+	public int _0024Wae(int p1)
 	{
 		int num = 0;
-		foreach (int item in m_dcBase._0024HKE())
+		foreach (int item in m_dcBase._0024zLE())
 		{
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(item);
-			if (configDataUnrealSeaLevelInfo == null || !_0024Qpc(_1, configDataUnrealSeaLevelInfo.Belong.Belong.ID))
+			if (configDataUnrealSeaLevelInfo == null || !_0024Kqc(p1, configDataUnrealSeaLevelInfo.Belong.Belong.ID))
 			{
 				continue;
 			}
@@ -570,7 +570,7 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 			}
 			foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 			{
-				if (m_compBattleBase._0024wJd(battleAchievementId))
+				if (m_compBattleBase._0024yKd(battleAchievementId))
 				{
 					num++;
 				}
@@ -579,63 +579,63 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 		return num;
 	}
 
-	public bool _0024vzD(int _1, int _1, out int _1)
+	public bool _0024xae(int p1, int p2, out int p3)
 	{
-		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
+		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p2);
 		if (configDataUnrealSeaLevelInfo == null)
 		{
-			_1 = 7301;
+			p3 = 7301;
 			return false;
 		}
-		if (!_0024PzD(_1, configDataUnrealSeaLevelInfo.Belong.Belong.ID, out _1))
+		if (!_0024Rae(p1, configDataUnrealSeaLevelInfo.Belong.Belong.ID, out p3))
 		{
 			return false;
 		}
-		if (m_compOperationalActivityBase._0024VYD(_1) == null)
+		if (m_compOperationalActivityBase._0024XZD(p1) == null)
 		{
-			_1 = 7309;
+			p3 = 7309;
 			return false;
 		}
-		if (!_0024ozD(_1))
+		if (!_0024qae(p2))
 		{
-			_1 = 7312;
+			p3 = 7312;
 			return false;
 		}
 		if (!configDataUnrealSeaLevelInfo.LoopStage)
 		{
-			_1 = 7313;
+			p3 = 7313;
 			return false;
 		}
-		if (configDataUnrealSeaLevelInfo.ItemId != 0 && !m_compBagBase._0024WhD(ItemType.ItemType_Item, configDataUnrealSeaLevelInfo.ItemId, 1))
+		if (configDataUnrealSeaLevelInfo.ItemId != 0 && !m_compBagBase._0024YiD(ItemType.ItemType_Item, configDataUnrealSeaLevelInfo.ItemId, 1))
 		{
-			_1 = 7314;
+			p3 = 7314;
 			return false;
 		}
-		int num = Math.Max(configDataUnrealSeaLevelInfo.EnergySuccess, configDataUnrealSeaLevelInfo.EnergyFail);
-		if (!m_compBasicBase._0024ZiD(num))
+		int p4 = Math.Max(configDataUnrealSeaLevelInfo.EnergySuccess, configDataUnrealSeaLevelInfo.EnergyFail);
+		if (!m_compBasicBase._0024BJD(p4))
 		{
-			_1 = 2005;
+			p3 = 2005;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public void _0024VzD(int _1)
+	public void _0024Xae(int p1)
 	{
-		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
+		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p1);
 		if (configDataUnrealSeaLevelInfo.ItemId != 0)
 		{
-			m_compBagBase._0024MhD(ItemType.ItemType_Item, configDataUnrealSeaLevelInfo.ItemId, 1, GameFunctionType.GameFunctionType_UnrealSeaBattle);
+			m_compBagBase._0024OiD(ItemType.ItemType_Item, configDataUnrealSeaLevelInfo.ItemId, 1, GameFunctionType.GameFunctionType_UnrealSeaBattle);
 		}
-		m_compBasicBase._0024BjD(-configDataUnrealSeaLevelInfo.EnergySuccess, GameFunctionType.GameFunctionType_UnrealSeaBattle, _1: false, _1.ToString());
-		m_compBasicBase._0024bjD(configDataUnrealSeaLevelInfo.PlayerExp, GameFunctionType.GameFunctionType_UnrealSeaBattle, _1.ToString());
+		m_compBasicBase._0024DkD(-configDataUnrealSeaLevelInfo.EnergySuccess, GameFunctionType.GameFunctionType_UnrealSeaBattle, p3: false, p1.ToString());
+		m_compBasicBase._0024dkD(configDataUnrealSeaLevelInfo.PlayerExp, GameFunctionType.GameFunctionType_UnrealSeaBattle, p1.ToString());
 	}
 
-	public Dictionary<LineSectionInfo, bool> _0024XzD(int _1)
+	public Dictionary<LineSectionInfo, bool> _0024Zae(int p1)
 	{
 		Dictionary<LineSectionInfo, bool> dictionary = new Dictionary<LineSectionInfo, bool>();
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p1);
 		if (configDataUnrealSeaInfo == null || !configDataUnrealSeaInfo.IsLineModeSupport())
 		{
 			return dictionary;
@@ -645,14 +645,14 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 			bool value = false;
 			if (allLineSection.SectionType == UnrealSeaLineSectionType.UnrealSeaLineSectionType_Dialog)
 			{
-				value = m_dcBase._0024FKE().Contains(allLineSection.SectionId);
+				value = m_dcBase._0024xLE().Contains(allLineSection.SectionId);
 			}
 			else if (allLineSection.SectionType == UnrealSeaLineSectionType.UnrealSeaLineSectionType_Battle)
 			{
 				ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(allLineSection.SectionId);
 				if (configDataUnrealSeaBattleSectionInfo != null)
 				{
-					value = _0024ozD(configDataUnrealSeaBattleSectionInfo.CompleteLevel);
+					value = _0024qae(configDataUnrealSeaBattleSectionInfo.CompleteLevel);
 				}
 			}
 			dictionary.set_Item(allLineSection, value);
@@ -660,18 +660,18 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 		return dictionary;
 	}
 
-	public bool _0024yzD(UnrealSeaLineSectionType _1, int _1)
+	public bool _0024aAe(UnrealSeaLineSectionType p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case UnrealSeaLineSectionType.UnrealSeaLineSectionType_Dialog:
-			return m_dcBase._0024FKE().Contains(_1);
+			return m_dcBase._0024xLE().Contains(p2);
 		case UnrealSeaLineSectionType.UnrealSeaLineSectionType_Battle:
 		{
-			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1);
+			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(p2);
 			if (configDataUnrealSeaBattleSectionInfo != null)
 			{
-				return _0024ozD(configDataUnrealSeaBattleSectionInfo.CompleteLevel);
+				return _0024qae(configDataUnrealSeaBattleSectionInfo.CompleteLevel);
 			}
 			break;
 		}
@@ -679,19 +679,19 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 		return false;
 	}
 
-	public bool _0024MPe(int _1, out int _1)
+	public bool _0024Bre(int p1, out int p2)
 	{
-		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
+		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p1);
 		if (configDataUnrealSeaSetting == null)
 		{
-			_1 = 7309;
+			p2 = 7309;
 			return false;
 		}
-		DateTime dateTime = m_compBasicBase._0024NTd();
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(configDataUnrealSeaSetting.ActivityID);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(dateTime))
+		DateTime p3 = m_compBasicBase._0024PUd();
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024XZD(configDataUnrealSeaSetting.ActivityID);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024ike(p3))
 		{
-			_1 = 7309;
+			p2 = 7309;
 			return false;
 		}
 		for (int i = configDataUnrealSeaSetting.StartID; i <= configDataUnrealSeaSetting.EndID; i++)
@@ -707,11 +707,11 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 				{
 					if (allLineSection.SectionType == UnrealSeaLineSectionType.UnrealSeaLineSectionType_Dialog)
 					{
-						m_dcBase._0024fKE(allLineSection.SectionId);
+						m_dcBase._0024WLE(allLineSection.SectionId);
 					}
 					else if (allLineSection.SectionType == UnrealSeaLineSectionType.UnrealSeaLineSectionType_Battle)
 					{
-						_0024Vpc(allLineSection.SectionId);
+						_0024Pqc(allLineSection.SectionId);
 					}
 				}
 			}
@@ -719,179 +719,179 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 			{
 				if (configDataUnrealSeaInfo.BattleSectionId > 0)
 				{
-					_0024Vpc(configDataUnrealSeaInfo.BattleSectionId);
+					_0024Pqc(configDataUnrealSeaInfo.BattleSectionId);
 				}
 				if (configDataUnrealSeaInfo.DialogSectionId > 0)
 				{
-					m_dcBase._0024fKE(configDataUnrealSeaInfo.DialogSectionId);
+					m_dcBase._0024WLE(configDataUnrealSeaInfo.DialogSectionId);
 				}
 			}
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	protected bool _0024spc(int _1, int _1, out int _1)
+	protected bool _0024mqc(int p1, int p2, out int p3)
 	{
-		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
+		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p2);
 		if (configDataUnrealSeaLevelInfo == null)
 		{
-			_1 = 7301;
+			p3 = 7301;
 			return false;
 		}
-		if (_0024rpc(_1))
+		if (_0024lqc(p1))
 		{
-			if (!_0024qzD(_1, configDataUnrealSeaLevelInfo.Belong.Belong.ID, out _1))
+			if (!_0024sae(p1, configDataUnrealSeaLevelInfo.Belong.Belong.ID, out p3))
 			{
 				return false;
 			}
 			if (configDataUnrealSeaLevelInfo.LoopStage)
 			{
-				_1 = 7319;
+				p3 = 7319;
 				return false;
 			}
 			if (configDataUnrealSeaLevelInfo.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Challlenge)
 			{
-				_1 = 7319;
+				p3 = 7319;
 				return false;
 			}
 		}
-		else if (_0024Rpc(_1))
+		else if (_0024Lqc(p1))
 		{
-			if (!_0024QzD(_1, configDataUnrealSeaLevelInfo.Belong.Belong.ID, out _1))
+			if (!_0024Sae(p1, configDataUnrealSeaLevelInfo.Belong.Belong.ID, out p3))
 			{
 				return false;
 			}
 			if (configDataUnrealSeaLevelInfo.LoopStage)
 			{
-				_1 = 7320;
+				p3 = 7320;
 				return false;
 			}
 			if (configDataUnrealSeaLevelInfo.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Challlenge)
 			{
-				_1 = 7320;
+				p3 = 7320;
 				return false;
 			}
 		}
-		else if (!_0024PzD(_1, configDataUnrealSeaLevelInfo.Belong.Belong.ID, out _1))
+		else if (!_0024Rae(p1, configDataUnrealSeaLevelInfo.Belong.Belong.ID, out p3))
 		{
 			return false;
 		}
-		if (!m_compConditionBase._0024aPD(configDataUnrealSeaLevelInfo.Belong.Belong.UnlockCond, out _1))
+		if (!m_compConditionBase._0024cQD(configDataUnrealSeaLevelInfo.Belong.Belong.UnlockCond, out p3))
 		{
 			return false;
 		}
-		if (configDataUnrealSeaLevelInfo.PreLevel != null && !_0024ozD(configDataUnrealSeaLevelInfo.PreLevel.ID))
+		if (configDataUnrealSeaLevelInfo.PreLevel != null && !_0024qae(configDataUnrealSeaLevelInfo.PreLevel.ID))
 		{
-			_1 = 7302;
+			p3 = 7302;
 			return false;
 		}
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(configDataUnrealSeaLevelInfo.Belong.Belong.ID);
 		if (configDataUnrealSeaInfo.IsLineModeSupport() && configDataUnrealSeaLevelInfo.PreLevel == null)
 		{
 			int iD = configDataUnrealSeaLevelInfo.Belong.ID;
-			if (_0024Tpc(configDataUnrealSeaInfo.ID, UnrealSeaLineSectionType.UnrealSeaLineSectionType_Battle, iD))
+			if (_0024Nqc(configDataUnrealSeaInfo.ID, UnrealSeaLineSectionType.UnrealSeaLineSectionType_Battle, iD))
 			{
-				_1 = 7303;
+				p3 = 7303;
 				return false;
 			}
 		}
-		int num = Math.Max(configDataUnrealSeaLevelInfo.EnergySuccess, configDataUnrealSeaLevelInfo.EnergyFail);
-		if (!m_dcBase._0024HKE().Contains(_1))
+		int p4 = Math.Max(configDataUnrealSeaLevelInfo.EnergySuccess, configDataUnrealSeaLevelInfo.EnergyFail);
+		if (!m_dcBase._0024zLE().Contains(p2))
 		{
-			num = configDataUnrealSeaLevelInfo.FirstEnergySuccess;
+			p4 = configDataUnrealSeaLevelInfo.FirstEnergySuccess;
 		}
-		if (!m_compBasicBase._0024ZiD(num))
+		if (!m_compBasicBase._0024BJD(p4))
 		{
-			_1 = 2005;
+			p3 = 2005;
 			return false;
 		}
-		if (m_compBagBase._0024RhD())
+		if (m_compBagBase._0024TiD())
 		{
-			_1 = 3001;
+			p3 = 3001;
 			return false;
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024cbe())
 		{
-			_1 = 8946;
+			p3 = 8946;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	protected bool _0024Spc(int _1)
+	protected bool _0024Mqc(int p1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(_1);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024tIe(m_compBasicBase._0024NTd()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024XZD(p1);
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024ike(m_compBasicBase._0024PUd()))
 		{
 			return false;
 		}
-		if (_0024rpc(_1))
+		if (_0024lqc(p1))
 		{
 			return true;
 		}
-		if (_0024Rpc(_1))
+		if (_0024Lqc(p1))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	protected bool _0024tpc(int _1, int _1, out int _1)
+	protected bool _0024nqc(int p1, int p2, out int p3)
 	{
-		ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(_1);
+		ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(p2);
 		if (configDataUnrealSeaDialogSectionInfo == null)
 		{
-			_1 = 7304;
+			p3 = 7304;
 			return false;
 		}
-		if (_0024rpc(_1))
+		if (_0024lqc(p1))
 		{
-			if (!_0024qzD(_1, configDataUnrealSeaDialogSectionInfo.Belong.ID, out _1))
+			if (!_0024sae(p1, configDataUnrealSeaDialogSectionInfo.Belong.ID, out p3))
 			{
 				return false;
 			}
 		}
-		else if (_0024Rpc(_1))
+		else if (_0024Lqc(p1))
 		{
-			if (!_0024QzD(_1, configDataUnrealSeaDialogSectionInfo.Belong.ID, out _1))
+			if (!_0024Sae(p1, configDataUnrealSeaDialogSectionInfo.Belong.ID, out p3))
 			{
 				return false;
 			}
 		}
-		else if (!_0024PzD(_1, configDataUnrealSeaDialogSectionInfo.Belong.ID, out _1))
+		else if (!_0024Rae(p1, configDataUnrealSeaDialogSectionInfo.Belong.ID, out p3))
 		{
 			return false;
 		}
-		if (!m_compConditionBase._0024aPD(configDataUnrealSeaDialogSectionInfo.Belong.UnlockCond, out _1))
+		if (!m_compConditionBase._0024cQD(configDataUnrealSeaDialogSectionInfo.Belong.UnlockCond, out p3))
 		{
 			return false;
 		}
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(configDataUnrealSeaDialogSectionInfo.Belong.ID);
-		if (configDataUnrealSeaInfo.IsLineModeSupport() && _0024Tpc(configDataUnrealSeaInfo.ID, UnrealSeaLineSectionType.UnrealSeaLineSectionType_Dialog, _1))
+		if (configDataUnrealSeaInfo.IsLineModeSupport() && _0024Nqc(configDataUnrealSeaInfo.ID, UnrealSeaLineSectionType.UnrealSeaLineSectionType_Dialog, p2))
 		{
-			_1 = 7303;
+			p3 = 7303;
 			return false;
 		}
-		if (m_compBagBase._0024RhD())
+		if (m_compBagBase._0024TiD())
 		{
-			_1 = 3001;
+			p3 = 3001;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	protected bool _0024Tpc(int _1, UnrealSeaLineSectionType _1, int _1)
+	protected bool _0024Nqc(int p1, UnrealSeaLineSectionType p2, int p3)
 	{
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p1);
 		if (configDataUnrealSeaInfo == null || !configDataUnrealSeaInfo.IsLineModeSupport())
 		{
 			return false;
 		}
-		Dictionary<LineSectionInfo, bool> dictionary = _0024XzD(configDataUnrealSeaInfo.ID);
+		Dictionary<LineSectionInfo, bool> dictionary = _0024Zae(configDataUnrealSeaInfo.ID);
 		foreach (LineSectionInfo allLineSection in configDataUnrealSeaInfo.GetAllLineSections())
 		{
 			bool value = false;
@@ -899,7 +899,7 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 			{
 				return true;
 			}
-			if (allLineSection.SectionType == _1 && allLineSection.SectionId == _1)
+			if (allLineSection.SectionType == p2 && allLineSection.SectionId == p3)
 			{
 				break;
 			}
@@ -911,440 +911,440 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 		return false;
 	}
 
-	protected bool _0024upc(int _1, int _1, out int _1)
+	protected bool _0024oqc(int p1, int p2, out int p3)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_UnrealSea, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_UnrealSea, out p3))
 		{
 			return false;
 		}
-		ConfigDataUnrealSeaTreasureBoxSectionInfo configDataUnrealSeaTreasureBoxSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaTreasureBoxSectionInfo(_1);
+		ConfigDataUnrealSeaTreasureBoxSectionInfo configDataUnrealSeaTreasureBoxSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaTreasureBoxSectionInfo(p2);
 		if (configDataUnrealSeaTreasureBoxSectionInfo == null)
 		{
-			_1 = 7315;
+			p3 = 7315;
 			return false;
 		}
-		if (!_0024PzD(_1, configDataUnrealSeaTreasureBoxSectionInfo.Belong.ID, out _1))
+		if (!_0024Rae(p1, configDataUnrealSeaTreasureBoxSectionInfo.Belong.ID, out p3))
 		{
 			return false;
 		}
-		if (m_compOperationalActivityBase._0024VYD(_1) == null)
+		if (m_compOperationalActivityBase._0024XZD(p1) == null)
 		{
-			_1 = 7309;
+			p3 = 7309;
 			return false;
 		}
-		if (!m_compConditionBase._0024aPD(configDataUnrealSeaTreasureBoxSectionInfo.Belong.UnlockCond, out _1))
+		if (!m_compConditionBase._0024cQD(configDataUnrealSeaTreasureBoxSectionInfo.Belong.UnlockCond, out p3))
 		{
 			return false;
 		}
 		if (ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(configDataUnrealSeaTreasureBoxSectionInfo.Belong.ID).IsLineModeSupport())
 		{
-			_1 = 7316;
+			p3 = 7316;
 			return false;
 		}
-		if (m_compBagBase._0024RhD())
+		if (m_compBagBase._0024TiD())
 		{
-			_1 = 3001;
+			p3 = 3001;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	private bool _0024Upc(int _1, int _1)
+	private bool _0024Oqc(int p1, int p2)
 	{
-		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(_1, out var value))
+		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(p1, out var value))
 		{
 			return false;
 		}
-		if (value.RewardStartID <= _1)
+		if (value.RewardStartID <= p2)
 		{
-			return _1 <= value.RewardEndID;
+			return p2 <= value.RewardEndID;
 		}
 		return false;
 	}
 
-	protected bool _0024vpc(int _1, int _1, out int _1)
+	protected bool _0024pqc(int p1, int p2, out int p3)
 	{
-		if (!_0024Upc(_1, _1))
+		if (!_0024Oqc(p1, p2))
 		{
-			_1 = 7305;
+			p3 = 7305;
 			return false;
 		}
-		ConfigDataUnrealSeaStarRewardInfo configDataUnrealSeaStarRewardInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaStarRewardInfo(_1);
+		ConfigDataUnrealSeaStarRewardInfo configDataUnrealSeaStarRewardInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaStarRewardInfo(p2);
 		if (configDataUnrealSeaStarRewardInfo == null)
 		{
-			_1 = 7305;
+			p3 = 7305;
 			return false;
 		}
-		DateTime dateTime = m_compBasicBase._0024NTd();
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(_1);
+		DateTime dateTime = m_compBasicBase._0024PUd();
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024XZD(p1);
 		if (iLBOperationalActivityBase == null)
 		{
-			_1 = 7309;
+			p3 = 7309;
 			return false;
 		}
-		if (!iLBOperationalActivityBase._0024XIe())
+		if (!iLBOperationalActivityBase._0024Mke())
 		{
-			_1 = 6955;
+			p3 = 6955;
 			return false;
 		}
-		if (dateTime > iLBOperationalActivityBase._0024SIe())
+		if (dateTime > iLBOperationalActivityBase._0024Hke())
 		{
-			_1 = 7311;
+			p3 = 7311;
 			return false;
 		}
-		if (m_dcBase._0024IKE().Contains(_1))
+		if (m_dcBase._0024amE().Contains(p2))
 		{
-			_1 = 7307;
+			p3 = 7307;
 			return false;
 		}
-		if (_0024UzD(_1) < configDataUnrealSeaStarRewardInfo.StarCount)
+		if (_0024Wae(p1) < configDataUnrealSeaStarRewardInfo.StarCount)
 		{
-			_1 = 7306;
+			p3 = 7306;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	private void _0024Vpc(int _1)
+	private void _0024Pqc(int p1)
 	{
-		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1);
+		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(p1);
 		if (configDataUnrealSeaBattleSectionInfo == null)
 		{
 			return;
 		}
 		for (ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel); configDataUnrealSeaLevelInfo != null; configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaLevelInfo.Next))
 		{
-			m_dcBase._0024hKE(configDataUnrealSeaLevelInfo.ID);
+			m_dcBase._0024YLE(configDataUnrealSeaLevelInfo.ID);
 			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataUnrealSeaLevelInfo.BattleSceneId);
 			if (configDataBattleSceneInfo != null)
 			{
 				foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 				{
-					m_compBattleBase._0024WJd(battleAchievementId);
+					m_compBattleBase._0024YKd(battleAchievementId);
 				}
 			}
 		}
 	}
 
-	public bool _0024wzD(int _1, int _1, out int _1)
+	public bool _0024yae(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		ConfigDataUnrealSeaAnniversaryNewsInfo configDataUnrealSeaAnniversaryNewsInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryNewsInfo(_1);
+		p3 = 0;
+		ConfigDataUnrealSeaAnniversaryNewsInfo configDataUnrealSeaAnniversaryNewsInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryNewsInfo(p2);
 		if (configDataUnrealSeaAnniversaryNewsInfo == null)
 		{
-			_1 = 7322;
+			p3 = 7322;
 			return false;
 		}
-		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(_1, out var value))
+		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(p1, out var value))
 		{
-			_1 = 7308;
+			p3 = 7308;
 			return false;
 		}
 		ConfigDataTianDiCollectXunTianJiInfo configDataTianDiCollectXunTianJiInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectXunTianJiInfo(value.ID);
 		ConfigDataTianDiCollectGodDemonStoryInfo configDataTianDiCollectGodDemonStoryInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectGodDemonStoryInfo(value.ID);
-		if (m_compOperationalActivityBase._0024wYD(_1, ActivtyOpenLimitFlag.InOperation) == null && configDataTianDiCollectXunTianJiInfo == null && configDataTianDiCollectGodDemonStoryInfo == null)
+		if (m_compOperationalActivityBase._0024yZD(p1, ActivtyOpenLimitFlag.InOperation) == null && configDataTianDiCollectXunTianJiInfo == null && configDataTianDiCollectGodDemonStoryInfo == null)
 		{
-			_1 = 7309;
+			p3 = 7309;
 			return false;
 		}
 		if (!value.IsAnniversarySupport())
 		{
-			_1 = 7322;
+			p3 = 7322;
 			return false;
 		}
-		if (!value.AnniversaryExt.NewsIds.Contains(_1))
+		if (!value.AnniversaryExt.NewsIds.Contains(p2))
 		{
-			_1 = 7322;
+			p3 = 7322;
 			return false;
 		}
-		if (m_dcBase._0024jKE().ContainsKey(_1))
+		if (m_dcBase._0024AmE().ContainsKey(p2))
 		{
-			_1 = 7323;
+			p3 = 7323;
 			return false;
 		}
-		if (configDataUnrealSeaAnniversaryNewsInfo.UnlockLevelId > 0 && !_0024OzD(configDataUnrealSeaAnniversaryNewsInfo.UnlockLevelId))
+		if (configDataUnrealSeaAnniversaryNewsInfo.UnlockLevelId > 0 && !_0024Qae(configDataUnrealSeaAnniversaryNewsInfo.UnlockLevelId))
 		{
-			_1 = 7317;
+			p3 = 7317;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024wpc(int _1)
+	protected void _0024qqc(int p1)
 	{
-		m_dcBase._0024JKE(_1);
+		m_dcBase._0024bmE(p1);
 	}
 
-	public bool _0024WzD(int _1, int _1, out int _1)
+	public bool _0024Yae(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		if (ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryNewsInfo(_1) == null)
+		p3 = 0;
+		if (ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryNewsInfo(p2) == null)
 		{
-			_1 = 7322;
+			p3 = 7322;
 			return false;
 		}
-		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(_1, out var value))
+		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(p1, out var value))
 		{
-			_1 = 7308;
+			p3 = 7308;
 			return false;
 		}
 		ConfigDataTianDiCollectXunTianJiInfo configDataTianDiCollectXunTianJiInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectXunTianJiInfo(value.ID);
 		ConfigDataTianDiCollectGodDemonStoryInfo configDataTianDiCollectGodDemonStoryInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectGodDemonStoryInfo(value.ID);
-		if (m_compOperationalActivityBase._0024wYD(_1, ActivtyOpenLimitFlag.InOperation) == null && configDataTianDiCollectXunTianJiInfo == null && configDataTianDiCollectGodDemonStoryInfo == null)
+		if (m_compOperationalActivityBase._0024yZD(p1, ActivtyOpenLimitFlag.InOperation) == null && configDataTianDiCollectXunTianJiInfo == null && configDataTianDiCollectGodDemonStoryInfo == null)
 		{
-			_1 = 7309;
+			p3 = 7309;
 			return false;
 		}
 		if (!value.IsAnniversarySupport())
 		{
-			_1 = 7322;
+			p3 = 7322;
 			return false;
 		}
-		if (!value.AnniversaryExt.NewsIds.Contains(_1))
+		if (!value.AnniversaryExt.NewsIds.Contains(p2))
 		{
-			_1 = 7322;
+			p3 = 7322;
 			return false;
 		}
-		Dictionary<int, bool> dictionary = m_dcBase._0024jKE();
-		if (!dictionary.ContainsKey(_1))
+		Dictionary<int, bool> dictionary = m_dcBase._0024AmE();
+		if (!dictionary.ContainsKey(p2))
 		{
-			_1 = 7324;
+			p3 = 7324;
 			return false;
 		}
-		if (dictionary.get_Item(_1))
+		if (dictionary.get_Item(p2))
 		{
-			_1 = 7327;
+			p3 = 7327;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024Wpc(int _1)
+	protected void _0024Qqc(int p1)
 	{
-		m_dcBase._0024kKE(_1);
+		m_dcBase._0024BmE(p1);
 	}
 
-	public bool _0024xzD(int _1, int _1, out int _1)
+	public bool _0024zae(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		ConfigDataUnrealSeaAnniversaryActionInfo configDataUnrealSeaAnniversaryActionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryActionInfo(_1);
+		p3 = 0;
+		ConfigDataUnrealSeaAnniversaryActionInfo configDataUnrealSeaAnniversaryActionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryActionInfo(p2);
 		if (configDataUnrealSeaAnniversaryActionInfo == null)
 		{
-			_1 = 7325;
+			p3 = 7325;
 			return false;
 		}
-		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(_1, out var value))
+		if (!ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(p1, out var value))
 		{
-			_1 = 7308;
+			p3 = 7308;
 			return false;
 		}
 		ConfigDataTianDiCollectXunTianJiInfo configDataTianDiCollectXunTianJiInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectXunTianJiInfo(value.ID);
 		ConfigDataTianDiCollectGodDemonStoryInfo configDataTianDiCollectGodDemonStoryInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectGodDemonStoryInfo(value.ID);
-		if (m_compOperationalActivityBase._0024wYD(_1, ActivtyOpenLimitFlag.InOperation) == null && configDataTianDiCollectXunTianJiInfo == null && configDataTianDiCollectGodDemonStoryInfo == null)
+		if (m_compOperationalActivityBase._0024yZD(p1, ActivtyOpenLimitFlag.InOperation) == null && configDataTianDiCollectXunTianJiInfo == null && configDataTianDiCollectGodDemonStoryInfo == null)
 		{
-			_1 = 7309;
+			p3 = 7309;
 			return false;
 		}
 		if (!value.IsAnniversarySupport())
 		{
-			_1 = 7325;
+			p3 = 7325;
 			return false;
 		}
-		if (!value.AnniversaryExt.ActionIds.Contains(_1))
+		if (!value.AnniversaryExt.ActionIds.Contains(p2))
 		{
-			_1 = 7325;
+			p3 = 7325;
 			return false;
 		}
-		if (m_dcBase._0024KKE().Contains(_1))
+		if (m_dcBase._0024cmE().Contains(p2))
 		{
-			_1 = 7326;
+			p3 = 7326;
 			return false;
 		}
-		if (configDataUnrealSeaAnniversaryActionInfo.UnlockLevelId > 0 && !_0024OzD(configDataUnrealSeaAnniversaryActionInfo.UnlockLevelId))
+		if (configDataUnrealSeaAnniversaryActionInfo.UnlockLevelId > 0 && !_0024Qae(configDataUnrealSeaAnniversaryActionInfo.UnlockLevelId))
 		{
-			_1 = 7317;
+			p3 = 7317;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024xpc(int _1)
+	protected void _0024rqc(int p1)
 	{
-		m_dcBase._0024lKE(_1);
+		m_dcBase._0024CmE(p1);
 	}
 
-	public bool _0024YzD(int _1, out bool _1, out bool _1)
+	public bool _0024AAe(int p1, out bool p2, out bool p3)
 	{
-		_1 = false;
-		_1 = false;
-		if (!m_dcBase._0024jKE().TryGetValue(_1, out _1))
+		p2 = false;
+		p3 = false;
+		if (!m_dcBase._0024AmE().TryGetValue(p1, out p3))
 		{
 			return false;
 		}
-		_1 = true;
+		p2 = true;
 		return true;
 	}
 
-	public bool _0024zzD(int _1)
+	public bool _0024bAe(int p1)
 	{
-		return m_dcBase._0024KKE().Contains(_1);
+		return m_dcBase._0024cmE().Contains(p1);
 	}
 
-	public bool _0024ZzD(int _1)
+	public bool _0024BAe(int p1)
 	{
-		ConfigDataUnrealSeaAnniversaryVoiceInfo configDataUnrealSeaAnniversaryVoiceInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryVoiceInfo(_1);
+		ConfigDataUnrealSeaAnniversaryVoiceInfo configDataUnrealSeaAnniversaryVoiceInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryVoiceInfo(p1);
 		if (configDataUnrealSeaAnniversaryVoiceInfo == null)
 		{
 			return false;
 		}
 		if (configDataUnrealSeaAnniversaryVoiceInfo.UnlockActionId > 0)
 		{
-			return m_dcBase._0024KKE().Contains(configDataUnrealSeaAnniversaryVoiceInfo.UnlockActionId);
+			return m_dcBase._0024cmE().Contains(configDataUnrealSeaAnniversaryVoiceInfo.UnlockActionId);
 		}
 		return true;
 	}
 
-	private IEnumerable<BattleType> _0024nPe()
+	private IEnumerable<BattleType> _0024cre()
 	{
 		return new List<BattleType> { BattleType.BattleType_UnrealSea };
 	}
 
-	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Pkd()
+	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Rld()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $nPe
-		return this._0024nPe();
+		//ILSpy generated this explicit interface implementation from .override directive in $cre
+		return this._0024cre();
 	}
 
-	private bool _0024NPe(BattleType _1, out int _1)
+	private bool _0024Cre(BattleType p1, out int p2)
 	{
-		_1 = 4181;
+		p2 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024sld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $NPe
-		return this._0024NPe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Cre
+		return this._0024Cre(p1, out p2);
 	}
 
-	private IEnumerable<int> _0024oPe(BattleType _1)
+	private IEnumerable<int> _0024dre(BattleType p1)
 	{
 		return null;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Sld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $oPe
-		return this._0024oPe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $dre
+		return this._0024dre(p1);
 	}
 
-	private BattleBase _0024OPe(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024Dre(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		return new Battle4SinglePlayer(_1);
+		return new Battle4SinglePlayer(p2);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024tld(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $OPe
-		return this._0024OPe(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Dre
+		return this._0024Dre(p1, p2);
 	}
 
-	private void _0024pPe(BattleType _1)
+	private void _0024ere(BattleType p1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Tld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $pPe
-		this._0024pPe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ere
+		this._0024ere(p1);
 	}
 
-	private void _0024PPe(BattleType _1, out int _1)
+	private void _0024Ere(BattleType p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024uld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $PPe
-		this._0024PPe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Ere
+		this._0024Ere(p1, out p2);
 	}
 
-	private BattleCamp _0024qPe(BattleType _1)
+	private BattleCamp _0024fre(BattleType p1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Uld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $qPe
-		return this._0024qPe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $fre
+		return this._0024fre(p1);
 	}
 
-	private bool _0024QPe(BattleType _1)
+	private bool _0024Fre(BattleType p1)
 	{
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
+	bool ICustomizedProviderForBattle._0024vld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $QPe
-		return this._0024QPe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Fre
+		return this._0024Fre(p1);
 	}
 
-	private bool _0024rPe(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	private bool _0024gre(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	bool ICustomizedProviderForBattle._0024Vld(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $rPe
-		return this._0024rPe(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $gre
+		return this._0024gre(p1, p2, out p3);
 	}
 
-	public bool _0024wjd(BattleType _1)
+	public bool _0024ykd(BattleType p1)
 	{
 		return false;
 	}
 
-	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	public bool _0024Ykd(BattleType p1, int p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024RPe(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	private void _0024Gre(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024wld(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $RPe
-		this._0024RPe(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Gre
+		this._0024Gre(p1, ref p2, ref p3, ref p4, ref p5);
 	}
 
-	private void _0024sPe(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	private void _0024hre(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
-		int[] array = m_compBattleBase._0024jJd();
+		int[] array = m_compBattleBase._0024lKd();
 		if (array.Length == 0)
 		{
 			return;
 		}
-		int num = array[0];
-		if (!_0024ozD(num))
+		int p5 = array[0];
+		if (!_0024qae(p5))
 		{
 			return;
 		}
-		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(num);
+		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p5);
 		if (configDataUnrealSeaLevelInfo == null)
 		{
 			return;
 		}
 		foreach (int item in configDataUnrealSeaLevelInfo.Buff)
 		{
-			_1.EnvBuffs.Add(new PlayerEnvironmentInfo.BuffInfo
+			p2.EnvBuffs.Add(new PlayerEnvironmentInfo.BuffInfo
 			{
 				BuffId = item,
 				SrcType = BufSrcType.UnrealSeaCompleted
@@ -1352,40 +1352,40 @@ public class GamePlayerCompUnrealSeaBase : GamePlayerCompBase, IGamePlayerCompUn
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	void ICustomizedProviderForBattle._0024Wld(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $sPe
-		this._0024sPe(_1, ref _1, ref _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $hre
+		this._0024hre(p1, ref p2, ref p3, p4);
 	}
 
-	private void _0024SPe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
-	{
-	}
-
-	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $SPe
-		this._0024SPe(_1, _1, ref _1, ref _1);
-	}
-
-	private void _0024tPe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024Hre(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $tPe
-		this._0024tPe(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Hre
+		this._0024Hre(p1, p2, ref p3, ref p4);
 	}
 
-	private IEnumerable<int> _0024TPe(BattleType _1)
+	private void _0024ire(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
+	{
+	}
+
+	void ICustomizedProviderForBattle._0024Xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $ire
+		this._0024ire(p1, p2, ref p3, ref p4);
+	}
+
+	private IEnumerable<int> _0024Ire(BattleType p1)
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024yld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $TPe
-		return this._0024TPe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Ire
+		return this._0024Ire(p1);
 	}
 }

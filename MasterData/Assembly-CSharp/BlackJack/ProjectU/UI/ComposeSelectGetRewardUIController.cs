@@ -40,34 +40,34 @@ public class ComposeSelectGetRewardUIController : UIControllerBase
 	[AutoBind("./ShowEndButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_showEndButton;
 
-	public void ShowAni(Action _1)
+	public void ShowAni(Action p1)
 	{
-		m_endAction = _1;
-		m_showEndButton.SetActiveSafely(_1: true);
+		m_endAction = p1;
+		m_showEndButton.SetActiveSafely(p2: true);
 		m_isShowEnd = true;
-		m_selectCardGetStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, (bool flag) =>
+		m_selectCardGetStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
 				EndAction();
 			}
 		});
-		m_selectCardRewardContent.SetActiveSafely(_1: false);
+		m_selectCardRewardContent.SetActiveSafely(p2: false);
 		Singleton<TimerManager>.Instance.Start(2f, () =>
 		{
-			m_selectCardRewardContent.SetActiveSafely(_1: true);
+			m_selectCardRewardContent.SetActiveSafely(p2: true);
 		});
 	}
 
-	public void ShowSelectRecipeRewardView(List<BagItem> _1)
+	public void ShowSelectRecipeRewardView(List<BagItem> p1)
 	{
-		m_selectCardRewardPointContent.SetActiveSafely(_1: true);
+		m_selectCardRewardPointContent.SetActiveSafely(p2: true);
 		m_selectRewardItemPool.Deactive();
 		m_selectRewardBgIconPool.Deactive();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
 			RewardItemWithTagUIController rewardItemWithTagUIController = m_selectRewardItemPool.Allocate(out var _);
-			rewardItemWithTagUIController.SetItemInfo(_1.get_Item(i));
+			rewardItemWithTagUIController.SetItemInfo(p1.get_Item(i));
 			rewardItemWithTagUIController.ItemCtrl.RegisterDefaultItemClick();
 		}
 	}
@@ -91,16 +91,16 @@ public class ComposeSelectGetRewardUIController : UIControllerBase
 		{
 			m_endAction();
 		}
-		m_showEndButton.SetActiveSafely(_1: false);
+		m_showEndButton.SetActiveSafely(p2: false);
 		m_isShowEnd = false;
 		m_endAction = null;
 	}
 
 	private void OnSelectCardGetCb()
 	{
-		m_selectCardGetStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_selectCardGetStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			if (flag && ActionOnRewardPanelClose != null)
+			if (p1 && ActionOnRewardPanelClose != null)
 			{
 				ActionOnRewardPanelClose();
 			}
@@ -109,10 +109,10 @@ public class ComposeSelectGetRewardUIController : UIControllerBase
 
 	private void OnShowEndCb()
 	{
-		m_showEndButton.SetActiveSafely(_1: false);
-		m_selectCardRewardContent.SetActiveSafely(_1: true);
-		m_selectCardGetStateCtrl.StopStateChanging(true, true);
-		m_selectCardGetStateCtrl.SetToUIStateExtra("Show", _1: true, _1: true, delegate
+		m_showEndButton.SetActiveSafely(p2: false);
+		m_selectCardRewardContent.SetActiveSafely(p2: true);
+		m_selectCardGetStateCtrl.StopStateChanging(p1: true);
+		m_selectCardGetStateCtrl.SetToUIStateExtra("Show", p2: true, p3: true, (bool p1) =>
 		{
 			EndAction();
 		});

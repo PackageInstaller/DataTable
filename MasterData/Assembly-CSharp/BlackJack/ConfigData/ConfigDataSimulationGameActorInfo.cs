@@ -30,7 +30,7 @@ public sealed class ConfigDataSimulationGameActorInfo : IMessage<ConfigDataSimul
 
 	public const int TagsFieldNumber = 5;
 
-	private static readonly FieldCodec<SimulationGameActorTagType> _repeated_Tags_codec = FieldCodec.ForEnum(42u, (SimulationGameActorTagType result) => (int)result, (int result) => (SimulationGameActorTagType)result);
+	private static readonly FieldCodec<SimulationGameActorTagType> _repeated_Tags_codec = FieldCodec.ForEnum(42u, (SimulationGameActorTagType p1) => (int)p1, (int p1) => (SimulationGameActorTagType)p1);
 
 	private RepeatedField<SimulationGameActorTagType> Tags_ = CommonFields.DefaultSimulationGameActorTagTypes;
 
@@ -143,7 +143,7 @@ public sealed class ConfigDataSimulationGameActorInfo : IMessage<ConfigDataSimul
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSimulationGameActorInfo()
@@ -151,18 +151,18 @@ public sealed class ConfigDataSimulationGameActorInfo : IMessage<ConfigDataSimul
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSimulationGameActorInfo(ConfigDataSimulationGameActorInfo _1)
+	public ConfigDataSimulationGameActorInfo(ConfigDataSimulationGameActorInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockConds_ = _1.UnlockConds_.Clone();
-		Gender_ = _1.Gender_;
-		Tags_ = _1.Tags_.Clone();
-		Begin_ = _1.Begin_;
-		CharId_ = _1.CharId_;
-		Charvoice_ = _1.Charvoice_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockConds_ = p1.UnlockConds_.Clone();
+		Gender_ = p1.Gender_;
+		Tags_ = p1.Tags_.Clone();
+		Begin_ = p1.Begin_;
+		CharId_ = p1.CharId_;
+		Charvoice_ = p1.Charvoice_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -172,55 +172,55 @@ public sealed class ConfigDataSimulationGameActorInfo : IMessage<ConfigDataSimul
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSimulationGameActorInfo);
+		return Equals(p1 as ConfigDataSimulationGameActorInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSimulationGameActorInfo _1)
+	public bool Equals(ConfigDataSimulationGameActorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UnlockConds_.Equals(_1.UnlockConds_))
+		if (!UnlockConds_.Equals(p1.UnlockConds_))
 		{
 			return false;
 		}
-		if (Gender != _1.Gender)
+		if (Gender != p1.Gender)
 		{
 			return false;
 		}
-		if (!Tags_.Equals(_1.Tags_))
+		if (!Tags_.Equals(p1.Tags_))
 		{
 			return false;
 		}
-		if (Begin != _1.Begin)
+		if (Begin != p1.Begin)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (Charvoice != _1.Charvoice)
+		if (Charvoice != p1.Charvoice)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -267,43 +267,43 @@ public sealed class ConfigDataSimulationGameActorInfo : IMessage<ConfigDataSimul
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UnlockConds_.WriteTo(_1, _repeated_UnlockConds_codec);
+		UnlockConds_.WriteTo(p1, _repeated_UnlockConds_codec);
 		if (Gender != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Gender);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Gender);
 		}
-		Tags_.WriteTo(_1, _repeated_Tags_codec);
+		Tags_.WriteTo(p1, _repeated_Tags_codec);
 		if (Begin)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(Begin);
+			p1.WriteRawTag(48);
+			p1.WriteBool(Begin);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CharId);
 		}
 		if (Charvoice != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(Charvoice);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(Charvoice);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -345,20 +345,20 @@ public sealed class ConfigDataSimulationGameActorInfo : IMessage<ConfigDataSimul
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSimulationGameActorInfo _1)
+	public void MergeFrom(ConfigDataSimulationGameActorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UnlockConds_ == CommonFields.DefaultSGUnLockConds)
 		{
 			UnlockConds_ = CommonFields.TempSGUnLockConds;
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 			if (UnlockConds_.Count != 0)
 			{
 				CommonFields.TempSGUnLockConds = new RepeatedField<SGUnLockCond>();
@@ -370,16 +370,16 @@ public sealed class ConfigDataSimulationGameActorInfo : IMessage<ConfigDataSimul
 		}
 		else
 		{
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 		}
-		if (_1.Gender != 0)
+		if (p1.Gender != 0)
 		{
-			Gender = _1.Gender;
+			Gender = p1.Gender;
 		}
 		if (Tags_ == CommonFields.DefaultSimulationGameActorTagTypes)
 		{
 			Tags_ = CommonFields.TempSimulationGameActorTagTypes;
-			Tags_.Add(_1.Tags_);
+			Tags_.Add(p1.Tags_);
 			if (Tags_.Count != 0)
 			{
 				CommonFields.TempSimulationGameActorTagTypes = new RepeatedField<SimulationGameActorTagType>();
@@ -391,46 +391,46 @@ public sealed class ConfigDataSimulationGameActorInfo : IMessage<ConfigDataSimul
 		}
 		else
 		{
-			Tags_.Add(_1.Tags_);
+			Tags_.Add(p1.Tags_);
 		}
-		if (_1.Begin)
+		if (p1.Begin)
 		{
-			Begin = _1.Begin;
+			Begin = p1.Begin;
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		if (_1.Charvoice != 0)
+		if (p1.Charvoice != 0)
 		{
-			Charvoice = _1.Charvoice;
+			Charvoice = p1.Charvoice;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (UnlockConds_ == CommonFields.DefaultSGUnLockConds)
 				{
 					UnlockConds_ = CommonFields.TempSGUnLockConds;
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 					if (UnlockConds_.Count != 0)
 					{
 						CommonFields.TempSGUnLockConds = new RepeatedField<SGUnLockCond>();
@@ -442,18 +442,18 @@ public sealed class ConfigDataSimulationGameActorInfo : IMessage<ConfigDataSimul
 				}
 				else
 				{
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 				}
 				break;
 			case 32u:
-				Gender = _1.ReadInt32();
+				Gender = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (Tags_ == CommonFields.DefaultSimulationGameActorTagTypes)
 				{
 					Tags_ = CommonFields.TempSimulationGameActorTagTypes;
-					Tags_.AddEntriesFrom(_1, _repeated_Tags_codec);
+					Tags_.AddEntriesFrom(p1, _repeated_Tags_codec);
 					if (Tags_.Count != 0)
 					{
 						CommonFields.TempSimulationGameActorTagTypes = new RepeatedField<SimulationGameActorTagType>();
@@ -465,20 +465,20 @@ public sealed class ConfigDataSimulationGameActorInfo : IMessage<ConfigDataSimul
 				}
 				else
 				{
-					Tags_.AddEntriesFrom(_1, _repeated_Tags_codec);
+					Tags_.AddEntriesFrom(p1, _repeated_Tags_codec);
 				}
 				break;
 			case 48u:
-				Begin = _1.ReadBool();
+				Begin = p1.ReadBool();
 				break;
 			case 56u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 64u:
-				Charvoice = _1.ReadInt32();
+				Charvoice = p1.ReadInt32();
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

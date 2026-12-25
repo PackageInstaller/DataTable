@@ -146,17 +146,17 @@ public sealed class ConfigDataTaiWuXiShuaiBattleSkillInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuXiShuaiBattleSkillInfo(ConfigDataTaiWuXiShuaiBattleSkillInfo _1)
+	public ConfigDataTaiWuXiShuaiBattleSkillInfo(ConfigDataTaiWuXiShuaiBattleSkillInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SkillName_ = _1.SkillName_;
-		Enabled_ = _1.Enabled_;
-		Param1_ = _1.Param1_;
-		Param2_ = _1.Param2_;
-		Param3_ = _1.Param3_;
-		Param4_ = _1.Param4_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SkillName_ = p1.SkillName_;
+		Enabled_ = p1.Enabled_;
+		Param1_ = p1.Param1_;
+		Param2_ = p1.Param2_;
+		Param3_ = p1.Param3_;
+		Param4_ = p1.Param4_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ConfigDataTaiWuXiShuaiBattleSkillInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuXiShuaiBattleSkillInfo);
+		return Equals(p1 as ConfigDataTaiWuXiShuaiBattleSkillInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuXiShuaiBattleSkillInfo _1)
+	public bool Equals(ConfigDataTaiWuXiShuaiBattleSkillInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SkillName != _1.SkillName)
+		if (SkillName != p1.SkillName)
 		{
 			return false;
 		}
-		if (Enabled != _1.Enabled)
+		if (Enabled != p1.Enabled)
 		{
 			return false;
 		}
-		if (Param1 != _1.Param1)
+		if (Param1 != p1.Param1)
 		{
 			return false;
 		}
-		if (Param2 != _1.Param2)
+		if (Param2 != p1.Param2)
 		{
 			return false;
 		}
-		if (Param3 != _1.Param3)
+		if (Param3 != p1.Param3)
 		{
 			return false;
 		}
-		if (Param4 != _1.Param4)
+		if (Param4 != p1.Param4)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ConfigDataTaiWuXiShuaiBattleSkillInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SkillName.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(SkillName);
+			p1.WriteRawTag(26);
+			p1.WriteString(SkillName);
 		}
 		if (Enabled)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(Enabled);
+			p1.WriteRawTag(32);
+			p1.WriteBool(Enabled);
 		}
 		if (Param1 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Param1);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Param1);
 		}
 		if (Param2 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Param2);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Param2);
 		}
 		if (Param3 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Param3);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Param3);
 		}
 		if (Param4 != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(Param4);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(Param4);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,73 +342,73 @@ public sealed class ConfigDataTaiWuXiShuaiBattleSkillInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuXiShuaiBattleSkillInfo _1)
+	public void MergeFrom(ConfigDataTaiWuXiShuaiBattleSkillInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.SkillName.Length != 0)
+			if (p1.SkillName.Length != 0)
 			{
-				SkillName = _1.SkillName;
+				SkillName = p1.SkillName;
 			}
-			if (_1.Enabled)
+			if (p1.Enabled)
 			{
-				Enabled = _1.Enabled;
+				Enabled = p1.Enabled;
 			}
-			if (_1.Param1 != 0)
+			if (p1.Param1 != 0)
 			{
-				Param1 = _1.Param1;
+				Param1 = p1.Param1;
 			}
-			if (_1.Param2 != 0)
+			if (p1.Param2 != 0)
 			{
-				Param2 = _1.Param2;
+				Param2 = p1.Param2;
 			}
-			if (_1.Param3 != 0)
+			if (p1.Param3 != 0)
 			{
-				Param3 = _1.Param3;
+				Param3 = p1.Param3;
 			}
-			if (_1.Param4 != 0)
+			if (p1.Param4 != 0)
 			{
-				Param4 = _1.Param4;
+				Param4 = p1.Param4;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				SkillName = string.Intern(_1.ReadString());
+				SkillName = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				Enabled = _1.ReadBool();
+				Enabled = p1.ReadBool();
 				break;
 			case 40u:
-				Param1 = _1.ReadInt32();
+				Param1 = p1.ReadInt32();
 				break;
 			case 48u:
-				Param2 = _1.ReadInt32();
+				Param2 = p1.ReadInt32();
 				break;
 			case 56u:
-				Param3 = _1.ReadInt32();
+				Param3 = p1.ReadInt32();
 				break;
 			case 64u:
-				Param4 = _1.ReadInt32();
+				Param4 = p1.ReadInt32();
 				break;
 			}
 		}

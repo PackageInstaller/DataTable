@@ -163,18 +163,18 @@ public sealed class ConfigDataHomeSeedEventInfo : IMessage<ConfigDataHomeSeedEve
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeSeedEventInfo(ConfigDataHomeSeedEventInfo _1)
+	public ConfigDataHomeSeedEventInfo(ConfigDataHomeSeedEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EventType_ = _1.EventType_;
-		ProduceFix_ = _1.ProduceFix_;
-		StartTimeRangeLeft_ = _1.StartTimeRangeLeft_;
-		StartTimeRangeRight_ = _1.StartTimeRangeRight_;
-		EndTimeRangeLeft_ = _1.EndTimeRangeLeft_;
-		EndTimeRangeRight_ = _1.EndTimeRangeRight_;
-		EventSpinePath_ = _1.EventSpinePath_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EventType_ = p1.EventType_;
+		ProduceFix_ = p1.ProduceFix_;
+		StartTimeRangeLeft_ = p1.StartTimeRangeLeft_;
+		StartTimeRangeRight_ = p1.StartTimeRangeRight_;
+		EndTimeRangeLeft_ = p1.EndTimeRangeLeft_;
+		EndTimeRangeRight_ = p1.EndTimeRangeRight_;
+		EventSpinePath_ = p1.EventSpinePath_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ConfigDataHomeSeedEventInfo : IMessage<ConfigDataHomeSeedEve
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeSeedEventInfo);
+		return Equals(p1 as ConfigDataHomeSeedEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeSeedEventInfo _1)
+	public bool Equals(ConfigDataHomeSeedEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EventType != _1.EventType)
+		if (EventType != p1.EventType)
 		{
 			return false;
 		}
-		if (ProduceFix != _1.ProduceFix)
+		if (ProduceFix != p1.ProduceFix)
 		{
 			return false;
 		}
-		if (StartTimeRangeLeft != _1.StartTimeRangeLeft)
+		if (StartTimeRangeLeft != p1.StartTimeRangeLeft)
 		{
 			return false;
 		}
-		if (StartTimeRangeRight != _1.StartTimeRangeRight)
+		if (StartTimeRangeRight != p1.StartTimeRangeRight)
 		{
 			return false;
 		}
-		if (EndTimeRangeLeft != _1.EndTimeRangeLeft)
+		if (EndTimeRangeLeft != p1.EndTimeRangeLeft)
 		{
 			return false;
 		}
-		if (EndTimeRangeRight != _1.EndTimeRangeRight)
+		if (EndTimeRangeRight != p1.EndTimeRangeRight)
 		{
 			return false;
 		}
-		if (EventSpinePath != _1.EventSpinePath)
+		if (EventSpinePath != p1.EventSpinePath)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ConfigDataHomeSeedEventInfo : IMessage<ConfigDataHomeSeedEve
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EventType != HomeSeedEventType.HomeSeedEventType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)EventType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)EventType);
 		}
 		if (ProduceFix != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ProduceFix);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ProduceFix);
 		}
 		if (StartTimeRangeLeft != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(StartTimeRangeLeft);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(StartTimeRangeLeft);
 		}
 		if (StartTimeRangeRight != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(StartTimeRangeRight);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(StartTimeRangeRight);
 		}
 		if (EndTimeRangeLeft != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(EndTimeRangeLeft);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(EndTimeRangeLeft);
 		}
 		if (EndTimeRangeRight != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(EndTimeRangeRight);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(EndTimeRangeRight);
 		}
 		if (EventSpinePath.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(EventSpinePath);
+			p1.WriteRawTag(74);
+			p1.WriteString(EventSpinePath);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,80 +377,80 @@ public sealed class ConfigDataHomeSeedEventInfo : IMessage<ConfigDataHomeSeedEve
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeSeedEventInfo _1)
+	public void MergeFrom(ConfigDataHomeSeedEventInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.EventType != HomeSeedEventType.HomeSeedEventType_None)
+			if (p1.EventType != HomeSeedEventType.HomeSeedEventType_None)
 			{
-				EventType = _1.EventType;
+				EventType = p1.EventType;
 			}
-			if (_1.ProduceFix != 0)
+			if (p1.ProduceFix != 0)
 			{
-				ProduceFix = _1.ProduceFix;
+				ProduceFix = p1.ProduceFix;
 			}
-			if (_1.StartTimeRangeLeft != 0)
+			if (p1.StartTimeRangeLeft != 0)
 			{
-				StartTimeRangeLeft = _1.StartTimeRangeLeft;
+				StartTimeRangeLeft = p1.StartTimeRangeLeft;
 			}
-			if (_1.StartTimeRangeRight != 0)
+			if (p1.StartTimeRangeRight != 0)
 			{
-				StartTimeRangeRight = _1.StartTimeRangeRight;
+				StartTimeRangeRight = p1.StartTimeRangeRight;
 			}
-			if (_1.EndTimeRangeLeft != 0)
+			if (p1.EndTimeRangeLeft != 0)
 			{
-				EndTimeRangeLeft = _1.EndTimeRangeLeft;
+				EndTimeRangeLeft = p1.EndTimeRangeLeft;
 			}
-			if (_1.EndTimeRangeRight != 0)
+			if (p1.EndTimeRangeRight != 0)
 			{
-				EndTimeRangeRight = _1.EndTimeRangeRight;
+				EndTimeRangeRight = p1.EndTimeRangeRight;
 			}
-			if (_1.EventSpinePath.Length != 0)
+			if (p1.EventSpinePath.Length != 0)
 			{
-				EventSpinePath = _1.EventSpinePath;
+				EventSpinePath = p1.EventSpinePath;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EventType_ = (HomeSeedEventType)_1.ReadEnum();
+				EventType_ = (HomeSeedEventType)p1.ReadEnum();
 				break;
 			case 32u:
-				ProduceFix = _1.ReadInt32();
+				ProduceFix = p1.ReadInt32();
 				break;
 			case 40u:
-				StartTimeRangeLeft = _1.ReadInt32();
+				StartTimeRangeLeft = p1.ReadInt32();
 				break;
 			case 48u:
-				StartTimeRangeRight = _1.ReadInt32();
+				StartTimeRangeRight = p1.ReadInt32();
 				break;
 			case 56u:
-				EndTimeRangeLeft = _1.ReadInt32();
+				EndTimeRangeLeft = p1.ReadInt32();
 				break;
 			case 64u:
-				EndTimeRangeRight = _1.ReadInt32();
+				EndTimeRangeRight = p1.ReadInt32();
 				break;
 			case 74u:
-				EventSpinePath = string.Intern(_1.ReadString());
+				EventSpinePath = string.Intern(p1.ReadString());
 				break;
 			}
 		}

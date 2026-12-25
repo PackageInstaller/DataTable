@@ -95,14 +95,14 @@ public sealed class GuildBattleSetDefFormationInfoAck : IMessage<GuildBattleSetD
 	}
 
 	[DebuggerNonUserCode]
-	public GuildBattleSetDefFormationInfoAck(GuildBattleSetDefFormationInfoAck _1)
+	public GuildBattleSetDefFormationInfoAck(GuildBattleSetDefFormationInfoAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Index_ = _1.Index_;
-		SetDefFormationInfo_ = ((_1.SetDefFormationInfo_ != null) ? _1.SetDefFormationInfo_.Clone() : null);
-		SimpleInfo_ = ((_1.SimpleInfo_ != null) ? _1.SimpleInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Index_ = p1.Index_;
+		SetDefFormationInfo_ = ((p1.SetDefFormationInfo_ != null) ? p1.SetDefFormationInfo_.Clone() : null);
+		SimpleInfo_ = ((p1.SimpleInfo_ != null) ? p1.SimpleInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class GuildBattleSetDefFormationInfoAck : IMessage<GuildBattleSetD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildBattleSetDefFormationInfoAck);
+		return Equals(p1 as GuildBattleSetDefFormationInfoAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildBattleSetDefFormationInfoAck _1)
+	public bool Equals(GuildBattleSetDefFormationInfoAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (Index != _1.Index)
+		if (Index != p1.Index)
 		{
 			return false;
 		}
-		if (!object.Equals(SetDefFormationInfo, _1.SetDefFormationInfo))
+		if (!object.Equals(SetDefFormationInfo, p1.SetDefFormationInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(SimpleInfo, _1.SimpleInfo))
+		if (!object.Equals(SimpleInfo, p1.SimpleInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class GuildBattleSetDefFormationInfoAck : IMessage<GuildBattleSetD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (Index != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Index);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Index);
 		}
 		if (SetDefFormationInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(SetDefFormationInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(SetDefFormationInfo);
 		}
 		if (SimpleInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(SimpleInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(SimpleInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,69 +237,69 @@ public sealed class GuildBattleSetDefFormationInfoAck : IMessage<GuildBattleSetD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildBattleSetDefFormationInfoAck _1)
+	public void MergeFrom(GuildBattleSetDefFormationInfoAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.Index != 0)
+		if (p1.Index != 0)
 		{
-			Index = _1.Index;
+			Index = p1.Index;
 		}
-		if (_1.SetDefFormationInfo_ != null)
+		if (p1.SetDefFormationInfo_ != null)
 		{
 			if (SetDefFormationInfo_ == null)
 			{
 				SetDefFormationInfo_ = new ProGuildBattleSetDefFormationInfo();
 			}
-			SetDefFormationInfo.MergeFrom(_1.SetDefFormationInfo);
+			SetDefFormationInfo.MergeFrom(p1.SetDefFormationInfo);
 		}
-		if (_1.SimpleInfo_ != null)
+		if (p1.SimpleInfo_ != null)
 		{
 			if (SimpleInfo_ == null)
 			{
 				SimpleInfo_ = new ProGuildBattleDefFormationSimpleInfo();
 			}
-			SimpleInfo.MergeFrom(_1.SimpleInfo);
+			SimpleInfo.MergeFrom(p1.SimpleInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				Index = _1.ReadInt32();
+				Index = p1.ReadInt32();
 				break;
 			case 26u:
 				if (SetDefFormationInfo_ == null)
 				{
 					SetDefFormationInfo_ = new ProGuildBattleSetDefFormationInfo();
 				}
-				_1.ReadMessage(SetDefFormationInfo_);
+				p1.ReadMessage(SetDefFormationInfo_);
 				break;
 			case 34u:
 				if (SimpleInfo_ == null)
 				{
 					SimpleInfo_ = new ProGuildBattleDefFormationSimpleInfo();
 				}
-				_1.ReadMessage(SimpleInfo_);
+				p1.ReadMessage(SimpleInfo_);
 				break;
 			}
 		}

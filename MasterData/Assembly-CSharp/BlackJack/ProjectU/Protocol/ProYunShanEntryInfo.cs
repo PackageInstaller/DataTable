@@ -175,21 +175,21 @@ public sealed class ProYunShanEntryInfo : IMessage<ProYunShanEntryInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ProYunShanEntryInfo(ProYunShanEntryInfo _1)
+	public ProYunShanEntryInfo(ProYunShanEntryInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Level_ = _1.Level_;
-		Exp_ = _1.Exp_;
-		InstanceGeneratorId_ = _1.InstanceGeneratorId_;
-		ReceivedRewardAreas_ = _1.ReceivedRewardAreas_.Clone();
-		Actors_ = _1.Actors_.Clone();
-		Guards_ = _1.Guards_.Clone();
-		FinishedEvents_ = _1.FinishedEvents_.Clone();
-		FinishedRepeats_ = _1.FinishedRepeats_.Clone();
-		RefineDemonInfo_ = ((_1.RefineDemonInfo_ != null) ? _1.RefineDemonInfo_.Clone() : null);
-		ClientData_ = ((_1.ClientData_ != null) ? _1.ClientData_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Level_ = p1.Level_;
+		Exp_ = p1.Exp_;
+		InstanceGeneratorId_ = p1.InstanceGeneratorId_;
+		ReceivedRewardAreas_ = p1.ReceivedRewardAreas_.Clone();
+		Actors_ = p1.Actors_.Clone();
+		Guards_ = p1.Guards_.Clone();
+		FinishedEvents_ = p1.FinishedEvents_.Clone();
+		FinishedRepeats_ = p1.FinishedRepeats_.Clone();
+		RefineDemonInfo_ = ((p1.RefineDemonInfo_ != null) ? p1.RefineDemonInfo_.Clone() : null);
+		ClientData_ = ((p1.ClientData_ != null) ? p1.ClientData_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -199,67 +199,67 @@ public sealed class ProYunShanEntryInfo : IMessage<ProYunShanEntryInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProYunShanEntryInfo);
+		return Equals(p1 as ProYunShanEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProYunShanEntryInfo _1)
+	public bool Equals(ProYunShanEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Exp != _1.Exp)
+		if (Exp != p1.Exp)
 		{
 			return false;
 		}
-		if (InstanceGeneratorId != _1.InstanceGeneratorId)
+		if (InstanceGeneratorId != p1.InstanceGeneratorId)
 		{
 			return false;
 		}
-		if (!ReceivedRewardAreas_.Equals(_1.ReceivedRewardAreas_))
+		if (!ReceivedRewardAreas_.Equals(p1.ReceivedRewardAreas_))
 		{
 			return false;
 		}
-		if (!Actors_.Equals(_1.Actors_))
+		if (!Actors_.Equals(p1.Actors_))
 		{
 			return false;
 		}
-		if (!Guards_.Equals(_1.Guards_))
+		if (!Guards_.Equals(p1.Guards_))
 		{
 			return false;
 		}
-		if (!FinishedEvents_.Equals(_1.FinishedEvents_))
+		if (!FinishedEvents_.Equals(p1.FinishedEvents_))
 		{
 			return false;
 		}
-		if (!FinishedRepeats_.Equals(_1.FinishedRepeats_))
+		if (!FinishedRepeats_.Equals(p1.FinishedRepeats_))
 		{
 			return false;
 		}
-		if (!object.Equals(RefineDemonInfo, _1.RefineDemonInfo))
+		if (!object.Equals(RefineDemonInfo, p1.RefineDemonInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ClientData, _1.ClientData))
+		if (!object.Equals(ClientData, p1.ClientData))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -309,46 +309,46 @@ public sealed class ProYunShanEntryInfo : IMessage<ProYunShanEntryInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Level);
 		}
 		if (Exp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Exp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Exp);
 		}
 		if (InstanceGeneratorId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(InstanceGeneratorId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(InstanceGeneratorId);
 		}
-		ReceivedRewardAreas_.WriteTo(_1, _repeated_ReceivedRewardAreas_codec);
-		Actors_.WriteTo(_1, _repeated_Actors_codec);
-		Guards_.WriteTo(_1, _repeated_Guards_codec);
-		FinishedEvents_.WriteTo(_1, _repeated_FinishedEvents_codec);
-		FinishedRepeats_.WriteTo(_1, _repeated_FinishedRepeats_codec);
+		ReceivedRewardAreas_.WriteTo(p1, _repeated_ReceivedRewardAreas_codec);
+		Actors_.WriteTo(p1, _repeated_Actors_codec);
+		Guards_.WriteTo(p1, _repeated_Guards_codec);
+		FinishedEvents_.WriteTo(p1, _repeated_FinishedEvents_codec);
+		FinishedRepeats_.WriteTo(p1, _repeated_FinishedRepeats_codec);
 		if (RefineDemonInfo_ != null)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteMessage(RefineDemonInfo);
+			p1.WriteRawTag(82);
+			p1.WriteMessage(RefineDemonInfo);
 		}
 		if (ClientData_ != null)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteMessage(ClientData);
+			p1.WriteRawTag(90);
+			p1.WriteMessage(ClientData);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -393,106 +393,106 @@ public sealed class ProYunShanEntryInfo : IMessage<ProYunShanEntryInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProYunShanEntryInfo _1)
+	public void MergeFrom(ProYunShanEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Id != 0)
+		if (p1.Id != 0)
 		{
-			Id = _1.Id;
+			Id = p1.Id;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.Exp != 0)
+		if (p1.Exp != 0)
 		{
-			Exp = _1.Exp;
+			Exp = p1.Exp;
 		}
-		if (_1.InstanceGeneratorId != 0)
+		if (p1.InstanceGeneratorId != 0)
 		{
-			InstanceGeneratorId = _1.InstanceGeneratorId;
+			InstanceGeneratorId = p1.InstanceGeneratorId;
 		}
-		ReceivedRewardAreas_.Add(_1.ReceivedRewardAreas_);
-		Actors_.Add(_1.Actors_);
-		Guards_.Add(_1.Guards_);
-		FinishedEvents_.Add(_1.FinishedEvents_);
-		FinishedRepeats_.Add(_1.FinishedRepeats_);
-		if (_1.RefineDemonInfo_ != null)
+		ReceivedRewardAreas_.Add(p1.ReceivedRewardAreas_);
+		Actors_.Add(p1.Actors_);
+		Guards_.Add(p1.Guards_);
+		FinishedEvents_.Add(p1.FinishedEvents_);
+		FinishedRepeats_.Add(p1.FinishedRepeats_);
+		if (p1.RefineDemonInfo_ != null)
 		{
 			if (RefineDemonInfo_ == null)
 			{
 				RefineDemonInfo_ = new ProYunShanRefineDemonInfo();
 			}
-			RefineDemonInfo.MergeFrom(_1.RefineDemonInfo);
+			RefineDemonInfo.MergeFrom(p1.RefineDemonInfo);
 		}
-		if (_1.ClientData_ != null)
+		if (p1.ClientData_ != null)
 		{
 			if (ClientData_ == null)
 			{
 				ClientData_ = new ProYunShanClientData();
 			}
-			ClientData.MergeFrom(_1.ClientData);
+			ClientData.MergeFrom(p1.ClientData);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 24u:
-				Exp = _1.ReadInt32();
+				Exp = p1.ReadInt32();
 				break;
 			case 32u:
-				InstanceGeneratorId = _1.ReadInt32();
+				InstanceGeneratorId = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
-				ReceivedRewardAreas_.AddEntriesFrom(_1, _repeated_ReceivedRewardAreas_codec);
+				ReceivedRewardAreas_.AddEntriesFrom(p1, _repeated_ReceivedRewardAreas_codec);
 				break;
 			case 50u:
-				Actors_.AddEntriesFrom(_1, _repeated_Actors_codec);
+				Actors_.AddEntriesFrom(p1, _repeated_Actors_codec);
 				break;
 			case 58u:
-				Guards_.AddEntriesFrom(_1, _repeated_Guards_codec);
+				Guards_.AddEntriesFrom(p1, _repeated_Guards_codec);
 				break;
 			case 64u:
 			case 66u:
-				FinishedEvents_.AddEntriesFrom(_1, _repeated_FinishedEvents_codec);
+				FinishedEvents_.AddEntriesFrom(p1, _repeated_FinishedEvents_codec);
 				break;
 			case 72u:
 			case 74u:
-				FinishedRepeats_.AddEntriesFrom(_1, _repeated_FinishedRepeats_codec);
+				FinishedRepeats_.AddEntriesFrom(p1, _repeated_FinishedRepeats_codec);
 				break;
 			case 82u:
 				if (RefineDemonInfo_ == null)
 				{
 					RefineDemonInfo_ = new ProYunShanRefineDemonInfo();
 				}
-				_1.ReadMessage(RefineDemonInfo_);
+				p1.ReadMessage(RefineDemonInfo_);
 				break;
 			case 90u:
 				if (ClientData_ == null)
 				{
 					ClientData_ = new ProYunShanClientData();
 				}
-				_1.ReadMessage(ClientData_);
+				p1.ReadMessage(ClientData_);
 				break;
 			}
 		}

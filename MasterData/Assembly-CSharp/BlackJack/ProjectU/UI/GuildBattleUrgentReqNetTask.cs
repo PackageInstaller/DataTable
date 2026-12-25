@@ -7,10 +7,10 @@ public class GuildBattleUrgentReqNetTask : NetWorkTaskBase
 {
 	private string m_userId;
 
-	public GuildBattleUrgentReqNetTask(string _1)
-		: base(10f, true, false)
+	public GuildBattleUrgentReqNetTask(string p1)
+		: base(10f, p2: true, p3: false)
 	{
-		m_userId = _1;
+		m_userId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -41,9 +41,9 @@ public class GuildBattleUrgentReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnGuildBattleUrgeAttackAck(int _1, string _1)
+	private void OnGuildBattleUrgeAttackAck(int p1, string p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

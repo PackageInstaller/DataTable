@@ -2,77 +2,77 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class ShilipoGameDataContainerBase : IShilipoGameDataContainerBase
 {
-	private ShilipoGameDataSectionBase _0024LSb;
+	private ShilipoGameDataSectionBase _0024itb;
 
-	public virtual void _0024cfD(ShilipoGameDataSectionBase _1)
+	public virtual void _0024egD(ShilipoGameDataSectionBase p1)
 	{
-		_0024LSb = _1;
+		_0024itb = p1;
 	}
 
-	public int _0024rGE()
+	public int _0024HiE()
 	{
-		return _0024LSb.m_level;
+		return _0024itb.m_level;
 	}
 
-	public void _0024RGE(int _1)
+	public void _0024iiE(int p1)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			_0024LSb.m_level = _1;
-			_0024LSb._0024uGd();
+			_0024itb.m_level = p1;
+			_0024itb._0024wHd();
 		}
 	}
 
-	public int _0024sGE()
+	public int _0024IiE()
 	{
-		return _0024LSb.m_exp;
+		return _0024itb.m_exp;
 	}
 
-	public void _0024SGE(int _1)
+	public void _0024jiE(int p1)
 	{
-		if (_1 >= 0)
+		if (p1 >= 0)
 		{
-			_0024LSb.m_exp = _1;
-			_0024LSb._0024uGd();
+			_0024itb.m_exp = p1;
+			_0024itb._0024wHd();
 		}
 	}
 
-	public int _0024tGE()
+	public int _0024JiE()
 	{
-		return _0024LSb.m_gameCountToday;
+		return _0024itb.m_gameCountToday;
 	}
 
-	public void _0024TGE(int _1)
+	public void _0024kiE(int p1)
 	{
-		if (_1 >= 0)
+		if (p1 >= 0)
 		{
-			_0024LSb.m_gameCountToday = _1;
-			_0024LSb._0024uGd();
+			_0024itb.m_gameCountToday = p1;
+			_0024itb._0024wHd();
 		}
 	}
 
-	public int _0024uGE()
+	public int _0024KiE()
 	{
-		return _0024LSb.m_highestKillCount;
+		return _0024itb.m_highestKillCount;
 	}
 
-	public void _0024UGE(int _1)
+	public void _0024liE(int p1)
 	{
-		if (_1 >= 0)
+		if (p1 >= 0)
 		{
-			_0024LSb.m_highestKillCount = _1;
-			_0024LSb._0024uGd();
+			_0024itb.m_highestKillCount = p1;
+			_0024itb._0024wHd();
 		}
 	}
 
-	public int _0024vGE()
+	public int _0024LiE()
 	{
-		return _0024LSb.m_gameInfoId;
+		return _0024itb.m_gameInfoId;
 	}
 
-	public void _0024VGE(int _1)
+	public void _0024miE(int p1)
 	{
-		_0024LSb.m_gameInfoId = _1;
-		_0024LSb._0024uGd();
+		_0024itb.m_gameInfoId = p1;
+		_0024itb._0024wHd();
 	}
 }

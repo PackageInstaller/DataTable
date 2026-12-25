@@ -129,16 +129,16 @@ public sealed class SouShenPVPMatchingAck : IMessage<SouShenPVPMatchingAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public SouShenPVPMatchingAck(SouShenPVPMatchingAck _1)
+	public SouShenPVPMatchingAck(SouShenPVPMatchingAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CardGroupId_ = _1.CardGroupId_;
-		PreCardGroupId_ = _1.PreCardGroupId_;
-		AlterEffectId_ = _1.AlterEffectId_;
-		Status_ = _1.Status_;
-		ExpectedWaiting_ = _1.ExpectedWaiting_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CardGroupId_ = p1.CardGroupId_;
+		PreCardGroupId_ = p1.PreCardGroupId_;
+		AlterEffectId_ = p1.AlterEffectId_;
+		Status_ = p1.Status_;
+		ExpectedWaiting_ = p1.ExpectedWaiting_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class SouShenPVPMatchingAck : IMessage<SouShenPVPMatchingAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SouShenPVPMatchingAck);
+		return Equals(p1 as SouShenPVPMatchingAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SouShenPVPMatchingAck _1)
+	public bool Equals(SouShenPVPMatchingAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CardGroupId != _1.CardGroupId)
+		if (CardGroupId != p1.CardGroupId)
 		{
 			return false;
 		}
-		if (PreCardGroupId != _1.PreCardGroupId)
+		if (PreCardGroupId != p1.PreCardGroupId)
 		{
 			return false;
 		}
-		if (AlterEffectId != _1.AlterEffectId)
+		if (AlterEffectId != p1.AlterEffectId)
 		{
 			return false;
 		}
-		if (Status != _1.Status)
+		if (Status != p1.Status)
 		{
 			return false;
 		}
-		if (ExpectedWaiting != _1.ExpectedWaiting)
+		if (ExpectedWaiting != p1.ExpectedWaiting)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class SouShenPVPMatchingAck : IMessage<SouShenPVPMatchingAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CardGroupId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CardGroupId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CardGroupId);
 		}
 		if (PreCardGroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PreCardGroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PreCardGroupId);
 		}
 		if (AlterEffectId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(AlterEffectId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(AlterEffectId);
 		}
 		if (Status != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Status);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Status);
 		}
 		if (ExpectedWaiting != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ExpectedWaiting);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ExpectedWaiting);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class SouShenPVPMatchingAck : IMessage<SouShenPVPMatchingAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SouShenPVPMatchingAck _1)
+	public void MergeFrom(SouShenPVPMatchingAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.CardGroupId != 0)
+			if (p1.CardGroupId != 0)
 			{
-				CardGroupId = _1.CardGroupId;
+				CardGroupId = p1.CardGroupId;
 			}
-			if (_1.PreCardGroupId != 0)
+			if (p1.PreCardGroupId != 0)
 			{
-				PreCardGroupId = _1.PreCardGroupId;
+				PreCardGroupId = p1.PreCardGroupId;
 			}
-			if (_1.AlterEffectId != 0)
+			if (p1.AlterEffectId != 0)
 			{
-				AlterEffectId = _1.AlterEffectId;
+				AlterEffectId = p1.AlterEffectId;
 			}
-			if (_1.Status != 0)
+			if (p1.Status != 0)
 			{
-				Status = _1.Status;
+				Status = p1.Status;
 			}
-			if (_1.ExpectedWaiting != 0)
+			if (p1.ExpectedWaiting != 0)
 			{
-				ExpectedWaiting = _1.ExpectedWaiting;
+				ExpectedWaiting = p1.ExpectedWaiting;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CardGroupId = _1.ReadInt32();
+				CardGroupId = p1.ReadInt32();
 				break;
 			case 24u:
-				PreCardGroupId = _1.ReadInt32();
+				PreCardGroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				AlterEffectId = _1.ReadInt32();
+				AlterEffectId = p1.ReadInt32();
 				break;
 			case 40u:
-				Status = _1.ReadInt32();
+				Status = p1.ReadInt32();
 				break;
 			case 48u:
-				ExpectedWaiting = _1.ReadInt32();
+				ExpectedWaiting = p1.ReadInt32();
 				break;
 			}
 		}

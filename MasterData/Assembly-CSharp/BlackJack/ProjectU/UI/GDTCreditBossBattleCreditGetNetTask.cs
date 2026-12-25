@@ -11,10 +11,10 @@ public class GDTCreditBossBattleCreditGetNetTask : NetWorkTaskBase<GDTCreditBoss
 
 	public List<BagItem> Reward { get; private set; }
 
-	public GDTCreditBossBattleCreditGetNetTask(int _1, int _1)
+	public GDTCreditBossBattleCreditGetNetTask(int p1, int p2)
 	{
-		m_entryId = _1;
-		m_stageIndex = _1;
+		m_entryId = p1;
+		m_stageIndex = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -34,10 +34,10 @@ public class GDTCreditBossBattleCreditGetNetTask : NetWorkTaskBase<GDTCreditBoss
 		m_playerContext.EventOnGDTribulationBossBattleCreditGetAck -= OnAck;
 	}
 
-	private void OnAck(int _1, List<BagItem> _1)
+	private void OnAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Reward = _1;
+		Result = p1;
+		Reward = p2;
 		OnTransactionComplete();
 	}
 }

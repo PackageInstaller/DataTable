@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask).Name)
+public class TravelHistoryUITask(string p1) : UITask(typeof(TravelHistoryUITask).Name)
 {
 	private int m_curPage;
 
@@ -62,8 +62,8 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 	public static bool StartTask()
 	{
 		string name = typeof(TravelHistoryUITask).Name;
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is TravelHistoryUITask))
+		UIIntentCustom p = new UIIntentCustom(name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is TravelHistoryUITask))
 		{
 			Debug.LogError($"start {name} error!");
 			return false;
@@ -71,27 +71,27 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 		return true;
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[TravelHistoryUITask] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[TravelHistoryUITask] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[TravelHistoryUITask] {_1}");
+			Debug.Log($"[TravelHistoryUITask] {p1}");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1);
-		return base.OnStart(_1, _1);
+		InitData(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -159,7 +159,7 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: true));
 		}
 		RefreshViews();
 	}
@@ -168,12 +168,12 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 	{
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		Quit();
 	}
 
-	private void OnLeftButtonClick(UIControllerBase _1)
+	private void OnLeftButtonClick(UIControllerBase p1)
 	{
 		if (m_curPage > 1)
 		{
@@ -182,7 +182,7 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 		}
 	}
 
-	private void OnRightButtonClick(UIControllerBase _1)
+	private void OnRightButtonClick(UIControllerBase p1)
 	{
 		if (m_curPage < m_totalPages)
 		{
@@ -191,9 +191,9 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 		}
 	}
 
-	private void InitData(UIIntent _1)
+	private void InitData(UIIntent p1)
 	{
-		m_travelBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		m_travelBuilding = m_playerContext.GamePlayer._0024bce<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		m_historyList.Clear();
 		m_historyList.AddRange(m_travelBuilding.GetTravelHistoryInfos());
 		m_historyList.Sort((HomeTravelHistoryInfo homeTravelHistoryInfo, HomeTravelHistoryInfo homeTravelHistoryInfo2) => -homeTravelHistoryInfo.EndTime.CompareTo(homeTravelHistoryInfo2.EndTime));
@@ -202,7 +202,7 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 
 	public void Quit()
 	{
-		PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 			ReturnPrevUITask();
@@ -214,11 +214,11 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 		RefreshPage();
 		if (m_historyList.IsIndexValid(m_curPageIndex))
 		{
-			HomeTravelHistoryInfo homeTravelHistoryInfo = m_historyList.get_Item(m_curPageIndex);
-			RefreshTop(homeTravelHistoryInfo);
-			RefreshLogCards(homeTravelHistoryInfo);
-			RefreshAchievementCards(homeTravelHistoryInfo);
-			RefreshRewardItems(homeTravelHistoryInfo);
+			HomeTravelHistoryInfo p = m_historyList.get_Item(m_curPageIndex);
+			RefreshTop(p);
+			RefreshLogCards(p);
+			RefreshAchievementCards(p);
+			RefreshRewardItems(p);
 		}
 	}
 
@@ -227,10 +227,10 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 		m_uiCtrl.RefreshPageNum(m_curPage, m_totalPages);
 	}
 
-	public void RefreshLogCards(HomeTravelHistoryInfo _1)
+	public void RefreshLogCards(HomeTravelHistoryInfo p1)
 	{
-		int num = _1.CharacterIds.get_Item(0);
-		List<HomeTravelEventTextHistoryInfo> eventTextInfos = _1.EventTextInfos;
+		int p2 = p1.CharacterIds.get_Item(0);
+		List<HomeTravelEventTextHistoryInfo> eventTextInfos = p1.EventTextInfos;
 		int count = eventTextInfos.Count;
 		for (int i = 0; i < count; i++)
 		{
@@ -238,32 +238,32 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 			ConfigDataHomeTravelEventTextInfo configDataHomeTravelEventTextInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelEventTextInfo(homeTravelEventTextHistoryInfo.TextId);
 			ConfigDataHomeTravelAchievementInfo configDataHomeTravelAchievementInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelAchievementInfo(homeTravelEventTextHistoryInfo.AchievementId);
 			TravelLogCard travelLogCard = (m_uiCtrl.m_cards.IsIndexValid(i) ? m_uiCtrl.m_cards.get_Item(i) : m_uiCtrl.CreateLogCard());
-			travelLogCard.SetActive(_1: true);
-			travelLogCard.SetLogText(configDataHomeTravelEventTextInfo, num);
+			travelLogCard.SetActive(p1: true);
+			travelLogCard.SetLogText(configDataHomeTravelEventTextInfo, p2);
 			travelLogCard.SetLogIcon(configDataHomeTravelEventTextInfo);
 			travelLogCard.SetAchievementView(configDataHomeTravelAchievementInfo);
 			travelLogCard.ShowItemIcons(homeTravelEventTextHistoryInfo.Reward);
 		}
 		for (int j = count; j < m_uiCtrl.m_cards.Count; j++)
 		{
-			m_uiCtrl.m_cards.get_Item(j).SetActive(_1: false);
+			m_uiCtrl.m_cards.get_Item(j).SetActive(p1: false);
 		}
 		m_uiCtrl.m_scrollRect.velocity = Vector2.zero;
 		m_uiCtrl.m_scrollRect.ScrollToTop();
 	}
 
-	public void RefreshTop(HomeTravelHistoryInfo _1)
+	public void RefreshTop(HomeTravelHistoryInfo p1)
 	{
-		double totalSeconds = (_1.EndTime - _1.StartTime).TotalSeconds;
-		m_uiCtrl.SetTimestampText(_1.EndTime);
+		double totalSeconds = (p1.EndTime - p1.StartTime).TotalSeconds;
+		m_uiCtrl.SetTimestampText(p1.EndTime);
 		m_uiCtrl.SetTravelTimeText(totalSeconds);
-		m_uiCtrl.ShowHeroItems(_1.CharacterIds);
+		m_uiCtrl.ShowHeroItems(p1.CharacterIds);
 	}
 
-	public void RefreshAchievementCards(HomeTravelHistoryInfo _1)
+	public void RefreshAchievementCards(HomeTravelHistoryInfo p1)
 	{
 		m_uiCtrl.HideAllAchievementCards();
-		List<HomeTravelEventTextHistoryInfo> eventTextInfos = _1.EventTextInfos;
+		List<HomeTravelEventTextHistoryInfo> eventTextInfos = p1.EventTextInfos;
 		for (int i = 0; i < eventTextInfos.Count; i++)
 		{
 			HomeTravelEventTextHistoryInfo homeTravelEventTextHistoryInfo = eventTextInfos.get_Item(i);
@@ -272,7 +272,7 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 			{
 				bool isNewAchievement = homeTravelEventTextHistoryInfo.IsNewAchievement;
 				TravelLogAchievementItem travelLogAchievementItem = ((!m_uiCtrl.m_achievementCards.IsIndexValid(i)) ? TravelLogAchievementItem.Create(m_uiCtrl.m_prefabAchievement, m_uiCtrl.m_achievementLayout, m_uiCtrl.m_achievementCards) : m_uiCtrl.m_achievementCards.get_Item(i));
-				travelLogAchievementItem.SetActive(_1: true);
+				travelLogAchievementItem.SetActive(p1: true);
 				travelLogAchievementItem.Inflate(configDataHomeTravelAchievementInfo.GetLocTitle(), isNewAchievement);
 			}
 		}
@@ -280,21 +280,21 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 		m_uiCtrl.m_scrollRectLeftArea.ScrollToTop();
 	}
 
-	public void RefreshRewardItems(HomeTravelHistoryInfo _1)
+	public void RefreshRewardItems(HomeTravelHistoryInfo p1)
 	{
-		List<ItemInfo> list = BagItemHelper._0024pLB(_1.CityReward);
-		list.RemoveAll((ItemInfo itemInfo3) => itemInfo3.Count <= 0);
+		List<ItemInfo> list = BagItemHelper._0024XmB(p1.CityReward);
+		list.RemoveAll((ItemInfo itemInfo) => itemInfo.Count <= 0);
 		List<ItemInfo> eventRewards = new List<ItemInfo>();
-		_1.EventTextInfos.ForEach((HomeTravelEventTextHistoryInfo homeTravelEventTextHistoryInfo) =>
+		p1.EventTextInfos.ForEach((HomeTravelEventTextHistoryInfo homeTravelEventTextHistoryInfo) =>
 		{
 			eventRewards.AddRange(homeTravelEventTextHistoryInfo.Reward);
 		});
-		eventRewards.AddRange(_1.CitySpecialReward);
-		eventRewards = BagItemHelper._0024pLB(eventRewards);
-		eventRewards.RemoveAll((ItemInfo itemInfo3) => itemInfo3.Count <= 0);
+		eventRewards.AddRange(p1.CitySpecialReward);
+		eventRewards = BagItemHelper._0024XmB(eventRewards);
+		eventRewards.RemoveAll((ItemInfo itemInfo) => itemInfo.Count <= 0);
 		int count = list.Count;
 		int count2 = eventRewards.Count;
-		Log($"| {count} | {count2} & {_1.CitySpecialReward.Count} |");
+		Log($"| {count} | {count2} & {p1.CitySpecialReward.Count} |");
 		m_uiCtrl.SetupRewardsDummyPoints(count, 1);
 		for (int num = 0; num < count; num++)
 		{
@@ -305,19 +305,19 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 			}
 			else
 			{
-				rewardItemWithTagUIController = UIUtility.AttachRewardItemWithTagCtrl(m_uiCtrl.m_rewardLayout1.GetChild(num + 1), true, true);
+				rewardItemWithTagUIController = UIUtility.AttachRewardItemWithTagCtrl(m_uiCtrl.m_rewardLayout1.GetChild(num + 1), p2: true, p3: true);
 				m_uiCtrl.m_rewardTagCtrlList1.Add(rewardItemWithTagUIController);
 			}
-			ItemInfo itemInfo = list.get_Item(num);
-			rewardItemWithTagUIController.SetActiveSafely(_1: true);
+			ItemInfo p2 = list.get_Item(num);
+			rewardItemWithTagUIController.SetActiveSafely(p2: true);
 			rewardItemWithTagUIController.Init();
-			rewardItemWithTagUIController.ItemCtrl.SetItemInfo(itemInfo);
+			rewardItemWithTagUIController.ItemCtrl.SetItemInfo(p2);
 			rewardItemWithTagUIController.SetRewardState(RewardItemWithTagUIController.ERewardState.Travel);
 			m_uiCtrl.AdjustRewardTagPos(rewardItemWithTagUIController, RewardItemWithTagUIController.ERewardState.Travel);
 		}
 		for (int num2 = count; num2 < m_uiCtrl.m_rewardTagCtrlList1.Count; num2++)
 		{
-			m_uiCtrl.m_rewardTagCtrlList1.get_Item(num2).SetActiveSafely(_1: false);
+			m_uiCtrl.m_rewardTagCtrlList1.get_Item(num2).SetActiveSafely(p2: false);
 		}
 		m_uiCtrl.m_rewardScrollRect1.velocity = Vector2.zero;
 		m_uiCtrl.m_rewardScrollRect1.ScrollToTop();
@@ -331,19 +331,19 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 			}
 			else
 			{
-				rewardItemWithTagUIController2 = UIUtility.AttachRewardItemWithTagCtrl(m_uiCtrl.m_rewardLayout2.GetChild(num3 + 1), true, true);
+				rewardItemWithTagUIController2 = UIUtility.AttachRewardItemWithTagCtrl(m_uiCtrl.m_rewardLayout2.GetChild(num3 + 1), p2: true, p3: true);
 				m_uiCtrl.m_rewardTagCtrlList2.Add(rewardItemWithTagUIController2);
 			}
-			ItemInfo itemInfo2 = eventRewards.get_Item(num3);
-			rewardItemWithTagUIController2.SetActiveSafely(_1: true);
+			ItemInfo p3 = eventRewards.get_Item(num3);
+			rewardItemWithTagUIController2.SetActiveSafely(p2: true);
 			rewardItemWithTagUIController2.Init();
-			rewardItemWithTagUIController2.ItemCtrl.SetItemInfo(itemInfo2);
+			rewardItemWithTagUIController2.ItemCtrl.SetItemInfo(p3);
 			rewardItemWithTagUIController2.SetRewardState(RewardItemWithTagUIController.ERewardState.Unexpected);
 			m_uiCtrl.AdjustRewardTagPos(rewardItemWithTagUIController2, RewardItemWithTagUIController.ERewardState.Unexpected);
 		}
 		for (int num4 = count2; num4 < m_uiCtrl.m_rewardTagCtrlList2.Count; num4++)
 		{
-			m_uiCtrl.m_rewardTagCtrlList2.get_Item(num4).SetActiveSafely(_1: false);
+			m_uiCtrl.m_rewardTagCtrlList2.get_Item(num4).SetActiveSafely(p2: false);
 		}
 		m_uiCtrl.m_rewardScrollRect2.velocity = Vector2.zero;
 		m_uiCtrl.m_rewardScrollRect2.ScrollToTop();

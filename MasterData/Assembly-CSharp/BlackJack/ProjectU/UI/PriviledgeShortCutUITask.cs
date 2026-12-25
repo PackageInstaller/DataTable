@@ -9,7 +9,7 @@ using BlackJack.ProjectU.PlayerContext;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class PriviledgeShortCutUITask(string _1) : UITask(typeof(PriviledgeShortCutUITask).Name)
+public sealed class PriviledgeShortCutUITask(string p1) : UITask(typeof(PriviledgeShortCutUITask).Name)
 {
 	private static string ParamStoreItemOnBuy = "StoreItemOnBuy";
 
@@ -44,8 +44,8 @@ public sealed class PriviledgeShortCutUITask(string _1) : UITask(typeof(Priviled
 
 	public static PriviledgeShortCutUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(PriviledgeShortCutUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentCustom) as PriviledgeShortCutUITask;
+		UIIntentCustom p = new UIIntentCustom(typeof(PriviledgeShortCutUITask).Name);
+		return UIManager.Instance.StartUITask(p) as PriviledgeShortCutUITask;
 	}
 
 	protected override void UpdateView()
@@ -67,16 +67,16 @@ public sealed class PriviledgeShortCutUITask(string _1) : UITask(typeof(Priviled
 		}
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterEvent();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -107,7 +107,7 @@ public sealed class PriviledgeShortCutUITask(string _1) : UITask(typeof(Priviled
 		PlayerContext.EventOnGiftStoreBuyItemNtf -= PlayerContex_OnGiftStoreBuyNtf;
 	}
 
-	private void PlayerContex_OnGiftStoreBuyNtf(string _1)
+	private void PlayerContex_OnGiftStoreBuyNtf(string p1)
 	{
 		GameDoPay.CheckOrderReward(() =>
 		{
@@ -122,7 +122,7 @@ public sealed class PriviledgeShortCutUITask(string _1) : UITask(typeof(Priviled
 		}
 	}
 
-	public void OnCloseUI(UIControllerBase _1)
+	public void OnCloseUI(UIControllerBase p1)
 	{
 		m_mainCtrl.OnClose(Pause);
 		if (WorldMapUITask.Instance != null && WorldMapUITask.Instance.State == TaskState.Running)
@@ -131,22 +131,22 @@ public sealed class PriviledgeShortCutUITask(string _1) : UITask(typeof(Priviled
 		}
 	}
 
-	public bool OnBuyRet(ConfigDataGiftStoreItemInfo _1)
+	public bool OnBuyRet(ConfigDataGiftStoreItemInfo p1)
 	{
-		if (Math.Abs(_1.Price) > 0.0001)
+		if (Math.Abs(p1.Price) > 0.0001)
 		{
-			GameDoPay.GiftStoreBuyReq(_1, 1);
+			GameDoPay.GiftStoreBuyReq(p1, 1);
 		}
 		else
 		{
-			ConfigDataMonthCardInfo monthCardConfig = ConfigDataLoader.Instance.GetConfigDataMonthCardInfo(_1.GiftParams1);
+			ConfigDataMonthCardInfo monthCardConfig = ConfigDataLoader.Instance.GetConfigDataMonthCardInfo(p1.GiftParams1);
 			ItemInfo itemInfo = monthCardConfig.NeedItems.First();
-			int _2 = int.MinValue;
-			if (GameStaticVar.gamePlayer._0024nzD(_1.ID, out _2))
+			int p2 = int.MinValue;
+			if (GameStaticVar.gamePlayer._0024pae(p1.ID, out p2))
 			{
-				MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MonthCardBuyTip), itemInfo?.Count ?? 0, monthCardConfig.Name), () =>
+				MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MonthCardBuyTip), itemInfo?.Count ?? 0, monthCardConfig.Name), () =>
 				{
-					GiftStoreItemExchangeNetTask giftStoreItemExchangeNetTask = new GiftStoreItemExchangeNetTask(_1.ID);
+					GiftStoreItemExchangeNetTask giftStoreItemExchangeNetTask = new GiftStoreItemExchangeNetTask(p1.ID);
 					giftStoreItemExchangeNetTask.EventOnStop += (Task task) =>
 					{
 						if (task is GiftStoreItemExchangeNetTask { Result: 0 } giftStoreItemExchangeNetTask2)
@@ -155,14 +155,14 @@ public sealed class PriviledgeShortCutUITask(string _1) : UITask(typeof(Priviled
 							{
 								ShowRewardUITask.StartUITask(giftStoreItemExchangeNetTask2.RewardList);
 							}
-							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MonthCardGetTip), monthCardConfig.Name));
+							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MonthCardGetTip), monthCardConfig.Name));
 							m_mainCtrl.Refresh();
 						}
 					};
 					giftStoreItemExchangeNetTask.Start();
 				}, null);
 			}
-			else if (_2 == 5002)
+			else if (p2 == 5002)
 			{
 				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, (CurrencyType)itemInfo.ItemId, m_currIntent, Pause);
 			}

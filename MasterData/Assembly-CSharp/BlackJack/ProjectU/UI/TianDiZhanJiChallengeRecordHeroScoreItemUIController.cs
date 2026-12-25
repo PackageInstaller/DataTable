@@ -20,9 +20,9 @@ public class TianDiZhanJiChallengeRecordHeroScoreItemUIController : UIController
 		base.OnBindFiledsCompleted();
 	}
 
-	public void RefreshView(int _1, int _1)
+	public void RefreshView(int p1, int p2)
 	{
-		m_roundText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TianDiZhanJiChallengeRecordTurn), UIUtility.GetSingleChineseNumber(_1 + 1));
-		m_scoreText.text = _1.ToString();
+		m_roundText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_TianDiZhanJiChallengeRecordTurn), UIUtility.GetSingleChineseNumber(p1 + 1));
+		m_scoreText.text = p2.ToString();
 	}
 }

@@ -33,15 +33,15 @@ public class EightDiagramLimitedDiagramUITask : UITask
 		}
 	};
 
-	public EightDiagramLimitedDiagramUITask(string _1)
+	public EightDiagramLimitedDiagramUITask(string p1)
 		: base("EightDiagramLimitedDiagramUITask")
 	{
 	}
 
-	public static EightDiagramLimitedDiagramUITask StartUITask(UIIntent _1 = null, Action _1 = null, Action<bool> _1 = null)
+	public static EightDiagramLimitedDiagramUITask StartUITask(UIIntent p1 = null, Action p2 = null, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "EightDiagramLimitedDiagramUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is EightDiagramLimitedDiagramUITask result))
+		UIIntentReturnable p4 = new UIIntentReturnable(p1, "EightDiagramLimitedDiagramUITask");
+		if (!(UIManager.Instance.StartUITask(p4, p2: true) is EightDiagramLimitedDiagramUITask result))
 		{
 			Debug.LogError("start EightDiagramLimitedDiagramUITask failure");
 			return null;
@@ -49,10 +49,10 @@ public class EightDiagramLimitedDiagramUITask : UITask
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -61,11 +61,11 @@ public class EightDiagramLimitedDiagramUITask : UITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -99,14 +99,14 @@ public class EightDiagramLimitedDiagramUITask : UITask
 		{
 			PlayUIProcess(m_mainUICtrl.CreateUIProcess());
 		}
-		List<int>  = new List<int>();
-		EightDiagramUtils.GetAllUsedAssistLst(ref );
-		m_mainUICtrl.UpdateView(new List<int>());
+		List<int> p = new List<int>();
+		EightDiagramUtils.GetAllUsedAssistLst(ref p);
+		m_mainUICtrl.UpdateView(new List<int>(p));
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterEvent()
@@ -127,9 +127,9 @@ public class EightDiagramLimitedDiagramUITask : UITask
 		}
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

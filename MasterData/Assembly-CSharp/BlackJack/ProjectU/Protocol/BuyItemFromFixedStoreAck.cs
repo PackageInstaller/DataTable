@@ -139,17 +139,17 @@ public sealed class BuyItemFromFixedStoreAck : IMessage<BuyItemFromFixedStoreAck
 	}
 
 	[DebuggerNonUserCode]
-	public BuyItemFromFixedStoreAck(BuyItemFromFixedStoreAck _1)
+	public BuyItemFromFixedStoreAck(BuyItemFromFixedStoreAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		StoreId_ = _1.StoreId_;
-		FixedStoreItemId_ = _1.FixedStoreItemId_;
-		SelectedIndex_ = _1.SelectedIndex_;
-		ConfirmTime_ = _1.ConfirmTime_;
-		ChangedItems_ = _1.ChangedItems_.Clone();
-		Count_ = _1.Count_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		StoreId_ = p1.StoreId_;
+		FixedStoreItemId_ = p1.FixedStoreItemId_;
+		SelectedIndex_ = p1.SelectedIndex_;
+		ConfirmTime_ = p1.ConfirmTime_;
+		ChangedItems_ = p1.ChangedItems_.Clone();
+		Count_ = p1.Count_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -159,51 +159,51 @@ public sealed class BuyItemFromFixedStoreAck : IMessage<BuyItemFromFixedStoreAck
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BuyItemFromFixedStoreAck);
+		return Equals(p1 as BuyItemFromFixedStoreAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BuyItemFromFixedStoreAck _1)
+	public bool Equals(BuyItemFromFixedStoreAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (StoreId != _1.StoreId)
+		if (StoreId != p1.StoreId)
 		{
 			return false;
 		}
-		if (FixedStoreItemId != _1.FixedStoreItemId)
+		if (FixedStoreItemId != p1.FixedStoreItemId)
 		{
 			return false;
 		}
-		if (SelectedIndex != _1.SelectedIndex)
+		if (SelectedIndex != p1.SelectedIndex)
 		{
 			return false;
 		}
-		if (ConfirmTime != _1.ConfirmTime)
+		if (ConfirmTime != p1.ConfirmTime)
 		{
 			return false;
 		}
-		if (!ChangedItems_.Equals(_1.ChangedItems_))
+		if (!ChangedItems_.Equals(p1.ChangedItems_))
 		{
 			return false;
 		}
-		if (Count != _1.Count)
+		if (Count != p1.Count)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -249,42 +249,42 @@ public sealed class BuyItemFromFixedStoreAck : IMessage<BuyItemFromFixedStoreAck
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (StoreId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(StoreId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(StoreId);
 		}
 		if (FixedStoreItemId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FixedStoreItemId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FixedStoreItemId);
 		}
 		if (SelectedIndex != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SelectedIndex);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SelectedIndex);
 		}
 		if (ConfirmTime != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt64(ConfirmTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt64(ConfirmTime);
 		}
-		ChangedItems_.WriteTo(_1, _repeated_ChangedItems_codec);
+		ChangedItems_.WriteTo(p1, _repeated_ChangedItems_codec);
 		if (Count != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Count);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Count);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -325,70 +325,70 @@ public sealed class BuyItemFromFixedStoreAck : IMessage<BuyItemFromFixedStoreAck
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BuyItemFromFixedStoreAck _1)
+	public void MergeFrom(BuyItemFromFixedStoreAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.StoreId != 0)
+			if (p1.StoreId != 0)
 			{
-				StoreId = _1.StoreId;
+				StoreId = p1.StoreId;
 			}
-			if (_1.FixedStoreItemId != 0)
+			if (p1.FixedStoreItemId != 0)
 			{
-				FixedStoreItemId = _1.FixedStoreItemId;
+				FixedStoreItemId = p1.FixedStoreItemId;
 			}
-			if (_1.SelectedIndex != 0)
+			if (p1.SelectedIndex != 0)
 			{
-				SelectedIndex = _1.SelectedIndex;
+				SelectedIndex = p1.SelectedIndex;
 			}
-			if (_1.ConfirmTime != 0L)
+			if (p1.ConfirmTime != 0L)
 			{
-				ConfirmTime = _1.ConfirmTime;
+				ConfirmTime = p1.ConfirmTime;
 			}
-			ChangedItems_.Add(_1.ChangedItems_);
-			if (_1.Count != 0)
+			ChangedItems_.Add(p1.ChangedItems_);
+			if (p1.Count != 0)
 			{
-				Count = _1.Count;
+				Count = p1.Count;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				StoreId = _1.ReadInt32();
+				StoreId = p1.ReadInt32();
 				break;
 			case 24u:
-				FixedStoreItemId = _1.ReadInt32();
+				FixedStoreItemId = p1.ReadInt32();
 				break;
 			case 32u:
-				SelectedIndex = _1.ReadInt32();
+				SelectedIndex = p1.ReadInt32();
 				break;
 			case 40u:
-				ConfirmTime = _1.ReadInt64();
+				ConfirmTime = p1.ReadInt64();
 				break;
 			case 50u:
-				ChangedItems_.AddEntriesFrom(_1, _repeated_ChangedItems_codec);
+				ChangedItems_.AddEntriesFrom(p1, _repeated_ChangedItems_codec);
 				break;
 			case 56u:
-				Count = _1.ReadInt32();
+				Count = p1.ReadInt32();
 				break;
 			}
 		}

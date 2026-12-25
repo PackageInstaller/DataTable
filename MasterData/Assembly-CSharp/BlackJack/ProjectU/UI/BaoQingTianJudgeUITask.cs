@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BaoQingTianJudgeUITask(string _1) : UITask(typeof(BaoQingTianJudgeUITask).Name)
+public class BaoQingTianJudgeUITask(string p1) : UITask(typeof(BaoQingTianJudgeUITask).Name)
 {
 	private BaoQingTianJudgeUIController m_mainUIController;
 
@@ -100,24 +100,24 @@ public class BaoQingTianJudgeUITask(string _1) : UITask(typeof(BaoQingTianJudgeU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiControllerDescArray;
 
-	public static BaoQingTianJudgeUITask StartTask(UIIntent _1, int _1)
+	public static BaoQingTianJudgeUITask StartTask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BaoQingTianJudgeUITask).Name);
-		uIIntentReturnable.SetParam("CaseId", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as BaoQingTianJudgeUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(BaoQingTianJudgeUITask).Name);
+		uIIntentReturnable.SetParam("CaseId", p2);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as BaoQingTianJudgeUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
+		InitDataFromUIIntent(p1);
 		AudioPlayUtility.PlaySoundIndependently("BGM_LowerBGM");
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -134,11 +134,11 @@ public class BaoQingTianJudgeUITask(string _1) : UITask(typeof(BaoQingTianJudgeU
 		base.OnStop();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
+		InitDataFromUIIntent(p1);
 		AudioPlayUtility.PlaySoundIndependently("BGM_LowerBGM");
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -251,7 +251,7 @@ public class BaoQingTianJudgeUITask(string _1) : UITask(typeof(BaoQingTianJudgeU
 		}
 		if (m_currQuestion != null)
 		{
-			m_currQuestion.UpdateItem(_1: true);
+			m_currQuestion.UpdateItem(p1: true);
 			m_mainUIController.UpdateButtonAndTopTips(m_currQuestion);
 		}
 		else
@@ -260,46 +260,46 @@ public class BaoQingTianJudgeUITask(string _1) : UITask(typeof(BaoQingTianJudgeU
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainUIController.CreateShowPanelState(_1: true));
+			PlayUIProcess(m_mainUIController.CreateShowPanelState(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		SceneManager.Instance.PopLayer(m_layerArray[2]);
-		PlayUIProcess(m_mainUIController.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUIController.CreateShowPanelState(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnHandScriptButtonClick(UIControllerBase _1)
+	private void OnHandScriptButtonClick(UIControllerBase p1)
 	{
 		OnBackButtonClick(null);
 	}
 
-	private void OnReviewButtonClick(UIControllerBase _1)
+	private void OnReviewButtonClick(UIControllerBase p1)
 	{
 		StartBattle();
 	}
 
-	private void OnOpenCountButtonClick(UIControllerBase _1)
+	private void OnOpenCountButtonClick(UIControllerBase p1)
 	{
 		StartBattle();
 	}
 
-	private void OnJudgeButtonClick(UIControllerBase _1)
+	private void OnJudgeButtonClick(UIControllerBase p1)
 	{
 		List<int> list = new List<int>();
 		foreach (BaoQingTianOptionUIController item in m_currQuestion.m_clue)
 		{
 			list.Add(item.ID);
 		}
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024oiD(m_currCaseId, m_currQuestion.m_config.ID, list, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024qjD(m_currCaseId, m_currQuestion.m_config.ID, list, out p2))
 		{
-			PlayJudgeResult(_1: false);
+			PlayJudgeResult(p1: false);
 			return;
 		}
 		BaoQingTianQuestionCompleteNetTask baoQingTianQuestionCompleteNetTask = new BaoQingTianQuestionCompleteNetTask(m_currCaseId, m_currQuestion.m_config.ID, list);
@@ -308,7 +308,7 @@ public class BaoQingTianJudgeUITask(string _1) : UITask(typeof(BaoQingTianJudgeU
 			BaoQingTianQuestionCompleteNetTask baoQingTianQuestionCompleteNetTask2 = task as BaoQingTianQuestionCompleteNetTask;
 			if (baoQingTianQuestionCompleteNetTask2 != null && baoQingTianQuestionCompleteNetTask2.Result == 0)
 			{
-				PlayJudgeResult(_1: true);
+				PlayJudgeResult(p1: true);
 			}
 			else
 			{
@@ -318,39 +318,39 @@ public class BaoQingTianJudgeUITask(string _1) : UITask(typeof(BaoQingTianJudgeU
 		baoQingTianQuestionCompleteNetTask.Start();
 	}
 
-	private void OnExplainButtonClick(UIControllerBase _1)
+	private void OnExplainButtonClick(UIControllerBase p1)
 	{
 	}
 
-	private void OnQuestionButtonClick(BaoQingTianQuestionUIController _1)
+	private void OnQuestionButtonClick(BaoQingTianQuestionUIController p1)
 	{
-		if (_1 != m_currQuestion)
+		if (p1 != m_currQuestion)
 		{
-			m_currQuestion.UpdateItem(_1: false);
+			m_currQuestion.UpdateItem(p1: false);
 			m_currQuestion.RemoveAllOption();
-			m_currQuestion = _1;
-			m_currQuestion.UpdateItem(_1: true);
+			m_currQuestion = p1;
+			m_currQuestion.UpdateItem(p1: true);
 			m_mainUIController.UpdateButtonAndTopTips(m_currQuestion);
 		}
 	}
 
-	private void OnOptionButtonClick(BaoQingTianOptionUIController _1)
+	private void OnOptionButtonClick(BaoQingTianOptionUIController p1)
 	{
-		if (m_currQuestion.IsContainsOption(_1))
+		if (m_currQuestion.IsContainsOption(p1))
 		{
-			m_currQuestion.RemoveOption(_1);
+			m_currQuestion.RemoveOption(p1);
 			m_mainUIController.UpdateButtonAndTopTips(m_currQuestion);
 		}
 		else if (m_currQuestion.m_clue.Count < m_currQuestion.m_config.AnswerList.Count)
 		{
-			m_currQuestion.AddOption(_1);
+			m_currQuestion.AddOption(p1);
 			m_mainUIController.UpdateButtonAndTopTips(m_currQuestion);
 		}
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_currCaseId = uIIntentCustom.GetStructParam<int>("CaseId");
 			Debug.Log("BaoQingTianJudge CaseId : " + m_currCaseId);
@@ -402,11 +402,11 @@ public class BaoQingTianJudgeUITask(string _1) : UITask(typeof(BaoQingTianJudgeU
 	{
 	}
 
-	private void PlayDialog(bool _1)
+	private void PlayDialog(bool p1)
 	{
-		EnableUIInput(_1: false);
+		EnableUIInput(p1: false);
 		int num = 0;
-		if (_1)
+		if (p1)
 		{
 			num = m_currQuestion.m_config.SuccessedDialogueId;
 		}
@@ -423,14 +423,14 @@ public class BaoQingTianJudgeUITask(string _1) : UITask(typeof(BaoQingTianJudgeU
 				num = m_currQuestion.m_config.FailedThriceTimesDialogueId;
 			}
 		}
-		DialogUITask.StartDialogUITask(num, DialogCallType.Normal, delegate
+		DialogUITask.StartDialogUITask(num, DialogCallType.Normal, (int num2) =>
 		{
 			m_mainUIController.SetOptionState();
 			m_currQuestion.RemoveAllOption();
-			m_currQuestion.UpdateItem(_1: true);
+			m_currQuestion.UpdateItem(p1: true);
 			m_mainUIController.UpdateButtonAndTopTips(m_currQuestion);
-			EnableUIInput(_1: true);
-			if (_1)
+			EnableUIInput(p1: true);
+			if (p1)
 			{
 				m_currQuestion = null;
 				StartUpdatePipeLine();
@@ -444,19 +444,19 @@ public class BaoQingTianJudgeUITask(string _1) : UITask(typeof(BaoQingTianJudgeU
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024ZiD(m_currCaseInfo.EnergySuccess))
+		if (!GameStaticVar.gamePlayer._0024BJD(m_currCaseInfo.EnergySuccess))
 		{
 			TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 			BuyEnergyUITask.StartUITask();
 			return;
 		}
 		BaoQingTianCourtBattleStartNetTask baoQingTianCourtBattleStartNetTask = new BaoQingTianCourtBattleStartNetTask(m_currCaseInfo.ID);
-		baoQingTianCourtBattleStartNetTask.EventOnStop += (Task task) =>
+		baoQingTianCourtBattleStartNetTask.EventOnStop += (Task p1) =>
 		{
-			BaoQingTianCourtBattleStartNetTask baoQingTianCourtBattleStartNetTask2 = task as BaoQingTianCourtBattleStartNetTask;
+			BaoQingTianCourtBattleStartNetTask baoQingTianCourtBattleStartNetTask2 = p1 as BaoQingTianCourtBattleStartNetTask;
 			if (baoQingTianCourtBattleStartNetTask2 != null && baoQingTianCourtBattleStartNetTask2.Result == 0)
 			{
-				PlayUIProcess(m_battleUIController.CreateBattleStartUIProcess(), _1: true, delegate
+				PlayUIProcess(m_battleUIController.CreateBattleStartUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 				{
 					m_layerArray[1].LayerPrefabRoot.SetActive(value: false);
 					ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(m_currCaseInfo.DialogBeforBattleeId);
@@ -471,30 +471,30 @@ public class BaoQingTianJudgeUITask(string _1) : UITask(typeof(BaoQingTianJudgeU
 		baoQingTianCourtBattleStartNetTask.Start();
 	}
 
-	private void PlayJudgeResult(bool _1)
+	private void PlayJudgeResult(bool p1)
 	{
-		UIProcess uIProcess = m_mainUIController.CreateJudgeResultState(_1);
-		uIProcess.AddChild(m_currQuestion.CreateQuestionRightOrFalseEffect(_1));
-		m_mainUIController.SetYIYIExpression(_1 ? BaoQingTianJudgeUIController.YIYIPlayState.Successed : BaoQingTianJudgeUIController.YIYIPlayState.Failed);
-		m_yiyiController.SetYIYIState(_1 ? BaoQingTianJudgeUIController.YIYIPlayState.Successed : BaoQingTianJudgeUIController.YIYIPlayState.Failed);
-		PlayUIProcess(uIProcess, _1: true, delegate
+		UIProcess uIProcess = m_mainUIController.CreateJudgeResultState(p1);
+		uIProcess.AddChild(m_currQuestion.CreateQuestionRightOrFalseEffect(p1));
+		m_mainUIController.SetYIYIExpression(p1 ? BaoQingTianJudgeUIController.YIYIPlayState.Successed : BaoQingTianJudgeUIController.YIYIPlayState.Failed);
+		m_yiyiController.SetYIYIState(p1 ? BaoQingTianJudgeUIController.YIYIPlayState.Successed : BaoQingTianJudgeUIController.YIYIPlayState.Failed);
+		PlayUIProcess(uIProcess, p2: true, (UIProcess uIProcess2, bool flag) =>
 		{
-			PlayDialog(_1);
+			PlayDialog(p1);
 		});
 	}
 
-	private void SaveFailedTime(int _1, int _1)
+	private void SaveFailedTime(int p1, int p2)
 	{
-		PlayerPrefs.SetInt($"Player:BaoQIngTianJudgeAnswerFailedTimes_Question_{GameStaticVar.gamePlayer._0024ojD()}_{_1}", _1);
+		PlayerPrefs.SetInt($"Player:BaoQIngTianJudgeAnswerFailedTimes_Question_{GameStaticVar.gamePlayer._0024qkD()}_{p1}", p2);
 	}
 
-	private int GetFailedTime(int _1)
+	private int GetFailedTime(int p1)
 	{
-		return PlayerPrefs.GetInt($"Player:BaoQIngTianJudgeAnswerFailedTimes_Question_{GameStaticVar.gamePlayer._0024ojD()}_{_1}");
+		return PlayerPrefs.GetInt($"Player:BaoQIngTianJudgeAnswerFailedTimes_Question_{GameStaticVar.gamePlayer._0024qkD()}_{p1}");
 	}
 
-	private void DeleteFailedTime(int _1)
+	private void DeleteFailedTime(int p1)
 	{
-		PlayerPrefs.DeleteKey($"Player:BaoQIngTianJudgeAnswerFailedTimes_Question_{GameStaticVar.gamePlayer._0024ojD()}_{_1}");
+		PlayerPrefs.DeleteKey($"Player:BaoQIngTianJudgeAnswerFailedTimes_Question_{GameStaticVar.gamePlayer._0024qkD()}_{p1}");
 	}
 }

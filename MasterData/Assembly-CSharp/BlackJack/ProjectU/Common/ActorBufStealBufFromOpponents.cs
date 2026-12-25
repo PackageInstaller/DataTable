@@ -4,84 +4,84 @@ using Google.Protobuf.Collections;
 
 namespace BlackJack.ProjectU.Common;
 
-public abstract class ActorBufStealBufFromOpponents(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufTriggerable(_1, _1, _1, _1)
+public abstract class ActorBufStealBufFromOpponents(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufTriggerable(p1, p2, p3, p4)
 {
-	private readonly List<BattleActorBase> _0024hj = new List<BattleActorBase>();
+	private readonly List<BattleActorBase> _0024Hj = new List<BattleActorBase>();
 
 	protected IActorBufEffectTargetsCollector m_bufExtraTargetsCollector;
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		base._0024HkC();
-		if (_0024ps())
+		base._0024flC();
+		if (_0024qs())
 		{
-			m_bufExtraTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Ps(), _0024qs(), _0024Qs());
+			m_bufExtraTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Qs(), _0024rs(), _0024Rs());
 		}
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		base._0024KkC();
+		base._0024ilC();
 		if (m_bufExtraTargetsCollector != null)
 		{
-			m_bufExtraTargetsCollector._0024RkC();
-			m_bufExtraTargetsCollector._0024UlC();
+			m_bufExtraTargetsCollector._0024plC();
+			m_bufExtraTargetsCollector._0024smC();
 		}
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		RepeatedField<BufCategory> categories = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024ymC()).Categories;
-		m_owner._0024Cab();
+		RepeatedField<BufCategory> categories = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024VnC()).Categories;
+		m_owner._0024hAb();
 		List<BattleActorBase> list = EnumerableEmptyRefs.EmptyActorList;
 		if (m_bufExtraTargetsCollector != null)
 		{
-			list = m_bufExtraTargetsCollector._0024vlC();
+			list = m_bufExtraTargetsCollector._0024SmC();
 		}
-		int num = ActorBufTriggerHelper._0024BU(m_owner, _0024XmC(), categories, _0024YmC(), list);
-		if (num >= _0024YmC() && _0024zmC() > 0)
+		int num = ActorBufTriggerHelper._0024dU(m_owner, _0024vnC(), categories, _0024wnC(), list);
+		if (num >= _0024wnC() && _0024WnC() > 0)
 		{
-			m_owner._0024EGC(_0024zmC(), _0024ZmC(), -1, BufSrcType.BuffApply, m_owner, null, null, null);
+			m_owner._0024AHC(_0024WnC(), _0024xnC(), -1, BufSrcType.BuffApply, m_owner, null, null, null);
 		}
-		if (list != null && list.Count > 0 && num >= _0024aMC() && _0024AMC() > 0)
+		if (list != null && list.Count > 0 && num >= _0024XnC() && _0024ynC() > 0)
 		{
 			foreach (BattleActorBase item in list)
 			{
-				item._0024EGC(_0024zmC(), _0024ZmC(), -1, BufSrcType.BuffApply, (BattleActorChar)item, null, null, null);
+				item._0024AHC(_0024WnC(), _0024xnC(), -1, BufSrcType.BuffApply, (BattleActorChar)item, null, null, null);
 			}
 		}
-		m_owner._0024Cab();
+		m_owner._0024hAb();
 	}
 
-	public virtual IEnumerable<BattleActorBase> _0024XmC()
+	public virtual IEnumerable<BattleActorBase> _0024vnC()
 	{
-		_0024hj.Clear();
-		ActorSkillBase activeSkill = _0024El()._0024Udd().ActiveSkill;
+		_0024Hj.Clear();
+		ActorSkillBase activeSkill = _0024El()._0024Wed().ActiveSkill;
 		if (activeSkill != null)
 		{
-			if (activeSkill._0024ysC() == m_owner)
+			if (activeSkill._0024WtC() == m_owner)
 			{
-				_0024hj.AddRange(activeSkill._0024XeA());
+				_0024Hj.AddRange(activeSkill._0024cEA());
 			}
 			else
 			{
-				_0024hj.Add(activeSkill._0024ysC());
+				_0024Hj.Add(activeSkill._0024WtC());
 			}
 		}
-		return _0024hj;
+		return _0024Hj;
 	}
 
-	public virtual int _0024ymC()
+	public virtual int _0024VnC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	public virtual int _0024YmC()
+	public virtual int _0024wnC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	public virtual int _0024zmC()
+	public virtual int _0024WnC()
 	{
 		if (m_confInfo.FuncParams.Count <= 2)
 		{
@@ -90,7 +90,7 @@ public abstract class ActorBufStealBufFromOpponents(int _1, ConfigDataActorBufIn
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	public virtual int _0024ZmC()
+	public virtual int _0024xnC()
 	{
 		if (m_confInfo.FuncParams.Count <= 3)
 		{
@@ -99,12 +99,12 @@ public abstract class ActorBufStealBufFromOpponents(int _1, ConfigDataActorBufIn
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected bool _0024ps()
+	protected bool _0024qs()
 	{
 		return m_confInfo.FuncParams.Count > 4;
 	}
 
-	protected int _0024Ps()
+	protected int _0024Qs()
 	{
 		if (m_confInfo.FuncParams.Count <= 4)
 		{
@@ -113,7 +113,7 @@ public abstract class ActorBufStealBufFromOpponents(int _1, ConfigDataActorBufIn
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	protected int _0024qs()
+	protected int _0024rs()
 	{
 		if (m_confInfo.FuncParams.Count <= 5)
 		{
@@ -122,7 +122,7 @@ public abstract class ActorBufStealBufFromOpponents(int _1, ConfigDataActorBufIn
 		return m_confInfo.FuncParams.get_Item(5);
 	}
 
-	protected int _0024Qs()
+	protected int _0024Rs()
 	{
 		if (m_confInfo.FuncParams.Count <= 6)
 		{
@@ -131,7 +131,7 @@ public abstract class ActorBufStealBufFromOpponents(int _1, ConfigDataActorBufIn
 		return m_confInfo.FuncParams.get_Item(6);
 	}
 
-	public virtual int _0024aMC()
+	public virtual int _0024XnC()
 	{
 		if (m_confInfo.FuncParams.Count <= 7)
 		{
@@ -140,7 +140,7 @@ public abstract class ActorBufStealBufFromOpponents(int _1, ConfigDataActorBufIn
 		return m_confInfo.FuncParams.get_Item(7);
 	}
 
-	public virtual int _0024AMC()
+	public virtual int _0024ynC()
 	{
 		if (m_confInfo.FuncParams.Count <= 8)
 		{

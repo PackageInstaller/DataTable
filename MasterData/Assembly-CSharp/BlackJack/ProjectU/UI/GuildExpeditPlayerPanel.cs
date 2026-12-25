@@ -28,28 +28,28 @@ public class GuildExpeditPlayerPanel : MonoBehaviour
 		m_playerPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		GuildExpeditPlayerItem guildExpeditPlayerItem = _1.AddComponent<GuildExpeditPlayerItem>();
+		GuildExpeditPlayerItem guildExpeditPlayerItem = p2.AddComponent<GuildExpeditPlayerItem>();
 		guildExpeditPlayerItem.EventOnScrollCellIndex += OnScrollCellIndex;
 		guildExpeditPlayerItem.EventOnItemClick += OnPlayerItemClick;
 	}
 
-	private void OnScrollCellIndex(GuildExpeditPlayerItem _1)
+	private void OnScrollCellIndex(GuildExpeditPlayerItem p1)
 	{
-		GuildMemberInfo guildMemberInfo = ((m_memberListInfo != null && m_memberListInfo.Count > _1.ItemIndex) ? m_memberListInfo.get_Item(_1.ItemIndex) : null);
-		_1.ShowPlayerInfo(guildMemberInfo);
+		GuildMemberInfo p2 = ((m_memberListInfo != null && m_memberListInfo.Count > p1.ItemIndex) ? m_memberListInfo.get_Item(p1.ItemIndex) : null);
+		p1.ShowPlayerInfo(p2);
 	}
 
-	private void OnPlayerItemClick(GuildMemberInfo _1)
+	private void OnPlayerItemClick(GuildMemberInfo p1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(projectUPlayerContext.GamePlayer._0024ojD() == _1.UserId) && EventOnItemClick != null)
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && p1 != null && !(projectUPlayerContext.GamePlayer._0024qkD() == p1.UserId) && EventOnItemClick != null)
 		{
-			EventOnItemClick(_1);
+			EventOnItemClick(p1);
 		}
 	}
 
-	public void ShowPlayers(ConfigDataGuildExpeditionBossInfo _1)
+	public void ShowPlayers(ConfigDataGuildExpeditionBossInfo p1)
 	{
 		m_memberListInfo = GuildUIUtil.GetSortGuildMemberList(GuildUIUtil.MemberListSortType.Expedit);
 		m_playerView.totalCount = m_memberListInfo.Count;

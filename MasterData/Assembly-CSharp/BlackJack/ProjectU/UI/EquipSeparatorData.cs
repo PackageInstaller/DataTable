@@ -20,9 +20,9 @@ public class EquipSeparatorData
 
 	public List<int> ForbidCharIds;
 
-	public EquipSeparatorData(EquipSeparatorType _1)
+	public EquipSeparatorData(EquipSeparatorType p1)
 	{
-		EquipType = _1;
+		EquipType = p1;
 		SortType = CharacterSortType.Power;
 		PvpTeamData = null;
 		SelectCharId = 0;
@@ -31,42 +31,42 @@ public class EquipSeparatorData
 		ForbidCharIds = null;
 	}
 
-	public void SetPvpTeamData(EquipSeparatorMainUITask.PvpTeamData _1)
+	public void SetPvpTeamData(EquipSeparatorMainUITask.PvpTeamData p1)
 	{
-		PvpTeamData = _1;
-		if (_1 != null)
+		PvpTeamData = p1;
+		if (p1 != null)
 		{
 			if (OrderFirstCharIds == null)
 			{
 				OrderFirstCharIds = new List<int>();
 			}
-			if (_1.m_myTeamList != null)
+			if (p1.m_myTeamList != null)
 			{
-				OrderFirstCharIds.AddRange(_1.m_myTeamList);
+				OrderFirstCharIds.AddRange(p1.m_myTeamList);
 			}
-			if (_1.m_spareTeamList != null)
+			if (p1.m_spareTeamList != null)
 			{
-				OrderFirstCharIds.AddRange(_1.m_spareTeamList);
+				OrderFirstCharIds.AddRange(p1.m_spareTeamList);
 			}
 		}
 	}
 
-	public bool IsShowTeamFlag(int _1)
+	public bool IsShowTeamFlag(int p1)
 	{
-		if (OrderFirstCharIds != null && OrderFirstCharIds.Contains(_1))
+		if (OrderFirstCharIds != null && OrderFirstCharIds.Contains(p1))
 		{
 			return true;
 		}
-		if (OnlyShowCharIds != null && OnlyShowCharIds.Contains(_1))
+		if (OnlyShowCharIds != null && OnlyShowCharIds.Contains(p1))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public bool IsForbid(int _1)
+	public bool IsForbid(int p1)
 	{
-		if (ForbidCharIds != null && ForbidCharIds.Contains(_1))
+		if (ForbidCharIds != null && ForbidCharIds.Contains(p1))
 		{
 			return true;
 		}

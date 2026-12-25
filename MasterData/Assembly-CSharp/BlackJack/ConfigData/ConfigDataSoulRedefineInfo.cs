@@ -88,14 +88,14 @@ public sealed class ConfigDataSoulRedefineInfo : IMessage<ConfigDataSoulRedefine
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSoulRedefineInfo(ConfigDataSoulRedefineInfo _1)
+	public ConfigDataSoulRedefineInfo(ConfigDataSoulRedefineInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MaterialList_ = _1.MaterialList_.Clone();
-		MaxLuckValue_ = _1.MaxLuckValue_;
-		ChangeLuckValue_ = _1.ChangeLuckValue_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MaterialList_ = p1.MaterialList_.Clone();
+		MaxLuckValue_ = p1.MaxLuckValue_;
+		ChangeLuckValue_ = p1.ChangeLuckValue_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataSoulRedefineInfo : IMessage<ConfigDataSoulRedefine
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSoulRedefineInfo);
+		return Equals(p1 as ConfigDataSoulRedefineInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSoulRedefineInfo _1)
+	public bool Equals(ConfigDataSoulRedefineInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!MaterialList_.Equals(_1.MaterialList_))
+		if (!MaterialList_.Equals(p1.MaterialList_))
 		{
 			return false;
 		}
-		if (MaxLuckValue != _1.MaxLuckValue)
+		if (MaxLuckValue != p1.MaxLuckValue)
 		{
 			return false;
 		}
-		if (ChangeLuckValue != _1.ChangeLuckValue)
+		if (ChangeLuckValue != p1.ChangeLuckValue)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataSoulRedefineInfo : IMessage<ConfigDataSoulRedefine
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		MaterialList_.WriteTo(_1, _repeated_MaterialList_codec);
+		MaterialList_.WriteTo(p1, _repeated_MaterialList_codec);
 		if (MaxLuckValue != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MaxLuckValue);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MaxLuckValue);
 		}
 		if (ChangeLuckValue != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ChangeLuckValue);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ChangeLuckValue);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,20 +220,20 @@ public sealed class ConfigDataSoulRedefineInfo : IMessage<ConfigDataSoulRedefine
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSoulRedefineInfo _1)
+	public void MergeFrom(ConfigDataSoulRedefineInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (MaterialList_ == CommonFields.DefaultItemInfos)
 		{
 			MaterialList_ = CommonFields.TempItemInfos;
-			MaterialList_.Add(_1.MaterialList_);
+			MaterialList_.Add(p1.MaterialList_);
 			if (MaterialList_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -245,38 +245,38 @@ public sealed class ConfigDataSoulRedefineInfo : IMessage<ConfigDataSoulRedefine
 		}
 		else
 		{
-			MaterialList_.Add(_1.MaterialList_);
+			MaterialList_.Add(p1.MaterialList_);
 		}
-		if (_1.MaxLuckValue != 0)
+		if (p1.MaxLuckValue != 0)
 		{
-			MaxLuckValue = _1.MaxLuckValue;
+			MaxLuckValue = p1.MaxLuckValue;
 		}
-		if (_1.ChangeLuckValue != 0)
+		if (p1.ChangeLuckValue != 0)
 		{
-			ChangeLuckValue = _1.ChangeLuckValue;
+			ChangeLuckValue = p1.ChangeLuckValue;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (MaterialList_ == CommonFields.DefaultItemInfos)
 				{
 					MaterialList_ = CommonFields.TempItemInfos;
-					MaterialList_.AddEntriesFrom(_1, _repeated_MaterialList_codec);
+					MaterialList_.AddEntriesFrom(p1, _repeated_MaterialList_codec);
 					if (MaterialList_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -288,14 +288,14 @@ public sealed class ConfigDataSoulRedefineInfo : IMessage<ConfigDataSoulRedefine
 				}
 				else
 				{
-					MaterialList_.AddEntriesFrom(_1, _repeated_MaterialList_codec);
+					MaterialList_.AddEntriesFrom(p1, _repeated_MaterialList_codec);
 				}
 				break;
 			case 32u:
-				MaxLuckValue = _1.ReadInt32();
+				MaxLuckValue = p1.ReadInt32();
 				break;
 			case 40u:
-				ChangeLuckValue = _1.ReadInt32();
+				ChangeLuckValue = p1.ReadInt32();
 				break;
 			}
 		}

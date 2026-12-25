@@ -18,12 +18,12 @@ public class ActivityItemExchangeNetTask : NetWorkTaskBase<ActivityItemExchangeN
 
 	public WorldMapPlayerWayPointMoveAck Ack { get; set; }
 
-	public ActivityItemExchangeNetTask(int _1, int _1, int _1)
+	public ActivityItemExchangeNetTask(int p1, int p2, int p3)
 	{
 		m_autoRetry = false;
-		m_storeId = _1;
-		m_storeItemId = _1;
-		m_count = _1;
+		m_storeId = p1;
+		m_storeItemId = p2;
+		m_count = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,12 +44,12 @@ public class ActivityItemExchangeNetTask : NetWorkTaskBase<ActivityItemExchangeN
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendBuyItemFromExchangeStoreReq(m_storeId, m_storeItemId, m_count);
 	}
 
-	private void OnBuyItemFromExchangeStoreAck(int _1, int _1, int _1, List<BagItem> _1)
+	private void OnBuyItemFromExchangeStoreAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		m_result = _1;
-		m_storeId = _1;
-		m_count = _1;
-		m_bagItems = _1;
+		m_result = p1;
+		m_storeId = p2;
+		m_count = p3;
+		m_bagItems = p4;
 		Stop();
 	}
 }

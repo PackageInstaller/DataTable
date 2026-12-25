@@ -35,9 +35,9 @@ public sealed class BaoQTMapUIController : UIControllerBase
 	[AutoBind("./MapRoot/BookStore/RedMark", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_redMark;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -63,9 +63,9 @@ public sealed class BaoQTMapUIController : UIControllerBase
 		foreach (KeyValuePair<int, ConfigDataBaoQingTianMapTitle> item in ConfigDataLoader.Instance.GetAllConfigDataBaoQingTianMapTitle())
 		{
 			_ = item.Key;
-			if (WorldMapUtil.GetCurMapId() == item.Value.WorldMapId && !GameStaticVar.gamePlayer._0024aPD(item.Value.UnlockCond, out var _))
+			if (WorldMapUtil.GetCurMapId() == item.Value.WorldMapId && !GameStaticVar.gamePlayer._0024cQD(item.Value.UnlockCond, out var _))
 			{
-				text = ConfigDataUtils._0024MGb(item.Value.TitleStrKey);
+				text = ConfigDataUtils._0024Shb(item.Value.TitleStrKey);
 				break;
 			}
 		}
@@ -89,7 +89,7 @@ public sealed class BaoQTMapUIController : UIControllerBase
 
 	private void ShowCurrencyItem()
 	{
-		List<int> list = new List<int> { 400020458 };
-		m_currencyCtrl.RefreshItems(list);
+		List<int> p = new List<int> { 400020458 };
+		m_currencyCtrl.RefreshItems(p);
 	}
 }

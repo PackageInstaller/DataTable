@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneyMilestoneItem_CliqueChallenge : TianDiJourneyMilestoneItem
 {
 	[CompilerGenerated]
-	private int _0024NuA;
+	private int _0024GUA;
 
 	[CompilerGenerated]
-	private int _0024ouA;
+	private int _0024hUA;
 
 	public int CliqueType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024NuA;
+			return _0024GUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NuA = value;
+			_0024GUA = value;
 		}
 	}
 
@@ -29,32 +29,32 @@ public class TianDiJourneyMilestoneItem_CliqueChallenge : TianDiJourneyMilestone
 		[CompilerGenerated]
 		get
 		{
-			return _0024ouA;
+			return _0024hUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ouA = value;
+			_0024hUA = value;
 		}
 	}
 
-	public override void _0024rid(TianDiJourneyMilestoneItem _1)
+	public override void _0024tjd(TianDiJourneyMilestoneItem p1)
 	{
-		base._0024rid(_1);
-		if (_1 is TianDiJourneyMilestoneItem_CliqueChallenge tianDiJourneyMilestoneItem_CliqueChallenge)
+		base._0024tjd(p1);
+		if (p1 is TianDiJourneyMilestoneItem_CliqueChallenge tianDiJourneyMilestoneItem_CliqueChallenge)
 		{
 			CliqueType = tianDiJourneyMilestoneItem_CliqueChallenge.CliqueType;
 			Mode = tianDiJourneyMilestoneItem_CliqueChallenge.Mode;
 		}
 	}
 
-	public override bool _0024Rid(TianDiJourneyMilestoneItem _1)
+	public override bool _0024Tjd(TianDiJourneyMilestoneItem p1)
 	{
-		if (!base._0024Rid(_1))
+		if (!base._0024Tjd(p1))
 		{
 			return false;
 		}
-		TianDiJourneyMilestoneItem_CliqueChallenge tianDiJourneyMilestoneItem_CliqueChallenge = (TianDiJourneyMilestoneItem_CliqueChallenge)_1;
+		TianDiJourneyMilestoneItem_CliqueChallenge tianDiJourneyMilestoneItem_CliqueChallenge = (TianDiJourneyMilestoneItem_CliqueChallenge)p1;
 		if (CliqueType != tianDiJourneyMilestoneItem_CliqueChallenge.CliqueType)
 		{
 			return false;
@@ -66,14 +66,14 @@ public class TianDiJourneyMilestoneItem_CliqueChallenge : TianDiJourneyMilestone
 		return true;
 	}
 
-	public override int _0024sid(TianDiJourneyMilestoneItem _1)
+	public override int _0024ujd(TianDiJourneyMilestoneItem p1)
 	{
-		int num = base._0024sid(_1);
+		int num = base._0024ujd(p1);
 		if (num != 0)
 		{
 			return num;
 		}
-		if (!(_1 is TianDiJourneyMilestoneItem_CliqueChallenge tianDiJourneyMilestoneItem_CliqueChallenge))
+		if (!(p1 is TianDiJourneyMilestoneItem_CliqueChallenge tianDiJourneyMilestoneItem_CliqueChallenge))
 		{
 			return -1;
 		}

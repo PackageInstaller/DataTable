@@ -114,16 +114,16 @@ public sealed class ProRawBattleCommandBanPick : IMessage<ProRawBattleCommandBan
 	}
 
 	[DebuggerNonUserCode]
-	public ProRawBattleCommandBanPick(ProRawBattleCommandBanPick _1)
+	public ProRawBattleCommandBanPick(ProRawBattleCommandBanPick p1)
 		: this()
 	{
-		ControllerId_ = _1.ControllerId_;
-		BanPickType_ = _1.BanPickType_;
-		TargetCharIds_ = _1.TargetCharIds_.Clone();
-		PickedCharInfos_ = _1.PickedCharInfos_.Clone();
-		UsedPublicBanPickTimeOut_ = _1.UsedPublicBanPickTimeOut_;
-		ExecuteTime_ = _1.ExecuteTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ControllerId_ = p1.ControllerId_;
+		BanPickType_ = p1.BanPickType_;
+		TargetCharIds_ = p1.TargetCharIds_.Clone();
+		PickedCharInfos_ = p1.PickedCharInfos_.Clone();
+		UsedPublicBanPickTimeOut_ = p1.UsedPublicBanPickTimeOut_;
+		ExecuteTime_ = p1.ExecuteTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class ProRawBattleCommandBanPick : IMessage<ProRawBattleCommandBan
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRawBattleCommandBanPick);
+		return Equals(p1 as ProRawBattleCommandBanPick);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRawBattleCommandBanPick _1)
+	public bool Equals(ProRawBattleCommandBanPick p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ControllerId != _1.ControllerId)
+		if (ControllerId != p1.ControllerId)
 		{
 			return false;
 		}
-		if (BanPickType != _1.BanPickType)
+		if (BanPickType != p1.BanPickType)
 		{
 			return false;
 		}
-		if (!TargetCharIds_.Equals(_1.TargetCharIds_))
+		if (!TargetCharIds_.Equals(p1.TargetCharIds_))
 		{
 			return false;
 		}
-		if (!PickedCharInfos_.Equals(_1.PickedCharInfos_))
+		if (!PickedCharInfos_.Equals(p1.PickedCharInfos_))
 		{
 			return false;
 		}
-		if (UsedPublicBanPickTimeOut != _1.UsedPublicBanPickTimeOut)
+		if (UsedPublicBanPickTimeOut != p1.UsedPublicBanPickTimeOut)
 		{
 			return false;
 		}
-		if (ExecuteTime != _1.ExecuteTime)
+		if (ExecuteTime != p1.ExecuteTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class ProRawBattleCommandBanPick : IMessage<ProRawBattleCommandBan
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ControllerId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ControllerId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ControllerId);
 		}
 		if (BanPickType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BanPickType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BanPickType);
 		}
-		TargetCharIds_.WriteTo(_1, _repeated_TargetCharIds_codec);
-		PickedCharInfos_.WriteTo(_1, _repeated_PickedCharInfos_codec);
+		TargetCharIds_.WriteTo(p1, _repeated_TargetCharIds_codec);
+		PickedCharInfos_.WriteTo(p1, _repeated_PickedCharInfos_codec);
 		if (UsedPublicBanPickTimeOut != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteUInt32(UsedPublicBanPickTimeOut);
+			p1.WriteRawTag(40);
+			p1.WriteUInt32(UsedPublicBanPickTimeOut);
 		}
 		if (ExecuteTime != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(ExecuteTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(ExecuteTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,61 +272,61 @@ public sealed class ProRawBattleCommandBanPick : IMessage<ProRawBattleCommandBan
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRawBattleCommandBanPick _1)
+	public void MergeFrom(ProRawBattleCommandBanPick p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ControllerId != 0)
+			if (p1.ControllerId != 0)
 			{
-				ControllerId = _1.ControllerId;
+				ControllerId = p1.ControllerId;
 			}
-			if (_1.BanPickType != 0)
+			if (p1.BanPickType != 0)
 			{
-				BanPickType = _1.BanPickType;
+				BanPickType = p1.BanPickType;
 			}
-			TargetCharIds_.Add(_1.TargetCharIds_);
-			PickedCharInfos_.Add(_1.PickedCharInfos_);
-			if (_1.UsedPublicBanPickTimeOut != 0)
+			TargetCharIds_.Add(p1.TargetCharIds_);
+			PickedCharInfos_.Add(p1.PickedCharInfos_);
+			if (p1.UsedPublicBanPickTimeOut != 0)
 			{
-				UsedPublicBanPickTimeOut = _1.UsedPublicBanPickTimeOut;
+				UsedPublicBanPickTimeOut = p1.UsedPublicBanPickTimeOut;
 			}
-			if (_1.ExecuteTime != 0L)
+			if (p1.ExecuteTime != 0L)
 			{
-				ExecuteTime = _1.ExecuteTime;
+				ExecuteTime = p1.ExecuteTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ControllerId = _1.ReadInt32();
+				ControllerId = p1.ReadInt32();
 				break;
 			case 16u:
-				BanPickType = _1.ReadInt32();
+				BanPickType = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				TargetCharIds_.AddEntriesFrom(_1, _repeated_TargetCharIds_codec);
+				TargetCharIds_.AddEntriesFrom(p1, _repeated_TargetCharIds_codec);
 				break;
 			case 34u:
-				PickedCharInfos_.AddEntriesFrom(_1, _repeated_PickedCharInfos_codec);
+				PickedCharInfos_.AddEntriesFrom(p1, _repeated_PickedCharInfos_codec);
 				break;
 			case 40u:
-				UsedPublicBanPickTimeOut = _1.ReadUInt32();
+				UsedPublicBanPickTimeOut = p1.ReadUInt32();
 				break;
 			case 48u:
-				ExecuteTime = _1.ReadInt64();
+				ExecuteTime = p1.ReadInt64();
 				break;
 			}
 		}

@@ -204,7 +204,7 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 		}
 	}
 
-	public string PropName1 => ConfigDataUtils._0024MGb(PropName1StrKey);
+	public string PropName1 => ConfigDataUtils._0024Shb(PropName1StrKey);
 
 	[DebuggerNonUserCode]
 	public string PropAddDesc1StrKey
@@ -219,7 +219,7 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 		}
 	}
 
-	public string PropAddDesc1 => ConfigDataUtils._0024MGb(PropAddDesc1StrKey);
+	public string PropAddDesc1 => ConfigDataUtils._0024Shb(PropAddDesc1StrKey);
 
 	[DebuggerNonUserCode]
 	public string PropName2StrKey
@@ -234,7 +234,7 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 		}
 	}
 
-	public string PropName2 => ConfigDataUtils._0024MGb(PropName2StrKey);
+	public string PropName2 => ConfigDataUtils._0024Shb(PropName2StrKey);
 
 	[DebuggerNonUserCode]
 	public string PropAddDesc2StrKey
@@ -249,7 +249,7 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 		}
 	}
 
-	public string PropAddDesc2 => ConfigDataUtils._0024MGb(PropAddDesc2StrKey);
+	public string PropAddDesc2 => ConfigDataUtils._0024Shb(PropAddDesc2StrKey);
 
 	[DebuggerNonUserCode]
 	public string BuffDescStrKey
@@ -264,7 +264,7 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 		}
 	}
 
-	public string BuffDesc => ConfigDataUtils._0024MGb(BuffDescStrKey);
+	public string BuffDesc => ConfigDataUtils._0024Shb(BuffDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCTriditionalStyleBufInfo()
@@ -272,25 +272,25 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCTriditionalStyleBufInfo(ConfigDataCTriditionalStyleBufInfo _1)
+	public ConfigDataCTriditionalStyleBufInfo(ConfigDataCTriditionalStyleBufInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		AssistId_ = _1.AssistId_;
-		TriggerId_ = _1.TriggerId_;
-		Level_ = _1.Level_;
-		Type_ = _1.Type_;
-		PreBufList_ = _1.PreBufList_.Clone();
-		TagType_ = _1.TagType_;
-		ItemId_ = _1.ItemId_;
-		ShowPropertiesList_ = _1.ShowPropertiesList_.Clone();
-		SpecialCharBufList_ = _1.SpecialCharBufList_.Clone();
-		PropName1StrKey_ = _1.PropName1StrKey_;
-		PropAddDesc1StrKey_ = _1.PropAddDesc1StrKey_;
-		PropName2StrKey_ = _1.PropName2StrKey_;
-		PropAddDesc2StrKey_ = _1.PropAddDesc2StrKey_;
-		BuffDescStrKey_ = _1.BuffDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		AssistId_ = p1.AssistId_;
+		TriggerId_ = p1.TriggerId_;
+		Level_ = p1.Level_;
+		Type_ = p1.Type_;
+		PreBufList_ = p1.PreBufList_.Clone();
+		TagType_ = p1.TagType_;
+		ItemId_ = p1.ItemId_;
+		ShowPropertiesList_ = p1.ShowPropertiesList_.Clone();
+		SpecialCharBufList_ = p1.SpecialCharBufList_.Clone();
+		PropName1StrKey_ = p1.PropName1StrKey_;
+		PropAddDesc1StrKey_ = p1.PropAddDesc1StrKey_;
+		PropName2StrKey_ = p1.PropName2StrKey_;
+		PropAddDesc2StrKey_ = p1.PropAddDesc2StrKey_;
+		BuffDescStrKey_ = p1.BuffDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -300,83 +300,83 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCTriditionalStyleBufInfo);
+		return Equals(p1 as ConfigDataCTriditionalStyleBufInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCTriditionalStyleBufInfo _1)
+	public bool Equals(ConfigDataCTriditionalStyleBufInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (AssistId != _1.AssistId)
+		if (AssistId != p1.AssistId)
 		{
 			return false;
 		}
-		if (TriggerId != _1.TriggerId)
+		if (TriggerId != p1.TriggerId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (!PreBufList_.Equals(_1.PreBufList_))
+		if (!PreBufList_.Equals(p1.PreBufList_))
 		{
 			return false;
 		}
-		if (TagType != _1.TagType)
+		if (TagType != p1.TagType)
 		{
 			return false;
 		}
-		if (ItemId != _1.ItemId)
+		if (ItemId != p1.ItemId)
 		{
 			return false;
 		}
-		if (!ShowPropertiesList_.Equals(_1.ShowPropertiesList_))
+		if (!ShowPropertiesList_.Equals(p1.ShowPropertiesList_))
 		{
 			return false;
 		}
-		if (!SpecialCharBufList_.Equals(_1.SpecialCharBufList_))
+		if (!SpecialCharBufList_.Equals(p1.SpecialCharBufList_))
 		{
 			return false;
 		}
-		if (PropName1StrKey != _1.PropName1StrKey)
+		if (PropName1StrKey != p1.PropName1StrKey)
 		{
 			return false;
 		}
-		if (PropAddDesc1StrKey != _1.PropAddDesc1StrKey)
+		if (PropAddDesc1StrKey != p1.PropAddDesc1StrKey)
 		{
 			return false;
 		}
-		if (PropName2StrKey != _1.PropName2StrKey)
+		if (PropName2StrKey != p1.PropName2StrKey)
 		{
 			return false;
 		}
-		if (PropAddDesc2StrKey != _1.PropAddDesc2StrKey)
+		if (PropAddDesc2StrKey != p1.PropAddDesc2StrKey)
 		{
 			return false;
 		}
-		if (BuffDescStrKey != _1.BuffDescStrKey)
+		if (BuffDescStrKey != p1.BuffDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -448,74 +448,74 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (AssistId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(AssistId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(AssistId);
 		}
 		if (TriggerId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TriggerId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TriggerId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Level);
 		}
 		if (Type != CTriditionalStyleBufType.CTriditionalStyleBufType_Weapon)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)Type);
 		}
-		PreBufList_.WriteTo(_1, _repeated_PreBufList_codec);
+		PreBufList_.WriteTo(p1, _repeated_PreBufList_codec);
 		if (TagType != CTriditionalStyleBufTagType.CTriditionalStyleBufTagType_Weapon)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)TagType);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)TagType);
 		}
 		if (ItemId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ItemId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ItemId);
 		}
-		ShowPropertiesList_.WriteTo(_1, _repeated_ShowPropertiesList_codec);
-		SpecialCharBufList_.WriteTo(_1, _repeated_SpecialCharBufList_codec);
+		ShowPropertiesList_.WriteTo(p1, _repeated_ShowPropertiesList_codec);
+		SpecialCharBufList_.WriteTo(p1, _repeated_SpecialCharBufList_codec);
 		if (PropName1StrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(PropName1StrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(PropName1StrKey);
 		}
 		if (PropAddDesc1StrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(PropAddDesc1StrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(PropAddDesc1StrKey);
 		}
 		if (PropName2StrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(PropName2StrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(PropName2StrKey);
 		}
 		if (PropAddDesc2StrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(PropAddDesc2StrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(PropAddDesc2StrKey);
 		}
 		if (BuffDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(BuffDescStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(BuffDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -582,36 +582,36 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCTriditionalStyleBufInfo _1)
+	public void MergeFrom(ConfigDataCTriditionalStyleBufInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.AssistId != 0)
+		if (p1.AssistId != 0)
 		{
-			AssistId = _1.AssistId;
+			AssistId = p1.AssistId;
 		}
-		if (_1.TriggerId != 0)
+		if (p1.TriggerId != 0)
 		{
-			TriggerId = _1.TriggerId;
+			TriggerId = p1.TriggerId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.Type != CTriditionalStyleBufType.CTriditionalStyleBufType_Weapon)
+		if (p1.Type != CTriditionalStyleBufType.CTriditionalStyleBufType_Weapon)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
 		if (PreBufList_ == CommonFields.DefaultInts)
 		{
 			PreBufList_ = CommonFields.TempInts;
-			PreBufList_.Add(_1.PreBufList_);
+			PreBufList_.Add(p1.PreBufList_);
 			if (PreBufList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -623,20 +623,20 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 		}
 		else
 		{
-			PreBufList_.Add(_1.PreBufList_);
+			PreBufList_.Add(p1.PreBufList_);
 		}
-		if (_1.TagType != CTriditionalStyleBufTagType.CTriditionalStyleBufTagType_Weapon)
+		if (p1.TagType != CTriditionalStyleBufTagType.CTriditionalStyleBufTagType_Weapon)
 		{
-			TagType = _1.TagType;
+			TagType = p1.TagType;
 		}
-		if (_1.ItemId != 0)
+		if (p1.ItemId != 0)
 		{
-			ItemId = _1.ItemId;
+			ItemId = p1.ItemId;
 		}
 		if (ShowPropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			ShowPropertiesList_ = CommonFields.TempCommonPropertyInfos;
-			ShowPropertiesList_.Add(_1.ShowPropertiesList_);
+			ShowPropertiesList_.Add(p1.ShowPropertiesList_);
 			if (ShowPropertiesList_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -648,12 +648,12 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 		}
 		else
 		{
-			ShowPropertiesList_.Add(_1.ShowPropertiesList_);
+			ShowPropertiesList_.Add(p1.ShowPropertiesList_);
 		}
 		if (SpecialCharBufList_ == CommonFields.DefaultSpecialCharBufInfos)
 		{
 			SpecialCharBufList_ = CommonFields.TempSpecialCharBufInfos;
-			SpecialCharBufList_.Add(_1.SpecialCharBufList_);
+			SpecialCharBufList_.Add(p1.SpecialCharBufList_);
 			if (SpecialCharBufList_.Count != 0)
 			{
 				CommonFields.TempSpecialCharBufInfos = new RepeatedField<SpecialCharBufInfo>();
@@ -665,63 +665,63 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 		}
 		else
 		{
-			SpecialCharBufList_.Add(_1.SpecialCharBufList_);
+			SpecialCharBufList_.Add(p1.SpecialCharBufList_);
 		}
-		if (_1.PropName1StrKey.Length != 0)
+		if (p1.PropName1StrKey.Length != 0)
 		{
-			PropName1StrKey = _1.PropName1StrKey;
+			PropName1StrKey = p1.PropName1StrKey;
 		}
-		if (_1.PropAddDesc1StrKey.Length != 0)
+		if (p1.PropAddDesc1StrKey.Length != 0)
 		{
-			PropAddDesc1StrKey = _1.PropAddDesc1StrKey;
+			PropAddDesc1StrKey = p1.PropAddDesc1StrKey;
 		}
-		if (_1.PropName2StrKey.Length != 0)
+		if (p1.PropName2StrKey.Length != 0)
 		{
-			PropName2StrKey = _1.PropName2StrKey;
+			PropName2StrKey = p1.PropName2StrKey;
 		}
-		if (_1.PropAddDesc2StrKey.Length != 0)
+		if (p1.PropAddDesc2StrKey.Length != 0)
 		{
-			PropAddDesc2StrKey = _1.PropAddDesc2StrKey;
+			PropAddDesc2StrKey = p1.PropAddDesc2StrKey;
 		}
-		if (_1.BuffDescStrKey.Length != 0)
+		if (p1.BuffDescStrKey.Length != 0)
 		{
-			BuffDescStrKey = _1.BuffDescStrKey;
+			BuffDescStrKey = p1.BuffDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				AssistId = _1.ReadInt32();
+				AssistId = p1.ReadInt32();
 				break;
 			case 32u:
-				TriggerId = _1.ReadInt32();
+				TriggerId = p1.ReadInt32();
 				break;
 			case 40u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 48u:
-				Type_ = (CTriditionalStyleBufType)_1.ReadEnum();
+				Type_ = (CTriditionalStyleBufType)p1.ReadEnum();
 				break;
 			case 56u:
 			case 58u:
 				if (PreBufList_ == CommonFields.DefaultInts)
 				{
 					PreBufList_ = CommonFields.TempInts;
-					PreBufList_.AddEntriesFrom(_1, _repeated_PreBufList_codec);
+					PreBufList_.AddEntriesFrom(p1, _repeated_PreBufList_codec);
 					if (PreBufList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -733,20 +733,20 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 				}
 				else
 				{
-					PreBufList_.AddEntriesFrom(_1, _repeated_PreBufList_codec);
+					PreBufList_.AddEntriesFrom(p1, _repeated_PreBufList_codec);
 				}
 				break;
 			case 64u:
-				TagType_ = (CTriditionalStyleBufTagType)_1.ReadEnum();
+				TagType_ = (CTriditionalStyleBufTagType)p1.ReadEnum();
 				break;
 			case 72u:
-				ItemId = _1.ReadInt32();
+				ItemId = p1.ReadInt32();
 				break;
 			case 82u:
 				if (ShowPropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					ShowPropertiesList_ = CommonFields.TempCommonPropertyInfos;
-					ShowPropertiesList_.AddEntriesFrom(_1, _repeated_ShowPropertiesList_codec);
+					ShowPropertiesList_.AddEntriesFrom(p1, _repeated_ShowPropertiesList_codec);
 					if (ShowPropertiesList_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -758,14 +758,14 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 				}
 				else
 				{
-					ShowPropertiesList_.AddEntriesFrom(_1, _repeated_ShowPropertiesList_codec);
+					ShowPropertiesList_.AddEntriesFrom(p1, _repeated_ShowPropertiesList_codec);
 				}
 				break;
 			case 90u:
 				if (SpecialCharBufList_ == CommonFields.DefaultSpecialCharBufInfos)
 				{
 					SpecialCharBufList_ = CommonFields.TempSpecialCharBufInfos;
-					SpecialCharBufList_.AddEntriesFrom(_1, _repeated_SpecialCharBufList_codec);
+					SpecialCharBufList_.AddEntriesFrom(p1, _repeated_SpecialCharBufList_codec);
 					if (SpecialCharBufList_.Count != 0)
 					{
 						CommonFields.TempSpecialCharBufInfos = new RepeatedField<SpecialCharBufInfo>();
@@ -777,23 +777,23 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 				}
 				else
 				{
-					SpecialCharBufList_.AddEntriesFrom(_1, _repeated_SpecialCharBufList_codec);
+					SpecialCharBufList_.AddEntriesFrom(p1, _repeated_SpecialCharBufList_codec);
 				}
 				break;
 			case 98u:
-				PropName1StrKey = string.Intern(_1.ReadString());
+				PropName1StrKey = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				PropAddDesc1StrKey = string.Intern(_1.ReadString());
+				PropAddDesc1StrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				PropName2StrKey = string.Intern(_1.ReadString());
+				PropName2StrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				PropAddDesc2StrKey = string.Intern(_1.ReadString());
+				PropAddDesc2StrKey = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				BuffDescStrKey = string.Intern(_1.ReadString());
+				BuffDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

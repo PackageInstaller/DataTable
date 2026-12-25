@@ -9,11 +9,11 @@ public class GuildBattleAttackInstructionReqNetTask : NetWorkTaskBase
 
 	public ulong GuildId { get; private set; }
 
-	public GuildBattleAttackInstructionReqNetTask(ulong _1, int _1)
-		: base(10f, true, false)
+	public GuildBattleAttackInstructionReqNetTask(ulong p1, int p2)
+		: base(10f, p2: true, p3: false)
 	{
-		GuildId = _1;
-		m_instruction = _1;
+		GuildId = p1;
+		m_instruction = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -44,11 +44,11 @@ public class GuildBattleAttackInstructionReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnGuildBattleSetAttackInstructionAck(int _1, ulong _1)
+	private void OnGuildBattleSetAttackInstructionAck(int p1, ulong p2)
 	{
-		if (_1 == GuildId)
+		if (p2 == GuildId)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

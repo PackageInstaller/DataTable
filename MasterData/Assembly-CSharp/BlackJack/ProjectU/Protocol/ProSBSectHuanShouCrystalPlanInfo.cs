@@ -88,14 +88,14 @@ public sealed class ProSBSectHuanShouCrystalPlanInfo : IMessage<ProSBSectHuanSho
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectHuanShouCrystalPlanInfo(ProSBSectHuanShouCrystalPlanInfo _1)
+	public ProSBSectHuanShouCrystalPlanInfo(ProSBSectHuanShouCrystalPlanInfo p1)
 		: this()
 	{
-		PlanIdx_ = _1.PlanIdx_;
-		Name_ = _1.Name_;
-		CrystalPlateId_ = _1.CrystalPlateId_;
-		SlotCrystalIds_ = _1.SlotCrystalIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PlanIdx_ = p1.PlanIdx_;
+		Name_ = p1.Name_;
+		CrystalPlateId_ = p1.CrystalPlateId_;
+		SlotCrystalIds_ = p1.SlotCrystalIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProSBSectHuanShouCrystalPlanInfo : IMessage<ProSBSectHuanSho
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectHuanShouCrystalPlanInfo);
+		return Equals(p1 as ProSBSectHuanShouCrystalPlanInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectHuanShouCrystalPlanInfo _1)
+	public bool Equals(ProSBSectHuanShouCrystalPlanInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PlanIdx != _1.PlanIdx)
+		if (PlanIdx != p1.PlanIdx)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (CrystalPlateId != _1.CrystalPlateId)
+		if (CrystalPlateId != p1.CrystalPlateId)
 		{
 			return false;
 		}
-		if (!SlotCrystalIds_.Equals(_1.SlotCrystalIds_))
+		if (!SlotCrystalIds_.Equals(p1.SlotCrystalIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProSBSectHuanShouCrystalPlanInfo : IMessage<ProSBSectHuanSho
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PlanIdx != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PlanIdx);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PlanIdx);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(Name);
+			p1.WriteRawTag(18);
+			p1.WriteString(Name);
 		}
 		if (CrystalPlateId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CrystalPlateId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CrystalPlateId);
 		}
-		SlotCrystalIds_.WriteTo(_1, _repeated_SlotCrystalIds_codec);
+		SlotCrystalIds_.WriteTo(p1, _repeated_SlotCrystalIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,50 +220,50 @@ public sealed class ProSBSectHuanShouCrystalPlanInfo : IMessage<ProSBSectHuanSho
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectHuanShouCrystalPlanInfo _1)
+	public void MergeFrom(ProSBSectHuanShouCrystalPlanInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PlanIdx != 0)
+			if (p1.PlanIdx != 0)
 			{
-				PlanIdx = _1.PlanIdx;
+				PlanIdx = p1.PlanIdx;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.CrystalPlateId != 0)
+			if (p1.CrystalPlateId != 0)
 			{
-				CrystalPlateId = _1.CrystalPlateId;
+				CrystalPlateId = p1.CrystalPlateId;
 			}
-			SlotCrystalIds_.Add(_1.SlotCrystalIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			SlotCrystalIds_.Add(p1.SlotCrystalIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PlanIdx = _1.ReadInt32();
+				PlanIdx = p1.ReadInt32();
 				break;
 			case 18u:
-				Name = _1.ReadString();
+				Name = p1.ReadString();
 				break;
 			case 24u:
-				CrystalPlateId = _1.ReadInt32();
+				CrystalPlateId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				SlotCrystalIds_.AddEntriesFrom(_1, _repeated_SlotCrystalIds_codec);
+				SlotCrystalIds_.AddEntriesFrom(p1, _repeated_SlotCrystalIds_codec);
 				break;
 			}
 		}

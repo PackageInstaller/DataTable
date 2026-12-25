@@ -6,45 +6,45 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerXiyou : IGamePlayerXiyouBase
 {
-	void _0024zDD(XiyouGameInfo _1);
+	void _0024bfD(XiyouGameInfo p1);
 
-	void _0024ZDD();
+	void _0024BfD();
 
-	void _0024aeD(XiyouWayPointInfo _1);
+	void _0024cfD(XiyouWayPointInfo p1);
 
-	void _0024AeD(int _1, List<int> _1);
+	void _0024CfD(int p1, List<int> p2);
 
-	void _0024beD(int _1, List<int> _1, XiyouEventInfo _1);
+	void _0024dfD(int p1, List<int> p2, XiyouEventInfo p3);
 
-	void _0024BeD(List<XiyouGetRewardReqParam> _1);
+	void _0024DfD(List<XiyouGetRewardReqParam> p1);
 
-	void _0024ceD(XiyouOpenedCardPackInfo _1, int _1, int _1);
+	void _0024efD(XiyouOpenedCardPackInfo p1, int p2, int p3);
 
-	void _0024CeD(List<int> _1);
+	void _0024EfD(List<int> p1);
 
-	void _0024deD(int _1, int _1);
+	void _0024ffD(int p1, int p2);
 
-	void _0024DeD(BattleRecord _1, XiyouWayPointBattleResultInfo _1);
+	void _0024FfD(BattleRecord p1, XiyouWayPointBattleResultInfo p2);
 
-	void _0024eeD(int _1, XiyouGameRecordInfo _1);
+	void _0024gfD(int p1, XiyouGameRecordInfo p2);
 
-	void _0024EeD(int _1);
+	void _0024GfD(int p1);
 
-	int _0024feD();
+	int _0024hfD();
 
-	int _0024FeD();
+	int _0024HfD();
 
-	int _0024geD();
+	int _0024ifD();
 
-	XiyouGameRecordInfo _0024GeD();
+	XiyouGameRecordInfo _0024IfD();
 
-	DateTime _0024heD(int _1);
+	DateTime _0024jfD(int p1);
 
-	void _0024HeD(int _1, int _1, int _1);
+	void _0024JfD(int p1, int p2, int p3);
 
-	void _0024ieD(BattleRecord _1, XiyouBossBattleResultInfo _1);
+	void _0024kfD(BattleRecord p1, XiyouBossBattleResultInfo p2);
 
-	void _0024IeD(int _1, int _1);
+	void _0024KfD(int p1, int p2);
 
-	bool _0024jeD(int _1, int _1, out int _1);
+	bool _0024lfD(int p1, int p2, out int p3);
 }

@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using BlackJack.BJFramework.Runtime;
 using BlackJack.BJFramework.Runtime.Scene;
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Battle;
@@ -13,7 +14,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotMainUITask")
+public class FengShenYanYiPlotMainUITask(string p1) : UITask("FengShenYanYiPlotMainUITask")
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[2]
 	{
@@ -68,13 +69,13 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FengShenYanYiPlotMainUITask StartUITask(UIIntent _1 = null, int _1 = 0, bool _1 = false, bool _1 = false, Action _1 = null, Action<bool> _1 = null)
+	public static FengShenYanYiPlotMainUITask StartUITask(UIIntent p1 = null, int p2 = 0, bool p3 = false, bool p4 = false, Action p5 = null, Action<bool> p6 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "FengShenYanYiPlotMainUITask");
-		uIIntentReturnable.SetParam("BattleID", _1);
-		uIIntentReturnable.SetParam("IsBattleWin", _1);
-		uIIntentReturnable.SetParam("IsWinBefore", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1, _1) is FengShenYanYiPlotMainUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "FengShenYanYiPlotMainUITask");
+		uIIntentReturnable.SetParam("BattleID", p2);
+		uIIntentReturnable.SetParam("IsBattleWin", p3);
+		uIIntentReturnable.SetParam("IsWinBefore", p4);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p5, p6) is FengShenYanYiPlotMainUITask result))
 		{
 			Debug.LogError("start FengShenYanYiPlotMainUITask failure");
 			return null;
@@ -82,12 +83,12 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		WorldMapUtil.HideScene();
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -96,12 +97,12 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterEvent();
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -138,7 +139,7 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 			SceneLayerBase sceneLayerBase = m_layerArray[1];
 			if (sceneLayerBase != null)
 			{
-				ShowOrHideLayer(_1: true, sceneLayerBase);
+				ShowOrHideLayer(p1: true, sceneLayerBase);
 			}
 		}
 	}
@@ -195,9 +196,9 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_preLevelID = uIIntentCustom.GetStructParam<int>("BattleID");
 			m_isWin = uIIntentCustom.GetStructParam<bool>("IsBattleWin");
@@ -207,7 +208,7 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 
 	private void RegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.TeamCamp_Enter, OnTeamCampEnter);
+		Singleton<EventManager>.Instance._0024wob(EventID.TeamCamp_Enter, OnTeamCampEnter);
 		if (m_mainUICtrl != null)
 		{
 			m_mainUICtrl.SetButtonClickListener("m_closeButton", OnCloseBtnClicked);
@@ -224,7 +225,7 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 
 	private void UnRegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.TeamCamp_Enter, OnTeamCampEnter);
+		Singleton<EventManager>.Instance._0024Yob(EventID.TeamCamp_Enter, OnTeamCampEnter);
 		if (m_mainUICtrl != null)
 		{
 			m_mainUICtrl.SetButtonClickListener("m_closeButton", null);
@@ -239,15 +240,15 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 		}
 	}
 
-	private void InitUnitySceneLayerInfo(UnitySceneLayer _1)
+	private void InitUnitySceneLayerInfo(UnitySceneLayer p1)
 	{
-		GameObject gameObject = _1.UnitySceneRootObjs.get_Item(0);
+		GameObject gameObject = p1.UnitySceneRootObjs.get_Item(0);
 		LayerLayoutDesc component = gameObject.GetComponent<LayerLayoutDesc>();
-		_1.gameObject.AddComponent<LayerLayoutDesc>().Priority = component.Priority;
+		p1.gameObject.AddComponent<LayerLayoutDesc>().Priority = component.Priority;
 		m_unitySceneController = GameObjectUtility.AddControllerToGameObject<FengShenYanYiPlotUnitySceneController>(gameObject);
 	}
 
-	private void PlayPV(Action _1 = null)
+	private void PlayPV(Action p1 = null)
 	{
 		int video = FengShenYanYiPlotUtil.GetActivityConfigData().Video;
 		if (video <= 0)
@@ -257,32 +258,32 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(video);
 		CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, () =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void StartBattle(ConfigDataUnrealSeaLevelInfo _1)
+	private void StartBattle(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		if (!FengShenYanYiPlotUtil.IsActivityOpen(_1: true))
+		if (!FengShenYanYiPlotUtil.IsActivityOpen(p1: true))
 		{
 			return;
 		}
-		int num = _1.FirstEnergySuccess;
-		if (GameStaticVar.gamePlayer._0024ozD(_1.ID))
+		int p2 = p1.FirstEnergySuccess;
+		if (GameStaticVar.gamePlayer._0024qae(p1.ID))
 		{
-			num = _1.EnergySuccess;
+			p2 = p1.EnergySuccess;
 		}
-		if (!m_playerContext.GamePlayer._0024ZiD(num))
+		if (!m_playerContext.GamePlayer._0024BJD(p2))
 		{
 			TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 			BuyEnergyUITask.StartUITask();
 			return;
 		}
-		UnRealSeaBattleReqNetTask netTask = new UnRealSeaBattleReqNetTask(FengShenYanYiPlotUtil.GetActivityInfo()._0024pIe(), _1);
-		netTask.EventOnStop += delegate
+		UnRealSeaBattleReqNetTask netTask = new UnRealSeaBattleReqNetTask(FengShenYanYiPlotUtil.GetActivityInfo()._0024eke(), p1);
+		netTask.EventOnStop += (Task task) =>
 		{
 			if (!netTask.IsNetworkError && netTask.Result == 0)
 			{
@@ -292,9 +293,9 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 		netTask.Start();
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_currIntent is UIIntentReturnable { PrevTaskIntent: not null })
 			{
@@ -313,14 +314,14 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 		});
 	}
 
-	private void OnChapterButtonClick(int _1)
+	private void OnChapterButtonClick(int p1)
 	{
-		m_unitySceneController.SwitchChapter(_1);
+		m_unitySceneController.SwitchChapter(p1);
 	}
 
-	private void OnShopButtonClick(UIControllerBase _1)
+	private void OnShopButtonClick(UIControllerBase p1)
 	{
-		if (!FengShenYanYiPlotUtil.IsActivityOpen(_1: true))
+		if (!FengShenYanYiPlotUtil.IsActivityOpen(p1: true))
 		{
 			return;
 		}
@@ -330,7 +331,7 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 			Debug.LogError("活动信息为空！ 活动类型：OperationalActivityType_FengShenStory");
 			return;
 		}
-		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(activityInfo._0024pIe());
+		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(activityInfo._0024eke());
 		if (!storeId.HasValue)
 		{
 			Debug.LogError("活动商店id为空！ 活动类型：OperationalActivityType_FengShenStory");
@@ -351,9 +352,9 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 		m_mainUICtrl.ShowTips();
 	}
 
-	private void OnBattleStartButtonClick(ConfigDataUnrealSeaLevelInfo _1)
+	private void OnBattleStartButtonClick(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		StartBattle(_1);
+		StartBattle(p1);
 	}
 
 	private void OnTeamCampEnter()
@@ -366,7 +367,7 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_M_Shi");
 	}
 
-	private void OnCardBtnClick(UIControllerBase _1)
+	private void OnCardBtnClick(UIControllerBase p1)
 	{
 		OperateActivityUIUtil.JumpToSelectCard(OperationalActivityType.OperationalActivityType_FengShenStory, m_currIntent, Stop);
 	}

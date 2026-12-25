@@ -37,26 +37,26 @@ public class GDTribulationMainType3SceneController : UIControllerBase
 
 	private List<GDTribulationSceneItemData> m_itemDataList;
 
-	public void InitLayer(UnitySceneLayer _1)
+	public void InitLayer(UnitySceneLayer p1)
 	{
 		if (m_isInit)
 		{
 			return;
 		}
 		m_isInit = true;
-		GameObject gameObject = _1.UnitySceneRootObjs.Find((GameObject gameObject4) => string.Equals(gameObject4.name, "CampMapCinemachineCamera", StringComparison.OrdinalIgnoreCase));
-		m_levelCamera = new CampCamera(gameObject);
+		GameObject p2 = p1.UnitySceneRootObjs.Find((GameObject gameObject2) => string.Equals(gameObject2.name, "CampMapCinemachineCamera", StringComparison.OrdinalIgnoreCase));
+		m_levelCamera = new CampCamera(p2);
 		m_levelCamera.Init();
-		GameObject gameObject2 = _1.UnitySceneRootObjs.Find((GameObject gameObject4) => string.Equals(gameObject4.name, "BOSSCinemachineCamera02", StringComparison.OrdinalIgnoreCase));
-		m_bossCamera = new CampCamera(gameObject2);
+		GameObject p3 = p1.UnitySceneRootObjs.Find((GameObject gameObject2) => string.Equals(gameObject2.name, "BOSSCinemachineCamera02", StringComparison.OrdinalIgnoreCase));
+		m_bossCamera = new CampCamera(p3);
 		m_bossCamera.Init();
-		m_physicsRaycaster = (m_sceneMainCamera = _1.LayerCamera).GetComponent<PhysicsRaycaster>();
-		GameObject gameObject3 = _1.UnitySceneRootObjs.Find((GameObject gameObject4) => string.Equals(gameObject4.name, "LVFX_Root", StringComparison.OrdinalIgnoreCase));
-		if (null != gameObject3)
+		m_physicsRaycaster = (m_sceneMainCamera = p1.LayerCamera).GetComponent<PhysicsRaycaster>();
+		GameObject gameObject = p1.UnitySceneRootObjs.Find((GameObject gameObject2) => string.Equals(gameObject2.name, "LVFX_Root", StringComparison.OrdinalIgnoreCase));
+		if (null != gameObject)
 		{
-			for (int num = 0; num < gameObject3.transform.childCount; num++)
+			for (int num = 0; num < gameObject.transform.childCount; num++)
 			{
-				GDTribulationMainType3SceneItemController gDTribulationMainType3SceneItemController = GameObjectUtility.AddControllerToGameObject<GDTribulationMainType3SceneItemController>(gameObject3.transform.GetChild(num).gameObject);
+				GDTribulationMainType3SceneItemController gDTribulationMainType3SceneItemController = GameObjectUtility.AddControllerToGameObject<GDTribulationMainType3SceneItemController>(gameObject.transform.GetChild(num).gameObject);
 				gDTribulationMainType3SceneItemController.LayerCamera = m_sceneMainCamera;
 				gDTribulationMainType3SceneItemController.EventOnClick = OnClickableItemClick;
 				m_clickableItems.Add(gDTribulationMainType3SceneItemController);
@@ -64,27 +64,27 @@ public class GDTribulationMainType3SceneController : UIControllerBase
 		}
 	}
 
-	public void UpdateSceneItems(float _1, int _1, List<GDTribulationSceneItemData> _1, Action _1 = null)
+	public void UpdateSceneItems(float p1, int p2, List<GDTribulationSceneItemData> p3, Action p4 = null)
 	{
-		m_updateEnd = _1;
-		m_itemDataList = _1;
+		m_updateEnd = p4;
+		m_itemDataList = p3;
 		m_isFirstActiveItem = true;
-		m_activeItemDelayTime = _1;
-		SetLevelCameraPathPos(_1);
+		m_activeItemDelayTime = p1;
+		SetLevelCameraPathPos(p2);
 		ProcessNextItem(0);
 	}
 
-	public void ChangeToCamera(int _1)
+	public void ChangeToCamera(int p1)
 	{
 		GDTribulationMainType3SceneItemController itemCtrl = GetItemCtrl(GDTribulationMainType3SceneItemController.boss_tl);
-		switch (_1)
+		switch (p1)
 		{
 		case 1:
 			m_levelCamera.Root.SetActive(value: true);
 			m_bossCamera.Root.SetActive(value: false);
 			if (null != itemCtrl)
 			{
-				itemCtrl.SetTimeLineVisible(_1: false);
+				itemCtrl.SetTimeLineVisible(p1: false);
 			}
 			if (null != m_physicsRaycaster)
 			{
@@ -96,7 +96,7 @@ public class GDTribulationMainType3SceneController : UIControllerBase
 			m_bossCamera.Root.SetActive(value: true);
 			if (null != itemCtrl)
 			{
-				itemCtrl.SetTimeLineVisible(_1: true);
+				itemCtrl.SetTimeLineVisible(p1: true);
 			}
 			if (null != m_physicsRaycaster)
 			{
@@ -106,10 +106,10 @@ public class GDTribulationMainType3SceneController : UIControllerBase
 		}
 	}
 
-	private void ProcessNextItem(int _1)
+	private void ProcessNextItem(int p1)
 	{
-		Debug.LogWarning("ProcessNextItem:" + _1 + " total:" + m_itemDataList.Count);
-		if (_1 >= m_itemDataList.Count)
+		Debug.LogWarning("ProcessNextItem:" + p1 + " total:" + m_itemDataList.Count);
+		if (p1 >= m_itemDataList.Count)
 		{
 			if (m_updateEnd != null)
 			{
@@ -117,11 +117,11 @@ public class GDTribulationMainType3SceneController : UIControllerBase
 			}
 			return;
 		}
-		GDTribulationSceneItemData data = m_itemDataList.get_Item(_1);
+		GDTribulationSceneItemData data = m_itemDataList.get_Item(p1);
 		GDTribulationMainType3SceneItemController ctrl = GetItemCtrl(data.RootName);
 		if (ctrl == null)
 		{
-			ProcessNextItem(_1 + 1);
+			ProcessNextItem(p1 + 1);
 			return;
 		}
 		string completeState = GDTribulationMainType3SceneItemController.completeState;
@@ -153,12 +153,12 @@ public class GDTribulationMainType3SceneController : UIControllerBase
 				{
 					data.FreshServerToLocal();
 					ctrl.UpdateSceneItem(data);
-					ProcessNextItem(_1 + 1);
+					ProcessNextItem(p1 + 1);
 				});
 			};
 			if (isFirstActiveItem)
 			{
-				ctrl.UpdateSceneStableStateItem(_1: false, data.IsComplete);
+				ctrl.UpdateSceneStableStateItem(p1: false, data.IsComplete);
 				StartCoroutine(DelayAction(m_activeItemDelayTime, action));
 			}
 			else
@@ -169,26 +169,26 @@ public class GDTribulationMainType3SceneController : UIControllerBase
 		else
 		{
 			ctrl.UpdateSceneItem(data);
-			ProcessNextItem(_1 + 1);
+			ProcessNextItem(p1 + 1);
 		}
 	}
 
-	private void SetLevelCameraPathPos(int _1)
+	private void SetLevelCameraPathPos(int p1)
 	{
 		if (m_itemDataList != null && m_itemDataList.Count != 0)
 		{
 			int entryId = m_itemDataList.get_Item(0).EntryId;
-			int num = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(entryId).Levelds.IndexOf(_1);
-			float num2;
+			int num = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(entryId).Levelds.IndexOf(p1);
+			float p2;
 			if (num < 10)
 			{
-				num2 = 0f;
+				p2 = 0f;
 			}
 			else
 			{
-				num2 = ((num < 19) ? 0.5f : 0.8f);
+				p2 = ((num < 19) ? 0.5f : 0.8f);
 			}
-			m_levelCamera.SetCampCameraZoomNormalPosition(num2, true);
+			m_levelCamera.SetCampCameraZoomNormalPosition(p2, p2: true);
 		}
 	}
 
@@ -204,19 +204,19 @@ public class GDTribulationMainType3SceneController : UIControllerBase
 		}
 	}
 
-	private void OnClickableItemClick(GDTribulationMainType3SceneItemController _1)
+	private void OnClickableItemClick(GDTribulationMainType3SceneItemController p1)
 	{
 		if (EventOn3DSceneItemClick != null)
 		{
-			EventOn3DSceneItemClick(_1);
+			EventOn3DSceneItemClick(p1);
 		}
 	}
 
-	public GDTribulationMainType3SceneItemController GetItemCtrl(string _1)
+	public GDTribulationMainType3SceneItemController GetItemCtrl(string p1)
 	{
 		foreach (GDTribulationMainType3SceneItemController clickableItem in m_clickableItems)
 		{
-			if (string.Compare(clickableItem.ItemName, _1, ignoreCase: true) == 0)
+			if (string.Compare(clickableItem.ItemName, p1, ignoreCase: true) == 0)
 			{
 				return clickableItem;
 			}
@@ -224,9 +224,9 @@ public class GDTribulationMainType3SceneController : UIControllerBase
 		return null;
 	}
 
-	private IEnumerator DelayAction(float _1, Action _1)
+	private IEnumerator DelayAction(float p1, Action p2)
 	{
-		yield return new WaitForSeconds(_1);
-		_1?.Invoke();
+		yield return new WaitForSeconds(p1);
+		p2?.Invoke();
 	}
 }

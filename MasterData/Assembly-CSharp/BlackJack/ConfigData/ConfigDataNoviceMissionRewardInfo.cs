@@ -81,15 +81,15 @@ public sealed class ConfigDataNoviceMissionRewardInfo : IMessage<ConfigDataNovic
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataNoviceMissionRewardInfo(ConfigDataNoviceMissionRewardInfo _1)
+	public ConfigDataNoviceMissionRewardInfo(ConfigDataNoviceMissionRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NovicePoints_ = _1.NovicePoints_.Clone();
-		DropReward_ = _1.DropReward_.Clone();
-		ExtraPoints_ = _1.ExtraPoints_.Clone();
-		ExtraRewards_ = _1.ExtraRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NovicePoints_ = p1.NovicePoints_.Clone();
+		DropReward_ = p1.DropReward_.Clone();
+		ExtraPoints_ = p1.ExtraPoints_.Clone();
+		ExtraRewards_ = p1.ExtraRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -99,43 +99,43 @@ public sealed class ConfigDataNoviceMissionRewardInfo : IMessage<ConfigDataNovic
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataNoviceMissionRewardInfo);
+		return Equals(p1 as ConfigDataNoviceMissionRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataNoviceMissionRewardInfo _1)
+	public bool Equals(ConfigDataNoviceMissionRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!NovicePoints_.Equals(_1.NovicePoints_))
+		if (!NovicePoints_.Equals(p1.NovicePoints_))
 		{
 			return false;
 		}
-		if (!DropReward_.Equals(_1.DropReward_))
+		if (!DropReward_.Equals(p1.DropReward_))
 		{
 			return false;
 		}
-		if (!ExtraPoints_.Equals(_1.ExtraPoints_))
+		if (!ExtraPoints_.Equals(p1.ExtraPoints_))
 		{
 			return false;
 		}
-		if (!ExtraRewards_.Equals(_1.ExtraRewards_))
+		if (!ExtraRewards_.Equals(p1.ExtraRewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,20 +164,20 @@ public sealed class ConfigDataNoviceMissionRewardInfo : IMessage<ConfigDataNovic
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		NovicePoints_.WriteTo(_1, _repeated_NovicePoints_codec);
-		DropReward_.WriteTo(_1, _repeated_DropReward_codec);
-		ExtraPoints_.WriteTo(_1, _repeated_ExtraPoints_codec);
-		ExtraRewards_.WriteTo(_1, _repeated_ExtraRewards_codec);
+		NovicePoints_.WriteTo(p1, _repeated_NovicePoints_codec);
+		DropReward_.WriteTo(p1, _repeated_DropReward_codec);
+		ExtraPoints_.WriteTo(p1, _repeated_ExtraPoints_codec);
+		ExtraRewards_.WriteTo(p1, _repeated_ExtraRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -201,20 +201,20 @@ public sealed class ConfigDataNoviceMissionRewardInfo : IMessage<ConfigDataNovic
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataNoviceMissionRewardInfo _1)
+	public void MergeFrom(ConfigDataNoviceMissionRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (NovicePoints_ == CommonFields.DefaultInts)
 		{
 			NovicePoints_ = CommonFields.TempInts;
-			NovicePoints_.Add(_1.NovicePoints_);
+			NovicePoints_.Add(p1.NovicePoints_);
 			if (NovicePoints_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -226,12 +226,12 @@ public sealed class ConfigDataNoviceMissionRewardInfo : IMessage<ConfigDataNovic
 		}
 		else
 		{
-			NovicePoints_.Add(_1.NovicePoints_);
+			NovicePoints_.Add(p1.NovicePoints_);
 		}
 		if (DropReward_ == CommonFields.DefaultInts)
 		{
 			DropReward_ = CommonFields.TempInts;
-			DropReward_.Add(_1.DropReward_);
+			DropReward_.Add(p1.DropReward_);
 			if (DropReward_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -243,12 +243,12 @@ public sealed class ConfigDataNoviceMissionRewardInfo : IMessage<ConfigDataNovic
 		}
 		else
 		{
-			DropReward_.Add(_1.DropReward_);
+			DropReward_.Add(p1.DropReward_);
 		}
 		if (ExtraPoints_ == CommonFields.DefaultInts)
 		{
 			ExtraPoints_ = CommonFields.TempInts;
-			ExtraPoints_.Add(_1.ExtraPoints_);
+			ExtraPoints_.Add(p1.ExtraPoints_);
 			if (ExtraPoints_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -260,12 +260,12 @@ public sealed class ConfigDataNoviceMissionRewardInfo : IMessage<ConfigDataNovic
 		}
 		else
 		{
-			ExtraPoints_.Add(_1.ExtraPoints_);
+			ExtraPoints_.Add(p1.ExtraPoints_);
 		}
 		if (ExtraRewards_ == CommonFields.DefaultInts)
 		{
 			ExtraRewards_ = CommonFields.TempInts;
-			ExtraRewards_.Add(_1.ExtraRewards_);
+			ExtraRewards_.Add(p1.ExtraRewards_);
 			if (ExtraRewards_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -277,31 +277,31 @@ public sealed class ConfigDataNoviceMissionRewardInfo : IMessage<ConfigDataNovic
 		}
 		else
 		{
-			ExtraRewards_.Add(_1.ExtraRewards_);
+			ExtraRewards_.Add(p1.ExtraRewards_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (NovicePoints_ == CommonFields.DefaultInts)
 				{
 					NovicePoints_ = CommonFields.TempInts;
-					NovicePoints_.AddEntriesFrom(_1, _repeated_NovicePoints_codec);
+					NovicePoints_.AddEntriesFrom(p1, _repeated_NovicePoints_codec);
 					if (NovicePoints_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -313,7 +313,7 @@ public sealed class ConfigDataNoviceMissionRewardInfo : IMessage<ConfigDataNovic
 				}
 				else
 				{
-					NovicePoints_.AddEntriesFrom(_1, _repeated_NovicePoints_codec);
+					NovicePoints_.AddEntriesFrom(p1, _repeated_NovicePoints_codec);
 				}
 				break;
 			case 32u:
@@ -321,7 +321,7 @@ public sealed class ConfigDataNoviceMissionRewardInfo : IMessage<ConfigDataNovic
 				if (DropReward_ == CommonFields.DefaultInts)
 				{
 					DropReward_ = CommonFields.TempInts;
-					DropReward_.AddEntriesFrom(_1, _repeated_DropReward_codec);
+					DropReward_.AddEntriesFrom(p1, _repeated_DropReward_codec);
 					if (DropReward_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -333,7 +333,7 @@ public sealed class ConfigDataNoviceMissionRewardInfo : IMessage<ConfigDataNovic
 				}
 				else
 				{
-					DropReward_.AddEntriesFrom(_1, _repeated_DropReward_codec);
+					DropReward_.AddEntriesFrom(p1, _repeated_DropReward_codec);
 				}
 				break;
 			case 40u:
@@ -341,7 +341,7 @@ public sealed class ConfigDataNoviceMissionRewardInfo : IMessage<ConfigDataNovic
 				if (ExtraPoints_ == CommonFields.DefaultInts)
 				{
 					ExtraPoints_ = CommonFields.TempInts;
-					ExtraPoints_.AddEntriesFrom(_1, _repeated_ExtraPoints_codec);
+					ExtraPoints_.AddEntriesFrom(p1, _repeated_ExtraPoints_codec);
 					if (ExtraPoints_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -353,7 +353,7 @@ public sealed class ConfigDataNoviceMissionRewardInfo : IMessage<ConfigDataNovic
 				}
 				else
 				{
-					ExtraPoints_.AddEntriesFrom(_1, _repeated_ExtraPoints_codec);
+					ExtraPoints_.AddEntriesFrom(p1, _repeated_ExtraPoints_codec);
 				}
 				break;
 			case 48u:
@@ -361,7 +361,7 @@ public sealed class ConfigDataNoviceMissionRewardInfo : IMessage<ConfigDataNovic
 				if (ExtraRewards_ == CommonFields.DefaultInts)
 				{
 					ExtraRewards_ = CommonFields.TempInts;
-					ExtraRewards_.AddEntriesFrom(_1, _repeated_ExtraRewards_codec);
+					ExtraRewards_.AddEntriesFrom(p1, _repeated_ExtraRewards_codec);
 					if (ExtraRewards_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -373,7 +373,7 @@ public sealed class ConfigDataNoviceMissionRewardInfo : IMessage<ConfigDataNovic
 				}
 				else
 				{
-					ExtraRewards_.AddEntriesFrom(_1, _repeated_ExtraRewards_codec);
+					ExtraRewards_.AddEntriesFrom(p1, _repeated_ExtraRewards_codec);
 				}
 				break;
 			}

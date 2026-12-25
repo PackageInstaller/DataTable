@@ -98,16 +98,16 @@ public sealed class JiuruCompanionDataSectionNtf : IMessage<JiuruCompanionDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public JiuruCompanionDataSectionNtf(JiuruCompanionDataSectionNtf _1)
+	public JiuruCompanionDataSectionNtf(JiuruCompanionDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		LastDifficultyLevel_ = _1.LastDifficultyLevel_;
-		FinishedGrades_ = _1.FinishedGrades_.Clone();
-		UsedEnterInfos_ = _1.UsedEnterInfos_.Clone();
-		RewardedDifficulties_ = _1.RewardedDifficulties_.Clone();
-		PassedEnterInfos_ = _1.PassedEnterInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		LastDifficultyLevel_ = p1.LastDifficultyLevel_;
+		FinishedGrades_ = p1.FinishedGrades_.Clone();
+		UsedEnterInfos_ = p1.UsedEnterInfos_.Clone();
+		RewardedDifficulties_ = p1.RewardedDifficulties_.Clone();
+		PassedEnterInfos_ = p1.PassedEnterInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -117,47 +117,47 @@ public sealed class JiuruCompanionDataSectionNtf : IMessage<JiuruCompanionDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as JiuruCompanionDataSectionNtf);
+		return Equals(p1 as JiuruCompanionDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(JiuruCompanionDataSectionNtf _1)
+	public bool Equals(JiuruCompanionDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (LastDifficultyLevel != _1.LastDifficultyLevel)
+		if (LastDifficultyLevel != p1.LastDifficultyLevel)
 		{
 			return false;
 		}
-		if (!FinishedGrades_.Equals(_1.FinishedGrades_))
+		if (!FinishedGrades_.Equals(p1.FinishedGrades_))
 		{
 			return false;
 		}
-		if (!UsedEnterInfos_.Equals(_1.UsedEnterInfos_))
+		if (!UsedEnterInfos_.Equals(p1.UsedEnterInfos_))
 		{
 			return false;
 		}
-		if (!RewardedDifficulties_.Equals(_1.RewardedDifficulties_))
+		if (!RewardedDifficulties_.Equals(p1.RewardedDifficulties_))
 		{
 			return false;
 		}
-		if (!PassedEnterInfos_.Equals(_1.PassedEnterInfos_))
+		if (!PassedEnterInfos_.Equals(p1.PassedEnterInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -190,25 +190,25 @@ public sealed class JiuruCompanionDataSectionNtf : IMessage<JiuruCompanionDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (LastDifficultyLevel != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LastDifficultyLevel);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LastDifficultyLevel);
 		}
-		FinishedGrades_.WriteTo(_1, _repeated_FinishedGrades_codec);
-		UsedEnterInfos_.WriteTo(_1, _repeated_UsedEnterInfos_codec);
-		RewardedDifficulties_.WriteTo(_1, _repeated_RewardedDifficulties_codec);
-		PassedEnterInfos_.WriteTo(_1, _repeated_PassedEnterInfos_codec);
+		FinishedGrades_.WriteTo(p1, _repeated_FinishedGrades_codec);
+		UsedEnterInfos_.WriteTo(p1, _repeated_UsedEnterInfos_codec);
+		RewardedDifficulties_.WriteTo(p1, _repeated_RewardedDifficulties_codec);
+		PassedEnterInfos_.WriteTo(p1, _repeated_PassedEnterInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -236,56 +236,56 @@ public sealed class JiuruCompanionDataSectionNtf : IMessage<JiuruCompanionDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(JiuruCompanionDataSectionNtf _1)
+	public void MergeFrom(JiuruCompanionDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.LastDifficultyLevel != 0)
+			if (p1.LastDifficultyLevel != 0)
 			{
-				LastDifficultyLevel = _1.LastDifficultyLevel;
+				LastDifficultyLevel = p1.LastDifficultyLevel;
 			}
-			FinishedGrades_.Add(_1.FinishedGrades_);
-			UsedEnterInfos_.Add(_1.UsedEnterInfos_);
-			RewardedDifficulties_.Add(_1.RewardedDifficulties_);
-			PassedEnterInfos_.Add(_1.PassedEnterInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			FinishedGrades_.Add(p1.FinishedGrades_);
+			UsedEnterInfos_.Add(p1.UsedEnterInfos_);
+			RewardedDifficulties_.Add(p1.RewardedDifficulties_);
+			PassedEnterInfos_.Add(p1.PassedEnterInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
-				LastDifficultyLevel = _1.ReadInt32();
+				LastDifficultyLevel = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				FinishedGrades_.AddEntriesFrom(_1, _repeated_FinishedGrades_codec);
+				FinishedGrades_.AddEntriesFrom(p1, _repeated_FinishedGrades_codec);
 				break;
 			case 34u:
-				UsedEnterInfos_.AddEntriesFrom(_1, _repeated_UsedEnterInfos_codec);
+				UsedEnterInfos_.AddEntriesFrom(p1, _repeated_UsedEnterInfos_codec);
 				break;
 			case 40u:
 			case 42u:
-				RewardedDifficulties_.AddEntriesFrom(_1, _repeated_RewardedDifficulties_codec);
+				RewardedDifficulties_.AddEntriesFrom(p1, _repeated_RewardedDifficulties_codec);
 				break;
 			case 50u:
-				PassedEnterInfos_.AddEntriesFrom(_1, _repeated_PassedEnterInfos_codec);
+				PassedEnterInfos_.AddEntriesFrom(p1, _repeated_PassedEnterInfos_codec);
 				break;
 			}
 		}

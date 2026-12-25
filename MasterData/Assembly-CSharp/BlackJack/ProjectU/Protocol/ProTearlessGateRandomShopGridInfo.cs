@@ -54,12 +54,12 @@ public sealed class ProTearlessGateRandomShopGridInfo : IMessage<ProTearlessGate
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateRandomShopGridInfo(ProTearlessGateRandomShopGridInfo _1)
+	public ProTearlessGateRandomShopGridInfo(ProTearlessGateRandomShopGridInfo p1)
 		: this()
 	{
-		RandomRuleId_ = _1.RandomRuleId_;
-		StoreItems_ = _1.StoreItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RandomRuleId_ = p1.RandomRuleId_;
+		StoreItems_ = p1.StoreItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProTearlessGateRandomShopGridInfo : IMessage<ProTearlessGate
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateRandomShopGridInfo);
+		return Equals(p1 as ProTearlessGateRandomShopGridInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateRandomShopGridInfo _1)
+	public bool Equals(ProTearlessGateRandomShopGridInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (RandomRuleId != _1.RandomRuleId)
+		if (RandomRuleId != p1.RandomRuleId)
 		{
 			return false;
 		}
-		if (!StoreItems_.Equals(_1.StoreItems_))
+		if (!StoreItems_.Equals(p1.StoreItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProTearlessGateRandomShopGridInfo : IMessage<ProTearlessGate
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RandomRuleId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(RandomRuleId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(RandomRuleId);
 		}
-		StoreItems_.WriteTo(_1, _repeated_StoreItems_codec);
+		StoreItems_.WriteTo(p1, _repeated_StoreItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProTearlessGateRandomShopGridInfo : IMessage<ProTearlessGate
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateRandomShopGridInfo _1)
+	public void MergeFrom(ProTearlessGateRandomShopGridInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.RandomRuleId != 0)
+			if (p1.RandomRuleId != 0)
 			{
-				RandomRuleId = _1.RandomRuleId;
+				RandomRuleId = p1.RandomRuleId;
 			}
-			StoreItems_.Add(_1.StoreItems_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			StoreItems_.Add(p1.StoreItems_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				RandomRuleId = _1.ReadInt32();
+				RandomRuleId = p1.ReadInt32();
 				break;
 			case 18u:
-				StoreItems_.AddEntriesFrom(_1, _repeated_StoreItems_codec);
+				StoreItems_.AddEntriesFrom(p1, _repeated_StoreItems_codec);
 				break;
 			}
 		}

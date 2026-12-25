@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class FengShenTrainingInstructionInfo
 {
 	[CompilerGenerated]
-	private int _0024RfA;
+	private int _0024JFA;
 
 	[CompilerGenerated]
-	private int _0024sfA;
+	private int _0024kFA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024RfA;
+			return _0024JFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RfA = value;
+			_0024JFA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class FengShenTrainingInstructionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sfA;
+			return _0024kFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sfA = value;
+			_0024kFA = value;
 		}
 	}
 }

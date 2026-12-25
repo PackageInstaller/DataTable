@@ -8,9 +8,9 @@ public class SBSectDefenseImportNetTask : NetWorkTaskBase
 
 	public SBSectDefenceInfo4Export DefenseInfo { get; private set; }
 
-	public SBSectDefenseImportNetTask(string _1)
+	public SBSectDefenseImportNetTask(string p1)
 	{
-		m_stringKey = _1;
+		m_stringKey = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -30,15 +30,15 @@ public class SBSectDefenseImportNetTask : NetWorkTaskBase
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnSBSectCityDefenceExportAck(int _1, string _1, SBSectDefenceInfo4Export _1)
+	private void OnSBSectCityDefenceExportAck(int p1, string p2, SBSectDefenceInfo4Export p3)
 	{
-		Result = _1;
-		if (_1 != m_stringKey)
+		Result = p1;
+		if (p2 != m_stringKey)
 		{
-			Debug.LogError("stringKey != m_stringKey:" + _1 + " | " + m_stringKey);
+			Debug.LogError("stringKey != m_stringKey:" + p2 + " | " + m_stringKey);
 			Result = 13620;
 		}
-		DefenseInfo = _1;
+		DefenseInfo = p3;
 		OnTransactionComplete();
 	}
 }

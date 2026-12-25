@@ -11,21 +11,21 @@ public sealed class Octree<T>
 
 		public T value;
 
-		public static bool operator ==(Data _1, Data _1)
+		public static bool operator ==(Data p1, Data p2)
 		{
-			return _1.GetHashCode() == _1.GetHashCode();
+			return p1.GetHashCode() == p2.GetHashCode();
 		}
 
-		public static bool operator !=(Data _1, Data _1)
+		public static bool operator !=(Data p1, Data p2)
 		{
-			return !(_1 == _1);
+			return !(p1 == p2);
 		}
 
-		public override bool Equals(object _1)
+		public override bool Equals(object p1)
 		{
-			if (_1 is Data)
+			if (p1 is Data)
 			{
-				return this == (Data)_1;
+				return this == (Data)p1;
 			}
 			return false;
 		}
@@ -58,20 +58,20 @@ public sealed class Octree<T>
 		nodeDataColor = new Color(1f, 0.2f, 1f, 0.4f)
 	};
 
-	public static Octree<T> Create(Bounds _1)
+	public static Octree<T> Create(Bounds p1)
 	{
-		return new Octree<T>(_1.center, Vector3.one * MaxComponent(_1.size));
+		return new Octree<T>(p1.center, Vector3.one * MaxComponent(p1.size));
 	}
 
-	private static float MaxComponent(Vector3 _1)
+	private static float MaxComponent(Vector3 p1)
 	{
-		return Mathf.Max(_1.x, Mathf.Max(_1.y, _1.z));
+		return Mathf.Max(p1.x, Mathf.Max(p1.y, p1.z));
 	}
 
-	private static Octree<T>[] Create8(Bounds _1)
+	private static Octree<T>[] Create8(Bounds p1)
 	{
-		Vector3 extents = _1.extents;
-		Vector3 vector = _1.min + extents * 0.5f;
+		Vector3 extents = p1.extents;
+		Vector3 vector = p1.min + extents * 0.5f;
 		return new Octree<T>[8]
 		{
 			new Octree<T>(vector, extents),
@@ -85,21 +85,21 @@ public sealed class Octree<T>
 		};
 	}
 
-	private Octree(Vector3 _1, Vector3 _1)
+	private Octree(Vector3 p1, Vector3 p2)
 	{
-		_bounds = new Bounds(_1, _1);
+		_bounds = new Bounds(p1, p2);
 	}
 
-	public bool Add(Data _1, int _1 = 6, int _1 = 50)
+	public bool Add(Data p1, int p2 = 6, int p3 = 50)
 	{
-		return Add(_1, _1, _1, 0);
+		return Add(p1, p2, p3, 0);
 	}
 
-	private bool Add(Data _1, int _1, int _1, int _1)
+	private bool Add(Data p1, int p2, int p3, int p4)
 	{
-		if (_bounds.Contains(_1.bounds.center))
+		if (_bounds.Contains(p1.bounds.center))
 		{
-			if (_1 < _1)
+			if (p4 < p2)
 			{
 				if (_children == null)
 				{
@@ -107,7 +107,7 @@ public sealed class Octree<T>
 				}
 				for (int i = 0; i < 8; i++)
 				{
-					if (_children[i].Add(_1, _1, _1, _1 + 1))
+					if (_children[i].Add(p1, p2, p3, p4 + 1))
 					{
 						return true;
 					}
@@ -115,17 +115,17 @@ public sealed class Octree<T>
 			}
 			if (_data == null)
 			{
-				_data = new List<Data>(_1);
+				_data = new List<Data>(p3);
 			}
-			_data.Add(_1);
+			_data.Add(p1);
 			return true;
 		}
 		return false;
 	}
 
-	public void Remove(Data _1)
+	public void Remove(Data p1)
 	{
-		if (!_bounds.Contains(_1.bounds.center))
+		if (!_bounds.Contains(p1.bounds.center))
 		{
 			return;
 		}
@@ -134,7 +134,7 @@ public sealed class Octree<T>
 			int i = 0;
 			for (int count = _data.Count; i < count; i++)
 			{
-				if (_data.get_Item(i) == _1)
+				if (_data.get_Item(i) == p1)
 				{
 					_data.set_Item(i, _data.get_Item(count - 1));
 					_data.RemoveAt(count - 1);
@@ -146,14 +146,14 @@ public sealed class Octree<T>
 		{
 			for (int j = 0; j < 8; j++)
 			{
-				_children[j].Remove(_1);
+				_children[j].Remove(p1);
 			}
 		}
 	}
 
-	public void QueryIntersecting(Bounds _1, List<Data> _1)
+	public void QueryIntersecting(Bounds p1, List<Data> p2)
 	{
-		if (!_bounds.Intersects(_1))
+		if (!_bounds.Intersects(p1))
 		{
 			return;
 		}
@@ -162,9 +162,9 @@ public sealed class Octree<T>
 			foreach (Data datum in _data)
 			{
 				Bounds bounds = datum.bounds;
-				if (bounds.Intersects(_1))
+				if (bounds.Intersects(p1))
 				{
-					_1.Add(datum);
+					p2.Add(datum);
 				}
 			}
 		}
@@ -172,14 +172,14 @@ public sealed class Octree<T>
 		{
 			for (int i = 0; i < 8; i++)
 			{
-				_children[i].QueryIntersecting(_1, _1);
+				_children[i].QueryIntersecting(p1, p2);
 			}
 		}
 	}
 
-	public void RemoveIntersecting(Bounds _1, List<Data> _1)
+	public void RemoveIntersecting(Bounds p1, List<Data> p2)
 	{
-		if (!_bounds.Intersects(_1))
+		if (!_bounds.Intersects(p1))
 		{
 			return;
 		}
@@ -189,9 +189,9 @@ public sealed class Octree<T>
 			for (int num = count - 1; num >= 0; num--)
 			{
 				Data item = _data.get_Item(num);
-				if (item.bounds.Intersects(_1))
+				if (item.bounds.Intersects(p1))
 				{
-					_1.Add(item);
+					p2.Add(item);
 					_data.set_Item(num, _data.get_Item(count - 1));
 					_data.RemoveAt(count - 1);
 				}
@@ -201,19 +201,19 @@ public sealed class Octree<T>
 		{
 			for (int i = 0; i < 8; i++)
 			{
-				_children[i].RemoveIntersecting(_1, _1);
+				_children[i].RemoveIntersecting(p1, p2);
 			}
 		}
 	}
 
-	public void DrawGizmos(int _1 = -1)
+	public void DrawGizmos(int p1 = -1)
 	{
-		DrawGizmos(_1, 0);
+		DrawGizmos(p1, 0);
 	}
 
-	private void DrawGizmos(int _1, int _1)
+	private void DrawGizmos(int p1, int p2)
 	{
-		if (_1 < 0 || _1 == _1)
+		if (p1 < 0 || p1 == p2)
 		{
 			if (_data != null && _data.Count > 0)
 			{
@@ -239,7 +239,7 @@ public sealed class Octree<T>
 		{
 			for (int j = 0; j < 8; j++)
 			{
-				_children[j].DrawGizmos(_1, _1 + 1);
+				_children[j].DrawGizmos(p1, p2 + 1);
 			}
 		}
 	}

@@ -61,12 +61,12 @@ public sealed class ItemCountLimitFixInfo : IMessage<ItemCountLimitFixInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ItemCountLimitFixInfo(ItemCountLimitFixInfo _1)
+	public ItemCountLimitFixInfo(ItemCountLimitFixInfo p1)
 		: this()
 	{
-		ItemId_ = _1.ItemId_;
-		FixCount_ = _1.FixCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ItemId_ = p1.ItemId_;
+		FixCount_ = p1.FixCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ItemCountLimitFixInfo : IMessage<ItemCountLimitFixInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ItemCountLimitFixInfo);
+		return Equals(p1 as ItemCountLimitFixInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ItemCountLimitFixInfo _1)
+	public bool Equals(ItemCountLimitFixInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ItemId != _1.ItemId)
+		if (ItemId != p1.ItemId)
 		{
 			return false;
 		}
-		if (FixCount != _1.FixCount)
+		if (FixCount != p1.FixCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ItemCountLimitFixInfo : IMessage<ItemCountLimitFixInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ItemId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ItemId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ItemId);
 		}
 		if (FixCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(FixCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(FixCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ItemCountLimitFixInfo : IMessage<ItemCountLimitFixInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ItemCountLimitFixInfo _1)
+	public void MergeFrom(ItemCountLimitFixInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ItemId != 0)
+			if (p1.ItemId != 0)
 			{
-				ItemId = _1.ItemId;
+				ItemId = p1.ItemId;
 			}
-			if (_1.FixCount != 0)
+			if (p1.FixCount != 0)
 			{
-				FixCount = _1.FixCount;
+				FixCount = p1.FixCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ItemId = _1.ReadInt32();
+				ItemId = p1.ReadInt32();
 				break;
 			case 16u:
-				FixCount = _1.ReadInt32();
+				FixCount = p1.ReadInt32();
 				break;
 			}
 		}

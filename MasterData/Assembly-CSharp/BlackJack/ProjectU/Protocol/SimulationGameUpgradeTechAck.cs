@@ -95,14 +95,14 @@ public sealed class SimulationGameUpgradeTechAck : IMessage<SimulationGameUpgrad
 	}
 
 	[DebuggerNonUserCode]
-	public SimulationGameUpgradeTechAck(SimulationGameUpgradeTechAck _1)
+	public SimulationGameUpgradeTechAck(SimulationGameUpgradeTechAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		EntryId_ = _1.EntryId_;
-		TechId_ = _1.TechId_;
-		NewLevel_ = _1.NewLevel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		EntryId_ = p1.EntryId_;
+		TechId_ = p1.TechId_;
+		NewLevel_ = p1.NewLevel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class SimulationGameUpgradeTechAck : IMessage<SimulationGameUpgrad
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SimulationGameUpgradeTechAck);
+		return Equals(p1 as SimulationGameUpgradeTechAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SimulationGameUpgradeTechAck _1)
+	public bool Equals(SimulationGameUpgradeTechAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (TechId != _1.TechId)
+		if (TechId != p1.TechId)
 		{
 			return false;
 		}
-		if (NewLevel != _1.NewLevel)
+		if (NewLevel != p1.NewLevel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class SimulationGameUpgradeTechAck : IMessage<SimulationGameUpgrad
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EntryId);
 		}
 		if (TechId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TechId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TechId);
 		}
 		if (NewLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(NewLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(NewLevel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class SimulationGameUpgradeTechAck : IMessage<SimulationGameUpgrad
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SimulationGameUpgradeTechAck _1)
+	public void MergeFrom(SimulationGameUpgradeTechAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.TechId != 0)
+			if (p1.TechId != 0)
 			{
-				TechId = _1.TechId;
+				TechId = p1.TechId;
 			}
-			if (_1.NewLevel != 0)
+			if (p1.NewLevel != 0)
 			{
-				NewLevel = _1.NewLevel;
+				NewLevel = p1.NewLevel;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 24u:
-				TechId = _1.ReadInt32();
+				TechId = p1.ReadInt32();
 				break;
 			case 32u:
-				NewLevel = _1.ReadInt32();
+				NewLevel = p1.ReadInt32();
 				break;
 			}
 		}

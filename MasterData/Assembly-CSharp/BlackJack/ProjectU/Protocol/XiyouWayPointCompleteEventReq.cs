@@ -54,12 +54,12 @@ public sealed class XiyouWayPointCompleteEventReq : IMessage<XiyouWayPointComple
 	}
 
 	[DebuggerNonUserCode]
-	public XiyouWayPointCompleteEventReq(XiyouWayPointCompleteEventReq _1)
+	public XiyouWayPointCompleteEventReq(XiyouWayPointCompleteEventReq p1)
 		: this()
 	{
-		ChooseIndex_ = _1.ChooseIndex_;
-		Params_ = _1.Params_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ChooseIndex_ = p1.ChooseIndex_;
+		Params_ = p1.Params_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class XiyouWayPointCompleteEventReq : IMessage<XiyouWayPointComple
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as XiyouWayPointCompleteEventReq);
+		return Equals(p1 as XiyouWayPointCompleteEventReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(XiyouWayPointCompleteEventReq _1)
+	public bool Equals(XiyouWayPointCompleteEventReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ChooseIndex != _1.ChooseIndex)
+		if (ChooseIndex != p1.ChooseIndex)
 		{
 			return false;
 		}
-		if (!Params_.Equals(_1.Params_))
+		if (!Params_.Equals(p1.Params_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class XiyouWayPointCompleteEventReq : IMessage<XiyouWayPointComple
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ChooseIndex != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ChooseIndex);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ChooseIndex);
 		}
-		Params_.WriteTo(_1, _repeated_Params_codec);
+		Params_.WriteTo(p1, _repeated_Params_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,36 +150,36 @@ public sealed class XiyouWayPointCompleteEventReq : IMessage<XiyouWayPointComple
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(XiyouWayPointCompleteEventReq _1)
+	public void MergeFrom(XiyouWayPointCompleteEventReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ChooseIndex != 0)
+			if (p1.ChooseIndex != 0)
 			{
-				ChooseIndex = _1.ChooseIndex;
+				ChooseIndex = p1.ChooseIndex;
 			}
-			Params_.Add(_1.Params_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Params_.Add(p1.Params_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ChooseIndex = _1.ReadInt32();
+				ChooseIndex = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+				Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 				break;
 			}
 		}

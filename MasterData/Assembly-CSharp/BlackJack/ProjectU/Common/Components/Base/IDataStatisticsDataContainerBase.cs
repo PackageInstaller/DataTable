@@ -2,43 +2,43 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IDataStatisticsDataContainerBase
 {
-	void _0024GWe(StatisticalDataType _1, int _1);
+	void _0024VXe(StatisticalDataType p1, int p2);
 
-	void _0024hWe(StatisticalDataType _1, int _1, int _1);
+	void _0024wXe(StatisticalDataType p1, int p2, int p3);
 
-	void _0024HWe(StatisticalDataType _1, long _1);
+	void _0024WXe(StatisticalDataType p1, long p2);
 
-	void _0024iWe(StatisticalDataType _1, int _1, long _1);
+	void _0024xXe(StatisticalDataType p1, int p2, long p3);
 
-	long _0024IWe(StatisticalDataType _1);
+	long _0024XXe(StatisticalDataType p1);
 
-	long _0024jWe(StatisticalDataType _1);
+	long _0024yXe(StatisticalDataType p1);
 
-	long _0024JWe(StatisticalDataType _1, int _1);
+	long _0024YXe(StatisticalDataType p1, int p2);
 
-	long _0024kWe(StatisticalDataType _1, int _1);
+	long _0024zXe(StatisticalDataType p1, int p2);
 
-	void _0024KWe();
+	void _0024ZXe();
 
-	void _0024lWe(StatisticalDataType _1);
+	void _0024aye(StatisticalDataType p1);
 
-	void _0024LWe(StatisticalDataType _1, int _1);
+	void _0024Aye(StatisticalDataType p1, int p2);
 
-	void _0024mWe(StatisticalDataType _1);
+	void _0024bye(StatisticalDataType p1);
 
-	void _0024MWe(StatisticalDataType _1);
+	void _0024Bye(StatisticalDataType p1);
 
-	void _0024nWe(int _1, CharStatisticalDataType _1, int _1);
+	void _0024cye(int p1, CharStatisticalDataType p2, int p3);
 
-	void _0024NWe(int _1, CharStatisticalDataType _1, int _1, int _1);
+	void _0024Cye(int p1, CharStatisticalDataType p2, int p3, int p4);
 
-	long _0024oWe(int _1, CharStatisticalDataType _1);
+	long _0024dye(int p1, CharStatisticalDataType p2);
 
-	long _0024OWe(int _1, CharStatisticalDataType _1, int _1);
+	long _0024Dye(int p1, CharStatisticalDataType p2, int p3);
 
-	void _0024pWe(int _1, CharStatisticalDataType _1, long _1);
+	void _0024eye(int p1, CharStatisticalDataType p2, long p3);
 
-	void _0024PWe(int _1, CharStatisticalDataType _1, int _1, long _1);
+	void _0024Eye(int p1, CharStatisticalDataType p2, int p3, long p4);
 
-	void _0024qWe(int _1);
+	void _0024fye(int p1);
 }

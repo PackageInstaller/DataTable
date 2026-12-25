@@ -323,65 +323,65 @@ public class FrequentChangeText : MonoBehaviour
 		return m_horGroup;
 	}
 
-	private void OnChanged(double _1)
+	private void OnChanged(double p1)
 	{
 		if (DateTimeFormat != TimeFormat.None)
 		{
-			OnChangedTime((long)_1);
+			OnChangedTime((long)p1);
 			return;
 		}
-		int _2 = 0;
+		int p2 = 0;
 		switch (Premark)
 		{
 		case PreMark.LessThan:
-			SetCharAt(21, _2++);
+			SetCharAt(21, p2++);
 			break;
 		case PreMark.MoreThan:
-			SetCharAt(22, _2++);
+			SetCharAt(22, p2++);
 			break;
 		case PreMark.Plus:
-			SetCharAt(23, _2++);
+			SetCharAt(23, p2++);
 			break;
 		}
-		CalculateChars(_1, ref _2);
+		CalculateChars(p1, ref p2);
 		if (!string.IsNullOrEmpty(UnitName))
 		{
-			SetUnitName(UnitName, _2++);
+			SetUnitName(UnitName, p2++);
 		}
 		m_isDivNumber = false;
-		RecycleUnused(_2);
+		RecycleUnused(p2);
 	}
 
-	private void OnSetDivNumber(int _1, int _1)
+	private void OnSetDivNumber(int p1, int p2)
 	{
 		m_decPlace = 0;
-		int _2 = 0;
-		CalculateChars(_1, ref _2);
-		SetCharAt(18, _2++);
-		CalculateChars(_1, ref _2);
+		int p3 = 0;
+		CalculateChars(p1, ref p3);
+		SetCharAt(18, p3++);
+		CalculateChars(p2, ref p3);
 		m_isDivNumber = true;
-		m_upNumber = _1;
-		m_downNumber = _1;
-		RecycleUnused(_2);
+		m_upNumber = p1;
+		m_downNumber = p2;
+		RecycleUnused(p3);
 	}
 
-	private void OnChangedTime(long _1)
+	private void OnChangedTime(long p1)
 	{
 		if ((DateTimeFormat & TimeFormat.TimeSpan) == TimeFormat.TimeSpan)
 		{
-			TimeSpan timeSpan = TimeSpan.FromSeconds(_1);
-			OnChangedTime(timeSpan);
+			TimeSpan p2 = TimeSpan.FromSeconds(p1);
+			OnChangedTime(p2);
 		}
 		else
 		{
-			DateTime dateTime = (m_zeroDate + TimeSpan.FromSeconds(_1)).ToLocalTime();
-			OnChangedTime(dateTime);
+			DateTime p3 = (m_zeroDate + TimeSpan.FromSeconds(p1)).ToLocalTime();
+			OnChangedTime(p3);
 		}
 	}
 
-	private void OnChangedTime(DateTime _1)
+	private void OnChangedTime(DateTime p1)
 	{
-		int num = 0;
+		int p2 = 0;
 		bool flag = (DateTimeFormat & (TimeFormat)4) == (TimeFormat)4;
 		bool flag2 = (DateTimeFormat & TimeFormat.Date) == TimeFormat.Date;
 		bool flag3 = (DateTimeFormat & TimeFormat.Time) == TimeFormat.Time;
@@ -389,113 +389,113 @@ public class FrequentChangeText : MonoBehaviour
 		{
 			if (!flag)
 			{
-				int year = _1.Year;
-				int num2 = (int)Math.Floor((float)year * 0.001f);
-				SetCharAt(num2, num++);
-				year -= num2 * 1000;
-				num2 = (int)Math.Floor((float)year * 0.01f);
-				SetCharAt(num2, num++);
-				year -= num2 * 100;
-				num2 = (int)Math.Floor((float)year * 0.1f);
-				SetCharAt(num2, num++);
-				year -= num2 * 10;
-				SetCharAt(year, num++);
-				SetCharAt(11, num++);
-				int month = _1.Month;
-				SetCharAt((int)Math.Floor((float)month * 0.1f), num++);
-				SetCharAt(month % 10, num++);
-				SetCharAt(11, num++);
-				int day = _1.Day;
-				SetCharAt((int)Math.Floor((float)day * 0.1f), num++);
-				SetCharAt(day % 10, num++);
+				int year = p1.Year;
+				int num = (int)Math.Floor((float)year * 0.001f);
+				SetCharAt(num, p2++);
+				year -= num * 1000;
+				num = (int)Math.Floor((float)year * 0.01f);
+				SetCharAt(num, p2++);
+				year -= num * 100;
+				num = (int)Math.Floor((float)year * 0.1f);
+				SetCharAt(num, p2++);
+				year -= num * 10;
+				SetCharAt(year, p2++);
+				SetCharAt(11, p2++);
+				int month = p1.Month;
+				SetCharAt((int)Math.Floor((float)month * 0.1f), p2++);
+				SetCharAt(month % 10, p2++);
+				SetCharAt(11, p2++);
+				int day = p1.Day;
+				SetCharAt((int)Math.Floor((float)day * 0.1f), p2++);
+				SetCharAt(day % 10, p2++);
 			}
 			else
 			{
-				int day2 = _1.Day;
+				int day2 = p1.Day;
 				if (day2 >= 10)
 				{
-					SetCharAt((int)Math.Floor((float)day2 * 0.1f), num++);
+					SetCharAt((int)Math.Floor((float)day2 * 0.1f), p2++);
 				}
-				SetCharAt(day2 % 10, num++);
-				SetCharAt(18, num++);
-				int month2 = _1.Month;
+				SetCharAt(day2 % 10, p2++);
+				SetCharAt(18, p2++);
+				int month2 = p1.Month;
 				if (month2 >= 10)
 				{
-					SetCharAt((int)Math.Floor((float)month2 * 0.1f), num++);
+					SetCharAt((int)Math.Floor((float)month2 * 0.1f), p2++);
 				}
-				SetCharAt(month2 % 10, num++);
+				SetCharAt(month2 % 10, p2++);
 			}
 		}
 		if (flag3)
 		{
 			if (flag2)
 			{
-				SetCharAt(19, num++);
+				SetCharAt(19, p2++);
 			}
-			int hour = _1.Hour;
-			SetCharAt((int)Math.Floor((float)hour * 0.1f), num++);
-			SetCharAt(hour % 10, num++);
-			SetCharAt(17, num++);
-			int minute = _1.Minute;
-			SetCharAt((int)Math.Floor((float)minute * 0.1f), num++);
-			SetCharAt(minute % 10, num++);
-			SetCharAt(17, num++);
-			int second = _1.Second;
-			SetCharAt((int)Math.Floor((float)second * 0.1f), num++);
-			SetCharAt(second % 10, num++);
+			int hour = p1.Hour;
+			SetCharAt((int)Math.Floor((float)hour * 0.1f), p2++);
+			SetCharAt(hour % 10, p2++);
+			SetCharAt(17, p2++);
+			int minute = p1.Minute;
+			SetCharAt((int)Math.Floor((float)minute * 0.1f), p2++);
+			SetCharAt(minute % 10, p2++);
+			SetCharAt(17, p2++);
+			int second = p1.Second;
+			SetCharAt((int)Math.Floor((float)second * 0.1f), p2++);
+			SetCharAt(second % 10, p2++);
 		}
 		m_isDivNumber = false;
-		RecycleUnused(num);
+		RecycleUnused(p2);
 	}
 
-	private void OnChangedTime(TimeSpan _1)
+	private void OnChangedTime(TimeSpan p1)
 	{
-		int num = 0;
+		int p2 = 0;
 		if (DateTimeFormat != TimeFormat.MinuteSecond)
 		{
-			int days = _1.Days;
+			int days = p1.Days;
 			if (days > 0)
 			{
 				if (days >= 10)
 				{
-					SetCharAt((int)Math.Floor((float)days * 0.1f), num++);
+					SetCharAt((int)Math.Floor((float)days * 0.1f), p2++);
 				}
-				SetCharAt(days % 10, num++);
-				SetCharAt(20, num++);
-				SetCharAt(19, num++);
+				SetCharAt(days % 10, p2++);
+				SetCharAt(20, p2++);
+				SetCharAt(19, p2++);
 			}
-			int hours = _1.Hours;
-			SetCharAt((int)Math.Floor((float)hours * 0.1f), num++);
-			SetCharAt(hours % 10, num++);
-			SetCharAt(17, num++);
+			int hours = p1.Hours;
+			SetCharAt((int)Math.Floor((float)hours * 0.1f), p2++);
+			SetCharAt(hours % 10, p2++);
+			SetCharAt(17, p2++);
 		}
-		int minutes = _1.Minutes;
-		SetCharAt((int)Math.Floor((float)minutes * 0.1f), num++);
-		SetCharAt(minutes % 10, num++);
-		SetCharAt(17, num++);
-		int seconds = _1.Seconds;
-		SetCharAt((int)Math.Floor((float)seconds * 0.1f), num++);
-		SetCharAt(seconds % 10, num++);
+		int minutes = p1.Minutes;
+		SetCharAt((int)Math.Floor((float)minutes * 0.1f), p2++);
+		SetCharAt(minutes % 10, p2++);
+		SetCharAt(17, p2++);
+		int seconds = p1.Seconds;
+		SetCharAt((int)Math.Floor((float)seconds * 0.1f), p2++);
+		SetCharAt(seconds % 10, p2++);
 		m_isDivNumber = false;
-		RecycleUnused(num);
+		RecycleUnused(p2);
 	}
 
-	private bool OperatIntegetValueAndDisplay(long _1, int _1, ref int _1)
+	private bool OperatIntegetValueAndDisplay(long p1, int p2, ref int p3)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			int num = (int)(_1 % 10);
-			if (OperatIntegetValueAndDisplay((long)((double)_1 * 0.1), _1 + 1, ref _1))
+			int p4 = (int)(p1 % 10);
+			if (OperatIntegetValueAndDisplay((long)((double)p1 * 0.1), p2 + 1, ref p3))
 			{
-				SetCharAt(num, _1++);
-				if (FormatType == NumberFormatType.WithExt && _1 > 0 && _1 % 3 == 0 && _1 <= 12)
+				SetCharAt(p4, p3++);
+				if (FormatType == NumberFormatType.WithExt && p2 > 0 && p2 % 3 == 0 && p2 <= 12)
 				{
-					m_extPlaceCount = _1;
+					m_extPlaceCount = p2;
 					return false;
 				}
-				if (FormatType == NumberFormatType.Seperated && _1 > 0 && _1 % 3 == 0)
+				if (FormatType == NumberFormatType.Seperated && p2 > 0 && p2 % 3 == 0)
 				{
-					SetCharAt(12, _1++);
+					SetCharAt(12, p3++);
 				}
 				return true;
 			}
@@ -504,18 +504,18 @@ public class FrequentChangeText : MonoBehaviour
 		return true;
 	}
 
-	private void CalculateChars(double _1, ref int _1)
+	private void CalculateChars(double p1, ref int p2)
 	{
-		bool flag = _1 < 0.0;
-		double num = (flag ? (0.0 - _1) : _1);
+		bool flag = p1 < 0.0;
+		double num = (flag ? (0.0 - p1) : p1);
 		if (num < m_lowestDeviation)
 		{
-			SetCharAt(0, _1++);
+			SetCharAt(0, p2++);
 			return;
 		}
 		if (flag)
 		{
-			SetCharAt(11, _1++);
+			SetCharAt(11, p2++);
 		}
 		long num2 = ((DecPlace == 0) ? ((long)Math.Round(num)) : ((long)Math.Floor(num)));
 		double num3 = 0.0;
@@ -527,7 +527,7 @@ public class FrequentChangeText : MonoBehaviour
 		{
 			m_extPlaceCount = 0;
 		}
-		OperatIntegetValueAndDisplay(num2, 0, ref _1);
+		OperatIntegetValueAndDisplay(num2, 0, ref p2);
 		if (FormatType == NumberFormatType.WithExt && m_extPlaceCount > 0)
 		{
 			long num4 = (long)Mathf.Pow(10f, m_extPlaceCount);
@@ -541,9 +541,9 @@ public class FrequentChangeText : MonoBehaviour
 			{
 				if (num2 == 0L)
 				{
-					SetCharAt(0, _1++);
+					SetCharAt(0, p2++);
 				}
-				SetCharAt(10, _1++);
+				SetCharAt(10, p2++);
 			}
 			num3 *= 10.0;
 			num5 *= 10.0;
@@ -551,22 +551,22 @@ public class FrequentChangeText : MonoBehaviour
 			int num7 = (int)Math.Ceiling(num3);
 			if ((double)num7 - num3 < num5)
 			{
-				SetCharAt(num7, _1++);
+				SetCharAt(num7, p2++);
 				break;
 			}
 			num7 = (int)Math.Floor(num3);
-			SetCharAt(num7, _1++);
+			SetCharAt(num7, p2++);
 			num3 -= (double)num7;
 		}
 		if (FormatType == NumberFormatType.WithExt && m_extPlaceCount > 0)
 		{
-			SetCharAt(12 + m_extPlaceCount / 3, _1++);
+			SetCharAt(12 + m_extPlaceCount / 3, p2++);
 		}
 	}
 
-	private void RecycleUnused(int _1)
+	private void RecycleUnused(int p1)
 	{
-		while (m_charList.Count > _1)
+		while (m_charList.Count > p1)
 		{
 			Text text = m_charList.get_Item(m_charList.Count - 1);
 			if (Application.isPlaying)
@@ -581,18 +581,18 @@ public class FrequentChangeText : MonoBehaviour
 		}
 	}
 
-	private void CalculateChars(float _1, ref int _1)
+	private void CalculateChars(float p1, ref int p2)
 	{
-		bool flag = _1 < 0f;
-		float num = (flag ? (0f - _1) : _1);
+		bool flag = p1 < 0f;
+		float num = (flag ? (0f - p1) : p1);
 		if ((double)num < m_lowestDeviation)
 		{
-			SetCharAt(0, _1++);
+			SetCharAt(0, p2++);
 			return;
 		}
 		if (flag)
 		{
-			SetCharAt(11, _1++);
+			SetCharAt(11, p2++);
 		}
 		int num2 = ((DecPlace == 0) ? ((int)Math.Round(num)) : ((int)Math.Floor(num)));
 		float num3 = 0f;
@@ -600,7 +600,7 @@ public class FrequentChangeText : MonoBehaviour
 		{
 			num3 = num - (float)num2;
 		}
-		OperatIntegerValueAndDisplay(num2, 0, ref _1);
+		OperatIntegerValueAndDisplay(num2, 0, ref p2);
 		float num4 = (float)m_lowestDeviation;
 		int num5 = DecPlace;
 		while (num5 > 0 && num3 >= num4)
@@ -609,9 +609,9 @@ public class FrequentChangeText : MonoBehaviour
 			{
 				if (num2 == 0)
 				{
-					SetCharAt(0, _1++);
+					SetCharAt(0, p2++);
 				}
-				SetCharAt(10, _1++);
+				SetCharAt(10, p2++);
 			}
 			num3 *= 10f;
 			num4 *= 10f;
@@ -619,31 +619,31 @@ public class FrequentChangeText : MonoBehaviour
 			int num6 = (int)Math.Ceiling(num3);
 			if ((float)num6 - num3 < num4)
 			{
-				SetCharAt(num6, _1++);
+				SetCharAt(num6, p2++);
 				break;
 			}
 			num6 = (int)Math.Floor(num3);
-			SetCharAt(num6, _1++);
+			SetCharAt(num6, p2++);
 			num3 -= (float)num6;
 		}
 	}
 
-	private bool OperatIntegerValueAndDisplay(int _1, int _1, ref int _1)
+	private bool OperatIntegerValueAndDisplay(int p1, int p2, ref int p3)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			int num = _1 % 10;
-			if (OperatIntegerValueAndDisplay((int)((double)_1 * 0.1), _1 + 1, ref _1))
+			int p4 = p1 % 10;
+			if (OperatIntegerValueAndDisplay((int)((double)p1 * 0.1), p2 + 1, ref p3))
 			{
-				SetCharAt(num, _1++);
-				if (FormatType == NumberFormatType.WithExt && _1 > 0 && _1 % 3 == 0 && _1 <= 12)
+				SetCharAt(p4, p3++);
+				if (FormatType == NumberFormatType.WithExt && p2 > 0 && p2 % 3 == 0 && p2 <= 12)
 				{
-					SetCharAt(12 + _1 / 3, _1++);
+					SetCharAt(12 + p2 / 3, p3++);
 					return false;
 				}
-				if (FormatType == NumberFormatType.Seperated && _1 > 0 && _1 % 3 == 0)
+				if (FormatType == NumberFormatType.Seperated && p2 > 0 && p2 % 3 == 0)
 				{
-					SetCharAt(12, _1++);
+					SetCharAt(12, p3++);
 				}
 				return true;
 			}
@@ -652,9 +652,9 @@ public class FrequentChangeText : MonoBehaviour
 		return true;
 	}
 
-	private void SetCharAt(int _1, int _1)
+	private void SetCharAt(int p1, int p2)
 	{
-		while (m_charList.Count < _1 + 1)
+		while (m_charList.Count < p2 + 1)
 		{
 			Text text = ((!Application.isPlaying) ? new GameObject("char").AddComponent<Text>() : CharTextPoolManager.Request());
 			text.raycastTarget = false;
@@ -665,12 +665,12 @@ public class FrequentChangeText : MonoBehaviour
 			SetFont(text);
 			m_charList.Add(text);
 		}
-		m_charList.get_Item(_1).text = m_number[_1];
+		m_charList.get_Item(p2).text = m_number[p1];
 	}
 
-	private void SetUnitName(string _1, int _1)
+	private void SetUnitName(string p1, int p2)
 	{
-		while (m_charList.Count < _1 + 1)
+		while (m_charList.Count < p2 + 1)
 		{
 			Text text = ((!Application.isPlaying) ? new GameObject("char").AddComponent<Text>() : CharTextPoolManager.Request());
 			text.raycastTarget = false;
@@ -681,34 +681,34 @@ public class FrequentChangeText : MonoBehaviour
 			SetFont(text);
 			m_charList.Add(text);
 		}
-		m_charList.get_Item(_1).text = _1;
+		m_charList.get_Item(p2).text = p1;
 	}
 
-	private void SetFont(Text _1)
+	private void SetFont(Text p1)
 	{
-		if (_1.font != Font)
+		if (p1.font != Font)
 		{
-			_1.font = Font;
+			p1.font = Font;
 		}
-		if (_1.fontStyle != FontStyle)
+		if (p1.fontStyle != FontStyle)
 		{
-			_1.fontStyle = FontStyle;
+			p1.fontStyle = FontStyle;
 		}
-		if (_1.fontSize != FontSize)
+		if (p1.fontSize != FontSize)
 		{
-			_1.fontSize = FontSize;
+			p1.fontSize = FontSize;
 		}
-		if (_1.color != Color)
+		if (p1.color != Color)
 		{
-			_1.color = Color;
+			p1.color = Color;
 		}
-		if (_1.horizontalOverflow != HorizontalWrapMode.Overflow)
+		if (p1.horizontalOverflow != HorizontalWrapMode.Overflow)
 		{
-			_1.horizontalOverflow = HorizontalWrapMode.Overflow;
+			p1.horizontalOverflow = HorizontalWrapMode.Overflow;
 		}
-		if (_1.verticalOverflow != VerticalWrapMode.Overflow)
+		if (p1.verticalOverflow != VerticalWrapMode.Overflow)
 		{
-			_1.verticalOverflow = VerticalWrapMode.Overflow;
+			p1.verticalOverflow = VerticalWrapMode.Overflow;
 		}
 	}
 
@@ -759,43 +759,43 @@ public class FrequentChangeText : MonoBehaviour
 		}
 	}
 
-	public void SetNumber(long _1, string _1 = null, PreMark _1 = PreMark.None)
+	public void SetNumber(long p1, string p2 = null, PreMark p3 = PreMark.None)
 	{
 		m_use64Bit = true;
-		m_unitName = _1;
-		m_numberValue = _1;
+		m_unitName = p2;
+		m_numberValue = p1;
 		if (FormatType != NumberFormatType.WithExt)
 		{
 			m_decPlace = 0;
 		}
-		m_premark = _1;
+		m_premark = p3;
 		OnChanged(m_numberValue);
 	}
 
-	public void SetNumber(double _1, string _1 = null, int _1 = 2, PreMark _1 = PreMark.None)
+	public void SetNumber(double p1, string p2 = null, int p3 = 2, PreMark p4 = PreMark.None)
 	{
 		m_use64Bit = true;
-		m_unitName = _1;
-		m_numberValue = _1;
-		m_decPlace = _1;
-		m_premark = _1;
+		m_unitName = p2;
+		m_numberValue = p1;
+		m_decPlace = p3;
+		m_premark = p4;
 		OnChanged(m_numberValue);
 	}
 
-	public void SetDateTime(DateTime _1, TimeFormat _1 = TimeFormat.DateAndTime)
+	public void SetDateTime(DateTime p1, TimeFormat p2 = TimeFormat.DateAndTime)
 	{
-		m_dateTimeFormat = _1;
-		OnChangedTime(_1);
+		m_dateTimeFormat = p2;
+		OnChangedTime(p1);
 	}
 
-	public void SetDateTime(TimeSpan _1, TimeFormat _1 = TimeFormat.TimeSpan)
+	public void SetDateTime(TimeSpan p1, TimeFormat p2 = TimeFormat.TimeSpan)
 	{
-		m_dateTimeFormat = _1;
-		OnChangedTime(_1);
+		m_dateTimeFormat = p2;
+		OnChangedTime(p1);
 	}
 
-	public void SetDivNum(int _1, int _1)
+	public void SetDivNum(int p1, int p2)
 	{
-		OnSetDivNumber(_1, _1);
+		OnSetDivNumber(p1, p2);
 	}
 }

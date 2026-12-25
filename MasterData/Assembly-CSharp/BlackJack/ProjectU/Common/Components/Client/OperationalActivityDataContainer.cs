@@ -6,9 +6,9 @@ public class OperationalActivityDataContainer : OperationalActivityDataContainer
 {
 	protected OperationalActivityDataSection m_ds;
 
-	public virtual void _0024SED(OperationalActivityDataSection _1)
+	public virtual void _0024UFD(OperationalActivityDataSection p1)
 	{
-		base._0024nDE(_1);
-		m_ds = _1;
+		base._0024DfE(p1);
+		m_ds = p1;
 	}
 }

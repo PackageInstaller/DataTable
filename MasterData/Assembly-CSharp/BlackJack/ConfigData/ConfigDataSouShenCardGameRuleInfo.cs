@@ -386,31 +386,31 @@ public sealed class ConfigDataSouShenCardGameRuleInfo : IMessage<ConfigDataSouSh
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenCardGameRuleInfo(ConfigDataSouShenCardGameRuleInfo _1)
+	public ConfigDataSouShenCardGameRuleInfo(ConfigDataSouShenCardGameRuleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CardCount_ = _1.CardCount_;
-		PrepareTimeout_ = _1.PrepareTimeout_;
-		TurnTimeout_ = _1.TurnTimeout_;
-		RemindTimeout_ = _1.RemindTimeout_;
-		InitCost_ = _1.InitCost_;
-		MaxCost_ = _1.MaxCost_;
-		TurnAddCost_ = _1.TurnAddCost_;
-		FirstHardCardCount_ = _1.FirstHardCardCount_;
-		SecondHardCardCount_ = _1.SecondHardCardCount_;
-		SecondHardExtraCard_ = _1.SecondHardExtraCard_;
-		DrawCardCount_ = _1.DrawCardCount_;
-		DrawCardDamage_ = _1.DrawCardDamage_;
-		HandCardMaxCount_ = _1.HandCardMaxCount_;
-		CharacterCardLevel_ = _1.CharacterCardLevel_;
-		FatigueBufId_ = _1.FatigueBufId_;
-		AtkMonsterRefinerActorId_ = _1.AtkMonsterRefinerActorId_;
-		DefMonsterRefinerActorId_ = _1.DefMonsterRefinerActorId_;
-		FirstTurnActionCost_ = _1.FirstTurnActionCost_;
-		CharacterCountLimit_ = _1.CharacterCountLimit_;
-		EachTurnUseCardLimit_ = _1.EachTurnUseCardLimit_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CardCount_ = p1.CardCount_;
+		PrepareTimeout_ = p1.PrepareTimeout_;
+		TurnTimeout_ = p1.TurnTimeout_;
+		RemindTimeout_ = p1.RemindTimeout_;
+		InitCost_ = p1.InitCost_;
+		MaxCost_ = p1.MaxCost_;
+		TurnAddCost_ = p1.TurnAddCost_;
+		FirstHardCardCount_ = p1.FirstHardCardCount_;
+		SecondHardCardCount_ = p1.SecondHardCardCount_;
+		SecondHardExtraCard_ = p1.SecondHardExtraCard_;
+		DrawCardCount_ = p1.DrawCardCount_;
+		DrawCardDamage_ = p1.DrawCardDamage_;
+		HandCardMaxCount_ = p1.HandCardMaxCount_;
+		CharacterCardLevel_ = p1.CharacterCardLevel_;
+		FatigueBufId_ = p1.FatigueBufId_;
+		AtkMonsterRefinerActorId_ = p1.AtkMonsterRefinerActorId_;
+		DefMonsterRefinerActorId_ = p1.DefMonsterRefinerActorId_;
+		FirstTurnActionCost_ = p1.FirstTurnActionCost_;
+		CharacterCountLimit_ = p1.CharacterCountLimit_;
+		EachTurnUseCardLimit_ = p1.EachTurnUseCardLimit_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -420,107 +420,107 @@ public sealed class ConfigDataSouShenCardGameRuleInfo : IMessage<ConfigDataSouSh
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenCardGameRuleInfo);
+		return Equals(p1 as ConfigDataSouShenCardGameRuleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenCardGameRuleInfo _1)
+	public bool Equals(ConfigDataSouShenCardGameRuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CardCount != _1.CardCount)
+		if (CardCount != p1.CardCount)
 		{
 			return false;
 		}
-		if (PrepareTimeout != _1.PrepareTimeout)
+		if (PrepareTimeout != p1.PrepareTimeout)
 		{
 			return false;
 		}
-		if (TurnTimeout != _1.TurnTimeout)
+		if (TurnTimeout != p1.TurnTimeout)
 		{
 			return false;
 		}
-		if (RemindTimeout != _1.RemindTimeout)
+		if (RemindTimeout != p1.RemindTimeout)
 		{
 			return false;
 		}
-		if (InitCost != _1.InitCost)
+		if (InitCost != p1.InitCost)
 		{
 			return false;
 		}
-		if (MaxCost != _1.MaxCost)
+		if (MaxCost != p1.MaxCost)
 		{
 			return false;
 		}
-		if (TurnAddCost != _1.TurnAddCost)
+		if (TurnAddCost != p1.TurnAddCost)
 		{
 			return false;
 		}
-		if (FirstHardCardCount != _1.FirstHardCardCount)
+		if (FirstHardCardCount != p1.FirstHardCardCount)
 		{
 			return false;
 		}
-		if (SecondHardCardCount != _1.SecondHardCardCount)
+		if (SecondHardCardCount != p1.SecondHardCardCount)
 		{
 			return false;
 		}
-		if (SecondHardExtraCard != _1.SecondHardExtraCard)
+		if (SecondHardExtraCard != p1.SecondHardExtraCard)
 		{
 			return false;
 		}
-		if (DrawCardCount != _1.DrawCardCount)
+		if (DrawCardCount != p1.DrawCardCount)
 		{
 			return false;
 		}
-		if (DrawCardDamage != _1.DrawCardDamage)
+		if (DrawCardDamage != p1.DrawCardDamage)
 		{
 			return false;
 		}
-		if (HandCardMaxCount != _1.HandCardMaxCount)
+		if (HandCardMaxCount != p1.HandCardMaxCount)
 		{
 			return false;
 		}
-		if (CharacterCardLevel != _1.CharacterCardLevel)
+		if (CharacterCardLevel != p1.CharacterCardLevel)
 		{
 			return false;
 		}
-		if (FatigueBufId != _1.FatigueBufId)
+		if (FatigueBufId != p1.FatigueBufId)
 		{
 			return false;
 		}
-		if (AtkMonsterRefinerActorId != _1.AtkMonsterRefinerActorId)
+		if (AtkMonsterRefinerActorId != p1.AtkMonsterRefinerActorId)
 		{
 			return false;
 		}
-		if (DefMonsterRefinerActorId != _1.DefMonsterRefinerActorId)
+		if (DefMonsterRefinerActorId != p1.DefMonsterRefinerActorId)
 		{
 			return false;
 		}
-		if (FirstTurnActionCost != _1.FirstTurnActionCost)
+		if (FirstTurnActionCost != p1.FirstTurnActionCost)
 		{
 			return false;
 		}
-		if (CharacterCountLimit != _1.CharacterCountLimit)
+		if (CharacterCountLimit != p1.CharacterCountLimit)
 		{
 			return false;
 		}
-		if (EachTurnUseCardLimit != _1.EachTurnUseCardLimit)
+		if (EachTurnUseCardLimit != p1.EachTurnUseCardLimit)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -625,116 +625,116 @@ public sealed class ConfigDataSouShenCardGameRuleInfo : IMessage<ConfigDataSouSh
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CardCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CardCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CardCount);
 		}
 		if (PrepareTimeout != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PrepareTimeout);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PrepareTimeout);
 		}
 		if (TurnTimeout != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(TurnTimeout);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(TurnTimeout);
 		}
 		if (RemindTimeout != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(RemindTimeout);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(RemindTimeout);
 		}
 		if (InitCost != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(InitCost);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(InitCost);
 		}
 		if (MaxCost != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(MaxCost);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(MaxCost);
 		}
 		if (TurnAddCost != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(TurnAddCost);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(TurnAddCost);
 		}
 		if (FirstHardCardCount != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(FirstHardCardCount);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(FirstHardCardCount);
 		}
 		if (SecondHardCardCount != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(SecondHardCardCount);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(SecondHardCardCount);
 		}
 		if (SecondHardExtraCard != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(SecondHardExtraCard);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(SecondHardExtraCard);
 		}
 		if (DrawCardCount != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(DrawCardCount);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(DrawCardCount);
 		}
 		if (DrawCardDamage != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(DrawCardDamage);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(DrawCardDamage);
 		}
 		if (HandCardMaxCount != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(HandCardMaxCount);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(HandCardMaxCount);
 		}
 		if (CharacterCardLevel != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(CharacterCardLevel);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(CharacterCardLevel);
 		}
 		if (FatigueBufId != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(FatigueBufId);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(FatigueBufId);
 		}
 		if (AtkMonsterRefinerActorId != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(AtkMonsterRefinerActorId);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(AtkMonsterRefinerActorId);
 		}
 		if (DefMonsterRefinerActorId != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(DefMonsterRefinerActorId);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(DefMonsterRefinerActorId);
 		}
 		if (FirstTurnActionCost != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(FirstTurnActionCost);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(FirstTurnActionCost);
 		}
 		if (CharacterCountLimit != 0)
 		{
-			_1.WriteRawTag(168, 1);
-			_1.WriteInt32(CharacterCountLimit);
+			p1.WriteRawTag(168, 1);
+			p1.WriteInt32(CharacterCountLimit);
 		}
 		if (EachTurnUseCardLimit != 0)
 		{
-			_1.WriteRawTag(176, 1);
-			_1.WriteInt32(EachTurnUseCardLimit);
+			p1.WriteRawTag(176, 1);
+			p1.WriteInt32(EachTurnUseCardLimit);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -834,171 +834,171 @@ public sealed class ConfigDataSouShenCardGameRuleInfo : IMessage<ConfigDataSouSh
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenCardGameRuleInfo _1)
+	public void MergeFrom(ConfigDataSouShenCardGameRuleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.CardCount != 0)
+			if (p1.CardCount != 0)
 			{
-				CardCount = _1.CardCount;
+				CardCount = p1.CardCount;
 			}
-			if (_1.PrepareTimeout != 0)
+			if (p1.PrepareTimeout != 0)
 			{
-				PrepareTimeout = _1.PrepareTimeout;
+				PrepareTimeout = p1.PrepareTimeout;
 			}
-			if (_1.TurnTimeout != 0)
+			if (p1.TurnTimeout != 0)
 			{
-				TurnTimeout = _1.TurnTimeout;
+				TurnTimeout = p1.TurnTimeout;
 			}
-			if (_1.RemindTimeout != 0)
+			if (p1.RemindTimeout != 0)
 			{
-				RemindTimeout = _1.RemindTimeout;
+				RemindTimeout = p1.RemindTimeout;
 			}
-			if (_1.InitCost != 0)
+			if (p1.InitCost != 0)
 			{
-				InitCost = _1.InitCost;
+				InitCost = p1.InitCost;
 			}
-			if (_1.MaxCost != 0)
+			if (p1.MaxCost != 0)
 			{
-				MaxCost = _1.MaxCost;
+				MaxCost = p1.MaxCost;
 			}
-			if (_1.TurnAddCost != 0)
+			if (p1.TurnAddCost != 0)
 			{
-				TurnAddCost = _1.TurnAddCost;
+				TurnAddCost = p1.TurnAddCost;
 			}
-			if (_1.FirstHardCardCount != 0)
+			if (p1.FirstHardCardCount != 0)
 			{
-				FirstHardCardCount = _1.FirstHardCardCount;
+				FirstHardCardCount = p1.FirstHardCardCount;
 			}
-			if (_1.SecondHardCardCount != 0)
+			if (p1.SecondHardCardCount != 0)
 			{
-				SecondHardCardCount = _1.SecondHardCardCount;
+				SecondHardCardCount = p1.SecondHardCardCount;
 			}
-			if (_1.SecondHardExtraCard != 0)
+			if (p1.SecondHardExtraCard != 0)
 			{
-				SecondHardExtraCard = _1.SecondHardExtraCard;
+				SecondHardExtraCard = p1.SecondHardExtraCard;
 			}
-			if (_1.DrawCardCount != 0)
+			if (p1.DrawCardCount != 0)
 			{
-				DrawCardCount = _1.DrawCardCount;
+				DrawCardCount = p1.DrawCardCount;
 			}
-			if (_1.DrawCardDamage != 0)
+			if (p1.DrawCardDamage != 0)
 			{
-				DrawCardDamage = _1.DrawCardDamage;
+				DrawCardDamage = p1.DrawCardDamage;
 			}
-			if (_1.HandCardMaxCount != 0)
+			if (p1.HandCardMaxCount != 0)
 			{
-				HandCardMaxCount = _1.HandCardMaxCount;
+				HandCardMaxCount = p1.HandCardMaxCount;
 			}
-			if (_1.CharacterCardLevel != 0)
+			if (p1.CharacterCardLevel != 0)
 			{
-				CharacterCardLevel = _1.CharacterCardLevel;
+				CharacterCardLevel = p1.CharacterCardLevel;
 			}
-			if (_1.FatigueBufId != 0)
+			if (p1.FatigueBufId != 0)
 			{
-				FatigueBufId = _1.FatigueBufId;
+				FatigueBufId = p1.FatigueBufId;
 			}
-			if (_1.AtkMonsterRefinerActorId != 0)
+			if (p1.AtkMonsterRefinerActorId != 0)
 			{
-				AtkMonsterRefinerActorId = _1.AtkMonsterRefinerActorId;
+				AtkMonsterRefinerActorId = p1.AtkMonsterRefinerActorId;
 			}
-			if (_1.DefMonsterRefinerActorId != 0)
+			if (p1.DefMonsterRefinerActorId != 0)
 			{
-				DefMonsterRefinerActorId = _1.DefMonsterRefinerActorId;
+				DefMonsterRefinerActorId = p1.DefMonsterRefinerActorId;
 			}
-			if (_1.FirstTurnActionCost != 0)
+			if (p1.FirstTurnActionCost != 0)
 			{
-				FirstTurnActionCost = _1.FirstTurnActionCost;
+				FirstTurnActionCost = p1.FirstTurnActionCost;
 			}
-			if (_1.CharacterCountLimit != 0)
+			if (p1.CharacterCountLimit != 0)
 			{
-				CharacterCountLimit = _1.CharacterCountLimit;
+				CharacterCountLimit = p1.CharacterCountLimit;
 			}
-			if (_1.EachTurnUseCardLimit != 0)
+			if (p1.EachTurnUseCardLimit != 0)
 			{
-				EachTurnUseCardLimit = _1.EachTurnUseCardLimit;
+				EachTurnUseCardLimit = p1.EachTurnUseCardLimit;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CardCount = _1.ReadInt32();
+				CardCount = p1.ReadInt32();
 				break;
 			case 32u:
-				PrepareTimeout = _1.ReadInt32();
+				PrepareTimeout = p1.ReadInt32();
 				break;
 			case 40u:
-				TurnTimeout = _1.ReadInt32();
+				TurnTimeout = p1.ReadInt32();
 				break;
 			case 48u:
-				RemindTimeout = _1.ReadInt32();
+				RemindTimeout = p1.ReadInt32();
 				break;
 			case 56u:
-				InitCost = _1.ReadInt32();
+				InitCost = p1.ReadInt32();
 				break;
 			case 64u:
-				MaxCost = _1.ReadInt32();
+				MaxCost = p1.ReadInt32();
 				break;
 			case 72u:
-				TurnAddCost = _1.ReadInt32();
+				TurnAddCost = p1.ReadInt32();
 				break;
 			case 80u:
-				FirstHardCardCount = _1.ReadInt32();
+				FirstHardCardCount = p1.ReadInt32();
 				break;
 			case 88u:
-				SecondHardCardCount = _1.ReadInt32();
+				SecondHardCardCount = p1.ReadInt32();
 				break;
 			case 96u:
-				SecondHardExtraCard = _1.ReadInt32();
+				SecondHardExtraCard = p1.ReadInt32();
 				break;
 			case 104u:
-				DrawCardCount = _1.ReadInt32();
+				DrawCardCount = p1.ReadInt32();
 				break;
 			case 112u:
-				DrawCardDamage = _1.ReadInt32();
+				DrawCardDamage = p1.ReadInt32();
 				break;
 			case 120u:
-				HandCardMaxCount = _1.ReadInt32();
+				HandCardMaxCount = p1.ReadInt32();
 				break;
 			case 128u:
-				CharacterCardLevel = _1.ReadInt32();
+				CharacterCardLevel = p1.ReadInt32();
 				break;
 			case 136u:
-				FatigueBufId = _1.ReadInt32();
+				FatigueBufId = p1.ReadInt32();
 				break;
 			case 144u:
-				AtkMonsterRefinerActorId = _1.ReadInt32();
+				AtkMonsterRefinerActorId = p1.ReadInt32();
 				break;
 			case 152u:
-				DefMonsterRefinerActorId = _1.ReadInt32();
+				DefMonsterRefinerActorId = p1.ReadInt32();
 				break;
 			case 160u:
-				FirstTurnActionCost = _1.ReadInt32();
+				FirstTurnActionCost = p1.ReadInt32();
 				break;
 			case 168u:
-				CharacterCountLimit = _1.ReadInt32();
+				CharacterCountLimit = p1.ReadInt32();
 				break;
 			case 176u:
-				EachTurnUseCardLimit = _1.ReadInt32();
+				EachTurnUseCardLimit = p1.ReadInt32();
 				break;
 			}
 		}

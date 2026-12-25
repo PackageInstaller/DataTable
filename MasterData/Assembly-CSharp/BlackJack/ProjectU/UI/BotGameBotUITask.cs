@@ -1,12 +1,13 @@
 using System;
 using System.Collections.Generic;
 using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BotGameBotUITask(string _1) : UITask(typeof(BotGameBotUITask).Name)
+public class BotGameBotUITask(string p1) : UITask(typeof(BotGameBotUITask).Name)
 {
 	private static string ParamKey_UserSummary = "UserSummary";
 
@@ -43,10 +44,10 @@ public class BotGameBotUITask(string _1) : UITask(typeof(BotGameBotUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BotGameBotUITask StartUITask(UserSummary _1)
+	public static BotGameBotUITask StartUITask(UserSummary p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BotGameBotUITask).Name);
-		uIIntentCustom.SetParam(ParamKey_UserSummary, _1);
+		uIIntentCustom.SetParam(ParamKey_UserSummary, p1);
 		BotGameBotUITask obj = UIManager.Instance.StartUITask(uIIntentCustom) as BotGameBotUITask;
 		if (obj == null)
 		{
@@ -55,22 +56,22 @@ public class BotGameBotUITask(string _1) : UITask(typeof(BotGameBotUITask).Name)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -131,20 +132,20 @@ public class BotGameBotUITask(string _1) : UITask(typeof(BotGameBotUITask).Name)
 		m_mainCtrl.UpdatePanel(m_curCount, m_maxCount);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameBotUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnPreButtonClick(UIControllerBase _1)
+	private void OnPreButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameBotUITask.OnPreButtonClick");
 		if (m_curCount > 0)
@@ -154,7 +155,7 @@ public class BotGameBotUITask(string _1) : UITask(typeof(BotGameBotUITask).Name)
 		}
 	}
 
-	private void OnNextButtonClick(UIControllerBase _1)
+	private void OnNextButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameBotUITask.OnNextButtonClick");
 		if (m_curCount < m_maxCount)
@@ -164,20 +165,20 @@ public class BotGameBotUITask(string _1) : UITask(typeof(BotGameBotUITask).Name)
 		}
 	}
 
-	private void OnBotButtonClick(UIControllerBase _1)
+	private void OnBotButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameBotUITask.OnBotButtonClick");
 		BotGameBotNetTask botGameBotNetTask = new BotGameBotNetTask(m_userSummary.UserId, m_curCount);
-		botGameBotNetTask.EventOnStop += delegate
+		botGameBotNetTask.EventOnStop += (Task task) =>
 		{
 			OnBackButtonClick(null);
 		};
 		botGameBotNetTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_userSummary = uIIntentCustom.GetClassParam<UserSummary>(ParamKey_UserSummary);
 		}

@@ -35,47 +35,47 @@ public class OldWorldClassicRewardPopPanelUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		m_contentItems.Add(m_item_01);
 		m_contentItems.Add(m_item_02);
 		m_contentItems.Add(m_item_03);
 		m_contentItems.Add(m_item_04);
 	}
 
-	public void Show(GameObject _1, GameFunctionType _1)
+	public void Show(GameObject p1, GameFunctionType p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			UpdateContent(_1);
-			gameObject.SetActiveSafely(_1: true);
+			UpdateContent(p2);
+			gameObject.SetActiveSafely(p2: true);
 			RectTransform rectTransform = gameObject.transform as RectTransform;
 			if (rectTransform != null)
 			{
 				LayoutRebuilder.ForceRebuildLayoutImmediate(rectTransform);
 			}
-			UpdatePos(_1);
+			UpdatePos(p1);
 			if (m_pointDesc == null)
 			{
 				m_pointDesc = GameObjectUtility.AddControllerToGameObject<PointDescComponent>(gameObject);
-				m_pointDesc.SetGameObject(gameObject, _1: true, null, gameObject);
+				m_pointDesc.SetGameObject(gameObject, p2: true, null, gameObject);
 				m_pointDesc.EventOnClose += Hide;
 			}
-			m_pointDesc.ShowReturnBgImage(_1: true);
+			m_pointDesc.ShowReturnBgImage(p1: true);
 		}
 	}
 
 	public void Hide()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		if (m_pointDesc != null)
 		{
-			m_pointDesc.ShowReturnBgImage(_1: false);
+			m_pointDesc.ShowReturnBgImage(p1: false);
 		}
 	}
 
-	private void UpdatePos(GameObject _1)
+	private void UpdatePos(GameObject p1)
 	{
-		RectTransform component = _1.GetComponent<RectTransform>();
+		RectTransform component = p1.GetComponent<RectTransform>();
 		RectTransform rectTransform = gameObject.transform as RectTransform;
 		if (!(rectTransform == null) && !(component == null))
 		{
@@ -109,19 +109,19 @@ public class OldWorldClassicRewardPopPanelUICtrl : UIControllerBase
 		}
 	}
 
-	private void UpdateContent(GameFunctionType _1)
+	private void UpdateContent(GameFunctionType p1)
 	{
 		if (m_content == null)
 		{
 			return;
 		}
-		ConfigDataOldWorldClassicWeeklyRewardInfo configDataOldWorldClassicWeeklyRewardInfo = ConfigDataLoader.Instance.GetConfigDataOldWorldClassicWeeklyRewardInfo((int)_1);
+		ConfigDataOldWorldClassicWeeklyRewardInfo configDataOldWorldClassicWeeklyRewardInfo = ConfigDataLoader.Instance.GetConfigDataOldWorldClassicWeeklyRewardInfo((int)p1);
 		m_bagItems.Clear();
 		if (configDataOldWorldClassicWeeklyRewardInfo != null)
 		{
 			foreach (int item in configDataOldWorldClassicWeeklyRewardInfo.TreasureBox)
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBaseImp(item, m_bagItems, _1: false);
+				CommonLogicUtil.ConvertDropIdToBagItemBaseImp(item, m_bagItems, p3: false);
 			}
 		}
 		for (int i = 0; i < m_contentItems.Count; i++)

@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IFixedStoresDataContainerBase
 {
-	IEnumerable<FixedStore> _0024rYe();
+	IEnumerable<FixedStore> _0024gaE();
 
-	FixedStore _0024RYe(int _1);
+	FixedStore _0024GaE(int p1);
 
-	void _0024sYe(DateTime _1);
+	void _0024haE(DateTime p1);
 }

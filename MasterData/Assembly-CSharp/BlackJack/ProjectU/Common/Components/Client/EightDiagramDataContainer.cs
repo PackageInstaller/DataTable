@@ -4,23 +4,23 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class EightDiagramDataContainer : EightDiagramDataContainerBase, IEightDiagramDataContainer, IEightDiagramDataContainerBase
 {
-	private EightDiagramDataSection _0024UFb;
+	private EightDiagramDataSection _0024sgb;
 
-	public override void _0024gED(EightDiagramDataSectionBase _1)
+	public override void _0024iFD(EightDiagramDataSectionBase p1)
 	{
-		base._0024gED(_1);
-		_0024UFb = _1 as EightDiagramDataSection;
+		base._0024iFD(p1);
+		_0024sgb = p1 as EightDiagramDataSection;
 	}
 
-	public EightDiagramFightRecord _0024fED(int _1)
+	public EightDiagramFightRecord _0024hFD(int p1)
 	{
-		_0024UFb.m_fightRecords.TryGetValue(_1, out var value);
+		_0024sgb.m_fightRecords.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public EightDiagramRewardInfo _0024FED(int _1)
+	public EightDiagramRewardInfo _0024HFD(int p1)
 	{
-		_0024UFb.m_rewardInfos.TryGetValue(_1, out var value);
+		_0024sgb.m_rewardInfos.TryGetValue(p1, out var value);
 		return value;
 	}
 }

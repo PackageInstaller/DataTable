@@ -5,59 +5,59 @@ namespace BlackJack.ProjectU.Common;
 
 public static class ClimbTowerDifficultyHelper
 {
-	public static int _0024KGb(int _1, int _1, int _1)
+	public static int _0024Qhb(int p1, int p2, int p3)
 	{
-		ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(_1);
+		ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(p1);
 		if (configDataClimbTowerDifficultyInfo == null)
 		{
-			return _1;
+			return p3;
 		}
-		if (!configDataClimbTowerDifficultyInfo.m_treasureCardDropEvent2ProduceCount.TryGetValue(_1, out var value))
+		if (!configDataClimbTowerDifficultyInfo.m_treasureCardDropEvent2ProduceCount.TryGetValue(p2, out var value))
 		{
-			return _1;
+			return p3;
 		}
-		_1 += value;
-		if (_1 < 1)
+		p3 += value;
+		if (p3 < 1)
 		{
 			return 1;
 		}
-		return _1;
+		return p3;
 	}
 
-	public static int _0024lGb(int _1, int _1, int _1)
+	public static int _0024rhb(int p1, int p2, int p3)
 	{
-		ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(_1);
+		ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(p1);
 		if (configDataClimbTowerDifficultyInfo == null)
 		{
-			return _1;
+			return p3;
 		}
-		if (!configDataClimbTowerDifficultyInfo.m_treasureCardStoreEvent2Count.TryGetValue(_1, out var value))
+		if (!configDataClimbTowerDifficultyInfo.m_treasureCardStoreEvent2Count.TryGetValue(p2, out var value))
 		{
-			return _1;
+			return p3;
 		}
-		_1 += value;
-		if (_1 < 1)
+		p3 += value;
+		if (p3 < 1)
 		{
 			return 1;
 		}
-		return _1;
+		return p3;
 	}
 
-	public static int _0024LGb(int _1, int _1, int _1)
+	public static int _0024Rhb(int p1, int p2, int p3)
 	{
-		ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(_1);
+		ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(p1);
 		if (configDataClimbTowerDifficultyInfo == null)
 		{
-			return _1;
+			return p3;
 		}
-		if (!configDataClimbTowerDifficultyInfo.m_treasureCardStoreEvent2Price.TryGetValue(_1, out var value))
+		if (!configDataClimbTowerDifficultyInfo.m_treasureCardStoreEvent2Price.TryGetValue(p2, out var value))
 		{
-			return _1;
+			return p3;
 		}
 		if (value <= 0)
 		{
-			return _1;
+			return p3;
 		}
-		return _1 + (int)Math.Floor((double)_1 * 1.0 * (double)value / 10000.0);
+		return p3 + (int)Math.Floor((double)p3 * 1.0 * (double)value / 10000.0);
 	}
 }

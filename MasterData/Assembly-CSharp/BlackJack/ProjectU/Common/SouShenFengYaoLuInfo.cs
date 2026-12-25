@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenFengYaoLuInfo
 {
 	[CompilerGenerated]
-	private bool _0024sRA;
+	private bool _0024lsA;
 
 	[CompilerGenerated]
-	private bool _0024SRA;
+	private bool _0024LsA;
 
 	[CompilerGenerated]
-	private bool _0024tRA;
+	private bool _0024msA;
 
 	[CompilerGenerated]
-	private bool _0024TRA;
+	private bool _0024MsA;
 
 	[CompilerGenerated]
-	private bool _0024uRA;
+	private bool _0024nsA;
 
 	[CompilerGenerated]
-	private ConfigDataSouShenFengYaoLuInfo _0024URA;
+	private ConfigDataSouShenFengYaoLuInfo _0024NsA;
 
 	public int ID => FengYaoLuConf.ID;
 
@@ -30,12 +30,12 @@ public class SouShenFengYaoLuInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sRA;
+			return _0024lsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sRA = value;
+			_0024lsA = value;
 		}
 	}
 
@@ -44,12 +44,12 @@ public class SouShenFengYaoLuInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SRA;
+			return _0024LsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SRA = value;
+			_0024LsA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class SouShenFengYaoLuInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tRA;
+			return _0024msA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tRA = value;
+			_0024msA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class SouShenFengYaoLuInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TRA;
+			return _0024MsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TRA = value;
+			_0024MsA = value;
 		}
 	}
 
@@ -86,12 +86,12 @@ public class SouShenFengYaoLuInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024uRA;
+			return _0024nsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uRA = value;
+			_0024nsA = value;
 		}
 	}
 
@@ -124,17 +124,17 @@ public class SouShenFengYaoLuInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024URA;
+			return _0024NsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024URA = value;
+			_0024NsA = value;
 		}
 	}
 
-	public SouShenFengYaoLuInfo(ConfigDataSouShenFengYaoLuInfo _1)
+	public SouShenFengYaoLuInfo(ConfigDataSouShenFengYaoLuInfo p1)
 	{
-		FengYaoLuConf = _1;
+		FengYaoLuConf = p1;
 	}
 }

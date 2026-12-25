@@ -25,28 +25,28 @@ public class OPATPanelRechargeSignUIController : OPATPanelBaseUIController
 		Transform child = m_content.GetChild(0);
 		m_giftPool = new GameObjectPoolIns();
 		m_giftPool.Setup(child.gameObject, m_content.gameObject);
-		child.SetActiveSafely(_1: false);
+		child.SetActiveSafely(p2: false);
 		m_content.parent.parent.GetComponent<ScrollRect>().onValueChanged.AddListener(OnScrollValueChange);
 	}
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		if (_1 == null)
+		base.UpdateInfo(p1);
+		if (p1 == null)
 		{
 			return;
 		}
 		if (null != m_timeTxt)
 		{
-			m_timeTxt.text = OperateActivityUIUtil.GetTimeStr(_1);
+			m_timeTxt.text = OperateActivityUIUtil.GetTimeStr(p1);
 		}
 		m_giftPool.Deactive();
-		bool _2 = false;
-		for (int i = 0; i < _1._0024QIe().OperationalActivityParms.Count; i++)
+		bool p2 = false;
+		for (int i = 0; i < p1._0024Fke().OperationalActivityParms.Count; i++)
 		{
-			ActivityParam activityParam = _1._0024QIe().OperationalActivityParms.get_Item(i);
-			GameObject gameObject = m_giftPool.Allocate(out _2);
-			if (_2)
+			ActivityParam activityParam = p1._0024Fke().OperationalActivityParms.get_Item(i);
+			GameObject gameObject = m_giftPool.Allocate(out p2);
+			if (p2)
 			{
 				gameObject.AddComponent<OPATRechargeSignGiftUIController>();
 			}
@@ -55,13 +55,13 @@ public class OPATPanelRechargeSignUIController : OPATPanelBaseUIController
 			if (null != component && configDataGiftStoreItemInfo != null)
 			{
 				component.m_onPanelItemClickCb = m_onPanelItemClickCb;
-				component.UpdateView(_1._0024PIe(), configDataGiftStoreItemInfo.ID, configDataGiftStoreItemInfo.GiftParams1);
+				component.UpdateView(p1._0024Eke(), configDataGiftStoreItemInfo.ID, configDataGiftStoreItemInfo.GiftParams1);
 			}
 		}
 	}
 
-	private void OnScrollValueChange(Vector2 _1)
+	private void OnScrollValueChange(Vector2 p1)
 	{
-		m_downSign.SetActiveSafely(_1.y > 0.1f);
+		m_downSign.SetActiveSafely(p1.y > 0.1f);
 	}
 }

@@ -4,17 +4,17 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufActiveCondLeaveState : ActorBufActiveCondBase
 {
-	public ActorBufActiveCondLeaveState(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondLeaveState(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		BattleActorChar battleActorChar = _1._0024al();
-		if (!battleActorChar._0024MFC())
+		BattleActorChar battleActorChar = p1._0024al();
+		if (!battleActorChar._0024iGC())
 		{
-			return battleActorChar._0024ojC();
+			return battleActorChar._0024kkC();
 		}
 		return true;
 	}

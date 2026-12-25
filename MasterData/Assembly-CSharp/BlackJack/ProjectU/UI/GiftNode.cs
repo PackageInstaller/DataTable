@@ -10,9 +10,9 @@ public class GiftNode : ISummonUnit
 
 	public bool IsBigGiftNode { get; private set; }
 
-	public GiftNode(Transform _1)
+	public GiftNode(Transform p1)
 	{
-		DummyTransform = _1;
-		IsBigGiftNode = _1.name.StartsWith("DummyBig");
+		DummyTransform = p1;
+		IsBigGiftNode = p1.name.StartsWith("DummyBig");
 	}
 }

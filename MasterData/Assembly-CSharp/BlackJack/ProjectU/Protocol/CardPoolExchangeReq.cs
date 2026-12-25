@@ -95,14 +95,14 @@ public sealed class CardPoolExchangeReq : IMessage<CardPoolExchangeReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public CardPoolExchangeReq(CardPoolExchangeReq _1)
+	public CardPoolExchangeReq(CardPoolExchangeReq p1)
 		: this()
 	{
-		IsNew_ = _1.IsNew_;
-		ExchangeId_ = _1.ExchangeId_;
-		FromExchangeId_ = _1.FromExchangeId_;
-		ToExchangeId_ = _1.ToExchangeId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		IsNew_ = p1.IsNew_;
+		ExchangeId_ = p1.ExchangeId_;
+		FromExchangeId_ = p1.FromExchangeId_;
+		ToExchangeId_ = p1.ToExchangeId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class CardPoolExchangeReq : IMessage<CardPoolExchangeReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CardPoolExchangeReq);
+		return Equals(p1 as CardPoolExchangeReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CardPoolExchangeReq _1)
+	public bool Equals(CardPoolExchangeReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (IsNew != _1.IsNew)
+		if (IsNew != p1.IsNew)
 		{
 			return false;
 		}
-		if (ExchangeId != _1.ExchangeId)
+		if (ExchangeId != p1.ExchangeId)
 		{
 			return false;
 		}
-		if (FromExchangeId != _1.FromExchangeId)
+		if (FromExchangeId != p1.FromExchangeId)
 		{
 			return false;
 		}
-		if (ToExchangeId != _1.ToExchangeId)
+		if (ToExchangeId != p1.ToExchangeId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class CardPoolExchangeReq : IMessage<CardPoolExchangeReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (IsNew)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsNew);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsNew);
 		}
 		if (ExchangeId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ExchangeId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ExchangeId);
 		}
 		if (FromExchangeId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FromExchangeId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FromExchangeId);
 		}
 		if (ToExchangeId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ToExchangeId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ToExchangeId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class CardPoolExchangeReq : IMessage<CardPoolExchangeReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CardPoolExchangeReq _1)
+	public void MergeFrom(CardPoolExchangeReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.IsNew)
+			if (p1.IsNew)
 			{
-				IsNew = _1.IsNew;
+				IsNew = p1.IsNew;
 			}
-			if (_1.ExchangeId != 0)
+			if (p1.ExchangeId != 0)
 			{
-				ExchangeId = _1.ExchangeId;
+				ExchangeId = p1.ExchangeId;
 			}
-			if (_1.FromExchangeId != 0)
+			if (p1.FromExchangeId != 0)
 			{
-				FromExchangeId = _1.FromExchangeId;
+				FromExchangeId = p1.FromExchangeId;
 			}
-			if (_1.ToExchangeId != 0)
+			if (p1.ToExchangeId != 0)
 			{
-				ToExchangeId = _1.ToExchangeId;
+				ToExchangeId = p1.ToExchangeId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				IsNew = _1.ReadBool();
+				IsNew = p1.ReadBool();
 				break;
 			case 24u:
-				ExchangeId = _1.ReadInt32();
+				ExchangeId = p1.ReadInt32();
 				break;
 			case 32u:
-				FromExchangeId = _1.ReadInt32();
+				FromExchangeId = p1.ReadInt32();
 				break;
 			case 40u:
-				ToExchangeId = _1.ReadInt32();
+				ToExchangeId = p1.ReadInt32();
 				break;
 			}
 		}

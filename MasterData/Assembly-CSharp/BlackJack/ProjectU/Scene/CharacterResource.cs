@@ -14,15 +14,15 @@ public class CharacterResource
 
 	public int ResourceCount => m_resources.Count;
 
-	public CharacterResource(int _1, Dictionary<string, Object> _1)
+	public CharacterResource(int p1, Dictionary<string, Object> p2)
 	{
-		m_characterShowId = _1;
-		UpdateCharacterResource(_1);
+		m_characterShowId = p1;
+		UpdateCharacterResource(p2);
 	}
 
-	public void UpdateCharacterResource(Dictionary<string, Object> _1)
+	public void UpdateCharacterResource(Dictionary<string, Object> p1)
 	{
-		foreach (KeyValuePair<string, Object> item in _1)
+		foreach (KeyValuePair<string, Object> item in p1)
 		{
 			if (item.Value != null)
 			{
@@ -31,15 +31,15 @@ public class CharacterResource
 		}
 	}
 
-	public void GetAllResName(List<string> _1)
+	public void GetAllResName(List<string> p1)
 	{
-		if (_1 == null || m_resources.IsNullOrEmpty())
+		if (p1 == null || m_resources.IsNullOrEmpty())
 		{
 			return;
 		}
 		foreach (KeyValuePair<string, Object> resource in m_resources)
 		{
-			_1.Add(resource.Key);
+			p1.Add(resource.Key);
 		}
 	}
 
@@ -48,12 +48,12 @@ public class CharacterResource
 		m_resources.Clear();
 	}
 
-	public T GetResource<T>(string _1) where T : Object
+	public T GetResource<T>(string p1) where T : Object
 	{
 		T result = null;
-		if (m_resources.ContainsKey(_1))
+		if (m_resources.ContainsKey(p1))
 		{
-			return m_resources.get_Item(_1) as T;
+			return m_resources.get_Item(p1) as T;
 		}
 		return result;
 	}

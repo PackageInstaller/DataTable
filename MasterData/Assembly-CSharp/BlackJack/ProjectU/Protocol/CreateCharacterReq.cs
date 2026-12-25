@@ -44,11 +44,11 @@ public sealed class CreateCharacterReq : IMessage<CreateCharacterReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public CreateCharacterReq(CreateCharacterReq _1)
+	public CreateCharacterReq(CreateCharacterReq p1)
 		: this()
 	{
-		NickName_ = _1.NickName_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		NickName_ = p1.NickName_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class CreateCharacterReq : IMessage<CreateCharacterReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CreateCharacterReq);
+		return Equals(p1 as CreateCharacterReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CreateCharacterReq _1)
+	public bool Equals(CreateCharacterReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (NickName != _1.NickName)
+		if (NickName != p1.NickName)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class CreateCharacterReq : IMessage<CreateCharacterReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (NickName.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(NickName);
+			p1.WriteRawTag(10);
+			p1.WriteString(NickName);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class CreateCharacterReq : IMessage<CreateCharacterReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CreateCharacterReq _1)
+	public void MergeFrom(CreateCharacterReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.NickName.Length != 0)
+			if (p1.NickName.Length != 0)
 			{
-				NickName = _1.NickName;
+				NickName = p1.NickName;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				NickName = _1.ReadString();
+				NickName = p1.ReadString();
 			}
 		}
 	}

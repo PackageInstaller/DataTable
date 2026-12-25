@@ -25,21 +25,21 @@ public class GuildBattleTeamSelectEditItemUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_stateCtrl.SetToUIStateExtra("Edit", true);
+		m_stateCtrl.SetToUIStateExtra("Edit", p2: true);
 	}
 
-	public void UpdateItem(GuildExpeditionTeamInfo _1)
+	public void UpdateItem(GuildExpeditionTeamInfo p1)
 	{
-		if (_1 != null && _1.CharIds.Count > 0 && _1.CharIds.get_Item(0) > 0)
+		if (p1 != null && p1.CharIds.Count > 0 && p1.CharIds.get_Item(0) > 0)
 		{
-			m_heroIconImage.SetActiveSafely(_1: true);
-			m_qualityImage.SetActiveSafely(_1: true);
-			UIUtility.SetSmallHeadIcon(m_heroIconImage, m_qualityImage, _1.CharIds.get_Item(0));
+			m_heroIconImage.SetActiveSafely(p2: true);
+			m_qualityImage.SetActiveSafely(p2: true);
+			UIUtility.SetSmallHeadIcon(m_heroIconImage, m_qualityImage, p1.CharIds.get_Item(0));
 		}
 		else
 		{
-			m_heroIconImage.SetActiveSafely(_1: false);
-			m_qualityImage.SetActiveSafely(_1: false);
+			m_heroIconImage.SetActiveSafely(p2: false);
+			m_qualityImage.SetActiveSafely(p2: false);
 		}
 	}
 }

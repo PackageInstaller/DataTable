@@ -130,42 +130,42 @@ public class ReinforceSkillUICtrl : UIControllerBase
 		m_bufDescCtrl.m_stealText = m_bufScopeText;
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "show" : "close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "show" : "close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1, int _1)
+	public void UpdateView(int p1, int p2)
 	{
-		m_bufStateCtrl.SetToUIStateExtra("close", true, false);
-		m_reinforceConfig = ConfigDataLoader.Instance.GetConfigDataCharacterReInforceInfo(_1);
+		m_bufStateCtrl.SetToUIStateExtra("close", p2: true, p3: false);
+		m_reinforceConfig = ConfigDataLoader.Instance.GetConfigDataCharacterReInforceInfo(p1);
 		if (m_reinforceConfig != null)
 		{
-			m_charId = _1;
-			m_staticActor = GameStaticVar.gamePlayer._0024qmD(m_charId);
+			m_charId = p2;
+			m_staticActor = GameStaticVar.gamePlayer._0024snD(m_charId);
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(m_reinforceConfig.Skill4Star);
 			m_skillIcon0.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
 			m_skillIconGray0.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
 			configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(m_reinforceConfig.Skill56Star);
 			m_skillIcon1.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
 			m_skillIconGray1.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
-			bool flag = m_staticActor._0024ehC().Any();
-			bool flag2 = flag && m_staticActor._0024BFC() > 4;
+			bool flag = m_staticActor._0024aiC().Any();
+			bool flag2 = flag && m_staticActor._0024xgC() > 4;
 			m_skillGrayState0.SetToUIStateExtra(flag ? "normal" : "gray");
 			m_skillGrayState1.SetToUIStateExtra(flag2 ? "normal" : "gray");
 			OnSkillSelectClick(flag2 ? 1 : 0);
 		}
 	}
 
-	private void OnSkillSelectClick(int _1)
+	private void OnSkillSelectClick(int p1)
 	{
-		int num = ((_1 == 0) ? m_reinforceConfig.Skill4Star : m_reinforceConfig.Skill56Star);
+		int num = ((p1 == 0) ? m_reinforceConfig.Skill4Star : m_reinforceConfig.Skill56Star);
 		if (num != m_curSkillId)
 		{
 			m_curSkillId = num;
-			m_skillSelectState0.SetToUIStateExtra((_1 == 0) ? "select" : "unselect");
-			m_skillSelectState1.SetToUIStateExtra((_1 == 1) ? "select" : "unselect");
+			m_skillSelectState0.SetToUIStateExtra((p1 == 0) ? "select" : "unselect");
+			m_skillSelectState1.SetToUIStateExtra((p1 == 1) ? "select" : "unselect");
 			UpdateSkillInfo();
 		}
 	}
@@ -174,16 +174,16 @@ public class ReinforceSkillUICtrl : UIControllerBase
 	{
 		if (m_staticActor == null)
 		{
-			m_staticActor = GameStaticVar.gamePlayer._0024qmD(m_charId);
+			m_staticActor = GameStaticVar.gamePlayer._0024snD(m_charId);
 		}
 		if (m_curSkillId == m_reinforceConfig.Skill4Star)
 		{
-			m_unlockMark.SetActiveSafely(m_staticActor._0024BFC() >= 4);
+			m_unlockMark.SetActiveSafely(m_staticActor._0024xgC() >= 4);
 			m_unlockText.SetTextSafely(StringTableId.StringTableId_ReinforceTips16.GetString());
 		}
 		else
 		{
-			m_unlockMark.SetActiveSafely(m_staticActor._0024BFC() >= 5);
+			m_unlockMark.SetActiveSafely(m_staticActor._0024xgC() >= 5);
 			m_unlockText.SetTextSafely(StringTableId.StringTableId_ReinforceTips17.GetString());
 		}
 		if (m_skillUIInfo == null)
@@ -192,17 +192,17 @@ public class ReinforceSkillUICtrl : UIControllerBase
 		}
 		else
 		{
-			m_skillUIInfo._0024ZSb(m_curSkillId, SkillTypeEnum.PositiveSkill);
+			m_skillUIInfo._0024hTb(m_curSkillId, SkillTypeEnum.PositiveSkill);
 		}
 		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(m_skillUIInfo, null, m_skillNameText, m_descText);
 		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(m_skillUIInfo, m_cdText, m_categoryText, m_scopeText, m_rangeText);
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("buff") && int.TryParse(_1, out var result))
+		if (p1.Equals("buff") && int.TryParse(p2, out var result))
 		{
-			m_bufStateCtrl.SetToUIStateExtra("show", false, false);
+			m_bufStateCtrl.SetToUIStateExtra("show", p2: false, p3: false);
 			m_bufDescCtrl.ShowView(result);
 		}
 	}
@@ -211,7 +211,7 @@ public class ReinforceSkillUICtrl : UIControllerBase
 	{
 		if (m_bufDescCtrl.gameObject.activeSelf)
 		{
-			m_bufStateCtrl.SetToUIStateExtra("close", false, false);
+			m_bufStateCtrl.SetToUIStateExtra("close", p2: false, p3: false);
 		}
 	}
 }

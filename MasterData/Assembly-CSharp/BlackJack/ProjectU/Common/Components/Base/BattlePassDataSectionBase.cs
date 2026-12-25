@@ -16,7 +16,7 @@ public abstract class BattlePassDataSectionBase : DataSection
 
 	public bool m_isActivated;
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_BattlePass;
 	}

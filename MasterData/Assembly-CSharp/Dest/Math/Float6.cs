@@ -14,11 +14,11 @@ internal struct Float6
 
 	private double _5;
 
-	public double this[int _1]
+	public double this[int p1]
 	{
 		get
 		{
-			return _1 switch
+			return p1 switch
 			{
 				0 => _0, 
 				1 => _1, 
@@ -31,7 +31,7 @@ internal struct Float6
 		}
 		set
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case 0:
 				_0 = value;

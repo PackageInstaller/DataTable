@@ -44,11 +44,11 @@ public sealed class BackFlowHeadlinesReceiveRewardReq : IMessage<BackFlowHeadlin
 	}
 
 	[DebuggerNonUserCode]
-	public BackFlowHeadlinesReceiveRewardReq(BackFlowHeadlinesReceiveRewardReq _1)
+	public BackFlowHeadlinesReceiveRewardReq(BackFlowHeadlinesReceiveRewardReq p1)
 		: this()
 	{
-		ConfId_ = _1.ConfId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ConfId_ = p1.ConfId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class BackFlowHeadlinesReceiveRewardReq : IMessage<BackFlowHeadlin
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BackFlowHeadlinesReceiveRewardReq);
+		return Equals(p1 as BackFlowHeadlinesReceiveRewardReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BackFlowHeadlinesReceiveRewardReq _1)
+	public bool Equals(BackFlowHeadlinesReceiveRewardReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ConfId != _1.ConfId)
+		if (ConfId != p1.ConfId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class BackFlowHeadlinesReceiveRewardReq : IMessage<BackFlowHeadlin
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ConfId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ConfId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ConfId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class BackFlowHeadlinesReceiveRewardReq : IMessage<BackFlowHeadlin
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BackFlowHeadlinesReceiveRewardReq _1)
+	public void MergeFrom(BackFlowHeadlinesReceiveRewardReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ConfId != 0)
+			if (p1.ConfId != 0)
 			{
-				ConfId = _1.ConfId;
+				ConfId = p1.ConfId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				ConfId = _1.ReadInt32();
+				ConfId = p1.ReadInt32();
 			}
 		}
 	}

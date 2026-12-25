@@ -20,14 +20,14 @@ public class WindowResizer : Singleton<WindowResizer>
 
 	private float m_threshold4RealFullScreen;
 
-	public bool Init(float _1, float _1)
+	public bool Init(float p1, float p2)
 	{
 		if (!Singleton<WinPlatWindow>.Instance.IsInitOk())
 		{
 			return false;
 		}
-		m_designRatio = _1;
-		m_threshold4RealFullScreen = _1;
+		m_designRatio = p1;
+		m_threshold4RealFullScreen = p2;
 		if (Singleton<WinPlatWindow>.Instance.HookWinMoveResize())
 		{
 			WinPlatWindow.EventOnMoveResizeWindow += OnWindowMoveResize;
@@ -38,18 +38,18 @@ public class WindowResizer : Singleton<WindowResizer>
 			WinPlatWindow.EventOnPostRestoreWindow += OnPostRecoverWindow;
 			InitFullscreenMode();
 		}
-		if (!Singleton<WinPlatWindow>.Instance.TryGetWindowRect(out var _2))
+		if (!Singleton<WinPlatWindow>.Instance.TryGetWindowRect(out var p3))
 		{
 			UnityEngine.Debug.LogError("try get win rect failed");
 			return false;
 		}
-		if (!Singleton<WinPlatWindow>.Instance.TryGetClientRect(out var _3))
+		if (!Singleton<WinPlatWindow>.Instance.TryGetClientRect(out var p4))
 		{
 			UnityEngine.Debug.LogError("try get client rect failed");
 			return false;
 		}
-		m_widthOffset = _2.GetWidth() - _3.GetWidth();
-		m_heightOffset = _2.GetHeight() - _3.GetHeight();
+		m_widthOffset = p3.GetWidth() - p4.GetWidth();
+		m_heightOffset = p3.GetHeight() - p4.GetHeight();
 		return true;
 	}
 
@@ -80,36 +80,36 @@ public class WindowResizer : Singleton<WindowResizer>
 
 	public void ResizeWindow()
 	{
-		if (!Singleton<WinPlatWindow>.Instance.TryGetWindowRect(out var ))
+		if (!Singleton<WinPlatWindow>.Instance.TryGetWindowRect(out var p))
 		{
 			return;
 		}
-		int left = .Left;
-		int top = .Top;
-		int num = .GetWidth();
-		int num2 = .GetHeight();
-		if (Singleton<WinPlatWindow>.Instance.TryGetClientRect(out ))
+		int left = p.Left;
+		int top = p.Top;
+		int p2 = p.GetWidth();
+		int p3 = p.GetHeight();
+		if (Singleton<WinPlatWindow>.Instance.TryGetClientRect(out p))
 		{
-			int width = .GetWidth();
+			int width = p.GetWidth();
 			int designHeight = GetDesignHeight(width);
-			int height = .GetHeight();
+			int height = p.GetHeight();
 			if (designHeight > height)
 			{
-				num = GetDesignWidth(height) + m_widthOffset;
+				p2 = GetDesignWidth(height) + m_widthOffset;
 			}
 			else if (designHeight < height)
 			{
-				num2 = designHeight + m_heightOffset;
+				p3 = designHeight + m_heightOffset;
 			}
-			Singleton<WinPlatWindow>.Instance.MoveResizeWin(left, top, num, num2);
+			Singleton<WinPlatWindow>.Instance.MoveResizeWin(left, top, p2, p3);
 		}
 	}
 
-	private void OnWindowMoveResize(WinPlatWindow.WindowsMoveResizeEventType _1)
+	private void OnWindowMoveResize(WinPlatWindow.WindowsMoveResizeEventType p1)
 	{
 		try
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case WinPlatWindow.WindowsMoveResizeEventType.BeginMoveResize:
 				Singleton<WinPlatWindow>.Instance.TryGetWindowRect(out m_beginResizeWinRect);
@@ -117,19 +117,19 @@ public class WindowResizer : Singleton<WindowResizer>
 				break;
 			case WinPlatWindow.WindowsMoveResizeEventType.EndMoveResize:
 			{
-				Singleton<WinPlatWindow>.Instance.TryGetClientRect(out var _2);
-				if (m_beginResizeClientRect != _2)
+				Singleton<WinPlatWindow>.Instance.TryGetClientRect(out var p2);
+				if (m_beginResizeClientRect != p2)
 				{
-					Singleton<WinPlatWindow>.Instance.TryGetWindowRect(out var _3);
-					if (m_beginResizeClientRect.GetHeight() == _2.GetHeight())
+					Singleton<WinPlatWindow>.Instance.TryGetWindowRect(out var p3);
+					if (m_beginResizeClientRect.GetHeight() == p2.GetHeight())
 					{
-						int num = GetDesignHeight(_2.GetWidth()) + m_heightOffset;
-						Singleton<WinPlatWindow>.Instance.MoveResizeWin(_3.Left, _3.Top, _3.GetWidth(), num);
+						int p4 = GetDesignHeight(p2.GetWidth()) + m_heightOffset;
+						Singleton<WinPlatWindow>.Instance.MoveResizeWin(p3.Left, p3.Top, p3.GetWidth(), p4);
 					}
 					else
 					{
-						int num2 = GetDesignWidth(_2.GetHeight()) + m_widthOffset;
-						Singleton<WinPlatWindow>.Instance.MoveResizeWin(_3.Left, _3.Top, num2, _3.GetHeight());
+						int p5 = GetDesignWidth(p2.GetHeight()) + m_widthOffset;
+						Singleton<WinPlatWindow>.Instance.MoveResizeWin(p3.Left, p3.Top, p5, p3.GetHeight());
 					}
 				}
 				break;
@@ -142,14 +142,14 @@ public class WindowResizer : Singleton<WindowResizer>
 		}
 	}
 
-	private int GetDesignWidth(int _1)
+	private int GetDesignWidth(int p1)
 	{
-		return (int)((float)_1 * m_designRatio);
+		return (int)((float)p1 * m_designRatio);
 	}
 
-	private int GetDesignHeight(int _1)
+	private int GetDesignHeight(int p1)
 	{
-		return (int)((float)_1 / m_designRatio);
+		return (int)((float)p1 / m_designRatio);
 	}
 
 	private void InitFullscreenMode()

@@ -37,9 +37,9 @@ public class LocalConfig
 		m_data = new LocalConfigData();
 	}
 
-	public void SetFileName(string _1)
+	public void SetFileName(string p1)
 	{
-		m_fileName = _1;
+		m_fileName = p1;
 	}
 
 	public bool Save()
@@ -48,8 +48,8 @@ public class LocalConfig
 		{
 			return false;
 		}
-		string text = JsonConvert.SerializeObject(m_data);
-		return FileUtility.WriteText(m_fileName, text);
+		string p = JsonConvert.SerializeObject(m_data);
+		return FileUtility.WriteText(m_fileName, p);
 	}
 
 	public bool Load()
@@ -82,17 +82,17 @@ public class LocalConfig
 		return true;
 	}
 
-	public void AddRecentLoginServerId(int _1)
+	public void AddRecentLoginServerId(int p1)
 	{
 		List<int> list = ((Data.RecentLoginServerIDs == null) ? new List<int>() : new List<int>(Data.RecentLoginServerIDs));
 		if (list.Count == 0)
 		{
-			list.Add(_1);
+			list.Add(p1);
 			Data.RecentLoginServerIDs = list.ToArray();
 		}
-		else if (list.get_Item(0) != _1)
+		else if (list.get_Item(0) != p1)
 		{
-			list.Insert(0, _1);
+			list.Insert(0, p1);
 			if (list.Count > 2)
 			{
 				list.RemoveRange(2, list.Count - 2);
@@ -101,16 +101,16 @@ public class LocalConfig
 		}
 	}
 
-	public bool CanChatComplaint(string _1)
+	public bool CanChatComplaint(string p1)
 	{
-		if (m_data == null || m_data.ChatComplaintPlayers == null || !m_data.ChatComplaintPlayers.ContainsKey(_1))
+		if (m_data == null || m_data.ChatComplaintPlayers == null || !m_data.ChatComplaintPlayers.ContainsKey(p1))
 		{
 			return true;
 		}
-		return m_data.ChatComplaintPlayers.get_Item(_1).AddDays(1.0) < DateTime.Now;
+		return m_data.ChatComplaintPlayers.get_Item(p1).AddDays(1.0) < DateTime.Now;
 	}
 
-	public void AddChatComplaint(string _1)
+	public void AddChatComplaint(string p1)
 	{
 		if (m_data.ChatComplaintPlayers == null)
 		{
@@ -128,13 +128,13 @@ public class LocalConfig
 		{
 			m_data.ChatComplaintPlayers.Remove(key);
 		});
-		m_data.ChatComplaintPlayers.set_Item(_1, DateTime.Now);
+		m_data.ChatComplaintPlayers.set_Item(p1, DateTime.Now);
 		Save();
 	}
 
-	public void ApplyVolume(AudioType _1, bool _1 = false)
+	public void ApplyVolume(AudioType p1, bool p2 = false)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case AudioType.BGMusic:
 			if (m_data.MusicVolume < 0f)
@@ -162,13 +162,13 @@ public class LocalConfig
 		}
 	}
 
-	public void Apply(bool _1 = false)
+	public void Apply(bool p1 = false)
 	{
 	}
 
-	public void SetUserSavePath(string _1)
+	public void SetUserSavePath(string p1)
 	{
-		m_userSavePath = _1;
+		m_userSavePath = p1;
 	}
 
 	public string GetChatHistorySavePathFormat()

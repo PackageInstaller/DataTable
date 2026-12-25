@@ -6360,8 +6360,8 @@
     "Categories": [
       "GroundBufCategory_None"
     ],
-    "NameDescStrKey": "ST:272620",
-    "BuffDescStrKey": "ST:272621"
+    "NameDescStrKey": "ST:272494",
+    "BuffDescStrKey": "ST:272495"
   },
   {
     "ID": 548,
@@ -6392,7 +6392,70 @@
     "Categories": [
       "GroundBufCategory_None"
     ],
-    "NameDescStrKey": "ST:273193",
-    "BuffDescStrKey": "ST:273194"
+    "NameDescStrKey": "ST:273199",
+    "BuffDescStrKey": "ST:273200"
+  },
+  {
+    "ID": 551,
+    "Priority": 10,
+    "Category": 1,
+    "ElapseTurn": -1,
+    "CharacterID": 100368,
+    "SizeX": 1,
+    "SizeY": 1,
+    "ValidGridTypes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14,
+      15,
+      19,
+      20
+    ],
+    "Categories": [
+      "GroundBufCategory_None"
+    ],
+    "NameDescStrKey": "ST:276078",
+    "BuffDescStrKey": "ST:276328"
+  },
+  {
+    "ID": 552,
+    "Priority": 10,
+    "Category": 1,
+    "ElapseTurn": -1,
+    "CharacterID": 999999,
+    "SizeX": 1,
+    "SizeY": 1,
+    "ValidGridTypes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14,
+      15,
+      19,
+      20
+    ],
+    "BuffList": [
+      763250622
+    ],
+    "Categories": [
+      "GroundBufCategory_None"
+    ],
+    "NameDescStrKey": "ST:276327",
+    "BuffDescStrKey": "ST:276329"
   }
 ]

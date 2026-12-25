@@ -31,7 +31,7 @@ public class ScreenColorReverse : PostEffectsBase
 
 	public override bool CheckResources()
 	{
-		CheckSupport(_1: false);
+		CheckSupport(p1: false);
 		m_reverseMaterial = CheckShaderAndCreateMaterial(m_reverseShader, m_reverseMaterial);
 		if (!m_isSupported)
 		{
@@ -53,10 +53,10 @@ public class ScreenColorReverse : PostEffectsBase
 		}
 	}
 
-	public void StartScreenColorReverse(float _1, bool _1)
+	public void StartScreenColorReverse(float p1, bool p2)
 	{
-		m_isGray = _1;
-		m_duration = _1;
+		m_isGray = p2;
+		m_duration = p1;
 		m_isRunning = true;
 		enabled = true;
 	}
@@ -70,20 +70,20 @@ public class ScreenColorReverse : PostEffectsBase
 		}
 	}
 
-	protected void OnRenderImage(RenderTexture _1, RenderTexture _1)
+	protected void OnRenderImage(RenderTexture p1, RenderTexture p2)
 	{
 		if (!CheckResources())
 		{
-			Graphics.Blit(_1, _1);
+			Graphics.Blit(p1, p2);
 		}
 		else if ((bool)m_reverseMaterial)
 		{
-			Graphics.Blit(_1, _1, m_reverseMaterial);
+			Graphics.Blit(p1, p2, m_reverseMaterial);
 			m_reverseMaterial.SetInt("_IsGray", m_isGray ? 1 : 0);
 		}
 		else
 		{
-			Graphics.Blit(_1, _1);
+			Graphics.Blit(p1, p2);
 		}
 	}
 }

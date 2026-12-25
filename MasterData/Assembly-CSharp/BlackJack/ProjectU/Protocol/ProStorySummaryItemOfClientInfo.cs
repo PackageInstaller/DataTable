@@ -88,14 +88,14 @@ public sealed class ProStorySummaryItemOfClientInfo : IMessage<ProStorySummaryIt
 	}
 
 	[DebuggerNonUserCode]
-	public ProStorySummaryItemOfClientInfo(ProStorySummaryItemOfClientInfo _1)
+	public ProStorySummaryItemOfClientInfo(ProStorySummaryItemOfClientInfo p1)
 		: this()
 	{
-		ItemId_ = _1.ItemId_;
-		SpecialItemInfos_ = _1.SpecialItemInfos_.Clone();
-		LevelTotals_ = _1.LevelTotals_;
-		CompleteLevels_ = _1.CompleteLevels_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ItemId_ = p1.ItemId_;
+		SpecialItemInfos_ = p1.SpecialItemInfos_.Clone();
+		LevelTotals_ = p1.LevelTotals_;
+		CompleteLevels_ = p1.CompleteLevels_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProStorySummaryItemOfClientInfo : IMessage<ProStorySummaryIt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProStorySummaryItemOfClientInfo);
+		return Equals(p1 as ProStorySummaryItemOfClientInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProStorySummaryItemOfClientInfo _1)
+	public bool Equals(ProStorySummaryItemOfClientInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ItemId != _1.ItemId)
+		if (ItemId != p1.ItemId)
 		{
 			return false;
 		}
-		if (!SpecialItemInfos_.Equals(_1.SpecialItemInfos_))
+		if (!SpecialItemInfos_.Equals(p1.SpecialItemInfos_))
 		{
 			return false;
 		}
-		if (LevelTotals != _1.LevelTotals)
+		if (LevelTotals != p1.LevelTotals)
 		{
 			return false;
 		}
-		if (CompleteLevels != _1.CompleteLevels)
+		if (CompleteLevels != p1.CompleteLevels)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProStorySummaryItemOfClientInfo : IMessage<ProStorySummaryIt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ItemId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ItemId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ItemId);
 		}
-		SpecialItemInfos_.WriteTo(_1, _repeated_SpecialItemInfos_codec);
+		SpecialItemInfos_.WriteTo(p1, _repeated_SpecialItemInfos_codec);
 		if (LevelTotals != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LevelTotals);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LevelTotals);
 		}
 		if (CompleteLevels != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CompleteLevels);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CompleteLevels);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class ProStorySummaryItemOfClientInfo : IMessage<ProStorySummaryIt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProStorySummaryItemOfClientInfo _1)
+	public void MergeFrom(ProStorySummaryItemOfClientInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ItemId != 0)
+			if (p1.ItemId != 0)
 			{
-				ItemId = _1.ItemId;
+				ItemId = p1.ItemId;
 			}
-			SpecialItemInfos_.Add(_1.SpecialItemInfos_);
-			if (_1.LevelTotals != 0)
+			SpecialItemInfos_.Add(p1.SpecialItemInfos_);
+			if (p1.LevelTotals != 0)
 			{
-				LevelTotals = _1.LevelTotals;
+				LevelTotals = p1.LevelTotals;
 			}
-			if (_1.CompleteLevels != 0)
+			if (p1.CompleteLevels != 0)
 			{
-				CompleteLevels = _1.CompleteLevels;
+				CompleteLevels = p1.CompleteLevels;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ItemId = _1.ReadInt32();
+				ItemId = p1.ReadInt32();
 				break;
 			case 18u:
-				SpecialItemInfos_.AddEntriesFrom(_1, _repeated_SpecialItemInfos_codec);
+				SpecialItemInfos_.AddEntriesFrom(p1, _repeated_SpecialItemInfos_codec);
 				break;
 			case 24u:
-				LevelTotals = _1.ReadInt32();
+				LevelTotals = p1.ReadInt32();
 				break;
 			case 32u:
-				CompleteLevels = _1.ReadInt32();
+				CompleteLevels = p1.ReadInt32();
 				break;
 			}
 		}

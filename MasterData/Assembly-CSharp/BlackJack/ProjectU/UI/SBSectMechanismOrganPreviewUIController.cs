@@ -34,12 +34,12 @@ public class SBSectMechanismOrganPreviewUIController : UIControllerBase
 			m_button.onClick.AddListener(OnButtonClick);
 		}
 
-		public void UpdateItem(int _1, int _1)
+		public void UpdateItem(int p1, int p2)
 		{
-			m_id = _1;
-			m_selectedObj.SetActiveSafely(_1 == _1);
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
-			m_name.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey);
+			m_id = p1;
+			m_selectedObj.SetActiveSafely(p1 == p2);
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1);
+			m_name.text = ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.NameStrKey);
 		}
 
 		private void OnButtonClick()
@@ -80,53 +80,53 @@ public class SBSectMechanismOrganPreviewUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<FeatureTabItemUIController>(m_featureTabObj);
 		m_featureTabPool.Setup(m_featureTabObj, m_featureTabRoot);
-		m_featureTabObj.SetActiveSafely(_1: false);
+		m_featureTabObj.SetActiveSafely(p2: false);
 		m_skillDescText.OnLinkClick.AddListener(OnContentLinkTextClick);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, List<int> _1, int _1, int _1)
+	public void UpdatePanel(int p1, List<int> p2, int p3, int p4)
 	{
 		m_featureTabPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			FeatureTabItemUIController featureTabItemUIController = m_featureTabPool.Allocate(out var _2);
-			if (_2)
+			FeatureTabItemUIController featureTabItemUIController = m_featureTabPool.Allocate(out var p5);
+			if (p5)
 			{
 				featureTabItemUIController.Init();
 				featureTabItemUIController.EventOnButtonClick += OnFeatureTabItemClick;
 			}
-			featureTabItemUIController.UpdateItem(item, _1);
+			featureTabItemUIController.UpdateItem(item, p1);
 		}
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectOrganFeatureLopTip), _1);
-		stringBuilder.AppendFormat("<color=#{0}>", (_1 >= _1) ? "3EA13BFF" : "FD4C4CFF");
+		stringBuilder.AppendFormat(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectOrganFeatureLopTip), p4);
+		stringBuilder.AppendFormat("<color=#{0}>", (p3 >= p4) ? "3EA13BFF" : "FD4C4CFF");
 		stringBuilder.Append("(");
-		stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectOrganLevelTip), _1);
+		stringBuilder.AppendFormat(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectOrganLevelTip), p3);
 		stringBuilder.Append(")");
 		stringBuilder.Append("</color>");
 		m_requestText.text = stringBuilder.ToString();
-		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
-		m_skillDescText.SetContentText(ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey));
+		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1);
+		m_skillDescText.SetContentText(ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.DescStrKey));
 	}
 
-	private void OnFeatureTabItemClick(int _1)
+	private void OnFeatureTabItemClick(int p1)
 	{
 		if (EventOnFeatureTabItemClick != null)
 		{
-			EventOnFeatureTabItemClick(_1);
+			EventOnFeatureTabItemClick(p1);
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
 		if (EventOnContentLinkTextClick != null)
 		{
-			EventOnContentLinkTextClick(_1, _1);
+			EventOnContentLinkTextClick(p1, p2);
 		}
 	}
 }

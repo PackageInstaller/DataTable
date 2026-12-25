@@ -27,7 +27,7 @@ public class LTBFPanelRecGamePlayUIController : LTBFPanelBaseUIController
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_recItemPrefab.SetActiveSafely(_1: false);
+		m_recItemPrefab.SetActiveSafely(p2: false);
 		if (m_recItemPool == null)
 		{
 			m_recItemPool = m_recItemPrefabRoot.GetOrAddComponent<EasyObjectPool>();
@@ -43,23 +43,23 @@ public class LTBFPanelRecGamePlayUIController : LTBFPanelBaseUIController
 		m_recItemPool.CreatePools();
 	}
 
-	public void InitRecInfo(List<BackFlowRecommendItemInfo> _1)
+	public void InitRecInfo(List<BackFlowRecommendItemInfo> p1)
 	{
-		m_initRecQueue = new Queue<BackFlowRecommendItemInfo>(_1);
+		m_initRecQueue = new Queue<BackFlowRecommendItemInfo>(p1);
 	}
 
-	public override void UpdatePanel(ConfigDataBackFlowActivity _1, bool _1)
+	public override void UpdatePanel(ConfigDataBackFlowActivity p1, bool p2)
 	{
-		base.UpdatePanel(_1, _1);
-		RefreshRecItemsInfo(_1);
+		base.UpdatePanel(p1, p2);
+		RefreshRecItemsInfo(p2);
 	}
 
-	private void OnRecItemCreate(string _1, GameObject _1)
+	private void OnRecItemCreate(string p1, GameObject p2)
 	{
-		GameObjectUtility.AddControllerToGameObject<LTBFPanelRecItemUICtrl>(_1).ActionOnRecItemChange = OnRecItemChange;
+		GameObjectUtility.AddControllerToGameObject<LTBFPanelRecItemUICtrl>(p2).ActionOnRecItemChange = OnRecItemChange;
 	}
 
-	private void RefreshRecItemsInfo(bool _1)
+	private void RefreshRecItemsInfo(bool p1)
 	{
 		if (m_initRecQueue == null)
 		{
@@ -76,9 +76,9 @@ public class LTBFPanelRecGamePlayUIController : LTBFPanelBaseUIController
 		}
 	}
 
-	private void OnRecItemChange(LTBFPanelRecItemUICtrl _1)
+	private void OnRecItemChange(LTBFPanelRecItemUICtrl p1)
 	{
-		int num = m_showingRecList.FindIndex((BackFlowRecommendItemInfo backFlowRecommendItemInfo2) => backFlowRecommendItemInfo2 == _1.RecItemInfo);
+		int num = m_showingRecList.FindIndex((BackFlowRecommendItemInfo backFlowRecommendItemInfo2) => backFlowRecommendItemInfo2 == p1.RecItemInfo);
 		if (num < 0)
 		{
 			Debug.LogError("recItemInfo not found!");
@@ -92,6 +92,6 @@ public class LTBFPanelRecGamePlayUIController : LTBFPanelBaseUIController
 		BackFlowRecommendItemInfo backFlowRecommendItemInfo = m_initRecQueue.Dequeue();
 		m_initRecQueue.Enqueue(m_showingRecList.get_Item(num));
 		m_showingRecList.set_Item(num, backFlowRecommendItemInfo);
-		_1.UpdateRecItemInfo(backFlowRecommendItemInfo);
+		p1.UpdateRecItemInfo(backFlowRecommendItemInfo);
 	}
 }

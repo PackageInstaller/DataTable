@@ -40,12 +40,12 @@ public class ComposeEnchantSelectUIController : UIControllerBase
 		m_infoScrollView.normalizedPosition = Vector2.one;
 	}
 
-	private void EventOnClickCb(ComposeEnchantSelectItemUIController _1)
+	private void EventOnClickCb(ComposeEnchantSelectItemUIController p1)
 	{
-		if (_1.IsActive)
+		if (p1.IsActive)
 		{
 			m_panelStateCtrl.SetToUIStateExtra("Close");
-			m_panelStateCtrl.SetActiveSafely(_1: false);
+			m_panelStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -54,14 +54,14 @@ public class ComposeEnchantSelectUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_closeButton.onClick.AddListener(OnCloeCb);
 		m_equiptSuitPool.Setup(m_item.gameObject, m_content);
-		m_item.SetActiveSafely(_1: false);
+		m_item.SetActiveSafely(p2: false);
 		m_cancelButton.onClick.AddListener(OnCanCelCb);
 	}
 
 	private void OnCloeCb()
 	{
 		m_panelStateCtrl.SetToUIStateExtra("Close");
-		m_panelStateCtrl.SetActiveSafely(_1: false);
+		m_panelStateCtrl.SetActiveSafely(p2: false);
 		if (EventOnCloseCb != null)
 		{
 			EventOnCloseCb();
@@ -71,6 +71,6 @@ public class ComposeEnchantSelectUIController : UIControllerBase
 	private void OnCanCelCb()
 	{
 		m_panelStateCtrl.SetToUIStateExtra("Close");
-		m_panelStateCtrl.SetActiveSafely(_1: false);
+		m_panelStateCtrl.SetActiveSafely(p2: false);
 	}
 }

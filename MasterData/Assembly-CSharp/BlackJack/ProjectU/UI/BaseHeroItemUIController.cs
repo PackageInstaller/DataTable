@@ -25,9 +25,9 @@ public abstract class BaseHeroItemUIController : UIControllerBase
 
 	public event Action<BaseHeroItemUIController> EventOnHeroItemClick;
 
-	public virtual void InitByHeroInfo(IHeroItemInfo _1)
+	public virtual void InitByHeroInfo(IHeroItemInfo p1)
 	{
-		m_heroItemInfo = _1;
+		m_heroItemInfo = p1;
 		SetHeroNameTxt();
 		SetHeroIcon();
 		SetHeroJobIcon();
@@ -46,7 +46,7 @@ public abstract class BaseHeroItemUIController : UIControllerBase
 		});
 	}
 
-	public virtual void SetSelect(bool _1)
+	public virtual void SetSelect(bool p1)
 	{
 	}
 
@@ -95,11 +95,11 @@ public abstract class BaseHeroItemUIController : UIControllerBase
 		}
 	}
 
-	protected virtual void SetRarity(Rarity _1)
+	protected virtual void SetRarity(Rarity p1)
 	{
 	}
 
-	protected virtual void SetStar(int _1)
+	protected virtual void SetStar(int p1)
 	{
 	}
 }

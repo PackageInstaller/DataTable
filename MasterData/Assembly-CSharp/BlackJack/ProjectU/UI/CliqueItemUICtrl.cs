@@ -41,48 +41,48 @@ public sealed class CliqueItemUICtrl : UIControllerBase
 		m_CliqueBtn.onClick.AddListener(OnClick);
 	}
 
-	public void SetCollapse(bool _1)
+	public void SetCollapse(bool p1)
 	{
 		if (!m_bIsLock)
 		{
-			if (_1)
+			if (p1)
 			{
-				m_uiDirState.SetToUIStateExtra("Left", true);
+				m_uiDirState.SetToUIStateExtra("Left", p2: true);
 			}
 			else
 			{
-				m_uiDirState.SetToUIStateExtra("Right", true);
+				m_uiDirState.SetToUIStateExtra("Right", p2: true);
 			}
 		}
 	}
 
-	public void Show(ConfigDataCliqueManual _1, bool _1 = false)
+	public void Show(ConfigDataCliqueManual p1, bool p2 = false)
 	{
 		RedPointComponent component = GetComponent<RedPointComponent>();
 		if (component != null)
 		{
-			component._0024Gpb(0, _1.ID.ToString());
-			component._0024Fpb();
+			component._0024oPb(0, p1.ID.ToString());
+			component._0024nPb();
 		}
-		if (_1)
+		if (p2)
 		{
-			m_uiState.SetToUIStateExtra("Unknow", true);
-			m_CliqueIcon.sprite = AssetUtility.GetAsset<Sprite>(_1.Icon);
+			m_uiState.SetToUIStateExtra("Unknow", p2: true);
+			m_CliqueIcon.sprite = AssetUtility.GetAsset<Sprite>(p1.Icon);
 		}
 		else
 		{
-			m_uiState.SetToUIStateExtra("Normal", true);
-			string text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+			m_uiState.SetToUIStateExtra("Normal", p2: true);
+			string text = ConfigDataUtils._0024Shb(p1.NameStrKey);
 			if (string.IsNullOrEmpty(text))
 			{
-				text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+				text = ConfigDataUtils._0024Shb(p1.NameStrKey);
 			}
 			m_CliqueNameTxt.text = text;
 			m_BigTxt.text = text.Substring(0, 1);
-			m_CliqueIcon.sprite = AssetUtility.GetAsset<Sprite>(_1.Icon);
+			m_CliqueIcon.sprite = AssetUtility.GetAsset<Sprite>(p1.Icon);
 		}
-		m_Cfg = _1;
-		m_bIsLock = _1;
+		m_Cfg = p1;
+		m_bIsLock = p2;
 	}
 
 	private void OnClick()

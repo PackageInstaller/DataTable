@@ -8,10 +8,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class OldWorldClassicDataSection : OldWorldClassicDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		OldWorldClassicDataSectionNtf oldWorldClassicDataSectionNtf = _1 as OldWorldClassicDataSectionNtf;
+		OldWorldClassicDataSectionNtf oldWorldClassicDataSectionNtf = p1 as OldWorldClassicDataSectionNtf;
 		m_weeklyCurrencyGet = oldWorldClassicDataSectionNtf.WeeklyCurrencyGet;
 		foreach (int item in oldWorldClassicDataSectionNtf.WeeklyTreasureBoxGet)
 		{
@@ -27,6 +27,6 @@ public sealed class OldWorldClassicDataSection : OldWorldClassicDataSectionBase,
 			m_openFunctionTypeOnWeeklyRefresh.Add(list);
 		}
 		m_lastCurrencyRefreshTime = new DateTime(oldWorldClassicDataSectionNtf.LastCurrencyRefreshTime);
-		_0024Kcb((ushort)oldWorldClassicDataSectionNtf.Version, (ushort)oldWorldClassicDataSectionNtf.Version);
+		_0024PCb((ushort)oldWorldClassicDataSectionNtf.Version, (ushort)oldWorldClassicDataSectionNtf.Version);
 	}
 }

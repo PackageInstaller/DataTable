@@ -68,9 +68,9 @@ public sealed class FestivalUIController : UIControllerBase
 
 	public event Action<FestivalUIItemBaseController> EventFunType;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -117,7 +117,7 @@ public sealed class FestivalUIController : UIControllerBase
 
 	private void UpdateBottomUI()
 	{
-		string text = GameStaticVar.gamePlayer._0024tiD().Substring(0, 1) + ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringFestivalTip1);
+		string text = GameStaticVar.gamePlayer._0024vjD().Substring(0, 1) + ConfigDataUtils._0024thb(StringTableId.StringTableId_SpringFestivalTip1);
 		m_playNameTxt.text = text;
 		ILBSpringFestivalOperationalBase festivalInfo = FestivalUtility.GetFestivalInfo();
 		if (festivalInfo == null)
@@ -125,23 +125,23 @@ public sealed class FestivalUIController : UIControllerBase
 			Debug.LogError("================ UpdateBottomUI UpdateBottomUI");
 			return;
 		}
-		int num = festivalInfo._0024rje();
-		int maxLevel = ConfigDataFestiveValueInfo.GetMaxLevel(num);
-		m_textNum.text = $"({festivalInfo._0024sje()}/{maxLevel})";
-		ConfigDataFestiveValueInfo config = ConfigDataFestiveValueInfo.GetConfig(num, festivalInfo._0024sje());
-		Debug.LogWarning("info.GetFestiveValue()  " + festivalInfo._0024Rje());
+		int p = festivalInfo._0024gKe();
+		int maxLevel = ConfigDataFestiveValueInfo.GetMaxLevel(p);
+		m_textNum.text = $"({festivalInfo._0024hKe()}/{maxLevel})";
+		ConfigDataFestiveValueInfo config = ConfigDataFestiveValueInfo.GetConfig(p, festivalInfo._0024hKe());
+		Debug.LogWarning("info.GetFestiveValue()  " + festivalInfo._0024GKe());
 		m_expBar.value = 0f;
-		if (festivalInfo._0024sje() == maxLevel)
+		if (festivalInfo._0024hKe() == maxLevel)
 		{
-			ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(num);
-			m_bloodText.text = festivalInfo._0024Rje() + "/" + configDataSpringFestivalInfo.DecorateBoxNeedFestiveValue;
-			float value = ((configDataSpringFestivalInfo.DecorateBoxNeedFestiveValue > 0) ? Mathf.Clamp01((float)festivalInfo._0024Rje() / (float)configDataSpringFestivalInfo.DecorateBoxNeedFestiveValue) : 0f);
+			ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(p);
+			m_bloodText.text = festivalInfo._0024GKe() + "/" + configDataSpringFestivalInfo.DecorateBoxNeedFestiveValue;
+			float value = ((configDataSpringFestivalInfo.DecorateBoxNeedFestiveValue > 0) ? Mathf.Clamp01((float)festivalInfo._0024GKe() / (float)configDataSpringFestivalInfo.DecorateBoxNeedFestiveValue) : 0f);
 			m_expBar.value = value;
 		}
 		else if (config != null)
 		{
-			m_bloodText.text = festivalInfo._0024Rje() + "/" + config.NeedFestiveValue;
-			float value2 = ((config.NeedFestiveValue > 0) ? Mathf.Clamp01((float)festivalInfo._0024Rje() / (float)config.NeedFestiveValue) : 0f);
+			m_bloodText.text = festivalInfo._0024GKe() + "/" + config.NeedFestiveValue;
+			float value2 = ((config.NeedFestiveValue > 0) ? Mathf.Clamp01((float)festivalInfo._0024GKe() / (float)config.NeedFestiveValue) : 0f);
 			m_expBar.value = value2;
 		}
 		else
@@ -154,7 +154,7 @@ public sealed class FestivalUIController : UIControllerBase
 			bool flag = FestivalUtility.CanReceiveReward(out var _);
 			component.SetToUIStateExtra(flag ? "CanGot" : "Normal");
 		}
-		IEnumerable<ReceiveWordInfo> enumerable = GameStaticVar.gamePlayer._0024RuD();
+		IEnumerable<ReceiveWordInfo> enumerable = GameStaticVar.gamePlayer._0024TvD();
 		bool flag2 = enumerable == null || !enumerable.Any();
 		FestivalUIItemBaseController wordItem = GetWordItem();
 		wordItem.SetActiveSafely(!flag2);
@@ -164,26 +164,26 @@ public sealed class FestivalUIController : UIControllerBase
 		}
 	}
 
-	private void CtrlOnOnClickCb(FestivalUIItemBaseController _1)
+	private void CtrlOnOnClickCb(FestivalUIItemBaseController p1)
 	{
 		if (EventFunType != null)
 		{
-			EventFunType(_1);
+			EventFunType(p1);
 		}
 	}
 
 	private void UpdateCharName()
 	{
-		List<ReceiveWordInfo> list = GameStaticVar.gamePlayer._0024RuD().ToList();
+		List<ReceiveWordInfo> list = GameStaticVar.gamePlayer._0024TvD().ToList();
 		m_charNamePool.Deactive();
 		bool flag = false;
 		foreach (ReceiveWordInfo item in list)
 		{
-			bool  = false;
-			string text;
+			bool p = false;
+			string p2;
 			if (item.m_source == ReceiveWordSource.System && !flag)
 			{
-				text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringFestivalTip5);
+				p2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_SpringFestivalTip5);
 				flag = true;
 			}
 			else
@@ -193,9 +193,9 @@ public sealed class FestivalUIController : UIControllerBase
 				{
 					continue;
 				}
-				text = userById.Name;
+				p2 = userById.Name;
 			}
-			m_charNamePool.Allocate(out ).ShowName(text);
+			m_charNamePool.Allocate(out p).ShowName(p2);
 		}
 	}
 

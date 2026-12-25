@@ -14,15 +14,15 @@ public sealed class TaiWuXiShuaiDataSection : TaiWuXiShuaiDataSectionBase, IClie
 		m_serverUtcOffsetHours = 0.0;
 	}
 
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		TaiWuXiShuaiDataSectionNtf taiWuXiShuaiDataSectionNtf = _1 as TaiWuXiShuaiDataSectionNtf;
-		_0024Kcb((ushort)taiWuXiShuaiDataSectionNtf.Version, (ushort)taiWuXiShuaiDataSectionNtf.Version);
+		TaiWuXiShuaiDataSectionNtf taiWuXiShuaiDataSectionNtf = p1 as TaiWuXiShuaiDataSectionNtf;
+		_0024PCb((ushort)taiWuXiShuaiDataSectionNtf.Version, (ushort)taiWuXiShuaiDataSectionNtf.Version);
 		m_serverUtcOffsetHours = taiWuXiShuaiDataSectionNtf.ServerUtcOffsetHours;
 		foreach (ProTaiWuXiShuaiEntryInfo entry in taiWuXiShuaiDataSectionNtf.Entries)
 		{
-			TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = PBTransformer._0024LfB(entry);
+			TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = PBTransformer._0024tFB(entry);
 			if (taiWuXiShuaiEntryInfo != null)
 			{
 				m_entryInfos.set_Item(taiWuXiShuaiEntryInfo.EntryId, taiWuXiShuaiEntryInfo);

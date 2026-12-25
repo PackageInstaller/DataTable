@@ -18,13 +18,13 @@ public class ActionProcessSummon : ActionProcess
 
 	public Grid2D? m_rushDestLocation;
 
-	public ActionProcessSummon(int _1)
-		: base(_1)
+	public ActionProcessSummon(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_Summon;
 	}
 
-	protected override BattleActorBase _0024Jgd()
+	protected override BattleActorBase _0024Lhd()
 	{
 		return m_actor;
 	}
@@ -34,7 +34,7 @@ public class ActionProcessSummon : ActionProcess
 		Grid2D grid2D = Grid2D.Null;
 		if (m_actor != null)
 		{
-			grid2D = m_actor._0024SFC()._0024DH();
+			grid2D = m_actor._0024oGC()._0024DH();
 		}
 		return string.Format("{0}, grid:{1}, face:{2}, fixedDir:{3}", base.ToString(), grid2D, m_faced.HasValue ? m_faced.Value.ToString() : "(0,0)", m_fixedDir.HasValue ? m_fixedDir.Value.ToString() : "(0,0)");
 	}

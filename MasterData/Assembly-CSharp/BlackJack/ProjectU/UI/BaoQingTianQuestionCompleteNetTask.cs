@@ -12,11 +12,11 @@ public class BaoQingTianQuestionCompleteNetTask : NetWorkTaskBase
 
 	private List<int> m_clueIds;
 
-	public BaoQingTianQuestionCompleteNetTask(int _1, int _1, List<int> _1)
+	public BaoQingTianQuestionCompleteNetTask(int p1, int p2, List<int> p3)
 	{
-		m_caseId = _1;
-		m_questionId = _1;
-		m_clueIds = _1;
+		m_caseId = p1;
+		m_questionId = p2;
+		m_clueIds = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,9 +44,9 @@ public class BaoQingTianQuestionCompleteNetTask : NetWorkTaskBase
 		return GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().SendBaoQingTianQuestionCompleteReq(m_caseId, m_questionId, m_clueIds);
 	}
 
-	protected void OnQuestionCompleteAck(int _1)
+	protected void OnQuestionCompleteAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

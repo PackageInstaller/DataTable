@@ -2,8 +2,8 @@ namespace BlackJack.ProjectU.UI;
 
 public class PeakArenaHeroDetailsUITask : UITask
 {
-	public PeakArenaHeroDetailsUITask(string _1)
-		: base(_1)
+	public PeakArenaHeroDetailsUITask(string p1)
+		: base(p1)
 	{
 	}
 }

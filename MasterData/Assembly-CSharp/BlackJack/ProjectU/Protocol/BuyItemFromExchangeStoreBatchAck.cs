@@ -80,14 +80,14 @@ public sealed class BuyItemFromExchangeStoreBatchAck : IMessage<BuyItemFromExcha
 	}
 
 	[DebuggerNonUserCode]
-	public BuyItemFromExchangeStoreBatchAck(BuyItemFromExchangeStoreBatchAck _1)
+	public BuyItemFromExchangeStoreBatchAck(BuyItemFromExchangeStoreBatchAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		StoreId_ = _1.StoreId_;
-		StoreItemInfos_ = _1.StoreItemInfos_.Clone();
-		ChangedItems_ = _1.ChangedItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		StoreId_ = p1.StoreId_;
+		StoreItemInfos_ = p1.StoreItemInfos_.Clone();
+		ChangedItems_ = p1.ChangedItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class BuyItemFromExchangeStoreBatchAck : IMessage<BuyItemFromExcha
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BuyItemFromExchangeStoreBatchAck);
+		return Equals(p1 as BuyItemFromExchangeStoreBatchAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BuyItemFromExchangeStoreBatchAck _1)
+	public bool Equals(BuyItemFromExchangeStoreBatchAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (StoreId != _1.StoreId)
+		if (StoreId != p1.StoreId)
 		{
 			return false;
 		}
-		if (!StoreItemInfos_.Equals(_1.StoreItemInfos_))
+		if (!StoreItemInfos_.Equals(p1.StoreItemInfos_))
 		{
 			return false;
 		}
-		if (!ChangedItems_.Equals(_1.ChangedItems_))
+		if (!ChangedItems_.Equals(p1.ChangedItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class BuyItemFromExchangeStoreBatchAck : IMessage<BuyItemFromExcha
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (StoreId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(StoreId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(StoreId);
 		}
-		StoreItemInfos_.WriteTo(_1, _repeated_StoreItemInfos_codec);
-		ChangedItems_.WriteTo(_1, _repeated_ChangedItems_codec);
+		StoreItemInfos_.WriteTo(p1, _repeated_StoreItemInfos_codec);
+		ChangedItems_.WriteTo(p1, _repeated_ChangedItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,46 +202,46 @@ public sealed class BuyItemFromExchangeStoreBatchAck : IMessage<BuyItemFromExcha
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BuyItemFromExchangeStoreBatchAck _1)
+	public void MergeFrom(BuyItemFromExchangeStoreBatchAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.StoreId != 0)
+			if (p1.StoreId != 0)
 			{
-				StoreId = _1.StoreId;
+				StoreId = p1.StoreId;
 			}
-			StoreItemInfos_.Add(_1.StoreItemInfos_);
-			ChangedItems_.Add(_1.ChangedItems_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			StoreItemInfos_.Add(p1.StoreItemInfos_);
+			ChangedItems_.Add(p1.ChangedItems_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				StoreId = _1.ReadInt32();
+				StoreId = p1.ReadInt32();
 				break;
 			case 26u:
-				StoreItemInfos_.AddEntriesFrom(_1, _repeated_StoreItemInfos_codec);
+				StoreItemInfos_.AddEntriesFrom(p1, _repeated_StoreItemInfos_codec);
 				break;
 			case 34u:
-				ChangedItems_.AddEntriesFrom(_1, _repeated_ChangedItems_codec);
+				ChangedItems_.AddEntriesFrom(p1, _repeated_ChangedItems_codec);
 				break;
 			}
 		}

@@ -8,8 +8,8 @@ public class ActionProcessSouShenFatigueDamage : ActionProcess
 
 	public int m_factor;
 
-	public ActionProcessSouShenFatigueDamage(int _1)
-		: base(_1)
+	public ActionProcessSouShenFatigueDamage(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SouShen_FatigueDamage;
 	}

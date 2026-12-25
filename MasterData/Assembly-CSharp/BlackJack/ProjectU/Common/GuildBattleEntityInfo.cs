@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBattleEntityInfo
 {
 	[CompilerGenerated]
-	private GuildBattleEntityStaticInfo _0024bIA;
+	private GuildBattleEntityStaticInfo _0024tIA;
 
 	[CompilerGenerated]
-	private GuildBattleEntityDynamicInfo _0024BIA;
+	private GuildBattleEntityDynamicInfo _0024TIA;
 
 	public GuildBattleEntityStaticInfo StaticInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024bIA;
+			return _0024tIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bIA = value;
+			_0024tIA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class GuildBattleEntityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BIA;
+			return _0024TIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BIA = value;
+			_0024TIA = value;
 		}
 	}
 }

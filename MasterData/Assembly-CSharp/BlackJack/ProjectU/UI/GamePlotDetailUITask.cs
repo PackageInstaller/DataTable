@@ -10,7 +10,7 @@ using Google.Protobuf.Collections;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class GamePlotDetailUITask(string _1) : UITask(typeof(GamePlotDetailUITask).Name)
+public sealed class GamePlotDetailUITask(string p1) : UITask(typeof(GamePlotDetailUITask).Name)
 {
 	private static readonly string ParamKey_ItemId = "ParamKey_ItemId";
 
@@ -47,18 +47,18 @@ public sealed class GamePlotDetailUITask(string _1) : UITask(typeof(GamePlotDeta
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GamePlotDetailUITask StartUITask(UIIntent _1, int _1, bool _1 = true)
+	public static GamePlotDetailUITask StartUITask(UIIntent p1, int p2, bool p3 = true)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "GamePlotDetailUITask");
-		uIIntentReturnable.SetParam(ParamKey_ItemId, _1);
-		uIIntentReturnable.SetParam(ParamKey_SkipNetReq, _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as GamePlotDetailUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "GamePlotDetailUITask");
+		uIIntentReturnable.SetParam(ParamKey_ItemId, p2);
+		uIIntentReturnable.SetParam(ParamKey_SkipNetReq, p3);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as GamePlotDetailUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -76,10 +76,10 @@ public sealed class GamePlotDetailUITask(string _1) : UITask(typeof(GamePlotDeta
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -93,9 +93,9 @@ public sealed class GamePlotDetailUITask(string _1) : UITask(typeof(GamePlotDeta
 		{
 			return;
 		}
-		new GamePloEntryNetTask(GamePlotUtil.GetEntryIdByStorySumItemId(m_itemId)).Send((GamePloEntryNetTask gamePloEntryNetTask) =>
+		new GamePloEntryNetTask(GamePlotUtil.GetEntryIdByStorySumItemId(m_itemId)).Send((GamePloEntryNetTask p1) =>
 		{
-			if (gamePloEntryNetTask.Result == 0 && m_mainCtrl != null)
+			if (p1.Result == 0 && m_mainCtrl != null)
 			{
 				m_mainCtrl.FillDetailInfo(m_itemId);
 			}
@@ -165,9 +165,9 @@ public sealed class GamePlotDetailUITask(string _1) : UITask(typeof(GamePlotDeta
 		{
 			return;
 		}
-		if (configDataStorySumItemInfo.OpenCondition != null && configDataStorySumItemInfo.OpenCondition.Count > 0 && !GameStaticVar.gamePlayer._0024aPD(configDataStorySumItemInfo.OpenCondition, out var ))
+		if (configDataStorySumItemInfo.OpenCondition != null && configDataStorySumItemInfo.OpenCondition.Count > 0 && !GameStaticVar.gamePlayer._0024cQD(configDataStorySumItemInfo.OpenCondition, out var p))
 		{
-			switch ()
+			switch (p)
 			{
 			case 3108:
 			{
@@ -180,12 +180,12 @@ public sealed class GamePlotDetailUITask(string _1) : UITask(typeof(GamePlotDeta
 			}
 			case 2006:
 			{
-				int p = configDataStorySumItemInfo.OpenCondition.FirstOrDefault((ConditionInfo conditionInfo) => conditionInfo.CondType == ConditionType.ConditionType_PlayerLevel).P1;
-				TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_GamePlotPlayerLevelLimit.GetString(), p));
+				int p2 = configDataStorySumItemInfo.OpenCondition.FirstOrDefault((ConditionInfo conditionInfo) => conditionInfo.CondType == ConditionType.ConditionType_PlayerLevel).P1;
+				TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_GamePlotPlayerLevelLimit.GetString(), p2));
 				break;
 			}
 			default:
-				TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
+				TipWindowUITask.ShowTipWindow(p, TipWindowUITask.TipType.Normal);
 				break;
 			}
 			return;
@@ -201,33 +201,44 @@ public sealed class GamePlotDetailUITask(string _1) : UITask(typeof(GamePlotDeta
 		{
 			m_prevIntent = CurrentIntent
 		};
-		if (gameFuncType == GameFunctionType.GameFunctionType_WorldMapChapter)
+		switch (gameFuncType)
 		{
-			List<int> list = configDataStorySumItemInfo.FunParam.Select((SSItemParam sSItemParam) => sSItemParam.Key).ToList();
-			windowJumpIntent.PushParam(list);
-			WindowJump.JumpTo(configDataStorySumItemInfo.GameFunType, windowJumpIntent, _1: true, Stop);
+		case GameFunctionType.GameFunctionType_WorldMapChapter:
+		{
+			List<int> p3 = configDataStorySumItemInfo.FunParam.Select((SSItemParam sSItemParam) => sSItemParam.Key).ToList();
+			windowJumpIntent.PushParam(p3);
+			WindowJump.JumpTo(configDataStorySumItemInfo.GameFunType, windowJumpIntent, p3: true, Stop);
+			break;
 		}
-		else
+		case GameFunctionType.GameFunctionType_UnrealSea:
 		{
+			int num = 0;
+			num = ((configDataStorySumItemInfo.FunParam.Count <= 0) ? configDataStorySumItemInfo.JumpGameFunType.get_Item(0).P1 : configDataStorySumItemInfo.FunParam.get_Item(0).Key);
+			windowJumpIntent.PushParam(num);
+			WindowJump.JumpTo(gameFuncType, windowJumpIntent, p3: true, Stop);
+			break;
+		}
+		default:
 			windowJumpIntent.PushParam(configDataStorySumItemInfo.JumpGameFunType.get_Item(0).P1);
 			windowJumpIntent.PushParam(configDataStorySumItemInfo.JumpGameFunType.get_Item(0).P2);
 			windowJumpIntent.PushParam(configDataStorySumItemInfo.JumpGameFunType.get_Item(0).P3);
-			WindowJump.JumpTo(gameFuncType, windowJumpIntent, _1: true, Stop);
+			WindowJump.JumpTo(gameFuncType, windowJumpIntent, p3: true, Stop);
+			break;
 		}
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
 		m_skipNetReq = false;
-		if (_1 is UIIntentReturnable uIIntentReturnable)
+		if (p1 is UIIntentReturnable uIIntentReturnable)
 		{
-			if (uIIntentReturnable.TryGetParam(ParamKey_ItemId, out var _2))
+			if (uIIntentReturnable.TryGetParam(ParamKey_ItemId, out var p2))
 			{
-				m_itemId = (int)_2;
+				m_itemId = (int)p2;
 			}
-			if (uIIntentReturnable.TryGetParam(ParamKey_SkipNetReq, out var _3))
+			if (uIIntentReturnable.TryGetParam(ParamKey_SkipNetReq, out var p3))
 			{
-				m_skipNetReq = (bool)_3;
+				m_skipNetReq = (bool)p3;
 				uIIntentReturnable.RemoveParam(ParamKey_SkipNetReq);
 			}
 		}

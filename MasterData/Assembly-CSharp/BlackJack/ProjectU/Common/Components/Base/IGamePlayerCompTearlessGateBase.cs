@@ -4,27 +4,27 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompTearlessGateBase : IGamePlayerComp, IGamePlayerTearlessGateBase
 {
-	void _0024XNe();
+	void _0024Mpe();
 
-	Dictionary<int, int> _0024yNe(Grid2D _1, int _1);
+	Dictionary<int, int> _0024npe(Grid2D p1, int p2);
 
-	void _0024YNe(Grid2D _1, List<int> _1, List<int> _1);
+	void _0024Npe(Grid2D p1, List<int> p2, List<int> p3);
 
-	void _0024joe();
+	void _0024ype();
 
-	void _0024Joe(int _1);
+	void _0024Ype(int p1);
 
-	void _0024koe(int _1);
+	void _0024zpe(int p1);
 
-	void _0024Koe(Grid2D _1, int _1);
+	void _0024Zpe(Grid2D p1, int p2);
 
-	void _0024loe(Grid2D _1);
+	void _0024aPe(Grid2D p1);
 
-	void _0024Loe(int _1);
+	void _0024APe(int p1);
 
-	void _0024moe();
+	void _0024bPe();
 
-	void _0024Moe();
+	void _0024BPe();
 
-	void _0024noe(int _1, int _1);
+	void _0024cPe(int p1, int p2);
 }

@@ -7,34 +7,34 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateGridInfo : IGrid
 {
 	[CompilerGenerated]
-	private Grid2D _0024KTA;
+	private Grid2D _0024DuA;
 
 	[CompilerGenerated]
-	private int _0024lTA;
+	private int _0024euA;
 
 	[CompilerGenerated]
-	private TearlessGateGridState _0024LTA;
+	private TearlessGateGridState _0024EuA;
 
 	[CompilerGenerated]
-	private int _0024mTA;
+	private int _0024fuA;
 
 	[CompilerGenerated]
-	private TearlessGateGridType _0024MTA;
+	private TearlessGateGridType _0024FuA;
 
 	[CompilerGenerated]
-	private TearlessGateGridFlag _0024nTA;
+	private TearlessGateGridFlag _0024guA;
 
 	public Grid2D Pos
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024KTA;
+			return _0024DuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KTA = value;
+			_0024DuA = value;
 		}
 	}
 
@@ -43,12 +43,12 @@ public class TearlessGateGridInfo : IGrid
 		[CompilerGenerated]
 		get
 		{
-			return _0024lTA;
+			return _0024euA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lTA = value;
+			_0024euA = value;
 		}
 	}
 
@@ -57,12 +57,12 @@ public class TearlessGateGridInfo : IGrid
 		[CompilerGenerated]
 		get
 		{
-			return _0024LTA;
+			return _0024EuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LTA = value;
+			_0024EuA = value;
 		}
 	}
 
@@ -71,12 +71,12 @@ public class TearlessGateGridInfo : IGrid
 		[CompilerGenerated]
 		get
 		{
-			return _0024mTA;
+			return _0024fuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mTA = value;
+			_0024fuA = value;
 		}
 	}
 
@@ -85,12 +85,12 @@ public class TearlessGateGridInfo : IGrid
 		[CompilerGenerated]
 		get
 		{
-			return _0024MTA;
+			return _0024FuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MTA = value;
+			_0024FuA = value;
 		}
 	}
 
@@ -99,43 +99,43 @@ public class TearlessGateGridInfo : IGrid
 		[CompilerGenerated]
 		get
 		{
-			return _0024nTA;
+			return _0024guA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nTA = value;
+			_0024guA = value;
 		}
 	}
 
-	public virtual bool _0024Qid()
+	public virtual bool _0024Sjd()
 	{
 		return false;
 	}
 
-	public bool _0024zmb()
+	public bool _0024fnb()
 	{
 		return (GridFlag & TearlessGateGridFlag.ForbidPlaceEvent) == 0;
 	}
 
-	public bool _0024Zmb()
+	public bool _0024Fnb()
 	{
 		return (GridFlag & TearlessGateGridFlag.CanSkip) > TearlessGateGridFlag.None;
 	}
 
-	public bool _0024aMb()
+	public bool _0024gnb()
 	{
 		return GridState == TearlessGateGridState.Complete;
 	}
 
-	public void _0024AMb(TearlessGateGridFlag _1)
+	public void _0024Gnb(TearlessGateGridFlag p1)
 	{
-		GridFlag |= _1;
+		GridFlag |= p1;
 	}
 
-	public void _0024bMb(TearlessGateGridFlag _1)
+	public void _0024hnb(TearlessGateGridFlag p1)
 	{
-		GridFlag &= ~_1;
+		GridFlag &= ~p1;
 	}
 
 	public override string ToString()
@@ -143,12 +143,12 @@ public class TearlessGateGridInfo : IGrid
 		return $"Pos:{Pos} GridType:{GridType} GridState:{GridState} EventId:{EventId} GridFlag:{GridFlag}";
 	}
 
-	public int _0024ueC()
+	public int _0024PfC()
 	{
 		return Pos.X;
 	}
 
-	public int _0024UeC()
+	public int _0024qfC()
 	{
 		return Pos.Y;
 	}

@@ -2,40 +2,40 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompFightCtx4Facilite : BattleActorCompFightCtx
 {
-	public BattleActorCompFightCtx4Facilite(IBattleActorCompOwner _1, int _1, int _1)
-		: base(_1, _1, _1)
+	public BattleActorCompFightCtx4Facilite(IBattleActorCompOwner p1, int p2, int p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public override void _0024DgC(DamageInfo _1)
+	public override void _0024zGC(DamageInfo p1)
 	{
 	}
 
-	public override int _0024egC(HealInfo _1, bool _1 = false)
-	{
-		return 0;
-	}
-
-	public override int _0024EgC(HealInfo _1)
+	public override int _0024ahC(HealInfo p1, bool p2 = false)
 	{
 		return 0;
 	}
 
-	public override void _0024fgC(BattleActorBase _1, DamageSourceInfo _1)
+	public override int _0024AhC(HealInfo p1)
+	{
+		return 0;
+	}
+
+	public override void _0024bhC(BattleActorBase p1, DamageSourceInfo p2)
 	{
 	}
 
-	public override bool _0024rfC()
+	public override bool _0024MgC()
 	{
 		return false;
 	}
 
-	protected override int _0024epC()
+	protected override int _0024CqC()
 	{
 		return 100;
 	}
 
-	protected override int _0024EpC()
+	protected override int _0024dqC()
 	{
 		return 100;
 	}

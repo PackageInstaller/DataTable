@@ -6,11 +6,11 @@ using BlackJack.ProjectU.Common.OperatorLog;
 
 namespace BlackJack.ProjectU.Common.Components.Base;
 
-public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GamePlayerCompBase(_1), IGamePlayerCompSouShenBase, IGamePlayerComp, IGamePlayerSouShenBase, IGameEventPipeListener, ICustomizedProviderForBattle, ISouShenProviderForBattle
+public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner p1) : GamePlayerCompBase(p1), IGamePlayerCompSouShenBase, IGamePlayerComp, IGamePlayerSouShenBase, IGameEventPipeListener, ICustomizedProviderForBattle, ISouShenProviderForBattle
 {
-	private DateTime _0024Ipb = DateTime.MinValue;
+	private DateTime _0024gPb = DateTime.MinValue;
 
-	private ISouShenDataContainerBase _0024jpb;
+	private ISouShenDataContainerBase _0024GPb;
 
 	protected IGamePlayerCompCharacterBase m_compCharacterBase;
 
@@ -34,9 +34,9 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 
 	protected IOperateLog m_operateLog;
 
-	private readonly List<int> _0024Jpb = new List<int>();
+	private readonly List<int> _0024hPb = new List<int>();
 
-	private Dictionary<int, SouShenGuildHallMonsterRefinerInfo> _0024kpb = new Dictionary<int, SouShenGuildHallMonsterRefinerInfo>();
+	private Dictionary<int, SouShenGuildHallMonsterRefinerInfo> _0024HPb = new Dictionary<int, SouShenGuildHallMonsterRefinerInfo>();
 
 	protected Dictionary<int, SouShenMissionNPCInfo> m_unlockGuildHallMissionNPCs = new Dictionary<int, SouShenMissionNPCInfo>();
 
@@ -53,83 +53,83 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		{
 			return false;
 		}
-		_0024jpb = _0024fQB()._0024HQd();
-		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
-		m_compPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compBattleBase = _0024fQB()._0024ypD<GamePlayerCompBattleBase>("Battle");
-		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
-		m_compMissionBase = _0024fQB()._0024ypD<IGamePlayerCompMissionBase>("Mission");
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compMailBase = _0024fQB()._0024ypD<IGamePlayerCompMailBase>("Mail");
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
-		m_compPipeBase._0024PsD(this);
+		_0024GPb = _0024NrB()._0024JRd();
+		m_compCharacterBase = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		m_compBagBase = _0024NrB()._0024aQD<IGamePlayerCompBagBase>("Bag");
+		m_compPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compBattleBase = _0024NrB()._0024aQD<GamePlayerCompBattleBase>("Battle");
+		m_compFuncOpenBase = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compConditionBase = _0024NrB()._0024aQD<IGamePlayerCompConditionBase>("Condition");
+		m_compMissionBase = _0024NrB()._0024aQD<IGamePlayerCompMissionBase>("Mission");
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compOperationalActivityBase = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compMailBase = _0024NrB()._0024aQD<IGamePlayerCompMailBase>("Mail");
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
+		m_compPipeBase._0024RtD(this);
 		m_compBasicCtxBase.EventOnDailyRefresh += () =>
 		{
 		};
-		m_compBagBase._0024BHD((BagItem bagItem) =>
+		m_compBagBase._0024DID((BagItem p1) =>
 		{
-			if (bagItem != null && bagItem.ItemConfig.FunParams.Count == 1)
+			if (p1 != null && p1.ItemConfig.FunParams.Count == 1)
 			{
-				int num = bagItem.ItemConfig.FunParams.get_Item(0);
+				int num = p1.ItemConfig.FunParams.get_Item(0);
 				ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(num);
 				if (configDataSouShenCardInfo == null || !configDataSouShenCardInfo.IsOriginalCard())
 				{
-					_0024HQB("[SouShen] OnOriginalCardAdd cardId:{0} not exist, or cardType == SouShenCardType_Character", num);
+					_0024qrB("[SouShen] OnOriginalCardAdd cardId:{0} not exist, or cardType == SouShenCardType_Character", num);
 				}
 				else
 				{
-					_0024jpb._0024tHE(num, configDataSouShenCardInfo.CardType, bagItem.m_count);
-					_0024gQB("[SouShen] OnOriginalCardAdd cardId:{0} cardType:{1} num:{2}", num, configDataSouShenCardInfo.CardType, bagItem.m_count);
-					_0024cIc(num, bagItem.m_count, 3);
+					_0024GPb._0024JjE(num, configDataSouShenCardInfo.CardType, p1.m_count);
+					_0024OrB("[SouShen] OnOriginalCardAdd cardId:{0} cardType:{1} num:{2}", num, configDataSouShenCardInfo.CardType, p1.m_count);
+					_0024qjc(num, p1.m_count, 3);
 				}
 			}
 		}, ItemType.ItemType_SouShenOriginalCard, 0);
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024Ikd(this);
-		m_compBattleBase._0024Jkd(this);
-		m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		m_compBattleBase._0024Kld(this);
+		m_compBattleBase._0024Lld(this);
+		m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase p1) =>
 		{
-			if (iLBOperationalActivityBase._0024QIe().ActivityType == OperationalActivityType.OperationalActivityType_SouShenActiveTask)
+			if (p1._0024Fke().ActivityType == OperationalActivityType.OperationalActivityType_SouShenActiveTask)
 			{
-				_0024Yne();
+				_0024NOe();
 			}
 		};
-		m_compOperationalActivityBase.EventOnOperationalActivityStarted += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		m_compOperationalActivityBase.EventOnOperationalActivityStarted += (ILBOperationalActivityBase p1) =>
 		{
-			if (iLBOperationalActivityBase._0024QIe().ActivityType == OperationalActivityType.OperationalActivityType_SouShenActiveTask)
+			if (p1._0024Fke().ActivityType == OperationalActivityType.OperationalActivityType_SouShenActiveTask)
 			{
-				_0024YIc(m_compBasicCtxBase._0024NTd());
+				_0024MJc(m_compBasicCtxBase._0024PUd());
 			}
 		};
 		return true;
 	}
 
-	public override bool _0024Kvd()
+	public override bool _0024Mwd()
 	{
-		if (!base._0024Kvd())
+		if (!base._0024Mwd())
 		{
 			return false;
 		}
-		_0024rIc();
-		_0024sIc();
-		_0024tIc();
+		_0024fJc();
+		_0024gJc();
+		_0024hJc();
 		return true;
 	}
 
-	public override void _0024ZVd()
+	public override void _0024Bxd()
 	{
-		base._0024ZVd();
+		base._0024Bxd();
 		if (m_compBasicCtxBase != null)
 		{
 			m_compBasicCtxBase.EventOnDailyRefresh -= () =>
@@ -138,21 +138,21 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		}
 		if (m_compBagBase != null)
 		{
-			m_compBagBase._0024cHD((BagItem bagItem) =>
+			m_compBagBase._0024eID((BagItem p1) =>
 			{
-				if (bagItem != null && bagItem.ItemConfig.FunParams.Count == 1)
+				if (p1 != null && p1.ItemConfig.FunParams.Count == 1)
 				{
-					int num = bagItem.ItemConfig.FunParams.get_Item(0);
+					int num = p1.ItemConfig.FunParams.get_Item(0);
 					ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(num);
 					if (configDataSouShenCardInfo == null || !configDataSouShenCardInfo.IsOriginalCard())
 					{
-						_0024HQB("[SouShen] OnOriginalCardAdd cardId:{0} not exist, or cardType == SouShenCardType_Character", num);
+						_0024qrB("[SouShen] OnOriginalCardAdd cardId:{0} not exist, or cardType == SouShenCardType_Character", num);
 					}
 					else
 					{
-						_0024jpb._0024tHE(num, configDataSouShenCardInfo.CardType, bagItem.m_count);
-						_0024gQB("[SouShen] OnOriginalCardAdd cardId:{0} cardType:{1} num:{2}", num, configDataSouShenCardInfo.CardType, bagItem.m_count);
-						_0024cIc(num, bagItem.m_count, 3);
+						_0024GPb._0024JjE(num, configDataSouShenCardInfo.CardType, p1.m_count);
+						_0024OrB("[SouShen] OnOriginalCardAdd cardId:{0} cardType:{1} num:{2}", num, configDataSouShenCardInfo.CardType, p1.m_count);
+						_0024qjc(num, p1.m_count, 3);
 					}
 				}
 			}, ItemType.ItemType_SouShenOriginalCard, 0);
@@ -161,325 +161,325 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		{
 			return;
 		}
-		m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity -= (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity -= (ILBOperationalActivityBase p1) =>
 		{
-			if (iLBOperationalActivityBase._0024QIe().ActivityType == OperationalActivityType.OperationalActivityType_SouShenActiveTask)
+			if (p1._0024Fke().ActivityType == OperationalActivityType.OperationalActivityType_SouShenActiveTask)
 			{
-				_0024Yne();
+				_0024NOe();
 			}
 		};
-		m_compOperationalActivityBase.EventOnOperationalActivityStarted -= (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		m_compOperationalActivityBase.EventOnOperationalActivityStarted -= (ILBOperationalActivityBase p1) =>
 		{
-			if (iLBOperationalActivityBase._0024QIe().ActivityType == OperationalActivityType.OperationalActivityType_SouShenActiveTask)
+			if (p1._0024Fke().ActivityType == OperationalActivityType.OperationalActivityType_SouShenActiveTask)
 			{
-				_0024YIc(m_compBasicCtxBase._0024NTd());
+				_0024MJc(m_compBasicCtxBase._0024PUd());
 			}
 		};
 	}
 
-	public override void _0024DUd(uint _1)
+	public override void _0024FVd(uint p1)
 	{
-		base._0024DUd(_1);
-		_0024Tic();
+		base._0024FVd(p1);
+		_0024Hjc();
 	}
 
-	private void _0024Tic()
+	private void _0024Hjc()
 	{
-		if (_0024Ipb == DateTime.MinValue)
+		if (_0024gPb == DateTime.MinValue)
 		{
-			_0024Ipb = _0024uic(_0024Ipb);
-			_0024cbD();
+			_0024gPb = _0024ijc(_0024gPb);
+			_0024ecD();
 		}
-		if (m_compBasicCtxBase._0024NTd() >= _0024Ipb)
+		if (m_compBasicCtxBase._0024PUd() >= _0024gPb)
 		{
-			_0024cbD();
-			_0024Ipb = _0024uic(_0024Ipb);
+			_0024ecD();
+			_0024gPb = _0024ijc(_0024gPb);
 		}
 	}
 
-	private DateTime _0024uic(DateTime _1)
+	private DateTime _0024ijc(DateTime p1)
 	{
-		if (_1 == DateTime.MinValue)
+		if (p1 == DateTime.MinValue)
 		{
-			return UnnaturalTimeCalculator._0024WMb(m_compBasicCtxBase._0024NTd(), ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardDay, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardHour);
+			return UnnaturalTimeCalculator._0024CNb(m_compBasicCtxBase._0024PUd(), ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardDay, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardHour);
 		}
-		return _1.AddDays(7.0);
+		return p1.AddDays(7.0);
 	}
 
-	protected virtual void _0024cbD()
+	protected virtual void _0024ecD()
 	{
 	}
 
-	public bool _0024iEe(SouShenAchieveType _1, out int _1)
+	public bool _0024QFe(SouShenAchieveType p1, out int p2)
 	{
-		_1 = 0;
-		if (_0024jEe(_1))
+		p2 = 0;
+		if (_0024RFe(p1))
 		{
-			_1 = 13856;
+			p2 = 13856;
 			return false;
 		}
-		ConfigDataSouShenAchieveTypeRewardInfo configDataSouShenAchieveTypeRewardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenAchieveTypeRewardInfo((int)_1);
+		ConfigDataSouShenAchieveTypeRewardInfo configDataSouShenAchieveTypeRewardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenAchieveTypeRewardInfo((int)p1);
 		if (configDataSouShenAchieveTypeRewardInfo == null)
 		{
-			_1 = -111;
+			p2 = -111;
 			return false;
 		}
-		if (_0024IEe(_1) < configDataSouShenAchieveTypeRewardInfo.NeedPoint)
+		if (_0024rFe(p1) < configDataSouShenAchieveTypeRewardInfo.NeedPoint)
 		{
-			_1 = 13855;
+			p2 = 13855;
 			return false;
 		}
 		return true;
 	}
 
-	public int _0024IEe(SouShenAchieveType _1)
+	public int _0024rFe(SouShenAchieveType p1)
 	{
-		return _0024jpb._0024AiE(_1);
+		return _0024GPb._0024rjE(p1);
 	}
 
-	public bool _0024jEe(SouShenAchieveType _1)
+	public bool _0024RFe(SouShenAchieveType p1)
 	{
-		return _0024jpb._0024ZHE(_1);
+		return _0024GPb._0024qjE(p1);
 	}
 
-	public bool _0024JEe(int _1, out int _1)
+	public bool _0024sFe(int p1, out int p2)
 	{
-		_1 = 0;
-		ConfigDataSouShenStoreSweepInfo configDataSouShenStoreSweepInfo = ConfigDataLoader.Instance.GetConfigDataSouShenStoreSweepInfo(_1);
+		p2 = 0;
+		ConfigDataSouShenStoreSweepInfo configDataSouShenStoreSweepInfo = ConfigDataLoader.Instance.GetConfigDataSouShenStoreSweepInfo(p1);
 		if (configDataSouShenStoreSweepInfo == null)
 		{
-			_1 = -111;
+			p2 = -111;
 			return false;
 		}
-		if (configDataSouShenStoreSweepInfo.ActivityID != 0 && m_compOperationalActivityBase._0024wYD(configDataSouShenStoreSweepInfo.ActivityID, ActivtyOpenLimitFlag.InOperation) == null)
+		if (configDataSouShenStoreSweepInfo.ActivityID != 0 && m_compOperationalActivityBase._0024yZD(configDataSouShenStoreSweepInfo.ActivityID, ActivtyOpenLimitFlag.InOperation) == null)
 		{
-			_1 = 5010;
+			p2 = 5010;
 			return false;
 		}
-		if (configDataSouShenStoreSweepInfo.UnlockMainProgress != 0 && !_0024MEe(configDataSouShenStoreSweepInfo.UnlockMainProgress))
+		if (configDataSouShenStoreSweepInfo.UnlockMainProgress != 0 && !_0024vFe(configDataSouShenStoreSweepInfo.UnlockMainProgress))
 		{
-			_1 = 13867;
+			p2 = 13867;
 			return false;
 		}
-		if (configDataSouShenStoreSweepInfo.UseEnergy > 0 && !m_compBasicCtxBase._0024ZiD(configDataSouShenStoreSweepInfo.UseEnergy))
+		if (configDataSouShenStoreSweepInfo.UseEnergy > 0 && !m_compBasicCtxBase._0024BJD(configDataSouShenStoreSweepInfo.UseEnergy))
 		{
-			_1 = 2005;
+			p2 = 2005;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024Uic(SouShenAchieveType _1)
+	protected void _0024Ijc(SouShenAchieveType p1)
 	{
-		_0024jpb._0024zHE(_1);
+		_0024GPb._0024PjE(p1);
 	}
 
-	protected void _0024vic(int _1)
+	protected void _0024jjc(int p1)
 	{
-		ConfigDataSouShenStoreSweepInfo configDataSouShenStoreSweepInfo = ConfigDataLoader.Instance.GetConfigDataSouShenStoreSweepInfo(_1);
+		ConfigDataSouShenStoreSweepInfo configDataSouShenStoreSweepInfo = ConfigDataLoader.Instance.GetConfigDataSouShenStoreSweepInfo(p1);
 		if (configDataSouShenStoreSweepInfo.PlayerExp > 0)
 		{
-			m_compBasicCtxBase._0024bjD(configDataSouShenStoreSweepInfo.PlayerExp, GameFunctionType.GameFunctionType_SouShen, _1.ToString());
+			m_compBasicCtxBase._0024dkD(configDataSouShenStoreSweepInfo.PlayerExp, GameFunctionType.GameFunctionType_SouShen, p1.ToString());
 		}
 		if (configDataSouShenStoreSweepInfo.UseEnergy > 0)
 		{
-			m_compBasicCtxBase._0024BjD(-configDataSouShenStoreSweepInfo.UseEnergy, GameFunctionType.GameFunctionType_SouShen, _1: false, _1.ToString());
+			m_compBasicCtxBase._0024DkD(-configDataSouShenStoreSweepInfo.UseEnergy, GameFunctionType.GameFunctionType_SouShen, p3: false, p1.ToString());
 		}
 	}
 
-	protected void _0024Vic(int _1)
+	protected void _0024Jjc(int p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataSouShenAchieveInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSouShenAchieveInfo())
 		{
-			if (item.Value.RelateMission == _1)
+			if (item.Value.RelateMission == p1)
 			{
 				ConfigDataSouShenAchieveRarityTypeInfo rarityConfCache = item.Value.RarityConfCache;
 				if (rarityConfCache != null)
 				{
-					_0024jpb._0024aiE(item.Value.AchieveType, _0024jpb._0024AiE(item.Value.AchieveType) + rarityConfCache.AchievePoint);
+					_0024GPb._0024QjE(item.Value.AchieveType, _0024GPb._0024rjE(item.Value.AchieveType) + rarityConfCache.AchievePoint);
 				}
 			}
 		}
 	}
 
-	public void _0024LEe(SouShenCardGroupInfo _1)
+	public void _0024uFe(SouShenCardGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		int num = _1._0024QLb();
+		int num = p1._0024Wmb();
 		if (num > 0)
 		{
 			ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(num);
 			if (configDataSouShenMonsterRefinerInfo != null)
 			{
-				IStaticActor staticActor = m_compCharacterBase._0024qmD(configDataSouShenMonsterRefinerInfo.CharacterId);
+				IStaticActor staticActor = m_compCharacterBase._0024snD(configDataSouShenMonsterRefinerInfo.CharacterId);
 				if (staticActor != null)
 				{
-					_1.MonsterRefinerSkinId = staticActor._0024NIC();
+					p1.MonsterRefinerSkinId = staticActor._0024JJC();
 				}
 			}
 		}
-		foreach (KeyValuePair<int, SouShenCardGroupCharacterInfo> characterCard in _1.CharacterCards)
+		foreach (KeyValuePair<int, SouShenCardGroupCharacterInfo> characterCard in p1.CharacterCards)
 		{
 			int key = characterCard.Key;
 			ConfigDataSouShenCharacterCardInfo configDataSouShenCharacterCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(key);
 			if (configDataSouShenCharacterCardInfo != null)
 			{
-				IStaticActor staticActor2 = m_compCharacterBase._0024qmD(configDataSouShenCharacterCardInfo.CharacterId);
+				IStaticActor staticActor2 = m_compCharacterBase._0024snD(configDataSouShenCharacterCardInfo.CharacterId);
 				if (staticActor2 != null)
 				{
-					characterCard.Value.SkinId = staticActor2._0024NIC();
+					characterCard.Value.SkinId = staticActor2._0024JJC();
 				}
 			}
 		}
 	}
 
-	protected SouShenCardGroupInfo _0024wic()
+	protected SouShenCardGroupInfo _0024kjc()
 	{
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		if (souShenGuildHallInfo == null)
 		{
 			return null;
 		}
-		SouShenCardGroupInfo souShenCardGroupInfo = _0024jpb._0024nHE(souShenGuildHallInfo.BattleSelectCardGroupId);
-		if (souShenCardGroupInfo == null || !souShenCardGroupInfo._0024iLb())
+		SouShenCardGroupInfo souShenCardGroupInfo = _0024GPb._0024DjE(souShenGuildHallInfo.BattleSelectCardGroupId);
+		if (souShenCardGroupInfo == null || !souShenCardGroupInfo._0024omb())
 		{
 			return null;
 		}
-		return souShenCardGroupInfo._0024hLb();
+		return souShenCardGroupInfo._0024nmb();
 	}
 
-	public bool _0024GEe(bool _1, int _1, int _1, out int _1)
+	public bool _0024pFe(bool p1, int p2, int p3, out int p4)
 	{
-		_1 = 0;
-		if (!_0024see(out _1))
+		p4 = 0;
+		if (!_0024AFe(out p4))
 		{
 			return false;
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024cbe())
 		{
-			_1 = 8946;
+			p4 = 8946;
 			return false;
 		}
-		int _2 = 0;
-		if (!_0024Wic(_1, _1, _1, _1: true, out var _, out _2, out _1))
+		int p5 = 0;
+		if (!_0024Kjc(p1, p2, p3, p4: true, out var _, out p5, out p4))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private bool _0024Wic(bool _1, int _1, int _1, bool _1, out BattleType _1, out int _1, out int _1)
+	private bool _0024Kjc(bool p1, int p2, int p3, bool p4, out BattleType p5, out int p6, out int p7)
 	{
-		_1 = 0;
-		_1 = BattleType.BattleType_None;
-		_1 = 0;
-		if (_1)
+		p7 = 0;
+		p5 = BattleType.BattleType_None;
+		p6 = 0;
+		if (p1)
 		{
-			SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+			SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 			if (souShenGuildHallInfo == null)
 			{
-				_1 = 13801;
+				p7 = 13801;
 				return false;
 			}
-			switch (_1)
+			switch (p2)
 			{
 			case 1:
 			{
-				_1 = BattleType.BattleType_SouShenBoss;
-				SouShenBossChallengeInfo souShenBossChallengeInfo = souShenGuildHallInfo._0024wLb(_1);
+				p5 = BattleType.BattleType_SouShenBoss;
+				SouShenBossChallengeInfo souShenBossChallengeInfo = souShenGuildHallInfo._0024cMb(p3);
 				if (souShenBossChallengeInfo == null)
 				{
-					_1 = 13838;
+					p7 = 13838;
 					return false;
 				}
 				if (!souShenBossChallengeInfo.Unlocked)
 				{
-					_1 = 13839;
+					p7 = 13839;
 					return false;
 				}
-				_1 = souShenBossChallengeInfo.BossChallengeInfoConf.BattleSceneId;
+				p6 = souShenBossChallengeInfo.BossChallengeInfoConf.BattleSceneId;
 				break;
 			}
 			case 2:
-				_1 = BattleType.BattleType_SouShenMonsterRefiner;
-				if (!_0024See(out _1))
+				p5 = BattleType.BattleType_SouShenMonsterRefiner;
+				if (!_0024bFe(out p7))
 				{
 					return false;
 				}
-				if (_1)
+				if (p4)
 				{
 					SouShenGuildHallMonsterRefinerInfo value = null;
-					if (!souShenGuildHallInfo.OnlinedMonsterRefiners.TryGetValue(_1, out value))
+					if (!souShenGuildHallInfo.OnlinedMonsterRefiners.TryGetValue(p3, out value))
 					{
-						_1 = 13840;
+						p7 = 13840;
 						return false;
 					}
-					_1 = value.GuildHallMonsterRefinerConf.BattleSceneId;
+					p6 = value.GuildHallMonsterRefinerConf.BattleSceneId;
 				}
 				else
 				{
-					SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = souShenGuildHallInfo._0024ULb(_1);
+					SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = souShenGuildHallInfo._0024AMb(p3);
 					if (souShenGuildHallMonsterRefinerInfo == null)
 					{
-						_1 = 13835;
+						p7 = 13835;
 						return false;
 					}
-					_1 = souShenGuildHallMonsterRefinerInfo.GuildHallMonsterRefinerConf.BattleSceneId;
+					p6 = souShenGuildHallMonsterRefinerInfo.GuildHallMonsterRefinerConf.BattleSceneId;
 				}
 				break;
 			default:
-				_1 = -33;
+				p7 = -33;
 				return false;
 			}
 		}
-		else if (!_0024FIc(_1, out _1, out _1, out _1))
+		else if (!_0024Tjc(p2, out p7, out p5, out p6))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024xic(bool _1, int _1, int _1)
+	protected void _0024ljc(bool p1, int p2, int p3)
 	{
-		BattleType _2 = BattleType.BattleType_None;
-		int _3 = 0;
+		BattleType p4 = BattleType.BattleType_None;
+		int p5 = 0;
 		int num = 0;
 		int num2 = 0;
 		int num3 = 0;
-		int _4 = 0;
-		int _5 = 0;
-		if (_1)
+		int p6 = 0;
+		int p7 = 0;
+		if (p1)
 		{
 			num = 1;
-			SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+			SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 			if (souShenGuildHallInfo == null)
 			{
 				return;
 			}
-			switch (_1)
+			switch (p2)
 			{
 			case 1:
 			{
-				_2 = BattleType.BattleType_SouShenBoss;
-				SouShenBossChallengeInfo souShenBossChallengeInfo = souShenGuildHallInfo._0024wLb(_1);
-				_3 = souShenBossChallengeInfo.BossChallengeInfoConf.BattleSceneId;
-				num2 = _1;
+				p4 = BattleType.BattleType_SouShenBoss;
+				SouShenBossChallengeInfo souShenBossChallengeInfo = souShenGuildHallInfo._0024cMb(p3);
+				p5 = souShenBossChallengeInfo.BossChallengeInfoConf.BattleSceneId;
+				num2 = p2;
 				num3 = souShenBossChallengeInfo.Id;
 				break;
 			}
 			case 2:
 			{
-				_2 = BattleType.BattleType_SouShenMonsterRefiner;
+				p4 = BattleType.BattleType_SouShenMonsterRefiner;
 				SouShenGuildHallMonsterRefinerInfo value = null;
-				souShenGuildHallInfo.OnlinedMonsterRefiners.TryGetValue(_1, out value);
-				_3 = value.GuildHallMonsterRefinerConf.BattleSceneId;
-				num2 = _1;
+				souShenGuildHallInfo.OnlinedMonsterRefiners.TryGetValue(p3, out value);
+				p5 = value.GuildHallMonsterRefinerConf.BattleSceneId;
+				num2 = p2;
 				num3 = value.ID;
-				_4 = value.ID;
+				p6 = value.ID;
 				m_operateLog.OutputSouShenLuanKong(souShenGuildHallInfo.DLCTime.DayPeriod, value.ID, 1, null, null, null, 0, 0);
 				break;
 			}
@@ -488,258 +488,258 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		else
 		{
 			num = 2;
-			num2 = _1;
-			_0024NEe(_1, out _2, out _3, out _4, out _5);
-			m_operateLog.OutputSouShenDitu(_1, SouShenDituStatus.StartBattle);
+			num2 = p2;
+			_0024wFe(p2, out p4, out p5, out p6, out p7);
+			m_operateLog.OutputSouShenDitu(p2, SouShenDituStatus.StartBattle);
 		}
-		m_operateLog.OutputSouShenDiTuFight(1, _2, _1 ? 1 : 2, (_5 > 0) ? 1 : 2, 0, null, null);
-		m_compBattleBase._0024JJd(_2, _3, num, num2, num3, _4, _5);
+		m_operateLog.OutputSouShenDiTuFight(1, p4, p1 ? 1 : 2, (p7 > 0) ? 1 : 2, 0, null, null);
+		m_compBattleBase._0024LKd(p4, p5, num, num2, num3, p6, p7);
 	}
 
-	protected int _0024Xic()
+	protected int _0024Ljc()
 	{
-		return m_compBattleBase._0024IJd(0);
+		return m_compBattleBase._0024KKd(0);
 	}
 
-	protected bool _0024yic()
+	protected bool _0024mjc()
 	{
-		return m_compBattleBase._0024IJd(1) == 1;
+		return m_compBattleBase._0024KKd(1) == 1;
 	}
 
-	protected int _0024Yic()
+	protected int _0024Mjc()
 	{
-		return m_compBattleBase._0024IJd(2);
+		return m_compBattleBase._0024KKd(2);
 	}
 
-	protected int _0024zic()
+	protected int _0024njc()
 	{
-		return m_compBattleBase._0024IJd(3);
+		return m_compBattleBase._0024KKd(3);
 	}
 
-	protected int _0024Zic()
+	protected int _0024Njc()
 	{
-		return m_compBattleBase._0024IJd(4);
+		return m_compBattleBase._0024KKd(4);
 	}
 
-	public int _0024mEe()
+	public int _0024UFe()
 	{
-		return m_compBattleBase._0024IJd(5);
+		return m_compBattleBase._0024KKd(5);
 	}
 
-	public bool _0024hEe(BattleRecord _1, out int _1)
+	public bool _0024PFe(BattleRecord p1, out int p2)
 	{
-		_1 = 0;
-		if (!_0024see(out _1))
+		p2 = 0;
+		if (!_0024AFe(out p2))
 		{
 			return false;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = -33;
+			p2 = -33;
 			return false;
 		}
-		int num = _0024Xic();
-		bool flag = _0024yic();
-		int num2 = _0024Yic();
-		int num3 = _0024zic();
-		int _2 = 0;
-		if (!_0024Wic(flag, num2, num3, _1: false, out var _3, out _2, out _1))
+		int num = _0024Ljc();
+		bool p3 = _0024mjc();
+		int p4 = _0024Mjc();
+		int p5 = _0024njc();
+		int p6 = 0;
+		if (!_0024Kjc(p3, p4, p5, p4: false, out var p7, out p6, out p2))
 		{
 			return false;
 		}
-		if (num != _1.m_battleSceneId || num != _2)
+		if (num != p1.m_battleSceneId || num != p6)
 		{
-			_1 = 1042;
+			p2 = 1042;
 			return false;
 		}
-		BattleType battleType = m_compBattleBase._0024iJd();
-		if (_3 != battleType)
+		BattleType battleType = m_compBattleBase._0024kKd();
+		if (p7 != battleType)
 		{
-			_1 = 1041;
+			p2 = 1041;
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024HEe(int _1)
+	public void _0024qFe(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			_0024Jpb.Clear();
+			_0024hPb.Clear();
 		}
-		else if (ConfigDataLoader.Instance.GetConfigDataSouShenCardCustomBuf(_1) != null && !_0024Jpb.Contains(_1))
+		else if (ConfigDataLoader.Instance.GetConfigDataSouShenCardCustomBuf(p1) != null && !_0024hPb.Contains(p1))
 		{
-			_0024Jpb.Add(_1);
+			_0024hPb.Add(p1);
 		}
 	}
 
-	protected void _0024aIc(SouShenBattleResultInfo _1)
+	protected void _0024ojc(SouShenBattleResultInfo p1)
 	{
-		if (_1.Param1 == 1)
+		if (p1.Param1 == 1)
 		{
-			_0024jpb._0024yHE(_1.Param2, _1.BattleDamage);
-			_0024gQB("[SouShen] GuildHallBattleFinishBase bossId:{0} ", _1.Param2);
+			_0024GPb._0024OjE(p1.Param2, p1.BattleDamage);
+			_0024OrB("[SouShen] GuildHallBattleFinishBase bossId:{0} ", p1.Param2);
 		}
 		else
 		{
-			if (_1.Param1 != 2)
+			if (p1.Param1 != 2)
 			{
 				return;
 			}
 			List<int> list = new List<int>();
-			if (_1.RollCardIds != null && _1.RollCardIds.Count > 0)
+			if (p1.RollCardIds != null && p1.RollCardIds.Count > 0)
 			{
-				list.AddRange(_1.RollCardIds);
+				list.AddRange(p1.RollCardIds);
 			}
-			DateTime dateTime = m_compBasicCtxBase._0024NTd().AddHours(ConfigDataSouShenConstInfo.ConstValue.MonsterRefinerLeaveRestore);
-			_0024jpb._0024wHE(_1.Param2, dateTime, list);
-			if (_1.RollCardIds != null)
+			DateTime dateTime = m_compBasicCtxBase._0024PUd().AddHours(ConfigDataSouShenConstInfo.ConstValue.MonsterRefinerLeaveRestore);
+			_0024GPb._0024MjE(p1.Param2, dateTime, list);
+			if (p1.RollCardIds != null)
 			{
-				foreach (int rollCardId in _1.RollCardIds)
+				foreach (int rollCardId in p1.RollCardIds)
 				{
 					ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(rollCardId);
 					if (configDataSouShenCardInfo != null && configDataSouShenCardInfo.IsOriginalCard())
 					{
-						_0024jpb._0024tHE(rollCardId, configDataSouShenCardInfo.CardType, 1);
-						_0024gQB("[SouShen] GuildHallBattleFinishBase Get one Card:{0} type:{1} from MonsterRefiner：{2}", rollCardId, configDataSouShenCardInfo.CardType, _1.Param2);
-						_0024cIc(rollCardId, 1, 1);
+						_0024GPb._0024JjE(rollCardId, configDataSouShenCardInfo.CardType, 1);
+						_0024OrB("[SouShen] GuildHallBattleFinishBase Get one Card:{0} type:{1} from MonsterRefiner：{2}", rollCardId, configDataSouShenCardInfo.CardType, p1.Param2);
+						_0024qjc(rollCardId, 1, 1);
 						m_operateLog.OutputSouShenHunFu(1, 3, 2, rollCardId, 1);
 					}
 				}
 			}
-			_0024gQB("[SouShen] GuildHallBattleFinishBase refinerId:{0} restoreTime:{1} rolledCardIds:{2}", _1.Param2, dateTime, list.Count);
+			_0024OrB("[SouShen] GuildHallBattleFinishBase refinerId:{0} restoreTime:{1} rolledCardIds:{2}", p1.Param2, dateTime, list.Count);
 		}
 	}
 
-	protected void _0024AIc(BattleResultStatInfo _1, BattleRecord _1, List<int> _1)
+	protected void _0024Ojc(BattleResultStatInfo p1, BattleRecord p2, List<int> p3)
 	{
-		BattleType battleType = m_compBattleBase._0024iJd();
-		m_compBattleBase._0024Ckd(battleType, _1, _1._0024MEb());
+		BattleType battleType = m_compBattleBase._0024kKd();
+		m_compBattleBase._0024Eld(battleType, p2, p1._0024Sfb());
 		ObjectGameEvent objectGameEvent = new ObjectGameEvent(GameEventIdDefine.SouShenBattleFinish, 5);
-		objectGameEvent._0024chb(0, battleType);
-		objectGameEvent._0024chb(1, _1);
-		objectGameEvent._0024chb(2, _0024yic() ? 1 : 0);
-		objectGameEvent._0024chb(3, _0024Yic());
-		objectGameEvent._0024chb(4, _0024zic());
-		m_compPipeBase._0024QsD(objectGameEvent);
-		if (_1 == null)
+		objectGameEvent._0024iHb(0, battleType);
+		objectGameEvent._0024iHb(1, p1);
+		objectGameEvent._0024iHb(2, _0024mjc() ? 1 : 0);
+		objectGameEvent._0024iHb(3, _0024Mjc());
+		objectGameEvent._0024iHb(4, _0024njc());
+		m_compPipeBase._0024StD(objectGameEvent);
+		if (p3 == null)
 		{
 			return;
 		}
-		foreach (int item in _1)
+		foreach (int item in p3)
 		{
-			m_compBattleBase._0024WJd(item);
+			m_compBattleBase._0024YKd(item);
 		}
 	}
 
-	public IEnumerable<BattleType> _0024Pkd()
+	public IEnumerable<BattleType> _0024Rld()
 	{
 		yield return BattleType.BattleType_SouShenMonsterRefiner;
 		yield return BattleType.BattleType_SouShenBoss;
 		yield return BattleType.BattleType_SouShenNormal;
 	}
 
-	private bool _0024Jne(BattleType _1, out int _1)
+	private bool _0024Yoe(BattleType p1, out int p2)
 	{
-		_1 = 4181;
+		p2 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024sld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Jne
-		return this._0024Jne(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Yoe
+		return this._0024Yoe(p1, out p2);
 	}
 
-	private IEnumerable<int> _0024kne(BattleType _1)
+	private IEnumerable<int> _0024zoe(BattleType p1)
 	{
 		return null;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Sld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $kne
-		return this._0024kne(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $zoe
+		return this._0024zoe(p1);
 	}
 
-	private BattleBase _0024Kne(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024Zoe(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		if (_1 == BattleType.BattleType_SouShenBoss || _1 == BattleType.BattleType_SouShenMonsterRefiner)
+		if (p1 == BattleType.BattleType_SouShenBoss || p1 == BattleType.BattleType_SouShenMonsterRefiner)
 		{
-			return new Battle4SouShenCard(_1);
+			return new Battle4SouShenCard(p1);
 		}
-		return new Battle4SinglePlayer(_1);
+		return new Battle4SinglePlayer(p2);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024tld(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Kne
-		return this._0024Kne(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Zoe
+		return this._0024Zoe(p1, p2);
 	}
 
-	private void _0024lne(BattleType _1)
+	private void _0024aOe(BattleType p1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Tld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $lne
-		this._0024lne(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $aOe
+		this._0024aOe(p1);
 	}
 
-	private void _0024Lne(BattleType _1, out int _1)
+	private void _0024AOe(BattleType p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024uld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Lne
-		this._0024Lne(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $AOe
+		this._0024AOe(p1, out p2);
 	}
 
-	private BattleCamp _0024mne(BattleType _1)
+	private BattleCamp _0024bOe(BattleType p1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Uld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $mne
-		return this._0024mne(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $bOe
+		return this._0024bOe(p1);
 	}
 
-	private bool _0024Mne(BattleType _1)
+	private bool _0024BOe(BattleType p1)
 	{
-		if (_1 == BattleType.BattleType_SouShenNormal)
+		if (p1 == BattleType.BattleType_SouShenNormal)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
+	bool ICustomizedProviderForBattle._0024vld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Mne
-		return this._0024Mne(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $BOe
+		return this._0024BOe(p1);
 	}
 
-	private bool _0024nne(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	private bool _0024cOe(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
-		_1 = 0;
-		switch (_1)
+		p3 = 0;
+		switch (p1)
 		{
 		case BattleType.BattleType_SouShenMonsterRefiner:
-			if (_1 != null && _1.Count > 0)
+			if (p2 != null && p2.Count > 0)
 			{
-				_1 = 13844;
+				p3 = 13844;
 				return false;
 			}
 			break;
 		case BattleType.BattleType_SouShenBoss:
-			if (_1 != null && _1.Count > 0)
+			if (p2 != null && p2.Count > 0)
 			{
-				_1 = 13844;
+				p3 = 13844;
 				return false;
 			}
 			break;
@@ -747,323 +747,323 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		return true;
 	}
 
-	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	bool ICustomizedProviderForBattle._0024Vld(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $nne
-		return this._0024nne(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $cOe
+		return this._0024cOe(p1, p2, out p3);
 	}
 
-	public bool _0024wjd(BattleType _1)
+	public bool _0024ykd(BattleType p1)
 	{
 		return false;
 	}
 
-	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	public bool _0024Ykd(BattleType p1, int p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024Nne(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	private void _0024COe(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024wld(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Nne
-		this._0024Nne(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $COe
+		this._0024COe(p1, ref p2, ref p3, ref p4, ref p5);
 	}
 
-	private void _0024one(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	private void _0024dOe(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
-		foreach (int item2 in _0024Jpb)
+		foreach (int item2 in _0024hPb)
 		{
 			PlayerEnvironmentInfo.BuffInfo item = new PlayerEnvironmentInfo.BuffInfo
 			{
 				SrcType = BufSrcType.SouShenCardCustomBuf,
 				BuffId = item2
 			};
-			_1.EnvBuffs.Add(item);
+			p2.EnvBuffs.Add(item);
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	void ICustomizedProviderForBattle._0024Wld(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $one
-		this._0024one(_1, ref _1, ref _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $dOe
+		this._0024dOe(p1, ref p2, ref p3, p4);
 	}
 
-	private void _0024One(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
-	{
-	}
-
-	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $One
-		this._0024One(_1, _1, ref _1, ref _1);
-	}
-
-	private void _0024pne(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024DOe(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $pne
-		this._0024pne(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $DOe
+		this._0024DOe(p1, p2, ref p3, ref p4);
 	}
 
-	private IEnumerable<int> _0024Pne(BattleType _1)
+	private void _0024eOe(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
+	{
+	}
+
+	void ICustomizedProviderForBattle._0024Xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $eOe
+		this._0024eOe(p1, p2, ref p3, ref p4);
+	}
+
+	private IEnumerable<int> _0024EOe(BattleType p1)
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024yld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Pne
-		return this._0024Pne(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $EOe
+		return this._0024EOe(p1);
 	}
 
-	private IEnumerable<BattleType> _0024qne()
+	private IEnumerable<BattleType> _0024fOe()
 	{
 		yield return BattleType.BattleType_SouShenMonsterRefiner;
 		yield return BattleType.BattleType_SouShenBoss;
 	}
 
-	IEnumerable<BattleType> ISouShenProviderForBattle._0024Wkd()
+	IEnumerable<BattleType> ISouShenProviderForBattle._0024Yld()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $qne
-		return this._0024qne();
+		//ILSpy generated this explicit interface implementation from .override directive in $fOe
+		return this._0024fOe();
 	}
 
-	private bool _0024Qne(BattleType _1)
+	private bool _0024FOe(BattleType p1)
 	{
 		return true;
 	}
 
-	bool ISouShenProviderForBattle._0024xkd(BattleType _1)
+	bool ISouShenProviderForBattle._0024zld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Qne
-		return this._0024Qne(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $FOe
+		return this._0024FOe(p1);
 	}
 
-	private void _0024rne(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	private void _0024gOe(BattleType p1, PlayerTeamBattleFormationInfo p2)
 	{
 		SouShenCardGroupInfo souShenCardGroupInfo = null;
-		int num = _0024mEe();
-		souShenCardGroupInfo = ((num <= 0) ? _0024wic() : SouShenCardGroupInfo._0024FLb(num));
+		int num = _0024UFe();
+		souShenCardGroupInfo = ((num <= 0) ? _0024kjc() : SouShenCardGroupInfo._0024Lmb(num));
 		if (souShenCardGroupInfo != null)
 		{
-			_0024LEe(souShenCardGroupInfo);
+			_0024uFe(souShenCardGroupInfo);
 		}
-		_1.m_cardGroupInfo = souShenCardGroupInfo;
-		_1.m_souShenNPCMonsterRefinerId = _0024mEe();
+		p2.m_cardGroupInfo = souShenCardGroupInfo;
+		p2.m_souShenNPCMonsterRefinerId = _0024UFe();
 	}
 
-	void ISouShenProviderForBattle._0024Xkd(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	void ISouShenProviderForBattle._0024Zld(BattleType p1, PlayerTeamBattleFormationInfo p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $rne
-		this._0024rne(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $gOe
+		this._0024gOe(p1, p2);
 	}
 
-	private bool _0024Rne(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	private bool _0024GOe(BattleType p1, PlayerTeamBattleFormationInfo p2, out int p3)
 	{
-		_1 = 0;
-		if (_1 == null)
+		p3 = 0;
+		if (p2 == null)
 		{
-			_1 = 1087;
+			p3 = 1087;
 			return false;
 		}
-		if (_1.m_souShenNPCMonsterRefinerId != _0024mEe())
+		if (p2.m_souShenNPCMonsterRefinerId != _0024UFe())
 		{
-			_1 = 13846;
+			p3 = 13846;
 			return false;
 		}
-		SouShenCardGroupInfo cardGroupInfo = _1.m_cardGroupInfo;
-		int souShenNPCMonsterRefinerId = _1.m_souShenNPCMonsterRefinerId;
+		SouShenCardGroupInfo cardGroupInfo = p2.m_cardGroupInfo;
+		int souShenNPCMonsterRefinerId = p2.m_souShenNPCMonsterRefinerId;
 		if (cardGroupInfo == null && souShenNPCMonsterRefinerId <= 0)
 		{
-			_1 = 13846;
+			p3 = 13846;
 			return false;
 		}
 		if (souShenNPCMonsterRefinerId > 0)
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo = SouShenCardGroupInfo._0024FLb(souShenNPCMonsterRefinerId);
-			_0024LEe(souShenCardGroupInfo);
-			if (souShenCardGroupInfo == null || !souShenCardGroupInfo._0024oLb(cardGroupInfo))
+			SouShenCardGroupInfo souShenCardGroupInfo = SouShenCardGroupInfo._0024Lmb(souShenNPCMonsterRefinerId);
+			_0024uFe(souShenCardGroupInfo);
+			if (souShenCardGroupInfo == null || !souShenCardGroupInfo._0024umb(cardGroupInfo))
 			{
-				_1 = 13841;
+				p3 = 13841;
 				return false;
 			}
 		}
 		else
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo2 = _0024aEe(cardGroupInfo.GroupId);
-			if (souShenCardGroupInfo2 == null || !souShenCardGroupInfo2._0024iLb())
+			SouShenCardGroupInfo souShenCardGroupInfo2 = _0024IFe(cardGroupInfo.GroupId);
+			if (souShenCardGroupInfo2 == null || !souShenCardGroupInfo2._0024omb())
 			{
-				_1 = 13841;
+				p3 = 13841;
 				return false;
 			}
-			SouShenCardGroupInfo souShenCardGroupInfo3 = souShenCardGroupInfo2._0024hLb();
-			_0024LEe(souShenCardGroupInfo3);
-			if (!souShenCardGroupInfo3._0024oLb(cardGroupInfo))
+			SouShenCardGroupInfo souShenCardGroupInfo3 = souShenCardGroupInfo2._0024nmb();
+			_0024uFe(souShenCardGroupInfo3);
+			if (!souShenCardGroupInfo3._0024umb(cardGroupInfo))
 			{
-				_1 = 13841;
+				p3 = 13841;
 				return false;
 			}
 		}
 		return true;
 	}
 
-	bool ISouShenProviderForBattle._0024ykd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	bool ISouShenProviderForBattle._0024aLd(BattleType p1, PlayerTeamBattleFormationInfo p2, out int p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Rne
-		return this._0024Rne(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $GOe
+		return this._0024GOe(p1, p2, out p3);
 	}
 
-	private bool _0024sne(BattleType _1)
+	private bool _0024hOe(BattleType p1)
 	{
-		return _1 == BattleType.BattleType_SouShenMonsterRefiner;
+		return p1 == BattleType.BattleType_SouShenMonsterRefiner;
 	}
 
-	bool ISouShenProviderForBattle._0024Ykd(BattleType _1)
+	bool ISouShenProviderForBattle._0024ALd(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $sne
-		return this._0024sne(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $hOe
+		return this._0024hOe(p1);
 	}
 
-	private void _0024Sne(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	private void _0024HOe(BattleType p1, PlayerTeamBattleFormationInfo p2)
 	{
-		if (_1 == BattleType.BattleType_SouShenMonsterRefiner)
+		if (p1 == BattleType.BattleType_SouShenMonsterRefiner)
 		{
-			_1.m_souShenNPCMonsterRefinerId = _0024Zic();
-			if (m_compBattleBase._0024IJd(3) == 3)
+			p2.m_souShenNPCMonsterRefinerId = _0024Njc();
+			if (m_compBattleBase._0024KKd(3) == 3)
 			{
-				SouShenCardGroupInfo souShenCardGroupInfo = _0024jpb._0024nHE(_1.m_souShenNPCMonsterRefinerId);
-				_1.m_cardGroupInfo = souShenCardGroupInfo._0024hLb();
+				SouShenCardGroupInfo souShenCardGroupInfo = _0024GPb._0024DjE(p2.m_souShenNPCMonsterRefinerId);
+				p2.m_cardGroupInfo = souShenCardGroupInfo._0024nmb();
 			}
 			else
 			{
-				_1.m_cardGroupInfo = SouShenCardGroupInfo._0024FLb(_1.m_souShenNPCMonsterRefinerId);
+				p2.m_cardGroupInfo = SouShenCardGroupInfo._0024Lmb(p2.m_souShenNPCMonsterRefinerId);
 			}
 		}
 	}
 
-	void ISouShenProviderForBattle._0024zkd(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	void ISouShenProviderForBattle._0024bLd(BattleType p1, PlayerTeamBattleFormationInfo p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Sne
-		this._0024Sne(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $HOe
+		this._0024HOe(p1, p2);
 	}
 
-	private bool _0024tne(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	private bool _0024iOe(BattleType p1, PlayerTeamBattleFormationInfo p2, out int p3)
 	{
-		_1 = 0;
-		if (_1 == BattleType.BattleType_SouShenBoss)
+		p3 = 0;
+		if (p1 == BattleType.BattleType_SouShenBoss)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1 = 1087;
+				p3 = 1087;
 				return false;
 			}
 			return true;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1 = 1087;
+			p3 = 1087;
 			return false;
 		}
-		int num = _0024Zic();
-		if (_1.m_souShenNPCMonsterRefinerId != num || num <= 0)
+		int num = _0024Njc();
+		if (p2.m_souShenNPCMonsterRefinerId != num || num <= 0)
 		{
-			_1 = 13842;
+			p3 = 13842;
 			return false;
 		}
-		SouShenCardGroupInfo souShenCardGroupInfo = SouShenCardGroupInfo._0024FLb(num);
-		if (_1.m_cardGroupInfo == null || souShenCardGroupInfo == null || !_1.m_cardGroupInfo._0024oLb(souShenCardGroupInfo))
+		SouShenCardGroupInfo souShenCardGroupInfo = SouShenCardGroupInfo._0024Lmb(num);
+		if (p2.m_cardGroupInfo == null || souShenCardGroupInfo == null || !p2.m_cardGroupInfo._0024umb(souShenCardGroupInfo))
 		{
-			_1 = 13842;
+			p3 = 13842;
 			return false;
 		}
 		return true;
 	}
 
-	bool ISouShenProviderForBattle._0024Zkd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	bool ISouShenProviderForBattle._0024BLd(BattleType p1, PlayerTeamBattleFormationInfo p2, out int p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $tne
-		return this._0024tne(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $iOe
+		return this._0024iOe(p1, p2, out p3);
 	}
 
-	private void _0024bIc(BagItem _1)
+	private void _0024pjc(BagItem p1)
 	{
-		if (_1 != null && _1.ItemConfig.FunParams.Count == 1)
+		if (p1 != null && p1.ItemConfig.FunParams.Count == 1)
 		{
-			int num = _1.ItemConfig.FunParams.get_Item(0);
+			int num = p1.ItemConfig.FunParams.get_Item(0);
 			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(num);
 			if (configDataSouShenCardInfo == null || !configDataSouShenCardInfo.IsOriginalCard())
 			{
-				_0024HQB("[SouShen] OnOriginalCardAdd cardId:{0} not exist, or cardType == SouShenCardType_Character", num);
+				_0024qrB("[SouShen] OnOriginalCardAdd cardId:{0} not exist, or cardType == SouShenCardType_Character", num);
 				return;
 			}
-			_0024jpb._0024tHE(num, configDataSouShenCardInfo.CardType, _1.m_count);
-			_0024gQB("[SouShen] OnOriginalCardAdd cardId:{0} cardType:{1} num:{2}", num, configDataSouShenCardInfo.CardType, _1.m_count);
-			_0024cIc(num, _1.m_count, 3);
+			_0024GPb._0024JjE(num, configDataSouShenCardInfo.CardType, p1.m_count);
+			_0024OrB("[SouShen] OnOriginalCardAdd cardId:{0} cardType:{1} num:{2}", num, configDataSouShenCardInfo.CardType, p1.m_count);
+			_0024qjc(num, p1.m_count, 3);
 		}
 	}
 
-	private void _0024BIc(int _1)
+	private void _0024Pjc(int p1)
 	{
-		_0024gQB("[SouShen] OnEvent - OnExploreEventComplete eventId:{0}", _1);
-		_0024RIc(_1);
-		_0024SIc(_1);
-		_0024TIc(_1);
+		_0024OrB("[SouShen] OnEvent - OnExploreEventComplete eventId:{0}", p1);
+		_0024FJc(p1);
+		_0024GJc(p1);
+		_0024HJc(p1);
 	}
 
-	protected void _0024cIc(int _1, int _1, int _1)
+	protected void _0024qjc(int p1, int p2, int p3)
 	{
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.SouShenGetOriginalCard, _1, _1, _1);
-		m_compPipeBase._0024QsD(gameEventDefault);
+		GameEventDefault p4 = new GameEventDefault(GameEventIdDefine.SouShenGetOriginalCard, p1, p2, p3);
+		m_compPipeBase._0024StD(p4);
 	}
 
-	protected void _0024CIc(int _1)
+	protected void _0024Qjc(int p1)
 	{
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.SouShenCardGroupSave, _1);
-		m_compPipeBase._0024QsD(gameEventDefault);
-		SouShenCardGroupInfo souShenCardGroupInfo = _0024jpb._0024nHE(_1);
+		GameEventDefault p2 = new GameEventDefault(GameEventIdDefine.SouShenCardGroupSave, p1);
+		m_compPipeBase._0024StD(p2);
+		SouShenCardGroupInfo souShenCardGroupInfo = _0024GPb._0024DjE(p1);
 		if (souShenCardGroupInfo != null)
 		{
 			m_operateLog.OutputSouShenFuZu(1, souShenCardGroupInfo);
 		}
 	}
 
-	protected void _0024dIc(int _1, int _1, bool _1)
+	protected void _0024rjc(int p1, int p2, bool p3)
 	{
-		if (!ConfigDataLoader.Instance.IsInnerForceArcaneSkill(_1))
+		if (!ConfigDataLoader.Instance.IsInnerForceArcaneSkill(p2))
 		{
 			return;
 		}
-		int innerForceArcaneSkillPreSkill = ConfigDataLoader.Instance.GetInnerForceArcaneSkillPreSkill(_1);
+		int innerForceArcaneSkillPreSkill = ConfigDataLoader.Instance.GetInnerForceArcaneSkillPreSkill(p2);
 		if (!ConfigDataLoader.Instance.IsInnerForceArcaneSkill(innerForceArcaneSkillPreSkill))
 		{
 			return;
 		}
-		ConfigDataSouShenCharacterCardInfo characterCardByCharId = ConfigDataSouShenCharacterCardInfo.GetCharacterCardByCharId(_1);
+		ConfigDataSouShenCharacterCardInfo characterCardByCharId = ConfigDataSouShenCharacterCardInfo.GetCharacterCardByCharId(p1);
 		if (characterCardByCharId == null)
 		{
 			return;
 		}
-		foreach (SouShenCardGroupInfo item in _0024jpb._0024LHE())
+		foreach (SouShenCardGroupInfo item in _0024GPb._0024cjE())
 		{
-			SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = item._0024kLb(characterCardByCharId.ID);
-			if (souShenCardGroupCharacterInfo != null && souShenCardGroupCharacterInfo._0024ELb(innerForceArcaneSkillPreSkill))
+			SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = item._0024qmb(characterCardByCharId.ID);
+			if (souShenCardGroupCharacterInfo != null && souShenCardGroupCharacterInfo._0024Kmb(innerForceArcaneSkillPreSkill))
 			{
-				_0024jpb._0024RHE(item.GroupId, souShenCardGroupCharacterInfo.Id, innerForceArcaneSkillPreSkill, _1);
-				_0024CIc(item.GroupId);
+				_0024GPb._0024ijE(item.GroupId, souShenCardGroupCharacterInfo.Id, innerForceArcaneSkillPreSkill, p2);
+				_0024Qjc(item.GroupId);
 			}
 		}
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
 	public virtual List<GameEventIdDefine> GetSupportEventIds()
@@ -1076,252 +1076,252 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		};
 	}
 
-	public virtual void OnEvent(GameEvent _1)
+	public virtual void OnEvent(GameEvent p1)
 	{
-		switch (_1.m_eventId)
+		switch (p1.m_eventId)
 		{
 		case GameEventIdDefine.CompleteMission:
 		{
-			GameEventDefault gameEventDefault2 = _1 as GameEventDefault;
-			_0024Vic(gameEventDefault2.m_p1);
+			GameEventDefault gameEventDefault2 = p1 as GameEventDefault;
+			_0024Jjc(gameEventDefault2.m_p1);
 			break;
 		}
 		case GameEventIdDefine.SouShenExploreEventComplete:
-			if (_1 is GameEventDefault gameEventDefault3)
+			if (p1 is GameEventDefault gameEventDefault3)
 			{
 				if (ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(gameEventDefault3.m_p1) != null)
 				{
-					_0024BIc(gameEventDefault3.m_p1);
+					_0024Pjc(gameEventDefault3.m_p1);
 					break;
 				}
-				_0024HQB("[SouShen] OnEvent - SouShenExploreEventComplete p1:{0} not defined", gameEventDefault3.m_p1);
+				_0024qrB("[SouShen] OnEvent - SouShenExploreEventComplete p1:{0} not defined", gameEventDefault3.m_p1);
 			}
 			break;
 		case GameEventIdDefine.CharacterLearnSkill:
-			if (_1 is GameEventDefault gameEventDefault)
+			if (p1 is GameEventDefault gameEventDefault)
 			{
-				_0024dIc(gameEventDefault.m_p1, gameEventDefault.m_p2, gameEventDefault.m_p3 == 1);
+				_0024rjc(gameEventDefault.m_p1, gameEventDefault.m_p2, gameEventDefault.m_p3 == 1);
 			}
 			break;
 		}
 	}
 
-	public bool _0024MEe(int _1)
+	public bool _0024vFe(int p1)
 	{
-		return _0024jpb._0024BiE(_1);
+		return _0024GPb._0024sjE(p1);
 	}
 
-	public bool _0024nEe(int _1, out int _1)
+	public bool _0024VFe(int p1, out int p2)
 	{
-		if (!_0024fIc(_1, out _1))
+		if (!_0024tjc(p1, out p2))
 		{
 			return false;
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1).IsBattleEvent())
+		if (ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(p1).IsBattleEvent())
 		{
-			_1 = 13864;
+			p2 = 13864;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024NEe(int _1, out BattleType _1, out int _1, out int _1, out int _1)
+	public bool _0024wFe(int p1, out BattleType p2, out int p3, out int p4, out int p5)
 	{
-		_1 = BattleType.BattleType_None;
-		_1 = 0;
-		_1 = 0;
-		_1 = 0;
-		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1);
+		p2 = BattleType.BattleType_None;
+		p3 = 0;
+		p4 = 0;
+		p5 = 0;
+		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(p1);
 		if (configDataSouShenExploreEventInfo == null || !configDataSouShenExploreEventInfo.IsBattleEvent())
 		{
 			return false;
 		}
-		bool flag = _0024Uee()._0024cLb();
+		bool flag = _0024dFe()._0024imb();
 		switch (configDataSouShenExploreEventInfo.TriggerType)
 		{
 		case SouShenExploreEventTriggerType.SouShenExploreEventTriggerType_BattleNormal:
-			_1 = BattleType.BattleType_SouShenNormal;
-			_1 = (flag ? configDataSouShenExploreEventInfo.Param2 : configDataSouShenExploreEventInfo.Param1);
+			p2 = BattleType.BattleType_SouShenNormal;
+			p3 = (flag ? configDataSouShenExploreEventInfo.Param2 : configDataSouShenExploreEventInfo.Param1);
 			break;
 		case SouShenExploreEventTriggerType.SouShenExploreEventTriggerType_BattleMonsterRefiner:
-			_1 = BattleType.BattleType_SouShenMonsterRefiner;
-			_1 = (flag ? configDataSouShenExploreEventInfo.Param2 : configDataSouShenExploreEventInfo.Param1);
-			_1 = configDataSouShenExploreEventInfo.Param3;
-			_1 = configDataSouShenExploreEventInfo.Param4;
+			p2 = BattleType.BattleType_SouShenMonsterRefiner;
+			p3 = (flag ? configDataSouShenExploreEventInfo.Param2 : configDataSouShenExploreEventInfo.Param1);
+			p4 = configDataSouShenExploreEventInfo.Param3;
+			p5 = configDataSouShenExploreEventInfo.Param4;
 			break;
 		case SouShenExploreEventTriggerType.SouShenExploreEventTriggerType_BattleBoss:
-			_1 = BattleType.BattleType_SouShenBoss;
-			_1 = (flag ? configDataSouShenExploreEventInfo.Param2 : configDataSouShenExploreEventInfo.Param1);
-			_1 = configDataSouShenExploreEventInfo.Param3;
+			p2 = BattleType.BattleType_SouShenBoss;
+			p3 = (flag ? configDataSouShenExploreEventInfo.Param2 : configDataSouShenExploreEventInfo.Param1);
+			p5 = configDataSouShenExploreEventInfo.Param3;
 			break;
 		}
 		return true;
 	}
 
-	protected bool _0024DIc(int _1)
+	protected bool _0024Rjc(int p1)
 	{
-		ConfigDataSouShenExploreAreaInfo configDataSouShenExploreAreaInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreAreaInfo(_1);
+		ConfigDataSouShenExploreAreaInfo configDataSouShenExploreAreaInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreAreaInfo(p1);
 		if (configDataSouShenExploreAreaInfo == null)
 		{
 			return false;
 		}
-		if (configDataSouShenExploreAreaInfo.UnlockEventId != 0 && !_0024jpb._0024BiE(configDataSouShenExploreAreaInfo.UnlockEventId))
+		if (configDataSouShenExploreAreaInfo.UnlockEventId != 0 && !_0024GPb._0024sjE(configDataSouShenExploreAreaInfo.UnlockEventId))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected bool _0024eIc(int _1, out int _1)
+	protected bool _0024sjc(int p1, out int p2)
 	{
-		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1);
+		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(p1);
 		if (configDataSouShenExploreEventInfo == null)
 		{
-			_1 = 13860;
+			p2 = 13860;
 			return false;
 		}
-		if (!_0024DIc(configDataSouShenExploreEventInfo.Area))
+		if (!_0024Rjc(configDataSouShenExploreEventInfo.Area))
 		{
-			_1 = 13861;
+			p2 = 13861;
 			return false;
 		}
 		foreach (SouShenExploreEventUnlockCondition unlockCondition in configDataSouShenExploreEventInfo.UnlockConditions)
 		{
-			if (!_0024EIc(_1, unlockCondition))
+			if (!_0024Sjc(p1, unlockCondition))
 			{
-				_1 = 13862;
+				p2 = 13862;
 				return false;
 			}
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	protected bool _0024EIc(int _1, SouShenExploreEventUnlockCondition _1)
+	protected bool _0024Sjc(int p1, SouShenExploreEventUnlockCondition p2)
 	{
-		switch (_1.Type)
+		switch (p2.Type)
 		{
 		case SouShenExploreEventUnlockType.SouShenExploreEventUnlockType_PreEvent:
-			return _0024jpb._0024BiE(_1.P1);
+			return _0024GPb._0024sjE(p2.P1);
 		case SouShenExploreEventUnlockType.SouShenExploreEventUnlockType_HaveCard:
-			return _0024vIc(_1.P1);
+			return _0024jJc(p2.P1);
 		case SouShenExploreEventUnlockType.SouShenExploreEventUnlockType_CompleteMission:
-			return m_compMissionBase._0024rxD(_1.P1);
+			return m_compMissionBase._0024tyD(p2.P1);
 		case SouShenExploreEventUnlockType.SouShenExploreEventUnlockType_FixedTime:
 		{
-			if (!_0024jpb._0024diE(_1, out var _2))
+			if (!_0024GPb._0024TjE(p1, out var p3))
 			{
 				return false;
 			}
-			return _2.AddMinutes(_1.P1) <= m_compBasicCtxBase._0024NTd();
+			return p3.AddMinutes(p2.P1) <= m_compBasicCtxBase._0024PUd();
 		}
 		case SouShenExploreEventUnlockType.SouShenExploreEventUnlockType_DayPeriod:
 		{
-			SouShenTimeInfo souShenTimeInfo = _0024Uee();
-			return (_1.P1 & (1 << (int)(souShenTimeInfo.DayPeriod - 1))) != 0;
+			SouShenTimeInfo souShenTimeInfo = _0024dFe();
+			return (p2.P1 & (1 << (int)(souShenTimeInfo.DayPeriod - 1))) != 0;
 		}
 		default:
 			return false;
 		}
 	}
 
-	private bool _0024fIc(int _1, out int _1)
+	private bool _0024tjc(int p1, out int p2)
 	{
-		if (!_0024see(out _1))
+		if (!_0024AFe(out p2))
 		{
 			return false;
 		}
-		if (!_0024eIc(_1, out _1))
+		if (!_0024sjc(p1, out p2))
 		{
 			return false;
 		}
-		if (_0024MEe(_1))
+		if (_0024vFe(p1))
 		{
-			_1 = 13863;
+			p2 = 13863;
 			return false;
 		}
 		return true;
 	}
 
-	private bool _0024FIc(int _1, out int _1, out BattleType _1, out int _1)
+	private bool _0024Tjc(int p1, out int p2, out BattleType p3, out int p4)
 	{
-		if (!_0024fIc(_1, out _1))
+		if (!_0024tjc(p1, out p2))
 		{
-			_1 = BattleType.BattleType_None;
-			_1 = 0;
+			p3 = BattleType.BattleType_None;
+			p4 = 0;
 			return false;
 		}
-		if (!_0024NEe(_1, out _1, out _1, out int _2, out _2))
+		if (!_0024wFe(p1, out p3, out p4, out int p5, out p5))
 		{
-			_1 = 13865;
+			p2 = 13865;
 			return false;
 		}
-		if (_1 <= 0)
+		if (p4 <= 0)
 		{
-			_1 = 13866;
+			p2 = 13866;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024gIc(int _1)
+	protected void _0024ujc(int p1)
 	{
-		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1);
-		SouShenDayPeriod dayPeriod = _0024Uee().DayPeriod;
-		_0024jpb._0024biE(_1);
+		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(p1);
+		SouShenDayPeriod dayPeriod = _0024dFe().DayPeriod;
+		_0024GPb._0024RjE(p1);
 		if (configDataSouShenExploreEventInfo.CostDayPeriods > 0)
 		{
-			_0024LIc(configDataSouShenExploreEventInfo.CostDayPeriods);
+			_0024Zjc(configDataSouShenExploreEventInfo.CostDayPeriods);
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		_0024jpb._0024CiE(configDataSouShenExploreEventInfo.ActiveFixedTimeEvents, dateTime);
-		m_compPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.SouShenExploreEventComplete, _1, (int)dayPeriod));
+		DateTime p2 = m_compBasicCtxBase._0024PUd();
+		_0024GPb._0024tjE(configDataSouShenExploreEventInfo.ActiveFixedTimeEvents, p2);
+		m_compPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.SouShenExploreEventComplete, p1, (int)dayPeriod));
 	}
 
-	public bool _0024Tne(int _1, out int _1)
+	public bool _0024IOe(int p1, out int p2)
 	{
-		_1 = 0;
-		if (!_0024See(out _1))
+		p2 = 0;
+		if (!_0024bFe(out p2))
 		{
 			return false;
 		}
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		if (souShenGuildHallInfo == null)
 		{
-			_1 = 13802;
+			p2 = 13802;
 			return false;
 		}
-		if (souShenGuildHallInfo._0024ULb(_1) != null)
+		if (souShenGuildHallInfo._0024AMb(p1) != null)
 		{
-			_1 = 13834;
+			p2 = 13834;
 			return false;
 		}
-		if (!_0024kpb.TryGetValue(_1, out var value))
+		if (!_0024HPb.TryGetValue(p1, out var value))
 		{
-			_1 = 13835;
+			p2 = 13835;
 			return false;
 		}
-		_0024kpb.Remove(_1);
-		_0024jpb._0024UHE(value);
+		_0024HPb.Remove(p1);
+		_0024GPb._0024ljE(value);
 		return true;
 	}
 
-	public bool _0024une(int _1, bool _1, out int _1)
+	public bool _0024jOe(int p1, bool p2, out int p3)
 	{
-		_1 = 0;
-		if (!_0024See(out _1))
+		p3 = 0;
+		if (!_0024bFe(out p3))
 		{
 			return false;
 		}
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		if (souShenGuildHallInfo == null)
 		{
-			_1 = 13802;
+			p3 = 13802;
 			return false;
 		}
-		if (souShenGuildHallInfo._0024ULb(_1) == null)
+		if (souShenGuildHallInfo._0024AMb(p1) == null)
 		{
-			_1 = 13835;
+			p3 = 13835;
 			return false;
 		}
 		List<int> list = new List<int>();
@@ -1329,131 +1329,131 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		{
 			list.Add(onlinedMonsterRefiner.Key);
 		}
-		if (_1)
+		if (p2)
 		{
-			if (!list.Contains(_1))
+			if (!list.Contains(p1))
 			{
-				list.Add(_1);
+				list.Add(p1);
 			}
 		}
-		else if (list.Contains(_1))
+		else if (list.Contains(p1))
 		{
-			list.Remove(_1);
+			list.Remove(p1);
 		}
-		_0024jpb._0024VHE(list);
+		_0024GPb._0024mjE(list);
 		return true;
 	}
 
-	public bool _0024Une(int _1, out int _1)
+	public bool _0024JOe(int p1, out int p2)
 	{
-		_1 = 0;
-		if (!_0024See(out _1))
+		p2 = 0;
+		if (!_0024bFe(out p2))
 		{
 			return false;
 		}
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		if (souShenGuildHallInfo == null)
 		{
-			_1 = 13802;
+			p2 = 13802;
 			return false;
 		}
-		if (souShenGuildHallInfo._0024wLb(_1) != null)
+		if (souShenGuildHallInfo._0024cMb(p1) != null)
 		{
 			return true;
 		}
-		if (!m_unlockBossChanges.TryGetValue(_1, out var value))
+		if (!m_unlockBossChanges.TryGetValue(p1, out var value))
 		{
-			_1 = 13838;
+			p2 = 13838;
 			return false;
 		}
-		m_unlockBossChanges.Remove(_1);
-		_0024jpb._0024XHE(value);
+		m_unlockBossChanges.Remove(p1);
+		_0024GPb._0024ojE(value);
 		return true;
 	}
 
-	public bool _0024vne(int _1, out int _1)
+	public bool _0024kOe(int p1, out int p2)
 	{
-		_1 = 0;
-		if (!_0024See(out _1))
+		p2 = 0;
+		if (!_0024bFe(out p2))
 		{
 			return false;
 		}
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		if (souShenGuildHallInfo == null)
 		{
-			_1 = 13802;
+			p2 = 13802;
 			return false;
 		}
-		if (souShenGuildHallInfo._0024VLb(_1) != null)
+		if (souShenGuildHallInfo._0024BMb(p1) != null)
 		{
 			return true;
 		}
-		if (!m_unlockGuildHallMissionNPCs.TryGetValue(_1, out var value))
+		if (!m_unlockGuildHallMissionNPCs.TryGetValue(p1, out var value))
 		{
-			_1 = 13843;
+			p2 = 13843;
 			return false;
 		}
-		m_unlockGuildHallMissionNPCs.Remove(_1);
-		_0024jpb._0024WHE(value);
+		m_unlockGuildHallMissionNPCs.Remove(p1);
+		_0024GPb._0024njE(value);
 		return true;
 	}
 
-	public bool _0024Vne(int _1, int _1, out int _1)
+	public bool _0024KOe(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		if (!_0024See(out _1))
+		p3 = 0;
+		if (!_0024bFe(out p3))
 		{
 			return false;
 		}
-		if (_0024jpb._0024lHE() == null)
+		if (_0024GPb._0024BjE() == null)
 		{
-			_1 = 13802;
+			p3 = 13802;
 			return false;
 		}
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			foreach (KeyValuePair<int, ConfigDataSouShenCardInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSouShenCardInfo())
 			{
 				ConfigDataSouShenCardInfo value = item.Value;
-				if (value.IsOriginalCard() && !value.IsDisabled && !value.IsNPCOnly && _1 > 0)
+				if (value.IsOriginalCard() && !value.IsDisabled && !value.IsNPCOnly && p2 > 0)
 				{
-					_0024jpb._0024tHE(value.ID, value.CardType, _1);
+					_0024GPb._0024JjE(value.ID, value.CardType, p2);
 				}
 			}
 		}
 		else
 		{
-			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
+			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
 			if (configDataSouShenCardInfo == null || !configDataSouShenCardInfo.IsOriginalCard() || configDataSouShenCardInfo.IsDisabled || configDataSouShenCardInfo.IsNPCOnly)
 			{
-				_1 = 13811;
+				p3 = 13811;
 				return false;
 			}
-			if (_1 > 0)
+			if (p2 > 0)
 			{
-				_0024jpb._0024tHE(configDataSouShenCardInfo.ID, configDataSouShenCardInfo.CardType, _1);
+				_0024GPb._0024JjE(configDataSouShenCardInfo.ID, configDataSouShenCardInfo.CardType, p2);
 			}
-			else if (_1 < 0)
+			else if (p2 < 0)
 			{
-				_1 *= -1;
-				_0024jpb._0024THE(configDataSouShenCardInfo.ID, configDataSouShenCardInfo.CardType, _1);
-				int num = _0024jpb._0024SHE(configDataSouShenCardInfo.ID, configDataSouShenCardInfo.CardType);
-				foreach (SouShenCardGroupInfo value2 in _0024jpb._0024lHE().CardGroups.Values)
+				p2 *= -1;
+				_0024GPb._0024kjE(configDataSouShenCardInfo.ID, configDataSouShenCardInfo.CardType, p2);
+				int num = _0024GPb._0024jjE(configDataSouShenCardInfo.ID, configDataSouShenCardInfo.CardType);
+				foreach (SouShenCardGroupInfo value2 in _0024GPb._0024BjE().CardGroups.Values)
 				{
 					if (configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Monster)
 					{
-						int num2 = value2._0024jLb(configDataSouShenCardInfo.ID);
+						int num2 = value2._0024pmb(configDataSouShenCardInfo.ID);
 						for (int i = num; i < num2; i++)
 						{
-							_0024jpb._0024QHE(_1: false, value2.GroupId, configDataSouShenCardInfo.ID, _1: false);
+							_0024GPb._0024hjE(p1: false, value2.GroupId, configDataSouShenCardInfo.ID, p4: false);
 						}
 					}
 					else if (configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Spell)
 					{
-						int num3 = value2._0024JLb(configDataSouShenCardInfo.ID);
+						int num3 = value2._0024Pmb(configDataSouShenCardInfo.ID);
 						for (int j = num; j < num3; j++)
 						{
-							_0024jpb._0024QHE(_1: false, value2.GroupId, configDataSouShenCardInfo.ID, _1: false);
+							_0024GPb._0024hjE(p1: false, value2.GroupId, configDataSouShenCardInfo.ID, p4: false);
 						}
 					}
 				}
@@ -1462,80 +1462,80 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		return true;
 	}
 
-	public bool _0024wne(int _1, out int _1)
+	public bool _0024lOe(int p1, out int p2)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(p1) == null)
 		{
-			_1 = 3101;
+			p2 = 3101;
 			return false;
 		}
-		if (_0024MEe(_1))
+		if (_0024vFe(p1))
 		{
-			_1 = 13863;
+			p2 = 13863;
 			return false;
 		}
-		_0024gIc(_1);
-		_1 = 0;
+		_0024ujc(p1);
+		p2 = 0;
 		return true;
 	}
 
-	public void _0024Wne()
+	public void _0024LOe()
 	{
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		if (souShenGuildHallInfo == null)
 		{
 			return;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		DateTime p = m_compBasicCtxBase._0024PUd();
 		StringBuilder stringBuilder = new StringBuilder();
 		foreach (SouShenGuildHallMonsterRefinerInfo value in souShenGuildHallInfo.WaitOnlinedMonsterRefiners.Values)
 		{
-			int num = value._0024sLb(dateTime);
-			int count = value._0024SLb().Count;
+			int num = value._0024ymb(p);
+			int count = value._0024Ymb().Count;
 			stringBuilder.AppendFormat("id:{0}-weight:{1}-cards:{2} ,", value.ID, num, count);
 		}
-		_0024gQB("[SouShen] guild hall WaitOnlinedMonsterRefiners:{0}", stringBuilder.ToString());
+		_0024OrB("[SouShen] guild hall WaitOnlinedMonsterRefiners:{0}", stringBuilder.ToString());
 	}
 
-	public bool _0024xne(int _1, out int _1)
+	public bool _0024mOe(int p1, out int p2)
 	{
-		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1);
+		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(p1);
 		if (configDataSouShenExploreEventInfo == null)
 		{
-			_1 = 3101;
+			p2 = 3101;
 			return false;
 		}
-		if (!_0024MEe(_1))
+		if (!_0024vFe(p1))
 		{
-			_1 = 13867;
+			p2 = 13867;
 			return false;
 		}
-		_0024jpb._0024ciE(_1);
+		_0024GPb._0024SjE(p1);
 		foreach (int activeFixedTimeEvent in configDataSouShenExploreEventInfo.ActiveFixedTimeEvents)
 		{
-			_0024jpb._0024DiE(activeFixedTimeEvent);
+			_0024GPb._0024ujE(activeFixedTimeEvent);
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024Xne(int _1, out int _1)
+	public bool _0024MOe(int p1, out int p2)
 	{
-		_1 = 0;
-		SouShenCardGroupInfo souShenCardGroupInfo = _0024jpb._0024nHE(_1);
+		p2 = 0;
+		SouShenCardGroupInfo souShenCardGroupInfo = _0024GPb._0024DjE(p1);
 		if (souShenCardGroupInfo == null)
 		{
-			_1 = 13810;
+			p2 = 13810;
 			return false;
 		}
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.AppendFormat("id:{0} monsterRefinerId:{1}", _1, souShenCardGroupInfo._0024QLb());
+		stringBuilder.AppendFormat("id:{0} monsterRefinerId:{1}", p1, souShenCardGroupInfo._0024Wmb());
 		stringBuilder.AppendLine();
 		stringBuilder.AppendFormat("charactercard:");
 		stringBuilder.AppendLine();
 		foreach (SouShenCardGroupCharacterInfo value in souShenCardGroupInfo.CharacterCards.Values)
 		{
-			int num = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(value.Id).InitCost + value._0024DLb() * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost;
+			int num = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(value.Id).InitCost + value._0024Jmb() * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost;
 			num /= 100;
 			stringBuilder.AppendFormat(" id:{0} cost:{1} [", value.Id, num);
 			foreach (int activeSkillId in value.ActiveSkillIds)
@@ -1564,270 +1564,270 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 			int num3 = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(spellCardId.Key).InitCost / 100;
 			stringBuilder.AppendFormat(" id:{0} num:{1} cost:{2}", spellCardId.Key, spellCardId.Value, num3);
 		}
-		DebugUtility._0024qdb("[SouShen] CardGroup {0}", stringBuilder.ToString());
+		DebugUtility._0024VDb("[SouShen] CardGroup {0}", stringBuilder.ToString());
 		return true;
 	}
 
-	public bool _0024see(out int _1)
+	public bool _0024AFe(out int p1)
 	{
-		_1 = 0;
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_SouShen, out _1))
+		p1 = 0;
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_SouShen, out p1))
 		{
-			return false;
-		}
-		return true;
-	}
-
-	public bool _0024See(out int _1)
-	{
-		_1 = 0;
-		if (!_0024see(out _1))
-		{
-			return false;
-		}
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_SouShenGuildHall, out _1))
-		{
-			_1 = 13802;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024tee(out int _1)
+	public bool _0024bFe(out int p1)
 	{
-		_1 = 0;
-		if (!_0024see(out _1))
+		p1 = 0;
+		if (!_0024AFe(out p1))
 		{
 			return false;
 		}
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_SouShenRest, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_SouShenGuildHall, out p1))
 		{
-			_1 = 13803;
+			p1 = 13802;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024Tee(out int _1)
+	public bool _0024BFe(out int p1)
 	{
-		_1 = 0;
-		if (!_0024see(out _1))
+		p1 = 0;
+		if (!_0024AFe(out p1))
 		{
 			return false;
 		}
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_SouShenRoll, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_SouShenRest, out p1))
 		{
-			_1 = 13805;
-			return false;
-		}
-		return true;
-	}
-
-	public bool _0024uee(out int _1)
-	{
-		_1 = 0;
-		if (!_0024see(out _1))
-		{
-			return false;
-		}
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_SouShenCardGroup, out _1))
-		{
-			_1 = 13804;
+			p1 = 13803;
 			return false;
 		}
 		return true;
 	}
 
-	public SouShenTimeInfo _0024Uee()
+	public bool _0024cFe(out int p1)
 	{
-		return _0024jpb._0024lHE()?.DLCTime;
+		p1 = 0;
+		if (!_0024AFe(out p1))
+		{
+			return false;
+		}
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_SouShenRoll, out p1))
+		{
+			p1 = 13805;
+			return false;
+		}
+		return true;
 	}
 
-	public SouShenGuildHallInfo _0024vee()
+	public bool _0024CFe(out int p1)
 	{
-		if (!_0024See(out var _))
+		p1 = 0;
+		if (!_0024AFe(out p1))
+		{
+			return false;
+		}
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_SouShenCardGroup, out p1))
+		{
+			p1 = 13804;
+			return false;
+		}
+		return true;
+	}
+
+	public SouShenTimeInfo _0024dFe()
+	{
+		return _0024GPb._0024BjE()?.DLCTime;
+	}
+
+	public SouShenGuildHallInfo _0024DFe()
+	{
+		if (!_0024bFe(out var _))
 		{
 			return null;
 		}
-		return _0024jpb._0024lHE();
+		return _0024GPb._0024BjE();
 	}
 
-	public SouShenGuildHallMonsterRefinerInfo _0024Vee(int _1)
+	public SouShenGuildHallMonsterRefinerInfo _0024eFe(int p1)
 	{
-		return _0024jpb._0024lHE()?._0024ULb(_1);
+		return _0024GPb._0024BjE()?._0024AMb(p1);
 	}
 
-	public IEnumerable<SouShenGuildHallMonsterRefinerInfo> _0024wee()
+	public IEnumerable<SouShenGuildHallMonsterRefinerInfo> _0024EFe()
 	{
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		if (souShenGuildHallInfo == null)
 		{
 			yield break;
 		}
-		foreach (SouShenGuildHallMonsterRefinerInfo item in souShenGuildHallInfo._0024vLb())
+		foreach (SouShenGuildHallMonsterRefinerInfo item in souShenGuildHallInfo._0024bMb())
 		{
 			yield return item;
 		}
 	}
 
-	public bool _0024Wee(out int _1)
+	public bool _0024fFe(out int p1)
 	{
-		_1 = 0;
-		if (!_0024uee(out _1))
+		p1 = 0;
+		if (!_0024CFe(out p1))
 		{
 			return false;
 		}
-		if (_0024jpb._0024MHE(ConfigDataSouShenConstInfo.ConstValue.CardGroupNumMax) <= 0)
+		if (_0024GPb._0024djE(ConfigDataSouShenConstInfo.ConstValue.CardGroupNumMax) <= 0)
 		{
-			_1 = 13809;
+			p1 = 13809;
 			return false;
 		}
 		return true;
 	}
 
-	protected SouShenCardGroupInfo _0024GIc(int _1)
+	protected SouShenCardGroupInfo _0024Ujc(int p1)
 	{
-		_0024gQB("[SouShen] CardGroupNewBase new CardGroup:{0}", _1);
-		SouShenCardGroupInfo result = _0024jpb._0024pHE(_1);
-		_0024CIc(_1);
+		_0024OrB("[SouShen] CardGroupNewBase new CardGroup:{0}", p1);
+		SouShenCardGroupInfo result = _0024GPb._0024FjE(p1);
+		_0024Qjc(p1);
 		return result;
 	}
 
-	public bool _0024xee(int _1, int _1, out int _1)
+	public bool _0024FFe(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		if (!_0024uee(out _1))
+		p3 = 0;
+		if (!_0024CFe(out p3))
 		{
 			return false;
 		}
-		SouShenCardGroupInfo souShenCardGroupInfo = _0024jpb._0024nHE(_1);
+		SouShenCardGroupInfo souShenCardGroupInfo = _0024GPb._0024DjE(p1);
 		if (souShenCardGroupInfo == null)
 		{
-			_1 = 13810;
+			p3 = 13810;
 			return false;
 		}
-		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
-		if (_0024UIc(_1))
+		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p2);
+		if (_0024IJc(p2))
 		{
-			_1 = 13811;
+			p3 = 13811;
 			return false;
 		}
 		if (configDataSouShenCardInfo.CardType != SouShenCardType.SouShenCardType_Character)
 		{
-			_1 = 13811;
+			p3 = 13811;
 			return false;
 		}
-		if (!_0024iIc(souShenCardGroupInfo, _1, out _1))
+		if (!_0024wjc(souShenCardGroupInfo, p2, out p3))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024hIc(int _1, int _1, List<int> _1, List<int> _1)
+	protected void _0024vjc(int p1, int p2, List<int> p3, List<int> p4)
 	{
-		_0024gQB("[SouShen] CardGroupAddCharBase CardGroup:{0} cardId:{1}", _1, _1);
-		_0024jpb._0024QHE(_1: true, _1, _1, _1: false);
-		if (_1 != null)
+		_0024OrB("[SouShen] CardGroupAddCharBase CardGroup:{0} cardId:{1}", p1, p2);
+		_0024GPb._0024hjE(p1: true, p1, p2, p4: false);
+		if (p3 != null)
 		{
-			foreach (int item in _1)
+			foreach (int item in p3)
 			{
-				if (_0024Zee(_1, _1, item, _1: true, _1: true, out var _))
+				if (_0024iFe(p1, p2, item, p4: true, p5: true, out var _))
 				{
-					_0024lIc(_1, _1, item, true, true, false);
+					_0024zjc(p1, p2, item, p4: true, p5: true, p6: false);
 				}
 			}
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			foreach (int item2 in _1)
+			foreach (int item2 in p4)
 			{
-				if (_0024Zee(_1, _1, item2, _1: false, _1: true, out var _))
+				if (_0024iFe(p1, p2, item2, p4: false, p5: true, out var _))
 				{
-					_0024lIc(_1, _1, item2, false, true, false);
+					_0024zjc(p1, p2, item2, p4: false, p5: true, p6: false);
 				}
 			}
 		}
-		_0024CIc(_1);
+		_0024Qjc(p1);
 	}
 
-	public bool _0024Xee(bool _1, int _1, int _1, bool _1, out int _1)
+	public bool _0024gFe(bool p1, int p2, int p3, bool p4, out int p5)
 	{
-		_1 = 0;
-		if (!_0024uee(out _1))
+		p5 = 0;
+		if (!_0024CFe(out p5))
 		{
 			return false;
 		}
-		SouShenCardGroupInfo souShenCardGroupInfo = _0024jpb._0024nHE(_1);
+		SouShenCardGroupInfo souShenCardGroupInfo = _0024GPb._0024DjE(p2);
 		if (souShenCardGroupInfo == null)
 		{
-			_1 = 13810;
+			p5 = 13810;
 			return false;
 		}
-		if (_1)
+		if (p1)
 		{
-			if (_1)
+			if (p4)
 			{
-				if (!_0024HIc(souShenCardGroupInfo, _1, out _1))
+				if (!_0024Vjc(souShenCardGroupInfo, p3, out p5))
 				{
 					return false;
 				}
 			}
 			else
 			{
-				ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
-				if (_0024UIc(_1))
+				ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p3);
+				if (_0024IJc(p3))
 				{
-					_1 = 13811;
+					p5 = 13811;
 					return false;
 				}
 				if (configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character)
 				{
-					if (!_0024iIc(souShenCardGroupInfo, _1, out _1))
+					if (!_0024wjc(souShenCardGroupInfo, p3, out p5))
 					{
 						return false;
 					}
 				}
-				else if (!_0024IIc(souShenCardGroupInfo, _1, configDataSouShenCardInfo.CardType, out _1))
+				else if (!_0024Wjc(souShenCardGroupInfo, p3, configDataSouShenCardInfo.CardType, out p5))
 				{
 					return false;
 				}
-				if (souShenCardGroupInfo._0024ILb() >= ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum)
+				if (souShenCardGroupInfo._0024Omb() >= ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum)
 				{
-					_1 = 13818;
+					p5 = 13818;
 					return false;
 				}
 			}
 		}
-		else if (_1)
+		else if (p4)
 		{
-			if (souShenCardGroupInfo.MonsterRefinerId != _1)
+			if (souShenCardGroupInfo.MonsterRefinerId != p3)
 			{
-				_1 = 13815;
+				p5 = 13815;
 				return false;
 			}
 		}
 		else
 		{
-			ConfigDataSouShenCardInfo configDataSouShenCardInfo2 = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
+			ConfigDataSouShenCardInfo configDataSouShenCardInfo2 = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p3);
 			if (configDataSouShenCardInfo2 == null)
 			{
-				_1 = 13811;
+				p5 = 13811;
 				return false;
 			}
 			if (configDataSouShenCardInfo2.CardType == SouShenCardType.SouShenCardType_Character)
 			{
-				if (!souShenCardGroupInfo.CharacterCards.ContainsKey(_1))
+				if (!souShenCardGroupInfo.CharacterCards.ContainsKey(p3))
 				{
-					_1 = 13815;
+					p5 = 13815;
 					return false;
 				}
 			}
 			else if (configDataSouShenCardInfo2.CardType == SouShenCardType.SouShenCardType_Monster)
 			{
-				if (souShenCardGroupInfo._0024jLb(_1) <= 0)
+				if (souShenCardGroupInfo._0024pmb(p3) <= 0)
 				{
-					_1 = 13815;
+					p5 = 13815;
 					return false;
 				}
 			}
@@ -1835,12 +1835,12 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 			{
 				if (configDataSouShenCardInfo2.CardType != SouShenCardType.SouShenCardType_Spell)
 				{
-					_1 = 13811;
+					p5 = 13811;
 					return false;
 				}
-				if (souShenCardGroupInfo._0024JLb(_1) <= 0)
+				if (souShenCardGroupInfo._0024Pmb(p3) <= 0)
 				{
-					_1 = 13815;
+					p5 = 13815;
 					return false;
 				}
 			}
@@ -1848,364 +1848,364 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		return true;
 	}
 
-	protected bool _0024HIc(SouShenCardGroupInfo _1, int _1, out int _1)
+	protected bool _0024Vjc(SouShenCardGroupInfo p1, int p2, out int p3)
 	{
-		_1 = 0;
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1);
+		p3 = 0;
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(p2);
 		if (configDataSouShenMonsterRefinerInfo == null || configDataSouShenMonsterRefinerInfo.CharacterId <= 0)
 		{
-			_1 = 13847;
+			p3 = 13847;
 			return false;
 		}
-		if (m_compCharacterBase._0024qmD(configDataSouShenMonsterRefinerInfo.CharacterId) == null)
+		if (m_compCharacterBase._0024snD(configDataSouShenMonsterRefinerInfo.CharacterId) == null)
 		{
-			_1 = 13848;
+			p3 = 13848;
 			return false;
 		}
-		if (_1.MonsterRefinerId == _1)
+		if (p1.MonsterRefinerId == p2)
 		{
-			_1 = 13849;
+			p3 = 13849;
 			return false;
 		}
-		if (_1._0024kLb(configDataSouShenMonsterRefinerInfo.CharacterId) != null)
+		if (p1._0024qmb(configDataSouShenMonsterRefinerInfo.CharacterId) != null)
 		{
-			_1 = 13817;
+			p3 = 13817;
 			return false;
 		}
 		return true;
 	}
 
-	protected bool _0024iIc(SouShenCardGroupInfo _1, int _1, out int _1)
+	protected bool _0024wjc(SouShenCardGroupInfo p1, int p2, out int p3)
 	{
-		_1 = 0;
-		ConfigDataSouShenCharacterCardInfo configDataSouShenCharacterCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(_1);
+		p3 = 0;
+		ConfigDataSouShenCharacterCardInfo configDataSouShenCharacterCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(p2);
 		if (configDataSouShenCharacterCardInfo == null)
 		{
-			_1 = 13811;
+			p3 = 13811;
 			return false;
 		}
-		if (m_compCharacterBase._0024qmD(configDataSouShenCharacterCardInfo.CharacterId) == null)
+		if (m_compCharacterBase._0024snD(configDataSouShenCharacterCardInfo.CharacterId) == null)
 		{
-			_1 = 13812;
+			p3 = 13812;
 			return false;
 		}
 		ConfigDataSouShenMonsterRefinerInfo charRefinerByCharId = ConfigDataSouShenMonsterRefinerInfo.GetCharRefinerByCharId(configDataSouShenCharacterCardInfo.CharacterId);
-		if (charRefinerByCharId != null && _1.MonsterRefinerId == charRefinerByCharId.ID)
+		if (charRefinerByCharId != null && p1.MonsterRefinerId == charRefinerByCharId.ID)
 		{
-			_1 = 13816;
+			p3 = 13816;
 			return false;
 		}
-		if (_1._0024kLb(_1) != null)
+		if (p1._0024qmb(p2) != null)
 		{
-			_1 = 13814;
+			p3 = 13814;
 			return false;
 		}
-		if (_1.CharacterCards.Count == ConfigDataSouShenConstInfo.ConstValue.CardGroupCharacterCardNum)
+		if (p1.CharacterCards.Count == ConfigDataSouShenConstInfo.ConstValue.CardGroupCharacterCardNum)
 		{
-			_1 = 13832;
+			p3 = 13832;
 			return false;
 		}
 		return true;
 	}
 
-	protected bool _0024IIc(SouShenCardGroupInfo _1, int _1, SouShenCardType _1, out int _1)
+	protected bool _0024Wjc(SouShenCardGroupInfo p1, int p2, SouShenCardType p3, out int p4)
 	{
-		_1 = 0;
-		int num = _0024jpb._0024SHE(_1, _1);
+		p4 = 0;
+		int num = _0024GPb._0024jjE(p2, p3);
 		if (num <= 0)
 		{
-			_1 = 13812;
+			p4 = 13812;
 			return false;
 		}
 		int num2 = 0;
-		switch (_1)
+		switch (p3)
 		{
 		case SouShenCardType.SouShenCardType_Monster:
-			num2 = _1._0024jLb(_1);
+			num2 = p1._0024pmb(p2);
 			break;
 		case SouShenCardType.SouShenCardType_Spell:
-			num2 = _1._0024JLb(_1);
+			num2 = p1._0024Pmb(p2);
 			break;
 		}
 		num2++;
 		if (num2 > ConfigDataSouShenConstInfo.ConstValue.OriginalCardNumMax)
 		{
-			_1 = 13818;
+			p4 = 13818;
 			return false;
 		}
 		if (num < num2)
 		{
-			_1 = 13819;
+			p4 = 13819;
 			return false;
 		}
-		int num3 = ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum - _1.CharacterCards.Count;
+		int num3 = ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum - p1.CharacterCards.Count;
 		int num4 = 0;
-		foreach (int value in _1.MonsterCardIds.Values)
+		foreach (int value in p1.MonsterCardIds.Values)
 		{
 			num4 += value;
 		}
-		foreach (int value2 in _1.SpellCardIds.Values)
+		foreach (int value2 in p1.SpellCardIds.Values)
 		{
 			num4 += value2;
 		}
 		num4++;
 		if (num4 > num3)
 		{
-			_1 = 13831;
+			p4 = 13831;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024jIc(bool _1, int _1, int _1, bool _1)
+	protected void _0024xjc(bool p1, int p2, int p3, bool p4)
 	{
-		_0024gQB("[SouShen] CardGroupSaveBase CardGroup:{0} Add:{1} cardId:{2} bMonsterRefiner:{3}", _1, _1, _1, _1);
-		_0024jpb._0024QHE(_1, _1, _1, _1);
-		_0024CIc(_1);
+		_0024OrB("[SouShen] CardGroupSaveBase CardGroup:{0} Add:{1} cardId:{2} bMonsterRefiner:{3}", p2, p1, p3, p4);
+		_0024GPb._0024hjE(p1, p2, p3, p4);
+		_0024Qjc(p2);
 	}
 
-	public bool _0024yee(int _1, string _1, out int _1)
+	public bool _0024GFe(int p1, string p2, out int p3)
 	{
-		_1 = 0;
-		if (!_0024uee(out _1))
+		p3 = 0;
+		if (!_0024CFe(out p3))
 		{
 			return false;
 		}
-		SouShenCardGroupInfo souShenCardGroupInfo = _0024jpb._0024nHE(_1);
+		SouShenCardGroupInfo souShenCardGroupInfo = _0024GPb._0024DjE(p1);
 		if (souShenCardGroupInfo == null)
 		{
-			_1 = 13810;
+			p3 = 13810;
 			return false;
 		}
-		if (souShenCardGroupInfo.GroupName == _1)
+		if (souShenCardGroupInfo.GroupName == p2)
 		{
-			_1 = 13820;
+			p3 = 13820;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024JIc(int _1, string _1)
+	protected void _0024Xjc(int p1, string p2)
 	{
-		_0024gQB("[SouShen] CardGroupRenameBase CardGroup:{0} name:{1}", _1, _1);
-		_0024jpb._0024qHE(_1, _1);
+		_0024OrB("[SouShen] CardGroupRenameBase CardGroup:{0} name:{1}", p1, p2);
+		_0024GPb._0024GjE(p1, p2);
 	}
 
-	public bool _0024Yee(int _1, out int _1)
+	public bool _0024hFe(int p1, out int p2)
 	{
-		_1 = 0;
-		if (!_0024uee(out _1))
+		p2 = 0;
+		if (!_0024CFe(out p2))
 		{
 			return false;
 		}
-		if (_0024jpb._0024nHE(_1) == null)
+		if (_0024GPb._0024DjE(p1) == null)
 		{
-			_1 = 13810;
+			p2 = 13810;
 			return false;
 		}
 		return true;
 	}
 
-	protected virtual void _0024VbD(int _1)
+	protected virtual void _0024XcD(int p1)
 	{
-		_0024gQB("[SouShen] CardGroupDeleteBase delete CardGroup:{0}", _1);
-		SouShenCardGroupInfo souShenCardGroupInfo = _0024jpb._0024nHE(_1);
+		_0024OrB("[SouShen] CardGroupDeleteBase delete CardGroup:{0}", p1);
+		SouShenCardGroupInfo souShenCardGroupInfo = _0024GPb._0024DjE(p1);
 		if (souShenCardGroupInfo != null)
 		{
 			m_operateLog.OutputSouShenFuZu(-1, souShenCardGroupInfo);
 		}
-		_0024jpb._0024PHE(_1);
-		List<int> list = _0024jpb._0024OHE();
+		_0024GPb._0024gjE(p1);
+		List<int> list = _0024GPb._0024fjE();
 		if (list.Count > 0)
 		{
-			_0024jpb._0024oHE(list);
+			_0024GPb._0024EjE(list);
 		}
-		_0024CIc(_1);
+		_0024Qjc(p1);
 	}
 
-	public bool _0024zee(List<int> _1, out int _1)
+	public bool _0024HFe(List<int> p1, out int p2)
 	{
-		_1 = 0;
-		if (!_0024uee(out _1))
+		p2 = 0;
+		if (!_0024CFe(out p2))
 		{
 			return false;
 		}
-		if (!_0024jpb._0024NHE(_1))
+		if (!_0024GPb._0024ejE(p1))
 		{
-			_1 = 13821;
+			p2 = 13821;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024Zee(int _1, int _1, int _1, bool _1, bool _1, out int _1)
+	public bool _0024iFe(int p1, int p2, int p3, bool p4, bool p5, out int p6)
 	{
-		_1 = 0;
-		if (!_0024uee(out _1))
+		p6 = 0;
+		if (!_0024CFe(out p6))
 		{
 			return false;
 		}
-		SouShenCardGroupInfo souShenCardGroupInfo = _0024jpb._0024nHE(_1);
+		SouShenCardGroupInfo souShenCardGroupInfo = _0024GPb._0024DjE(p1);
 		if (souShenCardGroupInfo == null)
 		{
-			_1 = 13815;
+			p6 = 13815;
 			return false;
 		}
-		SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = souShenCardGroupInfo._0024kLb(_1);
+		SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = souShenCardGroupInfo._0024qmb(p2);
 		if (souShenCardGroupCharacterInfo == null)
 		{
-			_1 = 13815;
+			p6 = 13815;
 			return false;
 		}
-		if (!_0024kIc(souShenCardGroupCharacterInfo, _1, _1, _1, out _1))
+		if (!_0024yjc(souShenCardGroupCharacterInfo, p3, p4, p5, out p6))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected bool _0024kIc(SouShenCardGroupCharacterInfo _1, int _1, bool _1, bool _1, out int _1)
+	protected bool _0024yjc(SouShenCardGroupCharacterInfo p1, int p2, bool p3, bool p4, out int p5)
 	{
-		_1 = 0;
-		if (_1)
+		p5 = 0;
+		if (p4)
 		{
-			ConfigDataSouShenCharacterCardInfo configDataSouShenCharacterCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(_1.Id);
-			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1.Id);
+			ConfigDataSouShenCharacterCardInfo configDataSouShenCharacterCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(p1.Id);
+			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1.Id);
 			if (configDataSouShenCharacterCardInfo == null || configDataSouShenCardInfo == null)
 			{
-				_1 = 13811;
+				p5 = 13811;
 				return false;
 			}
-			IStaticActor staticActor = m_compCharacterBase._0024qmD(configDataSouShenCharacterCardInfo.CharacterId);
+			IStaticActor staticActor = m_compCharacterBase._0024snD(configDataSouShenCharacterCardInfo.CharacterId);
 			if (staticActor == null)
 			{
-				_1 = 13811;
+				p5 = 13811;
 				return false;
 			}
 			List<int> list = new List<int>();
-			list.AddRange(staticActor._0024QhC());
+			list.AddRange(staticActor._0024MiC());
 			List<int> list2 = new List<int>();
-			foreach (int item in staticActor._0024MhC())
+			foreach (int item in staticActor._0024IiC())
 			{
 				if (!list.Contains(item))
 				{
 					list2.Add(item);
 				}
 			}
-			if (_1)
+			if (p3)
 			{
-				if (!list2.Contains(_1))
+				if (!list2.Contains(p2))
 				{
-					_1 = 13822;
+					p5 = 13822;
 					return false;
 				}
-				if (_0024KIc(configDataSouShenCharacterCardInfo.CharacterId, _1, _1.ActiveSkillIds, out _1))
+				if (_0024Yjc(configDataSouShenCharacterCardInfo.CharacterId, p2, p1.ActiveSkillIds, out p5))
 				{
 					return false;
 				}
 			}
 			else
 			{
-				if (!list.Contains(_1))
+				if (!list.Contains(p2))
 				{
-					_1 = 13822;
+					p5 = 13822;
 					return false;
 				}
-				if (_0024KIc(configDataSouShenCharacterCardInfo.CharacterId, _1, _1.PassiveSkillIds, out _1))
+				if (_0024Yjc(configDataSouShenCharacterCardInfo.CharacterId, p2, p1.PassiveSkillIds, out p5))
 				{
 					return false;
 				}
 			}
-			int num = _1.ActiveSkillIds.Count + _1.PassiveSkillIds.Count;
+			int num = p1.ActiveSkillIds.Count + p1.PassiveSkillIds.Count;
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CanEquipSkillCountMax);
 			if (num >= configDataConfigableConstInt)
 			{
-				_1 = 13823;
+				p5 = 13823;
 				return false;
 			}
-			if ((configDataSouShenCardInfo.InitCost + (_1._0024DLb() + _1._0024eLb(_1, _1)) * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost) / 100 > ConfigDataSouShenConstInfo.ConstValue.CardGroupCostMax)
+			if ((configDataSouShenCardInfo.InitCost + (p1._0024Jmb() + p1._0024kmb(p2, p3)) * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost) / 100 > ConfigDataSouShenConstInfo.ConstValue.CardGroupCostMax)
 			{
-				_1 = 13823;
+				p5 = 13823;
 				return false;
 			}
 		}
 		else
 		{
-			List<int> list3 = ((!_1) ? _1.PassiveSkillIds : _1.ActiveSkillIds);
-			if (!list3.Contains(_1))
+			List<int> list3 = ((!p3) ? p1.PassiveSkillIds : p1.ActiveSkillIds);
+			if (!list3.Contains(p2))
 			{
-				_1 = 13824;
+				p5 = 13824;
 				return false;
 			}
 		}
 		return true;
 	}
 
-	private bool _0024KIc(int _1, int _1, List<int> _1, out int _1)
+	private bool _0024Yjc(int p1, int p2, List<int> p3, out int p4)
 	{
-		_1 = 0;
-		if (_1.Count == 0)
+		p4 = 0;
+		if (p3.Count == 0)
 		{
 			return false;
 		}
-		_1 = 0;
-		ConfigDataInnerForceArcaneSkillInfo innerForceArcaneSkillConf = ConfigDataLoader.Instance.GetInnerForceArcaneSkillConf(_1, _1);
+		p4 = 0;
+		ConfigDataInnerForceArcaneSkillInfo innerForceArcaneSkillConf = ConfigDataLoader.Instance.GetInnerForceArcaneSkillConf(p1, p2);
 		if (innerForceArcaneSkillConf == null)
 		{
 			return false;
 		}
-		if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(_1))
+		if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(p2))
 		{
-			if (_1.Contains(innerForceArcaneSkillConf.OriginalSkillId))
+			if (p3.Contains(innerForceArcaneSkillConf.OriginalSkillId))
 			{
-				_1 = 11114;
+				p4 = 11114;
 				return true;
 			}
 		}
-		else if (_1.Contains(innerForceArcaneSkillConf.Skill1) || _1.Contains(innerForceArcaneSkillConf.Skill2))
+		else if (p3.Contains(innerForceArcaneSkillConf.Skill1) || p3.Contains(innerForceArcaneSkillConf.Skill2))
 		{
-			_1 = 11116;
+			p4 = 11116;
 			return true;
 		}
 		return false;
 	}
 
-	protected void _0024lIc(int _1, int _1, int _1, bool _1, bool _1, bool _1 = true)
+	protected void _0024zjc(int p1, int p2, int p3, bool p4, bool p5, bool p6 = true)
 	{
-		_0024gQB("[SouShen] CardGroupEquipSkillBase CardGroup:{0} charCard:{1} equip:{2} skillId:{3} active:{4}", _1, _1, _1, _1, _1);
-		_0024jpb._0024rHE(_1, _1, _1, _1, _1);
-		if (_1)
+		_0024OrB("[SouShen] CardGroupEquipSkillBase CardGroup:{0} charCard:{1} equip:{2} skillId:{3} active:{4}", p1, p2, p5, p3, p4);
+		_0024GPb._0024HjE(p1, p2, p3, p4, p5);
+		if (p6)
 		{
-			_0024CIc(_1);
+			_0024Qjc(p1);
 		}
 	}
 
-	public SouShenCardGroupInfo _0024aEe(int _1)
+	public SouShenCardGroupInfo _0024IFe(int p1)
 	{
-		return _0024jpb._0024nHE(_1);
+		return _0024GPb._0024DjE(p1);
 	}
 
-	public IEnumerable<SouShenCardGroupInfo> _0024AEe()
+	public IEnumerable<SouShenCardGroupInfo> _0024jFe()
 	{
-		return _0024jpb._0024LHE();
+		return _0024GPb._0024cjE();
 	}
 
-	public int _0024bEe(SouShenDayPeriod _1)
+	public int _0024JFe(SouShenDayPeriod p1)
 	{
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		if (souShenGuildHallInfo == null || souShenGuildHallInfo.DLCTime == null)
 		{
 			return 0;
 		}
 		SouShenTimeInfo dLCTime = souShenGuildHallInfo.DLCTime;
-		if (dLCTime.DayPeriod == _1)
+		if (dLCTime.DayPeriod == p1)
 		{
 			return 0;
 		}
 		int num = 0;
-		if (_1 > dLCTime.DayPeriod)
+		if (p1 > dLCTime.DayPeriod)
 		{
-			for (SouShenDayPeriod souShenDayPeriod = dLCTime.DayPeriod + 1; souShenDayPeriod <= _1; souShenDayPeriod++)
+			for (SouShenDayPeriod souShenDayPeriod = dLCTime.DayPeriod + 1; souShenDayPeriod <= p1; souShenDayPeriod++)
 			{
 				num++;
 			}
@@ -2216,7 +2216,7 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 			{
 				num++;
 			}
-			for (SouShenDayPeriod souShenDayPeriod3 = SouShenDayPeriod.SouShenDayPeriod_Morning; souShenDayPeriod3 <= _1; souShenDayPeriod3++)
+			for (SouShenDayPeriod souShenDayPeriod3 = SouShenDayPeriod.SouShenDayPeriod_Morning; souShenDayPeriod3 <= p1; souShenDayPeriod3++)
 			{
 				num++;
 			}
@@ -2224,39 +2224,39 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		return num;
 	}
 
-	public bool _0024BEe(int _1, out int _1)
+	public bool _0024kFe(int p1, out int p2)
 	{
-		_1 = 0;
-		if (!_0024tee(out _1))
+		p2 = 0;
+		if (!_0024BFe(out p2))
 		{
 			return false;
 		}
 		int num = 4;
-		if (_1 <= 0 || _1 >= num)
+		if (p1 <= 0 || p1 >= num)
 		{
-			_1 = -33;
+			p2 = -33;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024LIc(int _1)
+	protected void _0024Zjc(int p1)
 	{
-		_0024jpb._0024uHE(_1);
-		SouShenTimeInfo souShenTimeInfo = _0024Uee();
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.SouShenDayPeriodChange, souShenTimeInfo.Day, (int)souShenTimeInfo.DayPeriod);
-		m_compPipeBase._0024QsD(gameEventDefault);
-		_0024gQB("[SouShen] GuildHallDLCTimeChange goto DayPeriod:{0}", souShenTimeInfo.DayPeriod);
+		_0024GPb._0024KjE(p1);
+		SouShenTimeInfo souShenTimeInfo = _0024dFe();
+		GameEventDefault p2 = new GameEventDefault(GameEventIdDefine.SouShenDayPeriodChange, souShenTimeInfo.Day, (int)souShenTimeInfo.DayPeriod);
+		m_compPipeBase._0024StD(p2);
+		_0024OrB("[SouShen] GuildHallDLCTimeChange goto DayPeriod:{0}", souShenTimeInfo.DayPeriod);
 	}
 
-	public int _0024cEe()
+	public int _0024KFe()
 	{
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataSouShenConstInfo.ConstValue.YaoChenItemId);
 		if (configDataItemInfo == null)
 		{
 			return 0;
 		}
-		BagItem bagItem = m_compBagBase._0024jhD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
+		BagItem bagItem = m_compBagBase._0024liD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
 		if (bagItem == null)
 		{
 			return 0;
@@ -2269,296 +2269,296 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		return num;
 	}
 
-	public bool _0024CEe(int _1, out int _1)
+	public bool _0024lFe(int p1, out int p2)
 	{
-		_1 = 0;
-		if (!_0024Tee(out _1))
+		p2 = 0;
+		if (!_0024cFe(out p2))
 		{
 			return false;
 		}
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataSouShenConstInfo.ConstValue.YaoChenItemId);
 		if (configDataItemInfo == null)
 		{
-			_1 = 3005;
+			p2 = 3005;
 			return false;
 		}
-		BagItem bagItem = m_compBagBase._0024jhD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
+		BagItem bagItem = m_compBagBase._0024liD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
 		if (bagItem == null)
 		{
-			_1 = 13826;
+			p2 = 13826;
 			return false;
 		}
-		int num = _0024cEe();
-		if (_1 < 1 || _1 > num)
+		int num = _0024KFe();
+		if (p1 < 1 || p1 > num)
 		{
-			_1 = 13825;
+			p2 = 13825;
 			return false;
 		}
-		int num2 = ConfigDataSouShenConstInfo.ConstValue.RollOnceNeedYaoChen * _1;
+		int num2 = ConfigDataSouShenConstInfo.ConstValue.RollOnceNeedYaoChen * p1;
 		if (bagItem == null || bagItem.m_count < num2)
 		{
-			_1 = 13826;
+			p2 = 13826;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024mIc(List<int> _1)
+	protected void _0024aJc(List<int> p1)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(item);
-			if (!_0024UIc(item) && configDataSouShenCardInfo.CardType != SouShenCardType.SouShenCardType_Character)
+			if (!_0024IJc(item) && configDataSouShenCardInfo.CardType != SouShenCardType.SouShenCardType_Character)
 			{
-				_0024jpb._0024tHE(item, configDataSouShenCardInfo.CardType, 1);
-				_0024cIc(item, 1, 2);
-				_0024gQB("[SouShen] CardCompose id:{0} cardType:{1}", item, configDataSouShenCardInfo.CardType);
+				_0024GPb._0024JjE(item, configDataSouShenCardInfo.CardType, 1);
+				_0024qjc(item, 1, 2);
+				_0024OrB("[SouShen] CardCompose id:{0} cardType:{1}", item, configDataSouShenCardInfo.CardType);
 			}
 		}
 	}
 
-	public bool _0024dEe(List<int> _1, out int _1)
+	public bool _0024LFe(List<int> p1, out int p2)
 	{
-		_1 = 0;
-		if (!_0024Tee(out _1))
+		p2 = 0;
+		if (!_0024cFe(out p2))
 		{
 			return false;
 		}
-		if (_1.Count == 0)
+		if (p1.Count == 0)
 		{
-			_1 = -33;
+			p2 = -33;
 			return false;
 		}
 		if (ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataSouShenConstInfo.ConstValue.YaoChenItemId) == null)
 		{
-			_1 = 3005;
+			p2 = 3005;
 			return false;
 		}
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(item);
-			if (_0024UIc(item) || configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character)
+			if (_0024IJc(item) || configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character)
 			{
-				_1 = 13811;
+				p2 = 13811;
 				return false;
 			}
-			if (_0024jpb._0024SHE(item, configDataSouShenCardInfo.CardType) <= ConfigDataSouShenConstInfo.ConstValue.OriginalCardNumMax)
+			if (_0024GPb._0024jjE(item, configDataSouShenCardInfo.CardType) <= ConfigDataSouShenConstInfo.ConstValue.OriginalCardNumMax)
 			{
-				_1 = 13827;
+				p2 = 13827;
 				return false;
 			}
 		}
 		return true;
 	}
 
-	protected void _0024MIc(List<int> _1, out int _1)
+	protected void _0024AJc(List<int> p1, out int p2)
 	{
-		_1 = 0;
-		foreach (int item in _1)
+		p2 = 0;
+		foreach (int item in p1)
 		{
 			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(item);
 			if (configDataSouShenCardInfo == null || configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character)
 			{
 				continue;
 			}
-			int num = _0024jpb._0024SHE(item, configDataSouShenCardInfo.CardType) - ConfigDataSouShenConstInfo.ConstValue.OriginalCardNumMax;
+			int num = _0024GPb._0024jjE(item, configDataSouShenCardInfo.CardType) - ConfigDataSouShenConstInfo.ConstValue.OriginalCardNumMax;
 			if (num > 0)
 			{
-				_0024jpb._0024THE(item, configDataSouShenCardInfo.CardType, num);
+				_0024GPb._0024kjE(item, configDataSouShenCardInfo.CardType, num);
 				m_operateLog.OutputSouShenHunFu(2, 2, 2, item, num);
 				if (configDataSouShenCardInfo.Rarity == Rarity.Rarity_SSR)
 				{
-					_1 += num * ConfigDataSouShenConstInfo.ConstValue.CardDecomposeSSR;
+					p2 += num * ConfigDataSouShenConstInfo.ConstValue.CardDecomposeSSR;
 				}
 				else if (configDataSouShenCardInfo.Rarity == Rarity.Rarity_SR)
 				{
-					_1 += num * ConfigDataSouShenConstInfo.ConstValue.CardDecomposeSR;
+					p2 += num * ConfigDataSouShenConstInfo.ConstValue.CardDecomposeSR;
 				}
 				else if (configDataSouShenCardInfo.Rarity == Rarity.Rarity_R)
 				{
-					_1 += num * ConfigDataSouShenConstInfo.ConstValue.CardDecomposeR;
+					p2 += num * ConfigDataSouShenConstInfo.ConstValue.CardDecomposeR;
 				}
-				_0024gQB("[SouShen] CardDeCompose id:{0} cardType:{1} num:{2}", item, configDataSouShenCardInfo.CardType, num);
+				_0024OrB("[SouShen] CardDeCompose id:{0} cardType:{1} num:{2}", item, configDataSouShenCardInfo.CardType, num);
 			}
 		}
 	}
 
-	public bool _0024DEe(int _1, out int _1)
+	public bool _0024mFe(int p1, out int p2)
 	{
-		_1 = 0;
-		if (!_0024uee(out _1))
+		p2 = 0;
+		if (!_0024CFe(out p2))
 		{
 			return false;
 		}
-		SouShenCardGroupInfo souShenCardGroupInfo = _0024jpb._0024nHE(_1);
+		SouShenCardGroupInfo souShenCardGroupInfo = _0024GPb._0024DjE(p1);
 		if (souShenCardGroupInfo == null)
 		{
-			_1 = 13810;
+			p2 = 13810;
 			return false;
 		}
-		if (!souShenCardGroupInfo._0024iLb())
+		if (!souShenCardGroupInfo._0024omb())
 		{
-			_1 = 13830;
+			p2 = 13830;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024eEe(SouShenCardGroupExportInfo _1, out SouShenCardGroupExportInfo _1, out bool _1)
+	public bool _0024MFe(SouShenCardGroupExportInfo p1, out SouShenCardGroupExportInfo p2, out bool p3)
 	{
-		_1 = null;
-		_1 = false;
+		p2 = null;
+		p3 = false;
 		SouShenCardGroupInfo souShenCardGroupInfo = new SouShenCardGroupInfo
 		{
 			GroupId = -1
 		};
-		if (_1.MonsterRefinerId > 0 && _0024HIc(souShenCardGroupInfo, _1.MonsterRefinerId, out var _2))
+		if (p1.MonsterRefinerId > 0 && _0024Vjc(souShenCardGroupInfo, p1.MonsterRefinerId, out var p4))
 		{
-			souShenCardGroupInfo.MonsterRefinerId = _1.MonsterRefinerId;
+			souShenCardGroupInfo.MonsterRefinerId = p1.MonsterRefinerId;
 		}
-		foreach (SouShenCardGroupCharacterInfo value3 in _1.CharacterCards.Values)
+		foreach (SouShenCardGroupCharacterInfo value3 in p1.CharacterCards.Values)
 		{
 			ConfigDataSouShenCharacterCardInfo configDataSouShenCharacterCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(value3.Id);
-			if (configDataSouShenCharacterCardInfo == null || m_compCharacterBase._0024qmD(configDataSouShenCharacterCardInfo.CharacterId) == null || !_0024iIc(souShenCardGroupInfo, value3.Id, out _2))
+			if (configDataSouShenCharacterCardInfo == null || m_compCharacterBase._0024snD(configDataSouShenCharacterCardInfo.CharacterId) == null || !_0024wjc(souShenCardGroupInfo, value3.Id, out p4))
 			{
 				continue;
 			}
-			SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = souShenCardGroupInfo._0024KLb(value3.Id);
+			SouShenCardGroupCharacterInfo p5 = souShenCardGroupInfo._0024Qmb(value3.Id);
 			foreach (int activeSkillId in value3.ActiveSkillIds)
 			{
-				if (_0024kIc(souShenCardGroupCharacterInfo, activeSkillId, _1: true, _1: true, out _2))
+				if (_0024yjc(p5, activeSkillId, p3: true, p4: true, out p4))
 				{
-					souShenCardGroupInfo._0024NLb(value3.Id, activeSkillId, true, true);
+					souShenCardGroupInfo._0024Tmb(value3.Id, activeSkillId, p3: true, p4: true);
 				}
 			}
 			foreach (int passiveSkillId in value3.PassiveSkillIds)
 			{
-				if (_0024kIc(souShenCardGroupCharacterInfo, passiveSkillId, _1: false, _1: true, out _2))
+				if (_0024yjc(p5, passiveSkillId, p3: false, p4: true, out p4))
 				{
-					souShenCardGroupInfo._0024NLb(value3.Id, passiveSkillId, false, true);
+					souShenCardGroupInfo._0024Tmb(value3.Id, passiveSkillId, p3: false, p4: true);
 				}
 			}
 		}
-		foreach (KeyValuePair<int, int> monsterCardId in _1.MonsterCardIds)
+		foreach (KeyValuePair<int, int> monsterCardId in p1.MonsterCardIds)
 		{
 			int key = monsterCardId.Key;
 			int value = monsterCardId.Value;
 			for (int i = 1; i <= value; i++)
 			{
-				if (_0024IIc(souShenCardGroupInfo, key, SouShenCardType.SouShenCardType_Monster, out _2))
+				if (_0024Wjc(souShenCardGroupInfo, key, SouShenCardType.SouShenCardType_Monster, out p4))
 				{
-					souShenCardGroupInfo._0024LLb(key);
+					souShenCardGroupInfo._0024Rmb(key);
 				}
 			}
 		}
-		foreach (KeyValuePair<int, int> spellCardId in _1.SpellCardIds)
+		foreach (KeyValuePair<int, int> spellCardId in p1.SpellCardIds)
 		{
 			int key2 = spellCardId.Key;
 			int value2 = spellCardId.Value;
 			for (int j = 1; j <= value2; j++)
 			{
-				if (_0024IIc(souShenCardGroupInfo, key2, SouShenCardType.SouShenCardType_Spell, out _2))
+				if (_0024Wjc(souShenCardGroupInfo, key2, SouShenCardType.SouShenCardType_Spell, out p4))
 				{
-					souShenCardGroupInfo._0024MLb(key2);
+					souShenCardGroupInfo._0024Smb(key2);
 				}
 			}
 		}
-		_1 = souShenCardGroupInfo._0024GLb();
-		_1 = !_1._0024yLb(_1);
+		p2 = souShenCardGroupInfo._0024Mmb();
+		p3 = !p2._0024eMb(p1);
 		return true;
 	}
 
-	public bool _0024EEe(int _1, SouShenCardGroupExportInfo _1, out int _1)
+	public bool _0024nFe(int p1, SouShenCardGroupExportInfo p2, out int p3)
 	{
-		_1 = 0;
-		if (!_0024uee(out _1))
+		p3 = 0;
+		if (!_0024CFe(out p3))
 		{
 			return false;
 		}
-		if (_0024jpb._0024nHE(_1) == null)
+		if (_0024GPb._0024DjE(p1) == null)
 		{
-			_1 = 13810;
+			p3 = 13810;
 			return false;
 		}
-		if (_1 == null || !_1._0024XLb())
+		if (p2 == null || !p2._0024DMb())
 		{
-			_1 = 13833;
+			p3 = 13833;
 			return false;
 		}
-		bool _2 = false;
-		_0024eEe(_1, out var _, out _2);
-		if (_2)
+		bool p4 = false;
+		_0024MFe(p2, out var _, out p4);
+		if (p4)
 		{
-			_1 = -33;
+			p3 = -33;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024nIc(int _1, SouShenCardGroupExportInfo _1)
+	protected void _0024bJc(int p1, SouShenCardGroupExportInfo p2)
 	{
-		_0024jpb._0024sHE(_1, _1);
-		_0024CIc(_1);
+		_0024GPb._0024IjE(p1, p2);
+		_0024Qjc(p1);
 	}
 
-	public bool _0024fEe(int _1, out int _1)
+	public bool _0024NFe(int p1, out int p2)
 	{
-		_1 = 0;
-		if (!_0024See(out _1))
+		p2 = 0;
+		if (!_0024bFe(out p2))
 		{
 			return false;
 		}
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		if (souShenGuildHallInfo == null)
 		{
-			_1 = 13802;
+			p2 = 13802;
 			return false;
 		}
-		SouShenMissionNPCInfo souShenMissionNPCInfo = souShenGuildHallInfo._0024VLb(_1);
+		SouShenMissionNPCInfo souShenMissionNPCInfo = souShenGuildHallInfo._0024BMb(p1);
 		if (souShenMissionNPCInfo == null || !souShenMissionNPCInfo.UnLocked)
 		{
-			_1 = 13836;
+			p2 = 13836;
 			return false;
 		}
 		if (souShenMissionNPCInfo.Completed)
 		{
-			_1 = 13837;
+			p2 = 13837;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024NIc(int _1)
+	protected void _0024BJc(int p1)
 	{
-		_0024gQB("[SouShen] MissionNPCCompletedBase missionNPC:{0}", _1);
-		_0024jpb._0024xHE(_1);
+		_0024OrB("[SouShen] MissionNPCCompletedBase missionNPC:{0}", p1);
+		_0024GPb._0024NjE(p1);
 	}
 
-	public SouShenFengYaoLuInfo _0024FEe(int _1)
+	public SouShenFengYaoLuInfo _0024oFe(int p1)
 	{
-		ConfigDataSouShenFengYaoLuInfo configDataSouShenFengYaoLuInfo = ConfigDataLoader.Instance.GetConfigDataSouShenFengYaoLuInfo(_1);
+		ConfigDataSouShenFengYaoLuInfo configDataSouShenFengYaoLuInfo = ConfigDataLoader.Instance.GetConfigDataSouShenFengYaoLuInfo(p1);
 		if (configDataSouShenFengYaoLuInfo == null)
 		{
 			return null;
 		}
 		SouShenFengYaoLuInfo souShenFengYaoLuInfo = new SouShenFengYaoLuInfo(configDataSouShenFengYaoLuInfo);
-		souShenFengYaoLuInfo.UnlockInGallery = _0024oIc(souShenFengYaoLuInfo.FengYaoLuConf.UnlockInGallery);
-		souShenFengYaoLuInfo.UnlockHeadImg = _0024oIc(souShenFengYaoLuInfo.FengYaoLuConf.UnlockHeadImg);
-		souShenFengYaoLuInfo.UnlockName = _0024oIc(souShenFengYaoLuInfo.FengYaoLuConf.UnlockName);
-		souShenFengYaoLuInfo.UnlockAppearPlace = _0024oIc(souShenFengYaoLuInfo.FengYaoLuConf.UnlockAppearPlace);
-		souShenFengYaoLuInfo.UnlockAppearTime = _0024oIc(souShenFengYaoLuInfo.FengYaoLuConf.UnlockAppearTime);
+		souShenFengYaoLuInfo.UnlockInGallery = _0024cJc(souShenFengYaoLuInfo.FengYaoLuConf.UnlockInGallery);
+		souShenFengYaoLuInfo.UnlockHeadImg = _0024cJc(souShenFengYaoLuInfo.FengYaoLuConf.UnlockHeadImg);
+		souShenFengYaoLuInfo.UnlockName = _0024cJc(souShenFengYaoLuInfo.FengYaoLuConf.UnlockName);
+		souShenFengYaoLuInfo.UnlockAppearPlace = _0024cJc(souShenFengYaoLuInfo.FengYaoLuConf.UnlockAppearPlace);
+		souShenFengYaoLuInfo.UnlockAppearTime = _0024cJc(souShenFengYaoLuInfo.FengYaoLuConf.UnlockAppearTime);
 		return souShenFengYaoLuInfo;
 	}
 
-	private bool _0024oIc(List<int> _1)
+	private bool _0024cJc(List<int> p1)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return true;
 		}
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			if (!_0024MEe(item))
+			if (!_0024vFe(item))
 			{
 				return false;
 			}
@@ -2566,11 +2566,11 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		return true;
 	}
 
-	public IEnumerable<SouShenFengYaoLuInfo> _0024gEe()
+	public IEnumerable<SouShenFengYaoLuInfo> _0024OFe()
 	{
 		foreach (KeyValuePair<int, ConfigDataSouShenFengYaoLuInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSouShenFengYaoLuInfo())
 		{
-			SouShenFengYaoLuInfo souShenFengYaoLuInfo = _0024FEe(item.Key);
+			SouShenFengYaoLuInfo souShenFengYaoLuInfo = _0024oFe(item.Key);
 			if (souShenFengYaoLuInfo != null)
 			{
 				yield return souShenFengYaoLuInfo;
@@ -2578,130 +2578,130 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		}
 	}
 
-	public bool _0024kEe(out int _1)
+	public bool _0024SFe(out int p1)
 	{
-		_1 = 0;
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_SouShenPVPFast, out _1))
+		p1 = 0;
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_SouShenPVPFast, out p1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024KEe(out int _1)
+	public bool _0024tFe(out int p1)
 	{
-		_1 = 0;
-		if (!_0024kEe(out _1))
+		p1 = 0;
+		if (!_0024SFe(out p1))
 		{
 			return false;
 		}
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		if (souShenGuildHallInfo == null || souShenGuildHallInfo.PVPInfo == null)
 		{
-			_1 = 13904;
+			p1 = 13904;
 			return false;
 		}
 		if (souShenGuildHallInfo.PVPInfo.WeekFirstWinState != 1)
 		{
-			_1 = 13904;
+			p1 = 13904;
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		if (_0024QIc(souShenGuildHallInfo.PVPInfo.WeekFirstWinDate, dateTime))
+		DateTime p2 = m_compBasicCtxBase._0024PUd();
+		if (_0024EJc(souShenGuildHallInfo.PVPInfo.WeekFirstWinDate, p2))
 		{
-			_1 = 13904;
+			p1 = 13904;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024OIc()
+	protected void _0024CJc()
 	{
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		if (souShenGuildHallInfo != null && souShenGuildHallInfo.PVPInfo != null)
 		{
-			_0024gQB("[SouShen] PVPWeekFirstWinReward status:{0} winDate:{1}", souShenGuildHallInfo.PVPInfo.WeekFirstWinState, souShenGuildHallInfo.PVPInfo.WeekFirstWinDate);
-			_0024jpb._0024eiE(0, null);
+			_0024OrB("[SouShen] PVPWeekFirstWinReward status:{0} winDate:{1}", souShenGuildHallInfo.PVPInfo.WeekFirstWinState, souShenGuildHallInfo.PVPInfo.WeekFirstWinDate);
+			_0024GPb._0024UjE(0, null);
 		}
 	}
 
-	protected void _0024pIc()
+	protected void _0024dJc()
 	{
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		if (souShenGuildHallInfo != null && souShenGuildHallInfo.PVPInfo != null)
 		{
-			DateTime dateTime = m_compBasicCtxBase._0024NTd();
-			if (_0024QIc(souShenGuildHallInfo.PVPInfo.WeekFirstWinDate, dateTime))
+			DateTime dateTime = m_compBasicCtxBase._0024PUd();
+			if (_0024EJc(souShenGuildHallInfo.PVPInfo.WeekFirstWinDate, dateTime))
 			{
-				_0024jpb._0024eiE(1, dateTime);
+				_0024GPb._0024UjE(1, dateTime);
 			}
-			_0024gQB("[SouShen] PVPWeekRewardSetBase status:{0} winDate:{1}", souShenGuildHallInfo.PVPInfo.WeekFirstWinState, souShenGuildHallInfo.PVPInfo.WeekFirstWinDate);
+			_0024OrB("[SouShen] PVPWeekRewardSetBase status:{0} winDate:{1}", souShenGuildHallInfo.PVPInfo.WeekFirstWinState, souShenGuildHallInfo.PVPInfo.WeekFirstWinDate);
 		}
 	}
 
-	protected bool _0024PIc()
+	protected bool _0024DJc()
 	{
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		if (souShenGuildHallInfo == null || souShenGuildHallInfo.PVPInfo == null)
 		{
 			return false;
 		}
 		bool result = false;
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		if (_0024QIc(souShenGuildHallInfo.PVPInfo.WeekFirstWinDate, dateTime) && souShenGuildHallInfo.PVPInfo.WeekFirstWinState == 1)
+		DateTime p = m_compBasicCtxBase._0024PUd();
+		if (_0024EJc(souShenGuildHallInfo.PVPInfo.WeekFirstWinDate, p) && souShenGuildHallInfo.PVPInfo.WeekFirstWinState == 1)
 		{
 			result = true;
-			_0024jpb._0024eiE(-1, null);
+			_0024GPb._0024UjE(-1, null);
 		}
 		return result;
 	}
 
-	protected void _0024qIc(SouShenPVPBattleReportInfo _1)
+	protected void _0024eJc(SouShenPVPBattleReportInfo p1)
 	{
-		_0024jpb._0024EiE(_1, ConfigDataSouShenPVPConstInfo.ConstValue.reportSaveMax);
+		_0024GPb._0024vjE(p1, ConfigDataSouShenPVPConstInfo.ConstValue.reportSaveMax);
 	}
 
-	protected bool _0024QIc(DateTime _1, DateTime _1)
+	protected bool _0024EJc(DateTime p1, DateTime p2)
 	{
-		return UnnaturalTimeCalculator._0024WMb(_1, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardDay, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardHour) != UnnaturalTimeCalculator._0024WMb(_1, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardDay, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardHour);
+		return UnnaturalTimeCalculator._0024CNb(p1, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardDay, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardHour) != UnnaturalTimeCalculator._0024CNb(p2, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardDay, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardHour);
 	}
 
-	public bool _0024lEe(ulong _1, out int _1)
+	public bool _0024TFe(ulong p1, out int p2)
 	{
-		_1 = 0;
-		if (!_0024kEe(out _1))
+		p2 = 0;
+		if (!_0024SFe(out p2))
 		{
 			return false;
 		}
-		if (_0024jpb._0024fiE(_1) == null)
+		if (_0024GPb._0024VjE(p1) == null)
 		{
-			_1 = 13908;
+			p2 = 13908;
 			return false;
 		}
 		return true;
 	}
 
-	private void _0024rIc()
+	private void _0024fJc()
 	{
-		_0024kpb.Clear();
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		_0024HPb.Clear();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		foreach (KeyValuePair<int, ConfigDataSouShenGuildHallMonsterRefinerInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSouShenGuildHallMonsterRefinerInfo())
 		{
 			ConfigDataSouShenGuildHallMonsterRefinerInfo value = item.Value;
-			if (souShenGuildHallInfo != null && souShenGuildHallInfo._0024ULb(value.ID) == null)
+			if (souShenGuildHallInfo != null && souShenGuildHallInfo._0024AMb(value.ID) == null)
 			{
 				SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = new SouShenGuildHallMonsterRefinerInfo(value.ID);
-				_0024kpb.set_Item(souShenGuildHallMonsterRefinerInfo.ID, souShenGuildHallMonsterRefinerInfo);
+				_0024HPb.set_Item(souShenGuildHallMonsterRefinerInfo.ID, souShenGuildHallMonsterRefinerInfo);
 			}
 		}
 	}
 
-	private void _0024RIc(int _1)
+	private void _0024FJc(int p1)
 	{
 		List<SouShenGuildHallMonsterRefinerInfo> list = new List<SouShenGuildHallMonsterRefinerInfo>();
-		foreach (SouShenGuildHallMonsterRefinerInfo value in _0024kpb.Values)
+		foreach (SouShenGuildHallMonsterRefinerInfo value in _0024HPb.Values)
 		{
-			if (value._0024RLb(_1) && _0024uIc(value.UnlockConditions))
+			if (value._0024Xmb(p1) && _0024iJc(value.UnlockConditions))
 			{
 				list.Add(value);
 			}
@@ -2712,22 +2712,22 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		}
 		foreach (SouShenGuildHallMonsterRefinerInfo item in list)
 		{
-			_0024kpb.Remove(item.ID);
-			_0024jpb._0024UHE(item);
-			GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.SouShenGuildHallMonsterRefinerUnlock, item.ID);
-			m_compPipeBase._0024QsD(gameEventDefault);
-			_0024gQB("[SouShen] GuildHallMonsterRefinerUnlockCheck monsterRefiner:{0} unlocked", item.ID);
+			_0024HPb.Remove(item.ID);
+			_0024GPb._0024ljE(item);
+			GameEventDefault p2 = new GameEventDefault(GameEventIdDefine.SouShenGuildHallMonsterRefinerUnlock, item.ID);
+			m_compPipeBase._0024StD(p2);
+			_0024OrB("[SouShen] GuildHallMonsterRefinerUnlockCheck monsterRefiner:{0} unlocked", item.ID);
 		}
 	}
 
-	private void _0024sIc()
+	private void _0024gJc()
 	{
 		m_unlockGuildHallMissionNPCs.Clear();
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		foreach (KeyValuePair<int, ConfigDataSouShenMissionRefinerInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSouShenMissionRefinerInfo())
 		{
 			ConfigDataSouShenMissionRefinerInfo value = item.Value;
-			if (souShenGuildHallInfo != null && souShenGuildHallInfo._0024VLb(value.ID) == null)
+			if (souShenGuildHallInfo != null && souShenGuildHallInfo._0024BMb(value.ID) == null)
 			{
 				SouShenMissionNPCInfo souShenMissionNPCInfo = new SouShenMissionNPCInfo(value.ID);
 				m_unlockGuildHallMissionNPCs.set_Item(souShenMissionNPCInfo.ID, souShenMissionNPCInfo);
@@ -2735,12 +2735,12 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		}
 	}
 
-	private void _0024SIc(int _1)
+	private void _0024GJc(int p1)
 	{
 		List<SouShenMissionNPCInfo> list = new List<SouShenMissionNPCInfo>();
 		foreach (SouShenMissionNPCInfo value in m_unlockGuildHallMissionNPCs.Values)
 		{
-			if (value._0024uLb(_1) && _0024uIc(value.UnlockConditions))
+			if (value._0024aMb(p1) && _0024iJc(value.UnlockConditions))
 			{
 				list.Add(value);
 			}
@@ -2752,19 +2752,19 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		foreach (SouShenMissionNPCInfo item in list)
 		{
 			m_unlockGuildHallMissionNPCs.Remove(item.ID);
-			_0024jpb._0024WHE(item);
-			_0024gQB("[SouShen] GuildHallMissionNPCUnlockCheck MissionNPC:{0} unlocked", item.ID);
+			_0024GPb._0024njE(item);
+			_0024OrB("[SouShen] GuildHallMissionNPCUnlockCheck MissionNPC:{0} unlocked", item.ID);
 		}
 	}
 
-	private void _0024tIc()
+	private void _0024hJc()
 	{
 		m_unlockBossChanges.Clear();
-		SouShenGuildHallInfo souShenGuildHallInfo = _0024jpb._0024lHE();
+		SouShenGuildHallInfo souShenGuildHallInfo = _0024GPb._0024BjE();
 		foreach (KeyValuePair<int, ConfigDataSouShenBossChallengeInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSouShenBossChallengeInfo())
 		{
 			ConfigDataSouShenBossChallengeInfo value = item.Value;
-			if (souShenGuildHallInfo != null && souShenGuildHallInfo._0024wLb(value.ID) == null)
+			if (souShenGuildHallInfo != null && souShenGuildHallInfo._0024cMb(value.ID) == null)
 			{
 				SouShenBossChallengeInfo souShenBossChallengeInfo = new SouShenBossChallengeInfo(value.ID);
 				m_unlockBossChanges.set_Item(souShenBossChallengeInfo.Id, souShenBossChallengeInfo);
@@ -2772,12 +2772,12 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		}
 	}
 
-	private void _0024TIc(int _1)
+	private void _0024HJc(int p1)
 	{
 		List<SouShenBossChallengeInfo> list = new List<SouShenBossChallengeInfo>();
 		foreach (SouShenBossChallengeInfo value in m_unlockBossChanges.Values)
 		{
-			if (value._0024TLb(_1) && _0024uIc(value.UnlockConds))
+			if (value._0024Zmb(p1) && _0024iJc(value.UnlockConds))
 			{
 				list.Add(value);
 			}
@@ -2789,20 +2789,20 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		foreach (SouShenBossChallengeInfo item in list)
 		{
 			m_unlockBossChanges.Remove(item.Id);
-			_0024jpb._0024XHE(item);
-			_0024gQB("[SouShen] GuildHallBossChallengeUnlockCheck BossChallenge:{0} unlocked", item.Id);
+			_0024GPb._0024ojE(item);
+			_0024OrB("[SouShen] GuildHallBossChallengeUnlockCheck BossChallenge:{0} unlocked", item.Id);
 		}
 	}
 
-	protected bool _0024uIc(List<int> _1)
+	protected bool _0024iJc(List<int> p1)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return true;
 		}
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			if (!_0024MEe(item))
+			if (!_0024vFe(item))
 			{
 				return false;
 			}
@@ -2810,13 +2810,13 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		return true;
 	}
 
-	protected virtual void _0024yne()
+	protected virtual void _0024nOe()
 	{
 	}
 
-	protected bool _0024UIc(int _1)
+	protected bool _0024IJc(int p1)
 	{
-		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
+		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
 		if (configDataSouShenCardInfo == null || !configDataSouShenCardInfo.IsSupportSouShen || configDataSouShenCardInfo.IsDisabled || configDataSouShenCardInfo.IsNPCOnly)
 		{
 			return true;
@@ -2824,120 +2824,120 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		return false;
 	}
 
-	protected bool _0024vIc(int _1)
+	protected bool _0024jJc(int p1)
 	{
-		if (_0024UIc(_1))
+		if (_0024IJc(p1))
 		{
 			return false;
 		}
-		switch (ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1).CardType)
+		switch (ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1).CardType)
 		{
 		case SouShenCardType.SouShenCardType_Character:
 		{
-			ConfigDataSouShenCharacterCardInfo configDataSouShenCharacterCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(_1);
+			ConfigDataSouShenCharacterCardInfo configDataSouShenCharacterCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(p1);
 			if (configDataSouShenCharacterCardInfo == null)
 			{
 				return false;
 			}
-			return m_compCharacterBase._0024qmD(configDataSouShenCharacterCardInfo.CharacterId) != null;
+			return m_compCharacterBase._0024snD(configDataSouShenCharacterCardInfo.CharacterId) != null;
 		}
 		case SouShenCardType.SouShenCardType_Monster:
-			return _0024jpb._0024SHE(_1, SouShenCardType.SouShenCardType_Monster) > 0;
+			return _0024GPb._0024jjE(p1, SouShenCardType.SouShenCardType_Monster) > 0;
 		case SouShenCardType.SouShenCardType_Spell:
-			return _0024jpb._0024SHE(_1, SouShenCardType.SouShenCardType_Spell) > 0;
+			return _0024GPb._0024jjE(p1, SouShenCardType.SouShenCardType_Spell) > 0;
 		default:
 			return false;
 		}
 	}
 
-	public bool _0024oEe(int _1, int _1, out int _1)
+	public bool _0024WFe(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		ConfigDataSouShenSelectCardPoolInfo configDataSouShenSelectCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataSouShenSelectCardPoolInfo(_1);
+		p3 = 0;
+		ConfigDataSouShenSelectCardPoolInfo configDataSouShenSelectCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataSouShenSelectCardPoolInfo(p1);
 		if (configDataSouShenSelectCardPoolInfo == null)
 		{
-			_1 = 13878;
+			p3 = 13878;
 			return false;
 		}
-		if (configDataSouShenSelectCardPoolInfo.PoolType == SouShenSelectCardPoolType.SouShenSelectCardPoolType_Activity && !_0024ZIc(_1))
+		if (configDataSouShenSelectCardPoolInfo.PoolType == SouShenSelectCardPoolType.SouShenSelectCardPoolType_Activity && !_0024NJc(p1))
 		{
-			_1 = 13878;
+			p3 = 13878;
 			return false;
 		}
-		if (!ConfigDataSouShenConstInfo.ConstValue.CardSelectTimesLimit.Contains(_1))
+		if (!ConfigDataSouShenConstInfo.ConstValue.CardSelectTimesLimit.Contains(p2))
 		{
-			_1 = 13879;
+			p3 = 13879;
 			return false;
 		}
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataSouShenSelectCardPoolInfo.Ticket);
 		if (configDataItemInfo == null)
 		{
-			_1 = 13880;
+			p3 = 13880;
 			return false;
 		}
-		BagItem bagItem = m_compBagBase._0024jhD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
+		BagItem bagItem = m_compBagBase._0024liD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
 		if (bagItem == null)
 		{
-			_1 = 13880;
+			p3 = 13880;
 			return false;
 		}
-		if (configDataSouShenSelectCardPoolInfo.TicketNum * _1 > bagItem.m_count)
+		if (configDataSouShenSelectCardPoolInfo.TicketNum * p2 > bagItem.m_count)
 		{
-			_1 = 13880;
+			p3 = 13880;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024OEe(int _1, out int _1)
+	public bool _0024xFe(int p1, out int p2)
 	{
-		_1 = 0;
-		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
+		p2 = 0;
+		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
 		if (configDataSouShenCardInfo == null || configDataSouShenCardInfo.IsDisabled)
 		{
-			_1 = 13811;
+			p2 = 13811;
 			return false;
 		}
 		if (!configDataSouShenCardInfo.CanComposed)
 		{
-			_1 = 13881;
+			p2 = 13881;
 			return false;
 		}
-		if (_0024jpb._0024SHE(_1, configDataSouShenCardInfo.CardType) >= ConfigDataSouShenConstInfo.ConstValue.OriginalCardNumMax)
+		if (_0024GPb._0024jjE(p1, configDataSouShenCardInfo.CardType) >= ConfigDataSouShenConstInfo.ConstValue.OriginalCardNumMax)
 		{
-			_1 = 13813;
+			p2 = 13813;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024pEe(int _1, out int _1)
+	public bool _0024XFe(int p1, out int p2)
 	{
-		if (!_0024OEe(_1, out _1))
+		if (!_0024xFe(p1, out p2))
 		{
 			return false;
 		}
-		foreach (ComposeItemInfo item in ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1).ComposeNeedItemNum)
+		foreach (ComposeItemInfo item in ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1).ComposeNeedItemNum)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.ItemId);
 			if (configDataItemInfo == null)
 			{
-				_1 = 13882;
+				p2 = 13882;
 				return false;
 			}
-			BagItem bagItem = m_compBagBase._0024jhD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
+			BagItem bagItem = m_compBagBase._0024liD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
 			if (bagItem == null || bagItem.m_count < item.Num)
 			{
-				_1 = 13882;
+				p2 = 13882;
 				return false;
 			}
 		}
 		return true;
 	}
 
-	protected void _0024VIc(int _1)
+	protected void _0024JJc(int p1)
 	{
-		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
+		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
 		if (configDataSouShenCardInfo == null)
 		{
 			return;
@@ -2947,38 +2947,38 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.ItemId);
 			if (configDataItemInfo != null && item.Num > 0)
 			{
-				string text = $"soushen composecardnew:{item.Num}";
-				m_compBagBase._0024MhD(configDataItemInfo.ItemType, configDataItemInfo.ID, item.Num, GameFunctionType.GameFunctionType_SouShenComposeCard, text);
+				string p2 = $"soushen composecardnew:{item.Num}";
+				m_compBagBase._0024OiD(configDataItemInfo.ItemType, configDataItemInfo.ID, item.Num, GameFunctionType.GameFunctionType_SouShenComposeCard, p2);
 			}
 		}
-		_0024jpb._0024tHE(_1, configDataSouShenCardInfo.CardType, 1);
-		_0024cIc(_1, 1, 5);
+		_0024GPb._0024JjE(p1, configDataSouShenCardInfo.CardType, 1);
+		_0024qjc(p1, 1, 5);
 	}
 
-	public bool _0024PEe(out int _1)
+	public bool _0024yFe(out int p1)
 	{
-		_1 = 0;
-		SouShenActiveTaskInfo souShenActiveTaskInfo = _0024jpb._0024HiE();
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024xYD(OperationalActivityType.OperationalActivityType_SouShenActiveTask);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(m_compBasicCtxBase._0024NTd()))
+		p1 = 0;
+		SouShenActiveTaskInfo souShenActiveTaskInfo = _0024GPb._0024yjE();
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024zZD(OperationalActivityType.OperationalActivityType_SouShenActiveTask);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024ike(m_compBasicCtxBase._0024PUd()))
 		{
-			_1 = 13883;
+			p1 = 13883;
 			return false;
 		}
-		int num = _0024wIc();
-		if (_0024WIc(num, souShenActiveTaskInfo.ActiveNumWhenGetReward).Count == 0)
+		int p2 = _0024kJc();
+		if (_0024KJc(p2, souShenActiveTaskInfo.ActiveNumWhenGetReward).Count == 0)
 		{
-			_1 = 13883;
+			p1 = 13883;
 			return false;
 		}
 		return true;
 	}
 
-	protected int _0024wIc()
+	protected int _0024kJc()
 	{
 		int result = 0;
 		ConfigDataItemInfo activeTaskItemConf = ConfigDataSouShenConstInfo.ConstValue.ActiveTaskItemConf;
-		BagItem bagItem = m_compBagBase._0024jhD<BagItem>(activeTaskItemConf.ItemType, activeTaskItemConf.ID);
+		BagItem bagItem = m_compBagBase._0024liD<BagItem>(activeTaskItemConf.ItemType, activeTaskItemConf.ID);
 		if (bagItem != null)
 		{
 			result = bagItem.m_count;
@@ -2986,15 +2986,15 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		return result;
 	}
 
-	protected List<ConfigDataSouShenActiveTaskRewardInfo> _0024WIc(int _1, int _1)
+	protected List<ConfigDataSouShenActiveTaskRewardInfo> _0024KJc(int p1, int p2)
 	{
-		_1 = Math.Min(_1, ConfigDataSouShenConstInfo.ConstValue.ActiveTaskMax);
-		_1 = Math.Min(_1, ConfigDataSouShenConstInfo.ConstValue.ActiveTaskMax);
+		p1 = Math.Min(p1, ConfigDataSouShenConstInfo.ConstValue.ActiveTaskMax);
+		p2 = Math.Min(p2, ConfigDataSouShenConstInfo.ConstValue.ActiveTaskMax);
 		List<ConfigDataSouShenActiveTaskRewardInfo> list = new List<ConfigDataSouShenActiveTaskRewardInfo>();
 		foreach (KeyValuePair<int, ConfigDataSouShenActiveTaskRewardInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSouShenActiveTaskRewardInfo())
 		{
 			ConfigDataSouShenActiveTaskRewardInfo value = item.Value;
-			if (_1 < value.ActiveNum && _1 >= value.ActiveNum)
+			if (p2 < value.ActiveNum && p1 >= value.ActiveNum)
 			{
 				list.Add(value);
 			}
@@ -3002,17 +3002,17 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		return list;
 	}
 
-	protected List<ItemInfo> _0024xIc(List<ConfigDataSouShenActiveTaskRewardInfo> _1)
+	protected List<ItemInfo> _0024lJc(List<ConfigDataSouShenActiveTaskRewardInfo> p1)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
-		foreach (ConfigDataSouShenActiveTaskRewardInfo item2 in _1)
+		foreach (ConfigDataSouShenActiveTaskRewardInfo item2 in p1)
 		{
 			foreach (ActiveRewardInfo reward in item2.Rewards)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(reward.ItemId);
 				if (configDataItemInfo == null || reward.Num == 0)
 				{
-					_0024HQB("[SouShen] SouShenActiveTaskRewardGet ID:{0} itemId:{1} config error", item2.ID, reward.ItemId);
+					_0024qrB("[SouShen] SouShenActiveTaskRewardGet ID:{0} itemId:{1} config error", item2.ID, reward.ItemId);
 				}
 				else
 				{
@@ -3029,66 +3029,66 @@ public abstract class GamePlayerCompSouShenBase(IGamePlayerCompOwner _1) : GameP
 		return list;
 	}
 
-	protected void _0024XIc(ILBOperationalActivityBase _1)
+	protected void _0024LJc(ILBOperationalActivityBase p1)
 	{
-		if (_1._0024QIe().ActivityType == OperationalActivityType.OperationalActivityType_SouShenActiveTask)
+		if (p1._0024Fke().ActivityType == OperationalActivityType.OperationalActivityType_SouShenActiveTask)
 		{
-			_0024Yne();
+			_0024NOe();
 		}
 	}
 
-	protected void _0024yIc(ILBOperationalActivityBase _1)
+	protected void _0024mJc(ILBOperationalActivityBase p1)
 	{
-		if (_1._0024QIe().ActivityType == OperationalActivityType.OperationalActivityType_SouShenActiveTask)
+		if (p1._0024Fke().ActivityType == OperationalActivityType.OperationalActivityType_SouShenActiveTask)
 		{
-			_0024YIc(m_compBasicCtxBase._0024NTd());
+			_0024MJc(m_compBasicCtxBase._0024PUd());
 		}
 	}
 
-	protected void _0024YIc(DateTime _1)
+	protected void _0024MJc(DateTime p1)
 	{
-		if (_0024jpb._0024HiE()._0024Fmb())
+		if (_0024GPb._0024yjE()._0024LMb())
 		{
-			_0024Yne();
+			_0024NOe();
 		}
 		foreach (int activeTask in ConfigDataSouShenConstInfo.ConstValue.ActiveTaskList)
 		{
-			if (!m_compMissionBase._0024TXD(activeTask, out var _, out var _3, _1: false) && _3 != 4601)
+			if (!m_compMissionBase._0024VYD(activeTask, out var _, out var p3, p4: false) && p3 != 4601)
 			{
-				_0024HQB("[SouShen][ActiveTask] - ActiveTaskStart mission:{0} Accept failed, err:{1}", activeTask, _3);
+				_0024qrB("[SouShen][ActiveTask] - ActiveTaskStart mission:{0} Accept failed, err:{1}", activeTask, p3);
 			}
 		}
-		_0024jpb._0024IiE(_1);
-		_0024gQB("[SouShen][ActiveTask] ActiveTaskStart:{0}", _1);
+		_0024GPb._0024zjE(p1);
+		_0024OrB("[SouShen][ActiveTask] ActiveTaskStart:{0}", p1);
 	}
 
-	protected virtual void _0024Yne()
+	protected virtual void _0024NOe()
 	{
-		_0024zIc();
+		_0024nJc();
 	}
 
-	protected void _0024zIc()
+	protected void _0024nJc()
 	{
-		SouShenActiveTaskInfo souShenActiveTaskInfo = _0024jpb._0024HiE();
-		_0024gQB("[SouShen][ActiveTask] ResetActiveTask:{0}", souShenActiveTaskInfo.GetActiveTaskTime);
-		m_compMissionBase._0024Whe(MissionType.MissionType_SouShenActiveTask);
-		int num = _0024wIc();
+		SouShenActiveTaskInfo souShenActiveTaskInfo = _0024GPb._0024yjE();
+		_0024OrB("[SouShen][ActiveTask] ResetActiveTask:{0}", souShenActiveTaskInfo.GetActiveTaskTime);
+		m_compMissionBase._0024LIe(MissionType.MissionType_SouShenActiveTask);
+		int num = _0024kJc();
 		if (num > 0)
 		{
 			ConfigDataItemInfo activeTaskItemConf = ConfigDataSouShenConstInfo.ConstValue.ActiveTaskItemConf;
-			m_compBagBase._0024MhD(activeTaskItemConf.ItemType, activeTaskItemConf.ID, num, GameFunctionType.GameFunctionType_SouShenActiveTask);
+			m_compBagBase._0024OiD(activeTaskItemConf.ItemType, activeTaskItemConf.ID, num, GameFunctionType.GameFunctionType_SouShenActiveTask);
 		}
-		_0024jpb._0024iiE();
+		_0024GPb._0024YjE();
 	}
 
-	protected bool _0024ZIc(int _1)
+	protected bool _0024NJc(int p1)
 	{
 		bool result = false;
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		foreach (ILBOperationalActivityBase item in m_compOperationalActivityBase._0024TYD(OperationalActivityType.OperationalActivityType_SouShenSelectCard))
+		DateTime dateTime = m_compBasicCtxBase._0024PUd();
+		foreach (ILBOperationalActivityBase item in m_compOperationalActivityBase._0024VZD(OperationalActivityType.OperationalActivityType_SouShenSelectCard))
 		{
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = item._0024QIe();
-			if (configDataOperationalActivityInfo != null && configDataOperationalActivityInfo.OperationalActivityParms.Count != 0 && dateTime >= item._0024RIe() && dateTime <= item._0024sIe() && configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1 == _1)
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = item._0024Fke();
+			if (configDataOperationalActivityInfo != null && configDataOperationalActivityInfo.OperationalActivityParms.Count != 0 && dateTime >= item._0024Gke() && dateTime <= item._0024hke() && configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1 == p1)
 			{
 				result = true;
 				break;

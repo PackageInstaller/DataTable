@@ -9,11 +9,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class AppointDataSection : AppointDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		AppointDataSectionNtf appointDataSectionNtf = _1 as AppointDataSectionNtf;
-		_0024Kcb((ushort)appointDataSectionNtf.Version, (ushort)appointDataSectionNtf.Version);
+		AppointDataSectionNtf appointDataSectionNtf = p1 as AppointDataSectionNtf;
+		_0024PCb((ushort)appointDataSectionNtf.Version, (ushort)appointDataSectionNtf.Version);
 		CurAppointInfo = new AppointInfo
 		{
 			AppointInfoId = appointDataSectionNtf.AppointInfo.AppointInfoId,
@@ -43,7 +43,7 @@ public sealed class AppointDataSection : AppointDataSectionBase, IClientDataSect
 		{
 			AppointRewardInfo appointRewardInfo = new AppointRewardInfo();
 			appointRewardInfo.IsDailyReward = reward.IsDailyReward;
-			appointRewardInfo.Rewards.AddRange(PBTransformer._0024sVb(reward.Rewards));
+			appointRewardInfo.Rewards.AddRange(PBTransformer._0024Zwb(reward.Rewards));
 			CurAppointInfo.RewardList.Add(appointRewardInfo);
 		}
 	}

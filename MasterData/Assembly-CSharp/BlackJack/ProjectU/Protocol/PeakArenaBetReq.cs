@@ -78,13 +78,13 @@ public sealed class PeakArenaBetReq : IMessage<PeakArenaBetReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public PeakArenaBetReq(PeakArenaBetReq _1)
+	public PeakArenaBetReq(PeakArenaBetReq p1)
 		: this()
 	{
-		MatchupId_ = _1.MatchupId_;
-		UserId_ = _1.UserId_;
-		JettonNums_ = _1.JettonNums_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MatchupId_ = p1.MatchupId_;
+		UserId_ = p1.UserId_;
+		JettonNums_ = p1.JettonNums_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class PeakArenaBetReq : IMessage<PeakArenaBetReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PeakArenaBetReq);
+		return Equals(p1 as PeakArenaBetReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PeakArenaBetReq _1)
+	public bool Equals(PeakArenaBetReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MatchupId != _1.MatchupId)
+		if (MatchupId != p1.MatchupId)
 		{
 			return false;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (JettonNums != _1.JettonNums)
+		if (JettonNums != p1.JettonNums)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class PeakArenaBetReq : IMessage<PeakArenaBetReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MatchupId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MatchupId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MatchupId);
 		}
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(18);
+			p1.WriteString(UserId);
 		}
 		if (JettonNums != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(JettonNums);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(JettonNums);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class PeakArenaBetReq : IMessage<PeakArenaBetReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PeakArenaBetReq _1)
+	public void MergeFrom(PeakArenaBetReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MatchupId != 0)
+			if (p1.MatchupId != 0)
 			{
-				MatchupId = _1.MatchupId;
+				MatchupId = p1.MatchupId;
 			}
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.JettonNums != 0)
+			if (p1.JettonNums != 0)
 			{
-				JettonNums = _1.JettonNums;
+				JettonNums = p1.JettonNums;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MatchupId = _1.ReadInt32();
+				MatchupId = p1.ReadInt32();
 				break;
 			case 18u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 24u:
-				JettonNums = _1.ReadInt32();
+				JettonNums = p1.ReadInt32();
 				break;
 			}
 		}

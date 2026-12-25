@@ -110,15 +110,15 @@ public sealed class ConfigDataTianDiZhanJiEntryInfo : IMessage<ConfigDataTianDiZ
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTianDiZhanJiEntryInfo(ConfigDataTianDiZhanJiEntryInfo _1)
+	public ConfigDataTianDiZhanJiEntryInfo(ConfigDataTianDiZhanJiEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityID_ = _1.ActivityID_;
-		ChallengeLevelIds_ = _1.ChallengeLevelIds_.Clone();
-		DaysSinceFuncOpen_ = _1.DaysSinceFuncOpen_;
-		UnrealSeaId_ = _1.UnrealSeaId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityID_ = p1.ActivityID_;
+		ChallengeLevelIds_ = p1.ChallengeLevelIds_.Clone();
+		DaysSinceFuncOpen_ = p1.DaysSinceFuncOpen_;
+		UnrealSeaId_ = p1.UnrealSeaId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -128,43 +128,43 @@ public sealed class ConfigDataTianDiZhanJiEntryInfo : IMessage<ConfigDataTianDiZ
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTianDiZhanJiEntryInfo);
+		return Equals(p1 as ConfigDataTianDiZhanJiEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTianDiZhanJiEntryInfo _1)
+	public bool Equals(ConfigDataTianDiZhanJiEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityID != _1.ActivityID)
+		if (ActivityID != p1.ActivityID)
 		{
 			return false;
 		}
-		if (!ChallengeLevelIds_.Equals(_1.ChallengeLevelIds_))
+		if (!ChallengeLevelIds_.Equals(p1.ChallengeLevelIds_))
 		{
 			return false;
 		}
-		if (DaysSinceFuncOpen != _1.DaysSinceFuncOpen)
+		if (DaysSinceFuncOpen != p1.DaysSinceFuncOpen)
 		{
 			return false;
 		}
-		if (UnrealSeaId != _1.UnrealSeaId)
+		if (UnrealSeaId != p1.UnrealSeaId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,32 +202,32 @@ public sealed class ConfigDataTianDiZhanJiEntryInfo : IMessage<ConfigDataTianDiZ
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityID);
 		}
-		ChallengeLevelIds_.WriteTo(_1, _repeated_ChallengeLevelIds_codec);
+		ChallengeLevelIds_.WriteTo(p1, _repeated_ChallengeLevelIds_codec);
 		if (DaysSinceFuncOpen != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DaysSinceFuncOpen);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DaysSinceFuncOpen);
 		}
 		if (UnrealSeaId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(UnrealSeaId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(UnrealSeaId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -260,24 +260,24 @@ public sealed class ConfigDataTianDiZhanJiEntryInfo : IMessage<ConfigDataTianDiZ
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTianDiZhanJiEntryInfo _1)
+	public void MergeFrom(ConfigDataTianDiZhanJiEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityID != 0)
+		if (p1.ActivityID != 0)
 		{
-			ActivityID = _1.ActivityID;
+			ActivityID = p1.ActivityID;
 		}
 		if (ChallengeLevelIds_ == CommonFields.DefaultInts)
 		{
 			ChallengeLevelIds_ = CommonFields.TempInts;
-			ChallengeLevelIds_.Add(_1.ChallengeLevelIds_);
+			ChallengeLevelIds_.Add(p1.ChallengeLevelIds_);
 			if (ChallengeLevelIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -289,42 +289,42 @@ public sealed class ConfigDataTianDiZhanJiEntryInfo : IMessage<ConfigDataTianDiZ
 		}
 		else
 		{
-			ChallengeLevelIds_.Add(_1.ChallengeLevelIds_);
+			ChallengeLevelIds_.Add(p1.ChallengeLevelIds_);
 		}
-		if (_1.DaysSinceFuncOpen != 0)
+		if (p1.DaysSinceFuncOpen != 0)
 		{
-			DaysSinceFuncOpen = _1.DaysSinceFuncOpen;
+			DaysSinceFuncOpen = p1.DaysSinceFuncOpen;
 		}
-		if (_1.UnrealSeaId != 0)
+		if (p1.UnrealSeaId != 0)
 		{
-			UnrealSeaId = _1.UnrealSeaId;
+			UnrealSeaId = p1.UnrealSeaId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityID = _1.ReadInt32();
+				ActivityID = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (ChallengeLevelIds_ == CommonFields.DefaultInts)
 				{
 					ChallengeLevelIds_ = CommonFields.TempInts;
-					ChallengeLevelIds_.AddEntriesFrom(_1, _repeated_ChallengeLevelIds_codec);
+					ChallengeLevelIds_.AddEntriesFrom(p1, _repeated_ChallengeLevelIds_codec);
 					if (ChallengeLevelIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -336,14 +336,14 @@ public sealed class ConfigDataTianDiZhanJiEntryInfo : IMessage<ConfigDataTianDiZ
 				}
 				else
 				{
-					ChallengeLevelIds_.AddEntriesFrom(_1, _repeated_ChallengeLevelIds_codec);
+					ChallengeLevelIds_.AddEntriesFrom(p1, _repeated_ChallengeLevelIds_codec);
 				}
 				break;
 			case 40u:
-				DaysSinceFuncOpen = _1.ReadInt32();
+				DaysSinceFuncOpen = p1.ReadInt32();
 				break;
 			case 48u:
-				UnrealSeaId = _1.ReadInt32();
+				UnrealSeaId = p1.ReadInt32();
 				break;
 			}
 		}

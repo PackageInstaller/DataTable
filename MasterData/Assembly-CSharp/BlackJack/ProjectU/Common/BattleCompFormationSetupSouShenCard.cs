@@ -4,97 +4,97 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public class BattleCompFormationSetupSouShenCard(IBattleCompOwner _1, List<PlayerTeamBattleFormationInfo> _1, uint _1) : BattleCompFormationSetup4MultiPlayer(_1, _1, _1), IBattleCompFormationSetupSouShenCard, IBattleFormationSetupBase
+public class BattleCompFormationSetupSouShenCard(IBattleCompOwner p1, List<PlayerTeamBattleFormationInfo> p2, uint p3) : BattleCompFormationSetup4MultiPlayer(p1, p2, p3), IBattleCompFormationSetupSouShenCard, IBattleFormationSetupBase
 {
 	protected IBattleCompSouShenCardGroup m_compCardGroup;
 
 	protected Dictionary<ControllerId, bool> m_cardFormationConfirmInfos = new Dictionary<ControllerId, bool>();
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
 		m_confirmTimeout = (uint)(ConfigDataSouShenCardGameRuleInfo.Instance.PrepareTimeout * 1000);
-		m_compCardGroup = m_owner._0024Bdd();
+		m_compCardGroup = m_owner._0024Ded();
 		return true;
 	}
 
-	public override void _0024cDC()
+	public override void _0024xeC()
 	{
-		base._0024cDC();
-		m_compCardGroup._0024lVC();
+		base._0024xeC();
+		m_compCardGroup._0024LWC();
 	}
 
-	public override bool _0024oxC(ControllerId _1, out int _1)
+	public override bool _0024OyC(ControllerId p1, out int p2)
 	{
-		_1 = 1070;
+		p2 = 1070;
 		return false;
 	}
 
-	public override bool _0024tXC(ControllerId _1, out int _1)
+	public override bool _0024TYC(ControllerId p1, out int p2)
 	{
-		if (!base._0024tXC(_1, out _1))
+		if (!base._0024TYC(p1, out p2))
 		{
 			return false;
 		}
-		if (m_cardFormationConfirmInfos.TryGetValue(_1, out var value) && value)
+		if (m_cardFormationConfirmInfos.TryGetValue(p1, out var value) && value)
 		{
-			_1 = 0;
+			p2 = 0;
 			return true;
 		}
-		_1 = 13859;
+		p2 = 13859;
 		return false;
 	}
 
-	public override bool _0024DXC(ControllerId _1, List<int> _1, long _1, out int _1)
+	public override bool _0024eYC(ControllerId p1, List<int> p2, long p3, out int p4)
 	{
-		if (!_0024eNA(_1, out _1))
+		if (!_0024uNA(p1, out p4))
 		{
 			return false;
 		}
-		if (!m_compCardGroup._0024OVC(_1, _1, out _1))
+		if (!m_compCardGroup._0024pWC(p1, p2, out p4))
 		{
 			return false;
 		}
-		m_compCardGroup._0024oVC(_1, _1);
-		if (!_0024ENA(_1, out _1))
+		m_compCardGroup._0024OWC(p1, p2);
+		if (!_0024UNA(p1, out p4))
 		{
-			DebugUtility._0024rdb("ManualActionCtxExchangeHandCard, FormationConfirm err, controllerId:{0}, errCode:{1}", _1, _1);
+			DebugUtility._0024WDb("ManualActionCtxExchangeHandCard, FormationConfirm err, controllerId:{0}, errCode:{1}", p1, p4);
 			return false;
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	private bool _0024eNA(ControllerId _1, out int _1)
+	private bool _0024uNA(ControllerId p1, out int p2)
 	{
-		if (!base._0024tXC(_1, out _1))
+		if (!base._0024TYC(p1, out p2))
 		{
 			return false;
 		}
-		if (_0024fXC())
+		if (_0024FYC())
 		{
-			_1 = 1046;
+			p2 = 1046;
 			return false;
 		}
-		if (_0024gXC(_1))
+		if (_0024GYC(p1))
 		{
-			_1 = 13873;
+			p2 = 13873;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private bool _0024ENA(ControllerId _1, out int _1)
+	private bool _0024UNA(ControllerId p1, out int p2)
 	{
-		m_cardFormationConfirmInfos.set_Item(_1, true);
-		return _0024SXC(_1, out _1);
+		m_cardFormationConfirmInfos.set_Item(p1, true);
+		return _0024tYC(p1, out p2);
 	}
 
-	public int _0024IyC()
+	public int _0024jzC()
 	{
 		foreach (PlayerTeamBattleFormationInfo playerInitFormation in m_playerInitFormations)
 		{
@@ -106,37 +106,37 @@ public class BattleCompFormationSetupSouShenCard(IBattleCompOwner _1, List<Playe
 		return 0;
 	}
 
-	public override bool _0024OxC(BattleTeamPlayer _1)
+	public override bool _0024pyC(BattleTeamPlayer p1)
 	{
 		return true;
 	}
 
-	public override bool _0024pxC(BattleTeamPlayer _1)
+	public override bool _0024PyC(BattleTeamPlayer p1)
 	{
 		return true;
 	}
 
-	public override bool _0024jXC(ControllerId _1, CharInstanceInfo _1, Grid2D _1, out int _1)
+	public override bool _0024JYC(ControllerId p1, CharInstanceInfo p2, Grid2D p3, out int p4)
 	{
-		_1 = 13850;
+		p4 = 13850;
 		return false;
 	}
 
-	public override bool _0024nXC(ControllerId _1, int _1, out int _1)
+	public override bool _0024NYC(ControllerId p1, int p2, out int p3)
 	{
-		_1 = 13850;
+		p3 = 13850;
 		return false;
 	}
 
-	protected override bool _0024uXC(PlayerTeamBattleFormationInfo _1, BattleTeamPlayer _1)
+	protected override bool _0024UYC(PlayerTeamBattleFormationInfo p1, BattleTeamPlayer p2)
 	{
-		m_compCardGroup._0024KVC(_1.m_controllerId, _1.m_cardGroupInfo);
-		_0024fNA(_1, _1.m_cardGroupInfo);
-		_1._0024OHA(_1.m_controllerId);
+		m_compCardGroup._0024lWC(p1.m_controllerId, p1.m_cardGroupInfo);
+		_0024vNA(p2, p1.m_cardGroupInfo);
+		p2._0024diA(p1.m_controllerId);
 		return true;
 	}
 
-	protected override List<BattleTeamPlayer> _0024PxC()
+	protected override List<BattleTeamPlayer> _0024qyC()
 	{
 		List<BattleTeamPlayer> list = null;
 		if (m_curWorkingTeamList.Count == 0)
@@ -160,55 +160,55 @@ public class BattleCompFormationSetupSouShenCard(IBattleCompOwner _1, List<Playe
 		return list;
 	}
 
-	protected override void _0024QxC(BattleTeamPlayer _1)
+	protected override void _0024ryC(BattleTeamPlayer p1)
 	{
-		base._0024QxC(_1);
-		if (_1._0024hHA()._0024IyA())
+		base._0024ryC(p1);
+		if (p1._0024VHA()._0024CYA())
 		{
-			m_compCardGroup._0024oVC(_1._0024oHA(), EnumerableEmptyRefs.EmptyListInts);
-			_0024ENA(_1._0024oHA(), out var _);
+			m_compCardGroup._0024OWC(p1._0024CiA(), EnumerableEmptyRefs.EmptyListInts);
+			_0024UNA(p1._0024CiA(), out var _);
 			if (true)
 			{
-				_1._0024kIA();
+				p1._0024ZIA();
 			}
 		}
 	}
 
-	protected override bool _0024qxC(BattleTeamPlayer _1)
+	protected override bool _0024QyC(BattleTeamPlayer p1)
 	{
 		return true;
 	}
 
-	private void _0024fNA(BattleTeamPlayer _1, SouShenCardGroupInfo _1)
+	private void _0024vNA(BattleTeamPlayer p1, SouShenCardGroupInfo p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		int num = _1._0024QLb();
-		List<ConfActorPose> list = _0024bMA(_1._0024NHA());
+		int num = p2._0024Wmb();
+		List<ConfActorPose> list = _0024rMA(p1._0024ciA());
 		if (list != null && list.Count != 0)
 		{
 			ConfActorPose confActorPose = list.get_Item(0);
-			Grid2D grid2D = new Grid2D(confActorPose.X, confActorPose.Y);
-			if (m_compActorContainer._0024DUC(num, _1.MonsterRefinerSkinId, _1, grid2D) == null)
+			Grid2D p3 = new Grid2D(confActorPose.X, confActorPose.Y);
+			if (m_compActorContainer._0024eVC(num, p2.MonsterRefinerSkinId, p1, p3) == null)
 			{
-				DebugUtility._0024rdb("InitMonsterRefiner failed, controllerId:{0}, monsterRefinerId:{1}", _1._0024oHA(), num);
+				DebugUtility._0024WDb("InitMonsterRefiner failed, controllerId:{0}, monsterRefinerId:{1}", p1._0024CiA(), num);
 			}
 		}
 	}
 
-	public List<Grid2D> _0024FNA(BattleTeamBase _1)
+	public List<Grid2D> _0024VNA(BattleTeamBase p1)
 	{
 		List<Grid2D> list = new List<Grid2D>();
-		BattleCamp battleCamp = _1._0024NHA();
-		List<ConfActorPose> list2 = _0024bMA(battleCamp);
+		BattleCamp p2 = p1._0024ciA();
+		List<ConfActorPose> list2 = _0024rMA(p2);
 		Grid2D grid2D = new Grid2D(list2.get_Item(0).X, list2.get_Item(0).Y);
 		foreach (ConfActorPose item in list2)
 		{
 			list.Add(new Grid2D(item.X, item.Y));
 		}
-		Grid2D grid2D2 = _0024gNA(_1);
+		Grid2D grid2D2 = _0024wNA(p1);
 		int num = Math.Abs(grid2D.X - grid2D2.X);
 		int num2 = Math.Abs(grid2D.Y - grid2D2.Y);
 		bool flag = num >= num2;
@@ -226,9 +226,9 @@ public class BattleCompFormationSetupSouShenCard(IBattleCompOwner _1, List<Playe
 			flag3 = grid2D.Y >= grid2D2.Y;
 			flag5 = !flag3;
 		}
-		List<BattleActorBase> list3 = _1._0024JHA();
+		List<BattleActorBase> list3 = p1._0024yHA();
 		BattleActorBase battleActorBase = null;
-		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = m_compActorContainer._0024eUC(_1._0024oHA());
+		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = m_compActorContainer._0024EVC(p1._0024CiA());
 		foreach (BattleActorBase item2 in list3)
 		{
 			if (item2 != battleActorSouShenMonsterRefiner)
@@ -237,7 +237,7 @@ public class BattleCompFormationSetupSouShenCard(IBattleCompOwner _1, List<Playe
 				{
 					battleActorBase = item2;
 				}
-				else if ((flag2 && battleActorBase._0024lFC().X > item2._0024lFC().X) || (flag4 && battleActorBase._0024lFC().X < item2._0024lFC().X) || (flag3 && battleActorBase._0024lFC().Y > item2._0024lFC().Y) || (flag5 && battleActorBase._0024lFC().Y < item2._0024lFC().Y))
+				else if ((flag2 && battleActorBase._0024GGC().X > item2._0024GGC().X) || (flag4 && battleActorBase._0024GGC().X < item2._0024GGC().X) || (flag3 && battleActorBase._0024GGC().Y > item2._0024GGC().Y) || (flag5 && battleActorBase._0024GGC().Y < item2._0024GGC().Y))
 				{
 					battleActorBase = item2;
 				}
@@ -251,7 +251,7 @@ public class BattleCompFormationSetupSouShenCard(IBattleCompOwner _1, List<Playe
 		int maxY = m_compMap.m_maxY;
 		if (flag2)
 		{
-			int x = battleActorBase._0024lFC().X;
+			int x = battleActorBase._0024GGC().X;
 			for (int i = x; i < maxX; i++)
 			{
 				int j;
@@ -266,7 +266,7 @@ public class BattleCompFormationSetupSouShenCard(IBattleCompOwner _1, List<Playe
 		}
 		if (flag4)
 		{
-			int x2 = battleActorBase._0024lFC().X;
+			int x2 = battleActorBase._0024GGC().X;
 			for (int i2 = 0; i2 <= x2; i2++)
 			{
 				int j2;
@@ -281,7 +281,7 @@ public class BattleCompFormationSetupSouShenCard(IBattleCompOwner _1, List<Playe
 		}
 		if (flag3)
 		{
-			int y = battleActorBase._0024lFC().Y;
+			int y = battleActorBase._0024GGC().Y;
 			for (int i3 = 0; i3 < maxX; i3++)
 			{
 				int j3;
@@ -296,7 +296,7 @@ public class BattleCompFormationSetupSouShenCard(IBattleCompOwner _1, List<Playe
 		}
 		if (flag5)
 		{
-			int y2 = battleActorBase._0024lFC().Y;
+			int y2 = battleActorBase._0024GGC().Y;
 			for (int i4 = 0; i4 < maxX; i4++)
 			{
 				int j4;
@@ -312,17 +312,17 @@ public class BattleCompFormationSetupSouShenCard(IBattleCompOwner _1, List<Playe
 		return list;
 	}
 
-	private Grid2D _0024gNA(BattleTeamBase _1)
+	private Grid2D _0024wNA(BattleTeamBase p1)
 	{
-		BattleCamp battleCamp = ((_1._0024NHA() == BattleCamp.Attack) ? BattleCamp.Defend : BattleCamp.Attack);
-		List<ConfActorPose> list = _0024bMA(battleCamp);
+		BattleCamp p2 = ((p1._0024ciA() == BattleCamp.Attack) ? BattleCamp.Defend : BattleCamp.Attack);
+		List<ConfActorPose> list = _0024rMA(p2);
 		if (list != null && list.Count > 0)
 		{
 			return new Grid2D(list.get_Item(0).X, list.get_Item(0).Y);
 		}
-		foreach (BattleSceneActorSetupInfo charActorSetup in m_compBasicCtx._0024dDC().CharActorSetups)
+		foreach (BattleSceneActorSetupInfo charActorSetup in m_compBasicCtx._0024yeC().CharActorSetups)
 		{
-			if (!BattleTeamTypeRelationship._0024HyA((BattleTeamType)charActorSetup.TeamType, _1._0024hHA()))
+			if (!BattleTeamTypeRelationship._0024BYA((BattleTeamType)charActorSetup.TeamType, p1._0024VHA()))
 			{
 				return new Grid2D(charActorSetup.X, charActorSetup.Y);
 			}

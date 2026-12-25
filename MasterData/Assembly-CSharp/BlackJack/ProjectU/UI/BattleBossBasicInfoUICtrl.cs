@@ -75,48 +75,48 @@ public class BattleBossBasicInfoUICtrl : UIControllerBase
 	[AutoBind("./RiderBar", AutoBindAttribute.InitState.Inactive, false)]
 	protected Slider m_shiBar;
 
-	public static BattleBossBasicInfoUICtrl Create(Transform _1)
+	public static BattleBossBasicInfoUICtrl Create(Transform p1)
 	{
-		return GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BossBasicInfoUIPrefab.prefab"), _1, _1: false).AddPrefabController<BattleBossBasicInfoUICtrl>();
+		return GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BossBasicInfoUIPrefab.prefab"), p1, p3: false).AddPrefabController<BattleBossBasicInfoUICtrl>();
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
 		m_buffDetailButton.onClick.AddListener(OnBufDetailClick);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UpdateSceneActorBloodState, UpdateActorUI);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UpdateSceneActorBloodValue, UpdateActorUI);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.ShowSceneActorBlood, ShowSceneBlood);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UIAttachActorBuf, UpdateActorUI);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UIDetachActorBuf, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.UpdateSceneActorBloodState, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.UpdateSceneActorBloodValue, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.ShowSceneActorBlood, ShowSceneBlood);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.UIAttachActorBuf, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.UIDetachActorBuf, UpdateActorUI);
 	}
 
 	public override void Clear()
 	{
 		base.Clear();
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UpdateSceneActorBloodState, UpdateActorUI);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UpdateSceneActorBloodValue, UpdateActorUI);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.ShowSceneActorBlood, ShowSceneBlood);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UIAttachActorBuf, UpdateActorUI);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UIDetachActorBuf, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.UpdateSceneActorBloodState, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.UpdateSceneActorBloodValue, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.ShowSceneActorBlood, ShowSceneBlood);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.UIAttachActorBuf, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.UIDetachActorBuf, UpdateActorUI);
 		m_hpBarMgr = null;
 	}
 
-	public void SetBossActorInfo(BattleActorInfo _1)
+	public void SetBossActorInfo(BattleActorInfo p1)
 	{
-		m_actorId = _1.ActorId;
+		m_actorId = p1.ActorId;
 		if (m_hpBarMgr == null)
 		{
-			m_hpBarMgr = BattleExtraHpBarManager.CreateMgr(_1.CharacterId, m_bloodItemPrefab, m_bloodItemParent, m_bloodFill, m_nextBloodFill, null);
+			m_hpBarMgr = BattleExtraHpBarManager.CreateMgr(p1.CharacterId, m_bloodItemPrefab, m_bloodItemParent, m_bloodFill, m_nextBloodFill, null);
 		}
 		else
 		{
-			m_hpBarMgr.UpdateConfigInfo(_1.CharacterId);
+			m_hpBarMgr.UpdateConfigInfo(p1.CharacterId);
 		}
 		m_nextBloodFill.SetActiveSafely(m_hpBarMgr != null);
 	}
 
-	public void UpdateBossUI(int _1 = -1)
+	public void UpdateBossUI(int p1 = -1)
 	{
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(m_actorId);
 		if (sceneActor == null)
@@ -124,50 +124,50 @@ public class BattleBossBasicInfoUICtrl : UIControllerBase
 			Debug.LogError("Boss actor info is null");
 			return;
 		}
-		UpdateInfo(sceneActor.BattleActorInfo, _1);
+		UpdateInfo(sceneActor.BattleActorInfo, p1);
 		UpdateBufView();
 	}
 
-	private void ShowSceneBlood(int _1)
+	private void ShowSceneBlood(int p1)
 	{
-		SceneActorBase sceneActorByType = BattleSceneActorManager.Instance.GetSceneActorByType(_1, ActorType.Actor);
-		if (sceneActorByType != null && sceneActorByType.BattleActorInfo.CharacterId == BattleStaticVar.mainBattle._0024UwA())
+		SceneActorBase sceneActorByType = BattleSceneActorManager.Instance.GetSceneActorByType(p1, ActorType.Actor);
+		if (sceneActorByType != null && sceneActorByType.BattleActorInfo.CharacterId == BattleStaticVar.mainBattle._0024OWA())
 		{
-			m_actorId = _1;
+			m_actorId = p1;
 		}
-		UpdateActorUI(_1);
+		UpdateActorUI(p1);
 	}
 
-	private void UpdateActorUI(int _1)
+	private void UpdateActorUI(int p1)
 	{
-		if (!BattleStaticVar.isSkippingBattlePerformance && m_actorId == _1)
+		if (!BattleStaticVar.isSkippingBattlePerformance && m_actorId == p1)
 		{
 			UpdateBossUI();
 		}
 	}
 
-	private void UpdateInfo(BattleActorInfo _1, int _1)
+	private void UpdateInfo(BattleActorInfo p1, int p2)
 	{
-		m_headIcon.sprite = Singleton<LoaderManager>.Instance.GetResource(_1.CharacterShowInfo.Head) as Sprite;
-		m_name.text = _1.Name;
-		m_levelText.text = _1.Level.ToString();
-		m_bloodBar.value = (float)_1.Hp * 1f / (float)_1.MaxHp;
-		m_bloodText.text = $"{_1.Hp}/{_1.MaxHp}";
-		m_shieldBar.SetActiveSafely(_1._0024Rtb());
-		m_shieldBar.value = ((_1.MaxShield == 0) ? 0f : ((float)_1.Shield * 1f / (float)_1.MaxShield));
-		BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, _1.Shield, _1.ShieldLifeTime);
-		m_shieldTextValue.text = $"{_1.Shield}/{_1.MaxShield}";
-		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
+		m_headIcon.sprite = Singleton<LoaderManager>.Instance.GetResource(p1.CharacterShowInfo.Head) as Sprite;
+		m_name.text = p1.Name;
+		m_levelText.text = p1.Level.ToString();
+		m_bloodBar.value = (float)p1.Hp * 1f / (float)p1.MaxHp;
+		m_bloodText.text = $"{p1.Hp}/{p1.MaxHp}";
+		m_shieldBar.SetActiveSafely(p1._0024zTb());
+		m_shieldBar.value = ((p1.MaxShield == 0) ? 0f : ((float)p1.Shield * 1f / (float)p1.MaxShield));
+		BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, p1.Shield, p1.ShieldLifeTime);
+		m_shieldTextValue.text = $"{p1.Shield}/{p1.MaxShield}";
+		ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
 		if (m_hpBarMgr != null)
 		{
-			m_hpBarMgr.UpdateBloodInfo(_1, -1, _1);
+			m_hpBarMgr.UpdateBloodInfo(p1, -1, p2);
 		}
 		if (m_shiBar != null)
 		{
-			m_shiBar.SetActiveSafely(_1.CareerType == CareerType.CareerType_Rider);
+			m_shiBar.SetActiveSafely(p1.CareerType == CareerType.CareerType_Rider);
 			if (m_shiBar.gameObject.activeSelf)
 			{
-				m_shiBar.value = (float)_1.RiderShi * 1f / (float)ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(_1.CharacterId);
+				m_shiBar.value = (float)p1.RiderShi * 1f / (float)ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(p1.CharacterId);
 			}
 		}
 	}
@@ -176,7 +176,7 @@ public class BattleBossBasicInfoUICtrl : UIControllerBase
 	{
 		if (m_buffs.Count > 0)
 		{
-			BattleBuffInfoGroupUITask.ShowBuffList(m_buffs, _1: false);
+			BattleBuffInfoGroupUITask.ShowBuffList(m_buffs, p2: false);
 		}
 	}
 
@@ -191,7 +191,7 @@ public class BattleBossBasicInfoUICtrl : UIControllerBase
 		m_buffs.Clear();
 		foreach (BattleBuffItemUIController bufItem in m_bufItems)
 		{
-			bufItem.SetActiveSafely(_1: false);
+			bufItem.SetActiveSafely(p2: false);
 		}
 		if (battleActorInfo.Bufs == null || battleActorInfo.Bufs.Count == 0)
 		{
@@ -221,7 +221,7 @@ public class BattleBossBasicInfoUICtrl : UIControllerBase
 				battleBuffItemUIController = m_bufItems.get_Item(i);
 			}
 			battleBuffItemUIController.SetInfo(m_buffs.get_Item(i));
-			battleBuffItemUIController.SetActiveSafely(_1: true);
+			battleBuffItemUIController.SetActiveSafely(p2: true);
 		}
 	}
 }

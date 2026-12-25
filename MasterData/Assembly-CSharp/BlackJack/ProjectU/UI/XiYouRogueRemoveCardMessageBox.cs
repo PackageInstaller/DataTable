@@ -40,25 +40,25 @@ public class XiYouRogueRemoveCardMessageBox : UIControllerBase
 		});
 		m_confirmBtn.AddClickListener(() =>
 		{
-			OnChooseConfirm(_1: true);
+			OnChooseConfirm(p1: true);
 		});
 	}
 
-	public void ShowUI(string _1, bool _1, Action<bool> _1)
+	public void ShowUI(string p1, bool p2, Action<bool> p3)
 	{
-		ActionOnConfirmChoose = _1;
-		m_messageText.SetTextSafely(_1);
-		m_messageTitleState.SetToUIStateExtra(_1 ? "Remove" : "Custom");
+		ActionOnConfirmChoose = p3;
+		m_messageText.SetTextSafely(p1);
+		m_messageTitleState.SetToUIStateExtra(p2 ? "Remove" : "Custom");
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	private void OnChooseConfirm(bool _1 = false)
+	private void OnChooseConfirm(bool p1 = false)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag && ActionOnConfirmChoose != null)
 			{
-				ActionOnConfirmChoose(_1);
+				ActionOnConfirmChoose(p1);
 			}
 		});
 	}

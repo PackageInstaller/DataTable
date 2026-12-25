@@ -5,7 +5,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.Scene;
 
-public class SceneMapCamera(GameObject _1) : ManualCamera(_1)
+public class SceneMapCamera(GameObject p1) : ManualCamera(p1)
 {
 	protected float m_maxMoveSpeedFactor = 0.33f;
 
@@ -36,14 +36,14 @@ public class SceneMapCamera(GameObject _1) : ManualCamera(_1)
 		m_cameraFollowMode = CameraFollowMode.Default;
 		InitializeDefaultValue();
 		m_cinemachineVirtualCameraContainer = m_root.GetComponent<CinemachineVirtualCameraContainer>();
-		m_cinemachineVirtualCameraContainer.m_virtualCameras.ForEach((CinemachineVirtualCamera cinemachineVirtualCamera) =>
+		m_cinemachineVirtualCameraContainer.m_virtualCameras.ForEach((CinemachineVirtualCamera p1) =>
 		{
-			cinemachineVirtualCamera.SetActiveSafely(_1: false);
-			cinemachineVirtualCamera.m_Lens.FieldOfView = m_cameraFieldOfView;
+			p1.SetActiveSafely(p2: false);
+			p1.m_Lens.FieldOfView = m_cameraFieldOfView;
 		});
-		m_cinemachineVirtualCameraContainer.m_virtualCameraDollyPaths.ForEach((CinemachineTrackedDolly cinemachineTrackedDolly) =>
+		m_cinemachineVirtualCameraContainer.m_virtualCameraDollyPaths.ForEach((CinemachineTrackedDolly p1) =>
 		{
-			cinemachineTrackedDolly.m_PositionUnits = CinemachinePathBase.PositionUnits.Normalized;
+			p1.m_PositionUnits = CinemachinePathBase.PositionUnits.Normalized;
 		});
 		UpdateLogicMapFieldRect();
 		Disable();
@@ -66,17 +66,17 @@ public class SceneMapCamera(GameObject _1) : ManualCamera(_1)
 		}
 	}
 
-	public override void SetVirtualCameraFar(float _1)
+	public override void SetVirtualCameraFar(float p1)
 	{
 		m_cinemachineVirtualCameraContainer.m_virtualCameras.ForEach((CinemachineVirtualCamera cinemachineVirtualCamera) =>
 		{
-			cinemachineVirtualCamera.m_Lens.FarClipPlane = _1;
+			cinemachineVirtualCamera.m_Lens.FarClipPlane = p1;
 		});
 	}
 
-	public override void Tick(float _1)
+	public override void Tick(float p1)
 	{
-		base.Tick(_1);
+		base.Tick(p1);
 		if (MainCamera != null)
 		{
 			AudioPlayUtility.Set3DListener(m_position, MainCamera.transform.rotation);
@@ -89,12 +89,12 @@ public class SceneMapCamera(GameObject _1) : ManualCamera(_1)
 		m_currentZoomValue = m_defaultZoomValue;
 	}
 
-	public void SetCameraZoomValue(float _1)
+	public void SetCameraZoomValue(float p1)
 	{
-		m_currentZoomValue = _1;
+		m_currentZoomValue = p1;
 	}
 
-	public bool SwitchSceneMapCamera(int _1, bool _1 = false)
+	public bool SwitchSceneMapCamera(int p1, bool p2 = false)
 	{
 		bool result = false;
 		if (m_cinemachineVirtualCameraContainer == null)
@@ -105,9 +105,9 @@ public class SceneMapCamera(GameObject _1) : ManualCamera(_1)
 		{
 			return false;
 		}
-		if (m_cinemachineVirtualCameraContainer.CurrentIndex != _1)
+		if (m_cinemachineVirtualCameraContainer.CurrentIndex != p1)
 		{
-			if (_1)
+			if (p2)
 			{
 				CinemachineBrain component = MainCamera.GetComponent<CinemachineBrain>();
 				if (component != null)
@@ -115,12 +115,12 @@ public class SceneMapCamera(GameObject _1) : ManualCamera(_1)
 					component.UseDefaultBlendOnce = true;
 				}
 			}
-			m_virtualCamera.SetActiveSafely(_1: false);
-			m_virtualCamera = m_cinemachineVirtualCameraContainer[_1];
-			m_virtualCamera.SetActiveSafely(_1: true);
+			m_virtualCamera.SetActiveSafely(p2: false);
+			m_virtualCamera = m_cinemachineVirtualCameraContainer[p1];
+			m_virtualCamera.SetActiveSafely(p2: true);
 			result = true;
 		}
-		m_cameraZoomDollyCart = m_cinemachineVirtualCameraContainer.m_virtualCameraDollyPaths.get_Item(_1);
+		m_cameraZoomDollyCart = m_cinemachineVirtualCameraContainer.m_virtualCameraDollyPaths.get_Item(p1);
 		m_cameraZoomDollyCart.m_PathPosition = CurrentZoomValue;
 		UpdateCameraMoveDir();
 		return result;

@@ -121,16 +121,16 @@ public sealed class ConfigDataDivineWeaponInfo : IMessage<ConfigDataDivineWeapon
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDivineWeaponInfo(ConfigDataDivineWeaponInfo _1)
+	public ConfigDataDivineWeaponInfo(ConfigDataDivineWeaponInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockWeaponEnhanceLevel_ = _1.UnlockWeaponEnhanceLevel_;
-		Achievements_ = _1.Achievements_.Clone();
-		EnhanceGroups_ = _1.EnhanceGroups_.Clone();
-		SkillUnitId_ = _1.SkillUnitId_;
-		IsFake_ = _1.IsFake_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockWeaponEnhanceLevel_ = p1.UnlockWeaponEnhanceLevel_;
+		Achievements_ = p1.Achievements_.Clone();
+		EnhanceGroups_ = p1.EnhanceGroups_.Clone();
+		SkillUnitId_ = p1.SkillUnitId_;
+		IsFake_ = p1.IsFake_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -140,47 +140,47 @@ public sealed class ConfigDataDivineWeaponInfo : IMessage<ConfigDataDivineWeapon
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDivineWeaponInfo);
+		return Equals(p1 as ConfigDataDivineWeaponInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDivineWeaponInfo _1)
+	public bool Equals(ConfigDataDivineWeaponInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UnlockWeaponEnhanceLevel != _1.UnlockWeaponEnhanceLevel)
+		if (UnlockWeaponEnhanceLevel != p1.UnlockWeaponEnhanceLevel)
 		{
 			return false;
 		}
-		if (!Achievements_.Equals(_1.Achievements_))
+		if (!Achievements_.Equals(p1.Achievements_))
 		{
 			return false;
 		}
-		if (!EnhanceGroups_.Equals(_1.EnhanceGroups_))
+		if (!EnhanceGroups_.Equals(p1.EnhanceGroups_))
 		{
 			return false;
 		}
-		if (SkillUnitId != _1.SkillUnitId)
+		if (SkillUnitId != p1.SkillUnitId)
 		{
 			return false;
 		}
-		if (IsFake != _1.IsFake)
+		if (IsFake != p1.IsFake)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -219,33 +219,33 @@ public sealed class ConfigDataDivineWeaponInfo : IMessage<ConfigDataDivineWeapon
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UnlockWeaponEnhanceLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(UnlockWeaponEnhanceLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(UnlockWeaponEnhanceLevel);
 		}
-		Achievements_.WriteTo(_1, _repeated_Achievements_codec);
-		EnhanceGroups_.WriteTo(_1, _repeated_EnhanceGroups_codec);
+		Achievements_.WriteTo(p1, _repeated_Achievements_codec);
+		EnhanceGroups_.WriteTo(p1, _repeated_EnhanceGroups_codec);
 		if (SkillUnitId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SkillUnitId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SkillUnitId);
 		}
 		if (IsFake)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsFake);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsFake);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -279,24 +279,24 @@ public sealed class ConfigDataDivineWeaponInfo : IMessage<ConfigDataDivineWeapon
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDivineWeaponInfo _1)
+	public void MergeFrom(ConfigDataDivineWeaponInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.UnlockWeaponEnhanceLevel != 0)
+		if (p1.UnlockWeaponEnhanceLevel != 0)
 		{
-			UnlockWeaponEnhanceLevel = _1.UnlockWeaponEnhanceLevel;
+			UnlockWeaponEnhanceLevel = p1.UnlockWeaponEnhanceLevel;
 		}
 		if (Achievements_ == CommonFields.DefaultInts)
 		{
 			Achievements_ = CommonFields.TempInts;
-			Achievements_.Add(_1.Achievements_);
+			Achievements_.Add(p1.Achievements_);
 			if (Achievements_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -308,12 +308,12 @@ public sealed class ConfigDataDivineWeaponInfo : IMessage<ConfigDataDivineWeapon
 		}
 		else
 		{
-			Achievements_.Add(_1.Achievements_);
+			Achievements_.Add(p1.Achievements_);
 		}
 		if (EnhanceGroups_ == CommonFields.DefaultInts)
 		{
 			EnhanceGroups_ = CommonFields.TempInts;
-			EnhanceGroups_.Add(_1.EnhanceGroups_);
+			EnhanceGroups_.Add(p1.EnhanceGroups_);
 			if (EnhanceGroups_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -325,42 +325,42 @@ public sealed class ConfigDataDivineWeaponInfo : IMessage<ConfigDataDivineWeapon
 		}
 		else
 		{
-			EnhanceGroups_.Add(_1.EnhanceGroups_);
+			EnhanceGroups_.Add(p1.EnhanceGroups_);
 		}
-		if (_1.SkillUnitId != 0)
+		if (p1.SkillUnitId != 0)
 		{
-			SkillUnitId = _1.SkillUnitId;
+			SkillUnitId = p1.SkillUnitId;
 		}
-		if (_1.IsFake)
+		if (p1.IsFake)
 		{
-			IsFake = _1.IsFake;
+			IsFake = p1.IsFake;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UnlockWeaponEnhanceLevel = _1.ReadInt32();
+				UnlockWeaponEnhanceLevel = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (Achievements_ == CommonFields.DefaultInts)
 				{
 					Achievements_ = CommonFields.TempInts;
-					Achievements_.AddEntriesFrom(_1, _repeated_Achievements_codec);
+					Achievements_.AddEntriesFrom(p1, _repeated_Achievements_codec);
 					if (Achievements_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -372,7 +372,7 @@ public sealed class ConfigDataDivineWeaponInfo : IMessage<ConfigDataDivineWeapon
 				}
 				else
 				{
-					Achievements_.AddEntriesFrom(_1, _repeated_Achievements_codec);
+					Achievements_.AddEntriesFrom(p1, _repeated_Achievements_codec);
 				}
 				break;
 			case 40u:
@@ -380,7 +380,7 @@ public sealed class ConfigDataDivineWeaponInfo : IMessage<ConfigDataDivineWeapon
 				if (EnhanceGroups_ == CommonFields.DefaultInts)
 				{
 					EnhanceGroups_ = CommonFields.TempInts;
-					EnhanceGroups_.AddEntriesFrom(_1, _repeated_EnhanceGroups_codec);
+					EnhanceGroups_.AddEntriesFrom(p1, _repeated_EnhanceGroups_codec);
 					if (EnhanceGroups_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -392,14 +392,14 @@ public sealed class ConfigDataDivineWeaponInfo : IMessage<ConfigDataDivineWeapon
 				}
 				else
 				{
-					EnhanceGroups_.AddEntriesFrom(_1, _repeated_EnhanceGroups_codec);
+					EnhanceGroups_.AddEntriesFrom(p1, _repeated_EnhanceGroups_codec);
 				}
 				break;
 			case 48u:
-				SkillUnitId = _1.ReadInt32();
+				SkillUnitId = p1.ReadInt32();
 				break;
 			case 56u:
-				IsFake = _1.ReadBool();
+				IsFake = p1.ReadBool();
 				break;
 			}
 		}

@@ -5,23 +5,23 @@ namespace BlackJack.ProjectU.Common;
 public class LogicEventPreActionIncludeExtraMoveExec : LogicEvent
 {
 	[CompilerGenerated]
-	private bool _0024KK;
+	private bool _0024lK;
 
 	public bool IsWait
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024KK;
+			return _0024lK;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024KK = value;
+			_0024lK = value;
 		}
 	}
 
-	public LogicEventPreActionIncludeExtraMoveExec(bool _1)
+	public LogicEventPreActionIncludeExtraMoveExec(bool p1)
 	{
 		m_eventCategory = LogicEventCategory.LogicEventCategory_SkillAndBattle;
 		m_eventId = LogicEventIDDefine.LogicEventIDDefine_PreActionIncludeExtraMoveExec;

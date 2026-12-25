@@ -64,32 +64,32 @@ public class JiuRuTowerRoundFightUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<JiuRuTowerSubLevelViewUIController>(m_mirrorPrefab);
-		m_mirrorPrefab.SetActiveSafely(_1: false);
+		m_mirrorPrefab.SetActiveSafely(p2: false);
 	}
 
-	public void InitLevelGroup(int _1)
+	public void InitLevelGroup(int p1)
 	{
-		string text;
-		switch (_1)
+		string p2;
+		switch (p1)
 		{
 		case 4:
-			text = "GroupBy4";
+			p2 = "GroupBy4";
 			m_subLevelGroupCtrl = GameObjectUtility.AddControllerToGameObject<JiuRuTowerRoundFightSubLevelGroupUIController>(m_groupBy4);
 			break;
 		case 3:
-			text = "GroupBy3";
+			p2 = "GroupBy3";
 			m_subLevelGroupCtrl = GameObjectUtility.AddControllerToGameObject<JiuRuTowerRoundFightSubLevelGroupUIController>(m_groupBy3);
 			break;
 		case 2:
-			text = "GroupBy2";
+			p2 = "GroupBy2";
 			m_subLevelGroupCtrl = GameObjectUtility.AddControllerToGameObject<JiuRuTowerRoundFightSubLevelGroupUIController>(m_groupBy2);
 			break;
 		default:
 			Debug.LogError("JiuRuTowerRoundFightUIController.InitLevelGroup SubLevel Count Error");
 			return;
 		}
-		m_groupStateCtrl.SetToUIStateExtra(text);
-		m_moonRootCtrl.SetToUIStateExtra(_1.ToString(), true);
+		m_groupStateCtrl.SetToUIStateExtra(p2);
+		m_moonRootCtrl.SetToUIStateExtra(p1.ToString(), p2: true);
 		m_moonList.Clear();
 		foreach (GameObject child in m_moonRoot.GetChildren())
 		{
@@ -105,9 +105,9 @@ public class JiuRuTowerRoundFightUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
 	public UIProcess GetRewardShowUIPrecess()
@@ -115,18 +115,18 @@ public class JiuRuTowerRoundFightUIController : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_rewardPreviewButtonCtrl, "CanGet"));
 	}
 
-	public void UpdatePanel(int _1, List<int> _1, Dictionary<int, bool> _1, bool _1 = false, int _1 = 0, bool _1 = false)
+	public void UpdatePanel(int p1, List<int> p2, Dictionary<int, bool> p3, bool p4 = false, int p5 = 0, bool p6 = false)
 	{
-		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(_1);
-		m_isClearLevel = !JiuRuTowerUtil.IsLevelClear(_1) | _1;
-		m_subLevelGroupCtrl.UpdatePanel(_1, _1, _1, _1, m_isClearLevel);
+		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(p1);
+		m_isClearLevel = !JiuRuTowerUtil.IsLevelClear(p1) | p6;
+		m_subLevelGroupCtrl.UpdatePanel(p2, p3, p4, p5, m_isClearLevel);
 		m_rewardPreviewButtonCtrl.SetToUIStateExtra(m_isClearLevel ? "Normal" : "Hide");
-		m_layerText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LayerUnit), UIUtility.GetSingleChineseNumber(configDataJiuruTowerLevelInfo.Level));
+		m_layerText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LayerUnit), UIUtility.GetSingleChineseNumber(configDataJiuruTowerLevelInfo.Level));
 	}
 
-	public void PlayerMoonAni(int _1)
+	public void PlayerMoonAni(int p1)
 	{
-		m_subLevelGroupCtrl.PlayUnlockAni(_1, m_isClearLevel);
+		m_subLevelGroupCtrl.PlayUnlockAni(p1, m_isClearLevel);
 	}
 
 	public GameObject GetRewardPreviewPanelRoot()
@@ -134,11 +134,11 @@ public class JiuRuTowerRoundFightUIController : UIControllerBase
 		return m_rewardPreviewPanel;
 	}
 
-	private void OnDescButtonClick(int _1)
+	private void OnDescButtonClick(int p1)
 	{
 		if (EventOnDescButtonClick != null)
 		{
-			EventOnDescButtonClick(_1);
+			EventOnDescButtonClick(p1);
 		}
 	}
 }

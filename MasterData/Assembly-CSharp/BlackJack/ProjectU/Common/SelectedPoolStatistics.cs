@@ -13,9 +13,9 @@ public class SelectedPoolStatistics
 
 	public Dictionary<int, int> m_cardItemsId2Times = new Dictionary<int, int>();
 
-	public SelectedPoolStatistics(int _1)
+	public SelectedPoolStatistics(int p1)
 	{
-		m_poolId = _1;
+		m_poolId = p1;
 	}
 
 	public override string ToString()

@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBattleReport : BattleRecord
 {
 	[CompilerGenerated]
-	private GuildBattleReportInfo _0024LIA;
+	private GuildBattleReportInfo _0024DjA;
 
 	public GuildBattleReportInfo ReportInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024LIA;
+			return _0024DjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LIA = value;
+			_0024DjA = value;
 		}
 	}
 
@@ -25,9 +25,9 @@ public class GuildBattleReport : BattleRecord
 	{
 	}
 
-	public GuildBattleReport(GuildBattleReportInfo _1, BattleRecord _1)
-		: base(_1)
+	public GuildBattleReport(GuildBattleReportInfo p1, BattleRecord p2)
+		: base(p2)
 	{
-		ReportInfo = _1;
+		ReportInfo = p1;
 	}
 }

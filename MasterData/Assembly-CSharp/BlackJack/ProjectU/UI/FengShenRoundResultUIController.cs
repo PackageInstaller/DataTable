@@ -61,9 +61,9 @@ public class FengShenRoundResultUIController : UIControllerBase
 		m_attributeCtrl = GameObjectUtility.AddControllerToGameObject<FengshenTrainAttributesUIController>(m_propertyParent.gameObject);
 	}
 
-	public UIProcess GetShowUIProcess(bool _1)
+	public UIProcess GetShowUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "ShowSuccess" : "ShowDefeat"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "ShowSuccess" : "ShowDefeat"));
 	}
 
 	public UIProcess GetCloseUIProcess()
@@ -71,51 +71,51 @@ public class FengShenRoundResultUIController : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close"));
 	}
 
-	public void UpdatePanel(FengShenFinalStatisticsInfo _1)
+	public void UpdatePanel(FengShenFinalStatisticsInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_levelTxt.text = _1.TeamLevel.ToString();
-			ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(_1.RoundId);
-			m_roundNameTxt.text = ConfigDataUtils._0024MGb(configDataFengShenRoundInfo.TitleStrKey);
-			m_attributeCtrl.UpdatePanel(_1.TrainingProperties);
-			m_commandTxt.text = CharacterUtil.GetCharQualityStr(GetPropertyQuality(_1.RoundId, _1.TrainingProperties, FengShenTrainingPropertyType.FengShenTrainingPropertyType_Command));
-			m_forceTxt.text = CharacterUtil.GetCharQualityStr(GetPropertyQuality(_1.RoundId, _1.TrainingProperties, FengShenTrainingPropertyType.FengShenTrainingPropertyType_Intellect));
-			m_charmTxt.text = CharacterUtil.GetCharQualityStr(GetPropertyQuality(_1.RoundId, _1.TrainingProperties, FengShenTrainingPropertyType.FengShenTrainingPropertyType_Force));
-			m_intelligenceTxt.text = CharacterUtil.GetCharQualityStr(GetPropertyQuality(_1.RoundId, _1.TrainingProperties, FengShenTrainingPropertyType.FengShenTrainingPropertyType_Charm));
-			GameObject gameObject = m_charPool.Refresh(0, out var _2, m_chiefParent.gameObject);
-			UIUtility.SetSmallHeadIcon(gameObject.transform.Find("CharImage").GetComponent<Image>(), gameObject.transform.Find("RarityImage").GetComponent<Image>(), _1.ChiefId, false);
-			for (int i = 0; i < _1.SelectedAssists.Count; i++)
+			m_levelTxt.text = p1.TeamLevel.ToString();
+			ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(p1.RoundId);
+			m_roundNameTxt.text = ConfigDataUtils._0024Shb(configDataFengShenRoundInfo.TitleStrKey);
+			m_attributeCtrl.UpdatePanel(p1.TrainingProperties);
+			m_commandTxt.text = CharacterUtil.GetCharQualityStr(GetPropertyQuality(p1.RoundId, p1.TrainingProperties, FengShenTrainingPropertyType.FengShenTrainingPropertyType_Command));
+			m_forceTxt.text = CharacterUtil.GetCharQualityStr(GetPropertyQuality(p1.RoundId, p1.TrainingProperties, FengShenTrainingPropertyType.FengShenTrainingPropertyType_Intellect));
+			m_charmTxt.text = CharacterUtil.GetCharQualityStr(GetPropertyQuality(p1.RoundId, p1.TrainingProperties, FengShenTrainingPropertyType.FengShenTrainingPropertyType_Force));
+			m_intelligenceTxt.text = CharacterUtil.GetCharQualityStr(GetPropertyQuality(p1.RoundId, p1.TrainingProperties, FengShenTrainingPropertyType.FengShenTrainingPropertyType_Charm));
+			GameObject gameObject = m_charPool.Refresh(0, out var p2, m_chiefParent.gameObject);
+			UIUtility.SetSmallHeadIcon(gameObject.transform.Find("CharImage").GetComponent<Image>(), gameObject.transform.Find("RarityImage").GetComponent<Image>(), p1.ChiefId, p4: false);
+			for (int i = 0; i < p1.SelectedAssists.Count; i++)
 			{
-				int num = _1.SelectedAssists.get_Item(i);
-				gameObject = m_charPool.Refresh(i + 1, out _2, m_assistParent.gameObject);
-				UIUtility.SetSmallHeadIcon(gameObject.transform.Find("CharImage").GetComponent<Image>(), gameObject.transform.Find("RarityImage").GetComponent<Image>(), num, false);
+				int p3 = p1.SelectedAssists.get_Item(i);
+				gameObject = m_charPool.Refresh(i + 1, out p2, m_assistParent.gameObject);
+				UIUtility.SetSmallHeadIcon(gameObject.transform.Find("CharImage").GetComponent<Image>(), gameObject.transform.Find("RarityImage").GetComponent<Image>(), p3, p4: false);
 			}
-			m_charPool.DeactiveFrom(_1.SelectedAssists.Count + 1);
+			m_charPool.DeactiveFrom(p1.SelectedAssists.Count + 1);
 		}
 	}
 
-	private CharPropertyQuality GetPropertyQuality(int _1, Dictionary<FengShenTrainingPropertyType, int> _1, FengShenTrainingPropertyType _1)
+	private CharPropertyQuality GetPropertyQuality(int p1, Dictionary<FengShenTrainingPropertyType, int> p2, FengShenTrainingPropertyType p3)
 	{
-		if (_1 == null || !_1.ContainsKey(_1))
+		if (p2 == null || !p2.ContainsKey(p3))
 		{
 			return CharPropertyQuality.CharPropertyQuality_D;
 		}
-		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(_1);
+		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(p1);
 		if (configDataFengShenRoundInfo == null)
 		{
 			return CharPropertyQuality.CharPropertyQuality_D;
 		}
 		int count = configDataFengShenRoundInfo.PropertyGrade.Count;
-		if (count > 0 && _1.get_Item(_1) > configDataFengShenRoundInfo.PropertyGrade.get_Item(0))
+		if (count > 0 && p2.get_Item(p3) > configDataFengShenRoundInfo.PropertyGrade.get_Item(0))
 		{
 			return CharPropertyQuality.CharPropertyQuality_A;
 		}
-		if (count > 1 && _1.get_Item(_1) > configDataFengShenRoundInfo.PropertyGrade.get_Item(1))
+		if (count > 1 && p2.get_Item(p3) > configDataFengShenRoundInfo.PropertyGrade.get_Item(1))
 		{
 			return CharPropertyQuality.CharPropertyQuality_B;
 		}
-		if (count > 2 && _1.get_Item(_1) > configDataFengShenRoundInfo.PropertyGrade.get_Item(2))
+		if (count > 2 && p2.get_Item(p3) > configDataFengShenRoundInfo.PropertyGrade.get_Item(2))
 		{
 			return CharPropertyQuality.CharPropertyQuality_C;
 		}

@@ -12,8 +12,8 @@ public class ActionProcessBufLevel : ActionProcess
 
 	public int m_lifeTime;
 
-	public ActionProcessBufLevel(int _1)
-		: base(_1)
+	public ActionProcessBufLevel(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_BuffLevel;
 	}

@@ -109,7 +109,7 @@ public sealed class ConfigDataCTriditionalStyleExtCharsInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string BuffDesc => ConfigDataUtils._0024MGb(BuffDescStrKey);
+	public string BuffDesc => ConfigDataUtils._0024Shb(BuffDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCTriditionalStyleExtCharsInfo()
@@ -117,16 +117,16 @@ public sealed class ConfigDataCTriditionalStyleExtCharsInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCTriditionalStyleExtCharsInfo(ConfigDataCTriditionalStyleExtCharsInfo _1)
+	public ConfigDataCTriditionalStyleExtCharsInfo(ConfigDataCTriditionalStyleExtCharsInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupId_ = _1.GroupId_;
-		CharId_ = _1.CharId_;
-		CharBufGroupList_ = _1.CharBufGroupList_.Clone();
-		CharAssistList_ = _1.CharAssistList_.Clone();
-		BuffDescStrKey_ = _1.BuffDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupId_ = p1.GroupId_;
+		CharId_ = p1.CharId_;
+		CharBufGroupList_ = p1.CharBufGroupList_.Clone();
+		CharAssistList_ = p1.CharAssistList_.Clone();
+		BuffDescStrKey_ = p1.BuffDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -136,47 +136,47 @@ public sealed class ConfigDataCTriditionalStyleExtCharsInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCTriditionalStyleExtCharsInfo);
+		return Equals(p1 as ConfigDataCTriditionalStyleExtCharsInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCTriditionalStyleExtCharsInfo _1)
+	public bool Equals(ConfigDataCTriditionalStyleExtCharsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (!CharBufGroupList_.Equals(_1.CharBufGroupList_))
+		if (!CharBufGroupList_.Equals(p1.CharBufGroupList_))
 		{
 			return false;
 		}
-		if (!CharAssistList_.Equals(_1.CharAssistList_))
+		if (!CharAssistList_.Equals(p1.CharAssistList_))
 		{
 			return false;
 		}
-		if (BuffDescStrKey != _1.BuffDescStrKey)
+		if (BuffDescStrKey != p1.BuffDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -215,33 +215,33 @@ public sealed class ConfigDataCTriditionalStyleExtCharsInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupId);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CharId);
 		}
-		CharBufGroupList_.WriteTo(_1, _repeated_CharBufGroupList_codec);
-		CharAssistList_.WriteTo(_1, _repeated_CharAssistList_codec);
+		CharBufGroupList_.WriteTo(p1, _repeated_CharBufGroupList_codec);
+		CharAssistList_.WriteTo(p1, _repeated_CharAssistList_codec);
 		if (BuffDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(BuffDescStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(BuffDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -275,28 +275,28 @@ public sealed class ConfigDataCTriditionalStyleExtCharsInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCTriditionalStyleExtCharsInfo _1)
+	public void MergeFrom(ConfigDataCTriditionalStyleExtCharsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
 		if (CharBufGroupList_ == CommonFields.DefaultInts)
 		{
 			CharBufGroupList_ = CommonFields.TempInts;
-			CharBufGroupList_.Add(_1.CharBufGroupList_);
+			CharBufGroupList_.Add(p1.CharBufGroupList_);
 			if (CharBufGroupList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -308,12 +308,12 @@ public sealed class ConfigDataCTriditionalStyleExtCharsInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			CharBufGroupList_.Add(_1.CharBufGroupList_);
+			CharBufGroupList_.Add(p1.CharBufGroupList_);
 		}
 		if (CharAssistList_ == CommonFields.DefaultBattleAssistTargetInfos)
 		{
 			CharAssistList_ = CommonFields.TempBattleAssistTargetInfos;
-			CharAssistList_.Add(_1.CharAssistList_);
+			CharAssistList_.Add(p1.CharAssistList_);
 			if (CharAssistList_.Count != 0)
 			{
 				CommonFields.TempBattleAssistTargetInfos = new RepeatedField<BattleAssistTargetInfo>();
@@ -325,41 +325,41 @@ public sealed class ConfigDataCTriditionalStyleExtCharsInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			CharAssistList_.Add(_1.CharAssistList_);
+			CharAssistList_.Add(p1.CharAssistList_);
 		}
-		if (_1.BuffDescStrKey.Length != 0)
+		if (p1.BuffDescStrKey.Length != 0)
 		{
-			BuffDescStrKey = _1.BuffDescStrKey;
+			BuffDescStrKey = p1.BuffDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (CharBufGroupList_ == CommonFields.DefaultInts)
 				{
 					CharBufGroupList_ = CommonFields.TempInts;
-					CharBufGroupList_.AddEntriesFrom(_1, _repeated_CharBufGroupList_codec);
+					CharBufGroupList_.AddEntriesFrom(p1, _repeated_CharBufGroupList_codec);
 					if (CharBufGroupList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -371,14 +371,14 @@ public sealed class ConfigDataCTriditionalStyleExtCharsInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					CharBufGroupList_.AddEntriesFrom(_1, _repeated_CharBufGroupList_codec);
+					CharBufGroupList_.AddEntriesFrom(p1, _repeated_CharBufGroupList_codec);
 				}
 				break;
 			case 50u:
 				if (CharAssistList_ == CommonFields.DefaultBattleAssistTargetInfos)
 				{
 					CharAssistList_ = CommonFields.TempBattleAssistTargetInfos;
-					CharAssistList_.AddEntriesFrom(_1, _repeated_CharAssistList_codec);
+					CharAssistList_.AddEntriesFrom(p1, _repeated_CharAssistList_codec);
 					if (CharAssistList_.Count != 0)
 					{
 						CommonFields.TempBattleAssistTargetInfos = new RepeatedField<BattleAssistTargetInfo>();
@@ -390,11 +390,11 @@ public sealed class ConfigDataCTriditionalStyleExtCharsInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					CharAssistList_.AddEntriesFrom(_1, _repeated_CharAssistList_codec);
+					CharAssistList_.AddEntriesFrom(p1, _repeated_CharAssistList_codec);
 				}
 				break;
 			case 58u:
-				BuffDescStrKey = string.Intern(_1.ReadString());
+				BuffDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

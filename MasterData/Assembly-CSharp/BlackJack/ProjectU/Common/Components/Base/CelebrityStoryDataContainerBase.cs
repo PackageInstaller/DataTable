@@ -4,75 +4,75 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class CelebrityStoryDataContainerBase : ICelebrityStoryDataContainerBase
 {
-	private CelebrityStoryDataSectionBase _0024ORb;
+	private CelebrityStoryDataSectionBase _0024lsb;
 
-	public virtual void _0024AED(CelebrityStoryDataSectionBase _1)
+	public virtual void _0024CFD(CelebrityStoryDataSectionBase p1)
 	{
-		_0024ORb = _1;
+		_0024lsb = p1;
 	}
 
-	public void _0024LUe(int _1)
+	public void _0024Awe(int p1)
 	{
-		CelebrityStoryEntryInfo celebrityStoryEntryInfo = _0024mUe(_1);
+		CelebrityStoryEntryInfo celebrityStoryEntryInfo = _0024bwe(p1);
 		if (celebrityStoryEntryInfo != null && celebrityStoryEntryInfo.CurGameInfo != null)
 		{
 			celebrityStoryEntryInfo.CurGameInfo = null;
-			_0024ORb._0024uGd();
+			_0024lsb._0024wHd();
 		}
 	}
 
-	public CelebrityStoryEntryInfo _0024mUe(int _1)
+	public CelebrityStoryEntryInfo _0024bwe(int p1)
 	{
-		_0024ORb.m_entryInfos.TryGetValue(_1, out var value);
+		_0024lsb.m_entryInfos.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public void _0024MUe(int _1)
+	public void _0024Bwe(int p1)
 	{
-		_0024ORb.m_entryInfos.Remove(_1);
-		_0024ORb._0024uGd();
+		_0024lsb.m_entryInfos.Remove(p1);
+		_0024lsb._0024wHd();
 	}
 
-	public CelebrityStoryGameInfo _0024nUe(int _1)
+	public CelebrityStoryGameInfo _0024cwe(int p1)
 	{
-		return _0024mUe(_1)?.CurGameInfo;
+		return _0024bwe(p1)?.CurGameInfo;
 	}
 
-	public void _0024NUe(int _1, CelebrityStoryGameInfo _1)
+	public void _0024Cwe(int p1, CelebrityStoryGameInfo p2)
 	{
-		if (!_0024ORb.m_entryInfos.TryGetValue(_1, out var value))
+		if (!_0024lsb.m_entryInfos.TryGetValue(p1, out var value))
 		{
 			value = new CelebrityStoryEntryInfo
 			{
-				EntryId = _1
+				EntryId = p1
 			};
-			_0024ORb.m_entryInfos.set_Item(_1, value);
+			_0024lsb.m_entryInfos.set_Item(p1, value);
 		}
-		value.CurGameInfo = _1;
-		_0024ORb._0024uGd();
+		value.CurGameInfo = p2;
+		_0024lsb._0024wHd();
 	}
 
-	public void _0024oUe(int _1, CelebrityStoryEventInfo _1)
+	public void _0024dwe(int p1, CelebrityStoryEventInfo p2)
 	{
-		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024nUe(_1);
-		if (celebrityStoryGameInfo != null && _1 != null)
+		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024cwe(p1);
+		if (celebrityStoryGameInfo != null && p2 != null)
 		{
-			celebrityStoryGameInfo.EventHisInfos.Add(_1);
-			_0024ORb._0024uGd();
+			celebrityStoryGameInfo.EventHisInfos.Add(p2);
+			_0024lsb._0024wHd();
 		}
 	}
 
-	public void _0024OUe(int _1, CelebrifyStoryOriginPropType _1, int _1)
+	public void _0024Dwe(int p1, CelebrifyStoryOriginPropType p2, int p3)
 	{
-		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024nUe(_1);
-		if (celebrityStoryGameInfo == null || _1 == 0)
+		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024cwe(p1);
+		if (celebrityStoryGameInfo == null || p3 == 0)
 		{
 			return;
 		}
 		int num = 0;
-		if (celebrityStoryGameInfo._0024FFb(_1))
+		if (celebrityStoryGameInfo._0024Lgb(p2))
 		{
-			num = celebrityStoryGameInfo._0024gFb(_1) + _1;
+			num = celebrityStoryGameInfo._0024mgb(p2) + p3;
 			if (num < 0)
 			{
 				num = 0;
@@ -80,135 +80,135 @@ public class CelebrityStoryDataContainerBase : ICelebrityStoryDataContainerBase
 		}
 		else
 		{
-			num = celebrityStoryGameInfo._0024GFb(_1) + _1;
+			num = celebrityStoryGameInfo._0024Mgb(p2) + p3;
 		}
-		celebrityStoryGameInfo.CelebrityProps.set_Item((int)_1, num);
-		_0024ORb._0024uGd();
+		celebrityStoryGameInfo.CelebrityProps.set_Item((int)p2, num);
+		_0024lsb._0024wHd();
 	}
 
-	public void _0024pUe(int _1, int _1, int _1)
+	public void _0024ewe(int p1, int p2, int p3)
 	{
-		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024nUe(_1);
-		if (celebrityStoryGameInfo != null && _1 != 0 && _1 > 0)
+		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024cwe(p1);
+		if (celebrityStoryGameInfo != null && p3 != 0 && p2 > 0)
 		{
 			int value = 0;
-			celebrityStoryGameInfo.EventGroupRates.TryGetValue(_1, out value);
-			value += _1;
-			celebrityStoryGameInfo.EventGroupRates.set_Item(_1, value);
-			_0024ORb._0024uGd();
+			celebrityStoryGameInfo.EventGroupRates.TryGetValue(p2, out value);
+			value += p3;
+			celebrityStoryGameInfo.EventGroupRates.set_Item(p2, value);
+			_0024lsb._0024wHd();
 		}
 	}
 
-	public void _0024PUe(int _1, int _1, int _1)
+	public void _0024Ewe(int p1, int p2, int p3)
 	{
-		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024nUe(_1);
-		if (celebrityStoryGameInfo != null && _1 != 0 && _1 > 0)
+		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024cwe(p1);
+		if (celebrityStoryGameInfo != null && p3 != 0 && p2 > 0)
 		{
 			int value = 0;
-			celebrityStoryGameInfo.EventRates.TryGetValue(_1, out value);
-			value += _1;
-			celebrityStoryGameInfo.EventRates.set_Item(_1, value);
-			_0024ORb._0024uGd();
+			celebrityStoryGameInfo.EventRates.TryGetValue(p2, out value);
+			value += p3;
+			celebrityStoryGameInfo.EventRates.set_Item(p2, value);
+			_0024lsb._0024wHd();
 		}
 	}
 
-	public void _0024qUe(int _1, int _1, int _1)
+	public void _0024fwe(int p1, int p2, int p3)
 	{
-		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024nUe(_1);
-		if (celebrityStoryGameInfo != null && _1 > 0 && _1 > 0 && celebrityStoryGameInfo.CurAge < _1)
+		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024cwe(p1);
+		if (celebrityStoryGameInfo != null && p2 > 0 && p3 > 0 && celebrityStoryGameInfo.CurAge < p2)
 		{
-			celebrityStoryGameInfo.AgeForceEvents.set_Item(_1, _1);
-			_0024ORb._0024uGd();
+			celebrityStoryGameInfo.AgeForceEvents.set_Item(p2, p3);
+			_0024lsb._0024wHd();
 		}
 	}
 
-	public void _0024QUe(int _1, int _1)
+	public void _0024Fwe(int p1, int p2)
 	{
-		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024nUe(_1);
-		if (celebrityStoryGameInfo != null && _1 > 0)
+		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024cwe(p1);
+		if (celebrityStoryGameInfo != null && p2 > 0)
 		{
-			celebrityStoryGameInfo.BackgroupPic = _1;
-			_0024ORb._0024uGd();
+			celebrityStoryGameInfo.BackgroupPic = p2;
+			_0024lsb._0024wHd();
 		}
 	}
 
-	public void _0024rUe(int _1, int _1, int _1)
+	public void _0024gwe(int p1, int p2, int p3)
 	{
-		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024nUe(_1);
-		if (celebrityStoryGameInfo != null && _1 > 0 && _1 > 0)
+		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024cwe(p1);
+		if (celebrityStoryGameInfo != null && p3 > 0 && p2 > 0)
 		{
-			celebrityStoryGameInfo.SpineId = _1;
-			celebrityStoryGameInfo.SpineGroupId = _1;
-			_0024ORb._0024uGd();
+			celebrityStoryGameInfo.SpineId = p3;
+			celebrityStoryGameInfo.SpineGroupId = p2;
+			_0024lsb._0024wHd();
 		}
 	}
 
-	public void _0024RUe(int _1, int _1)
+	public void _0024Gwe(int p1, int p2)
 	{
-		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024nUe(_1);
-		if (celebrityStoryGameInfo != null && _1 > 0)
+		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024cwe(p1);
+		if (celebrityStoryGameInfo != null && p2 > 0)
 		{
-			celebrityStoryGameInfo.LastEndId = _1;
-			_0024ORb._0024uGd();
+			celebrityStoryGameInfo.LastEndId = p2;
+			_0024lsb._0024wHd();
 		}
 	}
 
-	public void _0024sUe(int _1, int _1)
+	public void _0024hwe(int p1, int p2)
 	{
-		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024nUe(_1);
-		if (celebrityStoryGameInfo != null && _1 > celebrityStoryGameInfo.CurAge)
+		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024cwe(p1);
+		if (celebrityStoryGameInfo != null && p2 > celebrityStoryGameInfo.CurAge)
 		{
-			celebrityStoryGameInfo.CurAge = _1;
-			_0024ORb._0024uGd();
+			celebrityStoryGameInfo.CurAge = p2;
+			_0024lsb._0024wHd();
 		}
 	}
 
-	public bool _0024SUe(int _1, CelebrifyStoryOriginPropType _1, int _1)
+	public bool _0024Hwe(int p1, CelebrifyStoryOriginPropType p2, int p3)
 	{
-		CelebrityStoryEntryInfo celebrityStoryEntryInfo = _0024mUe(_1);
-		if (celebrityStoryEntryInfo == null || _1 <= 0)
+		CelebrityStoryEntryInfo celebrityStoryEntryInfo = _0024bwe(p1);
+		if (celebrityStoryEntryInfo == null || p3 <= 0)
 		{
 			return false;
 		}
 		int value = 0;
-		celebrityStoryEntryInfo.HisHighScore.TryGetValue((int)_1, out value);
-		if (_1 <= value)
+		celebrityStoryEntryInfo.HisHighScore.TryGetValue((int)p2, out value);
+		if (p3 <= value)
 		{
 			return false;
 		}
-		celebrityStoryEntryInfo.HisHighScore.set_Item((int)_1, _1);
-		_0024ORb._0024uGd();
+		celebrityStoryEntryInfo.HisHighScore.set_Item((int)p2, p3);
+		_0024lsb._0024wHd();
 		return true;
 	}
 
-	public void _0024tUe(int _1)
+	public void _0024iwe(int p1)
 	{
-		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024nUe(_1);
+		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024cwe(p1);
 		if (celebrityStoryGameInfo != null)
 		{
-			CelebrityStoryEntryInfo celebrityStoryEntryInfo = _0024mUe(_1);
+			CelebrityStoryEntryInfo celebrityStoryEntryInfo = _0024bwe(p1);
 			int value = 0;
 			celebrityStoryEntryInfo.EndingTimes.TryGetValue(celebrityStoryGameInfo.LastEndId, out value);
 			value++;
 			celebrityStoryEntryInfo.EndingTimes.set_Item(celebrityStoryGameInfo.LastEndId, value);
 			celebrityStoryEntryInfo.GameTimes++;
 			celebrityStoryGameInfo.IsGameOver = true;
-			_0024ORb._0024uGd();
+			_0024lsb._0024wHd();
 		}
 	}
 
-	public bool _0024TUe(int _1, int _1)
+	public bool _0024Iwe(int p1, int p2)
 	{
-		return _0024mUe(_1)?.UnlockOriginIds.Contains(_1) ?? false;
+		return _0024bwe(p1)?.UnlockOriginIds.Contains(p2) ?? false;
 	}
 
-	public void _0024uUe(int _1, int _1)
+	public void _0024jwe(int p1, int p2)
 	{
-		CelebrityStoryEntryInfo celebrityStoryEntryInfo = _0024mUe(_1);
+		CelebrityStoryEntryInfo celebrityStoryEntryInfo = _0024bwe(p1);
 		if (celebrityStoryEntryInfo != null)
 		{
-			celebrityStoryEntryInfo.UnlockOriginIds.Add(_1);
-			_0024ORb._0024uGd();
+			celebrityStoryEntryInfo.UnlockOriginIds.Add(p2);
+			_0024lsb._0024wHd();
 		}
 	}
 }

@@ -58,25 +58,25 @@ public class AdventureEventSweepUIController : UIControllerBase
 		m_sweepEventPool.Destroy();
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public List<AdventureEventSweepItemUIController> UpdateEvents(List<RandomEvent> _1)
+	public List<AdventureEventSweepItemUIController> UpdateEvents(List<RandomEvent> p1)
 	{
 		List<AdventureEventSweepItemUIController> list = new List<AdventureEventSweepItemUIController>();
 		list.Clear();
-		if (_1 == null || _1.Count <= 0)
+		if (p1 == null || p1.Count <= 0)
 		{
 			return list;
 		}
 		m_sweepEventPool.Deactive();
 		bool flag = AdventureEventSweepUtils.IsNiLunZhiHuangFull();
-		foreach (RandomEvent item in _1)
+		foreach (RandomEvent item in p1)
 		{
-			bool _2 = true;
-			AdventureEventSweepItemUIController controller = m_sweepEventPool.Allocate(out _2);
+			bool p2 = true;
+			AdventureEventSweepItemUIController controller = m_sweepEventPool.Allocate(out p2);
 			ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(item.EventId);
 			if (configDataWayPointEventInfo == null)
 			{
@@ -89,30 +89,30 @@ public class AdventureEventSweepUIController : UIControllerBase
 			});
 			if (flag && AdventureEventSweepUtils.isShiLunZhiYuTask(configDataWayPointEventInfo))
 			{
-				controller.SetSelected(_1: false);
+				controller.SetSelected(p1: false);
 				continue;
 			}
-			controller.SetSelected(_1: true);
+			controller.SetSelected(p1: true);
 			list.Add(controller);
 		}
 		return list;
 	}
 
-	public void UpdateEnegryCount(int _1)
+	public void UpdateEnegryCount(int p1)
 	{
-		m_enegryValueText.text = _1.ToString();
+		m_enegryValueText.text = p1.ToString();
 	}
 
-	public void UpdateButtons(bool _1)
+	public void UpdateButtons(bool p1)
 	{
-		m_confirmButtonStateController.SetToUIStateExtra(_1 ? "Normal" : "Grey");
+		m_confirmButtonStateController.SetToUIStateExtra(p1 ? "Normal" : "Grey");
 	}
 
-	private void OnSweepItemClicked(AdventureEventSweepItemUIController _1)
+	private void OnSweepItemClicked(AdventureEventSweepItemUIController p1)
 	{
-		if (EventOnSweepEventClick != null && _1 != null)
+		if (EventOnSweepEventClick != null && p1 != null)
 		{
-			EventOnSweepEventClick(_1);
+			EventOnSweepEventClick(p1);
 		}
 	}
 }

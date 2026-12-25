@@ -121,7 +121,7 @@ public sealed class ConfigDataGDTribulationFaBaoInfo : IMessage<ConfigDataGDTrib
 		}
 	}
 
-	public string ModuleName => ConfigDataUtils._0024MGb(ModuleNameStrKey);
+	public string ModuleName => ConfigDataUtils._0024Shb(ModuleNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ModuleDescStrKey
@@ -136,7 +136,7 @@ public sealed class ConfigDataGDTribulationFaBaoInfo : IMessage<ConfigDataGDTrib
 		}
 	}
 
-	public string ModuleDesc => ConfigDataUtils._0024MGb(ModuleDescStrKey);
+	public string ModuleDesc => ConfigDataUtils._0024Shb(ModuleDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulationFaBaoInfo()
@@ -144,17 +144,17 @@ public sealed class ConfigDataGDTribulationFaBaoInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGDTribulationFaBaoInfo(ConfigDataGDTribulationFaBaoInfo _1)
+	public ConfigDataGDTribulationFaBaoInfo(ConfigDataGDTribulationFaBaoInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PreFaBaoID_ = _1.PreFaBaoID_;
-		StudyNeedPoints_ = _1.StudyNeedPoints_;
-		BufIds_ = _1.BufIds_.Clone();
-		Icon_ = _1.Icon_;
-		ModuleNameStrKey_ = _1.ModuleNameStrKey_;
-		ModuleDescStrKey_ = _1.ModuleDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PreFaBaoID_ = p1.PreFaBaoID_;
+		StudyNeedPoints_ = p1.StudyNeedPoints_;
+		BufIds_ = p1.BufIds_.Clone();
+		Icon_ = p1.Icon_;
+		ModuleNameStrKey_ = p1.ModuleNameStrKey_;
+		ModuleDescStrKey_ = p1.ModuleDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,51 +164,51 @@ public sealed class ConfigDataGDTribulationFaBaoInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGDTribulationFaBaoInfo);
+		return Equals(p1 as ConfigDataGDTribulationFaBaoInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGDTribulationFaBaoInfo _1)
+	public bool Equals(ConfigDataGDTribulationFaBaoInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PreFaBaoID != _1.PreFaBaoID)
+		if (PreFaBaoID != p1.PreFaBaoID)
 		{
 			return false;
 		}
-		if (StudyNeedPoints != _1.StudyNeedPoints)
+		if (StudyNeedPoints != p1.StudyNeedPoints)
 		{
 			return false;
 		}
-		if (!BufIds_.Equals(_1.BufIds_))
+		if (!BufIds_.Equals(p1.BufIds_))
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (ModuleNameStrKey != _1.ModuleNameStrKey)
+		if (ModuleNameStrKey != p1.ModuleNameStrKey)
 		{
 			return false;
 		}
-		if (ModuleDescStrKey != _1.ModuleDescStrKey)
+		if (ModuleDescStrKey != p1.ModuleDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -254,42 +254,42 @@ public sealed class ConfigDataGDTribulationFaBaoInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PreFaBaoID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PreFaBaoID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PreFaBaoID);
 		}
 		if (StudyNeedPoints != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StudyNeedPoints);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StudyNeedPoints);
 		}
-		BufIds_.WriteTo(_1, _repeated_BufIds_codec);
+		BufIds_.WriteTo(p1, _repeated_BufIds_codec);
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(50);
+			p1.WriteString(Icon);
 		}
 		if (ModuleNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(ModuleNameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(ModuleNameStrKey);
 		}
 		if (ModuleDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(ModuleDescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(ModuleDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -330,28 +330,28 @@ public sealed class ConfigDataGDTribulationFaBaoInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGDTribulationFaBaoInfo _1)
+	public void MergeFrom(ConfigDataGDTribulationFaBaoInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.PreFaBaoID != 0)
+		if (p1.PreFaBaoID != 0)
 		{
-			PreFaBaoID = _1.PreFaBaoID;
+			PreFaBaoID = p1.PreFaBaoID;
 		}
-		if (_1.StudyNeedPoints != 0)
+		if (p1.StudyNeedPoints != 0)
 		{
-			StudyNeedPoints = _1.StudyNeedPoints;
+			StudyNeedPoints = p1.StudyNeedPoints;
 		}
 		if (BufIds_ == CommonFields.DefaultInts)
 		{
 			BufIds_ = CommonFields.TempInts;
-			BufIds_.Add(_1.BufIds_);
+			BufIds_.Add(p1.BufIds_);
 			if (BufIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -363,49 +363,49 @@ public sealed class ConfigDataGDTribulationFaBaoInfo : IMessage<ConfigDataGDTrib
 		}
 		else
 		{
-			BufIds_.Add(_1.BufIds_);
+			BufIds_.Add(p1.BufIds_);
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.ModuleNameStrKey.Length != 0)
+		if (p1.ModuleNameStrKey.Length != 0)
 		{
-			ModuleNameStrKey = _1.ModuleNameStrKey;
+			ModuleNameStrKey = p1.ModuleNameStrKey;
 		}
-		if (_1.ModuleDescStrKey.Length != 0)
+		if (p1.ModuleDescStrKey.Length != 0)
 		{
-			ModuleDescStrKey = _1.ModuleDescStrKey;
+			ModuleDescStrKey = p1.ModuleDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PreFaBaoID = _1.ReadInt32();
+				PreFaBaoID = p1.ReadInt32();
 				break;
 			case 32u:
-				StudyNeedPoints = _1.ReadInt32();
+				StudyNeedPoints = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (BufIds_ == CommonFields.DefaultInts)
 				{
 					BufIds_ = CommonFields.TempInts;
-					BufIds_.AddEntriesFrom(_1, _repeated_BufIds_codec);
+					BufIds_.AddEntriesFrom(p1, _repeated_BufIds_codec);
 					if (BufIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -417,17 +417,17 @@ public sealed class ConfigDataGDTribulationFaBaoInfo : IMessage<ConfigDataGDTrib
 				}
 				else
 				{
-					BufIds_.AddEntriesFrom(_1, _repeated_BufIds_codec);
+					BufIds_.AddEntriesFrom(p1, _repeated_BufIds_codec);
 				}
 				break;
 			case 50u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				ModuleNameStrKey = string.Intern(_1.ReadString());
+				ModuleNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				ModuleDescStrKey = string.Intern(_1.ReadString());
+				ModuleDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

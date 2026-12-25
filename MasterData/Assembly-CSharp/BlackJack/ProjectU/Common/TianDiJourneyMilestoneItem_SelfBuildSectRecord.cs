@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneyMilestoneItem_SelfBuildSectRecord : TianDiJourneyMilestoneItem
 {
 	[CompilerGenerated]
-	private int _0024LuA;
+	private int _0024EUA;
 
 	[CompilerGenerated]
-	private int _0024muA;
+	private int _0024fUA;
 
 	[CompilerGenerated]
-	private int _0024MuA;
+	private int _0024FUA;
 
 	public int SeasonId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024LuA;
+			return _0024EUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LuA = value;
+			_0024EUA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class TianDiJourneyMilestoneItem_SelfBuildSectRecord : TianDiJourneyMiles
 		[CompilerGenerated]
 		get
 		{
-			return _0024muA;
+			return _0024fUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024muA = value;
+			_0024fUA = value;
 		}
 	}
 
@@ -46,22 +46,22 @@ public class TianDiJourneyMilestoneItem_SelfBuildSectRecord : TianDiJourneyMiles
 		[CompilerGenerated]
 		get
 		{
-			return _0024MuA;
+			return _0024FUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MuA = value;
+			_0024FUA = value;
 		}
 	}
 
-	public override bool _0024Rid(TianDiJourneyMilestoneItem _1)
+	public override bool _0024Tjd(TianDiJourneyMilestoneItem p1)
 	{
-		if (!base._0024Rid(_1))
+		if (!base._0024Tjd(p1))
 		{
 			return false;
 		}
-		TianDiJourneyMilestoneItem_SelfBuildSectRecord tianDiJourneyMilestoneItem_SelfBuildSectRecord = (TianDiJourneyMilestoneItem_SelfBuildSectRecord)_1;
+		TianDiJourneyMilestoneItem_SelfBuildSectRecord tianDiJourneyMilestoneItem_SelfBuildSectRecord = (TianDiJourneyMilestoneItem_SelfBuildSectRecord)p1;
 		if (tianDiJourneyMilestoneItem_SelfBuildSectRecord == null)
 		{
 			return false;
@@ -73,10 +73,10 @@ public class TianDiJourneyMilestoneItem_SelfBuildSectRecord : TianDiJourneyMiles
 		return true;
 	}
 
-	public override void _0024rid(TianDiJourneyMilestoneItem _1)
+	public override void _0024tjd(TianDiJourneyMilestoneItem p1)
 	{
-		base._0024rid(_1);
-		if (_1 is TianDiJourneyMilestoneItem_SelfBuildSectRecord tianDiJourneyMilestoneItem_SelfBuildSectRecord)
+		base._0024tjd(p1);
+		if (p1 is TianDiJourneyMilestoneItem_SelfBuildSectRecord tianDiJourneyMilestoneItem_SelfBuildSectRecord)
 		{
 			SeasonId = tianDiJourneyMilestoneItem_SelfBuildSectRecord.SeasonId;
 			Rank = tianDiJourneyMilestoneItem_SelfBuildSectRecord.Rank;

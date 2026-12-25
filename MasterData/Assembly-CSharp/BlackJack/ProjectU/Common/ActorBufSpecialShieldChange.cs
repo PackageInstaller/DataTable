@@ -4,22 +4,22 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufSpecialShieldChange : ActorBufTriggerable
 {
-	public ActorBufSpecialShieldChange(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufSpecialShieldChange(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		m_owner._0024JJC()._0024srC(_0024fs(), _0024Fs());
+		m_owner._0024hKC()._0024QsC(_0024gs(), _0024Gs());
 	}
 
-	protected bool _0024fs()
+	protected bool _0024gs()
 	{
 		return m_confInfo.FuncParams.get_Item(0) == 1;
 	}
 
-	protected int _0024Fs()
+	protected int _0024Gs()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

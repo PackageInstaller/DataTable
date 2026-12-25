@@ -35,15 +35,15 @@ public class BattlePassMissionTabUIController : UIControllerBase
 		m_button.onClick.AddListener(OnMissionTabClick);
 	}
 
-	public void UpdateTab(MissionType _1, string _1)
+	public void UpdateTab(MissionType p1, string p2)
 	{
-		CurMissionType = _1;
-		m_nameText.text = _1;
+		CurMissionType = p1;
+		m_nameText.text = p2;
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
-		m_mainStateCtl.SetToUIStateExtra(_1 ? "Select" : "UnSelect", false, false);
+		m_mainStateCtl.SetToUIStateExtra(p1 ? "Select" : "UnSelect", p2: false, p3: false);
 	}
 
 	private void OnMissionTabClick()

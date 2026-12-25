@@ -22,21 +22,21 @@ public class AbyssChallengeRankTabItemController : UIControllerBase
 
 	private event Action<RankingListType> EventOnButtonClick;
 
-	public void Init(Action<RankingListType> _1)
+	public void Init(Action<RankingListType> p1)
 	{
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
 		EventOnButtonClick = null;
-		EventOnButtonClick = _1;
+		EventOnButtonClick = p1;
 	}
 
-	public void UpdateItem(RankingListType _1, bool _1, bool _1)
+	public void UpdateItem(RankingListType p1, bool p2, bool p3)
 	{
-		m_rankType = _1;
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Common" : "NotSelected");
-		if (_1)
+		m_rankType = p1;
+		m_stateCtrl.SetToUIStateExtra(p3 ? "Common" : "NotSelected");
+		if (p2)
 		{
-			ConfigDataAbysslChallengeRankInfo configDataAbysslChallengeRankInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeRankInfo(SoulAbyssNewHardUtil.GetRankIndex(_1));
+			ConfigDataAbysslChallengeRankInfo configDataAbysslChallengeRankInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeRankInfo(SoulAbyssNewHardUtil.GetRankIndex(p1));
 			if (configDataAbysslChallengeRankInfo != null)
 			{
 				DateTime result = GameStaticVar.playerContext.GetCurrServerTime();

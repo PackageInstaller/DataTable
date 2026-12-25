@@ -129,28 +129,28 @@ public class Property
 		}
 	}
 
-	public Property(CMemberBase _1, bool _1)
+	public Property(CMemberBase p1, bool p2)
 	{
-		m_memberBase = _1;
+		m_memberBase = p1;
 		m_variableId = 0u;
 		_0024Me = false;
-		m_bIsConst = _1;
+		m_bIsConst = p2;
 	}
 
-	protected Property(Property _1)
+	protected Property(Property p1)
 	{
-		m_variableName = _1.m_variableName;
-		m_instanceName = _1.m_instanceName;
-		m_variableId = _1.m_variableId;
-		m_memberBase = _1.m_memberBase;
-		m_parent = _1.m_parent;
-		m_index = _1.m_index;
-		_0024Me = _1._0024Me;
-		m_defaultValue = _1.m_defaultValue;
-		m_bIsConst = _1.m_bIsConst;
-		_0024le = _1._0024le;
-		_0024Le = _1._0024Le;
-		_0024me = _1._0024me;
+		m_variableName = p1.m_variableName;
+		m_instanceName = p1.m_instanceName;
+		m_variableId = p1.m_variableId;
+		m_memberBase = p1.m_memberBase;
+		m_parent = p1.m_parent;
+		m_index = p1.m_index;
+		_0024Me = p1._0024Me;
+		m_defaultValue = p1.m_defaultValue;
+		m_bIsConst = p1.m_bIsConst;
+		_0024le = p1._0024le;
+		_0024Le = p1._0024Le;
+		_0024me = p1._0024me;
 	}
 
 	public float _0024tc()
@@ -162,7 +162,7 @@ public class Property
 		return 1f;
 	}
 
-	public virtual Property _0024fYc()
+	public virtual Property _0024aZc()
 	{
 		return new Property(this);
 	}

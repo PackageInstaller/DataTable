@@ -31610,8 +31610,46 @@
     "ChapterId": 1,
     "ReCallCurrencyType": "CurrencyType_OldWorldCoin2",
     "ReCallCost": 99,
-    "WordsStrKey": "ST:272603",
-    "Title2StrKey": "ST:272604"
+    "WordsStrKey": "ST:272716",
+    "Title2StrKey": "ST:272717"
+  },
+  {
+    "ID": 1967,
+    "VersionTag": 75,
+    "IsInDiary": true,
+    "DialogueID": 203400101,
+    "AppearCondition": [
+      {
+        "CondType": "ConditionType_OwnCharacter",
+        "P1": 100203400
+      }
+    ],
+    "Reward": 103000010,
+    "NotRequiredRefresh": true,
+    "ChapterId": 1,
+    "ReCallCurrencyType": "CurrencyType_OldWorldCoin2",
+    "ReCallCost": 99,
+    "WordsStrKey": "ST:274839",
+    "Title2StrKey": "ST:274841"
+  },
+  {
+    "ID": 1968,
+    "VersionTag": 75,
+    "IsInDiary": true,
+    "DialogueID": 203600101,
+    "AppearCondition": [
+      {
+        "CondType": "ConditionType_OwnCharacter",
+        "P1": 100203600
+      }
+    ],
+    "Reward": 103000010,
+    "NotRequiredRefresh": true,
+    "ChapterId": 1,
+    "ReCallCurrencyType": "CurrencyType_OldWorldCoin2",
+    "ReCallCost": 99,
+    "WordsStrKey": "ST:274840",
+    "Title2StrKey": "ST:274842"
   },
   {
     "ID": 2000,

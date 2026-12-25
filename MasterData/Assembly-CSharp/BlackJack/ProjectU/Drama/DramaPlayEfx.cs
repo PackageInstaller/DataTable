@@ -67,176 +67,176 @@ public class DramaPlayEfx : DramaBase, IBattleResourceProvider
 		}
 	}
 
-	public override bool TryGet(string _1, ref bool _1)
+	public override bool TryGet(string p1, ref bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "addActorContainer":
-			_1 = m_addActorContainer;
+			p2 = m_addActorContainer;
 			return true;
 		case "isCleanInEnd":
-			_1 = m_isCleanInEnd;
+			p2 = m_isCleanInEnd;
 			return true;
 		case "stopWithAnim":
-			_1 = m_stopWithAnim;
+			p2 = m_stopWithAnim;
 			return true;
 		case "isFollow":
-			_1 = m_isFollow;
+			p2 = m_isFollow;
 			return true;
 		case "isLoop":
-			_1 = m_isLoop;
+			p2 = m_isLoop;
 			return true;
 		case "isLockRotation":
-			_1 = m_isLockRotation;
+			p2 = m_isLockRotation;
 			return true;
 		case "isBScale":
-			_1 = m_isBScale;
+			p2 = m_isBScale;
 			return true;
 		case "isDistortion":
-			_1 = m_isDistortion;
+			p2 = m_isDistortion;
 			return true;
 		default:
-			return base.TryGet(_1, ref _1);
+			return base.TryGet(p1, ref p2);
 		}
 	}
 
-	public override bool TryGet(string _1, ref int _1)
+	public override bool TryGet(string p1, ref int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "efxId":
-			_1 = m_efxId;
+			p2 = m_efxId;
 			return true;
 		case "attachType":
-			_1 = (int)m_efxAttachType;
+			p2 = (int)m_efxAttachType;
 			return true;
 		case "socketType":
-			_1 = (int)m_socketType;
+			p2 = (int)m_socketType;
 			return true;
 		case "lockType":
-			_1 = (int)m_lockType;
+			p2 = (int)m_lockType;
 			return true;
 		default:
-			return base.TryGet(_1, ref _1);
+			return base.TryGet(p1, ref p2);
 		}
 	}
 
-	public bool TryGet(string _1, ref DramaAttachType _1)
+	public bool TryGet(string p1, ref DramaAttachType p2)
 	{
-		if (_1 != null && _1 == "attachType")
+		if (p1 != null && p1 == "attachType")
 		{
-			_1 = m_efxAttachType;
+			p2 = m_efxAttachType;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public bool TryGet(string _1, ref CharacterSocketType _1)
+	public bool TryGet(string p1, ref CharacterSocketType p2)
 	{
-		if (_1 != null && _1 == "socketType")
+		if (p1 != null && p1 == "socketType")
 		{
-			_1 = m_socketType;
+			p2 = m_socketType;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public bool TryGet(string _1, ref DramaLockType _1)
+	public bool TryGet(string p1, ref DramaLockType p2)
 	{
-		if (_1 != null && _1 == "lockType")
+		if (p1 != null && p1 == "lockType")
 		{
-			_1 = m_lockType;
+			p2 = m_lockType;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public bool TryGet(string _1, ref Vector3 _1)
+	public bool TryGet(string p1, ref Vector3 p2)
 	{
-		if (_1 != null && _1 == "dir")
+		if (p1 != null && p1 == "dir")
 		{
-			_1 = m_dir;
+			p2 = m_dir;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override bool TryGet(string _1, ref float _1)
+	public override bool TryGet(string p1, ref float p2)
 	{
-		if (_1 != null && _1 == "duration")
+		if (p1 != null && p1 == "duration")
 		{
-			_1 = m_duration;
+			p2 = m_duration;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, bool _1)
+	public override void Set(string p1, bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "addActorContainer":
-			m_addActorContainer = _1;
+			m_addActorContainer = p2;
 			break;
 		case "isCleanInEnd":
-			m_isCleanInEnd = _1;
+			m_isCleanInEnd = p2;
 			break;
 		case "stopWithAnim":
-			m_stopWithAnim = _1;
+			m_stopWithAnim = p2;
 			break;
 		case "isFollow":
-			m_isFollow = _1;
+			m_isFollow = p2;
 			break;
 		case "isLoop":
-			m_isLoop = _1;
+			m_isLoop = p2;
 			break;
 		case "isLockRotation":
-			m_isLockRotation = _1;
+			m_isLockRotation = p2;
 			break;
 		case "isBScale":
-			m_isBScale = _1;
+			m_isBScale = p2;
 			break;
 		case "isDistortion":
-			m_isDistortion = _1;
+			m_isDistortion = p2;
 			break;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public override void Set(string _1, int _1)
+	public override void Set(string p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "efxId":
-			m_efxId = _1;
+			m_efxId = p2;
 			break;
 		case "attachType":
-			m_efxAttachType = (DramaAttachType)_1;
+			m_efxAttachType = (DramaAttachType)p2;
 			break;
 		case "socketType":
-			m_socketType = (CharacterSocketType)_1;
+			m_socketType = (CharacterSocketType)p2;
 			break;
 		case "lockType":
-			m_lockType = (DramaLockType)_1;
+			m_lockType = (DramaLockType)p2;
 			break;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public override void Set(string _1, float _1)
+	public override void Set(string p1, float p2)
 	{
-		if (_1 != null && _1 == "duration")
+		if (p1 != null && p1 == "duration")
 		{
-			m_duration = _1;
+			m_duration = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public void Set(string _1, Vector3 _1)
+	public void Set(string p1, Vector3 p2)
 	{
-		if (_1 != null && _1 == "dir")
+		if (p1 != null && p1 == "dir")
 		{
-			m_dir = _1;
+			m_dir = p2;
 		}
 	}
 
@@ -283,9 +283,9 @@ public class DramaPlayEfx : DramaBase, IBattleResourceProvider
 		}
 		if (!string.IsNullOrEmpty(m_mutexTag))
 		{
-			MonoSingleton<DramaManager>.Instance.FindTimeline(Seq.TimelineId).FindDramaBaseList<DramaPlayEfx>(m_mutexTag).ForEach((DramaPlayEfx dramaPlayEfx) =>
+			MonoSingleton<DramaManager>.Instance.FindTimeline(Seq.TimelineId).FindDramaBaseList<DramaPlayEfx>(m_mutexTag).ForEach((DramaPlayEfx p1) =>
 			{
-				dramaPlayEfx.Clean();
+				p1.Clean();
 			});
 		}
 	}
@@ -295,12 +295,12 @@ public class DramaPlayEfx : DramaBase, IBattleResourceProvider
 		Stop();
 	}
 
-	private void PlayActorEfxById(int _1, int _1)
+	private void PlayActorEfxById(int p1, int p2)
 	{
 		long num = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 		{
-			EfxId = _1,
-			ActorId = _1,
+			EfxId = p1,
+			ActorId = p2,
 			Offset = Vector3.zero,
 			AddActorContainer = m_addActorContainer,
 			MapType = ((!isScenePerformance) ? MapType.E_BATTLE : MapType.E_MAIN),
@@ -309,15 +309,15 @@ public class DramaPlayEfx : DramaBase, IBattleResourceProvider
 		});
 		PlayEffectSound(num);
 		m_efxInstanceIdList.Add(num);
-		UpdateLockRotation(num, _1);
+		UpdateLockRotation(num, p2);
 	}
 
-	private void PlayPosEfxById(int _1, Grid2D _1)
+	private void PlayPosEfxById(int p1, Grid2D p2)
 	{
-		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(_1);
+		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(p2);
 		long num = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 		{
-			EfxId = _1,
+			EfxId = p1,
 			Offset = posFollowGrid2D,
 			MapType = ((!isScenePerformance) ? MapType.E_BATTLE : MapType.E_MAIN),
 			IsDistortion = m_isDistortion,
@@ -328,16 +328,16 @@ public class DramaPlayEfx : DramaBase, IBattleResourceProvider
 		UpdateLockRotation(num, m_ownerActorId);
 	}
 
-	private void PlayActorEfxByPath(string _1, int _1)
+	private void PlayActorEfxByPath(string p1, int p2)
 	{
 		long num = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 		{
-			EfxPath = _1,
+			EfxPath = p1,
 			SocketType = m_socketType,
 			IsFollow = m_isFollow,
 			IsLockRotation = m_isLockRotation,
 			IsBScale = m_isBScale,
-			ActorId = _1,
+			ActorId = p2,
 			Offset = Vector3.zero,
 			AddActorContainer = m_addActorContainer,
 			MapType = ((!isScenePerformance) ? MapType.E_BATTLE : MapType.E_MAIN),
@@ -346,15 +346,15 @@ public class DramaPlayEfx : DramaBase, IBattleResourceProvider
 		});
 		PlayEffectSound(num);
 		m_efxInstanceIdList.Add(num);
-		UpdateLockRotation(num, _1);
+		UpdateLockRotation(num, p2);
 	}
 
-	private void PlayPosEfxByPath(string _1, Grid2D _1)
+	private void PlayPosEfxByPath(string p1, Grid2D p2)
 	{
-		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(_1);
+		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(p2);
 		long num = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 		{
-			EfxPath = _1,
+			EfxPath = p1,
 			SocketType = m_socketType,
 			IsFollow = m_isFollow,
 			IsLockRotation = m_isLockRotation,
@@ -369,13 +369,13 @@ public class DramaPlayEfx : DramaBase, IBattleResourceProvider
 		UpdateLockRotation(num, m_ownerActorId);
 	}
 
-	private void UpdateLockRotation(long _1, int _1)
+	private void UpdateLockRotation(long p1, int p2)
 	{
 		if (m_lockType == DramaLockType.None)
 		{
 			return;
 		}
-		Transform effect = Singleton<BattleSceneEffectManager>.Instance.GetEffect(_1);
+		Transform effect = Singleton<BattleSceneEffectManager>.Instance.GetEffect(p1);
 		if (effect == null)
 		{
 			return;
@@ -388,7 +388,7 @@ public class DramaPlayEfx : DramaBase, IBattleResourceProvider
 		LockRotation component = effect.GetComponent<LockRotation>();
 		if (!(component == null))
 		{
-			int num = ((m_lockType == DramaLockType.Owner) ? m_ownerActorId : _1);
+			int num = ((m_lockType == DramaLockType.Owner) ? m_ownerActorId : p2);
 			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
 			if (sceneActor == null)
 			{
@@ -401,9 +401,9 @@ public class DramaPlayEfx : DramaBase, IBattleResourceProvider
 		}
 	}
 
-	private void PlayEffectSound(long _1)
+	private void PlayEffectSound(long p1)
 	{
-		Transform effect = Singleton<BattleSceneEffectManager>.Instance.GetEffect(_1);
+		Transform effect = Singleton<BattleSceneEffectManager>.Instance.GetEffect(p1);
 		if (!(effect == null))
 		{
 			WwiseAudioHelper component = effect.GetComponent<WwiseAudioHelper>();
@@ -423,7 +423,7 @@ public class DramaPlayEfx : DramaBase, IBattleResourceProvider
 		return false;
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		bool flag = false;
 		for (int i = 0; i < m_efxInstanceIdList.Count; i++)
@@ -439,7 +439,7 @@ public class DramaPlayEfx : DramaBase, IBattleResourceProvider
 			mbCheckEnd = true;
 			return;
 		}
-		m_duration -= _1;
+		m_duration -= p1;
 		if (m_duration <= 0f)
 		{
 			mbCheckEnd = true;
@@ -481,40 +481,40 @@ public class DramaPlayEfx : DramaBase, IBattleResourceProvider
 		}
 	}
 
-	public void AddTargetPos(Grid2D _1)
+	public void AddTargetPos(Grid2D p1)
 	{
-		m_targetPosList.Add(_1);
+		m_targetPosList.Add(p1);
 	}
 
-	public void AddActorId(int _1)
+	public void AddActorId(int p1)
 	{
-		if (!m_actorIdList.Contains(_1))
+		if (!m_actorIdList.Contains(p1))
 		{
-			m_actorIdList.Add(_1);
+			m_actorIdList.Add(p1);
 		}
 	}
 
-	public void AddActorIdList(IEnumerable<int> _1)
+	public void AddActorIdList(IEnumerable<int> p1)
 	{
-		m_actorIdList.AddRange(_1);
+		m_actorIdList.AddRange(p1);
 	}
 
-	public void SetOwnerActorId(int _1)
+	public void SetOwnerActorId(int p1)
 	{
-		m_ownerActorId = _1;
+		m_ownerActorId = p1;
 	}
 
-	public void CollectBattleResources(BattleResourceCollectContext _1, BattleResourcePlan _1)
+	public void CollectBattleResources(BattleResourceCollectContext p1, BattleResourcePlan p2)
 	{
-		if (_1 != null && _1 != null)
+		if (p1 != null && p2 != null)
 		{
 			if (!string.IsNullOrEmpty(m_efxPath))
 			{
-				_1.AddCharacterEffectPath(_1, m_efxPath, BattleResourcePriority.Optional, "DramaPlayEfx.Path");
+				p1.AddCharacterEffectPath(p2, m_efxPath, BattleResourcePriority.Optional, "DramaPlayEfx.Path");
 			}
 			else
 			{
-				_1.AddCharacterEffect(_1, m_efxId, BattleResourcePriority.Optional, "DramaPlayEfx.Id");
+				p1.AddCharacterEffect(p2, m_efxId, BattleResourcePriority.Optional, "DramaPlayEfx.Id");
 			}
 		}
 	}

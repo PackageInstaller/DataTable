@@ -44,10 +44,10 @@ public class BattleResultChallengeRefreshUIController : UIControllerBase
 		m_rightTeamCtrl = GameObjectUtility.AddControllerToGameObject<BattleResultChallengeRefreshTeamUIController>(m_rightTeamGroup);
 	}
 
-	public void UpdateView(BattleResultDataCollection _1, int _1)
+	public void UpdateView(BattleResultDataCollection p1, int p2)
 	{
 		List<int> value = new List<int>();
-		BossChallengeExLevelInfo bossChallengeLevelInfo = NewBossChallengeUtils.GetBossChallengeLevelInfo(_1);
+		BossChallengeExLevelInfo bossChallengeLevelInfo = NewBossChallengeUtils.GetBossChallengeLevelInfo(p2);
 		if (bossChallengeLevelInfo != null)
 		{
 			foreach (CharSimpleInfo usedCharSimpleInfo in bossChallengeLevelInfo.UsedCharSimpleInfos)
@@ -63,10 +63,10 @@ public class BattleResultChallengeRefreshUIController : UIControllerBase
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		if (mainBattle != null)
 		{
-			BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
+			BattleResultStatInfo battleResultStatInfo = mainBattle._0024iDd();
 			if (battleResultStatInfo != null && battleResultStatInfo.m_userId2FormationCharIds.TryGetValue(BattleStaticVar.hostUserId, out value))
 			{
-				m_leftTeamCtrl.UpdateView(value, BattleHelper._0024mUb());
+				m_leftTeamCtrl.UpdateView(value, BattleHelper._0024Tvb());
 			}
 		}
 	}
@@ -76,13 +76,13 @@ public class BattleResultChallengeRefreshUIController : UIControllerBase
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

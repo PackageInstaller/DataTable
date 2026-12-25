@@ -118,37 +118,37 @@ public class JiuRuProCollectionUICtrl : UIControllerBase
 		});
 	}
 
-	public UIProcess CreateShowUIProcess(bool _1)
+	public UIProcess CreateShowUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(JiuRuProCollectionPanelType _1)
+	public void UpdateView(JiuRuProCollectionPanelType p1)
 	{
-		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024sce();
+		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024ude();
 		if (jiuRuProEntryInfo != null)
 		{
 			m_entryId = jiuRuProEntryInfo.EntryId;
 			m_entryInfo = ConfigDataLoader.Instance.GetConfigDataJiuRuProEntryInfo(m_entryId);
-			SetPanelType(_1);
-			UpdatePanelByType(_1);
+			SetPanelType(p1);
+			UpdatePanelByType(p1);
 		}
 	}
 
-	private void SetPanelType(JiuRuProCollectionPanelType _1)
+	private void SetPanelType(JiuRuProCollectionPanelType p1)
 	{
-		m_panelType = _1;
-		m_panelTypeCtrl.SetToUIStateExtra(GetUIStateByPanelType(_1));
-		m_affixToggleState.SetToUIStateExtra((_1 == JiuRuProCollectionPanelType.Affix) ? "Select" : "Unselect");
-		m_bossToggleState.SetToUIStateExtra((_1 == JiuRuProCollectionPanelType.Boss) ? "Select" : "Unselect");
-		m_trapToggleState.SetToUIStateExtra((_1 == JiuRuProCollectionPanelType.Trap) ? "Select" : "Unselect");
-		m_mapToggleState.SetToUIStateExtra((_1 == JiuRuProCollectionPanelType.Map) ? "Select" : "Unselect");
+		m_panelType = p1;
+		m_panelTypeCtrl.SetToUIStateExtra(GetUIStateByPanelType(p1));
+		m_affixToggleState.SetToUIStateExtra((p1 == JiuRuProCollectionPanelType.Affix) ? "Select" : "Unselect");
+		m_bossToggleState.SetToUIStateExtra((p1 == JiuRuProCollectionPanelType.Boss) ? "Select" : "Unselect");
+		m_trapToggleState.SetToUIStateExtra((p1 == JiuRuProCollectionPanelType.Trap) ? "Select" : "Unselect");
+		m_mapToggleState.SetToUIStateExtra((p1 == JiuRuProCollectionPanelType.Map) ? "Select" : "Unselect");
 	}
 
-	private string GetUIStateByPanelType(JiuRuProCollectionPanelType _1)
+	private string GetUIStateByPanelType(JiuRuProCollectionPanelType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case JiuRuProCollectionPanelType.Affix:
 			return "Step";
@@ -159,14 +159,14 @@ public class JiuRuProCollectionUICtrl : UIControllerBase
 		case JiuRuProCollectionPanelType.Map:
 			return "Map";
 		default:
-			Debug.LogError("JiuRuProCollectionUICtrl GetStateByPanelType error! type:" + _1);
+			Debug.LogError("JiuRuProCollectionUICtrl GetStateByPanelType error! type:" + p1);
 			return null;
 		}
 	}
 
-	private void UpdatePanelByType(JiuRuProCollectionPanelType _1)
+	private void UpdatePanelByType(JiuRuProCollectionPanelType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case JiuRuProCollectionPanelType.Affix:
 			UpdateAffixPanel();
@@ -181,7 +181,7 @@ public class JiuRuProCollectionUICtrl : UIControllerBase
 			UpdateMapPanel();
 			break;
 		default:
-			Debug.LogError("JiuRuProCollectionUICtrl UpdatePanelByType error! type:" + _1);
+			Debug.LogError("JiuRuProCollectionUICtrl UpdatePanelByType error! type:" + p1);
 			break;
 		}
 	}
@@ -310,21 +310,21 @@ public class JiuRuProCollectionUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnPanelTypeChange(JiuRuProCollectionPanelType _1)
+	private void OnPanelTypeChange(JiuRuProCollectionPanelType p1)
 	{
 		if (EventOnPanelTypeChange != null)
 		{
-			EventOnPanelTypeChange(_1);
+			EventOnPanelTypeChange(p1);
 		}
 	}
 
-	public void SetEventOnBossBtnClick(Action<int> _1)
+	public void SetEventOnBossBtnClick(Action<int> p1)
 	{
-		m_bossPanelCtrl.EventOnBossBtnClick += _1;
+		m_bossPanelCtrl.EventOnBossBtnClick += p1;
 	}
 
-	private void OnAffixItemBtnClick(int _1)
+	private void OnAffixItemBtnClick(int p1)
 	{
-		m_descCtrl.UpdateJiuRuProPanel(_1);
+		m_descCtrl.UpdateJiuRuProPanel(p1);
 	}
 }

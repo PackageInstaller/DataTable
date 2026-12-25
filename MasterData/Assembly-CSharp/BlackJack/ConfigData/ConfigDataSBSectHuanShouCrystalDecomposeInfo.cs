@@ -88,14 +88,14 @@ public sealed class ConfigDataSBSectHuanShouCrystalDecomposeInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSBSectHuanShouCrystalDecomposeInfo(ConfigDataSBSectHuanShouCrystalDecomposeInfo _1)
+	public ConfigDataSBSectHuanShouCrystalDecomposeInfo(ConfigDataSBSectHuanShouCrystalDecomposeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LevelRangeMin_ = _1.LevelRangeMin_;
-		LevelRangeMax_ = _1.LevelRangeMax_;
-		ProduceItems_ = _1.ProduceItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LevelRangeMin_ = p1.LevelRangeMin_;
+		LevelRangeMax_ = p1.LevelRangeMax_;
+		ProduceItems_ = p1.ProduceItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataSBSectHuanShouCrystalDecomposeInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSBSectHuanShouCrystalDecomposeInfo);
+		return Equals(p1 as ConfigDataSBSectHuanShouCrystalDecomposeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSBSectHuanShouCrystalDecomposeInfo _1)
+	public bool Equals(ConfigDataSBSectHuanShouCrystalDecomposeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (LevelRangeMin != _1.LevelRangeMin)
+		if (LevelRangeMin != p1.LevelRangeMin)
 		{
 			return false;
 		}
-		if (LevelRangeMax != _1.LevelRangeMax)
+		if (LevelRangeMax != p1.LevelRangeMax)
 		{
 			return false;
 		}
-		if (!ProduceItems_.Equals(_1.ProduceItems_))
+		if (!ProduceItems_.Equals(p1.ProduceItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataSBSectHuanShouCrystalDecomposeInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LevelRangeMin != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LevelRangeMin);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LevelRangeMin);
 		}
 		if (LevelRangeMax != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(LevelRangeMax);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(LevelRangeMax);
 		}
-		ProduceItems_.WriteTo(_1, _repeated_ProduceItems_codec);
+		ProduceItems_.WriteTo(p1, _repeated_ProduceItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,28 +220,28 @@ public sealed class ConfigDataSBSectHuanShouCrystalDecomposeInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSBSectHuanShouCrystalDecomposeInfo _1)
+	public void MergeFrom(ConfigDataSBSectHuanShouCrystalDecomposeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.LevelRangeMin != 0)
+		if (p1.LevelRangeMin != 0)
 		{
-			LevelRangeMin = _1.LevelRangeMin;
+			LevelRangeMin = p1.LevelRangeMin;
 		}
-		if (_1.LevelRangeMax != 0)
+		if (p1.LevelRangeMax != 0)
 		{
-			LevelRangeMax = _1.LevelRangeMax;
+			LevelRangeMax = p1.LevelRangeMax;
 		}
 		if (ProduceItems_ == CommonFields.DefaultItemInfos)
 		{
 			ProduceItems_ = CommonFields.TempItemInfos;
-			ProduceItems_.Add(_1.ProduceItems_);
+			ProduceItems_.Add(p1.ProduceItems_);
 			if (ProduceItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -253,36 +253,36 @@ public sealed class ConfigDataSBSectHuanShouCrystalDecomposeInfo : IMessage<Conf
 		}
 		else
 		{
-			ProduceItems_.Add(_1.ProduceItems_);
+			ProduceItems_.Add(p1.ProduceItems_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelRangeMin = _1.ReadInt32();
+				LevelRangeMin = p1.ReadInt32();
 				break;
 			case 32u:
-				LevelRangeMax = _1.ReadInt32();
+				LevelRangeMax = p1.ReadInt32();
 				break;
 			case 42u:
 				if (ProduceItems_ == CommonFields.DefaultItemInfos)
 				{
 					ProduceItems_ = CommonFields.TempItemInfos;
-					ProduceItems_.AddEntriesFrom(_1, _repeated_ProduceItems_codec);
+					ProduceItems_.AddEntriesFrom(p1, _repeated_ProduceItems_codec);
 					if (ProduceItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -294,7 +294,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalDecomposeInfo : IMessage<Conf
 				}
 				else
 				{
-					ProduceItems_.AddEntriesFrom(_1, _repeated_ProduceItems_codec);
+					ProduceItems_.AddEntriesFrom(p1, _repeated_ProduceItems_codec);
 				}
 				break;
 			}

@@ -13,12 +13,12 @@ public class VouchekRechargeNetTask : NetWorkTaskBase
 
 	private string m_customParam;
 
-	public VouchekRechargeNetTask(GameDoPay.PDSDKGood _1, string _1, string _1 = "")
+	public VouchekRechargeNetTask(GameDoPay.PDSDKGood p1, string p2, string p3 = "")
 	{
-		m_skdgoodInfo = _1;
+		m_skdgoodInfo = p1;
 		m_autoRetry = false;
-		m_commodityID = _1;
-		m_customParam = _1;
+		m_commodityID = p2;
+		m_customParam = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -42,10 +42,10 @@ public class VouchekRechargeNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendVoucherRechargeReq(m_skdgoodInfo.m_voucherItemID, m_commodityID, m_skdgoodInfo.m_registerID, (long)m_skdgoodInfo.m_price * 10, m_customParam);
 	}
 
-	protected void OnVoucherRechargeAck(int _1, string _1)
+	protected void OnVoucherRechargeAck(int p1, string p2)
 	{
-		Result = _1;
-		m_sdkerror = _1;
+		Result = p1;
+		m_sdkerror = p2;
 		Stop();
 	}
 }

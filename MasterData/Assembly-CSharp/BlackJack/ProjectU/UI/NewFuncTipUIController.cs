@@ -23,22 +23,22 @@ public class NewFuncTipUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateView(GameFunctionType _1)
+	public void UpdateView(GameFunctionType p1)
 	{
-		m_contentText.text = GetFuncName(_1);
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_contentText.text = GetFuncName(p1);
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
 			actionOnShowEnd();
 		});
 	}
 
-	private string GetFuncName(GameFunctionType _1)
+	private string GetFuncName(GameFunctionType p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataGameFunctionOpenInfo> item in ConfigDataLoader.Instance.GetAllConfigDataGameFunctionOpenInfo())
 		{
-			if (item.Value.GameFunctionType == _1)
+			if (item.Value.GameFunctionType == p1)
 			{
-				return ConfigDataUtils._0024MGb(item.Value.NameStrKey);
+				return ConfigDataUtils._0024Shb(item.Value.NameStrKey);
 			}
 		}
 		return string.Empty;

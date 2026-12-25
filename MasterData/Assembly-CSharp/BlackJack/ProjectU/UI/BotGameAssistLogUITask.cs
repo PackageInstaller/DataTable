@@ -36,13 +36,13 @@ public class BotGameAssistLogUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BotGameAssistLogUITask StartTask(UIIntent _1 = null, Action<bool> _1 = null)
+	public static BotGameAssistLogUITask StartTask(UIIntent p1 = null, Action<bool> p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "BotGameAssistLogUITask");
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: false, _1: false, null, _1) as BotGameAssistLogUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, "BotGameAssistLogUITask");
+		return UIManager.Instance.StartUITask(p3, p2: false, p3: false, null, p2) as BotGameAssistLogUITask;
 	}
 
-	public BotGameAssistLogUITask(string _1)
+	public BotGameAssistLogUITask(string p1)
 		: base("BotGameAssistLogUITask")
 	{
 	}
@@ -61,13 +61,13 @@ public class BotGameAssistLogUITask : UITask
 
 	protected override void UpdateView()
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		m_mainCtrl.UpdateView();
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		List<BotGameAidLogInfo> list = GameStaticVar.gamePlayer._0024aKD();
+		List<BotGameAidLogInfo> list = GameStaticVar.gamePlayer._0024cLD();
 		if (!list.IsNullOrEmpty())
 		{
 			LocalUserConfigData data = LocalUserConfig.Instance.Data;
@@ -78,7 +78,7 @@ public class BotGameAssistLogUITask : UITask
 				LocalUserConfig.Instance.Save();
 			}
 		}
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

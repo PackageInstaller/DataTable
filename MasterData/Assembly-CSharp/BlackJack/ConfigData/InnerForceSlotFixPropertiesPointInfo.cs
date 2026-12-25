@@ -61,12 +61,12 @@ public sealed class InnerForceSlotFixPropertiesPointInfo : IMessage<InnerForceSl
 	}
 
 	[DebuggerNonUserCode]
-	public InnerForceSlotFixPropertiesPointInfo(InnerForceSlotFixPropertiesPointInfo _1)
+	public InnerForceSlotFixPropertiesPointInfo(InnerForceSlotFixPropertiesPointInfo p1)
 		: this()
 	{
-		SlotId_ = _1.SlotId_;
-		PropertiesPointId_ = _1.PropertiesPointId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SlotId_ = p1.SlotId_;
+		PropertiesPointId_ = p1.PropertiesPointId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class InnerForceSlotFixPropertiesPointInfo : IMessage<InnerForceSl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as InnerForceSlotFixPropertiesPointInfo);
+		return Equals(p1 as InnerForceSlotFixPropertiesPointInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(InnerForceSlotFixPropertiesPointInfo _1)
+	public bool Equals(InnerForceSlotFixPropertiesPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SlotId != _1.SlotId)
+		if (SlotId != p1.SlotId)
 		{
 			return false;
 		}
-		if (PropertiesPointId != _1.PropertiesPointId)
+		if (PropertiesPointId != p1.PropertiesPointId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class InnerForceSlotFixPropertiesPointInfo : IMessage<InnerForceSl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SlotId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SlotId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SlotId);
 		}
 		if (PropertiesPointId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(PropertiesPointId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(PropertiesPointId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class InnerForceSlotFixPropertiesPointInfo : IMessage<InnerForceSl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(InnerForceSlotFixPropertiesPointInfo _1)
+	public void MergeFrom(InnerForceSlotFixPropertiesPointInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SlotId != 0)
+			if (p1.SlotId != 0)
 			{
-				SlotId = _1.SlotId;
+				SlotId = p1.SlotId;
 			}
-			if (_1.PropertiesPointId != 0)
+			if (p1.PropertiesPointId != 0)
 			{
-				PropertiesPointId = _1.PropertiesPointId;
+				PropertiesPointId = p1.PropertiesPointId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SlotId = _1.ReadInt32();
+				SlotId = p1.ReadInt32();
 				break;
 			case 16u:
-				PropertiesPointId = _1.ReadInt32();
+				PropertiesPointId = p1.ReadInt32();
 				break;
 			}
 		}

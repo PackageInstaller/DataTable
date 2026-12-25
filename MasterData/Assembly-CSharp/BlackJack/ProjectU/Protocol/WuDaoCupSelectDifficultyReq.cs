@@ -78,13 +78,13 @@ public sealed class WuDaoCupSelectDifficultyReq : IMessage<WuDaoCupSelectDifficu
 	}
 
 	[DebuggerNonUserCode]
-	public WuDaoCupSelectDifficultyReq(WuDaoCupSelectDifficultyReq _1)
+	public WuDaoCupSelectDifficultyReq(WuDaoCupSelectDifficultyReq p1)
 		: this()
 	{
-		EntryId_ = _1.EntryId_;
-		Difficulty_ = _1.Difficulty_;
-		ConfirmReset_ = _1.ConfirmReset_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EntryId_ = p1.EntryId_;
+		Difficulty_ = p1.Difficulty_;
+		ConfirmReset_ = p1.ConfirmReset_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class WuDaoCupSelectDifficultyReq : IMessage<WuDaoCupSelectDifficu
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as WuDaoCupSelectDifficultyReq);
+		return Equals(p1 as WuDaoCupSelectDifficultyReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(WuDaoCupSelectDifficultyReq _1)
+	public bool Equals(WuDaoCupSelectDifficultyReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (Difficulty != _1.Difficulty)
+		if (Difficulty != p1.Difficulty)
 		{
 			return false;
 		}
-		if (ConfirmReset != _1.ConfirmReset)
+		if (ConfirmReset != p1.ConfirmReset)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class WuDaoCupSelectDifficultyReq : IMessage<WuDaoCupSelectDifficu
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EntryId);
 		}
 		if (Difficulty != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Difficulty);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Difficulty);
 		}
 		if (ConfirmReset)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(ConfirmReset);
+			p1.WriteRawTag(24);
+			p1.WriteBool(ConfirmReset);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class WuDaoCupSelectDifficultyReq : IMessage<WuDaoCupSelectDifficu
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(WuDaoCupSelectDifficultyReq _1)
+	public void MergeFrom(WuDaoCupSelectDifficultyReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.Difficulty != 0)
+			if (p1.Difficulty != 0)
 			{
-				Difficulty = _1.Difficulty;
+				Difficulty = p1.Difficulty;
 			}
-			if (_1.ConfirmReset)
+			if (p1.ConfirmReset)
 			{
-				ConfirmReset = _1.ConfirmReset;
+				ConfirmReset = p1.ConfirmReset;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 16u:
-				Difficulty = _1.ReadInt32();
+				Difficulty = p1.ReadInt32();
 				break;
 			case 24u:
-				ConfirmReset = _1.ReadBool();
+				ConfirmReset = p1.ReadBool();
 				break;
 			}
 		}

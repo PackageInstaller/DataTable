@@ -97,15 +97,15 @@ public sealed class ProGDTribulationSPCharInfo : IMessage<ProGDTribulationSPChar
 	}
 
 	[DebuggerNonUserCode]
-	public ProGDTribulationSPCharInfo(ProGDTribulationSPCharInfo _1)
+	public ProGDTribulationSPCharInfo(ProGDTribulationSPCharInfo p1)
 		: this()
 	{
-		CharId_ = _1.CharId_;
-		UpInnerCosts_ = _1.UpInnerCosts_;
-		Study3CActiveSkillIds_ = _1.Study3CActiveSkillIds_.Clone();
-		Study3CPassiveSkillIds_ = _1.Study3CPassiveSkillIds_.Clone();
-		TreasureIdEquiped_ = _1.TreasureIdEquiped_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharId_ = p1.CharId_;
+		UpInnerCosts_ = p1.UpInnerCosts_;
+		Study3CActiveSkillIds_ = p1.Study3CActiveSkillIds_.Clone();
+		Study3CPassiveSkillIds_ = p1.Study3CPassiveSkillIds_.Clone();
+		TreasureIdEquiped_ = p1.TreasureIdEquiped_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ProGDTribulationSPCharInfo : IMessage<ProGDTribulationSPChar
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGDTribulationSPCharInfo);
+		return Equals(p1 as ProGDTribulationSPCharInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGDTribulationSPCharInfo _1)
+	public bool Equals(ProGDTribulationSPCharInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (UpInnerCosts != _1.UpInnerCosts)
+		if (UpInnerCosts != p1.UpInnerCosts)
 		{
 			return false;
 		}
-		if (!Study3CActiveSkillIds_.Equals(_1.Study3CActiveSkillIds_))
+		if (!Study3CActiveSkillIds_.Equals(p1.Study3CActiveSkillIds_))
 		{
 			return false;
 		}
-		if (!Study3CPassiveSkillIds_.Equals(_1.Study3CPassiveSkillIds_))
+		if (!Study3CPassiveSkillIds_.Equals(p1.Study3CPassiveSkillIds_))
 		{
 			return false;
 		}
-		if (TreasureIdEquiped != _1.TreasureIdEquiped)
+		if (TreasureIdEquiped != p1.TreasureIdEquiped)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ProGDTribulationSPCharInfo : IMessage<ProGDTribulationSPChar
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharId);
 		}
 		if (UpInnerCosts != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(UpInnerCosts);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(UpInnerCosts);
 		}
-		Study3CActiveSkillIds_.WriteTo(_1, _repeated_Study3CActiveSkillIds_codec);
-		Study3CPassiveSkillIds_.WriteTo(_1, _repeated_Study3CPassiveSkillIds_codec);
+		Study3CActiveSkillIds_.WriteTo(p1, _repeated_Study3CActiveSkillIds_codec);
+		Study3CPassiveSkillIds_.WriteTo(p1, _repeated_Study3CPassiveSkillIds_codec);
 		if (TreasureIdEquiped != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(TreasureIdEquiped);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(TreasureIdEquiped);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,55 +237,55 @@ public sealed class ProGDTribulationSPCharInfo : IMessage<ProGDTribulationSPChar
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGDTribulationSPCharInfo _1)
+	public void MergeFrom(ProGDTribulationSPCharInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.UpInnerCosts != 0)
+			if (p1.UpInnerCosts != 0)
 			{
-				UpInnerCosts = _1.UpInnerCosts;
+				UpInnerCosts = p1.UpInnerCosts;
 			}
-			Study3CActiveSkillIds_.Add(_1.Study3CActiveSkillIds_);
-			Study3CPassiveSkillIds_.Add(_1.Study3CPassiveSkillIds_);
-			if (_1.TreasureIdEquiped != 0)
+			Study3CActiveSkillIds_.Add(p1.Study3CActiveSkillIds_);
+			Study3CPassiveSkillIds_.Add(p1.Study3CPassiveSkillIds_);
+			if (p1.TreasureIdEquiped != 0)
 			{
-				TreasureIdEquiped = _1.TreasureIdEquiped;
+				TreasureIdEquiped = p1.TreasureIdEquiped;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 16u:
-				UpInnerCosts = _1.ReadInt32();
+				UpInnerCosts = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				Study3CActiveSkillIds_.AddEntriesFrom(_1, _repeated_Study3CActiveSkillIds_codec);
+				Study3CActiveSkillIds_.AddEntriesFrom(p1, _repeated_Study3CActiveSkillIds_codec);
 				break;
 			case 32u:
 			case 34u:
-				Study3CPassiveSkillIds_.AddEntriesFrom(_1, _repeated_Study3CPassiveSkillIds_codec);
+				Study3CPassiveSkillIds_.AddEntriesFrom(p1, _repeated_Study3CPassiveSkillIds_codec);
 				break;
 			case 40u:
-				TreasureIdEquiped = _1.ReadInt32();
+				TreasureIdEquiped = p1.ReadInt32();
 				break;
 			}
 		}

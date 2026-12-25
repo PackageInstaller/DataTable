@@ -11,10 +11,10 @@ public class LTBFRecPreviewRewardNetTask : NetWorkTaskBase
 
 	public List<BagItem> RewardItems { get; private set; }
 
-	public LTBFRecPreviewRewardNetTask(int _1)
-		: base(10f, true, false)
+	public LTBFRecPreviewRewardNetTask(int p1)
+		: base(10f, p2: true, p3: false)
 	{
-		m_recInfoId = _1;
+		m_recInfoId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,10 +44,10 @@ public class LTBFRecPreviewRewardNetTask : NetWorkTaskBase
 		return false;
 	}
 
-	private void OnBackFlowHeadlinesReceiveReward(int _1, List<BagItem> _1)
+	private void OnBackFlowHeadlinesReceiveReward(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		RewardItems = _1;
+		Result = p1;
+		RewardItems = p2;
 		OnTransactionComplete();
 	}
 }

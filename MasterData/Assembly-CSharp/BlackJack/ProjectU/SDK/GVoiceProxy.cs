@@ -65,11 +65,11 @@ public class GVoiceProxy : MonoSingleton<GVoiceProxy>
 		}
 	}
 
-	private void OnApplicationPause(bool _1)
+	private void OnApplicationPause(bool p1)
 	{
 		if (mVoiceEngine != null)
 		{
-			if (_1)
+			if (p1)
 			{
 				Pause();
 			}
@@ -80,14 +80,14 @@ public class GVoiceProxy : MonoSingleton<GVoiceProxy>
 		}
 	}
 
-	public void InitGVoice(string _1)
+	public void InitGVoice(string p1)
 	{
 		if (meState != E_STATE.E_NONE)
 		{
 			return;
 		}
 		mVoiceEngine = IGCloudVoice.GCloudVoice.GetEngine();
-		mVoiceEngine.SetAppInfo(mAppId, mAppKey, _1);
+		mVoiceEngine.SetAppInfo(mAppId, mAppKey, p1);
 		int num = mVoiceEngine.Init();
 		if (num != 0)
 		{
@@ -128,11 +128,11 @@ public class GVoiceProxy : MonoSingleton<GVoiceProxy>
 		return mVoiceEngine.ApplyMessageKey(18000);
 	}
 
-	public int Record(bool _1)
+	public int Record(bool p1)
 	{
 		if (meState == E_STATE.E_APPLYKEY)
 		{
-			if (_1)
+			if (p1)
 			{
 				return mVoiceEngine.StartRecording(mRecordpath);
 			}
@@ -141,21 +141,21 @@ public class GVoiceProxy : MonoSingleton<GVoiceProxy>
 		return 12291;
 	}
 
-	public int Play(bool _1, int _1 = 0)
+	public int Play(bool p1, int p2 = 0)
 	{
-		return StartPlay(mDownloadpath, _1, _1);
+		return StartPlay(mDownloadpath, p1, p2);
 	}
 
-	public int StartPlay(string _1, bool _1, int _1 = 0)
+	public int StartPlay(string p1, bool p2, int p3 = 0)
 	{
 		if (meState == E_STATE.E_APPLYKEY)
 		{
-			if (_1)
+			if (p2)
 			{
 				int num = mVoiceEngine.PlayRecordedFile(mDownloadpath);
 				if (num == 0)
 				{
-					Singleton<SDKProxy>.Instance.Event("voiceplay", EventString(_1));
+					Singleton<SDKProxy>.Instance.Event("voiceplay", EventString(p3));
 				}
 				return num;
 			}
@@ -164,35 +164,35 @@ public class GVoiceProxy : MonoSingleton<GVoiceProxy>
 		return 12291;
 	}
 
-	public int Upload(int _1 = 0)
+	public int Upload(int p1 = 0)
 	{
 		if (meState == E_STATE.E_APPLYKEY)
 		{
 			int num = mVoiceEngine.UploadRecordedFile(mRecordpath, 18000);
 			if (num == 0)
 			{
-				Singleton<SDKProxy>.Instance.Event("voicesent", EventString(_1));
+				Singleton<SDKProxy>.Instance.Event("voicesent", EventString(p1));
 			}
 			return num;
 		}
 		return 12291;
 	}
 
-	public int Download(string _1)
+	public int Download(string p1)
 	{
 		if (meState == E_STATE.E_APPLYKEY)
 		{
-			return mVoiceEngine.DownloadRecordedFile(_1, mDownloadpath, 18000);
+			return mVoiceEngine.DownloadRecordedFile(p1, mDownloadpath, 18000);
 		}
 		return 12291;
 	}
 
-	public int Translate(string _1)
+	public int Translate(string p1)
 	{
 		if (meState == E_STATE.E_APPLYKEY)
 		{
-			Debug.Log("[GVoiceProxy] Translate: " + _1);
-			return mVoiceEngine.SpeechToText(_1);
+			Debug.Log("[GVoiceProxy] Translate: " + p1);
+			return mVoiceEngine.SpeechToText(p1);
 		}
 		return 12291;
 	}
@@ -207,63 +207,63 @@ public class GVoiceProxy : MonoSingleton<GVoiceProxy>
 		return 12291;
 	}
 
-	private string EventString(int _1)
+	private string EventString(int p1)
 	{
 		JsonData jsonData = new JsonData();
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		int bornChannelId = LoginUITask.GetCurrentSelectServerInfo().m_bornChannelId;
-		jsonData["RoleId"] = projectUPlayerContext.GamePlayer._0024ojD();
+		jsonData["RoleId"] = projectUPlayerContext.GamePlayer._0024qkD();
 		jsonData["ServerId"] = bornChannelId.ToString();
-		jsonData["chlid"] = _1.ToString();
+		jsonData["chlid"] = p1.ToString();
 		return jsonData.ToJson();
 	}
 
-	private void ApplyMessageKeyCompleteEventHandler(GCloudVoiceCompleteCode _1)
+	private void ApplyMessageKeyCompleteEventHandler(GCloudVoiceCompleteCode p1)
 	{
-		Debug.Log("[GVoiceProxy] ApplyMessageKeyCompleteEventHandler: " + _1);
-		if (_1 == GCloudVoiceCompleteCode.GV_ON_MESSAGE_KEY_APPLIED_SUCC)
+		Debug.Log("[GVoiceProxy] ApplyMessageKeyCompleteEventHandler: " + p1);
+		if (p1 == GCloudVoiceCompleteCode.GV_ON_MESSAGE_KEY_APPLIED_SUCC)
 		{
 			meState = E_STATE.E_APPLYKEY;
 		}
 		if (OnApplyMessageKeyCompleteEvent != null)
 		{
-			OnApplyMessageKeyCompleteEvent(_1);
+			OnApplyMessageKeyCompleteEvent(p1);
 		}
 	}
 
-	private void UploadReccordFileCompleteEventHandler(GCloudVoiceCompleteCode _1, string _1, string _1)
+	private void UploadReccordFileCompleteEventHandler(GCloudVoiceCompleteCode p1, string p2, string p3)
 	{
-		Debug.Log($"[GVoiceProxy] UploadReccordFileCompleteEventHandler: {_1}  {_1}  {_1}");
+		Debug.Log($"[GVoiceProxy] UploadReccordFileCompleteEventHandler: {p1}  {p2}  {p3}");
 		if (OnUploadReccordFileCompleteEvent != null)
 		{
-			OnUploadReccordFileCompleteEvent(_1, _1, _1);
+			OnUploadReccordFileCompleteEvent(p1, p2, p3);
 		}
 	}
 
-	private void DownloadRecordFileCompleteEventHandler(GCloudVoiceCompleteCode _1, string _1, string _1)
+	private void DownloadRecordFileCompleteEventHandler(GCloudVoiceCompleteCode p1, string p2, string p3)
 	{
-		Debug.Log($"[GVoiceProxy] DownloadRecordFileCompleteEventHandler: {_1}  {_1}  {_1}");
+		Debug.Log($"[GVoiceProxy] DownloadRecordFileCompleteEventHandler: {p1}  {p2}  {p3}");
 		if (OnDownloadRecordFileCompleteEvent != null)
 		{
-			OnDownloadRecordFileCompleteEvent(_1, _1, _1);
+			OnDownloadRecordFileCompleteEvent(p1, p2, p3);
 		}
 	}
 
-	private void PlayRecordFileCompleteEventHandler(GCloudVoiceCompleteCode _1, string _1)
+	private void PlayRecordFileCompleteEventHandler(GCloudVoiceCompleteCode p1, string p2)
 	{
-		Debug.Log($"[GVoiceProxy] PlayRecordFileCompleteEventHandler: {_1}  {_1}");
+		Debug.Log($"[GVoiceProxy] PlayRecordFileCompleteEventHandler: {p1}  {p2}");
 		if (OnPlayRecordFileCompleteEvent != null)
 		{
-			OnPlayRecordFileCompleteEvent(_1, _1);
+			OnPlayRecordFileCompleteEvent(p1, p2);
 		}
 	}
 
-	private void StreamSpeechToTextEventHandler(GCloudVoiceCompleteCode _1, int _1, string _1, string _1)
+	private void StreamSpeechToTextEventHandler(GCloudVoiceCompleteCode p1, int p2, string p3, string p4)
 	{
-		Debug.Log($"[GVoiceProxy] SpeechToTextEventHandler: {_1}  {_1}  {_1}");
+		Debug.Log($"[GVoiceProxy] SpeechToTextEventHandler: {p1}  {p4}  {p3}");
 		if (OnStreamSpeechToTextEvent != null)
 		{
-			OnStreamSpeechToTextEvent(_1, _1, _1, _1);
+			OnStreamSpeechToTextEvent(p1, p2, p3, p4);
 		}
 	}
 }

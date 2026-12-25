@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorStarCrystal
 {
-	Dictionary<int, int> _0024DOC();
+	Dictionary<int, int> _0024cPC();
 
-	int _0024eOC(int _1);
+	int _0024CPC(int p1);
 
-	int _0024EOC();
+	int _0024dPC();
 }

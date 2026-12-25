@@ -7,22 +7,22 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterGodDemonRefInfo
 {
 	[CompilerGenerated]
-	private Dictionary<int, CharacterGodDemonSlotInfo> _0024FdA;
+	private Dictionary<int, CharacterGodDemonSlotInfo> _0024XdA;
 
 	[CompilerGenerated]
-	private Dictionary<int, CharacterGodDemonSlotInfo> _0024gdA;
+	private Dictionary<int, CharacterGodDemonSlotInfo> _0024ydA;
 
 	public Dictionary<int, CharacterGodDemonSlotInfo> GodDemonAttackLinks
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024FdA;
+			return _0024XdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FdA = value;
+			_0024XdA = value;
 		}
 	}
 
@@ -31,46 +31,46 @@ public class CharacterGodDemonRefInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gdA;
+			return _0024ydA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gdA = value;
+			_0024ydA = value;
 		}
 	}
 
-	public static CharacterGodDemonRefInfo _0024BGb(CharInstanceGodDemonRefInfo _1)
+	public static CharacterGodDemonRefInfo _0024Hhb(CharInstanceGodDemonRefInfo p1)
 	{
 		CharacterGodDemonRefInfo characterGodDemonRefInfo = new CharacterGodDemonRefInfo();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return characterGodDemonRefInfo;
 		}
-		if (_1.GodDemonAttackLinks != null)
+		if (p1.GodDemonAttackLinks != null)
 		{
 			if (characterGodDemonRefInfo.GodDemonAttackLinks == null)
 			{
 				characterGodDemonRefInfo.GodDemonAttackLinks = new Dictionary<int, CharacterGodDemonSlotInfo>();
 			}
-			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> godDemonAttackLink in _1.GodDemonAttackLinks)
+			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> godDemonAttackLink in p1.GodDemonAttackLinks)
 			{
-				CharacterGodDemonSlotInfo characterGodDemonSlotInfo = CharacterGodDemonSlotInfo._0024CGb(godDemonAttackLink.Value);
+				CharacterGodDemonSlotInfo characterGodDemonSlotInfo = CharacterGodDemonSlotInfo._0024Ihb(godDemonAttackLink.Value);
 				if (characterGodDemonSlotInfo != null)
 				{
 					characterGodDemonRefInfo.GodDemonAttackLinks.set_Item(godDemonAttackLink.Key, characterGodDemonSlotInfo);
 				}
 			}
 		}
-		if (_1.GodDemonDefendLinks != null)
+		if (p1.GodDemonDefendLinks != null)
 		{
 			if (characterGodDemonRefInfo.GodDemonDefendLinks == null)
 			{
 				characterGodDemonRefInfo.GodDemonDefendLinks = new Dictionary<int, CharacterGodDemonSlotInfo>();
 			}
-			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> godDemonDefendLink in _1.GodDemonDefendLinks)
+			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> godDemonDefendLink in p1.GodDemonDefendLinks)
 			{
-				CharacterGodDemonSlotInfo characterGodDemonSlotInfo2 = CharacterGodDemonSlotInfo._0024CGb(godDemonDefendLink.Value);
+				CharacterGodDemonSlotInfo characterGodDemonSlotInfo2 = CharacterGodDemonSlotInfo._0024Ihb(godDemonDefendLink.Value);
 				if (characterGodDemonSlotInfo2 != null)
 				{
 					characterGodDemonRefInfo.GodDemonDefendLinks.set_Item(godDemonDefendLink.Key, characterGodDemonSlotInfo2);
@@ -80,7 +80,7 @@ public class CharacterGodDemonRefInfo
 		return characterGodDemonRefInfo;
 	}
 
-	public CharacterGodDemonRefInfo _0024cGb()
+	public CharacterGodDemonRefInfo _0024ihb()
 	{
 		CharacterGodDemonRefInfo characterGodDemonRefInfo = new CharacterGodDemonRefInfo();
 		if (GodDemonAttackLinks != null)
@@ -88,7 +88,7 @@ public class CharacterGodDemonRefInfo
 			characterGodDemonRefInfo.GodDemonAttackLinks = new Dictionary<int, CharacterGodDemonSlotInfo>();
 			foreach (KeyValuePair<int, CharacterGodDemonSlotInfo> godDemonAttackLink in GodDemonAttackLinks)
 			{
-				characterGodDemonRefInfo.GodDemonAttackLinks.set_Item(godDemonAttackLink.Key, godDemonAttackLink.Value._0024dGb());
+				characterGodDemonRefInfo.GodDemonAttackLinks.set_Item(godDemonAttackLink.Key, godDemonAttackLink.Value._0024jhb());
 			}
 		}
 		if (GodDemonDefendLinks != null)
@@ -96,7 +96,7 @@ public class CharacterGodDemonRefInfo
 			characterGodDemonRefInfo.GodDemonDefendLinks = new Dictionary<int, CharacterGodDemonSlotInfo>();
 			foreach (KeyValuePair<int, CharacterGodDemonSlotInfo> godDemonDefendLink in GodDemonDefendLinks)
 			{
-				characterGodDemonRefInfo.GodDemonDefendLinks.set_Item(godDemonDefendLink.Key, godDemonDefendLink.Value._0024dGb());
+				characterGodDemonRefInfo.GodDemonDefendLinks.set_Item(godDemonDefendLink.Key, godDemonDefendLink.Value._0024jhb());
 			}
 		}
 		return characterGodDemonRefInfo;

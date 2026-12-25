@@ -4826,5 +4826,85 @@
       590104702
     ],
     "NameStrKey": "ST:103906"
+  },
+  {
+    "ID": 75,
+    "NormalActivation": 990,
+    "AdvanceActivition": 991,
+    "DiffencePriceActivition": 992,
+    "AdvanceActivitionReward": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 55662253,
+        "Count": 1
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 402011700,
+        "Count": 1000
+      }
+    ],
+    "CanBuyMaxLevel": 70,
+    "LevelMax": 70,
+    "ExtraExp": 100,
+    "ExtraNormalReward": 351075071,
+    "ExtraAdvanceReward": 352075071,
+    "ActivityId": 267515,
+    "WeekExpLimit": 3000,
+    "MissionList": [
+      2086001,
+      2086002,
+      2086003,
+      2086004,
+      2086005,
+      2086006,
+      2086007,
+      2086008,
+      2086009,
+      2086010,
+      2086011,
+      2086012,
+      2086013,
+      2086014,
+      2086015,
+      2086016,
+      2086017,
+      2086018,
+      2086019,
+      2086020,
+      2086021,
+      2086022,
+      2086023,
+      2086024,
+      2086025,
+      2086026,
+      2086027,
+      2086028,
+      2086029,
+      2086030,
+      2086031,
+      2086032,
+      2086033,
+      2086034,
+      2086035,
+      2086036,
+      2086101,
+      2086102
+    ],
+    "RewardMailId": 236,
+    "FreeActivationIcon": "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_BattlePassIcon01/ui_BattlePassIcon01_Graphic_Prefab.prefab",
+    "NormalActivationShowID": 831,
+    "AdvanceActivationShowID": 832,
+    "DiffencePriceActivitionShowID": 833,
+    "RewardQuantShow": 9,
+    "RewardItemId": 402024902,
+    "RewardSkinItemIds": [
+      590114802,
+      590103802,
+      590101603,
+      590110505,
+      590106102
+    ],
+    "NameStrKey": "ST:103906"
   }
 ]

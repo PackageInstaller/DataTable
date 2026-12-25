@@ -10,11 +10,11 @@ public class GDSpCharacterLearnSkillNetTask : NetWorkTaskBase<GDBattleRecordRese
 
 	private int m_skillId;
 
-	public GDSpCharacterLearnSkillNetTask(int _1, int _1, int _1)
+	public GDSpCharacterLearnSkillNetTask(int p1, int p2, int p3)
 	{
-		m_entryId = _1;
-		m_charId = _1;
-		m_skillId = _1;
+		m_entryId = p1;
+		m_charId = p2;
+		m_skillId = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -34,9 +34,9 @@ public class GDSpCharacterLearnSkillNetTask : NetWorkTaskBase<GDBattleRecordRese
 		m_playerContext.EventOnGDTribulationSPCharStudy3CSkillAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -11,14 +11,14 @@ public class MonthCardTipUIController : MonoBehaviour
 	{
 		if (GameStaticVar.gamePlayer != null)
 		{
-			MonthCard monthCard = GameStaticVar.gamePlayer._0024aZD(2);
+			MonthCard monthCard = GameStaticVar.gamePlayer._0024cAe(2);
 			if (monthCard != null)
 			{
 				gameObject.SetActiveSafely(monthCard.ExpiredTime >= GameStaticVar.playerContext.GetCurrServerTime());
 			}
 			else
 			{
-				gameObject.SetActiveSafely(_1: false);
+				gameObject.SetActiveSafely(p2: false);
 			}
 		}
 	}

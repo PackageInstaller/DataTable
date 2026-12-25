@@ -18,10 +18,10 @@ public class EmojiText : Text
 
 		public int expressionKey;
 
-		public PosStringTuple(int _1, int _1)
+		public PosStringTuple(int p1, int p2)
 		{
-			pos = ((_1 >= 0) ? _1 : 0);
-			expressionKey = _1;
+			pos = ((p1 >= 0) ? p1 : 0);
+			expressionKey = p2;
 		}
 	}
 
@@ -43,34 +43,34 @@ public class EmojiText : Text
 
 	private List<UIVertex> m_listUIVertex = new List<UIVertex>();
 
-	public void Init(SmallExpressionParseDesc _1, Image _1)
+	public void Init(SmallExpressionParseDesc p1, Image p2)
 	{
-		m_imageToClone = _1;
+		m_imageToClone = p2;
 		int count = ConfigDataLoader.Instance.GetAllConfigDataSmallExpressionInfo().Count;
-		m_emSpace = $"<size={_1.m_emSpace}>\u2001</size>";
+		m_emSpace = $"<size={p1.m_emSpace}>\u2001</size>";
 		m_richTextIndexOffSet = m_emSpace.Length;
 		m_regexParamStr = string.Format("{0}[0-9]{1}{2}{3}", "#", "{1,", count.ToString().Length, "}");
-		m_fontSize = _1.m_emSpace;
-		m_offsetX = _1.m_offsetX;
-		m_offsetY = _1.m_offsetY;
+		m_fontSize = p1.m_emSpace;
+		m_offsetX = p1.m_offsetX;
+		m_offsetY = p1.m_offsetY;
 	}
 
-	public void SetContent(string _1)
+	public void SetContent(string p1)
 	{
-		_1 = _1.Replace("\r\n", "");
-		_1 = _1.Replace("\n", "");
-		ParseEmoji(_1, out var _2);
-		text = _2;
-		m_content = _1;
+		p1 = p1.Replace("\r\n", "");
+		p1 = p1.Replace("\n", "");
+		ParseEmoji(p1, out var p2);
+		text = p2;
+		m_content = p1;
 		SetVerticesDirty();
 	}
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
-		base.OnPopulateMesh(_1);
+		base.OnPopulateMesh(p1);
 		if (!string.IsNullOrEmpty(m_content))
 		{
-			_1.GetUIVertexStream(m_listUIVertex);
+			p1.GetUIVertexStream(m_listUIVertex);
 			if (gameObject.activeInHierarchy)
 			{
 				StartCoroutine(SetUITextWithSmallExpression(this, m_content));
@@ -78,15 +78,15 @@ public class EmojiText : Text
 		}
 	}
 
-	private IEnumerator SetUITextWithSmallExpression(Text _1, string _1)
+	private IEnumerator SetUITextWithSmallExpression(Text p1, string p2)
 	{
 		yield return null;
-		List<PosStringTuple> list = ParseEmoji(_1, out var _2);
-		_1.text = _2;
+		List<PosStringTuple> list = ParseEmoji(p2, out var p3);
+		p1.text = p3;
 		List<Image> list2 = new List<Image>();
-		foreach (Transform item in _1.transform)
+		foreach (Transform item in p1.transform)
 		{
-			if (!(item == _1.transform))
+			if (!(item == p1.transform))
 			{
 				item.gameObject.SetActive(value: false);
 				Image component = item.GetComponent<Image>();
@@ -96,21 +96,21 @@ public class EmojiText : Text
 				}
 			}
 		}
-		if (_1.transform.childCount < list.Count)
+		if (p1.transform.childCount < list.Count)
 		{
-			for (int num = list.Count - _1.transform.childCount; num > 0; num--)
+			for (int num = list.Count - p1.transform.childCount; num > 0; num--)
 			{
 				GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_imageToClone.gameObject);
 				gameObject.SetActive(value: false);
-				gameObject.transform.SetParent(_1.transform, worldPositionStays: false);
+				gameObject.transform.SetParent(p1.transform, worldPositionStays: false);
 				gameObject.GetComponent<RectTransform>().sizeDelta = new Vector2(m_fontSize, m_fontSize);
 				list2.Add(gameObject.GetComponent<Image>());
 			}
 		}
-		TextGenerator textGenerator = _1.cachedTextGeneratorForLayout;
+		TextGenerator textGenerator = p1.cachedTextGeneratorForLayout;
 		if (textGenerator == null || textGenerator.vertexCount == 0)
 		{
-			_ = _1.cachedTextGenerator;
+			_ = p1.cachedTextGenerator;
 		}
 		for (int i = 0; i < list.Count; i++)
 		{
@@ -127,19 +127,19 @@ public class EmojiText : Text
 		}
 	}
 
-	private List<PosStringTuple> ParseEmoji(string _1, out string _1)
+	private List<PosStringTuple> ParseEmoji(string p1, out string p2)
 	{
 		List<PosStringTuple> list = new List<PosStringTuple>();
-		MatchCollection matchCollection = new Regex(m_regexParamStr).Matches(_1);
+		MatchCollection matchCollection = new Regex(m_regexParamStr).Matches(p1);
 		StringBuilder stringBuilder = new StringBuilder();
 		int num = 0;
 		int num2 = 0;
 		foreach (Match item in matchCollection)
 		{
 			int index = item.Index;
-			stringBuilder.Append(_1.Substring(num, index - num));
+			stringBuilder.Append(p1.Substring(num, index - num));
 			stringBuilder.Append(m_emSpace);
-			string s = _1.Substring(index + 1, item.Length - 1);
+			string s = p1.Substring(index + 1, item.Length - 1);
 			int result = 0;
 			if (!int.TryParse(s, out result))
 			{
@@ -157,35 +157,35 @@ public class EmojiText : Text
 			}
 			num = index + item.Length;
 		}
-		if (num < _1.Length)
+		if (num < p1.Length)
 		{
-			stringBuilder.Append(_1.Substring(num, _1.Length - num));
+			stringBuilder.Append(p1.Substring(num, p1.Length - num));
 		}
-		_1 = stringBuilder.ToString();
+		p2 = stringBuilder.ToString();
 		return list;
 	}
 
-	private int GetPlainTextLength(string _1)
+	private int GetPlainTextLength(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return 0;
 		}
-		return Regex.Replace(_1, "<.*?>", string.Empty).Length;
+		return Regex.Replace(p1, "<.*?>", string.Empty).Length;
 	}
 
-	protected string ReplaceEmoji(string _1)
+	protected string ReplaceEmoji(string p1)
 	{
-		MatchCollection matchCollection = new Regex(m_regexParamStr).Matches(_1);
+		MatchCollection matchCollection = new Regex(m_regexParamStr).Matches(p1);
 		StringBuilder stringBuilder = new StringBuilder();
 		int num = 0;
 		int num2 = 0;
 		foreach (Match item in matchCollection)
 		{
 			num2 = item.Index;
-			stringBuilder.Append(_1.Substring(num, num2 - num));
+			stringBuilder.Append(p1.Substring(num, num2 - num));
 			stringBuilder.Append(m_emSpace);
-			string s = _1.Substring(num2 + 1, item.Length - 1);
+			string s = p1.Substring(num2 + 1, item.Length - 1);
 			int result = 0;
 			if (!int.TryParse(s, out result))
 			{
@@ -193,9 +193,9 @@ public class EmojiText : Text
 			}
 			num = num2 + item.Length;
 		}
-		if (num < _1.Length)
+		if (num < p1.Length)
 		{
-			stringBuilder.Append(_1.Substring(num, _1.Length - num));
+			stringBuilder.Append(p1.Substring(num, p1.Length - num));
 		}
 		return stringBuilder.ToString();
 	}

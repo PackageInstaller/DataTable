@@ -38,27 +38,27 @@ public class SoulFilterCtrl : UIControllerBase
 		m_RToggle.onValueChanged.AddListener(OnR);
 	}
 
-	private void OnAll(bool _1)
+	private void OnAll(bool p1)
 	{
 		FilterRarity = Rarity.Rarity_None;
 	}
 
-	private void OnSSR(bool _1)
+	private void OnSSR(bool p1)
 	{
 		FilterRarity = Rarity.Rarity_SSR;
 	}
 
-	private void OnSR(bool _1)
+	private void OnSR(bool p1)
 	{
 		FilterRarity = Rarity.Rarity_SR;
 	}
 
-	private void OnR(bool _1)
+	private void OnR(bool p1)
 	{
 		FilterRarity = Rarity.Rarity_R;
 	}
 
-	private void OnN(bool _1)
+	private void OnN(bool p1)
 	{
 		FilterRarity = Rarity.Rarity_N;
 	}
@@ -67,18 +67,18 @@ public class SoulFilterCtrl : UIControllerBase
 	{
 	}
 
-	public void Show(Rarity _1)
+	public void Show(Rarity p1)
 	{
 		m_sortGroupPanelUIState.SetToUIStateExtra("Show");
-		m_AllToggle.isOn = _1 == Rarity.Rarity_None;
-		m_SSRToggle.isOn = _1 == Rarity.Rarity_SSR;
-		m_SRToggle.isOn = _1 == Rarity.Rarity_SR;
-		m_RToggle.isOn = _1 == Rarity.Rarity_R;
-		FilterRarity = _1;
+		m_AllToggle.isOn = p1 == Rarity.Rarity_None;
+		m_SSRToggle.isOn = p1 == Rarity.Rarity_SSR;
+		m_SRToggle.isOn = p1 == Rarity.Rarity_SR;
+		m_RToggle.isOn = p1 == Rarity.Rarity_R;
+		FilterRarity = p1;
 	}
 
-	public void Close(bool _1)
+	public void Close(bool p1)
 	{
-		m_sortGroupPanelUIState.SetToUIStateExtra("Close", _1);
+		m_sortGroupPanelUIState.SetToUIStateExtra("Close", p1);
 	}
 }

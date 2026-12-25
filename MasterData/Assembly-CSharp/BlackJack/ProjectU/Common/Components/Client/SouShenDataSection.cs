@@ -7,19 +7,19 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class SouShenDataSection : SouShenDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		SouShenDataSectionNtf souShenDataSectionNtf = _1 as SouShenDataSectionNtf;
-		_0024Kcb((ushort)souShenDataSectionNtf.Version, (ushort)souShenDataSectionNtf.Version);
-		GuildHallInfo = PBTransformer._0024oEB(souShenDataSectionNtf.GuildHall);
-		SelectCardInfo = PBTransformer._0024lEB(souShenDataSectionNtf.SelectCardInfo);
-		ActiveTaskInfo = PBTransformer._0024nEB(souShenDataSectionNtf.ActiveTaskInfo);
+		SouShenDataSectionNtf souShenDataSectionNtf = p1 as SouShenDataSectionNtf;
+		_0024PCb((ushort)souShenDataSectionNtf.Version, (ushort)souShenDataSectionNtf.Version);
+		GuildHallInfo = PBTransformer._0024VfB(souShenDataSectionNtf.GuildHall);
+		SelectCardInfo = PBTransformer._0024SfB(souShenDataSectionNtf.SelectCardInfo);
+		ActiveTaskInfo = PBTransformer._0024UfB(souShenDataSectionNtf.ActiveTaskInfo);
 		if (souShenDataSectionNtf.AchieveTypeInfos != null)
 		{
 			foreach (ProSouShenAchieveTypeInfo achieveTypeInfo in souShenDataSectionNtf.AchieveTypeInfos)
 			{
-				AchievmentTypeInfoDict.set_Item(achieveTypeInfo.AchieveType, PBTransformer._0024zEB(achieveTypeInfo));
+				AchievmentTypeInfoDict.set_Item(achieveTypeInfo.AchieveType, PBTransformer._0024GFB(achieveTypeInfo));
 			}
 		}
 		foreach (int finishedExploreEvent in souShenDataSectionNtf.FinishedExploreEvents)
@@ -32,7 +32,7 @@ public sealed class SouShenDataSection : SouShenDataSectionBase, IClientDataSect
 		}
 		foreach (ProSouShenExploreClientData exploreClientDatum in souShenDataSectionNtf.ExploreClientData)
 		{
-			SouShenExploreClientData souShenExploreClientData = PBTransformer._0024afB(exploreClientDatum);
+			SouShenExploreClientData souShenExploreClientData = PBTransformer._0024HFB(exploreClientDatum);
 			ExploreClientDatas.Add(souShenExploreClientData.AreaId, souShenExploreClientData);
 		}
 	}

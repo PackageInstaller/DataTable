@@ -78,35 +78,35 @@ public class TravelDispatchHeroCard : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_txtProgress.SetActiveSafely(_1: false);
+		m_txtProgress.SetActiveSafely(p2: false);
 		m_txtProgress.SetTextSafely(string.Empty);
-		m_wishLabel.SetActiveSafely(_1: false);
-		SetCardState(CardState.Unselect, _1: false);
+		m_wishLabel.SetActiveSafely(p2: false);
+		SetCardState(CardState.Unselect, p2: false);
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
-		if (!_1)
+		gameObject.SetActiveSafely(p1);
+		if (!p1)
 		{
 			m_imgHead.sprite = null;
 		}
 	}
 
-	public void Inflate(TravelHomeBuilding _1, int _1, int _1)
+	public void Inflate(TravelHomeBuilding p1, int p2, int p3)
 	{
-		CharId = _1;
-		ContextCity = _1;
-		string text = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1).NameStrKey);
-		HomeTravelCharacterInfo characterInfo = _1.GetCharacterInfo(_1);
+		CharId = p2;
+		ContextCity = p3;
+		string text = ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2).NameStrKey);
+		HomeTravelCharacterInfo characterInfo = p1.GetCharacterInfo(p2);
 		if (characterInfo == null)
 		{
-			Debug.LogError($"HomeTravelCharacterInfo not exist charId {_1} {text}!");
+			Debug.LogError($"HomeTravelCharacterInfo not exist charId {p2} {text}!");
 		}
 		m_txtName.text = text;
 		m_txtName2.text = text;
-		UIUtility.SetHeadIcon(m_imgHead, _1);
-		ConfigDataHomeTravelCharacterInfo configDataHomeTravelCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataHomeTravelCharacterInfo(_1);
+		UIUtility.SetHeadIcon(m_imgHead, p2);
+		ConfigDataHomeTravelCharacterInfo configDataHomeTravelCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataHomeTravelCharacterInfo(p2);
 		TravelUIUtility.SetHeroTags(m_heroTagsRoot, configDataHomeTravelCharacterInfo?.Tags);
 		m_txtLv.SetTextSafely(characterInfo?.Level ?? 1);
 		if (characterInfo == null)
@@ -115,65 +115,65 @@ public class TravelDispatchHeroCard : UIControllerBase
 		}
 		else
 		{
-			if (_1.IsCharacterLevelMax(_1))
+			if (p1.IsCharacterLevelMax(p2))
 			{
 				m_imgProgress.SetFillAmountSafely(1f);
 			}
 			else
 			{
-				int num = ConfigDataLoader.Instance.GetConfigDataHomeTravelCharacterLevelInfo(characterInfo.Level)?.NextLevelNeedExp ?? 0;
-				SetExpSlider(characterInfo.Exp, num);
+				int p4 = ConfigDataLoader.Instance.GetConfigDataHomeTravelCharacterLevelInfo(characterInfo.Level)?.NextLevelNeedExp ?? 0;
+				SetExpSlider(characterInfo.Exp, p4);
 			}
 			if (TravelUIUtility.IsEnableShowCharExp)
 			{
 				ConfigDataHomeTravelCharacterLevelInfo configDataHomeTravelCharacterLevelInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelCharacterLevelInfo(characterInfo.Level);
 				string text2 = ((configDataHomeTravelCharacterLevelInfo != null) ? configDataHomeTravelCharacterLevelInfo.NextLevelNeedExp.ToString() : "--");
-				m_txtProgress.SetActiveSafely(_1: true);
+				m_txtProgress.SetActiveSafely(p2: true);
 				m_txtProgress.SetTextSafely(characterInfo.Exp + "/" + text2);
 			}
 			else
 			{
-				m_txtProgress.SetActiveSafely(_1: false);
+				m_txtProgress.SetActiveSafely(p2: false);
 				m_txtProgress.SetTextSafely(string.Empty);
 			}
 		}
-		RefreshWishLable(_1);
+		RefreshWishLable(p1);
 	}
 
-	public void RefreshWishLable(TravelHomeBuilding _1)
+	public void RefreshWishLable(TravelHomeBuilding p1)
 	{
-		bool flag = TravelUIUtility.HasCharWishLable(CharId, ContextCity, _1);
-		m_wishLabel.SetActiveSafely(flag);
+		bool p2 = TravelUIUtility.HasCharWishLable(CharId, ContextCity, p1);
+		m_wishLabel.SetActiveSafely(p2);
 	}
 
-	public void SetCardClickListener(Action<UIControllerBase> _1)
+	public void SetCardClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btnCard", _1);
+		SetButtonClickListener("m_btnCard", p1);
 	}
 
-	public void SetExpSlider(int _1, int _1)
+	public void SetExpSlider(int p1, int p2)
 	{
-		m_imgProgress.SetFillAmountSafely(((float)_1 > 0f) ? (1f * (float)_1 / (float)_1) : 1f);
+		m_imgProgress.SetFillAmountSafely(((float)p2 > 0f) ? (1f * (float)p1 / (float)p2) : 1f);
 	}
 
 	public void ToggleSelect()
 	{
 		if (SelectedState == CardState.Select)
 		{
-			SetCardState(CardState.Unselect, _1: true);
+			SetCardState(CardState.Unselect, p2: true);
 		}
 		else if (SelectedState == CardState.Unselect)
 		{
-			SetCardState(CardState.Select, _1: true);
+			SetCardState(CardState.Select, p2: true);
 		}
 	}
 
-	public void SetCardState(CardState _1, bool _1)
+	public void SetCardState(CardState p1, bool p2)
 	{
-		if (SelectedState != _1)
+		if (SelectedState != p1)
 		{
-			SelectedState = _1;
-			m_stateCtrl.SetToUIStateExtra(SelectedState.ToString(), !_1);
+			SelectedState = p1;
+			m_stateCtrl.SetToUIStateExtra(SelectedState.ToString(), !p2);
 		}
 	}
 }

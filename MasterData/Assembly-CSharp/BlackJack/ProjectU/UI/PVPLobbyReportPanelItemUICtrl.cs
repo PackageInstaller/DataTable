@@ -51,22 +51,22 @@ public class PVPLobbyReportPanelItemUICtrl : ScrollItemBaseUIController
 		itemCtrl4.EventOnTeamInfoBtnClick = (Action)Delegate.Combine(itemCtrl4.EventOnTeamInfoBtnClick, new Action(OnTeamInfoBtnClick));
 	}
 
-	public void UpdateItem(PVPLobbyBattleReportInfo _1)
+	public void UpdateItem(PVPLobbyBattleReportInfo p1)
 	{
-		m_data = _1;
+		m_data = p1;
 		if (m_data != null)
 		{
 			m_itemCtrl.RefreshUI(m_data.InstanceId, m_data.AttackerInfo, m_data.DefenderInfo, m_data.CreateTime, m_data.WinUserId);
 			m_itemCtrl.SetModeText(GetPVPLobbyModeName(m_data.BattleMode));
-			m_itemCtrl.SetIDActive(_1: false);
-			m_shareBtn.SetActiveSafely(_1: false);
-			m_infoBtn.SetActiveSafely(_1: false);
+			m_itemCtrl.SetIDActive(p1: false);
+			m_shareBtn.SetActiveSafely(p2: false);
+			m_infoBtn.SetActiveSafely(p2: false);
 		}
 	}
 
-	public string GetPVPLobbyModeName(PVPLobbyBattleModeType _1)
+	public string GetPVPLobbyModeName(PVPLobbyBattleModeType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus:
 			return StringTableId.StringTableId_PeakArenaPlusModeName.GetString();
@@ -78,9 +78,9 @@ public class PVPLobbyReportPanelItemUICtrl : ScrollItemBaseUIController
 		}
 	}
 
-	private new void ScrollCellIndex(int _1)
+	private new void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnUIItemUpdate != null)
 		{
 			EventOnUIItemUpdate(this);

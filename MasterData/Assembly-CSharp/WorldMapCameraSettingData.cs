@@ -29,8 +29,8 @@ public class WorldMapCameraSettingData : ScriptableObject
 		{
 			if (m_instance == null)
 			{
-				string text = "Assets/GameProject/RuntimeAssets/UI/Worldmap/Config/WorldMapCameraSettingData.asset";
-				WorldMapCameraSettingData worldMapCameraSettingData = ResourceManager.Instance.LoadAssetSync<WorldMapCameraSettingData>(text);
+				string p = "Assets/GameProject/RuntimeAssets/UI/Worldmap/Config/WorldMapCameraSettingData.asset";
+				WorldMapCameraSettingData worldMapCameraSettingData = ResourceManager.Instance.LoadAssetSync<WorldMapCameraSettingData>(p);
 				if (worldMapCameraSettingData != null)
 				{
 					m_instance = worldMapCameraSettingData;

@@ -17,9 +17,9 @@ public class CareerDescPanelUIController : UIControllerBase
 	[AutoBind("./Desc/DescScorllView/Viewport/Content/TextSuit", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_careerDescText;
 
-	public void UpdatePanel(CareerType _1)
+	public void UpdatePanel(CareerType p1)
 	{
-		ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)_1);
+		ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)p1);
 		if (configDataCareerInfo != null)
 		{
 			m_careerImage.sprite = AssetUtility.GetSprite(configDataCareerInfo.RectIconPath);

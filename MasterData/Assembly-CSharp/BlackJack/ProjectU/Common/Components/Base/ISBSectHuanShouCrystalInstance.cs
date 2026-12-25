@@ -6,43 +6,43 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ISBSectHuanShouCrystalInstance
 {
-	int _0024fme();
+	int _0024une();
 
-	ConfigDataSBSectHuanShouCrystalInfo _0024Fme();
+	ConfigDataSBSectHuanShouCrystalInfo _0024Une();
 
-	long _0024gme();
+	long _0024vne();
 
-	int _0024Gme();
+	int _0024Vne();
 
-	int _0024hme();
+	int _0024wne();
 
-	int _0024Hme();
+	int _0024Wne();
 
-	int _0024ime();
+	int _0024xne();
 
-	List<int> _0024Ime();
+	List<int> _0024Xne();
 
-	bool _0024jme();
+	bool _0024yne();
 
-	List<SBSectHuanShouCrystalTermInfo> _0024Jme();
+	List<SBSectHuanShouCrystalTermInfo> _0024Yne();
 
-	SBSectHuanShouCrystalTermInfo _0024kme();
+	SBSectHuanShouCrystalTermInfo _0024zne();
 
-	bool _0024Kme(int _1);
+	bool _0024Zne(int p1);
 
-	BagItem _0024lme();
+	BagItem _0024aNe();
 
-	Fix64 _0024Lme();
+	Fix64 _0024ANe();
 
-	Fix64 _0024mme();
+	Fix64 _0024bNe();
 
-	Fix64 _0024Mme();
+	Fix64 _0024BNe();
 
-	Fix64 _0024nme();
+	Fix64 _0024cNe();
 
-	Fix64 _0024Nme();
+	Fix64 _0024CNe();
 
-	Fix64 _0024ome();
+	Fix64 _0024dNe();
 
-	int _0024Ome(ActorSign _1);
+	int _0024DNe(ActorSign p1);
 }

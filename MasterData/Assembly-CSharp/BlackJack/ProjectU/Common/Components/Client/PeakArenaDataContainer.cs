@@ -5,15 +5,15 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class PeakArenaDataContainer : PeakArenaDataContainerBase, _0024E, IPeakArenaDataContainerBase
 {
-	public void _0024lkB(PeakArenaPlayerInfo _1)
+	public void _0024TKB(PeakArenaPlayerInfo p1)
 	{
-		m_dsBase.m_PeakArenaPlayerInfo = _1;
-		m_dsBase._0024uGd();
+		m_dsBase.m_PeakArenaPlayerInfo = p1;
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024tED(PeakArenaBattleReportInfo _1)
+	public void _0024vFD(PeakArenaBattleReportInfo p1)
 	{
-		int value = m_dsBase.m_report._0024Anb(_1);
-		m_dsBase.m_instanceId2CacheIndex.Add(_1.InstanceId, value);
+		int value = m_dsBase.m_report._0024GNb(p1);
+		m_dsBase.m_instanceId2CacheIndex.Add(p1.InstanceId, value);
 	}
 }

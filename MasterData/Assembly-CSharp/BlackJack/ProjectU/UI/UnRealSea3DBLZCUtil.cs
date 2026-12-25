@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.UI;
 
 public class UnRealSea3DBLZCUtil
 {
-	public static bool IsPermanentSetting(int _1)
+	public static bool IsPermanentSetting(int p1)
 	{
-		ConfigDataTianDiCollectXunTianJiInfo configDataTianDiCollectXunTianJiInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectXunTianJiInfo(_1);
-		ConfigDataTianDiCollectGodDemonStoryInfo configDataTianDiCollectGodDemonStoryInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectGodDemonStoryInfo(_1);
+		ConfigDataTianDiCollectXunTianJiInfo configDataTianDiCollectXunTianJiInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectXunTianJiInfo(p1);
+		ConfigDataTianDiCollectGodDemonStoryInfo configDataTianDiCollectGodDemonStoryInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectGodDemonStoryInfo(p1);
 		if (configDataTianDiCollectXunTianJiInfo == null)
 		{
 			return configDataTianDiCollectGodDemonStoryInfo != null;
@@ -17,76 +17,76 @@ public class UnRealSea3DBLZCUtil
 		return true;
 	}
 
-	public static bool HaveRedMark(int _1)
+	public static bool HaveRedMark(int p1)
 	{
-		if (HaveNewsRedMark(_1))
+		if (HaveNewsRedMark(p1))
 		{
 			return true;
 		}
-		if (HaveVoiceRedMark(_1))
+		if (HaveVoiceRedMark(p1))
 		{
 			return true;
 		}
-		if (HaveStoreRedPoint(_1))
+		if (HaveStoreRedPoint(p1))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static bool HaveVoiceRedMark(int _1)
+	public static bool HaveVoiceRedMark(int p1)
 	{
-		if (!UnRealSea3DBLZCMainUITask.IsUnrealSeaSettingOpen(_1))
+		if (!UnRealSea3DBLZCMainUITask.IsUnrealSeaSettingOpen(p1))
 		{
 			return false;
 		}
-		int _2 = 0;
-		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, _1, out _2);
-		return GetServerUnlockNum(_1) > _2;
+		int p2 = 0;
+		GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, p1, out p2);
+		return GetServerUnlockNum(p1) > p2;
 	}
 
-	public static void UpdateVoiceLocalData(int _1)
+	public static void UpdateVoiceLocalData(int p1)
 	{
-		int _2 = 0;
+		int p2 = 0;
 		int num = 0;
-		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, _1, out _2);
-		num = GetServerUnlockNum(_1);
-		if (_2 != num)
+		GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, p1, out p2);
+		num = GetServerUnlockNum(p1);
+		if (p2 != num)
 		{
-			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, _1);
-			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, _1, num);
+			GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, p1);
+			GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, p1, num);
 		}
 	}
 
-	public static int GetServerUnlockNum(int _1)
+	public static int GetServerUnlockNum(int p1)
 	{
 		int num = 0;
-		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(_1);
+		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(p1);
 		ConfigDataUnrealSeaAnniversaryExtInfo configDataUnrealSeaAnniversaryExtInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryExtInfo(unrealSeaSettingIdByActivityId);
 		if (configDataUnrealSeaAnniversaryExtInfo != null)
 		{
 			foreach (int voiceId in configDataUnrealSeaAnniversaryExtInfo.VoiceIds)
 			{
-				bool flag = GameStaticVar.gamePlayer._0024ZzD(voiceId);
+				bool flag = GameStaticVar.gamePlayer._0024BAe(voiceId);
 				num += (flag ? 1 : 0);
 			}
 		}
 		return num;
 	}
 
-	public static bool HaveNewsRedMark(int _1)
+	public static bool HaveNewsRedMark(int p1)
 	{
-		if (!UnRealSea3DBLZCMainUITask.IsUnrealSeaSettingOpen(_1))
+		if (!UnRealSea3DBLZCMainUITask.IsUnrealSeaSettingOpen(p1))
 		{
 			return false;
 		}
-		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(_1);
+		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(p1);
 		ConfigDataUnrealSeaAnniversaryExtInfo configDataUnrealSeaAnniversaryExtInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryExtInfo(unrealSeaSettingIdByActivityId);
 		if (configDataUnrealSeaAnniversaryExtInfo != null)
 		{
 			foreach (int newsId in configDataUnrealSeaAnniversaryExtInfo.NewsIds)
 			{
-				if (GameStaticVar.gamePlayer._0024WzD(_1, newsId, out var _))
+				if (GameStaticVar.gamePlayer._0024Yae(p1, newsId, out var _))
 				{
 					return true;
 				}
@@ -95,20 +95,20 @@ public class UnRealSea3DBLZCUtil
 		return false;
 	}
 
-	public static bool HaveStoreRedPoint(int _1)
+	public static bool HaveStoreRedPoint(int p1)
 	{
-		if (!UnRealSea3DBLZCMainUITask.IsUnrealSeaSettingOpen(_1))
+		if (!UnRealSea3DBLZCMainUITask.IsUnrealSeaSettingOpen(p1))
 		{
 			return false;
 		}
-		return StrangeMazeUtil.HasExchangeNewGood(_1);
+		return StrangeMazeUtil.HasExchangeNewGood(p1);
 	}
 
-	public static int GetUnlockVoiceId(int _1)
+	public static int GetUnlockVoiceId(int p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataUnrealSeaAnniversaryVoiceInfo> item in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaAnniversaryVoiceInfo())
 		{
-			if (item.Value.UnlockActionId == _1)
+			if (item.Value.UnlockActionId == p1)
 			{
 				return item.Key;
 			}

@@ -22,27 +22,27 @@ public class ActivityEntryUITaskBase : UITask
 
 	protected UnitySceneLayer m_unitySceneLayer;
 
-	protected ActivityEntryUITaskBase(string _1)
-		: base(_1)
+	protected ActivityEntryUITaskBase(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.ActivityEntryBase);
 		}
 		PlayBGM();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		PlayBGM();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected virtual void PlayBGM()
@@ -62,16 +62,16 @@ public class ActivityEntryUITaskBase : UITask
 		base.OnStop();
 	}
 
-	public virtual void ShowScene(bool _1)
+	public virtual void ShowScene(bool p1)
 	{
 		if (m_unitySceneLayer != null)
 		{
 			foreach (GameObject unitySceneRootObj in m_unitySceneLayer.UnitySceneRootObjs)
 			{
-				unitySceneRootObj.SetActiveSafely(_1);
+				unitySceneRootObj.SetActiveSafely(p1);
 			}
 		}
-		if (_1)
+		if (p1)
 		{
 			if (m_sceneCtrl != null)
 			{
@@ -139,11 +139,11 @@ public class ActivityEntryUITaskBase : UITask
 	{
 	}
 
-	protected virtual void InitIntent(UIIntentCustom _1)
+	protected virtual void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_entryId = _1.GetStructParam<int>("EntryId");
+			m_entryId = p1.GetStructParam<int>("EntryId");
 			m_entryCharInfo = ConfigDataLoader.Instance.GetConfigDataActivitySceneEntryInfo(m_entryId);
 		}
 	}

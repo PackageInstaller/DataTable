@@ -22,13 +22,13 @@ public class EntrustIconButtonUIController : UIControllerBase
 		m_btn.onClick.AddListener(OnClicked);
 	}
 
-	public void UpdateView(EntrustInfo _1)
+	public void UpdateView(EntrustInfo p1)
 	{
-		m_info = _1;
+		m_info = p1;
 		this.SetActiveSafely(m_info != null);
 		if (m_info != null)
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.actorId);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.actorId);
 			if (configDataCharacterInfo != null)
 			{
 				m_iconImage.enabled = true;

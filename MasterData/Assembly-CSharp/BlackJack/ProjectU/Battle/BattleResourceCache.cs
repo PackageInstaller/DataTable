@@ -10,34 +10,34 @@ public sealed class BattleResourceCache : Singleton<BattleResourceCache>
 
 	public int Count => m_resourceMap.Count;
 
-	public bool TryGet<T>(string _1, out T _1) where T : UnityEngine.Object
+	public bool TryGet<T>(string p1, out T p2) where T : UnityEngine.Object
 	{
-		_1 = null;
-		if (!string.IsNullOrEmpty(_1) && m_resourceMap.TryGetValue(_1, out var value))
+		p2 = null;
+		if (!string.IsNullOrEmpty(p1) && m_resourceMap.TryGetValue(p1, out var value))
 		{
-			_1 = value as T;
+			p2 = value as T;
 		}
-		return _1 != null;
+		return p2 != null;
 	}
 
-	public bool Contains(string _1, Type _1)
+	public bool Contains(string p1, Type p2)
 	{
-		if (!string.IsNullOrEmpty(_1) && m_resourceMap.TryGetValue(_1, out var value) && value != null)
+		if (!string.IsNullOrEmpty(p1) && m_resourceMap.TryGetValue(p1, out var value) && value != null)
 		{
-			if (!(_1 == null))
+			if (!(p2 == null))
 			{
-				return _1.IsInstanceOfType(value);
+				return p2.IsInstanceOfType(value);
 			}
 			return true;
 		}
 		return false;
 	}
 
-	public void Add(string _1, UnityEngine.Object _1)
+	public void Add(string p1, UnityEngine.Object p2)
 	{
-		if (!string.IsNullOrEmpty(_1) && !(_1 == null))
+		if (!string.IsNullOrEmpty(p1) && !(p2 == null))
 		{
-			m_resourceMap.set_Item(_1, _1);
+			m_resourceMap.set_Item(p1, p2);
 		}
 	}
 

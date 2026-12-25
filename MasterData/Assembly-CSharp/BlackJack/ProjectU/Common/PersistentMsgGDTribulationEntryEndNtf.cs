@@ -6,31 +6,31 @@ namespace BlackJack.ProjectU.Common;
 public class PersistentMsgGDTribulationEntryEndNtf : PersistentMsgBase
 {
 	[CompilerGenerated]
-	private int _0024hNA;
+	private int _0024aoA;
 
 	[CompilerGenerated]
-	private int _0024HNA;
+	private int _0024AoA;
 
 	[CompilerGenerated]
-	private int _0024iNA;
+	private int _0024boA;
 
 	[CompilerGenerated]
-	private DateTime _0024INA;
+	private DateTime _0024BoA;
 
 	[CompilerGenerated]
-	private DateTime _0024jNA;
+	private DateTime _0024coA;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024hNA;
+			return _0024aoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hNA = value;
+			_0024aoA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class PersistentMsgGDTribulationEntryEndNtf : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024HNA;
+			return _0024AoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HNA = value;
+			_0024AoA = value;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class PersistentMsgGDTribulationEntryEndNtf : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024iNA;
+			return _0024boA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iNA = value;
+			_0024boA = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class PersistentMsgGDTribulationEntryEndNtf : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024INA;
+			return _0024BoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024INA = value;
+			_0024BoA = value;
 		}
 	}
 
@@ -81,12 +81,12 @@ public class PersistentMsgGDTribulationEntryEndNtf : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024jNA;
+			return _0024coA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jNA = value;
+			_0024coA = value;
 		}
 	}
 

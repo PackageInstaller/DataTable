@@ -4,29 +4,29 @@ public class LBSelectWishJewelryOperationalActivityBase : LBOperationalActivityB
 {
 	protected readonly SelectWishJewelryActivityInfo m_readOnly;
 
-	public LBSelectWishJewelryOperationalActivityBase(SelectWishJewelryActivityInfo _1, ILBOperationalActivityEnv _1)
-		: base(_1, _1)
+	public LBSelectWishJewelryOperationalActivityBase(SelectWishJewelryActivityInfo p1, ILBOperationalActivityEnv p2)
+		: base(p1, p2)
 	{
-		m_readOnly = _1;
+		m_readOnly = p1;
 	}
 
-	public int _0024Hje()
+	public int _0024Wke()
 	{
 		return m_readOnly.UsedExtSelectTime;
 	}
 
-	public void _0024ije(int _1)
+	public void _0024xke(int p1)
 	{
-		m_env._0024lJe(this, _1);
+		m_env._0024ale(this, p1);
 	}
 
-	public bool _0024Ije()
+	public bool _0024Xke()
 	{
 		return m_readOnly.GiftItemsClaimed;
 	}
 
-	public void _0024jje()
+	public void _0024yke()
 	{
-		m_env._0024LJe(this);
+		m_env._0024Ale(this);
 	}
 }

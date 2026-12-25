@@ -17,22 +17,22 @@ public abstract class StringTableManagerBase
 
 	public List<string> LocalizationList => new List<string>(m_localizationList);
 
-	public StringTableManagerBase(ClientConfigDataLoaderBase _1)
+	public StringTableManagerBase(ClientConfigDataLoaderBase p1)
 	{
-		m_configLoader = _1;
+		m_configLoader = p1;
 	}
 
-	public void InitLocalization(string _1)
+	public void InitLocalization(string p1)
 	{
-		SetLocalization(_1);
+		SetLocalization(p1);
 	}
 
-	public virtual void SetLocalization(string _1)
+	public virtual void SetLocalization(string p1)
 	{
-		if (!string.IsNullOrEmpty(_1) && m_localizationList.Contains(_1) && !(m_currLocalization == _1))
+		if (!string.IsNullOrEmpty(p1) && m_localizationList.Contains(p1) && !(m_currLocalization == p1))
 		{
 			ClearCurrentLocalizeion();
-			m_currLocalization = _1;
+			m_currLocalization = p1;
 			if (m_isInitLoadDefaultStringTable)
 			{
 				InitDefaultStringTable();
@@ -50,7 +50,7 @@ public abstract class StringTableManagerBase
 		throw new NotImplementedException();
 	}
 
-	public virtual string GetStringInDefaultStringTable(string _1)
+	public virtual string GetStringInDefaultStringTable(string p1)
 	{
 		throw new NotImplementedException();
 	}

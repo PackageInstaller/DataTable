@@ -57,7 +57,7 @@ public class ArenaKnockoutsInfoUIController : UIControllerBase
 				EventOnClosePanel();
 			}
 		});
-		m_seasonId = PeakArenaHelper._0024BJb(m_playerContext.GetCurrServerTime());
+		m_seasonId = PeakArenaHelper._0024Hkb(m_playerContext.GetCurrServerTime());
 		ArenaKnockoutsInfoItemUIController item = GameObjectUtility.AddControllerToGameObject<ArenaKnockoutsInfoItemUIController>(m_infoItem);
 		m_infoItemUIControllers.Add(item);
 		for (int num = 0; num < 7; num++)
@@ -67,7 +67,7 @@ public class ArenaKnockoutsInfoUIController : UIControllerBase
 		for (int num2 = 0; num2 < m_infoItemUIControllers.Count; num2++)
 		{
 			m_infoItemUIControllers.get_Item(num2).Init((ArenaKnockoutRoundType)num2, m_seasonId);
-			m_infoItemUIControllers.get_Item(num2).SetActiveSafely(_1: false);
+			m_infoItemUIControllers.get_Item(num2).SetActiveSafely(p2: false);
 		}
 	}
 
@@ -85,7 +85,7 @@ public class ArenaKnockoutsInfoUIController : UIControllerBase
 				Debug.LogError($"找不到对应的赛程配置： seasonId: {m_seasonId.ToString()} ");
 				break;
 			}
-			m_infoItemUIControllers.get_Item(i).SetActiveSafely(_1: true);
+			m_infoItemUIControllers.get_Item(i).SetActiveSafely(p2: true);
 			m_infoItemUIControllers.get_Item(i).UpdateInfo();
 		}
 	}

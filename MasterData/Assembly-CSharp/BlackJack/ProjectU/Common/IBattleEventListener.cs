@@ -5,97 +5,97 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleEventListener
 {
-	void OnPreCutsceneStart(Battle4CutScene _1);
+	void OnPreCutsceneStart(Battle4CutScene p1);
 
 	void OnPreCutsceneEnd();
 
-	void OnFormationSetupStart(List<BattleCompFormationSetupBase.PlayerAndTeam> _1);
+	void OnFormationSetupStart(List<BattleCompFormationSetupBase.PlayerAndTeam> p1);
 
-	void OnTeamFormationSetupStart(BattleTeamPlayer _1);
+	void OnTeamFormationSetupStart(BattleTeamPlayer p1);
 
-	void OnActorFormationSetup(BattleActorBase _1, Grid2D _1);
+	void OnActorFormationSetup(BattleActorBase p1, Grid2D p2);
 
-	void OnActorFormationMove(BattleActorBase _1, Grid2D _1);
+	void OnActorFormationMove(BattleActorBase p1, Grid2D p2);
 
-	void OnActorFormationExchangePose(BattleActorBase _1, BattleActorBase _1, Grid2D _1, Grid2D _1);
+	void OnActorFormationExchangePose(BattleActorBase p1, BattleActorBase p2, Grid2D p3, Grid2D p4);
 
-	void OnActorFormationRemove(BattleActorBase _1);
+	void OnActorFormationRemove(BattleActorBase p1);
 
-	void OnFaBaoActorFormationSetup(BattleActorFaBao _1);
+	void OnFaBaoActorFormationSetup(BattleActorFaBao p1);
 
-	void OnFaBaoActorFormationRemove(BattleActorFaBao _1);
+	void OnFaBaoActorFormationRemove(BattleActorFaBao p1);
 
-	void OnReInforceActorFormationSetup(ControllerId _1, int _1, int _1, int _1);
+	void OnReInforceActorFormationSetup(ControllerId p1, int p2, int p3, int p4);
 
-	void OnReInforceActorFormationRemove(ControllerId _1, int _1, int _1, int _1);
+	void OnReInforceActorFormationRemove(ControllerId p1, int p2, int p3, int p4);
 
-	void OnReInforceActorFormationMove(ControllerId _1, int _1, int _1, int _1, int _1);
+	void OnReInforceActorFormationMove(ControllerId p1, int p2, int p3, int p4, int p5);
 
-	void OnActorSkillChange(int _1, SkillTypeEnum _1, int _1, bool _1);
+	void OnActorSkillChange(int p1, SkillTypeEnum p2, int p3, bool p4);
 
-	void OnActorTakeOnJewelry(int _1, CharacterEquipType _1, int _1);
+	void OnActorTakeOnJewelry(int p1, CharacterEquipType p2, int p3);
 
-	void OnActorTakeDownJewelry(int _1, CharacterEquipType _1);
+	void OnActorTakeDownJewelry(int p1, CharacterEquipType p2);
 
-	void OnActorWeaponSoulUpdate(int _1);
+	void OnActorWeaponSoulUpdate(int p1);
 
-	void OnActorEnterBattle(BattleActorChar _1);
+	void OnActorEnterBattle(BattleActorChar p1);
 
-	void OnActorSwapSkill(int _1, SkillTypeEnum _1, int _1, int _1, int _1);
+	void OnActorSwapSkill(int p1, SkillTypeEnum p2, int p3, int p4, int p5);
 
-	void OnTeamFormationSetupEnd(BattleTeamPlayer _1);
+	void OnTeamFormationSetupEnd(BattleTeamPlayer p1);
 
-	void OnTeamCancelFormationSetup(BattleTeamPlayer _1);
+	void OnTeamCancelFormationSetup(BattleTeamPlayer p1);
 
-	void OnTeamFormationConfirmTimeOut(ControllerId _1);
+	void OnTeamFormationConfirmTimeOut(ControllerId p1);
 
-	void OnTeamFormationTimeOutGiveUp(ControllerId _1);
+	void OnTeamFormationTimeOutGiveUp(ControllerId p1);
 
 	void OnFormationSetupEnd();
 
 	void OnAllPlayerGetReady();
 
-	void OnBattleStart(bool _1);
+	void OnBattleStart(bool p1);
 
-	void OnBattleTurnStarting(bool _1);
+	void OnBattleTurnStarting(bool p1);
 
-	void OnBattleCampActionStarting(BattleCamp _1, bool _1);
+	void OnBattleCampActionStarting(BattleCamp p1, bool p2);
 
-	void OnBattleTeamActiving(BattleTeamBase _1, bool _1);
+	void OnBattleTeamActiving(BattleTeamBase p1, bool p2);
 
-	void OnTeamTurnStarting(BattleTeamBase _1, BattleTeamType _1, bool _1);
+	void OnTeamTurnStarting(BattleTeamBase p1, BattleTeamType p2, bool p3);
 
-	void OnTeamTurnStarted(BattleTeamBase _1);
+	void OnTeamTurnStarted(BattleTeamBase p1);
 
-	void OnFireEventOnActorExtraMove(BattleActorBase _1);
+	void OnFireEventOnActorExtraMove(BattleActorBase p1);
 
-	void OnBattleTurnEnding(bool _1);
+	void OnBattleTurnEnding(bool p1);
 
-	void OnTeamTurnTimeOut(BattleTeamBase _1);
+	void OnTeamTurnTimeOut(BattleTeamBase p1);
 
-	void OnTeamTurnEnd(BattleTeamBase _1);
+	void OnTeamTurnEnd(BattleTeamBase p1);
 
-	void OnTeamTurnEnding(BattleTeamBase _1, bool _1);
+	void OnTeamTurnEnding(BattleTeamBase p1, bool p2);
 
-	void OnActorAction(List<ActionProcess> _1);
+	void OnActorAction(List<ActionProcess> p1);
 
-	void OnWaitInput(BattleTeamBase _1);
+	void OnWaitInput(BattleTeamBase p1);
 
-	void OnTeamInputTimeOut(BattleTeamPlayer _1);
+	void OnTeamInputTimeOut(BattleTeamPlayer p1);
 
-	void OnTeamTrusteeshipStatusChange(BattleTeamPlayer _1);
+	void OnTeamTrusteeshipStatusChange(BattleTeamPlayer p1);
 
-	void OnBattleCtxParamChange(int _1, int _1);
+	void OnBattleCtxParamChange(int p1, int p2);
 
-	void OnBattleEnding(BattleRecord _1, bool _1);
+	void OnBattleEnding(BattleRecord p1, bool p2);
 
-	void OnBattleEnd(BattleRecord _1);
+	void OnBattleEnd(BattleRecord p1);
 
-	void OnPostCutsceneStart(Battle4CutScene _1);
+	void OnPostCutsceneStart(Battle4CutScene p1);
 
 	void OnPostCutsceneEnd();
 
-	void OnBattleFinalize(BattleRecord _1);
+	void OnBattleFinalize(BattleRecord p1);
 
 	void OnBattleRebuildBegin();
 
@@ -103,43 +103,43 @@ public interface IBattleEventListener
 
 	void OnBattleRebuildFail();
 
-	void _0024Wfd(ControllerId _1, bool _1);
+	void _0024Ygd(ControllerId p1, bool p2);
 
-	void _0024xfd(BattleCamp _1, bool _1);
+	void _0024zgd(BattleCamp p1, bool p2);
 
-	void _0024Xfd(ControllerId _1, bool _1);
+	void _0024Zgd(ControllerId p1, bool p2);
 
-	void OnBattleSetAssist(ControllerId _1, int _1);
+	void OnBattleSetAssist(ControllerId p1, int p2);
 
 	void OnBanPickSetupStart();
 
-	void OnBanPickSequenceStart(ControllerId _1, int _1, int _1, long _1);
+	void OnBanPickSequenceStart(ControllerId p1, int p2, int p3, long p4);
 
-	void OnBanPickSequenceEnd(ControllerId _1, int _1, List<int> _1);
+	void OnBanPickSequenceEnd(ControllerId p1, int p2, List<int> p3);
 
 	void OnBanPickSetupEnd();
 
-	void OnPrePick(ControllerId _1, int _1, List<int> _1);
+	void OnPrePick(ControllerId p1, int p2, List<int> p3);
 
-	void OnSetFirstAction(ControllerId _1);
+	void OnSetFirstAction(ControllerId p1);
 
-	void OnUpdatePrepareTeam(ControllerId _1, List<int> _1);
+	void OnUpdatePrepareTeam(ControllerId p1, List<int> p2);
 
-	void OnSetFirstActionBegin(long _1);
+	void OnSetFirstActionBegin(long p1);
 
-	void OnUpdatePrepareTeamBegin(long _1);
+	void OnUpdatePrepareTeamBegin(long p1);
 
-	void OnStartTeamQuitVote(ControllerId _1);
+	void OnStartTeamQuitVote(ControllerId p1);
 
-	void OnJoinTeamQuitVote(ControllerId _1, TeamVoteStatus _1);
+	void OnJoinTeamQuitVote(ControllerId p1, TeamVoteStatus p2);
 
-	void OnNotifyTeamQuitVoteResult(bool _1, TeamQuitVoteInfo _1);
+	void OnNotifyTeamQuitVoteResult(bool p1, TeamQuitVoteInfo p2);
 
 	void OnSkipReplayEnd();
 
-	void OnPutCardIntoHand(ControllerId _1, BattleSouShenCard _1);
+	void OnPutCardIntoHand(ControllerId p1, BattleSouShenCard p2);
 
-	void OnPutCardIntoCemetery(ControllerId _1, BattleSouShenCard _1);
+	void OnPutCardIntoCemetery(ControllerId p1, BattleSouShenCard p2);
 
-	void OnPopSelectBuf(int _1, List<int> _1);
+	void OnPopSelectBuf(int p1, List<int> p2);
 }

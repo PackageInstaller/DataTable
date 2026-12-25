@@ -28,44 +28,44 @@ public class AnimClipLoader : Singleton<AnimClipLoader>
 		m_emptyClipMap.Clear();
 	}
 
-	public void SetLoaderEnable(bool _1)
+	public void SetLoaderEnable(bool p1)
 	{
-		m_isUseLoader = _1;
+		m_isUseLoader = p1;
 	}
 
-	public AnimationClip LoadClip(string _1)
+	public AnimationClip LoadClip(string p1)
 	{
 		if (!m_isUseLoader)
 		{
-			return ResourceManager.Instance.LoadAssetSync<AnimationClip>(_1);
+			return ResourceManager.Instance.LoadAssetSync<AnimationClip>(p1);
 		}
-		if (m_clipMap.TryGetValue(_1, out var value))
+		if (m_clipMap.TryGetValue(p1, out var value))
 		{
 			value.m_refCount++;
 			return value.m_animationClip;
 		}
 		AnimClipRefData animClipRefData = Singleton<ClassPoolManager>.Instance.Fetch<AnimClipRefData>();
 		animClipRefData.m_refCount = 1;
-		AnimationClip result = (animClipRefData.m_animationClip = ResourceManager.Instance.LoadAssetSync<AnimationClip>(_1));
-		m_clipMap.Add(_1, animClipRefData);
+		AnimationClip result = (animClipRefData.m_animationClip = ResourceManager.Instance.LoadAssetSync<AnimationClip>(p1));
+		m_clipMap.Add(p1, animClipRefData);
 		return result;
 	}
 
-	public void ReleaseClip(string _1, bool _1 = false)
+	public void ReleaseClip(string p1, bool p2 = false)
 	{
-		if (!m_isUseLoader || !m_clipMap.TryGetValue(_1, out var value))
+		if (!m_isUseLoader || !m_clipMap.TryGetValue(p1, out var value))
 		{
 			return;
 		}
 		if (value.m_refCount <= 0)
 		{
-			Debug.LogError($"animClip path:{_1} 引用计数异常 refCount:{value.m_refCount}");
+			Debug.LogError($"animClip path:{p1} 引用计数异常 refCount:{value.m_refCount}");
 			return;
 		}
 		value.m_refCount--;
-		if (_1 && value.m_refCount == 0)
+		if (p2 && value.m_refCount == 0)
 		{
-			ReleaseOneClip(value, _1);
+			ReleaseOneClip(value, p1);
 		}
 	}
 
@@ -86,31 +86,31 @@ public class AnimClipLoader : Singleton<AnimClipLoader>
 		}
 		foreach (string item2 in list)
 		{
-			AnimClipRefData animClipRefData = m_clipMap.get_Item(item2);
-			ReleaseOneClip(animClipRefData, item2);
+			AnimClipRefData p = m_clipMap.get_Item(item2);
+			ReleaseOneClip(p, item2);
 		}
-		Singleton<ClassPoolManager>.Instance.Release(list, _1: true);
+		Singleton<ClassPoolManager>.Instance.Release(list, p2: true);
 	}
 
-	public AnimationClip GetEmptyClip(string _1)
+	public AnimationClip GetEmptyClip(string p1)
 	{
-		if (m_emptyClipMap.TryGetValue(_1, out var value))
+		if (m_emptyClipMap.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
 		value = new AnimationClip
 		{
-			name = _1
+			name = p1
 		};
-		m_emptyClipMap.Add(_1, value);
+		m_emptyClipMap.Add(p1, value);
 		return value;
 	}
 
-	private void ReleaseOneClip(AnimClipRefData _1, string _1)
+	private void ReleaseOneClip(AnimClipRefData p1, string p2)
 	{
-		_ = _1.m_animationClip;
-		_1.m_animationClip = null;
-		m_clipMap.Remove(_1);
-		Singleton<ClassPoolManager>.Instance.Release(_1, _1: true);
+		_ = p1.m_animationClip;
+		p1.m_animationClip = null;
+		m_clipMap.Remove(p2);
+		Singleton<ClassPoolManager>.Instance.Release(p1, p2: true);
 	}
 }

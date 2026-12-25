@@ -14,7 +14,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.Scene;
 
-public class BattleSceneTask(string _1) : MapSceneBase(_1)
+public class BattleSceneTask(string p1) : MapSceneBase(p1)
 {
 	private CombatOverridePosition m_combatOverridePosition;
 
@@ -38,31 +38,31 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 
 	public int CurMapIndex => m_curMapIndex;
 
-	public static void StartBattleSceneTask(int _1, Action _1 = null)
+	public static void StartBattleSceneTask(int p1, Action p2 = null)
 	{
 		Instance = new BattleSceneTask(typeof(BattleSceneTask).Name)
 		{
 			m_pipeCtxDefault = 
 			{
-				m_updateViewAction = _1
+				m_updateViewAction = p2
 			}
 		};
 		Instance.Start();
 	}
 
-	protected override void AnalyzeIntent(object _1)
+	protected override void AnalyzeIntent(object p1)
 	{
-		BattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
+		BattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024ied();
 		PreBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(BattleSceneInfo.PreBattleSceneId);
 		PostBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(BattleSceneInfo.PostBattleSceneId);
 		UpdateBattleMapInfo();
 	}
 
-	protected override bool OnStart(object _1, Action<bool> _1)
+	protected override bool OnStart(object p1, Action<bool> p2)
 	{
-		Singleton<ProjectUGameStateMachine>.Instance._0024gOb(ProjectUGameStateMachine.E_GAMESTATE.E_BATTLE);
+		Singleton<ProjectUGameStateMachine>.Instance._0024Npb(ProjectUGameStateMachine.E_GAMESTATE.E_BATTLE);
 		Register();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -77,24 +77,24 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 		Instance = null;
 	}
 
-	protected override void StartLoadStaticRes(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void StartLoadStaticRes(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		m_layerDescs = new LayerDesc[2];
 		m_layerDescs[0].m_layerResPath = string.Format("Assets/GameProject/RuntimeAssets/Scenes/{0}{1}{2}.unity", BattleSceneInfo.BattleMapResPath, BattleSceneInfo.BattleMapId, "");
 		m_layerDescs[0].m_layerName = $"BattleMap_{BattleSceneInfo.BattleMapId}";
 		m_layerDescs[1].m_layerResPath = string.Format("Assets/GameProject/RuntimeAssets/Scenes/{0}{1}{2}.unity", BattleSceneInfo.BattleMapResPath, BattleSceneInfo.BattleMapId, "_Battle01");
 		m_layerDescs[1].m_layerName = $"BattleMap_{BattleSceneInfo.BattleMapId}_Battle01";
-		base.StartLoadStaticRes(_1);
+		base.StartLoadStaticRes(p1);
 	}
 
-	protected override void OnLoadAllResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void OnLoadAllResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		if (State == TaskState.Stopped)
 		{
 			ClearAllContextAndRes();
-			if (_1.m_updateViewAction != null)
+			if (p1.m_updateViewAction != null)
 			{
-				_1.m_updateViewAction();
+				p1.m_updateViewAction();
 			}
 			return;
 		}
@@ -112,8 +112,8 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 			{
 				if (!(m_mapLayers[j] == null))
 				{
-					int num = j / 2;
-					SceneLayerLoadEndHandle(m_mapLayers[j] as UnitySceneLayer, num);
+					int p2 = j / 2;
+					SceneLayerLoadEndHandle(m_mapLayers[j] as UnitySceneLayer, p2);
 				}
 			}
 			LoadSceneByIndex(m_curMapIndex + 1);
@@ -121,13 +121,13 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 		CollectSceneObject(MapType.E_MAIN);
 		CollectSceneObject(MapType.E_BATTLE);
 		CollectCombatOverridePositionComponent(MapType.E_BATTLE);
-		ToggleScene(MapType.E_MAIN, _1: true);
-		base.OnLoadAllResCompleted(_1);
+		ToggleScene(MapType.E_MAIN, p2: true);
+		base.OnLoadAllResCompleted(p1);
 	}
 
-	protected override void InitLayerStateOnLoadAllResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void InitLayerStateOnLoadAllResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		base.InitLayerStateOnLoadAllResCompleted(_1);
+		base.InitLayerStateOnLoadAllResCompleted(p1);
 		if (m_layerArray.Length > 1)
 		{
 			m_combatBattleLayer = m_layerArray[1] as UnitySceneLayer;
@@ -142,9 +142,9 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 		}
 	}
 
-	protected override void UpdateView(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void UpdateView(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		base.UpdateView(_1);
+		base.UpdateView(p1);
 		UpdateBattleWinConditionGrid();
 		InitializeTreasureBox();
 		InitializeLineRenderHandler();
@@ -156,7 +156,7 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 		if (BattleSceneInfo != null)
 		{
 			MonoSingleton<BattleSceneCameraManager>.Instance.SwitchSceneMapCamera(BattleSceneInfo.CameraVisions.get_Item(0));
-			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(GetAttackBattleCampCameraDefaultPos(), true);
+			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(GetAttackBattleCampCameraDefaultPos(), p2: true);
 		}
 	}
 
@@ -165,9 +165,9 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 		if (IsMultiScene)
 		{
 			SceneLayerBase[] mapLayers = m_mapLayers;
-			foreach (SceneLayerBase sceneLayerBase in mapLayers)
+			foreach (SceneLayerBase p in mapLayers)
 			{
-				SceneManager.Instance.FreeLayer(sceneLayerBase);
+				SceneManager.Instance.FreeLayer(p);
 			}
 			m_layerArray = null;
 		}
@@ -175,21 +175,21 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 		base.ClearAllContextAndRes();
 	}
 
-	public void UpdateCombatSceneOffset(Vector3 _1, Vector3 _1, float _1)
+	public void UpdateCombatSceneOffset(Vector3 p1, Vector3 p2, float p3)
 	{
 		foreach (GameObject item in m_mapObjectDic.get_Item(MapType.E_BATTLE))
 		{
 			item.transform.rotation = Quaternion.Euler(Vector3.zero);
-			item.transform.position = new Vector3(_1.x, 0f, _1.z);
-			item.transform.RotateAround(_1, Vector3.up, _1);
+			item.transform.position = new Vector3(p1.x, 0f, p1.z);
+			item.transform.RotateAround(p2, Vector3.up, p3);
 		}
 	}
 
-	public void ShowOrHideAllTreasureBox(bool _1)
+	public void ShowOrHideAllTreasureBox(bool p1)
 	{
 		foreach (KeyValuePair<int, BattleTreasureBoxView> item in m_treasureBoxMap)
 		{
-			if (_1)
+			if (p1)
 			{
 				item.Value.Show();
 			}
@@ -200,17 +200,17 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 		}
 	}
 
-	public void OpenTreasureBox(int _1)
+	public void OpenTreasureBox(int p1)
 	{
-		if (m_treasureBoxMap.TryGetValue(_1, out var value))
+		if (m_treasureBoxMap.TryGetValue(p1, out var value))
 		{
 			value.Open();
 		}
 	}
 
-	public void DestroyTreasureBox(int _1)
+	public void DestroyTreasureBox(int p1)
 	{
-		if (m_treasureBoxMap.TryGetValue(_1, out var value))
+		if (m_treasureBoxMap.TryGetValue(p1, out var value))
 		{
 			value.Hide();
 			value.Destroy();
@@ -229,11 +229,11 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 	{
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			IBattleCompReferee battleCompReferee = Singleton<BattleManager>.Instance.mainBattle._0024UCd();
+			IBattleCompReferee battleCompReferee = Singleton<BattleManager>.Instance.mainBattle._0024WDd();
 			if (battleCompReferee != null)
 			{
-				List<Grid2D> battleLoseConditionGrid = GetBattleLoseConditionGrid(battleCompReferee._0024qad());
-				List<Grid2D> battleLoseConditionGrid2 = GetBattleLoseConditionGrid(battleCompReferee._0024rad());
+				List<Grid2D> battleLoseConditionGrid = GetBattleLoseConditionGrid(battleCompReferee._0024rbd());
+				List<Grid2D> battleLoseConditionGrid2 = GetBattleLoseConditionGrid(battleCompReferee._0024sbd());
 				Singleton<BattleSceneGridManager>.Instance.ShowBattleAimRange(battleLoseConditionGrid, battleLoseConditionGrid2);
 			}
 		}
@@ -246,7 +246,7 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 
 	private void InitializeTreasureBox()
 	{
-		List<int> list = Singleton<BattleManager>.Instance.mainBattle._0024hXA().ToList();
+		List<int> list = Singleton<BattleManager>.Instance.mainBattle._0024byA().ToList();
 		if (list.Count == 0)
 		{
 			return;
@@ -271,7 +271,7 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 				}
 			}
 		}
-		ShowOrHideAllTreasureBox(_1: false);
+		ShowOrHideAllTreasureBox(p1: false);
 	}
 
 	private void InitializeLineRenderHandler()
@@ -280,10 +280,10 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 		Singleton<BattleLineHandler>.Instance.Init(resource);
 	}
 
-	private List<Grid2D> GetBattleLoseConditionGrid(List<ConfigDataBattleWinConditionInfo> _1)
+	private List<Grid2D> GetBattleLoseConditionGrid(List<ConfigDataBattleWinConditionInfo> p1)
 	{
 		List<Grid2D> grids = new List<Grid2D>();
-		foreach (ConfigDataBattleWinConditionInfo item in _1)
+		foreach (ConfigDataBattleWinConditionInfo item in p1)
 		{
 			if (item.WinConditionType == BattleWinConditionType.BattleWinConditionType_TeamActorReachZone || item.WinConditionType == BattleWinConditionType.BattleWinConditionType_ActorReachZone || item.WinConditionType == BattleWinConditionType.BattleWinConditionType_TeamActorAllInZone)
 			{
@@ -335,22 +335,22 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 			{
 				OnLoadAllResCompleted(m_pipeCtxDefault);
 			}
-		}, _1: true);
+		}, p2: true);
 	}
 
-	private void CollectBattleSceneActor(ConfigDataBattleSceneInfo _1)
+	private void CollectBattleSceneActor(ConfigDataBattleSceneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (BattleSceneActorSetupInfo charActorSetup in _1.CharActorSetups)
+		foreach (BattleSceneActorSetupInfo charActorSetup in p1.CharActorSetups)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(charActorSetup.CharacterId);
 			if (configDataCharacterInfo != null)
 			{
-				LoaderCombatCharacter loaderCombatCharacter = new LoaderCombatCharacter(charActorSetup.CharacterId, 0, configDataCharacterInfo.CharacterShowId);
-				Singleton<LoaderManager>.Instance.AddLoader(loaderCombatCharacter);
+				LoaderCombatCharacter p2 = new LoaderCombatCharacter(charActorSetup.CharacterId, 0, configDataCharacterInfo.CharacterShowId);
+				Singleton<LoaderManager>.Instance.AddLoader(p2);
 			}
 		}
 	}
@@ -367,23 +367,23 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 			return;
 		}
 		List<int> list = new List<int>();
-		int num = m_playerContext.GamePlayer._0024hkd(BattleSceneInfo);
-		IStaticActorPool staticActorPool = m_playerContext.GamePlayer._0024EMD(BattleSceneInfo.AttackStaticActorPoolId, num);
+		int p2 = m_playerContext.GamePlayer._0024jld(BattleSceneInfo);
+		IStaticActorPool staticActorPool = m_playerContext.GamePlayer._0024GND(BattleSceneInfo.AttackStaticActorPoolId, p2);
 		if (staticActorPool != null)
 		{
-			foreach (IStaticActor item in staticActorPool._0024OPd())
+			foreach (IStaticActor item in staticActorPool._0024QQd())
 			{
-				list.Add(item._0024MIC());
+				list.Add(item._0024IJC());
 			}
 		}
-		int num2 = Singleton<BattleManager>.Instance.mainBattle._0024zXC();
+		int num = Singleton<BattleManager>.Instance.mainBattle._0024ZYC();
 		if (BattleStaticVar.isTeamUpMode)
 		{
-			num2 = Singleton<BattleManager>.Instance.mainBattle._0024HXC(BattleStaticVar.hostTeamControllerId).Count;
+			num = Singleton<BattleManager>.Instance.mainBattle._0024iYC(BattleStaticVar.hostTeamControllerId).Count;
 		}
 		foreach (KeyValuePair<int, Grid2D> item2 in recommendFormationCharIds)
 		{
-			if (num2 <= 0)
+			if (num <= 0)
 			{
 				break;
 			}
@@ -392,16 +392,16 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 			{
 				int weaponGrade = PlayerContext.GetWeaponGrade(key);
 				int skinId = PlayerContext.GetSkinId(key);
-				LoaderCombatCharacter loaderCombatCharacter = new LoaderCombatCharacter(key, weaponGrade, skinId);
-				Singleton<LoaderManager>.Instance.AddLoader(loaderCombatCharacter);
-				num2--;
+				LoaderCombatCharacter p3 = new LoaderCombatCharacter(key, weaponGrade, skinId);
+				Singleton<LoaderManager>.Instance.AddLoader(p3);
+				num--;
 			}
 		}
 	}
 
-	private void CollectCombatOverridePositionComponent(MapType _1)
+	private void CollectCombatOverridePositionComponent(MapType p1)
 	{
-		foreach (GameObject item in m_mapObjectDic.get_Item(_1))
+		foreach (GameObject item in m_mapObjectDic.get_Item(p1))
 		{
 			CombatOverridePosition component = item.GetComponent<CombatOverridePosition>();
 			if (component != null)
@@ -458,6 +458,8 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 		loaderBase.AddResourcePath("Assets/GameProject/RuntimeAssets/Characters/Common_ABS/Material_Effect_Demon.mat");
 		loaderBase.AddResourcePath("Assets/GameProject/RuntimeAssets/Characters/Common_ABS/Material_Effect_Summon.mat");
 		loaderBase.AddResourcePath("Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/BattleLineRenderFX/Prefab/BattleLine.prefab");
+		loaderBase.AddResourcePath("Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/BattleLineRenderFX/Prefab/BattleLinePreview.prefab");
+		loaderBase.AddResourcePath("Assets/GameProject/RuntimeAssets/Characters/Common_ABS/Material_Effect_Preview.mat");
 		loaderBase.AddResourcePath("Assets/GameProject/RuntimeAssets/Characters/Common_ABS/3CSkillAnnounceDrama.prefab");
 		ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(10000007);
 		if (configDataCharacterEffectInfo != null)
@@ -468,78 +470,78 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 
 	private void Register()
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.BattleManager_OnReplayingEnd, EventOnReplayingEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.BattleManager_OnReplayingEnd, EventOnReplayingEnd);
 	}
 
 	private void UnRegister()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.BattleManager_OnReplayingEnd, EventOnReplayingEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.BattleManager_OnReplayingEnd, EventOnReplayingEnd);
 	}
 
 	private void EventOnReplayingEnd()
 	{
 		if (IsMultiScene)
 		{
-			int num = Singleton<BattleManager>.Instance.mainBattle._0024mzC();
+			int num = Singleton<BattleManager>.Instance.mainBattle._0024nad();
 			if (m_curMapIndex != num)
 			{
-				ChangeSceneByIndex(num, null, _1: true);
+				ChangeSceneByIndex(num, null, p3: true);
 			}
 		}
 	}
 
-	private void LoadSceneLayer(string _1, string _1, Action<SceneLayerBase> _1 = null)
+	private void LoadSceneLayer(string p1, string p2, Action<SceneLayerBase> p3 = null)
 	{
-		SceneManager.Instance.CreateLayer(typeof(UnitySceneLayer), _1, _1, (SceneLayerBase sceneLayerBase) =>
+		SceneManager.Instance.CreateLayer(typeof(UnitySceneLayer), p1, p2, (SceneLayerBase sceneLayerBase) =>
 		{
 			if (sceneLayerBase == null)
 			{
-				Debug.LogError($"Load Layer fail task={ToString()} layer={_1}");
+				Debug.LogError($"Load Layer fail task={ToString()} layer={p1}");
 			}
 			else
 			{
 				HandleResourceInLoading4Stop(sceneLayerBase);
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1(sceneLayerBase);
+					p3(sceneLayerBase);
 				}
 			}
 		});
 	}
 
-	private void UnloadSceneLayer(SceneLayerBase _1)
+	private void UnloadSceneLayer(SceneLayerBase p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			SceneManager.Instance.FreeLayer(_1);
+			SceneManager.Instance.FreeLayer(p1);
 		}
 	}
 
-	private void UnloadSceneByIndex(int _1)
+	private void UnloadSceneByIndex(int p1)
 	{
 	}
 
-	private void LoadSceneByIndex(int _1, Action<int> _1 = null)
+	private void LoadSceneByIndex(int p1, Action<int> p2 = null)
 	{
-		if (m_mapInLoadingFlagSet.Contains(_1))
+		if (m_mapInLoadingFlagSet.Contains(p1))
 		{
 			return;
 		}
-		if (_1 < 0 || _1 >= BattleSceneInfo.Maps.Count)
+		if (p1 < 0 || p1 >= BattleSceneInfo.Maps.Count)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(-1);
+				p2(-1);
 			}
 			return;
 		}
-		int num = BattleSceneInfo.Maps.get_Item(_1);
-		int arrIndex = _1 * 2;
+		int p3 = BattleSceneInfo.Maps.get_Item(p1);
+		int arrIndex = p1 * 2;
 		if (m_mapLayers[arrIndex] != null)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(-1);
+				p2(-1);
 			}
 			return;
 		}
@@ -547,7 +549,7 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 		string empty2 = string.Empty;
 		string empty3 = string.Empty;
 		string empty4 = string.Empty;
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			empty2 = string.Format("Assets/GameProject/RuntimeAssets/Scenes/{0}{1}{2}.unity", BattleSceneInfo.BattleMapResPath, BattleSceneInfo.BattleMapId, "");
 			empty = $"BattleMap_{BattleSceneInfo.BattleMapId}";
@@ -556,26 +558,26 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 		}
 		else
 		{
-			ConfigDataBattleMapResInfo configDataBattleMapResInfo = ConfigDataLoader.Instance.GetConfigDataBattleMapResInfo(num);
+			ConfigDataBattleMapResInfo configDataBattleMapResInfo = ConfigDataLoader.Instance.GetConfigDataBattleMapResInfo(p3);
 			empty2 = string.Format("Assets/GameProject/RuntimeAssets/Scenes/{0}{1}{2}.unity", configDataBattleMapResInfo.Res, configDataBattleMapResInfo.BattleMapId, "");
 			empty = $"BattleMap_{configDataBattleMapResInfo.BattleMapId}";
 			empty4 = string.Format("Assets/GameProject/RuntimeAssets/Scenes/{0}{1}{2}.unity", configDataBattleMapResInfo.Res, configDataBattleMapResInfo.BattleMapId, "_Battle01");
 			empty3 = $"BattleMap_{configDataBattleMapResInfo.BattleMapId}_Battle01";
 		}
-		m_mapInLoadingFlagSet.Add(_1);
-		LoadSceneLayer(empty, empty2, (SceneLayerBase sceneLayerBase) =>
+		m_mapInLoadingFlagSet.Add(p1);
+		LoadSceneLayer(empty, empty2, (SceneLayerBase p4) =>
 		{
-			LoadMultiSceneComplete(arrIndex, sceneLayerBase, _1);
+			LoadMultiSceneComplete(arrIndex, p4, p2);
 		});
-		LoadSceneLayer(empty3, empty4, (SceneLayerBase sceneLayerBase) =>
+		LoadSceneLayer(empty3, empty4, (SceneLayerBase p4) =>
 		{
-			LoadMultiSceneComplete(arrIndex + 1, sceneLayerBase, _1);
+			LoadMultiSceneComplete(arrIndex + 1, p4, p2);
 		});
 	}
 
-	private bool SceneExitByIndex(int _1)
+	private bool SceneExitByIndex(int p1)
 	{
-		int num = _1 * 2;
+		int num = p1 * 2;
 		if (num >= m_mapLayers.Length)
 		{
 			return false;
@@ -587,16 +589,16 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 		return true;
 	}
 
-	private void LoadMultiSceneComplete(int _1, SceneLayerBase _1, Action<int> _1 = null)
+	private void LoadMultiSceneComplete(int p1, SceneLayerBase p2, Action<int> p3 = null)
 	{
-		int num = _1 / 2;
-		SceneLayerLoadEndHandle(_1 as UnitySceneLayer, num);
-		m_mapLayers[_1] = _1;
-		ShowOrHideSceneLayer(_1: false, num);
-		ToggleScene(m_currentScene, _1: true);
+		int num = p1 / 2;
+		SceneLayerLoadEndHandle(p2 as UnitySceneLayer, num);
+		m_mapLayers[p1] = p2;
+		ShowOrHideSceneLayer(p1: false, num);
+		ToggleScene(m_currentScene, p2: true);
 		if (SceneExitByIndex(num))
 		{
-			_1?.Invoke(num);
+			p3?.Invoke(num);
 			if (m_mapInLoadingFlagSet.Contains(num))
 			{
 				m_mapInLoadingFlagSet.Remove(num);
@@ -604,29 +606,29 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 		}
 	}
 
-	private void SceneLayerLoadEndHandle(UnitySceneLayer _1, int _1)
+	private void SceneLayerLoadEndHandle(UnitySceneLayer p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (GameObject unitySceneRootObj in _1.UnitySceneRootObjs)
+		foreach (GameObject unitySceneRootObj in p1.UnitySceneRootObjs)
 		{
 			QualityGameObject[] componentsInChildren = unitySceneRootObj.GetComponentsInChildren<QualityGameObject>(includeInactive: true);
 			for (int i = 0; i < componentsInChildren.Length; i++)
 			{
-				componentsInChildren[i].mMapIndex = _1;
+				componentsInChildren[i].mMapIndex = p2;
 			}
 		}
 	}
 
-	protected override void ResetBeforeChangeScene(bool _1 = false)
+	protected override void ResetBeforeChangeScene(bool p1 = false)
 	{
-		base.ResetBeforeChangeScene(_1);
+		base.ResetBeforeChangeScene(p1);
 		m_mapObjectDic.Clear();
-		MonoSingleton<BattleSceneCameraManager>.Instance.Clear(_1: false);
+		MonoSingleton<BattleSceneCameraManager>.Instance.Clear(p1: false);
 		Singleton<BattleSceneGridManager>.Instance.Reset();
-		if (!_1)
+		if (!p1)
 		{
 			Singleton<BattleSceneEffectManager>.Instance.RemoveAllEffect();
 		}
@@ -655,63 +657,63 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 		}
 	}
 
-	public override void ChangeSceneByIndex(int _1, Action _1 = null, bool _1 = false)
+	public override void ChangeSceneByIndex(int p1, Action p2 = null, bool p3 = false)
 	{
-		if (!IsMultiScene || m_curMapIndex == _1)
+		if (!IsMultiScene || m_curMapIndex == p1)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 			return;
 		}
-		int num = _1 * 2;
+		int num = p1 * 2;
 		if (num < 0 || num >= m_mapLayers.Length)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		}
-		else if (!SceneExitByIndex(_1))
+		else if (!SceneExitByIndex(p1))
 		{
-			Debug.Log($"scene layer is null, index = {_1}");
-			LoadSceneByIndex(_1, (int num2) =>
+			Debug.Log($"scene layer is null, index = {p1}");
+			LoadSceneByIndex(p1, (int p4) =>
 			{
-				ChangeSceneIfSceneExit(num2, _1, _1);
+				ChangeSceneIfSceneExit(p4, p2, p3);
 			});
 		}
 		else
 		{
-			ChangeSceneIfSceneExit(_1, _1, _1);
+			ChangeSceneIfSceneExit(p1, p2, p3);
 		}
 	}
 
-	private void ChangeSceneIfSceneExit(int _1, Action _1 = null, bool _1 = false)
+	private void ChangeSceneIfSceneExit(int p1, Action p2 = null, bool p3 = false)
 	{
-		int num = _1 * 2;
+		int num = p1 * 2;
 		int curMapIndex = m_curMapIndex;
-		m_curMapIndex = _1;
-		ResetBeforeChangeScene(_1);
-		ShowOrHideSceneLayer(_1: false, curMapIndex);
+		m_curMapIndex = p1;
+		ResetBeforeChangeScene(p3);
+		ShowOrHideSceneLayer(p1: false, curMapIndex);
 		m_layerArray[0] = m_mapLayers[num];
 		m_layerArray[1] = m_mapLayers[num + 1];
-		ShowOrHideSceneLayer(_1: true, m_curMapIndex);
-		int num2 = BattleSceneInfo.Maps.get_Item(_1);
+		ShowOrHideSceneLayer(p1: true, m_curMapIndex);
+		int num2 = BattleSceneInfo.Maps.get_Item(p1);
 		UpdateBattleMapInfo(num2);
 		Singleton<BattleSceneManager>.Instance.UpdateBattleMapInfo(num2);
 		m_mainBattleLayer = m_layerArray[0] as UnitySceneLayer;
 		CollectSceneObject(MapType.E_MAIN);
 		CollectSceneObject(MapType.E_BATTLE);
 		CollectCombatOverridePositionComponent(MapType.E_BATTLE);
-		ToggleScene(MapType.E_MAIN, _1: true);
+		ToggleScene(MapType.E_MAIN, p2: true);
 		MonoSingleton<TimelineManager>.Instance.UpdateBetweenSceneChange();
 		StartUpdateView(m_pipeCtxDefault);
 		List<BattleSceneObjectInfo> list = null;
 		list = ((num2 != 0) ? ConfigDataLoader.Instance.GetConfigDataBattleMapResInfo(num2).SceneObjectList : BattleSceneInfo.SceneObjectList);
 		LoadSceneObjs(list);
 		UpdateSceneObjState(list);
-		LoadSceneByIndex(m_curMapIndex + 1, delegate
+		LoadSceneByIndex(m_curMapIndex + 1, (int num3) =>
 		{
 			if (SceneEclipses[0] != null)
 			{
@@ -724,18 +726,18 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 			BattleSceneActorManager.Instance.AdjustAllActorPhysicsHeight();
 			BattleSceneActorManager.Instance.RefreshSceneActorBufEffectAfterChangeScene();
 		}
-		_1?.Invoke();
+		p2?.Invoke();
 	}
 
-	private void UpdateBattleMapInfo(int _1 = 0)
+	private void UpdateBattleMapInfo(int p1 = 0)
 	{
-		int num = ((_1 == 0) ? BattleSceneInfo.BattleMapId : ConfigDataLoader.Instance.GetConfigDataBattleMapResInfo(_1).BattleMapId);
-		BattleMapInfo = ConfigDataBattleMapLoader.Instance.GetConfigDataBattleMapInfo(num);
+		int p2 = ((p1 == 0) ? BattleSceneInfo.BattleMapId : ConfigDataLoader.Instance.GetConfigDataBattleMapResInfo(p1).BattleMapId);
+		BattleMapInfo = ConfigDataBattleMapLoader.Instance.GetConfigDataBattleMapInfo(p2);
 	}
 
-	private void ShowOrHideSceneLayer(bool _1, int _1 = -1)
+	private void ShowOrHideSceneLayer(bool p1, int p2 = -1)
 	{
-		if (_1 < 0)
+		if (p2 < 0)
 		{
 			SceneLayerBase[] mapLayers = m_mapLayers;
 			for (int i = 0; i < mapLayers.Length; i++)
@@ -747,17 +749,17 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 				}
 				foreach (GameObject unitySceneRootObj in unitySceneLayer.UnitySceneRootObjs)
 				{
-					unitySceneRootObj.SetActiveSafely(_1);
+					unitySceneRootObj.SetActiveSafely(p1);
 				}
 			}
 			return;
 		}
-		_1 *= 2;
-		if (_1 >= m_mapLayers.Length)
+		p2 *= 2;
+		if (p2 >= m_mapLayers.Length)
 		{
 			return;
 		}
-		for (int j = _1; j < _1 + 2; j++)
+		for (int j = p2; j < p2 + 2; j++)
 		{
 			UnitySceneLayer unitySceneLayer2 = m_mapLayers[j] as UnitySceneLayer;
 			if (unitySceneLayer2 == null)
@@ -766,7 +768,7 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 			}
 			foreach (GameObject unitySceneRootObj2 in unitySceneLayer2.UnitySceneRootObjs)
 			{
-				unitySceneRootObj2.SetActiveSafely(_1);
+				unitySceneRootObj2.SetActiveSafely(p1);
 			}
 		}
 	}
@@ -776,8 +778,8 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 		Grid2D result = (result = BattleSceneInfo.GetAttackBattleCampCameraDefaultPos());
 		if (m_curMapIndex > 0)
 		{
-			int num = BattleSceneInfo.Maps.get_Item(m_curMapIndex);
-			List<int> cameraDefaultPosition = ConfigDataLoader.Instance.GetConfigDataBattleMapResInfo(num).CameraDefaultPosition;
+			int p = BattleSceneInfo.Maps.get_Item(m_curMapIndex);
+			List<int> cameraDefaultPosition = ConfigDataLoader.Instance.GetConfigDataBattleMapResInfo(p).CameraDefaultPosition;
 			if (cameraDefaultPosition.Count >= 2)
 			{
 				result = new Grid2D(cameraDefaultPosition.get_Item(0), cameraDefaultPosition.get_Item(1));

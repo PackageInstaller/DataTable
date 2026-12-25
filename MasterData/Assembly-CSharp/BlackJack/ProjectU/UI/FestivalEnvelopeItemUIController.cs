@@ -25,24 +25,24 @@ public sealed class FestivalEnvelopeItemUIController : UIControllerBase
 	[AutoBind("./Detail/From2", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_from2;
 
-	public void ShowItem(ReceiveWordInfo _1)
+	public void ShowItem(ReceiveWordInfo p1)
 	{
-		m_detailState.SetToUIStateExtra((_1.m_source == ReceiveWordSource.Friend) ? "From1" : "From2");
-		if (_1.m_source == ReceiveWordSource.Friend && FestivalStaticVar.GetUserById(_1.m_friendUserId) != null && m_playerName != null)
+		m_detailState.SetToUIStateExtra((p1.m_source == ReceiveWordSource.Friend) ? "From1" : "From2");
+		if (p1.m_source == ReceiveWordSource.Friend && FestivalStaticVar.GetUserById(p1.m_friendUserId) != null && m_playerName != null)
 		{
-			m_playerName.text = FestivalStaticVar.GetUserById(_1.m_friendUserId).Name;
+			m_playerName.text = FestivalStaticVar.GetUserById(p1.m_friendUserId).Name;
 		}
-		ConfigDataWordsAuspiciousInfo configDataWordsAuspiciousInfo = ConfigDataLoader.Instance.GetConfigDataWordsAuspiciousInfo(_1.m_wordId);
+		ConfigDataWordsAuspiciousInfo configDataWordsAuspiciousInfo = ConfigDataLoader.Instance.GetConfigDataWordsAuspiciousInfo(p1.m_wordId);
 		m_valueText.text = configDataWordsAuspiciousInfo.Word;
 	}
 
-	public void SetShowState(Action _1)
+	public void SetShowState(Action p1)
 	{
-		m_panelState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

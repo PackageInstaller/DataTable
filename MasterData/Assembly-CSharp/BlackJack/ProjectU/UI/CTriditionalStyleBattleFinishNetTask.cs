@@ -13,11 +13,11 @@ public class CTriditionalStyleBattleFinishNetTask : NetWorkTaskBase<CTriditional
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public CTriditionalStyleBattleFinishNetTask(int _1, int _1, BattleRecord _1)
+	public CTriditionalStyleBattleFinishNetTask(int p1, int p2, BattleRecord p3)
 	{
-		m_entryId = _1;
-		m_levelId = _1;
-		m_battleRecord = _1;
+		m_entryId = p1;
+		m_levelId = p2;
+		m_battleRecord = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -37,10 +37,10 @@ public class CTriditionalStyleBattleFinishNetTask : NetWorkTaskBase<CTriditional
 		m_playerContext.EventOnCTriditionalStyleFinishBattleAck -= OnAck;
 	}
 
-	private void OnAck(int _1, List<BagItem> _1)
+	private void OnAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p2;
 		OnTransactionComplete();
 	}
 }

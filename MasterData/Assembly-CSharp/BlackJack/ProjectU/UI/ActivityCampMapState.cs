@@ -35,12 +35,12 @@ public class ActivityCampMapState : MapBaseState
 		base.OnExit();
 	}
 
-	private IEnumerator OnEnterActivityCampCoroutine(int _1, Func<bool> _1)
+	private IEnumerator OnEnterActivityCampCoroutine(int p1, Func<bool> p2)
 	{
 		ConfigDataUnrealSeaSetting cfgSetting = null;
 		foreach (KeyValuePair<int, ConfigDataUnrealSeaSetting> item in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaSetting())
 		{
-			if (item.Value.ActivityID == _1)
+			if (item.Value.ActivityID == p1)
 			{
 				cfgSetting = item.Value;
 				break;
@@ -49,7 +49,7 @@ public class ActivityCampMapState : MapBaseState
 		if (cfgSetting != null)
 		{
 			ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(cfgSetting.Video);
-			if (ActivityCampMapTask.IsFirstEnter(_1, _1: true) && configDataCutInVideo != null)
+			if (ActivityCampMapTask.IsFirstEnter(p1, p2: true) && configDataCutInVideo != null)
 			{
 				bool videoend = false;
 				CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, () =>
@@ -68,7 +68,7 @@ public class ActivityCampMapState : MapBaseState
 				if (configDataUnrealSeaBattleSectionInfo != null)
 				{
 					ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-					if (configDataUnrealSeaLevelInfo != null && !m_playerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID))
+					if (configDataUnrealSeaLevelInfo != null && !m_playerContext.GamePlayer._0024qae(configDataUnrealSeaLevelInfo.ID))
 					{
 						new UnRealSeaBattleReqNetTask(cfgSetting.ActivityID, configDataUnrealSeaLevelInfo).Start();
 						yield break;
@@ -83,13 +83,13 @@ public class ActivityCampMapState : MapBaseState
 		WorldMapStrangeMapTask.StopTask();
 		Singleton<BattleManager>.DestroyInstance();
 		int campId = 0;
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			campId = m_playerContext.GamePlayer._0024VlD(CampType.CampType_Activity);
+			campId = m_playerContext.GamePlayer._0024XmD(CampType.CampType_Activity);
 		}
 		else
 		{
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1);
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(p1);
 			if (configDataOperationalActivityInfo != null && configDataOperationalActivityInfo.ActivityType == OperationalActivityType.OperationalActivityType_QianNv)
 			{
 				campId = configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1;
@@ -104,7 +104,7 @@ public class ActivityCampMapState : MapBaseState
 			}
 		}
 		yield return CommonUITask.Instance.OnReleaseAssetWhenEnterCamp();
-		ActivityCampMapTask campTask = ActivityCampMapTask.StartTask(_1, campId, _1);
+		ActivityCampMapTask campTask = ActivityCampMapTask.StartTask(p1, campId, p2);
 		while (!campTask.HasReady)
 		{
 			yield return 0;
@@ -115,8 +115,8 @@ public class ActivityCampMapState : MapBaseState
 			yield return 0;
 		}
 		CommonUITask.Instance.InitWhenEnterMap();
-		GuideUITask guideUITask = GuideUITask.StartTask(null);
-		yield return WaitUITask._0024Etb(guideUITask, WaitUITaskNtfType.LoadComplete);
+		GuideUITask p3 = GuideUITask.StartTask(null);
+		yield return WaitUITask._0024mTb(p3, WaitUITaskNtfType.LoadComplete);
 		UIIntent classParam = m_param.GetClassParam<UIIntent>("prevIntent");
 		ActivityCampUITask camptask = campTask.StartCampUITask(classParam);
 		while (!camptask.IsLayerInStack())

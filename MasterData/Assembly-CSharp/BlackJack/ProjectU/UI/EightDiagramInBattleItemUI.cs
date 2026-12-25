@@ -21,17 +21,17 @@ public class EightDiagramInBattleItemUI : UIControllerBase
 	[AutoBind("./NameText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_nameText;
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			m_mainUIState.SetToUIStateExtra("Empty", true);
+			m_mainUIState.SetToUIStateExtra("Empty", p2: true);
 			return;
 		}
 		try
 		{
-			m_mainUIState.SetToUIStateExtra("Normal", true);
-			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
+			m_mainUIState.SetToUIStateExtra("Normal", p2: true);
+			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p1);
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataBattleAssistInfo.EyeCharacter);
 			m_heroImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath());
 			m_battleAssistIcon.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);

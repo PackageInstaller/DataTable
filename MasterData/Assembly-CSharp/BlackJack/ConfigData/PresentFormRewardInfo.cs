@@ -24,7 +24,7 @@ public sealed class PresentFormRewardInfo : IMessage<PresentFormRewardInfo>, IMe
 	public static MessageParser<PresentFormRewardInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(167);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(170);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class PresentFormRewardInfo : IMessage<PresentFormRewardInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public PresentFormRewardInfo(PresentFormRewardInfo _1)
+	public PresentFormRewardInfo(PresentFormRewardInfo p1)
 		: this()
 	{
-		SelectCount_ = _1.SelectCount_;
-		RewardDropId_ = _1.RewardDropId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SelectCount_ = p1.SelectCount_;
+		RewardDropId_ = p1.RewardDropId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class PresentFormRewardInfo : IMessage<PresentFormRewardInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PresentFormRewardInfo);
+		return Equals(p1 as PresentFormRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PresentFormRewardInfo _1)
+	public bool Equals(PresentFormRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SelectCount != _1.SelectCount)
+		if (SelectCount != p1.SelectCount)
 		{
 			return false;
 		}
-		if (RewardDropId != _1.RewardDropId)
+		if (RewardDropId != p1.RewardDropId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class PresentFormRewardInfo : IMessage<PresentFormRewardInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SelectCount != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SelectCount);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SelectCount);
 		}
 		if (RewardDropId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(RewardDropId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(RewardDropId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class PresentFormRewardInfo : IMessage<PresentFormRewardInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PresentFormRewardInfo _1)
+	public void MergeFrom(PresentFormRewardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SelectCount != 0)
+			if (p1.SelectCount != 0)
 			{
-				SelectCount = _1.SelectCount;
+				SelectCount = p1.SelectCount;
 			}
-			if (_1.RewardDropId != 0)
+			if (p1.RewardDropId != 0)
 			{
-				RewardDropId = _1.RewardDropId;
+				RewardDropId = p1.RewardDropId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SelectCount = _1.ReadInt32();
+				SelectCount = p1.ReadInt32();
 				break;
 			case 16u:
-				RewardDropId = _1.ReadInt32();
+				RewardDropId = p1.ReadInt32();
 				break;
 			}
 		}

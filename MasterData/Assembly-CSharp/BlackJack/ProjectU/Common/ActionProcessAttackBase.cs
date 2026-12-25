@@ -4,13 +4,13 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public abstract class ActionProcessAttackBase(int _1) : ActionProcess(_1)
+public abstract class ActionProcessAttackBase(int p1) : ActionProcess(p1)
 {
 	public int m_skillId;
 
 	public ActorSign? m_changeedSign;
 
-	private List<int> _0024Uw;
+	private List<int> _0024lW;
 
 	public Grid2D m_centerGridForSeveralAoeSkill = Grid2D.Null;
 
@@ -18,32 +18,32 @@ public abstract class ActionProcessAttackBase(int _1) : ActionProcess(_1)
 
 	public Grid2D m_lookAtTargetGrid = Grid2D.Null;
 
-	public IEnumerable<int> _0024LZA()
+	public IEnumerable<int> _0024qab()
 	{
-		if (_0024Uw == null || !_0024Uw.Any())
+		if (_0024lW == null || !_0024lW.Any())
 		{
 			return EnumerableEmptyRefs.EmptyInts;
 		}
-		return _0024Uw;
+		return _0024lW;
 	}
 
-	public void _0024mZA(int _1)
+	public void _0024Qab(int p1)
 	{
-		if (_0024Uw == null)
+		if (_0024lW == null)
 		{
-			_0024Uw = new List<int>();
+			_0024lW = new List<int>();
 		}
-		if (!_0024Uw.Contains(_1))
+		if (!_0024lW.Contains(p1))
 		{
-			_0024Uw.Add(_1);
+			_0024lW.Add(p1);
 		}
 	}
 
-	public void _0024MZA(IEnumerable<int> _1)
+	public void _0024rab(IEnumerable<int> p1)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			_0024mZA(item);
+			_0024Qab(item);
 		}
 	}
 

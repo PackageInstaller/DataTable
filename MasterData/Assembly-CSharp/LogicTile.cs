@@ -82,16 +82,16 @@ public class LogicTile : MonoBehaviour
 		return $"({m_xIndex}, {m_yIndex})";
 	}
 
-	public bool Equal(LogicTile _1)
+	public bool Equal(LogicTile p1)
 	{
-		if (m_yIndex == _1.m_yIndex)
+		if (m_yIndex == p1.m_yIndex)
 		{
-			return m_xIndex == _1.m_xIndex;
+			return m_xIndex == p1.m_xIndex;
 		}
 		return false;
 	}
 
-	public void DrawTileAroundMesh(Transform _1)
+	public void DrawTileAroundMesh(Transform p1)
 	{
 		CaculateMeshVertices();
 		CaculateEdgeWeights();
@@ -103,7 +103,7 @@ public class LogicTile : MonoBehaviour
 			AroundObject = null;
 		}
 		AroundObject = new GameObject($"Around_{m_xIndex}_{m_yIndex}");
-		AroundObject.transform.parent = _1;
+		AroundObject.transform.parent = p1;
 		AroundObject.transform.position = Vector3.zero;
 		AroundObject.transform.localScale = Vector3.one;
 		AroundObject.transform.rotation = Quaternion.Euler(Vector3.zero);

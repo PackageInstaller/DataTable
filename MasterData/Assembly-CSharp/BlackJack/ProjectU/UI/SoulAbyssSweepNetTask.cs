@@ -16,10 +16,10 @@ public class SoulAbyssSweepNetTask : ProjectUNetWorkTansactionTask
 
 	public List<BagItem> SweepRewards { get; private set; }
 
-	public SoulAbyssSweepNetTask(int _1, int _1)
+	public SoulAbyssSweepNetTask(int p1, int p2)
 	{
-		m_levelId = _1;
-		m_sweepCount = _1;
+		m_levelId = p1;
+		m_sweepCount = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -50,10 +50,10 @@ public class SoulAbyssSweepNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnAbyssChallengeSweepAck(int _1, List<BagItem> _1)
+	private void OnAbyssChallengeSweepAck(int p1, List<BagItem> p2)
 	{
-		m_result = _1;
-		SweepRewards = _1;
+		m_result = p1;
+		SweepRewards = p2;
 		OnTransactionComplete();
 	}
 }

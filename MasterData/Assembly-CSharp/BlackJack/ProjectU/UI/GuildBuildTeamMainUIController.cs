@@ -139,17 +139,17 @@ public class GuildBuildTeamMainUIController : UIControllerBase
 		m_assistDetailUICtrl = GameObjectUtility.AddControllerToGameObject<BattleAssistDetailInfoUIController>(m_battleAssitInfoBindRootGameObject);
 	}
 
-	private void InitSideToggleItem(GameObject _1)
+	private void InitSideToggleItem(GameObject p1)
 	{
-		GuildBuildSideToggleButtonUIController guildBuildSideToggleButtonUIController = GameObjectUtility.AddControllerToGameObject<GuildBuildSideToggleButtonUIController>(_1);
+		GuildBuildSideToggleButtonUIController guildBuildSideToggleButtonUIController = GameObjectUtility.AddControllerToGameObject<GuildBuildSideToggleButtonUIController>(p1);
 		guildBuildSideToggleButtonUIController.SetButtonClickListener("m_selectedButtonEx", OnSideToggleItemClick);
-		guildBuildSideToggleButtonUIController.UpdateSelectedView(_1: false);
+		guildBuildSideToggleButtonUIController.UpdateSelectedView(p1: false);
 		m_sideToggleControllerList.Add(guildBuildSideToggleButtonUIController);
 	}
 
-	private void InitHeroItem(GameObject _1)
+	private void InitHeroItem(GameObject p1)
 	{
-		GuildBuildTeamHeroItemUIController guildBuildTeamHeroItemUIController = GameObjectUtility.AddControllerToGameObject<GuildBuildTeamHeroItemUIController>(_1);
+		GuildBuildTeamHeroItemUIController guildBuildTeamHeroItemUIController = GameObjectUtility.AddControllerToGameObject<GuildBuildTeamHeroItemUIController>(p1);
 		guildBuildTeamHeroItemUIController.EventOnAddItemClick = OnTeamHeroItemAddItemClick;
 		guildBuildTeamHeroItemUIController.EventOnHeroItemClick = OnTeamHeroItemHeroItemClick;
 		guildBuildTeamHeroItemUIController.EventOnLockItemClick = OnTeamHeroItemLockItemClick;
@@ -157,9 +157,9 @@ public class GuildBuildTeamMainUIController : UIControllerBase
 		m_teamHeroItemControllerList.Add(guildBuildTeamHeroItemUIController);
 	}
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
@@ -193,53 +193,53 @@ public class GuildBuildTeamMainUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshHeroPoolSortState(CharacterSortType _1, GuildBuildTeamUITask.HeroSortDirType _1, List<GuildBuildTeamUITask.GuildBuildTeamHeroUIData> _1 = null)
+	public void RefreshHeroPoolSortState(CharacterSortType p1, GuildBuildTeamUITask.HeroSortDirType p2, List<GuildBuildTeamUITask.GuildBuildTeamHeroUIData> p3 = null)
 	{
-		if (_1 != null)
+		if (p3 != null)
 		{
-			m_poolHeroslist = _1;
+			m_poolHeroslist = p3;
 		}
 		m_heroGroupScrollViewRect.normalizedPosition = Vector2.up;
-		m_levelButtonText.text = CharacterUtil.GetSortTypeName(_1);
-		m_sortButtonCommonUIStateController.SetToUIStateExtra((_1 == GuildBuildTeamUITask.HeroSortDirType.Down) ? "Down" : "Up");
+		m_levelButtonText.text = CharacterUtil.GetSortTypeName(p1);
+		m_sortButtonCommonUIStateController.SetToUIStateExtra((p2 == GuildBuildTeamUITask.HeroSortDirType.Down) ? "Down" : "Up");
 		RefreshHeroPool();
 	}
 
-	public void RefreshInfo(int _1, int _1)
+	public void RefreshInfo(int p1, int p2)
 	{
-		m_maxTeamNum = _1;
-		m_maxHeroNum = _1;
+		m_maxTeamNum = p1;
+		m_maxHeroNum = p2;
 	}
 
-	public void InitSideButtonSelected(int _1)
+	public void InitSideButtonSelected(int p1)
 	{
-		GuildBuildSideToggleButtonUIController guildBuildSideToggleButtonUIController = m_sideToggleControllerList.get_Item(_1);
+		GuildBuildSideToggleButtonUIController guildBuildSideToggleButtonUIController = m_sideToggleControllerList.get_Item(p1);
 		if (!(guildBuildSideToggleButtonUIController != null) || EventOnSideToggleItemClick == null)
 		{
 			return;
 		}
 		foreach (GuildBuildSideToggleButtonUIController sideToggleController in m_sideToggleControllerList)
 		{
-			sideToggleController.UpdateSelectedView(_1: false);
+			sideToggleController.UpdateSelectedView(p1: false);
 		}
-		guildBuildSideToggleButtonUIController.UpdateSelectedView(_1: true);
+		guildBuildSideToggleButtonUIController.UpdateSelectedView(p1: true);
 	}
 
-	public void RefreshSideButtonSelected(int _1)
+	public void RefreshSideButtonSelected(int p1)
 	{
-		GuildBuildSideToggleButtonUIController guildBuildSideToggleButtonUIController = m_sideToggleControllerList.get_Item(_1);
+		GuildBuildSideToggleButtonUIController guildBuildSideToggleButtonUIController = m_sideToggleControllerList.get_Item(p1);
 		if (guildBuildSideToggleButtonUIController != null)
 		{
-			guildBuildSideToggleButtonUIController.UpdateSelectedView(_1: true);
+			guildBuildSideToggleButtonUIController.UpdateSelectedView(p1: true);
 		}
 	}
 
-	public void RefreshSideButtonUnSelected(int _1)
+	public void RefreshSideButtonUnSelected(int p1)
 	{
-		GuildBuildSideToggleButtonUIController guildBuildSideToggleButtonUIController = m_sideToggleControllerList.get_Item(_1);
+		GuildBuildSideToggleButtonUIController guildBuildSideToggleButtonUIController = m_sideToggleControllerList.get_Item(p1);
 		if (guildBuildSideToggleButtonUIController != null)
 		{
-			guildBuildSideToggleButtonUIController.UpdateSelectedView(_1: false);
+			guildBuildSideToggleButtonUIController.UpdateSelectedView(p1: false);
 		}
 	}
 
@@ -254,9 +254,9 @@ public class GuildBuildTeamMainUIController : UIControllerBase
 		{
 			if (m_poolHeroslist.get_Item(i).sActor != null)
 			{
-				bool  = false;
-				GuildBuildHeroPoolItemUIController guildBuildHeroPoolItemUIController = m_heroPool.Allocate(out );
-				if ()
+				bool p = false;
+				GuildBuildHeroPoolItemUIController guildBuildHeroPoolItemUIController = m_heroPool.Allocate(out p);
+				if (p)
 				{
 					guildBuildHeroPoolItemUIController.EventOnHeroClick = (Action<GuildBuildHeroPoolItemUIController>)Delegate.Combine(guildBuildHeroPoolItemUIController.EventOnHeroClick, new Action<GuildBuildHeroPoolItemUIController>(OnHeroPoolItemClick));
 				}
@@ -274,17 +274,17 @@ public class GuildBuildTeamMainUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshTeamList(List<GuildBuildTeamUITask.GuildBuildTeamHeroUIData> _1)
+	public void RefreshTeamList(List<GuildBuildTeamUITask.GuildBuildTeamHeroUIData> p1)
 	{
-		if (_1.Count > m_maxHeroNum)
+		if (p1.Count > m_maxHeroNum)
 		{
 			Debug.LogError("GuildBuildTeamMainUIController RefreshTeamList out of range");
 			return;
 		}
 		int i;
-		for (i = 0; i < Enumerable.Count(_1); i++)
+		for (i = 0; i < Enumerable.Count(p1); i++)
 		{
-			m_teamHeroItemControllerList.get_Item(i).UpdateView(_1.get_Item(i));
+			m_teamHeroItemControllerList.get_Item(i).UpdateView(p1.get_Item(i));
 		}
 		for (; i < m_maxHeroNum; i++)
 		{
@@ -296,35 +296,35 @@ public class GuildBuildTeamMainUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshBattleAssist(List<ConfigDataBattleAssistInfo> _1, List<ConfigDataBattleAssistInfo> _1)
+	public void RefreshBattleAssist(List<ConfigDataBattleAssistInfo> p1, List<ConfigDataBattleAssistInfo> p2)
 	{
-		bool flag = (_1 != null && _1.Count > 0) || (_1 != null && _1.Count > 0);
+		bool flag = (p1 != null && p1.Count > 0) || (p2 != null && p2.Count > 0);
 		m_battleAssitGroupCommonUIStateController.SetToUIStateExtra(flag ? "Activation" : "None");
 		m_battleAssistPool.Deactive();
 		if (!flag)
 		{
 			return;
 		}
-		foreach (ConfigDataBattleAssistInfo item in _1)
+		foreach (ConfigDataBattleAssistInfo item in p1)
 		{
 			if (item != null)
 			{
-				bool _2 = false;
-				GuildBuildTeamBattleAssistItemUIController guildBuildTeamBattleAssistItemUIController = m_battleAssistPool.Allocate(out _2);
-				if (_2)
+				bool p3 = false;
+				GuildBuildTeamBattleAssistItemUIController guildBuildTeamBattleAssistItemUIController = m_battleAssistPool.Allocate(out p3);
+				if (p3)
 				{
 					guildBuildTeamBattleAssistItemUIController.EventOnButtonClick = (Action<GuildBuildTeamBattleAssistItemUIController>)Delegate.Combine(guildBuildTeamBattleAssistItemUIController.EventOnButtonClick, new Action<GuildBuildTeamBattleAssistItemUIController>(OnBattleAssistItemClick));
 				}
 				guildBuildTeamBattleAssistItemUIController.UpdateInfo(item);
 			}
 		}
-		foreach (ConfigDataBattleAssistInfo item2 in _1)
+		foreach (ConfigDataBattleAssistInfo item2 in p2)
 		{
 			if (item2 != null)
 			{
-				bool _3 = false;
-				GuildBuildTeamBattleAssistItemUIController guildBuildTeamBattleAssistItemUIController2 = m_battleAssistPool.Allocate(out _3);
-				if (_3)
+				bool p4 = false;
+				GuildBuildTeamBattleAssistItemUIController guildBuildTeamBattleAssistItemUIController2 = m_battleAssistPool.Allocate(out p4);
+				if (p4)
 				{
 					guildBuildTeamBattleAssistItemUIController2.EventOnButtonClick = (Action<GuildBuildTeamBattleAssistItemUIController>)Delegate.Combine(guildBuildTeamBattleAssistItemUIController2.EventOnButtonClick, new Action<GuildBuildTeamBattleAssistItemUIController>(OnBattleAssistItemClick));
 				}
@@ -333,70 +333,70 @@ public class GuildBuildTeamMainUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess OpenOrCloseBattleAssistDetailTip(bool _1)
+	public UIProcess OpenOrCloseBattleAssistDetailTip(bool p1)
 	{
-		m_battleAssistDetailCommonUIStateController.SetToUIStateExtra(_1 ? "Show" : "Close");
-		m_assistDetailUICtrl.ShowOrHideAssistDetailPanel(_1);
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_battleAssistDetailCommonUIStateController, _1 ? "Show" : "Close", false, true);
+		m_battleAssistDetailCommonUIStateController.SetToUIStateExtra(p1 ? "Show" : "Close");
+		m_assistDetailUICtrl.ShowOrHideAssistDetailPanel(p1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_battleAssistDetailCommonUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	private void OnBattleAssistItemClick(GuildBuildTeamBattleAssistItemUIController _1)
+	private void OnBattleAssistItemClick(GuildBuildTeamBattleAssistItemUIController p1)
 	{
-		if (_1 != null && EventOnBattleAssistItemClick != null)
+		if (p1 != null && EventOnBattleAssistItemClick != null)
 		{
-			EventOnBattleAssistItemClick(_1);
+			EventOnBattleAssistItemClick(p1);
 		}
 	}
 
-	private void OnHeroPoolItemClick(UIControllerBase _1)
+	private void OnHeroPoolItemClick(UIControllerBase p1)
 	{
-		GuildBuildHeroPoolItemUIController obj = _1 as GuildBuildHeroPoolItemUIController;
+		GuildBuildHeroPoolItemUIController obj = p1 as GuildBuildHeroPoolItemUIController;
 		if (EventOnHeroPoolItemClick != null)
 		{
 			EventOnHeroPoolItemClick(obj);
 		}
 	}
 
-	private void OnSideToggleItemClick(UIControllerBase _1)
+	private void OnSideToggleItemClick(UIControllerBase p1)
 	{
-		GuildBuildSideToggleButtonUIController guildBuildSideToggleButtonUIController = _1 as GuildBuildSideToggleButtonUIController;
+		GuildBuildSideToggleButtonUIController guildBuildSideToggleButtonUIController = p1 as GuildBuildSideToggleButtonUIController;
 		if (guildBuildSideToggleButtonUIController != null && EventOnSideToggleItemClick != null)
 		{
 			EventOnSideToggleItemClick(guildBuildSideToggleButtonUIController);
 		}
 	}
 
-	private void OnTeamHeroItemAddItemClick(UIControllerBase _1)
+	private void OnTeamHeroItemAddItemClick(UIControllerBase p1)
 	{
-		GuildBuildTeamHeroItemUIController guildBuildTeamHeroItemUIController = _1 as GuildBuildTeamHeroItemUIController;
+		GuildBuildTeamHeroItemUIController guildBuildTeamHeroItemUIController = p1 as GuildBuildTeamHeroItemUIController;
 		if (guildBuildTeamHeroItemUIController != null && EventOnTeamHeroItemAddItemClick != null)
 		{
 			EventOnTeamHeroItemAddItemClick(guildBuildTeamHeroItemUIController);
 		}
 	}
 
-	private void OnTeamHeroItemHeroItemClick(UIControllerBase _1)
+	private void OnTeamHeroItemHeroItemClick(UIControllerBase p1)
 	{
-		GuildBuildTeamHeroItemUIController guildBuildTeamHeroItemUIController = _1 as GuildBuildTeamHeroItemUIController;
+		GuildBuildTeamHeroItemUIController guildBuildTeamHeroItemUIController = p1 as GuildBuildTeamHeroItemUIController;
 		if (guildBuildTeamHeroItemUIController != null && EventOnTeamHeroItemHeroItemClick != null)
 		{
 			EventOnTeamHeroItemHeroItemClick(guildBuildTeamHeroItemUIController);
 		}
 	}
 
-	private void OnTeamHeroItemLockItemClick(UIControllerBase _1)
+	private void OnTeamHeroItemLockItemClick(UIControllerBase p1)
 	{
-		GuildBuildTeamHeroItemUIController guildBuildTeamHeroItemUIController = _1 as GuildBuildTeamHeroItemUIController;
+		GuildBuildTeamHeroItemUIController guildBuildTeamHeroItemUIController = p1 as GuildBuildTeamHeroItemUIController;
 		if (guildBuildTeamHeroItemUIController != null && EventOnTeamHeroItemLockItemClick != null)
 		{
 			EventOnTeamHeroItemLockItemClick(guildBuildTeamHeroItemUIController);
 		}
 	}
 
-	private void OnTeamHeroItemCheckItemClick(UIControllerBase _1)
+	private void OnTeamHeroItemCheckItemClick(UIControllerBase p1)
 	{
-		GuildBuildTeamHeroItemUIController guildBuildTeamHeroItemUIController = _1 as GuildBuildTeamHeroItemUIController;
+		GuildBuildTeamHeroItemUIController guildBuildTeamHeroItemUIController = p1 as GuildBuildTeamHeroItemUIController;
 		if (guildBuildTeamHeroItemUIController != null && EventOnTeamHeroItemCheckItemClick != null)
 		{
 			EventOnTeamHeroItemCheckItemClick(guildBuildTeamHeroItemUIController);

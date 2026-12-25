@@ -91,28 +91,28 @@ public sealed class SelectCardUIShowEffectCtrl : UIControllerBase, IPointerClick
 
 	public event Action EventOnEffectEnd;
 
-	public void ShowDrawReward(List<BagItem> _1)
+	public void ShowDrawReward(List<BagItem> p1)
 	{
 		m_drawItems.Clear();
-		m_drawItems.AddRange(_1);
+		m_drawItems.AddRange(p1);
 		m_showNext = true;
 	}
 
 	public UIProcess CreateShowUIProcess()
 	{
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
-			action(obj: true);
+			p1(obj: true);
 			UpdateShowDrawResult();
 		});
 	}
 
 	public UIProcess CreateHideUIProcess()
 	{
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: false);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
@@ -152,13 +152,13 @@ public sealed class SelectCardUIShowEffectCtrl : UIControllerBase, IPointerClick
 	private void OnShareStart()
 	{
 		m_sharegroup.SetActive(value: false);
-		m_btnSkip.SetActiveSafely(_1: false);
+		m_btnSkip.SetActiveSafely(p2: false);
 	}
 
 	private void OnShareEnd()
 	{
 		m_sharegroup.SetActive(value: true);
-		m_btnSkip.SetActiveSafely(_1: true);
+		m_btnSkip.SetActiveSafely(p2: true);
 	}
 
 	private void OnBeforeShare()
@@ -166,15 +166,15 @@ public sealed class SelectCardUIShowEffectCtrl : UIControllerBase, IPointerClick
 		PlayerContext.SendShareReq(15);
 	}
 
-	private void PlayNewPerformance(ConfigDataCharacterInfo _1)
+	private void PlayNewPerformance(ConfigDataCharacterInfo p1)
 	{
-		m_dlgGroup.SetActiveSafely(_1: true);
+		m_dlgGroup.SetActiveSafely(p2: true);
 		ConfigDataCharacterPerformanceInfo configDataCharacterPerformanceInfo = null;
-		if (_1.GetCharacterShowInfo() == null)
+		if (p1.GetCharacterShowInfo() == null)
 		{
 			return;
 		}
-		int gachaPerfermanceId = _1.GetCharacterShowInfo().GachaPerfermanceId;
+		int gachaPerfermanceId = p1.GetCharacterShowInfo().GachaPerfermanceId;
 		ConfigDataPerformanceInfo configDataPerformanceInfo = ConfigDataLoader.Instance.GetConfigDataPerformanceInfo(gachaPerfermanceId);
 		if (configDataPerformanceInfo != null && configDataPerformanceInfo.CharacterPerformances_ID.Count > 0)
 		{
@@ -184,35 +184,35 @@ public sealed class SelectCardUIShowEffectCtrl : UIControllerBase, IPointerClick
 			{
 				m_heroWrap.Play(configDataCharacterPerformanceInfo.Animation, 0.2f);
 				AudioPlayUtility.PlaySpeechSound(configDataCharacterPerformanceInfo.Voice);
-				m_txtDlg.text = ConfigDataUtils._0024MGb(configDataCharacterPerformanceInfo.WordStrKey);
+				m_txtDlg.text = ConfigDataUtils._0024Shb(configDataCharacterPerformanceInfo.WordStrKey);
 				Debug.Log("Playperfromance");
 			}
 		}
 	}
 
-	private void ShowRewardItem(BagItem _1)
+	private void ShowRewardItem(BagItem p1)
 	{
-		m_curShow = _1;
-		m_dlgGroup.SetActiveSafely(_1: false);
+		m_curShow = p1;
+		m_dlgGroup.SetActiveSafely(p2: false);
 		m_curShowPerformanceChr = (m_curShowChr = null);
-		if (_1.m_type == ItemType.ItemType_Character || _1.m_type == ItemType.ItemType_CharacterFragment)
+		if (p1.m_type == ItemType.ItemType_Character || p1.m_type == ItemType.ItemType_CharacterFragment)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = null;
-			if (_1.m_type == ItemType.ItemType_Character)
+			if (p1.m_type == ItemType.ItemType_Character)
 			{
-				configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_itemId);
+				configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.m_itemId);
 				m_curShowPerformanceChr = (m_curShowChr = configDataCharacterInfo);
-				if (_1.m_itemId == 100112700)
+				if (p1.m_itemId == 100112700)
 				{
 					Singleton<SDKProxy>.Instance.Event(126);
 				}
 			}
-			else if (_1.m_type == ItemType.ItemType_CharacterFragment)
+			else if (p1.m_type == ItemType.ItemType_CharacterFragment)
 			{
 				foreach (KeyValuePair<int, ConfigDataCharacterBaseInfo> item in ConfigDataHelper.ConfigDataLoader.GetAllConfigDataCharacterBaseInfo())
 				{
 					ConfigDataCharacterBaseInfo value = item.Value;
-					if (value.FragmentItem_ID == _1.m_itemId)
+					if (value.FragmentItem_ID == p1.m_itemId)
 					{
 						configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(value.ID);
 						break;
@@ -225,30 +225,30 @@ public sealed class SelectCardUIShowEffectCtrl : UIControllerBase, IPointerClick
 				return;
 			}
 			ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(configDataCharacterInfo.ID);
-			string text = "1Star";
+			string p2 = "1Star";
 			if (configDataCharacterBaseInfo.IsCollection)
 			{
-				text = "3Star_ULP";
+				p2 = "3Star_ULP";
 			}
 			else if (configDataCharacterInfo.Rarity == Rarity.Rarity_SSR)
 			{
-				text = "3Star";
+				p2 = "3Star";
 			}
 			else if (configDataCharacterInfo.Rarity == Rarity.Rarity_SR)
 			{
-				text = "2Star";
+				p2 = "2Star";
 			}
 			m_spriteOp.SetSprite((int)(configDataCharacterInfo.Rarity - 1));
 			m_showNextTimer = 0f;
-			m_commonUIState.SetToUIStateExtra(text);
-			m_txtName.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+			m_commonUIState.SetToUIStateExtra(p2);
+			m_txtName.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 			ActorSignCareerCtrl.SetInfo(configDataCharacterInfo.ID, m_propertyDummy);
 			UIUtility.SetRareImg(m_imgQuality, configDataCharacterInfo.Rarity, configDataCharacterInfo.ID);
 			m_imgQualityAdd.sprite = m_imgQuality.sprite;
-			bool flag = _1.m_type == ItemType.ItemType_Character;
-			m_newSign.SetActiveSafely(flag);
-			m_sharegroup.SetActiveSafely(flag);
-			UpdateCharacterVideo(configDataCharacterInfo, flag);
+			bool p3 = p1.m_type == ItemType.ItemType_Character;
+			m_newSign.SetActiveSafely(p3);
+			m_sharegroup.SetActiveSafely(p3);
+			UpdateCharacterVideo(configDataCharacterInfo, p3);
 			m_heroWrap.SetActor(configDataCharacterInfo.ID, EFlatActorRootType.None);
 			m_heroWrap.SetColor(m_imgChrColor.color);
 		}
@@ -258,9 +258,9 @@ public sealed class SelectCardUIShowEffectCtrl : UIControllerBase, IPointerClick
 		}
 	}
 
-	private void UpdateCharacterVideo(ConfigDataCharacterInfo _1, bool _1)
+	private void UpdateCharacterVideo(ConfigDataCharacterInfo p1, bool p2)
 	{
-		ConfigDataCharacterShowInfo characterShowInfo = _1.GetCharacterShowInfo();
+		ConfigDataCharacterShowInfo characterShowInfo = p1.GetCharacterShowInfo();
 		if (characterShowInfo == null || characterShowInfo.VideoId == 0)
 		{
 			return;
@@ -272,8 +272,8 @@ public sealed class SelectCardUIShowEffectCtrl : UIControllerBase, IPointerClick
 			{
 				m_videoCtrl.OnSkip();
 			}
-			m_videoCtrl.StartPlayVideo(configDataCutInVideo, VideoPlayEnd, _1: false);
-			m_videoCtrl.CanSkip = !_1;
+			m_videoCtrl.StartPlayVideo(configDataCutInVideo, VideoPlayEnd, p3: false);
+			m_videoCtrl.CanSkip = !p2;
 			m_videoCtrl.AutoFitScreenRatio = true;
 			m_isNewURLVideoPlay = true;
 		}
@@ -319,20 +319,20 @@ public sealed class SelectCardUIShowEffectCtrl : UIControllerBase, IPointerClick
 		}
 	}
 
-	private void ShowNextRewardItem(int _1 = 0)
+	private void ShowNextRewardItem(int p1 = 0)
 	{
 		m_showNext = false;
-		BagItem bagItem = m_drawItems.get_Item(_1);
+		BagItem p2 = m_drawItems.get_Item(p1);
 		int count = m_drawItems.Count;
-		for (int i = 0; i <= _1 && i < count; i++)
+		for (int i = 0; i <= p1 && i < count; i++)
 		{
 			m_drawItems.RemoveAt(0);
 		}
 		m_heroWrap.SetColor(Color.black);
-		ShowRewardItem(bagItem);
+		ShowRewardItem(p2);
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if (!m_isNewURLVideoPlay && m_showNextTimer > 0.5f)
 		{

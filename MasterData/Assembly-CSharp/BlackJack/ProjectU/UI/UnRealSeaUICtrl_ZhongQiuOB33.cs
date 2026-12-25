@@ -86,26 +86,26 @@ public sealed class UnRealSeaUICtrl_ZhongQiuOB33 : UIControllerBase
 		base.Clear();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void SetBelongUITask(UnRealSeaUITask_ZhongQiuOB33 _1)
+	public void SetBelongUITask(UnRealSeaUITask_ZhongQiuOB33 p1)
 	{
-		m_belongTask = _1;
+		m_belongTask = p1;
 		if ((bool)m_currencyCtrl)
 		{
-			m_currencyCtrl.m_belongTask = _1;
+			m_currencyCtrl.m_belongTask = p1;
 		}
 	}
 
-	public void Show(int _1 = 0)
+	public void Show(int p1 = 0)
 	{
 		RefreshCurrencyGroup();
 		RefreshTimeGroup();
-		m_catalogUICtrl.Show(_1);
+		m_catalogUICtrl.Show(p1);
 		m_catalogUICtrl.PlayFadeInAnim();
 	}
 
@@ -134,8 +134,8 @@ public sealed class UnRealSeaUICtrl_ZhongQiuOB33 : UIControllerBase
 			}
 			else
 			{
-				int num = PlayerContext.GamePlayer._0024Qtd(sweepItem, ItemType.ItemType_Item);
-				m_txtSweepTickets.SetTextSafely(num);
+				int p = PlayerContext.GamePlayer._0024Sud(sweepItem, ItemType.ItemType_Item);
+				m_txtSweepTickets.SetTextSafely(p);
 			}
 		}
 		else
@@ -153,14 +153,14 @@ public sealed class UnRealSeaUICtrl_ZhongQiuOB33 : UIControllerBase
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(settingCfg.ActivityID);
 			if (activityInfo != null)
 			{
-				if (activityInfo._0024QIe().IsResident)
+				if (activityInfo._0024Fke().IsResident)
 				{
-					m_timeGroup.SetActiveSafely(_1: false);
+					m_timeGroup.SetActiveSafely(p2: false);
 				}
 				else
 				{
-					m_timeGroup.SetActiveSafely(_1: true);
-					text = GetFormatDateTime(activityInfo._0024RIe(), activityInfo._0024sIe());
+					m_timeGroup.SetActiveSafely(p2: true);
+					text = GetFormatDateTime(activityInfo._0024Gke(), activityInfo._0024hke());
 				}
 			}
 		}
@@ -168,13 +168,13 @@ public sealed class UnRealSeaUICtrl_ZhongQiuOB33 : UIControllerBase
 		m_txtActivityTime.gameObject.SetActiveSafely(!string.IsNullOrEmpty(text));
 	}
 
-	private string GetFormatDateTime(DateTime _1, DateTime _1)
+	private string GetFormatDateTime(DateTime p1, DateTime p2)
 	{
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-		return _1.ToString(text) + "-" + _1.ToString(text);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+		return p1.ToString(text) + "-" + p2.ToString(text);
 	}
 
-	private void OnSweepTicketClick(UIControllerBase _1)
+	private void OnSweepTicketClick(UIControllerBase p1)
 	{
 		if (m_belongTask.m_SettingCfg != null)
 		{
@@ -182,25 +182,25 @@ public sealed class UnRealSeaUICtrl_ZhongQiuOB33 : UIControllerBase
 		}
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[UnRealSeaUICtrl_ZhongQiuOB33] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[UnRealSeaUICtrl_ZhongQiuOB33] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[UnRealSeaUICtrl_ZhongQiuOB33] {_1}");
+			Debug.Log($"[UnRealSeaUICtrl_ZhongQiuOB33] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[UnRealSeaUICtrl_ZhongQiuOB33] {_1}");
+		Debug.LogWarning($"[UnRealSeaUICtrl_ZhongQiuOB33] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[UnRealSeaUICtrl_ZhongQiuOB33] {_1}");
+		Debug.LogError($"[UnRealSeaUICtrl_ZhongQiuOB33] {p1}");
 	}
 }

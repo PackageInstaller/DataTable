@@ -26,19 +26,19 @@ public class BattleTeamUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		Singleton<EventManager>.Instance._0024QNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnTeamFormationEnd);
-		Singleton<EventManager>.Instance._0024QNb<BattleTeamPlayer>(EventID.Formation_OnTeamCancelFormationConfirm, OnBattleTeamCancelFormationConfirm);
-		Singleton<EventManager>.Instance._0024rNb<ControllerId, bool>(EventID.Battle_OnBattleTeamControllerGiveUp, OnBattleTeamControllerGiveUp);
-		Singleton<EventManager>.Instance._0024rNb<ControllerId, bool>(EventID.Battle_OnBattleTeamControllerConnectStatusUpdate, OnBattleTeamControllerConnectStatusUpdate);
-		Singleton<EventManager>.Instance._0024rNb<ControllerId, bool>(EventID.Battle_OnTeamTrusteeshipStatusChange, OnAutoBattleUIStateChange);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.CombatFlow_OnActorActionEnd, EventOnActionEnd);
-		Singleton<EventManager>.Instance._0024qNb(EventID.SouShenBattlePlayerInfoChange, EventOnSouShenBattlePlayerInfoChange);
-		Singleton<EventManager>.Instance._0024qNb(EventID.BattleSceneActorDead, OnSceneActorDead);
-		Singleton<EventManager>.Instance._0024RNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, BattleTeamActiving);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.BattleActorSelect, BattleActorSelect);
-		Singleton<EventManager>.Instance._0024sNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
-		Singleton<EventManager>.Instance._0024rNb<ControllerId, EBattleEventID>(EventID.Formation_ReinforceActorChange, UpdateReinforceInfo);
-		Singleton<EventManager>.Instance._0024sNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, UpdateReinforceInfo);
+		Singleton<EventManager>.Instance._0024Wob<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnTeamFormationEnd);
+		Singleton<EventManager>.Instance._0024Wob<BattleTeamPlayer>(EventID.Formation_OnTeamCancelFormationConfirm, OnBattleTeamCancelFormationConfirm);
+		Singleton<EventManager>.Instance._0024xob<ControllerId, bool>(EventID.Battle_OnBattleTeamControllerGiveUp, OnBattleTeamControllerGiveUp);
+		Singleton<EventManager>.Instance._0024xob<ControllerId, bool>(EventID.Battle_OnBattleTeamControllerConnectStatusUpdate, OnBattleTeamControllerConnectStatusUpdate);
+		Singleton<EventManager>.Instance._0024xob<ControllerId, bool>(EventID.Battle_OnTeamTrusteeshipStatusChange, OnAutoBattleUIStateChange);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.CombatFlow_OnActorActionEnd, EventOnActionEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.SouShenBattlePlayerInfoChange, EventOnSouShenBattlePlayerInfoChange);
+		Singleton<EventManager>.Instance._0024wob(EventID.BattleSceneActorDead, OnSceneActorDead);
+		Singleton<EventManager>.Instance._0024Xob<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, BattleTeamActiving);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.BattleActorSelect, BattleActorSelect);
+		Singleton<EventManager>.Instance._0024yob<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
+		Singleton<EventManager>.Instance._0024xob<ControllerId, EBattleEventID>(EventID.Formation_ReinforceActorChange, UpdateReinforceInfo);
+		Singleton<EventManager>.Instance._0024yob<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, UpdateReinforceInfo);
 	}
 
 	public override void Clear()
@@ -50,42 +50,42 @@ public class BattleTeamUIController : UIControllerBase
 		}
 		if (m_playerControllers != null)
 		{
-			m_playerControllers.ForEach((BattlePlayerUIController battlePlayerUIController) =>
+			m_playerControllers.ForEach((BattlePlayerUIController p1) =>
 			{
-				battlePlayerUIController.Clear();
+				p1.Clear();
 			});
 			m_playerControllers.Clear();
 		}
-		Singleton<EventManager>.Instance._0024tNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnTeamFormationEnd);
-		Singleton<EventManager>.Instance._0024tNb<BattleTeamPlayer>(EventID.Formation_OnTeamCancelFormationConfirm, OnBattleTeamCancelFormationConfirm);
-		Singleton<EventManager>.Instance._0024TNb<ControllerId, bool>(EventID.Battle_OnBattleTeamControllerGiveUp, OnBattleTeamControllerGiveUp);
-		Singleton<EventManager>.Instance._0024TNb<ControllerId, bool>(EventID.Battle_OnBattleTeamControllerConnectStatusUpdate, OnBattleTeamControllerConnectStatusUpdate);
-		Singleton<EventManager>.Instance._0024TNb<ControllerId, bool>(EventID.Battle_OnTeamTrusteeshipStatusChange, OnAutoBattleUIStateChange);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.CombatFlow_OnActorActionEnd, EventOnActionEnd);
-		Singleton<EventManager>.Instance._0024SNb(EventID.SouShenBattlePlayerInfoChange, EventOnSouShenBattlePlayerInfoChange);
-		Singleton<EventManager>.Instance._0024SNb(EventID.BattleSceneActorDead, OnSceneActorDead);
-		Singleton<EventManager>.Instance._0024uNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, BattleTeamActiving);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.BattleActorSelect, BattleActorSelect);
-		Singleton<EventManager>.Instance._0024UNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
-		Singleton<EventManager>.Instance._0024TNb<ControllerId, EBattleEventID>(EventID.Formation_ReinforceActorChange, UpdateReinforceInfo);
-		Singleton<EventManager>.Instance._0024UNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, UpdateReinforceInfo);
+		Singleton<EventManager>.Instance._0024zob<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnTeamFormationEnd);
+		Singleton<EventManager>.Instance._0024zob<BattleTeamPlayer>(EventID.Formation_OnTeamCancelFormationConfirm, OnBattleTeamCancelFormationConfirm);
+		Singleton<EventManager>.Instance._0024Zob<ControllerId, bool>(EventID.Battle_OnBattleTeamControllerGiveUp, OnBattleTeamControllerGiveUp);
+		Singleton<EventManager>.Instance._0024Zob<ControllerId, bool>(EventID.Battle_OnBattleTeamControllerConnectStatusUpdate, OnBattleTeamControllerConnectStatusUpdate);
+		Singleton<EventManager>.Instance._0024Zob<ControllerId, bool>(EventID.Battle_OnTeamTrusteeshipStatusChange, OnAutoBattleUIStateChange);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.CombatFlow_OnActorActionEnd, EventOnActionEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.SouShenBattlePlayerInfoChange, EventOnSouShenBattlePlayerInfoChange);
+		Singleton<EventManager>.Instance._0024Yob(EventID.BattleSceneActorDead, OnSceneActorDead);
+		Singleton<EventManager>.Instance._0024aOb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, BattleTeamActiving);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.BattleActorSelect, BattleActorSelect);
+		Singleton<EventManager>.Instance._0024AOb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
+		Singleton<EventManager>.Instance._0024Zob<ControllerId, EBattleEventID>(EventID.Formation_ReinforceActorChange, UpdateReinforceInfo);
+		Singleton<EventManager>.Instance._0024AOb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, UpdateReinforceInfo);
 	}
 
 	public void UpdateTeamPlayers()
 	{
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		m_players.Clear();
-		foreach (ControllerId item in mainBattle._0024bXC(BattleStaticVar.hostTeamCamp))
+		foreach (ControllerId item in mainBattle._0024BYC(BattleStaticVar.hostTeamCamp))
 		{
-			FormationPlayerInfo value = mainBattle._0024UxC(item);
+			FormationPlayerInfo value = mainBattle._0024vyC(item);
 			m_players.set_Item(item, value);
 		}
 		if (!BattleStaticVar.isTeamUpMode)
 		{
-			BattleCamp battleCamp = ((BattleStaticVar.hostTeamCamp == BattleCamp.Attack) ? BattleCamp.Defend : BattleCamp.Attack);
-			foreach (ControllerId item2 in mainBattle._0024bXC(battleCamp))
+			BattleCamp p = ((BattleStaticVar.hostTeamCamp == BattleCamp.Attack) ? BattleCamp.Defend : BattleCamp.Attack);
+			foreach (ControllerId item2 in mainBattle._0024BYC(p))
 			{
-				FormationPlayerInfo value2 = mainBattle._0024UxC(item2);
+				FormationPlayerInfo value2 = mainBattle._0024vyC(item2);
 				m_players.set_Item(item2, value2);
 			}
 		}
@@ -111,35 +111,35 @@ public class BattleTeamUIController : UIControllerBase
 			{
 				battlePlayerUIController.SetPlayerActorOrder(player.Key);
 			}
-			battlePlayerUIController.OnInOutStateChange(BattleStaticVar.isInMainBattleState || mainBattle._0024gXC(player.Key), _1: true);
-			battlePlayerUIController.SetFormationReadyState(!BattleStaticVar.isInMainBattleState && mainBattle._0024gXC(player.Key));
-			battlePlayerUIController.OnAliveHeroStateChange(mainBattle._0024NUC(player.Key), mainBattle._0024uxC(player.Key));
-			battlePlayerUIController.OnOnlineStateChange(mainBattle._0024QDC(player.Key) && !mainBattle._0024mXA(player.Key));
-			battlePlayerUIController.OnTrusteeshipStateChange(mainBattle._0024MUC(player.Key)?._0024uub() ?? false);
+			battlePlayerUIController.OnInOutStateChange(BattleStaticVar.isInMainBattleState || mainBattle._0024GYC(player.Key), p2: true);
+			battlePlayerUIController.SetFormationReadyState(!BattleStaticVar.isInMainBattleState && mainBattle._0024GYC(player.Key));
+			battlePlayerUIController.OnAliveHeroStateChange(mainBattle._0024oVC(player.Key), mainBattle._0024UyC(player.Key));
+			battlePlayerUIController.OnOnlineStateChange(mainBattle._0024LEC(player.Key) && !mainBattle._0024gyA(player.Key));
+			battlePlayerUIController.OnTrusteeshipStateChange(mainBattle._0024nVC(player.Key)?._0024Bvb() ?? false);
 			num++;
 		}
 	}
 
-	private void BattleTeamActiving(BattleTeamBase _1, bool _1, Action _1)
+	private void BattleTeamActiving(BattleTeamBase p1, bool p2, Action p3)
 	{
-		if (_1 || m_playerControllers.Count == 0)
+		if (p2 || m_playerControllers.Count == 0)
 		{
 			return;
 		}
 		foreach (BattlePlayerUIController playerController in m_playerControllers)
 		{
-			playerController.OnInOutStateChange(playerController.CurrentControllerId != _1._0024oHA());
+			playerController.OnInOutStateChange(playerController.CurrentControllerId != p1._0024CiA());
 		}
 	}
 
-	private void BattleActorSelect(int _1)
+	private void BattleActorSelect(int p1)
 	{
 		if (m_playerControllers.Count == 0)
 		{
 			return;
 		}
-		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1);
-		if (actor == null || actor.ControllerId != BattleStaticVar.activeTeam._0024oHA())
+		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(p1);
+		if (actor == null || actor.ControllerId != BattleStaticVar.activeTeam._0024CiA())
 		{
 			return;
 		}
@@ -163,11 +163,11 @@ public class BattleTeamUIController : UIControllerBase
 		}
 		foreach (BattlePlayerUIController playerController in m_playerControllers)
 		{
-			playerController.OnAliveHeroStateChange(mainBattle._0024NUC(playerController.CurrentControllerId), mainBattle._0024uxC(playerController.CurrentControllerId));
+			playerController.OnAliveHeroStateChange(mainBattle._0024oVC(playerController.CurrentControllerId), mainBattle._0024UyC(playerController.CurrentControllerId));
 		}
 	}
 
-	public void OnTeamFormationEnd(BattleTeamPlayer _1)
+	public void OnTeamFormationEnd(BattleTeamPlayer p1)
 	{
 		if ((Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.isReportReplay) || m_playerControllers.Count == 0)
 		{
@@ -175,16 +175,16 @@ public class BattleTeamUIController : UIControllerBase
 		}
 		foreach (BattlePlayerUIController playerController in m_playerControllers)
 		{
-			if (_1._0024oHA() == playerController.CurrentControllerId)
+			if (p1._0024CiA() == playerController.CurrentControllerId)
 			{
-				playerController.OnInOutStateChange(true, false);
-				playerController.SetFormationReadyState(_1: true);
+				playerController.OnInOutStateChange(p1: true);
+				playerController.SetFormationReadyState(p1: true);
 				break;
 			}
 		}
 	}
 
-	public void OnBattleTeamCancelFormationConfirm(BattleTeamPlayer _1)
+	public void OnBattleTeamCancelFormationConfirm(BattleTeamPlayer p1)
 	{
 		if ((Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.isReportReplay) || m_playerControllers.Count == 0)
 		{
@@ -192,23 +192,23 @@ public class BattleTeamUIController : UIControllerBase
 		}
 		foreach (BattlePlayerUIController playerController in m_playerControllers)
 		{
-			if (_1._0024oHA() == playerController.CurrentControllerId)
+			if (p1._0024CiA() == playerController.CurrentControllerId)
 			{
-				playerController.OnInOutStateChange(false, false);
-				playerController.SetFormationReadyState(_1: false);
+				playerController.OnInOutStateChange(p1: false);
+				playerController.SetFormationReadyState(p1: false);
 				break;
 			}
 		}
 	}
 
-	private void EventOnActionEnd(int _1)
+	private void EventOnActionEnd(int p1)
 	{
 		UpdatePlayerTotalDamage();
 		UpdateCardBattleInfo();
 		UpdateReinforceInfo(ControllerId.ControllerId_None, EBattleEventID.None);
 	}
 
-	private void EventOnCampActionStarting(BattleCamp _1, bool _1, bool _1, Action _1)
+	private void EventOnCampActionStarting(BattleCamp p1, bool p2, bool p3, Action p4)
 	{
 		UpdatePlayerTotalDamage();
 		UpdateCardBattleInfo();
@@ -216,7 +216,7 @@ public class BattleTeamUIController : UIControllerBase
 
 	private void UpdatePlayerTotalDamage()
 	{
-		if (!BattleHelper._0024NUb())
+		if (!BattleHelper._0024vvb())
 		{
 			return;
 		}
@@ -233,7 +233,7 @@ public class BattleTeamUIController : UIControllerBase
 
 	private void UpdateCardBattleInfo()
 	{
-		if (!BattleHelper._0024nUb())
+		if (!BattleHelper._0024Uvb())
 		{
 			return;
 		}
@@ -243,9 +243,9 @@ public class BattleTeamUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateReinforceInfo(ControllerId _1, EBattleEventID _1)
+	private void UpdateReinforceInfo(ControllerId p1, EBattleEventID p2)
 	{
-		if (!ReinforceHelper._0024kvb())
+		if (!ReinforceHelper._0024RVb())
 		{
 			return;
 		}
@@ -255,12 +255,12 @@ public class BattleTeamUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateReinforceInfo(BattleCamp _1, bool _1, bool _1, Action _1)
+	private void UpdateReinforceInfo(BattleCamp p1, bool p2, bool p3, Action p4)
 	{
 		UpdateReinforceInfo(ControllerId.ControllerId_None, EBattleEventID.None);
 	}
 
-	private void OnBattleTeamControllerGiveUp(ControllerId _1, bool _1)
+	private void OnBattleTeamControllerGiveUp(ControllerId p1, bool p2)
 	{
 		if (m_playerControllers.Count == 0)
 		{
@@ -268,15 +268,15 @@ public class BattleTeamUIController : UIControllerBase
 		}
 		foreach (BattlePlayerUIController playerController in m_playerControllers)
 		{
-			if (_1 == playerController.CurrentControllerId)
+			if (p1 == playerController.CurrentControllerId)
 			{
-				playerController.OnOnlineStateChange(_1: false);
+				playerController.OnOnlineStateChange(p1: false);
 				break;
 			}
 		}
 	}
 
-	private void OnBattleTeamControllerConnectStatusUpdate(ControllerId _1, bool _1)
+	private void OnBattleTeamControllerConnectStatusUpdate(ControllerId p1, bool p2)
 	{
 		if (m_playerControllers.Count == 0)
 		{
@@ -284,15 +284,15 @@ public class BattleTeamUIController : UIControllerBase
 		}
 		foreach (BattlePlayerUIController playerController in m_playerControllers)
 		{
-			if (_1 == playerController.CurrentControllerId)
+			if (p1 == playerController.CurrentControllerId)
 			{
-				playerController.OnOnlineStateChange(_1);
+				playerController.OnOnlineStateChange(p2);
 				break;
 			}
 		}
 	}
 
-	private void OnAutoBattleUIStateChange(ControllerId _1, bool _1)
+	private void OnAutoBattleUIStateChange(ControllerId p1, bool p2)
 	{
 		if (m_playerControllers.Count == 0)
 		{
@@ -300,9 +300,9 @@ public class BattleTeamUIController : UIControllerBase
 		}
 		foreach (BattlePlayerUIController playerController in m_playerControllers)
 		{
-			if (_1 == playerController.CurrentControllerId)
+			if (p1 == playerController.CurrentControllerId)
 			{
-				playerController.OnTrusteeshipStateChange(_1);
+				playerController.OnTrusteeshipStateChange(p2);
 			}
 		}
 	}

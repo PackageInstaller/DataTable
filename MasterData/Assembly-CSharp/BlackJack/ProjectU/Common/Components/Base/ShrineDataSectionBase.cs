@@ -29,7 +29,7 @@ public abstract class ShrineDataSectionBase : DataSection
 
 	public int m_shrineShowId;
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Shrine;
 	}

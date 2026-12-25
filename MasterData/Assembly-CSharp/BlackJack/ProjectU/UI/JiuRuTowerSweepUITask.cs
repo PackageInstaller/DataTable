@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JiuRuTowerSweepUITask(string _1) : UITask(_1)
+public class JiuRuTowerSweepUITask(string p1) : UITask(p1)
 {
 	private int m_curLevelId;
 
@@ -50,24 +50,24 @@ public class JiuRuTowerSweepUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, int _1, JiuruTowerType _1)
+	public static void StartUITask(UIIntent p1, int p2, JiuruTowerType p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		uIIntentReturnable.SetParam("LevelId", _1);
-		uIIntentReturnable.SetParam("TowerType", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
+		uIIntentReturnable.SetParam("LevelId", p2);
+		uIIntentReturnable.SetParam("TowerType", p3);
 		UIManager.Instance.StartUITask(uIIntentReturnable);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -142,14 +142,14 @@ public class JiuRuTowerSweepUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdatePanel(configDataJiuruTowerLevelInfo?.Level ?? 0, m_itemInfoDic, m_ItemUnlockDir, m_curTowerType);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnItemSweepButtonClick(UIControllerBase _1)
+	private void OnItemSweepButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuTowerSweepUITask.OnItemSweepButtonClick");
-		JiuRuTowerSweepItemUIController jiuRuTowerSweepItemUIController = _1 as JiuRuTowerSweepItemUIController;
+		JiuRuTowerSweepItemUIController jiuRuTowerSweepItemUIController = p1 as JiuRuTowerSweepItemUIController;
 		if (jiuRuTowerSweepItemUIController == null)
 		{
 			return;
@@ -168,49 +168,49 @@ public class JiuRuTowerSweepUITask(string _1) : UITask(_1)
 				list.Add(itemInfoByGroupId.ItemId);
 			}
 		}
-		int num = list.IndexOf(jiuRuTowerSweepItemUIController.ItemId);
+		int p2 = list.IndexOf(jiuRuTowerSweepItemUIController.ItemId);
 		if (!list.Contains(jiuRuTowerSweepItemUIController.ItemId))
 		{
 			return;
 		}
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024fAe(m_curTowerType, num, out _2))
+		int p3 = 0;
+		if (!m_playerContext.GamePlayer._0024hBe(m_curTowerType, p2, out p3))
 		{
-			TryAddChallengeTimeOrShowErrorTip(_2);
+			TryAddChallengeTimeOrShowErrorTip(p3);
 			return;
 		}
-		JiuRuTowerUtil.SweepJiuRuTower(m_curTowerType, num, null, (int num2) =>
+		JiuRuTowerUtil.SweepJiuRuTower(m_curTowerType, p2, null, (int p4) =>
 		{
-			TryAddChallengeTimeOrShowErrorTip(num2, _1: false);
+			TryAddChallengeTimeOrShowErrorTip(p4, p2: false);
 		}, () =>
 		{
 			StartUpdatePipeLine();
 		});
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void TryAddChallengeTimeOrShowErrorTip(int _1, bool _1 = true)
+	private void TryAddChallengeTimeOrShowErrorTip(int p1, bool p2 = true)
 	{
-		if (_1 == 10042 && JiuRuTowerUtil.CanAddTime(m_curTowerType))
+		if (p1 == 10042 && JiuRuTowerUtil.CanAddTime(m_curTowerType))
 		{
 			JiuRuTowerAddChallengeTimeUITask.StartUITask(m_curTowerType == JiuruTowerType.JiuruTowerType_Main, JiuRuTowerUITask.UpdatePipeline);
 		}
-		else if (_1)
+		else if (p2)
 		{
-			CommonUtility.ShowErroCodesStringInfoAndSpecial(_1);
+			CommonUtility.ShowErroCodesStringInfoAndSpecial(p1);
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_curTowerType = uIIntentCustom.GetStructParam<JiuruTowerType>("TowerType");
 			m_curLevelId = uIIntentCustom.GetStructParam<int>("LevelId");

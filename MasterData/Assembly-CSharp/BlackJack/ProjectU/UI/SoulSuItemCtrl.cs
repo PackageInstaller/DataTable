@@ -28,18 +28,18 @@ public class SoulSuItemCtrl : UIControllerBase
 
 	public SoulItemInfo Info { get; private set; }
 
-	public void ShowView(SoulItemInfo _1, List<int> _1, List<int> _1)
+	public void ShowView(SoulItemInfo p1, List<int> p2, List<int> p3)
 	{
-		Info = _1;
+		Info = p1;
 		m_stateCtrl.SetToUIStateExtra((Info == null) ? "Empty" : "Normal");
 		if (Info != null)
 		{
 			if (null == m_itemCtrl)
 			{
-				m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemDummy, _1: true, _1: false, OnItemClick);
+				m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemDummy, p2: true, p3: false, OnItemClick);
 			}
-			m_itemCtrl.SetItemInfo(Info, false);
-			PropertySuHunCtrl.SuHunItemFillPropGroup(m_itemCtrl, _1, _1);
+			m_itemCtrl.SetItemInfo(Info, p2: false);
+			PropertySuHunCtrl.SuHunItemFillPropGroup(m_itemCtrl, p2, p3);
 		}
 	}
 
@@ -49,7 +49,7 @@ public class SoulSuItemCtrl : UIControllerBase
 		m_deteleButton.onClick.AddListener(OnDeleteBtnClick);
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
 		if (EventOnItemTipClick != null)
 		{

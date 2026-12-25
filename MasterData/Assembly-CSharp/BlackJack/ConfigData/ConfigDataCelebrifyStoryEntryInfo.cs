@@ -173,19 +173,19 @@ public sealed class ConfigDataCelebrifyStoryEntryInfo : IMessage<ConfigDataCeleb
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCelebrifyStoryEntryInfo(ConfigDataCelebrifyStoryEntryInfo _1)
+	public ConfigDataCelebrifyStoryEntryInfo(ConfigDataCelebrifyStoryEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		OriginGroupId_ = _1.OriginGroupId_;
-		OriginNumMax_ = _1.OriginNumMax_;
-		InitOrginPoints_ = _1.InitOrginPoints_;
-		InitOriginPropMax_ = _1.InitOriginPropMax_.Clone();
-		DefaultSouMin_ = _1.DefaultSouMin_;
-		BackGroupPicId_ = _1.BackGroupPicId_;
-		EventGroupId_ = _1.EventGroupId_;
-		SpineGroupId_ = _1.SpineGroupId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		OriginGroupId_ = p1.OriginGroupId_;
+		OriginNumMax_ = p1.OriginNumMax_;
+		InitOrginPoints_ = p1.InitOrginPoints_;
+		InitOriginPropMax_ = p1.InitOriginPropMax_.Clone();
+		DefaultSouMin_ = p1.DefaultSouMin_;
+		BackGroupPicId_ = p1.BackGroupPicId_;
+		EventGroupId_ = p1.EventGroupId_;
+		SpineGroupId_ = p1.SpineGroupId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -195,59 +195,59 @@ public sealed class ConfigDataCelebrifyStoryEntryInfo : IMessage<ConfigDataCeleb
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCelebrifyStoryEntryInfo);
+		return Equals(p1 as ConfigDataCelebrifyStoryEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCelebrifyStoryEntryInfo _1)
+	public bool Equals(ConfigDataCelebrifyStoryEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (OriginGroupId != _1.OriginGroupId)
+		if (OriginGroupId != p1.OriginGroupId)
 		{
 			return false;
 		}
-		if (OriginNumMax != _1.OriginNumMax)
+		if (OriginNumMax != p1.OriginNumMax)
 		{
 			return false;
 		}
-		if (InitOrginPoints != _1.InitOrginPoints)
+		if (InitOrginPoints != p1.InitOrginPoints)
 		{
 			return false;
 		}
-		if (!InitOriginPropMax_.Equals(_1.InitOriginPropMax_))
+		if (!InitOriginPropMax_.Equals(p1.InitOriginPropMax_))
 		{
 			return false;
 		}
-		if (DefaultSouMin != _1.DefaultSouMin)
+		if (DefaultSouMin != p1.DefaultSouMin)
 		{
 			return false;
 		}
-		if (BackGroupPicId != _1.BackGroupPicId)
+		if (BackGroupPicId != p1.BackGroupPicId)
 		{
 			return false;
 		}
-		if (EventGroupId != _1.EventGroupId)
+		if (EventGroupId != p1.EventGroupId)
 		{
 			return false;
 		}
-		if (SpineGroupId != _1.SpineGroupId)
+		if (SpineGroupId != p1.SpineGroupId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -301,52 +301,52 @@ public sealed class ConfigDataCelebrifyStoryEntryInfo : IMessage<ConfigDataCeleb
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (OriginGroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(OriginGroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(OriginGroupId);
 		}
 		if (OriginNumMax != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(OriginNumMax);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(OriginNumMax);
 		}
 		if (InitOrginPoints != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(InitOrginPoints);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(InitOrginPoints);
 		}
-		InitOriginPropMax_.WriteTo(_1, _repeated_InitOriginPropMax_codec);
+		InitOriginPropMax_.WriteTo(p1, _repeated_InitOriginPropMax_codec);
 		if (DefaultSouMin != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(DefaultSouMin);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(DefaultSouMin);
 		}
 		if (BackGroupPicId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BackGroupPicId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BackGroupPicId);
 		}
 		if (EventGroupId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(EventGroupId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(EventGroupId);
 		}
 		if (SpineGroupId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(SpineGroupId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(SpineGroupId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -395,32 +395,32 @@ public sealed class ConfigDataCelebrifyStoryEntryInfo : IMessage<ConfigDataCeleb
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCelebrifyStoryEntryInfo _1)
+	public void MergeFrom(ConfigDataCelebrifyStoryEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.OriginGroupId != 0)
+		if (p1.OriginGroupId != 0)
 		{
-			OriginGroupId = _1.OriginGroupId;
+			OriginGroupId = p1.OriginGroupId;
 		}
-		if (_1.OriginNumMax != 0)
+		if (p1.OriginNumMax != 0)
 		{
-			OriginNumMax = _1.OriginNumMax;
+			OriginNumMax = p1.OriginNumMax;
 		}
-		if (_1.InitOrginPoints != 0)
+		if (p1.InitOrginPoints != 0)
 		{
-			InitOrginPoints = _1.InitOrginPoints;
+			InitOrginPoints = p1.InitOrginPoints;
 		}
 		if (InitOriginPropMax_ == CommonFields.DefaultOriginPropMaxInfos)
 		{
 			InitOriginPropMax_ = CommonFields.TempOriginPropMaxInfos;
-			InitOriginPropMax_.Add(_1.InitOriginPropMax_);
+			InitOriginPropMax_.Add(p1.InitOriginPropMax_);
 			if (InitOriginPropMax_.Count != 0)
 			{
 				CommonFields.TempOriginPropMaxInfos = new RepeatedField<OriginPropMaxInfo>();
@@ -432,55 +432,55 @@ public sealed class ConfigDataCelebrifyStoryEntryInfo : IMessage<ConfigDataCeleb
 		}
 		else
 		{
-			InitOriginPropMax_.Add(_1.InitOriginPropMax_);
+			InitOriginPropMax_.Add(p1.InitOriginPropMax_);
 		}
-		if (_1.DefaultSouMin != 0)
+		if (p1.DefaultSouMin != 0)
 		{
-			DefaultSouMin = _1.DefaultSouMin;
+			DefaultSouMin = p1.DefaultSouMin;
 		}
-		if (_1.BackGroupPicId != 0)
+		if (p1.BackGroupPicId != 0)
 		{
-			BackGroupPicId = _1.BackGroupPicId;
+			BackGroupPicId = p1.BackGroupPicId;
 		}
-		if (_1.EventGroupId != 0)
+		if (p1.EventGroupId != 0)
 		{
-			EventGroupId = _1.EventGroupId;
+			EventGroupId = p1.EventGroupId;
 		}
-		if (_1.SpineGroupId != 0)
+		if (p1.SpineGroupId != 0)
 		{
-			SpineGroupId = _1.SpineGroupId;
+			SpineGroupId = p1.SpineGroupId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				OriginGroupId = _1.ReadInt32();
+				OriginGroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				OriginNumMax = _1.ReadInt32();
+				OriginNumMax = p1.ReadInt32();
 				break;
 			case 40u:
-				InitOrginPoints = _1.ReadInt32();
+				InitOrginPoints = p1.ReadInt32();
 				break;
 			case 50u:
 				if (InitOriginPropMax_ == CommonFields.DefaultOriginPropMaxInfos)
 				{
 					InitOriginPropMax_ = CommonFields.TempOriginPropMaxInfos;
-					InitOriginPropMax_.AddEntriesFrom(_1, _repeated_InitOriginPropMax_codec);
+					InitOriginPropMax_.AddEntriesFrom(p1, _repeated_InitOriginPropMax_codec);
 					if (InitOriginPropMax_.Count != 0)
 					{
 						CommonFields.TempOriginPropMaxInfos = new RepeatedField<OriginPropMaxInfo>();
@@ -492,20 +492,20 @@ public sealed class ConfigDataCelebrifyStoryEntryInfo : IMessage<ConfigDataCeleb
 				}
 				else
 				{
-					InitOriginPropMax_.AddEntriesFrom(_1, _repeated_InitOriginPropMax_codec);
+					InitOriginPropMax_.AddEntriesFrom(p1, _repeated_InitOriginPropMax_codec);
 				}
 				break;
 			case 56u:
-				DefaultSouMin = _1.ReadInt32();
+				DefaultSouMin = p1.ReadInt32();
 				break;
 			case 64u:
-				BackGroupPicId = _1.ReadInt32();
+				BackGroupPicId = p1.ReadInt32();
 				break;
 			case 72u:
-				EventGroupId = _1.ReadInt32();
+				EventGroupId = p1.ReadInt32();
 				break;
 			case 80u:
-				SpineGroupId = _1.ReadInt32();
+				SpineGroupId = p1.ReadInt32();
 				break;
 			}
 		}

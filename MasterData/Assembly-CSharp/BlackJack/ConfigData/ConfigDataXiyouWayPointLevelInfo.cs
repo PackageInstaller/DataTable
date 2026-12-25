@@ -180,7 +180,7 @@ public sealed class ConfigDataXiyouWayPointLevelInfo : IMessage<ConfigDataXiyouW
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouWayPointLevelInfo()
@@ -188,20 +188,20 @@ public sealed class ConfigDataXiyouWayPointLevelInfo : IMessage<ConfigDataXiyouW
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXiyouWayPointLevelInfo(ConfigDataXiyouWayPointLevelInfo _1)
+	public ConfigDataXiyouWayPointLevelInfo(ConfigDataXiyouWayPointLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Level_ = _1.Level_;
-		LevelWeight_ = _1.LevelWeight_;
-		GameId_ = _1.GameId_;
-		MinPointCount_ = _1.MinPointCount_;
-		MaxPointCount_ = _1.MaxPointCount_;
-		GroupWeightItemList_ = _1.GroupWeightItemList_.Clone();
-		FixedGroupIdList_ = _1.FixedGroupIdList_.Clone();
-		EventAfterComplete_ = _1.EventAfterComplete_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Level_ = p1.Level_;
+		LevelWeight_ = p1.LevelWeight_;
+		GameId_ = p1.GameId_;
+		MinPointCount_ = p1.MinPointCount_;
+		MaxPointCount_ = p1.MaxPointCount_;
+		GroupWeightItemList_ = p1.GroupWeightItemList_.Clone();
+		FixedGroupIdList_ = p1.FixedGroupIdList_.Clone();
+		EventAfterComplete_ = p1.EventAfterComplete_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -211,63 +211,63 @@ public sealed class ConfigDataXiyouWayPointLevelInfo : IMessage<ConfigDataXiyouW
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXiyouWayPointLevelInfo);
+		return Equals(p1 as ConfigDataXiyouWayPointLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXiyouWayPointLevelInfo _1)
+	public bool Equals(ConfigDataXiyouWayPointLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (LevelWeight != _1.LevelWeight)
+		if (LevelWeight != p1.LevelWeight)
 		{
 			return false;
 		}
-		if (GameId != _1.GameId)
+		if (GameId != p1.GameId)
 		{
 			return false;
 		}
-		if (MinPointCount != _1.MinPointCount)
+		if (MinPointCount != p1.MinPointCount)
 		{
 			return false;
 		}
-		if (MaxPointCount != _1.MaxPointCount)
+		if (MaxPointCount != p1.MaxPointCount)
 		{
 			return false;
 		}
-		if (!GroupWeightItemList_.Equals(_1.GroupWeightItemList_))
+		if (!GroupWeightItemList_.Equals(p1.GroupWeightItemList_))
 		{
 			return false;
 		}
-		if (!FixedGroupIdList_.Equals(_1.FixedGroupIdList_))
+		if (!FixedGroupIdList_.Equals(p1.FixedGroupIdList_))
 		{
 			return false;
 		}
-		if (EventAfterComplete != _1.EventAfterComplete)
+		if (EventAfterComplete != p1.EventAfterComplete)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -322,53 +322,53 @@ public sealed class ConfigDataXiyouWayPointLevelInfo : IMessage<ConfigDataXiyouW
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Level);
 		}
 		if (LevelWeight != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(LevelWeight);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(LevelWeight);
 		}
 		if (GameId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GameId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GameId);
 		}
 		if (MinPointCount != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MinPointCount);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MinPointCount);
 		}
 		if (MaxPointCount != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(MaxPointCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MaxPointCount);
 		}
-		GroupWeightItemList_.WriteTo(_1, _repeated_GroupWeightItemList_codec);
-		FixedGroupIdList_.WriteTo(_1, _repeated_FixedGroupIdList_codec);
+		GroupWeightItemList_.WriteTo(p1, _repeated_GroupWeightItemList_codec);
+		FixedGroupIdList_.WriteTo(p1, _repeated_FixedGroupIdList_codec);
 		if (EventAfterComplete != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(EventAfterComplete);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(EventAfterComplete);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -418,40 +418,40 @@ public sealed class ConfigDataXiyouWayPointLevelInfo : IMessage<ConfigDataXiyouW
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXiyouWayPointLevelInfo _1)
+	public void MergeFrom(ConfigDataXiyouWayPointLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.LevelWeight != 0)
+		if (p1.LevelWeight != 0)
 		{
-			LevelWeight = _1.LevelWeight;
+			LevelWeight = p1.LevelWeight;
 		}
-		if (_1.GameId != 0)
+		if (p1.GameId != 0)
 		{
-			GameId = _1.GameId;
+			GameId = p1.GameId;
 		}
-		if (_1.MinPointCount != 0)
+		if (p1.MinPointCount != 0)
 		{
-			MinPointCount = _1.MinPointCount;
+			MinPointCount = p1.MinPointCount;
 		}
-		if (_1.MaxPointCount != 0)
+		if (p1.MaxPointCount != 0)
 		{
-			MaxPointCount = _1.MaxPointCount;
+			MaxPointCount = p1.MaxPointCount;
 		}
 		if (GroupWeightItemList_ == CommonFields.DefaultXiyouWeightItems)
 		{
 			GroupWeightItemList_ = CommonFields.TempXiyouWeightItems;
-			GroupWeightItemList_.Add(_1.GroupWeightItemList_);
+			GroupWeightItemList_.Add(p1.GroupWeightItemList_);
 			if (GroupWeightItemList_.Count != 0)
 			{
 				CommonFields.TempXiyouWeightItems = new RepeatedField<XiyouWeightItem>();
@@ -463,12 +463,12 @@ public sealed class ConfigDataXiyouWayPointLevelInfo : IMessage<ConfigDataXiyouW
 		}
 		else
 		{
-			GroupWeightItemList_.Add(_1.GroupWeightItemList_);
+			GroupWeightItemList_.Add(p1.GroupWeightItemList_);
 		}
 		if (FixedGroupIdList_ == CommonFields.DefaultInts)
 		{
 			FixedGroupIdList_ = CommonFields.TempInts;
-			FixedGroupIdList_.Add(_1.FixedGroupIdList_);
+			FixedGroupIdList_.Add(p1.FixedGroupIdList_);
 			if (FixedGroupIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -480,53 +480,53 @@ public sealed class ConfigDataXiyouWayPointLevelInfo : IMessage<ConfigDataXiyouW
 		}
 		else
 		{
-			FixedGroupIdList_.Add(_1.FixedGroupIdList_);
+			FixedGroupIdList_.Add(p1.FixedGroupIdList_);
 		}
-		if (_1.EventAfterComplete != 0)
+		if (p1.EventAfterComplete != 0)
 		{
-			EventAfterComplete = _1.EventAfterComplete;
+			EventAfterComplete = p1.EventAfterComplete;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 32u:
-				LevelWeight = _1.ReadInt32();
+				LevelWeight = p1.ReadInt32();
 				break;
 			case 40u:
-				GameId = _1.ReadInt32();
+				GameId = p1.ReadInt32();
 				break;
 			case 48u:
-				MinPointCount = _1.ReadInt32();
+				MinPointCount = p1.ReadInt32();
 				break;
 			case 56u:
-				MaxPointCount = _1.ReadInt32();
+				MaxPointCount = p1.ReadInt32();
 				break;
 			case 66u:
 				if (GroupWeightItemList_ == CommonFields.DefaultXiyouWeightItems)
 				{
 					GroupWeightItemList_ = CommonFields.TempXiyouWeightItems;
-					GroupWeightItemList_.AddEntriesFrom(_1, _repeated_GroupWeightItemList_codec);
+					GroupWeightItemList_.AddEntriesFrom(p1, _repeated_GroupWeightItemList_codec);
 					if (GroupWeightItemList_.Count != 0)
 					{
 						CommonFields.TempXiyouWeightItems = new RepeatedField<XiyouWeightItem>();
@@ -538,7 +538,7 @@ public sealed class ConfigDataXiyouWayPointLevelInfo : IMessage<ConfigDataXiyouW
 				}
 				else
 				{
-					GroupWeightItemList_.AddEntriesFrom(_1, _repeated_GroupWeightItemList_codec);
+					GroupWeightItemList_.AddEntriesFrom(p1, _repeated_GroupWeightItemList_codec);
 				}
 				break;
 			case 72u:
@@ -546,7 +546,7 @@ public sealed class ConfigDataXiyouWayPointLevelInfo : IMessage<ConfigDataXiyouW
 				if (FixedGroupIdList_ == CommonFields.DefaultInts)
 				{
 					FixedGroupIdList_ = CommonFields.TempInts;
-					FixedGroupIdList_.AddEntriesFrom(_1, _repeated_FixedGroupIdList_codec);
+					FixedGroupIdList_.AddEntriesFrom(p1, _repeated_FixedGroupIdList_codec);
 					if (FixedGroupIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -558,14 +558,14 @@ public sealed class ConfigDataXiyouWayPointLevelInfo : IMessage<ConfigDataXiyouW
 				}
 				else
 				{
-					FixedGroupIdList_.AddEntriesFrom(_1, _repeated_FixedGroupIdList_codec);
+					FixedGroupIdList_.AddEntriesFrom(p1, _repeated_FixedGroupIdList_codec);
 				}
 				break;
 			case 80u:
-				EventAfterComplete = _1.ReadInt32();
+				EventAfterComplete = p1.ReadInt32();
 				break;
 			case 90u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

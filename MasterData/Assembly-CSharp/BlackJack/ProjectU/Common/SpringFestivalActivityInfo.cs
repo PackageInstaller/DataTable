@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public sealed class SpringFestivalActivityInfo : OperationalActivityInfoBase
 {
 	[CompilerGenerated]
-	private DecorateHouseInfo _0024mlA;
+	private DecorateHouseInfo _0024fLA;
 
 	[CompilerGenerated]
-	private PrayerInfo _0024MlA;
+	private PrayerInfo _0024FLA;
 
 	public DecorateHouseInfo DecorateHouseInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024mlA;
+			return _0024fLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mlA = value;
+			_0024fLA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public sealed class SpringFestivalActivityInfo : OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024MlA;
+			return _0024FLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MlA = value;
+			_0024FLA = value;
 		}
 	}
 

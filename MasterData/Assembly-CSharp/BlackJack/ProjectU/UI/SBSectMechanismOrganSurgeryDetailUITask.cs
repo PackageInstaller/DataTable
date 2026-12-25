@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SBSectMechanismOrganSurgeryDetailUITask(string _1) : UITask(typeof(SBSectMechanismOrganSurgeryDetailUITask).Name)
+public class SBSectMechanismOrganSurgeryDetailUITask(string p1) : UITask(typeof(SBSectMechanismOrganSurgeryDetailUITask).Name)
 {
 	private static string ParamKey_OrganSurgeryId = "OrganSurgeryId";
 
@@ -40,11 +40,11 @@ public class SBSectMechanismOrganSurgeryDetailUITask(string _1) : UITask(typeof(
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SBSectMechanismOrganSurgeryDetailUITask StartUITask(UIIntent _1, int _1)
+	public static SBSectMechanismOrganSurgeryDetailUITask StartUITask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectMechanismOrganSurgeryDetailUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_OrganSurgeryId, _1);
-		SBSectMechanismOrganSurgeryDetailUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as SBSectMechanismOrganSurgeryDetailUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SBSectMechanismOrganSurgeryDetailUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_OrganSurgeryId, p2);
+		SBSectMechanismOrganSurgeryDetailUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as SBSectMechanismOrganSurgeryDetailUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start SBSectMechanismOrganSurgeryDetailUITask failed.");
@@ -52,22 +52,22 @@ public class SBSectMechanismOrganSurgeryDetailUITask(string _1) : UITask(typeof(
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -117,14 +117,14 @@ public class SBSectMechanismOrganSurgeryDetailUITask(string _1) : UITask(typeof(
 		m_mainCtrl.UpdatePanel(m_organSurgeryId);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectMechanismOrganSurgeryDetailUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -133,7 +133,7 @@ public class SBSectMechanismOrganSurgeryDetailUITask(string _1) : UITask(typeof(
 		});
 	}
 
-	private void OnLearnButtonClick(UIControllerBase _1)
+	private void OnLearnButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectMechanismOrganSurgeryDetailUITask.OnLearnButtonClick");
 		SBSectMechanismOrganSurgeryLearnNetTask sBSectMechanismOrganSurgeryLearnNetTask = new SBSectMechanismOrganSurgeryLearnNetTask(m_organSurgeryId);
@@ -142,11 +142,11 @@ public class SBSectMechanismOrganSurgeryDetailUITask(string _1) : UITask(typeof(
 			if (task is SBSectMechanismOrganSurgeryLearnNetTask { Result: 0 })
 			{
 				ConfigDataSelfBuildSectOrganSurgeryInfo organSurgeryConfig = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganSurgeryInfo(m_organSurgeryId);
-				StartUpdatePipeLine(null, _1: false, _1: false, _1: true, delegate
+				StartUpdatePipeLine(null, p2: false, p3: false, p4: true, (bool flag) =>
 				{
-					PlayUIProcess(m_mainCtrl.GetStudyUIProcess(), _1: true, delegate
+					PlayUIProcess(m_mainCtrl.GetStudyUIProcess(), p2: true, (UIProcess uIProcess, bool flag2) =>
 					{
-						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectOrganUpgradeConditionTip), ConfigDataUtils._0024MGb(organSurgeryConfig.NameStrKey)));
+						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectOrganUpgradeConditionTip), ConfigDataUtils._0024Shb(organSurgeryConfig.NameStrKey)));
 					});
 				});
 			}
@@ -154,7 +154,7 @@ public class SBSectMechanismOrganSurgeryDetailUITask(string _1) : UITask(typeof(
 		sBSectMechanismOrganSurgeryLearnNetTask.Start();
 	}
 
-	private void OnCostItemClick(UIControllerBase _1)
+	private void OnCostItemClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectMechanismOrganSurgeryDetailUITask.OnCostItemClick");
 		ConfigDataSelfBuildSectOrganSurgeryInfo configDataSelfBuildSectOrganSurgeryInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganSurgeryInfo(m_organSurgeryId);
@@ -166,9 +166,9 @@ public class SBSectMechanismOrganSurgeryDetailUITask(string _1) : UITask(typeof(
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_organSurgeryId = uIIntentCustom.GetStructParam<int>(ParamKey_OrganSurgeryId);
 		}

@@ -96,14 +96,14 @@ public sealed class ConfigDataCameraShakeLevelConfig : IMessage<ConfigDataCamera
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCameraShakeLevelConfig(ConfigDataCameraShakeLevelConfig _1)
+	public ConfigDataCameraShakeLevelConfig(ConfigDataCameraShakeLevelConfig p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Disturb_ = _1.Disturb_;
-		LifeTime_ = _1.LifeTime_;
-		IncludeZ_ = _1.IncludeZ_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Disturb_ = p1.Disturb_;
+		LifeTime_ = p1.LifeTime_;
+		IncludeZ_ = p1.IncludeZ_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -113,39 +113,39 @@ public sealed class ConfigDataCameraShakeLevelConfig : IMessage<ConfigDataCamera
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCameraShakeLevelConfig);
+		return Equals(p1 as ConfigDataCameraShakeLevelConfig);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCameraShakeLevelConfig _1)
+	public bool Equals(ConfigDataCameraShakeLevelConfig p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Disturb, _1.Disturb))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Disturb, p1.Disturb))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(LifeTime, _1.LifeTime))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(LifeTime, p1.LifeTime))
 		{
 			return false;
 		}
-		if (IncludeZ != _1.IncludeZ)
+		if (IncludeZ != p1.IncludeZ)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -182,31 +182,31 @@ public sealed class ConfigDataCameraShakeLevelConfig : IMessage<ConfigDataCamera
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Disturb != 0f)
 		{
-			_1.WriteRawTag(29);
-			_1.WriteFloat(Disturb);
+			p1.WriteRawTag(29);
+			p1.WriteFloat(Disturb);
 		}
 		if (LifeTime != 0f)
 		{
-			_1.WriteRawTag(37);
-			_1.WriteFloat(LifeTime);
+			p1.WriteRawTag(37);
+			p1.WriteFloat(LifeTime);
 		}
 		if (IncludeZ)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IncludeZ);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IncludeZ);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -238,52 +238,52 @@ public sealed class ConfigDataCameraShakeLevelConfig : IMessage<ConfigDataCamera
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCameraShakeLevelConfig _1)
+	public void MergeFrom(ConfigDataCameraShakeLevelConfig p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Disturb != 0f)
+			if (p1.Disturb != 0f)
 			{
-				Disturb = _1.Disturb;
+				Disturb = p1.Disturb;
 			}
-			if (_1.LifeTime != 0f)
+			if (p1.LifeTime != 0f)
 			{
-				LifeTime = _1.LifeTime;
+				LifeTime = p1.LifeTime;
 			}
-			if (_1.IncludeZ)
+			if (p1.IncludeZ)
 			{
-				IncludeZ = _1.IncludeZ;
+				IncludeZ = p1.IncludeZ;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 29u:
-				Disturb = _1.ReadFloat();
+				Disturb = p1.ReadFloat();
 				break;
 			case 37u:
-				LifeTime = _1.ReadFloat();
+				LifeTime = p1.ReadFloat();
 				break;
 			case 40u:
-				IncludeZ = _1.ReadBool();
+				IncludeZ = p1.ReadBool();
 				break;
 			}
 		}

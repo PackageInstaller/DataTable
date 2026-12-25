@@ -1,5 +1,10 @@
 [
   {
+    "ID": 201200012,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2012/Prefab/PlayEFx_2_Hero2012_Combat_AttackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
     "ID": 201200013,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2012/Prefab/PlayEFx_3_Hero2012_Combat_AttackRootMotion.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
@@ -517,10 +522,5 @@
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2015/Prefab/PlayEFx_1_Hero2015_CastSkill02.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot",
     "IsLockRotation": true
-  },
-  {
-    "ID": 201600010,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2016/Prefab/PlayEFx_0_Hero2016_Combat_AttackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
   }
 ]

@@ -123,35 +123,35 @@ public class UIHsvModifier : BaseMaterialEffect
 
 	public override ParameterTexture paramTex => s_ParamTex;
 
-	public override Hash128 GetMaterialHash(Material _1)
+	public override Hash128 GetMaterialHash(Material p1)
 	{
-		if (!isActiveAndEnabled || !_1 || !_1.shader)
+		if (!isActiveAndEnabled || !p1 || !p1.shader)
 		{
 			return BaseMaterialEffect.k_InvalidHash;
 		}
-		return new Hash128((uint)_1.GetInstanceID(), 48u, 0u, 0u);
+		return new Hash128((uint)p1.GetInstanceID(), 48u, 0u, 0u);
 	}
 
-	public override void ModifyMaterial(Material _1, Graphic _1)
+	public override void ModifyMaterial(Material p1, Graphic p2)
 	{
-		GraphicConnector.FindConnector(_1);
-		string text = "UIHsvModifier.shader";
-		_1.shader = GetShader(text);
-		paramTex.RegisterMaterial(_1);
+		GraphicConnector.FindConnector(p2);
+		string p3 = "UIHsvModifier.shader";
+		p1.shader = GetShader(p3);
+		paramTex.RegisterMaterial(p1);
 	}
 
-	public override void ModifyMesh(VertexHelper _1, Graphic _1)
+	public override void ModifyMesh(VertexHelper p1, Graphic p2)
 	{
 		if (isActiveAndEnabled)
 		{
 			float normalizedIndex = paramTex.GetNormalizedIndex(this);
 			UIVertex vertex = default;
-			int currentVertCount = _1.currentVertCount;
+			int currentVertCount = p1.currentVertCount;
 			for (int i = 0; i < currentVertCount; i++)
 			{
-				_1.PopulateUIVertex(ref vertex, i);
+				p1.PopulateUIVertex(ref vertex, i);
 				vertex.uv0 = new Vector2(UIEffectPacker.ToFloat(vertex.uv0.x, vertex.uv0.y), normalizedIndex);
-				_1.SetUIVertex(vertex, i);
+				p1.SetUIVertex(vertex, i);
 			}
 		}
 	}

@@ -56,37 +56,37 @@ public class SouShenPvpSelectCardGroupUIController : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_cardGroupItem);
 		GameObjectUtility.AddControllerToGameObject<SouShenPvpSelectCardGroupItemUIController>(m_cardGroupItem);
 		m_easyObjectPool.GetPoolInfoByName("CardGroupItemPoolName").prefab = m_cardGroupItem;
-		m_cardGroupItem.SetActiveSafely(_1: false);
+		m_cardGroupItem.SetActiveSafely(p2: false);
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
-		m_cardGroupItem.SetActiveSafely(_1: false);
-		m_cardGroupItemRoot.SetActiveSafely(_1: false);
+		m_cardGroupItem.SetActiveSafely(p2: false);
+		m_cardGroupItemRoot.SetActiveSafely(p2: false);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("CardGroupItemPoolName" != _1))
+		if (!("CardGroupItemPoolName" != p1))
 		{
-			SouShenPvpSelectCardGroupItemUIController component = _1.GetComponent<SouShenPvpSelectCardGroupItemUIController>();
+			SouShenPvpSelectCardGroupItemUIController component = p2.GetComponent<SouShenPvpSelectCardGroupItemUIController>();
 			component.Init();
 			component.EventOnCardGroupItemClick = (Action<int>)Delegate.Combine(component.EventOnCardGroupItemClick, new Action<int>(OnCardGroupItemClick));
 			component.RegisterItemNeedFillEvent(OnCardGroupItemFill);
 		}
 	}
 
-	public void ShowOrHidePanel(bool _1, bool _1)
+	public void ShowOrHidePanel(bool p1, bool p2)
 	{
 		CommonUIStateController mainStateCtrl = m_mainStateCtrl;
-		string text;
-		if (_1)
+		string p3;
+		if (p1)
 		{
-			text = (m_hasCardGroup ? "Normal" : "None");
+			p3 = (m_hasCardGroup ? "Normal" : "None");
 		}
 		else
 		{
-			text = "Close";
+			p3 = "Close";
 		}
-		mainStateCtrl.SetToUIStateExtra(text, _1);
+		mainStateCtrl.SetToUIStateExtra(p3, p2);
 	}
 
 	public void RefreshPanelState()
@@ -94,26 +94,26 @@ public class SouShenPvpSelectCardGroupUIController : UIControllerBase
 		UIStateDesc currentUIState = m_mainStateCtrl.GetCurrentUIState();
 		if (currentUIState != null && !(currentUIState.StateName == "Close"))
 		{
-			m_mainStateCtrl.SetToUIStateExtra(m_hasCardGroup ? "Normal" : "None", true);
+			m_mainStateCtrl.SetToUIStateExtra(m_hasCardGroup ? "Normal" : "None", p2: true);
 		}
 	}
 
-	public void UpdateCardGroupList(SouShenPVPCardGroupSelectType _1, List<int> _1, int _1, bool _1, bool _1)
+	public void UpdateCardGroupList(SouShenPVPCardGroupSelectType p1, List<int> p2, int p3, bool p4, bool p5)
 	{
-		m_groupType = _1;
-		m_cardGroupList = _1;
-		m_selectGroupId = _1;
+		m_groupType = p1;
+		m_cardGroupList = p2;
+		m_selectGroupId = p3;
 		string empty = string.Empty;
-		empty = ((_1 != SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup) ? "Default" : "GodSearchingCardGroup");
+		empty = ((p1 != SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup) ? "Default" : "GodSearchingCardGroup");
 		m_tabStateCtrl.SetToUIStateExtra(empty);
 		m_scrollRect.totalCount = m_cardGroupList.Count;
-		int num = ((!_1) ? m_scrollRect.StartItemIndex : (m_cardGroupList.Contains(_1) ? Mathf.Min(Mathf.Max(0, m_cardGroupList.Count - 4), m_cardGroupList.IndexOf(_1)) : 0));
-		m_scrollRect.RefillCells(num, _1);
-		m_hasCardGroup = _1.Count > 0;
-		m_closeButton.SetActiveSafely(_1);
+		int p6 = ((!p4) ? m_scrollRect.StartItemIndex : (m_cardGroupList.Contains(p3) ? Mathf.Min(Mathf.Max(0, m_cardGroupList.Count - 4), m_cardGroupList.IndexOf(p3)) : 0));
+		m_scrollRect.RefillCells(p6, p4);
+		m_hasCardGroup = p2.Count > 0;
+		m_closeButton.SetActiveSafely(p5);
 	}
 
-	public void SetSelectItemPopState(bool _1, int _1)
+	public void SetSelectItemPopState(bool p1, int p2)
 	{
 		bool flag = m_groupType == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ServerSelectPreCardGroup;
 		foreach (GameObject item in m_scrollRect.GetActiveGameObjectListInContext())
@@ -124,19 +124,19 @@ public class SouShenPvpSelectCardGroupUIController : UIControllerBase
 				continue;
 			}
 			CommonUIStateController popStateCtrl = component.m_popStateCtrl;
-			string text;
-			if (component.GroupId != _1)
+			string p3;
+			if (component.GroupId != p2)
 			{
-				text = "Normal";
+				p3 = "Normal";
 			}
 			else
 			{
-				text = (_1 ? "Pop" : "Normal");
+				p3 = (p1 ? "Pop" : "Normal");
 			}
-			popStateCtrl.SetToUIStateExtra(text);
+			popStateCtrl.SetToUIStateExtra(p3);
 			if (flag)
 			{
-				if ((component.GroupId == m_selectGroupId) & _1)
+				if ((component.GroupId == m_selectGroupId) & p1)
 				{
 					component.m_selectStateCtrl.SetToUIStateExtra("HightLight");
 				}
@@ -148,9 +148,9 @@ public class SouShenPvpSelectCardGroupUIController : UIControllerBase
 		}
 	}
 
-	private void OnCardGroupItemFill(UIControllerBase _1)
+	private void OnCardGroupItemFill(UIControllerBase p1)
 	{
-		SouShenPvpSelectCardGroupItemUIController souShenPvpSelectCardGroupItemUIController = _1 as SouShenPvpSelectCardGroupItemUIController;
+		SouShenPvpSelectCardGroupItemUIController souShenPvpSelectCardGroupItemUIController = p1 as SouShenPvpSelectCardGroupItemUIController;
 		if (!(souShenPvpSelectCardGroupItemUIController != null))
 		{
 			return;
@@ -166,11 +166,11 @@ public class SouShenPvpSelectCardGroupUIController : UIControllerBase
 		}
 	}
 
-	private void OnCardGroupItemClick(int _1)
+	private void OnCardGroupItemClick(int p1)
 	{
 		if (EventOnCardGroupItemClick != null)
 		{
-			EventOnCardGroupItemClick(_1);
+			EventOnCardGroupItemClick(p1);
 		}
 	}
 }

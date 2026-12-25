@@ -41,47 +41,47 @@ public class WishJewelrySelectUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<WishJewelrySelectItemUIController>(m_itemObj);
 		m_rewardPool.Setup(m_itemObj, m_itemRoot);
-		m_itemObj.SetActiveSafely(_1: false);
+		m_itemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void InitPanel(int _1, List<int> _1)
+	public void InitPanel(int p1, List<int> p2)
 	{
 		m_rewardPool.Deactive();
 		m_rewardList.Clear();
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			bool _2 = false;
-			WishJewelrySelectItemUIController wishJewelrySelectItemUIController = m_rewardPool.Allocate(out _2);
-			if (_2)
+			bool p3 = false;
+			WishJewelrySelectItemUIController wishJewelrySelectItemUIController = m_rewardPool.Allocate(out p3);
+			if (p3)
 			{
 				wishJewelrySelectItemUIController.InitItem(OnRewardItemClick);
 			}
 			wishJewelrySelectItemUIController.UpdateItem(item);
 			m_rewardList.Add(wishJewelrySelectItemUIController);
 		}
-		ConfigDataWishJewelryPoolInfo configDataWishJewelryPoolInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryPoolInfo(_1);
-		m_descText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_WishJewelrySelectTip), configDataWishJewelryPoolInfo.TrackUpTimes - 1));
+		ConfigDataWishJewelryPoolInfo configDataWishJewelryPoolInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryPoolInfo(p1);
+		m_descText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_WishJewelrySelectTip), configDataWishJewelryPoolInfo.TrackUpTimes - 1));
 	}
 
-	public void UpdatePanel(int _1, int _1)
+	public void UpdatePanel(int p1, int p2)
 	{
-		WishJewelryPoolInfo poolInfo = WishJewelryUIUtil.GetPoolInfo(_1);
+		WishJewelryPoolInfo poolInfo = WishJewelryUIUtil.GetPoolInfo(p2);
 		foreach (WishJewelrySelectItemUIController reward in m_rewardList)
 		{
-			reward.RefreshItem(poolInfo.CurTrackItemId == reward.ItemId, _1 == reward.ItemId, _1: false);
+			reward.RefreshItem(poolInfo.CurTrackItemId == reward.ItemId, p1 == reward.ItemId, p3: false);
 		}
 	}
 
-	private void OnRewardItemClick(GameObject _1, int _1)
+	private void OnRewardItemClick(GameObject p1, int p2)
 	{
 		if (EventOnRewardItemClick != null)
 		{
-			EventOnRewardItemClick(_1, _1);
+			EventOnRewardItemClick(p1, p2);
 		}
 	}
 }

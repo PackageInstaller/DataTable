@@ -101,22 +101,22 @@ public class BattlePlacementController : UIControllerBase
 		SetTitleAndDesc(explainInfo13, Battle_Tip5);
 	}
 
-	public void SetPanelState(string _1)
+	public void SetPanelState(string p1)
 	{
-		m_panelStateCtrl.SetToUIStateExtra(_1);
+		m_panelStateCtrl.SetToUIStateExtra(p1);
 	}
 
 	public UIProcess CreateUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(StateCtrl, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(StateCtrl, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	private ConfigDataBattleCareerExplainInfo GetExplainInfo(BattleCareerExplainType _1)
+	private ConfigDataBattleCareerExplainInfo GetExplainInfo(BattleCareerExplainType p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataBattleCareerExplainInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBattleCareerExplainInfo())
 		{
-			if (item.Value.Type == _1)
+			if (item.Value.Type == p1)
 			{
 				return item.Value;
 			}
@@ -124,12 +124,12 @@ public class BattlePlacementController : UIControllerBase
 		return null;
 	}
 
-	private void SetTitleAndDesc(ConfigDataBattleCareerExplainInfo _1, GameObject _1)
+	private void SetTitleAndDesc(ConfigDataBattleCareerExplainInfo p1, GameObject p2)
 	{
-		if (_1 != null && !(null == _1))
+		if (p1 != null && !(null == p2))
 		{
-			_1.transform.Find("InfoText").GetComponent<Text>().text = ConfigDataUtils._0024MGb(_1.DescribleStrKey);
-			_1.transform.Find("TitleGroup/TitleText").GetComponent<Text>().text = ConfigDataUtils._0024MGb(_1.TitleStrKey);
+			p2.transform.Find("InfoText").GetComponent<Text>().text = ConfigDataUtils._0024Shb(p1.DescribleStrKey);
+			p2.transform.Find("TitleGroup/TitleText").GetComponent<Text>().text = ConfigDataUtils._0024Shb(p1.TitleStrKey);
 		}
 	}
 }

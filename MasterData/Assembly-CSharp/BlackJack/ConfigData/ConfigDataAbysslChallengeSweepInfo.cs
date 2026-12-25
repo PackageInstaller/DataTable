@@ -131,17 +131,17 @@ public sealed class ConfigDataAbysslChallengeSweepInfo : IMessage<ConfigDataAbys
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAbysslChallengeSweepInfo(ConfigDataAbysslChallengeSweepInfo _1)
+	public ConfigDataAbysslChallengeSweepInfo(ConfigDataAbysslChallengeSweepInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupId_ = _1.GroupId_;
-		StageDamage_ = _1.StageDamage_;
-		SweepExp_ = _1.SweepExp_;
-		SweepEnergy_ = _1.SweepEnergy_;
-		WeekDropInfos_ = _1.WeekDropInfos_.Clone();
-		MCardWeekExtDropInfo_ = _1.MCardWeekExtDropInfo_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupId_ = p1.GroupId_;
+		StageDamage_ = p1.StageDamage_;
+		SweepExp_ = p1.SweepExp_;
+		SweepEnergy_ = p1.SweepEnergy_;
+		WeekDropInfos_ = p1.WeekDropInfos_.Clone();
+		MCardWeekExtDropInfo_ = p1.MCardWeekExtDropInfo_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,51 +151,51 @@ public sealed class ConfigDataAbysslChallengeSweepInfo : IMessage<ConfigDataAbys
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAbysslChallengeSweepInfo);
+		return Equals(p1 as ConfigDataAbysslChallengeSweepInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAbysslChallengeSweepInfo _1)
+	public bool Equals(ConfigDataAbysslChallengeSweepInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (StageDamage != _1.StageDamage)
+		if (StageDamage != p1.StageDamage)
 		{
 			return false;
 		}
-		if (SweepExp != _1.SweepExp)
+		if (SweepExp != p1.SweepExp)
 		{
 			return false;
 		}
-		if (SweepEnergy != _1.SweepEnergy)
+		if (SweepEnergy != p1.SweepEnergy)
 		{
 			return false;
 		}
-		if (!WeekDropInfos_.Equals(_1.WeekDropInfos_))
+		if (!WeekDropInfos_.Equals(p1.WeekDropInfos_))
 		{
 			return false;
 		}
-		if (!MCardWeekExtDropInfo_.Equals(_1.MCardWeekExtDropInfo_))
+		if (!MCardWeekExtDropInfo_.Equals(p1.MCardWeekExtDropInfo_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,38 +238,38 @@ public sealed class ConfigDataAbysslChallengeSweepInfo : IMessage<ConfigDataAbys
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupId);
 		}
 		if (StageDamage != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StageDamage);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StageDamage);
 		}
 		if (SweepExp != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SweepExp);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SweepExp);
 		}
 		if (SweepEnergy != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SweepEnergy);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SweepEnergy);
 		}
-		WeekDropInfos_.WriteTo(_1, _repeated_WeekDropInfos_codec);
-		MCardWeekExtDropInfo_.WriteTo(_1, _repeated_MCardWeekExtDropInfo_codec);
+		WeekDropInfos_.WriteTo(p1, _repeated_WeekDropInfos_codec);
+		MCardWeekExtDropInfo_.WriteTo(p1, _repeated_MCardWeekExtDropInfo_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,36 +307,36 @@ public sealed class ConfigDataAbysslChallengeSweepInfo : IMessage<ConfigDataAbys
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAbysslChallengeSweepInfo _1)
+	public void MergeFrom(ConfigDataAbysslChallengeSweepInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
-		if (_1.StageDamage != 0)
+		if (p1.StageDamage != 0)
 		{
-			StageDamage = _1.StageDamage;
+			StageDamage = p1.StageDamage;
 		}
-		if (_1.SweepExp != 0)
+		if (p1.SweepExp != 0)
 		{
-			SweepExp = _1.SweepExp;
+			SweepExp = p1.SweepExp;
 		}
-		if (_1.SweepEnergy != 0)
+		if (p1.SweepEnergy != 0)
 		{
-			SweepEnergy = _1.SweepEnergy;
+			SweepEnergy = p1.SweepEnergy;
 		}
 		if (WeekDropInfos_ == CommonFields.DefaultWeekDropInfos)
 		{
 			WeekDropInfos_ = CommonFields.TempWeekDropInfos;
-			WeekDropInfos_.Add(_1.WeekDropInfos_);
+			WeekDropInfos_.Add(p1.WeekDropInfos_);
 			if (WeekDropInfos_.Count != 0)
 			{
 				CommonFields.TempWeekDropInfos = new RepeatedField<WeekDropInfo>();
@@ -348,12 +348,12 @@ public sealed class ConfigDataAbysslChallengeSweepInfo : IMessage<ConfigDataAbys
 		}
 		else
 		{
-			WeekDropInfos_.Add(_1.WeekDropInfos_);
+			WeekDropInfos_.Add(p1.WeekDropInfos_);
 		}
 		if (MCardWeekExtDropInfo_ == CommonFields.DefaultMCardWeekExtDropInfos)
 		{
 			MCardWeekExtDropInfo_ = CommonFields.TempMCardWeekExtDropInfos;
-			MCardWeekExtDropInfo_.Add(_1.MCardWeekExtDropInfo_);
+			MCardWeekExtDropInfo_.Add(p1.MCardWeekExtDropInfo_);
 			if (MCardWeekExtDropInfo_.Count != 0)
 			{
 				CommonFields.TempMCardWeekExtDropInfos = new RepeatedField<MCardWeekExtDropInfo>();
@@ -365,42 +365,42 @@ public sealed class ConfigDataAbysslChallengeSweepInfo : IMessage<ConfigDataAbys
 		}
 		else
 		{
-			MCardWeekExtDropInfo_.Add(_1.MCardWeekExtDropInfo_);
+			MCardWeekExtDropInfo_.Add(p1.MCardWeekExtDropInfo_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				StageDamage = _1.ReadInt32();
+				StageDamage = p1.ReadInt32();
 				break;
 			case 40u:
-				SweepExp = _1.ReadInt32();
+				SweepExp = p1.ReadInt32();
 				break;
 			case 48u:
-				SweepEnergy = _1.ReadInt32();
+				SweepEnergy = p1.ReadInt32();
 				break;
 			case 58u:
 				if (WeekDropInfos_ == CommonFields.DefaultWeekDropInfos)
 				{
 					WeekDropInfos_ = CommonFields.TempWeekDropInfos;
-					WeekDropInfos_.AddEntriesFrom(_1, _repeated_WeekDropInfos_codec);
+					WeekDropInfos_.AddEntriesFrom(p1, _repeated_WeekDropInfos_codec);
 					if (WeekDropInfos_.Count != 0)
 					{
 						CommonFields.TempWeekDropInfos = new RepeatedField<WeekDropInfo>();
@@ -412,14 +412,14 @@ public sealed class ConfigDataAbysslChallengeSweepInfo : IMessage<ConfigDataAbys
 				}
 				else
 				{
-					WeekDropInfos_.AddEntriesFrom(_1, _repeated_WeekDropInfos_codec);
+					WeekDropInfos_.AddEntriesFrom(p1, _repeated_WeekDropInfos_codec);
 				}
 				break;
 			case 66u:
 				if (MCardWeekExtDropInfo_ == CommonFields.DefaultMCardWeekExtDropInfos)
 				{
 					MCardWeekExtDropInfo_ = CommonFields.TempMCardWeekExtDropInfos;
-					MCardWeekExtDropInfo_.AddEntriesFrom(_1, _repeated_MCardWeekExtDropInfo_codec);
+					MCardWeekExtDropInfo_.AddEntriesFrom(p1, _repeated_MCardWeekExtDropInfo_codec);
 					if (MCardWeekExtDropInfo_.Count != 0)
 					{
 						CommonFields.TempMCardWeekExtDropInfos = new RepeatedField<MCardWeekExtDropInfo>();
@@ -431,7 +431,7 @@ public sealed class ConfigDataAbysslChallengeSweepInfo : IMessage<ConfigDataAbys
 				}
 				else
 				{
-					MCardWeekExtDropInfo_.AddEntriesFrom(_1, _repeated_MCardWeekExtDropInfo_codec);
+					MCardWeekExtDropInfo_.AddEntriesFrom(p1, _repeated_MCardWeekExtDropInfo_codec);
 				}
 				break;
 			}

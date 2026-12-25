@@ -12,15 +12,15 @@ public class CShaderParameter
 
 	private int m_arrayIndex = -1;
 
-	public CShaderParameter(string _1)
+	public CShaderParameter(string p1)
 	{
-		m_id = Shader.PropertyToID(_1);
+		m_id = Shader.PropertyToID(p1);
 	}
 
-	public CShaderParameter(CArrayShaderParameter _1 = null, int _1 = -1)
+	public CShaderParameter(CArrayShaderParameter p1 = null, int p2 = -1)
 	{
-		m_arrayShaderParameter = _1;
-		m_arrayIndex = _1;
+		m_arrayShaderParameter = p1;
+		m_arrayIndex = p2;
 	}
 
 	public void UpdateShaderParameter()

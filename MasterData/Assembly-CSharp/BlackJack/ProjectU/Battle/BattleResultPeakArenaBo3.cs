@@ -25,15 +25,15 @@ public class BattleResultPeakArenaBo3 : BattleResultMultiPlayer
 		}
 	}
 
-	public void ReceivePeakArena(BattleResultDataCollection _1, int _1, bool _1, DateTime _1, List<ProUserWinInfo> _1)
+	public void ReceivePeakArena(BattleResultDataCollection p1, int p2, bool p3, DateTime p4, List<ProUserWinInfo> p5)
 	{
 		m_isReceivePeakArena = true;
-		m_collection = _1;
+		m_collection = p1;
 		m_collection.peakArenaResultFeatureData.isPeakArenaBo3 = true;
-		m_collection.peakArenaResultFeatureData.isFinalPeakArenaBo3 = !_1;
-		m_collection.peakArenaResultFeatureData.peakArenaBo3ContinueStartTime = _1.AddSeconds(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaWaitForNextRoundMaxTime));
-		m_collection.peakArenaResultFeatureData.curPeakArenaRank = PeakArenaHelper._0024KJb(_1);
-		m_winInfoList.AddRange(_1);
+		m_collection.peakArenaResultFeatureData.isFinalPeakArenaBo3 = !p3;
+		m_collection.peakArenaResultFeatureData.peakArenaBo3ContinueStartTime = p4.AddSeconds(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PeakArenaWaitForNextRoundMaxTime));
+		m_collection.peakArenaResultFeatureData.curPeakArenaRank = PeakArenaHelper._0024Qkb(p2);
+		m_winInfoList.AddRange(p5);
 		TryStartHandleResult();
 	}
 
@@ -42,7 +42,7 @@ public class BattleResultPeakArenaBo3 : BattleResultMultiPlayer
 		CollectPlayerInfos();
 		if (m_record.m_isGiveUp && TeamUtility.IsFriendTeamType(m_record.m_winTeam.GetValueOrDefault()))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaReportTip_AttackerEscape));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_ArenaReportTip_AttackerEscape));
 		}
 		base.OnStartHandleResult();
 	}
@@ -53,7 +53,7 @@ public class BattleResultPeakArenaBo3 : BattleResultMultiPlayer
 		{
 			return;
 		}
-		BattleRecord battleRecord = Singleton<BattleManager>.Instance.mainBattle._0024NwA();
+		BattleRecord battleRecord = Singleton<BattleManager>.Instance.mainBattle._0024HWA();
 		if (battleRecord == null)
 		{
 			return;
@@ -64,12 +64,12 @@ public class BattleResultPeakArenaBo3 : BattleResultMultiPlayer
 		{
 			BattleResultPlayerInfo battleResultPlayerInfo = new BattleResultPlayerInfo();
 			ProUserWinInfo proUserWinInfo = m_winInfoList.Find((ProUserWinInfo proUserWinInfo2) => proUserWinInfo2.UserId == formationInfo.m_playerCtxKey);
-			int num = 0;
+			int p = 0;
 			if (proUserWinInfo != null)
 			{
-				num = (int)proUserWinInfo.WinCount;
+				p = (int)proUserWinInfo.WinCount;
 			}
-			battleResultPlayerInfo.Set(formationInfo, battleRecord, num);
+			battleResultPlayerInfo.Set(formationInfo, battleRecord, p);
 			m_collection.playerInfoList.Add(battleResultPlayerInfo);
 			if (!flag || !(formationInfo.m_playerCtxKey == BattleStaticVar.hostUserId))
 			{

@@ -32,21 +32,21 @@ internal class _0024a
 		1567103746u, 711928724u, 3020668471u, 3272380065u, 1510334235u, 755167117u
 	};
 
-	public static uint _0024tb(string _1)
+	public static uint _0024tb(string p1)
 	{
-		uint _2 = uint.MaxValue;
-		for (int i = 0; i < _1.Length; i++)
+		uint p2 = uint.MaxValue;
+		for (int i = 0; i < p1.Length; i++)
 		{
-			byte b = (byte)_1.get_Chars(i);
-			_0024Tb(ref _2, b);
+			byte p3 = (byte)p1.get_Chars(i);
+			_0024Tb(ref p2, p3);
 		}
-		_0024Tb(ref _2, (byte)_1.Length);
-		return _2;
+		_0024Tb(ref p2, (byte)p1.Length);
+		return p2;
 	}
 
-	private static void _0024Tb(ref uint _1, byte _1)
+	private static void _0024Tb(ref uint p1, byte p2)
 	{
-		_1 = _0024hb[(_1 ^ _1) & 0xFF] ^ (_1 >> 8);
+		p1 = _0024hb[(p1 ^ p2) & 0xFF] ^ (p1 >> 8);
 	}
 }
 internal class _0024A
@@ -70,18 +70,18 @@ internal class _0024A
 		return (float)_0024Ne * 2.3283064E-10f;
 	}
 
-	public float _0024vc(float _1, float _1)
+	public float _0024vc(float p1, float p2)
 	{
-		return _0024Uc() * (_1 - _1) + _1;
+		return _0024Uc() * (p2 - p1) + p1;
 	}
 
-	public void _0024Vc(uint _1)
+	public void _0024Vc(uint p1)
 	{
-		_0024Ne = _1;
+		_0024Ne = p1;
 	}
 
-	protected _0024A(uint _1)
+	protected _0024A(uint p1)
 	{
-		_0024Ne = _1;
+		_0024Ne = p1;
 	}
 }

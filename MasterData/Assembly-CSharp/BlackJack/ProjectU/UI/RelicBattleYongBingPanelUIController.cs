@@ -27,20 +27,20 @@ public class RelicBattleYongBingPanelUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<RelicBattleHeroIconUIController>(m_charObj);
 		m_heroPool.Setup(m_charObj, m_charRoot);
-		m_charObj.SetActiveSafely(_1: false);
+		m_charObj.SetActiveSafely(p2: false);
 	}
 
-	public void ShowOrHidePanel(bool _1, bool _1)
+	public void ShowOrHidePanel(bool p1, bool p2)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1);
+		m_stateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2);
 	}
 
-	public void UpdatePanel(List<int> _1, List<int> _1)
+	public void UpdatePanel(List<int> p1, List<int> p2)
 	{
 		m_heroPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			m_heroPool.Allocate().UpdateItem(item, _1: true, _1.Contains(item));
+			m_heroPool.Allocate().UpdateItem(item, p2: true, p2.Contains(item));
 		}
 	}
 }

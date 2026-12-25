@@ -18,10 +18,10 @@ public abstract class ChatNetHandlerWrapBase : Task
 	{
 	}
 
-	public virtual void RegisterEvents(Action<ChatChannelType, ChatInfo> _1, Action<ChatChannelType, string, int> _1)
+	public virtual void RegisterEvents(Action<ChatChannelType, ChatInfo> p1, Action<ChatChannelType, string, int> p2)
 	{
-		m_msgRecvCallBack = _1;
-		m_msgSendCb = _1;
+		m_msgRecvCallBack = p1;
+		m_msgSendCb = p2;
 	}
 
 	public virtual void UnRegisterEvents()
@@ -30,19 +30,19 @@ public abstract class ChatNetHandlerWrapBase : Task
 		m_msgSendCb = null;
 	}
 
-	public abstract void SendChatMsg(ChatChannelType _1, ChatInfo _1, string _1 = "");
+	public abstract void SendChatMsg(ChatChannelType p1, ChatInfo p2, string p3 = "");
 
-	public abstract bool CheckChatInChannel(ChatChannelType _1, out int _1);
+	public abstract bool CheckChatInChannel(ChatChannelType p1, out int p2);
 
-	public abstract bool CanChangeChannel(ChatChannelType _1, bool _1);
+	public abstract bool CanChangeChannel(ChatChannelType p1, bool p2);
 
-	public abstract IEnumerable<ChatInfo> GetLocalChatInfo(ChatChannelType _1);
+	public abstract IEnumerable<ChatInfo> GetLocalChatInfo(ChatChannelType p1);
 
 	public abstract bool IsVoiceEnable();
 
-	protected void WorldChatMessageNetTask(ChatInfo _1)
+	protected void WorldChatMessageNetTask(ChatInfo p1)
 	{
-		WorldChatMessageSendNetTask worldChatMessageSendNetTask = new WorldChatMessageSendNetTask(_1);
+		WorldChatMessageSendNetTask worldChatMessageSendNetTask = new WorldChatMessageSendNetTask(p1);
 		worldChatMessageSendNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is WorldChatMessageSendNetTask worldChatMessageSendNetTask2))
@@ -64,9 +64,9 @@ public abstract class ChatNetHandlerWrapBase : Task
 		worldChatMessageSendNetTask.Start();
 	}
 
-	protected void WisperChatMessageNetTask(string _1, ChatInfo _1)
+	protected void WisperChatMessageNetTask(string p1, ChatInfo p2)
 	{
-		WisperChatMessageSendNetTask wisperChatMessageSendNetTask = new WisperChatMessageSendNetTask(_1, _1);
+		WisperChatMessageSendNetTask wisperChatMessageSendNetTask = new WisperChatMessageSendNetTask(p1, p2);
 		wisperChatMessageSendNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is WisperChatMessageSendNetTask wisperChatMessageSendNetTask2))
@@ -81,16 +81,16 @@ public abstract class ChatNetHandlerWrapBase : Task
 				}
 				if (m_msgSendCb != null)
 				{
-					m_msgSendCb(ChatChannelType.Wisper, _1, wisperChatMessageSendNetTask2.Result);
+					m_msgSendCb(ChatChannelType.Wisper, p1, wisperChatMessageSendNetTask2.Result);
 				}
 			}
 		};
 		wisperChatMessageSendNetTask.Start();
 	}
 
-	protected void GuideChatMessageNetTask(ChatInfo _1)
+	protected void GuideChatMessageNetTask(ChatInfo p1)
 	{
-		GuildChatMessageSendNetTask guildChatMessageSendNetTask = new GuildChatMessageSendNetTask(_1);
+		GuildChatMessageSendNetTask guildChatMessageSendNetTask = new GuildChatMessageSendNetTask(p1);
 		guildChatMessageSendNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is GuildChatMessageSendNetTask guildChatMessageSendNetTask2))
@@ -112,9 +112,9 @@ public abstract class ChatNetHandlerWrapBase : Task
 		guildChatMessageSendNetTask.Start();
 	}
 
-	protected void TeamChatMessageNetTask(ChatInfo _1)
+	protected void TeamChatMessageNetTask(ChatInfo p1)
 	{
-		TeamChatMessageSendNetTask teamChatMessageSendNetTask = new TeamChatMessageSendNetTask(_1);
+		TeamChatMessageSendNetTask teamChatMessageSendNetTask = new TeamChatMessageSendNetTask(p1);
 		teamChatMessageSendNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is TeamChatMessageSendNetTask teamChatMessageSendNetTask2))

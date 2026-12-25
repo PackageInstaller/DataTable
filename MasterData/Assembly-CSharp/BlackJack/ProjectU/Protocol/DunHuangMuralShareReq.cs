@@ -44,11 +44,11 @@ public sealed class DunHuangMuralShareReq : IMessage<DunHuangMuralShareReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public DunHuangMuralShareReq(DunHuangMuralShareReq _1)
+	public DunHuangMuralShareReq(DunHuangMuralShareReq p1)
 		: this()
 	{
-		MuralId_ = _1.MuralId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MuralId_ = p1.MuralId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class DunHuangMuralShareReq : IMessage<DunHuangMuralShareReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as DunHuangMuralShareReq);
+		return Equals(p1 as DunHuangMuralShareReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(DunHuangMuralShareReq _1)
+	public bool Equals(DunHuangMuralShareReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MuralId != _1.MuralId)
+		if (MuralId != p1.MuralId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class DunHuangMuralShareReq : IMessage<DunHuangMuralShareReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MuralId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MuralId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MuralId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class DunHuangMuralShareReq : IMessage<DunHuangMuralShareReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(DunHuangMuralShareReq _1)
+	public void MergeFrom(DunHuangMuralShareReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MuralId != 0)
+			if (p1.MuralId != 0)
 			{
-				MuralId = _1.MuralId;
+				MuralId = p1.MuralId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				MuralId = _1.ReadInt32();
+				MuralId = p1.ReadInt32();
 			}
 		}
 	}

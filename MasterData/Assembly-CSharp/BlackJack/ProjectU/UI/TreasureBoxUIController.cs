@@ -11,16 +11,16 @@ public class TreasureBoxUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void FillInfo(BagItem _1)
+	public void FillInfo(BagItem p1)
 	{
 		CommonItemIconUIController component = GetComponent<CommonItemIconUIController>();
 		if (component == null)
 		{
-			CommonItemIconUIController.CreateItemIcon(GetComponent<RectTransform>(), _1, true, true);
+			CommonItemIconUIController.CreateItemIcon(GetComponent<RectTransform>(), p1, p3: true, p4: true);
 		}
 		else
 		{
-			component.SetItemInfo(_1);
+			component.SetItemInfo(p1);
 		}
 	}
 }

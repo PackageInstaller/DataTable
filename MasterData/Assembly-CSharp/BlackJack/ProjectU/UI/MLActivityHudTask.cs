@@ -26,12 +26,12 @@ public class MLActivityHudTask : UITaskBase
 
 	public static MLActivityHudTask Start()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(MLActivityHudTask).Name);
-		return UIManager.Instance.StartUITask(uIIntentCustom) as MLActivityHudTask;
+		UIIntentCustom p = new UIIntentCustom(typeof(MLActivityHudTask).Name);
+		return UIManager.Instance.StartUITask(p) as MLActivityHudTask;
 	}
 
-	public MLActivityHudTask(string _1)
-		: base(_1)
+	public MLActivityHudTask(string p1)
+		: base(p1)
 	{
 	}
 
@@ -45,12 +45,12 @@ public class MLActivityHudTask : UITaskBase
 		m_nodeHudList.Clear();
 	}
 
-	public void CreateNodeHud(MLCharacterSlotSetting _1)
+	public void CreateNodeHud(MLCharacterSlotSetting p1)
 	{
-		if (!(_1.HudRoot == null))
+		if (!(p1.HudRoot == null))
 		{
 			MLActivityHud mLActivityHud = GameObjectUtility.AddControllerToGameObject<MLActivityHud>(m_hudObjPool.GetObjectFromPool("HudPool"));
-			mLActivityHud.ShowHud(_1);
+			mLActivityHud.ShowHud(p1);
 			mLActivityHud.transform.SetParent(MainLayer.transform);
 			m_nodeHudList.Add(mLActivityHud);
 		}
@@ -64,21 +64,21 @@ public class MLActivityHudTask : UITaskBase
 		}
 	}
 
-	public bool ShowOrHideLayer(bool _1, SceneLayerBase _1 = null)
+	public bool ShowOrHideLayer(bool p1, SceneLayerBase p2 = null)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1 = MainLayer;
+			p2 = MainLayer;
 		}
-		if (!_1)
+		if (!p1)
 		{
-			if (_1 != null && _1.State == SceneLayerBase.LayerState.InStack)
+			if (p2 != null && p2.State == SceneLayerBase.LayerState.InStack)
 			{
 				SceneManager.Instance.PopLayer(MainLayer);
 				return true;
 			}
 		}
-		else if (_1 != null && _1.State != SceneLayerBase.LayerState.InStack)
+		else if (p2 != null && p2.State != SceneLayerBase.LayerState.InStack)
 		{
 			SceneManager.Instance.PushLayer(MainLayer);
 			return true;
@@ -86,16 +86,16 @@ public class MLActivityHudTask : UITaskBase
 		return false;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -163,7 +163,7 @@ public class MLActivityHudTask : UITaskBase
 		base.OnTick();
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
 	}
 
@@ -175,9 +175,9 @@ public class MLActivityHudTask : UITaskBase
 	{
 		m_layerArray = new SceneLayerBase[1];
 		m_currPipeLineCtx.m_layerLoadedInPipe = true;
-		SceneManager.Instance.CreateLayer(typeof(UISceneLayer), "HudRoot", null, (SceneLayerBase sceneLayerBase) =>
+		SceneManager.Instance.CreateLayer(typeof(UISceneLayer), "HudRoot", null, (SceneLayerBase p1) =>
 		{
-			m_layerArray[0] = sceneLayerBase;
+			m_layerArray[0] = p1;
 			OnLoadStaticResCompleted();
 		});
 	}

@@ -74,18 +74,18 @@ public class PeakArenaBuildTeamLinkItemUIController : UIControllerBase
 		}
 	}
 
-	public void FillInfos(int _1, List<int> _1, List<int> _1)
+	public void FillInfos(int p1, List<int> p2, List<int> p3)
 	{
-		StaticActor actor = Singleton<EquipSeparatorDataManager>.Instance.GetActor(_1);
-		UIUtility.SetSmallHeadIcon(m_heroIcon, m_heroBgIcon, actor._0024MIC());
+		StaticActor actor = Singleton<EquipSeparatorDataManager>.Instance.GetActor(p1);
+		UIUtility.SetSmallHeadIcon(m_heroIcon, m_heroBgIcon, actor._0024IJC());
 		ActorSignCareerCtrl.SetInfo(actor, m_propertyDummy.transform);
-		m_heroLevel.SetTextSafely(actor._0024bFC().ToString());
+		m_heroLevel.SetTextSafely(actor._0024WgC().ToString());
 		string text = string.Empty;
-		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(_1);
+		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(p1);
 		if (battleAssistByCharId != 0)
 		{
-			int num = battleAssistByCharId;
-			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(num);
+			int p4 = battleAssistByCharId;
+			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p4);
 			if (!string.IsNullOrEmpty(configDataBattleAssistInfo.Icon))
 			{
 				text = configDataBattleAssistInfo.Icon;
@@ -94,21 +94,21 @@ public class PeakArenaBuildTeamLinkItemUIController : UIControllerBase
 		if (!string.IsNullOrEmpty(text))
 		{
 			m_assistIconImage.SetSpriteSafely(AssetUtility.GetSprite(text));
-			m_assistIconImage.SetActiveSafely(_1: true);
+			m_assistIconImage.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_assistIconImage.SetActiveSafely(_1: false);
+			m_assistIconImage.SetActiveSafely(p2: false);
 		}
 		for (int i = 0; i < m_linkedAttackHeroCtrls.Count; i++)
 		{
-			int num2 = ((i < _1.Count) ? _1.get_Item(i) : 0);
-			m_linkedAttackHeroCtrls.get_Item(i).FillInfo(num2);
+			int p5 = ((i < p2.Count) ? p2.get_Item(i) : 0);
+			m_linkedAttackHeroCtrls.get_Item(i).FillInfo(p5);
 		}
 		for (int j = 0; j < m_linkedDefendHeroCtrls.Count; j++)
 		{
-			int num3 = ((j < _1.Count) ? _1.get_Item(j) : 0);
-			m_linkedDefendHeroCtrls.get_Item(j).FillInfo(num3);
+			int p6 = ((j < p3.Count) ? p3.get_Item(j) : 0);
+			m_linkedDefendHeroCtrls.get_Item(j).FillInfo(p6);
 		}
 	}
 }

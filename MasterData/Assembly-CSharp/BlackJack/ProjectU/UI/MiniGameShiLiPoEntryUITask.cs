@@ -13,7 +13,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLiPoEntryUITask).Name)
+public class MiniGameShiLiPoEntryUITask(string p1) : UITask(typeof(MiniGameShiLiPoEntryUITask).Name)
 {
 	private enum EntryState
 	{
@@ -56,9 +56,9 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static MiniGameShiLiPoEntryUITask StartUITask(UIIntentReturnable _1, Action _1 = null)
+	public static MiniGameShiLiPoEntryUITask StartUITask(UIIntentReturnable p1, Action p2 = null)
 	{
-		if (!(UIManager.Instance.StartUITask(_1, _1: true, _1: false, _1) is MiniGameShiLiPoEntryUITask result))
+		if (!(UIManager.Instance.StartUITask(p1, p2: true, p3: false, p2) is MiniGameShiLiPoEntryUITask result))
 		{
 			Debug.LogError("start MiniGameShiLiPoEntryUITask Error!");
 			return null;
@@ -66,9 +66,9 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 		return result;
 	}
 
-	public static MiniGameShiLiPoEntryUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static MiniGameShiLiPoEntryUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		if (!(UIManager.Instance.StartUITask(_1, _1: true, _1: false, _1) is MiniGameShiLiPoEntryUITask result))
+		if (!(UIManager.Instance.StartUITask(p1, p2: true, p3: false, p2) is MiniGameShiLiPoEntryUITask result))
 		{
 			Debug.LogError("start MiniGameShiLiPoEntryUITask Error!");
 			return null;
@@ -76,17 +76,17 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_entryState = EntryState.StartEntry;
 		m_playerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		m_entryState = EntryState.StartEntry;
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -99,7 +99,7 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 	{
 		if (m_entryState == EntryState.StartEntry)
 		{
-			ShowEntryUI(_1: true);
+			ShowEntryUI(p1: true);
 		}
 		else if (m_entryState == EntryState.ShowAchievement)
 		{
@@ -107,7 +107,7 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 		}
 		else if (m_entryState == EntryState.ReturnToEntry)
 		{
-			ShowEntryUI(_1: false);
+			ShowEntryUI(p1: false);
 		}
 	}
 
@@ -148,10 +148,10 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 	{
 	}
 
-	private void EventOnGetAchievementReward(int _1)
+	private void EventOnGetAchievementReward(int p1)
 	{
-		Debug.Log($"点击领取任务ID:{_1.ToString()}");
-		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(_1);
+		Debug.Log($"点击领取任务ID:{p1.ToString()}");
+		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(p1);
 		missionCompletedConfirmReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2))
@@ -171,14 +171,14 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 		missionCompletedConfirmReqNetTask.Start();
 	}
 
-	private void OnStartGameBtnClick(UIControllerBase _1)
+	private void OnStartGameBtnClick(UIControllerBase p1)
 	{
 		if (!m_activityIsOpen)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityNotOpen));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityNotOpen));
 			return;
 		}
-		int num = m_playerContext.GamePlayer._0024bAe();
+		int num = m_playerContext.GamePlayer._0024dBe();
 		int value = ConfigDataLoader.Instance.GetConfigDataConfigableConst(323).Value;
 		if (num < value)
 		{
@@ -187,34 +187,34 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NewYearChallgeLimit));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_NewYearChallgeLimit));
 		}
 	}
 
-	private void OnDescriptionBtnClick(UIControllerBase _1)
+	private void OnDescriptionBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_ShilipoMiniGame);
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Clear();
 		Pause();
 		ReturnPrevUITask();
 	}
 
-	private void OnAchievementOpenBtnClick(UIControllerBase _1)
+	private void OnAchievementOpenBtnClick(UIControllerBase p1)
 	{
 		m_entryState = EntryState.ShowAchievement;
 		StartUpdatePipeLine();
 	}
 
-	private void ShowEntryUI(bool _1)
+	private void ShowEntryUI(bool p1)
 	{
 		GetXianJianActivityState();
 		if (m_activityIsOpen)
 		{
-			int num = m_playerContext.GamePlayer._0024bAe();
+			int num = m_playerContext.GamePlayer._0024dBe();
 			int value = ConfigDataLoader.Instance.GetConfigDataConfigableConst(323).Value;
 			m_mainController.UpdateGameNumTxt(value - num, value);
 		}
@@ -224,7 +224,7 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 		}
 		MiniGameShiLiPoHelper.UpdateXianJianShiLiPoChallengeRedPoint();
 		MiniGameShiLiPoHelper.UpdateShiLiPoIconRedPoint();
-		if (_1)
+		if (p1)
 		{
 			PlayUIProcess(m_mainController.CreateUIProcess("Entrance"));
 		}
@@ -247,17 +247,17 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 
 	private void UpdateAchievementViewData()
 	{
-		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024lxD(MissionType.MissionType_ShilipoGame).ToList();
+		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024nyD(MissionType.MissionType_ShilipoGame).ToList();
 		foreach (ILBGamePlayerProcessingMissionBase item in list)
 		{
-			if (item._0024tHe())
+			if (item._0024ije())
 			{
-				Debug.Log($"可领取成就： {ConfigDataUtils._0024MGb(item._0024RHe().TitleStrKey)}");
+				Debug.Log($"可领取成就： {ConfigDataUtils._0024Shb(item._0024Gje().TitleStrKey)}");
 			}
 		}
-		List<int> list2 = m_playerContext.GamePlayer._0024LxD().ToList();
+		List<int> p = m_playerContext.GamePlayer._0024NyD().ToList();
 		Debug.Log(list.Count.ToString());
-		m_mainController.UpdateAchievementView(list, list2);
+		m_mainController.UpdateAchievementView(list, p);
 		Debug.Log(list.Count.ToString());
 		m_mainController.RegisterRewardEvent(EventOnGetAchievementReward);
 	}
@@ -271,7 +271,7 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 
 	private void GetXianJianActivityState()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_ShilipoGame);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_ShilipoGame);
 		if (iLBOperationalActivityBase == null)
 		{
 			Debug.Log("仙剑活动 is null");
@@ -279,7 +279,7 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 		}
 		else
 		{
-			m_activityIsOpen = iLBOperationalActivityBase._0024VIe(m_playerContext.GetCurrServerTime()) && !iLBOperationalActivityBase._0024uIe(m_playerContext.GetCurrServerTime());
+			m_activityIsOpen = iLBOperationalActivityBase._0024Kke(m_playerContext.GetCurrServerTime()) && !iLBOperationalActivityBase._0024jke(m_playerContext.GetCurrServerTime());
 		}
 	}
 }

@@ -71,13 +71,13 @@ public sealed class ProTianDiZhanJiChallengeLevelDetailScoreInfo : IMessage<ProT
 	}
 
 	[DebuggerNonUserCode]
-	public ProTianDiZhanJiChallengeLevelDetailScoreInfo(ProTianDiZhanJiChallengeLevelDetailScoreInfo _1)
+	public ProTianDiZhanJiChallengeLevelDetailScoreInfo(ProTianDiZhanJiChallengeLevelDetailScoreInfo p1)
 		: this()
 	{
-		CharacterScoreInfos_ = _1.CharacterScoreInfos_.Clone();
-		KillMonsterScore_ = _1.KillMonsterScore_;
-		PickUpItemScore_ = _1.PickUpItemScore_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharacterScoreInfos_ = p1.CharacterScoreInfos_.Clone();
+		KillMonsterScore_ = p1.KillMonsterScore_;
+		PickUpItemScore_ = p1.PickUpItemScore_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProTianDiZhanJiChallengeLevelDetailScoreInfo : IMessage<ProT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTianDiZhanJiChallengeLevelDetailScoreInfo);
+		return Equals(p1 as ProTianDiZhanJiChallengeLevelDetailScoreInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTianDiZhanJiChallengeLevelDetailScoreInfo _1)
+	public bool Equals(ProTianDiZhanJiChallengeLevelDetailScoreInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!CharacterScoreInfos_.Equals(_1.CharacterScoreInfos_))
+		if (!CharacterScoreInfos_.Equals(p1.CharacterScoreInfos_))
 		{
 			return false;
 		}
-		if (KillMonsterScore != _1.KillMonsterScore)
+		if (KillMonsterScore != p1.KillMonsterScore)
 		{
 			return false;
 		}
-		if (PickUpItemScore != _1.PickUpItemScore)
+		if (PickUpItemScore != p1.PickUpItemScore)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProTianDiZhanJiChallengeLevelDetailScoreInfo : IMessage<ProT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		CharacterScoreInfos_.WriteTo(_1, _repeated_CharacterScoreInfos_codec);
+		CharacterScoreInfos_.WriteTo(p1, _repeated_CharacterScoreInfos_codec);
 		if (KillMonsterScore != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(KillMonsterScore);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(KillMonsterScore);
 		}
 		if (PickUpItemScore != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PickUpItemScore);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PickUpItemScore);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProTianDiZhanJiChallengeLevelDetailScoreInfo : IMessage<ProT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTianDiZhanJiChallengeLevelDetailScoreInfo _1)
+	public void MergeFrom(ProTianDiZhanJiChallengeLevelDetailScoreInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			CharacterScoreInfos_.Add(_1.CharacterScoreInfos_);
-			if (_1.KillMonsterScore != 0)
+			CharacterScoreInfos_.Add(p1.CharacterScoreInfos_);
+			if (p1.KillMonsterScore != 0)
 			{
-				KillMonsterScore = _1.KillMonsterScore;
+				KillMonsterScore = p1.KillMonsterScore;
 			}
-			if (_1.PickUpItemScore != 0)
+			if (p1.PickUpItemScore != 0)
 			{
-				PickUpItemScore = _1.PickUpItemScore;
+				PickUpItemScore = p1.PickUpItemScore;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				CharacterScoreInfos_.AddEntriesFrom(_1, _repeated_CharacterScoreInfos_codec);
+				CharacterScoreInfos_.AddEntriesFrom(p1, _repeated_CharacterScoreInfos_codec);
 				break;
 			case 16u:
-				KillMonsterScore = _1.ReadInt32();
+				KillMonsterScore = p1.ReadInt32();
 				break;
 			case 24u:
-				PickUpItemScore = _1.ReadInt32();
+				PickUpItemScore = p1.ReadInt32();
 				break;
 			}
 		}

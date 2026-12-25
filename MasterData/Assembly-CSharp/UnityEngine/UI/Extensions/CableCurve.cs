@@ -134,34 +134,34 @@ public class CableCurve
 		m_regen = true;
 	}
 
-	public CableCurve(Vector2[] _1)
+	public CableCurve(Vector2[] p1)
 	{
-		points = _1;
-		m_start = _1[0];
-		m_end = _1[1];
+		points = p1;
+		m_start = p1[0];
+		m_end = p1[1];
 		m_slack = 0.5f;
 		m_steps = 20;
 		m_regen = true;
 	}
 
-	public CableCurve(List<Vector2> _1)
+	public CableCurve(List<Vector2> p1)
 	{
-		points = _1.ToArray();
-		m_start = _1.get_Item(0);
-		m_end = _1.get_Item(1);
+		points = p1.ToArray();
+		m_start = p1.get_Item(0);
+		m_end = p1.get_Item(1);
 		m_slack = 0.5f;
 		m_steps = 20;
 		m_regen = true;
 	}
 
-	public CableCurve(CableCurve _1)
+	public CableCurve(CableCurve p1)
 	{
-		points = _1.Points();
-		m_start = _1.start;
-		m_end = _1.end;
-		m_slack = _1.slack;
-		m_steps = _1.steps;
-		m_regen = _1.regenPoints;
+		points = p1.Points();
+		m_start = p1.start;
+		m_end = p1.end;
+		m_slack = p1.slack;
+		m_steps = p1.steps;
+		m_regen = p1.regenPoints;
 	}
 
 	public Vector2[] Points()

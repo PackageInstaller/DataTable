@@ -47,11 +47,11 @@ public class EquipSeparatorHeroSyncUI : UIControllerBase
 		m_panelRight = GameObjectUtility.AddControllerToGameObject<EquipSeparatorHeroSyncSinglePanelUI>(m_panelR);
 	}
 
-	public void RefreshUI(StaticActor _1, EquipSeparatorType _1)
+	public void RefreshUI(StaticActor p1, EquipSeparatorType p2)
 	{
-		m_separatorStaticActor = _1;
-		m_equipSeparatorType = _1;
-		m_outSideStaticActor = GameStaticVar.gamePlayer._0024qmD(m_separatorStaticActor._0024MIC()) as StaticActor;
+		m_separatorStaticActor = p1;
+		m_equipSeparatorType = p2;
+		m_outSideStaticActor = GameStaticVar.gamePlayer._0024snD(m_separatorStaticActor._0024IJC()) as StaticActor;
 		m_panelLeft.RefreshUI(m_outSideStaticActor, m_skillDummyL, CharacterDetailDataType.Normal);
 		m_panelRight.RefreshUI(m_separatorStaticActor, m_skillDummyR, CharacterDetailDataType.EquipSeparator);
 	}

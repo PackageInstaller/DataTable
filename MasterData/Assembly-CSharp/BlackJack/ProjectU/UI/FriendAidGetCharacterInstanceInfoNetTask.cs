@@ -9,10 +9,10 @@ public sealed class FriendAidGetCharacterInstanceInfoNetTask : NetWorkTaskBase
 
 	private readonly int m_charId;
 
-	public FriendAidGetCharacterInstanceInfoNetTask(string _1, int _1)
+	public FriendAidGetCharacterInstanceInfoNetTask(string p1, int p2)
 	{
-		m_userId = _1;
-		m_charId = _1;
+		m_userId = p1;
+		m_charId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public sealed class FriendAidGetCharacterInstanceInfoNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendFriendAidGetCharacterInstanceInfoReq(m_userId, m_charId);
 	}
 
-	private void OnFriendAidGetCharacterInstanceInfo(int _1)
+	private void OnFriendAidGetCharacterInstanceInfo(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

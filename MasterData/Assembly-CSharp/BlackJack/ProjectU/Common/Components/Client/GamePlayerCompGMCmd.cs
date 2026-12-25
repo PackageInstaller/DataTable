@@ -6,159 +6,159 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompGMCmd : GamePlayerCompGMCmdBase, IGamePlayerCompGMCmd, IGamePlayerGMCmd, IGamePlayerGMCmdBase, IGamePlayerCompGMCmdBase, IGamePlayerComp
 {
-	private IGamePlayerCompBasicCtx _0024DDb;
+	private IGamePlayerCompBasicCtx _0024beb;
 
-	private IGamePlayerCompBattle _0024eDb;
+	private IGamePlayerCompBattle _0024Beb;
 
-	private IGamePlayerCompGuild _0024EDb;
+	private IGamePlayerCompGuild _0024ceb;
 
-	private IGamePlayerCompTearlessGate _0024fDb;
+	private IGamePlayerCompTearlessGate _0024Ceb;
 
-	private IGamePlayerCompFaBao _0024FDb;
+	private IGamePlayerCompFaBao _0024deb;
 
-	private IGamePlayerCompSelfBuildSect _0024gDb;
+	private IGamePlayerCompSelfBuildSect _0024Deb;
 
-	private IGamePlayerCompCharacter _0024GDb;
+	private IGamePlayerCompCharacter _0024eeb;
 
-	private IGamePlayerCompSouShen _0024hDb;
+	private IGamePlayerCompSouShen _0024Eeb;
 
 	protected IGamePlayerCompXiyou m_compXiyou;
 
-	private IGamePlayerCompEquipSeparator _0024HDb;
+	private IGamePlayerCompEquipSeparator _0024feb;
 
-	private IGamePlayerCompTaiWuXiShuai _0024iDb;
+	private IGamePlayerCompTaiWuXiShuai _0024Feb;
 
-	public GamePlayerCompGMCmd(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompGMCmd(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		_0024eDb = m_compBattleBase as IGamePlayerCompBattle;
-		_0024EDb = _0024fQB()._0024ypD<IGamePlayerCompGuild>("Guild");
-		_0024DDb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
-		_0024fDb = _0024fQB()._0024ypD<IGamePlayerCompTearlessGate>("TearlessGate");
-		_0024FDb = _0024fQB()._0024ypD<IGamePlayerCompFaBao>("FaBao");
-		_0024GDb = _0024fQB()._0024ypD<IGamePlayerCompCharacter>("Character");
-		_0024gDb = _0024fQB()._0024ypD<IGamePlayerCompSelfBuildSect>("SelfBuildSect");
-		_0024hDb = _0024fQB()._0024ypD<IGamePlayerCompSouShen>("SouShen");
-		m_compXiyou = _0024fQB()._0024ypD<IGamePlayerCompXiyou>("Xiyou");
-		_0024HDb = _0024fQB()._0024ypD<IGamePlayerCompEquipSeparator>("EquipSeparator");
-		_0024iDb = _0024fQB()._0024ypD<IGamePlayerCompTaiWuXiShuai>("TaiWuXiShuai");
+		_0024Beb = m_compBattleBase as IGamePlayerCompBattle;
+		_0024ceb = _0024NrB()._0024aQD<IGamePlayerCompGuild>("Guild");
+		_0024beb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtx>("BasicCtx");
+		_0024Ceb = _0024NrB()._0024aQD<IGamePlayerCompTearlessGate>("TearlessGate");
+		_0024deb = _0024NrB()._0024aQD<IGamePlayerCompFaBao>("FaBao");
+		_0024eeb = _0024NrB()._0024aQD<IGamePlayerCompCharacter>("Character");
+		_0024Deb = _0024NrB()._0024aQD<IGamePlayerCompSelfBuildSect>("SelfBuildSect");
+		_0024Eeb = _0024NrB()._0024aQD<IGamePlayerCompSouShen>("SouShen");
+		m_compXiyou = _0024NrB()._0024aQD<IGamePlayerCompXiyou>("Xiyou");
+		_0024feb = _0024NrB()._0024aQD<IGamePlayerCompEquipSeparator>("EquipSeparator");
+		_0024Feb = _0024NrB()._0024aQD<IGamePlayerCompTaiWuXiShuai>("TaiWuXiShuai");
 		return true;
 	}
 
-	protected override bool _0024dxd(out int _1)
+	protected override bool _0024fyd(out int p1)
 	{
-		_1 = 0;
-		return _0024EDb._0024mxd()?._0024SbC(_0024DDb._0024ojD(), m_command, m_paramList, m_paramStrDirt, out _1) ?? false;
+		p1 = 0;
+		return _0024ceb._0024oyd()?._0024NcC(_0024beb._0024qkD(), m_command, m_paramList, m_paramStrDirt, out p1) ?? false;
 	}
 
-	protected override bool _0024exd(out int _1)
+	protected override bool _0024gyd(out int p1)
 	{
 		if (m_paramList.Count < 1)
 		{
-			_1 = 4002;
+			p1 = 4002;
 			return false;
 		}
 		string[] array = m_paramList.get_Item(0).Split('|');
 		for (int i = 0; i < array.Length; i++)
 		{
-			if (int.TryParse(array[i], out var result) && !_0024eDb._0024wJd(result))
+			if (int.TryParse(array[i], out var result) && !_0024Beb._0024yKd(result))
 			{
-				_0024eDb._0024WJd(result);
-				_0024gQB("Complete Achievement:", result);
+				_0024Beb._0024YKd(result);
+				_0024OrB("Complete Achievement:", result);
 			}
 		}
-		_1 = 0;
+		p1 = 0;
 		return true;
 	}
 
-	protected override bool _0024Exd(out int _1)
+	protected override bool _0024Gyd(out int p1)
 	{
 		if (m_paramList.Count != 1)
 		{
-			_1 = 4002;
+			p1 = 4002;
 			return false;
 		}
 		bool result = false;
 		if (!bool.TryParse(m_paramList.get_Item(0), out result))
 		{
-			_1 = 4002;
+			p1 = 4002;
 			return false;
 		}
-		BattleBase battleFromContextByGM = _0024fQB()._0024zpD().GetBattleFromContextByGM();
+		BattleBase battleFromContextByGM = _0024NrB()._0024bQD().GetBattleFromContextByGM();
 		if (battleFromContextByGM == null)
 		{
-			_1 = 1045;
+			p1 = 1045;
 			return false;
 		}
 		if (!(battleFromContextByGM is Battle4SinglePlayer battle4SinglePlayer))
 		{
-			_1 = 1045;
+			p1 = 1045;
 			return false;
 		}
-		battleFromContextByGM._0024KDC(result);
-		foreach (BattleTeamBase item in battle4SinglePlayer._0024kUC(BattleTeamType.TeamBNpc))
+		battleFromContextByGM._0024FEC(result);
+		foreach (BattleTeamBase item in battle4SinglePlayer._0024KVC(BattleTeamType.TeamBNpc))
 		{
-			item._0024nHA(result);
+			item._0024BiA(result);
 		}
-		BattleRecord battleRecord = battle4SinglePlayer._0024vCd()._0024XAd();
+		BattleRecord battleRecord = battle4SinglePlayer._0024xDd()._0024YBd();
 		if (battleRecord != null)
 		{
 			battleRecord.m_playerControlNPCByGM = result;
 		}
-		_1 = 0;
+		p1 = 0;
 		return true;
 	}
 
-	protected override bool _0024fxd(out int _1)
+	protected override bool _0024hyd(out int p1)
 	{
-		if (!base._0024fxd(out _1))
+		if (!base._0024hyd(out p1))
 		{
 			return false;
 		}
-		_0024FDb._0024ewd(0)._0024qiB(PropertiesId.PropertiesId_HpMax_F, out var _2);
-		_0024gQB("[fabao] formation hpMax:{0}", _2);
+		_0024deb._0024gxd(0)._0024YIB(PropertiesId.PropertiesId_HpMax_F, out var p2);
+		_0024OrB("[fabao] formation hpMax:{0}", p2);
 		return true;
 	}
 
-	protected override bool _0024Fxd(out int _1)
+	protected override bool _0024Hyd(out int p1)
 	{
-		_1 = 0;
+		p1 = 0;
 		if (m_paramList.Count != 1)
 		{
-			_1 = 4002;
+			p1 = 4002;
 			return false;
 		}
-		int num = _0024hxB(0);
-		_0024GDb._0024Rud(num);
+		int p2 = _0024SXB(0);
+		_0024eeb._0024Tvd(p2);
 		return true;
 	}
 
-	protected override bool _0024gxd(out int _1)
+	protected override bool _0024iyd(out int p1)
 	{
-		_1 = 0;
+		p1 = 0;
 		if (m_paramList.Count != 1)
 		{
-			_1 = 4002;
+			p1 = 4002;
 			return false;
 		}
-		int num = _0024hxB(0);
-		SBSectDefenceInfo sBSectDefenceInfo = _0024gDb._0024TaD();
+		int num = _0024SXB(0);
+		SBSectDefenceInfo sBSectDefenceInfo = _0024Deb._0024VbD();
 		if (sBSectDefenceInfo == null || sBSectDefenceInfo.CityDefenceInfos == null)
 		{
-			_1 = 13603;
+			p1 = 13603;
 			return false;
 		}
 		if (!sBSectDefenceInfo.CityDefenceInfos.TryGetValue(num, out var value))
 		{
-			_1 = 13603;
+			p1 = 13603;
 			return false;
 		}
 		StringBuilder stringBuilder = new StringBuilder();
@@ -185,84 +185,84 @@ public class GamePlayerCompGMCmd : GamePlayerCompGMCmdBase, IGamePlayerCompGMCmd
 			stringBuilder.Append($"{organInfo.Id}:{organInfo.Position.X}:{organInfo.Position.Y}:{organInfo.Level}");
 			num2++;
 		}
-		_0024gQB(stringBuilder.ToString());
+		_0024OrB(stringBuilder.ToString());
 		return true;
 	}
 
-	protected override bool _0024Gxd(out int _1)
+	protected override bool _0024Iyd(out int p1)
 	{
-		_1 = 0;
+		p1 = 0;
 		if (m_paramList.Count != 1)
 		{
-			_1 = 4002;
+			p1 = 4002;
 			return false;
 		}
-		int num = _0024hxB(0);
-		_0024GDb._0024sud(num);
+		int p2 = _0024SXB(0);
+		_0024eeb._0024uvd(p2);
 		return true;
 	}
 
-	protected override bool _0024hxd(out int _1)
+	protected override bool _0024jyd(out int p1)
 	{
-		_1 = 0;
+		p1 = 0;
 		if (m_paramList.Count != 3)
 		{
-			_1 = 4002;
+			p1 = 4002;
 			return false;
 		}
-		int num = _0024hxB(0);
-		int num2 = _0024hxB(1);
-		int num3 = _0024hxB(2);
-		return _0024hDb._0024GbD(num, num2, num3, out _1);
+		int p2 = _0024SXB(0);
+		int p3 = _0024SXB(1);
+		int p4 = _0024SXB(2);
+		return _0024Eeb._0024IcD(p2, p3, p4, out p1);
 	}
 
-	protected override bool _0024Hxd(out int _1)
+	protected override bool _0024Jyd(out int p1)
 	{
 		if (m_paramList.Count != 2)
 		{
-			_1 = 4002;
+			p1 = 4002;
 			return false;
 		}
-		int num = _0024hxB(0);
-		int num2 = _0024hxB(1);
-		_1 = 0;
-		m_compXiyou._0024JeD(num, num2);
+		int p2 = _0024SXB(0);
+		int p3 = _0024SXB(1);
+		p1 = 0;
+		m_compXiyou._0024LfD(p2, p3);
 		return true;
 	}
 
-	protected override bool _0024ixd(out int _1)
+	protected override bool _0024kyd(out int p1)
 	{
-		_1 = 0;
+		p1 = 0;
 		if (m_paramList.Count != 4)
 		{
-			_1 = 4002;
+			p1 = 4002;
 			return false;
 		}
-		EquipSeparatorType equipSeparatorType = (EquipSeparatorType)_0024hxB(0);
-		int num = _0024hxB(1);
-		int num2 = _0024hxB(2);
-		int num3 = _0024hxB(3);
-		_0024HDb._0024RVd(equipSeparatorType, num, num2, num3);
+		EquipSeparatorType p2 = (EquipSeparatorType)_0024SXB(0);
+		int p3 = _0024SXB(1);
+		int p4 = _0024SXB(2);
+		int p5 = _0024SXB(3);
+		_0024feb._0024TWd(p2, p3, p4, p5);
 		return true;
 	}
 
-	protected override bool _0024Ixd(out int _1)
+	protected override bool _0024Kyd(out int p1)
 	{
 		if (m_paramList.Count != 1)
 		{
-			_1 = 4002;
+			p1 = 4002;
 			return false;
 		}
 		if (!int.TryParse(m_paramList.get_Item(0), out var result))
 		{
-			_1 = 4002;
+			p1 = 4002;
 			return false;
 		}
-		if (_0024iDb == null)
+		if (_0024Feb == null)
 		{
-			_1 = 4001;
+			p1 = 4001;
 			return false;
 		}
-		return _0024iDb._0024efe(result, out _1);
+		return _0024Feb._0024Mge(result, out p1);
 	}
 }

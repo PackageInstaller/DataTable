@@ -242,24 +242,24 @@ public sealed class ProSBSectChallengeInfo : IMessage<ProSBSectChallengeInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectChallengeInfo(ProSBSectChallengeInfo _1)
+	public ProSBSectChallengeInfo(ProSBSectChallengeInfo p1)
 		: this()
 	{
-		InstanceId_ = _1.InstanceId_;
-		DefenderInfo_ = ((_1.DefenderInfo_ != null) ? _1.DefenderInfo_.Clone() : null);
-		DefenderSummaryInfo_ = ((_1.DefenderSummaryInfo_ != null) ? _1.DefenderSummaryInfo_.Clone() : null);
-		Status_ = _1.Status_;
-		StatusTimeoutTime_ = _1.StatusTimeoutTime_;
-		MyForce_ = _1.MyForce_;
-		OtherForce_ = _1.OtherForce_;
-		GetTotalMorale_ = _1.GetTotalMorale_;
-		GetTotalReputation_ = _1.GetTotalReputation_;
-		DeadCharIds_ = _1.DeadCharIds_.Clone();
-		CityChallengeInfos_ = _1.CityChallengeInfos_.Clone();
-		RewardRecords_ = _1.RewardRecords_.Clone();
-		FromRevengeId_ = _1.FromRevengeId_;
-		BattleTimes_ = _1.BattleTimes_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceId_ = p1.InstanceId_;
+		DefenderInfo_ = ((p1.DefenderInfo_ != null) ? p1.DefenderInfo_.Clone() : null);
+		DefenderSummaryInfo_ = ((p1.DefenderSummaryInfo_ != null) ? p1.DefenderSummaryInfo_.Clone() : null);
+		Status_ = p1.Status_;
+		StatusTimeoutTime_ = p1.StatusTimeoutTime_;
+		MyForce_ = p1.MyForce_;
+		OtherForce_ = p1.OtherForce_;
+		GetTotalMorale_ = p1.GetTotalMorale_;
+		GetTotalReputation_ = p1.GetTotalReputation_;
+		DeadCharIds_ = p1.DeadCharIds_.Clone();
+		CityChallengeInfos_ = p1.CityChallengeInfos_.Clone();
+		RewardRecords_ = p1.RewardRecords_.Clone();
+		FromRevengeId_ = p1.FromRevengeId_;
+		BattleTimes_ = p1.BattleTimes_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -269,79 +269,79 @@ public sealed class ProSBSectChallengeInfo : IMessage<ProSBSectChallengeInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectChallengeInfo);
+		return Equals(p1 as ProSBSectChallengeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectChallengeInfo _1)
+	public bool Equals(ProSBSectChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (!object.Equals(DefenderInfo, _1.DefenderInfo))
+		if (!object.Equals(DefenderInfo, p1.DefenderInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(DefenderSummaryInfo, _1.DefenderSummaryInfo))
+		if (!object.Equals(DefenderSummaryInfo, p1.DefenderSummaryInfo))
 		{
 			return false;
 		}
-		if (Status != _1.Status)
+		if (Status != p1.Status)
 		{
 			return false;
 		}
-		if (StatusTimeoutTime != _1.StatusTimeoutTime)
+		if (StatusTimeoutTime != p1.StatusTimeoutTime)
 		{
 			return false;
 		}
-		if (MyForce != _1.MyForce)
+		if (MyForce != p1.MyForce)
 		{
 			return false;
 		}
-		if (OtherForce != _1.OtherForce)
+		if (OtherForce != p1.OtherForce)
 		{
 			return false;
 		}
-		if (GetTotalMorale != _1.GetTotalMorale)
+		if (GetTotalMorale != p1.GetTotalMorale)
 		{
 			return false;
 		}
-		if (GetTotalReputation != _1.GetTotalReputation)
+		if (GetTotalReputation != p1.GetTotalReputation)
 		{
 			return false;
 		}
-		if (!DeadCharIds_.Equals(_1.DeadCharIds_))
+		if (!DeadCharIds_.Equals(p1.DeadCharIds_))
 		{
 			return false;
 		}
-		if (!CityChallengeInfos_.Equals(_1.CityChallengeInfos_))
+		if (!CityChallengeInfos_.Equals(p1.CityChallengeInfos_))
 		{
 			return false;
 		}
-		if (!RewardRecords_.Equals(_1.RewardRecords_))
+		if (!RewardRecords_.Equals(p1.RewardRecords_))
 		{
 			return false;
 		}
-		if (FromRevengeId != _1.FromRevengeId)
+		if (FromRevengeId != p1.FromRevengeId)
 		{
 			return false;
 		}
-		if (BattleTimes != _1.BattleTimes)
+		if (BattleTimes != p1.BattleTimes)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -409,69 +409,69 @@ public sealed class ProSBSectChallengeInfo : IMessage<ProSBSectChallengeInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(InstanceId);
 		}
 		if (DefenderInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(DefenderInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(DefenderInfo);
 		}
 		if (DefenderSummaryInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(DefenderSummaryInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(DefenderSummaryInfo);
 		}
 		if (Status != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Status);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Status);
 		}
 		if (StatusTimeoutTime != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt64(StatusTimeoutTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt64(StatusTimeoutTime);
 		}
 		if (MyForce != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MyForce);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MyForce);
 		}
 		if (OtherForce != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(OtherForce);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(OtherForce);
 		}
 		if (GetTotalMorale != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(GetTotalMorale);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(GetTotalMorale);
 		}
 		if (GetTotalReputation != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(GetTotalReputation);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(GetTotalReputation);
 		}
-		DeadCharIds_.WriteTo(_1, _repeated_DeadCharIds_codec);
-		CityChallengeInfos_.WriteTo(_1, _repeated_CityChallengeInfos_codec);
-		RewardRecords_.WriteTo(_1, _repeated_RewardRecords_codec);
+		DeadCharIds_.WriteTo(p1, _repeated_DeadCharIds_codec);
+		CityChallengeInfos_.WriteTo(p1, _repeated_CityChallengeInfos_codec);
+		RewardRecords_.WriteTo(p1, _repeated_RewardRecords_codec);
 		if (FromRevengeId != 0L)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteUInt64(FromRevengeId);
+			p1.WriteRawTag(104);
+			p1.WriteUInt64(FromRevengeId);
 		}
 		if (BattleTimes != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(BattleTimes);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(BattleTimes);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -534,131 +534,131 @@ public sealed class ProSBSectChallengeInfo : IMessage<ProSBSectChallengeInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectChallengeInfo _1)
+	public void MergeFrom(ProSBSectChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.InstanceId != 0L)
+		if (p1.InstanceId != 0L)
 		{
-			InstanceId = _1.InstanceId;
+			InstanceId = p1.InstanceId;
 		}
-		if (_1.DefenderInfo_ != null)
+		if (p1.DefenderInfo_ != null)
 		{
 			if (DefenderInfo_ == null)
 			{
 				DefenderInfo_ = new ProSBSectDefenceInfo();
 			}
-			DefenderInfo.MergeFrom(_1.DefenderInfo);
+			DefenderInfo.MergeFrom(p1.DefenderInfo);
 		}
-		if (_1.DefenderSummaryInfo_ != null)
+		if (p1.DefenderSummaryInfo_ != null)
 		{
 			if (DefenderSummaryInfo_ == null)
 			{
 				DefenderSummaryInfo_ = new ProSBSectDefencePlayerSummaryInfo();
 			}
-			DefenderSummaryInfo.MergeFrom(_1.DefenderSummaryInfo);
+			DefenderSummaryInfo.MergeFrom(p1.DefenderSummaryInfo);
 		}
-		if (_1.Status != 0)
+		if (p1.Status != 0)
 		{
-			Status = _1.Status;
+			Status = p1.Status;
 		}
-		if (_1.StatusTimeoutTime != 0L)
+		if (p1.StatusTimeoutTime != 0L)
 		{
-			StatusTimeoutTime = _1.StatusTimeoutTime;
+			StatusTimeoutTime = p1.StatusTimeoutTime;
 		}
-		if (_1.MyForce != 0)
+		if (p1.MyForce != 0)
 		{
-			MyForce = _1.MyForce;
+			MyForce = p1.MyForce;
 		}
-		if (_1.OtherForce != 0)
+		if (p1.OtherForce != 0)
 		{
-			OtherForce = _1.OtherForce;
+			OtherForce = p1.OtherForce;
 		}
-		if (_1.GetTotalMorale != 0)
+		if (p1.GetTotalMorale != 0)
 		{
-			GetTotalMorale = _1.GetTotalMorale;
+			GetTotalMorale = p1.GetTotalMorale;
 		}
-		if (_1.GetTotalReputation != 0)
+		if (p1.GetTotalReputation != 0)
 		{
-			GetTotalReputation = _1.GetTotalReputation;
+			GetTotalReputation = p1.GetTotalReputation;
 		}
-		DeadCharIds_.Add(_1.DeadCharIds_);
-		CityChallengeInfos_.Add(_1.CityChallengeInfos_);
-		RewardRecords_.Add(_1.RewardRecords_);
-		if (_1.FromRevengeId != 0L)
+		DeadCharIds_.Add(p1.DeadCharIds_);
+		CityChallengeInfos_.Add(p1.CityChallengeInfos_);
+		RewardRecords_.Add(p1.RewardRecords_);
+		if (p1.FromRevengeId != 0L)
 		{
-			FromRevengeId = _1.FromRevengeId;
+			FromRevengeId = p1.FromRevengeId;
 		}
-		if (_1.BattleTimes != 0)
+		if (p1.BattleTimes != 0)
 		{
-			BattleTimes = _1.BattleTimes;
+			BattleTimes = p1.BattleTimes;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			case 18u:
 				if (DefenderInfo_ == null)
 				{
 					DefenderInfo_ = new ProSBSectDefenceInfo();
 				}
-				_1.ReadMessage(DefenderInfo_);
+				p1.ReadMessage(DefenderInfo_);
 				break;
 			case 26u:
 				if (DefenderSummaryInfo_ == null)
 				{
 					DefenderSummaryInfo_ = new ProSBSectDefencePlayerSummaryInfo();
 				}
-				_1.ReadMessage(DefenderSummaryInfo_);
+				p1.ReadMessage(DefenderSummaryInfo_);
 				break;
 			case 32u:
-				Status = _1.ReadInt32();
+				Status = p1.ReadInt32();
 				break;
 			case 40u:
-				StatusTimeoutTime = _1.ReadInt64();
+				StatusTimeoutTime = p1.ReadInt64();
 				break;
 			case 48u:
-				MyForce = _1.ReadInt32();
+				MyForce = p1.ReadInt32();
 				break;
 			case 56u:
-				OtherForce = _1.ReadInt32();
+				OtherForce = p1.ReadInt32();
 				break;
 			case 64u:
-				GetTotalMorale = _1.ReadInt32();
+				GetTotalMorale = p1.ReadInt32();
 				break;
 			case 72u:
-				GetTotalReputation = _1.ReadInt32();
+				GetTotalReputation = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
-				DeadCharIds_.AddEntriesFrom(_1, _repeated_DeadCharIds_codec);
+				DeadCharIds_.AddEntriesFrom(p1, _repeated_DeadCharIds_codec);
 				break;
 			case 90u:
-				CityChallengeInfos_.AddEntriesFrom(_1, _repeated_CityChallengeInfos_codec);
+				CityChallengeInfos_.AddEntriesFrom(p1, _repeated_CityChallengeInfos_codec);
 				break;
 			case 98u:
-				RewardRecords_.AddEntriesFrom(_1, _repeated_RewardRecords_codec);
+				RewardRecords_.AddEntriesFrom(p1, _repeated_RewardRecords_codec);
 				break;
 			case 104u:
-				FromRevengeId = _1.ReadUInt64();
+				FromRevengeId = p1.ReadUInt64();
 				break;
 			case 112u:
-				BattleTimes = _1.ReadInt32();
+				BattleTimes = p1.ReadInt32();
 				break;
 			}
 		}

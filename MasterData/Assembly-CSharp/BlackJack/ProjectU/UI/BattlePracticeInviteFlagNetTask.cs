@@ -7,9 +7,9 @@ public sealed class BattlePracticeInviteFlagNetTask : NetWorkTaskBase
 {
 	private bool m_accept;
 
-	public BattlePracticeInviteFlagNetTask(bool _1)
+	public BattlePracticeInviteFlagNetTask(bool p1)
 	{
-		m_accept = _1;
+		m_accept = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,7 +33,7 @@ public sealed class BattlePracticeInviteFlagNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendArenaBattleInvitationFlagSetReq(m_accept);
 	}
 
-	protected void OnBattlePracticeDeclineAck(bool _1)
+	protected void OnBattlePracticeDeclineAck(bool p1)
 	{
 		OnTransactionComplete();
 	}

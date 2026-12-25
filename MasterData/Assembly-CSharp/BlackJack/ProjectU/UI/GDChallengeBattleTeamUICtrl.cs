@@ -60,27 +60,27 @@ public class GDChallengeBattleTeamUICtrl : UIControllerBase
 		m_teamButton.onClick.AddListener(OnTeamClick);
 	}
 
-	public void Init(GameObject _1)
+	public void Init(GameObject p1)
 	{
-		m_heroPrefab = _1;
+		m_heroPrefab = p1;
 	}
 
-	public void UpdateView(GDTribulationBattleRecordInfo _1, int _1, int _1, int _1)
+	public void UpdateView(GDTribulationBattleRecordInfo p1, int p2, int p3, int p4)
 	{
 		foreach (GDChallengeBattleTeamHeroUICtrl heroCtrl in m_heroCtrls)
 		{
-			heroCtrl.SetActiveSafely(_1: false);
+			heroCtrl.SetActiveSafely(p2: false);
 		}
-		m_recordInfo = _1;
-		string text = ((_1 == null) ? "Empty" : "Normal");
-		m_mainStateCtrl.SetToUIStateExtra(text, false, false);
-		if (_1 != null)
+		m_recordInfo = p1;
+		string p5 = ((p1 == null) ? "Empty" : "Normal");
+		m_mainStateCtrl.SetToUIStateExtra(p5, p2: false, p3: false);
+		if (p1 != null)
 		{
-			int count = _1.CharInfos.Count;
+			int count = p1.CharInfos.Count;
 			int count2 = m_heroCtrls.Count;
 			for (int i = 0; i < count; i++)
 			{
-				CharSimpleInfo charSimpleInfo = _1.CharInfos.get_Item(i);
+				CharSimpleInfo charSimpleInfo = p1.CharInfos.get_Item(i);
 				GDChallengeBattleTeamHeroUICtrl gDChallengeBattleTeamHeroUICtrl = m_heroCtrls.GetValueSafely(i);
 				if (i >= count2 || gDChallengeBattleTeamHeroUICtrl == null)
 				{
@@ -94,11 +94,11 @@ public class GDChallengeBattleTeamUICtrl : UIControllerBase
 						m_heroCtrls.set_Item(i, gDChallengeBattleTeamHeroUICtrl);
 					}
 				}
-				gDChallengeBattleTeamHeroUICtrl.SetActiveSafely(_1: true);
-				gDChallengeBattleTeamHeroUICtrl.UpdateView(charSimpleInfo, _1.SPCharIds.ContainsKey(charSimpleInfo.CharId));
+				gDChallengeBattleTeamHeroUICtrl.SetActiveSafely(p2: true);
+				gDChallengeBattleTeamHeroUICtrl.UpdateView(charSimpleInfo, p1.SPCharIds.ContainsKey(charSimpleInfo.CharId));
 			}
-			m_passCountText.SetTextSafely(string.Format(StringTableId.StringTableId_GDTurnCont.GetString(), _1.TurnCount));
-			m_battleDiffState2.SetToUIStateExtra(_1 switch
+			m_passCountText.SetTextSafely(string.Format(StringTableId.StringTableId_GDTurnCont.GetString(), p1.TurnCount));
+			m_battleDiffState2.SetToUIStateExtra(p4 switch
 			{
 				2 => "Hard", 
 				1 => "Normal", 
@@ -107,21 +107,21 @@ public class GDChallengeBattleTeamUICtrl : UIControllerBase
 		}
 		else
 		{
-			string text2;
-			if (_1 > 0)
+			string text;
+			if (p2 > 0)
 			{
-				text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TeamName);
-				StringTableId stringTableId = ((_1 == 1) ? StringTableId.StringTableId_PeakArenaReplayRound2 : StringTableId.StringTableId_PeakArenaReplayRound3);
-				text2 += ConfigDataUtils._0024nGb(stringTableId);
+				text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TeamName);
+				StringTableId p6 = ((p2 == 1) ? StringTableId.StringTableId_PeakArenaReplayRound2 : StringTableId.StringTableId_PeakArenaReplayRound3);
+				text += ConfigDataUtils._0024thb(p6);
 			}
 			else
 			{
-				text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GDTBattleTeamTip);
+				text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GDTBattleTeamTip);
 			}
-			m_battleIndexText.SetTextSafely(string.Format(StringTableId.StringTableId_GDTBattleIdx.GetString(), _1 + 1));
-			m_battleSceneLevelText.SetTextSafely(_1);
-			m_emptyText.SetTextSafely(text2);
-			m_battleDiffState.SetToUIStateExtra(_1 switch
+			m_battleIndexText.SetTextSafely(string.Format(StringTableId.StringTableId_GDTBattleIdx.GetString(), p2 + 1));
+			m_battleSceneLevelText.SetTextSafely(p3);
+			m_emptyText.SetTextSafely(text);
+			m_battleDiffState.SetToUIStateExtra(p4 switch
 			{
 				2 => "Hard", 
 				1 => "Normal", 

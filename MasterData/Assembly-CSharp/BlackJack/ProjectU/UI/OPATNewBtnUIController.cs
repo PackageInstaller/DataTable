@@ -25,17 +25,17 @@ public class OPATNewBtnUIController : MonoBehaviour
 		m_redMark = transform.Find("Detail/RedMark").gameObject;
 	}
 
-	public void UpdateInfo(ILBOperationalActivityBase _1)
+	public void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		ActivityInstanceId = _1?._0024PIe() ?? 0;
-		m_redMark.SetActiveSafely(OperateActivityUIUtil.HaveRedPoint(_1));
+		ActivityInstanceId = p1?._0024Eke() ?? 0;
+		m_redMark.SetActiveSafely(OperateActivityUIUtil.HaveRedPoint(p1));
 		OPATNewBtnBGUIController.UpdateStateCtrls(m_statePosCtrl, m_stateSizeCtrl, transform.GetSiblingIndex());
-		OPATNewBtnBGUIController.UpdateTitle(m_titleTxt, _1);
+		OPATNewBtnBGUIController.UpdateTitle(m_titleTxt, p1);
 	}
 
-	public void UpdateSelect(ILBOperationalActivityBase _1)
+	public void UpdateSelect(ILBOperationalActivityBase p1)
 	{
-		bool active = _1 != null && _1._0024PIe() == ActivityInstanceId;
+		bool active = p1 != null && p1._0024Eke() == ActivityInstanceId;
 		m_stateSizeCtrl.gameObject.SetActive(active);
 	}
 }

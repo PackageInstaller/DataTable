@@ -19,10 +19,10 @@ public class AppointInfoRewardItemCtrl : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_text;
 
-	public void SetItemInfo(BagItem _1, bool _1 = true)
+	public void SetItemInfo(BagItem p1, bool p2 = true)
 	{
-		m_iconCtrl.SetItemInfo(_1, _1);
-		m_text.SetActiveSafely(_1: false);
+		m_iconCtrl.SetItemInfo(p1, p2);
+		m_text.SetActiveSafely(p2: false);
 	}
 
 	protected override void OnBindFiledsCompleted()

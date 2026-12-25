@@ -93,7 +93,7 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		{
 			if (string.IsNullOrEmpty(m_format1))
 			{
-				m_format1 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateMissionTip1);
+				m_format1 = ConfigDataUtils._0024thb(StringTableId.StringTableId_TearlessGateMissionTip1);
 			}
 			return m_format1;
 		}
@@ -105,7 +105,7 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		{
 			if (string.IsNullOrEmpty(m_format2))
 			{
-				m_format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Format_DayHourMinute);
+				m_format2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Format_DayHourMinute);
 			}
 			return m_format2;
 		}
@@ -117,7 +117,7 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		{
 			if (string.IsNullOrEmpty(m_format3))
 			{
-				m_format3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Format_HourMinute);
+				m_format3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Format_HourMinute);
 			}
 			return m_format3;
 		}
@@ -129,7 +129,7 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		{
 			if (string.IsNullOrEmpty(m_format4))
 			{
-				m_format4 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Format_Minute);
+				m_format4 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Format_Minute);
 			}
 			return m_format4;
 		}
@@ -141,7 +141,7 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		{
 			if (string.IsNullOrEmpty(m_format5))
 			{
-				m_format5 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Format_DayHour);
+				m_format5 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Format_DayHour);
 			}
 			return m_format5;
 		}
@@ -151,26 +151,26 @@ public class FlopGameMissionUICtrl : UIControllerBase
 
 	public event Action<FlopGameMissionTabBarGroup> EventOnDarkTabBarClicked;
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[FlopGameMissionUICtrl] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[FlopGameMissionUICtrl] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[FlopGameMissionUICtrl] {_1}");
+			Debug.Log($"[FlopGameMissionUICtrl] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[FlopGameMissionUICtrl] {_1}");
+		Debug.LogWarning($"[FlopGameMissionUICtrl] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[FlopGameMissionUICtrl] {_1}");
+		Debug.LogError($"[FlopGameMissionUICtrl] {p1}");
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -219,27 +219,27 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<FlopGameMissionCard>(m_missionItemPrefab);
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
-		m_RootOfPrefabs.SetActiveSafely(_1: false);
-		m_missionItemPrefab.SetActiveSafely(_1: true);
+		m_RootOfPrefabs.SetActiveSafely(p2: false);
+		m_missionItemPrefab.SetActiveSafely(p2: true);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (_1 == "MissionItemPool")
+		if (p1 == "MissionItemPool")
 		{
-			ScrollItemBaseUIController component = _1.GetComponent<ScrollItemBaseUIController>();
-			FlopGameMissionCard component2 = _1.GetComponent<FlopGameMissionCard>();
-			bool flag = false;
-			component.Init(component2, flag);
+			ScrollItemBaseUIController component = p2.GetComponent<ScrollItemBaseUIController>();
+			FlopGameMissionCard component2 = p2.GetComponent<FlopGameMissionCard>();
+			bool p3 = false;
+			component.Init(component2, p3);
 			component.EventOnUIItemNeedFill = OnMissionCardNeedFill;
 		}
 	}
 
-	private void OnMissionCardNeedFill(UIControllerBase _1)
+	private void OnMissionCardNeedFill(UIControllerBase p1)
 	{
-		FlopGameMissionCard flopGameMissionCard = _1 as FlopGameMissionCard;
-		flopGameMissionCard.Initlize("FlopGameMissionCard", _1: true);
-		int itemIndex = _1.gameObject.GetComponent<ScrollItemBaseUIController>().ItemIndex;
+		FlopGameMissionCard flopGameMissionCard = p1 as FlopGameMissionCard;
+		flopGameMissionCard.Initlize("FlopGameMissionCard", p2: true);
+		int itemIndex = p1.gameObject.GetComponent<ScrollItemBaseUIController>().ItemIndex;
 		if (m_missionCfgs.IsIndexValid(itemIndex))
 		{
 			ConfigDataMissionInfo configDataMissionInfo = m_missionCfgs.get_Item(itemIndex);
@@ -253,23 +253,23 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnMissionCardGetRewardBtnClicked(UIControllerBase _1)
+	private void OnMissionCardGetRewardBtnClicked(UIControllerBase p1)
 	{
-		FlopGameMissionCard flopGameMissionCard = _1 as FlopGameMissionCard;
+		FlopGameMissionCard flopGameMissionCard = p1 as FlopGameMissionCard;
 		int missionId = flopGameMissionCard.MissionConfigId;
 		if (missionId <= 0)
 		{
 			LogError("Can't click getRewardBtn! missionId " + missionId);
 			return;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = PlayerContext.GamePlayer._0024mxD(missionId);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = PlayerContext.GamePlayer._0024oyD(missionId);
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			if (iLBGamePlayerProcessingMissionBase._0024tHe())
+			if (iLBGamePlayerProcessingMissionBase._0024ije())
 			{
-				if (PlayerContext.GamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
+				if (PlayerContext.GamePlayer._0024pYD(iLBGamePlayerProcessingMissionBase))
 				{
-					MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
+					MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
 					{
 						MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = new MissionCompletedConfirmReqNetTask(missionId);
 						missionCompletedConfirmReqNetTask2.EventOnStop += OnMissionCompletedConfirmResp;
@@ -288,15 +288,15 @@ public class FlopGameMissionUICtrl : UIControllerBase
 				TipWindowUITask.ShowTipWindow(4605, TipWindowUITask.TipType.Normal);
 			}
 		}
-		else if (!PlayerContext.GamePlayer._0024rxD(missionId))
+		else if (!PlayerContext.GamePlayer._0024tyD(missionId))
 		{
 			TipWindowUITask.ShowTipWindow(4605, TipWindowUITask.TipType.Normal);
 		}
 	}
 
-	private void OnMissionCompletedConfirmResp(Task _1)
+	private void OnMissionCompletedConfirmResp(Task p1)
 	{
-		if (!(_1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
+		if (!(p1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
 		{
 			Debug.LogError("MissionCompletedConfirmReqNetTask == null");
 			return;
@@ -312,10 +312,10 @@ public class FlopGameMissionUICtrl : UIControllerBase
 			{
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask.Rewards);
 			}
-			else if (GameStaticVar.gamePlayer._0024nXD(missionCompletedConfirmReqNetTask.MissionInfo))
+			else if (GameStaticVar.gamePlayer._0024pYD(missionCompletedConfirmReqNetTask.MissionInfo))
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(PlayerContext.GamePlayer._0024SXD(missionCompletedConfirmReqNetTask.MissionInfo._0024SHe()), out var _2);
-				ShowRewardUITask.StartUITask(_2);
+				CommonLogicUtil.ConvertDropIdToBagItemBase(PlayerContext.GamePlayer._0024UYD(missionCompletedConfirmReqNetTask.MissionInfo._0024Hje()), out var p2);
+				ShowRewardUITask.StartUITask(p2);
 			}
 		}
 		else
@@ -328,46 +328,46 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnDarkTabBarClicked(FlopGameMissionTabBarGroup _1)
+	private void OnDarkTabBarClicked(FlopGameMissionTabBarGroup p1)
 	{
 		if (EventOnDarkTabBarClicked != null)
 		{
-			EventOnDarkTabBarClicked(_1);
+			EventOnDarkTabBarClicked(p1);
 		}
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void ShowAsWeeklyMissionTab()
 	{
-		m_missionCfgs = FlopGameMissionUIHelper.GetFlopGameWeeklyMissionConfigs(_1: true);
+		m_missionCfgs = FlopGameMissionUIHelper.GetFlopGameWeeklyMissionConfigs(p1: true);
 		RefreshTabPanel(FlopGameMissionTab.WeeklyMissionTab);
 		RefreshMissionCards(m_missionCfgs);
 	}
 
-	public void RefreshTabPanel(FlopGameMissionTab _1)
+	public void RefreshTabPanel(FlopGameMissionTab p1)
 	{
-		RefreshTabBars(_1);
-		if (_1 == FlopGameMissionTab.WeeklyMissionTab)
+		RefreshTabBars(p1);
+		if (p1 == FlopGameMissionTab.WeeklyMissionTab)
 		{
 			m_titleGroupStateCtrl.SetToUIStateExtra("WeeklyMission");
-			RefreshWeeklyTime(_1: true);
+			RefreshWeeklyTime(p1: true);
 		}
-		if (_1 != FlopGameMissionTab.WeeklyMissionTab)
+		if (p1 != FlopGameMissionTab.WeeklyMissionTab)
 		{
 			StopDoWeeklyTimeUpdate();
 		}
 	}
 
-	public void RefreshTabBars(FlopGameMissionTab _1)
+	public void RefreshTabBars(FlopGameMissionTab p1)
 	{
 		foreach (FlopGameMissionTabBarGroup tabBarGroup in m_tabBarGroups)
 		{
-			if (tabBarGroup.Tab == _1)
+			if (tabBarGroup.Tab == p1)
 			{
 				tabBarGroup.Select();
 			}
@@ -380,19 +380,19 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		}
 	}
 
-	public void RefreshMissionCards(List<ConfigDataMissionInfo> _1)
+	public void RefreshMissionCards(List<ConfigDataMissionInfo> p1)
 	{
-		int totalCount = _1?.Count ?? 0;
+		int totalCount = p1?.Count ?? 0;
 		m_loopScrollRect.totalCount = totalCount;
 		m_loopScrollRect.RefillCells();
 	}
 
-	public FlopGameMissionCard FindMissionCardByIndex(int _1)
+	public FlopGameMissionCard FindMissionCardByIndex(int p1)
 	{
 		foreach (GameObject item in m_loopScrollRect.GetActiveGameObjectListInContext())
 		{
 			ScrollItemBaseUIController component = item.GetComponent<ScrollItemBaseUIController>();
-			if ((bool)component && component.ItemIndex == _1)
+			if ((bool)component && component.ItemIndex == p1)
 			{
 				return item.GetComponent<FlopGameMissionCard>();
 			}
@@ -400,10 +400,10 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		return null;
 	}
 
-	public void RefreshWeeklyTime(bool _1)
+	public void RefreshWeeklyTime(bool p1)
 	{
 		StopDoWeeklyTimeUpdate();
-		if (_1 && gameObject.activeInHierarchy)
+		if (p1 && gameObject.activeInHierarchy)
 		{
 			m_doWeeklyTimeUpdate = DoWeeklyTimeUpdate();
 			StartCoroutine(m_doWeeklyTimeUpdate);
@@ -420,7 +420,7 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		if (playerContext != null)
 		{
 			DateTime currServerTime = playerContext.GetCurrServerTime();
-			DateTime dateTime = UnnaturalTimeCalculator._0024xMb(currServerTime);
+			DateTime dateTime = UnnaturalTimeCalculator._0024dNb(currServerTime);
 			SetWeeklyRefreshTips(dateTime);
 			SetWeeklyRemainTime(dateTime - currServerTime);
 		}
@@ -451,20 +451,20 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		}
 	}
 
-	public void SetWeeklyRefreshTips(DateTime _1)
+	public void SetWeeklyRefreshTips(DateTime p1)
 	{
-		string weeklyRefreshTipsRaw = string.Format(FormatOfWeeklyRefreshTips, _1.Month, _1.Day);
+		string weeklyRefreshTipsRaw = string.Format(FormatOfWeeklyRefreshTips, p1.Month, p1.Day);
 		SetWeeklyRefreshTipsRaw(weeklyRefreshTipsRaw);
 	}
 
-	public void SetWeeklyRefreshTipsRaw(string _1)
+	public void SetWeeklyRefreshTipsRaw(string p1)
 	{
-		m_txtWeeklyRefreshTips.SetTextSafely(_1);
+		m_txtWeeklyRefreshTips.SetTextSafely(p1);
 	}
 
-	public void SetWeeklyRemainTime(TimeSpan _1)
+	public void SetWeeklyRemainTime(TimeSpan p1)
 	{
-		int num = Mathf.CeilToInt((float)_1.TotalMinutes);
+		int num = Mathf.CeilToInt((float)p1.TotalMinutes);
 		string weeklyRemainTimeRaw;
 		if (num <= 0)
 		{
@@ -491,8 +491,8 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		SetWeeklyRemainTimeRaw(weeklyRemainTimeRaw);
 	}
 
-	public void SetWeeklyRemainTimeRaw(string _1)
+	public void SetWeeklyRemainTimeRaw(string p1)
 	{
-		m_txtWeeklyRemainTime.SetTextSafely(_1);
+		m_txtWeeklyRemainTime.SetTextSafely(p1);
 	}
 }

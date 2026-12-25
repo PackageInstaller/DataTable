@@ -9,9 +9,9 @@ public sealed class ConfigDataMd5Statis : Singleton<ConfigDataMd5Statis>
 
 	private IDictionary<string, string> m_fileName2Md5s = new Dictionary<string, string>();
 
-	public void Init(string _1)
+	public void Init(string p1)
 	{
-		string[] array = _1.Split('\r', '\n');
+		string[] array = p1.Split('\r', '\n');
 		foreach (string text in array)
 		{
 			if (!string.IsNullOrEmpty(text))
@@ -36,8 +36,8 @@ public sealed class ConfigDataMd5Statis : Singleton<ConfigDataMd5Statis>
 		return m_fileName2Md5s;
 	}
 
-	public bool TryGetFileMd5(string _1, out string _1)
+	public bool TryGetFileMd5(string p1, out string p2)
 	{
-		return m_fileName2Md5s.TryGetValue(_1, out _1);
+		return m_fileName2Md5s.TryGetValue(p1, out p2);
 	}
 }

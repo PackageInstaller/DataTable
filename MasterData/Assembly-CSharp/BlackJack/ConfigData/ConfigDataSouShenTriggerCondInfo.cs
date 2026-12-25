@@ -146,17 +146,17 @@ public sealed class ConfigDataSouShenTriggerCondInfo : IMessage<ConfigDataSouShe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenTriggerCondInfo(ConfigDataSouShenTriggerCondInfo _1)
+	public ConfigDataSouShenTriggerCondInfo(ConfigDataSouShenTriggerCondInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TriggerStage_ = _1.TriggerStage_;
-		P1_ = _1.P1_;
-		P2_ = _1.P2_;
-		P3_ = _1.P3_;
-		P4_ = _1.P4_;
-		P5_ = _1.P5_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TriggerStage_ = p1.TriggerStage_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		P3_ = p1.P3_;
+		P4_ = p1.P4_;
+		P5_ = p1.P5_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ConfigDataSouShenTriggerCondInfo : IMessage<ConfigDataSouShe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenTriggerCondInfo);
+		return Equals(p1 as ConfigDataSouShenTriggerCondInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenTriggerCondInfo _1)
+	public bool Equals(ConfigDataSouShenTriggerCondInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TriggerStage != _1.TriggerStage)
+		if (TriggerStage != p1.TriggerStage)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (P2 != _1.P2)
+		if (P2 != p1.P2)
 		{
 			return false;
 		}
-		if (P3 != _1.P3)
+		if (P3 != p1.P3)
 		{
 			return false;
 		}
-		if (P4 != _1.P4)
+		if (P4 != p1.P4)
 		{
 			return false;
 		}
-		if (P5 != _1.P5)
+		if (P5 != p1.P5)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ConfigDataSouShenTriggerCondInfo : IMessage<ConfigDataSouShe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TriggerStage != SouShenTriggerStage.SouShenTriggerStage_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)TriggerStage);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)TriggerStage);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(P1);
 		}
 		if (P2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(P2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(P2);
 		}
 		if (P3 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(P3);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(P3);
 		}
 		if (P4 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(P4);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(P4);
 		}
 		if (P5 != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(P5);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(P5);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,73 +342,73 @@ public sealed class ConfigDataSouShenTriggerCondInfo : IMessage<ConfigDataSouShe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenTriggerCondInfo _1)
+	public void MergeFrom(ConfigDataSouShenTriggerCondInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.TriggerStage != SouShenTriggerStage.SouShenTriggerStage_None)
+			if (p1.TriggerStage != SouShenTriggerStage.SouShenTriggerStage_None)
 			{
-				TriggerStage = _1.TriggerStage;
+				TriggerStage = p1.TriggerStage;
 			}
-			if (_1.P1 != 0)
+			if (p1.P1 != 0)
 			{
-				P1 = _1.P1;
+				P1 = p1.P1;
 			}
-			if (_1.P2 != 0)
+			if (p1.P2 != 0)
 			{
-				P2 = _1.P2;
+				P2 = p1.P2;
 			}
-			if (_1.P3 != 0)
+			if (p1.P3 != 0)
 			{
-				P3 = _1.P3;
+				P3 = p1.P3;
 			}
-			if (_1.P4 != 0)
+			if (p1.P4 != 0)
 			{
-				P4 = _1.P4;
+				P4 = p1.P4;
 			}
-			if (_1.P5 != 0)
+			if (p1.P5 != 0)
 			{
-				P5 = _1.P5;
+				P5 = p1.P5;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TriggerStage_ = (SouShenTriggerStage)_1.ReadEnum();
+				TriggerStage_ = (SouShenTriggerStage)p1.ReadEnum();
 				break;
 			case 32u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 40u:
-				P2 = _1.ReadInt32();
+				P2 = p1.ReadInt32();
 				break;
 			case 48u:
-				P3 = _1.ReadInt32();
+				P3 = p1.ReadInt32();
 				break;
 			case 56u:
-				P4 = _1.ReadInt32();
+				P4 = p1.ReadInt32();
 				break;
 			case 64u:
-				P5 = _1.ReadInt32();
+				P5 = p1.ReadInt32();
 				break;
 			}
 		}

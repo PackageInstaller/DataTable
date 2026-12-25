@@ -10,7 +10,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompCloudGalleryBase : GamePlayerCompBase, IGamePlayerCompCloudGalleryBase, IGamePlayerComp, IGamePlayerCloudGalleryBase, ICustomizedProviderForBattle
 {
-	private ICloudGalleryDataContainerBase _0024rjb;
+	private ICloudGalleryDataContainerBase _0024OJb;
 
 	protected IGamePlayerCompBasicCtxBase m_compBasicCtxBase;
 
@@ -26,8 +26,8 @@ public abstract class GamePlayerCompCloudGalleryBase : GamePlayerCompBase, IGame
 
 	protected IOperateLog m_operateLog;
 
-	protected GamePlayerCompCloudGalleryBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompCloudGalleryBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -42,196 +42,196 @@ public abstract class GamePlayerCompCloudGalleryBase : GamePlayerCompBase, IGame
 		{
 			return false;
 		}
-		_0024rjb = _0024fQB()._0024nQd();
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
-		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		_0024OJb = _0024NrB()._0024pRd();
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compCharacterBase = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		m_compBattleBase = _0024NrB()._0024aQD<IGamePlayerCompBattleBase>("Battle");
+		m_compOperationalActivityBase = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compEventPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compFuncOpenBase = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024Ikd(this);
+		m_compBattleBase._0024Kld(this);
 		return true;
 	}
 
-	public bool _0024npD(int _1, out int _1)
+	public bool _0024pqD(int p1, out int p2)
 	{
-		if (!ConfigDataCloudGalleryEntryInfo.ActivityId2EntryInfoDict.TryGetValue(_1, out var _))
+		if (!ConfigDataCloudGalleryEntryInfo.ActivityId2EntryInfoDict.TryGetValue(p1, out var _))
 		{
-			_1 = 14830;
+			p2 = 14830;
 			return false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024XZD(p1);
 		if (iLBOperationalActivityBase == null)
 		{
-			_1 = 6907;
+			p2 = 6907;
 			return false;
 		}
-		if (!iLBOperationalActivityBase._0024XIe())
+		if (!iLBOperationalActivityBase._0024Mke())
 		{
-			_1 = 6955;
+			p2 = 6955;
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		if (dateTime < iLBOperationalActivityBase._0024RIe())
+		DateTime dateTime = m_compBasicCtxBase._0024PUd();
+		if (dateTime < iLBOperationalActivityBase._0024Gke())
 		{
-			_1 = 6915;
+			p2 = 6915;
 			return false;
 		}
-		if (dateTime > iLBOperationalActivityBase._0024sIe())
+		if (dateTime > iLBOperationalActivityBase._0024hke())
 		{
-			_1 = 6916;
+			p2 = 6916;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024NpD(int _1, out int _1)
+	public bool _0024PqD(int p1, out int p2)
 	{
-		ConfigDataCloudGalleryEntryInfo configDataCloudGalleryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryEntryInfo(_1);
+		ConfigDataCloudGalleryEntryInfo configDataCloudGalleryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryEntryInfo(p1);
 		if (configDataCloudGalleryEntryInfo == null)
 		{
-			_1 = 3101;
+			p2 = 3101;
 			return false;
 		}
-		if (!_0024npD(configDataCloudGalleryEntryInfo.ActivityId, out _1))
+		if (!_0024pqD(configDataCloudGalleryEntryInfo.ActivityId, out p2))
 		{
 			return false;
 		}
-		if (_0024rjb._0024iwe(_1) == 0)
+		if (_0024OJb._0024xxe(p1) == 0)
 		{
-			_1 = 14835;
+			p2 = 14835;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024opD(int _1, out int _1)
+	public bool _0024qqD(int p1, out int p2)
 	{
-		ConfigDataCloudGalleryDifficultyInfo configDataCloudGalleryDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryDifficultyInfo(_1);
+		ConfigDataCloudGalleryDifficultyInfo configDataCloudGalleryDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryDifficultyInfo(p1);
 		if (configDataCloudGalleryDifficultyInfo == null)
 		{
-			_1 = 3101;
+			p2 = 3101;
 			return false;
 		}
 		ConfigDataCloudGalleryEntryInfo entryInfo = configDataCloudGalleryDifficultyInfo.GetEntryInfo();
 		if (entryInfo == null)
 		{
-			_1 = 3101;
+			p2 = 3101;
 			return false;
 		}
-		if (!entryInfo.DifficultyIdList.Contains(_1))
+		if (!entryInfo.DifficultyIdList.Contains(p1))
 		{
-			_1 = 14832;
+			p2 = 14832;
 			return false;
 		}
-		if (!_0024npD(entryInfo.ActivityId, out _1))
+		if (!_0024pqD(entryInfo.ActivityId, out p2))
 		{
 			return false;
 		}
-		if (_0024rjb._0024iwe(entryInfo.ID) != 0)
+		if (_0024OJb._0024xxe(entryInfo.ID) != 0)
 		{
-			_1 = 14836;
+			p2 = 14836;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024OpD(int _1, out int _1)
+	public bool _0024QqD(int p1, out int p2)
 	{
-		ConfigDataCloudGalleryLevelInfo configDataCloudGalleryLevelInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryLevelInfo(_1);
+		ConfigDataCloudGalleryLevelInfo configDataCloudGalleryLevelInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryLevelInfo(p1);
 		if (configDataCloudGalleryLevelInfo == null)
 		{
-			_1 = 3101;
+			p2 = 3101;
 			return false;
 		}
 		ConfigDataCloudGalleryEntryInfo entryInfo = configDataCloudGalleryLevelInfo.GetEntryInfo();
 		if (entryInfo == null)
 		{
-			_1 = 3101;
+			p2 = 3101;
 			return false;
 		}
-		if (!_0024npD(entryInfo.ActivityId, out _1))
+		if (!_0024pqD(entryInfo.ActivityId, out p2))
 		{
 			return false;
 		}
-		if (_0024QpD(entryInfo.ID, out var _2))
+		if (_0024SqD(entryInfo.ID, out var p3))
 		{
-			if (_2 != _1)
+			if (p3 != p1)
 			{
-				_1 = 14831;
+				p2 = 14831;
 				return false;
 			}
-			if (!m_compBasicCtxBase._0024ZiD(configDataCloudGalleryLevelInfo.EnergyCost))
+			if (!m_compBasicCtxBase._0024BJD(configDataCloudGalleryLevelInfo.EnergyCost))
 			{
-				_1 = 2005;
+				p2 = 2005;
 				return false;
 			}
-			IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-			if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
+			IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+			if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024cbe())
 			{
-				_1 = 8946;
+				p2 = 8946;
 				return false;
 			}
 			return true;
 		}
-		_1 = 14835;
+		p2 = 14835;
 		return false;
 	}
 
-	public bool _0024ppD(int _1, out int _1)
+	public bool _0024rqD(int p1, out int p2)
 	{
-		ConfigDataCloudGalleryScoreRewardInfo configDataCloudGalleryScoreRewardInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryScoreRewardInfo(_1);
+		ConfigDataCloudGalleryScoreRewardInfo configDataCloudGalleryScoreRewardInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryScoreRewardInfo(p1);
 		if (configDataCloudGalleryScoreRewardInfo == null)
 		{
-			_1 = -111;
+			p2 = -111;
 			return false;
 		}
 		ConfigDataCloudGalleryEntryInfo entryInfo = configDataCloudGalleryScoreRewardInfo.GetEntryInfo();
 		if (entryInfo == null)
 		{
-			_1 = 3101;
+			p2 = 3101;
 			return false;
 		}
-		if (!_0024npD(entryInfo.ActivityId, out _1))
+		if (!_0024pqD(entryInfo.ActivityId, out p2))
 		{
 			return false;
 		}
-		if (_0024rjb._0024kwe(entryInfo.ID) < configDataCloudGalleryScoreRewardInfo.Score || !_0024eQB(configDataCloudGalleryScoreRewardInfo.UnlockConditions))
+		if (_0024OJb._0024zxe(entryInfo.ID) < configDataCloudGalleryScoreRewardInfo.Score || !_0024MrB(configDataCloudGalleryScoreRewardInfo.UnlockConditions))
 		{
-			_1 = 14834;
+			p2 = 14834;
 			return false;
 		}
-		int item = _0024rjb._0024jwe(entryInfo.ID);
+		int item = _0024OJb._0024yxe(entryInfo.ID);
 		int num = entryInfo.ScoreRewardIdList.IndexOf(item);
-		int num2 = entryInfo.ScoreRewardIdList.IndexOf(_1);
+		int num2 = entryInfo.ScoreRewardIdList.IndexOf(p1);
 		if (num >= num2)
 		{
-			_1 = 14833;
+			p2 = 14833;
 			return false;
 		}
 		return true;
 	}
 
-	public int _0024PpD(int _1)
+	public int _0024RqD(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataCloudGalleryEntryInfo(_1)?.CharacterUseCountLimit ?? 0;
+		return ConfigDataLoader.Instance.GetConfigDataCloudGalleryEntryInfo(p1)?.CharacterUseCountLimit ?? 0;
 	}
 
-	public IDictionary<int, int> _0024qpD(int _1)
+	public IDictionary<int, int> _0024sqD(int p1)
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		foreach (CloudGalleryLevelInfo item in _0024rjb._0024gwe(_1))
+		foreach (CloudGalleryLevelInfo item in _0024OJb._0024vxe(p1))
 		{
 			foreach (int completeCharId in item.CompleteCharIdList)
 			{
@@ -248,127 +248,127 @@ public abstract class GamePlayerCompCloudGalleryBase : GamePlayerCompBase, IGame
 		return dictionary;
 	}
 
-	public bool _0024QpD(int _1, out int _1)
+	public bool _0024SqD(int p1, out int p2)
 	{
-		foreach (CloudGalleryLevelInfo item in _0024rjb._0024gwe(_1))
+		foreach (CloudGalleryLevelInfo item in _0024OJb._0024vxe(p1))
 		{
 			if (item.ObtainedScore == 0 && item.CompleteCharIdList.Count == 0)
 			{
-				_1 = item.LevelId;
+				p2 = item.LevelId;
 				return true;
 			}
 		}
-		_1 = 0;
+		p2 = 0;
 		return false;
 	}
 
-	public void _0024rpD(int _1)
+	public void _0024tqD(int p1)
 	{
-		_0024rjb._0024Ewe(_1);
+		_0024OJb._0024Txe(p1);
 	}
 
-	protected void _0024bQB(int _1)
+	protected void _0024JrB(int p1)
 	{
-		_0024rjb._0024fwe(_1);
+		_0024OJb._0024uxe(p1);
 	}
 
-	protected void _0024BQB(int _1, List<CloudGalleryLevelInfo> _1)
+	protected void _0024krB(int p1, List<CloudGalleryLevelInfo> p2)
 	{
-		int iD = ConfigDataLoader.Instance.GetConfigDataCloudGalleryDifficultyInfo(_1).GetEntryInfo().ID;
-		_0024rjb._0024ewe(iD);
-		_0024rjb._0024Fwe(iD, _1, _1);
+		int iD = ConfigDataLoader.Instance.GetConfigDataCloudGalleryDifficultyInfo(p1).GetEntryInfo().ID;
+		_0024OJb._0024txe(iD);
+		_0024OJb._0024Uxe(iD, p1, p2);
 	}
 
-	protected void _0024cQB(int _1)
+	protected void _0024KrB(int p1)
 	{
-		ConfigDataCloudGalleryLevelInfo configDataCloudGalleryLevelInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryLevelInfo(_1);
-		m_compBattleBase._0024JJd(BattleType.BattleType_CloudGallery, _1, configDataCloudGalleryLevelInfo.BattleSceneId);
-		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_CloudGallery, BattleControlType.BattleControlType_Mone, BattleResult.Start);
+		ConfigDataCloudGalleryLevelInfo configDataCloudGalleryLevelInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryLevelInfo(p1);
+		m_compBattleBase._0024LKd(BattleType.BattleType_CloudGallery, p1, configDataCloudGalleryLevelInfo.BattleSceneId);
+		m_operateLog.OutputFightOperateLog(p1, BattleType.BattleType_CloudGallery, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 	}
 
-	protected void _0024CQB(int _1, BattleRecord _1, BattleStatisticsInfo _1, List<int> _1, out int _1)
+	protected void _0024lrB(int p1, BattleRecord p2, BattleStatisticsInfo p3, List<int> p4, out int p5)
 	{
-		_1 = 0;
+		p5 = 0;
 		int num = 0;
 		int num2 = 0;
-		ConfigDataCloudGalleryLevelInfo configDataCloudGalleryLevelInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryLevelInfo(_1);
+		ConfigDataCloudGalleryLevelInfo configDataCloudGalleryLevelInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryLevelInfo(p1);
 		int iD = configDataCloudGalleryLevelInfo.GetEntryInfo().ID;
-		foreach (CloudGalleryLevelInfo item in _0024rjb._0024gwe(iD))
+		foreach (CloudGalleryLevelInfo item in _0024OJb._0024vxe(iD))
 		{
 			num += item.ObtainedScore;
 		}
-		bool flag = _1._0024bEb(m_compBasicCtxBase._0024ojD());
+		bool flag = p2._0024hfb(m_compBasicCtxBase._0024qkD());
 		if (flag)
 		{
-			int num3 = _0024rjb._0024iwe(iD);
-			_1 = _0024DQB(num3, _1);
-			CloudGalleryLevelInfo cloudGalleryLevelInfo = _0024rjb._0024Gwe(iD, _1);
+			int num3 = _0024OJb._0024xxe(iD);
+			p5 = _0024mrB(num3, p4);
+			CloudGalleryLevelInfo cloudGalleryLevelInfo = _0024OJb._0024Vxe(iD, p1);
 			if (cloudGalleryLevelInfo == null)
 			{
-				_0024HQB("CloudGallery::OnCloudGalleryBattleFinish LevelInfo is null, EntryId = {0}, LevelId = {1}", iD, _1);
+				_0024qrB("CloudGallery::OnCloudGalleryBattleFinish LevelInfo is null, EntryId = {0}, LevelId = {1}", iD, p1);
 				return;
 			}
-			cloudGalleryLevelInfo.ObtainedScore = _1;
+			cloudGalleryLevelInfo.ObtainedScore = p5;
 			cloudGalleryLevelInfo.CompleteCharIdList.Clear();
-			if (_1 != null)
+			if (p4 != null)
 			{
-				cloudGalleryLevelInfo.CompleteCharIdList.AddRange(_1);
+				cloudGalleryLevelInfo.CompleteCharIdList.AddRange(p4);
 			}
-			_0024rjb._0024hwe(iD, cloudGalleryLevelInfo);
-			_0024rjb._0024Kwe(iD, _1);
+			_0024OJb._0024wxe(iD, cloudGalleryLevelInfo);
+			_0024OJb._0024Zxe(iD, p5);
 			int energyCost = configDataCloudGalleryLevelInfo.EnergyCost;
 			if (energyCost > 0)
 			{
-				m_compBasicCtxBase._0024BjD(-energyCost, GameFunctionType.GameFunctionType_CloudGallery, _1: true, _1.ToString());
+				m_compBasicCtxBase._0024DkD(-energyCost, GameFunctionType.GameFunctionType_CloudGallery, p3: true, p1.ToString());
 			}
 			int playerExp = configDataCloudGalleryLevelInfo.PlayerExp;
 			if (playerExp > 0)
 			{
-				m_compBasicCtxBase._0024bjD(playerExp, GameFunctionType.GameFunctionType_CloudGallery, _1.ToString());
+				m_compBasicCtxBase._0024dkD(playerExp, GameFunctionType.GameFunctionType_CloudGallery, p1.ToString());
 			}
-			if (_1 != null && _1.Count > 0)
+			if (p4 != null && p4.Count > 0)
 			{
 				int characterExp = configDataCloudGalleryLevelInfo.CharacterExp;
-				foreach (int item2 in _1)
+				foreach (int item2 in p4)
 				{
-					m_compCharacterBase._0024smD(item2, characterExp, GameFunctionType.GameFunctionType_CloudGallery);
+					m_compCharacterBase._0024unD(item2, characterExp, GameFunctionType.GameFunctionType_CloudGallery);
 				}
 			}
-			if (_0024rjb._0024gwe(iD).LastOrDefault().LevelId == _1)
+			if (_0024OJb._0024vxe(iD).LastOrDefault().LevelId == p1)
 			{
-				_0024rjb._0024Hwe(iD, num3);
-				_0024bQB(iD);
+				_0024OJb._0024Wxe(iD, num3);
+				_0024JrB(iD);
 			}
-			m_compBattleBase._0024Ckd(BattleType.BattleType_CloudGallery, _1, _1);
+			m_compBattleBase._0024Eld(BattleType.BattleType_CloudGallery, p2, p3);
 		}
-		m_compBattleBase._0024pJd();
-		num += _1;
-		num2 = _0024rjb._0024kwe(iD);
-		string text = JsonConvert.SerializeObject(new Dictionary<string, int>
+		m_compBattleBase._0024rKd();
+		num += p5;
+		num2 = _0024OJb._0024zxe(iD);
+		string p6 = JsonConvert.SerializeObject(new Dictionary<string, int>
 		{
-			{ "score", _1 },
+			{ "score", p5 },
 			{ "turnscore", num },
 			{ "maxscore", num2 }
 		});
-		m_operateLog.OutputFightOperateLog(_1.m_battleSceneId, BattleType.BattleType_CloudGallery, _1.m_controlTypes.get_Item(0), flag ? BattleResult.Win : BattleResult.Fail, _1, _1, null, null, text);
+		m_operateLog.OutputFightOperateLog(p2.m_battleSceneId, BattleType.BattleType_CloudGallery, p2.m_controlTypes.get_Item(0), flag ? BattleResult.Win : BattleResult.Fail, p2, p3, null, null, p6);
 	}
 
-	protected void _0024dQB(int _1, int _1)
+	protected void _0024LrB(int p1, int p2)
 	{
-		_0024rjb._0024ewe(_1);
-		_0024rjb._0024Jwe(_1, _1);
+		_0024OJb._0024txe(p1);
+		_0024OJb._0024Yxe(p1, p2);
 	}
 
-	protected int _0024DQB(int _1, IEnumerable<int> _1)
+	protected int _0024mrB(int p1, IEnumerable<int> p2)
 	{
 		int result = 0;
-		ConfigDataCloudGalleryDifficultyInfo configDataCloudGalleryDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryDifficultyInfo(_1);
+		ConfigDataCloudGalleryDifficultyInfo configDataCloudGalleryDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryDifficultyInfo(p1);
 		if (configDataCloudGalleryDifficultyInfo == null)
 		{
 			return result;
 		}
 		ConfigDataCloudGalleryEntryInfo entryInfo = configDataCloudGalleryDifficultyInfo.GetEntryInfo();
-		if (entryInfo == null || _1 == null)
+		if (entryInfo == null || p2 == null)
 		{
 			return result;
 		}
@@ -377,7 +377,7 @@ public abstract class GamePlayerCompCloudGalleryBase : GamePlayerCompBase, IGame
 		int scoreAdditionLimit = entryInfo.ScoreAdditionLimit;
 		int num = 0;
 		RepeatedField<int> scoreUpCharacterIdList = entryInfo.ScoreUpCharacterIdList;
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			if (scoreUpCharacterIdList.Contains(item))
 			{
@@ -387,15 +387,15 @@ public abstract class GamePlayerCompCloudGalleryBase : GamePlayerCompBase, IGame
 		return basicScore + Math.Min(scoreUpCharacterAddition * num, scoreAdditionLimit);
 	}
 
-	protected bool _0024eQB(List<CloudGalleryCondInfo> _1)
+	protected bool _0024MrB(List<CloudGalleryCondInfo> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return true;
 		}
-		foreach (CloudGalleryCondInfo item in _1)
+		foreach (CloudGalleryCondInfo item in p1)
 		{
-			if (!_0024EQB(item))
+			if (!_0024nrB(item))
 			{
 				return false;
 			}
@@ -403,17 +403,17 @@ public abstract class GamePlayerCompCloudGalleryBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	protected bool _0024EQB(CloudGalleryCondInfo _1)
+	protected bool _0024nrB(CloudGalleryCondInfo p1)
 	{
-		if (_1.CondType == CloudGalleryConditionType.CloudGalleryConditionType_CompleteDifficultyRound)
+		if (p1.CondType == CloudGalleryConditionType.CloudGalleryConditionType_CompleteDifficultyRound)
 		{
-			ConfigDataCloudGalleryDifficultyInfo configDataCloudGalleryDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryDifficultyInfo(_1.P1);
+			ConfigDataCloudGalleryDifficultyInfo configDataCloudGalleryDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryDifficultyInfo(p1.P1);
 			if (configDataCloudGalleryDifficultyInfo == null)
 			{
 				return false;
 			}
 			int iD = configDataCloudGalleryDifficultyInfo.GetEntryInfo().ID;
-			if (_0024rjb._0024Iwe(iD).Contains(_1.P1))
+			if (_0024OJb._0024Xxe(iD).Contains(p1.P1))
 			{
 				return true;
 			}
@@ -422,22 +422,22 @@ public abstract class GamePlayerCompCloudGalleryBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	public IEnumerable<BattleType> _0024Pkd()
+	public IEnumerable<BattleType> _0024Rld()
 	{
 		yield return BattleType.BattleType_CloudGallery;
 	}
 
-	public bool _0024qkd(BattleType _1, out int _1)
+	public bool _0024sld(BattleType p1, out int p2)
 	{
-		_1 = 4181;
+		p2 = 4181;
 		return false;
 	}
 
-	public IEnumerable<int> _0024Qkd(BattleType _1)
+	public IEnumerable<int> _0024Sld(BattleType p1)
 	{
 		List<int> list = new List<int>();
-		int num = m_compBattleBase._0024IJd(0);
-		ConfigDataCloudGalleryLevelInfo configDataCloudGalleryLevelInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryLevelInfo(num);
+		int p2 = m_compBattleBase._0024KKd(0);
+		ConfigDataCloudGalleryLevelInfo configDataCloudGalleryLevelInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryLevelInfo(p2);
 		if (configDataCloudGalleryLevelInfo == null)
 		{
 			return list;
@@ -447,10 +447,10 @@ public abstract class GamePlayerCompCloudGalleryBase : GamePlayerCompBase, IGame
 		{
 			return list;
 		}
-		int num2 = _0024PpD(entryInfo.ID);
-		foreach (KeyValuePair<int, int> item in _0024qpD(entryInfo.ID))
+		int num = _0024RqD(entryInfo.ID);
+		foreach (KeyValuePair<int, int> item in _0024sqD(entryInfo.ID))
 		{
-			if (item.Value >= num2)
+			if (item.Value >= num)
 			{
 				list.Add(item.Key);
 			}
@@ -458,62 +458,62 @@ public abstract class GamePlayerCompCloudGalleryBase : GamePlayerCompBase, IGame
 		return list;
 	}
 
-	public BattleBase _0024rkd(BattleType _1, IPropertiesCalculaterPool _1 = null)
+	public BattleBase _0024tld(BattleType p1, IPropertiesCalculaterPool p2 = null)
 	{
-		return new Battle4SinglePlayer(_1);
+		return new Battle4SinglePlayer(p2);
 	}
 
-	public void _0024Rkd(BattleType _1)
+	public void _0024Tld(BattleType p1)
 	{
 	}
 
-	public void _0024skd(BattleType _1, out int _1)
+	public void _0024uld(BattleType p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 	}
 
-	public BattleCamp _0024Skd(BattleType _1)
+	public BattleCamp _0024Uld(BattleType p1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	public bool _0024tkd(BattleType _1)
+	public bool _0024vld(BattleType p1)
 	{
 		return false;
 	}
 
-	public bool _0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	public bool _0024Vld(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	public bool _0024wjd(BattleType _1)
+	public bool _0024ykd(BattleType p1)
 	{
 		return false;
 	}
 
-	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	public bool _0024Ykd(BattleType p1, int p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void _0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	public void _0024wld(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
 	}
 
-	public void _0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	public void _0024Wld(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
 	}
 
-	public void _0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	public void _0024xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
 	}
 
-	public void _0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	public void _0024Xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
 	{
 	}
 
-	public IEnumerable<int> _0024wkd(BattleType _1)
+	public IEnumerable<int> _0024yld(BattleType p1)
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}

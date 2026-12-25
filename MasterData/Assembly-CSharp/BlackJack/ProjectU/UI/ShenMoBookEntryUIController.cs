@@ -38,7 +38,7 @@ public class ShenMoBookEntryUIController : UIControllerBase
 		{
 			GameObject gameObject = m_rollScrollView.transform.GetChild(i).gameObject;
 			ShenMoBookEntryItemUIController shenMoBookEntryItemUIController = GameObjectUtility.AddControllerToGameObject<ShenMoBookEntryItemUIController>(gameObject);
-			shenMoBookEntryItemUIController.SetActiveSafely(_1: true);
+			shenMoBookEntryItemUIController.SetActiveSafely(p2: true);
 			m_rollScrollView.m_listRollItems.Add(shenMoBookEntryItemUIController);
 			if (i < list.Count && !gameObject.name.StartsWith("NoneStoryItem"))
 			{
@@ -50,13 +50,13 @@ public class ShenMoBookEntryUIController : UIControllerBase
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -66,8 +66,8 @@ public class ShenMoBookEntryUIController : UIControllerBase
 		ActionOnBackBtnClick?.Invoke();
 	}
 
-	private void OnItemClick(int _1)
+	private void OnItemClick(int p1)
 	{
-		ActionOnItemClick?.Invoke(_1);
+		ActionOnItemClick?.Invoke(p1);
 	}
 }

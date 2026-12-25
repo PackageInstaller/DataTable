@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerComment : IGamePlayerCommentBase
 {
-	List<CharCommentEntry> _0024Hvd(int _1, CommentType _1);
+	List<CharCommentEntry> _0024Jwd(int p1, CommentType p2);
 
-	void _0024ivd(int _1, CommentType _1, List<CharCommentEntry> _1);
+	void _0024kwd(int p1, CommentType p2, List<CharCommentEntry> p3);
 }

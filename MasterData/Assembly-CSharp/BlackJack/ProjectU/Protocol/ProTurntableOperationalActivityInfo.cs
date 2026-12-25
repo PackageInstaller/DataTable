@@ -71,13 +71,13 @@ public sealed class ProTurntableOperationalActivityInfo : IMessage<ProTurntableO
 	}
 
 	[DebuggerNonUserCode]
-	public ProTurntableOperationalActivityInfo(ProTurntableOperationalActivityInfo _1)
+	public ProTurntableOperationalActivityInfo(ProTurntableOperationalActivityInfo p1)
 		: this()
 	{
-		PoolId_ = _1.PoolId_;
-		RewardIds_ = _1.RewardIds_.Clone();
-		AccLotteryTimes_ = _1.AccLotteryTimes_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PoolId_ = p1.PoolId_;
+		RewardIds_ = p1.RewardIds_.Clone();
+		AccLotteryTimes_ = p1.AccLotteryTimes_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProTurntableOperationalActivityInfo : IMessage<ProTurntableO
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTurntableOperationalActivityInfo);
+		return Equals(p1 as ProTurntableOperationalActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTurntableOperationalActivityInfo _1)
+	public bool Equals(ProTurntableOperationalActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PoolId != _1.PoolId)
+		if (PoolId != p1.PoolId)
 		{
 			return false;
 		}
-		if (!RewardIds_.Equals(_1.RewardIds_))
+		if (!RewardIds_.Equals(p1.RewardIds_))
 		{
 			return false;
 		}
-		if (AccLotteryTimes != _1.AccLotteryTimes)
+		if (AccLotteryTimes != p1.AccLotteryTimes)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProTurntableOperationalActivityInfo : IMessage<ProTurntableO
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PoolId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PoolId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PoolId);
 		}
-		RewardIds_.WriteTo(_1, _repeated_RewardIds_codec);
+		RewardIds_.WriteTo(p1, _repeated_RewardIds_codec);
 		if (AccLotteryTimes != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(AccLotteryTimes);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(AccLotteryTimes);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class ProTurntableOperationalActivityInfo : IMessage<ProTurntableO
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTurntableOperationalActivityInfo _1)
+	public void MergeFrom(ProTurntableOperationalActivityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PoolId != 0)
+			if (p1.PoolId != 0)
 			{
-				PoolId = _1.PoolId;
+				PoolId = p1.PoolId;
 			}
-			RewardIds_.Add(_1.RewardIds_);
-			if (_1.AccLotteryTimes != 0)
+			RewardIds_.Add(p1.RewardIds_);
+			if (p1.AccLotteryTimes != 0)
 			{
-				AccLotteryTimes = _1.AccLotteryTimes;
+				AccLotteryTimes = p1.AccLotteryTimes;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PoolId = _1.ReadInt32();
+				PoolId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				RewardIds_.AddEntriesFrom(_1, _repeated_RewardIds_codec);
+				RewardIds_.AddEntriesFrom(p1, _repeated_RewardIds_codec);
 				break;
 			case 24u:
-				AccLotteryTimes = _1.ReadInt32();
+				AccLotteryTimes = p1.ReadInt32();
 				break;
 			}
 		}

@@ -4,14 +4,14 @@ namespace BlackJack.BJFramework.Runtime.UI;
 
 public class CustomUIProcess : UIProcess
 {
-	public delegate void UIProcessExecutor(Action<bool> _1);
+	public delegate void UIProcessExecutor(Action<bool> p1);
 
 	private readonly UIProcessExecutor m_processExecutor;
 
-	public CustomUIProcess(UIProcessExecutor _1, ProcessExecMode _1)
-		: base(_1)
+	public CustomUIProcess(UIProcessExecutor p1, ProcessExecMode p2)
+		: base(p2)
 	{
-		m_processExecutor = _1;
+		m_processExecutor = p1;
 	}
 
 	protected override void OnStart()
@@ -22,7 +22,7 @@ public class CustomUIProcess : UIProcess
 		}
 		else
 		{
-			OnUIProcessExecutorFinished(_1: true);
+			OnUIProcessExecutorFinished(p1: true);
 		}
 		base.OnStart();
 	}
@@ -36,21 +36,21 @@ public class CustomUIProcess : UIProcess
 		m_state = UIProcessState.Canceled;
 		if (m_childList != null)
 		{
-			m_childList.ForEach((UIProcess uIProcess) =>
+			m_childList.ForEach((UIProcess p1) =>
 			{
-				uIProcess.Stop(StopOption.Cancel);
+				p1.Stop(StopOption.Cancel);
 			});
 		}
-		OnProcessEnd(_1: false);
+		OnProcessEnd(p1: false);
 	}
 
-	protected override void OnChildCancel(UIProcess _1)
+	protected override void OnChildCancel(UIProcess p1)
 	{
 		OnCancel();
 	}
 
-	private void OnUIProcessExecutorFinished(bool _1)
+	private void OnUIProcessExecutorFinished(bool p1)
 	{
-		OnStop((!_1) ? StopOption.Cancel : StopOption.Complete);
+		OnStop((!p1) ? StopOption.Cancel : StopOption.Complete);
 	}
 }

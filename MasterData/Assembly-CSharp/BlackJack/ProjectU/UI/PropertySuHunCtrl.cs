@@ -32,19 +32,19 @@ public class PropertySuHunCtrl : UIControllerBase
 		}
 	}
 
-	public static void SuHunItemFillPropGroup(CommonItemIconUIController _1, List<int> _1, List<int> _1, bool _1 = false)
+	public static void SuHunItemFillPropGroup(CommonItemIconUIController p1, List<int> p2, List<int> p3, bool p4 = false)
 	{
-		if (null == _1)
+		if (null == p1)
 		{
 			return;
 		}
-		_1.m_suHunDummy.SetActiveSafely(_1: true);
-		if (_1.BagItem is SoulItemInfo soulItemInfo && !(null == _1.m_suHunDummy))
+		p1.m_suHunDummy.SetActiveSafely(p2: true);
+		if (p1.BagItem is SoulItemInfo p5 && !(null == p1.m_suHunDummy))
 		{
-			PropertySuHunCtrl propertySuHunCtrl = _1.m_suHunDummy.GetComponentInChildren<PropertySuHunCtrl>();
+			PropertySuHunCtrl propertySuHunCtrl = p1.m_suHunDummy.GetComponentInChildren<PropertySuHunCtrl>();
 			if (null == propertySuHunCtrl)
 			{
-				Transform transform = GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/SuHunItemIconUIPrefab.prefab"), _1.m_suHunDummy.transform).transform;
+				Transform transform = GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/SuHunItemIconUIPrefab.prefab"), p1.m_suHunDummy.transform).transform;
 				transform.localScale = Vector3.one;
 				RectTransform obj = transform as RectTransform;
 				obj.pivot = new Vector2(0.5f, 0.5f);
@@ -54,30 +54,30 @@ public class PropertySuHunCtrl : UIControllerBase
 				obj.offsetMax = Vector2.zero;
 				propertySuHunCtrl = GameObjectUtility.AddControllerToGameObject<PropertySuHunCtrl>(transform.gameObject);
 			}
-			propertySuHunCtrl.UpdateInfo(soulItemInfo, _1, _1, _1);
+			propertySuHunCtrl.UpdateInfo(p5, p2, p3, p4);
 		}
 	}
 
-	private void UpdateInfo(SoulItemInfo _1, List<int> _1, List<int> _1, bool _1 = false)
+	private void UpdateInfo(SoulItemInfo p1, List<int> p2, List<int> p3, bool p4 = false)
 	{
-		m_selectObj.SetActiveSafely(_1);
-		for (int i = 0; i < _1.AdvanceProperties.Count && i < m_propCtrlList.Count; i++)
+		m_selectObj.SetActiveSafely(p4);
+		for (int i = 0; i < p1.AdvanceProperties.Count && i < m_propCtrlList.Count; i++)
 		{
-			CommonPropertyInfo commonPropertyInfo = _1.AdvanceProperties.get_Item(i);
-			bool flag = _1?.Contains((int)commonPropertyInfo.Id) ?? false;
-			bool flag2 = _1?.Contains((int)commonPropertyInfo.Id) ?? false;
+			CommonPropertyInfo commonPropertyInfo = p1.AdvanceProperties.get_Item(i);
+			bool flag = p2?.Contains((int)commonPropertyInfo.Id) ?? false;
+			bool flag2 = p3?.Contains((int)commonPropertyInfo.Id) ?? false;
 			UIUtility.SetCharacterPropImg(m_propImgList.get_Item(i), commonPropertyInfo.Id);
 			CommonUIStateController commonUIStateController = m_propCtrlList.get_Item(i);
-			string text;
+			string p5;
 			if (flag)
 			{
-				text = "Light";
+				p5 = "Light";
 			}
 			else
 			{
-				text = (flag2 ? "Blue" : "Normal");
+				p5 = (flag2 ? "Blue" : "Normal");
 			}
-			commonUIStateController.SetToUIStateExtra(text);
+			commonUIStateController.SetToUIStateExtra(p5);
 		}
 	}
 }

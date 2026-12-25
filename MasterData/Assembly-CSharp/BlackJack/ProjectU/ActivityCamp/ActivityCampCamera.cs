@@ -5,8 +5,8 @@ namespace BlackJack.ProjectU.ActivityCamp;
 
 public class ActivityCampCamera : CampCamera
 {
-	public ActivityCampCamera(GameObject _1)
-		: base(_1)
+	public ActivityCampCamera(GameObject p1)
+		: base(p1)
 	{
 	}
 }

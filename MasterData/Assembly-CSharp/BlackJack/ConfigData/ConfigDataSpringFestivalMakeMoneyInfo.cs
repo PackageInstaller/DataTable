@@ -88,14 +88,14 @@ public sealed class ConfigDataSpringFestivalMakeMoneyInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSpringFestivalMakeMoneyInfo(ConfigDataSpringFestivalMakeMoneyInfo _1)
+	public ConfigDataSpringFestivalMakeMoneyInfo(ConfigDataSpringFestivalMakeMoneyInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MonstersKilledLimitInfo_ = _1.MonstersKilledLimitInfo_.Clone();
-		MaxScore_ = _1.MaxScore_;
-		Reward_ = _1.Reward_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MonstersKilledLimitInfo_ = p1.MonstersKilledLimitInfo_.Clone();
+		MaxScore_ = p1.MaxScore_;
+		Reward_ = p1.Reward_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataSpringFestivalMakeMoneyInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSpringFestivalMakeMoneyInfo);
+		return Equals(p1 as ConfigDataSpringFestivalMakeMoneyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSpringFestivalMakeMoneyInfo _1)
+	public bool Equals(ConfigDataSpringFestivalMakeMoneyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!MonstersKilledLimitInfo_.Equals(_1.MonstersKilledLimitInfo_))
+		if (!MonstersKilledLimitInfo_.Equals(p1.MonstersKilledLimitInfo_))
 		{
 			return false;
 		}
-		if (MaxScore != _1.MaxScore)
+		if (MaxScore != p1.MaxScore)
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataSpringFestivalMakeMoneyInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		MonstersKilledLimitInfo_.WriteTo(_1, _repeated_MonstersKilledLimitInfo_codec);
+		MonstersKilledLimitInfo_.WriteTo(p1, _repeated_MonstersKilledLimitInfo_codec);
 		if (MaxScore != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MaxScore);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MaxScore);
 		}
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Reward);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,20 +220,20 @@ public sealed class ConfigDataSpringFestivalMakeMoneyInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSpringFestivalMakeMoneyInfo _1)
+	public void MergeFrom(ConfigDataSpringFestivalMakeMoneyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (MonstersKilledLimitInfo_ == CommonFields.DefaultId2Counts)
 		{
 			MonstersKilledLimitInfo_ = CommonFields.TempId2Counts;
-			MonstersKilledLimitInfo_.Add(_1.MonstersKilledLimitInfo_);
+			MonstersKilledLimitInfo_.Add(p1.MonstersKilledLimitInfo_);
 			if (MonstersKilledLimitInfo_.Count != 0)
 			{
 				CommonFields.TempId2Counts = new RepeatedField<Id2Count>();
@@ -245,38 +245,38 @@ public sealed class ConfigDataSpringFestivalMakeMoneyInfo : IMessage<ConfigDataS
 		}
 		else
 		{
-			MonstersKilledLimitInfo_.Add(_1.MonstersKilledLimitInfo_);
+			MonstersKilledLimitInfo_.Add(p1.MonstersKilledLimitInfo_);
 		}
-		if (_1.MaxScore != 0)
+		if (p1.MaxScore != 0)
 		{
-			MaxScore = _1.MaxScore;
+			MaxScore = p1.MaxScore;
 		}
-		if (_1.Reward != 0)
+		if (p1.Reward != 0)
 		{
-			Reward = _1.Reward;
+			Reward = p1.Reward;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (MonstersKilledLimitInfo_ == CommonFields.DefaultId2Counts)
 				{
 					MonstersKilledLimitInfo_ = CommonFields.TempId2Counts;
-					MonstersKilledLimitInfo_.AddEntriesFrom(_1, _repeated_MonstersKilledLimitInfo_codec);
+					MonstersKilledLimitInfo_.AddEntriesFrom(p1, _repeated_MonstersKilledLimitInfo_codec);
 					if (MonstersKilledLimitInfo_.Count != 0)
 					{
 						CommonFields.TempId2Counts = new RepeatedField<Id2Count>();
@@ -288,14 +288,14 @@ public sealed class ConfigDataSpringFestivalMakeMoneyInfo : IMessage<ConfigDataS
 				}
 				else
 				{
-					MonstersKilledLimitInfo_.AddEntriesFrom(_1, _repeated_MonstersKilledLimitInfo_codec);
+					MonstersKilledLimitInfo_.AddEntriesFrom(p1, _repeated_MonstersKilledLimitInfo_codec);
 				}
 				break;
 			case 32u:
-				MaxScore = _1.ReadInt32();
+				MaxScore = p1.ReadInt32();
 				break;
 			case 40u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			}
 		}

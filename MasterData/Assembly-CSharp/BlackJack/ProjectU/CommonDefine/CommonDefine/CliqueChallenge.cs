@@ -28,81 +28,81 @@ public class CliqueChallenge : ICliqueChallenge
 			return m_cliqueChallenge;
 		}
 
-		public CliqueChallengeBuilder BuildPassedNormalLevelInfos(Dictionary<CliqueChallengeCliqueType, int> _1)
+		public CliqueChallengeBuilder BuildPassedNormalLevelInfos(Dictionary<CliqueChallengeCliqueType, int> p1)
 		{
-			m_cliqueChallenge.AlreadyPassNormalLevelInfos = new Dictionary<CliqueChallengeCliqueType, int>(_1);
+			m_cliqueChallenge.AlreadyPassNormalLevelInfos = new Dictionary<CliqueChallengeCliqueType, int>(p1);
 			return this;
 		}
 
-		public CliqueChallengeBuilder BuildPassedChallengeLevelInfos(Dictionary<CliqueChallengeCliqueType, int> _1)
+		public CliqueChallengeBuilder BuildPassedChallengeLevelInfos(Dictionary<CliqueChallengeCliqueType, int> p1)
 		{
-			m_cliqueChallenge.AlreadyPassChallengeLevelInfos = new Dictionary<CliqueChallengeCliqueType, int>(_1);
+			m_cliqueChallenge.AlreadyPassChallengeLevelInfos = new Dictionary<CliqueChallengeCliqueType, int>(p1);
 			return this;
 		}
 
-		public CliqueChallengeBuilder BuildLevelId2Events(Dictionary<int, CliqueChallengeEventInfo> _1)
+		public CliqueChallengeBuilder BuildLevelId2Events(Dictionary<int, CliqueChallengeEventInfo> p1)
 		{
-			m_cliqueChallenge.LevelId2Events = new Dictionary<int, CliqueChallengeEventInfo>(_1);
+			m_cliqueChallenge.LevelId2Events = new Dictionary<int, CliqueChallengeEventInfo>(p1);
 			return this;
 		}
 
-		public CliqueChallengeBuilder BuildTodayUsedSweepTimes(int _1)
+		public CliqueChallengeBuilder BuildTodayUsedSweepTimes(int p1)
 		{
-			m_cliqueChallenge.TodayUsedSweepTimes = _1;
+			m_cliqueChallenge.TodayUsedSweepTimes = p1;
 			return this;
 		}
 
-		public CliqueChallengeBuilder BuildTodayUsedCollectTimes(int _1)
+		public CliqueChallengeBuilder BuildTodayUsedCollectTimes(int p1)
 		{
-			m_cliqueChallenge.TodayUsedCollectTimes = _1;
+			m_cliqueChallenge.TodayUsedCollectTimes = p1;
 			return this;
 		}
 
-		public CliqueChallengeBuilder BuildLeftSweepTimes(int _1)
+		public CliqueChallengeBuilder BuildLeftSweepTimes(int p1)
 		{
-			m_cliqueChallenge.LeftSweepTimes = _1;
+			m_cliqueChallenge.LeftSweepTimes = p1;
 			return this;
 		}
 
-		public CliqueChallengeBuilder BuildLeftCollectTimes(int _1)
+		public CliqueChallengeBuilder BuildLeftCollectTimes(int p1)
 		{
-			m_cliqueChallenge.LeftCollectTimes = _1;
+			m_cliqueChallenge.LeftCollectTimes = p1;
 			return this;
 		}
 
-		public CliqueChallengeBuilder BuildCurWeekEventEditTimes(int _1)
+		public CliqueChallengeBuilder BuildCurWeekEventEditTimes(int p1)
 		{
-			m_cliqueChallenge.CurWeekEventEditTimes = _1;
+			m_cliqueChallenge.CurWeekEventEditTimes = p1;
 			return this;
 		}
 
-		public CliqueChallengeBuilder BuildChallengeHighestScore(Dictionary<CliqueChallengeCliqueType, int> _1)
+		public CliqueChallengeBuilder BuildChallengeHighestScore(Dictionary<CliqueChallengeCliqueType, int> p1)
 		{
-			m_cliqueChallenge.HighestScore = new Dictionary<CliqueChallengeCliqueType, int>(_1);
+			m_cliqueChallenge.HighestScore = new Dictionary<CliqueChallengeCliqueType, int>(p1);
 			return this;
 		}
 
-		public CliqueChallengeBuilder BuildEntryInfo(IDictionary<CliqueChallengeCliqueType, CliqueChallengeEntryInfo> _1)
+		public CliqueChallengeBuilder BuildEntryInfo(IDictionary<CliqueChallengeCliqueType, CliqueChallengeEntryInfo> p1)
 		{
-			m_cliqueChallenge.EntryInfos = new Dictionary<CliqueChallengeCliqueType, CliqueChallengeEntryInfo>(_1);
+			m_cliqueChallenge.EntryInfos = new Dictionary<CliqueChallengeCliqueType, CliqueChallengeEntryInfo>(p1);
 			return this;
 		}
 
-		public CliqueChallengeBuilder BuildAccumulateSweepTimes(int _1)
+		public CliqueChallengeBuilder BuildAccumulateSweepTimes(int p1)
 		{
-			m_cliqueChallenge.AccumulateSweepTimes = _1;
+			m_cliqueChallenge.AccumulateSweepTimes = p1;
 			return this;
 		}
 
-		public CliqueChallengeBuilder BuildAccumulateCollectTimes(int _1)
+		public CliqueChallengeBuilder BuildAccumulateCollectTimes(int p1)
 		{
-			m_cliqueChallenge.AccumulateCollectTimes = _1;
+			m_cliqueChallenge.AccumulateCollectTimes = p1;
 			return this;
 		}
 
-		public CliqueChallengeBuilder BuildSendNormalFirstRewardIds(List<int> _1)
+		public CliqueChallengeBuilder BuildSendNormalFirstRewardIds(List<int> p1)
 		{
-			m_cliqueChallenge.SendNormalFirstRewardIds = new HashSet<int>(_1);
+			m_cliqueChallenge.SendNormalFirstRewardIds = new HashSet<int>(p1);
 			return this;
 		}
 
@@ -161,61 +161,61 @@ public class CliqueChallenge : ICliqueChallenge
 		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CliqueChallengeEventEditTimesWeeklyLimit);
 	}
 
-	public bool CanNormalSweepTriggerRarityDrop(Random _1, int _1)
+	public bool CanNormalSweepTriggerRarityDrop(Random p1, int p2)
 	{
-		int sweapRareDropRate = GetCurrentLevelConfInfoByCliqueType((CliqueChallengeCliqueType)_1).SweapRareDropRate;
-		return _1.Next(1, 10001) <= sweapRareDropRate;
+		int sweapRareDropRate = GetCurrentLevelConfInfoByCliqueType((CliqueChallengeCliqueType)p2).SweapRareDropRate;
+		return p1.Next(1, 10001) <= sweapRareDropRate;
 	}
 
-	public int GetNormalSweepRarityDropId(int _1)
+	public int GetNormalSweepRarityDropId(int p1)
 	{
-		return GetCurrentLevelConfInfoByCliqueType((CliqueChallengeCliqueType)_1).SweapRareDropId;
+		return GetCurrentLevelConfInfoByCliqueType((CliqueChallengeCliqueType)p1).SweapRareDropId;
 	}
 
-	public ConfigDataCliqueChallengeLevelInfo GetCurLevelInfo(CliqueChallengeCliqueType _1, CliqueChallengeMode _1)
+	public ConfigDataCliqueChallengeLevelInfo GetCurLevelInfo(CliqueChallengeCliqueType p1, CliqueChallengeMode p2)
 	{
-		Dictionary<CliqueChallengeCliqueType, int> passDictByMode = GetPassDictByMode(_1);
+		Dictionary<CliqueChallengeCliqueType, int> passDictByMode = GetPassDictByMode(p2);
 		if (passDictByMode == null)
 		{
 			return null;
 		}
-		if (!passDictByMode.ContainsKey(_1))
+		if (!passDictByMode.ContainsKey(p1))
 		{
 			return null;
 		}
-		return ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(passDictByMode.get_Item(_1));
+		return ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(passDictByMode.get_Item(p1));
 	}
 
-	public ConfigDataCliqueChallengeLevelInfo GetNextLevelInfo(CliqueChallengeCliqueType _1, CliqueChallengeMode _1)
+	public ConfigDataCliqueChallengeLevelInfo GetNextLevelInfo(CliqueChallengeCliqueType p1, CliqueChallengeMode p2)
 	{
-		Dictionary<CliqueChallengeCliqueType, int> passDictByMode = GetPassDictByMode(_1);
+		Dictionary<CliqueChallengeCliqueType, int> passDictByMode = GetPassDictByMode(p2);
 		if (passDictByMode == null)
 		{
 			return null;
 		}
-		if (!passDictByMode.ContainsKey(_1))
+		if (!passDictByMode.ContainsKey(p1))
 		{
-			return ConfigDataLoader.Instance.GetCliqueChallengeNextLevelInfo(_1, _1, 0);
+			return ConfigDataLoader.Instance.GetCliqueChallengeNextLevelInfo(p2, p1, 0);
 		}
-		return ConfigDataLoader.Instance.GetCliqueChallengeNextLevelInfo(_1, _1, passDictByMode.get_Item(_1));
+		return ConfigDataLoader.Instance.GetCliqueChallengeNextLevelInfo(p2, p1, passDictByMode.get_Item(p1));
 	}
 
-	public bool IsEventComplete(int _1)
+	public bool IsEventComplete(int p1)
 	{
-		if (!LevelId2Events.TryGetValue(_1, out var value))
+		if (!LevelId2Events.TryGetValue(p1, out var value))
 		{
 			return false;
 		}
 		return value.IsComplete;
 	}
 
-	public HashSet<int> GetOccupiedCharIds(CliqueChallengeCliqueType _1, HashSet<int> _1 = null)
+	public HashSet<int> GetOccupiedCharIds(CliqueChallengeCliqueType p1, HashSet<int> p2 = null)
 	{
 		HashSet<int> hashSet = new HashSet<int>();
 		foreach (KeyValuePair<int, CliqueChallengeEventInfo> levelId2Event in LevelId2Events)
 		{
 			CliqueChallengeEventInfo value = levelId2Event.Value;
-			if (value == null || value.CliqueType != _1 || (_1 != null && _1.Contains(levelId2Event.Key)))
+			if (value == null || value.CliqueType != p1 || (p2 != null && p2.Contains(levelId2Event.Key)))
 			{
 				continue;
 			}
@@ -227,34 +227,34 @@ public class CliqueChallenge : ICliqueChallenge
 		return hashSet;
 	}
 
-	public bool IsNormalSweepMaterialContainerIdxValid(int _1, int _1)
+	public bool IsNormalSweepMaterialContainerIdxValid(int p1, int p2)
 	{
-		if (_1 < 0)
+		if (p2 < 0)
 		{
 			return false;
 		}
-		return GetCurrentLevelConfInfoByCliqueType((CliqueChallengeCliqueType)_1).SweepDropList.Count > _1;
+		return GetCurrentLevelConfInfoByCliqueType((CliqueChallengeCliqueType)p1).SweepDropList.Count > p2;
 	}
 
-	public int GetNormalSweepDropIdByCliqueType(int _1, int _1)
+	public int GetNormalSweepDropIdByCliqueType(int p1, int p2)
 	{
-		return GetCurrentLevelConfInfoByCliqueType((CliqueChallengeCliqueType)_1).SweepDropList.get_Item(_1);
+		return GetCurrentLevelConfInfoByCliqueType((CliqueChallengeCliqueType)p1).SweepDropList.get_Item(p2);
 	}
 
-	public int GetSweepNormalLevelNeedEnergy(int _1)
+	public int GetSweepNormalLevelNeedEnergy(int p1)
 	{
-		ConfigDataCliqueChallengeLevelInfo currentLevelConfInfoByCliqueType = GetCurrentLevelConfInfoByCliqueType((CliqueChallengeCliqueType)_1);
-		Debug.Assert(currentLevelConfInfoByCliqueType != null, "confInfo == null, type " + _1);
+		ConfigDataCliqueChallengeLevelInfo currentLevelConfInfoByCliqueType = GetCurrentLevelConfInfoByCliqueType((CliqueChallengeCliqueType)p1);
+		Debug.Assert(currentLevelConfInfoByCliqueType != null, "confInfo == null, type " + p1);
 		return currentLevelConfInfoByCliqueType.SweepEnergyCost;
 	}
 
-	public bool CheckCharIdsValid(CliqueChallengeCliqueType _1, List<int> _1)
+	public bool CheckCharIdsValid(CliqueChallengeCliqueType p1, List<int> p2)
 	{
 		HashSet<int> hashSet = new HashSet<int>();
 		foreach (KeyValuePair<int, CliqueChallengeEventInfo> levelId2Event in LevelId2Events)
 		{
 			CliqueChallengeEventInfo value = levelId2Event.Value;
-			if (value == null || value.CliqueType != _1)
+			if (value == null || value.CliqueType != p1)
 			{
 				continue;
 			}
@@ -263,7 +263,7 @@ public class CliqueChallenge : ICliqueChallenge
 				hashSet.Add(charId);
 			}
 		}
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			if (hashSet.Contains(item))
 			{
@@ -274,13 +274,13 @@ public class CliqueChallenge : ICliqueChallenge
 		return true;
 	}
 
-	public List<int> GetCliqueChallengeBannedCharIds(CliqueChallengeCliqueType _1)
+	public List<int> GetCliqueChallengeBannedCharIds(CliqueChallengeCliqueType p1)
 	{
 		List<int> list = new List<int>();
 		foreach (KeyValuePair<int, CliqueChallengeEventInfo> levelId2Event in LevelId2Events)
 		{
 			CliqueChallengeEventInfo value = levelId2Event.Value;
-			if (value != null && value.CliqueType == _1)
+			if (value != null && value.CliqueType == p1)
 			{
 				list.AddRange(value.CharIds);
 			}
@@ -288,15 +288,15 @@ public class CliqueChallenge : ICliqueChallenge
 		return list;
 	}
 
-	public int GetCliqueChallengeHighestScoreByCliqueType(CliqueChallengeCliqueType _1, bool _1)
+	public int GetCliqueChallengeHighestScoreByCliqueType(CliqueChallengeCliqueType p1, bool p2)
 	{
 		CliqueChallengeEntryInfo value = null;
-		if (!EntryInfos.TryGetValue(_1, out value))
+		if (!EntryInfos.TryGetValue(p1, out value))
 		{
 			return 0;
 		}
 		CliqueChallengeScoreInfoFacade cliqueChallengeScoreInfoFacade = null;
-		cliqueChallengeScoreInfoFacade = ((!_1) ? value.BestResult : value.EnergyBestResult);
+		cliqueChallengeScoreInfoFacade = ((!p2) ? value.BestResult : value.EnergyBestResult);
 		if (cliqueChallengeScoreInfoFacade == null)
 		{
 			return 0;
@@ -308,9 +308,9 @@ public class CliqueChallenge : ICliqueChallenge
 		return cliqueChallengeScoreInfoFacade.Summary.Score(cliqueChallengeScoreInfoFacade.ChallengeHighestScoreLevelInfos.Count);
 	}
 
-	public Dictionary<CliqueChallengeCliqueType, int> GetPassDictByMode(CliqueChallengeMode _1)
+	public Dictionary<CliqueChallengeCliqueType, int> GetPassDictByMode(CliqueChallengeMode p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			CliqueChallengeMode.CliqueChallengeMode_Normal => AlreadyPassNormalLevelInfos, 
 			CliqueChallengeMode.CliqueChallengeMode_Challenge => AlreadyPassChallengeLevelInfos, 
@@ -318,24 +318,24 @@ public class CliqueChallenge : ICliqueChallenge
 		};
 	}
 
-	public int GetPassOrSweepLevelNeedEnergyValByLevelConfId(int _1)
+	public int GetPassOrSweepLevelNeedEnergyValByLevelConfId(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1)?.EnergyCost ?? 0;
+		return ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(p1)?.EnergyCost ?? 0;
 	}
 
-	public CliqueChallengeEventInfo GetCliqueChallengeEventInfo(int _1)
+	public CliqueChallengeEventInfo GetCliqueChallengeEventInfo(int p1)
 	{
-		if (!LevelId2Events.TryGetValue(_1, out var value))
+		if (!LevelId2Events.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public bool IsLevelValid(int _1, out bool _1)
+	public bool IsLevelValid(int p1, out bool p2)
 	{
-		_1 = false;
-		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1);
+		p2 = false;
+		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(p1);
 		if (configDataCliqueChallengeLevelInfo == null)
 		{
 			return false;
@@ -349,7 +349,7 @@ public class CliqueChallenge : ICliqueChallenge
 		{
 			if (configDataCliqueChallengeLevelInfo.Level == 1)
 			{
-				_1 = true;
+				p2 = true;
 				return true;
 			}
 			return false;
@@ -363,22 +363,22 @@ public class CliqueChallenge : ICliqueChallenge
 		{
 			return false;
 		}
-		_1 = configDataCliqueChallengeLevelInfo.Level == configDataCliqueChallengeLevelInfo2.Level + 1;
+		p2 = configDataCliqueChallengeLevelInfo.Level == configDataCliqueChallengeLevelInfo2.Level + 1;
 		return true;
 	}
 
-	public bool IsUnlockChallengeMode(CliqueChallengeCliqueType _1)
+	public bool IsUnlockChallengeMode(CliqueChallengeCliqueType p1)
 	{
-		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo((int)_1);
+		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo((int)p1);
 		if (configDataCliqueChallengeCliqueInfo == null)
 		{
 			return false;
 		}
-		if (!AlreadyPassNormalLevelInfos.ContainsKey(_1))
+		if (!AlreadyPassNormalLevelInfos.ContainsKey(p1))
 		{
 			return configDataCliqueChallengeCliqueInfo.ChallengeModeUnlockLevelId <= 0;
 		}
-		return AlreadyPassNormalLevelInfos.get_Item(_1) >= configDataCliqueChallengeCliqueInfo.ChallengeModeUnlockLevelId;
+		return AlreadyPassNormalLevelInfos.get_Item(p1) >= configDataCliqueChallengeCliqueInfo.ChallengeModeUnlockLevelId;
 	}
 
 	public List<int> GetAllCompleteEventIds()
@@ -399,9 +399,9 @@ public class CliqueChallenge : ICliqueChallenge
 		return list;
 	}
 
-	public bool IsLevelAlreayFirstPass(int _1)
+	public bool IsLevelAlreayFirstPass(int p1)
 	{
-		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1);
+		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(p1);
 		if (configDataCliqueChallengeLevelInfo == null)
 		{
 			return false;
@@ -423,49 +423,49 @@ public class CliqueChallenge : ICliqueChallenge
 		return configDataCliqueChallengeLevelInfo.Level <= configDataCliqueChallengeLevelInfo2.Level;
 	}
 
-	public void GmUnlockChallengeLevel(int _1)
+	public void GmUnlockChallengeLevel(int p1)
 	{
-		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(_1);
-		if (AlreadyPassNormalLevelInfos.ContainsKey((CliqueChallengeCliqueType)_1))
+		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(p1);
+		if (AlreadyPassNormalLevelInfos.ContainsKey((CliqueChallengeCliqueType)p1))
 		{
-			AlreadyPassNormalLevelInfos.set_Item((CliqueChallengeCliqueType)_1, configDataCliqueChallengeCliqueInfo.ChallengeModeUnlockLevelId);
+			AlreadyPassNormalLevelInfos.set_Item((CliqueChallengeCliqueType)p1, configDataCliqueChallengeCliqueInfo.ChallengeModeUnlockLevelId);
 		}
 		else
 		{
-			AlreadyPassNormalLevelInfos.Add((CliqueChallengeCliqueType)_1, configDataCliqueChallengeCliqueInfo.ChallengeModeUnlockLevelId);
+			AlreadyPassNormalLevelInfos.Add((CliqueChallengeCliqueType)p1, configDataCliqueChallengeCliqueInfo.ChallengeModeUnlockLevelId);
 		}
 		SetDirty();
 	}
 
-	public void GmSetAccumulateSweepTimes(int _1)
+	public void GmSetAccumulateSweepTimes(int p1)
 	{
-		AccumulateSweepTimes = _1;
+		AccumulateSweepTimes = p1;
 		SetDirty();
 	}
 
-	public void GmSetAccumulateCollectTimes(int _1)
+	public void GmSetAccumulateCollectTimes(int p1)
 	{
-		AccumulateCollectTimes = _1;
+		AccumulateCollectTimes = p1;
 		SetDirty();
 	}
 
-	public void GmSetCollectTimes(int _1)
+	public void GmSetCollectTimes(int p1)
 	{
-		LeftCollectTimes = _1;
+		LeftCollectTimes = p1;
 		SetDirty();
 	}
 
-	public void GmSetSweepTimes(int _1)
+	public void GmSetSweepTimes(int p1)
 	{
-		LeftSweepTimes = _1;
+		LeftSweepTimes = p1;
 		SetDirty();
 	}
 
-	public void GmUnlockAllEventLevels(int _1)
+	public void GmUnlockAllEventLevels(int p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataCliqueChallengeLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataCliqueChallengeLevelInfo())
 		{
-			if (item.Value.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_NormalEvent && item.Value.CliqueType == (CliqueChallengeCliqueType)_1 && !LevelId2Events.ContainsKey(item.Key))
+			if (item.Value.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_NormalEvent && item.Value.CliqueType == (CliqueChallengeCliqueType)p1 && !LevelId2Events.ContainsKey(item.Key))
 			{
 				LevelId2Events.Add(item.Key, new CliqueChallengeEventInfo
 				{
@@ -477,71 +477,71 @@ public class CliqueChallenge : ICliqueChallenge
 		SetDirty();
 	}
 
-	public void GmSetLevel(CliqueChallengeMode _1, CliqueChallengeCliqueType _1, int _1)
+	public void GmSetLevel(CliqueChallengeMode p1, CliqueChallengeCliqueType p2, int p3)
 	{
-		Dictionary<CliqueChallengeCliqueType, int> passDictByMode = GetPassDictByMode(_1);
+		Dictionary<CliqueChallengeCliqueType, int> passDictByMode = GetPassDictByMode(p1);
 		if (passDictByMode == null)
 		{
 			return;
 		}
-		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1);
-		if (configDataCliqueChallengeLevelInfo != null && configDataCliqueChallengeLevelInfo.CliqueType == _1 && _1 == CliqueChallengeHelper.GetModeByLevelType(configDataCliqueChallengeLevelInfo.LevelType))
+		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(p3);
+		if (configDataCliqueChallengeLevelInfo != null && configDataCliqueChallengeLevelInfo.CliqueType == p2 && p1 == CliqueChallengeHelper.GetModeByLevelType(configDataCliqueChallengeLevelInfo.LevelType))
 		{
-			if (!passDictByMode.ContainsKey(_1))
+			if (!passDictByMode.ContainsKey(p2))
 			{
-				passDictByMode.Add(_1, _1);
+				passDictByMode.Add(p2, p3);
 			}
 			else
 			{
-				passDictByMode.set_Item(_1, _1);
+				passDictByMode.set_Item(p2, p3);
 			}
 			SetDirty();
 		}
 	}
 
-	public void GmSetEventEditTimes(int _1)
+	public void GmSetEventEditTimes(int p1)
 	{
-		CurWeekEventEditTimes = _1;
+		CurWeekEventEditTimes = p1;
 		SetDirty();
 	}
 
-	public void RegEventOnUpdate(Action _1)
+	public void RegEventOnUpdate(Action p1)
 	{
-		m_onUpdate = (Action)Delegate.Combine(m_onUpdate, _1);
+		m_onUpdate = (Action)Delegate.Combine(m_onUpdate, p1);
 	}
 
-	public void RegEventOnLeaderboardUpdate(Action<CliqueChallengeCliqueType> _1)
+	public void RegEventOnLeaderboardUpdate(Action<CliqueChallengeCliqueType> p1)
 	{
-		m_onLeaderboardUpdate = (Action<CliqueChallengeCliqueType>)Delegate.Combine(m_onLeaderboardUpdate, _1);
+		m_onLeaderboardUpdate = (Action<CliqueChallengeCliqueType>)Delegate.Combine(m_onLeaderboardUpdate, p1);
 	}
 
-	public void ResetSweepAndCollectTimes(int _1, int _1)
+	public void ResetSweepAndCollectTimes(int p1, int p2)
 	{
-		LeftSweepTimes = _1;
-		LeftCollectTimes = _1;
+		LeftSweepTimes = p1;
+		LeftCollectTimes = p2;
 		TodayUsedSweepTimes = int.MinValue;
 		TodayUsedCollectTimes = int.MinValue;
 		SetDirty();
 	}
 
-	public void ResetCollectTimes(int _1)
+	public void ResetCollectTimes(int p1)
 	{
-		LeftCollectTimes = _1;
+		LeftCollectTimes = p1;
 		TodayUsedCollectTimes = int.MinValue;
 		SetDirty();
 	}
 
-	public int IncCollectTimesByActivity(int _1)
+	public int IncCollectTimesByActivity(int p1)
 	{
-		LeftCollectTimes += _1;
+		LeftCollectTimes += p1;
 		SetDirty();
 		return LeftCollectTimes;
 	}
 
-	public void OnDailyRefresh(int _1, int _1)
+	public void OnDailyRefresh(int p1, int p2)
 	{
-		LeftSweepTimes += _1;
-		LeftCollectTimes += _1;
+		LeftSweepTimes += p1;
+		LeftCollectTimes += p2;
 		SetDirty();
 	}
 
@@ -551,26 +551,26 @@ public class CliqueChallenge : ICliqueChallenge
 		SetDirty();
 	}
 
-	public void AfterFirstPass(CliqueChallengeMode _1, CliqueChallengeCliqueType _1, int _1)
+	public void AfterFirstPass(CliqueChallengeMode p1, CliqueChallengeCliqueType p2, int p3)
 	{
-		Dictionary<CliqueChallengeCliqueType, int> passDictByMode = GetPassDictByMode(_1);
+		Dictionary<CliqueChallengeCliqueType, int> passDictByMode = GetPassDictByMode(p1);
 		if (passDictByMode != null)
 		{
-			if (!passDictByMode.ContainsKey(_1))
+			if (!passDictByMode.ContainsKey(p2))
 			{
-				passDictByMode.Add(_1, _1);
+				passDictByMode.Add(p2, p3);
 			}
 			else
 			{
-				passDictByMode.set_Item(_1, _1);
+				passDictByMode.set_Item(p2, p3);
 			}
 		}
 		SetDirty();
 	}
 
-	public void TryUpdateChallengeScore(int _1, int _1, IEnumerable<CharSimpleInfo> _1, bool _1)
+	public void TryUpdateChallengeScore(int p1, int p2, IEnumerable<CharSimpleInfo> p3, bool p4)
 	{
-		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1);
+		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(p1);
 		if (configDataCliqueChallengeLevelInfo == null || configDataCliqueChallengeLevelInfo.LevelType != CliqueChallengeLevelType.CliqueChallengeLevelType_ChallengeBattle)
 		{
 			return;
@@ -578,16 +578,16 @@ public class CliqueChallenge : ICliqueChallenge
 		CliqueChallengeCliqueType cliqueType = configDataCliqueChallengeLevelInfo.CliqueType;
 		CliqueChallengeLevelInfo cliqueChallengeLevelInfo = new CliqueChallengeLevelInfo
 		{
-			RoundNum = _1,
-			Id = _1
+			RoundNum = p2,
+			Id = p1
 		};
-		cliqueChallengeLevelInfo.UsedCharSimpleInfos.AddRange(_1);
+		cliqueChallengeLevelInfo.UsedCharSimpleInfos.AddRange(p3);
 		CliqueChallengeScoreInfoFacade cliqueChallengeScoreInfoFacade = null;
 		if (EntryInfos.ContainsKey(cliqueType))
 		{
-			cliqueChallengeScoreInfoFacade = (_1 ? EntryInfos.get_Item(cliqueType).EnergyBestResult : EntryInfos.get_Item(cliqueType).BestResult);
+			cliqueChallengeScoreInfoFacade = (p4 ? EntryInfos.get_Item(cliqueType).EnergyBestResult : EntryInfos.get_Item(cliqueType).BestResult);
 			List<CliqueChallengeLevelInfo> challengeHighestScoreLevelInfos = cliqueChallengeScoreInfoFacade.ChallengeHighestScoreLevelInfos;
-			CliqueChallengeLevelInfo cliqueChallengeLevelInfo2 = challengeHighestScoreLevelInfos.Find((CliqueChallengeLevelInfo cliqueChallengeLevelInfo3) => cliqueChallengeLevelInfo3.Id == _1);
+			CliqueChallengeLevelInfo cliqueChallengeLevelInfo2 = challengeHighestScoreLevelInfos.Find((CliqueChallengeLevelInfo cliqueChallengeLevelInfo3) => cliqueChallengeLevelInfo3.Id == p1);
 			int num = 0;
 			int num2 = 0;
 			if (cliqueChallengeLevelInfo2 != null)
@@ -611,33 +611,33 @@ public class CliqueChallenge : ICliqueChallenge
 			ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(summary.HighestPassLevelId);
 			if (configDataCliqueChallengeLevelInfo2 == null)
 			{
-				summary.HighestPassLevelId = _1;
+				summary.HighestPassLevelId = p1;
 			}
 			else if (configDataCliqueChallengeLevelInfo2.Level < cliqueChallengeLevelInfo.ConfLevelInfo.Level)
 			{
-				summary.HighestPassLevelId = _1;
+				summary.HighestPassLevelId = p1;
 			}
-			if (EntryInfos.get_Item(cliqueType).LevelInfos.TryGetValue(_1, out var value))
+			if (EntryInfos.get_Item(cliqueType).LevelInfos.TryGetValue(p1, out var value))
 			{
 				if (value.ConfLevelInfo == null || value.ConfLevelInfo.Level < cliqueChallengeLevelInfo.ConfLevelInfo.Level)
 				{
-					EntryInfos.get_Item(cliqueType).LevelInfos.set_Item(_1, cliqueChallengeLevelInfo);
+					EntryInfos.get_Item(cliqueType).LevelInfos.set_Item(p1, cliqueChallengeLevelInfo);
 				}
 			}
 			else
 			{
-				EntryInfos.get_Item(cliqueType).LevelInfos.set_Item(_1, cliqueChallengeLevelInfo);
+				EntryInfos.get_Item(cliqueType).LevelInfos.set_Item(p1, cliqueChallengeLevelInfo);
 			}
 		}
 		else
 		{
 			EntryInfos.set_Item(cliqueType, new CliqueChallengeEntryInfo());
-			cliqueChallengeScoreInfoFacade = (_1 ? EntryInfos.get_Item(cliqueType).EnergyBestResult : EntryInfos.get_Item(cliqueType).BestResult);
+			cliqueChallengeScoreInfoFacade = (p4 ? EntryInfos.get_Item(cliqueType).EnergyBestResult : EntryInfos.get_Item(cliqueType).BestResult);
 			CliqueChallengeScoreInfoSummary summary2 = cliqueChallengeScoreInfoFacade.Summary;
 			summary2.AccumulateRoundCount += cliqueChallengeLevelInfo.RoundNum;
-			summary2.HighestPassLevelId = _1;
+			summary2.HighestPassLevelId = p1;
 			cliqueChallengeScoreInfoFacade.ChallengeHighestScoreLevelInfos.Add(cliqueChallengeLevelInfo);
-			EntryInfos.get_Item(cliqueType).LevelInfos.set_Item(_1, cliqueChallengeLevelInfo);
+			EntryInfos.get_Item(cliqueType).LevelInfos.set_Item(p1, cliqueChallengeLevelInfo);
 		}
 		cliqueChallengeScoreInfoFacade.ChallengeHighestScoreLevelInfos.Sort((CliqueChallengeLevelInfo cliqueChallengeLevelInfo3, CliqueChallengeLevelInfo cliqueChallengeLevelInfo4) =>
 		{
@@ -649,30 +649,30 @@ public class CliqueChallenge : ICliqueChallenge
 		SetLeaderboardDirty(cliqueType);
 	}
 
-	public void AfterCompleteEvent(CliqueChallengeEventInfo _1)
+	public void AfterCompleteEvent(CliqueChallengeEventInfo p1)
 	{
-		if (!LevelId2Events.ContainsKey(_1.LevelId))
+		if (!LevelId2Events.ContainsKey(p1.LevelId))
 		{
-			LevelId2Events.Add(_1.LevelId, _1);
+			LevelId2Events.Add(p1.LevelId, p1);
 		}
 		else
 		{
-			LevelId2Events.set_Item(_1.LevelId, _1);
+			LevelId2Events.set_Item(p1.LevelId, p1);
 		}
-		if (!AlreadyPassNormalLevelInfos.ContainsKey(_1.CliqueType))
+		if (!AlreadyPassNormalLevelInfos.ContainsKey(p1.CliqueType))
 		{
-			AlreadyPassNormalLevelInfos.Add(_1.CliqueType, _1.LevelId);
+			AlreadyPassNormalLevelInfos.Add(p1.CliqueType, p1.LevelId);
 		}
 		else
 		{
-			AlreadyPassNormalLevelInfos.set_Item(_1.CliqueType, _1.LevelId);
+			AlreadyPassNormalLevelInfos.set_Item(p1.CliqueType, p1.LevelId);
 		}
 		SetDirty();
 	}
 
-	public void AfterUpdateEvents(List<CliqueChallengeEventInfo> _1)
+	public void AfterUpdateEvents(List<CliqueChallengeEventInfo> p1)
 	{
-		foreach (CliqueChallengeEventInfo item in _1)
+		foreach (CliqueChallengeEventInfo item in p1)
 		{
 			if (!LevelId2Events.ContainsKey(item.LevelId))
 			{
@@ -687,10 +687,10 @@ public class CliqueChallenge : ICliqueChallenge
 		SetDirty();
 	}
 
-	public void AfterSweep(bool _1)
+	public void AfterSweep(bool p1)
 	{
 		LeftSweepTimes--;
-		if (_1)
+		if (p1)
 		{
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CliqueAccumulateSweepRewardTimes);
 			AccumulateSweepTimes++;
@@ -699,10 +699,10 @@ public class CliqueChallenge : ICliqueChallenge
 		SetDirty();
 	}
 
-	public void AfterCollect(bool _1)
+	public void AfterCollect(bool p1)
 	{
 		LeftCollectTimes--;
-		if (_1)
+		if (p1)
 		{
 			AccumulateCollectTimes++;
 			AccumulateCollectTimes %= ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CliqueAccumulateCollectRewardTimes);
@@ -718,30 +718,30 @@ public class CliqueChallenge : ICliqueChallenge
 		}
 	}
 
-	public void AddSweepTimes(int _1)
+	public void AddSweepTimes(int p1)
 	{
-		LeftSweepTimes += _1;
+		LeftSweepTimes += p1;
 		SetDirty();
 	}
 
-	public void AddCollectTimes(int _1)
+	public void AddCollectTimes(int p1)
 	{
-		LeftCollectTimes += _1;
+		LeftCollectTimes += p1;
 		SetDirty();
 	}
 
-	public ConfigDataCliqueChallengeLevelInfo GetCurrentLevelConfInfoByCliqueType(CliqueChallengeCliqueType _1)
+	public ConfigDataCliqueChallengeLevelInfo GetCurrentLevelConfInfoByCliqueType(CliqueChallengeCliqueType p1)
 	{
-		if (AlreadyPassNormalLevelInfos.TryGetValue(_1, out var value))
+		if (AlreadyPassNormalLevelInfos.TryGetValue(p1, out var value))
 		{
 			return ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(value);
 		}
-		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo((int)_1);
+		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo((int)p1);
 		if (configDataCliqueChallengeCliqueInfo == null || !configDataCliqueChallengeCliqueInfo.CanPassFirstLevel)
 		{
 			return null;
 		}
-		ConfigDataCliqueChallengeLevelInfo cliqueChallengeNextLevelInfo = ConfigDataLoader.Instance.GetCliqueChallengeNextLevelInfo(CliqueChallengeMode.CliqueChallengeMode_Normal, _1, 0);
+		ConfigDataCliqueChallengeLevelInfo cliqueChallengeNextLevelInfo = ConfigDataLoader.Instance.GetCliqueChallengeNextLevelInfo(CliqueChallengeMode.CliqueChallengeMode_Normal, p1, 0);
 		if (cliqueChallengeNextLevelInfo != null && cliqueChallengeNextLevelInfo.Level == 1)
 		{
 			return cliqueChallengeNextLevelInfo;
@@ -749,19 +749,19 @@ public class CliqueChallenge : ICliqueChallenge
 		return null;
 	}
 
-	public void SendNormalFirstReward(int _1)
+	public void SendNormalFirstReward(int p1)
 	{
-		if (SendNormalFirstRewardIds.Add(_1))
+		if (SendNormalFirstRewardIds.Add(p1))
 		{
 			SetDirty();
 		}
 	}
 
-	private void SetLeaderboardDirty(CliqueChallengeCliqueType _1)
+	private void SetLeaderboardDirty(CliqueChallengeCliqueType p1)
 	{
 		if (m_onLeaderboardUpdate != null)
 		{
-			m_onLeaderboardUpdate(_1);
+			m_onLeaderboardUpdate(p1);
 		}
 	}
 }

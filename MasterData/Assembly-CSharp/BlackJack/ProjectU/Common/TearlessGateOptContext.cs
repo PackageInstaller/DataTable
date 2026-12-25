@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateOptContext
 {
 	[CompilerGenerated]
-	private Grid2D _0024ETA;
+	private Grid2D _0024XTA;
 
 	[CompilerGenerated]
-	private int _0024fTA;
+	private int _0024yTA;
 
 	[CompilerGenerated]
-	private int _0024FTA;
+	private int _0024YTA;
 
 	[CompilerGenerated]
-	private Grid2D _0024gTA;
+	private Grid2D _0024zTA;
 
 	[CompilerGenerated]
-	private int _0024GTA;
+	private int _0024ZTA;
 
 	[CompilerGenerated]
-	private int _0024hTA;
+	private int _0024auA;
 
 	public List<TearlessGateBattleGridInfo> Targets = new List<TearlessGateBattleGridInfo>();
 
@@ -30,12 +30,12 @@ public class TearlessGateOptContext
 		[CompilerGenerated]
 		get
 		{
-			return _0024ETA;
+			return _0024XTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ETA = value;
+			_0024XTA = value;
 		}
 	}
 
@@ -44,12 +44,12 @@ public class TearlessGateOptContext
 		[CompilerGenerated]
 		get
 		{
-			return _0024fTA;
+			return _0024yTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fTA = value;
+			_0024yTA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class TearlessGateOptContext
 		[CompilerGenerated]
 		get
 		{
-			return _0024FTA;
+			return _0024YTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FTA = value;
+			_0024YTA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class TearlessGateOptContext
 		[CompilerGenerated]
 		get
 		{
-			return _0024gTA;
+			return _0024zTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gTA = value;
+			_0024zTA = value;
 		}
 	}
 
@@ -86,12 +86,12 @@ public class TearlessGateOptContext
 		[CompilerGenerated]
 		get
 		{
-			return _0024GTA;
+			return _0024ZTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GTA = value;
+			_0024ZTA = value;
 		}
 	}
 
@@ -100,12 +100,12 @@ public class TearlessGateOptContext
 		[CompilerGenerated]
 		get
 		{
-			return _0024hTA;
+			return _0024auA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hTA = value;
+			_0024auA = value;
 		}
 	}
 }

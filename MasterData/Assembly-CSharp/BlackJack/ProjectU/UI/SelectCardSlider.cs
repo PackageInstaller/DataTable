@@ -19,20 +19,20 @@ public class SelectCardSlider : MonoBehaviour, IDragHandler, IEventSystemHandler
 		}
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
-		startDragPt = _1.position;
+		startDragPt = p1.position;
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		if (onSlide != null)
 		{
-			onSlide(_1.position.x - startDragPt.x);
+			onSlide(p1.position.x - startDragPt.x);
 		}
 	}
 }

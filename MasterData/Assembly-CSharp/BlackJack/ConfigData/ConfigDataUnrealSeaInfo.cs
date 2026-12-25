@@ -221,7 +221,7 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ScenarioStrKey
@@ -236,7 +236,7 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 		}
 	}
 
-	public string Scenario => ConfigDataUtils._0024MGb(ScenarioStrKey);
+	public string Scenario => ConfigDataUtils._0024Shb(ScenarioStrKey);
 
 	public bool IsLineModeSupport()
 	{
@@ -261,24 +261,24 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaInfo(ConfigDataUnrealSeaInfo _1)
+	public ConfigDataUnrealSeaInfo(ConfigDataUnrealSeaInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BattleSectionId_ = _1.BattleSectionId_;
-		DialogSectionId_ = _1.DialogSectionId_;
-		TreasureBoxSectionId_ = _1.TreasureBoxSectionId_;
-		UnlockCond_ = _1.UnlockCond_.Clone();
-		PreSection_ = _1.PreSection_.Clone();
-		DaysSinceFuncOpen_ = _1.DaysSinceFuncOpen_;
-		Image_ = _1.Image_;
-		ImageBefore_ = _1.ImageBefore_;
-		UnLockBeforeAction_ = _1.UnLockBeforeAction_.Clone();
-		UnLockAfterAction_ = _1.UnLockAfterAction_.Clone();
-		ChapterType_ = _1.ChapterType_;
-		NameStrKey_ = _1.NameStrKey_;
-		ScenarioStrKey_ = _1.ScenarioStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BattleSectionId_ = p1.BattleSectionId_;
+		DialogSectionId_ = p1.DialogSectionId_;
+		TreasureBoxSectionId_ = p1.TreasureBoxSectionId_;
+		UnlockCond_ = p1.UnlockCond_.Clone();
+		PreSection_ = p1.PreSection_.Clone();
+		DaysSinceFuncOpen_ = p1.DaysSinceFuncOpen_;
+		Image_ = p1.Image_;
+		ImageBefore_ = p1.ImageBefore_;
+		UnLockBeforeAction_ = p1.UnLockBeforeAction_.Clone();
+		UnLockAfterAction_ = p1.UnLockAfterAction_.Clone();
+		ChapterType_ = p1.ChapterType_;
+		NameStrKey_ = p1.NameStrKey_;
+		ScenarioStrKey_ = p1.ScenarioStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -288,79 +288,79 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaInfo);
+		return Equals(p1 as ConfigDataUnrealSeaInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaInfo _1)
+	public bool Equals(ConfigDataUnrealSeaInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BattleSectionId != _1.BattleSectionId)
+		if (BattleSectionId != p1.BattleSectionId)
 		{
 			return false;
 		}
-		if (DialogSectionId != _1.DialogSectionId)
+		if (DialogSectionId != p1.DialogSectionId)
 		{
 			return false;
 		}
-		if (TreasureBoxSectionId != _1.TreasureBoxSectionId)
+		if (TreasureBoxSectionId != p1.TreasureBoxSectionId)
 		{
 			return false;
 		}
-		if (!UnlockCond_.Equals(_1.UnlockCond_))
+		if (!UnlockCond_.Equals(p1.UnlockCond_))
 		{
 			return false;
 		}
-		if (!PreSection_.Equals(_1.PreSection_))
+		if (!PreSection_.Equals(p1.PreSection_))
 		{
 			return false;
 		}
-		if (DaysSinceFuncOpen != _1.DaysSinceFuncOpen)
+		if (DaysSinceFuncOpen != p1.DaysSinceFuncOpen)
 		{
 			return false;
 		}
-		if (Image != _1.Image)
+		if (Image != p1.Image)
 		{
 			return false;
 		}
-		if (ImageBefore != _1.ImageBefore)
+		if (ImageBefore != p1.ImageBefore)
 		{
 			return false;
 		}
-		if (!UnLockBeforeAction_.Equals(_1.UnLockBeforeAction_))
+		if (!UnLockBeforeAction_.Equals(p1.UnLockBeforeAction_))
 		{
 			return false;
 		}
-		if (!UnLockAfterAction_.Equals(_1.UnLockAfterAction_))
+		if (!UnLockAfterAction_.Equals(p1.UnLockAfterAction_))
 		{
 			return false;
 		}
-		if (ChapterType != _1.ChapterType)
+		if (ChapterType != p1.ChapterType)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (ScenarioStrKey != _1.ScenarioStrKey)
+		if (ScenarioStrKey != p1.ScenarioStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -425,65 +425,65 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BattleSectionId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleSectionId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleSectionId);
 		}
 		if (DialogSectionId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DialogSectionId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DialogSectionId);
 		}
 		if (TreasureBoxSectionId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(TreasureBoxSectionId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(TreasureBoxSectionId);
 		}
-		UnlockCond_.WriteTo(_1, _repeated_UnlockCond_codec);
-		PreSection_.WriteTo(_1, _repeated_PreSection_codec);
+		UnlockCond_.WriteTo(p1, _repeated_UnlockCond_codec);
+		PreSection_.WriteTo(p1, _repeated_PreSection_codec);
 		if (DaysSinceFuncOpen != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(DaysSinceFuncOpen);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(DaysSinceFuncOpen);
 		}
 		if (Image.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(Image);
+			p1.WriteRawTag(74);
+			p1.WriteString(Image);
 		}
 		if (ImageBefore.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(ImageBefore);
+			p1.WriteRawTag(82);
+			p1.WriteString(ImageBefore);
 		}
-		UnLockBeforeAction_.WriteTo(_1, _repeated_UnLockBeforeAction_codec);
-		UnLockAfterAction_.WriteTo(_1, _repeated_UnLockAfterAction_codec);
+		UnLockBeforeAction_.WriteTo(p1, _repeated_UnLockBeforeAction_codec);
+		UnLockAfterAction_.WriteTo(p1, _repeated_UnLockAfterAction_codec);
 		if (ChapterType != UnrealSeaNodeChapterType.UnrealSeaNodeChapterType_Default)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteEnum((int)ChapterType);
+			p1.WriteRawTag(104);
+			p1.WriteEnum((int)ChapterType);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(NameStrKey);
 		}
 		if (ScenarioStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(ScenarioStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(ScenarioStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -543,32 +543,32 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaInfo _1)
+	public void MergeFrom(ConfigDataUnrealSeaInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.BattleSectionId != 0)
+		if (p1.BattleSectionId != 0)
 		{
-			BattleSectionId = _1.BattleSectionId;
+			BattleSectionId = p1.BattleSectionId;
 		}
-		if (_1.DialogSectionId != 0)
+		if (p1.DialogSectionId != 0)
 		{
-			DialogSectionId = _1.DialogSectionId;
+			DialogSectionId = p1.DialogSectionId;
 		}
-		if (_1.TreasureBoxSectionId != 0)
+		if (p1.TreasureBoxSectionId != 0)
 		{
-			TreasureBoxSectionId = _1.TreasureBoxSectionId;
+			TreasureBoxSectionId = p1.TreasureBoxSectionId;
 		}
 		if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockCond_ = CommonFields.TempConditionInfos;
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 			if (UnlockCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -580,12 +580,12 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 		}
 		else
 		{
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 		}
 		if (PreSection_ == CommonFields.DefaultInts)
 		{
 			PreSection_ = CommonFields.TempInts;
-			PreSection_.Add(_1.PreSection_);
+			PreSection_.Add(p1.PreSection_);
 			if (PreSection_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -597,24 +597,24 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 		}
 		else
 		{
-			PreSection_.Add(_1.PreSection_);
+			PreSection_.Add(p1.PreSection_);
 		}
-		if (_1.DaysSinceFuncOpen != 0)
+		if (p1.DaysSinceFuncOpen != 0)
 		{
-			DaysSinceFuncOpen = _1.DaysSinceFuncOpen;
+			DaysSinceFuncOpen = p1.DaysSinceFuncOpen;
 		}
-		if (_1.Image.Length != 0)
+		if (p1.Image.Length != 0)
 		{
-			Image = _1.Image;
+			Image = p1.Image;
 		}
-		if (_1.ImageBefore.Length != 0)
+		if (p1.ImageBefore.Length != 0)
 		{
-			ImageBefore = _1.ImageBefore;
+			ImageBefore = p1.ImageBefore;
 		}
 		if (UnLockBeforeAction_ == CommonFields.DefaultInts)
 		{
 			UnLockBeforeAction_ = CommonFields.TempInts;
-			UnLockBeforeAction_.Add(_1.UnLockBeforeAction_);
+			UnLockBeforeAction_.Add(p1.UnLockBeforeAction_);
 			if (UnLockBeforeAction_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -626,12 +626,12 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 		}
 		else
 		{
-			UnLockBeforeAction_.Add(_1.UnLockBeforeAction_);
+			UnLockBeforeAction_.Add(p1.UnLockBeforeAction_);
 		}
 		if (UnLockAfterAction_ == CommonFields.DefaultInts)
 		{
 			UnLockAfterAction_ = CommonFields.TempInts;
-			UnLockAfterAction_.Add(_1.UnLockAfterAction_);
+			UnLockAfterAction_.Add(p1.UnLockAfterAction_);
 			if (UnLockAfterAction_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -643,51 +643,51 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 		}
 		else
 		{
-			UnLockAfterAction_.Add(_1.UnLockAfterAction_);
+			UnLockAfterAction_.Add(p1.UnLockAfterAction_);
 		}
-		if (_1.ChapterType != UnrealSeaNodeChapterType.UnrealSeaNodeChapterType_Default)
+		if (p1.ChapterType != UnrealSeaNodeChapterType.UnrealSeaNodeChapterType_Default)
 		{
-			ChapterType = _1.ChapterType;
+			ChapterType = p1.ChapterType;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.ScenarioStrKey.Length != 0)
+		if (p1.ScenarioStrKey.Length != 0)
 		{
-			ScenarioStrKey = _1.ScenarioStrKey;
+			ScenarioStrKey = p1.ScenarioStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleSectionId = _1.ReadInt32();
+				BattleSectionId = p1.ReadInt32();
 				break;
 			case 32u:
-				DialogSectionId = _1.ReadInt32();
+				DialogSectionId = p1.ReadInt32();
 				break;
 			case 40u:
-				TreasureBoxSectionId = _1.ReadInt32();
+				TreasureBoxSectionId = p1.ReadInt32();
 				break;
 			case 50u:
 				if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockCond_ = CommonFields.TempConditionInfos;
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 					if (UnlockCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -699,7 +699,7 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 				}
 				else
 				{
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 				}
 				break;
 			case 56u:
@@ -707,7 +707,7 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 				if (PreSection_ == CommonFields.DefaultInts)
 				{
 					PreSection_ = CommonFields.TempInts;
-					PreSection_.AddEntriesFrom(_1, _repeated_PreSection_codec);
+					PreSection_.AddEntriesFrom(p1, _repeated_PreSection_codec);
 					if (PreSection_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -719,24 +719,24 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 				}
 				else
 				{
-					PreSection_.AddEntriesFrom(_1, _repeated_PreSection_codec);
+					PreSection_.AddEntriesFrom(p1, _repeated_PreSection_codec);
 				}
 				break;
 			case 64u:
-				DaysSinceFuncOpen = _1.ReadInt32();
+				DaysSinceFuncOpen = p1.ReadInt32();
 				break;
 			case 74u:
-				Image = string.Intern(_1.ReadString());
+				Image = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				ImageBefore = string.Intern(_1.ReadString());
+				ImageBefore = string.Intern(p1.ReadString());
 				break;
 			case 88u:
 			case 90u:
 				if (UnLockBeforeAction_ == CommonFields.DefaultInts)
 				{
 					UnLockBeforeAction_ = CommonFields.TempInts;
-					UnLockBeforeAction_.AddEntriesFrom(_1, _repeated_UnLockBeforeAction_codec);
+					UnLockBeforeAction_.AddEntriesFrom(p1, _repeated_UnLockBeforeAction_codec);
 					if (UnLockBeforeAction_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -748,7 +748,7 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 				}
 				else
 				{
-					UnLockBeforeAction_.AddEntriesFrom(_1, _repeated_UnLockBeforeAction_codec);
+					UnLockBeforeAction_.AddEntriesFrom(p1, _repeated_UnLockBeforeAction_codec);
 				}
 				break;
 			case 96u:
@@ -756,7 +756,7 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 				if (UnLockAfterAction_ == CommonFields.DefaultInts)
 				{
 					UnLockAfterAction_ = CommonFields.TempInts;
-					UnLockAfterAction_.AddEntriesFrom(_1, _repeated_UnLockAfterAction_codec);
+					UnLockAfterAction_.AddEntriesFrom(p1, _repeated_UnLockAfterAction_codec);
 					if (UnLockAfterAction_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -768,17 +768,17 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 				}
 				else
 				{
-					UnLockAfterAction_.AddEntriesFrom(_1, _repeated_UnLockAfterAction_codec);
+					UnLockAfterAction_.AddEntriesFrom(p1, _repeated_UnLockAfterAction_codec);
 				}
 				break;
 			case 104u:
-				ChapterType_ = (UnrealSeaNodeChapterType)_1.ReadEnum();
+				ChapterType_ = (UnrealSeaNodeChapterType)p1.ReadEnum();
 				break;
 			case 114u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				ScenarioStrKey = string.Intern(_1.ReadString());
+				ScenarioStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -122,16 +122,16 @@ public sealed class ProCelebrityStoryEventInfo : IMessage<ProCelebrityStoryEvent
 	}
 
 	[DebuggerNonUserCode]
-	public ProCelebrityStoryEventInfo(ProCelebrityStoryEventInfo _1)
+	public ProCelebrityStoryEventInfo(ProCelebrityStoryEventInfo p1)
 		: this()
 	{
-		DoneEffectIds_ = _1.DoneEffectIds_.Clone();
-		StartAge_ = _1.StartAge_;
-		EndAge_ = _1.EndAge_;
-		RealEndAge_ = _1.RealEndAge_;
-		EventId_ = _1.EventId_;
-		RandomSeed_ = _1.RandomSeed_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		DoneEffectIds_ = p1.DoneEffectIds_.Clone();
+		StartAge_ = p1.StartAge_;
+		EndAge_ = p1.EndAge_;
+		RealEndAge_ = p1.RealEndAge_;
+		EventId_ = p1.EventId_;
+		RandomSeed_ = p1.RandomSeed_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ProCelebrityStoryEventInfo : IMessage<ProCelebrityStoryEvent
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCelebrityStoryEventInfo);
+		return Equals(p1 as ProCelebrityStoryEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCelebrityStoryEventInfo _1)
+	public bool Equals(ProCelebrityStoryEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!DoneEffectIds_.Equals(_1.DoneEffectIds_))
+		if (!DoneEffectIds_.Equals(p1.DoneEffectIds_))
 		{
 			return false;
 		}
-		if (StartAge != _1.StartAge)
+		if (StartAge != p1.StartAge)
 		{
 			return false;
 		}
-		if (EndAge != _1.EndAge)
+		if (EndAge != p1.EndAge)
 		{
 			return false;
 		}
-		if (RealEndAge != _1.RealEndAge)
+		if (RealEndAge != p1.RealEndAge)
 		{
 			return false;
 		}
-		if (EventId != _1.EventId)
+		if (EventId != p1.EventId)
 		{
 			return false;
 		}
-		if (RandomSeed != _1.RandomSeed)
+		if (RandomSeed != p1.RandomSeed)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ProCelebrityStoryEventInfo : IMessage<ProCelebrityStoryEvent
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		DoneEffectIds_.WriteTo(_1, _repeated_DoneEffectIds_codec);
+		DoneEffectIds_.WriteTo(p1, _repeated_DoneEffectIds_codec);
 		if (StartAge != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(StartAge);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(StartAge);
 		}
 		if (EndAge != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EndAge);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EndAge);
 		}
 		if (RealEndAge != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RealEndAge);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RealEndAge);
 		}
 		if (EventId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EventId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EventId);
 		}
 		if (RandomSeed != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(RandomSeed);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(RandomSeed);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,64 +290,64 @@ public sealed class ProCelebrityStoryEventInfo : IMessage<ProCelebrityStoryEvent
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCelebrityStoryEventInfo _1)
+	public void MergeFrom(ProCelebrityStoryEventInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			DoneEffectIds_.Add(_1.DoneEffectIds_);
-			if (_1.StartAge != 0)
+			DoneEffectIds_.Add(p1.DoneEffectIds_);
+			if (p1.StartAge != 0)
 			{
-				StartAge = _1.StartAge;
+				StartAge = p1.StartAge;
 			}
-			if (_1.EndAge != 0)
+			if (p1.EndAge != 0)
 			{
-				EndAge = _1.EndAge;
+				EndAge = p1.EndAge;
 			}
-			if (_1.RealEndAge != 0)
+			if (p1.RealEndAge != 0)
 			{
-				RealEndAge = _1.RealEndAge;
+				RealEndAge = p1.RealEndAge;
 			}
-			if (_1.EventId != 0)
+			if (p1.EventId != 0)
 			{
-				EventId = _1.EventId;
+				EventId = p1.EventId;
 			}
-			if (_1.RandomSeed != 0)
+			if (p1.RandomSeed != 0)
 			{
-				RandomSeed = _1.RandomSeed;
+				RandomSeed = p1.RandomSeed;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
 			case 10u:
-				DoneEffectIds_.AddEntriesFrom(_1, _repeated_DoneEffectIds_codec);
+				DoneEffectIds_.AddEntriesFrom(p1, _repeated_DoneEffectIds_codec);
 				break;
 			case 16u:
-				StartAge = _1.ReadInt32();
+				StartAge = p1.ReadInt32();
 				break;
 			case 24u:
-				EndAge = _1.ReadInt32();
+				EndAge = p1.ReadInt32();
 				break;
 			case 32u:
-				RealEndAge = _1.ReadInt32();
+				RealEndAge = p1.ReadInt32();
 				break;
 			case 40u:
-				EventId = _1.ReadInt32();
+				EventId = p1.ReadInt32();
 				break;
 			case 48u:
-				RandomSeed = _1.ReadInt32();
+				RandomSeed = p1.ReadInt32();
 				break;
 			}
 		}

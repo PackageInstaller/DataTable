@@ -44,16 +44,16 @@ public class ServerListCharaUIController : UIControllerBase
 		SetButtonClickListener("m_confirm", OnConfirm);
 	}
 
-	public void UpdateInfo(LoginUIServerInfo.ServerInfo _1, LoginUIServerInfo.ExistCharInfo _1)
+	public void UpdateInfo(LoginUIServerInfo.ServerInfo p1, LoginUIServerInfo.ExistCharInfo p2)
 	{
-		m_serverInfo = _1;
-		m_existChar = _1;
+		m_serverInfo = p1;
+		m_existChar = p2;
 		if (m_existChar == null)
 		{
-			m_root.SetActiveSafely(_1: false);
+			m_root.SetActiveSafely(p2: false);
 			return;
 		}
-		m_root.SetActiveSafely(_1: true);
+		m_root.SetActiveSafely(p2: true);
 		m_charName.text = m_existChar.Name;
 		m_charLevel.text = m_existChar.PlayerLevel.ToString();
 		m_serverName.text = m_serverInfo.m_serverName;
@@ -61,20 +61,20 @@ public class ServerListCharaUIController : UIControllerBase
 		m_charImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadSmallIconNameByHeadIcon(m_existChar.HeadIcon));
 	}
 
-	private string LastLoginTimeDescription(int _1)
+	private string LastLoginTimeDescription(int p1)
 	{
-		if (_1 < 24)
+		if (p1 < 24)
 		{
-			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_X_Hour), _1);
+			return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XFormat_X_Hour), p1);
 		}
-		if (_1 < 720)
+		if (p1 < 720)
 		{
-			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_X_Day), _1 / 24);
+			return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XFormat_X_Day), p1 / 24);
 		}
-		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_X_Month), _1 / 24 / 30);
+		return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XFormat_X_Month), p1 / 24 / 30);
 	}
 
-	private void OnConfirm(UIControllerBase _1)
+	private void OnConfirm(UIControllerBase p1)
 	{
 		if (EventOnCharaSelected != null)
 		{

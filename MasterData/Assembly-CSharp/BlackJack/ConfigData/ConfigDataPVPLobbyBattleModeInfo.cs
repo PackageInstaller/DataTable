@@ -95,14 +95,14 @@ public sealed class ConfigDataPVPLobbyBattleModeInfo : IMessage<ConfigDataPVPLob
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPVPLobbyBattleModeInfo(ConfigDataPVPLobbyBattleModeInfo _1)
+	public ConfigDataPVPLobbyBattleModeInfo(ConfigDataPVPLobbyBattleModeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BattleTeamId_ = _1.BattleTeamId_;
-		BanpicGroupId_ = _1.BanpicGroupId_;
-		FormationCharNum_ = _1.FormationCharNum_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BattleTeamId_ = p1.BattleTeamId_;
+		BanpicGroupId_ = p1.BanpicGroupId_;
+		FormationCharNum_ = p1.FormationCharNum_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataPVPLobbyBattleModeInfo : IMessage<ConfigDataPVPLob
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPVPLobbyBattleModeInfo);
+		return Equals(p1 as ConfigDataPVPLobbyBattleModeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPVPLobbyBattleModeInfo _1)
+	public bool Equals(ConfigDataPVPLobbyBattleModeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BattleTeamId != _1.BattleTeamId)
+		if (BattleTeamId != p1.BattleTeamId)
 		{
 			return false;
 		}
-		if (BanpicGroupId != _1.BanpicGroupId)
+		if (BanpicGroupId != p1.BanpicGroupId)
 		{
 			return false;
 		}
-		if (FormationCharNum != _1.FormationCharNum)
+		if (FormationCharNum != p1.FormationCharNum)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataPVPLobbyBattleModeInfo : IMessage<ConfigDataPVPLob
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BattleTeamId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleTeamId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleTeamId);
 		}
 		if (BanpicGroupId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BanpicGroupId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BanpicGroupId);
 		}
 		if (FormationCharNum != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FormationCharNum);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FormationCharNum);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataPVPLobbyBattleModeInfo : IMessage<ConfigDataPVPLob
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPVPLobbyBattleModeInfo _1)
+	public void MergeFrom(ConfigDataPVPLobbyBattleModeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BattleTeamId != 0)
+			if (p1.BattleTeamId != 0)
 			{
-				BattleTeamId = _1.BattleTeamId;
+				BattleTeamId = p1.BattleTeamId;
 			}
-			if (_1.BanpicGroupId != 0)
+			if (p1.BanpicGroupId != 0)
 			{
-				BanpicGroupId = _1.BanpicGroupId;
+				BanpicGroupId = p1.BanpicGroupId;
 			}
-			if (_1.FormationCharNum != 0)
+			if (p1.FormationCharNum != 0)
 			{
-				FormationCharNum = _1.FormationCharNum;
+				FormationCharNum = p1.FormationCharNum;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleTeamId = _1.ReadInt32();
+				BattleTeamId = p1.ReadInt32();
 				break;
 			case 32u:
-				BanpicGroupId = _1.ReadInt32();
+				BanpicGroupId = p1.ReadInt32();
 				break;
 			case 40u:
-				FormationCharNum = _1.ReadInt32();
+				FormationCharNum = p1.ReadInt32();
 				break;
 			}
 		}

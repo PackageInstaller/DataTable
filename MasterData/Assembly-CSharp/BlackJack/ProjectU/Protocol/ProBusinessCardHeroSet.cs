@@ -95,14 +95,14 @@ public sealed class ProBusinessCardHeroSet : IMessage<ProBusinessCardHeroSet>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProBusinessCardHeroSet(ProBusinessCardHeroSet _1)
+	public ProBusinessCardHeroSet(ProBusinessCardHeroSet p1)
 		: this()
 	{
-		HeroId_ = _1.HeroId_;
-		Direction_ = _1.Direction_;
-		Action_ = _1.Action_;
-		PositionIndex_ = _1.PositionIndex_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		HeroId_ = p1.HeroId_;
+		Direction_ = p1.Direction_;
+		Action_ = p1.Action_;
+		PositionIndex_ = p1.PositionIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProBusinessCardHeroSet : IMessage<ProBusinessCardHeroSet>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBusinessCardHeroSet);
+		return Equals(p1 as ProBusinessCardHeroSet);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBusinessCardHeroSet _1)
+	public bool Equals(ProBusinessCardHeroSet p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (HeroId != _1.HeroId)
+		if (HeroId != p1.HeroId)
 		{
 			return false;
 		}
-		if (Direction != _1.Direction)
+		if (Direction != p1.Direction)
 		{
 			return false;
 		}
-		if (Action != _1.Action)
+		if (Action != p1.Action)
 		{
 			return false;
 		}
-		if (PositionIndex != _1.PositionIndex)
+		if (PositionIndex != p1.PositionIndex)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProBusinessCardHeroSet : IMessage<ProBusinessCardHeroSet>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (HeroId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(HeroId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(HeroId);
 		}
 		if (Direction != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Direction);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Direction);
 		}
 		if (Action != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Action);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Action);
 		}
 		if (PositionIndex != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PositionIndex);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PositionIndex);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProBusinessCardHeroSet : IMessage<ProBusinessCardHeroSet>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBusinessCardHeroSet _1)
+	public void MergeFrom(ProBusinessCardHeroSet p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.HeroId != 0)
+			if (p1.HeroId != 0)
 			{
-				HeroId = _1.HeroId;
+				HeroId = p1.HeroId;
 			}
-			if (_1.Direction != 0)
+			if (p1.Direction != 0)
 			{
-				Direction = _1.Direction;
+				Direction = p1.Direction;
 			}
-			if (_1.Action != 0)
+			if (p1.Action != 0)
 			{
-				Action = _1.Action;
+				Action = p1.Action;
 			}
-			if (_1.PositionIndex != 0)
+			if (p1.PositionIndex != 0)
 			{
-				PositionIndex = _1.PositionIndex;
+				PositionIndex = p1.PositionIndex;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				HeroId = _1.ReadInt32();
+				HeroId = p1.ReadInt32();
 				break;
 			case 16u:
-				Direction = _1.ReadInt32();
+				Direction = p1.ReadInt32();
 				break;
 			case 24u:
-				Action = _1.ReadInt32();
+				Action = p1.ReadInt32();
 				break;
 			case 32u:
-				PositionIndex = _1.ReadInt32();
+				PositionIndex = p1.ReadInt32();
 				break;
 			}
 		}

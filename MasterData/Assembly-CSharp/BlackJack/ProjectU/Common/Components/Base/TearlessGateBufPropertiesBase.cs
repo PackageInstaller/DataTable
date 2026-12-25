@@ -4,25 +4,25 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class TearlessGateBufPropertiesBase : TearlessGateBufBase
 {
-	protected TearlessGateBufPropertiesBase(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	protected TearlessGateBufPropertiesBase(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public override bool _0024fpe()
+	public override bool _0024uqe()
 	{
 		return true;
 	}
 
-	protected override bool _0024Hpe(PropertiesId _1)
+	protected override bool _0024Wqe(PropertiesId p1)
 	{
-		return _0024ppe() == _1;
+		return _0024eQe() == p1;
 	}
 
-	protected override void _0024Ope()
+	protected override void _0024DQe()
 	{
-		m_propertiesGroupMask |= PropertiesCalculater._0024Pw(_0024ppe());
+		m_propertiesGroupMask |= PropertiesCalculater._0024rw(_0024eQe());
 	}
 
-	protected abstract PropertiesId _0024ppe();
+	protected abstract PropertiesId _0024eQe();
 }

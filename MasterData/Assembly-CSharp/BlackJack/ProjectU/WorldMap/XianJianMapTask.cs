@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.WorldMap;
 
-public class XianJianMapTask(string _1) : WorldMapTaskBase(_1)
+public class XianJianMapTask(string p1) : WorldMapTaskBase(p1)
 {
 	private XianJianMapUITask m_mapUITask;
 
@@ -47,7 +47,7 @@ public class XianJianMapTask(string _1) : WorldMapTaskBase(_1)
 
 	protected override LayerDesc[] LayerDescArray => m_layerDes;
 
-	public static XianJianMapTask StartTask(bool _1 = false)
+	public static XianJianMapTask StartTask(bool p1 = false)
 	{
 		if (m_instance == null)
 		{
@@ -89,14 +89,14 @@ public class XianJianMapTask(string _1) : WorldMapTaskBase(_1)
 		return m_mapUITask;
 	}
 
-	protected override bool OnStart(object _1, Action<bool> _1)
+	protected override bool OnStart(object p1, Action<bool> p2)
 	{
 		RegisterEvent();
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.XianJianMap);
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -127,16 +127,16 @@ public class XianJianMapTask(string _1) : WorldMapTaskBase(_1)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(object _1 = null, Action<bool> _1 = null)
+	protected override bool OnResume(object p1 = null, Action<bool> p2 = null)
 	{
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.XianJianMap);
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	protected override void OnLoadAllResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void OnLoadAllResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		LoadCompleteBae();
 		if (m_worldStatemachine == null)
@@ -144,12 +144,12 @@ public class XianJianMapTask(string _1) : WorldMapTaskBase(_1)
 			m_worldStatemachine = new WorldMapStateMachine();
 			m_worldStatemachine.Initialize(this);
 		}
-		base.OnLoadAllResCompleted(_1);
+		base.OnLoadAllResCompleted(p1);
 	}
 
-	protected override void UpdateView(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void UpdateView(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		base.UpdateView(_1);
+		base.UpdateView(p1);
 		m_worldStatemachine.UpdateToDefault();
 		PlayBgMusic();
 		if (CommonUITask.Instance.IsFading())
@@ -170,10 +170,10 @@ public class XianJianMapTask(string _1) : WorldMapTaskBase(_1)
 		base.CreateOrUpdateScenario();
 		if (m_scenarioController != null)
 		{
-			m_scenarioController.gameObject.SetActiveSafely(_1: false);
+			m_scenarioController.gameObject.SetActiveSafely(p2: false);
 		}
-		int num = m_playerContext.GamePlayer._0024lDD(m_curMapInfo.ID);
-		WorldMapWayPointBaseController wayPoint = GetWayPoint(num);
+		int p = m_playerContext.GamePlayer._0024nED(m_curMapInfo.ID);
+		WorldMapWayPointBaseController wayPoint = GetWayPoint(p);
 		if (!(wayPoint == null))
 		{
 			if (m_scenarioController == null)
@@ -184,14 +184,14 @@ public class XianJianMapTask(string _1) : WorldMapTaskBase(_1)
 			{
 				m_scenarioController.SetParentAndOffet(wayPoint.transform.parent, Vector3.zero);
 			}
-			m_scenarioController.gameObject.SetActiveSafely(_1: true);
+			m_scenarioController.gameObject.SetActiveSafely(p2: true);
 		}
 	}
 
 	protected override void RegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.WprldMap_OnTreasureBoxOrEvent, CheckChapterCloudAniByEvent);
+		Singleton<EventManager>.Instance._0024wob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.WprldMap_OnTreasureBoxOrEvent, CheckChapterCloudAniByEvent);
 		base.RegisterEvent();
 	}
 
@@ -201,8 +201,8 @@ public class XianJianMapTask(string _1) : WorldMapTaskBase(_1)
 		{
 			m_worldStatemachine.UnRegiseterEvent();
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.WprldMap_OnTreasureBoxOrEvent, CheckChapterCloudAniByEvent);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.WprldMap_OnTreasureBoxOrEvent, CheckChapterCloudAniByEvent);
 		base.UnRegisterEvent();
 	}
 
@@ -234,8 +234,8 @@ public class XianJianMapTask(string _1) : WorldMapTaskBase(_1)
 
 	public override void PlayBgMusic()
 	{
-		int num = m_playerContext.GamePlayer._0024mDD(m_curMapInfo.ID);
-		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(num);
+		int p = m_playerContext.GamePlayer._0024oED(m_curMapInfo.ID);
+		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(p);
 		string backgroundMusic = m_curMapInfo.BackgroundMusic;
 		if (configDataWayPointChapterInfo != null && m_curMapInfo.ID == configDataWayPointChapterInfo.WorldMapID && !string.IsNullOrEmpty(configDataWayPointChapterInfo.BackgroundMusic))
 		{
@@ -255,11 +255,11 @@ public class XianJianMapTask(string _1) : WorldMapTaskBase(_1)
 
 	protected override void CreatePlayerActor()
 	{
-		int num = m_playerContext.GamePlayer._0024WiD();
-		m_playerController = XianJianMapPlayerController.CreateXianJianMapPlayerController(num, m_mapSceneRoot.transform, this);
+		int p = m_playerContext.GamePlayer._0024YjD();
+		m_playerController = XianJianMapPlayerController.CreateXianJianMapPlayerController(p, m_mapSceneRoot.transform, this);
 	}
 
-	public bool CheckChapterCloudAni(Action _1 = null)
+	public bool CheckChapterCloudAni(Action p1 = null)
 	{
 		bool result = false;
 		if (Singleton<HappeningManager>.Instance.MapVarContent.GetAllWayPointChapterState().Count != 0)
@@ -271,15 +271,15 @@ public class XianJianMapTask(string _1) : WorldMapTaskBase(_1)
 		return result;
 	}
 
-	public override void ShowUIState(WorldUIShowState _1, Action<UIProcess, bool> _1 = null, bool _1 = true, bool _1 = true)
+	public override void ShowUIState(WorldUIShowState p1, Action<UIProcess, bool> p2 = null, bool p3 = true, bool p4 = true)
 	{
 		if (m_mapUITask != null)
 		{
-			m_mapUITask.ShowUIState(_1, _1, _1.Equals(_1));
+			m_mapUITask.ShowUIState(p1, p2, p3.Equals(p4));
 		}
 	}
 
-	private void CheckChapterCloudAniByEvent(int _1)
+	private void CheckChapterCloudAniByEvent(int p1)
 	{
 		CheckChapterCloudAni();
 	}

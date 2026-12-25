@@ -50,23 +50,23 @@ public class HuanShouPlateUIController : UIControllerBase
 	[AutoBind("./Root/CenterSlot/AddImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_centerAddImage;
 
-	public static HuanShouPlateUIController CreateItemIcon(Transform _1, ConfigDataSBSectHuanShouCrystalPlateInfo _1)
+	public static HuanShouPlateUIController CreateItemIcon(Transform p1, ConfigDataSBSectHuanShouCrystalPlateInfo p2)
 	{
-		string text = HuanShouUtils.HuanShouBigItemPreab;
-		if (_1 != null && !string.IsNullOrEmpty(_1.BigPrefab))
+		string p3 = HuanShouUtils.HuanShouBigItemPreab;
+		if (p2 != null && !string.IsNullOrEmpty(p2.BigPrefab))
 		{
-			text = _1.BigPrefab;
+			p3 = p2.BigPrefab;
 		}
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(text), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(p3), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		return GameObjectUtility.AddControllerToGameObject<HuanShouPlateUIController>(gameObject);
 	}
 
-	public void ShowView(SBSectHuanShouCrystalPlanInfo _1, bool _1 = true)
+	public void ShowView(SBSectHuanShouCrystalPlanInfo p1, bool p2 = true)
 	{
-		m_plateInfo = _1;
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Big" : "Small");
+		m_plateInfo = p1;
+		m_stateCtrl.SetToUIStateExtra(p2 ? "Big" : "Small");
 		if (m_plateInfo == null)
 		{
 			Debug.LogError("in HuanShouPlateUIController, get conf error !!!");
@@ -77,41 +77,41 @@ public class HuanShouPlateUIController : UIControllerBase
 		}
 	}
 
-	public void ShowView(int _1, bool _1 = true)
+	public void ShowView(int p1, bool p2 = true)
 	{
-		m_plateConf = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(_1);
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Big" : "Small");
+		m_plateConf = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(p1);
+		m_stateCtrl.SetToUIStateExtra(p2 ? "Big" : "Small");
 		if (m_plateConf == null)
 		{
 			Debug.LogError("in HuanShouPlateUIController, get conf error !!!");
 			return;
 		}
 		m_centerSlotCtrl.SetToUIStateExtra("None");
-		m_numGroup.SetActiveSafely(_1: false);
+		m_numGroup.SetActiveSafely(p2: false);
 		for (int i = 0; i < m_itemLst.Count; i++)
 		{
 			m_itemLst.get_Item(i).ShowView(null, i + 1);
 		}
 	}
 
-	public void ShowView(SBSectHuanShouSnapshotInfo _1, bool _1 = true)
+	public void ShowView(SBSectHuanShouSnapshotInfo p1, bool p2 = true)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Big" : "Small");
-		if (_1 == null)
+		m_stateCtrl.SetToUIStateExtra(p2 ? "Big" : "Small");
+		if (p1 == null)
 		{
 			Debug.LogError("in HuanShouPlateUIController, get conf error !!!");
 			return;
 		}
-		SBSectHuanShouCrystalInfo sBSectHuanShouCrystalInfo = ((_1.CrystalSlotSnapshots.Count > 0) ? _1.CrystalSlotSnapshots.get_Item(0) : null);
-		ShowCenter(sBSectHuanShouCrystalInfo);
+		SBSectHuanShouCrystalInfo p3 = ((p1.CrystalSlotSnapshots.Count > 0) ? p1.CrystalSlotSnapshots.get_Item(0) : null);
+		ShowCenter(p3);
 		for (int i = 0; i < m_itemLst.Count; i++)
 		{
 			HuanShouPlateItemUIController huanShouPlateItemUIController = m_itemLst.get_Item(i);
-			if (i < _1.CrystalSlotSnapshots.Count - 1)
+			if (i < p1.CrystalSlotSnapshots.Count - 1)
 			{
-				huanShouPlateItemUIController.SetActiveSafely(_1: true);
-				SBSectHuanShouCrystalInfo sBSectHuanShouCrystalInfo2 = ((_1.CrystalSlotSnapshots.Count > i) ? _1.CrystalSlotSnapshots.get_Item(i + 1) : null);
-				huanShouPlateItemUIController.ShowView(sBSectHuanShouCrystalInfo2);
+				huanShouPlateItemUIController.SetActiveSafely(p2: true);
+				SBSectHuanShouCrystalInfo p4 = ((p1.CrystalSlotSnapshots.Count > i) ? p1.CrystalSlotSnapshots.get_Item(i + 1) : null);
+				huanShouPlateItemUIController.ShowView(p4);
 			}
 			else
 			{
@@ -120,19 +120,19 @@ public class HuanShouPlateUIController : UIControllerBase
 		}
 	}
 
-	public void SetIndexSel(int _1)
+	public void SetIndexSel(int p1)
 	{
-		int num = _1 - 1;
+		int num = p1 - 1;
 		for (int i = 0; i < m_itemLst.Count; i++)
 		{
 			m_itemLst.get_Item(i).SetSelect(num == i);
 		}
-		m_selectImage.SetActiveSafely(_1 == 0);
+		m_selectImage.SetActiveSafely(p1 == 0);
 	}
 
-	public void SetIndexChangeState(int _1)
+	public void SetIndexChangeState(int p1)
 	{
-		int num = _1 - 1;
+		int num = p1 - 1;
 		for (int i = 0; i < m_itemLst.Count; i++)
 		{
 			HuanShouPlateItemUIController huanShouPlateItemUIController = m_itemLst.get_Item(i);
@@ -141,15 +141,15 @@ public class HuanShouPlateUIController : UIControllerBase
 				huanShouPlateItemUIController.ShowChg();
 			}
 		}
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			m_centerSlotCtrl.SetToUIStateExtra("Change");
 		}
 	}
 
-	public void SetIndexAni(int _1)
+	public void SetIndexAni(int p1)
 	{
-		int num = _1 - 1;
+		int num = p1 - 1;
 		for (int i = 0; i < m_itemLst.Count; i++)
 		{
 			HuanShouPlateItemUIController huanShouPlateItemUIController = m_itemLst.get_Item(i);
@@ -158,18 +158,18 @@ public class HuanShouPlateUIController : UIControllerBase
 				huanShouPlateItemUIController.ShowAni();
 			}
 		}
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			m_centerSlotCtrl.SetToUIStateExtra("Show");
 		}
 	}
 
-	public void SetAllAddVisible(bool _1)
+	public void SetAllAddVisible(bool p1)
 	{
-		m_centerAddImage.SetActiveSafely(_1);
+		m_centerAddImage.SetActiveSafely(p1);
 		foreach (HuanShouPlateItemUIController item in m_itemLst)
 		{
-			item.SetAddActive(_1);
+			item.SetAddActive(p1);
 		}
 	}
 
@@ -178,7 +178,7 @@ public class HuanShouPlateUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		for (int i = 1; i <= 4; i++)
 		{
-			GameObject gameObject = UIUtility.FindChildGameObject(m_rootCtrl.gameObject, "Slot" + i, _1: false);
+			GameObject gameObject = UIUtility.FindChildGameObject(m_rootCtrl.gameObject, "Slot" + i, p3: false);
 			if (!(gameObject == null))
 			{
 				HuanShouPlateItemUIController huanShouPlateItemUIController = GameObjectUtility.AddControllerToGameObject<HuanShouPlateItemUIController>(gameObject);
@@ -192,62 +192,62 @@ public class HuanShouPlateUIController : UIControllerBase
 		});
 	}
 
-	private void CtrlOnEventOnClick(HuanShouPlateItemUIController _1, int _1)
+	private void CtrlOnEventOnClick(HuanShouPlateItemUIController p1, int p2)
 	{
-		ClickIndexSlot(_1.m_index);
+		ClickIndexSlot(p1.m_index);
 	}
 
-	private void ShowCenter(SBSectHuanShouCrystalInstance _1)
+	private void ShowCenter(SBSectHuanShouCrystalInstance p1)
 	{
-		ShowCenterAdd(_1: true);
-		if (_1 == null)
+		ShowCenterAdd(p1: true);
+		if (p1 == null)
 		{
 			m_centerSlotCtrl.SetToUIStateExtra("None");
-			m_numGroup.SetActiveSafely(_1: false);
+			m_numGroup.SetActiveSafely(p2: false);
 			return;
 		}
-		m_centerSlotCtrl.SetToUIStateExtra("OnlyIcon", true);
-		m_numGroup.SetActiveSafely(_1: true);
-		m_numText.text = _1._0024Gme().ToString();
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1._0024fme());
+		m_centerSlotCtrl.SetToUIStateExtra("OnlyIcon", p2: true);
+		m_numGroup.SetActiveSafely(p2: true);
+		m_numText.text = p1._0024Vne().ToString();
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1._0024une());
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 	}
 
-	private void ShowCenter(SBSectHuanShouCrystalInfo _1)
+	private void ShowCenter(SBSectHuanShouCrystalInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_centerSlotCtrl.SetToUIStateExtra("None");
-			m_numGroup.SetActiveSafely(_1: false);
+			m_numGroup.SetActiveSafely(p2: false);
 			return;
 		}
-		m_centerSlotCtrl.SetToUIStateExtra("OnlyIcon", true);
-		m_numGroup.SetActiveSafely(_1: true);
-		m_numText.text = ConfigDataSBSectHuanShouCrystalStrengthenInfo.GetLevelByExp(_1.TotalExp).ToString();
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.CrystalId);
+		m_centerSlotCtrl.SetToUIStateExtra("OnlyIcon", p2: true);
+		m_numGroup.SetActiveSafely(p2: true);
+		m_numText.text = ConfigDataSBSectHuanShouCrystalStrengthenInfo.GetLevelByExp(p1.TotalExp).ToString();
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.CrystalId);
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 	}
 
-	private void ShowCenterAdd(bool _1)
+	private void ShowCenterAdd(bool p1)
 	{
-		m_centerAddImage.SetActiveSafely(_1);
+		m_centerAddImage.SetActiveSafely(p1);
 	}
 
 	private void ShowInternal()
 	{
 		m_plateConf = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(m_plateInfo.PlateId);
-		long num = ((m_plateInfo.SlotCrystalIdList.Count > 0) ? m_plateInfo.SlotCrystalIdList.get_Item(0) : 0);
-		SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = GameStaticVar.gamePlayer._0024Pde(num);
-		ShowCenter(sBSectHuanShouCrystalInstance);
+		long p = ((m_plateInfo.SlotCrystalIdList.Count > 0) ? m_plateInfo.SlotCrystalIdList.get_Item(0) : 0);
+		SBSectHuanShouCrystalInstance p2 = GameStaticVar.gamePlayer._0024yee(p);
+		ShowCenter(p2);
 		for (int i = 0; i < m_itemLst.Count; i++)
 		{
 			HuanShouPlateItemUIController huanShouPlateItemUIController = m_itemLst.get_Item(i);
 			if (i < m_plateInfo.SlotCrystalIdList.Count - 1)
 			{
-				huanShouPlateItemUIController.SetActiveSafely(_1: true);
-				long num2 = m_plateInfo.SlotCrystalIdList.get_Item(i + 1);
-				SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance2 = GameStaticVar.gamePlayer._0024Pde(num2);
-				huanShouPlateItemUIController.ShowView(sBSectHuanShouCrystalInstance2, i + 1);
+				huanShouPlateItemUIController.SetActiveSafely(p2: true);
+				long p3 = m_plateInfo.SlotCrystalIdList.get_Item(i + 1);
+				SBSectHuanShouCrystalInstance p4 = GameStaticVar.gamePlayer._0024yee(p3);
+				huanShouPlateItemUIController.ShowView(p4, i + 1);
 			}
 			else
 			{
@@ -256,11 +256,11 @@ public class HuanShouPlateUIController : UIControllerBase
 		}
 	}
 
-	private void ClickIndexSlot(int _1)
+	private void ClickIndexSlot(int p1)
 	{
 		if (EventOnClick != null)
 		{
-			EventOnClick(m_plateInfo, _1);
+			EventOnClick(m_plateInfo, p1);
 		}
 	}
 }

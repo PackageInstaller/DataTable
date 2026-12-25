@@ -16,13 +16,13 @@ public class CloudGalleryBattleReportActorItem : UIControllerBase
 	[AutoBind("./HeadImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_headImage;
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
-		UIUtility.SetSmallHeadIcon(m_headImage, m_qualityImage, _1);
+		UIUtility.SetSmallHeadIcon(m_headImage, m_qualityImage, p1);
 	}
 
 	public void SetEmpty()
 	{
-		m_mainUIState.SetToUIStateExtra("UnSelect", true);
+		m_mainUIState.SetToUIStateExtra("UnSelect", p2: true);
 	}
 }

@@ -7,8 +7,8 @@ public class BattleGridAimRange : BattleGridPrefab
 {
 	public override Vector3 Offset => new Vector3(0f, 0.002f, 0f);
 
-	public BattleGridAimRange(GameObject _1)
-		: base(_1)
+	public BattleGridAimRange(GameObject p1)
+		: base(p1)
 	{
 		m_gameObject.transform.localScale = Vector3.one;
 		m_gameObject.transform.rotation = Quaternion.identity;
@@ -20,16 +20,16 @@ public class BattleGridAimRange : BattleGridPrefab
 		m_decalMeshRenderer.shadowCastingMode = ShadowCastingMode.Off;
 	}
 
-	public void UpdateGridMeshAndPosition(Mesh _1, Vector3 _1)
+	public void UpdateGridMeshAndPosition(Mesh p1, Vector3 p2)
 	{
-		DecalMeshFilter.mesh = _1;
-		UpdateGridPosition(_1);
+		DecalMeshFilter.mesh = p1;
+		UpdateGridPosition(p2);
 	}
 
-	public void UpdateGridMaterial(ref Material _1, Color _1)
+	public void UpdateGridMaterial(ref Material p1, Color p2)
 	{
-		m_decalMeshRenderer.material = _1;
-		UpdateVertexColor(_1);
+		m_decalMeshRenderer.material = p1;
+		UpdateVertexColor(p2);
 	}
 
 	public override void Dispose()

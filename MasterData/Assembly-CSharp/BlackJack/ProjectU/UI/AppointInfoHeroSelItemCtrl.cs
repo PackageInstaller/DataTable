@@ -31,9 +31,9 @@ public class AppointInfoHeroSelItemCtrl : UIControllerBase
 
 	public StaticActor StaticActor => m_actor;
 
-	public void ShowItem(StaticActor _1)
+	public void ShowItem(StaticActor p1)
 	{
-		m_actor = _1;
+		m_actor = p1;
 		ShowInternal();
 	}
 
@@ -59,8 +59,8 @@ public class AppointInfoHeroSelItemCtrl : UIControllerBase
 			return;
 		}
 		m_ctrl.SetToUIStateExtra("Head");
-		m_heroImage.sprite = AssetUtility.GetSprite(m_actor._0024Old().GetCharacterCircleHeadIconPath(m_actor._0024NIC()));
-		UIUtility.SetCircleRarityImgByCharId(m_actor._0024MIC(), m_actor._0024EFC(), m_bgImage);
+		m_heroImage.sprite = AssetUtility.GetSprite(m_actor._0024Qmd().GetCharacterCircleHeadIconPath(m_actor._0024JJC()));
+		UIUtility.SetCircleRarityImgByCharId(m_actor._0024IJC(), m_actor._0024aGC(), m_bgImage);
 		ActorSignCareerCtrl.SetInfo(m_actor, m_proDummy);
 	}
 }

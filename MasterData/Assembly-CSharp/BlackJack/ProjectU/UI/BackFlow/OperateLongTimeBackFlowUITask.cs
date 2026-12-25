@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI.BackFlow;
 
-public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
+public class OperateLongTimeBackFlowUITask(string p1) : UITask(p1)
 {
 	private List<ConfigDataBackFlowActivity> m_activityList = new List<ConfigDataBackFlowActivity>();
 
@@ -112,42 +112,42 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlDess;
 
-	public static OperateLongTimeBackFlowUITask StartTask(UIIntent _1 = null, Action _1 = null, Action<bool> _1 = null)
+	public static OperateLongTimeBackFlowUITask StartTask(UIIntent p1 = null, Action p2 = null, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(OperateLongTimeBackFlowUITask).Name);
-		uIIntentReturnable.SetParam("closeCB", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as OperateLongTimeBackFlowUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(OperateLongTimeBackFlowUITask).Name);
+		uIIntentReturnable.SetParam("closeCB", p3);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p2) as OperateLongTimeBackFlowUITask;
 	}
 
-	private void ExtractIntentParam(UIIntentCustom _1)
+	private void ExtractIntentParam(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			m_isTriggerGuide = false;
-			ActionOnCloseUI = _1.GetClassParam<Action<bool>>("closeCB");
-			_1.RemoveParam("closeCB");
+			ActionOnCloseUI = p1.GetClassParam<Action<bool>>("closeCB");
+			p1.RemoveParam("closeCB");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractIntentParam(_1 as UIIntentCustom);
+		ExtractIntentParam(p1 as UIIntentCustom);
 		UIUtility.RefreshUISound();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractIntentParam(_1 as UIIntentCustom);
+		ExtractIntentParam(p1 as UIIntentCustom);
 		UIUtility.RefreshUISound();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		ExtractIntentParam(_1 as UIIntentCustom);
+		ExtractIntentParam(p1 as UIIntentCustom);
 		UIUtility.RefreshUISound();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -156,7 +156,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		{
 			projectUPlayerContext.EventOnGiftStoreBuyItemNtf -= PlayerContext_OnGiftStoreBuyNtf;
 		}
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		base.OnPause();
 		CallActionOnCloseUI();
 	}
@@ -193,16 +193,16 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 			return;
 		}
 		m_activityList.Sort((ConfigDataBackFlowActivity configDataBackFlowActivity2, ConfigDataBackFlowActivity configDataBackFlowActivity) => (configDataBackFlowActivity.Order != configDataBackFlowActivity2.Order) ? (configDataBackFlowActivity.Order - configDataBackFlowActivity2.Order) : (configDataBackFlowActivity.ID - configDataBackFlowActivity2.ID));
-		if (CurrentIntent is UIIntentCustom uIIntentCustom && uIIntentCustom.TryGetParam(m_clickActivityInfoKey, out var ))
+		if (CurrentIntent is UIIntentCustom uIIntentCustom && uIIntentCustom.TryGetParam(m_clickActivityInfoKey, out var p))
 		{
-			m_selectActivity = (BackFlowType);
+			m_selectActivity = (BackFlowType)p;
 			uIIntentCustom.RemoveParam(m_clickActivityInfoKey);
 		}
 		if (m_selectActivity == BackFlowType.BackFlowType_None)
 		{
 			m_selectActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity) => configDataBackFlowActivity.ActivityType == BackFlowType.BackFlowType_RecommendActivity || configDataBackFlowActivity.ActivityType == BackFlowType.BackFlowType_Sign || configDataBackFlowActivity.ActivityType == BackFlowType.BackFlowType_Gift || configDataBackFlowActivity.ActivityType == BackFlowType.BackFlowType_ExchangeStore || configDataBackFlowActivity.ActivityType == BackFlowType.BackFlowType_SelectCardPool)?.ActivityType ?? BackFlowType.BackFlowType_RecommendActivity;
 		}
-		m_recActivityInfos = GameStaticVar.gamePlayer._0024Ltd() ?? new List<int>();
+		m_recActivityInfos = GameStaticVar.gamePlayer._0024Nud() ?? new List<int>();
 		GameDoPay.PDSDKRequestGoodsEX();
 	}
 
@@ -217,7 +217,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 				list.Add(configDataBackFlowHeadlinesItemInfo.BGImage);
 			}
 		}
-		ConfigDataBackFlowActivity configDataBackFlowActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity4) => configDataBackFlowActivity4.ActivityType == BackFlowType.BackFlowType_Sign);
+		ConfigDataBackFlowActivity configDataBackFlowActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity p1) => p1.ActivityType == BackFlowType.BackFlowType_Sign);
 		if (configDataBackFlowActivity != null)
 		{
 			foreach (ActivityParam operationalActivityParm in configDataBackFlowActivity.OperationalActivityParms)
@@ -228,17 +228,17 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 				}
 			}
 		}
-		ConfigDataBackFlowActivity configDataBackFlowActivity2 = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity4) => configDataBackFlowActivity4.ActivityType == BackFlowType.BackFlowType_ExchangeStore);
+		ConfigDataBackFlowActivity configDataBackFlowActivity2 = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity p1) => p1.ActivityType == BackFlowType.BackFlowType_ExchangeStore);
 		if (configDataBackFlowActivity2 != null)
 		{
 			foreach (ExchangeStoreItem storeItem in LTBFPanelShopUIController.GetStoreItemList(configDataBackFlowActivity2.ID))
 			{
-				ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = storeItem._0024Hhb();
+				ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = storeItem._0024NHb();
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataExchangeStoreItemInfo.ItemId);
 				list.Add(configDataItemInfo.ItemIcon);
 			}
 		}
-		ConfigDataBackFlowActivity configDataBackFlowActivity3 = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity4) => configDataBackFlowActivity4.ActivityType == BackFlowType.BackFlowType_Gift);
+		ConfigDataBackFlowActivity configDataBackFlowActivity3 = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity p1) => p1.ActivityType == BackFlowType.BackFlowType_Gift);
 		if (configDataBackFlowActivity3 != null)
 		{
 			foreach (ActivityParam operationalActivityParm2 in configDataBackFlowActivity3.OperationalActivityParms)
@@ -256,7 +256,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		if (GameStaticVar.playerContext != null)
 		{
 			GameStaticVar.playerContext.EventOnGiftStoreBuyItemNtf += PlayerContext_OnGiftStoreBuyNtf;
@@ -269,7 +269,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		{
 			GameStaticVar.playerContext.EventOnGiftStoreBuyItemNtf -= PlayerContext_OnGiftStoreBuyNtf;
 		}
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -287,7 +287,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		m_recOB67UICtrl = m_uiCtrlArray[1] as LTBFPanelRecommendOB67UIController;
 		if (m_recOB67UICtrl != null)
 		{
-			configDataBackFlowActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity2) => configDataBackFlowActivity2.ActivityType == BackFlowType.BackFlowType_RecommendActivity);
+			configDataBackFlowActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity p1) => p1.ActivityType == BackFlowType.BackFlowType_RecommendActivity);
 			m_mainUICtrl.BindToggleBtnWithPanel(BackFlowType.BackFlowType_RecommendActivity, m_recOB67UICtrl, configDataBackFlowActivity);
 			m_recOB67UICtrl.ActionOnGetReward = OnGetPreviewReward;
 			m_recOB67UICtrl.ActionOnGoToBtnClick = OnGoToRecommendActivity;
@@ -296,7 +296,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		m_signUICtrl = m_uiCtrlArray[2] as LTBFPanelSignUIController;
 		if (m_signUICtrl != null)
 		{
-			configDataBackFlowActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity2) => configDataBackFlowActivity2.ActivityType == BackFlowType.BackFlowType_Sign);
+			configDataBackFlowActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity p1) => p1.ActivityType == BackFlowType.BackFlowType_Sign);
 			m_mainUICtrl.BindToggleBtnWithPanel(BackFlowType.BackFlowType_Sign, m_signUICtrl, configDataBackFlowActivity);
 			m_signUICtrl.ActionOnDailySignClick = GetDailySignReward;
 			m_signUICtrl.ActionOnBuyMonthCard = OnBuyMonthCard;
@@ -304,7 +304,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		m_missionUICtrl = m_uiCtrlArray[3] as LTBFPanelMissionUIController;
 		if (m_missionUICtrl != null)
 		{
-			configDataBackFlowActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity2) => configDataBackFlowActivity2.ActivityType == BackFlowType.BackFlowType_Task);
+			configDataBackFlowActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity p1) => p1.ActivityType == BackFlowType.BackFlowType_Task);
 			m_mainUICtrl.BindToggleBtnWithPanel(BackFlowType.BackFlowType_Task, m_missionUICtrl, configDataBackFlowActivity);
 			m_missionUICtrl.ActionOnMissionItemClick = OnTaskMissionClick;
 			m_missionUICtrl.ActionOnMissionScoreClick = OnOnTaskScoreItemClick;
@@ -312,7 +312,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		m_shopUICtrl = m_uiCtrlArray[4] as LTBFPanelShopUIController;
 		if (m_shopUICtrl != null)
 		{
-			configDataBackFlowActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity2) => configDataBackFlowActivity2.ActivityType == BackFlowType.BackFlowType_ExchangeStore);
+			configDataBackFlowActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity p1) => p1.ActivityType == BackFlowType.BackFlowType_ExchangeStore);
 			m_mainUICtrl.BindToggleBtnWithPanel(BackFlowType.BackFlowType_ExchangeStore, m_shopUICtrl, configDataBackFlowActivity);
 			m_shopUICtrl.ActionOnStoreItemClick = OnExchangeStoreItemClick;
 			m_shopUICtrl.ActionOnCurrencyClick = OnShopCurrencyClick;
@@ -320,14 +320,14 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		m_giftUICtrl = m_uiCtrlArray[5] as LTBFPanelGiftUIController;
 		if (m_giftUICtrl != null)
 		{
-			configDataBackFlowActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity2) => configDataBackFlowActivity2.ActivityType == BackFlowType.BackFlowType_Gift);
+			configDataBackFlowActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity p1) => p1.ActivityType == BackFlowType.BackFlowType_Gift);
 			m_mainUICtrl.BindToggleBtnWithPanel(BackFlowType.BackFlowType_Gift, m_giftUICtrl, configDataBackFlowActivity);
 			m_giftUICtrl.ActionOnGiftItemClick = OnBuyGiftGoods;
 		}
 		m_cardUICtrl = m_uiCtrlArray[6] as LTBFPanelCardUIController;
 		if (m_cardUICtrl != null)
 		{
-			configDataBackFlowActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity2) => configDataBackFlowActivity2.ActivityType == BackFlowType.BackFlowType_SelectCardPool);
+			configDataBackFlowActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity p1) => p1.ActivityType == BackFlowType.BackFlowType_SelectCardPool);
 			m_mainUICtrl.BindToggleBtnWithPanel(BackFlowType.BackFlowType_SelectCardPool, m_cardUICtrl, configDataBackFlowActivity);
 			m_cardUICtrl.ActionOnGoToBtnClick = OnGoToCardBtnClick;
 		}
@@ -337,7 +337,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 	{
 		if (!OperateBackFlowUtil.CheckActvityValid())
 		{
-			CloseAllPanel(_1: true);
+			CloseAllPanel(p1: true);
 			return;
 		}
 		m_mainUICtrl.UpdateStorySummaryReward(m_storySummaryRewards);
@@ -346,8 +346,8 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 			m_activityList.Clear();
 			OperateBackFlowUtil.GetValidActivity(ref m_activityList);
 			m_activityList.Sort((ConfigDataBackFlowActivity configDataBackFlowActivity3, ConfigDataBackFlowActivity configDataBackFlowActivity2) => (configDataBackFlowActivity2.Order != configDataBackFlowActivity3.Order) ? (configDataBackFlowActivity2.Order - configDataBackFlowActivity3.Order) : (configDataBackFlowActivity2.ID - configDataBackFlowActivity3.ID));
-			int num = m_activityList.FindIndex((ConfigDataBackFlowActivity configDataBackFlowActivity2) => configDataBackFlowActivity2.ActivityType == m_selectActivity);
-			m_selectActivity = m_mainUICtrl.UpdateAllToggleInfos(m_activityList, num, _1: true, m_currPipeLineCtx.m_isInitPipeLine);
+			int p = m_activityList.FindIndex((ConfigDataBackFlowActivity configDataBackFlowActivity2) => configDataBackFlowActivity2.ActivityType == m_selectActivity);
+			m_selectActivity = m_mainUICtrl.UpdateAllToggleInfos(m_activityList, p, p3: true, m_currPipeLineCtx.m_isInitPipeLine);
 			RequestStorySummaryRewards();
 		}
 		else
@@ -367,9 +367,9 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 			return;
 		}
 		m_storySummaryNetTask = new GamePloEntryNetTask(0);
-		m_storySummaryNetTask.Send((GamePloEntryNetTask gamePloEntryNetTask) =>
+		m_storySummaryNetTask.Send((GamePloEntryNetTask p1) =>
 		{
-			if (gamePloEntryNetTask.Result == 0 && State == TaskState.Running && !(m_mainUICtrl == null) && !(m_recOB67UICtrl == null) && GameStaticVar.gamePlayer != null)
+			if (p1.Result == 0 && State == TaskState.Running && !(m_mainUICtrl == null) && !(m_recOB67UICtrl == null) && GameStaticVar.gamePlayer != null)
 			{
 				UpdateStorySummaryRewards();
 				m_mainUICtrl.UpdateStorySummaryReward(m_storySummaryRewards);
@@ -395,7 +395,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 			}
 			foreach (int itemId in item.Value.ItemIds)
 			{
-				List<StorySummarySpecialItemInfo> list = GameStaticVar.gamePlayer._0024wcD(itemId);
+				List<StorySummarySpecialItemInfo> list = GameStaticVar.gamePlayer._0024ydD(itemId);
 				if (list == null)
 				{
 					continue;
@@ -421,11 +421,11 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnLTBFToggleOn(BackFlowType _1)
+	private void OnLTBFToggleOn(BackFlowType p1)
 	{
-		m_selectActivity = _1;
-		ConfigDataBackFlowActivity configDataBackFlowActivity = m_activityList.Find((ConfigDataBackFlowActivity configDataBackFlowActivity2) => configDataBackFlowActivity2.ActivityType == m_selectActivity);
-		m_mainUICtrl.ShowSelectInfo(configDataBackFlowActivity, _1: true);
+		m_selectActivity = p1;
+		ConfigDataBackFlowActivity p2 = m_activityList.Find((ConfigDataBackFlowActivity configDataBackFlowActivity) => configDataBackFlowActivity.ActivityType == m_selectActivity);
+		m_mainUICtrl.ShowSelectInfo(p2, p2: true);
 	}
 
 	private void OnClose()
@@ -433,57 +433,57 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		CloseAllPanel();
 	}
 
-	private void CloseAllPanel(bool _1 = false)
+	private void CloseAllPanel(bool p1 = false)
 	{
-		if (_1)
+		if (p1)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(6908);
 		}
 		m_isTriggerGuide = true;
 		ReturnPrevUITask();
 		m_mainUICtrl.CloseAllPanels();
-		PlayUIProcess(m_mainUICtrl.CreateClosePanelState(), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateClosePanelState(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void UpdateSingle(ConfigDataBackFlowActivity _1 = null)
+	private void UpdateSingle(ConfigDataBackFlowActivity p1 = null)
 	{
-		m_selectActivity = _1?.ActivityType ?? m_selectActivity;
+		m_selectActivity = p1?.ActivityType ?? m_selectActivity;
 		StartUpdatePipeLine();
 	}
 
-	private void OnUITaskStopOrPause(string _1)
+	private void OnUITaskStopOrPause(string p1)
 	{
-		if (!m_currPipeLineCtx.m_isInitPipeLine && !m_currPipeLineCtx.m_isTaskResume && State == TaskState.Running && OperateBackFlowUtil.CheckActvityValid(_1: false))
+		if (!m_currPipeLineCtx.m_isInitPipeLine && !m_currPipeLineCtx.m_isTaskResume && State == TaskState.Running && OperateBackFlowUtil.CheckActvityValid(p1: false))
 		{
-			ConfigDataBackFlowActivity configDataBackFlowActivity = m_activityList.Find((ConfigDataBackFlowActivity configDataBackFlowActivity2) => configDataBackFlowActivity2.ActivityType == m_selectActivity);
-			m_mainUICtrl.ShowSelectInfo(configDataBackFlowActivity);
+			ConfigDataBackFlowActivity p2 = m_activityList.Find((ConfigDataBackFlowActivity configDataBackFlowActivity) => configDataBackFlowActivity.ActivityType == m_selectActivity);
+			m_mainUICtrl.ShowSelectInfo(p2);
 		}
 	}
 
-	private ConfigDataBackFlowActivity GetConfigDataOfBackFlowType(BackFlowType _1)
+	private ConfigDataBackFlowActivity GetConfigDataOfBackFlowType(BackFlowType p1)
 	{
-		return m_activityList.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity) => configDataBackFlowActivity.ActivityType == _1);
+		return m_activityList.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity) => configDataBackFlowActivity.ActivityType == p1);
 	}
 
-	private void OnGetPreviewReward(int _1, ConfigDataBackFlowActivity _1)
+	private void OnGetPreviewReward(int p1, ConfigDataBackFlowActivity p2)
 	{
-		if (!GameStaticVar.gamePlayer._0024ihD(_1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024kiD(p1, out var p3))
 		{
-			CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
+			CommonUtility.ShowErroCodesStringInfoAndSpecial(p3);
 			return;
 		}
-		LTBFRecPreviewRewardNetTask lTBFRecPreviewRewardNetTask = new LTBFRecPreviewRewardNetTask(_1);
+		LTBFRecPreviewRewardNetTask lTBFRecPreviewRewardNetTask = new LTBFRecPreviewRewardNetTask(p1);
 		lTBFRecPreviewRewardNetTask.EventOnStop += (Task task) =>
 		{
 			LTBFRecPreviewRewardNetTask lTBFRecPreviewRewardNetTask2 = task as LTBFRecPreviewRewardNetTask;
 			if (lTBFRecPreviewRewardNetTask2 != null && lTBFRecPreviewRewardNetTask2.Result == 0)
 			{
-				ShowRewardUITask.StartUITask(lTBFRecPreviewRewardNetTask2.RewardItems, _1: false, () =>
+				ShowRewardUITask.StartUITask(lTBFRecPreviewRewardNetTask2.RewardItems, p2: false, () =>
 				{
-					LTBFPanelRecommendMainUIController.UpdateRedPoint(_1);
+					LTBFPanelRecommendMainUIController.UpdateRedPoint(p2);
 				});
 			}
 			ProcessNetResult(lTBFRecPreviewRewardNetTask2?.Result ?? (-99));
@@ -491,16 +491,16 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		lTBFRecPreviewRewardNetTask.Start();
 	}
 
-	private void OnGoToRecommendActivity(int _1)
+	private void OnGoToRecommendActivity(int p1)
 	{
-		ConfigDataBackFlowHeadlinesItemInfo configDataBackFlowHeadlinesItemInfo = ConfigDataLoader.Instance.GetConfigDataBackFlowHeadlinesItemInfo(_1);
+		ConfigDataBackFlowHeadlinesItemInfo configDataBackFlowHeadlinesItemInfo = ConfigDataLoader.Instance.GetConfigDataBackFlowHeadlinesItemInfo(p1);
 		if (configDataBackFlowHeadlinesItemInfo == null)
 		{
-			Debug.LogError("GetConfigDataBackFlowHeadlinesItemInfo is null: " + _1);
+			Debug.LogError("GetConfigDataBackFlowHeadlinesItemInfo is null: " + p1);
 			return;
 		}
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024bUD(configDataBackFlowHeadlinesItemInfo.GameFunctionType, out _2))
+		int p2 = 0;
+		if (!m_playerContext.GamePlayer._0024dVD(configDataBackFlowHeadlinesItemInfo.GameFunctionType, out p2))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(configDataBackFlowHeadlinesItemInfo.GameFunctionType);
 			return;
@@ -511,7 +511,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 			{
 				if (flag)
 				{
-					PlayUIProcess(m_mainUICtrl.CreateClosePanelState(), _1: true, delegate
+					PlayUIProcess(m_mainUICtrl.CreateClosePanelState(), p2: true, (UIProcess uIProcess, bool flag2) =>
 					{
 						Pause();
 					});
@@ -522,7 +522,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		if (configDataBackFlowHeadlinesItemInfo.GameFunctionType == GameFunctionType.GameFunctionType_OldWorldClassicTruly || configDataBackFlowHeadlinesItemInfo.GameFunctionType == GameFunctionType.GameFunctionType_OldWorldClassic)
 		{
 			OldWorldClassicMainUITask.StartTask(m_currIntent);
-			PlayUIProcess(m_mainUICtrl.CreateClosePanelState(), _1: true, delegate
+			PlayUIProcess(m_mainUICtrl.CreateClosePanelState(), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				Pause();
 			});
@@ -536,15 +536,15 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		windowJumpIntent.PushParam(activityParam.P1);
 		windowJumpIntent.PushParam(activityParam.P2);
 		windowJumpIntent.PushParam(activityParam.P3);
-		if (WindowJump.JumpTo(configDataBackFlowHeadlinesItemInfo.GameFunctionType, windowJumpIntent, true))
+		if (WindowJump.JumpTo(configDataBackFlowHeadlinesItemInfo.GameFunctionType, windowJumpIntent, p3: true))
 		{
 			Pause();
 		}
 	}
 
-	private void GetDailySignReward(ConfigDataBackFlowActivity _1, ActivityParam _1)
+	private void GetDailySignReward(ConfigDataBackFlowActivity p1, ActivityParam p2)
 	{
-		BackFlowActivityDailySignGetRewardNetTask backFlowActivityDailySignGetRewardNetTask = new BackFlowActivityDailySignGetRewardNetTask(_1, _1);
+		BackFlowActivityDailySignGetRewardNetTask backFlowActivityDailySignGetRewardNetTask = new BackFlowActivityDailySignGetRewardNetTask(p1, p2);
 		backFlowActivityDailySignGetRewardNetTask.EventOnStop += (Task task) =>
 		{
 			BackFlowActivityDailySignGetRewardNetTask backFlowActivityDailySignGetRewardNetTask2 = task as BackFlowActivityDailySignGetRewardNetTask;
@@ -552,7 +552,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 			{
 				ShowRewardUITask.StartUITask(backFlowActivityDailySignGetRewardNetTask2.RewardItems);
 			}
-			ProcessNetResult(backFlowActivityDailySignGetRewardNetTask2?.Result ?? (-99), _1);
+			ProcessNetResult(backFlowActivityDailySignGetRewardNetTask2?.Result ?? (-99), p1);
 		};
 		backFlowActivityDailySignGetRewardNetTask.Start();
 	}
@@ -562,20 +562,20 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		int signMonthCardId = OperateBackFlowUtil.SignMonthCardId;
 		PrivilegeWareItemData data = default;
 		data.ItemCfg = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(signMonthCardId);
-		StoreItemBuyUITask.StartTask(data, null, (int num) => GameDoPay.GiftStoreBuyReq(data.ItemCfg, num));
+		StoreItemBuyUITask.StartTask(data, null, (int p1) => GameDoPay.GiftStoreBuyReq(data.ItemCfg, p1));
 	}
 
-	private void OnExchangeStoreItemClick(ExchangeStoreItem _1)
+	private void OnExchangeStoreItemClick(ExchangeStoreItem p1)
 	{
-		ExchangeItemBuyUITask.StartTask(_1, _1._0024Jhb(), (int num) =>
+		ExchangeItemBuyUITask.StartTask(p1, p1._0024PHb(), (int p2) =>
 		{
-			ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = _1._0024Hhb();
-			if (!GameStaticVar.gamePlayer._0024SsD(configDataExchangeStoreItemInfo.StoreInstanceID, _1._0024hhb(), num, out _1, out var _2))
+			ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = p1._0024NHb();
+			if (!GameStaticVar.gamePlayer._0024UtD(configDataExchangeStoreItemInfo.StoreInstanceID, p1._0024nHb(), p2, out p1, out var p3))
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p3);
 				return false;
 			}
-			ActivityItemExchangeNetTask activityItemExchangeNetTask = new ActivityItemExchangeNetTask(configDataExchangeStoreItemInfo.StoreInstanceID, _1._0024hhb(), num);
+			ActivityItemExchangeNetTask activityItemExchangeNetTask = new ActivityItemExchangeNetTask(configDataExchangeStoreItemInfo.StoreInstanceID, p1._0024nHb(), p2);
 			activityItemExchangeNetTask.EventOnStop += (Task task) =>
 			{
 				if (task is ActivityItemExchangeNetTask { IsNetworkError: false } activityItemExchangeNetTask2)
@@ -596,28 +596,28 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnShopCurrencyClick(ItemType _1, int _1)
+	private void OnShopCurrencyClick(ItemType p1, int p2)
 	{
-		ItemGetApproachUITask.StartFromCurrency(_1, _1, m_currIntent);
+		ItemGetApproachUITask.StartFromCurrency(p1, p2, m_currIntent);
 	}
 
-	private void OnBuyGiftGoods(StoreGiftWareItem _1)
+	private void OnBuyGiftGoods(StoreGiftWareItem p1)
 	{
-		if (_1.m_bSeldOut)
+		if (p1.m_bSeldOut)
 		{
-			Debug.LogError("storeItem sellout :" + _1.m_data.ItemCfg.ID);
+			Debug.LogError("storeItem sellout :" + p1.m_data.ItemCfg.ID);
 			return;
 		}
-		GiftWareItemData buyingGiftData = _1.m_data;
-		StoreItemBuyUITask.StartTask(_1.m_data, null, (int num) =>
+		GiftWareItemData buyingGiftData = p1.m_data;
+		StoreItemBuyUITask.StartTask(p1.m_data, null, (int num) =>
 		{
 			bool result;
 			if (num > 1)
 			{
-				GameStaticVar.gamePlayer._0024LzD(buyingGiftData.ItemCfg.ID, out var _2);
-				if (_2 != 0)
+				GameStaticVar.gamePlayer._0024Nae(buyingGiftData.ItemCfg.ID, out var p2);
+				if (p2 != 0)
 				{
-					CommonUtility.ShowErrorCodeStringInfo(_2);
+					CommonUtility.ShowErrorCodeStringInfo(p2);
 					result = false;
 				}
 				else
@@ -642,7 +642,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void PlayerContext_OnGiftStoreBuyNtf(string _1)
+	private void PlayerContext_OnGiftStoreBuyNtf(string p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext)
 		{
@@ -654,22 +654,22 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnTaskMissionClick(ConfigDataBackFlowActivity _1, int _1)
+	private void OnTaskMissionClick(ConfigDataBackFlowActivity p1, int p2)
 	{
-		if (OperateBackFlowUtil.IsMissionComplete(_1))
+		if (OperateBackFlowUtil.IsMissionComplete(p2))
 		{
 			return;
 		}
-		if (!OperateBackFlowUtil.CanGetMissionReward(_1))
+		if (!OperateBackFlowUtil.CanGetMissionReward(p2))
 		{
-			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
+			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p2);
 			if (configDataMissionInfo.CompleteCondList.Count >= 1 && WindowJump.CanJumpToMission(configDataMissionInfo.CompleteCondList.get_Item(0)))
 			{
 				WindowJump.JumpToMission(configDataMissionInfo.CompleteCondList.get_Item(0), m_currIntent);
 			}
 			return;
 		}
-		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(_1);
+		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(p2);
 		missionCompletedConfirmReqNetTask.EventOnStop += (Task task) =>
 		{
 			MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = task as MissionCompletedConfirmReqNetTask;
@@ -677,26 +677,26 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 			{
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask2.Rewards);
 			}
-			ProcessNetResult(missionCompletedConfirmReqNetTask2?.Result ?? (-99), _1);
+			ProcessNetResult(missionCompletedConfirmReqNetTask2?.Result ?? (-99), p1);
 		};
 		missionCompletedConfirmReqNetTask.Start();
 	}
 
-	private void OnOnTaskScoreItemClick(ConfigDataBackFlowActivity _1, int _1)
+	private void OnOnTaskScoreItemClick(ConfigDataBackFlowActivity p1, int p2)
 	{
-		if (!OperateBackFlowUtil.CanGetScoreReward(_1))
+		if (!OperateBackFlowUtil.CanGetScoreReward(p2))
 		{
 			return;
 		}
-		ConfigDataBackFlowMissionRewardInfo rewardInfo = OperateBackFlowUtil.GetRewardInfo(_1.BackFlowID);
+		ConfigDataBackFlowMissionRewardInfo rewardInfo = OperateBackFlowUtil.GetRewardInfo(p1.BackFlowID);
 		if (rewardInfo == null)
 		{
 			return;
 		}
-		int num = rewardInfo.BackFlowPoints.IndexOf(_1);
+		int num = rewardInfo.BackFlowPoints.IndexOf(p2);
 		if (num < 0)
 		{
-			Debug.LogError($"backflow OnOnTaskScoreItemClick score={_1},rewardid={rewardInfo.ID}");
+			Debug.LogError($"backflow OnOnTaskScoreItemClick score={p2},rewardid={rewardInfo.ID}");
 			return;
 		}
 		BackFlowActivityMissionScoreGetRewardNetTask backFlowActivityMissionScoreGetRewardNetTask = new BackFlowActivityMissionScoreGetRewardNetTask(num + 1);
@@ -707,12 +707,12 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 			{
 				ShowRewardUITask.StartUITask(backFlowActivityMissionScoreGetRewardNetTask2.RewardItems);
 			}
-			ProcessNetResult(backFlowActivityMissionScoreGetRewardNetTask2?.Result ?? (-99), _1);
+			ProcessNetResult(backFlowActivityMissionScoreGetRewardNetTask2?.Result ?? (-99), p1);
 		};
 		backFlowActivityMissionScoreGetRewardNetTask.Start();
 	}
 
-	private void OnGoToCardBtnClick(int _1)
+	private void OnGoToCardBtnClick(int p1)
 	{
 		Pause();
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
@@ -720,56 +720,56 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 			SelectCardUITask.StartTask(CurrentIntent, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(SelectCardUITask));
-			}, _1);
+			}, p1);
 		});
 	}
 
-	private void ProcessNetResult(int _1, ConfigDataBackFlowActivity _1 = null, bool _1 = true)
+	private void ProcessNetResult(int p1, ConfigDataBackFlowActivity p2 = null, bool p3 = true)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } && State == TaskState.Running)
 		{
-			if (_1 == 6906)
+			if (p1 == 6906)
 			{
-				_1 = 6908;
+				p1 = 6908;
 			}
-			if ((_1 != 0) & _1)
+			if ((p1 != 0) & p3)
 			{
-				CommonUtility.ShowErroCodesStringInfoAndSpecial(_1);
+				CommonUtility.ShowErroCodesStringInfoAndSpecial(p1);
 			}
-			UpdateSingle(_1);
+			UpdateSingle(p2);
 		}
 	}
 
 	public static void UpdateRedPoint()
 	{
-		List<ConfigDataBackFlowActivity>  = new List<ConfigDataBackFlowActivity>();
-		OperateBackFlowUtil.GetValidActivity(ref );
-		ConfigDataBackFlowActivity configDataBackFlowActivity = .FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity7) => configDataBackFlowActivity7.ActivityType == BackFlowType.BackFlowType_RecommendActivity);
+		List<ConfigDataBackFlowActivity> p = new List<ConfigDataBackFlowActivity>();
+		OperateBackFlowUtil.GetValidActivity(ref p);
+		ConfigDataBackFlowActivity configDataBackFlowActivity = p.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity7) => configDataBackFlowActivity7.ActivityType == BackFlowType.BackFlowType_RecommendActivity);
 		if (configDataBackFlowActivity != null)
 		{
 			LTBFPanelRecommendMainUIController.UpdateRedPoint(configDataBackFlowActivity);
 		}
-		ConfigDataBackFlowActivity configDataBackFlowActivity2 = .FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity7) => configDataBackFlowActivity7.ActivityType == BackFlowType.BackFlowType_Sign);
+		ConfigDataBackFlowActivity configDataBackFlowActivity2 = p.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity7) => configDataBackFlowActivity7.ActivityType == BackFlowType.BackFlowType_Sign);
 		if (configDataBackFlowActivity2 != null)
 		{
 			LTBFPanelSignUIController.UpdateRedPoint(configDataBackFlowActivity2);
 		}
-		ConfigDataBackFlowActivity configDataBackFlowActivity3 = .FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity7) => configDataBackFlowActivity7.ActivityType == BackFlowType.BackFlowType_Task);
+		ConfigDataBackFlowActivity configDataBackFlowActivity3 = p.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity7) => configDataBackFlowActivity7.ActivityType == BackFlowType.BackFlowType_Task);
 		if (configDataBackFlowActivity3 != null)
 		{
 			LTBFPanelMissionUIController.UpdateRedPoint(configDataBackFlowActivity3);
 		}
-		ConfigDataBackFlowActivity configDataBackFlowActivity4 = .FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity7) => configDataBackFlowActivity7.ActivityType == BackFlowType.BackFlowType_ExchangeStore);
+		ConfigDataBackFlowActivity configDataBackFlowActivity4 = p.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity7) => configDataBackFlowActivity7.ActivityType == BackFlowType.BackFlowType_ExchangeStore);
 		if (configDataBackFlowActivity4 != null)
 		{
 			LTBFPanelShopUIController.UpdateRedPoint(configDataBackFlowActivity4);
 		}
-		ConfigDataBackFlowActivity configDataBackFlowActivity5 = .FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity7) => configDataBackFlowActivity7.ActivityType == BackFlowType.BackFlowType_Gift);
+		ConfigDataBackFlowActivity configDataBackFlowActivity5 = p.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity7) => configDataBackFlowActivity7.ActivityType == BackFlowType.BackFlowType_Gift);
 		if (configDataBackFlowActivity5 != null)
 		{
 			LTBFPanelGiftUIController.UpdateRedPoint(configDataBackFlowActivity5);
 		}
-		ConfigDataBackFlowActivity configDataBackFlowActivity6 = .FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity7) => configDataBackFlowActivity7.ActivityType == BackFlowType.BackFlowType_SelectCardPool);
+		ConfigDataBackFlowActivity configDataBackFlowActivity6 = p.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity7) => configDataBackFlowActivity7.ActivityType == BackFlowType.BackFlowType_SelectCardPool);
 		if (configDataBackFlowActivity6 != null)
 		{
 			LTBFPanelCardUIController.UpdateRedPoint(configDataBackFlowActivity6);

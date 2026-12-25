@@ -21,11 +21,11 @@ public class CaveRaidLeftTimeUIController : MonoBehaviour
 
 	private void Update()
 	{
-		TimeSpan timeSpan = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024jYD() - GameStaticVar.playerContext.GetCurrServerTime();
-		int num = (int)timeSpan.TotalSeconds;
+		TimeSpan p = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024lZD() - GameStaticVar.playerContext.GetCurrServerTime();
+		int num = (int)p.TotalSeconds;
 		if (m_leftSec != num)
 		{
-			m_leftTimeText.text = UIUtility.TimeSpanToString4(timeSpan, "", _1: true);
+			m_leftTimeText.text = UIUtility.TimeSpanToString4(p, "", p3: true);
 			m_leftSec = num;
 		}
 	}

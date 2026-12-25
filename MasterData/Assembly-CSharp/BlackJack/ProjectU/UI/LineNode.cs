@@ -8,8 +8,8 @@ public class LineNode : ISummonUnit
 
 	public Transform DummyTransform { get; private set; }
 
-	public LineNode(Transform _1)
+	public LineNode(Transform p1)
 	{
-		DummyTransform = _1;
+		DummyTransform = p1;
 	}
 }

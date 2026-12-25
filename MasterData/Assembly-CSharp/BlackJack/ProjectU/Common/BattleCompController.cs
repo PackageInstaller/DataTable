@@ -4,7 +4,7 @@ using System.Threading;
 
 namespace BlackJack.ProjectU.Common;
 
-public class BattleCompController(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCompController, IBattleCompBase, IBattleController
+public class BattleCompController(IBattleCompOwner p1) : BattleCompBase(p1), IBattleCompController, IBattleCompBase, IBattleController
 {
 	[CompilerGenerated]
 	private Action<ControllerId, bool> _0024KF;
@@ -45,60 +45,60 @@ public class BattleCompController(IBattleCompOwner _1) : BattleCompBase(_1), IBa
 		}
 	}
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override void _0024CDC(uint _1)
+	public override void _0024XeC(uint p1)
 	{
 		BattleController[] id2Controller = m_id2Controller;
 		foreach (BattleController battleController in id2Controller)
 		{
 			if (battleController != null && battleController.IsRealPlayer && !battleController.IsConnected)
 			{
-				battleController.TotalOfflineTime += _1;
+				battleController.TotalOfflineTime += p1;
 			}
 		}
 	}
 
-	public bool _0024QDC(ControllerId _1)
+	public bool _0024LEC(ControllerId p1)
 	{
-		if (_1 < ControllerId.ControllerId_AttackPlayer0 || (int)_1 >= m_id2Controller.Length)
+		if (p1 < ControllerId.ControllerId_AttackPlayer0 || (int)p1 >= m_id2Controller.Length)
 		{
 			return true;
 		}
-		return m_id2Controller[(int)_1]?.IsConnected ?? true;
+		return m_id2Controller[(int)p1]?.IsConnected ?? true;
 	}
 
-	public void _0024rDC(ControllerId _1, bool _1)
+	public void _0024mEC(ControllerId p1, bool p2)
 	{
-		if (_1 < ControllerId.ControllerId_AttackPlayer0 || (int)_1 >= m_id2Controller.Length)
+		if (p1 < ControllerId.ControllerId_AttackPlayer0 || (int)p1 >= m_id2Controller.Length)
 		{
 			return;
 		}
-		BattleController battleController = m_id2Controller[(int)_1];
+		BattleController battleController = m_id2Controller[(int)p1];
 		if (battleController != null)
 		{
-			battleController.IsConnected = _1;
+			battleController.IsConnected = p2;
 			if (_0024KF != null)
 			{
-				_0024KF(_1, _1);
+				_0024KF(p1, p2);
 			}
 		}
 	}
 
-	public uint _0024UDC(ControllerId _1)
+	public uint _0024PEC(ControllerId p1)
 	{
-		if (_1 < ControllerId.ControllerId_AttackPlayer0 || (int)_1 >= m_id2Controller.Length)
+		if (p1 < ControllerId.ControllerId_AttackPlayer0 || (int)p1 >= m_id2Controller.Length)
 		{
 			return 0u;
 		}
-		BattleController battleController = m_id2Controller[(int)_1];
+		BattleController battleController = m_id2Controller[(int)p1];
 		if (battleController == null || !battleController.ShouldSyncPublicInputTimeout)
 		{
 			return 0u;
@@ -106,51 +106,51 @@ public class BattleCompController(IBattleCompOwner _1) : BattleCompBase(_1), IBa
 		return m_configPublicBanPickTimeout - battleController.PublicBanPickTimeout;
 	}
 
-	public uint _0024vDC(ControllerId _1)
+	public uint _0024qEC(ControllerId p1)
 	{
-		if (_1 < ControllerId.ControllerId_AttackPlayer0 || (int)_1 >= m_id2Controller.Length)
+		if (p1 < ControllerId.ControllerId_AttackPlayer0 || (int)p1 >= m_id2Controller.Length)
 		{
 			return 0u;
 		}
-		return m_id2Controller[(int)_1]?.PublicBanPickTimeout ?? 0;
+		return m_id2Controller[(int)p1]?.PublicBanPickTimeout ?? 0;
 	}
 
-	public void _0024VDC(ControllerId _1, uint _1)
+	public void _0024QEC(ControllerId p1, uint p2)
 	{
-		if (_1 >= ControllerId.ControllerId_AttackPlayer0 && (int)_1 < m_id2Controller.Length)
+		if (p1 >= ControllerId.ControllerId_AttackPlayer0 && (int)p1 < m_id2Controller.Length)
 		{
-			BattleController battleController = m_id2Controller[(int)_1];
+			BattleController battleController = m_id2Controller[(int)p1];
 			if (battleController != null)
 			{
-				battleController.PublicBanPickTimeout = m_configPublicBanPickTimeout - _1;
+				battleController.PublicBanPickTimeout = m_configPublicBanPickTimeout - p2;
 			}
 		}
 	}
 
-	public void _0024RDC(ControllerId _1, bool _1)
+	public void _0024MEC(ControllerId p1, bool p2)
 	{
-		if (_1 >= ControllerId.ControllerId_AttackPlayer0 && (int)_1 < m_id2Controller.Length)
+		if (p1 >= ControllerId.ControllerId_AttackPlayer0 && (int)p1 < m_id2Controller.Length)
 		{
-			BattleController battleController = new BattleController(_1, _1)
+			BattleController battleController = new BattleController(p1, p2)
 			{
 				PublicInputTimeout = m_configPublicInputTimeout,
 				PublicBanPickTimeout = m_configPublicBanPickTimeout
 			};
-			m_id2Controller[(int)_1] = battleController;
+			m_id2Controller[(int)p1] = battleController;
 		}
 	}
 
-	public void _0024sDC()
+	public void _0024nEC()
 	{
 	}
 
-	public uint _0024SDC(ControllerId _1)
+	public uint _0024NEC(ControllerId p1)
 	{
-		if (_1 < ControllerId.ControllerId_AttackPlayer0 || (int)_1 >= m_id2Controller.Length)
+		if (p1 < ControllerId.ControllerId_AttackPlayer0 || (int)p1 >= m_id2Controller.Length)
 		{
 			return 0u;
 		}
-		BattleController battleController = m_id2Controller[(int)_1];
+		BattleController battleController = m_id2Controller[(int)p1];
 		if (battleController == null || !battleController.ShouldSyncPublicInputTimeout)
 		{
 			return 0u;
@@ -158,53 +158,53 @@ public class BattleCompController(IBattleCompOwner _1) : BattleCompBase(_1), IBa
 		return m_configPublicInputTimeout - battleController.PublicInputTimeout;
 	}
 
-	public void _0024uDC(ControllerId _1, uint _1)
+	public void _0024pEC(ControllerId p1, uint p2)
 	{
-		if (_1 >= ControllerId.ControllerId_AttackPlayer0 && (int)_1 < m_id2Controller.Length)
+		if (p1 >= ControllerId.ControllerId_AttackPlayer0 && (int)p1 < m_id2Controller.Length)
 		{
-			BattleController battleController = m_id2Controller[(int)_1];
+			BattleController battleController = m_id2Controller[(int)p1];
 			if (battleController != null)
 			{
-				battleController.PublicInputTimeout = ((_1 < m_configPublicInputTimeout) ? (m_configPublicInputTimeout - _1) : 0u);
+				battleController.PublicInputTimeout = ((p2 < m_configPublicInputTimeout) ? (m_configPublicInputTimeout - p2) : 0u);
 			}
 		}
 	}
 
-	public uint _0024Sh(ControllerId _1)
+	public uint _0024Sh(ControllerId p1)
 	{
-		if (_1 < ControllerId.ControllerId_AttackPlayer0 || (int)_1 >= m_id2Controller.Length)
+		if (p1 < ControllerId.ControllerId_AttackPlayer0 || (int)p1 >= m_id2Controller.Length)
 		{
 			return 0u;
 		}
-		return m_id2Controller[(int)_1]?.TotalOfflineTime ?? 0;
+		return m_id2Controller[(int)p1]?.TotalOfflineTime ?? 0;
 	}
 
-	public uint _0024tDC(ControllerId _1)
+	public uint _0024oEC(ControllerId p1)
 	{
-		if (_1 < ControllerId.ControllerId_AttackPlayer0 || (int)_1 >= m_id2Controller.Length)
+		if (p1 < ControllerId.ControllerId_AttackPlayer0 || (int)p1 >= m_id2Controller.Length)
 		{
 			return 0u;
 		}
-		return m_id2Controller[(int)_1]?.PublicInputTimeout ?? 0;
+		return m_id2Controller[(int)p1]?.PublicInputTimeout ?? 0;
 	}
 
-	public uint _0024TDC()
+	public uint _0024OEC()
 	{
 		return m_configPublicInputTimeout;
 	}
 
-	public void _0024th(ControllerId _1, uint _1)
+	public void _0024th(ControllerId p1, uint p2)
 	{
-		if (_1 < ControllerId.ControllerId_AttackPlayer0 || (int)_1 >= m_id2Controller.Length)
+		if (p1 < ControllerId.ControllerId_AttackPlayer0 || (int)p1 >= m_id2Controller.Length)
 		{
 			return;
 		}
-		BattleController battleController = m_id2Controller[(int)_1];
+		BattleController battleController = m_id2Controller[(int)p1];
 		if (battleController != null && battleController.PublicInputTimeout != 0)
 		{
-			if (battleController.PublicInputTimeout > _1)
+			if (battleController.PublicInputTimeout > p2)
 			{
-				battleController.PublicInputTimeout -= _1;
+				battleController.PublicInputTimeout -= p2;
 			}
 			else
 			{

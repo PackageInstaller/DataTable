@@ -17,22 +17,22 @@ public class CharacterDivineWeaponInfo
 	{
 	}
 
-	public CharacterDivineWeaponInfo(int _1)
+	public CharacterDivineWeaponInfo(int p1)
 	{
-		DivineWeaponId = _1;
-		Config = ConfigDataLoader.Instance.GetConfigDataDivineWeaponInfo(_1);
+		DivineWeaponId = p1;
+		Config = ConfigDataLoader.Instance.GetConfigDataDivineWeaponInfo(p1);
 	}
 
-	public CharacterDivineWeaponInfo(ConfigDataDivineWeaponInfo _1)
+	public CharacterDivineWeaponInfo(ConfigDataDivineWeaponInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			DivineWeaponId = _1.ID;
-			Config = _1;
+			DivineWeaponId = p1.ID;
+			Config = p1;
 		}
 	}
 
-	public void InitData(bool _1 = false)
+	public void InitData(bool p1 = false)
 	{
 		if (!HaveDivineWeapon())
 		{
@@ -44,8 +44,8 @@ public class CharacterDivineWeaponInfo
 			List<CharacterDivineWeaponEnhanceUnitInfo> list = new List<CharacterDivineWeaponEnhanceUnitInfo>();
 			for (int i = 0; i < item.Value.Count; i++)
 			{
-				int num = (_1 ? item.Value.get_Item(i).UnitLevelInfos.Count : 0);
-				list.Add(new CharacterDivineWeaponEnhanceUnitInfo(item.Value.get_Item(i).ID, num));
+				int p2 = (p1 ? item.Value.get_Item(i).UnitLevelInfos.Count : 0);
+				list.Add(new CharacterDivineWeaponEnhanceUnitInfo(item.Value.get_Item(i).ID, p2));
 			}
 			GroupTypeUnitInfosDict.set_Item(item.Key, list);
 		}
@@ -66,12 +66,12 @@ public class CharacterDivineWeaponInfo
 		return characterDivineWeaponInfo;
 	}
 
-	public static CharacterDivineWeaponInfo BuildMaxed(ConfigDataDivineWeaponInfo _1)
+	public static CharacterDivineWeaponInfo BuildMaxed(ConfigDataDivineWeaponInfo p1)
 	{
-		CharacterDivineWeaponInfo characterDivineWeaponInfo = new CharacterDivineWeaponInfo(_1);
+		CharacterDivineWeaponInfo characterDivineWeaponInfo = new CharacterDivineWeaponInfo(p1);
 		if (characterDivineWeaponInfo.HaveDivineWeapon())
 		{
-			characterDivineWeaponInfo.InitData(_1: true);
+			characterDivineWeaponInfo.InitData(p1: true);
 		}
 		return characterDivineWeaponInfo;
 	}
@@ -115,15 +115,15 @@ public class CharacterDivineWeaponInfo
 		return 0;
 	}
 
-	public static CharacterDivineWeaponInfo BuildFromInstance(ConfigDataDivineWeaponInfo _1, CharInstanceDivineWeaponInfo _1)
+	public static CharacterDivineWeaponInfo BuildFromInstance(ConfigDataDivineWeaponInfo p1, CharInstanceDivineWeaponInfo p2)
 	{
-		CharacterDivineWeaponInfo characterDivineWeaponInfo = new CharacterDivineWeaponInfo(_1);
+		CharacterDivineWeaponInfo characterDivineWeaponInfo = new CharacterDivineWeaponInfo(p1);
 		if (!characterDivineWeaponInfo.HaveDivineWeapon())
 		{
 			return characterDivineWeaponInfo;
 		}
 		characterDivineWeaponInfo.InitData();
-		foreach (CharacterDivineWeaponEnhanceUnitInfo info in _1.UnitInfos)
+		foreach (CharacterDivineWeaponEnhanceUnitInfo info in p2.UnitInfos)
 		{
 			DivineWeaponEnhanceGroupType groupType = info.Config.GroupType;
 			if (characterDivineWeaponInfo.GroupTypeUnitInfosDict.ContainsKey(groupType))

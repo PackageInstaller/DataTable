@@ -4,77 +4,81 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ICharacterDataContainerBase
 {
-	IEnumerable<CharacterInfo> _0024xUe();
+	void _0024ApE(Dictionary<int, List<int>> p1);
 
-	void _0024XUe(CharacterInfo _1);
+	bool _0024bpE(int p1, int p2);
 
-	void _0024yUe(int _1);
+	IEnumerable<CharacterInfo> _0024mwe();
 
-	void _0024YUe(CharacterInfo _1);
+	void _0024Mwe(CharacterInfo p1);
 
-	CharacterInfo _0024vUe(int _1);
+	void _0024nwe(int p1);
 
-	void _0024VUe(int _1, int _1);
+	void _0024Nwe(CharacterInfo p1);
 
-	void _0024wUe(int _1, int _1);
+	CharacterInfo _0024kwe(int p1);
 
-	void _0024WUe(int _1);
+	void _0024Kwe(int p1, int p2);
 
-	void _0024zUe(int _1, int _1);
+	void _0024lwe(int p1, int p2);
 
-	void _0024ZUe(int _1, int _1);
+	void _0024Lwe(int p1);
 
-	void _0024ave(int _1, int _1);
+	void _0024owe(int p1, int p2);
 
-	void _0024Ave(int _1, int _1);
+	void _0024Owe(int p1, int p2);
 
-	int _0024bve();
+	void _0024pwe(int p1, int p2);
 
-	void _0024Bve(int _1);
+	void _0024Pwe(int p1, int p2);
 
-	void _0024cve(int _1);
+	int _0024qwe();
 
-	int _0024Cve();
+	void _0024Qwe(int p1);
 
-	void _0024dve(int _1);
+	void _0024rwe(int p1);
 
-	int _0024Dve();
+	int _0024Rwe();
 
-	void _0024eve(int _1);
+	void _0024swe(int p1);
 
-	int _0024Eve();
+	int _0024Swe();
 
-	void _0024fve(int _1);
+	void _0024twe(int p1);
 
-	int _0024Fve();
+	int _0024Twe();
 
-	bool _0024gve(int _1);
+	void _0024uwe(int p1);
 
-	bool _0024Gve(int _1);
+	int _0024Uwe();
 
-	IEnumerable<int> _0024hve();
+	bool _0024vwe(int p1);
 
-	IEnumerable<int> _0024Hve();
+	bool _0024Vwe(int p1);
 
-	bool _0024ive(int _1);
+	IEnumerable<int> _0024wwe();
 
-	bool _0024Ive(int _1);
+	IEnumerable<int> _0024Wwe();
 
-	CharacterExclusiveMaterialExchangeInfo _0024jve(int _1);
+	bool _0024xwe(int p1);
 
-	void _0024Jve(CharacterExclusiveMaterialExchangeInfo _1);
+	bool _0024Xwe(int p1);
 
-	void _0024kve();
+	CharacterExclusiveMaterialExchangeInfo _0024ywe(int p1);
 
-	void _0024Kve(int _1);
+	void _0024Ywe(CharacterExclusiveMaterialExchangeInfo p1);
 
-	void _0024lve(int _1, int _1);
+	void _0024zwe();
 
-	void _0024mve(int _1, int _1);
+	void _0024Zwe(int p1);
 
-	IEnumerable<KillEffectInfo> _0024Mve();
+	void _0024aWe(int p1, int p2);
 
-	KillEffectInfo _0024nve(int _1);
+	void _0024bWe(int p1, int p2);
 
-	void _0024Lve(int _1, int _1);
+	IEnumerable<KillEffectInfo> _0024BWe();
+
+	KillEffectInfo _0024cWe(int p1);
+
+	void _0024AWe(int p1, int p2);
 }

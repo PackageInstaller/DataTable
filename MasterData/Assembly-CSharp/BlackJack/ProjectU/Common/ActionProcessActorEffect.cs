@@ -12,8 +12,8 @@ public class ActionProcessActorEffect : ActionProcess
 
 	public Grid2D m_dir;
 
-	public ActionProcessActorEffect(int _1)
-		: base(_1)
+	public ActionProcessActorEffect(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ActorEffect;
 	}

@@ -30,87 +30,87 @@ public static class UnchartedUIUtility
 		}
 	}
 
-	public static bool CanSweepSecretsDailyCopy(SecretsCopyType _1, int _1, out bool _1, out int _1)
+	public static bool CanSweepSecretsDailyCopy(SecretsCopyType p1, int p2, out bool p3, out int p4)
 	{
-		if (CanSweepSecretsDailyCopyBySweepCount(_1, _1: false, out var _2))
+		if (CanSweepSecretsDailyCopyBySweepCount(p1, p2: false, out var p5))
 		{
-			bool result = GameStaticVar.gamePlayer._0024yXD(_1, _1, _1: false, out _2);
-			_1 = _2;
-			_1 = false;
+			bool result = GameStaticVar.gamePlayer._0024azD(p1, p2, p3: false, out p5);
+			p4 = p5;
+			p3 = false;
 			return result;
 		}
-		if (CanSweepSecretsDailyCopyBySweepCount(_1, _1: true, out var _3))
+		if (CanSweepSecretsDailyCopyBySweepCount(p1, p2: true, out var p6))
 		{
-			bool result2 = GameStaticVar.gamePlayer._0024yXD(_1, _1, _1: true, out _3);
-			_1 = _3;
-			_1 = true;
+			bool result2 = GameStaticVar.gamePlayer._0024azD(p1, p2, p3: true, out p6);
+			p4 = p6;
+			p3 = true;
 			return result2;
 		}
-		_1 = _2;
-		_1 = false;
+		p4 = p5;
+		p3 = false;
 		return false;
 	}
 
-	private static bool CanSweepSecretsDailyCopyBySweepCount(SecretsCopyType _1, bool _1, out int _1)
+	private static bool CanSweepSecretsDailyCopyBySweepCount(SecretsCopyType p1, bool p2, out int p3)
 	{
-		if (!_1)
+		if (!p2)
 		{
-			if (GameStaticVar.gamePlayer._0024AyD() <= 0)
+			if (GameStaticVar.gamePlayer._0024CzD() <= 0)
 			{
-				_1 = 5101;
+				p3 = 5101;
 				return false;
 			}
 		}
 		else
 		{
-			ConfigDataSecretsDailyInfo secretsDailyInfo = ConfigDataLoader.Instance.GetSecretsDailyInfo(_1);
+			ConfigDataSecretsDailyInfo secretsDailyInfo = ConfigDataLoader.Instance.GetSecretsDailyInfo(p1);
 			if (secretsDailyInfo.SweepItemId <= 0)
 			{
-				_1 = 5109;
+				p3 = 5109;
 				return false;
 			}
-			if (!(GameStaticVar.gamePlayer is GamePlayerBase gamePlayerBase) || !gamePlayerBase._0024txD(secretsDailyInfo.SweepItemId, 1))
+			if (!(GameStaticVar.gamePlayer is GamePlayerBase gamePlayerBase) || !gamePlayerBase._0024vyD(secretsDailyInfo.SweepItemId, 1))
 			{
-				_1 = 3002;
+				p3 = 3002;
 				return false;
 			}
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public static bool SendSweepSecretsDailyCopyNetTask(SecretsCopyType _1, int _1, ItemGetApproachData _1 = null, Action _1 = null, Action<int> _1 = null)
+	public static bool SendSweepSecretsDailyCopyNetTask(SecretsCopyType p1, int p2, ItemGetApproachData p3 = null, Action p4 = null, Action<int> p5 = null)
 	{
-		if (!CanSweepSecretsDailyCopy(_1, _1, out var _2, out var _3))
+		if (!CanSweepSecretsDailyCopy(p1, p2, out var p6, out var p7))
 		{
-			CommonUtility.ShowErroCodesStringInfoAndSpecial(_3);
+			CommonUtility.ShowErroCodesStringInfoAndSpecial(p7);
 			return false;
 		}
-		if (_2)
+		if (p6)
 		{
-			MessageBox.Show(GetSweepMsgBoxContent(_1), () =>
+			MessageBox.Show(GetSweepMsgBoxContent(p1), () =>
 			{
-				SendSweepSecretsDailyCopyNetTask(_1, _1, _1: true, _1, _1, _1);
+				SendSweepSecretsDailyCopyNetTask(p1, p2, p3: true, p3, p4, p5);
 			}, null);
 		}
 		else
 		{
-			SendSweepSecretsDailyCopyNetTask(_1, _1, _1: false, _1, _1, _1);
+			SendSweepSecretsDailyCopyNetTask(p1, p2, p3: false, p3, p4, p5);
 		}
 		return true;
 	}
 
-	public static string GetSweepMsgBoxContent(SecretsCopyType _1)
+	public static string GetSweepMsgBoxContent(SecretsCopyType p1)
 	{
-		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SweepUseSweepItemMsgBox), GetSweepItemCount(_1));
+		return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SweepUseSweepItemMsgBox), GetSweepItemCount(p1));
 	}
 
-	public static int GetSweepItemCount(SecretsCopyType _1)
+	public static int GetSweepItemCount(SecretsCopyType p1)
 	{
 		ConfigDataSecretsDailyInfo configDataSecretsDailyInfo = null;
 		foreach (KeyValuePair<int, ConfigDataSecretsDailyInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSecretsDailyInfo())
 		{
-			if (item.Value.Type == _1)
+			if (item.Value.Type == p1)
 			{
 				configDataSecretsDailyInfo = item.Value;
 				break;
@@ -118,18 +118,18 @@ public static class UnchartedUIUtility
 		}
 		if (configDataSecretsDailyInfo != null && configDataSecretsDailyInfo.SweepItemId > 0)
 		{
-			return GameStaticVar.gamePlayer._0024Qtd(configDataSecretsDailyInfo.SweepItemId, ItemType.ItemType_Item);
+			return GameStaticVar.gamePlayer._0024Sud(configDataSecretsDailyInfo.SweepItemId, ItemType.ItemType_Item);
 		}
 		return 0;
 	}
 
-	private static void SendSweepSecretsDailyCopyNetTask(SecretsCopyType _1, int _1, bool _1, ItemGetApproachData _1 = null, Action _1 = null, Action<int> _1 = null)
+	private static void SendSweepSecretsDailyCopyNetTask(SecretsCopyType p1, int p2, bool p3, ItemGetApproachData p4 = null, Action p5 = null, Action<int> p6 = null)
 	{
 		BattleResultDataCollection collection = new BattleResultDataCollection();
 		collection.Init();
 		collection.CollectFromGamePlayer();
-		SweepSecretsDailyCopyNetTask task = new SweepSecretsDailyCopyNetTask(_1, _1, _1);
-		task.EventOnStop += delegate
+		SweepSecretsDailyCopyNetTask task = new SweepSecretsDailyCopyNetTask(p1, p2, p3);
+		task.EventOnStop += (Task task2) =>
 		{
 			if (task.Result != 0)
 			{
@@ -138,39 +138,39 @@ public static class UnchartedUIUtility
 			else
 			{
 				collection.CollectFromTaskAfterReceive(task);
-				Singleton<EventManager>.Instance._0024VNb(EventID.UnchartedSweepComplete, (int)_1);
+				Singleton<EventManager>.Instance._0024BOb(EventID.UnchartedSweepComplete, (int)p1);
 				collection.AddGoldItem();
-				SweepResultUITask.StartTaskSecrets(task.info.CopyType, task.info.SectionId, collection, _1, (bool flag) =>
+				SweepResultUITask.StartTaskSecrets(task.info.CopyType, task.info.SectionId, collection, p4, (bool flag) =>
 				{
-					Singleton<EventManager>.Instance._0024VNb(EventID.UnchartedSweepComplete, (int)_1);
-					if (flag && _1 != null)
+					Singleton<EventManager>.Instance._0024BOb(EventID.UnchartedSweepComplete, (int)p1);
+					if (flag && p5 != null)
 					{
-						_1();
+						p5();
 					}
-				}, _1);
+				}, p6);
 			}
 		};
 		task.Start();
 	}
 
-	public static void SendStartSecretsDailyCopyNetTask(SecretsCopyType _1, int _1, int _1, Action<Task> _1)
+	public static void SendStartSecretsDailyCopyNetTask(SecretsCopyType p1, int p2, int p3, Action<Task> p4)
 	{
-		StartSecretsDailyCopyNetTask startSecretsDailyCopyNetTask = new StartSecretsDailyCopyNetTask(_1, _1, _1);
-		if (_1 != null)
+		StartSecretsDailyCopyNetTask startSecretsDailyCopyNetTask = new StartSecretsDailyCopyNetTask(p1, p2, p3);
+		if (p4 != null)
 		{
-			startSecretsDailyCopyNetTask.EventOnStop += _1;
+			startSecretsDailyCopyNetTask.EventOnStop += p4;
 		}
 		startSecretsDailyCopyNetTask.Start();
 	}
 
-	public static void SendStartSecretsDailyCopyNetTask(SecretsCopyType _1, int _1)
+	public static void SendStartSecretsDailyCopyNetTask(SecretsCopyType p1, int p2)
 	{
-		SendStartSecretsDailyCopyNetTask(_1, _1, 0, OnStartSecretsDailyCopyNetTaskStop);
+		SendStartSecretsDailyCopyNetTask(p1, p2, 0, OnStartSecretsDailyCopyNetTaskStop);
 	}
 
-	public static bool CheckItemAssist(int _1)
+	public static bool CheckItemAssist(int p1)
 	{
-		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(_1);
+		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(p1);
 		if (configDataMountainItemInfo == null)
 		{
 			return false;
@@ -182,9 +182,9 @@ public static class UnchartedUIUtility
 		return true;
 	}
 
-	public static bool CheckItemRevive(int _1)
+	public static bool CheckItemRevive(int p1)
 	{
-		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(_1);
+		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(p1);
 		if (configDataMountainItemInfo == null)
 		{
 			return false;
@@ -192,9 +192,9 @@ public static class UnchartedUIUtility
 		return configDataMountainItemInfo.Type == MountainItemType.MountainItemType_Resurgence;
 	}
 
-	private static void OnStartSecretsDailyCopyNetTaskStop(Task _1)
+	private static void OnStartSecretsDailyCopyNetTaskStop(Task p1)
 	{
-		if (!(_1 is StartSecretsDailyCopyNetTask startSecretsDailyCopyNetTask))
+		if (!(p1 is StartSecretsDailyCopyNetTask startSecretsDailyCopyNetTask))
 		{
 			return;
 		}
@@ -225,15 +225,15 @@ public static class UnchartedUIUtility
 		}
 	}
 
-	public static int GetSpiritLightId(int _1)
+	public static int GetSpiritLightId(int p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataSpiritLightInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSpiritLightInfo())
 		{
 			for (int i = 0; i < item.Value.LevelList.Count; i++)
 			{
-				int num = item.Value.LevelList.get_Item(i);
-				ConfigDataSpiritLightLevelInfo configDataSpiritLightLevelInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(num);
-				if (configDataSpiritLightLevelInfo != null && configDataSpiritLightLevelInfo.BattleSceneId == _1)
+				int p2 = item.Value.LevelList.get_Item(i);
+				ConfigDataSpiritLightLevelInfo configDataSpiritLightLevelInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(p2);
+				if (configDataSpiritLightLevelInfo != null && configDataSpiritLightLevelInfo.BattleSceneId == p1)
 				{
 					return item.Key;
 				}
@@ -242,9 +242,9 @@ public static class UnchartedUIUtility
 		return -1;
 	}
 
-	public static SecretsCopyType AdaptSecretsCopyType(GameFunctionType _1)
+	public static SecretsCopyType AdaptSecretsCopyType(GameFunctionType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			GameFunctionType.GameFunctionType_CreateLife => SecretsCopyType.SecretsCopyType_CreateLife, 
 			GameFunctionType.GameFunctionType_SpiritLight => SecretsCopyType.SecretsCopyType_SpiritLight, 
@@ -255,9 +255,9 @@ public static class UnchartedUIUtility
 		};
 	}
 
-	public static SecretsCopyType AdaptSecretsCopyType(BattleType _1)
+	public static SecretsCopyType AdaptSecretsCopyType(BattleType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			BattleType.BattleType_SecretsCreateLife => SecretsCopyType.SecretsCopyType_CreateLife, 
 			BattleType.BattleType_SecretsSpiritLight => SecretsCopyType.SecretsCopyType_SpiritLight, 
@@ -268,9 +268,9 @@ public static class UnchartedUIUtility
 		};
 	}
 
-	public static GameFunctionType AdaptGameFunctionType(SecretsCopyType _1)
+	public static GameFunctionType AdaptGameFunctionType(SecretsCopyType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			SecretsCopyType.SecretsCopyType_CreateLife => GameFunctionType.GameFunctionType_CreateLife, 
 			SecretsCopyType.SecretsCopyType_SpiritLight => GameFunctionType.GameFunctionType_SpiritLight, 
@@ -287,9 +287,9 @@ public static class UnchartedUIUtility
 		};
 	}
 
-	public static GameFunctionType AdaptGameFunctionType(OperationalActivityType _1)
+	public static GameFunctionType AdaptGameFunctionType(OperationalActivityType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case OperationalActivityType.OperationalActivityType_MotseTheroy:
 		case OperationalActivityType.OperationalActivityType_MoziYunNiHeJi:
@@ -334,9 +334,9 @@ public static class UnchartedUIUtility
 		}
 	}
 
-	public static SecretsCopyType AdaptSecretsType(CliqueMissionType _1)
+	public static SecretsCopyType AdaptSecretsType(CliqueMissionType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			CliqueMissionType.CliqueMissionType_CreateLife => SecretsCopyType.SecretsCopyType_CreateLife, 
 			CliqueMissionType.CliqueMissionType_SpiritLight => SecretsCopyType.SecretsCopyType_SpiritLight, 
@@ -344,9 +344,9 @@ public static class UnchartedUIUtility
 		};
 	}
 
-	public static GameFunctionType AdaptGameFunctionType(CliqueMissionType _1)
+	public static GameFunctionType AdaptGameFunctionType(CliqueMissionType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			CliqueMissionType.CliqueMissionType_CreateLife => GameFunctionType.GameFunctionType_CreateLife, 
 			CliqueMissionType.CliqueMissionType_SpiritLight => GameFunctionType.GameFunctionType_SpiritLight, 
@@ -359,38 +359,38 @@ public static class UnchartedUIUtility
 		SecretsCopyType secretsCopyType = AdaptSecretsCopyType(BattleStaticVar.battleType);
 		if (secretsCopyType == SecretsCopyType.SecretsCopyType_CreateLife || secretsCopyType == SecretsCopyType.SecretsCopyType_SpiritLight || secretsCopyType == SecretsCopyType.SecretsCopyType_ExpInstance)
 		{
-			int key = GameStaticVar.gamePlayer._0024IJd(2);
+			int key = GameStaticVar.gamePlayer._0024KKd(2);
 			return ConfigDataLoader.Instance.GetAllConfigDataCliqueMission().ContainsKey(key);
 		}
 		return false;
 	}
 
-	public static void CheckAutoMatchAndCancel(Action _1, Action _1 = null)
+	public static void CheckAutoMatchAndCancel(Action p1, Action p2 = null)
 	{
 		if (!isAutoMatching)
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 			return;
 		}
-		m_msgBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CancelAutoMatchNotify), () =>
+		m_msgBoxId = MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_CancelAutoMatchNotify), () =>
 		{
 			new TeamAutoMatchCancelNetTask().Start(() =>
 			{
-				Singleton<EventManager>.Instance._0024vNb(EventID.TeamSelect_AutoMatchCanceled);
-				if (_1 != null)
+				Singleton<EventManager>.Instance._0024bOb(EventID.TeamSelect_AutoMatchCanceled);
+				if (p1 != null)
 				{
-					_1();
+					p1();
 				}
 			});
-		}, _1);
+		}, p2);
 	}
 
 	public static int GetCaveRaidLeftCount()
 	{
-		if (GameStaticVar.gamePlayer._0024Myd() != MountainSeasonState.NotStart)
+		if (GameStaticVar.gamePlayer._0024Ozd() != MountainSeasonState.NotStart)
 		{
 			return 0;
 		}
@@ -403,38 +403,38 @@ public static class UnchartedUIUtility
 		m_msgBoxId = 0;
 	}
 
-	public static bool NeedShowEntrustRedMark(SecretsCopyType _1 = SecretsCopyType.SecretsCopyType_None, int _1 = 0)
+	public static bool NeedShowEntrustRedMark(SecretsCopyType p1 = SecretsCopyType.SecretsCopyType_None, int p2 = 0)
 	{
 		Singleton<UnchartedManager>.Instance.UpdateOpenedEntrustList();
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_BambooRoom, out var _2))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_BambooRoom, out var p3))
 		{
 			return false;
 		}
-		if (_1 == SecretsCopyType.SecretsCopyType_None)
+		if (p1 == SecretsCopyType.SecretsCopyType_None)
 		{
 			foreach (EntrustInfo item in Singleton<UnchartedManager>.Instance.GetOpenedEntrustListEnumerator())
 			{
-				if (GameStaticVar.gamePlayer._0024bUD(item.groupItemInfo.funcType, out _2))
+				if (GameStaticVar.gamePlayer._0024dVD(item.groupItemInfo.funcType, out p3))
 				{
 					return true;
 				}
 			}
 		}
-		if (_1 == SecretsCopyType.SecretsCopyType_SpiritLight || _1 == SecretsCopyType.SecretsCopyType_CreateLife || _1 == SecretsCopyType.SecretsCopyType_ExpInstance)
+		if (p1 == SecretsCopyType.SecretsCopyType_SpiritLight || p1 == SecretsCopyType.SecretsCopyType_CreateLife || p1 == SecretsCopyType.SecretsCopyType_ExpInstance)
 		{
-			if (!GameStaticVar.gamePlayer._0024bUD(AdaptGameFunctionType(_1), out _2))
+			if (!GameStaticVar.gamePlayer._0024dVD(AdaptGameFunctionType(p1), out p3))
 			{
 				return false;
 			}
 			foreach (EntrustInfo item2 in Singleton<UnchartedManager>.Instance.GetOpenedEntrustListEnumerator())
 			{
-				if (item2.groupItemInfo.groupInfo.secretsType == _1)
+				if (item2.groupItemInfo.groupInfo.secretsType == p1)
 				{
-					if (_1 == 0)
+					if (p2 == 0)
 					{
 						return true;
 					}
-					if (item2.groupItemInfo.groupInfo.id == _1)
+					if (item2.groupItemInfo.groupInfo.id == p2)
 					{
 						return true;
 					}
@@ -453,29 +453,29 @@ public static class UnchartedUIUtility
 		return true;
 	}
 
-	public static bool NeedShowRedMarkByGameFunction(GameFunctionType _1 = GameFunctionType.GameFunctionType_None)
+	public static bool NeedShowRedMarkByGameFunction(GameFunctionType p1 = GameFunctionType.GameFunctionType_None)
 	{
 		if (OldWorldClassicUtil.OldWorldClassicOpen)
 		{
 			return false;
 		}
-		if ((_1 == GameFunctionType.GameFunctionType_None || _1 == GameFunctionType.GameFunctionType_OldRegionBattle) && Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_OLDREGION)) > 0 && GameStaticVar.gamePlayer._0024RID(GameFunctionType.GameFunctionType_OldRegionBattle))
+		if ((p1 == GameFunctionType.GameFunctionType_None || p1 == GameFunctionType.GameFunctionType_OldRegionBattle) && Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_OLDREGION)) > 0 && GameStaticVar.gamePlayer._0024TJD(GameFunctionType.GameFunctionType_OldRegionBattle))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static bool NeedShowRedMarkOnSpecialTopType(int _1 = -1)
+	public static bool NeedShowRedMarkOnSpecialTopType(int p1 = -1)
 	{
 		foreach (KeyValuePair<int, ConfigDataSecretsInfo> item in from keyValuePair in ConfigDataLoader.Instance.GetAllConfigDataSecretsInfo()
 			where keyValuePair.Value.TopType == SecretsTopType.SecretsTopType_Special
 			select keyValuePair)
 		{
-			if ((_1 < 0 || item.Key == _1) && item.Value.CopyType != SecretsCopyType.SecretsCopyType_SouShen && item.Value.CopyType != SecretsCopyType.SecretsCopyType_GDTribulation)
+			if ((p1 < 0 || item.Key == p1) && item.Value.CopyType != SecretsCopyType.SecretsCopyType_SouShen && item.Value.CopyType != SecretsCopyType.SecretsCopyType_GDTribulation)
 			{
-				GameFunctionType gameFunctionType = AdaptGameFunctionType(item.Value.CopyType);
-				if (GameStaticVar.gamePlayer._0024RID(gameFunctionType) && GameStaticVar.gamePlayer._0024Vzd(gameFunctionType))
+				GameFunctionType p2 = AdaptGameFunctionType(item.Value.CopyType);
+				if (GameStaticVar.gamePlayer._0024TJD(p2) && GameStaticVar.gamePlayer._0024XaD(p2))
 				{
 					return true;
 				}
@@ -484,39 +484,39 @@ public static class UnchartedUIUtility
 		return false;
 	}
 
-	public static bool NeedShowRootRedMarkByActivity(OperationalActivityType _1 = OperationalActivityType.OperationalActivityType_None, int _1 = 0, bool _1 = false)
+	public static bool NeedShowRootRedMarkByActivity(OperationalActivityType p1 = OperationalActivityType.OperationalActivityType_None, int p2 = 0, bool p3 = false)
 	{
 		Singleton<UnchartedManager>.Instance.UpdateOpenedEntrustList();
-		if (!CheckPastActivityFuncOpen(_1))
+		if (!CheckPastActivityFuncOpen(p2))
 		{
 			return false;
 		}
-		if (_1)
+		if (p3)
 		{
 			return false;
 		}
 		HashSet<int> hashSet = new HashSet<int>(ConfigDataLoader.Instance.GetAllConfigDataOperationalActivityButtonInfo().Values.Select((ConfigDataOperationalActivityButtonInfo configDataOperationalActivityButtonInfo) => configDataOperationalActivityButtonInfo.ActivityId));
-		foreach (ILBOperationalActivityBase item in GameStaticVar.gamePlayer._0024tYD())
+		foreach (ILBOperationalActivityBase item in GameStaticVar.gamePlayer._0024vZD())
 		{
-			if (!hashSet.Contains(item._0024pIe()) || !item._0024XIe() || !OperateActivityUIUtil.IsValidActivity(item) || (_1 != OperationalActivityType.OperationalActivityType_None && _1 != item._0024qIe()) || _1 != OperateActivityUIUtil.IsPastActivity(item._0024pIe()) || !GameStaticVar.gamePlayer._0024bUD(AdaptGameFunctionType(OperationalActivityType.OperationalActivityType_UnrealSea), out var _))
+			if (!hashSet.Contains(item._0024eke()) || !item._0024Mke() || !OperateActivityUIUtil.IsValidActivity(item) || (p1 != OperationalActivityType.OperationalActivityType_None && p1 != item._0024fke()) || p3 != OperateActivityUIUtil.IsPastActivity(item._0024eke()) || !GameStaticVar.gamePlayer._0024dVD(AdaptGameFunctionType(OperationalActivityType.OperationalActivityType_UnrealSea), out var _))
 			{
 				continue;
 			}
-			OperationalActivityType operationalActivityType = item._0024qIe();
+			OperationalActivityType operationalActivityType = item._0024fke();
 			if (operationalActivityType == OperationalActivityType.OperationalActivityType_UnrealSea || operationalActivityType == OperationalActivityType.OperationalActivityType_QianNv || operationalActivityType == OperationalActivityType.OperationalActivityType_DianCang)
 			{
-				if (_1 > 0)
+				if (p2 > 0)
 				{
-					if (MidAutumnActivityUtils.GetActivityId() == _1)
+					if (MidAutumnActivityUtils.GetActivityId() == p2)
 					{
 						return MidAutumnActivityUtils.UpdateRedPoint(MidAutumnActivityVersion.OB33);
 					}
-					if (UnRealSeaManualUITask.HasCanStartLevel(_1))
+					if (UnRealSeaManualUITask.HasCanStartLevel(p2))
 					{
 						return true;
 					}
 				}
-				else if (IsActivityHasUnchartedButton(item._0024pIe()) && UnRealSeaManualUITask.HasCanStartLevel(item._0024pIe()))
+				else if (IsActivityHasUnchartedButton(item._0024eke()) && UnRealSeaManualUITask.HasCanStartLevel(item._0024eke()))
 				{
 					return true;
 				}
@@ -525,7 +525,7 @@ public static class UnchartedUIUtility
 			{
 				return true;
 			}
-			if ((operationalActivityType == OperationalActivityType.OperationalActivityType_MotseTheroy || operationalActivityType == OperationalActivityType.OperationalActivityType_MoziYunNiHeJi) && MoziRoadUtils.IsMoziRoadShowRedPoint((_1 != 0) ? _1 : item._0024pIe()))
+			if ((operationalActivityType == OperationalActivityType.OperationalActivityType_MotseTheroy || operationalActivityType == OperationalActivityType.OperationalActivityType_MoziYunNiHeJi) && MoziRoadUtils.IsMoziRoadShowRedPoint((p2 != 0) ? p2 : item._0024eke()))
 			{
 				return true;
 			}
@@ -544,7 +544,7 @@ public static class UnchartedUIUtility
 			if (operationalActivityType == OperationalActivityType.OperationalActivityType_BossChallengeEx)
 			{
 				NewBossChallengeUtils.UpdateRedPoint();
-				if (Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_NEWBOSSCHALLENGE)) > 0)
+				if (Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_NEWBOSSCHALLENGE)) > 0)
 				{
 					return true;
 				}
@@ -552,7 +552,7 @@ public static class UnchartedUIUtility
 			if (operationalActivityType == OperationalActivityType.OperationalActivityType_TianDiZhanJi)
 			{
 				TianDiZhanJiUtils.UpdateRedPoint();
-				if (Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_TIANDIZHANJI)) > 0)
+				if (Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_TIANDIZHANJI)) > 0)
 				{
 					return true;
 				}
@@ -560,7 +560,7 @@ public static class UnchartedUIUtility
 			if (operationalActivityType == OperationalActivityType.OperationalActivityType_BaoQingTian)
 			{
 				BaoQTUtilty.UpdateRedPoint();
-				if (Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_BAOQING_TIAN)) > 0)
+				if (Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_BAOQING_TIAN)) > 0)
 				{
 					return true;
 				}
@@ -569,14 +569,14 @@ public static class UnchartedUIUtility
 			{
 			case OperationalActivityType.OperationalActivityType_DunHuang:
 				DunHuangHelper.UpdateRedPoint();
-				if (Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_DUNHUANG)) > 0)
+				if (Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_DUNHUANG)) > 0)
 				{
 					return true;
 				}
 				break;
 			case OperationalActivityType.OperationalActivityType_RiftReview:
 				RiftReviewUtils.UpdateRedPoint();
-				if (Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_RiftReview)) > 0)
+				if (Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_RiftReview)) > 0)
 				{
 					return true;
 				}
@@ -588,7 +588,7 @@ public static class UnchartedUIUtility
 				return YunShanBigMapUIUtil.RefreshRedPoint();
 			case OperationalActivityType.OperationalActivityType_GDTribulation:
 				GDTribulationMainUtil.UpdateRedPoint();
-				if (Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_GDTribulation_EntryId, GDTribulationMainUtil.GetCurEntryId())) > 0)
+				if (Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024ZPb(RedPointSystem.E_UIList.E_MAIN_GDTribulation_EntryId, GDTribulationMainUtil.GetCurEntryId())) > 0)
 				{
 					return true;
 				}
@@ -598,17 +598,17 @@ public static class UnchartedUIUtility
 			{
 				continue;
 			}
-			if (StrangeMazeUtil.HasExchangeNewGood(GreenSnakeUtils.GetSnakeActivityInfo()?._0024pIe() ?? 0))
+			if (StrangeMazeUtil.HasExchangeNewGood(GreenSnakeUtils.GetSnakeActivityInfo()?._0024eke() ?? 0))
 			{
 				return true;
 			}
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_GreenSnake);
 			if (activityInfo != null)
 			{
-				ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityInfo._0024QIe();
-				int num = ((OperateActivityUIUtil.IsActivityOpen(activityInfo) && configDataOperationalActivityInfo.OperationalActivityParms.Count > 0) ? configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P2 : 0);
-				GameStaticVar.gamePlayer._0024dxD(num, out var _3);
-				if (_3 == 3625)
+				ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityInfo._0024Fke();
+				int p5 = ((OperateActivityUIUtil.IsActivityOpen(activityInfo) && configDataOperationalActivityInfo.OperationalActivityParms.Count > 0) ? configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P2 : 0);
+				GameStaticVar.gamePlayer._0024fyD(p5, out var p6);
+				if (p6 == 3625)
 				{
 					return true;
 				}
@@ -617,65 +617,65 @@ public static class UnchartedUIUtility
 		return false;
 	}
 
-	public static bool NeedShowUnchartedItemByActivity(int _1)
+	public static bool NeedShowUnchartedItemByActivity(int p1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(p1);
 		if (iLBOperationalActivityBase == null)
 		{
 			return false;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		if (currServerTime > iLBOperationalActivityBase._0024rIe())
+		if (currServerTime > iLBOperationalActivityBase._0024gke())
 		{
-			return currServerTime < iLBOperationalActivityBase._0024SIe();
+			return currServerTime < iLBOperationalActivityBase._0024Hke();
 		}
 		return false;
 	}
 
-	public static void ShowEntrustLevelInfo(EntrustInfo _1)
+	public static void ShowEntrustLevelInfo(EntrustInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.needShowDialog)
+		if (p1.needShowDialog)
 		{
-			DialogUITask.StartDialogUITask(_1.dialogId, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(p1.dialogId, DialogCallType.Normal, (int num) =>
 			{
-				EntrustReadyUITask.StartTask(_1);
+				EntrustReadyUITask.StartTask(p1);
 			});
 		}
 		else
 		{
-			EntrustReadyUITask.StartTask(_1);
+			EntrustReadyUITask.StartTask(p1);
 		}
 	}
 
-	public static bool IsActivityHasUnchartedButton(int _1)
+	public static bool IsActivityHasUnchartedButton(int p1)
 	{
-		return m_btnActivityIdList.Contains(_1);
+		return m_btnActivityIdList.Contains(p1);
 	}
 
-	public static bool IsNewPastActivity(int _1)
+	public static bool IsNewPastActivity(int p1)
 	{
-		if (!OperateActivityUIUtil.IsPastActivity(_1))
+		if (!OperateActivityUIUtil.IsPastActivity(p1))
 		{
 			return false;
 		}
-		if (OperateActivityUIUtil.GetActivityInfo(_1)._0024XIe())
+		if (OperateActivityUIUtil.GetActivityInfo(p1)._0024Mke())
 		{
 			return false;
 		}
-		if (!CheckPastActivityFuncOpen(_1))
+		if (!CheckPastActivityFuncOpen(p1))
 		{
 			return false;
 		}
-		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_PreviousActivity, 999, out var _2);
-		if (_2 == null)
+		GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_PreviousActivity, 999, out var p2);
+		if (p2 == null)
 		{
-			_2 = new List<int>();
+			p2 = new List<int>();
 		}
-		if (!_2.Contains(_1))
+		if (!p2.Contains(p1))
 		{
 			return true;
 		}
@@ -684,18 +684,18 @@ public static class UnchartedUIUtility
 
 	public static bool HasNewPastActivity()
 	{
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_PreviousActivity, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_PreviousActivity, out var _))
 		{
 			return false;
 		}
-		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_PreviousActivity, 999, out var _2);
-		if (_2 == null)
+		GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_PreviousActivity, 999, out var p2);
+		if (p2 == null)
 		{
-			_2 = new List<int>();
+			p2 = new List<int>();
 		}
 		foreach (int pastActivity in OperateActivityUIUtil.GetPastActivityList())
 		{
-			if (CheckPastActivityFuncOpen(pastActivity) && !_2.Contains(pastActivity) && !OperateActivityUIUtil.GetActivityInfo(pastActivity)._0024XIe())
+			if (CheckPastActivityFuncOpen(pastActivity) && !p2.Contains(pastActivity) && !OperateActivityUIUtil.GetActivityInfo(pastActivity)._0024Mke())
 			{
 				return true;
 			}
@@ -705,26 +705,26 @@ public static class UnchartedUIUtility
 
 	public static void SetPastActivityReadRedPoint()
 	{
-		GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_PreviousActivity, 999);
-		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_PreviousActivity, 999, OperateActivityUIUtil.GetPastActivityList());
+		GameStaticVar.gamePlayer._0024dAD(GameFunctionType.GameFunctionType_PreviousActivity, 999);
+		GameStaticVar.gamePlayer._0024CAD(GameFunctionType.GameFunctionType_PreviousActivity, 999, OperateActivityUIUtil.GetPastActivityList());
 	}
 
-	public static bool CheckPastActivityFuncOpen(int _1)
+	public static bool CheckPastActivityFuncOpen(int p1)
 	{
-		if (OperateActivityUIUtil.IsPastActivity(_1) && !UIUtility.CheckFunctionOpen(AdaptGameFunctionType(OperateActivityUIUtil.GetActivityInfo(_1)._0024qIe()), _1: false))
+		if (OperateActivityUIUtil.IsPastActivity(p1) && !UIUtility.CheckFunctionOpen(AdaptGameFunctionType(OperateActivityUIUtil.GetActivityInfo(p1)._0024fke()), p2: false))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static void SpiritLightSweep(int _1, ItemGetApproachData _1)
+	public static void SpiritLightSweep(int p1, ItemGetApproachData p2)
 	{
 		BattleResultDataCollection collection = new BattleResultDataCollection();
 		collection.Init();
 		collection.CollectFromGamePlayer();
-		SweepSpiritLightNetTask netTask = new SweepSpiritLightNetTask(_1, 1);
-		netTask.EventOnStop += delegate
+		SweepSpiritLightNetTask netTask = new SweepSpiritLightNetTask(p1, 1);
+		netTask.EventOnStop += (Task task) =>
 		{
 			if (netTask.Result != 0)
 			{
@@ -733,7 +733,7 @@ public static class UnchartedUIUtility
 			else
 			{
 				collection.CollectFromTaskAfterReceive(netTask);
-				SweepResultUITask.StartSweepTask(SweepResultUITask.ESweepType.SpiritLight, _1, collection, _1, null);
+				SweepResultUITask.StartSweepTask(SweepResultUITask.ESweepType.SpiritLight, p1, collection, p2, null);
 			}
 		};
 		netTask.Start();

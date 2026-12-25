@@ -8,7 +8,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typeof(GuildPlayerSimpleInfoUITask).Name)
+public class GuildPlayerSimpleInfoUITask(string p1) : PlayerSimpleInfoUITask(typeof(GuildPlayerSimpleInfoUITask).Name)
 {
 	private GuildMemberPlayerInfoUIController m_guildCtrl;
 
@@ -37,15 +37,15 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GuildPlayerSimpleInfoUITask ShowPlayerInfoPanel(UserSummary _1, Vector3 _1, PostionType _1 = PostionType.Right, UIIntent _1 = null, PlayerSimpleInfoFromType _1 = PlayerSimpleInfoFromType.Guide)
+	public static GuildPlayerSimpleInfoUITask ShowPlayerInfoPanel(UserSummary p1, Vector3 p2, PostionType p3 = PostionType.Right, UIIntent p4 = null, PlayerSimpleInfoFromType p5 = PlayerSimpleInfoFromType.Guide)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(GuildPlayerSimpleInfoUITask).Name);
-		uIIntentCustom.SetParam("PlayerSimpleInfoPanelPostion", _1);
-		uIIntentCustom.SetParam("PlayerSimpleInfoPanelType", _1);
-		uIIntentCustom.SetParam("PlayerSimpleInfoReturnToIntent", _1);
-		uIIntentCustom.SetParam("PlayerSimpleInfoSummar", _1);
-		uIIntentCustom.SetParam("PlayerSimplePanelFrom", _1);
-		return UIManager.Instance.StartUITask(uIIntentCustom, true) as GuildPlayerSimpleInfoUITask;
+		uIIntentCustom.SetParam("PlayerSimpleInfoPanelPostion", p2);
+		uIIntentCustom.SetParam("PlayerSimpleInfoPanelType", p3);
+		uIIntentCustom.SetParam("PlayerSimpleInfoReturnToIntent", p4);
+		uIIntentCustom.SetParam("PlayerSimpleInfoSummar", p1);
+		uIIntentCustom.SetParam("PlayerSimplePanelFrom", p5);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as GuildPlayerSimpleInfoUITask;
 	}
 
 	protected override void InitAllUIControllers()
@@ -66,9 +66,9 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 		UpdateGuildInfo();
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
-		PlayerCardUITask.GetBussinessCardAndStartUITask(UIManager.Instance.FindUITaskWithName(typeof(GuildUITask).Name)?.CurrentIntent, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask(UIManager.Instance.FindUITaskWithName(typeof(GuildUITask).Name)?.CurrentIntent, p2.UserId);
 	}
 
 	protected void UpdateGuildInfo()
@@ -81,22 +81,22 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 
 	private void OnKickOutBtnClick()
 	{
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildKickoutHint), () =>
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildKickoutHint), () =>
 		{
 			KickOutImp(m_userSummary.UserId);
 		}, null);
 	}
 
-	private void KickOutImp(string _1)
+	private void KickOutImp(string p1)
 	{
-		GuildKickNetTask guildKickNetTask = new GuildKickNetTask(_1);
+		GuildKickNetTask guildKickNetTask = new GuildKickNetTask(p1);
 		guildKickNetTask.EventOnStop += (Task task) =>
 		{
 			GuildKickNetTask guildKickNetTask2 = task as GuildKickNetTask;
 			if (guildKickNetTask2.Result == 0)
 			{
 				GuildUITask.RefreshGuildTask();
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildKickoutSuccessHint));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildKickoutSuccessHint));
 				Pause();
 			}
 			else
@@ -111,23 +111,23 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 	{
 		if (GuildUIUtil.GetTitleByUserId(m_userSummary.UserId) == GuildTitle.ViceChairman)
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildCancelViceHint), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildCancelViceHint), () =>
 			{
 				DisAppointViceImp(m_userSummary.UserId);
 			}, null);
 		}
 		else
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildViceHint), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildViceHint), () =>
 			{
 				AppointViceImp(m_userSummary.UserId);
 			}, null);
 		}
 	}
 
-	private void AppointViceImp(string _1)
+	private void AppointViceImp(string p1)
 	{
-		GuildAppointNetTask guildAppointNetTask = new GuildAppointNetTask(_1);
+		GuildAppointNetTask guildAppointNetTask = new GuildAppointNetTask(p1);
 		guildAppointNetTask.EventOnStop += (Task task) =>
 		{
 			GuildAppointNetTask guildAppointNetTask2 = task as GuildAppointNetTask;
@@ -144,9 +144,9 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 		guildAppointNetTask.Start();
 	}
 
-	private void DisAppointViceImp(string _1)
+	private void DisAppointViceImp(string p1)
 	{
-		GuildDisAppointNetWork guildDisAppointNetWork = new GuildDisAppointNetWork(_1);
+		GuildDisAppointNetWork guildDisAppointNetWork = new GuildDisAppointNetWork(p1);
 		guildDisAppointNetWork.EventOnStop += (Task task) =>
 		{
 			GuildDisAppointNetWork guildDisAppointNetWork2 = task as GuildDisAppointNetWork;
@@ -165,7 +165,7 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 
 	private void OnImpeachClick()
 	{
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildImpeachHint), () =>
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildImpeachHint), () =>
 		{
 			ImpeachImp();
 		}, null);
@@ -174,12 +174,12 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 	private void ImpeachImp()
 	{
 		GuildImpeachNetWork guildImpeachNetWork = new GuildImpeachNetWork();
-		guildImpeachNetWork.EventOnStop += (Task task) =>
+		guildImpeachNetWork.EventOnStop += (Task p1) =>
 		{
-			GuildImpeachNetWork guildImpeachNetWork2 = task as GuildImpeachNetWork;
+			GuildImpeachNetWork guildImpeachNetWork2 = p1 as GuildImpeachNetWork;
 			if (guildImpeachNetWork2.Result == 0)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildImpeachSuccessHint));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildImpeachSuccessHint));
 			}
 			else
 			{
@@ -193,7 +193,7 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 	{
 		if (m_userSummary.UserId == GuildUIUtil.GetDemiseTargetId())
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildCancelDemiseHint), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildCancelDemiseHint), () =>
 			{
 				CancelDemisImp(m_userSummary.UserId);
 				UpdateGuildInfo();
@@ -201,16 +201,16 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 		}
 		else
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDemiseHint), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildDemiseHint), () =>
 			{
 				DemiseImp(m_userSummary.UserId);
 			}, null);
 		}
 	}
 
-	private void DemiseImp(string _1)
+	private void DemiseImp(string p1)
 	{
-		GuildDemissNetWork guildDemissNetWork = new GuildDemissNetWork(_1);
+		GuildDemissNetWork guildDemissNetWork = new GuildDemissNetWork(p1);
 		guildDemissNetWork.EventOnStop += (Task task) =>
 		{
 			GuildDemissNetWork guildDemissNetWork2 = task as GuildDemissNetWork;
@@ -227,9 +227,9 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 		guildDemissNetWork.Start();
 	}
 
-	private void CancelDemisImp(string _1)
+	private void CancelDemisImp(string p1)
 	{
-		GuildCancelDemissNetWork guildCancelDemissNetWork = new GuildCancelDemissNetWork(_1);
+		GuildCancelDemissNetWork guildCancelDemissNetWork = new GuildCancelDemissNetWork(p1);
 		guildCancelDemissNetWork.EventOnStop += (Task task) =>
 		{
 			GuildCancelDemissNetWork guildCancelDemissNetWork2 = task as GuildCancelDemissNetWork;

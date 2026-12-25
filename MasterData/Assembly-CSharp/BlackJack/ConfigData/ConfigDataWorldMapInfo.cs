@@ -252,7 +252,7 @@ public sealed class ConfigDataWorldMapInfo : IMessage<ConfigDataWorldMapInfo>, I
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -267,7 +267,7 @@ public sealed class ConfigDataWorldMapInfo : IMessage<ConfigDataWorldMapInfo>, I
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataWorldMapInfo()
@@ -275,25 +275,25 @@ public sealed class ConfigDataWorldMapInfo : IMessage<ConfigDataWorldMapInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWorldMapInfo(ConfigDataWorldMapInfo _1)
+	public ConfigDataWorldMapInfo(ConfigDataWorldMapInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Type_ = _1.Type_;
-		GroupId_ = _1.GroupId_;
-		StartWayPoint_ = _1.StartWayPoint_;
-		ReturnWorldMapId_ = _1.ReturnWorldMapId_;
-		UnlockCond_ = _1.UnlockCond_.Clone();
-		WorldMap_ = _1.WorldMap_;
-		BackgroundWidth_ = _1.BackgroundWidth_;
-		BackgroundHeight_ = _1.BackgroundHeight_;
-		BackgroundOffsetX_ = _1.BackgroundOffsetX_;
-		BackgroundOffsetY_ = _1.BackgroundOffsetY_;
-		BackgroundMusic_ = _1.BackgroundMusic_;
-		ShowStageEventId_ = _1.ShowStageEventId_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Type_ = p1.Type_;
+		GroupId_ = p1.GroupId_;
+		StartWayPoint_ = p1.StartWayPoint_;
+		ReturnWorldMapId_ = p1.ReturnWorldMapId_;
+		UnlockCond_ = p1.UnlockCond_.Clone();
+		WorldMap_ = p1.WorldMap_;
+		BackgroundWidth_ = p1.BackgroundWidth_;
+		BackgroundHeight_ = p1.BackgroundHeight_;
+		BackgroundOffsetX_ = p1.BackgroundOffsetX_;
+		BackgroundOffsetY_ = p1.BackgroundOffsetY_;
+		BackgroundMusic_ = p1.BackgroundMusic_;
+		ShowStageEventId_ = p1.ShowStageEventId_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -303,83 +303,83 @@ public sealed class ConfigDataWorldMapInfo : IMessage<ConfigDataWorldMapInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWorldMapInfo);
+		return Equals(p1 as ConfigDataWorldMapInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWorldMapInfo _1)
+	public bool Equals(ConfigDataWorldMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (StartWayPoint != _1.StartWayPoint)
+		if (StartWayPoint != p1.StartWayPoint)
 		{
 			return false;
 		}
-		if (ReturnWorldMapId != _1.ReturnWorldMapId)
+		if (ReturnWorldMapId != p1.ReturnWorldMapId)
 		{
 			return false;
 		}
-		if (!UnlockCond_.Equals(_1.UnlockCond_))
+		if (!UnlockCond_.Equals(p1.UnlockCond_))
 		{
 			return false;
 		}
-		if (WorldMap != _1.WorldMap)
+		if (WorldMap != p1.WorldMap)
 		{
 			return false;
 		}
-		if (BackgroundWidth != _1.BackgroundWidth)
+		if (BackgroundWidth != p1.BackgroundWidth)
 		{
 			return false;
 		}
-		if (BackgroundHeight != _1.BackgroundHeight)
+		if (BackgroundHeight != p1.BackgroundHeight)
 		{
 			return false;
 		}
-		if (BackgroundOffsetX != _1.BackgroundOffsetX)
+		if (BackgroundOffsetX != p1.BackgroundOffsetX)
 		{
 			return false;
 		}
-		if (BackgroundOffsetY != _1.BackgroundOffsetY)
+		if (BackgroundOffsetY != p1.BackgroundOffsetY)
 		{
 			return false;
 		}
-		if (BackgroundMusic != _1.BackgroundMusic)
+		if (BackgroundMusic != p1.BackgroundMusic)
 		{
 			return false;
 		}
-		if (!ShowStageEventId_.Equals(_1.ShowStageEventId_))
+		if (!ShowStageEventId_.Equals(p1.ShowStageEventId_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -454,78 +454,78 @@ public sealed class ConfigDataWorldMapInfo : IMessage<ConfigDataWorldMapInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Type != WorldMapType.WorldMapType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Type);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(GroupId);
 		}
 		if (StartWayPoint != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(StartWayPoint);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(StartWayPoint);
 		}
 		if (ReturnWorldMapId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ReturnWorldMapId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ReturnWorldMapId);
 		}
-		UnlockCond_.WriteTo(_1, _repeated_UnlockCond_codec);
+		UnlockCond_.WriteTo(p1, _repeated_UnlockCond_codec);
 		if (WorldMap.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(WorldMap);
+			p1.WriteRawTag(66);
+			p1.WriteString(WorldMap);
 		}
 		if (BackgroundWidth != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(BackgroundWidth);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(BackgroundWidth);
 		}
 		if (BackgroundHeight != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(BackgroundHeight);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(BackgroundHeight);
 		}
 		if (BackgroundOffsetX != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(BackgroundOffsetX);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(BackgroundOffsetX);
 		}
 		if (BackgroundOffsetY != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(BackgroundOffsetY);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(BackgroundOffsetY);
 		}
 		if (BackgroundMusic.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(BackgroundMusic);
+			p1.WriteRawTag(106);
+			p1.WriteString(BackgroundMusic);
 		}
-		ShowStageEventId_.WriteTo(_1, _repeated_ShowStageEventId_codec);
+		ShowStageEventId_.WriteTo(p1, _repeated_ShowStageEventId_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -595,36 +595,36 @@ public sealed class ConfigDataWorldMapInfo : IMessage<ConfigDataWorldMapInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWorldMapInfo _1)
+	public void MergeFrom(ConfigDataWorldMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Type != WorldMapType.WorldMapType_Unknow)
+		if (p1.Type != WorldMapType.WorldMapType_Unknow)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
-		if (_1.StartWayPoint != 0)
+		if (p1.StartWayPoint != 0)
 		{
-			StartWayPoint = _1.StartWayPoint;
+			StartWayPoint = p1.StartWayPoint;
 		}
-		if (_1.ReturnWorldMapId != 0)
+		if (p1.ReturnWorldMapId != 0)
 		{
-			ReturnWorldMapId = _1.ReturnWorldMapId;
+			ReturnWorldMapId = p1.ReturnWorldMapId;
 		}
 		if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockCond_ = CommonFields.TempConditionInfos;
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 			if (UnlockCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -636,36 +636,36 @@ public sealed class ConfigDataWorldMapInfo : IMessage<ConfigDataWorldMapInfo>, I
 		}
 		else
 		{
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 		}
-		if (_1.WorldMap.Length != 0)
+		if (p1.WorldMap.Length != 0)
 		{
-			WorldMap = _1.WorldMap;
+			WorldMap = p1.WorldMap;
 		}
-		if (_1.BackgroundWidth != 0)
+		if (p1.BackgroundWidth != 0)
 		{
-			BackgroundWidth = _1.BackgroundWidth;
+			BackgroundWidth = p1.BackgroundWidth;
 		}
-		if (_1.BackgroundHeight != 0)
+		if (p1.BackgroundHeight != 0)
 		{
-			BackgroundHeight = _1.BackgroundHeight;
+			BackgroundHeight = p1.BackgroundHeight;
 		}
-		if (_1.BackgroundOffsetX != 0)
+		if (p1.BackgroundOffsetX != 0)
 		{
-			BackgroundOffsetX = _1.BackgroundOffsetX;
+			BackgroundOffsetX = p1.BackgroundOffsetX;
 		}
-		if (_1.BackgroundOffsetY != 0)
+		if (p1.BackgroundOffsetY != 0)
 		{
-			BackgroundOffsetY = _1.BackgroundOffsetY;
+			BackgroundOffsetY = p1.BackgroundOffsetY;
 		}
-		if (_1.BackgroundMusic.Length != 0)
+		if (p1.BackgroundMusic.Length != 0)
 		{
-			BackgroundMusic = _1.BackgroundMusic;
+			BackgroundMusic = p1.BackgroundMusic;
 		}
 		if (ShowStageEventId_ == CommonFields.DefaultInts)
 		{
 			ShowStageEventId_ = CommonFields.TempInts;
-			ShowStageEventId_.Add(_1.ShowStageEventId_);
+			ShowStageEventId_.Add(p1.ShowStageEventId_);
 			if (ShowStageEventId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -677,50 +677,50 @@ public sealed class ConfigDataWorldMapInfo : IMessage<ConfigDataWorldMapInfo>, I
 		}
 		else
 		{
-			ShowStageEventId_.Add(_1.ShowStageEventId_);
+			ShowStageEventId_.Add(p1.ShowStageEventId_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Type_ = (WorldMapType)_1.ReadEnum();
+				Type_ = (WorldMapType)p1.ReadEnum();
 				break;
 			case 32u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 40u:
-				StartWayPoint = _1.ReadInt32();
+				StartWayPoint = p1.ReadInt32();
 				break;
 			case 48u:
-				ReturnWorldMapId = _1.ReadInt32();
+				ReturnWorldMapId = p1.ReadInt32();
 				break;
 			case 58u:
 				if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockCond_ = CommonFields.TempConditionInfos;
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 					if (UnlockCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -732,33 +732,33 @@ public sealed class ConfigDataWorldMapInfo : IMessage<ConfigDataWorldMapInfo>, I
 				}
 				else
 				{
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 				}
 				break;
 			case 66u:
-				WorldMap = string.Intern(_1.ReadString());
+				WorldMap = string.Intern(p1.ReadString());
 				break;
 			case 72u:
-				BackgroundWidth = _1.ReadInt32();
+				BackgroundWidth = p1.ReadInt32();
 				break;
 			case 80u:
-				BackgroundHeight = _1.ReadInt32();
+				BackgroundHeight = p1.ReadInt32();
 				break;
 			case 88u:
-				BackgroundOffsetX = _1.ReadInt32();
+				BackgroundOffsetX = p1.ReadInt32();
 				break;
 			case 96u:
-				BackgroundOffsetY = _1.ReadInt32();
+				BackgroundOffsetY = p1.ReadInt32();
 				break;
 			case 106u:
-				BackgroundMusic = string.Intern(_1.ReadString());
+				BackgroundMusic = string.Intern(p1.ReadString());
 				break;
 			case 112u:
 			case 114u:
 				if (ShowStageEventId_ == CommonFields.DefaultInts)
 				{
 					ShowStageEventId_ = CommonFields.TempInts;
-					ShowStageEventId_.AddEntriesFrom(_1, _repeated_ShowStageEventId_codec);
+					ShowStageEventId_.AddEntriesFrom(p1, _repeated_ShowStageEventId_codec);
 					if (ShowStageEventId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -770,14 +770,14 @@ public sealed class ConfigDataWorldMapInfo : IMessage<ConfigDataWorldMapInfo>, I
 				}
 				else
 				{
-					ShowStageEventId_.AddEntriesFrom(_1, _repeated_ShowStageEventId_codec);
+					ShowStageEventId_.AddEntriesFrom(p1, _repeated_ShowStageEventId_codec);
 				}
 				break;
 			case 122u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

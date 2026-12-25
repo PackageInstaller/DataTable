@@ -39,33 +39,33 @@ public class DialogRecordUIController : UIControllerBase
 		PrefabControllerCreater.CreateAllControllers(m_dialogItem);
 		m_objectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_objectPool.CreatePools();
-		m_mainUIState.SetActiveSafely(_1: false);
+		m_mainUIState.SetActiveSafely(p2: false);
 	}
 
-	public void SetDialogBoxUIState(bool _1, bool _1 = false, Action<bool> _1 = null)
+	public void SetDialogBoxUIState(bool p1, bool p2 = false, Action<bool> p3 = null)
 	{
-		m_mainUIState.SetActiveSafely(_1: true);
-		m_mainUIState.SetToUIStateExtra(_1 ? "Show" : "Close", _1, _1: false, _1);
+		m_mainUIState.SetActiveSafely(p2: true);
+		m_mainUIState.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3: false, p3);
 	}
 
-	public void ShowAndUpdateInfo(List<DialogRecordInfo> _1)
+	public void ShowAndUpdateInfo(List<DialogRecordInfo> p1)
 	{
 		m_records.Clear();
-		m_records.AddRange(_1);
+		m_records.AddRange(p1);
 		m_scrollRect.totalCount = m_records.Count;
-		m_scrollRect.RefillCellsFromEnd(_1: false);
+		m_scrollRect.RefillCellsFromEnd(p1: false);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		DialogRecordItemUIController component = _1.GetComponent<DialogRecordItemUIController>();
+		DialogRecordItemUIController component = p2.GetComponent<DialogRecordItemUIController>();
 		component.Init();
 		component.RegisterItemNeedFillEvent(OnDialogRecordItemNeedFill);
 	}
 
-	private void OnDialogRecordItemNeedFill(UIControllerBase _1)
+	private void OnDialogRecordItemNeedFill(UIControllerBase p1)
 	{
-		DialogRecordItemUIController dialogRecordItemUIController = _1 as DialogRecordItemUIController;
+		DialogRecordItemUIController dialogRecordItemUIController = p1 as DialogRecordItemUIController;
 		if (!(dialogRecordItemUIController == null))
 		{
 			int itemIndex = dialogRecordItemUIController.ScrollItemCtrl.ItemIndex;

@@ -379,7 +379,7 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SourceStrKey
@@ -394,7 +394,7 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 		}
 	}
 
-	public string Source => ConfigDataUtils._0024MGb(SourceStrKey);
+	public string Source => ConfigDataUtils._0024Shb(SourceStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -409,7 +409,7 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string HeadSignNameStrKey
@@ -424,7 +424,7 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 		}
 	}
 
-	public string HeadSignName => ConfigDataUtils._0024MGb(HeadSignNameStrKey);
+	public string HeadSignName => ConfigDataUtils._0024Shb(HeadSignNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string StoreLabelNameStrKey
@@ -439,7 +439,7 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 		}
 	}
 
-	public string StoreLabelName => ConfigDataUtils._0024MGb(StoreLabelNameStrKey);
+	public string StoreLabelName => ConfigDataUtils._0024Shb(StoreLabelNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string PeakLabelDescStrKey
@@ -454,7 +454,7 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 		}
 	}
 
-	public string PeakLabelDesc => ConfigDataUtils._0024MGb(PeakLabelDescStrKey);
+	public string PeakLabelDesc => ConfigDataUtils._0024Shb(PeakLabelDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterSkinInfo()
@@ -462,35 +462,35 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterSkinInfo(ConfigDataCharacterSkinInfo _1)
+	public ConfigDataCharacterSkinInfo(ConfigDataCharacterSkinInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		IsForceShow_ = _1.IsForceShow_;
-		ForceShowCond_ = _1.ForceShowCond_.Clone();
-		IsAssetReplace_ = _1.IsAssetReplace_;
-		Icon_ = _1.Icon_;
-		IconNHX_ = _1.IconNHX_;
-		OpenGMT_ = _1.OpenGMT_;
-		HeadResPath_ = _1.HeadResPath_;
-		Frame_ = _1.Frame_;
-		HeadSignResPath_ = _1.HeadSignResPath_;
-		HeadSignState_ = _1.HeadSignState_;
-		SmallIcon_ = _1.SmallIcon_;
-		MissionId_ = _1.MissionId_;
-		PeakLabelImage_ = _1.PeakLabelImage_;
-		IsSwim_ = _1.IsSwim_;
-		PutInIdentityTag_ = _1.PutInIdentityTag_;
-		UnlockItemId_ = _1.UnlockItemId_;
-		SubTabIndex_ = _1.SubTabIndex_;
-		VideoId_ = _1.VideoId_;
-		NameStrKey_ = _1.NameStrKey_;
-		SourceStrKey_ = _1.SourceStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		HeadSignNameStrKey_ = _1.HeadSignNameStrKey_;
-		StoreLabelNameStrKey_ = _1.StoreLabelNameStrKey_;
-		PeakLabelDescStrKey_ = _1.PeakLabelDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		IsForceShow_ = p1.IsForceShow_;
+		ForceShowCond_ = p1.ForceShowCond_.Clone();
+		IsAssetReplace_ = p1.IsAssetReplace_;
+		Icon_ = p1.Icon_;
+		IconNHX_ = p1.IconNHX_;
+		OpenGMT_ = p1.OpenGMT_;
+		HeadResPath_ = p1.HeadResPath_;
+		Frame_ = p1.Frame_;
+		HeadSignResPath_ = p1.HeadSignResPath_;
+		HeadSignState_ = p1.HeadSignState_;
+		SmallIcon_ = p1.SmallIcon_;
+		MissionId_ = p1.MissionId_;
+		PeakLabelImage_ = p1.PeakLabelImage_;
+		IsSwim_ = p1.IsSwim_;
+		PutInIdentityTag_ = p1.PutInIdentityTag_;
+		UnlockItemId_ = p1.UnlockItemId_;
+		SubTabIndex_ = p1.SubTabIndex_;
+		VideoId_ = p1.VideoId_;
+		NameStrKey_ = p1.NameStrKey_;
+		SourceStrKey_ = p1.SourceStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		HeadSignNameStrKey_ = p1.HeadSignNameStrKey_;
+		StoreLabelNameStrKey_ = p1.StoreLabelNameStrKey_;
+		PeakLabelDescStrKey_ = p1.PeakLabelDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -500,123 +500,123 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterSkinInfo);
+		return Equals(p1 as ConfigDataCharacterSkinInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterSkinInfo _1)
+	public bool Equals(ConfigDataCharacterSkinInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (IsForceShow != _1.IsForceShow)
+		if (IsForceShow != p1.IsForceShow)
 		{
 			return false;
 		}
-		if (!ForceShowCond_.Equals(_1.ForceShowCond_))
+		if (!ForceShowCond_.Equals(p1.ForceShowCond_))
 		{
 			return false;
 		}
-		if (IsAssetReplace != _1.IsAssetReplace)
+		if (IsAssetReplace != p1.IsAssetReplace)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (IconNHX != _1.IconNHX)
+		if (IconNHX != p1.IconNHX)
 		{
 			return false;
 		}
-		if (OpenGMT != _1.OpenGMT)
+		if (OpenGMT != p1.OpenGMT)
 		{
 			return false;
 		}
-		if (HeadResPath != _1.HeadResPath)
+		if (HeadResPath != p1.HeadResPath)
 		{
 			return false;
 		}
-		if (Frame != _1.Frame)
+		if (Frame != p1.Frame)
 		{
 			return false;
 		}
-		if (HeadSignResPath != _1.HeadSignResPath)
+		if (HeadSignResPath != p1.HeadSignResPath)
 		{
 			return false;
 		}
-		if (HeadSignState != _1.HeadSignState)
+		if (HeadSignState != p1.HeadSignState)
 		{
 			return false;
 		}
-		if (SmallIcon != _1.SmallIcon)
+		if (SmallIcon != p1.SmallIcon)
 		{
 			return false;
 		}
-		if (MissionId != _1.MissionId)
+		if (MissionId != p1.MissionId)
 		{
 			return false;
 		}
-		if (PeakLabelImage != _1.PeakLabelImage)
+		if (PeakLabelImage != p1.PeakLabelImage)
 		{
 			return false;
 		}
-		if (IsSwim != _1.IsSwim)
+		if (IsSwim != p1.IsSwim)
 		{
 			return false;
 		}
-		if (PutInIdentityTag != _1.PutInIdentityTag)
+		if (PutInIdentityTag != p1.PutInIdentityTag)
 		{
 			return false;
 		}
-		if (UnlockItemId != _1.UnlockItemId)
+		if (UnlockItemId != p1.UnlockItemId)
 		{
 			return false;
 		}
-		if (SubTabIndex != _1.SubTabIndex)
+		if (SubTabIndex != p1.SubTabIndex)
 		{
 			return false;
 		}
-		if (VideoId != _1.VideoId)
+		if (VideoId != p1.VideoId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (SourceStrKey != _1.SourceStrKey)
+		if (SourceStrKey != p1.SourceStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (HeadSignNameStrKey != _1.HeadSignNameStrKey)
+		if (HeadSignNameStrKey != p1.HeadSignNameStrKey)
 		{
 			return false;
 		}
-		if (StoreLabelNameStrKey != _1.StoreLabelNameStrKey)
+		if (StoreLabelNameStrKey != p1.StoreLabelNameStrKey)
 		{
 			return false;
 		}
-		if (PeakLabelDescStrKey != _1.PeakLabelDescStrKey)
+		if (PeakLabelDescStrKey != p1.PeakLabelDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -734,132 +734,132 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (IsForceShow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsForceShow);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsForceShow);
 		}
-		ForceShowCond_.WriteTo(_1, _repeated_ForceShowCond_codec);
+		ForceShowCond_.WriteTo(p1, _repeated_ForceShowCond_codec);
 		if (IsAssetReplace)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsAssetReplace);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsAssetReplace);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(50);
+			p1.WriteString(Icon);
 		}
 		if (IconNHX.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(IconNHX);
+			p1.WriteRawTag(58);
+			p1.WriteString(IconNHX);
 		}
 		if (OpenGMT.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(OpenGMT);
+			p1.WriteRawTag(66);
+			p1.WriteString(OpenGMT);
 		}
 		if (HeadResPath.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(HeadResPath);
+			p1.WriteRawTag(74);
+			p1.WriteString(HeadResPath);
 		}
 		if (Frame != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Frame);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Frame);
 		}
 		if (HeadSignResPath.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(HeadSignResPath);
+			p1.WriteRawTag(90);
+			p1.WriteString(HeadSignResPath);
 		}
 		if (HeadSignState.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(HeadSignState);
+			p1.WriteRawTag(98);
+			p1.WriteString(HeadSignState);
 		}
 		if (SmallIcon.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(SmallIcon);
+			p1.WriteRawTag(106);
+			p1.WriteString(SmallIcon);
 		}
 		if (MissionId != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(MissionId);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(MissionId);
 		}
 		if (PeakLabelImage.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(PeakLabelImage);
+			p1.WriteRawTag(122);
+			p1.WriteString(PeakLabelImage);
 		}
 		if (IsSwim)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteBool(IsSwim);
+			p1.WriteRawTag(128, 1);
+			p1.WriteBool(IsSwim);
 		}
 		if (PutInIdentityTag != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(PutInIdentityTag);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(PutInIdentityTag);
 		}
 		if (UnlockItemId != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(UnlockItemId);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(UnlockItemId);
 		}
 		if (SubTabIndex != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(SubTabIndex);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(SubTabIndex);
 		}
 		if (VideoId != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(VideoId);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(VideoId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(170, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(170, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (SourceStrKey.Length != 0)
 		{
-			_1.WriteRawTag(178, 1);
-			_1.WriteString(SourceStrKey);
+			p1.WriteRawTag(178, 1);
+			p1.WriteString(SourceStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(186, 1);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(186, 1);
+			p1.WriteString(DescStrKey);
 		}
 		if (HeadSignNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(194, 1);
-			_1.WriteString(HeadSignNameStrKey);
+			p1.WriteRawTag(194, 1);
+			p1.WriteString(HeadSignNameStrKey);
 		}
 		if (StoreLabelNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(202, 1);
-			_1.WriteString(StoreLabelNameStrKey);
+			p1.WriteRawTag(202, 1);
+			p1.WriteString(StoreLabelNameStrKey);
 		}
 		if (PeakLabelDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(210, 1);
-			_1.WriteString(PeakLabelDescStrKey);
+			p1.WriteRawTag(210, 1);
+			p1.WriteString(PeakLabelDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -972,24 +972,24 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterSkinInfo _1)
+	public void MergeFrom(ConfigDataCharacterSkinInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.IsForceShow)
+		if (p1.IsForceShow)
 		{
-			IsForceShow = _1.IsForceShow;
+			IsForceShow = p1.IsForceShow;
 		}
 		if (ForceShowCond_ == CommonFields.DefaultConditionInfos)
 		{
 			ForceShowCond_ = CommonFields.TempConditionInfos;
-			ForceShowCond_.Add(_1.ForceShowCond_);
+			ForceShowCond_.Add(p1.ForceShowCond_);
 			if (ForceShowCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1001,121 +1001,121 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 		}
 		else
 		{
-			ForceShowCond_.Add(_1.ForceShowCond_);
+			ForceShowCond_.Add(p1.ForceShowCond_);
 		}
-		if (_1.IsAssetReplace)
+		if (p1.IsAssetReplace)
 		{
-			IsAssetReplace = _1.IsAssetReplace;
+			IsAssetReplace = p1.IsAssetReplace;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.IconNHX.Length != 0)
+		if (p1.IconNHX.Length != 0)
 		{
-			IconNHX = _1.IconNHX;
+			IconNHX = p1.IconNHX;
 		}
-		if (_1.OpenGMT.Length != 0)
+		if (p1.OpenGMT.Length != 0)
 		{
-			OpenGMT = _1.OpenGMT;
+			OpenGMT = p1.OpenGMT;
 		}
-		if (_1.HeadResPath.Length != 0)
+		if (p1.HeadResPath.Length != 0)
 		{
-			HeadResPath = _1.HeadResPath;
+			HeadResPath = p1.HeadResPath;
 		}
-		if (_1.Frame != 0)
+		if (p1.Frame != 0)
 		{
-			Frame = _1.Frame;
+			Frame = p1.Frame;
 		}
-		if (_1.HeadSignResPath.Length != 0)
+		if (p1.HeadSignResPath.Length != 0)
 		{
-			HeadSignResPath = _1.HeadSignResPath;
+			HeadSignResPath = p1.HeadSignResPath;
 		}
-		if (_1.HeadSignState.Length != 0)
+		if (p1.HeadSignState.Length != 0)
 		{
-			HeadSignState = _1.HeadSignState;
+			HeadSignState = p1.HeadSignState;
 		}
-		if (_1.SmallIcon.Length != 0)
+		if (p1.SmallIcon.Length != 0)
 		{
-			SmallIcon = _1.SmallIcon;
+			SmallIcon = p1.SmallIcon;
 		}
-		if (_1.MissionId != 0)
+		if (p1.MissionId != 0)
 		{
-			MissionId = _1.MissionId;
+			MissionId = p1.MissionId;
 		}
-		if (_1.PeakLabelImage.Length != 0)
+		if (p1.PeakLabelImage.Length != 0)
 		{
-			PeakLabelImage = _1.PeakLabelImage;
+			PeakLabelImage = p1.PeakLabelImage;
 		}
-		if (_1.IsSwim)
+		if (p1.IsSwim)
 		{
-			IsSwim = _1.IsSwim;
+			IsSwim = p1.IsSwim;
 		}
-		if (_1.PutInIdentityTag != 0)
+		if (p1.PutInIdentityTag != 0)
 		{
-			PutInIdentityTag = _1.PutInIdentityTag;
+			PutInIdentityTag = p1.PutInIdentityTag;
 		}
-		if (_1.UnlockItemId != 0)
+		if (p1.UnlockItemId != 0)
 		{
-			UnlockItemId = _1.UnlockItemId;
+			UnlockItemId = p1.UnlockItemId;
 		}
-		if (_1.SubTabIndex != 0)
+		if (p1.SubTabIndex != 0)
 		{
-			SubTabIndex = _1.SubTabIndex;
+			SubTabIndex = p1.SubTabIndex;
 		}
-		if (_1.VideoId != 0)
+		if (p1.VideoId != 0)
 		{
-			VideoId = _1.VideoId;
+			VideoId = p1.VideoId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.SourceStrKey.Length != 0)
+		if (p1.SourceStrKey.Length != 0)
 		{
-			SourceStrKey = _1.SourceStrKey;
+			SourceStrKey = p1.SourceStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.HeadSignNameStrKey.Length != 0)
+		if (p1.HeadSignNameStrKey.Length != 0)
 		{
-			HeadSignNameStrKey = _1.HeadSignNameStrKey;
+			HeadSignNameStrKey = p1.HeadSignNameStrKey;
 		}
-		if (_1.StoreLabelNameStrKey.Length != 0)
+		if (p1.StoreLabelNameStrKey.Length != 0)
 		{
-			StoreLabelNameStrKey = _1.StoreLabelNameStrKey;
+			StoreLabelNameStrKey = p1.StoreLabelNameStrKey;
 		}
-		if (_1.PeakLabelDescStrKey.Length != 0)
+		if (p1.PeakLabelDescStrKey.Length != 0)
 		{
-			PeakLabelDescStrKey = _1.PeakLabelDescStrKey;
+			PeakLabelDescStrKey = p1.PeakLabelDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				IsForceShow = _1.ReadBool();
+				IsForceShow = p1.ReadBool();
 				break;
 			case 34u:
 				if (ForceShowCond_ == CommonFields.DefaultConditionInfos)
 				{
 					ForceShowCond_ = CommonFields.TempConditionInfos;
-					ForceShowCond_.AddEntriesFrom(_1, _repeated_ForceShowCond_codec);
+					ForceShowCond_.AddEntriesFrom(p1, _repeated_ForceShowCond_codec);
 					if (ForceShowCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1127,74 +1127,74 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 				}
 				else
 				{
-					ForceShowCond_.AddEntriesFrom(_1, _repeated_ForceShowCond_codec);
+					ForceShowCond_.AddEntriesFrom(p1, _repeated_ForceShowCond_codec);
 				}
 				break;
 			case 40u:
-				IsAssetReplace = _1.ReadBool();
+				IsAssetReplace = p1.ReadBool();
 				break;
 			case 50u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				IconNHX = string.Intern(_1.ReadString());
+				IconNHX = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				OpenGMT = string.Intern(_1.ReadString());
+				OpenGMT = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				HeadResPath = string.Intern(_1.ReadString());
+				HeadResPath = string.Intern(p1.ReadString());
 				break;
 			case 80u:
-				Frame = _1.ReadInt32();
+				Frame = p1.ReadInt32();
 				break;
 			case 90u:
-				HeadSignResPath = string.Intern(_1.ReadString());
+				HeadSignResPath = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				HeadSignState = string.Intern(_1.ReadString());
+				HeadSignState = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				SmallIcon = string.Intern(_1.ReadString());
+				SmallIcon = string.Intern(p1.ReadString());
 				break;
 			case 112u:
-				MissionId = _1.ReadInt32();
+				MissionId = p1.ReadInt32();
 				break;
 			case 122u:
-				PeakLabelImage = string.Intern(_1.ReadString());
+				PeakLabelImage = string.Intern(p1.ReadString());
 				break;
 			case 128u:
-				IsSwim = _1.ReadBool();
+				IsSwim = p1.ReadBool();
 				break;
 			case 136u:
-				PutInIdentityTag = _1.ReadInt32();
+				PutInIdentityTag = p1.ReadInt32();
 				break;
 			case 144u:
-				UnlockItemId = _1.ReadInt32();
+				UnlockItemId = p1.ReadInt32();
 				break;
 			case 152u:
-				SubTabIndex = _1.ReadInt32();
+				SubTabIndex = p1.ReadInt32();
 				break;
 			case 160u:
-				VideoId = _1.ReadInt32();
+				VideoId = p1.ReadInt32();
 				break;
 			case 170u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 178u:
-				SourceStrKey = string.Intern(_1.ReadString());
+				SourceStrKey = string.Intern(p1.ReadString());
 				break;
 			case 186u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 194u:
-				HeadSignNameStrKey = string.Intern(_1.ReadString());
+				HeadSignNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 202u:
-				StoreLabelNameStrKey = string.Intern(_1.ReadString());
+				StoreLabelNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 210u:
-				PeakLabelDescStrKey = string.Intern(_1.ReadString());
+				PeakLabelDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

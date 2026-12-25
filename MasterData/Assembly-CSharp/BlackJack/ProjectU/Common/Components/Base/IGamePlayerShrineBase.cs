@@ -4,23 +4,23 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerShrineBase
 {
-	int _0024LYD();
+	int _0024NZD();
 
-	int _0024mYD();
+	int _0024oZD();
 
-	bool _0024MYD(out int _1);
+	bool _0024OZD(out int p1);
 
-	bool _0024nYD(out int _1);
+	bool _0024pZD(out int p1);
 
-	bool _0024NYD(out int _1);
+	bool _0024PZD(out int p1);
 
-	bool _0024oYD(out int _1);
+	bool _0024qZD(out int p1);
 
-	void _0024OYD();
+	void _0024QZD();
 
-	bool _0024pYD(int _1, out int _1);
+	bool _0024rZD(int p1, out int p2);
 
-	List<int> _0024PYD();
+	List<int> _0024RZD();
 
-	int _0024qYD();
+	int _0024sZD();
 }

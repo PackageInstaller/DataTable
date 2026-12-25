@@ -6,19 +6,19 @@ public class ActorBufActiveCondStandOnSPLandSet : ActorBufActiveCondStandOnSPLan
 {
 	private readonly GroundBufCategory _0024Ph;
 
-	public ActorBufActiveCondStandOnSPLandSet(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1, _1: false)
+	public ActorBufActiveCondStandOnSPLandSet(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1, p2: false)
 	{
-		_0024Ph = (GroundBufCategory)_1.CondParam2;
+		_0024Ph = (GroundBufCategory)p1.CondParam2;
 	}
 
-	protected override bool _0024GkC(BattleActorGroundBuf _1)
+	protected override bool _0024elC(BattleActorGroundBuf p1)
 	{
-		return _1.Config.Categories.Contains(_0024Ph);
+		return p1.Config.Categories.Contains(_0024Ph);
 	}
 
-	protected override BattleActorBase _0024hkC(ActorBufBase _1)
+	protected override BattleActorBase _0024ElC(ActorBufBase p1)
 	{
-		return _1._0024al();
+		return p1._0024al();
 	}
 }

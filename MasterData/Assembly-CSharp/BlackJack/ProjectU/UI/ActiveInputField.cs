@@ -6,34 +6,34 @@ namespace BlackJack.ProjectU.UI;
 
 public class ActiveInputField : InputField
 {
-	public override void OnPointerDown(PointerEventData _1)
+	public override void OnPointerDown(PointerEventData p1)
 	{
-		if (!MayDrag(_1))
+		if (!MayDrag(p1))
 		{
 			return;
 		}
-		EventSystem.current.SetSelectedGameObject(gameObject, _1);
+		EventSystem.current.SetSelectedGameObject(gameObject, p1);
 		bool flag = isFocused;
-		base.OnPointerDown(_1);
+		base.OnPointerDown(p1);
 		if (TouchScreenKeyboard.isSupported)
 		{
 			DeactivateInputField();
-			OnSelect(_1);
+			OnSelect(p1);
 			return;
 		}
 		if (flag)
 		{
-			RectTransformUtility.ScreenPointToLocalPointInRectangle(textComponent.rectTransform, _1.position, _1.pressEventCamera, out var localPoint);
+			RectTransformUtility.ScreenPointToLocalPointInRectangle(textComponent.rectTransform, p1.position, p1.pressEventCamera, out var localPoint);
 			int num = (caretPositionInternal = GetCharacterIndexFromPosition(localPoint) + m_DrawStart);
 			caretSelectPositionInternal = num;
 		}
 		UpdateLabel();
-		_1.Use();
+		p1.Use();
 	}
 
-	private bool MayDrag(PointerEventData _1)
+	private bool MayDrag(PointerEventData p1)
 	{
-		if (IsActive() && IsInteractable() && _1.button == PointerEventData.InputButton.Left)
+		if (IsActive() && IsInteractable() && p1.button == PointerEventData.InputButton.Left)
 		{
 			return m_TextComponent != null;
 		}

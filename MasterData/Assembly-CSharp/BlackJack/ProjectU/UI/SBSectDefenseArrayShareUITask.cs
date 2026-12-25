@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SBSectDefenseArrayShareUITask(string _1) : UITask(typeof(SBSectDefenseArrayShareUITask).Name)
+public sealed class SBSectDefenseArrayShareUITask(string p1) : UITask(typeof(SBSectDefenseArrayShareUITask).Name)
 {
 	private bool m_isCopyMode;
 
@@ -45,29 +45,29 @@ public sealed class SBSectDefenseArrayShareUITask(string _1) : UITask(typeof(SBS
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SBSectDefenseArrayShareUITask StartUITask(bool _1, int _1, int _1, string _1 = null, UIIntent _1 = null, Action _1 = null)
+	public static SBSectDefenseArrayShareUITask StartUITask(bool p1, int p2, int p3, string p4 = null, UIIntent p5 = null, Action p6 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectDefenseArrayShareUITask).Name, _1 ? "Copy" : "Paste");
-		uIIntentReturnable.SetParam("cityGateId", _1);
-		uIIntentReturnable.SetParam("cityGateLevel", _1);
-		uIIntentReturnable.SetParam("stringKey", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as SBSectDefenseArrayShareUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p5, typeof(SBSectDefenseArrayShareUITask).Name, p1 ? "Copy" : "Paste");
+		uIIntentReturnable.SetParam("cityGateId", p2);
+		uIIntentReturnable.SetParam("cityGateLevel", p3);
+		uIIntentReturnable.SetParam("stringKey", p4);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p6) as SBSectDefenseArrayShareUITask;
 	}
 
-	private void ExtractParam(UIIntent _1)
+	private void ExtractParam(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom)
+		if (p1 is UIIntentCustom)
 		{
-			m_cityGateId = ((UIIntentCustom)_1).GetStructParam<int>("cityGateId");
-			m_cityGateLevel = ((UIIntentCustom)_1).GetStructParam<int>("cityGateLevel");
-			m_shareCode = ((UIIntentCustom)_1).GetClassParam<string>("stringKey");
+			m_cityGateId = ((UIIntentCustom)p1).GetStructParam<int>("cityGateId");
+			m_cityGateLevel = ((UIIntentCustom)p1).GetStructParam<int>("cityGateLevel");
+			m_shareCode = ((UIIntentCustom)p1).GetClassParam<string>("stringKey");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnStart(_1, _1);
+		ExtractParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -80,10 +80,10 @@ public sealed class SBSectDefenseArrayShareUITask(string _1) : UITask(typeof(SBS
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnResume(_1, _1);
+		ExtractParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -142,12 +142,12 @@ public sealed class SBSectDefenseArrayShareUITask(string _1) : UITask(typeof(SBS
 		m_arrayShareUICtrl.CloseUI(Pause);
 	}
 
-	private void OnImportBtnClick(string _1)
+	private void OnImportBtnClick(string p1)
 	{
-		SBSectDefenseImportNetTask sBSectDefenseImportNetTask = new SBSectDefenseImportNetTask(_1);
+		SBSectDefenseImportNetTask sBSectDefenseImportNetTask = new SBSectDefenseImportNetTask(p1);
 		sBSectDefenseImportNetTask.EventOnStop += (Task task) =>
 		{
-			if (!(task is SBSectDefenseImportNetTask { Result: 0, DefenseInfo: not null } sBSectDefenseImportNetTask2) || sBSectDefenseImportNetTask2.DefenseInfo.SeasonId != GameStaticVar.gamePlayer._0024QDe())
+			if (!(task is SBSectDefenseImportNetTask { Result: 0, DefenseInfo: not null } sBSectDefenseImportNetTask2) || sBSectDefenseImportNetTask2.DefenseInfo.SeasonId != GameStaticVar.gamePlayer._0024zEe())
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SBSectShareCodeExpire);
 			}

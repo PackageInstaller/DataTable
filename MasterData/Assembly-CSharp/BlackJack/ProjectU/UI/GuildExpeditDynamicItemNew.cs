@@ -31,36 +31,36 @@ public class GuildExpeditDynamicItemNew : MonoBehaviour
 		m_hero = m_heroParent.transform.GetChild(0).gameObject.AddComponent<GuildExpeditFightCharacterItem>();
 	}
 
-	private void OnScrollCellIndex(int _1)
+	private void OnScrollCellIndex(int p1)
 	{
-		ItemIndex = _1;
+		ItemIndex = p1;
 		if (EventOnScrollCellIndex != null)
 		{
 			EventOnScrollCellIndex(this);
 		}
 	}
 
-	public void ShowDynamicInfo(GuildExpeditionFightInfo _1)
+	public void ShowDynamicInfo(GuildExpeditionFightInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		m_fightTxt.text = _1.Fight.ToString();
-		UIUtility.SetGameObjectChildrenActive(m_heroParent, _1.Characters.Count);
-		for (int i = 0; i < _1.Characters.Count; i++)
+		m_fightTxt.text = p1.Fight.ToString();
+		UIUtility.SetGameObjectChildrenActive(m_heroParent, p1.Characters.Count);
+		for (int i = 0; i < p1.Characters.Count; i++)
 		{
 			if (m_heroParent.transform.childCount > i)
 			{
-				m_heroParent.transform.GetChild(i).GetComponent<GuildExpeditFightCharacterItem>().ShowCharacterHeadImage(_1.UserId, _1.Characters.get_Item(i));
+				m_heroParent.transform.GetChild(i).GetComponent<GuildExpeditFightCharacterItem>().ShowCharacterHeadImage(p1.UserId, p1.Characters.get_Item(i));
 				continue;
 			}
 			GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_hero.gameObject);
 			gameObject.transform.SetParent(m_heroParent.transform, worldPositionStays: false);
-			gameObject.GetComponent<GuildExpeditFightCharacterItem>().ShowCharacterHeadImage(_1.UserId, _1.Characters.get_Item(i));
+			gameObject.GetComponent<GuildExpeditFightCharacterItem>().ShowCharacterHeadImage(p1.UserId, p1.Characters.get_Item(i));
 		}
-		GuildMemberInfo guildMemeberInfoByUserId = GuildUIUtil.GetGuildMemeberInfoByUserId(_1.UserId);
-		string text = ((guildMemeberInfoByUserId != null && guildMemeberInfoByUserId.Summary != null) ? guildMemeberInfoByUserId.Summary.Name : ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditNotMember));
+		GuildMemberInfo guildMemeberInfoByUserId = GuildUIUtil.GetGuildMemeberInfoByUserId(p1.UserId);
+		string text = ((guildMemeberInfoByUserId != null && guildMemeberInfoByUserId.Summary != null) ? guildMemeberInfoByUserId.Summary.Name : ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditNotMember));
 		m_nameTxt.text = text;
 	}
 }

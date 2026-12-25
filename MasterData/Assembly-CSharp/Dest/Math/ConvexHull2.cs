@@ -18,29 +18,29 @@ internal class ConvexHull2
 
 		public int Time;
 
-		public Edge(int _1, int _1)
+		public Edge(int p1, int p2)
 		{
-			V0 = _1;
-			V1 = _1;
+			V0 = p1;
+			V1 = p2;
 			Time = -1;
 		}
 
-		public int GetSign(int _1, Query2 _1)
+		public int GetSign(int p1, Query2 p2)
 		{
-			if (_1 != Time)
+			if (p1 != Time)
 			{
-				Time = _1;
-				Sign = _1.ToLine(_1, V0, V1);
+				Time = p1;
+				Sign = p2.ToLine(p1, V0, V1);
 			}
 			return Sign;
 		}
 
-		public void Insert(Edge _1, Edge _1)
+		public void Insert(Edge p1, Edge p2)
 		{
-			_1.E1 = this;
-			_1.E0 = this;
-			E0 = _1;
-			E1 = _1;
+			p1.E1 = this;
+			p2.E0 = this;
+			E0 = p1;
+			E1 = p2;
 		}
 
 		public void DeleteSelf()
@@ -55,7 +55,7 @@ internal class ConvexHull2
 			}
 		}
 
-		public void GetIndices(out int[] _1)
+		public void GetIndices(out int[] p1)
 		{
 			int num = 0;
 			Edge edge = this;
@@ -65,12 +65,12 @@ internal class ConvexHull2
 				edge = edge.E1;
 			}
 			while (edge != this);
-			_1 = new int[num];
+			p1 = new int[num];
 			num = 0;
 			edge = this;
 			do
 			{
-				_1[num] = edge.V0;
+				p1[num] = edge.V0;
 				num++;
 				edge = edge.E1;
 			}
@@ -78,44 +78,44 @@ internal class ConvexHull2
 		}
 	}
 
-	public static bool Create(IList<Vector2D> _1, double _1, out int _1, out int[] _1)
+	public static bool Create(IList<Vector2D> p1, double p2, out int p3, out int[] p4)
 	{
-		Vector2Dex.Information information = Vector2Dex.GetInformation(_1, _1);
+		Vector2Dex.Information information = Vector2Dex.GetInformation(p1, p2);
 		if (information == null)
 		{
-			_1 = -1;
-			_1 = null;
+			p3 = -1;
+			p4 = null;
 			return false;
 		}
-		int count = _1.Count;
+		int count = p1.Count;
 		if (information.Dimension == 0)
 		{
-			_1 = 0;
-			_1 = new int[1];
+			p3 = 0;
+			p4 = new int[1];
 			return true;
 		}
 		if (information.Dimension == 1)
 		{
 			double[] array = new double[count];
 			Vector2D origin = information.Origin;
-			Vector2D vector2D = information.Direction[0];
+			Vector2D p5 = information.Direction[0];
 			for (int i = 0; i < count; i++)
 			{
-				Vector2D vector2D2 = _1.get_Item(i) - origin;
-				array[i] = vector2D.Dot(vector2D2);
+				Vector2D p6 = p1.get_Item(i) - origin;
+				array[i] = p5.Dot(p6);
 			}
-			ConvexHull1.Create(array, _1, out _1, out _1);
+			ConvexHull1.Create(array, p2, out p3, out p4);
 			return true;
 		}
-		_1 = 2;
+		p3 = 2;
 		Vector2D[] array2 = new Vector2D[count];
 		Vector2D min = information.Min;
 		double num = 1.0 / information.MaxRange;
 		for (int j = 0; j < count; j++)
 		{
-			array2[j] = (_1.get_Item(j) - min) * num;
+			array2[j] = (p1.get_Item(j) - min) * num;
 		}
-		Query2 query = new Query2(array2);
+		Query2 p7 = new Query2(array2);
 		int num2 = information.Extreme[0];
 		int num3 = information.Extreme[1];
 		int num4 = information.Extreme[2];
@@ -137,34 +137,34 @@ internal class ConvexHull2
 		edge.Insert(edge3, edge2);
 		edge2.Insert(edge, edge3);
 		edge3.Insert(edge2, edge);
-		Edge _2 = edge;
+		Edge p8 = edge;
 		for (int k = 0; k < count; k++)
 		{
-			if (!Update(ref _2, k, query))
+			if (!Update(ref p8, k, p7))
 			{
-				_1 = -1;
-				_1 = null;
+				p3 = -1;
+				p4 = null;
 				return false;
 			}
 		}
-		_2.GetIndices(out _1);
+		p8.GetIndices(out p4);
 		return true;
 	}
 
-	private static bool Update(ref Edge _1, int _1, Query2 _1)
+	private static bool Update(ref Edge p1, int p2, Query2 p3)
 	{
 		Edge edge = null;
-		Edge edge2 = _1;
+		Edge edge2 = p1;
 		do
 		{
-			if (edge2.GetSign(_1, _1) > 0)
+			if (edge2.GetSign(p2, p3) > 0)
 			{
 				edge = edge2;
 				break;
 			}
 			edge2 = edge2.E1;
 		}
-		while (edge2 != _1);
+		while (edge2 != p1);
 		if (edge == null)
 		{
 			return true;
@@ -180,9 +180,9 @@ internal class ConvexHull2
 			return false;
 		}
 		edge.DeleteSelf();
-		while (e.GetSign(_1, _1) > 0)
+		while (e.GetSign(p2, p3) > 0)
 		{
-			_1 = e;
+			p1 = e;
 			e = e.E0;
 			if (e == null)
 			{
@@ -190,9 +190,9 @@ internal class ConvexHull2
 			}
 			e.E1.DeleteSelf();
 		}
-		while (e2.GetSign(_1, _1) > 0)
+		while (e2.GetSign(p2, p3) > 0)
 		{
-			_1 = e2;
+			p1 = e2;
 			e2 = e2.E1;
 			if (e2 == null)
 			{
@@ -200,11 +200,11 @@ internal class ConvexHull2
 			}
 			e2.E0.DeleteSelf();
 		}
-		Edge edge3 = new Edge(e.V1, _1);
-		Edge edge4 = new Edge(_1, e2.V0);
+		Edge edge3 = new Edge(e.V1, p2);
+		Edge edge4 = new Edge(p2, e2.V0);
 		edge3.Insert(e, edge4);
 		edge4.Insert(edge3, e2);
-		_1 = edge3;
+		p1 = edge3;
 		return true;
 	}
 }

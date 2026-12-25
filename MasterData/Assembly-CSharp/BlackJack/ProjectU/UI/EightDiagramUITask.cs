@@ -10,7 +10,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class EightDiagramUITask(string _1) : UITask(typeof(EightDiagramUITask).Name)
+public class EightDiagramUITask(string p1) : UITask(typeof(EightDiagramUITask).Name)
 {
 	private ConfigDataEightDiagramEntryInfo m_entryInfo;
 
@@ -82,26 +82,26 @@ public class EightDiagramUITask(string _1) : UITask(typeof(EightDiagramUITask).N
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static EightDiagramUITask StartUITask(UIIntent _1, Action _1)
+	public static EightDiagramUITask StartUITask(UIIntent p1, Action p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(EightDiagramUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as EightDiagramUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(EightDiagramUITask).Name);
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) as EightDiagramUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		WorldMapUtil.HideScene();
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		ShowOrHideLayer(_1: true, m_layerArray[2]);
+		InitPipeLineCtx(p1);
+		ShowOrHideLayer(p1: true, m_layerArray[2]);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -142,7 +142,7 @@ public class EightDiagramUITask(string _1) : UITask(typeof(EightDiagramUITask).N
 		{
 			m_sceneCtrl = m_uiCtrlArray[2] as EightDiagramUISceneController;
 			m_sceneCtrl.Init(m_entryInfo);
-			ShowOrHideLayer(_1: true, m_layerArray[2]);
+			ShowOrHideLayer(p1: true, m_layerArray[2]);
 		}
 		m_playerCurrency = m_uiCtrlArray[3] as PlayerCurrencyUIController;
 		if (null != m_playerCurrency)
@@ -152,17 +152,17 @@ public class EightDiagramUITask(string _1) : UITask(typeof(EightDiagramUITask).N
 		}
 	}
 
-	private void EventOnAssistClick(EightDiagramItemUICtrl _1)
+	private void EventOnAssistClick(EightDiagramItemUICtrl p1)
 	{
-		EightDiagramDetailUITask.StartUITask(ConfigDataLoader.Instance.GetConfigDataEightDiagramAssistInfo(_1.m_assistInfo.ID), _1.m_isUsed, _1.gameObject);
+		EightDiagramDetailUITask.StartUITask(ConfigDataLoader.Instance.GetConfigDataEightDiagramAssistInfo(p1.m_assistInfo.ID), p1.m_isUsed, p1.gameObject);
 	}
 
-	private void EventOnBattleClick(ConfigDataEightDiagramLevelInfo _1)
+	private void EventOnBattleClick(ConfigDataEightDiagramLevelInfo p1)
 	{
-		if (EightDiagramUtils.IsActivityOpen(_1: true))
+		if (EightDiagramUtils.IsActivityOpen(p1: true))
 		{
-			ShowOrHideLayer(_1: true, m_layerArray[1]);
-			m_enterLvCtrl.ShowView(_1, EightDiagramUtils.HasPassHard(m_entryInfo));
+			ShowOrHideLayer(p1: true, m_layerArray[1]);
+			m_enterLvCtrl.ShowView(p1, EightDiagramUtils.HasPassHard(m_entryInfo));
 		}
 	}
 
@@ -195,59 +195,59 @@ public class EightDiagramUITask(string _1) : UITask(typeof(EightDiagramUITask).N
 		}
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
 		m_mainCtrl.CleanCache();
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnEquip(UIControllerBase _1)
+	private void OnEquip(UIControllerBase p1)
 	{
-		if (EightDiagramUtils.IsActivityOpen(_1: true))
+		if (EightDiagramUtils.IsActivityOpen(p1: true))
 		{
-			EquipSeparatorMainUITask.StartUITask(OperationalActivityType.OperationalActivityType_EightDiagram, m_currIntent, delegate
+			EquipSeparatorMainUITask.StartUITask(OperationalActivityType.OperationalActivityType_EightDiagram, m_currIntent, (bool flag) =>
 			{
 				Pause();
 			});
 		}
 	}
 
-	private void OnDoorCb(UIControllerBase _1)
+	private void OnDoorCb(UIControllerBase p1)
 	{
-		if (EightDiagramUtils.IsActivityOpen(_1: true))
+		if (EightDiagramUtils.IsActivityOpen(p1: true))
 		{
 			ConfigDataEightDiagramLevelInfo bossConf = EightDiagramUtils.GetBossConf(m_entryInfo);
-			ShowOrHideLayer(_1: true, m_layerArray[1]);
+			ShowOrHideLayer(p1: true, m_layerArray[1]);
 			m_enterLvCtrl.ShowView(bossConf, EightDiagramUtils.HasPassHard(m_entryInfo));
 		}
 	}
 
-	private void OnShowRewardCb(UIControllerBase _1)
+	private void OnShowRewardCb(UIControllerBase p1)
 	{
-		if (EightDiagramUtils.IsActivityOpen(_1: true))
+		if (EightDiagramUtils.IsActivityOpen(p1: true))
 		{
 			EightDiagramRewardListUITask.StartUITask(m_currIntent);
 		}
 	}
 
-	private void OnFazhengCb(UIControllerBase _1)
+	private void OnFazhengCb(UIControllerBase p1)
 	{
-		if (EightDiagramUtils.IsActivityOpen(_1: true))
+		if (EightDiagramUtils.IsActivityOpen(p1: true))
 		{
 			EightDiagramLimitedDiagramUITask.StartUITask(m_currIntent);
 		}
 	}
 
-	private void OnEnterBack(UIControllerBase _1)
+	private void OnEnterBack(UIControllerBase p1)
 	{
 		OnEventEnterBattle(m_enterLvCtrl.m_confSection, m_enterLvCtrl.m_isHard);
 	}
 
-	private void OnResetBack(UIControllerBase _1)
+	private void OnResetBack(UIControllerBase p1)
 	{
 		MessageBox.Show(StringTableId.StringTableId_EightDiagramTip1, () =>
 		{
@@ -255,29 +255,29 @@ public class EightDiagramUITask(string _1) : UITask(typeof(EightDiagramUITask).N
 		}, null);
 	}
 
-	protected void OnEnterClose(UIControllerBase _1)
+	protected void OnEnterClose(UIControllerBase p1)
 	{
 		m_enterLvCtrl.Close(() =>
 		{
-			ShowOrHideLayer(_1: false, m_layerArray[1]);
+			ShowOrHideLayer(p1: false, m_layerArray[1]);
 		});
 	}
 
-	private void OnEventEnterBattle(ConfigDataEightDiagramLevelInfo _1, bool _1)
+	private void OnEventEnterBattle(ConfigDataEightDiagramLevelInfo p1, bool p2)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024pQD(_1.ID, _1, out _2))
+		int p3 = 0;
+		if (!GameStaticVar.gamePlayer._0024rRD(p1.ID, p2, out p3))
 		{
-			WorldMapUtil.HanleEnterLevelError(_2);
+			WorldMapUtil.HanleEnterLevelError(p3);
 			return;
 		}
-		EightDiagramStartBattleNetTask eightDiagramStartBattleNetTask = new EightDiagramStartBattleNetTask(_1.ID, _1);
+		EightDiagramStartBattleNetTask eightDiagramStartBattleNetTask = new EightDiagramStartBattleNetTask(p1.ID, p2);
 		eightDiagramStartBattleNetTask.EventOnStop += (Task task) =>
 		{
 			EightDiagramStartBattleNetTask eightDiagramStartBattleNetTask2 = task as EightDiagramStartBattleNetTask;
 			if (eightDiagramStartBattleNetTask2.Result == 0)
 			{
-				Singleton<HappeningManager>.Instance.StartBattleHappening(BattleType.BattleType_EightDiagram, _1 ? _1.HardSceneId : _1.NormalSceneId);
+				Singleton<HappeningManager>.Instance.StartBattleHappening(BattleType.BattleType_EightDiagram, p2 ? p1.HardSceneId : p1.NormalSceneId);
 			}
 			else
 			{
@@ -287,21 +287,21 @@ public class EightDiagramUITask(string _1) : UITask(typeof(EightDiagramUITask).N
 		eightDiagramStartBattleNetTask.Start();
 	}
 
-	private void OnResetLevel(ConfigDataEightDiagramLevelInfo _1, bool _1)
+	private void OnResetLevel(ConfigDataEightDiagramLevelInfo p1, bool p2)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024PQD(_1.ID, out _2))
+		int p3 = 0;
+		if (!GameStaticVar.gamePlayer._0024RRD(p1.ID, out p3))
 		{
-			WorldMapUtil.HanleEnterLevelError(_2);
+			WorldMapUtil.HanleEnterLevelError(p3);
 			return;
 		}
-		EightDiagramResetNetTask eightDiagramResetNetTask = new EightDiagramResetNetTask(_1.ID);
+		EightDiagramResetNetTask eightDiagramResetNetTask = new EightDiagramResetNetTask(p1.ID);
 		eightDiagramResetNetTask.EventOnStop += (Task task) =>
 		{
 			EightDiagramResetNetTask eightDiagramResetNetTask2 = task as EightDiagramResetNetTask;
 			if (eightDiagramResetNetTask2.Result == 0)
 			{
-				ShowOrHideLayer(_1: false, m_layerArray[1]);
+				ShowOrHideLayer(p1: false, m_layerArray[1]);
 				StartUpdatePipeLine();
 			}
 			else
@@ -312,9 +312,9 @@ public class EightDiagramUITask(string _1) : UITask(typeof(EightDiagramUITask).N
 		eightDiagramResetNetTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 		m_entryInfo = EightDiagramUtils.GetCurEntryInfo();
 	}
 

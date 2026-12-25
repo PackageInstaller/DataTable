@@ -4,11 +4,11 @@ namespace BlackJack.BJFramework.Runtime.TaskNs;
 
 public interface IDynamicAssetProvider
 {
-	Object AllocDynamicAsset(string _1);
+	Object AllocDynamicAsset(string p1);
 
-	T AllocDynamicAsset<T>(string _1) where T : Object;
+	T AllocDynamicAsset<T>(string p1) where T : Object;
 
-	void ReleaseDynamicAsset(string _1);
+	void ReleaseDynamicAsset(string p1);
 
-	bool CheckAsset(string _1);
+	bool CheckAsset(string p1);
 }

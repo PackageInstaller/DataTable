@@ -24,14 +24,14 @@ public class SoulPropItemRes : UIControllerBase
 	[AutoBind("./AddValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_sucValueNext;
 
-	public void ShowProp(PropertiesId _1, int _1, int _1)
+	public void ShowProp(PropertiesId p1, int p2, int p3)
 	{
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		m_title.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-		UIUtility.SetCharacterPropImg(m_imgProp, _1);
-		m_sucValuePre.text = "+" + CharacterUtil.GetPropertyValueById((int)_1, _1);
-		m_sucValueNext.text = "+" + CharacterUtil.GetPropertyValueById((int)_1, _1);
-		if (_1 == _1)
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
+		m_title.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+		UIUtility.SetCharacterPropImg(m_imgProp, p1);
+		m_sucValuePre.text = "+" + CharacterUtil.GetPropertyValueById((int)p1, p2);
+		m_sucValueNext.text = "+" + CharacterUtil.GetPropertyValueById((int)p1, p3);
+		if (p3 == p2)
 		{
 			m_uiState.SetToUIStateExtra("Normal");
 		}
@@ -41,19 +41,19 @@ public class SoulPropItemRes : UIControllerBase
 		}
 	}
 
-	public void ShowRandomProp(PropertiesId _1, int _1, int _1, bool _1, int _1 = -1, int _1 = -1)
+	public void ShowRandomProp(PropertiesId p1, int p2, int p3, bool p4, int p5 = -1, int p6 = -1)
 	{
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		m_title.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-		UIUtility.SetCharacterPropImg(m_imgProp, _1);
-		if (_1)
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
+		m_title.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+		UIUtility.SetCharacterPropImg(m_imgProp, p1);
+		if (p4)
 		{
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock);
-			m_sucValuePre.text = string.Format(format, _1);
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnLock);
-			if (_1 > 0)
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulPropUnLock);
+			m_sucValuePre.text = string.Format(format, p3);
+			string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnLock);
+			if (p5 > 0)
 			{
-				m_sucValueNext.text = $"[{_1 / 100}-{_1 / 100}]%";
+				m_sucValueNext.text = $"[{p5 / 100}-{p6 / 100}]%";
 			}
 			else
 			{
@@ -61,15 +61,15 @@ public class SoulPropItemRes : UIControllerBase
 			}
 			m_uiState.SetToUIStateExtra("LockAdd");
 		}
-		else if (_1 >= 0)
+		else if (p3 >= 0)
 		{
-			string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock);
-			m_sucValuePre.text = string.Format(format2, _1);
+			string format2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulPropUnLock);
+			m_sucValuePre.text = string.Format(format2, p3);
 			m_uiState.SetToUIStateExtra("Lock");
 		}
 		else
 		{
-			m_sucValuePre.text = "+" + CharacterUtil.GetPropertyValueById((int)_1, _1);
+			m_sucValuePre.text = "+" + CharacterUtil.GetPropertyValueById((int)p1, p2);
 			m_uiState.SetToUIStateExtra("Normal");
 		}
 	}

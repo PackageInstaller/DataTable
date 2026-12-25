@@ -172,19 +172,19 @@ public sealed class ConfigDataCliqueChallengeSMatchInfo : IMessage<ConfigDataCli
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCliqueChallengeSMatchInfo(ConfigDataCliqueChallengeSMatchInfo _1)
+	public ConfigDataCliqueChallengeSMatchInfo(ConfigDataCliqueChallengeSMatchInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityId_ = _1.ActivityId_;
-		RacingCliqueType_ = _1.RacingCliqueType_;
-		RacingTaskIds_ = _1.RacingTaskIds_.Clone();
-		TaskMailId_ = _1.TaskMailId_;
-		RacingRewards_ = _1.RacingRewards_.Clone();
-		FastPassRankingListType_ = _1.FastPassRankingListType_;
-		RankListNum_ = _1.RankListNum_;
-		BgImage_ = _1.BgImage_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityId_ = p1.ActivityId_;
+		RacingCliqueType_ = p1.RacingCliqueType_;
+		RacingTaskIds_ = p1.RacingTaskIds_.Clone();
+		TaskMailId_ = p1.TaskMailId_;
+		RacingRewards_ = p1.RacingRewards_.Clone();
+		FastPassRankingListType_ = p1.FastPassRankingListType_;
+		RankListNum_ = p1.RankListNum_;
+		BgImage_ = p1.BgImage_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -194,59 +194,59 @@ public sealed class ConfigDataCliqueChallengeSMatchInfo : IMessage<ConfigDataCli
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCliqueChallengeSMatchInfo);
+		return Equals(p1 as ConfigDataCliqueChallengeSMatchInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCliqueChallengeSMatchInfo _1)
+	public bool Equals(ConfigDataCliqueChallengeSMatchInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (RacingCliqueType != _1.RacingCliqueType)
+		if (RacingCliqueType != p1.RacingCliqueType)
 		{
 			return false;
 		}
-		if (!RacingTaskIds_.Equals(_1.RacingTaskIds_))
+		if (!RacingTaskIds_.Equals(p1.RacingTaskIds_))
 		{
 			return false;
 		}
-		if (TaskMailId != _1.TaskMailId)
+		if (TaskMailId != p1.TaskMailId)
 		{
 			return false;
 		}
-		if (!RacingRewards_.Equals(_1.RacingRewards_))
+		if (!RacingRewards_.Equals(p1.RacingRewards_))
 		{
 			return false;
 		}
-		if (FastPassRankingListType != _1.FastPassRankingListType)
+		if (FastPassRankingListType != p1.FastPassRankingListType)
 		{
 			return false;
 		}
-		if (RankListNum != _1.RankListNum)
+		if (RankListNum != p1.RankListNum)
 		{
 			return false;
 		}
-		if (BgImage != _1.BgImage)
+		if (BgImage != p1.BgImage)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -297,48 +297,48 @@ public sealed class ConfigDataCliqueChallengeSMatchInfo : IMessage<ConfigDataCli
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityId);
 		}
 		if (RacingCliqueType != CliqueChallengeCliqueType.CliqueChallengeCliqueType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)RacingCliqueType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)RacingCliqueType);
 		}
-		RacingTaskIds_.WriteTo(_1, _repeated_RacingTaskIds_codec);
+		RacingTaskIds_.WriteTo(p1, _repeated_RacingTaskIds_codec);
 		if (TaskMailId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TaskMailId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TaskMailId);
 		}
-		RacingRewards_.WriteTo(_1, _repeated_RacingRewards_codec);
+		RacingRewards_.WriteTo(p1, _repeated_RacingRewards_codec);
 		if (FastPassRankingListType != RankingListType.RankingListType_None)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)FastPassRankingListType);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)FastPassRankingListType);
 		}
 		if (RankListNum != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(RankListNum);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(RankListNum);
 		}
 		if (BgImage.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(BgImage);
+			p1.WriteRawTag(82);
+			p1.WriteString(BgImage);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -384,28 +384,28 @@ public sealed class ConfigDataCliqueChallengeSMatchInfo : IMessage<ConfigDataCli
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCliqueChallengeSMatchInfo _1)
+	public void MergeFrom(ConfigDataCliqueChallengeSMatchInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
-		if (_1.RacingCliqueType != CliqueChallengeCliqueType.CliqueChallengeCliqueType_Unknow)
+		if (p1.RacingCliqueType != CliqueChallengeCliqueType.CliqueChallengeCliqueType_Unknow)
 		{
-			RacingCliqueType = _1.RacingCliqueType;
+			RacingCliqueType = p1.RacingCliqueType;
 		}
 		if (RacingTaskIds_ == CommonFields.DefaultInts)
 		{
 			RacingTaskIds_ = CommonFields.TempInts;
-			RacingTaskIds_.Add(_1.RacingTaskIds_);
+			RacingTaskIds_.Add(p1.RacingTaskIds_);
 			if (RacingTaskIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -417,16 +417,16 @@ public sealed class ConfigDataCliqueChallengeSMatchInfo : IMessage<ConfigDataCli
 		}
 		else
 		{
-			RacingTaskIds_.Add(_1.RacingTaskIds_);
+			RacingTaskIds_.Add(p1.RacingTaskIds_);
 		}
-		if (_1.TaskMailId != 0)
+		if (p1.TaskMailId != 0)
 		{
-			TaskMailId = _1.TaskMailId;
+			TaskMailId = p1.TaskMailId;
 		}
 		if (RacingRewards_ == CommonFields.DefaultRacingRewardItems)
 		{
 			RacingRewards_ = CommonFields.TempRacingRewardItems;
-			RacingRewards_.Add(_1.RacingRewards_);
+			RacingRewards_.Add(p1.RacingRewards_);
 			if (RacingRewards_.Count != 0)
 			{
 				CommonFields.TempRacingRewardItems = new RepeatedField<RacingRewardItem>();
@@ -438,49 +438,49 @@ public sealed class ConfigDataCliqueChallengeSMatchInfo : IMessage<ConfigDataCli
 		}
 		else
 		{
-			RacingRewards_.Add(_1.RacingRewards_);
+			RacingRewards_.Add(p1.RacingRewards_);
 		}
-		if (_1.FastPassRankingListType != RankingListType.RankingListType_None)
+		if (p1.FastPassRankingListType != RankingListType.RankingListType_None)
 		{
-			FastPassRankingListType = _1.FastPassRankingListType;
+			FastPassRankingListType = p1.FastPassRankingListType;
 		}
-		if (_1.RankListNum != 0)
+		if (p1.RankListNum != 0)
 		{
-			RankListNum = _1.RankListNum;
+			RankListNum = p1.RankListNum;
 		}
-		if (_1.BgImage.Length != 0)
+		if (p1.BgImage.Length != 0)
 		{
-			BgImage = _1.BgImage;
+			BgImage = p1.BgImage;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 32u:
-				RacingCliqueType_ = (CliqueChallengeCliqueType)_1.ReadEnum();
+				RacingCliqueType_ = (CliqueChallengeCliqueType)p1.ReadEnum();
 				break;
 			case 40u:
 			case 42u:
 				if (RacingTaskIds_ == CommonFields.DefaultInts)
 				{
 					RacingTaskIds_ = CommonFields.TempInts;
-					RacingTaskIds_.AddEntriesFrom(_1, _repeated_RacingTaskIds_codec);
+					RacingTaskIds_.AddEntriesFrom(p1, _repeated_RacingTaskIds_codec);
 					if (RacingTaskIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -492,17 +492,17 @@ public sealed class ConfigDataCliqueChallengeSMatchInfo : IMessage<ConfigDataCli
 				}
 				else
 				{
-					RacingTaskIds_.AddEntriesFrom(_1, _repeated_RacingTaskIds_codec);
+					RacingTaskIds_.AddEntriesFrom(p1, _repeated_RacingTaskIds_codec);
 				}
 				break;
 			case 48u:
-				TaskMailId = _1.ReadInt32();
+				TaskMailId = p1.ReadInt32();
 				break;
 			case 58u:
 				if (RacingRewards_ == CommonFields.DefaultRacingRewardItems)
 				{
 					RacingRewards_ = CommonFields.TempRacingRewardItems;
-					RacingRewards_.AddEntriesFrom(_1, _repeated_RacingRewards_codec);
+					RacingRewards_.AddEntriesFrom(p1, _repeated_RacingRewards_codec);
 					if (RacingRewards_.Count != 0)
 					{
 						CommonFields.TempRacingRewardItems = new RepeatedField<RacingRewardItem>();
@@ -514,17 +514,17 @@ public sealed class ConfigDataCliqueChallengeSMatchInfo : IMessage<ConfigDataCli
 				}
 				else
 				{
-					RacingRewards_.AddEntriesFrom(_1, _repeated_RacingRewards_codec);
+					RacingRewards_.AddEntriesFrom(p1, _repeated_RacingRewards_codec);
 				}
 				break;
 			case 64u:
-				FastPassRankingListType_ = (RankingListType)_1.ReadEnum();
+				FastPassRankingListType_ = (RankingListType)p1.ReadEnum();
 				break;
 			case 72u:
-				RankListNum = _1.ReadInt32();
+				RankListNum = p1.ReadInt32();
 				break;
 			case 82u:
-				BgImage = string.Intern(_1.ReadString());
+				BgImage = string.Intern(p1.ReadString());
 				break;
 			}
 		}

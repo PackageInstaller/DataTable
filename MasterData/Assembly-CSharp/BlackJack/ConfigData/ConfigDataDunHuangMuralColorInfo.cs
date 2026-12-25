@@ -147,7 +147,7 @@ public sealed class ConfigDataDunHuangMuralColorInfo : IMessage<ConfigDataDunHua
 		}
 	}
 
-	public string ColorName => ConfigDataUtils._0024MGb(ColorNameStrKey);
+	public string ColorName => ConfigDataUtils._0024Shb(ColorNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ColorDescStrKey
@@ -162,7 +162,7 @@ public sealed class ConfigDataDunHuangMuralColorInfo : IMessage<ConfigDataDunHua
 		}
 	}
 
-	public string ColorDesc => ConfigDataUtils._0024MGb(ColorDescStrKey);
+	public string ColorDesc => ConfigDataUtils._0024Shb(ColorDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDunHuangMuralColorInfo()
@@ -170,19 +170,19 @@ public sealed class ConfigDataDunHuangMuralColorInfo : IMessage<ConfigDataDunHua
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDunHuangMuralColorInfo(ConfigDataDunHuangMuralColorInfo _1)
+	public ConfigDataDunHuangMuralColorInfo(ConfigDataDunHuangMuralColorInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RGBInitial_ = _1.RGBInitial_.Clone();
-		RGBFinal_ = _1.RGBFinal_.Clone();
-		AlphaInitial_ = _1.AlphaInitial_;
-		AlphaFinal_ = _1.AlphaFinal_;
-		UnlockItem_ = _1.UnlockItem_;
-		FrameIcon_ = _1.FrameIcon_;
-		ColorNameStrKey_ = _1.ColorNameStrKey_;
-		ColorDescStrKey_ = _1.ColorDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RGBInitial_ = p1.RGBInitial_.Clone();
+		RGBFinal_ = p1.RGBFinal_.Clone();
+		AlphaInitial_ = p1.AlphaInitial_;
+		AlphaFinal_ = p1.AlphaFinal_;
+		UnlockItem_ = p1.UnlockItem_;
+		FrameIcon_ = p1.FrameIcon_;
+		ColorNameStrKey_ = p1.ColorNameStrKey_;
+		ColorDescStrKey_ = p1.ColorDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -192,59 +192,59 @@ public sealed class ConfigDataDunHuangMuralColorInfo : IMessage<ConfigDataDunHua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDunHuangMuralColorInfo);
+		return Equals(p1 as ConfigDataDunHuangMuralColorInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDunHuangMuralColorInfo _1)
+	public bool Equals(ConfigDataDunHuangMuralColorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!RGBInitial_.Equals(_1.RGBInitial_))
+		if (!RGBInitial_.Equals(p1.RGBInitial_))
 		{
 			return false;
 		}
-		if (!RGBFinal_.Equals(_1.RGBFinal_))
+		if (!RGBFinal_.Equals(p1.RGBFinal_))
 		{
 			return false;
 		}
-		if (AlphaInitial != _1.AlphaInitial)
+		if (AlphaInitial != p1.AlphaInitial)
 		{
 			return false;
 		}
-		if (AlphaFinal != _1.AlphaFinal)
+		if (AlphaFinal != p1.AlphaFinal)
 		{
 			return false;
 		}
-		if (UnlockItem != _1.UnlockItem)
+		if (UnlockItem != p1.UnlockItem)
 		{
 			return false;
 		}
-		if (FrameIcon != _1.FrameIcon)
+		if (FrameIcon != p1.FrameIcon)
 		{
 			return false;
 		}
-		if (ColorNameStrKey != _1.ColorNameStrKey)
+		if (ColorNameStrKey != p1.ColorNameStrKey)
 		{
 			return false;
 		}
-		if (ColorDescStrKey != _1.ColorDescStrKey)
+		if (ColorDescStrKey != p1.ColorDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -295,48 +295,48 @@ public sealed class ConfigDataDunHuangMuralColorInfo : IMessage<ConfigDataDunHua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		RGBInitial_.WriteTo(_1, _repeated_RGBInitial_codec);
-		RGBFinal_.WriteTo(_1, _repeated_RGBFinal_codec);
+		RGBInitial_.WriteTo(p1, _repeated_RGBInitial_codec);
+		RGBFinal_.WriteTo(p1, _repeated_RGBFinal_codec);
 		if (AlphaInitial != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(AlphaInitial);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(AlphaInitial);
 		}
 		if (AlphaFinal != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(AlphaFinal);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(AlphaFinal);
 		}
 		if (UnlockItem != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(UnlockItem);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(UnlockItem);
 		}
 		if (FrameIcon.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(FrameIcon);
+			p1.WriteRawTag(66);
+			p1.WriteString(FrameIcon);
 		}
 		if (ColorNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(ColorNameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(ColorNameStrKey);
 		}
 		if (ColorDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(ColorDescStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(ColorDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -382,20 +382,20 @@ public sealed class ConfigDataDunHuangMuralColorInfo : IMessage<ConfigDataDunHua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDunHuangMuralColorInfo _1)
+	public void MergeFrom(ConfigDataDunHuangMuralColorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (RGBInitial_ == CommonFields.DefaultDunHuangPaintColorRGBInfos)
 		{
 			RGBInitial_ = CommonFields.TempDunHuangPaintColorRGBInfos;
-			RGBInitial_.Add(_1.RGBInitial_);
+			RGBInitial_.Add(p1.RGBInitial_);
 			if (RGBInitial_.Count != 0)
 			{
 				CommonFields.TempDunHuangPaintColorRGBInfos = new RepeatedField<DunHuangPaintColorRGBInfo>();
@@ -407,12 +407,12 @@ public sealed class ConfigDataDunHuangMuralColorInfo : IMessage<ConfigDataDunHua
 		}
 		else
 		{
-			RGBInitial_.Add(_1.RGBInitial_);
+			RGBInitial_.Add(p1.RGBInitial_);
 		}
 		if (RGBFinal_ == CommonFields.DefaultDunHuangPaintColorRGBInfos)
 		{
 			RGBFinal_ = CommonFields.TempDunHuangPaintColorRGBInfos;
-			RGBFinal_.Add(_1.RGBFinal_);
+			RGBFinal_.Add(p1.RGBFinal_);
 			if (RGBFinal_.Count != 0)
 			{
 				CommonFields.TempDunHuangPaintColorRGBInfos = new RepeatedField<DunHuangPaintColorRGBInfo>();
@@ -424,54 +424,54 @@ public sealed class ConfigDataDunHuangMuralColorInfo : IMessage<ConfigDataDunHua
 		}
 		else
 		{
-			RGBFinal_.Add(_1.RGBFinal_);
+			RGBFinal_.Add(p1.RGBFinal_);
 		}
-		if (_1.AlphaInitial != 0)
+		if (p1.AlphaInitial != 0)
 		{
-			AlphaInitial = _1.AlphaInitial;
+			AlphaInitial = p1.AlphaInitial;
 		}
-		if (_1.AlphaFinal != 0)
+		if (p1.AlphaFinal != 0)
 		{
-			AlphaFinal = _1.AlphaFinal;
+			AlphaFinal = p1.AlphaFinal;
 		}
-		if (_1.UnlockItem != 0)
+		if (p1.UnlockItem != 0)
 		{
-			UnlockItem = _1.UnlockItem;
+			UnlockItem = p1.UnlockItem;
 		}
-		if (_1.FrameIcon.Length != 0)
+		if (p1.FrameIcon.Length != 0)
 		{
-			FrameIcon = _1.FrameIcon;
+			FrameIcon = p1.FrameIcon;
 		}
-		if (_1.ColorNameStrKey.Length != 0)
+		if (p1.ColorNameStrKey.Length != 0)
 		{
-			ColorNameStrKey = _1.ColorNameStrKey;
+			ColorNameStrKey = p1.ColorNameStrKey;
 		}
-		if (_1.ColorDescStrKey.Length != 0)
+		if (p1.ColorDescStrKey.Length != 0)
 		{
-			ColorDescStrKey = _1.ColorDescStrKey;
+			ColorDescStrKey = p1.ColorDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (RGBInitial_ == CommonFields.DefaultDunHuangPaintColorRGBInfos)
 				{
 					RGBInitial_ = CommonFields.TempDunHuangPaintColorRGBInfos;
-					RGBInitial_.AddEntriesFrom(_1, _repeated_RGBInitial_codec);
+					RGBInitial_.AddEntriesFrom(p1, _repeated_RGBInitial_codec);
 					if (RGBInitial_.Count != 0)
 					{
 						CommonFields.TempDunHuangPaintColorRGBInfos = new RepeatedField<DunHuangPaintColorRGBInfo>();
@@ -483,14 +483,14 @@ public sealed class ConfigDataDunHuangMuralColorInfo : IMessage<ConfigDataDunHua
 				}
 				else
 				{
-					RGBInitial_.AddEntriesFrom(_1, _repeated_RGBInitial_codec);
+					RGBInitial_.AddEntriesFrom(p1, _repeated_RGBInitial_codec);
 				}
 				break;
 			case 34u:
 				if (RGBFinal_ == CommonFields.DefaultDunHuangPaintColorRGBInfos)
 				{
 					RGBFinal_ = CommonFields.TempDunHuangPaintColorRGBInfos;
-					RGBFinal_.AddEntriesFrom(_1, _repeated_RGBFinal_codec);
+					RGBFinal_.AddEntriesFrom(p1, _repeated_RGBFinal_codec);
 					if (RGBFinal_.Count != 0)
 					{
 						CommonFields.TempDunHuangPaintColorRGBInfos = new RepeatedField<DunHuangPaintColorRGBInfo>();
@@ -502,26 +502,26 @@ public sealed class ConfigDataDunHuangMuralColorInfo : IMessage<ConfigDataDunHua
 				}
 				else
 				{
-					RGBFinal_.AddEntriesFrom(_1, _repeated_RGBFinal_codec);
+					RGBFinal_.AddEntriesFrom(p1, _repeated_RGBFinal_codec);
 				}
 				break;
 			case 40u:
-				AlphaInitial = _1.ReadInt32();
+				AlphaInitial = p1.ReadInt32();
 				break;
 			case 48u:
-				AlphaFinal = _1.ReadInt32();
+				AlphaFinal = p1.ReadInt32();
 				break;
 			case 56u:
-				UnlockItem = _1.ReadInt32();
+				UnlockItem = p1.ReadInt32();
 				break;
 			case 66u:
-				FrameIcon = string.Intern(_1.ReadString());
+				FrameIcon = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				ColorNameStrKey = string.Intern(_1.ReadString());
+				ColorNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				ColorDescStrKey = string.Intern(_1.ReadString());
+				ColorDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

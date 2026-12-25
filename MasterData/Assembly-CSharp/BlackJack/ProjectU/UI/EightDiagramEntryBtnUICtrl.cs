@@ -30,12 +30,12 @@ public class EightDiagramEntryBtnUICtrl : UIControllerBase
 
 	public GameObject AdjustObj => m_rawImage;
 
-	public void ShowView(ConfigDataEightDiagramLevelInfo _1)
+	public void ShowView(ConfigDataEightDiagramLevelInfo p1)
 	{
-		m_levelInfo = _1;
-		GameStaticVar.gamePlayer._0024bVd(m_levelInfo.ID);
-		int _2 = 0;
-		bool flag = EightDiagramUtils.IsLevelPass(_1.ID, ref _2);
+		m_levelInfo = p1;
+		GameStaticVar.gamePlayer._0024dWd(m_levelInfo.ID);
+		int p2 = 0;
+		bool flag = EightDiagramUtils.IsLevelPass(p1.ID, ref p2);
 		m_panelState.SetToUIStateExtra(flag ? "Clear" : "Normal");
 	}
 

@@ -44,16 +44,16 @@ public class ActivityVoteItemUICtrl : UIControllerBase
 		m_maxButton.onClick.AddListener(OnMaxClick);
 	}
 
-	public void UpdateInfo(int _1, int _1, int _1, bool _1)
+	public void UpdateInfo(int p1, int p2, int p3, bool p4)
 	{
-		m_leftVoteNum = _1;
-		VoteItemId = _1;
-		VoteNum = _1;
-		m_valueText.SetTextSafely(_1);
-		string text = ((_1 > 0 && _1 < ActivityVoteUICtrl.VoteMax && !_1) ? "Normal" : "Grey");
-		m_maxBtnState.SetToUIStateExtra(text);
-		m_addBtnState.SetToUIStateExtra(text);
-		m_reduceBtnState.SetToUIStateExtra((_1 > 0 && !_1) ? "Normal" : "Grey");
+		m_leftVoteNum = p3;
+		VoteItemId = p1;
+		VoteNum = p2;
+		m_valueText.SetTextSafely(p2);
+		string p5 = ((p3 > 0 && p2 < ActivityVoteUICtrl.VoteMax && !p4) ? "Normal" : "Grey");
+		m_maxBtnState.SetToUIStateExtra(p5);
+		m_addBtnState.SetToUIStateExtra(p5);
+		m_reduceBtnState.SetToUIStateExtra((p2 > 0 && !p4) ? "Normal" : "Grey");
 	}
 
 	private void OnAddClick()

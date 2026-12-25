@@ -74,7 +74,7 @@ public class JianghuPracticeEditRightPanelCtrl : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_eventPool.Setup(m_eventTemplate, m_eventRoot);
-		m_eventTemplate.SetActiveSafely(_1: false);
+		m_eventTemplate.SetActiveSafely(p2: false);
 		m_pageLeftButton.onClick.AddListener(() =>
 		{
 			if (m_pageIndex > 0)
@@ -154,115 +154,115 @@ public class JianghuPracticeEditRightPanelCtrl : UIControllerBase
 		});
 	}
 
-	public void SetToNormalState(bool _1 = false)
+	public void SetToNormalState(bool p1 = false)
 	{
-		m_state.SetToUIStateExtra("Normal", _1);
+		m_state.SetToUIStateExtra("Normal", p1);
 	}
 
-	public void RefreshView(List<CliqueChallengeEventInfo> _1, CliqueChallengeCliqueType _1, JianghuPracticeDataModel _1)
+	public void RefreshView(List<CliqueChallengeEventInfo> p1, CliqueChallengeCliqueType p2, JianghuPracticeDataModel p3)
 	{
-		m_eventInfoCache = _1;
+		m_eventInfoCache = p1;
 		m_dictEventIdToIsChanged = new Dictionary<int, bool>();
 		foreach (CliqueChallengeEventInfo item in m_eventInfoCache)
 		{
 			m_dictEventIdToIsChanged.set_Item(item.LevelId, false);
 		}
 		m_editState = EventEditState.Enter;
-		m_cliqueChallengeType = _1;
-		m_model = _1;
-		SetToNormalState(_1: true);
-		if (_1.Count <= s_numPerPageLimit)
+		m_cliqueChallengeType = p2;
+		m_model = p3;
+		SetToNormalState(p1: true);
+		if (p1.Count <= s_numPerPageLimit)
 		{
-			m_pageText.SetActiveSafely(_1: false);
-			m_pageLeftButton.SetActiveSafely(_1: false);
-			m_pageRightButton.SetActiveSafely(_1: false);
+			m_pageText.SetActiveSafely(p2: false);
+			m_pageLeftButton.SetActiveSafely(p2: false);
+			m_pageRightButton.SetActiveSafely(p2: false);
 		}
 		m_eventPool.Destroy();
 		for (int i = m_pageIndex * s_numPerPageLimit; i < (m_pageIndex + 1) * s_numPerPageLimit; i++)
 		{
-			if (i >= 0 && i < _1.Count)
+			if (i >= 0 && i < p1.Count)
 			{
-				JianghuPracticeEditEventCtrl jianghuPracticeEditEventCtrl = m_eventPool.Allocate(out var _2);
-				if (_2)
+				JianghuPracticeEditEventCtrl jianghuPracticeEditEventCtrl = m_eventPool.Allocate(out var p4);
+				if (p4)
 				{
 					jianghuPracticeEditEventCtrl.EventOnCancelEdit += OnCancelEditClicked;
 					jianghuPracticeEditEventCtrl.EventOnChangeHeroConfigClick += OnChangeHeroConfig;
 					jianghuPracticeEditEventCtrl.EventOnSaveEdit += OnSaveEditClicked;
 					jianghuPracticeEditEventCtrl.EventOnGetCurEditState += GetCurEditState;
 				}
-				jianghuPracticeEditEventCtrl.InitView(_1.get_Item(i));
+				jianghuPracticeEditEventCtrl.InitView(p1.get_Item(i));
 			}
 		}
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_EventEditableNumFormat);
-		m_editValueText.text = string.Format(format, _1.GetCouldEditCount(), _1.GetMaxEditCount());
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_EventEditableNumFormat);
+		m_editValueText.text = string.Format(format, p3.GetCouldEditCount(), p3.GetMaxEditCount());
 		m_maxPageNum = (int)Mathf.Ceil(m_eventInfoCache.Count / s_numPerPageLimit);
 		m_pageText.text = string.Format(s_pageTextFormat, m_pageIndex, m_maxPageNum);
 	}
 
-	public void RefreshSingleEvent(int _1, List<int> _1, bool _1)
+	public void RefreshSingleEvent(int p1, List<int> p2, bool p3)
 	{
-		ConfigDataCliqueChallengeEventInfo configDataCliqueChallengeEventInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeEventInfo(_1);
+		ConfigDataCliqueChallengeEventInfo configDataCliqueChallengeEventInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeEventInfo(p1);
 		CliqueChallengeEventInfo cliqueChallengeEventInfo = new CliqueChallengeEventInfo();
 		cliqueChallengeEventInfo.CliqueType = configDataCliqueChallengeEventInfo.CliqueType;
 		cliqueChallengeEventInfo.LevelId = configDataCliqueChallengeEventInfo.ID;
-		cliqueChallengeEventInfo.IsComplete = _1;
-		cliqueChallengeEventInfo.CharIds = _1;
+		cliqueChallengeEventInfo.IsComplete = p3;
+		cliqueChallengeEventInfo.CharIds = p2;
 		foreach (JianghuPracticeEditEventCtrl item in m_eventPool.GetList())
 		{
-			if (item.GetCurCfg().ID == _1)
+			if (item.GetCurCfg().ID == p1)
 			{
 				item.RefreshDynamicPart(EventEditState.Editing, cliqueChallengeEventInfo.CharIds, cliqueChallengeEventInfo);
 			}
 		}
 	}
 
-	private void OnSaveEditClicked(int _1, List<int> _1, JianghuPracticeEditEventCtrl _1)
+	private void OnSaveEditClicked(int p1, List<int> p2, JianghuPracticeEditEventCtrl p3)
 	{
-		if (m_dictEventIdToIsChanged.ContainsKey(_1))
+		if (m_dictEventIdToIsChanged.ContainsKey(p1))
 		{
-			m_dictEventIdToIsChanged.set_Item(_1, true);
+			m_dictEventIdToIsChanged.set_Item(p1, true);
 		}
 		m_editState = EventEditState.Editing;
-		_1.UpdateLoadStatus(m_editState);
+		p3.UpdateLoadStatus(m_editState);
 		foreach (JianghuPracticeEditEventCtrl item in m_eventPool.GetList())
 		{
-			item.SetBlackCover(_1: false);
+			item.SetBlackCover(p1: false);
 		}
-		CliqueChallengeEventInfo cliqueChallengeEventInfo = m_eventInfoCache.Find((CliqueChallengeEventInfo cliqueChallengeEventInfo2) => cliqueChallengeEventInfo2.LevelId == _1);
-		cliqueChallengeEventInfo.CharIds = _1;
-		cliqueChallengeEventInfo.IsComplete = m_model.CanEventComplete(_1, _1, out var _);
+		CliqueChallengeEventInfo cliqueChallengeEventInfo = m_eventInfoCache.Find((CliqueChallengeEventInfo cliqueChallengeEventInfo2) => cliqueChallengeEventInfo2.LevelId == p1);
+		cliqueChallengeEventInfo.CharIds = p2;
+		cliqueChallengeEventInfo.IsComplete = m_model.CanEventComplete(p1, p2, out var _);
 		if (EventOnSaveOneEventEdit != null)
 		{
-			EventOnSaveOneEventEdit(_1, _1, _1.m_prevActorList);
+			EventOnSaveOneEventEdit(p1, p2, p3.m_prevActorList);
 		}
-		Singleton<EventManager>.Instance._0024vNb(EventID.JianghuPracticeRightPanelEventCancelClicked);
+		Singleton<EventManager>.Instance._0024bOb(EventID.JianghuPracticeRightPanelEventCancelClicked);
 	}
 
-	private void OnChangeHeroConfig(JianghuPracticeEditEventCtrl _1)
+	private void OnChangeHeroConfig(JianghuPracticeEditEventCtrl p1)
 	{
 		m_editState = EventEditState.ChangeButtonClicked;
-		_1.SwitchButtonState(m_editState);
-		_1.UpdateLoadStatus(m_editState);
+		p1.SwitchButtonState(m_editState);
+		p1.UpdateLoadStatus(m_editState);
 		foreach (JianghuPracticeEditEventCtrl item in m_eventPool.GetList())
 		{
-			if (item.GetCurCfg().ID != _1.GetCurCfg().ID)
+			if (item.GetCurCfg().ID != p1.GetCurCfg().ID)
 			{
-				item.SetBlackCover(_1: true);
+				item.SetBlackCover(p1: true);
 			}
 		}
-		Singleton<EventManager>.Instance._0024WNb(EventID.JianghuPracticeRightPanelEventChangeClicked, _1.GetCurCfg(), _1.GetHeroGroupCtrl(), m_eventInfoCache);
+		Singleton<EventManager>.Instance._0024COb(EventID.JianghuPracticeRightPanelEventChangeClicked, p1.GetCurCfg(), p1.GetHeroGroupCtrl(), m_eventInfoCache);
 	}
 
-	private void OnCancelEditClicked(JianghuPracticeEditEventCtrl _1)
+	private void OnCancelEditClicked(JianghuPracticeEditEventCtrl p1)
 	{
 		m_editState = EventEditState.Editing;
-		_1.UpdateLoadStatus(m_editState);
-		_1.RevertEventGroupStatus(m_editState);
+		p1.UpdateLoadStatus(m_editState);
+		p1.RevertEventGroupStatus(m_editState);
 		foreach (JianghuPracticeEditEventCtrl item in m_eventPool.GetList())
 		{
-			item.SetBlackCover(_1: false);
+			item.SetBlackCover(p1: false);
 		}
-		Singleton<EventManager>.Instance._0024vNb(EventID.JianghuPracticeRightPanelEventCancelClicked);
+		Singleton<EventManager>.Instance._0024bOb(EventID.JianghuPracticeRightPanelEventCancelClicked);
 	}
 
 	public int GetCurSelectedEventId()
@@ -277,7 +277,7 @@ public class JianghuPracticeEditRightPanelCtrl : UIControllerBase
 		{
 			if (pair.Value)
 			{
-				CliqueChallengeEventInfo cliqueChallengeEventInfo = m_eventInfoCache.Find((CliqueChallengeEventInfo cliqueChallengeEventInfo2) => cliqueChallengeEventInfo2.LevelId == pair.Key);
+				CliqueChallengeEventInfo cliqueChallengeEventInfo = m_eventInfoCache.Find((CliqueChallengeEventInfo p1) => p1.LevelId == pair.Key);
 				JianghuEventParamInfo jianghuEventParamInfo = new JianghuEventParamInfo();
 				jianghuEventParamInfo.eventId = pair.Key;
 				jianghuEventParamInfo.charIds = cliqueChallengeEventInfo.CharIds;

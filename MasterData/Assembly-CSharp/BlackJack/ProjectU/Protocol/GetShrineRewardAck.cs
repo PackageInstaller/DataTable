@@ -106,16 +106,16 @@ public sealed class GetShrineRewardAck : IMessage<GetShrineRewardAck>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public GetShrineRewardAck(GetShrineRewardAck _1)
+	public GetShrineRewardAck(GetShrineRewardAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		RewardType_ = _1.RewardType_;
-		BonusRewardId_ = _1.BonusRewardId_;
-		DailyReward_ = _1.DailyReward_.Clone();
-		BonusReward_ = _1.BonusReward_.Clone();
-		AccumulateReward_ = _1.AccumulateReward_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		RewardType_ = p1.RewardType_;
+		BonusRewardId_ = p1.BonusRewardId_;
+		DailyReward_ = p1.DailyReward_.Clone();
+		BonusReward_ = p1.BonusReward_.Clone();
+		AccumulateReward_ = p1.AccumulateReward_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,47 +125,47 @@ public sealed class GetShrineRewardAck : IMessage<GetShrineRewardAck>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GetShrineRewardAck);
+		return Equals(p1 as GetShrineRewardAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GetShrineRewardAck _1)
+	public bool Equals(GetShrineRewardAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (RewardType != _1.RewardType)
+		if (RewardType != p1.RewardType)
 		{
 			return false;
 		}
-		if (BonusRewardId != _1.BonusRewardId)
+		if (BonusRewardId != p1.BonusRewardId)
 		{
 			return false;
 		}
-		if (!DailyReward_.Equals(_1.DailyReward_))
+		if (!DailyReward_.Equals(p1.DailyReward_))
 		{
 			return false;
 		}
-		if (!BonusReward_.Equals(_1.BonusReward_))
+		if (!BonusReward_.Equals(p1.BonusReward_))
 		{
 			return false;
 		}
-		if (!AccumulateReward_.Equals(_1.AccumulateReward_))
+		if (!AccumulateReward_.Equals(p1.AccumulateReward_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,29 +201,29 @@ public sealed class GetShrineRewardAck : IMessage<GetShrineRewardAck>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (RewardType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(RewardType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(RewardType);
 		}
 		if (BonusRewardId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BonusRewardId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BonusRewardId);
 		}
-		DailyReward_.WriteTo(_1, _repeated_DailyReward_codec);
-		BonusReward_.WriteTo(_1, _repeated_BonusReward_codec);
-		AccumulateReward_.WriteTo(_1, _repeated_AccumulateReward_codec);
+		DailyReward_.WriteTo(p1, _repeated_DailyReward_codec);
+		BonusReward_.WriteTo(p1, _repeated_BonusReward_codec);
+		AccumulateReward_.WriteTo(p1, _repeated_AccumulateReward_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -254,57 +254,57 @@ public sealed class GetShrineRewardAck : IMessage<GetShrineRewardAck>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GetShrineRewardAck _1)
+	public void MergeFrom(GetShrineRewardAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.RewardType != 0)
+			if (p1.RewardType != 0)
 			{
-				RewardType = _1.RewardType;
+				RewardType = p1.RewardType;
 			}
-			if (_1.BonusRewardId != 0)
+			if (p1.BonusRewardId != 0)
 			{
-				BonusRewardId = _1.BonusRewardId;
+				BonusRewardId = p1.BonusRewardId;
 			}
-			DailyReward_.Add(_1.DailyReward_);
-			BonusReward_.Add(_1.BonusReward_);
-			AccumulateReward_.Add(_1.AccumulateReward_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			DailyReward_.Add(p1.DailyReward_);
+			BonusReward_.Add(p1.BonusReward_);
+			AccumulateReward_.Add(p1.AccumulateReward_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				RewardType = _1.ReadInt32();
+				RewardType = p1.ReadInt32();
 				break;
 			case 24u:
-				BonusRewardId = _1.ReadInt32();
+				BonusRewardId = p1.ReadInt32();
 				break;
 			case 34u:
-				DailyReward_.AddEntriesFrom(_1, _repeated_DailyReward_codec);
+				DailyReward_.AddEntriesFrom(p1, _repeated_DailyReward_codec);
 				break;
 			case 42u:
-				BonusReward_.AddEntriesFrom(_1, _repeated_BonusReward_codec);
+				BonusReward_.AddEntriesFrom(p1, _repeated_BonusReward_codec);
 				break;
 			case 50u:
-				AccumulateReward_.AddEntriesFrom(_1, _repeated_AccumulateReward_codec);
+				AccumulateReward_.AddEntriesFrom(p1, _repeated_AccumulateReward_codec);
 				break;
 			}
 		}

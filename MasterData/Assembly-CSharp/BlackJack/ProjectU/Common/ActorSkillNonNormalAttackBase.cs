@@ -7,140 +7,149 @@ public class ActorSkillNonNormalAttackBase : ActorSkillNormalAttackBase
 {
 	public sealed class ActorSkillCooperateAttack
 	{
-		private readonly ActorSkillNonNormalAttackBase _0024QO;
+		private readonly ActorSkillNonNormalAttackBase _0024zO;
 
-		public ActorSkillCooperateAttack(ActorSkillNonNormalAttackBase _1)
+		public ActorSkillCooperateAttack(ActorSkillNonNormalAttackBase p1)
 		{
-			_0024QO = _1;
+			_0024zO = p1;
 		}
 
-		public ActionProcessAttackBase _0024kFA(BattleActorChar _1, List<int> _1)
+		public ActionProcessAttackBase _0024SFA(BattleActorChar p1, List<int> p2)
 		{
-			_0024QO._0024kSC(_1: true);
-			_0024QO.m_skillPipeTargetList.Clear();
-			_0024QO.m_skillPipeTargetList.Add(_1);
-			_0024QO._0024FSC(_1._0024SFC(), _1: false, _1);
-			return (ActionProcessAttackBase)_0024QO._0024cTC();
+			bool isCooperateSkillAttack = _0024zO.m_isCooperateSkillAttack;
+			_0024zO.m_isCooperateSkillAttack = true;
+			try
+			{
+				_0024zO._0024ITC(p1: true);
+				_0024zO.m_skillPipeTargetList.Clear();
+				_0024zO.m_skillPipeTargetList.Add(p1);
+				_0024zO._0024eTC(p1._0024oGC(), p2: false, p2);
+				return (ActionProcessAttackBase)_0024zO._0024cUC();
+			}
+			finally
+			{
+				_0024zO.m_isCooperateSkillAttack = isCooperateSkillAttack;
+			}
 		}
 
-		public AttackInfo _0024KFA()
+		public AttackInfo _0024tFA()
 		{
-			return _0024QO._0024rDA();
+			return _0024zO._0024VDA();
 		}
 	}
 
 	protected ActionProcessAttackBase m_castProcess;
 
-	public ActorSkillNonNormalAttackBase(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillNonNormalAttackBase(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	public override bool _0024LSC()
+	public override bool _0024kTC()
 	{
 		return false;
 	}
 
-	public override int _0024qSC()
+	public override int _0024PTC()
 	{
 		if (m_castProcess != null)
 		{
 			return m_castProcess.m_id;
 		}
-		return base._0024qSC();
+		return base._0024PTC();
 	}
 
-	protected override void _0024RSC()
+	protected override void _0024rTC()
 	{
 	}
 
-	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024eTC(BattleGrid p1, bool p2 = false, List<int> p3 = null)
 	{
-		_0024keA(AttackStage.NormalAttackStage_First);
-		m_owner._0024iab(m_owner, _1);
-		_0024juC();
-		if (!_1)
+		_0024OeA(AttackStage.NormalAttackStage_First);
+		m_owner._0024MAb(m_owner, p2);
+		_0024JvC();
+		if (!p2)
 		{
-			_0024BTC();
+			_0024BUC();
 		}
-		_0024GFA();
+		_0024pFA();
 		AttackInfo attackInfo = new AttackInfo();
-		BattleActorBase battleActorBase = (attackInfo.m_srcActor = ((SrcBufActor != null) ? SrcBufActor : m_owner));
+		BattleActorBase p4 = (attackInfo.m_srcActor = ((SrcBufActor != null) ? SrcBufActor : m_owner));
 		attackInfo.m_srcSkill = this;
-		_0024aTC(attackInfo);
-		if (_0024chA(battleActorBase))
+		_0024aUC(attackInfo);
+		if (_0024QhA(p4))
 		{
-			_0024sDA(attackInfo);
-			m_owner._0024kgC()._0024syA(attackInfo);
+			_0024WDA(attackInfo);
+			m_owner._0024ghC()._0024mYA(attackInfo);
 		}
 		else
 		{
-			m_owner._0024kgC()._0024OyA(attackInfo);
-			m_owner._0024kgC()._0024SyA(attackInfo);
+			m_owner._0024ghC()._0024IYA(attackInfo);
+			m_owner._0024ghC()._0024MYA(attackInfo);
 		}
-		_0024kuC();
-		_0024hFA();
-		_0024ySC(0, 0);
-		_0024KeA();
-		m_owner._0024Iab(m_owner);
-		_0024EeA();
+		_0024KvC();
+		_0024PFA();
+		_0024yTC(0, 0);
+		_0024peA();
+		m_owner._0024nAb(m_owner);
+		_0024jeA();
 	}
 
-	protected override void _0024kSC(bool _1 = false)
+	protected override void _0024ITC(bool p1 = false)
 	{
-		base._0024kSC(_1);
+		base._0024ITC(p1);
 		m_castProcess = null;
 	}
 
-	public void _0024FFA(BattleActorBase _1, out int _1, out int _1)
+	public void _0024oFA(BattleActorBase p1, out int p2, out int p3)
 	{
-		m_env._0024gQC()._0024qfd(_1: true);
+		m_env._0024ERC()._0024sgd(p1: true);
 		try
 		{
-			_1 = 0;
-			_1 = 0;
-			_0024MhA(_1, _1: false, _1: true, _1: false, _1: false, _1: true, out var _2, out var _3);
-			if (_2 != null)
+			p2 = 0;
+			p3 = 0;
+			_0024bHA(p1, p2: false, p3: true, p4: false, p5: false, p6: true, out var p4, out var p5);
+			if (p4 != null)
 			{
-				_1 += _2.AllDamage;
+				p2 += p4.AllDamage;
 			}
-			if (_3 != null)
+			if (p5 != null)
 			{
-				_1 += _3.m_heal;
+				p3 += p5.m_heal;
 			}
 		}
 		finally
 		{
-			m_env._0024gQC()._0024qfd(_1: false);
+			m_env._0024ERC()._0024sgd(p1: false);
 		}
 	}
 
-	private bool _0024gFA()
+	private bool _0024OFA()
 	{
-		if (m_conf.SkillFuncType == SkillFuncType.SkillFuncType_BounceFlyingObjectHit || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_NonNormalWithLineDampedDamage || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_NonNormalWithTridentDamageShare || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_NonNormalAttachBuf2TargetWithLinerChangeLevel || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_NonNormalWithDistanceDampedDamage || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_NonNormalWithOtherCharacterInEffectTargets || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_NonNormalAttackAndBounceFlyingObjectHit || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_NonNormalWithOtherCharacter || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_CoverGroundBuffNonNormal)
+		if (m_conf.SkillFuncType == SkillFuncType.SkillFuncType_BounceFlyingObjectHit || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_NonNormalWithLineDampedDamage || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_NonNormalWithTridentDamageShare || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_NonNormalAttachBuf2TargetWithLinerChangeLevel || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_NonNormalWithDistanceDampedDamage || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_NonNormalWithOtherCharacterInEffectTargets || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_NonNormalAttackAndBounceFlyingObjectHit || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_NonNormalWithOtherCharacter || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_NonNormalWithOtherCharacterV2 || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_AttachBufOnTwoPos || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_SelectTargetAndDirWithOtherCharacter || m_conf.SkillFuncType == SkillFuncType.SkillFuncType_CoverGroundBuffNonNormal)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	protected void _0024GFA()
+	protected void _0024pFA()
 	{
-		if (!_0024gFA() && m_conf.FuncParams.Count >= 3 && m_conf.FuncParams.get_Item(1) == 0)
+		if (!_0024OFA() && m_conf.FuncParams.Count >= 3 && m_conf.FuncParams.get_Item(1) == 0)
 		{
-			_0024HFA();
+			_0024qFA();
 		}
 	}
 
-	protected void _0024hFA()
+	protected void _0024PFA()
 	{
-		if (!_0024gFA() && m_conf.FuncParams.Count >= 3 && m_conf.FuncParams.get_Item(1) != 0)
+		if (!_0024OFA() && m_conf.FuncParams.Count >= 3 && m_conf.FuncParams.get_Item(1) != 0)
 		{
-			_0024HFA();
+			_0024qFA();
 		}
 	}
 
-	private void _0024HFA()
+	private void _0024qFA()
 	{
 		if (m_conf.FuncParams.Count < 3)
 		{
@@ -153,118 +162,118 @@ public class ActorSkillNonNormalAttackBase : ActorSkillNormalAttackBase
 		}
 		if (m_conf.FuncParams.get_Item(2) == 0)
 		{
-			if (m_charOwner != null && !m_charOwner._0024MFC())
+			if (m_charOwner != null && !m_charOwner._0024iGC())
 			{
-				m_charOwner._0024EGC(num, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
+				m_charOwner._0024AHC(num, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
 			}
 			return;
 		}
-		foreach (BattleActorChar item in _0024ATC())
+		foreach (BattleActorChar item in _0024AUC())
 		{
-			if (item != null && !item._0024MFC())
+			if (item != null && !item._0024iGC())
 			{
-				item._0024EGC(num, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
+				item._0024AHC(num, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
 			}
 		}
 	}
 
-	protected virtual IEnumerable<BattleActorBase> _0024ATC()
+	protected virtual IEnumerable<BattleActorBase> _0024AUC()
 	{
 		return m_skillPipeTargetList;
 	}
 
-	protected virtual void _0024aTC(AttackInfo _1)
+	protected virtual void _0024aUC(AttackInfo p1)
 	{
 		if (m_skillProxy != null)
 		{
-			m_skillProxy._0024euC(_1);
+			m_skillProxy._0024EvC(p1);
 		}
 		else
 		{
-			_0024ztC(_1);
+			_0024zuC(p1);
 		}
 	}
 
-	public virtual void _0024ztC(AttackInfo _1)
+	public virtual void _0024zuC(AttackInfo p1)
 	{
-		_0024iFA(_1, m_skillPipeTargetList);
+		_0024QFA(p1, m_skillPipeTargetList);
 	}
 
-	protected void _0024iFA(AttackInfo _1, List<BattleActorBase> _1)
+	protected void _0024QFA(AttackInfo p1, List<BattleActorBase> p2)
 	{
-		_0024IFA(_1, _1);
-		_0024jFA(_1, _1);
+		_0024rFA(p1, p2);
+		_0024RFA(p1, p2);
 	}
 
-	protected void _0024IFA(AttackInfo _1, List<BattleActorBase> _1)
+	protected void _0024rFA(AttackInfo p1, List<BattleActorBase> p2)
 	{
-		foreach (BattleActorBase item in _1)
+		foreach (BattleActorBase item in p2)
 		{
-			if (!item._0024MFC() && item.MasterID > 0)
+			if (!item._0024iGC() && item.MasterID > 0)
 			{
-				_0024bTC(m_owner, item, out var _2, out var _3);
-				_1._0024VyA(item, _2, _3);
-				m_owner._0024kgC()._0024RyA(_2);
+				_0024bUC(m_owner, item, out var p3, out var p4);
+				p1._0024PYA(item, p3, p4);
+				m_owner._0024ghC()._0024LYA(p3);
 			}
 		}
 	}
 
-	protected void _0024jFA(AttackInfo _1, List<BattleActorBase> _1)
+	protected void _0024RFA(AttackInfo p1, List<BattleActorBase> p2)
 	{
-		foreach (BattleActorBase item in _1)
+		foreach (BattleActorBase item in p2)
 		{
-			if (!item._0024MFC() && item.MasterID <= 0)
+			if (!item._0024iGC() && item.MasterID <= 0)
 			{
-				_0024bTC(m_owner, item, out var _2, out var _3);
-				_1._0024VyA(item, _2, _3);
-				m_owner._0024kgC()._0024RyA(_2);
+				_0024bUC(m_owner, item, out var p3, out var p4);
+				p1._0024PYA(item, p3, p4);
+				m_owner._0024ghC()._0024LYA(p3);
 			}
 		}
 	}
 
-	public virtual void _0024bTC(BattleActorBase _1, BattleActorBase _1, out DamageInfo _1, out HealInfo _1)
+	public virtual void _0024bUC(BattleActorBase p1, BattleActorBase p2, out DamageInfo p3, out HealInfo p4)
 	{
-		int num = _0024cTC()?.m_id ?? 0;
-		int num2 = 0;
-		_0024JuC(_1, 0, 0, out _1, out _1, AttackStage.NormalAttackStage_First, num, num2);
+		int p5 = _0024cUC()?.m_id ?? 0;
+		int p6 = 0;
+		_0024kvC(p2, 0, 0, out p3, out p4, AttackStage.NormalAttackStage_First, p5, p6);
 	}
 
-	protected virtual ActionProcessAttackBase _0024TtC()
+	protected virtual ActionProcessAttackBase _0024TuC()
 	{
-		ActionProcessCastSkill actionProcessCastSkill = ProcessFactory._0024QZA<ActionProcessCastSkill>(ProcessType.ProcessType_CastSkill);
+		ActionProcessCastSkill actionProcessCastSkill = ProcessFactory._0024vab<ActionProcessCastSkill>(ProcessType.ProcessType_CastSkill);
 		actionProcessCastSkill.m_owner = m_owner;
 		m_castProcess = actionProcessCastSkill;
-		m_castProcess.m_skillId = _0024XsC();
+		m_castProcess.m_skillId = _0024wtC();
 		m_castProcess.m_changeedSign = m_changeedSkillSign;
 		m_castProcess.m_centerGridForSeveralAoeSkill = m_centerGridForSeveralAoeSkill;
 		m_castProcess.m_centerEfxGridForSeveralAoeSkill = m_centerEfxGridForSeveralAoeSkill;
 		m_castProcess.m_lookAtTargetGrid = m_lookAtTargetGrid;
-		m_env._0024cuC(m_castProcess);
+		m_env._0024CvC(m_castProcess);
 		return m_castProcess;
 	}
 
-	protected virtual void _0024BTC()
+	protected virtual void _0024BUC()
 	{
-		if (m_skillProxy != null && m_skillProxy._0024EuC())
+		if (m_skillProxy != null && m_skillProxy._0024fvC())
 		{
 			return;
 		}
-		ActionProcessAttackBase actionProcessAttackBase = ((m_castProcess != null) ? m_castProcess : _0024TtC());
+		ActionProcessAttackBase actionProcessAttackBase = ((m_castProcess != null) ? m_castProcess : _0024TuC());
 		foreach (BattleActorBase skillPipeTarget in m_skillPipeTargetList)
 		{
-			actionProcessAttackBase._0024mZA(skillPipeTarget._0024AFC());
+			actionProcessAttackBase._0024Qab(skillPipeTarget._0024wgC());
 		}
 	}
 
-	protected virtual ActionProcess _0024cTC()
+	protected virtual ActionProcess _0024cUC()
 	{
 		return m_castProcess;
 	}
 
-	protected void _0024JFA(BattleActorBase _1, SkillFuncType _1, int _1, bool _1, bool _1)
+	protected void _0024sFA(BattleActorBase p1, SkillFuncType p2, int p3, bool p4, bool p5)
 	{
-		IBattleActorCompSkillEnv battleActorCompSkillEnv = ((IBattleActorCharCompOwner)_1)._0024usC();
-		LogicEventDefault logicEventDefault = new LogicEventDefault(LogicEventCategory.LogicEventCategory_Skill, LogicEventIDDefine.LogicEventIDDefine_SkillAttack, (int)_1, _1, _1 ? 1 : 0, _1 ? 1 : 0);
-		battleActorCompSkillEnv._0024DuC(logicEventDefault);
+		IBattleActorCompSkillEnv battleActorCompSkillEnv = ((IBattleActorCharCompOwner)p1)._0024StC();
+		LogicEventDefault p6 = new LogicEventDefault(LogicEventCategory.LogicEventCategory_Skill, LogicEventIDDefine.LogicEventIDDefine_SkillAttack, (int)p2, p3, p4 ? 1 : 0, p5 ? 1 : 0);
+		battleActorCompSkillEnv._0024evC(p6);
 	}
 }

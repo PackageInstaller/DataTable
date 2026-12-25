@@ -69,32 +69,32 @@ public class BotGameMainEntry4BattleStageUIController : UIControllerBase
 		m_explainBtn.AddClickListener(OnExplainBtnClick);
 	}
 
-	public void ShowUI(int _1)
+	public void ShowUI(int p1)
 	{
 		m_mainState.SetToUIStateExtra("Show");
-		RefreshGameModeTag(_1);
+		RefreshGameModeTag(p1);
 	}
 
-	private void RefreshGameModeTag(int _1)
+	private void RefreshGameModeTag(int p1)
 	{
-		bool flag = BotGameUtility.IsOldWorldMode(_1);
-		m_gameModeTagObj.SetActiveSafely(flag);
+		bool p2 = BotGameUtility.IsOldWorldMode(p1);
+		m_gameModeTagObj.SetActiveSafely(p2);
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
 
 	public void UpdateTime()
 	{
-		DateTime dateTime = GameStaticVar.gamePlayer._0024UkD()._0024ufb();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024WlD()._0024agb();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (dateTime > currServerTime)
 		{
@@ -102,7 +102,7 @@ public class BotGameMainEntry4BattleStageUIController : UIControllerBase
 			m_switchState = -1;
 			return;
 		}
-		m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip));
+		m_timeText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleStageEndTip));
 		if (m_switchState < 0)
 		{
 			m_switchState++;

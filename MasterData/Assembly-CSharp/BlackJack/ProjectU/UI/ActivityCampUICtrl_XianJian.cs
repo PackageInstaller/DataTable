@@ -84,10 +84,10 @@ public class ActivityCampUICtrl_XianJian : UIControllerBase
 		m_btnBattle.OnClick.AddListener(OnBattle);
 	}
 
-	public void SetBelongUITask(ActivityCampUITask_XianJian _1)
+	public void SetBelongUITask(ActivityCampUITask_XianJian p1)
 	{
-		mUITask = _1;
-		mCurrencyCtrl.m_belongTask = _1;
+		mUITask = p1;
+		mCurrencyCtrl.m_belongTask = p1;
 	}
 
 	public void OnStore()
@@ -99,7 +99,7 @@ public class ActivityCampUICtrl_XianJian : UIControllerBase
 			AudioPlayUtility.PlayUISound("UI_General_ButtonClick_6", m_btnStore.gameObject);
 			return;
 		}
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Axd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null)
 		{
 			int? num = recycleStoreInstanceId;
@@ -122,8 +122,8 @@ public class ActivityCampUICtrl_XianJian : UIControllerBase
 		}
 		AudioPlayUtility.PlayUISound("UI_XianJianQiXiaZhuan_ShiLiPoJianShen", m_btnGame.gameObject);
 		mUITask.Pause();
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(mUITask.CurrentIntent, typeof(MiniGameShiLiPoEntryUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentReturnable);
+		UIIntentReturnable p = new UIIntentReturnable(mUITask.CurrentIntent, typeof(MiniGameShiLiPoEntryUITask).Name);
+		UIManager.Instance.StartUITask(p);
 	}
 
 	public void UpdateRedPoint()
@@ -135,7 +135,7 @@ public class ActivityCampUICtrl_XianJian : UIControllerBase
 		}
 		UpdateStoreRedPoint();
 		XianJianChallengeUtils.UpdateChallengeRedPoint();
-		m_bossChallengeRed._0024Fpb();
+		m_bossChallengeRed._0024nPb();
 		m_selectCardRedMark.SetActiveSafely(CheckSelectCardRedPoint());
 		m_goWldRdMark.SetActiveSafely(UnRealSeaManualUITask.HasCanStartLevel(ActivityCampMapTask.CurrentActivityID()));
 	}
@@ -149,33 +149,33 @@ public class ActivityCampUICtrl_XianJian : UIControllerBase
 			return false;
 		}
 		int dayOfYear = playerContext.GetCurrServerTime().DayOfYear;
-		int  = 0;
-		if (playerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_XianJian, 1, out ))
+		int p = 0;
+		if (playerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_XianJian, 1, out p))
 		{
-			if ( == 0)
+			if (p == 0)
 			{
 				return true;
 			}
-			return  != dayOfYear;
+			return p != dayOfYear;
 		}
 		return true;
 	}
 
 	public void ResetSelectCardRedPoint()
 	{
-		int  = 0;
+		int p = 0;
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		if (playerContext != null)
 		{
 			int dayOfYear = playerContext.GetCurrServerTime().DayOfYear;
-			if (playerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_XianJian, 1, out ))
+			if (playerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_XianJian, 1, out p))
 			{
-				playerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_XianJian, 1);
-				playerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_XianJian, 1, dayOfYear);
+				playerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_XianJian, 1);
+				playerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_XianJian, 1, dayOfYear);
 			}
 			else
 			{
-				playerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_XianJian, 1, dayOfYear);
+				playerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_XianJian, 1, dayOfYear);
 			}
 		}
 	}
@@ -199,12 +199,12 @@ public class ActivityCampUICtrl_XianJian : UIControllerBase
 
 	public void Hide()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	public void Show()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		UpdateRedPoint();
 	}
 
@@ -216,13 +216,13 @@ public class ActivityCampUICtrl_XianJian : UIControllerBase
 	{
 		if (m_commonUIState != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: true);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 }

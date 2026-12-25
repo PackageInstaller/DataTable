@@ -51,17 +51,17 @@ public class GuildBattleStageSettleUIController : UIControllerBase
 	[AutoBind("./ShowEndButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_showEndButton;
 
-	public void SetShowEndButtonShowOrHide(bool _1)
+	public void SetShowEndButtonShowOrHide(bool p1)
 	{
-		m_showEndButton.SetActiveSafely(_1);
+		m_showEndButton.SetActiveSafely(p1);
 	}
 
-	public UIProcess GetShowOrHideUIProcess(bool _1, bool _1)
+	public UIProcess GetShowOrHideUIProcess(bool p1, bool p2)
 	{
-		CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : (_1 ? "Close" : "Close1")));
-		if (_1)
+		CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : (p2 ? "Close" : "Close1")));
+		if (p1)
 		{
-			commonUIStateEffectProcess.AddChild(UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_titleStateCtrl, _1 ? "TermianlText" : "RankText")));
+			commonUIStateEffectProcess.AddChild(UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_titleStateCtrl, p2 ? "TermianlText" : "RankText")));
 		}
 		return commonUIStateEffectProcess;
 	}
@@ -71,25 +71,25 @@ public class GuildBattleStageSettleUIController : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, "ShowEnd"));
 	}
 
-	public void SetMainState(bool _1, bool _1, Action _1)
+	public void SetMainState(bool p1, bool p2, Action p3)
 	{
 		CommonUIStateController mainStateCtrl = m_mainStateCtrl;
-		string text;
-		if (_1)
+		string p4;
+		if (p1)
 		{
-			text = "Show";
+			p4 = "Show";
 		}
 		else
 		{
-			text = (_1 ? "Close" : "Close1");
+			p4 = (p2 ? "Close" : "Close1");
 		}
-		mainStateCtrl.SetToUIStateExtra(text, _1: false, _1: true, delegate
+		mainStateCtrl.SetToUIStateExtra(p4, p2: false, p3: true, (bool flag) =>
 		{
-			_1();
+			p3();
 		});
-		if (_1)
+		if (p1)
 		{
-			m_titleStateCtrl.SetToUIStateExtra(_1 ? "TermianlText" : "RankText");
+			m_titleStateCtrl.SetToUIStateExtra(p2 ? "TermianlText" : "RankText");
 			UIStateDesc uIStateDescByName = m_mainStateCtrl.GetUIStateDescByName("Show");
 			if (uIStateDescByName != null && uIStateDescByName.TweenAnimationList.Count > 0)
 			{
@@ -98,40 +98,40 @@ public class GuildBattleStageSettleUIController : UIControllerBase
 		}
 	}
 
-	public void SetShowEndState(Action _1, bool _1)
+	public void SetShowEndState(Action p1, bool p2)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: true, _1: false, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: true, p3: false, (bool flag) =>
 		{
-			_1();
+			p1();
 		});
-		m_titleStateCtrl.SetToUIStateExtra(_1 ? "TermianlText" : "RankText", true, false);
+		m_titleStateCtrl.SetToUIStateExtra(p2 ? "TermianlText" : "RankText", p2: true, p3: false);
 		m_isPlayingDistanceChange = false;
 	}
 
-	public void UpdatePanel(int _1, GuildBattleStage _1, int _1, int _1, bool _1)
+	public void UpdatePanel(int p1, GuildBattleStage p2, int p3, int p4, bool p5)
 	{
-		m_contentStateCtrl.SetToUIStateExtra(_1 ? "Termianl" : "Normal");
-		int num = (int)(_1 - 4);
-		m_stageNumText.text = UIUtility.GetSingleChineseNumber(num);
-		if (!_1)
+		m_contentStateCtrl.SetToUIStateExtra(p5 ? "Termianl" : "Normal");
+		int p6 = (int)(p2 - 4);
+		m_stageNumText.text = UIUtility.GetSingleChineseNumber(p6);
+		if (!p5)
 		{
-			m_rankText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaRankNum), UIUtility.GetSingleChineseNumber(_1));
-			m_distanceScore = _1;
-			m_defendAddText.text = $"+{_1}";
+			m_rankText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ArenaRankNum), UIUtility.GetSingleChineseNumber(p1));
+			m_distanceScore = p3;
+			m_defendAddText.text = $"+{p4}";
 		}
 		else
 		{
-			m_finalRankText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaRankNum), UIUtility.GetSingleChineseNumber(_1));
+			m_finalRankText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ArenaRankNum), UIUtility.GetSingleChineseNumber(p1));
 		}
 	}
 
-	private IEnumerator PlayDistanceChange(float _1)
+	private IEnumerator PlayDistanceChange(float p1)
 	{
 		m_isPlayingDistanceChange = true;
 		float processTime = 0f;
-		while (m_isPlayingDistanceChange && processTime < _1)
+		while (m_isPlayingDistanceChange && processTime < p1)
 		{
-			int num = (int)(Mathf.Clamp01(processTime / _1) * (float)m_distanceScore);
+			int num = (int)(Mathf.Clamp01(processTime / p1) * (float)m_distanceScore);
 			m_distanceAddText.text = $"+{num}";
 			processTime += Time.deltaTime;
 			yield return null;

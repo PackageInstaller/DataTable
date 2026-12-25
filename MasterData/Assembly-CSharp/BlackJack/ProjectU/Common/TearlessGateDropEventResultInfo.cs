@@ -3,7 +3,7 @@ using BlackJack.UtilityTools;
 
 namespace BlackJack.ProjectU.Common;
 
-public class TearlessGateDropEventResultInfo(Grid2D _1, int _1) : TearlessGateEventResultInfo(TearlessGateResultType.Drop, _1, _1)
+public class TearlessGateDropEventResultInfo(Grid2D p1, int p2) : TearlessGateEventResultInfo(TearlessGateResultType.Drop, p1, p2)
 {
 	public List<BagItem> DropItems = new List<BagItem>();
 

@@ -317,7 +317,7 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024Shb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string ContentStrKey
@@ -332,7 +332,7 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024Shb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public string ResidentRewardStrKey
@@ -347,28 +347,28 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 		}
 	}
 
-	public string ResidentReward => ConfigDataUtils._0024MGb(ResidentRewardStrKey);
+	public string ResidentReward => ConfigDataUtils._0024Shb(ResidentRewardStrKey);
 
-	public bool IsRechargeRebatesMultiRewardMode(int _1)
+	public bool IsRechargeRebatesMultiRewardMode(int p1)
 	{
 		if (ActivityType != OperationalActivityType.OperationalActivityType_RechargeRebates)
 		{
 			return false;
 		}
-		if (_1 < 0 || _1 >= OperationalActivityParms.Count)
+		if (p1 < 0 || p1 >= OperationalActivityParms.Count)
 		{
 			return false;
 		}
-		return OperationalActivityParms.get_Item(_1).P2 == 1;
+		return OperationalActivityParms.get_Item(p1).P2 == 1;
 	}
 
-	public int GetRechargeRebatesMultiRewards(int _1)
+	public int GetRechargeRebatesMultiRewards(int p1)
 	{
-		if (!IsRechargeRebatesMultiRewardMode(_1))
+		if (!IsRechargeRebatesMultiRewardMode(p1))
 		{
 			return 0;
 		}
-		return Reward.get_Item(_1);
+		return Reward.get_Item(p1);
 	}
 
 	public static IEnumerable<ConfigDataOperationalActivityInfo> GetAllActiveForevers()
@@ -376,9 +376,9 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 		return s_activeForevers;
 	}
 
-	public static void RegistActiveForever(ConfigDataOperationalActivityInfo _1)
+	public static void RegistActiveForever(ConfigDataOperationalActivityInfo p1)
 	{
-		s_activeForevers.Add(_1);
+		s_activeForevers.Add(p1);
 	}
 
 	[DebuggerNonUserCode]
@@ -387,31 +387,31 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataOperationalActivityInfo(ConfigDataOperationalActivityInfo _1)
+	public ConfigDataOperationalActivityInfo(ConfigDataOperationalActivityInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityType_ = _1.ActivityType_;
-		ActivityClientType_ = _1.ActivityClientType_;
-		ActivityBigType_ = _1.ActivityBigType_;
-		OperationalActivityParms_ = _1.OperationalActivityParms_.Clone();
-		Reward_ = _1.Reward_.Clone();
-		SortID_ = _1.SortID_;
-		ShowPlayerLevel_ = _1.ShowPlayerLevel_;
-		PanelParam_ = _1.PanelParam_;
-		Image_ = _1.Image_;
-		AdvertisingImage_ = _1.AdvertisingImage_;
-		JoinPlatform_ = _1.JoinPlatform_.Clone();
-		NotOpenPlatform_ = _1.NotOpenPlatform_.Clone();
-		ActivitionType_ = _1.ActivitionType_;
-		ActivitionParam1_ = _1.ActivitionParam1_;
-		ActivitionParam2_ = _1.ActivitionParam2_;
-		IsResident_ = _1.IsResident_;
-		ResidentUnlockItem_ = _1.ResidentUnlockItem_.Clone();
-		TitleStrKey_ = _1.TitleStrKey_;
-		ContentStrKey_ = _1.ContentStrKey_;
-		ResidentRewardStrKey_ = _1.ResidentRewardStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityType_ = p1.ActivityType_;
+		ActivityClientType_ = p1.ActivityClientType_;
+		ActivityBigType_ = p1.ActivityBigType_;
+		OperationalActivityParms_ = p1.OperationalActivityParms_.Clone();
+		Reward_ = p1.Reward_.Clone();
+		SortID_ = p1.SortID_;
+		ShowPlayerLevel_ = p1.ShowPlayerLevel_;
+		PanelParam_ = p1.PanelParam_;
+		Image_ = p1.Image_;
+		AdvertisingImage_ = p1.AdvertisingImage_;
+		JoinPlatform_ = p1.JoinPlatform_.Clone();
+		NotOpenPlatform_ = p1.NotOpenPlatform_.Clone();
+		ActivitionType_ = p1.ActivitionType_;
+		ActivitionParam1_ = p1.ActivitionParam1_;
+		ActivitionParam2_ = p1.ActivitionParam2_;
+		IsResident_ = p1.IsResident_;
+		ResidentUnlockItem_ = p1.ResidentUnlockItem_.Clone();
+		TitleStrKey_ = p1.TitleStrKey_;
+		ContentStrKey_ = p1.ContentStrKey_;
+		ResidentRewardStrKey_ = p1.ResidentRewardStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -421,107 +421,107 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataOperationalActivityInfo);
+		return Equals(p1 as ConfigDataOperationalActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataOperationalActivityInfo _1)
+	public bool Equals(ConfigDataOperationalActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityType != _1.ActivityType)
+		if (ActivityType != p1.ActivityType)
 		{
 			return false;
 		}
-		if (ActivityClientType != _1.ActivityClientType)
+		if (ActivityClientType != p1.ActivityClientType)
 		{
 			return false;
 		}
-		if (ActivityBigType != _1.ActivityBigType)
+		if (ActivityBigType != p1.ActivityBigType)
 		{
 			return false;
 		}
-		if (!OperationalActivityParms_.Equals(_1.OperationalActivityParms_))
+		if (!OperationalActivityParms_.Equals(p1.OperationalActivityParms_))
 		{
 			return false;
 		}
-		if (!Reward_.Equals(_1.Reward_))
+		if (!Reward_.Equals(p1.Reward_))
 		{
 			return false;
 		}
-		if (SortID != _1.SortID)
+		if (SortID != p1.SortID)
 		{
 			return false;
 		}
-		if (ShowPlayerLevel != _1.ShowPlayerLevel)
+		if (ShowPlayerLevel != p1.ShowPlayerLevel)
 		{
 			return false;
 		}
-		if (PanelParam != _1.PanelParam)
+		if (PanelParam != p1.PanelParam)
 		{
 			return false;
 		}
-		if (Image != _1.Image)
+		if (Image != p1.Image)
 		{
 			return false;
 		}
-		if (AdvertisingImage != _1.AdvertisingImage)
+		if (AdvertisingImage != p1.AdvertisingImage)
 		{
 			return false;
 		}
-		if (!JoinPlatform_.Equals(_1.JoinPlatform_))
+		if (!JoinPlatform_.Equals(p1.JoinPlatform_))
 		{
 			return false;
 		}
-		if (!NotOpenPlatform_.Equals(_1.NotOpenPlatform_))
+		if (!NotOpenPlatform_.Equals(p1.NotOpenPlatform_))
 		{
 			return false;
 		}
-		if (ActivitionType != _1.ActivitionType)
+		if (ActivitionType != p1.ActivitionType)
 		{
 			return false;
 		}
-		if (ActivitionParam1 != _1.ActivitionParam1)
+		if (ActivitionParam1 != p1.ActivitionParam1)
 		{
 			return false;
 		}
-		if (ActivitionParam2 != _1.ActivitionParam2)
+		if (ActivitionParam2 != p1.ActivitionParam2)
 		{
 			return false;
 		}
-		if (IsResident != _1.IsResident)
+		if (IsResident != p1.IsResident)
 		{
 			return false;
 		}
-		if (!ResidentUnlockItem_.Equals(_1.ResidentUnlockItem_))
+		if (!ResidentUnlockItem_.Equals(p1.ResidentUnlockItem_))
 		{
 			return false;
 		}
-		if (TitleStrKey != _1.TitleStrKey)
+		if (TitleStrKey != p1.TitleStrKey)
 		{
 			return false;
 		}
-		if (ContentStrKey != _1.ContentStrKey)
+		if (ContentStrKey != p1.ContentStrKey)
 		{
 			return false;
 		}
-		if (ResidentRewardStrKey != _1.ResidentRewardStrKey)
+		if (ResidentRewardStrKey != p1.ResidentRewardStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -611,96 +611,96 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityType != OperationalActivityType.OperationalActivityType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ActivityType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ActivityType);
 		}
 		if (ActivityClientType != OperationalActivityType.OperationalActivityType_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)ActivityClientType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)ActivityClientType);
 		}
 		if (ActivityBigType != OperationalActivityBigType.OperationalActivityBigType_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)ActivityBigType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)ActivityBigType);
 		}
-		OperationalActivityParms_.WriteTo(_1, _repeated_OperationalActivityParms_codec);
-		Reward_.WriteTo(_1, _repeated_Reward_codec);
+		OperationalActivityParms_.WriteTo(p1, _repeated_OperationalActivityParms_codec);
+		Reward_.WriteTo(p1, _repeated_Reward_codec);
 		if (SortID != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SortID);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SortID);
 		}
 		if (ShowPlayerLevel != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ShowPlayerLevel);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ShowPlayerLevel);
 		}
 		if (PanelParam != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(PanelParam);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(PanelParam);
 		}
 		if (Image.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(Image);
+			p1.WriteRawTag(90);
+			p1.WriteString(Image);
 		}
 		if (AdvertisingImage.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(AdvertisingImage);
+			p1.WriteRawTag(98);
+			p1.WriteString(AdvertisingImage);
 		}
-		JoinPlatform_.WriteTo(_1, _repeated_JoinPlatform_codec);
-		NotOpenPlatform_.WriteTo(_1, _repeated_NotOpenPlatform_codec);
+		JoinPlatform_.WriteTo(p1, _repeated_JoinPlatform_codec);
+		NotOpenPlatform_.WriteTo(p1, _repeated_NotOpenPlatform_codec);
 		if (ActivitionType != OperationalActivityActivitionType.OperationalActivityActivitionType_None)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteEnum((int)ActivitionType);
+			p1.WriteRawTag(120);
+			p1.WriteEnum((int)ActivitionType);
 		}
 		if (ActivitionParam1 != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(ActivitionParam1);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(ActivitionParam1);
 		}
 		if (ActivitionParam2 != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(ActivitionParam2);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(ActivitionParam2);
 		}
 		if (IsResident)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteBool(IsResident);
+			p1.WriteRawTag(144, 1);
+			p1.WriteBool(IsResident);
 		}
-		ResidentUnlockItem_.WriteTo(_1, _repeated_ResidentUnlockItem_codec);
+		ResidentUnlockItem_.WriteTo(p1, _repeated_ResidentUnlockItem_codec);
 		if (TitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(162, 1);
-			_1.WriteString(TitleStrKey);
+			p1.WriteRawTag(162, 1);
+			p1.WriteString(TitleStrKey);
 		}
 		if (ContentStrKey.Length != 0)
 		{
-			_1.WriteRawTag(170, 1);
-			_1.WriteString(ContentStrKey);
+			p1.WriteRawTag(170, 1);
+			p1.WriteString(ContentStrKey);
 		}
 		if (ResidentRewardStrKey.Length != 0)
 		{
-			_1.WriteRawTag(178, 1);
-			_1.WriteString(ResidentRewardStrKey);
+			p1.WriteRawTag(178, 1);
+			p1.WriteString(ResidentRewardStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -785,32 +785,32 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataOperationalActivityInfo _1)
+	public void MergeFrom(ConfigDataOperationalActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityType != OperationalActivityType.OperationalActivityType_None)
+		if (p1.ActivityType != OperationalActivityType.OperationalActivityType_None)
 		{
-			ActivityType = _1.ActivityType;
+			ActivityType = p1.ActivityType;
 		}
-		if (_1.ActivityClientType != OperationalActivityType.OperationalActivityType_None)
+		if (p1.ActivityClientType != OperationalActivityType.OperationalActivityType_None)
 		{
-			ActivityClientType = _1.ActivityClientType;
+			ActivityClientType = p1.ActivityClientType;
 		}
-		if (_1.ActivityBigType != OperationalActivityBigType.OperationalActivityBigType_None)
+		if (p1.ActivityBigType != OperationalActivityBigType.OperationalActivityBigType_None)
 		{
-			ActivityBigType = _1.ActivityBigType;
+			ActivityBigType = p1.ActivityBigType;
 		}
 		if (OperationalActivityParms_ == CommonFields.DefaultActivityParams)
 		{
 			OperationalActivityParms_ = CommonFields.TempActivityParams;
-			OperationalActivityParms_.Add(_1.OperationalActivityParms_);
+			OperationalActivityParms_.Add(p1.OperationalActivityParms_);
 			if (OperationalActivityParms_.Count != 0)
 			{
 				CommonFields.TempActivityParams = new RepeatedField<ActivityParam>();
@@ -822,12 +822,12 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 		}
 		else
 		{
-			OperationalActivityParms_.Add(_1.OperationalActivityParms_);
+			OperationalActivityParms_.Add(p1.OperationalActivityParms_);
 		}
 		if (Reward_ == CommonFields.DefaultInts)
 		{
 			Reward_ = CommonFields.TempInts;
-			Reward_.Add(_1.Reward_);
+			Reward_.Add(p1.Reward_);
 			if (Reward_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -839,32 +839,32 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 		}
 		else
 		{
-			Reward_.Add(_1.Reward_);
+			Reward_.Add(p1.Reward_);
 		}
-		if (_1.SortID != 0)
+		if (p1.SortID != 0)
 		{
-			SortID = _1.SortID;
+			SortID = p1.SortID;
 		}
-		if (_1.ShowPlayerLevel != 0)
+		if (p1.ShowPlayerLevel != 0)
 		{
-			ShowPlayerLevel = _1.ShowPlayerLevel;
+			ShowPlayerLevel = p1.ShowPlayerLevel;
 		}
-		if (_1.PanelParam != 0)
+		if (p1.PanelParam != 0)
 		{
-			PanelParam = _1.PanelParam;
+			PanelParam = p1.PanelParam;
 		}
-		if (_1.Image.Length != 0)
+		if (p1.Image.Length != 0)
 		{
-			Image = _1.Image;
+			Image = p1.Image;
 		}
-		if (_1.AdvertisingImage.Length != 0)
+		if (p1.AdvertisingImage.Length != 0)
 		{
-			AdvertisingImage = _1.AdvertisingImage;
+			AdvertisingImage = p1.AdvertisingImage;
 		}
 		if (JoinPlatform_ == CommonFields.DefaultStrings)
 		{
 			JoinPlatform_ = CommonFields.TempStrings;
-			JoinPlatform_.Add(_1.JoinPlatform_);
+			JoinPlatform_.Add(p1.JoinPlatform_);
 			if (JoinPlatform_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -876,12 +876,12 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 		}
 		else
 		{
-			JoinPlatform_.Add(_1.JoinPlatform_);
+			JoinPlatform_.Add(p1.JoinPlatform_);
 		}
 		if (NotOpenPlatform_ == CommonFields.DefaultStrings)
 		{
 			NotOpenPlatform_ = CommonFields.TempStrings;
-			NotOpenPlatform_.Add(_1.NotOpenPlatform_);
+			NotOpenPlatform_.Add(p1.NotOpenPlatform_);
 			if (NotOpenPlatform_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -893,28 +893,28 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 		}
 		else
 		{
-			NotOpenPlatform_.Add(_1.NotOpenPlatform_);
+			NotOpenPlatform_.Add(p1.NotOpenPlatform_);
 		}
-		if (_1.ActivitionType != OperationalActivityActivitionType.OperationalActivityActivitionType_None)
+		if (p1.ActivitionType != OperationalActivityActivitionType.OperationalActivityActivitionType_None)
 		{
-			ActivitionType = _1.ActivitionType;
+			ActivitionType = p1.ActivitionType;
 		}
-		if (_1.ActivitionParam1 != 0)
+		if (p1.ActivitionParam1 != 0)
 		{
-			ActivitionParam1 = _1.ActivitionParam1;
+			ActivitionParam1 = p1.ActivitionParam1;
 		}
-		if (_1.ActivitionParam2 != 0)
+		if (p1.ActivitionParam2 != 0)
 		{
-			ActivitionParam2 = _1.ActivitionParam2;
+			ActivitionParam2 = p1.ActivitionParam2;
 		}
-		if (_1.IsResident)
+		if (p1.IsResident)
 		{
-			IsResident = _1.IsResident;
+			IsResident = p1.IsResident;
 		}
 		if (ResidentUnlockItem_ == CommonFields.DefaultItemInfos)
 		{
 			ResidentUnlockItem_ = CommonFields.TempItemInfos;
-			ResidentUnlockItem_.Add(_1.ResidentUnlockItem_);
+			ResidentUnlockItem_.Add(p1.ResidentUnlockItem_);
 			if (ResidentUnlockItem_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -926,51 +926,51 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 		}
 		else
 		{
-			ResidentUnlockItem_.Add(_1.ResidentUnlockItem_);
+			ResidentUnlockItem_.Add(p1.ResidentUnlockItem_);
 		}
-		if (_1.TitleStrKey.Length != 0)
+		if (p1.TitleStrKey.Length != 0)
 		{
-			TitleStrKey = _1.TitleStrKey;
+			TitleStrKey = p1.TitleStrKey;
 		}
-		if (_1.ContentStrKey.Length != 0)
+		if (p1.ContentStrKey.Length != 0)
 		{
-			ContentStrKey = _1.ContentStrKey;
+			ContentStrKey = p1.ContentStrKey;
 		}
-		if (_1.ResidentRewardStrKey.Length != 0)
+		if (p1.ResidentRewardStrKey.Length != 0)
 		{
-			ResidentRewardStrKey = _1.ResidentRewardStrKey;
+			ResidentRewardStrKey = p1.ResidentRewardStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityType_ = (OperationalActivityType)_1.ReadEnum();
+				ActivityType_ = (OperationalActivityType)p1.ReadEnum();
 				break;
 			case 32u:
-				ActivityClientType_ = (OperationalActivityType)_1.ReadEnum();
+				ActivityClientType_ = (OperationalActivityType)p1.ReadEnum();
 				break;
 			case 40u:
-				ActivityBigType_ = (OperationalActivityBigType)_1.ReadEnum();
+				ActivityBigType_ = (OperationalActivityBigType)p1.ReadEnum();
 				break;
 			case 50u:
 				if (OperationalActivityParms_ == CommonFields.DefaultActivityParams)
 				{
 					OperationalActivityParms_ = CommonFields.TempActivityParams;
-					OperationalActivityParms_.AddEntriesFrom(_1, _repeated_OperationalActivityParms_codec);
+					OperationalActivityParms_.AddEntriesFrom(p1, _repeated_OperationalActivityParms_codec);
 					if (OperationalActivityParms_.Count != 0)
 					{
 						CommonFields.TempActivityParams = new RepeatedField<ActivityParam>();
@@ -982,7 +982,7 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 				}
 				else
 				{
-					OperationalActivityParms_.AddEntriesFrom(_1, _repeated_OperationalActivityParms_codec);
+					OperationalActivityParms_.AddEntriesFrom(p1, _repeated_OperationalActivityParms_codec);
 				}
 				break;
 			case 56u:
@@ -990,7 +990,7 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 				if (Reward_ == CommonFields.DefaultInts)
 				{
 					Reward_ = CommonFields.TempInts;
-					Reward_.AddEntriesFrom(_1, _repeated_Reward_codec);
+					Reward_.AddEntriesFrom(p1, _repeated_Reward_codec);
 					if (Reward_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1002,29 +1002,29 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 				}
 				else
 				{
-					Reward_.AddEntriesFrom(_1, _repeated_Reward_codec);
+					Reward_.AddEntriesFrom(p1, _repeated_Reward_codec);
 				}
 				break;
 			case 64u:
-				SortID = _1.ReadInt32();
+				SortID = p1.ReadInt32();
 				break;
 			case 72u:
-				ShowPlayerLevel = _1.ReadInt32();
+				ShowPlayerLevel = p1.ReadInt32();
 				break;
 			case 80u:
-				PanelParam = _1.ReadInt32();
+				PanelParam = p1.ReadInt32();
 				break;
 			case 90u:
-				Image = string.Intern(_1.ReadString());
+				Image = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				AdvertisingImage = string.Intern(_1.ReadString());
+				AdvertisingImage = string.Intern(p1.ReadString());
 				break;
 			case 106u:
 				if (JoinPlatform_ == CommonFields.DefaultStrings)
 				{
 					JoinPlatform_ = CommonFields.TempStrings;
-					JoinPlatform_.AddEntriesFrom(_1, _repeated_JoinPlatform_codec);
+					JoinPlatform_.AddEntriesFrom(p1, _repeated_JoinPlatform_codec);
 					if (JoinPlatform_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -1036,14 +1036,14 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 				}
 				else
 				{
-					JoinPlatform_.AddEntriesFrom(_1, _repeated_JoinPlatform_codec);
+					JoinPlatform_.AddEntriesFrom(p1, _repeated_JoinPlatform_codec);
 				}
 				break;
 			case 114u:
 				if (NotOpenPlatform_ == CommonFields.DefaultStrings)
 				{
 					NotOpenPlatform_ = CommonFields.TempStrings;
-					NotOpenPlatform_.AddEntriesFrom(_1, _repeated_NotOpenPlatform_codec);
+					NotOpenPlatform_.AddEntriesFrom(p1, _repeated_NotOpenPlatform_codec);
 					if (NotOpenPlatform_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -1055,26 +1055,26 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 				}
 				else
 				{
-					NotOpenPlatform_.AddEntriesFrom(_1, _repeated_NotOpenPlatform_codec);
+					NotOpenPlatform_.AddEntriesFrom(p1, _repeated_NotOpenPlatform_codec);
 				}
 				break;
 			case 120u:
-				ActivitionType_ = (OperationalActivityActivitionType)_1.ReadEnum();
+				ActivitionType_ = (OperationalActivityActivitionType)p1.ReadEnum();
 				break;
 			case 128u:
-				ActivitionParam1 = _1.ReadInt32();
+				ActivitionParam1 = p1.ReadInt32();
 				break;
 			case 136u:
-				ActivitionParam2 = _1.ReadInt32();
+				ActivitionParam2 = p1.ReadInt32();
 				break;
 			case 144u:
-				IsResident = _1.ReadBool();
+				IsResident = p1.ReadBool();
 				break;
 			case 154u:
 				if (ResidentUnlockItem_ == CommonFields.DefaultItemInfos)
 				{
 					ResidentUnlockItem_ = CommonFields.TempItemInfos;
-					ResidentUnlockItem_.AddEntriesFrom(_1, _repeated_ResidentUnlockItem_codec);
+					ResidentUnlockItem_.AddEntriesFrom(p1, _repeated_ResidentUnlockItem_codec);
 					if (ResidentUnlockItem_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -1086,17 +1086,17 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 				}
 				else
 				{
-					ResidentUnlockItem_.AddEntriesFrom(_1, _repeated_ResidentUnlockItem_codec);
+					ResidentUnlockItem_.AddEntriesFrom(p1, _repeated_ResidentUnlockItem_codec);
 				}
 				break;
 			case 162u:
-				TitleStrKey = string.Intern(_1.ReadString());
+				TitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 170u:
-				ContentStrKey = string.Intern(_1.ReadString());
+				ContentStrKey = string.Intern(p1.ReadString());
 				break;
 			case 178u:
-				ResidentRewardStrKey = string.Intern(_1.ReadString());
+				ResidentRewardStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

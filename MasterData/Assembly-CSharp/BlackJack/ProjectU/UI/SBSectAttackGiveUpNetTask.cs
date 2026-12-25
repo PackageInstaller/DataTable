@@ -21,9 +21,9 @@ public class SBSectAttackGiveUpNetTask : NetWorkTaskBase
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnSBSectQuitChallenge(int _1)
+	private void OnSBSectQuitChallenge(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

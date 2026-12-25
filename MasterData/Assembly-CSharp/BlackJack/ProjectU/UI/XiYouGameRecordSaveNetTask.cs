@@ -6,9 +6,9 @@ public class XiYouGameRecordSaveNetTask : NetWorkTaskBase
 {
 	private int m_recordId;
 
-	public XiYouGameRecordSaveNetTask(int _1)
+	public XiYouGameRecordSaveNetTask(int p1)
 	{
-		m_recordId = _1;
+		m_recordId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -28,9 +28,9 @@ public class XiYouGameRecordSaveNetTask : NetWorkTaskBase
 		m_playerContext.EventOnXiyouGameRecordSaveAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1)
+	private void OnAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

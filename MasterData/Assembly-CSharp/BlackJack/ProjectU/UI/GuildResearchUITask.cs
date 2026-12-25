@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITask).Name)
+internal class GuildResearchUITask(string p1) : UITask(typeof(GuildResearchUITask).Name)
 {
 	private GuildResearchUIController m_mainController;
 
@@ -79,11 +79,11 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 	{
 		get
 		{
-			if (playerContext != null && playerContext.GamePlayer != null && playerContext.GamePlayer._0024mxd() != null)
+			if (playerContext != null && playerContext.GamePlayer != null && playerContext.GamePlayer._0024oyd() != null)
 			{
-				return playerContext.GamePlayer._0024mxd();
+				return playerContext.GamePlayer._0024oyd();
 			}
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBeKickoutHint), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBeKickoutHint), () =>
 			{
 				OnBackButtonClick(null);
 			});
@@ -95,12 +95,12 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartTaskAndClosePrev(UIIntent _1 = null)
+	public static void StartTaskAndClosePrev(UIIntent p1 = null)
 	{
 		if (GuildBattleMainUIUtil.IsGuildResearchValid())
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GuildResearchUITask).Name);
-			UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, null, _1: true, null, PipLineOnLoadAllResCompleted);
+			UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(GuildResearchUITask).Name);
+			UIManager.Instance.StartUITaskWithPrepare(p2, null, p3: true, null, PipLineOnLoadAllResCompleted);
 		}
 	}
 
@@ -115,11 +115,11 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 		}
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
 		if (playerContext == null || playerContext.GamePlayer == null || Guild == null)
 		{
-			_1(obj: false);
+			p2(obj: false);
 		}
 		else if (playerContext.GetCurrServerTime() >= Guild.GetTalentTodayItemNextRefreshTime())
 		{
@@ -127,34 +127,34 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 			guildResearchGetTodayItemReqNetTask.EventOnStop += (Task task) =>
 			{
 				GuildResearchGetTodayItemReqNetTask guildResearchGetTodayItemReqNetTask2 = task as GuildResearchGetTodayItemReqNetTask;
-				if (guildResearchGetTodayItemReqNetTask2.Result != 0 && _1 != null)
+				if (guildResearchGetTodayItemReqNetTask2.Result != 0 && p2 != null)
 				{
 					CommonUtility.ShowErrorCodeStringInfo(guildResearchGetTodayItemReqNetTask2.Result);
-					_1(obj: false);
+					p2(obj: false);
 				}
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj: true);
+					p2(obj: true);
 				}
 			};
 			guildResearchGetTodayItemReqNetTask.Start();
 		}
 		else
 		{
-			_1(obj: true);
+			p2(obj: true);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -167,10 +167,10 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -216,11 +216,11 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 			}
 		}
 		m_currencyType = (CurrencyType)ConfigDataLoader.Instance.GetConfigDataConfigableConst(391).Value;
-		m_guildTitle = GuildUIUtil.GetTitleByUserId(playerContext.GamePlayer._0024ojD());
+		m_guildTitle = GuildUIUtil.GetTitleByUserId(playerContext.GamePlayer._0024qkD());
 		if (Guild != null)
 		{
-			m_weekDonationItemTimes = Guild._0024FBC(playerContext.GamePlayer._0024ojD()).WeekDonationItem;
-			m_currencyTimes = Guild._0024FBC(playerContext.GamePlayer._0024ojD()).WeekDonationCrystal;
+			m_weekDonationItemTimes = Guild._0024ACC(playerContext.GamePlayer._0024qkD()).WeekDonationItem;
+			m_currencyTimes = Guild._0024ACC(playerContext.GamePlayer._0024qkD()).WeekDonationCrystal;
 		}
 	}
 
@@ -280,9 +280,9 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			string key = string.Format(s_playerSelectedTalentId, playerContext.GamePlayer._0024ojD());
+			string key = string.Format(s_playerSelectedTalentId, playerContext.GamePlayer._0024qkD());
 			int selectedId = PlayerPrefs.GetInt(key);
-			GuildResearchNodeInfo guildResearchNodeInfo = m_nodeInfos.Find((GuildResearchNodeInfo guildResearchNodeInfo2) => guildResearchNodeInfo2.m_nodeId == selectedId);
+			GuildResearchNodeInfo guildResearchNodeInfo = m_nodeInfos.Find((GuildResearchNodeInfo p1) => p1.m_nodeId == selectedId);
 			guildResearchNodeInfo = ((guildResearchNodeInfo == null) ? m_nodeInfos.get_Item(0) : guildResearchNodeInfo);
 			m_sellectNodeInfo = guildResearchNodeInfo;
 			m_mainController.UpdateCurrencyTag(ShowCurrencyType.Gold, ShowCurrencyType.Crystal, this);
@@ -301,7 +301,7 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainController.UIControllerShowOrHide(_1: true));
+			PlayUIProcess(m_mainController.UIControllerShowOrHide(p1: true));
 		}
 	}
 
@@ -310,21 +310,21 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 		base.PostUpdateView();
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayerPrefs.SetInt(string.Format(s_playerSelectedTalentId, playerContext.GamePlayer._0024ojD()), m_sellectNodeInfo.m_nodeId);
-		PlayUIProcess(m_mainController.UIControllerShowOrHide(_1: false), _1: true, delegate
+		PlayerPrefs.SetInt(string.Format(s_playerSelectedTalentId, playerContext.GamePlayer._0024qkD()), m_sellectNodeInfo.m_nodeId);
+		PlayUIProcess(m_mainController.UIControllerShowOrHide(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnDonateCrystalButtonClick(UIControllerBase _1)
+	private void OnDonateCrystalButtonClick(UIControllerBase p1)
 	{
-		if (playerContext == null || playerContext.GamePlayer == null || !GameStaticVar.gamePlayer._0024PjD(m_currencyType, m_currencyCount))
+		if (playerContext == null || playerContext.GamePlayer == null || !GameStaticVar.gamePlayer._0024RkD(m_currencyType, m_currencyCount))
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardCrystalLack), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_SelectCardCrystalLack), () =>
 			{
 				Pause();
 				StoreUITask.StartUITask(StoreId.StoreId_Recharge, null, m_currIntent);
@@ -333,20 +333,20 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 			});
 			return;
 		}
-		int _2 = 0;
-		if (m_sellectNodeInfo != null && Guild != null && Guild._0024xbC(playerContext.GamePlayer._0024ojD(), m_sellectNodeInfo.m_nodeId, _1: false, out _2))
+		int p2 = 0;
+		if (m_sellectNodeInfo != null && Guild != null && Guild._0024scC(playerContext.GamePlayer._0024qkD(), m_sellectNodeInfo.m_nodeId, p3: false, out p2))
 		{
 			int level = m_sellectNodeInfo.CurrentLevel;
-			GuildResearchDonateReqNetTask guildResearchDonateReqNetTask = new GuildResearchDonateReqNetTask(m_sellectNodeInfo.m_nodeId, _1: false);
+			GuildResearchDonateReqNetTask guildResearchDonateReqNetTask = new GuildResearchDonateReqNetTask(m_sellectNodeInfo.m_nodeId, p2: false);
 			guildResearchDonateReqNetTask.EventOnStop += (Task task) =>
 			{
 				if (task is GuildResearchDonateReqNetTask guildResearchDonateReqNetTask2)
 				{
 					if (guildResearchDonateReqNetTask2.Result == 0)
 					{
-						if (Guild != null && level < Guild._0024WbC(m_sellectNodeInfo.m_nodeId).m_level)
+						if (Guild != null && level < Guild._0024RcC(m_sellectNodeInfo.m_nodeId).m_level)
 						{
-							PlayUIProcess(m_mainController.GetItemCtrlByNodeLocation(m_sellectNodeInfo.m_configDataInfo.NodeLocation).ActivateEffectUIProcess(), _1: true, delegate
+							PlayUIProcess(m_mainController.GetItemCtrlByNodeLocation(m_sellectNodeInfo.m_configDataInfo.NodeLocation).ActivateEffectUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 							{
 								StartUpdatePipeLine();
 							});
@@ -371,30 +371,30 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 		}
 		else
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 		}
 	}
 
-	private void OnDonateItemButtonClick(UIControllerBase _1)
+	private void OnDonateItemButtonClick(UIControllerBase p1)
 	{
-		if (playerContext == null || playerContext.GamePlayer == null || playerContext.GamePlayer._0024Qtd(m_weekDonationItem.ID, m_weekDonationItem.ItemType) < m_weekDonationItemNum)
+		if (playerContext == null || playerContext.GamePlayer == null || playerContext.GamePlayer._0024Sud(m_weekDonationItem.ID, m_weekDonationItem.ItemType) < m_weekDonationItemNum)
 		{
 			return;
 		}
-		int _2 = 0;
-		if (m_sellectNodeInfo != null && Guild != null && Guild._0024xbC(playerContext.GamePlayer._0024ojD(), m_sellectNodeInfo.m_nodeId, _1: true, out _2))
+		int p2 = 0;
+		if (m_sellectNodeInfo != null && Guild != null && Guild._0024scC(playerContext.GamePlayer._0024qkD(), m_sellectNodeInfo.m_nodeId, p3: true, out p2))
 		{
 			int level = m_sellectNodeInfo.CurrentLevel;
-			GuildResearchDonateReqNetTask guildResearchDonateReqNetTask = new GuildResearchDonateReqNetTask(m_sellectNodeInfo.m_nodeId, _1: true);
+			GuildResearchDonateReqNetTask guildResearchDonateReqNetTask = new GuildResearchDonateReqNetTask(m_sellectNodeInfo.m_nodeId, p2: true);
 			guildResearchDonateReqNetTask.EventOnStop += (Task task) =>
 			{
 				if (task is GuildResearchDonateReqNetTask guildResearchDonateReqNetTask2)
 				{
 					if (guildResearchDonateReqNetTask2.Result == 0)
 					{
-						if (Guild != null && level < Guild._0024WbC(m_sellectNodeInfo.m_nodeId).m_level)
+						if (Guild != null && level < Guild._0024RcC(m_sellectNodeInfo.m_nodeId).m_level)
 						{
-							PlayUIProcess(m_mainController.GetItemCtrlByNodeLocation(m_sellectNodeInfo.m_configDataInfo.NodeLocation).ActivateEffectUIProcess(), _1: true, delegate
+							PlayUIProcess(m_mainController.GetItemCtrlByNodeLocation(m_sellectNodeInfo.m_configDataInfo.NodeLocation).ActivateEffectUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 							{
 								StartUpdatePipeLine();
 							});
@@ -419,24 +419,24 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 		}
 		else
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 		}
 	}
 
-	private void OnItemNodeClick(GuildResearchSkillTreeItemUIController _1)
+	private void OnItemNodeClick(GuildResearchSkillTreeItemUIController p1)
 	{
-		m_sellectNodeInfo = _1.NodeInfo;
+		m_sellectNodeInfo = p1.NodeInfo;
 		StartUpdatePipeLine(m_currIntent);
 	}
 
-	private void OnRecommendItemButtonClick(UIControllerBase _1)
+	private void OnRecommendItemButtonClick(UIControllerBase p1)
 	{
 		if (m_sellectNodeInfo.m_isRecommend)
 		{
-			int _2 = 0;
-			if (Guild != null && !Guild._0024YbC(playerContext.GamePlayer._0024ojD(), out _2))
+			int p2 = 0;
+			if (Guild != null && !Guild._0024TcC(playerContext.GamePlayer._0024qkD(), out p2))
 			{
-				Debug.LogError("RecommendItemButtonClick check canCancelTalentRecommendation error : " + _2);
+				Debug.LogError("RecommendItemButtonClick check canCancelTalentRecommendation error : " + p2);
 				return;
 			}
 			GuildResearchCancelRecommendationReqNetTask guildResearchCancelRecommendationReqNetTask = new GuildResearchCancelRecommendationReqNetTask();
@@ -450,10 +450,10 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 			guildResearchCancelRecommendationReqNetTask.Start();
 			return;
 		}
-		int _3 = 0;
-		if (Guild != null && !Guild._0024ybC(playerContext.GamePlayer._0024ojD(), m_sellectNodeInfo.m_nodeId, out _3))
+		int p3 = 0;
+		if (Guild != null && !Guild._0024tcC(playerContext.GamePlayer._0024qkD(), m_sellectNodeInfo.m_nodeId, out p3))
 		{
-			Debug.LogError("RecommendItemButtonClick check canSetTalentRecommendation error : " + _3);
+			Debug.LogError("RecommendItemButtonClick check canSetTalentRecommendation error : " + p3);
 			return;
 		}
 		GuildResearchRecommendationReqNetTask guildResearchRecommendationReqNetTask = new GuildResearchRecommendationReqNetTask(m_sellectNodeInfo.m_nodeId);
@@ -467,9 +467,9 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 		guildResearchRecommendationReqNetTask.Start();
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void AddUIEventListener()
@@ -503,16 +503,16 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 
 	private void GetCurrentPlayerDonationInformation()
 	{
-		int num = 1;
+		int p = 1;
 		foreach (KeyValuePair<int, ConfigDataGuildDonation> item in ConfigDataLoader.Instance.GetAllConfigDataGuildDonation())
 		{
-			if (item.Value.ID >= playerContext.GamePlayer._0024uiD())
+			if (item.Value.ID >= playerContext.GamePlayer._0024wjD())
 			{
 				break;
 			}
-			num = item.Value.ID;
+			p = item.Value.ID;
 		}
-		ConfigDataGuildDonation configDataGuildDonation = ConfigDataLoader.Instance.GetConfigDataGuildDonation(num);
+		ConfigDataGuildDonation configDataGuildDonation = ConfigDataLoader.Instance.GetConfigDataGuildDonation(p);
 		if (Guild == null)
 		{
 			return;
@@ -525,7 +525,7 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 				m_weekDonationItem = ConfigDataLoader.Instance.GetConfigDataItemInfo(getExp.ItemID);
 				m_weekDonationItemGetExperience = getExp.Experience;
 				m_weekDonationItemNum = getExp.Consume;
-				m_weekDonationItemProcessedNum = playerContext.GamePlayer._0024Qtd(m_weekDonationItem.ID, m_weekDonationItem.ItemType);
+				m_weekDonationItemProcessedNum = playerContext.GamePlayer._0024Sud(m_weekDonationItem.ID, m_weekDonationItem.ItemType);
 				m_weekDonationItemMaxTimes = ConfigDataLoader.Instance.GetConfigDataConfigableConst(395).Value;
 				break;
 			}
@@ -534,6 +534,6 @@ internal class GuildResearchUITask(string _1) : UITask(typeof(GuildResearchUITas
 		m_currencyCount = ConfigDataLoader.Instance.GetConfigDataConfigableConst(392).Value;
 		m_currencyGetExperience = ConfigDataLoader.Instance.GetConfigDataConfigableConst(393).Value;
 		m_currencyMaxTimes = ConfigDataLoader.Instance.GetConfigDataConfigableConst(394).Value;
-		m_currencyProcessedNum = playerContext.GamePlayer._0024ajD(m_currencyType);
+		m_currencyProcessedNum = playerContext.GamePlayer._0024ckD(m_currencyType);
 	}
 }

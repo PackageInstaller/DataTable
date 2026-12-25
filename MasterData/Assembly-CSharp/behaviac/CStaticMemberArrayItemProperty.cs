@@ -2,28 +2,28 @@ namespace behaviac;
 
 public class CStaticMemberArrayItemProperty<T> : CProperty<T>
 {
-	public delegate void SetFunctionPointer(T _1, int _1);
+	public delegate void SetFunctionPointer(T p1, int p2);
 
-	public delegate T GetFunctionPointer(int _1);
+	public delegate T GetFunctionPointer(int p1);
 
 	private SetFunctionPointer _0024Kb;
 
 	private GetFunctionPointer _0024lb;
 
-	public CStaticMemberArrayItemProperty(string _1, SetFunctionPointer _1, GetFunctionPointer _1)
-		: base(_1)
+	public CStaticMemberArrayItemProperty(string p1, SetFunctionPointer p2, GetFunctionPointer p3)
+		: base(p1)
 	{
-		_0024Kb = _1;
-		_0024lb = _1;
+		_0024Kb = p2;
+		_0024lb = p3;
 	}
 
-	public override T _0024vyc(Agent _1, int _1)
+	public override T _0024qzc(Agent p1, int p2)
 	{
-		return _0024lb(_1);
+		return _0024lb(p2);
 	}
 
-	public override void _0024uyc(Agent _1, T _1, int _1)
+	public override void _0024pzc(Agent p1, T p2, int p3)
 	{
-		_0024Kb(_1, _1);
+		_0024Kb(p2, p3);
 	}
 }

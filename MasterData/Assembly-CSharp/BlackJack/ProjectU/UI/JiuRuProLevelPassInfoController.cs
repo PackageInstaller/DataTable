@@ -42,18 +42,18 @@ public class JiuRuProLevelPassInfoController : UIControllerBase
 		m_closeButton.onClick.AddListener(OnCloseButtonClick);
 	}
 
-	public void Show(UserSummary _1, List<CharSimpleInfo> _1, GameObject _1)
+	public void Show(UserSummary p1, List<CharSimpleInfo> p2, GameObject p3)
 	{
-		m_userSummary = _1;
+		m_userSummary = p1;
 		m_state.SetToUIStateExtra("Show");
 		m_heroImgItems.ClearItem();
-		foreach (CharSimpleInfo item in _1)
+		foreach (CharSimpleInfo item in p2)
 		{
 			JiuRuProLevelPassIconInfo jiuRuProLevelPassIconInfo = m_heroImgItems.CreateItem();
 			jiuRuProLevelPassIconInfo.SetItemInfo(item);
 			jiuRuProLevelPassIconInfo.ActionOnPassHeroIconClick = OnHeroIconClick;
 		}
-		m_posComp.AdjustPosition(_1);
+		m_posComp.AdjustPosition(p3);
 	}
 
 	public void Hide()
@@ -75,11 +75,11 @@ public class JiuRuProLevelPassInfoController : UIControllerBase
 		return false;
 	}
 
-	private void OnHeroIconClick(CharSimpleInfo _1)
+	private void OnHeroIconClick(CharSimpleInfo p1)
 	{
 		if (ActionOnPassHeroIconClick != null)
 		{
-			ActionOnPassHeroIconClick(m_userSummary, _1);
+			ActionOnPassHeroIconClick(m_userSummary, p1);
 		}
 	}
 

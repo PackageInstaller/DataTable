@@ -8,25 +8,25 @@ namespace BlackJack.ProjectU.UI;
 
 public static class JiuRuCompanionUtils
 {
-	public static bool IsOpen(bool _1 = false)
+	public static bool IsOpen(bool p1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_JiuruCompanion, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_JiuruCompanion, out var _))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_JiuruCompanion);
 			}
 			result = false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_JiuRuCompanion, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_JiuRuCompanion, p1))
 		{
 			result = false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_JiuruCompanion);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_JiuruCompanion);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024kke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
@@ -35,12 +35,12 @@ public static class JiuRuCompanionUtils
 		return result;
 	}
 
-	public static List<ConfigDataJiuruCompanionDifficultyInfo> GetGradeDifficultyInfoList(int _1)
+	public static List<ConfigDataJiuruCompanionDifficultyInfo> GetGradeDifficultyInfoList(int p1)
 	{
 		List<ConfigDataJiuruCompanionDifficultyInfo> list = new List<ConfigDataJiuruCompanionDifficultyInfo>();
 		foreach (KeyValuePair<int, ConfigDataJiuruCompanionDifficultyInfo> item in ConfigDataLoader.Instance.GetAllConfigDataJiuruCompanionDifficultyInfo())
 		{
-			if (item.Value.GradeId == _1)
+			if (item.Value.GradeId == p1)
 			{
 				list.Add(item.Value);
 			}
@@ -49,10 +49,10 @@ public static class JiuRuCompanionUtils
 		return list;
 	}
 
-	public static List<int> GetVisibleAffixIdList(List<int> _1)
+	public static List<int> GetVisibleAffixIdList(List<int> p1)
 	{
 		List<int> list = new List<int>();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataJiuruCompanionAffixInfo configDataJiuruCompanionAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionAffixInfo(item);
 			if (configDataJiuruCompanionAffixInfo != null && configDataJiuruCompanionAffixInfo.ParamList != null && configDataJiuruCompanionAffixInfo.ParamList.Count > 0 && configDataJiuruCompanionAffixInfo.Visible)

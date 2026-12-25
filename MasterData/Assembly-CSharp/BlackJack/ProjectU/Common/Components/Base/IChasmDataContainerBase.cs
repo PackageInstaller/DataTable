@@ -2,11 +2,11 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IChasmDataContainerBase
 {
-	bool _0024Nve(int _1, int _1);
+	bool _0024CWe(int p1, int p2);
 
-	void _0024ove(int _1, int _1);
+	void _0024dWe(int p1, int p2);
 
-	SelfChasmInfo _0024Ove(int _1);
+	SelfChasmInfo _0024DWe(int p1);
 
-	void _0024pve();
+	void _0024eWe();
 }

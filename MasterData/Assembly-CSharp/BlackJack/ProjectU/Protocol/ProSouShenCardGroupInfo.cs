@@ -183,21 +183,21 @@ public sealed class ProSouShenCardGroupInfo : IMessage<ProSouShenCardGroupInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenCardGroupInfo(ProSouShenCardGroupInfo _1)
+	public ProSouShenCardGroupInfo(ProSouShenCardGroupInfo p1)
 		: this()
 	{
-		GroupId_ = _1.GroupId_;
-		GroupName_ = _1.GroupName_;
-		MonsterRefinerId_ = _1.MonsterRefinerId_;
-		CharacterCards_ = _1.CharacterCards_.Clone();
-		MonsterCardIds_ = _1.MonsterCardIds_.Clone();
-		SpellCardIds_ = _1.SpellCardIds_.Clone();
-		SortId_ = _1.SortId_;
-		IsFixedCardSequence_ = _1.IsFixedCardSequence_;
-		MonsterRefinerSkinId_ = _1.MonsterRefinerSkinId_;
-		MonsterRefinerSkillIds_ = _1.MonsterRefinerSkillIds_.Clone();
-		ReplaceMonsterRefinerId_ = _1.ReplaceMonsterRefinerId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GroupId_ = p1.GroupId_;
+		GroupName_ = p1.GroupName_;
+		MonsterRefinerId_ = p1.MonsterRefinerId_;
+		CharacterCards_ = p1.CharacterCards_.Clone();
+		MonsterCardIds_ = p1.MonsterCardIds_.Clone();
+		SpellCardIds_ = p1.SpellCardIds_.Clone();
+		SortId_ = p1.SortId_;
+		IsFixedCardSequence_ = p1.IsFixedCardSequence_;
+		MonsterRefinerSkinId_ = p1.MonsterRefinerSkinId_;
+		MonsterRefinerSkillIds_ = p1.MonsterRefinerSkillIds_.Clone();
+		ReplaceMonsterRefinerId_ = p1.ReplaceMonsterRefinerId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,67 +207,67 @@ public sealed class ProSouShenCardGroupInfo : IMessage<ProSouShenCardGroupInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenCardGroupInfo);
+		return Equals(p1 as ProSouShenCardGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenCardGroupInfo _1)
+	public bool Equals(ProSouShenCardGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (GroupName != _1.GroupName)
+		if (GroupName != p1.GroupName)
 		{
 			return false;
 		}
-		if (MonsterRefinerId != _1.MonsterRefinerId)
+		if (MonsterRefinerId != p1.MonsterRefinerId)
 		{
 			return false;
 		}
-		if (!CharacterCards_.Equals(_1.CharacterCards_))
+		if (!CharacterCards_.Equals(p1.CharacterCards_))
 		{
 			return false;
 		}
-		if (!MonsterCardIds_.Equals(_1.MonsterCardIds_))
+		if (!MonsterCardIds_.Equals(p1.MonsterCardIds_))
 		{
 			return false;
 		}
-		if (!SpellCardIds_.Equals(_1.SpellCardIds_))
+		if (!SpellCardIds_.Equals(p1.SpellCardIds_))
 		{
 			return false;
 		}
-		if (SortId != _1.SortId)
+		if (SortId != p1.SortId)
 		{
 			return false;
 		}
-		if (IsFixedCardSequence != _1.IsFixedCardSequence)
+		if (IsFixedCardSequence != p1.IsFixedCardSequence)
 		{
 			return false;
 		}
-		if (MonsterRefinerSkinId != _1.MonsterRefinerSkinId)
+		if (MonsterRefinerSkinId != p1.MonsterRefinerSkinId)
 		{
 			return false;
 		}
-		if (!MonsterRefinerSkillIds_.Equals(_1.MonsterRefinerSkillIds_))
+		if (!MonsterRefinerSkillIds_.Equals(p1.MonsterRefinerSkillIds_))
 		{
 			return false;
 		}
-		if (ReplaceMonsterRefinerId != _1.ReplaceMonsterRefinerId)
+		if (ReplaceMonsterRefinerId != p1.ReplaceMonsterRefinerId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -320,50 +320,50 @@ public sealed class ProSouShenCardGroupInfo : IMessage<ProSouShenCardGroupInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GroupId);
 		}
 		if (GroupName.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(GroupName);
+			p1.WriteRawTag(18);
+			p1.WriteString(GroupName);
 		}
 		if (MonsterRefinerId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MonsterRefinerId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MonsterRefinerId);
 		}
-		CharacterCards_.WriteTo(_1, _repeated_CharacterCards_codec);
-		MonsterCardIds_.WriteTo(_1, _repeated_MonsterCardIds_codec);
-		SpellCardIds_.WriteTo(_1, _repeated_SpellCardIds_codec);
+		CharacterCards_.WriteTo(p1, _repeated_CharacterCards_codec);
+		MonsterCardIds_.WriteTo(p1, _repeated_MonsterCardIds_codec);
+		SpellCardIds_.WriteTo(p1, _repeated_SpellCardIds_codec);
 		if (SortId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(SortId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(SortId);
 		}
 		if (IsFixedCardSequence)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(IsFixedCardSequence);
+			p1.WriteRawTag(64);
+			p1.WriteBool(IsFixedCardSequence);
 		}
 		if (MonsterRefinerSkinId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(MonsterRefinerSkinId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(MonsterRefinerSkinId);
 		}
-		MonsterRefinerSkillIds_.WriteTo(_1, _repeated_MonsterRefinerSkillIds_codec);
+		MonsterRefinerSkillIds_.WriteTo(p1, _repeated_MonsterRefinerSkillIds_codec);
 		if (ReplaceMonsterRefinerId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(ReplaceMonsterRefinerId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(ReplaceMonsterRefinerId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -411,90 +411,90 @@ public sealed class ProSouShenCardGroupInfo : IMessage<ProSouShenCardGroupInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenCardGroupInfo _1)
+	public void MergeFrom(ProSouShenCardGroupInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GroupId != 0)
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			if (_1.GroupName.Length != 0)
+			if (p1.GroupName.Length != 0)
 			{
-				GroupName = _1.GroupName;
+				GroupName = p1.GroupName;
 			}
-			if (_1.MonsterRefinerId != 0)
+			if (p1.MonsterRefinerId != 0)
 			{
-				MonsterRefinerId = _1.MonsterRefinerId;
+				MonsterRefinerId = p1.MonsterRefinerId;
 			}
-			CharacterCards_.Add(_1.CharacterCards_);
-			MonsterCardIds_.Add(_1.MonsterCardIds_);
-			SpellCardIds_.Add(_1.SpellCardIds_);
-			if (_1.SortId != 0)
+			CharacterCards_.Add(p1.CharacterCards_);
+			MonsterCardIds_.Add(p1.MonsterCardIds_);
+			SpellCardIds_.Add(p1.SpellCardIds_);
+			if (p1.SortId != 0)
 			{
-				SortId = _1.SortId;
+				SortId = p1.SortId;
 			}
-			if (_1.IsFixedCardSequence)
+			if (p1.IsFixedCardSequence)
 			{
-				IsFixedCardSequence = _1.IsFixedCardSequence;
+				IsFixedCardSequence = p1.IsFixedCardSequence;
 			}
-			if (_1.MonsterRefinerSkinId != 0)
+			if (p1.MonsterRefinerSkinId != 0)
 			{
-				MonsterRefinerSkinId = _1.MonsterRefinerSkinId;
+				MonsterRefinerSkinId = p1.MonsterRefinerSkinId;
 			}
-			MonsterRefinerSkillIds_.Add(_1.MonsterRefinerSkillIds_);
-			if (_1.ReplaceMonsterRefinerId != 0)
+			MonsterRefinerSkillIds_.Add(p1.MonsterRefinerSkillIds_);
+			if (p1.ReplaceMonsterRefinerId != 0)
 			{
-				ReplaceMonsterRefinerId = _1.ReplaceMonsterRefinerId;
+				ReplaceMonsterRefinerId = p1.ReplaceMonsterRefinerId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 18u:
-				GroupName = _1.ReadString();
+				GroupName = p1.ReadString();
 				break;
 			case 24u:
-				MonsterRefinerId = _1.ReadInt32();
+				MonsterRefinerId = p1.ReadInt32();
 				break;
 			case 34u:
-				CharacterCards_.AddEntriesFrom(_1, _repeated_CharacterCards_codec);
+				CharacterCards_.AddEntriesFrom(p1, _repeated_CharacterCards_codec);
 				break;
 			case 42u:
-				MonsterCardIds_.AddEntriesFrom(_1, _repeated_MonsterCardIds_codec);
+				MonsterCardIds_.AddEntriesFrom(p1, _repeated_MonsterCardIds_codec);
 				break;
 			case 50u:
-				SpellCardIds_.AddEntriesFrom(_1, _repeated_SpellCardIds_codec);
+				SpellCardIds_.AddEntriesFrom(p1, _repeated_SpellCardIds_codec);
 				break;
 			case 56u:
-				SortId = _1.ReadInt32();
+				SortId = p1.ReadInt32();
 				break;
 			case 64u:
-				IsFixedCardSequence = _1.ReadBool();
+				IsFixedCardSequence = p1.ReadBool();
 				break;
 			case 72u:
-				MonsterRefinerSkinId = _1.ReadInt32();
+				MonsterRefinerSkinId = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
-				MonsterRefinerSkillIds_.AddEntriesFrom(_1, _repeated_MonsterRefinerSkillIds_codec);
+				MonsterRefinerSkillIds_.AddEntriesFrom(p1, _repeated_MonsterRefinerSkillIds_codec);
 				break;
 			case 88u:
-				ReplaceMonsterRefinerId = _1.ReadInt32();
+				ReplaceMonsterRefinerId = p1.ReadInt32();
 				break;
 			}
 		}

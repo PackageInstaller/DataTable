@@ -78,13 +78,13 @@ public sealed class InnerForceRefinedStartAck : IMessage<InnerForceRefinedStartA
 	}
 
 	[DebuggerNonUserCode]
-	public InnerForceRefinedStartAck(InnerForceRefinedStartAck _1)
+	public InnerForceRefinedStartAck(InnerForceRefinedStartAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CharacterId_ = _1.CharacterId_;
-		RefinedInfo_ = ((_1.RefinedInfo_ != null) ? _1.RefinedInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CharacterId_ = p1.CharacterId_;
+		RefinedInfo_ = ((p1.RefinedInfo_ != null) ? p1.RefinedInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class InnerForceRefinedStartAck : IMessage<InnerForceRefinedStartA
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as InnerForceRefinedStartAck);
+		return Equals(p1 as InnerForceRefinedStartAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(InnerForceRefinedStartAck _1)
+	public bool Equals(InnerForceRefinedStartAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (!object.Equals(RefinedInfo, _1.RefinedInfo))
+		if (!object.Equals(RefinedInfo, p1.RefinedInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class InnerForceRefinedStartAck : IMessage<InnerForceRefinedStartA
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CharacterId);
 		}
 		if (RefinedInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(RefinedInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(RefinedInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class InnerForceRefinedStartAck : IMessage<InnerForceRefinedStartA
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(InnerForceRefinedStartAck _1)
+	public void MergeFrom(InnerForceRefinedStartAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.CharacterId != 0)
+		if (p1.CharacterId != 0)
 		{
-			CharacterId = _1.CharacterId;
+			CharacterId = p1.CharacterId;
 		}
-		if (_1.RefinedInfo_ != null)
+		if (p1.RefinedInfo_ != null)
 		{
 			if (RefinedInfo_ == null)
 			{
 				RefinedInfo_ = new ProInnerForceRefinedInfo();
 			}
-			RefinedInfo.MergeFrom(_1.RefinedInfo);
+			RefinedInfo.MergeFrom(p1.RefinedInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 26u:
 				if (RefinedInfo_ == null)
 				{
 					RefinedInfo_ = new ProInnerForceRefinedInfo();
 				}
-				_1.ReadMessage(RefinedInfo_);
+				p1.ReadMessage(RefinedInfo_);
 				break;
 			}
 		}

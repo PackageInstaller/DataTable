@@ -19,30 +19,30 @@ public class BattleActorHuanShouDetailUIController : BattleActorDetailUIControll
 	[AutoBind("./Main/Base/BloodGroup/ActionPoint/HpValueText", AutoBindAttribute.InitState.NotInit, false)]
 	protected Text m_actionPointText;
 
-	public static BattleActorHuanShouDetailUIController CreateUIController(Transform _1)
+	public static BattleActorHuanShouDetailUIController CreateUIController(Transform p1)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleSBVBeastPrefab/BeastActorDetailUIPrefab.prefab"), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleSBVBeastPrefab/BeastActorDetailUIPrefab.prefab"), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		return GameObjectUtility.AddControllerToGameObject<BattleActorHuanShouDetailUIController>(gameObject);
 	}
 
-	public override void UpdateAndShowActorDetailUI(BattleActorInfo _1)
+	public override void UpdateAndShowActorDetailUI(BattleActorInfo p1)
 	{
-		base.UpdateAndShowActorDetailUI(_1);
-		if (_1 != null)
+		base.UpdateAndShowActorDetailUI(p1);
+		if (p1 != null)
 		{
-			if (_1.BattleActor is BattleActorHuanShou battleActorHuanShou)
+			if (p1.BattleActor is BattleActorHuanShou battleActorHuanShou)
 			{
 				int num = battleActorHuanShou._0024Kj();
 				int num2 = battleActorHuanShou._0024kj();
 				m_actionPointBar.fillAmount = (float)num2 * 1f / (float)num;
 				m_actionPointText.text = num2 + "/" + num;
-				m_actionPointRoot.SetActiveSafely(_1: true);
+				m_actionPointRoot.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_actionPointRoot.SetActiveSafely(_1: false);
+				m_actionPointRoot.SetActiveSafely(p2: false);
 			}
 		}
 	}

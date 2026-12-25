@@ -53,25 +53,25 @@ public class PeakArenaSeasonDataHeroSortPanelUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_closeBtn.AddClickListener(CloseUI);
 		m_orderBtn.AddClickListener(OnOrderBtnClick);
-		SetToggleValueChangedListener("m_levelToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_levelToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, SeasonDataHeroSortType.Lv);
+			OnSelectSortType(p2, SeasonDataHeroSortType.Lv);
 		});
-		SetToggleValueChangedListener("m_professionToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_professionToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, SeasonDataHeroSortType.Professsion);
+			OnSelectSortType(p2, SeasonDataHeroSortType.Professsion);
 		});
-		SetToggleValueChangedListener("m_zodiacToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_zodiacToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, SeasonDataHeroSortType.Property);
+			OnSelectSortType(p2, SeasonDataHeroSortType.Property);
 		});
-		SetToggleValueChangedListener("m_battleTimesToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_battleTimesToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, SeasonDataHeroSortType.battleTimes);
+			OnSelectSortType(p2, SeasonDataHeroSortType.battleTimes);
 		});
-		SetToggleValueChangedListener("m_winToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_winToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, SeasonDataHeroSortType.win);
+			OnSelectSortType(p2, SeasonDataHeroSortType.win);
 		});
 	}
 
@@ -90,9 +90,9 @@ public class PeakArenaSeasonDataHeroSortPanelUIController : UIControllerBase
 	private void OnOrderBtnClick()
 	{
 		IsAscend = -IsAscend;
-		m_orderBtnUIState.SetToUIStateExtra((IsAscend > 0) ? "Down" : "Up", _1: false, _1: true, (bool flag) =>
+		m_orderBtnUIState.SetToUIStateExtra((IsAscend > 0) ? "Down" : "Up", p2: false, p3: true, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				ActionOnChooseCharacterSortType?.Invoke(SortType, IsAscend);
 				CloseUI();
@@ -100,25 +100,25 @@ public class PeakArenaSeasonDataHeroSortPanelUIController : UIControllerBase
 		});
 	}
 
-	private void OnSelectSortType(bool _1, SeasonDataHeroSortType _1)
+	private void OnSelectSortType(bool p1, SeasonDataHeroSortType p2)
 	{
-		if (_1 && SortType != _1)
+		if (p1 && SortType != p2)
 		{
-			SortType = _1;
-			UpdateSortToggle(_1);
-			ActionOnChooseCharacterSortType?.Invoke(_1, IsAscend);
+			SortType = p2;
+			UpdateSortToggle(p2);
+			ActionOnChooseCharacterSortType?.Invoke(p2, IsAscend);
 			CloseUI();
 		}
 	}
 
-	public void UpdateSortToggle(SeasonDataHeroSortType _1)
+	public void UpdateSortToggle(SeasonDataHeroSortType p1)
 	{
 		m_levelToggle.ResetOffColor();
 		m_professionToggle.ResetOffColor();
 		m_zodiacToggle.ResetOffColor();
 		m_battleTimesToggle.ResetOffColor();
 		m_winToggle.ResetOffColor();
-		switch (_1)
+		switch (p1)
 		{
 		case SeasonDataHeroSortType.Lv:
 			m_levelToggle.isOn = true;

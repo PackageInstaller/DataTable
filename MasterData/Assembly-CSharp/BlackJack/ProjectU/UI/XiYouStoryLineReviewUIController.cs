@@ -45,13 +45,13 @@ public class XiYouStoryLineReviewUIController : UIControllerBase
 		m_closeBtn.AddClickListener(OnCloseBtnClick);
 	}
 
-	public void ShowUI(IEnumerable<ConfigDataUnrealSeaLineExtInfo> _1, bool _1 = true)
+	public void ShowUI(IEnumerable<ConfigDataUnrealSeaLineExtInfo> p1, bool p2 = true)
 	{
 		m_itemGroupPool.Deactive();
 		m_itemPool.Deactive();
-		foreach (ConfigDataUnrealSeaLineExtInfo item in _1)
+		foreach (ConfigDataUnrealSeaLineExtInfo item in p1)
 		{
-			bool flag = item.LineSections.Any((LineSectionInfo lineSectionInfo) => GameStaticVar.gamePlayer._0024yzD(lineSectionInfo.SectionType, lineSectionInfo.SectionId));
+			bool flag = item.LineSections.Any((LineSectionInfo lineSectionInfo) => GameStaticVar.gamePlayer._0024aAe(lineSectionInfo.SectionType, lineSectionInfo.SectionId));
 			XiYouStoryLineReviewItemGroupController itemGroupCtrl = m_itemGroupPool.Allocate();
 			itemGroupCtrl.FillInfo(item.ID, flag);
 			itemGroupCtrl.transform.SetAsLastSibling();
@@ -63,9 +63,9 @@ public class XiYouStoryLineReviewUIController : UIControllerBase
 				{
 					XiYouStoryLineReviewItemController xiYouStoryLineReviewItemController = m_itemPool.Allocate();
 					xiYouStoryLineReviewItemController.FillInfo(lineSection);
-					xiYouStoryLineReviewItemController.ActionOnGotoBtnClick = (LineSectionInfo lineSectionInfo) =>
+					xiYouStoryLineReviewItemController.ActionOnGotoBtnClick = (LineSectionInfo p3) =>
 					{
-						OnGotoBtnClick(unrealSeaConf, lineSectionInfo);
+						OnGotoBtnClick(unrealSeaConf, p3);
 					};
 					sectionCtrls.Add(xiYouStoryLineReviewItemController);
 					xiYouStoryLineReviewItemController.transform.SetAsLastSibling();
@@ -84,7 +84,7 @@ public class XiYouStoryLineReviewUIController : UIControllerBase
 				itemGroupCtrl.SwitchUnfoldState(flag2);
 			};
 		}
-		if (_1)
+		if (p2)
 		{
 			m_mainState.SetToUIStateExtra("Show");
 		}
@@ -94,13 +94,13 @@ public class XiYouStoryLineReviewUIController : UIControllerBase
 		}
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -113,27 +113,27 @@ public class XiYouStoryLineReviewUIController : UIControllerBase
 		}
 	}
 
-	private void OnChapterUnfold(IEnumerable<XiYouStoryLineReviewItemController> _1)
+	private void OnChapterUnfold(IEnumerable<XiYouStoryLineReviewItemController> p1)
 	{
-		foreach (XiYouStoryLineReviewItemController item in _1)
+		foreach (XiYouStoryLineReviewItemController item in p1)
 		{
-			item.gameObject.SetActiveSafely(_1: true);
+			item.gameObject.SetActiveSafely(p2: true);
 		}
 	}
 
-	private void OnChapterFold(IEnumerable<XiYouStoryLineReviewItemController> _1)
+	private void OnChapterFold(IEnumerable<XiYouStoryLineReviewItemController> p1)
 	{
-		foreach (XiYouStoryLineReviewItemController item in _1)
+		foreach (XiYouStoryLineReviewItemController item in p1)
 		{
-			item.gameObject.SetActiveSafely(_1: false);
+			item.gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnGotoBtnClick(ConfigDataUnrealSeaInfo _1, LineSectionInfo _1)
+	private void OnGotoBtnClick(ConfigDataUnrealSeaInfo p1, LineSectionInfo p2)
 	{
 		if (ActionOnReviewBtnClick != null)
 		{
-			ActionOnReviewBtnClick(_1, _1);
+			ActionOnReviewBtnClick(p1, p2);
 		}
 	}
 }

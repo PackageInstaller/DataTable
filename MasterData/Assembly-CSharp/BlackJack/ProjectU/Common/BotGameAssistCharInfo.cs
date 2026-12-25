@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameAssistCharInfo
 {
 	[CompilerGenerated]
-	private string _0024pbA;
+	private string _0024hBA;
 
 	[CompilerGenerated]
-	private CharInstanceInfo _0024PbA;
+	private CharInstanceInfo _0024HBA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024pbA;
+			return _0024hBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pbA = value;
+			_0024hBA = value;
 		}
 	}
 
@@ -29,46 +29,46 @@ public class BotGameAssistCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PbA;
+			return _0024HBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PbA = value;
+			_0024HBA = value;
 		}
 	}
 
-	public static bool _0024Yfb(string _1, out string _1, out int _1)
+	public static bool _0024Egb(string p1, out string p2, out int p3)
 	{
-		_1 = "";
-		_1 = 0;
-		if (string.IsNullOrEmpty(_1))
+		p2 = "";
+		p3 = 0;
+		if (string.IsNullOrEmpty(p1))
 		{
 			return false;
 		}
-		string[] array = _1.Split('_');
+		string[] array = p1.Split('_');
 		if (array.Length != 2)
 		{
 			return false;
 		}
-		_1 = array[0];
-		if (string.IsNullOrEmpty(_1))
+		p2 = array[0];
+		if (string.IsNullOrEmpty(p2))
 		{
 			return false;
 		}
-		if (!int.TryParse(array[1], out _1) || _1 <= 0)
+		if (!int.TryParse(array[1], out p3) || p3 <= 0)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public string _0024zfb()
+	public string _0024fgb()
 	{
-		return $"{UserId}_{_0024Zfb()}";
+		return $"{UserId}_{_0024Fgb()}";
 	}
 
-	public int _0024Zfb()
+	public int _0024Fgb()
 	{
 		return CharInfo.m_charId;
 	}

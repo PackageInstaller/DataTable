@@ -5,43 +5,43 @@ namespace BlackJack.ProjectU.Common;
 public class GameSessionControllerBasicInfo
 {
 	[CompilerGenerated]
-	private ControllerId _0024JhA;
+	private ControllerId _0024BHA;
 
 	[CompilerGenerated]
-	private string _0024khA;
+	private string _0024cHA;
 
 	[CompilerGenerated]
-	private int _0024KhA;
+	private int _0024CHA;
 
 	[CompilerGenerated]
-	private string _0024lhA;
+	private string _0024dHA;
 
 	[CompilerGenerated]
-	private long _0024LhA;
+	private long _0024DHA;
 
 	[CompilerGenerated]
-	private long _0024mhA;
+	private long _0024eHA;
 
 	[CompilerGenerated]
-	private int _0024MhA;
+	private int _0024EHA;
 
 	[CompilerGenerated]
-	private bool _0024nhA;
+	private bool _0024fHA;
 
 	[CompilerGenerated]
-	private int _0024NhA;
+	private int _0024FHA;
 
 	public ControllerId ControllerId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024JhA;
+			return _0024BHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JhA = value;
+			_0024BHA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class GameSessionControllerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024khA;
+			return _0024cHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024khA = value;
+			_0024cHA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class GameSessionControllerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KhA;
+			return _0024CHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KhA = value;
+			_0024CHA = value;
 		}
 	}
 
@@ -78,12 +78,12 @@ public class GameSessionControllerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lhA;
+			return _0024dHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lhA = value;
+			_0024dHA = value;
 		}
 	}
 
@@ -92,12 +92,12 @@ public class GameSessionControllerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LhA;
+			return _0024DHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LhA = value;
+			_0024DHA = value;
 		}
 	}
 
@@ -106,12 +106,12 @@ public class GameSessionControllerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mhA;
+			return _0024eHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mhA = value;
+			_0024eHA = value;
 		}
 	}
 
@@ -120,12 +120,12 @@ public class GameSessionControllerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MhA;
+			return _0024EHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MhA = value;
+			_0024EHA = value;
 		}
 	}
 
@@ -134,12 +134,12 @@ public class GameSessionControllerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nhA;
+			return _0024fHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nhA = value;
+			_0024fHA = value;
 		}
 	}
 
@@ -148,12 +148,12 @@ public class GameSessionControllerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NhA;
+			return _0024FHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NhA = value;
+			_0024FHA = value;
 		}
 	}
 }

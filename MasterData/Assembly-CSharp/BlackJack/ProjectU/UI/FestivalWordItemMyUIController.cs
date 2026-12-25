@@ -9,19 +9,19 @@ public class FestivalWordItemMyUIController : FestivalWordItemBaseUIController
 
 	public WordFillInfo FillInfo { get; private set; }
 
-	public void SetMyInfo(CoupletsScrollType _1, WordFillInfo _1)
+	public void SetMyInfo(CoupletsScrollType p1, WordFillInfo p2)
 	{
-		ScrollType = _1;
-		FillInfo = _1;
+		ScrollType = p1;
+		FillInfo = p2;
 	}
 
-	public void PlayLightAni(Action _1)
+	public void PlayLightAni(Action p1)
 	{
-		m_panelState.SetToUIStateExtra("Light", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("Light", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

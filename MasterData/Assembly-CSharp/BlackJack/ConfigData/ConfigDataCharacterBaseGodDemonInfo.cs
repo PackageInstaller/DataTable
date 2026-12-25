@@ -19,13 +19,13 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 
 	public const int AttackSignFieldNumber = 3;
 
-	private static readonly FieldCodec<ActorSign> _repeated_AttackSign_codec = FieldCodec.ForEnum(26u, (ActorSign result) => (int)result, (int result) => (ActorSign)result);
+	private static readonly FieldCodec<ActorSign> _repeated_AttackSign_codec = FieldCodec.ForEnum(26u, (ActorSign p1) => (int)p1, (int p1) => (ActorSign)p1);
 
 	private RepeatedField<ActorSign> AttackSign_ = CommonFields.DefaultActorSigns;
 
 	public const int AttackRarityFieldNumber = 4;
 
-	private static readonly FieldCodec<Rarity> _repeated_AttackRarity_codec = FieldCodec.ForEnum(34u, (Rarity result) => (int)result, (int result) => (Rarity)result);
+	private static readonly FieldCodec<Rarity> _repeated_AttackRarity_codec = FieldCodec.ForEnum(34u, (Rarity p1) => (int)p1, (int p1) => (Rarity)p1);
 
 	private RepeatedField<Rarity> AttackRarity_ = CommonFields.DefaultRaritys;
 
@@ -43,13 +43,13 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 
 	public const int DefendSignFieldNumber = 7;
 
-	private static readonly FieldCodec<ActorSign> _repeated_DefendSign_codec = FieldCodec.ForEnum(58u, (ActorSign result) => (int)result, (int result) => (ActorSign)result);
+	private static readonly FieldCodec<ActorSign> _repeated_DefendSign_codec = FieldCodec.ForEnum(58u, (ActorSign p1) => (int)p1, (int p1) => (ActorSign)p1);
 
 	private RepeatedField<ActorSign> DefendSign_ = CommonFields.DefaultActorSigns;
 
 	public const int DefendRarityFieldNumber = 8;
 
-	private static readonly FieldCodec<Rarity> _repeated_DefendRarity_codec = FieldCodec.ForEnum(66u, (Rarity result) => (int)result, (int result) => (Rarity)result);
+	private static readonly FieldCodec<Rarity> _repeated_DefendRarity_codec = FieldCodec.ForEnum(66u, (Rarity p1) => (int)p1, (int p1) => (Rarity)p1);
 
 	private RepeatedField<Rarity> DefendRarity_ = CommonFields.DefaultRaritys;
 
@@ -117,19 +117,19 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterBaseGodDemonInfo(ConfigDataCharacterBaseGodDemonInfo _1)
+	public ConfigDataCharacterBaseGodDemonInfo(ConfigDataCharacterBaseGodDemonInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		AttackSign_ = _1.AttackSign_.Clone();
-		AttackRarity_ = _1.AttackRarity_.Clone();
-		AttackLinkSlotIds_ = _1.AttackLinkSlotIds_.Clone();
-		AttackLinkExtRatioes_ = _1.AttackLinkExtRatioes_.Clone();
-		DefendSign_ = _1.DefendSign_.Clone();
-		DefendRarity_ = _1.DefendRarity_.Clone();
-		DefendLinkSlotIds_ = _1.DefendLinkSlotIds_.Clone();
-		DefendLinkExtRatioes_ = _1.DefendLinkExtRatioes_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		AttackSign_ = p1.AttackSign_.Clone();
+		AttackRarity_ = p1.AttackRarity_.Clone();
+		AttackLinkSlotIds_ = p1.AttackLinkSlotIds_.Clone();
+		AttackLinkExtRatioes_ = p1.AttackLinkExtRatioes_.Clone();
+		DefendSign_ = p1.DefendSign_.Clone();
+		DefendRarity_ = p1.DefendRarity_.Clone();
+		DefendLinkSlotIds_ = p1.DefendLinkSlotIds_.Clone();
+		DefendLinkExtRatioes_ = p1.DefendLinkExtRatioes_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -139,59 +139,59 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterBaseGodDemonInfo);
+		return Equals(p1 as ConfigDataCharacterBaseGodDemonInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterBaseGodDemonInfo _1)
+	public bool Equals(ConfigDataCharacterBaseGodDemonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!AttackSign_.Equals(_1.AttackSign_))
+		if (!AttackSign_.Equals(p1.AttackSign_))
 		{
 			return false;
 		}
-		if (!AttackRarity_.Equals(_1.AttackRarity_))
+		if (!AttackRarity_.Equals(p1.AttackRarity_))
 		{
 			return false;
 		}
-		if (!AttackLinkSlotIds_.Equals(_1.AttackLinkSlotIds_))
+		if (!AttackLinkSlotIds_.Equals(p1.AttackLinkSlotIds_))
 		{
 			return false;
 		}
-		if (!AttackLinkExtRatioes_.Equals(_1.AttackLinkExtRatioes_))
+		if (!AttackLinkExtRatioes_.Equals(p1.AttackLinkExtRatioes_))
 		{
 			return false;
 		}
-		if (!DefendSign_.Equals(_1.DefendSign_))
+		if (!DefendSign_.Equals(p1.DefendSign_))
 		{
 			return false;
 		}
-		if (!DefendRarity_.Equals(_1.DefendRarity_))
+		if (!DefendRarity_.Equals(p1.DefendRarity_))
 		{
 			return false;
 		}
-		if (!DefendLinkSlotIds_.Equals(_1.DefendLinkSlotIds_))
+		if (!DefendLinkSlotIds_.Equals(p1.DefendLinkSlotIds_))
 		{
 			return false;
 		}
-		if (!DefendLinkExtRatioes_.Equals(_1.DefendLinkExtRatioes_))
+		if (!DefendLinkExtRatioes_.Equals(p1.DefendLinkExtRatioes_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -224,24 +224,24 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		AttackSign_.WriteTo(_1, _repeated_AttackSign_codec);
-		AttackRarity_.WriteTo(_1, _repeated_AttackRarity_codec);
-		AttackLinkSlotIds_.WriteTo(_1, _repeated_AttackLinkSlotIds_codec);
-		AttackLinkExtRatioes_.WriteTo(_1, _repeated_AttackLinkExtRatioes_codec);
-		DefendSign_.WriteTo(_1, _repeated_DefendSign_codec);
-		DefendRarity_.WriteTo(_1, _repeated_DefendRarity_codec);
-		DefendLinkSlotIds_.WriteTo(_1, _repeated_DefendLinkSlotIds_codec);
-		DefendLinkExtRatioes_.WriteTo(_1, _repeated_DefendLinkExtRatioes_codec);
+		AttackSign_.WriteTo(p1, _repeated_AttackSign_codec);
+		AttackRarity_.WriteTo(p1, _repeated_AttackRarity_codec);
+		AttackLinkSlotIds_.WriteTo(p1, _repeated_AttackLinkSlotIds_codec);
+		AttackLinkExtRatioes_.WriteTo(p1, _repeated_AttackLinkExtRatioes_codec);
+		DefendSign_.WriteTo(p1, _repeated_DefendSign_codec);
+		DefendRarity_.WriteTo(p1, _repeated_DefendRarity_codec);
+		DefendLinkSlotIds_.WriteTo(p1, _repeated_DefendLinkSlotIds_codec);
+		DefendLinkExtRatioes_.WriteTo(p1, _repeated_DefendLinkExtRatioes_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -269,20 +269,20 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterBaseGodDemonInfo _1)
+	public void MergeFrom(ConfigDataCharacterBaseGodDemonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (AttackSign_ == CommonFields.DefaultActorSigns)
 		{
 			AttackSign_ = CommonFields.TempActorSigns;
-			AttackSign_.Add(_1.AttackSign_);
+			AttackSign_.Add(p1.AttackSign_);
 			if (AttackSign_.Count != 0)
 			{
 				CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -294,12 +294,12 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 		}
 		else
 		{
-			AttackSign_.Add(_1.AttackSign_);
+			AttackSign_.Add(p1.AttackSign_);
 		}
 		if (AttackRarity_ == CommonFields.DefaultRaritys)
 		{
 			AttackRarity_ = CommonFields.TempRaritys;
-			AttackRarity_.Add(_1.AttackRarity_);
+			AttackRarity_.Add(p1.AttackRarity_);
 			if (AttackRarity_.Count != 0)
 			{
 				CommonFields.TempRaritys = new RepeatedField<Rarity>();
@@ -311,12 +311,12 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 		}
 		else
 		{
-			AttackRarity_.Add(_1.AttackRarity_);
+			AttackRarity_.Add(p1.AttackRarity_);
 		}
 		if (AttackLinkSlotIds_ == CommonFields.DefaultInts)
 		{
 			AttackLinkSlotIds_ = CommonFields.TempInts;
-			AttackLinkSlotIds_.Add(_1.AttackLinkSlotIds_);
+			AttackLinkSlotIds_.Add(p1.AttackLinkSlotIds_);
 			if (AttackLinkSlotIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -328,12 +328,12 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 		}
 		else
 		{
-			AttackLinkSlotIds_.Add(_1.AttackLinkSlotIds_);
+			AttackLinkSlotIds_.Add(p1.AttackLinkSlotIds_);
 		}
 		if (AttackLinkExtRatioes_ == CommonFields.DefaultLinkExtInfos)
 		{
 			AttackLinkExtRatioes_ = CommonFields.TempLinkExtInfos;
-			AttackLinkExtRatioes_.Add(_1.AttackLinkExtRatioes_);
+			AttackLinkExtRatioes_.Add(p1.AttackLinkExtRatioes_);
 			if (AttackLinkExtRatioes_.Count != 0)
 			{
 				CommonFields.TempLinkExtInfos = new RepeatedField<LinkExtInfo>();
@@ -345,12 +345,12 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 		}
 		else
 		{
-			AttackLinkExtRatioes_.Add(_1.AttackLinkExtRatioes_);
+			AttackLinkExtRatioes_.Add(p1.AttackLinkExtRatioes_);
 		}
 		if (DefendSign_ == CommonFields.DefaultActorSigns)
 		{
 			DefendSign_ = CommonFields.TempActorSigns;
-			DefendSign_.Add(_1.DefendSign_);
+			DefendSign_.Add(p1.DefendSign_);
 			if (DefendSign_.Count != 0)
 			{
 				CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -362,12 +362,12 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 		}
 		else
 		{
-			DefendSign_.Add(_1.DefendSign_);
+			DefendSign_.Add(p1.DefendSign_);
 		}
 		if (DefendRarity_ == CommonFields.DefaultRaritys)
 		{
 			DefendRarity_ = CommonFields.TempRaritys;
-			DefendRarity_.Add(_1.DefendRarity_);
+			DefendRarity_.Add(p1.DefendRarity_);
 			if (DefendRarity_.Count != 0)
 			{
 				CommonFields.TempRaritys = new RepeatedField<Rarity>();
@@ -379,12 +379,12 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 		}
 		else
 		{
-			DefendRarity_.Add(_1.DefendRarity_);
+			DefendRarity_.Add(p1.DefendRarity_);
 		}
 		if (DefendLinkSlotIds_ == CommonFields.DefaultInts)
 		{
 			DefendLinkSlotIds_ = CommonFields.TempInts;
-			DefendLinkSlotIds_.Add(_1.DefendLinkSlotIds_);
+			DefendLinkSlotIds_.Add(p1.DefendLinkSlotIds_);
 			if (DefendLinkSlotIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -396,12 +396,12 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 		}
 		else
 		{
-			DefendLinkSlotIds_.Add(_1.DefendLinkSlotIds_);
+			DefendLinkSlotIds_.Add(p1.DefendLinkSlotIds_);
 		}
 		if (DefendLinkExtRatioes_ == CommonFields.DefaultLinkExtInfos)
 		{
 			DefendLinkExtRatioes_ = CommonFields.TempLinkExtInfos;
-			DefendLinkExtRatioes_.Add(_1.DefendLinkExtRatioes_);
+			DefendLinkExtRatioes_.Add(p1.DefendLinkExtRatioes_);
 			if (DefendLinkExtRatioes_.Count != 0)
 			{
 				CommonFields.TempLinkExtInfos = new RepeatedField<LinkExtInfo>();
@@ -413,31 +413,31 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 		}
 		else
 		{
-			DefendLinkExtRatioes_.Add(_1.DefendLinkExtRatioes_);
+			DefendLinkExtRatioes_.Add(p1.DefendLinkExtRatioes_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (AttackSign_ == CommonFields.DefaultActorSigns)
 				{
 					AttackSign_ = CommonFields.TempActorSigns;
-					AttackSign_.AddEntriesFrom(_1, _repeated_AttackSign_codec);
+					AttackSign_.AddEntriesFrom(p1, _repeated_AttackSign_codec);
 					if (AttackSign_.Count != 0)
 					{
 						CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -449,7 +449,7 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 				}
 				else
 				{
-					AttackSign_.AddEntriesFrom(_1, _repeated_AttackSign_codec);
+					AttackSign_.AddEntriesFrom(p1, _repeated_AttackSign_codec);
 				}
 				break;
 			case 32u:
@@ -457,7 +457,7 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 				if (AttackRarity_ == CommonFields.DefaultRaritys)
 				{
 					AttackRarity_ = CommonFields.TempRaritys;
-					AttackRarity_.AddEntriesFrom(_1, _repeated_AttackRarity_codec);
+					AttackRarity_.AddEntriesFrom(p1, _repeated_AttackRarity_codec);
 					if (AttackRarity_.Count != 0)
 					{
 						CommonFields.TempRaritys = new RepeatedField<Rarity>();
@@ -469,7 +469,7 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 				}
 				else
 				{
-					AttackRarity_.AddEntriesFrom(_1, _repeated_AttackRarity_codec);
+					AttackRarity_.AddEntriesFrom(p1, _repeated_AttackRarity_codec);
 				}
 				break;
 			case 40u:
@@ -477,7 +477,7 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 				if (AttackLinkSlotIds_ == CommonFields.DefaultInts)
 				{
 					AttackLinkSlotIds_ = CommonFields.TempInts;
-					AttackLinkSlotIds_.AddEntriesFrom(_1, _repeated_AttackLinkSlotIds_codec);
+					AttackLinkSlotIds_.AddEntriesFrom(p1, _repeated_AttackLinkSlotIds_codec);
 					if (AttackLinkSlotIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -489,14 +489,14 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 				}
 				else
 				{
-					AttackLinkSlotIds_.AddEntriesFrom(_1, _repeated_AttackLinkSlotIds_codec);
+					AttackLinkSlotIds_.AddEntriesFrom(p1, _repeated_AttackLinkSlotIds_codec);
 				}
 				break;
 			case 50u:
 				if (AttackLinkExtRatioes_ == CommonFields.DefaultLinkExtInfos)
 				{
 					AttackLinkExtRatioes_ = CommonFields.TempLinkExtInfos;
-					AttackLinkExtRatioes_.AddEntriesFrom(_1, _repeated_AttackLinkExtRatioes_codec);
+					AttackLinkExtRatioes_.AddEntriesFrom(p1, _repeated_AttackLinkExtRatioes_codec);
 					if (AttackLinkExtRatioes_.Count != 0)
 					{
 						CommonFields.TempLinkExtInfos = new RepeatedField<LinkExtInfo>();
@@ -508,7 +508,7 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 				}
 				else
 				{
-					AttackLinkExtRatioes_.AddEntriesFrom(_1, _repeated_AttackLinkExtRatioes_codec);
+					AttackLinkExtRatioes_.AddEntriesFrom(p1, _repeated_AttackLinkExtRatioes_codec);
 				}
 				break;
 			case 56u:
@@ -516,7 +516,7 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 				if (DefendSign_ == CommonFields.DefaultActorSigns)
 				{
 					DefendSign_ = CommonFields.TempActorSigns;
-					DefendSign_.AddEntriesFrom(_1, _repeated_DefendSign_codec);
+					DefendSign_.AddEntriesFrom(p1, _repeated_DefendSign_codec);
 					if (DefendSign_.Count != 0)
 					{
 						CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -528,7 +528,7 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 				}
 				else
 				{
-					DefendSign_.AddEntriesFrom(_1, _repeated_DefendSign_codec);
+					DefendSign_.AddEntriesFrom(p1, _repeated_DefendSign_codec);
 				}
 				break;
 			case 64u:
@@ -536,7 +536,7 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 				if (DefendRarity_ == CommonFields.DefaultRaritys)
 				{
 					DefendRarity_ = CommonFields.TempRaritys;
-					DefendRarity_.AddEntriesFrom(_1, _repeated_DefendRarity_codec);
+					DefendRarity_.AddEntriesFrom(p1, _repeated_DefendRarity_codec);
 					if (DefendRarity_.Count != 0)
 					{
 						CommonFields.TempRaritys = new RepeatedField<Rarity>();
@@ -548,7 +548,7 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 				}
 				else
 				{
-					DefendRarity_.AddEntriesFrom(_1, _repeated_DefendRarity_codec);
+					DefendRarity_.AddEntriesFrom(p1, _repeated_DefendRarity_codec);
 				}
 				break;
 			case 72u:
@@ -556,7 +556,7 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 				if (DefendLinkSlotIds_ == CommonFields.DefaultInts)
 				{
 					DefendLinkSlotIds_ = CommonFields.TempInts;
-					DefendLinkSlotIds_.AddEntriesFrom(_1, _repeated_DefendLinkSlotIds_codec);
+					DefendLinkSlotIds_.AddEntriesFrom(p1, _repeated_DefendLinkSlotIds_codec);
 					if (DefendLinkSlotIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -568,14 +568,14 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 				}
 				else
 				{
-					DefendLinkSlotIds_.AddEntriesFrom(_1, _repeated_DefendLinkSlotIds_codec);
+					DefendLinkSlotIds_.AddEntriesFrom(p1, _repeated_DefendLinkSlotIds_codec);
 				}
 				break;
 			case 82u:
 				if (DefendLinkExtRatioes_ == CommonFields.DefaultLinkExtInfos)
 				{
 					DefendLinkExtRatioes_ = CommonFields.TempLinkExtInfos;
-					DefendLinkExtRatioes_.AddEntriesFrom(_1, _repeated_DefendLinkExtRatioes_codec);
+					DefendLinkExtRatioes_.AddEntriesFrom(p1, _repeated_DefendLinkExtRatioes_codec);
 					if (DefendLinkExtRatioes_.Count != 0)
 					{
 						CommonFields.TempLinkExtInfos = new RepeatedField<LinkExtInfo>();
@@ -587,7 +587,7 @@ public sealed class ConfigDataCharacterBaseGodDemonInfo : IMessage<ConfigDataCha
 				}
 				else
 				{
-					DefendLinkExtRatioes_.AddEntriesFrom(_1, _repeated_DefendLinkExtRatioes_codec);
+					DefendLinkExtRatioes_.AddEntriesFrom(p1, _repeated_DefendLinkExtRatioes_codec);
 				}
 				break;
 			}

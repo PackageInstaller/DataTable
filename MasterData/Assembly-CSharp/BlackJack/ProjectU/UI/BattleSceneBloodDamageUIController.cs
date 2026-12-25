@@ -30,14 +30,14 @@ public class BattleSceneBloodDamageUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		Singleton<EventManager>.Instance._0024QNb<bool>(EventID.BaseSceneCameraSwitch, EventOnBaseCameraSwitch);
+		Singleton<EventManager>.Instance._0024Wob<bool>(EventID.BaseSceneCameraSwitch, EventOnBaseCameraSwitch);
 		m_damageUIPrefab = m_resourceContainer.GetAsset<GameObject>("DamageUIPrefab");
 	}
 
 	public override void Clear()
 	{
 		base.Clear();
-		Singleton<EventManager>.Instance._0024tNb<bool>(EventID.BaseSceneCameraSwitch, EventOnBaseCameraSwitch);
+		Singleton<EventManager>.Instance._0024zob<bool>(EventID.BaseSceneCameraSwitch, EventOnBaseCameraSwitch);
 		foreach (DamageUIController item in m_skillAnnounceContainer)
 		{
 			item.Clear();
@@ -51,26 +51,26 @@ public class BattleSceneBloodDamageUIController : UIControllerBase
 		m_damageParam.Clear();
 	}
 
-	public void ShowDamageText(ActorDamageParam _1)
+	public void ShowDamageText(ActorDamageParam p1)
 	{
-		if (!CheckIsFireImmediately(_1.m_actorId))
+		if (!CheckIsFireImmediately(p1.m_actorId))
 		{
-			m_damageParam.Add(_1);
+			m_damageParam.Add(p1);
 		}
-		else if (Grid2D._0024Bfb(_1.m_grid, Grid2D.Null) && !CheckIsFireImmediately(_1.m_grid))
+		else if (Grid2D._0024HFb(p1.m_grid, Grid2D.Null) && !CheckIsFireImmediately(p1.m_grid))
 		{
-			m_damageParam.Add(_1);
+			m_damageParam.Add(p1);
 		}
 		else
 		{
-			ShowDamage(_1, 1.1f);
+			ShowDamage(p1, 1.1f);
 		}
 	}
 
-	private void ShowDamage(ActorDamageParam _1, float _1)
+	private void ShowDamage(ActorDamageParam p1, float p2)
 	{
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1.m_actorId);
-		if (sceneActor == null && Grid2D._0024bfb(_1.m_grid, Grid2D.Null))
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p1.m_actorId);
+		if (sceneActor == null && Grid2D._0024hFb(p1.m_grid, Grid2D.Null))
 		{
 			return;
 		}
@@ -92,28 +92,28 @@ public class BattleSceneBloodDamageUIController : UIControllerBase
 			damageUIController.transform.localScale = Vector3.one;
 		}
 		damageUIController.transform.SetAsLastSibling();
-		damageUIController.ShowDamage(_1, sceneActor, m_cameraTopViewFlag);
+		damageUIController.ShowDamage(p1, sceneActor, m_cameraTopViewFlag);
 		m_skillAnnounces.Add(damageUIController);
-		StartCoroutine(ReleaseDamageText(damageUIController, _1));
+		StartCoroutine(ReleaseDamageText(damageUIController, p2));
 	}
 
-	private IEnumerator ReleaseDamageText(DamageUIController _1, float _1)
+	private IEnumerator ReleaseDamageText(DamageUIController p1, float p2)
 	{
-		yield return new WaitForSeconds(_1);
-		if (_1.gameObject.activeSelf)
+		yield return new WaitForSeconds(p2);
+		if (p1.gameObject.activeSelf)
 		{
-			_1.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 		}
-		m_skillAnnounces.Remove(_1);
-		m_skillAnnounceContainer.Enqueue(_1);
-		ProcessNextDamage(_1.ActorId, _1.Grid);
+		m_skillAnnounces.Remove(p1);
+		m_skillAnnounceContainer.Enqueue(p1);
+		ProcessNextDamage(p1.ActorId, p1.Grid);
 	}
 
-	private bool CheckIsFireImmediately(int _1)
+	private bool CheckIsFireImmediately(int p1)
 	{
 		foreach (DamageUIController skillAnnounce in m_skillAnnounces)
 		{
-			if (_1 == skillAnnounce.ActorId)
+			if (p1 == skillAnnounce.ActorId)
 			{
 				return false;
 			}
@@ -121,11 +121,11 @@ public class BattleSceneBloodDamageUIController : UIControllerBase
 		return true;
 	}
 
-	private bool CheckIsFireImmediately(Grid2D _1)
+	private bool CheckIsFireImmediately(Grid2D p1)
 	{
 		foreach (DamageUIController skillAnnounce in m_skillAnnounces)
 		{
-			if (Grid2D._0024bfb(_1, skillAnnounce.Grid))
+			if (Grid2D._0024hFb(p1, skillAnnounce.Grid))
 			{
 				return false;
 			}
@@ -133,14 +133,14 @@ public class BattleSceneBloodDamageUIController : UIControllerBase
 		return true;
 	}
 
-	private void ProcessNextDamage(int _1, Grid2D _1)
+	private void ProcessNextDamage(int p1, Grid2D p2)
 	{
 		ActorDamageParam actorDamageParam = null;
-		if (Grid2D._0024Bfb(_1, Grid2D.Null))
+		if (Grid2D._0024HFb(p2, Grid2D.Null))
 		{
 			foreach (ActorDamageParam item in m_damageParam)
 			{
-				if (Grid2D._0024bfb(item.m_grid, _1))
+				if (Grid2D._0024hFb(item.m_grid, p2))
 				{
 					actorDamageParam = item;
 					break;
@@ -151,7 +151,7 @@ public class BattleSceneBloodDamageUIController : UIControllerBase
 		{
 			foreach (ActorDamageParam item2 in m_damageParam)
 			{
-				if (item2.m_actorId == _1)
+				if (item2.m_actorId == p1)
 				{
 					actorDamageParam = item2;
 					break;
@@ -165,8 +165,8 @@ public class BattleSceneBloodDamageUIController : UIControllerBase
 		}
 	}
 
-	private void EventOnBaseCameraSwitch(bool _1)
+	private void EventOnBaseCameraSwitch(bool p1)
 	{
-		m_cameraTopViewFlag = _1;
+		m_cameraTopViewFlag = p1;
 	}
 }

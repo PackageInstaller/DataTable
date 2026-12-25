@@ -259,7 +259,7 @@ public class DesitnyUISkillController : UIControllerBase
 				int selidx = num;
 				skillitem.OnClick.AddListener(() =>
 				{
-					SelectSkillItem(selidx, _1: true);
+					SelectSkillItem(selidx, p2: true);
 				});
 			}
 			num++;
@@ -272,7 +272,7 @@ public class DesitnyUISkillController : UIControllerBase
 		dSUpgradeUICtrl.OnStarOpenProcess = OnStarOpen;
 		dSUpgradeUICtrl.mBelongCtrl = this;
 		m_totalRwdPanel = GameObjectUtility.AddControllerToGameObject<DestinyTotalRwdPanel>(m_goShowRwdPanel);
-		m_totalRwdPanel.SetActiveSafely(_1: false);
+		m_totalRwdPanel.SetActiveSafely(p2: false);
 		m_totalRwdPanel.onClose = OnTotalGetClose;
 		m_totalrwdbtn.OnClick.AddListener(() =>
 		{
@@ -283,7 +283,7 @@ public class DesitnyUISkillController : UIControllerBase
 		PrefabControllerCreater.CreateAllControllers(gameObject);
 		gameObject.transform.SetParent(m_totalrwdimg.transform, worldPositionStays: false);
 		m_totalrwdItem = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
-		m_progressimg.SetActiveSafely(_1: false);
+		m_progressimg.SetActiveSafely(p2: false);
 		m_centerSkillItems.Add(GameObjectUtility.AddControllerToGameObject<DesitnyUICenterSkillItem>(m_goCenterSkill1));
 		m_centerSkillItems.Add(GameObjectUtility.AddControllerToGameObject<DesitnyUICenterSkillItem>(m_goCenterSkill2));
 		m_centerSkillItems.Add(GameObjectUtility.AddControllerToGameObject<DesitnyUICenterSkillItem>(m_goCenterSkill3));
@@ -310,22 +310,22 @@ public class DesitnyUISkillController : UIControllerBase
 	{
 		if (m_commonUIState != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: true);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
 	public UIProcess CreateHideUIProcess()
 	{
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: false);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
@@ -336,16 +336,16 @@ public class DesitnyUISkillController : UIControllerBase
 
 	public void OnCloseCenter()
 	{
-		m_stateCenterPanel.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_stateCenterPanel.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			m_stateCenterPanel.SetToUIStateExtra("Empty", true);
+			m_stateCenterPanel.SetToUIStateExtra("Empty", p2: true);
 		});
-		m_btnZongDengXingButton.SetActiveSafely(_1: true);
+		m_btnZongDengXingButton.SetActiveSafely(p2: true);
 		UpdateCenterSkillState();
-		PickCenterSkill(_1: false);
+		PickCenterSkill(p1: false);
 	}
 
-	public void PickCenterSkill(bool _1 = true)
+	public void PickCenterSkill(bool p1 = true)
 	{
 		if (m_centerStep != null)
 		{
@@ -356,10 +356,10 @@ public class DesitnyUISkillController : UIControllerBase
 		{
 			UpdateUpGrade(6, null, -1);
 		}
-		m_goCenterSel.SetActiveSafely(_1: true);
+		m_goCenterSel.SetActiveSafely(p2: true);
 		for (int i = 0; i < m_skillitemList.Count; i++)
 		{
-			m_skillitemList.get_Item(i).GetComponent<DesitnyUISkillItemCtrl>().SetSelect(_1: false);
+			m_skillitemList.get_Item(i).GetComponent<DesitnyUISkillItemCtrl>().SetSelect(p1: false);
 		}
 		UpdateOneGradeBtn();
 	}
@@ -369,10 +369,10 @@ public class DesitnyUISkillController : UIControllerBase
 		m_stateCenterPanel.SetToUIStateExtra("Show");
 		for (int i = 0; i < m_centerSkillItems.Count; i++)
 		{
-			m_centerSkillItems.get_Item(i).Select(false, false);
+			m_centerSkillItems.get_Item(i).Select(p1: false);
 		}
-		int num = m_staticActor._0024gNC();
-		IEnumerable<CharacterStargazingStepInfo> enumerable = m_staticActor._0024ENC();
+		int num = m_staticActor._0024EOC();
+		IEnumerable<CharacterStargazingStepInfo> enumerable = m_staticActor._0024dOC();
 		int num2 = 0;
 		foreach (CharacterStargazingStepInfo item in enumerable)
 		{
@@ -383,17 +383,17 @@ public class DesitnyUISkillController : UIControllerBase
 				m_centerSkillItems.get_Item(num2).OnCarryAction = OnCarryCenterSkill;
 				if (num == item.StepId)
 				{
-					m_centerSkillItems.get_Item(num2).Select(true, false);
+					m_centerSkillItems.get_Item(num2).Select(p1: true);
 					UpdateUpGrade(7, ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(item.StepId), item.Level);
 				}
 				else
 				{
-					m_centerSkillItems.get_Item(num2).Select(false, false);
+					m_centerSkillItems.get_Item(num2).Select(p1: false);
 				}
 			}
 			num2++;
 		}
-		m_btnZongDengXingButton.SetActiveSafely(_1: false);
+		m_btnZongDengXingButton.SetActiveSafely(p2: false);
 		UpdateTotalBigStarAttr();
 		UpdateOneGradeBtn();
 		m_imgCenterSkill.SetSpriteSafely(AssetUtility.GetSprite(ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(num).Icon));
@@ -402,33 +402,33 @@ public class DesitnyUISkillController : UIControllerBase
 	public void UpdateCarryCenterStep()
 	{
 		m_staticActor = GetStaticActor();
-		int num = m_staticActor._0024gNC();
+		int num = m_staticActor._0024EOC();
 		for (int i = 0; i < m_centerSkillItems.Count; i++)
 		{
 			if (m_stepCfg != null && m_centerSkillItems.get_Item(i).m_stepInfo.StepId == m_stepCfg.ID)
 			{
-				m_centerSkillItems.get_Item(i).Select(_1: true, m_centerSkillItems.get_Item(i).m_stepInfo.StepId != num);
+				m_centerSkillItems.get_Item(i).Select(p1: true, m_centerSkillItems.get_Item(i).m_stepInfo.StepId != num);
 			}
 			else
 			{
-				m_centerSkillItems.get_Item(i).Select(false, false);
+				m_centerSkillItems.get_Item(i).Select(p1: false);
 			}
 		}
 		m_imgCenterSkill.SetSpriteSafely(AssetUtility.GetSprite(ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(num).Icon));
 	}
 
-	public void OnCenterStepChange(int _1)
+	public void OnCenterStepChange(int p1)
 	{
 		m_staticActor = GetStaticActor();
-		int num = m_staticActor._0024gNC();
+		int num = m_staticActor._0024EOC();
 		for (int i = 0; i < m_centerSkillItems.Count; i++)
 		{
-			if (m_centerSkillItems.get_Item(i).m_stepInfo.StepId == _1)
+			if (m_centerSkillItems.get_Item(i).m_stepInfo.StepId == p1)
 			{
 				m_centerSkillItems.get_Item(i).Show(m_chrID, m_centerSkillItems.get_Item(i).m_stepInfo);
-				m_centerSkillItems.get_Item(i).Select(_1: true, _1 != num);
+				m_centerSkillItems.get_Item(i).Select(p1: true, p1 != num);
 				m_centerSkillItems.get_Item(i).OnUpgrade();
-				UpdateUpGrade(7, ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(_1), m_centerSkillItems.get_Item(i).m_stepInfo.Level);
+				UpdateUpGrade(7, ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(p1), m_centerSkillItems.get_Item(i).m_stepInfo.Level);
 				break;
 			}
 		}
@@ -447,48 +447,48 @@ public class DesitnyUISkillController : UIControllerBase
 		int num = 0;
 		if (configDataCharacterStargazingInfo.StepKey.Count > 6)
 		{
-			m_centerStarNodes.get_Item(num).SetActiveSafely(_1: true);
-			int num2 = configDataCharacterStargazingInfo.StepKey.Last();
-			CharacterStargazingStepInfo characterStargazingStepInfo = m_staticActor._0024eNC(num2);
-			m_centerStarNodes.get_Item(num).Show(m_staticActor._0024TKd(num2, characterStargazingStepInfo.Level));
+			m_centerStarNodes.get_Item(num).SetActiveSafely(p2: true);
+			int p = configDataCharacterStargazingInfo.StepKey.Last();
+			CharacterStargazingStepInfo characterStargazingStepInfo = m_staticActor._0024COC(p);
+			m_centerStarNodes.get_Item(num).Show(m_staticActor._0024VLd(p, characterStargazingStepInfo.Level));
 			num++;
 		}
 		if (configDataCharacterStargazingInfo == null || configDataCharacterStargazingInfo.StarLevelTemplateInfo == null || configDataCharacterStargazingInfo.StarLevelTemplateInfo.Count <= 0)
 		{
 			return;
 		}
-		int num3 = m_staticActor._0024GNC();
+		int num2 = m_staticActor._0024fOC();
 		int level = configDataCharacterStargazingInfo.StarLevelTemplateInfo.Last().Level;
-		m_txtCenterBigLv.SetTextSafely($"{num3}/{level}");
+		m_txtCenterBigLv.SetTextSafely($"{num2}/{level}");
 		for (int i = num; i < m_centerStarNodes.Count; i++)
 		{
-			int num4 = i - num;
-			if (num4 < configDataCharacterStargazingInfo.StarLevelTemplateInfo.Count)
+			int num3 = i - num;
+			if (num3 < configDataCharacterStargazingInfo.StarLevelTemplateInfo.Count)
 			{
-				m_centerStarNodes.get_Item(i).SetActiveSafely(_1: true);
-				m_centerStarNodes.get_Item(i).Show(num3, configDataCharacterStargazingInfo.StarLevelTemplateInfo.get_Item(num4));
+				m_centerStarNodes.get_Item(i).SetActiveSafely(p2: true);
+				m_centerStarNodes.get_Item(i).Show(num2, configDataCharacterStargazingInfo.StarLevelTemplateInfo.get_Item(num3));
 			}
 			else
 			{
-				m_centerStarNodes.get_Item(i).SetActiveSafely(_1: false);
+				m_centerStarNodes.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	public void OnSelCenterSkill(DesitnyUICenterSkillItem _1)
+	public void OnSelCenterSkill(DesitnyUICenterSkillItem p1)
 	{
-		int num = m_staticActor._0024gNC();
+		int num = m_staticActor._0024EOC();
 		for (int i = 0; i < m_centerSkillItems.Count; i++)
 		{
-			m_centerSkillItems.get_Item(i).Select(m_centerSkillItems.get_Item(i) == _1, num != m_centerSkillItems.get_Item(i).m_stepInfo.StepId);
+			m_centerSkillItems.get_Item(i).Select(m_centerSkillItems.get_Item(i) == p1, num != m_centerSkillItems.get_Item(i).m_stepInfo.StepId);
 		}
-		UpdateUpGrade(7, ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(_1.m_stepInfo.StepId), _1.m_stepInfo.Level);
+		UpdateUpGrade(7, ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(p1.m_stepInfo.StepId), p1.m_stepInfo.Level);
 		UpdateOneGradeBtn();
 	}
 
-	public void OnCarryCenterSkill(DesitnyUICenterSkillItem _1)
+	public void OnCarryCenterSkill(DesitnyUICenterSkillItem p1)
 	{
-		int stepId = _1.m_stepInfo.StepId;
+		int stepId = p1.m_stepInfo.StepId;
 		if (m_equipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
 			OnChangeCarrySkillNormal(stepId);
@@ -504,13 +504,13 @@ public class DesitnyUISkillController : UIControllerBase
 		m_totalRwdPanel.Show(m_staticActor);
 	}
 
-	public void StartShow(int _1, StaticActor _1 = null, EquipSeparatorType _1 = EquipSeparatorType.EquipSeparatorType_Unknow)
+	public void StartShow(int p1, StaticActor p2 = null, EquipSeparatorType p3 = EquipSeparatorType.EquipSeparatorType_Unknow)
 	{
-		ShowCharacterSkill(_1, _1, _1);
+		ShowCharacterSkill(p1, p2, p3);
 		m_imgCenterStepPrg.fillAmount = 0f;
 		m_centerskillstate.SetToUIStateExtra("Original");
-		m_stateCenterPanel.SetToUIStateExtra("Empty", true);
-		m_starStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_stateCenterPanel.SetToUIStateExtra("Empty", p2: true);
+		m_starStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
 			UpdateCenterSkillState();
 		});
@@ -528,17 +528,17 @@ public class DesitnyUISkillController : UIControllerBase
 		if (m_centerStep.Level > 0)
 		{
 			m_staticActor = GetStaticActor();
-			if (m_staticActor._0024gNC() > 0)
+			if (m_staticActor._0024EOC() > 0)
 			{
 				m_centerskillstate.SetToUIStateExtra("Open");
-				CharacterStargazingStepInfo characterStargazingStepInfo = m_staticActor._0024FNC();
+				CharacterStargazingStepInfo characterStargazingStepInfo = m_staticActor._0024eOC();
 				if (characterStargazingStepInfo != null)
 				{
 					ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(characterStargazingStepInfo.StepId);
 					if (configDataCharacterStargazingStepInfo != null)
 					{
 						m_imgCenterStep.SetSpriteSafely(AssetUtility.GetSprite(configDataCharacterStargazingStepInfo.Icon));
-						m_txtCenterStepName.SetTextSafely(ConfigDataUtils._0024MGb(configDataCharacterStargazingStepInfo.NameStrKey));
+						m_txtCenterStepName.SetTextSafely(ConfigDataUtils._0024Shb(configDataCharacterStargazingStepInfo.NameStrKey));
 						m_txtCenterStepLevel.SetTextSafely($"{characterStargazingStepInfo.Level}/{configDataCharacterStargazingStepInfo.LevelNum}");
 					}
 				}
@@ -550,7 +550,7 @@ public class DesitnyUISkillController : UIControllerBase
 			ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(m_chrID);
 			if (configDataCharacterStargazingInfo != null && configDataCharacterStargazingInfo.StarLevelTemplateInfo != null && configDataCharacterStargazingInfo.StarLevelTemplateInfo.Count > 0)
 			{
-				int num = m_staticActor._0024GNC();
+				int num = m_staticActor._0024fOC();
 				int level = configDataCharacterStargazingInfo.StarLevelTemplateInfo.Last().Level;
 				m_imgCenterStepPrg.fillAmount = (float)num / (float)level;
 			}
@@ -561,32 +561,32 @@ public class DesitnyUISkillController : UIControllerBase
 		}
 	}
 
-	public void ShowCharacterSkill(int _1, StaticActor _1 = null, EquipSeparatorType _1 = EquipSeparatorType.EquipSeparatorType_Unknow)
+	public void ShowCharacterSkill(int p1, StaticActor p2 = null, EquipSeparatorType p3 = EquipSeparatorType.EquipSeparatorType_Unknow)
 	{
-		m_chrID = _1;
-		if (_1 != EquipSeparatorType.EquipSeparatorType_Unknow)
+		m_chrID = p1;
+		if (p3 != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			m_staticActor = _1;
+			m_staticActor = p2;
 		}
 		else
 		{
-			m_staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+			m_staticActor = GameStaticVar.gamePlayer._0024snD(p1);
 		}
-		m_equipSeparatorType = _1;
+		m_equipSeparatorType = p3;
 		m_centerStep = null;
-		m_totalRwdPanel.SetActiveSafely(_1: false);
-		m_heroWrap.SetActor(_1, EFlatActorRootType.Desitiny);
-		m_goCenterSel.SetActiveSafely(_1: false);
-		if (DestinyUIUtility.GetStarGazingInfoCfgByCharID(_1) != null)
+		m_totalRwdPanel.SetActiveSafely(p2: false);
+		m_heroWrap.SetActor(p1, EFlatActorRootType.Desitiny);
+		m_goCenterSel.SetActiveSafely(p2: false);
+		if (DestinyUIUtility.GetStarGazingInfoCfgByCharID(p1) != null)
 		{
-			IEnumerable<CharacterStargazingStepInfo> enumerable = m_staticActor._0024DNC();
+			IEnumerable<CharacterStargazingStepInfo> enumerable = m_staticActor._0024cOC();
 			int num = 0;
 			foreach (CharacterStargazingStepInfo item in enumerable)
 			{
 				ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(item.StepId);
 				if (configDataCharacterStargazingStepInfo == null)
 				{
-					DebugUtility._0024rdb("UnValid StarGazStep:" + item.StepId);
+					DebugUtility._0024WDb("UnValid StarGazStep:" + item.StepId);
 					break;
 				}
 				if (num >= m_skillitemList.Count)
@@ -605,16 +605,16 @@ public class DesitnyUISkillController : UIControllerBase
 		}
 		else
 		{
-			DebugUtility._0024rdb("InValid Stargazing Data Config ID:" + _1);
+			DebugUtility._0024WDb("InValid Stargazing Data Config ID:" + p1);
 		}
-		int _2 = 0;
-		if (!PlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_FetterBigStar, out _2))
+		int p4 = 0;
+		if (!PlayerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_FetterBigStar, out p4))
 		{
 			m_centerStep = null;
 		}
 		if (m_centerStep != null && m_centerStep.Level >= 0)
 		{
-			PickCenterSkill(_1: false);
+			PickCenterSkill(p1: false);
 			m_totalrwdbtn.interactable = true;
 		}
 		else
@@ -624,47 +624,47 @@ public class DesitnyUISkillController : UIControllerBase
 		}
 	}
 
-	public void UpdateTotalRwd(int _1)
+	public void UpdateTotalRwd(int p1)
 	{
-		if (m_chrID != _1)
+		if (m_chrID != p1)
 		{
 			return;
 		}
 		m_totalgroupstate.SetToUIStateExtra("Locked2");
-		m_txtTotalLevel.text = m_staticActor._0024VKd().ToString();
-		bool flag = false;
-		int num = 0;
+		m_txtTotalLevel.text = m_staticActor._0024XLd().ToString();
+		bool p2 = false;
+		int p3 = 0;
 		ConfigDataCharacterStargazingLevelRewardInfo configDataCharacterStargazingLevelRewardInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingLevelRewardInfo(m_chrID);
 		if (configDataCharacterStargazingLevelRewardInfo != null)
 		{
-			for (int i = 0; i < configDataCharacterStargazingLevelRewardInfo.RewardInfo.Count && m_staticActor._0024xKd(configDataCharacterStargazingLevelRewardInfo.RewardInfo.get_Item(i).TotalLevel); i++)
+			for (int i = 0; i < configDataCharacterStargazingLevelRewardInfo.RewardInfo.Count && m_staticActor._0024zLd(configDataCharacterStargazingLevelRewardInfo.RewardInfo.get_Item(i).TotalLevel); i++)
 			{
 			}
 			for (int j = 0; j < configDataCharacterStargazingLevelRewardInfo.RewardInfo.Count; j++)
 			{
-				if (!m_staticActor._0024xKd(configDataCharacterStargazingLevelRewardInfo.RewardInfo.get_Item(j).TotalLevel) && configDataCharacterStargazingLevelRewardInfo.RewardInfo.get_Item(j).TotalLevel <= m_staticActor._0024wKd())
+				if (!m_staticActor._0024zLd(configDataCharacterStargazingLevelRewardInfo.RewardInfo.get_Item(j).TotalLevel) && configDataCharacterStargazingLevelRewardInfo.RewardInfo.get_Item(j).TotalLevel <= m_staticActor._0024yLd())
 				{
-					flag = true;
+					p2 = true;
 					break;
 				}
 			}
 		}
-		m_txtValueTotalLv.text = m_staticActor._0024wKd().ToString();
+		m_txtValueTotalLv.text = m_staticActor._0024yLd().ToString();
 		m_totalrwdItem.SetNoItemInfo();
-		CommonLogicUtil.ConvertDropIdToBagItemBase(num, out var _2);
-		if (_2.Count > 0)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p3, out var p4);
+		if (p4.Count > 0)
 		{
-			m_totalrwdItem.SetItemInfo(_2.get_Item(0));
+			m_totalrwdItem.SetItemInfo(p4.get_Item(0));
 		}
 		if (m_goTotalRwdRedMark != null)
 		{
-			m_goTotalRwdRedMark.SetActiveSafely(flag);
+			m_goTotalRwdRedMark.SetActiveSafely(p2);
 		}
 	}
 
-	public void OnLevelUpAck(int _1, int _1, int _1)
+	public void OnLevelUpAck(int p1, int p2, int p3)
 	{
-		if (m_chrID != _1)
+		if (m_chrID != p2)
 		{
 			return;
 		}
@@ -677,19 +677,19 @@ public class DesitnyUISkillController : UIControllerBase
 		for (int i = 0; i < m_skillitemList.Count; i++)
 		{
 			DesitnyUISkillItemCtrl component = m_skillitemList.get_Item(i).GetComponent<DesitnyUISkillItemCtrl>();
-			if (component.StepInfo != null && component.StepInfo.ID == _1)
+			if (component.StepInfo != null && component.StepInfo.ID == p3)
 			{
-				component.Show(component.StepInfo, m_staticActor._0024uKd(_1), _1: true);
-				if (m_stepCfg != null && m_stepCfg.ID == _1)
+				component.Show(component.StepInfo, m_staticActor._0024wLd(p3), p3: true);
+				if (m_stepCfg != null && m_stepCfg.ID == p3)
 				{
 					UpdateResultInfo(i, component);
 				}
 			}
 		}
-		if (m_centerStep != null && m_centerStep.StepId == _1)
+		if (m_centerStep != null && m_centerStep.StepId == p3)
 		{
-			PickCenterSkill(_1: false);
-			m_centerskillstate.SetToUIStateExtra("Normal", _1: false, _1: true, delegate
+			PickCenterSkill(p1: false);
+			m_centerskillstate.SetToUIStateExtra("Normal", p2: false, p3: true, (bool flag) =>
 			{
 				UpdateCenterSkillState();
 			});
@@ -700,36 +700,36 @@ public class DesitnyUISkillController : UIControllerBase
 
 	public void UpdateRedPoint()
 	{
-		bool flag = DestinyUIUtility.UpdateAchieveRedPointState(m_chrID, _1: false);
-		m_gongXiuRedmark.SetActiveSafely(flag);
+		bool p = DestinyUIUtility.UpdateAchieveRedPointState(m_chrID, p2: false);
+		m_gongXiuRedmark.SetActiveSafely(p);
 	}
 
 	private void UpdateOneGradeBtn()
 	{
 		if (m_equipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			int  = 0;
+			int p = 0;
 			CharacterStargazingStepInfo curCharacterStargazingStepInfo = GetCurCharacterStargazingStepInfo();
-			bool flag = GameStaticVar.gamePlayer._0024fND(m_chrID, m_stepCfg.ID, curCharacterStargazingStepInfo.Level + 1, out );
-			m_huiXiangButton.SetActiveSafely(flag ||  == 3002);
+			bool flag = GameStaticVar.gamePlayer._0024hOD(m_chrID, m_stepCfg.ID, curCharacterStargazingStepInfo.Level + 1, out p);
+			m_huiXiangButton.SetActiveSafely(flag || p == 3002);
 		}
 	}
 
 	public CharacterStargazingStepInfo GetCurCharacterStargazingStepInfo()
 	{
-		IEnumerable<CharacterStargazingStepInfo> source = m_staticActor._0024DNC();
-		IEnumerable<CharacterStargazingStepInfo> source2 = m_staticActor._0024ENC();
-		CharacterStargazingStepInfo characterStargazingStepInfo = source.FirstOrDefault((CharacterStargazingStepInfo characterStargazingStepInfo2) => characterStargazingStepInfo2.StepId == m_stepCfg.ID);
+		IEnumerable<CharacterStargazingStepInfo> source = m_staticActor._0024cOC();
+		IEnumerable<CharacterStargazingStepInfo> source2 = m_staticActor._0024dOC();
+		CharacterStargazingStepInfo characterStargazingStepInfo = source.FirstOrDefault((CharacterStargazingStepInfo p1) => p1.StepId == m_stepCfg.ID);
 		if (characterStargazingStepInfo == null)
 		{
-			characterStargazingStepInfo = source2.FirstOrDefault((CharacterStargazingStepInfo characterStargazingStepInfo2) => characterStargazingStepInfo2.StepId == m_stepCfg.ID);
+			characterStargazingStepInfo = source2.FirstOrDefault((CharacterStargazingStepInfo p1) => p1.StepId == m_stepCfg.ID);
 		}
 		return characterStargazingStepInfo;
 	}
 
-	private void OnChangeCarrySkillNormal(int _1)
+	private void OnChangeCarrySkillNormal(int p1)
 	{
-		DestinyCharacterSelectBigStarNetTask destinyCharacterSelectBigStarNetTask = new DestinyCharacterSelectBigStarNetTask(m_chrID, _1);
+		DestinyCharacterSelectBigStarNetTask destinyCharacterSelectBigStarNetTask = new DestinyCharacterSelectBigStarNetTask(m_chrID, p1);
 		destinyCharacterSelectBigStarNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is DestinyCharacterSelectBigStarNetTask destinyCharacterSelectBigStarNetTask2))
@@ -743,193 +743,193 @@ public class DesitnyUISkillController : UIControllerBase
 			else if (destinyCharacterSelectBigStarNetTask2.Result == 0)
 			{
 				UpdateCarryCenterStep();
-				m_goTitleCarry.SetActiveSafely(_1: true);
+				m_goTitleCarry.SetActiveSafely(p2: true);
 			}
 		};
 		destinyCharacterSelectBigStarNetTask.Start();
 	}
 
-	private void OnChangeCarrySkillEquipSeparator(int _1)
+	private void OnChangeCarrySkillEquipSeparator(int p1)
 	{
-		new EquipSeparatorBigStarSelectReqNetTask(m_equipSeparatorType, m_staticActor._0024MIC(), _1).Send((EquipSeparatorBigStarSelectReqNetTask equipSeparatorBigStarSelectReqNetTask) =>
+		new EquipSeparatorBigStarSelectReqNetTask(m_equipSeparatorType, m_staticActor._0024IJC(), p1).Send((EquipSeparatorBigStarSelectReqNetTask equipSeparatorBigStarSelectReqNetTask) =>
 		{
 			if (equipSeparatorBigStarSelectReqNetTask.Result == 0)
 			{
-				Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(m_staticActor._0024MIC());
+				Singleton<EquipSeparatorDataManager>.Instance.UpdateActor(m_staticActor._0024IJC());
 				UpdateCarryCenterStep();
-				m_goTitleCarry.SetActiveSafely(_1: true);
+				m_goTitleCarry.SetActiveSafely(p2: true);
 			}
 		});
 	}
 
-	private void SelectSkillItem(int _1, bool _1 = false)
+	private void SelectSkillItem(int p1, bool p2 = false)
 	{
-		if (_1 < 0 || _1 >= m_skillitemList.Count)
+		if (p1 < 0 || p1 >= m_skillitemList.Count)
 		{
 			return;
 		}
-		DesitnyUISkillItemCtrl component = m_skillitemList.get_Item(_1).GetComponent<DesitnyUISkillItemCtrl>();
+		DesitnyUISkillItemCtrl component = m_skillitemList.get_Item(p1).GetComponent<DesitnyUISkillItemCtrl>();
 		if (component.StepInfo == null)
 		{
-			DebugUtility._0024rdb("Invalid StepInfo");
+			DebugUtility._0024WDb("Invalid StepInfo");
 			return;
 		}
 		for (int i = 0; i < m_skillitemList.Count; i++)
 		{
-			m_skillitemList.get_Item(i).GetComponent<DesitnyUISkillItemCtrl>().SetSelect(i == _1);
+			m_skillitemList.get_Item(i).GetComponent<DesitnyUISkillItemCtrl>().SetSelect(i == p1);
 		}
-		m_goCenterSel.SetActiveSafely(_1: false);
+		m_goCenterSel.SetActiveSafely(p2: false);
 		int iD = component.StepInfo.ID;
-		if (component.IsLocked && component.CanUnLock && _1)
+		if (component.IsLocked && component.CanUnLock && p2)
 		{
 			DestinyCharacterStarGazingLevelUpNetTask destinyCharacterStarGazingLevelUpNetTask = new DestinyCharacterStarGazingLevelUpNetTask(m_chrID, iD);
 			destinyCharacterStarGazingLevelUpNetTask.EventOnGetStargazingLevelUpAck = OnLevelUpAck;
 			destinyCharacterStarGazingLevelUpNetTask.Start();
 		}
-		UpdateResultInfo(_1, component);
+		UpdateResultInfo(p1, component);
 	}
 
-	private void UpdateResultInfo(int _1, DesitnyUISkillItemCtrl _1)
+	private void UpdateResultInfo(int p1, DesitnyUISkillItemCtrl p2)
 	{
-		UpdateUpGrade(_1, _1.StepInfo, _1.Level);
+		UpdateUpGrade(p1, p2.StepInfo, p2.Level);
 		UpdateOneGradeBtn();
 	}
 
-	private void UpdateUpGrade(int _1, ConfigDataCharacterStargazingStepInfo _1, int _1)
+	private void UpdateUpGrade(int p1, ConfigDataCharacterStargazingStepInfo p2, int p3)
 	{
-		m_goCenterTips.SetActiveSafely(_1: false);
-		m_stepCfg = _1;
+		m_goCenterTips.SetActiveSafely(p2: false);
+		m_stepCfg = p2;
 		if (m_staticActor == null)
 		{
 			return;
 		}
 		ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo = null;
 		ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo2 = null;
-		if (_1 == null || _1 < 0)
+		if (p2 == null || p3 < 0)
 		{
 			m_levelstate.SetToUIStateExtra("Normal");
-			m_starupgo.GetComponent<DSUpgradeUICtrl>().ShowState((_1 == 0) ? canunlockName : inactiveStateName);
+			m_starupgo.GetComponent<DSUpgradeUICtrl>().ShowState((p3 == 0) ? canunlockName : inactiveStateName);
 			m_curLv.text = "0";
-			if (_1 != null)
+			if (p2 != null)
 			{
-				m_maxLv.text = _1.LevelNum.ToString();
+				m_maxLv.text = p2.LevelNum.ToString();
 			}
-			if (_1 == 6)
+			if (p1 == 6)
 			{
-				m_goCenterTips.SetActiveSafely(_1: true);
+				m_goCenterTips.SetActiveSafely(p2: true);
 			}
 		}
-		else if (_1 >= _1.LevelNum)
+		else if (p3 >= p2.LevelNum)
 		{
 			m_levelstate.SetToUIStateExtra("Max");
-			configDataCharacterStargazingLevelInfo = m_staticActor._0024TKd(_1.ID, _1.LevelNum);
+			configDataCharacterStargazingLevelInfo = m_staticActor._0024VLd(p2.ID, p2.LevelNum);
 		}
 		else
 		{
 			m_levelstate.SetToUIStateExtra("Normal");
-			m_curLv.text = _1.ToString();
-			m_maxLv.text = _1.LevelNum.ToString();
-			configDataCharacterStargazingLevelInfo = m_staticActor._0024TKd(_1.ID, _1);
-			configDataCharacterStargazingLevelInfo2 = m_staticActor._0024TKd(_1.ID, _1 + 1);
+			m_curLv.text = p3.ToString();
+			m_maxLv.text = p2.LevelNum.ToString();
+			configDataCharacterStargazingLevelInfo = m_staticActor._0024VLd(p2.ID, p3);
+			configDataCharacterStargazingLevelInfo2 = m_staticActor._0024VLd(p2.ID, p3 + 1);
 		}
 		if (configDataCharacterStargazingLevelInfo != null)
 		{
 			m_curProp.GetComponent<DSPropertyUICtrl>().ShowProperty(configDataCharacterStargazingLevelInfo, m_stepCfg.StepType == StargazingStepType.StargazingStepType_BigStar);
 		}
-		else if (_1 != null && _1 < 0)
+		else if (p2 != null && p3 < 0)
 		{
-			m_curProp.GetComponent<DSPropertyUICtrl>().SetPropActive(_1: false, _1.CharacterLevel);
+			m_curProp.GetComponent<DSPropertyUICtrl>().SetPropActive(p1: false, p2.CharacterLevel);
 		}
 		else
 		{
-			m_curProp.GetComponent<DSPropertyUICtrl>().SetPropActive(false);
+			m_curProp.GetComponent<DSPropertyUICtrl>().SetPropActive(p1: false);
 		}
-		m_resPropGrp.SetActiveSafely(_1: true);
-		m_centerPropGrp.SetActiveSafely(_1: false);
+		m_resPropGrp.SetActiveSafely(p2: true);
+		m_centerPropGrp.SetActiveSafely(p2: false);
 		if (m_equipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
 			if (configDataCharacterStargazingLevelInfo2 != null)
 			{
-				m_nextProp.SetActiveSafely(_1: true);
+				m_nextProp.SetActiveSafely(p2: true);
 				m_nextProp.GetComponent<DSPropertyUICtrl>().ShowProperty(configDataCharacterStargazingLevelInfo2, m_stepCfg.StepType == StargazingStepType.StargazingStepType_BigStar);
-				m_starupgo.GetComponent<DSUpgradeUICtrl>().SetActiveSafely(_1: true);
-				m_starupgo.GetComponent<DSUpgradeUICtrl>().UpdateUpgradeInfo(m_chrID, _1.ID);
+				m_starupgo.GetComponent<DSUpgradeUICtrl>().SetActiveSafely(p2: true);
+				m_starupgo.GetComponent<DSUpgradeUICtrl>().UpdateUpgradeInfo(m_chrID, p2.ID);
 			}
-			else if (_1 <= 6)
+			else if (p1 <= 6)
 			{
-				m_nextProp.SetActiveSafely(_1: false);
-				if (_1 <= 5)
+				m_nextProp.SetActiveSafely(p2: false);
+				if (p1 <= 5)
 				{
-					m_starupgo.SetActiveSafely(_1: false);
+					m_starupgo.SetActiveSafely(p2: false);
 				}
 				else
 				{
-					m_starupgo.SetActiveSafely(_1: true);
-					m_starupgo.GetComponent<DSUpgradeUICtrl>().UpdateUpgradeInfo(m_chrID, _1.ID);
-					ShowCenterStepProp(m_staticActor._0024gNC());
+					m_starupgo.SetActiveSafely(p2: true);
+					m_starupgo.GetComponent<DSUpgradeUICtrl>().UpdateUpgradeInfo(m_chrID, p2.ID);
+					ShowCenterStepProp(m_staticActor._0024EOC());
 				}
 			}
 			else
 			{
-				ShowCenterStepProp(_1.ID);
-				m_starupgo.SetActiveSafely(_1: false);
+				ShowCenterStepProp(p2.ID);
+				m_starupgo.SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
-			m_nextProp.SetActiveSafely(_1: false);
-			m_starupgo.SetActiveSafely(_1: false);
+			m_nextProp.SetActiveSafely(p2: false);
+			m_starupgo.SetActiveSafely(p2: false);
 			if (configDataCharacterStargazingLevelInfo2 == null)
 			{
-				if (_1 <= 6)
+				if (p1 <= 6)
 				{
-					m_nextProp.SetActiveSafely(_1: false);
-					if (_1 > 5)
+					m_nextProp.SetActiveSafely(p2: false);
+					if (p1 > 5)
 					{
-						ShowCenterStepProp(m_staticActor._0024gNC());
+						ShowCenterStepProp(m_staticActor._0024EOC());
 					}
 				}
 				else
 				{
-					ShowCenterStepProp(_1.ID);
+					ShowCenterStepProp(p2.ID);
 				}
 			}
 		}
-		if (_1 <= 6)
+		if (p1 <= 6)
 		{
-			m_uiNameState.SetToUIStateExtra((_1 + 1).ToString());
-			if (_1 <= 5)
+			m_uiNameState.SetToUIStateExtra((p1 + 1).ToString());
+			if (p1 <= 5)
 			{
-				Transform transform = m_uiNameState.transform.Find("Text" + (_1 + 1));
+				Transform transform = m_uiNameState.transform.Find("Text" + (p1 + 1));
 				if (transform != null)
 				{
 					Text component = transform.GetComponent<Text>();
 					if (component != null)
 					{
-						component.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+						component.text = ConfigDataUtils._0024Shb(p2.NameStrKey);
 					}
 				}
 			}
 			else
 			{
-				SetTitleText("7", _1);
+				SetTitleText("7", p2);
 			}
 			m_PanelTitleSwitchState.SetToUIStateExtra("PanelTitle");
-			m_goTitleCarry.SetActiveSafely(_1: false);
+			m_goTitleCarry.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_uiNameState.SetToUIStateExtra(_1.Comment);
-			SetTitleText(_1.Comment, _1);
+			m_uiNameState.SetToUIStateExtra(p2.Comment);
+			SetTitleText(p2.Comment, p2);
 			m_PanelTitleSwitchState.SetToUIStateExtra("PanelTitle2");
-			m_goTitleCarry.SetActiveSafely(_1.ID == m_staticActor._0024gNC());
+			m_goTitleCarry.SetActiveSafely(p2.ID == m_staticActor._0024EOC());
 		}
 	}
 
-	public void SetTitleText(string _1, ConfigDataCharacterStargazingStepInfo _1)
+	public void SetTitleText(string p1, ConfigDataCharacterStargazingStepInfo p2)
 	{
-		string text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		Transform transform = m_uiNameState.transform.Find("Text" + _1);
+		string text = ConfigDataUtils._0024Shb(p2.NameStrKey);
+		Transform transform = m_uiNameState.transform.Find("Text" + p1);
 		if (transform != null)
 		{
 			Text component = transform.GetComponent<Text>();
@@ -938,7 +938,7 @@ public class DesitnyUISkillController : UIControllerBase
 				component.text = text.Substring(0, 1);
 			}
 		}
-		transform = m_uiNameState.transform.Find("Text" + _1 + "_1");
+		transform = m_uiNameState.transform.Find("Text" + p1 + "_1");
 		if (transform != null)
 		{
 			Text component2 = transform.GetComponent<Text>();
@@ -949,35 +949,35 @@ public class DesitnyUISkillController : UIControllerBase
 		}
 	}
 
-	public void ShowCenterStepProp(int _1)
+	public void ShowCenterStepProp(int p1)
 	{
 		if (m_staticActor == null)
 		{
 			return;
 		}
-		CharacterStargazingStepInfo characterStargazingStepInfo = m_staticActor._0024fNC(_1);
+		CharacterStargazingStepInfo characterStargazingStepInfo = m_staticActor._0024DOC(p1);
 		if (characterStargazingStepInfo == null)
 		{
 			return;
 		}
-		m_resPropGrp.SetActiveSafely(_1: false);
-		m_centerPropGrp.SetActiveSafely(_1: true);
+		m_resPropGrp.SetActiveSafely(p2: false);
+		m_centerPropGrp.SetActiveSafely(p2: true);
 		ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(characterStargazingStepInfo.StepId);
 		if (configDataCharacterStargazingStepInfo == null)
 		{
 			return;
 		}
 		m_imgCenterStepProp.SetSpriteSafely(AssetUtility.GetSprite(configDataCharacterStargazingStepInfo.Icon));
-		m_txtCenterStepPropName.SetTextSafely(ConfigDataUtils._0024MGb(configDataCharacterStargazingStepInfo.NameStrKey));
+		m_txtCenterStepPropName.SetTextSafely(ConfigDataUtils._0024Shb(configDataCharacterStargazingStepInfo.NameStrKey));
 		if (characterStargazingStepInfo.Level == 0)
 		{
-			m_txtCenterStepProp.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotUnlocked));
+			m_txtCenterStepProp.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_NotUnlocked));
 			return;
 		}
-		ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo = m_staticActor._0024TKd(configDataCharacterStargazingStepInfo.ID, characterStargazingStepInfo.Level);
+		ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo = m_staticActor._0024VLd(configDataCharacterStargazingStepInfo.ID, characterStargazingStepInfo.Level);
 		if (configDataCharacterStargazingLevelInfo != null)
 		{
-			m_txtCenterStepProp.SetTextSafely(ConfigDataUtils._0024MGb(configDataCharacterStargazingLevelInfo.Descript2StrKey));
+			m_txtCenterStepProp.SetTextSafely(ConfigDataUtils._0024Shb(configDataCharacterStargazingLevelInfo.Descript2StrKey));
 		}
 	}
 
@@ -992,9 +992,9 @@ public class DesitnyUISkillController : UIControllerBase
 		{
 			int stepID = m_stepCfg.ID;
 			DestinyCharacterBigStarGazingLevelUpNetTask destinyCharacterBigStarGazingLevelUpNetTask = new DestinyCharacterBigStarGazingLevelUpNetTask(m_chrID, m_stepCfg.ID);
-			destinyCharacterBigStarGazingLevelUpNetTask.EventOnStop += (Task task) =>
+			destinyCharacterBigStarGazingLevelUpNetTask.EventOnStop += (Task p1) =>
 			{
-				if (!(task is DestinyCharacterBigStarGazingLevelUpNetTask destinyCharacterBigStarGazingLevelUpNetTask2))
+				if (!(p1 is DestinyCharacterBigStarGazingLevelUpNetTask destinyCharacterBigStarGazingLevelUpNetTask2))
 				{
 					Debug.LogError("DestinyCharacterBigStarGazingLevelUpNetTask == null");
 				}
@@ -1036,12 +1036,12 @@ public class DesitnyUISkillController : UIControllerBase
 	{
 		if (m_equipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			return GameStaticVar.gamePlayer._0024qmD(m_chrID);
+			return GameStaticVar.gamePlayer._0024snD(m_chrID);
 		}
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024GsD(m_equipSeparatorType, m_chrID);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ItD(m_equipSeparatorType, m_chrID);
 		if (staticActor == null)
 		{
-			return GameStaticVar.gamePlayer._0024qmD(m_chrID);
+			return GameStaticVar.gamePlayer._0024snD(m_chrID);
 		}
 		return staticActor;
 	}

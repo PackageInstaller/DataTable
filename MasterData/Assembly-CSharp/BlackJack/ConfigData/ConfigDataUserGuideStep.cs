@@ -154,7 +154,7 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUserGuideStep()
@@ -162,21 +162,21 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUserGuideStep(ConfigDataUserGuideStep _1)
+	public ConfigDataUserGuideStep(ConfigDataUserGuideStep p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BranchGroupIdList_ = _1.BranchGroupIdList_.Clone();
-		TriggerType_ = _1.TriggerType_;
-		TriggerParamList_ = _1.TriggerParamList_.Clone();
-		TriggerConditionList_ = _1.TriggerConditionList_.Clone();
-		TriggerActionType_ = _1.TriggerActionType_;
-		TriggerActionParamList_ = _1.TriggerActionParamList_.Clone();
-		TriggerInterruptConditionList_ = _1.TriggerInterruptConditionList_.Clone();
-		ActionStartCheckEventIdList_ = _1.ActionStartCheckEventIdList_.Clone();
-		ActionEndCheckEventIdList_ = _1.ActionEndCheckEventIdList_.Clone();
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BranchGroupIdList_ = p1.BranchGroupIdList_.Clone();
+		TriggerType_ = p1.TriggerType_;
+		TriggerParamList_ = p1.TriggerParamList_.Clone();
+		TriggerConditionList_ = p1.TriggerConditionList_.Clone();
+		TriggerActionType_ = p1.TriggerActionType_;
+		TriggerActionParamList_ = p1.TriggerActionParamList_.Clone();
+		TriggerInterruptConditionList_ = p1.TriggerInterruptConditionList_.Clone();
+		ActionStartCheckEventIdList_ = p1.ActionStartCheckEventIdList_.Clone();
+		ActionEndCheckEventIdList_ = p1.ActionEndCheckEventIdList_.Clone();
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,67 +186,67 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUserGuideStep);
+		return Equals(p1 as ConfigDataUserGuideStep);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUserGuideStep _1)
+	public bool Equals(ConfigDataUserGuideStep p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!BranchGroupIdList_.Equals(_1.BranchGroupIdList_))
+		if (!BranchGroupIdList_.Equals(p1.BranchGroupIdList_))
 		{
 			return false;
 		}
-		if (TriggerType != _1.TriggerType)
+		if (TriggerType != p1.TriggerType)
 		{
 			return false;
 		}
-		if (!TriggerParamList_.Equals(_1.TriggerParamList_))
+		if (!TriggerParamList_.Equals(p1.TriggerParamList_))
 		{
 			return false;
 		}
-		if (!TriggerConditionList_.Equals(_1.TriggerConditionList_))
+		if (!TriggerConditionList_.Equals(p1.TriggerConditionList_))
 		{
 			return false;
 		}
-		if (TriggerActionType != _1.TriggerActionType)
+		if (TriggerActionType != p1.TriggerActionType)
 		{
 			return false;
 		}
-		if (!TriggerActionParamList_.Equals(_1.TriggerActionParamList_))
+		if (!TriggerActionParamList_.Equals(p1.TriggerActionParamList_))
 		{
 			return false;
 		}
-		if (!TriggerInterruptConditionList_.Equals(_1.TriggerInterruptConditionList_))
+		if (!TriggerInterruptConditionList_.Equals(p1.TriggerInterruptConditionList_))
 		{
 			return false;
 		}
-		if (!ActionStartCheckEventIdList_.Equals(_1.ActionStartCheckEventIdList_))
+		if (!ActionStartCheckEventIdList_.Equals(p1.ActionStartCheckEventIdList_))
 		{
 			return false;
 		}
-		if (!ActionEndCheckEventIdList_.Equals(_1.ActionEndCheckEventIdList_))
+		if (!ActionEndCheckEventIdList_.Equals(p1.ActionEndCheckEventIdList_))
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -290,38 +290,38 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		BranchGroupIdList_.WriteTo(_1, _repeated_BranchGroupIdList_codec);
+		BranchGroupIdList_.WriteTo(p1, _repeated_BranchGroupIdList_codec);
 		if (TriggerType != UserGuideTriggerType.UserGuideTriggerType_Empty)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)TriggerType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)TriggerType);
 		}
-		TriggerParamList_.WriteTo(_1, _repeated_TriggerParamList_codec);
-		TriggerConditionList_.WriteTo(_1, _repeated_TriggerConditionList_codec);
+		TriggerParamList_.WriteTo(p1, _repeated_TriggerParamList_codec);
+		TriggerConditionList_.WriteTo(p1, _repeated_TriggerConditionList_codec);
 		if (TriggerActionType != UserGuideTriggerActionType.UserGuideTriggerActionType_Unknow)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteEnum((int)TriggerActionType);
+			p1.WriteRawTag(56);
+			p1.WriteEnum((int)TriggerActionType);
 		}
-		TriggerActionParamList_.WriteTo(_1, _repeated_TriggerActionParamList_codec);
-		TriggerInterruptConditionList_.WriteTo(_1, _repeated_TriggerInterruptConditionList_codec);
-		ActionStartCheckEventIdList_.WriteTo(_1, _repeated_ActionStartCheckEventIdList_codec);
-		ActionEndCheckEventIdList_.WriteTo(_1, _repeated_ActionEndCheckEventIdList_codec);
+		TriggerActionParamList_.WriteTo(p1, _repeated_TriggerActionParamList_codec);
+		TriggerInterruptConditionList_.WriteTo(p1, _repeated_TriggerInterruptConditionList_codec);
+		ActionStartCheckEventIdList_.WriteTo(p1, _repeated_ActionStartCheckEventIdList_codec);
+		ActionEndCheckEventIdList_.WriteTo(p1, _repeated_ActionEndCheckEventIdList_codec);
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -360,20 +360,20 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUserGuideStep _1)
+	public void MergeFrom(ConfigDataUserGuideStep p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (BranchGroupIdList_ == CommonFields.DefaultInts)
 		{
 			BranchGroupIdList_ = CommonFields.TempInts;
-			BranchGroupIdList_.Add(_1.BranchGroupIdList_);
+			BranchGroupIdList_.Add(p1.BranchGroupIdList_);
 			if (BranchGroupIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -385,16 +385,16 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 		}
 		else
 		{
-			BranchGroupIdList_.Add(_1.BranchGroupIdList_);
+			BranchGroupIdList_.Add(p1.BranchGroupIdList_);
 		}
-		if (_1.TriggerType != UserGuideTriggerType.UserGuideTriggerType_Empty)
+		if (p1.TriggerType != UserGuideTriggerType.UserGuideTriggerType_Empty)
 		{
-			TriggerType = _1.TriggerType;
+			TriggerType = p1.TriggerType;
 		}
 		if (TriggerParamList_ == CommonFields.DefaultStrings)
 		{
 			TriggerParamList_ = CommonFields.TempStrings;
-			TriggerParamList_.Add(_1.TriggerParamList_);
+			TriggerParamList_.Add(p1.TriggerParamList_);
 			if (TriggerParamList_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -406,12 +406,12 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 		}
 		else
 		{
-			TriggerParamList_.Add(_1.TriggerParamList_);
+			TriggerParamList_.Add(p1.TriggerParamList_);
 		}
 		if (TriggerConditionList_ == CommonFields.DefaultUserGuideTriggerConditionInfos)
 		{
 			TriggerConditionList_ = CommonFields.TempUserGuideTriggerConditionInfos;
-			TriggerConditionList_.Add(_1.TriggerConditionList_);
+			TriggerConditionList_.Add(p1.TriggerConditionList_);
 			if (TriggerConditionList_.Count != 0)
 			{
 				CommonFields.TempUserGuideTriggerConditionInfos = new RepeatedField<UserGuideTriggerConditionInfo>();
@@ -423,16 +423,16 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 		}
 		else
 		{
-			TriggerConditionList_.Add(_1.TriggerConditionList_);
+			TriggerConditionList_.Add(p1.TriggerConditionList_);
 		}
-		if (_1.TriggerActionType != UserGuideTriggerActionType.UserGuideTriggerActionType_Unknow)
+		if (p1.TriggerActionType != UserGuideTriggerActionType.UserGuideTriggerActionType_Unknow)
 		{
-			TriggerActionType = _1.TriggerActionType;
+			TriggerActionType = p1.TriggerActionType;
 		}
 		if (TriggerActionParamList_ == CommonFields.DefaultStrings)
 		{
 			TriggerActionParamList_ = CommonFields.TempStrings;
-			TriggerActionParamList_.Add(_1.TriggerActionParamList_);
+			TriggerActionParamList_.Add(p1.TriggerActionParamList_);
 			if (TriggerActionParamList_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -444,12 +444,12 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 		}
 		else
 		{
-			TriggerActionParamList_.Add(_1.TriggerActionParamList_);
+			TriggerActionParamList_.Add(p1.TriggerActionParamList_);
 		}
 		if (TriggerInterruptConditionList_ == CommonFields.DefaultUserGuideTriggerConditionInfos)
 		{
 			TriggerInterruptConditionList_ = CommonFields.TempUserGuideTriggerConditionInfos;
-			TriggerInterruptConditionList_.Add(_1.TriggerInterruptConditionList_);
+			TriggerInterruptConditionList_.Add(p1.TriggerInterruptConditionList_);
 			if (TriggerInterruptConditionList_.Count != 0)
 			{
 				CommonFields.TempUserGuideTriggerConditionInfos = new RepeatedField<UserGuideTriggerConditionInfo>();
@@ -461,12 +461,12 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 		}
 		else
 		{
-			TriggerInterruptConditionList_.Add(_1.TriggerInterruptConditionList_);
+			TriggerInterruptConditionList_.Add(p1.TriggerInterruptConditionList_);
 		}
 		if (ActionStartCheckEventIdList_ == CommonFields.DefaultInts)
 		{
 			ActionStartCheckEventIdList_ = CommonFields.TempInts;
-			ActionStartCheckEventIdList_.Add(_1.ActionStartCheckEventIdList_);
+			ActionStartCheckEventIdList_.Add(p1.ActionStartCheckEventIdList_);
 			if (ActionStartCheckEventIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -478,12 +478,12 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 		}
 		else
 		{
-			ActionStartCheckEventIdList_.Add(_1.ActionStartCheckEventIdList_);
+			ActionStartCheckEventIdList_.Add(p1.ActionStartCheckEventIdList_);
 		}
 		if (ActionEndCheckEventIdList_ == CommonFields.DefaultInts)
 		{
 			ActionEndCheckEventIdList_ = CommonFields.TempInts;
-			ActionEndCheckEventIdList_.Add(_1.ActionEndCheckEventIdList_);
+			ActionEndCheckEventIdList_.Add(p1.ActionEndCheckEventIdList_);
 			if (ActionEndCheckEventIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -495,35 +495,35 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 		}
 		else
 		{
-			ActionEndCheckEventIdList_.Add(_1.ActionEndCheckEventIdList_);
+			ActionEndCheckEventIdList_.Add(p1.ActionEndCheckEventIdList_);
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (BranchGroupIdList_ == CommonFields.DefaultInts)
 				{
 					BranchGroupIdList_ = CommonFields.TempInts;
-					BranchGroupIdList_.AddEntriesFrom(_1, _repeated_BranchGroupIdList_codec);
+					BranchGroupIdList_.AddEntriesFrom(p1, _repeated_BranchGroupIdList_codec);
 					if (BranchGroupIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -535,17 +535,17 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 				}
 				else
 				{
-					BranchGroupIdList_.AddEntriesFrom(_1, _repeated_BranchGroupIdList_codec);
+					BranchGroupIdList_.AddEntriesFrom(p1, _repeated_BranchGroupIdList_codec);
 				}
 				break;
 			case 32u:
-				TriggerType_ = (UserGuideTriggerType)_1.ReadEnum();
+				TriggerType_ = (UserGuideTriggerType)p1.ReadEnum();
 				break;
 			case 42u:
 				if (TriggerParamList_ == CommonFields.DefaultStrings)
 				{
 					TriggerParamList_ = CommonFields.TempStrings;
-					TriggerParamList_.AddEntriesFrom(_1, _repeated_TriggerParamList_codec);
+					TriggerParamList_.AddEntriesFrom(p1, _repeated_TriggerParamList_codec);
 					if (TriggerParamList_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -557,14 +557,14 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 				}
 				else
 				{
-					TriggerParamList_.AddEntriesFrom(_1, _repeated_TriggerParamList_codec);
+					TriggerParamList_.AddEntriesFrom(p1, _repeated_TriggerParamList_codec);
 				}
 				break;
 			case 50u:
 				if (TriggerConditionList_ == CommonFields.DefaultUserGuideTriggerConditionInfos)
 				{
 					TriggerConditionList_ = CommonFields.TempUserGuideTriggerConditionInfos;
-					TriggerConditionList_.AddEntriesFrom(_1, _repeated_TriggerConditionList_codec);
+					TriggerConditionList_.AddEntriesFrom(p1, _repeated_TriggerConditionList_codec);
 					if (TriggerConditionList_.Count != 0)
 					{
 						CommonFields.TempUserGuideTriggerConditionInfos = new RepeatedField<UserGuideTriggerConditionInfo>();
@@ -576,17 +576,17 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 				}
 				else
 				{
-					TriggerConditionList_.AddEntriesFrom(_1, _repeated_TriggerConditionList_codec);
+					TriggerConditionList_.AddEntriesFrom(p1, _repeated_TriggerConditionList_codec);
 				}
 				break;
 			case 56u:
-				TriggerActionType_ = (UserGuideTriggerActionType)_1.ReadEnum();
+				TriggerActionType_ = (UserGuideTriggerActionType)p1.ReadEnum();
 				break;
 			case 66u:
 				if (TriggerActionParamList_ == CommonFields.DefaultStrings)
 				{
 					TriggerActionParamList_ = CommonFields.TempStrings;
-					TriggerActionParamList_.AddEntriesFrom(_1, _repeated_TriggerActionParamList_codec);
+					TriggerActionParamList_.AddEntriesFrom(p1, _repeated_TriggerActionParamList_codec);
 					if (TriggerActionParamList_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -598,14 +598,14 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 				}
 				else
 				{
-					TriggerActionParamList_.AddEntriesFrom(_1, _repeated_TriggerActionParamList_codec);
+					TriggerActionParamList_.AddEntriesFrom(p1, _repeated_TriggerActionParamList_codec);
 				}
 				break;
 			case 74u:
 				if (TriggerInterruptConditionList_ == CommonFields.DefaultUserGuideTriggerConditionInfos)
 				{
 					TriggerInterruptConditionList_ = CommonFields.TempUserGuideTriggerConditionInfos;
-					TriggerInterruptConditionList_.AddEntriesFrom(_1, _repeated_TriggerInterruptConditionList_codec);
+					TriggerInterruptConditionList_.AddEntriesFrom(p1, _repeated_TriggerInterruptConditionList_codec);
 					if (TriggerInterruptConditionList_.Count != 0)
 					{
 						CommonFields.TempUserGuideTriggerConditionInfos = new RepeatedField<UserGuideTriggerConditionInfo>();
@@ -617,7 +617,7 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 				}
 				else
 				{
-					TriggerInterruptConditionList_.AddEntriesFrom(_1, _repeated_TriggerInterruptConditionList_codec);
+					TriggerInterruptConditionList_.AddEntriesFrom(p1, _repeated_TriggerInterruptConditionList_codec);
 				}
 				break;
 			case 80u:
@@ -625,7 +625,7 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 				if (ActionStartCheckEventIdList_ == CommonFields.DefaultInts)
 				{
 					ActionStartCheckEventIdList_ = CommonFields.TempInts;
-					ActionStartCheckEventIdList_.AddEntriesFrom(_1, _repeated_ActionStartCheckEventIdList_codec);
+					ActionStartCheckEventIdList_.AddEntriesFrom(p1, _repeated_ActionStartCheckEventIdList_codec);
 					if (ActionStartCheckEventIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -637,7 +637,7 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 				}
 				else
 				{
-					ActionStartCheckEventIdList_.AddEntriesFrom(_1, _repeated_ActionStartCheckEventIdList_codec);
+					ActionStartCheckEventIdList_.AddEntriesFrom(p1, _repeated_ActionStartCheckEventIdList_codec);
 				}
 				break;
 			case 88u:
@@ -645,7 +645,7 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 				if (ActionEndCheckEventIdList_ == CommonFields.DefaultInts)
 				{
 					ActionEndCheckEventIdList_ = CommonFields.TempInts;
-					ActionEndCheckEventIdList_.AddEntriesFrom(_1, _repeated_ActionEndCheckEventIdList_codec);
+					ActionEndCheckEventIdList_.AddEntriesFrom(p1, _repeated_ActionEndCheckEventIdList_codec);
 					if (ActionEndCheckEventIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -657,11 +657,11 @@ public sealed class ConfigDataUserGuideStep : IMessage<ConfigDataUserGuideStep>,
 				}
 				else
 				{
-					ActionEndCheckEventIdList_.AddEntriesFrom(_1, _repeated_ActionEndCheckEventIdList_codec);
+					ActionEndCheckEventIdList_.AddEntriesFrom(p1, _repeated_ActionEndCheckEventIdList_codec);
 				}
 				break;
 			case 98u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

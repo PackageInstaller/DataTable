@@ -30,18 +30,18 @@ public class SBSectFormationTacticHeroItemController : UIControllerBase
 
 	public SBSectFormationUITask.FormationActorTacticInfo TacticInfo { get; private set; }
 
-	public void UpdateView(SBSectFormationUITask.FormationActorTacticInfo _1)
+	public void UpdateView(SBSectFormationUITask.FormationActorTacticInfo p1)
 	{
-		TacticInfo = _1;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024yde(TacticInfo.CharId);
+		TacticInfo = p1;
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024GEe(TacticInfo.CharId);
 		if (staticActor != null)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(TacticInfo.CharId);
-			m_heroIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(staticActor._0024NIC()));
-			m_propertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(staticActor._0024cFC(), staticActor._0024MIC()));
-			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)staticActor._0024eFC());
+			m_heroIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(staticActor._0024JJC()));
+			m_propertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(staticActor._0024XgC(), staticActor._0024IJC()));
+			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)staticActor._0024ZgC());
 			m_jobIcon.sprite = ((configDataCareerInfo != null) ? AssetUtility.GetSprite(configDataCareerInfo.BattleIconPath) : null);
-			UIUtility.SetCircleRarityImgByCharId(staticActor.GetCharacterId(), staticActor._0024EFC(), m_rarityImage);
+			UIUtility.SetCircleRarityImgByCharId(staticActor.GetCharacterId(), staticActor._0024aGC(), m_rarityImage);
 			ColorWeaknessComp component = m_propertyIcon.GetComponent<ColorWeaknessComp>();
 			if (component != null)
 			{
@@ -50,8 +50,8 @@ public class SBSectFormationTacticHeroItemController : UIControllerBase
 		}
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectStateCtrl.SetToUIStateExtra(_1 ? "Select" : "Unselect", false, false);
+		m_selectStateCtrl.SetToUIStateExtra(p1 ? "Select" : "Unselect", p2: false, p3: false);
 	}
 }

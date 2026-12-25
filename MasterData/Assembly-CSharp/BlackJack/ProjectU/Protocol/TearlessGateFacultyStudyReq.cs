@@ -44,11 +44,11 @@ public sealed class TearlessGateFacultyStudyReq : IMessage<TearlessGateFacultySt
 	}
 
 	[DebuggerNonUserCode]
-	public TearlessGateFacultyStudyReq(TearlessGateFacultyStudyReq _1)
+	public TearlessGateFacultyStudyReq(TearlessGateFacultyStudyReq p1)
 		: this()
 	{
-		FacultyId_ = _1.FacultyId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		FacultyId_ = p1.FacultyId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class TearlessGateFacultyStudyReq : IMessage<TearlessGateFacultySt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TearlessGateFacultyStudyReq);
+		return Equals(p1 as TearlessGateFacultyStudyReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TearlessGateFacultyStudyReq _1)
+	public bool Equals(TearlessGateFacultyStudyReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (FacultyId != _1.FacultyId)
+		if (FacultyId != p1.FacultyId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class TearlessGateFacultyStudyReq : IMessage<TearlessGateFacultySt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (FacultyId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(FacultyId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(FacultyId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class TearlessGateFacultyStudyReq : IMessage<TearlessGateFacultySt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TearlessGateFacultyStudyReq _1)
+	public void MergeFrom(TearlessGateFacultyStudyReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.FacultyId != 0)
+			if (p1.FacultyId != 0)
 			{
-				FacultyId = _1.FacultyId;
+				FacultyId = p1.FacultyId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				FacultyId = _1.ReadInt32();
+				FacultyId = p1.ReadInt32();
 			}
 		}
 	}

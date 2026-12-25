@@ -82,9 +82,9 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 
 	public event Action<int> EventOnEnterAreaPlace;
 
-	public void Init(UnitySceneLayer _1, int _1)
+	public void Init(UnitySceneLayer p1, int p2)
 	{
-		foreach (GameObject unitySceneRootObj in _1.UnitySceneRootObjs)
+		foreach (GameObject unitySceneRootObj in p1.UnitySceneRootObjs)
 		{
 			if (unitySceneRootObj.name.Equals("Root"))
 			{
@@ -103,7 +103,7 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 				m_mapSize.y = component.size.z;
 			}
 		}
-		m_areaId = _1;
+		m_areaId = p2;
 		InitAllAreaPlace();
 		InitAllEvent();
 		UpdateAllEvent();
@@ -158,29 +158,29 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 				m_heroSpawnEffect = SouShenUIUtility.InstantiateByPath("Assets/GameProject/RuntimeAssets/FX/SkillFX42_ABS/Fx_CardSkill/Prefab/FX_SouShen_transfer.prefab", m_heroCtrl.m_actorDummy);
 				return;
 			}
-			m_heroSpawnEffect.SetActiveSafely(_1: false);
-			m_heroSpawnEffect.SetActiveSafely(_1: true);
+			m_heroSpawnEffect.SetActiveSafely(p2: false);
+			m_heroSpawnEffect.SetActiveSafely(p2: true);
 		}
 	}
 
-	public void SpawnHeroActor(bool _1)
+	public void SpawnHeroActor(bool p1)
 	{
 		m_needPlayHeroSpawnEffect = false;
 		if (m_heroSpawnEffect != null)
 		{
-			m_heroSpawnEffect.SetActiveSafely(_1: false);
+			m_heroSpawnEffect.SetActiveSafely(p2: false);
 		}
-		SouShenExploreClientData _2 = null;
-		SouShenAreaSaveData _3 = null;
-		bool positionByAreaId = Singleton<SouShenLocalDataManager>.Instance.GetPositionByAreaId(m_areaId, out _3);
-		bool flag = GameStaticVar.gamePlayer._0024gbD(m_areaId, out _2);
-		if (positionByAreaId && (_1 || _2 == null || _3.m_time >= _2.Time))
+		SouShenExploreClientData p2 = null;
+		SouShenAreaSaveData p3 = null;
+		bool positionByAreaId = Singleton<SouShenLocalDataManager>.Instance.GetPositionByAreaId(m_areaId, out p3);
+		bool flag = GameStaticVar.gamePlayer._0024icD(m_areaId, out p2);
+		if (positionByAreaId && (p1 || p2 == null || p3.m_time >= p2.Time))
 		{
 			Debug.Log("SouShenMapSceneController.SpawnHeroActor use localData");
-			Vector3 position = _3.m_position;
-			if (_1)
+			Vector3 position = p3.m_position;
+			if (p1)
 			{
-				Vector3 position2 = _3.m_position;
+				Vector3 position2 = p3.m_position;
 				float num = float.MaxValue;
 				for (int i = 0; i < m_spawnPointRoot.childCount; i++)
 				{
@@ -195,13 +195,13 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_YunShanRespawnTips);
 			}
 			m_heroCtrl.SetPosition(position);
-			m_currentAreaPlaceId = _3.m_placeId;
+			m_currentAreaPlaceId = p3.m_placeId;
 		}
-		else if (flag && _2 != null)
+		else if (flag && p2 != null)
 		{
 			Debug.Log("SouShenMapSceneController.SpawnHeroActor use serverData");
-			m_heroCtrl.SetPosition(new Vector3(_2.X, _2.Y, _2.Z));
-			m_currentAreaPlaceId = _2.PlaceId;
+			m_heroCtrl.SetPosition(new Vector3(p2.X, p2.Y, p2.Z));
+			m_currentAreaPlaceId = p2.PlaceId;
 		}
 		else
 		{
@@ -209,13 +209,13 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 			m_heroCtrl.SetPosition(position3);
 			m_needPlayHeroSpawnEffect = true;
 		}
-		SaveHeroPosition(_1: true);
+		SaveHeroPosition(p1: true);
 		SaveHeroPositionToServer();
 	}
 
-	public void TransferHeroActor(int _1)
+	public void TransferHeroActor(int p1)
 	{
-		Transform transform = ((_1 < m_transferPointRoot.childCount) ? m_transferPointRoot.GetChild(_1) : null);
+		Transform transform = ((p1 < m_transferPointRoot.childCount) ? m_transferPointRoot.GetChild(p1) : null);
 		if (transform == null)
 		{
 			Debug.LogError("SouShenMapSceneController.TransferHeroActor invalid transfer param");
@@ -223,7 +223,7 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 		}
 		m_heroCtrl.SetPosition(transform.position);
 		m_needPlayHeroSpawnEffect = true;
-		SaveHeroPosition(_1: true);
+		SaveHeroPosition(p1: true);
 		SaveHeroPositionToServer();
 	}
 
@@ -235,20 +235,20 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 		}
 	}
 
-	public void StartMoveActor(Vector2 _1)
+	public void StartMoveActor(Vector2 p1)
 	{
 		if (!(m_heroCtrl == null))
 		{
-			m_heroCtrl.StartMove(_1);
+			m_heroCtrl.StartMove(p1);
 		}
 	}
 
-	public void ChangeDayNight(bool _1, bool _1 = false)
+	public void ChangeDayNight(bool p1, bool p2 = false)
 	{
-		m_smoothChangeContainer.ChangeTo(_1 ? 0f : 1f, _1 ? 1f : 0f, _1 ? 0f : 2f);
-		AudioPlayUtility.PlayBackGroundMusic(_1 ? "BGM_Theme_SouShenMap_Night" : "BGM_Theme_SouShenMap_Light");
-		m_dayItemRoot.SetActiveSafely(!_1);
-		m_nightItemRoot.SetActiveSafely(_1);
+		m_smoothChangeContainer.ChangeTo(p1 ? 0f : 1f, p1 ? 1f : 0f, p2 ? 0f : 2f);
+		AudioPlayUtility.PlayBackGroundMusic(p1 ? "BGM_Theme_SouShenMap_Night" : "BGM_Theme_SouShenMap_Light");
+		m_dayItemRoot.SetActiveSafely(!p1);
+		m_nightItemRoot.SetActiveSafely(p1);
 	}
 
 	public Vector2 GetMiniMapPosition()
@@ -257,15 +257,15 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 		return new Vector2(Math.Max((position.x + m_mapSize.x / 2f) / m_mapSize.x, 0f), Math.Max((position.z + m_mapSize.y / 2f) / m_mapSize.y, 0f));
 	}
 
-	public void SaveHeroPosition(bool _1)
+	public void SaveHeroPosition(bool p1)
 	{
 		if (Singleton<SouShenLocalDataManager>.HasInstance)
 		{
 			Debug.Log("SouShenMapSceneController.SaveHeroPosition");
 			Singleton<SouShenLocalDataManager>.Instance.SavePositionByAreaId(m_areaId, m_heroCtrl.Position, GameStaticVar.playerContext.GetCurrServerTime().Ticks, m_currentAreaPlaceId);
-			if (_1)
+			if (p1)
 			{
-				Singleton<SouShenLocalDataManager>.Instance.Save(_1: true);
+				Singleton<SouShenLocalDataManager>.Instance.Save(p1: true);
 			}
 		}
 	}
@@ -294,12 +294,12 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 			{
 				if (!CheckEventValid(souShenMapEventDesc.ConfigId))
 				{
-					souShenMapEventDesc.SetActiveSafely(_1: false);
+					souShenMapEventDesc.SetActiveSafely(p2: false);
 					continue;
 				}
 				int value = ((!dictionary.TryGetValue(souShenMapEventDesc.ConfigId, out value)) ? 1 : (value + 1));
 				dictionary.set_Item(souShenMapEventDesc.ConfigId, value);
-				souShenMapEventDesc.SetActiveSafely(_1: true);
+				souShenMapEventDesc.SetActiveSafely(p2: true);
 				SouShenMapEventController souShenMapEventController = SouShenMapEventController.CreateEventController(souShenMapEventDesc, this, value);
 				souShenMapEventController.EventOnLoadActorChange += OnEventLoadActorChange;
 				m_eventControllers.Add(souShenMapEventController);
@@ -315,13 +315,13 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 		{
 			if (item.Value > 1)
 			{
-				if (!Singleton<SouShenLocalDataManager>.Instance.GetRandomValueByEventId(item.Key, out var , out var _2))
+				if (!Singleton<SouShenLocalDataManager>.Instance.GetRandomValueByEventId(item.Key, out var p, out var p2))
 				{
 					Singleton<SouShenLocalDataManager>.Instance.SaveRandomValueByEventId(item.Key, item.Value, UnityEngine.Random.Range(0, item.Value));
 				}
-				else if ( != item.Value)
+				else if (p != item.Value)
 				{
-					Singleton<SouShenLocalDataManager>.Instance.SaveRandomValueByEventId(item.Key, item.Value, _2 % item.Value);
+					Singleton<SouShenLocalDataManager>.Instance.SaveRandomValueByEventId(item.Key, item.Value, p2 % item.Value);
 				}
 			}
 			else
@@ -353,7 +353,7 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 		}
 		foreach (YunShanMapEventControllerBase eventController2 in m_eventControllers)
 		{
-			if (!(eventController2 == null) && eventController2.IsActive && eventController2.IsEnable && eventController2.IsAutoTrigger && (m_lastHandleEventId != eventController2.EventId || m_lastResumeTime + eventController2.AutoTriggerCooldown < Time.realtimeSinceStartup) && HandleEvent(eventController2 as SouShenMapEventController, _1: true))
+			if (!(eventController2 == null) && eventController2.IsActive && eventController2.IsEnable && eventController2.IsAutoTrigger && (m_lastHandleEventId != eventController2.EventId || m_lastResumeTime + eventController2.AutoTriggerCooldown < Time.realtimeSinceStartup) && HandleEvent(eventController2 as SouShenMapEventController, p2: true))
 			{
 				break;
 			}
@@ -370,11 +370,11 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 				souShenMapEventController.IsActive = souShenMapEventController.CheckIsActive();
 				if (souShenMapEventController.IsActive)
 				{
-					souShenMapEventController.SetActiveSafely(_1: true);
+					souShenMapEventController.SetActiveSafely(p2: true);
 				}
 				else
 				{
-					souShenMapEventController.SetActiveSafely(_1: false);
+					souShenMapEventController.SetActiveSafely(p2: false);
 					souShenMapEventController.Clear();
 					if (!CheckEventValid(souShenMapEventController.EventId))
 					{
@@ -385,14 +385,14 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 		}
 	}
 
-	private bool CheckEventValid(int _1)
+	private bool CheckEventValid(int p1)
 	{
-		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1);
+		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(p1);
 		if (configDataSouShenExploreEventInfo == null || configDataSouShenExploreEventInfo.Area != m_areaId)
 		{
 			return false;
 		}
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return true;
 		}
@@ -406,16 +406,16 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 				}
 			}
 		}
-		else if (!SouShenUIUtility.CheckEventFinished(_1))
+		else if (!SouShenUIUtility.CheckEventFinished(p1))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public bool HandleEvent(SouShenMapEventController _1, bool _1)
+	public bool HandleEvent(SouShenMapEventController p1, bool p2)
 	{
-		if (_1 == null || _1.TriggerType == SouShenExploreEventTriggerType.SouShenExploreEventTriggerType_None)
+		if (p1 == null || p1.TriggerType == SouShenExploreEventTriggerType.SouShenExploreEventTriggerType_None)
 		{
 			return false;
 		}
@@ -423,44 +423,44 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 		{
 			return false;
 		}
-		float num = YunShanUIUtility.Distance(_1.Position, m_heroCtrl.Position);
-		if ((_1 && (_1.CheckHeroIsInAutoTriggerCollider(m_heroCtrl.Position) || num < AutoTriggerHandleDistance)) || (!_1 && num < ClickHandleDistance))
+		float num = YunShanUIUtility.Distance(p1.Position, m_heroCtrl.Position);
+		if ((p2 && (p1.CheckHeroIsInAutoTriggerCollider(m_heroCtrl.Position) || num < AutoTriggerHandleDistance)) || (!p2 && num < ClickHandleDistance))
 		{
 			PauseAll("HandleEvent");
-			SaveHeroPosition(_1: true);
+			SaveHeroPosition(p1: true);
 			SaveHeroPositionToServer();
-			m_lastHandleEventId = _1.EventId;
-			if (_1 && _1.IsBattleEvent)
+			m_lastHandleEventId = p1.EventId;
+			if (p2 && p1.IsBattleEvent)
 			{
 				AudioPlayUtility.PlaySoundIndependently("UI_YunHeShan_JinZhanDou");
-				UIManager.Instance.GlobalUIInputEnable("YunShanMapSceneController.HandleEvent", _1: false);
+				UIManager.Instance.GlobalUIInputEnable("YunShanMapSceneController.HandleEvent", p2: false);
 				Singleton<TimerManager>.Instance.Start(1f, () =>
 				{
-					UIManager.Instance.GlobalUIInputEnable("YunShanMapSceneController.HandleEvent", _1: true);
+					UIManager.Instance.GlobalUIInputEnable("YunShanMapSceneController.HandleEvent", p2: true);
 					if (EventOnHandleEvent != null)
 					{
-						EventOnHandleEvent(_1.EventId);
+						EventOnHandleEvent(p1.EventId);
 					}
 				});
 			}
 			else if (EventOnHandleEvent != null)
 			{
-				EventOnHandleEvent(_1.EventId);
+				EventOnHandleEvent(p1.EventId);
 			}
 			return true;
 		}
-		if (!_1)
+		if (!p2)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_YunShanDistanceTooFar);
 		}
 		return false;
 	}
 
-	public void FinishEvent(SouShenMapEventController _1)
+	public void FinishEvent(SouShenMapEventController p1)
 	{
 		if (EventOnFinishEvent != null)
 		{
-			EventOnFinishEvent(_1.EventId);
+			EventOnFinishEvent(p1.EventId);
 		}
 	}
 
@@ -489,17 +489,17 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 		}
 	}
 
-	private void OnEventLoadActorChange(GameObject _1, bool _1)
+	private void OnEventLoadActorChange(GameObject p1, bool p2)
 	{
-		if (!(_1 == null) && !(m_smoothChangeMaterialHandler == null))
+		if (!(p1 == null) && !(m_smoothChangeMaterialHandler == null))
 		{
-			if (_1)
+			if (p2)
 			{
-				m_smoothChangeMaterialHandler.AddRendererFromObj(_1);
+				m_smoothChangeMaterialHandler.AddRendererFromObj(p1);
 			}
 			else
 			{
-				m_smoothChangeMaterialHandler.RemoveRendererFromObj(_1);
+				m_smoothChangeMaterialHandler.RemoveRendererFromObj(p1);
 			}
 		}
 	}
@@ -539,14 +539,14 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 		}
 	}
 
-	public void OnAreaPlaceEnter(int _1)
+	public void OnAreaPlaceEnter(int p1)
 	{
-		if (_1 != m_currentAreaPlaceId)
+		if (p1 != m_currentAreaPlaceId)
 		{
-			m_currentAreaPlaceId = _1;
+			m_currentAreaPlaceId = p1;
 			if (EventOnEnterAreaPlace != null)
 			{
-				EventOnEnterAreaPlace(_1);
+				EventOnEnterAreaPlace(p1);
 			}
 		}
 	}

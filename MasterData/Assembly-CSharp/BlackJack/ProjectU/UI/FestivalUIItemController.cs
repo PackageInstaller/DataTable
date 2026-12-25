@@ -33,7 +33,7 @@ public class FestivalUIItemController : FestivalUIItemBaseController
 		{
 			if (m_isUnlock)
 			{
-				component._0024Fpb();
+				component._0024nPb();
 			}
 			component.SetActiveSafely(m_isUnlock);
 		}
@@ -46,10 +46,10 @@ public class FestivalUIItemController : FestivalUIItemBaseController
 		CommonUIStateController component = m_btn.GetComponent<CommonUIStateController>();
 		if ((bool)component)
 		{
-			string text = (m_isUnlock ? "Light" : "Gray");
-			if (component.GetUIStateDescByName(text) != null)
+			string p = (m_isUnlock ? "Light" : "Gray");
+			if (component.GetUIStateDescByName(p) != null)
 			{
-				component.SetToUIStateExtra(text, true);
+				component.SetToUIStateExtra(p, p2: true);
 			}
 		}
 	}

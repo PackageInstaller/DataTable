@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActionProcessSummonGroupEnd : ActionProcess
 {
-	public ActionProcessSummonGroupEnd(int _1)
-		: base(_1)
+	public ActionProcessSummonGroupEnd(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SummonGroupEnd;
 	}

@@ -4,24 +4,24 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufRemoveCD4ActiveSkillImm : ActorBufBase, IActorBufRemoveCD
 {
-	public ActorBufRemoveCD4ActiveSkillImm(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufRemoveCD4ActiveSkillImm(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override bool _0024rkC()
+	public override bool _0024OlC()
 	{
-		if (!base._0024rkC())
+		if (!base._0024OlC())
 		{
 			return false;
 		}
-		if (_0024lkC() == 0)
+		if (_0024IlC() == 0)
 		{
 			return false;
 		}
-		foreach (ActorSkillBase item in m_owner._0024fhC())
+		foreach (ActorSkillBase item in m_owner._0024biC())
 		{
-			if (item._0024PCA().ContainsForSkillGroup((SkillGroup)_0024ir()) && item._0024YsC() > 0)
+			if (item._0024UCA().ContainsForSkillGroup((SkillGroup)_0024jr()) && item._0024xtC() > 0)
 			{
 				return true;
 			}
@@ -29,28 +29,28 @@ public class ActorBufRemoveCD4ActiveSkillImm : ActorBufBase, IActorBufRemoveCD
 		return false;
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
-		if (!this._0024EU())
+		base._0024glC(p1);
+		if (!this._0024gU())
 		{
 			return;
 		}
-		foreach (ActorSkillBase item in m_owner._0024fhC())
+		foreach (ActorSkillBase item in m_owner._0024biC())
 		{
-			if (item._0024PCA().ContainsForSkillGroup((SkillGroup)_0024ir()) && item._0024YsC() > 0)
+			if (item._0024UCA().ContainsForSkillGroup((SkillGroup)_0024jr()) && item._0024xtC() > 0)
 			{
-				item._0024ZsC(_0024lkC());
+				item._0024ytC(_0024IlC());
 			}
 		}
 	}
 
-	public int _0024lkC()
+	public int _0024IlC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024ir()
+	protected int _0024jr()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

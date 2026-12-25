@@ -14,39 +14,39 @@ public class WorldMapEventSignController : PrefabControllerBase, IPointerClickHa
 
 	public event Action EventOnClick;
 
-	public static WorldMapEventSignController CreatEventSign(WorldMapWayPointBaseController _1, ConfigDataWayPointEventInfo _1)
+	public static WorldMapEventSignController CreatEventSign(WorldMapWayPointBaseController p1, ConfigDataWayPointEventInfo p2)
 	{
 		WorldMapEventSignController worldMapEventSignController = null;
-		GameObject resource = Singleton<LoaderManager>.Instance.GetResource<GameObject>(_1.MapIcon);
+		GameObject resource = Singleton<LoaderManager>.Instance.GetResource<GameObject>(p2.MapIcon);
 		if ((bool)resource)
 		{
 			worldMapEventSignController = GameObjectUtility.AddControllerToGameObject<WorldMapEventSignController>(GameObjectInstanteUtil.Instantiate(resource));
 			worldMapEventSignController.transform.localScale = Vector3.one;
 			worldMapEventSignController.transform.localRotation = Quaternion.identity;
-			worldMapEventSignController.transform.localPosition = new Vector3(0f, _1.MapIconY, 0f);
-			worldMapEventSignController.transform.SetParent(_1.transform, worldPositionStays: true);
-			worldMapEventSignController.InitializeEvent(_1);
+			worldMapEventSignController.transform.localPosition = new Vector3(0f, p2.MapIconY, 0f);
+			worldMapEventSignController.transform.SetParent(p1.transform, worldPositionStays: true);
+			worldMapEventSignController.InitializeEvent(p2);
 		}
 		return worldMapEventSignController;
 	}
 
-	private void InitializeEvent(ConfigDataWayPointEventInfo _1)
+	private void InitializeEvent(ConfigDataWayPointEventInfo p1)
 	{
 		m_animator = GetComponentInChildren<Animator>();
 		if ((bool)m_animator)
 		{
 			m_animator.applyRootMotion = true;
 		}
-		SetEnergy(_1.EnergySuccess);
+		SetEnergy(p1.EnergySuccess);
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 	}
 
-	private void SetEnergy(int _1)
+	private void SetEnergy(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return;
 		}
@@ -56,7 +56,7 @@ public class WorldMapEventSignController : PrefabControllerBase, IPointerClickHa
 			TextMesh component = gameObject.GetComponent<TextMesh>();
 			if (component != null)
 			{
-				component.text = _1.ToString();
+				component.text = p1.ToString();
 			}
 		}
 	}

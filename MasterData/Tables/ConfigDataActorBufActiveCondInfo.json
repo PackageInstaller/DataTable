@@ -15879,35 +15879,40 @@
     "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
     "CondParam1": 1,
     "CondParam2": 130120,
-    "CondParam3": 1
+    "CondParam3": 1,
+    "CondParam5": 1
   },
   {
     "ID": 130111,
     "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
     "CondParam1": 1,
     "CondParam2": 130121,
-    "CondParam3": 1
+    "CondParam3": 1,
+    "CondParam5": 1
   },
   {
     "ID": 130112,
     "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
     "CondParam1": 1,
     "CondParam2": 130122,
-    "CondParam3": 1
+    "CondParam3": 1,
+    "CondParam5": 1
   },
   {
     "ID": 130113,
     "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
     "CondParam1": 1,
     "CondParam2": 130123,
-    "CondParam3": 1
+    "CondParam3": 1,
+    "CondParam5": 1
   },
   {
     "ID": 130114,
     "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
     "CondParam1": 1,
     "CondParam2": 130124,
-    "CondParam3": 1
+    "CondParam3": 1,
+    "CondParam5": 1
   },
   {
     "ID": 130201,
@@ -18667,6 +18672,526 @@
     "CondParam2": 203304,
     "CondParam3": 1,
     "ConditionInverse": true
+  },
+  {
+    "ID": 203401,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 250701,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203402,
+    "ActiveCondType": "ActorBufActiveCondType_BufLevel",
+    "CondParam1": 742034011,
+    "CondParam3": 2
+  },
+  {
+    "ID": 203411,
+    "ActiveCondType": "ActorBufActiveCondType_Compare2TargetPlus",
+    "CondParam1": 3,
+    "CondParam2": 10000,
+    "CondParam3": 3,
+    "CondParam4": 3,
+    "CondParam5": 10000
+  },
+  {
+    "ID": 203412,
+    "ActiveCondType": "ActorBufActiveCondType_Compare2TargetPlus",
+    "CondParam1": 3,
+    "CondParam2": 10000,
+    "CondParam3": 1,
+    "CondParam4": 4,
+    "CondParam5": 10000
+  },
+  {
+    "ID": 203413,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 203402,
+    "CondParam3": 1,
+    "CondParam5": 1
+  },
+  {
+    "ID": 203414,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 203408,
+    "CondParam3": 1,
+    "CondParam5": 1,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203415,
+    "ActiveCondType": "ActorBufActiveCondType_TargetIsSrcActor",
+    "CondParam1": 1
+  },
+  {
+    "ID": 203416,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam1": 1,
+    "CondParam2": 203401,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203417,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam1": 2,
+    "CondParam2": 250701,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203418,
+    "ActiveCondType": "ActorBufActiveCondType_TargetIsSrcActor"
+  },
+  {
+    "ID": 203420,
+    "ActiveCondType": "ActorBufActiveCondType_Compare2TargetPlus",
+    "CondParam1": 4,
+    "CondParam2": 10000,
+    "CondParam3": 3,
+    "CondParam4": 3,
+    "CondParam5": 10000
+  },
+  {
+    "ID": 203430,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam3": 1,
+    "CondParam4": 203410
+  },
+  {
+    "ID": 203431,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam2": 3,
+    "CondParam3": 2,
+    "CondParam4": 203410
+  },
+  {
+    "ID": 203440,
+    "ActiveCondType": "ActorBufActiveCondType_BufLevel",
+    "CondParam1": 742034905,
+    "CondParam2": 4,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203441,
+    "ActiveCondType": "ActorBufActiveCondType_BufLevel",
+    "CondParam1": 742034905,
+    "CondParam2": 4,
+    "CondParam3": 2
+  },
+  {
+    "ID": 203442,
+    "ActiveCondType": "ActorBufActiveCondType_BufLevel",
+    "CondParam1": 742034905,
+    "CondParam2": 4,
+    "CondParam3": 3
+  },
+  {
+    "ID": 203443,
+    "ActiveCondType": "ActorBufActiveCondType_BufLevel",
+    "CondParam1": 742034905,
+    "CondParam2": 4,
+    "CondParam3": 4
+  },
+  {
+    "ID": 203444,
+    "ActiveCondType": "ActorBufActiveCondType_BufLevel",
+    "CondParam1": 742034905,
+    "CondParam2": 4,
+    "CondParam3": 5
+  },
+  {
+    "ID": 203452,
+    "ActiveCondType": "ActorBufActiveCondType_SkillID",
+    "CondParam1": 61203510
+  },
+  {
+    "ID": 203453,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam2": 3,
+    "CondParam3": 1,
+    "CondParam4": 203451
+  },
+  {
+    "ID": 203454,
+    "ActiveCondType": "ActorBufActiveCondType_SelfCareer"
+  },
+  {
+    "ID": 203455,
+    "ActiveCondType": "ActorBufActiveCondType_SelfCareer",
+    "CondParam1": 5
+  },
+  {
+    "ID": 203456,
+    "ActiveCondType": "ActorBufActiveCondType_SelfCareer",
+    "CondParam1": 2
+  },
+  {
+    "ID": 203457,
+    "ActiveCondType": "ActorBufActiveCondType_SelfCareer",
+    "CondParam1": 9
+  },
+  {
+    "ID": 203458,
+    "ActiveCondType": "ActorBufActiveCondType_SelfCareer",
+    "CondParam1": 1
+  },
+  {
+    "ID": 203459,
+    "ActiveCondType": "ActorBufActiveCondType_SelfCareer",
+    "CondParam1": 3
+  },
+  {
+    "ID": 203460,
+    "ActiveCondType": "ActorBufActiveCondType_SelfCareer",
+    "CondParam1": 7
+  },
+  {
+    "ID": 203461,
+    "ActiveCondType": "ActorBufActiveCondType_SelfCareer",
+    "CondParam1": 4
+  },
+  {
+    "ID": 203462,
+    "ActiveCondType": "ActorBufActiveCondType_CondOrCombine",
+    "CondParam1": 203454,
+    "CondParam2": 203455,
+    "CondParam3": 203456,
+    "CondParam4": 203457,
+    "CondParam5": 203458
+  },
+  {
+    "ID": 203463,
+    "ActiveCondType": "ActorBufActiveCondType_CondOrCombine",
+    "CondParam1": 203459,
+    "CondParam2": 203460,
+    "CondParam3": 203461
+  },
+  {
+    "ID": 203464,
+    "ActiveCondType": "ActorBufActiveCondType_CondOrCombine",
+    "CondParam1": 203462,
+    "CondParam2": 203463,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203465,
+    "ActiveCondType": "ActorBufActiveCondType_SkillID",
+    "CondParam1": 61203470,
+    "CondParam2": 61203471,
+    "CondParam3": 61203472,
+    "CondParam4": 61203473,
+    "CondParam5": 61203474,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203466,
+    "ActiveCondType": "ActorBufActiveCondType_SkillID",
+    "CondParam1": 61203475,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203467,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 250703,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203468,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 250703,
+    "CondParam3": 1,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203471,
+    "ActiveCondType": "ActorBufActiveCondType_SkillID",
+    "CondParam1": 61203410
+  },
+  {
+    "ID": 203472,
+    "ActiveCondType": "ActorBufActiveCondType_SkillID",
+    "CondParam1": 61203411,
+    "CondParam2": 61203412
+  },
+  {
+    "ID": 203473,
+    "ActiveCondType": "ActorBufActiveCondType_SkillID",
+    "CondParam1": 61203412
+  },
+  {
+    "ID": 203474,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 203404,
+    "CondParam3": 1,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203475,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 203405,
+    "CondParam3": 1,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203476,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam3": 1,
+    "CondParam4": 203420
+  },
+  {
+    "ID": 203477,
+    "ActiveCondType": "ActorBufActiveCondType_SelfHasDivineWeaponSkill",
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203478,
+    "ActiveCondType": "ActorBufActiveCondType_AttackTargetContainsBufCategory",
+    "CondParam1": 203407,
+    "CondParam2": 1
+  },
+  {
+    "ID": 203479,
+    "ActiveCondType": "ActorBufActiveCondType_SelfHasDivineWeaponSkill"
+  },
+  {
+    "ID": 203480,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam3": 1,
+    "CondParam4": 203421
+  },
+  {
+    "ID": 203481,
+    "ActiveCondType": "ActorBufActiveCondType_BufLevel",
+    "CondParam1": 742034095,
+    "CondParam2": 4,
+    "CondParam3": 1,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203482,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam3": 1,
+    "CondParam4": 203415
+  },
+  {
+    "ID": 203483,
+    "ActiveCondType": "ActorBufActiveCondType_SkillID",
+    "CondParam1": 61203491
+  },
+  {
+    "ID": 203484,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 130,
+    "CondParam3": 1,
+    "CondParam5": 1
+  },
+  {
+    "ID": 203485,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 130,
+    "CondParam3": 1,
+    "CondParam5": 1,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203486,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam1": 3,
+    "CondParam2": 203404,
+    "CondParam3": 1,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203487,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam1": 2,
+    "CondParam2": 203404,
+    "CondParam3": 1,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203488,
+    "ActiveCondType": "ActorBufActiveCondType_TargetIsSrcActor",
+    "CondParam1": 1,
+    "CondParam2": 2
+  },
+  {
+    "ID": 203601,
+    "ActiveCondType": "ActorBufActiveCondType_TargetIsSrcActor",
+    "CondParam2": 1
+  },
+  {
+    "ID": 203602,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCountCompare",
+    "CondParam1": 3,
+    "CondParam4": 1,
+    "CondParam5": 5
+  },
+  {
+    "ID": 203603,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 203605,
+    "CondParam3": 1,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203604,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 203606,
+    "CondParam3": 1,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203605,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 203607,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203606,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 203607,
+    "CondParam3": 1,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203607,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam3": 1,
+    "CondParam4": 203610
+  },
+  {
+    "ID": 203608,
+    "ActiveCondType": "ActorBufActiveCondType_BufLevel",
+    "CondParam1": 742036045,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203609,
+    "ActiveCondType": "ActorBufActiveCondType_AttackTargetContainsBufCategory",
+    "CondParam1": 203601,
+    "CondParam2": 1
+  },
+  {
+    "ID": 203610,
+    "ActiveCondType": "ActorBufActiveCondType_BufLevel",
+    "CondParam1": 742036045,
+    "CondParam2": 4,
+    "CondParam3": 5
+  },
+  {
+    "ID": 203611,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam1": 4,
+    "CondParam2": 203608,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203612,
+    "ActiveCondType": "ActorBufActiveCondType_AttackTargetContainsBufCategory",
+    "CondParam1": 2,
+    "CondParam2": 1,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203613,
+    "ActiveCondType": "ActorBufActiveCondType_BufLevel",
+    "CondParam1": 742036221,
+    "CondParam2": 4,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203614,
+    "ActiveCondType": "ActorBufActiveCondType_SkillID",
+    "CondParam1": 61203630,
+    "CondParam2": 61203631,
+    "CondParam3": 61203632
+  },
+  {
+    "ID": 203615,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 203601,
+    "CondParam3": 1,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203616,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam1": 4,
+    "CondParam2": 203608,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203617,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 203608,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203618,
+    "ActiveCondType": "ActorBufActiveCondType_BufLevel",
+    "CondParam1": 742036045,
+    "CondParam2": 4,
+    "CondParam3": 5,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 203619,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 203609,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203620,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 203601,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203621,
+    "ActiveCondType": "ActorBufActiveCondType_CondOrCombine",
+    "CondParam1": 203617,
+    "CondParam2": 203620
+  },
+  {
+    "ID": 203622,
+    "ActiveCondType": "ActorBufActiveCondType_BufLevel",
+    "CondParam1": 742036045,
+    "CondParam2": 4,
+    "CondParam3": 3
+  },
+  {
+    "ID": 203623,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 203605,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203624,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 203606,
+    "CondParam3": 1
+  },
+  {
+    "ID": 203625,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam2": 3,
+    "CondParam3": 1,
+    "CondParam4": 9
+  },
+  {
+    "ID": 203626,
+    "ActiveCondType": "ActorBufActiveCondType_BufLevel",
+    "CondParam1": 742036133,
+    "CondParam2": 3,
+    "CondParam3": 1
   },
   {
     "ID": 250001,
@@ -21634,6 +22159,12 @@
     "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
     "CondParam2": 754087442,
     "CondParam3": 1
+  },
+  {
+    "ID": 754087524,
+    "ActiveCondType": "ActorBufActiveCondType_TargetSign",
+    "CondParam1": 256,
+    "ConditionInverse": true
   },
   {
     "ID": 759000084,
@@ -26035,6 +26566,39 @@
     "CondParam3": 5
   },
   {
+    "ID": 763208660,
+    "ActiveCondType": "ActorBufActiveCondType_HpPercent",
+    "CondParam2": 8000
+  },
+  {
+    "ID": 763208661,
+    "ActiveCondType": "ActorBufActiveCondType_NearbyFriendlyCount",
+    "CondParam1": 2,
+    "CondParam2": 3,
+    "CondParam3": 1
+  },
+  {
+    "ID": 763208662,
+    "ActiveCondType": "ActorBufActiveCondType_NearbyFriendlyCount",
+    "CondParam1": 2,
+    "CondParam3": 4
+  },
+  {
+    "ID": 763208831,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam3": 1,
+    "CondParam4": 763208832
+  },
+  {
+    "ID": 763208958,
+    "ActiveCondType": "ActorBufActiveCondType_TargetNearbyActorCount",
+    "CondParam1": 11,
+    "CondParam2": 3,
+    "CondParam3": 1,
+    "CondParam4": 1
+  },
+  {
     "ID": 763250014,
     "ActiveCondType": "ActorBufActiveCondType_BufLevel",
     "CondParam1": 763250014,
@@ -26102,6 +26666,235 @@
     "ID": 763250381,
     "ActiveCondType": "ActorBufActiveCondType_StandOnSPLandform",
     "CondParam2": 547
+  },
+  {
+    "ID": 763250420,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCountCompare",
+    "CondParam1": -1,
+    "CondParam2": 1,
+    "CondParam4": 763250432,
+    "CondParam5": 763250431
+  },
+  {
+    "ID": 763250421,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam2": 2,
+    "CondParam4": 763250433
+  },
+  {
+    "ID": 763250422,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam1": 1,
+    "CondParam2": 2,
+    "CondParam3": 1
+  },
+  {
+    "ID": 763250423,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam2": 2,
+    "CondParam4": 763250434
+  },
+  {
+    "ID": 763250455,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufAndSrcIsMe",
+    "CondParam1": 1,
+    "CondParam2": 763250454,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 763250459,
+    "ActiveCondType": "ActorBufActiveCondType_ActiveSkillAttackEffect",
+    "CondParam3": 1,
+    "CondParam4": 1,
+    "CondParam5": 1
+  },
+  {
+    "ID": 763250460,
+    "ActiveCondType": "ActorBufActiveCondType_TargetIsSrcActor",
+    "CondParam1": 1,
+    "CondParam2": 1
+  },
+  {
+    "ID": 763250461,
+    "ActiveCondType": "ActorBufActiveCondType_LingMaiGuanZhuCompare",
+    "CondParam2": 60000,
+    "CondParam3": 1
+  },
+  {
+    "ID": 763250462,
+    "ActiveCondType": "ActorBufActiveCondType_SixXuanXuSingleActionCompare",
+    "CondParam1": 2,
+    "CondParam2": 3
+  },
+  {
+    "ID": 763250463,
+    "ActiveCondType": "ActorBufActiveCondType_ActiveSkillAttackEffect",
+    "CondParam3": 2,
+    "CondParam4": 1,
+    "CondParam5": 1
+  },
+  {
+    "ID": 763250464,
+    "ActiveCondType": "ActorBufActiveCondType_BufLevel",
+    "CondParam1": 763250390,
+    "CondParam2": 4,
+    "CondParam3": 1
+  },
+  {
+    "ID": 763250466,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam2": 1,
+    "CondParam3": 4,
+    "CondParam4": 1,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 763250467,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": 13,
+    "CondParam3": 1,
+    "CondParam4": 71
+  },
+  {
+    "ID": 763250468,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": 13,
+    "CondParam3": 1,
+    "CondParam4": 71,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 763250469,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam2": 3,
+    "CondParam3": 1,
+    "CondParam4": 763250579
+  },
+  {
+    "ID": 763250480,
+    "ActiveCondType": "ActorBufActiveCondType_AttackTargetContainsBufCategory",
+    "CondParam1": 763250520,
+    "CondParam2": 1
+  },
+  {
+    "ID": 763250481,
+    "ActiveCondType": "ActorBufActiveCondType_BufLevel",
+    "CondParam1": 763250454,
+    "CondParam2": 4,
+    "CondParam3": 2
+  },
+  {
+    "ID": 763250482,
+    "ActiveCondType": "ActorBufActiveCondType_CondOrCombine",
+    "CondParam1": 763250481,
+    "CondParam2": 763250460
+  },
+  {
+    "ID": 763250577,
+    "ActiveCondType": "ActorBufActiveCondType_ActiveSkillCasterAndMeDistance",
+    "CondParam1": 2,
+    "CondParam2": 3,
+    "CondParam3": 1
+  },
+  {
+    "ID": 763250601,
+    "ActiveCondType": "ActorBufActiveCondType_ContainsBufCategory",
+    "CondParam1": 1,
+    "CondParam2": 763250721,
+    "CondParam3": 1
+  },
+  {
+    "ID": 763250602,
+    "ActiveCondType": "ActorBufActiveCondType_SkillID",
+    "CondParam1": 758003301
+  },
+  {
+    "ID": 763250603,
+    "ActiveCondType": "ActorBufActiveCondType_TargetBufLevel",
+    "CondParam1": 763250598,
+    "CondParam3": 3
+  },
+  {
+    "ID": 763250721,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam2": 3,
+    "CondParam3": 1,
+    "CondParam4": 763250721
+  },
+  {
+    "ID": 763250726,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam2": 3,
+    "CondParam3": 1,
+    "CondParam4": 763250726
+  },
+  {
+    "ID": 763250727,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam3": 1,
+    "CondParam4": 763250579
+  },
+  {
+    "ID": 763250728,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam3": 1,
+    "CondParam4": 763250721
+  },
+  {
+    "ID": 763250920,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam3": 1,
+    "CondParam4": 763250920,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 763250921,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam3": 1,
+    "CondParam4": 763250921,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 763250922,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam3": 1,
+    "CondParam4": 763250922,
+    "ConditionInverse": true
+  },
+  {
+    "ID": 763250923,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam2": 2,
+    "CondParam4": 763250923
+  },
+  {
+    "ID": 763250924,
+    "ActiveCondType": "ActorBufActiveCondType_ActionInitiatorIsMyCamp"
+  },
+  {
+    "ID": 763250925,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam3": 1,
+    "CondParam4": 763250924
+  },
+  {
+    "ID": 763250926,
+    "ActiveCondType": "ActorBufActiveCondType_NearTargetCount",
+    "CondParam1": -1,
+    "CondParam3": 1,
+    "CondParam4": 763250925
   },
   {
     "ID": 840000082,

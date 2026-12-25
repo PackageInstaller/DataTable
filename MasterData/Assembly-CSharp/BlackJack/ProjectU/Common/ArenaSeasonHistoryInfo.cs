@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class ArenaSeasonHistoryInfo
 {
 	[CompilerGenerated]
-	private int _0024vY;
+	private int _0024Lz;
 
 	[CompilerGenerated]
-	private int _0024VY;
+	private int _0024mz;
 
 	[CompilerGenerated]
-	private int _0024wY;
+	private int _0024Mz;
 
 	[CompilerGenerated]
-	private ushort _0024WY;
+	private ushort _0024nz;
 
 	public int SeasonId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024vY;
+			return _0024Lz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vY = value;
+			_0024Lz = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class ArenaSeasonHistoryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VY;
+			return _0024mz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VY = value;
+			_0024mz = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class ArenaSeasonHistoryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wY;
+			return _0024Mz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wY = value;
+			_0024Mz = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class ArenaSeasonHistoryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WY;
+			return _0024nz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WY = value;
+			_0024nz = value;
 		}
 	}
 }

@@ -31,13 +31,13 @@ public class ConsumeItemController : UIControllerBase
 		});
 	}
 
-	public void RefreshItem(ItemInfo _1, ConfigDataItemInfo _1, UIIntent _1)
+	public void RefreshItem(ItemInfo p1, ConfigDataItemInfo p2, UIIntent p3)
 	{
-		m_itemInfo = _1;
-		m_prevIntent = _1;
-		int num = GameStaticVar.gamePlayer._0024rtd(_1.ItemType, _1.ItemId);
-		string format = ((num >= _1.Count) ? "<color=#23ED7DFF>{0}</color>/{1}" : "<color=#FF0000FF>{0}</color>/{1}");
-		m_text.text = string.Format(format, num, _1.Count);
-		m_iconImage.sprite = AssetUtility.GetSprite(_1.ItemIcon);
+		m_itemInfo = p1;
+		m_prevIntent = p3;
+		int num = GameStaticVar.gamePlayer._0024tud(p1.ItemType, p1.ItemId);
+		string format = ((num >= p1.Count) ? "<color=#23ED7DFF>{0}</color>/{1}" : "<color=#FF0000FF>{0}</color>/{1}");
+		m_text.text = string.Format(format, num, p1.Count);
+		m_iconImage.sprite = AssetUtility.GetSprite(p2.ItemIcon);
 	}
 }

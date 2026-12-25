@@ -74,36 +74,36 @@ public class BotGameChallengeRankItemUICtrl : UIControllerBase
 		});
 	}
 
-	public void FillInfo(int _1, int _1, UserSummary _1, string _1 = null)
+	public void FillInfo(int p1, int p2, UserSummary p3, string p4 = null)
 	{
-		m_userSummary = _1;
-		UIUtility.SetPlayerHead(_1, m_headImg, m_rarityImg, m_frameDummy, _1: false);
-		m_level.SetTextSafely(_1.Level);
-		m_score.SetTextSafely(SoulAbyssUtility.FormatDamage(_1));
-		m_rank.SetTextSafely(_1);
-		m_rankState.SetToUIStateExtra(_1 switch
+		m_userSummary = p3;
+		UIUtility.SetPlayerHead(p3, m_headImg, m_rarityImg, m_frameDummy, p5: false);
+		m_level.SetTextSafely(p3.Level);
+		m_score.SetTextSafely(SoulAbyssUtility.FormatDamage(p2));
+		m_rank.SetTextSafely(p1);
+		m_rankState.SetToUIStateExtra(p1 switch
 		{
 			3 => "three", 
 			2 => "two", 
 			1 => "one", 
 			_ => "Num", 
 		});
-		ResetNameGroup(_1);
+		ResetNameGroup(p4);
 	}
 
-	public void UpdateRank(int _1)
+	public void UpdateRank(int p1)
 	{
-		m_rank.SetTextSafely(_1);
+		m_rank.SetTextSafely(p1);
 	}
 
-	public void ResetNameGroup(string _1 = null, bool _1 = false)
+	public void ResetNameGroup(string p1 = null, bool p2 = false)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			UIUtility.SetPlayerNameplate(m_nameGroupState.transform, m_userSummary.EquipTitleId);
-			if (_1)
+			if (p2)
 			{
-				m_nameGroupState.SetToUIStateExtra("1to2", _1: false, _1: true, (bool flag) =>
+				m_nameGroupState.SetToUIStateExtra("1to2", p2: false, p3: true, (bool flag) =>
 				{
 					if (flag)
 					{
@@ -113,13 +113,13 @@ public class BotGameChallengeRankItemUICtrl : UIControllerBase
 			}
 			else
 			{
-				m_nameGroupState.SetToUIStateExtra("2", true);
+				m_nameGroupState.SetToUIStateExtra("2", p2: true);
 			}
 			m_name.SetTextSafely(m_userSummary.Name);
 		}
 		else
 		{
-			m_completeTag.SetTextSafely(_1);
+			m_completeTag.SetTextSafely(p1);
 			m_nameGroupState.SetToUIStateExtra("1");
 		}
 	}

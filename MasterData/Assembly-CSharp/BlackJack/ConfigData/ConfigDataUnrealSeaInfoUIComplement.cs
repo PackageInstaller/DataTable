@@ -77,7 +77,7 @@ public sealed class ConfigDataUnrealSeaInfoUIComplement : IMessage<ConfigDataUnr
 		}
 	}
 
-	public string CoverTitle1 => ConfigDataUtils._0024MGb(CoverTitle1StrKey);
+	public string CoverTitle1 => ConfigDataUtils._0024Shb(CoverTitle1StrKey);
 
 	[DebuggerNonUserCode]
 	public string CoverTitle2StrKey
@@ -92,7 +92,7 @@ public sealed class ConfigDataUnrealSeaInfoUIComplement : IMessage<ConfigDataUnr
 		}
 	}
 
-	public string CoverTitle2 => ConfigDataUtils._0024MGb(CoverTitle2StrKey);
+	public string CoverTitle2 => ConfigDataUtils._0024Shb(CoverTitle2StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaInfoUIComplement()
@@ -100,14 +100,14 @@ public sealed class ConfigDataUnrealSeaInfoUIComplement : IMessage<ConfigDataUnr
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaInfoUIComplement(ConfigDataUnrealSeaInfoUIComplement _1)
+	public ConfigDataUnrealSeaInfoUIComplement(ConfigDataUnrealSeaInfoUIComplement p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CoverIcon_ = _1.CoverIcon_;
-		CoverTitle1StrKey_ = _1.CoverTitle1StrKey_;
-		CoverTitle2StrKey_ = _1.CoverTitle2StrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CoverIcon_ = p1.CoverIcon_;
+		CoverTitle1StrKey_ = p1.CoverTitle1StrKey_;
+		CoverTitle2StrKey_ = p1.CoverTitle2StrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -117,39 +117,39 @@ public sealed class ConfigDataUnrealSeaInfoUIComplement : IMessage<ConfigDataUnr
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaInfoUIComplement);
+		return Equals(p1 as ConfigDataUnrealSeaInfoUIComplement);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaInfoUIComplement _1)
+	public bool Equals(ConfigDataUnrealSeaInfoUIComplement p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CoverIcon != _1.CoverIcon)
+		if (CoverIcon != p1.CoverIcon)
 		{
 			return false;
 		}
-		if (CoverTitle1StrKey != _1.CoverTitle1StrKey)
+		if (CoverTitle1StrKey != p1.CoverTitle1StrKey)
 		{
 			return false;
 		}
-		if (CoverTitle2StrKey != _1.CoverTitle2StrKey)
+		if (CoverTitle2StrKey != p1.CoverTitle2StrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,31 +186,31 @@ public sealed class ConfigDataUnrealSeaInfoUIComplement : IMessage<ConfigDataUnr
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CoverIcon.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(CoverIcon);
+			p1.WriteRawTag(26);
+			p1.WriteString(CoverIcon);
 		}
 		if (CoverTitle1StrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(CoverTitle1StrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(CoverTitle1StrKey);
 		}
 		if (CoverTitle2StrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(CoverTitle2StrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(CoverTitle2StrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -242,52 +242,52 @@ public sealed class ConfigDataUnrealSeaInfoUIComplement : IMessage<ConfigDataUnr
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaInfoUIComplement _1)
+	public void MergeFrom(ConfigDataUnrealSeaInfoUIComplement p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.CoverIcon.Length != 0)
+			if (p1.CoverIcon.Length != 0)
 			{
-				CoverIcon = _1.CoverIcon;
+				CoverIcon = p1.CoverIcon;
 			}
-			if (_1.CoverTitle1StrKey.Length != 0)
+			if (p1.CoverTitle1StrKey.Length != 0)
 			{
-				CoverTitle1StrKey = _1.CoverTitle1StrKey;
+				CoverTitle1StrKey = p1.CoverTitle1StrKey;
 			}
-			if (_1.CoverTitle2StrKey.Length != 0)
+			if (p1.CoverTitle2StrKey.Length != 0)
 			{
-				CoverTitle2StrKey = _1.CoverTitle2StrKey;
+				CoverTitle2StrKey = p1.CoverTitle2StrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				CoverIcon = string.Intern(_1.ReadString());
+				CoverIcon = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				CoverTitle1StrKey = string.Intern(_1.ReadString());
+				CoverTitle1StrKey = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				CoverTitle2StrKey = string.Intern(_1.ReadString());
+				CoverTitle2StrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

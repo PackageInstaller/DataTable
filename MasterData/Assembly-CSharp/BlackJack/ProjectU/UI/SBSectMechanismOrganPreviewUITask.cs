@@ -6,7 +6,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SBSectMechanismOrganPreviewUITask(string _1) : UITask(typeof(SBSectMechanismOrganPreviewUITask).Name)
+public class SBSectMechanismOrganPreviewUITask(string p1) : UITask(typeof(SBSectMechanismOrganPreviewUITask).Name)
 {
 	private static string ParamKey_OrganId = "OrganId";
 
@@ -45,11 +45,11 @@ public class SBSectMechanismOrganPreviewUITask(string _1) : UITask(typeof(SBSect
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SBSectMechanismOrganPreviewUITask StartUITask(UIIntent _1, int _1)
+	public static SBSectMechanismOrganPreviewUITask StartUITask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectMechanismOrganPreviewUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_OrganId, _1);
-		SBSectMechanismOrganPreviewUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as SBSectMechanismOrganPreviewUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SBSectMechanismOrganPreviewUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_OrganId, p2);
+		SBSectMechanismOrganPreviewUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as SBSectMechanismOrganPreviewUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start SBSectMechanismOrganPreviewUITask failed.");
@@ -57,22 +57,22 @@ public class SBSectMechanismOrganPreviewUITask(string _1) : UITask(typeof(SBSect
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -147,39 +147,39 @@ public class SBSectMechanismOrganPreviewUITask(string _1) : UITask(typeof(SBSect
 		m_mainCtrl.UpdatePanel(m_selectedFeatureId, m_featureIdList, SBSectMechanismUIUtil.GetOrganLevel(m_organId), m_featureUnlockLevelDic.get_Item(m_selectedFeatureId));
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectMechanismOrganPreviewUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnFeatureItemClick(int _1)
+	private void OnFeatureItemClick(int p1)
 	{
 		Debug.Log("SBSectMechanismOrganPreviewUITask.OnFeatureItemClick");
-		if (m_selectedFeatureId != _1)
+		if (m_selectedFeatureId != p1)
 		{
-			m_selectedFeatureId = _1;
+			m_selectedFeatureId = p1;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnSkillDetailLinkClick(string _1, string _1)
+	private void OnSkillDetailLinkClick(string p1, string p2)
 	{
 		Debug.Log("SBSectMechanismOrganPreviewUITask.OnSkillDetailLinkClick");
-		SBSectMechanismUIUtil.ShowSkillDescLink(_1, _1, m_mainCtrl.gameObject);
+		SBSectMechanismUIUtil.ShowSkillDescLink(p1, p2, m_mainCtrl.gameObject);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_organId = uIIntentCustom.GetStructParam<int>(ParamKey_OrganId);
 		}

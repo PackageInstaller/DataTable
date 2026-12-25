@@ -36,36 +36,36 @@ public class HuanShouHangUpComposeRewardUIController : UIControllerBase
 		SetButtonClickListener("m_button", OnButtonClick);
 	}
 
-	public void UpdateItem(int _1, int _1, int _1, float _1)
+	public void UpdateItem(int p1, int p2, int p3, float p4)
 	{
-		m_composeId = _1;
-		ConfigDataSBSectHuanShouCrystalComposeInfo configDataSBSectHuanShouCrystalComposeInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalComposeInfo(_1);
+		m_composeId = p1;
+		ConfigDataSBSectHuanShouCrystalComposeInfo configDataSBSectHuanShouCrystalComposeInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalComposeInfo(p1);
 		if (configDataSBSectHuanShouCrystalComposeInfo != null)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024tde(_1, out var _2);
+			bool flag = GameStaticVar.gamePlayer._0024BEe(p2, out var p5);
 			CommonUIStateController stateCtrl = m_stateCtrl;
-			string text;
+			string p6;
 			if (flag)
 			{
-				text = "CanOpen";
+				p6 = "CanOpen";
 			}
 			else
 			{
-				text = ((_2 == 13624) ? "Open" : "Normal");
+				p6 = ((p5 == 13624) ? "Open" : "Normal");
 			}
-			stateCtrl.SetToUIStateExtra(text);
+			stateCtrl.SetToUIStateExtra(p6);
 			m_text.text = configDataSBSectHuanShouCrystalComposeInfo.FragmentCount.ToString();
 			RectTransform component = gameObject.GetComponent<RectTransform>();
 			if (component != null)
 			{
 				Vector2 anchoredPosition = component.anchoredPosition;
-				anchoredPosition.x = (float)configDataSBSectHuanShouCrystalComposeInfo.FragmentCount * 1f / (float)_1 * _1;
+				anchoredPosition.x = (float)configDataSBSectHuanShouCrystalComposeInfo.FragmentCount * 1f / (float)p3 * p4;
 				component.anchoredPosition = anchoredPosition;
 			}
 		}
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (EventOnButtonClick != null)
 		{

@@ -11,7 +11,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildBattleAttackUITask(string _1) : UITask(_1)
+public class GuildBattleAttackUITask(string p1) : UITask(p1)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -78,55 +78,55 @@ public class GuildBattleAttackUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, ulong _1 = 0uL, bool _1 = false, bool _1 = false, int _1 = -1, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, ulong p2 = 0uL, bool p3 = false, bool p4 = false, int p5 = -1, Action<bool> p6 = null, Action<bool> p7 = null)
 	{
 		if (!GuildBattleUtil.IsGuildBattleOpen())
 		{
 			Debug.LogError("GuildBattleAttackUITask.StartUITask UnionBattle is not running");
 		}
-		else if (_1 != 0L)
+		else if (p2 != 0L)
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-			uIIntentReturnable.SetParam("TargetGuildId", _1);
-			uIIntentReturnable.SetParam("FromBattle", _1);
-			uIIntentReturnable.SetParam("Win", _1);
-			uIIntentReturnable.SetParam("DefIndex", _1);
-			UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
+			uIIntentReturnable.SetParam("TargetGuildId", p2);
+			uIIntentReturnable.SetParam("FromBattle", p3);
+			uIIntentReturnable.SetParam("Win", p4);
+			uIIntentReturnable.SetParam("DefIndex", p5);
+			UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p6, p3: true, p7);
 		}
 	}
 
-	public static void ReturnToUITask(UIIntent _1)
+	public static void ReturnToUITask(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			uIIntentCustom.SetParam("FromBattle", false);
 		}
-		UIManager.Instance.ReturnUITaskWithPrepare(_1, delegate
+		UIManager.Instance.ReturnUITaskWithPrepare(p1, (bool flag) =>
 		{
 			Debug.Log("GuildBattleAttackUITask.ReturnPreUITaskWithPrepare");
 		});
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom && _1 != null)
+		if (p1 is UIIntentCustom uIIntentCustom && p2 != null)
 		{
-			SendGetInfoReq(uIIntentCustom.GetStructParam<ulong>("TargetGuildId"), _1);
+			SendGetInfoReq(uIIntentCustom.GetStructParam<ulong>("TargetGuildId"), p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterNetWorkEvents();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterNetWorkEvents();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -203,22 +203,22 @@ public class GuildBattleAttackUITask(string _1) : UITask(_1)
 	protected override void UpdateView()
 	{
 		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume || IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.RefillScrollView);
-		bool flag2 = IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.RefreshScrollView);
-		m_mainCtrl.UpdatePanel(m_curSelectDefendIndex, m_targetGuildId, m_formationInfoList, m_rewardList, m_breakDefIndex, flag, flag2);
+		bool p = IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.RefreshScrollView);
+		m_mainCtrl.UpdatePanel(m_curSelectDefendIndex, m_targetGuildId, m_formationInfoList, m_rewardList, m_breakDefIndex, flag, p);
 		m_teamSelectCtrl.UpdatePanel(flag ? (-1) : m_teamSelectCtrl.SelectedIndex);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true), _1: true, OnShowPanelEnd);
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true), p2: true, OnShowPanelEnd);
 		}
 	}
 
-	private void OnDistanceDescButtonClick(UIControllerBase _1)
+	private void OnDistanceDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GuildBattleAttackUITask.OnDistanceDescButtonClick");
 		m_mainCtrl.ShowOrHideDistanceDescPanel();
 	}
 
-	private void OnRefreshButtonClick(UIControllerBase _1)
+	private void OnRefreshButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GuildBattleAttackUITask.OnRefreshButtonClick");
 		SendGetInfoReq(m_targetGuildId, (bool flag) =>
@@ -232,17 +232,17 @@ public class GuildBattleAttackUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GuildBattleAttackUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnFightButtonClick(UIControllerBase _1)
+	private void OnFightButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GuildBattleAttackUITask.OnFightButtonClick");
 		if (m_teamSelectCtrl.SelectedIndex < 0)
@@ -257,7 +257,7 @@ public class GuildBattleAttackUITask(string _1) : UITask(_1)
 		}
 		if (selectTeamInfo == null || selectTeamInfo.CharIds.Count <= 0)
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleEmptyTeamTip), OnTeamEditButtonClick, null);
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleEmptyTeamTip), OnTeamEditButtonClick, null);
 			return;
 		}
 		MessageBox.Show(StringTableId.StringTableId_GuildBattleAttackWarningBeforeBattleTip, () =>
@@ -283,7 +283,7 @@ public class GuildBattleAttackUITask(string _1) : UITask(_1)
 					}
 					else
 					{
-						Singleton<BattleManager>.Instance.StartBattle(GuildBattleUtil.GetDeployBattleSceneId(), false, true);
+						Singleton<BattleManager>.Instance.StartBattle(GuildBattleUtil.GetDeployBattleSceneId(), p2: false, p3: true);
 					}
 				}
 			};
@@ -291,7 +291,7 @@ public class GuildBattleAttackUITask(string _1) : UITask(_1)
 		}, null);
 	}
 
-	private void OnDefendItemClick(int _1)
+	private void OnDefendItemClick(int p1)
 	{
 		Debug.Log("GuildBattleAttackUITask.OnDefendItemClick");
 	}
@@ -305,14 +305,14 @@ public class GuildBattleAttackUITask(string _1) : UITask(_1)
 			CommonUtility.ShowErrorCodeStringInfo(8104);
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			GuildBuildTeamUITask.StartTask(m_currIntent, m_teamSelectCtrl.SelectedIndex);
 			Pause();
 		});
 	}
 
-	private void OnTeamSelectButtonClick(int _1)
+	private void OnTeamSelectButtonClick(int p1)
 	{
 		Debug.Log("GuildBattleAttackUITask.OnTeamSelectButtonClick");
 	}
@@ -350,10 +350,10 @@ public class GuildBattleAttackUITask(string _1) : UITask(_1)
 		m_playerContext.EventOnGuildBattleInfoGetAck -= OnGuildBattleInfoGetAck;
 	}
 
-	private void SendGetInfoReq(ulong _1, Action<bool> _1 = null)
+	private void SendGetInfoReq(ulong p1, Action<bool> p2 = null)
 	{
 		bool result = true;
-		GuildBattleGetDefFormationInfoNetTask guildBattleGetDefFormationInfoNetTask = new GuildBattleGetDefFormationInfoNetTask(_1);
+		GuildBattleGetDefFormationInfoNetTask guildBattleGetDefFormationInfoNetTask = new GuildBattleGetDefFormationInfoNetTask(p1);
 		guildBattleGetDefFormationInfoNetTask.EventOnStop += (Task task) =>
 		{
 			GuildBattleGetDefFormationInfoNetTask guildBattleGetDefFormationInfoNetTask2 = task as GuildBattleGetDefFormationInfoNetTask;
@@ -363,16 +363,16 @@ public class GuildBattleAttackUITask(string _1) : UITask(_1)
 				Debug.LogError("GuildBattleAttackUITask.SendGetInfoReq fail");
 				CommonUtility.ShowErrorCodeStringInfo(guildBattleGetDefFormationInfoNetTask2.Result);
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
 				EnablePipelineStateMask(PipeLineStateMaskType.UpdateDataCache);
-				_1(result);
+				p2(result);
 			}
 		};
 		guildBattleGetDefFormationInfoNetTask.Start();
 	}
 
-	private void OnShowPanelEnd(UIProcess _1, bool _1)
+	private void OnShowPanelEnd(UIProcess p1, bool p2)
 	{
 		if (m_isFromBattle)
 		{
@@ -382,19 +382,19 @@ public class GuildBattleAttackUITask(string _1) : UITask(_1)
 		m_breakDefIndex = -1;
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_targetGuildId = uIIntentCustom.GetStructParam<ulong>("TargetGuildId");
 			m_isFromBattle = uIIntentCustom.GetStructParam<bool>("FromBattle");
@@ -406,7 +406,7 @@ public class GuildBattleAttackUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnGuildBattleInfoGetAck(int _1)
+	private void OnGuildBattleInfoGetAck(int p1)
 	{
 		Debug.Log("GuildBattleAttackUITask.OnGuildBattleInfoGetAck");
 		OnRefreshButtonClick(null);

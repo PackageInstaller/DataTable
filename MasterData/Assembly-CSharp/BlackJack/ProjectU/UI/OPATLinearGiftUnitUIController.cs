@@ -48,65 +48,65 @@ public class OPATLinearGiftUnitUIController : MonoBehaviour
 		transform.Find("GetButton").GetComponent<ButtonEx>().OnClick.AddListener(OnBuyBtnClick);
 	}
 
-	public void UpdateView(ulong _1, LinearGiftItem _1)
+	public void UpdateView(ulong p1, LinearGiftItem p2)
 	{
-		m_instanceId = _1;
-		m_giftCnfId = _1.GiftId;
-		LBLinearGiftOperationalActivityBase lBLinearGiftOperationalActivityBase = OperateActivityUIUtil.GetActivityInfo(_1) as LBLinearGiftOperationalActivityBase;
+		m_instanceId = p1;
+		m_giftCnfId = p2.GiftId;
+		LBLinearGiftOperationalActivityBase lBLinearGiftOperationalActivityBase = OperateActivityUIUtil.GetActivityInfo(p1) as LBLinearGiftOperationalActivityBase;
 		ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(m_giftCnfId);
 		if (configDataGiftStoreItemInfo == null || lBLinearGiftOperationalActivityBase == null)
 		{
 			return;
 		}
-		m_param.P1 = _1.GiftId;
-		m_param.P2 = (_1.IsFree ? 1 : 0);
-		double num = (_1.IsFree ? 0.0 : configDataGiftStoreItemInfo.Discount);
+		m_param.P1 = p2.GiftId;
+		m_param.P2 = (p2.IsFree ? 1 : 0);
+		double num = (p2.IsFree ? 0.0 : configDataGiftStoreItemInfo.Discount);
 		bool flag = OperateActivityUIUtil.IsGiftExpired(m_giftCnfId);
-		m_discountTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Discount), num.ToString("F1"));
-		m_discountCtrl.SetToUIStateExtra(_1.IsFree ? "Free" : "Normal");
+		m_discountTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_Discount), num.ToString("F1"));
+		m_discountCtrl.SetToUIStateExtra(p2.IsFree ? "Free" : "Normal");
 		CommonUIStateController buyStateCtrl = m_buyStateCtrl;
-		string text;
-		if (_1.HasBought)
+		string p3;
+		if (p2.HasBought)
 		{
-			text = "Got";
+			p3 = "Got";
 		}
 		else if (flag)
 		{
-			text = "Grey";
+			p3 = "Grey";
 		}
-		else if (_1.IsFree)
+		else if (p2.IsFree)
 		{
-			text = "CanGet";
+			p3 = "CanGet";
 		}
 		else
 		{
-			text = (_1.IsUnlocked ? "Normal" : "Grey");
+			p3 = (p2.IsUnlocked ? "Normal" : "Grey");
 		}
-		buyStateCtrl.SetToUIStateExtra(text);
-		if (!_1.HasBought && !_1.IsFree && !flag)
+		buyStateCtrl.SetToUIStateExtra(p3);
+		if (!p2.HasBought && !p2.IsFree && !flag)
 		{
-			bool flag2 = GameDoPay.HaveVoucher(configDataGiftStoreItemInfo);
-			m_voucherImage.SetActiveSafely(flag2);
-			m_voucherText.SetActiveSafely(flag2);
+			bool p4 = GameDoPay.HaveVoucher(configDataGiftStoreItemInfo);
+			m_voucherImage.SetActiveSafely(p4);
+			m_voucherText.SetActiveSafely(p4);
 		}
-		List<LinearGiftItem> list = lBLinearGiftOperationalActivityBase._0024dje();
-		bool flag3 = list.get_Item(0) == _1;
-		bool flag4 = list.get_Item(list.Count - 1) == _1;
-		int num2 = list.IndexOf(_1);
+		List<LinearGiftItem> list = lBLinearGiftOperationalActivityBase._0024ske();
+		bool flag2 = list.get_Item(0) == p2;
+		bool flag3 = list.get_Item(list.Count - 1) == p2;
+		int num2 = list.IndexOf(p2);
 		Transform transform = base.transform.Find("Item0");
 		Transform transform2 = base.transform.Find("Item1");
 		Transform transform3 = base.transform.Find("Item2");
 		Transform transform4 = base.transform.Find("Item3");
-		transform.SetActiveSafely(_1: false);
-		transform2.SetActiveSafely(_1: false);
-		transform3.SetActiveSafely(_1: false);
-		transform4.SetActiveSafely(_1: false);
+		transform.SetActiveSafely(p2: false);
+		transform2.SetActiveSafely(p2: false);
+		transform3.SetActiveSafely(p2: false);
+		transform4.SetActiveSafely(p2: false);
 		Transform transform5;
-		if (flag4)
+		if (flag3)
 		{
 			transform5 = transform4;
 		}
-		else if (flag3)
+		else if (flag2)
 		{
 			transform5 = transform;
 		}
@@ -114,28 +114,28 @@ public class OPATLinearGiftUnitUIController : MonoBehaviour
 		{
 			transform5 = ((num2 % 2 == 0) ? transform2 : transform3);
 		}
-		transform5.SetActiveSafely(_1: true);
+		transform5.SetActiveSafely(p2: true);
 		if (null != transform5)
 		{
 			CommonUIStateController component = transform5.GetComponent<CommonUIStateController>();
-			string text2;
-			if (_1.HasBought)
+			string p5;
+			if (p2.HasBought)
 			{
-				text2 = "Light";
+				p5 = "Light";
 			}
 			else
 			{
-				text2 = (_1.IsUnlocked ? "Canget" : "Normal");
+				p5 = (p2.IsUnlocked ? "Canget" : "Normal");
 			}
-			component.SetToUIStateExtra(text2);
+			component.SetToUIStateExtra(p5);
 			transform5.Find("Text").GetComponent<Text>().text = (num2 + 1).ToString();
 		}
 		OperateActivityUIUtil.SetItemGroup(m_itemGroup, configDataGiftStoreItemInfo.Reward);
 		double price = configDataGiftStoreItemInfo.Price;
-		string text3 = "¥";
-		m_priceTxt.text = (flag ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_Mail_Expired) : $"<size=40>{text3}</size>{price}");
+		string text = "¥";
+		m_priceTxt.text = (flag ? ConfigDataUtils._0024thb(StringTableId.StringTableId_Mail_Expired) : $"<size=40>{text}</size>{price}");
 		double num3 = ((configDataGiftStoreItemInfo.Discount > 0.0) ? (price * 10.0 / configDataGiftStoreItemInfo.Discount) : price);
-		m_originPriceTxt.text = text3 + " " + Mathf.CeilToInt((float)num3);
+		m_originPriceTxt.text = text + " " + Mathf.CeilToInt((float)num3);
 	}
 
 	private void OnBuyBtnClick()

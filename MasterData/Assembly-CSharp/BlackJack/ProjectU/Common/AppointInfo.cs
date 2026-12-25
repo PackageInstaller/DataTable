@@ -7,50 +7,50 @@ namespace BlackJack.ProjectU.Common;
 public class AppointInfo
 {
 	[CompilerGenerated]
-	private int _0024Jy;
+	private int _0024aY;
 
 	[CompilerGenerated]
-	private AppointState _0024ky;
+	private AppointState _0024AY;
 
 	[CompilerGenerated]
-	private DateTime _0024Ky;
+	private DateTime _0024bY;
 
 	[CompilerGenerated]
-	private int _0024ly;
+	private int _0024BY;
 
 	[CompilerGenerated]
-	private int _0024Ly;
+	private int _0024cY;
 
 	[CompilerGenerated]
-	private int _0024my;
+	private int _0024CY;
 
 	[CompilerGenerated]
-	private int _0024My;
+	private int _0024dY;
 
 	[CompilerGenerated]
-	private int _0024ny;
+	private int _0024DY;
 
 	public List<int> CharIds = new List<int>();
 
 	public List<AppointRewardInfo> RewardList = new List<AppointRewardInfo>();
 
 	[CompilerGenerated]
-	private int _0024Ny;
+	private int _0024eY;
 
 	[CompilerGenerated]
-	private int _0024oy;
+	private int _0024EY;
 
 	public int AppointInfoId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Jy;
+			return _0024aY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Jy = value;
+			_0024aY = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class AppointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ky;
+			return _0024AY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ky = value;
+			_0024AY = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public class AppointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ky;
+			return _0024bY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Ky = value;
+			_0024bY = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class AppointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ly;
+			return _0024BY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ly = value;
+			_0024BY = value;
 		}
 	}
 
@@ -101,12 +101,12 @@ public class AppointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ly;
+			return _0024cY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Ly = value;
+			_0024cY = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public class AppointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024my;
+			return _0024CY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024my = value;
+			_0024CY = value;
 		}
 	}
 
@@ -129,12 +129,12 @@ public class AppointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024My;
+			return _0024dY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024My = value;
+			_0024dY = value;
 		}
 	}
 
@@ -143,12 +143,12 @@ public class AppointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ny;
+			return _0024DY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ny = value;
+			_0024DY = value;
 		}
 	}
 
@@ -157,12 +157,12 @@ public class AppointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ny;
+			return _0024eY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Ny = value;
+			_0024eY = value;
 		}
 	}
 
@@ -171,12 +171,12 @@ public class AppointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024oy;
+			return _0024EY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oy = value;
+			_0024EY = value;
 		}
 	}
 }

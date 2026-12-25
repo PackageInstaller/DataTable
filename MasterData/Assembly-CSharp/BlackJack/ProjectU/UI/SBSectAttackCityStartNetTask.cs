@@ -4,9 +4,9 @@ public class SBSectAttackCityStartNetTask : PeakArenaNetTaskBase<SBSectAttackCit
 {
 	public int m_cityId { get; private set; }
 
-	public SBSectAttackCityStartNetTask(int _1)
+	public SBSectAttackCityStartNetTask(int p1)
 	{
-		m_cityId = _1;
+		m_cityId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -26,11 +26,11 @@ public class SBSectAttackCityStartNetTask : PeakArenaNetTaskBase<SBSectAttackCit
 		m_playerContext.EventOnSBSectAttackCityStartAck -= OnSBSectAttackCityStartAck;
 	}
 
-	private void OnSBSectAttackCityStartAck(int _1, int _1)
+	private void OnSBSectAttackCityStartAck(int p1, int p2)
 	{
-		if (m_cityId == _1)
+		if (m_cityId == p2)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

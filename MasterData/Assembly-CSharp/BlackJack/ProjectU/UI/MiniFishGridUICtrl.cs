@@ -43,19 +43,19 @@ public class MiniFishGridUICtrl : UIControllerBase
 
 	private Dictionary<int, int> m_weightDic = new Dictionary<int, int>();
 
-	public void Init(int _1, int _1, GameObject _1, GameObject _1)
+	public void Init(int p1, int p2, GameObject p3, GameObject p4)
 	{
-		m_width = _1;
-		m_height = _1;
-		m_gridItemObj = _1;
-		m_fishPointObj = _1;
+		m_width = p1;
+		m_height = p2;
+		m_gridItemObj = p3;
+		m_fishPointObj = p4;
 		m_gridItemCtrls.Setup(m_gridItemObj, gameObject);
 		int num = Size();
 		m_gridItemCtrls.Deactive();
 		for (int i = 0; i < num; i++)
 		{
-			bool _2 = false;
-			m_gridItemCtrls.Allocate(out _2).m_index = i;
+			bool p5 = false;
+			m_gridItemCtrls.Allocate(out p5).m_index = i;
 		}
 		if (m_fishPool == null)
 		{
@@ -79,11 +79,11 @@ public class MiniFishGridUICtrl : UIControllerBase
 		}
 	}
 
-	public void ShowView(ConfigDataFishMapInfo _1)
+	public void ShowView(ConfigDataFishMapInfo p1)
 	{
-		m_fishMapConf = _1;
+		m_fishMapConf = p1;
 		m_active = true;
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		m_weightDic.Clear();
 		foreach (FishPointRandomInfo fishPointWeight in m_fishMapConf.FishPointWeightList)
 		{
@@ -103,7 +103,7 @@ public class MiniFishGridUICtrl : UIControllerBase
 				}
 			}
 		}
-		m_refreshTime = ((_1.RefreshTime > 0) ? ((float)_1.RefreshTime / 1000f) : 2f);
+		m_refreshTime = ((p1.RefreshTime > 0) ? ((float)p1.RefreshTime / 1000f) : 2f);
 		for (int i = 0; i < m_fishMapConf.MaxFishPoint / 2; i++)
 		{
 			ShowFishPoint();
@@ -113,10 +113,10 @@ public class MiniFishGridUICtrl : UIControllerBase
 	public void Hide()
 	{
 		m_active = false;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (!m_active)
 		{
@@ -126,9 +126,9 @@ public class MiniFishGridUICtrl : UIControllerBase
 		m_tmpFishPointCtrls.AddRange(m_activeFishPointCtrls);
 		foreach (MiniFishPointItemCtrl tmpFishPointCtrl in m_tmpFishPointCtrls)
 		{
-			tmpFishPointCtrl.Tick(_1);
+			tmpFishPointCtrl.Tick(p1);
 		}
-		m_curRefreshTime += _1;
+		m_curRefreshTime += p1;
 		if (m_curRefreshTime >= m_refreshTime)
 		{
 			m_curRefreshTime = 0f;
@@ -163,10 +163,10 @@ public class MiniFishGridUICtrl : UIControllerBase
 			miniFishPointItemCtrl.OnEnd += OnFishPointEnd;
 		}
 		m_activeFishPointCtrls.Add(miniFishPointItemCtrl);
-		int num = 0;
+		int p = 0;
 		if (randomPos != null)
 		{
-			num = randomPos.m_index;
+			p = randomPos.m_index;
 			objectFromPool.transform.SetParent(randomPos.transform);
 			objectFromPool.transform.localPosition = Vector3.zero;
 			objectFromPool.transform.localScale = Vector3.one;
@@ -175,7 +175,7 @@ public class MiniFishGridUICtrl : UIControllerBase
 		{
 			Debug.LogError("in ShowFishPoint, get parentCtrl error !!!");
 		}
-		miniFishPointItemCtrl.ShowView(randomFishPoint, num);
+		miniFishPointItemCtrl.ShowView(randomFishPoint, p);
 		return true;
 	}
 
@@ -188,8 +188,8 @@ public class MiniFishGridUICtrl : UIControllerBase
 	private MiniFishGridItemUICtrl GetRandomPos()
 	{
 		int num = 0;
-		int num2 = ((m_activeFishPointCtrls.Count <= 0) ? 1 : m_activeFishPointCtrls.Count);
-		List<int> randomNums = m_random.GetRandomNums(0, Size(), num2);
+		int p = ((m_activeFishPointCtrls.Count <= 0) ? 1 : m_activeFishPointCtrls.Count);
+		List<int> randomNums = m_random.GetRandomNums(0, Size(), p);
 		List<int> list = new List<int>();
 		foreach (MiniFishPointItemCtrl activeFishPointCtrl in m_activeFishPointCtrls)
 		{
@@ -209,14 +209,14 @@ public class MiniFishGridUICtrl : UIControllerBase
 		return m_gridItemCtrls.GetList().get_Item(num);
 	}
 
-	private void OnItemCreate(string _1, GameObject _1)
+	private void OnItemCreate(string p1, GameObject p2)
 	{
-		GameObjectUtility.AddControllerToGameObject<MiniFishPointItemCtrl>(_1).OnEnd += OnFishPointEnd;
+		GameObjectUtility.AddControllerToGameObject<MiniFishPointItemCtrl>(p2).OnEnd += OnFishPointEnd;
 	}
 
-	private void OnFishPointEnd(MiniFishPointItemCtrl _1, bool _1)
+	private void OnFishPointEnd(MiniFishPointItemCtrl p1, bool p2)
 	{
-		ConfigDataFishPointInfo fishPointInfo = _1.m_fishPointConf;
+		ConfigDataFishPointInfo fishPointInfo = p1.m_fishPointConf;
 		if (fishPointInfo == null)
 		{
 			Debug.LogError("fishPointInfo is null");
@@ -236,12 +236,12 @@ public class MiniFishGridUICtrl : UIControllerBase
 		}
 		int randomBumberByAccumulateWeight = new System.Random(Time.frameCount).GetRandomBumberByAccumulateWeight(m_fishPointWeightDic);
 		ConfigDataFishInfo conf = ConfigDataLoader.Instance.GetConfigDataFishInfo(randomBumberByAccumulateWeight);
-		if (_1)
+		if (p2)
 		{
-			Singleton<EventManager>.Instance._0024WNb(EventID.Fish_FishPoint_Start_Click, conf, fishPointInfo, _1.transform);
+			Singleton<EventManager>.Instance._0024COb(EventID.Fish_FishPoint_Start_Click, conf, fishPointInfo, p1.transform);
 			if (Singleton<FishGameContext>.Instance.GetFishStatus == FishStatus.Normal)
 			{
-				_1.SetDropAni(null, conf);
+				p1.SetDropAni(null, conf);
 				m_curRefreshTime -= 2f;
 				AudioPlayUtility.PlaySoundIndependently("UI_XinNian_DianJiYuWo");
 				LockUITask.ShowLockUI(LockUIType.GameLock);
@@ -250,8 +250,8 @@ public class MiniFishGridUICtrl : UIControllerBase
 					LockUITask.HideLockUI();
 					if (Singleton<FishGameContext>.Instance.GetCurrentState() == E_FishGameState.Running)
 					{
-						Singleton<EventManager>.Instance._0024WNb(EventID.Fish_FishPoint_Click, conf, fishPointInfo, _1.transform);
-						HideCtrl(_1);
+						Singleton<EventManager>.Instance._0024COb(EventID.Fish_FishPoint_Click, conf, fishPointInfo, p1.transform);
+						HideCtrl(p1);
 					}
 				});
 				return;
@@ -259,12 +259,12 @@ public class MiniFishGridUICtrl : UIControllerBase
 			LockUITask.ShowLockUI(LockUIType.GameLock);
 			m_curRefreshTime -= 1.2f;
 			AudioPlayUtility.PlaySoundIndependently("UI_XinNian_MoYuDianJi");
-			_1.SetGetFishState();
+			p1.SetGetFishState();
 			Singleton<TimerManager>.Instance.Start(1.3f, () =>
 			{
 				if (Singleton<FishGameContext>.Instance.GetCurrentState() == E_FishGameState.Running)
 				{
-					HideCtrl(_1);
+					HideCtrl(p1);
 				}
 			});
 			Singleton<TimerManager>.Instance.Start(0.5f, () =>
@@ -272,21 +272,21 @@ public class MiniFishGridUICtrl : UIControllerBase
 				LockUITask.HideLockUI();
 				if (Singleton<FishGameContext>.Instance.GetCurrentState() == E_FishGameState.Running)
 				{
-					Singleton<EventManager>.Instance._0024WNb(EventID.Fish_FishPoint_Click, conf, fishPointInfo, _1.transform);
+					Singleton<EventManager>.Instance._0024COb(EventID.Fish_FishPoint_Click, conf, fishPointInfo, p1.transform);
 				}
 			});
 		}
 		else
 		{
-			HideCtrl(_1);
+			HideCtrl(p1);
 		}
 	}
 
-	private void HideCtrl(MiniFishPointItemCtrl _1)
+	private void HideCtrl(MiniFishPointItemCtrl p1)
 	{
-		_1.Hide();
-		m_fishPool.ReturnObjectToPool(_1.gameObject);
-		m_activeFishPointCtrls.Remove(_1);
+		p1.Hide();
+		m_fishPool.ReturnObjectToPool(p1.gameObject);
+		m_activeFishPointCtrls.Remove(p1);
 		m_curRefreshTime = 0f;
 	}
 }

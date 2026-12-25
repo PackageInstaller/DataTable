@@ -8,54 +8,54 @@ public class ActorBufAddOtherSkillCDAfterCastSkill : ActorBufTriggerable, IActor
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	public ActorBufAddOtherSkillCDAfterCastSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAddOtherSkillCDAfterCastSkill(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024PJ(), _0024qJ(), _0024QJ());
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override List<Grid2D> _0024kkC()
+	protected override List<Grid2D> _0024HlC()
 	{
-		return m_bufEffectTargetsCollector._0024ZkC();
+		return m_bufEffectTargetsCollector._0024xlC();
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		int num = _0024sJ();
-		if (num == 0 || !this._0024EU())
+		if (num == 0 || !this._0024gU())
 		{
 			return;
 		}
 		List<ActorSkillBase> list = new List<ActorSkillBase>();
 		List<ActorSkillBase> list2 = new List<ActorSkillBase>();
-		int num2 = _0024RJ();
-		foreach (BattleActorBase item in _0024JkC())
+		int p = _0024RJ();
+		foreach (BattleActorBase item in _0024hlC())
 		{
-			foreach (ActorSkillBase item2 in item._0024fhC())
+			foreach (ActorSkillBase item2 in item._0024biC())
 			{
-				if (item2._0024XsC() != item._0024jhC() && item2._0024qCA((SkillGroup)_0024rJ()))
+				if (item2._0024wtC() != item._0024fiC() && item2._0024vCA((SkillGroup)_0024rJ()))
 				{
-					if (_0024OJ(num2, item2))
+					if (_0024OJ(p, item2))
 					{
 						list.Add(item2);
 					}
@@ -66,72 +66,72 @@ public class ActorBufAddOtherSkillCDAfterCastSkill : ActorBufTriggerable, IActor
 				}
 			}
 		}
-		List<ActorSkillBase> ;
+		List<ActorSkillBase> p2;
 		if (num > 0 && list.Count > num)
 		{
-			ShuffleTools._0024Wf(_0024El(), list, out );
+			ShuffleTools._0024Wf(_0024El(), list, out p2);
 		}
 		else
 		{
-			 = list;
+			p2 = list;
 		}
-		List<ActorSkillBase> _2;
+		List<ActorSkillBase> p3;
 		if (num > 0 && list2.Count > num)
 		{
-			ShuffleTools._0024Wf(_0024El(), list2, out _2);
+			ShuffleTools._0024Wf(_0024El(), list2, out p3);
 		}
 		else
 		{
-			_2 = list2;
+			p3 = list2;
 		}
-		int num3 = 0;
-		int num4 = _0024lkC();
-		int num5 = _0024SJ();
+		int num2 = 0;
+		int p4 = _0024IlC();
+		int num3 = _0024SJ();
 		ActorSkillBase actorSkillBase = _0024tJ();
-		if (!actorSkillBase._0024BSC())
+		if (!actorSkillBase._0024aTC())
 		{
-			num5 = 0;
+			num3 = 0;
 		}
-		int num6 = actorSkillBase._0024wGA();
-		foreach (ActorSkillBase item3 in )
+		int p5 = actorSkillBase._0024KhA();
+		foreach (ActorSkillBase item3 in p2)
 		{
-			if (num > 0 && num3 >= num)
+			if (num > 0 && num2 >= num)
 			{
 				break;
 			}
-			if (num5 != 2)
+			if (num3 != 2)
 			{
-				item3._0024ZsC(num4);
-				num3++;
+				item3._0024ytC(p4);
+				num2++;
 			}
 		}
-		num3 = 0;
-		foreach (ActorSkillBase item4 in _2)
+		num2 = 0;
+		foreach (ActorSkillBase item4 in p3)
 		{
-			if (num > 0 && num3 >= num)
+			if (num > 0 && num2 >= num)
 			{
 				break;
 			}
-			if (num5 == 1 || num5 == 2)
+			if (num3 == 1 || num3 == 2)
 			{
-				item4._0024ysC()._0024zhC(item4._0024cSC(), num6);
-				num3++;
+				item4._0024WtC()._0024viC(item4._0024ATC(), p5);
+				num2++;
 			}
 		}
 	}
 
-	protected bool _0024OJ(int _1, ActorSkillBase _1)
+	protected bool _0024OJ(int p1, ActorSkillBase p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 0:
-			if (_1._0024YsC() <= 0)
+			if (p2._0024xtC() <= 0)
 			{
 				return false;
 			}
 			break;
 		case 2:
-			if (_1._0024YsC() > 0)
+			if (p2._0024xtC() > 0)
 			{
 				return false;
 			}
@@ -143,11 +143,11 @@ public class ActorBufAddOtherSkillCDAfterCastSkill : ActorBufTriggerable, IActor
 		return true;
 	}
 
-	protected bool _0024pJ(ActorSkillBase _1)
+	protected bool _0024pJ(ActorSkillBase p1)
 	{
-		if (_1._0024BSC())
+		if (p1._0024aTC())
 		{
-			return _1._0024ysC()._0024yhC(_1._0024cSC()) > 0;
+			return p1._0024WtC()._0024uiC(p1._0024ATC()) > 0;
 		}
 		return false;
 	}
@@ -189,16 +189,16 @@ public class ActorBufAddOtherSkillCDAfterCastSkill : ActorBufTriggerable, IActor
 
 	protected ActorSkillBase _0024tJ()
 	{
-		return _0024El()._0024Udd().ActionInitiatorActiveSkill;
+		return _0024El()._0024Wed().ActionInitiatorActiveSkill;
 	}
 
-	public int _0024lkC()
+	public int _0024IlC()
 	{
 		ActorSkillBase actorSkillBase = _0024tJ();
 		if (actorSkillBase == null)
 		{
 			return 0;
 		}
-		return -actorSkillBase._0024YsC();
+		return -actorSkillBase._0024xtC();
 	}
 }

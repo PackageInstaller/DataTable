@@ -34,16 +34,16 @@ public class BattleCtriditionalStyleWarningUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BattleCtriditionalStyleWarningUITask StartTask(int _1, bool _1, Action _1)
+	public static BattleCtriditionalStyleWarningUITask StartTask(int p1, bool p2, Action p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("BattleCtriditionalStyleWarningUITask");
-		uIIntentCustom.SetParam("p0", _1);
-		uIIntentCustom.SetParam("p1", _1);
-		uIIntentCustom.SetParam("p2", _1);
+		uIIntentCustom.SetParam("p0", p1);
+		uIIntentCustom.SetParam("p1", p2);
+		uIIntentCustom.SetParam("p2", p3);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as BattleCtriditionalStyleWarningUITask;
 	}
 
-	public BattleCtriditionalStyleWarningUITask(string _1)
+	public BattleCtriditionalStyleWarningUITask(string p1)
 		: base("BattleCtriditionalStyleWarningUITask")
 	{
 	}
@@ -67,26 +67,26 @@ public class BattleCtriditionalStyleWarningUITask : UITask
 
 	protected override void UpdateView()
 	{
-		int num = 1;
-		bool flag = false;
+		int p = 1;
+		bool p2 = false;
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
-			num = uIIntentCustom.GetStructParam<int>("p0");
-			flag = uIIntentCustom.GetStructParam<bool>("p1");
+			p = uIIntentCustom.GetStructParam<int>("p0");
+			p2 = uIIntentCustom.GetStructParam<bool>("p1");
 		}
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true, flag), _1: true, PlayEnd);
-		m_mainCtrl.UpdateView(num);
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true, p2), p2: true, PlayEnd);
+		m_mainCtrl.UpdateView(p);
 	}
 
-	private void PlayEnd(UIProcess _1, bool _1)
+	private void PlayEnd(UIProcess p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(false, false), _1: true, Close);
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, Close);
 		}
 	}
 
-	private void Close(UIProcess _1, bool _1)
+	private void Close(UIProcess p1, bool p2)
 	{
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{

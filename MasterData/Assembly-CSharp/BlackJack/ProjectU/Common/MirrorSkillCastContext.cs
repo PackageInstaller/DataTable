@@ -6,41 +6,27 @@ namespace BlackJack.ProjectU.Common;
 public sealed class MirrorSkillCastContext
 {
 	[CompilerGenerated]
-	private int _0024LI;
-
-	[CompilerGenerated]
-	private bool _0024mI;
+	private int _0024mI;
 
 	[CompilerGenerated]
 	private bool _0024MI;
 
 	[CompilerGenerated]
-	private Grid2D _0024nI;
+	private bool _0024nI;
 
 	[CompilerGenerated]
 	private Grid2D _0024NI;
 
 	[CompilerGenerated]
-	private List<int> _0024oI;
+	private Grid2D _0024oI;
 
 	[CompilerGenerated]
 	private List<int> _0024OI;
 
-	public int SkillId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024LI;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024LI = value;
-		}
-	}
+	[CompilerGenerated]
+	private List<int> _0024pI;
 
-	public bool HasSelectGrid1
+	public int SkillId
 	{
 		[CompilerGenerated]
 		get
@@ -54,7 +40,7 @@ public sealed class MirrorSkillCastContext
 		}
 	}
 
-	public bool HasSelectGrid2
+	public bool HasSelectGrid1
 	{
 		[CompilerGenerated]
 		get
@@ -68,7 +54,7 @@ public sealed class MirrorSkillCastContext
 		}
 	}
 
-	public Grid2D SelectGridOffset1
+	public bool HasSelectGrid2
 	{
 		[CompilerGenerated]
 		get
@@ -82,7 +68,7 @@ public sealed class MirrorSkillCastContext
 		}
 	}
 
-	public Grid2D SelectGridOffset2
+	public Grid2D SelectGridOffset1
 	{
 		[CompilerGenerated]
 		get
@@ -96,7 +82,7 @@ public sealed class MirrorSkillCastContext
 		}
 	}
 
-	public List<int> RelationActorIds
+	public Grid2D SelectGridOffset2
 	{
 		[CompilerGenerated]
 		get
@@ -104,9 +90,23 @@ public sealed class MirrorSkillCastContext
 			return _0024oI;
 		}
 		[CompilerGenerated]
-		private set
+		set
 		{
 			_0024oI = value;
+		}
+	}
+
+	public List<int> RelationActorIds
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024OI;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024OI = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public sealed class MirrorSkillCastContext
 		[CompilerGenerated]
 		get
 		{
-			return _0024OI;
+			return _0024pI;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OI = value;
+			_0024pI = value;
 		}
 	}
 

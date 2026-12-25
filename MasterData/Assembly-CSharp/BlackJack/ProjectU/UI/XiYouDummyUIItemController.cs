@@ -37,36 +37,36 @@ public class XiYouDummyUIItemController : UIControllerBase, IPointerDownHandler,
 	[AutoBind("./Place", AutoBindAttribute.InitState.NotInit, false)]
 	private CommonUIStateController m_place;
 
-	public void InitDragEvent(Action<int, Vector2> _1, Action<Vector2> _1, Action<Vector2> _1)
+	public void InitDragEvent(Action<int, Vector2> p1, Action<Vector2> p2, Action<Vector2> p3)
 	{
-		EventOnDragBegin = _1;
-		EventOnDraging = _1;
-		EventOnDragEnd = _1;
+		EventOnDragBegin = p1;
+		EventOnDraging = p2;
+		EventOnDragEnd = p3;
 	}
 
-	public void SetPosIndex(int _1)
+	public void SetPosIndex(int p1)
 	{
-		m_pos = _1;
+		m_pos = p1;
 	}
 
-	public void ShowDummy(bool _1, SectionShow _1)
+	public void ShowDummy(bool p1, SectionShow p2)
 	{
-		m_place.SetActiveSafely(_1);
-		if (_1)
+		m_place.SetActiveSafely(p1);
+		if (p1)
 		{
-			ConfigDataUnrealSeaXiYouItem configDataUnrealSeaXiYouItem = ConfigDataLoader.Instance.GetConfigDataUnrealSeaXiYouItem(_1.ItemId);
-			m_place.SetToUIStateExtra((configDataUnrealSeaXiYouItem.ItemType == UnrealSeaXiYouItemType.UnrealSeaXiYouItemType_Char) ? "Figure" : "Thing", true);
+			ConfigDataUnrealSeaXiYouItem configDataUnrealSeaXiYouItem = ConfigDataLoader.Instance.GetConfigDataUnrealSeaXiYouItem(p2.ItemId);
+			m_place.SetToUIStateExtra((configDataUnrealSeaXiYouItem.ItemType == UnrealSeaXiYouItemType.UnrealSeaXiYouItemType_Char) ? "Figure" : "Thing", p2: true);
 		}
 	}
 
-	public void ShowPlaceState(UnrealSeaXiYouItemType _1)
+	public void ShowPlaceState(UnrealSeaXiYouItemType p1)
 	{
-		m_place.SetToUIStateExtra((_1 == UnrealSeaXiYouItemType.UnrealSeaXiYouItemType_Char) ? "Renloop" : "Wuloop", true);
+		m_place.SetToUIStateExtra((p1 == UnrealSeaXiYouItemType.UnrealSeaXiYouItemType_Char) ? "Renloop" : "Wuloop", p2: true);
 	}
 
-	public void EnableUpdate(bool _1)
+	public void EnableUpdate(bool p1)
 	{
-		m_isDisableUpdate = _1;
+		m_isDisableUpdate = p1;
 	}
 
 	protected void Update()
@@ -98,48 +98,48 @@ public class XiYouDummyUIItemController : UIControllerBase, IPointerDownHandler,
 		}
 	}
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
 		if (m_pointerId == int.MaxValue)
 		{
-			m_pointerId = _1.pointerId;
+			m_pointerId = p1.pointerId;
 			m_isPointDown = true;
 			m_isCheckDragState = true;
-			m_pointDownPos = _1.position;
+			m_pointDownPos = p1.position;
 		}
 	}
 
-	public void OnPointerUp(PointerEventData _1)
+	public void OnPointerUp(PointerEventData p1)
 	{
-		if (m_pointerId == _1.pointerId)
+		if (m_pointerId == p1.pointerId)
 		{
 			m_isPointDown = false;
-			OnDragEnd(_1.position);
+			OnDragEnd(p1.position);
 			m_pointerId = int.MaxValue;
 		}
 	}
 
-	private void OnDragEnd(Vector3 _1)
+	private void OnDragEnd(Vector3 p1)
 	{
 		if (EventOnDragEnd != null)
 		{
-			EventOnDragEnd(_1);
+			EventOnDragEnd(p1);
 		}
 	}
 
-	private void OnDragBegin(Vector3 _1)
+	private void OnDragBegin(Vector3 p1)
 	{
 		if (EventOnDragBegin != null)
 		{
-			EventOnDragBegin(m_pos, _1);
+			EventOnDragBegin(m_pos, p1);
 		}
 	}
 
-	private void OnDrag(Vector3 _1)
+	private void OnDrag(Vector3 p1)
 	{
 		if (EventOnDraging != null)
 		{
-			EventOnDraging(_1);
+			EventOnDraging(p1);
 		}
 	}
 

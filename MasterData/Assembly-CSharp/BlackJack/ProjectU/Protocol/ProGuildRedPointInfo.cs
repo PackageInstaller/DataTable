@@ -78,13 +78,13 @@ public sealed class ProGuildRedPointInfo : IMessage<ProGuildRedPointInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildRedPointInfo(ProGuildRedPointInfo _1)
+	public ProGuildRedPointInfo(ProGuildRedPointInfo p1)
 		: this()
 	{
-		GuildDataSectionId_ = _1.GuildDataSectionId_;
-		RedPointType_ = _1.RedPointType_;
-		MissionInfo_ = ((_1.MissionInfo_ != null) ? _1.MissionInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GuildDataSectionId_ = p1.GuildDataSectionId_;
+		RedPointType_ = p1.RedPointType_;
+		MissionInfo_ = ((p1.MissionInfo_ != null) ? p1.MissionInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProGuildRedPointInfo : IMessage<ProGuildRedPointInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildRedPointInfo);
+		return Equals(p1 as ProGuildRedPointInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildRedPointInfo _1)
+	public bool Equals(ProGuildRedPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GuildDataSectionId != _1.GuildDataSectionId)
+		if (GuildDataSectionId != p1.GuildDataSectionId)
 		{
 			return false;
 		}
-		if (RedPointType != _1.RedPointType)
+		if (RedPointType != p1.RedPointType)
 		{
 			return false;
 		}
-		if (!object.Equals(MissionInfo, _1.MissionInfo))
+		if (!object.Equals(MissionInfo, p1.MissionInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProGuildRedPointInfo : IMessage<ProGuildRedPointInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GuildDataSectionId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GuildDataSectionId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GuildDataSectionId);
 		}
 		if (RedPointType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(RedPointType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(RedPointType);
 		}
 		if (MissionInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(MissionInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(MissionInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class ProGuildRedPointInfo : IMessage<ProGuildRedPointInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildRedPointInfo _1)
+	public void MergeFrom(ProGuildRedPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.GuildDataSectionId != 0)
+		if (p1.GuildDataSectionId != 0)
 		{
-			GuildDataSectionId = _1.GuildDataSectionId;
+			GuildDataSectionId = p1.GuildDataSectionId;
 		}
-		if (_1.RedPointType != 0)
+		if (p1.RedPointType != 0)
 		{
-			RedPointType = _1.RedPointType;
+			RedPointType = p1.RedPointType;
 		}
-		if (_1.MissionInfo_ != null)
+		if (p1.MissionInfo_ != null)
 		{
 			if (MissionInfo_ == null)
 			{
 				MissionInfo_ = new ProGuildRedPointPushlishDelegateMissionInfo();
 			}
-			MissionInfo.MergeFrom(_1.MissionInfo);
+			MissionInfo.MergeFrom(p1.MissionInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GuildDataSectionId = _1.ReadInt32();
+				GuildDataSectionId = p1.ReadInt32();
 				break;
 			case 16u:
-				RedPointType = _1.ReadInt32();
+				RedPointType = p1.ReadInt32();
 				break;
 			case 26u:
 				if (MissionInfo_ == null)
 				{
 					MissionInfo_ = new ProGuildRedPointPushlishDelegateMissionInfo();
 				}
-				_1.ReadMessage(MissionInfo_);
+				p1.ReadMessage(MissionInfo_);
 				break;
 			}
 		}

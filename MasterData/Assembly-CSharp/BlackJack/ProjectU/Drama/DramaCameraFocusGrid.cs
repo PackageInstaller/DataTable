@@ -27,52 +27,52 @@ public class DramaCameraFocusGrid : DramaBase
 
 	public TargetType targetType => m_targetType;
 
-	public override bool TryGet(string _1, ref int _1)
+	public override bool TryGet(string p1, ref int p2)
 	{
-		if (_1 != null && _1 == "targetType")
+		if (p1 != null && p1 == "targetType")
 		{
-			_1 = (int)m_targetType;
+			p2 = (int)m_targetType;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override bool TryGet(string _1, ref float _1)
+	public override bool TryGet(string p1, ref float p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "durationTime":
-			_1 = m_durationTime;
+			p2 = m_durationTime;
 			return true;
 		case "durationFrame":
-			_1 = m_durationFrame;
+			p2 = m_durationFrame;
 			return true;
 		default:
-			return base.TryGet(_1, ref _1);
+			return base.TryGet(p1, ref p2);
 		}
 	}
 
-	public override void Set(string _1, int _1)
+	public override void Set(string p1, int p2)
 	{
-		if (_1 != null && _1 == "targetType")
+		if (p1 != null && p1 == "targetType")
 		{
-			m_targetType = (TargetType)_1;
+			m_targetType = (TargetType)p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public override void Set(string _1, float _1)
+	public override void Set(string p1, float p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "durationTime":
-			m_durationTime = _1;
+			m_durationTime = p2;
 			break;
 		case "durationFrame":
-			m_durationFrame = _1;
+			m_durationFrame = p2;
 			break;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -90,8 +90,8 @@ public class DramaCameraFocusGrid : DramaBase
 			return;
 		}
 		Vector3 posFollowGrid = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid(targetPos.m_x, targetPos.m_y);
-		float num = ((!(m_durationFrame > 0f)) ? m_durationTime : (m_durationFrame / 30f));
-		MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPosByTime(posFollowGrid, num);
+		float p = ((!(m_durationFrame > 0f)) ? m_durationTime : (m_durationFrame / 30f));
+		MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPosByTime(posFollowGrid, p);
 		base.OnStart();
 		mbCheckEnd = true;
 	}
@@ -117,8 +117,8 @@ public class DramaCameraFocusGrid : DramaBase
 			}
 			Grid2D rawLocation = sceneActor.BattleActorInfo.RawLocation;
 			Vector3 posFollowGrid = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid(rawLocation.m_x, rawLocation.m_y);
-			float num = ((!(m_durationFrame > 0f)) ? m_durationTime : (m_durationFrame / 30f));
-			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPosByTime(posFollowGrid, num);
+			float p = ((!(m_durationFrame > 0f)) ? m_durationTime : (m_durationFrame / 30f));
+			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPosByTime(posFollowGrid, p);
 		}
 		base.OnStart();
 		mbCheckEnd = true;

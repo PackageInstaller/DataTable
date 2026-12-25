@@ -10,9 +10,9 @@ public class ScreenFaderMixerBehaviour : PlayableBehaviour
 
 	private bool m_FirstFrameHappened;
 
-	public override void ProcessFrame(Playable _1, FrameData _1, object _1)
+	public override void ProcessFrame(Playable p1, FrameData p2, object p3)
 	{
-		m_TrackBinding = _1 as Image;
+		m_TrackBinding = p3 as Image;
 		if (m_TrackBinding == null)
 		{
 			return;
@@ -22,15 +22,15 @@ public class ScreenFaderMixerBehaviour : PlayableBehaviour
 			m_DefaultColor = m_TrackBinding.color;
 			m_FirstFrameHappened = true;
 		}
-		int inputCount = _1.GetInputCount();
+		int inputCount = p1.GetInputCount();
 		Color clear = Color.clear;
 		float num = 0f;
 		float num2 = 0f;
 		int num3 = 0;
 		for (int i = 0; i < inputCount; i++)
 		{
-			float inputWeight = _1.GetInputWeight(i);
-			ScreenFaderBehaviour behaviour = ((ScriptPlayable<ScreenFaderBehaviour>)_1.GetInput(i)).GetBehaviour();
+			float inputWeight = p1.GetInputWeight(i);
+			ScreenFaderBehaviour behaviour = ((ScriptPlayable<ScreenFaderBehaviour>)p1.GetInput(i)).GetBehaviour();
 			clear += behaviour.color * inputWeight;
 			num += inputWeight;
 			if (inputWeight > num2)
@@ -45,7 +45,7 @@ public class ScreenFaderMixerBehaviour : PlayableBehaviour
 		m_TrackBinding.color = clear + m_DefaultColor * (1f - num);
 	}
 
-	public override void OnPlayableDestroy(Playable _1)
+	public override void OnPlayableDestroy(Playable p1)
 	{
 		m_FirstFrameHappened = false;
 		if (!(m_TrackBinding == null))

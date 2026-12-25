@@ -14,46 +14,46 @@ public class StaticActorCompAchievement : StaticActorCompBase, IStaticActorCompA
 
 	protected ICommonActorCompEquip m_commonActorCompEquip;
 
-	private List<ILBStaticActorProcessingAchievement> _0024zYA = new List<ILBStaticActorProcessingAchievement>();
+	private List<ILBStaticActorProcessingAchievement> _0024WzA = new List<ILBStaticActorProcessingAchievement>();
 
-	private static readonly List<ILBStaticActorProcessingAchievement> _0024ZYA = new List<ILBStaticActorProcessingAchievement>();
+	private static readonly List<ILBStaticActorProcessingAchievement> _0024xzA = new List<ILBStaticActorProcessingAchievement>();
 
-	private StaticActorSourceFromType _0024azA;
-
-	[CompilerGenerated]
-	private Action<int, int> _0024AzA;
+	private StaticActorSourceFromType _0024XzA;
 
 	[CompilerGenerated]
-	private Action<int, int> _0024bzA;
+	private Action<int, int> _0024yzA;
 
 	[CompilerGenerated]
-	private Action<int> _0024BzA;
+	private Action<int, int> _0024YzA;
+
+	[CompilerGenerated]
+	private Action<int> _0024zzA;
 
 	public event Action<int, int> EventOnAchievementCompleted
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action<int, int> action = _0024AzA;
+			Action<int, int> action = _0024yzA;
 			Action<int, int> action2;
 			do
 			{
 				action2 = action;
 				Action<int, int> value2 = (Action<int, int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024AzA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024yzA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int, int> action = _0024AzA;
+			Action<int, int> action = _0024yzA;
 			Action<int, int> action2;
 			do
 			{
 				action2 = action;
 				Action<int, int> value2 = (Action<int, int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024AzA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024yzA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -64,26 +64,26 @@ public class StaticActorCompAchievement : StaticActorCompBase, IStaticActorCompA
 		[CompilerGenerated]
 		add
 		{
-			Action<int, int> action = _0024bzA;
+			Action<int, int> action = _0024YzA;
 			Action<int, int> action2;
 			do
 			{
 				action2 = action;
 				Action<int, int> value2 = (Action<int, int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024bzA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024YzA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int, int> action = _0024bzA;
+			Action<int, int> action = _0024YzA;
 			Action<int, int> action2;
 			do
 			{
 				action2 = action;
 				Action<int, int> value2 = (Action<int, int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024bzA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024YzA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -94,75 +94,75 @@ public class StaticActorCompAchievement : StaticActorCompBase, IStaticActorCompA
 		[CompilerGenerated]
 		add
 		{
-			Action<int> action = _0024BzA;
+			Action<int> action = _0024zzA;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024BzA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024zzA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int> action = _0024BzA;
+			Action<int> action = _0024zzA;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024BzA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024zzA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	public StaticActorCompAchievement(IStaticActorCompOwner _1, IStaticActorAchievementDataContainer _1, StaticActorSourceFromType _1)
-		: base(_1)
+	public StaticActorCompAchievement(IStaticActorCompOwner p1, IStaticActorAchievementDataContainer p2, StaticActorSourceFromType p3)
+		: base(p1)
 	{
-		m_dc = _1;
-		_0024azA = _1;
+		m_dc = p2;
+		_0024XzA = p3;
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		m_commonActorCompBasic = m_owner._0024SGd();
-		m_commonActorCompEquip = m_owner._0024RGd();
+		m_commonActorCompBasic = m_owner._0024UHd();
+		m_commonActorCompEquip = m_owner._0024THd();
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		_0024zYA.Clear();
-		if (_0024IQb())
+		_0024WzA.Clear();
+		if (_0024qrb())
 		{
-			_0024jQb();
-			m_owner._0024QNd()._0024KLd(() =>
+			_0024Qrb();
+			m_owner._0024SOd()._0024MMd(() =>
 			{
-				int num = m_owner._0024SGd()._0024MIC();
-				ConfigDataCharacterFootprintAchievementInfo configDataCharacterFootprintAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterFootprintAchievementInfo(num);
+				int p = m_owner._0024UHd()._0024IJC();
+				ConfigDataCharacterFootprintAchievementInfo configDataCharacterFootprintAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterFootprintAchievementInfo(p);
 				if (configDataCharacterFootprintAchievementInfo != null && configDataCharacterFootprintAchievementInfo.AchievementGroups.Count > 0)
 				{
 					foreach (int achievementGroup in configDataCharacterFootprintAchievementInfo.AchievementGroups)
 					{
 						ConfigDataFootprintAchievementGroupInfo configDataFootprintAchievementGroupInfo = ConfigDataLoader.Instance.GetConfigDataFootprintAchievementGroupInfo(achievementGroup);
-						if (m_commonActorCompBasic._0024bFC() >= configDataFootprintAchievementGroupInfo.CharacterLevel)
+						if (m_commonActorCompBasic._0024WgC() >= configDataFootprintAchievementGroupInfo.CharacterLevel)
 						{
 							foreach (int achievement in configDataFootprintAchievementGroupInfo.Achievements)
 							{
-								if (_0024kKd(achievement) == null)
+								if (_0024mLd(achievement) == null)
 								{
-									_0024MKd(achievement);
+									_0024OLd(achievement);
 								}
 							}
 						}
@@ -173,49 +173,49 @@ public class StaticActorCompAchievement : StaticActorCompBase, IStaticActorCompA
 		return true;
 	}
 
-	private bool _0024IQb()
+	private bool _0024qrb()
 	{
-		return _0024azA == StaticActorSourceFromType.Character;
+		return _0024XzA == StaticActorSourceFromType.Character;
 	}
 
-	protected virtual LBStaticActorProcessingAchievement _0024QKd(CharacterAchievementInfo _1)
+	protected virtual LBStaticActorProcessingAchievement _0024SLd(CharacterAchievementInfo p1)
 	{
-		LBStaticActorProcessingAchievement lBStaticActorProcessingAchievement = new LBStaticActorProcessingAchievement(_1, this, m_owner._0024VNd(), m_owner._0024vNd());
-		if (!_1.IsCompleted)
+		LBStaticActorProcessingAchievement lBStaticActorProcessingAchievement = new LBStaticActorProcessingAchievement(p1, this, m_owner._0024XOd(), m_owner._0024xOd());
+		if (!p1.IsCompleted)
 		{
-			m_env._0024ENd(lBStaticActorProcessingAchievement);
+			m_env._0024GOd(lBStaticActorProcessingAchievement);
 		}
 		return lBStaticActorProcessingAchievement;
 	}
 
-	protected virtual CharacterAchievementInfo _0024rKd(int _1, int _1 = 0)
+	protected virtual CharacterAchievementInfo _0024tLd(int p1, int p2 = 0)
 	{
 		return new CharacterAchievementInfo
 		{
-			AchievementId = _1,
+			AchievementId = p1,
 			IsGetReward = false,
 			IsCompleted = false,
 			Progress = 0,
-			ParentAchievementId = _1
+			ParentAchievementId = p2
 		};
 	}
 
-	public void _0024IKd(int _1)
+	public void _0024KLd(int p1)
 	{
-		_0024kKd(_1)?._0024FKd();
+		_0024mLd(p1)?._0024HLd();
 	}
 
-	public IEnumerable<ILBStaticActorProcessingAchievement> _0024jKd()
+	public IEnumerable<ILBStaticActorProcessingAchievement> _0024lLd()
 	{
-		return _0024zYA;
+		return _0024WzA;
 	}
 
-	public IEnumerable<ILBStaticActorProcessingAchievement> _0024JKd(CharacterAchievementType _1)
+	public IEnumerable<ILBStaticActorProcessingAchievement> _0024LLd(CharacterAchievementType p1)
 	{
 		List<ILBStaticActorProcessingAchievement> list = null;
-		foreach (ILBStaticActorProcessingAchievement item in _0024jKd())
+		foreach (ILBStaticActorProcessingAchievement item in _0024lLd())
 		{
-			if (item._0024CKd().Type == _1)
+			if (item._0024ELd().Type == p1)
 			{
 				if (list == null)
 				{
@@ -228,14 +228,14 @@ public class StaticActorCompAchievement : StaticActorCompBase, IStaticActorCompA
 		{
 			return list;
 		}
-		return _0024ZYA;
+		return _0024xzA;
 	}
 
-	public ILBStaticActorProcessingAchievement _0024kKd(int _1)
+	public ILBStaticActorProcessingAchievement _0024mLd(int p1)
 	{
-		foreach (ILBStaticActorProcessingAchievement item in _0024zYA)
+		foreach (ILBStaticActorProcessingAchievement item in _0024WzA)
 		{
-			if (item._0024cKd() == _1)
+			if (item._0024eLd() == p1)
 			{
 				return item;
 			}
@@ -243,118 +243,118 @@ public class StaticActorCompAchievement : StaticActorCompBase, IStaticActorCompA
 		return null;
 	}
 
-	public void _0024KKd()
+	public void _0024MLd()
 	{
 		List<int> list = new List<int>();
-		foreach (ILBStaticActorProcessingAchievement item in _0024jKd())
+		foreach (ILBStaticActorProcessingAchievement item in _0024lLd())
 		{
-			if (!item._0024EKd())
+			if (!item._0024GLd())
 			{
-				list.Add(item._0024cKd());
+				list.Add(item._0024eLd());
 			}
 		}
 		foreach (int item2 in list)
 		{
-			_0024kKd(item2)?._0024gKd();
+			_0024mLd(item2)?._0024iLd();
 		}
 	}
 
-	public bool _0024lKd(int _1)
+	public bool _0024nLd(int p1)
 	{
-		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _0024kKd(_1);
+		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _0024mLd(p1);
 		if (iLBStaticActorProcessingAchievement == null)
 		{
 			return false;
 		}
-		if (iLBStaticActorProcessingAchievement._0024EKd())
+		if (iLBStaticActorProcessingAchievement._0024GLd())
 		{
 			return false;
 		}
-		iLBStaticActorProcessingAchievement._0024gKd();
+		iLBStaticActorProcessingAchievement._0024iLd();
 		return true;
 	}
 
-	public int _0024LKd()
+	public int _0024NLd()
 	{
-		return m_dc._0024OMd();
+		return m_dc._0024QNd();
 	}
 
-	public void _0024mKd(int _1, GameFunctionType _1, string _1)
+	public void _0024oLd(int p1, GameFunctionType p2, string p3)
 	{
-		m_dc._0024pMd(_1);
-		m_env._0024LNd().OutputMockMoneyOperateLog(MockCurrencyType.MockCurrencyType_Footprint, _1, m_dc._0024OMd(), _1, _1);
+		m_dc._0024rNd(p1);
+		m_env._0024NOd().OutputMockMoneyOperateLog(MockCurrencyType.MockCurrencyType_Footprint, p1, m_dc._0024QNd(), p2, p3);
 	}
 
-	public bool _0024MKd(int _1, int _1 = 0)
+	public bool _0024OLd(int p1, int p2 = 0)
 	{
-		if (!_0024IQb())
+		if (!_0024qrb())
 		{
 			return false;
 		}
-		if (_0024kKd(_1) != null)
+		if (_0024mLd(p1) != null)
 		{
 			return false;
 		}
-		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(_1);
+		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(p1);
 		if (configDataCharacterAchievementInfo == null)
 		{
 			return false;
 		}
 		if (configDataCharacterAchievementInfo.CompleteType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_AchievementComplete || configDataCharacterAchievementInfo.CompleteType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_AchievementAnyComplete)
 		{
-			_0024LQb(_1);
+			_0024trb(p1);
 		}
-		CharacterAchievementInfo characterAchievementInfo = _0024rKd(_1, _1);
-		m_dc._0024mMd(characterAchievementInfo);
-		LBStaticActorProcessingAchievement lBStaticActorProcessingAchievement = _0024QKd(characterAchievementInfo);
-		_0024zYA.Add(lBStaticActorProcessingAchievement);
-		lBStaticActorProcessingAchievement._0024hKd();
+		CharacterAchievementInfo p3 = _0024tLd(p1, p2);
+		m_dc._0024oNd(p3);
+		LBStaticActorProcessingAchievement lBStaticActorProcessingAchievement = _0024SLd(p3);
+		_0024WzA.Add(lBStaticActorProcessingAchievement);
+		lBStaticActorProcessingAchievement._0024jLd();
 		return true;
 	}
 
-	public bool _0024nKd(int _1)
+	public bool _0024pLd(int p1)
 	{
-		return _0024kKd(_1)?._0024GKd() ?? false;
+		return _0024mLd(p1)?._0024ILd() ?? false;
 	}
 
-	public bool _0024NKd()
+	public bool _0024PLd()
 	{
-		foreach (ILBStaticActorProcessingAchievement item in _0024jKd())
+		foreach (ILBStaticActorProcessingAchievement item in _0024lLd())
 		{
-			item._0024GKd();
+			item._0024ILd();
 		}
 		return true;
 	}
 
-	public void _0024OKd()
+	public void _0024QLd()
 	{
-		foreach (ILBStaticActorProcessingAchievement item in _0024zYA)
+		foreach (ILBStaticActorProcessingAchievement item in _0024WzA)
 		{
-			m_env._0024fNd(item as IGameEventPipeListener);
-			m_dc._0024LMd(item._0024cKd());
+			m_env._0024hOd(item as IGameEventPipeListener);
+			m_dc._0024NNd(item._0024eLd());
 		}
-		_0024zYA.Clear();
+		_0024WzA.Clear();
 	}
 
-	public bool _0024oKd(int _1)
+	public bool _0024qLd(int p1)
 	{
-		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _0024kKd(_1);
+		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _0024mLd(p1);
 		if (iLBStaticActorProcessingAchievement == null)
 		{
 			return false;
 		}
-		_0024zYA.Remove(iLBStaticActorProcessingAchievement);
-		m_env._0024fNd(iLBStaticActorProcessingAchievement as IGameEventPipeListener);
-		m_dc._0024LMd(_1);
-		_0024Wrb("StaticActorCompAchievement.RemoveProcessingAchievement charId:{0} achievementId:{1} userId:{2}", m_commonActorCompBasic._0024MIC(), _1, m_env._0024mNd());
+		_0024WzA.Remove(iLBStaticActorProcessingAchievement);
+		m_env._0024hOd(iLBStaticActorProcessingAchievement as IGameEventPipeListener);
+		m_dc._0024NNd(p1);
+		_0024esb("StaticActorCompAchievement.RemoveProcessingAchievement charId:{0} achievementId:{1} userId:{2}", m_commonActorCompBasic._0024IJC(), p1, m_env._0024oOd());
 		return true;
 	}
 
-	private void _0024jQb()
+	private void _0024Qrb()
 	{
 		List<int> list = new List<int>();
 		List<int> list2 = new List<int>();
-		foreach (CharacterAchievementInfo item in m_dc._0024lMd())
+		foreach (CharacterAchievementInfo item in m_dc._0024nNd())
 		{
 			ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(item.AchievementId);
 			if (configDataCharacterAchievementInfo == null)
@@ -368,85 +368,85 @@ public class StaticActorCompAchievement : StaticActorCompBase, IStaticActorCompA
 		}
 		foreach (int item2 in list2)
 		{
-			m_dc._0024LMd(item2);
+			m_dc._0024NNd(item2);
 		}
 		foreach (int item3 in list)
 		{
-			_0024mQb(item3);
+			_0024Trb(item3);
 		}
-		foreach (CharacterAchievementInfo item4 in m_dc._0024lMd())
+		foreach (CharacterAchievementInfo item4 in m_dc._0024nNd())
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(item4.AchievementId) != null)
 			{
-				LBStaticActorProcessingAchievement lBStaticActorProcessingAchievement = _0024QKd(item4);
-				_0024zYA.Add(lBStaticActorProcessingAchievement);
-				lBStaticActorProcessingAchievement._0024hKd();
+				LBStaticActorProcessingAchievement lBStaticActorProcessingAchievement = _0024SLd(item4);
+				_0024WzA.Add(lBStaticActorProcessingAchievement);
+				lBStaticActorProcessingAchievement._0024jLd();
 			}
 		}
 	}
 
-	public virtual void _0024pKd(int _1)
+	public virtual void _0024rLd(int p1)
 	{
-		m_dc._0024kMd(_1);
-		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _0024kKd(_1);
-		m_env._0024fNd(iLBStaticActorProcessingAchievement as IGameEventPipeListener);
-		m_env._0024FNd(new GameEventDefault(GameEventIdDefine.CharacterAchievementReached, m_commonActorCompBasic._0024MIC(), _1));
-		_0024JQb(m_commonActorCompBasic._0024MIC(), _1);
+		m_dc._0024mNd(p1);
+		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _0024mLd(p1);
+		m_env._0024hOd(iLBStaticActorProcessingAchievement as IGameEventPipeListener);
+		m_env._0024HOd(new GameEventDefault(GameEventIdDefine.CharacterAchievementReached, m_commonActorCompBasic._0024IJC(), p1));
+		_0024rrb(m_commonActorCompBasic._0024IJC(), p1);
 	}
 
-	public virtual void _0024PKd(int _1, int _1)
+	public virtual void _0024RLd(int p1, int p2)
 	{
-		m_dc._0024nMd(_1, _1);
-		_0024KQb(m_commonActorCompBasic._0024MIC());
+		m_dc._0024pNd(p1, p2);
+		_0024srb(m_commonActorCompBasic._0024IJC());
 	}
 
-	public virtual void _0024qKd(int _1)
+	public virtual void _0024sLd(int p1)
 	{
-		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(_1);
+		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(p1);
 		if (configDataCharacterAchievementInfo == null)
 		{
-			_0024Xrb("Character AchievementId Invalid, id:{0}", _1);
+			_0024fsb("Character AchievementId Invalid, id:{0}", p1);
 			return;
 		}
-		m_dc._0024KMd(_1);
+		m_dc._0024MNd(p1);
 		if (configDataCharacterAchievementInfo.Footprint > 0)
 		{
-			string text = $"{m_commonActorCompBasic._0024MIC()}_{_1}";
-			_0024mKd(configDataCharacterAchievementInfo.Footprint, GameFunctionType.GameFunctionType_CharacterStargazing, text);
+			string p2 = $"{m_commonActorCompBasic._0024IJC()}_{p1}";
+			_0024oLd(configDataCharacterAchievementInfo.Footprint, GameFunctionType.GameFunctionType_CharacterStargazing, p2);
 		}
-		_0024kQb(m_commonActorCompBasic._0024MIC(), _1);
-		m_env._0024FNd(new GameEventDefault(GameEventIdDefine.CharacterAchievementGetReward, m_commonActorCompBasic._0024MIC(), _1));
-		_0024Wrb("StaticActorCompAchievement.OnAchievementGetReward charId:{0} achievementId:{1} userId:{2}", m_commonActorCompBasic._0024MIC(), _1, m_env._0024mNd());
+		_0024Rrb(m_commonActorCompBasic._0024IJC(), p1);
+		m_env._0024HOd(new GameEventDefault(GameEventIdDefine.CharacterAchievementGetReward, m_commonActorCompBasic._0024IJC(), p1));
+		_0024esb("StaticActorCompAchievement.OnAchievementGetReward charId:{0} achievementId:{1} userId:{2}", m_commonActorCompBasic._0024IJC(), p1, m_env._0024oOd());
 	}
 
-	private void _0024JQb(int _1, int _1)
+	private void _0024rrb(int p1, int p2)
 	{
-		if (_0024AzA != null)
+		if (_0024yzA != null)
 		{
-			_0024AzA(_1, _1);
+			_0024yzA(p1, p2);
 		}
 	}
 
-	private void _0024kQb(int _1, int _1)
+	private void _0024Rrb(int p1, int p2)
 	{
-		if (_0024bzA != null)
+		if (_0024YzA != null)
 		{
-			_0024bzA(_1, _1);
+			_0024YzA(p1, p2);
 		}
 	}
 
-	private void _0024KQb(int _1)
+	private void _0024srb(int p1)
 	{
-		if (_0024BzA != null)
+		if (_0024zzA != null)
 		{
-			_0024BzA(_1);
+			_0024zzA(p1);
 		}
 	}
 
-	protected void _0024lQb()
+	protected void _0024Srb()
 	{
-		int num = m_owner._0024SGd()._0024MIC();
-		ConfigDataCharacterFootprintAchievementInfo configDataCharacterFootprintAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterFootprintAchievementInfo(num);
+		int p = m_owner._0024UHd()._0024IJC();
+		ConfigDataCharacterFootprintAchievementInfo configDataCharacterFootprintAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterFootprintAchievementInfo(p);
 		if (configDataCharacterFootprintAchievementInfo == null || configDataCharacterFootprintAchievementInfo.AchievementGroups.Count <= 0)
 		{
 			return;
@@ -454,64 +454,64 @@ public class StaticActorCompAchievement : StaticActorCompBase, IStaticActorCompA
 		foreach (int achievementGroup in configDataCharacterFootprintAchievementInfo.AchievementGroups)
 		{
 			ConfigDataFootprintAchievementGroupInfo configDataFootprintAchievementGroupInfo = ConfigDataLoader.Instance.GetConfigDataFootprintAchievementGroupInfo(achievementGroup);
-			if (m_commonActorCompBasic._0024bFC() < configDataFootprintAchievementGroupInfo.CharacterLevel)
+			if (m_commonActorCompBasic._0024WgC() < configDataFootprintAchievementGroupInfo.CharacterLevel)
 			{
 				continue;
 			}
 			foreach (int achievement in configDataFootprintAchievementGroupInfo.Achievements)
 			{
-				if (_0024kKd(achievement) == null)
+				if (_0024mLd(achievement) == null)
 				{
-					_0024MKd(achievement);
+					_0024OLd(achievement);
 				}
 			}
 		}
 	}
 
-	private void _0024LQb(int _1)
+	private void _0024trb(int p1)
 	{
-		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(_1);
+		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(p1);
 		if (configDataCharacterAchievementInfo != null && (configDataCharacterAchievementInfo.CompleteType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_AchievementComplete || configDataCharacterAchievementInfo.CompleteType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_AchievementAnyComplete))
 		{
 			if (configDataCharacterAchievementInfo.P1 != 0)
 			{
-				_0024MKd(configDataCharacterAchievementInfo.P1, _1);
+				_0024OLd(configDataCharacterAchievementInfo.P1, p1);
 			}
 			if (configDataCharacterAchievementInfo.P2 != 0)
 			{
-				_0024MKd(configDataCharacterAchievementInfo.P2, _1);
+				_0024OLd(configDataCharacterAchievementInfo.P2, p1);
 			}
 			if (configDataCharacterAchievementInfo.P3 != 0)
 			{
-				_0024MKd(configDataCharacterAchievementInfo.P3, _1);
+				_0024OLd(configDataCharacterAchievementInfo.P3, p1);
 			}
 			if (configDataCharacterAchievementInfo.P4 != 0)
 			{
-				_0024MKd(configDataCharacterAchievementInfo.P4, _1);
+				_0024OLd(configDataCharacterAchievementInfo.P4, p1);
 			}
 		}
 	}
 
-	private void _0024mQb(int _1)
+	private void _0024Trb(int p1)
 	{
-		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(_1);
+		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(p1);
 		if (configDataCharacterAchievementInfo != null && (configDataCharacterAchievementInfo.CompleteType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_AchievementComplete || configDataCharacterAchievementInfo.CompleteType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_AchievementAnyComplete))
 		{
 			if (configDataCharacterAchievementInfo.P1 != 0)
 			{
-				m_dc._0024oMd(configDataCharacterAchievementInfo.P1, _1);
+				m_dc._0024qNd(configDataCharacterAchievementInfo.P1, p1);
 			}
 			if (configDataCharacterAchievementInfo.P2 != 0)
 			{
-				m_dc._0024oMd(configDataCharacterAchievementInfo.P2, _1);
+				m_dc._0024qNd(configDataCharacterAchievementInfo.P2, p1);
 			}
 			if (configDataCharacterAchievementInfo.P3 != 0)
 			{
-				m_dc._0024oMd(configDataCharacterAchievementInfo.P3, _1);
+				m_dc._0024qNd(configDataCharacterAchievementInfo.P3, p1);
 			}
 			if (configDataCharacterAchievementInfo.P4 != 0)
 			{
-				m_dc._0024oMd(configDataCharacterAchievementInfo.P4, _1);
+				m_dc._0024qNd(configDataCharacterAchievementInfo.P4, p1);
 			}
 		}
 	}

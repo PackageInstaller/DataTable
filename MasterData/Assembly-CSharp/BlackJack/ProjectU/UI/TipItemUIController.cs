@@ -34,14 +34,14 @@ public class TipItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateView(string _1, Action _1 = null)
+	public void UpdateView(string p1, Action p2 = null)
 	{
-		OnStateEnd = _1;
-		m_text.text = _1;
-		m_mainState.SetToUIStateExtra((_1.Length > m_longTimeShowTipTextLength) ? "LongTimeShow" : "NormalShow", _1: false, _1: true, UIStateEnd);
+		OnStateEnd = p2;
+		m_text.text = p1;
+		m_mainState.SetToUIStateExtra((p1.Length > m_longTimeShowTipTextLength) ? "LongTimeShow" : "NormalShow", p2: false, p3: true, UIStateEnd);
 	}
 
-	private void UIStateEnd(bool _1)
+	private void UIStateEnd(bool p1)
 	{
 		if (OnStateEnd != null)
 		{
@@ -49,17 +49,17 @@ public class TipItemUIController : UIControllerBase
 		}
 	}
 
-	private string ReplaceLink(string _1, Regex _1)
+	private string ReplaceLink(string p1, Regex p2)
 	{
 		m_stringBuilder.Length = 0;
 		int num = 0;
-		foreach (Match item in _1.Matches(_1))
+		foreach (Match item in p2.Matches(p1))
 		{
-			m_stringBuilder.Append(_1.Substring(num, item.Index - num));
+			m_stringBuilder.Append(p1.Substring(num, item.Index - num));
 			m_stringBuilder.Append(item.Groups.get_Item("CONTENT").Value);
 			num = item.Index + item.Length;
 		}
-		m_stringBuilder.Append(_1.Substring(num, _1.Length - num));
+		m_stringBuilder.Append(p1.Substring(num, p1.Length - num));
 		return m_stringBuilder.ToString();
 	}
 }

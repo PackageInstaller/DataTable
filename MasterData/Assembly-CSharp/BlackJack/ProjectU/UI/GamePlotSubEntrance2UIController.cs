@@ -52,9 +52,9 @@ internal class GamePlotSubEntrance2UIController : GamePlotSubEntranceUIControlle
 		m_rewardBtn.AddClickListener(OnProgressOrIconClicked);
 	}
 
-	public override void FillEntryInfo(int _1)
+	public override void FillEntryInfo(int p1)
 	{
-		base.FillEntryInfo(_1);
+		base.FillEntryInfo(p1);
 		m_rewardPair = null;
 		m_splitBarPool.Deactive();
 		if (m_catalogInfo.CataLogRewards == null || m_catalogInfo.CataLogRewards.Count <= 0)
@@ -68,11 +68,11 @@ internal class GamePlotSubEntrance2UIController : GamePlotSubEntranceUIControlle
 			{
 				continue;
 			}
-			Image image = m_splitBarPool.Allocate();
+			Image p2 = m_splitBarPool.Allocate();
 			float num = Mathf.Clamp01((float)cataLogReward.Percent / 100f);
-			UpdateSplitBarPosition(image, num);
+			UpdateSplitBarPosition(p2, num);
 			CommonLogicUtil.ConvertDropIdToBagItemBase(cataLogReward.DropId, out var _);
-			bool flag = GameStaticVar.gamePlayer._0024XcD(_1) >= cataLogReward.Percent;
+			bool flag = GameStaticVar.gamePlayer._0024ZdD(p1) >= cataLogReward.Percent;
 			if (CurrentProgress >= num)
 			{
 				if (!flag && (catalogRewardInfo == null || cataLogReward.Percent > catalogRewardInfo.Percent))
@@ -93,10 +93,10 @@ internal class GamePlotSubEntrance2UIController : GamePlotSubEntranceUIControlle
 		{
 			m_rewardPair = new Tuple<CatalogRewardInfo, string>(m_catalogInfo.CataLogRewards.Last(), "Select");
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_rewardPair.Item1.DropId, out var _3);
-		if (_3 != null && _3.Count > 0)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_rewardPair.Item1.DropId, out var p4);
+		if (p4 != null && p4.Count > 0)
 		{
-			BagItem bagItem = _3.get_Item(0);
+			BagItem bagItem = p4.get_Item(0);
 			m_rewardImage.SetSpriteSafely(AssetUtility.GetSprite(bagItem.ItemConfig.ItemIcon));
 			m_rewardState.SetToUIStateExtra(m_rewardPair.Item2);
 		}
@@ -108,13 +108,13 @@ internal class GamePlotSubEntrance2UIController : GamePlotSubEntranceUIControlle
 		m_progressValue.SetTextSafely($"{Mathf.FloorToInt(CurrentProgress * 100f)}%");
 	}
 
-	private void UpdateSplitBarPosition(Image _1, float _1)
+	private void UpdateSplitBarPosition(Image p1, float p2)
 	{
-		if (!(_1 == null) && !(m_fillArea == null))
+		if (!(p1 == null) && !(m_fillArea == null))
 		{
 			Rect rect = m_fillArea.rect;
-			float x = Mathf.Lerp(rect.xMin, rect.xMax, _1);
-			RectTransform rectTransform = _1.rectTransform;
+			float x = Mathf.Lerp(rect.xMin, rect.xMax, p2);
+			RectTransform rectTransform = p1.rectTransform;
 			Vector2 anchoredPosition = rectTransform.anchoredPosition;
 			anchoredPosition.x = x;
 			anchoredPosition.y = rect.center.y;
@@ -127,11 +127,11 @@ internal class GamePlotSubEntrance2UIController : GamePlotSubEntranceUIControlle
 		switch (m_rewardPair?.Item2)
 		{
 		case "Glow":
-			new GamePlotCataLogRewardGetNetTask(CatalogInfoId, m_rewardPair.Item1.Percent).Send((GamePlotCataLogRewardGetNetTask gamePlotCataLogRewardGetNetTask) =>
+			new GamePlotCataLogRewardGetNetTask(CatalogInfoId, m_rewardPair.Item1.Percent).Send((GamePlotCataLogRewardGetNetTask p1) =>
 			{
-				if (gamePlotCataLogRewardGetNetTask != null && gamePlotCataLogRewardGetNetTask.Result == 0)
+				if (p1 != null && p1.Result == 0)
 				{
-					ShowRewardUITask.StartUITask(gamePlotCataLogRewardGetNetTask.Rewards, _1: false, () =>
+					ShowRewardUITask.StartUITask(p1.Rewards, p2: false, () =>
 					{
 						PreviewRewardWithCondUITask.StartUITask(RefreshRewardCondListGotState());
 						FillEntryInfo(CatalogInfoId);
@@ -154,7 +154,7 @@ internal class GamePlotSubEntrance2UIController : GamePlotSubEntranceUIControlle
 		{
 			return new List<(BagItemWithGotState, string)>(0);
 		}
-		int num = GameStaticVar.gamePlayer._0024XcD(CatalogInfoId);
+		int num = GameStaticVar.gamePlayer._0024ZdD(CatalogInfoId);
 		List<(BagItemWithGotState, string)> list = new List<(BagItemWithGotState, string)>();
 		foreach (CatalogRewardInfo cataLogReward in m_catalogInfo.CataLogRewards)
 		{
@@ -162,12 +162,12 @@ internal class GamePlotSubEntrance2UIController : GamePlotSubEntranceUIControlle
 			{
 				continue;
 			}
-			CommonLogicUtil.ConvertDropIdToBagItemBase(cataLogReward.DropId, out var );
-			bool flag = num >= cataLogReward.Percent;
-			foreach (BagItem item2 in )
+			CommonLogicUtil.ConvertDropIdToBagItemBase(cataLogReward.DropId, out var p);
+			bool p2 = num >= cataLogReward.Percent;
+			foreach (BagItem item2 in p)
 			{
 				string item = string.Format(StringTableId.StringTableId_GamePlotRewardCondTip.GetString(), cataLogReward.Percent + "%");
-				list.Add((new BagItemWithGotState(item2, flag), item));
+				list.Add((new BagItemWithGotState(item2, p2), item));
 			}
 		}
 		return list;

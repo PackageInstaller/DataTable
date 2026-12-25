@@ -29,40 +29,40 @@ public class TianDiJourneySelectBoxItem : MonoBehaviour
 		m_button.OnClick.AddListener(OnBtnClick);
 	}
 
-	public void UpdateYear(int _1, int _1, Action<int> _1)
+	public void UpdateYear(int p1, int p2, Action<int> p3)
 	{
 		m_showType = 1;
-		m_eventOnSelect = _1;
-		m_param = _1;
-		m_text.text = string.Format(StringTableId.StringTableId_XFormat_X_Year.GetString(), _1);
-		Select(_1);
+		m_eventOnSelect = p3;
+		m_param = p1;
+		m_text.text = string.Format(StringTableId.StringTableId_XFormat_X_Year.GetString(), p1);
+		Select(p2);
 	}
 
-	public void UpdateMonth(int _1, int _1, int _1, Action<int> _1)
+	public void UpdateMonth(int p1, int p2, int p3, Action<int> p4)
 	{
 		m_showType = 2;
-		m_eventOnSelect = _1;
-		m_param = _1;
-		m_text.text = string.Format(StringTableId.StringTableId_XFormat_X_Month.GetString(), _1) + "-" + string.Format(StringTableId.StringTableId_XFormat_X_Month.GetString(), _1);
-		Select(_1);
+		m_eventOnSelect = p4;
+		m_param = p2;
+		m_text.text = string.Format(StringTableId.StringTableId_XFormat_X_Month.GetString(), p1) + "-" + string.Format(StringTableId.StringTableId_XFormat_X_Month.GetString(), p2);
+		Select(p3);
 	}
 
-	public void UpdateType(int _1, uint _1, Action<int> _1)
+	public void UpdateType(int p1, uint p2, Action<int> p3)
 	{
 		m_showType = 3;
-		m_eventOnSelect = _1;
-		m_param = _1;
-		SelectType(_1);
+		m_eventOnSelect = p3;
+		m_param = p1;
+		SelectType(p2);
 	}
 
-	private void Select(int _1)
+	private void Select(int p1)
 	{
-		m_stateCtrl.SetToUIStateExtra((_1 == m_param) ? "Select" : "Unselect");
+		m_stateCtrl.SetToUIStateExtra((p1 == m_param) ? "Select" : "Unselect");
 	}
 
-	private void SelectType(uint _1)
+	private void SelectType(uint p1)
 	{
-		bool flag = (_1 & (uint)(1 << m_param)) != 0;
+		bool flag = (p1 & (uint)(1 << m_param)) != 0;
 		m_stateCtrl.SetToUIStateExtra(flag ? "Select" : "Unselect");
 	}
 

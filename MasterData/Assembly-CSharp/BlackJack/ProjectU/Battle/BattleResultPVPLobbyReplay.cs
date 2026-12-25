@@ -6,9 +6,9 @@ public class BattleResultPVPLobbyReplay : BattleResultLocal
 
 	protected override int sectionId => 0;
 
-	public BattleResultPVPLobbyReplay(BattleReplayContext _1)
+	public BattleResultPVPLobbyReplay(BattleReplayContext p1)
 	{
-		m_replayContext = _1;
+		m_replayContext = p1;
 	}
 
 	protected override void CollectBattleEndStepParam()

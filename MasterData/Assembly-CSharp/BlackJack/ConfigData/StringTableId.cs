@@ -4341,5 +4341,45 @@ public enum StringTableId
 	[OriginalName("StringTableId_TianYaoYiGeCannotUpGradeTip")]
 	StringTableId_TianYaoYiGeCannotUpGradeTip = 2185,
 	[OriginalName("StringTableId_ReCrystalConfirmTip")]
-	StringTableId_ReCrystalConfirmTip = 2186
+	StringTableId_ReCrystalConfirmTip = 2186,
+	[OriginalName("StringTableId_MajorBattleFieldDifficultyConfirm")]
+	StringTableId_MajorBattleFieldDifficultyConfirm = 2187,
+	[OriginalName("StringTableId_MajorBattleFieldResetConfirm")]
+	StringTableId_MajorBattleFieldResetConfirm = 2188,
+	[OriginalName("StringTableId_MajorBattleFieldDeployNotFullConfirm")]
+	StringTableId_MajorBattleFieldDeployNotFullConfirm = 2189,
+	[OriginalName("StringTableId_MajorBattleFieldTeamName")]
+	StringTableId_MajorBattleFieldTeamName = 2190,
+	[OriginalName("StringTableId_MajorBattleFieldEndDayActionConfirm")]
+	StringTableId_MajorBattleFieldEndDayActionConfirm = 2191,
+	[OriginalName("StringTableId_MajorBattleFieldEndDayDeployConfirm")]
+	StringTableId_MajorBattleFieldEndDayDeployConfirm = 2192,
+	[OriginalName("StringTableId_MajorBattleFieldEndDayBothConfirm")]
+	StringTableId_MajorBattleFieldEndDayBothConfirm = 2193,
+	[OriginalName("StringTableId_MajorBattleFieldDoNotRemind")]
+	StringTableId_MajorBattleFieldDoNotRemind = 2194,
+	[OriginalName("StringTableId_ZhaoYunCardPoolUnlockTip")]
+	StringTableId_ZhaoYunCardPoolUnlockTip = 2195,
+	[OriginalName("StringTableId_MajorBattleFieldTeamDeploySuccess")]
+	StringTableId_MajorBattleFieldTeamDeploySuccess = 2196,
+	[OriginalName("StringTableId_TianYaoYiGeTokenTip")]
+	StringTableId_TianYaoYiGeTokenTip = 2197,
+	[OriginalName("StringTableId_MajorBattleFieldTeamReturnConfirm")]
+	StringTableId_MajorBattleFieldTeamReturnConfirm = 2198,
+	[OriginalName("StringTableId_AccessoryRecommendWearSuccess")]
+	StringTableId_AccessoryRecommendWearSuccess = 2199,
+	[OriginalName("StringTableId_AccessoryRecommendWearEmpty")]
+	StringTableId_AccessoryRecommendWearEmpty = 2200,
+	[OriginalName("StringTableId_SoulRecommendWearSuccess")]
+	StringTableId_SoulRecommendWearSuccess = 2201,
+	[OriginalName("StringTableId_SoulRecommendWearEmpty")]
+	StringTableId_SoulRecommendWearEmpty = 2202,
+	[OriginalName("StringTableId_AllHideTip")]
+	StringTableId_AllHideTip = 2203,
+	[OriginalName("StringTableId_AllShowTip")]
+	StringTableId_AllShowTip = 2204,
+	[OriginalName("StringTableId_BotGameBetRewardTip0")]
+	StringTableId_BotGameBetRewardTip0 = 2205,
+	[OriginalName("StringTableId_BotGameBetRewardTip1")]
+	StringTableId_BotGameBetRewardTip1 = 2206
 }

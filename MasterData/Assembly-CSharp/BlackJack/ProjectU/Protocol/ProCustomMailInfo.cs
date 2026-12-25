@@ -139,17 +139,17 @@ public sealed class ProCustomMailInfo : IMessage<ProCustomMailInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProCustomMailInfo(ProCustomMailInfo _1)
+	public ProCustomMailInfo(ProCustomMailInfo p1)
 		: this()
 	{
-		Title_ = _1.Title_;
-		Content_ = _1.Content_;
-		ExpiredTime_ = _1.ExpiredTime_;
-		ReadExpiredTime_ = _1.ReadExpiredTime_;
-		GotDeleted_ = _1.GotDeleted_;
-		JumpFuncType_ = _1.JumpFuncType_;
-		Attachments_ = _1.Attachments_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Title_ = p1.Title_;
+		Content_ = p1.Content_;
+		ExpiredTime_ = p1.ExpiredTime_;
+		ReadExpiredTime_ = p1.ReadExpiredTime_;
+		GotDeleted_ = p1.GotDeleted_;
+		JumpFuncType_ = p1.JumpFuncType_;
+		Attachments_ = p1.Attachments_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -159,51 +159,51 @@ public sealed class ProCustomMailInfo : IMessage<ProCustomMailInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCustomMailInfo);
+		return Equals(p1 as ProCustomMailInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCustomMailInfo _1)
+	public bool Equals(ProCustomMailInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Title != _1.Title)
+		if (Title != p1.Title)
 		{
 			return false;
 		}
-		if (Content != _1.Content)
+		if (Content != p1.Content)
 		{
 			return false;
 		}
-		if (ExpiredTime != _1.ExpiredTime)
+		if (ExpiredTime != p1.ExpiredTime)
 		{
 			return false;
 		}
-		if (ReadExpiredTime != _1.ReadExpiredTime)
+		if (ReadExpiredTime != p1.ReadExpiredTime)
 		{
 			return false;
 		}
-		if (GotDeleted != _1.GotDeleted)
+		if (GotDeleted != p1.GotDeleted)
 		{
 			return false;
 		}
-		if (JumpFuncType != _1.JumpFuncType)
+		if (JumpFuncType != p1.JumpFuncType)
 		{
 			return false;
 		}
-		if (!Attachments_.Equals(_1.Attachments_))
+		if (!Attachments_.Equals(p1.Attachments_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -249,42 +249,42 @@ public sealed class ProCustomMailInfo : IMessage<ProCustomMailInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Title.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(Title);
+			p1.WriteRawTag(10);
+			p1.WriteString(Title);
 		}
 		if (Content.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(Content);
+			p1.WriteRawTag(18);
+			p1.WriteString(Content);
 		}
 		if (ExpiredTime != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteUInt32(ExpiredTime);
+			p1.WriteRawTag(24);
+			p1.WriteUInt32(ExpiredTime);
 		}
 		if (ReadExpiredTime != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteUInt32(ReadExpiredTime);
+			p1.WriteRawTag(32);
+			p1.WriteUInt32(ReadExpiredTime);
 		}
 		if (GotDeleted)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(GotDeleted);
+			p1.WriteRawTag(40);
+			p1.WriteBool(GotDeleted);
 		}
 		if (JumpFuncType != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(JumpFuncType);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(JumpFuncType);
 		}
-		Attachments_.WriteTo(_1, _repeated_Attachments_codec);
+		Attachments_.WriteTo(p1, _repeated_Attachments_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -325,70 +325,70 @@ public sealed class ProCustomMailInfo : IMessage<ProCustomMailInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCustomMailInfo _1)
+	public void MergeFrom(ProCustomMailInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Title.Length != 0)
+			if (p1.Title.Length != 0)
 			{
-				Title = _1.Title;
+				Title = p1.Title;
 			}
-			if (_1.Content.Length != 0)
+			if (p1.Content.Length != 0)
 			{
-				Content = _1.Content;
+				Content = p1.Content;
 			}
-			if (_1.ExpiredTime != 0)
+			if (p1.ExpiredTime != 0)
 			{
-				ExpiredTime = _1.ExpiredTime;
+				ExpiredTime = p1.ExpiredTime;
 			}
-			if (_1.ReadExpiredTime != 0)
+			if (p1.ReadExpiredTime != 0)
 			{
-				ReadExpiredTime = _1.ReadExpiredTime;
+				ReadExpiredTime = p1.ReadExpiredTime;
 			}
-			if (_1.GotDeleted)
+			if (p1.GotDeleted)
 			{
-				GotDeleted = _1.GotDeleted;
+				GotDeleted = p1.GotDeleted;
 			}
-			if (_1.JumpFuncType != 0)
+			if (p1.JumpFuncType != 0)
 			{
-				JumpFuncType = _1.JumpFuncType;
+				JumpFuncType = p1.JumpFuncType;
 			}
-			Attachments_.Add(_1.Attachments_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Attachments_.Add(p1.Attachments_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				Title = _1.ReadString();
+				Title = p1.ReadString();
 				break;
 			case 18u:
-				Content = _1.ReadString();
+				Content = p1.ReadString();
 				break;
 			case 24u:
-				ExpiredTime = _1.ReadUInt32();
+				ExpiredTime = p1.ReadUInt32();
 				break;
 			case 32u:
-				ReadExpiredTime = _1.ReadUInt32();
+				ReadExpiredTime = p1.ReadUInt32();
 				break;
 			case 40u:
-				GotDeleted = _1.ReadBool();
+				GotDeleted = p1.ReadBool();
 				break;
 			case 48u:
-				JumpFuncType = _1.ReadInt32();
+				JumpFuncType = p1.ReadInt32();
 				break;
 			case 58u:
-				Attachments_.AddEntriesFrom(_1, _repeated_Attachments_codec);
+				Attachments_.AddEntriesFrom(p1, _repeated_Attachments_codec);
 				break;
 			}
 		}

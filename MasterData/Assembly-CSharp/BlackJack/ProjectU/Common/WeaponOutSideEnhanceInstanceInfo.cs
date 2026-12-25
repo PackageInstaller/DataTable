@@ -10,25 +10,25 @@ namespace BlackJack.ProjectU.Common;
 public class WeaponOutSideEnhanceInstanceInfo
 {
 	[CompilerGenerated]
-	private GameFunctionType _0024xBA;
+	private GameFunctionType _0024pcA;
 
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024XBA;
+	private Dictionary<int, int> _0024PcA;
 
 	[CompilerGenerated]
-	private List<int> _0024yBA;
+	private List<int> _0024qcA;
 
 	public GameFunctionType Source
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024xBA;
+			return _0024pcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xBA = value;
+			_0024pcA = value;
 		}
 	}
 
@@ -37,12 +37,12 @@ public class WeaponOutSideEnhanceInstanceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XBA;
+			return _0024PcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XBA = value;
+			_0024PcA = value;
 		}
 	}
 
@@ -51,12 +51,12 @@ public class WeaponOutSideEnhanceInstanceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yBA;
+			return _0024qcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yBA = value;
+			_0024qcA = value;
 		}
 	}
 
@@ -66,14 +66,14 @@ public class WeaponOutSideEnhanceInstanceInfo
 		BufIds = new List<int>();
 	}
 
-	public WeaponOutSideEnhanceInstanceInfo(GameFunctionType _1)
+	public WeaponOutSideEnhanceInstanceInfo(GameFunctionType p1)
 	{
-		Source = _1;
+		Source = p1;
 		SourceExtInfo = new Dictionary<int, int>();
 		BufIds = new List<int>();
 	}
 
-	public WeaponOutSideEnhanceInstanceInfo _0024uFb()
+	public WeaponOutSideEnhanceInstanceInfo _0024aGb()
 	{
 		WeaponOutSideEnhanceInstanceInfo weaponOutSideEnhanceInstanceInfo = new WeaponOutSideEnhanceInstanceInfo(Source);
 		foreach (KeyValuePair<int, int> item in SourceExtInfo)
@@ -87,9 +87,9 @@ public class WeaponOutSideEnhanceInstanceInfo
 		return weaponOutSideEnhanceInstanceInfo;
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is WeaponOutSideEnhanceInstanceInfo weaponOutSideEnhanceInstanceInfo))
+		if (!(p1 is WeaponOutSideEnhanceInstanceInfo weaponOutSideEnhanceInstanceInfo))
 		{
 			return false;
 		}
@@ -101,7 +101,7 @@ public class WeaponOutSideEnhanceInstanceInfo
 		{
 			return false;
 		}
-		if (!BufIds.Equal(weaponOutSideEnhanceInstanceInfo.BufIds, _1: false))
+		if (!BufIds.Equal(weaponOutSideEnhanceInstanceInfo.BufIds, p3: false))
 		{
 			return false;
 		}

@@ -44,7 +44,7 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 
 	public const int MultiRankTypesFieldNumber = 8;
 
-	private static readonly FieldCodec<RankingListType> _repeated_MultiRankTypes_codec = FieldCodec.ForEnum(66u, (RankingListType result) => (int)result, (int result) => (RankingListType)result);
+	private static readonly FieldCodec<RankingListType> _repeated_MultiRankTypes_codec = FieldCodec.ForEnum(66u, (RankingListType p1) => (int)p1, (int p1) => (RankingListType)p1);
 
 	private RepeatedField<RankingListType> MultiRankTypes_ = CommonFields.DefaultRankingListTypes;
 
@@ -143,12 +143,12 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 		}
 	}
 
-	public int CalcWeight(int _1)
+	public int CalcWeight(int p1)
 	{
 		int num = 0;
 		foreach (JoinModeRangeInfo item in Multie)
 		{
-			if (_1 >= item.Start && _1 <= item.End)
+			if (p1 >= item.Start && p1 <= item.End)
 			{
 				num = item.Weight;
 			}
@@ -170,18 +170,18 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBotGameJoinModeInfo(ConfigDataBotGameJoinModeInfo _1)
+	public ConfigDataBotGameJoinModeInfo(ConfigDataBotGameJoinModeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		JoinMode_ = _1.JoinMode_;
-		ScoreBase_ = _1.ScoreBase_;
-		Multie_ = _1.Multie_.Clone();
-		RankType_ = _1.RankType_;
-		RankP0_ = _1.RankP0_.Clone();
-		MultiRankTypes_ = _1.MultiRankTypes_.Clone();
-		ResIdList_ = _1.ResIdList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		JoinMode_ = p1.JoinMode_;
+		ScoreBase_ = p1.ScoreBase_;
+		Multie_ = p1.Multie_.Clone();
+		RankType_ = p1.RankType_;
+		RankP0_ = p1.RankP0_.Clone();
+		MultiRankTypes_ = p1.MultiRankTypes_.Clone();
+		ResIdList_ = p1.ResIdList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -191,55 +191,55 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBotGameJoinModeInfo);
+		return Equals(p1 as ConfigDataBotGameJoinModeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBotGameJoinModeInfo _1)
+	public bool Equals(ConfigDataBotGameJoinModeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (JoinMode != _1.JoinMode)
+		if (JoinMode != p1.JoinMode)
 		{
 			return false;
 		}
-		if (ScoreBase != _1.ScoreBase)
+		if (ScoreBase != p1.ScoreBase)
 		{
 			return false;
 		}
-		if (!Multie_.Equals(_1.Multie_))
+		if (!Multie_.Equals(p1.Multie_))
 		{
 			return false;
 		}
-		if (RankType != _1.RankType)
+		if (RankType != p1.RankType)
 		{
 			return false;
 		}
-		if (!RankP0_.Equals(_1.RankP0_))
+		if (!RankP0_.Equals(p1.RankP0_))
 		{
 			return false;
 		}
-		if (!MultiRankTypes_.Equals(_1.MultiRankTypes_))
+		if (!MultiRankTypes_.Equals(p1.MultiRankTypes_))
 		{
 			return false;
 		}
-		if (!ResIdList_.Equals(_1.ResIdList_))
+		if (!ResIdList_.Equals(p1.ResIdList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -280,35 +280,35 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (JoinMode != BotGameJoinModeType.BotGameJoinModeType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)JoinMode);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)JoinMode);
 		}
 		if (ScoreBase != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ScoreBase);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ScoreBase);
 		}
-		Multie_.WriteTo(_1, _repeated_Multie_codec);
+		Multie_.WriteTo(p1, _repeated_Multie_codec);
 		if (RankType != RankingListType.RankingListType_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)RankType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)RankType);
 		}
-		RankP0_.WriteTo(_1, _repeated_RankP0_codec);
-		MultiRankTypes_.WriteTo(_1, _repeated_MultiRankTypes_codec);
-		ResIdList_.WriteTo(_1, _repeated_ResIdList_codec);
+		RankP0_.WriteTo(p1, _repeated_RankP0_codec);
+		MultiRankTypes_.WriteTo(p1, _repeated_MultiRankTypes_codec);
+		ResIdList_.WriteTo(p1, _repeated_ResIdList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -344,28 +344,28 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBotGameJoinModeInfo _1)
+	public void MergeFrom(ConfigDataBotGameJoinModeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.JoinMode != BotGameJoinModeType.BotGameJoinModeType_Unknow)
+		if (p1.JoinMode != BotGameJoinModeType.BotGameJoinModeType_Unknow)
 		{
-			JoinMode = _1.JoinMode;
+			JoinMode = p1.JoinMode;
 		}
-		if (_1.ScoreBase != 0)
+		if (p1.ScoreBase != 0)
 		{
-			ScoreBase = _1.ScoreBase;
+			ScoreBase = p1.ScoreBase;
 		}
 		if (Multie_ == CommonFields.DefaultJoinModeRangeInfos)
 		{
 			Multie_ = CommonFields.TempJoinModeRangeInfos;
-			Multie_.Add(_1.Multie_);
+			Multie_.Add(p1.Multie_);
 			if (Multie_.Count != 0)
 			{
 				CommonFields.TempJoinModeRangeInfos = new RepeatedField<JoinModeRangeInfo>();
@@ -377,16 +377,16 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 		}
 		else
 		{
-			Multie_.Add(_1.Multie_);
+			Multie_.Add(p1.Multie_);
 		}
-		if (_1.RankType != RankingListType.RankingListType_None)
+		if (p1.RankType != RankingListType.RankingListType_None)
 		{
-			RankType = _1.RankType;
+			RankType = p1.RankType;
 		}
 		if (RankP0_ == CommonFields.DefaultInts)
 		{
 			RankP0_ = CommonFields.TempInts;
-			RankP0_.Add(_1.RankP0_);
+			RankP0_.Add(p1.RankP0_);
 			if (RankP0_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -398,12 +398,12 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 		}
 		else
 		{
-			RankP0_.Add(_1.RankP0_);
+			RankP0_.Add(p1.RankP0_);
 		}
 		if (MultiRankTypes_ == CommonFields.DefaultRankingListTypes)
 		{
 			MultiRankTypes_ = CommonFields.TempRankingListTypes;
-			MultiRankTypes_.Add(_1.MultiRankTypes_);
+			MultiRankTypes_.Add(p1.MultiRankTypes_);
 			if (MultiRankTypes_.Count != 0)
 			{
 				CommonFields.TempRankingListTypes = new RepeatedField<RankingListType>();
@@ -415,12 +415,12 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 		}
 		else
 		{
-			MultiRankTypes_.Add(_1.MultiRankTypes_);
+			MultiRankTypes_.Add(p1.MultiRankTypes_);
 		}
 		if (ResIdList_ == CommonFields.DefaultInts)
 		{
 			ResIdList_ = CommonFields.TempInts;
-			ResIdList_.Add(_1.ResIdList_);
+			ResIdList_.Add(p1.ResIdList_);
 			if (ResIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -432,36 +432,36 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 		}
 		else
 		{
-			ResIdList_.Add(_1.ResIdList_);
+			ResIdList_.Add(p1.ResIdList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				JoinMode_ = (BotGameJoinModeType)_1.ReadEnum();
+				JoinMode_ = (BotGameJoinModeType)p1.ReadEnum();
 				break;
 			case 32u:
-				ScoreBase = _1.ReadInt32();
+				ScoreBase = p1.ReadInt32();
 				break;
 			case 42u:
 				if (Multie_ == CommonFields.DefaultJoinModeRangeInfos)
 				{
 					Multie_ = CommonFields.TempJoinModeRangeInfos;
-					Multie_.AddEntriesFrom(_1, _repeated_Multie_codec);
+					Multie_.AddEntriesFrom(p1, _repeated_Multie_codec);
 					if (Multie_.Count != 0)
 					{
 						CommonFields.TempJoinModeRangeInfos = new RepeatedField<JoinModeRangeInfo>();
@@ -473,18 +473,18 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 				}
 				else
 				{
-					Multie_.AddEntriesFrom(_1, _repeated_Multie_codec);
+					Multie_.AddEntriesFrom(p1, _repeated_Multie_codec);
 				}
 				break;
 			case 48u:
-				RankType_ = (RankingListType)_1.ReadEnum();
+				RankType_ = (RankingListType)p1.ReadEnum();
 				break;
 			case 56u:
 			case 58u:
 				if (RankP0_ == CommonFields.DefaultInts)
 				{
 					RankP0_ = CommonFields.TempInts;
-					RankP0_.AddEntriesFrom(_1, _repeated_RankP0_codec);
+					RankP0_.AddEntriesFrom(p1, _repeated_RankP0_codec);
 					if (RankP0_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -496,7 +496,7 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 				}
 				else
 				{
-					RankP0_.AddEntriesFrom(_1, _repeated_RankP0_codec);
+					RankP0_.AddEntriesFrom(p1, _repeated_RankP0_codec);
 				}
 				break;
 			case 64u:
@@ -504,7 +504,7 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 				if (MultiRankTypes_ == CommonFields.DefaultRankingListTypes)
 				{
 					MultiRankTypes_ = CommonFields.TempRankingListTypes;
-					MultiRankTypes_.AddEntriesFrom(_1, _repeated_MultiRankTypes_codec);
+					MultiRankTypes_.AddEntriesFrom(p1, _repeated_MultiRankTypes_codec);
 					if (MultiRankTypes_.Count != 0)
 					{
 						CommonFields.TempRankingListTypes = new RepeatedField<RankingListType>();
@@ -516,7 +516,7 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 				}
 				else
 				{
-					MultiRankTypes_.AddEntriesFrom(_1, _repeated_MultiRankTypes_codec);
+					MultiRankTypes_.AddEntriesFrom(p1, _repeated_MultiRankTypes_codec);
 				}
 				break;
 			case 72u:
@@ -524,7 +524,7 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 				if (ResIdList_ == CommonFields.DefaultInts)
 				{
 					ResIdList_ = CommonFields.TempInts;
-					ResIdList_.AddEntriesFrom(_1, _repeated_ResIdList_codec);
+					ResIdList_.AddEntriesFrom(p1, _repeated_ResIdList_codec);
 					if (ResIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -536,7 +536,7 @@ public sealed class ConfigDataBotGameJoinModeInfo : IMessage<ConfigDataBotGameJo
 				}
 				else
 				{
-					ResIdList_.AddEntriesFrom(_1, _repeated_ResIdList_codec);
+					ResIdList_.AddEntriesFrom(p1, _repeated_ResIdList_codec);
 				}
 				break;
 			}

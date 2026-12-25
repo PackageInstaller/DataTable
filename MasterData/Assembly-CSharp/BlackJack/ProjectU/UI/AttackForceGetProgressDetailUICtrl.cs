@@ -28,23 +28,23 @@ public class AttackForceGetProgressDetailUICtrl : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_ruleItemCtrlPools.Setup(m_ruleItemProto, m_ruleItemRoot);
-		m_ruleItemProto.SetActiveSafely(_1: false);
+		m_ruleItemProto.SetActiveSafely(p2: false);
 		m_closeBtn.AddClickListener(OnCloseBtnClick);
 	}
 
-	public void ShowRuleInfos(int _1, int _1)
+	public void ShowRuleInfos(int p1, int p2)
 	{
 		m_ruleItemCtrlPools.Deactive();
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseRuleInfos(Action _1)
+	public void CloseRuleInfos(Action p1)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

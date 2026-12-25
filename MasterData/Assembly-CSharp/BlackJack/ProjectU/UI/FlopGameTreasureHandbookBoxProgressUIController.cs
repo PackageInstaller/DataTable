@@ -51,9 +51,9 @@ public class FlopGameTreasureHandbookBoxProgressUIController : UIControllerBase
 		m_slotCtrls.Clear();
 	}
 
-	public void Refresh(FlopGameTreasureHandbookTabData _1)
+	public void Refresh(FlopGameTreasureHandbookTabData p1)
 	{
-		m_tabData = _1;
+		m_tabData = p1;
 		RefreshProgress();
 		RefreshSlots();
 	}
@@ -81,26 +81,26 @@ public class FlopGameTreasureHandbookBoxProgressUIController : UIControllerBase
 			}
 			else
 			{
-				flopGameTreasureHandbookProgressSlotUIController.SetActiveSafely(_1: false);
+				flopGameTreasureHandbookProgressSlotUIController.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private FlopGameTreasureHandbookProgressSlotUIController InitSlot(GameObject _1)
+	private FlopGameTreasureHandbookProgressSlotUIController InitSlot(GameObject p1)
 	{
-		FlopGameTreasureHandbookProgressSlotUIController flopGameTreasureHandbookProgressSlotUIController = GameObjectUtility.AddControllerToGameObject<FlopGameTreasureHandbookProgressSlotUIController>(_1);
+		FlopGameTreasureHandbookProgressSlotUIController flopGameTreasureHandbookProgressSlotUIController = GameObjectUtility.AddControllerToGameObject<FlopGameTreasureHandbookProgressSlotUIController>(p1);
 		flopGameTreasureHandbookProgressSlotUIController.EventOnSlotClick = (Action<int>)Delegate.Combine(flopGameTreasureHandbookProgressSlotUIController.EventOnSlotClick, new Action<int>(OnEventSlotClick));
-		RectTransform obj = _1.transform as RectTransform;
+		RectTransform obj = p1.transform as RectTransform;
 		obj.anchorMin = new Vector2(0f, 0.5f);
 		obj.anchorMax = new Vector2(0f, 0.5f);
 		return flopGameTreasureHandbookProgressSlotUIController;
 	}
 
-	private FlopGameTreasureHandbookTabData.ProgressSlotData GetSlotData(int _1)
+	private FlopGameTreasureHandbookTabData.ProgressSlotData GetSlotData(int p1)
 	{
 		if (m_tabData != null)
 		{
-			return m_tabData.GetSlotData(_1);
+			return m_tabData.GetSlotData(p1);
 		}
 		return null;
 	}
@@ -114,11 +114,11 @@ public class FlopGameTreasureHandbookBoxProgressUIController : UIControllerBase
 		return 0f;
 	}
 
-	private void OnEventSlotClick(int _1)
+	private void OnEventSlotClick(int p1)
 	{
 		if (EventOnSlotClick != null)
 		{
-			EventOnSlotClick(m_tabData, _1);
+			EventOnSlotClick(m_tabData, p1);
 		}
 	}
 }

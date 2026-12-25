@@ -4,7 +4,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BotGameDetailDataUITask(string _1) : UITask("BotGameDetailDataUITask")
+public class BotGameDetailDataUITask(string p1) : UITask("BotGameDetailDataUITask")
 {
 	private const string ParamKeyContext = "Context";
 
@@ -37,23 +37,23 @@ public class BotGameDetailDataUITask(string _1) : UITask("BotGameDetailDataUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BotGameDetailDataUITask StartTask(BotGameBattleResultContext _1)
+	public static BotGameDetailDataUITask StartTask(BotGameBattleResultContext p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("BotGameDetailDataUITask");
-		uIIntentCustom.SetParam("Context", _1);
+		uIIntentCustom.SetParam("Context", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as BotGameDetailDataUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -70,7 +70,7 @@ public class BotGameDetailDataUITask(string _1) : UITask("BotGameDetailDataUITas
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_context);
 	}
@@ -85,17 +85,17 @@ public class BotGameDetailDataUITask(string _1) : UITask("BotGameDetailDataUITas
 		base.OnStop();
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_context = _1.GetClassParam<BotGameBattleResultContext>("Context");
+			m_context = p1.GetClassParam<BotGameBattleResultContext>("Context");
 		}
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

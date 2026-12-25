@@ -80,14 +80,14 @@ public sealed class ConfigDataPeakArenaRobotInfo : IMessage<ConfigDataPeakArenaR
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPeakArenaRobotInfo(ConfigDataPeakArenaRobotInfo _1)
+	public ConfigDataPeakArenaRobotInfo(ConfigDataPeakArenaRobotInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Rule_ = _1.Rule_;
-		Param_ = _1.Param_.Clone();
-		FormationID_ = _1.FormationID_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Rule_ = p1.Rule_;
+		Param_ = p1.Param_.Clone();
+		FormationID_ = p1.FormationID_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class ConfigDataPeakArenaRobotInfo : IMessage<ConfigDataPeakArenaR
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPeakArenaRobotInfo);
+		return Equals(p1 as ConfigDataPeakArenaRobotInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPeakArenaRobotInfo _1)
+	public bool Equals(ConfigDataPeakArenaRobotInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Rule != _1.Rule)
+		if (Rule != p1.Rule)
 		{
 			return false;
 		}
-		if (!Param_.Equals(_1.Param_))
+		if (!Param_.Equals(p1.Param_))
 		{
 			return false;
 		}
-		if (!FormationID_.Equals(_1.FormationID_))
+		if (!FormationID_.Equals(p1.FormationID_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class ConfigDataPeakArenaRobotInfo : IMessage<ConfigDataPeakArenaR
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Rule != PeakArenaRobotRule.PeakArenaRobotRule_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Rule);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Rule);
 		}
-		Param_.WriteTo(_1, _repeated_Param_codec);
-		FormationID_.WriteTo(_1, _repeated_FormationID_codec);
+		Param_.WriteTo(p1, _repeated_Param_codec);
+		FormationID_.WriteTo(p1, _repeated_FormationID_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,24 +202,24 @@ public sealed class ConfigDataPeakArenaRobotInfo : IMessage<ConfigDataPeakArenaR
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPeakArenaRobotInfo _1)
+	public void MergeFrom(ConfigDataPeakArenaRobotInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Rule != PeakArenaRobotRule.PeakArenaRobotRule_Unknow)
+		if (p1.Rule != PeakArenaRobotRule.PeakArenaRobotRule_Unknow)
 		{
-			Rule = _1.Rule;
+			Rule = p1.Rule;
 		}
 		if (Param_ == CommonFields.DefaultInts)
 		{
 			Param_ = CommonFields.TempInts;
-			Param_.Add(_1.Param_);
+			Param_.Add(p1.Param_);
 			if (Param_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -231,12 +231,12 @@ public sealed class ConfigDataPeakArenaRobotInfo : IMessage<ConfigDataPeakArenaR
 		}
 		else
 		{
-			Param_.Add(_1.Param_);
+			Param_.Add(p1.Param_);
 		}
 		if (FormationID_ == CommonFields.DefaultInts)
 		{
 			FormationID_ = CommonFields.TempInts;
-			FormationID_.Add(_1.FormationID_);
+			FormationID_.Add(p1.FormationID_);
 			if (FormationID_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -248,34 +248,34 @@ public sealed class ConfigDataPeakArenaRobotInfo : IMessage<ConfigDataPeakArenaR
 		}
 		else
 		{
-			FormationID_.Add(_1.FormationID_);
+			FormationID_.Add(p1.FormationID_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Rule_ = (PeakArenaRobotRule)_1.ReadEnum();
+				Rule_ = (PeakArenaRobotRule)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (Param_ == CommonFields.DefaultInts)
 				{
 					Param_ = CommonFields.TempInts;
-					Param_.AddEntriesFrom(_1, _repeated_Param_codec);
+					Param_.AddEntriesFrom(p1, _repeated_Param_codec);
 					if (Param_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -287,7 +287,7 @@ public sealed class ConfigDataPeakArenaRobotInfo : IMessage<ConfigDataPeakArenaR
 				}
 				else
 				{
-					Param_.AddEntriesFrom(_1, _repeated_Param_codec);
+					Param_.AddEntriesFrom(p1, _repeated_Param_codec);
 				}
 				break;
 			case 40u:
@@ -295,7 +295,7 @@ public sealed class ConfigDataPeakArenaRobotInfo : IMessage<ConfigDataPeakArenaR
 				if (FormationID_ == CommonFields.DefaultInts)
 				{
 					FormationID_ = CommonFields.TempInts;
-					FormationID_.AddEntriesFrom(_1, _repeated_FormationID_codec);
+					FormationID_.AddEntriesFrom(p1, _repeated_FormationID_codec);
 					if (FormationID_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -307,7 +307,7 @@ public sealed class ConfigDataPeakArenaRobotInfo : IMessage<ConfigDataPeakArenaR
 				}
 				else
 				{
-					FormationID_.AddEntriesFrom(_1, _repeated_FormationID_codec);
+					FormationID_.AddEntriesFrom(p1, _repeated_FormationID_codec);
 				}
 				break;
 			}

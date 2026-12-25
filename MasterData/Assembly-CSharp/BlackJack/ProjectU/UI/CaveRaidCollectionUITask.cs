@@ -37,8 +37,8 @@ public class CaveRaidCollectionUITask : UITask
 
 	public static CaveRaidCollectionUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CaveRaidCollectionUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is CaveRaidCollectionUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(CaveRaidCollectionUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is CaveRaidCollectionUITask result))
 		{
 			Debug.LogError("start CaveRaidCollectionUITask error! ");
 			return null;
@@ -46,24 +46,24 @@ public class CaveRaidCollectionUITask : UITask
 		return result;
 	}
 
-	public CaveRaidCollectionUITask(string _1)
-		: base(_1)
+	public CaveRaidCollectionUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
 	}
 

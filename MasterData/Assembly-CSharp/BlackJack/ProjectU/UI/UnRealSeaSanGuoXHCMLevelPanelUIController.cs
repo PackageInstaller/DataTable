@@ -116,46 +116,32 @@ public class UnRealSeaSanGuoXHCMLevelPanelUIController : UIControllerBase
 		m_levelBattleBtn.onClick.AddListener(OnLevelBattleBtnClick);
 	}
 
-	public void UpdateLevel(int _1, int _1, UnRealSeaSanGuoXHCMChapterInfo _1)
+	public void UpdateLevel(int p1, int p2, UnRealSeaSanGuoXHCMChapterInfo p3)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
 			return;
 		}
-		m_settingId = _1;
-		m_chapterInfo = _1;
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1.ChapterId);
+		m_settingId = p1;
+		m_chapterInfo = p3;
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p3.ChapterId);
 		if (configDataUnrealSeaInfo == null)
 		{
 			return;
 		}
 		SeaInfoCnf = configDataUnrealSeaInfo;
-		m_indexTxt.SetTextSafely(UIUtility.GetComplexChineseNumber(_1));
-		m_title.text = configDataUnrealSeaInfo.Name;
-		bool isCompletedEx = _1.IsCompletedEx;
+		m_indexTxt.SetTextSafely(configDataUnrealSeaInfo.Name);
+		UpdateChapterTitle(m_chapterInfo.GetShowLevelID());
+		bool isCompletedEx = p3.IsCompletedEx;
 		m_completeObj.SetActiveSafely(isCompletedEx);
-		if (!_1.IsDialgueChapter)
-		{
-			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.ConfigData.BattleSectionId);
-			if (configDataUnrealSeaBattleSectionInfo != null)
-			{
-				_ = configDataUnrealSeaBattleSectionInfo.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Boss;
-			}
-			else
-				_ = 0;
-			int showLevelID = m_chapterInfo.GetShowLevelID();
-			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(showLevelID);
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ((configDataUnrealSeaLevelInfo != null) ? ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataUnrealSeaLevelInfo.BattleSceneId) : null);
-			m_title.SetTextSafely((configDataBattleSceneInfo != null) ? configDataBattleSceneInfo.SceneName : configDataUnrealSeaInfo.Name);
-		}
-		UpdateTypeDetail(_1: false);
+		UpdateTypeDetail(p1: false);
 		m_iconController.SetToUIStateExtra(configDataUnrealSeaInfo.Scenario);
-		if (!_1.IsDialgueChapter && _1.IsCompleteFirstLevel() && _1.LevelIdList.Count > 1)
+		if (!p3.IsDialgueChapter && p3.IsCompleteFirstLevel() && p3.LevelIdList.Count > 1)
 		{
-			_ = _1.LevelIdList;
-			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1.LevelIdList.get_Item(1));
-			bool flag = configDataUnrealSeaLevelInfo2 != null && configDataUnrealSeaLevelInfo2.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Difficult;
-			if (!GameStaticVar.gamePlayer._0024ozD(_1.LevelIdList.get_Item(1)))
+			_ = p3.LevelIdList;
+			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p3.LevelIdList.get_Item(1));
+			bool flag = configDataUnrealSeaLevelInfo != null && configDataUnrealSeaLevelInfo.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Difficult;
+			if (!GameStaticVar.gamePlayer._0024qae(p3.LevelIdList.get_Item(1)))
 			{
 				m_starStateCtrl.SetToUIStateExtra("Normal");
 			}
@@ -166,20 +152,20 @@ public class UnRealSeaSanGuoXHCMLevelPanelUIController : UIControllerBase
 		}
 		else
 		{
-			m_starStateCtrl.SetActiveSafely(_1: false);
+			m_starStateCtrl.SetActiveSafely(p2: false);
 		}
-		ShowLevelDetail(false, true);
+		ShowLevelDetail(p1: false, p2: true);
 	}
 
-	public void ShowLevelDetail(bool _1, bool _1 = false)
+	public void ShowLevelDetail(bool p1, bool p2 = false)
 	{
-		if (_1)
+		if (p1)
 		{
 			if (m_chapterInfo != null)
 			{
-				if (!m_chapterInfo.IsUnlocked(out var _2))
+				if (!m_chapterInfo.IsUnlocked(out var p3))
 				{
-					CommonUtility.ShowErrorCodeStringInfo(_2);
+					CommonUtility.ShowErrorCodeStringInfo(p3);
 				}
 				else
 				{
@@ -191,9 +177,9 @@ public class UnRealSeaSanGuoXHCMLevelPanelUIController : UIControllerBase
 		{
 			bool flag = m_chapterInfo.IsUnlocked(out var _);
 			m_mainStateController.SetToUIStateExtra(flag ? "Normal" : "Lock");
-			m_levelPanelCtrl.SetToUIStateExtra("Close", _1, _1: true, delegate
+			m_levelPanelCtrl.SetToUIStateExtra("Close", p2, p3: true, (bool flag2) =>
 			{
-				m_levelPanelCtrl.SetActiveSafely(_1: false);
+				m_levelPanelCtrl.SetActiveSafely(p2: false);
 			});
 		}
 	}
@@ -202,9 +188,9 @@ public class UnRealSeaSanGuoXHCMLevelPanelUIController : UIControllerBase
 	{
 		if (m_chapterInfo != null)
 		{
-			if (!m_chapterInfo.IsUnlocked(out var ))
+			if (!m_chapterInfo.IsUnlocked(out var p))
 			{
-				CommonUtility.ShowErrorCodeStringInfo();
+				CommonUtility.ShowErrorCodeStringInfo(p);
 			}
 			else
 			{
@@ -221,7 +207,7 @@ public class UnRealSeaSanGuoXHCMLevelPanelUIController : UIControllerBase
 		}
 	}
 
-	private void OnLevelButtonClick(UnrealSeaLevelInfotShowType _1)
+	private void OnLevelButtonClick(UnrealSeaLevelInfotShowType p1)
 	{
 		if (m_chapterInfo == null)
 		{
@@ -232,7 +218,7 @@ public class UnRealSeaSanGuoXHCMLevelPanelUIController : UIControllerBase
 		foreach (int item in levelIdList)
 		{
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(item);
-			if (configDataUnrealSeaLevelInfo != null && configDataUnrealSeaLevelInfo.ShowType == _1)
+			if (configDataUnrealSeaLevelInfo != null && configDataUnrealSeaLevelInfo.ShowType == p1)
 			{
 				num = item;
 				break;
@@ -244,7 +230,31 @@ public class UnRealSeaSanGuoXHCMLevelPanelUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateLevelDetail(int _1, int _1)
+	private void UpdateChapterTitle(int p1)
+	{
+		ConfigDataUnrealSeaInfo configData = m_chapterInfo.ConfigData;
+		if (configData == null)
+		{
+			return;
+		}
+		if (m_chapterInfo.IsDialgueChapter)
+		{
+			ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(configData.DialogSectionId);
+			m_title.SetTextSafely((configDataUnrealSeaDialogSectionInfo != null && !string.IsNullOrEmpty(configDataUnrealSeaDialogSectionInfo.Name)) ? configDataUnrealSeaDialogSectionInfo.Name : configData.Name);
+			return;
+		}
+		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(configData.BattleSectionId);
+		if (configDataUnrealSeaBattleSectionInfo != null && !string.IsNullOrEmpty(configDataUnrealSeaBattleSectionInfo.Name))
+		{
+			m_title.SetTextSafely(configDataUnrealSeaBattleSectionInfo.Name);
+			return;
+		}
+		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p1);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ((configDataUnrealSeaLevelInfo != null) ? ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataUnrealSeaLevelInfo.BattleSceneId) : null);
+		m_title.SetTextSafely((configDataBattleSceneInfo != null) ? configDataBattleSceneInfo.SceneName : configData.Name);
+	}
+
+	private void UpdateLevelDetail(int p1, int p2)
 	{
 		if (m_chapterInfo == null)
 		{
@@ -253,40 +263,39 @@ public class UnRealSeaSanGuoXHCMLevelPanelUIController : UIControllerBase
 		bool isDialgueChapter = m_chapterInfo.IsDialgueChapter;
 		bool flag = false;
 		int num = 0;
+		UpdateChapterTitle(p2);
 		m_mainStateController.SetToUIStateExtra("Choose");
-		m_levelPanelCtrl.SetToUIStateExtra("Show", false, false);
+		m_levelPanelCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
 		m_levelBattleBtnCtrl.SetToUIStateExtra(isDialgueChapter ? "Dialog" : "Battle");
-		m_levelButtonTopRoot.SetActiveSafely(_1: false);
+		m_levelButtonTopRoot.SetActiveSafely(p2: false);
 		if (isDialgueChapter)
 		{
 			flag = m_chapterInfo.IsCompleted;
 			ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(m_chapterInfo.ConfigData.DialogSectionId);
 			if (configDataUnrealSeaDialogSectionInfo != null)
 			{
-				num = (UnRealSea3DBLZCUtil.IsPermanentSetting(_1) ? configDataUnrealSeaDialogSectionInfo.CommonRewardDropId : configDataUnrealSeaDialogSectionInfo.RewardDropId);
+				num = (UnRealSea3DBLZCUtil.IsPermanentSetting(p1) ? configDataUnrealSeaDialogSectionInfo.CommonRewardDropId : configDataUnrealSeaDialogSectionInfo.RewardDropId);
 			}
 		}
 		else
 		{
-			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
+			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p2);
 			if (configDataUnrealSeaLevelInfo == null)
 			{
 				return;
 			}
 			if (configDataUnrealSeaLevelInfo != null)
 			{
-				flag = GameStaticVar.gamePlayer._0024ozD(_1);
+				flag = GameStaticVar.gamePlayer._0024qae(p2);
 				m_energyValueText.text = (flag ? "0" : configDataUnrealSeaLevelInfo.FirstEnergySuccess.ToString());
 				m_energyGroup.SetActiveSafely(!flag);
-				num = ((_1 > 0 && UnRealSea3DBLZCUtil.IsPermanentSetting(_1)) ? configDataUnrealSeaLevelInfo.CommonFirstRewardDropId : configDataUnrealSeaLevelInfo.FirstRewardDropId);
+				num = ((p1 > 0 && UnRealSea3DBLZCUtil.IsPermanentSetting(p1)) ? configDataUnrealSeaLevelInfo.CommonFirstRewardDropId : configDataUnrealSeaLevelInfo.FirstRewardDropId);
 			}
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataUnrealSeaLevelInfo.BattleSceneId);
-			m_title.SetTextSafely(configDataBattleSceneInfo.SceneName);
 		}
 		if (!isDialgueChapter && m_chapterInfo.LevelIdList.Count > 1 && m_chapterInfo.IsCompleteFirstLevel())
 		{
-			m_levelButtonTopRoot.SetActiveSafely(_1: true);
-			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
+			m_levelButtonTopRoot.SetActiveSafely(p2: true);
+			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p2);
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo3 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(m_chapterInfo.LevelIdList.get_Item(1));
 			ButtonEx buttonEx;
 			if (configDataUnrealSeaLevelInfo2.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario)
@@ -311,29 +320,29 @@ public class UnRealSeaSanGuoXHCMLevelPanelUIController : UIControllerBase
 				m_levelButtonDifficult.GetComponent<CommonUIStateController>().SetToUIStateExtra((buttonEx == m_levelButtonDifficult) ? "Select" : "Unselect");
 			}
 			m_npcLevelRoot.SetActiveSafely(configDataUnrealSeaLevelInfo2.ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario);
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo2 = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataUnrealSeaLevelInfo2.BattleSceneId);
-			m_npcLevelTxt.text = string.Format(StringTableId.StringTableId_LevelFormat.GetString(), configDataBattleSceneInfo2.DefaultNpcLevel);
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataUnrealSeaLevelInfo2.BattleSceneId);
+			m_npcLevelTxt.text = string.Format(StringTableId.StringTableId_LevelFormat.GetString(), configDataBattleSceneInfo.DefaultNpcLevel);
 		}
 		if (m_dropId == num)
 		{
-			_ = _1 == m_currentLevelId;
+			_ = p2 == m_currentLevelId;
 		}
 		else
 			_ = 0;
 		m_dropId = num;
-		m_currentLevelId = _1;
-		CommonLogicUtil.ConvertDropIdToBagItemBase(num, out var _2);
-		int num2 = Mathf.Min(m_rewardItemStateCtrls.Count, _2.Count);
+		m_currentLevelId = p2;
+		CommonLogicUtil.ConvertDropIdToBagItemBase(num, out var p3);
+		int num2 = Mathf.Min(m_rewardItemStateCtrls.Count, p3.Count);
 		for (int i = 0; i < num2; i++)
 		{
-			BagItem bagItem = _2.get_Item(i);
+			BagItem bagItem = p3.get_Item(i);
 			CommonUIStateController commonUIStateController = m_rewardItemStateCtrls.get_Item(i);
 			CommonItemIconUIController componentInChildren = commonUIStateController.gameObject.GetComponentInChildren<CommonItemIconUIController>();
 			if (null == componentInChildren)
 			{
 				Transform transform = commonUIStateController.transform.Find("ItemDummy");
 				transform = ((null == transform) ? commonUIStateController.transform : transform);
-				componentInChildren = CommonItemIconUIController.CreateItemIcon(transform, bagItem, true, true);
+				componentInChildren = CommonItemIconUIController.CreateItemIcon(transform, bagItem, p3: true, p4: true);
 			}
 			else
 			{
@@ -343,32 +352,32 @@ public class UnRealSeaSanGuoXHCMLevelPanelUIController : UIControllerBase
 		}
 		for (int j = num2; j < m_rewardItemStateCtrls.Count; j++)
 		{
-			m_rewardItemStateCtrls.get_Item(j).SetToUIStateExtra("Normal", true);
-			m_rewardItemStateCtrls.get_Item(j).SetActiveSafely(_1: false);
+			m_rewardItemStateCtrls.get_Item(j).SetToUIStateExtra("Normal", p2: true);
+			m_rewardItemStateCtrls.get_Item(j).SetActiveSafely(p2: false);
 		}
 	}
 
-	private void UpdateTypeDetail(bool _1)
+	private void UpdateTypeDetail(bool p1)
 	{
 		bool isDialgueChapter = m_chapterInfo.IsDialgueChapter;
 		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(m_chapterInfo.ConfigData.BattleSectionId);
 		bool flag = configDataUnrealSeaBattleSectionInfo != null && configDataUnrealSeaBattleSectionInfo.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Boss;
-		int _2 = 0;
-		bool flag2 = _1 || (!m_chapterInfo.IsCompleted && m_chapterInfo.IsUnlocked(out _2));
+		int p2 = 0;
+		bool flag2 = p1 || (!m_chapterInfo.IsCompleted && m_chapterInfo.IsUnlocked(out p2));
 		m_typeController.SetActiveSafely(flag2);
 		if (flag2)
 		{
 			CommonUIStateController typeController = m_typeController;
-			string text;
+			string p3;
 			if (isDialgueChapter)
 			{
-				text = "Book";
+				p3 = "Book";
 			}
 			else
 			{
-				text = (flag ? "Boss" : "Battle");
+				p3 = (flag ? "Boss" : "Battle");
 			}
-			typeController.SetToUIStateExtra(text);
+			typeController.SetToUIStateExtra(p3);
 		}
 	}
 }

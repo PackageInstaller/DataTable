@@ -57,9 +57,9 @@ public sealed class MailListUIController : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -75,27 +75,27 @@ public sealed class MailListUIController : UIControllerBase
 		m_itemListPool.Setup(m_mailItemPrefab, m_mailListContent);
 	}
 
-	public void UpdateMailInfoList(List<Mail> _1, Mail _1 = null, bool _1 = false)
+	public void UpdateMailInfoList(List<Mail> p1, Mail p2 = null, bool p3 = false)
 	{
 		m_itemListPool.Deactive();
 		int num = 6;
-		for (int i = 0; i < _1.Count + num; i++)
+		for (int i = 0; i < p1.Count + num; i++)
 		{
-			MailItemUIController mailItemUIController = m_itemListPool.Allocate(out var _2);
-			if (i < _1.Count)
+			MailItemUIController mailItemUIController = m_itemListPool.Allocate(out var p4);
+			if (i < p1.Count)
 			{
-				mailItemUIController.UpdateMailInfo(_1.get_Item(i), _1.get_Item(i) == _1);
+				mailItemUIController.UpdateMailInfo(p1.get_Item(i), p1.get_Item(i) == p2);
 			}
 			else
 			{
 				mailItemUIController.UpdateMailInfo(null);
 			}
-			if (_2)
+			if (p4)
 			{
 				mailItemUIController.EventOnMailItemButtonClick += OnMailItemButtonClick;
 			}
 		}
-		m_mailItemPrefab.SetActiveSafely(_1: false);
+		m_mailItemPrefab.SetActiveSafely(p2: false);
 	}
 
 	public void ReSetScrollViewToTop()
@@ -103,19 +103,19 @@ public sealed class MailListUIController : UIControllerBase
 		m_listScrollRect.normalizedPosition = Vector2.one;
 	}
 
-	public void UpdateCurrentSelectedMailDetail(Mail _1, bool _1)
+	public void UpdateCurrentSelectedMailDetail(Mail p1, bool p2)
 	{
-		m_mailDetailUICtrl.UpdateMailDetail(_1, !_1);
+		m_mailDetailUICtrl.UpdateMailDetail(p1, !p2);
 	}
 
-	private void OnMailItemButtonClick(MailItemUIController _1)
+	private void OnMailItemButtonClick(MailItemUIController p1)
 	{
-		if ((!(m_curMailItemCtrl == _1) || !m_curMailItemCtrl.IsSelect) && _1.CurrentMailInfo != null)
+		if ((!(m_curMailItemCtrl == p1) || !m_curMailItemCtrl.IsSelect) && p1.CurrentMailInfo != null)
 		{
-			m_curMailItemCtrl = _1;
+			m_curMailItemCtrl = p1;
 			if (EventOnMailItemButtonClick != null)
 			{
-				EventOnMailItemButtonClick(_1.CurrentMailInfo);
+				EventOnMailItemButtonClick(p1.CurrentMailInfo);
 			}
 		}
 	}

@@ -111,5 +111,7 @@ public enum SkillGroup
 	[OriginalName("SkillGroup_ZhiShi")]
 	SkillGroup_ZhiShi = 58,
 	[OriginalName("SkillGroup_ArtifactSkill")]
-	SkillGroup_ArtifactSkill = 70
+	SkillGroup_ArtifactSkill = 70,
+	[OriginalName("SkillGroup_HealAndConvertSummon")]
+	SkillGroup_HealAndConvertSummon = 71
 }

@@ -54,161 +54,161 @@ public class SpecificMaterialListUIController : UIControllerBase
 		});
 	}
 
-	public void ShowYunShiUI(int _1)
+	public void ShowYunShiUI(int p1)
 	{
 		m_specificItemPool.Deactive();
 		byte b = 0;
-		int num = InnerFakeStaticActorHelper.GetStaticActor(_1)?._0024YLd() ?? 0;
+		int num = InnerFakeStaticActorHelper.GetStaticActor(p1)?._0024And() ?? 0;
 		if (num > 0)
 		{
 			b ^= 1;
 		}
-		m_specificItemPool.Allocate().FillInfo(400000004, num, _1: true, b == 1);
-		if (SpecificMaterialUtility.NeedShowExclusiveMaterialItem(_1))
+		m_specificItemPool.Allocate().FillInfo(400000004, num, p3: true, b == 1);
+		if (SpecificMaterialUtility.NeedShowExclusiveMaterialItem(p1))
 		{
 			int num2 = 0;
-			int num3 = 400000003;
-			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+			int p2 = 400000003;
+			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 			if (configDataCharacterExclusiveMaterialInfo != null)
 			{
-				num2 = configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId.Sum((int num6) => GameStaticVar.gamePlayer._0024Qtd(num6, ItemType.ItemType_Material));
+				num2 = configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId.Sum((int p3) => GameStaticVar.gamePlayer._0024Sud(p3, ItemType.ItemType_Material));
 				if (num2 > 0)
 				{
 					b ^= 2;
 				}
-				int num4 = configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId.FirstOrDefault();
-				if (num4 > 0)
+				int num3 = configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId.FirstOrDefault();
+				if (num3 > 0)
 				{
-					num3 = num4;
+					p2 = num3;
 				}
 			}
-			m_specificItemPool.Allocate().FillInfo(num3, num2, _1: true, b == 2, _1: true);
+			m_specificItemPool.Allocate().FillInfo(p2, num2, p3: true, b == 2, p5: true);
 		}
-		int num5 = GameStaticVar.gamePlayer._0024LhD<BagItem>(ItemFunType.ItemFunType_InnerPowerPoint).Sum((BagItem bagItem) => bagItem.m_count);
-		if (num5 > 0)
+		int num4 = GameStaticVar.gamePlayer._0024NiD<BagItem>(ItemFunType.ItemFunType_InnerPowerPoint).Sum((BagItem bagItem) => bagItem.m_count);
+		if (num4 > 0)
 		{
 			b ^= 4;
 		}
-		m_specificItemPool.Allocate().FillInfo(400000003, num5, _1: true, b == 4);
+		m_specificItemPool.Allocate().FillInfo(400000003, num4, p3: true, b == 4);
 		m_listTitle.SetTextSafely(UIUtility.GetItemName(400000004, ItemType.ItemType_Item));
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void ShowQiRenShi(int _1)
+	public void ShowQiRenShi(int p1)
 	{
 		m_specificItemPool.Deactive();
 		byte b = 0;
 		int num = 0;
-		if (SpecificMaterialUtility.NeedShowExclusiveMaterialItem(_1))
+		if (SpecificMaterialUtility.NeedShowExclusiveMaterialItem(p1))
 		{
-			int num2 = 402022001;
-			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+			int p2 = 402022001;
+			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 			if (configDataCharacterExclusiveMaterialInfo != null)
 			{
-				num = configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId.Sum((int num4) => GameStaticVar.gamePlayer._0024Qtd(num4, ItemType.ItemType_Material));
+				num = configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId.Sum((int p3) => GameStaticVar.gamePlayer._0024Sud(p3, ItemType.ItemType_Material));
 				if (num > 0)
 				{
 					b ^= 2;
 				}
-				int num3 = configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId.FirstOrDefault();
-				if (num3 > 0)
+				int num2 = configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId.FirstOrDefault();
+				if (num2 > 0)
 				{
-					num2 = num3;
+					p2 = num2;
 				}
 			}
-			m_specificItemPool.Allocate().FillInfo(num2, num, _1: true, b == 2, _1: true);
+			m_specificItemPool.Allocate().FillInfo(p2, num, p3: true, b == 2, p5: true);
 		}
-		num = GameStaticVar.gamePlayer._0024Qtd(402022001, ItemType.ItemType_Material);
+		num = GameStaticVar.gamePlayer._0024Sud(402022001, ItemType.ItemType_Material);
 		if (num > 0)
 		{
 			b ^= 4;
 		}
-		m_specificItemPool.Allocate().FillInfo(402022001, num, _1: true, b == 4);
+		m_specificItemPool.Allocate().FillInfo(402022001, num, p3: true, b == 4);
 		m_listTitle.SetTextSafely(UIUtility.GetItemName(402022001, ItemType.ItemType_Material));
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void ShowHuanSuiPo(int _1)
+	public void ShowHuanSuiPo(int p1)
 	{
 		m_specificItemPool.Deactive();
 		byte b = 0;
 		int num = 0;
-		if (SpecificMaterialUtility.NeedShowExclusiveMaterialItem(_1))
+		if (SpecificMaterialUtility.NeedShowExclusiveMaterialItem(p1))
 		{
-			int num2 = 402024901;
-			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+			int p2 = 402024901;
+			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 			if (configDataCharacterExclusiveMaterialInfo != null)
 			{
-				num = configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId.Sum((int num4) => GameStaticVar.gamePlayer._0024Qtd(num4, ItemType.ItemType_Material));
+				num = configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId.Sum((int p3) => GameStaticVar.gamePlayer._0024Sud(p3, ItemType.ItemType_Material));
 				if (num > 0)
 				{
 					b ^= 2;
 				}
-				int num3 = configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId.FirstOrDefault();
-				if (num3 > 0)
+				int num2 = configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId.FirstOrDefault();
+				if (num2 > 0)
 				{
-					num2 = num3;
+					p2 = num2;
 				}
 			}
-			m_specificItemPool.Allocate().FillInfo(num2, num, _1: true, b == 2, _1: true);
+			m_specificItemPool.Allocate().FillInfo(p2, num, p3: true, b == 2, p5: true);
 		}
-		num = GameStaticVar.gamePlayer._0024Qtd(402024901, ItemType.ItemType_Material);
+		num = GameStaticVar.gamePlayer._0024Sud(402024901, ItemType.ItemType_Material);
 		if (num > 0)
 		{
 			b ^= 4;
 		}
-		m_specificItemPool.Allocate().FillInfo(402024901, num, _1: true, b == 4);
+		m_specificItemPool.Allocate().FillInfo(402024901, num, p3: true, b == 4);
 		m_listTitle.SetTextSafely(UIUtility.GetItemName(402024901, ItemType.ItemType_Material));
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void ShowMiChuanShiKe(int _1)
+	public void ShowMiChuanShiKe(int p1)
 	{
 		m_specificItemPool.Deactive();
 		byte b = 0;
 		int num = 0;
-		if (SpecificMaterialUtility.NeedShowExclusiveMaterialItem(_1))
+		if (SpecificMaterialUtility.NeedShowExclusiveMaterialItem(p1))
 		{
-			int num2 = 402024902;
-			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+			int p2 = 402024902;
+			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 			if (configDataCharacterExclusiveMaterialInfo != null)
 			{
-				num = configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId.Sum((int num4) => GameStaticVar.gamePlayer._0024Qtd(num4, ItemType.ItemType_Material));
+				num = configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId.Sum((int p3) => GameStaticVar.gamePlayer._0024Sud(p3, ItemType.ItemType_Material));
 				if (num > 0)
 				{
 					b ^= 2;
 				}
-				int num3 = configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId.FirstOrDefault();
-				if (num3 > 0)
+				int num2 = configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId.FirstOrDefault();
+				if (num2 > 0)
 				{
-					num2 = num3;
+					p2 = num2;
 				}
 			}
-			m_specificItemPool.Allocate().FillInfo(num2, num, _1: true, b == 2, _1: true);
+			m_specificItemPool.Allocate().FillInfo(p2, num, p3: true, b == 2, p5: true);
 		}
-		num = GameStaticVar.gamePlayer._0024Qtd(402024902, ItemType.ItemType_Material);
+		num = GameStaticVar.gamePlayer._0024Sud(402024902, ItemType.ItemType_Material);
 		if (num > 0)
 		{
 			b ^= 4;
 		}
-		m_specificItemPool.Allocate().FillInfo(402024902, num, _1: true, b == 4);
+		m_specificItemPool.Allocate().FillInfo(402024902, num, p3: true, b == 4);
 		m_listTitle.SetTextSafely(UIUtility.GetItemName(402024902, ItemType.ItemType_Material));
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private MaterialItemUIController CloneItem(GameObject _1, Transform _1)
+	private MaterialItemUIController CloneItem(GameObject p1, Transform p2)
 	{
-		return GameObjectUtility.AddControllerToGameObject<MaterialItemUIController>(GameObjectUtility.CloneGameObject(_1, _1));
+		return GameObjectUtility.AddControllerToGameObject<MaterialItemUIController>(GameObjectUtility.CloneGameObject(p1, p2));
 	}
 }

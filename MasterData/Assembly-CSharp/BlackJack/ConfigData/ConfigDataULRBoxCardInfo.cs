@@ -176,7 +176,7 @@ public sealed class ConfigDataULRBoxCardInfo : IMessage<ConfigDataULRBoxCardInfo
 		}
 	}
 
-	public string NormalUnlockStr => ConfigDataUtils._0024MGb(NormalUnlockStrKey);
+	public string NormalUnlockStr => ConfigDataUtils._0024Shb(NormalUnlockStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -191,7 +191,7 @@ public sealed class ConfigDataULRBoxCardInfo : IMessage<ConfigDataULRBoxCardInfo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -206,7 +206,7 @@ public sealed class ConfigDataULRBoxCardInfo : IMessage<ConfigDataULRBoxCardInfo
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataULRBoxCardInfo()
@@ -214,21 +214,21 @@ public sealed class ConfigDataULRBoxCardInfo : IMessage<ConfigDataULRBoxCardInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataULRBoxCardInfo(ConfigDataULRBoxCardInfo _1)
+	public ConfigDataULRBoxCardInfo(ConfigDataULRBoxCardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockConds_ = _1.UnlockConds_.Clone();
-		CardAsset_ = _1.CardAsset_;
-		CharId_ = _1.CharId_;
-		SlotDummyName_ = _1.SlotDummyName_;
-		MinRaotate_ = _1.MinRaotate_;
-		MaxScale_ = _1.MaxScale_;
-		MInScale_ = _1.MInScale_;
-		NormalUnlockStrKey_ = _1.NormalUnlockStrKey_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockConds_ = p1.UnlockConds_.Clone();
+		CardAsset_ = p1.CardAsset_;
+		CharId_ = p1.CharId_;
+		SlotDummyName_ = p1.SlotDummyName_;
+		MinRaotate_ = p1.MinRaotate_;
+		MaxScale_ = p1.MaxScale_;
+		MInScale_ = p1.MInScale_;
+		NormalUnlockStrKey_ = p1.NormalUnlockStrKey_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,67 +238,67 @@ public sealed class ConfigDataULRBoxCardInfo : IMessage<ConfigDataULRBoxCardInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataULRBoxCardInfo);
+		return Equals(p1 as ConfigDataULRBoxCardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataULRBoxCardInfo _1)
+	public bool Equals(ConfigDataULRBoxCardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UnlockConds_.Equals(_1.UnlockConds_))
+		if (!UnlockConds_.Equals(p1.UnlockConds_))
 		{
 			return false;
 		}
-		if (CardAsset != _1.CardAsset)
+		if (CardAsset != p1.CardAsset)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (SlotDummyName != _1.SlotDummyName)
+		if (SlotDummyName != p1.SlotDummyName)
 		{
 			return false;
 		}
-		if (MinRaotate != _1.MinRaotate)
+		if (MinRaotate != p1.MinRaotate)
 		{
 			return false;
 		}
-		if (MaxScale != _1.MaxScale)
+		if (MaxScale != p1.MaxScale)
 		{
 			return false;
 		}
-		if (MInScale != _1.MInScale)
+		if (MInScale != p1.MInScale)
 		{
 			return false;
 		}
-		if (NormalUnlockStrKey != _1.NormalUnlockStrKey)
+		if (NormalUnlockStrKey != p1.NormalUnlockStrKey)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -360,62 +360,62 @@ public sealed class ConfigDataULRBoxCardInfo : IMessage<ConfigDataULRBoxCardInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UnlockConds_.WriteTo(_1, _repeated_UnlockConds_codec);
+		UnlockConds_.WriteTo(p1, _repeated_UnlockConds_codec);
 		if (CardAsset.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(CardAsset);
+			p1.WriteRawTag(34);
+			p1.WriteString(CardAsset);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CharId);
 		}
 		if (SlotDummyName.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(SlotDummyName);
+			p1.WriteRawTag(50);
+			p1.WriteString(SlotDummyName);
 		}
 		if (MinRaotate != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(MinRaotate);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MinRaotate);
 		}
 		if (MaxScale != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(MaxScale);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(MaxScale);
 		}
 		if (MInScale != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(MInScale);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(MInScale);
 		}
 		if (NormalUnlockStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(NormalUnlockStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(NormalUnlockStrKey);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -472,20 +472,20 @@ public sealed class ConfigDataULRBoxCardInfo : IMessage<ConfigDataULRBoxCardInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataULRBoxCardInfo _1)
+	public void MergeFrom(ConfigDataULRBoxCardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UnlockConds_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockConds_ = CommonFields.TempConditionInfos;
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 			if (UnlockConds_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -497,66 +497,66 @@ public sealed class ConfigDataULRBoxCardInfo : IMessage<ConfigDataULRBoxCardInfo
 		}
 		else
 		{
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 		}
-		if (_1.CardAsset.Length != 0)
+		if (p1.CardAsset.Length != 0)
 		{
-			CardAsset = _1.CardAsset;
+			CardAsset = p1.CardAsset;
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		if (_1.SlotDummyName.Length != 0)
+		if (p1.SlotDummyName.Length != 0)
 		{
-			SlotDummyName = _1.SlotDummyName;
+			SlotDummyName = p1.SlotDummyName;
 		}
-		if (_1.MinRaotate != 0)
+		if (p1.MinRaotate != 0)
 		{
-			MinRaotate = _1.MinRaotate;
+			MinRaotate = p1.MinRaotate;
 		}
-		if (_1.MaxScale != 0)
+		if (p1.MaxScale != 0)
 		{
-			MaxScale = _1.MaxScale;
+			MaxScale = p1.MaxScale;
 		}
-		if (_1.MInScale != 0)
+		if (p1.MInScale != 0)
 		{
-			MInScale = _1.MInScale;
+			MInScale = p1.MInScale;
 		}
-		if (_1.NormalUnlockStrKey.Length != 0)
+		if (p1.NormalUnlockStrKey.Length != 0)
 		{
-			NormalUnlockStrKey = _1.NormalUnlockStrKey;
+			NormalUnlockStrKey = p1.NormalUnlockStrKey;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (UnlockConds_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockConds_ = CommonFields.TempConditionInfos;
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 					if (UnlockConds_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -568,35 +568,35 @@ public sealed class ConfigDataULRBoxCardInfo : IMessage<ConfigDataULRBoxCardInfo
 				}
 				else
 				{
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 				}
 				break;
 			case 34u:
-				CardAsset = string.Intern(_1.ReadString());
+				CardAsset = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 50u:
-				SlotDummyName = string.Intern(_1.ReadString());
+				SlotDummyName = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				MinRaotate = _1.ReadInt32();
+				MinRaotate = p1.ReadInt32();
 				break;
 			case 64u:
-				MaxScale = _1.ReadInt32();
+				MaxScale = p1.ReadInt32();
 				break;
 			case 72u:
-				MInScale = _1.ReadInt32();
+				MInScale = p1.ReadInt32();
 				break;
 			case 82u:
-				NormalUnlockStrKey = string.Intern(_1.ReadString());
+				NormalUnlockStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

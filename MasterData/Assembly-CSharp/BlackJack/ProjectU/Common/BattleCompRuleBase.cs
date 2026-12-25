@@ -3,7 +3,7 @@ using System.Collections;
 
 namespace BlackJack.ProjectU.Common;
 
-public abstract class BattleCompRuleBase(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCompRule, IBattleCompBase, IBattleEventProcessor
+public abstract class BattleCompRuleBase(IBattleCompOwner p1) : BattleCompBase(p1), IBattleCompRule, IBattleCompBase, IBattleEventProcessor
 {
 	protected Comparison<BattleTeamBase> TeamActionComparison;
 
@@ -23,161 +23,161 @@ public abstract class BattleCompRuleBase(IBattleCompOwner _1) : BattleCompBase(_
 
 	protected int[] m_priority = new int[8] { -1, 1, 0, 3, 2, 5, 4, 6 };
 
-	private static readonly int[] _0024lu = new int[8] { -1, 1, 0, 3, 2, 5, 4, 6 };
+	private static readonly int[] _0024wu = new int[8] { -1, 1, 0, 3, 2, 5, 4, 6 };
 
-	private static readonly int[] _0024Lu = new int[8] { -1, 0, 1, 2, 3, 4, 5, 6 };
+	private static readonly int[] _0024Wu = new int[8] { -1, 0, 1, 2, 3, 4, 5, 6 };
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
-		m_compActorContainer = m_owner._0024rCd();
-		m_compEventPipe = m_owner._0024tCd();
-		_0024yad();
-		_0024pRA();
+		m_compActorContainer = m_owner._0024tDd();
+		m_compEventPipe = m_owner._0024vDd();
+		_0024zbd();
+		_0024isA();
 		return true;
 	}
 
-	public abstract IEnumerator _0024Sad();
+	public abstract IEnumerator _0024Tbd();
 
-	public string _0024tad()
+	public string _0024ubd()
 	{
 		if (m_firstActionCamp == BattleCamp.Invalid)
 		{
 			return string.Empty;
 		}
-		IBattleCompFormationSetupBase battleCompFormationSetupBase = m_owner._0024RCd();
-		ControllerId controllerId = BattleTeamControllerHelper._0024Beb(m_firstActionCamp, 0);
-		return battleCompFormationSetupBase._0024BXC(controllerId);
+		IBattleCompFormationSetupBase battleCompFormationSetupBase = m_owner._0024TDd();
+		ControllerId p = BattleTeamControllerHelper._0024hEb(m_firstActionCamp, 0);
+		return battleCompFormationSetupBase._0024cYC(p);
 	}
 
-	public BattleCamp _0024Tad()
+	public BattleCamp _0024Ubd()
 	{
 		return m_firstActionCamp;
 	}
 
-	public void _0024uad(BattleCamp _1)
+	public void _0024vbd(BattleCamp p1)
 	{
-		m_firstActionCamp = _1;
+		m_firstActionCamp = p1;
 	}
 
-	public virtual void _0024Uad(BattleTeamBase _1)
+	public virtual void _0024Vbd(BattleTeamBase p1)
 	{
 	}
 
-	public virtual bool _0024vad(BattleTeamBase _1)
+	public virtual bool _0024wbd(BattleTeamBase p1)
 	{
 		return false;
 	}
 
-	protected virtual BattleTeamBase _0024Vad()
+	protected virtual BattleTeamBase _0024Wbd()
 	{
-		return _0024MRA();
+		return _0024FsA();
 	}
 
-	protected bool _0024mRA()
+	protected bool _0024fsA()
 	{
-		if (m_nextDefaultActionActor != null && !m_nextDefaultActionActor._0024ojC() && !m_nextDefaultActionActor._0024MFC())
+		if (m_nextDefaultActionActor != null && !m_nextDefaultActionActor._0024kkC() && !m_nextDefaultActionActor._0024iGC())
 		{
-			return m_nextDefaultActionActor._0024KjC();
+			return m_nextDefaultActionActor._0024GkC();
 		}
 		return false;
 	}
 
-	protected BattleTeamBase _0024MRA()
+	protected BattleTeamBase _0024FsA()
 	{
-		if (_0024mRA())
+		if (_0024fsA())
 		{
-			return m_nextDefaultActionActor._0024GFC();
+			return m_nextDefaultActionActor._0024cGC();
 		}
-		if (m_lastActionTeam != null && m_lastActionTeam._0024lHA())
+		if (m_lastActionTeam != null && m_lastActionTeam._0024ZHA())
 		{
 			return m_lastActionTeam;
 		}
 		return null;
 	}
 
-	public virtual void _0024KUC(BattleEvent _1)
+	public virtual void _0024lVC(BattleEvent p1)
 	{
-		if (_1._0024GYA() == BattleEventType.BattleEventType_OnActorActionExec)
+		if (p1._0024bzA() == BattleEventType.BattleEventType_OnActorActionExec)
 		{
-			BattleEventOnActorActionExec battleEventOnActorActionExec = _1 as BattleEventOnActorActionExec;
-			_0024wad(battleEventOnActorActionExec.Actor);
+			BattleEventOnActorActionExec battleEventOnActorActionExec = p1 as BattleEventOnActorActionExec;
+			_0024xbd(battleEventOnActorActionExec.Actor);
 		}
-		if (_1._0024GYA() == BattleEventType.BattleEventType_OnActorActionEnd)
+		if (p1._0024bzA() == BattleEventType.BattleEventType_OnActorActionEnd)
 		{
-			BattleEventOnActorActionEnd battleEventOnActorActionEnd = _1 as BattleEventOnActorActionEnd;
-			_0024Wad(battleEventOnActorActionEnd.Actor);
+			BattleEventOnActorActionEnd battleEventOnActorActionEnd = p1 as BattleEventOnActorActionEnd;
+			_0024Xbd(battleEventOnActorActionEnd.Actor);
 		}
 	}
 
-	protected virtual void _0024wad(BattleActorChar _1)
+	protected virtual void _0024xbd(BattleActorChar p1)
 	{
-		if (!_1._0024MFC())
+		if (!p1._0024iGC())
 		{
-			m_nextDefaultActionActor = _1;
+			m_nextDefaultActionActor = p1;
 		}
 		else
 		{
 			m_nextDefaultActionActor = null;
 		}
-		m_lastActionActorId = _1._0024AFC();
-		m_lastActionTeam = _1._0024GFC();
+		m_lastActionActorId = p1._0024wgC();
+		m_lastActionTeam = p1._0024cGC();
 	}
 
-	protected virtual void _0024Wad(BattleActorChar _1)
+	protected virtual void _0024Xbd(BattleActorChar p1)
 	{
-		m_lastActionActorId = _1._0024AFC();
-		m_lastActionTeam = _1._0024GFC();
+		m_lastActionActorId = p1._0024wgC();
+		m_lastActionTeam = p1._0024cGC();
 	}
 
-	public static bool _0024nRA(int _1)
+	public static bool _0024gsA(int p1)
 	{
-		return _1 % 2 == 0;
+		return p1 % 2 == 0;
 	}
 
-	protected int _0024NRA(BattleTeamType _1)
+	protected int _0024GsA(BattleTeamType p1)
 	{
-		return m_priority[(int)_1];
+		return m_priority[(int)p1];
 	}
 
-	protected IEnumerator _0024oRA(BattleCamp _1)
+	protected IEnumerator _0024hsA(BattleCamp p1)
 	{
-		BattleEventOnBattleCampStart battleEventOnBattleCampStart = new BattleEventOnBattleCampStart(m_owner._0024TCd()._0024izC(), _1);
-		_0024gyA(battleEventOnBattleCampStart);
+		BattleEventOnBattleCampStart p2 = new BattleEventOnBattleCampStart(m_owner._0024VDd()._0024jad(), p1);
+		_0024aYA(p2);
 		yield return null;
 	}
 
-	protected virtual IEnumerator _0024xad(BattleTeamBase _1)
+	protected virtual IEnumerator _0024ybd(BattleTeamBase p1)
 	{
-		BattleEventTeamActive battleEventTeamActive = new BattleEventTeamActive(_1);
-		_0024gyA(battleEventTeamActive);
+		BattleEventTeamActive p2 = new BattleEventTeamActive(p1);
+		_0024aYA(p2);
 		yield return null;
 	}
 
-	protected IEnumerator _0024ORA(BattleActorChar _1)
+	protected IEnumerator _0024HsA(BattleActorChar p1)
 	{
-		BattleEventDefaultActorActive battleEventDefaultActorActive = new BattleEventDefaultActorActive(_1);
-		_0024gyA(battleEventDefaultActorActive);
+		BattleEventDefaultActorActive p2 = new BattleEventDefaultActorActive(p1);
+		_0024aYA(p2);
 		yield return null;
 	}
 
-	protected virtual IEnumerator _0024Xad()
+	protected virtual IEnumerator _0024Ybd()
 	{
 		m_curActionCamp = null;
-		BattleEventAllActorActionEnd battleEventAllActorActionEnd = new BattleEventAllActorActionEnd();
-		_0024gyA(battleEventAllActorActionEnd);
+		BattleEventAllActorActionEnd p = new BattleEventAllActorActionEnd();
+		_0024aYA(p);
 		yield return null;
 	}
 
-	protected void _0024pRA()
+	protected void _0024isA()
 	{
-		TeamActionComparison = (BattleTeamBase battleTeamBase, BattleTeamBase battleTeamBase2) =>
+		TeamActionComparison = (BattleTeamBase p1, BattleTeamBase p2) =>
 		{
-			int num = _0024NRA(battleTeamBase._0024hHA());
-			int num2 = _0024NRA(battleTeamBase2._0024hHA());
+			int num = _0024GsA(p1._0024VHA());
+			int num2 = _0024GsA(p2._0024VHA());
 			if (num < num2)
 			{
 				return -1;
@@ -186,31 +186,31 @@ public abstract class BattleCompRuleBase(IBattleCompOwner _1) : BattleCompBase(_
 			{
 				return 1;
 			}
-			if (battleTeamBase._0024oHA() < battleTeamBase2._0024oHA())
+			if (p1._0024CiA() < p2._0024CiA())
 			{
 				return -1;
 			}
-			if (battleTeamBase._0024oHA() > battleTeamBase2._0024oHA())
+			if (p1._0024CiA() > p2._0024CiA())
 			{
 				return 1;
 			}
-			return (battleTeamBase._0024GHA() - battleTeamBase2._0024GHA() <= 0) ? 1 : (-1);
+			return (p1._0024vHA() - p2._0024vHA() <= 0) ? 1 : (-1);
 		};
 	}
 
-	protected virtual void _0024yad()
+	protected virtual void _0024zbd()
 	{
-		if (m_compBasicCtx._0024dDC().TeamActionPriority == 0)
+		if (m_compBasicCtx._0024yeC().TeamActionPriority == 0)
 		{
-			m_priority = _0024lu;
+			m_priority = _0024wu;
 		}
-		else if (m_compBasicCtx._0024dDC().TeamActionPriority == 1)
+		else if (m_compBasicCtx._0024yeC().TeamActionPriority == 1)
 		{
-			m_priority = _0024Lu;
+			m_priority = _0024Wu;
 		}
 		else
 		{
-			m_priority = _0024lu;
+			m_priority = _0024wu;
 		}
 	}
 }

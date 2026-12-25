@@ -1,11 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""《天地劫：幽城再临》热更 *Reflection.cs 原生 Protobuf 描述符加载模块。
-
-直接读取热更反编译产物 MasterData/Assembly-CSharp/BlackJack/ConfigData/*Reflection.cs
-中由官方 protoc 内嵌的 Base64 FileDescriptorProto，按依赖拓扑排序后直接加载到
-google.protobuf.descriptor_pool.DescriptorPool，无需 DNFBDmp 与 protoc。
-"""
 from __future__ import annotations
 
 import base64

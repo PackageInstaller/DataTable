@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FlopGameSuccessUITask(string _1) : UITask(typeof(FlopGameSuccessUITask).Name)
+public class FlopGameSuccessUITask(string p1) : UITask(typeof(FlopGameSuccessUITask).Name)
 {
 	private FlopGameSuccessUIController m_mainCtrl;
 
@@ -39,23 +39,23 @@ public class FlopGameSuccessUITask(string _1) : UITask(typeof(FlopGameSuccessUIT
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FlopGameSuccessUITask StartUITask(UIIntent _1, TearlessGateFinishStatInfo _1)
+	public static FlopGameSuccessUITask StartUITask(UIIntent p1, TearlessGateFinishStatInfo p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FlopGameSuccessUITask).Name);
-		uIIntentReturnable.SetParam("TearlessGateFinishStatInfo", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FlopGameSuccessUITask).Name);
+		uIIntentReturnable.SetParam("TearlessGateFinishStatInfo", p2);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as FlopGameSuccessUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -94,23 +94,23 @@ public class FlopGameSuccessUITask(string _1) : UITask(typeof(FlopGameSuccessUIT
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel(m_statInfo);
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_statInfo = uIIntentCustom.GetClassParam<TearlessGateFinishStatInfo>("TearlessGateFinishStatInfo");
 			m_entryId = uIIntentCustom.GetStructParam<int>("EntryId");

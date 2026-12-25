@@ -6,33 +6,33 @@ internal class Query2 : Query
 
 	private Vector2D[] _vertices;
 
-	public Query2(Vector2D[] _1)
+	public Query2(Vector2D[] p1)
 	{
-		_vertices = _1;
+		_vertices = p1;
 	}
 
-	public int ToLine(int _1, int _1, int _1)
+	public int ToLine(int p1, int p2, int p3)
 	{
-		return ToLine(ref _vertices[_1], _1, _1);
+		return ToLine(ref _vertices[p1], p2, p3);
 	}
 
-	public int ToLine(ref Vector2D _1, int _1, int _1)
+	public int ToLine(ref Vector2D p1, int p2, int p3)
 	{
-		bool flag = Query.Sort(ref _1, ref _1);
-		Vector2D vector2D = _vertices[_1];
-		Vector2D vector2D2 = _vertices[_1];
-		double num = _1.x - vector2D.x;
-		double num2 = _1.y - vector2D.y;
-		double num3 = vector2D2.x - vector2D.x;
-		double num4 = vector2D2.y - vector2D.y;
-		double num5 = Det2(num, num2, num3, num4);
+		bool flag = Query.Sort(ref p2, ref p3);
+		Vector2D vector2D = _vertices[p2];
+		Vector2D vector2D2 = _vertices[p3];
+		double p4 = p1.x - vector2D.x;
+		double p5 = p1.y - vector2D.y;
+		double p6 = vector2D2.x - vector2D.x;
+		double p7 = vector2D2.y - vector2D.y;
+		double num = Det2(p4, p5, p6, p7);
 		if (!flag)
 		{
-			num5 = 0.0 - num5;
+			num = 0.0 - num;
 		}
-		if (!(num5 > Zero))
+		if (!(num > Zero))
 		{
-			if (!(num5 < Zero))
+			if (!(num < Zero))
 			{
 				return 0;
 			}
@@ -41,24 +41,24 @@ internal class Query2 : Query
 		return 1;
 	}
 
-	public int ToTriangle(int _1, int _1, int _1, int _1)
+	public int ToTriangle(int p1, int p2, int p3, int p4)
 	{
-		return ToTriangle(ref _vertices[_1], _1, _1, _1);
+		return ToTriangle(ref _vertices[p1], p2, p3, p4);
 	}
 
-	public int ToTriangle(ref Vector2D _1, int _1, int _1, int _1)
+	public int ToTriangle(ref Vector2D p1, int p2, int p3, int p4)
 	{
-		int num = ToLine(ref _1, _1, _1);
+		int num = ToLine(ref p1, p3, p4);
 		if (num > 0)
 		{
 			return 1;
 		}
-		int num2 = ToLine(ref _1, _1, _1);
+		int num2 = ToLine(ref p1, p2, p4);
 		if (num2 < 0)
 		{
 			return 1;
 		}
-		int num3 = ToLine(ref _1, _1, _1);
+		int num3 = ToLine(ref p1, p2, p3);
 		if (num3 > 0)
 		{
 			return 1;
@@ -70,40 +70,40 @@ internal class Query2 : Query
 		return -1;
 	}
 
-	public int ToCircumcircle(int _1, int _1, int _1, int _1)
+	public int ToCircumcircle(int p1, int p2, int p3, int p4)
 	{
-		return ToCircumcircle(ref _vertices[_1], _1, _1, _1);
+		return ToCircumcircle(ref _vertices[p1], p2, p3, p4);
 	}
 
-	public int ToCircumcircle(ref Vector2D _1, int _1, int _1, int _1)
+	public int ToCircumcircle(ref Vector2D p1, int p2, int p3, int p4)
 	{
-		bool flag = Query.Sort(ref _1, ref _1, ref _1);
-		Vector2D vector2D = _vertices[_1];
-		Vector2D vector2D2 = _vertices[_1];
-		Vector2D vector2D3 = _vertices[_1];
-		double num = vector2D.x + _1.x;
-		double num2 = vector2D.x - _1.x;
-		double num3 = vector2D.y + _1.y;
-		double num4 = vector2D.y - _1.y;
-		double num5 = vector2D2.x + _1.x;
-		double num6 = vector2D2.x - _1.x;
-		double num7 = vector2D2.y + _1.y;
-		double num8 = vector2D2.y - _1.y;
-		double num9 = vector2D3.x + _1.x;
-		double num10 = vector2D3.x - _1.x;
-		double num11 = vector2D3.y + _1.y;
-		double num12 = vector2D3.y - _1.y;
-		double num13 = num * num2 + num3 * num4;
-		double num14 = num5 * num6 + num7 * num8;
-		double num15 = num9 * num10 + num11 * num12;
-		double num16 = Det3(num2, num4, num13, num6, num8, num14, num10, num12, num15);
+		bool flag = Query.Sort(ref p2, ref p3, ref p4);
+		Vector2D vector2D = _vertices[p2];
+		Vector2D vector2D2 = _vertices[p3];
+		Vector2D vector2D3 = _vertices[p4];
+		double num = vector2D.x + p1.x;
+		double num2 = vector2D.x - p1.x;
+		double num3 = vector2D.y + p1.y;
+		double num4 = vector2D.y - p1.y;
+		double num5 = vector2D2.x + p1.x;
+		double num6 = vector2D2.x - p1.x;
+		double num7 = vector2D2.y + p1.y;
+		double num8 = vector2D2.y - p1.y;
+		double num9 = vector2D3.x + p1.x;
+		double num10 = vector2D3.x - p1.x;
+		double num11 = vector2D3.y + p1.y;
+		double num12 = vector2D3.y - p1.y;
+		double p5 = num * num2 + num3 * num4;
+		double p6 = num5 * num6 + num7 * num8;
+		double p7 = num9 * num10 + num11 * num12;
+		double num13 = Det3(num2, num4, p5, num6, num8, p6, num10, num12, p7);
 		if (!flag)
 		{
-			num16 = 0.0 - num16;
+			num13 = 0.0 - num13;
 		}
-		if (!(num16 < Zero))
+		if (!(num13 < Zero))
 		{
-			if (!(num16 > Zero))
+			if (!(num13 > Zero))
 			{
 				return 0;
 			}
@@ -112,21 +112,21 @@ internal class Query2 : Query
 		return 1;
 	}
 
-	public double Dot(double _1, double _1, double _1, double _1)
+	public double Dot(double p1, double p2, double p3, double p4)
 	{
-		return _1 * _1 + _1 * _1;
+		return p1 * p3 + p2 * p4;
 	}
 
-	public double Det2(double _1, double _1, double _1, double _1)
+	public double Det2(double p1, double p2, double p3, double p4)
 	{
-		return _1 * _1 - _1 * _1;
+		return p1 * p4 - p3 * p2;
 	}
 
-	public double Det3(double _1, double _1, double _1, double _1, double _1, double _1, double _1, double _1, double _1)
+	public double Det3(double p1, double p2, double p3, double p4, double p5, double p6, double p7, double p8, double p9)
 	{
-		double num = _1 * _1 - _1 * _1;
-		double num2 = _1 * _1 - _1 * _1;
-		double num3 = _1 * _1 - _1 * _1;
-		return _1 * num + _1 * num2 + _1 * num3;
+		double num = p5 * p9 - p8 * p6;
+		double num2 = p8 * p3 - p2 * p9;
+		double num3 = p2 * p6 - p5 * p3;
+		return p1 * num + p4 * num2 + p7 * num3;
 	}
 }

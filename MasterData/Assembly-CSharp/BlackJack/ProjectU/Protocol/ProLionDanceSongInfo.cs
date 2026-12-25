@@ -61,12 +61,12 @@ public sealed class ProLionDanceSongInfo : IMessage<ProLionDanceSongInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProLionDanceSongInfo(ProLionDanceSongInfo _1)
+	public ProLionDanceSongInfo(ProLionDanceSongInfo p1)
 		: this()
 	{
-		SongConfId_ = _1.SongConfId_;
-		HighestScore_ = _1.HighestScore_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SongConfId_ = p1.SongConfId_;
+		HighestScore_ = p1.HighestScore_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProLionDanceSongInfo : IMessage<ProLionDanceSongInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProLionDanceSongInfo);
+		return Equals(p1 as ProLionDanceSongInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProLionDanceSongInfo _1)
+	public bool Equals(ProLionDanceSongInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SongConfId != _1.SongConfId)
+		if (SongConfId != p1.SongConfId)
 		{
 			return false;
 		}
-		if (HighestScore != _1.HighestScore)
+		if (HighestScore != p1.HighestScore)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProLionDanceSongInfo : IMessage<ProLionDanceSongInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SongConfId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SongConfId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SongConfId);
 		}
 		if (HighestScore != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(HighestScore);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(HighestScore);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProLionDanceSongInfo : IMessage<ProLionDanceSongInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProLionDanceSongInfo _1)
+	public void MergeFrom(ProLionDanceSongInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SongConfId != 0)
+			if (p1.SongConfId != 0)
 			{
-				SongConfId = _1.SongConfId;
+				SongConfId = p1.SongConfId;
 			}
-			if (_1.HighestScore != 0)
+			if (p1.HighestScore != 0)
 			{
-				HighestScore = _1.HighestScore;
+				HighestScore = p1.HighestScore;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SongConfId = _1.ReadInt32();
+				SongConfId = p1.ReadInt32();
 				break;
 			case 16u:
-				HighestScore = _1.ReadInt32();
+				HighestScore = p1.ReadInt32();
 				break;
 			}
 		}

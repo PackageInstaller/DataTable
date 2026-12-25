@@ -16,47 +16,47 @@ public class VersionCheckTask : Task
 		E_STOP
 	}
 
-	private float _0024PYA;
+	private float _0024nzA;
 
-	private const float _0024qYA = 60f;
+	private const float _0024NzA = 60f;
 
-	private E_STATE _0024QYA;
+	private E_STATE _0024ozA;
 
-	private bool _0024rYA;
+	private bool _0024OzA;
 
 	public VersionCheckTask()
 		: base("VersionCheckTask")
 	{
 	}
 
-	public void _0024Hqb()
+	public void _0024pQb()
 	{
-		if (_0024QYA != E_STATE.E_NORMAL)
+		if (_0024ozA != E_STATE.E_NORMAL)
 		{
 			Debug.Log("[VersionCheck] Start!");
-			_0024Iqb();
-			_0024QYA = E_STATE.E_NORMAL;
+			_0024qQb();
+			_0024ozA = E_STATE.E_NORMAL;
 		}
 	}
 
-	public void _0024iqb()
+	public void _0024PQb()
 	{
-		if (_0024QYA == E_STATE.E_NORMAL)
+		if (_0024ozA == E_STATE.E_NORMAL)
 		{
 			Debug.Log("[VersionCheck] Stop!");
-			_0024jqb();
-			_0024QYA = E_STATE.E_STOP;
+			_0024QQb();
+			_0024ozA = E_STATE.E_STOP;
 		}
 	}
 
 	protected override void OnTick()
 	{
-		switch (_0024QYA)
+		switch (_0024ozA)
 		{
 		case E_STATE.E_NORMAL:
-			if (_0024PYA > 60f)
+			if (_0024nzA > 60f)
 			{
-				_0024PYA = 0f;
+				_0024nzA = 0f;
 				if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 				{
 					Debug.Log("[VersionCheck] SendVersionSyncReq");
@@ -65,78 +65,78 @@ public class VersionCheckTask : Task
 			}
 			else
 			{
-				_0024PYA += Time.deltaTime;
+				_0024nzA += Time.deltaTime;
 			}
 			break;
 		}
 		base.OnTick();
 	}
 
-	private void _0024Iqb()
+	private void _0024qQb()
 	{
-		if (_0024rYA)
+		if (_0024OzA)
 		{
 			return;
 		}
-		_0024rYA = true;
+		_0024OzA = true;
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected += () =>
 		{
-			_0024iqb();
+			_0024PQb();
 		};
 		GameManager.Instance.PlayerContext.EventOnGameServerNetworkError += () =>
 		{
-			_0024iqb();
+			_0024PQb();
 		};
-		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).EventOnVersionSyncAck += (string text) =>
+		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).EventOnVersionSyncAck += (string p1) =>
 		{
-			if (!text.Equals(VersionHelper.GetVersion()))
+			if (!p1.Equals(VersionHelper.GetVersion()))
 			{
-				Debug.LogWarning("[VersionCheck] Server: " + text + "Client: " + VersionHelper.GetVersion());
+				Debug.LogWarning("[VersionCheck] Server: " + p1 + "Client: " + VersionHelper.GetVersion());
 				CommonUtility.ShowErrorCodeMessageBox(-24, Application.Quit);
 			}
 		};
 	}
 
-	private void _0024jqb()
+	private void _0024QQb()
 	{
-		if (!_0024rYA)
+		if (!_0024OzA)
 		{
 			return;
 		}
-		_0024rYA = false;
+		_0024OzA = false;
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected -= () =>
 		{
-			_0024iqb();
+			_0024PQb();
 		};
 		GameManager.Instance.PlayerContext.EventOnGameServerNetworkError -= () =>
 		{
-			_0024iqb();
+			_0024PQb();
 		};
-		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).EventOnVersionSyncAck -= (string text) =>
+		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).EventOnVersionSyncAck -= (string p1) =>
 		{
-			if (!text.Equals(VersionHelper.GetVersion()))
+			if (!p1.Equals(VersionHelper.GetVersion()))
 			{
-				Debug.LogWarning("[VersionCheck] Server: " + text + "Client: " + VersionHelper.GetVersion());
+				Debug.LogWarning("[VersionCheck] Server: " + p1 + "Client: " + VersionHelper.GetVersion());
 				CommonUtility.ShowErrorCodeMessageBox(-24, Application.Quit);
 			}
 		};
 	}
 
-	private void _0024Jqb()
+	private void _0024rQb()
 	{
-		_0024iqb();
+		_0024PQb();
 	}
 
-	private void _0024kqb()
+	private void _0024RQb()
 	{
-		_0024iqb();
+		_0024PQb();
 	}
 
-	private void _0024Kqb(string _1)
+	private void _0024sQb(string p1)
 	{
-		if (!_1.Equals(VersionHelper.GetVersion()))
+		if (!p1.Equals(VersionHelper.GetVersion()))
 		{
-			Debug.LogWarning("[VersionCheck] Server: " + _1 + "Client: " + VersionHelper.GetVersion());
+			Debug.LogWarning("[VersionCheck] Server: " + p1 + "Client: " + VersionHelper.GetVersion());
 			CommonUtility.ShowErrorCodeMessageBox(-24, Application.Quit);
 		}
 	}

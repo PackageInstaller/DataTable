@@ -14,10 +14,10 @@ public class EnhanceScrollViewDragController : MonoBehaviour
 
 	private bool dragStart;
 
-	public void SetTargetCameraAndMask(Camera _1, int _1)
+	public void SetTargetCameraAndMask(Camera p1, int p2)
 	{
-		targetCamera = _1;
-		rayCastMask = _1;
+		targetCamera = p1;
+		rayCastMask = p2;
 	}
 
 	private void Update()
@@ -87,9 +87,9 @@ public class EnhanceScrollViewDragController : MonoBehaviour
 		}
 	}
 
-	public GameObject RayCast(Camera _1, Vector3 _1)
+	public GameObject RayCast(Camera p1, Vector3 p2)
 	{
-		Vector3 vector = _1.ScreenToViewportPoint(_1);
+		Vector3 vector = p1.ScreenToViewportPoint(p2);
 		if (float.IsNaN(vector.x) || float.IsNaN(vector.y))
 		{
 			return null;
@@ -98,7 +98,7 @@ public class EnhanceScrollViewDragController : MonoBehaviour
 		{
 			return null;
 		}
-		Ray ray = _1.ScreenPointToRay(_1);
+		Ray ray = p1.ScreenPointToRay(p2);
 		float maxDistance = 100f;
 		RaycastHit[] array = Physics.RaycastAll(ray, maxDistance, rayCastMask);
 		if (array.Length != 0)

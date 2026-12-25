@@ -11,10 +11,10 @@ public class CloudGalleryBattleFinishReqNetTask : NetWorkTaskBase<CloudGalleryBa
 
 	public CloudGalleryBattleFinishAck m_ack;
 
-	public CloudGalleryBattleFinishReqNetTask(int _1, BattleRecord _1)
+	public CloudGalleryBattleFinishReqNetTask(int p1, BattleRecord p2)
 	{
-		m_levelId = _1;
-		m_battleRecord = _1;
+		m_levelId = p1;
+		m_battleRecord = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -35,10 +35,10 @@ public class CloudGalleryBattleFinishReqNetTask : NetWorkTaskBase<CloudGalleryBa
 		return GameStaticVar.playerContext.SendCloudGalleryBattleFinishReq(m_levelId, m_battleRecord);
 	}
 
-	protected void OnNetWorkAck(int _1, int _1, CloudGalleryBattleFinishAck _1)
+	protected void OnNetWorkAck(int p1, int p2, CloudGalleryBattleFinishAck p3)
 	{
-		Result = _1;
-		m_ack = _1;
+		Result = p1;
+		m_ack = p3;
 		OnTransactionComplete();
 	}
 }

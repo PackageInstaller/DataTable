@@ -63,48 +63,48 @@ public class ResonanceDecomposePanelUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemObj.SetActiveSafely(_1: false);
+		m_itemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_itemObj);
 		GameObjectUtility.AddControllerToGameObject<ResonancePieceItemUIController>(m_itemObj);
 		m_easyPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("HeroPiece" != _1))
+		if (!("HeroPiece" != p1))
 		{
-			ResonancePieceItemUIController component = _1.GetComponent<ResonancePieceItemUIController>();
+			ResonancePieceItemUIController component = p2.GetComponent<ResonancePieceItemUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnItemFill);
 			component.EventOnButtonClick += OnItemClick;
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(List<BagItem> _1, List<BagItem> _1, int _1, int _1, bool _1)
+	public void UpdatePanel(List<BagItem> p1, List<BagItem> p2, int p3, int p4, bool p5)
 	{
-		m_itemList = _1;
-		m_selectItemList = _1;
+		m_itemList = p1;
+		m_selectItemList = p2;
 		m_scrollView.totalCount = m_itemList.Count;
-		m_scrollView.RefillCells((!_1) ? m_scrollView.StartItemIndex : 0, _1);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		m_scrollView.RefillCells((!p5) ? m_scrollView.StartItemIndex : 0, p5);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p3);
 		if (configDataItemInfo != null)
 		{
 			m_itemImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		}
-		m_itemValueText.SetTextSafely(_1);
+		m_itemValueText.SetTextSafely(p4);
 		m_decomposeButtonStateCtrl.SetToUIStateExtra((m_selectItemList.Count > 0) ? "Normal" : "Grey");
 		m_allSelectButtonStateCtrl.SetToUIStateExtra((m_selectItemList.Count != m_itemList.Count) ? "Normal" : "Grey");
 	}
 
-	private void OnItemFill(UIControllerBase _1)
+	private void OnItemFill(UIControllerBase p1)
 	{
-		ResonancePieceItemUIController resonancePieceItemUIController = _1 as ResonancePieceItemUIController;
+		ResonancePieceItemUIController resonancePieceItemUIController = p1 as ResonancePieceItemUIController;
 		if (!(resonancePieceItemUIController == null) && resonancePieceItemUIController.GetIndex() < m_itemList.Count)
 		{
 			BagItem bagItem = m_itemList.get_Item(resonancePieceItemUIController.GetIndex());
@@ -112,11 +112,11 @@ public class ResonanceDecomposePanelUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemClick(BagItem _1)
+	private void OnItemClick(BagItem p1)
 	{
 		if (EventOnItemClick != null)
 		{
-			EventOnItemClick(_1);
+			EventOnItemClick(p1);
 		}
 	}
 }

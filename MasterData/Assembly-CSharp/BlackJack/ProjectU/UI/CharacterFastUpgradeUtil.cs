@@ -7,16 +7,16 @@ namespace BlackJack.ProjectU.UI;
 
 public static class CharacterFastUpgradeUtil
 {
-	public static bool CanShowFastUpgradeBtn(int _1, bool _1 = false)
+	public static bool CanShowFastUpgradeBtn(int p1, bool p2 = false)
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterFastUpgrage, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterFastUpgrage, p2))
 		{
 			return false;
 		}
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-		if (IsFastUpgradeMax(_1))
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
+		if (IsFastUpgradeMax(p1))
 		{
-			if (_1)
+			if (p2)
 			{
 				TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_CharFastUpgradeTipFull.GetString(), (configDataCharacterInfo != null) ? configDataCharacterInfo.Name : string.Empty));
 			}
@@ -25,32 +25,32 @@ public static class CharacterFastUpgradeUtil
 		return true;
 	}
 
-	public static bool CanOpenFastUpgrade(int _1, bool _1 = false)
+	public static bool CanOpenFastUpgrade(int p1, bool p2 = false)
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterFastUpgrage, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterFastUpgrage, p2))
 		{
 			return false;
 		}
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-		if (IsFastUpgradeMax(_1))
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
+		if (IsFastUpgradeMax(p1))
 		{
-			if (_1)
+			if (p2)
 			{
 				TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_CharFastUpgradeTipFull.GetString(), (configDataCharacterInfo != null) ? configDataCharacterInfo.Name : string.Empty));
 			}
 			return false;
 		}
-		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024snD(p1) is StaticActor staticActor))
 		{
-			Debug.LogErrorFormat("CanOpenFastUpgrade error, can not find actor with charId {0}", _1);
-			if (_1)
+			Debug.LogErrorFormat("CanOpenFastUpgrade error, can not find actor with charId {0}", p1);
+			if (p2)
 			{
 				TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_CharFastUpgradeTipFull.GetString(), (configDataCharacterInfo != null) ? configDataCharacterInfo.Name : string.Empty));
 			}
 			return false;
 		}
-		InnerForceRefinedInfo innerForceRefinedInfo = staticActor._0024bmd();
-		if (innerForceRefinedInfo != null && !innerForceRefinedInfo._0024ejb())
+		InnerForceRefinedInfo innerForceRefinedInfo = staticActor._0024dnd();
+		if (innerForceRefinedInfo != null && !innerForceRefinedInfo._0024kJb())
 		{
 			CommonUtility.ShowErrorCodeStringInfo(11100);
 			return false;
@@ -58,20 +58,20 @@ public static class CharacterFastUpgradeUtil
 		return true;
 	}
 
-	public static bool IsFastUpgradeMax(int _1)
+	public static bool IsFastUpgradeMax(int p1)
 	{
-		if (_1 == 199999999)
+		if (p1 == 199999999)
 		{
 			return true;
 		}
-		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor))
+		if (!(GameStaticVar.gamePlayer._0024snD(p1) is StaticActor))
 		{
-			Debug.LogErrorFormat("IsFastUpgradeMax error, can not find actor with charId {0}", _1);
+			Debug.LogErrorFormat("IsFastUpgradeMax error, can not find actor with charId {0}", p1);
 			return true;
 		}
-		GameStaticVar.gamePlayer._0024BnD(_1, out var _, out var _3);
-		GameStaticVar.gamePlayer._0024CnD(_1, _3, out var _4);
-		if (_4 == null || !_4._0024Hgb())
+		GameStaticVar.gamePlayer._0024DoD(p1, out var _, out var p3);
+		GameStaticVar.gamePlayer._0024EoD(p1, p3, out var p4);
+		if (p4 == null || !p4._0024NGb())
 		{
 			return true;
 		}

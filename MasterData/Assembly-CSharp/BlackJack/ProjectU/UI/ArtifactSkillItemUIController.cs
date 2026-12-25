@@ -34,21 +34,21 @@ public sealed class ArtifactSkillItemUIController : UIControllerBase
 	[AutoBind("./Scroll/ViewPort/Content/Text/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_descText;
 
-	public void ShowItem(int _1, ConfigDataDivineWeaponEnhanceUnitLevelInfo _1)
+	public void ShowItem(int p1, ConfigDataDivineWeaponEnhanceUnitLevelInfo p2)
 	{
-		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024snD(p1) is StaticActor staticActor))
 		{
 			Debug.LogError("in ShowItem, staticActor is null!");
 			return;
 		}
-		int num = staticActor._0024coC();
-		m_stateCtrl.SetToUIStateExtra((num == _1.Level) ? "Selected" : "Normal");
+		int num = staticActor._0024ApC();
+		m_stateCtrl.SetToUIStateExtra((num == p2.Level) ? "Selected" : "Normal");
 		m_slotBig.SetToUIStateExtra((num > 0) ? "Normal" : "Gray");
-		m_soulImage.sprite = AssetUtility.GetSprite(_1.Icon);
-		m_soulImageGray.sprite = AssetUtility.GetSprite(_1.Icon);
-		m_descText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
-		m_valueText.text = UIUtility.GetChineseNumbers(_1.Level);
-		m_titleText.text = ConfigDataUtils._0024MGb(_1.UnlockDescStrKey);
+		m_soulImage.sprite = AssetUtility.GetSprite(p2.Icon);
+		m_soulImageGray.sprite = AssetUtility.GetSprite(p2.Icon);
+		m_descText.text = ConfigDataUtils._0024Shb(p2.DescStrKey);
+		m_valueText.text = UIUtility.GetChineseNumbers(p2.Level);
+		m_titleText.text = ConfigDataUtils._0024Shb(p2.UnlockDescStrKey);
 	}
 
 	protected override void OnBindFiledsCompleted()

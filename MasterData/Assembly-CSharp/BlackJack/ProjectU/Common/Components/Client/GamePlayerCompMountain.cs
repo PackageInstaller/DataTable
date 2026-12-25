@@ -7,14 +7,14 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompMountain : GamePlayerCompMountainBase, IGamePlayerCompMountain, IGamePlayerCompMountainBase, IGamePlayerComp, IGamePlayerMountainBase, IGamePlayerMountain
 {
-	private IGamePlayerCompBattle _0024UDb;
+	private IGamePlayerCompBattle _0024seb;
 
-	private IGamePlayerCompBag _0024vDb;
+	private IGamePlayerCompBag _0024Seb;
 
-	private IMountainDataContainer _0024VDb;
+	private IMountainDataContainer _0024teb;
 
-	public GamePlayerCompMountain(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompMountain(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -24,143 +24,143 @@ public class GamePlayerCompMountain : GamePlayerCompMountainBase, IGamePlayerCom
 		{
 			return false;
 		}
-		_0024VDb = m_dcBase as IMountainDataContainer;
-		_0024UDb = _0024fQB()._0024ypD<IGamePlayerCompBattle>("Battle");
-		_0024vDb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
+		_0024teb = m_dcBase as IMountainDataContainer;
+		_0024seb = _0024NrB()._0024aQD<IGamePlayerCompBattle>("Battle");
+		_0024Seb = _0024NrB()._0024aQD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public void _0024Jyd(int _1, DateTime _1, Queue<MountainBattleNodeInfo> _1, Queue<MountainEventNodeInfo> _1)
+	public void _0024Lzd(int p1, DateTime p2, Queue<MountainBattleNodeInfo> p3, Queue<MountainEventNodeInfo> p4)
 	{
-		if (_0024ZCc())
+		if (_0024NDc())
 		{
-			_0024lie();
+			_0024aJe();
 		}
 		List<MountainNodeInfo> list = new List<MountainNodeInfo>();
-		foreach (ConfigDataMountainChapterInfo chapter in ConfigDataLoader.Instance.GetConfigDataMountainInfo(_1).Chapters)
+		foreach (ConfigDataMountainChapterInfo chapter in ConfigDataLoader.Instance.GetConfigDataMountainInfo(p1).Chapters)
 		{
 			foreach (ConfigMountainNodeInfo node in chapter.Nodes)
 			{
 				switch (node.NodeType)
 				{
 				case MountainNodeType.MountainNodeType_Battle:
-					list.Add(_1.Dequeue());
+					list.Add(p3.Dequeue());
 					break;
 				case MountainNodeType.MountainNodeType_Event:
-					list.Add(_1.Dequeue());
+					list.Add(p4.Dequeue());
 					break;
 				}
 			}
 		}
-		_0024yCc(_1, _1, list);
+		_0024mDc(p1, p2, list);
 	}
 
-	public int _0024kyd()
+	public int _0024mzd()
 	{
-		return m_dcBase._0024bCE();
+		return m_dcBase._0024RDE();
 	}
 
-	public MountainCurrentNodeState _0024Kyd()
+	public MountainCurrentNodeState _0024Mzd()
 	{
-		MountainCurrentNodeState mountainCurrentNodeState = new MountainCurrentNodeState(m_dcBase._0024bCE());
-		mountainCurrentNodeState.NodeInfo = m_dcBase._0024iCE();
-		mountainCurrentNodeState.NodeSelectIndex = m_dcBase._0024CCE();
-		mountainCurrentNodeState.ShopBoughtIndexes.AddRange(m_dcBase._0024GCE());
-		mountainCurrentNodeState.CurBattleUseArtifact = m_dcBase._0024FCE();
-		mountainCurrentNodeState.DialogNodeSelectIndex = m_dcBase._0024DCE();
-		mountainCurrentNodeState.BattleIsAngry = m_dcBase._0024ECE();
+		MountainCurrentNodeState mountainCurrentNodeState = new MountainCurrentNodeState(m_dcBase._0024RDE());
+		mountainCurrentNodeState.NodeInfo = m_dcBase._0024YDE();
+		mountainCurrentNodeState.NodeSelectIndex = m_dcBase._0024tDE();
+		mountainCurrentNodeState.ShopBoughtIndexes.AddRange(m_dcBase._0024xDE());
+		mountainCurrentNodeState.CurBattleUseArtifact = m_dcBase._0024wDE();
+		mountainCurrentNodeState.DialogNodeSelectIndex = m_dcBase._0024uDE();
+		mountainCurrentNodeState.BattleIsAngry = m_dcBase._0024vDE();
 		return mountainCurrentNodeState;
 	}
 
-	public Dictionary<int, int> _0024lyd()
+	public Dictionary<int, int> _0024nzd()
 	{
-		return m_dcBase._0024mCE();
+		return m_dcBase._0024CeE();
 	}
 
-	public MountainSeasonStatisticsInfo _0024Lyd()
+	public MountainSeasonStatisticsInfo _0024Nzd()
 	{
 		MountainSeasonStatisticsInfo mountainSeasonStatisticsInfo = new MountainSeasonStatisticsInfo();
-		mountainSeasonStatisticsInfo.CharDeadTimes = m_dcBase._0024nCE();
-		mountainSeasonStatisticsInfo.ArtifactKinds = m_dcBase._0024qCE().Count;
-		mountainSeasonStatisticsInfo.GotRewards.AddRange(m_dcBase._0024KCE());
-		mountainSeasonStatisticsInfo.KillEnemyCount = m_dcBase._0024pCE();
-		mountainSeasonStatisticsInfo.ManualBattleTimes = m_dcBase._0024oCE();
-		mountainSeasonStatisticsInfo.ShopBuyTimes = m_dcBase._0024tCE();
+		mountainSeasonStatisticsInfo.CharDeadTimes = m_dcBase._0024DeE();
+		mountainSeasonStatisticsInfo.ArtifactKinds = m_dcBase._0024GeE().Count;
+		mountainSeasonStatisticsInfo.GotRewards.AddRange(m_dcBase._0024beE());
+		mountainSeasonStatisticsInfo.KillEnemyCount = m_dcBase._0024FeE();
+		mountainSeasonStatisticsInfo.ManualBattleTimes = m_dcBase._0024EeE();
+		mountainSeasonStatisticsInfo.ShopBuyTimes = m_dcBase._0024JeE();
 		mountainSeasonStatisticsInfo.BeforeExchangeItems.AddRange(m_beforeExchangeItems);
 		mountainSeasonStatisticsInfo.AfterExchangeItems.AddRange(m_afterExchangeItems);
 		return mountainSeasonStatisticsInfo;
 	}
 
-	public List<MountainNodeInfo> _0024myd()
+	public List<MountainNodeInfo> _0024ozd()
 	{
-		return _0024VDb._0024ICE();
+		return _0024teb._0024zDE();
 	}
 
-	public int _0024Iyd()
+	public int _0024Kzd()
 	{
-		return m_dcBase._0024zcE();
+		return m_dcBase._0024PDE();
 	}
 
-	public void _0024jyd(bool _1, List<BagItem> _1, List<BagItem> _1, BattleRecord _1)
+	public void _0024lzd(bool p1, List<BagItem> p2, List<BagItem> p3, BattleRecord p4)
 	{
-		BattleResultStatInfo battleResultStatInfo = _0024UDb._0024OTd();
-		string key = m_compBasicBase._0024ojD();
+		BattleResultStatInfo battleResultStatInfo = _0024seb._0024QUd();
+		string key = m_compBasicBase._0024qkD();
 		List<int> value = null;
-		List<int> list = null;
-		IEnumerable<int> enumerable = null;
-		if (_1)
+		List<int> p5 = null;
+		IEnumerable<int> p6 = null;
+		if (p1)
 		{
-			list = battleResultStatInfo.m_attackerKillEnemyList;
-			enumerable = battleResultStatInfo.m_deadAttackerCharIds;
+			p5 = battleResultStatInfo.m_attackerKillEnemyList;
+			p6 = battleResultStatInfo.m_deadAttackerCharIds;
 			battleResultStatInfo.m_userId2FormationCharIds.TryGetValue(key, out value);
 		}
-		_0024YCc(_1, value, list, enumerable, _1, battleResultStatInfo.m_battleTurnCount);
-		if (_0024Kie())
+		_0024MDc(p1, value, p5, p6, p2, battleResultStatInfo.m_battleTurnCount);
+		if (_0024Zje())
 		{
-			_0024jie();
-			m_afterExchangeItems.AddRange(_1);
+			_0024yje();
+			m_afterExchangeItems.AddRange(p3);
 		}
-		if (_1)
+		if (p1)
 		{
-			_0024UDb._0024Ckd(BattleType.BattleType_Mountain, _1, battleResultStatInfo._0024MEb());
+			_0024seb._0024Eld(BattleType.BattleType_Mountain, p4, battleResultStatInfo._0024Sfb());
 		}
 	}
 
-	public MountainSeasonState _0024Myd()
+	public MountainSeasonState _0024Ozd()
 	{
-		if (m_compOldWorldClassic._0024AIe(GameFunctionType.GameFunctionType_Mountain))
+		if (m_compOldWorldClassic._0024PJe(GameFunctionType.GameFunctionType_Mountain))
 		{
-			int num = m_dcBase._0024zcE();
-			List<MountainNodeInfo> list = m_dcBase._0024ICE();
+			int num = m_dcBase._0024PDE();
+			List<MountainNodeInfo> list = m_dcBase._0024zDE();
 			if (num == 0 || list.Count == 0)
 			{
 				return MountainSeasonState.Completed;
 			}
-			if (!_0024Kie())
+			if (!_0024Zje())
 			{
 				return MountainSeasonState.Working;
 			}
 			return MountainSeasonState.Completed;
 		}
-		if (m_dcBase._0024zcE() == 0 || _0024ZCc())
+		if (m_dcBase._0024PDE() == 0 || _0024NDc())
 		{
 			return MountainSeasonState.NotStart;
 		}
-		if (_0024Kie())
+		if (_0024Zje())
 		{
 			return MountainSeasonState.Completed;
 		}
 		return MountainSeasonState.Working;
 	}
 
-	public int _0024nyd()
+	public int _0024pzd()
 	{
-		return _0024VDb._0024VCE();
+		return _0024teb._0024meE();
 	}
 
-	public void _0024Nyd(int _1, List<BagItem> _1)
+	public void _0024Pzd(int p1, List<BagItem> p2)
 	{
-		_0024vDb._0024Ptd(_1);
-		_0024Bdc(_1, _1);
+		_0024Seb._0024Rud(p2);
+		_0024PDc(p1, p2);
 	}
 }

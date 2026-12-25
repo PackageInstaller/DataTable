@@ -8,54 +8,54 @@ public struct Line3
 
 	public Vector3D Direction;
 
-	public Line3(ref Vector3D _1, ref Vector3D _1)
+	public Line3(ref Vector3D p1, ref Vector3D p2)
 	{
-		Center = _1;
-		Direction = _1;
+		Center = p1;
+		Direction = p2;
 	}
 
-	public Line3(Vector3D _1, Vector3D _1)
+	public Line3(Vector3D p1, Vector3D p2)
 	{
-		Center = _1;
-		Direction = _1;
+		Center = p1;
+		Direction = p2;
 	}
 
-	public static Line3 CreateFromTwoPoints(ref Vector3D _1, ref Vector3D _1)
+	public static Line3 CreateFromTwoPoints(ref Vector3D p1, ref Vector3D p2)
 	{
 		Line3 result = default;
-		result.Center = _1;
-		result.Direction = (_1 - _1).normalized;
+		result.Center = p1;
+		result.Direction = (p2 - p1).normalized;
 		return result;
 	}
 
-	public static Line3 CreateFromTwoPoints(Vector3D _1, Vector3D _1)
+	public static Line3 CreateFromTwoPoints(Vector3D p1, Vector3D p2)
 	{
 		Line3 result = default;
-		result.Center = _1;
-		result.Direction = (_1 - _1).normalized;
+		result.Center = p1;
+		result.Direction = (p2 - p1).normalized;
 		return result;
 	}
 
-	public Vector3D Eval(double _1)
+	public Vector3D Eval(double p1)
 	{
-		return Center + Direction * _1;
+		return Center + Direction * p1;
 	}
 
-	public double DistanceTo(Vector3D _1)
+	public double DistanceTo(Vector3D p1)
 	{
-		return Distance.Point3Line3(ref _1, ref this);
+		return Distance.Point3Line3(ref p1, ref this);
 	}
 
-	public Vector3D Project(Vector3D _1)
+	public Vector3D Project(Vector3D p1)
 	{
-		Distance.SqrPoint3Line3(ref _1, ref this, out var _2);
-		return _2;
+		Distance.SqrPoint3Line3(ref p1, ref this, out var p2);
+		return p2;
 	}
 
-	public double AngleBetweenTwoLines(Line3 _1, bool _1 = false)
+	public double AngleBetweenTwoLines(Line3 p1, bool p2 = false)
 	{
-		double num = System.Math.Acos(Direction.Dot(_1.Direction));
-		if (_1 && num > System.Math.PI / 2.0)
+		double num = System.Math.Acos(Direction.Dot(p1.Direction));
+		if (p2 && num > System.Math.PI / 2.0)
 		{
 			return System.Math.PI - num;
 		}

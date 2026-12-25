@@ -126,18 +126,18 @@ public struct TraditionalCelShadingEnv
 		}
 	}
 
-	public void InitRenderList(GameObject _1, Transform[] _1)
+	public void InitRenderList(GameObject p1, Transform[] p2)
 	{
-		InitShadingEnv(_1, _1);
+		InitShadingEnv(p1, p2);
 		UpdateShadingEnv();
 		UpdatePropblocks();
 		SetRenderList();
 	}
 
-	private List<Renderer> GetRenderers(Transform[] _1)
+	private List<Renderer> GetRenderers(Transform[] p1)
 	{
 		List<Renderer> list = new List<Renderer>();
-		foreach (Transform transform in _1)
+		foreach (Transform transform in p1)
 		{
 			if (transform != null)
 			{
@@ -147,12 +147,12 @@ public struct TraditionalCelShadingEnv
 		return list;
 	}
 
-	private void InitShadingEnv(GameObject _1, Transform[] _1)
+	private void InitShadingEnv(GameObject p1, Transform[] p2)
 	{
-		m_gameObject = _1;
+		m_gameObject = p1;
 		RendererEnable = true;
 		m_needFaceAngles = false;
-		m_rendererList = GetRenderers(_1).ToArray();
+		m_rendererList = GetRenderers(p2).ToArray();
 		m_faceRenderers = new List<Renderer>();
 		m_propertyBlocks = new List<MaterialPropertyBlock>();
 		if (m_rendererList != null)
@@ -183,7 +183,7 @@ public struct TraditionalCelShadingEnv
 				}
 			}
 		}
-		m_headPose = _1.transform.FindFirstChild("HP");
+		m_headPose = p1.transform.FindFirstChild("HP");
 	}
 
 	public void UpdatePropblocks()
@@ -288,45 +288,45 @@ public struct TraditionalCelShadingEnv
 			{
 				MaterialPropertyBlock materialPropertyBlock = m_propertyBlocks.get_Item(i);
 				m_rendererList[i].GetPropertyBlock(materialPropertyBlock);
-				setBlock(m_rendererList[i], materialPropertyBlock, _1: false);
+				setBlock(m_rendererList[i], materialPropertyBlock, p3: false);
 			}
 		}
 	}
 
-	private float GetDistance(Vector3 _1, Vector3 _1)
+	private float GetDistance(Vector3 p1, Vector3 p2)
 	{
-		return Mathf.Sqrt(Mathf.Pow(_1.x - _1.x, 2f) + Mathf.Pow(_1.y - _1.y, 2f) + Mathf.Pow(_1.z - _1.z, 2f));
+		return Mathf.Sqrt(Mathf.Pow(p1.x - p2.x, 2f) + Mathf.Pow(p1.y - p2.y, 2f) + Mathf.Pow(p1.z - p2.z, 2f));
 	}
 
-	private float GetMaxDistance(Bounds _1, Vector3 _1)
+	private float GetMaxDistance(Bounds p1, Vector3 p2)
 	{
-		Vector3 center = _1.center;
-		Vector3 extents = _1.extents;
-		Vector3 vector = new Vector3(center.x - extents.x, center.y - extents.y, center.z - extents.z);
-		Vector3 vector2 = new Vector3(center.x - extents.x, center.y - extents.y, center.z + extents.z);
-		Vector3 vector3 = new Vector3(center.x - extents.x, center.y + extents.y, center.z - extents.z);
-		Vector3 vector4 = new Vector3(center.x - extents.x, center.y + extents.y, center.z + extents.z);
-		Vector3 vector5 = new Vector3(center.x + extents.x, center.y - extents.y, center.z - extents.z);
-		Vector3 vector6 = new Vector3(center.x + extents.x, center.y - extents.y, center.z + extents.z);
-		Vector3 vector7 = new Vector3(center.x + extents.x, center.y + extents.y, center.z - extents.z);
-		Vector3 vector8 = new Vector3(center.x + extents.x, center.y + extents.y, center.z + extents.z);
+		Vector3 center = p1.center;
+		Vector3 extents = p1.extents;
+		Vector3 p3 = new Vector3(center.x - extents.x, center.y - extents.y, center.z - extents.z);
+		Vector3 p4 = new Vector3(center.x - extents.x, center.y - extents.y, center.z + extents.z);
+		Vector3 p5 = new Vector3(center.x - extents.x, center.y + extents.y, center.z - extents.z);
+		Vector3 p6 = new Vector3(center.x - extents.x, center.y + extents.y, center.z + extents.z);
+		Vector3 p7 = new Vector3(center.x + extents.x, center.y - extents.y, center.z - extents.z);
+		Vector3 p8 = new Vector3(center.x + extents.x, center.y - extents.y, center.z + extents.z);
+		Vector3 p9 = new Vector3(center.x + extents.x, center.y + extents.y, center.z - extents.z);
+		Vector3 p10 = new Vector3(center.x + extents.x, center.y + extents.y, center.z + extents.z);
 		float b = 0f;
-		b = Mathf.Max(GetDistance(_1, vector), b);
-		b = Mathf.Max(GetDistance(_1, vector2), b);
-		b = Mathf.Max(GetDistance(_1, vector3), b);
-		b = Mathf.Max(GetDistance(_1, vector4), b);
-		b = Mathf.Max(GetDistance(_1, vector5), b);
-		b = Mathf.Max(GetDistance(_1, vector6), b);
-		b = Mathf.Max(GetDistance(_1, vector7), b);
-		return Mathf.Max(GetDistance(_1, vector8), b);
+		b = Mathf.Max(GetDistance(p2, p3), b);
+		b = Mathf.Max(GetDistance(p2, p4), b);
+		b = Mathf.Max(GetDistance(p2, p5), b);
+		b = Mathf.Max(GetDistance(p2, p6), b);
+		b = Mathf.Max(GetDistance(p2, p7), b);
+		b = Mathf.Max(GetDistance(p2, p8), b);
+		b = Mathf.Max(GetDistance(p2, p9), b);
+		return Mathf.Max(GetDistance(p2, p10), b);
 	}
 
-	private void setBlock(Renderer _1, MaterialPropertyBlock _1, bool _1)
+	private void setBlock(Renderer p1, MaterialPropertyBlock p2, bool p3)
 	{
 		Vector3 position = m_gameObject.transform.position;
 		TraditionalCelEnv shadingEnvFor = TraditionalCelEnv.GetShadingEnvFor(m_gameObject);
 		TraditionalCelPointLight mostSignificantAt = TraditionalCelPointLight.GetMostSignificantAt(position);
-		GatherShadingContext(shadingEnvFor, _1);
+		GatherShadingContext(shadingEnvFor, p3);
 		if ((bool)shadingEnvFor)
 		{
 			Bounds bounds = m_context.bounds;
@@ -334,23 +334,23 @@ public struct TraditionalCelShadingEnv
 			{
 				float x = Mathf.Sqrt(bounds.SqrDistance(mostSignificantAt.gameObject.transform.position));
 				float maxDistance = GetMaxDistance(bounds, mostSignificantAt.gameObject.transform.position);
-				_1.SetVector(ShaderPropCache.gradientParam, new Vector4(x, maxDistance, 0f, 0f));
+				p2.SetVector(ShaderPropCache.gradientParam, new Vector4(x, maxDistance, 0f, 0f));
 			}
-			_1.SetVector(ShaderPropCache.lightDir, -m_context.lightIncomingDir);
+			p2.SetVector(ShaderPropCache.lightDir, -m_context.lightIncomingDir);
 			_ = shadingEnvFor.workingCharacterLightProfile;
 			if ((bool)mostSignificantAt)
 			{
 				mostSignificantAt.SetParam(shadingEnvFor.pointLightAttenuationMax, shadingEnvFor.pointLightDynamicIntensityMax, shadingEnvFor.pointLightDynamicIntensityMin, shadingEnvFor.pointLightExtraSaturate);
 				if (mostSignificantAt.pointLightMode == TraditionalCelPointLightMode.Gradient)
 				{
-					_1.SetTexture(ShaderPropCache.pointLightGradientTex, mostSignificantAt.GradientTex);
+					p2.SetTexture(ShaderPropCache.pointLightGradientTex, mostSignificantAt.GradientTex);
 				}
 				else if (mostSignificantAt.pointLightMode == TraditionalCelPointLightMode.GradientDark)
 				{
-					_1.SetTexture(ShaderPropCache.pointLightDarkGradientTex, mostSignificantAt.DarkGradientTex);
-					_1.SetTexture(ShaderPropCache.pointLightDarkFaceGradientTex, mostSignificantAt.faceDarkGradientTex);
+					p2.SetTexture(ShaderPropCache.pointLightDarkGradientTex, mostSignificantAt.DarkGradientTex);
+					p2.SetTexture(ShaderPropCache.pointLightDarkFaceGradientTex, mostSignificantAt.faceDarkGradientTex);
 				}
-				_1.SetFloat(ShaderPropCache.pointLightDarkLightFactor, mostSignificantAt.darkLightFactor);
+				p2.SetFloat(ShaderPropCache.pointLightDarkLightFactor, mostSignificantAt.darkLightFactor);
 			}
 			if (m_needFaceAngles)
 			{
@@ -371,9 +371,9 @@ public struct TraditionalCelShadingEnv
 					vector = vector2 / magnitude * num + (1f - num) * vector;
 					vector.Normalize();
 				}
-				Vector3 vector3 = -m_context.headForward;
+				Vector3 p4 = -m_context.headForward;
 				float num2;
-				for (num2 = YawAngleFromTo(vector3, vector); num2 < 0f; num2++)
+				for (num2 = YawAngleFromTo(p4, vector); num2 < 0f; num2++)
 				{
 				}
 				while (num2 > 1f)
@@ -381,26 +381,26 @@ public struct TraditionalCelShadingEnv
 					num2--;
 				}
 				float num3;
-				for (num3 = PitchAngleFromTo(vector3, vector); num3 < 0f; num3++)
+				for (num3 = PitchAngleFromTo(p4, vector); num3 < 0f; num3++)
 				{
 				}
 				while (num3 > 1f)
 				{
 					num3--;
 				}
-				_1.SetVector(ShaderPropCache.faceLightAngle, new Vector4(num2, num3, 0f, 0f));
+				p2.SetVector(ShaderPropCache.faceLightAngle, new Vector4(num2, num3, 0f, 0f));
 			}
 			if ((bool)mostSignificantAt)
 			{
-				_1.SetColor(ShaderPropCache.pointLightColor, mostSignificantAt.lightColor);
-				_1.SetVector(ShaderPropCache.pointLightWorldPos, mostSignificantAt.transform.position);
-				_1.SetVector(ShaderPropCache.pointLightParams, new Vector4(0f, 0f, mostSignificantAt.range, mostSignificantAt.falloff));
-				_1.SetVector(ShaderPropCache.pointLightParams1, new Vector4(mostSignificantAt.dynamicIntensityMin, mostSignificantAt.dynamicIntensityMax, mostSignificantAt.attenuationMax, 0f));
+				p2.SetColor(ShaderPropCache.pointLightColor, mostSignificantAt.lightColor);
+				p2.SetVector(ShaderPropCache.pointLightWorldPos, mostSignificantAt.transform.position);
+				p2.SetVector(ShaderPropCache.pointLightParams, new Vector4(0f, 0f, mostSignificantAt.range, mostSignificantAt.falloff));
+				p2.SetVector(ShaderPropCache.pointLightParams1, new Vector4(mostSignificantAt.dynamicIntensityMin, mostSignificantAt.dynamicIntensityMax, mostSignificantAt.attenuationMax, 0f));
 			}
 			else
 			{
-				_1.SetVector(ShaderPropCache.pointLightParams, new Vector4(0f, 0f, 0f, 0f));
-				_1.SetVector(ShaderPropCache.pointLightParams1, new Vector4(0f, 0f, 0f, 0f));
+				p2.SetVector(ShaderPropCache.pointLightParams, new Vector4(0f, 0f, 0f, 0f));
+				p2.SetVector(ShaderPropCache.pointLightParams1, new Vector4(0f, 0f, 0f, 0f));
 			}
 		}
 		else
@@ -409,11 +409,11 @@ public struct TraditionalCelShadingEnv
 		}
 	}
 
-	private void GatherShadingContext(TraditionalCelEnv _1, bool _1)
+	private void GatherShadingContext(TraditionalCelEnv p1, bool p2)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			m_context.lightIncomingDir = (_1 ? _1.GetFaceLight() : _1.characterLightDir);
+			m_context.lightIncomingDir = (p2 ? p1.GetFaceLight() : p1.characterLightDir);
 		}
 		Bounds bounds = default;
 		Bounds bounds2 = default;
@@ -469,13 +469,13 @@ public struct TraditionalCelShadingEnv
 		}
 	}
 
-	public bool EnableRender(bool _1, bool _1 = false)
+	public bool EnableRender(bool p1, bool p2 = false)
 	{
-		if (_1 == RendererEnable && !_1)
+		if (p1 == RendererEnable && !p2)
 		{
 			return false;
 		}
-		RendererEnable = _1;
+		RendererEnable = p1;
 		if (m_rendererList != null)
 		{
 			Renderer[] rendererList = m_rendererList;
@@ -490,9 +490,9 @@ public struct TraditionalCelShadingEnv
 		return true;
 	}
 
-	private void forEachSkinnedMeshRenderer(Action<SkinnedMeshRenderer> _1)
+	private void forEachSkinnedMeshRenderer(Action<SkinnedMeshRenderer> p1)
 	{
-		if (_1 == null || m_rendererList == null)
+		if (p1 == null || m_rendererList == null)
 		{
 			return;
 		}
@@ -504,42 +504,42 @@ public struct TraditionalCelShadingEnv
 				SkinnedMeshRenderer skinnedMeshRenderer = renderer as SkinnedMeshRenderer;
 				if (!(skinnedMeshRenderer == null))
 				{
-					_1(skinnedMeshRenderer);
+					p1(skinnedMeshRenderer);
 				}
 			}
 		}
 	}
 
-	public void EnableUpdateOffscreen(bool _1)
+	public void EnableUpdateOffscreen(bool p1)
 	{
 		forEachSkinnedMeshRenderer((SkinnedMeshRenderer skinnedMeshRenderer) =>
 		{
-			skinnedMeshRenderer.updateWhenOffscreen = _1;
+			skinnedMeshRenderer.updateWhenOffscreen = p1;
 		});
 	}
 
-	public void ChangeRendererGOLayer(int _1)
+	public void ChangeRendererGOLayer(int p1)
 	{
 		forEachSkinnedMeshRenderer((SkinnedMeshRenderer skinnedMeshRenderer) =>
 		{
-			skinnedMeshRenderer.gameObject.layer = _1;
+			skinnedMeshRenderer.gameObject.layer = p1;
 		});
 	}
 
-	private float YawAngleFromTo(Vector3 _1, Vector3 _1)
+	private float YawAngleFromTo(Vector3 p1, Vector3 p2)
 	{
-		return Mathf.Atan2(_1.x * _1.z - _1.z * _1.x, _1.x * _1.x + _1.z * _1.z) / ((float)Math.PI * 2f);
+		return Mathf.Atan2(p1.x * p2.z - p1.z * p2.x, p1.x * p2.x + p1.z * p2.z) / ((float)Math.PI * 2f);
 	}
 
-	private float PitchAngleFromTo(Vector3 _1, Vector3 _1)
+	private float PitchAngleFromTo(Vector3 p1, Vector3 p2)
 	{
-		Vector3 normalized = Vector3.Cross(_1, Vector3.up).normalized;
-		return Vector3.SignedAngle(_1, _1, normalized) / 360f;
+		Vector3 normalized = Vector3.Cross(p1, Vector3.up).normalized;
+		return Vector3.SignedAngle(p1, p2, normalized) / 360f;
 	}
 
-	public static void AutoAttachActorRenderingEnv(GameObject _1)
+	public static void AutoAttachActorRenderingEnv(GameObject p1)
 	{
-		Animator[] componentsInChildren = _1.GetComponentsInChildren<Animator>();
+		Animator[] componentsInChildren = p1.GetComponentsInChildren<Animator>();
 		foreach (Animator animator in componentsInChildren)
 		{
 			if ((bool)animator.transform.Find("fx_stand") && !animator.GetComponent<TraditionalCelRenderingSimple>())
@@ -549,9 +549,9 @@ public struct TraditionalCelShadingEnv
 		}
 	}
 
-	public static bool IsFaceRenderer(Renderer _1)
+	public static bool IsFaceRenderer(Renderer p1)
 	{
-		string text = _1.name.ToLower();
+		string text = p1.name.ToLower();
 		if (!text.Contains("face"))
 		{
 			return text.Contains("head");

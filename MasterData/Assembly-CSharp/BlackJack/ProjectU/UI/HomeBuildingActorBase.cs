@@ -22,43 +22,43 @@ public abstract class HomeBuildingActorBase : HomeActorBase, IPointerClickHandle
 
 	public ConfigDataHomeBuildingInfo BuildingCfg { get; protected set; }
 
-	public static T Create<T>(HomeBuilding _1, BuildingSlotSetting _1) where T : HomeBuildingActorBase
+	public static T Create<T>(HomeBuilding p1, BuildingSlotSetting p2) where T : HomeBuildingActorBase
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return null;
 		}
-		T val = GameObjectUtility.AddControllerToGameObject<T>(Create3DModel(Get3DModelByLevel(_1), _1));
-		val.Init(_1, _1);
+		T val = GameObjectUtility.AddControllerToGameObject<T>(Create3DModel(Get3DModelByLevel(p1), p2));
+		val.Init(p1, p2);
 		return val;
 	}
 
-	public static T Create<T>(ConfigDataHomeBuildingInfo _1, string _1, BuildingSlotSetting _1) where T : HomeBuildingActorBase
+	public static T Create<T>(ConfigDataHomeBuildingInfo p1, string p2, BuildingSlotSetting p3) where T : HomeBuildingActorBase
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p3 == null)
 		{
 			return null;
 		}
-		T val = GameObjectUtility.AddControllerToGameObject<T>(Create3DModel(_1, _1));
-		val.Init(_1, _1);
+		T val = GameObjectUtility.AddControllerToGameObject<T>(Create3DModel(p2, p3));
+		val.Init(p1, p3);
 		return val;
 	}
 
-	public static GameObject Create3DModel(string _1, BuildingSlotSetting _1)
+	public static GameObject Create3DModel(string p1, BuildingSlotSetting p2)
 	{
-		GameObject asset = AssetUtility.GetAsset<GameObject>(_1);
+		GameObject asset = AssetUtility.GetAsset<GameObject>(p1);
 		if (asset != null)
 		{
-			Debug.Log("Create3DModel " + _1);
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, _1.transform, _1: false);
+			Debug.Log("Create3DModel " + p1);
+			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, p2.transform, p3: false);
 			gameObject.transform.localPosition = Vector3.zero;
 			gameObject.name = gameObject.name.Replace("(Clone)", "");
 			return gameObject;
 		}
-		Debug.Log("Create3DModel failed! " + _1);
+		Debug.Log("Create3DModel failed! " + p1);
 		GameObject gameObject2 = new GameObject();
-		gameObject2.name = _1.GetType().Name;
-		gameObject2.transform.SetParent(_1.transform, worldPositionStays: false);
+		gameObject2.name = p2.GetType().Name;
+		gameObject2.transform.SetParent(p2.transform, worldPositionStays: false);
 		gameObject2.transform.localPosition = Vector3.zero;
 		return gameObject2;
 	}
@@ -68,33 +68,33 @@ public abstract class HomeBuildingActorBase : HomeActorBase, IPointerClickHandle
 		Object.Destroy(gameObject);
 	}
 
-	public static string Get3DModelByLevel(HomeBuilding _1)
+	public static string Get3DModelByLevel(HomeBuilding p1)
 	{
-		ConfigDataHomeBuildingInfo config = _1.GetConfig();
-		ConfigDataHomeBuildingLevelInfo levelConfInfo = config.GetLevelConfInfo(_1.Level);
+		ConfigDataHomeBuildingInfo config = p1.GetConfig();
+		ConfigDataHomeBuildingLevelInfo levelConfInfo = config.GetLevelConfInfo(p1.Level);
 		if (levelConfInfo == null)
 		{
-			Debug.LogError($"Create Building '{config.ID}' failed! not find level '{_1.Level}'");
+			Debug.LogError($"Create Building '{config.ID}' failed! not find level '{p1.Level}'");
 			return null;
 		}
-		if (!_1.IsInLevelUp())
+		if (!p1.IsInLevelUp())
 		{
 			return levelConfInfo.Model;
 		}
 		return levelConfInfo.UpgradeModel;
 	}
 
-	public void Init(HomeBuilding _1, BuildingSlotSetting _1)
+	public void Init(HomeBuilding p1, BuildingSlotSetting p2)
 	{
-		m_homeBuilding = _1;
-		Init(_1.GetConfig(), _1);
+		m_homeBuilding = p1;
+		Init(p1.GetConfig(), p2);
 	}
 
-	public void Init(ConfigDataHomeBuildingInfo _1, BuildingSlotSetting _1)
+	public void Init(ConfigDataHomeBuildingInfo p1, BuildingSlotSetting p2)
 	{
-		m_buildingSlotSetting = _1;
-		BuildingCfg = _1;
-		BuildingType = _1.BuildingType;
+		m_buildingSlotSetting = p2;
+		BuildingCfg = p1;
+		BuildingType = p1.BuildingType;
 		OnInit();
 	}
 
@@ -108,7 +108,7 @@ public abstract class HomeBuildingActorBase : HomeActorBase, IPointerClickHandle
 	{
 		if (m_praticleTransform != null)
 		{
-			Singleton<ParticleManager>.Instance._0024COb(m_praticleTransform);
+			Singleton<ParticleManager>.Instance._0024Ipb(m_praticleTransform);
 			m_praticleTransform = null;
 		}
 	}
@@ -118,7 +118,7 @@ public abstract class HomeBuildingActorBase : HomeActorBase, IPointerClickHandle
 		DeSpawnEffect();
 		if (m_homeBuilding != null && m_homeBuilding.IsInLevelUp())
 		{
-			m_praticleTransform = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+			m_praticleTransform = Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 			{
 				EfxId = 880000006,
 				Offset = new Vector3(0f, 2f, 0f),
@@ -127,21 +127,21 @@ public abstract class HomeBuildingActorBase : HomeActorBase, IPointerClickHandle
 		}
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if (m_canClick)
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_Click, BuildingType);
+			Singleton<EventManager>.Instance._0024BOb(EventID.HomeBuilding_Click, BuildingType);
 			m_canClick = false;
 		}
 	}
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
 		m_canClick = true;
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 		if (m_canClick)
 		{

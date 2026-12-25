@@ -45,13 +45,13 @@ public class AppointInfoItemHeroCtrl : UIControllerBase
 
 	public StaticActor StaticActor => m_actor;
 
-	public void UpdatePanel(StaticActor _1, bool _1)
+	public void UpdatePanel(StaticActor p1, bool p2)
 	{
-		m_actor = _1;
+		m_actor = p1;
 		UpdateHeroIcon();
 		InitHeroPro();
-		SetSelect(_1: false);
-		m_grayState.SetToUIStateExtra(_1 ? "Gray" : "None");
+		SetSelect(p1: false);
+		m_grayState.SetToUIStateExtra(p2 ? "Gray" : "None");
 	}
 
 	public void Init()
@@ -63,9 +63,9 @@ public class AppointInfoItemHeroCtrl : UIControllerBase
 		}
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_blueSelect.SetActiveSafely(_1);
+		m_blueSelect.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -76,10 +76,10 @@ public class AppointInfoItemHeroCtrl : UIControllerBase
 
 	private void UpdateHeroIcon()
 	{
-		m_heroIcon.sprite = AssetUtility.GetSprite(m_actor._0024Old().GetCharacterCircleHeadIconPath(m_actor._0024NIC()));
-		UIUtility.SetCircleRarityImgByCharId(m_actor._0024MIC(), m_actor._0024EFC(), m_heroImageBg);
-		m_nameText.text = ConfigDataUtils._0024MGb(m_actor._0024Old().NameStrKey);
-		m_levelText.text = m_actor._0024bFC().ToString();
+		m_heroIcon.sprite = AssetUtility.GetSprite(m_actor._0024Qmd().GetCharacterCircleHeadIconPath(m_actor._0024JJC()));
+		UIUtility.SetCircleRarityImgByCharId(m_actor._0024IJC(), m_actor._0024aGC(), m_heroImageBg);
+		m_nameText.text = ConfigDataUtils._0024Shb(m_actor._0024Qmd().NameStrKey);
+		m_levelText.text = m_actor._0024WgC().ToString();
 	}
 
 	private void InitHeroPro()

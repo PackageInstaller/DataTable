@@ -16,14 +16,14 @@ public class GuideActionChapterShow : GuideAction
 
 	protected override void OnHandle()
 	{
-		WorldMapUITask.Instance?.SetMapUIActive(WorldMapUITask.MapUIActiveType.EnterScenario, _1: false);
-		Singleton<EventManager>.Instance._0024VNb(EventID.EnterScenario_Show, _1: false);
+		WorldMapUITask.Instance?.SetMapUIActive(WorldMapUITask.MapUIActiveType.EnterScenario, p2: false);
+		Singleton<EventManager>.Instance._0024BOb(EventID.EnterScenario_Show, p2: false);
 		WorldMapEnterScenarioUITask.StartTask(GetParam<int>(0), End);
 	}
 
 	protected override void OnEnd()
 	{
-		WorldMapUITask.Instance?.SetMapUIActive(WorldMapUITask.MapUIActiveType.EnterScenario, _1: true);
+		WorldMapUITask.Instance?.SetMapUIActive(WorldMapUITask.MapUIActiveType.EnterScenario, p2: true);
 		base.OnEnd();
 	}
 

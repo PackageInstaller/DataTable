@@ -10,9 +10,9 @@ internal class SoulFilterPlanExportNetWork : NetWorkTaskBase
 
 	public string ExportKeys { get; private set; }
 
-	public SoulFilterPlanExportNetWork(IEnumerable<int> _1)
+	public SoulFilterPlanExportNetWork(IEnumerable<int> p1)
 	{
-		m_indexs = _1;
+		m_indexs = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -43,10 +43,10 @@ internal class SoulFilterPlanExportNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1, string _1)
+	private void OnAck(int p1, string p2)
 	{
-		Result = _1;
-		ExportKeys = _1;
+		Result = p1;
+		ExportKeys = p2;
 		OnTransactionComplete();
 	}
 }

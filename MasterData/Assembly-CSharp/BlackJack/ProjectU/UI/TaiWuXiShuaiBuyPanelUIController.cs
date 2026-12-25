@@ -56,37 +56,37 @@ internal sealed class TaiWuXiShuaiBuyPanelUIController : UIControllerBase
 	[AutoBind("./ButtonGroup/InputField", AutoBindAttribute.InitState.NotInit, false)]
 	public InputField m_inputField;
 
-	public void Refresh(int _1, ConfigDataTaiWuXiShuaiToolInfo _1, int _1, bool _1)
+	public void Refresh(int p1, ConfigDataTaiWuXiShuaiToolInfo p2, int p3, bool p4)
 	{
-		bool flag = _1 != null;
+		bool flag = p2 != null;
 		gameObject.SetActiveSafely(flag);
 		if (flag)
 		{
-			int num = Mathf.Max(1, TaiWuXiShuaiViewDataUtility.GetToolBuyMaxCount(_1, _1));
-			_1 = Mathf.Clamp(_1, 1, num);
+			int num = Mathf.Max(1, TaiWuXiShuaiViewDataUtility.GetToolBuyMaxCount(p1, p2));
+			p3 = Mathf.Clamp(p3, 1, num);
 			if (m_titleText != null)
 			{
-				m_titleText.text = _1.ToolName;
+				m_titleText.text = p2.ToolName;
 			}
 			if (m_descText != null)
 			{
-				m_descText.text = _1.ToolDesc;
+				m_descText.text = p2.ToolDesc;
 			}
 			if (m_iconImage != null)
 			{
-				m_iconImage.sprite = (string.IsNullOrEmpty(_1.ToolIcon) ? null : AssetUtility.GetSprite(_1.ToolIcon));
+				m_iconImage.sprite = (string.IsNullOrEmpty(p2.ToolIcon) ? null : AssetUtility.GetSprite(p2.ToolIcon));
 			}
 			if (m_inputField != null)
 			{
 				m_inputField.interactable = true;
-				m_inputField.text = _1.ToString();
+				m_inputField.text = p3.ToString();
 			}
 			if (m_buyText != null)
 			{
-				m_buyText.text = (_1.CostItemCount * _1).ToString();
+				m_buyText.text = (p2.CostItemCount * p3).ToString();
 			}
-			RefreshCountButtonStates(_1, num);
-			ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(_1);
+			RefreshCountButtonStates(p3, num);
+			ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(p1);
 			ConfigDataItemInfo configDataItemInfo = ((configDataTaiWuXiShuaiEntryInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataTaiWuXiShuaiEntryInfo.CurrencyItemId));
 			if (m_buyIcon != null && configDataItemInfo != null)
 			{
@@ -94,42 +94,42 @@ internal sealed class TaiWuXiShuaiBuyPanelUIController : UIControllerBase
 			}
 			if (m_buyButtonState != null)
 			{
-				m_buyButtonState.SetToUIStateExtra(_1 ? "Normal" : "Gray");
+				m_buyButtonState.SetToUIStateExtra(p4 ? "Normal" : "Gray");
 			}
 		}
 	}
 
-	private void RefreshCountButtonStates(int _1, int _1)
+	private void RefreshCountButtonStates(int p1, int p2)
 	{
-		string text = ((_1 > 1) ? "Normal" : "Gray");
-		string text2 = ((_1 < _1) ? "Normal" : "Gray");
+		string p3 = ((p1 > 1) ? "Normal" : "Gray");
+		string p4 = ((p1 < p2) ? "Normal" : "Gray");
 		if (m_minusButtonState != null)
 		{
-			m_minusButtonState.SetToUIStateExtra(text);
+			m_minusButtonState.SetToUIStateExtra(p3);
 		}
 		if (m_addButtonState != null)
 		{
-			m_addButtonState.SetToUIStateExtra(text2);
+			m_addButtonState.SetToUIStateExtra(p4);
 		}
 		if (m_maxButtonState != null)
 		{
-			m_maxButtonState.SetToUIStateExtra(text2);
+			m_maxButtonState.SetToUIStateExtra(p4);
 		}
 	}
 
-	public void AddInputValueChangedListener(UnityAction<string> _1)
+	public void AddInputValueChangedListener(UnityAction<string> p1)
 	{
-		if (m_inputField != null && _1 != null)
+		if (m_inputField != null && p1 != null)
 		{
-			m_inputField.onValueChanged.AddListener(_1);
+			m_inputField.onValueChanged.AddListener(p1);
 		}
 	}
 
-	public void RemoveInputValueChangedListener(UnityAction<string> _1)
+	public void RemoveInputValueChangedListener(UnityAction<string> p1)
 	{
-		if (m_inputField != null && _1 != null)
+		if (m_inputField != null && p1 != null)
 		{
-			m_inputField.onValueChanged.RemoveListener(_1);
+			m_inputField.onValueChanged.RemoveListener(p1);
 		}
 	}
 

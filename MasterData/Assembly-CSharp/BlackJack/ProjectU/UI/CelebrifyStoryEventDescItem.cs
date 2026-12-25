@@ -32,24 +32,24 @@ public class CelebrifyStoryEventDescItem : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateItem(Rarity _1, string _1, string _1 = null, bool _1 = false)
+	public void UpdateItem(Rarity p1, string p2, string p3 = null, bool p4 = false)
 	{
-		m_eventDecsText.SetActiveSafely(_1: true);
-		m_eventDecsText.SetTextSafely(_1);
-		if (_1 == null || _1.Length == 0)
+		m_eventDecsText.SetActiveSafely(p2: true);
+		m_eventDecsText.SetTextSafely(p2);
+		if (p3 == null || p3.Length == 0)
 		{
-			m_eventEffectObj.SetActiveSafely(_1: false);
+			m_eventEffectObj.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_eventEffectObj.SetActiveSafely(_1: true);
-			m_eventEffectText.SetTextSafely(_1);
+			m_eventEffectObj.SetActiveSafely(p2: true);
+			m_eventEffectText.SetTextSafely(p3);
 		}
-		m_endObj.SetActiveSafely(_1);
-		if (_1 < Rarity.Rarity_R)
+		m_endObj.SetActiveSafely(p4);
+		if (p1 < Rarity.Rarity_R)
 		{
-			_1 = Rarity.Rarity_R;
+			p1 = Rarity.Rarity_R;
 		}
-		m_eventDescState.SetToUIStateExtra(UIUtility.GetRarityStateName(_1));
+		m_eventDescState.SetToUIStateExtra(UIUtility.GetRarityStateName(p1));
 	}
 }

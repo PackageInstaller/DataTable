@@ -69,25 +69,25 @@ public class RollScrollItem : UIControllerBase
 		return component.Drag();
 	}
 
-	public void UpdateScollItem(float _1, float _1, float _1, int _1, int _1, float _1)
+	public void UpdateScollItem(float p1, float p2, float p3, int p4, int p5, float p6)
 	{
 		Vector3 zero = Vector3.zero;
 		Vector3 one = Vector3.one;
-		zero.x = _1;
-		zero.y = _1;
+		zero.x = p1;
+		zero.y = p2;
 		mTrs.localPosition = zero;
-		SetItemDepth(_1, _1, _1);
-		one.x = (one.y = _1);
+		SetItemDepth(p3, p4, p5);
+		one.x = (one.y = p6);
 		mTrs.localScale = one;
 	}
 
-	protected void SetItemDepth(float _1, int _1, float _1)
+	protected void SetItemDepth(float p1, int p2, float p3)
 	{
-		int siblingIndex = (int)(_1 * _1);
+		int siblingIndex = (int)(p1 * p3);
 		transform.SetSiblingIndex(siblingIndex);
 	}
 
-	public virtual void SetSelectState(bool _1)
+	public virtual void SetSelectState(bool p1)
 	{
 	}
 }

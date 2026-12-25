@@ -98,16 +98,16 @@ public sealed class ConfigDataActivitySceneEntryCharInfo : IMessage<ConfigDataAc
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataActivitySceneEntryCharInfo(ConfigDataActivitySceneEntryCharInfo _1)
+	public ConfigDataActivitySceneEntryCharInfo(ConfigDataActivitySceneEntryCharInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActionList_ = _1.ActionList_.Clone();
-		InteractActionList_ = _1.InteractActionList_.Clone();
-		PosType_ = _1.PosType_;
-		Condition_ = _1.Condition_.Clone();
-		DisappearCondition_ = _1.DisappearCondition_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActionList_ = p1.ActionList_.Clone();
+		InteractActionList_ = p1.InteractActionList_.Clone();
+		PosType_ = p1.PosType_;
+		Condition_ = p1.Condition_.Clone();
+		DisappearCondition_ = p1.DisappearCondition_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -117,47 +117,47 @@ public sealed class ConfigDataActivitySceneEntryCharInfo : IMessage<ConfigDataAc
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataActivitySceneEntryCharInfo);
+		return Equals(p1 as ConfigDataActivitySceneEntryCharInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataActivitySceneEntryCharInfo _1)
+	public bool Equals(ConfigDataActivitySceneEntryCharInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ActionList_.Equals(_1.ActionList_))
+		if (!ActionList_.Equals(p1.ActionList_))
 		{
 			return false;
 		}
-		if (!InteractActionList_.Equals(_1.InteractActionList_))
+		if (!InteractActionList_.Equals(p1.InteractActionList_))
 		{
 			return false;
 		}
-		if (PosType != _1.PosType)
+		if (PosType != p1.PosType)
 		{
 			return false;
 		}
-		if (!Condition_.Equals(_1.Condition_))
+		if (!Condition_.Equals(p1.Condition_))
 		{
 			return false;
 		}
-		if (!DisappearCondition_.Equals(_1.DisappearCondition_))
+		if (!DisappearCondition_.Equals(p1.DisappearCondition_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -190,25 +190,25 @@ public sealed class ConfigDataActivitySceneEntryCharInfo : IMessage<ConfigDataAc
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ActionList_.WriteTo(_1, _repeated_ActionList_codec);
-		InteractActionList_.WriteTo(_1, _repeated_InteractActionList_codec);
+		ActionList_.WriteTo(p1, _repeated_ActionList_codec);
+		InteractActionList_.WriteTo(p1, _repeated_InteractActionList_codec);
 		if (PosType != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PosType);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PosType);
 		}
-		Condition_.WriteTo(_1, _repeated_Condition_codec);
-		DisappearCondition_.WriteTo(_1, _repeated_DisappearCondition_codec);
+		Condition_.WriteTo(p1, _repeated_Condition_codec);
+		DisappearCondition_.WriteTo(p1, _repeated_DisappearCondition_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -236,20 +236,20 @@ public sealed class ConfigDataActivitySceneEntryCharInfo : IMessage<ConfigDataAc
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataActivitySceneEntryCharInfo _1)
+	public void MergeFrom(ConfigDataActivitySceneEntryCharInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ActionList_ == CommonFields.DefaultStrings)
 		{
 			ActionList_ = CommonFields.TempStrings;
-			ActionList_.Add(_1.ActionList_);
+			ActionList_.Add(p1.ActionList_);
 			if (ActionList_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -261,12 +261,12 @@ public sealed class ConfigDataActivitySceneEntryCharInfo : IMessage<ConfigDataAc
 		}
 		else
 		{
-			ActionList_.Add(_1.ActionList_);
+			ActionList_.Add(p1.ActionList_);
 		}
 		if (InteractActionList_ == CommonFields.DefaultStrings)
 		{
 			InteractActionList_ = CommonFields.TempStrings;
-			InteractActionList_.Add(_1.InteractActionList_);
+			InteractActionList_.Add(p1.InteractActionList_);
 			if (InteractActionList_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -278,16 +278,16 @@ public sealed class ConfigDataActivitySceneEntryCharInfo : IMessage<ConfigDataAc
 		}
 		else
 		{
-			InteractActionList_.Add(_1.InteractActionList_);
+			InteractActionList_.Add(p1.InteractActionList_);
 		}
-		if (_1.PosType != 0)
+		if (p1.PosType != 0)
 		{
-			PosType = _1.PosType;
+			PosType = p1.PosType;
 		}
 		if (Condition_ == CommonFields.DefaultConditionInfos)
 		{
 			Condition_ = CommonFields.TempConditionInfos;
-			Condition_.Add(_1.Condition_);
+			Condition_.Add(p1.Condition_);
 			if (Condition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -299,12 +299,12 @@ public sealed class ConfigDataActivitySceneEntryCharInfo : IMessage<ConfigDataAc
 		}
 		else
 		{
-			Condition_.Add(_1.Condition_);
+			Condition_.Add(p1.Condition_);
 		}
 		if (DisappearCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			DisappearCondition_ = CommonFields.TempConditionInfos;
-			DisappearCondition_.Add(_1.DisappearCondition_);
+			DisappearCondition_.Add(p1.DisappearCondition_);
 			if (DisappearCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -316,30 +316,30 @@ public sealed class ConfigDataActivitySceneEntryCharInfo : IMessage<ConfigDataAc
 		}
 		else
 		{
-			DisappearCondition_.Add(_1.DisappearCondition_);
+			DisappearCondition_.Add(p1.DisappearCondition_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (ActionList_ == CommonFields.DefaultStrings)
 				{
 					ActionList_ = CommonFields.TempStrings;
-					ActionList_.AddEntriesFrom(_1, _repeated_ActionList_codec);
+					ActionList_.AddEntriesFrom(p1, _repeated_ActionList_codec);
 					if (ActionList_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -351,14 +351,14 @@ public sealed class ConfigDataActivitySceneEntryCharInfo : IMessage<ConfigDataAc
 				}
 				else
 				{
-					ActionList_.AddEntriesFrom(_1, _repeated_ActionList_codec);
+					ActionList_.AddEntriesFrom(p1, _repeated_ActionList_codec);
 				}
 				break;
 			case 34u:
 				if (InteractActionList_ == CommonFields.DefaultStrings)
 				{
 					InteractActionList_ = CommonFields.TempStrings;
-					InteractActionList_.AddEntriesFrom(_1, _repeated_InteractActionList_codec);
+					InteractActionList_.AddEntriesFrom(p1, _repeated_InteractActionList_codec);
 					if (InteractActionList_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -370,17 +370,17 @@ public sealed class ConfigDataActivitySceneEntryCharInfo : IMessage<ConfigDataAc
 				}
 				else
 				{
-					InteractActionList_.AddEntriesFrom(_1, _repeated_InteractActionList_codec);
+					InteractActionList_.AddEntriesFrom(p1, _repeated_InteractActionList_codec);
 				}
 				break;
 			case 40u:
-				PosType = _1.ReadInt32();
+				PosType = p1.ReadInt32();
 				break;
 			case 50u:
 				if (Condition_ == CommonFields.DefaultConditionInfos)
 				{
 					Condition_ = CommonFields.TempConditionInfos;
-					Condition_.AddEntriesFrom(_1, _repeated_Condition_codec);
+					Condition_.AddEntriesFrom(p1, _repeated_Condition_codec);
 					if (Condition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -392,14 +392,14 @@ public sealed class ConfigDataActivitySceneEntryCharInfo : IMessage<ConfigDataAc
 				}
 				else
 				{
-					Condition_.AddEntriesFrom(_1, _repeated_Condition_codec);
+					Condition_.AddEntriesFrom(p1, _repeated_Condition_codec);
 				}
 				break;
 			case 58u:
 				if (DisappearCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					DisappearCondition_ = CommonFields.TempConditionInfos;
-					DisappearCondition_.AddEntriesFrom(_1, _repeated_DisappearCondition_codec);
+					DisappearCondition_.AddEntriesFrom(p1, _repeated_DisappearCondition_codec);
 					if (DisappearCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -411,7 +411,7 @@ public sealed class ConfigDataActivitySceneEntryCharInfo : IMessage<ConfigDataAc
 				}
 				else
 				{
-					DisappearCondition_.AddEntriesFrom(_1, _repeated_DisappearCondition_codec);
+					DisappearCondition_.AddEntriesFrom(p1, _repeated_DisappearCondition_codec);
 				}
 				break;
 			}

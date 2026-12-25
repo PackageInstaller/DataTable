@@ -34,21 +34,21 @@ public class InnerReinforceItemUIController : MonoBehaviour, IInnerUpgradeItemUI
 		m_clickBtn.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
-		if (staticActor == null || !staticActor._0024ChC())
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
+		if (staticActor == null || !staticActor._0024YHC())
 		{
-			this.SetActiveSafely(_1: false);
+			this.SetActiveSafely(p2: false);
 			return;
 		}
-		this.SetActiveSafely(_1: true);
-		List<int> reInforceIds = staticActor._0024Old().ReInforceIds;
+		this.SetActiveSafely(p2: true);
+		List<int> reInforceIds = staticActor._0024Qmd().ReInforceIds;
 		m_reinforceId = reInforceIds.get_Item(0);
-		int skillId = ConfigDataLoader.Instance.GetConfigDataCharacterReInforceInfo(m_reinforceId).GetSkillId(staticActor._0024BFC(), _1: true);
-		m_icon.sprite = AssetUtility.GetSprite(SkillUIInfo._0024atb(skillId, SkillTypeEnum.PositiveSkill));
-		string text = ((!staticActor._0024ehC().Any()) ? "Gray" : InnerAwakenItemUIController.PowerType2StateName(CharacterInnerUIUtil.GetInnerPowerType(_1, InnerPowerBranch.InnerPowerBranch_Main)));
-		m_mainUIState.SetToUIStateExtra(text);
+		int skillId = ConfigDataLoader.Instance.GetConfigDataCharacterReInforceInfo(m_reinforceId).GetSkillId(staticActor._0024xgC(), p2: true);
+		m_icon.sprite = AssetUtility.GetSprite(SkillUIInfo._0024HTb(skillId, SkillTypeEnum.PositiveSkill));
+		string p2 = ((!staticActor._0024aiC().Any()) ? "Gray" : InnerAwakenItemUIController.PowerType2StateName(CharacterInnerUIUtil.GetInnerPowerType(p1, InnerPowerBranch.InnerPowerBranch_Main)));
+		m_mainUIState.SetToUIStateExtra(p2);
 	}
 
 	public void CloseUnitInfo()
@@ -56,16 +56,16 @@ public class InnerReinforceItemUIController : MonoBehaviour, IInnerUpgradeItemUI
 		m_stateSelectCtrl.SetToUIStateExtra("Normal");
 	}
 
-	public void OpenUnitInfo(int _1 = 0)
+	public void OpenUnitInfo(int p1 = 0)
 	{
 		m_stateSelectCtrl.SetToUIStateExtra("Selected");
 	}
 
-	public void GetActiveEffects(List<UIPlayingEffectInfo> _1, bool _1 = true)
+	public void GetActiveEffects(List<UIPlayingEffectInfo> p1, bool p2 = true)
 	{
 	}
 
-	public void GetOpenEffects(List<UIPlayingEffectInfo> _1, bool _1 = true)
+	public void GetOpenEffects(List<UIPlayingEffectInfo> p1, bool p2 = true)
 	{
 	}
 

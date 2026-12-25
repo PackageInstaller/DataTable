@@ -88,14 +88,14 @@ public sealed class ProTearlessGateBattleGridInfo : IMessage<ProTearlessGateBatt
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateBattleGridInfo(ProTearlessGateBattleGridInfo _1)
+	public ProTearlessGateBattleGridInfo(ProTearlessGateBattleGridInfo p1)
 		: this()
 	{
-		MonsterId_ = _1.MonsterId_;
-		MaxHp_ = _1.MaxHp_;
-		Hp_ = _1.Hp_;
-		BufIds_ = _1.BufIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MonsterId_ = p1.MonsterId_;
+		MaxHp_ = p1.MaxHp_;
+		Hp_ = p1.Hp_;
+		BufIds_ = p1.BufIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProTearlessGateBattleGridInfo : IMessage<ProTearlessGateBatt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateBattleGridInfo);
+		return Equals(p1 as ProTearlessGateBattleGridInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateBattleGridInfo _1)
+	public bool Equals(ProTearlessGateBattleGridInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MonsterId != _1.MonsterId)
+		if (MonsterId != p1.MonsterId)
 		{
 			return false;
 		}
-		if (MaxHp != _1.MaxHp)
+		if (MaxHp != p1.MaxHp)
 		{
 			return false;
 		}
-		if (Hp != _1.Hp)
+		if (Hp != p1.Hp)
 		{
 			return false;
 		}
-		if (!BufIds_.Equals(_1.BufIds_))
+		if (!BufIds_.Equals(p1.BufIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProTearlessGateBattleGridInfo : IMessage<ProTearlessGateBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MonsterId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MonsterId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MonsterId);
 		}
 		if (MaxHp != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(MaxHp);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(MaxHp);
 		}
 		if (Hp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Hp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Hp);
 		}
-		BufIds_.WriteTo(_1, _repeated_BufIds_codec);
+		BufIds_.WriteTo(p1, _repeated_BufIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,50 +220,50 @@ public sealed class ProTearlessGateBattleGridInfo : IMessage<ProTearlessGateBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateBattleGridInfo _1)
+	public void MergeFrom(ProTearlessGateBattleGridInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MonsterId != 0)
+			if (p1.MonsterId != 0)
 			{
-				MonsterId = _1.MonsterId;
+				MonsterId = p1.MonsterId;
 			}
-			if (_1.MaxHp != 0)
+			if (p1.MaxHp != 0)
 			{
-				MaxHp = _1.MaxHp;
+				MaxHp = p1.MaxHp;
 			}
-			if (_1.Hp != 0)
+			if (p1.Hp != 0)
 			{
-				Hp = _1.Hp;
+				Hp = p1.Hp;
 			}
-			BufIds_.Add(_1.BufIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			BufIds_.Add(p1.BufIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MonsterId = _1.ReadInt32();
+				MonsterId = p1.ReadInt32();
 				break;
 			case 16u:
-				MaxHp = _1.ReadInt32();
+				MaxHp = p1.ReadInt32();
 				break;
 			case 24u:
-				Hp = _1.ReadInt32();
+				Hp = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				BufIds_.AddEntriesFrom(_1, _repeated_BufIds_codec);
+				BufIds_.AddEntriesFrom(p1, _repeated_BufIds_codec);
 				break;
 			}
 		}

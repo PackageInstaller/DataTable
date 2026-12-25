@@ -4,26 +4,26 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public static class StoreIdExtensions
 {
-	public static GameFunctionType? _0024NTB(this StoreId _1)
+	public static GameFunctionType? _0024wuB(this StoreId p1)
 	{
 		GameFunctionType? result = null;
-		if (StoreId.StoreId_SnowPrestigeShop == _1)
+		if (StoreId.StoreId_SnowPrestigeShop == p1)
 		{
 			result = GameFunctionType.GameFunctionType_SnowPrestigeShop;
 		}
-		else if (StoreId.StoreId_PlainPrestigeShop == _1)
+		else if (StoreId.StoreId_PlainPrestigeShop == p1)
 		{
 			result = GameFunctionType.GameFunctionType_PlainPrestigeShop;
 		}
-		else if (StoreId.StoreId_BorderPrestigeShop == _1)
+		else if (StoreId.StoreId_BorderPrestigeShop == p1)
 		{
 			result = GameFunctionType.GameFunctionType_BorderPrestigeShop;
 		}
-		else if (StoreId.StoreId_HomeStore == _1)
+		else if (StoreId.StoreId_HomeStore == p1)
 		{
 			result = GameFunctionType.GameFunctionType_HomeStore;
 		}
-		else if (StoreId.StoreId_HomeJournalStore == _1)
+		else if (StoreId.StoreId_HomeJournalStore == p1)
 		{
 			result = GameFunctionType.GameFunctionType_HomeStore;
 		}

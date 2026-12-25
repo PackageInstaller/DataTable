@@ -97,15 +97,15 @@ public sealed class ProMountainEventInfo : IMessage<ProMountainEventInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProMountainEventInfo(ProMountainEventInfo _1)
+	public ProMountainEventInfo(ProMountainEventInfo p1)
 		: this()
 	{
-		EventType_ = _1.EventType_;
-		EventId_ = _1.EventId_;
-		PrayBuffId_ = _1.PrayBuffId_;
-		ShopItemIndexes_ = _1.ShopItemIndexes_.Clone();
-		DialogRewardIndexes_ = _1.DialogRewardIndexes_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EventType_ = p1.EventType_;
+		EventId_ = p1.EventId_;
+		PrayBuffId_ = p1.PrayBuffId_;
+		ShopItemIndexes_ = p1.ShopItemIndexes_.Clone();
+		DialogRewardIndexes_ = p1.DialogRewardIndexes_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ProMountainEventInfo : IMessage<ProMountainEventInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProMountainEventInfo);
+		return Equals(p1 as ProMountainEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProMountainEventInfo _1)
+	public bool Equals(ProMountainEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EventType != _1.EventType)
+		if (EventType != p1.EventType)
 		{
 			return false;
 		}
-		if (EventId != _1.EventId)
+		if (EventId != p1.EventId)
 		{
 			return false;
 		}
-		if (PrayBuffId != _1.PrayBuffId)
+		if (PrayBuffId != p1.PrayBuffId)
 		{
 			return false;
 		}
-		if (!ShopItemIndexes_.Equals(_1.ShopItemIndexes_))
+		if (!ShopItemIndexes_.Equals(p1.ShopItemIndexes_))
 		{
 			return false;
 		}
-		if (!DialogRewardIndexes_.Equals(_1.DialogRewardIndexes_))
+		if (!DialogRewardIndexes_.Equals(p1.DialogRewardIndexes_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ProMountainEventInfo : IMessage<ProMountainEventInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EventType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EventType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EventType);
 		}
 		if (EventId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EventId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EventId);
 		}
 		if (PrayBuffId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PrayBuffId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PrayBuffId);
 		}
-		ShopItemIndexes_.WriteTo(_1, _repeated_ShopItemIndexes_codec);
-		DialogRewardIndexes_.WriteTo(_1, _repeated_DialogRewardIndexes_codec);
+		ShopItemIndexes_.WriteTo(p1, _repeated_ShopItemIndexes_codec);
+		DialogRewardIndexes_.WriteTo(p1, _repeated_DialogRewardIndexes_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,55 +237,55 @@ public sealed class ProMountainEventInfo : IMessage<ProMountainEventInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProMountainEventInfo _1)
+	public void MergeFrom(ProMountainEventInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EventType != 0)
+			if (p1.EventType != 0)
 			{
-				EventType = _1.EventType;
+				EventType = p1.EventType;
 			}
-			if (_1.EventId != 0)
+			if (p1.EventId != 0)
 			{
-				EventId = _1.EventId;
+				EventId = p1.EventId;
 			}
-			if (_1.PrayBuffId != 0)
+			if (p1.PrayBuffId != 0)
 			{
-				PrayBuffId = _1.PrayBuffId;
+				PrayBuffId = p1.PrayBuffId;
 			}
-			ShopItemIndexes_.Add(_1.ShopItemIndexes_);
-			DialogRewardIndexes_.Add(_1.DialogRewardIndexes_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ShopItemIndexes_.Add(p1.ShopItemIndexes_);
+			DialogRewardIndexes_.Add(p1.DialogRewardIndexes_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EventType = _1.ReadInt32();
+				EventType = p1.ReadInt32();
 				break;
 			case 16u:
-				EventId = _1.ReadInt32();
+				EventId = p1.ReadInt32();
 				break;
 			case 24u:
-				PrayBuffId = _1.ReadInt32();
+				PrayBuffId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				ShopItemIndexes_.AddEntriesFrom(_1, _repeated_ShopItemIndexes_codec);
+				ShopItemIndexes_.AddEntriesFrom(p1, _repeated_ShopItemIndexes_codec);
 				break;
 			case 40u:
 			case 42u:
-				DialogRewardIndexes_.AddEntriesFrom(_1, _repeated_DialogRewardIndexes_codec);
+				DialogRewardIndexes_.AddEntriesFrom(p1, _repeated_DialogRewardIndexes_codec);
 				break;
 			}
 		}

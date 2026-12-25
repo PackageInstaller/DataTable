@@ -44,12 +44,12 @@ public class UnRealSeaManualUITask_OB39 : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static UnRealSeaManualUITask_OB39 StartUITask(UIIntent _1, int _1, int _1 = 0, Action _1 = null)
+	public static UnRealSeaManualUITask_OB39 StartUITask(UIIntent p1, int p2, int p3 = 0, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(UnRealSeaManualUITask_OB39).Name);
-		uIIntentReturnable.SetParam("ActivityID", _1);
-		uIIntentReturnable.SetParam("SeaInfoID", _1);
-		UnRealSeaManualUITask_OB39 unRealSeaManualUITask_OB = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as UnRealSeaManualUITask_OB39;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(UnRealSeaManualUITask_OB39).Name);
+		uIIntentReturnable.SetParam("ActivityID", p2);
+		uIIntentReturnable.SetParam("SeaInfoID", p3);
+		UnRealSeaManualUITask_OB39 unRealSeaManualUITask_OB = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) as UnRealSeaManualUITask_OB39;
 		if (unRealSeaManualUITask_OB == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(UnRealSeaManualUITask_OB39).Name);
@@ -57,30 +57,30 @@ public class UnRealSeaManualUITask_OB39 : UITask
 		return unRealSeaManualUITask_OB;
 	}
 
-	public UnRealSeaManualUITask_OB39(string _1)
-		: base(_1)
+	public UnRealSeaManualUITask_OB39(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	private void HandleUIAudio()
@@ -90,12 +90,12 @@ public class UnRealSeaManualUITask_OB39 : UITask
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_LuShaoYi");
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
 		int num = 1;
-		if (_1 is UIIntentCustom uIIntentCustom && uIIntentCustom.TryGetParam("ActivityID", out var _2))
+		if (p1 is UIIntentCustom uIIntentCustom && uIIntentCustom.TryGetParam("ActivityID", out var p2))
 		{
-			num = (int)_2;
+			num = (int)p2;
 		}
 		m_Cfg = MidAutumnActivityUtils.GetSettingConfig(num);
 		if (m_Cfg == null)
@@ -206,7 +206,7 @@ public class UnRealSeaManualUITask_OB39 : UITask
 		UnRealSeaUtil.SetSectionRead(m_Cfg.ActivityID);
 	}
 
-	private void OnUnrealSeaBattleSweepAck(int _1, int _1, List<BagItem> _1)
+	private void OnUnrealSeaBattleSweepAck(int p1, int p2, List<BagItem> p3)
 	{
 		if ((bool)m_mainCtrl)
 		{
@@ -214,7 +214,7 @@ public class UnRealSeaManualUITask_OB39 : UITask
 		}
 	}
 
-	private void OnClose(UIControllerBase _1)
+	private void OnClose(UIControllerBase p1)
 	{
 		Pause();
 		ReturnPrevUITask();
@@ -223,9 +223,9 @@ public class UnRealSeaManualUITask_OB39 : UITask
 	public bool IsFirstEnter()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (m_Cfg != null && !projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSea, m_Cfg.ActivityID))
+		if (m_Cfg != null && !projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_UnrealSea, m_Cfg.ActivityID))
 		{
-			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSea, m_Cfg.ActivityID);
+			projectUPlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_UnrealSea, m_Cfg.ActivityID);
 			return true;
 		}
 		return false;
@@ -241,12 +241,12 @@ public class UnRealSeaManualUITask_OB39 : UITask
 		{
 			m_mainCtrl.Show();
 		}
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
-		int dayOfYear = UnnaturalTimeCalculator._0024vMb(m_playerContext.GetCurrServerTime()).DayOfYear;
-		if (!m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
+		int dayOfYear = UnnaturalTimeCalculator._0024bNb(m_playerContext.GetCurrServerTime()).DayOfYear;
+		if (!m_playerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
 		{
-			m_playerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
-			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
+			m_playerContext.GamePlayer._0024yaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
+			m_playerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
 		}
 	}
 }

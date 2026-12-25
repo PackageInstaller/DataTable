@@ -68,11 +68,11 @@ public class BattleSceneMultiActor : SceneObjView
 		}
 	}
 
-	public string GetInitClipName(string _1)
+	public string GetInitClipName(string p1)
 	{
 		foreach (KeyValuePair<AnimationClip, AnimationClip> initOverride in m_initOverrideList)
 		{
-			if (_1 == initOverride.Key.name)
+			if (p1 == initOverride.Key.name)
 			{
 				if (initOverride.Value != null)
 				{
@@ -84,23 +84,23 @@ public class BattleSceneMultiActor : SceneObjView
 		return string.Empty;
 	}
 
-	public void PlayDeadPerformance(int _1, bool _1, Action _1)
+	public void PlayDeadPerformance(int p1, bool p2, Action p3)
 	{
 		bool flag = false;
-		if (m_deadPerformance != null && m_actorMap.TryGetValue(_1, out var value))
+		if (m_deadPerformance != null && m_actorMap.TryGetValue(p1, out var value))
 		{
-			m_deadPerformance.Play(value.ActorId, _1, _1);
+			m_deadPerformance.Play(value.ActorId, p2, p3);
 			flag = true;
 		}
 		if (!flag)
 		{
-			_1?.Invoke();
+			p3?.Invoke();
 		}
 	}
 
-	public void ResetDeadPerformance(int _1)
+	public void ResetDeadPerformance(int p1)
 	{
-		if (m_deadPerformance != null && m_actorMap.TryGetValue(_1, out var value))
+		if (m_deadPerformance != null && m_actorMap.TryGetValue(p1, out var value))
 		{
 			m_deadPerformance.ResetState(value.ActorId);
 		}
@@ -118,23 +118,23 @@ public class BattleSceneMultiActor : SceneObjView
 		}
 	}
 
-	public void RegisterSceneActor(int _1, SceneActorBase _1)
+	public void RegisterSceneActor(int p1, SceneActorBase p2)
 	{
-		m_actorMap.set_Item(_1, _1);
-		if (_1.BoneBinder != null)
+		m_actorMap.set_Item(p1, p2);
+		if (p2.BoneBinder != null)
 		{
-			_1.BoneBinder.Chest = m_chestList.GetValueSafely(_1);
+			p2.BoneBinder.Chest = m_chestList.GetValueSafely(p1);
 		}
 	}
 
-	public void PlaySound(AnimationEvent _1)
+	public void PlaySound(AnimationEvent p1)
 	{
 		int key = 0;
 		if (m_actorMap.TryGetValue(key, out var value) && !value.AnimCtrl.IsInTransition(0))
 		{
 			m_switchList.Clear();
 			m_switchList.Add(AudioPlayUtility.GetAudioState4ActorSign(value.BattleActorInfo.ActorSign));
-			AudioPlayUtility.Play3DSound(_1.stringParameter, value.soundRoot, m_switchList);
+			AudioPlayUtility.Play3DSound(p1.stringParameter, value.soundRoot, m_switchList);
 		}
 	}
 }

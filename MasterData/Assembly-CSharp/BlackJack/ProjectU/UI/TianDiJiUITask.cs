@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class TianDiJiUITask(string _1) : UITask(typeof(TianDiJiUITask).Name)
+public class TianDiJiUITask(string p1) : UITask(typeof(TianDiJiUITask).Name)
 {
 	private TianDiJiUIController m_mainCtrl;
 
@@ -37,18 +37,18 @@ public class TianDiJiUITask(string _1) : UITask(typeof(TianDiJiUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool IsOpen(bool _1 = false)
+	public static bool IsOpen(bool p1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_TianDiCollect, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_TianDiCollect, out var _))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_TianDiCollect);
 			}
 			result = false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_TianDiCollect, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_TianDiCollect, p1))
 		{
 			result = false;
 		}
@@ -60,14 +60,14 @@ public class TianDiJiUITask(string _1) : UITask(typeof(TianDiJiUITask).Name)
 		return (byte)(0u | (YiJianLuHelper.HasNewChapter() ? 1u : 0u) | (XunTianJiEnterUITask.HasNewChapter() ? 1u : 0u)) != 0;
 	}
 
-	public static TianDiJiUITask StartUITask(UIIntent _1)
+	public static TianDiJiUITask StartUITask(UIIntent p1)
 	{
-		if (!IsOpen(_1: true))
+		if (!IsOpen(p1: true))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TianDiJiUITask).Name);
-		TianDiJiUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as TianDiJiUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(TianDiJiUITask).Name);
+		TianDiJiUITask obj = UIManager.Instance.StartUITask(p2, p2: true) as TianDiJiUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start TianDiJiUITask failed.");
@@ -75,22 +75,22 @@ public class TianDiJiUITask(string _1) : UITask(typeof(TianDiJiUITask).Name)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -131,9 +131,9 @@ public class TianDiJiUITask(string _1) : UITask(typeof(TianDiJiUITask).Name)
 
 	protected override void UpdateDataCache()
 	{
-		new GamePloEntryNetTask(GamePlotUtil.GetEntryIdByStorySumItemId(30200)).Send((GamePloEntryNetTask gamePloEntryNetTask) =>
+		new GamePloEntryNetTask(GamePlotUtil.GetEntryIdByStorySumItemId(30200)).Send((GamePloEntryNetTask p1) =>
 		{
-			if (gamePloEntryNetTask.Result == 0 && State == TaskState.Running && !(m_mainCtrl == null))
+			if (p1.Result == 0 && State == TaskState.Running && !(m_mainCtrl == null))
 			{
 				m_mainCtrl.UpdatePanel();
 			}
@@ -145,34 +145,34 @@ public class TianDiJiUITask(string _1) : UITask(typeof(TianDiJiUITask).Name)
 		m_mainCtrl.UpdatePanel();
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnItemClick(TianDiCollectFunType _1)
+	private void OnItemClick(TianDiCollectFunType p1)
 	{
 		Debug.Log("TianDiJiUITask.OnItemClick");
-		if (!IsTianDiCollectFunOpen(_1, _1: true))
+		if (!IsTianDiCollectFunOpen(p1, p2: true))
 		{
 			return;
 		}
 		UIIntentReturnable uIIntentReturnable = m_currIntent as UIIntentReturnable;
 		bool flag = false;
-		switch (_1)
+		switch (p1)
 		{
 		case TianDiCollectFunType.TianDiCollectFunType_SwordCompetition:
 			YiJianLuMainUITask.StartTask(uIIntentReturnable.PrevTaskIntent);
 			flag = true;
 			break;
 		case TianDiCollectFunType.TianDiCollectFunType_XunTianJi:
-			if (XunTianJiEnterUITask.IsOpen(_1: true))
+			if (XunTianJiEnterUITask.IsOpen(p1: true))
 			{
 				XunTianJiEnterUITask.StartUITask(uIIntentReturnable.PrevTaskIntent);
 				flag = true;
 			}
 			break;
 		case TianDiCollectFunType.TianDiCollectFunType_GodDemonStory:
-			if (ShenMoBookEntryUITask.IsOpen(_1: true))
+			if (ShenMoBookEntryUITask.IsOpen(p1: true))
 			{
 				ShenMoBookEntryUITask.StartUITask(uIIntentReturnable.PrevTaskIntent);
 				flag = true;
@@ -186,13 +186,13 @@ public class TianDiJiUITask(string _1) : UITask(typeof(TianDiJiUITask).Name)
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("TianDiJiUITask.OnBackButtonClick");
-		UIProcess showOrCloseUIProcess = m_mainCtrl.GetShowOrCloseUIProcess(_1: false);
+		UIProcess showOrCloseUIProcess = m_mainCtrl.GetShowOrCloseUIProcess(p1: false);
 		if (showOrCloseUIProcess != null)
 		{
-			PlayUIProcess(showOrCloseUIProcess, _1: true, delegate
+			PlayUIProcess(showOrCloseUIProcess, p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				ReturnPrevUITask();
 				Pause();
@@ -205,28 +205,28 @@ public class TianDiJiUITask(string _1) : UITask(typeof(TianDiJiUITask).Name)
 		}
 	}
 
-	private bool IsTianDiCollectFunOpen(TianDiCollectFunType _1, bool _1 = false)
+	private bool IsTianDiCollectFunOpen(TianDiCollectFunType p1, bool p2 = false)
 	{
-		ConfigDataTianDiCollectInfo configDataTianDiCollectInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectInfo((int)_1);
+		ConfigDataTianDiCollectInfo configDataTianDiCollectInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectInfo((int)p1);
 		if (configDataTianDiCollectInfo == null)
 		{
 			return false;
 		}
-		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024aPD(configDataTianDiCollectInfo.UnLockCondition, out _2))
+		int p3 = 0;
+		if (GameStaticVar.gamePlayer._0024cQD(configDataTianDiCollectInfo.UnLockCondition, out p3))
 		{
 			return true;
 		}
-		if (_1)
+		if (p2)
 		{
 			TipWindowUITask.ShowTipWindow(configDataTianDiCollectInfo.UnlockDesc);
 		}
 		return false;
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()

@@ -6,9 +6,9 @@ public class SouShenMissionNPCCompleteNetTask : NetWorkTaskBase
 {
 	public int m_npcId;
 
-	public SouShenMissionNPCCompleteNetTask(int _1)
+	public SouShenMissionNPCCompleteNetTask(int p1)
 	{
-		m_npcId = _1;
+		m_npcId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -28,9 +28,9 @@ public class SouShenMissionNPCCompleteNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSouShenMissionNpcAck -= OnSouShenCardComposeAck;
 	}
 
-	private void OnSouShenCardComposeAck(int _1, int _1)
+	private void OnSouShenCardComposeAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p2;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

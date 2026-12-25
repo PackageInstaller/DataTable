@@ -49,87 +49,87 @@ public static class GameDoPay
 
 	private static List<BagItem> m_getRwdBagItems = new List<BagItem>(12);
 
-	public static void PDSDKRequestBuyGoods(string _1, int _1, string _1 = "")
+	public static void PDSDKRequestBuyGoods(string p1, int p2, string p3 = "")
 	{
-		if (_1 < 1)
+		if (p2 < 1)
 		{
-			Debug.LogError($"StoreUITask.PDSDKRequestBuyGoods number={_1} is less than 1.");
+			Debug.LogError($"StoreUITask.PDSDKRequestBuyGoods number={p2} is less than 1.");
 			return;
 		}
-		string registerId = GetGoodsRegisterIdByGoodsId(_1);
+		string registerId = GetGoodsRegisterIdByGoodsId(p1);
 		if (registerId == null)
 		{
-			Debug.LogError($"StoreUITask.PDSDKRequestBuyGoods goodID={_1} can't find registerId.");
+			Debug.LogError($"StoreUITask.PDSDKRequestBuyGoods goodID={p1} can't find registerId.");
 			return;
 		}
 		List<PDSDKGood> list = m_pdsdkGoods.FindAll((PDSDKGood pDSDKGood2) => pDSDKGood2.m_registerID == registerId);
 		if (list.Count == 0)
 		{
-			Debug.LogError($"StoreUITask.PDSDKRequestBuyGoods failed to find goodid={_1}");
+			Debug.LogError($"StoreUITask.PDSDKRequestBuyGoods failed to find goodid={p1}");
 			return;
 		}
 		if (list.Count > 1)
 		{
-			Debug.LogError($"StoreUITask.PDSDKRequestBuyGoods more than 1 good with goodid={_1}");
+			Debug.LogError($"StoreUITask.PDSDKRequestBuyGoods more than 1 good with goodid={p1}");
 			return;
 		}
 		PDSDKGood pDSDKGood = list.get_Item(0);
-		m_curBuyingGoodsId = _1;
+		m_curBuyingGoodsId = p1;
 		Singleton<SDKProxy>.Instance.SetPayItemPrice(pDSDKGood.m_price);
-		PDSDK.Instance.DoPay(pDSDKGood.m_name, _1, pDSDKGood.m_ID, pDSDKGood.m_registerID, pDSDKGood.m_price, _1, pDSDKGood.m_desc);
+		PDSDK.Instance.DoPay(pDSDKGood.m_name, p2, pDSDKGood.m_ID, pDSDKGood.m_registerID, pDSDKGood.m_price, p3, pDSDKGood.m_desc);
 	}
 
-	public static void PDSDKRequestRechargeTryVoucher(string _1, int _1)
+	public static void PDSDKRequestRechargeTryVoucher(string p1, int p2)
 	{
-		string goodRegisterId = GetGoodsRegisterIdByGoodsId(_1);
+		string goodRegisterId = GetGoodsRegisterIdByGoodsId(p1);
 		if (goodRegisterId == null || UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_Shop, 11))
 		{
 			return;
 		}
-		if (_1 < 1)
+		if (p2 < 1)
 		{
-			Debug.LogError($"StoreUITask.PDSDKRequestBuyGoodsTryVoucher number={_1} is less than 1.");
+			Debug.LogError($"StoreUITask.PDSDKRequestBuyGoodsTryVoucher number={p2} is less than 1.");
 			return;
 		}
 		List<PDSDKGood> list = m_pdsdkGoods.FindAll((PDSDKGood pDSDKGood) => pDSDKGood.m_registerID == goodRegisterId);
 		if (list.Count == 0)
 		{
-			Debug.LogError($"StoreUITask.PDSDKRequestBuyGoodsTryVoucher failed to find goodid={_1}");
+			Debug.LogError($"StoreUITask.PDSDKRequestBuyGoodsTryVoucher failed to find goodid={p1}");
 			return;
 		}
 		if (list.Count > 1)
 		{
-			Debug.LogError($"StoreUITask.PDSDKRequestBuyGoodsTryVoucher more than 1 good with goodid={_1}");
+			Debug.LogError($"StoreUITask.PDSDKRequestBuyGoodsTryVoucher more than 1 good with goodid={p1}");
 			return;
 		}
 		PDSDKGood good = list.get_Item(0);
 		GiftStoreCollectionItemCustomParams giftStoreCollectionItemCustomParams = new GiftStoreCollectionItemCustomParams();
-		giftStoreCollectionItemCustomParams.chargeId = _1;
+		giftStoreCollectionItemCustomParams.chargeId = p1;
 		string param = JsonConvert.SerializeObject(giftStoreCollectionItemCustomParams);
 		int num = VoucherSDKIDToItemID(good.m_voucherItemID);
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		if (num >= 0 && (double)playerContext.GamePlayer._0024iJD() < good.m_price * 10.0)
+		if (num >= 0 && (double)playerContext.GamePlayer._0024kKD() < good.m_price * 10.0)
 		{
 			num = -1;
 		}
 		if (num < 0)
 		{
-			m_curBuyingGoodsId = _1;
+			m_curBuyingGoodsId = p1;
 			Singleton<SDKProxy>.Instance.SetPayItemPrice(good.m_price);
-			PDSDK.Instance.DoPay(good.m_name, _1, good.m_ID, good.m_registerID, good.m_price, param, good.m_desc);
+			PDSDK.Instance.DoPay(good.m_name, p2, good.m_ID, good.m_registerID, good.m_price, param, good.m_desc);
 			return;
 		}
 		VoucherMessageBoxUITask.StartUITask((int)good.m_price).ActionOnUseVoucherResult = (bool flag) =>
 		{
 			if (!flag)
 			{
-				m_curBuyingGoodsId = _1;
+				m_curBuyingGoodsId = p1;
 				Singleton<SDKProxy>.Instance.SetPayItemPrice(good.m_price);
-				PDSDK.Instance.DoPay(good.m_name, _1, good.m_ID, good.m_registerID, good.m_price, param, good.m_desc);
+				PDSDK.Instance.DoPay(good.m_name, p2, good.m_ID, good.m_registerID, good.m_price, param, good.m_desc);
 			}
 			else
 			{
-				VouchekRechargeNetTask vouchekRechargeNetTask = new VouchekRechargeNetTask(good, _1, param);
+				VouchekRechargeNetTask vouchekRechargeNetTask = new VouchekRechargeNetTask(good, p1, param);
 				vouchekRechargeNetTask.EventOnStop += (Task task) =>
 				{
 					OnVoucherAck((VouchekRechargeNetTask)task, param);
@@ -144,10 +144,10 @@ public static class GameDoPay
 		return m_pdsdkGoods;
 	}
 
-	public static string GetGoodsRegisterIdByGoodsId(string _1)
+	public static string GetGoodsRegisterIdByGoodsId(string p1)
 	{
-		int storeTypeId = GetStoreTypeId(_1);
-		int realGoodsId = GetRealGoodsId(_1);
+		int storeTypeId = GetStoreTypeId(p1);
+		int realGoodsId = GetRealGoodsId(p1);
 		switch (storeTypeId)
 		{
 		case 4:
@@ -172,11 +172,11 @@ public static class GameDoPay
 		return null;
 	}
 
-	public static bool CheckGoods(string _1)
+	public static bool CheckGoods(string p1)
 	{
 		if (PDSDK.Instance != null && PDSDK.Instance.isInit && PDSDK.IsLogin)
 		{
-			string registerId = GetGoodsRegisterIdByGoodsId(_1);
+			string registerId = GetGoodsRegisterIdByGoodsId(p1);
 			if (registerId == null)
 			{
 				return false;
@@ -186,11 +186,11 @@ public static class GameDoPay
 		return true;
 	}
 
-	public static PDSDKGood GetGoodByGoodId(string _1)
+	public static PDSDKGood GetGoodByGoodId(string p1)
 	{
 		if (PDSDK.Instance != null && PDSDK.Instance.isInit && PDSDK.IsLogin)
 		{
-			string registerId = GetGoodsRegisterIdByGoodsId(_1);
+			string registerId = GetGoodsRegisterIdByGoodsId(p1);
 			if (registerId == null)
 			{
 				return default;
@@ -221,11 +221,11 @@ public static class GameDoPay
 		}
 	}
 
-	public static string GetJsonValue(JsonData _1, string _1)
+	public static string GetJsonValue(JsonData p1, string p2)
 	{
 		try
 		{
-			return _1[_1].ToString();
+			return p1[p2].ToString();
 		}
 		catch
 		{
@@ -233,10 +233,10 @@ public static class GameDoPay
 		}
 	}
 
-	public static void OnPDSDKReqGoodsAck(bool _1)
+	public static void OnPDSDKReqGoodsAck(bool p1)
 	{
 		PDSDK.Instance.m_eventOnGetProductsList = null;
-		if (!_1)
+		if (!p1)
 		{
 			return;
 		}
@@ -276,9 +276,9 @@ public static class GameDoPay
 		}
 	}
 
-	public static int GetRealGoodsId(string _1)
+	public static int GetRealGoodsId(string p1)
 	{
-		string[] array = _1.Split('_');
+		string[] array = p1.Split('_');
 		if (array.Length != 2)
 		{
 			return 0;
@@ -290,9 +290,9 @@ public static class GameDoPay
 		return 0;
 	}
 
-	public static int GetStoreTypeId(string _1)
+	public static int GetStoreTypeId(string p1)
 	{
-		string[] array = _1.Split('_');
+		string[] array = p1.Split('_');
 		if (array.Length != 2)
 		{
 			return 0;
@@ -304,11 +304,11 @@ public static class GameDoPay
 		return 0;
 	}
 
-	public static int VoucherSDKIDToItemID(string _1)
+	public static int VoucherSDKIDToItemID(string p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataVoucherInfo> item in ConfigDataLoader.Instance.GetAllConfigDataVoucherInfo())
 		{
-			if (item.Value.SDKID == _1)
+			if (item.Value.SDKID == p1)
 			{
 				return item.Key;
 			}
@@ -316,109 +316,109 @@ public static class GameDoPay
 		return 1;
 	}
 
-	public static bool GiftStoreBuyReq(int _1, ConfigDataGiftStoreItemInfo _1, int _1, string _1 = "")
+	public static bool GiftStoreBuyReq(int p1, ConfigDataGiftStoreItemInfo p2, int p3, string p4 = "")
 	{
-		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LzD(_1.ID, out var _2);
-		if (_2 != 0)
+		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Nae(p2.ID, out var p5);
+		if (p5 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p5);
 			return false;
 		}
 		StoreUtil.GiftStoreBuyPreProcess(new GiftStoreBuyParam
 		{
-			goodsIdInStore = _1,
-			giftStoreItem = _1,
-			number = _1,
-			param = _1
+			goodsIdInStore = p1,
+			giftStoreItem = p2,
+			number = p3,
+			param = p4
 		}, (bool flag) =>
 		{
 			if (flag)
 			{
-				GiftStoreBuyReqInternal(_1, _1, _1, _1);
+				GiftStoreBuyReqInternal(p1, p2, p3, p4);
 			}
 		});
 		return true;
 	}
 
-	private static bool GiftStoreBuyReqInternal(int _1, ConfigDataGiftStoreItemInfo _1, int _1, string _1 = "")
+	private static bool GiftStoreBuyReqInternal(int p1, ConfigDataGiftStoreItemInfo p2, int p3, string p4 = "")
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p4))
 		{
-			_1 = JsonConvert.SerializeObject(new GiftStoreCollectionItemCustomParams
+			p4 = JsonConvert.SerializeObject(new GiftStoreCollectionItemCustomParams
 			{
-				chargeId = _1.CommodityID
+				chargeId = p2.CommodityID
 			});
 		}
-		SendGiftStoreBuyStoreItemReq(_1, _1, _1, _1);
+		SendGiftStoreBuyStoreItemReq(p1, p2, p3, p4);
 		return true;
 	}
 
-	public static bool GiftStoreBuyReq(ConfigDataGiftStoreItemInfo _1, int _1, string _1 = "")
+	public static bool GiftStoreBuyReq(ConfigDataGiftStoreItemInfo p1, int p2, string p3 = "")
 	{
-		return GiftStoreBuyReq(_1.ID, _1, _1, _1);
+		return GiftStoreBuyReq(p1.ID, p1, p2, p3);
 	}
 
-	public static bool HaveVoucher(ConfigDataGiftStoreItemInfo _1)
+	public static bool HaveVoucher(ConfigDataGiftStoreItemInfo p1)
 	{
 		return false;
 	}
 
-	public static void SendGiftStoreBuyStoreItemReq(int _1, ConfigDataGiftStoreItemInfo _1, int _1, string _1 = "")
+	public static void SendGiftStoreBuyStoreItemReq(int p1, ConfigDataGiftStoreItemInfo p2, int p3, string p4 = "")
 	{
-		if (_1 < 1)
+		if (p3 < 1)
 		{
-			Debug.LogError($"StoreUITask.SendGiftStoreBuyStoreItemReq number={_1} is less than 1.");
+			Debug.LogError($"StoreUITask.SendGiftStoreBuyStoreItemReq number={p3} is less than 1.");
 			return;
 		}
 		PDSDKGood good = default;
 		int num = -1;
 		if (PDSDK.Instance != null && PDSDK.IsLogin)
 		{
-			List<PDSDKGood> list = m_pdsdkGoods.FindAll((PDSDKGood pDSDKGood) => pDSDKGood.m_registerID == _1.GoodsRegisterId);
+			List<PDSDKGood> list = m_pdsdkGoods.FindAll((PDSDKGood pDSDKGood) => pDSDKGood.m_registerID == p2.GoodsRegisterId);
 			if (list.Count == 0)
 			{
-				Debug.LogError($"StoreUITask.SendGiftStoreBuyStoreItemReq failed to find goodid={_1.ID}");
+				Debug.LogError($"StoreUITask.SendGiftStoreBuyStoreItemReq failed to find goodid={p2.ID}");
 				return;
 			}
 			if (list.Count > 1)
 			{
-				Debug.LogError($"StoreUITask.SendGiftStoreBuyStoreItemReq more than 1 good with goodid={_1.ID}");
+				Debug.LogError($"StoreUITask.SendGiftStoreBuyStoreItemReq more than 1 good with goodid={p2.ID}");
 				return;
 			}
 			good = list.get_Item(0);
 			num = VoucherSDKIDToItemID(good.m_voucherItemID);
 			ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-			if (num >= 0 && (double)playerContext.GamePlayer._0024iJD() < good.m_price * 10.0)
+			if (num >= 0 && (double)playerContext.GamePlayer._0024kKD() < good.m_price * 10.0)
 			{
 				num = -1;
 			}
 		}
 		if (num < 0)
 		{
-			SendGiftReq(_1, _1, _1);
+			SendGiftReq(p1, p2, p4);
 			return;
 		}
 		VoucherMessageBoxUITask.StartUITask((int)good.m_price).ActionOnUseVoucherResult = (bool flag) =>
 		{
 			if (!flag)
 			{
-				SendGiftReq(_1, _1, _1);
+				SendGiftReq(p1, p2, p4);
 			}
 			else
 			{
-				VouchekRechargeNetTask vouchekRechargeNetTask = new VouchekRechargeNetTask(good, _1.CommodityID, _1);
+				VouchekRechargeNetTask vouchekRechargeNetTask = new VouchekRechargeNetTask(good, p2.CommodityID, p4);
 				vouchekRechargeNetTask.EventOnStop += (Task task) =>
 				{
-					OnVoucherAck((VouchekRechargeNetTask)task, _1);
+					OnVoucherAck((VouchekRechargeNetTask)task, p4);
 				};
 				vouchekRechargeNetTask.Start();
 			}
 		};
 	}
 
-	private static void SendGiftReq(int _1, ConfigDataGiftStoreItemInfo _1, string _1)
+	private static void SendGiftReq(int p1, ConfigDataGiftStoreItemInfo p2, string p3)
 	{
-		GiftStoreBuyStoreItemNetTask giftStoreBuyStoreItemNetTask = new GiftStoreBuyStoreItemNetTask(_1, _1, _1);
+		GiftStoreBuyStoreItemNetTask giftStoreBuyStoreItemNetTask = new GiftStoreBuyStoreItemNetTask(p2, p1, p3);
 		giftStoreBuyStoreItemNetTask.EventOnStop += (Task task) =>
 		{
 			GiftStoreBuyStoreItemNetTask giftStoreBuyStoreItemNetTask2 = task as GiftStoreBuyStoreItemNetTask;
@@ -429,25 +429,25 @@ public static class GameDoPay
 			}
 			else
 			{
-				OnGiftReqAckSucceed(giftStoreBuyStoreItemNetTask2, _1);
+				OnGiftReqAckSucceed(giftStoreBuyStoreItemNetTask2, p3);
 			}
 		};
 		giftStoreBuyStoreItemNetTask.Start();
 	}
 
-	private static void OnGiftReqAckSucceed(GiftStoreBuyStoreItemNetTask _1, string _1 = "")
+	private static void OnGiftReqAckSucceed(GiftStoreBuyStoreItemNetTask p1, string p2 = "")
 	{
-		GiftStoreItem giftStoreItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lzD(_1.GoodsIDInStore);
-		StoreGiftWareItem.ClearNew(_1.GoodsIDInStore, StoreGiftWareItem.StoreItemRefreshTurnID(giftStoreItem, _1.m_giftStoreItemGoodsCfg), false);
+		GiftStoreItem p3 = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024nae(p1.GoodsIDInStore);
+		StoreGiftWareItem.ClearNew(p1.GoodsIDInStore, StoreGiftWareItem.StoreItemRefreshTurnID(p3, p1.m_giftStoreItemGoodsCfg), p3: false);
 		if (PDSDK.Instance != null && PDSDK.IsLogin)
 		{
-			GiftStoreCollectionItemCustomParams giftStoreCollectionItemCustomParams = JsonConvert.DeserializeObject<GiftStoreCollectionItemCustomParams>(_1);
+			GiftStoreCollectionItemCustomParams giftStoreCollectionItemCustomParams = JsonConvert.DeserializeObject<GiftStoreCollectionItemCustomParams>(p2);
 			if (giftStoreCollectionItemCustomParams == null)
 			{
 				giftStoreCollectionItemCustomParams = new GiftStoreCollectionItemCustomParams();
 			}
-			giftStoreCollectionItemCustomParams.InstanceId = _1.InstanceId;
-			PDSDKRequestBuyGoods(_1.m_giftStoreItemGoodsCfg.CommodityID, 1, JsonConvert.SerializeObject(giftStoreCollectionItemCustomParams));
+			giftStoreCollectionItemCustomParams.InstanceId = p1.InstanceId;
+			PDSDKRequestBuyGoods(p1.m_giftStoreItemGoodsCfg.CommodityID, 1, JsonConvert.SerializeObject(giftStoreCollectionItemCustomParams));
 		}
 		else
 		{
@@ -455,30 +455,30 @@ public static class GameDoPay
 		}
 	}
 
-	private static void OnVoucherAck(VouchekRechargeNetTask _1, string _1 = "")
+	private static void OnVoucherAck(VouchekRechargeNetTask p1, string p2 = "")
 	{
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1.Result, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1.Result, TipWindowUITask.TipType.Normal);
 		}
 		else
 		{
-			if (string.IsNullOrEmpty(_1.m_sdkerror))
+			if (string.IsNullOrEmpty(p1.m_sdkerror))
 			{
 				return;
 			}
-			if (_1.m_sdkerror != "1")
+			if (p1.m_sdkerror != "1")
 			{
 				List<ConfigDataSDKError> list = ConfigDataLoader.Instance.GetAllConfigDataSDKError().Values.ToList();
-				int num = list.FindIndex((ConfigDataSDKError configDataSDKError) => configDataSDKError.StringError == _1.m_sdkerror);
-				string text = "ZLong error code：" + _1.m_sdkerror;
+				int num = list.FindIndex((ConfigDataSDKError configDataSDKError) => configDataSDKError.StringError == p1.m_sdkerror);
+				string text = "ZLong error code：" + p1.m_sdkerror;
 				if (num >= 0)
 				{
 					text = list.get_Item(num).VoucherError;
 				}
-				MessageBox.Show(text + ConfigDataUtils._0024nGb(StringTableId.StringTableId_SDKErrorDopayContinue), () =>
+				MessageBox.Show(text + ConfigDataUtils._0024thb(StringTableId.StringTableId_SDKErrorDopayContinue), () =>
 				{
-					PDSDKRequestBuyGoods(_1.m_commodityID, 1, _1);
+					PDSDKRequestBuyGoods(p1.m_commodityID, 1, p2);
 				}, () =>
 				{
 				});
@@ -486,13 +486,13 @@ public static class GameDoPay
 			else
 			{
 				List<ConfigDataSDKError> list2 = ConfigDataLoader.Instance.GetAllConfigDataSDKError().Values.ToList();
-				int num2 = list2.FindIndex((ConfigDataSDKError configDataSDKError) => configDataSDKError.StringError == _1.m_sdkerror);
-				string text2 = "ZLong ret code：" + _1.m_sdkerror;
+				int num2 = list2.FindIndex((ConfigDataSDKError configDataSDKError) => configDataSDKError.StringError == p1.m_sdkerror);
+				string p3 = "ZLong ret code：" + p1.m_sdkerror;
 				if (num2 >= 0)
 				{
-					text2 = list2.get_Item(num2).VoucherError;
+					p3 = list2.get_Item(num2).VoucherError;
 				}
-				TipWindowUITask.ShowTipWindow(text2);
+				TipWindowUITask.ShowTipWindow(p3);
 			}
 		}
 	}
@@ -508,9 +508,9 @@ public static class GameDoPay
 		if (storeTypeId == 4)
 		{
 			GiftStoreCancelBuyNetTask giftStoreCancelBuyNetTask = new GiftStoreCancelBuyNetTask(realGoodsId);
-			giftStoreCancelBuyNetTask.EventOnStop += (Task task) =>
+			giftStoreCancelBuyNetTask.EventOnStop += (Task p1) =>
 			{
-				GiftStoreCancelBuyNetTask giftStoreCancelBuyNetTask2 = task as GiftStoreCancelBuyNetTask;
+				GiftStoreCancelBuyNetTask giftStoreCancelBuyNetTask2 = p1 as GiftStoreCancelBuyNetTask;
 				if (giftStoreCancelBuyNetTask2.Result != 0)
 				{
 					CommonUtility.ShowErrorCodeStringInfo(giftStoreCancelBuyNetTask2.Result);
@@ -526,47 +526,47 @@ public static class GameDoPay
 		m_curBuyingGoodsId = null;
 	}
 
-	public static void CheckOrderReward(Action _1 = null)
+	public static void CheckOrderReward(Action p1 = null)
 	{
 		if (IsProcessOrder)
 		{
 			return;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IEnumerable<string> enumerable = projectUPlayerContext.GamePlayer._0024jxd();
+		IEnumerable<string> enumerable = projectUPlayerContext.GamePlayer._0024lyd();
 		if (enumerable == null || enumerable.Count() == 0)
 		{
 			return;
 		}
 		IsProcessOrder = true;
-		string text = enumerable.First();
-		projectUPlayerContext.GamePlayer._0024kxd(text);
-		SendPullOrderRewardReq(text, () =>
+		string p2 = enumerable.First();
+		projectUPlayerContext.GamePlayer._0024myd(p2);
+		SendPullOrderRewardReq(p2, () =>
 		{
 			IsProcessOrder = false;
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
-			CheckOrderReward(_1);
+			CheckOrderReward(p1);
 		}, () =>
 		{
 			IsProcessOrder = false;
 		});
 	}
 
-	public static void SendPullOrderRewardReq(string _1, Action _1 = null, Action _1 = null)
+	public static void SendPullOrderRewardReq(string p1, Action p2 = null, Action p3 = null)
 	{
-		PullOrderRewardNetTask pullOrderRewardNetTask = new PullOrderRewardNetTask(_1);
+		PullOrderRewardNetTask pullOrderRewardNetTask = new PullOrderRewardNetTask(p1);
 		pullOrderRewardNetTask.EventOnStop += (Task task) =>
 		{
 			PullOrderRewardNetTask pullOrderRewardNetTask2 = task as PullOrderRewardNetTask;
 			if (pullOrderRewardNetTask2.Result != 0)
 			{
 				Debug.LogError($"SendPullOrderRewardAck Error: {pullOrderRewardNetTask2.Result}");
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
 			}
 			else if (pullOrderRewardNetTask2.Reward.Rewards.Count > 0)
@@ -578,17 +578,17 @@ public static class GameDoPay
 					BagItem item = new BagItem(itemInfo.ItemType, itemInfo.ItemId, itemInfo.Count);
 					m_getRwdBagItems.Add(item);
 				}
-				ShowRewardUITask.StartUITask(m_getRwdBagItems, _1: false, () =>
+				ShowRewardUITask.StartUITask(m_getRwdBagItems, p2: false, () =>
 				{
-					if (_1 != null)
+					if (p2 != null)
 					{
-						_1();
+						p2();
 					}
 				});
 			}
-			else if (_1 != null)
+			else if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		};
 		pullOrderRewardNetTask.Start();

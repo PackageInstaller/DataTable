@@ -54,20 +54,20 @@ public class BuddhaUIScoreItem : ScrollItemBaseUIController
 
 	public static string m_spPart0 = "Part0";
 
-	public void InitPool(EasyObjectPool _1)
+	public void InitPool(EasyObjectPool p1)
 	{
-		m_scrollPool = _1;
-		Init(this, _1: false);
+		m_scrollPool = p1;
+		Init(this, p2: false);
 	}
 
-	public void InitInfo(int _1, BuddhaParameterComp _1)
+	public void InitInfo(int p1, BuddhaParameterComp p2)
 	{
-		int levelMaxScore = _1.m_levelMaxScore;
+		int levelMaxScore = p2.m_levelMaxScore;
 		string empty = string.Empty;
 		m_score = levelMaxScore - ItemIndex;
 		if (m_score < 0)
 		{
-			Debug.Log($"buddha totalcount={levelMaxScore}, ItemIndex={ItemIndex},m_score={m_score}, levelId={_1.m_curLevelInfo.ID}");
+			Debug.Log($"buddha totalcount={levelMaxScore}, ItemIndex={ItemIndex},m_score={m_score}, levelId={p2.m_curLevelInfo.ID}");
 		}
 		if (m_score != 0)
 		{
@@ -121,24 +121,24 @@ public class BuddhaUIScoreItem : ScrollItemBaseUIController
 		}
 	}
 
-	public void UpdateState(bool _1, BuddhaParameterComp _1)
+	public void UpdateState(bool p1, BuddhaParameterComp p2)
 	{
-		string towerUICommonCtrlState = _1.TowerUICommonCtrlState;
+		string towerUICommonCtrlState = p2.TowerUICommonCtrlState;
 		if (!m_towerStateCtrl.CheckCurrentUIState(towerUICommonCtrlState))
 		{
 			m_towerStateCtrl.SetToUIStateExtra(towerUICommonCtrlState);
 		}
-		bool flag = _1.scoreRewardConfig.ContainsKey(m_score);
-		int num = (flag ? _1.scoreRewardConfig.get_Item(m_score).Reward : 0);
+		bool flag = p2.scoreRewardConfig.ContainsKey(m_score);
+		int num = (flag ? p2.scoreRewardConfig.get_Item(m_score).Reward : 0);
 		if (m_dropId != num)
 		{
 			m_dropId = num;
-			List<BagItem> _2 = null;
+			List<BagItem> p3 = null;
 			if (m_dropId > 0)
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(num, out _2);
+				CommonLogicUtil.ConvertDropIdToBagItemBase(num, out p3);
 			}
-			m_rewardItem = ((_2 != null && _2.Count > 0) ? _2.get_Item(0) : null);
+			m_rewardItem = ((p3 != null && p3.Count > 0) ? p3.get_Item(0) : null);
 		}
 		m_rewardObj.SetActiveSafely(flag && m_rewardItem != null);
 		if (m_rewardItem != null && null != m_rewardIcon && null != m_rewardNumTxt)
@@ -150,49 +150,49 @@ public class BuddhaUIScoreItem : ScrollItemBaseUIController
 		{
 			m_scoreTxt.text = m_score.ToString();
 		}
-		UpdateSelectState(_1);
+		UpdateSelectState(p2);
 	}
 
-	public void UpdateSelectState(BuddhaParameterComp _1)
+	public void UpdateSelectState(BuddhaParameterComp p1)
 	{
-		if (!(null == _1))
+		if (!(null == p1))
 		{
-			bool flag = _1.scoreRewardConfig.ContainsKey(m_score);
-			bool flag2 = _1.selectScore >= m_score && _1.selectScore > 0;
-			bool flag3 = _1.selectScore > m_score;
+			bool flag = p1.scoreRewardConfig.ContainsKey(m_score);
+			bool flag2 = p1.selectScore >= m_score && p1.selectScore > 0;
+			bool p2 = p1.selectScore > m_score;
 			m_stateCtrl.SetToUIStateExtra(flag2 ? "Normal" : "Lock");
-			m_lizi.SetActiveSafely(flag3);
+			m_lizi.SetActiveSafely(p2);
 			if (null != m_rewardGot)
 			{
-				m_rewardGot.SetActiveSafely(flag && _1.highestDifficultyScore >= m_score);
+				m_rewardGot.SetActiveSafely(flag && p1.highestDifficultyScore >= m_score);
 			}
 		}
 	}
 
-	public void ShowActiveLIZI(int _1, int _1)
+	public void ShowActiveLIZI(int p1, int p2)
 	{
-		if (_1 < _1 && m_score == _1 && !(null == m_tweenLizi))
+		if (p1 < p2 && m_score == p2 && !(null == m_tweenLizi))
 		{
 			m_stateCtrl.SetToUIStateExtra("Active");
-			m_tweenLizi.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+			m_tweenLizi.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 			{
 				m_tweenLizi.SetToUIStateExtra("Close");
 			});
 		}
 	}
 
-	private void InitChildObject(GameObject _1)
+	private void InitChildObject(GameObject p1)
 	{
-		m_stateCtrl = _1.transform.GetComponent<CommonUIStateController>();
-		m_towerStateCtrl = _1.transform.Find("TowerImage").GetComponent<CommonUIStateController>();
-		Transform transform = _1.transform.Find("LevelText");
+		m_stateCtrl = p1.transform.GetComponent<CommonUIStateController>();
+		m_towerStateCtrl = p1.transform.Find("TowerImage").GetComponent<CommonUIStateController>();
+		Transform transform = p1.transform.Find("LevelText");
 		m_scoreTxt = ((null != transform) ? transform.GetComponent<Text>() : null);
-		m_rewardObj = _1.transform.Find("RewardItem");
+		m_rewardObj = p1.transform.Find("RewardItem");
 		m_rewardIcon = ((null != m_rewardObj) ? m_rewardObj.Find("IconImage").GetComponent<Image>() : null);
 		m_rewardNumTxt = ((null != m_rewardObj) ? m_rewardObj.Find("CountText").GetComponent<Text>() : null);
 		m_rewardGot = ((null != m_rewardObj) ? m_rewardObj.Find("Got") : null);
-		m_lizi = _1.transform.Find("Lizi");
-		Transform transform2 = _1.transform.Find("ActiveEffect");
+		m_lizi = p1.transform.Find("Lizi");
+		Transform transform2 = p1.transform.Find("ActiveEffect");
 		m_tweenLizi = ((null != transform2) ? transform2.GetComponent<CommonUIStateController>() : null);
 		Button button = ((null != m_rewardObj) ? m_rewardObj.GetComponent<Button>() : null);
 		if (null != button)

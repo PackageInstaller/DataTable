@@ -111,19 +111,19 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 		SetButtonClickListener("m_unuseBtn", OnUnuseBtnClick);
 		SetButtonClickListener("m_rightBgBtn", OnRightBgBtnClick);
 		SetButtonClickListener("m_tipPanelBgBtn", OnRightBgBtnClick);
-		m_buffItemPrefab.SetActiveSafely(_1: false);
-		m_buffItemPrefab2.SetActiveSafely(_1: false);
+		m_buffItemPrefab.SetActiveSafely(p2: false);
+		m_buffItemPrefab2.SetActiveSafely(p2: false);
 		m_fabaoItemCtrls.Clear();
 		m_objPool.EventOnPoolObjectCreated += OnFaBaoItemCreate;
 		m_objPool.CreatePools();
-		m_fabaoItemPrefab.SetActiveSafely(_1: false);
+		m_fabaoItemPrefab.SetActiveSafely(p2: false);
 		m_fabaoTipCtrl = GameObjectUtility.AddControllerToGameObject<CharacterWeaponFaBaoTipUIController>(m_tipPanel);
 		CharacterWeaponFaBaoTipUIController fabaoTipCtrl = m_fabaoTipCtrl;
 		fabaoTipCtrl.EventOnCharUseFaBao = (Action<int, FaBaoActor, int>)Delegate.Combine(fabaoTipCtrl.EventOnCharUseFaBao, new Action<int, FaBaoActor, int>(OnEventUseFaBao));
 		CharacterWeaponFaBaoTipUIController fabaoTipCtrl2 = m_fabaoTipCtrl;
 		fabaoTipCtrl2.EventOnCharUnuseFaBao = (Action<int, FaBaoActor, int>)Delegate.Combine(fabaoTipCtrl2.EventOnCharUnuseFaBao, new Action<int, FaBaoActor, int>(OnEventUnuseFaBao));
-		m_tipPanel.SetActiveSafely(_1: false);
-		m_tipPanelBgBtn.SetActiveSafely(_1: true);
+		m_tipPanel.SetActiveSafely(p2: false);
+		m_tipPanelBgBtn.SetActiveSafely(p2: true);
 	}
 
 	public override void Clear()
@@ -146,43 +146,43 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 		m_currCharUsingFaBaoActor = null;
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(StaticActor _1, bool _1 = true, CharacterDetailDataType _1 = CharacterDetailDataType.Normal)
+	public void RefreshView(StaticActor p1, bool p2 = true, CharacterDetailDataType p3 = CharacterDetailDataType.Normal)
 	{
-		m_sActor = _1;
-		m_charType = _1;
+		m_sActor = p1;
+		m_charType = p3;
 		UpdateFaBaoDatas();
 		UpdateBuffData();
 		RefreshBuffInfo();
-		RefreshFaBaoListView(_1);
+		RefreshFaBaoListView(p2);
 	}
 
-	public void ShowFaBaoTip(FaBaoActor _1, int _1, int _1 = 0)
+	public void ShowFaBaoTip(FaBaoActor p1, int p2, int p3 = 0)
 	{
-		m_fabaoTipCtrl.m_rootStateCtrl.SetToUIStateExtra("Show", false, false);
-		m_fabaoTipCtrl.RefreshView(_1, _1, _1, m_charType);
+		m_fabaoTipCtrl.m_rootStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
+		m_fabaoTipCtrl.RefreshView(p1, p2, p3, m_charType);
 	}
 
 	public void CloseFaBaoTip()
 	{
 		if (m_fabaoTipCtrl.gameObject.activeSelf)
 		{
-			m_fabaoTipCtrl.m_rootStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_fabaoTipCtrl.m_rootStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 			{
-				m_fabaoTipCtrl.gameObject.SetActiveSafely(_1: false);
+				m_fabaoTipCtrl.gameObject.SetActiveSafely(p2: false);
 			});
 		}
 	}
 
-	public void SetSelectFaBaoSlot(int _1, int _1)
+	public void SetSelectFaBaoSlot(int p1, int p2)
 	{
-		s_selectedFaBaoId = _1;
-		s_selectedFaBaoSlotIndex = _1;
+		s_selectedFaBaoId = p1;
+		s_selectedFaBaoSlotIndex = p2;
 		OnEventRefreshSelect();
 	}
 
@@ -192,10 +192,10 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 		m_titleBingRen.SetActiveSafely(!flag);
 		m_titleFabao.SetActiveSafely(flag);
 		m_unuseBtn.SetActiveSafely(flag);
-		m_fabaoIconGroupStateCtrl.SetToUIStateExtra(flag ? "Icon" : "NoneIcon", true, false);
+		m_fabaoIconGroupStateCtrl.SetToUIStateExtra(flag ? "Icon" : "NoneIcon", p2: true, p3: false);
 		if (flag)
 		{
-			FaBaoUtility.SetFaBaoSmallIcon(m_fabaoImg, m_currCharUsingFaBaoActor._0024RNC());
+			FaBaoUtility.SetFaBaoSmallIcon(m_fabaoImg, m_currCharUsingFaBaoActor._0024qOC());
 		}
 		if (flag)
 		{
@@ -203,12 +203,12 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 			for (i = 0; i < m_currBuffDesc.Count; i++)
 			{
 				CharacterWeaponFaBaoBuffItemUIController orCreateBuffItem = GetOrCreateBuffItem(i);
-				orCreateBuffItem.SetActiveSafely(_1: true);
+				orCreateBuffItem.SetActiveSafely(p2: true);
 				orCreateBuffItem.Refresh(m_currBuffDesc.get_Item(i));
 			}
 			for (; i < m_buffCtrls.Count; i++)
 			{
-				m_buffCtrls.get_Item(i).SetActiveSafely(_1: false);
+				m_buffCtrls.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 		else
@@ -217,25 +217,25 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 			for (j = 0; j < m_currBuffDesc.Count; j++)
 			{
 				CharacterWeaponFaBaoBuffItemUIController orCreateBuffItem2 = GetOrCreateBuffItem2(j);
-				orCreateBuffItem2.SetActiveSafely(_1: true);
+				orCreateBuffItem2.SetActiveSafely(p2: true);
 				orCreateBuffItem2.Refresh(m_currBuffDesc.get_Item(j));
 			}
 			for (; j < m_buffCtrls2.Count; j++)
 			{
-				m_buffCtrls2.get_Item(j).SetActiveSafely(_1: false);
+				m_buffCtrls2.get_Item(j).SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private void RefreshFaBaoListView(bool _1 = true)
+	private void RefreshFaBaoListView(bool p1 = true)
 	{
 		m_fabaoListView.totalCount = m_fabaoDatas.Count;
-		m_fabaoListView.RefillCells((!_1) ? m_fabaoListView.StartItemIndex : 0, _1);
+		m_fabaoListView.RefillCells((!p1) ? m_fabaoListView.StartItemIndex : 0, p1);
 	}
 
-	private void OnFaBaoItemCreate(string _1, GameObject _1)
+	private void OnFaBaoItemCreate(string p1, GameObject p2)
 	{
-		CharacterWeaponFaBaoItemUIController characterWeaponFaBaoItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterWeaponFaBaoItemUIController>(_1);
+		CharacterWeaponFaBaoItemUIController characterWeaponFaBaoItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterWeaponFaBaoItemUIController>(p2);
 		characterWeaponFaBaoItemUIController.EventOnItemUpdate = (Action<CharacterWeaponFaBaoItemUIController>)Delegate.Combine(characterWeaponFaBaoItemUIController.EventOnItemUpdate, new Action<CharacterWeaponFaBaoItemUIController>(OnHeroItemUpdate));
 		characterWeaponFaBaoItemUIController.EventOnRefreshSelectSlot = (Action)Delegate.Combine(characterWeaponFaBaoItemUIController.EventOnRefreshSelectSlot, new Action(OnEventRefreshSelect));
 		characterWeaponFaBaoItemUIController.EventOnShowFaBaoTip = (Action<FaBaoActor, int>)Delegate.Combine(characterWeaponFaBaoItemUIController.EventOnShowFaBaoTip, new Action<FaBaoActor, int>(OnEventShowFaBaoTip));
@@ -243,19 +243,19 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 		m_fabaoItemCtrls.Add(characterWeaponFaBaoItemUIController);
 	}
 
-	private void OnHeroItemUpdate(CharacterWeaponFaBaoItemUIController _1)
+	private void OnHeroItemUpdate(CharacterWeaponFaBaoItemUIController p1)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			_1.Refresh(m_fabaoDatas.GetValueSafely(_1.ItemIndex), m_sActor);
+			p1.Refresh(m_fabaoDatas.GetValueSafely(p1.ItemIndex), m_sActor);
 		}
 	}
 
-	private void OnUnuseBtnClick(UIControllerBase _1)
+	private void OnUnuseBtnClick(UIControllerBase p1)
 	{
 		if (m_sActor != null)
 		{
-			OnEventUnuseFaBao(m_sActor._0024MIC(), m_currCharUsingFaBaoActor, m_currCharUsingFaBaoSlotId);
+			OnEventUnuseFaBao(m_sActor._0024IJC(), m_currCharUsingFaBaoActor, m_currCharUsingFaBaoSlotId);
 		}
 	}
 
@@ -270,16 +270,16 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 		}
 	}
 
-	private void OnEventUseFaBao(int _1, FaBaoActor _1, int _1)
+	private void OnEventUseFaBao(int p1, FaBaoActor p2, int p3)
 	{
-		if (_1 == null || _1 <= 0)
+		if (p2 == null || p3 <= 0)
 		{
 			return;
 		}
-		StaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charType, _1) as StaticActor;
-		if (!FaBaoUtility.IsFaBaoFuMoForCareerOk(_1._0024RNC(), staticActor))
+		StaticActor p4 = CustomizedCharacterUIUtility.GetStaticActor(m_charType, p1) as StaticActor;
+		if (!FaBaoUtility.IsFaBaoFuMoForCareerOk(p2._0024qOC(), p4))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoFuMoWrongCareer));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_FaBaoFuMoWrongCareer));
 			return;
 		}
 		Action<bool> netOK = (bool flag) =>
@@ -287,26 +287,26 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 			if (flag)
 			{
 				CloseFaBaoTip();
-				RefreshView(m_sActor, _1: false, m_charType);
-				Singleton<EventManager>.Instance._0024vNb(EventID.FaBao_WeaponFuMoChanged);
+				RefreshView(m_sActor, p2: false, m_charType);
+				Singleton<EventManager>.Instance._0024bOb(EventID.FaBao_WeaponFuMoChanged);
 			}
 		};
 		if (m_charType != CharacterDetailDataType.EquipSeparator)
 		{
-			new FaBaoEnchantCharNetTask(_1._0024RNC(), _1, _1).Send((FaBaoEnchantCharNetTask faBaoEnchantCharNetTask) =>
+			new FaBaoEnchantCharNetTask(p2._0024qOC(), p3, p1).Send((FaBaoEnchantCharNetTask faBaoEnchantCharNetTask) =>
 			{
 				netOK(faBaoEnchantCharNetTask.Result == 0);
 			});
 		}
 		else
 		{
-			EquipSeparatorWrapper.SendEquipFabaoMsg(_1, _1._0024RNC(), _1, _1: true, netOK);
+			EquipSeparatorWrapper.SendEquipFabaoMsg(p1, p2._0024qOC(), p3, p4: true, netOK);
 		}
 	}
 
-	private void OnEventUnuseFaBao(int _1, FaBaoActor _1, int _1)
+	private void OnEventUnuseFaBao(int p1, FaBaoActor p2, int p3)
 	{
-		if (_1 == null || _1 <= 0)
+		if (p2 == null || p3 <= 0)
 		{
 			return;
 		}
@@ -315,42 +315,42 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 			if (flag)
 			{
 				CloseFaBaoTip();
-				RefreshView(m_sActor, _1: false, m_charType);
-				Singleton<EventManager>.Instance._0024vNb(EventID.FaBao_WeaponFuMoChanged);
+				RefreshView(m_sActor, p2: false, m_charType);
+				Singleton<EventManager>.Instance._0024bOb(EventID.FaBao_WeaponFuMoChanged);
 			}
 		};
-		Action action = () =>
+		Action p4 = () =>
 		{
 			if (m_charType != CharacterDetailDataType.EquipSeparator)
 			{
-				new FaBaoEnchantCharNetTask(_1._0024RNC(), _1, 0).Send((FaBaoEnchantCharNetTask faBaoEnchantCharNetTask) =>
+				new FaBaoEnchantCharNetTask(p2._0024qOC(), p3, 0).Send((FaBaoEnchantCharNetTask faBaoEnchantCharNetTask) =>
 				{
 					netOK(faBaoEnchantCharNetTask.Result == 0);
 				});
 			}
 			else
 			{
-				EquipSeparatorWrapper.SendEquipFabaoMsg(GameStaticVar.gamePlayer._0024NVd(Singleton<EquipSeparatorDataManager>.Instance.GetEquipSeparatorType(), _1._0024RNC(), _1), _1._0024RNC(), _1, _1: false, netOK);
+				EquipSeparatorWrapper.SendEquipFabaoMsg(GameStaticVar.gamePlayer._0024PWd(Singleton<EquipSeparatorDataManager>.Instance.GetEquipSeparatorType(), p2._0024qOC(), p3), p2._0024qOC(), p3, p4: false, netOK);
 			}
 		};
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoFuMoConfirmUnuseFaBao), action, null);
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_FaBaoFuMoConfirmUnuseFaBao), p4, null);
 	}
 
-	private void OnEventShowFaBaoTip(FaBaoActor _1, int _1)
+	private void OnEventShowFaBaoTip(FaBaoActor p1, int p2)
 	{
-		ShowFaBaoTip(_1, (m_sActor != null) ? m_sActor._0024MIC() : 0, _1);
+		ShowFaBaoTip(p1, (m_sActor != null) ? m_sActor._0024IJC() : 0, p2);
 	}
 
-	private void OnRightBgBtnClick(UIControllerBase _1)
+	private void OnRightBgBtnClick(UIControllerBase p1)
 	{
 		CloseFaBaoTip();
 	}
 
-	private CharacterWeaponFaBaoBuffItemUIController GetOrCreateBuffItem(int _1)
+	private CharacterWeaponFaBaoBuffItemUIController GetOrCreateBuffItem(int p1)
 	{
-		if (_1 < m_buffCtrls.Count)
+		if (p1 < m_buffCtrls.Count)
 		{
-			return m_buffCtrls.get_Item(_1);
+			return m_buffCtrls.get_Item(p1);
 		}
 		CharacterWeaponFaBaoBuffItemUIController characterWeaponFaBaoBuffItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterWeaponFaBaoBuffItemUIController>(GameObjectInstanteUtil.Instantiate(m_buffItemPrefab, m_buffListViewContent.transform));
 		characterWeaponFaBaoBuffItemUIController.Init();
@@ -358,11 +358,11 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 		return characterWeaponFaBaoBuffItemUIController;
 	}
 
-	private CharacterWeaponFaBaoBuffItemUIController GetOrCreateBuffItem2(int _1)
+	private CharacterWeaponFaBaoBuffItemUIController GetOrCreateBuffItem2(int p1)
 	{
-		if (_1 < m_buffCtrls2.Count)
+		if (p1 < m_buffCtrls2.Count)
 		{
-			return m_buffCtrls2.get_Item(_1);
+			return m_buffCtrls2.get_Item(p1);
 		}
 		CharacterWeaponFaBaoBuffItemUIController characterWeaponFaBaoBuffItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterWeaponFaBaoBuffItemUIController>(GameObjectInstanteUtil.Instantiate(m_buffItemPrefab2, m_buffListViewContent2.transform));
 		characterWeaponFaBaoBuffItemUIController.Init();
@@ -379,10 +379,10 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 			m_currBuffDesc.Clear();
 			return;
 		}
-		int charWeaponUsingFaBao = CustomizedCharacterUIUtility.GetCharWeaponUsingFaBao(m_charType, m_sActor._0024MIC(), out m_currCharUsingFaBaoSlotId);
+		int charWeaponUsingFaBao = CustomizedCharacterUIUtility.GetCharWeaponUsingFaBao(m_charType, m_sActor._0024IJC(), out m_currCharUsingFaBaoSlotId);
 		if (charWeaponUsingFaBao > 0)
 		{
-			m_currCharUsingFaBaoActor = GameStaticVar.gamePlayer._0024WsD(charWeaponUsingFaBao) as FaBaoActor;
+			m_currCharUsingFaBaoActor = GameStaticVar.gamePlayer._0024YtD(charWeaponUsingFaBao) as FaBaoActor;
 			FaBaoUtility.GetFaBaoFuMoCharWeaponBuffDatas(charWeaponUsingFaBao, m_currBuffDesc);
 		}
 		else
@@ -398,7 +398,7 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 		m_fabaoDatas.Clear();
 		foreach (KeyValuePair<int, ConfigDataFaBaoInfo> item in ConfigDataLoader.Instance.GetAllConfigDataFaBaoInfo())
 		{
-			FaBaoActor faBaoActor = gamePlayer._0024WsD(item.Key) as FaBaoActor;
+			FaBaoActor faBaoActor = gamePlayer._0024YtD(item.Key) as FaBaoActor;
 			if (!FaBaoUtility.IsFaBaoFuMoSlotsAllLocked(faBaoActor))
 			{
 				FaBaoUIData faBaoUIData = new FaBaoUIData();

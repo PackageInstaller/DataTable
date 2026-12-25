@@ -7,6 +7,6 @@ public class GuideConditionXianJianCampEventFinished : GuideCondition
 {
 	protected override bool OnCheck()
 	{
-		return gamePlayer._0024OgD(GetParam<int>(0));
+		return gamePlayer._0024QhD(GetParam<int>(0));
 	}
 }

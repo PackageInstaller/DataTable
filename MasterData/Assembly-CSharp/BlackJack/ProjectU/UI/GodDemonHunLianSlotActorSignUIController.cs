@@ -14,13 +14,13 @@ public class GodDemonHunLianSlotActorSignUIController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_propertyImage;
 
-	public void UpdateView(ActorSign _1 = ActorSign.ActorSign_Unknow, bool _1 = true)
+	public void UpdateView(ActorSign p1 = ActorSign.ActorSign_Unknow, bool p2 = true)
 	{
-		string text = (((_1 == ActorSign.ActorSign_Unknow) | _1) ? "Empty" : "Normal");
-		m_stateCtrl.SetToUIStateExtra(text);
-		if (_1 != ActorSign.ActorSign_Unknow)
+		string p3 = (((p1 == ActorSign.ActorSign_Unknow) | p2) ? "Empty" : "Normal");
+		m_stateCtrl.SetToUIStateExtra(p3);
+		if (p1 != ActorSign.ActorSign_Unknow)
 		{
-			m_propertyImage.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(_1));
+			m_propertyImage.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(p1));
 		}
 	}
 }

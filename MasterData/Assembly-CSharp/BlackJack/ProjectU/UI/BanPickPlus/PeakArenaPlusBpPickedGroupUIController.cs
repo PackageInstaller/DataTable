@@ -24,22 +24,22 @@ public class PeakArenaPlusBpPickedGroupUIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePickedHeroes(List<PeakArenaHeroData> _1, List<PeakArenaHeroData> _1, bool _1)
+	public void UpdatePickedHeroes(List<PeakArenaHeroData> p1, List<PeakArenaHeroData> p2, bool p3)
 	{
 		for (int i = 0; i < m_pickedHeroCtrls.Count; i++)
 		{
-			PeakArenaHeroData peakArenaHeroData = null;
-			bool flag = false;
-			if (i < _1.Count)
+			PeakArenaHeroData p4 = null;
+			bool p5 = false;
+			if (i < p1.Count)
 			{
-				peakArenaHeroData = _1.get_Item(i);
+				p4 = p1.get_Item(i);
 			}
-			else if (_1 && _1.Count > 0 && i - _1.Count < _1.Count)
+			else if (p3 && p2.Count > 0 && i - p1.Count < p2.Count)
 			{
-				peakArenaHeroData = _1.get_Item(i - _1.Count);
-				flag = true;
+				p4 = p2.get_Item(i - p1.Count);
+				p5 = true;
 			}
-			m_pickedHeroCtrls.get_Item(i).UpdateHeroInfo(peakArenaHeroData, flag);
+			m_pickedHeroCtrls.get_Item(i).UpdateHeroInfo(p4, p5);
 		}
 	}
 }

@@ -4,29 +4,29 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorSkill
 {
-	bool _0024Mmd(bool _1, int _1, out int _1);
+	bool _0024Ond(bool p1, int p2, out int p3);
 
-	bool _0024nmd(bool _1, int _1, out int _1);
+	bool _0024pnd(bool p1, int p2, out int p3);
 
-	bool _0024Nmd(bool _1, int _1, out int _1);
+	bool _0024Pnd(bool p1, int p2, out int p3);
 
-	bool _0024omd(bool _1, int _1, out int _1);
+	bool _0024qnd(bool p1, int p2, out int p3);
 
-	bool _0024Omd(bool _1, int _1, out int _1);
+	bool _0024Qnd(bool p1, int p2, out int p3);
 
-	bool _0024pmd(bool _1, int _1, out int _1);
+	bool _0024rnd(bool p1, int p2, out int p3);
 
-	void _0024Pmd();
+	void _0024Rnd();
 
-	bool _0024qmd(int _1);
+	bool _0024snd(int p1);
 
-	bool _0024Qmd(bool _1, int _1, bool _1 = false);
+	bool _0024Snd(bool p1, int p2, bool p3 = false);
 
-	bool _0024rmd(int _1);
+	bool _0024tnd(int p1);
 
-	SkillFormType _0024Rmd(int _1);
+	SkillFormType _0024Tnd(int p1);
 
-	SkillFormType _0024smd(int _1);
+	SkillFormType _0024und(int p1);
 
-	ConfigDataSkillRangeInfo _0024Smd();
+	ConfigDataSkillRangeInfo _0024Und();
 }

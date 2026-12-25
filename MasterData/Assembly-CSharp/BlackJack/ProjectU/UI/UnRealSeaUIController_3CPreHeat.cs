@@ -31,9 +31,9 @@ public sealed class UnRealSeaUIController_3CPreHeat : UIControllerBase
 
 	private ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -52,10 +52,10 @@ public sealed class UnRealSeaUIController_3CPreHeat : UIControllerBase
 		base.Clear();
 	}
 
-	public void SetBelongUITask(UnRealSeaManualUITask_3CPreHeat _1)
+	public void SetBelongUITask(UnRealSeaManualUITask_3CPreHeat p1)
 	{
-		m_belongtask = _1;
-		m_currencyCtrl.m_belongTask = _1;
+		m_belongtask = p1;
+		m_currencyCtrl.m_belongTask = p1;
 	}
 
 	public void Show()

@@ -30,17 +30,17 @@ public class WishJewelryRewardRecordUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<WishJewelryRewardRecordItemUIController>(m_recordItemObj);
 		m_itemPool.Setup(m_recordItemObj, m_recordRoot);
-		m_recordItemObj.SetActiveSafely(_1: false);
+		m_recordItemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
-		WishJewelryPoolInfo poolInfo = WishJewelryUIUtil.GetPoolInfo(_1);
+		WishJewelryPoolInfo poolInfo = WishJewelryUIUtil.GetPoolInfo(p1);
 		m_itemPool.Deactive();
 		foreach (WishJewelrySelectRecordInfo selectedRecordInfo in poolInfo.SelectedRecordInfos)
 		{

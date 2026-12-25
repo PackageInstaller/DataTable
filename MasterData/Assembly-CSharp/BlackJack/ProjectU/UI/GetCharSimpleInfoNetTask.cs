@@ -15,10 +15,10 @@ public sealed class GetCharSimpleInfoNetTask : NetWorkTaskBase
 
 	public Dictionary<CharacterShowSwitchType, bool> ShowState { get; protected set; }
 
-	public GetCharSimpleInfoNetTask(string _1, int _1)
+	public GetCharSimpleInfoNetTask(string p1, int p2)
 	{
-		m_userId = _1;
-		m_charId = _1;
+		m_userId = p1;
+		m_charId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,11 +39,11 @@ public sealed class GetCharSimpleInfoNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnGetCharSimpleInfo(int _1, CharSimpleInfo _1, Dictionary<CharacterShowSwitchType, bool> _1)
+	private void OnGetCharSimpleInfo(int p1, CharSimpleInfo p2, Dictionary<CharacterShowSwitchType, bool> p3)
 	{
-		Result = _1;
-		CharSimpleInfo = _1;
-		ShowState = _1;
+		Result = p1;
+		CharSimpleInfo = p2;
+		ShowState = p3;
 		Stop();
 	}
 

@@ -92,59 +92,59 @@ public class SweepResultUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SweepResultUITask StartTaskSecrets(SecretsCopyType _1, int _1, BattleResultDataCollection _1, ItemGetApproachData _1, Action<bool> _1, Action<int> _1 = null)
+	public static SweepResultUITask StartTaskSecrets(SecretsCopyType p1, int p2, BattleResultDataCollection p3, ItemGetApproachData p4, Action<bool> p5, Action<int> p6 = null)
 	{
-		return StartTask(ESweepType.Secrets, _1, _1, 0, _1, _1, _1, _1);
+		return StartTask(ESweepType.Secrets, p1, p2, 0, p3, p4, p5, p6);
 	}
 
-	public static SweepResultUITask StartTaskWayPoint(int _1, int _1, BattleResultDataCollection _1, ItemGetApproachData _1, Action<bool> _1)
+	public static SweepResultUITask StartTaskWayPoint(int p1, int p2, BattleResultDataCollection p3, ItemGetApproachData p4, Action<bool> p5)
 	{
-		return StartTask(ESweepType.WayPoint, SecretsCopyType.SecretsCopyType_None, _1, _1, _1, _1, _1);
+		return StartTask(ESweepType.WayPoint, SecretsCopyType.SecretsCopyType_None, p1, p2, p3, p4, p5);
 	}
 
-	public static SweepResultUITask StartTaskRift(int _1, BattleResultDataCollection _1, ItemGetApproachData _1, Action<bool> _1)
+	public static SweepResultUITask StartTaskRift(int p1, BattleResultDataCollection p2, ItemGetApproachData p3, Action<bool> p4)
 	{
-		return StartTask(ESweepType.Rift, SecretsCopyType.SecretsCopyType_None, _1, 0, _1, _1, _1);
+		return StartTask(ESweepType.Rift, SecretsCopyType.SecretsCopyType_None, p1, 0, p2, p3, p4);
 	}
 
-	public static SweepResultUITask StartTaskJiuRuTower(JiuruTowerType _1, int _1, BattleResultDataCollection _1, ItemGetApproachData _1 = null, Action<bool> _1 = null, Action<int> _1 = null)
+	public static SweepResultUITask StartTaskJiuRuTower(JiuruTowerType p1, int p2, BattleResultDataCollection p3, ItemGetApproachData p4 = null, Action<bool> p5 = null, Action<int> p6 = null)
 	{
-		return StartTask(ESweepType.JiuRuTower, SecretsCopyType.SecretsCopyType_JiuRuTower, (int)_1, _1, _1, _1, _1, _1);
+		return StartTask(ESweepType.JiuRuTower, SecretsCopyType.SecretsCopyType_JiuRuTower, (int)p1, p2, p3, p4, p5, p6);
 	}
 
-	public static SweepResultUITask StartTaskBossChallengeEx(int _1, BattleResultDataCollection _1, ItemGetApproachData _1, Action<bool> _1)
+	public static SweepResultUITask StartTaskBossChallengeEx(int p1, BattleResultDataCollection p2, ItemGetApproachData p3, Action<bool> p4)
 	{
-		return StartTask(ESweepType.BossChallengeEx, SecretsCopyType.SecretsCopyType_None, _1, 0, _1, _1, _1);
+		return StartTask(ESweepType.BossChallengeEx, SecretsCopyType.SecretsCopyType_None, p1, 0, p2, p3, p4);
 	}
 
-	public static SweepResultUITask StartTaskUnRealSea(int _1, int _1, BattleResultDataCollection _1, ItemGetApproachData _1, Action<bool> _1 = null)
+	public static SweepResultUITask StartTaskUnRealSea(int p1, int p2, BattleResultDataCollection p3, ItemGetApproachData p4, Action<bool> p5 = null)
 	{
-		return StartTask(ESweepType.UnRealSea, SecretsCopyType.SecretsCopyType_None, _1, _1, _1, _1, _1);
+		return StartTask(ESweepType.UnRealSea, SecretsCopyType.SecretsCopyType_None, p1, p2, p3, p4, p5);
 	}
 
-	public static SweepResultUITask StartTaskStoreSweep(int _1, BattleResultDataCollection _1, ItemGetApproachData _1, Action<bool> _1)
+	public static SweepResultUITask StartTaskStoreSweep(int p1, BattleResultDataCollection p2, ItemGetApproachData p3, Action<bool> p4)
 	{
-		return StartTask(ESweepType.Store, SecretsCopyType.SecretsCopyType_None, _1, 0, _1, _1, _1);
+		return StartTask(ESweepType.Store, SecretsCopyType.SecretsCopyType_None, p1, 0, p2, p3, p4);
 	}
 
-	public static SweepResultUITask StartSweepTask(ESweepType _1, int _1, BattleResultDataCollection _1, ItemGetApproachData _1, Action<bool> _1)
+	public static SweepResultUITask StartSweepTask(ESweepType p1, int p2, BattleResultDataCollection p3, ItemGetApproachData p4, Action<bool> p5)
 	{
-		return StartTask(_1, SecretsCopyType.SecretsCopyType_None, _1, 0, _1, _1, _1);
+		return StartTask(p1, SecretsCopyType.SecretsCopyType_None, p2, 0, p3, p4, p5);
 	}
 
-	private static SweepResultUITask StartTask(ESweepType _1, SecretsCopyType _1, int _1, int _1, BattleResultDataCollection _1, ItemGetApproachData _1, Action<bool> _1, Action<int> _1 = null)
+	private static SweepResultUITask StartTask(ESweepType p1, SecretsCopyType p2, int p3, int p4, BattleResultDataCollection p5, ItemGetApproachData p6, Action<bool> p7, Action<int> p8 = null)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, typeof(SweepResultUITask).Name);
-		uIIntentReturnable.SetParam("secretsType", _1);
-		uIIntentReturnable.SetParam("sectionId", _1);
-		uIIntentReturnable.SetParam("eventId", _1);
-		uIIntentReturnable.SetParam("sweepType", _1);
-		uIIntentReturnable.SetParam("collection", _1);
-		uIIntentReturnable.SetParam("actionOnSweepSuccess", _1);
-		uIIntentReturnable.SetParam("actionOnSweepFail", _1);
-		uIIntentReturnable.SetParam("ApproachGetDataInfo", _1);
-		Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is SweepResultUITask result))
+		uIIntentReturnable.SetParam("secretsType", p2);
+		uIIntentReturnable.SetParam("sectionId", p3);
+		uIIntentReturnable.SetParam("eventId", p4);
+		uIIntentReturnable.SetParam("sweepType", p1);
+		uIIntentReturnable.SetParam("collection", p5);
+		uIIntentReturnable.SetParam("actionOnSweepSuccess", p7);
+		uIIntentReturnable.SetParam("actionOnSweepFail", p8);
+		uIIntentReturnable.SetParam("ApproachGetDataInfo", p6);
+		Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is SweepResultUITask result))
 		{
 			Debug.LogError("start SweepResultUITask error! ");
 			return null;
@@ -152,20 +152,20 @@ public class SweepResultUITask : UITask
 		return result;
 	}
 
-	public SweepResultUITask(string _1)
-		: base(_1)
+	public SweepResultUITask(string p1)
+		: base(p1)
 	{
 	}
 
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		m_playerContext.GamePlayer._0024lod(PlayerContext_OnEnergyChange);
+		m_playerContext.GamePlayer._0024npd(PlayerContext_OnEnergyChange);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		m_playerContext.GamePlayer._0024Lod(PlayerContext_OnEnergyChange);
+		m_playerContext.GamePlayer._0024Npd(PlayerContext_OnEnergyChange);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -219,18 +219,18 @@ public class SweepResultUITask : UITask
 		base.InitLayerStateOnLoadAllResCompleted();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_sweepInstance = null;
-		AnalyzeParam(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeParam(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		m_sweepInstance = null;
-		AnalyzeParam(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeParam(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -289,23 +289,23 @@ public class SweepResultUITask : UITask
 		base.UpdateDataCache();
 	}
 
-	private void AnalyzeParam(UIIntentCustom _1)
+	private void AnalyzeParam(UIIntentCustom p1)
 	{
-		m_sweepType = _1.GetStructParam<ESweepType>("sweepType");
-		m_secretsType = _1.GetStructParam<SecretsCopyType>("secretsType");
-		m_sectionId = _1.GetStructParam<int>("sectionId");
-		m_eventId = _1.GetStructParam<int>("eventId");
-		m_collection = _1.GetClassParam<BattleResultDataCollection>("collection");
-		m_actionOnSweepSuccess = _1.GetClassParam<Action<bool>>("actionOnSweepSuccess");
-		m_actionOnSweepFail = _1.GetClassParam<Action<int>>("actionOnSweepFail");
-		m_approachData = _1.GetClassParam<ItemGetApproachData>("ApproachGetDataInfo");
+		m_sweepType = p1.GetStructParam<ESweepType>("sweepType");
+		m_secretsType = p1.GetStructParam<SecretsCopyType>("secretsType");
+		m_sectionId = p1.GetStructParam<int>("sectionId");
+		m_eventId = p1.GetStructParam<int>("eventId");
+		m_collection = p1.GetClassParam<BattleResultDataCollection>("collection");
+		m_actionOnSweepSuccess = p1.GetClassParam<Action<bool>>("actionOnSweepSuccess");
+		m_actionOnSweepFail = p1.GetClassParam<Action<int>>("actionOnSweepFail");
+		m_approachData = p1.GetClassParam<ItemGetApproachData>("ApproachGetDataInfo");
 	}
 
-	private void OnAgainBtnClicked(int _1)
+	private void OnAgainBtnClicked(int p1)
 	{
 		if (m_sweepInstance != null)
 		{
-			m_sweepInstance.StartSweep(_1, OnBatchSweepEnd);
+			m_sweepInstance.StartSweep(p1, OnBatchSweepEnd);
 		}
 		else
 		{
@@ -336,18 +336,18 @@ public class SweepResultUITask : UITask
 		}
 	}
 
-	private void OnCloseStateEnd(bool _1)
+	private void OnCloseStateEnd(bool p1)
 	{
-		InvokeSweepSuccess(_1: true);
+		InvokeSweepSuccess(p1: true);
 		Pause();
 	}
 
 	protected override void UpdateView()
 	{
 		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
-		int num = ((m_sweepInstance == null) ? 1 : m_sweepInstance.BatchSweepMaxCount);
-		bool flag2 = m_sweepInstance == null || !m_sweepInstance.ShowBatchSweep();
-		m_mainCtrl.Show(m_collection, m_approachData, flag, num, !flag && m_isBatchSweep, flag2);
+		int p = ((m_sweepInstance == null) ? 1 : m_sweepInstance.BatchSweepMaxCount);
+		bool p2 = m_sweepInstance == null || !m_sweepInstance.ShowBatchSweep();
+		m_mainCtrl.Show(m_collection, m_approachData, flag, p, !flag && m_isBatchSweep, p2);
 		switch (m_sweepType)
 		{
 		case ESweepType.Rift:
@@ -365,43 +365,43 @@ public class SweepResultUITask : UITask
 		InvokeSweepSuccess();
 	}
 
-	private void OnBatchSweepEnd(bool _1, int _1, bool _1, BattleResultDataCollection _1)
+	private void OnBatchSweepEnd(bool p1, int p2, bool p3, BattleResultDataCollection p4)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			if (m_actionOnSweepFail != null)
 			{
-				m_actionOnSweepFail(_1);
+				m_actionOnSweepFail(p2);
 			}
 			else
 			{
-				CommonUtility.ShowErroCodesStringInfoAndSpecial(_1);
+				CommonUtility.ShowErroCodesStringInfoAndSpecial(p2);
 			}
 		}
 		else
 		{
-			m_collection = _1;
-			m_isBatchSweep = _1;
+			m_collection = p4;
+			m_isBatchSweep = p3;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void PlayerContext_OnEnergyChange(int _1, int _1)
+	private void PlayerContext_OnEnergyChange(int p1, int p2)
 	{
 		m_mainCtrl.UpdateEnergyCost(m_mainCtrl.NeedEnergy);
 	}
 
-	private void InvokeSweepSuccess(bool _1 = false)
+	private void InvokeSweepSuccess(bool p1 = false)
 	{
 		if (m_actionOnSweepSuccess != null)
 		{
-			m_actionOnSweepSuccess(_1);
+			m_actionOnSweepSuccess(p1);
 		}
 	}
 
-	private void OnSweepCountChange(int _1)
+	private void OnSweepCountChange(int p1)
 	{
-		int num = ((m_sweepInstance != null) ? m_sweepInstance.GetTotalEnergyNeeded(_1) : 0);
-		m_mainCtrl.UpdateEnergyCost(num);
+		int p2 = ((m_sweepInstance != null) ? m_sweepInstance.GetTotalEnergyNeeded(p1) : 0);
+		m_mainCtrl.UpdateEnergyCost(p2);
 	}
 }

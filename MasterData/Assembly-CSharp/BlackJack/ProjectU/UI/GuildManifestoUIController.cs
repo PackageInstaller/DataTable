@@ -25,10 +25,10 @@ public class GuildManifestoUIController : UIControllerBase
 		m_closeBtn.OnClick.AddListener(Close);
 	}
 
-	public void ShowStateCtrl(string _1)
+	public void ShowStateCtrl(string p1)
 	{
 		m_stateCtrl.SetToUIStateExtra("Show");
-		m_guildManifestoTxt.text = _1;
+		m_guildManifestoTxt.text = p1;
 	}
 
 	public void Close()

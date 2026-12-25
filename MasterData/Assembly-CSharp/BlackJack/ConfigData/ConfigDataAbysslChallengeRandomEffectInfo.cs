@@ -88,14 +88,14 @@ public sealed class ConfigDataAbysslChallengeRandomEffectInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAbysslChallengeRandomEffectInfo(ConfigDataAbysslChallengeRandomEffectInfo _1)
+	public ConfigDataAbysslChallengeRandomEffectInfo(ConfigDataAbysslChallengeRandomEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupId_ = _1.GroupId_;
-		AssistIds_ = _1.AssistIds_.Clone();
-		Sign_ = _1.Sign_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupId_ = p1.GroupId_;
+		AssistIds_ = p1.AssistIds_.Clone();
+		Sign_ = p1.Sign_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataAbysslChallengeRandomEffectInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAbysslChallengeRandomEffectInfo);
+		return Equals(p1 as ConfigDataAbysslChallengeRandomEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAbysslChallengeRandomEffectInfo _1)
+	public bool Equals(ConfigDataAbysslChallengeRandomEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (!AssistIds_.Equals(_1.AssistIds_))
+		if (!AssistIds_.Equals(p1.AssistIds_))
 		{
 			return false;
 		}
-		if (Sign != _1.Sign)
+		if (Sign != p1.Sign)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataAbysslChallengeRandomEffectInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupId);
 		}
-		AssistIds_.WriteTo(_1, _repeated_AssistIds_codec);
+		AssistIds_.WriteTo(p1, _repeated_AssistIds_codec);
 		if (Sign != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)Sign);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)Sign);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,24 +220,24 @@ public sealed class ConfigDataAbysslChallengeRandomEffectInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAbysslChallengeRandomEffectInfo _1)
+	public void MergeFrom(ConfigDataAbysslChallengeRandomEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
 		if (AssistIds_ == CommonFields.DefaultInts)
 		{
 			AssistIds_ = CommonFields.TempInts;
-			AssistIds_.Add(_1.AssistIds_);
+			AssistIds_.Add(p1.AssistIds_);
 			if (AssistIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -249,38 +249,38 @@ public sealed class ConfigDataAbysslChallengeRandomEffectInfo : IMessage<ConfigD
 		}
 		else
 		{
-			AssistIds_.Add(_1.AssistIds_);
+			AssistIds_.Add(p1.AssistIds_);
 		}
-		if (_1.Sign != ActorSign.ActorSign_Unknow)
+		if (p1.Sign != ActorSign.ActorSign_Unknow)
 		{
-			Sign = _1.Sign;
+			Sign = p1.Sign;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (AssistIds_ == CommonFields.DefaultInts)
 				{
 					AssistIds_ = CommonFields.TempInts;
-					AssistIds_.AddEntriesFrom(_1, _repeated_AssistIds_codec);
+					AssistIds_.AddEntriesFrom(p1, _repeated_AssistIds_codec);
 					if (AssistIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -292,11 +292,11 @@ public sealed class ConfigDataAbysslChallengeRandomEffectInfo : IMessage<ConfigD
 				}
 				else
 				{
-					AssistIds_.AddEntriesFrom(_1, _repeated_AssistIds_codec);
+					AssistIds_.AddEntriesFrom(p1, _repeated_AssistIds_codec);
 				}
 				break;
 			case 40u:
-				Sign_ = (ActorSign)_1.ReadEnum();
+				Sign_ = (ActorSign)p1.ReadEnum();
 				break;
 			}
 		}

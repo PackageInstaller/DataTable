@@ -5,101 +5,101 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompShrine : GamePlayerCompShrineBase, IGamePlayerCompShrine, IGamePlayerCompShrineBase, IGamePlayerShrineBase, IGamePlayerComp, IGamePlayerShrine
 {
-	private IShrineDataContainer _0024mEb;
+	private IShrineDataContainer _0024Jfb;
 
-	public GamePlayerCompShrine(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompShrine(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		_0024mEb = m_dcBase as IShrineDataContainer;
+		_0024Jfb = m_dcBase as IShrineDataContainer;
 		return true;
 	}
 
-	public ShrineState _0024RAD()
+	public ShrineState _0024TBD()
 	{
-		if (m_dcBase._0024GhE() != ShrineState.None)
+		if (m_dcBase._0024xiE() != ShrineState.None)
 		{
-			return m_dcBase._0024GhE();
+			return m_dcBase._0024xiE();
 		}
-		return m_dcBase._0024FhE();
+		return m_dcBase._0024wiE();
 	}
 
-	public void _0024sAD(int _1 = 0)
+	public void _0024uBD(int p1 = 0)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			_0024mEb._0024JhE(_0024mEb._0024ehE(), _1);
+			_0024Jfb._0024aIE(_0024Jfb._0024UiE(), p1);
 		}
-		_0024mEb._0024ghE(ShrineState.None);
-		if (_0024eic())
+		_0024Jfb._0024WiE(ShrineState.None);
+		if (_0024sIc())
 		{
-			_0024mEb._0024fhE(ShrineState.AccumulateReward);
+			_0024Jfb._0024ViE(ShrineState.AccumulateReward);
 		}
 		else
 		{
-			_0024mEb._0024fhE(ShrineState.Demand);
+			_0024Jfb._0024ViE(ShrineState.Demand);
 		}
-		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ShrineFinishTribute));
-		_0024gQB("OnGetLastRewardSuccess ShrineState={0} CurShrineTributePeriod={1} DailyTributeTimes={2} AccumulateTimes={3} LastShrineState={4} LastTributeTimes={5}", _0024mEb._0024FhE(), _0024LYD(), _0024mEb._0024AhE(), _0024mEb._0024ChE(), _0024mEb._0024GhE(), _0024mEb._0024ehE());
+		m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.ShrineFinishTribute));
+		_0024OrB("OnGetLastRewardSuccess ShrineState={0} CurShrineTributePeriod={1} DailyTributeTimes={2} AccumulateTimes={3} LastShrineState={4} LastTributeTimes={5}", _0024Jfb._0024wiE(), _0024NZD(), _0024Jfb._0024riE(), _0024Jfb._0024tiE(), _0024Jfb._0024xiE(), _0024Jfb._0024UiE());
 	}
 
-	public void _0024SAD(int _1 = 0)
+	public void _0024UBD(int p1 = 0)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			_0024mEb._0024JhE(_0024mEb._0024AhE(), _1);
+			_0024Jfb._0024aIE(_0024Jfb._0024riE(), p1);
 		}
-		_0024mEb._0024hhE(_0024mEb._0024AhE());
-		if (_0024eic())
+		_0024Jfb._0024XiE(_0024Jfb._0024riE());
+		if (_0024sIc())
 		{
-			_0024mEb._0024fhE(ShrineState.AccumulateReward);
+			_0024Jfb._0024ViE(ShrineState.AccumulateReward);
 		}
-		else if (_0024mEb._0024AhE() < ConfigDataShrineReward.GetDailyTributeTimesMax())
+		else if (_0024Jfb._0024riE() < ConfigDataShrineReward.GetDailyTributeTimesMax())
 		{
-			_0024mEb._0024fhE(ShrineState.Demand);
+			_0024Jfb._0024ViE(ShrineState.Demand);
 		}
 		else
 		{
-			_0024mEb._0024fhE(ShrineState.Concealment);
+			_0024Jfb._0024ViE(ShrineState.Concealment);
 		}
-		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ShrineFinishTribute));
-		_0024gQB("OnGetShrineDailyRewardSuccess ShrineState={0} CurShrineTributePeriod={1} DailyTributeTimes={2} AccumulateTimes={3} LastShrineState={4} LastTributeTimes={5}", _0024mEb._0024FhE(), _0024LYD(), _0024mEb._0024AhE(), _0024mEb._0024ChE(), _0024mEb._0024GhE(), _0024mEb._0024ehE());
+		m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.ShrineFinishTribute));
+		_0024OrB("OnGetShrineDailyRewardSuccess ShrineState={0} CurShrineTributePeriod={1} DailyTributeTimes={2} AccumulateTimes={3} LastShrineState={4} LastTributeTimes={5}", _0024Jfb._0024wiE(), _0024NZD(), _0024Jfb._0024riE(), _0024Jfb._0024tiE(), _0024Jfb._0024xiE(), _0024Jfb._0024UiE());
 	}
 
-	public void _0024tAD()
+	public void _0024vBD()
 	{
-		int iD = _0024Eic().ID;
-		_0024mEb._0024IhE(iD);
-		if (_0024mEb._0024AhE() == ConfigDataShrineReward.GetDailyTributeTimesMax())
+		int iD = _0024SIc().ID;
+		_0024Jfb._0024ziE(iD);
+		if (_0024Jfb._0024riE() == ConfigDataShrineReward.GetDailyTributeTimesMax())
 		{
-			_0024mEb._0024fhE(ShrineState.Concealment);
+			_0024Jfb._0024ViE(ShrineState.Concealment);
 		}
 		else
 		{
-			_0024mEb._0024fhE(ShrineState.Demand);
+			_0024Jfb._0024ViE(ShrineState.Demand);
 		}
-		_0024gQB("OnGetShrineAccumulateRewarSuccess ShrineState={0} CurShrineTributePeriod={1} DailyTributeTimes={2} AccumulateTimes={3} LastShrineState={4} LastTributeTimes={5}", _0024mEb._0024FhE(), _0024LYD(), _0024mEb._0024AhE(), _0024mEb._0024ChE(), _0024mEb._0024GhE(), _0024mEb._0024ehE());
+		_0024OrB("OnGetShrineAccumulateRewarSuccess ShrineState={0} CurShrineTributePeriod={1} DailyTributeTimes={2} AccumulateTimes={3} LastShrineState={4} LastTributeTimes={5}", _0024Jfb._0024wiE(), _0024NZD(), _0024Jfb._0024riE(), _0024Jfb._0024tiE(), _0024Jfb._0024xiE(), _0024Jfb._0024UiE());
 	}
 
-	public int _0024TAD()
+	public int _0024VBD()
 	{
-		if (_0024mEb._0024GhE() != ShrineState.None)
+		if (_0024Jfb._0024xiE() != ShrineState.None)
 		{
-			return _0024mEb._0024khE(_0024mEb._0024ehE());
+			return _0024Jfb._0024AIE(_0024Jfb._0024UiE());
 		}
-		return _0024mEb._0024khE(_0024mEb._0024AhE());
+		return _0024Jfb._0024AIE(_0024Jfb._0024riE());
 	}
 
-	public int _0024uAD()
+	public int _0024wBD()
 	{
-		ConfigDataShrineReward configDataShrineReward = ((_0024mEb._0024GhE() == ShrineState.None) ? ConfigDataLoader.Instance.GetConfigDataShrineReward(_0024mEb._0024AhE()) : ConfigDataLoader.Instance.GetConfigDataShrineReward(_0024mEb._0024ehE()));
+		ConfigDataShrineReward configDataShrineReward = ((_0024Jfb._0024xiE() == ShrineState.None) ? ConfigDataLoader.Instance.GetConfigDataShrineReward(_0024Jfb._0024riE()) : ConfigDataLoader.Instance.GetConfigDataShrineReward(_0024Jfb._0024UiE()));
 		if (configDataShrineReward == null)
 		{
 			return 0;
@@ -107,22 +107,22 @@ public class GamePlayerCompShrine : GamePlayerCompShrineBase, IGamePlayerCompShr
 		return configDataShrineReward.OnlineTime * 1000;
 	}
 
-	public int _0024UAD()
+	public int _0024WBD()
 	{
-		if (_0024mEb._0024GhE() != ShrineState.None)
+		if (_0024Jfb._0024xiE() != ShrineState.None)
 		{
-			return _0024mEb._0024ehE();
+			return _0024Jfb._0024UiE();
 		}
-		return _0024mEb._0024AhE();
+		return _0024Jfb._0024riE();
 	}
 
-	public int _0024vAD()
+	public int _0024xBD()
 	{
-		return ConfigDataShrineReward.GetDailyTributeTimesMax() - _0024mEb._0024AhE();
+		return ConfigDataShrineReward.GetDailyTributeTimesMax() - _0024Jfb._0024riE();
 	}
 
-	public void _0024VAD(int _1)
+	public void _0024XBD(int p1)
 	{
-		_0024dic(_1);
+		_0024rIc(p1);
 	}
 }

@@ -92,8 +92,8 @@ public class CloudGalleryLevelSceneTask : MapSceneTaskBase, ICaveRaidScene
 		TaskManager.Instance.StopTaskWithTaskName(typeof(CloudGalleryLevelSceneTask).Name);
 	}
 
-	public CloudGalleryLevelSceneTask(string _1)
-		: base(_1)
+	public CloudGalleryLevelSceneTask(string p1)
+		: base(p1)
 	{
 	}
 
@@ -113,7 +113,7 @@ public class CloudGalleryLevelSceneTask : MapSceneTaskBase, ICaveRaidScene
 		base.OnStop();
 	}
 
-	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		UnitySceneLayer unitySceneLayer = m_layerArray[0] as UnitySceneLayer;
 		if (unitySceneLayer == null)
@@ -145,15 +145,15 @@ public class CloudGalleryLevelSceneTask : MapSceneTaskBase, ICaveRaidScene
 		m_battleEfxHard.SetActiveSafely(flag);
 		if (flag)
 		{
-			m_rootObj.transform.Find("Efx/Summon_chengzhen").SetActiveSafely(_1: false);
+			m_rootObj.transform.Find("Efx/Summon_chengzhen").SetActiveSafely(p2: false);
 			m_battleEfxController = m_rootObj.transform.Find("Efx/Summon_chengzhen_kunnan").GetComponent<ActiveTriggerController>();
 		}
 		else
 		{
-			m_rootObj.transform.Find("Efx/Summon_chengzhen_kunnan").SetActiveSafely(_1: false);
+			m_rootObj.transform.Find("Efx/Summon_chengzhen_kunnan").SetActiveSafely(p2: false);
 			m_battleEfxController = m_rootObj.transform.Find("Efx/Summon_chengzhen").GetComponent<ActiveTriggerController>();
 		}
-		m_battleEfxController.SetActiveSafely(_1: true);
+		m_battleEfxController.SetActiveSafely(p2: true);
 		if (m_bgList.Count == 0 && m_bgRoot != null)
 		{
 			m_bgList.AddRange(m_bgRoot.GetComponentsInChildren<CaveRaidScrollBackground>());
@@ -165,11 +165,11 @@ public class CloudGalleryLevelSceneTask : MapSceneTaskBase, ICaveRaidScene
 		m_actorMoveController.Init(this);
 		m_newCharacterManager = new NewCharacterManager();
 		m_newCharacterManager.Init(null, m_charCamera);
-		base.OnLoadStaticResCompleted(_1);
+		base.OnLoadStaticResCompleted(p1);
 		m_isLoadComplete = true;
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (!m_isLoadComplete)
 		{
@@ -177,9 +177,9 @@ public class CloudGalleryLevelSceneTask : MapSceneTaskBase, ICaveRaidScene
 		}
 		foreach (CaveRaidActorController actorCtrl in m_actorCtrlList)
 		{
-			actorCtrl.Tick(_1);
+			actorCtrl.Tick(p1);
 		}
-		m_actorMoveController.Tick(_1);
+		m_actorMoveController.Tick(p1);
 	}
 
 	public void RefreshActors()
@@ -194,9 +194,9 @@ public class CloudGalleryLevelSceneTask : MapSceneTaskBase, ICaveRaidScene
 			RefreshActorList();
 			for (int j = 0; j < m_playerActorList.Count; j++)
 			{
-				int num = m_playerActorList.get_Item(j);
-				m_actorCtrlList.get_Item(j).Init(num, m_newCharacterManager);
-				m_actorCtrlList.get_Item(j).SetActiveSafely(_1: true);
+				int p = m_playerActorList.get_Item(j);
+				m_actorCtrlList.get_Item(j).Init(p, m_newCharacterManager);
+				m_actorCtrlList.get_Item(j).SetActiveSafely(p2: true);
 			}
 			for (int k = m_playerActorList.Count; k < m_actorCtrlList.Count; k++)
 			{
@@ -208,25 +208,25 @@ public class CloudGalleryLevelSceneTask : MapSceneTaskBase, ICaveRaidScene
 	private void RefreshActorList()
 	{
 		m_playerActorList.Clear();
-		int num = Mathf.Min(m_actorCtrlList.Count, GameStaticVar.gamePlayer._0024QmD().Count());
+		int num = Mathf.Min(m_actorCtrlList.Count, GameStaticVar.gamePlayer._0024SnD().Count());
 		int num2 = CloudGalleryHelper.CurrentCanStartLevelIndex();
 		if (num2 == 0)
 		{
 			ConfigDataEquipSeparatorTypeInfo equipSeparatorTypeInfoByActivity = EquipSeparatorWrapper.GetEquipSeparatorTypeInfoByActivity(OperationalActivityType.OperationalActivityType_CloudGallery, 0);
 			if (equipSeparatorTypeInfoByActivity != null)
 			{
-				EquipSeparatorWrapper.EnterEquipSeparator(Name, equipSeparatorTypeInfoByActivity.ESType, true);
+				EquipSeparatorWrapper.EnterEquipSeparator(Name, equipSeparatorTypeInfoByActivity.ESType, p3: true);
 				List<IStaticActor> list = EquipSeparatorWrapper.GetStaticActors().ToList();
-				list.Sort((IStaticActor staticActor2, IStaticActor staticActor) => Mathf.Clamp(staticActor._0024dJC() - staticActor2._0024dJC(), -1, 1));
+				list.Sort((IStaticActor p1, IStaticActor p2) => Mathf.Clamp(p2._0024AKC() - p1._0024AKC(), -1, 1));
 				for (int num3 = 0; num3 < num; num3++)
 				{
-					m_playerActorList.Add(list.get_Item(num3)._0024MIC());
+					m_playerActorList.Add(list.get_Item(num3)._0024IJC());
 				}
 			}
 		}
 		else
 		{
-			CloudGalleryLevelInfo cloudGalleryLevelInfo = GameStaticVar.gamePlayer._0024fvd(CloudGalleryHelper.CurrentEntryId().Value).ToList().get_Item(num2 - 1);
+			CloudGalleryLevelInfo cloudGalleryLevelInfo = GameStaticVar.gamePlayer._0024hwd(CloudGalleryHelper.CurrentEntryId().Value).ToList().get_Item(num2 - 1);
 			m_playerActorList.AddRange(cloudGalleryLevelInfo.CompleteCharIdList);
 		}
 	}
@@ -242,14 +242,14 @@ public class CloudGalleryLevelSceneTask : MapSceneTaskBase, ICaveRaidScene
 		for (int i = 0; i < m_actorCtrlList.Count; i++)
 		{
 			m_actorCtrlList.get_Item(i).Empty();
-			m_actorCtrlList.get_Item(i).SetActiveSafely(_1: false);
+			m_actorCtrlList.get_Item(i).SetActiveSafely(p2: false);
 		}
 		ResourceManager.Instance.UnloadUnusedAssets();
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			UnityEngine.SceneManagement.SceneManager.SetActiveScene(m_scene);
 		}
@@ -257,44 +257,44 @@ public class CloudGalleryLevelSceneTask : MapSceneTaskBase, ICaveRaidScene
 		{
 			ClearActorCtrlList();
 		}
-		m_rootObj.SetActiveSafely(_1);
+		m_rootObj.SetActiveSafely(p1);
 	}
 
-	public void ShowPortal(ConfigDataCloudGalleryLevelInfo _1, bool _1, Action _1)
+	public void ShowPortal(ConfigDataCloudGalleryLevelInfo p1, bool p2, Action p3)
 	{
-		if (_1)
+		if (p2)
 		{
-			m_corutineHelper.StartCorutine(ShowPortalCoroutine(_1, _1));
+			m_corutineHelper.StartCorutine(ShowPortalCoroutine(p1, p3));
 			return;
 		}
 		StopActorMove(0f);
-		m_battleEfxController.SetActiveSafely(_1: true);
+		m_battleEfxController.SetActiveSafely(p2: true);
 		m_battleEfxController.transform.localPosition = Vector3.zero;
-		m_battleEfxController.Play(null, null, _1: true);
-		CreateEnemy(_1.EnemyChaId);
-		_1?.Invoke();
+		m_battleEfxController.Play(null, null, p3: true);
+		CreateEnemy(p1.EnemyChaId);
+		p3?.Invoke();
 	}
 
-	private IEnumerator ShowPortalCoroutine(ConfigDataCloudGalleryLevelInfo _1, Action _1)
+	private IEnumerator ShowPortalCoroutine(ConfigDataCloudGalleryLevelInfo p1, Action p2)
 	{
 		if (m_isPlaying)
 		{
 			yield break;
 		}
 		m_isPlaying = true;
-		m_battleEfxController.SetActiveSafely(_1: true);
+		m_battleEfxController.SetActiveSafely(p2: true);
 		m_battleEfxController.Ready();
 		m_battleEfxController.transform.localPosition = new Vector3(m_portalMoveDistance, 0f, 0f);
 		StartActorMove(0.3f);
 		yield return PortalMoveCoroutine();
 		StopActorMove(0.3f);
-		m_battleEfxController.Play(delegate
+		m_battleEfxController.Play((int num) =>
 		{
-			CreateEnemy(_1.EnemyChaId);
+			CreateEnemy(p1.EnemyChaId);
 			m_isPlaying = false;
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		}, null);
 	}
@@ -316,7 +316,7 @@ public class CloudGalleryLevelSceneTask : MapSceneTaskBase, ICaveRaidScene
 
 	public void HideGate()
 	{
-		m_battleEfxController.SetActiveSafely(_1: false);
+		m_battleEfxController.SetActiveSafely(p2: false);
 		if (m_enemyObj != null)
 		{
 			m_enemyObj.UnInitialize();
@@ -325,16 +325,16 @@ public class CloudGalleryLevelSceneTask : MapSceneTaskBase, ICaveRaidScene
 		}
 	}
 
-	public void CreateEnemy(int _1)
+	public void CreateEnemy(int p1)
 	{
-		int num = 0;
+		int p2 = 0;
 		Transform transform = m_battleEfxController.transform;
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo != null)
 		{
-			num = configDataCharacterInfo.CharacterShowId;
+			p2 = configDataCharacterInfo.CharacterShowId;
 		}
-		m_enemyObj = SceneActorUtility.CreateNormalSceneActor(_1, 0, num, transform);
+		m_enemyObj = SceneActorUtility.CreateNormalSceneActor(p1, 0, p2, transform);
 		if (m_enemyObj != null)
 		{
 			m_enemyObj.gameObject.SetLayer(LayerMask.NameToLayer("Character"));
@@ -348,7 +348,7 @@ public class CloudGalleryLevelSceneTask : MapSceneTaskBase, ICaveRaidScene
 		}
 	}
 
-	private void OnEnemyColliderClick(GameObject _1)
+	private void OnEnemyColliderClick(GameObject p1)
 	{
 		if (actionOnEnemyClicked != null)
 		{
@@ -361,45 +361,45 @@ public class CloudGalleryLevelSceneTask : MapSceneTaskBase, ICaveRaidScene
 		return m_pos;
 	}
 
-	public void SetPos(float _1)
+	public void SetPos(float p1)
 	{
-		m_pos = _1;
+		m_pos = p1;
 		for (int i = 0; i < m_bgList.Count; i++)
 		{
-			m_bgList.get_Item(i).SetPos(_1);
+			m_bgList.get_Item(i).SetPos(p1);
 		}
 	}
 
-	public void SetActorPos(Vector3 _1)
+	public void SetActorPos(Vector3 p1)
 	{
-		m_actorRoot.transform.position = _1;
+		m_actorRoot.transform.position = p1;
 	}
 
-	public void StartActorMove(float _1)
+	public void StartActorMove(float p1)
 	{
 		foreach (CaveRaidActorController actorCtrl in m_actorCtrlList)
 		{
 			if (!actorCtrl.isEmpty)
 			{
-				actorCtrl.StartMove(_1);
+				actorCtrl.StartMove(p1);
 			}
 		}
 	}
 
-	public void StopActorMove(float _1)
+	public void StopActorMove(float p1)
 	{
 		foreach (CaveRaidActorController actorCtrl in m_actorCtrlList)
 		{
 			if (!actorCtrl.isEmpty)
 			{
-				actorCtrl.StopMove(_1);
+				actorCtrl.StopMove(p1);
 			}
 		}
 	}
 
-	public void SetSmoothChangeProgress(bool _1)
+	public void SetSmoothChangeProgress(bool p1)
 	{
-		m_materialHandler.SetProgress(_1 ? 1f : 0f);
-		m_sceneLightHandler.SetProgress(_1 ? 1f : 0f);
+		m_materialHandler.SetProgress(p1 ? 1f : 0f);
+		m_sceneLightHandler.SetProgress(p1 ? 1f : 0f);
 	}
 }

@@ -25,23 +25,23 @@ public class FaBalSlotTipItemBtnUICtrl : UIControllerBase
 
 	public event Action<ItemInfo> EventOnItemClick;
 
-	public void ShowView(ItemInfo _1, int _1 = -1)
+	public void ShowView(ItemInfo p1, int p2 = -1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_itemInfo = null;
 			m_itemState.SetToUIStateExtra("Empty");
 			return;
 		}
-		m_itemInfo = _1;
-		gameObject.SetActiveSafely(_1: true);
+		m_itemInfo = p1;
+		gameObject.SetActiveSafely(p2: true);
 		m_itemState.SetToUIStateExtra("Normal");
-		UIUtility.SetItemIcon(m_itemImage, _1.ItemId, _1.ItemType);
-		int count = _1.Count;
-		long num = BagUtilty.GetItemNum(_1.ItemId, _1.ItemType);
-		if (_1 >= 0)
+		UIUtility.SetItemIcon(m_itemImage, p1.ItemId, p1.ItemType);
+		int count = p1.Count;
+		long num = BagUtilty.GetItemNum(p1.ItemId, p1.ItemType);
+		if (p2 >= 0)
 		{
-			num = _1;
+			num = p2;
 		}
 		UIUtility.SetNumberTextColor(m_valueText, (int)num, count);
 	}

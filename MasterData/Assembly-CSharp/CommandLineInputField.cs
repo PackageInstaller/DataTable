@@ -30,7 +30,7 @@ public class CommandLineInputField : MonoBehaviour
 		{
 			myEventSystem.gameObject.SetActive(value: true);
 		}
-		inputField.onEndEdit.AddListener(delegate
+		inputField.onEndEdit.AddListener((string p1) =>
 		{
 			if (Application.isMobilePlatform)
 			{
@@ -127,33 +127,33 @@ public class CommandLineInputField : MonoBehaviour
 			{
 				if (!text.Trim().StartsWith("//"))
 				{
-					string[] array3 = text.Split(' ');
-					cliCore.RunCommand(array3);
+					string[] p = text.Split(' ');
+					cliCore.RunCommand(p);
 				}
 			}
 		}
 		inputField.text = "";
 	}
 
-	private void SaveCommand(string _1)
+	private void SaveCommand(string p1)
 	{
-		previousCommands.Add(_1);
+		previousCommands.Add(p1);
 		commandPos = previousCommands.Count;
 	}
 
-	private void PrintInputOnView(string _1)
+	private void PrintInputOnView(string p1)
 	{
-		output.text = output.text + "\n> " + _1;
+		output.text = output.text + "\n> " + p1;
 	}
 
-	public void PrintOutputOnView(string _1)
+	public void PrintOutputOnView(string p1)
 	{
-		output.text = output.text + "\n" + _1 + "\n";
+		output.text = output.text + "\n" + p1 + "\n";
 	}
 
-	public void PrintColoredOutputOnView(string _1, string _1)
+	public void PrintColoredOutputOnView(string p1, string p2)
 	{
-		output.text = output.text + "\n<color=" + _1 + ">" + _1 + "</color>\n";
+		output.text = output.text + "\n<color=" + p2 + ">" + p1 + "</color>\n";
 	}
 
 	public void Clear()

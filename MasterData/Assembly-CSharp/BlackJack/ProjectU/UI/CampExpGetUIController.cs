@@ -15,15 +15,15 @@ public sealed class CampExpGetUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		this.SetActiveSafely(_1: false);
+		this.SetActiveSafely(p2: false);
 	}
 
-	public void Show(int _1)
+	public void Show(int p1)
 	{
-		m_uiState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_uiState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			this.SetActiveSafely(_1: false);
+			this.SetActiveSafely(p2: false);
 		});
-		m_txtExp.text = _1.ToString();
+		m_txtExp.text = p1.ToString();
 	}
 }

@@ -75,7 +75,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermEffectInfo : IMessage<Con
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSBSectHuanShouCrystalTermEffectInfo()
@@ -83,14 +83,14 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermEffectInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSBSectHuanShouCrystalTermEffectInfo(ConfigDataSBSectHuanShouCrystalTermEffectInfo _1)
+	public ConfigDataSBSectHuanShouCrystalTermEffectInfo(ConfigDataSBSectHuanShouCrystalTermEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PropertyValue_ = _1.PropertyValue_.Clone();
-		BuffList_ = _1.BuffList_.Clone();
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PropertyValue_ = p1.PropertyValue_.Clone();
+		BuffList_ = p1.BuffList_.Clone();
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -100,39 +100,39 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermEffectInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSBSectHuanShouCrystalTermEffectInfo);
+		return Equals(p1 as ConfigDataSBSectHuanShouCrystalTermEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSBSectHuanShouCrystalTermEffectInfo _1)
+	public bool Equals(ConfigDataSBSectHuanShouCrystalTermEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!PropertyValue_.Equals(_1.PropertyValue_))
+		if (!PropertyValue_.Equals(p1.PropertyValue_))
 		{
 			return false;
 		}
-		if (!BuffList_.Equals(_1.BuffList_))
+		if (!BuffList_.Equals(p1.BuffList_))
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -163,23 +163,23 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermEffectInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		PropertyValue_.WriteTo(_1, _repeated_PropertyValue_codec);
-		BuffList_.WriteTo(_1, _repeated_BuffList_codec);
+		PropertyValue_.WriteTo(p1, _repeated_PropertyValue_codec);
+		BuffList_.WriteTo(p1, _repeated_BuffList_codec);
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -205,20 +205,20 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermEffectInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSBSectHuanShouCrystalTermEffectInfo _1)
+	public void MergeFrom(ConfigDataSBSectHuanShouCrystalTermEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (PropertyValue_ == CommonFields.DefaultInts)
 		{
 			PropertyValue_ = CommonFields.TempInts;
-			PropertyValue_.Add(_1.PropertyValue_);
+			PropertyValue_.Add(p1.PropertyValue_);
 			if (PropertyValue_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -230,12 +230,12 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermEffectInfo : IMessage<Con
 		}
 		else
 		{
-			PropertyValue_.Add(_1.PropertyValue_);
+			PropertyValue_.Add(p1.PropertyValue_);
 		}
 		if (BuffList_ == CommonFields.DefaultInts)
 		{
 			BuffList_ = CommonFields.TempInts;
-			BuffList_.Add(_1.BuffList_);
+			BuffList_.Add(p1.BuffList_);
 			if (BuffList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -247,35 +247,35 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermEffectInfo : IMessage<Con
 		}
 		else
 		{
-			BuffList_.Add(_1.BuffList_);
+			BuffList_.Add(p1.BuffList_);
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (PropertyValue_ == CommonFields.DefaultInts)
 				{
 					PropertyValue_ = CommonFields.TempInts;
-					PropertyValue_.AddEntriesFrom(_1, _repeated_PropertyValue_codec);
+					PropertyValue_.AddEntriesFrom(p1, _repeated_PropertyValue_codec);
 					if (PropertyValue_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -287,7 +287,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermEffectInfo : IMessage<Con
 				}
 				else
 				{
-					PropertyValue_.AddEntriesFrom(_1, _repeated_PropertyValue_codec);
+					PropertyValue_.AddEntriesFrom(p1, _repeated_PropertyValue_codec);
 				}
 				break;
 			case 32u:
@@ -295,7 +295,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermEffectInfo : IMessage<Con
 				if (BuffList_ == CommonFields.DefaultInts)
 				{
 					BuffList_ = CommonFields.TempInts;
-					BuffList_.AddEntriesFrom(_1, _repeated_BuffList_codec);
+					BuffList_.AddEntriesFrom(p1, _repeated_BuffList_codec);
 					if (BuffList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -307,11 +307,11 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermEffectInfo : IMessage<Con
 				}
 				else
 				{
-					BuffList_.AddEntriesFrom(_1, _repeated_BuffList_codec);
+					BuffList_.AddEntriesFrom(p1, _repeated_BuffList_codec);
 				}
 				break;
 			case 42u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

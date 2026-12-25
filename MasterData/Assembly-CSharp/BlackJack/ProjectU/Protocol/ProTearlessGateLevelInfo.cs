@@ -80,14 +80,14 @@ public sealed class ProTearlessGateLevelInfo : IMessage<ProTearlessGateLevelInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateLevelInfo(ProTearlessGateLevelInfo _1)
+	public ProTearlessGateLevelInfo(ProTearlessGateLevelInfo p1)
 		: this()
 	{
-		LevelConfId_ = _1.LevelConfId_;
-		LevelGenConfId_ = _1.LevelGenConfId_;
-		Grids_ = _1.Grids_.Clone();
-		BufIds_ = _1.BufIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LevelConfId_ = p1.LevelConfId_;
+		LevelGenConfId_ = p1.LevelGenConfId_;
+		Grids_ = p1.Grids_.Clone();
+		BufIds_ = p1.BufIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class ProTearlessGateLevelInfo : IMessage<ProTearlessGateLevelInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateLevelInfo);
+		return Equals(p1 as ProTearlessGateLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateLevelInfo _1)
+	public bool Equals(ProTearlessGateLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LevelConfId != _1.LevelConfId)
+		if (LevelConfId != p1.LevelConfId)
 		{
 			return false;
 		}
-		if (LevelGenConfId != _1.LevelGenConfId)
+		if (LevelGenConfId != p1.LevelGenConfId)
 		{
 			return false;
 		}
-		if (!Grids_.Equals(_1.Grids_))
+		if (!Grids_.Equals(p1.Grids_))
 		{
 			return false;
 		}
-		if (!BufIds_.Equals(_1.BufIds_))
+		if (!BufIds_.Equals(p1.BufIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class ProTearlessGateLevelInfo : IMessage<ProTearlessGateLevelInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LevelConfId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LevelConfId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LevelConfId);
 		}
 		if (LevelGenConfId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LevelGenConfId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LevelGenConfId);
 		}
-		Grids_.WriteTo(_1, _repeated_Grids_codec);
-		BufIds_.WriteTo(_1, _repeated_BufIds_codec);
+		Grids_.WriteTo(p1, _repeated_Grids_codec);
+		BufIds_.WriteTo(p1, _repeated_BufIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,47 +202,47 @@ public sealed class ProTearlessGateLevelInfo : IMessage<ProTearlessGateLevelInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateLevelInfo _1)
+	public void MergeFrom(ProTearlessGateLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LevelConfId != 0)
+			if (p1.LevelConfId != 0)
 			{
-				LevelConfId = _1.LevelConfId;
+				LevelConfId = p1.LevelConfId;
 			}
-			if (_1.LevelGenConfId != 0)
+			if (p1.LevelGenConfId != 0)
 			{
-				LevelGenConfId = _1.LevelGenConfId;
+				LevelGenConfId = p1.LevelGenConfId;
 			}
-			Grids_.Add(_1.Grids_);
-			BufIds_.Add(_1.BufIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Grids_.Add(p1.Grids_);
+			BufIds_.Add(p1.BufIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LevelConfId = _1.ReadInt32();
+				LevelConfId = p1.ReadInt32();
 				break;
 			case 16u:
-				LevelGenConfId = _1.ReadInt32();
+				LevelGenConfId = p1.ReadInt32();
 				break;
 			case 26u:
-				Grids_.AddEntriesFrom(_1, _repeated_Grids_codec);
+				Grids_.AddEntriesFrom(p1, _repeated_Grids_codec);
 				break;
 			case 32u:
 			case 34u:
-				BufIds_.AddEntriesFrom(_1, _repeated_BufIds_codec);
+				BufIds_.AddEntriesFrom(p1, _repeated_BufIds_codec);
 				break;
 			}
 		}

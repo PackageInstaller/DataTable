@@ -10,8 +10,8 @@ public class ActionProcessChangeMoralePoint : ActionProcess
 
 	public int m_delta;
 
-	public ActionProcessChangeMoralePoint(int _1)
-		: base(_1)
+	public ActionProcessChangeMoralePoint(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ChangeMoralePoint;
 	}

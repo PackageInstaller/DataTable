@@ -4,75 +4,75 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class BossChallengeDataContainerBase : IBossChallengeDataContainerBase
 {
-	private BossChallengeDataSectionBase _0024kRb;
+	private BossChallengeDataSectionBase _0024Gsb;
 
-	public virtual void _0024yeD(BossChallengeDataSectionBase _1)
+	public virtual void _0024aFD(BossChallengeDataSectionBase p1)
 	{
-		_0024kRb = _1;
+		_0024Gsb = p1;
 	}
 
-	public bool _0024UTe(int _1)
+	public bool _0024Jve(int p1)
 	{
-		return _0024kRb._0024Zuc(_1);
+		return _0024Gsb._0024Uvc(p1);
 	}
 
-	public void _0024vTe(int _1)
+	public void _0024kve(int p1)
 	{
-		_0024kRb._0024aUc(_1);
+		_0024Gsb._0024vvc(p1);
 	}
 
-	public void _0024VTe(int _1, int _1)
+	public void _0024Kve(int p1, int p2)
 	{
-		BossChallengeEntryInfo bossChallengeEntryInfo = _0024kRb._0024yuc(_1);
-		if (bossChallengeEntryInfo != null && bossChallengeEntryInfo.NodeInfos.TryGetValue(_1, out var value))
+		BossChallengeEntryInfo bossChallengeEntryInfo = _0024Gsb._0024tvc(p1);
+		if (bossChallengeEntryInfo != null && bossChallengeEntryInfo.NodeInfos.TryGetValue(p2, out var value))
 		{
-			value._0024Jfb();
-			_0024kRb._0024uGd();
+			value._0024PFb();
+			_0024Gsb._0024wHd();
 		}
 	}
 
-	public bool _0024wTe(int _1, int _1, int _1, HashSet<int> _1)
+	public bool _0024lve(int p1, int p2, int p3, HashSet<int> p4)
 	{
-		BossChallengeEntryInfo bossChallengeEntryInfo = _0024kRb._0024yuc(_1);
+		BossChallengeEntryInfo bossChallengeEntryInfo = _0024Gsb._0024tvc(p1);
 		if (bossChallengeEntryInfo == null)
 		{
-			BossChallengeNodeInfo bossChallengeNodeInfo = new BossChallengeNodeInfo(_1, _1, _1);
-			bossChallengeEntryInfo = new BossChallengeEntryInfo(_1, bossChallengeNodeInfo);
-			_0024kRb._0024Yuc(bossChallengeEntryInfo);
+			BossChallengeNodeInfo p5 = new BossChallengeNodeInfo(p2, p3, p4);
+			bossChallengeEntryInfo = new BossChallengeEntryInfo(p1, p5);
+			_0024Gsb._0024Tvc(bossChallengeEntryInfo);
 			return true;
 		}
-		if (bossChallengeEntryInfo.NodeInfos.TryGetValue(_1, out var value))
+		if (bossChallengeEntryInfo.NodeInfos.TryGetValue(p2, out var value))
 		{
-			if (value.NodeScore <= _1)
+			if (value.NodeScore <= p3)
 			{
-				value.NodeScore = _1;
+				value.NodeScore = p3;
 				value.UsedCharIds.Clear();
-				foreach (int item in _1)
+				foreach (int item in p4)
 				{
 					value.UsedCharIds.Add(item);
 				}
-				_0024kRb._0024uGd();
+				_0024Gsb._0024wHd();
 				return true;
 			}
 			return false;
 		}
-		value = new BossChallengeNodeInfo(_1, _1, _1);
+		value = new BossChallengeNodeInfo(p2, p3, p4);
 		bossChallengeEntryInfo.NodeInfos.Add(value.NodeId, value);
-		_0024kRb._0024uGd();
+		_0024Gsb._0024wHd();
 		return true;
 	}
 
-	public HashSet<int> _0024WTe(int _1, int _1)
+	public HashSet<int> _0024Lve(int p1, int p2)
 	{
 		HashSet<int> hashSet = new HashSet<int>();
-		BossChallengeEntryInfo bossChallengeEntryInfo = _0024kRb._0024yuc(_1);
+		BossChallengeEntryInfo bossChallengeEntryInfo = _0024Gsb._0024tvc(p1);
 		if (bossChallengeEntryInfo == null)
 		{
 			return hashSet;
 		}
 		foreach (BossChallengeNodeInfo value in bossChallengeEntryInfo.NodeInfos.Values)
 		{
-			if (value.NodeId != _1)
+			if (value.NodeId != p2)
 			{
 				hashSet.UnionWith(value.UsedCharIds);
 			}
@@ -80,28 +80,28 @@ public class BossChallengeDataContainerBase : IBossChallengeDataContainerBase
 		return hashSet;
 	}
 
-	public int _0024xTe(int _1)
+	public int _0024mve(int p1)
 	{
-		return _0024kRb._0024yuc(_1)?.NowTotalScore ?? 0;
+		return _0024Gsb._0024tvc(p1)?.NowTotalScore ?? 0;
 	}
 
-	public int _0024XTe(int _1)
+	public int _0024Mve(int p1)
 	{
-		return _0024kRb._0024zuc(_1);
+		return _0024Gsb._0024uvc(p1);
 	}
 
-	public void _0024yTe(int _1, int _1)
+	public void _0024nve(int p1, int p2)
 	{
-		BossChallengeEntryInfo bossChallengeEntryInfo = _0024kRb._0024yuc(_1);
+		BossChallengeEntryInfo bossChallengeEntryInfo = _0024Gsb._0024tvc(p1);
 		if (bossChallengeEntryInfo == null)
 		{
-			bossChallengeEntryInfo = new BossChallengeEntryInfo(_1, _1);
-			_0024kRb._0024Yuc(bossChallengeEntryInfo);
+			bossChallengeEntryInfo = new BossChallengeEntryInfo(p1, p2);
+			_0024Gsb._0024Tvc(bossChallengeEntryInfo);
 		}
-		else if (bossChallengeEntryInfo.HistoryMaxScore < _1)
+		else if (bossChallengeEntryInfo.HistoryMaxScore < p2)
 		{
-			bossChallengeEntryInfo.HistoryMaxScore = _1;
-			_0024kRb._0024uGd();
+			bossChallengeEntryInfo.HistoryMaxScore = p2;
+			_0024Gsb._0024wHd();
 		}
 	}
 }

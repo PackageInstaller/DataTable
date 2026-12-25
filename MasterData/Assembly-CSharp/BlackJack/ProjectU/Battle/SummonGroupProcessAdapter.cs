@@ -22,7 +22,7 @@ public class SummonGroupProcessAdapter : WrapProcessAdapter
 					if (actionProcessSummon != null)
 					{
 						CameraFocusPosProcessClip cameraFocusPosProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<CameraFocusPosProcessClip>();
-						cameraFocusPosProcessClip.lookAtPos = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(actionProcessSummon.m_actor._0024lFC());
+						cameraFocusPosProcessClip.lookAtPos = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(actionProcessSummon.m_actor._0024GGC());
 						sequenceProcessClip.Add(cameraFocusPosProcessClip);
 					}
 				}

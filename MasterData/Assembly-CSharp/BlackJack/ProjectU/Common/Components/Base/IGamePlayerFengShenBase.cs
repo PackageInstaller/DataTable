@@ -5,43 +5,43 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerFengShenBase
 {
-	ConfigDataFengShenEntryInfo _0024ItD();
+	ConfigDataFengShenEntryInfo _0024KuD();
 
-	bool _0024jtD(int _1, int _1, out int _1);
+	bool _0024luD(int p1, int p2, out int p3);
 
-	bool _0024JtD(out int _1);
+	bool _0024LuD(out int p1);
 
-	bool _0024ktD(int _1, out int _1);
+	bool _0024muD(int p1, out int p2);
 
-	bool _0024KtD(int _1, int _1, bool _1, out int _1);
+	bool _0024MuD(int p1, int p2, bool p3, out int p4);
 
-	bool _0024ltD(int _1, int _1, bool _1, out int _1);
+	bool _0024nuD(int p1, int p2, bool p3, out int p4);
 
-	bool _0024LtD(int _1, out int _1);
+	bool _0024NuD(int p1, out int p2);
 
-	bool _0024mtD(out int _1);
+	bool _0024ouD(out int p1);
 
-	bool _0024MtD(List<int> _1, out int _1);
+	bool _0024OuD(List<int> p1, out int p2);
 
-	bool _0024ntD(out int _1);
+	bool _0024puD(out int p1);
 
-	bool _0024FTD(int _1, out int _1);
+	bool _0024HUD(int p1, out int p2);
 
-	void _0024gTD(int _1);
+	void _0024iUD(int p1);
 
-	bool _0024GTD(List<int> _1, int _1, out int _1);
+	bool _0024IUD(List<int> p1, int p2, out int p3);
 
-	IStaticActor _0024OtD(int _1);
+	IStaticActor _0024QuD(int p1);
 
-	IEnumerable<IStaticActor> _0024ptD();
+	IEnumerable<IStaticActor> _0024ruD();
 
-	int _0024PtD();
+	int _0024RuD();
 
-	IEnumerable<FengShenTrainingPropertyType> _0024NtD(int _1);
+	IEnumerable<FengShenTrainingPropertyType> _0024PuD(int p1);
 
-	IEnumerable<int> _0024otD(int _1);
+	IEnumerable<int> _0024quD(int p1);
 
-	bool _0024ETD(int _1, int _1, int _1, out int _1);
+	bool _0024GUD(int p1, int p2, int p3, out int p4);
 
-	void _0024fTD(int _1, int _1, int _1);
+	void _0024hUD(int p1, int p2, int p3);
 }

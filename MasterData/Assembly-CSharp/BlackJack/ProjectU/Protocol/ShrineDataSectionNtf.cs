@@ -208,22 +208,22 @@ public sealed class ShrineDataSectionNtf : IMessage<ShrineDataSectionNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ShrineDataSectionNtf(ShrineDataSectionNtf _1)
+	public ShrineDataSectionNtf(ShrineDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		LastTributePeriod_ = _1.LastTributePeriod_;
-		DailyTributeTimes_ = _1.DailyTributeTimes_;
-		AccumulateTributeTimes_ = _1.AccumulateTributeTimes_;
-		DailyRewardList_ = _1.DailyRewardList_.Clone();
-		AccumulateRewardList_ = _1.AccumulateRewardList_.Clone();
-		LastTributeTimes_ = _1.LastTributeTimes_;
-		ShrineState_ = _1.ShrineState_;
-		BonusRewardDic_ = _1.BonusRewardDic_.Clone();
-		LastShrineState_ = _1.LastShrineState_;
-		StartDateTime_ = _1.StartDateTime_;
-		ShrineShowId_ = _1.ShrineShowId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		LastTributePeriod_ = p1.LastTributePeriod_;
+		DailyTributeTimes_ = p1.DailyTributeTimes_;
+		AccumulateTributeTimes_ = p1.AccumulateTributeTimes_;
+		DailyRewardList_ = p1.DailyRewardList_.Clone();
+		AccumulateRewardList_ = p1.AccumulateRewardList_.Clone();
+		LastTributeTimes_ = p1.LastTributeTimes_;
+		ShrineState_ = p1.ShrineState_;
+		BonusRewardDic_ = p1.BonusRewardDic_.Clone();
+		LastShrineState_ = p1.LastShrineState_;
+		StartDateTime_ = p1.StartDateTime_;
+		ShrineShowId_ = p1.ShrineShowId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,71 +233,71 @@ public sealed class ShrineDataSectionNtf : IMessage<ShrineDataSectionNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ShrineDataSectionNtf);
+		return Equals(p1 as ShrineDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ShrineDataSectionNtf _1)
+	public bool Equals(ShrineDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (LastTributePeriod != _1.LastTributePeriod)
+		if (LastTributePeriod != p1.LastTributePeriod)
 		{
 			return false;
 		}
-		if (DailyTributeTimes != _1.DailyTributeTimes)
+		if (DailyTributeTimes != p1.DailyTributeTimes)
 		{
 			return false;
 		}
-		if (AccumulateTributeTimes != _1.AccumulateTributeTimes)
+		if (AccumulateTributeTimes != p1.AccumulateTributeTimes)
 		{
 			return false;
 		}
-		if (!DailyRewardList_.Equals(_1.DailyRewardList_))
+		if (!DailyRewardList_.Equals(p1.DailyRewardList_))
 		{
 			return false;
 		}
-		if (!AccumulateRewardList_.Equals(_1.AccumulateRewardList_))
+		if (!AccumulateRewardList_.Equals(p1.AccumulateRewardList_))
 		{
 			return false;
 		}
-		if (LastTributeTimes != _1.LastTributeTimes)
+		if (LastTributeTimes != p1.LastTributeTimes)
 		{
 			return false;
 		}
-		if (ShrineState != _1.ShrineState)
+		if (ShrineState != p1.ShrineState)
 		{
 			return false;
 		}
-		if (!BonusRewardDic_.Equals(_1.BonusRewardDic_))
+		if (!BonusRewardDic_.Equals(p1.BonusRewardDic_))
 		{
 			return false;
 		}
-		if (LastShrineState != _1.LastShrineState)
+		if (LastShrineState != p1.LastShrineState)
 		{
 			return false;
 		}
-		if (StartDateTime != _1.StartDateTime)
+		if (StartDateTime != p1.StartDateTime)
 		{
 			return false;
 		}
-		if (ShrineShowId != _1.ShrineShowId)
+		if (ShrineShowId != p1.ShrineShowId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -357,59 +357,59 @@ public sealed class ShrineDataSectionNtf : IMessage<ShrineDataSectionNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
 		if (LastTributePeriod != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LastTributePeriod);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LastTributePeriod);
 		}
 		if (DailyTributeTimes != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(DailyTributeTimes);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(DailyTributeTimes);
 		}
 		if (AccumulateTributeTimes != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(AccumulateTributeTimes);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(AccumulateTributeTimes);
 		}
-		DailyRewardList_.WriteTo(_1, _repeated_DailyRewardList_codec);
-		AccumulateRewardList_.WriteTo(_1, _repeated_AccumulateRewardList_codec);
+		DailyRewardList_.WriteTo(p1, _repeated_DailyRewardList_codec);
+		AccumulateRewardList_.WriteTo(p1, _repeated_AccumulateRewardList_codec);
 		if (LastTributeTimes != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(LastTributeTimes);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(LastTributeTimes);
 		}
 		if (ShrineState != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ShrineState);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ShrineState);
 		}
-		BonusRewardDic_.WriteTo(_1, _repeated_BonusRewardDic_codec);
+		BonusRewardDic_.WriteTo(p1, _repeated_BonusRewardDic_codec);
 		if (LastShrineState != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(LastShrineState);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(LastShrineState);
 		}
 		if (StartDateTime != 0L)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt64(StartDateTime);
+			p1.WriteRawTag(88);
+			p1.WriteInt64(StartDateTime);
 		}
 		if (ShrineShowId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(ShrineShowId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(ShrineShowId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -464,101 +464,101 @@ public sealed class ShrineDataSectionNtf : IMessage<ShrineDataSectionNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ShrineDataSectionNtf _1)
+	public void MergeFrom(ShrineDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.LastTributePeriod != 0)
+			if (p1.LastTributePeriod != 0)
 			{
-				LastTributePeriod = _1.LastTributePeriod;
+				LastTributePeriod = p1.LastTributePeriod;
 			}
-			if (_1.DailyTributeTimes != 0)
+			if (p1.DailyTributeTimes != 0)
 			{
-				DailyTributeTimes = _1.DailyTributeTimes;
+				DailyTributeTimes = p1.DailyTributeTimes;
 			}
-			if (_1.AccumulateTributeTimes != 0)
+			if (p1.AccumulateTributeTimes != 0)
 			{
-				AccumulateTributeTimes = _1.AccumulateTributeTimes;
+				AccumulateTributeTimes = p1.AccumulateTributeTimes;
 			}
-			DailyRewardList_.Add(_1.DailyRewardList_);
-			AccumulateRewardList_.Add(_1.AccumulateRewardList_);
-			if (_1.LastTributeTimes != 0)
+			DailyRewardList_.Add(p1.DailyRewardList_);
+			AccumulateRewardList_.Add(p1.AccumulateRewardList_);
+			if (p1.LastTributeTimes != 0)
 			{
-				LastTributeTimes = _1.LastTributeTimes;
+				LastTributeTimes = p1.LastTributeTimes;
 			}
-			if (_1.ShrineState != 0)
+			if (p1.ShrineState != 0)
 			{
-				ShrineState = _1.ShrineState;
+				ShrineState = p1.ShrineState;
 			}
-			BonusRewardDic_.Add(_1.BonusRewardDic_);
-			if (_1.LastShrineState != 0)
+			BonusRewardDic_.Add(p1.BonusRewardDic_);
+			if (p1.LastShrineState != 0)
 			{
-				LastShrineState = _1.LastShrineState;
+				LastShrineState = p1.LastShrineState;
 			}
-			if (_1.StartDateTime != 0L)
+			if (p1.StartDateTime != 0L)
 			{
-				StartDateTime = _1.StartDateTime;
+				StartDateTime = p1.StartDateTime;
 			}
-			if (_1.ShrineShowId != 0)
+			if (p1.ShrineShowId != 0)
 			{
-				ShrineShowId = _1.ShrineShowId;
+				ShrineShowId = p1.ShrineShowId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 16u:
-				LastTributePeriod = _1.ReadInt32();
+				LastTributePeriod = p1.ReadInt32();
 				break;
 			case 24u:
-				DailyTributeTimes = _1.ReadInt32();
+				DailyTributeTimes = p1.ReadInt32();
 				break;
 			case 32u:
-				AccumulateTributeTimes = _1.ReadInt32();
+				AccumulateTributeTimes = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
-				DailyRewardList_.AddEntriesFrom(_1, _repeated_DailyRewardList_codec);
+				DailyRewardList_.AddEntriesFrom(p1, _repeated_DailyRewardList_codec);
 				break;
 			case 48u:
 			case 50u:
-				AccumulateRewardList_.AddEntriesFrom(_1, _repeated_AccumulateRewardList_codec);
+				AccumulateRewardList_.AddEntriesFrom(p1, _repeated_AccumulateRewardList_codec);
 				break;
 			case 56u:
-				LastTributeTimes = _1.ReadInt32();
+				LastTributeTimes = p1.ReadInt32();
 				break;
 			case 64u:
-				ShrineState = _1.ReadInt32();
+				ShrineState = p1.ReadInt32();
 				break;
 			case 74u:
-				BonusRewardDic_.AddEntriesFrom(_1, _repeated_BonusRewardDic_codec);
+				BonusRewardDic_.AddEntriesFrom(p1, _repeated_BonusRewardDic_codec);
 				break;
 			case 80u:
-				LastShrineState = _1.ReadInt32();
+				LastShrineState = p1.ReadInt32();
 				break;
 			case 88u:
-				StartDateTime = _1.ReadInt64();
+				StartDateTime = p1.ReadInt64();
 				break;
 			case 96u:
-				ShrineShowId = _1.ReadInt32();
+				ShrineShowId = p1.ReadInt32();
 				break;
 			}
 		}

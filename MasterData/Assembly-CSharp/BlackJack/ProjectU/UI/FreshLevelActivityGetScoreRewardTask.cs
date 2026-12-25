@@ -13,10 +13,10 @@ public class FreshLevelActivityGetScoreRewardTask : NetWorkTaskBase
 
 	private bool m_isFree;
 
-	public FreshLevelActivityGetScoreRewardTask(int _1, bool _1)
+	public FreshLevelActivityGetScoreRewardTask(int p1, bool p2)
 	{
-		m_score = _1;
-		m_isFree = _1;
+		m_score = p1;
+		m_isFree = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,10 +34,10 @@ public class FreshLevelActivityGetScoreRewardTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnAck(int _1, int _1, bool _1, List<BagItem> _1)
+	protected void OnAck(int p1, int p2, bool p3, List<BagItem> p4)
 	{
-		Result = _1;
-		m_rewadItems = _1;
+		Result = p1;
+		m_rewadItems = p4;
 		OnTransactionComplete();
 	}
 

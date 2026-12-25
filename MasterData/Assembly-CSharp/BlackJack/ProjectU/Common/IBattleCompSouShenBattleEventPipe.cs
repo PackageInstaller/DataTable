@@ -2,9 +2,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompSouShenBattleEventPipe : IBattleCompBase
 {
-	void _0024zWC(ISouShenBattleEventListener _1);
+	void _0024ZXC(ISouShenBattleEventListener p1);
 
-	void _0024ZWC(ISouShenBattleEventListener _1);
+	void _0024ayC(ISouShenBattleEventListener p1);
 
-	void _0024axC(BattleEvent _1);
+	void _0024AyC(BattleEvent p1);
 }

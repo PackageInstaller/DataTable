@@ -145,7 +145,7 @@ public sealed class ConfigDataTearlessGateFaBaoLevelEffectInfo : IMessage<Config
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -160,7 +160,7 @@ public sealed class ConfigDataTearlessGateFaBaoLevelEffectInfo : IMessage<Config
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateFaBaoLevelEffectInfo()
@@ -168,18 +168,18 @@ public sealed class ConfigDataTearlessGateFaBaoLevelEffectInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateFaBaoLevelEffectInfo(ConfigDataTearlessGateFaBaoLevelEffectInfo _1)
+	public ConfigDataTearlessGateFaBaoLevelEffectInfo(ConfigDataTearlessGateFaBaoLevelEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FaBaoId_ = _1.FaBaoId_;
-		Level_ = _1.Level_;
-		EffectId_ = _1.EffectId_;
-		ItemId_ = _1.ItemId_;
-		Icon_ = _1.Icon_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FaBaoId_ = p1.FaBaoId_;
+		Level_ = p1.Level_;
+		EffectId_ = p1.EffectId_;
+		ItemId_ = p1.ItemId_;
+		Icon_ = p1.Icon_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -189,55 +189,55 @@ public sealed class ConfigDataTearlessGateFaBaoLevelEffectInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateFaBaoLevelEffectInfo);
+		return Equals(p1 as ConfigDataTearlessGateFaBaoLevelEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateFaBaoLevelEffectInfo _1)
+	public bool Equals(ConfigDataTearlessGateFaBaoLevelEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FaBaoId != _1.FaBaoId)
+		if (FaBaoId != p1.FaBaoId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (EffectId != _1.EffectId)
+		if (EffectId != p1.EffectId)
 		{
 			return false;
 		}
-		if (ItemId != _1.ItemId)
+		if (ItemId != p1.ItemId)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -290,51 +290,51 @@ public sealed class ConfigDataTearlessGateFaBaoLevelEffectInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FaBaoId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FaBaoId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FaBaoId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (EffectId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EffectId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EffectId);
 		}
 		if (ItemId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ItemId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ItemId);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(58);
+			p1.WriteString(Icon);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -382,80 +382,80 @@ public sealed class ConfigDataTearlessGateFaBaoLevelEffectInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateFaBaoLevelEffectInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateFaBaoLevelEffectInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.FaBaoId != 0)
+			if (p1.FaBaoId != 0)
 			{
-				FaBaoId = _1.FaBaoId;
+				FaBaoId = p1.FaBaoId;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.EffectId != 0)
+			if (p1.EffectId != 0)
 			{
-				EffectId = _1.EffectId;
+				EffectId = p1.EffectId;
 			}
-			if (_1.ItemId != 0)
+			if (p1.ItemId != 0)
 			{
-				ItemId = _1.ItemId;
+				ItemId = p1.ItemId;
 			}
-			if (_1.Icon.Length != 0)
+			if (p1.Icon.Length != 0)
 			{
-				Icon = _1.Icon;
+				Icon = p1.Icon;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FaBaoId = _1.ReadInt32();
+				FaBaoId = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				EffectId = _1.ReadInt32();
+				EffectId = p1.ReadInt32();
 				break;
 			case 48u:
-				ItemId = _1.ReadInt32();
+				ItemId = p1.ReadInt32();
 				break;
 			case 58u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

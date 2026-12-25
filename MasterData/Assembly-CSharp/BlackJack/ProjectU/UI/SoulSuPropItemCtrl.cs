@@ -52,24 +52,24 @@ public class SoulSuPropItemCtrl : UIControllerBase
 		}
 	}
 
-	public void ShowView(PropertiesId _1, SoulMergeSuHunPanelData _1)
+	public void ShowView(PropertiesId p1, SoulMergeSuHunPanelData p2)
 	{
-		m_prop = _1;
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(_1.SoulTemplateId);
+		m_prop = p1;
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
+		ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(p2.SoulTemplateId);
 		if (configDataPropertiesInfo == null || configDataSoulStoneInfo == null)
 		{
 			return;
 		}
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataPropertiesInfo.SmallIconImage);
 		m_titleText.text = configDataPropertiesInfo.Name;
-		int canLockPropCount = _1.GetCanLockPropCount();
+		int canLockPropCount = p2.GetCanLockPropCount();
 		int num = int.MaxValue;
 		int num2 = 0;
-		m_numText.text = _1.GetPropNum(_1) + "/" + canLockPropCount;
+		m_numText.text = p2.GetPropNum(p1) + "/" + canLockPropCount;
 		foreach (KeyValuePair<int, List<ConfigDataSoulRandomPropertyInfo>> item in configDataSoulStoneInfo.SubGroup2Info)
 		{
-			ConfigDataSoulRandomPropertyInfo configDataSoulRandomPropertyInfo = item.Value.Find((ConfigDataSoulRandomPropertyInfo configDataSoulRandomPropertyInfo2) => configDataSoulRandomPropertyInfo2.PropertyId == _1);
+			ConfigDataSoulRandomPropertyInfo configDataSoulRandomPropertyInfo = item.Value.Find((ConfigDataSoulRandomPropertyInfo configDataSoulRandomPropertyInfo2) => configDataSoulRandomPropertyInfo2.PropertyId == p1);
 			if (configDataSoulRandomPropertyInfo == null)
 			{
 				continue;
@@ -83,9 +83,9 @@ public class SoulSuPropItemCtrl : UIControllerBase
 				}
 			}
 		}
-		m_valueText.text = $"+{CharacterUtil.GetPropertyValueById((int)_1, num)}～{CharacterUtil.GetPropertyValueById((int)_1, num2)}";
-		m_stateCtrl.SetToUIStateExtra(_1.CanPropLock(_1) ? "Normal" : "Gray");
+		m_valueText.text = $"+{CharacterUtil.GetPropertyValueById((int)p1, num)}～{CharacterUtil.GetPropertyValueById((int)p1, num2)}";
+		m_stateCtrl.SetToUIStateExtra(p2.CanPropLock(p1) ? "Normal" : "Gray");
 		m_bgState.SetToUIStateExtra((transform.GetSiblingIndex() % 2 == 1) ? "NoBg" : "HaveBg");
-		m_lockState.SetToUIStateExtra(_1.IsPropLock(_1) ? "Lock" : "Unlock");
+		m_lockState.SetToUIStateExtra(p2.IsPropLock(p1) ? "Lock" : "Unlock");
 	}
 }

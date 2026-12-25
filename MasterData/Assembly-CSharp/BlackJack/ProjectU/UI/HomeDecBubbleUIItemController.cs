@@ -30,16 +30,16 @@ public class HomeDecBubbleUIItemController : UIControllerBase
 
 	public event Action<HomeDecBubbleUIItemController> OnActionClick;
 
-	public void ShowView(HomeSceneCustsomizeObjectInfo _1, HomeSceneCustsomizePosType _1, HomeSceneActorBase _1)
+	public void ShowView(HomeSceneCustsomizeObjectInfo p1, HomeSceneCustsomizePosType p2, HomeSceneActorBase p3)
 	{
-		m_objInfo = _1;
-		m_owner = _1;
-		PosType = _1;
+		m_objInfo = p1;
+		m_owner = p3;
+		PosType = p2;
 	}
 
-	public void Tick(float _1, Camera _1)
+	public void Tick(float p1, Camera p2)
 	{
-		UpdateRectTransform(_1, _1);
+		UpdateRectTransform(p1, p2);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -56,14 +56,14 @@ public class HomeDecBubbleUIItemController : UIControllerBase
 		}
 	}
 
-	public void UpdateRectTransform(float _1, Camera _1)
+	public void UpdateRectTransform(float p1, Camera p2)
 	{
 		if (m_owner == null || m_owner.HudRoot() == null)
 		{
 			return;
 		}
 		Vector3 vector;
-		if (_1 != 0f)
+		if (p1 != 0f)
 		{
 			float num = 0.02f;
 			float num2 = 0.001f;
@@ -77,7 +77,7 @@ public class HomeDecBubbleUIItemController : UIControllerBase
 						m_lerptimer = 0.2f;
 					}
 					vector = Vector3.Lerp(m_lastposition, m_owner.HudRoot().position, 0.2f);
-					m_lerptimer -= _1;
+					m_lerptimer -= p1;
 				}
 				else
 				{
@@ -101,7 +101,7 @@ public class HomeDecBubbleUIItemController : UIControllerBase
 			vector = m_owner.HudRoot().position;
 		}
 		m_lastposition = vector;
-		Vector3 position = _1.WorldToViewportPoint(vector);
+		Vector3 position = p2.WorldToViewportPoint(vector);
 		Camera componentInParent = gameObject.GetComponentInParent<Camera>();
 		if (!(componentInParent == null))
 		{

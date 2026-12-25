@@ -96,13 +96,13 @@ public class EquipSeparatorHeroSyncSinglePanelUI : UIControllerBase
 		InitUIGroup();
 	}
 
-	public void RefreshUI(StaticActor _1, Transform _1, CharacterDetailDataType _1)
+	public void RefreshUI(StaticActor p1, Transform p2, CharacterDetailDataType p3)
 	{
-		m_staticActor = _1;
+		m_staticActor = p1;
 		RefreshTopUI();
 		RefreshPropertyUI();
-		RefreshHunLianGroup(_1);
-		m_skillUI.RefreshUI(m_staticActor, _1);
+		RefreshHunLianGroup(p3);
+		m_skillUI.RefreshUI(m_staticActor, p2);
 		m_weaponUI.RefreshUI(m_staticActor);
 		m_accessoriesUI.RefreshUI(m_staticActor);
 		m_starCrystalUI.RefreshUI(m_staticActor);
@@ -123,15 +123,15 @@ public class EquipSeparatorHeroSyncSinglePanelUI : UIControllerBase
 	{
 		try
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_staticActor._0024MIC());
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_staticActor._0024IJC());
 			if (m_staticActor != null && configDataCharacterInfo != null)
 			{
-				m_levelText.text = m_staticActor._0024bFC().ToString();
+				m_levelText.text = m_staticActor._0024WgC().ToString();
 				ActorSignCareerCtrl.SetInfo(m_staticActor, m_propertyDummy);
-				ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(m_staticActor._0024NIC());
+				ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(m_staticActor._0024JJC());
 				m_heroImage.sprite = AssetUtility.GetSprite(characterShowInfo.Head);
-				m_combatPowerText.text = m_staticActor._0024dJC().ToString();
-				UIUtility.SetRareImg(m_qualityImage, m_staticActor._0024EFC(), m_staticActor._0024MIC());
+				m_combatPowerText.text = m_staticActor._0024AKC().ToString();
+				UIUtility.SetRareImg(m_qualityImage, m_staticActor._0024aGC(), m_staticActor._0024IJC());
 				RefreshStarUI();
 			}
 		}
@@ -145,7 +145,7 @@ public class EquipSeparatorHeroSyncSinglePanelUI : UIControllerBase
 	{
 		for (int i = 0; i < m_starImageList.Count; i++)
 		{
-			m_starImageList.get_Item(i).SetActiveSafely(i < m_staticActor._0024BFC() - 3);
+			m_starImageList.get_Item(i).SetActiveSafely(i < m_staticActor._0024xgC() - 3);
 		}
 	}
 
@@ -161,9 +161,9 @@ public class EquipSeparatorHeroSyncSinglePanelUI : UIControllerBase
 		}
 	}
 
-	private void RefreshHunLianGroup(CharacterDetailDataType _1)
+	private void RefreshHunLianGroup(CharacterDetailDataType p1)
 	{
-		bool flag = m_staticActor != null && GodDemonUIUtil.IsGodDemon(m_staticActor._0024cFC());
+		bool flag = m_staticActor != null && GodDemonUIUtil.IsGodDemon(m_staticActor._0024XgC());
 		m_hunLianPanel.SetActiveSafely(flag);
 		if (flag)
 		{
@@ -171,7 +171,7 @@ public class EquipSeparatorHeroSyncSinglePanelUI : UIControllerBase
 			{
 				m_hunlianCtrl = GodDemonHunLianUIController.Bind(m_hunLianDummy);
 			}
-			m_hunlianCtrl.UpdateView(m_staticActor, _1);
+			m_hunlianCtrl.UpdateView(m_staticActor, p1);
 		}
 	}
 }

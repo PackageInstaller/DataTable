@@ -10,7 +10,7 @@ using BlackJack.ProjectU.CommonDefine.CommonDefine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class HomeHeroReputationUITask(string _1) : UITask(typeof(HomeHeroReputationUITask).Name)
+public sealed class HomeHeroReputationUITask(string p1) : UITask(typeof(HomeHeroReputationUITask).Name)
 {
 	private HomeHeroReputationUIController m_mainCtrl;
 
@@ -43,11 +43,11 @@ public sealed class HomeHeroReputationUITask(string _1) : UITask(typeof(HomeHero
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HomeHeroReputationUITask StartTask(UIIntent _1, Action _1 = null)
+	public static HomeHeroReputationUITask StartTask(UIIntent p1, Action p2 = null)
 	{
 		string name = typeof(HomeHeroReputationUITask).Name;
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is HomeHeroReputationUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is HomeHeroReputationUITask result))
 		{
 			Debug.LogError($"start {name} error!");
 			return null;
@@ -55,9 +55,9 @@ public sealed class HomeHeroReputationUITask(string _1) : UITask(typeof(HomeHero
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -70,9 +70,9 @@ public sealed class HomeHeroReputationUITask(string _1) : UITask(typeof(HomeHero
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -82,20 +82,20 @@ public sealed class HomeHeroReputationUITask(string _1) : UITask(typeof(HomeHero
 
 	protected override void UpdateDataCache()
 	{
-		m_staticActors = GameStaticVar.gamePlayer._0024QmD().ToList();
+		m_staticActors = GameStaticVar.gamePlayer._0024SnD().ToList();
 		m_staticActors.Sort(SortChar);
 	}
 
-	private int SortChar(IStaticActor _1, IStaticActor _1)
+	private int SortChar(IStaticActor p1, IStaticActor p2)
 	{
-		TravelHomeBuilding travelHomeBuilding = GameStaticVar.gamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
-		HomeTravelCharacterInfo characterInfo = travelHomeBuilding.GetCharacterInfo(_1._0024MIC());
-		HomeTravelCharacterInfo characterInfo2 = travelHomeBuilding.GetCharacterInfo(_1._0024MIC());
+		TravelHomeBuilding travelHomeBuilding = GameStaticVar.gamePlayer._0024bce<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		HomeTravelCharacterInfo characterInfo = travelHomeBuilding.GetCharacterInfo(p1._0024IJC());
+		HomeTravelCharacterInfo characterInfo2 = travelHomeBuilding.GetCharacterInfo(p2._0024IJC());
 		int count = ConfigDataLoader.Instance.GetAllConfigDataHomeTravelCharacterLevelInfo().Count;
 		int num = characterInfo2.Level - characterInfo.Level;
 		int num2 = characterInfo2.Exp - characterInfo.Exp;
-		int num3 = _1._0024dJC() - _1._0024dJC();
-		int result = _1._0024MIC() - _1._0024MIC();
+		int num3 = p2._0024AKC() - p1._0024AKC();
+		int result = p1._0024IJC() - p2._0024IJC();
 		int num4 = ((characterInfo.Level == count) ? 1 : 0);
 		int num5 = ((characterInfo2.Level == count) ? 1 : 0);
 		int num6 = num4 - num5;
@@ -161,10 +161,10 @@ public sealed class HomeHeroReputationUITask(string _1) : UITask(typeof(HomeHero
 		base.ClearAllContextAndRes();
 	}
 
-	private void OnOnHeroClick(HomeHeroReputationItemUIController _1)
+	private void OnOnHeroClick(HomeHeroReputationItemUIController p1)
 	{
 		Pause();
-		HomeDailyUITask.StartTask(m_currIntent, _1.Actor._0024MIC(), m_staticActors);
+		HomeDailyUITask.StartTask(m_currIntent, p1.Actor._0024IJC(), m_staticActors);
 	}
 
 	protected override void UpdateView()
@@ -180,10 +180,10 @@ public sealed class HomeHeroReputationUITask(string _1) : UITask(typeof(HomeHero
 	{
 	}
 
-	private void OnBack(UIControllerBase _1)
+	private void OnBack(UIControllerBase p1)
 	{
 		Pause();
 		ReturnPrevUITask();
-		Singleton<EventManager>.Instance._0024vNb(EventID.Home_Enter);
+		Singleton<EventManager>.Instance._0024bOb(EventID.Home_Enter);
 	}
 }

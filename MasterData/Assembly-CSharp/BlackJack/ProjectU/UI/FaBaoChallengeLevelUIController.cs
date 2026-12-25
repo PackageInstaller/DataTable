@@ -63,24 +63,24 @@ public class FaBaoChallengeLevelUIController : UIControllerBase
 		m_monsterPool.Setup(m_monsterItem, m_monsterScroll.content.gameObject);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(_1);
+		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(p1);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ((configDataFaBaoChallengeLevelInfo != null) ? ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataFaBaoChallengeLevelInfo.BattleSceneId) : null);
 		if (configDataBattleSceneInfo == null || gamePlayer == null)
 		{
 			return;
 		}
 		m_sceneId = configDataBattleSceneInfo.ID;
-		m_nameText.text = UIUtility.GetComplexChineseNumber(configDataFaBaoChallengeLevelInfo.LevelNumber) + "·" + ConfigDataUtils._0024MGb(configDataBattleSceneInfo.SceneNameStrKey);
-		m_difficultValueText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLevel) + configDataBattleSceneInfo.DefaultNpcLevel;
-		int num = gamePlayer._0024tSD(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber ?? 0;
+		m_nameText.text = UIUtility.GetComplexChineseNumber(configDataFaBaoChallengeLevelInfo.LevelNumber) + "·" + ConfigDataUtils._0024Shb(configDataBattleSceneInfo.SceneNameStrKey);
+		m_difficultValueText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterLevel) + configDataBattleSceneInfo.DefaultNpcLevel;
+		int num = gamePlayer._0024vTD(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber ?? 0;
 		bool flag = FaBaoChallengeUtil.IsPerfect(configDataFaBaoChallengeLevelInfo.BattleSceneId);
 		int achieveNum = FaBaoChallengeUtil.GetAchieveNum(configDataFaBaoChallengeLevelInfo.BattleSceneId);
 		int num2 = ((num >= configDataFaBaoChallengeLevelInfo.LevelNumber) ? configDataFaBaoChallengeLevelInfo.EnergySuccess : configDataFaBaoChallengeLevelInfo.FirstEnergySuccess);
@@ -105,9 +105,9 @@ public class FaBaoChallengeLevelUIController : UIControllerBase
 			}
 			Text component = child.transform.Find("TextGroup/Text").GetComponent<Text>();
 			ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(configDataBattleSceneInfo.BattleAchievementIds.get_Item(i));
-			component.text = ((configDataBattleAchievementInfo != null) ? ConfigDataUtils._0024MGb(configDataBattleAchievementInfo.DescStrKey) : string.Empty);
+			component.text = ((configDataBattleAchievementInfo != null) ? ConfigDataUtils._0024Shb(configDataBattleAchievementInfo.DescStrKey) : string.Empty);
 		}
-		m_winConditionText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_winConditionText.text = ConfigDataUtils._0024Shb(configDataBattleSceneInfo.AttackWinDescStrKey);
 		m_mapImage.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
 		for (int j = 0; j < configDataFaBaoChallengeLevelInfo.Monsters.Count; j++)
 		{

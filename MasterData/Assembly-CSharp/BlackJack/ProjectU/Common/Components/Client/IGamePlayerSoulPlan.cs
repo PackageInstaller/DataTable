@@ -4,23 +4,23 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerSoulPlan
 {
-	void _0024rcD(SoulPlanInfo _1);
+	void _0024tdD(SoulPlanInfo p1);
 
-	void _0024RcD(int _1);
+	void _0024TdD(int p1);
 
-	void _0024scD(int _1, int _1);
+	void _0024udD(int p1, int p2);
 
-	void _0024ScD(int _1, bool _1);
+	void _0024UdD(int p1, bool p2);
 
-	IEnumerable<SoulFilterPlanInfo> _0024tcD();
+	IEnumerable<SoulFilterPlanInfo> _0024vdD();
 
-	void _0024TcD(SoulFilterPlanInfo _1);
+	void _0024VdD(SoulFilterPlanInfo p1);
 
-	void _0024ucD(int _1, SoulFilterPlanInfo _1);
+	void _0024wdD(int p1, SoulFilterPlanInfo p2);
 
-	void _0024UcD(int _1, string _1);
+	void _0024WdD(int p1, string p2);
 
-	void _0024vcD(int _1);
+	void _0024xdD(int p1);
 
-	void _0024VcD(List<SoulFilterPlanInfo> _1);
+	void _0024XdD(List<SoulFilterPlanInfo> p1);
 }

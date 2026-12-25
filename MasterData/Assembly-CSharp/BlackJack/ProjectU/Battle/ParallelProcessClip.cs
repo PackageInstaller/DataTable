@@ -29,12 +29,12 @@ public class ParallelProcessClip : ProcessClip
 
 	public List<ProcessClip> subProcessList => m_subProcessList;
 
-	public void Add(ProcessClip _1)
+	public void Add(ProcessClip p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.actionOnEnd = (Action<ProcessClip>)Delegate.Combine(_1.actionOnEnd, new Action<ProcessClip>(OnSubProcessClipEnd));
-			m_subProcessList.Add(_1);
+			p1.actionOnEnd = (Action<ProcessClip>)Delegate.Combine(p1.actionOnEnd, new Action<ProcessClip>(OnSubProcessClipEnd));
+			m_subProcessList.Add(p1);
 		}
 	}
 
@@ -64,17 +64,17 @@ public class ParallelProcessClip : ProcessClip
 		}
 	}
 
-	private void OnSubProcessClipEnd(ProcessClip _1)
+	private void OnSubProcessClipEnd(ProcessClip p1)
 	{
-		_1.UnInit();
-		m_subProcessList.Remove(_1);
+		p1.UnInit();
+		m_subProcessList.Remove(p1);
 		if (m_subProcessList.Count == 0)
 		{
 			End();
 		}
 	}
 
-	protected override void OnUpdate(float _1)
+	protected override void OnUpdate(float p1)
 	{
 		m_tempList.AddRange(m_subProcessList);
 		for (int i = 0; i < m_tempList.Count; i++)
@@ -82,7 +82,7 @@ public class ParallelProcessClip : ProcessClip
 			ProcessClip processClip = m_tempList.get_Item(i);
 			if (processClip.isStart)
 			{
-				processClip.Update(_1);
+				processClip.Update(p1);
 			}
 		}
 		m_tempList.Clear();

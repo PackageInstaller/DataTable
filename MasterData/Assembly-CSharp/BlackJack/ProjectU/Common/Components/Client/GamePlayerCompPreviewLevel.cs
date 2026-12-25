@@ -5,14 +5,14 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompPreviewLevel : GamePlayerCompPreviewLevelBase, IGamePlayerCompPreviewLevel, IGamePlayerCompPreviewLevelBase, IGamePlayerComp, IGamePlayerPreviewLevelBase, IGamePlayerPreviewLevel
 {
-	private IGamePlayerCompBattle _0024Heb;
+	private IGamePlayerCompBattle _0024fEb;
 
-	private IGamePlayerCompBag _0024ieb;
+	private IGamePlayerCompBag _0024FEb;
 
-	private IPreviewLevelDataContainer _0024Ieb;
+	private IPreviewLevelDataContainer _0024gEb;
 
-	public GamePlayerCompPreviewLevel(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompPreviewLevel(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -22,44 +22,44 @@ public sealed class GamePlayerCompPreviewLevel : GamePlayerCompPreviewLevelBase,
 		{
 			return false;
 		}
-		_0024Heb = _0024fQB()._0024ypD<IGamePlayerCompBattle>("Battle");
-		_0024ieb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
-		_0024Ieb = _0024fQB()._0024hQd() as IPreviewLevelDataContainer;
+		_0024fEb = _0024NrB()._0024aQD<IGamePlayerCompBattle>("Battle");
+		_0024FEb = _0024NrB()._0024aQD<IGamePlayerCompBag>("Bag");
+		_0024gEb = _0024NrB()._0024jRd() as IPreviewLevelDataContainer;
 		return true;
 	}
 
-	public void _0024fzd(int _1, int _1)
+	public void _0024haD(int p1, int p2)
 	{
-		_0024Vec(_1, _1);
+		_0024Jfc(p1, p2);
 	}
 
-	public PreviewLevelBattleFinishInterfaceInfo _0024Fzd(int _1, int _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, List<BagItem> _1)
+	public PreviewLevelBattleFinishInterfaceInfo _0024HaD(int p1, int p2, BattleRecord p3, bool p4, List<int> p5, List<BagItem> p6, List<BagItem> p7)
 	{
 		PreviewLevelBattleFinishInterfaceInfo previewLevelBattleFinishInterfaceInfo = new PreviewLevelBattleFinishInterfaceInfo
 		{
-			CardPoolId = _1,
-			LevelId = _1,
-			IsWin = _1
+			CardPoolId = p1,
+			LevelId = p2,
+			IsWin = p4
 		};
-		previewLevelBattleFinishInterfaceInfo.GainAchievements.AddRange(_1);
-		if (_1 != null)
+		previewLevelBattleFinishInterfaceInfo.GainAchievements.AddRange(p5);
+		if (p6 != null)
 		{
-			previewLevelBattleFinishInterfaceInfo.CompletedRewards.AddRange(_1);
+			previewLevelBattleFinishInterfaceInfo.CompletedRewards.AddRange(p6);
 		}
-		if (_1 != null)
+		if (p7 != null)
 		{
-			previewLevelBattleFinishInterfaceInfo.AchievementRewards.AddRange(_1);
+			previewLevelBattleFinishInterfaceInfo.AchievementRewards.AddRange(p7);
 		}
-		if (_1 != null && _1.m_battleState > 4)
+		if (p3 != null && p3.m_battleState > 4)
 		{
-			_0024wec(_1, _1, _1, _1, _1, _0024Heb._0024OTd()._0024MEb());
-			if (_1 != null && _1.Count > 0)
+			_0024kfc(p1, p2, p4, p5, p3, _0024fEb._0024QUd()._0024Sfb());
+			if (p6 != null && p6.Count > 0)
 			{
-				_0024ieb._0024Ptd(_1);
+				_0024FEb._0024Rud(p6);
 			}
-			if (_1 != null && _1.Count > 0)
+			if (p7 != null && p7.Count > 0)
 			{
-				_0024ieb._0024Ptd(_1);
+				_0024FEb._0024Rud(p7);
 			}
 		}
 		return previewLevelBattleFinishInterfaceInfo;

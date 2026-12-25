@@ -8,9 +8,9 @@ public class PeakArenaBattleLiveRoomMatchInfoReqNetTask : PeakArenaNetTaskBase<P
 
 	public long RoomCreateTime { get; private set; }
 
-	public PeakArenaBattleLiveRoomMatchInfoReqNetTask(int _1)
+	public PeakArenaBattleLiveRoomMatchInfoReqNetTask(int p1)
 	{
-		MatchId = _1;
+		MatchId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -30,12 +30,12 @@ public class PeakArenaBattleLiveRoomMatchInfoReqNetTask : PeakArenaNetTaskBase<P
 		m_playerContext.EventOnPeakArenaBattleLiveRoomMatchInfoGetAck -= OnReqBattleLiveRoomMatchInfoAck;
 	}
 
-	private void OnReqBattleLiveRoomMatchInfoAck(int _1, int _1, ulong _1, long _1)
+	private void OnReqBattleLiveRoomMatchInfoAck(int p1, int p2, ulong p3, long p4)
 	{
-		Result = _1;
-		MatchId = _1;
-		RoomId = _1;
-		RoomCreateTime = _1;
+		Result = p1;
+		MatchId = p2;
+		RoomId = p3;
+		RoomCreateTime = p4;
 		OnTransactionComplete();
 	}
 }

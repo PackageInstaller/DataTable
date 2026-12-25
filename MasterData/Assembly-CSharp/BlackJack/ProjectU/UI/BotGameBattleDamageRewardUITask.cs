@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class BotGameBattleDamageRewardUITask(string _1) : UITask(typeof(BotGameBattleDamageRewardUITask).Name)
+public sealed class BotGameBattleDamageRewardUITask(string p1) : UITask(typeof(BotGameBattleDamageRewardUITask).Name)
 {
 	private BotGameGSEntryInfo m_entryInfo;
 
@@ -69,27 +69,27 @@ public sealed class BotGameBattleDamageRewardUITask(string _1) : UITask(typeof(B
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BotGameBattleDamageRewardUITask StartUITask(bool _1 = true, BotGameBottedInfo _1 = null, UIIntent _1 = null, Action<bool> _1 = null)
+	public static BotGameBattleDamageRewardUITask StartUITask(bool p1 = true, BotGameBottedInfo p2 = null, UIIntent p3 = null, Action<bool> p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "BotGameBattleDamageRewardUITask");
-		uIIntentReturnable.SetParam("previewMode", _1);
-		uIIntentReturnable.SetParam("bottedInfo", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: false, _1: false, null, _1) as BotGameBattleDamageRewardUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, "BotGameBattleDamageRewardUITask");
+		uIIntentReturnable.SetParam("previewMode", p1);
+		uIIntentReturnable.SetParam("bottedInfo", p2);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: false, p3: false, null, p4) as BotGameBattleDamageRewardUITask;
 	}
 
-	private void ExtractIntentParam(UIIntentCustom _1)
+	private void ExtractIntentParam(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_previewMode = _1.GetStructParam<bool>("previewMode");
-			m_bottedInfo = _1.GetClassParam<BotGameBottedInfo>("bottedInfo");
+			m_previewMode = p1.GetStructParam<bool>("previewMode");
+			m_bottedInfo = p1.GetClassParam<BotGameBottedInfo>("bottedInfo");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractIntentParam(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		ExtractIntentParam(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -102,10 +102,10 @@ public sealed class BotGameBattleDamageRewardUITask(string _1) : UITask(typeof(B
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractIntentParam(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		ExtractIntentParam(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -115,25 +115,25 @@ public sealed class BotGameBattleDamageRewardUITask(string _1) : UITask(typeof(B
 
 	protected override void UpdateDataCache()
 	{
-		m_entryInfo = GameStaticVar.gamePlayer._0024UkD();
+		m_entryInfo = GameStaticVar.gamePlayer._0024WlD();
 		if (m_bottedInfo?.BeBottedScoreMax >= m_entryInfo.HisBattleScore)
 		{
 			BotGameBottedInfo bottedInfo = m_bottedInfo;
 			if (bottedInfo != null && bottedInfo.BotUserInfos?.Count > 0)
 			{
-				string showUserId = ((m_bottedInfo.BeBottedScoreMax > 0) ? m_bottedInfo.BeBottedScoreMaxUserId : m_bottedInfo.BotUserInfos.Aggregate((KeyValuePair<string, int> keyValuePair, KeyValuePair<string, int> keyValuePair2) => (keyValuePair.Value <= keyValuePair2.Value) ? keyValuePair2 : keyValuePair).Key);
-				m_botNum = m_bottedInfo._0024mfb(showUserId);
-				GuildNetworkUtil.GetUserSummaryList(showUserId, (bool flag, List<UserSummary> list) =>
+				string showUserId = ((m_bottedInfo.BeBottedScoreMax > 0) ? m_bottedInfo.BeBottedScoreMaxUserId : m_bottedInfo.BotUserInfos.Aggregate((KeyValuePair<string, int> p1, KeyValuePair<string, int> p2) => (p1.Value <= p2.Value) ? p2 : p1).Key);
+				m_botNum = m_bottedInfo._0024sFb(showUserId);
+				GuildNetworkUtil.GetUserSummaryList(showUserId, (bool p1, List<UserSummary> p2) =>
 				{
-					if (flag)
+					if (p1)
 					{
-						m_showUserSummaryInfo = ((list.Count > 0) ? list.get_Item(0) : null);
+						m_showUserSummaryInfo = ((p2.Count > 0) ? p2.get_Item(0) : null);
 						new BotGameRankQueryNetTask(m_entryInfo.EntryId, new List<string> { showUserId }).Send((BotGameRankQueryNetTask botGameRankQueryNetTask) =>
 						{
 							if (botGameRankQueryNetTask != null && botGameRankQueryNetTask.UserRanks.ContainsKey(showUserId))
 							{
 								m_showUserRank = botGameRankQueryNetTask.UserRanks.get_Item(showUserId);
-								m_maxScore = GameStaticVar.gamePlayer._0024Bud();
+								m_maxScore = GameStaticVar.gamePlayer._0024Dvd();
 								m_isSelf = false;
 								m_actionOnUserSummaryUpdate?.Invoke(m_maxScore, m_showUserSummaryInfo, m_showUserRank, m_botNum, m_isSelf);
 							}
@@ -143,15 +143,15 @@ public sealed class BotGameBattleDamageRewardUITask(string _1) : UITask(typeof(B
 				return;
 			}
 		}
-		m_showUserSummaryInfo = GameStaticVar.gamePlayer._0024gyD();
-		m_botNum = m_bottedInfo?._0024mfb(m_showUserSummaryInfo.UserId) ?? 0;
+		m_showUserSummaryInfo = GameStaticVar.gamePlayer._0024izD();
+		m_botNum = m_bottedInfo?._0024sFb(m_showUserSummaryInfo.UserId) ?? 0;
 		m_isSelf = true;
-		new BotGameRankQueryNetTask(m_entryInfo.EntryId, new List<string> { m_showUserSummaryInfo.UserId }).Send((BotGameRankQueryNetTask botGameRankQueryNetTask) =>
+		new BotGameRankQueryNetTask(m_entryInfo.EntryId, new List<string> { m_showUserSummaryInfo.UserId }).Send((BotGameRankQueryNetTask p1) =>
 		{
-			if (botGameRankQueryNetTask != null && botGameRankQueryNetTask.UserRanks.ContainsKey(m_showUserSummaryInfo.UserId))
+			if (p1 != null && p1.UserRanks.ContainsKey(m_showUserSummaryInfo.UserId))
 			{
-				m_showUserRank = botGameRankQueryNetTask.UserRanks.get_Item(m_showUserSummaryInfo.UserId);
-				m_maxScore = GameStaticVar.gamePlayer._0024Bud();
+				m_showUserRank = p1.UserRanks.get_Item(m_showUserSummaryInfo.UserId);
+				m_maxScore = GameStaticVar.gamePlayer._0024Dvd();
 				m_actionOnUserSummaryUpdate?.Invoke(m_maxScore, m_showUserSummaryInfo, m_showUserRank, m_botNum, m_isSelf);
 			}
 		});
@@ -197,17 +197,17 @@ public sealed class BotGameBattleDamageRewardUITask(string _1) : UITask(typeof(B
 	{
 		if (m_previewMode)
 		{
-			ShowOrHideLayer(_1: false, m_layerArray[1]);
-			ShowOrHideLayer(_1: true, m_layerArray[0]);
+			ShowOrHideLayer(p1: false, m_layerArray[1]);
+			ShowOrHideLayer(p1: true, m_layerArray[0]);
 			m_rewardPreviewCtrl.ShowUI(m_entryInfo.Conf.BattleRewardInfo, 0L);
 			return;
 		}
-		ShowOrHideLayer(_1: false, m_layerArray[0]);
-		ShowOrHideLayer(_1: true, m_layerArray[1]);
+		ShowOrHideLayer(p1: false, m_layerArray[0]);
+		ShowOrHideLayer(p1: true, m_layerArray[1]);
 		m_rewardGotCtrl.ShowUI(m_entryInfo.Conf.BattleRewardInfo, m_maxScore, m_showUserSummaryInfo, m_showUserRank, m_botNum, m_isSelf);
-		m_actionOnUserSummaryUpdate = (long num, UserSummary userSummary, long num2, long num3, bool flag) =>
+		m_actionOnUserSummaryUpdate = (long p1, UserSummary p2, long p3, long p4, bool p5) =>
 		{
-			m_rewardGotCtrl.ShowUI(m_entryInfo.Conf.BattleRewardInfo, num, userSummary, num2, num3, flag);
+			m_rewardGotCtrl.ShowUI(m_entryInfo.Conf.BattleRewardInfo, p1, p2, p3, p4, p5);
 		};
 	}
 

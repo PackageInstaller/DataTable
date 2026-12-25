@@ -63,12 +63,12 @@ public class InnerUpgradeDItemUIController : MonoBehaviour, IInnerUpgradeItemUIC
 		}
 	}
 
-	public void UpdateView(int _1, InnerPowerSkillInfo _1, InnerPowerBranch _1)
+	public void UpdateView(int p1, InnerPowerSkillInfo p2, InnerPowerBranch p3)
 	{
-		m_charId = _1;
-		m_selectBranch = _1;
-		InnerUnitType = ((_1 != null) ? InnerPowerUnitTypeWrap.DSKILL : InnerPowerUnitTypeWrap.Error);
-		InnerSkillInfo = _1;
+		m_charId = p1;
+		m_selectBranch = p3;
+		InnerUnitType = ((p2 != null) ? InnerPowerUnitTypeWrap.DSKILL : InnerPowerUnitTypeWrap.Error);
+		InnerSkillInfo = p2;
 		UpdateGroupActive();
 		if (InnerUnitType != InnerPowerUnitTypeWrap.Error)
 		{
@@ -83,30 +83,30 @@ public class InnerUpgradeDItemUIController : MonoBehaviour, IInnerUpgradeItemUIC
 		m_stateSelectCtrl.SetToUIStateExtra("Normal");
 	}
 
-	public void OpenUnitInfo(int _1 = 0)
+	public void OpenUnitInfo(int p1 = 0)
 	{
 		m_stateSelectCtrl.SetToUIStateExtra("Selected");
 	}
 
-	public void GetActiveEffects(List<UIPlayingEffectInfo> _1, bool _1 = true)
+	public void GetActiveEffects(List<UIPlayingEffectInfo> p1, bool p2 = true)
 	{
-		if (_1 != null && ((IsLockUIState() & _1) || !_1))
+		if (p1 != null && ((IsLockUIState() & p2) || !p2))
 		{
-			_1.Add(new UIPlayingEffectInfo(m_stateCtrl, "Active", false, true));
+			p1.Add(new UIPlayingEffectInfo(m_stateCtrl, "Active", p3: false, p4: true));
 			CommonUIStateController commonUIStateController = null;
 			commonUIStateController = ((m_activeEffectGroup.childCount >= 1) ? m_activeEffectGroup.GetChild(0).gameObject.GetComponent<CommonUIStateController>() : GameObjectUtility.CreateObject(m_innerItemActiveEffect, m_activeEffectGroup).gameObject.GetComponent<CommonUIStateController>());
 			if (null != commonUIStateController)
 			{
-				_1.Add(new UIPlayingEffectInfo(commonUIStateController, "Active", false, true));
+				p1.Add(new UIPlayingEffectInfo(commonUIStateController, "Active", p3: false, p4: true));
 			}
 		}
 	}
 
-	public void GetOpenEffects(List<UIPlayingEffectInfo> _1, bool _1 = true)
+	public void GetOpenEffects(List<UIPlayingEffectInfo> p1, bool p2 = true)
 	{
-		if (_1 != null && ((IsLockUIState() & _1) || !_1))
+		if (p1 != null && ((IsLockUIState() & p2) || !p2))
 		{
-			_1.Add(new UIPlayingEffectInfo(m_stateCtrl, "Open", false, true));
+			p1.Add(new UIPlayingEffectInfo(m_stateCtrl, "Open", p3: false, p4: true));
 		}
 	}
 
@@ -129,30 +129,30 @@ public class InnerUpgradeDItemUIController : MonoBehaviour, IInnerUpgradeItemUIC
 
 	private void UpdatePowerType()
 	{
-		bool  = false;
-		bool _2 = false;
-		CharacterInnerUIUtil.GetInnerDSkillServerInfo(m_charId, InnerSkillInfo, out , out _2);
+		bool p = false;
+		bool p2 = false;
+		CharacterInnerUIUtil.GetInnerDSkillServerInfo(m_charId, InnerSkillInfo, out p, out p2);
 		List<InnerDSkillInfo> innerDSkillInfos = CharacterInnerUIUtil.GetInnerDSkillInfos(m_charId, InnerSkillInfo);
 		InnerPowerType innerPowerType = InnerPowerType.InnerPowerType_Unknow;
 		innerPowerType = ((innerDSkillInfos.Count > 1) ? CharacterInnerUIUtil.GetInnerPowerType(m_charId, innerDSkillInfos.get_Item(1).InnerBranch) : InnerPowerType.InnerPowerType_Unknow);
 		if (innerPowerType != InnerPowerType.InnerPowerType_Unknow)
 		{
-			CharacterInnerUIUtil.SetLineColor(transform, "Group10", innerPowerType, );
+			CharacterInnerUIUtil.SetLineColor(transform, "Group10", innerPowerType, p);
 			m_iconGradient.m_color2 = CharacterInnerUIUtil.TypeColors[(int)(innerPowerType - 1)];
 		}
 		innerPowerType = ((innerDSkillInfos.Count > 0) ? CharacterInnerUIUtil.GetInnerPowerType(m_charId, innerDSkillInfos.get_Item(0).InnerBranch) : InnerPowerType.InnerPowerType_Unknow);
 		if (innerPowerType != InnerPowerType.InnerPowerType_Unknow)
 		{
-			CharacterInnerUIUtil.SetLineColor(transform, "Group11", innerPowerType, );
+			CharacterInnerUIUtil.SetLineColor(transform, "Group11", innerPowerType, p);
 			m_iconGradient.m_color1 = CharacterInnerUIUtil.TypeColors[(int)(innerPowerType - 1)];
 		}
 	}
 
 	private void UpdateIcon()
 	{
-		string text = ((InnerSkillInfo != null) ? SkillUIInfo._0024atb(InnerSkillInfo.Id, InnerSkillInfo.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill) : string.Empty);
-		text = CommonUtility.GetEffectSkinSkillIcon(InnerFakeStaticActorHelper.GetStaticActor(m_charId), text);
-		m_iconImage.sprite = AssetUtility.GetSprite(text);
+		string p = ((InnerSkillInfo != null) ? SkillUIInfo._0024HTb(InnerSkillInfo.Id, InnerSkillInfo.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill) : string.Empty);
+		p = CommonUtility.GetEffectSkinSkillIcon(InnerFakeStaticActorHelper.GetStaticActor(m_charId), p);
+		m_iconImage.sprite = AssetUtility.GetSprite(p);
 		m_iconImageGrey.sprite = m_iconImage.sprite;
 		transform.GetComponent<RectTransform>().localScale = new Vector3(1f, 1f, 1f);
 	}
@@ -162,14 +162,14 @@ public class InnerUpgradeDItemUIController : MonoBehaviour, IInnerUpgradeItemUIC
 		_ = GameManager.Instance.PlayerContext;
 		if (InnerUnitType != InnerPowerUnitTypeWrap.Error)
 		{
-			bool  = false;
-			bool _2 = false;
-			CharacterInnerUIUtil.GetInnerDSkillServerInfo(m_charId, InnerSkillInfo, out , out _2);
-			if ()
+			bool p = false;
+			bool p2 = false;
+			CharacterInnerUIUtil.GetInnerDSkillServerInfo(m_charId, InnerSkillInfo, out p, out p2);
+			if (p)
 			{
 				m_stateCtrl.SetToUIStateExtra("Open");
 			}
-			else if (_2)
+			else if (p2)
 			{
 				m_stateCtrl.SetToUIStateExtra("NotOpen");
 			}

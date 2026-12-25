@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class WuDaoCupSectPassRecord : IComparable<WuDaoCupSectPassRecord>
 {
 	[CompilerGenerated]
-	private int _0024kwA;
+	private int _0024FWA;
 
 	[CompilerGenerated]
-	private int _0024KwA;
+	private int _0024gWA;
 
 	[CompilerGenerated]
-	private int _0024lwA;
+	private int _0024GWA;
 
 	public int SectId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024kwA;
+			return _0024FWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kwA = value;
+			_0024FWA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class WuDaoCupSectPassRecord : IComparable<WuDaoCupSectPassRecord>
 		[CompilerGenerated]
 		get
 		{
-			return _0024KwA;
+			return _0024gWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KwA = value;
+			_0024gWA = value;
 		}
 	}
 
@@ -47,37 +47,37 @@ public class WuDaoCupSectPassRecord : IComparable<WuDaoCupSectPassRecord>
 		[CompilerGenerated]
 		get
 		{
-			return _0024lwA;
+			return _0024GWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lwA = value;
+			_0024GWA = value;
 		}
 	}
 
-	public int CompareTo(WuDaoCupSectPassRecord _1)
+	public int CompareTo(WuDaoCupSectPassRecord p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 1;
 		}
-		if (Difficulty < _1.Difficulty)
+		if (Difficulty < p1.Difficulty)
 		{
 			return -1;
 		}
-		return ProsperityLevel - _1.ProsperityLevel;
+		return ProsperityLevel - p1.ProsperityLevel;
 	}
 
 	[SpecialName]
-	public static bool _0024Lnb(WuDaoCupSectPassRecord _1, WuDaoCupSectPassRecord _1)
+	public static bool _0024RNb(WuDaoCupSectPassRecord p1, WuDaoCupSectPassRecord p2)
 	{
-		return _1.CompareTo(_1) < 0;
+		return p1.CompareTo(p2) < 0;
 	}
 
 	[SpecialName]
-	public static bool _0024mnb(WuDaoCupSectPassRecord _1, WuDaoCupSectPassRecord _1)
+	public static bool _0024sNb(WuDaoCupSectPassRecord p1, WuDaoCupSectPassRecord p2)
 	{
-		return _1.CompareTo(_1) > 0;
+		return p1.CompareTo(p2) > 0;
 	}
 }

@@ -12,19 +12,19 @@ public class WorldMapWayPointBigController : WorldMapWayPointBaseController
 
 	public GameObject m_nameBg;
 
-	public override void Initialize(WayPointInfo _1, WorldMapRegionController _1)
+	public override void Initialize(WayPointInfo p1, WorldMapRegionController p2)
 	{
 		m_needDir = false;
 		m_nameBg = UIUtility.FindChildGameObject(gameObject, "NameGroup");
-		ShowWayPointName(_1: true);
-		base.Initialize(_1, _1);
+		ShowWayPointName(p1: true);
+		base.Initialize(p1, p2);
 		WayPointCtrlType = WayPointCtrlType.Normal;
 		SetWayPointCityNameorder(-1);
 	}
 
-	public override void SetStatus(WayPointState _1)
+	public override void SetStatus(WayPointState p1)
 	{
-		m_state = _1;
+		m_state = p1;
 		bool isShow = m_state != WayPointState.Hide;
 		m_isShow = isShow;
 		UpdateWayPointStatus();
@@ -36,11 +36,11 @@ public class WorldMapWayPointBigController : WorldMapWayPointBaseController
 		UpdateSpecialShow();
 	}
 
-	public void ShowWayPointName(bool _1)
+	public void ShowWayPointName(bool p1)
 	{
 		if ((bool)m_nameBg)
 		{
-			m_nameBg.SetActiveSafely(_1);
+			m_nameBg.SetActiveSafely(p1);
 		}
 	}
 
@@ -63,7 +63,7 @@ public class WorldMapWayPointBigController : WorldMapWayPointBaseController
 			if (cityEffectId != 0)
 			{
 				float y = (float)configDataWayPointSpecialShow.CityEffectBigHeight / 100f;
-				m_praticleTransform = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+				m_praticleTransform = Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 				{
 					EfxId = cityEffectId,
 					Offset = new Vector3(0f, y, 0f),
@@ -73,7 +73,7 @@ public class WorldMapWayPointBigController : WorldMapWayPointBaseController
 		}
 	}
 
-	protected void SetWayPointCityNameorder(int _1)
+	protected void SetWayPointCityNameorder(int p1)
 	{
 		if (m_nameBg == null)
 		{
@@ -85,7 +85,7 @@ public class WorldMapWayPointBigController : WorldMapWayPointBaseController
 			Renderer component = componentsInChildren[i].GetComponent<Renderer>();
 			if ((bool)component)
 			{
-				component.sortingOrder = _1;
+				component.sortingOrder = p1;
 			}
 		}
 	}

@@ -28,23 +28,23 @@ public class GuideActionClickBattleGrid : GuideActionClickBase
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024qNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024wob(EventID.GuideCenterBtnClicked, OnBtnClicked);
 	}
 
 	protected override void UnRegisterListener()
 	{
 		base.UnRegisterListener();
-		Singleton<EventManager>.Instance._0024SNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024Yob(EventID.GuideCenterBtnClicked, OnBtnClicked);
 	}
 
 	private void OnBtnClicked()
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.GuideTouchMaskHide);
+		Singleton<EventManager>.Instance._0024bOb(EventID.GuideTouchMaskHide);
 		End();
 		Singleton<BattleModeHandler>.Instance.OnGridClick(m_clickGrid);
 	}
 
-	protected override void OnTickAction(float _1)
+	protected override void OnTickAction(float p1)
 	{
 		int param = GetParam<int>(0);
 		int param2 = GetParam<int>(1);
@@ -66,7 +66,7 @@ public class GuideActionClickBattleGrid : GuideActionClickBase
 			if (!m_isCameraStarted)
 			{
 				m_isCameraStarted = true;
-				MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(new Grid2D(param, param2), param3 == 1, _1: false, () =>
+				MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(new Grid2D(param, param2), param3 == 1, p3: false, () =>
 				{
 					StartTimer(0f, StartShowMask);
 				});
@@ -79,7 +79,7 @@ public class GuideActionClickBattleGrid : GuideActionClickBase
 		if (m_showMask)
 		{
 			HandleCommonParamsFrom(3);
-			Singleton<EventManager>.Instance._0024VNb(EventID.GuideTouchMaskShowByVertexList, m_vertexList);
+			Singleton<EventManager>.Instance._0024BOb(EventID.GuideTouchMaskShowByVertexList, m_vertexList);
 		}
 	}
 

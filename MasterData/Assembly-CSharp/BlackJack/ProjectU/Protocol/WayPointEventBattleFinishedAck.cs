@@ -209,23 +209,23 @@ public sealed class WayPointEventBattleFinishedAck : IMessage<WayPointEventBattl
 	}
 
 	[DebuggerNonUserCode]
-	public WayPointEventBattleFinishedAck(WayPointEventBattleFinishedAck _1)
+	public WayPointEventBattleFinishedAck(WayPointEventBattleFinishedAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		WayPointId_ = _1.WayPointId_;
-		EventId_ = _1.EventId_;
-		SelectIndex_ = _1.SelectIndex_;
-		IsWin_ = _1.IsWin_;
-		Grade_ = _1.Grade_;
-		Rewards_ = _1.Rewards_.Clone();
-		BattleTreasures_ = _1.BattleTreasures_.Clone();
-		AchievementIds_ = _1.AchievementIds_.Clone();
-		TreasureRewards_ = _1.TreasureRewards_.Clone();
-		AchievementRewards_ = _1.AchievementRewards_.Clone();
-		FriendRewardInfo_ = ((_1.FriendRewardInfo_ != null) ? _1.FriendRewardInfo_.Clone() : null);
-		UseWorldRiftTicket_ = _1.UseWorldRiftTicket_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		WayPointId_ = p1.WayPointId_;
+		EventId_ = p1.EventId_;
+		SelectIndex_ = p1.SelectIndex_;
+		IsWin_ = p1.IsWin_;
+		Grade_ = p1.Grade_;
+		Rewards_ = p1.Rewards_.Clone();
+		BattleTreasures_ = p1.BattleTreasures_.Clone();
+		AchievementIds_ = p1.AchievementIds_.Clone();
+		TreasureRewards_ = p1.TreasureRewards_.Clone();
+		AchievementRewards_ = p1.AchievementRewards_.Clone();
+		FriendRewardInfo_ = ((p1.FriendRewardInfo_ != null) ? p1.FriendRewardInfo_.Clone() : null);
+		UseWorldRiftTicket_ = p1.UseWorldRiftTicket_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -235,75 +235,75 @@ public sealed class WayPointEventBattleFinishedAck : IMessage<WayPointEventBattl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as WayPointEventBattleFinishedAck);
+		return Equals(p1 as WayPointEventBattleFinishedAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(WayPointEventBattleFinishedAck _1)
+	public bool Equals(WayPointEventBattleFinishedAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (WayPointId != _1.WayPointId)
+		if (WayPointId != p1.WayPointId)
 		{
 			return false;
 		}
-		if (EventId != _1.EventId)
+		if (EventId != p1.EventId)
 		{
 			return false;
 		}
-		if (SelectIndex != _1.SelectIndex)
+		if (SelectIndex != p1.SelectIndex)
 		{
 			return false;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		if (!BattleTreasures_.Equals(_1.BattleTreasures_))
+		if (!BattleTreasures_.Equals(p1.BattleTreasures_))
 		{
 			return false;
 		}
-		if (!AchievementIds_.Equals(_1.AchievementIds_))
+		if (!AchievementIds_.Equals(p1.AchievementIds_))
 		{
 			return false;
 		}
-		if (!TreasureRewards_.Equals(_1.TreasureRewards_))
+		if (!TreasureRewards_.Equals(p1.TreasureRewards_))
 		{
 			return false;
 		}
-		if (!AchievementRewards_.Equals(_1.AchievementRewards_))
+		if (!AchievementRewards_.Equals(p1.AchievementRewards_))
 		{
 			return false;
 		}
-		if (!object.Equals(FriendRewardInfo, _1.FriendRewardInfo))
+		if (!object.Equals(FriendRewardInfo, p1.FriendRewardInfo))
 		{
 			return false;
 		}
-		if (UseWorldRiftTicket != _1.UseWorldRiftTicket)
+		if (UseWorldRiftTicket != p1.UseWorldRiftTicket)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -361,56 +361,56 @@ public sealed class WayPointEventBattleFinishedAck : IMessage<WayPointEventBattl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (WayPointId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(WayPointId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(WayPointId);
 		}
 		if (EventId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EventId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EventId);
 		}
 		if (SelectIndex != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SelectIndex);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SelectIndex);
 		}
 		if (IsWin)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsWin);
 		}
 		if (Grade != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Grade);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Grade);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
-		BattleTreasures_.WriteTo(_1, _repeated_BattleTreasures_codec);
-		AchievementIds_.WriteTo(_1, _repeated_AchievementIds_codec);
-		TreasureRewards_.WriteTo(_1, _repeated_TreasureRewards_codec);
-		AchievementRewards_.WriteTo(_1, _repeated_AchievementRewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
+		BattleTreasures_.WriteTo(p1, _repeated_BattleTreasures_codec);
+		AchievementIds_.WriteTo(p1, _repeated_AchievementIds_codec);
+		TreasureRewards_.WriteTo(p1, _repeated_TreasureRewards_codec);
+		AchievementRewards_.WriteTo(p1, _repeated_AchievementRewards_codec);
 		if (FriendRewardInfo_ != null)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteMessage(FriendRewardInfo);
+			p1.WriteRawTag(98);
+			p1.WriteMessage(FriendRewardInfo);
 		}
 		if (UseWorldRiftTicket)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteBool(UseWorldRiftTicket);
+			p1.WriteRawTag(104);
+			p1.WriteBool(UseWorldRiftTicket);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -463,111 +463,111 @@ public sealed class WayPointEventBattleFinishedAck : IMessage<WayPointEventBattl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(WayPointEventBattleFinishedAck _1)
+	public void MergeFrom(WayPointEventBattleFinishedAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.WayPointId != 0)
+		if (p1.WayPointId != 0)
 		{
-			WayPointId = _1.WayPointId;
+			WayPointId = p1.WayPointId;
 		}
-		if (_1.EventId != 0)
+		if (p1.EventId != 0)
 		{
-			EventId = _1.EventId;
+			EventId = p1.EventId;
 		}
-		if (_1.SelectIndex != 0)
+		if (p1.SelectIndex != 0)
 		{
-			SelectIndex = _1.SelectIndex;
+			SelectIndex = p1.SelectIndex;
 		}
-		if (_1.IsWin)
+		if (p1.IsWin)
 		{
-			IsWin = _1.IsWin;
+			IsWin = p1.IsWin;
 		}
-		if (_1.Grade != 0)
+		if (p1.Grade != 0)
 		{
-			Grade = _1.Grade;
+			Grade = p1.Grade;
 		}
-		Rewards_.Add(_1.Rewards_);
-		BattleTreasures_.Add(_1.BattleTreasures_);
-		AchievementIds_.Add(_1.AchievementIds_);
-		TreasureRewards_.Add(_1.TreasureRewards_);
-		AchievementRewards_.Add(_1.AchievementRewards_);
-		if (_1.FriendRewardInfo_ != null)
+		Rewards_.Add(p1.Rewards_);
+		BattleTreasures_.Add(p1.BattleTreasures_);
+		AchievementIds_.Add(p1.AchievementIds_);
+		TreasureRewards_.Add(p1.TreasureRewards_);
+		AchievementRewards_.Add(p1.AchievementRewards_);
+		if (p1.FriendRewardInfo_ != null)
 		{
 			if (FriendRewardInfo_ == null)
 			{
 				FriendRewardInfo_ = new ProFriendAidRewardInfo();
 			}
-			FriendRewardInfo.MergeFrom(_1.FriendRewardInfo);
+			FriendRewardInfo.MergeFrom(p1.FriendRewardInfo);
 		}
-		if (_1.UseWorldRiftTicket)
+		if (p1.UseWorldRiftTicket)
 		{
-			UseWorldRiftTicket = _1.UseWorldRiftTicket;
+			UseWorldRiftTicket = p1.UseWorldRiftTicket;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				WayPointId = _1.ReadInt32();
+				WayPointId = p1.ReadInt32();
 				break;
 			case 24u:
-				EventId = _1.ReadInt32();
+				EventId = p1.ReadInt32();
 				break;
 			case 32u:
-				SelectIndex = _1.ReadInt32();
+				SelectIndex = p1.ReadInt32();
 				break;
 			case 40u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 48u:
-				Grade = _1.ReadInt32();
+				Grade = p1.ReadInt32();
 				break;
 			case 58u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			case 64u:
 			case 66u:
-				BattleTreasures_.AddEntriesFrom(_1, _repeated_BattleTreasures_codec);
+				BattleTreasures_.AddEntriesFrom(p1, _repeated_BattleTreasures_codec);
 				break;
 			case 72u:
 			case 74u:
-				AchievementIds_.AddEntriesFrom(_1, _repeated_AchievementIds_codec);
+				AchievementIds_.AddEntriesFrom(p1, _repeated_AchievementIds_codec);
 				break;
 			case 82u:
-				TreasureRewards_.AddEntriesFrom(_1, _repeated_TreasureRewards_codec);
+				TreasureRewards_.AddEntriesFrom(p1, _repeated_TreasureRewards_codec);
 				break;
 			case 90u:
-				AchievementRewards_.AddEntriesFrom(_1, _repeated_AchievementRewards_codec);
+				AchievementRewards_.AddEntriesFrom(p1, _repeated_AchievementRewards_codec);
 				break;
 			case 98u:
 				if (FriendRewardInfo_ == null)
 				{
 					FriendRewardInfo_ = new ProFriendAidRewardInfo();
 				}
-				_1.ReadMessage(FriendRewardInfo_);
+				p1.ReadMessage(FriendRewardInfo_);
 				break;
 			case 104u:
-				UseWorldRiftTicket = _1.ReadBool();
+				UseWorldRiftTicket = p1.ReadBool();
 				break;
 			}
 		}

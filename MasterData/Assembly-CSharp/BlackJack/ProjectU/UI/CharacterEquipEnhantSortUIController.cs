@@ -39,18 +39,18 @@ public class CharacterEquipEnhantSortUIController : UIControllerBase
 
 	public event Action EventOnCancel;
 
-	public void UpdateView(List<BagItem> _1)
+	public void UpdateView(List<BagItem> p1)
 	{
 		int num = 0;
 		int num2 = 0;
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (_1.get_Item(i).m_type != ItemType.ItemType_EnchantmentScroll)
+			if (p1.get_Item(i).m_type != ItemType.ItemType_EnchantmentScroll)
 			{
 				continue;
 			}
-			num |= 1 << (int)_1.get_Item(i).ItemConfig.Rarity;
-			ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1.get_Item(i).m_itemId);
+			num |= 1 << (int)p1.get_Item(i).ItemConfig.Rarity;
+			ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(p1.get_Item(i).m_itemId);
 			if (configDataEnchantmentScrollInfo != null)
 			{
 				for (int j = 0; j < configDataEnchantmentScrollInfo.TrinketType.Count; j++)
@@ -61,36 +61,36 @@ public class CharacterEquipEnhantSortUIController : UIControllerBase
 		}
 		if (mQualityFlag == -1)
 		{
-			mToggleAllQuality.SetState(true, true);
+			mToggleAllQuality.SetState(p1: true, p2: true);
 		}
 		for (int k = 0; k < mTogglesQuality.Count; k++)
 		{
 			int num3 = 1 << k + 2;
-			bool flag = mQualityFlag != -1 && (mQualityFlag & num3) != 0;
+			bool p2 = mQualityFlag != -1 && (mQualityFlag & num3) != 0;
 			if ((num & num3) != 0)
 			{
-				mTogglesQuality.get_Item(k).SetState(_1: true, flag);
+				mTogglesQuality.get_Item(k).SetState(p1: true, p2);
 			}
 			else
 			{
-				mTogglesQuality.get_Item(k).SetState(_1: false, flag);
+				mTogglesQuality.get_Item(k).SetState(p1: false, p2);
 			}
 		}
 		if (mTagFlag == -1)
 		{
-			mToggleAllType.SetState(true, true);
+			mToggleAllType.SetState(p1: true, p2: true);
 		}
 		for (int l = 0; l < mTogglesType.Count; l++)
 		{
 			int num4 = 1 << l + 1;
-			bool flag2 = mTagFlag != -1 && (mTagFlag & num4) != 0;
+			bool p3 = mTagFlag != -1 && (mTagFlag & num4) != 0;
 			if ((num2 & num4) != 0)
 			{
-				mTogglesType.get_Item(l).SetState(_1: true, flag2);
+				mTogglesType.get_Item(l).SetState(p1: true, p3);
 			}
 			else
 			{
-				mTogglesType.get_Item(l).SetState(_1: false, flag2);
+				mTogglesType.get_Item(l).SetState(p1: false, p3);
 			}
 		}
 	}
@@ -101,14 +101,14 @@ public class CharacterEquipEnhantSortUIController : UIControllerBase
 		mTagFlag = -1;
 		for (int i = 0; i < mTogglesQuality.Count; i++)
 		{
-			mTogglesQuality.get_Item(i).SetState(true, false);
+			mTogglesQuality.get_Item(i).SetState(p1: true, p2: false);
 		}
 		for (int j = 0; j < mTogglesType.Count; j++)
 		{
-			mTogglesType.get_Item(j).SetState(true, false);
+			mTogglesType.get_Item(j).SetState(p1: true, p2: false);
 		}
-		mToggleAllQuality.SetState(true, true);
-		mToggleAllType.SetState(true, true);
+		mToggleAllQuality.SetState(p1: true, p2: true);
+		mToggleAllType.SetState(p1: true, p2: true);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -153,75 +153,75 @@ public class CharacterEquipEnhantSortUIController : UIControllerBase
 		}
 	}
 
-	private void OnToggleAllQuality(CharacterEquipEnhantSortUIToggle _1)
+	private void OnToggleAllQuality(CharacterEquipEnhantSortUIToggle p1)
 	{
-		_1.SetState(true, true);
+		p1.SetState(p1: true, p2: true);
 		mQualityFlag = -1;
 		for (int i = 0; i < mTogglesQuality.Count; i++)
 		{
 			if (mTogglesQuality.get_Item(i).mbEnable)
 			{
-				mTogglesQuality.get_Item(i).SetState(true, false);
+				mTogglesQuality.get_Item(i).SetState(p1: true, p2: false);
 			}
 		}
 	}
 
-	private void OnToggleAllType(CharacterEquipEnhantSortUIToggle _1)
+	private void OnToggleAllType(CharacterEquipEnhantSortUIToggle p1)
 	{
-		_1.SetState(true, true);
+		p1.SetState(p1: true, p2: true);
 		mTagFlag = -1;
 		for (int i = 0; i < mTogglesType.Count; i++)
 		{
 			if (mTogglesType.get_Item(i).mbEnable)
 			{
-				mTogglesType.get_Item(i).SetState(true, false);
+				mTogglesType.get_Item(i).SetState(p1: true, p2: false);
 			}
 		}
 	}
 
-	private void OnToggleQualityChg(CharacterEquipEnhantSortUIToggle _1)
+	private void OnToggleQualityChg(CharacterEquipEnhantSortUIToggle p1)
 	{
-		_1.SetState(_1: true, !_1.mbSel);
+		p1.SetState(p1: true, !p1.mbSel);
 		if (mQualityFlag == -1)
 		{
-			mToggleAllQuality.SetState(true, false);
+			mToggleAllQuality.SetState(p1: true, p2: false);
 			mQualityFlag = 0;
 		}
-		if (_1.mbSel)
+		if (p1.mbSel)
 		{
-			mQualityFlag |= 1 << _1.mIdx + 2;
+			mQualityFlag |= 1 << p1.mIdx + 2;
 		}
 		else
 		{
-			mQualityFlag &= ~(1 << _1.mIdx + 2);
+			mQualityFlag &= ~(1 << p1.mIdx + 2);
 		}
 		if (mQualityFlag == 0)
 		{
 			mQualityFlag = -1;
-			mToggleAllQuality.SetState(true, true);
+			mToggleAllQuality.SetState(p1: true, p2: true);
 		}
 	}
 
-	private void OnToggletTypeChg(CharacterEquipEnhantSortUIToggle _1)
+	private void OnToggletTypeChg(CharacterEquipEnhantSortUIToggle p1)
 	{
-		_1.SetState(_1: true, !_1.mbSel);
+		p1.SetState(p1: true, !p1.mbSel);
 		if (mTagFlag == -1)
 		{
-			mToggleAllType.SetState(true, false);
+			mToggleAllType.SetState(p1: true, p2: false);
 			mTagFlag = 0;
 		}
-		if (_1.mbSel)
+		if (p1.mbSel)
 		{
-			mTagFlag |= 1 << _1.mIdx + 1;
+			mTagFlag |= 1 << p1.mIdx + 1;
 		}
 		else
 		{
-			mTagFlag &= ~(1 << _1.mIdx + 1);
+			mTagFlag &= ~(1 << p1.mIdx + 1);
 		}
 		if (mTagFlag == 0)
 		{
 			mTagFlag = -1;
-			mToggleAllType.SetState(true, true);
+			mToggleAllType.SetState(p1: true, p2: true);
 		}
 	}
 

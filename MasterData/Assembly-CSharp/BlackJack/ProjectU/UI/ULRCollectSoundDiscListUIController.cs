@@ -29,16 +29,16 @@ public class ULRCollectSoundDiscListUIController : UIControllerBase
 		m_pool.Setup(m_discObj, m_rollScrollView.gameObject);
 	}
 
-	public void UpdatePanel(bool _1, int _1)
+	public void UpdatePanel(bool p1, int p2)
 	{
 		m_pool.Deactive();
 		m_rollScrollView.Clear();
 		List<int> list = new List<int>(ConfigDataLoader.Instance.GetAllConfigDataULRBoxInfo().Keys);
 		foreach (int item in list)
 		{
-			bool _2 = false;
-			UIRCollectSoundDiscItemUIController uIRCollectSoundDiscItemUIController = m_pool.Allocate(out _2);
-			if (_2)
+			bool p3 = false;
+			UIRCollectSoundDiscItemUIController uIRCollectSoundDiscItemUIController = m_pool.Allocate(out p3);
+			if (p3)
 			{
 				uIRCollectSoundDiscItemUIController.Init();
 				uIRCollectSoundDiscItemUIController.EventOnBoxItemClick += OnDiscItemClick;
@@ -47,19 +47,19 @@ public class ULRCollectSoundDiscListUIController : UIControllerBase
 			uIRCollectSoundDiscItemUIController.UpdateItem(item);
 			m_rollScrollView.m_listRollItems.Add(uIRCollectSoundDiscItemUIController);
 		}
-		if (_1)
+		if (p1)
 		{
-			int b = list.IndexOf(_1);
+			int b = list.IndexOf(p2);
 			m_rollScrollView.Initlize(Mathf.Max(0, b));
 		}
 	}
 
-	public bool IsBoxItemSelect(int _1)
+	public bool IsBoxItemSelect(int p1)
 	{
 		foreach (RollScrollItem listRollItem in m_rollScrollView.m_listRollItems)
 		{
 			UIRCollectSoundDiscItemUIController uIRCollectSoundDiscItemUIController = listRollItem as UIRCollectSoundDiscItemUIController;
-			if (uIRCollectSoundDiscItemUIController != null && uIRCollectSoundDiscItemUIController.BoxId == _1 && uIRCollectSoundDiscItemUIController.IsSelected)
+			if (uIRCollectSoundDiscItemUIController != null && uIRCollectSoundDiscItemUIController.BoxId == p1 && uIRCollectSoundDiscItemUIController.IsSelected)
 			{
 				return true;
 			}
@@ -67,31 +67,31 @@ public class ULRCollectSoundDiscListUIController : UIControllerBase
 		return false;
 	}
 
-	public void SetBoxItemCenter(int _1)
+	public void SetBoxItemCenter(int p1)
 	{
 		foreach (RollScrollItem listRollItem in m_rollScrollView.m_listRollItems)
 		{
 			UIRCollectSoundDiscItemUIController uIRCollectSoundDiscItemUIController = listRollItem as UIRCollectSoundDiscItemUIController;
-			if (uIRCollectSoundDiscItemUIController != null && uIRCollectSoundDiscItemUIController.BoxId == _1)
+			if (uIRCollectSoundDiscItemUIController != null && uIRCollectSoundDiscItemUIController.BoxId == p1)
 			{
 				m_rollScrollView.SetTargetItemIndex(listRollItem);
 			}
 		}
 	}
 
-	private void OnDiscItemClick(int _1)
+	private void OnDiscItemClick(int p1)
 	{
 		if (EventOnBoxItemClick != null)
 		{
-			EventOnBoxItemClick(_1);
+			EventOnBoxItemClick(p1);
 		}
 	}
 
-	private void OnDiscItemSelect(int _1)
+	private void OnDiscItemSelect(int p1)
 	{
 		if (EventOnBoxItemSelect != null)
 		{
-			EventOnBoxItemSelect(_1);
+			EventOnBoxItemSelect(p1);
 		}
 	}
 }

@@ -10,12 +10,12 @@ public class CursorComp : MonoBehaviour
 
 	private void Start()
 	{
-		Singleton<EventManager>.Instance._0024QNb<bool>(EventID.SDK_WEBVIEW, OpenWebview);
+		Singleton<EventManager>.Instance._0024Wob<bool>(EventID.SDK_WEBVIEW, OpenWebview);
 	}
 
-	private void OpenWebview(bool _1)
+	private void OpenWebview(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			Cursor.SetCursor(mCursor, mHotspot, CursorMode.Auto);
 			Cursor.visible = true;

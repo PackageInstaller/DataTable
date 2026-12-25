@@ -6,18 +6,18 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class BossChallengeDataSection : BossChallengeDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		BossChallengeDataSectionNtf bossChallengeDataSectionNtf = _1 as BossChallengeDataSectionNtf;
-		_0024Kcb((ushort)bossChallengeDataSectionNtf.Version, (ushort)bossChallengeDataSectionNtf.Version);
+		BossChallengeDataSectionNtf bossChallengeDataSectionNtf = p1 as BossChallengeDataSectionNtf;
+		_0024PCb((ushort)bossChallengeDataSectionNtf.Version, (ushort)bossChallengeDataSectionNtf.Version);
 		foreach (int clearedLevelId in bossChallengeDataSectionNtf.ClearedLevelIds)
 		{
 			m_clearedLevelIds.Add(clearedLevelId);
 		}
 		foreach (ProBossChallengeEntryInfo entryInfo in bossChallengeDataSectionNtf.EntryInfos)
 		{
-			m_entryInfos.Add(entryInfo.EntryId, PBTransformer._0024Dxb(entryInfo));
+			m_entryInfos.Add(entryInfo.EntryId, PBTransformer._0024lXb(entryInfo));
 		}
 	}
 }

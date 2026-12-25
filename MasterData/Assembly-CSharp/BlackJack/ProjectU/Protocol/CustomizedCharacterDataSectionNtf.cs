@@ -71,13 +71,13 @@ public sealed class CustomizedCharacterDataSectionNtf : IMessage<CustomizedChara
 	}
 
 	[DebuggerNonUserCode]
-	public CustomizedCharacterDataSectionNtf(CustomizedCharacterDataSectionNtf _1)
+	public CustomizedCharacterDataSectionNtf(CustomizedCharacterDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		PVPCharList_ = _1.PVPCharList_.Clone();
-		PVPCharInited_ = _1.PVPCharInited_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		PVPCharList_ = p1.PVPCharList_.Clone();
+		PVPCharInited_ = p1.PVPCharInited_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class CustomizedCharacterDataSectionNtf : IMessage<CustomizedChara
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CustomizedCharacterDataSectionNtf);
+		return Equals(p1 as CustomizedCharacterDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CustomizedCharacterDataSectionNtf _1)
+	public bool Equals(CustomizedCharacterDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!PVPCharList_.Equals(_1.PVPCharList_))
+		if (!PVPCharList_.Equals(p1.PVPCharList_))
 		{
 			return false;
 		}
-		if (PVPCharInited != _1.PVPCharInited)
+		if (PVPCharInited != p1.PVPCharInited)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class CustomizedCharacterDataSectionNtf : IMessage<CustomizedChara
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		PVPCharList_.WriteTo(_1, _repeated_PVPCharList_codec);
+		PVPCharList_.WriteTo(p1, _repeated_PVPCharList_codec);
 		if (PVPCharInited)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(PVPCharInited);
+			p1.WriteRawTag(24);
+			p1.WriteBool(PVPCharInited);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class CustomizedCharacterDataSectionNtf : IMessage<CustomizedChara
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CustomizedCharacterDataSectionNtf _1)
+	public void MergeFrom(CustomizedCharacterDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			PVPCharList_.Add(_1.PVPCharList_);
-			if (_1.PVPCharInited)
+			PVPCharList_.Add(p1.PVPCharList_);
+			if (p1.PVPCharInited)
 			{
-				PVPCharInited = _1.PVPCharInited;
+				PVPCharInited = p1.PVPCharInited;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				PVPCharList_.AddEntriesFrom(_1, _repeated_PVPCharList_codec);
+				PVPCharList_.AddEntriesFrom(p1, _repeated_PVPCharList_codec);
 				break;
 			case 24u:
-				PVPCharInited = _1.ReadBool();
+				PVPCharInited = p1.ReadBool();
 				break;
 			}
 		}

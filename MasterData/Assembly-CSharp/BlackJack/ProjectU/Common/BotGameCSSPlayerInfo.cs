@@ -7,16 +7,16 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameCSSPlayerInfo
 {
 	[CompilerGenerated]
-	private int _0024ZAA;
+	private int _0024RbA;
 
 	[CompilerGenerated]
-	private bool _0024abA;
+	private bool _0024sbA;
 
 	[CompilerGenerated]
-	private DateTime _0024AbA;
+	private DateTime _0024SbA;
 
 	[CompilerGenerated]
-	private string _0024bbA;
+	private string _0024tbA;
 
 	public BotGameDisplayInfo DisplayInfo = new BotGameDisplayInfo();
 
@@ -25,19 +25,19 @@ public class BotGameCSSPlayerInfo
 	public List<CharInstanceInfo> FormationCharInfos = new List<CharInstanceInfo>();
 
 	[CompilerGenerated]
-	private BotGameBattleDisplayInfo _0024BbA;
+	private BotGameBattleDisplayInfo _0024TbA;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZAA;
+			return _0024RbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZAA = value;
+			_0024RbA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class BotGameCSSPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024abA;
+			return _0024sbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024abA = value;
+			_0024sbA = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class BotGameCSSPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AbA;
+			return _0024SbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AbA = value;
+			_0024SbA = value;
 		}
 	}
 
@@ -74,12 +74,12 @@ public class BotGameCSSPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bbA;
+			return _0024tbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bbA = value;
+			_0024tbA = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class BotGameCSSPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BbA;
+			return _0024TbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BbA = value;
+			_0024TbA = value;
 		}
 	}
 
@@ -103,13 +103,13 @@ public class BotGameCSSPlayerInfo
 		JoinTime = DateTime.MinValue;
 	}
 
-	public BotGamePlayerRedisInfo _0024Ufb()
+	public BotGamePlayerRedisInfo _0024Agb()
 	{
 		return new BotGamePlayerRedisInfo
 		{
 			UserId = UserId,
-			DisplayInfo = DisplayInfo._0024ofb(),
-			BottedInfo = BottedInfo._0024lfb()
+			DisplayInfo = DisplayInfo._0024uFb(),
+			BottedInfo = BottedInfo._0024rFb()
 		};
 	}
 }

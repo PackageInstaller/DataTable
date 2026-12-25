@@ -333,7 +333,7 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ChapterIndexStrKey
@@ -348,7 +348,7 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 		}
 	}
 
-	public string ChapterIndex => ConfigDataUtils._0024MGb(ChapterIndexStrKey);
+	public string ChapterIndex => ConfigDataUtils._0024Shb(ChapterIndexStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -363,7 +363,7 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DetailDescStrKey
@@ -378,7 +378,7 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 		}
 	}
 
-	public string DetailDesc => ConfigDataUtils._0024MGb(DetailDescStrKey);
+	public string DetailDesc => ConfigDataUtils._0024Shb(DetailDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string EndDescStrKey
@@ -393,7 +393,7 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 		}
 	}
 
-	public string EndDesc => ConfigDataUtils._0024MGb(EndDescStrKey);
+	public string EndDesc => ConfigDataUtils._0024Shb(EndDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string PeotryStrKey
@@ -408,11 +408,11 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 		}
 	}
 
-	public string Peotry => ConfigDataUtils._0024MGb(PeotryStrKey);
+	public string Peotry => ConfigDataUtils._0024Shb(PeotryStrKey);
 
-	public bool IsContainWayPoint(int _1)
+	public bool IsContainWayPoint(int p1)
 	{
-		return WayPoints.Any((ConfigDataWayPointInfo configDataWayPointInfo) => configDataWayPointInfo.ID == _1);
+		return WayPoints.Any((ConfigDataWayPointInfo configDataWayPointInfo) => configDataWayPointInfo.ID == p1);
 	}
 
 	[DebuggerNonUserCode]
@@ -421,33 +421,33 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWayPointChapterInfo(ConfigDataWayPointChapterInfo _1)
+	public ConfigDataWayPointChapterInfo(ConfigDataWayPointChapterInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Next_ = _1.Next_;
-		StartEventId_ = _1.StartEventId_;
-		EndEventiId_ = _1.EndEventiId_;
-		KeyEventIds_ = _1.KeyEventIds_.Clone();
-		OpenCondition_ = _1.OpenCondition_.Clone();
-		CompleteCondition_ = _1.CompleteCondition_.Clone();
-		Reward_ = _1.Reward_;
-		WorldMapID_ = _1.WorldMapID_;
-		BackgroundMusic_ = _1.BackgroundMusic_;
-		RegionRes_ = _1.RegionRes_;
-		ChapterIcon1_ = _1.ChapterIcon1_;
-		ChapterIcon2_ = _1.ChapterIcon2_;
-		ChapterIcon3_ = _1.ChapterIcon3_;
-		ChapterIcon4_ = _1.ChapterIcon4_;
-		LookAtWayPoint_ = _1.LookAtWayPoint_;
-		IsHideInCampDiary_ = _1.IsHideInCampDiary_;
-		NameStrKey_ = _1.NameStrKey_;
-		ChapterIndexStrKey_ = _1.ChapterIndexStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		DetailDescStrKey_ = _1.DetailDescStrKey_;
-		EndDescStrKey_ = _1.EndDescStrKey_;
-		PeotryStrKey_ = _1.PeotryStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Next_ = p1.Next_;
+		StartEventId_ = p1.StartEventId_;
+		EndEventiId_ = p1.EndEventiId_;
+		KeyEventIds_ = p1.KeyEventIds_.Clone();
+		OpenCondition_ = p1.OpenCondition_.Clone();
+		CompleteCondition_ = p1.CompleteCondition_.Clone();
+		Reward_ = p1.Reward_;
+		WorldMapID_ = p1.WorldMapID_;
+		BackgroundMusic_ = p1.BackgroundMusic_;
+		RegionRes_ = p1.RegionRes_;
+		ChapterIcon1_ = p1.ChapterIcon1_;
+		ChapterIcon2_ = p1.ChapterIcon2_;
+		ChapterIcon3_ = p1.ChapterIcon3_;
+		ChapterIcon4_ = p1.ChapterIcon4_;
+		LookAtWayPoint_ = p1.LookAtWayPoint_;
+		IsHideInCampDiary_ = p1.IsHideInCampDiary_;
+		NameStrKey_ = p1.NameStrKey_;
+		ChapterIndexStrKey_ = p1.ChapterIndexStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		DetailDescStrKey_ = p1.DetailDescStrKey_;
+		EndDescStrKey_ = p1.EndDescStrKey_;
+		PeotryStrKey_ = p1.PeotryStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -457,115 +457,115 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWayPointChapterInfo);
+		return Equals(p1 as ConfigDataWayPointChapterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWayPointChapterInfo _1)
+	public bool Equals(ConfigDataWayPointChapterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Next != _1.Next)
+		if (Next != p1.Next)
 		{
 			return false;
 		}
-		if (StartEventId != _1.StartEventId)
+		if (StartEventId != p1.StartEventId)
 		{
 			return false;
 		}
-		if (EndEventiId != _1.EndEventiId)
+		if (EndEventiId != p1.EndEventiId)
 		{
 			return false;
 		}
-		if (!KeyEventIds_.Equals(_1.KeyEventIds_))
+		if (!KeyEventIds_.Equals(p1.KeyEventIds_))
 		{
 			return false;
 		}
-		if (!OpenCondition_.Equals(_1.OpenCondition_))
+		if (!OpenCondition_.Equals(p1.OpenCondition_))
 		{
 			return false;
 		}
-		if (!CompleteCondition_.Equals(_1.CompleteCondition_))
+		if (!CompleteCondition_.Equals(p1.CompleteCondition_))
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (WorldMapID != _1.WorldMapID)
+		if (WorldMapID != p1.WorldMapID)
 		{
 			return false;
 		}
-		if (BackgroundMusic != _1.BackgroundMusic)
+		if (BackgroundMusic != p1.BackgroundMusic)
 		{
 			return false;
 		}
-		if (RegionRes != _1.RegionRes)
+		if (RegionRes != p1.RegionRes)
 		{
 			return false;
 		}
-		if (ChapterIcon1 != _1.ChapterIcon1)
+		if (ChapterIcon1 != p1.ChapterIcon1)
 		{
 			return false;
 		}
-		if (ChapterIcon2 != _1.ChapterIcon2)
+		if (ChapterIcon2 != p1.ChapterIcon2)
 		{
 			return false;
 		}
-		if (ChapterIcon3 != _1.ChapterIcon3)
+		if (ChapterIcon3 != p1.ChapterIcon3)
 		{
 			return false;
 		}
-		if (ChapterIcon4 != _1.ChapterIcon4)
+		if (ChapterIcon4 != p1.ChapterIcon4)
 		{
 			return false;
 		}
-		if (LookAtWayPoint != _1.LookAtWayPoint)
+		if (LookAtWayPoint != p1.LookAtWayPoint)
 		{
 			return false;
 		}
-		if (IsHideInCampDiary != _1.IsHideInCampDiary)
+		if (IsHideInCampDiary != p1.IsHideInCampDiary)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (ChapterIndexStrKey != _1.ChapterIndexStrKey)
+		if (ChapterIndexStrKey != p1.ChapterIndexStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (DetailDescStrKey != _1.DetailDescStrKey)
+		if (DetailDescStrKey != p1.DetailDescStrKey)
 		{
 			return false;
 		}
-		if (EndDescStrKey != _1.EndDescStrKey)
+		if (EndDescStrKey != p1.EndDescStrKey)
 		{
 			return false;
 		}
-		if (PeotryStrKey != _1.PeotryStrKey)
+		if (PeotryStrKey != p1.PeotryStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -669,114 +669,114 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Next != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Next);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Next);
 		}
 		if (StartEventId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StartEventId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StartEventId);
 		}
 		if (EndEventiId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EndEventiId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EndEventiId);
 		}
-		KeyEventIds_.WriteTo(_1, _repeated_KeyEventIds_codec);
-		OpenCondition_.WriteTo(_1, _repeated_OpenCondition_codec);
-		CompleteCondition_.WriteTo(_1, _repeated_CompleteCondition_codec);
+		KeyEventIds_.WriteTo(p1, _repeated_KeyEventIds_codec);
+		OpenCondition_.WriteTo(p1, _repeated_OpenCondition_codec);
+		CompleteCondition_.WriteTo(p1, _repeated_CompleteCondition_codec);
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(Reward);
 		}
 		if (WorldMapID != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(WorldMapID);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(WorldMapID);
 		}
 		if (BackgroundMusic.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(BackgroundMusic);
+			p1.WriteRawTag(90);
+			p1.WriteString(BackgroundMusic);
 		}
 		if (RegionRes.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(RegionRes);
+			p1.WriteRawTag(98);
+			p1.WriteString(RegionRes);
 		}
 		if (ChapterIcon1.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(ChapterIcon1);
+			p1.WriteRawTag(106);
+			p1.WriteString(ChapterIcon1);
 		}
 		if (ChapterIcon2.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(ChapterIcon2);
+			p1.WriteRawTag(114);
+			p1.WriteString(ChapterIcon2);
 		}
 		if (ChapterIcon3.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(ChapterIcon3);
+			p1.WriteRawTag(122);
+			p1.WriteString(ChapterIcon3);
 		}
 		if (ChapterIcon4.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(ChapterIcon4);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(ChapterIcon4);
 		}
 		if (LookAtWayPoint != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(LookAtWayPoint);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(LookAtWayPoint);
 		}
 		if (IsHideInCampDiary)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteBool(IsHideInCampDiary);
+			p1.WriteRawTag(144, 1);
+			p1.WriteBool(IsHideInCampDiary);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (ChapterIndexStrKey.Length != 0)
 		{
-			_1.WriteRawTag(162, 1);
-			_1.WriteString(ChapterIndexStrKey);
+			p1.WriteRawTag(162, 1);
+			p1.WriteString(ChapterIndexStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(170, 1);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(170, 1);
+			p1.WriteString(DescStrKey);
 		}
 		if (DetailDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(178, 1);
-			_1.WriteString(DetailDescStrKey);
+			p1.WriteRawTag(178, 1);
+			p1.WriteString(DetailDescStrKey);
 		}
 		if (EndDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(186, 1);
-			_1.WriteString(EndDescStrKey);
+			p1.WriteRawTag(186, 1);
+			p1.WriteString(EndDescStrKey);
 		}
 		if (PeotryStrKey.Length != 0)
 		{
-			_1.WriteRawTag(194, 1);
-			_1.WriteString(PeotryStrKey);
+			p1.WriteRawTag(194, 1);
+			p1.WriteString(PeotryStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -875,32 +875,32 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWayPointChapterInfo _1)
+	public void MergeFrom(ConfigDataWayPointChapterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Next != 0)
+		if (p1.Next != 0)
 		{
-			Next = _1.Next;
+			Next = p1.Next;
 		}
-		if (_1.StartEventId != 0)
+		if (p1.StartEventId != 0)
 		{
-			StartEventId = _1.StartEventId;
+			StartEventId = p1.StartEventId;
 		}
-		if (_1.EndEventiId != 0)
+		if (p1.EndEventiId != 0)
 		{
-			EndEventiId = _1.EndEventiId;
+			EndEventiId = p1.EndEventiId;
 		}
 		if (KeyEventIds_ == CommonFields.DefaultInts)
 		{
 			KeyEventIds_ = CommonFields.TempInts;
-			KeyEventIds_.Add(_1.KeyEventIds_);
+			KeyEventIds_.Add(p1.KeyEventIds_);
 			if (KeyEventIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -912,12 +912,12 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 		}
 		else
 		{
-			KeyEventIds_.Add(_1.KeyEventIds_);
+			KeyEventIds_.Add(p1.KeyEventIds_);
 		}
 		if (OpenCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			OpenCondition_ = CommonFields.TempConditionInfos;
-			OpenCondition_.Add(_1.OpenCondition_);
+			OpenCondition_.Add(p1.OpenCondition_);
 			if (OpenCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -929,12 +929,12 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 		}
 		else
 		{
-			OpenCondition_.Add(_1.OpenCondition_);
+			OpenCondition_.Add(p1.OpenCondition_);
 		}
 		if (CompleteCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			CompleteCondition_ = CommonFields.TempConditionInfos;
-			CompleteCondition_.Add(_1.CompleteCondition_);
+			CompleteCondition_.Add(p1.CompleteCondition_);
 			if (CompleteCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -946,104 +946,104 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 		}
 		else
 		{
-			CompleteCondition_.Add(_1.CompleteCondition_);
+			CompleteCondition_.Add(p1.CompleteCondition_);
 		}
-		if (_1.Reward != 0)
+		if (p1.Reward != 0)
 		{
-			Reward = _1.Reward;
+			Reward = p1.Reward;
 		}
-		if (_1.WorldMapID != 0)
+		if (p1.WorldMapID != 0)
 		{
-			WorldMapID = _1.WorldMapID;
+			WorldMapID = p1.WorldMapID;
 		}
-		if (_1.BackgroundMusic.Length != 0)
+		if (p1.BackgroundMusic.Length != 0)
 		{
-			BackgroundMusic = _1.BackgroundMusic;
+			BackgroundMusic = p1.BackgroundMusic;
 		}
-		if (_1.RegionRes.Length != 0)
+		if (p1.RegionRes.Length != 0)
 		{
-			RegionRes = _1.RegionRes;
+			RegionRes = p1.RegionRes;
 		}
-		if (_1.ChapterIcon1.Length != 0)
+		if (p1.ChapterIcon1.Length != 0)
 		{
-			ChapterIcon1 = _1.ChapterIcon1;
+			ChapterIcon1 = p1.ChapterIcon1;
 		}
-		if (_1.ChapterIcon2.Length != 0)
+		if (p1.ChapterIcon2.Length != 0)
 		{
-			ChapterIcon2 = _1.ChapterIcon2;
+			ChapterIcon2 = p1.ChapterIcon2;
 		}
-		if (_1.ChapterIcon3.Length != 0)
+		if (p1.ChapterIcon3.Length != 0)
 		{
-			ChapterIcon3 = _1.ChapterIcon3;
+			ChapterIcon3 = p1.ChapterIcon3;
 		}
-		if (_1.ChapterIcon4.Length != 0)
+		if (p1.ChapterIcon4.Length != 0)
 		{
-			ChapterIcon4 = _1.ChapterIcon4;
+			ChapterIcon4 = p1.ChapterIcon4;
 		}
-		if (_1.LookAtWayPoint != 0)
+		if (p1.LookAtWayPoint != 0)
 		{
-			LookAtWayPoint = _1.LookAtWayPoint;
+			LookAtWayPoint = p1.LookAtWayPoint;
 		}
-		if (_1.IsHideInCampDiary)
+		if (p1.IsHideInCampDiary)
 		{
-			IsHideInCampDiary = _1.IsHideInCampDiary;
+			IsHideInCampDiary = p1.IsHideInCampDiary;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.ChapterIndexStrKey.Length != 0)
+		if (p1.ChapterIndexStrKey.Length != 0)
 		{
-			ChapterIndexStrKey = _1.ChapterIndexStrKey;
+			ChapterIndexStrKey = p1.ChapterIndexStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.DetailDescStrKey.Length != 0)
+		if (p1.DetailDescStrKey.Length != 0)
 		{
-			DetailDescStrKey = _1.DetailDescStrKey;
+			DetailDescStrKey = p1.DetailDescStrKey;
 		}
-		if (_1.EndDescStrKey.Length != 0)
+		if (p1.EndDescStrKey.Length != 0)
 		{
-			EndDescStrKey = _1.EndDescStrKey;
+			EndDescStrKey = p1.EndDescStrKey;
 		}
-		if (_1.PeotryStrKey.Length != 0)
+		if (p1.PeotryStrKey.Length != 0)
 		{
-			PeotryStrKey = _1.PeotryStrKey;
+			PeotryStrKey = p1.PeotryStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Next = _1.ReadInt32();
+				Next = p1.ReadInt32();
 				break;
 			case 32u:
-				StartEventId = _1.ReadInt32();
+				StartEventId = p1.ReadInt32();
 				break;
 			case 40u:
-				EndEventiId = _1.ReadInt32();
+				EndEventiId = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (KeyEventIds_ == CommonFields.DefaultInts)
 				{
 					KeyEventIds_ = CommonFields.TempInts;
-					KeyEventIds_.AddEntriesFrom(_1, _repeated_KeyEventIds_codec);
+					KeyEventIds_.AddEntriesFrom(p1, _repeated_KeyEventIds_codec);
 					if (KeyEventIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1055,14 +1055,14 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 				}
 				else
 				{
-					KeyEventIds_.AddEntriesFrom(_1, _repeated_KeyEventIds_codec);
+					KeyEventIds_.AddEntriesFrom(p1, _repeated_KeyEventIds_codec);
 				}
 				break;
 			case 58u:
 				if (OpenCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					OpenCondition_ = CommonFields.TempConditionInfos;
-					OpenCondition_.AddEntriesFrom(_1, _repeated_OpenCondition_codec);
+					OpenCondition_.AddEntriesFrom(p1, _repeated_OpenCondition_codec);
 					if (OpenCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1074,14 +1074,14 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 				}
 				else
 				{
-					OpenCondition_.AddEntriesFrom(_1, _repeated_OpenCondition_codec);
+					OpenCondition_.AddEntriesFrom(p1, _repeated_OpenCondition_codec);
 				}
 				break;
 			case 66u:
 				if (CompleteCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					CompleteCondition_ = CommonFields.TempConditionInfos;
-					CompleteCondition_.AddEntriesFrom(_1, _repeated_CompleteCondition_codec);
+					CompleteCondition_.AddEntriesFrom(p1, _repeated_CompleteCondition_codec);
 					if (CompleteCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1093,56 +1093,56 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 				}
 				else
 				{
-					CompleteCondition_.AddEntriesFrom(_1, _repeated_CompleteCondition_codec);
+					CompleteCondition_.AddEntriesFrom(p1, _repeated_CompleteCondition_codec);
 				}
 				break;
 			case 72u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 80u:
-				WorldMapID = _1.ReadInt32();
+				WorldMapID = p1.ReadInt32();
 				break;
 			case 90u:
-				BackgroundMusic = string.Intern(_1.ReadString());
+				BackgroundMusic = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				RegionRes = string.Intern(_1.ReadString());
+				RegionRes = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				ChapterIcon1 = string.Intern(_1.ReadString());
+				ChapterIcon1 = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				ChapterIcon2 = string.Intern(_1.ReadString());
+				ChapterIcon2 = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				ChapterIcon3 = string.Intern(_1.ReadString());
+				ChapterIcon3 = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				ChapterIcon4 = string.Intern(_1.ReadString());
+				ChapterIcon4 = string.Intern(p1.ReadString());
 				break;
 			case 136u:
-				LookAtWayPoint = _1.ReadInt32();
+				LookAtWayPoint = p1.ReadInt32();
 				break;
 			case 144u:
-				IsHideInCampDiary = _1.ReadBool();
+				IsHideInCampDiary = p1.ReadBool();
 				break;
 			case 154u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 162u:
-				ChapterIndexStrKey = string.Intern(_1.ReadString());
+				ChapterIndexStrKey = string.Intern(p1.ReadString());
 				break;
 			case 170u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 178u:
-				DetailDescStrKey = string.Intern(_1.ReadString());
+				DetailDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 186u:
-				EndDescStrKey = string.Intern(_1.ReadString());
+				EndDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 194u:
-				PeotryStrKey = string.Intern(_1.ReadString());
+				PeotryStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -10,10 +10,10 @@ public class UnrealSeaBattleStartNetTask : ProjectUNetWorkTansactionTask
 
 	public int levelId => m_levelId;
 
-	public UnrealSeaBattleStartNetTask(int _1, int _1)
+	public UnrealSeaBattleStartNetTask(int p1, int p2)
 	{
-		m_activityId = _1;
-		m_levelId = _1;
+		m_activityId = p1;
+		m_levelId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,11 +44,11 @@ public class UnrealSeaBattleStartNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnUnrealSeaBattleStartAck(int _1, int _1, int _1)
+	private void OnUnrealSeaBattleStartAck(int p1, int p2, int p3)
 	{
-		m_result = _1;
-		m_activityId = _1;
-		m_levelId = _1;
+		m_result = p1;
+		m_activityId = p2;
+		m_levelId = p3;
 		OnTransactionComplete();
 	}
 }

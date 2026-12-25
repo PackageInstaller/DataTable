@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class RectificationParam
 {
 	[CompilerGenerated]
-	private RectificationFunctionType _0024woA;
+	private RectificationFunctionType _0024pOA;
 
 	[CompilerGenerated]
-	private int _0024WoA;
+	private int _0024POA;
 
 	[CompilerGenerated]
-	private int _0024xoA;
+	private int _0024qOA;
 
 	[CompilerGenerated]
-	private int _0024XoA;
+	private int _0024QOA;
 
 	public RectificationFunctionType Type
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024woA;
+			return _0024pOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024woA = value;
+			_0024pOA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class RectificationParam
 		[CompilerGenerated]
 		get
 		{
-			return _0024WoA;
+			return _0024POA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WoA = value;
+			_0024POA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class RectificationParam
 		[CompilerGenerated]
 		get
 		{
-			return _0024xoA;
+			return _0024qOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xoA = value;
+			_0024qOA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class RectificationParam
 		[CompilerGenerated]
 		get
 		{
-			return _0024XoA;
+			return _0024QOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XoA = value;
+			_0024QOA = value;
 		}
 	}
 }

@@ -30,20 +30,20 @@ public class FatigueToastView : BaseToastView<FatigueToastData>
 		SetNumText(string.Empty);
 	}
 
-	public void SetNumText(string _1)
+	public void SetNumText(string p1)
 	{
-		m_txtNum.SetTextSafely(_1);
+		m_txtNum.SetTextSafely(p1);
 	}
 
-	public void SetNumText(int _1)
+	public void SetNumText(int p1)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			m_txtNum.SetTextSafely("+" + _1);
+			m_txtNum.SetTextSafely("+" + p1);
 		}
-		else if (_1 < 0)
+		else if (p1 < 0)
 		{
-			m_txtNum.SetTextSafely("-" + -_1);
+			m_txtNum.SetTextSafely("-" + -p1);
 		}
 		else
 		{
@@ -55,37 +55,37 @@ public class FatigueToastView : BaseToastView<FatigueToastData>
 	{
 		if (m_data.m_energyType == M_FatigueType.Fatigue)
 		{
-			m_addText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateTip6);
-			m_minusText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateTip7);
+			m_addText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TearlessGateTip6);
+			m_minusText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TearlessGateTip7);
 		}
 		else
 		{
-			m_addText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateTip8);
-			m_minusText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateTip9);
+			m_addText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TearlessGateTip8);
+			m_minusText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TearlessGateTip9);
 		}
 	}
 
-	public override void Inflate(IToastData _1)
+	public override void Inflate(IToastData p1)
 	{
-		base.Inflate(_1);
+		base.Inflate(p1);
 		SetContentText();
 		SetNumText(m_data.Value);
 	}
 
-	public override void Play(Action _1)
+	public override void Play(Action p1)
 	{
-		base.Play(_1);
+		base.Play(p1);
 		if (!(m_animStateCtrl != null))
 		{
 			return;
 		}
-		string text = ((m_data.Value >= 0) ? "ShowGreen" : "ShowRed");
-		m_animStateCtrl.SetToUIStateExtra(text, _1: false, _1: true, delegate
+		string p2 = ((m_data.Value >= 0) ? "ShowGreen" : "ShowRed");
+		m_animStateCtrl.SetToUIStateExtra(p2, p2: false, p3: true, (bool flag) =>
 		{
-			SetActive(_1: false);
-			if (_1 != null)
+			SetActive(p1: false);
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

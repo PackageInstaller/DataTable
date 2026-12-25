@@ -74,19 +74,19 @@ public class InnerUpgradeForceUIController : UIControllerBase
 		}
 		m_slotParentCtrl = m_forceSlotParent.gameObject.AddComponent<InnerUpgradeForceSlotParentUIController>();
 		m_slotParentCtrl.SetSlotPrefab(m_forceSlotPrefab, m_availableEffectPrefab, m_completeEffectPrefab, m_resultEffectPrefab, m_failEffectPrefab);
-		m_forceSlotPrefab.parent.SetActiveSafely(_1: false);
+		m_forceSlotPrefab.parent.SetActiveSafely(p2: false);
 		m_slotParentCtrl.EventLightUnitBtnClick += OnLightUnitBtnClickCb;
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateLeftOutProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_leftoutState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_leftoutState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -95,31 +95,31 @@ public class InnerUpgradeForceUIController : UIControllerBase
 		m_slotParentCtrl.Close();
 	}
 
-	public void UpdateView(int _1, bool _1)
+	public void UpdateView(int p1, bool p2)
 	{
-		m_charId = _1;
-		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(_1);
-		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024bmd();
-		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024Amd();
+		m_charId = p1;
+		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(p1);
+		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024dnd();
+		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024Cnd();
 		if (characterInnerForceInfo != null && innerForceRefinedInfo != null)
 		{
-			UpdateProperties(_1, characterInnerForceInfo, innerForceRefinedInfo);
-			m_slotParentCtrl.UpdateView(_1, innerForceRefinedInfo, _1);
+			UpdateProperties(p1, characterInnerForceInfo, innerForceRefinedInfo);
+			m_slotParentCtrl.UpdateView(p1, innerForceRefinedInfo, p2);
 		}
 	}
 
-	public void UpdateProperties(int _1)
+	public void UpdateProperties(int p1)
 	{
 		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(m_charId);
-		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024bmd();
-		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024Amd();
+		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024dnd();
+		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024Cnd();
 		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(m_charId);
 		ConfigDataInnerForceRefinedTemplateInfo configDataInnerForceRefinedTemplateInfo = ((configDataInnerForceCharacterInfo != null) ? ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(configDataInnerForceCharacterInfo.RefinedTemplateId) : null);
 		if (characterInnerForceInfo == null || innerForceRefinedInfo == null || configDataInnerForceRefinedTemplateInfo == null)
 		{
 			return;
 		}
-		InnerForceRefinedUnitInfo innerForceUnitInfoBySlotId = CharacterInnerUIUtil.GetInnerForceUnitInfoBySlotId(m_charId, _1);
+		InnerForceRefinedUnitInfo innerForceUnitInfoBySlotId = CharacterInnerUIUtil.GetInnerForceUnitInfoBySlotId(m_charId, p1);
 		if (innerForceUnitInfoBySlotId != null)
 		{
 			m_countState.SetToUIStateExtra("Show");
@@ -149,43 +149,43 @@ public class InnerUpgradeForceUIController : UIControllerBase
 	public void UpdateSlots()
 	{
 		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(m_charId);
-		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024bmd();
-		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024Amd();
+		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024dnd();
+		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024Cnd();
 		if (characterInnerForceInfo != null && innerForceRefinedInfo != null)
 		{
-			m_slotParentCtrl.UpdateView(m_charId, innerForceRefinedInfo, _1: false);
+			m_slotParentCtrl.UpdateView(m_charId, innerForceRefinedInfo, p3: false);
 		}
 	}
 
-	public void ShowActiveState(int _1, Action _1 = null)
+	public void ShowActiveState(int p1, Action p2 = null)
 	{
 		List<UIPlayingEffectInfo> list = new List<UIPlayingEffectInfo>();
-		m_slotParentCtrl.GetSkillActiveEffects(list, _1);
+		m_slotParentCtrl.GetSkillActiveEffects(list, p1);
 		if (list.Count > 0)
 		{
-			PlayActiveEffect(_1, list, UIProcess.ProcessExecMode.Parallel, () =>
+			PlayActiveEffect(p1, list, UIProcess.ProcessExecMode.Parallel, () =>
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		}
-		else if (_1 != null)
+		else if (p2 != null)
 		{
-			_1();
+			p2();
 		}
 	}
 
-	private void PlayActiveEffect(int _1, List<UIPlayingEffectInfo> _1, UIProcess.ProcessExecMode _1, Action _1 = null)
+	private void PlayActiveEffect(int p1, List<UIPlayingEffectInfo> p2, UIProcess.ProcessExecMode p3, Action p4 = null)
 	{
-		List<InnerForceRefinedUnitInfo> list = (InnerFakeStaticActorHelper.GetStaticActor(m_charId)?._0024bmd())?.UnitInfos;
+		List<InnerForceRefinedUnitInfo> list = (InnerFakeStaticActorHelper.GetStaticActor(m_charId)?._0024dnd())?.UnitInfos;
 		bool isSucess = false;
 		if (list != null)
 		{
 			foreach (InnerForceRefinedUnitInfo item in list)
 			{
-				if (item.SlotId == _1 && item.IsLight)
+				if (item.SlotId == p1 && item.IsLight)
 				{
 					isSucess = true;
 					break;
@@ -196,44 +196,44 @@ public class InnerUpgradeForceUIController : UIControllerBase
 		{
 			AudioPlayUtility.PlaySoundIndependently("Play_ui_system01_yingling_wunei_sfx_01upgraded");
 		}
-		UIProcessFactory.CreateCommonUIStateEffectProcess(_1, _1.ToArray()).Start(delegate
+		UIProcessFactory.CreateCommonUIStateEffectProcess(p3, p2.ToArray()).Start((UIProcess uIProcess, bool flag) =>
 		{
 			if (isSucess)
 			{
 				AudioPlayUtility.StopAudio(BlackJack.BJFramework.Runtime.AudioType.Sound, "Play_ui_system01_yingling_wunei_sfx_01upgraded");
 			}
-			if (_1 != null)
+			if (p4 != null)
 			{
-				_1();
+				p4();
 			}
 		});
 	}
 
-	private void UpdateProperties(int _1, CharacterInnerForceInfo _1, InnerForceRefinedInfo _1)
+	private void UpdateProperties(int p1, CharacterInnerForceInfo p2, InnerForceRefinedInfo p3)
 	{
-		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1);
+		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(p1);
 		ConfigDataInnerForceRefinedTemplateInfo configDataInnerForceRefinedTemplateInfo = ((configDataInnerForceCharacterInfo != null) ? ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(configDataInnerForceCharacterInfo.RefinedTemplateId) : null);
-		if (configDataInnerForceRefinedTemplateInfo != null && _1 != null && _1 != null)
+		if (configDataInnerForceRefinedTemplateInfo != null && p2 != null && p3 != null)
 		{
-			m_countTxt.text = _1.CurrCount + "/" + _1.TotalCount;
-			GameObjectUtility.SetGameObjectChildrenActiveCount(m_forcePointParent.gameObject, _1.Point);
+			m_countTxt.text = p3.CurrCount + "/" + p3.TotalCount;
+			GameObjectUtility.SetGameObjectChildrenActiveCount(m_forcePointParent.gameObject, p2.Point);
 			int num = 0;
 			int num2 = 0;
 			for (int i = 0; i < m_propertyParent.transform.childCount; i++)
 			{
 				PropertiesId propertiesId = ((i < configDataInnerForceRefinedTemplateInfo.TotalProperties.Count) ? configDataInnerForceRefinedTemplateInfo.TotalProperties.get_Item(i).Id : PropertiesId.PropertiesId_Level);
 				num = ((i >= configDataInnerForceRefinedTemplateInfo.TotalProperties.Count) ? 1 : configDataInnerForceRefinedTemplateInfo.TotalProperties.get_Item(i).Value);
-				num2 = (_1.TotalProperties.ContainsKey(propertiesId) ? _1.TotalProperties.get_Item(propertiesId) : 0);
-				m_propertyParent.GetChild(i).GetComponent<InnerUpgradeForcePropertyItemUIController>().UpdateView(propertiesId, num, num2, _1: true);
+				num2 = (p2.TotalProperties.ContainsKey(propertiesId) ? p2.TotalProperties.get_Item(propertiesId) : 0);
+				m_propertyParent.GetChild(i).GetComponent<InnerUpgradeForcePropertyItemUIController>().UpdateView(propertiesId, num, num2, p4: true);
 			}
 		}
 	}
 
-	private void OnLightUnitBtnClickCb(int _1)
+	private void OnLightUnitBtnClickCb(int p1)
 	{
 		if (EventLightUnitBtnClick != null)
 		{
-			EventLightUnitBtnClick(_1);
+			EventLightUnitBtnClick(p1);
 		}
 	}
 }

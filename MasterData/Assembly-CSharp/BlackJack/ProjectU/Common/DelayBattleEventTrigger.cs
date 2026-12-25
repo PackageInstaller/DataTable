@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class DelayBattleEventTrigger : BattleEventTrigger
 {
 	[CompilerGenerated]
-	private int _0024cV;
+	private int _0024OV;
 
 	[CompilerGenerated]
-	private int _0024CV;
+	private int _0024pV;
 
 	public int TriggerTurn
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024cV;
+			return _0024OV;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024cV = value;
+			_0024OV = value;
 		}
 	}
 
@@ -30,19 +30,19 @@ public class DelayBattleEventTrigger : BattleEventTrigger
 		[CompilerGenerated]
 		get
 		{
-			return _0024CV;
+			return _0024pV;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024CV = value;
+			_0024pV = value;
 		}
 	}
 
-	public DelayBattleEventTrigger(ConfigDataBattleEventTriggerInfo _1, int _1, int _1)
-		: base(_1)
+	public DelayBattleEventTrigger(ConfigDataBattleEventTriggerInfo p1, int p2, int p3)
+		: base(p1)
 	{
-		TriggerTurn = _1;
-		TriggerTimePoint = _1;
+		TriggerTurn = p2;
+		TriggerTimePoint = p3;
 	}
 }

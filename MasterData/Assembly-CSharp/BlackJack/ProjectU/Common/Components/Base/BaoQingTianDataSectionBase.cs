@@ -10,7 +10,7 @@ public abstract class BaoQingTianDataSectionBase : DataSection
 
 	public List<int> BookDialogueIds = new List<int>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_BaoQingTian;
 	}

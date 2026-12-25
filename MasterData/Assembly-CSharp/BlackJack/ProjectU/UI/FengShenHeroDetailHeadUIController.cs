@@ -48,22 +48,22 @@ public class FengShenHeroDetailHeadUIController : UIControllerBase
 		}
 	}
 
-	public void SetHeroInfo(CharacterShowInfo _1)
+	public void SetHeroInfo(CharacterShowInfo p1)
 	{
-		ShowInfo = _1;
+		ShowInfo = p1;
 		if (null != m_rootStateCtrl)
 		{
-			m_rootStateCtrl.SetToUIStateExtra((_1 != null) ? "Normal" : "Empty");
+			m_rootStateCtrl.SetToUIStateExtra((p1 != null) ? "Normal" : "Empty");
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		ConfigDataCharacterInfo confInfo = _1.m_confInfo;
+		ConfigDataCharacterInfo confInfo = p1.m_confInfo;
 		if (confInfo != null)
 		{
-			UIUtility.SetSmallHeadIcon(m_heroImg, m_heroRarityImg, confInfo.ID, false);
-			m_levelTxt.text = _1.m_info._0024bFC().ToString();
+			UIUtility.SetSmallHeadIcon(m_heroImg, m_heroRarityImg, confInfo.ID, p4: false);
+			m_levelTxt.text = p1.m_info._0024WgC().ToString();
 			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)confInfo.Career);
 			m_jobIcon.sprite = ((configDataCareerInfo != null) ? AssetUtility.GetSprite(configDataCareerInfo.BattleIconPath) : null);
 			m_propertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(confInfo.ActorSign, confInfo.ID));
@@ -76,21 +76,21 @@ public class FengShenHeroDetailHeadUIController : UIControllerBase
 		}
 	}
 
-	public void SelectHeroInfo(CharacterShowInfo _1)
+	public void SelectHeroInfo(CharacterShowInfo p1)
 	{
 		if (null != m_rootStateCtrl && gameObject.activeSelf)
 		{
 			CommonUIStateController rootStateCtrl = m_rootStateCtrl;
-			string text;
-			if (ShowInfo == _1)
+			string p2;
+			if (ShowInfo == p1)
 			{
-				text = "Select";
+				p2 = "Select";
 			}
 			else
 			{
-				text = ((ShowInfo == null) ? "Empty" : "Normal");
+				p2 = ((ShowInfo == null) ? "Empty" : "Normal");
 			}
-			rootStateCtrl.SetToUIStateExtra(text);
+			rootStateCtrl.SetToUIStateExtra(p2);
 		}
 	}
 

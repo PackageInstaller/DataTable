@@ -9,45 +9,45 @@ public class GuildGuildBattleDataContainer : GuildGuildBattleDataContainerBase, 
 {
 	private GuildGuildBattleDataSection m_ds;
 
-	public override void Init(GuildGuildBattleDataSectionBase _1)
+	public override void Init(GuildGuildBattleDataSectionBase p1)
 	{
-		base.Init(_1);
-		m_ds = _1 as GuildGuildBattleDataSection;
+		base.Init(p1);
+		m_ds = p1 as GuildGuildBattleDataSection;
 	}
 
-	public void SetIsApply(bool _1)
+	public void SetIsApply(bool p1)
 	{
-		m_ds.SetIsApply(_1);
+		m_ds.SetIsApply(p1);
 	}
 
-	public void SetIsAutoApply(bool _1, bool _1)
+	public void SetIsAutoApply(bool p1, bool p2)
 	{
-		m_ds.SetIsAutoApply(_1, _1);
+		m_ds.SetIsAutoApply(p1, p2);
 	}
 
-	public void SetSingleDefFormation(GuildBattleDefFormationSimpleInfo _1)
+	public void SetSingleDefFormation(GuildBattleDefFormationSimpleInfo p1)
 	{
-		m_ds.SetSingleDefFormation(_1);
+		m_ds.SetSingleDefFormation(p1);
 	}
 
-	public void SetDefFormation(List<GuildBattleDefFormationSimpleInfo> _1)
+	public void SetDefFormation(List<GuildBattleDefFormationSimpleInfo> p1)
 	{
-		m_ds.SetDefFormation(_1);
+		m_ds.SetDefFormation(p1);
 	}
 
-	public void SetGroupMemberDefFormation(ulong _1, GuildBattleAttackIndexInfo _1, List<GuildBattleDefFormationSimpleInfo> _1)
+	public void SetGroupMemberDefFormation(ulong p1, GuildBattleAttackIndexInfo p2, List<GuildBattleDefFormationSimpleInfo> p3)
 	{
-		m_ds.SetGroupMemberDefFormation(_1, _1, _1);
+		m_ds.SetGroupMemberDefFormation(p1, p2, p3);
 	}
 
-	public void ResetDefFormation(int _1)
+	public void ResetDefFormation(int p1)
 	{
-		m_ds.ResetDefFormation(_1);
+		m_ds.ResetDefFormation(p1);
 	}
 
-	public void SwapDefFormationIndex(int _1, int _1)
+	public void SwapDefFormationIndex(int p1, int p2)
 	{
-		m_ds.SwapDefFormationIndex(_1, _1);
+		m_ds.SwapDefFormationIndex(p1, p2);
 	}
 
 	public GuildBattleEntityStaticInfo GetGuildBattleEntityStaticInfo()
@@ -65,14 +65,14 @@ public class GuildGuildBattleDataContainer : GuildGuildBattleDataContainerBase, 
 		return m_ds.GetGuildBattleConfig();
 	}
 
-	public void SetScore(int _1)
+	public void SetScore(int p1)
 	{
-		m_ds.SetScore(_1);
+		m_ds.SetScore(p1);
 	}
 
-	public void AddScore(int _1)
+	public void AddScore(int p1)
 	{
-		m_ds.AddScore(_1);
+		m_ds.AddScore(p1);
 	}
 
 	public List<GuildBattleReportInfo> GetAllBattleReports()
@@ -80,8 +80,8 @@ public class GuildGuildBattleDataContainer : GuildGuildBattleDataContainerBase, 
 		return m_ds.m_battleReports;
 	}
 
-	public void SetAttackInstruction(ulong _1, int _1)
+	public void SetAttackInstruction(ulong p1, int p2)
 	{
-		m_ds.SetAttackInstruction(_1, _1);
+		m_ds.SetAttackInstruction(p1, p2);
 	}
 }

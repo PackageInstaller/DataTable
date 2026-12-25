@@ -92207,7 +92207,7 @@
     "BattlePower": 100,
     "NameStrKey": "ST:269010",
     "UnlockDescStrKey": "ST:125941",
-    "DescStrKey": "ST:272597"
+    "DescStrKey": "ST:272718"
   },
   {
     "ID": 1094312,
@@ -92241,7 +92241,7 @@
     "BattlePower": 200,
     "NameStrKey": "ST:269010",
     "UnlockDescStrKey": "ST:125942",
-    "DescStrKey": "ST:272598"
+    "DescStrKey": "ST:272719"
   },
   {
     "ID": 1094313,
@@ -92275,7 +92275,7 @@
     "BattlePower": 300,
     "NameStrKey": "ST:269010",
     "UnlockDescStrKey": "ST:125943",
-    "DescStrKey": "ST:272599"
+    "DescStrKey": "ST:272720"
   },
   {
     "ID": 1094314,
@@ -92309,7 +92309,7 @@
     "BattlePower": 500,
     "NameStrKey": "ST:269010",
     "UnlockDescStrKey": "ST:125944",
-    "DescStrKey": "ST:272600"
+    "DescStrKey": "ST:272721"
   },
   {
     "ID": 1094315,
@@ -92343,7 +92343,7 @@
     "BattlePower": 700,
     "NameStrKey": "ST:269010",
     "UnlockDescStrKey": "ST:125945",
-    "DescStrKey": "ST:272601"
+    "DescStrKey": "ST:272722"
   },
   {
     "ID": 1095011,
@@ -93466,7 +93466,7 @@
     "BattlePower": 100,
     "NameStrKey": "ST:271521",
     "UnlockDescStrKey": "ST:125941",
-    "DescStrKey": "ST:273848"
+    "DescStrKey": "ST:273976"
   },
   {
     "ID": 1095312,
@@ -93500,7 +93500,7 @@
     "BattlePower": 200,
     "NameStrKey": "ST:271521",
     "UnlockDescStrKey": "ST:125942",
-    "DescStrKey": "ST:273849"
+    "DescStrKey": "ST:273977"
   },
   {
     "ID": 1095313,
@@ -93534,7 +93534,7 @@
     "BattlePower": 300,
     "NameStrKey": "ST:271521",
     "UnlockDescStrKey": "ST:125943",
-    "DescStrKey": "ST:273850"
+    "DescStrKey": "ST:273978"
   },
   {
     "ID": 1095314,
@@ -93568,7 +93568,7 @@
     "BattlePower": 500,
     "NameStrKey": "ST:271521",
     "UnlockDescStrKey": "ST:125944",
-    "DescStrKey": "ST:273851"
+    "DescStrKey": "ST:273979"
   },
   {
     "ID": 1095315,
@@ -93602,7 +93602,7 @@
     "BattlePower": 700,
     "NameStrKey": "ST:271521",
     "UnlockDescStrKey": "ST:125945",
-    "DescStrKey": "ST:273852"
+    "DescStrKey": "ST:273980"
   },
   {
     "ID": 1100011,
@@ -224230,6 +224230,2709 @@
     "NameStrKey": "ST:267423",
     "UnlockDescStrKey": "ST:125945",
     "DescStrKey": "ST:271885"
+  },
+  {
+    "ID": 2034011,
+    "UnitId": 203401,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBase",
+        "Value": 5
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 6
+      }
+    ],
+    "NameStrKey": "ST:116743",
+    "DescStrKey": "ST:116248"
+  },
+  {
+    "ID": 2034012,
+    "UnitId": 203401,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBase",
+        "Value": 11
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116743",
+    "DescStrKey": "ST:116249"
+  },
+  {
+    "ID": 2034013,
+    "UnitId": 203401,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBase",
+        "Value": 18
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022501,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 5
+      }
+    ],
+    "NameStrKey": "ST:116743",
+    "DescStrKey": "ST:116250"
+  },
+  {
+    "ID": 2034021,
+    "UnitId": 203402,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_CriticalRateBase_S",
+        "Value": 35
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116744",
+    "DescStrKey": "ST:116252"
+  },
+  {
+    "ID": 2034022,
+    "UnitId": 203402,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_CriticalRateBase_S",
+        "Value": 88
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022501,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 5
+      }
+    ],
+    "NameStrKey": "ST:116744",
+    "DescStrKey": "ST:116253"
+  },
+  {
+    "ID": 2034023,
+    "UnitId": 203402,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_CriticalRateBase_S",
+        "Value": 140
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022501,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116744",
+    "DescStrKey": "ST:116254"
+  },
+  {
+    "ID": 2034031,
+    "UnitId": 203403,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_attack.png@Icon_attack",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_01.png@Icon_01",
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBaseMult_S",
+        "Value": 200
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022502,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:119544",
+    "DescStrKey": "ST:117498"
+  },
+  {
+    "ID": 2034041,
+    "UnitId": 203404,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBase",
+        "Value": 9
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022502,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 5
+      }
+    ],
+    "NameStrKey": "ST:116746",
+    "DescStrKey": "ST:116248"
+  },
+  {
+    "ID": 2034042,
+    "UnitId": 203404,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBase",
+        "Value": 18
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022502,
+        "Count": 7
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 7
+      }
+    ],
+    "NameStrKey": "ST:116746",
+    "DescStrKey": "ST:116249"
+  },
+  {
+    "ID": 2034043,
+    "UnitId": 203404,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBase",
+        "Value": 27
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022503,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116746",
+    "DescStrKey": "ST:116250"
+  },
+  {
+    "ID": 2034051,
+    "UnitId": 203405,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_attack.png@Icon_attack",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_01.png@Icon_01",
+    "Properties": [
+      {
+        "Id": "PropertiesId_CriticalRateBaseMult_S",
+        "Value": 200
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022503,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "NameStrKey": "ST:119545",
+    "DescStrKey": "ST:117499"
+  },
+  {
+    "ID": 2034061,
+    "UnitId": 203406,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_CriticalRateBase_S",
+        "Value": 70
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022503,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 5
+      }
+    ],
+    "NameStrKey": "ST:116747",
+    "DescStrKey": "ST:116252"
+  },
+  {
+    "ID": 2034062,
+    "UnitId": 203406,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_CriticalRateBase_S",
+        "Value": 140
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022503,
+        "Count": 7
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 7
+      }
+    ],
+    "NameStrKey": "ST:116747",
+    "DescStrKey": "ST:116253"
+  },
+  {
+    "ID": 2034063,
+    "UnitId": 203406,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_CriticalRateBase_S",
+        "Value": 210
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022503,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116747",
+    "DescStrKey": "ST:116254"
+  },
+  {
+    "ID": 2034111,
+    "UnitId": 203411,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_MagicDefendBase",
+        "Value": 2
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 6
+      }
+    ],
+    "NameStrKey": "ST:116748",
+    "DescStrKey": "ST:116259"
+  },
+  {
+    "ID": 2034112,
+    "UnitId": 203411,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_MagicDefendBase",
+        "Value": 5
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116748",
+    "DescStrKey": "ST:116260"
+  },
+  {
+    "ID": 2034113,
+    "UnitId": 203411,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_MagicDefendBase",
+        "Value": 8
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022501,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 5
+      }
+    ],
+    "NameStrKey": "ST:116748",
+    "DescStrKey": "ST:116261"
+  },
+  {
+    "ID": 2034121,
+    "UnitId": 203412,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBase",
+        "Value": 4
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116749",
+    "DescStrKey": "ST:116255"
+  },
+  {
+    "ID": 2034122,
+    "UnitId": 203412,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBase",
+        "Value": 9
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022501,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 5
+      }
+    ],
+    "NameStrKey": "ST:116749",
+    "DescStrKey": "ST:116256"
+  },
+  {
+    "ID": 2034123,
+    "UnitId": 203412,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBase",
+        "Value": 15
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022501,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116749",
+    "DescStrKey": "ST:116257"
+  },
+  {
+    "ID": 2034131,
+    "UnitId": 203413,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_defense.png@Icon_defense",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_03.png@Icon_03",
+    "Properties": [
+      {
+        "Id": "PropertiesId_MagicDefendBaseMult_S",
+        "Value": 200
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022502,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:119546",
+    "DescStrKey": "ST:117500"
+  },
+  {
+    "ID": 2034141,
+    "UnitId": 203414,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_MagicDefendBase",
+        "Value": 4
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022502,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 5
+      }
+    ],
+    "NameStrKey": "ST:116751",
+    "DescStrKey": "ST:116259"
+  },
+  {
+    "ID": 2034142,
+    "UnitId": 203414,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_MagicDefendBase",
+        "Value": 8
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022502,
+        "Count": 7
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 7
+      }
+    ],
+    "NameStrKey": "ST:116751",
+    "DescStrKey": "ST:116260"
+  },
+  {
+    "ID": 2034143,
+    "UnitId": 203414,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_MagicDefendBase",
+        "Value": 13
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022503,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116751",
+    "DescStrKey": "ST:116261"
+  },
+  {
+    "ID": 2034151,
+    "UnitId": 203415,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_defense.png@Icon_defense",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_03.png@Icon_03",
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBaseMult_S",
+        "Value": 200
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022503,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "NameStrKey": "ST:119547",
+    "DescStrKey": "ST:117501"
+  },
+  {
+    "ID": 2034161,
+    "UnitId": 203416,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBase",
+        "Value": 7
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022503,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 5
+      }
+    ],
+    "NameStrKey": "ST:116752",
+    "DescStrKey": "ST:116255"
+  },
+  {
+    "ID": 2034162,
+    "UnitId": 203416,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBase",
+        "Value": 15
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022503,
+        "Count": 7
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 7
+      }
+    ],
+    "NameStrKey": "ST:116752",
+    "DescStrKey": "ST:116256"
+  },
+  {
+    "ID": 2034163,
+    "UnitId": 203416,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBase",
+        "Value": 22
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022503,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116752",
+    "DescStrKey": "ST:116257"
+  },
+  {
+    "ID": 2034211,
+    "UnitId": 203421,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 5
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 6
+      }
+    ],
+    "NameStrKey": "ST:116753",
+    "DescStrKey": "ST:116262"
+  },
+  {
+    "ID": 2034212,
+    "UnitId": 203421,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 9
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116753",
+    "DescStrKey": "ST:116263"
+  },
+  {
+    "ID": 2034213,
+    "UnitId": 203421,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 15
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022501,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 5
+      }
+    ],
+    "NameStrKey": "ST:116753",
+    "DescStrKey": "ST:116264"
+  },
+  {
+    "ID": 2034221,
+    "UnitId": 203422,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 9
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116754",
+    "DescStrKey": "ST:116262"
+  },
+  {
+    "ID": 2034222,
+    "UnitId": 203422,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 14
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022501,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 5
+      }
+    ],
+    "NameStrKey": "ST:116754",
+    "DescStrKey": "ST:116263"
+  },
+  {
+    "ID": 2034223,
+    "UnitId": 203422,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 19
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022501,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116754",
+    "DescStrKey": "ST:116264"
+  },
+  {
+    "ID": 2034231,
+    "UnitId": 203423,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_life.png@Icon_life",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_02.png@Icon_02",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMaxMult_S",
+        "Value": 200
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022502,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:119548",
+    "DescStrKey": "ST:119598"
+  },
+  {
+    "ID": 2034241,
+    "UnitId": 203424,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 14
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022502,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 5
+      }
+    ],
+    "NameStrKey": "ST:116756",
+    "DescStrKey": "ST:116262"
+  },
+  {
+    "ID": 2034242,
+    "UnitId": 203424,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 19
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022502,
+        "Count": 7
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 7
+      }
+    ],
+    "NameStrKey": "ST:116756",
+    "DescStrKey": "ST:116263"
+  },
+  {
+    "ID": 2034243,
+    "UnitId": 203424,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 26
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022503,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116756",
+    "DescStrKey": "ST:116264"
+  },
+  {
+    "ID": 2034251,
+    "UnitId": 203425,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_life.png@Icon_life",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_02.png@Icon_02",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMaxMult_S",
+        "Value": 200
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022503,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "NameStrKey": "ST:119549",
+    "DescStrKey": "ST:119599"
+  },
+  {
+    "ID": 2034261,
+    "UnitId": 203426,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 19
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022503,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 5
+      }
+    ],
+    "NameStrKey": "ST:116757",
+    "DescStrKey": "ST:116262"
+  },
+  {
+    "ID": 2034262,
+    "UnitId": 203426,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 25
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022503,
+        "Count": 7
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 7
+      }
+    ],
+    "NameStrKey": "ST:116757",
+    "DescStrKey": "ST:116263"
+  },
+  {
+    "ID": 2034263,
+    "UnitId": 203426,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 32
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022503,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116757",
+    "DescStrKey": "ST:116264"
+  },
+  {
+    "ID": 2034311,
+    "VersionTag": 75,
+    "UnitId": 203431,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2034.png@WeaponSkill_2034",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2034.png@WeaponSkill_2034",
+    "SkillBufIds": [
+      757203401,
+      757203420,
+      742034178
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 45
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022502,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "BattlePower": 100,
+    "NameStrKey": "ST:273701",
+    "UnlockDescStrKey": "ST:125941",
+    "DescStrKey": "ST:276934"
+  },
+  {
+    "ID": 2034312,
+    "VersionTag": 75,
+    "UnitId": 203431,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2034.png@WeaponSkill_2034",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2034.png@WeaponSkill_2034",
+    "SkillBufIds": [
+      757203402,
+      757203420,
+      742034178
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 45
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022502,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "BattlePower": 200,
+    "NameStrKey": "ST:273701",
+    "UnlockDescStrKey": "ST:125942",
+    "DescStrKey": "ST:276935"
+  },
+  {
+    "ID": 2034313,
+    "VersionTag": 75,
+    "UnitId": 203431,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2034.png@WeaponSkill_2034",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2034.png@WeaponSkill_2034",
+    "SkillBufIds": [
+      757203403,
+      757203420,
+      742034178
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 45
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022502,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "BattlePower": 300,
+    "NameStrKey": "ST:273701",
+    "UnlockDescStrKey": "ST:125943",
+    "DescStrKey": "ST:276936"
+  },
+  {
+    "ID": 2034314,
+    "VersionTag": 75,
+    "UnitId": 203431,
+    "Level": 4,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2034.png@WeaponSkill_2034",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2034.png@WeaponSkill_2034",
+    "SkillBufIds": [
+      757203404,
+      757203420,
+      742034178
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 45
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022502,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "BattlePower": 500,
+    "NameStrKey": "ST:273701",
+    "UnlockDescStrKey": "ST:125944",
+    "DescStrKey": "ST:276937"
+  },
+  {
+    "ID": 2034315,
+    "VersionTag": 75,
+    "UnitId": 203431,
+    "Level": 5,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2034.png@WeaponSkill_2034",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2034.png@WeaponSkill_2034",
+    "SkillBufIds": [
+      757203405,
+      757203420,
+      742034178
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 45
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022502,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "BattlePower": 700,
+    "NameStrKey": "ST:273701",
+    "UnlockDescStrKey": "ST:125945",
+    "DescStrKey": "ST:276938"
+  },
+  {
+    "ID": 2036011,
+    "UnitId": 203601,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBase",
+        "Value": 4
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 6
+      }
+    ],
+    "NameStrKey": "ST:116743",
+    "DescStrKey": "ST:116248"
+  },
+  {
+    "ID": 2036012,
+    "UnitId": 203601,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBase",
+        "Value": 10
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116743",
+    "DescStrKey": "ST:116249"
+  },
+  {
+    "ID": 2036013,
+    "UnitId": 203601,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBase",
+        "Value": 16
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116743",
+    "DescStrKey": "ST:116250"
+  },
+  {
+    "ID": 2036021,
+    "UnitId": 203602,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_CriticalRateBase_S",
+        "Value": 30
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116744",
+    "DescStrKey": "ST:116252"
+  },
+  {
+    "ID": 2036022,
+    "UnitId": 203602,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_CriticalRateBase_S",
+        "Value": 75
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116744",
+    "DescStrKey": "ST:116253"
+  },
+  {
+    "ID": 2036023,
+    "UnitId": 203602,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_CriticalRateBase_S",
+        "Value": 120
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 20
+      }
+    ],
+    "NameStrKey": "ST:116744",
+    "DescStrKey": "ST:116254"
+  },
+  {
+    "ID": 2036031,
+    "UnitId": 203603,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_attack.png@Icon_attack",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_01.png@Icon_01",
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBaseMult_S",
+        "Value": 200
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:119544",
+    "DescStrKey": "ST:117498"
+  },
+  {
+    "ID": 2036041,
+    "UnitId": 203604,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBase",
+        "Value": 8
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116746",
+    "DescStrKey": "ST:116248"
+  },
+  {
+    "ID": 2036042,
+    "UnitId": 203604,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBase",
+        "Value": 16
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 15
+      }
+    ],
+    "NameStrKey": "ST:116746",
+    "DescStrKey": "ST:116249"
+  },
+  {
+    "ID": 2036043,
+    "UnitId": 203604,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBase",
+        "Value": 23
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 20
+      }
+    ],
+    "NameStrKey": "ST:116746",
+    "DescStrKey": "ST:116250"
+  },
+  {
+    "ID": 2036051,
+    "UnitId": 203605,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_attack.png@Icon_attack",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_01.png@Icon_01",
+    "Properties": [
+      {
+        "Id": "PropertiesId_CriticalRateBaseMult_S",
+        "Value": 200
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 25
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "NameStrKey": "ST:119545",
+    "DescStrKey": "ST:117499"
+  },
+  {
+    "ID": 2036061,
+    "UnitId": 203606,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_CriticalRateBase_S",
+        "Value": 60
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116747",
+    "DescStrKey": "ST:116252"
+  },
+  {
+    "ID": 2036062,
+    "UnitId": 203606,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_CriticalRateBase_S",
+        "Value": 120
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 15
+      }
+    ],
+    "NameStrKey": "ST:116747",
+    "DescStrKey": "ST:116253"
+  },
+  {
+    "ID": 2036063,
+    "UnitId": 203606,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_red.png@Icon_red",
+    "Properties": [
+      {
+        "Id": "PropertiesId_CriticalRateBase_S",
+        "Value": 180
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 20
+      }
+    ],
+    "NameStrKey": "ST:116747",
+    "DescStrKey": "ST:116254"
+  },
+  {
+    "ID": 2036111,
+    "UnitId": 203611,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_MagicDefendBase",
+        "Value": 2
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 6
+      }
+    ],
+    "NameStrKey": "ST:116748",
+    "DescStrKey": "ST:116259"
+  },
+  {
+    "ID": 2036112,
+    "UnitId": 203611,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_MagicDefendBase",
+        "Value": 5
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116748",
+    "DescStrKey": "ST:116260"
+  },
+  {
+    "ID": 2036113,
+    "UnitId": 203611,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_MagicDefendBase",
+        "Value": 8
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116748",
+    "DescStrKey": "ST:116261"
+  },
+  {
+    "ID": 2036121,
+    "UnitId": 203612,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBase",
+        "Value": 4
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116749",
+    "DescStrKey": "ST:116255"
+  },
+  {
+    "ID": 2036122,
+    "UnitId": 203612,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBase",
+        "Value": 10
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116749",
+    "DescStrKey": "ST:116256"
+  },
+  {
+    "ID": 2036123,
+    "UnitId": 203612,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBase",
+        "Value": 16
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 20
+      }
+    ],
+    "NameStrKey": "ST:116749",
+    "DescStrKey": "ST:116257"
+  },
+  {
+    "ID": 2036131,
+    "UnitId": 203613,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_defense.png@Icon_defense",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_03.png@Icon_03",
+    "Properties": [
+      {
+        "Id": "PropertiesId_MagicDefendBaseMult_S",
+        "Value": 200
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:119546",
+    "DescStrKey": "ST:117500"
+  },
+  {
+    "ID": 2036141,
+    "UnitId": 203614,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_MagicDefendBase",
+        "Value": 4
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116751",
+    "DescStrKey": "ST:116259"
+  },
+  {
+    "ID": 2036142,
+    "UnitId": 203614,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_MagicDefendBase",
+        "Value": 8
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 15
+      }
+    ],
+    "NameStrKey": "ST:116751",
+    "DescStrKey": "ST:116260"
+  },
+  {
+    "ID": 2036143,
+    "UnitId": 203614,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_MagicDefendBase",
+        "Value": 13
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 20
+      }
+    ],
+    "NameStrKey": "ST:116751",
+    "DescStrKey": "ST:116261"
+  },
+  {
+    "ID": 2036151,
+    "UnitId": 203615,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_defense.png@Icon_defense",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_03.png@Icon_03",
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBaseMult_S",
+        "Value": 200
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 25
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "NameStrKey": "ST:119547",
+    "DescStrKey": "ST:117501"
+  },
+  {
+    "ID": 2036161,
+    "UnitId": 203616,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBase",
+        "Value": 8
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116752",
+    "DescStrKey": "ST:116255"
+  },
+  {
+    "ID": 2036162,
+    "UnitId": 203616,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBase",
+        "Value": 16
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 15
+      }
+    ],
+    "NameStrKey": "ST:116752",
+    "DescStrKey": "ST:116256"
+  },
+  {
+    "ID": 2036163,
+    "UnitId": 203616,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_blue.png@Icon_blue",
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBase",
+        "Value": 25
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 20
+      }
+    ],
+    "NameStrKey": "ST:116752",
+    "DescStrKey": "ST:116257"
+  },
+  {
+    "ID": 2036211,
+    "UnitId": 203621,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 6
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 6
+      }
+    ],
+    "NameStrKey": "ST:116753",
+    "DescStrKey": "ST:116262"
+  },
+  {
+    "ID": 2036212,
+    "UnitId": 203621,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 11
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116753",
+    "DescStrKey": "ST:116263"
+  },
+  {
+    "ID": 2036213,
+    "UnitId": 203621,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 18
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116753",
+    "DescStrKey": "ST:116264"
+  },
+  {
+    "ID": 2036221,
+    "UnitId": 203622,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 11
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022101,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116754",
+    "DescStrKey": "ST:116262"
+  },
+  {
+    "ID": 2036222,
+    "UnitId": 203622,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 17
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116754",
+    "DescStrKey": "ST:116263"
+  },
+  {
+    "ID": 2036223,
+    "UnitId": 203622,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 24
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022601,
+        "Count": 20
+      }
+    ],
+    "NameStrKey": "ST:116754",
+    "DescStrKey": "ST:116264"
+  },
+  {
+    "ID": 2036231,
+    "UnitId": 203623,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_life.png@Icon_life",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_02.png@Icon_02",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMaxMult_S",
+        "Value": 200
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:119548",
+    "DescStrKey": "ST:119598"
+  },
+  {
+    "ID": 2036241,
+    "UnitId": 203624,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 17
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116756",
+    "DescStrKey": "ST:116262"
+  },
+  {
+    "ID": 2036242,
+    "UnitId": 203624,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 24
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 15
+      }
+    ],
+    "NameStrKey": "ST:116756",
+    "DescStrKey": "ST:116263"
+  },
+  {
+    "ID": 2036243,
+    "UnitId": 203624,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 32
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 20
+      }
+    ],
+    "NameStrKey": "ST:116756",
+    "DescStrKey": "ST:116264"
+  },
+  {
+    "ID": 2036251,
+    "UnitId": 203625,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_life.png@Icon_life",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_02.png@Icon_02",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMaxMult_S",
+        "Value": 200
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 25
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "NameStrKey": "ST:119549",
+    "DescStrKey": "ST:119599"
+  },
+  {
+    "ID": 2036261,
+    "UnitId": 203626,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 24
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 10
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 10
+      }
+    ],
+    "NameStrKey": "ST:116757",
+    "DescStrKey": "ST:116262"
+  },
+  {
+    "ID": 2036262,
+    "UnitId": 203626,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 31
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 15
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 15
+      }
+    ],
+    "NameStrKey": "ST:116757",
+    "DescStrKey": "ST:116263"
+  },
+  {
+    "ID": 2036263,
+    "UnitId": 203626,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/GodWeaponImage_ABS/Icon_yellow.png@Icon_yellow",
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 40
+      }
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022103,
+        "Count": 20
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022603,
+        "Count": 20
+      }
+    ],
+    "NameStrKey": "ST:116757",
+    "DescStrKey": "ST:116264"
+  },
+  {
+    "ID": 2036311,
+    "VersionTag": 75,
+    "UnitId": 203631,
+    "Level": 1,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2036.png@WeaponSkill_2036",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2036.png@WeaponSkill_2036",
+    "SkillBufIds": [
+      742036300,
+      742036320
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 45
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 45
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "BattlePower": 100,
+    "NameStrKey": "ST:274103",
+    "UnlockDescStrKey": "ST:125941",
+    "DescStrKey": "ST:276455"
+  },
+  {
+    "ID": 2036312,
+    "VersionTag": 75,
+    "UnitId": 203631,
+    "Level": 2,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2036.png@WeaponSkill_2036",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2036.png@WeaponSkill_2036",
+    "SkillBufIds": [
+      742036301,
+      742036320
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 45
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 45
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "BattlePower": 200,
+    "NameStrKey": "ST:274103",
+    "UnlockDescStrKey": "ST:125942",
+    "DescStrKey": "ST:276456"
+  },
+  {
+    "ID": 2036313,
+    "VersionTag": 75,
+    "UnitId": 203631,
+    "Level": 3,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2036.png@WeaponSkill_2036",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2036.png@WeaponSkill_2036",
+    "SkillBufIds": [
+      742036302,
+      742036320
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 45
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 45
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "BattlePower": 300,
+    "NameStrKey": "ST:274103",
+    "UnlockDescStrKey": "ST:125943",
+    "DescStrKey": "ST:276457"
+  },
+  {
+    "ID": 2036314,
+    "VersionTag": 75,
+    "UnitId": 203631,
+    "Level": 4,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2036.png@WeaponSkill_2036",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2036.png@WeaponSkill_2036",
+    "SkillBufIds": [
+      742036303,
+      742036320
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 45
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 45
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "BattlePower": 500,
+    "NameStrKey": "ST:274103",
+    "UnlockDescStrKey": "ST:125944",
+    "DescStrKey": "ST:276458"
+  },
+  {
+    "ID": 2036315,
+    "VersionTag": 75,
+    "UnitId": 203631,
+    "Level": 5,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2036.png@WeaponSkill_2036",
+    "OutIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/WeaponSkill_2036.png@WeaponSkill_2036",
+    "SkillBufIds": [
+      742036304,
+      742036320
+    ],
+    "NeedItems": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022102,
+        "Count": 45
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022602,
+        "Count": 45
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402022001,
+        "Count": 3
+      }
+    ],
+    "BattlePower": 700,
+    "NameStrKey": "ST:274103",
+    "UnlockDescStrKey": "ST:125945",
+    "DescStrKey": "ST:276459"
   },
   {
     "ID": 2500011,

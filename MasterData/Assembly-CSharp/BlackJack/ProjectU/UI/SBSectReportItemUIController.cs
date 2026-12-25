@@ -73,43 +73,43 @@ public class SBSectReportItemUIController : ScrollItemBaseUIController
 		m_detailPool.Setup(m_itemPrefab.gameObject, m_itemParent.gameObject);
 	}
 
-	public void UpdateView(SBSectChallengeReportInfo _1)
+	public void UpdateView(SBSectChallengeReportInfo p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		m_reportData = _1;
-		if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || _1 == null)
+		m_reportData = p1;
+		if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || p1 == null)
 		{
 			return;
 		}
-		bool flag = _1.DefencePlayer.UserId == projectUPlayerContext.GamePlayer._0024ojD();
-		SBSectPlayerSimpleInfo sBSectPlayerSimpleInfo = (flag ? _1.AttackPlayer : _1.DefencePlayer);
-		bool isWin = _1.IsWin;
+		bool flag = p1.DefencePlayer.UserId == projectUPlayerContext.GamePlayer._0024qkD();
+		SBSectPlayerSimpleInfo sBSectPlayerSimpleInfo = (flag ? p1.AttackPlayer : p1.DefencePlayer);
+		bool isWin = p1.IsWin;
 		m_nameTxt.text = sBSectPlayerSimpleInfo.Name;
-		string text = (isWin ? string.Format("<color=#51AB8FFF>{0}{1}</color>", "+", _1.ChangeForce) : $"<color=#89472EFF>{_1.ChangeForce}</color>");
+		string text = (isWin ? string.Format("<color=#51AB8FFF>{0}{1}</color>", "+", p1.ChangeForce) : $"<color=#89472EFF>{p1.ChangeForce}</color>");
 		m_forceTxt.text = text;
 		UIUtility.SetPlayerHeadIcon(sBSectPlayerSimpleInfo.HeadIcon, CharImage, RarityImage, FrameImage);
 		LevelText.text = sBSectPlayerSimpleInfo.Level.ToString();
 		UIUtility.SetPlayerNameplate(m_nameTagDummy, sBSectPlayerSimpleInfo.EquipTitle);
 		SBSectHomeUIUtil.AttachPlaquePrefab(m_plaqueDummy, sBSectPlayerSimpleInfo.PlaqueStyleId);
-		m_timeTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildOffline), UIUtility.TimeSpanToString(projectUPlayerContext.GetCurrServerTime() - _1.BeginTime));
-		string text2;
+		m_timeTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildOffline), UIUtility.TimeSpanToString(projectUPlayerContext.GetCurrServerTime() - p1.BeginTime));
+		string p2;
 		if (flag)
 		{
-			text2 = (isWin ? "DefenseWin" : "DefenseLose");
+			p2 = (isWin ? "DefenseWin" : "DefenseLose");
 		}
 		else
 		{
-			text2 = (isWin ? "AttackWin" : "AttackLose");
+			p2 = (isWin ? "AttackWin" : "AttackLose");
 		}
-		m_stateCtrl.SetToUIStateExtra(text2);
+		m_stateCtrl.SetToUIStateExtra(p2);
 		m_detailPool.Deactive();
-		int num = ((_1.CityReports == null) ? 1 : _1.CityReports.Count);
+		int num = ((p1.CityReports == null) ? 1 : p1.CityReports.Count);
 		int num2 = 1;
 		int num3 = 0;
-		int num4 = ((_1.CityReports != null) ? _1.CityReports.Count : 0);
+		int num4 = ((p1.CityReports != null) ? p1.CityReports.Count : 0);
 		for (int i = 0; i < num4; i++)
 		{
-			if (_1.CityReports.get_Item(i).CityId == num2)
+			if (p1.CityReports.get_Item(i).CityId == num2)
 			{
 				num3 = i;
 				break;
@@ -121,7 +121,7 @@ public class SBSectReportItemUIController : ScrollItemBaseUIController
 			sBSectReportItemDetailUIController.ActionOnRevengeBtnClick = OnRevengeClick;
 			sBSectReportItemDetailUIController.ActionOnPlayClick = OnRePlayBtnClick;
 			sBSectReportItemDetailUIController.ActionOnShareClick = OnShareBtnClick;
-			sBSectReportItemDetailUIController.UpdateView((_1.CityReports == null) ? null : _1.CityReports.get_Item(j), _1, num3 == j);
+			sBSectReportItemDetailUIController.UpdateView((p1.CityReports == null) ? null : p1.CityReports.get_Item(j), p1, num3 == j);
 		}
 		UpdateOpenState();
 	}
@@ -138,35 +138,35 @@ public class SBSectReportItemUIController : ScrollItemBaseUIController
 		m_itemParent.SetActiveSafely(m_isOpen);
 	}
 
-	private void OnRevengeClick(ulong _1)
+	private void OnRevengeClick(ulong p1)
 	{
 		if (ActionOnRevengeClick != null)
 		{
-			ActionOnRevengeClick(_1);
+			ActionOnRevengeClick(p1);
 		}
 	}
 
-	private void OnRePlayBtnClick(SBSectChallengeReportCityInfo _1)
+	private void OnRePlayBtnClick(SBSectChallengeReportCityInfo p1)
 	{
-		if (_1 == null || m_reportData == null || ActionOnPlayClick == null)
+		if (p1 == null || m_reportData == null || ActionOnPlayClick == null)
 		{
 			Debug.Log("SBSectReportItemUIController OnRePlayBtnClick data is null");
 		}
 		else
 		{
-			ActionOnPlayClick(m_reportData, _1);
+			ActionOnPlayClick(m_reportData, p1);
 		}
 	}
 
-	private void OnShareBtnClick(SBSectChallengeReportCityInfo _1)
+	private void OnShareBtnClick(SBSectChallengeReportCityInfo p1)
 	{
-		if (_1 == null || m_reportData == null || ActionOnShareClick == null)
+		if (p1 == null || m_reportData == null || ActionOnShareClick == null)
 		{
 			Debug.Log("SBSectReportItemUIController OnShareBtnClick data is null");
 		}
 		else
 		{
-			ActionOnShareClick(m_reportData, _1);
+			ActionOnShareClick(m_reportData, p1);
 		}
 	}
 }

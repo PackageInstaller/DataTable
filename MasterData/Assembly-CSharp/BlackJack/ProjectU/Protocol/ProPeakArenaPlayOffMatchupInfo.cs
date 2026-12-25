@@ -173,19 +173,19 @@ public sealed class ProPeakArenaPlayOffMatchupInfo : IMessage<ProPeakArenaPlayOf
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaPlayOffMatchupInfo(ProPeakArenaPlayOffMatchupInfo _1)
+	public ProPeakArenaPlayOffMatchupInfo(ProPeakArenaPlayOffMatchupInfo p1)
 		: this()
 	{
-		Round_ = _1.Round_;
-		MatchupId_ = _1.MatchupId_;
-		PlayerOnLeft_ = ((_1.PlayerOnLeft_ != null) ? _1.PlayerOnLeft_.Clone() : null);
-		PlayerOnRight_ = ((_1.PlayerOnRight_ != null) ? _1.PlayerOnRight_.Clone() : null);
-		WinnerId_ = _1.WinnerId_;
-		BattleInfos_ = _1.BattleInfos_.Clone();
-		NextMatchupId_ = _1.NextMatchupId_;
-		PrevLeftMatchupId_ = _1.PrevLeftMatchupId_;
-		PrevRightMatchupId_ = _1.PrevRightMatchupId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Round_ = p1.Round_;
+		MatchupId_ = p1.MatchupId_;
+		PlayerOnLeft_ = ((p1.PlayerOnLeft_ != null) ? p1.PlayerOnLeft_.Clone() : null);
+		PlayerOnRight_ = ((p1.PlayerOnRight_ != null) ? p1.PlayerOnRight_.Clone() : null);
+		WinnerId_ = p1.WinnerId_;
+		BattleInfos_ = p1.BattleInfos_.Clone();
+		NextMatchupId_ = p1.NextMatchupId_;
+		PrevLeftMatchupId_ = p1.PrevLeftMatchupId_;
+		PrevRightMatchupId_ = p1.PrevRightMatchupId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -195,59 +195,59 @@ public sealed class ProPeakArenaPlayOffMatchupInfo : IMessage<ProPeakArenaPlayOf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaPlayOffMatchupInfo);
+		return Equals(p1 as ProPeakArenaPlayOffMatchupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaPlayOffMatchupInfo _1)
+	public bool Equals(ProPeakArenaPlayOffMatchupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Round != _1.Round)
+		if (Round != p1.Round)
 		{
 			return false;
 		}
-		if (MatchupId != _1.MatchupId)
+		if (MatchupId != p1.MatchupId)
 		{
 			return false;
 		}
-		if (!object.Equals(PlayerOnLeft, _1.PlayerOnLeft))
+		if (!object.Equals(PlayerOnLeft, p1.PlayerOnLeft))
 		{
 			return false;
 		}
-		if (!object.Equals(PlayerOnRight, _1.PlayerOnRight))
+		if (!object.Equals(PlayerOnRight, p1.PlayerOnRight))
 		{
 			return false;
 		}
-		if (WinnerId != _1.WinnerId)
+		if (WinnerId != p1.WinnerId)
 		{
 			return false;
 		}
-		if (!BattleInfos_.Equals(_1.BattleInfos_))
+		if (!BattleInfos_.Equals(p1.BattleInfos_))
 		{
 			return false;
 		}
-		if (NextMatchupId != _1.NextMatchupId)
+		if (NextMatchupId != p1.NextMatchupId)
 		{
 			return false;
 		}
-		if (PrevLeftMatchupId != _1.PrevLeftMatchupId)
+		if (PrevLeftMatchupId != p1.PrevLeftMatchupId)
 		{
 			return false;
 		}
-		if (PrevRightMatchupId != _1.PrevRightMatchupId)
+		if (PrevRightMatchupId != p1.PrevRightMatchupId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -301,52 +301,52 @@ public sealed class ProPeakArenaPlayOffMatchupInfo : IMessage<ProPeakArenaPlayOf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Round != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Round);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Round);
 		}
 		if (MatchupId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(MatchupId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(MatchupId);
 		}
 		if (PlayerOnLeft_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(PlayerOnLeft);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(PlayerOnLeft);
 		}
 		if (PlayerOnRight_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(PlayerOnRight);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(PlayerOnRight);
 		}
 		if (WinnerId.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(WinnerId);
+			p1.WriteRawTag(42);
+			p1.WriteString(WinnerId);
 		}
-		BattleInfos_.WriteTo(_1, _repeated_BattleInfos_codec);
+		BattleInfos_.WriteTo(p1, _repeated_BattleInfos_codec);
 		if (NextMatchupId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(NextMatchupId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(NextMatchupId);
 		}
 		if (PrevLeftMatchupId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(PrevLeftMatchupId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(PrevLeftMatchupId);
 		}
 		if (PrevRightMatchupId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(PrevRightMatchupId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(PrevRightMatchupId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -395,101 +395,101 @@ public sealed class ProPeakArenaPlayOffMatchupInfo : IMessage<ProPeakArenaPlayOf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaPlayOffMatchupInfo _1)
+	public void MergeFrom(ProPeakArenaPlayOffMatchupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Round != 0)
+		if (p1.Round != 0)
 		{
-			Round = _1.Round;
+			Round = p1.Round;
 		}
-		if (_1.MatchupId != 0)
+		if (p1.MatchupId != 0)
 		{
-			MatchupId = _1.MatchupId;
+			MatchupId = p1.MatchupId;
 		}
-		if (_1.PlayerOnLeft_ != null)
+		if (p1.PlayerOnLeft_ != null)
 		{
 			if (PlayerOnLeft_ == null)
 			{
 				PlayerOnLeft_ = new ProPeakArenaPlayOffPlayerInfo();
 			}
-			PlayerOnLeft.MergeFrom(_1.PlayerOnLeft);
+			PlayerOnLeft.MergeFrom(p1.PlayerOnLeft);
 		}
-		if (_1.PlayerOnRight_ != null)
+		if (p1.PlayerOnRight_ != null)
 		{
 			if (PlayerOnRight_ == null)
 			{
 				PlayerOnRight_ = new ProPeakArenaPlayOffPlayerInfo();
 			}
-			PlayerOnRight.MergeFrom(_1.PlayerOnRight);
+			PlayerOnRight.MergeFrom(p1.PlayerOnRight);
 		}
-		if (_1.WinnerId.Length != 0)
+		if (p1.WinnerId.Length != 0)
 		{
-			WinnerId = _1.WinnerId;
+			WinnerId = p1.WinnerId;
 		}
-		BattleInfos_.Add(_1.BattleInfos_);
-		if (_1.NextMatchupId != 0)
+		BattleInfos_.Add(p1.BattleInfos_);
+		if (p1.NextMatchupId != 0)
 		{
-			NextMatchupId = _1.NextMatchupId;
+			NextMatchupId = p1.NextMatchupId;
 		}
-		if (_1.PrevLeftMatchupId != 0)
+		if (p1.PrevLeftMatchupId != 0)
 		{
-			PrevLeftMatchupId = _1.PrevLeftMatchupId;
+			PrevLeftMatchupId = p1.PrevLeftMatchupId;
 		}
-		if (_1.PrevRightMatchupId != 0)
+		if (p1.PrevRightMatchupId != 0)
 		{
-			PrevRightMatchupId = _1.PrevRightMatchupId;
+			PrevRightMatchupId = p1.PrevRightMatchupId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Round = _1.ReadInt32();
+				Round = p1.ReadInt32();
 				break;
 			case 16u:
-				MatchupId = _1.ReadInt32();
+				MatchupId = p1.ReadInt32();
 				break;
 			case 26u:
 				if (PlayerOnLeft_ == null)
 				{
 					PlayerOnLeft_ = new ProPeakArenaPlayOffPlayerInfo();
 				}
-				_1.ReadMessage(PlayerOnLeft_);
+				p1.ReadMessage(PlayerOnLeft_);
 				break;
 			case 34u:
 				if (PlayerOnRight_ == null)
 				{
 					PlayerOnRight_ = new ProPeakArenaPlayOffPlayerInfo();
 				}
-				_1.ReadMessage(PlayerOnRight_);
+				p1.ReadMessage(PlayerOnRight_);
 				break;
 			case 42u:
-				WinnerId = _1.ReadString();
+				WinnerId = p1.ReadString();
 				break;
 			case 50u:
-				BattleInfos_.AddEntriesFrom(_1, _repeated_BattleInfos_codec);
+				BattleInfos_.AddEntriesFrom(p1, _repeated_BattleInfos_codec);
 				break;
 			case 56u:
-				NextMatchupId = _1.ReadInt32();
+				NextMatchupId = p1.ReadInt32();
 				break;
 			case 64u:
-				PrevLeftMatchupId = _1.ReadInt32();
+				PrevLeftMatchupId = p1.ReadInt32();
 				break;
 			case 72u:
-				PrevRightMatchupId = _1.ReadInt32();
+				PrevRightMatchupId = p1.ReadInt32();
 				break;
 			}
 		}

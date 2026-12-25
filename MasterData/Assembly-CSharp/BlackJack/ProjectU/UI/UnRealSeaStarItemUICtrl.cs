@@ -38,27 +38,27 @@ public sealed class UnRealSeaStarItemUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Show(ConfigDataUnrealSeaStarRewardInfo _1, int _1, int _1, int _1, bool _1, bool _1)
+	public void Show(ConfigDataUnrealSeaStarRewardInfo p1, int p2, int p3, int p4, bool p5, bool p6)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			base.gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		m_txtStarCount.SetTextSafely(_1.StarCount.ToString());
-		RefreshTotalProgress(_1, _1, _1.StarCount);
-		m_bCanGet = _1 && !_1;
-		m_bHasGet = _1;
-		m_Cfg = _1;
-		m_activityID = _1;
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.Reward, out var _2);
-		if (_2 != null && _2.Count > 0)
+		m_txtStarCount.SetTextSafely(p1.StarCount.ToString());
+		RefreshTotalProgress(p3, p4, p1.StarCount);
+		m_bCanGet = p5 && !p6;
+		m_bHasGet = p6;
+		m_Cfg = p1;
+		m_activityID = p2;
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1.Reward, out var p7);
+		if (p7 != null && p7.Count > 0)
 		{
 			if (m_rwdItemCtrl == null)
 			{
-				GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_goItemRoot.transform);
-				PrefabControllerCreater.CreateAllControllers(gameObject);
-				m_rwdItemCtrl = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
+				GameObject p8 = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_goItemRoot.transform);
+				PrefabControllerCreater.CreateAllControllers(p8);
+				m_rwdItemCtrl = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(p8);
 				m_rwdItemCtrl.Init();
 				RectTransform obj = m_rwdItemCtrl.transform as RectTransform;
 				obj.anchorMin = Vector2.zero;
@@ -66,13 +66,13 @@ public sealed class UnRealSeaStarItemUICtrl : UIControllerBase
 				Vector2 offsetMin = (obj.offsetMax = Vector2.zero);
 				obj.offsetMin = offsetMin;
 			}
-			m_rwdItemCtrl.SetActiveSafely(_1: true);
-			m_rwdItemCtrl.SetItemInfo(_2.get_Item(0));
+			m_rwdItemCtrl.SetActiveSafely(p2: true);
+			m_rwdItemCtrl.SetItemInfo(p7.get_Item(0));
 			m_rwdItemCtrl.RegisterItemClickEvent(OnClick);
 		}
 		else if (m_rwdItemCtrl != null)
 		{
-			m_rwdItemCtrl.SetActiveSafely(_1: false);
+			m_rwdItemCtrl.SetActiveSafely(p2: false);
 		}
 		if (m_bCanGet)
 		{
@@ -88,23 +88,23 @@ public sealed class UnRealSeaStarItemUICtrl : UIControllerBase
 		}
 	}
 
-	private void RefreshTotalProgress(int _1, int _1, int _1)
+	private void RefreshTotalProgress(int p1, int p2, int p3)
 	{
 		if (!(m_totalProgress == null))
 		{
-			int num = _1 - _1;
+			int num = p3 - p2;
 			if (num <= 0)
 			{
-				m_totalProgress.fillAmount = ((_1 >= _1) ? 1f : 0f);
+				m_totalProgress.fillAmount = ((p1 >= p3) ? 1f : 0f);
 			}
 			else
 			{
-				m_totalProgress.fillAmount = Mathf.Clamp01((float)(_1 - _1) / (float)num);
+				m_totalProgress.fillAmount = Mathf.Clamp01((float)(p1 - p2) / (float)num);
 			}
 		}
 	}
 
-	public void OnClick(UIControllerBase _1)
+	public void OnClick(UIControllerBase p1)
 	{
 		if (m_Cfg != null)
 		{
@@ -121,16 +121,16 @@ public sealed class UnRealSeaStarItemUICtrl : UIControllerBase
 		}
 	}
 
-	public void OnGetRwdAck(int _1, int _1, List<BagItem> _1)
+	public void OnGetRwdAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		if (_1 != null && _1.Count > 0)
+		if (p3 != null && p3.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p3);
 		}
 		m_bCanGet = false;
 		m_bHasGet = true;

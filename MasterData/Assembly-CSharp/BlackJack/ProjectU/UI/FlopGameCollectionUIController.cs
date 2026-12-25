@@ -73,17 +73,17 @@ public class FlopGameCollectionUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_tabPrefab.SetActiveSafely(_1: false);
+		m_tabPrefab.SetActiveSafely(p2: false);
 		m_dummyPrefab = new GameObject("dummy", typeof(RectTransform));
 		m_dummyPrefab.transform.SetParent(m_scrollRect.transform, worldPositionStays: false);
 		m_dummyPrefab.transform.localRotation = Quaternion.identity;
 		m_dummyPrefab.transform.localScale = Vector3.one;
 		m_dummyPrefab.SetActive(value: false);
-		m_itemPrefab.SetActiveSafely(_1: false);
+		m_itemPrefab.SetActiveSafely(p2: false);
 		m_initChildIndex = m_contentLayout.transform.childCount;
 		m_itemDetailsCtrl = GameObjectUtility.AddControllerToGameObject<FlopGameCollectionItemDetailsUIController>(m_detailPanel);
 		m_itemDetailsCtrl.EventOnGetReward += OnEventCollectionItemReqGetReward;
-		m_detailPanel.SetActiveSafely(_1: false);
+		m_detailPanel.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -104,25 +104,25 @@ public class FlopGameCollectionUIController : UIControllerBase
 		m_itemDetailsCtrl.Clear();
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(FlopGameCollectionData _1, int _1, bool _1)
+	public void RefreshView(FlopGameCollectionData p1, int p2, bool p3)
 	{
-		m_collectionData = _1;
-		m_currTab = _1;
-		RefreshTabs(_1);
-		RefreshListView(_1);
+		m_collectionData = p1;
+		m_currTab = p2;
+		RefreshTabs(p2);
+		RefreshListView(p3);
 		if (m_itemDetailsCtrl.isOpen)
 		{
 			m_itemDetailsCtrl.Show(m_itemDetailsCtrl.data);
 		}
 	}
 
-	public void StartAtSeries(int _1)
+	public void StartAtSeries(int p1)
 	{
 		List<FlopGameCollectionSeriesData> seriesList = GetSeriesList(m_currTab);
 		if (seriesList == null || seriesList.Count == 0)
@@ -136,7 +136,7 @@ public class FlopGameCollectionUIController : UIControllerBase
 			FlopGameCollectionSeriesData flopGameCollectionSeriesData = seriesList.get_Item(i);
 			if (flopGameCollectionSeriesData != null)
 			{
-				if (num == 0 && flopGameCollectionSeriesData.id == _1)
+				if (num == 0 && flopGameCollectionSeriesData.id == p1)
 				{
 					num = num2;
 				}
@@ -146,50 +146,50 @@ public class FlopGameCollectionUIController : UIControllerBase
 		ScrollToSeries(num, num2);
 	}
 
-	private void OnEventTabClick(int _1)
+	private void OnEventTabClick(int p1)
 	{
-		RefreshTabs(_1);
+		RefreshTabs(p1);
 		RefreshListView();
 	}
 
-	private void OnEventCollectionItemClick(FlopGameCollectionItemUIController _1)
+	private void OnEventCollectionItemClick(FlopGameCollectionItemUIController p1)
 	{
-		if (_1.isTitle)
+		if (p1.isTitle)
 		{
-			if (_1.rewardState == FlopGameRewardState.CanGet)
+			if (p1.rewardState == FlopGameRewardState.CanGet)
 			{
 				if (EventOnGetSeriesReward != null)
 				{
-					EventOnGetSeriesReward(_1.missionId);
+					EventOnGetSeriesReward(p1.missionId);
 				}
 			}
-			else if (_1.rewardState == FlopGameRewardState.HasGot)
+			else if (p1.rewardState == FlopGameRewardState.HasGot)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_RewardHasGot);
 			}
 			else if (EventOnPreviewReward != null)
 			{
-				EventOnPreviewReward(_1.rewardDropGroupId);
+				EventOnPreviewReward(p1.rewardDropGroupId);
 			}
 		}
 		else
 		{
-			m_itemDetailsCtrl.Show(_1.itemData);
+			m_itemDetailsCtrl.Show(p1.itemData);
 		}
 	}
 
-	private void OnEventCollectionItemReqGetReward(FlopGameCollectionItemData _1)
+	private void OnEventCollectionItemReqGetReward(FlopGameCollectionItemData p1)
 	{
-		if (_1 == null || _1.rewardState == FlopGameRewardState.CanNotGet)
+		if (p1 == null || p1.rewardState == FlopGameRewardState.CanNotGet)
 		{
 			return;
 		}
-		if (_1.rewardState == FlopGameRewardState.CanGet)
+		if (p1.rewardState == FlopGameRewardState.CanGet)
 		{
-			Debug.Log($"[FlopGameCollection]领取单品奖励：{_1.id}");
+			Debug.Log($"[FlopGameCollection]领取单品奖励：{p1.id}");
 			if (EventOnGetItemReward != null)
 			{
-				EventOnGetItemReward(_1.missionId);
+				EventOnGetItemReward(p1.missionId);
 			}
 		}
 		else
@@ -198,10 +198,10 @@ public class FlopGameCollectionUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshTabs(int _1)
+	private void RefreshTabs(int p1)
 	{
-		int _2 = 0;
-		int num = 0;
+		int p2 = 0;
+		int p3 = 0;
 		FlopGameCollectionTabData flopGameCollectionTabData = null;
 		if (m_collectionData != null && m_collectionData.tabs != null)
 		{
@@ -209,10 +209,10 @@ public class FlopGameCollectionUIController : UIControllerBase
 			for (int i = 0; i < m_collectionData.tabs.Count; i++)
 			{
 				flopGameCollectionTabData = m_collectionData.tabs.get_Item(i);
-				if (flopGameCollectionTabData != null && (_1 == 0 || _1 == flopGameCollectionTabData.tabId))
+				if (flopGameCollectionTabData != null && (p1 == 0 || p1 == flopGameCollectionTabData.tabId))
 				{
 					m_currTab = flopGameCollectionTabData.tabId;
-					num = i;
+					p3 = i;
 					flag = true;
 					break;
 				}
@@ -226,22 +226,22 @@ public class FlopGameCollectionUIController : UIControllerBase
 				flopGameCollectionTabData = m_collectionData.tabs.get_Item(j);
 				if (flopGameCollectionTabData != null)
 				{
-					GetOrCreateTab(ref _2).Refresh(flopGameCollectionTabData.tabId, flopGameCollectionTabData.tabName, flopGameCollectionTabData.ShowRedpoint(), flopGameCollectionTabData.tabId == m_currTab);
+					GetOrCreateTab(ref p2).Refresh(flopGameCollectionTabData.tabId, flopGameCollectionTabData.tabName, flopGameCollectionTabData.ShowRedpoint(), flopGameCollectionTabData.tabId == m_currTab);
 				}
 			}
 		}
-		for (int k = _2; k < m_tabCtrlList.Count; k++)
+		for (int k = p2; k < m_tabCtrlList.Count; k++)
 		{
-			m_tabCtrlList.get_Item(k).SetActiveSafely(_1: false);
+			m_tabCtrlList.get_Item(k).SetActiveSafely(p2: false);
 		}
-		ScrollToTab(num);
+		ScrollToTab(p3);
 	}
 
-	private void RefreshListView(bool _1 = true)
+	private void RefreshListView(bool p1 = true)
 	{
 		int initChildIndex = m_initChildIndex;
-		int _2 = 0;
-		int _3 = 0;
+		int p2 = 0;
+		int p3 = 0;
 		int num = 0;
 		float num2 = m_contentLayout.padding.top;
 		float num3 = m_contentLayout.padding.left;
@@ -261,7 +261,7 @@ public class FlopGameCollectionUIController : UIControllerBase
 				{
 					continue;
 				}
-				FlopGameCollectionItemUIController orCreateItem = GetOrCreateItem(ref _2);
+				FlopGameCollectionItemUIController orCreateItem = GetOrCreateItem(ref p2);
 				orCreateItem.transform.SetSiblingIndex(initChildIndex++);
 				orCreateItem.m_layout.ignoreLayout = true;
 				orCreateItem.RefreshForTitle(flopGameCollectionSeriesData);
@@ -269,13 +269,13 @@ public class FlopGameCollectionUIController : UIControllerBase
 				(orCreateItem.transform as RectTransform).anchoredPosition = new Vector3(x3, 0f - num4);
 				for (int j = 0; j < FlopGameCollectionSeriesData.GetTitleDummyCount(); j++)
 				{
-					GetOrCreateDummy(ref _3).transform.SetSiblingIndex(initChildIndex++);
+					GetOrCreateDummy(ref p3).transform.SetSiblingIndex(initChildIndex++);
 				}
 				if (flopGameCollectionSeriesData.items != null)
 				{
 					for (int k = 0; k < flopGameCollectionSeriesData.items.Count; k++)
 					{
-						FlopGameCollectionItemUIController orCreateItem2 = GetOrCreateItem(ref _2);
+						FlopGameCollectionItemUIController orCreateItem2 = GetOrCreateItem(ref p2);
 						orCreateItem2.transform.SetSiblingIndex(initChildIndex++);
 						orCreateItem2.m_layout.ignoreLayout = false;
 						orCreateItem2.RefreshForItem(flopGameCollectionSeriesData.items.get_Item(k));
@@ -283,26 +283,26 @@ public class FlopGameCollectionUIController : UIControllerBase
 				}
 				for (int l = 0; l < flopGameCollectionSeriesData.GetTailDummyCount(); l++)
 				{
-					GetOrCreateDummy(ref _3).transform.SetSiblingIndex(initChildIndex++);
+					GetOrCreateDummy(ref p3).transform.SetSiblingIndex(initChildIndex++);
 				}
 				num += flopGameCollectionSeriesData.GetTotalRow();
 			}
 		}
-		for (int m = _2; m < m_itemCtrlList.Count; m++)
+		for (int m = p2; m < m_itemCtrlList.Count; m++)
 		{
-			m_itemCtrlList.get_Item(m).SetActiveSafely(_1: false);
+			m_itemCtrlList.get_Item(m).SetActiveSafely(p2: false);
 		}
-		for (int n = _3; n < m_dummyList.Count; n++)
+		for (int n = p3; n < m_dummyList.Count; n++)
 		{
-			m_dummyList.get_Item(n).SetActiveSafely(_1: false);
+			m_dummyList.get_Item(n).SetActiveSafely(p2: false);
 		}
-		if (_1)
+		if (p1)
 		{
 			m_scrollRect.verticalNormalizedPosition = 1f;
 		}
 	}
 
-	private void ScrollToTab(int _1)
+	private void ScrollToTab(int p1)
 	{
 		int num = 0;
 		for (int i = 0; i < m_tabScrollViewContentLayout.transform.childCount; i++)
@@ -322,33 +322,33 @@ public class FlopGameCollectionUIController : UIControllerBase
 			float num4 = num2 + num3 + (x2 + x) * (float)(num - 1) + x2 - width;
 			if (!(num4 <= 0f))
 			{
-				float max = (num2 + (x2 + x) * (float)_1) / num4;
-				float min = (num2 + (x2 + x) * (float)_1 + x2 - width) / num4;
+				float max = (num2 + (x2 + x) * (float)p1) / num4;
+				float min = (num2 + (x2 + x) * (float)p1 + x2 - width) / num4;
 				float value = Mathf.Clamp(m_tabScrollView.horizontalNormalizedPosition, min, max);
 				m_tabScrollView.horizontalNormalizedPosition = Mathf.Clamp01(value);
 			}
 		}
 	}
 
-	private void ScrollToSeries(int _1, int _1)
+	private void ScrollToSeries(int p1, int p2)
 	{
-		if (_1 > 3)
+		if (p2 > 3)
 		{
 			float num = m_contentLayout.padding.top;
 			float num2 = m_contentLayout.padding.bottom;
 			float y = m_contentLayout.spacing.y;
 			float y2 = m_contentLayout.cellSize.y;
 			float height = m_scrollRect.viewport.rect.height;
-			float num3 = num + num2 + (y2 + y) * (float)(_1 - 1) + y2 - height;
+			float num3 = num + num2 + (y2 + y) * (float)(p2 - 1) + y2 - height;
 			if (!(num3 <= 0f))
 			{
-				float value = 1f - (y2 + y) * (float)_1 / num3;
+				float value = 1f - (y2 + y) * (float)p1 / num3;
 				m_scrollRect.verticalNormalizedPosition = Mathf.Clamp01(value);
 			}
 		}
 	}
 
-	private List<FlopGameCollectionSeriesData> GetSeriesList(int _1)
+	private List<FlopGameCollectionSeriesData> GetSeriesList(int p1)
 	{
 		if (m_collectionData == null || m_collectionData.tabs == null || m_collectionData.tabs.Count < 1)
 		{
@@ -356,7 +356,7 @@ public class FlopGameCollectionUIController : UIControllerBase
 		}
 		for (int i = 0; i < m_collectionData.tabs.Count; i++)
 		{
-			if (m_collectionData.tabs.get_Item(i).tabId == _1)
+			if (m_collectionData.tabs.get_Item(i).tabId == p1)
 			{
 				return m_collectionData.tabs.get_Item(i).series;
 			}
@@ -364,44 +364,44 @@ public class FlopGameCollectionUIController : UIControllerBase
 		return null;
 	}
 
-	private FlopGameCollectionTabUIController GetOrCreateTab(ref int _1)
+	private FlopGameCollectionTabUIController GetOrCreateTab(ref int p1)
 	{
-		int num = _1 - m_tabCtrlList.Count + 1;
+		int num = p1 - m_tabCtrlList.Count + 1;
 		for (int i = 0; i < num; i++)
 		{
-			FlopGameCollectionTabUIController flopGameCollectionTabUIController = GameObjectUtility.AddControllerToGameObject<FlopGameCollectionTabUIController>(GameObjectInstanteUtil.Instantiate(m_tabPrefab, m_tabScrollViewContentLayout.transform, _1: false));
+			FlopGameCollectionTabUIController flopGameCollectionTabUIController = GameObjectUtility.AddControllerToGameObject<FlopGameCollectionTabUIController>(GameObjectInstanteUtil.Instantiate(m_tabPrefab, m_tabScrollViewContentLayout.transform, p3: false));
 			flopGameCollectionTabUIController.EventOnTabClick += OnEventTabClick;
 			m_tabCtrlList.Add(flopGameCollectionTabUIController);
 		}
-		m_tabCtrlList.get_Item(_1).SetActiveSafely(_1: true);
-		return m_tabCtrlList.get_Item(_1++);
+		m_tabCtrlList.get_Item(p1).SetActiveSafely(p2: true);
+		return m_tabCtrlList.get_Item(p1++);
 	}
 
-	private FlopGameCollectionItemUIController GetOrCreateItem(ref int _1)
+	private FlopGameCollectionItemUIController GetOrCreateItem(ref int p1)
 	{
-		int num = _1 - m_itemCtrlList.Count + 1;
+		int num = p1 - m_itemCtrlList.Count + 1;
 		for (int i = 0; i < num; i++)
 		{
 			m_itemCtrlList.Add(CreateItem());
 		}
-		m_itemCtrlList.get_Item(_1).SetActiveSafely(_1: true);
-		return m_itemCtrlList.get_Item(_1++);
+		m_itemCtrlList.get_Item(p1).SetActiveSafely(p2: true);
+		return m_itemCtrlList.get_Item(p1++);
 	}
 
-	private GameObject GetOrCreateDummy(ref int _1)
+	private GameObject GetOrCreateDummy(ref int p1)
 	{
-		int num = _1 - m_dummyList.Count + 1;
+		int num = p1 - m_dummyList.Count + 1;
 		for (int i = 0; i < num; i++)
 		{
 			m_dummyList.Add(CreateDummy());
 		}
-		m_dummyList.get_Item(_1).SetActiveSafely(_1: true);
-		return m_dummyList.get_Item(_1++);
+		m_dummyList.get_Item(p1).SetActiveSafely(p2: true);
+		return m_dummyList.get_Item(p1++);
 	}
 
 	private FlopGameCollectionItemUIController CreateItem()
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_itemPrefab, m_contentLayout.transform, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_itemPrefab, m_contentLayout.transform, p3: false);
 		FlopGameCollectionItemUIController flopGameCollectionItemUIController = GameObjectUtility.AddControllerToGameObject<FlopGameCollectionItemUIController>(gameObject);
 		flopGameCollectionItemUIController.EventOnItemClick = (Action<FlopGameCollectionItemUIController>)Delegate.Combine(flopGameCollectionItemUIController.EventOnItemClick, new Action<FlopGameCollectionItemUIController>(OnEventCollectionItemClick));
 		gameObject.SetActive(value: true);
@@ -413,7 +413,7 @@ public class FlopGameCollectionUIController : UIControllerBase
 
 	private GameObject CreateDummy()
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_dummyPrefab, m_contentLayout.transform, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_dummyPrefab, m_contentLayout.transform, p3: false);
 		gameObject.SetActive(value: true);
 		return gameObject;
 	}

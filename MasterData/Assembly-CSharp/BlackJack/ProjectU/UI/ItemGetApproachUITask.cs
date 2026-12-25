@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetApproachUITask).Name)
+public sealed class ItemGetApproachUITask(string p1) : UITask(typeof(ItemGetApproachUITask).Name)
 {
 	public bool ReturnToPrevAfterClose;
 
@@ -59,60 +59,60 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 
 	public event Action m_jumpCallBack;
 
-	public static void StartUITask(ItemType _1, int _1, UIIntent _1, int _1 = -1, Action _1 = null)
+	public static void StartUITask(ItemType p1, int p2, UIIntent p3, int p4 = -1, Action p5 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ItemGetApproachUITask).Name);
-		uIIntentReturnable.SetParam("Type", _1);
-		uIIntentReturnable.SetParam("Id", _1);
-		uIIntentReturnable.SetParam("Count", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(ItemGetApproachUITask).Name);
+		uIIntentReturnable.SetParam("Type", p1);
+		uIIntentReturnable.SetParam("Id", p2);
+		uIIntentReturnable.SetParam("Count", p4);
 		if (UIManager.Instance.StartUITask(uIIntentReturnable) is ItemGetApproachUITask itemGetApproachUITask)
 		{
-			itemGetApproachUITask.m_jumpCallBack = _1;
+			itemGetApproachUITask.m_jumpCallBack = p5;
 		}
 	}
 
-	public static void StartFromCurrency(ItemType _1, int _1, UIIntent _1, Action _1 = null)
+	public static void StartFromCurrency(ItemType p1, int p2, UIIntent p3, Action p4 = null)
 	{
-		if (_1 == ItemType.ItemType_Currency && _1 == 1)
+		if (p1 == ItemType.ItemType_Currency && p2 == 1)
 		{
-			if (WindowJump.JumpToStore(StoreId.StoreId_Crystal, 0, _1))
+			if (WindowJump.JumpToStore(StoreId.StoreId_Crystal, 0, p3))
 			{
-				_1?.Invoke();
+				p4?.Invoke();
 			}
 		}
-		else if (_1 == ItemType.ItemType_Currency && _1 == 2)
+		else if (p1 == ItemType.ItemType_Currency && p2 == 2)
 		{
-			if (WindowJump.JumpToStore(StoreId.StoreId_Recharge, 0, _1))
+			if (WindowJump.JumpToStore(StoreId.StoreId_Recharge, 0, p3))
 			{
-				_1?.Invoke();
+				p4?.Invoke();
 			}
 		}
 		else
 		{
-			StartUITask(_1, _1, _1, 0, _1);
+			StartUITask(p1, p2, p3, 0, p4);
 		}
 	}
 
-	public static void NotEnoughToPay(ItemType _1, CurrencyType _1, UIIntent _1, Action _1 = null)
+	public static void NotEnoughToPay(ItemType p1, CurrencyType p2, UIIntent p3, Action p4 = null)
 	{
-		if (_1 == CurrencyType.CurrencyType_Crystal || _1 == CurrencyType.CurrencyType_Gold)
+		if (p2 == CurrencyType.CurrencyType_Crystal || p2 == CurrencyType.CurrencyType_Gold)
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)_1);
-			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotEnoughToPay), ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey)), () =>
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)p2);
+			MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_NotEnoughToPay), ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey)), () =>
 			{
-				StartFromCurrency(_1, (int)_1, _1, _1);
+				StartFromCurrency(p1, (int)p2, p3, p4);
 			}, null);
 		}
 		else
 		{
-			StartUITask(_1, (int)_1, _1, 0, _1);
+			StartUITask(p1, (int)p2, p3, 0, p4);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -122,9 +122,9 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 		base.OnStop();
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			ItemType structParam = uIIntentCustom.GetStructParam<ItemType>("Type");
 			int structParam2 = uIIntentCustom.GetStructParam<int>("Id");
@@ -143,10 +143,10 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -187,7 +187,7 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 			m_mainCtrl.EventOnUseButtonClick += OnUseButtonClickCb;
 			m_mainCtrl.EventOnUseCommonMatClick += OnUserCommonMatClick;
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnTreasureBoxUseButtonClick);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnTreasureBoxUseButtonClick);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -201,7 +201,7 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 			m_mainCtrl.EventOnUseButtonClick -= OnUseButtonClickCb;
 			m_mainCtrl.EventOnUseCommonMatClick -= OnUserCommonMatClick;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnTreasureBoxUseButtonClick);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnTreasureBoxUseButtonClick);
 	}
 
 	protected override void UpdateView()
@@ -220,7 +220,7 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 
 	private void MainUIController_OnCloseCb()
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			if (ReturnToPrevAfterClose)
 			{
@@ -230,7 +230,7 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 		});
 	}
 
-	private void MainUIController_OnGotoButtonClick(GetPathData _1)
+	private void MainUIController_OnGotoButtonClick(GetPathData p1)
 	{
 		if (m_jumpCallBack != null)
 		{
@@ -238,7 +238,7 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 		}
 		UIIntentReturnable uIIntentReturnable = m_currIntent as UIIntentReturnable;
 		UIIntent uIIntent = uIIntentReturnable?.PrevTaskIntent;
-		if (_1.PathType == GetPathType.GetPathType_Store && _1.P1 < 0)
+		if (p1.PathType == GetPathType.GetPathType_Store && p1.P1 < 0)
 		{
 			uIIntent = uIIntentReturnable;
 		}
@@ -246,60 +246,60 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 		{
 			UIManager.Instance.PauseUITask(uIIntent.TargetTaskName);
 		}
-		if (ItemApproachExtension.StartUITaskByItemApproachData(_1, uIIntent, m_itemGetApproachData))
+		if (ItemApproachExtension.StartUITaskByItemApproachData(p1, uIIntent, m_itemGetApproachData))
 		{
 			Pause();
 		}
 	}
 
-	private void OnSweepButtonClickCb(GetPathData _1)
+	private void OnSweepButtonClickCb(GetPathData p1)
 	{
-		ItemApproachExtension.StartApproachSweep(_1, m_itemGetApproachData, OnCloseSweepCb);
+		ItemApproachExtension.StartApproachSweep(p1, m_itemGetApproachData, OnCloseSweepCb);
 	}
 
-	private void OnUseButtonClickCb(BagItem _1)
+	private void OnUseButtonClickCb(BagItem p1)
 	{
-		if (UIUtility.GetItemFunType(_1.m_itemId, _1.m_type) == ItemFunType.ItemFunType_SelfTreasureBox)
+		if (UIUtility.GetItemFunType(p1.m_itemId, p1.m_type) == ItemFunType.ItemFunType_SelfTreasureBox)
 		{
-			ItemInfo itemInfo = ConfigDataLoader.Instance.GetConfigDataTreasureBoxItemInfo(_1.m_itemId)?.Items.Find((ItemInfo itemInfo2) => itemInfo2.ItemId == m_itemGetApproachData.NeedItemId);
+			ItemInfo itemInfo = ConfigDataLoader.Instance.GetConfigDataTreasureBoxItemInfo(p1.m_itemId)?.Items.Find((ItemInfo itemInfo2) => itemInfo2.ItemId == m_itemGetApproachData.NeedItemId);
 			Action actionOnBagGiftTaskPause = () =>
 			{
-				if (!m_defultNeedCount && m_itemGetApproachData.NeedCount <= GameStaticVar.gamePlayer._0024rtd(m_itemGetApproachData.NeedItemType, m_itemGetApproachData.NeedItemId))
+				if (!m_defultNeedCount && m_itemGetApproachData.NeedCount <= GameStaticVar.gamePlayer._0024tud(m_itemGetApproachData.NeedItemType, m_itemGetApproachData.NeedItemId))
 				{
 					Pause();
 				}
 			};
-			if (_1.m_count > 1)
+			if (p1.m_count > 1)
 			{
 				int num = 1;
 				if (itemInfo != null)
 				{
-					int num2 = Mathf.Max(0, m_itemGetApproachData.NeedCount - GameStaticVar.gamePlayer._0024rtd(m_itemGetApproachData.NeedItemType, m_itemGetApproachData.NeedItemId));
+					int num2 = Mathf.Max(0, m_itemGetApproachData.NeedCount - GameStaticVar.gamePlayer._0024tud(m_itemGetApproachData.NeedItemType, m_itemGetApproachData.NeedItemId));
 					num = num2 / itemInfo.Count;
 					if (num2 % itemInfo.Count != 0)
 					{
 						num++;
 					}
 				}
-				CommonSelectItemCountUITask.StartUITask(_1.m_count, (int num3) =>
+				CommonSelectItemCountUITask.StartUITask(p1.m_count, (int p2) =>
 				{
-					BagGiftUITask.StartUITask(_1, null, BagGiftUITask.ItemUseType.Bag, null, 0, num3, m_itemGetApproachData.NeedItemId, actionOnBagGiftTaskPause);
+					BagGiftUITask.StartUITask(p1, null, BagGiftUITask.ItemUseType.Bag, null, 0, p2, m_itemGetApproachData.NeedItemId, actionOnBagGiftTaskPause);
 				}, num);
 			}
 			else
 			{
-				BagGiftUITask.StartUITask(_1, null, BagGiftUITask.ItemUseType.Bag, null, 0, 1, m_itemGetApproachData.NeedItemId, actionOnBagGiftTaskPause);
+				BagGiftUITask.StartUITask(p1, null, BagGiftUITask.ItemUseType.Bag, null, 0, 1, m_itemGetApproachData.NeedItemId, actionOnBagGiftTaskPause);
 			}
 		}
 		else
 		{
-			BagSkinGiftUITask.StartUITask(_1);
+			BagSkinGiftUITask.StartUITask(p1);
 		}
 	}
 
-	private void OnUserCommonMatClick(GetPathData _1)
+	private void OnUserCommonMatClick(GetPathData p1)
 	{
-		int iD = _1.ID;
+		int iD = p1.ID;
 		ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataExchangeStoreItemInfo(iD);
 		if (configDataExchangeStoreItemInfo == null)
 		{
@@ -312,9 +312,9 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 			Debug.LogError("in SetCommonMat , get item error !");
 			return;
 		}
-		int num = m_itemGetApproachData.NeedCount - GameStaticVar.gamePlayer._0024rtd(m_itemGetApproachData.NeedItemType, m_itemGetApproachData.NeedItemId);
+		int num = m_itemGetApproachData.NeedCount - GameStaticVar.gamePlayer._0024tud(m_itemGetApproachData.NeedItemType, m_itemGetApproachData.NeedItemId);
 		num = ((num > 0) ? num : m_itemGetApproachData.NeedCount);
-		int num2 = GameStaticVar.gamePlayer._0024rtd(itemInfo.ItemType, itemInfo.ItemId);
+		int num2 = GameStaticVar.gamePlayer._0024tud(itemInfo.ItemType, itemInfo.ItemId);
 		if (num > num2)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeTip7);
@@ -329,7 +329,7 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 				{
 					ShowRewardUITask.StartUITask(activityItemExchangeNetTask2.m_bagItems);
 					Stop();
-					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 				}
 				else
 				{
@@ -356,10 +356,10 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 		}
 	}
 
-	private List<BagItem> GetTreasureBoxListContainCurItem(ItemType _1, int _1)
+	private List<BagItem> GetTreasureBoxListContainCurItem(ItemType p1, int p2)
 	{
 		m_tmpResultList.Clear();
-		foreach (BagItem item in m_playerContext.GamePlayer._0024LhD<BagItem>(ItemFunType.ItemFunType_SelfTreasureBox))
+		foreach (BagItem item in m_playerContext.GamePlayer._0024NiD<BagItem>(ItemFunType.ItemFunType_SelfTreasureBox))
 		{
 			ConfigDataTreasureBoxItemInfo configDataTreasureBoxItemInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataTreasureBoxItemInfo(item.m_itemId);
 			if (configDataTreasureBoxItemInfo == null)
@@ -368,7 +368,7 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 			}
 			foreach (ItemInfo item2 in configDataTreasureBoxItemInfo.Items)
 			{
-				if (item2.ItemType == _1 && item2.ItemId == _1)
+				if (item2.ItemType == p1 && item2.ItemId == p2)
 				{
 					m_tmpResultList.Add(item);
 				}
@@ -378,8 +378,8 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 		return m_tmpResultList;
 	}
 
-	private int TreasureBoxListComparer(BagItem _1, BagItem _1)
+	private int TreasureBoxListComparer(BagItem p1, BagItem p2)
 	{
-		return _1.m_itemId - _1.m_itemId;
+		return p1.m_itemId - p2.m_itemId;
 	}
 }

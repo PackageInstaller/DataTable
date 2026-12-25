@@ -50,15 +50,15 @@ public class ReinforceSkillDescInternalUIController : UIControllerBase
 	[AutoBind("./DescScrollView_New/Viewport/Content/DescItem", AutoBindAttribute.InitState.Inactive, true)]
 	private GameObject m_formatDescItemPrefab;
 
-	public void ShowSkillDesc(int _1, ISkill _1 = null)
+	public void ShowSkillDesc(int p1, ISkill p2 = null)
 	{
-		m_skillId = _1;
-		SkillUIInfo skillUIInfo = new SkillUIInfo(_1, SkillTypeEnum.PositiveSkill);
-		UnderscoreLinkText underscoreLinkText = (ShowFormatSkillDesc(skillUIInfo) ? null : m_skillDesc);
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, null, m_nameText, underscoreLinkText);
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, m_cdText, m_categoryText, m_skillRangeText, m_skillSelectRangeText);
-		gameObject.SetActiveSafely(_1: true);
-		UpdateSkillRangeInBattle(_1);
+		m_skillId = p1;
+		SkillUIInfo p3 = new SkillUIInfo(p1, SkillTypeEnum.PositiveSkill);
+		UnderscoreLinkText p4 = (ShowFormatSkillDesc(p3) ? null : m_skillDesc);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p3, null, m_nameText, p4);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p3, m_cdText, m_categoryText, m_skillRangeText, m_skillSelectRangeText);
+		gameObject.SetActiveSafely(p2: true);
+		UpdateSkillRangeInBattle(p2);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -77,81 +77,81 @@ public class ReinforceSkillDescInternalUIController : UIControllerBase
 		}
 	}
 
-	private bool ShowFormatSkillDesc(SkillUIInfo _1)
+	private bool ShowFormatSkillDesc(SkillUIInfo p1)
 	{
-		m_formatDescScrollView.SetActiveSafely(_1: false);
-		m_descScrollView.SetActiveSafely(_1: false);
-		if (m_formatDescCtrl == null || _1 == null)
+		m_formatDescScrollView.SetActiveSafely(p2: false);
+		m_descScrollView.SetActiveSafely(p2: false);
+		if (m_formatDescCtrl == null || p1 == null)
 		{
-			m_descScrollView.SetActiveSafely(_1: true);
+			m_descScrollView.SetActiveSafely(p2: true);
 			return false;
 		}
-		if (!m_formatDescCtrl.ShowFormatDesc(_1.m_desc, _1.m_skillType))
+		if (!m_formatDescCtrl.ShowFormatDesc(p1.m_desc, p1.m_skillType))
 		{
-			m_descScrollView.SetActiveSafely(_1: true);
+			m_descScrollView.SetActiveSafely(p2: true);
 			return false;
 		}
-		m_formatDescScrollView.SetActiveSafely(_1: true);
+		m_formatDescScrollView.SetActiveSafely(p2: true);
 		return true;
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("skill") && EventOnLinkCb != null)
+		if (p1.Equals("skill") && EventOnLinkCb != null)
 		{
-			EventOnLinkCb(_1);
+			EventOnLinkCb(p2);
 		}
-		else if (_1.Equals("buff") && EventOnBufLinkCb != null)
+		else if (p1.Equals("buff") && EventOnBufLinkCb != null)
 		{
-			EventOnBufLinkCb(_1);
+			EventOnBufLinkCb(p2);
 		}
 	}
 
-	private void UpdateSkillRangeInBattle(ISkill _1)
+	private void UpdateSkillRangeInBattle(ISkill p1)
 	{
-		if (!(_1 is ActorSkillBase actorSkillBase))
+		if (!(p1 is ActorSkillBase actorSkillBase))
 		{
 			return;
 		}
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024XsC());
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1._0024wtC());
 		SkillFormType skillFormType = configDataSkillInfo.GridSelectFormType;
 		SkillFormType skillFormType2 = configDataSkillInfo.CastAreaFormType;
-		Color color = m_skillSelectRangeText.color;
-		Color color2 = m_skillRangeText.color;
-		SkillFormType skillFormType3 = actorSkillBase._0024dEA();
+		Color p2 = m_skillSelectRangeText.color;
+		Color p3 = m_skillRangeText.color;
+		SkillFormType skillFormType3 = actorSkillBase._0024HEA();
 		if (skillFormType != skillFormType3)
 		{
 			if (skillFormType3 > skillFormType)
 			{
-				color = Color.green;
+				p2 = Color.green;
 			}
 			else if (skillFormType3 < skillFormType)
 			{
-				color = Color.red;
+				p2 = Color.red;
 			}
 			skillFormType = skillFormType3;
 		}
-		if (!actorSkillBase._0024ACA())
+		if (!actorSkillBase._0024FCA())
 		{
-			int num = (int)(long)actorSkillBase._0024qdA();
+			int num = (int)(long)actorSkillBase._0024vdA();
 			SkillFormType effectFormByAdditionalRange = SkillRangeInfoHelper.GetEffectFormByAdditionalRange(skillFormType2, num);
 			if (skillFormType2 != effectFormByAdditionalRange)
 			{
 				if (num > 0)
 				{
-					color2 = Color.green;
+					p3 = Color.green;
 				}
 				else if (num < 0)
 				{
-					color2 = Color.red;
+					p3 = Color.red;
 				}
 				skillFormType2 = effectFormByAdditionalRange;
 			}
 		}
-		UpdateSkillRangeInfo(skillFormType, color, skillFormType2, color2, _1: false);
+		UpdateSkillRangeInfo(skillFormType, p2, skillFormType2, p3, p5: false);
 	}
 
-	private void UpdateSkillRangeInfo(SkillFormType _1, Color _1, SkillFormType _1, Color _1, bool _1)
+	private void UpdateSkillRangeInfo(SkillFormType p1, Color p2, SkillFormType p3, Color p4, bool p5)
 	{
 		m_skillSelectRangeText.text = "-";
 		m_skillRangeText.text = "-";
@@ -160,21 +160,21 @@ public class ReinforceSkillDescInternalUIController : UIControllerBase
 		bool flag2 = false;
 		foreach (KeyValuePair<int, ConfigDataSkillRangeInfo> item in allConfigDataSkillRangeInfo)
 		{
-			if (!flag && item.Value.SrcSkillFromType == _1)
+			if (!flag && item.Value.SrcSkillFromType == p1)
 			{
 				flag = true;
-				string text = (_1 ? item.Value.BossSkillSelectRangeStrKey : item.Value.SkillSelectRangeStrKey);
-				m_skillSelectRangeText.text = UIUtility.AddColorTag(ConfigDataUtils._0024MGb(text), _1);
+				string p6 = (p5 ? item.Value.BossSkillSelectRangeStrKey : item.Value.SkillSelectRangeStrKey);
+				m_skillSelectRangeText.text = UIUtility.AddColorTag(ConfigDataUtils._0024Shb(p6), p2);
 				if (flag2)
 				{
 					break;
 				}
 			}
-			if (!flag2 && item.Value.SrcSkillFromType == _1)
+			if (!flag2 && item.Value.SrcSkillFromType == p3)
 			{
 				flag2 = true;
-				string text2 = (_1 ? item.Value.BossSkillEffectRangeStrKey : item.Value.SkillEffectRangeStrKey);
-				m_skillRangeText.text = UIUtility.AddColorTag(ConfigDataUtils._0024MGb(text2), _1);
+				string p7 = (p5 ? item.Value.BossSkillEffectRangeStrKey : item.Value.SkillEffectRangeStrKey);
+				m_skillRangeText.text = UIUtility.AddColorTag(ConfigDataUtils._0024Shb(p7), p4);
 				if (flag)
 				{
 					break;

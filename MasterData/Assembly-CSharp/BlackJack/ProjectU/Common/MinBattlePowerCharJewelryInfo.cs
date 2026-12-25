@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class MinBattlePowerCharJewelryInfo
 {
 	[CompilerGenerated]
-	private int _0024SjA;
+	private int _0024KJA;
 
 	[CompilerGenerated]
-	private long _0024tjA;
+	private long _0024lJA;
 
 	public int MinBattlePowerChar
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024SjA;
+			return _0024KJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SjA = value;
+			_0024KJA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class MinBattlePowerCharJewelryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tjA;
+			return _0024lJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tjA = value;
+			_0024lJA = value;
 		}
 	}
 
@@ -44,9 +44,9 @@ public class MinBattlePowerCharJewelryInfo
 		JewelryInstanceIdOfMinBattlePowerChar = 0L;
 	}
 
-	public MinBattlePowerCharJewelryInfo(int _1, long _1)
+	public MinBattlePowerCharJewelryInfo(int p1, long p2)
 	{
-		MinBattlePowerChar = _1;
-		JewelryInstanceIdOfMinBattlePowerChar = _1;
+		MinBattlePowerChar = p1;
+		JewelryInstanceIdOfMinBattlePowerChar = p2;
 	}
 }

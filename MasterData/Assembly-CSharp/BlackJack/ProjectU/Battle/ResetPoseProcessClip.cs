@@ -7,7 +7,7 @@ public class ResetPoseProcessClip : ActionProcessClip
 	protected override void OnStartClip()
 	{
 		ActionProcessResetPose actionProcessResetPose = m_actionProcess as ActionProcessResetPose;
-		BattleHelper._0024FUb(actionProcessResetPose.m_owner._0024AFC(), actionProcessResetPose.Location, !isInstant);
+		BattleHelper._0024nvb(actionProcessResetPose.m_owner._0024wgC(), actionProcessResetPose.Location, !isInstant);
 		End();
 	}
 }

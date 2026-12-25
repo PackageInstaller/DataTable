@@ -104,7 +104,7 @@ internal class GamePlotEntranceUIController : UIControllerBase
 				Transform child2 = child.GetChild(num2);
 				if (child2.name.StartsWith("StoryItem"))
 				{
-					GamePlotSubEntranceUIControllerBase gamePlotSubEntranceUIControllerBase = PrefabControllerBase.AddControllerToGameObject(child2.gameObject, "./", new TypeDNName(type.FullName), type.Name, null, _1: true) as GamePlotSubEntranceUIControllerBase;
+					GamePlotSubEntranceUIControllerBase gamePlotSubEntranceUIControllerBase = PrefabControllerBase.AddControllerToGameObject(child2.gameObject, "./", new TypeDNName(type.FullName), type.Name, null, p6: true) as GamePlotSubEntranceUIControllerBase;
 					if (gamePlotSubEntranceUIControllerBase != null)
 					{
 						gamePlotSubEntranceUIControllerBase.ActionOnSubEntryClick = OnSubEntryClicked;
@@ -130,94 +130,94 @@ internal class GamePlotEntranceUIController : UIControllerBase
 		}
 	}
 
-	public void ShowUI(int _1 = 0)
+	public void ShowUI(int p1 = 0)
 	{
-		CurrentEntryTabIdx = _1;
-		FillTabEntryInfo(_1);
-		UpdateTabState(_1);
+		CurrentEntryTabIdx = p1;
+		FillTabEntryInfo(p1);
+		UpdateTabState(p1);
 	}
 
-	public UIProcess CreateProcess(bool _1)
+	public UIProcess CreateProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void UpdateProgress()
 	{
-		m_subEntranceCtrls.get_Item(CurrentEntryTabIdx).ForEach((GamePlotSubEntranceUIControllerBase gamePlotSubEntranceUIControllerBase) =>
+		m_subEntranceCtrls.get_Item(CurrentEntryTabIdx).ForEach((GamePlotSubEntranceUIControllerBase p1) =>
 		{
-			gamePlotSubEntranceUIControllerBase.UpdateProgress();
+			p1.UpdateProgress();
 		});
 	}
 
-	private void FillTabEntryInfo(int _1)
+	private void FillTabEntryInfo(int p1)
 	{
 		for (int i = 0; i < m_subEntranceRoots.Count; i++)
 		{
-			m_subEntranceRoots.get_Item(i).gameObject.SetActive(i == _1);
+			m_subEntranceRoots.get_Item(i).gameObject.SetActive(i == p1);
 		}
-		int tabCatalogInfoIdByTabIdx = GamePlotUtil.GetTabCatalogInfoIdByTabIdx(_1);
+		int tabCatalogInfoIdByTabIdx = GamePlotUtil.GetTabCatalogInfoIdByTabIdx(p1);
 		ConfigDataStorySumEntryInfo configDataStorySumEntryInfo = ConfigDataLoader.Instance.GetConfigDataStorySumEntryInfo(tabCatalogInfoIdByTabIdx);
-		if (configDataStorySumEntryInfo == null || !m_subEntranceCtrls.ContainsKey(_1))
+		if (configDataStorySumEntryInfo == null || !m_subEntranceCtrls.ContainsKey(p1))
 		{
 			return;
 		}
-		for (int j = 0; j < m_subEntranceCtrls.get_Item(_1).Count; j++)
+		for (int j = 0; j < m_subEntranceCtrls.get_Item(p1).Count; j++)
 		{
 			if (j >= configDataStorySumEntryInfo.DirIds.Count)
 			{
-				m_subEntranceCtrls.get_Item(_1).get_Item(j).SetActive(_1: false);
+				m_subEntranceCtrls.get_Item(p1).get_Item(j).SetActive(p1: false);
 				continue;
 			}
 			int num = configDataStorySumEntryInfo.DirIds.get_Item(j);
-			m_subEntranceCtrls.get_Item(_1).get_Item(j).FillEntryInfo(num);
-			RedPointComponent redPoint = m_subEntranceCtrls.get_Item(_1).get_Item(j).m_redPoint;
+			m_subEntranceCtrls.get_Item(p1).get_Item(j).FillEntryInfo(num);
+			RedPointComponent redPoint = m_subEntranceCtrls.get_Item(p1).get_Item(j).m_redPoint;
 			if (redPoint != null)
 			{
-				redPoint._0024hpb(0, tabCatalogInfoIdByTabIdx, _1: false);
-				redPoint._0024hpb(1, num, _1: false);
-				redPoint._0024Fpb();
+				redPoint._0024OPb(0, tabCatalogInfoIdByTabIdx, p3: false);
+				redPoint._0024OPb(1, num, p3: false);
+				redPoint._0024nPb();
 			}
 		}
 		m_subEntryState.SetToUIStateExtra("Show");
 	}
 
-	private void OnSubEntryClicked(int _1)
+	private void OnSubEntryClicked(int p1)
 	{
-		ActionOnSubEntryClick?.Invoke(_1);
+		ActionOnSubEntryClick?.Invoke(p1);
 	}
 
-	private void OnEntryTabClicked(int _1)
+	private void OnEntryTabClicked(int p1)
 	{
-		CurrentEntryTabIdx = _1;
-		UpdateTabState(_1);
-		FillTabEntryInfo(_1);
-		ActionOnEntryTabClick?.Invoke(_1);
+		CurrentEntryTabIdx = p1;
+		UpdateTabState(p1);
+		FillTabEntryInfo(p1);
+		ActionOnEntryTabClick?.Invoke(p1);
 	}
 
-	private void UpdateTabState(int _1)
+	private void UpdateTabState(int p1)
 	{
 		_ = string.Empty;
-		TabStateNameDict.TryGetValue(_1, out var value);
+		TabStateNameDict.TryGetValue(p1, out var value);
 		string text = "Select_" + value;
 		string text2 = "UnSelect_" + value;
 		for (int i = 0; i < m_tabBtnStates.Count; i++)
 		{
-			m_tabBtnStates.get_Item(i).SetToUIStateExtra((i == _1) ? text : text2);
+			m_tabBtnStates.get_Item(i).SetToUIStateExtra((i == p1) ? text : text2);
 			RedPointComponent component = m_levelListToggleGroup.GetChild(i).GetComponent<RedPointComponent>();
 			if (component != null)
 			{
 				int tabCatalogInfoIdByTabIdx = GamePlotUtil.GetTabCatalogInfoIdByTabIdx(i);
-				component._0024hpb(0, tabCatalogInfoIdByTabIdx);
-				component._0024Fpb();
+				component._0024OPb(0, tabCatalogInfoIdByTabIdx);
+				component._0024nPb();
 			}
 		}
-		if (_1 < BgStates.Count)
+		if (p1 < BgStates.Count)
 		{
-			m_bgState.SetToUIStateExtra(BgStates.get_Item(_1));
+			m_bgState.SetToUIStateExtra(BgStates.get_Item(p1));
 		}
-		m_titleState.SetToUIStateExtra((_1 + 1).ToString());
+		m_titleState.SetToUIStateExtra((p1 + 1).ToString());
 	}
 
 	private void OnExplainButtonClick()

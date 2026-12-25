@@ -8,7 +8,7 @@ public class GetKillExpProcessClip : ActionProcessClip
 	protected override void OnStartClip()
 	{
 		base.OnStartClip();
-		if (!(m_actionProcess is ActionProcessGetKillExp actionProcessGetKillExp) || isInstant)
+		if (!(m_actionProcess is ActionProcessGetKillExp p) || isInstant)
 		{
 			End();
 			return;
@@ -19,7 +19,7 @@ public class GetKillExpProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		uITask.PlayCtriditionalStyleAni(actionProcessGetKillExp, null);
+		uITask.PlayCtriditionalStyleAni(p, null);
 		End();
 	}
 }

@@ -10,7 +10,7 @@ public class ExpInstanceGroupInfo : UnchartedGroupInfo
 
 	public override int id => 0;
 
-	public override string name => ConfigDataUtils._0024nGb(StringTableId.StringTableId_ExpInstanceTitle);
+	public override string name => ConfigDataUtils._0024thb(StringTableId.StringTableId_ExpInstanceTitle);
 
 	public override bool canTeamWork => true;
 

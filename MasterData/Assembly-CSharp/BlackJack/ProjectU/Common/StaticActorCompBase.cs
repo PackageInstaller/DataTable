@@ -6,25 +6,25 @@ public abstract class StaticActorCompBase : CommonActorCompBase
 
 	protected readonly IGamePlayerActorEnv m_env;
 
-	protected StaticActorCompBase(IStaticActorCompOwner _1)
-		: base(_1)
+	protected StaticActorCompBase(IStaticActorCompOwner p1)
+		: base(p1)
 	{
-		m_owner = _1;
-		m_env = m_owner._0024vNd();
+		m_owner = p1;
+		m_env = m_owner._0024xOd();
 	}
 
-	protected void _0024Wrb(string _1, params object[] _1)
+	protected void _0024esb(string p1, params object[] p2)
 	{
-		m_owner._0024VNd()._0024wNd(_1, _1);
+		m_owner._0024XOd()._0024yOd(p1, p2);
 	}
 
-	protected void _0024xrb(string _1, params object[] _1)
+	protected void _0024Esb(string p1, params object[] p2)
 	{
-		m_owner._0024VNd()._0024WNd(_1, _1);
+		m_owner._0024XOd()._0024YOd(p1, p2);
 	}
 
-	protected void _0024Xrb(string _1, params object[] _1)
+	protected void _0024fsb(string p1, params object[] p2)
 	{
-		m_owner._0024VNd()._0024xNd(_1, _1);
+		m_owner._0024XOd()._0024zOd(p1, p2);
 	}
 }

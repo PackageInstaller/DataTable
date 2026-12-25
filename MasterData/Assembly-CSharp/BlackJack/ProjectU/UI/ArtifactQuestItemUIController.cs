@@ -43,11 +43,11 @@ public class ArtifactQuestItemUIController : UIControllerBase
 
 	public event Action<LBStaticActorProcessingAchievement> EventOnReward;
 
-	public void ShowItem(ConfigDataCharacterAchievementInfo _1, LBStaticActorProcessingAchievement _1, bool _1)
+	public void ShowItem(ConfigDataCharacterAchievementInfo p1, LBStaticActorProcessingAchievement p2, bool p3)
 	{
-		AchievementInfoConf = _1;
-		ActorProcessingAchievement = _1;
-		IsFirst = _1;
+		AchievementInfoConf = p1;
+		ActorProcessingAchievement = p2;
+		IsFirst = p3;
 		ShowInternalItem();
 	}
 
@@ -60,50 +60,50 @@ public class ArtifactQuestItemUIController : UIControllerBase
 
 	private void ShowInternalItem()
 	{
-		m_descText.text = ConfigDataUtils._0024MGb(AchievementInfoConf.AchieveDescStrKey);
-		m_confirmButton.SetActiveSafely(_1: false);
-		m_rewardButton.SetActiveSafely(_1: false);
-		bool flag = false;
-		bool flag2;
+		m_descText.text = ConfigDataUtils._0024Shb(AchievementInfoConf.AchieveDescStrKey);
+		m_confirmButton.SetActiveSafely(p2: false);
+		m_rewardButton.SetActiveSafely(p2: false);
+		bool p = false;
+		bool p2;
 		if (ActorProcessingAchievement == null)
 		{
-			m_panelState.SetToUIStateExtra("Gray", true);
-			flag2 = false;
+			m_panelState.SetToUIStateExtra("Gray", p2: true);
+			p2 = false;
 		}
 		else
 		{
-			m_panelState.SetToUIStateExtra("Normal", true);
-			CharacterAchievementCompleteType completeType = ActorProcessingAchievement._0024CKd().CompleteType;
-			bool flag3 = true;
-			if (ActorProcessingAchievement._0024EKd())
+			m_panelState.SetToUIStateExtra("Normal", p2: true);
+			CharacterAchievementCompleteType completeType = ActorProcessingAchievement._0024ELd().CompleteType;
+			bool p3 = true;
+			if (ActorProcessingAchievement._0024GLd())
 			{
-				flag3 = false;
+				p3 = false;
 			}
-			else if (ActorProcessingAchievement._0024CKd().GoToFunction == GameFunctionType.GameFunctionType_None && completeType != CharacterAchievementCompleteType.CharacterAchievementCompleteType_DivineWeaponBattlerComplete && completeType != CharacterAchievementCompleteType.CharacterAchievementCompleteType_DivineWeaponDialogComplete)
+			else if (ActorProcessingAchievement._0024ELd().GoToFunction == GameFunctionType.GameFunctionType_None && completeType != CharacterAchievementCompleteType.CharacterAchievementCompleteType_DivineWeaponBattlerComplete && completeType != CharacterAchievementCompleteType.CharacterAchievementCompleteType_DivineWeaponDialogComplete)
 			{
-				flag3 = false;
+				p3 = false;
 			}
-			m_confirmButton.SetActiveSafely(flag3);
-			bool flag4 = ActorProcessingAchievement._0024CKd().DropReward != 0 && ActorProcessingAchievement._0024EKd() && !ActorProcessingAchievement._0024fKd();
-			m_rewardButton.SetActiveSafely(flag4);
-			flag2 = true;
-			flag = ActorProcessingAchievement._0024EKd();
+			m_confirmButton.SetActiveSafely(p3);
+			bool p4 = ActorProcessingAchievement._0024ELd().DropReward != 0 && ActorProcessingAchievement._0024GLd() && !ActorProcessingAchievement._0024hLd();
+			m_rewardButton.SetActiveSafely(p4);
+			p2 = true;
+			p = ActorProcessingAchievement._0024GLd();
 		}
 		m_item.SetActiveSafely(!IsFirst);
 		m_item2.SetActiveSafely(IsFirst);
-		CommonUIStateController commonUIStateController = (IsFirst ? m_item2 : m_item);
-		SetItemState(commonUIStateController, flag2, flag);
+		CommonUIStateController p5 = (IsFirst ? m_item2 : m_item);
+		SetItemState(p5, p2, p);
 	}
 
-	private void SetItemState(CommonUIStateController _1, bool _1, bool _1)
+	private void SetItemState(CommonUIStateController p1, bool p2, bool p3)
 	{
-		if (!_1)
+		if (!p2)
 		{
-			_1.SetToUIStateExtra("Gray");
+			p1.SetToUIStateExtra("Gray");
 		}
 		else
 		{
-			_1.SetToUIStateExtra(_1 ? "Normal" : "Light");
+			p1.SetToUIStateExtra(p3 ? "Normal" : "Light");
 		}
 	}
 

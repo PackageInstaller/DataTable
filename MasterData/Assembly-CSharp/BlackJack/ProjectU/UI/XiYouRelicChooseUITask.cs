@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XiYouRelicChooseUITask(string _1) : UITask(typeof(XiYouRelicChooseUITask).Name)
+public class XiYouRelicChooseUITask(string p1) : UITask(typeof(XiYouRelicChooseUITask).Name)
 {
 	private XiYouRelicChooseUIController m_mainCtrl;
 
@@ -55,24 +55,24 @@ public class XiYouRelicChooseUITask(string _1) : UITask(typeof(XiYouRelicChooseU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, List<int> _1, int _1, Action<List<int>, bool> _1, bool _1 = true, Action _1 = null)
+	public static void StartUITask(UIIntent p1, List<int> p2, int p3, Action<List<int>, bool> p4, bool p5 = true, Action p6 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouRelicChooseUITask).Name);
-		uIIntentReturnable.SetParam("ParamKeyRelicIdList", _1);
-		uIIntentReturnable.SetParam("ParamKeyChooseCount", _1);
-		uIIntentReturnable.SetParam("ParamKeyCanSkip", _1);
-		uIIntentReturnable.SetParam("ParamKeyCallBack", _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(XiYouRelicChooseUITask).Name);
+		uIIntentReturnable.SetParam("ParamKeyRelicIdList", p2);
+		uIIntentReturnable.SetParam("ParamKeyChooseCount", p3);
+		uIIntentReturnable.SetParam("ParamKeyCanSkip", p5);
+		uIIntentReturnable.SetParam("ParamKeyCallBack", p4);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p6);
 	}
 
-	public static void StartUITask(UIIntent _1, List<XiyouRelicInfo> _1, int _1, Action<List<int>, bool> _1, bool _1 = true, Action _1 = null)
+	public static void StartUITask(UIIntent p1, List<XiyouRelicInfo> p2, int p3, Action<List<int>, bool> p4, bool p5 = true, Action p6 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouRelicChooseUITask).Name);
-		uIIntentReturnable.SetParam("ParamKeyRelicInfoList", _1);
-		uIIntentReturnable.SetParam("ParamKeyChooseCount", _1);
-		uIIntentReturnable.SetParam("ParamKeyCanSkip", _1);
-		uIIntentReturnable.SetParam("ParamKeyCallBack", _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(XiYouRelicChooseUITask).Name);
+		uIIntentReturnable.SetParam("ParamKeyRelicInfoList", p2);
+		uIIntentReturnable.SetParam("ParamKeyChooseCount", p3);
+		uIIntentReturnable.SetParam("ParamKeyCanSkip", p5);
+		uIIntentReturnable.SetParam("ParamKeyCallBack", p4);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p6);
 	}
 
 	protected override void InitAllUIControllers()
@@ -89,7 +89,7 @@ public class XiYouRelicChooseUITask(string _1) : UITask(typeof(XiYouRelicChooseU
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.ClearCache();
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		if (m_relicIdList != null)
 		{
@@ -101,21 +101,21 @@ public class XiYouRelicChooseUITask(string _1) : UITask(typeof(XiYouRelicChooseU
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnStart(_1, _1);
+		InitFromIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnResume(_1, _1);
+		InitFromIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_relicIdList = uIIntentCustom.GetClassParam<List<int>>("ParamKeyRelicIdList");
 			m_relicInfoList = uIIntentCustom.GetClassParam<List<XiyouRelicInfo>>("ParamKeyRelicInfoList");
@@ -125,30 +125,30 @@ public class XiYouRelicChooseUITask(string _1) : UITask(typeof(XiYouRelicChooseU
 		}
 	}
 
-	private void OnClickClose(UIControllerBase _1)
+	private void OnClickClose(UIControllerBase p1)
 	{
-		ConfirmAndClose(null, _1: false);
+		ConfirmAndClose(null, p2: false);
 	}
 
-	private void OnClickSkip(UIControllerBase _1)
+	private void OnClickSkip(UIControllerBase p1)
 	{
 		m_mainCtrl.ChooseIndexList.Clear();
-		ConfirmAndClose(m_mainCtrl.ChooseIndexList, _1: true);
+		ConfirmAndClose(m_mainCtrl.ChooseIndexList, p2: true);
 	}
 
-	private void OnClickConfirm(UIControllerBase _1)
+	private void OnClickConfirm(UIControllerBase p1)
 	{
-		ConfirmAndClose(m_mainCtrl.ChooseIndexList, _1: false);
+		ConfirmAndClose(m_mainCtrl.ChooseIndexList, p2: false);
 	}
 
-	private void ConfirmAndClose(List<int> _1, bool _1)
+	private void ConfirmAndClose(List<int> p1, bool p2)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			Action<List<int>, bool> callBackAction = m_callBackAction;
 			m_callBackAction = null;
-			callBackAction?.Invoke(_1, _1);
+			callBackAction?.Invoke(p1, p2);
 			ReturnPrevUITask();
 		});
 	}

@@ -29,15 +29,15 @@ public class BattleSceneEffectManager : Singleton<BattleSceneEffectManager>
 
 	protected override void Init()
 	{
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.CombatFlow_OnMoveSectionBegin, ActorMoveBegin);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.CombatFlow_OnMoveSectionEnd, ActorMoveEnd);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.CombatFlow_OnMoveSectionBegin, ActorMoveBegin);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.CombatFlow_OnMoveSectionEnd, ActorMoveEnd);
 		base.Init();
 	}
 
 	protected override void UnInit()
 	{
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.CombatFlow_OnMoveSectionBegin, ActorMoveBegin);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.CombatFlow_OnMoveSectionEnd, ActorMoveEnd);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.CombatFlow_OnMoveSectionBegin, ActorMoveBegin);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.CombatFlow_OnMoveSectionEnd, ActorMoveEnd);
 		RemoveAllEffect();
 		RemoveAllChinEffectData();
 	}
@@ -64,17 +64,17 @@ public class BattleSceneEffectManager : Singleton<BattleSceneEffectManager>
 		UpdateChainEffect();
 	}
 
-	public bool IsSurvival(long _1)
+	public bool IsSurvival(long p1)
 	{
-		if (!m_effectDic.ContainsKey(_1))
+		if (!m_effectDic.ContainsKey(p1))
 		{
 			return false;
 		}
-		if (m_effectDic.get_Item(_1) == null || m_effectDic.get_Item(_1).Count == 0)
+		if (m_effectDic.get_Item(p1) == null || m_effectDic.get_Item(p1).Count == 0)
 		{
 			return false;
 		}
-		foreach (EffectInstanceInfo item in m_effectDic.get_Item(_1))
+		foreach (EffectInstanceInfo item in m_effectDic.get_Item(p1))
 		{
 			if (item.IsSurvival())
 			{
@@ -84,59 +84,59 @@ public class BattleSceneEffectManager : Singleton<BattleSceneEffectManager>
 		return false;
 	}
 
-	public void ShowOrHideEffect(long _1, bool _1)
+	public void ShowOrHideEffect(long p1, bool p2)
 	{
-		if (!m_effectDic.TryGetValue(_1, out var value))
+		if (!m_effectDic.TryGetValue(p1, out var value))
 		{
-			Debug.LogError($"找不到effect efxInstanceId:{_1}");
+			Debug.LogError($"找不到effect efxInstanceId:{p1}");
 			return;
 		}
 		MapType currentScene = Singleton<BattleSceneManager>.Instance.GetCurBattleSceneTask().m_currentScene;
 		foreach (EffectInstanceInfo item in value)
 		{
-			if (_1)
+			if (p2)
 			{
 				item.ShowOrHideEffectWithMapType(currentScene);
 			}
 			else
 			{
-				item.ShowOrHideEffect(_1: false, item.OwnerMap);
+				item.ShowOrHideEffect(p1: false, item.OwnerMap);
 			}
 		}
 	}
 
-	public long PlayEfx(EfxOptions _1)
+	public long PlayEfx(EfxOptions p1)
 	{
-		bool flag = !string.IsNullOrEmpty(_1.EfxPath);
-		bool flag2 = (flag ? Singleton<ParticleManager>.Instance._0024DOb(_1.EfxPath) : Singleton<ParticleManager>.Instance._0024dOb(_1.EfxId));
-		Transform transform = null;
-		if (!_1.OnlyLoop | flag2)
+		bool flag = !string.IsNullOrEmpty(p1.EfxPath);
+		bool flag2 = (flag ? Singleton<ParticleManager>.Instance._0024Jpb(p1.EfxPath) : Singleton<ParticleManager>.Instance._0024jpb(p1.EfxId));
+		Transform p2 = null;
+		if (!p1.OnlyLoop | flag2)
 		{
-			if (_1.ActorId > 0)
+			if (p1.ActorId > 0)
 			{
-				transform = ((!flag) ? Singleton<ParticleManager>.Instance._0024yob(_1) : Singleton<ParticleManager>.Instance._0024Yob(_1));
+				p2 = ((!flag) ? Singleton<ParticleManager>.Instance._0024epb(p1) : Singleton<ParticleManager>.Instance._0024Epb(p1));
 			}
 			else
 			{
-				transform = ((!flag) ? Singleton<ParticleManager>.Instance._0024BOb(_1) : Singleton<ParticleManager>.Instance._0024cOb(_1));
+				p2 = ((!flag) ? Singleton<ParticleManager>.Instance._0024Hpb(p1) : Singleton<ParticleManager>.Instance._0024ipb(p1));
 			}
 		}
-		MapType mapType = ((_1.MapType != MapType.E_MAIN) ? _1.MapType : MapType.E_MAIN);
-		return AddEffect(_1.EffectInstanceId, transform, _1.ActorId, mapType, _1.IsDistortion);
+		MapType p3 = ((p1.MapType != MapType.E_MAIN) ? p1.MapType : MapType.E_MAIN);
+		return AddEffect(p1.EffectInstanceId, p2, p1.ActorId, p3, p1.IsDistortion);
 	}
 
-	public long Play4LoopEffect(Transform _1, MapType _1 = MapType.E_MAIN, Transform _1 = null, int _1 = 0, bool _1 = false)
+	public long Play4LoopEffect(Transform p1, MapType p2 = MapType.E_MAIN, Transform p3 = null, int p4 = 0, bool p5 = false)
 	{
-		Transform transform = Singleton<ParticleManager>.Instance._0024bOb(_1, Vector3.zero, _1);
-		return AddEffect(_1, transform, 0, _1, _1);
+		Transform p6 = Singleton<ParticleManager>.Instance._0024hpb(p1, Vector3.zero, p3);
+		return AddEffect(p4, p6, 0, p2, p5);
 	}
 
-	public void RemoveEffect(MapType _1)
+	public void RemoveEffect(MapType p1)
 	{
 		m_unusedEffectIdList.Clear();
 		foreach (KeyValuePair<long, List<EffectInstanceInfo>> item in m_effectDic)
 		{
-			if (item.Value.get_Item(0).OwnerMap == _1 && !m_unusedEffectIdList.Contains(item.Key))
+			if (item.Value.get_Item(0).OwnerMap == p1 && !m_unusedEffectIdList.Contains(item.Key))
 			{
 				m_unusedEffectIdList.Add(item.Key);
 			}
@@ -148,11 +148,11 @@ public class BattleSceneEffectManager : Singleton<BattleSceneEffectManager>
 		m_unusedEffectIdList.Clear();
 	}
 
-	public void RemoveEffect(long _1)
+	public void RemoveEffect(long p1)
 	{
-		if (m_effectDic.ContainsKey(_1))
+		if (m_effectDic.ContainsKey(p1))
 		{
-			foreach (EffectInstanceInfo item in m_effectDic.get_Item(_1))
+			foreach (EffectInstanceInfo item in m_effectDic.get_Item(p1))
 			{
 				if (item.Effect != null && item.IsDistortion)
 				{
@@ -160,11 +160,11 @@ public class BattleSceneEffectManager : Singleton<BattleSceneEffectManager>
 				}
 				item.Release();
 			}
-			m_effectDic.Remove(_1);
+			m_effectDic.Remove(p1);
 		}
-		if (m_chainEffectInstanceId.Contains(_1))
+		if (m_chainEffectInstanceId.Contains(p1))
 		{
-			m_chainEffectInstanceId.Remove(_1);
+			m_chainEffectInstanceId.Remove(p1);
 		}
 	}
 
@@ -182,61 +182,61 @@ public class BattleSceneEffectManager : Singleton<BattleSceneEffectManager>
 		m_effectDic.Clear();
 	}
 
-	public Transform GetEffect(long _1)
+	public Transform GetEffect(long p1)
 	{
-		if (m_effectDic.ContainsKey(_1) && m_effectDic.get_Item(_1).Count > 0)
+		if (m_effectDic.ContainsKey(p1) && m_effectDic.get_Item(p1).Count > 0)
 		{
-			return m_effectDic.get_Item(_1).get_Item(0).Effect;
+			return m_effectDic.get_Item(p1).get_Item(0).Effect;
 		}
 		return null;
 	}
 
-	public void ToggleSceneEffect(MapType _1)
+	public void ToggleSceneEffect(MapType p1)
 	{
-		m_currentMapType = _1;
+		m_currentMapType = p1;
 		foreach (KeyValuePair<long, List<EffectInstanceInfo>> item in m_effectDic)
 		{
 			foreach (EffectInstanceInfo item2 in item.Value)
 			{
-				item2.ShowOrHideEffectWithMapType(_1);
+				item2.ShowOrHideEffectWithMapType(p1);
 			}
 		}
 	}
 
-	public void ShowOrHideEffectWithActorId(int _1, bool _1, bool _1 = false)
+	public void ShowOrHideEffectWithActorId(int p1, bool p2, bool p3 = false)
 	{
 		foreach (List<EffectInstanceInfo> value in m_effectDic.Values)
 		{
 			foreach (EffectInstanceInfo item in value)
 			{
-				if (item.OwnerActorId == _1)
+				if (item.OwnerActorId == p1)
 				{
-					item.ShowOrHideEffect(_1, _1 ? item.OwnerMap : m_currentMapType);
+					item.ShowOrHideEffect(p2, p3 ? item.OwnerMap : m_currentMapType);
 				}
 			}
 		}
 	}
 
-	private long AddEffect(long _1, Transform _1, int _1, MapType _1, bool _1 = false, BattleLineData? _1 = null)
+	private long AddEffect(long p1, Transform p2, int p3, MapType p4, bool p5 = false, BattleLineData? p6 = null)
 	{
-		if (_1 == 0L)
+		if (p1 == 0L)
 		{
-			_1 = GetEffectInstanceId();
+			p1 = GetEffectInstanceId();
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			if (!m_effectDic.ContainsKey(_1))
+			if (!m_effectDic.ContainsKey(p1))
 			{
-				m_effectDic.Add(_1, new List<EffectInstanceInfo>());
+				m_effectDic.Add(p1, new List<EffectInstanceInfo>());
 			}
 			EffectInstanceInfo effectInstanceInfo = Singleton<ClassPoolManager>.Instance.Fetch<EffectInstanceInfo>();
-			effectInstanceInfo.Initialize(_1, _1, _1, _1, _1, _1);
-			m_effectDic.get_Item(_1).Add(effectInstanceInfo);
-			if (_1)
+			effectInstanceInfo.Initialize(p1, p2, p3, p4, p5, p6);
+			m_effectDic.get_Item(p1).Add(effectInstanceInfo);
+			if (p5)
 			{
-				MonoSingleton<BattleSceneCameraManager>.Instance.AddDistortionEffect(_1.gameObject);
+				MonoSingleton<BattleSceneCameraManager>.Instance.AddDistortionEffect(p2.gameObject);
 			}
-			return _1;
+			return p1;
 		}
 		return -1L;
 	}
@@ -246,14 +246,14 @@ public class BattleSceneEffectManager : Singleton<BattleSceneEffectManager>
 		return ++m_effectInstanceId;
 	}
 
-	public long PlayChainEffect(Transform _1, BattleLineData _1, int _1, MapType _1 = MapType.E_MAIN, Transform _1 = null, int _1 = 0)
+	public long PlayChainEffect(Transform p1, BattleLineData p2, int p3, MapType p4 = MapType.E_MAIN, Transform p5 = null, int p6 = 0)
 	{
-		Transform transform = Singleton<ParticleManager>.Instance._0024bOb(_1, m_chainEffectOffset, _1);
+		Transform transform = Singleton<ParticleManager>.Instance._0024hpb(p1, m_chainEffectOffset, p5);
 		BattleLineRender orAddComponent = transform.gameObject.GetOrAddComponent<BattleLineRender>();
-		m_tempLineVectors[0] = _1.m_from;
-		m_tempLineVectors[1] = _1.m_to;
+		m_tempLineVectors[0] = p2.m_from;
+		m_tempLineVectors[1] = p2.m_to;
 		orAddComponent.SetLinePositionDirect(m_tempLineVectors);
-		long num = AddEffect(_1, transform, _1, _1, _1: false, _1);
+		long num = AddEffect(p6, transform, p3, p4, p5: false, p2);
 		if (num > 0 && !m_chainEffectInstanceId.Contains(num))
 		{
 			m_chainEffectInstanceId.Add(num);
@@ -261,7 +261,7 @@ public class BattleSceneEffectManager : Singleton<BattleSceneEffectManager>
 		return num;
 	}
 
-	public void UpdateChainEffectById(int _1)
+	public void UpdateChainEffectById(int p1)
 	{
 		if (m_chainEffectInstanceId.Count == 0)
 		{
@@ -271,71 +271,71 @@ public class BattleSceneEffectManager : Singleton<BattleSceneEffectManager>
 		{
 			foreach (EffectInstanceInfo item2 in item.Value)
 			{
-				if (item2.BattleLineData.HasValue && (item2.BattleLineData.Value.m_fromId == _1 || item2.BattleLineData.Value.m_toId == _1))
+				if (item2.BattleLineData.HasValue && (item2.BattleLineData.Value.m_fromId == p1 || item2.BattleLineData.Value.m_toId == p1))
 				{
-					GetChainEffectData(_1, item2, out var _2, out var _3, out var _4);
-					if (!(_2 == null) && !(_3 == null) && !(_4 == null))
+					GetChainEffectData(p1, item2, out var p2, out var p3, out var p4);
+					if (!(p2 == null) && !(p3 == null) && !(p4 == null))
 					{
-						m_tempLineVectors[0] = _2.position;
-						m_tempLineVectors[1] = _3.position;
-						_4.SetLinePositionDirect(m_tempLineVectors);
+						m_tempLineVectors[0] = p2.position;
+						m_tempLineVectors[1] = p3.position;
+						p4.SetLinePositionDirect(m_tempLineVectors);
 					}
 				}
 			}
 		}
 	}
 
-	private void GetChainEffectData(int _1, EffectInstanceInfo _1, out Transform _1, out Transform _1, out BattleLineRender _1)
+	private void GetChainEffectData(int p1, EffectInstanceInfo p2, out Transform p3, out Transform p4, out BattleLineRender p5)
 	{
-		_1 = null;
-		_1 = null;
-		_1 = null;
-		if (_1.BattleLineData.HasValue && (_1.BattleLineData.Value.m_fromId == _1 || _1.BattleLineData.Value.m_toId == _1))
+		p3 = null;
+		p4 = null;
+		p5 = null;
+		if (p2.BattleLineData.HasValue && (p2.BattleLineData.Value.m_fromId == p1 || p2.BattleLineData.Value.m_toId == p1))
 		{
-			_1 = _1.Effect.gameObject.GetOrAddComponent<BattleLineRender>();
-			if (!(_1 == null))
+			p5 = p2.Effect.gameObject.GetOrAddComponent<BattleLineRender>();
+			if (!(p5 == null))
 			{
-				ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(_1.BattleLineData.Value.m_effectId);
-				BattleSceneActor sceneActor = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneActor>(_1.BattleLineData.Value.m_fromId);
-				_1 = sceneActor.BoneBinder._0024Jub(configDataCharacterEffectInfo.CharacterSocketType);
-				SceneActorBase sceneActor2 = BattleSceneActorManager.Instance.GetSceneActor<SceneActorBase>(_1.BattleLineData.Value.m_toId);
-				Transform transform = ((sceneActor2.BoneBinder == null) ? sceneActor2.transform : sceneActor2.BoneBinder._0024Jub(configDataCharacterEffectInfo.CharacterSocketType));
-				_1 = transform;
+				ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(p2.BattleLineData.Value.m_effectId);
+				BattleSceneActor sceneActor = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneActor>(p2.BattleLineData.Value.m_fromId);
+				p3 = sceneActor.BoneBinder._0024rUb(configDataCharacterEffectInfo.CharacterSocketType);
+				SceneActorBase sceneActor2 = BattleSceneActorManager.Instance.GetSceneActor<SceneActorBase>(p2.BattleLineData.Value.m_toId);
+				Transform transform = ((sceneActor2.BoneBinder == null) ? sceneActor2.transform : sceneActor2.BoneBinder._0024rUb(configDataCharacterEffectInfo.CharacterSocketType));
+				p4 = transform;
 			}
 		}
 	}
 
-	private void ActorMoveBegin(int _1)
+	private void ActorMoveBegin(int p1)
 	{
 		if (m_chainEffectInstanceId.Count == 0)
 		{
 			return;
 		}
 		m_updateChainEffect = true;
-		if (!m_chainDataDict.TryGetValue(_1, out var value))
+		if (!m_chainDataDict.TryGetValue(p1, out var value))
 		{
 			value = new List<ChainEffectInfo>();
-			m_chainDataDict.Add(_1, value);
+			m_chainDataDict.Add(p1, value);
 		}
 		foreach (KeyValuePair<long, List<EffectInstanceInfo>> item in m_effectDic)
 		{
 			foreach (EffectInstanceInfo item2 in item.Value)
 			{
-				if (item2.BattleLineData.HasValue && (item2.BattleLineData.Value.m_fromId == _1 || item2.BattleLineData.Value.m_toId == _1))
+				if (item2.BattleLineData.HasValue && (item2.BattleLineData.Value.m_fromId == p1 || item2.BattleLineData.Value.m_toId == p1))
 				{
-					GetChainEffectData(_1, item2, out var _2, out var _3, out var _4);
+					GetChainEffectData(p1, item2, out var p2, out var p3, out var p4);
 					ChainEffectInfo chainEffectInfo = Singleton<ClassPoolManager>.Instance.Fetch<ChainEffectInfo>();
-					chainEffectInfo.Initialize(_1, _2, _3, _4);
+					chainEffectInfo.Initialize(p1, p2, p3, p4);
 					value.Add(chainEffectInfo);
 				}
 			}
 		}
 	}
 
-	private void ActorMoveEnd(int _1)
+	private void ActorMoveEnd(int p1)
 	{
 		m_updateChainEffect = false;
-		RemoveChainEffectData(_1);
+		RemoveChainEffectData(p1);
 	}
 
 	private void RemoveAllChinEffectData()
@@ -347,13 +347,13 @@ public class BattleSceneEffectManager : Singleton<BattleSceneEffectManager>
 		m_chainEffectInstanceId.Clear();
 	}
 
-	private void RemoveChainEffectData(int _1)
+	private void RemoveChainEffectData(int p1)
 	{
-		if (!m_chainDataDict.ContainsKey(_1))
+		if (!m_chainDataDict.ContainsKey(p1))
 		{
 			return;
 		}
-		List<ChainEffectInfo> list = m_chainDataDict.get_Item(_1);
+		List<ChainEffectInfo> list = m_chainDataDict.get_Item(p1);
 		foreach (ChainEffectInfo item in list)
 		{
 			item.Release();

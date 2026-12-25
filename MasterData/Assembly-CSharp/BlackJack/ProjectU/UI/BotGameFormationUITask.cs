@@ -14,7 +14,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationUITask).Name)
+public class BotGameFormationUITask(string p1) : UITask(typeof(BotGameFormationUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -37,6 +37,12 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 	public Dictionary<int, int> m_formationPosDic;
 
 	private bool m_hasShownOldWorldTip;
+
+	private int m_entryId;
+
+	private readonly HashSet<int> m_hiddenCharIds = new HashSet<int>();
+
+	private BotGameFormationUpdateNetTask m_formationUpdateNetTask;
 
 	private BotGameFormationUIController m_mainCtrl;
 
@@ -75,12 +81,12 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BotGameFormationUITask StartUITask(UIIntent _1, bool _1 = false)
+	public static BotGameFormationUITask StartUITask(UIIntent p1, bool p2 = false)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BotGameFormationUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(BotGameFormationUITask).Name);
 		uIIntentReturnable.SetParam(ParamKey_FormationPosDic, null);
-		uIIntentReturnable.SetParam(ParamKey_ShowOldWorldTips, _1);
-		BotGameFormationUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as BotGameFormationUITask;
+		uIIntentReturnable.SetParam(ParamKey_ShowOldWorldTips, p2);
+		BotGameFormationUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as BotGameFormationUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start BotGameFormationUITask failed.");
@@ -88,24 +94,25 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(null);
+		m_formationPosDic = null;
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(null);
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -124,6 +131,11 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		if (m_sceneCtrl != null)
 		{
 			m_sceneCtrl.EventOnHeroClick -= OnSceneHeroClick;
+		}
+		if (m_formationUpdateNetTask != null)
+		{
+			m_formationUpdateNetTask.EventOnStop -= OnFormationUpdateStopped;
+			m_formationUpdateNetTask = null;
 		}
 		UnRegisterNetEvent();
 		base.OnStop();
@@ -152,7 +164,7 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		{
 			return;
 		}
-		GameObject gameObject = unitySceneLayer.UnitySceneRootObjs.Find((GameObject gameObject2) => gameObject2.name == "CampConfig");
+		GameObject gameObject = unitySceneLayer.UnitySceneRootObjs.Find((GameObject p1) => p1.name == "CampConfig");
 		if (!(gameObject == null))
 		{
 			m_sceneCtrl = GameObjectUtility.AddControllerToGameObject<BotGameFormationSceneController>(gameObject);
@@ -174,17 +186,23 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			EquipSeparatorType curEquipSeparatorType = BotGameUtility.GetCurEquipSeparatorType();
-			if (!GameStaticVar.gamePlayer._0024FVd(curEquipSeparatorType))
+			if (!GameStaticVar.gamePlayer._0024HWd(curEquipSeparatorType))
 			{
 				EquipSeparatorWrapper.SendEnterEquipSeparator(BotGameUtility.GetCurEquipSeparatorType());
 			}
 			if (m_formationPosDic == null)
 			{
 				m_formationPosDic = new Dictionary<int, int>();
-				BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+				BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
+				m_entryId = botGameGSEntryInfo?.EntryId ?? 0;
+				m_hiddenCharIds.Clear();
+				if (botGameGSEntryInfo?.DisplayInfo?.HiddenCharIds != null)
+				{
+					m_hiddenCharIds.UnionWith(botGameGSEntryInfo.DisplayInfo.HiddenCharIds);
+				}
 				for (int i = 0; i < 8; i++)
 				{
-					m_formationPosDic.set_Item(i, (botGameGSEntryInfo != null && botGameGSEntryInfo.DisplayInfo.FormationPosInfos.Count > i) ? botGameGSEntryInfo.DisplayInfo.FormationPosInfos.get_Item(i).CharId : 0);
+					m_formationPosDic.set_Item(i, (botGameGSEntryInfo != null && botGameGSEntryInfo.DisplayInfo?.FormationPosInfos?.Count > i) ? botGameGSEntryInfo.DisplayInfo.FormationPosInfos.get_Item(i).CharId : 0);
 				}
 			}
 			m_actorSign = ActorSign.ActorSign_Ice;
@@ -193,21 +211,21 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.RefreshCharList))
 		{
 			m_charList.Clear();
-			IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024QmD();
+			IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024SnD();
 			List<IStaticActor> list = new List<IStaticActor>();
-			BotGameGSEntryInfo botGameGSEntryInfo2 = GameStaticVar.gamePlayer._0024UkD();
+			BotGameGSEntryInfo botGameGSEntryInfo2 = GameStaticVar.gamePlayer._0024WlD();
 			bool flag = botGameGSEntryInfo2 != null && BotGameUtility.IsOldWorldMode(botGameGSEntryInfo2.EntryId);
 			foreach (IStaticActor item in enumerable)
 			{
-				if (item._0024cFC() == m_actorSign && item._0024eFC() == m_actorCareer && (!flag || BotGameUtility.IsCharAllowed(item._0024MIC(), botGameGSEntryInfo2.Conf.AllowedCharIds)))
+				if (item._0024XgC() == m_actorSign && item._0024ZgC() == m_actorCareer && (!flag || BotGameUtility.IsCharAllowed(item._0024IJC(), botGameGSEntryInfo2.Conf.AllowedCharIds)))
 				{
 					list.Add(item);
 				}
 			}
-			list.Sort((IStaticActor staticActor2, IStaticActor staticActor) => staticActor._0024dJC() - staticActor2._0024dJC());
+			list.Sort((IStaticActor p1, IStaticActor p2) => p2._0024AKC() - p1._0024AKC());
 			foreach (IStaticActor item2 in list)
 			{
-				m_charList.Add(item2._0024MIC());
+				m_charList.Add(item2._0024IJC());
 			}
 		}
 		m_timeTicker = 0f;
@@ -217,10 +235,12 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 	{
 		CommonUITask.Instance.HideFadeOutLoadingFadeIn();
 		BotGameUtility.HideScene();
-		m_mainCtrl.UpdatePanel(m_actorSign, m_actorCareer, m_charList, m_formationPosDic.Values.ToList(), IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.RefreshCharList));
+		List<int> p = (from key in Enumerable.Range(0, 8)
+			select m_formationPosDic.get_Item(key)).ToList();
+		m_mainCtrl.UpdatePanel(m_actorSign, m_actorCareer, m_charList, p, IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.RefreshCharList), m_hiddenCharIds);
 		if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.RefreshChar3D))
 		{
-			m_sceneCtrl.UpdateCharacters(m_formationPosDic);
+			m_sceneCtrl.UpdateCharacters(m_formationPosDic, m_hiddenCharIds);
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
@@ -230,15 +250,15 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 				flag = uIIntentCustom.GetStructParam<bool>(ParamKey_ShowOldWorldTips);
 				uIIntentCustom.RemoveParam(ParamKey_ShowOldWorldTips);
 			}
-			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
 			if ((botGameGSEntryInfo != null && BotGameUtility.IsOldWorldMode(botGameGSEntryInfo.EntryId) && !m_hasShownOldWorldTip) & flag)
 			{
 				m_hasShownOldWorldTip = true;
-				string text = StringTableId.StringTableId_BotGameOldeWorldTip1.GetString();
-				string text2 = StringTableId.StringTableId_BotGameOldeWorldTip0.GetString();
-				MessageTipBoxUITask.StartUITask(text, text2, DateTime.MinValue);
+				string p2 = StringTableId.StringTableId_BotGameOldeWorldTip1.GetString();
+				string p3 = StringTableId.StringTableId_BotGameOldeWorldTip0.GetString();
+				MessageTipBoxUITask.StartUITask(p2, p3, DateTime.MinValue);
 			}
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
@@ -253,16 +273,16 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		}
 	}
 
-	private void OnSceneHeroClick(int _1)
+	private void OnSceneHeroClick(int p1)
 	{
-		if (GameStaticVar.gamePlayer._0024qmD(_1) == null)
+		if (GameStaticVar.gamePlayer._0024snD(p1) == null)
 		{
 			return;
 		}
 		bool flag = false;
 		for (int i = 0; i < 8; i++)
 		{
-			if (m_formationPosDic.get_Item(i) == _1)
+			if (m_formationPosDic.get_Item(i) == p1)
 			{
 				flag = true;
 				break;
@@ -270,26 +290,27 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		}
 		if (flag)
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BotGameEditFormationConfimTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_BotGameEditFormationConfimTip), () =>
 			{
-				OnHeroItemClick(_1);
+				OnHeroItemClick(p1);
 			}, () =>
 			{
 			});
 		}
 	}
 
-	private void OnHeroItemClick(int _1)
+	private void OnHeroItemClick(int p1)
 	{
-		if (GameStaticVar.gamePlayer._0024qmD(_1) == null)
+		if (m_formationUpdateNetTask != null || GameStaticVar.gamePlayer._0024snD(p1) == null)
 		{
 			return;
 		}
 		for (int i = 0; i < 8; i++)
 		{
-			if (m_formationPosDic.get_Item(i) == _1)
+			if (m_formationPosDic.get_Item(i) == p1)
 			{
 				m_formationPosDic.set_Item(i, 0);
+				m_hiddenCharIds.Remove(p1);
 				EnablePipelineStateMask(PipeLineStateMaskType.RefreshChar3D);
 				StartUpdatePipeLine();
 				return;
@@ -299,7 +320,7 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		{
 			if (m_formationPosDic.get_Item(j) == 0)
 			{
-				m_formationPosDic.set_Item(j, _1);
+				m_formationPosDic.set_Item(j, p1);
 				EnablePipelineStateMask(PipeLineStateMaskType.RefreshChar3D);
 				StartUpdatePipeLine();
 				return;
@@ -308,7 +329,7 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_TeamIsFull);
 	}
 
-	private void OnHeroItemCheckButtonClick(int _1)
+	private void OnHeroItemCheckButtonClick(int p1)
 	{
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
@@ -316,18 +337,18 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		}
 		EquipSeparatorData equipSeparatorData = new EquipSeparatorData(BotGameUtility.GetCurEquipSeparatorType());
 		equipSeparatorData.OrderFirstCharIds = m_formationPosDic.Values.ToList();
-		equipSeparatorData.SelectCharId = _1;
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+		equipSeparatorData.SelectCharId = p1;
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
 		if (BotGameUtility.IsOldWorldMode(botGameGSEntryInfo.EntryId))
 		{
 			RepeatedField<int> allowedCharIds = botGameGSEntryInfo.Conf.AllowedCharIds;
 			Singleton<EquipSeparatorDataManager>.Instance.EnterEquipSeparator(botGameGSEntryInfo.Conf.ESType);
-			Singleton<EquipSeparatorDataManager>.Instance.ReloadAllActor(_1: false);
+			Singleton<EquipSeparatorDataManager>.Instance.ReloadAllActor(p1: false);
 			IEnumerable<IStaticActor> allActorList = Singleton<EquipSeparatorDataManager>.Instance.GetAllActorList();
 			List<int> list = new List<int>();
 			foreach (IStaticActor item2 in allActorList)
 			{
-				int item = item2._0024MIC();
+				int item = item2._0024IJC();
 				if (allowedCharIds == null || !allowedCharIds.Contains(item))
 				{
 					list.Add(item);
@@ -344,19 +365,31 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		});
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		BotGameGSEntryInfo entryInfo = GameStaticVar.gamePlayer._0024UkD();
+		if (m_formationUpdateNetTask != null)
+		{
+			return;
+		}
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
+		if (botGameGSEntryInfo == null || botGameGSEntryInfo.EntryId != m_entryId || botGameGSEntryInfo._0024zFb(GameStaticVar.gamePlayer._0024PUd()) != BotGameSeasonStage.MatchStage)
+		{
+			ClosePanel();
+			return;
+		}
+		BotGameDisplayInfo displayInfo = botGameGSEntryInfo.DisplayInfo;
 		int num = 0;
-		bool flag = false;
+		HashSet<int> hiddenCharIds = m_hiddenCharIds;
+		IEnumerable<int> enumerable = displayInfo?.HiddenCharIds;
+		bool flag = !hiddenCharIds.SetEquals(enumerable ?? Enumerable.Empty<int>());
 		for (int i = 0; i < 8; i++)
 		{
 			if (m_formationPosDic.get_Item(i) != 0)
 			{
 				num++;
 			}
-			CharSimplestInfo valueSafely = entryInfo.DisplayInfo.FormationPosInfos.GetValueSafely(i);
-			if (valueSafely == null || m_formationPosDic.get_Item(i) != valueSafely.CharId)
+			CharSimplestInfo obj = ((displayInfo != null) ? displayInfo.FormationPosInfos.GetValueSafely(i) : null);
+			if (m_formationPosDic.get_Item(i) != (obj?.CharId ?? 0))
 			{
 				flag = true;
 			}
@@ -364,80 +397,107 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		if (!flag)
 		{
 			ClosePanel();
-			return;
 		}
-		if (num < 8)
+		else if (num < 8)
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BotGameFormationCharNotEnoughTip), ClosePanel, () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_BotGameFormationCharNotEnoughTip), ClosePanel, () =>
 			{
 			});
-			return;
 		}
-		MessageBox.Show(ConfigDataUtils._0024nGb(entryInfo.IsJoin ? StringTableId.StringTableId_BotGameFormationSaveTip : StringTableId.StringTableId_BotGameFormationJoinTip), () =>
+		else
 		{
-			if (entryInfo.IsJoin)
-			{
-				BotGameFormationUpdateNetTask botGameFormationUpdateNetTask = new BotGameFormationUpdateNetTask(m_formationPosDic.Values.ToList());
-				botGameFormationUpdateNetTask.EventOnStop += (Task task) =>
-				{
-					_ = task is BotGameFormationUpdateNetTask;
-				};
-				botGameFormationUpdateNetTask.Start();
-			}
-			else
-			{
-				BotGameJoinNetTask botGameJoinNetTask = new BotGameJoinNetTask(m_formationPosDic.Values.ToList());
-				botGameJoinNetTask.EventOnStop += (Task task) =>
-				{
-					_ = task is BotGameJoinNetTask;
-				};
-				botGameJoinNetTask.Start();
-			}
-			ClosePanel();
-		}, ClosePanel);
+			MessageBox.Show(ConfigDataUtils._0024thb(botGameGSEntryInfo.IsJoin ? StringTableId.StringTableId_BotGameFormationSaveTip : StringTableId.StringTableId_BotGameFormationJoinTip), SaveFormation, ClosePanel);
+		}
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void SaveFormation()
+	{
+		if (m_formationUpdateNetTask != null)
+		{
+			return;
+		}
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
+		if (botGameGSEntryInfo == null || botGameGSEntryInfo.EntryId != m_entryId || botGameGSEntryInfo._0024zFb(GameStaticVar.gamePlayer._0024PUd()) != BotGameSeasonStage.MatchStage)
+		{
+			CommonUtility.ShowErrorCodeStringInfo(15403);
+			return;
+		}
+		List<int> list = (from key in Enumerable.Range(0, 8)
+			select m_formationPosDic.get_Item(key)).ToList();
+		List<int> p = list.Where(m_hiddenCharIds.Contains).ToList();
+		if (!botGameGSEntryInfo.IsJoin)
+		{
+			new BotGameJoinNetTask(list, p).Start();
+			ClosePanel();
+			return;
+		}
+		m_formationUpdateNetTask = new BotGameFormationUpdateNetTask(list, p);
+		m_formationUpdateNetTask.SetAutoRetry(p1: false);
+		m_formationUpdateNetTask.EventOnStop += OnFormationUpdateStopped;
+		if (!m_formationUpdateNetTask.Start() && m_formationUpdateNetTask != null)
+		{
+			OnFormationUpdateStopped(m_formationUpdateNetTask);
+		}
+	}
+
+	private void OnFormationUpdateStopped(Task p1)
+	{
+		BotGameFormationUpdateNetTask botGameFormationUpdateNetTask = (BotGameFormationUpdateNetTask)p1;
+		botGameFormationUpdateNetTask.EventOnStop -= OnFormationUpdateStopped;
+		m_formationUpdateNetTask = null;
+		if (botGameFormationUpdateNetTask.Result == 0)
+		{
+			ClosePanel();
+		}
+		else if (botGameFormationUpdateNetTask.Result == -99)
+		{
+			CommonUtility.ShowErrorCodeStringInfo(botGameFormationUpdateNetTask.Result);
+		}
+	}
+
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_BotGameSetFormation);
 	}
 
-	private void OnOldWorldDescClick(UIControllerBase _1)
+	private void OnOldWorldDescClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_BotGameOldWorld);
 	}
 
-	private void OnActorSignItemClick(ActorSign _1)
+	private void OnActorSignItemClick(ActorSign p1)
 	{
-		if (m_actorSign != _1)
+		if (m_actorSign != p1)
 		{
-			m_actorSign = _1;
+			m_actorSign = p1;
 			EnablePipelineStateMask(PipeLineStateMaskType.RefreshCharList);
 			EnablePipelineStateMask(PipeLineStateMaskType.RefreshChar3D);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnCareerTypeItemClick(CareerType _1)
+	private void OnCareerTypeItemClick(CareerType p1)
 	{
-		if (m_actorCareer != _1)
+		if (m_actorCareer != p1)
 		{
-			m_actorCareer = _1;
+			m_actorCareer = p1;
 			EnablePipelineStateMask(PipeLineStateMaskType.RefreshCharList);
 			EnablePipelineStateMask(PipeLineStateMaskType.RefreshChar3D);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnSortButtonClick(UIControllerBase _1)
+	private void OnSortButtonClick(UIControllerBase p1)
 	{
-		Dictionary<int, int> dictionary = new Dictionary<int, int>(m_formationPosDic);
-		BotGameFormationSortUITask.StartUITask(m_currIntent, dictionary);
+		if (m_formationUpdateNetTask == null)
+		{
+			BotGameFormationSortUITask.StartUITask(m_currIntent, m_entryId, m_formationPosDic, m_hiddenCharIds);
+		}
 	}
 
 	private void ClosePanel()
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
@@ -451,28 +511,33 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		});
 	}
 
-	private void OnRefresh3DPos(Dictionary<int, int> _1)
+	private void OnRefresh3DPos(Dictionary<int, int> p1, HashSet<int> p2)
 	{
 		for (int i = 0; i < 8; i++)
 		{
-			if (_1.ContainsKey(i))
+			if (p1.ContainsKey(i))
 			{
-				m_formationPosDic.set_Item(i, _1.get_Item(i));
+				m_formationPosDic.set_Item(i, p1.get_Item(i));
 			}
 			else
 			{
 				m_formationPosDic.set_Item(i, 0);
 			}
 		}
+		m_hiddenCharIds.Clear();
+		m_hiddenCharIds.UnionWith(p2);
+		m_hiddenCharIds.IntersectWith(m_formationPosDic.Values);
 		EnablePipelineStateMask(PipeLineStateMaskType.RefreshChar3D);
 		StartUpdatePipeLine();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		UIIntentCustom uIIntentCustom = p1 as UIIntentCustom;
+		Dictionary<int, int> dictionary = uIIntentCustom?.GetClassParam<Dictionary<int, int>>(ParamKey_FormationPosDic);
+		if (dictionary != null)
 		{
-			m_formationPosDic = uIIntentCustom.GetClassParam<Dictionary<int, int>>(ParamKey_FormationPosDic);
+			m_formationPosDic = dictionary;
 			uIIntentCustom.SetParam(ParamKey_FormationPosDic, null);
 		}
 		EnablePipelineStateMask(PipeLineStateMaskType.RefreshChar3D);
@@ -481,21 +546,21 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 
 	private void RegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024QNb<Dictionary<int, int>>(EventID.BotGame_SorFormation, OnRefresh3DPos);
+		Singleton<EventManager>.Instance._0024xob<Dictionary<int, int>, HashSet<int>>(EventID.BotGame_SorFormation, OnRefresh3DPos);
 	}
 
 	private void UnRegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024tNb<Dictionary<int, int>>(EventID.BotGame_SorFormation, OnRefresh3DPos);
+		Singleton<EventManager>.Instance._0024Zob<Dictionary<int, int>, HashSet<int>>(EventID.BotGame_SorFormation, OnRefresh3DPos);
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

@@ -9,234 +9,234 @@ public class SuhunAutoPutHelper
 {
 	private class MacComparer<T> : Comparer<T> where T : IComparable<T>
 	{
-		public override int Compare(T _1, T _1)
+		public override int Compare(T p1, T p2)
 		{
-			return _1.CompareTo(_1);
+			return p2.CompareTo(p1);
 		}
 	}
 
-	private static int _0024UHb = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_BagTotalCapacity);
+	private static int _0024sib = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_BagTotalCapacity);
 
-	private readonly List<SuhunAutoFillItem> _0024vHb = new List<SuhunAutoFillItem>();
+	private readonly List<SuhunAutoFillItem> _0024Sib = new List<SuhunAutoFillItem>();
 
-	private readonly BinaryMinHeap<SuhunAutoFillItem> _0024VHb = new BinaryMinHeap<SuhunAutoFillItem>(_0024UHb, _0024zHb);
+	private readonly BinaryMinHeap<SuhunAutoFillItem> _0024tib = new BinaryMinHeap<SuhunAutoFillItem>(_0024sib, _0024Wib);
 
-	private readonly Dictionary<PropertiesId, int> _0024wHb = new Dictionary<PropertiesId, int>();
+	private readonly Dictionary<PropertiesId, int> _0024Tib = new Dictionary<PropertiesId, int>();
 
-	private readonly List<SuhunAutoFillItem> _0024WHb = new List<SuhunAutoFillItem>();
+	private readonly List<SuhunAutoFillItem> _0024uib = new List<SuhunAutoFillItem>();
 
-	private readonly List<SuhunAutoFillItem> _0024xHb = new List<SuhunAutoFillItem>();
+	private readonly List<SuhunAutoFillItem> _0024Uib = new List<SuhunAutoFillItem>();
 
-	private readonly List<SoulItemInfo> _0024XHb = new List<SoulItemInfo>();
+	private readonly List<SoulItemInfo> _0024vib = new List<SoulItemInfo>();
 
-	private readonly List<PropertiesId> _0024yHb = new List<PropertiesId>();
+	private readonly List<PropertiesId> _0024Vib = new List<PropertiesId>();
 
-	private int _0024YHb;
+	private int _0024wib;
 
-	private static readonly MacComparer<SuhunAutoFillItem> _0024zHb = new MacComparer<SuhunAutoFillItem>();
+	private static readonly MacComparer<SuhunAutoFillItem> _0024Wib = new MacComparer<SuhunAutoFillItem>();
 
-	public void _0024RmB(List<SoulItemInfo> _1, List<SoulItemInfo> _1, List<PropertiesId> _1, int _1)
+	public void _0024anB(List<SoulItemInfo> p1, List<SoulItemInfo> p2, List<PropertiesId> p3, int p4)
 	{
-		_0024yHb.Clear();
-		_0024yHb.AddRange(_1);
-		List<SoulItemInfo> list = new List<SoulItemInfo>(_1);
-		list.AddRange(_1);
-		_0024wHb.Clear();
-		foreach (PropertiesId item in _0024yHb)
+		_0024Vib.Clear();
+		_0024Vib.AddRange(p3);
+		List<SoulItemInfo> list = new List<SoulItemInfo>(p1);
+		list.AddRange(p2);
+		_0024Tib.Clear();
+		foreach (PropertiesId item in _0024Vib)
 		{
-			_0024wHb.set_Item(item, 0);
+			_0024Tib.set_Item(item, 0);
 		}
-		_0024YHb = _1;
-		_0024vmB(list, _1);
-		_0024xHb.Clear();
+		_0024wib = p4;
+		_0024DnB(list, p2);
+		_0024Uib.Clear();
 	}
 
-	public List<SoulItemInfo> _0024smB(int _1)
+	public List<SoulItemInfo> _0024AnB(int p1)
 	{
-		while (!_0024VHb.IsEmpty && _0024xHb.Count < _1 && !_0024ymB(_0024wHb))
+		while (!_0024tib.IsEmpty && _0024Uib.Count < p1 && !_0024GnB(_0024Tib))
 		{
-			SuhunAutoFillItem suhunAutoFillItem = _0024VHb.ExtractMin();
-			if (!_0024xHb.Contains(suhunAutoFillItem))
+			SuhunAutoFillItem suhunAutoFillItem = _0024tib.ExtractMin();
+			if (!_0024Uib.Contains(suhunAutoFillItem))
 			{
-				_0024xHb.Add(suhunAutoFillItem);
-				_0024WmB(suhunAutoFillItem);
-				_0024YmB();
+				_0024Uib.Add(suhunAutoFillItem);
+				_0024fnB(suhunAutoFillItem);
+				_0024hnB();
 			}
 		}
-		if (_0024ymB(_0024wHb))
+		if (_0024GnB(_0024Tib))
 		{
-			_0024SmB(_1);
+			_0024bnB(p1);
 		}
-		_0024xHb.Sort((SuhunAutoFillItem suhunAutoFillItem2, SuhunAutoFillItem suhunAutoFillItem3) => (int)((suhunAutoFillItem2.MatchPropertyCount != suhunAutoFillItem3.MatchPropertyCount) ? (suhunAutoFillItem3.MatchPropertyCount - suhunAutoFillItem2.MatchPropertyCount) : (suhunAutoFillItem3.SoulItem.InstanceId - suhunAutoFillItem2.SoulItem.InstanceId)));
-		_0024XHb.Clear();
-		foreach (SuhunAutoFillItem item in _0024xHb)
+		_0024Uib.Sort((SuhunAutoFillItem suhunAutoFillItem2, SuhunAutoFillItem suhunAutoFillItem3) => (int)((suhunAutoFillItem2.MatchPropertyCount != suhunAutoFillItem3.MatchPropertyCount) ? (suhunAutoFillItem3.MatchPropertyCount - suhunAutoFillItem2.MatchPropertyCount) : (suhunAutoFillItem3.SoulItem.InstanceId - suhunAutoFillItem2.SoulItem.InstanceId)));
+		_0024vib.Clear();
+		foreach (SuhunAutoFillItem item in _0024Uib)
 		{
-			_0024XHb.Add(item.SoulItem);
+			_0024vib.Add(item.SoulItem);
 		}
-		return _0024XHb;
+		return _0024vib;
 	}
 
-	private void _0024SmB(int _1)
+	private void _0024bnB(int p1)
 	{
-		int num = _0024xHb.Count;
+		int num = _0024Uib.Count;
 		if (num == 0)
 		{
 			return;
 		}
-		_0024vHb.Sort(_0024zHb);
-		List<SuhunAutoFillItem> list = _0024vHb;
+		_0024Sib.Sort(_0024Wib);
+		List<SuhunAutoFillItem> list = _0024Sib;
 		for (int i = 0; i < num; i++)
 		{
-			if (num >= _1)
+			if (num >= p1)
 			{
 				break;
 			}
-			SuhunAutoFillItem suhunAutoFillItem = _0024xHb.get_Item(i);
+			SuhunAutoFillItem p2 = _0024Uib.get_Item(i);
 			KeyValuePair<SuhunAutoFillItem, SuhunAutoFillItem> keyValuePair = new KeyValuePair<SuhunAutoFillItem, SuhunAutoFillItem>(null, null);
 			for (int j = 0; j < list.Count; j++)
 			{
-				SuhunAutoFillItem suhunAutoFillItem2 = list.get_Item(j);
-				if (suhunAutoFillItem2 == null || _0024xHb.Contains(suhunAutoFillItem2))
+				SuhunAutoFillItem suhunAutoFillItem = list.get_Item(j);
+				if (suhunAutoFillItem == null || _0024Uib.Contains(suhunAutoFillItem))
 				{
 					continue;
 				}
-				SuhunAutoFillItem suhunAutoFillItem3;
+				SuhunAutoFillItem suhunAutoFillItem2;
 				for (int k = j + 1; k < list.Count; k++)
 				{
-					suhunAutoFillItem3 = list.get_Item(k);
-					if (suhunAutoFillItem3 != null && !_0024xHb.Contains(suhunAutoFillItem3) && !suhunAutoFillItem2.Equals(suhunAutoFillItem3) && _0024TmB(suhunAutoFillItem, suhunAutoFillItem2, suhunAutoFillItem3))
+					suhunAutoFillItem2 = list.get_Item(k);
+					if (suhunAutoFillItem2 != null && !_0024Uib.Contains(suhunAutoFillItem2) && !suhunAutoFillItem.Equals(suhunAutoFillItem2) && _0024cnB(p2, suhunAutoFillItem, suhunAutoFillItem2))
 					{
-						keyValuePair = new KeyValuePair<SuhunAutoFillItem, SuhunAutoFillItem>(suhunAutoFillItem2, suhunAutoFillItem3);
+						keyValuePair = new KeyValuePair<SuhunAutoFillItem, SuhunAutoFillItem>(suhunAutoFillItem, suhunAutoFillItem2);
 						break;
 					}
 				}
-				suhunAutoFillItem2 = keyValuePair.Key;
-				suhunAutoFillItem3 = keyValuePair.Value;
-				if (suhunAutoFillItem2 != null)
+				suhunAutoFillItem = keyValuePair.Key;
+				suhunAutoFillItem2 = keyValuePair.Value;
+				if (suhunAutoFillItem != null)
 				{
-					_0024xHb.set_Item(i, suhunAutoFillItem2);
-					_0024xHb.Add(suhunAutoFillItem3);
+					_0024Uib.set_Item(i, suhunAutoFillItem);
+					_0024Uib.Add(suhunAutoFillItem2);
 					num++;
-					_0024umB(suhunAutoFillItem, suhunAutoFillItem2, suhunAutoFillItem3);
+					_0024CnB(p2, suhunAutoFillItem, suhunAutoFillItem2);
 					break;
 				}
 			}
 		}
-		if (_0024tmB() == _0024yHb.Count * _0024YHb)
+		if (_0024BnB() == _0024Vib.Count * _0024wib)
 		{
 			return;
 		}
 		for (int l = 0; l < num; l++)
 		{
-			SuhunAutoFillItem suhunAutoFillItem4 = _0024xHb.get_Item(l);
-			if (suhunAutoFillItem4.MatchPropertyCount != _0024yHb.Count - 1)
+			SuhunAutoFillItem suhunAutoFillItem3 = _0024Uib.get_Item(l);
+			if (suhunAutoFillItem3.MatchPropertyCount != _0024Vib.Count - 1)
 			{
 				continue;
 			}
 			for (int m = 0; m < list.Count; m++)
 			{
-				SuhunAutoFillItem suhunAutoFillItem5 = list.get_Item(m);
-				if (!_0024xHb.Contains(suhunAutoFillItem5) && _0024TmB(suhunAutoFillItem4, suhunAutoFillItem5))
+				SuhunAutoFillItem suhunAutoFillItem4 = list.get_Item(m);
+				if (!_0024Uib.Contains(suhunAutoFillItem4) && _0024cnB(suhunAutoFillItem3, suhunAutoFillItem4))
 				{
-					_0024xHb.set_Item(l, suhunAutoFillItem5);
-					_0024umB(suhunAutoFillItem4, suhunAutoFillItem5);
+					_0024Uib.set_Item(l, suhunAutoFillItem4);
+					_0024CnB(suhunAutoFillItem3, suhunAutoFillItem4);
 					break;
 				}
 			}
 		}
 	}
 
-	private int _0024tmB()
+	private int _0024BnB()
 	{
 		int num = 0;
-		foreach (KeyValuePair<PropertiesId, int> item in _0024wHb)
+		foreach (KeyValuePair<PropertiesId, int> item in _0024Tib)
 		{
 			num += item.Value;
 		}
 		return num;
 	}
 
-	private bool _0024TmB(SuhunAutoFillItem _1, SuhunAutoFillItem _1, SuhunAutoFillItem _1 = null)
+	private bool _0024cnB(SuhunAutoFillItem p1, SuhunAutoFillItem p2, SuhunAutoFillItem p3 = null)
 	{
-		Dictionary<PropertiesId, int> dictionary = new Dictionary<PropertiesId, int>(_0024wHb);
-		foreach (PropertiesId property in _1.Properties)
+		Dictionary<PropertiesId, int> dictionary = new Dictionary<PropertiesId, int>(_0024Tib);
+		foreach (PropertiesId property in p1.Properties)
 		{
-			if (_0024yHb.Contains(property) && dictionary.TryGetValue(property, out var value))
+			if (_0024Vib.Contains(property) && dictionary.TryGetValue(property, out var value))
 			{
 				dictionary.set_Item(property, value - 1);
 			}
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			foreach (PropertiesId property2 in _1.Properties)
+			foreach (PropertiesId property2 in p2.Properties)
 			{
-				if (_0024yHb.Contains(property2))
+				if (_0024Vib.Contains(property2))
 				{
 					dictionary.TryGetValue(property2, out var value2);
 					dictionary.set_Item(property2, value2 + 1);
 				}
 			}
 		}
-		if (_1 != null)
+		if (p3 != null)
 		{
-			foreach (PropertiesId property3 in _1.Properties)
+			foreach (PropertiesId property3 in p3.Properties)
 			{
-				if (_0024yHb.Contains(property3))
+				if (_0024Vib.Contains(property3))
 				{
 					dictionary.TryGetValue(property3, out var value3);
 					dictionary.set_Item(property3, value3 + 1);
 				}
 			}
 		}
-		return _0024ymB(dictionary);
+		return _0024GnB(dictionary);
 	}
 
-	private void _0024umB(SuhunAutoFillItem _1, SuhunAutoFillItem _1, SuhunAutoFillItem _1 = null)
+	private void _0024CnB(SuhunAutoFillItem p1, SuhunAutoFillItem p2, SuhunAutoFillItem p3 = null)
 	{
-		_0024xmB(_1);
-		if (_1 != null)
+		_0024FnB(p1);
+		if (p2 != null)
 		{
-			_0024WmB(_1);
+			_0024fnB(p2);
 		}
-		if (_1 != null)
+		if (p3 != null)
 		{
-			_0024WmB(_1);
+			_0024fnB(p3);
 		}
 	}
 
-	private int _0024UmB(SuhunAutoFillItem _1, SuhunAutoFillItem _1)
+	private int _0024dnB(SuhunAutoFillItem p1, SuhunAutoFillItem p2)
 	{
-		if (_1.MatchPropertyCount != _1.MatchPropertyCount)
+		if (p1.MatchPropertyCount != p2.MatchPropertyCount)
 		{
-			return _1.MatchPropertyCount - _1.MatchPropertyCount;
+			return p2.MatchPropertyCount - p1.MatchPropertyCount;
 		}
-		return (int)(_1.SoulItem.InstanceId - _1.SoulItem.InstanceId);
+		return (int)(p2.SoulItem.InstanceId - p1.SoulItem.InstanceId);
 	}
 
-	private void _0024vmB(List<SoulItemInfo> _1, List<SoulItemInfo> _1)
+	private void _0024DnB(List<SoulItemInfo> p1, List<SoulItemInfo> p2)
 	{
-		_0024VHb.Clear();
-		_0024WHb.Clear();
-		_0024vHb.Clear();
-		foreach (SoulItemInfo item in _1)
+		_0024tib.Clear();
+		_0024uib.Clear();
+		_0024Sib.Clear();
+		foreach (SoulItemInfo item in p1)
 		{
-			SuhunAutoFillItem suhunAutoFillItem = new SuhunAutoFillItem(item, _0024VmB(item));
-			suhunAutoFillItem._0024rmB(_0024wmB(suhunAutoFillItem));
-			_0024VHb.Add(suhunAutoFillItem);
-			_0024WHb.Add(suhunAutoFillItem);
-			if (_1.Contains(item))
+			SuhunAutoFillItem suhunAutoFillItem = new SuhunAutoFillItem(item, _0024enB(item));
+			suhunAutoFillItem._0024ZMB(_0024EnB(suhunAutoFillItem));
+			_0024tib.Add(suhunAutoFillItem);
+			_0024uib.Add(suhunAutoFillItem);
+			if (p2.Contains(item))
 			{
-				_0024vHb.Add(suhunAutoFillItem);
+				_0024Sib.Add(suhunAutoFillItem);
 			}
 		}
 	}
 
-	private int _0024VmB(SoulItemInfo _1)
+	private int _0024enB(SoulItemInfo p1)
 	{
 		int num = 0;
-		foreach (CommonPropertyInfo advanceProperty in _1.AdvanceProperties)
+		foreach (CommonPropertyInfo advanceProperty in p1.AdvanceProperties)
 		{
-			if (_0024yHb.Contains(advanceProperty.Id))
+			if (_0024Vib.Contains(advanceProperty.Id))
 			{
 				num++;
 			}
@@ -244,55 +244,55 @@ public class SuhunAutoPutHelper
 		return num;
 	}
 
-	private int _0024wmB(SuhunAutoFillItem _1)
+	private int _0024EnB(SuhunAutoFillItem p1)
 	{
-		int num = _1.MatchPropertyCount * 1000;
+		int num = p1.MatchPropertyCount * 1000;
 		int num2 = 0;
-		foreach (PropertiesId property in _1.Properties)
+		foreach (PropertiesId property in p1.Properties)
 		{
-			int num3 = _0024XmB(property);
-			num2 = ((num3 >= _0024YHb) ? (num2 + 1000) : (num2 + num3 * 100));
+			int num3 = _0024gnB(property);
+			num2 = ((num3 >= _0024wib) ? (num2 + 1000) : (num2 + num3 * 100));
 		}
 		return num - num2;
 	}
 
-	private void _0024WmB(SuhunAutoFillItem _1)
+	private void _0024fnB(SuhunAutoFillItem p1)
 	{
-		foreach (PropertiesId property in _1.Properties)
+		foreach (PropertiesId property in p1.Properties)
 		{
-			if (_0024yHb.Contains(property))
+			if (_0024Vib.Contains(property))
 			{
-				_0024wHb.set_Item(property, _0024XmB(property) + 1);
+				_0024Tib.set_Item(property, _0024gnB(property) + 1);
 			}
 		}
 	}
 
-	private void _0024xmB(SuhunAutoFillItem _1)
+	private void _0024FnB(SuhunAutoFillItem p1)
 	{
-		foreach (PropertiesId property in _1.Properties)
+		foreach (PropertiesId property in p1.Properties)
 		{
-			if (_0024yHb.Contains(property))
+			if (_0024Vib.Contains(property))
 			{
-				_0024wHb.set_Item(property, Math.Max(0, _0024XmB(property) - 1));
+				_0024Tib.set_Item(property, Math.Max(0, _0024gnB(property) - 1));
 			}
 		}
 	}
 
-	private int _0024XmB(PropertiesId _1)
+	private int _0024gnB(PropertiesId p1)
 	{
-		_0024wHb.TryGetValue(_1, out var value);
+		_0024Tib.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	private bool _0024ymB(Dictionary<PropertiesId, int> _1)
+	private bool _0024GnB(Dictionary<PropertiesId, int> p1)
 	{
-		if (_1.Count == 0)
+		if (p1.Count == 0)
 		{
 			return false;
 		}
-		foreach (KeyValuePair<PropertiesId, int> item in _1)
+		foreach (KeyValuePair<PropertiesId, int> item in p1)
 		{
-			if (item.Value < _0024YHb)
+			if (item.Value < _0024wib)
 			{
 				return false;
 			}
@@ -300,12 +300,12 @@ public class SuhunAutoPutHelper
 		return true;
 	}
 
-	private void _0024YmB()
+	private void _0024hnB()
 	{
-		foreach (SuhunAutoFillItem item in _0024WHb)
+		foreach (SuhunAutoFillItem item in _0024uib)
 		{
-			item._0024rmB(_0024wmB(item));
+			item._0024ZMB(_0024EnB(item));
 		}
-		_0024VHb.RebuildHeap();
+		_0024tib.RebuildHeap();
 	}
 }

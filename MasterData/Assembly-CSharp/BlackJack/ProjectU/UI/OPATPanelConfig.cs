@@ -7,7 +7,7 @@ public class OPATPanelConfig
 {
 	public Type m_panelType;
 
-	public Type GetPanelType(ILBOperationalActivityBase _1)
+	public Type GetPanelType(ILBOperationalActivityBase p1)
 	{
 		return m_panelType;
 	}

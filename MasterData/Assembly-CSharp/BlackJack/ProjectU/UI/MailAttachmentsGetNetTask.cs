@@ -11,9 +11,9 @@ public class MailAttachmentsGetNetTask : NetWorkTaskBase
 
 	public List<BagItem> Reward { get; private set; }
 
-	public MailAttachmentsGetNetTask(ulong _1)
+	public MailAttachmentsGetNetTask(ulong p1)
 	{
-		m_instanceID = _1;
+		m_instanceID = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -37,10 +37,10 @@ public class MailAttachmentsGetNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendMailAttachmentsGetReq(m_instanceID);
 	}
 
-	private void OnMailAttachmentsGetAck(int _1, List<BagItem> _1)
+	private void OnMailAttachmentsGetAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Reward = _1;
+		Result = p1;
+		Reward = p2;
 		OnTransactionComplete();
 	}
 }

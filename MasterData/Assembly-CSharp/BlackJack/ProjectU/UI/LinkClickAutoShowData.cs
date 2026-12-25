@@ -37,17 +37,17 @@ public struct LinkClickAutoShowData
 
 	public bool IsBattleStype => m_autoShowStyle == 1;
 
-	public LinkClickAutoShowData(bool _1, Vector2 _1)
+	public LinkClickAutoShowData(bool p1, Vector2 p2)
 	{
-		m_autoShowStyle = (_1 ? 1 : 2);
-		AnchorPos = _1;
+		m_autoShowStyle = (p1 ? 1 : 2);
+		AnchorPos = p2;
 		AnchorTran = null;
 	}
 
-	public LinkClickAutoShowData(bool _1, RectTransform _1 = null)
+	public LinkClickAutoShowData(bool p1, RectTransform p2 = null)
 	{
-		m_autoShowStyle = (_1 ? 1 : 2);
+		m_autoShowStyle = (p1 ? 1 : 2);
 		AnchorPos = new Vector2(2.1474836E+09f, 2.1474836E+09f);
-		AnchorTran = _1;
+		AnchorTran = p2;
 	}
 }

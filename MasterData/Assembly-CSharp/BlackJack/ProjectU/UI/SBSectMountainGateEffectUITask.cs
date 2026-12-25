@@ -4,7 +4,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SBSectMountainGateEffectUITask(string _1) : UITask(typeof(SBSectMountainGateEffectUITask).Name)
+public sealed class SBSectMountainGateEffectUITask(string p1) : UITask(typeof(SBSectMountainGateEffectUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[0];
 
@@ -14,15 +14,15 @@ public sealed class SBSectMountainGateEffectUITask(string _1) : UITask(typeof(SB
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SBSectMountainGateEffectUITask StartUITask(UIIntent _1 = null, Action _1 = null)
+	public static SBSectMountainGateEffectUITask StartUITask(UIIntent p1 = null, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectMountainGateEffectUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as SBSectMountainGateEffectUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(SBSectMountainGateEffectUITask).Name);
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) as SBSectMountainGateEffectUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -35,9 +35,9 @@ public sealed class SBSectMountainGateEffectUITask(string _1) : UITask(typeof(SB
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()

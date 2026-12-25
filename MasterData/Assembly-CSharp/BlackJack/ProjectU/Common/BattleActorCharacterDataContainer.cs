@@ -10,155 +10,155 @@ public class BattleActorCharacterDataContainer : IBattleActorCharacterDataContai
 
 	protected ConfigDataInnerPowerInfo m_innerPowerConfig;
 
-	private readonly CharInstanceInfo _0024co;
+	private readonly CharInstanceInfo _0024Ho;
 
-	private readonly ConfigDataCharacterWeaponInfo _0024Co;
+	private readonly ConfigDataCharacterWeaponInfo _0024io;
 
-	public BattleActorCharacterDataContainer(int _1, int _1)
+	public BattleActorCharacterDataContainer(int p1, int p2)
 	{
-		m_actorId = _1;
-		_0024co = new CharInstanceInfo(_1);
-		m_innerPowerConfig = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_0024vrC());
-		if (_0024co.m_weapon != null)
+		m_actorId = p2;
+		_0024Ho = new CharInstanceInfo(p1);
+		m_innerPowerConfig = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_0024TsC());
+		if (_0024Ho.m_weapon != null)
 		{
-			_0024Co = ConfigDataLoader.Instance.GetConfigDataCharacterWeaponInfo(_0024co.m_weapon.WeaponId);
+			_0024io = ConfigDataLoader.Instance.GetConfigDataCharacterWeaponInfo(_0024Ho.m_weapon.WeaponId);
 		}
 	}
 
-	public BattleActorCharacterDataContainer(CharInstanceInfo _1, int _1)
+	public BattleActorCharacterDataContainer(CharInstanceInfo p1, int p2)
 	{
-		m_actorId = _1;
-		_0024co = _1;
-		m_innerPowerConfig = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_0024vrC());
-		if (_0024co.m_weapon != null)
+		m_actorId = p2;
+		_0024Ho = p1;
+		m_innerPowerConfig = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_0024TsC());
+		if (_0024Ho.m_weapon != null)
 		{
-			_0024Co = ConfigDataLoader.Instance.GetConfigDataCharacterWeaponInfo(_0024co.m_weapon.WeaponId);
+			_0024io = ConfigDataLoader.Instance.GetConfigDataCharacterWeaponInfo(_0024Ho.m_weapon.WeaponId);
 		}
 	}
 
-	public CharInstanceInfo _0024TrC()
+	public CharInstanceInfo _0024ssC()
 	{
-		return _0024co;
+		return _0024Ho;
 	}
 
-	public int _0024urC()
+	public int _0024SsC()
 	{
 		return m_actorId;
 	}
 
-	public int _0024vrC()
+	public int _0024TsC()
 	{
-		return _0024co.m_charId;
+		return _0024Ho.m_charId;
 	}
 
-	public int _0024VrC()
+	public int _0024usC()
 	{
-		return _0024co.m_level;
+		return _0024Ho.m_level;
 	}
 
-	public void _0024wrC()
+	public void _0024UsC()
 	{
-		_0024co.m_level++;
+		_0024Ho.m_level++;
 	}
 
-	public void _0024WrC(int _1)
+	public void _0024vsC(int p1)
 	{
-		_0024co.m_level = _1;
+		_0024Ho.m_level = p1;
 	}
 
-	public int _0024xrC()
+	public int _0024VsC()
 	{
-		return _0024co.m_star;
+		return _0024Ho.m_star;
 	}
 
-	public void _0024XrC()
+	public void _0024wsC()
 	{
-		_0024co.m_star++;
+		_0024Ho.m_star++;
 	}
 
-	public int _0024yrC()
+	public int _0024WsC()
 	{
-		return _0024co._0024pFb();
+		return _0024Ho._0024vgb();
 	}
 
-	public int _0024YrC()
+	public int _0024xsC()
 	{
-		return _0024co.m_currentSkin;
+		return _0024Ho.m_currentSkin;
 	}
 
-	public int _0024zrC()
+	public int _0024XsC()
 	{
-		return _0024co.m_currentKillEffectId;
+		return _0024Ho.m_currentKillEffectId;
 	}
 
-	public int _0024ZrC()
+	public int _0024ysC()
 	{
-		return _0024co.m_currentSkillEffectId;
+		return _0024Ho.m_currentSkillEffectId;
 	}
 
-	public int _0024aRC()
+	public int _0024YsC()
 	{
-		return _0024co.PVPBloodTitleId;
+		return _0024Ho.PVPBloodTitleId;
 	}
 
-	public void _0024ARC(int? _1)
+	public void _0024zsC(int? p1)
 	{
-		_0024co._0024rFb(_1);
+		_0024Ho._0024xgb(p1);
 	}
 
-	public int _0024bRC()
+	public int _0024ZsC()
 	{
-		return _0024co.m_hpPercent;
+		return _0024Ho.m_hpPercent;
 	}
 
-	public int _0024BRC()
+	public int _0024aSC()
 	{
-		return _0024co.m_hpValue;
+		return _0024Ho.m_hpValue;
 	}
 
-	public string _0024cRC()
+	public string _0024ASC()
 	{
-		return _0024co.m_btName;
+		return _0024Ho.m_btName;
 	}
 
-	public int _0024CRC()
+	public int _0024bSC()
 	{
-		return _0024co.m_battlePower;
+		return _0024Ho.m_battlePower;
 	}
 
-	public void _0024dRC(int _1)
+	public void _0024BSC(int p1)
 	{
-		_0024co.m_battlePower = _1;
+		_0024Ho.m_battlePower = p1;
 	}
 
-	public List<CharacterDivineWeaponEnhanceUnitInfo> _0024DRC()
+	public List<CharacterDivineWeaponEnhanceUnitInfo> _0024cSC()
 	{
-		return _0024co.m_divineWeaponUnitInfo.UnitInfos;
+		return _0024Ho.m_divineWeaponUnitInfo.UnitInfos;
 	}
 
-	public int _0024eRC()
+	public int _0024CSC()
 	{
-		return _0024co.m_divineWeaponUnitInfo._0024yFb();
+		return _0024Ho.m_divineWeaponUnitInfo._0024eGb();
 	}
 
-	public void _0024ERC(CharacterEquipType _1)
+	public void _0024dSC(CharacterEquipType p1)
 	{
-		CharacterEquipInstanceInfo characterEquipInstanceInfo = _0024co.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo2) => characterEquipInstanceInfo2.m_equipType == _1);
+		CharacterEquipInstanceInfo characterEquipInstanceInfo = _0024Ho.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo2) => characterEquipInstanceInfo2.m_equipType == p1);
 		if (characterEquipInstanceInfo != null)
 		{
 			characterEquipInstanceInfo.m_section++;
 		}
 	}
 
-	public int _0024fRC(CharacterEquipType _1)
+	public int _0024DSC(CharacterEquipType p1)
 	{
-		return _0024co.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo) => characterEquipInstanceInfo.m_equipType == _1)?.m_section ?? 1;
+		return _0024Ho.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo) => characterEquipInstanceInfo.m_equipType == p1)?.m_section ?? 1;
 	}
 
-	public int _0024FRC()
+	public int _0024eSC()
 	{
 		int num = int.MaxValue;
-		foreach (CharacterEquipInstanceInfo equip in _0024co.m_equips)
+		foreach (CharacterEquipInstanceInfo equip in _0024Ho.m_equips)
 		{
 			if (num > equip.m_section)
 			{
@@ -168,34 +168,34 @@ public class BattleActorCharacterDataContainer : IBattleActorCharacterDataContai
 		return num;
 	}
 
-	public InstanceBagItem _0024gRC(CharacterEquipType _1)
+	public InstanceBagItem _0024ESC(CharacterEquipType p1)
 	{
-		return _0024co.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo) => characterEquipInstanceInfo.m_equipType == _1)?.m_scrollInfo;
+		return _0024Ho.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo) => characterEquipInstanceInfo.m_equipType == p1)?.m_scrollInfo;
 	}
 
-	public void _0024GRC(CharacterEquipType _1, InstanceBagItem _1)
+	public void _0024fSC(CharacterEquipType p1, InstanceBagItem p2)
 	{
-		CharacterEquipInstanceInfo characterEquipInstanceInfo = _0024co.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo2) => characterEquipInstanceInfo2.m_equipType == _1);
+		CharacterEquipInstanceInfo characterEquipInstanceInfo = _0024Ho.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo2) => characterEquipInstanceInfo2.m_equipType == p1);
 		if (characterEquipInstanceInfo != null)
 		{
-			characterEquipInstanceInfo.m_scrollInfo = _1;
+			characterEquipInstanceInfo.m_scrollInfo = p2;
 		}
 	}
 
-	public CharacterEquipInstanceInfo _0024hRC(CharacterEquipType _1)
+	public CharacterEquipInstanceInfo _0024FSC(CharacterEquipType p1)
 	{
-		return _0024co.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo) => characterEquipInstanceInfo.m_equipType == _1);
+		return _0024Ho.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo) => characterEquipInstanceInfo.m_equipType == p1);
 	}
 
-	public List<CharacterEquipInstanceInfo> _0024HRC()
+	public List<CharacterEquipInstanceInfo> _0024gSC()
 	{
-		return _0024co.m_equips;
+		return _0024Ho.m_equips;
 	}
 
-	public Dictionary<CharacterEquipType, InstanceBagItem> _0024iRC()
+	public Dictionary<CharacterEquipType, InstanceBagItem> _0024GSC()
 	{
 		Dictionary<CharacterEquipType, InstanceBagItem> dictionary = new Dictionary<CharacterEquipType, InstanceBagItem>(EqualityComparer.m_characterEquipTypeComparer);
-		foreach (CharacterEquipInstanceInfo equip in _0024co.m_equips)
+		foreach (CharacterEquipInstanceInfo equip in _0024Ho.m_equips)
 		{
 			if (equip.m_scrollInfo != null)
 			{
@@ -205,40 +205,40 @@ public class BattleActorCharacterDataContainer : IBattleActorCharacterDataContai
 		return dictionary;
 	}
 
-	public void _0024IRC(CharacterEquipType _1, InstanceBagItem _1)
+	public void _0024hSC(CharacterEquipType p1, InstanceBagItem p2)
 	{
-		_0024GRC(_1, _1);
+		_0024fSC(p1, p2);
 	}
 
-	public void _0024jRC(CharacterEquipType _1)
+	public void _0024HSC(CharacterEquipType p1)
 	{
-		_0024GRC(_1, null);
+		_0024fSC(p1, null);
 	}
 
-	public bool _0024JRC(CharacterEquipType _1, InstanceBagItem _1)
+	public bool _0024iSC(CharacterEquipType p1, InstanceBagItem p2)
 	{
-		return _0024gRC(_1)?.Equals(_1) ?? false;
+		return _0024ESC(p1)?.Equals(p2) ?? false;
 	}
 
-	public List<CharacterFetterInfo> _0024kRC()
+	public List<CharacterFetterInfo> _0024ISC()
 	{
-		return _0024co.m_fettersInfos;
+		return _0024Ho.m_fettersInfos;
 	}
 
-	public CharInstanceGodDemonRefInfo _0024KRC()
+	public CharInstanceGodDemonRefInfo _0024jSC()
 	{
-		if (_0024co.GodDemonInfo == null)
+		if (_0024Ho.GodDemonInfo == null)
 		{
-			_0024co.GodDemonInfo = new CharInstanceGodDemonRefInfo();
+			_0024Ho.GodDemonInfo = new CharInstanceGodDemonRefInfo();
 		}
-		return _0024co.GodDemonInfo;
+		return _0024Ho.GodDemonInfo;
 	}
 
-	public int _0024lRC(bool _1, int _1)
+	public int _0024JSC(bool p1, int p2)
 	{
-		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = _0024KRC();
+		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = _0024jSC();
 		Dictionary<int, CharInstanceGodDemonSlotInfo> dictionary = charInstanceGodDemonRefInfo.GodDemonDefendLinks;
-		if (_1)
+		if (p1)
 		{
 			dictionary = charInstanceGodDemonRefInfo.GodDemonAttackLinks;
 		}
@@ -246,18 +246,18 @@ public class BattleActorCharacterDataContainer : IBattleActorCharacterDataContai
 		{
 			return 0;
 		}
-		if (!dictionary.TryGetValue(_1, out var value))
+		if (!dictionary.TryGetValue(p2, out var value))
 		{
 			return 0;
 		}
 		return value.JoinCharId;
 	}
 
-	public int _0024LRC(bool _1, int _1)
+	public int _0024kSC(bool p1, int p2)
 	{
-		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = _0024KRC();
+		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = _0024jSC();
 		Dictionary<int, CharInstanceGodDemonSlotInfo> dictionary = charInstanceGodDemonRefInfo.GodDemonDefendLinks;
-		if (_1)
+		if (p1)
 		{
 			dictionary = charInstanceGodDemonRefInfo.GodDemonAttackLinks;
 		}
@@ -265,18 +265,18 @@ public class BattleActorCharacterDataContainer : IBattleActorCharacterDataContai
 		{
 			return 0;
 		}
-		if (!dictionary.TryGetValue(_1, out var value))
+		if (!dictionary.TryGetValue(p2, out var value))
 		{
 			return 0;
 		}
 		return value.SlotRatioId;
 	}
 
-	public int _0024mRC(bool _1, int _1)
+	public int _0024KSC(bool p1, int p2)
 	{
-		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = _0024KRC();
+		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = _0024jSC();
 		Dictionary<int, CharInstanceGodDemonSlotInfo> dictionary = charInstanceGodDemonRefInfo.GodDemonDefendLinks;
-		if (_1)
+		if (p1)
 		{
 			dictionary = charInstanceGodDemonRefInfo.GodDemonAttackLinks;
 		}
@@ -284,18 +284,18 @@ public class BattleActorCharacterDataContainer : IBattleActorCharacterDataContai
 		{
 			return int.MaxValue;
 		}
-		if (!dictionary.TryGetValue(_1, out var value))
+		if (!dictionary.TryGetValue(p2, out var value))
 		{
 			return int.MaxValue;
 		}
 		return value.DisplayOrder;
 	}
 
-	public int _0024MRC(bool _1, int _1, int _1, int _1)
+	public int _0024lSC(bool p1, int p2, int p3, int p4)
 	{
-		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = _0024KRC();
+		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = _0024jSC();
 		Dictionary<int, CharInstanceGodDemonSlotInfo> dictionary;
-		if (_1)
+		if (p1)
 		{
 			if (charInstanceGodDemonRefInfo.GodDemonAttackLinks == null)
 			{
@@ -312,44 +312,44 @@ public class BattleActorCharacterDataContainer : IBattleActorCharacterDataContai
 			dictionary = charInstanceGodDemonRefInfo.GodDemonDefendLinks;
 		}
 		int num = 0;
-		int num2 = int.MaxValue;
-		if (dictionary.TryGetValue(_1, out var value))
+		int p5 = int.MaxValue;
+		if (dictionary.TryGetValue(p2, out var value))
 		{
 			num = value.JoinCharId;
-			num2 = value.DisplayOrder;
+			p5 = value.DisplayOrder;
 		}
-		if (_1 > 0)
+		if (p3 > 0)
 		{
 			if (value == null)
 			{
 				value = new CharInstanceGodDemonSlotInfo();
-				value.SlotId = _1;
-				value.DisplayOrder = _0024fBA(dictionary);
-				dictionary.set_Item(_1, value);
+				value.SlotId = p2;
+				value.DisplayOrder = _0024jBA(dictionary);
+				dictionary.set_Item(p2, value);
 			}
 			else if (num <= 0)
 			{
-				value.DisplayOrder = _0024fBA(dictionary);
+				value.DisplayOrder = _0024jBA(dictionary);
 			}
-			value.JoinCharId = _1;
-			value.SlotRatioId = _1;
+			value.JoinCharId = p3;
+			value.SlotRatioId = p4;
 		}
 		else if (value != null)
 		{
-			dictionary.Remove(_1);
-			_0024FBA(dictionary, num2);
+			dictionary.Remove(p2);
+			_0024JBA(dictionary, p5);
 		}
 		return num;
 	}
 
-	private int _0024fBA(Dictionary<int, CharInstanceGodDemonSlotInfo> _1)
+	private int _0024jBA(Dictionary<int, CharInstanceGodDemonSlotInfo> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 0;
 		}
 		int num = 0;
-		foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> item in _1)
+		foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> item in p1)
 		{
 			if (item.Value.JoinCharId > 0)
 			{
@@ -359,16 +359,16 @@ public class BattleActorCharacterDataContainer : IBattleActorCharacterDataContai
 		return num;
 	}
 
-	private void _0024FBA(Dictionary<int, CharInstanceGodDemonSlotInfo> _1, int _1)
+	private void _0024JBA(Dictionary<int, CharInstanceGodDemonSlotInfo> p1, int p2)
 	{
-		if (_1 == null || _1 == int.MaxValue)
+		if (p1 == null || p2 == int.MaxValue)
 		{
 			return;
 		}
-		foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> item in _1)
+		foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> item in p1)
 		{
 			CharInstanceGodDemonSlotInfo value = item.Value;
-			if (value.JoinCharId > 0 && value.DisplayOrder > _1 && value.DisplayOrder != int.MaxValue)
+			if (value.JoinCharId > 0 && value.DisplayOrder > p2 && value.DisplayOrder != int.MaxValue)
 			{
 				int displayOrder = value.DisplayOrder - 1;
 				value.DisplayOrder = displayOrder;
@@ -376,18 +376,18 @@ public class BattleActorCharacterDataContainer : IBattleActorCharacterDataContai
 		}
 	}
 
-	public void _0024nRC(int _1)
+	public void _0024LSC(int p1)
 	{
-		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = _0024KRC();
+		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = _0024jSC();
 		if (charInstanceGodDemonRefInfo.GodDemonAttackLinks != null)
 		{
 			foreach (CharInstanceGodDemonSlotInfo value in charInstanceGodDemonRefInfo.GodDemonAttackLinks.Values)
 			{
-				if (value.JoinCharId == _1)
+				if (value.JoinCharId == p1)
 				{
 					int displayOrder = value.DisplayOrder;
 					charInstanceGodDemonRefInfo.GodDemonAttackLinks.Remove(value.SlotId);
-					_0024FBA(charInstanceGodDemonRefInfo.GodDemonAttackLinks, displayOrder);
+					_0024JBA(charInstanceGodDemonRefInfo.GodDemonAttackLinks, displayOrder);
 					return;
 				}
 			}
@@ -398,31 +398,31 @@ public class BattleActorCharacterDataContainer : IBattleActorCharacterDataContai
 		}
 		foreach (CharInstanceGodDemonSlotInfo value2 in charInstanceGodDemonRefInfo.GodDemonDefendLinks.Values)
 		{
-			if (value2.JoinCharId == _1)
+			if (value2.JoinCharId == p1)
 			{
 				int displayOrder2 = value2.DisplayOrder;
 				charInstanceGodDemonRefInfo.GodDemonDefendLinks.Remove(value2.SlotId);
-				_0024FBA(charInstanceGodDemonRefInfo.GodDemonDefendLinks, displayOrder2);
+				_0024JBA(charInstanceGodDemonRefInfo.GodDemonDefendLinks, displayOrder2);
 				break;
 			}
 		}
 	}
 
-	public bool _0024NRC(int _1, out bool _1, out int _1, out int _1)
+	public bool _0024mSC(int p1, out bool p2, out int p3, out int p4)
 	{
-		_1 = true;
-		_1 = 0;
-		_1 = 0;
-		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = _0024KRC();
+		p2 = true;
+		p3 = 0;
+		p4 = 0;
+		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = _0024jSC();
 		if (charInstanceGodDemonRefInfo.GodDemonAttackLinks != null)
 		{
 			foreach (CharInstanceGodDemonSlotInfo value in charInstanceGodDemonRefInfo.GodDemonAttackLinks.Values)
 			{
-				if (value.JoinCharId == _1)
+				if (value.JoinCharId == p1)
 				{
-					_1 = true;
-					_1 = value.SlotId;
-					_1 = value.SlotRatioId;
+					p2 = true;
+					p3 = value.SlotId;
+					p4 = value.SlotRatioId;
 					return true;
 				}
 			}
@@ -431,11 +431,11 @@ public class BattleActorCharacterDataContainer : IBattleActorCharacterDataContai
 		{
 			foreach (CharInstanceGodDemonSlotInfo value2 in charInstanceGodDemonRefInfo.GodDemonDefendLinks.Values)
 			{
-				if (value2.JoinCharId == _1)
+				if (value2.JoinCharId == p1)
 				{
-					_1 = false;
-					_1 = value2.SlotId;
-					_1 = value2.SlotRatioId;
+					p2 = false;
+					p3 = value2.SlotId;
+					p4 = value2.SlotRatioId;
 					return true;
 				}
 			}
@@ -443,170 +443,170 @@ public class BattleActorCharacterDataContainer : IBattleActorCharacterDataContai
 		return false;
 	}
 
-	public void _0024oRC(bool _1, int _1, int _1)
+	public void _0024MSC(bool p1, int p2, int p3)
 	{
-		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = _0024KRC();
+		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = _0024jSC();
 		Dictionary<int, CharInstanceGodDemonSlotInfo> dictionary = charInstanceGodDemonRefInfo.GodDemonDefendLinks;
-		if (_1)
+		if (p1)
 		{
 			dictionary = charInstanceGodDemonRefInfo.GodDemonAttackLinks;
 		}
-		if (dictionary != null && dictionary.TryGetValue(_1, out var value))
+		if (dictionary != null && dictionary.TryGetValue(p2, out var value))
 		{
-			value.SlotRatioId = _1;
+			value.SlotRatioId = p3;
 		}
 	}
 
-	public Dictionary<InnerPowerBranch, int> _0024ORC()
+	public Dictionary<InnerPowerBranch, int> _0024nSC()
 	{
-		return _0024co.m_innerPowerInfo.Branch2Level;
+		return _0024Ho.m_innerPowerInfo.Branch2Level;
 	}
 
-	public Dictionary<PropertiesId, int> _0024pRC()
+	public Dictionary<PropertiesId, int> _0024NSC()
 	{
-		return _0024co.m_innerPowerInfo.InnerForceInfo.TotalProperties;
+		return _0024Ho.m_innerPowerInfo.InnerForceInfo.TotalProperties;
 	}
 
-	public IEnumerable<int> _0024PRC(bool _1)
+	public IEnumerable<int> _0024oSC(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			return _0024co.m_innerPowerInfo.InnerForceInfo.ActiveArcaneSkillIds;
+			return _0024Ho.m_innerPowerInfo.InnerForceInfo.ActiveArcaneSkillIds;
 		}
-		return _0024co.m_innerPowerInfo.InnerForceInfo.PassiveArcaneSkillIds;
+		return _0024Ho.m_innerPowerInfo.InnerForceInfo.PassiveArcaneSkillIds;
 	}
 
-	public int _0024qRC()
+	public int _0024OSC()
 	{
-		return _0024co.m_innerPowerInfo.InnerForceInfo.Point;
+		return _0024Ho.m_innerPowerInfo.InnerForceInfo.Point;
 	}
 
-	public IEnumerable<int> _0024QRC()
+	public IEnumerable<int> _0024pSC()
 	{
-		return _0024co.m_selectedSkillIds;
+		return _0024Ho.m_selectedSkillIds;
 	}
 
-	public IEnumerable<int> _0024rRC()
+	public IEnumerable<int> _0024PSC()
 	{
-		return _0024co.m_selectedPassiveSkillIds;
+		return _0024Ho.m_selectedPassiveSkillIds;
 	}
 
-	public void _0024RRC(int _1)
+	public void _0024qSC(int p1)
 	{
-		if (!_0024co.m_selectedSkillIds.Contains(_1))
+		if (!_0024Ho.m_selectedSkillIds.Contains(p1))
 		{
-			_0024co.m_selectedSkillIds.Add(_1);
-		}
-	}
-
-	public void _0024sRC(int _1)
-	{
-		if (_0024co.m_selectedSkillIds.Contains(_1))
-		{
-			_0024co.m_selectedSkillIds.Remove(_1);
+			_0024Ho.m_selectedSkillIds.Add(p1);
 		}
 	}
 
-	public bool _0024SRC(int _1, int _1)
+	public void _0024QSC(int p1)
+	{
+		if (_0024Ho.m_selectedSkillIds.Contains(p1))
+		{
+			_0024Ho.m_selectedSkillIds.Remove(p1);
+		}
+	}
+
+	public bool _0024rSC(int p1, int p2)
 	{
 		return true;
 	}
 
-	public void _0024tRC(int _1)
+	public void _0024RSC(int p1)
 	{
-		if (!_0024co.m_selectedPassiveSkillIds.Contains(_1))
+		if (!_0024Ho.m_selectedPassiveSkillIds.Contains(p1))
 		{
-			_0024co.m_selectedPassiveSkillIds.Add(_1);
+			_0024Ho.m_selectedPassiveSkillIds.Add(p1);
 		}
 	}
 
-	public void _0024TRC(int _1)
+	public void _0024sSC(int p1)
 	{
-		if (_0024co.m_selectedPassiveSkillIds.Contains(_1))
+		if (_0024Ho.m_selectedPassiveSkillIds.Contains(p1))
 		{
-			_0024co.m_selectedPassiveSkillIds.Remove(_1);
+			_0024Ho.m_selectedPassiveSkillIds.Remove(p1);
 		}
 	}
 
-	public bool _0024uRC(int _1, int _1)
+	public bool _0024SSC(int p1, int p2)
 	{
 		return true;
 	}
 
-	public List<int> _0024URC()
+	public List<int> _0024tSC()
 	{
-		return _0024co.m_reinforceIds;
+		return _0024Ho.m_reinforceIds;
 	}
 
-	public void _0024vRC(int _1)
+	public void _0024TSC(int p1)
 	{
-		if (!_0024co.m_reinforceIds.Contains(_1))
+		if (!_0024Ho.m_reinforceIds.Contains(p1))
 		{
-			_0024co.m_reinforceIds.Add(_1);
+			_0024Ho.m_reinforceIds.Add(p1);
 		}
 	}
 
-	public Dictionary<int, int> _0024VRC()
+	public Dictionary<int, int> _0024uSC()
 	{
-		return _0024co.m_starCrystalInfo.StarCrystalSlot;
+		return _0024Ho.m_starCrystalInfo.StarCrystalSlot;
 	}
 
-	public IEnumerable<CharacterStargazingStepInfo> _0024wRC()
+	public IEnumerable<CharacterStargazingStepInfo> _0024USC()
 	{
-		return _0024co.m_stargazingInfos;
+		return _0024Ho.m_stargazingInfos;
 	}
 
-	public IEnumerable<CharacterStargazingStepInfo> _0024WRC()
+	public IEnumerable<CharacterStargazingStepInfo> _0024vSC()
 	{
-		return _0024co.m_bigStarStepInfos;
+		return _0024Ho.m_bigStarStepInfos;
 	}
 
-	public int _0024xRC()
+	public int _0024VSC()
 	{
-		return _0024co.m_selectBigStarStepId;
+		return _0024Ho.m_selectBigStarStepId;
 	}
 
-	public WeaponInstanceInfo _0024XRC()
+	public WeaponInstanceInfo _0024wSC()
 	{
-		return _0024co.m_weapon;
+		return _0024Ho.m_weapon;
 	}
 
-	public WeaponOutSideEnhanceInstanceInfo _0024yRC()
+	public WeaponOutSideEnhanceInstanceInfo _0024WSC()
 	{
-		return _0024co.m_weapon.OutSideEnhance;
+		return _0024Ho.m_weapon.OutSideEnhance;
 	}
 
-	public int _0024gBA()
+	public int _0024kBA()
 	{
-		return ++_0024co.m_weapon.EnhanceLevel;
+		return ++_0024Ho.m_weapon.EnhanceLevel;
 	}
 
-	public int _0024YRC()
+	public int _0024xSC()
 	{
-		return _0024co.m_weapon.WeaponId;
+		return _0024Ho.m_weapon.WeaponId;
 	}
 
-	public int _0024zRC()
+	public int _0024XSC()
 	{
-		return _0024XRC().EnhanceLevel;
+		return _0024wSC().EnhanceLevel;
 	}
 
-	public int _0024ZRC()
+	public int _0024ySC()
 	{
-		return _0024XRC().Grade;
+		return _0024wSC().Grade;
 	}
 
-	public ConfigDataWeaponGradeInfo _0024GBA(int _1)
+	public ConfigDataWeaponGradeInfo _0024KBA(int p1)
 	{
 		return null;
 	}
 
-	public SoulItemInfo _0024asC(long _1)
+	public SoulItemInfo _0024YSC(long p1)
 	{
-		SoulItemInfo[] soulItemInfos = _0024XRC().SoulItemInfos;
+		SoulItemInfo[] soulItemInfos = _0024wSC().SoulItemInfos;
 		foreach (SoulItemInfo soulItemInfo in soulItemInfos)
 		{
-			if (soulItemInfo != null && soulItemInfo.InstanceId == _1)
+			if (soulItemInfo != null && soulItemInfo.InstanceId == p1)
 			{
 				return soulItemInfo;
 			}
@@ -614,41 +614,41 @@ public class BattleActorCharacterDataContainer : IBattleActorCharacterDataContai
 		return null;
 	}
 
-	public SoulItemInfo[] _0024AsC()
+	public SoulItemInfo[] _0024zSC()
 	{
-		return _0024XRC().SoulItemInfos;
+		return _0024wSC().SoulItemInfos;
 	}
 
-	public int _0024bsC()
+	public int _0024ZSC()
 	{
 		return 3;
 	}
 
-	public void _0024BsC(int _1, SoulItemInfo _1)
+	public void _0024atC(int p1, SoulItemInfo p2)
 	{
-		if (_1 >= 0 && _1 < _0024bsC())
+		if (p1 >= 0 && p1 < _0024ZSC())
 		{
-			_0024co.m_weapon.SoulItemInfos[_1] = _1;
+			_0024Ho.m_weapon.SoulItemInfos[p1] = p2;
 		}
 	}
 
-	public void _0024csC(long _1)
+	public void _0024AtC(long p1)
 	{
-		int num = _0024CsC(_1);
-		if (num >= 0 && num < _0024bsC())
+		int num = _0024btC(p1);
+		if (num >= 0 && num < _0024ZSC())
 		{
-			_0024co.m_weapon.SoulItemInfos[num] = null;
+			_0024Ho.m_weapon.SoulItemInfos[num] = null;
 		}
 	}
 
-	public int _0024CsC(long _1)
+	public int _0024btC(long p1)
 	{
 		int num = -1;
-		SoulItemInfo[] soulItemInfos = _0024co.m_weapon.SoulItemInfos;
+		SoulItemInfo[] soulItemInfos = _0024Ho.m_weapon.SoulItemInfos;
 		foreach (SoulItemInfo soulItemInfo in soulItemInfos)
 		{
 			num++;
-			if (soulItemInfo != null && soulItemInfo.InstanceId == _1)
+			if (soulItemInfo != null && soulItemInfo.InstanceId == p1)
 			{
 				return num;
 			}
@@ -656,13 +656,13 @@ public class BattleActorCharacterDataContainer : IBattleActorCharacterDataContai
 		return -1;
 	}
 
-	public SoulItemInfo _0024dsC(int _1)
+	public SoulItemInfo _0024BtC(int p1)
 	{
-		return _0024co.m_weapon.SoulItemInfos[_1];
+		return _0024Ho.m_weapon.SoulItemInfos[p1];
 	}
 
-	public int _0024DsC()
+	public int _0024ctC()
 	{
-		return _0024co.m_weapon.SoulItemInfos.Length;
+		return _0024Ho.m_weapon.SoulItemInfos.Length;
 	}
 }

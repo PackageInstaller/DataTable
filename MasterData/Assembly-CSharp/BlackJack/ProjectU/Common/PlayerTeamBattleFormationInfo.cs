@@ -16,31 +16,31 @@ public class PlayerTeamBattleFormationInfo
 
 		public int m_aiTacticId;
 
-		public bool _0024Neb(Item _1)
+		public bool _0024TEb(Item p1)
 		{
-			if (_1 == null)
+			if (p1 == null)
 			{
 				return false;
 			}
-			if (this == _1)
+			if (this == p1)
 			{
 				return true;
 			}
 			Grid2D? location = m_location;
-			Grid2D? location2 = _1.m_location;
-			if (location.HasValue != location2.HasValue || (location.HasValue && Grid2D._0024Bfb(location.GetValueOrDefault(), location2.GetValueOrDefault())))
+			Grid2D? location2 = p1.m_location;
+			if (location.HasValue != location2.HasValue || (location.HasValue && Grid2D._0024HFb(location.GetValueOrDefault(), location2.GetValueOrDefault())))
 			{
 				return false;
 			}
-			if (m_actionValue != _1.m_actionValue)
+			if (m_actionValue != p1.m_actionValue)
 			{
 				return false;
 			}
-			if (m_aiTacticId != _1.m_aiTacticId)
+			if (m_aiTacticId != p1.m_aiTacticId)
 			{
 				return false;
 			}
-			if (!m_charIntanceInfo.Equals(_1.m_charIntanceInfo))
+			if (!m_charIntanceInfo.Equals(p1.m_charIntanceInfo))
 			{
 				return false;
 			}
@@ -73,6 +73,17 @@ public class PlayerTeamBattleFormationInfo
 		public int m_star;
 
 		public int m_skillId;
+
+		public ReInforceItem _0024KKB()
+		{
+			return new ReInforceItem
+			{
+				m_charId = m_charId,
+				m_skinId = m_skinId,
+				m_star = m_star,
+				m_skillId = m_skillId
+			};
+		}
 	}
 
 	public string m_playerCtxKey;

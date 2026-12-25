@@ -29,36 +29,36 @@ public class HuanShouCrystalipTermItemUICtrl : UIControllerBase
 	[AutoBind("./Verb/TitleIconImage", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_titleObj;
 
-	public void ShowItem(int _1, SBSectHuanShouCrystalTermInfo _1, SBSectHuanShouCrystalInstance _1)
+	public void ShowItem(int p1, SBSectHuanShouCrystalTermInfo p2, SBSectHuanShouCrystalInstance p3)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			ConfigDataSBSectHuanShouCrystalTermInfo configDataSBSectHuanShouCrystalTermInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermInfo(_1.TermType);
+			ConfigDataSBSectHuanShouCrystalTermInfo configDataSBSectHuanShouCrystalTermInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermInfo(p2.TermType);
 			if (configDataSBSectHuanShouCrystalTermInfo == null)
 			{
-				Debug.LogErrorFormat("termInfo == null, SBSectHuanShouCrystalTermInfo.SlotIdx = {0}, termType = {1}", _1.SlotIdx, _1.TermType);
+				Debug.LogErrorFormat("termInfo == null, SBSectHuanShouCrystalTermInfo.SlotIdx = {0}, termType = {1}", p2.SlotIdx, p2.TermType);
 			}
-			if (configDataSBSectHuanShouCrystalTermInfo != null && configDataSBSectHuanShouCrystalTermInfo.m_rarity2EffectDict.TryGetValue(_1.Rarity, out var value))
+			if (configDataSBSectHuanShouCrystalTermInfo != null && configDataSBSectHuanShouCrystalTermInfo.m_rarity2EffectDict.TryGetValue(p2.Rarity, out var value))
 			{
-				m_effectDescText.text = ConfigDataUtils._0024MGb(value.DescStrKey);
-				HuanShouUtils.SetRareImg(m_rarityImage, _1.Rarity);
-				bool flag = _1._0024Kme(_1.SlotIdx);
+				m_effectDescText.text = ConfigDataUtils._0024Shb(value.DescStrKey);
+				HuanShouUtils.SetRareImg(m_rarityImage, p2.Rarity);
+				bool flag = p3._0024Zne(p2.SlotIdx);
 				m_mainStateController.SetToUIStateExtra(flag ? "Normal" : "Gray");
 				m_lockTipObj.SetActiveSafely(!flag);
-				m_titleObj.SetActiveSafely(_1: false);
+				m_titleObj.SetActiveSafely(p2: false);
 				if (!flag)
 				{
-					m_lockTipText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouCrystalTermUnlockTip), UIUtility.GetComplexChineseNumber(_1.SlotIdx));
+					m_lockTipText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_HuanShouCrystalTermUnlockTip), UIUtility.GetComplexChineseNumber(p2.SlotIdx));
 				}
 			}
 		}
 		else
 		{
-			m_mainStateController.SetActiveSafely(_1: false);
-			m_lockTipObj.SetActiveSafely(_1: true);
-			m_titleObj.SetActiveSafely(_1: true);
-			int crystalCiTiaoSlotUnlockNeedStage = HuanShouUtils.GetCrystalCiTiaoSlotUnlockNeedStage(_1);
-			m_lockTipText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg7), UIUtility.GetComplexChineseNumber(crystalCiTiaoSlotUnlockNeedStage));
+			m_mainStateController.SetActiveSafely(p2: false);
+			m_lockTipObj.SetActiveSafely(p2: true);
+			m_titleObj.SetActiveSafely(p2: true);
+			int crystalCiTiaoSlotUnlockNeedStage = HuanShouUtils.GetCrystalCiTiaoSlotUnlockNeedStage(p1);
+			m_lockTipText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectMsg7), UIUtility.GetComplexChineseNumber(crystalCiTiaoSlotUnlockNeedStage));
 		}
 	}
 

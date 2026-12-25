@@ -18,8 +18,8 @@ public class ActionProcessActorBuffStoreValueChange : ActionProcess
 
 	public float m_storeValue5;
 
-	public ActionProcessActorBuffStoreValueChange(int _1)
-		: base(_1)
+	public ActionProcessActorBuffStoreValueChange(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ActorBuffStoreValueChange;
 	}

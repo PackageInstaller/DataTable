@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HomeXianLinYouLiOutputUITask(string _1) : UITask("HomeXianLinYouLiOutputUITask")
+public class HomeXianLinYouLiOutputUITask(string p1) : UITask("HomeXianLinYouLiOutputUITask")
 {
 	private HomeXianLinYouLiOutputUIController m_mainUICtrl;
 
@@ -39,8 +39,8 @@ public class HomeXianLinYouLiOutputUITask(string _1) : UITask("HomeXianLinYouLiO
 
 	public static HomeXianLinYouLiOutputUITask StartUITask()
 	{
-		UIIntent uIIntent = new UIIntent("HomeXianLinYouLiOutputUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntent, true) is HomeXianLinYouLiOutputUITask result))
+		UIIntent p = new UIIntent("HomeXianLinYouLiOutputUITask");
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is HomeXianLinYouLiOutputUITask result))
 		{
 			Debug.LogError("start HomeXianLinYouLiOutputUITask failure");
 			return null;
@@ -65,29 +65,29 @@ public class HomeXianLinYouLiOutputUITask(string _1) : UITask("HomeXianLinYouLiO
 
 	protected override void UpdateDataCache()
 	{
-		HomeAutoData homeAutoData = GameStaticVar.gamePlayer._0024lbe();
+		HomeAutoData homeAutoData = GameStaticVar.gamePlayer._0024nce();
 		List<HomeAutoTravelData> list = new List<HomeAutoTravelData>();
 		if (homeAutoData != null && homeAutoData.TravelDatas.Capacity != 0)
 		{
 			list = homeAutoData.TravelDatas;
 		}
-		TravelHomeBuilding travelHomeBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = m_playerContext.GamePlayer._0024bce<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		foreach (HomeAutoTravelData item2 in list)
 		{
 			int cityId = item2.CityId;
 			ConfigDataHomeTravelCityInfo configDataHomeTravelCityInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelCityInfo(cityId);
-			string cityName = ConfigDataUtils._0024MGb(configDataHomeTravelCityInfo.NameLoc);
+			string cityName = ConfigDataUtils._0024Shb(configDataHomeTravelCityInfo.NameLoc);
 			int level = travelHomeBuilding.GetCityInfo(cityId).Level;
-			TravelUIUtility.GetSpecialtyHourRateAndIcon(cityId, level, out var _, out var _2);
-			string cityLevelStr = ConfigDataUtils._0024nGb((StringTableId)(114 + level));
-			List<int> list2 = new List<int> { homeAutoData.FoodId };
+			TravelUIUtility.GetSpecialtyHourRateAndIcon(cityId, level, out var _, out var p2);
+			string cityLevelStr = ConfigDataUtils._0024thb((StringTableId)(114 + level));
+			List<int> p3 = new List<int> { homeAutoData.FoodId };
 			HomeXianLinYouLiOutputItemController.OutputInfo item = new HomeXianLinYouLiOutputItemController.OutputInfo
 			{
 				m_cityName = cityName,
 				m_cityLevelStr = cityLevelStr,
-				m_outputEfficiency = GetHourRate(cityId, level, item2.CharacterIds, list2),
+				m_outputEfficiency = GetHourRate(cityId, level, item2.CharacterIds, p3),
 				m_cityIcon = AssetUtility.GetSprite(configDataHomeTravelCityInfo.BannerImg),
-				m_productIcon = AssetUtility.GetSprite(_2)
+				m_productIcon = AssetUtility.GetSprite(p2)
 			};
 			m_outputInfoList.Add(item);
 		}
@@ -102,26 +102,26 @@ public class HomeXianLinYouLiOutputUITask(string _1) : UITask("HomeXianLinYouLiO
 		m_mainUICtrl.UpdateView(m_outputInfoList);
 	}
 
-	private int GetHourRate(int _1, int _1, List<int> _1, List<int> _1)
+	private int GetHourRate(int p1, int p2, List<int> p3, List<int> p4)
 	{
-		int num = 0;
-		int num2 = 0;
-		ConfigDataHomeTravelCityLevelInfo homeTravelCityLevelConf = ConfigDataLoader.Instance.GetHomeTravelCityLevelConf(_1, _1);
+		int p5 = 0;
+		int p6 = 0;
+		ConfigDataHomeTravelCityLevelInfo homeTravelCityLevelConf = ConfigDataLoader.Instance.GetHomeTravelCityLevelConf(p1, p2);
 		if (homeTravelCityLevelConf != null)
 		{
-			num2 = homeTravelCityLevelConf.ProductIntervalTime;
+			p6 = homeTravelCityLevelConf.ProductIntervalTime;
 			if (homeTravelCityLevelConf.Product.IsIndexValid(0))
 			{
-				num = homeTravelCityLevelConf.Product.get_Item(0).Count;
+				p5 = homeTravelCityLevelConf.Product.get_Item(0).Count;
 			}
 		}
-		double num3 = m_playerContext.GamePlayer._0024mBe(_1, _1, _1);
-		return TravelUIUtility.CalcSpecialtyHourRateByIntervalTimeAndFixValue(num2, num, num3);
+		double p7 = m_playerContext.GamePlayer._0024oCe(p1, p3, p4);
+		return TravelUIUtility.CalcSpecialtyHourRateByIntervalTimeAndFixValue(p6, p5, p7);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});

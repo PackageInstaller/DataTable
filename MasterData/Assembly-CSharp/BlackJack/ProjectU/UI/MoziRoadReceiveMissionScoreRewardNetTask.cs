@@ -9,9 +9,9 @@ public class MoziRoadReceiveMissionScoreRewardNetTask : MoziRoadNetTaskBase<Mozi
 
 	public int RewardId { get; private set; }
 
-	public MoziRoadReceiveMissionScoreRewardNetTask(int _1)
+	public MoziRoadReceiveMissionScoreRewardNetTask(int p1)
 	{
-		RewardId = _1;
+		RewardId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,10 +31,10 @@ public class MoziRoadReceiveMissionScoreRewardNetTask : MoziRoadNetTaskBase<Mozi
 		m_playerContext.EventOnMotseReceiveMissionScoreReward -= OnReceiveMissonScoreRewardAck;
 	}
 
-	private void OnReceiveMissonScoreRewardAck(int _1, int _1, List<BagItem> _1)
+	private void OnReceiveMissonScoreRewardAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p3;
 		OnTransactionComplete();
 	}
 }

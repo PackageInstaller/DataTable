@@ -57,38 +57,38 @@ public class FlopGameTalentTree2LevelItemUIController : RollScrollItem
 		m_levelRewardButton.onClick.AddListener(OnLevelRewardButtonClick);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		int num = GameStaticVar.gamePlayer._0024Kce();
-		m_levelId = _1;
+		int num = GameStaticVar.gamePlayer._0024Mde();
+		m_levelId = p1;
 		ConfigDataTearlessGateFaBaoFacultyTotalLevelEffectInfo configDataTearlessGateFaBaoFacultyTotalLevelEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyTotalLevelEffectInfo(m_levelId);
 		ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyEffectInfo(configDataTearlessGateFaBaoFacultyTotalLevelEffectInfo.EffectIds.Any() ? configDataTearlessGateFaBaoFacultyTotalLevelEffectInfo.EffectIds.get_Item(0) : 0);
 		if (configDataTearlessGateFacultyEffectInfo != null)
 		{
 			m_image.sprite = AssetUtility.GetSprite(configDataTearlessGateFacultyEffectInfo.Icon);
 			m_image.SetNativeSize();
-			m_nameText.text = ConfigDataUtils._0024MGb(configDataTearlessGateFacultyEffectInfo.NameStrKey);
-			m_descText.text = ConfigDataUtils._0024MGb(configDataTearlessGateFacultyEffectInfo.DescStrKey);
+			m_nameText.text = ConfigDataUtils._0024Shb(configDataTearlessGateFacultyEffectInfo.NameStrKey);
+			m_descText.text = ConfigDataUtils._0024Shb(configDataTearlessGateFacultyEffectInfo.DescStrKey);
 		}
 		m_levelText.text = configDataTearlessGateFaBaoFacultyTotalLevelEffectInfo.ID.ToString();
 		m_stateCtrl.SetToUIStateExtra((num >= m_levelId) ? "Normal" : "Grey");
-		int totalLevelProgressRewardId = FlopGameTalentTree2Util.GetTotalLevelProgressRewardId(_1);
-		bool flag = GameStaticVar.gamePlayer._0024Lce(totalLevelProgressRewardId, _1);
-		int totalLevelRewardDropId = FlopGameTalentTree2Util.GetTotalLevelRewardDropId(_1);
+		int totalLevelProgressRewardId = FlopGameTalentTree2Util.GetTotalLevelProgressRewardId(p1);
+		bool flag = GameStaticVar.gamePlayer._0024Nde(totalLevelProgressRewardId, p1);
+		int totalLevelRewardDropId = FlopGameTalentTree2Util.GetTotalLevelRewardDropId(p1);
 		List<ItemInfo> list = new List<ItemInfo>();
 		UIUtility.AddItemInfoToListByDropGroup(totalLevelRewardDropId, list);
 		if ((list.Count == 0) | flag)
 		{
-			m_rewardRoot.SetActiveSafely(_1: false);
+			m_rewardRoot.SetActiveSafely(p2: false);
 			return;
 		}
-		m_rewardRoot.SetActiveSafely(_1: true);
+		m_rewardRoot.SetActiveSafely(p2: true);
 		m_rewardCountText.text = list.get_Item(0).Count.ToString();
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(list.get_Item(0).ItemId);
 		m_rewardImage.sprite = AssetUtility.GetSprite((configDataItemInfo != null) ? configDataItemInfo.ItemIcon : string.Empty);
 	}
 
-	public override void SetSelectState(bool _1)
+	public override void SetSelectState(bool p1)
 	{
 	}
 

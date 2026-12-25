@@ -7,9 +7,9 @@ public sealed class SBSectHuanShouCrystalPlanClearNetTask : NetWorkTaskBase
 {
 	private int m_crystalPlanId;
 
-	public SBSectHuanShouCrystalPlanClearNetTask(int _1)
+	public SBSectHuanShouCrystalPlanClearNetTask(int p1)
 	{
-		m_crystalPlanId = _1;
+		m_crystalPlanId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,9 +36,9 @@ public sealed class SBSectHuanShouCrystalPlanClearNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendSBSectHuanShouCrystalPlanClearReq(m_crystalPlanId);
 	}
 
-	private void OnSBSectHuanShouCrystalPlanClearAck(int _1, int _1)
+	private void OnSBSectHuanShouCrystalPlanClearAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -54,43 +54,43 @@ public class StoreGiftPanelNew : StoreNormalPanel<StoreGiftWareItem, GiftWareIte
 		m_scrollrc.onValueChanged.AddListener(OnScrollValueChange);
 	}
 
-	private void OnItemCreated(GameObject _1, bool _1)
+	private void OnItemCreated(GameObject p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			StoreGiftWareItem component = _1.GetComponent<StoreGiftWareItem>();
+			StoreGiftWareItem component = p1.GetComponent<StoreGiftWareItem>();
 			component.BuyOperation = OnBuy;
-			ScrollItemBaseUIController component2 = _1.GetComponent<ScrollItemBaseUIController>();
+			ScrollItemBaseUIController component2 = p1.GetComponent<ScrollItemBaseUIController>();
 			component2.Init(component);
 			component2.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(component2.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnItemFill));
 			component2.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(component2.EventOnUIItemClick, new Action<UIControllerBase>(component.OnClickBuyButton));
 		}
 	}
 
-	private void OnItemFill(UIControllerBase _1)
+	private void OnItemFill(UIControllerBase p1)
 	{
-		StoreGiftWareItem storeGiftWareItem = _1 as StoreGiftWareItem;
-		ScrollItemBaseUIController component = _1.GetComponent<ScrollItemBaseUIController>();
+		StoreGiftWareItem storeGiftWareItem = p1 as StoreGiftWareItem;
+		ScrollItemBaseUIController component = p1.GetComponent<ScrollItemBaseUIController>();
 		if (!(storeGiftWareItem == null) && component.ItemIndex >= 0 && component.ItemIndex < m_itemdts.Count)
 		{
 			storeGiftWareItem.FillItem(m_itemdts.get_Item(component.ItemIndex));
 		}
 	}
 
-	private void OnScrollValueChange(Vector2 _1)
+	private void OnScrollValueChange(Vector2 p1)
 	{
 		(m_goshelvesRoot.transform as RectTransform).anchoredPosition = m_scrollrc.content.anchoredPosition;
 	}
 
-	public void UpdateContent(StoreId _1)
+	public void UpdateContent(StoreId p1)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		OnSelectStore(_1);
+		gameObject.SetActiveSafely(p2: true);
+		OnSelectStore(p1);
 	}
 
-	public void OnSelectStore(StoreId _1)
+	public void OnSelectStore(StoreId p1)
 	{
-		m_showStoreId = _1;
+		m_showStoreId = p1;
 		UpdateView();
 	}
 
@@ -99,20 +99,20 @@ public class StoreGiftPanelNew : StoreNormalPanel<StoreGiftWareItem, GiftWareIte
 		UpdateView();
 	}
 
-	public override void SelectGoods(int _1)
+	public override void SelectGoods(int p1)
 	{
 		for (int i = 0; i < m_itemdts.Count; i++)
 		{
 			GiftWareItemData obj = m_itemdts.get_Item(i);
 			if (obj.IsFixStoreItem)
 			{
-				if (obj.ItemGold.storeitemId == _1)
+				if (obj.ItemGold.storeitemId == p1)
 				{
 					BuyOperation(obj);
 					break;
 				}
 			}
-			else if (obj.ItemCfg != null && obj.ItemCfg.ID == _1 && obj.CanBuy)
+			else if (obj.ItemCfg != null && obj.ItemCfg.ID == p1 && obj.CanBuy)
 			{
 				BuyOperation(obj);
 				break;
@@ -120,9 +120,9 @@ public class StoreGiftPanelNew : StoreNormalPanel<StoreGiftWareItem, GiftWareIte
 		}
 	}
 
-	public static StoreId GetFixedStoreIdByGift(StoreId _1)
+	public static StoreId GetFixedStoreIdByGift(StoreId p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			StoreId.StoreId_SpGift => StoreId.StoreId_GiftFree, 
 			StoreId.StoreId_LevelGift => StoreId.StoreId_LevelGiftFree, 
@@ -141,10 +141,10 @@ public class StoreGiftPanelNew : StoreNormalPanel<StoreGiftWareItem, GiftWareIte
 		StoreId fixedStoreIdByGift = GetFixedStoreIdByGift(m_showStoreId);
 		if (fixedStoreIdByGift != StoreId.StoreId_None)
 		{
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD((int)fixedStoreIdByGift);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024fvD((int)fixedStoreIdByGift);
 			if (fixedStore != null)
 			{
-				foreach (FixedStoreItem item in fixedStore._0024kib())
+				foreach (FixedStoreItem item in fixedStore._0024qIb())
 				{
 					if (StoreGoldPanel.IsShouldShow(item))
 					{
@@ -154,22 +154,22 @@ public class StoreGiftPanelNew : StoreNormalPanel<StoreGiftWareItem, GiftWareIte
 							StoreItem = null,
 							ItemGold = new GoldWareItemData
 							{
-								currencyType = item._0024nHb(),
-								info = item._0024MHb(),
-								price = item._0024NHb(currServerTime),
-								storeitemId = item._0024mHb(),
+								currencyType = item._0024tib(),
+								info = item._0024Sib(),
+								price = item._0024Tib(currServerTime),
+								storeitemId = item._0024sib(),
 								storeitemIdx = m_itemdts.Count,
-								showrefresh = item._0024XHb(),
-								refreshTime = item._0024yHb(),
-								limittimes = item._0024THb(),
-								maxtimes = item._0024uHb(),
+								showrefresh = item._0024DIb(),
+								refreshTime = item._0024eIb(),
+								limittimes = item._0024Zib(),
+								maxtimes = item._0024aIb(),
 								refreshType = item.RefreshType,
 								resetParam = item.ResetParam,
 								lockedType = item.LockType,
-								lockParam1 = item._0024dib(),
-								lockLevel = item._0024Dib(),
-								normalprice = item._0024tHb(),
-								hasdiscount = item._0024PHb(currServerTime),
+								lockParam1 = item._0024jIb(),
+								lockLevel = item._0024JIb(),
+								normalprice = item._0024zib(),
+								hasdiscount = item._0024Vib(currServerTime),
 								itemrandom = null,
 								itemfix = item
 							}
@@ -184,7 +184,7 @@ public class StoreGiftPanelNew : StoreNormalPanel<StoreGiftWareItem, GiftWareIte
 			bool flag = value.GiftType == GiftType.GiftType_Item || value.GiftType == GiftType.GiftType_BackFlow || value.GiftType == GiftType.GiftType_Collection;
 			if (((value.StoreId == m_showStoreId) & flag) && GameDoPay.CheckGoods(value.CommodityID))
 			{
-				GiftStoreItem giftStoreItem = PlayerContext.GamePlayer._0024lzD(value.ID);
+				GiftStoreItem giftStoreItem = PlayerContext.GamePlayer._0024nae(value.ID);
 				if (StoreGiftPanel.IsValidGiftGood(value, giftStoreItem, currServerTime, value.StoreId == StoreId.StoreId_NewPlayerLimitGift))
 				{
 					m_itemdts.Add(new GiftWareItemData
@@ -215,25 +215,25 @@ public class StoreGiftPanelNew : StoreNormalPanel<StoreGiftWareItem, GiftWareIte
 		}
 	}
 
-	public int SortDefault(GiftWareItemData _1, GiftWareItemData _1)
+	public int SortDefault(GiftWareItemData p1, GiftWareItemData p2)
 	{
-		if (_1.IsFixStoreItem && _1.IsFixStoreItem)
+		if (p1.IsFixStoreItem && p2.IsFixStoreItem)
 		{
-			return _1.ItemGold.storeitemIdx - _1.ItemGold.storeitemIdx;
+			return p1.ItemGold.storeitemIdx - p2.ItemGold.storeitemIdx;
 		}
-		if (_1.IsFixStoreItem)
+		if (p1.IsFixStoreItem)
 		{
 			return -1;
 		}
-		if (_1.IsFixStoreItem)
+		if (p2.IsFixStoreItem)
 		{
 			return 1;
 		}
-		ConfigDataGiftStoreItemInfo _2 = null;
-		GiftStoreItem _3 = null;
+		ConfigDataGiftStoreItemInfo p3 = null;
+		GiftStoreItem p4 = null;
 		DateTime currServerTime = PlayerContext.GetCurrServerTime();
-		bool flag = StoreGiftWareItem.IsGiftItemSellOut(_1.StoreItem, _1.ItemCfg, ref _2, ref _3) || !(_1.EndSaleTime > currServerTime);
-		bool flag2 = StoreGiftWareItem.IsGiftItemSellOut(_1.StoreItem, _1.ItemCfg, ref _2, ref _3) || !(_1.EndSaleTime > currServerTime);
+		bool flag = StoreGiftWareItem.IsGiftItemSellOut(p1.StoreItem, p1.ItemCfg, ref p3, ref p4) || !(p1.EndSaleTime > currServerTime);
+		bool flag2 = StoreGiftWareItem.IsGiftItemSellOut(p2.StoreItem, p2.ItemCfg, ref p3, ref p4) || !(p2.EndSaleTime > currServerTime);
 		if (flag && !flag2)
 		{
 			return 1;
@@ -242,48 +242,48 @@ public class StoreGiftPanelNew : StoreNormalPanel<StoreGiftWareItem, GiftWareIte
 		{
 			return -1;
 		}
-		int num = _1.Sort - _1.Sort;
+		int num = p1.Sort - p2.Sort;
 		if (num != 0)
 		{
 			return num;
 		}
-		return _1.ItemCfg.ID - _1.ItemCfg.ID;
+		return p1.ItemCfg.ID - p2.ItemCfg.ID;
 	}
 
-	public int SortForLevelGift(GiftWareItemData _1, GiftWareItemData _1)
+	public int SortForLevelGift(GiftWareItemData p1, GiftWareItemData p2)
 	{
-		int playerBuyMinLevel = _1.PlayerBuyMinLevel;
-		int playerBuyMinLevel2 = _1.PlayerBuyMinLevel;
+		int playerBuyMinLevel = p1.PlayerBuyMinLevel;
+		int playerBuyMinLevel2 = p2.PlayerBuyMinLevel;
 		if (playerBuyMinLevel != playerBuyMinLevel2)
 		{
 			return playerBuyMinLevel.CompareTo(playerBuyMinLevel2);
 		}
-		int num = ((!(_1.Price <= 0.0)) ? 1 : 0);
-		int num2 = ((!(_1.Price <= 0.0)) ? 1 : 0);
+		int num = ((!(p1.Price <= 0.0)) ? 1 : 0);
+		int num2 = ((!(p2.Price <= 0.0)) ? 1 : 0);
 		if (num != num2)
 		{
 			return num.CompareTo(num2);
 		}
-		int sort = _1.Sort;
-		int sort2 = _1.Sort;
+		int sort = p1.Sort;
+		int sort2 = p2.Sort;
 		if (sort != sort2)
 		{
 			return sort.CompareTo(sort2);
 		}
-		int num3 = (_1.IsFixStoreItem ? _1.ItemGold.itemfix.Cfg.ID : _1.ItemCfg.ID);
-		int value = (_1.IsFixStoreItem ? _1.ItemGold.itemfix.Cfg.ID : _1.ItemCfg.ID);
+		int num3 = (p1.IsFixStoreItem ? p1.ItemGold.itemfix.Cfg.ID : p1.ItemCfg.ID);
+		int value = (p2.IsFixStoreItem ? p2.ItemGold.itemfix.Cfg.ID : p2.ItemCfg.ID);
 		return num3.CompareTo(value);
 	}
 
-	public void OnBuy(StoreGiftWareItem _1)
+	public void OnBuy(StoreGiftWareItem p1)
 	{
 		if (BuyOperation != null)
 		{
-			BuyOperation(_1.m_data);
+			BuyOperation(p1.m_data);
 		}
 	}
 
-	public bool HasValidGoods(int _1, ref string _1)
+	public bool HasValidGoods(int p1, ref string p2)
 	{
 		return false;
 	}

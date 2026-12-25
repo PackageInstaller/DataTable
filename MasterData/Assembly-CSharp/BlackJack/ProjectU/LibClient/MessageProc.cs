@@ -1,3 +1,3 @@
 namespace BlackJack.ProjectU.LibClient;
 
-public delegate bool MessageProc(int _1, object _1);
+public delegate bool MessageProc(int p1, object p2);

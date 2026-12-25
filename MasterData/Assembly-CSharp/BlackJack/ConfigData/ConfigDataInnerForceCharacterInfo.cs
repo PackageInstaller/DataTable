@@ -88,14 +88,14 @@ public sealed class ConfigDataInnerForceCharacterInfo : IMessage<ConfigDataInner
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataInnerForceCharacterInfo(ConfigDataInnerForceCharacterInfo _1)
+	public ConfigDataInnerForceCharacterInfo(ConfigDataInnerForceCharacterInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ArcaneSkills_ = _1.ArcaneSkills_.Clone();
-		RefinedTemplateId_ = _1.RefinedTemplateId_;
-		NeedCharLevel_ = _1.NeedCharLevel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ArcaneSkills_ = p1.ArcaneSkills_.Clone();
+		RefinedTemplateId_ = p1.RefinedTemplateId_;
+		NeedCharLevel_ = p1.NeedCharLevel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataInnerForceCharacterInfo : IMessage<ConfigDataInner
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataInnerForceCharacterInfo);
+		return Equals(p1 as ConfigDataInnerForceCharacterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataInnerForceCharacterInfo _1)
+	public bool Equals(ConfigDataInnerForceCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ArcaneSkills_.Equals(_1.ArcaneSkills_))
+		if (!ArcaneSkills_.Equals(p1.ArcaneSkills_))
 		{
 			return false;
 		}
-		if (RefinedTemplateId != _1.RefinedTemplateId)
+		if (RefinedTemplateId != p1.RefinedTemplateId)
 		{
 			return false;
 		}
-		if (NeedCharLevel != _1.NeedCharLevel)
+		if (NeedCharLevel != p1.NeedCharLevel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataInnerForceCharacterInfo : IMessage<ConfigDataInner
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ArcaneSkills_.WriteTo(_1, _repeated_ArcaneSkills_codec);
+		ArcaneSkills_.WriteTo(p1, _repeated_ArcaneSkills_codec);
 		if (RefinedTemplateId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RefinedTemplateId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RefinedTemplateId);
 		}
 		if (NeedCharLevel != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(NeedCharLevel);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(NeedCharLevel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,20 +220,20 @@ public sealed class ConfigDataInnerForceCharacterInfo : IMessage<ConfigDataInner
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataInnerForceCharacterInfo _1)
+	public void MergeFrom(ConfigDataInnerForceCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ArcaneSkills_ == CommonFields.DefaultInts)
 		{
 			ArcaneSkills_ = CommonFields.TempInts;
-			ArcaneSkills_.Add(_1.ArcaneSkills_);
+			ArcaneSkills_.Add(p1.ArcaneSkills_);
 			if (ArcaneSkills_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -245,39 +245,39 @@ public sealed class ConfigDataInnerForceCharacterInfo : IMessage<ConfigDataInner
 		}
 		else
 		{
-			ArcaneSkills_.Add(_1.ArcaneSkills_);
+			ArcaneSkills_.Add(p1.ArcaneSkills_);
 		}
-		if (_1.RefinedTemplateId != 0)
+		if (p1.RefinedTemplateId != 0)
 		{
-			RefinedTemplateId = _1.RefinedTemplateId;
+			RefinedTemplateId = p1.RefinedTemplateId;
 		}
-		if (_1.NeedCharLevel != 0)
+		if (p1.NeedCharLevel != 0)
 		{
-			NeedCharLevel = _1.NeedCharLevel;
+			NeedCharLevel = p1.NeedCharLevel;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (ArcaneSkills_ == CommonFields.DefaultInts)
 				{
 					ArcaneSkills_ = CommonFields.TempInts;
-					ArcaneSkills_.AddEntriesFrom(_1, _repeated_ArcaneSkills_codec);
+					ArcaneSkills_.AddEntriesFrom(p1, _repeated_ArcaneSkills_codec);
 					if (ArcaneSkills_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -289,14 +289,14 @@ public sealed class ConfigDataInnerForceCharacterInfo : IMessage<ConfigDataInner
 				}
 				else
 				{
-					ArcaneSkills_.AddEntriesFrom(_1, _repeated_ArcaneSkills_codec);
+					ArcaneSkills_.AddEntriesFrom(p1, _repeated_ArcaneSkills_codec);
 				}
 				break;
 			case 32u:
-				RefinedTemplateId = _1.ReadInt32();
+				RefinedTemplateId = p1.ReadInt32();
 				break;
 			case 40u:
-				NeedCharLevel = _1.ReadInt32();
+				NeedCharLevel = p1.ReadInt32();
 				break;
 			}
 		}

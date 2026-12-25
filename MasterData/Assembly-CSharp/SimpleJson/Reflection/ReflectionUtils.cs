@@ -10,13 +10,13 @@ namespace SimpleJson.Reflection;
 [GeneratedCode("reflection-utils", "1.0.0")]
 internal class ReflectionUtils
 {
-	public delegate object GetDelegate(object _1);
+	public delegate object GetDelegate(object p1);
 
-	public delegate void SetDelegate(object _1, object _1);
+	public delegate void SetDelegate(object p1, object p2);
 
-	public delegate object ConstructorDelegate(params object[] _1);
+	public delegate object ConstructorDelegate(params object[] p1);
 
-	public delegate TValue ThreadSafeDictionaryValueFactory<TKey, TValue>(TKey _1);
+	public delegate TValue ThreadSafeDictionaryValueFactory<TKey, TValue>(TKey p1);
 
 	public sealed class ThreadSafeDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICollection<KeyValuePair<TKey, TValue>>, IEnumerable<KeyValuePair<TKey, TValue>>, IEnumerable
 	{
@@ -30,11 +30,11 @@ internal class ReflectionUtils
 
 		public ICollection<TValue> Values => _dictionary.Values;
 
-		public TValue this[TKey _1]
+		public TValue this[TKey p1]
 		{
 			get
 			{
-				return Get(_1);
+				return Get(p1);
 			}
 			set
 			{
@@ -52,70 +52,70 @@ internal class ReflectionUtils
 			}
 		}
 
-		public ThreadSafeDictionary(ThreadSafeDictionaryValueFactory<TKey, TValue> _1)
+		public ThreadSafeDictionary(ThreadSafeDictionaryValueFactory<TKey, TValue> p1)
 		{
-			_valueFactory = _1;
+			_valueFactory = p1;
 		}
 
-		private TValue Get(TKey _1)
+		private TValue Get(TKey p1)
 		{
 			if (_dictionary == null)
 			{
-				return AddValue(_1);
+				return AddValue(p1);
 			}
-			if (!_dictionary.TryGetValue(_1, out var value))
+			if (!_dictionary.TryGetValue(p1, out var value))
 			{
-				return AddValue(_1);
+				return AddValue(p1);
 			}
 			return value;
 		}
 
-		private TValue AddValue(TKey _1)
+		private TValue AddValue(TKey p1)
 		{
-			TValue val = _valueFactory(_1);
+			TValue val = _valueFactory(p1);
 			lock (_lock)
 			{
 				if (_dictionary == null)
 				{
 					_dictionary = new Dictionary<TKey, TValue>();
-					_dictionary.set_Item(_1, val);
+					_dictionary.set_Item(p1, val);
 				}
 				else
 				{
-					if (_dictionary.TryGetValue(_1, out var value))
+					if (_dictionary.TryGetValue(p1, out var value))
 					{
 						return value;
 					}
 					Dictionary<TKey, TValue> dictionary = new Dictionary<TKey, TValue>(_dictionary);
-					dictionary.set_Item(_1, val);
+					dictionary.set_Item(p1, val);
 					_dictionary = dictionary;
 				}
 			}
 			return val;
 		}
 
-		public void Add(TKey _1, TValue _1)
+		public void Add(TKey p1, TValue p2)
 		{
 			throw new NotImplementedException();
 		}
 
-		public bool ContainsKey(TKey _1)
+		public bool ContainsKey(TKey p1)
 		{
-			return _dictionary.ContainsKey(_1);
+			return _dictionary.ContainsKey(p1);
 		}
 
-		public bool Remove(TKey _1)
+		public bool Remove(TKey p1)
 		{
 			throw new NotImplementedException();
 		}
 
-		public bool TryGetValue(TKey _1, out TValue _1)
+		public bool TryGetValue(TKey p1, out TValue p2)
 		{
-			_1 = this[_1];
+			p2 = this[p1];
 			return true;
 		}
 
-		public void Add(KeyValuePair<TKey, TValue> _1)
+		public void Add(KeyValuePair<TKey, TValue> p1)
 		{
 			throw new NotImplementedException();
 		}
@@ -125,17 +125,17 @@ internal class ReflectionUtils
 			throw new NotImplementedException();
 		}
 
-		public bool Contains(KeyValuePair<TKey, TValue> _1)
+		public bool Contains(KeyValuePair<TKey, TValue> p1)
 		{
 			throw new NotImplementedException();
 		}
 
-		public void CopyTo(KeyValuePair<TKey, TValue>[] _1, int _1)
+		public void CopyTo(KeyValuePair<TKey, TValue>[] p1, int p2)
 		{
 			throw new NotImplementedException();
 		}
 
-		public bool Remove(KeyValuePair<TKey, TValue> _1)
+		public bool Remove(KeyValuePair<TKey, TValue> p1)
 		{
 			throw new NotImplementedException();
 		}
@@ -153,58 +153,58 @@ internal class ReflectionUtils
 
 	private static readonly object[] EmptyObjects = new object[0];
 
-	public static Type GetTypeInfo(Type _1)
+	public static Type GetTypeInfo(Type p1)
 	{
-		return _1;
+		return p1;
 	}
 
-	public static Attribute GetAttribute(MemberInfo _1, Type _1)
+	public static Attribute GetAttribute(MemberInfo p1, Type p2)
 	{
-		if (_1 == null || _1 == null || !Attribute.IsDefined(_1, _1))
+		if (p1 == null || p2 == null || !Attribute.IsDefined(p1, p2))
 		{
 			return null;
 		}
-		return Attribute.GetCustomAttribute(_1, _1);
+		return Attribute.GetCustomAttribute(p1, p2);
 	}
 
-	public static Type GetGenericListElementType(Type _1)
+	public static Type GetGenericListElementType(Type p1)
 	{
-		foreach (Type item in (IEnumerable<Type>)_1.GetInterfaces())
+		foreach (Type item in (IEnumerable<Type>)p1.GetInterfaces())
 		{
 			if (IsTypeGeneric(item) && item.GetGenericTypeDefinition() == typeof(IList<>))
 			{
 				return GetGenericTypeArguments(item)[0];
 			}
 		}
-		return GetGenericTypeArguments(_1)[0];
+		return GetGenericTypeArguments(p1)[0];
 	}
 
-	public static Attribute GetAttribute(Type _1, Type _1)
+	public static Attribute GetAttribute(Type p1, Type p2)
 	{
-		if (_1 == null || _1 == null || !Attribute.IsDefined(_1, _1))
+		if (p1 == null || p2 == null || !Attribute.IsDefined(p1, p2))
 		{
 			return null;
 		}
-		return Attribute.GetCustomAttribute(_1, _1);
+		return Attribute.GetCustomAttribute(p1, p2);
 	}
 
-	public static Type[] GetGenericTypeArguments(Type _1)
+	public static Type[] GetGenericTypeArguments(Type p1)
 	{
-		return _1.GetGenericArguments();
+		return p1.GetGenericArguments();
 	}
 
-	public static bool IsTypeGeneric(Type _1)
+	public static bool IsTypeGeneric(Type p1)
 	{
-		return GetTypeInfo(_1).IsGenericType;
+		return GetTypeInfo(p1).IsGenericType;
 	}
 
-	public static bool IsTypeGenericeCollectionInterface(Type _1)
+	public static bool IsTypeGenericeCollectionInterface(Type p1)
 	{
-		if (!IsTypeGeneric(_1))
+		if (!IsTypeGeneric(p1))
 		{
 			return false;
 		}
-		Type genericTypeDefinition = _1.GetGenericTypeDefinition();
+		Type genericTypeDefinition = p1.GetGenericTypeDefinition();
 		if (!(genericTypeDefinition == typeof(IList<>)) && !(genericTypeDefinition == typeof(ICollection<>)))
 		{
 			return genericTypeDefinition == typeof(IEnumerable<>);
@@ -212,58 +212,58 @@ internal class ReflectionUtils
 		return true;
 	}
 
-	public static bool IsAssignableFrom(Type _1, Type _1)
+	public static bool IsAssignableFrom(Type p1, Type p2)
 	{
-		return GetTypeInfo(_1).IsAssignableFrom(GetTypeInfo(_1));
+		return GetTypeInfo(p1).IsAssignableFrom(GetTypeInfo(p2));
 	}
 
-	public static bool IsTypeDictionary(Type _1)
+	public static bool IsTypeDictionary(Type p1)
 	{
-		if (typeof(IDictionary).IsAssignableFrom(_1))
+		if (typeof(IDictionary).IsAssignableFrom(p1))
 		{
 			return true;
 		}
-		if (!GetTypeInfo(_1).IsGenericType)
+		if (!GetTypeInfo(p1).IsGenericType)
 		{
 			return false;
 		}
-		return _1.GetGenericTypeDefinition() == typeof(IDictionary<, >);
+		return p1.GetGenericTypeDefinition() == typeof(IDictionary<, >);
 	}
 
-	public static bool IsNullableType(Type _1)
+	public static bool IsNullableType(Type p1)
 	{
-		if (GetTypeInfo(_1).IsGenericType)
+		if (GetTypeInfo(p1).IsGenericType)
 		{
-			return _1.GetGenericTypeDefinition() == typeof(Nullable<>);
+			return p1.GetGenericTypeDefinition() == typeof(Nullable<>);
 		}
 		return false;
 	}
 
-	public static object ToNullableType(object _1, Type _1)
+	public static object ToNullableType(object p1, Type p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return Convert.ChangeType(_1, Nullable.GetUnderlyingType(_1), CultureInfo.InvariantCulture);
+			return Convert.ChangeType(p1, Nullable.GetUnderlyingType(p2), CultureInfo.InvariantCulture);
 		}
 		return null;
 	}
 
-	public static bool IsValueType(Type _1)
+	public static bool IsValueType(Type p1)
 	{
-		return GetTypeInfo(_1).IsValueType;
+		return GetTypeInfo(p1).IsValueType;
 	}
 
-	public static IEnumerable<ConstructorInfo> GetConstructors(Type _1)
+	public static IEnumerable<ConstructorInfo> GetConstructors(Type p1)
 	{
-		return _1.GetConstructors();
+		return p1.GetConstructors();
 	}
 
-	public static ConstructorInfo GetConstructorInfo(Type _1, params Type[] _1)
+	public static ConstructorInfo GetConstructorInfo(Type p1, params Type[] p2)
 	{
-		foreach (ConstructorInfo constructor in GetConstructors(_1))
+		foreach (ConstructorInfo constructor in GetConstructors(p1))
 		{
 			ParameterInfo[] parameters = constructor.GetParameters();
-			if (_1.Length != parameters.Length)
+			if (p2.Length != parameters.Length)
 			{
 				continue;
 			}
@@ -272,7 +272,7 @@ internal class ReflectionUtils
 			ParameterInfo[] parameters2 = constructor.GetParameters();
 			for (int i = 0; i < parameters2.Length; i++)
 			{
-				if (parameters2[i].ParameterType != _1[num])
+				if (parameters2[i].ParameterType != p2[num])
 				{
 					flag = false;
 					break;
@@ -286,44 +286,44 @@ internal class ReflectionUtils
 		return null;
 	}
 
-	public static IEnumerable<PropertyInfo> GetProperties(Type _1)
+	public static IEnumerable<PropertyInfo> GetProperties(Type p1)
 	{
-		return _1.GetProperties(BindingFlags.Instance | BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic);
+		return p1.GetProperties(BindingFlags.Instance | BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic);
 	}
 
-	public static IEnumerable<FieldInfo> GetFields(Type _1)
+	public static IEnumerable<FieldInfo> GetFields(Type p1)
 	{
-		return _1.GetFields(BindingFlags.Instance | BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic);
+		return p1.GetFields(BindingFlags.Instance | BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic);
 	}
 
-	public static MethodInfo GetGetterMethodInfo(PropertyInfo _1)
+	public static MethodInfo GetGetterMethodInfo(PropertyInfo p1)
 	{
-		return _1.GetGetMethod(nonPublic: true);
+		return p1.GetGetMethod(nonPublic: true);
 	}
 
-	public static MethodInfo GetSetterMethodInfo(PropertyInfo _1)
+	public static MethodInfo GetSetterMethodInfo(PropertyInfo p1)
 	{
-		return _1.GetSetMethod(nonPublic: true);
+		return p1.GetSetMethod(nonPublic: true);
 	}
 
-	public static ConstructorDelegate GetContructor(ConstructorInfo _1)
+	public static ConstructorDelegate GetContructor(ConstructorInfo p1)
 	{
-		return GetConstructorByReflection(_1);
+		return GetConstructorByReflection(p1);
 	}
 
-	public static ConstructorDelegate GetContructor(Type _1, params Type[] _1)
+	public static ConstructorDelegate GetContructor(Type p1, params Type[] p2)
 	{
-		return GetConstructorByReflection(_1, _1);
+		return GetConstructorByReflection(p1, p2);
 	}
 
-	public static ConstructorDelegate GetConstructorByReflection(ConstructorInfo _1)
+	public static ConstructorDelegate GetConstructorByReflection(ConstructorInfo p1)
 	{
-		return (object[] parameters) => _1.Invoke(parameters);
+		return (object[] parameters) => p1.Invoke(parameters);
 	}
 
-	public static ConstructorDelegate GetConstructorByReflection(Type _1, params Type[] _1)
+	public static ConstructorDelegate GetConstructorByReflection(Type p1, params Type[] p2)
 	{
-		ConstructorInfo constructorInfo = GetConstructorInfo(_1, _1);
+		ConstructorInfo constructorInfo = GetConstructorInfo(p1, p2);
 		if (!(constructorInfo == null))
 		{
 			return GetConstructorByReflection(constructorInfo);
@@ -331,51 +331,51 @@ internal class ReflectionUtils
 		return null;
 	}
 
-	public static GetDelegate GetGetMethod(PropertyInfo _1)
+	public static GetDelegate GetGetMethod(PropertyInfo p1)
 	{
-		return GetGetMethodByReflection(_1);
+		return GetGetMethodByReflection(p1);
 	}
 
-	public static GetDelegate GetGetMethod(FieldInfo _1)
+	public static GetDelegate GetGetMethod(FieldInfo p1)
 	{
-		return GetGetMethodByReflection(_1);
+		return GetGetMethodByReflection(p1);
 	}
 
-	public static GetDelegate GetGetMethodByReflection(PropertyInfo _1)
+	public static GetDelegate GetGetMethodByReflection(PropertyInfo p1)
 	{
-		MethodInfo methodInfo = GetGetterMethodInfo(_1);
+		MethodInfo methodInfo = GetGetterMethodInfo(p1);
 		return (object obj) => methodInfo.Invoke(obj, EmptyObjects);
 	}
 
-	public static GetDelegate GetGetMethodByReflection(FieldInfo _1)
+	public static GetDelegate GetGetMethodByReflection(FieldInfo p1)
 	{
-		return (object obj) => _1.GetValue(obj);
+		return (object obj) => p1.GetValue(obj);
 	}
 
-	public static SetDelegate GetSetMethod(PropertyInfo _1)
+	public static SetDelegate GetSetMethod(PropertyInfo p1)
 	{
-		return GetSetMethodByReflection(_1);
+		return GetSetMethodByReflection(p1);
 	}
 
-	public static SetDelegate GetSetMethod(FieldInfo _1)
+	public static SetDelegate GetSetMethod(FieldInfo p1)
 	{
-		return GetSetMethodByReflection(_1);
+		return GetSetMethodByReflection(p1);
 	}
 
-	public static SetDelegate GetSetMethodByReflection(PropertyInfo _1)
+	public static SetDelegate GetSetMethodByReflection(PropertyInfo p1)
 	{
-		MethodInfo methodInfo = GetSetterMethodInfo(_1);
+		MethodInfo methodInfo = GetSetterMethodInfo(p1);
 		return (object obj, object obj2) =>
 		{
 			methodInfo.Invoke(obj, new object[1] { obj2 });
 		};
 	}
 
-	public static SetDelegate GetSetMethodByReflection(FieldInfo _1)
+	public static SetDelegate GetSetMethodByReflection(FieldInfo p1)
 	{
 		return (object obj, object value) =>
 		{
-			_1.SetValue(obj, value);
+			p1.SetValue(obj, value);
 		};
 	}
 }

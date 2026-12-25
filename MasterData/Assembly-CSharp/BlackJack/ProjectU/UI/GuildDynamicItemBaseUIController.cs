@@ -65,10 +65,10 @@ public class GuildDynamicItemBaseUIController : MonoBehaviour
 		return transform.GetComponent<ButtonEx>();
 	}
 
-	public virtual void UpdateInfo(GuildMomentInfo _1, bool _1)
+	public virtual void UpdateInfo(GuildMomentInfo p1, bool p2)
 	{
-		MomentInfo = _1;
-		if (_1 != null)
+		MomentInfo = p1;
+		if (p1 != null)
 		{
 			UpdateSystemTimeTxt();
 			UpdateCharGroup();
@@ -82,14 +82,14 @@ public class GuildDynamicItemBaseUIController : MonoBehaviour
 		{
 			return;
 		}
-		m_sendTime.SetActiveSafely(_1: true);
+		m_sendTime.SetActiveSafely(p2: true);
 		if (m_sendTimeTxt != null)
 		{
 			DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
 			DateTime sendTime = MomentInfo.SendTime;
 			if (sendTime.Day < currServerTime.Day)
 			{
-				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
+				string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
 				m_sendTimeTxt.text = sendTime.ToString(text);
 			}
 			else
@@ -109,9 +109,9 @@ public class GuildDynamicItemBaseUIController : MonoBehaviour
 			{
 				Image component = m_charImageGroup.GetComponent<Image>();
 				Image component2 = m_charImageGroup.Find("CharImage").GetComponent<Image>();
-				Transform transform = m_charImageGroup.Find("CharImage/HeadFrameDummy");
+				Transform p = m_charImageGroup.Find("CharImage/HeadFrameDummy");
 				m_charImageGroup.Find("CharImage/LevelImage/Text").GetComponent<Text>().text = guildMemeberInfoByUserId.Summary.Level.ToString();
-				UIUtility.SetPlayerHead(guildMemeberInfoByUserId.Summary, component2, component, transform);
+				UIUtility.SetPlayerHead(guildMemeberInfoByUserId.Summary, component2, component, p);
 			}
 			if (m_charNameGroup != null)
 			{

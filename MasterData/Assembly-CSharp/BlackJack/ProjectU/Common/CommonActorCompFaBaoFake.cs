@@ -4,110 +4,110 @@ namespace BlackJack.ProjectU.Common;
 
 public class CommonActorCompFaBaoFake : ICommonActorCompFaBao, ICommonActorComp, ICommonActorFaBao, ICommonActorFaBaoBasic, ICommonActorFaBaoForge, ICommonActorFaBaoSoul
 {
-	public bool _0024dnC()
+	public bool _0024BoC()
 	{
 		return true;
 	}
 
-	public bool _0024DnC()
+	public bool _0024coC()
 	{
 		return true;
 	}
 
-	public ConfigDataFaBaoInfo _0024nNC()
+	public ConfigDataFaBaoInfo _0024LOC()
 	{
 		return null;
 	}
 
-	public void _0024NNC()
+	public void _0024mOC()
 	{
 	}
 
-	public void _0024oNC(int _1)
+	public void _0024MOC(int p1)
 	{
 	}
 
-	public void _0024ONC(int _1)
+	public void _0024nOC(int p1)
 	{
 	}
 
-	public void _0024pNC(int _1)
+	public void _0024NOC(int p1)
 	{
 	}
 
-	public void _0024PNC(int _1, int _1)
+	public void _0024oOC(int p1, int p2)
 	{
 	}
 
-	public void _0024qNC(int _1, int _1, int _1)
+	public void _0024OOC(int p1, int p2, int p3)
 	{
 	}
 
-	public void _0024rNC()
+	public void _0024POC()
 	{
 	}
 
-	public int _0024RNC()
-	{
-		return 0;
-	}
-
-	public int _0024sNC()
+	public int _0024qOC()
 	{
 		return 0;
 	}
 
-	public bool _0024SNC()
+	public int _0024QOC()
+	{
+		return 0;
+	}
+
+	public bool _0024rOC()
 	{
 		return false;
 	}
 
-	public bool _0024tNC(int _1)
+	public bool _0024ROC(int p1)
 	{
 		return false;
 	}
 
-	public FaBaoForgeSlotInfo _0024TNC(int _1)
+	public FaBaoForgeSlotInfo _0024sOC(int p1)
 	{
 		return null;
 	}
 
-	public bool _0024uNC(out ConfigDataSkillInfo _1, out ConfigDataFaBaoSkillInfo _1)
+	public bool _0024SOC(out ConfigDataSkillInfo p1, out ConfigDataFaBaoSkillInfo p2)
 	{
-		_1 = null;
-		_1 = null;
+		p1 = null;
+		p2 = null;
 		return false;
 	}
 
-	public int _0024UNC()
+	public int _0024tOC()
 	{
 		return 0;
 	}
 
-	public bool _0024vNC(int _1)
+	public bool _0024TOC(int p1)
 	{
 		return false;
 	}
 
-	public bool _0024VNC(int _1, out FaBaoSoulType _1)
+	public bool _0024uOC(int p1, out FaBaoSoulType p2)
 	{
-		_1 = FaBaoSoulType.FaBaoSoulType_Linbao;
+		p2 = FaBaoSoulType.FaBaoSoulType_Linbao;
 		return false;
 	}
 
-	public FaBaoSoulSlotInfo _0024wNC(int _1, out FaBaoSoulType _1)
+	public FaBaoSoulSlotInfo _0024UOC(int p1, out FaBaoSoulType p2)
 	{
-		_1 = FaBaoSoulType.FaBaoSoulType_Linbao;
+		p2 = FaBaoSoulType.FaBaoSoulType_Linbao;
 		return null;
 	}
 
-	public bool _0024WNC(int _1, out int _1)
+	public bool _0024vOC(int p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 		return false;
 	}
 
-	public void _0024QNC(int _1, int _1, int _1)
+	public void _0024pOC(int p1, int p2, int p3)
 	{
 	}
 }

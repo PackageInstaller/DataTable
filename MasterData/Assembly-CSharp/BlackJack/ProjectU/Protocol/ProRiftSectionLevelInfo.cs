@@ -78,13 +78,13 @@ public sealed class ProRiftSectionLevelInfo : IMessage<ProRiftSectionLevelInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProRiftSectionLevelInfo(ProRiftSectionLevelInfo _1)
+	public ProRiftSectionLevelInfo(ProRiftSectionLevelInfo p1)
 		: this()
 	{
-		SeciontId_ = _1.SeciontId_;
-		Grade_ = _1.Grade_;
-		ChallengeNums_ = _1.ChallengeNums_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SeciontId_ = p1.SeciontId_;
+		Grade_ = p1.Grade_;
+		ChallengeNums_ = p1.ChallengeNums_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProRiftSectionLevelInfo : IMessage<ProRiftSectionLevelInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRiftSectionLevelInfo);
+		return Equals(p1 as ProRiftSectionLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRiftSectionLevelInfo _1)
+	public bool Equals(ProRiftSectionLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SeciontId != _1.SeciontId)
+		if (SeciontId != p1.SeciontId)
 		{
 			return false;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (ChallengeNums != _1.ChallengeNums)
+		if (ChallengeNums != p1.ChallengeNums)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProRiftSectionLevelInfo : IMessage<ProRiftSectionLevelInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SeciontId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SeciontId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SeciontId);
 		}
 		if (Grade != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Grade);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Grade);
 		}
 		if (ChallengeNums != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ChallengeNums);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ChallengeNums);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProRiftSectionLevelInfo : IMessage<ProRiftSectionLevelInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRiftSectionLevelInfo _1)
+	public void MergeFrom(ProRiftSectionLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SeciontId != 0)
+			if (p1.SeciontId != 0)
 			{
-				SeciontId = _1.SeciontId;
+				SeciontId = p1.SeciontId;
 			}
-			if (_1.Grade != 0)
+			if (p1.Grade != 0)
 			{
-				Grade = _1.Grade;
+				Grade = p1.Grade;
 			}
-			if (_1.ChallengeNums != 0)
+			if (p1.ChallengeNums != 0)
 			{
-				ChallengeNums = _1.ChallengeNums;
+				ChallengeNums = p1.ChallengeNums;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SeciontId = _1.ReadInt32();
+				SeciontId = p1.ReadInt32();
 				break;
 			case 16u:
-				Grade = _1.ReadInt32();
+				Grade = p1.ReadInt32();
 				break;
 			case 24u:
-				ChallengeNums = _1.ReadInt32();
+				ChallengeNums = p1.ReadInt32();
 				break;
 			}
 		}

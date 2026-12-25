@@ -68,28 +68,28 @@ public class BotGameBattleDamageRewardGotUIController : UIControllerBase
 		});
 	}
 
-	public void ShowUI(List<BotBattleRewardInfo> _1, long _1 = 0L, UserSummary _1 = null, long _1 = 0L, long _1 = 0L, bool _1 = false)
+	public void ShowUI(List<BotBattleRewardInfo> p1, long p2 = 0L, UserSummary p3 = null, long p4 = 0L, long p5 = 0L, bool p6 = false)
 	{
 		m_mainState.SetToUIStateExtra("Show");
-		m_damageAchievementCtrl.FillItems(_1, _1);
-		m_tip.SetTextSafely(_1 ? StringTableId.StringTableId_BotGameDamageRewardTip2.GetString() : StringTableId.StringTableId_BotGameDamageRewardTip1.GetString());
-		if (_1 != null)
+		m_damageAchievementCtrl.FillItems(p1, p2);
+		m_tip.SetTextSafely(p6 ? StringTableId.StringTableId_BotGameDamageRewardTip2.GetString() : StringTableId.StringTableId_BotGameDamageRewardTip1.GetString());
+		if (p3 != null)
 		{
-			UIUtility.SetPlayerHead(_1, m_headIcon, null, m_headframeDummy.transform, _1: false);
-			UIUtility.SetPlayerNameplate(m_nameTagDummy.transform, _1.EquipTitleId);
-			m_playerName.SetTextSafely(_1.Name);
-			m_level.SetTextSafely(_1.Level);
-			m_rankNum.SetTextSafely(_1.ToString());
-			m_selfRankNum.SetTextSafely(_1.ToString());
-			m_botNum.SetTextSafely(_1.ToString());
-			m_botTag.SetActiveSafely(_1 > 0);
-			m_rankState.SetToUIStateExtra(_1 switch
+			UIUtility.SetPlayerHead(p3, m_headIcon, null, m_headframeDummy.transform, p5: false);
+			UIUtility.SetPlayerNameplate(m_nameTagDummy.transform, p3.EquipTitleId);
+			m_playerName.SetTextSafely(p3.Name);
+			m_level.SetTextSafely(p3.Level);
+			m_rankNum.SetTextSafely(p4.ToString());
+			m_selfRankNum.SetTextSafely(p4.ToString());
+			m_botNum.SetTextSafely(p5.ToString());
+			m_botTag.SetActiveSafely(p5 > 0);
+			m_rankState.SetToUIStateExtra(p4 switch
 			{
 				3L => "three", 
 				2L => "two", 
 				1L => "one", 
 				0L => "selfnothing", 
-				_ => _1 ? "NumSelf" : "Num", 
+				_ => p6 ? "NumSelf" : "Num", 
 			});
 		}
 		else
@@ -98,13 +98,13 @@ public class BotGameBattleDamageRewardGotUIController : UIControllerBase
 		}
 	}
 
-	public void Close(Action _1 = null)
+	public void Close(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}

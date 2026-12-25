@@ -23,19 +23,19 @@ public class SkillDescFormatItemUIController : UIControllerBase
 
 	private int m_titlePaddingTop;
 
-	public void UpdateView(SkillFormatInfo _1)
+	public void UpdateView(SkillFormatInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		bool flag = !string.IsNullOrEmpty(_1.m_title);
+		bool flag = !string.IsNullOrEmpty(p1.m_title);
 		if (m_titleState != null)
 		{
 			m_titleState.gameObject.SetActiveSafely(flag);
 			if (flag)
 			{
-				m_titleState.SetToUIStateExtra(GetFormatTitleState(_1.m_formatType));
+				m_titleState.SetToUIStateExtra(GetFormatTitleState(p1.m_formatType));
 			}
 		}
 		if (m_layoutGroup != null)
@@ -44,13 +44,13 @@ public class SkillDescFormatItemUIController : UIControllerBase
 		}
 		if (m_nameText != null)
 		{
-			m_nameText.text = _1.m_title;
+			m_nameText.text = p1.m_title;
 		}
 		if (m_descText != null)
 		{
-			m_descText.SetContentText(_1.m_desc);
+			m_descText.SetContentText(p1.m_desc);
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -68,9 +68,9 @@ public class SkillDescFormatItemUIController : UIControllerBase
 		}
 	}
 
-	private string GetFormatTitleState(SkillFormatType _1)
+	private string GetFormatTitleState(SkillFormatType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case SkillFormatType.Positive:
 			return "Red";
@@ -83,11 +83,11 @@ public class SkillDescFormatItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
 		if (EventOnLinkTextClick != null)
 		{
-			EventOnLinkTextClick(_1, _1);
+			EventOnLinkTextClick(p1, p2);
 		}
 	}
 }

@@ -4,25 +4,25 @@ namespace BlackJack.ProjectU.Common;
 
 public static class RankingListHelper
 {
-	public static string _0024Ykb(RankingListType _1, int _1 = 0)
+	public static string _0024Elb(RankingListType p1, int p2 = 0)
 	{
-		int num = (int)_1;
-		return $"{num.ToString()}:{_1}";
+		int num = (int)p1;
+		return $"{num.ToString()}:{p2}";
 	}
 
-	public static bool _0024zkb(this RankingListType _1)
+	public static bool _0024flb(this RankingListType p1)
 	{
-		return _1 != RankingListType.RankingListType_None;
+		return p1 != RankingListType.RankingListType_None;
 	}
 
-	public static bool _0024Zkb(this RankingListType _1)
+	public static bool _0024Flb(this RankingListType p1)
 	{
-		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
+		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)p1);
 		if (configDataRankingListInfo != null && configDataRankingListInfo.GlobalRankingList)
 		{
 			return true;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case RankingListType.RankingListType_BossChallengeExTotalScore:
 		case RankingListType.RankingListType_TianXuanChallengeTotalScore:
@@ -45,9 +45,9 @@ public static class RankingListHelper
 		}
 	}
 
-	public static bool _0024aKb(this RankingListType _1)
+	public static bool _0024glb(this RankingListType p1)
 	{
-		if (_1 == RankingListType.RankingListType_GuildBattlePower || _1 == RankingListType.RankingListType_AbysslChallengeDamage || _1 == RankingListType.RankingListType_AbyssReappearDamage)
+		if (p1 == RankingListType.RankingListType_GuildBattlePower || p1 == RankingListType.RankingListType_AbysslChallengeDamage || p1 == RankingListType.RankingListType_AbyssReappearDamage)
 		{
 			return true;
 		}

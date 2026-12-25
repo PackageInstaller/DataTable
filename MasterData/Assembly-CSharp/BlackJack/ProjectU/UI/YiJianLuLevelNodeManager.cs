@@ -20,28 +20,28 @@ public class YiJianLuLevelNodeManager
 
 	public List<YiJianLuLevelNodeGroupVO> GetLevelNodeGroupVOs()
 	{
-		return m_levelNodeGroupVOsDict.Values.OrderBy((YiJianLuLevelNodeGroupVO yiJianLuLevelNodeGroupVO) => yiJianLuLevelNodeGroupVO.Group).ToList();
+		return m_levelNodeGroupVOsDict.Values.OrderBy((YiJianLuLevelNodeGroupVO p1) => p1.Group).ToList();
 	}
 
 	public int[] GetLevelNodeGroupKeys()
 	{
-		return m_levelNodeGroupVOsDict.Keys.OrderBy((int result) => result).ToArray();
+		return m_levelNodeGroupVOsDict.Keys.OrderBy((int p1) => p1).ToArray();
 	}
 
-	public YiJianLuLevelNodeGroupVO GetGroupVO(int _1)
+	public YiJianLuLevelNodeGroupVO GetGroupVO(int p1)
 	{
-		m_levelNodeGroupVOsDict.TryGetValue(_1, out var value);
+		m_levelNodeGroupVOsDict.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public void Fill(List<ConfigDataSwordCompetitionPointInfo> _1)
+	public void Fill(List<ConfigDataSwordCompetitionPointInfo> p1)
 	{
 		m_levelNodeGroupVOsDict.Clear();
-		if (_1.IsNullOrEmpty())
+		if (p1.IsNullOrEmpty())
 		{
 			return;
 		}
-		foreach (ConfigDataSwordCompetitionPointInfo item in _1)
+		foreach (ConfigDataSwordCompetitionPointInfo item in p1)
 		{
 			if (item.NameNums.Count < 2)
 			{
@@ -85,7 +85,7 @@ public class YiJianLuLevelNodeManager
 		return result;
 	}
 
-	public int FindGroupByLevelId(int _1)
+	public int FindGroupByLevelId(int p1)
 	{
 		if (IsEmpty())
 		{
@@ -93,7 +93,7 @@ public class YiJianLuLevelNodeManager
 		}
 		foreach (YiJianLuLevelNodeGroupVO levelNodeGroupVO in GetLevelNodeGroupVOs())
 		{
-			if (levelNodeGroupVO.GetNodeByLevelId(_1) != null)
+			if (levelNodeGroupVO.GetNodeByLevelId(p1) != null)
 			{
 				return levelNodeGroupVO.Group;
 			}
@@ -101,82 +101,82 @@ public class YiJianLuLevelNodeManager
 		return -1;
 	}
 
-	public bool HasBottomNeighbor(YiJianLuLevelNodeVO _1)
+	public bool HasBottomNeighbor(YiJianLuLevelNodeVO p1)
 	{
-		return TryGetBottomNeighbor(_1) != null;
+		return TryGetBottomNeighbor(p1) != null;
 	}
 
-	public YiJianLuLevelNodeVO TryGetBottomNeighbor(YiJianLuLevelNodeVO _1)
+	public YiJianLuLevelNodeVO TryGetBottomNeighbor(YiJianLuLevelNodeVO p1)
 	{
-		int key = _1.Group + 1;
+		int key = p1.Group + 1;
 		if (m_levelNodeGroupVOsDict.ContainsKey(key))
 		{
-			return m_levelNodeGroupVOsDict.get_Item(key).GetNodeByIndex(_1.Index);
+			return m_levelNodeGroupVOsDict.get_Item(key).GetNodeByIndex(p1.Index);
 		}
 		return null;
 	}
 
-	public bool HasTopNeighbor(YiJianLuLevelNodeVO _1)
+	public bool HasTopNeighbor(YiJianLuLevelNodeVO p1)
 	{
-		return TryTopNeighbor(_1) != null;
+		return TryTopNeighbor(p1) != null;
 	}
 
-	public YiJianLuLevelNodeVO TryTopNeighbor(YiJianLuLevelNodeVO _1)
+	public YiJianLuLevelNodeVO TryTopNeighbor(YiJianLuLevelNodeVO p1)
 	{
-		int key = _1.Group - 1;
+		int key = p1.Group - 1;
 		if (m_levelNodeGroupVOsDict.ContainsKey(key))
 		{
-			return m_levelNodeGroupVOsDict.get_Item(key).GetNodeByIndex(_1.Index);
+			return m_levelNodeGroupVOsDict.get_Item(key).GetNodeByIndex(p1.Index);
 		}
 		return null;
 	}
 
-	public bool HasLeftNeighbor(YiJianLuLevelNodeVO _1)
+	public bool HasLeftNeighbor(YiJianLuLevelNodeVO p1)
 	{
-		return TryGetLeftNeighbor(_1) != null;
+		return TryGetLeftNeighbor(p1) != null;
 	}
 
-	public YiJianLuLevelNodeVO TryGetLeftNeighbor(YiJianLuLevelNodeVO _1)
+	public YiJianLuLevelNodeVO TryGetLeftNeighbor(YiJianLuLevelNodeVO p1)
 	{
-		int key = _1.Group;
+		int key = p1.Group;
 		if (m_levelNodeGroupVOsDict.ContainsKey(key))
 		{
-			int num = _1.Index - 1;
-			return m_levelNodeGroupVOsDict.get_Item(key).GetNodeByIndex(num);
+			int p2 = p1.Index - 1;
+			return m_levelNodeGroupVOsDict.get_Item(key).GetNodeByIndex(p2);
 		}
 		return null;
 	}
 
-	public bool HasRightNeighbor(YiJianLuLevelNodeVO _1)
+	public bool HasRightNeighbor(YiJianLuLevelNodeVO p1)
 	{
-		return TryGetRightNeighbor(_1) != null;
+		return TryGetRightNeighbor(p1) != null;
 	}
 
-	public YiJianLuLevelNodeVO TryGetRightNeighbor(YiJianLuLevelNodeVO _1)
+	public YiJianLuLevelNodeVO TryGetRightNeighbor(YiJianLuLevelNodeVO p1)
 	{
-		int key = _1.Group;
+		int key = p1.Group;
 		if (m_levelNodeGroupVOsDict.ContainsKey(key))
 		{
-			int num = _1.Index + 1;
-			return m_levelNodeGroupVOsDict.get_Item(key).GetNodeByIndex(num);
+			int p2 = p1.Index + 1;
+			return m_levelNodeGroupVOsDict.get_Item(key).GetNodeByIndex(p2);
 		}
 		return null;
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[YiJianLuLevelNodeManager] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[YiJianLuLevelNodeManager] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[YiJianLuLevelNodeManager] {_1}");
+			Debug.Log($"[YiJianLuLevelNodeManager] {p1}");
 		}
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[YiJianLuLevelNodeManager] {_1}");
+		Debug.LogError($"[YiJianLuLevelNodeManager] {p1}");
 	}
 }

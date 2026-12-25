@@ -54,12 +54,12 @@ public sealed class SoulDecomposeReq : IMessage<SoulDecomposeReq>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public SoulDecomposeReq(SoulDecomposeReq _1)
+	public SoulDecomposeReq(SoulDecomposeReq p1)
 		: this()
 	{
-		Rarities_ = _1.Rarities_.Clone();
-		IsContainDiscard_ = _1.IsContainDiscard_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Rarities_ = p1.Rarities_.Clone();
+		IsContainDiscard_ = p1.IsContainDiscard_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class SoulDecomposeReq : IMessage<SoulDecomposeReq>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SoulDecomposeReq);
+		return Equals(p1 as SoulDecomposeReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SoulDecomposeReq _1)
+	public bool Equals(SoulDecomposeReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!Rarities_.Equals(_1.Rarities_))
+		if (!Rarities_.Equals(p1.Rarities_))
 		{
 			return false;
 		}
-		if (IsContainDiscard != _1.IsContainDiscard)
+		if (IsContainDiscard != p1.IsContainDiscard)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class SoulDecomposeReq : IMessage<SoulDecomposeReq>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		Rarities_.WriteTo(_1, _repeated_Rarities_codec);
+		Rarities_.WriteTo(p1, _repeated_Rarities_codec);
 		if (IsContainDiscard)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsContainDiscard);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsContainDiscard);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,36 +150,36 @@ public sealed class SoulDecomposeReq : IMessage<SoulDecomposeReq>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SoulDecomposeReq _1)
+	public void MergeFrom(SoulDecomposeReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Rarities_.Add(_1.Rarities_);
-			if (_1.IsContainDiscard)
+			Rarities_.Add(p1.Rarities_);
+			if (p1.IsContainDiscard)
 			{
-				IsContainDiscard = _1.IsContainDiscard;
+				IsContainDiscard = p1.IsContainDiscard;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
 			case 10u:
-				Rarities_.AddEntriesFrom(_1, _repeated_Rarities_codec);
+				Rarities_.AddEntriesFrom(p1, _repeated_Rarities_codec);
 				break;
 			case 16u:
-				IsContainDiscard = _1.ReadBool();
+				IsContainDiscard = p1.ReadBool();
 				break;
 			}
 		}

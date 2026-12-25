@@ -5,7 +5,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HotSpringAchievementUITask(string _1) : CommonActivityAchievementUITask(typeof(HotSpringAchievementUITask).Name)
+public class HotSpringAchievementUITask(string p1) : CommonActivityAchievementUITask(typeof(HotSpringAchievementUITask).Name)
 {
 	public new const string TaskName = "HotSpringAchievementUITask";
 
@@ -21,28 +21,28 @@ public class HotSpringAchievementUITask(string _1) : CommonActivityAchievementUI
 
 	protected override LayerDesc[] LayerDescArray => m_layerDescArray;
 
-	public new static void StartUITask(UIIntent _1, MissionType _1, Action _1 = null, Action _1 = null, string _1 = null, bool _1 = false)
+	public new static void StartUITask(UIIntent p1, MissionType p2, Action p3 = null, Action p4 = null, string p5 = null, bool p6 = false)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "HotSpringAchievementUITask");
-		uIIntentReturnable.SetParam("type", _1);
-		uIIntentReturnable.SetParam("pause", _1);
-		uIIntentReturnable.SetParam("get", _1);
-		uIIntentReturnable.SetParam("title", _1);
-		uIIntentReturnable.SetParam("all", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "HotSpringAchievementUITask");
+		uIIntentReturnable.SetParam("type", p2);
+		uIIntentReturnable.SetParam("pause", p3);
+		uIIntentReturnable.SetParam("get", p4);
+		uIIntentReturnable.SetParam("title", p5);
+		uIIntentReturnable.SetParam("all", p6);
 		if (!(UIManager.Instance.StartUITask(uIIntentReturnable) is HotSpringAchievementUITask))
 		{
 			Debug.LogError("HotSpringAchievementUITask.StartUITask start fail");
 		}
 	}
 
-	public new static void StartUITask(UIIntent _1, List<int> _1, Action _1 = null, Action _1 = null, string _1 = null, bool _1 = false)
+	public new static void StartUITask(UIIntent p1, List<int> p2, Action p3 = null, Action p4 = null, string p5 = null, bool p6 = false)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "HotSpringAchievementUITask");
-		uIIntentReturnable.SetParam("id", _1);
-		uIIntentReturnable.SetParam("pause", _1);
-		uIIntentReturnable.SetParam("get", _1);
-		uIIntentReturnable.SetParam("title", _1);
-		uIIntentReturnable.SetParam("all", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "HotSpringAchievementUITask");
+		uIIntentReturnable.SetParam("id", p2);
+		uIIntentReturnable.SetParam("pause", p3);
+		uIIntentReturnable.SetParam("get", p4);
+		uIIntentReturnable.SetParam("title", p5);
+		uIIntentReturnable.SetParam("all", p6);
 		if (!(UIManager.Instance.StartUITask(uIIntentReturnable) is HotSpringAchievementUITask))
 		{
 			Debug.LogError("HotSpringAchievementUITask.StartUITask start fail");

@@ -237,4 +237,6 @@ public static class GamePlayerCompName
 	public const string SixXuanXu = "SixXuanXu";
 
 	public const string TaiWuXiShuai = "TaiWuXiShuai";
+
+	public const string MajorBattleField = "MajorBattleField";
 }

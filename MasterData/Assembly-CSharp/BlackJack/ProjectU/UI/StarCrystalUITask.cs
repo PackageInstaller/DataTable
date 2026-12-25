@@ -12,7 +12,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITask).Name)
+public sealed class StarCrystalUITask(string p1) : UITask(typeof(StarCrystalUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[2]
 	{
@@ -73,12 +73,12 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static StarCrystalUITask StartUITask(UIIntent _1, int _1, int _1)
+	public static StarCrystalUITask StartUITask(UIIntent p1, int p2, int p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(StarCrystalUITask).Name);
-		uIIntentReturnable.SetParam("CharId", _1);
-		uIIntentReturnable.SetParam("UnitInfoId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is StarCrystalUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(StarCrystalUITask).Name);
+		uIIntentReturnable.SetParam("CharId", p2);
+		uIIntentReturnable.SetParam("UnitInfoId", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is StarCrystalUITask result))
 		{
 			Debug.LogError("start StarCrystalUITask error! ");
 			return null;
@@ -86,11 +86,11 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		RegisterEvent();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -105,11 +105,11 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -129,9 +129,9 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		m_assets.Clear();
-		List<BagItem>  = new List<BagItem>();
-		StarCrystalUtils.GetStarCrystalItems(ref , StarCrystalSlotType.StarCrystalSlotType_None);
-		foreach (BagItem item in )
+		List<BagItem> p = new List<BagItem>();
+		StarCrystalUtils.GetStarCrystalItems(ref p, StarCrystalSlotType.StarCrystalSlotType_None);
+		foreach (BagItem item in p)
 		{
 			m_assets.Add(UIUtility.GetItemIcon(item.m_itemId, item.m_type));
 		}
@@ -190,13 +190,13 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnPlayerInfoInitEnd += PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 	}
 
 	public void UnRegisterEvent()
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 	}
 
 	private void PlayerContext_OnPlayerInfoInitEnd()
@@ -207,36 +207,36 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		}
 	}
 
-	private void OnUITaskStopOrPause(string _1)
+	private void OnUITaskStopOrPause(string p1)
 	{
-		if (_1 == typeof(ItemGetApproachUITask).Name && State == TaskState.Running)
+		if (p1 == typeof(ItemGetApproachUITask).Name && State == TaskState.Running)
 		{
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		MainCtrlOnEventOnClose();
 		ReturnPrevUITask();
 	}
 
-	private void OnTreasureBoxItemClick(int _1)
+	private void OnTreasureBoxItemClick(int p1)
 	{
-		StarCrystalBoxItemTipUITask.StartUITask(_1, m_currIntent);
+		StarCrystalBoxItemTipUITask.StartUITask(p1, m_currIntent);
 	}
 
-	private void OnItemApproachClick(ItemType _1, int _1)
+	private void OnItemApproachClick(ItemType p1, int p2)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, m_currIntent);
+		ItemGetApproachUITask.StartUITask(p1, p2, m_currIntent);
 	}
 
-	private void OnExplainCb(UIControllerBase _1)
+	private void OnExplainCb(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_StarCrystalUp);
 	}
 
-	public void OnIntensifyCb(UIControllerBase _1)
+	public void OnIntensifyCb(UIControllerBase p1)
 	{
 		if (m_mainCtrl.m_curbagItem == null)
 		{
@@ -247,12 +247,12 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		{
 			return;
 		}
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(m_charId);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024snD(m_charId);
 		if (staticActor == null)
 		{
 			return;
 		}
-		ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024wnD(m_charId, configDataDivineWeaponEnhanceUnitInfo.SlotType, m_mainCtrl.m_curbagItem.m_itemId);
+		ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024yoD(m_charId, configDataDivineWeaponEnhanceUnitInfo.SlotType, m_mainCtrl.m_curbagItem.m_itemId);
 		if (configDataStarCrystalCondense == null)
 		{
 			return;
@@ -262,47 +262,47 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		{
 			if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.StarCrystalShine))
 			{
-				if ((float)staticActor._0024Xmd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType) + (float)configDataStarCrystalCondense.SparkleAdd >= 100f)
+				if ((float)staticActor._0024Znd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType) + (float)configDataStarCrystalCondense.SparkleAdd >= 100f)
 				{
-					MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StarCrystalWarningShining), () =>
+					MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_StarCrystalWarningShining), () =>
 					{
-						Intensify(_1: false);
+						Intensify(p1: false);
 					}, () =>
 					{
 					}, (bool flag) =>
 					{
 						MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.StarCrystalShine, !flag);
-					}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
+					}, ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerNotHint));
 				}
 				else
 				{
-					Intensify(_1: false);
+					Intensify(p1: false);
 				}
 			}
 			else
 			{
-				Intensify(_1: false);
+				Intensify(p1: false);
 			}
 			return;
 		}
-		if (staticActor._0024Xmd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType) + m_mainCtrl.GetBatchTotalSparkleAdd() < 100)
+		if (staticActor._0024Znd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType) + m_mainCtrl.GetBatchTotalSparkleAdd() < 100)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StarCrystalSparkleMaterialNotEnough));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_StarCrystalSparkleMaterialNotEnough));
 			return;
 		}
 		int batchTotalGoldCost = m_mainCtrl.GetBatchTotalGoldCost();
-		if (PlayerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Gold) < batchTotalGoldCost)
+		if (PlayerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_Gold) < batchTotalGoldCost)
 		{
 			TipWindowUITask.ShowTipWindow(2007, TipWindowUITask.TipType.Normal);
 		}
 		else if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.StarCrystalBatchShine))
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StarCrystalWarningBatchShine), SendIntensifyBatchedReq, () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_StarCrystalWarningBatchShine), SendIntensifyBatchedReq, () =>
 			{
 			}, (bool flag) =>
 			{
 				MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.StarCrystalBatchShine, !flag);
-			}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
+			}, ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerNotHint));
 		}
 		else
 		{
@@ -317,7 +317,7 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		{
 			return false;
 		}
-		ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024wnD(m_charId, configDataDivineWeaponEnhanceUnitInfo.SlotType, m_curConsumeItemId);
+		ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024yoD(m_charId, configDataDivineWeaponEnhanceUnitInfo.SlotType, m_curConsumeItemId);
 		if (configDataStarCrystalCondense != null && configDataStarCrystalCondense.NeedItems.Count > 0)
 		{
 			List<ItemInfo> list = new List<ItemInfo>();
@@ -333,7 +333,7 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 			}
 			foreach (ItemInfo item in list)
 			{
-				if (!PlayerContext.GamePlayer._0024thD(item))
+				if (!PlayerContext.GamePlayer._0024viD(item))
 				{
 					if (item.ItemType == ItemType.ItemType_Currency)
 					{
@@ -357,29 +357,29 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		{
 			return;
 		}
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(m_charId);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024snD(m_charId);
 		if (staticActor == null || !CheckCost())
 		{
 			return;
 		}
-		ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024wnD(m_charId, configDataDivineWeaponEnhanceUnitInfo.SlotType, m_curConsumeItemId);
+		ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024yoD(m_charId, configDataDivineWeaponEnhanceUnitInfo.SlotType, m_curConsumeItemId);
 		if (configDataStarCrystalCondense == null)
 		{
 			return;
 		}
 		if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.StarCrystalShine))
 		{
-			if ((float)staticActor._0024Xmd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType) + (float)configDataStarCrystalCondense.SparkleAdd >= 100f)
+			if ((float)staticActor._0024Znd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType) + (float)configDataStarCrystalCondense.SparkleAdd >= 100f)
 			{
-				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StarCrystalWarningShining), () =>
+				MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_StarCrystalWarningShining), () =>
 				{
 					IntensifyContinueReq();
 				}, () =>
 				{
-				}, (bool flag) =>
+				}, (bool p1) =>
 				{
-					MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.StarCrystalShine, !flag);
-				}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
+					MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.StarCrystalShine, !p1);
+				}, ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerNotHint));
 			}
 			else
 			{
@@ -395,35 +395,35 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 	public void IntensifyContinueReq()
 	{
 		StarCrystalUpAbandonNetTask starCrystalUpAbandonNetTask = new StarCrystalUpAbandonNetTask(m_charId, m_unitInfoId);
-		starCrystalUpAbandonNetTask.EventOnStop += (Task task) =>
+		starCrystalUpAbandonNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is StarCrystalUpAbandonNetTask starCrystalUpAbandonNetTask2)
+			if (p1 is StarCrystalUpAbandonNetTask starCrystalUpAbandonNetTask2)
 			{
 				if (starCrystalUpAbandonNetTask2.Result != 0)
 				{
 					TipWindowUITask.ShowTipWindow(starCrystalUpAbandonNetTask2.Result, TipWindowUITask.TipType.Normal);
-					IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(m_charId);
+					IStaticActor staticActor = PlayerContext.GamePlayer._0024snD(m_charId);
 					if (staticActor != null)
 					{
-						int num = staticActor._0024Wmd(m_unitInfoId);
-						ShowRes(num, true, true);
+						int p2 = staticActor._0024Ynd(m_unitInfoId);
+						ShowRes(p2, p2: true);
 					}
 				}
 				else
 				{
-					Intensify(_1: true);
+					Intensify(p1: true);
 				}
 			}
 		};
 		starCrystalUpAbandonNetTask.Start();
 	}
 
-	public void Intensify(bool _1)
+	public void Intensify(bool p1)
 	{
-		int _2 = 0;
-		if (!PlayerContext.GamePlayer._0024UnD(m_charId, m_unitInfoId, m_curConsumeItemId, out _2))
+		int p2 = 0;
+		if (!PlayerContext.GamePlayer._0024WoD(m_charId, m_unitInfoId, m_curConsumeItemId, out p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		StarCrystalUpReqNetTask starCrystalUpReqNetTask = new StarCrystalUpReqNetTask(m_charId, m_unitInfoId, m_curConsumeItemId);
@@ -434,22 +434,22 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 				if (starCrystalUpReqNetTask2.Result != 0)
 				{
 					TipWindowUITask.ShowTipWindow(starCrystalUpReqNetTask2.Result, TipWindowUITask.TipType.Normal);
-					if (_1)
+					if (p1)
 					{
-						IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(m_charId);
+						IStaticActor staticActor = PlayerContext.GamePlayer._0024snD(m_charId);
 						if (staticActor != null)
 						{
-							int num = staticActor._0024Wmd(m_unitInfoId);
-							ShowRes(num, _1);
+							int p3 = staticActor._0024Ynd(m_unitInfoId);
+							ShowRes(p3, p1);
 						}
 					}
 				}
 				else
 				{
 					m_mainCtrl.UpdateView(m_charId, m_unitInfoId);
-					if (PlayerContext.GamePlayer._0024qmD(m_charId) != null)
+					if (PlayerContext.GamePlayer._0024snD(m_charId) != null)
 					{
-						ShowRes(starCrystalUpReqNetTask2.m_randomCrystalID, !_1);
+						ShowRes(starCrystalUpReqNetTask2.m_randomCrystalID, !p1);
 					}
 				}
 			}
@@ -459,7 +459,7 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 
 	private void SendIntensifyBatchedReq()
 	{
-		BagItem bagItem = ((m_mainCtrl.m_curbagItem != null) ? PlayerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_Material, m_mainCtrl.m_curbagItem.m_itemId) : null);
+		BagItem bagItem = ((m_mainCtrl.m_curbagItem != null) ? PlayerContext.GamePlayer._0024liD<BagItem>(ItemType.ItemType_Material, m_mainCtrl.m_curbagItem.m_itemId) : null);
 		if (m_mainCtrl.m_curbagItem == null || bagItem == null || bagItem.m_count <= 0)
 		{
 			TipWindowUITask.ShowTipWindow(3002, TipWindowUITask.TipType.Normal);
@@ -468,10 +468,10 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		}
 		List<BagItem> list = new List<BagItem>(2);
 		m_mainCtrl.GetLowLevelMaterialUseNum(list);
-		int  = 0;
-		if (!PlayerContext.GamePlayer._0024vnD(m_charId, m_unitInfoId, m_curConsumeItemId, list, out ))
+		int p = 0;
+		if (!PlayerContext.GamePlayer._0024xoD(m_charId, m_unitInfoId, m_curConsumeItemId, list, out p))
 		{
-			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p, TipWindowUITask.TipType.Normal);
 			m_mainCtrl.UpdateView(m_charId, m_unitInfoId);
 			return;
 		}
@@ -483,7 +483,7 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 				if (starCrystalBatchUpReqNetTask2.Result == 0)
 				{
 					m_mainCtrl.UpdateView(m_charId, m_unitInfoId);
-					ShowRes(starCrystalBatchUpReqNetTask2.rawStarCrystalId, true, false);
+					ShowRes(starCrystalBatchUpReqNetTask2.rawStarCrystalId, p2: true, p3: false);
 				}
 				else
 				{
@@ -498,7 +498,7 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		starCrystalBatchUpReqNetTask.Start();
 	}
 
-	public void OnCloseResCb(UIControllerBase _1)
+	public void OnCloseResCb(UIControllerBase p1)
 	{
 		if (!m_resCtrl.focusstart && m_resCtrl.m_bInteract)
 		{
@@ -511,9 +511,9 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 	public void OnAbandon()
 	{
 		StarCrystalUpAbandonNetTask starCrystalUpAbandonNetTask = new StarCrystalUpAbandonNetTask(m_charId, m_unitInfoId);
-		starCrystalUpAbandonNetTask.EventOnStop += (Task task) =>
+		starCrystalUpAbandonNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is StarCrystalUpAbandonNetTask starCrystalUpAbandonNetTask2)
+			if (p1 is StarCrystalUpAbandonNetTask starCrystalUpAbandonNetTask2)
 			{
 				if (starCrystalUpAbandonNetTask2.Result != 0)
 				{
@@ -528,13 +528,13 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 
 	public void CloseRes()
 	{
-		PlayUIProcess(m_resCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_resCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
-			ShowRes(0, false, true);
+			ShowRes(0, p2: false);
 		});
 	}
 
-	public void OnSaveResCb(UIControllerBase _1)
+	public void OnSaveResCb(UIControllerBase p1)
 	{
 		if (!m_resCtrl.focusstart && m_resCtrl.m_bInteract)
 		{
@@ -554,9 +554,9 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 	public void SaveReq()
 	{
 		StarCrystalUpConfirmNetTask starCrystalUpConfirmNetTask = new StarCrystalUpConfirmNetTask(m_charId, m_unitInfoId);
-		starCrystalUpConfirmNetTask.EventOnStop += (Task task) =>
+		starCrystalUpConfirmNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is StarCrystalUpConfirmNetTask starCrystalUpConfirmNetTask2)
+			if (p1 is StarCrystalUpConfirmNetTask starCrystalUpConfirmNetTask2)
 			{
 				if (starCrystalUpConfirmNetTask2.Result != 0)
 				{
@@ -572,7 +572,7 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		starCrystalUpConfirmNetTask.Start();
 	}
 
-	public void OnIntensifyResCb(UIControllerBase _1)
+	public void OnIntensifyResCb(UIControllerBase p1)
 	{
 		Debug.Log("StarCrystalUITask OnIntensifyResCb");
 		if (m_mainCtrl.chooseBatch)
@@ -611,19 +611,19 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 			m_mainCtrl.CleanCache();
 		}
 		m_mainCtrl.UpdateView(m_charId, m_unitInfoId);
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(m_charId);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024snD(m_charId);
 		if (staticActor != null)
 		{
-			int num = staticActor._0024Wmd(m_unitInfoId);
-			ShowRes(num, true, true);
+			int p = staticActor._0024Ynd(m_unitInfoId);
+			ShowRes(p, p2: true);
 		}
 	}
 
-	public void ShowRes(int _1, bool _1, bool _1 = true)
+	public void ShowRes(int p1, bool p2, bool p3 = true)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			if (PlayerContext.GamePlayer._0024qmD(m_charId) == null)
+			if (PlayerContext.GamePlayer._0024snD(m_charId) == null)
 			{
 				return;
 			}
@@ -631,12 +631,12 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 			{
 				SceneManager.Instance.PushLayer(m_layerArray[1]);
 			}
-			m_resCtrl.Show(m_charId, m_unitInfoId, ref m_curConsumeItemId, _1, _1);
+			m_resCtrl.Show(m_charId, m_unitInfoId, ref m_curConsumeItemId, p1, p3);
 			m_resCtrl.InitialShow();
 			AudioPlayUtility.PlayUISound("UI_CondensationResult_IconImageDi_Normal");
-			if (_1)
+			if (p2)
 			{
-				PlayUIProcess(m_resCtrl.CreateUIProcess(), _1: true, delegate
+				PlayUIProcess(m_resCtrl.CreateUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 				{
 					m_resCtrl.StartCoroutine(m_resCtrl.StartShowProcess());
 				});
@@ -662,12 +662,12 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		m_mainCtrl.CleanCache();
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_charId = _1.GetStructParam<int>("CharId");
-			m_unitInfoId = _1.GetStructParam<int>("UnitInfoId");
+			m_charId = p1.GetStructParam<int>("CharId");
+			m_unitInfoId = p1.GetStructParam<int>("UnitInfoId");
 		}
 	}
 }

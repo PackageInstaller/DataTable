@@ -20,17 +20,17 @@ public class ReportItemUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_toggle.onValueChanged.AddListener((bool toggleIsOn) =>
+		m_toggle.onValueChanged.AddListener((bool p1) =>
 		{
-			ToggleIsOn = toggleIsOn;
+			ToggleIsOn = p1;
 		});
 	}
 
-	public void UpdateView(ConfigDataReportItemInfo _1)
+	public void UpdateView(ConfigDataReportItemInfo p1)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		ItemId = _1.ID;
-		m_text.text = _1.Desc;
+		gameObject.SetActiveSafely(p2: true);
+		ItemId = p1.ID;
+		m_text.text = p1.Desc;
 		m_toggle.isOn = false;
 		ToggleIsOn = false;
 	}

@@ -80,14 +80,14 @@ public sealed class ProSouShenCardTurnRecord : IMessage<ProSouShenCardTurnRecord
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenCardTurnRecord(ProSouShenCardTurnRecord _1)
+	public ProSouShenCardTurnRecord(ProSouShenCardTurnRecord p1)
 		: this()
 	{
-		Turn_ = _1.Turn_;
-		GetCards_ = _1.GetCards_.Clone();
-		PlayCards_ = _1.PlayCards_.Clone();
-		RemainMana_ = _1.RemainMana_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Turn_ = p1.Turn_;
+		GetCards_ = p1.GetCards_.Clone();
+		PlayCards_ = p1.PlayCards_.Clone();
+		RemainMana_ = p1.RemainMana_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class ProSouShenCardTurnRecord : IMessage<ProSouShenCardTurnRecord
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenCardTurnRecord);
+		return Equals(p1 as ProSouShenCardTurnRecord);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenCardTurnRecord _1)
+	public bool Equals(ProSouShenCardTurnRecord p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Turn != _1.Turn)
+		if (Turn != p1.Turn)
 		{
 			return false;
 		}
-		if (!GetCards_.Equals(_1.GetCards_))
+		if (!GetCards_.Equals(p1.GetCards_))
 		{
 			return false;
 		}
-		if (!PlayCards_.Equals(_1.PlayCards_))
+		if (!PlayCards_.Equals(p1.PlayCards_))
 		{
 			return false;
 		}
-		if (RemainMana != _1.RemainMana)
+		if (RemainMana != p1.RemainMana)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class ProSouShenCardTurnRecord : IMessage<ProSouShenCardTurnRecord
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Turn != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Turn);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Turn);
 		}
-		GetCards_.WriteTo(_1, _repeated_GetCards_codec);
-		PlayCards_.WriteTo(_1, _repeated_PlayCards_codec);
+		GetCards_.WriteTo(p1, _repeated_GetCards_codec);
+		PlayCards_.WriteTo(p1, _repeated_PlayCards_codec);
 		if (RemainMana != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RemainMana);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RemainMana);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,48 +202,48 @@ public sealed class ProSouShenCardTurnRecord : IMessage<ProSouShenCardTurnRecord
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenCardTurnRecord _1)
+	public void MergeFrom(ProSouShenCardTurnRecord p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Turn != 0)
+			if (p1.Turn != 0)
 			{
-				Turn = _1.Turn;
+				Turn = p1.Turn;
 			}
-			GetCards_.Add(_1.GetCards_);
-			PlayCards_.Add(_1.PlayCards_);
-			if (_1.RemainMana != 0)
+			GetCards_.Add(p1.GetCards_);
+			PlayCards_.Add(p1.PlayCards_);
+			if (p1.RemainMana != 0)
 			{
-				RemainMana = _1.RemainMana;
+				RemainMana = p1.RemainMana;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Turn = _1.ReadInt32();
+				Turn = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				GetCards_.AddEntriesFrom(_1, _repeated_GetCards_codec);
+				GetCards_.AddEntriesFrom(p1, _repeated_GetCards_codec);
 				break;
 			case 24u:
 			case 26u:
-				PlayCards_.AddEntriesFrom(_1, _repeated_PlayCards_codec);
+				PlayCards_.AddEntriesFrom(p1, _repeated_PlayCards_codec);
 				break;
 			case 32u:
-				RemainMana = _1.ReadInt32();
+				RemainMana = p1.ReadInt32();
 				break;
 			}
 		}

@@ -33,16 +33,16 @@ public sealed class StarCrystalRandomItemUIController : UIControllerBase
 		}
 	}
 
-	public void ShowCrystal(int _1)
+	public void ShowCrystal(int p1)
 	{
-		mCfg = ConfigDataLoader.Instance.GetConfigDataStarCrystalInfo(_1);
+		mCfg = ConfigDataLoader.Instance.GetConfigDataStarCrystalInfo(p1);
 		m_imgIcon.SetSpriteSafely(AssetUtility.GetSprite(mCfg.Icon));
 		m_imgBkIcon.SetSpriteSafely(AssetUtility.GetSprite(mCfg.RarityBg));
 	}
 
-	public void SetRes(bool _1)
+	public void SetRes(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_state.SetToUIStateExtra("Result");
 		}

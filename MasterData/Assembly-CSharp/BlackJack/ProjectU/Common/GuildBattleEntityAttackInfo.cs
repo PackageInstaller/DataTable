@@ -7,13 +7,13 @@ public class GuildBattleEntityAttackInfo : GuildBattleEntityInfoBase
 {
 	public GuildBattleAttackIndexInfo AttackIndexInfo = new GuildBattleAttackIndexInfo();
 
-	public void _0024pIb(DateTime _1, ulong _1, string _1, string _1)
+	public void _0024vjb(DateTime p1, ulong p2, string p3, string p4)
 	{
-		AttackIndexInfo._0024QIb(_1, _1, _1);
+		AttackIndexInfo._0024Wjb(p2, p3, p4);
 	}
 
-	public void _0024PIb(bool _1, ulong _1 = 0uL, List<int> _1 = null, HashSet<int> _1 = null)
+	public void _0024Vjb(bool p1, ulong p2 = 0uL, List<int> p3 = null, HashSet<int> p4 = null)
 	{
-		AttackIndexInfo._0024rIb(_1, _1, _1, _1);
+		AttackIndexInfo._0024xjb(p1, p2, p3, p4);
 	}
 }

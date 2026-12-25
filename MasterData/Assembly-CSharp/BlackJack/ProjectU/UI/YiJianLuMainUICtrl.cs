@@ -100,37 +100,37 @@ public sealed class YiJianLuMainUICtrl : UIControllerBase
 		m_txtCostAmount.SetTextSafely(string.Empty);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SwitchPage(YiJianLuPage _1, bool _1, Action<bool> _1 = null)
+	public void SwitchPage(YiJianLuPage p1, bool p2, Action<bool> p3 = null)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case YiJianLuPage.Entry:
-			m_transStateCtrl.SetToUIStateExtra(_1 ? "ToMain" : "MainStay", _1: false, _1: true, _1);
+			m_transStateCtrl.SetToUIStateExtra(p2 ? "ToMain" : "MainStay", p2: false, p3: true, p3);
 			break;
 		case YiJianLuPage.LevelGraph:
-			m_transStateCtrl.SetToUIStateExtra(_1 ? "ToChapter" : "ChapterStay", _1: false, _1: true, _1);
+			m_transStateCtrl.SetToUIStateExtra(p2 ? "ToChapter" : "ChapterStay", p2: false, p3: true, p3);
 			break;
 		}
 	}
 
-	public void ShowChapterInfo(ConfigDataSwordCompetitionChapterInfo _1, YiJianLuPage _1)
+	public void ShowChapterInfo(ConfigDataSwordCompetitionChapterInfo p1, YiJianLuPage p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			HideChapterInfo();
-			m_storeButton.SetActiveSafely(_1: false);
+			m_storeButton.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_txtChapterTitle.SetTextSafely(_1.GetLocName());
-			m_txtChapterNum.SetTextSafely(_1.GetLocDesc());
-			m_storeButton.SetActiveSafely(YiJianLuHelper.GetStoreId(_1.ID) != 0 && _1 != YiJianLuPage.Entry);
+			m_txtChapterTitle.SetTextSafely(p1.GetLocName());
+			m_txtChapterNum.SetTextSafely(p1.GetLocDesc());
+			m_storeButton.SetActiveSafely(YiJianLuHelper.GetStoreId(p1.ID) != 0 && p2 != YiJianLuPage.Entry);
 		}
 	}
 
@@ -140,21 +140,21 @@ public sealed class YiJianLuMainUICtrl : UIControllerBase
 		m_txtChapterNum.SetTextSafely(string.Empty);
 	}
 
-	public void ShowLevelInfo(ConfigDataSwordCompetitionPointInfo _1)
+	public void ShowLevelInfo(ConfigDataSwordCompetitionPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			HideLevelInfo();
 			return;
 		}
-		YiJianLuMainUITask.Log($"Show level info {_1.ID} {_1.Name}");
-		m_btnStartLevel.SetActiveSafely(_1: true);
-		if (_1.SwordCompetitionType == SwordCompetitionType.SwordCompetitionType_Battle)
+		YiJianLuMainUITask.Log($"Show level info {p1.ID} {p1.Name}");
+		m_btnStartLevel.SetActiveSafely(p2: true);
+		if (p1.SwordCompetitionType == SwordCompetitionType.SwordCompetitionType_Battle)
 		{
-			ConfigDataSwordCompetitionBattleInfo battleInfo = _1.BattleInfo;
+			ConfigDataSwordCompetitionBattleInfo battleInfo = p1.BattleInfo;
 			if (battleInfo != null)
 			{
-				bool flag = !YiJianLuHelper.IsLevelCompleted(_1);
+				bool flag = !YiJianLuHelper.IsLevelCompleted(p1);
 				ShowCost(flag ? battleInfo.FirstEnergySuccess : battleInfo.EnergySuccess);
 			}
 			else
@@ -162,7 +162,7 @@ public sealed class YiJianLuMainUICtrl : UIControllerBase
 				HideCost();
 			}
 		}
-		else if (_1.SwordCompetitionType == SwordCompetitionType.SwordCompetitionType_Dialog)
+		else if (p1.SwordCompetitionType == SwordCompetitionType.SwordCompetitionType_Dialog)
 		{
 			ShowCost(0);
 		}
@@ -174,42 +174,42 @@ public sealed class YiJianLuMainUICtrl : UIControllerBase
 
 	public void HideLevelInfo()
 	{
-		m_btnStartLevel.SetActiveSafely(_1: false);
+		m_btnStartLevel.SetActiveSafely(p2: false);
 	}
 
-	public void ShowCost(int _1)
+	public void ShowCost(int p1)
 	{
-		m_costArea.SetActiveSafely(_1: true);
-		m_txtCostAmount.SetTextSafely(_1);
+		m_costArea.SetActiveSafely(p2: true);
+		m_txtCostAmount.SetTextSafely(p1);
 	}
 
 	public void HideCost()
 	{
-		m_costArea.SetActiveSafely(_1: false);
+		m_costArea.SetActiveSafely(p2: false);
 		m_txtCostAmount.SetTextSafely(string.Empty);
 	}
 
-	public void UpdateActivityInfo(ILBOperationalActivityBase _1)
+	public void UpdateActivityInfo(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_storeButton.SetActiveSafely(_1: false);
-			m_activityTimeText.SetActiveSafely(_1: false);
-			m_bookActivityTip.SetActiveSafely(_1: false);
+			m_storeButton.SetActiveSafely(p2: false);
+			m_activityTimeText.SetActiveSafely(p2: false);
+			m_bookActivityTip.SetActiveSafely(p2: false);
 		}
-		else if (!_1._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		else if (!p1._0024kke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			m_storeButton.SetActiveSafely(_1: false);
-			m_bookActivityTip.SetActiveSafely(_1: false);
-			m_activityTimeText.SetActiveSafely(_1: false);
+			m_storeButton.SetActiveSafely(p2: false);
+			m_bookActivityTip.SetActiveSafely(p2: false);
+			m_activityTimeText.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			string arg = _1._0024RIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-			string arg2 = _1._0024sIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-			m_activityTimeText.SetActiveSafely(_1: true);
-			m_activityTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime), arg, arg2));
-			m_bookActivityTip.SetActiveSafely(_1: true);
+			string arg = p1._0024Gke().ToString(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+			string arg2 = p1._0024hke().ToString(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+			m_activityTimeText.SetActiveSafely(p2: true);
+			m_activityTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityTime), arg, arg2));
+			m_bookActivityTip.SetActiveSafely(p2: true);
 		}
 	}
 }

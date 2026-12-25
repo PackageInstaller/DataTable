@@ -14,13 +14,13 @@ public class CreateLifeGroupInfo : UnchartedGroupInfo
 
 	public override bool canTeamWork => true;
 
-	public void Init(ConfigDataCreateLifeInfo _1)
+	public void Init(ConfigDataCreateLifeInfo p1)
 	{
-		config = _1;
-		for (int i = 0; i < _1.LevelList.Count; i++)
+		config = p1;
+		for (int i = 0; i < p1.LevelList.Count; i++)
 		{
-			int num = _1.LevelList.get_Item(i);
-			ConfigDataCreateLifeLevelInfo configDataCreateLifeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCreateLifeLevelInfo(num);
+			int p2 = p1.LevelList.get_Item(i);
+			ConfigDataCreateLifeLevelInfo configDataCreateLifeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCreateLifeLevelInfo(p2);
 			if (configDataCreateLifeLevelInfo != null)
 			{
 				CreateLifeInfo createLifeInfo = new CreateLifeInfo();

@@ -6,14 +6,14 @@ namespace BlackJack.ProjectU.Guild.Client;
 
 public class GuildLogDataSection : GuildLogDataSectionBase, IGuildDataSection, IGuildSelfDataSectionBase
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		ProGuildLogDSInfo proGuildLogDSInfo = _1 as ProGuildLogDSInfo;
+		ProGuildLogDSInfo proGuildLogDSInfo = p1 as ProGuildLogDSInfo;
 		foreach (ProGuildLogInfo logInfo in proGuildLogDSInfo.LogInfos)
 		{
-			m_guildLogs.Enqueue(PBTransformer._0024lAB(logInfo));
+			m_guildLogs.Enqueue(PBTransformer._0024SbB(logInfo));
 		}
-		_0024Kcb((ushort)proGuildLogDSInfo.Version, (ushort)proGuildLogDSInfo.Version);
+		_0024PCb((ushort)proGuildLogDSInfo.Version, (ushort)proGuildLogDSInfo.Version);
 	}
 }

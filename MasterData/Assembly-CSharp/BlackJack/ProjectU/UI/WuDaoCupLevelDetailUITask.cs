@@ -48,29 +48,29 @@ public class WuDaoCupLevelDetailUITask : UITask
 
 	protected virtual string DetailLayerPath => "Assets/GameProject/RuntimeAssets/UI/UIPrefab/WuDaoHuiPrefab_ABS/WuDaoHuiFightUIPrefab.prefab";
 
-	public WuDaoCupLevelDetailUITask(string _1)
-		: base(_1)
+	public WuDaoCupLevelDetailUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	public static WuDaoCupLevelDetailUITask StartUITask(int _1, int _1)
+	public static WuDaoCupLevelDetailUITask StartUITask(int p1, int p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("WuDaoCupLevelDetailUITask");
-		uIIntentCustom.SetParam("EntryId", _1);
-		uIIntentCustom.SetParam("SectId", _1);
+		uIIntentCustom.SetParam("EntryId", p1);
+		uIIntentCustom.SetParam("SectId", p2);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as WuDaoCupLevelDetailUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -124,21 +124,21 @@ public class WuDaoCupLevelDetailUITask : UITask
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>("EntryId");
 			m_sectId = uIIntentCustom.GetStructParam<int>("SectId");
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		PlayCloseProcess();
 	}
 
-	private void OnFightButtonClick(UIControllerBase _1)
+	private void OnFightButtonClick(UIControllerBase p1)
 	{
 		if (m_itemData == null || m_itemData.LevelConfig == null)
 		{
@@ -154,9 +154,9 @@ public class WuDaoCupLevelDetailUITask : UITask
 			{
 				return;
 			}
-			if (!gamePlayer._0024iXB(m_entryId, m_itemData.LevelConfig.ID, out var _2))
+			if (!gamePlayer._0024TyB(m_entryId, m_itemData.LevelConfig.ID, out var p2))
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p2);
 				return;
 			}
 			new WuDaoCupBattleStartNetTask(m_entryId, m_itemData.LevelConfig.ID).Send((WuDaoCupBattleStartNetTask wuDaoCupBattleStartNetTask) =>
@@ -178,15 +178,15 @@ public class WuDaoCupLevelDetailUITask : UITask
 		}
 	}
 
-	private void OnSweepButtonClick(UIControllerBase _1)
+	private void OnSweepButtonClick(UIControllerBase p1)
 	{
 		if (m_itemData == null || m_itemData.LevelConfig == null || !(GameStaticVar.gamePlayer is GamePlayer gamePlayer))
 		{
 			return;
 		}
-		if (!gamePlayer._0024IXB(m_entryId, m_itemData.LevelConfig.ID, out var _2))
+		if (!gamePlayer._0024uyB(m_entryId, m_itemData.LevelConfig.ID, out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
 		int oldProsperity = WuDaoCupUtility.GetProsperityLevel(m_entryId);
@@ -212,7 +212,7 @@ public class WuDaoCupLevelDetailUITask : UITask
 		});
 	}
 
-	private void OnChampionButtonClick(UIControllerBase _1)
+	private void OnChampionButtonClick(UIControllerBase p1)
 	{
 		if (m_itemData != null)
 		{
@@ -227,7 +227,7 @@ public class WuDaoCupLevelDetailUITask : UITask
 	{
 		if (!(m_mainCtrl == null) && (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume))
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: true);
+			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: true);
 			if (uIProcess != null)
 			{
 				PlayUIProcess(uIProcess);
@@ -242,15 +242,15 @@ public class WuDaoCupLevelDetailUITask : UITask
 			Pause();
 			return;
 		}
-		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: false);
+		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: false);
 		if (uIProcess == null)
 		{
 			Pause();
 			return;
 		}
-		PlayUIProcess(uIProcess, _1: true, (UIProcess uIProcess2, bool flag) =>
+		PlayUIProcess(uIProcess, p2: true, (UIProcess p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				Pause();
 			}

@@ -35,17 +35,17 @@ public class XunTianJiEnterItemUIController : UIControllerBase
 
 	private event Action<int> EventOnButtonClick;
 
-	public void Init(Action<int> _1)
+	public void Init(Action<int> p1)
 	{
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
 		EventOnButtonClick = null;
-		EventOnButtonClick = _1;
+		EventOnButtonClick = p1;
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_id = _1;
+		m_id = p1;
 		ConfigDataTianDiCollectXunTianJiInfo configDataTianDiCollectXunTianJiInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectXunTianJiInfo(m_id);
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_id);
 		if (configDataTianDiCollectXunTianJiInfo == null || configDataUnrealSeaSetting == null)
@@ -75,17 +75,17 @@ public class XunTianJiEnterItemUIController : UIControllerBase
 		{
 			if (i < list.Count)
 			{
-				m_titleTextList.get_Item(i).SetActiveSafely(_1: true);
+				m_titleTextList.get_Item(i).SetActiveSafely(p2: true);
 				m_titleTextList.get_Item(i).SetTextSafely(list.get_Item(i).ToString());
 			}
 			else
 			{
-				m_titleTextList.get_Item(i).SetActiveSafely(_1: false);
+				m_titleTextList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(configDataUnrealSeaSetting.ActivityID);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(configDataUnrealSeaSetting.ActivityID);
 		m_activityTip.SetActiveSafely(iLBOperationalActivityBase != null);
-		m_compTip.SetActiveSafely(GameStaticVar.gamePlayer._0024OzD(configDataUnrealSeaSetting.EndID));
+		m_compTip.SetActiveSafely(GameStaticVar.gamePlayer._0024Qae(configDataUnrealSeaSetting.EndID));
 	}
 
 	private void OnButtonClick()

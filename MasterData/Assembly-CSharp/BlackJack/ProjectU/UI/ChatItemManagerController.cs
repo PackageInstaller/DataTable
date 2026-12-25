@@ -9,9 +9,9 @@ public class ChatItemManagerController : UIControllerBase
 
 	public GameObject m_childPrefab;
 
-	public bool IsHasNeedChatItemPrefab(string _1)
+	public bool IsHasNeedChatItemPrefab(string p1)
 	{
-		if (!string.IsNullOrEmpty(m_childPrefabPoolName) && _1 == m_childPrefabPoolName)
+		if (!string.IsNullOrEmpty(m_childPrefabPoolName) && p1 == m_childPrefabPoolName)
 		{
 			return true;
 		}

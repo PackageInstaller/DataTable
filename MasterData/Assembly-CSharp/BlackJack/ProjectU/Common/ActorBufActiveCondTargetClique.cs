@@ -7,27 +7,27 @@ public class ActorBufActiveCondTargetClique : ActorBufActiveCondWithActionCtx
 {
 	private readonly CliqueType _0024uh;
 
-	public ActorBufActiveCondTargetClique(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondTargetClique(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024uh = (CliqueType)_1.CondParam1;
+		_0024uh = (CliqueType)p1.CondParam1;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
-		ActorSkillBase actorSkillBase = _1._0024el();
+		ActorSkillBase actorSkillBase = p1._0024el();
 		if (actorSkillBase == null)
 		{
 			return false;
 		}
-		if (actorSkillBase._0024XeA().Count == 0)
+		if (actorSkillBase._0024cEA().Count == 0)
 		{
 			return false;
 		}
-		return ((_1._0024al() == actorSkillBase._0024ysC()) ? actorSkillBase._0024XeA().First() : actorSkillBase._0024ysC())?._0024dFC().Contains(_0024uh) ?? false;
+		return ((p1._0024al() == actorSkillBase._0024WtC()) ? actorSkillBase._0024cEA().First() : actorSkillBase._0024WtC())?._0024YgC().Contains(_0024uh) ?? false;
 	}
 }

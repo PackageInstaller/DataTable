@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FaBaoDescUITask(string _1) : UITask(typeof(FaBaoDescUITask).Name)
+public class FaBaoDescUITask(string p1) : UITask(typeof(FaBaoDescUITask).Name)
 {
 	private FaBaoDescUIController m_mainCtrl;
 
@@ -34,22 +34,22 @@ public class FaBaoDescUITask(string _1) : UITask(typeof(FaBaoDescUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1)
+	public static void StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FaBaoDescUITask).Name);
-		_ = UIManager.Instance.StartUITask(uIIntentReturnable) is FaBaoDescUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(FaBaoDescUITask).Name);
+		_ = UIManager.Instance.StartUITask(p2) is FaBaoDescUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -83,20 +83,20 @@ public class FaBaoDescUITask(string _1) : UITask(typeof(FaBaoDescUITask).Name)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel();
-		FaBaoUtility.RecordCarryId(GameStaticVar.gamePlayer._0024gwd());
+		FaBaoUtility.RecordCarryId(GameStaticVar.gamePlayer._0024ixd());
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
 		Stop();
 		ReturnPrevUITask();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

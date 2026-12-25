@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerPreviewLevelBase
 {
-	bool _0024mce(int _1, int _1, out int _1);
+	bool _0024ode(int p1, int p2, out int p3);
 
-	bool _0024Mce(int _1);
+	bool _0024Ode(int p1);
 }

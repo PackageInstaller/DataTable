@@ -71,14 +71,14 @@ public class HomeDailyInternalUIController : UIControllerBase
 
 	public event Action<HomeDailyInternalUIController> EventOnFinish;
 
-	public void ShowView(StaticActor _1, HomeTravelCharacterInfo _1)
+	public void ShowView(StaticActor p1, HomeTravelCharacterInfo p2)
 	{
-		Actor = _1;
-		HomeCharInfo = _1;
-		int dailyMission = _1.DailyMission;
+		Actor = p1;
+		HomeCharInfo = p2;
+		int dailyMission = p2.DailyMission;
 		ConfDailyMissionInfo = ConfigDataLoader.Instance.GetConfigDataHomeCharacterDailyMissionInfo(dailyMission);
 		ConfDailyAchievementInfo = ((ConfDailyMissionInfo != null) ? ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(ConfDailyMissionInfo.ID) : null);
-		ProcessingAchievement = ((ConfDailyMissionInfo != null) ? _1._0024kKd(ConfDailyMissionInfo.ID) : null);
+		ProcessingAchievement = ((ConfDailyMissionInfo != null) ? p1._0024mLd(ConfDailyMissionInfo.ID) : null);
 		ShowInternal();
 	}
 
@@ -99,44 +99,44 @@ public class HomeDailyInternalUIController : UIControllerBase
 	{
 		ShowReward();
 		ShowBtnGroup();
-		m_descText.text = ConfigDataUtils._0024MGb(ConfDailyAchievementInfo.AchieveDescStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(ConfDailyAchievementInfo.AchieveDescStrKey);
 		m_textNum.text = ConfDailyMissionInfo.Exp.ToString();
 		int homeReputationLeftCount = HomeUtility.GetHomeReputationLeftCount();
-		m_completeNum.text = homeReputationLeftCount + "/" + ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit);
+		m_completeNum.text = homeReputationLeftCount + "/" + ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit);
 	}
 
 	private void ShowReward()
 	{
 		int dropReward = ConfDailyAchievementInfo.DropReward;
 		CharacterAchievementCompleteType completeType = ConfDailyAchievementInfo.CompleteType;
-		List<BagItem>  = new List<BagItem>();
-		CommonLogicUtil.ConvertDropIdToBagItemBase(dropReward, out );
+		List<BagItem> p = new List<BagItem>();
+		CommonLogicUtil.ConvertDropIdToBagItemBase(dropReward, out p);
 		m_itemPool.Deactive();
 		GameObject[] array = new GameObject[4] { m_itemDummy1, m_itemDummy2, m_itemDummy3, m_itemDummy4 };
-		for (int i = 0; i < array.Length && i < .Count; i++)
+		for (int i = 0; i < array.Length && i < p.Count; i++)
 		{
-			bool _2 = false;
-			CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out _2, array[i]);
-			commonItemIconUIController.SetItemInfo(.get_Item(i), _1: false, CharacterDetailDataType.Normal);
+			bool p2 = false;
+			CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out p2, array[i]);
+			commonItemIconUIController.SetItemInfo(p.get_Item(i), p2: false);
 			commonItemIconUIController.RegisterDefaultItemClick();
 		}
-		m_itemGroup2.SetActiveSafely(_1: false);
+		m_itemGroup2.SetActiveSafely(p2: false);
 		if (completeType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_RecoverItem)
 		{
-			m_itemGroup2.SetActiveSafely(_1: true);
+			m_itemGroup2.SetActiveSafely(p2: true);
 			ItemInfo itemInfo = new ItemInfo();
 			itemInfo.ItemId = ConfDailyAchievementInfo.P1;
 			itemInfo.Count = ConfDailyAchievementInfo.P2;
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfDailyAchievementInfo.P1);
 			itemInfo.ItemType = configDataItemInfo.ItemType;
-			int num = GameStaticVar.gamePlayer._0024Qtd(ConfDailyAchievementInfo.P1, itemInfo.ItemType);
-			bool _3 = false;
-			CommonItemIconUIController commonItemIconUIController2 = m_itemPool.Allocate(out _3, m_itemDummy5);
+			int p3 = GameStaticVar.gamePlayer._0024Sud(ConfDailyAchievementInfo.P1, itemInfo.ItemType);
+			bool p4 = false;
+			CommonItemIconUIController commonItemIconUIController2 = m_itemPool.Allocate(out p4, m_itemDummy5);
 			commonItemIconUIController2.SetItemInfo(itemInfo);
 			commonItemIconUIController2.RegisterDefaultItemClick();
-			string numberStr = UIUtility.GetNumberStr(num, ConfDailyAchievementInfo.P2);
+			string numberStr = UIUtility.GetNumberStr(p3, ConfDailyAchievementInfo.P2);
 			commonItemIconUIController2.SetItemCountStr(numberStr);
-			if (ProcessingAchievement != null && ProcessingAchievement._0024EKd())
+			if (ProcessingAchievement != null && ProcessingAchievement._0024GLd())
 			{
 				commonItemIconUIController2.SetItemCountStr(ConfDailyAchievementInfo.P2.ToString());
 			}
@@ -145,34 +145,34 @@ public class HomeDailyInternalUIController : UIControllerBase
 
 	private void ShowBtnGroup()
 	{
-		m_gotoButton.SetActiveSafely(_1: false);
-		m_finishButton.SetActiveSafely(_1: false);
-		m_giveButton.SetActiveSafely(_1: false);
-		if (ProcessingAchievement == null || (ProcessingAchievement._0024EKd() && ProcessingAchievement._0024fKd()))
+		m_gotoButton.SetActiveSafely(p2: false);
+		m_finishButton.SetActiveSafely(p2: false);
+		m_giveButton.SetActiveSafely(p2: false);
+		if (ProcessingAchievement == null || (ProcessingAchievement._0024GLd() && ProcessingAchievement._0024hLd()))
 		{
-			m_buttonGroup.SetActiveSafely(_1: false);
+			m_buttonGroup.SetActiveSafely(p2: false);
 			return;
 		}
-		bool flag = ProcessingAchievement._0024EKd();
-		bool flag2 = ProcessingAchievement._0024fKd();
-		if (ProcessingAchievement._0024CKd().CompleteType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_RecoverItem)
+		bool flag = ProcessingAchievement._0024GLd();
+		bool flag2 = ProcessingAchievement._0024hLd();
+		if (ProcessingAchievement._0024ELd().CompleteType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_RecoverItem)
 		{
 			if (!flag)
 			{
-				m_giveButton.SetActiveSafely(_1: true);
+				m_giveButton.SetActiveSafely(p2: true);
 			}
 			else if (!flag2)
 			{
-				m_finishButton.SetActiveSafely(_1: true);
+				m_finishButton.SetActiveSafely(p2: true);
 			}
 		}
 		else if (!flag)
 		{
-			m_gotoButton.SetActiveSafely(_1: true);
+			m_gotoButton.SetActiveSafely(p2: true);
 		}
 		else if (!flag2)
 		{
-			m_finishButton.SetActiveSafely(_1: true);
+			m_finishButton.SetActiveSafely(p2: true);
 		}
 	}
 

@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
+public class JiuRuTowerRoundFightUITask(string p1) : UITask(p1)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -69,7 +69,7 @@ public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
 
 	private event Action EventOnShowRewardAniEnd;
 
-	public static void ShowKeyRewardAni(int _1, int _1, Action _1)
+	public static void ShowKeyRewardAni(int p1, int p2, Action p3)
 	{
 		if (UIManager.Instance.FindUITaskWithName(TaskName) is JiuRuTowerRoundFightUITask { State: TaskState.Running } jiuRuTowerRoundFightUITask)
 		{
@@ -77,22 +77,22 @@ public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
 		}
 		else
 		{
-			JiuRuTowerRoundFightUITask jiuRuTowerRoundFightUITask2 = StartUITaskFromBattle(_1, _1, _1: true, _1);
+			JiuRuTowerRoundFightUITask jiuRuTowerRoundFightUITask2 = StartUITaskFromBattle(p1, p2, p3: true, p3);
 		}
 	}
 
-	public static JiuRuTowerRoundFightUITask StartUITask(int _1, UIIntentReturnable _1 = null)
+	public static JiuRuTowerRoundFightUITask StartUITask(int p1, UIIntentReturnable p2 = null)
 	{
-		if (!CheckRoundFightVisible(_1))
+		if (!CheckRoundFightVisible(p1))
 		{
 			return null;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1 = new UIIntentReturnable(null, TaskName);
+			p2 = new UIIntentReturnable(null, TaskName);
 		}
-		_1.SetParam("LevelId", _1);
-		JiuRuTowerRoundFightUITask obj = UIManager.Instance.StartUITask(_1) as JiuRuTowerRoundFightUITask;
+		p2.SetParam("LevelId", p1);
+		JiuRuTowerRoundFightUITask obj = UIManager.Instance.StartUITask(p2) as JiuRuTowerRoundFightUITask;
 		if (obj == null)
 		{
 			Debug.LogError("JiuRuTowerRoundFightUITask.StartUITask start fail");
@@ -100,25 +100,25 @@ public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
 		return obj;
 	}
 
-	public static JiuRuTowerRoundFightUITask StartUITaskFromBattle(int _1, int _1, bool _1 = false, Action _1 = null)
+	public static JiuRuTowerRoundFightUITask StartUITaskFromBattle(int p1, int p2, bool p3 = false, Action p4 = null)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, TaskName);
-		uIIntentReturnable.SetParam("LevelId", _1);
+		uIIntentReturnable.SetParam("LevelId", p1);
 		uIIntentReturnable.SetParam("ShowBattleDesc", true);
-		uIIntentReturnable.SetParam("FromSubLevelId", _1);
-		uIIntentReturnable.SetParam("ShowKeyReward", _1);
-		uIIntentReturnable.SetParam("ActionOnReturn", _1);
-		return StartUITask(_1, uIIntentReturnable);
+		uIIntentReturnable.SetParam("FromSubLevelId", p2);
+		uIIntentReturnable.SetParam("ShowKeyReward", p3);
+		uIIntentReturnable.SetParam("ActionOnReturn", p4);
+		return StartUITask(p1, uIIntentReturnable);
 	}
 
-	private static bool CheckRoundFightVisible(int _1)
+	private static bool CheckRoundFightVisible(int p1)
 	{
 		if (!JiuRuTowerUtil.IsJiuRuTowerOpen())
 		{
 			Debug.LogError("JiuRuTowerRoundFightUITask.StartUITaskAndShowBattleDesc JiuRuTowerUITask is not running");
 			return false;
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(_1).SubLevelList.Count <= 0)
+		if (ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(p1).SubLevelList.Count <= 0)
 		{
 			Debug.LogError("JiuRuTowerRoundFightUITask.StartUITaskAndShowBattleDesc 当前关卡不是节点关卡");
 			return false;
@@ -126,25 +126,25 @@ public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
 		return true;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -185,10 +185,10 @@ public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
 		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(m_curLevelId);
 		m_curTowerType = configDataJiuruTowerLevelInfo.TowerType;
 		m_subLevelUnlockState.Clear();
-		bool flag = configDataJiuruTowerLevelInfo.Level <= m_playerContext.GamePlayer._0024gAe(m_curTowerType);
+		bool flag = configDataJiuruTowerLevelInfo.Level <= m_playerContext.GamePlayer._0024iBe(m_curTowerType);
 		foreach (int subLevel in configDataJiuruTowerLevelInfo.SubLevelList)
 		{
-			Dictionary<int, JiuruTowerFormationInfo> dictionary = m_playerContext.GamePlayer._0024hAe();
+			Dictionary<int, JiuruTowerFormationInfo> dictionary = m_playerContext.GamePlayer._0024jBe();
 			if (!dictionary.ContainsKey(subLevel))
 			{
 				m_subLevelUnlockState.set_Item(subLevel, false);
@@ -214,9 +214,9 @@ public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdatePanel(m_curLevelId, configDataJiuruTowerLevelInfo.SubLevelList, m_subLevelUnlockState, IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ShowUnlockAni), m_fromBattleSubLevelId, IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.KeyRewardAni));
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true), _1: true, (UIProcess uIProcess, bool flag) =>
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
-				if (flag)
+				if (p2)
 				{
 					if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ShowUnlockAni))
 					{
@@ -240,19 +240,19 @@ public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuTowerRoundFightUITask.OnBackButtonClick");
 		if (!PreButtonClick())
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				Pause();
 			});
 		}
 	}
 
-	private void OnRewardPreviewButtonClick(UIControllerBase _1)
+	private void OnRewardPreviewButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuTowerRoundFightUITask.OnRewardPreviewButtonClick");
 		if (!PreButtonClick())
@@ -261,18 +261,18 @@ public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnSubLevelDescButtonClick(int _1)
+	private void OnSubLevelDescButtonClick(int p1)
 	{
 		Debug.Log("JiuRuTowerRoundFightUITask.OnSubLevelDescButtonClick");
 		if (!PreButtonClick())
 		{
-			JiuRuTowerSubLevelUITask.StartUITask(m_curTowerType, m_curLevelId, _1);
+			JiuRuTowerSubLevelUITask.StartUITask(m_curTowerType, m_curLevelId, p1);
 		}
 	}
 
-	protected virtual void InitPipeLineCtx(UIIntent _1)
+	protected virtual void InitPipeLineCtx(UIIntent p1)
 	{
-		if (!(_1 is UIIntentCustom uIIntentCustom))
+		if (!(p1 is UIIntentCustom uIIntentCustom))
 		{
 			return;
 		}
@@ -285,8 +285,8 @@ public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
 		{
 			m_fromBattleSubLevelId = uIIntentCustom.GetStructParam<int>("FromSubLevelId");
 			ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(m_curLevelId);
-			Dictionary<int, JiuruTowerFormationInfo> dictionary = m_playerContext.GamePlayer._0024hAe();
-			if ((dictionary.ContainsKey(m_fromBattleSubLevelId) && dictionary.get_Item(m_fromBattleSubLevelId).Formations.Count > 0) || configDataJiuruTowerLevelInfo.Level <= m_playerContext.GamePlayer._0024gAe(configDataJiuruTowerLevelInfo.TowerType))
+			Dictionary<int, JiuruTowerFormationInfo> dictionary = m_playerContext.GamePlayer._0024jBe();
+			if ((dictionary.ContainsKey(m_fromBattleSubLevelId) && dictionary.get_Item(m_fromBattleSubLevelId).Formations.Count > 0) || configDataJiuruTowerLevelInfo.Level <= m_playerContext.GamePlayer._0024iBe(configDataJiuruTowerLevelInfo.TowerType))
 			{
 				EnablePipelineStateMask(PipeLineStateMaskType.ShowUnlockAni);
 			}
@@ -301,14 +301,14 @@ public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
 		EventOnShowRewardAniEnd = uIIntentCustom.GetClassParam<Action>("ActionOnReturn");
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
 	private void ShowKeyRewardAni()
@@ -317,9 +317,9 @@ public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.GetRewardShowUIPrecess(), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetRewardShowUIPrecess(), p2: true, (UIProcess p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				m_waitGetReward = true;
 			}
@@ -348,7 +348,7 @@ public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
 		{
 			list.Add(new BagItem(item.ItemType, item.ItemId, item.Count));
 		}
-		ShowRewardUITask.StartUITask(list, _1: false, () =>
+		ShowRewardUITask.StartUITask(list, p2: false, () =>
 		{
 			OnBackButtonClick(null);
 			if (EventOnShowRewardAniEnd != null)
@@ -383,9 +383,9 @@ public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_JiuRuTa");
 	}
 
-	private void OnJiuruTowerResetSubLevelFormationAck(int _1, int _1)
+	private void OnJiuruTowerResetSubLevelFormationAck(int p1, int p2)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			StartUpdatePipeLine();
 		}

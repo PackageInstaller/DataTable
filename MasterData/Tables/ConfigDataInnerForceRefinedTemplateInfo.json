@@ -6510,6 +6510,76 @@
     ]
   },
   {
+    "ID": 100203400,
+    "TotalProperties": [
+      {
+        "Id": "PropertiesId_HpAdditional_S",
+        "Value": 840
+      },
+      {
+        "Id": "PropertiesId_PhysicDefendAdditional_S",
+        "Value": 270
+      },
+      {
+        "Id": "PropertiesId_MagicDefendAdditional_S",
+        "Value": 150
+      },
+      {
+        "Id": "PropertiesId_AttackAdditional_S",
+        "Value": 390
+      }
+    ],
+    "PropertiesPointPool": [
+      21101,
+      21102,
+      21103,
+      21201,
+      21202,
+      21203,
+      21301,
+      21302,
+      21303,
+      21401,
+      21402,
+      21403
+    ]
+  },
+  {
+    "ID": 100203600,
+    "TotalProperties": [
+      {
+        "Id": "PropertiesId_HpAdditional_S",
+        "Value": 1020
+      },
+      {
+        "Id": "PropertiesId_PhysicDefendAdditional_S",
+        "Value": 270
+      },
+      {
+        "Id": "PropertiesId_MagicDefendAdditional_S",
+        "Value": 150
+      },
+      {
+        "Id": "PropertiesId_AttackAdditional_S",
+        "Value": 330
+      }
+    ],
+    "PropertiesPointPool": [
+      10101,
+      10102,
+      10103,
+      10201,
+      10202,
+      10203,
+      10301,
+      10302,
+      10303,
+      10401,
+      10402,
+      10403
+    ]
+  },
+  {
     "ID": 100250000,
     "TotalProperties": [
       {

@@ -50,10 +50,10 @@ public class UIParticlePrefabContainer : PrefabResourceContainer
 	public void Hide()
 	{
 		m_isPlaying = false;
-		m_particleObj.SetActiveSafely(_1: false);
+		m_particleObj.SetActiveSafely(p2: false);
 	}
 
-	public void SetFxAlphaValue(float _1)
+	public void SetFxAlphaValue(float p1)
 	{
 		foreach (ParticleSystem item in m_particleSystem)
 		{
@@ -64,20 +64,20 @@ public class UIParticlePrefabContainer : PrefabResourceContainer
 			for (int i = 0; i < alphaKeys.Length; i++)
 			{
 				float valueSafely = m_fxAlphaValueDic.get_Item(item.transform.name).GetValueSafely(i, 0f);
-				alphaKeys[i].alpha = Mathf.Clamp(_1, 0f, valueSafely);
+				alphaKeys[i].alpha = Mathf.Clamp(p1, 0f, valueSafely);
 			}
 			color.gradient.alphaKeys = alphaKeys;
 			colorOverLifetime.color = color;
-			if (Math.Abs(_1 - 1f) < float.Epsilon)
+			if (Math.Abs(p1 - 1f) < float.Epsilon)
 			{
 				colorOverLifetime.enabled = m_fxAlphaEnableDic.get_Item(item.gameObject.transform.name);
 			}
 		}
 	}
 
-	private void OnLoadEnd(UnityEngine.Object _1)
+	private void OnLoadEnd(UnityEngine.Object p1)
 	{
-		GameObject gameObject = _1 as GameObject;
+		GameObject gameObject = p1 as GameObject;
 		if (null == gameObject)
 		{
 			return;

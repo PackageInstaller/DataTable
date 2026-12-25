@@ -74,42 +74,42 @@ public class BagSoulDetailUIController : UIControllerBase
 
 	public event Action<SoulItemInfo> EventOnArrange;
 
-	public void ShowSoulView(SoulItemInfo _1)
+	public void ShowSoulView(SoulItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			if (m_itemctrl == null)
 			{
 				m_itemctrl = GameObjectUtility.AddControllerToGameObject<BagSoulBigIcon>(m_itemDummyObj);
 			}
-			m_soulItem = _1;
-			m_nameText.text = UIUtility.GetItemName(_1.m_itemId, _1.m_type);
-			m_itemctrl.ShowSoul(_1);
-			m_itemctrl.SetActiveSafely(_1: true);
-			m_descText.text = UIUtility.GetItemDesc(_1.m_itemId, _1.m_type);
-			ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(_1.m_itemId);
+			m_soulItem = p1;
+			m_nameText.text = UIUtility.GetItemName(p1.m_itemId, p1.m_type);
+			m_itemctrl.ShowSoul(p1);
+			m_itemctrl.SetActiveSafely(p2: true);
+			m_descText.text = UIUtility.GetItemDesc(p1.m_itemId, p1.m_type);
+			ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(p1.m_itemId);
 			if (configDataSoulStoneInfo != null)
 			{
-				m_descText.text = ConfigDataUtils._0024MGb(configDataSoulStoneInfo.ItemDescStrKey);
+				m_descText.text = ConfigDataUtils._0024Shb(configDataSoulStoneInfo.ItemDescStrKey);
 			}
-			m_lockState.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1.IsLocked ? "Lock" : "Unlock");
-			m_lockState.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ItemDecompose, _1: false));
-			bool flag = GameStaticVar.gamePlayer._0024XHD(_1.InstanceId);
-			bool flag2 = !_1.IsLocked && !flag;
+			m_lockState.GetComponent<CommonUIStateController>().SetToUIStateExtra(p1.IsLocked ? "Lock" : "Unlock");
+			m_lockState.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ItemDecompose, p2: false));
+			bool flag = GameStaticVar.gamePlayer._0024ZID(p1.InstanceId);
+			bool flag2 = !p1.IsLocked && !flag;
 			m_refuseState.SetActiveSafely(flag2);
 			if (flag2)
 			{
-				m_refuseState.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1.PreDiscard ? "Lock" : "Unlock");
+				m_refuseState.GetComponent<CommonUIStateController>().SetToUIStateExtra(p1.PreDiscard ? "Lock" : "Unlock");
 			}
-			UpdateRarity((int)UIUtility.GetItemRarity(_1.m_itemId, _1.m_type));
-			ShowProp(_1);
-			UpdateSuit(_1);
+			UpdateRarity((int)UIUtility.GetItemRarity(p1.m_itemId, p1.m_type));
+			ShowProp(p1);
+			UpdateSuit(p1);
 		}
 	}
 
-	private void UpdateRarity(int _1)
+	private void UpdateRarity(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 1:
 			m_qualityGroup.SetToUIStateExtra("N");
@@ -129,92 +129,92 @@ public class BagSoulDetailUIController : UIControllerBase
 		}
 	}
 
-	private void ShowProp(SoulItemInfo _1)
+	private void ShowProp(SoulItemInfo p1)
 	{
 		m_PropItems.ClearItem();
-		RepeatedField<CommonPropertyInfo> baseProperties = _1.Config.BaseProperties;
-		Dictionary<int, ConfigDataSoulPropertyGrowInfo> dictionary = ConfigDataSoulPropertyGrowInfo.GroupLevel2Infos.get_Item(_1.Config.BaseGrowGroupId);
+		RepeatedField<CommonPropertyInfo> baseProperties = p1.Config.BaseProperties;
+		Dictionary<int, ConfigDataSoulPropertyGrowInfo> dictionary = ConfigDataSoulPropertyGrowInfo.GroupLevel2Infos.get_Item(p1.Config.BaseGrowGroupId);
 		for (int i = 0; i < baseProperties.Count; i++)
 		{
 			BagPropertyItemCtrl bagPropertyItemCtrl = m_PropItems.CreateItem();
-			Fix64 fix = Fix64.One;
-			if (dictionary.ContainsKey(_1.Level))
+			Fix64 p2 = Fix64.One;
+			if (dictionary.ContainsKey(p1.Level))
 			{
-				fix = (Fix64)dictionary.get_Item(_1.Level).GrowCoefficient / Formula.Fix64_100;
+				p2 = (Fix64)dictionary.get_Item(p1.Level).GrowCoefficient / Formula.Fix64_100;
 			}
-			bagPropertyItemCtrl.ShowProp(baseProperties.get_Item(i), fix, true, true);
+			bagPropertyItemCtrl.ShowProp(baseProperties.get_Item(i), p2, p3: true, p4: true);
 		}
 		Dictionary<int, ConfigDataSoulLevelInfo> allConfigDataSoulLevelInfo = ConfigDataLoader.Instance.GetAllConfigDataSoulLevelInfo();
-		ConfigDataSoulLevelInfo configDataSoulLevelInfo = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(_1.Level);
+		ConfigDataSoulLevelInfo configDataSoulLevelInfo = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(p1.Level);
 		if (configDataSoulLevelInfo == null)
 		{
 			return;
 		}
 		int j;
-		for (j = 0; j < _1.AdvanceProperties.Count; j++)
+		for (j = 0; j < p1.AdvanceProperties.Count; j++)
 		{
 			BagPropertyItemCtrl bagPropertyItemCtrl2 = m_PropItems.CreateItem();
 			KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair = allConfigDataSoulLevelInfo.OrderBy((KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair2) => keyValuePair2.Key).First((KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair2) => keyValuePair2.Value.UnlockCount > j);
 			if (keyValuePair.Value != null)
 			{
-				bagPropertyItemCtrl2.ShowProp(_1.AdvanceProperties.get_Item(j), Fix64.One, j < configDataSoulLevelInfo.UnlockCount, _1: true, keyValuePair.Value.ID);
+				bagPropertyItemCtrl2.ShowProp(p1.AdvanceProperties.get_Item(j), Fix64.One, j < configDataSoulLevelInfo.UnlockCount, p4: true, keyValuePair.Value.ID);
 			}
 			else
 			{
-				bagPropertyItemCtrl2.ShowProp(_1.AdvanceProperties.get_Item(j), Fix64.One, j < configDataSoulLevelInfo.UnlockCount, true);
+				bagPropertyItemCtrl2.ShowProp(p1.AdvanceProperties.get_Item(j), Fix64.One, j < configDataSoulLevelInfo.UnlockCount, p4: true);
 			}
 		}
 	}
 
-	private void UpdateSuit(SoulItemInfo _1)
+	private void UpdateSuit(SoulItemInfo p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		bool flag = projectUPlayerContext.GamePlayer._0024XHD(_1.InstanceId);
-		int _2 = 0;
+		bool flag = projectUPlayerContext.GamePlayer._0024ZID(p1.InstanceId);
+		int p2 = 0;
 		int num = 0;
 		if (flag)
 		{
-			int num2 = projectUPlayerContext.GamePlayer._0024yHD(_1.InstanceId);
-			num = CommonActorCompWeapon._0024Gv((from keyValuePair in projectUPlayerContext.GamePlayer._0024qmD(num2)._0024gMd()
-				select keyValuePair.Value).ToList(), ref _2);
+			int p3 = projectUPlayerContext.GamePlayer._0024ajD(p1.InstanceId);
+			num = CommonActorCompWeapon._0024iv((from keyValuePair in projectUPlayerContext.GamePlayer._0024snD(p3)._0024iNd()
+				select keyValuePair.Value).ToList(), ref p2);
 		}
-		int num3 = 0;
+		int num2 = 0;
 		foreach (KeyValuePair<int, ConfigDataSoulSuitInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSoulSuitInfo())
 		{
-			if (item.Value.Group == _1.Config.SuitGroupId)
+			if (item.Value.Group == p1.Config.SuitGroupId)
 			{
-				num3 = item.Key;
+				num2 = item.Key;
 				break;
 			}
 		}
-		if (num != num3)
+		if (num != num2)
 		{
-			_2 = 0;
-			num = num3;
+			p2 = 0;
+			num = num2;
 		}
-		m_suitRoot.SetActiveSafely(_1: false);
+		m_suitRoot.SetActiveSafely(p2: false);
 		m_suitActiveText.text = "";
-		m_preopertyItem1.SetActiveSafely(_1: false);
-		m_preopertyItem2.SetActiveSafely(_1: false);
+		m_preopertyItem1.SetActiveSafely(p2: false);
+		m_preopertyItem2.SetActiveSafely(p2: false);
 		if (num <= 0 || ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(num) == null)
 		{
 			return;
 		}
 		ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(num);
-		m_suitRoot.SetActiveSafely(_1: true);
-		m_preopertyItem1.SetActiveSafely(_1: true);
-		if (_2 <= 1 || configDataSoulSuitInfo.Rarity == Rarity.Rarity_SSR)
+		m_suitRoot.SetActiveSafely(p2: true);
+		m_preopertyItem1.SetActiveSafely(p2: true);
+		if (p2 <= 1 || configDataSoulSuitInfo.Rarity == Rarity.Rarity_SSR)
 		{
-			m_suitActiveText.SetActiveSafely(_1: false);
+			m_suitActiveText.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_suitActiveText.SetActiveSafely(_1: true);
+			m_suitActiveText.SetActiveSafely(p2: true);
 			m_suitActiveText.text = "";
 		}
-		m_suitText1.text = ConfigDataUtils._0024MGb(configDataSoulSuitInfo.TweDesStrKey);
-		m_suitText2.text = ConfigDataUtils._0024MGb(configDataSoulSuitInfo.ThreeDesStrKey);
-		if (_2 <= 1)
+		m_suitText1.text = ConfigDataUtils._0024Shb(configDataSoulSuitInfo.TweDesStrKey);
+		m_suitText2.text = ConfigDataUtils._0024Shb(configDataSoulSuitInfo.ThreeDesStrKey);
+		if (p2 <= 1)
 		{
 			m_preopertyItem1.SetToUIStateExtra("Unactive");
 		}
@@ -222,10 +222,10 @@ public class BagSoulDetailUIController : UIControllerBase
 		{
 			m_preopertyItem1.SetToUIStateExtra("Active");
 		}
-		if (!string.IsNullOrEmpty(ConfigDataUtils._0024MGb(configDataSoulSuitInfo.ThreeDesStrKey)))
+		if (!string.IsNullOrEmpty(ConfigDataUtils._0024Shb(configDataSoulSuitInfo.ThreeDesStrKey)))
 		{
-			m_preopertyItem2.SetActiveSafely(_1: true);
-			if (_2 < 3)
+			m_preopertyItem2.SetActiveSafely(p2: true);
+			if (p2 < 3)
 			{
 				m_preopertyItem2.SetToUIStateExtra("Unactive");
 			}

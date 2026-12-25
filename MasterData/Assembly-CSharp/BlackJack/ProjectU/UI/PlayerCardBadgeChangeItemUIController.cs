@@ -31,28 +31,28 @@ public class PlayerCardBadgeChangeItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateView(ConfigDataBadgeInfo _1, bool _1)
+	public void UpdateView(ConfigDataBadgeInfo p1, bool p2)
 	{
-		m_emptyImage.SetActiveSafely(_1: false);
-		BadgeInfo = _1;
-		GameObject gameObject = UIUtility.SetPlayerBadge(m_iconImage, _1.ID);
+		m_emptyImage.SetActiveSafely(p2: false);
+		BadgeInfo = p1;
+		GameObject gameObject = UIUtility.SetPlayerBadge(m_iconImage, p1.ID);
 		if (gameObject != null)
 		{
 			CommonUIStateController componentInChildren = gameObject.GetComponentInChildren<CommonUIStateController>();
 			if (componentInChildren != null)
 			{
-				componentInChildren.SetToUIStateExtra(_1 ? "Normal" : "Unavailable", true);
+				componentInChildren.SetToUIStateExtra(p2 ? "Normal" : "Unavailable", p2: true);
 			}
 		}
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 
-	public void SetEquiped(bool _1)
+	public void SetEquiped(bool p1)
 	{
-		m_equipingTag.SetActiveSafely(_1);
+		m_equipingTag.SetActiveSafely(p1);
 	}
 }

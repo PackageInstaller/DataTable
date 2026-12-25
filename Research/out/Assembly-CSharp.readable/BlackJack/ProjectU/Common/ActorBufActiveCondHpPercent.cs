@@ -1,0 +1,24 @@
+using BlackJack.ConfigData;
+using ProjectU.LogicBase.Utility;
+
+namespace BlackJack.ProjectU.Common;
+
+public class ActorBufActiveCondHpPercent : ActorBufActiveCondBase
+{
+	private readonly int _0024LG;
+
+	private readonly int _0024mG;
+
+	public ActorBufActiveCondHpPercent(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
+	{
+		_0024LG = p1.CondParam1;
+		_0024mG = p1.CondParam2;
+	}
+
+	public override bool _0024clC(ActorBufBase p1)
+	{
+		BattleActorChar battleActorChar = p1._0024al();
+		return PropertyCompare._0024Mf((PropertyCompare.CompareOperator)_0024LG, battleActorChar.GetHpPercent(), _0024mG);
+	}
+}

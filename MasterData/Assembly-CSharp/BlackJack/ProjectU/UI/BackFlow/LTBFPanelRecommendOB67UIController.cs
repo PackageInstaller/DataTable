@@ -45,7 +45,7 @@ public class LTBFPanelRecommendOB67UIController : LTBFPanelBaseUIController
 	{
 		base.OnBindFiledsCompleted();
 		m_recItemUIController = GameObjectUtility.AddControllerToGameObject<RecActivityItemUIController>(m_activityRecItemProto);
-		m_activityRecItemProto.SetActiveSafely(_1: true);
+		m_activityRecItemProto.SetActiveSafely(p2: true);
 		ButtonEx component = transform.parent.Find("RightTab/ActivityButton").GetComponent<ButtonEx>();
 		component.onClick.RemoveAllListeners();
 		component.AddClickListener(OnOldClassBtnClick);
@@ -57,21 +57,21 @@ public class LTBFPanelRecommendOB67UIController : LTBFPanelBaseUIController
 		m_middleCtrl = transform.parent.GetComponent<CommonUIStateController>();
 	}
 
-	public override void UpdatePanel(ConfigDataBackFlowActivity _1, bool _1)
+	public override void UpdatePanel(ConfigDataBackFlowActivity p1, bool p2)
 	{
-		base.UpdatePanel(_1, _1);
-		m_backFlowInfo = _1;
+		base.UpdatePanel(p1, p2);
+		m_backFlowInfo = p1;
 		UpdateDatas();
 		UpdateRecItemInfo();
 	}
 
 	private void UpdateDatas()
 	{
-		List<int> list = GameStaticVar.gamePlayer._0024Ltd();
+		List<int> list = GameStaticVar.gamePlayer._0024Nud();
 		List<int> list2 = new List<int>();
 		foreach (int item in list)
 		{
-			if (GameStaticVar.gamePlayer._0024mtd(item))
+			if (GameStaticVar.gamePlayer._0024oud(item))
 			{
 				list2.Add(item);
 			}
@@ -98,16 +98,16 @@ public class LTBFPanelRecommendOB67UIController : LTBFPanelBaseUIController
 		{
 			if (m_funcType2IdDic.ContainsKey(item.Key))
 			{
-				item.Value.SetActiveSafely(_1: true);
+				item.Value.SetActiveSafely(p2: true);
 				item.Value.transform.GetComponent<CommonUIStateController>().SetToUIStateExtra((num == item.Key) ? "Select" : "Unselect");
 				RedPointComponent component = item.Value.transform.Find("RedPoint").GetComponent<RedPointComponent>();
-				component?._0024hpb(0, m_backFlowInfo.ID, _1: false);
-				component?._0024hpb(1, m_funcType2IdDic.get_Item(item.Key));
-				component?._0024Fpb();
+				component?._0024OPb(0, m_backFlowInfo.ID, p3: false);
+				component?._0024OPb(1, m_funcType2IdDic.get_Item(item.Key));
+				component?._0024nPb();
 			}
 			else
 			{
-				item.Value.SetActiveSafely(_1: false);
+				item.Value.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -117,7 +117,7 @@ public class LTBFPanelRecommendOB67UIController : LTBFPanelBaseUIController
 		if (m_recItemInfoId > 0 && m_backFlowInfo != null)
 		{
 			UpdateRightBtnState();
-			m_activityRecItemProto.SetActiveSafely(_1: true);
+			m_activityRecItemProto.SetActiveSafely(p2: true);
 			m_recItemUIController.SetPreviewClickReward(m_backFlowInfo, m_recItemInfoId);
 			m_recItemUIController.ActionOnRecActivityPreview = OnRecActivityPreview;
 			m_recItemUIController.ActionOnRecActivityPreviewReward = OnRecActivityPreviewReward;
@@ -128,12 +128,12 @@ public class LTBFPanelRecommendOB67UIController : LTBFPanelBaseUIController
 		}
 	}
 
-	public void SetStorySummaryRewards(List<BagItem> _1)
+	public void SetStorySummaryRewards(List<BagItem> p1)
 	{
 		m_lastRewards.Clear();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_lastRewards.AddRange(_1);
+			m_lastRewards.AddRange(p1);
 		}
 		if (m_backFlowInfo != null && m_recItemUIController != null && m_funcId2TypeDic.ContainsKey(m_recItemInfoId) && m_funcId2TypeDic.get_Item(m_recItemInfoId) == 472)
 		{
@@ -153,13 +153,13 @@ public class LTBFPanelRecommendOB67UIController : LTBFPanelBaseUIController
 		}
 	}
 
-	private void OnRecActivityPreview(ConfigDataBackFlowActivity _1, int _1)
+	private void OnRecActivityPreview(ConfigDataBackFlowActivity p1, int p2)
 	{
-		if (GameStaticVar.gamePlayer._0024ihD(_1, out var _))
+		if (GameStaticVar.gamePlayer._0024kiD(p2, out var _))
 		{
 			if (ActionOnGetReward != null)
 			{
-				ActionOnGetReward(_1, _1);
+				ActionOnGetReward(p2, p1);
 			}
 		}
 		else if (ActionOnGoToBtnClick != null)
@@ -168,15 +168,15 @@ public class LTBFPanelRecommendOB67UIController : LTBFPanelBaseUIController
 		}
 	}
 
-	private void OnRecActivityPreviewReward(ConfigDataBackFlowActivity _1, int _1)
+	private void OnRecActivityPreviewReward(ConfigDataBackFlowActivity p1, int p2)
 	{
-		if (!GameStaticVar.gamePlayer._0024ihD(_1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024kiD(p2, out var p3))
 		{
-			CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
+			CommonUtility.ShowErroCodesStringInfoAndSpecial(p3);
 		}
 		else if (ActionOnGetReward != null)
 		{
-			ActionOnGetReward(_1, _1);
+			ActionOnGetReward(p2, p1);
 		}
 	}
 

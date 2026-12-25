@@ -1360,6 +1360,28 @@ public enum BufCategory
 	BufCategory_NeZhaSign = 202502,
 	[OriginalName("BufCategory_NeZhaWeapon")]
 	BufCategory_NeZhaWeapon = 202503,
+	[OriginalName("BufCategory_CCHuFu")]
+	BufCategory_CCHuFu = 203601,
+	[OriginalName("BufCategory_CCFightOrder")]
+	BufCategory_CCFightOrder = 203602,
+	[OriginalName("BufCategory_CCTacticsOrder")]
+	BufCategory_CCTacticsOrder = 203603,
+	[OriginalName("BufCategory_CCRestOrder")]
+	BufCategory_CCRestOrder = 203604,
+	[OriginalName("BufCategory_CCDamage")]
+	BufCategory_CCDamage = 203605,
+	[OriginalName("BufCategory_CCNoDamageSkill")]
+	BufCategory_CCNoDamageSkill = 203606,
+	[OriginalName("BufCategory_CCStandBy")]
+	BufCategory_CCStandBy = 203607,
+	[OriginalName("BufCategory_CCMouNi")]
+	BufCategory_CCMouNi = 203608,
+	[OriginalName("BufCategory_CCShow")]
+	BufCategory_CCShow = 203609,
+	[OriginalName("BufCategory_CCLiBai")]
+	BufCategory_CCLiBai = 203610,
+	[OriginalName("BufCategory_CCDeathP")]
+	BufCategory_CCDeathP = 203611,
 	[OriginalName("BufCategory_ChiBaAoe")]
 	BufCategory_ChiBaAoe = 250201,
 	[OriginalName("BufCategory_ChiBaDamage")]
@@ -2334,6 +2356,22 @@ public enum BufCategory
 	BufCategory_JiXi3 = 203303,
 	[OriginalName("BufCategory_JiXiZainXingDong")]
 	BufCategory_JiXiZainXingDong = 203304,
+	[OriginalName("BufCategory_NuoZhan")]
+	BufCategory_NuoZhan = 203401,
+	[OriginalName("BufCategory_GuiShenShaJing")]
+	BufCategory_GuiShenShaJing = 203402,
+	[OriginalName("BufCategory_GuiShenShaJingAreaCore")]
+	BufCategory_GuiShenShaJingAreaCore = 203403,
+	[OriginalName("BufCategory_LuBuPoQiCore")]
+	BufCategory_LuBuPoQiCore = 203404,
+	[OriginalName("BufCategory_LuBuSilentDismount")]
+	BufCategory_LuBuSilentDismount = 203405,
+	[OriginalName("BufCategory_LuBuChiTu")]
+	BufCategory_LuBuChiTu = 203406,
+	[OriginalName("BufCategory_LuBuCombatIdentity")]
+	BufCategory_LuBuCombatIdentity = 203407,
+	[OriginalName("BufCategory_GuiShenShaJingEnemyArea")]
+	BufCategory_GuiShenShaJingEnemyArea = 203408,
 	[OriginalName("BufCategory_GuanYu68")]
 	BufCategory_GuanYu68 = 202901,
 	[OriginalName("BufCategory_WeiZhen68")]
@@ -2423,5 +2461,29 @@ public enum BufCategory
 	[OriginalName("BufCategory_74ZhuMu")]
 	BufCategory_74ZhuMu = 763208401,
 	[OriginalName("BufCategory_74Weilie")]
-	BufCategory_74Weilie = 109501
+	BufCategory_74Weilie = 109501,
+	[OriginalName("BufCategory_Ob75TalismanExcludedParticipant")]
+	BufCategory_Ob75TalismanExcludedParticipant = 763250412,
+	[OriginalName("BufCategory_TalismanJiZhouQualifiedTarget")]
+	BufCategory_TalismanJiZhouQualifiedTarget = 763250474,
+	[OriginalName("BufCategory_Ob75BountyTalismanKillFlag")]
+	BufCategory_Ob75BountyTalismanKillFlag = 763250722,
+	[OriginalName("BufCategory_Ob75ShieldHitMark")]
+	BufCategory_Ob75ShieldHitMark = 763250510,
+	[OriginalName("BufCategory_Ob75ShieldMechanism")]
+	BufCategory_Ob75ShieldMechanism = 763250512,
+	[OriginalName("BufCategory_Ob75SoulOut")]
+	BufCategory_Ob75SoulOut = 763250560,
+	[OriginalName("BufCategory_75xueji")]
+	BufCategory_75xueji = 763250582,
+	[OriginalName("BufCategory_73YiShang")]
+	BufCategory_73YiShang = 763207600,
+	[OriginalName("BufCategory_75Qianzhi")]
+	BufCategory_75Qianzhi = 763250720,
+	[OriginalName("BufCategory_Qianzhi")]
+	BufCategory_Qianzhi = 763250721,
+	[OriginalName("BufCategory_Food50")]
+	BufCategory_Food50 = 763208950,
+	[OriginalName("BufCategory_Food51")]
+	BufCategory_Food51 = 763208951
 }

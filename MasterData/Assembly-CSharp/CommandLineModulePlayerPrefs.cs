@@ -29,43 +29,43 @@ public class CommandLineModulePlayerPrefs : CommandLineModule
 		CommandLineCore.Print(stringBuilder.ToString());
 	}
 
-	private void SetInt(string[] _1)
+	private void SetInt(string[] p1)
 	{
-		PlayerPrefs.SetInt(CommandLineCore.StringWithPipes(_1[2]), int.Parse(_1[3]));
+		PlayerPrefs.SetInt(CommandLineCore.StringWithPipes(p1[2]), int.Parse(p1[3]));
 	}
 
-	private void SetFloat(string[] _1)
+	private void SetFloat(string[] p1)
 	{
-		PlayerPrefs.SetFloat(CommandLineCore.StringWithPipes(_1[2]), float.Parse(_1[3]));
+		PlayerPrefs.SetFloat(CommandLineCore.StringWithPipes(p1[2]), float.Parse(p1[3]));
 	}
 
-	private void SetString(string[] _1)
+	private void SetString(string[] p1)
 	{
-		PlayerPrefs.SetString(CommandLineCore.StringWithPipes(_1[2]), CommandLineCore.StringWithPipes(_1[3]));
+		PlayerPrefs.SetString(CommandLineCore.StringWithPipes(p1[2]), CommandLineCore.StringWithPipes(p1[3]));
 	}
 
-	private void GetInt(string[] _1)
+	private void GetInt(string[] p1)
 	{
-		CommandLineCore.Print(PlayerPrefs.GetInt(CommandLineCore.StringWithPipes(_1[2])).ToString());
+		CommandLineCore.Print(PlayerPrefs.GetInt(CommandLineCore.StringWithPipes(p1[2])).ToString());
 	}
 
-	private void GetFloat(string[] _1)
+	private void GetFloat(string[] p1)
 	{
-		CommandLineCore.Print(PlayerPrefs.GetFloat(CommandLineCore.StringWithPipes(_1[2])).ToString());
+		CommandLineCore.Print(PlayerPrefs.GetFloat(CommandLineCore.StringWithPipes(p1[2])).ToString());
 	}
 
-	private void GetString(string[] _1)
+	private void GetString(string[] p1)
 	{
-		CommandLineCore.Print(PlayerPrefs.GetString(CommandLineCore.StringWithPipes(_1[2])));
+		CommandLineCore.Print(PlayerPrefs.GetString(CommandLineCore.StringWithPipes(p1[2])));
 	}
 
-	private void SaveAll(string[] _1)
+	private void SaveAll(string[] p1)
 	{
 		PlayerPrefs.Save();
 		CommandLineCore.PrintSuccess("PlayerPrefs successfully saved!");
 	}
 
-	private void DeleteAll(string[] _1)
+	private void DeleteAll(string[] p1)
 	{
 		PlayerPrefs.DeleteAll();
 		CommandLineCore.PrintSuccess("All PlayerPrefs were successfully deleted!");

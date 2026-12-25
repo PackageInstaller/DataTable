@@ -5,30 +5,30 @@ namespace BlackJack.ProjectU.Common;
 
 public class SouShenBufAttachBufToCardOrTrigger : SouShenBufBase
 {
-	public SouShenBufAttachBufToCardOrTrigger(int _1, ISouShenBufEnv _1)
-		: base(_1, _1)
+	public SouShenBufAttachBufToCardOrTrigger(int p1, ISouShenBufEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected override void _0024VvC(BattleEvent _1)
+	protected override void _0024wwC(BattleEvent p1)
 	{
-		if (!(_1 is BattleEventAfterPlayCard))
+		if (!(p1 is BattleEventAfterPlayCard))
 		{
 			return;
 		}
 		int bufId = m_conf.P1;
-		List<BattleSouShenCard> list = m_env._0024DWC();
-		List<SouShenBufBase> list2 = m_env._0024EWC().ToList();
+		List<BattleSouShenCard> list = m_env._0024eXC();
+		List<SouShenBufBase> list2 = m_env._0024fXC().ToList();
 		foreach (BattleSouShenCard card in list)
 		{
-			SouShenBufBase souShenBufBase = list2.Find((SouShenBufBase souShenBufBase2) => souShenBufBase2._0024lJA() == bufId && souShenBufBase2._0024mJA() == card);
+			SouShenBufBase souShenBufBase = list2.Find((SouShenBufBase souShenBufBase2) => souShenBufBase2._0024bkA() == bufId && souShenBufBase2._0024ckA() == card);
 			if (souShenBufBase != null)
 			{
-				souShenBufBase._0024OJA(_1);
+				souShenBufBase._0024EkA(p1);
 			}
 			else
 			{
-				m_env._0024gWC(bufId, card);
+				m_env._0024GXC(bufId, card);
 			}
 		}
 	}

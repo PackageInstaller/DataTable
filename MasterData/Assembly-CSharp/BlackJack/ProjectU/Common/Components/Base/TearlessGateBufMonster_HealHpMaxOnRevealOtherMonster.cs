@@ -2,18 +2,18 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateBufMonster_HealHpMaxOnRevealOtherMonster : TearlessGateBufBase
 {
-	public TearlessGateBufMonster_HealHpMaxOnRevealOtherMonster(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	public TearlessGateBufMonster_HealHpMaxOnRevealOtherMonster(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public void _0024KMc(Grid2D _1)
+	public void _0024Ync(Grid2D p1)
 	{
-		m_env._0024zoe(_0024lMc(), _0024lMc(), _1, _0024Zmc());
-		_0024AMc();
+		m_env._0024oPe(_0024znc(), _0024znc(), p1, _0024Nnc());
+		_0024Onc();
 	}
 
-	private int _0024lMc()
+	private int _0024znc()
 	{
 		return Config.P1;
 	}

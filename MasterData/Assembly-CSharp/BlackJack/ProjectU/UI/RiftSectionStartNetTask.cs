@@ -15,9 +15,9 @@ public sealed class RiftSectionStartNetTask : NetWorkTaskBase
 
 	public List<BagItem> Rewards => m_bagItems;
 
-	public RiftSectionStartNetTask(int _1)
+	public RiftSectionStartNetTask(int p1)
 	{
-		m_sectionId = _1;
+		m_sectionId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -38,12 +38,12 @@ public sealed class RiftSectionStartNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnRiftSectionStartAck(int _1, int _1, BattleBeginInfo _1, List<BagItem> _1)
+	private void OnRiftSectionStartAck(int p1, int p2, BattleBeginInfo p3, List<BagItem> p4)
 	{
-		Result = _1;
-		m_sectionId = _1;
-		m_battleBeginInfo = _1;
-		m_bagItems = _1;
+		Result = p1;
+		m_sectionId = p2;
+		m_battleBeginInfo = p3;
+		m_bagItems = p4;
 		Stop();
 	}
 

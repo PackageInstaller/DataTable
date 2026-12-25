@@ -148,18 +148,18 @@ public sealed class ConfigDataXianJianGameInfo : IMessage<ConfigDataXianJianGame
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXianJianGameInfo(ConfigDataXianJianGameInfo _1)
+	public ConfigDataXianJianGameInfo(ConfigDataXianJianGameInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MissionList_ = _1.MissionList_.Clone();
-		LevelGroup_ = _1.LevelGroup_;
-		GenerateEnemyGroup_ = _1.GenerateEnemyGroup_;
-		GenerateBuffGroup_ = _1.GenerateBuffGroup_;
-		EnemyList_ = _1.EnemyList_.Clone();
-		CrystalTotalHP_ = _1.CrystalTotalHP_;
-		TotalGameSeconds_ = _1.TotalGameSeconds_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MissionList_ = p1.MissionList_.Clone();
+		LevelGroup_ = p1.LevelGroup_;
+		GenerateEnemyGroup_ = p1.GenerateEnemyGroup_;
+		GenerateBuffGroup_ = p1.GenerateBuffGroup_;
+		EnemyList_ = p1.EnemyList_.Clone();
+		CrystalTotalHP_ = p1.CrystalTotalHP_;
+		TotalGameSeconds_ = p1.TotalGameSeconds_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -169,55 +169,55 @@ public sealed class ConfigDataXianJianGameInfo : IMessage<ConfigDataXianJianGame
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXianJianGameInfo);
+		return Equals(p1 as ConfigDataXianJianGameInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXianJianGameInfo _1)
+	public bool Equals(ConfigDataXianJianGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!MissionList_.Equals(_1.MissionList_))
+		if (!MissionList_.Equals(p1.MissionList_))
 		{
 			return false;
 		}
-		if (LevelGroup != _1.LevelGroup)
+		if (LevelGroup != p1.LevelGroup)
 		{
 			return false;
 		}
-		if (GenerateEnemyGroup != _1.GenerateEnemyGroup)
+		if (GenerateEnemyGroup != p1.GenerateEnemyGroup)
 		{
 			return false;
 		}
-		if (GenerateBuffGroup != _1.GenerateBuffGroup)
+		if (GenerateBuffGroup != p1.GenerateBuffGroup)
 		{
 			return false;
 		}
-		if (!EnemyList_.Equals(_1.EnemyList_))
+		if (!EnemyList_.Equals(p1.EnemyList_))
 		{
 			return false;
 		}
-		if (CrystalTotalHP != _1.CrystalTotalHP)
+		if (CrystalTotalHP != p1.CrystalTotalHP)
 		{
 			return false;
 		}
-		if (TotalGameSeconds != _1.TotalGameSeconds)
+		if (TotalGameSeconds != p1.TotalGameSeconds)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,43 +264,43 @@ public sealed class ConfigDataXianJianGameInfo : IMessage<ConfigDataXianJianGame
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		MissionList_.WriteTo(_1, _repeated_MissionList_codec);
+		MissionList_.WriteTo(p1, _repeated_MissionList_codec);
 		if (LevelGroup != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(LevelGroup);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(LevelGroup);
 		}
 		if (GenerateEnemyGroup != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GenerateEnemyGroup);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GenerateEnemyGroup);
 		}
 		if (GenerateBuffGroup != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(GenerateBuffGroup);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(GenerateBuffGroup);
 		}
-		EnemyList_.WriteTo(_1, _repeated_EnemyList_codec);
+		EnemyList_.WriteTo(p1, _repeated_EnemyList_codec);
 		if (CrystalTotalHP != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CrystalTotalHP);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CrystalTotalHP);
 		}
 		if (TotalGameSeconds != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(TotalGameSeconds);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(TotalGameSeconds);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,20 +342,20 @@ public sealed class ConfigDataXianJianGameInfo : IMessage<ConfigDataXianJianGame
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXianJianGameInfo _1)
+	public void MergeFrom(ConfigDataXianJianGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (MissionList_ == CommonFields.DefaultInts)
 		{
 			MissionList_ = CommonFields.TempInts;
-			MissionList_.Add(_1.MissionList_);
+			MissionList_.Add(p1.MissionList_);
 			if (MissionList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -367,24 +367,24 @@ public sealed class ConfigDataXianJianGameInfo : IMessage<ConfigDataXianJianGame
 		}
 		else
 		{
-			MissionList_.Add(_1.MissionList_);
+			MissionList_.Add(p1.MissionList_);
 		}
-		if (_1.LevelGroup != 0)
+		if (p1.LevelGroup != 0)
 		{
-			LevelGroup = _1.LevelGroup;
+			LevelGroup = p1.LevelGroup;
 		}
-		if (_1.GenerateEnemyGroup != 0)
+		if (p1.GenerateEnemyGroup != 0)
 		{
-			GenerateEnemyGroup = _1.GenerateEnemyGroup;
+			GenerateEnemyGroup = p1.GenerateEnemyGroup;
 		}
-		if (_1.GenerateBuffGroup != 0)
+		if (p1.GenerateBuffGroup != 0)
 		{
-			GenerateBuffGroup = _1.GenerateBuffGroup;
+			GenerateBuffGroup = p1.GenerateBuffGroup;
 		}
 		if (EnemyList_ == CommonFields.DefaultInts)
 		{
 			EnemyList_ = CommonFields.TempInts;
-			EnemyList_.Add(_1.EnemyList_);
+			EnemyList_.Add(p1.EnemyList_);
 			if (EnemyList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -396,39 +396,39 @@ public sealed class ConfigDataXianJianGameInfo : IMessage<ConfigDataXianJianGame
 		}
 		else
 		{
-			EnemyList_.Add(_1.EnemyList_);
+			EnemyList_.Add(p1.EnemyList_);
 		}
-		if (_1.CrystalTotalHP != 0)
+		if (p1.CrystalTotalHP != 0)
 		{
-			CrystalTotalHP = _1.CrystalTotalHP;
+			CrystalTotalHP = p1.CrystalTotalHP;
 		}
-		if (_1.TotalGameSeconds != 0)
+		if (p1.TotalGameSeconds != 0)
 		{
-			TotalGameSeconds = _1.TotalGameSeconds;
+			TotalGameSeconds = p1.TotalGameSeconds;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (MissionList_ == CommonFields.DefaultInts)
 				{
 					MissionList_ = CommonFields.TempInts;
-					MissionList_.AddEntriesFrom(_1, _repeated_MissionList_codec);
+					MissionList_.AddEntriesFrom(p1, _repeated_MissionList_codec);
 					if (MissionList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -440,24 +440,24 @@ public sealed class ConfigDataXianJianGameInfo : IMessage<ConfigDataXianJianGame
 				}
 				else
 				{
-					MissionList_.AddEntriesFrom(_1, _repeated_MissionList_codec);
+					MissionList_.AddEntriesFrom(p1, _repeated_MissionList_codec);
 				}
 				break;
 			case 32u:
-				LevelGroup = _1.ReadInt32();
+				LevelGroup = p1.ReadInt32();
 				break;
 			case 40u:
-				GenerateEnemyGroup = _1.ReadInt32();
+				GenerateEnemyGroup = p1.ReadInt32();
 				break;
 			case 48u:
-				GenerateBuffGroup = _1.ReadInt32();
+				GenerateBuffGroup = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (EnemyList_ == CommonFields.DefaultInts)
 				{
 					EnemyList_ = CommonFields.TempInts;
-					EnemyList_.AddEntriesFrom(_1, _repeated_EnemyList_codec);
+					EnemyList_.AddEntriesFrom(p1, _repeated_EnemyList_codec);
 					if (EnemyList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -469,14 +469,14 @@ public sealed class ConfigDataXianJianGameInfo : IMessage<ConfigDataXianJianGame
 				}
 				else
 				{
-					EnemyList_.AddEntriesFrom(_1, _repeated_EnemyList_codec);
+					EnemyList_.AddEntriesFrom(p1, _repeated_EnemyList_codec);
 				}
 				break;
 			case 64u:
-				CrystalTotalHP = _1.ReadInt32();
+				CrystalTotalHP = p1.ReadInt32();
 				break;
 			case 72u:
-				TotalGameSeconds = _1.ReadInt32();
+				TotalGameSeconds = p1.ReadInt32();
 				break;
 			}
 		}

@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SouShenResolveCardUITask(string _1) : UITask(typeof(SouShenResolveCardUITask).Name)
+public class SouShenResolveCardUITask(string p1) : UITask(typeof(SouShenResolveCardUITask).Name)
 {
 	private static string ParamKey_CardDic = "CardDic";
 
@@ -50,32 +50,32 @@ public class SouShenResolveCardUITask(string _1) : UITask(typeof(SouShenResolveC
 
 	private event Action EventOnClose;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null, Action _1 = null)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SouShenResolveCardUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_ActionOnClose, _1);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SouShenResolveCardUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_ActionOnClose, p3);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p2);
 	}
 
-	public static void StartUITask(UIIntent _1, Dictionary<int, int> _1, Action _1 = null)
+	public static void StartUITask(UIIntent p1, Dictionary<int, int> p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SouShenResolveCardUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_CardDic, _1);
-		uIIntentReturnable.SetParam(ParamKey_ActionOnClose, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SouShenResolveCardUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_CardDic, p2);
+		uIIntentReturnable.SetParam(ParamKey_ActionOnClose, p3);
 		UIManager.Instance.StartUITask(uIIntentReturnable);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom && _1 != null)
+		if (p1 is UIIntentCustom && p2 != null)
 		{
-			SendGetInfoReq(_1, _1);
+			SendGetInfoReq(p1, p2);
 		}
 	}
 
-	private void SendGetInfoReq(UIIntent _1, Action<bool> _1 = null)
+	private void SendGetInfoReq(UIIntent p1, Action<bool> p2 = null)
 	{
-		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
+		UIIntentCustom uIIntentCustom = p1 as UIIntentCustom;
 		Action actionOnFinish = null;
 		if (uIIntentCustom != null)
 		{
@@ -84,9 +84,9 @@ public class SouShenResolveCardUITask(string _1) : UITask(typeof(SouShenResolveC
 		Dictionary<int, int> overflowCardDic = SouShenUIUtility.GetOverflowCardDic();
 		if (overflowCardDic.Count == 0)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(obj: false);
+				p2(obj: false);
 			}
 			if (actionOnFinish != null)
 			{
@@ -107,31 +107,31 @@ public class SouShenResolveCardUITask(string _1) : UITask(typeof(SouShenResolveC
 					actionOnFinish();
 				}
 			}
-			Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
-			if (_1 != null)
+			Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
+			if (p2 != null)
 			{
-				_1(souShenResloveCardNetTask2.Result == 0);
+				p2(souShenResloveCardNetTask2.Result == 0);
 			}
 		};
 		souShenResloveCardNetTask.Start();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -202,17 +202,17 @@ public class SouShenResolveCardUITask(string _1) : UITask(typeof(SouShenResolveC
 		m_mainCtrl.UpdatePanel(m_cardDic, m_cardCount, m_fragmentCount);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
 				m_mainCtrl.ShowFragmentAni(null);
 			});
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenResolveCardUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
@@ -223,9 +223,9 @@ public class SouShenResolveCardUITask(string _1) : UITask(typeof(SouShenResolveC
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_cardDic = uIIntentCustom.GetClassParam<Dictionary<int, int>>(ParamKey_CardDic);
 			EventOnClose = null;

@@ -8,33 +8,33 @@ public class GuildCompExpeditionTeam : GuildCompExpeditionTeamBase, IGuildCompEx
 {
 	protected IGuildExpeditionTeamDataContainer m_dc;
 
-	public GuildCompExpeditionTeam(IGuildCompOwner _1, IGuildExpeditionTeamDataContainer _1)
-		: base(_1, _1)
+	public GuildCompExpeditionTeam(IGuildCompOwner p1, IGuildExpeditionTeamDataContainer p2)
+		: base(p1, p2)
 	{
-		m_dc = _1;
+		m_dc = p2;
 	}
 
-	public void SaveExpeditionTeam(int _1, List<int> _1)
+	public void SaveExpeditionTeam(int p1, List<int> p2)
 	{
-		if (0 <= _1 && _1 < _0024RbC())
+		if (0 <= p1 && p1 < _0024McC())
 		{
-			m_dc.SetUserTeam(_1, _1);
+			m_dc.SetUserTeam(p1, p2);
 		}
 	}
 
-	public GuildExpeditionTeamInfo GetExpeditionTeam(int _1)
+	public GuildExpeditionTeamInfo GetExpeditionTeam(int p1)
 	{
-		return m_dc.GetUserTeam()._0024ah(_1);
+		return m_dc.GetUserTeam()._0024ah(p1);
 	}
 
-	public void UseExpeditionTeam(int _1, List<int> _1, string _1)
+	public void UseExpeditionTeam(int p1, List<int> p2, string p3)
 	{
-		if (_1 != null && _1.Count > 0)
+		if (p2 != null && p2.Count > 0)
 		{
-			SaveExpeditionTeam(_1, _1);
+			SaveExpeditionTeam(p1, p2);
 		}
-		m_dc.SetTeamCD(_1);
-		m_compMembersBase._0024OBC(_1);
+		m_dc.SetTeamCD(p1);
+		m_compMembersBase._0024JCC(p3);
 	}
 
 	public List<int> GetInCoolingCharIds()
@@ -50,15 +50,15 @@ public class GuildCompExpeditionTeam : GuildCompExpeditionTeamBase, IGuildCompEx
 		return list;
 	}
 
-	public override void GmResetExpeditionTeamCD(string _1)
+	public override void GmResetExpeditionTeamCD(string p1)
 	{
 		m_dc.GetUserTeam()._0024Ch();
 	}
 
-	public void UseExpeditionTeamBySweep(int _1, string _1)
+	public void UseExpeditionTeamBySweep(int p1, string p2)
 	{
-		SaveExpeditionTeam(_1, EnumerableEmptyRefs.EmptyListInts);
-		m_dc.SetTeamCD(_1);
-		m_compMembersBase._0024OBC(_1);
+		SaveExpeditionTeam(p1, EnumerableEmptyRefs.EmptyListInts);
+		m_dc.SetTeamCD(p1);
+		m_compMembersBase._0024JCC(p2);
 	}
 }

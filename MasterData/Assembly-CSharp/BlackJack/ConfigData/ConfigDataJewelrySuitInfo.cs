@@ -129,7 +129,7 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string Effect1NameStrKey
@@ -144,7 +144,7 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 		}
 	}
 
-	public string EffectDesc1 => ConfigDataUtils._0024MGb(Effect1NameStrKey);
+	public string EffectDesc1 => ConfigDataUtils._0024Shb(Effect1NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string Effect2NameStrKey
@@ -159,18 +159,18 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 		}
 	}
 
-	public string EffectDesc2 => ConfigDataUtils._0024MGb(Effect2NameStrKey);
+	public string EffectDesc2 => ConfigDataUtils._0024Shb(Effect2NameStrKey);
 
 	public bool HaveSecondEffect()
 	{
 		return EffectBuffId2.Count > 0;
 	}
 
-	public bool CheckSuitActive(List<int> _1, out bool _1)
+	public bool CheckSuitActive(List<int> p1, out bool p2)
 	{
-		_1 = false;
+		p2 = false;
 		int num = 0;
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			if (m_jewelryConfs.ContainsKey(item))
 			{
@@ -179,7 +179,7 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 		}
 		if (HaveSecondEffect() && num >= JewelryNum2)
 		{
-			_1 = true;
+			p2 = true;
 			return true;
 		}
 		if (num >= JewelryNum1)
@@ -189,10 +189,10 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 		return false;
 	}
 
-	public List<int> GetJewelryOfSuit(List<int> _1)
+	public List<int> GetJewelryOfSuit(List<int> p1)
 	{
 		List<int> list = new List<int>();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			if (m_jewelryConfs.ContainsKey(item))
 			{
@@ -213,19 +213,19 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataJewelrySuitInfo(ConfigDataJewelrySuitInfo _1)
+	public ConfigDataJewelrySuitInfo(ConfigDataJewelrySuitInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Jewelries_ = _1.Jewelries_.Clone();
-		EffectBuffId1_ = _1.EffectBuffId1_.Clone();
-		JewelryNum1_ = _1.JewelryNum1_;
-		EffectBuffId2_ = _1.EffectBuffId2_.Clone();
-		JewelryNum2_ = _1.JewelryNum2_;
-		NameStrKey_ = _1.NameStrKey_;
-		Effect1NameStrKey_ = _1.Effect1NameStrKey_;
-		Effect2NameStrKey_ = _1.Effect2NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Jewelries_ = p1.Jewelries_.Clone();
+		EffectBuffId1_ = p1.EffectBuffId1_.Clone();
+		JewelryNum1_ = p1.JewelryNum1_;
+		EffectBuffId2_ = p1.EffectBuffId2_.Clone();
+		JewelryNum2_ = p1.JewelryNum2_;
+		NameStrKey_ = p1.NameStrKey_;
+		Effect1NameStrKey_ = p1.Effect1NameStrKey_;
+		Effect2NameStrKey_ = p1.Effect2NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -235,59 +235,59 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataJewelrySuitInfo);
+		return Equals(p1 as ConfigDataJewelrySuitInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataJewelrySuitInfo _1)
+	public bool Equals(ConfigDataJewelrySuitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Jewelries_.Equals(_1.Jewelries_))
+		if (!Jewelries_.Equals(p1.Jewelries_))
 		{
 			return false;
 		}
-		if (!EffectBuffId1_.Equals(_1.EffectBuffId1_))
+		if (!EffectBuffId1_.Equals(p1.EffectBuffId1_))
 		{
 			return false;
 		}
-		if (JewelryNum1 != _1.JewelryNum1)
+		if (JewelryNum1 != p1.JewelryNum1)
 		{
 			return false;
 		}
-		if (!EffectBuffId2_.Equals(_1.EffectBuffId2_))
+		if (!EffectBuffId2_.Equals(p1.EffectBuffId2_))
 		{
 			return false;
 		}
-		if (JewelryNum2 != _1.JewelryNum2)
+		if (JewelryNum2 != p1.JewelryNum2)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (Effect1NameStrKey != _1.Effect1NameStrKey)
+		if (Effect1NameStrKey != p1.Effect1NameStrKey)
 		{
 			return false;
 		}
-		if (Effect2NameStrKey != _1.Effect2NameStrKey)
+		if (Effect2NameStrKey != p1.Effect2NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -335,44 +335,44 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Jewelries_.WriteTo(_1, _repeated_Jewelries_codec);
-		EffectBuffId1_.WriteTo(_1, _repeated_EffectBuffId1_codec);
+		Jewelries_.WriteTo(p1, _repeated_Jewelries_codec);
+		EffectBuffId1_.WriteTo(p1, _repeated_EffectBuffId1_codec);
 		if (JewelryNum1 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(JewelryNum1);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(JewelryNum1);
 		}
-		EffectBuffId2_.WriteTo(_1, _repeated_EffectBuffId2_codec);
+		EffectBuffId2_.WriteTo(p1, _repeated_EffectBuffId2_codec);
 		if (JewelryNum2 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(JewelryNum2);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(JewelryNum2);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(NameStrKey);
 		}
 		if (Effect1NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(Effect1NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(Effect1NameStrKey);
 		}
 		if (Effect2NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(Effect2NameStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(Effect2NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -415,20 +415,20 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataJewelrySuitInfo _1)
+	public void MergeFrom(ConfigDataJewelrySuitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Jewelries_ == CommonFields.DefaultInts)
 		{
 			Jewelries_ = CommonFields.TempInts;
-			Jewelries_.Add(_1.Jewelries_);
+			Jewelries_.Add(p1.Jewelries_);
 			if (Jewelries_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -440,12 +440,12 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 		}
 		else
 		{
-			Jewelries_.Add(_1.Jewelries_);
+			Jewelries_.Add(p1.Jewelries_);
 		}
 		if (EffectBuffId1_ == CommonFields.DefaultInts)
 		{
 			EffectBuffId1_ = CommonFields.TempInts;
-			EffectBuffId1_.Add(_1.EffectBuffId1_);
+			EffectBuffId1_.Add(p1.EffectBuffId1_);
 			if (EffectBuffId1_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -457,16 +457,16 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 		}
 		else
 		{
-			EffectBuffId1_.Add(_1.EffectBuffId1_);
+			EffectBuffId1_.Add(p1.EffectBuffId1_);
 		}
-		if (_1.JewelryNum1 != 0)
+		if (p1.JewelryNum1 != 0)
 		{
-			JewelryNum1 = _1.JewelryNum1;
+			JewelryNum1 = p1.JewelryNum1;
 		}
 		if (EffectBuffId2_ == CommonFields.DefaultInts)
 		{
 			EffectBuffId2_ = CommonFields.TempInts;
-			EffectBuffId2_.Add(_1.EffectBuffId2_);
+			EffectBuffId2_.Add(p1.EffectBuffId2_);
 			if (EffectBuffId2_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -478,47 +478,47 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 		}
 		else
 		{
-			EffectBuffId2_.Add(_1.EffectBuffId2_);
+			EffectBuffId2_.Add(p1.EffectBuffId2_);
 		}
-		if (_1.JewelryNum2 != 0)
+		if (p1.JewelryNum2 != 0)
 		{
-			JewelryNum2 = _1.JewelryNum2;
+			JewelryNum2 = p1.JewelryNum2;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.Effect1NameStrKey.Length != 0)
+		if (p1.Effect1NameStrKey.Length != 0)
 		{
-			Effect1NameStrKey = _1.Effect1NameStrKey;
+			Effect1NameStrKey = p1.Effect1NameStrKey;
 		}
-		if (_1.Effect2NameStrKey.Length != 0)
+		if (p1.Effect2NameStrKey.Length != 0)
 		{
-			Effect2NameStrKey = _1.Effect2NameStrKey;
+			Effect2NameStrKey = p1.Effect2NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (Jewelries_ == CommonFields.DefaultInts)
 				{
 					Jewelries_ = CommonFields.TempInts;
-					Jewelries_.AddEntriesFrom(_1, _repeated_Jewelries_codec);
+					Jewelries_.AddEntriesFrom(p1, _repeated_Jewelries_codec);
 					if (Jewelries_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -530,7 +530,7 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 				}
 				else
 				{
-					Jewelries_.AddEntriesFrom(_1, _repeated_Jewelries_codec);
+					Jewelries_.AddEntriesFrom(p1, _repeated_Jewelries_codec);
 				}
 				break;
 			case 32u:
@@ -538,7 +538,7 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 				if (EffectBuffId1_ == CommonFields.DefaultInts)
 				{
 					EffectBuffId1_ = CommonFields.TempInts;
-					EffectBuffId1_.AddEntriesFrom(_1, _repeated_EffectBuffId1_codec);
+					EffectBuffId1_.AddEntriesFrom(p1, _repeated_EffectBuffId1_codec);
 					if (EffectBuffId1_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -550,18 +550,18 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 				}
 				else
 				{
-					EffectBuffId1_.AddEntriesFrom(_1, _repeated_EffectBuffId1_codec);
+					EffectBuffId1_.AddEntriesFrom(p1, _repeated_EffectBuffId1_codec);
 				}
 				break;
 			case 40u:
-				JewelryNum1 = _1.ReadInt32();
+				JewelryNum1 = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (EffectBuffId2_ == CommonFields.DefaultInts)
 				{
 					EffectBuffId2_ = CommonFields.TempInts;
-					EffectBuffId2_.AddEntriesFrom(_1, _repeated_EffectBuffId2_codec);
+					EffectBuffId2_.AddEntriesFrom(p1, _repeated_EffectBuffId2_codec);
 					if (EffectBuffId2_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -573,20 +573,20 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 				}
 				else
 				{
-					EffectBuffId2_.AddEntriesFrom(_1, _repeated_EffectBuffId2_codec);
+					EffectBuffId2_.AddEntriesFrom(p1, _repeated_EffectBuffId2_codec);
 				}
 				break;
 			case 56u:
-				JewelryNum2 = _1.ReadInt32();
+				JewelryNum2 = p1.ReadInt32();
 				break;
 			case 66u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				Effect1NameStrKey = string.Intern(_1.ReadString());
+				Effect1NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				Effect2NameStrKey = string.Intern(_1.ReadString());
+				Effect2NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

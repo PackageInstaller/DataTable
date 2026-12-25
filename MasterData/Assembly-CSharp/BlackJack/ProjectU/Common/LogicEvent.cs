@@ -15,9 +15,9 @@ public abstract class LogicEvent
 	{
 	}
 
-	protected LogicEvent(LogicEventCategory _1, LogicEventIDDefine _1)
+	protected LogicEvent(LogicEventCategory p1, LogicEventIDDefine p2)
 	{
-		m_eventCategory = _1;
-		m_eventId = _1;
+		m_eventCategory = p1;
+		m_eventId = p2;
 	}
 }

@@ -139,17 +139,17 @@ public sealed class ConfigDataPeakArenaRobotCharacterInfo : IMessage<ConfigDataP
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPeakArenaRobotCharacterInfo(ConfigDataPeakArenaRobotCharacterInfo _1)
+	public ConfigDataPeakArenaRobotCharacterInfo(ConfigDataPeakArenaRobotCharacterInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Foramtion_ = _1.Foramtion_;
-		Level_ = _1.Level_;
-		CharacterIds_ = _1.CharacterIds_.Clone();
-		Grade_ = _1.Grade_;
-		Star_ = _1.Star_;
-		Score_ = _1.Score_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Foramtion_ = p1.Foramtion_;
+		Level_ = p1.Level_;
+		CharacterIds_ = p1.CharacterIds_.Clone();
+		Grade_ = p1.Grade_;
+		Star_ = p1.Star_;
+		Score_ = p1.Score_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -159,51 +159,51 @@ public sealed class ConfigDataPeakArenaRobotCharacterInfo : IMessage<ConfigDataP
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPeakArenaRobotCharacterInfo);
+		return Equals(p1 as ConfigDataPeakArenaRobotCharacterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPeakArenaRobotCharacterInfo _1)
+	public bool Equals(ConfigDataPeakArenaRobotCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Foramtion != _1.Foramtion)
+		if (Foramtion != p1.Foramtion)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (!CharacterIds_.Equals(_1.CharacterIds_))
+		if (!CharacterIds_.Equals(p1.CharacterIds_))
 		{
 			return false;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (Star != _1.Star)
+		if (Star != p1.Star)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -249,42 +249,42 @@ public sealed class ConfigDataPeakArenaRobotCharacterInfo : IMessage<ConfigDataP
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Foramtion != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Foramtion);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Foramtion);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
-		CharacterIds_.WriteTo(_1, _repeated_CharacterIds_codec);
+		CharacterIds_.WriteTo(p1, _repeated_CharacterIds_codec);
 		if (Grade != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Grade);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Grade);
 		}
 		if (Star != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Star);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Star);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(Score);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -325,28 +325,28 @@ public sealed class ConfigDataPeakArenaRobotCharacterInfo : IMessage<ConfigDataP
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPeakArenaRobotCharacterInfo _1)
+	public void MergeFrom(ConfigDataPeakArenaRobotCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Foramtion != 0)
+		if (p1.Foramtion != 0)
 		{
-			Foramtion = _1.Foramtion;
+			Foramtion = p1.Foramtion;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
 		if (CharacterIds_ == CommonFields.DefaultInts)
 		{
 			CharacterIds_ = CommonFields.TempInts;
-			CharacterIds_.Add(_1.CharacterIds_);
+			CharacterIds_.Add(p1.CharacterIds_);
 			if (CharacterIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -358,49 +358,49 @@ public sealed class ConfigDataPeakArenaRobotCharacterInfo : IMessage<ConfigDataP
 		}
 		else
 		{
-			CharacterIds_.Add(_1.CharacterIds_);
+			CharacterIds_.Add(p1.CharacterIds_);
 		}
-		if (_1.Grade != 0)
+		if (p1.Grade != 0)
 		{
-			Grade = _1.Grade;
+			Grade = p1.Grade;
 		}
-		if (_1.Star != 0)
+		if (p1.Star != 0)
 		{
-			Star = _1.Star;
+			Star = p1.Star;
 		}
-		if (_1.Score != 0)
+		if (p1.Score != 0)
 		{
-			Score = _1.Score;
+			Score = p1.Score;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Foramtion = _1.ReadInt32();
+				Foramtion = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (CharacterIds_ == CommonFields.DefaultInts)
 				{
 					CharacterIds_ = CommonFields.TempInts;
-					CharacterIds_.AddEntriesFrom(_1, _repeated_CharacterIds_codec);
+					CharacterIds_.AddEntriesFrom(p1, _repeated_CharacterIds_codec);
 					if (CharacterIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -412,17 +412,17 @@ public sealed class ConfigDataPeakArenaRobotCharacterInfo : IMessage<ConfigDataP
 				}
 				else
 				{
-					CharacterIds_.AddEntriesFrom(_1, _repeated_CharacterIds_codec);
+					CharacterIds_.AddEntriesFrom(p1, _repeated_CharacterIds_codec);
 				}
 				break;
 			case 48u:
-				Grade = _1.ReadInt32();
+				Grade = p1.ReadInt32();
 				break;
 			case 56u:
-				Star = _1.ReadInt32();
+				Star = p1.ReadInt32();
 				break;
 			case 64u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			}
 		}

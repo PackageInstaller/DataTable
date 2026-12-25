@@ -61,12 +61,12 @@ public sealed class FriendFindReq : IMessage<FriendFindReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public FriendFindReq(FriendFindReq _1)
+	public FriendFindReq(FriendFindReq p1)
 		: this()
 	{
-		TargetBornChannelId_ = _1.TargetBornChannelId_;
-		PartialName_ = _1.PartialName_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TargetBornChannelId_ = p1.TargetBornChannelId_;
+		PartialName_ = p1.PartialName_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class FriendFindReq : IMessage<FriendFindReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FriendFindReq);
+		return Equals(p1 as FriendFindReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FriendFindReq _1)
+	public bool Equals(FriendFindReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TargetBornChannelId != _1.TargetBornChannelId)
+		if (TargetBornChannelId != p1.TargetBornChannelId)
 		{
 			return false;
 		}
-		if (PartialName != _1.PartialName)
+		if (PartialName != p1.PartialName)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class FriendFindReq : IMessage<FriendFindReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TargetBornChannelId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TargetBornChannelId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TargetBornChannelId);
 		}
 		if (PartialName.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(PartialName);
+			p1.WriteRawTag(18);
+			p1.WriteString(PartialName);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class FriendFindReq : IMessage<FriendFindReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FriendFindReq _1)
+	public void MergeFrom(FriendFindReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TargetBornChannelId != 0)
+			if (p1.TargetBornChannelId != 0)
 			{
-				TargetBornChannelId = _1.TargetBornChannelId;
+				TargetBornChannelId = p1.TargetBornChannelId;
 			}
-			if (_1.PartialName.Length != 0)
+			if (p1.PartialName.Length != 0)
 			{
-				PartialName = _1.PartialName;
+				PartialName = p1.PartialName;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TargetBornChannelId = _1.ReadInt32();
+				TargetBornChannelId = p1.ReadInt32();
 				break;
 			case 18u:
-				PartialName = _1.ReadString();
+				PartialName = p1.ReadString();
 				break;
 			}
 		}

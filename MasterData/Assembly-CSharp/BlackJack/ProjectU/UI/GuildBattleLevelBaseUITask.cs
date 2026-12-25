@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildBattleLevelBaseUITask(string _1) : UITask(_1)
+public class GuildBattleLevelBaseUITask(string p1) : UITask(p1)
 {
 	protected int m_battleSceneId;
 
@@ -21,16 +21,16 @@ public class GuildBattleLevelBaseUITask(string _1) : UITask(_1)
 
 	public static string TaskName = "GuildBattleLevelBaseUITask";
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -87,9 +87,9 @@ public class GuildBattleLevelBaseUITask(string _1) : UITask(_1)
 		m_teamSelectCtrl.UpdatePanel();
 	}
 
-	protected void OnBackButtonClick(UIControllerBase _1)
+	protected void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_baseCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_baseCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
@@ -105,14 +105,14 @@ public class GuildBattleLevelBaseUITask(string _1) : UITask(_1)
 			CommonUtility.ShowErrorCodeStringInfo(8104);
 			return;
 		}
-		PlayUIProcess(m_baseCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_baseCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			GuildBuildTeamUITask.StartTask(m_currIntent, m_teamSelectCtrl.SelectedIndex);
 			Pause();
 		});
 	}
 
-	private void OnTeamSelectButtonClick(int _1)
+	private void OnTeamSelectButtonClick(int p1)
 	{
 		Debug.Log("GuildBattleLevelBaseUITask.OnTeamSelectButtonClick");
 	}
@@ -126,8 +126,8 @@ public class GuildBattleLevelBaseUITask(string _1) : UITask(_1)
 		}
 	}
 
-	protected virtual void InitPipeLineCtx(UIIntent _1)
+	protected virtual void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

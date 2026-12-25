@@ -4,40 +4,40 @@ public class GuildOperationalActivityDataContainerBase : IGuildOperationalActivi
 {
 	protected GuildOperationalActivityDataSectionBase m_dsBase;
 
-	public virtual void _0024TdC(GuildOperationalActivityDataSectionBase _1)
+	public virtual void _0024OeC(GuildOperationalActivityDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public void _0024sdC(int _1)
+	public void _0024neC(int p1)
 	{
-		m_dsBase.m_guildConveneOperationalActivityInfo.Contribution += _1;
-		m_dsBase._0024uGd();
+		m_dsBase.m_guildConveneOperationalActivityInfo.Contribution += p1;
+		m_dsBase._0024wHd();
 	}
 
-	public int _0024SdC(ulong _1)
+	public int _0024NeC(ulong p1)
 	{
-		if (m_dsBase.m_guildConveneOperationalActivityInfo.ActivityInsId == _1)
+		if (m_dsBase.m_guildConveneOperationalActivityInfo.ActivityInsId == p1)
 		{
 			return m_dsBase.m_guildConveneOperationalActivityInfo.Contribution;
 		}
 		return 0;
 	}
 
-	public bool _0024tdC(int _1, ulong _1)
+	public bool _0024oeC(int p1, ulong p2)
 	{
-		if (_1 <= 0 || _1 == 0)
+		if (p1 <= 0 || p2 == 0)
 		{
 			return false;
 		}
-		if (m_dsBase.m_guildConveneOperationalActivityInfo.ActivityInsId == _1)
+		if (m_dsBase.m_guildConveneOperationalActivityInfo.ActivityInsId == p2)
 		{
 			return false;
 		}
-		m_dsBase.m_guildConveneOperationalActivityInfo.ActivityId = _1;
-		m_dsBase.m_guildConveneOperationalActivityInfo.ActivityInsId = _1;
+		m_dsBase.m_guildConveneOperationalActivityInfo.ActivityId = p1;
+		m_dsBase.m_guildConveneOperationalActivityInfo.ActivityInsId = p2;
 		m_dsBase.m_guildConveneOperationalActivityInfo.Contribution = 0;
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 		return true;
 	}
 }

@@ -12,21 +12,21 @@ public class ActorMovePathBehaviour : PlayableBehaviour
 
 	public int pathID;
 
-	public override void OnPlayableCreate(Playable _1)
+	public override void OnPlayableCreate(Playable p1)
 	{
 		Debug.Log("[ActorMovePath] Init.");
-		director = _1.GetGraph().GetResolver() as PlayableDirector;
+		director = p1.GetGraph().GetResolver() as PlayableDirector;
 	}
 
-	public override void OnBehaviourPlay(Playable _1, FrameData _1)
+	public override void OnBehaviourPlay(Playable p1, FrameData p2)
 	{
 		Debug.Log("[ActorMovePath] Play.");
-		Singleton<EventManager>.Instance._0024wNb(EventID.CampMovePath, actorID, pathID);
-		base.OnBehaviourPlay(_1, _1);
+		Singleton<EventManager>.Instance._0024cOb(EventID.CampMovePath, actorID, pathID);
+		base.OnBehaviourPlay(p1, p2);
 	}
 
-	public override void OnGraphStop(Playable _1)
+	public override void OnGraphStop(Playable p1)
 	{
-		base.OnGraphStop(_1);
+		base.OnGraphStop(p1);
 	}
 }

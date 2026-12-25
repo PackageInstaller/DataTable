@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HotSpringSpectrumUITask(string _1) : UITask(typeof(HotSpringSpectrumUITask).Name)
+public class HotSpringSpectrumUITask(string p1) : UITask(typeof(HotSpringSpectrumUITask).Name)
 {
 	private List<ShowRewardListInfo> m_confInfo;
 
@@ -44,29 +44,29 @@ public class HotSpringSpectrumUITask(string _1) : UITask(typeof(HotSpringSpectru
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HotSpringSpectrumUITask StartUITask(UIIntent _1, List<ShowRewardListInfo> _1, string _1, Action _1 = null)
+	public static HotSpringSpectrumUITask StartUITask(UIIntent p1, List<ShowRewardListInfo> p2, string p3, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HotSpringSpectrumUITask).Name);
-		uIIntentReturnable.SetParam("ShowRewardListInfo", _1);
-		uIIntentReturnable.SetParam("PageTitle", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(HotSpringSpectrumUITask).Name);
+		uIIntentReturnable.SetParam("ShowRewardListInfo", p2);
+		uIIntentReturnable.SetParam("PageTitle", p3);
 		HotSpringSpectrumUITask hotSpringSpectrumUITask = UIManager.Instance.StartUITask(uIIntentReturnable) as HotSpringSpectrumUITask;
 		if (hotSpringSpectrumUITask != null)
 		{
-			hotSpringSpectrumUITask.m_endAction = _1;
+			hotSpringSpectrumUITask.m_endAction = p4;
 		}
 		return hotSpringSpectrumUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -75,7 +75,7 @@ public class HotSpringSpectrumUITask(string _1) : UITask(typeof(HotSpringSpectru
 		{
 			m_mainCtrl.SetButtonClickListener("m_coveredButton", null);
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.SpringFestival_SpringValueUpdate, OnRefresh);
+		Singleton<EventManager>.Instance._0024Yob(EventID.SpringFestival_SpringValueUpdate, OnRefresh);
 		base.OnStop();
 	}
 
@@ -91,7 +91,7 @@ public class HotSpringSpectrumUITask(string _1) : UITask(typeof(HotSpringSpectru
 			m_mainCtrl.SetButtonClickListener("m_closeButton", OnCoveredButtonClick);
 			m_mainCtrl.EventOnItemClick = OnItemClick;
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.SpringFestival_SpringValueUpdate, OnRefresh);
+		Singleton<EventManager>.Instance._0024wob(EventID.SpringFestival_SpringValueUpdate, OnRefresh);
 	}
 
 	protected void OnRefresh()
@@ -102,14 +102,14 @@ public class HotSpringSpectrumUITask(string _1) : UITask(typeof(HotSpringSpectru
 		}
 	}
 
-	private void OnItemClick(HotSpringSpectrumItemUICtrl _1)
+	private void OnItemClick(HotSpringSpectrumItemUICtrl p1)
 	{
-		ShowRewardListInfo info = _1.m_info;
+		ShowRewardListInfo info = p1.m_info;
 		bool flag = FestivalSpUtils.CanReceiveReward(out var _);
 		ILBSpringFestivalOperationalBase festivalInfo = FestivalUtility.GetFestivalInfo();
-		if (!flag || festivalInfo._0024sje() != info.m_level)
+		if (!flag || festivalInfo._0024hKe() != info.m_level)
 		{
-			CommonUITask.Instance.ShowItemDescView(info.m_showItems.get_Item(0).m_type, info.m_showItems.get_Item(0).m_itemId, _1.gameObject);
+			CommonUITask.Instance.ShowItemDescView(info.m_showItems.get_Item(0).m_type, info.m_showItems.get_Item(0).m_itemId, p1.gameObject);
 		}
 		else
 		{
@@ -130,19 +130,19 @@ public class HotSpringSpectrumUITask(string _1) : UITask(typeof(HotSpringSpectru
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel(m_confInfo);
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
 		m_mainCtrl.m_page = 0;
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (m_endAction != null)
@@ -153,9 +153,9 @@ public class HotSpringSpectrumUITask(string _1) : UITask(typeof(HotSpringSpectru
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_confInfo = uIIntentCustom.GetClassParam<List<ShowRewardListInfo>>("ShowRewardListInfo");
 			m_pageTitle = uIIntentCustom.GetClassParam<string>("PageTitle");

@@ -97,9 +97,9 @@ public sealed class PlayerInfoUIController : UIControllerBase
 	[AutoBind("./Detail/ButtonGroup/Button6", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_liveButton;
 
-	public UIProcess CreateShowUIProcess(bool _1)
+	public UIProcess CreateShowUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -109,20 +109,20 @@ public sealed class PlayerInfoUIController : UIControllerBase
 		m_pushSettingBtn.SetActiveSafely(PlayerPushSettingUITask.IsShowPushBtn());
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			m_playerNameText.text = projectUPlayerContext.GamePlayer._0024tiD();
-			UIUtility.SetPlayerNameplate(m_nameTagDunmmy, projectUPlayerContext.GamePlayer._0024gyD().EquipTitleId);
-			string text = projectUPlayerContext.GamePlayer._0024uiD().ToString();
+			m_playerNameText.text = projectUPlayerContext.GamePlayer._0024vjD();
+			UIUtility.SetPlayerNameplate(m_nameTagDunmmy, projectUPlayerContext.GamePlayer._0024izD().EquipTitleId);
+			string text = projectUPlayerContext.GamePlayer._0024wjD().ToString();
 			m_playerLvNum.text = text;
-			int num = projectUPlayerContext.GamePlayer._0024viD();
-			int num2 = ((projectUPlayerContext.GamePlayer._0024ViD() > 0) ? projectUPlayerContext.GamePlayer._0024ViD() : 0);
+			int num = projectUPlayerContext.GamePlayer._0024xjD();
+			int num2 = ((projectUPlayerContext.GamePlayer._0024XjD() > 0) ? projectUPlayerContext.GamePlayer._0024XjD() : 0);
 			float fillAmount = (float)num / (float)num2;
 			m_playerExpImage.fillAmount = fillAmount;
 			m_playerNextLvNum.text = (num2 - num).ToString();
-			m_playerIdText.text = projectUPlayerContext.GamePlayer._0024ojD();
+			m_playerIdText.text = projectUPlayerContext.GamePlayer._0024qkD();
 			m_nextExpText.text = (num2 - num).ToString();
-			int headPortrait = HeadIconTools.GetHeadPortrait(projectUPlayerContext.GamePlayer._0024wiD());
+			int headPortrait = HeadIconTools.GetHeadPortrait(projectUPlayerContext.GamePlayer._0024yjD());
 			UIUtility.SetSmallHeadIcon(m_headIcon, m_charBgImage, headPortrait);
-			UIUtility.SetSelfPlayerHeadFrame(m_headDummy.transform, projectUPlayerContext.GamePlayer._0024xiD());
+			UIUtility.SetSelfPlayerHeadFrame(m_headDummy.transform, projectUPlayerContext.GamePlayer._0024zjD());
 			if (m_videoButton.gameObject.activeSelf)
 			{
 				m_videoButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(LocalConfig.Instance.Data.ScreenRecordOn ? "Open" : "Close");
@@ -136,15 +136,15 @@ public sealed class PlayerInfoUIController : UIControllerBase
 		m_copyButton.onClick.AddListener(OnCopyButtonClick);
 		if (Singleton<SDKProxy>.Instance.IsOfficalSDK())
 		{
-			m_centerButton.gameObject.SetActiveSafely(_1: true);
+			m_centerButton.gameObject.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_centerButton.gameObject.SetActiveSafely(_1: false);
+			m_centerButton.gameObject.SetActiveSafely(p2: false);
 		}
 		m_versionTxt.text = CommonUtility.GetVersionData();
-		m_liveButton.SetActiveSafely(_1: false);
-		m_videoButton.SetActiveSafely(_1: false);
+		m_liveButton.SetActiveSafely(p2: false);
+		m_videoButton.SetActiveSafely(p2: false);
 		m_exchangeButton.SetActiveSafely(!Singleton<SDKProxy>.Instance.iOSReview);
 	}
 

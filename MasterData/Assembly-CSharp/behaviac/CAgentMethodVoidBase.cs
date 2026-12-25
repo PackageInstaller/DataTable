@@ -8,75 +8,75 @@ public class CAgentMethodVoidBase : IMethod, IInstanceMember
 	{
 	}
 
-	public CAgentMethodVoidBase(CAgentMethodVoidBase _1)
+	public CAgentMethodVoidBase(CAgentMethodVoidBase p1)
 	{
-		_instance = _1._instance;
+		_instance = p1._instance;
 	}
 
-	public virtual IMethod _0024Hyc()
+	public virtual IMethod _0024Czc()
 	{
 		return null;
 	}
 
-	public virtual void _0024iyc(string _1, string[] _1)
+	public virtual void _0024dzc(string p1, string[] p2)
 	{
-		_instance = _1;
+		_instance = p1;
 	}
 
-	public int _0024Myc(Agent _1)
+	public int _0024Hzc(Agent p1)
 	{
 		return 0;
 	}
 
-	public void _0024nyc(Agent _1, IInstanceMember _1, int _1)
+	public void _0024izc(Agent p1, IInstanceMember p2, int p3)
 	{
 	}
 
-	public virtual void _0024Iyc(Agent _1)
+	public virtual void _0024Dzc(Agent p1)
 	{
 	}
 
-	public IValue _0024AYc(Agent _1)
-	{
-		return null;
-	}
-
-	public object _0024Nyc(Agent _1)
+	public IValue _0024Vzc(Agent p1)
 	{
 		return null;
 	}
 
-	public IValue _0024bYc(Agent _1, IInstanceMember _1)
+	public object _0024Izc(Agent p1)
 	{
-		return _0024AYc(_1);
+		return null;
 	}
 
-	public void _0024eB(Agent _1, IValue _1)
+	public IValue _0024wzc(Agent p1, IInstanceMember p2)
 	{
+		return _0024Vzc(p1);
 	}
 
-	public void _0024oyc(Agent _1, object _1)
-	{
-	}
-
-	public void _0024pyc(Agent _1, IInstanceMember _1)
+	public void _0024eB(Agent p1, IValue p2)
 	{
 	}
 
-	public void _0024Oyc(Agent _1, IInstanceMember _1)
+	public void _0024jzc(Agent p1, object p2)
 	{
 	}
 
-	public bool _0024Pyc(Agent _1, IInstanceMember _1, EOperatorType _1)
+	public void _0024kzc(Agent p1, IInstanceMember p2)
+	{
+	}
+
+	public void _0024Jzc(Agent p1, IInstanceMember p2)
+	{
+	}
+
+	public bool _0024Kzc(Agent p1, IInstanceMember p2, EOperatorType p3)
 	{
 		return false;
 	}
 
-	public void _0024qyc(Agent _1, IInstanceMember _1, IInstanceMember _1, EOperatorType _1)
+	public void _0024lzc(Agent p1, IInstanceMember p2, IInstanceMember p3, EOperatorType p4)
 	{
 	}
 
-	public virtual void _0024BYc(Agent _1, BehaviorTreeTask _1)
+	public virtual void _0024Wzc(Agent p1, BehaviorTreeTask p2)
 	{
 	}
 }

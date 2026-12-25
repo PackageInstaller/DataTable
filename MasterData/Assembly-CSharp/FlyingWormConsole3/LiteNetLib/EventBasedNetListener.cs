@@ -6,23 +6,23 @@ namespace FlyingWormConsole3.LiteNetLib;
 
 public class EventBasedNetListener : INetEventListener, IDeliveryEventListener, INtpEventListener
 {
-	public delegate void OnPeerConnected(NetPeer _1);
+	public delegate void OnPeerConnected(NetPeer p1);
 
-	public delegate void OnPeerDisconnected(NetPeer _1, DisconnectInfo _1);
+	public delegate void OnPeerDisconnected(NetPeer p1, DisconnectInfo p2);
 
-	public delegate void OnNetworkError(IPEndPoint _1, SocketError _1);
+	public delegate void OnNetworkError(IPEndPoint p1, SocketError p2);
 
-	public delegate void OnNetworkReceive(NetPeer _1, NetPacketReader _1, DeliveryMethod _1);
+	public delegate void OnNetworkReceive(NetPeer p1, NetPacketReader p2, DeliveryMethod p3);
 
-	public delegate void OnNetworkReceiveUnconnected(IPEndPoint _1, NetPacketReader _1, UnconnectedMessageType _1);
+	public delegate void OnNetworkReceiveUnconnected(IPEndPoint p1, NetPacketReader p2, UnconnectedMessageType p3);
 
-	public delegate void OnNetworkLatencyUpdate(NetPeer _1, int _1);
+	public delegate void OnNetworkLatencyUpdate(NetPeer p1, int p2);
 
-	public delegate void OnConnectionRequest(ConnectionRequest _1);
+	public delegate void OnConnectionRequest(ConnectionRequest p1);
 
-	public delegate void OnDeliveryEvent(NetPeer _1, object _1);
+	public delegate void OnDeliveryEvent(NetPeer p1, object p2);
 
-	public delegate void OnNtpResponseEvent(NtpPacket _1);
+	public delegate void OnNtpResponseEvent(NtpPacket p1);
 
 	public event OnPeerConnected PeerConnectedEvent;
 
@@ -87,75 +87,75 @@ public class EventBasedNetListener : INetEventListener, IDeliveryEventListener, 
 		NtpResponseEvent = null;
 	}
 
-	void INetEventListener.OnPeerConnected(NetPeer _1)
+	void INetEventListener.OnPeerConnected(NetPeer p1)
 	{
 		if (PeerConnectedEvent != null)
 		{
-			PeerConnectedEvent(_1);
+			PeerConnectedEvent(p1);
 		}
 	}
 
-	void INetEventListener.OnPeerDisconnected(NetPeer _1, DisconnectInfo _1)
+	void INetEventListener.OnPeerDisconnected(NetPeer p1, DisconnectInfo p2)
 	{
 		if (PeerDisconnectedEvent != null)
 		{
-			PeerDisconnectedEvent(_1, _1);
+			PeerDisconnectedEvent(p1, p2);
 		}
 	}
 
-	void INetEventListener.OnNetworkError(IPEndPoint _1, SocketError _1)
+	void INetEventListener.OnNetworkError(IPEndPoint p1, SocketError p2)
 	{
 		if (NetworkErrorEvent != null)
 		{
-			NetworkErrorEvent(_1, _1);
+			NetworkErrorEvent(p1, p2);
 		}
 	}
 
-	void INetEventListener.OnNetworkReceive(NetPeer _1, NetPacketReader _1, DeliveryMethod _1)
+	void INetEventListener.OnNetworkReceive(NetPeer p1, NetPacketReader p2, DeliveryMethod p3)
 	{
 		if (NetworkReceiveEvent != null)
 		{
-			NetworkReceiveEvent(_1, _1, _1);
+			NetworkReceiveEvent(p1, p2, p3);
 		}
 	}
 
-	void INetEventListener.OnNetworkReceiveUnconnected(IPEndPoint _1, NetPacketReader _1, UnconnectedMessageType _1)
+	void INetEventListener.OnNetworkReceiveUnconnected(IPEndPoint p1, NetPacketReader p2, UnconnectedMessageType p3)
 	{
 		if (NetworkReceiveUnconnectedEvent != null)
 		{
-			NetworkReceiveUnconnectedEvent(_1, _1, _1);
+			NetworkReceiveUnconnectedEvent(p1, p2, p3);
 		}
 	}
 
-	void INetEventListener.OnNetworkLatencyUpdate(NetPeer _1, int _1)
+	void INetEventListener.OnNetworkLatencyUpdate(NetPeer p1, int p2)
 	{
 		if (NetworkLatencyUpdateEvent != null)
 		{
-			NetworkLatencyUpdateEvent(_1, _1);
+			NetworkLatencyUpdateEvent(p1, p2);
 		}
 	}
 
-	void INetEventListener.OnConnectionRequest(ConnectionRequest _1)
+	void INetEventListener.OnConnectionRequest(ConnectionRequest p1)
 	{
 		if (ConnectionRequestEvent != null)
 		{
-			ConnectionRequestEvent(_1);
+			ConnectionRequestEvent(p1);
 		}
 	}
 
-	void IDeliveryEventListener.OnMessageDelivered(NetPeer _1, object _1)
+	void IDeliveryEventListener.OnMessageDelivered(NetPeer p1, object p2)
 	{
 		if (DeliveryEvent != null)
 		{
-			DeliveryEvent(_1, _1);
+			DeliveryEvent(p1, p2);
 		}
 	}
 
-	void INtpEventListener.OnNtpResponse(NtpPacket _1)
+	void INtpEventListener.OnNtpResponse(NtpPacket p1)
 	{
 		if (NtpResponseEvent != null)
 		{
-			NtpResponseEvent(_1);
+			NtpResponseEvent(p1);
 		}
 	}
 }

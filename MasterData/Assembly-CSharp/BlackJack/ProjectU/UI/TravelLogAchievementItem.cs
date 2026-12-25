@@ -18,17 +18,17 @@ public class TravelLogAchievementItem : UIControllerBase
 	[AutoBind("./ImageBg", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_imgBg;
 
-	public static TravelLogAchievementItem Create(GameObject _1, Transform _1)
+	public static TravelLogAchievementItem Create(GameObject p1, Transform p2)
 	{
-		TravelLogAchievementItem travelLogAchievementItem = GameObjectUtility.AddControllerToGameObject<TravelLogAchievementItem>(GameObjectInstanteUtil.Instantiate(_1, _1));
-		travelLogAchievementItem.Initlize("TravelLogAchievementItem", _1: true);
+		TravelLogAchievementItem travelLogAchievementItem = GameObjectUtility.AddControllerToGameObject<TravelLogAchievementItem>(GameObjectInstanteUtil.Instantiate(p1, p2));
+		travelLogAchievementItem.Initlize("TravelLogAchievementItem", p2: true);
 		return travelLogAchievementItem;
 	}
 
-	public static TravelLogAchievementItem Create(GameObject _1, Transform _1, List<TravelLogAchievementItem> _1)
+	public static TravelLogAchievementItem Create(GameObject p1, Transform p2, List<TravelLogAchievementItem> p3)
 	{
-		TravelLogAchievementItem travelLogAchievementItem = Create(_1, _1);
-		_1?.Add(travelLogAchievementItem);
+		TravelLogAchievementItem travelLogAchievementItem = Create(p1, p2);
+		p3?.Add(travelLogAchievementItem);
 		return travelLogAchievementItem;
 	}
 
@@ -37,14 +37,14 @@ public class TravelLogAchievementItem : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
-	public void Inflate(string _1, bool _1)
+	public void Inflate(string p1, bool p2)
 	{
-		m_txtName.SetTextSafely(_1);
-		m_imgNew.SetActiveSafely(_1);
+		m_txtName.SetTextSafely(p1);
+		m_imgNew.SetActiveSafely(p2);
 	}
 }

@@ -160,7 +160,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 
 	public const int GridSelectCondFieldNumber = 30;
 
-	private static readonly FieldCodec<SkillTargetGridSelectCondType> _repeated_GridSelectCond_codec = FieldCodec.ForEnum(242u, (SkillTargetGridSelectCondType result) => (int)result, (int result) => (SkillTargetGridSelectCondType)result);
+	private static readonly FieldCodec<SkillTargetGridSelectCondType> _repeated_GridSelectCond_codec = FieldCodec.ForEnum(242u, (SkillTargetGridSelectCondType p1) => (int)p1, (int p1) => (SkillTargetGridSelectCondType)p1);
 
 	private RepeatedField<SkillTargetGridSelectCondType> GridSelectCond_ = CommonFields.DefaultSkillTargetGridSelectCondTypes;
 
@@ -184,7 +184,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 
 	public const int GridSelectCond2FieldNumber = 35;
 
-	private static readonly FieldCodec<SkillTargetGridSelectCondType> _repeated_GridSelectCond2_codec = FieldCodec.ForEnum(282u, (SkillTargetGridSelectCondType result) => (int)result, (int result) => (SkillTargetGridSelectCondType)result);
+	private static readonly FieldCodec<SkillTargetGridSelectCondType> _repeated_GridSelectCond2_codec = FieldCodec.ForEnum(282u, (SkillTargetGridSelectCondType p1) => (int)p1, (int p1) => (SkillTargetGridSelectCondType)p1);
 
 	private RepeatedField<SkillTargetGridSelectCondType> GridSelectCond2_ = CommonFields.DefaultSkillTargetGridSelectCondTypes;
 
@@ -1459,7 +1459,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 	}
 
-	public string SkillTypeDesc => ConfigDataUtils._0024MGb(SkillTypeDescStrKey);
+	public string SkillTypeDesc => ConfigDataUtils._0024Shb(SkillTypeDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -1474,7 +1474,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string AnotherNameStrKey
@@ -1489,7 +1489,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 	}
 
-	public string AnotherName => ConfigDataUtils._0024MGb(AnotherNameStrKey);
+	public string AnotherName => ConfigDataUtils._0024Shb(AnotherNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SkillDescStrKey
@@ -1504,7 +1504,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 	}
 
-	public string SkillDesc => ConfigDataUtils._0024MGb(SkillDescStrKey);
+	public string SkillDesc => ConfigDataUtils._0024Shb(SkillDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSkillInfo()
@@ -1512,105 +1512,105 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSkillInfo(ConfigDataSkillInfo _1)
+	public ConfigDataSkillInfo(ConfigDataSkillInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		IsCommonSkill_ = _1.IsCommonSkill_;
-		CanBeATrigerSrc_ = _1.CanBeATrigerSrc_;
-		IgnoreBan_ = _1.IgnoreBan_;
-		IsCastOnDead_ = _1.IsCastOnDead_;
-		SkillFuncType_ = _1.SkillFuncType_;
-		FuncParams_ = _1.FuncParams_.Clone();
-		SkillDamageType_ = _1.SkillDamageType_;
-		AngerSlot_ = _1.AngerSlot_;
-		SkillSwap_ = _1.SkillSwap_;
-		SkillSwapList_ = _1.SkillSwapList_.Clone();
-		BloodCostByHpMax_ = _1.BloodCostByHpMax_;
-		BloodCost_ = _1.BloodCost_;
-		DefendSubSrc_ = _1.DefendSubSrc_;
-		DefendSubConvertRatio_ = _1.DefendSubConvertRatio_;
-		ActorSign_ = _1.ActorSign_;
-		PropertiesList_ = _1.PropertiesList_.Clone();
-		TriggerBuf4SelfBeforeCastSkill_ = _1.TriggerBuf4SelfBeforeCastSkill_;
-		BufIds4SelfBeforeCastSkillAndBuffTrigger_ = _1.BufIds4SelfBeforeCastSkillAndBuffTrigger_.Clone();
-		BufIds4TargetBeforeCastSkillAndBuffTrigger_ = _1.BufIds4TargetBeforeCastSkillAndBuffTrigger_.Clone();
-		BufIds4SelfBeforeCastSkill_ = _1.BufIds4SelfBeforeCastSkill_.Clone();
-		BufIds4TargetBeforeCastSkill_ = _1.BufIds4TargetBeforeCastSkill_.Clone();
-		BufIds4SelfAfterCastSkill_ = _1.BufIds4SelfAfterCastSkill_.Clone();
-		BufIds4TargetAfterCastSkill_ = _1.BufIds4TargetAfterCastSkill_.Clone();
-		TriggerBuf4SelfAfterCastSkill_ = _1.TriggerBuf4SelfAfterCastSkill_;
-		BufIds4SelfAfterCastSkillAfterMove_ = _1.BufIds4SelfAfterCastSkillAfterMove_.Clone();
-		GridSelectFormType_ = _1.GridSelectFormType_;
-		GridSelectCond_ = _1.GridSelectCond_.Clone();
-		GridSelectBufCategoryFilter_ = _1.GridSelectBufCategoryFilter_.Clone();
-		CanSelectFacilitie_ = _1.CanSelectFacilitie_;
-		CanTriggerSelectFacilitie_ = _1.CanTriggerSelectFacilitie_;
-		GridSelectFormType2_ = _1.GridSelectFormType2_;
-		GridSelectCond2_ = _1.GridSelectCond2_.Clone();
-		CastAreaFormType_ = _1.CastAreaFormType_;
-		CastTargetFilterType_ = _1.CastTargetFilterType_;
-		CanTargetFacilitie_ = _1.CanTargetFacilitie_;
-		SkillTargetMax_ = _1.SkillTargetMax_;
-		DeadType_ = _1.DeadType_;
-		DisperseBufCategorySetId_ = _1.DisperseBufCategorySetId_;
-		DisperseBufCount_ = _1.DisperseBufCount_;
-		DisperseTargetMax_ = _1.DisperseTargetMax_;
-		DisperseAhead_ = _1.DisperseAhead_;
-		DisplaceMoveType_ = _1.DisplaceMoveType_;
-		PassiveMove_ = _1.PassiveMove_;
-		PassiveMoveValue_ = _1.PassiveMoveValue_;
-		AttachBufIdWhenBlockByPassiveMove_ = _1.AttachBufIdWhenBlockByPassiveMove_;
-		PositiveMove_ = _1.PositiveMove_;
-		PositiveMoveValue_ = _1.PositiveMoveValue_;
-		AttachBufIdWhenPassiveMoveResist_ = _1.AttachBufIdWhenPassiveMoveResist_;
-		CastWeight_ = _1.CastWeight_;
-		AISkillCastType_ = _1.AISkillCastType_;
-		AITargetFlag_ = _1.AITargetFlag_;
-		DialogBeforCast_ = _1.DialogBeforCast_;
-		AnnounceFlag_ = _1.AnnounceFlag_;
-		IsFadeCamera_ = _1.IsFadeCamera_;
-		CameraFocusType_ = _1.CameraFocusType_;
-		NormalAttackBehaviorIds_ = _1.NormalAttackBehaviorIds_.Clone();
-		FightBackBehaviorIds_ = _1.FightBackBehaviorIds_.Clone();
-		DoubleHitBehaviorIds_ = _1.DoubleHitBehaviorIds_.Clone();
-		ChasingStrikeBehaviorIds_ = _1.ChasingStrikeBehaviorIds_.Clone();
-		CastSkillBehaviorIds_ = _1.CastSkillBehaviorIds_.Clone();
-		OnHitRestrainEffect_ = _1.OnHitRestrainEffect_;
-		OnHitDefenseEffect_ = _1.OnHitDefenseEffect_;
-		QuickFightAttkEffect_ = _1.QuickFightAttkEffect_;
-		PredictTargetLockType_ = _1.PredictTargetLockType_;
-		PredictTurnCount_ = _1.PredictTurnCount_;
-		IsCanBreakPredict_ = _1.IsCanBreakPredict_;
-		ContinueAfterBreakPredict_ = _1.ContinueAfterBreakPredict_;
-		IsPredictVisiable_ = _1.IsPredictVisiable_;
-		IsDisplayOnUI_ = _1.IsDisplayOnUI_;
-		Icon_ = _1.Icon_;
-		DimIcon_ = _1.DimIcon_;
-		SkillEffectType_ = _1.SkillEffectType_;
-		SkillEffectType2_ = _1.SkillEffectType2_;
-		BufIds_ = _1.BufIds_.Clone();
-		SkillCD_ = _1.SkillCD_;
-		SkillPointsCost_ = _1.SkillPointsCost_;
-		SkillFlag_ = _1.SkillFlag_;
-		SkillGroupSet_ = _1.SkillGroupSet_;
-		GroundBufID_ = _1.GroundBufID_;
-		GroundBufGenerateRule_ = _1.GroundBufGenerateRule_;
-		GroundBufConvert_ = _1.GroundBufConvert_;
-		FacilitieID_ = _1.FacilitieID_;
-		WeatherBufID_ = _1.WeatherBufID_;
-		BattlePower_ = _1.BattlePower_;
-		ImmediatelyCast_ = _1.ImmediatelyCast_;
-		IsUseMasterPropertyCache_ = _1.IsUseMasterPropertyCache_;
-		HideAngrySlot_ = _1.HideAngrySlot_;
-		ShowAllHpPercentInSkillSelectTarget_ = _1.ShowAllHpPercentInSkillSelectTarget_;
-		DisableTransferPassiveMoveOrTeleportAfterCaskSkill_ = _1.DisableTransferPassiveMoveOrTeleportAfterCaskSkill_;
-		SkillTypeDescStrKey_ = _1.SkillTypeDescStrKey_;
-		NameStrKey_ = _1.NameStrKey_;
-		AnotherNameStrKey_ = _1.AnotherNameStrKey_;
-		SkillDescStrKey_ = _1.SkillDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		IsCommonSkill_ = p1.IsCommonSkill_;
+		CanBeATrigerSrc_ = p1.CanBeATrigerSrc_;
+		IgnoreBan_ = p1.IgnoreBan_;
+		IsCastOnDead_ = p1.IsCastOnDead_;
+		SkillFuncType_ = p1.SkillFuncType_;
+		FuncParams_ = p1.FuncParams_.Clone();
+		SkillDamageType_ = p1.SkillDamageType_;
+		AngerSlot_ = p1.AngerSlot_;
+		SkillSwap_ = p1.SkillSwap_;
+		SkillSwapList_ = p1.SkillSwapList_.Clone();
+		BloodCostByHpMax_ = p1.BloodCostByHpMax_;
+		BloodCost_ = p1.BloodCost_;
+		DefendSubSrc_ = p1.DefendSubSrc_;
+		DefendSubConvertRatio_ = p1.DefendSubConvertRatio_;
+		ActorSign_ = p1.ActorSign_;
+		PropertiesList_ = p1.PropertiesList_.Clone();
+		TriggerBuf4SelfBeforeCastSkill_ = p1.TriggerBuf4SelfBeforeCastSkill_;
+		BufIds4SelfBeforeCastSkillAndBuffTrigger_ = p1.BufIds4SelfBeforeCastSkillAndBuffTrigger_.Clone();
+		BufIds4TargetBeforeCastSkillAndBuffTrigger_ = p1.BufIds4TargetBeforeCastSkillAndBuffTrigger_.Clone();
+		BufIds4SelfBeforeCastSkill_ = p1.BufIds4SelfBeforeCastSkill_.Clone();
+		BufIds4TargetBeforeCastSkill_ = p1.BufIds4TargetBeforeCastSkill_.Clone();
+		BufIds4SelfAfterCastSkill_ = p1.BufIds4SelfAfterCastSkill_.Clone();
+		BufIds4TargetAfterCastSkill_ = p1.BufIds4TargetAfterCastSkill_.Clone();
+		TriggerBuf4SelfAfterCastSkill_ = p1.TriggerBuf4SelfAfterCastSkill_;
+		BufIds4SelfAfterCastSkillAfterMove_ = p1.BufIds4SelfAfterCastSkillAfterMove_.Clone();
+		GridSelectFormType_ = p1.GridSelectFormType_;
+		GridSelectCond_ = p1.GridSelectCond_.Clone();
+		GridSelectBufCategoryFilter_ = p1.GridSelectBufCategoryFilter_.Clone();
+		CanSelectFacilitie_ = p1.CanSelectFacilitie_;
+		CanTriggerSelectFacilitie_ = p1.CanTriggerSelectFacilitie_;
+		GridSelectFormType2_ = p1.GridSelectFormType2_;
+		GridSelectCond2_ = p1.GridSelectCond2_.Clone();
+		CastAreaFormType_ = p1.CastAreaFormType_;
+		CastTargetFilterType_ = p1.CastTargetFilterType_;
+		CanTargetFacilitie_ = p1.CanTargetFacilitie_;
+		SkillTargetMax_ = p1.SkillTargetMax_;
+		DeadType_ = p1.DeadType_;
+		DisperseBufCategorySetId_ = p1.DisperseBufCategorySetId_;
+		DisperseBufCount_ = p1.DisperseBufCount_;
+		DisperseTargetMax_ = p1.DisperseTargetMax_;
+		DisperseAhead_ = p1.DisperseAhead_;
+		DisplaceMoveType_ = p1.DisplaceMoveType_;
+		PassiveMove_ = p1.PassiveMove_;
+		PassiveMoveValue_ = p1.PassiveMoveValue_;
+		AttachBufIdWhenBlockByPassiveMove_ = p1.AttachBufIdWhenBlockByPassiveMove_;
+		PositiveMove_ = p1.PositiveMove_;
+		PositiveMoveValue_ = p1.PositiveMoveValue_;
+		AttachBufIdWhenPassiveMoveResist_ = p1.AttachBufIdWhenPassiveMoveResist_;
+		CastWeight_ = p1.CastWeight_;
+		AISkillCastType_ = p1.AISkillCastType_;
+		AITargetFlag_ = p1.AITargetFlag_;
+		DialogBeforCast_ = p1.DialogBeforCast_;
+		AnnounceFlag_ = p1.AnnounceFlag_;
+		IsFadeCamera_ = p1.IsFadeCamera_;
+		CameraFocusType_ = p1.CameraFocusType_;
+		NormalAttackBehaviorIds_ = p1.NormalAttackBehaviorIds_.Clone();
+		FightBackBehaviorIds_ = p1.FightBackBehaviorIds_.Clone();
+		DoubleHitBehaviorIds_ = p1.DoubleHitBehaviorIds_.Clone();
+		ChasingStrikeBehaviorIds_ = p1.ChasingStrikeBehaviorIds_.Clone();
+		CastSkillBehaviorIds_ = p1.CastSkillBehaviorIds_.Clone();
+		OnHitRestrainEffect_ = p1.OnHitRestrainEffect_;
+		OnHitDefenseEffect_ = p1.OnHitDefenseEffect_;
+		QuickFightAttkEffect_ = p1.QuickFightAttkEffect_;
+		PredictTargetLockType_ = p1.PredictTargetLockType_;
+		PredictTurnCount_ = p1.PredictTurnCount_;
+		IsCanBreakPredict_ = p1.IsCanBreakPredict_;
+		ContinueAfterBreakPredict_ = p1.ContinueAfterBreakPredict_;
+		IsPredictVisiable_ = p1.IsPredictVisiable_;
+		IsDisplayOnUI_ = p1.IsDisplayOnUI_;
+		Icon_ = p1.Icon_;
+		DimIcon_ = p1.DimIcon_;
+		SkillEffectType_ = p1.SkillEffectType_;
+		SkillEffectType2_ = p1.SkillEffectType2_;
+		BufIds_ = p1.BufIds_.Clone();
+		SkillCD_ = p1.SkillCD_;
+		SkillPointsCost_ = p1.SkillPointsCost_;
+		SkillFlag_ = p1.SkillFlag_;
+		SkillGroupSet_ = p1.SkillGroupSet_;
+		GroundBufID_ = p1.GroundBufID_;
+		GroundBufGenerateRule_ = p1.GroundBufGenerateRule_;
+		GroundBufConvert_ = p1.GroundBufConvert_;
+		FacilitieID_ = p1.FacilitieID_;
+		WeatherBufID_ = p1.WeatherBufID_;
+		BattlePower_ = p1.BattlePower_;
+		ImmediatelyCast_ = p1.ImmediatelyCast_;
+		IsUseMasterPropertyCache_ = p1.IsUseMasterPropertyCache_;
+		HideAngrySlot_ = p1.HideAngrySlot_;
+		ShowAllHpPercentInSkillSelectTarget_ = p1.ShowAllHpPercentInSkillSelectTarget_;
+		DisableTransferPassiveMoveOrTeleportAfterCaskSkill_ = p1.DisableTransferPassiveMoveOrTeleportAfterCaskSkill_;
+		SkillTypeDescStrKey_ = p1.SkillTypeDescStrKey_;
+		NameStrKey_ = p1.NameStrKey_;
+		AnotherNameStrKey_ = p1.AnotherNameStrKey_;
+		SkillDescStrKey_ = p1.SkillDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -1620,403 +1620,403 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSkillInfo);
+		return Equals(p1 as ConfigDataSkillInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSkillInfo _1)
+	public bool Equals(ConfigDataSkillInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (IsCommonSkill != _1.IsCommonSkill)
+		if (IsCommonSkill != p1.IsCommonSkill)
 		{
 			return false;
 		}
-		if (CanBeATrigerSrc != _1.CanBeATrigerSrc)
+		if (CanBeATrigerSrc != p1.CanBeATrigerSrc)
 		{
 			return false;
 		}
-		if (IgnoreBan != _1.IgnoreBan)
+		if (IgnoreBan != p1.IgnoreBan)
 		{
 			return false;
 		}
-		if (IsCastOnDead != _1.IsCastOnDead)
+		if (IsCastOnDead != p1.IsCastOnDead)
 		{
 			return false;
 		}
-		if (SkillFuncType != _1.SkillFuncType)
+		if (SkillFuncType != p1.SkillFuncType)
 		{
 			return false;
 		}
-		if (!FuncParams_.Equals(_1.FuncParams_))
+		if (!FuncParams_.Equals(p1.FuncParams_))
 		{
 			return false;
 		}
-		if (SkillDamageType != _1.SkillDamageType)
+		if (SkillDamageType != p1.SkillDamageType)
 		{
 			return false;
 		}
-		if (AngerSlot != _1.AngerSlot)
+		if (AngerSlot != p1.AngerSlot)
 		{
 			return false;
 		}
-		if (SkillSwap != _1.SkillSwap)
+		if (SkillSwap != p1.SkillSwap)
 		{
 			return false;
 		}
-		if (!SkillSwapList_.Equals(_1.SkillSwapList_))
+		if (!SkillSwapList_.Equals(p1.SkillSwapList_))
 		{
 			return false;
 		}
-		if (BloodCostByHpMax != _1.BloodCostByHpMax)
+		if (BloodCostByHpMax != p1.BloodCostByHpMax)
 		{
 			return false;
 		}
-		if (BloodCost != _1.BloodCost)
+		if (BloodCost != p1.BloodCost)
 		{
 			return false;
 		}
-		if (DefendSubSrc != _1.DefendSubSrc)
+		if (DefendSubSrc != p1.DefendSubSrc)
 		{
 			return false;
 		}
-		if (DefendSubConvertRatio != _1.DefendSubConvertRatio)
+		if (DefendSubConvertRatio != p1.DefendSubConvertRatio)
 		{
 			return false;
 		}
-		if (ActorSign != _1.ActorSign)
+		if (ActorSign != p1.ActorSign)
 		{
 			return false;
 		}
-		if (!PropertiesList_.Equals(_1.PropertiesList_))
+		if (!PropertiesList_.Equals(p1.PropertiesList_))
 		{
 			return false;
 		}
-		if (TriggerBuf4SelfBeforeCastSkill != _1.TriggerBuf4SelfBeforeCastSkill)
+		if (TriggerBuf4SelfBeforeCastSkill != p1.TriggerBuf4SelfBeforeCastSkill)
 		{
 			return false;
 		}
-		if (!BufIds4SelfBeforeCastSkillAndBuffTrigger_.Equals(_1.BufIds4SelfBeforeCastSkillAndBuffTrigger_))
+		if (!BufIds4SelfBeforeCastSkillAndBuffTrigger_.Equals(p1.BufIds4SelfBeforeCastSkillAndBuffTrigger_))
 		{
 			return false;
 		}
-		if (!BufIds4TargetBeforeCastSkillAndBuffTrigger_.Equals(_1.BufIds4TargetBeforeCastSkillAndBuffTrigger_))
+		if (!BufIds4TargetBeforeCastSkillAndBuffTrigger_.Equals(p1.BufIds4TargetBeforeCastSkillAndBuffTrigger_))
 		{
 			return false;
 		}
-		if (!BufIds4SelfBeforeCastSkill_.Equals(_1.BufIds4SelfBeforeCastSkill_))
+		if (!BufIds4SelfBeforeCastSkill_.Equals(p1.BufIds4SelfBeforeCastSkill_))
 		{
 			return false;
 		}
-		if (!BufIds4TargetBeforeCastSkill_.Equals(_1.BufIds4TargetBeforeCastSkill_))
+		if (!BufIds4TargetBeforeCastSkill_.Equals(p1.BufIds4TargetBeforeCastSkill_))
 		{
 			return false;
 		}
-		if (!BufIds4SelfAfterCastSkill_.Equals(_1.BufIds4SelfAfterCastSkill_))
+		if (!BufIds4SelfAfterCastSkill_.Equals(p1.BufIds4SelfAfterCastSkill_))
 		{
 			return false;
 		}
-		if (!BufIds4TargetAfterCastSkill_.Equals(_1.BufIds4TargetAfterCastSkill_))
+		if (!BufIds4TargetAfterCastSkill_.Equals(p1.BufIds4TargetAfterCastSkill_))
 		{
 			return false;
 		}
-		if (TriggerBuf4SelfAfterCastSkill != _1.TriggerBuf4SelfAfterCastSkill)
+		if (TriggerBuf4SelfAfterCastSkill != p1.TriggerBuf4SelfAfterCastSkill)
 		{
 			return false;
 		}
-		if (!BufIds4SelfAfterCastSkillAfterMove_.Equals(_1.BufIds4SelfAfterCastSkillAfterMove_))
+		if (!BufIds4SelfAfterCastSkillAfterMove_.Equals(p1.BufIds4SelfAfterCastSkillAfterMove_))
 		{
 			return false;
 		}
-		if (GridSelectFormType != _1.GridSelectFormType)
+		if (GridSelectFormType != p1.GridSelectFormType)
 		{
 			return false;
 		}
-		if (!GridSelectCond_.Equals(_1.GridSelectCond_))
+		if (!GridSelectCond_.Equals(p1.GridSelectCond_))
 		{
 			return false;
 		}
-		if (!GridSelectBufCategoryFilter_.Equals(_1.GridSelectBufCategoryFilter_))
+		if (!GridSelectBufCategoryFilter_.Equals(p1.GridSelectBufCategoryFilter_))
 		{
 			return false;
 		}
-		if (CanSelectFacilitie != _1.CanSelectFacilitie)
+		if (CanSelectFacilitie != p1.CanSelectFacilitie)
 		{
 			return false;
 		}
-		if (CanTriggerSelectFacilitie != _1.CanTriggerSelectFacilitie)
+		if (CanTriggerSelectFacilitie != p1.CanTriggerSelectFacilitie)
 		{
 			return false;
 		}
-		if (GridSelectFormType2 != _1.GridSelectFormType2)
+		if (GridSelectFormType2 != p1.GridSelectFormType2)
 		{
 			return false;
 		}
-		if (!GridSelectCond2_.Equals(_1.GridSelectCond2_))
+		if (!GridSelectCond2_.Equals(p1.GridSelectCond2_))
 		{
 			return false;
 		}
-		if (CastAreaFormType != _1.CastAreaFormType)
+		if (CastAreaFormType != p1.CastAreaFormType)
 		{
 			return false;
 		}
-		if (CastTargetFilterType != _1.CastTargetFilterType)
+		if (CastTargetFilterType != p1.CastTargetFilterType)
 		{
 			return false;
 		}
-		if (CanTargetFacilitie != _1.CanTargetFacilitie)
+		if (CanTargetFacilitie != p1.CanTargetFacilitie)
 		{
 			return false;
 		}
-		if (SkillTargetMax != _1.SkillTargetMax)
+		if (SkillTargetMax != p1.SkillTargetMax)
 		{
 			return false;
 		}
-		if (DeadType != _1.DeadType)
+		if (DeadType != p1.DeadType)
 		{
 			return false;
 		}
-		if (DisperseBufCategorySetId != _1.DisperseBufCategorySetId)
+		if (DisperseBufCategorySetId != p1.DisperseBufCategorySetId)
 		{
 			return false;
 		}
-		if (DisperseBufCount != _1.DisperseBufCount)
+		if (DisperseBufCount != p1.DisperseBufCount)
 		{
 			return false;
 		}
-		if (DisperseTargetMax != _1.DisperseTargetMax)
+		if (DisperseTargetMax != p1.DisperseTargetMax)
 		{
 			return false;
 		}
-		if (DisperseAhead != _1.DisperseAhead)
+		if (DisperseAhead != p1.DisperseAhead)
 		{
 			return false;
 		}
-		if (DisplaceMoveType != _1.DisplaceMoveType)
+		if (DisplaceMoveType != p1.DisplaceMoveType)
 		{
 			return false;
 		}
-		if (PassiveMove != _1.PassiveMove)
+		if (PassiveMove != p1.PassiveMove)
 		{
 			return false;
 		}
-		if (PassiveMoveValue != _1.PassiveMoveValue)
+		if (PassiveMoveValue != p1.PassiveMoveValue)
 		{
 			return false;
 		}
-		if (AttachBufIdWhenBlockByPassiveMove != _1.AttachBufIdWhenBlockByPassiveMove)
+		if (AttachBufIdWhenBlockByPassiveMove != p1.AttachBufIdWhenBlockByPassiveMove)
 		{
 			return false;
 		}
-		if (PositiveMove != _1.PositiveMove)
+		if (PositiveMove != p1.PositiveMove)
 		{
 			return false;
 		}
-		if (PositiveMoveValue != _1.PositiveMoveValue)
+		if (PositiveMoveValue != p1.PositiveMoveValue)
 		{
 			return false;
 		}
-		if (AttachBufIdWhenPassiveMoveResist != _1.AttachBufIdWhenPassiveMoveResist)
+		if (AttachBufIdWhenPassiveMoveResist != p1.AttachBufIdWhenPassiveMoveResist)
 		{
 			return false;
 		}
-		if (CastWeight != _1.CastWeight)
+		if (CastWeight != p1.CastWeight)
 		{
 			return false;
 		}
-		if (AISkillCastType != _1.AISkillCastType)
+		if (AISkillCastType != p1.AISkillCastType)
 		{
 			return false;
 		}
-		if (AITargetFlag != _1.AITargetFlag)
+		if (AITargetFlag != p1.AITargetFlag)
 		{
 			return false;
 		}
-		if (DialogBeforCast != _1.DialogBeforCast)
+		if (DialogBeforCast != p1.DialogBeforCast)
 		{
 			return false;
 		}
-		if (AnnounceFlag != _1.AnnounceFlag)
+		if (AnnounceFlag != p1.AnnounceFlag)
 		{
 			return false;
 		}
-		if (IsFadeCamera != _1.IsFadeCamera)
+		if (IsFadeCamera != p1.IsFadeCamera)
 		{
 			return false;
 		}
-		if (CameraFocusType != _1.CameraFocusType)
+		if (CameraFocusType != p1.CameraFocusType)
 		{
 			return false;
 		}
-		if (!NormalAttackBehaviorIds_.Equals(_1.NormalAttackBehaviorIds_))
+		if (!NormalAttackBehaviorIds_.Equals(p1.NormalAttackBehaviorIds_))
 		{
 			return false;
 		}
-		if (!FightBackBehaviorIds_.Equals(_1.FightBackBehaviorIds_))
+		if (!FightBackBehaviorIds_.Equals(p1.FightBackBehaviorIds_))
 		{
 			return false;
 		}
-		if (!DoubleHitBehaviorIds_.Equals(_1.DoubleHitBehaviorIds_))
+		if (!DoubleHitBehaviorIds_.Equals(p1.DoubleHitBehaviorIds_))
 		{
 			return false;
 		}
-		if (!ChasingStrikeBehaviorIds_.Equals(_1.ChasingStrikeBehaviorIds_))
+		if (!ChasingStrikeBehaviorIds_.Equals(p1.ChasingStrikeBehaviorIds_))
 		{
 			return false;
 		}
-		if (!CastSkillBehaviorIds_.Equals(_1.CastSkillBehaviorIds_))
+		if (!CastSkillBehaviorIds_.Equals(p1.CastSkillBehaviorIds_))
 		{
 			return false;
 		}
-		if (OnHitRestrainEffect != _1.OnHitRestrainEffect)
+		if (OnHitRestrainEffect != p1.OnHitRestrainEffect)
 		{
 			return false;
 		}
-		if (OnHitDefenseEffect != _1.OnHitDefenseEffect)
+		if (OnHitDefenseEffect != p1.OnHitDefenseEffect)
 		{
 			return false;
 		}
-		if (QuickFightAttkEffect != _1.QuickFightAttkEffect)
+		if (QuickFightAttkEffect != p1.QuickFightAttkEffect)
 		{
 			return false;
 		}
-		if (PredictTargetLockType != _1.PredictTargetLockType)
+		if (PredictTargetLockType != p1.PredictTargetLockType)
 		{
 			return false;
 		}
-		if (PredictTurnCount != _1.PredictTurnCount)
+		if (PredictTurnCount != p1.PredictTurnCount)
 		{
 			return false;
 		}
-		if (IsCanBreakPredict != _1.IsCanBreakPredict)
+		if (IsCanBreakPredict != p1.IsCanBreakPredict)
 		{
 			return false;
 		}
-		if (ContinueAfterBreakPredict != _1.ContinueAfterBreakPredict)
+		if (ContinueAfterBreakPredict != p1.ContinueAfterBreakPredict)
 		{
 			return false;
 		}
-		if (IsPredictVisiable != _1.IsPredictVisiable)
+		if (IsPredictVisiable != p1.IsPredictVisiable)
 		{
 			return false;
 		}
-		if (IsDisplayOnUI != _1.IsDisplayOnUI)
+		if (IsDisplayOnUI != p1.IsDisplayOnUI)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (DimIcon != _1.DimIcon)
+		if (DimIcon != p1.DimIcon)
 		{
 			return false;
 		}
-		if (SkillEffectType != _1.SkillEffectType)
+		if (SkillEffectType != p1.SkillEffectType)
 		{
 			return false;
 		}
-		if (SkillEffectType2 != _1.SkillEffectType2)
+		if (SkillEffectType2 != p1.SkillEffectType2)
 		{
 			return false;
 		}
-		if (!BufIds_.Equals(_1.BufIds_))
+		if (!BufIds_.Equals(p1.BufIds_))
 		{
 			return false;
 		}
-		if (SkillCD != _1.SkillCD)
+		if (SkillCD != p1.SkillCD)
 		{
 			return false;
 		}
-		if (SkillPointsCost != _1.SkillPointsCost)
+		if (SkillPointsCost != p1.SkillPointsCost)
 		{
 			return false;
 		}
-		if (SkillFlag != _1.SkillFlag)
+		if (SkillFlag != p1.SkillFlag)
 		{
 			return false;
 		}
-		if (SkillGroupSet != _1.SkillGroupSet)
+		if (SkillGroupSet != p1.SkillGroupSet)
 		{
 			return false;
 		}
-		if (GroundBufID != _1.GroundBufID)
+		if (GroundBufID != p1.GroundBufID)
 		{
 			return false;
 		}
-		if (GroundBufGenerateRule != _1.GroundBufGenerateRule)
+		if (GroundBufGenerateRule != p1.GroundBufGenerateRule)
 		{
 			return false;
 		}
-		if (GroundBufConvert != _1.GroundBufConvert)
+		if (GroundBufConvert != p1.GroundBufConvert)
 		{
 			return false;
 		}
-		if (FacilitieID != _1.FacilitieID)
+		if (FacilitieID != p1.FacilitieID)
 		{
 			return false;
 		}
-		if (WeatherBufID != _1.WeatherBufID)
+		if (WeatherBufID != p1.WeatherBufID)
 		{
 			return false;
 		}
-		if (BattlePower != _1.BattlePower)
+		if (BattlePower != p1.BattlePower)
 		{
 			return false;
 		}
-		if (ImmediatelyCast != _1.ImmediatelyCast)
+		if (ImmediatelyCast != p1.ImmediatelyCast)
 		{
 			return false;
 		}
-		if (IsUseMasterPropertyCache != _1.IsUseMasterPropertyCache)
+		if (IsUseMasterPropertyCache != p1.IsUseMasterPropertyCache)
 		{
 			return false;
 		}
-		if (HideAngrySlot != _1.HideAngrySlot)
+		if (HideAngrySlot != p1.HideAngrySlot)
 		{
 			return false;
 		}
-		if (ShowAllHpPercentInSkillSelectTarget != _1.ShowAllHpPercentInSkillSelectTarget)
+		if (ShowAllHpPercentInSkillSelectTarget != p1.ShowAllHpPercentInSkillSelectTarget)
 		{
 			return false;
 		}
-		if (DisableTransferPassiveMoveOrTeleportAfterCaskSkill != _1.DisableTransferPassiveMoveOrTeleportAfterCaskSkill)
+		if (DisableTransferPassiveMoveOrTeleportAfterCaskSkill != p1.DisableTransferPassiveMoveOrTeleportAfterCaskSkill)
 		{
 			return false;
 		}
-		if (SkillTypeDescStrKey != _1.SkillTypeDescStrKey)
+		if (SkillTypeDescStrKey != p1.SkillTypeDescStrKey)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (AnotherNameStrKey != _1.AnotherNameStrKey)
+		if (AnotherNameStrKey != p1.AnotherNameStrKey)
 		{
 			return false;
 		}
-		if (SkillDescStrKey != _1.SkillDescStrKey)
+		if (SkillDescStrKey != p1.SkillDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -2360,410 +2360,410 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (IsCommonSkill)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsCommonSkill);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsCommonSkill);
 		}
 		if (CanBeATrigerSrc)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(CanBeATrigerSrc);
+			p1.WriteRawTag(40);
+			p1.WriteBool(CanBeATrigerSrc);
 		}
 		if (IgnoreBan)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IgnoreBan);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IgnoreBan);
 		}
 		if (IsCastOnDead)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsCastOnDead);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsCastOnDead);
 		}
 		if (SkillFuncType != SkillFuncType.SkillFuncType_Normal)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)SkillFuncType);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)SkillFuncType);
 		}
-		FuncParams_.WriteTo(_1, _repeated_FuncParams_codec);
+		FuncParams_.WriteTo(p1, _repeated_FuncParams_codec);
 		if (SkillDamageType != SkillDamageType.SkillDamageType_None)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteEnum((int)SkillDamageType);
+			p1.WriteRawTag(80);
+			p1.WriteEnum((int)SkillDamageType);
 		}
 		if (AngerSlot != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(AngerSlot);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(AngerSlot);
 		}
 		if (SkillSwap != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(SkillSwap);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(SkillSwap);
 		}
-		SkillSwapList_.WriteTo(_1, _repeated_SkillSwapList_codec);
+		SkillSwapList_.WriteTo(p1, _repeated_SkillSwapList_codec);
 		if (BloodCostByHpMax != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(BloodCostByHpMax);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(BloodCostByHpMax);
 		}
 		if (BloodCost != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(BloodCost);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(BloodCost);
 		}
 		if (DefendSubSrc != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(DefendSubSrc);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(DefendSubSrc);
 		}
 		if (DefendSubConvertRatio != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(DefendSubConvertRatio);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(DefendSubConvertRatio);
 		}
 		if (ActorSign != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteEnum((int)ActorSign);
+			p1.WriteRawTag(144, 1);
+			p1.WriteEnum((int)ActorSign);
 		}
-		PropertiesList_.WriteTo(_1, _repeated_PropertiesList_codec);
+		PropertiesList_.WriteTo(p1, _repeated_PropertiesList_codec);
 		if (TriggerBuf4SelfBeforeCastSkill != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(TriggerBuf4SelfBeforeCastSkill);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(TriggerBuf4SelfBeforeCastSkill);
 		}
-		BufIds4SelfBeforeCastSkillAndBuffTrigger_.WriteTo(_1, _repeated_BufIds4SelfBeforeCastSkillAndBuffTrigger_codec);
-		BufIds4TargetBeforeCastSkillAndBuffTrigger_.WriteTo(_1, _repeated_BufIds4TargetBeforeCastSkillAndBuffTrigger_codec);
-		BufIds4SelfBeforeCastSkill_.WriteTo(_1, _repeated_BufIds4SelfBeforeCastSkill_codec);
-		BufIds4TargetBeforeCastSkill_.WriteTo(_1, _repeated_BufIds4TargetBeforeCastSkill_codec);
-		BufIds4SelfAfterCastSkill_.WriteTo(_1, _repeated_BufIds4SelfAfterCastSkill_codec);
-		BufIds4TargetAfterCastSkill_.WriteTo(_1, _repeated_BufIds4TargetAfterCastSkill_codec);
+		BufIds4SelfBeforeCastSkillAndBuffTrigger_.WriteTo(p1, _repeated_BufIds4SelfBeforeCastSkillAndBuffTrigger_codec);
+		BufIds4TargetBeforeCastSkillAndBuffTrigger_.WriteTo(p1, _repeated_BufIds4TargetBeforeCastSkillAndBuffTrigger_codec);
+		BufIds4SelfBeforeCastSkill_.WriteTo(p1, _repeated_BufIds4SelfBeforeCastSkill_codec);
+		BufIds4TargetBeforeCastSkill_.WriteTo(p1, _repeated_BufIds4TargetBeforeCastSkill_codec);
+		BufIds4SelfAfterCastSkill_.WriteTo(p1, _repeated_BufIds4SelfAfterCastSkill_codec);
+		BufIds4TargetAfterCastSkill_.WriteTo(p1, _repeated_BufIds4TargetAfterCastSkill_codec);
 		if (TriggerBuf4SelfAfterCastSkill != 0)
 		{
-			_1.WriteRawTag(216, 1);
-			_1.WriteInt32(TriggerBuf4SelfAfterCastSkill);
+			p1.WriteRawTag(216, 1);
+			p1.WriteInt32(TriggerBuf4SelfAfterCastSkill);
 		}
-		BufIds4SelfAfterCastSkillAfterMove_.WriteTo(_1, _repeated_BufIds4SelfAfterCastSkillAfterMove_codec);
+		BufIds4SelfAfterCastSkillAfterMove_.WriteTo(p1, _repeated_BufIds4SelfAfterCastSkillAfterMove_codec);
 		if (GridSelectFormType != SkillFormType.SkillFormType_None)
 		{
-			_1.WriteRawTag(232, 1);
-			_1.WriteEnum((int)GridSelectFormType);
+			p1.WriteRawTag(232, 1);
+			p1.WriteEnum((int)GridSelectFormType);
 		}
-		GridSelectCond_.WriteTo(_1, _repeated_GridSelectCond_codec);
-		GridSelectBufCategoryFilter_.WriteTo(_1, _repeated_GridSelectBufCategoryFilter_codec);
+		GridSelectCond_.WriteTo(p1, _repeated_GridSelectCond_codec);
+		GridSelectBufCategoryFilter_.WriteTo(p1, _repeated_GridSelectBufCategoryFilter_codec);
 		if (CanSelectFacilitie)
 		{
-			_1.WriteRawTag(128, 2);
-			_1.WriteBool(CanSelectFacilitie);
+			p1.WriteRawTag(128, 2);
+			p1.WriteBool(CanSelectFacilitie);
 		}
 		if (CanTriggerSelectFacilitie)
 		{
-			_1.WriteRawTag(136, 2);
-			_1.WriteBool(CanTriggerSelectFacilitie);
+			p1.WriteRawTag(136, 2);
+			p1.WriteBool(CanTriggerSelectFacilitie);
 		}
 		if (GridSelectFormType2 != SkillFormType.SkillFormType_None)
 		{
-			_1.WriteRawTag(144, 2);
-			_1.WriteEnum((int)GridSelectFormType2);
+			p1.WriteRawTag(144, 2);
+			p1.WriteEnum((int)GridSelectFormType2);
 		}
-		GridSelectCond2_.WriteTo(_1, _repeated_GridSelectCond2_codec);
+		GridSelectCond2_.WriteTo(p1, _repeated_GridSelectCond2_codec);
 		if (CastAreaFormType != SkillFormType.SkillFormType_None)
 		{
-			_1.WriteRawTag(160, 2);
-			_1.WriteEnum((int)CastAreaFormType);
+			p1.WriteRawTag(160, 2);
+			p1.WriteEnum((int)CastAreaFormType);
 		}
 		if (CastTargetFilterType != SkillCastTargetFilterType.SkillCastTargetFilterType_All)
 		{
-			_1.WriteRawTag(168, 2);
-			_1.WriteEnum((int)CastTargetFilterType);
+			p1.WriteRawTag(168, 2);
+			p1.WriteEnum((int)CastTargetFilterType);
 		}
 		if (CanTargetFacilitie)
 		{
-			_1.WriteRawTag(176, 2);
-			_1.WriteBool(CanTargetFacilitie);
+			p1.WriteRawTag(176, 2);
+			p1.WriteBool(CanTargetFacilitie);
 		}
 		if (SkillTargetMax != 0)
 		{
-			_1.WriteRawTag(184, 2);
-			_1.WriteInt32(SkillTargetMax);
+			p1.WriteRawTag(184, 2);
+			p1.WriteInt32(SkillTargetMax);
 		}
 		if (DeadType != DeadType.DeadType_Normal)
 		{
-			_1.WriteRawTag(192, 2);
-			_1.WriteEnum((int)DeadType);
+			p1.WriteRawTag(192, 2);
+			p1.WriteEnum((int)DeadType);
 		}
 		if (DisperseBufCategorySetId != 0)
 		{
-			_1.WriteRawTag(200, 2);
-			_1.WriteInt32(DisperseBufCategorySetId);
+			p1.WriteRawTag(200, 2);
+			p1.WriteInt32(DisperseBufCategorySetId);
 		}
 		if (DisperseBufCount != 0)
 		{
-			_1.WriteRawTag(208, 2);
-			_1.WriteInt32(DisperseBufCount);
+			p1.WriteRawTag(208, 2);
+			p1.WriteInt32(DisperseBufCount);
 		}
 		if (DisperseTargetMax != 0)
 		{
-			_1.WriteRawTag(216, 2);
-			_1.WriteInt32(DisperseTargetMax);
+			p1.WriteRawTag(216, 2);
+			p1.WriteInt32(DisperseTargetMax);
 		}
 		if (DisperseAhead)
 		{
-			_1.WriteRawTag(224, 2);
-			_1.WriteBool(DisperseAhead);
+			p1.WriteRawTag(224, 2);
+			p1.WriteBool(DisperseAhead);
 		}
 		if (DisplaceMoveType != DisplaceMoveType.DisplaceMoveType_None)
 		{
-			_1.WriteRawTag(232, 2);
-			_1.WriteEnum((int)DisplaceMoveType);
+			p1.WriteRawTag(232, 2);
+			p1.WriteEnum((int)DisplaceMoveType);
 		}
 		if (PassiveMove != PassiveMoveType.PassiveMoveType_None)
 		{
-			_1.WriteRawTag(240, 2);
-			_1.WriteEnum((int)PassiveMove);
+			p1.WriteRawTag(240, 2);
+			p1.WriteEnum((int)PassiveMove);
 		}
 		if (PassiveMoveValue != 0)
 		{
-			_1.WriteRawTag(248, 2);
-			_1.WriteInt32(PassiveMoveValue);
+			p1.WriteRawTag(248, 2);
+			p1.WriteInt32(PassiveMoveValue);
 		}
 		if (AttachBufIdWhenBlockByPassiveMove != 0)
 		{
-			_1.WriteRawTag(128, 3);
-			_1.WriteInt32(AttachBufIdWhenBlockByPassiveMove);
+			p1.WriteRawTag(128, 3);
+			p1.WriteInt32(AttachBufIdWhenBlockByPassiveMove);
 		}
 		if (PositiveMove != PositveMoveType.PositveMoveType_None)
 		{
-			_1.WriteRawTag(136, 3);
-			_1.WriteEnum((int)PositiveMove);
+			p1.WriteRawTag(136, 3);
+			p1.WriteEnum((int)PositiveMove);
 		}
 		if (PositiveMoveValue != 0)
 		{
-			_1.WriteRawTag(144, 3);
-			_1.WriteInt32(PositiveMoveValue);
+			p1.WriteRawTag(144, 3);
+			p1.WriteInt32(PositiveMoveValue);
 		}
 		if (AttachBufIdWhenPassiveMoveResist != 0)
 		{
-			_1.WriteRawTag(152, 3);
-			_1.WriteInt32(AttachBufIdWhenPassiveMoveResist);
+			p1.WriteRawTag(152, 3);
+			p1.WriteInt32(AttachBufIdWhenPassiveMoveResist);
 		}
 		if (CastWeight != 0)
 		{
-			_1.WriteRawTag(160, 3);
-			_1.WriteInt32(CastWeight);
+			p1.WriteRawTag(160, 3);
+			p1.WriteInt32(CastWeight);
 		}
 		if (AISkillCastType != AISkillCastType.AISkillCastType_Null)
 		{
-			_1.WriteRawTag(168, 3);
-			_1.WriteEnum((int)AISkillCastType);
+			p1.WriteRawTag(168, 3);
+			p1.WriteEnum((int)AISkillCastType);
 		}
 		if (AITargetFlag != AITargetFlag.AITargetFlag_None)
 		{
-			_1.WriteRawTag(176, 3);
-			_1.WriteEnum((int)AITargetFlag);
+			p1.WriteRawTag(176, 3);
+			p1.WriteEnum((int)AITargetFlag);
 		}
 		if (DialogBeforCast != 0)
 		{
-			_1.WriteRawTag(184, 3);
-			_1.WriteInt32(DialogBeforCast);
+			p1.WriteRawTag(184, 3);
+			p1.WriteInt32(DialogBeforCast);
 		}
 		if (AnnounceFlag != 0)
 		{
-			_1.WriteRawTag(192, 3);
-			_1.WriteInt32(AnnounceFlag);
+			p1.WriteRawTag(192, 3);
+			p1.WriteInt32(AnnounceFlag);
 		}
 		if (IsFadeCamera != 0)
 		{
-			_1.WriteRawTag(200, 3);
-			_1.WriteInt32(IsFadeCamera);
+			p1.WriteRawTag(200, 3);
+			p1.WriteInt32(IsFadeCamera);
 		}
 		if (CameraFocusType != CameraFocusType.CameraFocusType_None)
 		{
-			_1.WriteRawTag(208, 3);
-			_1.WriteEnum((int)CameraFocusType);
+			p1.WriteRawTag(208, 3);
+			p1.WriteEnum((int)CameraFocusType);
 		}
-		NormalAttackBehaviorIds_.WriteTo(_1, _repeated_NormalAttackBehaviorIds_codec);
-		FightBackBehaviorIds_.WriteTo(_1, _repeated_FightBackBehaviorIds_codec);
-		DoubleHitBehaviorIds_.WriteTo(_1, _repeated_DoubleHitBehaviorIds_codec);
-		ChasingStrikeBehaviorIds_.WriteTo(_1, _repeated_ChasingStrikeBehaviorIds_codec);
-		CastSkillBehaviorIds_.WriteTo(_1, _repeated_CastSkillBehaviorIds_codec);
+		NormalAttackBehaviorIds_.WriteTo(p1, _repeated_NormalAttackBehaviorIds_codec);
+		FightBackBehaviorIds_.WriteTo(p1, _repeated_FightBackBehaviorIds_codec);
+		DoubleHitBehaviorIds_.WriteTo(p1, _repeated_DoubleHitBehaviorIds_codec);
+		ChasingStrikeBehaviorIds_.WriteTo(p1, _repeated_ChasingStrikeBehaviorIds_codec);
+		CastSkillBehaviorIds_.WriteTo(p1, _repeated_CastSkillBehaviorIds_codec);
 		if (OnHitRestrainEffect != 0)
 		{
-			_1.WriteRawTag(128, 4);
-			_1.WriteInt32(OnHitRestrainEffect);
+			p1.WriteRawTag(128, 4);
+			p1.WriteInt32(OnHitRestrainEffect);
 		}
 		if (OnHitDefenseEffect != 0)
 		{
-			_1.WriteRawTag(136, 4);
-			_1.WriteInt32(OnHitDefenseEffect);
+			p1.WriteRawTag(136, 4);
+			p1.WriteInt32(OnHitDefenseEffect);
 		}
 		if (QuickFightAttkEffect != 0)
 		{
-			_1.WriteRawTag(144, 4);
-			_1.WriteInt32(QuickFightAttkEffect);
+			p1.WriteRawTag(144, 4);
+			p1.WriteInt32(QuickFightAttkEffect);
 		}
 		if (PredictTargetLockType != 0)
 		{
-			_1.WriteRawTag(152, 4);
-			_1.WriteInt32(PredictTargetLockType);
+			p1.WriteRawTag(152, 4);
+			p1.WriteInt32(PredictTargetLockType);
 		}
 		if (PredictTurnCount != 0)
 		{
-			_1.WriteRawTag(160, 4);
-			_1.WriteInt32(PredictTurnCount);
+			p1.WriteRawTag(160, 4);
+			p1.WriteInt32(PredictTurnCount);
 		}
 		if (IsCanBreakPredict)
 		{
-			_1.WriteRawTag(168, 4);
-			_1.WriteBool(IsCanBreakPredict);
+			p1.WriteRawTag(168, 4);
+			p1.WriteBool(IsCanBreakPredict);
 		}
 		if (ContinueAfterBreakPredict != 0)
 		{
-			_1.WriteRawTag(176, 4);
-			_1.WriteInt32(ContinueAfterBreakPredict);
+			p1.WriteRawTag(176, 4);
+			p1.WriteInt32(ContinueAfterBreakPredict);
 		}
 		if (IsPredictVisiable)
 		{
-			_1.WriteRawTag(184, 4);
-			_1.WriteBool(IsPredictVisiable);
+			p1.WriteRawTag(184, 4);
+			p1.WriteBool(IsPredictVisiable);
 		}
 		if (IsDisplayOnUI)
 		{
-			_1.WriteRawTag(192, 4);
-			_1.WriteBool(IsDisplayOnUI);
+			p1.WriteRawTag(192, 4);
+			p1.WriteBool(IsDisplayOnUI);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(202, 4);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(202, 4);
+			p1.WriteString(Icon);
 		}
 		if (DimIcon.Length != 0)
 		{
-			_1.WriteRawTag(210, 4);
-			_1.WriteString(DimIcon);
+			p1.WriteRawTag(210, 4);
+			p1.WriteString(DimIcon);
 		}
 		if (SkillEffectType != SkillEffectType.SkillEffectType_Damage)
 		{
-			_1.WriteRawTag(216, 4);
-			_1.WriteEnum((int)SkillEffectType);
+			p1.WriteRawTag(216, 4);
+			p1.WriteEnum((int)SkillEffectType);
 		}
 		if (SkillEffectType2 != SkillEffectType.SkillEffectType_Damage)
 		{
-			_1.WriteRawTag(224, 4);
-			_1.WriteEnum((int)SkillEffectType2);
+			p1.WriteRawTag(224, 4);
+			p1.WriteEnum((int)SkillEffectType2);
 		}
-		BufIds_.WriteTo(_1, _repeated_BufIds_codec);
+		BufIds_.WriteTo(p1, _repeated_BufIds_codec);
 		if (SkillCD != 0)
 		{
-			_1.WriteRawTag(240, 4);
-			_1.WriteInt32(SkillCD);
+			p1.WriteRawTag(240, 4);
+			p1.WriteInt32(SkillCD);
 		}
 		if (SkillPointsCost != 0)
 		{
-			_1.WriteRawTag(248, 4);
-			_1.WriteInt32(SkillPointsCost);
+			p1.WriteRawTag(248, 4);
+			p1.WriteInt32(SkillPointsCost);
 		}
 		if (SkillFlag != 0)
 		{
-			_1.WriteRawTag(128, 5);
-			_1.WriteInt32(SkillFlag);
+			p1.WriteRawTag(128, 5);
+			p1.WriteInt32(SkillFlag);
 		}
 		if (SkillGroupSet != 0)
 		{
-			_1.WriteRawTag(136, 5);
-			_1.WriteInt32(SkillGroupSet);
+			p1.WriteRawTag(136, 5);
+			p1.WriteInt32(SkillGroupSet);
 		}
 		if (GroundBufID != 0)
 		{
-			_1.WriteRawTag(144, 5);
-			_1.WriteInt32(GroundBufID);
+			p1.WriteRawTag(144, 5);
+			p1.WriteInt32(GroundBufID);
 		}
 		if (GroundBufGenerateRule)
 		{
-			_1.WriteRawTag(152, 5);
-			_1.WriteBool(GroundBufGenerateRule);
+			p1.WriteRawTag(152, 5);
+			p1.WriteBool(GroundBufGenerateRule);
 		}
 		if (GroundBufConvert != 0)
 		{
-			_1.WriteRawTag(160, 5);
-			_1.WriteInt32(GroundBufConvert);
+			p1.WriteRawTag(160, 5);
+			p1.WriteInt32(GroundBufConvert);
 		}
 		if (FacilitieID != 0)
 		{
-			_1.WriteRawTag(168, 5);
-			_1.WriteInt32(FacilitieID);
+			p1.WriteRawTag(168, 5);
+			p1.WriteInt32(FacilitieID);
 		}
 		if (WeatherBufID != 0)
 		{
-			_1.WriteRawTag(176, 5);
-			_1.WriteInt32(WeatherBufID);
+			p1.WriteRawTag(176, 5);
+			p1.WriteInt32(WeatherBufID);
 		}
 		if (BattlePower != 0)
 		{
-			_1.WriteRawTag(184, 5);
-			_1.WriteInt32(BattlePower);
+			p1.WriteRawTag(184, 5);
+			p1.WriteInt32(BattlePower);
 		}
 		if (ImmediatelyCast)
 		{
-			_1.WriteRawTag(192, 5);
-			_1.WriteBool(ImmediatelyCast);
+			p1.WriteRawTag(192, 5);
+			p1.WriteBool(ImmediatelyCast);
 		}
 		if (IsUseMasterPropertyCache)
 		{
-			_1.WriteRawTag(200, 5);
-			_1.WriteBool(IsUseMasterPropertyCache);
+			p1.WriteRawTag(200, 5);
+			p1.WriteBool(IsUseMasterPropertyCache);
 		}
 		if (HideAngrySlot)
 		{
-			_1.WriteRawTag(208, 5);
-			_1.WriteBool(HideAngrySlot);
+			p1.WriteRawTag(208, 5);
+			p1.WriteBool(HideAngrySlot);
 		}
 		if (ShowAllHpPercentInSkillSelectTarget != 0)
 		{
-			_1.WriteRawTag(216, 5);
-			_1.WriteInt32(ShowAllHpPercentInSkillSelectTarget);
+			p1.WriteRawTag(216, 5);
+			p1.WriteInt32(ShowAllHpPercentInSkillSelectTarget);
 		}
 		if (DisableTransferPassiveMoveOrTeleportAfterCaskSkill != 0)
 		{
-			_1.WriteRawTag(224, 5);
-			_1.WriteInt32(DisableTransferPassiveMoveOrTeleportAfterCaskSkill);
+			p1.WriteRawTag(224, 5);
+			p1.WriteInt32(DisableTransferPassiveMoveOrTeleportAfterCaskSkill);
 		}
 		if (SkillTypeDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(234, 5);
-			_1.WriteString(SkillTypeDescStrKey);
+			p1.WriteRawTag(234, 5);
+			p1.WriteString(SkillTypeDescStrKey);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(242, 5);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(242, 5);
+			p1.WriteString(NameStrKey);
 		}
 		if (AnotherNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(250, 5);
-			_1.WriteString(AnotherNameStrKey);
+			p1.WriteRawTag(250, 5);
+			p1.WriteString(AnotherNameStrKey);
 		}
 		if (SkillDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 6);
-			_1.WriteString(SkillDescStrKey);
+			p1.WriteRawTag(130, 6);
+			p1.WriteString(SkillDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -3102,44 +3102,44 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSkillInfo _1)
+	public void MergeFrom(ConfigDataSkillInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.IsCommonSkill)
+		if (p1.IsCommonSkill)
 		{
-			IsCommonSkill = _1.IsCommonSkill;
+			IsCommonSkill = p1.IsCommonSkill;
 		}
-		if (_1.CanBeATrigerSrc)
+		if (p1.CanBeATrigerSrc)
 		{
-			CanBeATrigerSrc = _1.CanBeATrigerSrc;
+			CanBeATrigerSrc = p1.CanBeATrigerSrc;
 		}
-		if (_1.IgnoreBan)
+		if (p1.IgnoreBan)
 		{
-			IgnoreBan = _1.IgnoreBan;
+			IgnoreBan = p1.IgnoreBan;
 		}
-		if (_1.IsCastOnDead)
+		if (p1.IsCastOnDead)
 		{
-			IsCastOnDead = _1.IsCastOnDead;
+			IsCastOnDead = p1.IsCastOnDead;
 		}
-		if (_1.SkillFuncType != SkillFuncType.SkillFuncType_Normal)
+		if (p1.SkillFuncType != SkillFuncType.SkillFuncType_Normal)
 		{
-			SkillFuncType = _1.SkillFuncType;
+			SkillFuncType = p1.SkillFuncType;
 		}
 		if (FuncParams_ == CommonFields.DefaultInts)
 		{
 			FuncParams_ = CommonFields.TempInts;
-			FuncParams_.Add(_1.FuncParams_);
+			FuncParams_.Add(p1.FuncParams_);
 			if (FuncParams_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3151,24 +3151,24 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			FuncParams_.Add(_1.FuncParams_);
+			FuncParams_.Add(p1.FuncParams_);
 		}
-		if (_1.SkillDamageType != SkillDamageType.SkillDamageType_None)
+		if (p1.SkillDamageType != SkillDamageType.SkillDamageType_None)
 		{
-			SkillDamageType = _1.SkillDamageType;
+			SkillDamageType = p1.SkillDamageType;
 		}
-		if (_1.AngerSlot != 0)
+		if (p1.AngerSlot != 0)
 		{
-			AngerSlot = _1.AngerSlot;
+			AngerSlot = p1.AngerSlot;
 		}
-		if (_1.SkillSwap != 0)
+		if (p1.SkillSwap != 0)
 		{
-			SkillSwap = _1.SkillSwap;
+			SkillSwap = p1.SkillSwap;
 		}
 		if (SkillSwapList_ == CommonFields.DefaultInts)
 		{
 			SkillSwapList_ = CommonFields.TempInts;
-			SkillSwapList_.Add(_1.SkillSwapList_);
+			SkillSwapList_.Add(p1.SkillSwapList_);
 			if (SkillSwapList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3180,32 +3180,32 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			SkillSwapList_.Add(_1.SkillSwapList_);
+			SkillSwapList_.Add(p1.SkillSwapList_);
 		}
-		if (_1.BloodCostByHpMax != 0)
+		if (p1.BloodCostByHpMax != 0)
 		{
-			BloodCostByHpMax = _1.BloodCostByHpMax;
+			BloodCostByHpMax = p1.BloodCostByHpMax;
 		}
-		if (_1.BloodCost != 0)
+		if (p1.BloodCost != 0)
 		{
-			BloodCost = _1.BloodCost;
+			BloodCost = p1.BloodCost;
 		}
-		if (_1.DefendSubSrc != 0)
+		if (p1.DefendSubSrc != 0)
 		{
-			DefendSubSrc = _1.DefendSubSrc;
+			DefendSubSrc = p1.DefendSubSrc;
 		}
-		if (_1.DefendSubConvertRatio != 0)
+		if (p1.DefendSubConvertRatio != 0)
 		{
-			DefendSubConvertRatio = _1.DefendSubConvertRatio;
+			DefendSubConvertRatio = p1.DefendSubConvertRatio;
 		}
-		if (_1.ActorSign != ActorSign.ActorSign_Unknow)
+		if (p1.ActorSign != ActorSign.ActorSign_Unknow)
 		{
-			ActorSign = _1.ActorSign;
+			ActorSign = p1.ActorSign;
 		}
 		if (PropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			PropertiesList_ = CommonFields.TempCommonPropertyInfos;
-			PropertiesList_.Add(_1.PropertiesList_);
+			PropertiesList_.Add(p1.PropertiesList_);
 			if (PropertiesList_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -3217,16 +3217,16 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			PropertiesList_.Add(_1.PropertiesList_);
+			PropertiesList_.Add(p1.PropertiesList_);
 		}
-		if (_1.TriggerBuf4SelfBeforeCastSkill != 0)
+		if (p1.TriggerBuf4SelfBeforeCastSkill != 0)
 		{
-			TriggerBuf4SelfBeforeCastSkill = _1.TriggerBuf4SelfBeforeCastSkill;
+			TriggerBuf4SelfBeforeCastSkill = p1.TriggerBuf4SelfBeforeCastSkill;
 		}
 		if (BufIds4SelfBeforeCastSkillAndBuffTrigger_ == CommonFields.DefaultInts)
 		{
 			BufIds4SelfBeforeCastSkillAndBuffTrigger_ = CommonFields.TempInts;
-			BufIds4SelfBeforeCastSkillAndBuffTrigger_.Add(_1.BufIds4SelfBeforeCastSkillAndBuffTrigger_);
+			BufIds4SelfBeforeCastSkillAndBuffTrigger_.Add(p1.BufIds4SelfBeforeCastSkillAndBuffTrigger_);
 			if (BufIds4SelfBeforeCastSkillAndBuffTrigger_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3238,12 +3238,12 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			BufIds4SelfBeforeCastSkillAndBuffTrigger_.Add(_1.BufIds4SelfBeforeCastSkillAndBuffTrigger_);
+			BufIds4SelfBeforeCastSkillAndBuffTrigger_.Add(p1.BufIds4SelfBeforeCastSkillAndBuffTrigger_);
 		}
 		if (BufIds4TargetBeforeCastSkillAndBuffTrigger_ == CommonFields.DefaultInts)
 		{
 			BufIds4TargetBeforeCastSkillAndBuffTrigger_ = CommonFields.TempInts;
-			BufIds4TargetBeforeCastSkillAndBuffTrigger_.Add(_1.BufIds4TargetBeforeCastSkillAndBuffTrigger_);
+			BufIds4TargetBeforeCastSkillAndBuffTrigger_.Add(p1.BufIds4TargetBeforeCastSkillAndBuffTrigger_);
 			if (BufIds4TargetBeforeCastSkillAndBuffTrigger_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3255,12 +3255,12 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			BufIds4TargetBeforeCastSkillAndBuffTrigger_.Add(_1.BufIds4TargetBeforeCastSkillAndBuffTrigger_);
+			BufIds4TargetBeforeCastSkillAndBuffTrigger_.Add(p1.BufIds4TargetBeforeCastSkillAndBuffTrigger_);
 		}
 		if (BufIds4SelfBeforeCastSkill_ == CommonFields.DefaultInts)
 		{
 			BufIds4SelfBeforeCastSkill_ = CommonFields.TempInts;
-			BufIds4SelfBeforeCastSkill_.Add(_1.BufIds4SelfBeforeCastSkill_);
+			BufIds4SelfBeforeCastSkill_.Add(p1.BufIds4SelfBeforeCastSkill_);
 			if (BufIds4SelfBeforeCastSkill_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3272,12 +3272,12 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			BufIds4SelfBeforeCastSkill_.Add(_1.BufIds4SelfBeforeCastSkill_);
+			BufIds4SelfBeforeCastSkill_.Add(p1.BufIds4SelfBeforeCastSkill_);
 		}
 		if (BufIds4TargetBeforeCastSkill_ == CommonFields.DefaultInts)
 		{
 			BufIds4TargetBeforeCastSkill_ = CommonFields.TempInts;
-			BufIds4TargetBeforeCastSkill_.Add(_1.BufIds4TargetBeforeCastSkill_);
+			BufIds4TargetBeforeCastSkill_.Add(p1.BufIds4TargetBeforeCastSkill_);
 			if (BufIds4TargetBeforeCastSkill_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3289,12 +3289,12 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			BufIds4TargetBeforeCastSkill_.Add(_1.BufIds4TargetBeforeCastSkill_);
+			BufIds4TargetBeforeCastSkill_.Add(p1.BufIds4TargetBeforeCastSkill_);
 		}
 		if (BufIds4SelfAfterCastSkill_ == CommonFields.DefaultInts)
 		{
 			BufIds4SelfAfterCastSkill_ = CommonFields.TempInts;
-			BufIds4SelfAfterCastSkill_.Add(_1.BufIds4SelfAfterCastSkill_);
+			BufIds4SelfAfterCastSkill_.Add(p1.BufIds4SelfAfterCastSkill_);
 			if (BufIds4SelfAfterCastSkill_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3306,12 +3306,12 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			BufIds4SelfAfterCastSkill_.Add(_1.BufIds4SelfAfterCastSkill_);
+			BufIds4SelfAfterCastSkill_.Add(p1.BufIds4SelfAfterCastSkill_);
 		}
 		if (BufIds4TargetAfterCastSkill_ == CommonFields.DefaultInts)
 		{
 			BufIds4TargetAfterCastSkill_ = CommonFields.TempInts;
-			BufIds4TargetAfterCastSkill_.Add(_1.BufIds4TargetAfterCastSkill_);
+			BufIds4TargetAfterCastSkill_.Add(p1.BufIds4TargetAfterCastSkill_);
 			if (BufIds4TargetAfterCastSkill_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3323,16 +3323,16 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			BufIds4TargetAfterCastSkill_.Add(_1.BufIds4TargetAfterCastSkill_);
+			BufIds4TargetAfterCastSkill_.Add(p1.BufIds4TargetAfterCastSkill_);
 		}
-		if (_1.TriggerBuf4SelfAfterCastSkill != 0)
+		if (p1.TriggerBuf4SelfAfterCastSkill != 0)
 		{
-			TriggerBuf4SelfAfterCastSkill = _1.TriggerBuf4SelfAfterCastSkill;
+			TriggerBuf4SelfAfterCastSkill = p1.TriggerBuf4SelfAfterCastSkill;
 		}
 		if (BufIds4SelfAfterCastSkillAfterMove_ == CommonFields.DefaultInts)
 		{
 			BufIds4SelfAfterCastSkillAfterMove_ = CommonFields.TempInts;
-			BufIds4SelfAfterCastSkillAfterMove_.Add(_1.BufIds4SelfAfterCastSkillAfterMove_);
+			BufIds4SelfAfterCastSkillAfterMove_.Add(p1.BufIds4SelfAfterCastSkillAfterMove_);
 			if (BufIds4SelfAfterCastSkillAfterMove_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3344,16 +3344,16 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			BufIds4SelfAfterCastSkillAfterMove_.Add(_1.BufIds4SelfAfterCastSkillAfterMove_);
+			BufIds4SelfAfterCastSkillAfterMove_.Add(p1.BufIds4SelfAfterCastSkillAfterMove_);
 		}
-		if (_1.GridSelectFormType != SkillFormType.SkillFormType_None)
+		if (p1.GridSelectFormType != SkillFormType.SkillFormType_None)
 		{
-			GridSelectFormType = _1.GridSelectFormType;
+			GridSelectFormType = p1.GridSelectFormType;
 		}
 		if (GridSelectCond_ == CommonFields.DefaultSkillTargetGridSelectCondTypes)
 		{
 			GridSelectCond_ = CommonFields.TempSkillTargetGridSelectCondTypes;
-			GridSelectCond_.Add(_1.GridSelectCond_);
+			GridSelectCond_.Add(p1.GridSelectCond_);
 			if (GridSelectCond_.Count != 0)
 			{
 				CommonFields.TempSkillTargetGridSelectCondTypes = new RepeatedField<SkillTargetGridSelectCondType>();
@@ -3365,12 +3365,12 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			GridSelectCond_.Add(_1.GridSelectCond_);
+			GridSelectCond_.Add(p1.GridSelectCond_);
 		}
 		if (GridSelectBufCategoryFilter_ == CommonFields.DefaultBufCategoryFilters)
 		{
 			GridSelectBufCategoryFilter_ = CommonFields.TempBufCategoryFilters;
-			GridSelectBufCategoryFilter_.Add(_1.GridSelectBufCategoryFilter_);
+			GridSelectBufCategoryFilter_.Add(p1.GridSelectBufCategoryFilter_);
 			if (GridSelectBufCategoryFilter_.Count != 0)
 			{
 				CommonFields.TempBufCategoryFilters = new RepeatedField<BufCategoryFilter>();
@@ -3382,24 +3382,24 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			GridSelectBufCategoryFilter_.Add(_1.GridSelectBufCategoryFilter_);
+			GridSelectBufCategoryFilter_.Add(p1.GridSelectBufCategoryFilter_);
 		}
-		if (_1.CanSelectFacilitie)
+		if (p1.CanSelectFacilitie)
 		{
-			CanSelectFacilitie = _1.CanSelectFacilitie;
+			CanSelectFacilitie = p1.CanSelectFacilitie;
 		}
-		if (_1.CanTriggerSelectFacilitie)
+		if (p1.CanTriggerSelectFacilitie)
 		{
-			CanTriggerSelectFacilitie = _1.CanTriggerSelectFacilitie;
+			CanTriggerSelectFacilitie = p1.CanTriggerSelectFacilitie;
 		}
-		if (_1.GridSelectFormType2 != SkillFormType.SkillFormType_None)
+		if (p1.GridSelectFormType2 != SkillFormType.SkillFormType_None)
 		{
-			GridSelectFormType2 = _1.GridSelectFormType2;
+			GridSelectFormType2 = p1.GridSelectFormType2;
 		}
 		if (GridSelectCond2_ == CommonFields.DefaultSkillTargetGridSelectCondTypes)
 		{
 			GridSelectCond2_ = CommonFields.TempSkillTargetGridSelectCondTypes;
-			GridSelectCond2_.Add(_1.GridSelectCond2_);
+			GridSelectCond2_.Add(p1.GridSelectCond2_);
 			if (GridSelectCond2_.Count != 0)
 			{
 				CommonFields.TempSkillTargetGridSelectCondTypes = new RepeatedField<SkillTargetGridSelectCondType>();
@@ -3411,104 +3411,104 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			GridSelectCond2_.Add(_1.GridSelectCond2_);
+			GridSelectCond2_.Add(p1.GridSelectCond2_);
 		}
-		if (_1.CastAreaFormType != SkillFormType.SkillFormType_None)
+		if (p1.CastAreaFormType != SkillFormType.SkillFormType_None)
 		{
-			CastAreaFormType = _1.CastAreaFormType;
+			CastAreaFormType = p1.CastAreaFormType;
 		}
-		if (_1.CastTargetFilterType != SkillCastTargetFilterType.SkillCastTargetFilterType_All)
+		if (p1.CastTargetFilterType != SkillCastTargetFilterType.SkillCastTargetFilterType_All)
 		{
-			CastTargetFilterType = _1.CastTargetFilterType;
+			CastTargetFilterType = p1.CastTargetFilterType;
 		}
-		if (_1.CanTargetFacilitie)
+		if (p1.CanTargetFacilitie)
 		{
-			CanTargetFacilitie = _1.CanTargetFacilitie;
+			CanTargetFacilitie = p1.CanTargetFacilitie;
 		}
-		if (_1.SkillTargetMax != 0)
+		if (p1.SkillTargetMax != 0)
 		{
-			SkillTargetMax = _1.SkillTargetMax;
+			SkillTargetMax = p1.SkillTargetMax;
 		}
-		if (_1.DeadType != DeadType.DeadType_Normal)
+		if (p1.DeadType != DeadType.DeadType_Normal)
 		{
-			DeadType = _1.DeadType;
+			DeadType = p1.DeadType;
 		}
-		if (_1.DisperseBufCategorySetId != 0)
+		if (p1.DisperseBufCategorySetId != 0)
 		{
-			DisperseBufCategorySetId = _1.DisperseBufCategorySetId;
+			DisperseBufCategorySetId = p1.DisperseBufCategorySetId;
 		}
-		if (_1.DisperseBufCount != 0)
+		if (p1.DisperseBufCount != 0)
 		{
-			DisperseBufCount = _1.DisperseBufCount;
+			DisperseBufCount = p1.DisperseBufCount;
 		}
-		if (_1.DisperseTargetMax != 0)
+		if (p1.DisperseTargetMax != 0)
 		{
-			DisperseTargetMax = _1.DisperseTargetMax;
+			DisperseTargetMax = p1.DisperseTargetMax;
 		}
-		if (_1.DisperseAhead)
+		if (p1.DisperseAhead)
 		{
-			DisperseAhead = _1.DisperseAhead;
+			DisperseAhead = p1.DisperseAhead;
 		}
-		if (_1.DisplaceMoveType != DisplaceMoveType.DisplaceMoveType_None)
+		if (p1.DisplaceMoveType != DisplaceMoveType.DisplaceMoveType_None)
 		{
-			DisplaceMoveType = _1.DisplaceMoveType;
+			DisplaceMoveType = p1.DisplaceMoveType;
 		}
-		if (_1.PassiveMove != PassiveMoveType.PassiveMoveType_None)
+		if (p1.PassiveMove != PassiveMoveType.PassiveMoveType_None)
 		{
-			PassiveMove = _1.PassiveMove;
+			PassiveMove = p1.PassiveMove;
 		}
-		if (_1.PassiveMoveValue != 0)
+		if (p1.PassiveMoveValue != 0)
 		{
-			PassiveMoveValue = _1.PassiveMoveValue;
+			PassiveMoveValue = p1.PassiveMoveValue;
 		}
-		if (_1.AttachBufIdWhenBlockByPassiveMove != 0)
+		if (p1.AttachBufIdWhenBlockByPassiveMove != 0)
 		{
-			AttachBufIdWhenBlockByPassiveMove = _1.AttachBufIdWhenBlockByPassiveMove;
+			AttachBufIdWhenBlockByPassiveMove = p1.AttachBufIdWhenBlockByPassiveMove;
 		}
-		if (_1.PositiveMove != PositveMoveType.PositveMoveType_None)
+		if (p1.PositiveMove != PositveMoveType.PositveMoveType_None)
 		{
-			PositiveMove = _1.PositiveMove;
+			PositiveMove = p1.PositiveMove;
 		}
-		if (_1.PositiveMoveValue != 0)
+		if (p1.PositiveMoveValue != 0)
 		{
-			PositiveMoveValue = _1.PositiveMoveValue;
+			PositiveMoveValue = p1.PositiveMoveValue;
 		}
-		if (_1.AttachBufIdWhenPassiveMoveResist != 0)
+		if (p1.AttachBufIdWhenPassiveMoveResist != 0)
 		{
-			AttachBufIdWhenPassiveMoveResist = _1.AttachBufIdWhenPassiveMoveResist;
+			AttachBufIdWhenPassiveMoveResist = p1.AttachBufIdWhenPassiveMoveResist;
 		}
-		if (_1.CastWeight != 0)
+		if (p1.CastWeight != 0)
 		{
-			CastWeight = _1.CastWeight;
+			CastWeight = p1.CastWeight;
 		}
-		if (_1.AISkillCastType != AISkillCastType.AISkillCastType_Null)
+		if (p1.AISkillCastType != AISkillCastType.AISkillCastType_Null)
 		{
-			AISkillCastType = _1.AISkillCastType;
+			AISkillCastType = p1.AISkillCastType;
 		}
-		if (_1.AITargetFlag != AITargetFlag.AITargetFlag_None)
+		if (p1.AITargetFlag != AITargetFlag.AITargetFlag_None)
 		{
-			AITargetFlag = _1.AITargetFlag;
+			AITargetFlag = p1.AITargetFlag;
 		}
-		if (_1.DialogBeforCast != 0)
+		if (p1.DialogBeforCast != 0)
 		{
-			DialogBeforCast = _1.DialogBeforCast;
+			DialogBeforCast = p1.DialogBeforCast;
 		}
-		if (_1.AnnounceFlag != 0)
+		if (p1.AnnounceFlag != 0)
 		{
-			AnnounceFlag = _1.AnnounceFlag;
+			AnnounceFlag = p1.AnnounceFlag;
 		}
-		if (_1.IsFadeCamera != 0)
+		if (p1.IsFadeCamera != 0)
 		{
-			IsFadeCamera = _1.IsFadeCamera;
+			IsFadeCamera = p1.IsFadeCamera;
 		}
-		if (_1.CameraFocusType != CameraFocusType.CameraFocusType_None)
+		if (p1.CameraFocusType != CameraFocusType.CameraFocusType_None)
 		{
-			CameraFocusType = _1.CameraFocusType;
+			CameraFocusType = p1.CameraFocusType;
 		}
 		if (NormalAttackBehaviorIds_ == CommonFields.DefaultInts)
 		{
 			NormalAttackBehaviorIds_ = CommonFields.TempInts;
-			NormalAttackBehaviorIds_.Add(_1.NormalAttackBehaviorIds_);
+			NormalAttackBehaviorIds_.Add(p1.NormalAttackBehaviorIds_);
 			if (NormalAttackBehaviorIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3520,12 +3520,12 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			NormalAttackBehaviorIds_.Add(_1.NormalAttackBehaviorIds_);
+			NormalAttackBehaviorIds_.Add(p1.NormalAttackBehaviorIds_);
 		}
 		if (FightBackBehaviorIds_ == CommonFields.DefaultInts)
 		{
 			FightBackBehaviorIds_ = CommonFields.TempInts;
-			FightBackBehaviorIds_.Add(_1.FightBackBehaviorIds_);
+			FightBackBehaviorIds_.Add(p1.FightBackBehaviorIds_);
 			if (FightBackBehaviorIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3537,12 +3537,12 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			FightBackBehaviorIds_.Add(_1.FightBackBehaviorIds_);
+			FightBackBehaviorIds_.Add(p1.FightBackBehaviorIds_);
 		}
 		if (DoubleHitBehaviorIds_ == CommonFields.DefaultInts)
 		{
 			DoubleHitBehaviorIds_ = CommonFields.TempInts;
-			DoubleHitBehaviorIds_.Add(_1.DoubleHitBehaviorIds_);
+			DoubleHitBehaviorIds_.Add(p1.DoubleHitBehaviorIds_);
 			if (DoubleHitBehaviorIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3554,12 +3554,12 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			DoubleHitBehaviorIds_.Add(_1.DoubleHitBehaviorIds_);
+			DoubleHitBehaviorIds_.Add(p1.DoubleHitBehaviorIds_);
 		}
 		if (ChasingStrikeBehaviorIds_ == CommonFields.DefaultInts)
 		{
 			ChasingStrikeBehaviorIds_ = CommonFields.TempInts;
-			ChasingStrikeBehaviorIds_.Add(_1.ChasingStrikeBehaviorIds_);
+			ChasingStrikeBehaviorIds_.Add(p1.ChasingStrikeBehaviorIds_);
 			if (ChasingStrikeBehaviorIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3571,12 +3571,12 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			ChasingStrikeBehaviorIds_.Add(_1.ChasingStrikeBehaviorIds_);
+			ChasingStrikeBehaviorIds_.Add(p1.ChasingStrikeBehaviorIds_);
 		}
 		if (CastSkillBehaviorIds_ == CommonFields.DefaultInts)
 		{
 			CastSkillBehaviorIds_ = CommonFields.TempInts;
-			CastSkillBehaviorIds_.Add(_1.CastSkillBehaviorIds_);
+			CastSkillBehaviorIds_.Add(p1.CastSkillBehaviorIds_);
 			if (CastSkillBehaviorIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3588,64 +3588,64 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			CastSkillBehaviorIds_.Add(_1.CastSkillBehaviorIds_);
+			CastSkillBehaviorIds_.Add(p1.CastSkillBehaviorIds_);
 		}
-		if (_1.OnHitRestrainEffect != 0)
+		if (p1.OnHitRestrainEffect != 0)
 		{
-			OnHitRestrainEffect = _1.OnHitRestrainEffect;
+			OnHitRestrainEffect = p1.OnHitRestrainEffect;
 		}
-		if (_1.OnHitDefenseEffect != 0)
+		if (p1.OnHitDefenseEffect != 0)
 		{
-			OnHitDefenseEffect = _1.OnHitDefenseEffect;
+			OnHitDefenseEffect = p1.OnHitDefenseEffect;
 		}
-		if (_1.QuickFightAttkEffect != 0)
+		if (p1.QuickFightAttkEffect != 0)
 		{
-			QuickFightAttkEffect = _1.QuickFightAttkEffect;
+			QuickFightAttkEffect = p1.QuickFightAttkEffect;
 		}
-		if (_1.PredictTargetLockType != 0)
+		if (p1.PredictTargetLockType != 0)
 		{
-			PredictTargetLockType = _1.PredictTargetLockType;
+			PredictTargetLockType = p1.PredictTargetLockType;
 		}
-		if (_1.PredictTurnCount != 0)
+		if (p1.PredictTurnCount != 0)
 		{
-			PredictTurnCount = _1.PredictTurnCount;
+			PredictTurnCount = p1.PredictTurnCount;
 		}
-		if (_1.IsCanBreakPredict)
+		if (p1.IsCanBreakPredict)
 		{
-			IsCanBreakPredict = _1.IsCanBreakPredict;
+			IsCanBreakPredict = p1.IsCanBreakPredict;
 		}
-		if (_1.ContinueAfterBreakPredict != 0)
+		if (p1.ContinueAfterBreakPredict != 0)
 		{
-			ContinueAfterBreakPredict = _1.ContinueAfterBreakPredict;
+			ContinueAfterBreakPredict = p1.ContinueAfterBreakPredict;
 		}
-		if (_1.IsPredictVisiable)
+		if (p1.IsPredictVisiable)
 		{
-			IsPredictVisiable = _1.IsPredictVisiable;
+			IsPredictVisiable = p1.IsPredictVisiable;
 		}
-		if (_1.IsDisplayOnUI)
+		if (p1.IsDisplayOnUI)
 		{
-			IsDisplayOnUI = _1.IsDisplayOnUI;
+			IsDisplayOnUI = p1.IsDisplayOnUI;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.DimIcon.Length != 0)
+		if (p1.DimIcon.Length != 0)
 		{
-			DimIcon = _1.DimIcon;
+			DimIcon = p1.DimIcon;
 		}
-		if (_1.SkillEffectType != SkillEffectType.SkillEffectType_Damage)
+		if (p1.SkillEffectType != SkillEffectType.SkillEffectType_Damage)
 		{
-			SkillEffectType = _1.SkillEffectType;
+			SkillEffectType = p1.SkillEffectType;
 		}
-		if (_1.SkillEffectType2 != SkillEffectType.SkillEffectType_Damage)
+		if (p1.SkillEffectType2 != SkillEffectType.SkillEffectType_Damage)
 		{
-			SkillEffectType2 = _1.SkillEffectType2;
+			SkillEffectType2 = p1.SkillEffectType2;
 		}
 		if (BufIds_ == CommonFields.DefaultInts)
 		{
 			BufIds_ = CommonFields.TempInts;
-			BufIds_.Add(_1.BufIds_);
+			BufIds_.Add(p1.BufIds_);
 			if (BufIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -3657,125 +3657,125 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 		else
 		{
-			BufIds_.Add(_1.BufIds_);
+			BufIds_.Add(p1.BufIds_);
 		}
-		if (_1.SkillCD != 0)
+		if (p1.SkillCD != 0)
 		{
-			SkillCD = _1.SkillCD;
+			SkillCD = p1.SkillCD;
 		}
-		if (_1.SkillPointsCost != 0)
+		if (p1.SkillPointsCost != 0)
 		{
-			SkillPointsCost = _1.SkillPointsCost;
+			SkillPointsCost = p1.SkillPointsCost;
 		}
-		if (_1.SkillFlag != 0)
+		if (p1.SkillFlag != 0)
 		{
-			SkillFlag = _1.SkillFlag;
+			SkillFlag = p1.SkillFlag;
 		}
-		if (_1.SkillGroupSet != 0)
+		if (p1.SkillGroupSet != 0)
 		{
-			SkillGroupSet = _1.SkillGroupSet;
+			SkillGroupSet = p1.SkillGroupSet;
 		}
-		if (_1.GroundBufID != 0)
+		if (p1.GroundBufID != 0)
 		{
-			GroundBufID = _1.GroundBufID;
+			GroundBufID = p1.GroundBufID;
 		}
-		if (_1.GroundBufGenerateRule)
+		if (p1.GroundBufGenerateRule)
 		{
-			GroundBufGenerateRule = _1.GroundBufGenerateRule;
+			GroundBufGenerateRule = p1.GroundBufGenerateRule;
 		}
-		if (_1.GroundBufConvert != 0)
+		if (p1.GroundBufConvert != 0)
 		{
-			GroundBufConvert = _1.GroundBufConvert;
+			GroundBufConvert = p1.GroundBufConvert;
 		}
-		if (_1.FacilitieID != 0)
+		if (p1.FacilitieID != 0)
 		{
-			FacilitieID = _1.FacilitieID;
+			FacilitieID = p1.FacilitieID;
 		}
-		if (_1.WeatherBufID != 0)
+		if (p1.WeatherBufID != 0)
 		{
-			WeatherBufID = _1.WeatherBufID;
+			WeatherBufID = p1.WeatherBufID;
 		}
-		if (_1.BattlePower != 0)
+		if (p1.BattlePower != 0)
 		{
-			BattlePower = _1.BattlePower;
+			BattlePower = p1.BattlePower;
 		}
-		if (_1.ImmediatelyCast)
+		if (p1.ImmediatelyCast)
 		{
-			ImmediatelyCast = _1.ImmediatelyCast;
+			ImmediatelyCast = p1.ImmediatelyCast;
 		}
-		if (_1.IsUseMasterPropertyCache)
+		if (p1.IsUseMasterPropertyCache)
 		{
-			IsUseMasterPropertyCache = _1.IsUseMasterPropertyCache;
+			IsUseMasterPropertyCache = p1.IsUseMasterPropertyCache;
 		}
-		if (_1.HideAngrySlot)
+		if (p1.HideAngrySlot)
 		{
-			HideAngrySlot = _1.HideAngrySlot;
+			HideAngrySlot = p1.HideAngrySlot;
 		}
-		if (_1.ShowAllHpPercentInSkillSelectTarget != 0)
+		if (p1.ShowAllHpPercentInSkillSelectTarget != 0)
 		{
-			ShowAllHpPercentInSkillSelectTarget = _1.ShowAllHpPercentInSkillSelectTarget;
+			ShowAllHpPercentInSkillSelectTarget = p1.ShowAllHpPercentInSkillSelectTarget;
 		}
-		if (_1.DisableTransferPassiveMoveOrTeleportAfterCaskSkill != 0)
+		if (p1.DisableTransferPassiveMoveOrTeleportAfterCaskSkill != 0)
 		{
-			DisableTransferPassiveMoveOrTeleportAfterCaskSkill = _1.DisableTransferPassiveMoveOrTeleportAfterCaskSkill;
+			DisableTransferPassiveMoveOrTeleportAfterCaskSkill = p1.DisableTransferPassiveMoveOrTeleportAfterCaskSkill;
 		}
-		if (_1.SkillTypeDescStrKey.Length != 0)
+		if (p1.SkillTypeDescStrKey.Length != 0)
 		{
-			SkillTypeDescStrKey = _1.SkillTypeDescStrKey;
+			SkillTypeDescStrKey = p1.SkillTypeDescStrKey;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.AnotherNameStrKey.Length != 0)
+		if (p1.AnotherNameStrKey.Length != 0)
 		{
-			AnotherNameStrKey = _1.AnotherNameStrKey;
+			AnotherNameStrKey = p1.AnotherNameStrKey;
 		}
-		if (_1.SkillDescStrKey.Length != 0)
+		if (p1.SkillDescStrKey.Length != 0)
 		{
-			SkillDescStrKey = _1.SkillDescStrKey;
+			SkillDescStrKey = p1.SkillDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				IsCommonSkill = _1.ReadBool();
+				IsCommonSkill = p1.ReadBool();
 				break;
 			case 40u:
-				CanBeATrigerSrc = _1.ReadBool();
+				CanBeATrigerSrc = p1.ReadBool();
 				break;
 			case 48u:
-				IgnoreBan = _1.ReadBool();
+				IgnoreBan = p1.ReadBool();
 				break;
 			case 56u:
-				IsCastOnDead = _1.ReadBool();
+				IsCastOnDead = p1.ReadBool();
 				break;
 			case 64u:
-				SkillFuncType_ = (SkillFuncType)_1.ReadEnum();
+				SkillFuncType_ = (SkillFuncType)p1.ReadEnum();
 				break;
 			case 72u:
 			case 74u:
 				if (FuncParams_ == CommonFields.DefaultInts)
 				{
 					FuncParams_ = CommonFields.TempInts;
-					FuncParams_.AddEntriesFrom(_1, _repeated_FuncParams_codec);
+					FuncParams_.AddEntriesFrom(p1, _repeated_FuncParams_codec);
 					if (FuncParams_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3787,24 +3787,24 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					FuncParams_.AddEntriesFrom(_1, _repeated_FuncParams_codec);
+					FuncParams_.AddEntriesFrom(p1, _repeated_FuncParams_codec);
 				}
 				break;
 			case 80u:
-				SkillDamageType_ = (SkillDamageType)_1.ReadEnum();
+				SkillDamageType_ = (SkillDamageType)p1.ReadEnum();
 				break;
 			case 88u:
-				AngerSlot = _1.ReadInt32();
+				AngerSlot = p1.ReadInt32();
 				break;
 			case 96u:
-				SkillSwap = _1.ReadInt32();
+				SkillSwap = p1.ReadInt32();
 				break;
 			case 104u:
 			case 106u:
 				if (SkillSwapList_ == CommonFields.DefaultInts)
 				{
 					SkillSwapList_ = CommonFields.TempInts;
-					SkillSwapList_.AddEntriesFrom(_1, _repeated_SkillSwapList_codec);
+					SkillSwapList_.AddEntriesFrom(p1, _repeated_SkillSwapList_codec);
 					if (SkillSwapList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3816,29 +3816,29 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					SkillSwapList_.AddEntriesFrom(_1, _repeated_SkillSwapList_codec);
+					SkillSwapList_.AddEntriesFrom(p1, _repeated_SkillSwapList_codec);
 				}
 				break;
 			case 112u:
-				BloodCostByHpMax = _1.ReadInt32();
+				BloodCostByHpMax = p1.ReadInt32();
 				break;
 			case 120u:
-				BloodCost = _1.ReadInt32();
+				BloodCost = p1.ReadInt32();
 				break;
 			case 128u:
-				DefendSubSrc = _1.ReadInt32();
+				DefendSubSrc = p1.ReadInt32();
 				break;
 			case 136u:
-				DefendSubConvertRatio = _1.ReadInt32();
+				DefendSubConvertRatio = p1.ReadInt32();
 				break;
 			case 144u:
-				ActorSign_ = (ActorSign)_1.ReadEnum();
+				ActorSign_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 154u:
 				if (PropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					PropertiesList_ = CommonFields.TempCommonPropertyInfos;
-					PropertiesList_.AddEntriesFrom(_1, _repeated_PropertiesList_codec);
+					PropertiesList_.AddEntriesFrom(p1, _repeated_PropertiesList_codec);
 					if (PropertiesList_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -3850,18 +3850,18 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					PropertiesList_.AddEntriesFrom(_1, _repeated_PropertiesList_codec);
+					PropertiesList_.AddEntriesFrom(p1, _repeated_PropertiesList_codec);
 				}
 				break;
 			case 160u:
-				TriggerBuf4SelfBeforeCastSkill = _1.ReadInt32();
+				TriggerBuf4SelfBeforeCastSkill = p1.ReadInt32();
 				break;
 			case 168u:
 			case 170u:
 				if (BufIds4SelfBeforeCastSkillAndBuffTrigger_ == CommonFields.DefaultInts)
 				{
 					BufIds4SelfBeforeCastSkillAndBuffTrigger_ = CommonFields.TempInts;
-					BufIds4SelfBeforeCastSkillAndBuffTrigger_.AddEntriesFrom(_1, _repeated_BufIds4SelfBeforeCastSkillAndBuffTrigger_codec);
+					BufIds4SelfBeforeCastSkillAndBuffTrigger_.AddEntriesFrom(p1, _repeated_BufIds4SelfBeforeCastSkillAndBuffTrigger_codec);
 					if (BufIds4SelfBeforeCastSkillAndBuffTrigger_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3873,7 +3873,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					BufIds4SelfBeforeCastSkillAndBuffTrigger_.AddEntriesFrom(_1, _repeated_BufIds4SelfBeforeCastSkillAndBuffTrigger_codec);
+					BufIds4SelfBeforeCastSkillAndBuffTrigger_.AddEntriesFrom(p1, _repeated_BufIds4SelfBeforeCastSkillAndBuffTrigger_codec);
 				}
 				break;
 			case 176u:
@@ -3881,7 +3881,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				if (BufIds4TargetBeforeCastSkillAndBuffTrigger_ == CommonFields.DefaultInts)
 				{
 					BufIds4TargetBeforeCastSkillAndBuffTrigger_ = CommonFields.TempInts;
-					BufIds4TargetBeforeCastSkillAndBuffTrigger_.AddEntriesFrom(_1, _repeated_BufIds4TargetBeforeCastSkillAndBuffTrigger_codec);
+					BufIds4TargetBeforeCastSkillAndBuffTrigger_.AddEntriesFrom(p1, _repeated_BufIds4TargetBeforeCastSkillAndBuffTrigger_codec);
 					if (BufIds4TargetBeforeCastSkillAndBuffTrigger_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3893,7 +3893,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					BufIds4TargetBeforeCastSkillAndBuffTrigger_.AddEntriesFrom(_1, _repeated_BufIds4TargetBeforeCastSkillAndBuffTrigger_codec);
+					BufIds4TargetBeforeCastSkillAndBuffTrigger_.AddEntriesFrom(p1, _repeated_BufIds4TargetBeforeCastSkillAndBuffTrigger_codec);
 				}
 				break;
 			case 184u:
@@ -3901,7 +3901,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				if (BufIds4SelfBeforeCastSkill_ == CommonFields.DefaultInts)
 				{
 					BufIds4SelfBeforeCastSkill_ = CommonFields.TempInts;
-					BufIds4SelfBeforeCastSkill_.AddEntriesFrom(_1, _repeated_BufIds4SelfBeforeCastSkill_codec);
+					BufIds4SelfBeforeCastSkill_.AddEntriesFrom(p1, _repeated_BufIds4SelfBeforeCastSkill_codec);
 					if (BufIds4SelfBeforeCastSkill_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3913,7 +3913,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					BufIds4SelfBeforeCastSkill_.AddEntriesFrom(_1, _repeated_BufIds4SelfBeforeCastSkill_codec);
+					BufIds4SelfBeforeCastSkill_.AddEntriesFrom(p1, _repeated_BufIds4SelfBeforeCastSkill_codec);
 				}
 				break;
 			case 192u:
@@ -3921,7 +3921,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				if (BufIds4TargetBeforeCastSkill_ == CommonFields.DefaultInts)
 				{
 					BufIds4TargetBeforeCastSkill_ = CommonFields.TempInts;
-					BufIds4TargetBeforeCastSkill_.AddEntriesFrom(_1, _repeated_BufIds4TargetBeforeCastSkill_codec);
+					BufIds4TargetBeforeCastSkill_.AddEntriesFrom(p1, _repeated_BufIds4TargetBeforeCastSkill_codec);
 					if (BufIds4TargetBeforeCastSkill_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3933,7 +3933,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					BufIds4TargetBeforeCastSkill_.AddEntriesFrom(_1, _repeated_BufIds4TargetBeforeCastSkill_codec);
+					BufIds4TargetBeforeCastSkill_.AddEntriesFrom(p1, _repeated_BufIds4TargetBeforeCastSkill_codec);
 				}
 				break;
 			case 200u:
@@ -3941,7 +3941,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				if (BufIds4SelfAfterCastSkill_ == CommonFields.DefaultInts)
 				{
 					BufIds4SelfAfterCastSkill_ = CommonFields.TempInts;
-					BufIds4SelfAfterCastSkill_.AddEntriesFrom(_1, _repeated_BufIds4SelfAfterCastSkill_codec);
+					BufIds4SelfAfterCastSkill_.AddEntriesFrom(p1, _repeated_BufIds4SelfAfterCastSkill_codec);
 					if (BufIds4SelfAfterCastSkill_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3953,7 +3953,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					BufIds4SelfAfterCastSkill_.AddEntriesFrom(_1, _repeated_BufIds4SelfAfterCastSkill_codec);
+					BufIds4SelfAfterCastSkill_.AddEntriesFrom(p1, _repeated_BufIds4SelfAfterCastSkill_codec);
 				}
 				break;
 			case 208u:
@@ -3961,7 +3961,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				if (BufIds4TargetAfterCastSkill_ == CommonFields.DefaultInts)
 				{
 					BufIds4TargetAfterCastSkill_ = CommonFields.TempInts;
-					BufIds4TargetAfterCastSkill_.AddEntriesFrom(_1, _repeated_BufIds4TargetAfterCastSkill_codec);
+					BufIds4TargetAfterCastSkill_.AddEntriesFrom(p1, _repeated_BufIds4TargetAfterCastSkill_codec);
 					if (BufIds4TargetAfterCastSkill_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3973,18 +3973,18 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					BufIds4TargetAfterCastSkill_.AddEntriesFrom(_1, _repeated_BufIds4TargetAfterCastSkill_codec);
+					BufIds4TargetAfterCastSkill_.AddEntriesFrom(p1, _repeated_BufIds4TargetAfterCastSkill_codec);
 				}
 				break;
 			case 216u:
-				TriggerBuf4SelfAfterCastSkill = _1.ReadInt32();
+				TriggerBuf4SelfAfterCastSkill = p1.ReadInt32();
 				break;
 			case 224u:
 			case 226u:
 				if (BufIds4SelfAfterCastSkillAfterMove_ == CommonFields.DefaultInts)
 				{
 					BufIds4SelfAfterCastSkillAfterMove_ = CommonFields.TempInts;
-					BufIds4SelfAfterCastSkillAfterMove_.AddEntriesFrom(_1, _repeated_BufIds4SelfAfterCastSkillAfterMove_codec);
+					BufIds4SelfAfterCastSkillAfterMove_.AddEntriesFrom(p1, _repeated_BufIds4SelfAfterCastSkillAfterMove_codec);
 					if (BufIds4SelfAfterCastSkillAfterMove_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -3996,18 +3996,18 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					BufIds4SelfAfterCastSkillAfterMove_.AddEntriesFrom(_1, _repeated_BufIds4SelfAfterCastSkillAfterMove_codec);
+					BufIds4SelfAfterCastSkillAfterMove_.AddEntriesFrom(p1, _repeated_BufIds4SelfAfterCastSkillAfterMove_codec);
 				}
 				break;
 			case 232u:
-				GridSelectFormType_ = (SkillFormType)_1.ReadEnum();
+				GridSelectFormType_ = (SkillFormType)p1.ReadEnum();
 				break;
 			case 240u:
 			case 242u:
 				if (GridSelectCond_ == CommonFields.DefaultSkillTargetGridSelectCondTypes)
 				{
 					GridSelectCond_ = CommonFields.TempSkillTargetGridSelectCondTypes;
-					GridSelectCond_.AddEntriesFrom(_1, _repeated_GridSelectCond_codec);
+					GridSelectCond_.AddEntriesFrom(p1, _repeated_GridSelectCond_codec);
 					if (GridSelectCond_.Count != 0)
 					{
 						CommonFields.TempSkillTargetGridSelectCondTypes = new RepeatedField<SkillTargetGridSelectCondType>();
@@ -4019,14 +4019,14 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					GridSelectCond_.AddEntriesFrom(_1, _repeated_GridSelectCond_codec);
+					GridSelectCond_.AddEntriesFrom(p1, _repeated_GridSelectCond_codec);
 				}
 				break;
 			case 250u:
 				if (GridSelectBufCategoryFilter_ == CommonFields.DefaultBufCategoryFilters)
 				{
 					GridSelectBufCategoryFilter_ = CommonFields.TempBufCategoryFilters;
-					GridSelectBufCategoryFilter_.AddEntriesFrom(_1, _repeated_GridSelectBufCategoryFilter_codec);
+					GridSelectBufCategoryFilter_.AddEntriesFrom(p1, _repeated_GridSelectBufCategoryFilter_codec);
 					if (GridSelectBufCategoryFilter_.Count != 0)
 					{
 						CommonFields.TempBufCategoryFilters = new RepeatedField<BufCategoryFilter>();
@@ -4038,24 +4038,24 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					GridSelectBufCategoryFilter_.AddEntriesFrom(_1, _repeated_GridSelectBufCategoryFilter_codec);
+					GridSelectBufCategoryFilter_.AddEntriesFrom(p1, _repeated_GridSelectBufCategoryFilter_codec);
 				}
 				break;
 			case 256u:
-				CanSelectFacilitie = _1.ReadBool();
+				CanSelectFacilitie = p1.ReadBool();
 				break;
 			case 264u:
-				CanTriggerSelectFacilitie = _1.ReadBool();
+				CanTriggerSelectFacilitie = p1.ReadBool();
 				break;
 			case 272u:
-				GridSelectFormType2_ = (SkillFormType)_1.ReadEnum();
+				GridSelectFormType2_ = (SkillFormType)p1.ReadEnum();
 				break;
 			case 280u:
 			case 282u:
 				if (GridSelectCond2_ == CommonFields.DefaultSkillTargetGridSelectCondTypes)
 				{
 					GridSelectCond2_ = CommonFields.TempSkillTargetGridSelectCondTypes;
-					GridSelectCond2_.AddEntriesFrom(_1, _repeated_GridSelectCond2_codec);
+					GridSelectCond2_.AddEntriesFrom(p1, _repeated_GridSelectCond2_codec);
 					if (GridSelectCond2_.Count != 0)
 					{
 						CommonFields.TempSkillTargetGridSelectCondTypes = new RepeatedField<SkillTargetGridSelectCondType>();
@@ -4067,84 +4067,84 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					GridSelectCond2_.AddEntriesFrom(_1, _repeated_GridSelectCond2_codec);
+					GridSelectCond2_.AddEntriesFrom(p1, _repeated_GridSelectCond2_codec);
 				}
 				break;
 			case 288u:
-				CastAreaFormType_ = (SkillFormType)_1.ReadEnum();
+				CastAreaFormType_ = (SkillFormType)p1.ReadEnum();
 				break;
 			case 296u:
-				CastTargetFilterType_ = (SkillCastTargetFilterType)_1.ReadEnum();
+				CastTargetFilterType_ = (SkillCastTargetFilterType)p1.ReadEnum();
 				break;
 			case 304u:
-				CanTargetFacilitie = _1.ReadBool();
+				CanTargetFacilitie = p1.ReadBool();
 				break;
 			case 312u:
-				SkillTargetMax = _1.ReadInt32();
+				SkillTargetMax = p1.ReadInt32();
 				break;
 			case 320u:
-				DeadType_ = (DeadType)_1.ReadEnum();
+				DeadType_ = (DeadType)p1.ReadEnum();
 				break;
 			case 328u:
-				DisperseBufCategorySetId = _1.ReadInt32();
+				DisperseBufCategorySetId = p1.ReadInt32();
 				break;
 			case 336u:
-				DisperseBufCount = _1.ReadInt32();
+				DisperseBufCount = p1.ReadInt32();
 				break;
 			case 344u:
-				DisperseTargetMax = _1.ReadInt32();
+				DisperseTargetMax = p1.ReadInt32();
 				break;
 			case 352u:
-				DisperseAhead = _1.ReadBool();
+				DisperseAhead = p1.ReadBool();
 				break;
 			case 360u:
-				DisplaceMoveType_ = (DisplaceMoveType)_1.ReadEnum();
+				DisplaceMoveType_ = (DisplaceMoveType)p1.ReadEnum();
 				break;
 			case 368u:
-				PassiveMove_ = (PassiveMoveType)_1.ReadEnum();
+				PassiveMove_ = (PassiveMoveType)p1.ReadEnum();
 				break;
 			case 376u:
-				PassiveMoveValue = _1.ReadInt32();
+				PassiveMoveValue = p1.ReadInt32();
 				break;
 			case 384u:
-				AttachBufIdWhenBlockByPassiveMove = _1.ReadInt32();
+				AttachBufIdWhenBlockByPassiveMove = p1.ReadInt32();
 				break;
 			case 392u:
-				PositiveMove_ = (PositveMoveType)_1.ReadEnum();
+				PositiveMove_ = (PositveMoveType)p1.ReadEnum();
 				break;
 			case 400u:
-				PositiveMoveValue = _1.ReadInt32();
+				PositiveMoveValue = p1.ReadInt32();
 				break;
 			case 408u:
-				AttachBufIdWhenPassiveMoveResist = _1.ReadInt32();
+				AttachBufIdWhenPassiveMoveResist = p1.ReadInt32();
 				break;
 			case 416u:
-				CastWeight = _1.ReadInt32();
+				CastWeight = p1.ReadInt32();
 				break;
 			case 424u:
-				AISkillCastType_ = (AISkillCastType)_1.ReadEnum();
+				AISkillCastType_ = (AISkillCastType)p1.ReadEnum();
 				break;
 			case 432u:
-				AITargetFlag_ = (AITargetFlag)_1.ReadEnum();
+				AITargetFlag_ = (AITargetFlag)p1.ReadEnum();
 				break;
 			case 440u:
-				DialogBeforCast = _1.ReadInt32();
+				DialogBeforCast = p1.ReadInt32();
 				break;
 			case 448u:
-				AnnounceFlag = _1.ReadInt32();
+				AnnounceFlag = p1.ReadInt32();
 				break;
 			case 456u:
-				IsFadeCamera = _1.ReadInt32();
+				IsFadeCamera = p1.ReadInt32();
 				break;
 			case 464u:
-				CameraFocusType_ = (CameraFocusType)_1.ReadEnum();
+				CameraFocusType_ = (CameraFocusType)p1.ReadEnum();
 				break;
 			case 472u:
 			case 474u:
 				if (NormalAttackBehaviorIds_ == CommonFields.DefaultInts)
 				{
 					NormalAttackBehaviorIds_ = CommonFields.TempInts;
-					NormalAttackBehaviorIds_.AddEntriesFrom(_1, _repeated_NormalAttackBehaviorIds_codec);
+					NormalAttackBehaviorIds_.AddEntriesFrom(p1, _repeated_NormalAttackBehaviorIds_codec);
 					if (NormalAttackBehaviorIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -4156,7 +4156,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					NormalAttackBehaviorIds_.AddEntriesFrom(_1, _repeated_NormalAttackBehaviorIds_codec);
+					NormalAttackBehaviorIds_.AddEntriesFrom(p1, _repeated_NormalAttackBehaviorIds_codec);
 				}
 				break;
 			case 480u:
@@ -4164,7 +4164,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				if (FightBackBehaviorIds_ == CommonFields.DefaultInts)
 				{
 					FightBackBehaviorIds_ = CommonFields.TempInts;
-					FightBackBehaviorIds_.AddEntriesFrom(_1, _repeated_FightBackBehaviorIds_codec);
+					FightBackBehaviorIds_.AddEntriesFrom(p1, _repeated_FightBackBehaviorIds_codec);
 					if (FightBackBehaviorIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -4176,7 +4176,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					FightBackBehaviorIds_.AddEntriesFrom(_1, _repeated_FightBackBehaviorIds_codec);
+					FightBackBehaviorIds_.AddEntriesFrom(p1, _repeated_FightBackBehaviorIds_codec);
 				}
 				break;
 			case 488u:
@@ -4184,7 +4184,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				if (DoubleHitBehaviorIds_ == CommonFields.DefaultInts)
 				{
 					DoubleHitBehaviorIds_ = CommonFields.TempInts;
-					DoubleHitBehaviorIds_.AddEntriesFrom(_1, _repeated_DoubleHitBehaviorIds_codec);
+					DoubleHitBehaviorIds_.AddEntriesFrom(p1, _repeated_DoubleHitBehaviorIds_codec);
 					if (DoubleHitBehaviorIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -4196,7 +4196,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					DoubleHitBehaviorIds_.AddEntriesFrom(_1, _repeated_DoubleHitBehaviorIds_codec);
+					DoubleHitBehaviorIds_.AddEntriesFrom(p1, _repeated_DoubleHitBehaviorIds_codec);
 				}
 				break;
 			case 496u:
@@ -4204,7 +4204,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				if (ChasingStrikeBehaviorIds_ == CommonFields.DefaultInts)
 				{
 					ChasingStrikeBehaviorIds_ = CommonFields.TempInts;
-					ChasingStrikeBehaviorIds_.AddEntriesFrom(_1, _repeated_ChasingStrikeBehaviorIds_codec);
+					ChasingStrikeBehaviorIds_.AddEntriesFrom(p1, _repeated_ChasingStrikeBehaviorIds_codec);
 					if (ChasingStrikeBehaviorIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -4216,7 +4216,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					ChasingStrikeBehaviorIds_.AddEntriesFrom(_1, _repeated_ChasingStrikeBehaviorIds_codec);
+					ChasingStrikeBehaviorIds_.AddEntriesFrom(p1, _repeated_ChasingStrikeBehaviorIds_codec);
 				}
 				break;
 			case 504u:
@@ -4224,7 +4224,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				if (CastSkillBehaviorIds_ == CommonFields.DefaultInts)
 				{
 					CastSkillBehaviorIds_ = CommonFields.TempInts;
-					CastSkillBehaviorIds_.AddEntriesFrom(_1, _repeated_CastSkillBehaviorIds_codec);
+					CastSkillBehaviorIds_.AddEntriesFrom(p1, _repeated_CastSkillBehaviorIds_codec);
 					if (CastSkillBehaviorIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -4236,54 +4236,54 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					CastSkillBehaviorIds_.AddEntriesFrom(_1, _repeated_CastSkillBehaviorIds_codec);
+					CastSkillBehaviorIds_.AddEntriesFrom(p1, _repeated_CastSkillBehaviorIds_codec);
 				}
 				break;
 			case 512u:
-				OnHitRestrainEffect = _1.ReadInt32();
+				OnHitRestrainEffect = p1.ReadInt32();
 				break;
 			case 520u:
-				OnHitDefenseEffect = _1.ReadInt32();
+				OnHitDefenseEffect = p1.ReadInt32();
 				break;
 			case 528u:
-				QuickFightAttkEffect = _1.ReadInt32();
+				QuickFightAttkEffect = p1.ReadInt32();
 				break;
 			case 536u:
-				PredictTargetLockType = _1.ReadInt32();
+				PredictTargetLockType = p1.ReadInt32();
 				break;
 			case 544u:
-				PredictTurnCount = _1.ReadInt32();
+				PredictTurnCount = p1.ReadInt32();
 				break;
 			case 552u:
-				IsCanBreakPredict = _1.ReadBool();
+				IsCanBreakPredict = p1.ReadBool();
 				break;
 			case 560u:
-				ContinueAfterBreakPredict = _1.ReadInt32();
+				ContinueAfterBreakPredict = p1.ReadInt32();
 				break;
 			case 568u:
-				IsPredictVisiable = _1.ReadBool();
+				IsPredictVisiable = p1.ReadBool();
 				break;
 			case 576u:
-				IsDisplayOnUI = _1.ReadBool();
+				IsDisplayOnUI = p1.ReadBool();
 				break;
 			case 586u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 594u:
-				DimIcon = string.Intern(_1.ReadString());
+				DimIcon = string.Intern(p1.ReadString());
 				break;
 			case 600u:
-				SkillEffectType_ = (SkillEffectType)_1.ReadEnum();
+				SkillEffectType_ = (SkillEffectType)p1.ReadEnum();
 				break;
 			case 608u:
-				SkillEffectType2_ = (SkillEffectType)_1.ReadEnum();
+				SkillEffectType2_ = (SkillEffectType)p1.ReadEnum();
 				break;
 			case 616u:
 			case 618u:
 				if (BufIds_ == CommonFields.DefaultInts)
 				{
 					BufIds_ = CommonFields.TempInts;
-					BufIds_.AddEntriesFrom(_1, _repeated_BufIds_codec);
+					BufIds_.AddEntriesFrom(p1, _repeated_BufIds_codec);
 					if (BufIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -4295,65 +4295,65 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 				}
 				else
 				{
-					BufIds_.AddEntriesFrom(_1, _repeated_BufIds_codec);
+					BufIds_.AddEntriesFrom(p1, _repeated_BufIds_codec);
 				}
 				break;
 			case 624u:
-				SkillCD = _1.ReadInt32();
+				SkillCD = p1.ReadInt32();
 				break;
 			case 632u:
-				SkillPointsCost = _1.ReadInt32();
+				SkillPointsCost = p1.ReadInt32();
 				break;
 			case 640u:
-				SkillFlag = _1.ReadInt32();
+				SkillFlag = p1.ReadInt32();
 				break;
 			case 648u:
-				SkillGroupSet = _1.ReadInt32();
+				SkillGroupSet = p1.ReadInt32();
 				break;
 			case 656u:
-				GroundBufID = _1.ReadInt32();
+				GroundBufID = p1.ReadInt32();
 				break;
 			case 664u:
-				GroundBufGenerateRule = _1.ReadBool();
+				GroundBufGenerateRule = p1.ReadBool();
 				break;
 			case 672u:
-				GroundBufConvert = _1.ReadInt32();
+				GroundBufConvert = p1.ReadInt32();
 				break;
 			case 680u:
-				FacilitieID = _1.ReadInt32();
+				FacilitieID = p1.ReadInt32();
 				break;
 			case 688u:
-				WeatherBufID = _1.ReadInt32();
+				WeatherBufID = p1.ReadInt32();
 				break;
 			case 696u:
-				BattlePower = _1.ReadInt32();
+				BattlePower = p1.ReadInt32();
 				break;
 			case 704u:
-				ImmediatelyCast = _1.ReadBool();
+				ImmediatelyCast = p1.ReadBool();
 				break;
 			case 712u:
-				IsUseMasterPropertyCache = _1.ReadBool();
+				IsUseMasterPropertyCache = p1.ReadBool();
 				break;
 			case 720u:
-				HideAngrySlot = _1.ReadBool();
+				HideAngrySlot = p1.ReadBool();
 				break;
 			case 728u:
-				ShowAllHpPercentInSkillSelectTarget = _1.ReadInt32();
+				ShowAllHpPercentInSkillSelectTarget = p1.ReadInt32();
 				break;
 			case 736u:
-				DisableTransferPassiveMoveOrTeleportAfterCaskSkill = _1.ReadInt32();
+				DisableTransferPassiveMoveOrTeleportAfterCaskSkill = p1.ReadInt32();
 				break;
 			case 746u:
-				SkillTypeDescStrKey = string.Intern(_1.ReadString());
+				SkillTypeDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 754u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 762u:
-				AnotherNameStrKey = string.Intern(_1.ReadString());
+				AnotherNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 770u:
-				SkillDescStrKey = string.Intern(_1.ReadString());
+				SkillDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

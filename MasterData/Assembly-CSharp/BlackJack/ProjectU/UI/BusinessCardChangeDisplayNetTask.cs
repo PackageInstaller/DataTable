@@ -11,9 +11,9 @@ public class BusinessCardChangeDisplayNetTask : NetWorkTaskBase
 
 	public BusinessCard BusinessCard { get; private set; }
 
-	public BusinessCardChangeDisplayNetTask(Dictionary<BusinessCardDisPlayCharacterSite, int> _1)
+	public BusinessCardChangeDisplayNetTask(Dictionary<BusinessCardDisPlayCharacterSite, int> p1)
 	{
-		m_characterIds = _1;
+		m_characterIds = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -31,10 +31,10 @@ public class BusinessCardChangeDisplayNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnBusinessCardSetDisplayCharacterAck(int _1, BusinessCard _1)
+	protected void OnBusinessCardSetDisplayCharacterAck(int p1, BusinessCard p2)
 	{
-		Result = _1;
-		BusinessCard = _1;
+		Result = p1;
+		BusinessCard = p2;
 		OnTransactionComplete();
 	}
 

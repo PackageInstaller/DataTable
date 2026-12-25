@@ -17,14 +17,14 @@ public class BattleCompBanPick4Replay : BattleCompBase, IBattleCompBanPick, IBat
 	}
 
 	[CompilerGenerated]
-	private Action _0024SR;
+	private Action _0024Cs;
 
 	[CompilerGenerated]
-	private Action _0024tR;
+	private Action _0024ds;
 
-	private BanPickState _0024TR;
+	private BanPickState _0024Ds;
 
-	private long _0024uR;
+	private long _0024es;
 
 	protected BattleRecord m_battleRecord;
 
@@ -37,26 +37,26 @@ public class BattleCompBanPick4Replay : BattleCompBase, IBattleCompBanPick, IBat
 		[CompilerGenerated]
 		add
 		{
-			Action action = _0024SR;
+			Action action = _0024Cs;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024SR, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Cs, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action action = _0024SR;
+			Action action = _0024Cs;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024SR, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Cs, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -67,176 +67,176 @@ public class BattleCompBanPick4Replay : BattleCompBase, IBattleCompBanPick, IBat
 		[CompilerGenerated]
 		add
 		{
-			Action action = _0024tR;
+			Action action = _0024ds;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024tR, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024ds, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action action = _0024tR;
+			Action action = _0024ds;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024tR, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024ds, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	public BattleCompBanPick4Replay(IBattleCompOwner _1, BattleRecord _1)
-		: base(_1)
+	public BattleCompBanPick4Replay(IBattleCompOwner p1, BattleRecord p2)
+		: base(p1)
 	{
-		_0024TR = BanPickState.None;
-		m_battleRecord = _1;
+		_0024Ds = BanPickState.None;
+		m_battleRecord = p2;
 	}
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		m_compFormationSetup = m_owner._0024RCd();
-		m_compController = m_owner._0024PCd();
-		return base._0024BDC();
+		m_compFormationSetup = m_owner._0024TDd();
+		m_compController = m_owner._0024RDd();
+		return base._0024WeC();
 	}
 
-	public override bool _0024iUC()
+	public override bool _0024IVC()
 	{
-		return base._0024iUC();
+		return base._0024IVC();
 	}
 
-	public override void _0024CDC(uint _1)
+	public override void _0024XeC(uint p1)
 	{
-		base._0024CDC(_1);
+		base._0024XeC(p1);
 	}
 
-	public void _0024ixC()
+	public void _0024IyC()
 	{
-		_0024TR = BanPickState.StartBanPick;
-		if (_0024SR != null)
+		_0024Ds = BanPickState.StartBanPick;
+		if (_0024Cs != null)
 		{
-			_0024SR();
+			_0024Cs();
 		}
 	}
 
-	public bool _0024IxC()
+	public bool _0024jyC()
 	{
-		return _0024TR == BanPickState.EndBanPick;
+		return _0024Ds == BanPickState.EndBanPick;
 	}
 
-	public bool _0024jxC(ControllerId _1, int _1)
+	public bool _0024JyC(ControllerId p1, int p2)
 	{
 		return true;
 	}
 
-	public long _0024JxC()
+	public long _0024kyC()
 	{
-		return _0024uR;
+		return _0024es;
 	}
 
-	public void _0024kxC(string _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1)
+	public void _0024KyC(string p1, List<CharInstanceInfo> p2, List<CharInstanceInfo> p3, List<CharInstanceInfo> p4)
 	{
 	}
 
-	public bool _0024BxC(ControllerId _1, int _1, List<int> _1, out int _1)
+	public bool _0024cyC(ControllerId p1, int p2, List<int> p3, out int p4)
 	{
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	public bool _0024cxC(ControllerId _1, int _1, List<int> _1, long _1, out int _1, ref List<CharInstanceInfo> _1)
+	public bool _0024CyC(ControllerId p1, int p2, List<int> p3, long p4, out int p5, ref List<CharInstanceInfo> p6)
 	{
-		_1 = 0;
+		p5 = 0;
 		return true;
 	}
 
-	public bool _0024CxC(out ControllerId _1, out int _1, out List<int> _1, out List<CharInstanceInfo> _1)
+	public bool _0024dyC(out ControllerId p1, out int p2, out List<int> p3, out List<CharInstanceInfo> p4)
 	{
-		_1 = ControllerId.ControllerId_AttackPlayer0;
-		_1 = 1;
-		_1 = null;
-		_1 = null;
+		p1 = ControllerId.ControllerId_AttackPlayer0;
+		p2 = 1;
+		p3 = null;
+		p4 = null;
 		return true;
 	}
 
-	public int _0024dxC()
+	public int _0024DyC()
 	{
 		return 0;
 	}
 
-	public IEnumerable<BanPickInfo> _0024DxC(string _1)
+	public IEnumerable<BanPickInfo> _0024eyC(string p1)
 	{
 		return null;
 	}
 
-	public bool _0024exC(ControllerId _1, bool _1, out int _1)
+	public bool _0024EyC(ControllerId p1, bool p2, out int p3)
 	{
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024ExC(ControllerId _1, bool _1, long _1, out int _1)
+	public bool _0024fyC(ControllerId p1, bool p2, long p3, out int p4)
 	{
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	public bool _0024fxC(ControllerId _1, List<int> _1, out int _1)
+	public bool _0024FyC(ControllerId p1, List<int> p2, out int p3)
 	{
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024FxC(ControllerId _1, List<int> _1, long _1, out int _1)
+	public bool _0024gyC(ControllerId p1, List<int> p2, long p3, out int p4)
 	{
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	public string _0024gxC()
+	public string _0024GyC()
 	{
-		ControllerId controllerId = BattleTeamControllerHelper._0024Beb(BattleCamp.Attack, 0);
-		return m_compFormationSetup._0024BXC(controllerId);
+		ControllerId p = BattleTeamControllerHelper._0024hEb(BattleCamp.Attack, 0);
+		return m_compFormationSetup._0024cYC(p);
 	}
 
-	public bool _0024GxC()
+	public bool _0024hyC()
 	{
 		return true;
 	}
 
-	public int _0024hxC(ControllerId _1)
+	public int _0024HyC(ControllerId p1)
 	{
 		return 0;
 	}
 
-	public bool _0024HxC(ControllerId _1)
+	public bool _0024iyC(ControllerId p1)
 	{
 		return false;
 	}
 
-	public BattleRecord _0024vmA()
+	public BattleRecord _0024lMA()
 	{
 		return m_battleRecord;
 	}
 
-	public void _0024VmA(long _1)
+	public void _0024LMA(long p1)
 	{
-		_0024wmA(_1);
+		_0024mMA(p1);
 	}
 
-	private void _0024wmA(long _1)
+	private void _0024mMA(long p1)
 	{
-		_0024TR = BanPickState.EndBanPick;
-		_0024uR = _1;
-		if (_0024tR != null)
+		_0024Ds = BanPickState.EndBanPick;
+		_0024es = p1;
+		if (_0024ds != null)
 		{
-			_0024tR();
+			_0024ds();
 		}
 	}
 }

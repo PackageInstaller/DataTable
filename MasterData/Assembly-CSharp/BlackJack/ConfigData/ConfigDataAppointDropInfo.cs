@@ -109,7 +109,7 @@ public sealed class ConfigDataAppointDropInfo : IMessage<ConfigDataAppointDropIn
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataAppointDropInfo()
@@ -117,16 +117,16 @@ public sealed class ConfigDataAppointDropInfo : IMessage<ConfigDataAppointDropIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAppointDropInfo(ConfigDataAppointDropInfo _1)
+	public ConfigDataAppointDropInfo(ConfigDataAppointDropInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PropertyType_ = _1.PropertyType_;
-		DropInfoList_ = _1.DropInfoList_.Clone();
-		NoviceSpeedRewardInfoList_ = _1.NoviceSpeedRewardInfoList_.Clone();
-		DropIdShow_ = _1.DropIdShow_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PropertyType_ = p1.PropertyType_;
+		DropInfoList_ = p1.DropInfoList_.Clone();
+		NoviceSpeedRewardInfoList_ = p1.NoviceSpeedRewardInfoList_.Clone();
+		DropIdShow_ = p1.DropIdShow_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -136,47 +136,47 @@ public sealed class ConfigDataAppointDropInfo : IMessage<ConfigDataAppointDropIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAppointDropInfo);
+		return Equals(p1 as ConfigDataAppointDropInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAppointDropInfo _1)
+	public bool Equals(ConfigDataAppointDropInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PropertyType != _1.PropertyType)
+		if (PropertyType != p1.PropertyType)
 		{
 			return false;
 		}
-		if (!DropInfoList_.Equals(_1.DropInfoList_))
+		if (!DropInfoList_.Equals(p1.DropInfoList_))
 		{
 			return false;
 		}
-		if (!NoviceSpeedRewardInfoList_.Equals(_1.NoviceSpeedRewardInfoList_))
+		if (!NoviceSpeedRewardInfoList_.Equals(p1.NoviceSpeedRewardInfoList_))
 		{
 			return false;
 		}
-		if (DropIdShow != _1.DropIdShow)
+		if (DropIdShow != p1.DropIdShow)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -215,33 +215,33 @@ public sealed class ConfigDataAppointDropInfo : IMessage<ConfigDataAppointDropIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PropertyType != AppointActorPropertyType.AppointActorPropertyType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)PropertyType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)PropertyType);
 		}
-		DropInfoList_.WriteTo(_1, _repeated_DropInfoList_codec);
-		NoviceSpeedRewardInfoList_.WriteTo(_1, _repeated_NoviceSpeedRewardInfoList_codec);
+		DropInfoList_.WriteTo(p1, _repeated_DropInfoList_codec);
+		NoviceSpeedRewardInfoList_.WriteTo(p1, _repeated_NoviceSpeedRewardInfoList_codec);
 		if (DropIdShow != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DropIdShow);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DropIdShow);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -275,24 +275,24 @@ public sealed class ConfigDataAppointDropInfo : IMessage<ConfigDataAppointDropIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAppointDropInfo _1)
+	public void MergeFrom(ConfigDataAppointDropInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.PropertyType != AppointActorPropertyType.AppointActorPropertyType_Unknow)
+		if (p1.PropertyType != AppointActorPropertyType.AppointActorPropertyType_Unknow)
 		{
-			PropertyType = _1.PropertyType;
+			PropertyType = p1.PropertyType;
 		}
 		if (DropInfoList_ == CommonFields.DefaultAppointDropPairs)
 		{
 			DropInfoList_ = CommonFields.TempAppointDropPairs;
-			DropInfoList_.Add(_1.DropInfoList_);
+			DropInfoList_.Add(p1.DropInfoList_);
 			if (DropInfoList_.Count != 0)
 			{
 				CommonFields.TempAppointDropPairs = new RepeatedField<AppointDropPair>();
@@ -304,12 +304,12 @@ public sealed class ConfigDataAppointDropInfo : IMessage<ConfigDataAppointDropIn
 		}
 		else
 		{
-			DropInfoList_.Add(_1.DropInfoList_);
+			DropInfoList_.Add(p1.DropInfoList_);
 		}
 		if (NoviceSpeedRewardInfoList_ == CommonFields.DefaultAppointDropPairs)
 		{
 			NoviceSpeedRewardInfoList_ = CommonFields.TempAppointDropPairs;
-			NoviceSpeedRewardInfoList_.Add(_1.NoviceSpeedRewardInfoList_);
+			NoviceSpeedRewardInfoList_.Add(p1.NoviceSpeedRewardInfoList_);
 			if (NoviceSpeedRewardInfoList_.Count != 0)
 			{
 				CommonFields.TempAppointDropPairs = new RepeatedField<AppointDropPair>();
@@ -321,41 +321,41 @@ public sealed class ConfigDataAppointDropInfo : IMessage<ConfigDataAppointDropIn
 		}
 		else
 		{
-			NoviceSpeedRewardInfoList_.Add(_1.NoviceSpeedRewardInfoList_);
+			NoviceSpeedRewardInfoList_.Add(p1.NoviceSpeedRewardInfoList_);
 		}
-		if (_1.DropIdShow != 0)
+		if (p1.DropIdShow != 0)
 		{
-			DropIdShow = _1.DropIdShow;
+			DropIdShow = p1.DropIdShow;
 		}
-		if (_1.DescriptionStrKey.Length != 0)
+		if (p1.DescriptionStrKey.Length != 0)
 		{
-			DescriptionStrKey = _1.DescriptionStrKey;
+			DescriptionStrKey = p1.DescriptionStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PropertyType_ = (AppointActorPropertyType)_1.ReadEnum();
+				PropertyType_ = (AppointActorPropertyType)p1.ReadEnum();
 				break;
 			case 34u:
 				if (DropInfoList_ == CommonFields.DefaultAppointDropPairs)
 				{
 					DropInfoList_ = CommonFields.TempAppointDropPairs;
-					DropInfoList_.AddEntriesFrom(_1, _repeated_DropInfoList_codec);
+					DropInfoList_.AddEntriesFrom(p1, _repeated_DropInfoList_codec);
 					if (DropInfoList_.Count != 0)
 					{
 						CommonFields.TempAppointDropPairs = new RepeatedField<AppointDropPair>();
@@ -367,14 +367,14 @@ public sealed class ConfigDataAppointDropInfo : IMessage<ConfigDataAppointDropIn
 				}
 				else
 				{
-					DropInfoList_.AddEntriesFrom(_1, _repeated_DropInfoList_codec);
+					DropInfoList_.AddEntriesFrom(p1, _repeated_DropInfoList_codec);
 				}
 				break;
 			case 42u:
 				if (NoviceSpeedRewardInfoList_ == CommonFields.DefaultAppointDropPairs)
 				{
 					NoviceSpeedRewardInfoList_ = CommonFields.TempAppointDropPairs;
-					NoviceSpeedRewardInfoList_.AddEntriesFrom(_1, _repeated_NoviceSpeedRewardInfoList_codec);
+					NoviceSpeedRewardInfoList_.AddEntriesFrom(p1, _repeated_NoviceSpeedRewardInfoList_codec);
 					if (NoviceSpeedRewardInfoList_.Count != 0)
 					{
 						CommonFields.TempAppointDropPairs = new RepeatedField<AppointDropPair>();
@@ -386,14 +386,14 @@ public sealed class ConfigDataAppointDropInfo : IMessage<ConfigDataAppointDropIn
 				}
 				else
 				{
-					NoviceSpeedRewardInfoList_.AddEntriesFrom(_1, _repeated_NoviceSpeedRewardInfoList_codec);
+					NoviceSpeedRewardInfoList_.AddEntriesFrom(p1, _repeated_NoviceSpeedRewardInfoList_codec);
 				}
 				break;
 			case 48u:
-				DropIdShow = _1.ReadInt32();
+				DropIdShow = p1.ReadInt32();
 				break;
 			case 58u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

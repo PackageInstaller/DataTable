@@ -1,5 +1,10 @@
 [
   {
+    "ID": 131900301,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1319/Prefab/playEFx_1_Hero1319_CastSkill01.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
     "ID": 131900400,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1319/Prefab/playEFx_0_Hero1319_CastSkill03.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
@@ -538,13 +543,6 @@
   {
     "ID": 140200012,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1402/Prefab/PlayEFx_1_Hero1402_CastSkill03_3C_buff_loop.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true
-  },
-  {
-    "ID": 140300001,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1403/Prefab/playEFx_Hero1403_quanxi_1.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot",
     "IsFollow": true,
     "IsLoop": true

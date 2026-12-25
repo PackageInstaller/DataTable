@@ -53,60 +53,60 @@ public class FengShenTrainAssistantListUIController : UIControllerBase
 		m_randomItemCtrlList.Clear();
 		GameObjectUtility.AddControllerToGameObject<FengShenTrainAssistantListItemUIController>(m_randomItemObj);
 		m_randomItemPool.Setup(m_randomItemObj, m_randomRoot);
-		m_randomItemObj.SetActiveSafely(_1: false);
+		m_randomItemObj.SetActiveSafely(p2: false);
 		SetButtonClickListener("m_selectButton", OnAssistantSelectButtonClick);
 		SetButtonClickListener("m_backButton", OnBackButtonClick);
 	}
 
-	public void ShowOrClosePanel(bool _1, bool _1)
+	public void ShowOrClosePanel(bool p1, bool p2)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1, _1: true, (bool flag) =>
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3: true, (bool flag) =>
 		{
-			if (flag && !_1)
+			if (flag && !p1)
 			{
-				gameObject.SetActiveSafely(_1: false);
+				gameObject.SetActiveSafely(p2: false);
 			}
 		});
 	}
 
-	public void UpdatePanel(FengShenRoundInfo _1, FengShenTrainingInfo _1)
+	public void UpdatePanel(FengShenRoundInfo p1, FengShenTrainingInfo p2)
 	{
-		m_skillId = _1.UsedTrainingSkillId;
-		if (_1.TrainingSkillIds.Count > 0)
+		m_skillId = p2.UsedTrainingSkillId;
+		if (p2.TrainingSkillIds.Count > 0)
 		{
 			if (m_skillId == 0)
 			{
-				m_skillId = _1.TrainingSkillIds.get_Item(0);
+				m_skillId = p2.TrainingSkillIds.get_Item(0);
 			}
-			m_fixItemCtrl.SetActiveSafely(_1: true);
-			m_fixItemCtrl.UpdateItem(_1.TrainingSkillIds.get_Item(0), _1.AssistId);
+			m_fixItemCtrl.SetActiveSafely(p2: true);
+			m_fixItemCtrl.UpdateItem(p2.TrainingSkillIds.get_Item(0), p1.AssistId);
 		}
 		else
 		{
-			m_fixItemCtrl.SetActiveSafely(_1: false);
+			m_fixItemCtrl.SetActiveSafely(p2: false);
 		}
 		m_randomItemCtrlList.Clear();
 		m_randomItemPool.Deactive();
-		for (int i = 1; i < _1.TrainingSkillIds.Count; i++)
+		for (int i = 1; i < p2.TrainingSkillIds.Count; i++)
 		{
-			bool _2 = false;
-			FengShenTrainAssistantListItemUIController fengShenTrainAssistantListItemUIController = m_randomItemPool.Allocate(out _2);
-			if (_2)
+			bool p3 = false;
+			FengShenTrainAssistantListItemUIController fengShenTrainAssistantListItemUIController = m_randomItemPool.Allocate(out p3);
+			if (p3)
 			{
 				fengShenTrainAssistantListItemUIController.Init();
 				fengShenTrainAssistantListItemUIController.EventOnItemClick += OnAssistantItemClick;
 			}
-			fengShenTrainAssistantListItemUIController.UpdateItem(_1.TrainingSkillIds.get_Item(i), _1.AssistId);
+			fengShenTrainAssistantListItemUIController.UpdateItem(p2.TrainingSkillIds.get_Item(i), p1.AssistId);
 			m_randomItemCtrlList.Add(fengShenTrainAssistantListItemUIController);
 		}
 		RefreshSelectState();
 	}
 
-	private void OnAssistantItemClick(int _1)
+	private void OnAssistantItemClick(int p1)
 	{
-		if (_1 != m_skillId)
+		if (p1 != m_skillId)
 		{
-			m_skillId = _1;
+			m_skillId = p1;
 		}
 		else
 		{
@@ -131,7 +131,7 @@ public class FengShenTrainAssistantListUIController : UIControllerBase
 		m_selectCountText.SetTextSafely((m_skillId != 0) ? "1" : "0");
 	}
 
-	private void OnAssistantSelectButtonClick(UIControllerBase _1)
+	private void OnAssistantSelectButtonClick(UIControllerBase p1)
 	{
 		if (EventOnSelectButtonClick != null)
 		{
@@ -139,8 +139,8 @@ public class FengShenTrainAssistantListUIController : UIControllerBase
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		ShowOrClosePanel(false, false);
+		ShowOrClosePanel(p1: false, p2: false);
 	}
 }

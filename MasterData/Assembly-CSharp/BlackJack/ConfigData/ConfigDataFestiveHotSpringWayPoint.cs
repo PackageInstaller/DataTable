@@ -180,19 +180,19 @@ public sealed class ConfigDataFestiveHotSpringWayPoint : IMessage<ConfigDataFest
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFestiveHotSpringWayPoint(ConfigDataFestiveHotSpringWayPoint _1)
+	public ConfigDataFestiveHotSpringWayPoint(ConfigDataFestiveHotSpringWayPoint p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		WayPointName_ = _1.WayPointName_;
-		IsSwim_ = _1.IsSwim_;
-		DefaultAnimation_ = _1.DefaultAnimation_;
-		NextWayPoint_ = _1.NextWayPoint_;
-		IsStart_ = _1.IsStart_;
-		IsEnd_ = _1.IsEnd_;
-		IsSpecial_ = _1.IsSpecial_;
-		StayTime_ = _1.StayTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		WayPointName_ = p1.WayPointName_;
+		IsSwim_ = p1.IsSwim_;
+		DefaultAnimation_ = p1.DefaultAnimation_;
+		NextWayPoint_ = p1.NextWayPoint_;
+		IsStart_ = p1.IsStart_;
+		IsEnd_ = p1.IsEnd_;
+		IsSpecial_ = p1.IsSpecial_;
+		StayTime_ = p1.StayTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,59 +202,59 @@ public sealed class ConfigDataFestiveHotSpringWayPoint : IMessage<ConfigDataFest
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFestiveHotSpringWayPoint);
+		return Equals(p1 as ConfigDataFestiveHotSpringWayPoint);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFestiveHotSpringWayPoint _1)
+	public bool Equals(ConfigDataFestiveHotSpringWayPoint p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (WayPointName != _1.WayPointName)
+		if (WayPointName != p1.WayPointName)
 		{
 			return false;
 		}
-		if (IsSwim != _1.IsSwim)
+		if (IsSwim != p1.IsSwim)
 		{
 			return false;
 		}
-		if (DefaultAnimation != _1.DefaultAnimation)
+		if (DefaultAnimation != p1.DefaultAnimation)
 		{
 			return false;
 		}
-		if (NextWayPoint != _1.NextWayPoint)
+		if (NextWayPoint != p1.NextWayPoint)
 		{
 			return false;
 		}
-		if (IsStart != _1.IsStart)
+		if (IsStart != p1.IsStart)
 		{
 			return false;
 		}
-		if (IsEnd != _1.IsEnd)
+		if (IsEnd != p1.IsEnd)
 		{
 			return false;
 		}
-		if (IsSpecial != _1.IsSpecial)
+		if (IsSpecial != p1.IsSpecial)
 		{
 			return false;
 		}
-		if (StayTime != _1.StayTime)
+		if (StayTime != p1.StayTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -311,56 +311,56 @@ public sealed class ConfigDataFestiveHotSpringWayPoint : IMessage<ConfigDataFest
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (WayPointName.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(WayPointName);
+			p1.WriteRawTag(26);
+			p1.WriteString(WayPointName);
 		}
 		if (IsSwim)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsSwim);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsSwim);
 		}
 		if (DefaultAnimation.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(DefaultAnimation);
+			p1.WriteRawTag(42);
+			p1.WriteString(DefaultAnimation);
 		}
 		if (NextWayPoint != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(NextWayPoint);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(NextWayPoint);
 		}
 		if (IsStart)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsStart);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsStart);
 		}
 		if (IsEnd)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(IsEnd);
+			p1.WriteRawTag(64);
+			p1.WriteBool(IsEnd);
 		}
 		if (IsSpecial)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(IsSpecial);
+			p1.WriteRawTag(72);
+			p1.WriteBool(IsSpecial);
 		}
 		if (StayTime != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(StayTime);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(StayTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,87 +412,87 @@ public sealed class ConfigDataFestiveHotSpringWayPoint : IMessage<ConfigDataFest
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFestiveHotSpringWayPoint _1)
+	public void MergeFrom(ConfigDataFestiveHotSpringWayPoint p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.WayPointName.Length != 0)
+			if (p1.WayPointName.Length != 0)
 			{
-				WayPointName = _1.WayPointName;
+				WayPointName = p1.WayPointName;
 			}
-			if (_1.IsSwim)
+			if (p1.IsSwim)
 			{
-				IsSwim = _1.IsSwim;
+				IsSwim = p1.IsSwim;
 			}
-			if (_1.DefaultAnimation.Length != 0)
+			if (p1.DefaultAnimation.Length != 0)
 			{
-				DefaultAnimation = _1.DefaultAnimation;
+				DefaultAnimation = p1.DefaultAnimation;
 			}
-			if (_1.NextWayPoint != 0)
+			if (p1.NextWayPoint != 0)
 			{
-				NextWayPoint = _1.NextWayPoint;
+				NextWayPoint = p1.NextWayPoint;
 			}
-			if (_1.IsStart)
+			if (p1.IsStart)
 			{
-				IsStart = _1.IsStart;
+				IsStart = p1.IsStart;
 			}
-			if (_1.IsEnd)
+			if (p1.IsEnd)
 			{
-				IsEnd = _1.IsEnd;
+				IsEnd = p1.IsEnd;
 			}
-			if (_1.IsSpecial)
+			if (p1.IsSpecial)
 			{
-				IsSpecial = _1.IsSpecial;
+				IsSpecial = p1.IsSpecial;
 			}
-			if (_1.StayTime != 0)
+			if (p1.StayTime != 0)
 			{
-				StayTime = _1.StayTime;
+				StayTime = p1.StayTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				WayPointName = string.Intern(_1.ReadString());
+				WayPointName = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				IsSwim = _1.ReadBool();
+				IsSwim = p1.ReadBool();
 				break;
 			case 42u:
-				DefaultAnimation = string.Intern(_1.ReadString());
+				DefaultAnimation = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				NextWayPoint = _1.ReadInt32();
+				NextWayPoint = p1.ReadInt32();
 				break;
 			case 56u:
-				IsStart = _1.ReadBool();
+				IsStart = p1.ReadBool();
 				break;
 			case 64u:
-				IsEnd = _1.ReadBool();
+				IsEnd = p1.ReadBool();
 				break;
 			case 72u:
-				IsSpecial = _1.ReadBool();
+				IsSpecial = p1.ReadBool();
 				break;
 			case 80u:
-				StayTime = _1.ReadInt32();
+				StayTime = p1.ReadInt32();
 				break;
 			}
 		}

@@ -61,12 +61,12 @@ public sealed class ProPlayerTeamBattleFormationHuanShouItem : IMessage<ProPlaye
 	}
 
 	[DebuggerNonUserCode]
-	public ProPlayerTeamBattleFormationHuanShouItem(ProPlayerTeamBattleFormationHuanShouItem _1)
+	public ProPlayerTeamBattleFormationHuanShouItem(ProPlayerTeamBattleFormationHuanShouItem p1)
 		: this()
 	{
-		PrefabIndex_ = _1.PrefabIndex_;
-		HuanShouInstanceInfo_ = ((_1.HuanShouInstanceInfo_ != null) ? _1.HuanShouInstanceInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PrefabIndex_ = p1.PrefabIndex_;
+		HuanShouInstanceInfo_ = ((p1.HuanShouInstanceInfo_ != null) ? p1.HuanShouInstanceInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProPlayerTeamBattleFormationHuanShouItem : IMessage<ProPlaye
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPlayerTeamBattleFormationHuanShouItem);
+		return Equals(p1 as ProPlayerTeamBattleFormationHuanShouItem);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPlayerTeamBattleFormationHuanShouItem _1)
+	public bool Equals(ProPlayerTeamBattleFormationHuanShouItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PrefabIndex != _1.PrefabIndex)
+		if (PrefabIndex != p1.PrefabIndex)
 		{
 			return false;
 		}
-		if (!object.Equals(HuanShouInstanceInfo, _1.HuanShouInstanceInfo))
+		if (!object.Equals(HuanShouInstanceInfo, p1.HuanShouInstanceInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProPlayerTeamBattleFormationHuanShouItem : IMessage<ProPlaye
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PrefabIndex != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PrefabIndex);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PrefabIndex);
 		}
 		if (HuanShouInstanceInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(HuanShouInstanceInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(HuanShouInstanceInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class ProPlayerTeamBattleFormationHuanShouItem : IMessage<ProPlaye
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPlayerTeamBattleFormationHuanShouItem _1)
+	public void MergeFrom(ProPlayerTeamBattleFormationHuanShouItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.PrefabIndex != 0)
+		if (p1.PrefabIndex != 0)
 		{
-			PrefabIndex = _1.PrefabIndex;
+			PrefabIndex = p1.PrefabIndex;
 		}
-		if (_1.HuanShouInstanceInfo_ != null)
+		if (p1.HuanShouInstanceInfo_ != null)
 		{
 			if (HuanShouInstanceInfo_ == null)
 			{
 				HuanShouInstanceInfo_ = new ProSBSectHuanShouBattleInstanceInfo();
 			}
-			HuanShouInstanceInfo.MergeFrom(_1.HuanShouInstanceInfo);
+			HuanShouInstanceInfo.MergeFrom(p1.HuanShouInstanceInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PrefabIndex = _1.ReadInt32();
+				PrefabIndex = p1.ReadInt32();
 				break;
 			case 18u:
 				if (HuanShouInstanceInfo_ == null)
 				{
 					HuanShouInstanceInfo_ = new ProSBSectHuanShouBattleInstanceInfo();
 				}
-				_1.ReadMessage(HuanShouInstanceInfo_);
+				p1.ReadMessage(HuanShouInstanceInfo_);
 				break;
 			}
 		}

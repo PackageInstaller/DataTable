@@ -23,11 +23,11 @@ public class PhantomParticle : MonoBehaviour
 		FadeStartTime = 0.005f;
 	}
 
-	public void SetData(Mesh _1, Material _1, float _1)
+	public void SetData(Mesh p1, Material p2, float p3)
 	{
-		m_meshFilter.mesh = _1;
-		m_meshRenderer.material = _1;
-		FadeTime = _1;
+		m_meshFilter.mesh = p1;
+		m_meshRenderer.material = p2;
+		FadeTime = p3;
 		Play();
 	}
 

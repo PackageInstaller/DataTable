@@ -8,9 +8,9 @@ public class BotGameBattleRecordReqNetTask : NetWorkTaskBase<BotGameBattleRecord
 
 	public BattleRecord Record { get; set; }
 
-	public BotGameBattleRecordReqNetTask(ulong _1)
+	public BotGameBattleRecordReqNetTask(ulong p1)
 	{
-		InstanceId = _1;
+		InstanceId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,11 +31,11 @@ public class BotGameBattleRecordReqNetTask : NetWorkTaskBase<BotGameBattleRecord
 		m_playerContext.EventOnCommonBattleRecordGetAck -= OnBattleRecordAck;
 	}
 
-	public void OnBattleRecordAck(int _1, ulong _1, BattleRecord _1)
+	public void OnBattleRecordAck(int p1, ulong p2, BattleRecord p3)
 	{
-		Result = _1;
-		InstanceId = _1;
-		Record = _1;
+		Result = p1;
+		InstanceId = p2;
+		Record = p3;
 		OnTransactionComplete();
 	}
 }

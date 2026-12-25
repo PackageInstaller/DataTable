@@ -37,11 +37,11 @@ public sealed class ProTearlessGateStatDictionary : IMessage<ProTearlessGateStat
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateStatDictionary(ProTearlessGateStatDictionary _1)
+	public ProTearlessGateStatDictionary(ProTearlessGateStatDictionary p1)
 		: this()
 	{
-		KeyValuePair_ = _1.KeyValuePair_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		KeyValuePair_ = p1.KeyValuePair_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class ProTearlessGateStatDictionary : IMessage<ProTearlessGateStat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateStatDictionary);
+		return Equals(p1 as ProTearlessGateStatDictionary);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateStatDictionary _1)
+	public bool Equals(ProTearlessGateStatDictionary p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!KeyValuePair.Equals(_1.KeyValuePair))
+		if (!KeyValuePair.Equals(p1.KeyValuePair))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class ProTearlessGateStatDictionary : IMessage<ProTearlessGateStat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		KeyValuePair_.WriteTo(_1, _map_KeyValuePair_codec);
+		KeyValuePair_.WriteTo(p1, _map_KeyValuePair_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class ProTearlessGateStatDictionary : IMessage<ProTearlessGateStat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateStatDictionary _1)
+	public void MergeFrom(ProTearlessGateStatDictionary p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			KeyValuePair_.Add(_1.KeyValuePair_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			KeyValuePair_.Add(p1.KeyValuePair_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				KeyValuePair_.AddEntriesFrom(_1, _map_KeyValuePair_codec);
+				KeyValuePair_.AddEntriesFrom(p1, _map_KeyValuePair_codec);
 			}
 		}
 	}

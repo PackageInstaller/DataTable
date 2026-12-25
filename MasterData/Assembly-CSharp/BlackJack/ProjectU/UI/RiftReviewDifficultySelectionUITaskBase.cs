@@ -20,15 +20,15 @@ public class RiftReviewDifficultySelectionUITaskBase : UITask
 
 	public const string ParamKey4SelectDifficulty = "SelectedDifficulty";
 
-	public RiftReviewDifficultySelectionUITaskBase(string _1)
-		: base(_1)
+	public RiftReviewDifficultySelectionUITaskBase(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -37,11 +37,11 @@ public class RiftReviewDifficultySelectionUITaskBase : UITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -69,9 +69,9 @@ public class RiftReviewDifficultySelectionUITaskBase : UITask
 		m_mainUICtrl.UpdateView(m_currDifficulty, m_selectedDifficulty);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_onDifficultyChange = uIIntentCustom.GetClassParam<Action<RiftChapterDifficult>>("EventOnDifficultyChange");
 			m_currDifficulty = uIIntentCustom.GetStructParam<RiftChapterDifficult>("CurrentDifficulty");
@@ -99,23 +99,23 @@ public class RiftReviewDifficultySelectionUITaskBase : UITask
 		}
 	}
 
-	private void OnCancelButtonClick(UIControllerBase _1)
+	private void OnCancelButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnConfirmButtonClick(RiftChapterDifficult _1)
+	private void OnConfirmButtonClick(RiftChapterDifficult p1)
 	{
 		Action<RiftChapterDifficult> onDifficultyChange = m_onDifficultyChange;
 		if (onDifficultyChange != null)
 		{
-			onDifficultyChange(_1);
+			onDifficultyChange(p1);
 			m_onDifficultyChange = null;
 		}
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

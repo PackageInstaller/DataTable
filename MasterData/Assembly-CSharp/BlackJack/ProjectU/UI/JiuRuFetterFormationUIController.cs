@@ -60,13 +60,13 @@ public class JiuRuFetterFormationUIController : UIControllerBase
 		SetButtonClickListener("m_descCloseButton", OnDescCloseButtonClick);
 	}
 
-	public static bool IsShowJiuRuBuffNotActiveTip(ConfigDataBattleSceneInfo _1, List<int> _1)
+	public static bool IsShowJiuRuBuffNotActiveTip(ConfigDataBattleSceneInfo p1, List<int> p2)
 	{
 		bool result = false;
-		if (BattleStaticVar.battleType == BattleType.BattleType_JiuruTower && _1 != null && _1.CondBufFilter == CondBufFilterType.CondBufFilterType_FormationFetter)
+		if (BattleStaticVar.battleType == BattleType.BattleType_JiuruTower && p1 != null && p1.CondBufFilter == CondBufFilterType.CondBufFilterType_FormationFetter)
 		{
-			int actorCount = GetActorCount(GetActorSign(_1.CondBufList), _1);
-			if (GetLevel(_1.CondBufList, actorCount) == 0)
+			int actorCount = GetActorCount(GetActorSign(p1.CondBufList), p2);
+			if (GetLevel(p1.CondBufList, actorCount) == 0)
 			{
 				result = true;
 			}
@@ -74,15 +74,15 @@ public class JiuRuFetterFormationUIController : UIControllerBase
 		return result;
 	}
 
-	public void UpdateInfo(List<int> _1, List<int> _1)
+	public void UpdateInfo(List<int> p1, List<int> p2)
 	{
-		int actorCount = GetActorCount(GetActorSign(_1), _1);
-		int level = GetLevel(_1, actorCount);
+		int actorCount = GetActorCount(GetActorSign(p1), p2);
+		int level = GetLevel(p1, actorCount);
 		m_levelText.text = level.ToString();
-		m_fetterUIState.SetToUIStateExtra((level <= 0) ? "Gray_1" : $"Light_{level}", false, false);
+		m_fetterUIState.SetToUIStateExtra((level <= 0) ? "Gray_1" : $"Light_{level}", p2: false, p3: false);
 		ConfigDataCondBufInfo configDataCondBufInfo = null;
 		ConfigDataCondBufInfo configDataCondBufInfo2 = null;
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataCondBufInfo configDataCondBufInfo3 = ConfigDataLoader.Instance.GetConfigDataCondBufInfo(item);
 			if (configDataCondBufInfo3 != null)
@@ -102,7 +102,7 @@ public class JiuRuFetterFormationUIController : UIControllerBase
 			m_item1UIState.SetToUIStateExtra("Active");
 			m_item1LevelUIState.SetToUIStateExtra($"Level{configDataCondBufInfo.Param3}");
 			m_item1LevelText.text = configDataCondBufInfo.Param3.ToString();
-			m_item1DescText.text = ConfigDataUtils._0024MGb(configDataCondBufInfo.DescStrKey);
+			m_item1DescText.text = ConfigDataUtils._0024Shb(configDataCondBufInfo.DescStrKey);
 		}
 		else
 		{
@@ -110,36 +110,36 @@ public class JiuRuFetterFormationUIController : UIControllerBase
 		}
 		if (configDataCondBufInfo2 != null)
 		{
-			m_nextSign.SetActiveSafely(_1: true);
-			m_item2UIState.SetActiveSafely(_1: true);
+			m_nextSign.SetActiveSafely(p2: true);
+			m_item2UIState.SetActiveSafely(p2: true);
 			m_item2UIState.SetToUIStateExtra("Active");
 			m_item2LevelUIState.SetToUIStateExtra($"Level{configDataCondBufInfo2.Param3}");
 			m_item2LevelText.text = configDataCondBufInfo2.Param3.ToString();
-			m_item2DescText.text = ConfigDataUtils._0024MGb(configDataCondBufInfo2.DescStrKey);
+			m_item2DescText.text = ConfigDataUtils._0024Shb(configDataCondBufInfo2.DescStrKey);
 		}
 		else
 		{
-			m_nextSign.SetActiveSafely(_1: false);
-			m_item2UIState.SetActiveSafely(_1: false);
+			m_nextSign.SetActiveSafely(p2: false);
+			m_item2UIState.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnDescOpenButtonClick(UIControllerBase _1)
+	private void OnDescOpenButtonClick(UIControllerBase p1)
 	{
-		m_fetterDescGroup.SetToUIStateExtra("Show", false, false);
-		m_fetterDescGroup.SetActiveSafely(_1: true);
+		m_fetterDescGroup.SetToUIStateExtra("Show", p2: false, p3: false);
+		m_fetterDescGroup.SetActiveSafely(p2: true);
 	}
 
-	private void OnDescCloseButtonClick(UIControllerBase _1)
+	private void OnDescCloseButtonClick(UIControllerBase p1)
 	{
-		m_fetterDescGroup.SetToUIStateExtra("Close", false, false);
-		m_fetterDescGroup.SetActiveSafely(_1: false);
+		m_fetterDescGroup.SetToUIStateExtra("Close", p2: false, p3: false);
+		m_fetterDescGroup.SetActiveSafely(p2: false);
 	}
 
-	public static ActorSign GetActorSign(List<int> _1)
+	public static ActorSign GetActorSign(List<int> p1)
 	{
 		ActorSign actorSign = ActorSign.ActorSign_None;
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataCondBufInfo configDataCondBufInfo = ConfigDataLoader.Instance.GetConfigDataCondBufInfo(item);
 			if (configDataCondBufInfo != null)
@@ -158,13 +158,13 @@ public class JiuRuFetterFormationUIController : UIControllerBase
 		return actorSign;
 	}
 
-	private static int GetActorCount(ActorSign _1, List<int> _1)
+	private static int GetActorCount(ActorSign p1, List<int> p2)
 	{
 		int num = 0;
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(item);
-			if (_1 == configDataCharacterInfo.ActorSign)
+			if (p1 == configDataCharacterInfo.ActorSign)
 			{
 				num++;
 			}
@@ -172,13 +172,13 @@ public class JiuRuFetterFormationUIController : UIControllerBase
 		return num;
 	}
 
-	private static int GetLevel(List<int> _1, int _1)
+	private static int GetLevel(List<int> p1, int p2)
 	{
 		int num = 0;
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataCondBufInfo configDataCondBufInfo = ConfigDataLoader.Instance.GetConfigDataCondBufInfo(item);
-			if (configDataCondBufInfo != null && configDataCondBufInfo.Param2 <= _1 && configDataCondBufInfo.Param3 > num)
+			if (configDataCondBufInfo != null && configDataCondBufInfo.Param2 <= p2 && configDataCondBufInfo.Param3 > num)
 			{
 				num = configDataCondBufInfo.Param3;
 			}

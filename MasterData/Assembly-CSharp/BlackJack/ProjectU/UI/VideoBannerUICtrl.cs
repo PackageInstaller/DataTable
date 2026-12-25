@@ -54,25 +54,25 @@ public class VideoBannerUICtrl : BaseBannerUICtrl
 		m_video.loop = false;
 	}
 
-	public void Show(ConfigDataCardHeroPreview _1, CardPoolUpType _1)
+	public void Show(ConfigDataCardHeroPreview p1, CardPoolUpType p2)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		m_previewCfg = _1;
-		m_heroWrap.SetActor(_1.HeroID, EFlatActorRootType.SelectCard, EFlatActorResourceType.Character, EFlatActorType.Spine);
-		m_heroWrap.Play("idle_UIUSM", 0f, _1: true, () =>
+		gameObject.SetActiveSafely(p2: true);
+		m_previewCfg = p1;
+		m_heroWrap.SetActor(p1.HeroID, EFlatActorRootType.SelectCard, EFlatActorResourceType.Character, EFlatActorType.Spine);
+		m_heroWrap.Play("idle_UIUSM", 0f, p3: true, () =>
 		{
 		});
 		Transform parent = m_heroWrap.transform.parent;
-		if ((bool)parent && _1.CardSpineScale != 0)
+		if ((bool)parent && p1.CardSpineScale != 0)
 		{
-			parent.localScale = new Vector3((float)_1.CardSpineScale / 100f, (float)_1.CardSpineScale / 100f, 1f);
+			parent.localScale = new Vector3((float)p1.CardSpineScale / 100f, (float)p1.CardSpineScale / 100f, 1f);
 		}
-		if ((bool)parent && _1.MirrorReversal)
+		if ((bool)parent && p1.MirrorReversal)
 		{
 			parent.localScale = new Vector3(0f - parent.localScale.x, parent.localScale.y, parent.localScale.z);
 		}
-		m_heroWrap.transform.localPosition += new Vector3(_1.CardSpineBiasX, _1.CardSpineBiasY, 0f);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.HeroID);
+		m_heroWrap.transform.localPosition += new Vector3(p1.CardSpineBiasX, p1.CardSpineBiasY, 0f);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.HeroID);
 		UIUtility.SetRareImg(m_imgQuality, configDataCharacterInfo.Rarity, configDataCharacterInfo.ID);
 		if (!string.IsNullOrEmpty(configDataCharacterInfo.GetCharacterNameImgPath()))
 		{
@@ -88,7 +88,7 @@ public class VideoBannerUICtrl : BaseBannerUICtrl
 			}
 		}
 		m_bPlayStart = false;
-		m_nameGroupLocationStateCtrl.SetToUIStateExtra((_1 == CardPoolUpType.CardPoolUpType_GuaranteeSP) ? "Collection" : "Normal");
+		m_nameGroupLocationStateCtrl.SetToUIStateExtra((p2 == CardPoolUpType.CardPoolUpType_GuaranteeSP) ? "Collection" : "Normal");
 	}
 
 	public override void OnPreFocus()
@@ -121,7 +121,7 @@ public class VideoBannerUICtrl : BaseBannerUICtrl
 	{
 		if (m_heroWrap != null)
 		{
-			m_heroWrap.Play("idle_UIUSM", 0f, _1: true, () =>
+			m_heroWrap.Play("idle_UIUSM", 0f, p3: true, () =>
 			{
 			});
 		}
@@ -130,7 +130,7 @@ public class VideoBannerUICtrl : BaseBannerUICtrl
 	public void Hide()
 	{
 		EndPlay();
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	public void OnPreview()
@@ -138,12 +138,12 @@ public class VideoBannerUICtrl : BaseBannerUICtrl
 		OnPreviewChr(m_previewCfg.HeroID);
 	}
 
-	public void OnFileGetSuccess(string _1, int _1)
+	public void OnFileGetSuccess(string p1, int p2)
 	{
-		Debug.Log("OnFileGetSuccess:" + _1 + "_" + _1);
-		if (_1 == mVideoCk.FileNameCheck)
+		Debug.Log("OnFileGetSuccess:" + p1 + "_" + p2);
+		if (p1 == mVideoCk.FileNameCheck)
 		{
-			mVideoCk.iRet = _1;
+			mVideoCk.iRet = p2;
 		}
 	}
 
@@ -205,8 +205,8 @@ public class VideoBannerUICtrl : BaseBannerUICtrl
 		return false;
 	}
 
-	public override void EnableWatch(bool _1)
+	public override void EnableWatch(bool p1)
 	{
-		m_btnWatch.SetActiveSafely(_1);
+		m_btnWatch.SetActiveSafely(p1);
 	}
 }

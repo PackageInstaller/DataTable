@@ -7,54 +7,54 @@ public class ActorBufActiveCondAttackTargetStandOnSPLandSet : ActorBufActiveCond
 {
 	private readonly GroundBufCategory _0024qh;
 
-	public ActorBufActiveCondAttackTargetStandOnSPLandSet(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1, _1: false)
+	public ActorBufActiveCondAttackTargetStandOnSPLandSet(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1, p2: false)
 	{
-		_0024qh = (GroundBufCategory)_1.CondParam2;
+		_0024qh = (GroundBufCategory)p1.CondParam2;
 	}
 
-	protected override bool _0024GkC(BattleActorGroundBuf _1)
+	protected override bool _0024elC(BattleActorGroundBuf p1)
 	{
-		return _1.Config.Categories.Contains(_0024qh);
+		return p1.Config.Categories.Contains(_0024qh);
 	}
 
-	protected override BattleActorBase _0024hkC(ActorBufBase _1)
+	protected override BattleActorBase _0024ElC(ActorBufBase p1)
 	{
-		BattleActorChar battleActorChar = _1._0024al();
-		if (battleActorChar._0024kgC().CurStage == BattleActionStage.None)
+		BattleActorChar battleActorChar = p1._0024al();
+		if (battleActorChar._0024ghC().CurStage == BattleActionStage.None)
 		{
 			return null;
 		}
-		ActorSkillBase actorSkillBase = ((battleActorChar._0024FgC() || battleActorChar._0024hgC()) ? battleActorChar._0024GgC() : null);
+		ActorSkillBase actorSkillBase = ((battleActorChar._0024BhC() || battleActorChar._0024dhC()) ? battleActorChar._0024ChC() : null);
 		if (actorSkillBase == null)
 		{
-			actorSkillBase = _1._0024el();
+			actorSkillBase = p1._0024el();
 		}
 		if (actorSkillBase == null)
 		{
 			return null;
 		}
-		BattleActorBase battleActorBase = actorSkillBase._0024XcA();
+		BattleActorBase battleActorBase = actorSkillBase._0024CCA();
 		if (battleActorBase == null)
 		{
-			if (battleActorChar != actorSkillBase._0024ysC())
+			if (battleActorChar != actorSkillBase._0024WtC())
 			{
-				return actorSkillBase._0024ysC();
+				return actorSkillBase._0024WtC();
 			}
-			List<BattleActorBase> list = actorSkillBase._0024XeA();
+			List<BattleActorBase> list = actorSkillBase._0024cEA();
 			if (list.Count != 0)
 			{
 				return list.get_Item(0);
 			}
 			return null;
 		}
-		if (battleActorChar == actorSkillBase._0024ysC())
+		if (battleActorChar == actorSkillBase._0024WtC())
 		{
 			return battleActorBase;
 		}
 		if (battleActorChar == battleActorBase)
 		{
-			return actorSkillBase._0024ysC();
+			return actorSkillBase._0024WtC();
 		}
 		return null;
 	}

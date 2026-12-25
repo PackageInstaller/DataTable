@@ -27,51 +27,51 @@ public class CharacterFiltrateSimpleUIController : UIControllerBase
 
 	public event Action EventOnSelectChange;
 
-	public static CharacterFiltrateSimpleUIController Get(GameObject _1, Action _1 = null)
+	public static CharacterFiltrateSimpleUIController Get(GameObject p1, Action p2 = null)
 	{
-		CharacterFiltrateSimpleUIController characterFiltrateSimpleUIController = GameObjectUtility.AddControllerToGameObject<CharacterFiltrateSimpleUIController>(_1);
-		characterFiltrateSimpleUIController.EventOnSelectChange = _1;
+		CharacterFiltrateSimpleUIController characterFiltrateSimpleUIController = GameObjectUtility.AddControllerToGameObject<CharacterFiltrateSimpleUIController>(p1);
+		characterFiltrateSimpleUIController.EventOnSelectChange = p2;
 		return characterFiltrateSimpleUIController;
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void PlayUIState(bool _1)
+	public void PlayUIState(bool p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close");
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close");
 	}
 
-	public void GetFilterResult(List<int> _1, List<int> _1)
+	public void GetFilterResult(List<int> p1, List<int> p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1 = new List<int>();
+			p2 = new List<int>();
 		}
-		_1.Clear();
-		for (int i = 0; i < _1.Count; i++)
+		p2.Clear();
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (m_filtrateInfo.FiltrateChar(_1.get_Item(i)))
+			if (m_filtrateInfo.FiltrateChar(p1.get_Item(i)))
 			{
-				_1.Add(_1.get_Item(i));
+				p2.Add(p1.get_Item(i));
 			}
 		}
 	}
 
-	public void SetPanelInfo(CharFiltrateInfo _1 = null, params Type[] _1)
+	public void SetPanelInfo(CharFiltrateInfo p1 = null, params Type[] p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_filtrateInfo.Copy(_1);
+			m_filtrateInfo.Copy(p1);
 		}
 		m_filtrateTypeList.Clear();
-		m_filtrateTypeList.AddRange(_1);
+		m_filtrateTypeList.AddRange(p2);
 		InitItemControllersByType(m_filtrateTypeList);
 		UpdatePanel();
 	}
@@ -83,28 +83,28 @@ public class CharacterFiltrateSimpleUIController : UIControllerBase
 		{
 			m_backButton.onClick.AddListener(() =>
 			{
-				PlayUIState(_1: false);
+				PlayUIState(p1: false);
 			});
 		}
 	}
 
-	private void OnEnumButtonClick(Type _1, int _1)
+	private void OnEnumButtonClick(Type p1, int p2)
 	{
-		if (m_filtrateInfo.IsFiltrateTypeSingleChoose(_1))
+		if (m_filtrateInfo.IsFiltrateTypeSingleChoose(p1))
 		{
-			if (!m_filtrateInfo.ContainsValue(_1, _1))
+			if (!m_filtrateInfo.ContainsValue(p1, p2))
 			{
-				m_filtrateInfo.RemoveValue(_1);
-				m_filtrateInfo.AddValue(_1, _1);
+				m_filtrateInfo.RemoveValue(p1);
+				m_filtrateInfo.AddValue(p1, p2);
 			}
 		}
-		else if (m_filtrateInfo.ContainsValue(_1, _1))
+		else if (m_filtrateInfo.ContainsValue(p1, p2))
 		{
-			m_filtrateInfo.RemoveValue(_1, _1);
+			m_filtrateInfo.RemoveValue(p1, p2);
 		}
 		else
 		{
-			m_filtrateInfo.AddValue(_1, _1);
+			m_filtrateInfo.AddValue(p1, p2);
 		}
 		UpdatePanel();
 		if (EventOnSelectChange != null)
@@ -113,9 +113,9 @@ public class CharacterFiltrateSimpleUIController : UIControllerBase
 		}
 	}
 
-	private void OnTypeClearButtonClick(Type _1)
+	private void OnTypeClearButtonClick(Type p1)
 	{
-		m_filtrateInfo.RemoveValue(_1);
+		m_filtrateInfo.RemoveValue(p1);
 		UpdatePanel();
 		if (EventOnSelectChange != null)
 		{
@@ -123,23 +123,23 @@ public class CharacterFiltrateSimpleUIController : UIControllerBase
 		}
 	}
 
-	private void InitItemControllersByType(List<Type> _1)
+	private void InitItemControllersByType(List<Type> p1)
 	{
 		m_typeItemList.Clear();
 		int num = 0;
 		foreach (GameObject child in m_filtrateTypeItemRoot.GetChildren())
 		{
-			if (num < _1.Count)
+			if (num < p1.Count)
 			{
 				CharacterFiltrateTypeItemUIController characterFiltrateTypeItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterFiltrateTypeItemUIController>(child);
-				characterFiltrateTypeItemUIController.InitItem(_1.get_Item(num));
+				characterFiltrateTypeItemUIController.InitItem(p1.get_Item(num));
 				characterFiltrateTypeItemUIController.EventOnEnumButtonClick += OnEnumButtonClick;
 				characterFiltrateTypeItemUIController.EventOnClearButtonClick += OnTypeClearButtonClick;
 				m_typeItemList.Add(characterFiltrateTypeItemUIController);
 			}
 			else
 			{
-				child.SetActiveSafely(_1: false);
+				child.SetActiveSafely(p2: false);
 			}
 			num++;
 		}

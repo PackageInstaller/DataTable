@@ -178,7 +178,7 @@ public sealed class ConfigDataHomeCharacterGiveGiftInfo : IMessage<ConfigDataHom
 		}
 	}
 
-	public string LevelRewardsDesc => ConfigDataUtils._0024MGb(LevelRewardsDescStrKey);
+	public string LevelRewardsDesc => ConfigDataUtils._0024Shb(LevelRewardsDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeCharacterGiveGiftInfo()
@@ -186,21 +186,21 @@ public sealed class ConfigDataHomeCharacterGiveGiftInfo : IMessage<ConfigDataHom
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeCharacterGiveGiftInfo(ConfigDataHomeCharacterGiveGiftInfo _1)
+	public ConfigDataHomeCharacterGiveGiftInfo(ConfigDataHomeCharacterGiveGiftInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LoveList_ = _1.LoveList_.Clone();
-		LovePercentage_ = _1.LovePercentage_;
-		DisagreeableList_ = _1.DisagreeableList_.Clone();
-		DisagreeablePercentage_ = _1.DisagreeablePercentage_;
-		LevelRewards_ = _1.LevelRewards_.Clone();
-		ExceptDailyMissionList_ = _1.ExceptDailyMissionList_.Clone();
-		EnjoyPerformance_ = _1.EnjoyPerformance_;
-		NormalPerformance_ = _1.NormalPerformance_;
-		DislikePerformance_ = _1.DislikePerformance_;
-		LevelRewardsDescStrKey_ = _1.LevelRewardsDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LoveList_ = p1.LoveList_.Clone();
+		LovePercentage_ = p1.LovePercentage_;
+		DisagreeableList_ = p1.DisagreeableList_.Clone();
+		DisagreeablePercentage_ = p1.DisagreeablePercentage_;
+		LevelRewards_ = p1.LevelRewards_.Clone();
+		ExceptDailyMissionList_ = p1.ExceptDailyMissionList_.Clone();
+		EnjoyPerformance_ = p1.EnjoyPerformance_;
+		NormalPerformance_ = p1.NormalPerformance_;
+		DislikePerformance_ = p1.DislikePerformance_;
+		LevelRewardsDescStrKey_ = p1.LevelRewardsDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -210,67 +210,67 @@ public sealed class ConfigDataHomeCharacterGiveGiftInfo : IMessage<ConfigDataHom
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeCharacterGiveGiftInfo);
+		return Equals(p1 as ConfigDataHomeCharacterGiveGiftInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeCharacterGiveGiftInfo _1)
+	public bool Equals(ConfigDataHomeCharacterGiveGiftInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!LoveList_.Equals(_1.LoveList_))
+		if (!LoveList_.Equals(p1.LoveList_))
 		{
 			return false;
 		}
-		if (LovePercentage != _1.LovePercentage)
+		if (LovePercentage != p1.LovePercentage)
 		{
 			return false;
 		}
-		if (!DisagreeableList_.Equals(_1.DisagreeableList_))
+		if (!DisagreeableList_.Equals(p1.DisagreeableList_))
 		{
 			return false;
 		}
-		if (DisagreeablePercentage != _1.DisagreeablePercentage)
+		if (DisagreeablePercentage != p1.DisagreeablePercentage)
 		{
 			return false;
 		}
-		if (!LevelRewards_.Equals(_1.LevelRewards_))
+		if (!LevelRewards_.Equals(p1.LevelRewards_))
 		{
 			return false;
 		}
-		if (!ExceptDailyMissionList_.Equals(_1.ExceptDailyMissionList_))
+		if (!ExceptDailyMissionList_.Equals(p1.ExceptDailyMissionList_))
 		{
 			return false;
 		}
-		if (EnjoyPerformance != _1.EnjoyPerformance)
+		if (EnjoyPerformance != p1.EnjoyPerformance)
 		{
 			return false;
 		}
-		if (NormalPerformance != _1.NormalPerformance)
+		if (NormalPerformance != p1.NormalPerformance)
 		{
 			return false;
 		}
-		if (DislikePerformance != _1.DislikePerformance)
+		if (DislikePerformance != p1.DislikePerformance)
 		{
 			return false;
 		}
-		if (LevelRewardsDescStrKey != _1.LevelRewardsDescStrKey)
+		if (LevelRewardsDescStrKey != p1.LevelRewardsDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -323,50 +323,50 @@ public sealed class ConfigDataHomeCharacterGiveGiftInfo : IMessage<ConfigDataHom
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		LoveList_.WriteTo(_1, _repeated_LoveList_codec);
+		LoveList_.WriteTo(p1, _repeated_LoveList_codec);
 		if (LovePercentage != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(LovePercentage);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(LovePercentage);
 		}
-		DisagreeableList_.WriteTo(_1, _repeated_DisagreeableList_codec);
+		DisagreeableList_.WriteTo(p1, _repeated_DisagreeableList_codec);
 		if (DisagreeablePercentage != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DisagreeablePercentage);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DisagreeablePercentage);
 		}
-		LevelRewards_.WriteTo(_1, _repeated_LevelRewards_codec);
-		ExceptDailyMissionList_.WriteTo(_1, _repeated_ExceptDailyMissionList_codec);
+		LevelRewards_.WriteTo(p1, _repeated_LevelRewards_codec);
+		ExceptDailyMissionList_.WriteTo(p1, _repeated_ExceptDailyMissionList_codec);
 		if (EnjoyPerformance != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(EnjoyPerformance);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(EnjoyPerformance);
 		}
 		if (NormalPerformance != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(NormalPerformance);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(NormalPerformance);
 		}
 		if (DislikePerformance != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(DislikePerformance);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(DislikePerformance);
 		}
 		if (LevelRewardsDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(LevelRewardsDescStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(LevelRewardsDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -414,20 +414,20 @@ public sealed class ConfigDataHomeCharacterGiveGiftInfo : IMessage<ConfigDataHom
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeCharacterGiveGiftInfo _1)
+	public void MergeFrom(ConfigDataHomeCharacterGiveGiftInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (LoveList_ == CommonFields.DefaultInts)
 		{
 			LoveList_ = CommonFields.TempInts;
-			LoveList_.Add(_1.LoveList_);
+			LoveList_.Add(p1.LoveList_);
 			if (LoveList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -439,16 +439,16 @@ public sealed class ConfigDataHomeCharacterGiveGiftInfo : IMessage<ConfigDataHom
 		}
 		else
 		{
-			LoveList_.Add(_1.LoveList_);
+			LoveList_.Add(p1.LoveList_);
 		}
-		if (_1.LovePercentage != 0)
+		if (p1.LovePercentage != 0)
 		{
-			LovePercentage = _1.LovePercentage;
+			LovePercentage = p1.LovePercentage;
 		}
 		if (DisagreeableList_ == CommonFields.DefaultInts)
 		{
 			DisagreeableList_ = CommonFields.TempInts;
-			DisagreeableList_.Add(_1.DisagreeableList_);
+			DisagreeableList_.Add(p1.DisagreeableList_);
 			if (DisagreeableList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -460,16 +460,16 @@ public sealed class ConfigDataHomeCharacterGiveGiftInfo : IMessage<ConfigDataHom
 		}
 		else
 		{
-			DisagreeableList_.Add(_1.DisagreeableList_);
+			DisagreeableList_.Add(p1.DisagreeableList_);
 		}
-		if (_1.DisagreeablePercentage != 0)
+		if (p1.DisagreeablePercentage != 0)
 		{
-			DisagreeablePercentage = _1.DisagreeablePercentage;
+			DisagreeablePercentage = p1.DisagreeablePercentage;
 		}
 		if (LevelRewards_ == CommonFields.DefaultHomeCharacterLevelRewardInfos)
 		{
 			LevelRewards_ = CommonFields.TempHomeCharacterLevelRewardInfos;
-			LevelRewards_.Add(_1.LevelRewards_);
+			LevelRewards_.Add(p1.LevelRewards_);
 			if (LevelRewards_.Count != 0)
 			{
 				CommonFields.TempHomeCharacterLevelRewardInfos = new RepeatedField<HomeCharacterLevelRewardInfo>();
@@ -481,12 +481,12 @@ public sealed class ConfigDataHomeCharacterGiveGiftInfo : IMessage<ConfigDataHom
 		}
 		else
 		{
-			LevelRewards_.Add(_1.LevelRewards_);
+			LevelRewards_.Add(p1.LevelRewards_);
 		}
 		if (ExceptDailyMissionList_ == CommonFields.DefaultInts)
 		{
 			ExceptDailyMissionList_ = CommonFields.TempInts;
-			ExceptDailyMissionList_.Add(_1.ExceptDailyMissionList_);
+			ExceptDailyMissionList_.Add(p1.ExceptDailyMissionList_);
 			if (ExceptDailyMissionList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -498,47 +498,47 @@ public sealed class ConfigDataHomeCharacterGiveGiftInfo : IMessage<ConfigDataHom
 		}
 		else
 		{
-			ExceptDailyMissionList_.Add(_1.ExceptDailyMissionList_);
+			ExceptDailyMissionList_.Add(p1.ExceptDailyMissionList_);
 		}
-		if (_1.EnjoyPerformance != 0)
+		if (p1.EnjoyPerformance != 0)
 		{
-			EnjoyPerformance = _1.EnjoyPerformance;
+			EnjoyPerformance = p1.EnjoyPerformance;
 		}
-		if (_1.NormalPerformance != 0)
+		if (p1.NormalPerformance != 0)
 		{
-			NormalPerformance = _1.NormalPerformance;
+			NormalPerformance = p1.NormalPerformance;
 		}
-		if (_1.DislikePerformance != 0)
+		if (p1.DislikePerformance != 0)
 		{
-			DislikePerformance = _1.DislikePerformance;
+			DislikePerformance = p1.DislikePerformance;
 		}
-		if (_1.LevelRewardsDescStrKey.Length != 0)
+		if (p1.LevelRewardsDescStrKey.Length != 0)
 		{
-			LevelRewardsDescStrKey = _1.LevelRewardsDescStrKey;
+			LevelRewardsDescStrKey = p1.LevelRewardsDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (LoveList_ == CommonFields.DefaultInts)
 				{
 					LoveList_ = CommonFields.TempInts;
-					LoveList_.AddEntriesFrom(_1, _repeated_LoveList_codec);
+					LoveList_.AddEntriesFrom(p1, _repeated_LoveList_codec);
 					if (LoveList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -550,18 +550,18 @@ public sealed class ConfigDataHomeCharacterGiveGiftInfo : IMessage<ConfigDataHom
 				}
 				else
 				{
-					LoveList_.AddEntriesFrom(_1, _repeated_LoveList_codec);
+					LoveList_.AddEntriesFrom(p1, _repeated_LoveList_codec);
 				}
 				break;
 			case 32u:
-				LovePercentage = _1.ReadInt32();
+				LovePercentage = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (DisagreeableList_ == CommonFields.DefaultInts)
 				{
 					DisagreeableList_ = CommonFields.TempInts;
-					DisagreeableList_.AddEntriesFrom(_1, _repeated_DisagreeableList_codec);
+					DisagreeableList_.AddEntriesFrom(p1, _repeated_DisagreeableList_codec);
 					if (DisagreeableList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -573,17 +573,17 @@ public sealed class ConfigDataHomeCharacterGiveGiftInfo : IMessage<ConfigDataHom
 				}
 				else
 				{
-					DisagreeableList_.AddEntriesFrom(_1, _repeated_DisagreeableList_codec);
+					DisagreeableList_.AddEntriesFrom(p1, _repeated_DisagreeableList_codec);
 				}
 				break;
 			case 48u:
-				DisagreeablePercentage = _1.ReadInt32();
+				DisagreeablePercentage = p1.ReadInt32();
 				break;
 			case 58u:
 				if (LevelRewards_ == CommonFields.DefaultHomeCharacterLevelRewardInfos)
 				{
 					LevelRewards_ = CommonFields.TempHomeCharacterLevelRewardInfos;
-					LevelRewards_.AddEntriesFrom(_1, _repeated_LevelRewards_codec);
+					LevelRewards_.AddEntriesFrom(p1, _repeated_LevelRewards_codec);
 					if (LevelRewards_.Count != 0)
 					{
 						CommonFields.TempHomeCharacterLevelRewardInfos = new RepeatedField<HomeCharacterLevelRewardInfo>();
@@ -595,7 +595,7 @@ public sealed class ConfigDataHomeCharacterGiveGiftInfo : IMessage<ConfigDataHom
 				}
 				else
 				{
-					LevelRewards_.AddEntriesFrom(_1, _repeated_LevelRewards_codec);
+					LevelRewards_.AddEntriesFrom(p1, _repeated_LevelRewards_codec);
 				}
 				break;
 			case 64u:
@@ -603,7 +603,7 @@ public sealed class ConfigDataHomeCharacterGiveGiftInfo : IMessage<ConfigDataHom
 				if (ExceptDailyMissionList_ == CommonFields.DefaultInts)
 				{
 					ExceptDailyMissionList_ = CommonFields.TempInts;
-					ExceptDailyMissionList_.AddEntriesFrom(_1, _repeated_ExceptDailyMissionList_codec);
+					ExceptDailyMissionList_.AddEntriesFrom(p1, _repeated_ExceptDailyMissionList_codec);
 					if (ExceptDailyMissionList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -615,20 +615,20 @@ public sealed class ConfigDataHomeCharacterGiveGiftInfo : IMessage<ConfigDataHom
 				}
 				else
 				{
-					ExceptDailyMissionList_.AddEntriesFrom(_1, _repeated_ExceptDailyMissionList_codec);
+					ExceptDailyMissionList_.AddEntriesFrom(p1, _repeated_ExceptDailyMissionList_codec);
 				}
 				break;
 			case 72u:
-				EnjoyPerformance = _1.ReadInt32();
+				EnjoyPerformance = p1.ReadInt32();
 				break;
 			case 80u:
-				NormalPerformance = _1.ReadInt32();
+				NormalPerformance = p1.ReadInt32();
 				break;
 			case 88u:
-				DislikePerformance = _1.ReadInt32();
+				DislikePerformance = p1.ReadInt32();
 				break;
 			case 98u:
-				LevelRewardsDescStrKey = string.Intern(_1.ReadString());
+				LevelRewardsDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -58,41 +58,41 @@ public class XuanYuanWayPointSelectUIController : UIControllerBase
 		m_detailInitLocalPos = m_detail.localPosition;
 	}
 
-	public void UpdateView(ClimbTowerWayPointInitInfo _1, Vector3 _1, Vector2 _1, Action<UIControllerBase> _1)
+	public void UpdateView(ClimbTowerWayPointInitInfo p1, Vector3 p2, Vector2 p3, Action<UIControllerBase> p4)
 	{
 		m_stateCtrl.SetToUIStateExtra("Show");
-		WaypointInfo = _1;
-		Vector3 vector = m_detail.parent.worldToLocalMatrix.MultiplyPoint3x4(_1);
-		m_detail.localPosition = new Vector3(vector.x + _1.x, m_detailInitLocalPos.y + _1.y, m_detailInitLocalPos.z);
-		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ((_1 != null) ? ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(_1.InitEventId) : null);
-		ConfigDataClimbTowerWayPointInfo configDataClimbTowerWayPointInfo = ((_1 != null) ? ConfigDataLoader.Instance.GetConfigDataClimbTowerWayPointInfo(_1.WayPointId) : null);
+		WaypointInfo = p1;
+		Vector3 vector = m_detail.parent.worldToLocalMatrix.MultiplyPoint3x4(p2);
+		m_detail.localPosition = new Vector3(vector.x + p3.x, m_detailInitLocalPos.y + p3.y, m_detailInitLocalPos.z);
+		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ((p1 != null) ? ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(p1.InitEventId) : null);
+		ConfigDataClimbTowerWayPointInfo configDataClimbTowerWayPointInfo = ((p1 != null) ? ConfigDataLoader.Instance.GetConfigDataClimbTowerWayPointInfo(p1.WayPointId) : null);
 		if (configDataClimbTowerEventInfo != null && configDataClimbTowerWayPointInfo != null)
 		{
 			ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo2 = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(configDataClimbTowerEventInfo.HardMysteryShow);
-			ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo3 = (XuanYuanSwordTowerClimbData.Instance.NeedHideEventDesc(_1.InitEventId) ? configDataClimbTowerEventInfo2 : configDataClimbTowerEventInfo);
+			ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo3 = (XuanYuanSwordTowerClimbData.Instance.NeedHideEventDesc(p1.InitEventId) ? configDataClimbTowerEventInfo2 : configDataClimbTowerEventInfo);
 			m_eventScrollrect.verticalNormalizedPosition = 1f;
 			m_energyObj.SetActiveSafely(configDataClimbTowerWayPointInfo.Energy > 0);
 			m_energyTxt.text = configDataClimbTowerWayPointInfo.Energy.ToString();
 			m_eventIcon.sprite = AssetUtility.GetSprite(configDataClimbTowerEventInfo3.PopIcon);
-			m_eventName.text = ConfigDataUtils._0024MGb(configDataClimbTowerEventInfo3.WayPointTitleStrKey);
-			m_eventGoBtnClick = _1;
-			string text = ConfigDataUtils._0024MGb(configDataClimbTowerEventInfo3.WayPointTextStrKey);
-			SetDescText(text, _1, configDataClimbTowerEventInfo);
+			m_eventName.text = ConfigDataUtils._0024Shb(configDataClimbTowerEventInfo3.WayPointTitleStrKey);
+			m_eventGoBtnClick = p4;
+			string p5 = ConfigDataUtils._0024Shb(configDataClimbTowerEventInfo3.WayPointTextStrKey);
+			SetDescText(p5, p1, configDataClimbTowerEventInfo);
 		}
 	}
 
-	private void SetDescText(string _1, ClimbTowerWayPointInitInfo _1, ConfigDataClimbTowerEventInfo _1)
+	private void SetDescText(string p1, ClimbTowerWayPointInitInfo p2, ConfigDataClimbTowerEventInfo p3)
 	{
 		if (XuanYuanSwordTowerEvents.m_showDebugInfo > 0)
 		{
-			string text = _1.EventType.ToString();
+			string text = p3.EventType.ToString();
 			text = text.Substring(text.IndexOf("_") + 1);
-			string arg = $"<size=26><color=#BD2B2CFF>路点={_1.WayPointId},事件={_1.ID},{text}</color></size>";
-			m_eventDesc.text = $"{_1}{Environment.NewLine}{arg}";
+			string arg = $"<size=26><color=#BD2B2CFF>路点={p2.WayPointId},事件={p3.ID},{text}</color></size>";
+			m_eventDesc.text = $"{p1}{Environment.NewLine}{arg}";
 		}
 		else
 		{
-			m_eventDesc.text = _1;
+			m_eventDesc.text = p1;
 		}
 	}
 

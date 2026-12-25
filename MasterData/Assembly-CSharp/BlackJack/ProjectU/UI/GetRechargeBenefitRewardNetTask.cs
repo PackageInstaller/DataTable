@@ -13,9 +13,9 @@ public class GetRechargeBenefitRewardNetTask : NetWorkTaskBase
 
 	public string m_zilongError { get; private set; }
 
-	public GetRechargeBenefitRewardNetTask(ulong _1)
+	public GetRechargeBenefitRewardNetTask(ulong p1)
 	{
-		m_instanceId = _1;
+		m_instanceId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -46,11 +46,11 @@ public class GetRechargeBenefitRewardNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnTurntableOperationalActivityLotteryAck(int _1, string _1, List<BagItem> _1)
+	private void OnTurntableOperationalActivityLotteryAck(int p1, string p2, List<BagItem> p3)
 	{
-		m_zilongError = _1;
-		m_rewardList = _1;
-		Result = _1;
+		m_zilongError = p2;
+		m_rewardList = p3;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

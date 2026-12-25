@@ -6,11 +6,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerBasicCtx : IGamePlayerBasicCtxBase
 {
-	void _0024LTd(int _1);
+	void _0024NUd(int p1);
 
-	void _0024lTd(string _1, bool _1);
+	void _0024nUd(string p1, bool p2);
 
-	void _0024mTd(int _1, int _1, DateTime _1, bool _1);
+	void _0024oUd(int p1, int p2, DateTime p3, bool p4);
 
-	void _0024MTd(CurrencyType _1, long _1);
+	void _0024OUd(CurrencyType p1, long p2);
 }

@@ -10,7 +10,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask).Name)
+public class FlopGameEntryUITask(string p1) : UITask(typeof(FlopGameEntryUITask).Name)
 {
 	private enum PipeLineStateMaskType
 	{
@@ -56,31 +56,31 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FlopGameEntryUITask StartUITask(UIIntent _1, Action _1 = null, int _1 = 0)
+	public static FlopGameEntryUITask StartUITask(UIIntent p1, Action p2 = null, int p3 = 0)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FlopGameEntryUITask).Name);
-		uIIntentReturnable.SetParam("ConfId", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as FlopGameEntryUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FlopGameEntryUITask).Name);
+		uIIntentReturnable.SetParam("ConfId", p3);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p2) as FlopGameEntryUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -104,27 +104,27 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 			m_mainCtrl.SetButtonClickListener("m_tuJianButton", OnTuJianCb);
 			m_mainCtrl.SetButtonClickListener("m_qianJiXiaButton", OnTianFuShuBtnCliked);
 			m_mainCtrl.SetButtonClickListener("m_shopButton", OnStoreCb);
-			m_mainCtrl.SetButtonClickListener("m_buttonBlue", delegate
+			m_mainCtrl.SetButtonClickListener("m_buttonBlue", (UIControllerBase p1) =>
 			{
 				OnSelectConf(1);
 			});
-			m_mainCtrl.SetButtonClickListener("m_buttonOrange", delegate
+			m_mainCtrl.SetButtonClickListener("m_buttonOrange", (UIControllerBase p1) =>
 			{
 				OnSelectConf(2);
 			});
 			m_mainCtrl.EventOnReward += OnWeekRewardCb;
 		}
-		m_playerContext.GamePlayer._0024lod(OnRegUpdateView);
+		m_playerContext.GamePlayer._0024npd(OnRegUpdateView);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		m_mainCtrl.EventOnReward -= OnWeekRewardCb;
-		m_playerContext.GamePlayer._0024Lod(OnRegUpdateView);
+		m_playerContext.GamePlayer._0024Npd(OnRegUpdateView);
 		base.ClearAllContextAndRes();
 	}
 
-	private void OnRegUpdateView(int _1, int _1)
+	private void OnRegUpdateView(int p1, int p2)
 	{
 		if (State == TaskState.Running)
 		{
@@ -154,7 +154,7 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.InitPanel("Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_Wlzm/ui_Wlzm1_Graphic_Prefab.prefab", "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_Wlzm/ui_Wlzm2_Graphic_Prefab.prefab", "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_Wlzm1/ui_Wlzm1_Graphic_Prefab.prefab", "Assets/GameProject/RuntimeAssets/Spine/UIspine/ui_Wlzm1/ui_Wlzm2_Graphic_Prefab.prefab");
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			flag = true;
 		}
 		if (flag || IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.TabItemChange))
@@ -166,30 +166,30 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 		FlopGameUtils.UpdateRedPoint();
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		if (!m_canGameStart)
 		{
 			m_mainCtrl.PlayCloseAni(null, m_curSelConfId);
 		}
 		m_curSelConfId = 0;
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnEnterGame(UIControllerBase _1)
+	private void OnEnterGame(UIControllerBase p1)
 	{
-		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024pCD() != null && GameStaticVar.gamePlayer._0024pCD().GameConfId == m_curSelConfId)
+		int p2 = 0;
+		if (GameStaticVar.gamePlayer._0024rDD() != null && GameStaticVar.gamePlayer._0024rDD().GameConfId == m_curSelConfId)
 		{
 			EnterGame();
 		}
-		else if (!GameStaticVar.gamePlayer._0024ace(m_curSelConfId, FlopGameFaBaoSelUITask.GetConfIds(), out _2))
+		else if (!GameStaticVar.gamePlayer._0024cde(m_curSelConfId, FlopGameFaBaoSelUITask.GetConfIds(), out p2))
 		{
-			WorldMapUtil.HanleEnterLevelError(_2);
+			WorldMapUtil.HanleEnterLevelError(p2);
 		}
 		else
 		{
@@ -199,7 +199,7 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 
 	private void EnterGame()
 	{
-		if (m_curSelConfId == 1 || GameStaticVar.gamePlayer._0024pCD() != null)
+		if (m_curSelConfId == 1 || GameStaticVar.gamePlayer._0024rDD() != null)
 		{
 			FlopGameUITask.CheckStartUITask(m_curSelConfId, new List<int>(), m_currIntent, Pause);
 		}
@@ -209,11 +209,11 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 		}
 	}
 
-	private void OnAchCb(UIControllerBase _1)
+	private void OnAchCb(UIControllerBase p1)
 	{
 	}
 
-	private void OnBaoKuCb(UIControllerBase _1)
+	private void OnBaoKuCb(UIControllerBase p1)
 	{
 		if (m_curSelConfId == 1)
 		{
@@ -221,48 +221,48 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 			Pause();
 			return;
 		}
-		int num = 0;
+		int p2 = 0;
 		int unlockFlopGameVersion = FlopGameUtils.GetUnlockFlopGameVersion();
 		ConfigDataTearlessGateCollectionBasicInfo configDataTearlessGateCollectionBasicInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateCollectionBasicInfo(1);
 		if (configDataTearlessGateCollectionBasicInfo != null)
 		{
 			for (int i = 0; i < configDataTearlessGateCollectionBasicInfo.GroupList.Count; i++)
 			{
-				int num2 = configDataTearlessGateCollectionBasicInfo.GroupList.get_Item(i);
-				if (num2 / 100 == unlockFlopGameVersion)
+				int num = configDataTearlessGateCollectionBasicInfo.GroupList.get_Item(i);
+				if (num / 100 == unlockFlopGameVersion)
 				{
-					num = num2;
+					p2 = num;
 					break;
 				}
 			}
 		}
-		FlopGameCollectionUITask.StartTask(m_currIntent, 0, num);
+		FlopGameCollectionUITask.StartTask(m_currIntent, 0, p2);
 		Pause();
 	}
 
-	private void OnTuJianCb(UIControllerBase _1)
+	private void OnTuJianCb(UIControllerBase p1)
 	{
 		if (m_curSelConfId == 1)
 		{
 			FlopGameTreasureHandbookUITask.StartTask(m_currIntent);
 			return;
 		}
-		int num = 0;
+		int p2 = 0;
 		int unlockFlopGameVersion = FlopGameUtils.GetUnlockFlopGameVersion();
 		foreach (KeyValuePair<int, ConfigDataTearlessGateHandbookChapterInfo> item in ConfigDataLoader.Instance.GetAllConfigDataTearlessGateHandbookChapterInfo())
 		{
 			if (item.Key % 10 == unlockFlopGameVersion)
 			{
-				num = item.Key;
+				p2 = item.Key;
 				break;
 			}
 		}
-		FlopGameTreasureHandbookUITask.StartTask(m_currIntent, 0, num);
+		FlopGameTreasureHandbookUITask.StartTask(m_currIntent, 0, p2);
 	}
 
-	private void OnTianFuShuBtnCliked(UIControllerBase _1)
+	private void OnTianFuShuBtnCliked(UIControllerBase p1)
 	{
-		if (!FlopGameTalentTreeHelper.CheckOpen(_1: true))
+		if (!FlopGameTalentTreeHelper.CheckOpen(p1: true))
 		{
 			return;
 		}
@@ -281,12 +281,12 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 		}
 	}
 
-	private void OnMissionBtnClicked(UIControllerBase _1)
+	private void OnMissionBtnClicked(UIControllerBase p1)
 	{
 		FlopGameMissionUITask.StartUITask(m_currIntent);
 	}
 
-	private void OnStoreCb(UIControllerBase _1)
+	private void OnStoreCb(UIControllerBase p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
@@ -299,16 +299,16 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 		});
 	}
 
-	private void OnWeekRewardCb(ConfigDataTearlessGateWeeklyRewardRuleInfo _1)
+	private void OnWeekRewardCb(ConfigDataTearlessGateWeeklyRewardRuleInfo p1)
 	{
-		if (GameStaticVar.gamePlayer._0024Ece() < _1.MinScore)
+		if (GameStaticVar.gamePlayer._0024Gde() < p1.MinScore)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(_1.RewardId, out var _2);
-			PreviewRewardUITask.StartUITask(null, _2);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(p1.RewardId, out var p2);
+			PreviewRewardUITask.StartUITask(null, p2);
 		}
-		else if (!GameStaticVar.gamePlayer._0024QCD().Contains(_1.ID))
+		else if (!GameStaticVar.gamePlayer._0024SDD().Contains(p1.ID))
 		{
-			StartRewardTask(_1);
+			StartRewardTask(p1);
 		}
 		else
 		{
@@ -316,9 +316,9 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 		}
 	}
 
-	private void StartRewardTask(ConfigDataTearlessGateWeeklyRewardRuleInfo _1)
+	private void StartRewardTask(ConfigDataTearlessGateWeeklyRewardRuleInfo p1)
 	{
-		TearlessGateGetRewardNetTask tearlessGateGetRewardNetTask = new TearlessGateGetRewardNetTask(_1.ID);
+		TearlessGateGetRewardNetTask tearlessGateGetRewardNetTask = new TearlessGateGetRewardNetTask(p1.ID);
 		tearlessGateGetRewardNetTask.EventOnStop += (Task task) =>
 		{
 			TearlessGateGetRewardNetTask tearlessGateGetRewardNetTask2 = task as TearlessGateGetRewardNetTask;
@@ -335,28 +335,28 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 		tearlessGateGetRewardNetTask.Start();
 	}
 
-	private void OnSelectConf(int _1)
+	private void OnSelectConf(int p1)
 	{
-		if (m_curSelConfId != _1)
+		if (m_curSelConfId != p1)
 		{
-			m_curSelConfId = _1;
+			m_curSelConfId = p1;
 			EnablePipelineStateMask(PipeLineStateMaskType.TabItemChange);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom && m_curSelConfId == 0)
+		if (p1 is UIIntentCustom uIIntentCustom && m_curSelConfId == 0)
 		{
 			int structParam = uIIntentCustom.GetStructParam<int>("ConfId");
 			if (structParam != 0)
 			{
 				m_curSelConfId = structParam;
 			}
-			else if (GameStaticVar.gamePlayer._0024pCD() != null)
+			else if (GameStaticVar.gamePlayer._0024rDD() != null)
 			{
-				m_curSelConfId = GameStaticVar.gamePlayer._0024pCD().GameConfId;
+				m_curSelConfId = GameStaticVar.gamePlayer._0024rDD().GameConfId;
 			}
 			else
 			{
@@ -371,13 +371,13 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_BenXing");
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 }

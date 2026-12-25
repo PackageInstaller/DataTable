@@ -4,7 +4,7 @@ namespace TcpServer;
 
 public interface ProtoFilter
 {
-	void input(byte[] _1);
+	void input(byte[] p1);
 
 	List<string> swap_msgs();
 }

@@ -8,12 +8,12 @@ public class EnumableGameEvent : GameEventDefault
 {
 	public readonly List<int> m_param = new List<int>();
 
-	public EnumableGameEvent(GameEventIdDefine _1, int _1 = 0, int _1 = 0, int _1 = 0, int _1 = 0, int _1 = 0, int _1 = 0, List<int> _1 = null)
-		: base(_1, _1, _1, _1, _1, _1, _1)
+	public EnumableGameEvent(GameEventIdDefine p1, int p2 = 0, int p3 = 0, int p4 = 0, int p5 = 0, int p6 = 0, int p7 = 0, List<int> p8 = null)
+		: base(p1, p2, p3, p4, p5, p6, p7)
 	{
-		if (_1 != null)
+		if (p8 != null)
 		{
-			m_param.AddRange(_1);
+			m_param.AddRange(p8);
 		}
 	}
 }

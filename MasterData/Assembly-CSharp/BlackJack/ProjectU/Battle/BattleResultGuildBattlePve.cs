@@ -20,8 +20,8 @@ public class BattleResultGuildBattlePve : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_libraryId = GameStaticVar.gamePlayer._0024IJd(0);
-		m_teamIndex = GameStaticVar.gamePlayer._0024IJd(1);
+		m_libraryId = GameStaticVar.gamePlayer._0024KKd(0);
+		m_teamIndex = GameStaticVar.gamePlayer._0024KKd(1);
 	}
 
 	protected override bool IsLevelCompleted()
@@ -42,9 +42,9 @@ public class BattleResultGuildBattlePve : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		GuildBattlePveStartNetTask guildBattlePveStartNetTask = _1 as GuildBattlePveStartNetTask;
+		GuildBattlePveStartNetTask guildBattlePveStartNetTask = p1 as GuildBattlePveStartNetTask;
 		HandleRestartBattleNetTask(guildBattlePveStartNetTask.IsNetworkError, guildBattlePveStartNetTask.Result);
 	}
 }

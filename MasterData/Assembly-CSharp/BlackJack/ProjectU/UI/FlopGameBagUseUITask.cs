@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FlopGameBagUseUITask(string _1) : UITask(typeof(FlopGameBagUseUITask).Name)
+public class FlopGameBagUseUITask(string p1) : UITask(typeof(FlopGameBagUseUITask).Name)
 {
 	private BagItem m_item;
 
@@ -39,23 +39,23 @@ public class FlopGameBagUseUITask(string _1) : UITask(typeof(FlopGameBagUseUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FlopGameBagUseUITask StartUITask(BagItem _1, UIIntent _1)
+	public static FlopGameBagUseUITask StartUITask(BagItem p1, UIIntent p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FlopGameBagUseUITask).Name);
-		uIIntentReturnable.SetParam(s_paramKey_BagType, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(FlopGameBagUseUITask).Name);
+		uIIntentReturnable.SetParam(s_paramKey_BagType, p1);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as FlopGameBagUseUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -95,7 +95,7 @@ public class FlopGameBagUseUITask(string _1) : UITask(typeof(FlopGameBagUseUITas
 		}
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		Stop();
 		if (UIUtility.FindUITaskWithType(typeof(FlopGameUITask)) is FlopGameUITask flopGameUITask)
@@ -104,21 +104,21 @@ public class FlopGameBagUseUITask(string _1) : UITask(typeof(FlopGameBagUseUITas
 		}
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
 		if (UIUtility.FindUITaskWithType(typeof(FlopGameUITask)) is FlopGameUITask flopGameUITask)
 		{
 			flopGameUITask.CancelItemUseStatus();
 		}
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_item = uIIntentCustom.GetClassParam<BagItem>(s_paramKey_BagType);
 		}

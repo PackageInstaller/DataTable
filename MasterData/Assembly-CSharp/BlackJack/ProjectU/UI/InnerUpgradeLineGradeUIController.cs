@@ -35,34 +35,34 @@ public class InnerUpgradeLineGradeUIController : MonoBehaviour
 		{
 			if (null != commonUIStateController)
 			{
-				commonUIStateController.SetToUIStateExtra("Normal", false, false);
+				commonUIStateController.SetToUIStateExtra("Normal", p2: false, p3: false);
 			}
 		}
 	}
 
-	public void OpenUnitInfo(int _1, ConfigDataInnerPowerUnitInfo _1)
+	public void OpenUnitInfo(int p1, ConfigDataInnerPowerUnitInfo p2)
 	{
-		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_1);
-		if (_1 == null || configDataInnerPowerInfo == null)
+		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(p1);
+		if (p2 == null || configDataInnerPowerInfo == null)
 		{
 			return;
 		}
 		int num = -1;
 		for (int i = 1; i < m_grades.Length; i++)
 		{
-			if (m_grades[i - 1] <= _1.NeedCharLevel && _1.NeedCharLevel < m_grades[i])
+			if (m_grades[i - 1] <= p2.NeedCharLevel && p2.NeedCharLevel < m_grades[i])
 			{
 				num = i - 1;
 				break;
 			}
 		}
-		if (_1 == configDataInnerPowerInfo.AwakenUnit)
+		if (p2 == configDataInnerPowerInfo.AwakenUnit)
 		{
 			num = m_gradeStateCtrls.Length - 1;
 		}
 		if (num >= 0 && num < m_gradeStateCtrls.Length)
 		{
-			m_gradeStateCtrls[num].SetToUIStateExtra("Selected", false, false);
+			m_gradeStateCtrls[num].SetToUIStateExtra("Selected", p2: false, p3: false);
 		}
 	}
 }

@@ -14,25 +14,25 @@ public class TestPostEffect : MonoBehaviour
 	{
 	}
 
-	private void ChangeValue(float _1)
+	private void ChangeValue(float p1)
 	{
 		foreach (PostProcessEffectSettings setting in mVolume.profile.settings)
 		{
 			if (setting is Bloom)
 			{
-				(setting as Bloom).intensity.Override(_1);
+				(setting as Bloom).intensity.Override(p1);
 				break;
 			}
 		}
 	}
 
-	private void ToggleValue(bool _1)
+	private void ToggleValue(bool p1)
 	{
 		foreach (PostProcessEffectSettings setting in mVolume.profile.settings)
 		{
 			if (setting is Bloom)
 			{
-				setting.enabled.Override(_1);
+				setting.enabled.Override(p1);
 				break;
 			}
 		}
@@ -46,7 +46,7 @@ public class TestPostEffect : MonoBehaviour
 		}
 		if (GUI.Button(new Rect(300f, 350f, 100f, 40f), "222"))
 		{
-			ToggleValue(_1: false);
+			ToggleValue(p1: false);
 		}
 	}
 }

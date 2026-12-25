@@ -63,59 +63,59 @@ public class HuanShouHangUpResourceItemUIController : UIControllerBase
 		m_button2.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_resourcePointId = _1;
-		m_isLock = !GameStaticVar.gamePlayer._0024Wde(m_resourcePointId);
-		m_isMax = GameStaticVar.gamePlayer._0024kAD(m_resourcePointId);
-		bool flag = GameStaticVar.gamePlayer._0024Dde(m_resourcePointId) > 0;
+		m_resourcePointId = p1;
+		m_isLock = !GameStaticVar.gamePlayer._0024fEe(m_resourcePointId);
+		m_isMax = GameStaticVar.gamePlayer._0024mBD(m_resourcePointId);
+		bool flag = GameStaticVar.gamePlayer._0024mee(m_resourcePointId) > 0;
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p2;
 		if (m_isLock)
 		{
-			text = "Lock";
+			p2 = "Lock";
 		}
 		else if (m_isMax)
 		{
-			text = "Full";
+			p2 = "Full";
 		}
 		else
 		{
-			text = (flag ? "Get" : "Load");
+			p2 = (flag ? "Get" : "Load");
 		}
-		stateCtrl.SetToUIStateExtra(text);
-		ConfigDataSBSectHuanShouResourcePointInfo configDataSBSectHuanShouResourcePointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouResourcePointInfo(_1);
+		stateCtrl.SetToUIStateExtra(p2);
+		ConfigDataSBSectHuanShouResourcePointInfo configDataSBSectHuanShouResourcePointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouResourcePointInfo(p1);
 		if (m_isLock)
 		{
 			ConfigDataSBSectReputationInfo configDataSBSectReputationInfo = SBSectHomeUIUtil.LevelToReputationCnf(configDataSBSectHuanShouResourcePointInfo.UnlockSectLevel);
-			m_lockTipText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouResourcePointLockTip), configDataSBSectReputationInfo.Name + "·" + configDataSBSectReputationInfo.LevelName);
+			m_lockTipText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_HuanShouResourcePointLockTip), configDataSBSectReputationInfo.Name + "·" + configDataSBSectReputationInfo.LevelName);
 			return;
 		}
 		UpdateTime();
-		TimeSpan timeSpan = new TimeSpan(0, 0, configDataSBSectHuanShouResourcePointInfo.MaxStoreAmount * ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouResourceProduceSeconds));
+		TimeSpan timeSpan = new TimeSpan(0, 0, configDataSBSectHuanShouResourcePointInfo.MaxStoreAmount * ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SBSectHuanShouResourceProduceSeconds));
 		m_maxTimeText.text = $"{timeSpan.Hours + timeSpan.Days * 24:D2}:{timeSpan.Minutes:D2}:{timeSpan.Seconds:D2}";
 		if (m_iconStateCtrl != null)
 		{
-			float num = 100f * (float)GameStaticVar.gamePlayer._0024Dde(m_resourcePointId) / (float)configDataSBSectHuanShouResourcePointInfo.MaxStoreAmount;
+			float num = 100f * (float)GameStaticVar.gamePlayer._0024mee(m_resourcePointId) / (float)configDataSBSectHuanShouResourcePointInfo.MaxStoreAmount;
 			CommonUIStateController iconStateCtrl = m_iconStateCtrl;
-			string text2;
+			string p3;
 			if (num >= 75f)
 			{
-				text2 = "100";
+				p3 = "100";
 			}
 			else if (num >= 50f)
 			{
-				text2 = "75";
+				p3 = "75";
 			}
 			else if (num >= 25f)
 			{
-				text2 = "50";
+				p3 = "50";
 			}
 			else
 			{
-				text2 = ((num > 0.0001f) ? "25" : "0");
+				p3 = ((num > 0.0001f) ? "25" : "0");
 			}
-			iconStateCtrl.SetToUIStateExtra(text2);
+			iconStateCtrl.SetToUIStateExtra(p3);
 		}
 	}
 
@@ -126,7 +126,7 @@ public class HuanShouHangUpResourceItemUIController : UIControllerBase
 		{
 			m_nextRefreshCount = 1f;
 			UpdateTime();
-			if ((m_isLock && GameStaticVar.gamePlayer._0024Wde(m_resourcePointId)) || (!m_isMax && GameStaticVar.gamePlayer._0024kAD(m_resourcePointId)))
+			if ((m_isLock && GameStaticVar.gamePlayer._0024fEe(m_resourcePointId)) || (!m_isMax && GameStaticVar.gamePlayer._0024mBD(m_resourcePointId)))
 			{
 				UpdateItem(m_resourcePointId);
 			}
@@ -135,7 +135,7 @@ public class HuanShouHangUpResourceItemUIController : UIControllerBase
 
 	private void UpdateTime()
 	{
-		int num = GameStaticVar.gamePlayer._0024JAD(m_resourcePointId);
+		int num = GameStaticVar.gamePlayer._0024LBD(m_resourcePointId);
 		if (m_nextTimeText.gameObject.activeSelf)
 		{
 			TimeSpan timeSpan = new TimeSpan(0, 0, num);
@@ -144,10 +144,10 @@ public class HuanShouHangUpResourceItemUIController : UIControllerBase
 		if (m_leftTimeText.gameObject.activeSelf)
 		{
 			ConfigDataSBSectHuanShouResourcePointInfo configDataSBSectHuanShouResourcePointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouResourcePointInfo(m_resourcePointId);
-			int num2 = GameStaticVar.gamePlayer._0024Dde(m_resourcePointId);
-			int seconds = num + Mathf.Max(0, configDataSBSectHuanShouResourcePointInfo.MaxStoreAmount - 1 - num2) * ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouResourceProduceSeconds);
+			int num2 = GameStaticVar.gamePlayer._0024mee(m_resourcePointId);
+			int seconds = num + Mathf.Max(0, configDataSBSectHuanShouResourcePointInfo.MaxStoreAmount - 1 - num2) * ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SBSectHuanShouResourceProduceSeconds);
 			TimeSpan timeSpan2 = new TimeSpan(0, 0, seconds);
-			m_leftTimeText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouResourcePointMaxTip), timeSpan2.Hours + timeSpan2.Days * 24, timeSpan2.Minutes, timeSpan2.Seconds);
+			m_leftTimeText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_HuanShouResourcePointMaxTip), timeSpan2.Hours + timeSpan2.Days * 24, timeSpan2.Minutes, timeSpan2.Seconds);
 			m_processImage.fillAmount = 1f * (float)num2 / (float)configDataSBSectHuanShouResourcePointInfo.MaxStoreAmount;
 		}
 	}

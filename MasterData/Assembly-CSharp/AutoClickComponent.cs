@@ -46,44 +46,44 @@ public class AutoClickComponent : MonoBehaviour
 		}
 	}
 
-	protected static RaycastResult FindFirstRaycast(List<RaycastResult> _1)
+	protected static RaycastResult FindFirstRaycast(List<RaycastResult> p1)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (!(_1.get_Item(i).gameObject == null))
+			if (!(p1.get_Item(i).gameObject == null))
 			{
-				return _1.get_Item(i);
+				return p1.get_Item(i);
 			}
 		}
 		return default;
 	}
 
-	public static void Click(GameObject _1, PointerEventData _1)
+	public static void Click(GameObject p1, PointerEventData p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		bool _2 = false;
-		bool _3 = false;
-		bool _4 = false;
-		bool _5 = false;
-		Transform parent = _1.transform;
+		bool p3 = false;
+		bool p4 = false;
+		bool p5 = false;
+		bool p6 = false;
+		Transform parent = p1.transform;
 		while (parent != null)
 		{
-			HandleEvent(ref _2, parent, _1, (IPointerEnterHandler pointerEnterHandler, PointerEventData eventData) =>
+			HandleEvent(ref p3, parent, p2, (IPointerEnterHandler pointerEnterHandler, PointerEventData eventData) =>
 			{
 				pointerEnterHandler.OnPointerEnter(eventData);
 			});
-			HandleEvent(ref _3, parent, _1, (IPointerDownHandler pointerDownHandler, PointerEventData eventData) =>
+			HandleEvent(ref p4, parent, p2, (IPointerDownHandler pointerDownHandler, PointerEventData eventData) =>
 			{
 				pointerDownHandler.OnPointerDown(eventData);
 			});
-			HandleEvent(ref _4, parent, _1, (IPointerUpHandler pointerUpHandler, PointerEventData eventData) =>
+			HandleEvent(ref p5, parent, p2, (IPointerUpHandler pointerUpHandler, PointerEventData eventData) =>
 			{
 				pointerUpHandler.OnPointerUp(eventData);
 			});
-			HandleEvent(ref _5, parent, _1, (IPointerClickHandler pointerClickHandler, PointerEventData eventData) =>
+			HandleEvent(ref p6, parent, p2, (IPointerClickHandler pointerClickHandler, PointerEventData eventData) =>
 			{
 				pointerClickHandler.OnPointerClick(eventData);
 			});
@@ -91,15 +91,15 @@ public class AutoClickComponent : MonoBehaviour
 		}
 	}
 
-	private static void HandleEvent<T>(ref bool _1, Transform _1, PointerEventData _1, Action<T, PointerEventData> _1) where T : IEventSystemHandler
+	private static void HandleEvent<T>(ref bool p1, Transform p2, PointerEventData p3, Action<T, PointerEventData> p4) where T : IEventSystemHandler
 	{
-		if (!_1)
+		if (!p1)
 		{
-			T componentInParent = _1.GetComponentInParent<T>();
+			T componentInParent = p2.GetComponentInParent<T>();
 			if (componentInParent != null)
 			{
-				_1 = true;
-				_1(componentInParent, _1);
+				p1 = true;
+				p4(componentInParent, p3);
 			}
 		}
 	}

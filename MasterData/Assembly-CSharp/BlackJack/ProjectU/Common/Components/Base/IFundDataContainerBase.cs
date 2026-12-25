@@ -2,15 +2,15 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IFundDataContainerBase
 {
-	int _0024sze();
+	int _0024hAE();
 
-	FundInfo _0024Sze();
+	FundInfo _0024HAE();
 
-	void _0024tze();
+	void _0024iAE();
 
-	void _0024Tze(int _1);
+	void _0024IAE(int p1);
 
-	void _0024uze();
+	void _0024jAE();
 
-	void _0024Uze(int _1);
+	void _0024JAE(int p1);
 }

@@ -6,14 +6,14 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class SimulationGameDataSection : SimulationGameDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		SimulationGameDataSectionNtf simulationGameDataSectionNtf = _1 as SimulationGameDataSectionNtf;
-		_0024Kcb((ushort)simulationGameDataSectionNtf.Version, (ushort)simulationGameDataSectionNtf.Version);
+		SimulationGameDataSectionNtf simulationGameDataSectionNtf = p1 as SimulationGameDataSectionNtf;
+		_0024PCb((ushort)simulationGameDataSectionNtf.Version, (ushort)simulationGameDataSectionNtf.Version);
 		foreach (ProSimulationGameInfo info in simulationGameDataSectionNtf.Infos)
 		{
-			SimulationGameInfo simulationGameInfo = PBTransformer._0024fEB(info);
+			SimulationGameInfo simulationGameInfo = PBTransformer._0024MfB(info);
 			if (simulationGameInfo != null)
 			{
 				m_gameInfos.set_Item(simulationGameInfo.EntryId, simulationGameInfo);

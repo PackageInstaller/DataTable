@@ -71,13 +71,13 @@ public sealed class ConfigDataConfigIDRangeInfo : IMessage<ConfigDataConfigIDRan
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataConfigIDRangeInfo(ConfigDataConfigIDRangeInfo _1)
+	public ConfigDataConfigIDRangeInfo(ConfigDataConfigIDRangeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ConfigObjectName_ = _1.ConfigObjectName_;
-		ConfigIDRange_ = _1.ConfigIDRange_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ConfigObjectName_ = p1.ConfigObjectName_;
+		ConfigIDRange_ = p1.ConfigIDRange_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ConfigDataConfigIDRangeInfo : IMessage<ConfigDataConfigIDRan
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataConfigIDRangeInfo);
+		return Equals(p1 as ConfigDataConfigIDRangeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataConfigIDRangeInfo _1)
+	public bool Equals(ConfigDataConfigIDRangeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ConfigObjectName != _1.ConfigObjectName)
+		if (ConfigObjectName != p1.ConfigObjectName)
 		{
 			return false;
 		}
-		if (!ConfigIDRange_.Equals(_1.ConfigIDRange_))
+		if (!ConfigIDRange_.Equals(p1.ConfigIDRange_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ConfigDataConfigIDRangeInfo : IMessage<ConfigDataConfigIDRan
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ID);
 		}
 		if (ConfigObjectName.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(ConfigObjectName);
+			p1.WriteRawTag(18);
+			p1.WriteString(ConfigObjectName);
 		}
-		ConfigIDRange_.WriteTo(_1, _repeated_ConfigIDRange_codec);
+		ConfigIDRange_.WriteTo(p1, _repeated_ConfigIDRange_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,24 +185,24 @@ public sealed class ConfigDataConfigIDRangeInfo : IMessage<ConfigDataConfigIDRan
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataConfigIDRangeInfo _1)
+	public void MergeFrom(ConfigDataConfigIDRangeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ConfigObjectName.Length != 0)
+		if (p1.ConfigObjectName.Length != 0)
 		{
-			ConfigObjectName = _1.ConfigObjectName;
+			ConfigObjectName = p1.ConfigObjectName;
 		}
 		if (ConfigIDRange_ == CommonFields.DefaultInts)
 		{
 			ConfigIDRange_ = CommonFields.TempInts;
-			ConfigIDRange_.Add(_1.ConfigIDRange_);
+			ConfigIDRange_.Add(p1.ConfigIDRange_);
 			if (ConfigIDRange_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -214,34 +214,34 @@ public sealed class ConfigDataConfigIDRangeInfo : IMessage<ConfigDataConfigIDRan
 		}
 		else
 		{
-			ConfigIDRange_.Add(_1.ConfigIDRange_);
+			ConfigIDRange_.Add(p1.ConfigIDRange_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 18u:
-				ConfigObjectName = string.Intern(_1.ReadString());
+				ConfigObjectName = string.Intern(p1.ReadString());
 				break;
 			case 24u:
 			case 26u:
 				if (ConfigIDRange_ == CommonFields.DefaultInts)
 				{
 					ConfigIDRange_ = CommonFields.TempInts;
-					ConfigIDRange_.AddEntriesFrom(_1, _repeated_ConfigIDRange_codec);
+					ConfigIDRange_.AddEntriesFrom(p1, _repeated_ConfigIDRange_codec);
 					if (ConfigIDRange_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -253,7 +253,7 @@ public sealed class ConfigDataConfigIDRangeInfo : IMessage<ConfigDataConfigIDRan
 				}
 				else
 				{
-					ConfigIDRange_.AddEntriesFrom(_1, _repeated_ConfigIDRange_codec);
+					ConfigIDRange_.AddEntriesFrom(p1, _repeated_ConfigIDRange_codec);
 				}
 				break;
 			}

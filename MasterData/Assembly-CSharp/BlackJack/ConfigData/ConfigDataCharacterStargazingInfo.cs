@@ -109,16 +109,16 @@ public sealed class ConfigDataCharacterStargazingInfo : IMessage<ConfigDataChara
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterStargazingInfo(ConfigDataCharacterStargazingInfo _1)
+	public ConfigDataCharacterStargazingInfo(ConfigDataCharacterStargazingInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		StepKey_ = _1.StepKey_.Clone();
-		StarStepKey_ = _1.StarStepKey_.Clone();
-		StarStepTemplateId_ = _1.StarStepTemplateId_;
-		StarStepTemplateFunc_ = _1.StarStepTemplateFunc_;
-		ReplaceStarStepRule_ = _1.ReplaceStarStepRule_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		StepKey_ = p1.StepKey_.Clone();
+		StarStepKey_ = p1.StarStepKey_.Clone();
+		StarStepTemplateId_ = p1.StarStepTemplateId_;
+		StarStepTemplateFunc_ = p1.StarStepTemplateFunc_;
+		ReplaceStarStepRule_ = p1.ReplaceStarStepRule_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -128,47 +128,47 @@ public sealed class ConfigDataCharacterStargazingInfo : IMessage<ConfigDataChara
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterStargazingInfo);
+		return Equals(p1 as ConfigDataCharacterStargazingInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterStargazingInfo _1)
+	public bool Equals(ConfigDataCharacterStargazingInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!StepKey_.Equals(_1.StepKey_))
+		if (!StepKey_.Equals(p1.StepKey_))
 		{
 			return false;
 		}
-		if (!StarStepKey_.Equals(_1.StarStepKey_))
+		if (!StarStepKey_.Equals(p1.StarStepKey_))
 		{
 			return false;
 		}
-		if (StarStepTemplateId != _1.StarStepTemplateId)
+		if (StarStepTemplateId != p1.StarStepTemplateId)
 		{
 			return false;
 		}
-		if (StarStepTemplateFunc != _1.StarStepTemplateFunc)
+		if (StarStepTemplateFunc != p1.StarStepTemplateFunc)
 		{
 			return false;
 		}
-		if (!ReplaceStarStepRule_.Equals(_1.ReplaceStarStepRule_))
+		if (!ReplaceStarStepRule_.Equals(p1.ReplaceStarStepRule_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -204,29 +204,29 @@ public sealed class ConfigDataCharacterStargazingInfo : IMessage<ConfigDataChara
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		StepKey_.WriteTo(_1, _repeated_StepKey_codec);
-		StarStepKey_.WriteTo(_1, _repeated_StarStepKey_codec);
+		StepKey_.WriteTo(p1, _repeated_StepKey_codec);
+		StarStepKey_.WriteTo(p1, _repeated_StarStepKey_codec);
 		if (StarStepTemplateId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(StarStepTemplateId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(StarStepTemplateId);
 		}
 		if (StarStepTemplateFunc != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(StarStepTemplateFunc);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(StarStepTemplateFunc);
 		}
-		ReplaceStarStepRule_.WriteTo(_1, _repeated_ReplaceStarStepRule_codec);
+		ReplaceStarStepRule_.WriteTo(p1, _repeated_ReplaceStarStepRule_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -257,20 +257,20 @@ public sealed class ConfigDataCharacterStargazingInfo : IMessage<ConfigDataChara
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterStargazingInfo _1)
+	public void MergeFrom(ConfigDataCharacterStargazingInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (StepKey_ == CommonFields.DefaultInts)
 		{
 			StepKey_ = CommonFields.TempInts;
-			StepKey_.Add(_1.StepKey_);
+			StepKey_.Add(p1.StepKey_);
 			if (StepKey_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -282,12 +282,12 @@ public sealed class ConfigDataCharacterStargazingInfo : IMessage<ConfigDataChara
 		}
 		else
 		{
-			StepKey_.Add(_1.StepKey_);
+			StepKey_.Add(p1.StepKey_);
 		}
 		if (StarStepKey_ == CommonFields.DefaultInts)
 		{
 			StarStepKey_ = CommonFields.TempInts;
-			StarStepKey_.Add(_1.StarStepKey_);
+			StarStepKey_.Add(p1.StarStepKey_);
 			if (StarStepKey_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -299,20 +299,20 @@ public sealed class ConfigDataCharacterStargazingInfo : IMessage<ConfigDataChara
 		}
 		else
 		{
-			StarStepKey_.Add(_1.StarStepKey_);
+			StarStepKey_.Add(p1.StarStepKey_);
 		}
-		if (_1.StarStepTemplateId != 0)
+		if (p1.StarStepTemplateId != 0)
 		{
-			StarStepTemplateId = _1.StarStepTemplateId;
+			StarStepTemplateId = p1.StarStepTemplateId;
 		}
-		if (_1.StarStepTemplateFunc != 0)
+		if (p1.StarStepTemplateFunc != 0)
 		{
-			StarStepTemplateFunc = _1.StarStepTemplateFunc;
+			StarStepTemplateFunc = p1.StarStepTemplateFunc;
 		}
 		if (ReplaceStarStepRule_ == CommonFields.DefaultReplaceStarStepRuleInfos)
 		{
 			ReplaceStarStepRule_ = CommonFields.TempReplaceStarStepRuleInfos;
-			ReplaceStarStepRule_.Add(_1.ReplaceStarStepRule_);
+			ReplaceStarStepRule_.Add(p1.ReplaceStarStepRule_);
 			if (ReplaceStarStepRule_.Count != 0)
 			{
 				CommonFields.TempReplaceStarStepRuleInfos = new RepeatedField<ReplaceStarStepRuleInfo>();
@@ -324,31 +324,31 @@ public sealed class ConfigDataCharacterStargazingInfo : IMessage<ConfigDataChara
 		}
 		else
 		{
-			ReplaceStarStepRule_.Add(_1.ReplaceStarStepRule_);
+			ReplaceStarStepRule_.Add(p1.ReplaceStarStepRule_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (StepKey_ == CommonFields.DefaultInts)
 				{
 					StepKey_ = CommonFields.TempInts;
-					StepKey_.AddEntriesFrom(_1, _repeated_StepKey_codec);
+					StepKey_.AddEntriesFrom(p1, _repeated_StepKey_codec);
 					if (StepKey_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -360,7 +360,7 @@ public sealed class ConfigDataCharacterStargazingInfo : IMessage<ConfigDataChara
 				}
 				else
 				{
-					StepKey_.AddEntriesFrom(_1, _repeated_StepKey_codec);
+					StepKey_.AddEntriesFrom(p1, _repeated_StepKey_codec);
 				}
 				break;
 			case 32u:
@@ -368,7 +368,7 @@ public sealed class ConfigDataCharacterStargazingInfo : IMessage<ConfigDataChara
 				if (StarStepKey_ == CommonFields.DefaultInts)
 				{
 					StarStepKey_ = CommonFields.TempInts;
-					StarStepKey_.AddEntriesFrom(_1, _repeated_StarStepKey_codec);
+					StarStepKey_.AddEntriesFrom(p1, _repeated_StarStepKey_codec);
 					if (StarStepKey_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -380,20 +380,20 @@ public sealed class ConfigDataCharacterStargazingInfo : IMessage<ConfigDataChara
 				}
 				else
 				{
-					StarStepKey_.AddEntriesFrom(_1, _repeated_StarStepKey_codec);
+					StarStepKey_.AddEntriesFrom(p1, _repeated_StarStepKey_codec);
 				}
 				break;
 			case 40u:
-				StarStepTemplateId = _1.ReadInt32();
+				StarStepTemplateId = p1.ReadInt32();
 				break;
 			case 48u:
-				StarStepTemplateFunc = _1.ReadInt32();
+				StarStepTemplateFunc = p1.ReadInt32();
 				break;
 			case 58u:
 				if (ReplaceStarStepRule_ == CommonFields.DefaultReplaceStarStepRuleInfos)
 				{
 					ReplaceStarStepRule_ = CommonFields.TempReplaceStarStepRuleInfos;
-					ReplaceStarStepRule_.AddEntriesFrom(_1, _repeated_ReplaceStarStepRule_codec);
+					ReplaceStarStepRule_.AddEntriesFrom(p1, _repeated_ReplaceStarStepRule_codec);
 					if (ReplaceStarStepRule_.Count != 0)
 					{
 						CommonFields.TempReplaceStarStepRuleInfos = new RepeatedField<ReplaceStarStepRuleInfo>();
@@ -405,7 +405,7 @@ public sealed class ConfigDataCharacterStargazingInfo : IMessage<ConfigDataChara
 				}
 				else
 				{
-					ReplaceStarStepRule_.AddEntriesFrom(_1, _repeated_ReplaceStarStepRule_codec);
+					ReplaceStarStepRule_.AddEntriesFrom(p1, _repeated_ReplaceStarStepRule_codec);
 				}
 				break;
 			}

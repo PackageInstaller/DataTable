@@ -1,0 +1,51 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum FengShenEffectType
+{
+	[OriginalName("FengShenEffectType_None")]
+	FengShenEffectType_None,
+	[OriginalName("FengShenEffectType_AddGold")]
+	FengShenEffectType_AddGold,
+	[OriginalName("FengShenEffectType_AddTrainingProperty")]
+	FengShenEffectType_AddTrainingProperty,
+	[OriginalName("FengShenEffectType_TrainingInstructionPropertyPercentFix")]
+	FengShenEffectType_TrainingInstructionPropertyPercentFix,
+	[OriginalName("FengShenEffectType_TrainingInstructionPropertyValueFix")]
+	FengShenEffectType_TrainingInstructionPropertyValueFix,
+	[OriginalName("FengShenEffectType_TrainingInstructionPropertyPercentFixAfterMorale")]
+	FengShenEffectType_TrainingInstructionPropertyPercentFixAfterMorale,
+	[OriginalName("FengShenEffectType_TrainingInstructionPropertyPercentFixOnIdentical")]
+	FengShenEffectType_TrainingInstructionPropertyPercentFixOnIdentical,
+	[OriginalName("FengShenEffectType_TrainingInstructionPropertyPercentFixOnDifferent")]
+	FengShenEffectType_TrainingInstructionPropertyPercentFixOnDifferent,
+	[OriginalName("FengShenEffectType_TrainingInstructionPropertyPercentFixByIndex")]
+	FengShenEffectType_TrainingInstructionPropertyPercentFixByIndex,
+	[OriginalName("FengShenEffectType_TrainingInstructionPropertyValueFixByIndex")]
+	FengShenEffectType_TrainingInstructionPropertyValueFixByIndex,
+	[OriginalName("FengShenEffectType_TrainingInstructionPropertyPercentFixByCount")]
+	FengShenEffectType_TrainingInstructionPropertyPercentFixByCount,
+	[OriginalName("FengShenEffectType_TrainingInstructionPropertyValueFixByCountOnEnd")]
+	FengShenEffectType_TrainingInstructionPropertyValueFixByCountOnEnd,
+	[OriginalName("FengShenEffectType_TrainingInstructionMoraleToPropertyOnScheduleEnd")]
+	FengShenEffectType_TrainingInstructionMoraleToPropertyOnScheduleEnd,
+	[OriginalName("FengShenEffectType_TrainingInstructionCostMoraleToPropertyOnScheduleEnd")]
+	FengShenEffectType_TrainingInstructionCostMoraleToPropertyOnScheduleEnd,
+	[OriginalName("FengShenEffectType_TrainingInstructionPropertyPercentFixByMorale")]
+	FengShenEffectType_TrainingInstructionPropertyPercentFixByMorale,
+	[OriginalName("FengShenEffectType_TrainingInstructionMoraleFixAndConvertToPropertyWhenFull")]
+	FengShenEffectType_TrainingInstructionMoraleFixAndConvertToPropertyWhenFull,
+	[OriginalName("FengShenEffectType_BattleScheduleEffect")]
+	FengShenEffectType_BattleScheduleEffect,
+	[OriginalName("FengShenEffectType_AddGoldImmediately")]
+	FengShenEffectType_AddGoldImmediately,
+	[OriginalName("FengShenEffectType_AddSoldier")]
+	FengShenEffectType_AddSoldier,
+	[OriginalName("FengShenEffectType_AddTrainingInstruction")]
+	FengShenEffectType_AddTrainingInstruction,
+	[OriginalName("FengShenEffectType_AddTrainingSkillCount")]
+	FengShenEffectType_AddTrainingSkillCount,
+	[OriginalName("FengShenEffectType_ReplaceSoldier")]
+	FengShenEffectType_ReplaceSoldier
+}

@@ -141,19 +141,19 @@ public sealed class ProSimulationGameOperateInfo : IMessage<ProSimulationGameOpe
 	}
 
 	[DebuggerNonUserCode]
-	public ProSimulationGameOperateInfo(ProSimulationGameOperateInfo _1)
+	public ProSimulationGameOperateInfo(ProSimulationGameOperateInfo p1)
 		: this()
 	{
-		ToFameInfo_ = _1.ToFameInfo_;
-		IncFamePoints_ = _1.IncFamePoints_;
-		InComeFromFame_ = _1.InComeFromFame_;
-		GiftInComes_ = _1.GiftInComes_.Clone();
-		NewUnlockActorIds_ = _1.NewUnlockActorIds_.Clone();
-		NewTuneTitles_ = _1.NewTuneTitles_.Clone();
-		CurDays_ = _1.CurDays_;
-		NewUnlockCommentIds_ = _1.NewUnlockCommentIds_.Clone();
-		PlayedTuneTitleIds_ = _1.PlayedTuneTitleIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ToFameInfo_ = p1.ToFameInfo_;
+		IncFamePoints_ = p1.IncFamePoints_;
+		InComeFromFame_ = p1.InComeFromFame_;
+		GiftInComes_ = p1.GiftInComes_.Clone();
+		NewUnlockActorIds_ = p1.NewUnlockActorIds_.Clone();
+		NewTuneTitles_ = p1.NewTuneTitles_.Clone();
+		CurDays_ = p1.CurDays_;
+		NewUnlockCommentIds_ = p1.NewUnlockCommentIds_.Clone();
+		PlayedTuneTitleIds_ = p1.PlayedTuneTitleIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -163,59 +163,59 @@ public sealed class ProSimulationGameOperateInfo : IMessage<ProSimulationGameOpe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSimulationGameOperateInfo);
+		return Equals(p1 as ProSimulationGameOperateInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSimulationGameOperateInfo _1)
+	public bool Equals(ProSimulationGameOperateInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ToFameInfo != _1.ToFameInfo)
+		if (ToFameInfo != p1.ToFameInfo)
 		{
 			return false;
 		}
-		if (IncFamePoints != _1.IncFamePoints)
+		if (IncFamePoints != p1.IncFamePoints)
 		{
 			return false;
 		}
-		if (InComeFromFame != _1.InComeFromFame)
+		if (InComeFromFame != p1.InComeFromFame)
 		{
 			return false;
 		}
-		if (!GiftInComes_.Equals(_1.GiftInComes_))
+		if (!GiftInComes_.Equals(p1.GiftInComes_))
 		{
 			return false;
 		}
-		if (!NewUnlockActorIds_.Equals(_1.NewUnlockActorIds_))
+		if (!NewUnlockActorIds_.Equals(p1.NewUnlockActorIds_))
 		{
 			return false;
 		}
-		if (!NewTuneTitles.Equals(_1.NewTuneTitles))
+		if (!NewTuneTitles.Equals(p1.NewTuneTitles))
 		{
 			return false;
 		}
-		if (CurDays != _1.CurDays)
+		if (CurDays != p1.CurDays)
 		{
 			return false;
 		}
-		if (!NewUnlockCommentIds_.Equals(_1.NewUnlockCommentIds_))
+		if (!NewUnlockCommentIds_.Equals(p1.NewUnlockCommentIds_))
 		{
 			return false;
 		}
-		if (!PlayedTuneTitleIds_.Equals(_1.PlayedTuneTitleIds_))
+		if (!PlayedTuneTitleIds_.Equals(p1.PlayedTuneTitleIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -257,36 +257,36 @@ public sealed class ProSimulationGameOperateInfo : IMessage<ProSimulationGameOpe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ToFameInfo != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ToFameInfo);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ToFameInfo);
 		}
 		if (IncFamePoints != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(IncFamePoints);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(IncFamePoints);
 		}
 		if (InComeFromFame != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(InComeFromFame);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(InComeFromFame);
 		}
-		GiftInComes_.WriteTo(_1, _repeated_GiftInComes_codec);
-		NewUnlockActorIds_.WriteTo(_1, _repeated_NewUnlockActorIds_codec);
-		NewTuneTitles_.WriteTo(_1, _map_NewTuneTitles_codec);
+		GiftInComes_.WriteTo(p1, _repeated_GiftInComes_codec);
+		NewUnlockActorIds_.WriteTo(p1, _repeated_NewUnlockActorIds_codec);
+		NewTuneTitles_.WriteTo(p1, _map_NewTuneTitles_codec);
 		if (CurDays != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CurDays);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CurDays);
 		}
-		NewUnlockCommentIds_.WriteTo(_1, _repeated_NewUnlockCommentIds_codec);
-		PlayedTuneTitleIds_.WriteTo(_1, _repeated_PlayedTuneTitleIds_codec);
+		NewUnlockCommentIds_.WriteTo(p1, _repeated_NewUnlockCommentIds_codec);
+		PlayedTuneTitleIds_.WriteTo(p1, _repeated_PlayedTuneTitleIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -323,76 +323,76 @@ public sealed class ProSimulationGameOperateInfo : IMessage<ProSimulationGameOpe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSimulationGameOperateInfo _1)
+	public void MergeFrom(ProSimulationGameOperateInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ToFameInfo != 0)
+			if (p1.ToFameInfo != 0)
 			{
-				ToFameInfo = _1.ToFameInfo;
+				ToFameInfo = p1.ToFameInfo;
 			}
-			if (_1.IncFamePoints != 0)
+			if (p1.IncFamePoints != 0)
 			{
-				IncFamePoints = _1.IncFamePoints;
+				IncFamePoints = p1.IncFamePoints;
 			}
-			if (_1.InComeFromFame != 0)
+			if (p1.InComeFromFame != 0)
 			{
-				InComeFromFame = _1.InComeFromFame;
+				InComeFromFame = p1.InComeFromFame;
 			}
-			GiftInComes_.Add(_1.GiftInComes_);
-			NewUnlockActorIds_.Add(_1.NewUnlockActorIds_);
-			NewTuneTitles_.Add(_1.NewTuneTitles_);
-			if (_1.CurDays != 0)
+			GiftInComes_.Add(p1.GiftInComes_);
+			NewUnlockActorIds_.Add(p1.NewUnlockActorIds_);
+			NewTuneTitles_.Add(p1.NewTuneTitles_);
+			if (p1.CurDays != 0)
 			{
-				CurDays = _1.CurDays;
+				CurDays = p1.CurDays;
 			}
-			NewUnlockCommentIds_.Add(_1.NewUnlockCommentIds_);
-			PlayedTuneTitleIds_.Add(_1.PlayedTuneTitleIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			NewUnlockCommentIds_.Add(p1.NewUnlockCommentIds_);
+			PlayedTuneTitleIds_.Add(p1.PlayedTuneTitleIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ToFameInfo = _1.ReadInt32();
+				ToFameInfo = p1.ReadInt32();
 				break;
 			case 16u:
-				IncFamePoints = _1.ReadInt32();
+				IncFamePoints = p1.ReadInt32();
 				break;
 			case 24u:
-				InComeFromFame = _1.ReadInt32();
+				InComeFromFame = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				GiftInComes_.AddEntriesFrom(_1, _repeated_GiftInComes_codec);
+				GiftInComes_.AddEntriesFrom(p1, _repeated_GiftInComes_codec);
 				break;
 			case 40u:
 			case 42u:
-				NewUnlockActorIds_.AddEntriesFrom(_1, _repeated_NewUnlockActorIds_codec);
+				NewUnlockActorIds_.AddEntriesFrom(p1, _repeated_NewUnlockActorIds_codec);
 				break;
 			case 50u:
-				NewTuneTitles_.AddEntriesFrom(_1, _map_NewTuneTitles_codec);
+				NewTuneTitles_.AddEntriesFrom(p1, _map_NewTuneTitles_codec);
 				break;
 			case 56u:
-				CurDays = _1.ReadInt32();
+				CurDays = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
-				NewUnlockCommentIds_.AddEntriesFrom(_1, _repeated_NewUnlockCommentIds_codec);
+				NewUnlockCommentIds_.AddEntriesFrom(p1, _repeated_NewUnlockCommentIds_codec);
 				break;
 			case 72u:
 			case 74u:
-				PlayedTuneTitleIds_.AddEntriesFrom(_1, _repeated_PlayedTuneTitleIds_codec);
+				PlayedTuneTitleIds_.AddEntriesFrom(p1, _repeated_PlayedTuneTitleIds_codec);
 				break;
 			}
 		}

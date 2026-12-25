@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SouShenCardGroupSelectUITask(string _1) : UITask(typeof(SouShenCardGroupSelectUITask).Name)
+public class SouShenCardGroupSelectUITask(string p1) : UITask(typeof(SouShenCardGroupSelectUITask).Name)
 {
 	private SouShenCardGroupSelectUIController m_mainCtrl;
 
@@ -43,34 +43,34 @@ public class SouShenCardGroupSelectUITask(string _1) : UITask(typeof(SouShenCard
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SouShenCardGroupSelectUITask StartUITask(UIIntent _1, ENSouShenCardGroupSelectSourceType _1 = ENSouShenCardGroupSelectSourceType.Battle, Action<int> _1 = null)
+	public static SouShenCardGroupSelectUITask StartUITask(UIIntent p1, ENSouShenCardGroupSelectSourceType p2 = ENSouShenCardGroupSelectSourceType.Battle, Action<int> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SouShenCardGroupSelectUITask).Name);
-		uIIntentReturnable.SetParam("source", _1);
-		if (_1 == ENSouShenCardGroupSelectSourceType.Battle)
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SouShenCardGroupSelectUITask).Name);
+		uIIntentReturnable.SetParam("source", p2);
+		if (p2 == ENSouShenCardGroupSelectSourceType.Battle)
 		{
-			uIIntentReturnable.SetParam("callback", _1);
+			uIIntentReturnable.SetParam("callback", p3);
 		}
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as SouShenCardGroupSelectUITask;
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as SouShenCardGroupSelectUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -108,13 +108,13 @@ public class SouShenCardGroupSelectUITask(string _1) : UITask(typeof(SouShenCard
 		m_mainCtrl.UpdatePanelInfo(m_currPipeLineCtx.m_isInitPipeLine);
 		if (num)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_selectGroupCallBack != null)
 			{
@@ -128,14 +128,14 @@ public class SouShenCardGroupSelectUITask(string _1) : UITask(typeof(SouShenCard
 		});
 	}
 
-	private void OnNewGroupBtnClick(UIControllerBase _1)
+	private void OnNewGroupBtnClick(UIControllerBase p1)
 	{
-		SouShenCardGroupEditUtil.SendCreateGroupReq((bool flag, int num) =>
+		SouShenCardGroupEditUtil.SendCreateGroupReq((bool flag, int p2) =>
 		{
 			if (flag)
 			{
-				m_mainCtrl.UpdatePanelInfo(false, true);
-				OpenEditGroupUITask(num);
+				m_mainCtrl.UpdatePanelInfo(p1: false, p2: true);
+				OpenEditGroupUITask(p2);
 			}
 			else
 			{
@@ -144,25 +144,25 @@ public class SouShenCardGroupSelectUITask(string _1) : UITask(typeof(SouShenCard
 		});
 	}
 
-	private void OnNewGroupByExportCodeBtnClick(UIControllerBase _1)
+	private void OnNewGroupByExportCodeBtnClick(UIControllerBase p1)
 	{
-		SouShenCardGroupEditUtil.CreateGroupByCode((bool flag, int num) =>
+		SouShenCardGroupEditUtil.CreateGroupByCode((bool flag, int p2) =>
 		{
 			if (flag)
 			{
-				m_mainCtrl.UpdatePanelInfo(false, true);
-				OpenEditGroupUITask(num);
+				m_mainCtrl.UpdatePanelInfo(p1: false, p2: true);
+				OpenEditGroupUITask(p2);
 			}
 		});
 	}
 
-	private void OpenEditGroupUITask(int _1 = -1)
+	private void OpenEditGroupUITask(int p1 = -1)
 	{
-		SouShenCardGroupEditUITask.StartUITask(m_currIntent, _1, m_sourceType == ENSouShenCardGroupSelectSourceType.Edit, (bool flag) =>
+		SouShenCardGroupEditUITask.StartUITask(m_currIntent, p1, m_sourceType == ENSouShenCardGroupSelectSourceType.Edit, (bool flag) =>
 		{
 			if (flag)
 			{
-				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag2) =>
 				{
 					Pause();
 				});
@@ -170,7 +170,7 @@ public class SouShenCardGroupSelectUITask(string _1) : UITask(typeof(SouShenCard
 		});
 	}
 
-	private void OnSelectGroup(int _1)
+	private void OnSelectGroup(int p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
@@ -178,41 +178,41 @@ public class SouShenCardGroupSelectUITask(string _1) : UITask(typeof(SouShenCard
 		}
 		if (m_sourceType == ENSouShenCardGroupSelectSourceType.Battle)
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo = projectUPlayerContext.GamePlayer._0024aEe(_1);
-			if (souShenCardGroupInfo == null || !souShenCardGroupInfo._0024iLb())
+			SouShenCardGroupInfo souShenCardGroupInfo = projectUPlayerContext.GamePlayer._0024IFe(p1);
+			if (souShenCardGroupInfo == null || !souShenCardGroupInfo._0024omb())
 			{
-				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardGroupEditTip8), () =>
+				MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_SouShenCardGroupEditTip8), () =>
 				{
-					OpenEditGroupUITask(_1);
-				}, null, ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardGroupEditTip9), ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxCancel), MessageBoxType.Normal, _1: true);
+					OpenEditGroupUITask(p1);
+				}, null, ConfigDataUtils._0024thb(StringTableId.StringTableId_SouShenCardGroupEditTip9), ConfigDataUtils._0024thb(StringTableId.StringTableId_MessageBoxCancel), MessageBoxType.Normal, p7: true);
 				return;
 			}
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardGroupEditTip10), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_SouShenCardGroupEditTip10), () =>
 			{
 				if (m_selectGroupCallBack != null)
 				{
-					m_selectGroupCallBack(_1);
+					m_selectGroupCallBack(p1);
 				}
 				Pause();
 			}, () =>
 			{
-				OpenEditGroupUITask(_1);
-			}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxSure), ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardGroupEditTip9), MessageBoxType.Normal, _1: true);
+				OpenEditGroupUITask(p1);
+			}, ConfigDataUtils._0024thb(StringTableId.StringTableId_MessageBoxSure), ConfigDataUtils._0024thb(StringTableId.StringTableId_SouShenCardGroupEditTip9), MessageBoxType.Normal, p7: true);
 		}
 		else
 		{
-			OpenEditGroupUITask(_1);
+			OpenEditGroupUITask(p1);
 		}
 	}
 
-	private void OnGetGroupExportCode(int _1)
+	private void OnGetGroupExportCode(int p1)
 	{
-		SouShenCardGroupEditUtil.ExportGroupCode(_1, null, _1: true);
+		SouShenCardGroupEditUtil.ExportGroupCode(p1, null, p3: true);
 	}
 
-	private void SendSouShenCardGroupSortReq(List<int> _1)
+	private void SendSouShenCardGroupSortReq(List<int> p1)
 	{
-		SouShenCardGroupSortReqNetWork souShenCardGroupSortReqNetWork = new SouShenCardGroupSortReqNetWork(_1);
+		SouShenCardGroupSortReqNetWork souShenCardGroupSortReqNetWork = new SouShenCardGroupSortReqNetWork(p1);
 		souShenCardGroupSortReqNetWork.EventOnStop += (Task task) =>
 		{
 			SouShenCardGroupSortReqNetWork souShenCardGroupSortReqNetWork2 = task as SouShenCardGroupSortReqNetWork;
@@ -225,17 +225,17 @@ public class SouShenCardGroupSelectUITask(string _1) : UITask(typeof(SouShenCard
 		souShenCardGroupSortReqNetWork.Start();
 	}
 
-	private void SendSouShenCardGroupDelReq(int _1)
+	private void SendSouShenCardGroupDelReq(int p1)
 	{
-		SouShenCardGroupEditUtil.DelGroup(_1, delegate
+		SouShenCardGroupEditUtil.DelGroup(p1, (bool flag) =>
 		{
 			StartUpdatePipeLine();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_sourceType = uIIntentCustom.GetStructParam<ENSouShenCardGroupSelectSourceType>("source");
 			Action<int> classParam = uIIntentCustom.GetClassParam<Action<int>>("callback");

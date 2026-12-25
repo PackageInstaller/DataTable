@@ -156,18 +156,18 @@ public sealed class ConfigDataInnerForcePropertiesPointInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataInnerForcePropertiesPointInfo(ConfigDataInnerForcePropertiesPointInfo _1)
+	public ConfigDataInnerForcePropertiesPointInfo(ConfigDataInnerForcePropertiesPointInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Rarity_ = _1.Rarity_;
-		Weight_ = _1.Weight_;
-		Properties_ = _1.Properties_.Clone();
-		InnerForcePoint_ = _1.InnerForcePoint_;
-		SuccessPercentage_ = _1.SuccessPercentage_;
-		FailAddPercentage_ = _1.FailAddPercentage_;
-		Icon_ = _1.Icon_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Rarity_ = p1.Rarity_;
+		Weight_ = p1.Weight_;
+		Properties_ = p1.Properties_.Clone();
+		InnerForcePoint_ = p1.InnerForcePoint_;
+		SuccessPercentage_ = p1.SuccessPercentage_;
+		FailAddPercentage_ = p1.FailAddPercentage_;
+		Icon_ = p1.Icon_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -177,55 +177,55 @@ public sealed class ConfigDataInnerForcePropertiesPointInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataInnerForcePropertiesPointInfo);
+		return Equals(p1 as ConfigDataInnerForcePropertiesPointInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataInnerForcePropertiesPointInfo _1)
+	public bool Equals(ConfigDataInnerForcePropertiesPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		if (!Properties_.Equals(_1.Properties_))
+		if (!Properties_.Equals(p1.Properties_))
 		{
 			return false;
 		}
-		if (InnerForcePoint != _1.InnerForcePoint)
+		if (InnerForcePoint != p1.InnerForcePoint)
 		{
 			return false;
 		}
-		if (SuccessPercentage != _1.SuccessPercentage)
+		if (SuccessPercentage != p1.SuccessPercentage)
 		{
 			return false;
 		}
-		if (FailAddPercentage != _1.FailAddPercentage)
+		if (FailAddPercentage != p1.FailAddPercentage)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -275,47 +275,47 @@ public sealed class ConfigDataInnerForcePropertiesPointInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Rarity);
 		}
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Weight);
 		}
-		Properties_.WriteTo(_1, _repeated_Properties_codec);
+		Properties_.WriteTo(p1, _repeated_Properties_codec);
 		if (InnerForcePoint != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(InnerForcePoint);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(InnerForcePoint);
 		}
 		if (SuccessPercentage != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(SuccessPercentage);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(SuccessPercentage);
 		}
 		if (FailAddPercentage != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(FailAddPercentage);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(FailAddPercentage);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(74);
+			p1.WriteString(Icon);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -360,28 +360,28 @@ public sealed class ConfigDataInnerForcePropertiesPointInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataInnerForcePropertiesPointInfo _1)
+	public void MergeFrom(ConfigDataInnerForcePropertiesPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Rarity != Rarity.Rarity_None)
+		if (p1.Rarity != Rarity.Rarity_None)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
-		if (_1.Weight != 0)
+		if (p1.Weight != 0)
 		{
-			Weight = _1.Weight;
+			Weight = p1.Weight;
 		}
 		if (Properties_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			Properties_ = CommonFields.TempCommonPropertyInfos;
-			Properties_.Add(_1.Properties_);
+			Properties_.Add(p1.Properties_);
 			if (Properties_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -393,52 +393,52 @@ public sealed class ConfigDataInnerForcePropertiesPointInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			Properties_.Add(_1.Properties_);
+			Properties_.Add(p1.Properties_);
 		}
-		if (_1.InnerForcePoint != 0)
+		if (p1.InnerForcePoint != 0)
 		{
-			InnerForcePoint = _1.InnerForcePoint;
+			InnerForcePoint = p1.InnerForcePoint;
 		}
-		if (_1.SuccessPercentage != 0)
+		if (p1.SuccessPercentage != 0)
 		{
-			SuccessPercentage = _1.SuccessPercentage;
+			SuccessPercentage = p1.SuccessPercentage;
 		}
-		if (_1.FailAddPercentage != 0)
+		if (p1.FailAddPercentage != 0)
 		{
-			FailAddPercentage = _1.FailAddPercentage;
+			FailAddPercentage = p1.FailAddPercentage;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 32u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			case 42u:
 				if (Properties_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					Properties_ = CommonFields.TempCommonPropertyInfos;
-					Properties_.AddEntriesFrom(_1, _repeated_Properties_codec);
+					Properties_.AddEntriesFrom(p1, _repeated_Properties_codec);
 					if (Properties_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -450,20 +450,20 @@ public sealed class ConfigDataInnerForcePropertiesPointInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					Properties_.AddEntriesFrom(_1, _repeated_Properties_codec);
+					Properties_.AddEntriesFrom(p1, _repeated_Properties_codec);
 				}
 				break;
 			case 48u:
-				InnerForcePoint = _1.ReadInt32();
+				InnerForcePoint = p1.ReadInt32();
 				break;
 			case 56u:
-				SuccessPercentage = _1.ReadInt32();
+				SuccessPercentage = p1.ReadInt32();
 				break;
 			case 64u:
-				FailAddPercentage = _1.ReadInt32();
+				FailAddPercentage = p1.ReadInt32();
 				break;
 			case 74u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			}
 		}

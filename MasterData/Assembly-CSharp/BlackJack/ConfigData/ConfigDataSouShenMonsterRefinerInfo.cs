@@ -287,7 +287,7 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -302,7 +302,7 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public string SpellEffectNameStrKey
@@ -317,7 +317,7 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string SpellEffectName => ConfigDataUtils._0024MGb(SpellEffectNameStrKey);
+	public string SpellEffectName => ConfigDataUtils._0024Shb(SpellEffectNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SpellEffectDescStrKey
@@ -332,7 +332,7 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string SpellEffectDesc => ConfigDataUtils._0024MGb(SpellEffectDescStrKey);
+	public string SpellEffectDesc => ConfigDataUtils._0024Shb(SpellEffectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string SpellEffectDescOutOfBattleStrKey
@@ -347,7 +347,7 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string SpellEffectDescOutOfBattle => ConfigDataUtils._0024MGb(SpellEffectDescOutOfBattleStrKey);
+	public string SpellEffectDescOutOfBattle => ConfigDataUtils._0024Shb(SpellEffectDescOutOfBattleStrKey);
 
 	[DebuggerNonUserCode]
 	public string RangeDescStrKey
@@ -362,17 +362,17 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string RangeDesc => ConfigDataUtils._0024MGb(RangeDescStrKey);
+	public string RangeDesc => ConfigDataUtils._0024Shb(RangeDescStrKey);
 
-	public static void RegistCharacterRefiner(ConfigDataSouShenMonsterRefinerInfo _1)
+	public static void RegistCharacterRefiner(ConfigDataSouShenMonsterRefinerInfo p1)
 	{
-		s_characterRefiners.set_Item(_1.CharacterId, _1);
+		s_characterRefiners.set_Item(p1.CharacterId, p1);
 	}
 
-	public static ConfigDataSouShenMonsterRefinerInfo GetCharRefinerByCharId(int _1)
+	public static ConfigDataSouShenMonsterRefinerInfo GetCharRefinerByCharId(int p1)
 	{
 		ConfigDataSouShenMonsterRefinerInfo value = null;
-		if (!s_characterRefiners.TryGetValue(_1, out value))
+		if (!s_characterRefiners.TryGetValue(p1, out value))
 		{
 			return null;
 		}
@@ -404,32 +404,32 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenMonsterRefinerInfo(ConfigDataSouShenMonsterRefinerInfo _1)
+	public ConfigDataSouShenMonsterRefinerInfo(ConfigDataSouShenMonsterRefinerInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharacterId_ = _1.CharacterId_;
-		NPCCharId_ = _1.NPCCharId_;
-		NPCLevel_ = _1.NPCLevel_;
-		OverridePropertiesTemplateGroupIds_ = _1.OverridePropertiesTemplateGroupIds_.Clone();
-		MonsterRefinerSpellCost_ = _1.MonsterRefinerSpellCost_;
-		SpellUseLimit_ = _1.SpellUseLimit_;
-		SpellCoolDown_ = _1.SpellCoolDown_;
-		InherentBufIds_ = _1.InherentBufIds_.Clone();
-		TalentId_ = _1.TalentId_.Clone();
-		InteractActionList_ = _1.InteractActionList_.Clone();
-		DefaultActionList_ = _1.DefaultActionList_.Clone();
-		CharacterPlaceType_ = _1.CharacterPlaceType_;
-		SpellEffects_ = _1.SpellEffects_.Clone();
-		SepllIcon_ = _1.SepllIcon_;
-		InitTag_ = _1.InitTag_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		SpellEffectNameStrKey_ = _1.SpellEffectNameStrKey_;
-		SpellEffectDescStrKey_ = _1.SpellEffectDescStrKey_;
-		SpellEffectDescOutOfBattleStrKey_ = _1.SpellEffectDescOutOfBattleStrKey_;
-		RangeDescStrKey_ = _1.RangeDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharacterId_ = p1.CharacterId_;
+		NPCCharId_ = p1.NPCCharId_;
+		NPCLevel_ = p1.NPCLevel_;
+		OverridePropertiesTemplateGroupIds_ = p1.OverridePropertiesTemplateGroupIds_.Clone();
+		MonsterRefinerSpellCost_ = p1.MonsterRefinerSpellCost_;
+		SpellUseLimit_ = p1.SpellUseLimit_;
+		SpellCoolDown_ = p1.SpellCoolDown_;
+		InherentBufIds_ = p1.InherentBufIds_.Clone();
+		TalentId_ = p1.TalentId_.Clone();
+		InteractActionList_ = p1.InteractActionList_.Clone();
+		DefaultActionList_ = p1.DefaultActionList_.Clone();
+		CharacterPlaceType_ = p1.CharacterPlaceType_;
+		SpellEffects_ = p1.SpellEffects_.Clone();
+		SepllIcon_ = p1.SepllIcon_;
+		InitTag_ = p1.InitTag_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		SpellEffectNameStrKey_ = p1.SpellEffectNameStrKey_;
+		SpellEffectDescStrKey_ = p1.SpellEffectDescStrKey_;
+		SpellEffectDescOutOfBattleStrKey_ = p1.SpellEffectDescOutOfBattleStrKey_;
+		RangeDescStrKey_ = p1.RangeDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -439,111 +439,111 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenMonsterRefinerInfo);
+		return Equals(p1 as ConfigDataSouShenMonsterRefinerInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenMonsterRefinerInfo _1)
+	public bool Equals(ConfigDataSouShenMonsterRefinerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (NPCCharId != _1.NPCCharId)
+		if (NPCCharId != p1.NPCCharId)
 		{
 			return false;
 		}
-		if (NPCLevel != _1.NPCLevel)
+		if (NPCLevel != p1.NPCLevel)
 		{
 			return false;
 		}
-		if (!OverridePropertiesTemplateGroupIds_.Equals(_1.OverridePropertiesTemplateGroupIds_))
+		if (!OverridePropertiesTemplateGroupIds_.Equals(p1.OverridePropertiesTemplateGroupIds_))
 		{
 			return false;
 		}
-		if (MonsterRefinerSpellCost != _1.MonsterRefinerSpellCost)
+		if (MonsterRefinerSpellCost != p1.MonsterRefinerSpellCost)
 		{
 			return false;
 		}
-		if (SpellUseLimit != _1.SpellUseLimit)
+		if (SpellUseLimit != p1.SpellUseLimit)
 		{
 			return false;
 		}
-		if (SpellCoolDown != _1.SpellCoolDown)
+		if (SpellCoolDown != p1.SpellCoolDown)
 		{
 			return false;
 		}
-		if (!InherentBufIds_.Equals(_1.InherentBufIds_))
+		if (!InherentBufIds_.Equals(p1.InherentBufIds_))
 		{
 			return false;
 		}
-		if (!TalentId_.Equals(_1.TalentId_))
+		if (!TalentId_.Equals(p1.TalentId_))
 		{
 			return false;
 		}
-		if (!InteractActionList_.Equals(_1.InteractActionList_))
+		if (!InteractActionList_.Equals(p1.InteractActionList_))
 		{
 			return false;
 		}
-		if (!DefaultActionList_.Equals(_1.DefaultActionList_))
+		if (!DefaultActionList_.Equals(p1.DefaultActionList_))
 		{
 			return false;
 		}
-		if (CharacterPlaceType != _1.CharacterPlaceType)
+		if (CharacterPlaceType != p1.CharacterPlaceType)
 		{
 			return false;
 		}
-		if (!SpellEffects_.Equals(_1.SpellEffects_))
+		if (!SpellEffects_.Equals(p1.SpellEffects_))
 		{
 			return false;
 		}
-		if (SepllIcon != _1.SepllIcon)
+		if (SepllIcon != p1.SepllIcon)
 		{
 			return false;
 		}
-		if (InitTag != _1.InitTag)
+		if (InitTag != p1.InitTag)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		if (SpellEffectNameStrKey != _1.SpellEffectNameStrKey)
+		if (SpellEffectNameStrKey != p1.SpellEffectNameStrKey)
 		{
 			return false;
 		}
-		if (SpellEffectDescStrKey != _1.SpellEffectDescStrKey)
+		if (SpellEffectDescStrKey != p1.SpellEffectDescStrKey)
 		{
 			return false;
 		}
-		if (SpellEffectDescOutOfBattleStrKey != _1.SpellEffectDescOutOfBattleStrKey)
+		if (SpellEffectDescOutOfBattleStrKey != p1.SpellEffectDescOutOfBattleStrKey)
 		{
 			return false;
 		}
-		if (RangeDescStrKey != _1.RangeDescStrKey)
+		if (RangeDescStrKey != p1.RangeDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -634,97 +634,97 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharacterId);
 		}
 		if (NPCCharId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(NPCCharId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(NPCCharId);
 		}
 		if (NPCLevel != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(NPCLevel);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(NPCLevel);
 		}
-		OverridePropertiesTemplateGroupIds_.WriteTo(_1, _repeated_OverridePropertiesTemplateGroupIds_codec);
+		OverridePropertiesTemplateGroupIds_.WriteTo(p1, _repeated_OverridePropertiesTemplateGroupIds_codec);
 		if (MonsterRefinerSpellCost != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(MonsterRefinerSpellCost);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MonsterRefinerSpellCost);
 		}
 		if (SpellUseLimit != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SpellUseLimit);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SpellUseLimit);
 		}
 		if (SpellCoolDown != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SpellCoolDown);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SpellCoolDown);
 		}
-		InherentBufIds_.WriteTo(_1, _repeated_InherentBufIds_codec);
-		TalentId_.WriteTo(_1, _repeated_TalentId_codec);
-		InteractActionList_.WriteTo(_1, _repeated_InteractActionList_codec);
-		DefaultActionList_.WriteTo(_1, _repeated_DefaultActionList_codec);
+		InherentBufIds_.WriteTo(p1, _repeated_InherentBufIds_codec);
+		TalentId_.WriteTo(p1, _repeated_TalentId_codec);
+		InteractActionList_.WriteTo(p1, _repeated_InteractActionList_codec);
+		DefaultActionList_.WriteTo(p1, _repeated_DefaultActionList_codec);
 		if (CharacterPlaceType != CharacterPlaceType.CharacterPlaceType_Attack)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteEnum((int)CharacterPlaceType);
+			p1.WriteRawTag(112);
+			p1.WriteEnum((int)CharacterPlaceType);
 		}
-		SpellEffects_.WriteTo(_1, _repeated_SpellEffects_codec);
+		SpellEffects_.WriteTo(p1, _repeated_SpellEffects_codec);
 		if (SepllIcon.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(SepllIcon);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(SepllIcon);
 		}
 		if (InitTag != SouShenTag.SouShenTag_None)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteEnum((int)InitTag);
+			p1.WriteRawTag(136, 1);
+			p1.WriteEnum((int)InitTag);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (SpellEffectNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(162, 1);
-			_1.WriteString(SpellEffectNameStrKey);
+			p1.WriteRawTag(162, 1);
+			p1.WriteString(SpellEffectNameStrKey);
 		}
 		if (SpellEffectDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(170, 1);
-			_1.WriteString(SpellEffectDescStrKey);
+			p1.WriteRawTag(170, 1);
+			p1.WriteString(SpellEffectDescStrKey);
 		}
 		if (SpellEffectDescOutOfBattleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(178, 1);
-			_1.WriteString(SpellEffectDescOutOfBattleStrKey);
+			p1.WriteRawTag(178, 1);
+			p1.WriteString(SpellEffectDescOutOfBattleStrKey);
 		}
 		if (RangeDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(186, 1);
-			_1.WriteString(RangeDescStrKey);
+			p1.WriteRawTag(186, 1);
+			p1.WriteString(RangeDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -810,32 +810,32 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenMonsterRefinerInfo _1)
+	public void MergeFrom(ConfigDataSouShenMonsterRefinerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CharacterId != 0)
+		if (p1.CharacterId != 0)
 		{
-			CharacterId = _1.CharacterId;
+			CharacterId = p1.CharacterId;
 		}
-		if (_1.NPCCharId != 0)
+		if (p1.NPCCharId != 0)
 		{
-			NPCCharId = _1.NPCCharId;
+			NPCCharId = p1.NPCCharId;
 		}
-		if (_1.NPCLevel != 0)
+		if (p1.NPCLevel != 0)
 		{
-			NPCLevel = _1.NPCLevel;
+			NPCLevel = p1.NPCLevel;
 		}
 		if (OverridePropertiesTemplateGroupIds_ == CommonFields.DefaultInts)
 		{
 			OverridePropertiesTemplateGroupIds_ = CommonFields.TempInts;
-			OverridePropertiesTemplateGroupIds_.Add(_1.OverridePropertiesTemplateGroupIds_);
+			OverridePropertiesTemplateGroupIds_.Add(p1.OverridePropertiesTemplateGroupIds_);
 			if (OverridePropertiesTemplateGroupIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -847,24 +847,24 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 		else
 		{
-			OverridePropertiesTemplateGroupIds_.Add(_1.OverridePropertiesTemplateGroupIds_);
+			OverridePropertiesTemplateGroupIds_.Add(p1.OverridePropertiesTemplateGroupIds_);
 		}
-		if (_1.MonsterRefinerSpellCost != 0)
+		if (p1.MonsterRefinerSpellCost != 0)
 		{
-			MonsterRefinerSpellCost = _1.MonsterRefinerSpellCost;
+			MonsterRefinerSpellCost = p1.MonsterRefinerSpellCost;
 		}
-		if (_1.SpellUseLimit != 0)
+		if (p1.SpellUseLimit != 0)
 		{
-			SpellUseLimit = _1.SpellUseLimit;
+			SpellUseLimit = p1.SpellUseLimit;
 		}
-		if (_1.SpellCoolDown != 0)
+		if (p1.SpellCoolDown != 0)
 		{
-			SpellCoolDown = _1.SpellCoolDown;
+			SpellCoolDown = p1.SpellCoolDown;
 		}
 		if (InherentBufIds_ == CommonFields.DefaultInts)
 		{
 			InherentBufIds_ = CommonFields.TempInts;
-			InherentBufIds_.Add(_1.InherentBufIds_);
+			InherentBufIds_.Add(p1.InherentBufIds_);
 			if (InherentBufIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -876,12 +876,12 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 		else
 		{
-			InherentBufIds_.Add(_1.InherentBufIds_);
+			InherentBufIds_.Add(p1.InherentBufIds_);
 		}
 		if (TalentId_ == CommonFields.DefaultInts)
 		{
 			TalentId_ = CommonFields.TempInts;
-			TalentId_.Add(_1.TalentId_);
+			TalentId_.Add(p1.TalentId_);
 			if (TalentId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -893,12 +893,12 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 		else
 		{
-			TalentId_.Add(_1.TalentId_);
+			TalentId_.Add(p1.TalentId_);
 		}
 		if (InteractActionList_ == CommonFields.DefaultStrings)
 		{
 			InteractActionList_ = CommonFields.TempStrings;
-			InteractActionList_.Add(_1.InteractActionList_);
+			InteractActionList_.Add(p1.InteractActionList_);
 			if (InteractActionList_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -910,12 +910,12 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 		else
 		{
-			InteractActionList_.Add(_1.InteractActionList_);
+			InteractActionList_.Add(p1.InteractActionList_);
 		}
 		if (DefaultActionList_ == CommonFields.DefaultStrings)
 		{
 			DefaultActionList_ = CommonFields.TempStrings;
-			DefaultActionList_.Add(_1.DefaultActionList_);
+			DefaultActionList_.Add(p1.DefaultActionList_);
 			if (DefaultActionList_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -927,16 +927,16 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 		else
 		{
-			DefaultActionList_.Add(_1.DefaultActionList_);
+			DefaultActionList_.Add(p1.DefaultActionList_);
 		}
-		if (_1.CharacterPlaceType != CharacterPlaceType.CharacterPlaceType_Attack)
+		if (p1.CharacterPlaceType != CharacterPlaceType.CharacterPlaceType_Attack)
 		{
-			CharacterPlaceType = _1.CharacterPlaceType;
+			CharacterPlaceType = p1.CharacterPlaceType;
 		}
 		if (SpellEffects_ == CommonFields.DefaultInts)
 		{
 			SpellEffects_ = CommonFields.TempInts;
-			SpellEffects_.Add(_1.SpellEffects_);
+			SpellEffects_.Add(p1.SpellEffects_);
 			if (SpellEffects_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -948,72 +948,72 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 		else
 		{
-			SpellEffects_.Add(_1.SpellEffects_);
+			SpellEffects_.Add(p1.SpellEffects_);
 		}
-		if (_1.SepllIcon.Length != 0)
+		if (p1.SepllIcon.Length != 0)
 		{
-			SepllIcon = _1.SepllIcon;
+			SepllIcon = p1.SepllIcon;
 		}
-		if (_1.InitTag != SouShenTag.SouShenTag_None)
+		if (p1.InitTag != SouShenTag.SouShenTag_None)
 		{
-			InitTag = _1.InitTag;
+			InitTag = p1.InitTag;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescriptionStrKey.Length != 0)
+		if (p1.DescriptionStrKey.Length != 0)
 		{
-			DescriptionStrKey = _1.DescriptionStrKey;
+			DescriptionStrKey = p1.DescriptionStrKey;
 		}
-		if (_1.SpellEffectNameStrKey.Length != 0)
+		if (p1.SpellEffectNameStrKey.Length != 0)
 		{
-			SpellEffectNameStrKey = _1.SpellEffectNameStrKey;
+			SpellEffectNameStrKey = p1.SpellEffectNameStrKey;
 		}
-		if (_1.SpellEffectDescStrKey.Length != 0)
+		if (p1.SpellEffectDescStrKey.Length != 0)
 		{
-			SpellEffectDescStrKey = _1.SpellEffectDescStrKey;
+			SpellEffectDescStrKey = p1.SpellEffectDescStrKey;
 		}
-		if (_1.SpellEffectDescOutOfBattleStrKey.Length != 0)
+		if (p1.SpellEffectDescOutOfBattleStrKey.Length != 0)
 		{
-			SpellEffectDescOutOfBattleStrKey = _1.SpellEffectDescOutOfBattleStrKey;
+			SpellEffectDescOutOfBattleStrKey = p1.SpellEffectDescOutOfBattleStrKey;
 		}
-		if (_1.RangeDescStrKey.Length != 0)
+		if (p1.RangeDescStrKey.Length != 0)
 		{
-			RangeDescStrKey = _1.RangeDescStrKey;
+			RangeDescStrKey = p1.RangeDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 32u:
-				NPCCharId = _1.ReadInt32();
+				NPCCharId = p1.ReadInt32();
 				break;
 			case 40u:
-				NPCLevel = _1.ReadInt32();
+				NPCLevel = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (OverridePropertiesTemplateGroupIds_ == CommonFields.DefaultInts)
 				{
 					OverridePropertiesTemplateGroupIds_ = CommonFields.TempInts;
-					OverridePropertiesTemplateGroupIds_.AddEntriesFrom(_1, _repeated_OverridePropertiesTemplateGroupIds_codec);
+					OverridePropertiesTemplateGroupIds_.AddEntriesFrom(p1, _repeated_OverridePropertiesTemplateGroupIds_codec);
 					if (OverridePropertiesTemplateGroupIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1025,24 +1025,24 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 				}
 				else
 				{
-					OverridePropertiesTemplateGroupIds_.AddEntriesFrom(_1, _repeated_OverridePropertiesTemplateGroupIds_codec);
+					OverridePropertiesTemplateGroupIds_.AddEntriesFrom(p1, _repeated_OverridePropertiesTemplateGroupIds_codec);
 				}
 				break;
 			case 56u:
-				MonsterRefinerSpellCost = _1.ReadInt32();
+				MonsterRefinerSpellCost = p1.ReadInt32();
 				break;
 			case 64u:
-				SpellUseLimit = _1.ReadInt32();
+				SpellUseLimit = p1.ReadInt32();
 				break;
 			case 72u:
-				SpellCoolDown = _1.ReadInt32();
+				SpellCoolDown = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
 				if (InherentBufIds_ == CommonFields.DefaultInts)
 				{
 					InherentBufIds_ = CommonFields.TempInts;
-					InherentBufIds_.AddEntriesFrom(_1, _repeated_InherentBufIds_codec);
+					InherentBufIds_.AddEntriesFrom(p1, _repeated_InherentBufIds_codec);
 					if (InherentBufIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1054,7 +1054,7 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 				}
 				else
 				{
-					InherentBufIds_.AddEntriesFrom(_1, _repeated_InherentBufIds_codec);
+					InherentBufIds_.AddEntriesFrom(p1, _repeated_InherentBufIds_codec);
 				}
 				break;
 			case 88u:
@@ -1062,7 +1062,7 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 				if (TalentId_ == CommonFields.DefaultInts)
 				{
 					TalentId_ = CommonFields.TempInts;
-					TalentId_.AddEntriesFrom(_1, _repeated_TalentId_codec);
+					TalentId_.AddEntriesFrom(p1, _repeated_TalentId_codec);
 					if (TalentId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1074,14 +1074,14 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 				}
 				else
 				{
-					TalentId_.AddEntriesFrom(_1, _repeated_TalentId_codec);
+					TalentId_.AddEntriesFrom(p1, _repeated_TalentId_codec);
 				}
 				break;
 			case 98u:
 				if (InteractActionList_ == CommonFields.DefaultStrings)
 				{
 					InteractActionList_ = CommonFields.TempStrings;
-					InteractActionList_.AddEntriesFrom(_1, _repeated_InteractActionList_codec);
+					InteractActionList_.AddEntriesFrom(p1, _repeated_InteractActionList_codec);
 					if (InteractActionList_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -1093,14 +1093,14 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 				}
 				else
 				{
-					InteractActionList_.AddEntriesFrom(_1, _repeated_InteractActionList_codec);
+					InteractActionList_.AddEntriesFrom(p1, _repeated_InteractActionList_codec);
 				}
 				break;
 			case 106u:
 				if (DefaultActionList_ == CommonFields.DefaultStrings)
 				{
 					DefaultActionList_ = CommonFields.TempStrings;
-					DefaultActionList_.AddEntriesFrom(_1, _repeated_DefaultActionList_codec);
+					DefaultActionList_.AddEntriesFrom(p1, _repeated_DefaultActionList_codec);
 					if (DefaultActionList_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -1112,18 +1112,18 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 				}
 				else
 				{
-					DefaultActionList_.AddEntriesFrom(_1, _repeated_DefaultActionList_codec);
+					DefaultActionList_.AddEntriesFrom(p1, _repeated_DefaultActionList_codec);
 				}
 				break;
 			case 112u:
-				CharacterPlaceType_ = (CharacterPlaceType)_1.ReadEnum();
+				CharacterPlaceType_ = (CharacterPlaceType)p1.ReadEnum();
 				break;
 			case 120u:
 			case 122u:
 				if (SpellEffects_ == CommonFields.DefaultInts)
 				{
 					SpellEffects_ = CommonFields.TempInts;
-					SpellEffects_.AddEntriesFrom(_1, _repeated_SpellEffects_codec);
+					SpellEffects_.AddEntriesFrom(p1, _repeated_SpellEffects_codec);
 					if (SpellEffects_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1135,32 +1135,32 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 				}
 				else
 				{
-					SpellEffects_.AddEntriesFrom(_1, _repeated_SpellEffects_codec);
+					SpellEffects_.AddEntriesFrom(p1, _repeated_SpellEffects_codec);
 				}
 				break;
 			case 130u:
-				SepllIcon = string.Intern(_1.ReadString());
+				SepllIcon = string.Intern(p1.ReadString());
 				break;
 			case 136u:
-				InitTag_ = (SouShenTag)_1.ReadEnum();
+				InitTag_ = (SouShenTag)p1.ReadEnum();
 				break;
 			case 146u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 154u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			case 162u:
-				SpellEffectNameStrKey = string.Intern(_1.ReadString());
+				SpellEffectNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 170u:
-				SpellEffectDescStrKey = string.Intern(_1.ReadString());
+				SpellEffectDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 178u:
-				SpellEffectDescOutOfBattleStrKey = string.Intern(_1.ReadString());
+				SpellEffectDescOutOfBattleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 186u:
-				RangeDescStrKey = string.Intern(_1.ReadString());
+				RangeDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -151,18 +151,18 @@ public sealed class ConfigDataCurrencyInfo : IMessage<ConfigDataCurrencyInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCurrencyInfo(ConfigDataCurrencyInfo _1)
+	public ConfigDataCurrencyInfo(ConfigDataCurrencyInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CurrencyType_ = _1.CurrencyType_;
-		GotMaxDaily_ = _1.GotMaxDaily_;
-		GotMaxWeekly_ = _1.GotMaxWeekly_;
-		CanGmtModifyToMinus_ = _1.CanGmtModifyToMinus_;
-		AccumulateGotMax_ = _1.AccumulateGotMax_;
-		GetPathList_ = _1.GetPathList_.Clone();
-		SellInGiftInfos_ = _1.SellInGiftInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CurrencyType_ = p1.CurrencyType_;
+		GotMaxDaily_ = p1.GotMaxDaily_;
+		GotMaxWeekly_ = p1.GotMaxWeekly_;
+		CanGmtModifyToMinus_ = p1.CanGmtModifyToMinus_;
+		AccumulateGotMax_ = p1.AccumulateGotMax_;
+		GetPathList_ = p1.GetPathList_.Clone();
+		SellInGiftInfos_ = p1.SellInGiftInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -172,55 +172,55 @@ public sealed class ConfigDataCurrencyInfo : IMessage<ConfigDataCurrencyInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCurrencyInfo);
+		return Equals(p1 as ConfigDataCurrencyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCurrencyInfo _1)
+	public bool Equals(ConfigDataCurrencyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CurrencyType != _1.CurrencyType)
+		if (CurrencyType != p1.CurrencyType)
 		{
 			return false;
 		}
-		if (GotMaxDaily != _1.GotMaxDaily)
+		if (GotMaxDaily != p1.GotMaxDaily)
 		{
 			return false;
 		}
-		if (GotMaxWeekly != _1.GotMaxWeekly)
+		if (GotMaxWeekly != p1.GotMaxWeekly)
 		{
 			return false;
 		}
-		if (CanGmtModifyToMinus != _1.CanGmtModifyToMinus)
+		if (CanGmtModifyToMinus != p1.CanGmtModifyToMinus)
 		{
 			return false;
 		}
-		if (AccumulateGotMax != _1.AccumulateGotMax)
+		if (AccumulateGotMax != p1.AccumulateGotMax)
 		{
 			return false;
 		}
-		if (!GetPathList_.Equals(_1.GetPathList_))
+		if (!GetPathList_.Equals(p1.GetPathList_))
 		{
 			return false;
 		}
-		if (!SellInGiftInfos_.Equals(_1.SellInGiftInfos_))
+		if (!SellInGiftInfos_.Equals(p1.SellInGiftInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -267,43 +267,43 @@ public sealed class ConfigDataCurrencyInfo : IMessage<ConfigDataCurrencyInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CurrencyType != CurrencyType.CurrencyType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)CurrencyType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)CurrencyType);
 		}
 		if (GotMaxDaily != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(GotMaxDaily);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(GotMaxDaily);
 		}
 		if (GotMaxWeekly != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GotMaxWeekly);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GotMaxWeekly);
 		}
 		if (CanGmtModifyToMinus)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(CanGmtModifyToMinus);
+			p1.WriteRawTag(48);
+			p1.WriteBool(CanGmtModifyToMinus);
 		}
 		if (AccumulateGotMax != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(AccumulateGotMax);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(AccumulateGotMax);
 		}
-		GetPathList_.WriteTo(_1, _repeated_GetPathList_codec);
-		SellInGiftInfos_.WriteTo(_1, _repeated_SellInGiftInfos_codec);
+		GetPathList_.WriteTo(p1, _repeated_GetPathList_codec);
+		SellInGiftInfos_.WriteTo(p1, _repeated_SellInGiftInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -345,40 +345,40 @@ public sealed class ConfigDataCurrencyInfo : IMessage<ConfigDataCurrencyInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCurrencyInfo _1)
+	public void MergeFrom(ConfigDataCurrencyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CurrencyType != CurrencyType.CurrencyType_Unknow)
+		if (p1.CurrencyType != CurrencyType.CurrencyType_Unknow)
 		{
-			CurrencyType = _1.CurrencyType;
+			CurrencyType = p1.CurrencyType;
 		}
-		if (_1.GotMaxDaily != 0)
+		if (p1.GotMaxDaily != 0)
 		{
-			GotMaxDaily = _1.GotMaxDaily;
+			GotMaxDaily = p1.GotMaxDaily;
 		}
-		if (_1.GotMaxWeekly != 0)
+		if (p1.GotMaxWeekly != 0)
 		{
-			GotMaxWeekly = _1.GotMaxWeekly;
+			GotMaxWeekly = p1.GotMaxWeekly;
 		}
-		if (_1.CanGmtModifyToMinus)
+		if (p1.CanGmtModifyToMinus)
 		{
-			CanGmtModifyToMinus = _1.CanGmtModifyToMinus;
+			CanGmtModifyToMinus = p1.CanGmtModifyToMinus;
 		}
-		if (_1.AccumulateGotMax != 0)
+		if (p1.AccumulateGotMax != 0)
 		{
-			AccumulateGotMax = _1.AccumulateGotMax;
+			AccumulateGotMax = p1.AccumulateGotMax;
 		}
 		if (GetPathList_ == CommonFields.DefaultGetPathDatas)
 		{
 			GetPathList_ = CommonFields.TempGetPathDatas;
-			GetPathList_.Add(_1.GetPathList_);
+			GetPathList_.Add(p1.GetPathList_);
 			if (GetPathList_.Count != 0)
 			{
 				CommonFields.TempGetPathDatas = new RepeatedField<GetPathData>();
@@ -390,12 +390,12 @@ public sealed class ConfigDataCurrencyInfo : IMessage<ConfigDataCurrencyInfo>, I
 		}
 		else
 		{
-			GetPathList_.Add(_1.GetPathList_);
+			GetPathList_.Add(p1.GetPathList_);
 		}
 		if (SellInGiftInfos_ == CommonFields.DefaultGiftInfos)
 		{
 			SellInGiftInfos_ = CommonFields.TempGiftInfos;
-			SellInGiftInfos_.Add(_1.SellInGiftInfos_);
+			SellInGiftInfos_.Add(p1.SellInGiftInfos_);
 			if (SellInGiftInfos_.Count != 0)
 			{
 				CommonFields.TempGiftInfos = new RepeatedField<GiftInfo>();
@@ -407,45 +407,45 @@ public sealed class ConfigDataCurrencyInfo : IMessage<ConfigDataCurrencyInfo>, I
 		}
 		else
 		{
-			SellInGiftInfos_.Add(_1.SellInGiftInfos_);
+			SellInGiftInfos_.Add(p1.SellInGiftInfos_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CurrencyType_ = (CurrencyType)_1.ReadEnum();
+				CurrencyType_ = (CurrencyType)p1.ReadEnum();
 				break;
 			case 32u:
-				GotMaxDaily = _1.ReadInt32();
+				GotMaxDaily = p1.ReadInt32();
 				break;
 			case 40u:
-				GotMaxWeekly = _1.ReadInt32();
+				GotMaxWeekly = p1.ReadInt32();
 				break;
 			case 48u:
-				CanGmtModifyToMinus = _1.ReadBool();
+				CanGmtModifyToMinus = p1.ReadBool();
 				break;
 			case 56u:
-				AccumulateGotMax = _1.ReadInt32();
+				AccumulateGotMax = p1.ReadInt32();
 				break;
 			case 66u:
 				if (GetPathList_ == CommonFields.DefaultGetPathDatas)
 				{
 					GetPathList_ = CommonFields.TempGetPathDatas;
-					GetPathList_.AddEntriesFrom(_1, _repeated_GetPathList_codec);
+					GetPathList_.AddEntriesFrom(p1, _repeated_GetPathList_codec);
 					if (GetPathList_.Count != 0)
 					{
 						CommonFields.TempGetPathDatas = new RepeatedField<GetPathData>();
@@ -457,14 +457,14 @@ public sealed class ConfigDataCurrencyInfo : IMessage<ConfigDataCurrencyInfo>, I
 				}
 				else
 				{
-					GetPathList_.AddEntriesFrom(_1, _repeated_GetPathList_codec);
+					GetPathList_.AddEntriesFrom(p1, _repeated_GetPathList_codec);
 				}
 				break;
 			case 74u:
 				if (SellInGiftInfos_ == CommonFields.DefaultGiftInfos)
 				{
 					SellInGiftInfos_ = CommonFields.TempGiftInfos;
-					SellInGiftInfos_.AddEntriesFrom(_1, _repeated_SellInGiftInfos_codec);
+					SellInGiftInfos_.AddEntriesFrom(p1, _repeated_SellInGiftInfos_codec);
 					if (SellInGiftInfos_.Count != 0)
 					{
 						CommonFields.TempGiftInfos = new RepeatedField<GiftInfo>();
@@ -476,7 +476,7 @@ public sealed class ConfigDataCurrencyInfo : IMessage<ConfigDataCurrencyInfo>, I
 				}
 				else
 				{
-					SellInGiftInfos_.AddEntriesFrom(_1, _repeated_SellInGiftInfos_codec);
+					SellInGiftInfos_.AddEntriesFrom(p1, _repeated_SellInGiftInfos_codec);
 				}
 				break;
 			}

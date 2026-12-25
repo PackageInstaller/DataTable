@@ -9,7 +9,7 @@ public interface IRaffleDataContainerBase
 
 	IEnumerable<PinBallSlotMachine> GetAllPinBallSlotMachines();
 
-	IReadOnlyPinBallSlotMachine GetReadOnlyPinBallSlotMachineById(int _1);
+	IReadOnlyPinBallSlotMachine GetReadOnlyPinBallSlotMachineById(int p1);
 
 	IReadOnlyRaffle GetReadOnlyRaffle();
 

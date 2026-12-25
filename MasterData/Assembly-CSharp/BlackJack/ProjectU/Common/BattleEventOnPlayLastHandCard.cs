@@ -4,9 +4,9 @@ public class BattleEventOnPlayLastHandCard : BattleEvent
 {
 	public BattleSouShenCard Card => (BattleSouShenCard)m_params[0];
 
-	public BattleEventOnPlayLastHandCard(BattleSouShenCard _1)
+	public BattleEventOnPlayLastHandCard(BattleSouShenCard p1)
 	{
 		m_type = BattleEventType.BattleEventType_SouShen_OnPlayLastHandCard;
-		m_params[0] = _1;
+		m_params[0] = p1;
 	}
 }

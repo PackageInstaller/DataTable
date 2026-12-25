@@ -57,48 +57,48 @@ public class WangZhiYuanRewardBoxCtrl : UIControllerBase
 		m_rewardBtn.AddClickListener(OnRewardBtnClick);
 	}
 
-	public void FillInfo(AbyssReappearDamageReward _1, RewardState _1, float _1, int _1)
+	public void FillInfo(AbyssReappearDamageReward p1, RewardState p2, float p3, int p4)
 	{
-		m_reward = _1;
-		m_rewardState.SetToUIStateExtra(m_states[(int)_1]);
-		m_evaluateValueText.SetTextSafely(_1.ToString("0%"));
-		SetRewardIcon(_1);
+		m_reward = p1;
+		m_rewardState.SetToUIStateExtra(m_states[(int)p2]);
+		m_evaluateValueText.SetTextSafely(p3.ToString("0%"));
+		SetRewardIcon(p1);
 		m_redPoint.mDynamicParams.Clear();
-		m_redPoint.mDynamicParams.Add(_1.ToString());
-		m_redPoint.mDynamicParams.Add(_1.EvaluateValue.ToString());
-		m_redPoint._0024Fpb();
+		m_redPoint.mDynamicParams.Add(p4.ToString());
+		m_redPoint.mDynamicParams.Add(p1.EvaluateValue.ToString());
+		m_redPoint._0024nPb();
 	}
 
-	public void FillInfo(AbyssReappearDamageReward _1, RewardState _1, int _1, int _1)
+	public void FillInfo(AbyssReappearDamageReward p1, RewardState p2, int p3, int p4)
 	{
-		m_reward = _1;
-		m_rewardState.SetToUIStateExtra(m_states[(int)_1]);
-		m_evaluateValueText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(_1));
-		SetRewardIcon(_1);
+		m_reward = p1;
+		m_rewardState.SetToUIStateExtra(m_states[(int)p2]);
+		m_evaluateValueText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(p3));
+		SetRewardIcon(p1);
 		m_redPoint.mDynamicParams.Clear();
-		m_redPoint.mDynamicParams.Add(_1.ToString());
-		m_redPoint.mDynamicParams.Add(_1.EvaluateValue.ToString());
-		m_redPoint._0024Fpb();
+		m_redPoint.mDynamicParams.Add(p4.ToString());
+		m_redPoint.mDynamicParams.Add(p1.EvaluateValue.ToString());
+		m_redPoint._0024nPb();
 	}
 
-	private void SetRewardIcon(AbyssReappearDamageReward _1)
+	private void SetRewardIcon(AbyssReappearDamageReward p1)
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.DropId, out var _2);
-		if (_2.Count > 0)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1.DropId, out var p2);
+		if (p2.Count > 0)
 		{
-			UIUtility.SetItemIcon(m_rewardIcon, _2.get_Item(0).m_itemId, _2.get_Item(0).m_type);
-			UIUtility.SetItemIcon(m_rewardIconOpen, _2.get_Item(0).m_itemId, _2.get_Item(0).m_type);
-			m_rewardCount.SetTextSafely(_2.get_Item(0).m_count.ToString());
+			UIUtility.SetItemIcon(m_rewardIcon, p2.get_Item(0).m_itemId, p2.get_Item(0).m_type);
+			UIUtility.SetItemIcon(m_rewardIconOpen, p2.get_Item(0).m_itemId, p2.get_Item(0).m_type);
+			m_rewardCount.SetTextSafely(p2.get_Item(0).m_count.ToString());
 		}
-		m_zhuanShuTag.SetActiveSafely(SpecificMaterialUtility.IsExclusiveMaterial(_2.get_Item(0).m_itemId, out var _));
-		if (SpecificMaterialUtility.IsTimeLimitItem(_2.get_Item(0).m_itemId, out var _, out var _5))
+		m_zhuanShuTag.SetActiveSafely(SpecificMaterialUtility.IsExclusiveMaterial(p2.get_Item(0).m_itemId, out var _));
+		if (SpecificMaterialUtility.IsTimeLimitItem(p2.get_Item(0).m_itemId, out var _, out var p5))
 		{
-			m_timeLimitState.SetActiveSafely(_1: true);
-			m_timeLimitState.SetToUIStateExtra(_5);
+			m_timeLimitState.SetActiveSafely(p2: true);
+			m_timeLimitState.SetToUIStateExtra(p5);
 		}
 		else
 		{
-			m_timeLimitState.SetActiveSafely(_1: false);
+			m_timeLimitState.SetActiveSafely(p2: false);
 		}
 	}
 

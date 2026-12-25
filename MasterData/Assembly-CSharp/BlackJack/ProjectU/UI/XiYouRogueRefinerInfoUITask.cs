@@ -7,7 +7,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XiYouRogueRefinerInfoUITask(string _1) : UITask(typeof(XiYouRogueRefinerInfoUITask).Name)
+public class XiYouRogueRefinerInfoUITask(string p1) : UITask(typeof(XiYouRogueRefinerInfoUITask).Name)
 {
 	private int m_refinerGroupId;
 
@@ -38,31 +38,31 @@ public class XiYouRogueRefinerInfoUITask(string _1) : UITask(typeof(XiYouRogueRe
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static XiYouRogueRefinerInfoUITask StartUITask(UIIntent _1, GameObject _1, int _1, Action<bool> _1 = null)
+	public static XiYouRogueRefinerInfoUITask StartUITask(UIIntent p1, GameObject p2, int p3, Action<bool> p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouRogueRefinerInfoUITask).Name);
-		uIIntentReturnable.SetParam("wpos", (null != _1) ? _1.transform.position : Vector3.zero);
-		uIIntentReturnable.SetParam("id", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as XiYouRogueRefinerInfoUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(XiYouRogueRefinerInfoUITask).Name);
+		uIIntentReturnable.SetParam("wpos", (null != p2) ? p2.transform.position : Vector3.zero);
+		uIIntentReturnable.SetParam("id", p3);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p4) as XiYouRogueRefinerInfoUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -95,30 +95,30 @@ public class XiYouRogueRefinerInfoUITask(string _1) : UITask(typeof(XiYouRogueRe
 		m_mainCtrl.UpdatePanelInfo(flag, m_refinerGroupId, structParam);
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		if ((m_currIntent as UIIntentReturnable).PrevTaskIntent != null)
 		{
 			ReturnPrevUITask();
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnHintButtonClick(UIControllerBase _1)
+	private void OnHintButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Xiyou);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_refinerGroupId = uIIntentCustom.GetStructParam<int>("id");
 		}

@@ -15,9 +15,9 @@ public class ArenaBattleFinishedNetTask : BattleFinishedNetTask
 
 	public int ArenaPointValueChanged { get; private set; }
 
-	public ArenaBattleFinishedNetTask(BattleRecord _1)
+	public ArenaBattleFinishedNetTask(BattleRecord p1)
 	{
-		m_record = _1;
+		m_record = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -48,12 +48,12 @@ public class ArenaBattleFinishedNetTask : BattleFinishedNetTask
 		}
 	}
 
-	private void OnRiftSectionBattleFinishAck(int _1, List<BagItem> _1, int _1, bool _1)
+	private void OnRiftSectionBattleFinishAck(int p1, List<BagItem> p2, int p3, bool p4)
 	{
-		m_result = _1;
-		Rewards = _1;
-		IsWin = _1;
-		ArenaPointValueChanged = _1;
+		m_result = p1;
+		Rewards = p2;
+		IsWin = p4;
+		ArenaPointValueChanged = p3;
 		Stop();
 	}
 }

@@ -4,13 +4,13 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufActiveCondIsInSkillCopyProcess : ActorBufActiveCondBase
 {
-	public ActorBufActiveCondIsInSkillCopyProcess(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondIsInSkillCopyProcess(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		return _1._0024al()._0024SjC();
+		return p1._0024al()._0024QkC();
 	}
 }

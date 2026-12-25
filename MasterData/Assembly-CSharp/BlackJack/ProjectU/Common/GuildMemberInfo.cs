@@ -8,55 +8,55 @@ namespace BlackJack.ProjectU.Common;
 public class GuildMemberInfo
 {
 	[CompilerGenerated]
-	private string _0024TIA;
+	private string _0024LjA;
 
 	[CompilerGenerated]
-	private UserSummary _0024uIA;
+	private UserSummary _0024mjA;
 
 	[CompilerGenerated]
-	private int _0024UIA;
+	private int _0024MjA;
 
 	[CompilerGenerated]
-	private GuildTitle _0024vIA;
+	private GuildTitle _0024njA;
 
 	[CompilerGenerated]
-	private DateTime _0024VIA;
+	private DateTime _0024NjA;
 
 	[CompilerGenerated]
-	private int _0024wIA;
+	private int _0024ojA;
 
 	[CompilerGenerated]
-	private int _0024WIA;
+	private int _0024OjA;
 
 	[CompilerGenerated]
-	private int _0024xIA;
+	private int _0024pjA;
 
 	[CompilerGenerated]
-	private int _0024XIA;
+	private int _0024PjA;
 
 	[CompilerGenerated]
-	private int _0024yIA;
+	private int _0024qjA;
 
 	[CompilerGenerated]
-	private int _0024YIA;
+	private int _0024QjA;
 
 	[CompilerGenerated]
-	private bool _0024zIA;
+	private bool _0024rjA;
 
 	[CompilerGenerated]
-	private bool _0024ZIA;
+	private bool _0024RjA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024TIA;
+			return _0024LjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TIA = value;
+			_0024LjA = value;
 		}
 	}
 
@@ -65,12 +65,12 @@ public class GuildMemberInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024uIA;
+			return _0024mjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uIA = value;
+			_0024mjA = value;
 		}
 	}
 
@@ -79,12 +79,12 @@ public class GuildMemberInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UIA;
+			return _0024MjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UIA = value;
+			_0024MjA = value;
 		}
 	}
 
@@ -95,12 +95,12 @@ public class GuildMemberInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vIA;
+			return _0024njA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vIA = value;
+			_0024njA = value;
 		}
 	}
 
@@ -109,12 +109,12 @@ public class GuildMemberInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VIA;
+			return _0024NjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VIA = value;
+			_0024NjA = value;
 		}
 	}
 
@@ -123,12 +123,12 @@ public class GuildMemberInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wIA;
+			return _0024ojA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wIA = value;
+			_0024ojA = value;
 		}
 	}
 
@@ -137,12 +137,12 @@ public class GuildMemberInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WIA;
+			return _0024OjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WIA = value;
+			_0024OjA = value;
 		}
 	}
 
@@ -151,12 +151,12 @@ public class GuildMemberInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xIA;
+			return _0024pjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xIA = value;
+			_0024pjA = value;
 		}
 	}
 
@@ -165,12 +165,12 @@ public class GuildMemberInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XIA;
+			return _0024PjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XIA = value;
+			_0024PjA = value;
 		}
 	}
 
@@ -179,12 +179,12 @@ public class GuildMemberInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yIA;
+			return _0024qjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yIA = value;
+			_0024qjA = value;
 		}
 	}
 
@@ -193,12 +193,12 @@ public class GuildMemberInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YIA;
+			return _0024QjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YIA = value;
+			_0024QjA = value;
 		}
 	}
 
@@ -207,12 +207,12 @@ public class GuildMemberInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zIA;
+			return _0024rjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zIA = value;
+			_0024rjA = value;
 		}
 	}
 
@@ -221,12 +221,12 @@ public class GuildMemberInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZIA;
+			return _0024RjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZIA = value;
+			_0024RjA = value;
 		}
 	}
 }

@@ -12,13 +12,13 @@ public class BattleEfxTreasureBoxView : BattleTreasureBoxView
 
 	protected override void OnInit()
 	{
-		m_closeEfxObj.SetActiveSafely(_1: true);
-		m_openEfxObj.SetActiveSafely(_1: false);
+		m_closeEfxObj.SetActiveSafely(p2: true);
+		m_openEfxObj.SetActiveSafely(p2: false);
 	}
 
 	protected override void OnOpen()
 	{
-		m_closeEfxObj.SetActiveSafely(_1: false);
-		m_openEfxObj.SetActiveSafely(_1: true);
+		m_closeEfxObj.SetActiveSafely(p2: false);
+		m_openEfxObj.SetActiveSafely(p2: true);
 	}
 }

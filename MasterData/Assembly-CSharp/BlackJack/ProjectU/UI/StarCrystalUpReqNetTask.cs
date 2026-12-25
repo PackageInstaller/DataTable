@@ -13,11 +13,11 @@ public class StarCrystalUpReqNetTask : NetWorkTaskBase
 
 	public int m_randomCrystalID;
 
-	public StarCrystalUpReqNetTask(int _1, int _1, int _1)
+	public StarCrystalUpReqNetTask(int p1, int p2, int p3)
 	{
-		m_chrID = _1;
-		m_slotID = _1;
-		m_matID = _1;
+		m_chrID = p1;
+		m_slotID = p2;
+		m_matID = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -35,10 +35,10 @@ public class StarCrystalUpReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCharacterStarCrystalCondenseAck(int _1, int _1, int _1, int _1, int _1, int _1, int _1, int _1)
+	private void OnCharacterStarCrystalCondenseAck(int p1, int p2, int p3, int p4, int p5, int p6, int p7, int p8)
 	{
-		Result = _1;
-		m_randomCrystalID = _1;
+		Result = p1;
+		m_randomCrystalID = p5;
 		Stop();
 	}
 

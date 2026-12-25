@@ -9,9 +9,9 @@ public sealed class SoulStoneRefinePropNetTask : NetWorkTaskBase
 
 	public bool m_bsuc;
 
-	public SoulStoneRefinePropNetTask(long _1)
+	public SoulStoneRefinePropNetTask(long p1)
 	{
-		m_soulInstanceId = _1;
+		m_soulInstanceId = p1;
 		m_autoRetry = false;
 	}
 
@@ -20,9 +20,9 @@ public sealed class SoulStoneRefinePropNetTask : NetWorkTaskBase
 		base.RegisterNetworkEvent();
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			projectUPlayerContext.EventOnSoulRedefineAck += (int num, bool flag) =>
+			projectUPlayerContext.EventOnSoulRedefineAck += (int p1, bool p2) =>
 			{
-				OnSoulPropRedefineAck(num, flag);
+				OnSoulPropRedefineAck(p1, p2);
 			};
 		}
 	}
@@ -32,17 +32,17 @@ public sealed class SoulStoneRefinePropNetTask : NetWorkTaskBase
 		base.UnregisterNetworkEvent();
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			projectUPlayerContext.EventOnSoulRedefineAck -= (int num, bool flag) =>
+			projectUPlayerContext.EventOnSoulRedefineAck -= (int p1, bool p2) =>
 			{
-				OnSoulPropRedefineAck(num, flag);
+				OnSoulPropRedefineAck(p1, p2);
 			};
 		}
 	}
 
-	private void OnSoulPropRedefineAck(int _1, bool _1)
+	private void OnSoulPropRedefineAck(int p1, bool p2)
 	{
-		Result = _1;
-		m_bsuc = _1;
+		Result = p1;
+		m_bsuc = p2;
 		Stop();
 	}
 

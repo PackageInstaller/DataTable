@@ -98,16 +98,16 @@ public sealed class ProSBSectHuanShouBattleInstanceInfo : IMessage<ProSBSectHuan
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectHuanShouBattleInstanceInfo(ProSBSectHuanShouBattleInstanceInfo _1)
+	public ProSBSectHuanShouBattleInstanceInfo(ProSBSectHuanShouBattleInstanceInfo p1)
 		: this()
 	{
-		HuanShouId_ = _1.HuanShouId_;
-		Level_ = _1.Level_;
-		PropertyInfo_ = _1.PropertyInfo_.Clone();
-		ElementInfo_ = _1.ElementInfo_.Clone();
-		CrystalTermBuffList_ = _1.CrystalTermBuffList_.Clone();
-		CrystalPlateBuffList_ = _1.CrystalPlateBuffList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		HuanShouId_ = p1.HuanShouId_;
+		Level_ = p1.Level_;
+		PropertyInfo_ = p1.PropertyInfo_.Clone();
+		ElementInfo_ = p1.ElementInfo_.Clone();
+		CrystalTermBuffList_ = p1.CrystalTermBuffList_.Clone();
+		CrystalPlateBuffList_ = p1.CrystalPlateBuffList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -117,47 +117,47 @@ public sealed class ProSBSectHuanShouBattleInstanceInfo : IMessage<ProSBSectHuan
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectHuanShouBattleInstanceInfo);
+		return Equals(p1 as ProSBSectHuanShouBattleInstanceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectHuanShouBattleInstanceInfo _1)
+	public bool Equals(ProSBSectHuanShouBattleInstanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (HuanShouId != _1.HuanShouId)
+		if (HuanShouId != p1.HuanShouId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (!PropertyInfo_.Equals(_1.PropertyInfo_))
+		if (!PropertyInfo_.Equals(p1.PropertyInfo_))
 		{
 			return false;
 		}
-		if (!ElementInfo_.Equals(_1.ElementInfo_))
+		if (!ElementInfo_.Equals(p1.ElementInfo_))
 		{
 			return false;
 		}
-		if (!CrystalTermBuffList_.Equals(_1.CrystalTermBuffList_))
+		if (!CrystalTermBuffList_.Equals(p1.CrystalTermBuffList_))
 		{
 			return false;
 		}
-		if (!CrystalPlateBuffList_.Equals(_1.CrystalPlateBuffList_))
+		if (!CrystalPlateBuffList_.Equals(p1.CrystalPlateBuffList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -190,25 +190,25 @@ public sealed class ProSBSectHuanShouBattleInstanceInfo : IMessage<ProSBSectHuan
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (HuanShouId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(HuanShouId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(HuanShouId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Level);
 		}
-		PropertyInfo_.WriteTo(_1, _repeated_PropertyInfo_codec);
-		ElementInfo_.WriteTo(_1, _repeated_ElementInfo_codec);
-		CrystalTermBuffList_.WriteTo(_1, _repeated_CrystalTermBuffList_codec);
-		CrystalPlateBuffList_.WriteTo(_1, _repeated_CrystalPlateBuffList_codec);
+		PropertyInfo_.WriteTo(p1, _repeated_PropertyInfo_codec);
+		ElementInfo_.WriteTo(p1, _repeated_ElementInfo_codec);
+		CrystalTermBuffList_.WriteTo(p1, _repeated_CrystalTermBuffList_codec);
+		CrystalPlateBuffList_.WriteTo(p1, _repeated_CrystalPlateBuffList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -236,56 +236,56 @@ public sealed class ProSBSectHuanShouBattleInstanceInfo : IMessage<ProSBSectHuan
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectHuanShouBattleInstanceInfo _1)
+	public void MergeFrom(ProSBSectHuanShouBattleInstanceInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.HuanShouId != 0)
+			if (p1.HuanShouId != 0)
 			{
-				HuanShouId = _1.HuanShouId;
+				HuanShouId = p1.HuanShouId;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			PropertyInfo_.Add(_1.PropertyInfo_);
-			ElementInfo_.Add(_1.ElementInfo_);
-			CrystalTermBuffList_.Add(_1.CrystalTermBuffList_);
-			CrystalPlateBuffList_.Add(_1.CrystalPlateBuffList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			PropertyInfo_.Add(p1.PropertyInfo_);
+			ElementInfo_.Add(p1.ElementInfo_);
+			CrystalTermBuffList_.Add(p1.CrystalTermBuffList_);
+			CrystalPlateBuffList_.Add(p1.CrystalPlateBuffList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				HuanShouId = _1.ReadInt32();
+				HuanShouId = p1.ReadInt32();
 				break;
 			case 16u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 26u:
-				PropertyInfo_.AddEntriesFrom(_1, _repeated_PropertyInfo_codec);
+				PropertyInfo_.AddEntriesFrom(p1, _repeated_PropertyInfo_codec);
 				break;
 			case 34u:
-				ElementInfo_.AddEntriesFrom(_1, _repeated_ElementInfo_codec);
+				ElementInfo_.AddEntriesFrom(p1, _repeated_ElementInfo_codec);
 				break;
 			case 40u:
 			case 42u:
-				CrystalTermBuffList_.AddEntriesFrom(_1, _repeated_CrystalTermBuffList_codec);
+				CrystalTermBuffList_.AddEntriesFrom(p1, _repeated_CrystalTermBuffList_codec);
 				break;
 			case 48u:
 			case 50u:
-				CrystalPlateBuffList_.AddEntriesFrom(_1, _repeated_CrystalPlateBuffList_codec);
+				CrystalPlateBuffList_.AddEntriesFrom(p1, _repeated_CrystalPlateBuffList_codec);
 				break;
 			}
 		}

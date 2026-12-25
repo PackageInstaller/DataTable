@@ -37,32 +37,32 @@ public class HotSpringLevelUIItemUIController : UIControllerBase
 	[AutoBind("./TongGuan", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_passIcon;
 
-	public void UpdateView(ConfigDataHotSpringLevelInfo _1)
+	public void UpdateView(ConfigDataHotSpringLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		m_levelNameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		m_passIcon.SetActiveSafely(_1: false);
+		m_levelNameText.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		m_passIcon.SetActiveSafely(p2: false);
 		m_mainUIStateController.SetToUIStateExtra("Grey");
-		_ = _1.ID;
+		_ = p1.ID;
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		int passSocre = _1.PassSocre;
+		int passSocre = p1.PassSocre;
 		if (passSocre != 0)
 		{
 			m_scoreText.text = passSocre.ToString();
-			if (gamePlayer._0024DXd(_1.ID) >= passSocre)
+			if (gamePlayer._0024FYd(p1.ID) >= passSocre)
 			{
 				m_mainUIStateController.SetToUIStateExtra("Normal");
-				m_passIcon.SetActiveSafely(_1: true);
+				m_passIcon.SetActiveSafely(p2: true);
 				return;
 			}
 			ILBSpringFestivalOperationalBase festivalInfo = FestivalUtility.GetFestivalInfo();
-			if (festivalInfo != null && festivalInfo._0024sje() < _1.SpringFestivalLevel)
+			if (festivalInfo != null && festivalInfo._0024hKe() < p1.SpringFestivalLevel)
 			{
-				_ = _1.SpringFestivalLevel;
-				string text = ConfigDataUtils._0024MGb(_1.UnlockConditionDescStrKey);
+				_ = p1.SpringFestivalLevel;
+				string text = ConfigDataUtils._0024Shb(p1.UnlockConditionDescStrKey);
 				Match match = Regex.Match(text, "\\d+");
 				string[] separator = new string[1] { match.Value };
 				string[] array = text.Split(separator, StringSplitOptions.None);
@@ -79,10 +79,10 @@ public class HotSpringLevelUIItemUIController : UIControllerBase
 		else
 		{
 			ILBSpringFestivalOperationalBase festivalInfo2 = FestivalUtility.GetFestivalInfo();
-			if (festivalInfo2 != null && festivalInfo2._0024sje() < _1.SpringFestivalLevel)
+			if (festivalInfo2 != null && festivalInfo2._0024hKe() < p1.SpringFestivalLevel)
 			{
-				_ = _1.SpringFestivalLevel;
-				string text2 = ConfigDataUtils._0024MGb(_1.UnlockConditionDescStrKey);
+				_ = p1.SpringFestivalLevel;
+				string text2 = ConfigDataUtils._0024Shb(p1.UnlockConditionDescStrKey);
 				Match match2 = Regex.Match(text2, "\\d+");
 				string[] separator2 = new string[1] { match2.Value };
 				string[] array2 = text2.Split(separator2, StringSplitOptions.None);
@@ -93,7 +93,7 @@ public class HotSpringLevelUIItemUIController : UIControllerBase
 			else
 			{
 				m_mainUIStateController.SetToUIStateExtra("Normal");
-				m_scoreText.text = gamePlayer._0024DXd(_1.ID).ToString();
+				m_scoreText.text = gamePlayer._0024FYd(p1.ID).ToString();
 			}
 		}
 	}

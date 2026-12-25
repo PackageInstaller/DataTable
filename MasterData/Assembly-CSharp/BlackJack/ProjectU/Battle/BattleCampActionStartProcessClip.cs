@@ -26,7 +26,7 @@ public class BattleCampActionStartProcessClip : ActionProcessClip
 			return;
 		}
 		int curTurnNum = BattleStaticVar.curTurnNum;
-		BattleStaticVar.curTurnNum = Singleton<BattleManager>.Instance.mainBattle._0024izC() + 1;
+		BattleStaticVar.curTurnNum = Singleton<BattleManager>.Instance.mainBattle._0024jad() + 1;
 		m_isSwitchTurn = curTurnNum != BattleStaticVar.curTurnNum;
 		ActionProcessBattleCampActionStart actionProcessBattleCampActionStart = m_actionProcess as ActionProcessBattleCampActionStart;
 		BattleCamp battleCamp = actionProcessBattleCampActionStart.m_battleCamp;
@@ -34,23 +34,23 @@ public class BattleCampActionStartProcessClip : ActionProcessClip
 		BattleStaticVar.activeCamp = actionProcessBattleCampActionStart.m_battleCamp;
 		if (BattleStaticVar.isSkippingBattlePerformance)
 		{
-			Singleton<EventManager>.Instance._0024xNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, battleCamp, _1: false, m_isSwitchTurn, null);
+			Singleton<EventManager>.Instance._0024dOb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, battleCamp, p3: false, m_isSwitchTurn, null);
 			End();
 			return;
 		}
 		int trunCount = 1;
 		if (Singleton<BattleManager>.Instance.curBattleState != null && Singleton<BattleManager>.Instance.curBattleState.battleInstance != null)
 		{
-			trunCount = Singleton<BattleManager>.Instance.curBattleState.battleInstance._0024izC() + 1;
+			trunCount = Singleton<BattleManager>.Instance.curBattleState.battleInstance._0024jad() + 1;
 		}
-		Singleton<EventManager>.Instance._0024xNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, battleCamp, _1: true, m_isSwitchTurn, () =>
+		Singleton<EventManager>.Instance._0024dOb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, battleCamp, p3: true, m_isSwitchTurn, () =>
 		{
-			Singleton<EventManager>.Instance._0024wNb(EventID.Battle_TeamActiveChangePerfromOver, trunCount, (int)battleCamp);
+			Singleton<EventManager>.Instance._0024cOb(EventID.Battle_TeamActiveChangePerfromOver, trunCount, (int)battleCamp);
 			TryHandleTeamActiveEnd();
 		});
 		if (m_isSwitchTurn && trunCount > 1)
 		{
-			bool flag = DeviceInfoRatingHelper._0024mNb() && Singleton<BattleManager>.Instance.NeedUnloadUnusedRes();
+			bool flag = DeviceInfoRatingHelper._0024sob() && Singleton<BattleManager>.Instance.NeedUnloadUnusedRes();
 			if ((trunCount > 1 && trunCount % 4 == 0) | flag)
 			{
 				Singleton<BattleManager>.Instance.UnLoadUnusedResInBattle();
@@ -79,28 +79,28 @@ public class BattleCampActionStartProcessClip : ActionProcessClip
 		}
 	}
 
-	private void HandleCampActionStarting(BattleCamp _1)
+	private void HandleCampActionStarting(BattleCamp p1)
 	{
 		BattleStaticVar.isPlayerTurnEnd = false;
 		if (BattleSceneActorManager.Instance == null || !Singleton<BattleManager>.HasInstance || Singleton<BattleManager>.Instance.mainBattle == null)
 		{
 			return;
 		}
-		BattleRuleType battleRule = Singleton<BattleManager>.Instance.mainBattle._0024gdd().BattleRule;
+		BattleRuleType battleRule = Singleton<BattleManager>.Instance.mainBattle._0024ied().BattleRule;
 		if (battleRule == BattleRuleType.BattleRuleType_Rotation || battleRule == BattleRuleType.BattleRuleType_RotationTeamAFirst || battleRule == BattleRuleType.BattleRuleType_RotationTeamBFirst)
 		{
 			if (m_isSwitchTurn)
 			{
-				BattleSceneActorManager.Instance.RevertAllActorActionState(_1);
+				BattleSceneActorManager.Instance.RevertAllActorActionState(p1);
 			}
 		}
 		else
 		{
-			BattleSceneActorManager.Instance.RevertAllActorActionState(_1);
+			BattleSceneActorManager.Instance.RevertAllActorActionState(p1);
 		}
 	}
 
-	protected override void OnUpdate(float _1)
+	protected override void OnUpdate(float p1)
 	{
 		if (m_isWaitHandle && isStart && !CheckBlocked())
 		{

@@ -11,7 +11,7 @@ using IngameDebugConsole;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SouShenEntryUITask(string _1) : UITask(typeof(SouShenEntryUITask).Name)
+public sealed class SouShenEntryUITask(string p1) : UITask(typeof(SouShenEntryUITask).Name)
 {
 	private SouShenEntryUIController m_mainCtrl;
 
@@ -41,31 +41,31 @@ public sealed class SouShenEntryUITask(string _1) : UITask(typeof(SouShenEntryUI
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
 	[ConsoleMethod("soushenentry", "搜神总入口", new string[] { })]
-	public static SouShenEntryUITask StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static SouShenEntryUITask StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SouShenEntryUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as SouShenEntryUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(SouShenEntryUITask).Name);
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2) as SouShenEntryUITask;
 	}
 
 	public static bool HasRootRedPoint()
 	{
-		PlayerBasicRedPointInfo playerBasicRedPointInfo = GameStaticVar.gamePlayer._0024UjD();
-		if (playerBasicRedPointInfo != null && playerBasicRedPointInfo.Inited && !playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Card))
+		PlayerBasicRedPointInfo playerBasicRedPointInfo = GameStaticVar.gamePlayer._0024WkD();
+		if (playerBasicRedPointInfo != null && playerBasicRedPointInfo.Inited && !playerBasicRedPointInfo._0024yKb(RedPointType.RedPointType_Card))
 		{
 			return false;
 		}
 		MentorVolumeUITask.UpdateRedPoint();
 		HallUtils.UpdateRedPoint();
 		bool flag = XiYouRogueEnterUIUtil.IsMissionComplete();
-		bool flag2 = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall) > 0;
-		bool flag3 = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_MENTORVOLUME) > 0;
-		return !GameStaticVar.gamePlayer._0024Vzd(GameFunctionType.GameFunctionType_SouShenEntry) | flag | flag2 | flag3;
+		bool flag2 = Singleton<RedPointSystem>.Instance._0024XPb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall) > 0;
+		bool flag3 = Singleton<RedPointSystem>.Instance._0024XPb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_MENTORVOLUME) > 0;
+		return !GameStaticVar.gamePlayer._0024XaD(GameFunctionType.GameFunctionType_SouShenEntry) | flag | flag2 | flag3;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -78,16 +78,16 @@ public sealed class SouShenEntryUITask(string _1) : UITask(typeof(SouShenEntryUI
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -140,27 +140,27 @@ public sealed class SouShenEntryUITask(string _1) : UITask(typeof(SouShenEntryUI
 
 	protected override void UpdateView()
 	{
-		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
-		m_mainCtrl.ShowUI(flag);
+		bool p = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
+		m_mainCtrl.ShowUI(p);
 	}
 
 	protected override void PostUpdateView()
 	{
 		base.PostUpdateView();
 		SouShenUIUtility.UpdateRedPoint();
-		GameStaticVar.gamePlayer._0024Xzd(GameFunctionType.GameFunctionType_SouShenEntry, 1);
+		GameStaticVar.gamePlayer._0024ZaD(GameFunctionType.GameFunctionType_SouShenEntry, 1);
 	}
 
-	private void OnTravelButtonClick(UIControllerBase _1)
+	private void OnTravelButtonClick(UIControllerBase p1)
 	{
-		if (TravelMissionUITask.IsOpen(_1: true))
+		if (TravelMissionUITask.IsOpen(p1: true))
 		{
 			TravelMissionUITask.StartUITask(m_currIntent);
 			Pause();
 		}
 	}
 
-	private void OnCardLibraryButtonClick(UIControllerBase _1)
+	private void OnCardLibraryButtonClick(UIControllerBase p1)
 	{
 		SouShenCardLibraryUITask.StartUITask(m_currIntent, SouShenCardType.SouShenCardType_Monster);
 		Pause();
@@ -180,9 +180,9 @@ public sealed class SouShenEntryUITask(string _1) : UITask(typeof(SouShenEntryUI
 		QuickEnterUITask.SetBelongUITask(this);
 	}
 
-	private void OnCurrencyItemClick(int _1, ItemType _1)
+	private void OnCurrencyItemClick(int p1, ItemType p2)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, CurrentIntent);
+		ItemGetApproachUITask.StartUITask(p2, p1, CurrentIntent);
 	}
 
 	private void OnEntrySouShenMap()
@@ -215,7 +215,7 @@ public sealed class SouShenEntryUITask(string _1) : UITask(typeof(SouShenEntryUI
 
 	private void OnShowSouShenPvP()
 	{
-		if (SouShenPvPUITask.IsPvPFuncOpen(_1: true))
+		if (SouShenPvPUITask.IsPvPFuncOpen(p1: true))
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
@@ -227,8 +227,8 @@ public sealed class SouShenEntryUITask(string _1) : UITask(typeof(SouShenEntryUI
 
 	private void OnWeekFirstRewardButtonClick()
 	{
-		int  = 0;
-		if (GameStaticVar.gamePlayer._0024KEe(out ))
+		int p = 0;
+		if (GameStaticVar.gamePlayer._0024tFe(out p))
 		{
 			SouShenPvpGetWeekRewardNetTask souShenPvpGetWeekRewardNetTask = new SouShenPvpGetWeekRewardNetTask();
 			souShenPvpGetWeekRewardNetTask.EventOnStop += (Task task) =>
@@ -256,17 +256,17 @@ public sealed class SouShenEntryUITask(string _1) : UITask(typeof(SouShenEntryUI
 					}
 					if (flag)
 					{
-						ShowRewardUITask.StartUITask(souShenPvpGetWeekRewardNetTask2.Rewards, _1: false, () =>
+						ShowRewardUITask.StartUITask(souShenPvpGetWeekRewardNetTask2.Rewards, p2: false, () =>
 						{
 							if (cardsPool.Count > 0)
 							{
-								SouShenLotteryUITask.StartTask(cardsPool, cardsPool, false);
+								SouShenLotteryUITask.StartTask(cardsPool, cardsPool, p3: false);
 							}
 						});
 					}
 					else if (cardsPool.Count > 0)
 					{
-						SouShenLotteryUITask.StartTask(cardsPool, cardsPool, false);
+						SouShenLotteryUITask.StartTask(cardsPool, cardsPool, p3: false);
 					}
 					StartUpdatePipeLine();
 				}
@@ -287,9 +287,9 @@ public sealed class SouShenEntryUITask(string _1) : UITask(typeof(SouShenEntryUI
 
 	private void OnCardShopClick()
 	{
-		SouShenSelectCardUITask.StartUITask(CurrentIntent, (bool flag) =>
+		SouShenSelectCardUITask.StartUITask(CurrentIntent, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				Pause();
 			}

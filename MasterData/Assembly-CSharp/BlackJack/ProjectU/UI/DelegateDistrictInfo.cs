@@ -36,9 +36,9 @@ public class DelegateDistrictInfo
 
 	public void RefreshState()
 	{
-		isLocked = !GameStaticVar.gamePlayer._0024jxD(type);
+		isLocked = !GameStaticVar.gamePlayer._0024lyD(type);
 		missionList.Clear();
-		SetPrestige(GameStaticVar.gamePlayer._0024IxD(type), GameStaticVar.gamePlayer._0024ixD(type));
+		SetPrestige(GameStaticVar.gamePlayer._0024KyD(type), GameStaticVar.gamePlayer._0024kyD(type));
 		foreach (KeyValuePair<int, ConfigDataDelegateMissionInfo> item in ConfigDataLoader.Instance.GetAllConfigDataDelegateMissionInfo())
 		{
 			if (item.Value.District == type)
@@ -48,12 +48,12 @@ public class DelegateDistrictInfo
 		}
 	}
 
-	public void SetPrestige(PrestigeLevel _1, int _1)
+	public void SetPrestige(PrestigeLevel p1, int p2)
 	{
-		prestigeValue = _1;
+		prestigeValue = p2;
 		foreach (KeyValuePair<int, ConfigDataPrestigeLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataPrestigeLevelInfo())
 		{
-			if (item.Value.PrestigeLevel == _1)
+			if (item.Value.PrestigeLevel == p1)
 			{
 				prestigeInfo = item.Value;
 				break;

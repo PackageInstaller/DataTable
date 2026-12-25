@@ -8,8 +8,8 @@ public class ActionProcessActorAnimationEnd : ActionProcess
 
 	public int m_animationId;
 
-	public ActionProcessActorAnimationEnd(int _1)
-		: base(_1)
+	public ActionProcessActorAnimationEnd(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ActorAnimationEnd;
 	}

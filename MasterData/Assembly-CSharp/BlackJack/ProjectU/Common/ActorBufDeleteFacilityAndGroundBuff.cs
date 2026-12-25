@@ -3,11 +3,11 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public abstract class ActorBufDeleteFacilityAndGroundBuff(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufTriggerable(_1, _1, _1, _1)
+public abstract class ActorBufDeleteFacilityAndGroundBuff(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufTriggerable(p1, p2, p3, p4)
 {
 	protected readonly List<BattleActorChar> m_toDeleteActors = new List<BattleActorChar>();
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
 		_0024rN();
 		return m_toDeleteActors.Count > 0;
@@ -16,15 +16,15 @@ public abstract class ActorBufDeleteFacilityAndGroundBuff(int _1, ConfigDataActo
 	protected void _0024rN()
 	{
 		m_toDeleteActors.Clear();
-		List<BattleGrid> list = ((_0024UN() != -2 || _0024El()._0024Udd() == null || _0024El()._0024Udd().ActionInitiatorActiveSkill == null) ? (SkillFormHelper._0024ay(_0024El(), _0024al()._0024SFC(), _0024al()._0024LFC(), _0024UN()) as List<BattleGrid>) : _0024El()._0024Udd().ActionInitiatorActiveSkill._0024aEA());
+		List<BattleGrid> list = ((_0024UN() != -2 || _0024El()._0024Wed() == null || _0024El()._0024Wed().ActionInitiatorActiveSkill == null) ? (SkillFormHelper._0024Cy(_0024El(), _0024al()._0024oGC(), _0024al()._0024hGC(), _0024UN()) as List<BattleGrid>) : _0024El()._0024Wed().ActionInitiatorActiveSkill._0024EEA());
 		if (list == null || list.Count == 0)
 		{
 			return;
 		}
-		bool flag = m_owner._0024KIC();
-		foreach (BattleActorChar item3 in _0024El()._0024QUC())
+		bool flag = m_owner._0024GJC();
+		foreach (BattleActorChar item3 in _0024El()._0024rVC())
 		{
-			if (item3 != null && item3._0024JIC() && (flag || _0024sN(item3)) && list.Contains(item3._0024SFC()) && (_0024tN() != 1 || BattleTeamTypeRelationship._0024hyA(m_owner, item3)) && (_0024tN() != 2 || !BattleTeamTypeRelationship._0024hyA(m_owner, item3)) && (_0024TN() == 0 || item3._0024mgC(_0024TN()) == null) && (_0024vN() == 0 || item3._0024mgC(_0024vN()) != null))
+			if (item3 != null && item3._0024FJC() && (flag || _0024sN(item3)) && list.Contains(item3._0024oGC()) && (_0024tN() != 1 || BattleTeamTypeRelationship._0024bYA(m_owner, item3)) && (_0024tN() != 2 || !BattleTeamTypeRelationship._0024bYA(m_owner, item3)) && (_0024TN() == 0 || item3._0024ihC(_0024TN()) == null) && (_0024vN() == 0 || item3._0024ihC(_0024vN()) != null))
 			{
 				if ((_0024SN() == 0 || _0024SN() == 1) && item3 is BattleActorFacilitie item)
 				{
@@ -44,15 +44,15 @@ public abstract class ActorBufDeleteFacilityAndGroundBuff(int _1, ConfigDataActo
 		for (int i = 0; i < m_toDeleteActors.Count; i++)
 		{
 			BattleActorChar battleActorChar = m_toDeleteActors.get_Item(i);
-			if (battleActorChar != null && (!battleActorChar._0024MFC() || !battleActorChar._0024ojC()))
+			if (battleActorChar != null && (!battleActorChar._0024iGC() || !battleActorChar._0024kkC()))
 			{
 				if (battleActorChar is BattleActorFacilitie battleActorFacilitie)
 				{
-					battleActorFacilitie._0024xBA(ActionProcessFacilitieVanish.VanishType.Retreat);
+					battleActorFacilitie._0024ccA(ActionProcessFacilitieVanish.VanishType.Retreat);
 				}
-				battleActorChar._0024OjC();
-				battleActorChar._0024Pab(battleActorChar, true);
-				int item = battleActorChar._0024MIC();
+				battleActorChar._0024KkC();
+				battleActorChar._0024uAb(battleActorChar, p3: true);
+				int item = battleActorChar._0024IJC();
 				if (!list.Contains(item))
 				{
 					list.Add(item);
@@ -65,40 +65,40 @@ public abstract class ActorBufDeleteFacilityAndGroundBuff(int _1, ConfigDataActo
 			int num = m_confInfo.FuncParams.get_Item(j);
 			if (list.Count >= num)
 			{
-				int num2 = m_confInfo.FuncParams.get_Item(j + 1);
-				m_owner._0024EGC(num2, 1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
+				int p = m_confInfo.FuncParams.get_Item(j + 1);
+				m_owner._0024AHC(p, 1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
 			}
 		}
 	}
 
-	private bool _0024sN(BattleActorChar _1)
+	private bool _0024sN(BattleActorChar p1)
 	{
-		if (_1 is IBattleActorDeleteable battleActorDeleteable)
+		if (p1 is IBattleActorDeleteable battleActorDeleteable)
 		{
-			if (battleActorDeleteable._0024JsC(this))
+			if (battleActorDeleteable._0024itC(this))
 			{
 				return false;
 			}
-			if (battleActorDeleteable._0024jsC(this))
+			if (battleActorDeleteable._0024HtC(this))
 			{
 				return true;
 			}
 		}
-		if (BattleActorSourceType.Summon != _1._0024ZfC())
+		if (BattleActorSourceType.Summon != p1._0024vgC())
 		{
 			return false;
 		}
-		if (_1.MasterID <= 0)
+		if (p1.MasterID <= 0)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		_0024RN();
-		((IBattleActorCompOwner)m_owner)._0024qsC()._0024ked();
+		((IBattleActorCompOwner)m_owner)._0024OtC()._0024mfd();
 	}
 
 	protected int _0024SN()

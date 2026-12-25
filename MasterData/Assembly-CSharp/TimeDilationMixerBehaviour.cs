@@ -7,27 +7,27 @@ public class TimeDilationMixerBehaviour : PlayableBehaviour
 {
 	private float m_OldTimeScale = 1f;
 
-	public override void OnPlayableCreate(Playable _1)
+	public override void OnPlayableCreate(Playable p1)
 	{
 		m_OldTimeScale = Time.timeScale;
 	}
 
-	public override void ProcessFrame(Playable _1, FrameData _1, object _1)
+	public override void ProcessFrame(Playable p1, FrameData p2, object p3)
 	{
-		int inputCount = _1.GetInputCount();
+		int inputCount = p1.GetInputCount();
 		float num = 0f;
 		float num2 = 0f;
 		for (int i = 0; i < inputCount; i++)
 		{
-			float inputWeight = _1.GetInputWeight(i);
+			float inputWeight = p1.GetInputWeight(i);
 			num2 += inputWeight;
-			TimeDilationBehaviour behaviour = ((ScriptPlayable<TimeDilationBehaviour>)_1.GetInput(i)).GetBehaviour();
+			TimeDilationBehaviour behaviour = ((ScriptPlayable<TimeDilationBehaviour>)p1.GetInput(i)).GetBehaviour();
 			num += inputWeight * behaviour.timeScale;
 		}
 		Singleton<TimeScaleManager>.Instance.SetOverrideTimeScale(EOverrideTimeScaleStackId.UnityTimeLine_TimeDilationMixerBehaviour, num + m_OldTimeScale * (1f - num2));
 	}
 
-	public override void OnPlayableDestroy(Playable _1)
+	public override void OnPlayableDestroy(Playable p1)
 	{
 		Singleton<TimeScaleManager>.Instance.ClearOverrideTimeScale();
 	}

@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ArtifactGetSkillTipUITask(string _1) : UITask(typeof(ArtifactGetSkillTipUITask).Name)
+public sealed class ArtifactGetSkillTipUITask(string p1) : UITask(typeof(ArtifactGetSkillTipUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -38,12 +38,12 @@ public sealed class ArtifactGetSkillTipUITask(string _1) : UITask(typeof(Artifac
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ArtifactGetSkillTipUITask StartUITask(int _1, int _1)
+	public static ArtifactGetSkillTipUITask StartUITask(int p1, int p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ArtifactGetSkillTipUITask).Name);
-		uIIntentCustom.SetParam("CharId", _1);
-		uIIntentCustom.SetParam("UnitId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is ArtifactGetSkillTipUITask result))
+		uIIntentCustom.SetParam("CharId", p1);
+		uIIntentCustom.SetParam("UnitId", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is ArtifactGetSkillTipUITask result))
 		{
 			Debug.LogError("start ArtifactUpgradeTipUITask error! ");
 			return null;
@@ -51,10 +51,10 @@ public sealed class ArtifactGetSkillTipUITask(string _1) : UITask(typeof(Artifac
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -67,10 +67,10 @@ public sealed class ArtifactGetSkillTipUITask(string _1) : UITask(typeof(Artifac
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -112,7 +112,7 @@ public sealed class ArtifactGetSkillTipUITask(string _1) : UITask(typeof(Artifac
 		}
 	}
 
-	private void MainCtrlOnEventOnClose(UIControllerBase _1)
+	private void MainCtrlOnEventOnClose(UIControllerBase p1)
 	{
 		Stop();
 	}
@@ -121,7 +121,7 @@ public sealed class ArtifactGetSkillTipUITask(string _1) : UITask(typeof(Artifac
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 			{
 			});
 		}
@@ -132,12 +132,12 @@ public sealed class ArtifactGetSkillTipUITask(string _1) : UITask(typeof(Artifac
 	{
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_charId = _1.GetStructParam<int>("CharId");
-			m_unitId = _1.GetStructParam<int>("UnitId");
+			m_charId = p1.GetStructParam<int>("CharId");
+			m_unitId = p1.GetStructParam<int>("UnitId");
 		}
 	}
 

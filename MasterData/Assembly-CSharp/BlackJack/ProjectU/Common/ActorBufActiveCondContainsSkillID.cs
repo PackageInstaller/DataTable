@@ -7,40 +7,40 @@ public class ActorBufActiveCondContainsSkillID : ActorBufActiveCondBase
 {
 	private List<int> _0024jG = new List<int>();
 
-	public ActorBufActiveCondContainsSkillID(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondContainsSkillID(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		if (_1.CondParam1 > 0)
+		if (p1.CondParam1 > 0)
 		{
-			_0024jG.Add(_1.CondParam1);
+			_0024jG.Add(p1.CondParam1);
 		}
-		if (_1.CondParam2 > 0)
+		if (p1.CondParam2 > 0)
 		{
-			_0024jG.Add(_1.CondParam2);
+			_0024jG.Add(p1.CondParam2);
 		}
-		if (_1.CondParam3 > 0)
+		if (p1.CondParam3 > 0)
 		{
-			_0024jG.Add(_1.CondParam3);
+			_0024jG.Add(p1.CondParam3);
 		}
-		if (_1.CondParam4 > 0)
+		if (p1.CondParam4 > 0)
 		{
-			_0024jG.Add(_1.CondParam4);
+			_0024jG.Add(p1.CondParam4);
 		}
-		if (_1.CondParam5 > 0)
+		if (p1.CondParam5 > 0)
 		{
-			_0024jG.Add(_1.CondParam5);
+			_0024jG.Add(p1.CondParam5);
 		}
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (_1._0024al() == null || _1._0024al()._0024fhC() == null)
+		if (p1._0024al() == null || p1._0024al()._0024biC() == null)
 		{
 			return false;
 		}
-		foreach (ActorSkillBase item in _1._0024al()._0024fhC())
+		foreach (ActorSkillBase item in p1._0024al()._0024biC())
 		{
-			if (_0024jG.Contains(item._0024XsC()))
+			if (_0024jG.Contains(item._0024wtC()))
 			{
 				return true;
 			}

@@ -88,14 +88,14 @@ public sealed class ConfigDataDropRewardInfo : IMessage<ConfigDataDropRewardInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDropRewardInfo(ConfigDataDropRewardInfo _1)
+	public ConfigDataDropRewardInfo(ConfigDataDropRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		DropType_ = _1.DropType_;
-		DropRewards_ = _1.DropRewards_.Clone();
-		IsHideCount_ = _1.IsHideCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		DropType_ = p1.DropType_;
+		DropRewards_ = p1.DropRewards_.Clone();
+		IsHideCount_ = p1.IsHideCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataDropRewardInfo : IMessage<ConfigDataDropRewardInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDropRewardInfo);
+		return Equals(p1 as ConfigDataDropRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDropRewardInfo _1)
+	public bool Equals(ConfigDataDropRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (DropType != _1.DropType)
+		if (DropType != p1.DropType)
 		{
 			return false;
 		}
-		if (!DropRewards_.Equals(_1.DropRewards_))
+		if (!DropRewards_.Equals(p1.DropRewards_))
 		{
 			return false;
 		}
-		if (IsHideCount != _1.IsHideCount)
+		if (IsHideCount != p1.IsHideCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataDropRewardInfo : IMessage<ConfigDataDropRewardInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (DropType != DropType.DropType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)DropType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)DropType);
 		}
-		DropRewards_.WriteTo(_1, _repeated_DropRewards_codec);
+		DropRewards_.WriteTo(p1, _repeated_DropRewards_codec);
 		if (IsHideCount)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsHideCount);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsHideCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,24 +220,24 @@ public sealed class ConfigDataDropRewardInfo : IMessage<ConfigDataDropRewardInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDropRewardInfo _1)
+	public void MergeFrom(ConfigDataDropRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.DropType != DropType.DropType_Unknow)
+		if (p1.DropType != DropType.DropType_Unknow)
 		{
-			DropType = _1.DropType;
+			DropType = p1.DropType;
 		}
 		if (DropRewards_ == CommonFields.DefaultItemInfos)
 		{
 			DropRewards_ = CommonFields.TempItemInfos;
-			DropRewards_.Add(_1.DropRewards_);
+			DropRewards_.Add(p1.DropRewards_);
 			if (DropRewards_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -249,37 +249,37 @@ public sealed class ConfigDataDropRewardInfo : IMessage<ConfigDataDropRewardInfo
 		}
 		else
 		{
-			DropRewards_.Add(_1.DropRewards_);
+			DropRewards_.Add(p1.DropRewards_);
 		}
-		if (_1.IsHideCount)
+		if (p1.IsHideCount)
 		{
-			IsHideCount = _1.IsHideCount;
+			IsHideCount = p1.IsHideCount;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				DropType_ = (DropType)_1.ReadEnum();
+				DropType_ = (DropType)p1.ReadEnum();
 				break;
 			case 34u:
 				if (DropRewards_ == CommonFields.DefaultItemInfos)
 				{
 					DropRewards_ = CommonFields.TempItemInfos;
-					DropRewards_.AddEntriesFrom(_1, _repeated_DropRewards_codec);
+					DropRewards_.AddEntriesFrom(p1, _repeated_DropRewards_codec);
 					if (DropRewards_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -291,11 +291,11 @@ public sealed class ConfigDataDropRewardInfo : IMessage<ConfigDataDropRewardInfo
 				}
 				else
 				{
-					DropRewards_.AddEntriesFrom(_1, _repeated_DropRewards_codec);
+					DropRewards_.AddEntriesFrom(p1, _repeated_DropRewards_codec);
 				}
 				break;
 			case 40u:
-				IsHideCount = _1.ReadBool();
+				IsHideCount = p1.ReadBool();
 				break;
 			}
 		}

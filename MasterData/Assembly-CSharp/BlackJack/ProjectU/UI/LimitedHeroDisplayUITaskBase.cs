@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public abstract class LimitedHeroDisplayUITaskBase(string _1) : UITask(_1)
+public abstract class LimitedHeroDisplayUITaskBase(string p1) : UITask(p1)
 {
 	protected LimitedHeroDisplayUIControllerBase m_mainUICtrl;
 
@@ -58,7 +58,7 @@ public abstract class LimitedHeroDisplayUITaskBase(string _1) : UITask(_1)
 		m_limitedActors.Clear();
 		m_youChengActors.Clear();
 		m_ownedActors.Clear();
-		foreach (CharacterInfo item in m_playerContext.GamePlayer._0024SmD())
+		foreach (CharacterInfo item in m_playerContext.GamePlayer._0024UnD())
 		{
 			m_ownedActors.Add(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(item.CharId));
 		}
@@ -103,9 +103,9 @@ public abstract class LimitedHeroDisplayUITaskBase(string _1) : UITask(_1)
 
 	protected abstract void InitializeLimitedHeroInfo();
 
-	protected void OnCloseButtonClick(UIControllerBase _1)
+	protected void OnCloseButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

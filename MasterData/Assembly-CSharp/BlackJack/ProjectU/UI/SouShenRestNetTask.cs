@@ -6,9 +6,9 @@ public class SouShenRestNetTask : NetWorkTaskBase
 {
 	private int m_composeCnt;
 
-	public SouShenRestNetTask(int _1)
+	public SouShenRestNetTask(int p1)
 	{
-		m_composeCnt = _1;
+		m_composeCnt = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -28,9 +28,9 @@ public class SouShenRestNetTask : NetWorkTaskBase
 		m_playerContext.EventSouShenRestAck -= OnSouShenCardComposeAck;
 	}
 
-	private void OnSouShenCardComposeAck(int _1)
+	private void OnSouShenCardComposeAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

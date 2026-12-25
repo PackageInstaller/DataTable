@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common.Components.Client;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class GamePlotSubEntryYiWenUITask(string _1) : UITask(typeof(GamePlotSubEntryYiWenUITask).Name)
+public sealed class GamePlotSubEntryYiWenUITask(string p1) : UITask(typeof(GamePlotSubEntryYiWenUITask).Name)
 {
 	private static string ParamKey_CatalogInfoId = "catalogInfoId";
 
@@ -45,27 +45,27 @@ public sealed class GamePlotSubEntryYiWenUITask(string _1) : UITask(typeof(GameP
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GamePlotSubEntryYiWenUITask StartUITask(UIIntent _1, int _1, int _1)
+	public static GamePlotSubEntryYiWenUITask StartUITask(UIIntent p1, int p2, int p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "GamePlotSubEntryYiWenUITask");
-		uIIntentReturnable.SetParam(ParamKey_CatalogInfoId, _1);
-		uIIntentReturnable.SetParam(ParamKey_TabId, _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as GamePlotSubEntryYiWenUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "GamePlotSubEntryYiWenUITask");
+		uIIntentReturnable.SetParam(ParamKey_CatalogInfoId, p2);
+		uIIntentReturnable.SetParam(ParamKey_TabId, p3);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as GamePlotSubEntryYiWenUITask;
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentReturnable uIIntentReturnable)
+		if (p1 is UIIntentReturnable uIIntentReturnable)
 		{
 			m_catalogInfoId = uIIntentReturnable.GetStructParam<int>(ParamKey_CatalogInfoId);
 			m_tabId = uIIntentReturnable.GetStructParam<int>(ParamKey_TabId);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -83,10 +83,10 @@ public sealed class GamePlotSubEntryYiWenUITask(string _1) : UITask(typeof(GameP
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -154,20 +154,20 @@ public sealed class GamePlotSubEntryYiWenUITask(string _1) : UITask(typeof(GameP
 		});
 	}
 
-	private void OnItemClick(int _1, int _1)
+	private void OnItemClick(int p1, int p2)
 	{
-		ConfigDataStorySumCatalogInfo configDataStorySumCatalogInfo = ConfigDataLoader.Instance.GetConfigDataStorySumCatalogInfo(_1);
+		ConfigDataStorySumCatalogInfo configDataStorySumCatalogInfo = ConfigDataLoader.Instance.GetConfigDataStorySumCatalogInfo(p2);
 		if (configDataStorySumCatalogInfo != null && configDataStorySumCatalogInfo.IsNewCollection)
 		{
 			IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-			GameFunctionType gameFunctionType = GameFunctionType.GameFunctionType_StorySummaryEntrance;
-			if (!gamePlayer._0024vzd(gameFunctionType, _1))
+			GameFunctionType p3 = GameFunctionType.GameFunctionType_StorySummaryEntrance;
+			if (!gamePlayer._0024xaD(p3, p1))
 			{
-				gamePlayer._0024Xzd(gameFunctionType, _1);
+				gamePlayer._0024ZaD(p3, p1);
 				ActivityIntegrationEntryUtility.UpdateStorySummaryRedPoint();
 			}
 		}
-		GamePlotDetailUITask.StartUITask(CurrentIntent, _1);
+		GamePlotDetailUITask.StartUITask(CurrentIntent, p1);
 		Pause();
 	}
 }

@@ -8,231 +8,231 @@ public class BattleOperateProxy : IBattleOperateProxy
 {
 	private readonly IClientGameSession m_clientGameSession;
 
-	public BattleOperateProxy(IClientGameSession _1)
+	public BattleOperateProxy(IClientGameSession p1)
 	{
-		m_clientGameSession = _1;
+		m_clientGameSession = p1;
 	}
 
-	public bool SetPlayerActorInFormation(ControllerId _1, CharInstanceInfo _1, Grid2D _1, out int _1)
+	public bool SetPlayerActorInFormation(ControllerId p1, CharInstanceInfo p2, Grid2D p3, out int p4)
 	{
-		RawBattleCommandSetPlayerActorInFormation rawBattleCommandSetPlayerActorInFormation = new RawBattleCommandSetPlayerActorInFormation(_1, _1, _1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandSetPlayerActorInFormation).Start();
-		_1 = 0;
+		RawBattleCommandSetPlayerActorInFormation p5 = new RawBattleCommandSetPlayerActorInFormation(p1, p2, p3);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p5).Start();
+		p4 = 0;
 		return true;
 	}
 
-	public bool SetBattleAssist(ControllerId _1, int _1, out int _1)
+	public bool SetBattleAssist(ControllerId p1, int p2, out int p3)
 	{
-		RawBattleCommandSetBattleAssist rawBattleCommandSetBattleAssist = new RawBattleCommandSetBattleAssist(_1, _1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandSetBattleAssist).Start();
-		_1 = 0;
+		RawBattleCommandSetBattleAssist p4 = new RawBattleCommandSetBattleAssist(p1, p2);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p4).Start();
+		p3 = 0;
 		return true;
 	}
 
-	public bool MovePlayerActorInFormation(ControllerId _1, int _1, Grid2D _1, out int _1)
+	public bool MovePlayerActorInFormation(ControllerId p1, int p2, Grid2D p3, out int p4)
 	{
-		RawBattleCommandMovePlayerActorInFormation rawBattleCommandMovePlayerActorInFormation = new RawBattleCommandMovePlayerActorInFormation(_1, _1, _1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandMovePlayerActorInFormation).Start();
-		_1 = 0;
+		RawBattleCommandMovePlayerActorInFormation p5 = new RawBattleCommandMovePlayerActorInFormation(p1, p2, p3);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p5).Start();
+		p4 = 0;
 		return true;
 	}
 
-	public bool RemovePlayerActorInFormation(ControllerId _1, int _1, out int _1)
+	public bool RemovePlayerActorInFormation(ControllerId p1, int p2, out int p3)
 	{
-		RawBattleCommandRemovePlayerActorInFormation rawBattleCommandRemovePlayerActorInFormation = new RawBattleCommandRemovePlayerActorInFormation(_1, _1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandRemovePlayerActorInFormation).Start();
-		_1 = 0;
+		RawBattleCommandRemovePlayerActorInFormation p4 = new RawBattleCommandRemovePlayerActorInFormation(p1, p2);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p4).Start();
+		p3 = 0;
 		return true;
 	}
 
-	public bool FormationConfirm(ControllerId _1, out int _1)
+	public bool FormationConfirm(ControllerId p1, out int p2)
 	{
-		RawBattleCommandFormationConfirm rawBattleCommandFormationConfirm = new RawBattleCommandFormationConfirm(_1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandFormationConfirm).Start();
-		_1 = 0;
+		RawBattleCommandFormationConfirm p3 = new RawBattleCommandFormationConfirm(p1);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p3).Start();
+		p2 = 0;
 		return true;
 	}
 
-	public bool CancelFormationConfirm(ControllerId _1, out int _1)
+	public bool CancelFormationConfirm(ControllerId p1, out int p2)
 	{
-		RawBattleCommandCancelFormationConfirm rawBattleCommandCancelFormationConfirm = new RawBattleCommandCancelFormationConfirm(_1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandCancelFormationConfirm).Start();
-		_1 = 0;
+		RawBattleCommandCancelFormationConfirm p3 = new RawBattleCommandCancelFormationConfirm(p1);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p3).Start();
+		p2 = 0;
 		return true;
 	}
 
-	public bool ManualActionCtxMakeSetTrusteeship(ControllerId _1, bool _1, out int _1)
+	public bool ManualActionCtxMakeSetTrusteeship(ControllerId p1, bool p2, out int p3)
 	{
-		RawBattleCommandSetTrusteeship rawBattleCommandSetTrusteeship = new RawBattleCommandSetTrusteeship(_1, _1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandSetTrusteeship).Start();
-		_1 = 0;
+		RawBattleCommandSetTrusteeship p4 = new RawBattleCommandSetTrusteeship(p1, p2);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p4).Start();
+		p3 = 0;
 		return true;
 	}
 
-	public bool ManualActionCtxMakeCastSkill(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, Grid2D _1, out int _1)
+	public bool ManualActionCtxMakeCastSkill(ControllerId p1, int p2, int p3, Grid2D p4, Grid2D p5, Grid2D p6, out int p7)
 	{
-		int num = m_clientGameSession._0024cId()._0024IzC();
-		RawBattleCommandActorCastSkill rawBattleCommandActorCastSkill = new RawBattleCommandActorCastSkill(_1, num, _1, _1, _1, _1, _1, 0u);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandActorCastSkill).Start();
-		_1 = 0;
+		int p8 = m_clientGameSession._0024eJd()._0024Jad();
+		RawBattleCommandActorCastSkill p9 = new RawBattleCommandActorCastSkill(p1, p8, p2, p3, p4, p5, p6, 0u);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p9).Start();
+		p7 = 0;
 		return true;
 	}
 
-	public bool ManualActionCtxMakeWait(ControllerId _1, int _1, Grid2D _1, out int _1, uint _1 = 0u)
+	public bool ManualActionCtxMakeWait(ControllerId p1, int p2, Grid2D p3, out int p4, uint p5 = 0u)
 	{
-		int num = m_clientGameSession._0024cId()._0024IzC();
-		RawBattleCommandActorWait rawBattleCommandActorWait = new RawBattleCommandActorWait(_1, num, _1, _1, _1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandActorWait).Start();
-		_1 = 0;
+		int p6 = m_clientGameSession._0024eJd()._0024Jad();
+		RawBattleCommandActorWait p7 = new RawBattleCommandActorWait(p1, p6, p2, p3, p5);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p7).Start();
+		p4 = 0;
 		return true;
 	}
 
-	public bool ManualActionCtxSelectSkill(ControllerId _1, int _1, int _1, out int _1)
+	public bool ManualActionCtxSelectSkill(ControllerId p1, int p2, int p3, out int p4)
 	{
-		RawBattleCommandActorSelectSkill rawBattleCommandActorSelectSkill = new RawBattleCommandActorSelectSkill(_1, _1, SkillTypeEnum.PositiveSkill, _1, _1: true);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandActorSelectSkill).Start();
-		_1 = 0;
+		RawBattleCommandActorSelectSkill p5 = new RawBattleCommandActorSelectSkill(p1, p2, SkillTypeEnum.PositiveSkill, p3, p5: true);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p5).Start();
+		p4 = 0;
 		return true;
 	}
 
-	public bool ManualActionCtxUnSelectSkill(ControllerId _1, int _1, int _1, out int _1)
+	public bool ManualActionCtxUnSelectSkill(ControllerId p1, int p2, int p3, out int p4)
 	{
-		RawBattleCommandActorSelectSkill rawBattleCommandActorSelectSkill = new RawBattleCommandActorSelectSkill(_1, _1, SkillTypeEnum.PositiveSkill, _1, _1: false);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandActorSelectSkill).Start();
-		_1 = 0;
+		RawBattleCommandActorSelectSkill p5 = new RawBattleCommandActorSelectSkill(p1, p2, SkillTypeEnum.PositiveSkill, p3, p5: false);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p5).Start();
+		p4 = 0;
 		return true;
 	}
 
-	public bool ManualActionCtxSelectPassiveSkill(ControllerId _1, int _1, int _1, out int _1)
+	public bool ManualActionCtxSelectPassiveSkill(ControllerId p1, int p2, int p3, out int p4)
 	{
-		RawBattleCommandActorSelectSkill rawBattleCommandActorSelectSkill = new RawBattleCommandActorSelectSkill(_1, _1, SkillTypeEnum.PassiveSkill, _1, _1: true);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandActorSelectSkill).Start();
-		_1 = 0;
+		RawBattleCommandActorSelectSkill p5 = new RawBattleCommandActorSelectSkill(p1, p2, SkillTypeEnum.PassiveSkill, p3, p5: true);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p5).Start();
+		p4 = 0;
 		return true;
 	}
 
-	public bool ManualActionCtxUnSelectPassiveSkill(ControllerId _1, int _1, int _1, out int _1)
+	public bool ManualActionCtxUnSelectPassiveSkill(ControllerId p1, int p2, int p3, out int p4)
 	{
-		RawBattleCommandActorSelectSkill rawBattleCommandActorSelectSkill = new RawBattleCommandActorSelectSkill(_1, _1, SkillTypeEnum.PassiveSkill, _1, _1: false);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandActorSelectSkill).Start();
-		_1 = 0;
+		RawBattleCommandActorSelectSkill p5 = new RawBattleCommandActorSelectSkill(p1, p2, SkillTypeEnum.PassiveSkill, p3, p5: false);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p5).Start();
+		p4 = 0;
 		return true;
 	}
 
-	public bool GiveUp(ControllerId _1, out int _1)
+	public bool GiveUp(ControllerId p1, out int p2)
 	{
-		RawBattleCommandGiveUp rawBattleCommandGiveUp = new RawBattleCommandGiveUp(_1, GiveUpType.GiveUp);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandGiveUp).Start();
-		_1 = 0;
+		RawBattleCommandGiveUp p3 = new RawBattleCommandGiveUp(p1, GiveUpType.GiveUp);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p3).Start();
+		p2 = 0;
 		return true;
 	}
 
-	public bool StartTeamQuitVote(ControllerId _1, out int _1)
+	public bool StartTeamQuitVote(ControllerId p1, out int p2)
 	{
-		RawBattleCommandStartTeamQuitVote rawBattleCommandStartTeamQuitVote = new RawBattleCommandStartTeamQuitVote(_1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandStartTeamQuitVote).Start();
-		_1 = 0;
+		RawBattleCommandStartTeamQuitVote p3 = new RawBattleCommandStartTeamQuitVote(p1);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p3).Start();
+		p2 = 0;
 		return true;
 	}
 
-	public bool JoinTeamQuitVote(ControllerId _1, TeamVoteStatus _1, out int _1)
+	public bool JoinTeamQuitVote(ControllerId p1, TeamVoteStatus p2, out int p3)
 	{
-		RawBattleCommandJoinTeamQuitVote rawBattleCommandJoinTeamQuitVote = new RawBattleCommandJoinTeamQuitVote(_1, _1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandJoinTeamQuitVote).Start();
-		_1 = 0;
+		RawBattleCommandJoinTeamQuitVote p4 = new RawBattleCommandJoinTeamQuitVote(p1, p2);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p4).Start();
+		p3 = 0;
 		return true;
 	}
 
-	public bool ManualActionCtxBanPick(ControllerId _1, int _1, List<int> _1, out int _1)
+	public bool ManualActionCtxBanPick(ControllerId p1, int p2, List<int> p3, out int p4)
 	{
-		RawBattleCommandBanPick rawBattleCommandBanPick = new RawBattleCommandBanPick(_1, _1, _1, 0u);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandBanPick).Start();
-		_1 = 0;
+		RawBattleCommandBanPick p5 = new RawBattleCommandBanPick(p1, p2, p3, 0u);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p5).Start();
+		p4 = 0;
 		return true;
 	}
 
-	public bool SetFirstAction(ControllerId _1, bool _1, out int _1)
+	public bool SetFirstAction(ControllerId p1, bool p2, out int p3)
 	{
-		RawBattleCommandSetFirstAction rawBattleCommandSetFirstAction = new RawBattleCommandSetFirstAction(_1, _1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandSetFirstAction).Start();
-		_1 = 0;
+		RawBattleCommandSetFirstAction p4 = new RawBattleCommandSetFirstAction(p1, p2);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p4).Start();
+		p3 = 0;
 		return true;
 	}
 
-	public bool UpdatePrepareTeam(ControllerId _1, List<int> _1, out int _1)
+	public bool UpdatePrepareTeam(ControllerId p1, List<int> p2, out int p3)
 	{
-		RawBattleCommandUpdatePrepareTeam rawBattleCommandUpdatePrepareTeam = new RawBattleCommandUpdatePrepareTeam(_1, _1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandUpdatePrepareTeam).Start();
-		_1 = 0;
+		RawBattleCommandUpdatePrepareTeam p4 = new RawBattleCommandUpdatePrepareTeam(p1, p2);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p4).Start();
+		p3 = 0;
 		return true;
 	}
 
-	public bool ManualActionCtxExchangeHandCard(ControllerId _1, List<int> _1, long _1, out int _1)
+	public bool ManualActionCtxExchangeHandCard(ControllerId p1, List<int> p2, long p3, out int p4)
 	{
-		RawBattleCommandCardExchangeHandCard rawBattleCommandCardExchangeHandCard = new RawBattleCommandCardExchangeHandCard(_1, _1);
-		rawBattleCommandCardExchangeHandCard.ExecuteTime = _1;
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandCardExchangeHandCard).Start();
-		_1 = 0;
+		RawBattleCommandCardExchangeHandCard rawBattleCommandCardExchangeHandCard = new RawBattleCommandCardExchangeHandCard(p1, p2);
+		rawBattleCommandCardExchangeHandCard.ExecuteTime = p3;
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), rawBattleCommandCardExchangeHandCard).Start();
+		p4 = 0;
 		return true;
 	}
 
-	public bool ManualActionCtxMakePlayCard(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, out int _1)
+	public bool ManualActionCtxMakePlayCard(ControllerId p1, int p2, int p3, Grid2D p4, Grid2D p5, out int p6)
 	{
-		int num = m_clientGameSession._0024cId()._0024IzC();
-		RawBattleCommandCardPlayCard rawBattleCommandCardPlayCard = new RawBattleCommandCardPlayCard(_1, num, _1, _1, _1, _1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandCardPlayCard).Start();
-		_1 = 0;
+		int p7 = m_clientGameSession._0024eJd()._0024Jad();
+		RawBattleCommandCardPlayCard p8 = new RawBattleCommandCardPlayCard(p1, p7, p4, p5, p2, p3);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p8).Start();
+		p6 = 0;
 		return true;
 	}
 
-	public bool ManualActionCtxMakeEndTurn(ControllerId _1, int _1, out int _1)
+	public bool ManualActionCtxMakeEndTurn(ControllerId p1, int p2, out int p3)
 	{
-		int num = m_clientGameSession._0024cId()._0024IzC();
-		RawBattleCommandCardEndTurn rawBattleCommandCardEndTurn = new RawBattleCommandCardEndTurn(_1, num, _1, 0);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandCardEndTurn).Start();
-		_1 = 0;
+		int p4 = m_clientGameSession._0024eJd()._0024Jad();
+		RawBattleCommandCardEndTurn p5 = new RawBattleCommandCardEndTurn(p1, p4, p2, 0);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p5).Start();
+		p3 = 0;
 		return true;
 	}
 
-	public bool ManualActionCtxMakeCastMonsterRefinerSpell(ControllerId _1, Grid2D _1, Grid2D _1, int _1, out int _1)
+	public bool ManualActionCtxMakeCastMonsterRefinerSpell(ControllerId p1, Grid2D p2, Grid2D p3, int p4, out int p5)
 	{
-		int num = m_clientGameSession._0024cId()._0024IzC();
-		RawBattleCommandCardCastMonsterRefinerSpell rawBattleCommandCardCastMonsterRefinerSpell = new RawBattleCommandCardCastMonsterRefinerSpell(_1, num, _1, _1, _1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandCardCastMonsterRefinerSpell).Start();
-		_1 = 0;
+		int p6 = m_clientGameSession._0024eJd()._0024Jad();
+		RawBattleCommandCardCastMonsterRefinerSpell p7 = new RawBattleCommandCardCastMonsterRefinerSpell(p1, p6, p2, p3, p4);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p7).Start();
+		p5 = 0;
 		return true;
 	}
 
-	public bool ManualActionCtxMakeGMCmd(ControllerId _1, string _1, out int _1)
+	public bool ManualActionCtxMakeGMCmd(ControllerId p1, string p2, out int p3)
 	{
-		int num = m_clientGameSession._0024cId()._0024IzC();
-		RawBattleCommandGMCmd rawBattleCommandGMCmd = new RawBattleCommandGMCmd(_1, num, _1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandGMCmd).Start();
-		_1 = 0;
+		int p4 = m_clientGameSession._0024eJd()._0024Jad();
+		RawBattleCommandGMCmd p5 = new RawBattleCommandGMCmd(p1, p4, p2);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p5).Start();
+		p3 = 0;
 		return true;
 	}
 
-	public bool SetReInforceActorInFormation(ControllerId _1, int _1, int _1, int _1, int _1, out int _1)
+	public bool SetReInforceActorInFormation(ControllerId p1, int p2, int p3, int p4, int p5, out int p6)
 	{
-		RawBattleCommandSetReInforceActorInFormation rawBattleCommandSetReInforceActorInFormation = new RawBattleCommandSetReInforceActorInFormation(_1, _1, _1, _1, _1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandSetReInforceActorInFormation).Start();
-		_1 = 0;
+		RawBattleCommandSetReInforceActorInFormation p7 = new RawBattleCommandSetReInforceActorInFormation(p1, p2, p3, p4, p5);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p7).Start();
+		p6 = 0;
 		return true;
 	}
 
-	public bool RemoveReInforceActorInFormation(ControllerId _1, int _1, int _1, out int _1)
+	public bool RemoveReInforceActorInFormation(ControllerId p1, int p2, int p3, out int p4)
 	{
-		RawBattleCommandRemoveReInforceActorInFormation rawBattleCommandRemoveReInforceActorInFormation = new RawBattleCommandRemoveReInforceActorInFormation(_1, _1, _1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandRemoveReInforceActorInFormation).Start();
-		_1 = 0;
+		RawBattleCommandRemoveReInforceActorInFormation p5 = new RawBattleCommandRemoveReInforceActorInFormation(p1, p2, p3);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p5).Start();
+		p4 = 0;
 		return true;
 	}
 
-	public bool MoveReInforceActorInFormation(ControllerId _1, int _1, int _1, out int _1)
+	public bool MoveReInforceActorInFormation(ControllerId p1, int p2, int p3, out int p4)
 	{
-		RawBattleCommandMoveReInforceActorInFormation rawBattleCommandMoveReInforceActorInFormation = new RawBattleCommandMoveReInforceActorInFormation(_1, _1, _1);
-		new BattleCommandCommitReqNetTask(m_clientGameSession._0024bId(), rawBattleCommandMoveReInforceActorInFormation).Start();
-		_1 = 0;
+		RawBattleCommandMoveReInforceActorInFormation p5 = new RawBattleCommandMoveReInforceActorInFormation(p1, p2, p3);
+		new BattleCommandCommitReqNetTask(m_clientGameSession._0024dJd(), p5).Start();
+		p4 = 0;
 		return true;
 	}
 }

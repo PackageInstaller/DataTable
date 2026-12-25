@@ -12,12 +12,12 @@ public class SouShenSaveExploreClientDataNetTask : NetWorkTaskBase<SouShenSaveEx
 
 	private readonly int m_placeId;
 
-	public SouShenSaveExploreClientDataNetTask(int _1, Vector3 _1, long _1, int _1)
+	public SouShenSaveExploreClientDataNetTask(int p1, Vector3 p2, long p3, int p4)
 	{
-		m_areaId = _1;
-		m_position = _1;
-		m_time = _1;
-		m_placeId = _1;
+		m_areaId = p1;
+		m_position = p2;
+		m_time = p3;
+		m_placeId = p4;
 	}
 
 	protected override bool StartNetWorking()

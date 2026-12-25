@@ -35,7 +35,7 @@ public class PeakArenaKORwdUIController : UIControllerBase
 				GameObject gameObject = m_PRRwdItemListRoot.transform.GetChild(i).gameObject;
 				if (i < num)
 				{
-					gameObject.transform.SetActiveSafely(_1: false);
+					gameObject.transform.SetActiveSafely(p2: false);
 				}
 				else
 				{
@@ -43,7 +43,7 @@ public class PeakArenaKORwdUIController : UIControllerBase
 				}
 			}
 			List<KeyValuePair<int, ConfigDataPeakArenaPlayOffRankingRewardInfo>> list = ConfigDataLoader.Instance.GetAllConfigDataPeakArenaPlayOffRankingRewardInfo().ToList();
-			list.Sort((KeyValuePair<int, ConfigDataPeakArenaPlayOffRankingRewardInfo> keyValuePair, KeyValuePair<int, ConfigDataPeakArenaPlayOffRankingRewardInfo> keyValuePair2) => -(keyValuePair.Key - keyValuePair2.Key));
+			list.Sort((KeyValuePair<int, ConfigDataPeakArenaPlayOffRankingRewardInfo> p1, KeyValuePair<int, ConfigDataPeakArenaPlayOffRankingRewardInfo> p2) => -(p1.Key - p2.Key));
 			int num2 = 0;
 			foreach (KeyValuePair<int, ConfigDataPeakArenaPlayOffRankingRewardInfo> item in list)
 			{
@@ -59,7 +59,7 @@ public class PeakArenaKORwdUIController : UIControllerBase
 			GameObject gameObject2 = m_PRRwdItemListRoot.transform.GetChild(num3).gameObject;
 			if (num3 < num)
 			{
-				gameObject2.transform.SetActiveSafely(_1: false);
+				gameObject2.transform.SetActiveSafely(p2: false);
 			}
 		}
 		for (int num4 = 0; num4 < m_RwdItemList.Count; num4++)
@@ -76,14 +76,14 @@ public class PeakArenaKORwdUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItemState(PeakArenaKORewardItem _1)
+	public void UpdateItemState(PeakArenaKORewardItem p1)
 	{
-		_1.gameObject.SetActiveSafely(_1: true);
-		if (_1.m_cfg != null)
+		p1.gameObject.SetActiveSafely(p2: true);
+		if (p1.m_cfg != null)
 		{
-			_1.CreateItem();
-			(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024AFD();
-			_1.SetNormal(PeakArenaUtils.GetKORank(m_iRound) == _1.m_cfg.Rank);
+			p1.CreateItem();
+			(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024CGD();
+			p1.SetNormal(PeakArenaUtils.GetKORank(m_iRound) == p1.m_cfg.Rank);
 		}
 	}
 

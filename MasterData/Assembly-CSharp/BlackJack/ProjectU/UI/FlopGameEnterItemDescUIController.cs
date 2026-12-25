@@ -51,11 +51,11 @@ public class FlopGameEnterItemDescUIController : UIControllerBase
 	[AutoBind("./LeftGroup/OccupationGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_occupationGroup;
 
-	public void ShowView(BagItem _1, bool _1)
+	public void ShowView(BagItem p1, bool p2)
 	{
-		m_curBagItem = _1;
-		ConfGateItem = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1.m_itemId);
-		m_isSel = _1;
+		m_curBagItem = p1;
+		ConfGateItem = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1.m_itemId);
+		m_isSel = p2;
 		ShowInternal();
 	}
 
@@ -70,25 +70,25 @@ public class FlopGameEnterItemDescUIController : UIControllerBase
 	private void ShowInternal()
 	{
 		m_panelState.SetToUIStateExtra("Show");
-		m_nameText.text = ConfigDataUtils._0024MGb(m_curBagItem.ItemConfig.ItemNameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(m_curBagItem.ItemConfig.ItemNameStrKey);
 		m_descText.text = FlopGameUtils.GetArtifactDesc(m_curBagItem.m_itemId);
 		m_itemCtrl.SetItemInfo(m_curBagItem);
 		UIUtility.SetRareImg(m_fontImage_Level, m_curBagItem.ItemConfig.Rarity);
 		m_confirmButton.SetActiveSafely(!m_isSel);
 		m_cancelButton.SetActiveSafely(m_isSel);
-		m_occupationGroup.SetActiveSafely(_1: false);
+		m_occupationGroup.SetActiveSafely(p2: false);
 		if (!string.IsNullOrEmpty(ConfGateItem.Functionicon))
 		{
-			m_occupationGroup.SetActiveSafely(_1: true);
+			m_occupationGroup.SetActiveSafely(p2: true);
 			m_occupationImage.sprite = AssetUtility.GetSprite(ConfGateItem.Functionicon);
 		}
 	}
 
 	private void Hide()
 	{
-		m_panelState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		});
 	}
 

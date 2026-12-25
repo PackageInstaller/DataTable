@@ -41,30 +41,30 @@ public sealed class ArtifactNewQuestUIController : UIControllerBase
 
 	public bool IsShowUIAniEnd { get; private set; }
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1, int _1)
+	public void UpdateView(int p1, int p2)
 	{
-		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024snD(p1) is StaticActor staticActor))
 		{
 			return;
 		}
-		staticActor._0024tNd();
+		staticActor._0024vOd();
 		IsShowUIAniEnd = false;
 		tmpUIState = null;
 		m_nextState = null;
-		UIUtility.SetHeadIcon(m_heroImage, _1);
-		WeaponInfo weaponInfo = staticActor._0024HMd();
+		UIUtility.SetHeadIcon(m_heroImage, p1);
+		WeaponInfo weaponInfo = staticActor._0024JNd();
 		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = weaponInfo.Config.GradeInfos.get_Item(4);
-		m_titleText1.text = ConfigDataUtils._0024MGb(configDataWeaponGradeInfo.NameStrKey);
+		m_titleText1.text = ConfigDataUtils._0024Shb(configDataWeaponGradeInfo.NameStrKey);
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Image);
 		m_weaponCtrl.SetToUIStateExtra((weaponInfo.Grade == 4) ? "Normal" : "Gray");
-		RepeatedField<int> achievements = staticActor._0024uld().Achievements;
-		int num = achievements.FindIndex((int num3) => _1 == num3);
+		RepeatedField<int> achievements = staticActor._0024wmd().Achievements;
+		int num = achievements.FindIndex((int num3) => p2 == num3);
 		for (int num2 = 0; num2 < 7; num2++)
 		{
 			CommonUIStateController component = m_itemGroup.transform.Find("Item" + (num2 + 1)).GetComponent<CommonUIStateController>();
@@ -76,33 +76,33 @@ public sealed class ArtifactNewQuestUIController : UIControllerBase
 			{
 				ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(achievements.get_Item(num2));
 				DestinyUIUtility.IsAchComplete(configDataCharacterAchievementInfo, staticActor);
-				if (!(staticActor._0024kKd(achievements.get_Item(num2)) is LBStaticActorProcessingAchievement))
+				if (!(staticActor._0024mLd(achievements.get_Item(num2)) is LBStaticActorProcessingAchievement))
 				{
-					component.SetToUIStateExtra("Gray", true);
+					component.SetToUIStateExtra("Gray", p2: true);
 				}
-				else if (_1 == configDataCharacterAchievementInfo.ID)
+				else if (p2 == configDataCharacterAchievementInfo.ID)
 				{
 					tmpUIState = component;
 					Singleton<TimerManager>.Instance.Start(1.6f, ActionTimeUp);
-					component.SetToUIStateExtra("Light", true);
+					component.SetToUIStateExtra("Light", p2: true);
 				}
 				else if (num2 < num)
 				{
-					component.SetToUIStateExtra("Normal", true);
+					component.SetToUIStateExtra("Normal", p2: true);
 				}
 				else if (num2 == num + 1)
 				{
-					component.SetToUIStateExtra("Gray", true);
+					component.SetToUIStateExtra("Gray", p2: true);
 					m_nextState = component;
 				}
 				else
 				{
-					component.SetToUIStateExtra("Gray", true);
+					component.SetToUIStateExtra("Gray", p2: true);
 				}
 			}
 			else
 			{
-				component.SetActiveSafely(_1: false);
+				component.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -111,7 +111,7 @@ public sealed class ArtifactNewQuestUIController : UIControllerBase
 	{
 		if (tmpUIState != null)
 		{
-			tmpUIState.SetToUIStateExtra("LightAni", _1: false, _1: true, delegate
+			tmpUIState.SetToUIStateExtra("LightAni", p2: false, p3: true, (bool p1) =>
 			{
 				ActionTimeUp2();
 			});

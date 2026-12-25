@@ -44,9 +44,9 @@ public class HuanShouCrystalSmeltItemUIController : UIControllerBase
 		EventOnSelect = null;
 	}
 
-	public void Init(bool _1)
+	public void Init(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_contentTxt = transform.Find("ScrollView/Viewport/Content/Text").GetComponent<Text>();
 		}
@@ -56,20 +56,20 @@ public class HuanShouCrystalSmeltItemUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshForList(int _1, ISBSectHuanShouCrystalInstance _1)
+	public void RefreshForList(int p1, ISBSectHuanShouCrystalInstance p2)
 	{
-		m_index = _1;
-		if (_1 != null && _1._0024jme())
+		m_index = p1;
+		if (p2 != null && p2._0024yne())
 		{
-			int crystalCiTiaoSlotUnlockNeedStage = HuanShouUtils.GetCrystalCiTiaoSlotUnlockNeedStage(_1);
-			List<SBSectHuanShouCrystalTermInfo> list = _1._0024Jme();
-			bool flag = list != null && list.Count > _1;
-			bool flag2 = _1._0024hme() >= _1;
+			int crystalCiTiaoSlotUnlockNeedStage = HuanShouUtils.GetCrystalCiTiaoSlotUnlockNeedStage(p1);
+			List<SBSectHuanShouCrystalTermInfo> list = p2._0024Yne();
+			bool flag = list != null && list.Count > p1;
+			bool flag2 = p2._0024wne() >= p1;
 			m_rarityImg.transform.parent.SetActiveSafely(flag);
 			m_selectBtn.SetActiveSafely(flag & flag2);
 			if (flag)
 			{
-				SBSectHuanShouCrystalTermInfo sBSectHuanShouCrystalTermInfo = list.get_Item(_1);
+				SBSectHuanShouCrystalTermInfo sBSectHuanShouCrystalTermInfo = list.get_Item(p1);
 				SetRarity(sBSectHuanShouCrystalTermInfo.Rarity);
 				if (flag2)
 				{
@@ -77,43 +77,43 @@ public class HuanShouCrystalSmeltItemUIController : UIControllerBase
 				}
 				else
 				{
-					m_contentTxt.text = HuanShouUtils.GetCrystalCiTiaoDesc(sBSectHuanShouCrystalTermInfo) + "\n" + string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg10), UIUtility.GetComplexChineseNumber(crystalCiTiaoSlotUnlockNeedStage));
+					m_contentTxt.text = HuanShouUtils.GetCrystalCiTiaoDesc(sBSectHuanShouCrystalTermInfo) + "\n" + string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectMsg10), UIUtility.GetComplexChineseNumber(crystalCiTiaoSlotUnlockNeedStage));
 				}
 			}
 			else
 			{
-				m_contentTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg7), UIUtility.GetComplexChineseNumber(crystalCiTiaoSlotUnlockNeedStage));
+				m_contentTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectMsg7), UIUtility.GetComplexChineseNumber(crystalCiTiaoSlotUnlockNeedStage));
 			}
 		}
 		else
 		{
-			int crystalCiTiaoSlotUnlockNeedStage2 = HuanShouUtils.GetCrystalCiTiaoSlotUnlockNeedStage(_1);
-			List<SBSectHuanShouCrystalTermInfo> list2 = _1?._0024Jme();
-			bool flag3 = _1 != null && _1._0024hme() + 1 >= crystalCiTiaoSlotUnlockNeedStage2;
+			int crystalCiTiaoSlotUnlockNeedStage2 = HuanShouUtils.GetCrystalCiTiaoSlotUnlockNeedStage(p1);
+			List<SBSectHuanShouCrystalTermInfo> list2 = p2?._0024Yne();
+			bool flag3 = p2 != null && p2._0024wne() + 1 >= crystalCiTiaoSlotUnlockNeedStage2;
 			m_rarityImg.transform.parent.SetActiveSafely(flag3);
 			m_selectBtn.SetActiveSafely(flag3);
 			if (flag3)
 			{
-				SBSectHuanShouCrystalTermInfo sBSectHuanShouCrystalTermInfo2 = ((list2 != null && list2.Count > _1) ? list2.get_Item(_1) : null);
+				SBSectHuanShouCrystalTermInfo sBSectHuanShouCrystalTermInfo2 = ((list2 != null && list2.Count > p1) ? list2.get_Item(p1) : null);
 				SetRarity(sBSectHuanShouCrystalTermInfo2?.Rarity ?? SBSectHuanShouCrystalTermRarity.SBSectHuanShouCrystalTermRarity_Tier1);
 				m_contentTxt.text = HuanShouUtils.GetCrystalCiTiaoDesc(sBSectHuanShouCrystalTermInfo2);
 			}
 			else
 			{
-				m_contentTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg7), UIUtility.GetComplexChineseNumber(crystalCiTiaoSlotUnlockNeedStage2));
+				m_contentTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectMsg7), UIUtility.GetComplexChineseNumber(crystalCiTiaoSlotUnlockNeedStage2));
 			}
 		}
 	}
 
-	public void RefreshForSmelting(int _1, bool _1, SBSectHuanShouCrystalTermInfo _1)
+	public void RefreshForSmelting(int p1, bool p2, SBSectHuanShouCrystalTermInfo p3)
 	{
-		m_index = _1;
-		SetTermGroup((SBSectHuanShouCrystalTermGroupType)_1);
-		m_selectBtn.SetActiveSafely(_1: false);
-		if (_1 != null)
+		m_index = p1;
+		SetTermGroup((SBSectHuanShouCrystalTermGroupType)p1);
+		m_selectBtn.SetActiveSafely(p2: false);
+		if (p3 != null)
 		{
-			SetRarity(_1.Rarity);
-			m_contentTxt.text = HuanShouUtils.GetCrystalCiTiaoDesc(_1);
+			SetRarity(p3.Rarity);
+			m_contentTxt.text = HuanShouUtils.GetCrystalCiTiaoDesc(p3);
 		}
 		else
 		{
@@ -122,39 +122,39 @@ public class HuanShouCrystalSmeltItemUIController : UIControllerBase
 		}
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
 		if (m_selectBtn.gameObject.activeSelf)
 		{
-			m_selectBtnStateCtrl.SetToUIStateExtra(_1 ? "Selected" : "Unselected", true);
+			m_selectBtnStateCtrl.SetToUIStateExtra(p1 ? "Selected" : "Unselected", p2: true);
 		}
 	}
 
-	private void SetTermGroup(SBSectHuanShouCrystalTermGroupType _1)
+	private void SetTermGroup(SBSectHuanShouCrystalTermGroupType p1)
 	{
 		if (!(m_qualityStateCtrl == null))
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Basic:
-				m_qualityStateCtrl.SetToUIStateExtra("Basic", true, false);
+				m_qualityStateCtrl.SetToUIStateExtra("Basic", p2: true, p3: false);
 				break;
 			case SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Better:
-				m_qualityStateCtrl.SetToUIStateExtra("Advanced", true, false);
+				m_qualityStateCtrl.SetToUIStateExtra("Advanced", p2: true, p3: false);
 				break;
 			case SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Advanced:
-				m_qualityStateCtrl.SetToUIStateExtra("HighLevel", true, false);
+				m_qualityStateCtrl.SetToUIStateExtra("HighLevel", p2: true, p3: false);
 				break;
 			}
 		}
 	}
 
-	private void SetRarity(SBSectHuanShouCrystalTermRarity _1)
+	private void SetRarity(SBSectHuanShouCrystalTermRarity p1)
 	{
-		HuanShouUtils.SetRareImg(m_rarityImg, _1);
+		HuanShouUtils.SetRareImg(m_rarityImg, p1);
 	}
 
-	private void OnSelectBtnClick(UIControllerBase _1)
+	private void OnSelectBtnClick(UIControllerBase p1)
 	{
 		if (EventOnSelect != null)
 		{

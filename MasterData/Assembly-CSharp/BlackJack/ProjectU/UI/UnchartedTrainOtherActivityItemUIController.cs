@@ -14,15 +14,15 @@ public class UnchartedTrainOtherActivityItemUIController : UnchartedTrainItemUIC
 		m_config = GetComponent<UnchartedOtherActivityButtonConfig>();
 	}
 
-	public override void UpdateView(ConfigDataSecretsInfo _1)
+	public override void UpdateView(ConfigDataSecretsInfo p1)
 	{
 		m_isUnlocked = false;
 		if (m_config != null)
 		{
-			m_isUnlocked = GameStaticVar.gamePlayer._0024bUD(m_config.gameFuncType, out m_errorCode);
+			m_isUnlocked = GameStaticVar.gamePlayer._0024dVD(m_config.gameFuncType, out m_errorCode);
 		}
 		m_highLightStateCtrl.SetToUIStateExtra("Hide");
-		m_greyStateCtrl.SetToUIStateExtra(m_isUnlocked ? "Normal" : "Grey", true);
+		m_greyStateCtrl.SetToUIStateExtra(m_isUnlocked ? "Normal" : "Grey", p2: true);
 		UpdateRewardCountText();
 	}
 
@@ -30,12 +30,12 @@ public class UnchartedTrainOtherActivityItemUIController : UnchartedTrainItemUIC
 	{
 		if (!m_isUnlocked)
 		{
-			GameFunctionType gameFunctionType = GameFunctionType.GameFunctionType_None;
+			GameFunctionType p = GameFunctionType.GameFunctionType_None;
 			if (m_config != null)
 			{
-				gameFunctionType = m_config.gameFuncType;
+				p = m_config.gameFuncType;
 			}
-			CommonUtility.ShoGameFunctionOpenMessage(gameFunctionType);
+			CommonUtility.ShoGameFunctionOpenMessage(p);
 		}
 		else if (m_config != null && actionOnOtherActivityBtnClicked != null)
 		{
@@ -52,9 +52,9 @@ public class UnchartedTrainOtherActivityItemUIController : UnchartedTrainItemUIC
 		return false;
 	}
 
-	public override bool CheckTopType(SecretsTopType _1)
+	public override bool CheckTopType(SecretsTopType p1)
 	{
-		if (m_config != null && _1 == SecretsTopType.SecretsTopType_DailyLimit)
+		if (m_config != null && p1 == SecretsTopType.SecretsTopType_DailyLimit)
 		{
 			return true;
 		}
@@ -63,11 +63,11 @@ public class UnchartedTrainOtherActivityItemUIController : UnchartedTrainItemUIC
 
 	public override void UpdateRedMark()
 	{
-		bool flag = false;
+		bool p = false;
 		if (m_config != null)
 		{
-			flag = UnchartedUIUtility.NeedShowRedMarkByGameFunction(m_config.gameFuncType);
+			p = UnchartedUIUtility.NeedShowRedMarkByGameFunction(m_config.gameFuncType);
 		}
-		m_redMark.SetActiveSafely(flag);
+		m_redMark.SetActiveSafely(p);
 	}
 }

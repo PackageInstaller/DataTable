@@ -7,9 +7,9 @@ public class DunHuangShareMuralNetTask : NetWorkTaskBase
 {
 	private int m_bigMuralId;
 
-	public DunHuangShareMuralNetTask(int _1)
+	public DunHuangShareMuralNetTask(int p1)
 	{
-		m_bigMuralId = _1;
+		m_bigMuralId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -27,9 +27,9 @@ public class DunHuangShareMuralNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnDunHuangShareMuralAck(int _1)
+	protected void OnDunHuangShareMuralAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

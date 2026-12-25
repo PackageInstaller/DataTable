@@ -83,7 +83,7 @@ public sealed class ConfigDataGiftItemFilter : IMessage<ConfigDataGiftItemFilter
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGiftItemFilter()
@@ -91,14 +91,14 @@ public sealed class ConfigDataGiftItemFilter : IMessage<ConfigDataGiftItemFilter
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGiftItemFilter(ConfigDataGiftItemFilter _1)
+	public ConfigDataGiftItemFilter(ConfigDataGiftItemFilter p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FilterItems_ = _1.FilterItems_.Clone();
-		FilterIcon_ = _1.FilterIcon_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FilterItems_ = p1.FilterItems_.Clone();
+		FilterIcon_ = p1.FilterIcon_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -108,39 +108,39 @@ public sealed class ConfigDataGiftItemFilter : IMessage<ConfigDataGiftItemFilter
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGiftItemFilter);
+		return Equals(p1 as ConfigDataGiftItemFilter);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGiftItemFilter _1)
+	public bool Equals(ConfigDataGiftItemFilter p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!FilterItems_.Equals(_1.FilterItems_))
+		if (!FilterItems_.Equals(p1.FilterItems_))
 		{
 			return false;
 		}
-		if (FilterIcon != _1.FilterIcon)
+		if (FilterIcon != p1.FilterIcon)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -174,27 +174,27 @@ public sealed class ConfigDataGiftItemFilter : IMessage<ConfigDataGiftItemFilter
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		FilterItems_.WriteTo(_1, _repeated_FilterItems_codec);
+		FilterItems_.WriteTo(p1, _repeated_FilterItems_codec);
 		if (FilterIcon.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(FilterIcon);
+			p1.WriteRawTag(34);
+			p1.WriteString(FilterIcon);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -223,20 +223,20 @@ public sealed class ConfigDataGiftItemFilter : IMessage<ConfigDataGiftItemFilter
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGiftItemFilter _1)
+	public void MergeFrom(ConfigDataGiftItemFilter p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (FilterItems_ == CommonFields.DefaultFilterItems)
 		{
 			FilterItems_ = CommonFields.TempFilterItems;
-			FilterItems_.Add(_1.FilterItems_);
+			FilterItems_.Add(p1.FilterItems_);
 			if (FilterItems_.Count != 0)
 			{
 				CommonFields.TempFilterItems = new RepeatedField<FilterItem>();
@@ -248,38 +248,38 @@ public sealed class ConfigDataGiftItemFilter : IMessage<ConfigDataGiftItemFilter
 		}
 		else
 		{
-			FilterItems_.Add(_1.FilterItems_);
+			FilterItems_.Add(p1.FilterItems_);
 		}
-		if (_1.FilterIcon.Length != 0)
+		if (p1.FilterIcon.Length != 0)
 		{
-			FilterIcon = _1.FilterIcon;
+			FilterIcon = p1.FilterIcon;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (FilterItems_ == CommonFields.DefaultFilterItems)
 				{
 					FilterItems_ = CommonFields.TempFilterItems;
-					FilterItems_.AddEntriesFrom(_1, _repeated_FilterItems_codec);
+					FilterItems_.AddEntriesFrom(p1, _repeated_FilterItems_codec);
 					if (FilterItems_.Count != 0)
 					{
 						CommonFields.TempFilterItems = new RepeatedField<FilterItem>();
@@ -291,14 +291,14 @@ public sealed class ConfigDataGiftItemFilter : IMessage<ConfigDataGiftItemFilter
 				}
 				else
 				{
-					FilterItems_.AddEntriesFrom(_1, _repeated_FilterItems_codec);
+					FilterItems_.AddEntriesFrom(p1, _repeated_FilterItems_codec);
 				}
 				break;
 			case 34u:
-				FilterIcon = string.Intern(_1.ReadString());
+				FilterIcon = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

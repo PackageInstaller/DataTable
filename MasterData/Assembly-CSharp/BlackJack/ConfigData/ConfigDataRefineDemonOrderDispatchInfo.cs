@@ -182,20 +182,20 @@ public sealed class ConfigDataRefineDemonOrderDispatchInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRefineDemonOrderDispatchInfo(ConfigDataRefineDemonOrderDispatchInfo _1)
+	public ConfigDataRefineDemonOrderDispatchInfo(ConfigDataRefineDemonOrderDispatchInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockScore_ = _1.UnlockScore_;
-		InitOrderCount_ = _1.InitOrderCount_;
-		RefreshTime_ = _1.RefreshTime_;
-		RandonWeight_ = _1.RandonWeight_.Clone();
-		MaxOrder_ = _1.MaxOrder_;
-		BonusOrderCount_ = _1.BonusOrderCount_;
-		BonusOrderRate_ = _1.BonusOrderRate_;
-		BonusRandonWeight_ = _1.BonusRandonWeight_.Clone();
-		BonusOrderMaxCount_ = _1.BonusOrderMaxCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockScore_ = p1.UnlockScore_;
+		InitOrderCount_ = p1.InitOrderCount_;
+		RefreshTime_ = p1.RefreshTime_;
+		RandonWeight_ = p1.RandonWeight_.Clone();
+		MaxOrder_ = p1.MaxOrder_;
+		BonusOrderCount_ = p1.BonusOrderCount_;
+		BonusOrderRate_ = p1.BonusOrderRate_;
+		BonusRandonWeight_ = p1.BonusRandonWeight_.Clone();
+		BonusOrderMaxCount_ = p1.BonusOrderMaxCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -205,63 +205,63 @@ public sealed class ConfigDataRefineDemonOrderDispatchInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRefineDemonOrderDispatchInfo);
+		return Equals(p1 as ConfigDataRefineDemonOrderDispatchInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRefineDemonOrderDispatchInfo _1)
+	public bool Equals(ConfigDataRefineDemonOrderDispatchInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UnlockScore != _1.UnlockScore)
+		if (UnlockScore != p1.UnlockScore)
 		{
 			return false;
 		}
-		if (InitOrderCount != _1.InitOrderCount)
+		if (InitOrderCount != p1.InitOrderCount)
 		{
 			return false;
 		}
-		if (RefreshTime != _1.RefreshTime)
+		if (RefreshTime != p1.RefreshTime)
 		{
 			return false;
 		}
-		if (!RandonWeight_.Equals(_1.RandonWeight_))
+		if (!RandonWeight_.Equals(p1.RandonWeight_))
 		{
 			return false;
 		}
-		if (MaxOrder != _1.MaxOrder)
+		if (MaxOrder != p1.MaxOrder)
 		{
 			return false;
 		}
-		if (BonusOrderCount != _1.BonusOrderCount)
+		if (BonusOrderCount != p1.BonusOrderCount)
 		{
 			return false;
 		}
-		if (BonusOrderRate != _1.BonusOrderRate)
+		if (BonusOrderRate != p1.BonusOrderRate)
 		{
 			return false;
 		}
-		if (!BonusRandonWeight_.Equals(_1.BonusRandonWeight_))
+		if (!BonusRandonWeight_.Equals(p1.BonusRandonWeight_))
 		{
 			return false;
 		}
-		if (BonusOrderMaxCount != _1.BonusOrderMaxCount)
+		if (BonusOrderMaxCount != p1.BonusOrderMaxCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -316,53 +316,53 @@ public sealed class ConfigDataRefineDemonOrderDispatchInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UnlockScore != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(UnlockScore);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(UnlockScore);
 		}
 		if (InitOrderCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(InitOrderCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(InitOrderCount);
 		}
 		if (RefreshTime != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(RefreshTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(RefreshTime);
 		}
-		RandonWeight_.WriteTo(_1, _repeated_RandonWeight_codec);
+		RandonWeight_.WriteTo(p1, _repeated_RandonWeight_codec);
 		if (MaxOrder != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(MaxOrder);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MaxOrder);
 		}
 		if (BonusOrderCount != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BonusOrderCount);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BonusOrderCount);
 		}
 		if (BonusOrderRate != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(BonusOrderRate);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(BonusOrderRate);
 		}
-		BonusRandonWeight_.WriteTo(_1, _repeated_BonusRandonWeight_codec);
+		BonusRandonWeight_.WriteTo(p1, _repeated_BonusRandonWeight_codec);
 		if (BonusOrderMaxCount != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(BonusOrderMaxCount);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(BonusOrderMaxCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,32 +412,32 @@ public sealed class ConfigDataRefineDemonOrderDispatchInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRefineDemonOrderDispatchInfo _1)
+	public void MergeFrom(ConfigDataRefineDemonOrderDispatchInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.UnlockScore != 0)
+		if (p1.UnlockScore != 0)
 		{
-			UnlockScore = _1.UnlockScore;
+			UnlockScore = p1.UnlockScore;
 		}
-		if (_1.InitOrderCount != 0)
+		if (p1.InitOrderCount != 0)
 		{
-			InitOrderCount = _1.InitOrderCount;
+			InitOrderCount = p1.InitOrderCount;
 		}
-		if (_1.RefreshTime != 0)
+		if (p1.RefreshTime != 0)
 		{
-			RefreshTime = _1.RefreshTime;
+			RefreshTime = p1.RefreshTime;
 		}
 		if (RandonWeight_ == CommonFields.DefaultWeightItems)
 		{
 			RandonWeight_ = CommonFields.TempWeightItems;
-			RandonWeight_.Add(_1.RandonWeight_);
+			RandonWeight_.Add(p1.RandonWeight_);
 			if (RandonWeight_.Count != 0)
 			{
 				CommonFields.TempWeightItems = new RepeatedField<WeightItem>();
@@ -449,24 +449,24 @@ public sealed class ConfigDataRefineDemonOrderDispatchInfo : IMessage<ConfigData
 		}
 		else
 		{
-			RandonWeight_.Add(_1.RandonWeight_);
+			RandonWeight_.Add(p1.RandonWeight_);
 		}
-		if (_1.MaxOrder != 0)
+		if (p1.MaxOrder != 0)
 		{
-			MaxOrder = _1.MaxOrder;
+			MaxOrder = p1.MaxOrder;
 		}
-		if (_1.BonusOrderCount != 0)
+		if (p1.BonusOrderCount != 0)
 		{
-			BonusOrderCount = _1.BonusOrderCount;
+			BonusOrderCount = p1.BonusOrderCount;
 		}
-		if (_1.BonusOrderRate != 0)
+		if (p1.BonusOrderRate != 0)
 		{
-			BonusOrderRate = _1.BonusOrderRate;
+			BonusOrderRate = p1.BonusOrderRate;
 		}
 		if (BonusRandonWeight_ == CommonFields.DefaultWeightItems)
 		{
 			BonusRandonWeight_ = CommonFields.TempWeightItems;
-			BonusRandonWeight_.Add(_1.BonusRandonWeight_);
+			BonusRandonWeight_.Add(p1.BonusRandonWeight_);
 			if (BonusRandonWeight_.Count != 0)
 			{
 				CommonFields.TempWeightItems = new RepeatedField<WeightItem>();
@@ -478,43 +478,43 @@ public sealed class ConfigDataRefineDemonOrderDispatchInfo : IMessage<ConfigData
 		}
 		else
 		{
-			BonusRandonWeight_.Add(_1.BonusRandonWeight_);
+			BonusRandonWeight_.Add(p1.BonusRandonWeight_);
 		}
-		if (_1.BonusOrderMaxCount != 0)
+		if (p1.BonusOrderMaxCount != 0)
 		{
-			BonusOrderMaxCount = _1.BonusOrderMaxCount;
+			BonusOrderMaxCount = p1.BonusOrderMaxCount;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UnlockScore = _1.ReadInt32();
+				UnlockScore = p1.ReadInt32();
 				break;
 			case 32u:
-				InitOrderCount = _1.ReadInt32();
+				InitOrderCount = p1.ReadInt32();
 				break;
 			case 40u:
-				RefreshTime = _1.ReadInt32();
+				RefreshTime = p1.ReadInt32();
 				break;
 			case 50u:
 				if (RandonWeight_ == CommonFields.DefaultWeightItems)
 				{
 					RandonWeight_ = CommonFields.TempWeightItems;
-					RandonWeight_.AddEntriesFrom(_1, _repeated_RandonWeight_codec);
+					RandonWeight_.AddEntriesFrom(p1, _repeated_RandonWeight_codec);
 					if (RandonWeight_.Count != 0)
 					{
 						CommonFields.TempWeightItems = new RepeatedField<WeightItem>();
@@ -526,23 +526,23 @@ public sealed class ConfigDataRefineDemonOrderDispatchInfo : IMessage<ConfigData
 				}
 				else
 				{
-					RandonWeight_.AddEntriesFrom(_1, _repeated_RandonWeight_codec);
+					RandonWeight_.AddEntriesFrom(p1, _repeated_RandonWeight_codec);
 				}
 				break;
 			case 56u:
-				MaxOrder = _1.ReadInt32();
+				MaxOrder = p1.ReadInt32();
 				break;
 			case 64u:
-				BonusOrderCount = _1.ReadInt32();
+				BonusOrderCount = p1.ReadInt32();
 				break;
 			case 72u:
-				BonusOrderRate = _1.ReadInt32();
+				BonusOrderRate = p1.ReadInt32();
 				break;
 			case 82u:
 				if (BonusRandonWeight_ == CommonFields.DefaultWeightItems)
 				{
 					BonusRandonWeight_ = CommonFields.TempWeightItems;
-					BonusRandonWeight_.AddEntriesFrom(_1, _repeated_BonusRandonWeight_codec);
+					BonusRandonWeight_.AddEntriesFrom(p1, _repeated_BonusRandonWeight_codec);
 					if (BonusRandonWeight_.Count != 0)
 					{
 						CommonFields.TempWeightItems = new RepeatedField<WeightItem>();
@@ -554,11 +554,11 @@ public sealed class ConfigDataRefineDemonOrderDispatchInfo : IMessage<ConfigData
 				}
 				else
 				{
-					BonusRandonWeight_.AddEntriesFrom(_1, _repeated_BonusRandonWeight_codec);
+					BonusRandonWeight_.AddEntriesFrom(p1, _repeated_BonusRandonWeight_codec);
 				}
 				break;
 			case 88u:
-				BonusOrderMaxCount = _1.ReadInt32();
+				BonusOrderMaxCount = p1.ReadInt32();
 				break;
 			}
 		}

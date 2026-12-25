@@ -179,7 +179,7 @@ public sealed class ConfigDataHotSpringLevelInfo : IMessage<ConfigDataHotSpringL
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockConditionDescStrKey
@@ -194,11 +194,11 @@ public sealed class ConfigDataHotSpringLevelInfo : IMessage<ConfigDataHotSpringL
 		}
 	}
 
-	public string UnlockConditionDesc => ConfigDataUtils._0024MGb(UnlockConditionDescStrKey);
+	public string UnlockConditionDesc => ConfigDataUtils._0024Shb(UnlockConditionDescStrKey);
 
-	public void SetNextLevelId(int _1)
+	public void SetNextLevelId(int p1)
 	{
-		m_nextLevelId = _1;
+		m_nextLevelId = p1;
 	}
 
 	public int GetNextLevelId()
@@ -213,21 +213,21 @@ public sealed class ConfigDataHotSpringLevelInfo : IMessage<ConfigDataHotSpringL
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHotSpringLevelInfo(ConfigDataHotSpringLevelInfo _1)
+	public ConfigDataHotSpringLevelInfo(ConfigDataHotSpringLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PreId_ = _1.PreId_;
-		UnlockConditions_ = _1.UnlockConditions_.Clone();
-		PassSocre_ = _1.PassSocre_;
-		SpringFestivalLevel_ = _1.SpringFestivalLevel_;
-		RandomRoleCount_ = _1.RandomRoleCount_;
-		Roles_ = _1.Roles_.Clone();
-		Weights_ = _1.Weights_.Clone();
-		LevelMapId_ = _1.LevelMapId_;
-		NameStrKey_ = _1.NameStrKey_;
-		UnlockConditionDescStrKey_ = _1.UnlockConditionDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PreId_ = p1.PreId_;
+		UnlockConditions_ = p1.UnlockConditions_.Clone();
+		PassSocre_ = p1.PassSocre_;
+		SpringFestivalLevel_ = p1.SpringFestivalLevel_;
+		RandomRoleCount_ = p1.RandomRoleCount_;
+		Roles_ = p1.Roles_.Clone();
+		Weights_ = p1.Weights_.Clone();
+		LevelMapId_ = p1.LevelMapId_;
+		NameStrKey_ = p1.NameStrKey_;
+		UnlockConditionDescStrKey_ = p1.UnlockConditionDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -237,67 +237,67 @@ public sealed class ConfigDataHotSpringLevelInfo : IMessage<ConfigDataHotSpringL
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHotSpringLevelInfo);
+		return Equals(p1 as ConfigDataHotSpringLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHotSpringLevelInfo _1)
+	public bool Equals(ConfigDataHotSpringLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PreId != _1.PreId)
+		if (PreId != p1.PreId)
 		{
 			return false;
 		}
-		if (!UnlockConditions_.Equals(_1.UnlockConditions_))
+		if (!UnlockConditions_.Equals(p1.UnlockConditions_))
 		{
 			return false;
 		}
-		if (PassSocre != _1.PassSocre)
+		if (PassSocre != p1.PassSocre)
 		{
 			return false;
 		}
-		if (SpringFestivalLevel != _1.SpringFestivalLevel)
+		if (SpringFestivalLevel != p1.SpringFestivalLevel)
 		{
 			return false;
 		}
-		if (RandomRoleCount != _1.RandomRoleCount)
+		if (RandomRoleCount != p1.RandomRoleCount)
 		{
 			return false;
 		}
-		if (!Roles_.Equals(_1.Roles_))
+		if (!Roles_.Equals(p1.Roles_))
 		{
 			return false;
 		}
-		if (!Weights_.Equals(_1.Weights_))
+		if (!Weights_.Equals(p1.Weights_))
 		{
 			return false;
 		}
-		if (LevelMapId != _1.LevelMapId)
+		if (LevelMapId != p1.LevelMapId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (UnlockConditionDescStrKey != _1.UnlockConditionDescStrKey)
+		if (UnlockConditionDescStrKey != p1.UnlockConditionDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -353,54 +353,54 @@ public sealed class ConfigDataHotSpringLevelInfo : IMessage<ConfigDataHotSpringL
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PreId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PreId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PreId);
 		}
-		UnlockConditions_.WriteTo(_1, _repeated_UnlockConditions_codec);
+		UnlockConditions_.WriteTo(p1, _repeated_UnlockConditions_codec);
 		if (PassSocre != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PassSocre);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PassSocre);
 		}
 		if (SpringFestivalLevel != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SpringFestivalLevel);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SpringFestivalLevel);
 		}
 		if (RandomRoleCount != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(RandomRoleCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(RandomRoleCount);
 		}
-		Roles_.WriteTo(_1, _repeated_Roles_codec);
-		Weights_.WriteTo(_1, _repeated_Weights_codec);
+		Roles_.WriteTo(p1, _repeated_Roles_codec);
+		Weights_.WriteTo(p1, _repeated_Weights_codec);
 		if (LevelMapId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(LevelMapId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(LevelMapId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(NameStrKey);
 		}
 		if (UnlockConditionDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(UnlockConditionDescStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(UnlockConditionDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -451,24 +451,24 @@ public sealed class ConfigDataHotSpringLevelInfo : IMessage<ConfigDataHotSpringL
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHotSpringLevelInfo _1)
+	public void MergeFrom(ConfigDataHotSpringLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.PreId != 0)
+		if (p1.PreId != 0)
 		{
-			PreId = _1.PreId;
+			PreId = p1.PreId;
 		}
 		if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockConditions_ = CommonFields.TempConditionInfos;
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 			if (UnlockConditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -480,24 +480,24 @@ public sealed class ConfigDataHotSpringLevelInfo : IMessage<ConfigDataHotSpringL
 		}
 		else
 		{
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 		}
-		if (_1.PassSocre != 0)
+		if (p1.PassSocre != 0)
 		{
-			PassSocre = _1.PassSocre;
+			PassSocre = p1.PassSocre;
 		}
-		if (_1.SpringFestivalLevel != 0)
+		if (p1.SpringFestivalLevel != 0)
 		{
-			SpringFestivalLevel = _1.SpringFestivalLevel;
+			SpringFestivalLevel = p1.SpringFestivalLevel;
 		}
-		if (_1.RandomRoleCount != 0)
+		if (p1.RandomRoleCount != 0)
 		{
-			RandomRoleCount = _1.RandomRoleCount;
+			RandomRoleCount = p1.RandomRoleCount;
 		}
 		if (Roles_ == CommonFields.DefaultInts)
 		{
 			Roles_ = CommonFields.TempInts;
-			Roles_.Add(_1.Roles_);
+			Roles_.Add(p1.Roles_);
 			if (Roles_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -509,12 +509,12 @@ public sealed class ConfigDataHotSpringLevelInfo : IMessage<ConfigDataHotSpringL
 		}
 		else
 		{
-			Roles_.Add(_1.Roles_);
+			Roles_.Add(p1.Roles_);
 		}
 		if (Weights_ == CommonFields.DefaultInts)
 		{
 			Weights_ = CommonFields.TempInts;
-			Weights_.Add(_1.Weights_);
+			Weights_.Add(p1.Weights_);
 			if (Weights_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -526,45 +526,45 @@ public sealed class ConfigDataHotSpringLevelInfo : IMessage<ConfigDataHotSpringL
 		}
 		else
 		{
-			Weights_.Add(_1.Weights_);
+			Weights_.Add(p1.Weights_);
 		}
-		if (_1.LevelMapId != 0)
+		if (p1.LevelMapId != 0)
 		{
-			LevelMapId = _1.LevelMapId;
+			LevelMapId = p1.LevelMapId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.UnlockConditionDescStrKey.Length != 0)
+		if (p1.UnlockConditionDescStrKey.Length != 0)
 		{
-			UnlockConditionDescStrKey = _1.UnlockConditionDescStrKey;
+			UnlockConditionDescStrKey = p1.UnlockConditionDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PreId = _1.ReadInt32();
+				PreId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockConditions_ = CommonFields.TempConditionInfos;
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 					if (UnlockConditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -576,24 +576,24 @@ public sealed class ConfigDataHotSpringLevelInfo : IMessage<ConfigDataHotSpringL
 				}
 				else
 				{
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 				}
 				break;
 			case 40u:
-				PassSocre = _1.ReadInt32();
+				PassSocre = p1.ReadInt32();
 				break;
 			case 48u:
-				SpringFestivalLevel = _1.ReadInt32();
+				SpringFestivalLevel = p1.ReadInt32();
 				break;
 			case 56u:
-				RandomRoleCount = _1.ReadInt32();
+				RandomRoleCount = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (Roles_ == CommonFields.DefaultInts)
 				{
 					Roles_ = CommonFields.TempInts;
-					Roles_.AddEntriesFrom(_1, _repeated_Roles_codec);
+					Roles_.AddEntriesFrom(p1, _repeated_Roles_codec);
 					if (Roles_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -605,7 +605,7 @@ public sealed class ConfigDataHotSpringLevelInfo : IMessage<ConfigDataHotSpringL
 				}
 				else
 				{
-					Roles_.AddEntriesFrom(_1, _repeated_Roles_codec);
+					Roles_.AddEntriesFrom(p1, _repeated_Roles_codec);
 				}
 				break;
 			case 72u:
@@ -613,7 +613,7 @@ public sealed class ConfigDataHotSpringLevelInfo : IMessage<ConfigDataHotSpringL
 				if (Weights_ == CommonFields.DefaultInts)
 				{
 					Weights_ = CommonFields.TempInts;
-					Weights_.AddEntriesFrom(_1, _repeated_Weights_codec);
+					Weights_.AddEntriesFrom(p1, _repeated_Weights_codec);
 					if (Weights_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -625,17 +625,17 @@ public sealed class ConfigDataHotSpringLevelInfo : IMessage<ConfigDataHotSpringL
 				}
 				else
 				{
-					Weights_.AddEntriesFrom(_1, _repeated_Weights_codec);
+					Weights_.AddEntriesFrom(p1, _repeated_Weights_codec);
 				}
 				break;
 			case 80u:
-				LevelMapId = _1.ReadInt32();
+				LevelMapId = p1.ReadInt32();
 				break;
 			case 90u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				UnlockConditionDescStrKey = string.Intern(_1.ReadString());
+				UnlockConditionDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

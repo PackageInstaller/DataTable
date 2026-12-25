@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class BagItemWithGotState : BagItem
 {
 	[CompilerGenerated]
-	private bool _0024Bz;
+	private bool _0024sz;
 
 	public bool IsGot
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Bz;
+			return _0024sz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Bz = value;
+			_0024sz = value;
 		}
 	}
 
-	public BagItemWithGotState(BagItem _1, bool _1)
-		: base(_1)
+	public BagItemWithGotState(BagItem p1, bool p2)
+		: base(p1)
 	{
-		IsGot = _1;
+		IsGot = p2;
 	}
 }

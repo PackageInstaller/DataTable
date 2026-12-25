@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class BuddhaDataContainer : BuddhaDataContainerBase, IBuddhaDataContainer, IBuddhaDataContainerBase
 {
-	private BuddhaDataSection _0024QFb;
+	private BuddhaDataSection _0024ogb;
 
-	public override void _0024ZeD(BuddhaDataSectionBase _1)
+	public override void _0024BFD(BuddhaDataSectionBase p1)
 	{
-		base._0024ZeD(_1);
-		_0024QFb = _1 as BuddhaDataSection;
+		base._0024BFD(p1);
+		_0024ogb = p1 as BuddhaDataSection;
 	}
 }

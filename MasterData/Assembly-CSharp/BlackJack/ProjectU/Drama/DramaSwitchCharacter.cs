@@ -11,28 +11,28 @@ public class DramaSwitchCharacter : DramaBase
 
 	public const string IsOnString = "IsOn";
 
-	public void SetActorIds(List<int> _1)
+	public void SetActorIds(List<int> p1)
 	{
-		m_actIds = _1;
+		m_actIds = p1;
 	}
 
-	public override bool TryGet(string _1, ref bool _1)
+	public override bool TryGet(string p1, ref bool p2)
 	{
-		if (_1 != null && _1 == "IsOn")
+		if (p1 != null && p1 == "IsOn")
 		{
-			_1 = m_isOn;
+			p2 = m_isOn;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, bool _1)
+	public override void Set(string p1, bool p2)
 	{
-		if (_1 != null && _1 == "IsOn")
+		if (p1 != null && p1 == "IsOn")
 		{
-			m_isOn = _1;
+			m_isOn = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()

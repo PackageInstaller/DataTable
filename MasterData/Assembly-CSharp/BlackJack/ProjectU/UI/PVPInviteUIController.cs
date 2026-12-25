@@ -37,9 +37,9 @@ public class PVPInviteUIController : UIControllerBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public void ShowInvite(PVPInviteInfo _1)
+	public void ShowInvite(PVPInviteInfo p1)
 	{
-		m_inviteInfo = _1;
+		m_inviteInfo = p1;
 		UpdateView();
 		HandleCurPvpInvite();
 	}
@@ -50,11 +50,11 @@ public class PVPInviteUIController : UIControllerBase
 		HandleCurPvpInvite();
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (m_inviteInfo != null)
 		{
-			m_inviteInfo.m_overdueTime -= _1;
+			m_inviteInfo.m_overdueTime -= p1;
 			if (m_inviteInfo.m_overdueTime <= 0f)
 			{
 				m_inviteInfo = null;
@@ -67,17 +67,17 @@ public class PVPInviteUIController : UIControllerBase
 	{
 		if (CommonUITask.Instance.IsTeamInviteLocked())
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			BattlePracticeMapDetailsUITask.PauseTask();
 		}
 		else if (m_inviteInfo == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			BattlePracticeMapDetailsUITask.PauseTask();
 		}
 		else
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -89,19 +89,19 @@ public class PVPInviteUIController : UIControllerBase
 			m_playerNameText.text = m_inviteInfo.m_inviterName;
 			if (m_inviteInfo.m_battleType == 22)
 			{
-				m_pvpTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaBeInvited);
+				m_pvpTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaBeInvited);
 			}
 			else if (m_inviteInfo.m_battleType == 60)
 			{
-				m_pvpTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlusBeInvited);
+				m_pvpTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaPlusBeInvited);
 			}
 			else if (m_inviteInfo.m_battleType == 75)
 			{
-				m_pvpTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlusBeInvited);
+				m_pvpTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaPlusBeInvited);
 			}
 			else
 			{
-				m_pvpTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaBattleBeInvited);
+				m_pvpTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ArenaBattleBeInvited);
 			}
 			PracticeMapUIData practiceMapInfo = BattlePracticeSelectMapUITask.GetPracticeMapInfo((BattleType)m_inviteInfo.m_battleType, m_inviteInfo.m_battleSceneId);
 			if (practiceMapInfo != null)
@@ -132,9 +132,9 @@ public class PVPInviteUIController : UIControllerBase
 			return;
 		}
 		BattlePracticeAcceptNetTask battlePracticeAcceptNetTask = new BattlePracticeAcceptNetTask();
-		battlePracticeAcceptNetTask.EventOnStop += (Task task) =>
+		battlePracticeAcceptNetTask.EventOnStop += (Task p1) =>
 		{
-			BattlePracticeAcceptNetTask battlePracticeAcceptNetTask2 = task as BattlePracticeAcceptNetTask;
+			BattlePracticeAcceptNetTask battlePracticeAcceptNetTask2 = p1 as BattlePracticeAcceptNetTask;
 			if (battlePracticeAcceptNetTask2.Result != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(battlePracticeAcceptNetTask2.Result);
@@ -147,9 +147,9 @@ public class PVPInviteUIController : UIControllerBase
 	private void OnCancelBtnClicked()
 	{
 		BattlePracticeDeclineNetTask battlePracticeDeclineNetTask = new BattlePracticeDeclineNetTask();
-		battlePracticeDeclineNetTask.EventOnStop += (Task task) =>
+		battlePracticeDeclineNetTask.EventOnStop += (Task p1) =>
 		{
-			BattlePracticeDeclineNetTask battlePracticeDeclineNetTask2 = task as BattlePracticeDeclineNetTask;
+			BattlePracticeDeclineNetTask battlePracticeDeclineNetTask2 = p1 as BattlePracticeDeclineNetTask;
 			if (battlePracticeDeclineNetTask2.Result != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(battlePracticeDeclineNetTask2.Result);
@@ -170,6 +170,6 @@ public class PVPInviteUIController : UIControllerBase
 	public void ClosePanel()
 	{
 		m_inviteInfo = null;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 }

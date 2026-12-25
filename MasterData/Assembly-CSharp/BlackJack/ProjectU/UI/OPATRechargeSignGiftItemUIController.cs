@@ -86,25 +86,25 @@ public class OPATRechargeSignGiftItemUIController : MonoBehaviour
 		}
 	}
 
-	public void UpdateView(ulong _1, int _1, int _1, int _1)
+	public void UpdateView(ulong p1, int p2, int p3, int p4)
 	{
-		m_instanceId = _1;
-		m_weekCnfId = _1;
-		m_dayIdx = _1;
-		m_param.P1 = _1;
-		m_param.P2 = _1;
-		m_param.P3 = _1;
-		LBRechargeSignOperationalActivityBase lBRechargeSignOperationalActivityBase = OperateActivityUIUtil.GetActivityInfo(_1) as LBRechargeSignOperationalActivityBase;
-		ConfigDataWeekRechargeSignInfo configDataWeekRechargeSignInfo = ConfigDataLoader.Instance.GetConfigDataWeekRechargeSignInfo(_1);
+		m_instanceId = p1;
+		m_weekCnfId = p3;
+		m_dayIdx = p4;
+		m_param.P1 = p2;
+		m_param.P2 = p3;
+		m_param.P3 = p4;
+		LBRechargeSignOperationalActivityBase lBRechargeSignOperationalActivityBase = OperateActivityUIUtil.GetActivityInfo(p1) as LBRechargeSignOperationalActivityBase;
+		ConfigDataWeekRechargeSignInfo configDataWeekRechargeSignInfo = ConfigDataLoader.Instance.GetConfigDataWeekRechargeSignInfo(p3);
 		if (configDataWeekRechargeSignInfo == null || lBRechargeSignOperationalActivityBase == null)
 		{
 			return;
 		}
-		if (lBRechargeSignOperationalActivityBase._0024Eje(m_weekCnfId) && lBRechargeSignOperationalActivityBase._0024Fje(m_weekCnfId, _1) && !lBRechargeSignOperationalActivityBase._0024hje(m_weekCnfId, _1))
+		if (lBRechargeSignOperationalActivityBase._0024Tke(m_weekCnfId) && lBRechargeSignOperationalActivityBase._0024Uke(m_weekCnfId, p4) && !lBRechargeSignOperationalActivityBase._0024wke(m_weekCnfId, p4))
 		{
 			m_stateCtrl.SetToUIStateExtra("Available");
 		}
-		else if (lBRechargeSignOperationalActivityBase._0024hje(m_weekCnfId, _1))
+		else if (lBRechargeSignOperationalActivityBase._0024wke(m_weekCnfId, p4))
 		{
 			m_stateCtrl.SetToUIStateExtra("Taken");
 		}
@@ -127,7 +127,7 @@ public class OPATRechargeSignGiftItemUIController : MonoBehaviour
 
 	private void OnDayBtnClick()
 	{
-		if (OperateActivityUIUtil.GetActivityInfo(m_instanceId) is LBRechargeSignOperationalActivityBase lBRechargeSignOperationalActivityBase && lBRechargeSignOperationalActivityBase._0024Eje(m_weekCnfId) && lBRechargeSignOperationalActivityBase._0024Fje(m_weekCnfId, m_dayIdx) && !lBRechargeSignOperationalActivityBase._0024hje(m_weekCnfId, m_dayIdx) && m_onPanelItemClickCb != null)
+		if (OperateActivityUIUtil.GetActivityInfo(m_instanceId) is LBRechargeSignOperationalActivityBase lBRechargeSignOperationalActivityBase && lBRechargeSignOperationalActivityBase._0024Tke(m_weekCnfId) && lBRechargeSignOperationalActivityBase._0024Uke(m_weekCnfId, m_dayIdx) && !lBRechargeSignOperationalActivityBase._0024wke(m_weekCnfId, m_dayIdx) && m_onPanelItemClickCb != null)
 		{
 			m_onPanelItemClickCb(lBRechargeSignOperationalActivityBase, m_param);
 		}

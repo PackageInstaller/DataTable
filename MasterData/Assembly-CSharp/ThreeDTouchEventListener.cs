@@ -15,7 +15,7 @@ public class ThreeDTouchEventListener : MonoBehaviour, IUpdateSelectedHandler, I
 		IsThreeDTouchTriggered = false;
 	}
 
-	public void OnUpdateSelected(BaseEventData _1)
+	public void OnUpdateSelected(BaseEventData p1)
 	{
 		if (Input.touchCount > 0)
 		{
@@ -42,7 +42,7 @@ public class ThreeDTouchEventListener : MonoBehaviour, IUpdateSelectedHandler, I
 		}
 	}
 
-	public void OnPointerExit(PointerEventData _1)
+	public void OnPointerExit(PointerEventData p1)
 	{
 		Debug.Log("ThreeDTouchEventListener -- OnPointerExit");
 		IsThreeDTouchTriggered = false;

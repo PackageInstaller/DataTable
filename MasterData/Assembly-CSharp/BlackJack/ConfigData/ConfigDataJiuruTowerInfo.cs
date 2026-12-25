@@ -109,7 +109,7 @@ public sealed class ConfigDataJiuruTowerInfo : IMessage<ConfigDataJiuruTowerInfo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -124,7 +124,7 @@ public sealed class ConfigDataJiuruTowerInfo : IMessage<ConfigDataJiuruTowerInfo
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string BuffNameStrKey
@@ -139,7 +139,7 @@ public sealed class ConfigDataJiuruTowerInfo : IMessage<ConfigDataJiuruTowerInfo
 		}
 	}
 
-	public string BuffName => ConfigDataUtils._0024MGb(BuffNameStrKey);
+	public string BuffName => ConfigDataUtils._0024Shb(BuffNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataJiuruTowerInfo()
@@ -147,18 +147,18 @@ public sealed class ConfigDataJiuruTowerInfo : IMessage<ConfigDataJiuruTowerInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataJiuruTowerInfo(ConfigDataJiuruTowerInfo _1)
+	public ConfigDataJiuruTowerInfo(ConfigDataJiuruTowerInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TowerType_ = _1.TowerType_;
-		LevelList_ = _1.LevelList_.Clone();
-		StartTimeList_ = _1.StartTimeList_.Clone();
-		SweepItemUnlockSortOrder_ = _1.SweepItemUnlockSortOrder_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		BuffNameStrKey_ = _1.BuffNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TowerType_ = p1.TowerType_;
+		LevelList_ = p1.LevelList_.Clone();
+		StartTimeList_ = p1.StartTimeList_.Clone();
+		SweepItemUnlockSortOrder_ = p1.SweepItemUnlockSortOrder_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		BuffNameStrKey_ = p1.BuffNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -168,55 +168,55 @@ public sealed class ConfigDataJiuruTowerInfo : IMessage<ConfigDataJiuruTowerInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataJiuruTowerInfo);
+		return Equals(p1 as ConfigDataJiuruTowerInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataJiuruTowerInfo _1)
+	public bool Equals(ConfigDataJiuruTowerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TowerType != _1.TowerType)
+		if (TowerType != p1.TowerType)
 		{
 			return false;
 		}
-		if (!LevelList_.Equals(_1.LevelList_))
+		if (!LevelList_.Equals(p1.LevelList_))
 		{
 			return false;
 		}
-		if (!StartTimeList_.Equals(_1.StartTimeList_))
+		if (!StartTimeList_.Equals(p1.StartTimeList_))
 		{
 			return false;
 		}
-		if (!SweepItemUnlockSortOrder_.Equals(_1.SweepItemUnlockSortOrder_))
+		if (!SweepItemUnlockSortOrder_.Equals(p1.SweepItemUnlockSortOrder_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (BuffNameStrKey != _1.BuffNameStrKey)
+		if (BuffNameStrKey != p1.BuffNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -260,39 +260,39 @@ public sealed class ConfigDataJiuruTowerInfo : IMessage<ConfigDataJiuruTowerInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TowerType != JiuruTowerType.JiuruTowerType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)TowerType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)TowerType);
 		}
-		LevelList_.WriteTo(_1, _repeated_LevelList_codec);
-		StartTimeList_.WriteTo(_1, _repeated_StartTimeList_codec);
-		SweepItemUnlockSortOrder_.WriteTo(_1, _repeated_SweepItemUnlockSortOrder_codec);
+		LevelList_.WriteTo(p1, _repeated_LevelList_codec);
+		StartTimeList_.WriteTo(p1, _repeated_StartTimeList_codec);
+		SweepItemUnlockSortOrder_.WriteTo(p1, _repeated_SweepItemUnlockSortOrder_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(DescStrKey);
 		}
 		if (BuffNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(BuffNameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(BuffNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -331,24 +331,24 @@ public sealed class ConfigDataJiuruTowerInfo : IMessage<ConfigDataJiuruTowerInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataJiuruTowerInfo _1)
+	public void MergeFrom(ConfigDataJiuruTowerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.TowerType != JiuruTowerType.JiuruTowerType_Unknow)
+		if (p1.TowerType != JiuruTowerType.JiuruTowerType_Unknow)
 		{
-			TowerType = _1.TowerType;
+			TowerType = p1.TowerType;
 		}
 		if (LevelList_ == CommonFields.DefaultInts)
 		{
 			LevelList_ = CommonFields.TempInts;
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 			if (LevelList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -360,12 +360,12 @@ public sealed class ConfigDataJiuruTowerInfo : IMessage<ConfigDataJiuruTowerInfo
 		}
 		else
 		{
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 		}
 		if (StartTimeList_ == CommonFields.DefaultInts)
 		{
 			StartTimeList_ = CommonFields.TempInts;
-			StartTimeList_.Add(_1.StartTimeList_);
+			StartTimeList_.Add(p1.StartTimeList_);
 			if (StartTimeList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -377,12 +377,12 @@ public sealed class ConfigDataJiuruTowerInfo : IMessage<ConfigDataJiuruTowerInfo
 		}
 		else
 		{
-			StartTimeList_.Add(_1.StartTimeList_);
+			StartTimeList_.Add(p1.StartTimeList_);
 		}
 		if (SweepItemUnlockSortOrder_ == CommonFields.DefaultInts)
 		{
 			SweepItemUnlockSortOrder_ = CommonFields.TempInts;
-			SweepItemUnlockSortOrder_.Add(_1.SweepItemUnlockSortOrder_);
+			SweepItemUnlockSortOrder_.Add(p1.SweepItemUnlockSortOrder_);
 			if (SweepItemUnlockSortOrder_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -394,46 +394,46 @@ public sealed class ConfigDataJiuruTowerInfo : IMessage<ConfigDataJiuruTowerInfo
 		}
 		else
 		{
-			SweepItemUnlockSortOrder_.Add(_1.SweepItemUnlockSortOrder_);
+			SweepItemUnlockSortOrder_.Add(p1.SweepItemUnlockSortOrder_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.BuffNameStrKey.Length != 0)
+		if (p1.BuffNameStrKey.Length != 0)
 		{
-			BuffNameStrKey = _1.BuffNameStrKey;
+			BuffNameStrKey = p1.BuffNameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TowerType_ = (JiuruTowerType)_1.ReadEnum();
+				TowerType_ = (JiuruTowerType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (LevelList_ == CommonFields.DefaultInts)
 				{
 					LevelList_ = CommonFields.TempInts;
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 					if (LevelList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -445,7 +445,7 @@ public sealed class ConfigDataJiuruTowerInfo : IMessage<ConfigDataJiuruTowerInfo
 				}
 				else
 				{
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 				}
 				break;
 			case 40u:
@@ -453,7 +453,7 @@ public sealed class ConfigDataJiuruTowerInfo : IMessage<ConfigDataJiuruTowerInfo
 				if (StartTimeList_ == CommonFields.DefaultInts)
 				{
 					StartTimeList_ = CommonFields.TempInts;
-					StartTimeList_.AddEntriesFrom(_1, _repeated_StartTimeList_codec);
+					StartTimeList_.AddEntriesFrom(p1, _repeated_StartTimeList_codec);
 					if (StartTimeList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -465,7 +465,7 @@ public sealed class ConfigDataJiuruTowerInfo : IMessage<ConfigDataJiuruTowerInfo
 				}
 				else
 				{
-					StartTimeList_.AddEntriesFrom(_1, _repeated_StartTimeList_codec);
+					StartTimeList_.AddEntriesFrom(p1, _repeated_StartTimeList_codec);
 				}
 				break;
 			case 48u:
@@ -473,7 +473,7 @@ public sealed class ConfigDataJiuruTowerInfo : IMessage<ConfigDataJiuruTowerInfo
 				if (SweepItemUnlockSortOrder_ == CommonFields.DefaultInts)
 				{
 					SweepItemUnlockSortOrder_ = CommonFields.TempInts;
-					SweepItemUnlockSortOrder_.AddEntriesFrom(_1, _repeated_SweepItemUnlockSortOrder_codec);
+					SweepItemUnlockSortOrder_.AddEntriesFrom(p1, _repeated_SweepItemUnlockSortOrder_codec);
 					if (SweepItemUnlockSortOrder_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -485,17 +485,17 @@ public sealed class ConfigDataJiuruTowerInfo : IMessage<ConfigDataJiuruTowerInfo
 				}
 				else
 				{
-					SweepItemUnlockSortOrder_.AddEntriesFrom(_1, _repeated_SweepItemUnlockSortOrder_codec);
+					SweepItemUnlockSortOrder_.AddEntriesFrom(p1, _repeated_SweepItemUnlockSortOrder_codec);
 				}
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				BuffNameStrKey = string.Intern(_1.ReadString());
+				BuffNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

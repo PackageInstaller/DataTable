@@ -217,23 +217,23 @@ public sealed class ProSBSectCustomizedActorInfo : IMessage<ProSBSectCustomizedA
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectCustomizedActorInfo(ProSBSectCustomizedActorInfo _1)
+	public ProSBSectCustomizedActorInfo(ProSBSectCustomizedActorInfo p1)
 		: this()
 	{
-		Level_ = _1.Level_;
-		Star_ = _1.Star_;
-		WeaponLevel_ = _1.WeaponLevel_;
-		WeaponGradeLevel_ = _1.WeaponGradeLevel_;
-		EquipSectionLevel_ = _1.EquipSectionLevel_;
-		StargazingLevel_ = _1.StargazingLevel_;
-		DivineWeaponLevel_ = _1.DivineWeaponLevel_;
-		DivineWeapon_ = _1.DivineWeapon_.Clone();
-		StarCrystal_ = _1.StarCrystal_.Clone();
-		InnerForceRefined_ = _1.InnerForceRefined_.Clone();
-		InnerArcaneSkills_ = _1.InnerArcaneSkills_.Clone();
-		InnerMainLevel_ = _1.InnerMainLevel_;
-		InnerForcePoint_ = _1.InnerForcePoint_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Level_ = p1.Level_;
+		Star_ = p1.Star_;
+		WeaponLevel_ = p1.WeaponLevel_;
+		WeaponGradeLevel_ = p1.WeaponGradeLevel_;
+		EquipSectionLevel_ = p1.EquipSectionLevel_;
+		StargazingLevel_ = p1.StargazingLevel_;
+		DivineWeaponLevel_ = p1.DivineWeaponLevel_;
+		DivineWeapon_ = p1.DivineWeapon_.Clone();
+		StarCrystal_ = p1.StarCrystal_.Clone();
+		InnerForceRefined_ = p1.InnerForceRefined_.Clone();
+		InnerArcaneSkills_ = p1.InnerArcaneSkills_.Clone();
+		InnerMainLevel_ = p1.InnerMainLevel_;
+		InnerForcePoint_ = p1.InnerForcePoint_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -243,75 +243,75 @@ public sealed class ProSBSectCustomizedActorInfo : IMessage<ProSBSectCustomizedA
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectCustomizedActorInfo);
+		return Equals(p1 as ProSBSectCustomizedActorInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectCustomizedActorInfo _1)
+	public bool Equals(ProSBSectCustomizedActorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Star != _1.Star)
+		if (Star != p1.Star)
 		{
 			return false;
 		}
-		if (WeaponLevel != _1.WeaponLevel)
+		if (WeaponLevel != p1.WeaponLevel)
 		{
 			return false;
 		}
-		if (WeaponGradeLevel != _1.WeaponGradeLevel)
+		if (WeaponGradeLevel != p1.WeaponGradeLevel)
 		{
 			return false;
 		}
-		if (EquipSectionLevel != _1.EquipSectionLevel)
+		if (EquipSectionLevel != p1.EquipSectionLevel)
 		{
 			return false;
 		}
-		if (StargazingLevel != _1.StargazingLevel)
+		if (StargazingLevel != p1.StargazingLevel)
 		{
 			return false;
 		}
-		if (DivineWeaponLevel != _1.DivineWeaponLevel)
+		if (DivineWeaponLevel != p1.DivineWeaponLevel)
 		{
 			return false;
 		}
-		if (!DivineWeapon_.Equals(_1.DivineWeapon_))
+		if (!DivineWeapon_.Equals(p1.DivineWeapon_))
 		{
 			return false;
 		}
-		if (!StarCrystal_.Equals(_1.StarCrystal_))
+		if (!StarCrystal_.Equals(p1.StarCrystal_))
 		{
 			return false;
 		}
-		if (!InnerForceRefined_.Equals(_1.InnerForceRefined_))
+		if (!InnerForceRefined_.Equals(p1.InnerForceRefined_))
 		{
 			return false;
 		}
-		if (!InnerArcaneSkills_.Equals(_1.InnerArcaneSkills_))
+		if (!InnerArcaneSkills_.Equals(p1.InnerArcaneSkills_))
 		{
 			return false;
 		}
-		if (InnerMainLevel != _1.InnerMainLevel)
+		if (InnerMainLevel != p1.InnerMainLevel)
 		{
 			return false;
 		}
-		if (InnerForcePoint != _1.InnerForcePoint)
+		if (InnerForcePoint != p1.InnerForcePoint)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -372,60 +372,60 @@ public sealed class ProSBSectCustomizedActorInfo : IMessage<ProSBSectCustomizedA
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Level != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Level);
 		}
 		if (Star != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Star);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Star);
 		}
 		if (WeaponLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(WeaponLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(WeaponLevel);
 		}
 		if (WeaponGradeLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(WeaponGradeLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(WeaponGradeLevel);
 		}
 		if (EquipSectionLevel != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EquipSectionLevel);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EquipSectionLevel);
 		}
 		if (StargazingLevel != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(StargazingLevel);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(StargazingLevel);
 		}
 		if (DivineWeaponLevel != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(DivineWeaponLevel);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(DivineWeaponLevel);
 		}
-		DivineWeapon_.WriteTo(_1, _repeated_DivineWeapon_codec);
-		StarCrystal_.WriteTo(_1, _repeated_StarCrystal_codec);
-		InnerForceRefined_.WriteTo(_1, _repeated_InnerForceRefined_codec);
-		InnerArcaneSkills_.WriteTo(_1, _repeated_InnerArcaneSkills_codec);
+		DivineWeapon_.WriteTo(p1, _repeated_DivineWeapon_codec);
+		StarCrystal_.WriteTo(p1, _repeated_StarCrystal_codec);
+		InnerForceRefined_.WriteTo(p1, _repeated_InnerForceRefined_codec);
+		InnerArcaneSkills_.WriteTo(p1, _repeated_InnerArcaneSkills_codec);
 		if (InnerMainLevel != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(InnerMainLevel);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(InnerMainLevel);
 		}
 		if (InnerForcePoint != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(InnerForcePoint);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(InnerForcePoint);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -481,105 +481,105 @@ public sealed class ProSBSectCustomizedActorInfo : IMessage<ProSBSectCustomizedA
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectCustomizedActorInfo _1)
+	public void MergeFrom(ProSBSectCustomizedActorInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.Star != 0)
+			if (p1.Star != 0)
 			{
-				Star = _1.Star;
+				Star = p1.Star;
 			}
-			if (_1.WeaponLevel != 0)
+			if (p1.WeaponLevel != 0)
 			{
-				WeaponLevel = _1.WeaponLevel;
+				WeaponLevel = p1.WeaponLevel;
 			}
-			if (_1.WeaponGradeLevel != 0)
+			if (p1.WeaponGradeLevel != 0)
 			{
-				WeaponGradeLevel = _1.WeaponGradeLevel;
+				WeaponGradeLevel = p1.WeaponGradeLevel;
 			}
-			if (_1.EquipSectionLevel != 0)
+			if (p1.EquipSectionLevel != 0)
 			{
-				EquipSectionLevel = _1.EquipSectionLevel;
+				EquipSectionLevel = p1.EquipSectionLevel;
 			}
-			if (_1.StargazingLevel != 0)
+			if (p1.StargazingLevel != 0)
 			{
-				StargazingLevel = _1.StargazingLevel;
+				StargazingLevel = p1.StargazingLevel;
 			}
-			if (_1.DivineWeaponLevel != 0)
+			if (p1.DivineWeaponLevel != 0)
 			{
-				DivineWeaponLevel = _1.DivineWeaponLevel;
+				DivineWeaponLevel = p1.DivineWeaponLevel;
 			}
-			DivineWeapon_.Add(_1.DivineWeapon_);
-			StarCrystal_.Add(_1.StarCrystal_);
-			InnerForceRefined_.Add(_1.InnerForceRefined_);
-			InnerArcaneSkills_.Add(_1.InnerArcaneSkills_);
-			if (_1.InnerMainLevel != 0)
+			DivineWeapon_.Add(p1.DivineWeapon_);
+			StarCrystal_.Add(p1.StarCrystal_);
+			InnerForceRefined_.Add(p1.InnerForceRefined_);
+			InnerArcaneSkills_.Add(p1.InnerArcaneSkills_);
+			if (p1.InnerMainLevel != 0)
 			{
-				InnerMainLevel = _1.InnerMainLevel;
+				InnerMainLevel = p1.InnerMainLevel;
 			}
-			if (_1.InnerForcePoint != 0)
+			if (p1.InnerForcePoint != 0)
 			{
-				InnerForcePoint = _1.InnerForcePoint;
+				InnerForcePoint = p1.InnerForcePoint;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 16u:
-				Star = _1.ReadInt32();
+				Star = p1.ReadInt32();
 				break;
 			case 24u:
-				WeaponLevel = _1.ReadInt32();
+				WeaponLevel = p1.ReadInt32();
 				break;
 			case 32u:
-				WeaponGradeLevel = _1.ReadInt32();
+				WeaponGradeLevel = p1.ReadInt32();
 				break;
 			case 40u:
-				EquipSectionLevel = _1.ReadInt32();
+				EquipSectionLevel = p1.ReadInt32();
 				break;
 			case 48u:
-				StargazingLevel = _1.ReadInt32();
+				StargazingLevel = p1.ReadInt32();
 				break;
 			case 56u:
-				DivineWeaponLevel = _1.ReadInt32();
+				DivineWeaponLevel = p1.ReadInt32();
 				break;
 			case 66u:
-				DivineWeapon_.AddEntriesFrom(_1, _repeated_DivineWeapon_codec);
+				DivineWeapon_.AddEntriesFrom(p1, _repeated_DivineWeapon_codec);
 				break;
 			case 72u:
 			case 74u:
-				StarCrystal_.AddEntriesFrom(_1, _repeated_StarCrystal_codec);
+				StarCrystal_.AddEntriesFrom(p1, _repeated_StarCrystal_codec);
 				break;
 			case 82u:
-				InnerForceRefined_.AddEntriesFrom(_1, _repeated_InnerForceRefined_codec);
+				InnerForceRefined_.AddEntriesFrom(p1, _repeated_InnerForceRefined_codec);
 				break;
 			case 88u:
 			case 90u:
-				InnerArcaneSkills_.AddEntriesFrom(_1, _repeated_InnerArcaneSkills_codec);
+				InnerArcaneSkills_.AddEntriesFrom(p1, _repeated_InnerArcaneSkills_codec);
 				break;
 			case 96u:
-				InnerMainLevel = _1.ReadInt32();
+				InnerMainLevel = p1.ReadInt32();
 				break;
 			case 104u:
-				InnerForcePoint = _1.ReadInt32();
+				InnerForcePoint = p1.ReadInt32();
 				break;
 			}
 		}

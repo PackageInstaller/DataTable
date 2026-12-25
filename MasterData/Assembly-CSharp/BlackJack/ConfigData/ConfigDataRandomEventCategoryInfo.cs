@@ -54,12 +54,12 @@ public sealed class ConfigDataRandomEventCategoryInfo : IMessage<ConfigDataRando
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRandomEventCategoryInfo(ConfigDataRandomEventCategoryInfo _1)
+	public ConfigDataRandomEventCategoryInfo(ConfigDataRandomEventCategoryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EventIds_ = _1.EventIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EventIds_ = p1.EventIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ConfigDataRandomEventCategoryInfo : IMessage<ConfigDataRando
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRandomEventCategoryInfo);
+		return Equals(p1 as ConfigDataRandomEventCategoryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRandomEventCategoryInfo _1)
+	public bool Equals(ConfigDataRandomEventCategoryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!EventIds_.Equals(_1.EventIds_))
+		if (!EventIds_.Equals(p1.EventIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ConfigDataRandomEventCategoryInfo : IMessage<ConfigDataRando
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		EventIds_.WriteTo(_1, _repeated_EventIds_codec);
+		EventIds_.WriteTo(p1, _repeated_EventIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,20 +150,20 @@ public sealed class ConfigDataRandomEventCategoryInfo : IMessage<ConfigDataRando
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRandomEventCategoryInfo _1)
+	public void MergeFrom(ConfigDataRandomEventCategoryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (EventIds_ == CommonFields.DefaultInts)
 		{
 			EventIds_ = CommonFields.TempInts;
-			EventIds_.Add(_1.EventIds_);
+			EventIds_.Add(p1.EventIds_);
 			if (EventIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -175,31 +175,31 @@ public sealed class ConfigDataRandomEventCategoryInfo : IMessage<ConfigDataRando
 		}
 		else
 		{
-			EventIds_.Add(_1.EventIds_);
+			EventIds_.Add(p1.EventIds_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (EventIds_ == CommonFields.DefaultInts)
 				{
 					EventIds_ = CommonFields.TempInts;
-					EventIds_.AddEntriesFrom(_1, _repeated_EventIds_codec);
+					EventIds_.AddEntriesFrom(p1, _repeated_EventIds_codec);
 					if (EventIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -211,7 +211,7 @@ public sealed class ConfigDataRandomEventCategoryInfo : IMessage<ConfigDataRando
 				}
 				else
 				{
-					EventIds_.AddEntriesFrom(_1, _repeated_EventIds_codec);
+					EventIds_.AddEntriesFrom(p1, _repeated_EventIds_codec);
 				}
 				break;
 			}

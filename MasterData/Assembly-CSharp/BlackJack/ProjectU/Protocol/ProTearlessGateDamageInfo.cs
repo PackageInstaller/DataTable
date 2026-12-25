@@ -95,14 +95,14 @@ public sealed class ProTearlessGateDamageInfo : IMessage<ProTearlessGateDamageIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateDamageInfo(ProTearlessGateDamageInfo _1)
+	public ProTearlessGateDamageInfo(ProTearlessGateDamageInfo p1)
 		: this()
 	{
-		Damage_ = _1.Damage_;
-		Target_ = ((_1.Target_ != null) ? _1.Target_.Clone() : null);
-		DamageFlag_ = _1.DamageFlag_;
-		ReduceMaxHp_ = _1.ReduceMaxHp_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Damage_ = p1.Damage_;
+		Target_ = ((p1.Target_ != null) ? p1.Target_.Clone() : null);
+		DamageFlag_ = p1.DamageFlag_;
+		ReduceMaxHp_ = p1.ReduceMaxHp_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProTearlessGateDamageInfo : IMessage<ProTearlessGateDamageIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateDamageInfo);
+		return Equals(p1 as ProTearlessGateDamageInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateDamageInfo _1)
+	public bool Equals(ProTearlessGateDamageInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Damage != _1.Damage)
+		if (Damage != p1.Damage)
 		{
 			return false;
 		}
-		if (!object.Equals(Target, _1.Target))
+		if (!object.Equals(Target, p1.Target))
 		{
 			return false;
 		}
-		if (DamageFlag != _1.DamageFlag)
+		if (DamageFlag != p1.DamageFlag)
 		{
 			return false;
 		}
-		if (ReduceMaxHp != _1.ReduceMaxHp)
+		if (ReduceMaxHp != p1.ReduceMaxHp)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProTearlessGateDamageInfo : IMessage<ProTearlessGateDamageIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Damage != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Damage);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Damage);
 		}
 		if (Target_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(Target);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(Target);
 		}
 		if (DamageFlag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(DamageFlag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(DamageFlag);
 		}
 		if (ReduceMaxHp != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ReduceMaxHp);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ReduceMaxHp);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,61 +237,61 @@ public sealed class ProTearlessGateDamageInfo : IMessage<ProTearlessGateDamageIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateDamageInfo _1)
+	public void MergeFrom(ProTearlessGateDamageInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Damage != 0)
+		if (p1.Damage != 0)
 		{
-			Damage = _1.Damage;
+			Damage = p1.Damage;
 		}
-		if (_1.Target_ != null)
+		if (p1.Target_ != null)
 		{
 			if (Target_ == null)
 			{
 				Target_ = new ProGrid2D();
 			}
-			Target.MergeFrom(_1.Target);
+			Target.MergeFrom(p1.Target);
 		}
-		if (_1.DamageFlag != 0)
+		if (p1.DamageFlag != 0)
 		{
-			DamageFlag = _1.DamageFlag;
+			DamageFlag = p1.DamageFlag;
 		}
-		if (_1.ReduceMaxHp != 0)
+		if (p1.ReduceMaxHp != 0)
 		{
-			ReduceMaxHp = _1.ReduceMaxHp;
+			ReduceMaxHp = p1.ReduceMaxHp;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Damage = _1.ReadInt32();
+				Damage = p1.ReadInt32();
 				break;
 			case 18u:
 				if (Target_ == null)
 				{
 					Target_ = new ProGrid2D();
 				}
-				_1.ReadMessage(Target_);
+				p1.ReadMessage(Target_);
 				break;
 			case 24u:
-				DamageFlag = _1.ReadInt32();
+				DamageFlag = p1.ReadInt32();
 				break;
 			case 32u:
-				ReduceMaxHp = _1.ReadInt32();
+				ReduceMaxHp = p1.ReadInt32();
 				break;
 			}
 		}

@@ -20,31 +20,31 @@ public class SkillDescFormatScrollViewUIController : UIControllerBase
 
 	private readonly GameObjectPool<SkillDescFormatItemUIController> m_formatDescItemPool = new GameObjectPool<SkillDescFormatItemUIController>();
 
-	public void Init(GameObject _1, GameObject _1)
+	public void Init(GameObject p1, GameObject p2)
 	{
-		m_formatDescItemPrefab = _1;
-		m_formatDescItemParent = _1;
-		m_formatDescItemPrefab.SetActiveSafely(_1: false);
+		m_formatDescItemPrefab = p1;
+		m_formatDescItemParent = p2;
+		m_formatDescItemPrefab.SetActiveSafely(p2: false);
 		m_formatDescItemPool.Setup(m_formatDescItemPrefab, m_formatDescItemParent);
 	}
 
-	public bool ShowFormatDesc(string _1, SkillTypeEnum _1, bool _1 = true)
+	public bool ShowFormatDesc(string p1, SkillTypeEnum p2, bool p3 = true)
 	{
-		CommonUtility.FormatSkillDesc(_1, _1, m_formatDescList, _1);
+		CommonUtility.FormatSkillDesc(p1, p2, m_formatDescList, p3);
 		return ShowFormatDesc(m_formatDescList);
 	}
 
-	public bool ShowFormatDesc(List<SkillFormatInfo> _1)
+	public bool ShowFormatDesc(List<SkillFormatInfo> p1)
 	{
-		if (_1 == null || _1.Count <= 0)
+		if (p1 == null || p1.Count <= 0)
 		{
 			Deactive();
 			return false;
 		}
 		int num = 0;
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			SkillFormatInfo skillFormatInfo = _1.get_Item(i);
+			SkillFormatInfo skillFormatInfo = p1.get_Item(i);
 			if (skillFormatInfo != null && !string.IsNullOrEmpty(skillFormatInfo.m_desc))
 			{
 				SkillDescFormatItemUIController skillDescFormatItemUIController = m_formatDescItemPool.Refresh(num, out var _, m_formatDescItemParent);
@@ -80,11 +80,11 @@ public class SkillDescFormatScrollViewUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
 		if (EventOnLinkTextClick != null)
 		{
-			EventOnLinkTextClick(_1, _1);
+			EventOnLinkTextClick(p1, p2);
 		}
 	}
 }

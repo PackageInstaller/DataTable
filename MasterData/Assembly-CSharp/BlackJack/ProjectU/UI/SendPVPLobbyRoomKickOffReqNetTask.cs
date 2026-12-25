@@ -6,11 +6,11 @@ public class SendPVPLobbyRoomKickOffReqNetTask : NetWorkTaskBase<SendPVPLobbyRoo
 
 	public string KickUserId { get; private set; }
 
-	public SendPVPLobbyRoomKickOffReqNetTask(int _1, string _1)
+	public SendPVPLobbyRoomKickOffReqNetTask(int p1, string p2)
 	{
 		m_autoRetry = false;
-		RoomId = _1;
-		KickUserId = _1;
+		RoomId = p1;
+		KickUserId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -30,9 +30,9 @@ public class SendPVPLobbyRoomKickOffReqNetTask : NetWorkTaskBase<SendPVPLobbyRoo
 		m_playerContext.EventOnPVPLobbyRoomKickOffAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

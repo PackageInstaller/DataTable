@@ -12,7 +12,7 @@ using UnityEngine.EventSystems;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SoulIntensifyUITask(string _1) : UITask(typeof(SoulIntensifyUITask).Name)
+public sealed class SoulIntensifyUITask(string p1) : UITask(typeof(SoulIntensifyUITask).Name)
 {
 	public enum PipeLineStateMaskType
 	{
@@ -91,11 +91,11 @@ public sealed class SoulIntensifyUITask(string _1) : UITask(typeof(SoulIntensify
 		}
 	}
 
-	public static SoulIntensifyUITask StartTask(SoulItemInfo _1, UIIntent _1)
+	public static SoulIntensifyUITask StartTask(SoulItemInfo p1, UIIntent p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SoulIntensifyUITask).Name);
-		uIIntentReturnable.SetParam("SoulItemInfo", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is SoulIntensifyUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(SoulIntensifyUITask).Name);
+		uIIntentReturnable.SetParam("SoulItemInfo", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is SoulIntensifyUITask result))
 		{
 			Debug.LogError("start SoulIntensifyUITask error! ");
 			return null;
@@ -103,17 +103,17 @@ public sealed class SoulIntensifyUITask(string _1) : UITask(typeof(SoulIntensify
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		InitDragThred();
 		RegisterEvent();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Character_0");
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		if (m_mainCtrl != null)
 		{
@@ -124,15 +124,15 @@ public sealed class SoulIntensifyUITask(string _1) : UITask(typeof(SoulIntensify
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Character_0");
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Character_0");
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -205,7 +205,7 @@ public sealed class SoulIntensifyUITask(string _1) : UITask(typeof(SoulIntensify
 			return list;
 		}
 		SoulItemInfo classParam = uIIntentCustom.GetClassParam<SoulItemInfo>("SoulItemInfo");
-		foreach (BagItem item in m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Soul))
+		foreach (BagItem item in m_playerContext.GamePlayer._0024Tud<BagItem>(ItemType.ItemType_Soul))
 		{
 			SoulItemInfo soulItemInfo = item as SoulItemInfo;
 			if (soulItemInfo.Config == null)
@@ -272,18 +272,18 @@ public sealed class SoulIntensifyUITask(string _1) : UITask(typeof(SoulIntensify
 		{
 			StoreUITask.StopMiscUITask(typeof(SoulStoneDesTask).Name);
 			SoulItemInfo classParam = uIIntentCustom.GetClassParam<SoulItemInfo>("SoulItemInfo");
-			SoulItemInfo soulItemInfo = m_playerContext.GamePlayer._0024JhD<SoulItemInfo>(classParam.InstanceId);
+			SoulItemInfo p = m_playerContext.GamePlayer._0024LiD<SoulItemInfo>(classParam.InstanceId);
 			if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 			{
 				PlayUIProcess(m_mainCtrl.CreateShowUIProcess());
 			}
 			if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.SoulMerge))
 			{
-				m_mainCtrl.UpdateAftMerge(soulItemInfo);
+				m_mainCtrl.UpdateAftMerge(p);
 			}
 			else
 			{
-				m_mainCtrl.UpdateView(soulItemInfo);
+				m_mainCtrl.UpdateView(p);
 			}
 		}
 	}
@@ -295,12 +295,12 @@ public sealed class SoulIntensifyUITask(string _1) : UITask(typeof(SoulIntensify
 		ReturnPrevUITask();
 	}
 
-	private void SoulIntensifyUIController_OnGetPath(BagItem _1)
+	private void SoulIntensifyUIController_OnGetPath(BagItem p1)
 	{
-		ItemGetApproachUITask.StartUITask(_1.m_type, _1.m_itemId, m_currIntent);
+		ItemGetApproachUITask.StartUITask(p1.m_type, p1.m_itemId, m_currIntent);
 	}
 
-	private void SoulIntensifyUIController_OnExplain(UIControllerBase _1)
+	private void SoulIntensifyUIController_OnExplain(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SoulStarUp);
 	}
@@ -309,9 +309,9 @@ public sealed class SoulIntensifyUITask(string _1) : UITask(typeof(SoulIntensify
 	{
 	}
 
-	private void SoulIntensifyUIController_SoulMerge(long _1, List<long> _1, List<BagItem> _1)
+	private void SoulIntensifyUIController_SoulMerge(long p1, List<long> p2, List<BagItem> p3)
 	{
-		SoulStoneUpgradeNetTask soulStoneUpgradeNetTask = new SoulStoneUpgradeNetTask(_1, _1, _1.Where((BagItem bagItem) => bagItem.m_count > 0).ToList());
+		SoulStoneUpgradeNetTask soulStoneUpgradeNetTask = new SoulStoneUpgradeNetTask(p1, p2, p3.Where((BagItem bagItem) => bagItem.m_count > 0).ToList());
 		soulStoneUpgradeNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is SoulStoneUpgradeNetTask { IsNetworkError: false } soulStoneUpgradeNetTask2)
@@ -334,14 +334,14 @@ public sealed class SoulIntensifyUITask(string _1) : UITask(typeof(SoulIntensify
 		soulStoneUpgradeNetTask.Start();
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 
 	public static void UpdateSoulLvLimit()
@@ -349,7 +349,7 @@ public sealed class SoulIntensifyUITask(string _1) : UITask(typeof(SoulIntensify
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		s_iLastPLvLimit = 0;
 		s_iCurPLvLimit = 0;
-		for (int num = projectUPlayerContext.GamePlayer._0024uiD(); num > 0; num--)
+		for (int num = projectUPlayerContext.GamePlayer._0024wjD(); num > 0; num--)
 		{
 			int soulReachableLevel = ConfigDataLoader.Instance.GetSoulReachableLevel(num);
 			if (soulReachableLevel <= 0)
@@ -367,21 +367,21 @@ public sealed class SoulIntensifyUITask(string _1) : UITask(typeof(SoulIntensify
 			}
 		}
 		s_iMaxSoulLv = 0;
-		IEnumerable<SoulItemInfo> source = projectUPlayerContext.GamePlayer._0024khD<SoulItemInfo>(ItemType.ItemType_Soul);
+		IEnumerable<SoulItemInfo> source = projectUPlayerContext.GamePlayer._0024miD<SoulItemInfo>(ItemType.ItemType_Soul);
 		if (source.Count() > 0)
 		{
-			s_iMaxSoulLv = source.Max((SoulItemInfo soulItemInfo) => soulItemInfo.Level);
+			s_iMaxSoulLv = source.Max((SoulItemInfo p1) => p1.Level);
 		}
 	}
 
-	public static bool IsShowUpgrade(SoulItemInfo _1)
+	public static bool IsShowUpgrade(SoulItemInfo p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_SoulStarUp, out var _))
+		if (!projectUPlayerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_SoulStarUp, out var _))
 		{
 			return false;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
@@ -389,33 +389,33 @@ public sealed class SoulIntensifyUITask(string _1) : UITask(typeof(SoulIntensify
 		{
 			return false;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024XHD(_1.InstanceId))
+		if (!projectUPlayerContext.GamePlayer._0024ZID(p1.InstanceId))
 		{
 			return false;
 		}
-		bool _3 = false;
-		int num = MaxLv(_1, ref _3);
-		if (_1.Level >= num)
+		bool p3 = false;
+		int num = MaxLv(p1, ref p3);
+		if (p1.Level >= num)
 		{
 			return false;
 		}
-		if (_1.Level == s_iLastPLvLimit)
+		if (p1.Level == s_iLastPLvLimit)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static int MaxLv(SoulItemInfo _1, ref bool _1)
+	public static int MaxLv(SoulItemInfo p1, ref bool p2)
 	{
 		int num = 0;
-		ConfigDataSoulRarityInfo configDataSoulRarityInfo = ConfigDataSoulRarityInfo.Rarity2Info.get_Item(_1.ItemConfig.Rarity);
+		ConfigDataSoulRarityInfo configDataSoulRarityInfo = ConfigDataSoulRarityInfo.Rarity2Info.get_Item(p1.ItemConfig.Rarity);
 		if (configDataSoulRarityInfo != null)
 		{
 			num = configDataSoulRarityInfo.LevelLimit;
 		}
-		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LHD(_1, out var _2);
-		_1 = _2 < num;
-		return Math.Min(_2, num);
+		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024NID(p1, out var p3);
+		p2 = p3 < num;
+		return Math.Min(p3, num);
 	}
 }

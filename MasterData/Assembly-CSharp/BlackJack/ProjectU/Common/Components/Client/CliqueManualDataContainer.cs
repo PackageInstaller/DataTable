@@ -7,21 +7,21 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class CliqueManualDataContainer : CliqueManualDataContainerBase, ICliqueManualDataContainer, ICliqueManualDataContainerBase
 {
-	private CliqueManualDataSection _0024sFb;
+	private CliqueManualDataSection _0024Pgb;
 
-	public IEnumerable<int> _0024bED()
+	public IEnumerable<int> _0024dFD()
 	{
-		return _0024sFb._0024LUc();
+		return _0024Pgb._0024GVc();
 	}
 
-	public IEnumerable<CliqueMissionInfo> _0024BED()
+	public IEnumerable<CliqueMissionInfo> _0024DFD()
 	{
-		return _0024sFb._0024NUc();
+		return _0024Pgb._0024IVc();
 	}
 
-	public IEnumerable<int> _0024cED()
+	public IEnumerable<int> _0024eFD()
 	{
-		IEnumerable<CliqueMissionInfo> enumerable = _0024sFb._0024NUc();
+		IEnumerable<CliqueMissionInfo> enumerable = _0024Pgb._0024IVc();
 		List<int> list = null;
 		foreach (CliqueMissionInfo item in enumerable)
 		{
@@ -47,9 +47,9 @@ public class CliqueManualDataContainer : CliqueManualDataContainerBase, ICliqueM
 		return list;
 	}
 
-	public override void _0024CED(CliqueManualDataSectionBase _1)
+	public override void _0024EFD(CliqueManualDataSectionBase p1)
 	{
-		base._0024CED(_1);
-		_0024sFb = _1 as CliqueManualDataSection;
+		base._0024EFD(p1);
+		_0024Pgb = p1 as CliqueManualDataSection;
 	}
 }

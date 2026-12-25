@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildBattleGradeSettleUITask(string _1) : UITask(_1)
+public class GuildBattleGradeSettleUITask(string p1) : UITask(p1)
 {
 	private UIProcess m_gradeScoreChangeUIProcess;
 
@@ -73,11 +73,11 @@ public class GuildBattleGradeSettleUITask(string _1) : UITask(_1)
 
 	private event Action EventOnClose;
 
-	public static void StartUITaskWithPrepare(UIIntent _1, Action _1 = null)
+	public static void StartUITaskWithPrepare(UIIntent p1, Action p2 = null)
 	{
 		if (GuildBattleUtil.CanOpenGradeSettle())
 		{
-			GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = GameStaticVar.gamePlayer._0024mxd().GetGuildBattleEntityStaticInfo();
+			GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = GameStaticVar.gamePlayer._0024oyd().GetGuildBattleEntityStaticInfo();
 			int lastSeasonGradeScore = guildBattleEntityStaticInfo.BalanceInfo.LastSeasonGradeScore;
 			int gradeScore = guildBattleEntityStaticInfo.BasicInfo.GradeScore;
 			int num = guildBattleEntityStaticInfo.BalanceInfo.LastSeasonRank - 1;
@@ -87,62 +87,62 @@ public class GuildBattleGradeSettleUITask(string _1) : UITask(_1)
 			{
 				num = 0;
 			}
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-			uIIntentReturnable.SetParam(ParamKey_EventOnClose, _1);
+			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
+			uIIntentReturnable.SetParam(ParamKey_EventOnClose, p2);
 			uIIntentReturnable.SetParam(ParamKey_PreScore, lastSeasonGradeScore);
 			uIIntentReturnable.SetParam(ParamKey_CurScore, gradeScore);
 			uIIntentReturnable.SetParam(ParamKey_RankIndex, num);
 			uIIntentReturnable.SetParam(ParamKey_GetRewardState, guildBattleEntityStaticInfo.BalanceInfo.GetRewardState);
-			UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, null, true);
+			UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, null, p3: true);
 		}
 	}
 
-	public static void StartUITask(UIIntent _1, Action _1 = null)
+	public static void StartUITask(UIIntent p1, Action p2 = null)
 	{
 		if (GuildBattleUtil.CanOpenGradeSettle())
 		{
-			GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = GameStaticVar.gamePlayer._0024mxd().GetGuildBattleEntityStaticInfo();
+			GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = GameStaticVar.gamePlayer._0024oyd().GetGuildBattleEntityStaticInfo();
 			int lastSeasonGradeScore = guildBattleEntityStaticInfo.BalanceInfo.LastSeasonGradeScore;
 			int gradeScore = guildBattleEntityStaticInfo.BasicInfo.GradeScore;
-			int num = guildBattleEntityStaticInfo.BalanceInfo.LastSeasonRank - 1;
-			StartUITask(_1, num, lastSeasonGradeScore, gradeScore, _1);
+			int p3 = guildBattleEntityStaticInfo.BalanceInfo.LastSeasonRank - 1;
+			StartUITask(p1, p3, lastSeasonGradeScore, gradeScore, p2);
 		}
 	}
 
-	public static void StartUITask(UIIntent _1, int _1, int _1, int _1, Action _1 = null)
+	public static void StartUITask(UIIntent p1, int p2, int p3, int p4, Action p5 = null)
 	{
-		_1 = AdjustGradeScore(_1);
-		_1 = AdjustGradeScore(_1);
-		if (_1 < 0)
+		p3 = AdjustGradeScore(p3);
+		p4 = AdjustGradeScore(p4);
+		if (p2 < 0)
 		{
-			_1 = 0;
+			p2 = 0;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		uIIntentReturnable.SetParam(ParamKey_EventOnClose, _1);
-		uIIntentReturnable.SetParam(ParamKey_PreScore, _1);
-		uIIntentReturnable.SetParam(ParamKey_CurScore, _1);
-		uIIntentReturnable.SetParam(ParamKey_RankIndex, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
+		uIIntentReturnable.SetParam(ParamKey_EventOnClose, p5);
+		uIIntentReturnable.SetParam(ParamKey_PreScore, p3);
+		uIIntentReturnable.SetParam(ParamKey_CurScore, p4);
+		uIIntentReturnable.SetParam(ParamKey_RankIndex, p2);
 		if (!(UIManager.Instance.StartUITask(uIIntentReturnable) is GuildBattleGradeSettleUITask))
 		{
 			Debug.LogError("GuildBattleGradeSettleUITask.StartUITask start fail");
 		}
 	}
 
-	private static int AdjustGradeScore(int _1)
+	private static int AdjustGradeScore(int p1)
 	{
-		GuildBattleGrade _2 = GuildBattleGrade.GuildBattleGrade_Unknow;
-		int _3 = 0;
-		if (!GuildBattleHelper._0024tIb(_1, out _2, out _3))
+		GuildBattleGrade p2 = GuildBattleGrade.GuildBattleGrade_Unknow;
+		int p3 = 0;
+		if (!GuildBattleHelper._0024zjb(p1, out p2, out p3))
 		{
 			return 100;
 		}
-		return _1;
+		return p1;
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		UIIntentCustom customIntent = _1 as UIIntentCustom;
-		if (customIntent == null || _1 == null)
+		UIIntentCustom customIntent = p1 as UIIntentCustom;
+		if (customIntent == null || p2 == null)
 		{
 			return;
 		}
@@ -157,27 +157,27 @@ public class GuildBattleGradeSettleUITask(string _1) : UITask(_1)
 				if (getState != GuildBattleGetRewardState.CanGet)
 				{
 					customIntent.SetParam(ParamKey_RewardList, null);
-					_1(obj: true);
+					p2(obj: true);
 				}
 				else
 				{
 					TipWindowUITask.ShowTipWindow(guildBattleGetSeasonRewardNetTask2.Result, TipWindowUITask.TipType.Normal);
-					_1(obj: false);
+					p2(obj: false);
 				}
 			}
 			else
 			{
 				customIntent.SetParam(ParamKey_RewardList, guildBattleGetSeasonRewardNetTask2.RewardList);
-				_1(obj: true);
+				p2(obj: true);
 			}
 		};
 		guildBattleGetSeasonRewardNetTask.Start();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -195,10 +195,10 @@ public class GuildBattleGradeSettleUITask(string _1) : UITask(_1)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -241,11 +241,11 @@ public class GuildBattleGradeSettleUITask(string _1) : UITask(_1)
 	protected override void UpdateDataCache()
 	{
 		m_isSkipShow = false;
-		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = m_playerContext.GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo();
-		GuildBattleUtil.ParseGradeScore(m_preGradeScore, out var , out var _);
-		List<int> gradeRankRewardDropGroupIdList = GuildBattleUtil.GetGradeRankRewardDropGroupIdList();
+		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = m_playerContext.GamePlayer._0024oyd().GetGuildBattleEntityStaticInfo();
+		GuildBattleUtil.ParseGradeScore(m_preGradeScore, out var p, out var _);
+		List<int> gradeRankRewardDropGroupIdList = GuildBattleUtil.GetGradeRankRewardDropGroupIdList(p);
 		m_rewardList = GuildBattleUtil.GetRewardItemList((gradeRankRewardDropGroupIdList != null && gradeRankRewardDropGroupIdList.Count > m_rankIndex) ? gradeRankRewardDropGroupIdList.get_Item(m_rankIndex) : 0);
-		ConfigDataGuildBattleGradeInfo configDataGuildBattleGradeInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int));
+		ConfigDataGuildBattleGradeInfo configDataGuildBattleGradeInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int)p);
 		m_protectLeftTime = configDataGuildBattleGradeInfo.GradeProtectTimes - guildBattleEntityStaticInfo.BalanceInfo.GradeProtectUseTimes;
 	}
 
@@ -256,23 +256,23 @@ public class GuildBattleGradeSettleUITask(string _1) : UITask(_1)
 			return;
 		}
 		UpdateRedPoint();
-		m_mainCtrl.SetShowEndButtonShowOrHide(_1: true);
+		m_mainCtrl.SetShowEndButtonShowOrHide(p1: true);
 		m_mainCtrl.UpdatePanel(m_rankIndex, m_preGradeScore, m_curGradeScore, m_getState, m_protectLeftTime);
-		m_mainCtrl.SetMainState(_1: true, () =>
+		m_mainCtrl.SetMainState(p1: true, () =>
 		{
 			if (!m_isSkipShow)
 			{
 				m_mainCtrl.StartGradeChangeAni(() =>
 				{
-					m_mainCtrl.SetShowEndButtonShowOrHide(_1: false);
+					m_mainCtrl.SetShowEndButtonShowOrHide(p1: false);
 				});
 			}
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			EventOnClose = null;
 			Action classParam = uIIntentCustom.GetClassParam<Action>(ParamKey_EventOnClose);
@@ -290,16 +290,16 @@ public class GuildBattleGradeSettleUITask(string _1) : UITask(_1)
 
 	private void UpdateRedPoint()
 	{
-		m_playerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_GuildBattle, 100);
-		m_playerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_GuildBattle, 100, m_playerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().SeasonInfo.ConfigId);
+		m_playerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_GuildBattle, 100);
+		m_playerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_GuildBattle, 100, m_playerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().SeasonInfo.ConfigId);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GuildBattleGradeSettleUITask.OnBackButtonClick");
 		Action action = () =>
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+			PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				if (flag)
 				{
@@ -314,7 +314,7 @@ public class GuildBattleGradeSettleUITask(string _1) : UITask(_1)
 		};
 		if (m_getState == GuildBattleGetRewardState.CanGet && m_bagRewardList != null && m_bagRewardList.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(m_bagRewardList, _1: false, action);
+			ShowRewardUITask.StartUITask(m_bagRewardList, p2: false, action);
 		}
 		else
 		{
@@ -322,14 +322,14 @@ public class GuildBattleGradeSettleUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnShowEndButtonClick(UIControllerBase _1)
+	private void OnShowEndButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GuildBattleGradeSettleUITask.OnShowEndButtonClick");
 		m_isSkipShow = true;
 		m_mainCtrl.StopAni();
 		m_mainCtrl.SetShowEndState(() =>
 		{
-			m_mainCtrl.SetShowEndButtonShowOrHide(_1: false);
+			m_mainCtrl.SetShowEndButtonShowOrHide(p1: false);
 		});
 	}
 }

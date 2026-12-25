@@ -71,13 +71,13 @@ public sealed class FengShenIntoNextDayAck : IMessage<FengShenIntoNextDayAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public FengShenIntoNextDayAck(FengShenIntoNextDayAck _1)
+	public FengShenIntoNextDayAck(FengShenIntoNextDayAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		TrainingInfo_ = ((_1.TrainingInfo_ != null) ? _1.TrainingInfo_.Clone() : null);
-		MapEventInfos_ = _1.MapEventInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		TrainingInfo_ = ((p1.TrainingInfo_ != null) ? p1.TrainingInfo_.Clone() : null);
+		MapEventInfos_ = p1.MapEventInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class FengShenIntoNextDayAck : IMessage<FengShenIntoNextDayAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FengShenIntoNextDayAck);
+		return Equals(p1 as FengShenIntoNextDayAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FengShenIntoNextDayAck _1)
+	public bool Equals(FengShenIntoNextDayAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(TrainingInfo, _1.TrainingInfo))
+		if (!object.Equals(TrainingInfo, p1.TrainingInfo))
 		{
 			return false;
 		}
-		if (!MapEventInfos_.Equals(_1.MapEventInfos_))
+		if (!MapEventInfos_.Equals(p1.MapEventInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class FengShenIntoNextDayAck : IMessage<FengShenIntoNextDayAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (TrainingInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(TrainingInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(TrainingInfo);
 		}
-		MapEventInfos_.WriteTo(_1, _repeated_MapEventInfos_codec);
+		MapEventInfos_.WriteTo(p1, _repeated_MapEventInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,51 +185,51 @@ public sealed class FengShenIntoNextDayAck : IMessage<FengShenIntoNextDayAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FengShenIntoNextDayAck _1)
+	public void MergeFrom(FengShenIntoNextDayAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.TrainingInfo_ != null)
+		if (p1.TrainingInfo_ != null)
 		{
 			if (TrainingInfo_ == null)
 			{
 				TrainingInfo_ = new ProFengShenTrainingInfo();
 			}
-			TrainingInfo.MergeFrom(_1.TrainingInfo);
+			TrainingInfo.MergeFrom(p1.TrainingInfo);
 		}
-		MapEventInfos_.Add(_1.MapEventInfos_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		MapEventInfos_.Add(p1.MapEventInfos_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
 				if (TrainingInfo_ == null)
 				{
 					TrainingInfo_ = new ProFengShenTrainingInfo();
 				}
-				_1.ReadMessage(TrainingInfo_);
+				p1.ReadMessage(TrainingInfo_);
 				break;
 			case 26u:
-				MapEventInfos_.AddEntriesFrom(_1, _repeated_MapEventInfos_codec);
+				MapEventInfos_.AddEntriesFrom(p1, _repeated_MapEventInfos_codec);
 				break;
 			}
 		}

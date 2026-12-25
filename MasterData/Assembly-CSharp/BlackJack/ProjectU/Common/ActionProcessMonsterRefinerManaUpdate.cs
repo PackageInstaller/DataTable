@@ -10,8 +10,8 @@ public class ActionProcessMonsterRefinerManaUpdate : ActionProcess
 
 	public int m_maxMana;
 
-	public ActionProcessMonsterRefinerManaUpdate(int _1)
-		: base(_1)
+	public ActionProcessMonsterRefinerManaUpdate(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_MonsterRefinerManaUpdate;
 	}

@@ -46,55 +46,55 @@ public class JianghuPracticeStoryItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateItem(int _1, bool _1, bool _1, bool _1)
+	public void UpdateItem(int p1, bool p2, bool p3, bool p4)
 	{
-		m_attachFaBaoEnergy = _1;
-		m_attachSMatch = _1;
-		m_attachSMatchChallenge = _1;
-		m_index = _1;
-		m_stateCtrl.SetToUIStateExtra(JianghuPracticeUtil.IsUIIndexUnlock(_1) ? "Normal" : "Lock");
-		m_faBaoEnergyRoot.SetActiveSafely(_1);
-		m_faBaoTimeRoot.SetActiveSafely(_1: false);
-		m_sMatchGroup.SetActiveSafely(_1);
-		m_sMatchChallengeGroup.SetActiveSafely(_1);
+		m_attachFaBaoEnergy = p2;
+		m_attachSMatch = p3;
+		m_attachSMatchChallenge = p4;
+		m_index = p1;
+		m_stateCtrl.SetToUIStateExtra(JianghuPracticeUtil.IsUIIndexUnlock(p1) ? "Normal" : "Lock");
+		m_faBaoEnergyRoot.SetActiveSafely(p2);
+		m_faBaoTimeRoot.SetActiveSafely(p2: false);
+		m_sMatchGroup.SetActiveSafely(p3);
+		m_sMatchChallengeGroup.SetActiveSafely(p4);
 	}
 
-	public void Init(Action<int> _1, Action<int, GameObject> _1)
+	public void Init(Action<int> p1, Action<int, GameObject> p2)
 	{
 		m_button.onClick.AddListener(() =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1(m_index);
+				p1(m_index);
 			}
 		});
 		m_faBaoEnergyDetailButton.onClick.AddListener(() =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(m_index, m_faBaoEnergyDetailButton.gameObject);
+				p2(m_index, m_faBaoEnergyDetailButton.gameObject);
 			}
 		});
 	}
 
-	public void UpdateFaBaoEnergyTime(TimeSpan _1)
+	public void UpdateFaBaoEnergyTime(TimeSpan p1)
 	{
 		if (m_attachFaBaoEnergy)
 		{
-			if (_1.TotalSeconds > 0.0)
+			if (p1.TotalSeconds > 0.0)
 			{
-				m_faBaoTimeRoot.SetActiveSafely(_1: true);
-				m_faBaoTimeText.SetTextSafely(UIUtility.TimeSpanToString(_1));
+				m_faBaoTimeRoot.SetActiveSafely(p2: true);
+				m_faBaoTimeText.SetTextSafely(UIUtility.TimeSpanToString(p1));
 			}
 			else
 			{
-				m_faBaoEnergyRoot.SetActiveSafely(_1: false);
-				m_faBaoTimeRoot.SetActiveSafely(_1: false);
+				m_faBaoEnergyRoot.SetActiveSafely(p2: false);
+				m_faBaoTimeRoot.SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
-			m_faBaoTimeRoot.SetActiveSafely(_1: false);
+			m_faBaoTimeRoot.SetActiveSafely(p2: false);
 		}
 	}
 }

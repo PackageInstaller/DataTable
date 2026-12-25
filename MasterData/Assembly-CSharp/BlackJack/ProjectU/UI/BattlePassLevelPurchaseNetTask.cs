@@ -10,9 +10,9 @@ public class BattlePassLevelPurchaseNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public BattlePassLevelPurchaseNetTask(int _1)
+	public BattlePassLevelPurchaseNetTask(int p1)
 	{
-		m_targetLevel = _1;
+		m_targetLevel = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class BattlePassLevelPurchaseNetTask : NetWorkTaskBase
 		m_playerContext.EventOnBattlePassBuyLevelAck -= OnBattlePassPurchaseLevelAck;
 	}
 
-	private void OnBattlePassPurchaseLevelAck(int _1, int _1)
+	private void OnBattlePassPurchaseLevelAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

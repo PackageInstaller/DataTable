@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class XiyouGetRewardReqParam
 {
 	[CompilerGenerated]
-	private int _0024vWA;
+	private int _0024QxA;
 
 	[CompilerGenerated]
-	private int _0024VWA;
+	private int _0024rxA;
 
 	public int Index
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024vWA;
+			return _0024QxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vWA = value;
+			_0024QxA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class XiyouGetRewardReqParam
 		[CompilerGenerated]
 		get
 		{
-			return _0024VWA;
+			return _0024rxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VWA = value;
+			_0024rxA = value;
 		}
 	}
 }

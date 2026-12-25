@@ -17,11 +17,11 @@ public class ActivityCampOpeSendTransactionTask : NetWorkTaskBase
 
 	public Action<int, int, int, sbyte, List<BagItem>> ProcessResult;
 
-	public ActivityCampOpeSendTransactionTask(int _1, int _1, int _1 = -1)
+	public ActivityCampOpeSendTransactionTask(int p1, int p2, int p3 = -1)
 	{
-		m_charInCampId = _1;
-		m_operationInCampId = _1;
-		m_selectIndex = _1;
+		m_charInCampId = p1;
+		m_operationInCampId = p2;
+		m_selectIndex = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,13 +39,13 @@ public class ActivityCampOpeSendTransactionTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnActivityCampsiteDialog(int _1, int _1, int _1, sbyte _1, List<BagItem> _1)
+	protected void OnActivityCampsiteDialog(int p1, int p2, int p3, sbyte p4, List<BagItem> p5)
 	{
-		if (_1 == m_operationInCampId)
+		if (p3 == m_operationInCampId)
 		{
 			if (ProcessResult != null)
 			{
-				ProcessResult(_1, _1, _1, _1, _1);
+				ProcessResult(p1, p2, p3, p4, p5);
 			}
 			OnTransactionComplete();
 		}

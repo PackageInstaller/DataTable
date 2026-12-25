@@ -5,8 +5,8 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompFuncLockBase : GamePlayerCompBase, IGamePlayerCompFuncLockBase, IGamePlayerComp, IGamePlayerFuncLockBase
 {
-	protected GamePlayerCompFuncLockBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompFuncLockBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -15,7 +15,7 @@ public abstract class GamePlayerCompFuncLockBase : GamePlayerCompBase, IGamePlay
 		return "FuncLock";
 	}
 
-	public virtual bool _0024pWd(LockedGameFunction _1, int _1, string _1 = null)
+	public virtual bool _0024rXd(LockedGameFunction p1, int p2, string p3 = null)
 	{
 		throw new NotImplementedException();
 	}

@@ -6,16 +6,16 @@ namespace BlackJack.ProjectU.Common;
 public class ArenaBattleInfo
 {
 	[CompilerGenerated]
-	private ArenaOpponentDifficulty _0024HY;
+	private ArenaOpponentDifficulty _0024yY;
 
 	[CompilerGenerated]
-	private DateTime _0024iY;
+	private DateTime _0024YY;
 
 	[CompilerGenerated]
-	private bool _0024IY;
+	private bool _0024zY;
 
 	[CompilerGenerated]
-	private ArenaBattleReportStatus _0024jY;
+	private ArenaBattleReportStatus _0024ZY;
 
 	public ArenaPlayerDefensiveTeamSnapshot Snapshot = new ArenaPlayerDefensiveTeamSnapshot();
 
@@ -24,12 +24,12 @@ public class ArenaBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HY;
+			return _0024yY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HY = value;
+			_0024yY = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class ArenaBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024iY;
+			return _0024YY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iY = value;
+			_0024YY = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class ArenaBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024IY;
+			return _0024zY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IY = value;
+			_0024zY = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class ArenaBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jY;
+			return _0024ZY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jY = value;
+			_0024ZY = value;
 		}
 	}
 }

@@ -10,9 +10,9 @@ public class XiYouTalentStudyNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public XiYouTalentStudyNetTask(int _1)
+	public XiYouTalentStudyNetTask(int p1)
 	{
-		m_talentId = _1;
+		m_talentId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class XiYouTalentStudyNetTask : NetWorkTaskBase
 		m_playerContext.EventOnXiyouFacultyStudyReq -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, int _1)
+	private void OnNetAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

@@ -53,38 +53,38 @@ public class BadgeDescUIController : UIControllerBase
 		m_detail.gameObject.transform.position = m_defaultPos;
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdateView(ConfigDataBadgeInfo _1, DateTime _1)
+	public void UpdateView(ConfigDataBadgeInfo p1, DateTime p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			UIUtility.SetPlayerBadge(m_badgeDummy, _1.ID);
-			m_bigTitleText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-			m_descText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
-			m_sourceText.text = ConfigDataUtils._0024MGb(_1.SourceStrKey);
-			if (_1 != DateTime.MinValue)
+			UIUtility.SetPlayerBadge(m_badgeDummy, p1.ID);
+			m_bigTitleText.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+			m_descText.text = ConfigDataUtils._0024Shb(p1.DescStrKey);
+			m_sourceText.text = ConfigDataUtils._0024Shb(p1.SourceStrKey);
+			if (p2 != DateTime.MinValue)
 			{
-				m_dateText.SetActiveSafely(_1: true);
-				m_dateText.text = UIUtility.DateTimeToString(_1);
+				m_dateText.SetActiveSafely(p2: true);
+				m_dateText.text = UIUtility.DateTimeToString(p2);
 			}
 			else
 			{
-				m_dateText.SetActiveSafely(_1: false);
+				m_dateText.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	public void UpdatePanelPos(GameObject _1, int _1)
+	public void UpdatePanelPos(GameObject p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		Vector3 position = _1.transform.position;
+		Vector3 position = p1.transform.position;
 		m_detail.transform.position = position;
 		RectTransform rectTransform = m_detail.transform as RectTransform;
 		LayoutRebuilder.ForceRebuildLayoutImmediate(m_detail.transform as RectTransform);
@@ -92,9 +92,9 @@ public class BadgeDescUIController : UIControllerBase
 		{
 			return;
 		}
-		if (_1 == 0)
+		if (p2 == 0)
 		{
-			float num = _1.GetComponent<RectTransform>().rect.height * 0.5f;
+			float num = p1.GetComponent<RectTransform>().rect.height * 0.5f;
 			float x = 0f;
 			float num2 = 0f;
 			RectTransform rectTransform2 = m_detail.transform.parent.transform as RectTransform;
@@ -134,7 +134,7 @@ public class BadgeDescUIController : UIControllerBase
 		}
 		else
 		{
-			float num6 = _1.GetComponent<RectTransform>().rect.height * 0.5f;
+			float num6 = p1.GetComponent<RectTransform>().rect.height * 0.5f;
 			float num7 = 290f + num6;
 			if (position.x > 0.5f)
 			{

@@ -15,14 +15,14 @@ public class SoulSuhunReqNetTask : NetWorkTaskBase<SoulSuhunReqNetTask>
 
 	public List<int> LockedProperties { get; private set; }
 
-	public SoulSuhunReqNetTask(List<long> _1, List<int> _1, bool _1)
+	public SoulSuhunReqNetTask(List<long> p1, List<int> p2, bool p3)
 	{
-		m_selectedSoulInstanceIds = _1;
+		m_selectedSoulInstanceIds = p1;
 		LockedProperties = new List<int>();
-		m_isSlimMode = _1;
-		if (_1 != null)
+		m_isSlimMode = p3;
+		if (p2 != null)
 		{
-			LockedProperties.AddRange(_1);
+			LockedProperties.AddRange(p2);
 		}
 	}
 
@@ -43,11 +43,11 @@ public class SoulSuhunReqNetTask : NetWorkTaskBase<SoulSuhunReqNetTask>
 		GameStaticVar.playerContext.EventOnSoulSuhunAck -= OnSoulSuhunAck;
 	}
 
-	private void OnSoulSuhunAck(int _1, BagItem _1, List<BagItem> _1)
+	private void OnSoulSuhunAck(int p1, BagItem p2, List<BagItem> p3)
 	{
-		Result = _1;
-		NewSoulItem = _1 as SoulItemInfo;
-		OtherProduct = _1;
+		Result = p1;
+		NewSoulItem = p2 as SoulItemInfo;
+		OtherProduct = p3;
 		OnTransactionComplete();
 	}
 }

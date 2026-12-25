@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandSetFirstAction : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private bool _0024pGA;
+	private bool _0024hhA;
 
 	[CompilerGenerated]
-	private long _0024PGA;
+	private long _0024HhA;
 
 	public bool IsFirstAction
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024pGA;
+			return _0024hhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pGA = value;
+			_0024hhA = value;
 		}
 	}
 
@@ -29,23 +29,23 @@ public class RawBattleCommandSetFirstAction : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024PGA;
+			return _0024HhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PGA = value;
+			_0024HhA = value;
 		}
 	}
 
-	public RawBattleCommandSetFirstAction(ControllerId _1, bool _1)
-		: base(_1, BattleCommandType.SetFirstAction)
+	public RawBattleCommandSetFirstAction(ControllerId p1, bool p2)
+		: base(p1, BattleCommandType.SetFirstAction)
 	{
-		IsFirstAction = _1;
+		IsFirstAction = p2;
 	}
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} IsFirstAction:{IsFirstAction} ";
+		return $"CommandType:{_0024rId()} ControllerId:{_0024QId()} IsFirstAction:{IsFirstAction} ";
 	}
 }

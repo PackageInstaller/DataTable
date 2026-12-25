@@ -138,7 +138,7 @@ public sealed class ConfigDataFengShenEffectGroupInfo : IMessage<ConfigDataFengS
 		}
 	}
 
-	public string EffectName => ConfigDataUtils._0024MGb(EffectNameStrKey);
+	public string EffectName => ConfigDataUtils._0024Shb(EffectNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string EffectDescStrKey
@@ -153,7 +153,7 @@ public sealed class ConfigDataFengShenEffectGroupInfo : IMessage<ConfigDataFengS
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024Shb(EffectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFengShenEffectGroupInfo()
@@ -161,18 +161,18 @@ public sealed class ConfigDataFengShenEffectGroupInfo : IMessage<ConfigDataFengS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFengShenEffectGroupInfo(ConfigDataFengShenEffectGroupInfo _1)
+	public ConfigDataFengShenEffectGroupInfo(ConfigDataFengShenEffectGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EffectIds_ = _1.EffectIds_.Clone();
-		IsTrainingEffectGroup_ = _1.IsTrainingEffectGroup_;
-		Icon_ = _1.Icon_;
-		Rarity_ = _1.Rarity_;
-		ShowType_ = _1.ShowType_;
-		EffectNameStrKey_ = _1.EffectNameStrKey_;
-		EffectDescStrKey_ = _1.EffectDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EffectIds_ = p1.EffectIds_.Clone();
+		IsTrainingEffectGroup_ = p1.IsTrainingEffectGroup_;
+		Icon_ = p1.Icon_;
+		Rarity_ = p1.Rarity_;
+		ShowType_ = p1.ShowType_;
+		EffectNameStrKey_ = p1.EffectNameStrKey_;
+		EffectDescStrKey_ = p1.EffectDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -182,55 +182,55 @@ public sealed class ConfigDataFengShenEffectGroupInfo : IMessage<ConfigDataFengS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFengShenEffectGroupInfo);
+		return Equals(p1 as ConfigDataFengShenEffectGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFengShenEffectGroupInfo _1)
+	public bool Equals(ConfigDataFengShenEffectGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!EffectIds_.Equals(_1.EffectIds_))
+		if (!EffectIds_.Equals(p1.EffectIds_))
 		{
 			return false;
 		}
-		if (IsTrainingEffectGroup != _1.IsTrainingEffectGroup)
+		if (IsTrainingEffectGroup != p1.IsTrainingEffectGroup)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (ShowType != _1.ShowType)
+		if (ShowType != p1.ShowType)
 		{
 			return false;
 		}
-		if (EffectNameStrKey != _1.EffectNameStrKey)
+		if (EffectNameStrKey != p1.EffectNameStrKey)
 		{
 			return false;
 		}
-		if (EffectDescStrKey != _1.EffectDescStrKey)
+		if (EffectDescStrKey != p1.EffectDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -280,47 +280,47 @@ public sealed class ConfigDataFengShenEffectGroupInfo : IMessage<ConfigDataFengS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		EffectIds_.WriteTo(_1, _repeated_EffectIds_codec);
+		EffectIds_.WriteTo(p1, _repeated_EffectIds_codec);
 		if (IsTrainingEffectGroup)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsTrainingEffectGroup);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsTrainingEffectGroup);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(42);
+			p1.WriteString(Icon);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)Rarity);
 		}
 		if (ShowType != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ShowType);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ShowType);
 		}
 		if (EffectNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(EffectNameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(EffectNameStrKey);
 		}
 		if (EffectDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(EffectDescStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(EffectDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -365,20 +365,20 @@ public sealed class ConfigDataFengShenEffectGroupInfo : IMessage<ConfigDataFengS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFengShenEffectGroupInfo _1)
+	public void MergeFrom(ConfigDataFengShenEffectGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (EffectIds_ == CommonFields.DefaultInts)
 		{
 			EffectIds_ = CommonFields.TempInts;
-			EffectIds_.Add(_1.EffectIds_);
+			EffectIds_.Add(p1.EffectIds_);
 			if (EffectIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -390,55 +390,55 @@ public sealed class ConfigDataFengShenEffectGroupInfo : IMessage<ConfigDataFengS
 		}
 		else
 		{
-			EffectIds_.Add(_1.EffectIds_);
+			EffectIds_.Add(p1.EffectIds_);
 		}
-		if (_1.IsTrainingEffectGroup)
+		if (p1.IsTrainingEffectGroup)
 		{
-			IsTrainingEffectGroup = _1.IsTrainingEffectGroup;
+			IsTrainingEffectGroup = p1.IsTrainingEffectGroup;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.Rarity != Rarity.Rarity_None)
+		if (p1.Rarity != Rarity.Rarity_None)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
-		if (_1.ShowType != 0)
+		if (p1.ShowType != 0)
 		{
-			ShowType = _1.ShowType;
+			ShowType = p1.ShowType;
 		}
-		if (_1.EffectNameStrKey.Length != 0)
+		if (p1.EffectNameStrKey.Length != 0)
 		{
-			EffectNameStrKey = _1.EffectNameStrKey;
+			EffectNameStrKey = p1.EffectNameStrKey;
 		}
-		if (_1.EffectDescStrKey.Length != 0)
+		if (p1.EffectDescStrKey.Length != 0)
 		{
-			EffectDescStrKey = _1.EffectDescStrKey;
+			EffectDescStrKey = p1.EffectDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (EffectIds_ == CommonFields.DefaultInts)
 				{
 					EffectIds_ = CommonFields.TempInts;
-					EffectIds_.AddEntriesFrom(_1, _repeated_EffectIds_codec);
+					EffectIds_.AddEntriesFrom(p1, _repeated_EffectIds_codec);
 					if (EffectIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -450,26 +450,26 @@ public sealed class ConfigDataFengShenEffectGroupInfo : IMessage<ConfigDataFengS
 				}
 				else
 				{
-					EffectIds_.AddEntriesFrom(_1, _repeated_EffectIds_codec);
+					EffectIds_.AddEntriesFrom(p1, _repeated_EffectIds_codec);
 				}
 				break;
 			case 32u:
-				IsTrainingEffectGroup = _1.ReadBool();
+				IsTrainingEffectGroup = p1.ReadBool();
 				break;
 			case 42u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 56u:
-				ShowType = _1.ReadInt32();
+				ShowType = p1.ReadInt32();
 				break;
 			case 66u:
-				EffectNameStrKey = string.Intern(_1.ReadString());
+				EffectNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				EffectDescStrKey = string.Intern(_1.ReadString());
+				EffectDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

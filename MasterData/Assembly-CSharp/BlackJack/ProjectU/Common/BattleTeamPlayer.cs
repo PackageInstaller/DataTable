@@ -7,35 +7,35 @@ public class BattleTeamPlayer : BattleTeamBase
 {
 	protected string m_playerCtxKey;
 
-	private bool _0024UP;
+	private bool _0024Eq;
 
-	private bool _0024vP;
+	private bool _0024fq;
 
-	private uint _0024VP;
+	private uint _0024Fq;
 
-	private uint _0024wP;
+	private uint _0024gq;
 
-	public BattleTeamPlayer(int _1, BattleTeamType _1, ControllerId _1, IBattleTeamEnv _1)
-		: base(_1, _1, _1)
+	public BattleTeamPlayer(int p1, BattleTeamType p2, ControllerId p3, IBattleTeamEnv p4)
+		: base(p1, p2, p4)
 	{
-		_0024OHA(_1);
+		_0024diA(p3);
 	}
 
-	public string _0024EIA()
+	public string _0024uIA()
 	{
 		return m_playerCtxKey;
 	}
 
-	public void _0024fIA(string _1)
+	public void _0024UIA(string p1)
 	{
-		m_playerCtxKey = _1;
+		m_playerCtxKey = p1;
 	}
 
-	public BattleActorPlayer _0024FIA(int _1)
+	public BattleActorPlayer _0024vIA(int p1)
 	{
 		foreach (BattleActorBase teamMember in m_teamMembers)
 		{
-			if (teamMember._0024aFC() == BattleActorType.Player && teamMember is BattleActorPlayer battleActorPlayer && battleActorPlayer._0024MIC() == _1)
+			if (teamMember._0024VgC() == BattleActorType.Player && teamMember is BattleActorPlayer battleActorPlayer && battleActorPlayer._0024IJC() == p1)
 			{
 				return battleActorPlayer;
 			}
@@ -43,11 +43,11 @@ public class BattleTeamPlayer : BattleTeamBase
 		return null;
 	}
 
-	public BattleActorChar _0024gIA(int _1)
+	public BattleActorChar _0024VIA(int p1)
 	{
 		foreach (BattleActorBase teamMember in m_teamMembers)
 		{
-			if (teamMember is BattleActorChar battleActorChar && battleActorChar._0024AFC() == _1)
+			if (teamMember is BattleActorChar battleActorChar && battleActorChar._0024wgC() == p1)
 			{
 				return battleActorChar;
 			}
@@ -55,11 +55,11 @@ public class BattleTeamPlayer : BattleTeamBase
 		return null;
 	}
 
-	public BattleActorFaBao _0024GIA(int _1)
+	public BattleActorFaBao _0024wIA(int p1)
 	{
 		foreach (BattleActorBase teamMember in m_teamMembers)
 		{
-			if (teamMember._0024aFC() == BattleActorType.FaBao && teamMember is BattleActorFaBao battleActorFaBao && battleActorFaBao._0024Hj() == _1)
+			if (teamMember._0024VgC() == BattleActorType.FaBao && teamMember is BattleActorFaBao battleActorFaBao && battleActorFaBao._0024Hj() == p1)
 			{
 				return battleActorFaBao;
 			}
@@ -67,7 +67,7 @@ public class BattleTeamPlayer : BattleTeamBase
 		return null;
 	}
 
-	public IEnumerable<BattleActorFaBao> _0024hIA()
+	public IEnumerable<BattleActorFaBao> _0024WIA()
 	{
 		List<BattleActorFaBao> list = null;
 		foreach (int faBaoId in m_faBaoIds)
@@ -76,7 +76,7 @@ public class BattleTeamPlayer : BattleTeamBase
 			{
 				continue;
 			}
-			BattleActorFaBao battleActorFaBao = _0024GIA(faBaoId);
+			BattleActorFaBao battleActorFaBao = _0024wIA(faBaoId);
 			if (battleActorFaBao != null)
 			{
 				if (list == null)
@@ -93,17 +93,17 @@ public class BattleTeamPlayer : BattleTeamBase
 		return list;
 	}
 
-	public override bool _0024quC()
+	public override bool _0024QvC()
 	{
-		return _0024JIA();
+		return _0024zIA();
 	}
 
-	private List<BattleActorFaBao> _0024HIA()
+	private List<BattleActorFaBao> _0024xIA()
 	{
 		List<BattleActorFaBao> list = null;
 		foreach (BattleActorBase teamMember in m_teamMembers)
 		{
-			if (teamMember._0024aFC() == BattleActorType.FaBao)
+			if (teamMember._0024VgC() == BattleActorType.FaBao)
 			{
 				if (list == null)
 				{
@@ -119,16 +119,16 @@ public class BattleTeamPlayer : BattleTeamBase
 		return list;
 	}
 
-	public override void _0024QuC(IBattleActorEventListener _1)
+	public override void _0024rvC(IBattleActorEventListener p1)
 	{
-		base._0024QuC(_1);
-		_0024IIA();
-		_0024jIA();
+		base._0024rvC(p1);
+		_0024yIA();
+		_0024YIA();
 	}
 
-	public void _0024iIA()
+	public void _0024XIA()
 	{
-		List<BattleActorFaBao> list = _0024HIA();
+		List<BattleActorFaBao> list = _0024xIA();
 		foreach (BattleActorFaBao item in list)
 		{
 			m_teamMembers.Remove(item);
@@ -139,26 +139,26 @@ public class BattleTeamPlayer : BattleTeamBase
 		}
 	}
 
-	public override IEnumerable<ActorSkillBase> _0024VuC()
+	public override IEnumerable<ActorSkillBase> _0024wvC()
 	{
-		List<BattleActorFaBao> list = _0024HIA();
+		List<BattleActorFaBao> list = _0024xIA();
 		if (list.Count != 0)
 		{
 			List<ActorSkillBase> list2 = new List<ActorSkillBase>();
 			{
 				foreach (BattleActorFaBao item in list)
 				{
-					list2.AddRange(item._0024fhC());
+					list2.AddRange(item._0024biC());
 				}
 				return list2;
 			}
 		}
-		return base._0024VuC();
+		return base._0024wvC();
 	}
 
-	private void _0024IIA()
+	private void _0024yIA()
 	{
-		List<BattleActorFaBao> list = _0024HIA();
+		List<BattleActorFaBao> list = _0024xIA();
 		foreach (BattleActorFaBao item in list)
 		{
 			long num = (long)item._0024Ij();
@@ -171,7 +171,7 @@ public class BattleTeamPlayer : BattleTeamBase
 			m_hasFabao = true;
 			foreach (BattleActorBase teamMember in m_teamMembers)
 			{
-				if (teamMember._0024aFC() == BattleActorType.Player && teamMember is BattleActorPlayer battleActorPlayer)
+				if (teamMember._0024VgC() == BattleActorType.Player && teamMember is BattleActorPlayer battleActorPlayer)
 				{
 					battleActorPlayer._0024Oj(list);
 				}
@@ -184,14 +184,14 @@ public class BattleTeamPlayer : BattleTeamBase
 		}
 		if (list2.Count != 0 && m_teamMembers.Count != 0 && m_teamMembers.get_Item(0) != null)
 		{
-			m_env._0024puC(BattleCamp.Attack, list2, _1: true);
+			m_env._0024PvC(BattleCamp.Attack, list2, p3: true);
 		}
 	}
 
-	private void _0024jIA()
+	private void _0024YIA()
 	{
-		ControllerId controllerId = _0024oHA();
-		List<PlayerTeamBattleFormationInfo.ReInforceItem> list = m_env._0024OuC(controllerId);
+		ControllerId p = _0024CiA();
+		List<PlayerTeamBattleFormationInfo.ReInforceItem> list = m_env._0024pvC(p);
 		if (list == null || list.Count == 0)
 		{
 			return;
@@ -203,8 +203,8 @@ public class BattleTeamPlayer : BattleTeamBase
 			{
 				continue;
 			}
-			ActorSkillBase actorSkillBase = ActorSkillFactory._0024xfA(item.m_skillId, null);
-			actorSkillBase._0024xdA();
+			ActorSkillBase actorSkillBase = ActorSkillFactory._0024CFA(item.m_skillId, null);
+			actorSkillBase._0024cDA();
 			m_reinforceSkills.Add(actorSkillBase);
 			foreach (KeyValuePair<int, ConfigDataCharacterReInforceInfo> item2 in ConfigDataLoader.Instance.GetAllConfigDataCharacterReInforceInfo())
 			{
@@ -234,71 +234,71 @@ public class BattleTeamPlayer : BattleTeamBase
 		}
 		if (list2 != null)
 		{
-			m_env._0024puC(_0024NHA(), list2, _1: false);
+			m_env._0024PvC(_0024ciA(), list2, p3: false);
 		}
 	}
 
-	public bool _0024JIA()
+	public bool _0024zIA()
 	{
-		return _0024UP;
+		return _0024Eq;
 	}
 
-	public void _0024kIA()
+	public void _0024ZIA()
 	{
-		_0024UP = true;
+		_0024Eq = true;
 	}
 
-	public void _0024KIA()
+	public void _0024ajA()
 	{
-		_0024UP = false;
+		_0024Eq = false;
 	}
 
-	public void _0024lIA(bool _1)
+	public void _0024AjA(bool p1)
 	{
-		_0024vP = _1;
+		_0024fq = p1;
 	}
 
-	public bool _0024LIA()
+	public bool _0024bjA()
 	{
-		return _0024vP;
+		return _0024fq;
 	}
 
-	public void _0024mIA(uint _1)
+	public void _0024BjA(uint p1)
 	{
-		_0024VP = _1;
-		DebugUtility._0024qdb("SetAutoFormationConfirmTimeout, id:{0}, time:{1}", m_playerCtxKey, _1);
+		_0024Fq = p1;
+		DebugUtility._0024VDb("SetAutoFormationConfirmTimeout, id:{0}, time:{1}", m_playerCtxKey, p1);
 	}
 
-	public bool _0024MIA(uint _1)
+	public bool _0024cjA(uint p1)
 	{
-		if (_0024VP == 0)
+		if (_0024Fq == 0)
 		{
 			return false;
 		}
-		if (_0024VP > _1)
+		if (_0024Fq > p1)
 		{
-			_0024VP -= _1;
+			_0024Fq -= p1;
 			return false;
 		}
-		_0024VP = 0u;
+		_0024Fq = 0u;
 		return true;
 	}
 
-	public void _0024nIA(uint _1)
+	public void _0024CjA(uint p1)
 	{
-		_0024wP = _1;
+		_0024gq = p1;
 	}
 
-	public bool _0024NIA(uint _1)
+	public bool _0024djA(uint p1)
 	{
-		if (_0024wP != 0)
+		if (_0024gq != 0)
 		{
-			if (_0024wP <= _1)
+			if (_0024gq <= p1)
 			{
-				_0024wP = 0u;
+				_0024gq = 0u;
 				return true;
 			}
-			_0024wP -= _1;
+			_0024gq -= p1;
 		}
 		return false;
 	}

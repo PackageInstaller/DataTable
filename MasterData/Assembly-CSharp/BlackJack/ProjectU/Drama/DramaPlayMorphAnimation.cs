@@ -14,28 +14,28 @@ public class DramaPlayMorphAnimation : DramaBase
 
 	private BattleSceneActor m_actor;
 
-	public void SetActor(SceneActorBase _1)
+	public void SetActor(SceneActorBase p1)
 	{
-		m_actor = _1 as BattleSceneActor;
+		m_actor = p1 as BattleSceneActor;
 	}
 
-	public override bool TryGet(string _1, ref float _1)
+	public override bool TryGet(string p1, ref float p2)
 	{
-		if (_1 != null && _1 == "fadeTime")
+		if (p1 != null && p1 == "fadeTime")
 		{
-			_1 = m_fadeTime;
+			p2 = m_fadeTime;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, float _1)
+	public override void Set(string p1, float p2)
 	{
-		if (_1 != null && _1 == "fadeTime")
+		if (p1 != null && p1 == "fadeTime")
 		{
-			m_fadeTime = _1;
+			m_fadeTime = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -61,14 +61,14 @@ public class DramaPlayMorphAnimation : DramaBase
 		}
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
-		if (!(m_duration > float.Epsilon) || !(m_curTime < _1))
+		if (!(m_duration > float.Epsilon) || !(m_curTime < p1))
 		{
 			return;
 		}
-		m_curTime += _1;
-		if (m_curTime >= _1)
+		m_curTime += p1;
+		if (m_curTime >= p1)
 		{
 			if (m_actor != null)
 			{

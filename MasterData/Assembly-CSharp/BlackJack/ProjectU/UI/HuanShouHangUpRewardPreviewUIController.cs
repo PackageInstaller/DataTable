@@ -51,28 +51,28 @@ public class HuanShouHangUpRewardPreviewUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<HuanShouHangUpRewardPreviewTabUIController>(m_tabObj);
 		m_tabPool.Setup(m_tabObj, m_tabRoot);
-		m_tabObj.SetActiveSafely(_1: false);
+		m_tabObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_rewardPreviewItem);
 		GameObjectUtility.AddControllerToGameObject<HuanShouHangUpRewardPreviewItemUIController>(m_rewardPreviewItem);
 		m_easyObjectPool.GetPoolInfoByName("Item").prefab = m_rewardPreviewItem;
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
-		m_rewardPreviewItem.SetActiveSafely(_1: false);
+		m_rewardPreviewItem.SetActiveSafely(p2: false);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("Item" != _1))
+		if (!("Item" != p1))
 		{
-			HuanShouHangUpRewardPreviewItemUIController component = _1.GetComponent<HuanShouHangUpRewardPreviewItemUIController>();
+			HuanShouHangUpRewardPreviewItemUIController component = p2.GetComponent<HuanShouHangUpRewardPreviewItemUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnRewardItemFill);
 		}
 	}
 
-	private void OnRewardItemFill(UIControllerBase _1)
+	private void OnRewardItemFill(UIControllerBase p1)
 	{
-		HuanShouHangUpRewardPreviewItemUIController huanShouHangUpRewardPreviewItemUIController = _1 as HuanShouHangUpRewardPreviewItemUIController;
+		HuanShouHangUpRewardPreviewItemUIController huanShouHangUpRewardPreviewItemUIController = p1 as HuanShouHangUpRewardPreviewItemUIController;
 		if (!(huanShouHangUpRewardPreviewItemUIController == null))
 		{
 			int index = huanShouHangUpRewardPreviewItemUIController.GetIndex();
@@ -81,36 +81,36 @@ public class HuanShouHangUpRewardPreviewUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(List<int> _1, int _1)
+	public void UpdatePanel(List<int> p1, int p2)
 	{
-		m_selectedResourcePointId = _1;
-		m_resourcePointIdList = _1;
+		m_selectedResourcePointId = p2;
+		m_resourcePointIdList = p1;
 		m_tabPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			bool _2 = false;
-			HuanShouHangUpRewardPreviewTabUIController huanShouHangUpRewardPreviewTabUIController = m_tabPool.Allocate(out _2);
-			if (_2)
+			bool p3 = false;
+			HuanShouHangUpRewardPreviewTabUIController huanShouHangUpRewardPreviewTabUIController = m_tabPool.Allocate(out p3);
+			if (p3)
 			{
 				huanShouHangUpRewardPreviewTabUIController.Init(OnTabClick);
 			}
-			huanShouHangUpRewardPreviewTabUIController.UpdateItem(item, _1);
+			huanShouHangUpRewardPreviewTabUIController.UpdateItem(item, p2);
 		}
 		ConfigDataSBSectHuanShouResourcePointInfo configDataSBSectHuanShouResourcePointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouResourcePointInfo(m_selectedResourcePointId);
 		m_scrollRect.totalCount = configDataSBSectHuanShouResourcePointInfo.RewardInfoList.Count;
 		m_scrollRect.RefillCells();
 	}
 
-	private void OnTabClick(int _1)
+	private void OnTabClick(int p1)
 	{
 		if (EventOnTabClick != null)
 		{
-			EventOnTabClick(_1);
+			EventOnTabClick(p1);
 		}
 	}
 }

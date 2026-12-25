@@ -106,14 +106,14 @@ public class HallUIController : UIControllerBase
 	[AutoBind("./Root/TipsButton", AutoBindAttribute.InitState.NotInit, false)]
 	private Button m_tipsButton;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(SouShenGuildHallInfo _1)
+	public void UpdatePanel(SouShenGuildHallInfo p1)
 	{
-		m_souShenGuildHallInfo = _1;
+		m_souShenGuildHallInfo = p1;
 		m_shenConstInfo = ConfigDataLoader.Instance.GetConfigDataSouShenConstInfo(1);
 		ShowCurrency();
 		UpdateBtn();
@@ -128,35 +128,35 @@ public class HallUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateTitle(float _1, Camera _1)
+	public void UpdateTitle(float p1, Camera p2)
 	{
 		foreach (HallSceneBaseItemController titleCtrl in m_titleCtrls)
 		{
 			if (!(titleCtrl.m_slot == null))
 			{
-				titleCtrl.UpdateItemPos(_1, _1, titleCtrl.m_slot.HallChrActor.HudRoot(), 0f);
+				titleCtrl.UpdateItemPos(p1, p2, titleCtrl.m_slot.HallChrActor.HudRoot(), 0f);
 			}
 		}
 		HallBossItemController bossItemCtrl = m_bossItemCtrl;
 		if (bossItemCtrl != null && bossItemCtrl.m_slot != null)
 		{
-			bossItemCtrl.UpdateItemPos(_1, _1, bossItemCtrl.m_slot.HudRoot(), 0f);
+			bossItemCtrl.UpdateItemPos(p1, p2, bossItemCtrl.m_slot.HudRoot(), 0f);
 		}
 		HallRestItemController resetTitleCtrl = m_resetTitleCtrl;
 		if (resetTitleCtrl != null && resetTitleCtrl.m_slot != null && resetTitleCtrl.gameObject.activeSelf)
 		{
-			resetTitleCtrl.UpdateItemPos(_1, _1, resetTitleCtrl.m_slot.HudRoot(), 0f);
+			resetTitleCtrl.UpdateItemPos(p1, p2, resetTitleCtrl.m_slot.HudRoot(), 0f);
 		}
 		HallDrawCardItemController drawCardTitleCtrl = m_drawCardTitleCtrl;
 		if (drawCardTitleCtrl != null && drawCardTitleCtrl.m_slot != null && drawCardTitleCtrl.gameObject.activeSelf)
 		{
-			drawCardTitleCtrl.UpdateItemPos(_1, _1, drawCardTitleCtrl.m_slot.HudRoot(), 0f);
+			drawCardTitleCtrl.UpdateItemPos(p1, p2, drawCardTitleCtrl.m_slot.HudRoot(), 0f);
 		}
 	}
 
-	public void SetBelongTask(HallUITask _1)
+	public void SetBelongTask(HallUITask p1)
 	{
-		m_uiTask = _1;
+		m_uiTask = p1;
 	}
 
 	public void CleanCache()
@@ -169,12 +169,12 @@ public class HallUIController : UIControllerBase
 		m_currencyCtrl = GameObjectUtility.AddControllerToGameObject<CommonCurrencyItemsUIController>(m_currencyGroup);
 		m_currencyCtrl.Init(2, null);
 		m_currencyCtrl.RegisterItemClick(OnCurrencyItemClick);
-		GameObject gameObject = GameObjectUtility.CloneGameObject(m_superSpiritualMaster.gameObject, m_titleDummy.transform);
-		m_bossItemCtrl = GameObjectUtility.AddControllerToGameObject<HallBossItemController>(gameObject);
-		gameObject = GameObjectUtility.CloneGameObject(m_rest.gameObject, m_titleDummy.transform);
-		m_resetTitleCtrl = GameObjectUtility.AddControllerToGameObject<HallRestItemController>(gameObject);
-		gameObject = GameObjectUtility.CloneGameObject(m_qinling.gameObject, m_titleDummy.transform);
-		m_drawCardTitleCtrl = GameObjectUtility.AddControllerToGameObject<HallDrawCardItemController>(gameObject);
+		GameObject p = GameObjectUtility.CloneGameObject(m_superSpiritualMaster.gameObject, m_titleDummy.transform);
+		m_bossItemCtrl = GameObjectUtility.AddControllerToGameObject<HallBossItemController>(p);
+		p = GameObjectUtility.CloneGameObject(m_rest.gameObject, m_titleDummy.transform);
+		m_resetTitleCtrl = GameObjectUtility.AddControllerToGameObject<HallRestItemController>(p);
+		p = GameObjectUtility.CloneGameObject(m_qinling.gameObject, m_titleDummy.transform);
+		m_drawCardTitleCtrl = GameObjectUtility.AddControllerToGameObject<HallDrawCardItemController>(p);
 		m_hudObjPool = m_titleDummy.GetOrAddComponent<EasyObjectPool>();
 		m_hudObjPool.poolInfo = new PoolInfo[2]
 		{
@@ -195,9 +195,9 @@ public class HallUIController : UIControllerBase
 		};
 		m_hudObjPool.CreatePools();
 		m_timeCtrl = SouShenDateTimeUIController.CreateUIController(m_rightTimeDummy.transform);
-		GameObject gameObject2 = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodDescUIPrefab.prefab"), m_descDummy.transform);
-		m_descCtrl = GameObjectUtility.AddControllerToGameObject<HallFunDescUIController>(gameObject2);
-		m_descCtrl.SetActiveSafely(_1: false);
+		GameObject p2 = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodDescUIPrefab.prefab"), m_descDummy.transform);
+		m_descCtrl = GameObjectUtility.AddControllerToGameObject<HallFunDescUIController>(p2);
+		m_descCtrl.SetActiveSafely(p2: false);
 		m_tipsButton.onClick.AddListener(() =>
 		{
 			if (m_descCtrl != null)
@@ -219,10 +219,10 @@ public class HallUIController : UIControllerBase
 
 	public void UpdateBtn()
 	{
-		int  = 0;
-		bool flag = GameStaticVar.gamePlayer._0024uee(out );
-		SetBtnEnable(m_editCardButton, flag);
-		SetBtnEnable(m_achievementButton, UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SouShenAchievement, _1: false));
+		int p = 0;
+		bool p2 = GameStaticVar.gamePlayer._0024CFe(out p);
+		SetBtnEnable(m_editCardButton, p2);
+		SetBtnEnable(m_achievementButton, UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SouShenAchievement, p2: false));
 		SetBtnEnable(m_reviewButton, SouShenReviewUITask.IsReviewOpen());
 		ConfigDataLoader.Instance.GetConfigDataStoreInfo(114);
 		SetBtnEnable(m_catStoreButton, HallUtils.IsStoreOpen());
@@ -230,17 +230,17 @@ public class HallUIController : UIControllerBase
 		{
 			m_catStoreNewTip.SetActiveSafely(HallUtils.IsNewStore());
 		}
-		SetBtnEnable(m_pvpButton, _1: false);
-		m_bookButton.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SouShenMentorVolume, _1: false));
-		bool flag2 = GameStaticVar.gamePlayer._0024see(out );
-		SetBtnEnable(m_chuXingButton, flag2);
+		SetBtnEnable(m_pvpButton, p2: false);
+		m_bookButton.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SouShenMentorVolume, p2: false));
+		bool p3 = GameStaticVar.gamePlayer._0024AFe(out p);
+		SetBtnEnable(m_chuXingButton, p3);
 	}
 
-	public void SetBtnEnable(Button _1, bool _1)
+	public void SetBtnEnable(Button p1, bool p2)
 	{
-		_1.SetActiveSafely(_1);
-		CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
-		if ((component != null) & _1)
+		p1.SetActiveSafely(p2);
+		CommonUIStateController component = p1.GetComponent<CommonUIStateController>();
+		if ((component != null) & p2)
 		{
 			component.SetToUIStateExtra("Normal");
 		}
@@ -288,20 +288,20 @@ public class HallUIController : UIControllerBase
 
 	public void UpdateOtherTitle()
 	{
-		int  = 0;
-		bool flag = GameStaticVar.gamePlayer._0024tee(out );
+		int p = 0;
+		bool flag = GameStaticVar.gamePlayer._0024BFe(out p);
 		m_resetTitleCtrl.SetActiveSafely(flag);
 		if (flag)
 		{
 			m_resetTitleCtrl.ShowItem(m_uiTask.SceneController().RestSlotSetting);
 		}
-		bool flag2 = GameStaticVar.gamePlayer._0024Tee(out );
+		bool flag2 = GameStaticVar.gamePlayer._0024cFe(out p);
 		m_drawCardTitleCtrl.SetActiveSafely(flag2);
 		if (flag2)
 		{
 			m_drawCardTitleCtrl.ShowItem(m_uiTask.SceneController().DrawCardSlotSetting);
 		}
-		bool flag3 = HallBossUITask.IsHallBossOpen() && HallUtils.IsHallOpen(_1: false);
+		bool flag3 = HallBossUITask.IsHallBossOpen() && HallUtils.IsHallOpen(p1: false);
 		m_bossItemCtrl.SetActiveSafely(flag3);
 		if (flag3)
 		{
@@ -312,13 +312,13 @@ public class HallUIController : UIControllerBase
 
 	private void ShowCurrency()
 	{
-		List<int> list = new List<int> { m_shenConstInfo.YaoChenItemId, m_shenConstInfo.StoreItem };
-		m_currencyCtrl.RefreshItems(list);
+		List<int> p = new List<int> { m_shenConstInfo.YaoChenItemId, m_shenConstInfo.StoreItem };
+		m_currencyCtrl.RefreshItems(p);
 		m_currency2.SetActiveSafely(HallUtils.IsStoreOpen());
 	}
 
-	private void OnCurrencyItemClick(int _1, ItemType _1)
+	private void OnCurrencyItemClick(int p1, ItemType p2)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, m_uiTask.CurrentIntent);
+		ItemGetApproachUITask.StartUITask(p2, p1, m_uiTask.CurrentIntent);
 	}
 }

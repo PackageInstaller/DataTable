@@ -56,10 +56,10 @@ public class OPATJiangHuRaceTopItemUIController : UIControllerBase
 
 	public event Action<RankingListPlayerInfo> EventOnUpdateInfo;
 
-	public void Init(RankingListType _1, int _1)
+	public void Init(RankingListType p1, int p2)
 	{
-		m_rankType = _1;
-		m_param = _1;
+		m_rankType = p1;
+		m_param = p2;
 		m_strongCharBtn.onClick.RemoveListener(OnPlayerStrongCharClickCb);
 		m_strongCharBtn.onClick.AddListener(OnPlayerStrongCharClickCb);
 	}
@@ -76,13 +76,13 @@ public class OPATJiangHuRaceTopItemUIController : UIControllerBase
 			return;
 		}
 		UpdateInfo();
-		CommonActivityRankUITask.SendRankingListReq(m_rankType, m_param, (bool flag) =>
+		CommonActivityRankUITask.SendRankingListReq(m_rankType, m_param, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				RankingListInfo rankingListInfo = null;
-				string text = RankingListHelper._0024Ykb(m_rankType, m_param);
-				rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+				string p2 = RankingListHelper._0024Elb(m_rankType, m_param);
+				rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p2);
 				if (rankingListInfo != null)
 				{
 					UpdateInfo(rankingListInfo.PlayerList.FirstOrDefault());
@@ -91,21 +91,21 @@ public class OPATJiangHuRaceTopItemUIController : UIControllerBase
 		});
 	}
 
-	private void UpdateInfo(RankingListPlayerInfo _1 = null)
+	private void UpdateInfo(RankingListPlayerInfo p1 = null)
 	{
-		m_playerInfo = _1;
+		m_playerInfo = p1;
 		UpdateLevelName();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_stateCtrl.SetToUIStateExtra("Empty");
 			return;
 		}
 		m_stateCtrl.SetToUIStateExtra("Normal");
-		UIUtility.SetPlayerHead(_1.UserSummary, m_charImage, m_rarityImage, m_frameImage, _1: false);
-		m_levelText.text = _1.UserSummary.Level.ToString();
-		m_nameText.text = _1.UserSummary.Name;
-		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.UserSummary.EquipTitleId);
-		int currChannelIdFromUserId = CommonUtility.GetCurrChannelIdFromUserId(_1.UserSummary.UserId);
+		UIUtility.SetPlayerHead(p1.UserSummary, m_charImage, m_rarityImage, m_frameImage, p5: false);
+		m_levelText.text = p1.UserSummary.Level.ToString();
+		m_nameText.text = p1.UserSummary.Name;
+		UIUtility.SetPlayerNameplate(m_nameTagDummy, p1.UserSummary.EquipTitleId);
+		int currChannelIdFromUserId = CommonUtility.GetCurrChannelIdFromUserId(p1.UserSummary.UserId);
 		foreach (LoginUIServerInfo.ServerInfo server in LoginUITask.ServerList)
 		{
 			if (server.m_bornChannelId == currChannelIdFromUserId)
@@ -115,12 +115,12 @@ public class OPATJiangHuRaceTopItemUIController : UIControllerBase
 			}
 		}
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append(99999 - _1.Score);
-		stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip));
+		stringBuilder.Append(99999 - p1.Score);
+		stringBuilder.Append(ConfigDataUtils._0024thb(StringTableId.StringTableId_TurnTip));
 		m_scoreText.SetTextSafely(stringBuilder.ToString());
 		if (EventOnUpdateInfo != null)
 		{
-			EventOnUpdateInfo(_1);
+			EventOnUpdateInfo(p1);
 		}
 	}
 

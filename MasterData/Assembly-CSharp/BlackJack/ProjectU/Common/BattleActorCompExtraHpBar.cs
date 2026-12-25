@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompExtraHpBar : BattleActorCompBase, IBattleActorCompExtraHpBar, IBattleActorComp, ICommonActorComp, IBattleActorExtraHpBar, IBufProvider
 {
-	private IBattleActorCompBufContainer _0024xN;
+	private IBattleActorCompBufContainer _0024Co;
 
-	public BattleActorCompExtraHpBar(IBattleActorCompOwner _1)
-		: base(_1)
+	public BattleActorCompExtraHpBar(IBattleActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public BufSrcType _0024KnC()
+	public BufSrcType _0024joC()
 	{
 		return BufSrcType.ExtraHpBar;
 	}
 
-	public IEnumerable<int> _0024lnC()
+	public IEnumerable<int> _0024JoC()
 	{
-		int num = m_owner._0024SGd()._0024MIC();
-		ConfigDataExtraHpBarCharacterInfo configDataExtraHpBarCharacterInfo = ConfigDataLoader.Instance.GetConfigDataExtraHpBarCharacterInfo(num);
+		int p = m_owner._0024UHd()._0024IJC();
+		ConfigDataExtraHpBarCharacterInfo configDataExtraHpBarCharacterInfo = ConfigDataLoader.Instance.GetConfigDataExtraHpBarCharacterInfo(p);
 		if (configDataExtraHpBarCharacterInfo == null)
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
@@ -28,20 +28,20 @@ public class BattleActorCompExtraHpBar : BattleActorCompBase, IBattleActorCompEx
 		return configDataExtraHpBarCharacterInfo.ExtraHpBufId;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		_0024xN = m_owner._0024TsC();
-		m_owner._0024rGd()._0024CNC(this);
+		_0024Co = m_owner._0024stC();
+		m_owner._0024tHd()._0024bOC(this);
 		return true;
 	}
 
-	public int _0024BkC()
+	public int _0024zKC()
 	{
-		List<ActorBufExtraHpBar> list = _0024xN._0024RgC<ActorBufExtraHpBar>(BufFuncType.BufFuncType_ExtraHpBar);
+		List<ActorBufExtraHpBar> list = _0024Co._0024NhC<ActorBufExtraHpBar>(BufFuncType.BufFuncType_ExtraHpBar);
 		int num = 0;
 		foreach (ActorBufExtraHpBar item in list)
 		{
@@ -50,9 +50,9 @@ public class BattleActorCompExtraHpBar : BattleActorCompBase, IBattleActorCompEx
 		return num;
 	}
 
-	public int _0024ckC()
+	public int _0024ZKC()
 	{
-		foreach (ActorBufExtraHpBar item in _0024xN._0024RgC<ActorBufExtraHpBar>(BufFuncType.BufFuncType_ExtraHpBar))
+		foreach (ActorBufExtraHpBar item in _0024Co._0024NhC<ActorBufExtraHpBar>(BufFuncType.BufFuncType_ExtraHpBar))
 		{
 			int num = item._0024uO();
 			if (num >= 0)

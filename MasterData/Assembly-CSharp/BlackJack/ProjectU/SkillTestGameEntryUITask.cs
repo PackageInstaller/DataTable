@@ -6,7 +6,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU;
 
-public class SkillTestGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
+public class SkillTestGameEntryUITask(string p1) : GameEntryUITaskBase(p1)
 {
 	private LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -72,34 +72,34 @@ public class SkillTestGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 	protected override void OnStreamingAssetsFilesProcessingStart()
 	{
 		m_mainCtrl.SetMsg("OnStreamingAssetsFilesProcessingStart");
-		m_mainCtrl.SetProcessBar(_1: true, 0f);
+		m_mainCtrl.SetProcessBar(p1: true, 0f);
 	}
 
-	protected override void OnStreamingAssetsFilesProcessingEnd(bool _1)
+	protected override void OnStreamingAssetsFilesProcessingEnd(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_mainCtrl.SetMsg("OnStreamingAssetsFilesProcessingEnd fail");
 		}
-		m_mainCtrl.SetProcessBar(_1: true, 1f);
+		m_mainCtrl.SetProcessBar(p1: true, 1f);
 	}
 
 	protected override void OnBundleDataLoadingStart()
 	{
 		m_mainCtrl.SetMsg("OnBundleDataLoadingStart");
-		m_mainCtrl.SetProcessBar(_1: true, 0f);
+		m_mainCtrl.SetProcessBar(p1: true, 0f);
 	}
 
-	protected override void OnBundleDataLoadingEnd(bool _1)
+	protected override void OnBundleDataLoadingEnd(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_mainCtrl.SetMsg("OnBundleDataLoadingEnd fail");
 		}
-		m_mainCtrl.SetProcessBar(_1: true, 1f);
+		m_mainCtrl.SetProcessBar(p1: true, 1f);
 	}
 
-	protected override void NotifyUserDownloadAndWait(long _1)
+	protected override void NotifyUserDownloadAndWait(long p1)
 	{
 		StartPreDownload();
 	}
@@ -111,88 +111,88 @@ public class SkillTestGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 	protected override void OnAssetBundlePreUpdateingStart()
 	{
 		m_mainCtrl.SetMsg("OnAssetBundlePreUpdateingStart");
-		m_mainCtrl.SetProcessBar(_1: true, 0f);
+		m_mainCtrl.SetProcessBar(p1: true, 0f);
 	}
 
-	protected override void OnAssetBundlePreUpdateingEnd(bool _1)
+	protected override void OnAssetBundlePreUpdateingEnd(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_mainCtrl.SetMsg("OnAssetBundlePreUpdateingEnd fail");
 		}
-		m_mainCtrl.SetProcessBar(_1: true, 1f);
+		m_mainCtrl.SetProcessBar(p1: true, 1f);
 	}
 
 	protected override void OnAssetBundleManifestLoadingStart()
 	{
 		m_mainCtrl.SetMsg("OnAssetBundleManifestLoadingStart");
-		m_mainCtrl.SetProcessBar(_1: true, 0f);
+		m_mainCtrl.SetProcessBar(p1: true, 0f);
 	}
 
-	protected override void OnAssetBundleManifestLoadingEnd(bool _1)
+	protected override void OnAssetBundleManifestLoadingEnd(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_mainCtrl.SetMsg("OnAssetBundleManifestLoadingEnd fail");
 		}
-		m_mainCtrl.SetProcessBar(_1: true, 1f);
+		m_mainCtrl.SetProcessBar(p1: true, 1f);
 	}
 
 	protected override void OnLoadDynamicAssemblysStart()
 	{
 		m_mainCtrl.SetMsg("OnLoadDynamicAssemblysStart");
-		m_mainCtrl.SetProcessBar(_1: true, 0f);
+		m_mainCtrl.SetProcessBar(p1: true, 0f);
 	}
 
-	protected override void OnLoadDynamicAssemblysEnd(bool _1)
+	protected override void OnLoadDynamicAssemblysEnd(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_mainCtrl.SetMsg("OnLoadDynamicAssemblysEnd fail");
 		}
-		m_mainCtrl.SetProcessBar(_1: true, 1f);
+		m_mainCtrl.SetProcessBar(p1: true, 1f);
 	}
 
 	protected override void OnStartLuaManagerStart()
 	{
 		m_mainCtrl.SetMsg("OnStartLuaManagerStart");
-		m_mainCtrl.SetProcessBar(_1: true, 0f);
+		m_mainCtrl.SetProcessBar(p1: true, 0f);
 	}
 
-	protected override void OnStartLuaManagerEnd(bool _1)
+	protected override void OnStartLuaManagerEnd(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_mainCtrl.SetMsg("OnStartLuaManagerEnd fail");
 		}
-		m_mainCtrl.SetProcessBar(_1: true, 1f);
+		m_mainCtrl.SetProcessBar(p1: true, 1f);
 	}
 
 	protected override void OnLoadConfigDataStart()
 	{
 		m_mainCtrl.SetMsg("OnLoadConfigDataStart");
-		m_mainCtrl.SetProcessBar(_1: true, 0f);
+		m_mainCtrl.SetProcessBar(p1: true, 0f);
 	}
 
-	protected override void OnLoadConfigDataEnd(bool _1)
+	protected override void OnLoadConfigDataEnd(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_mainCtrl.SetMsg("OnLoadConfigDataEnd fail");
 		}
-		m_mainCtrl.SetProcessBar(_1: true, 1f);
+		m_mainCtrl.SetProcessBar(p1: true, 1f);
 	}
 
 	protected override void OnStartAudioManagerStart()
 	{
 		m_mainCtrl.SetMsg("OnStartAudioManagerStart");
-		m_mainCtrl.SetProcessBar(_1: true, 0f);
+		m_mainCtrl.SetProcessBar(p1: true, 0f);
 	}
 
-	protected override void OnStartAudioManagerEnd(bool _1)
+	protected override void OnStartAudioManagerEnd(bool p1)
 	{
 		m_mainCtrl.SetMsg("OnStartAudioManagerEnd");
-		m_mainCtrl.SetProcessBar(_1: true, 1f);
+		m_mainCtrl.SetProcessBar(p1: true, 1f);
 	}
 
 	protected override void LaunchLogin()
@@ -214,31 +214,31 @@ public class SkillTestGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 
 	protected override void UpdateView4AssetBundlePreUpdateing()
 	{
-		m_mainCtrl.SetProcessBar(_1: true, ResourceManager.Instance.GetAssetBundleUpdateingPercent());
+		m_mainCtrl.SetProcessBar(p1: true, ResourceManager.Instance.GetAssetBundleUpdateingPercent());
 	}
 
 	protected override void UpdateView4AssetBundleManifestLoading()
 	{
 	}
 
-	private static void ReLoginBySession(Action _1)
+	private static void ReLoginBySession(Action p1)
 	{
-		ReloginBySessionUIIntent reloginBySessionUIIntent = new ReloginBySessionUIIntent("ReloginUITask", _1);
-		if (UIManager.Instance.StartUITask(reloginBySessionUIIntent) == null)
+		ReloginBySessionUIIntent p2 = new ReloginBySessionUIIntent("ReloginUITask", p1);
+		if (UIManager.Instance.StartUITask(p2) == null)
 		{
 			Debug.LogError("StartUITask for ReloginUITask fail");
 		}
 	}
 
-	private static void ReturnToLoginUI(bool _1)
+	private static void ReturnToLoginUI(bool p1)
 	{
-		if (UIManager.Instance.StartUITask(new UIIntent("LoginUITask"), true, true) == null)
+		if (UIManager.Instance.StartUITask(new UIIntent("LoginUITask"), p2: true, p3: true) == null)
 		{
 			Debug.LogError("StartUITask for LoginUITask fail");
 		}
 	}
 
-	private static void ShowUIWaiting(bool _1)
+	private static void ShowUIWaiting(bool p1)
 	{
 	}
 }

@@ -8,20 +8,20 @@ namespace BlackJack.ProjectU.UI;
 
 public static class GaoHuangJunUtils
 {
-	public static bool IsActivityOpen(bool _1 = false)
+	public static bool IsActivityOpen(bool p1 = false)
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FuYunZhaoLu, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FuYunZhaoLu, p1))
 		{
 			return false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_FuYunZhaoLu, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_FuYunZhaoLu, p1))
 		{
 			return false;
 		}
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(GetActivityId());
-		if (activityInfo == null || !activityInfo._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (activityInfo == null || !activityInfo._0024kke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
@@ -45,11 +45,11 @@ public static class GaoHuangJunUtils
 		return result;
 	}
 
-	public static int GetUnrealSeaChapterIndexByUnrealSeaLevelId(int _1, int _1)
+	public static int GetUnrealSeaChapterIndexByUnrealSeaLevelId(int p1, int p2)
 	{
 		int result = -1;
 		ConfigDataUnrealSeaSetting value = null;
-		ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(_1, out value);
+		ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(p1, out value);
 		if (value == null)
 		{
 			return result;
@@ -62,7 +62,7 @@ public static class GaoHuangJunUtils
 			if (configDataUnrealSeaInfo != null && configDataUnrealSeaInfo.BattleSectionId != 0)
 			{
 				ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(configDataUnrealSeaInfo.BattleSectionId);
-				if (configDataUnrealSeaBattleSectionInfo != null && _1 >= configDataUnrealSeaBattleSectionInfo.StartLevel && _1 <= configDataUnrealSeaBattleSectionInfo.CompleteLevel)
+				if (configDataUnrealSeaBattleSectionInfo != null && p2 >= configDataUnrealSeaBattleSectionInfo.StartLevel && p2 <= configDataUnrealSeaBattleSectionInfo.CompleteLevel)
 				{
 					result = num2;
 					break;
@@ -74,11 +74,11 @@ public static class GaoHuangJunUtils
 		return result;
 	}
 
-	public static bool IsUnrealSeaChapterLastLevel(int _1, int _1, out int _1)
+	public static bool IsUnrealSeaChapterLastLevel(int p1, int p2, out int p3)
 	{
-		_1 = -1;
+		p3 = -1;
 		ConfigDataUnrealSeaSetting value = null;
-		ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(_1, out value);
+		ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(p1, out value);
 		if (value == null)
 		{
 			return false;
@@ -91,10 +91,10 @@ public static class GaoHuangJunUtils
 			if (configDataUnrealSeaInfo != null && configDataUnrealSeaInfo.BattleSectionId != 0)
 			{
 				ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(configDataUnrealSeaInfo.BattleSectionId);
-				if (configDataUnrealSeaBattleSectionInfo != null && _1 >= configDataUnrealSeaBattleSectionInfo.StartLevel && _1 <= configDataUnrealSeaBattleSectionInfo.CompleteLevel)
+				if (configDataUnrealSeaBattleSectionInfo != null && p2 >= configDataUnrealSeaBattleSectionInfo.StartLevel && p2 <= configDataUnrealSeaBattleSectionInfo.CompleteLevel)
 				{
-					_1 = num2;
-					if (_1 != configDataUnrealSeaBattleSectionInfo.CompleteLevel)
+					p3 = num2;
+					if (p2 != configDataUnrealSeaBattleSectionInfo.CompleteLevel)
 					{
 						break;
 					}
@@ -110,14 +110,14 @@ public static class GaoHuangJunUtils
 	public static void UpdateRedPoint()
 	{
 		bool flag = IsActivityOpen();
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_GAOHUANGJUN_UNREALSEA, (flag && IsUnrealSeaShowRedPoint()) ? 1 : 0);
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_GAOHUANGJUNSTORE_EXCHANGESTORE, (flag && IsExchangeStoreShowRedPoint()) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_GAOHUANGJUN_UNREALSEA, (flag && IsUnrealSeaShowRedPoint()) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_GAOHUANGJUNSTORE_EXCHANGESTORE, (flag && IsExchangeStoreShowRedPoint()) ? 1 : 0);
 		MiniGameShiLiPoHelper.UpdateXianJianShiLiPoChallengeRedPoint();
 	}
 
 	public static bool IsUnrealSeaShowRedPoint()
 	{
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, _1: false))
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, p2: false))
 		{
 			return UnRealSeaUtil.HasNewSection(GetActivityId());
 		}

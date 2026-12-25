@@ -34,16 +34,16 @@ public class TurnTableOB1TimelineUIController : MonoBehaviour, ITurnTableTimelin
 		m_effectCtrl.SetToUIStateExtra("Standby");
 	}
 
-	public void GetReward(List<BagItem> _1, ConfigDataFateTurntableRewardInfo _1, Action _1 = null)
+	public void GetReward(List<BagItem> p1, ConfigDataFateTurntableRewardInfo p2, Action p3 = null)
 	{
 		if (m_bWaitEnding)
 		{
 			CancelInvoke();
 			ActionEnd();
 		}
-		m_eventOnActionEnd = _1;
-		m_rewardList = _1;
-		m_dropInfo = _1;
+		m_eventOnActionEnd = p3;
+		m_rewardList = p1;
+		m_dropInfo = p2;
 		ref string stateName = ref m_stateName;
 		string text;
 		if (m_dropInfo == null)

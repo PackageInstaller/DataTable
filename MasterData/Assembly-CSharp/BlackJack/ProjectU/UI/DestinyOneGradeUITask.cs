@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class DestinyOneGradeUITask(string _1) : UITask(typeof(DestinyOneGradeUITask).Name)
+public sealed class DestinyOneGradeUITask(string p1) : UITask(typeof(DestinyOneGradeUITask).Name)
 {
 	private int m_charId;
 
@@ -42,12 +42,12 @@ public sealed class DestinyOneGradeUITask(string _1) : UITask(typeof(DestinyOneG
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static DestinyOneGradeUITask StartUITask(int _1, CharacterStargazingStepInfo _1)
+	public static DestinyOneGradeUITask StartUITask(int p1, CharacterStargazingStepInfo p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(DestinyOneGradeUITask).Name);
-		uIIntentCustom.SetParam("CharId", _1);
-		uIIntentCustom.SetParam("CharacterStargazingStepInfo", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is DestinyOneGradeUITask result))
+		uIIntentCustom.SetParam("CharId", p1);
+		uIIntentCustom.SetParam("CharacterStargazingStepInfo", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is DestinyOneGradeUITask result))
 		{
 			Debug.LogError("start DestinyOneGradeUITask error! ");
 			return null;
@@ -55,10 +55,10 @@ public sealed class DestinyOneGradeUITask(string _1) : UITask(typeof(DestinyOneG
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -71,10 +71,10 @@ public sealed class DestinyOneGradeUITask(string _1) : UITask(typeof(DestinyOneG
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -126,7 +126,7 @@ public sealed class DestinyOneGradeUITask(string _1) : UITask(typeof(DestinyOneG
 				m_mainCtrl.m_oneKeyCompletionView.EventOneKeyCompletionDone += OnEventOneKeyCompletionDone;
 			}
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -135,7 +135,7 @@ public sealed class DestinyOneGradeUITask(string _1) : UITask(typeof(DestinyOneG
 		{
 			m_mainCtrl.m_oneKeyCompletionView.EventOneKeyCompletionDone -= OnEventOneKeyCompletionDone;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
 		base.ClearAllContextAndRes();
 	}
 
@@ -147,32 +147,32 @@ public sealed class DestinyOneGradeUITask(string _1) : UITask(typeof(DestinyOneG
 		}
 	}
 
-	private void Character_OnPathCb(ItemType _1, int _1, int _1)
+	private void Character_OnPathCb(ItemType p1, int p2, int p3)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, m_currIntent, _1);
+		ItemGetApproachUITask.StartUITask(p1, p2, m_currIntent, p3);
 	}
 
-	private void MainCtrlOnOnEquipChg(UIControllerBase _1)
+	private void MainCtrlOnOnEquipChg(UIControllerBase p1)
 	{
 		int curLevel = m_mainCtrl.m_curLevel;
-		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024fND(m_charId, m_stepInfo.StepId, curLevel, out _2))
+		int p2 = 0;
+		if (GameStaticVar.gamePlayer._0024hOD(m_charId, m_stepInfo.StepId, curLevel, out p2))
 		{
 			StartOneGrade(m_mainCtrl.m_curLevel);
 		}
-		else if (_2 == 3002)
+		else if (p2 == 3002)
 		{
 			CharacterUIUtility.ShowLackItem(m_mainCtrl.m_confItems, m_currIntent);
 		}
 		else
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 		}
 	}
 
-	private void StartOneGrade(int _1)
+	private void StartOneGrade(int p1)
 	{
-		DestinyOneGradeNetTask destinyOneGradeNetTask = new DestinyOneGradeNetTask(m_charId, m_stepInfo.StepId, _1);
+		DestinyOneGradeNetTask destinyOneGradeNetTask = new DestinyOneGradeNetTask(m_charId, m_stepInfo.StepId, p1);
 		destinyOneGradeNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is DestinyOneGradeNetTask { IsNetworkError: false } destinyOneGradeNetTask2)
@@ -180,7 +180,7 @@ public sealed class DestinyOneGradeUITask(string _1) : UITask(typeof(DestinyOneG
 				if (destinyOneGradeNetTask2.Result == 0)
 				{
 					Stop();
-					Singleton<EventManager>.Instance._0024wNb(EventID.CharacterOneClickDestinyOneGrade, m_charId, m_stepInfo.StepId);
+					Singleton<EventManager>.Instance._0024cOb(EventID.CharacterOneClickDestinyOneGrade, m_charId, m_stepInfo.StepId);
 				}
 				else
 				{
@@ -197,13 +197,13 @@ public sealed class DestinyOneGradeUITask(string _1) : UITask(typeof(DestinyOneG
 
 	protected override void UpdateView()
 	{
-		bool flag = false;
+		bool p = false;
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
 			PlayUIProcess(m_mainCtrl.CreateUIProcess());
-			flag = true;
+			p = true;
 		}
-		m_mainCtrl.UpdateView(m_charId, m_stepInfo, flag);
+		m_mainCtrl.UpdateView(m_charId, m_stepInfo, p);
 	}
 
 	protected override void PostUpdateView()
@@ -215,22 +215,22 @@ public sealed class DestinyOneGradeUITask(string _1) : UITask(typeof(DestinyOneG
 		base.OnReconnectInitEnd();
 	}
 
-	private void MainCtrlOnEventOnClose(UIControllerBase _1)
+	private void MainCtrlOnEventOnClose(UIControllerBase p1)
 	{
 		m_mainCtrl.CleanCache();
 		Pause();
 	}
 
-	private void OnEventOneKeyCompletionDone(OneKeyCompletionView _1, int _1)
+	private void OnEventOneKeyCompletionDone(OneKeyCompletionView p1, int p2)
 	{
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_charId = _1.GetStructParam<int>("CharId");
-			m_stepInfo = _1.GetClassParam<CharacterStargazingStepInfo>("CharacterStargazingStepInfo");
+			m_charId = p1.GetStructParam<int>("CharId");
+			m_stepInfo = p1.GetClassParam<CharacterStargazingStepInfo>("CharacterStargazingStepInfo");
 		}
 	}
 }

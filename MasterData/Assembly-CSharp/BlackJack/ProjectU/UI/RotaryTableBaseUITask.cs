@@ -23,33 +23,33 @@ public class RotaryTableBaseUITask : UITask
 
 	protected int m_totalRewardCount;
 
-	public RotaryTableBaseUITask(string _1)
-		: base(_1)
+	public RotaryTableBaseUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	protected virtual void AnalyseIntent(UIIntent _1)
+	protected virtual void AnalyseIntent(UIIntent p1)
 	{
 	}
 
@@ -94,12 +94,12 @@ public class RotaryTableBaseUITask : UITask
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		m_playerContext.GamePlayer._0024jod(PlayerContext_OnCurrencyChange);
+		m_playerContext.GamePlayer._0024lpd(PlayerContext_OnCurrencyChange);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		m_playerContext.GamePlayer._0024Jod(PlayerContext_OnCurrencyChange);
+		m_playerContext.GamePlayer._0024Lpd(PlayerContext_OnCurrencyChange);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -171,18 +171,18 @@ public class RotaryTableBaseUITask : UITask
 		m_baseCtrl.RefreshView();
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_baseCtrl.GetUIProcess(_1: true));
-			m_baseCtrl.SetRewardGroupShow(false, true);
+			PlayUIProcess(m_baseCtrl.GetUIProcess(p1: true));
+			m_baseCtrl.SetRewardGroupShow(p1: false, p2: true);
 		}
 	}
 
-	private void PlayerContext_OnCurrencyChange(CurrencyType _1, long _1)
+	private void PlayerContext_OnCurrencyChange(CurrencyType p1, long p2)
 	{
 		Debug.Log("RotaryTableBaseUITask.PlayerContext_OnCurrencyChange");
 		m_baseCtrl.UpdateCostItem();
 	}
 
-	private void OnCostItemAddButtonClick(UIControllerBase _1)
+	private void OnCostItemAddButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RotaryTableBaseUITask.OnCostItemAddButtonClick");
 		ItemInfo curDiceConsumeItem = RotaryTableUtils.GetCurDiceConsumeItem();
@@ -192,13 +192,13 @@ public class RotaryTableBaseUITask : UITask
 		}
 	}
 
-	private void OnCatDiceButtonClick(UIControllerBase _1)
+	private void OnCatDiceButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RotaryTableBaseUITask.OnCatDiceButtonClick");
 		ItemGetApproachUITask.StartFromCurrency(ItemType.ItemType_Item, RotaryTableUtils.ExchangeTicketId, m_currIntent);
 	}
 
-	protected virtual void OnCloseBtnClick(UIControllerBase _1)
+	protected virtual void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("RotaryTableBaseUITask.OnCloseBtnClick");
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
@@ -209,58 +209,58 @@ public class RotaryTableBaseUITask : UITask
 		});
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("RotaryTableBaseUITask.OnExplainBtnClick");
 		FunctionDescUITask.StartTask(ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(RotaryTableUtils.GetActivityId()));
 	}
 
-	public void OnOpenExchangeBtnClick(UIControllerBase _1)
+	public void OnOpenExchangeBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("RotaryTableBaseUITask.OnOpenExchangeBtnClick");
 		SceneManager.Instance.PushLayer(m_layerArray[1]);
-		PlayUIProcess(m_exchangeCtrl.GetUIProcess(_1: true));
+		PlayUIProcess(m_exchangeCtrl.GetUIProcess(p1: true));
 		m_exchangeCtrl.RefreshView();
 	}
 
-	private void OnCloseExchangeBtnClick(UIControllerBase _1)
+	private void OnCloseExchangeBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("RotaryTableBaseUITask.OnCloseExchangeBtnClick");
 		SceneManager.Instance.PopLayer(m_layerArray[1]);
 		m_baseCtrl.UpdateRedPoint();
 	}
 
-	private void OnOpenRewardRecordBtnClick(UIControllerBase _1)
+	private void OnOpenRewardRecordBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("RotaryTableBaseUITask.OnOpenRewardRecordBtnClick");
 		SceneManager.Instance.PushLayer(m_layerArray[2]);
-		PlayUIProcess(m_recordCtrl.GetUIProcess(_1: true));
+		PlayUIProcess(m_recordCtrl.GetUIProcess(p1: true));
 		m_recordCtrl.RefreshView();
 	}
 
-	private void OnCloseRewardRecordBtnClick(UIControllerBase _1)
+	private void OnCloseRewardRecordBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("RotaryTableBaseUITask.OnCloseRewardRecordBtnClick");
-		PlayUIProcess(m_recordCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_recordCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			SceneManager.Instance.PopLayer(m_layerArray[2]);
 		});
 	}
 
-	protected virtual void OnRollButtonClick(bool _1)
+	protected virtual void OnRollButtonClick(bool p1)
 	{
 		Debug.Log("RotaryTableBaseUITask.OnRollButtonClick");
-		if (!RotaryTableUtils.CheckCanPlay(_1))
+		if (!RotaryTableUtils.CheckCanPlay(p1))
 		{
 			return;
 		}
 		int from = RotaryTableUtils.GetCurrentCell();
-		new RotaryTableDiceRollReqNetTask(RotaryTableUtils.GetActivityId(), _1).Send((RotaryTableDiceRollReqNetTask rotaryTableDiceRollReqNetTask) =>
+		new RotaryTableDiceRollReqNetTask(RotaryTableUtils.GetActivityId(), p1).Send((RotaryTableDiceRollReqNetTask rotaryTableDiceRollReqNetTask) =>
 		{
 			if (rotaryTableDiceRollReqNetTask.Result == 0)
 			{
-				int num = ((rotaryTableDiceRollReqNetTask.stopSlot < from) ? (rotaryTableDiceRollReqNetTask.stopSlot + m_totalRewardCount) : rotaryTableDiceRollReqNetTask.stopSlot);
-				m_baseCtrl.Play(rotaryTableDiceRollReqNetTask.rollNum, rotaryTableDiceRollReqNetTask.isLucky, from, num, rotaryTableDiceRollReqNetTask.isTen, () =>
+				int p2 = ((rotaryTableDiceRollReqNetTask.stopSlot < from) ? (rotaryTableDiceRollReqNetTask.stopSlot + m_totalRewardCount) : rotaryTableDiceRollReqNetTask.stopSlot);
+				m_baseCtrl.Play(rotaryTableDiceRollReqNetTask.rollNum, rotaryTableDiceRollReqNetTask.isLucky, from, p2, rotaryTableDiceRollReqNetTask.isTen, () =>
 				{
 					OnPlayAniEnd(rotaryTableDiceRollReqNetTask.rewardItems);
 				});
@@ -268,11 +268,11 @@ public class RotaryTableBaseUITask : UITask
 		});
 	}
 
-	protected virtual void OnPlayAniEnd(List<BagItem> _1)
+	protected virtual void OnPlayAniEnd(List<BagItem> p1)
 	{
-		ShowRewardUITask.StartUITask(_1, _1: false, () =>
+		ShowRewardUITask.StartUITask(p1, p2: false, () =>
 		{
-			if (_1.Any((BagItem bagItem) => bagItem.m_type == ItemType.ItemType_Soul))
+			if (p1.Any((BagItem bagItem) => bagItem.m_type == ItemType.ItemType_Soul))
 			{
 				BagUtilty.TryShowBagSoulFullWarning(CurrentIntent);
 			}

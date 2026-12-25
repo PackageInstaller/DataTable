@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class MessageBoxUITask(string _1) : UITask(_1)
+public class MessageBoxUITask(string p1) : UITask(p1)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -41,24 +41,24 @@ public class MessageBoxUITask(string _1) : UITask(_1)
 
 	public int id => m_id;
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		GetParamFormIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		GetParamFormIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		GetParamFormIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		GetParamFormIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void GetParamFormIntent(UIIntentCustom _1)
+	private void GetParamFormIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_param = _1.GetClassParam<MessageBoxParam>("Param");
-			_1.SetParam("Param", null);
+			m_param = p1.GetClassParam<MessageBoxParam>("Param");
+			p1.SetParam("Param", null);
 		}
 	}
 

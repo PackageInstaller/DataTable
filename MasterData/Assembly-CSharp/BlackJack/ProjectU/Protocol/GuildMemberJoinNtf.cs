@@ -44,11 +44,11 @@ public sealed class GuildMemberJoinNtf : IMessage<GuildMemberJoinNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public GuildMemberJoinNtf(GuildMemberJoinNtf _1)
+	public GuildMemberJoinNtf(GuildMemberJoinNtf p1)
 		: this()
 	{
-		MemberInfo_ = ((_1.MemberInfo_ != null) ? _1.MemberInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MemberInfo_ = ((p1.MemberInfo_ != null) ? p1.MemberInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class GuildMemberJoinNtf : IMessage<GuildMemberJoinNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildMemberJoinNtf);
+		return Equals(p1 as GuildMemberJoinNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildMemberJoinNtf _1)
+	public bool Equals(GuildMemberJoinNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(MemberInfo, _1.MemberInfo))
+		if (!object.Equals(MemberInfo, p1.MemberInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class GuildMemberJoinNtf : IMessage<GuildMemberJoinNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MemberInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(MemberInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(MemberInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class GuildMemberJoinNtf : IMessage<GuildMemberJoinNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildMemberJoinNtf _1)
+	public void MergeFrom(GuildMemberJoinNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.MemberInfo_ != null)
+		if (p1.MemberInfo_ != null)
 		{
 			if (MemberInfo_ == null)
 			{
 				MemberInfo_ = new ProGuildMemberInfo();
 			}
-			MemberInfo.MergeFrom(_1.MemberInfo);
+			MemberInfo.MergeFrom(p1.MemberInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (MemberInfo_ == null)
 			{
 				MemberInfo_ = new ProGuildMemberInfo();
 			}
-			_1.ReadMessage(MemberInfo_);
+			p1.ReadMessage(MemberInfo_);
 		}
 	}
 }

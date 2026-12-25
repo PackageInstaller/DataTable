@@ -28,12 +28,12 @@ public class RelicMissionDetailUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		ConfigDataRelicBattleAchieveEffectInfo configDataRelicBattleAchieveEffectInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleAchieveEffectInfo(_1);
+		ConfigDataRelicBattleAchieveEffectInfo configDataRelicBattleAchieveEffectInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleAchieveEffectInfo(p1);
 		if (configDataRelicBattleAchieveEffectInfo == null)
 		{
-			m_mainStateCtrl.SetToUIStateExtra("Close", true);
+			m_mainStateCtrl.SetToUIStateExtra("Close", p2: true);
 			return;
 		}
 		m_mainStateCtrl.SetToUIStateExtra("Show");

@@ -92,7 +92,7 @@ public sealed class ConfigDataPeakArenaCharEliteTaskInfo : IMessage<ConfigDataPe
 		}
 	}
 
-	public string Descript => ConfigDataUtils._0024MGb(DescriptStrKey);
+	public string Descript => ConfigDataUtils._0024Shb(DescriptStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPeakArenaCharEliteTaskInfo()
@@ -100,15 +100,15 @@ public sealed class ConfigDataPeakArenaCharEliteTaskInfo : IMessage<ConfigDataPe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPeakArenaCharEliteTaskInfo(ConfigDataPeakArenaCharEliteTaskInfo _1)
+	public ConfigDataPeakArenaCharEliteTaskInfo(ConfigDataPeakArenaCharEliteTaskInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TaskType_ = _1.TaskType_;
-		TargetNum_ = _1.TargetNum_.Clone();
-		GiveElitePoints_ = _1.GiveElitePoints_.Clone();
-		DescriptStrKey_ = _1.DescriptStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TaskType_ = p1.TaskType_;
+		TargetNum_ = p1.TargetNum_.Clone();
+		GiveElitePoints_ = p1.GiveElitePoints_.Clone();
+		DescriptStrKey_ = p1.DescriptStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -118,43 +118,43 @@ public sealed class ConfigDataPeakArenaCharEliteTaskInfo : IMessage<ConfigDataPe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPeakArenaCharEliteTaskInfo);
+		return Equals(p1 as ConfigDataPeakArenaCharEliteTaskInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPeakArenaCharEliteTaskInfo _1)
+	public bool Equals(ConfigDataPeakArenaCharEliteTaskInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TaskType != _1.TaskType)
+		if (TaskType != p1.TaskType)
 		{
 			return false;
 		}
-		if (!TargetNum_.Equals(_1.TargetNum_))
+		if (!TargetNum_.Equals(p1.TargetNum_))
 		{
 			return false;
 		}
-		if (!GiveElitePoints_.Equals(_1.GiveElitePoints_))
+		if (!GiveElitePoints_.Equals(p1.GiveElitePoints_))
 		{
 			return false;
 		}
-		if (DescriptStrKey != _1.DescriptStrKey)
+		if (DescriptStrKey != p1.DescriptStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -189,28 +189,28 @@ public sealed class ConfigDataPeakArenaCharEliteTaskInfo : IMessage<ConfigDataPe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TaskType != PeakArenaCharEliteTaskType.PeakArenaCharEliteTaskType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)TaskType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)TaskType);
 		}
-		TargetNum_.WriteTo(_1, _repeated_TargetNum_codec);
-		GiveElitePoints_.WriteTo(_1, _repeated_GiveElitePoints_codec);
+		TargetNum_.WriteTo(p1, _repeated_TargetNum_codec);
+		GiveElitePoints_.WriteTo(p1, _repeated_GiveElitePoints_codec);
 		if (DescriptStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(DescriptStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(DescriptStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -240,24 +240,24 @@ public sealed class ConfigDataPeakArenaCharEliteTaskInfo : IMessage<ConfigDataPe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPeakArenaCharEliteTaskInfo _1)
+	public void MergeFrom(ConfigDataPeakArenaCharEliteTaskInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.TaskType != PeakArenaCharEliteTaskType.PeakArenaCharEliteTaskType_Unknow)
+		if (p1.TaskType != PeakArenaCharEliteTaskType.PeakArenaCharEliteTaskType_Unknow)
 		{
-			TaskType = _1.TaskType;
+			TaskType = p1.TaskType;
 		}
 		if (TargetNum_ == CommonFields.DefaultInts)
 		{
 			TargetNum_ = CommonFields.TempInts;
-			TargetNum_.Add(_1.TargetNum_);
+			TargetNum_.Add(p1.TargetNum_);
 			if (TargetNum_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -269,12 +269,12 @@ public sealed class ConfigDataPeakArenaCharEliteTaskInfo : IMessage<ConfigDataPe
 		}
 		else
 		{
-			TargetNum_.Add(_1.TargetNum_);
+			TargetNum_.Add(p1.TargetNum_);
 		}
 		if (GiveElitePoints_ == CommonFields.DefaultInts)
 		{
 			GiveElitePoints_ = CommonFields.TempInts;
-			GiveElitePoints_.Add(_1.GiveElitePoints_);
+			GiveElitePoints_.Add(p1.GiveElitePoints_);
 			if (GiveElitePoints_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -286,38 +286,38 @@ public sealed class ConfigDataPeakArenaCharEliteTaskInfo : IMessage<ConfigDataPe
 		}
 		else
 		{
-			GiveElitePoints_.Add(_1.GiveElitePoints_);
+			GiveElitePoints_.Add(p1.GiveElitePoints_);
 		}
-		if (_1.DescriptStrKey.Length != 0)
+		if (p1.DescriptStrKey.Length != 0)
 		{
-			DescriptStrKey = _1.DescriptStrKey;
+			DescriptStrKey = p1.DescriptStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TaskType_ = (PeakArenaCharEliteTaskType)_1.ReadEnum();
+				TaskType_ = (PeakArenaCharEliteTaskType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (TargetNum_ == CommonFields.DefaultInts)
 				{
 					TargetNum_ = CommonFields.TempInts;
-					TargetNum_.AddEntriesFrom(_1, _repeated_TargetNum_codec);
+					TargetNum_.AddEntriesFrom(p1, _repeated_TargetNum_codec);
 					if (TargetNum_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -329,7 +329,7 @@ public sealed class ConfigDataPeakArenaCharEliteTaskInfo : IMessage<ConfigDataPe
 				}
 				else
 				{
-					TargetNum_.AddEntriesFrom(_1, _repeated_TargetNum_codec);
+					TargetNum_.AddEntriesFrom(p1, _repeated_TargetNum_codec);
 				}
 				break;
 			case 40u:
@@ -337,7 +337,7 @@ public sealed class ConfigDataPeakArenaCharEliteTaskInfo : IMessage<ConfigDataPe
 				if (GiveElitePoints_ == CommonFields.DefaultInts)
 				{
 					GiveElitePoints_ = CommonFields.TempInts;
-					GiveElitePoints_.AddEntriesFrom(_1, _repeated_GiveElitePoints_codec);
+					GiveElitePoints_.AddEntriesFrom(p1, _repeated_GiveElitePoints_codec);
 					if (GiveElitePoints_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -349,11 +349,11 @@ public sealed class ConfigDataPeakArenaCharEliteTaskInfo : IMessage<ConfigDataPe
 				}
 				else
 				{
-					GiveElitePoints_.AddEntriesFrom(_1, _repeated_GiveElitePoints_codec);
+					GiveElitePoints_.AddEntriesFrom(p1, _repeated_GiveElitePoints_codec);
 				}
 				break;
 			case 50u:
-				DescriptStrKey = string.Intern(_1.ReadString());
+				DescriptStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

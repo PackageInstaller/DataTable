@@ -118,9 +118,9 @@ public sealed class PlayerSimpleInfoUIController : UIControllerBase
 
 	public event Action<UserSummary, bool> EventOnPeakArenaPVPButtonClick;
 
-	public void UpdatePlayerInfo(UserSummary _1, bool _1, bool _1, bool _1, bool _1, PlayerSimpleInfoUITask.PlayerSimpleInfoFromType _1)
+	public void UpdatePlayerInfo(UserSummary p1, bool p2, bool p3, bool p4, bool p5, PlayerSimpleInfoUITask.PlayerSimpleInfoFromType p6)
 	{
-		m_userSummary = _1;
+		m_userSummary = p1;
 		m_playerNameText.text = m_userSummary.Name;
 		UIUtility.SetPlayerNameplate(m_nameTagDummy, m_userSummary.EquipTitleId);
 		m_levelText.text = m_userSummary.Level.ToString();
@@ -129,43 +129,43 @@ public sealed class PlayerSimpleInfoUIController : UIControllerBase
 		m_frameState.SetToUIStateExtra(online ? "Online" : "Offline");
 		if (online)
 		{
-			m_frameText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FriendOnline);
+			m_frameText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_FriendOnline);
 		}
 		else
 		{
-			TimeSpan timeSpan = m_playerContext.GetCurrServerTime() - m_userSummary.LogoutTime;
-			m_frameText.text = UIUtility.TimeSpanToString5(timeSpan);
+			TimeSpan p7 = m_playerContext.GetCurrServerTime() - m_userSummary.LogoutTime;
+			m_frameText.text = UIUtility.TimeSpanToString5(p7);
 		}
-		m_chatButton.SetActiveSafely(_1: true);
-		m_addFriendButton.SetActiveSafely(_1: false);
-		m_deleteFriendButton.SetActiveSafely(_1: false);
-		m_shieldButton.SetActiveSafely(_1: false);
-		if (_1)
+		m_chatButton.SetActiveSafely(p2: true);
+		m_addFriendButton.SetActiveSafely(p2: false);
+		m_deleteFriendButton.SetActiveSafely(p2: false);
+		m_shieldButton.SetActiveSafely(p2: false);
+		if (p2)
 		{
-			m_deleteFriendButton.SetActiveSafely(_1: true);
+			m_deleteFriendButton.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_shieldButton.SetActiveSafely(_1: true);
-			m_addFriendButton.SetActiveSafely(_1: true);
+			m_shieldButton.SetActiveSafely(p2: true);
+			m_addFriendButton.SetActiveSafely(p2: true);
 		}
-		m_reportButton.SetActiveSafely(_1 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Chat && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ReportPlayerButton, _1: false));
-		m_discuss.SetActiveSafely(_1 && (_1 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Chat || _1 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Friend));
-		m_peakArenaPVPButton.SetActiveSafely(IsShowPeakArenaPVPButton(_1, _1, _1));
-		m_peakArenaPlusPVPButton.SetActiveSafely(IsShowPeakArenaPlusPVPButton(_1, _1, _1));
-		GuildTitle guildTitle = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? GuildUIUtil.GetTitleByUserId(projectUPlayerContext.GamePlayer._0024ojD()) : GuildTitle.Oridinary);
+		m_reportButton.SetActiveSafely(p6 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Chat && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ReportPlayerButton, p2: false));
+		m_discuss.SetActiveSafely(p2 && (p6 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Chat || p6 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Friend));
+		m_peakArenaPVPButton.SetActiveSafely(IsShowPeakArenaPVPButton(p1, p2, p6));
+		m_peakArenaPlusPVPButton.SetActiveSafely(IsShowPeakArenaPlusPVPButton(p1, p2, p6));
+		GuildTitle guildTitle = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? GuildUIUtil.GetTitleByUserId(projectUPlayerContext.GamePlayer._0024qkD()) : GuildTitle.Oridinary);
 		m_recruitBtn.SetActiveSafely(guildTitle == GuildTitle.Chairman || guildTitle == GuildTitle.ViceChairman);
-		bool flag = !string.IsNullOrEmpty(_1.GuildName);
+		bool flag = !string.IsNullOrEmpty(p1.GuildName);
 		m_unionNameFrame.SetToUIStateExtra(flag ? "normal" : "gray");
 		if (flag)
 		{
-			m_unionText.text = _1.GuildName;
+			m_unionText.text = p1.GuildName;
 		}
 	}
 
-	public void ShowOrHide(bool _1)
+	public void ShowOrHide(bool p1)
 	{
-		m_panelOpenOrCloseStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close");
+		m_panelOpenOrCloseStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close");
 	}
 
 	public Rect GetViewRect()
@@ -183,9 +183,9 @@ public sealed class PlayerSimpleInfoUIController : UIControllerBase
 		return new Vector2(Mathf.Abs(array[2].x - array[0].x), Mathf.Abs(array[2].y - array[0].y));
 	}
 
-	public void SetPanelPosition(Vector3 _1)
+	public void SetPanelPosition(Vector3 p1)
 	{
-		m_panelRoot.transform.position = _1;
+		m_panelRoot.transform.position = p1;
 		Vector3 localPosition = m_panelRoot.transform.localPosition;
 		m_panelRoot.transform.localPosition = new Vector3(localPosition.x, localPosition.y, 0f);
 	}
@@ -203,29 +203,29 @@ public sealed class PlayerSimpleInfoUIController : UIControllerBase
 		m_discuss.onClick.AddListener(OnPvpButtonClick);
 		m_peakArenaPVPButton.onClick.AddListener(() =>
 		{
-			OnPeakArenaPVPButtonClick(_1: false);
+			OnPeakArenaPVPButtonClick(p1: false);
 		});
 		m_peakArenaPlusPVPButton.onClick.AddListener(() =>
 		{
-			OnPeakArenaPVPButtonClick(_1: true);
+			OnPeakArenaPVPButtonClick(p1: true);
 		});
 		m_recruitBtn.onClick.AddListener(OnRecruitBtnClick);
 	}
 
-	private bool IsShowPeakArenaPVPButton(UserSummary _1, bool _1, PlayerSimpleInfoUITask.PlayerSimpleInfoFromType _1)
+	private bool IsShowPeakArenaPVPButton(UserSummary p1, bool p2, PlayerSimpleInfoUITask.PlayerSimpleInfoFromType p3)
 	{
-		if (_1 && (_1 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Chat || _1 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Friend))
+		if (p2 && (p3 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Chat || p3 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Friend))
 		{
-			return PeakArenaUtils.IsFuncOpen(_1: false);
+			return PeakArenaUtils.IsFuncOpen(p1: false);
 		}
 		return false;
 	}
 
-	private bool IsShowPeakArenaPlusPVPButton(UserSummary _1, bool _1, PlayerSimpleInfoUITask.PlayerSimpleInfoFromType _1)
+	private bool IsShowPeakArenaPlusPVPButton(UserSummary p1, bool p2, PlayerSimpleInfoUITask.PlayerSimpleInfoFromType p3)
 	{
-		if (_1 && (_1 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Chat || _1 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Friend))
+		if (p2 && (p3 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Chat || p3 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Friend))
 		{
-			if (!PeakArenaUtils.IsPlusFuncOpen(_1: false))
+			if (!PeakArenaUtils.IsPlusFuncOpen(p1: false))
 			{
 				return PeakArenaUtils.CanMultiMatch();
 			}
@@ -314,11 +314,11 @@ public sealed class PlayerSimpleInfoUIController : UIControllerBase
 		}
 	}
 
-	private void OnPeakArenaPVPButtonClick(bool _1)
+	private void OnPeakArenaPVPButtonClick(bool p1)
 	{
 		if (EventOnPeakArenaPVPButtonClick != null)
 		{
-			EventOnPeakArenaPVPButtonClick(m_userSummary, _1);
+			EventOnPeakArenaPVPButtonClick(m_userSummary, p1);
 		}
 	}
 }

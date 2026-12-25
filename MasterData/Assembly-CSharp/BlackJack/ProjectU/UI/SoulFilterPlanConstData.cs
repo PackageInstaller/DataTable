@@ -78,23 +78,23 @@ public static class SoulFilterPlanConstData
 
 	public const byte AutoSave = 2;
 
-	public static byte GetFilterValueByIdx(int _1)
+	public static byte GetFilterValueByIdx(int p1)
 	{
-		return (byte)(1 << _1);
+		return (byte)(1 << p1);
 	}
 
-	public static byte Rarity2FValue(this Rarity _1)
+	public static byte Rarity2FValue(this Rarity p1)
 	{
-		return (byte)(1 << (int)(_1 - 2));
+		return (byte)(1 << (int)(p1 - 2));
 	}
 
-	public static byte StoneType2FValue(this SoulStoneType _1)
+	public static byte StoneType2FValue(this SoulStoneType p1)
 	{
-		return (byte)(1 << (int)(_1 - 1));
+		return (byte)(1 << (int)(p1 - 1));
 	}
 
-	public static byte StoneLabel2FValue(this SoulStoneLabel _1)
+	public static byte StoneLabel2FValue(this SoulStoneLabel p1)
 	{
-		return (byte)(1 << (int)(_1 - 1));
+		return (byte)(1 << (int)(p1 - 1));
 	}
 }

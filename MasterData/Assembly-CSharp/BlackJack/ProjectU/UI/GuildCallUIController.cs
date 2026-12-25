@@ -68,20 +68,20 @@ public class GuildCallUIController : UIControllerBase
 		mAccItemLst.Add(GameObjectUtility.AddControllerToGameObject<GuildCallAccRwdItemUIController>(m_goAccItem6));
 	}
 
-	public static bool HasRewardToGet(ILBOperationalActivityBase _1)
+	public static bool HasRewardToGet(ILBOperationalActivityBase p1)
 	{
-		if (!(_1 is ILBGuildConveneOperationalActivityBase iLBGuildConveneOperationalActivityBase))
+		if (!(p1 is ILBGuildConveneOperationalActivityBase iLBGuildConveneOperationalActivityBase))
 		{
 			return false;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		ConfigDataGuildConveneInfo cfg = iLBGuildConveneOperationalActivityBase._0024kIe();
-		IEnumerable<ILBGamePlayerProcessingMissionBase> source = projectUPlayerContext.GamePlayer._0024lxD(MissionType.MissionType_GuildConvene);
+		ConfigDataGuildConveneInfo cfg = iLBGuildConveneOperationalActivityBase._0024zJe();
+		IEnumerable<ILBGamePlayerProcessingMissionBase> source = projectUPlayerContext.GamePlayer._0024nyD(MissionType.MissionType_GuildConvene);
 		int i = 0;
 		while (i < cfg.Missions.Count)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = source.FirstOrDefault((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2) => iLBGamePlayerProcessingMissionBase2._0024SHe() == cfg.Missions.get_Item(i));
-			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = source.FirstOrDefault((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2) => iLBGamePlayerProcessingMissionBase2._0024Hje() == cfg.Missions.get_Item(i));
+			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024ije())
 			{
 				return true;
 			}
@@ -89,14 +89,14 @@ public class GuildCallUIController : UIControllerBase
 			i = num;
 		}
 		int num2 = 0;
-		IGuild guild = projectUPlayerContext.GamePlayer._0024mxd();
+		IGuild guild = projectUPlayerContext.GamePlayer._0024oyd();
 		if (guild != null)
 		{
-			num2 = guild._0024ecC(_1._0024PIe());
+			num2 = guild._0024zCC(p1._0024Eke());
 		}
 		for (int num3 = 0; num3 < cfg.ContributionRewardInfos.Count; num3++)
 		{
-			if (!iLBGuildConveneOperationalActivityBase._0024jIe(num3))
+			if (!iLBGuildConveneOperationalActivityBase._0024yJe(num3))
 			{
 				int contribution = cfg.ContributionRewardInfos.get_Item(num3).Contribution;
 				if (num2 >= contribution)
@@ -108,20 +108,20 @@ public class GuildCallUIController : UIControllerBase
 		return false;
 	}
 
-	public void UpdateView(ILBOperationalActivityBase _1)
+	public void UpdateView(ILBOperationalActivityBase p1)
 	{
 		mMissionLst.ClearItem();
-		if (!(_1 is ILBGuildConveneOperationalActivityBase iLBGuildConveneOperationalActivityBase))
+		if (!(p1 is ILBGuildConveneOperationalActivityBase iLBGuildConveneOperationalActivityBase))
 		{
 			return;
 		}
-		ConfigDataGuildConveneInfo cfg = iLBGuildConveneOperationalActivityBase._0024kIe();
-		IEnumerable<ILBGamePlayerProcessingMissionBase> source = PlayerContext.GamePlayer._0024lxD(MissionType.MissionType_GuildConvene);
+		ConfigDataGuildConveneInfo cfg = iLBGuildConveneOperationalActivityBase._0024zJe();
+		IEnumerable<ILBGamePlayerProcessingMissionBase> source = PlayerContext.GamePlayer._0024nyD(MissionType.MissionType_GuildConvene);
 		int i = 0;
 		while (i < cfg.Missions.Count)
 		{
 			GuildCallMissionItemUIController guildCallMissionItemUIController = mMissionLst.CreateItem();
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = source.FirstOrDefault((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2) => iLBGamePlayerProcessingMissionBase2._0024SHe() == cfg.Missions.get_Item(i));
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = source.FirstOrDefault((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2) => iLBGamePlayerProcessingMissionBase2._0024Hje() == cfg.Missions.get_Item(i));
 			if (iLBGamePlayerProcessingMissionBase != null)
 			{
 				guildCallMissionItemUIController.ShowProcessingTask(iLBGamePlayerProcessingMissionBase, OnGoToMission);
@@ -133,29 +133,29 @@ public class GuildCallUIController : UIControllerBase
 			int num = i + 1;
 			i = num;
 		}
-		UpdateAccReward(_1);
-		UpdateGuildInfo(iLBGuildConveneOperationalActivityBase._0024PIe());
-		UpdateTimer(_1);
+		UpdateAccReward(p1);
+		UpdateGuildInfo(iLBGuildConveneOperationalActivityBase._0024Eke());
+		UpdateTimer(p1);
 	}
 
-	public void UpdateTimer(ILBOperationalActivityBase _1)
+	public void UpdateTimer(ILBOperationalActivityBase p1)
 	{
-		m_txtActivityTime.text = OperateActivityUIUtil.GetTimeStr(_1);
-		if (_1._0024sIe() <= PlayerContext.GetCurrServerTime())
+		m_txtActivityTime.text = OperateActivityUIUtil.GetTimeStr(p1);
+		if (p1._0024hke() <= PlayerContext.GetCurrServerTime())
 		{
-			m_txtTimeRemain.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityEnded);
+			m_txtTimeRemain.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
 		}
-		TimeSpan timeSpan = _1._0024sIe() - PlayerContext.GetCurrServerTime();
-		m_txtTimeRemain.text = UIUtility.TimeSpanToString(timeSpan);
+		TimeSpan p2 = p1._0024hke() - PlayerContext.GetCurrServerTime();
+		m_txtTimeRemain.text = UIUtility.TimeSpanToString(p2);
 	}
 
-	public void UpdateGuildInfo(ulong _1)
+	public void UpdateGuildInfo(ulong p1)
 	{
-		IGuild guild = PlayerContext.GamePlayer._0024mxd();
+		IGuild guild = PlayerContext.GamePlayer._0024oyd();
 		if (guild != null)
 		{
-			m_txtCurValue.text = guild._0024ecC(_1).ToString();
+			m_txtCurValue.text = guild._0024zCC(p1).ToString();
 		}
 		else
 		{
@@ -163,62 +163,62 @@ public class GuildCallUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateAccReward(ILBOperationalActivityBase _1)
+	public void UpdateAccReward(ILBOperationalActivityBase p1)
 	{
-		if (!(_1 is ILBGuildConveneOperationalActivityBase iLBGuildConveneOperationalActivityBase))
+		if (!(p1 is ILBGuildConveneOperationalActivityBase iLBGuildConveneOperationalActivityBase))
 		{
 			return;
 		}
 		int num = 0;
-		IGuild guild = PlayerContext.GamePlayer._0024mxd();
+		IGuild guild = PlayerContext.GamePlayer._0024oyd();
 		if (guild != null)
 		{
-			num = guild._0024ecC(_1._0024PIe());
+			num = guild._0024zCC(p1._0024Eke());
 		}
 		for (int i = 0; i < mAccItemLst.Count; i++)
 		{
-			if (i < iLBGuildConveneOperationalActivityBase._0024kIe().ContributionRewardInfos.Count)
+			if (i < iLBGuildConveneOperationalActivityBase._0024zJe().ContributionRewardInfos.Count)
 			{
-				ConfigDataGuildConveneInfo configDataGuildConveneInfo = iLBGuildConveneOperationalActivityBase._0024kIe();
-				CommonLogicUtil.ConvertDropIdToBagItemBase(configDataGuildConveneInfo.ContributionRewardInfos.get_Item(i).DropId, out var _2);
+				ConfigDataGuildConveneInfo configDataGuildConveneInfo = iLBGuildConveneOperationalActivityBase._0024zJe();
+				CommonLogicUtil.ConvertDropIdToBagItemBase(configDataGuildConveneInfo.ContributionRewardInfos.get_Item(i).DropId, out var p2);
 				int contribution = configDataGuildConveneInfo.ContributionRewardInfos.get_Item(i).Contribution;
-				BagItem bagItem = ((_2.Count > 0) ? _2.get_Item(0) : null);
-				int num2 = ((i < configDataGuildConveneInfo.ContributionDayShow.Count) ? configDataGuildConveneInfo.ContributionDayShow.get_Item(i) : 0);
-				if (iLBGuildConveneOperationalActivityBase._0024jIe(i))
+				BagItem p3 = ((p2.Count > 0) ? p2.get_Item(0) : null);
+				int p4 = ((i < configDataGuildConveneInfo.ContributionDayShow.Count) ? configDataGuildConveneInfo.ContributionDayShow.get_Item(i) : 0);
+				if (iLBGuildConveneOperationalActivityBase._0024yJe(i))
 				{
-					mAccItemLst.get_Item(i).ShowItemInfo(bagItem, 2, i, num2, contribution);
+					mAccItemLst.get_Item(i).ShowItemInfo(p3, 2, i, p4, contribution);
 				}
 				else if (num >= contribution)
 				{
-					mAccItemLst.get_Item(i).ShowItemInfo(bagItem, 1, i, num2, contribution);
+					mAccItemLst.get_Item(i).ShowItemInfo(p3, 1, i, p4, contribution);
 				}
 				else
 				{
-					mAccItemLst.get_Item(i).ShowItemInfo(bagItem, 0, i, num2, contribution);
+					mAccItemLst.get_Item(i).ShowItemInfo(p3, 0, i, p4, contribution);
 				}
 			}
 		}
 	}
 
-	public void UpdateMissionState(ILBGamePlayerProcessingMissionBase _1)
+	public void UpdateMissionState(ILBGamePlayerProcessingMissionBase p1)
 	{
 		for (int i = 0; i < mMissionLst.m_ItemList.Count; i++)
 		{
-			if (mMissionLst.m_ItemList.get_Item(i).m_curMission != null && mMissionLst.m_ItemList.get_Item(i).m_curMission.ID == _1._0024SHe())
+			if (mMissionLst.m_ItemList.get_Item(i).m_curMission != null && mMissionLst.m_ItemList.get_Item(i).m_curMission.ID == p1._0024Hje())
 			{
-				mMissionLst.m_ItemList.get_Item(i).ShowFinishTask(_1._0024SHe());
+				mMissionLst.m_ItemList.get_Item(i).ShowFinishTask(p1._0024Hje());
 			}
 		}
 	}
 
-	public bool OnGoToMission(MissionCompleteCondInfo _1)
+	public bool OnGoToMission(MissionCompleteCondInfo p1)
 	{
-		WindowJump.JumpToMission(_1, null);
+		WindowJump.JumpToMission(p1, null);
 		return true;
 	}
 
-	public void OnGetTaskRwd(int _1)
+	public void OnGetTaskRwd(int p1)
 	{
-		new GuildCallGetTaskRwdNetTask(_1).Start();
+		new GuildCallGetTaskRwdNetTask(p1).Start();
 	}
 }

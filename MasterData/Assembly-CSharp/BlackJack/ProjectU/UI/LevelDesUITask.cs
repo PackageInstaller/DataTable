@@ -10,7 +10,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class LevelDesUITask(string _1) : UITask(typeof(LevelDesUITask).Name)
+public sealed class LevelDesUITask(string p1) : UITask(typeof(LevelDesUITask).Name)
 {
 	private LevelDesUIController m_mainCtrl;
 
@@ -43,12 +43,12 @@ public sealed class LevelDesUITask(string _1) : UITask(typeof(LevelDesUITask).Na
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static LevelDesUITask StartTask(ConfigDataBattleLevelInfo _1, ConfigDataWayPointEventInfo _1)
+	public static LevelDesUITask StartTask(ConfigDataBattleLevelInfo p1, ConfigDataWayPointEventInfo p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("LevelDesUITask");
-		uIIntentCustom.SetParam("BattleLevelInfo", _1);
-		uIIntentCustom.SetParam("WayPointEventInfo", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is LevelDesUITask result))
+		uIIntentCustom.SetParam("BattleLevelInfo", p1);
+		uIIntentCustom.SetParam("WayPointEventInfo", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is LevelDesUITask result))
 		{
 			Debug.LogError("start LevelDesUITask erroe! ");
 			return null;
@@ -56,9 +56,9 @@ public sealed class LevelDesUITask(string _1) : UITask(typeof(LevelDesUITask).Na
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -71,13 +71,13 @@ public sealed class LevelDesUITask(string _1) : UITask(typeof(LevelDesUITask).Na
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		if (MainLayer.State != SceneLayerBase.LayerState.InStack)
 		{
 			SceneManager.Instance.PushLayer(MainLayer);
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -137,14 +137,14 @@ public sealed class LevelDesUITask(string _1) : UITask(typeof(LevelDesUITask).Na
 			if (classParam != null)
 			{
 				m_mainCtrl.InitSerioInfo(classParam);
-				UIProcess uIProcess = m_mainCtrl.CreateShowUIProcess();
-				PlayUIProcess(uIProcess);
+				UIProcess p = m_mainCtrl.CreateShowUIProcess();
+				PlayUIProcess(p);
 			}
 			else
 			{
 				m_mainCtrl.InitLevelInfo(m_battleLevelInfo);
-				UIProcess uIProcess2 = m_mainCtrl.CreateShowUIProcess();
-				PlayUIProcess(uIProcess2);
+				UIProcess p2 = m_mainCtrl.CreateShowUIProcess();
+				PlayUIProcess(p2);
 			}
 		}
 	}
@@ -153,7 +153,7 @@ public sealed class LevelDesUITask(string _1) : UITask(typeof(LevelDesUITask).Na
 	{
 	}
 
-	private void OnBattleButtonClick(UIControllerBase _1)
+	private void OnBattleButtonClick(UIControllerBase p1)
 	{
 		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, m_battleLevelInfo.ID))
 		{
@@ -161,11 +161,11 @@ public sealed class LevelDesUITask(string _1) : UITask(typeof(LevelDesUITask).Na
 		}
 	}
 
-	private void OnQuitButtonClick(UIControllerBase _1)
+	private void OnQuitButtonClick(UIControllerBase p1)
 	{
 		if (m_battleLevelInfo != null)
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
+			Singleton<EventManager>.Instance._0024BOb(EventID.WorldMap_OnMoveToPreWayPoint, p2: true);
 		}
 		Stop();
 	}

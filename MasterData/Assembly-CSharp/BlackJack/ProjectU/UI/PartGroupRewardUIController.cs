@@ -25,17 +25,17 @@ public class PartGroupRewardUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_rewardPool.Setup(m_rewardSlot, m_rewardSlotPoolRoot);
-		m_rewardSlot.SetActiveSafely(_1: false);
+		m_rewardSlot.SetActiveSafely(p2: false);
 	}
 
-	public void FillItems(IEnumerable<CatBoxRewardItem> _1, string _1)
+	public void FillItems(IEnumerable<CatBoxRewardItem> p1, string p2)
 	{
 		m_rewardPool.Deactive();
-		foreach (CatBoxRewardItem item in _1)
+		foreach (CatBoxRewardItem item in p1)
 		{
 			m_rewardPool.Allocate().FillItemInfo(item);
 		}
-		m_groupTitle.SetTextSafely(_1);
-		m_groupTitle.SetActiveSafely(_1.Any());
+		m_groupTitle.SetTextSafely(p2);
+		m_groupTitle.SetActiveSafely(p1.Any());
 	}
 }

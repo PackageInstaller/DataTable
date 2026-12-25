@@ -62,62 +62,62 @@ public class GuildBattleScoreRankingUIController : UIControllerBase
 		}
 	}
 
-	public void InitItemPool(GameObject _1)
+	public void InitItemPool(GameObject p1)
 	{
-		GameObjectUtility.AddControllerToGameObject<GuildBattleScoreRankingItemUIController>(_1);
-		m_itemPool.Setup(_1, m_rankItemRoot);
+		GameObjectUtility.AddControllerToGameObject<GuildBattleScoreRankingItemUIController>(p1);
+		m_itemPool.Setup(p1, m_rankItemRoot);
 	}
 
-	public void UpdatePanel(List<GuildBattleEntityGroupInfo.EntitySummary> _1)
+	public void UpdatePanel(List<GuildBattleEntityGroupInfo.EntitySummary> p1)
 	{
 		GuildBattleStage stage = GuildBattleMainUIUtil.GetStage();
-		bool _2 = false;
-		TimeSpan _3 = TimeSpan.MinValue;
-		string _4 = string.Empty;
-		float _5 = 1f;
-		GuildBattleUtil.GetStageInfo(stage, out _4, out _3, out _2, out _5);
-		m_battleStateText.text = _4;
-		m_progressSlider.value = _5;
-		m_leftTimeText.text = GetRemainTimeTip(_3);
-		m_leftTimeText.SetActiveSafely(_2);
+		bool p2 = false;
+		TimeSpan p3 = TimeSpan.MinValue;
+		string p4 = string.Empty;
+		float p5 = 1f;
+		GuildBattleUtil.GetStageInfo(stage, out p4, out p3, out p2, out p5);
+		m_battleStateText.text = p4;
+		m_progressSlider.value = p5;
+		m_leftTimeText.text = GetRemainTimeTip(p3);
+		m_leftTimeText.SetActiveSafely(p2);
 		foreach (GuildBattleStageProcessItemUIController processItem in m_processItemList)
 		{
 			processItem.UpdateItem();
 		}
 		m_itemPool.Deactive();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			bool _6 = false;
-			GuildBattleScoreRankingItemUIController guildBattleScoreRankingItemUIController = m_itemPool.Allocate(out _6);
-			if (_6)
+			bool p6 = false;
+			GuildBattleScoreRankingItemUIController guildBattleScoreRankingItemUIController = m_itemPool.Allocate(out p6);
+			if (p6)
 			{
 				guildBattleScoreRankingItemUIController.Init();
 				guildBattleScoreRankingItemUIController.EventOnShowPlayerSummaryButtonClick += OnPlayerSimpleInfoButtonClick;
 			}
-			guildBattleScoreRankingItemUIController.UpdateItem(i, _1);
+			guildBattleScoreRankingItemUIController.UpdateItem(i, p1);
 		}
 	}
 
-	private void OnPlayerSimpleInfoButtonClick(UserSummary _1)
+	private void OnPlayerSimpleInfoButtonClick(UserSummary p1)
 	{
 		if (EventOnShowPlayerSummaryButtonClick != null)
 		{
-			EventOnShowPlayerSummaryButtonClick(_1);
+			EventOnShowPlayerSummaryButtonClick(p1);
 		}
 	}
 
-	private string GetRemainTimeTip(TimeSpan _1)
+	private string GetRemainTimeTip(TimeSpan p1)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_Remain));
-		if (_1.Days > 0)
+		stringBuilder.Append(ConfigDataUtils._0024thb(StringTableId.StringTableId_Common_Remain));
+		if (p1.Days > 0)
 		{
-			string value = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-			stringBuilder.Append(_1.Days.ToString());
+			string value = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+			stringBuilder.Append(p1.Days.ToString());
 			stringBuilder.Append(value);
 		}
-		string value2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
-		stringBuilder.Append(_1.Hours.ToString());
+		string value2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Hour);
+		stringBuilder.Append(p1.Hours.ToString());
 		stringBuilder.Append(value2);
 		return stringBuilder.ToString();
 	}

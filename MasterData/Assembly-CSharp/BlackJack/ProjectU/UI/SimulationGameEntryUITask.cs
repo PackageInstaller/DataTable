@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SimulationGameEntryUITask(string _1) : UITask(typeof(SimulationGameEntryUITask).Name)
+public sealed class SimulationGameEntryUITask(string p1) : UITask(typeof(SimulationGameEntryUITask).Name)
 {
 	private SimulationGameEntryUIController m_mainCtrl;
 
@@ -37,15 +37,15 @@ public sealed class SimulationGameEntryUITask(string _1) : UITask(typeof(Simulat
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SimulationGameEntryUITask StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static SimulationGameEntryUITask StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
-		if (!SimulationGameUtility.CanEnterSimulationGame(_1: true))
+		if (!SimulationGameUtility.CanEnterSimulationGame(p1: true))
 		{
-			_1?.Invoke(obj: false);
+			p2?.Invoke(obj: false);
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "SimulationGameEntryUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) is SimulationGameEntryUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, "SimulationGameEntryUITask");
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2) is SimulationGameEntryUITask result))
 		{
 			Debug.LogError("start SimulationGameEntryUITask error! ");
 			return null;
@@ -53,10 +53,10 @@ public sealed class SimulationGameEntryUITask(string _1) : UITask(typeof(Simulat
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -69,10 +69,10 @@ public sealed class SimulationGameEntryUITask(string _1) : UITask(typeof(Simulat
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -125,7 +125,7 @@ public sealed class SimulationGameEntryUITask(string _1) : UITask(typeof(Simulat
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: true));
 		}
 		m_mainCtrl.UpdateView();
 	}
@@ -142,18 +142,18 @@ public sealed class SimulationGameEntryUITask(string _1) : UITask(typeof(Simulat
 		}
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnStartCb(UIControllerBase _1)
+	private void OnStartCb(UIControllerBase p1)
 	{
-		if (!SimulationGameUtility.CanEnterSimulationGame(_1: true))
+		if (!SimulationGameUtility.CanEnterSimulationGame(p1: true))
 		{
 			return;
 		}
@@ -166,7 +166,7 @@ public sealed class SimulationGameEntryUITask(string _1) : UITask(typeof(Simulat
 		});
 	}
 
-	private void OnExplainCb(UIControllerBase _1)
+	private void OnExplainCb(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SimulationGame);
 	}

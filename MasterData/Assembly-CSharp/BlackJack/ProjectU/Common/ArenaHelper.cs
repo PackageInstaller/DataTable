@@ -20,16 +20,16 @@ public class ArenaHelper
 {
 	public const string ArenaRobotUserIdPrefix = "_Robot";
 
-	private const int _0024UY = 0;
+	private const int _0024lz = 0;
 
 	public static readonly string FirstRobotUserId = "_Robot" + 0;
 
 	public static int m_arenaTicketItemId = 402060001;
 
-	public static int _0024DDb(bool _1, ArenaOpponentDifficulty _1)
+	public static int _0024jeb(bool p1, ArenaOpponentDifficulty p2)
 	{
-		int key = (int)_1;
-		if (_1 == ArenaOpponentDifficulty.Revenge)
+		int key = (int)p2;
+		if (p2 == ArenaOpponentDifficulty.Revenge)
 		{
 			key = 1;
 		}
@@ -38,7 +38,7 @@ public class ArenaHelper
 		if (index2ZoneInfos.ContainsKey(key))
 		{
 			num = index2ZoneInfos.get_Item(key).VictoryPoint;
-			if (_1)
+			if (p1)
 			{
 				num++;
 			}
@@ -46,12 +46,12 @@ public class ArenaHelper
 		return num;
 	}
 
-	public static int _0024eDb(bool _1, ArenaOpponentDifficulty _1)
+	public static int _0024Jeb(bool p1, ArenaOpponentDifficulty p2)
 	{
 		int result = 0;
-		if (_1)
+		if (p1)
 		{
-			switch (_1)
+			switch (p2)
 			{
 			case ArenaOpponentDifficulty.Mystical:
 				result = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ArenaBattleWinHighLVExp);
@@ -72,100 +72,100 @@ public class ArenaHelper
 		return result;
 	}
 
-	public static void _0024EDb(ArenaBattleReport _1, bool _1)
+	public static void _0024keb(ArenaBattleReport p1, bool p2)
 	{
-		if (_1.m_isGiveUp && _1.m_battleState == 4)
+		if (p1.m_isGiveUp && p1.m_battleState == 4)
 		{
-			TipWindowUITask.ShowTipWindow((_1.ReportInfo.AttackerInfo.UserId != GameStaticVar.gamePlayer._0024ojD()) ? StringTableId.StringTableId_ArenaReportTip_AttackerEscape : StringTableId.StringTableId_ArenaReportTip_DefenderEscape);
+			TipWindowUITask.ShowTipWindow((p1.ReportInfo.AttackerInfo.UserId != GameStaticVar.gamePlayer._0024qkD()) ? StringTableId.StringTableId_ArenaReportTip_AttackerEscape : StringTableId.StringTableId_ArenaReportTip_DefenderEscape);
 		}
-		else if (ConfigDataLoader.Instance.GetConfigDataVersionInfo(3).Value != _1.m_version)
+		else if (ConfigDataLoader.Instance.GetConfigDataVersionInfo(3).Value != p1.m_version)
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaBattleReportVersionNotMatching), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_ArenaBattleReportVersionNotMatching), () =>
 			{
-				_0024fDb(_1, _1);
+				_0024Keb(p1, p2);
 			}, null);
 		}
 		else
 		{
-			_0024fDb(_1, _1);
+			_0024Keb(p1, p2);
 		}
 	}
 
-	public static void _0024fDb(ArenaBattleReport _1, bool _1)
+	public static void _0024Keb(ArenaBattleReport p1, bool p2)
 	{
-		int arenaBattleId = _1.ReportInfo.ArenaBattleId;
+		int arenaBattleId = p1.ReportInfo.ArenaBattleId;
 		ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(arenaBattleId);
-		BattleReplayContext battleReplayContext = new BattleReplayContext
+		BattleReplayContext p3 = new BattleReplayContext
 		{
 			battleType = BattleType.BattleType_ArenaAttack,
-			battleRecord = _1,
+			battleRecord = p1,
 			arenaBattleId = configDataArenaBattleInfo.ID,
 			battleSceneId = configDataArenaBattleInfo.BattleSceneId,
 			skipDialog = false,
 			skipPreCutScene = true,
 			skipPostCutScene = false,
-			arenaReport = _1,
+			arenaReport = p1,
 			isReplayReport = true,
-			isArena = _1
+			isArena = p2
 		};
-		Singleton<BattleManager>.Instance.StartBattle(battleReplayContext, _1: false);
+		Singleton<BattleManager>.Instance.StartBattle(p3, p2: false);
 	}
 
-	public static void _0024FDb(int _1, UITaskBase _1)
+	public static void _0024leb(int p1, UITaskBase p2)
 	{
 		WorldMapTask.StopTask();
 		CampMapTask.StopTask();
 		TeamCampSceneTask.StopTask();
 		CaveRaidSceneTask.StopTask();
 		XuanYuanSwordMainSceneTask.StopTask();
-		ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(_1);
+		ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(p1);
 		int battleSceneId = configDataArenaBattleInfo.BattleSceneId;
-		Action action = () =>
+		Action p3 = () =>
 		{
-			_1.Stop();
+			p2.Stop();
 			BattleActorInfoManager.CreateBattleActorInfoManager();
 			Singleton<BattleSceneManager>.Instance.Start(battleSceneId, SceneType.Arena, () =>
 			{
-				ArenaFormationUITask.StartUITask(_1, null, () =>
+				ArenaFormationUITask.StartUITask(p1, null, () =>
 				{
 					LoadingUITask.StopLoadingUITask();
 				});
 			});
 		};
-		LoadingUITask.StartLoadingUITask(LoadingType.Normal, action);
+		LoadingUITask.StartLoadingUITask(LoadingType.Normal, p3);
 	}
 
-	public static void _0024gDb(int _1, Action _1)
+	public static void _0024Leb(int p1, Action p2)
 	{
-		ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(_1);
+		ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(p1);
 		if (configDataArenaBattleInfo == null)
 		{
-			Debug.LogError("[Arena] 竞技场地图id不存在，id = " + _1);
+			Debug.LogError("[Arena] 竞技场地图id不存在，id = " + p1);
 			return;
 		}
 		int battleSceneId = configDataArenaBattleInfo.BattleSceneId;
-		Action action = () =>
+		Action p3 = () =>
 		{
 			Singleton<BattleSceneManager>.Instance.Stop();
 			Singleton<BattleSceneManager>.Instance.Start(battleSceneId, SceneType.Arena, () =>
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 				LoadingUITask.StopLoadingUITask();
 			});
 		};
-		LoadingUITask.StartLoadingUITask(LoadingType.Normal, action);
+		LoadingUITask.StartLoadingUITask(LoadingType.Normal, p3);
 	}
 
-	public static string _0024GDb(int _1)
+	public static string _0024meb(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return "None";
 		}
-		return _1 switch
+		return p1 switch
 		{
 			1 => "First", 
 			2 => "Second", 
@@ -174,46 +174,46 @@ public class ArenaHelper
 		};
 	}
 
-	public static string _0024hDb(int _1)
+	public static string _0024Meb(int p1)
 	{
-		TimeSpan timeSpan = _0024HDb(_1);
-		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaSeasonTimeText), UIUtility.TimeSpanToString2(timeSpan));
+		TimeSpan p2 = _0024neb(p1);
+		return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ArenaSeasonTimeText), UIUtility.TimeSpanToString2(p2));
 	}
 
-	public static TimeSpan _0024HDb(int _1)
+	public static TimeSpan _0024neb(int p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			return projectUPlayerContext.GamePlayer._0024dGD() - projectUPlayerContext.GetCurrServerTime();
+			return projectUPlayerContext.GamePlayer._0024fHD() - projectUPlayerContext.GetCurrServerTime();
 		}
 		return new TimeSpan(60, 0, 0, 0);
 	}
 
-	public static bool _0024iDb(bool _1 = true, bool _1 = false)
+	public static bool _0024Neb(bool p1 = true, bool p2 = false)
 	{
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_Arena, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_Arena, p1))
 		{
 			return false;
 		}
-		if (!_1 && GameStaticVar.gamePlayer._0024gGD())
+		if (!p2 && GameStaticVar.gamePlayer._0024iHD())
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ArenaresultCanNotBattle);
 			}
 			return false;
 		}
-		if (GameStaticVar.gamePlayer._0024HGD())
+		if (GameStaticVar.gamePlayer._0024JHD())
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ArenaSeasonSettlement);
 			}
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_Arena, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_Arena, out var _))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Arena);
 			}
@@ -222,15 +222,15 @@ public class ArenaHelper
 		return true;
 	}
 
-	public static bool _0024IDb(bool _1 = true)
+	public static bool _0024oeb(bool p1 = true)
 	{
-		if (!_0024iDb(_1))
+		if (!_0024Neb(p1))
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_ArenaSweep, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_ArenaSweep, out var _))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ArenaSweep);
 			}
@@ -239,15 +239,15 @@ public class ArenaHelper
 		return true;
 	}
 
-	public static bool _0024jDb(ArenaPlayerInfo _1)
+	public static bool _0024Oeb(ArenaPlayerInfo p1)
 	{
-		if (_1.Level == 1)
+		if (p1.Level == 1)
 		{
 			return false;
 		}
-		foreach (int item in _1.RewardReceivedLevel)
+		foreach (int item in p1.RewardReceivedLevel)
 		{
-			if (item >= _1.Level)
+			if (item >= p1.Level)
 			{
 				return false;
 			}
@@ -255,16 +255,16 @@ public class ArenaHelper
 		return true;
 	}
 
-	public static bool _0024JDb(ArenaPlayerInfo _1)
+	public static bool _0024peb(ArenaPlayerInfo p1)
 	{
-		return GameStaticVar.gamePlayer._0024vGD() > 0;
+		return GameStaticVar.gamePlayer._0024xHD() > 0;
 	}
 
-	public static bool _0024kDb(ArenaPlayerInfo _1)
+	public static bool _0024Peb(ArenaPlayerInfo p1)
 	{
 		for (int i = 1; i <= 3; i++)
 		{
-			if (!_1.ReceivedVictoryPointsRewardIndexes.Contains(i) && _1.VictoryPoints >= ConfigDataLoader.Instance.GetConfigDataArenaVictoryPointsRewardInfo(i).VictoryPoints)
+			if (!p1.ReceivedVictoryPointsRewardIndexes.Contains(i) && p1.VictoryPoints >= ConfigDataLoader.Instance.GetConfigDataArenaVictoryPointsRewardInfo(i).VictoryPoints)
 			{
 				return true;
 			}
@@ -272,11 +272,11 @@ public class ArenaHelper
 		return false;
 	}
 
-	public static bool _0024KDb(ArenaPlayerInfo _1)
+	public static bool _0024qeb(ArenaPlayerInfo p1)
 	{
-		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_ArenaChallenge))
+		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024nyD(MissionType.MissionType_ArenaChallenge))
 		{
-			if ((item._0024tHe() || !item._0024RHe().IsClientHide) && item._0024tHe())
+			if ((item._0024ije() || !item._0024Gje().IsClientHide) && item._0024ije())
 			{
 				return true;
 			}
@@ -284,39 +284,39 @@ public class ArenaHelper
 		return false;
 	}
 
-	public static bool _0024lDb()
+	public static bool _0024Qeb()
 	{
-		if (!_0024iDb(false, true))
+		if (!_0024Neb(p1: false, p2: true))
 		{
 			return false;
 		}
-		ArenaPlayerInfo arenaPlayerInfo = GameStaticVar.gamePlayer._0024jGD();
+		ArenaPlayerInfo arenaPlayerInfo = GameStaticVar.gamePlayer._0024lHD();
 		ConfigDataArenaSeasonInfo configDataArenaSeasonInfo = ((arenaPlayerInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataArenaSeasonInfo(arenaPlayerInfo.Season));
 		if (configDataArenaSeasonInfo == null)
 		{
 			return false;
 		}
-		IEnumerable<int> completedMissions = GameStaticVar.gamePlayer._0024LxD();
-		return configDataArenaSeasonInfo.CopreationTaskList.Any((ArenaSeasonInfoCopreationTaskList arenaSeasonInfoCopreationTaskList) => completedMissions.Contains(arenaSeasonInfoCopreationTaskList.MissionId) || GameStaticVar.gamePlayer._0024mxD(arenaSeasonInfoCopreationTaskList.MissionId) != null);
+		IEnumerable<int> completedMissions = GameStaticVar.gamePlayer._0024NyD();
+		return configDataArenaSeasonInfo.CopreationTaskList.Any((ArenaSeasonInfoCopreationTaskList p1) => completedMissions.Contains(p1.MissionId) || GameStaticVar.gamePlayer._0024oyD(p1.MissionId) != null);
 	}
 
-	public static void _0024LDb(ArenaPlayerInfo _1)
+	public static void _0024reb(ArenaPlayerInfo p1)
 	{
-		if (!_0024lDb())
+		if (!_0024Qeb())
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ARENA_REWARD_SHILUN, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_ARENA_REWARD_SHILUN, 0);
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ARENA_REWARD_SHILUN, _0024mDb(_1) ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_ARENA_REWARD_SHILUN, _0024Reb(p1) ? 1 : 0);
 		}
 	}
 
-	public static bool _0024mDb(ArenaPlayerInfo _1)
+	public static bool _0024Reb(ArenaPlayerInfo p1)
 	{
-		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_ArenaCopreation))
+		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024nyD(MissionType.MissionType_ArenaCopreation))
 		{
-			if ((item._0024tHe() || !item._0024RHe().IsClientHide) && item._0024tHe() && !item._0024WHe(GameStaticVar.gamePlayer._0024NTd()))
+			if ((item._0024ije() || !item._0024Gje().IsClientHide) && item._0024ije() && !item._0024Lje(GameStaticVar.gamePlayer._0024PUd()))
 			{
 				return true;
 			}
@@ -324,11 +324,11 @@ public class ArenaHelper
 		return false;
 	}
 
-	public static bool _0024MDb(ArenaPlayerInfo _1)
+	public static bool _0024seb(ArenaPlayerInfo p1)
 	{
-		foreach (KeyValuePair<int, ArenaDefensiveInfo> item in _1.BattleMap2Defensive)
+		foreach (KeyValuePair<int, ArenaDefensiveInfo> item in p1.BattleMap2Defensive)
 		{
-			if (_0024nDb(_1, item.Value.ArenaBattleId))
+			if (_0024Seb(p1, item.Value.ArenaBattleId))
 			{
 				return true;
 			}
@@ -336,15 +336,15 @@ public class ArenaHelper
 		return false;
 	}
 
-	public static bool _0024nDb(ArenaPlayerInfo _1, int _1)
+	public static bool _0024Seb(ArenaPlayerInfo p1, int p2)
 	{
-		ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(_1);
+		ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(p2);
 		if (configDataArenaBattleInfo != null)
 		{
-			_1.DefendMapId2SuccessTimes.TryGetValue(_1, out var value);
+			p1.DefendMapId2SuccessTimes.TryGetValue(p2, out var value);
 			foreach (int defendAchievementId in configDataArenaBattleInfo.DefendAchievementIds)
 			{
-				if (!_1.DefendAchievementReceivedIds.Contains(defendAchievementId))
+				if (!p1.DefendAchievementReceivedIds.Contains(defendAchievementId))
 				{
 					ConfigDataArenaDefendAchievementInfo configDataArenaDefendAchievementInfo = ConfigDataLoader.Instance.GetConfigDataArenaDefendAchievementInfo(defendAchievementId);
 					if (configDataArenaDefendAchievementInfo != null && configDataArenaDefendAchievementInfo.DefendSuccessTimes <= value)
@@ -357,16 +357,16 @@ public class ArenaHelper
 		return false;
 	}
 
-	public static bool _0024NDb(int _1)
+	public static bool _0024teb(int p1)
 	{
-		return GameStaticVar.gamePlayer._0024vzd(GameFunctionType.GameFunctionType_ArenaDefendMap, _1);
+		return GameStaticVar.gamePlayer._0024xaD(GameFunctionType.GameFunctionType_ArenaDefendMap, p1);
 	}
 
-	public static bool _0024oDb(ArenaPlayerInfo _1)
+	public static bool _0024Teb(ArenaPlayerInfo p1)
 	{
-		foreach (KeyValuePair<int, ArenaDefensiveInfo> item in _1.BattleMap2Defensive)
+		foreach (KeyValuePair<int, ArenaDefensiveInfo> item in p1.BattleMap2Defensive)
 		{
-			if (GameStaticVar.gamePlayer._0024vzd(GameFunctionType.GameFunctionType_ArenaDefendMap, item.Key))
+			if (GameStaticVar.gamePlayer._0024xaD(GameFunctionType.GameFunctionType_ArenaDefendMap, item.Key))
 			{
 				return true;
 			}
@@ -374,31 +374,31 @@ public class ArenaHelper
 		return false;
 	}
 
-	public static bool _0024ODb(ArenaPlayerInfo _1)
+	public static bool _0024ueb(ArenaPlayerInfo p1)
 	{
-		if (_0024jDb(_1) || _0024JDb(_1) || _0024kDb(_1) || _0024KDb(_1) || _0024mDb(_1) || _0024MDb(_1) || _0024oDb(_1))
+		if (_0024Oeb(p1) || _0024peb(p1) || _0024Peb(p1) || _0024qeb(p1) || _0024Reb(p1) || _0024seb(p1) || _0024Teb(p1))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static bool _0024pDb()
+	public static bool _0024Ueb()
 	{
-		return GameStaticVar.gamePlayer._0024MGD() > 0;
+		return GameStaticVar.gamePlayer._0024OHD() > 0;
 	}
 
-	public static ArenaBattleReportInfo _0024PDb()
+	public static ArenaBattleReportInfo _0024veb()
 	{
 		ArenaBattleReportInfo arenaBattleReportInfo = null;
-		List<ArenaBattleReportInfo> list = GameStaticVar.gamePlayer._0024BGD();
+		List<ArenaBattleReportInfo> list = GameStaticVar.gamePlayer._0024DHD();
 		if (list != null && list.Count > 0)
 		{
-			DateTime dateTime = UnnaturalTimeCalculator._0024vMb(GameStaticVar.playerContext.GamePlayer._0024NTd());
+			DateTime dateTime = UnnaturalTimeCalculator._0024bNb(GameStaticVar.playerContext.GamePlayer._0024PUd());
 			DateTime dateTime2 = dateTime.AddDays(1.0);
 			foreach (ArenaBattleReportInfo item in list)
 			{
-				if (!(item.DefenderInfo.UserId == FirstRobotUserId) && item.AttackerInfo.UserId == GameStaticVar.gamePlayer._0024ojD() && item.AttackerInfo.GotArenaPoints > 0 && (arenaBattleReportInfo == null || arenaBattleReportInfo.CreateTime <= item.CreateTime) && item.CreateTime >= dateTime.Ticks && item.CreateTime < dateTime2.Ticks)
+				if (!(item.DefenderInfo.UserId == FirstRobotUserId) && item.AttackerInfo.UserId == GameStaticVar.gamePlayer._0024qkD() && item.AttackerInfo.GotArenaPoints > 0 && (arenaBattleReportInfo == null || arenaBattleReportInfo.CreateTime <= item.CreateTime) && item.CreateTime >= dateTime.Ticks && item.CreateTime < dateTime2.Ticks)
 				{
 					arenaBattleReportInfo = item;
 				}

@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class WorldMapEnterSmallScenarioUITask(string _1) : UITask(typeof(WorldMapEnterSmallScenarioUITask).Name)
+public sealed class WorldMapEnterSmallScenarioUITask(string p1) : UITask(typeof(WorldMapEnterSmallScenarioUITask).Name)
 {
 	public WorldMapEnterSmallScenarioUIController m_mainCtrl;
 
@@ -39,12 +39,12 @@ public sealed class WorldMapEnterSmallScenarioUITask(string _1) : UITask(typeof(
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static WorldMapEnterSmallScenarioUITask StartUITask(int _1, Action _1)
+	public static WorldMapEnterSmallScenarioUITask StartUITask(int p1, Action p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(WorldMapEnterSmallScenarioUITask).Name);
-		uIIntentCustom.SetParam("ScenarioId", _1);
-		uIIntentCustom.SetParam("ActionOnEnd", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is WorldMapEnterSmallScenarioUITask result))
+		uIIntentCustom.SetParam("ScenarioId", p1);
+		uIIntentCustom.SetParam("ActionOnEnd", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is WorldMapEnterSmallScenarioUITask result))
 		{
 			Debug.LogError("start WorldMapEnterSmallScenarioUITask error! ");
 			return null;
@@ -52,10 +52,10 @@ public sealed class WorldMapEnterSmallScenarioUITask(string _1) : UITask(typeof(
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -68,10 +68,10 @@ public sealed class WorldMapEnterSmallScenarioUITask(string _1) : UITask(typeof(
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -138,12 +138,12 @@ public sealed class WorldMapEnterSmallScenarioUITask(string _1) : UITask(typeof(
 	{
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_scenarioId = _1.GetStructParam<int>("ScenarioId");
-			m_endAction = _1.GetClassParam<Action>("ActionOnEnd");
+			m_scenarioId = p1.GetStructParam<int>("ScenarioId");
+			m_endAction = p1.GetClassParam<Action>("ActionOnEnd");
 		}
 	}
 }

@@ -4,87 +4,87 @@ namespace BlackJack.ProjectU.Common;
 
 public class FaBaoActorCompBasic : FaBaoActorCompBase, IFaBaoActorCompBasic, ICommonActorComp, IFaBaoActorBasic
 {
-	private readonly IFaBaoActorBasicDataContainer _0024bZA;
+	private readonly IFaBaoActorBasicDataContainer _0024YZA;
 
-	private ICommonActorCompFaBao _0024BZA;
+	private ICommonActorCompFaBao _0024zZA;
 
-	public FaBaoActorCompBasic(IFaBaoActorCompOwner _1, IFaBaoActorBasicDataContainer _1)
-		: base(_1)
+	public FaBaoActorCompBasic(IFaBaoActorCompOwner p1, IFaBaoActorBasicDataContainer p2)
+		: base(p1)
 	{
-		_0024bZA = _1;
+		_0024YZA = p2;
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		_0024BZA = m_owner._0024pfC();
+		_0024zZA = m_owner._0024KgC();
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public ConfigDataFaBaoInfo _0024Dpd()
+	public ConfigDataFaBaoInfo _0024Fqd()
 	{
-		return _0024BZA._0024nNC();
+		return _0024zZA._0024LOC();
 	}
 
-	public bool _0024epd()
+	public bool _0024gqd()
 	{
-		if (_0024bZA._0024fsC())
+		if (_0024YZA._0024DtC())
 		{
 			return false;
 		}
-		if (_0024BZA._0024sNC() == 0)
+		if (_0024zZA._0024QOC() == 0)
 		{
-			_0024yrb();
+			_0024Fsb();
 		}
-		ConfigDataFaBaoInfo configDataFaBaoInfo = _0024bZA._0024esC();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = _0024YZA._0024CtC();
 		if (configDataFaBaoInfo.UnlockNeedItems.Count > 0 || configDataFaBaoInfo.UnlockCondInfoList.Count > 0)
 		{
 			return false;
 		}
-		return _0024Epd();
+		return _0024Gqd();
 	}
 
-	protected void _0024yrb()
+	protected void _0024Fsb()
 	{
-		if (_0024bZA._0024tpd())
+		if (_0024YZA._0024vqd())
 		{
-			_0024BZA._0024NNC();
+			_0024zZA._0024mOC();
 		}
 	}
 
-	public bool _0024Epd()
+	public bool _0024Gqd()
 	{
-		if (!_0024bZA._0024Tpd())
+		if (!_0024YZA._0024Vqd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public int _0024fpd()
+	public int _0024hqd()
 	{
-		return _0024bZA._0024upd();
+		return _0024YZA._0024wqd();
 	}
 
-	public int _0024Fpd(int _1)
+	public int _0024Hqd(int p1)
 	{
-		return _0024bZA._0024Upd(_1);
+		return _0024YZA._0024Wqd(p1);
 	}
 
-	public int _0024gpd(int _1)
+	public int _0024iqd(int p1)
 	{
-		return _0024bZA._0024vpd(_1);
+		return _0024YZA._0024xqd(p1);
 	}
 }

@@ -231,7 +231,7 @@ public class RotaryTableMainUIController : UIControllerBase
 	{
 		StopAllCoroutines();
 		m_isPlaying = false;
-		m_actorRoot.SetActiveSafely(_1: true);
+		m_actorRoot.SetActiveSafely(p2: true);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -263,18 +263,18 @@ public class RotaryTableMainUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		m_actorTransmitEffectObj.SetActiveSafely(_1: true);
+		m_actorTransmitEffectObj.SetActiveSafely(p2: true);
 		m_actorTransmitEffectStateCtrl.transform.localPosition = new Vector3(0f, 3000f, 0f);
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void SetRewardGroupShow(bool _1, bool _1 = false)
+	public void SetRewardGroupShow(bool p1, bool p2 = false)
 	{
-		m_isRewardGroupShow = _1;
-		m_rewardGroupStateCtrl.SetToUIStateExtra(_1 ? "In" : "Out", _1, false);
+		m_isRewardGroupShow = p1;
+		m_rewardGroupStateCtrl.SetToUIStateExtra(p1 ? "In" : "Out", p2, p3: false);
 	}
 
 	public void RefreshView()
@@ -288,14 +288,14 @@ public class RotaryTableMainUIController : UIControllerBase
 		PlayActorIdle();
 	}
 
-	private void OnArrowBtnClick(UIControllerBase _1)
+	private void OnArrowBtnClick(UIControllerBase p1)
 	{
 		SetRewardGroupShow(!m_isRewardGroupShow);
 	}
 
-	private void OnEventReqGetCycleReward(int _1)
+	private void OnEventReqGetCycleReward(int p1)
 	{
-		new RotaryTableRoundRewardReqNetTask(RotaryTableUtils.GetActivityId(), _1).Send((RotaryTableRoundRewardReqNetTask rotaryTableRoundRewardReqNetTask) =>
+		new RotaryTableRoundRewardReqNetTask(RotaryTableUtils.GetActivityId(), p1).Send((RotaryTableRoundRewardReqNetTask rotaryTableRoundRewardReqNetTask) =>
 		{
 			if (rotaryTableRoundRewardReqNetTask.Result == 0)
 			{
@@ -309,23 +309,23 @@ public class RotaryTableMainUIController : UIControllerBase
 		});
 	}
 
-	private void OnOneBtnClick(UIControllerBase _1)
+	private void OnOneBtnClick(UIControllerBase p1)
 	{
-		if (CheckCanPlay(_1: false))
+		if (CheckCanPlay(p1: false))
 		{
-			SendRollMsg(_1: false);
+			SendRollMsg(p1: false);
 		}
 	}
 
-	private void OnTenBtnClick(UIControllerBase _1)
+	private void OnTenBtnClick(UIControllerBase p1)
 	{
-		if (CheckCanPlay(_1: true))
+		if (CheckCanPlay(p1: true))
 		{
-			SendRollMsg(_1: true);
+			SendRollMsg(p1: true);
 		}
 	}
 
-	private bool CheckCanPlay(bool _1)
+	private bool CheckCanPlay(bool p1)
 	{
 		if (m_isPlaying)
 		{
@@ -339,17 +339,17 @@ public class RotaryTableMainUIController : UIControllerBase
 		{
 			return false;
 		}
-		long num = GameStaticVar.gamePlayer._0024ajD(CurrencyType.CurrencyType_Crystal);
-		if (_1)
+		long num = GameStaticVar.gamePlayer._0024ckD(CurrencyType.CurrencyType_Crystal);
+		if (p1)
 		{
-			long num2 = GetTenPrice();
-			if (!GameStaticVar.gamePlayer._0024PjD(CurrencyType.CurrencyType_Crystal, num2))
+			long p2 = GetTenPrice();
+			if (!GameStaticVar.gamePlayer._0024RkD(CurrencyType.CurrencyType_Crystal, p2))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CatDiceCrystalNotEnough);
 				return false;
 			}
 		}
-		else if (((GameStaticVar.gamePlayer._0024bQD() <= 0) ? GetOnePrice() : 0) > num)
+		else if (((GameStaticVar.gamePlayer._0024dRD() <= 0) ? GetOnePrice() : 0) > num)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CatDiceCrystalNotEnough);
 			return false;
@@ -357,14 +357,14 @@ public class RotaryTableMainUIController : UIControllerBase
 		return true;
 	}
 
-	private void SendRollMsg(bool _1)
+	private void SendRollMsg(bool p1)
 	{
 		int from = GetCurrentCell();
-		new RotaryTableDiceRollReqNetTask(RotaryTableUtils.GetActivityId(), _1).Send((RotaryTableDiceRollReqNetTask rotaryTableDiceRollReqNetTask) =>
+		new RotaryTableDiceRollReqNetTask(RotaryTableUtils.GetActivityId(), p1).Send((RotaryTableDiceRollReqNetTask rotaryTableDiceRollReqNetTask) =>
 		{
 			if (rotaryTableDiceRollReqNetTask.Result == 0)
 			{
-				int num = ((rotaryTableDiceRollReqNetTask.stopSlot < from) ? (rotaryTableDiceRollReqNetTask.stopSlot + 20) : rotaryTableDiceRollReqNetTask.stopSlot);
+				int p2 = ((rotaryTableDiceRollReqNetTask.stopSlot < from) ? (rotaryTableDiceRollReqNetTask.stopSlot + 20) : rotaryTableDiceRollReqNetTask.stopSlot);
 				List<BagItem> rewards = rotaryTableDiceRollReqNetTask.rewardItems;
 				if (m_skipAnim)
 				{
@@ -374,7 +374,7 @@ public class RotaryTableMainUIController : UIControllerBase
 				else
 				{
 					RefreshLuckyProgress();
-					Play(rotaryTableDiceRollReqNetTask.rollNum, rotaryTableDiceRollReqNetTask.isLucky, from, num, rotaryTableDiceRollReqNetTask.isTen, () =>
+					Play(rotaryTableDiceRollReqNetTask.rollNum, rotaryTableDiceRollReqNetTask.isLucky, from, p2, rotaryTableDiceRollReqNetTask.isTen, () =>
 					{
 						OnPlayAnimEnd(rewards);
 					});
@@ -383,9 +383,9 @@ public class RotaryTableMainUIController : UIControllerBase
 		});
 	}
 
-	private void OnPlayAnimEnd(List<BagItem> _1)
+	private void OnPlayAnimEnd(List<BagItem> p1)
 	{
-		ShowRewardUITask.StartUITask(_1, _1: false, PlayDiceIdle);
+		ShowRewardUITask.StartUITask(p1, p2: false, PlayDiceIdle);
 		RefreshLuckyProgress();
 		RefreshPlayBtn();
 		RefreshRewardProgress();
@@ -435,7 +435,7 @@ public class RotaryTableMainUIController : UIControllerBase
 
 	private void RefreshRewardProgress()
 	{
-		bool flag = false;
+		bool p = false;
 		int currentCycle = RotaryTableUtils.GetCurrentCycle();
 		for (int i = 0; i < m_progressItemUIList.Count; i++)
 		{
@@ -466,7 +466,7 @@ public class RotaryTableMainUIController : UIControllerBase
 				}
 				if (rotaryTableProgressItemData.rewardState == RotaryTableProgressItemData.RewardState.CanGet)
 				{
-					flag = true;
+					p = true;
 				}
 				m_progressItemUIList.get_Item(i).Refresh(i, rotaryTableProgressItemData);
 			}
@@ -477,7 +477,7 @@ public class RotaryTableMainUIController : UIControllerBase
 		}
 		m_progressBar.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, CycleValue2Progress(currentCycle));
 		m_cycleTxt.text = currentCycle.ToString();
-		m_arrowBtnRedPointObj.SetActiveSafely(flag);
+		m_arrowBtnRedPointObj.SetActiveSafely(p);
 	}
 
 	private void InitLuckyProgress()
@@ -525,13 +525,13 @@ public class RotaryTableMainUIController : UIControllerBase
 				Transform transform = m_tableRoot.Find("LittleItemDummy" + i);
 				if (transform != null)
 				{
-					GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_tableCellPrefab, transform);
-					gameObject.SetActiveSafely(_1: true);
-					m_cellUIList[i] = InitTableCell(gameObject);
+					GameObject p = GameObjectInstanteUtil.Instantiate(m_tableCellPrefab, transform);
+					p.SetActiveSafely(p2: true);
+					m_cellUIList[i] = InitTableCell(p);
 				}
 			}
 		}
-		m_tableCellPrefab.SetActiveSafely(_1: false);
+		m_tableCellPrefab.SetActiveSafely(p2: false);
 		m_cellUIList[0] = InitTableCell(m_yellowBackCell);
 		m_cellUIList[5] = InitTableCell(m_greenRightCell);
 		m_cellUIList[10] = InitTableCell(m_yellowFrontCell);
@@ -542,9 +542,9 @@ public class RotaryTableMainUIController : UIControllerBase
 		}
 	}
 
-	private RotaryTableCellUIController InitTableCell(GameObject _1)
+	private RotaryTableCellUIController InitTableCell(GameObject p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<RotaryTableCellUIController>(_1);
+		return GameObjectUtility.AddControllerToGameObject<RotaryTableCellUIController>(p1);
 	}
 
 	private void CreateDiceAndActor()
@@ -605,68 +605,68 @@ public class RotaryTableMainUIController : UIControllerBase
 
 	private void RefreshPlayBtn()
 	{
-		bool flag = RotaryTableUtils.IsFuncOpen(_1: false) && RotaryTableUtils.IsActivityInOperation(_1: false);
-		bool flag2 = GameStaticVar.gamePlayer._0024bQD() > 0;
+		bool flag = RotaryTableUtils.IsFuncOpen(p1: false) && RotaryTableUtils.IsActivityInOperation(p1: false);
+		bool flag2 = GameStaticVar.gamePlayer._0024dRD() > 0;
 		m_oneBtnCostValueTxt.text = GetOnePrice().ToString();
 		m_oneBtnCostIcon.SetActiveSafely(flag && !flag2);
 		m_oneBtnTitleObj.SetActiveSafely(flag);
 		m_oneBtnOverObj.SetActiveSafely(!flag);
 		m_oneBtnFreeObj.SetActiveSafely(flag & flag2);
-		m_oneBtnRedPointObj.SetActiveSafely(_1: false);
+		m_oneBtnRedPointObj.SetActiveSafely(p2: false);
 		m_tenBtnCostValueTxt.text = GetTenPrice().ToString();
 		m_tenBtnCostIcon.SetActiveSafely(flag);
 		m_tenBtnTitleObj.SetActiveSafely(flag);
 		m_tenBtnOverObj.SetActiveSafely(!flag);
-		m_tenBtnFreeObj.SetActiveSafely(_1: false);
+		m_tenBtnFreeObj.SetActiveSafely(p2: false);
 	}
 
-	private void SetActorPos(int _1, bool _1 = true)
+	private void SetActorPos(int p1, bool p2 = true)
 	{
-		_1 %= 20;
-		if (_1 < 0)
+		p1 %= 20;
+		if (p1 < 0)
 		{
-			_1 += 20;
+			p1 += 20;
 		}
 		if (m_actorGraphic != null)
 		{
-			m_actorGraphic.transform.position = m_cellUIList[_1].transform.position;
-			m_actorGraphic.transform.localScale = new Vector3(m_actorRotation[_1 / 5], 1f, 1f);
+			m_actorGraphic.transform.position = m_cellUIList[p1].transform.position;
+			m_actorGraphic.transform.localScale = new Vector3(m_actorRotation[p1 / 5], 1f, 1f);
 		}
-		if (_1)
+		if (p2)
 		{
-			SetStepOnTableCell(_1);
+			SetStepOnTableCell(p1);
 		}
 	}
 
-	private void SetStepOnTableCell(int _1)
+	private void SetStepOnTableCell(int p1)
 	{
-		_1 %= 20;
-		if (_1 < 0)
+		p1 %= 20;
+		if (p1 < 0)
 		{
-			_1 += 20;
+			p1 += 20;
 		}
 		for (int i = 0; i < m_cellUIList.Length; i++)
 		{
-			if (i == _1)
+			if (i == p1)
 			{
-				m_cellUIList[i].SetUIState(RotaryTableCellUIController.EState.StopAtAnim, _1: true);
+				m_cellUIList[i].SetUIState(RotaryTableCellUIController.EState.StopAtAnim, p2: true);
 			}
 			else
 			{
-				m_cellUIList[i].SetUIState(RotaryTableCellUIController.EState.Up, _1: true);
+				m_cellUIList[i].SetUIState(RotaryTableCellUIController.EState.Up, p2: true);
 			}
 		}
 	}
 
-	private void PlayDiceEffect(int _1)
+	private void PlayDiceEffect(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			m_diceEffectStateCtrl.SetToUIStateExtra("ShowBlue");
 			return;
 		}
 		Sprite sprite = null;
-		switch (_1)
+		switch (p1)
 		{
 		case 1:
 			sprite = ((m_cacheImg1 != null) ? m_cacheImg1.sprite : null);
@@ -696,19 +696,19 @@ public class RotaryTableMainUIController : UIControllerBase
 
 	private void HideDiceEffect()
 	{
-		m_diceEffectStateCtrl.SetActiveSafely(_1: false);
+		m_diceEffectStateCtrl.SetActiveSafely(p2: false);
 	}
 
-	private void PlayActorTransmitEffect(int _1)
+	private void PlayActorTransmitEffect(int p1)
 	{
-		_1 = Mathf.Max(0, _1) % 20;
-		m_actorTransmitEffectStateCtrl.transform.position = m_cellUIList[_1].transform.position;
+		p1 = Mathf.Max(0, p1) % 20;
+		m_actorTransmitEffectStateCtrl.transform.position = m_cellUIList[p1].transform.position;
 		m_actorTransmitEffectStateCtrl.SetToUIStateExtra("Show");
 	}
 
 	private void HideActorTransmitEffect()
 	{
-		m_actorTransmitEffectStateCtrl.SetActiveSafely(_1: false);
+		m_actorTransmitEffectStateCtrl.SetActiveSafely(p2: false);
 	}
 
 	private void PlayDiceIdle()
@@ -758,42 +758,42 @@ public class RotaryTableMainUIController : UIControllerBase
 		}
 	}
 
-	private void Play(int _1, bool _1, int _1, int _1, bool _1, Action _1)
+	private void Play(int p1, bool p2, int p3, int p4, bool p5, Action p6)
 	{
 		StopAllCoroutines();
-		StartCoroutine(PlayAnimCoroutine(_1, _1, _1, _1, _1, _1));
+		StartCoroutine(PlayAnimCoroutine(p1, p2, p3, p4, p5, p6));
 	}
 
-	private IEnumerator PlayAnimCoroutine(int _1, bool _1, int _1, int _1, bool _1, Action _1)
+	private IEnumerator PlayAnimCoroutine(int p1, bool p2, int p3, int p4, bool p5, Action p6)
 	{
 		m_isPlaying = true;
-		if (_1)
+		if (p2)
 		{
-			yield return PlayDiceSpecialAnim(_1);
+			yield return PlayDiceSpecialAnim(p1);
 		}
 		else
 		{
-			yield return PlayDiceNormalAnim(_1);
+			yield return PlayDiceNormalAnim(p1);
 		}
-		if (_1)
+		if (p5)
 		{
-			yield return PlayActorTransmitAnim(_1, _1);
+			yield return PlayActorTransmitAnim(p3, p4);
 		}
 		else
 		{
-			yield return PlayActorMoveAnim(_1, _1);
+			yield return PlayActorMoveAnim(p3, p4);
 		}
 		m_isPlaying = false;
 		HideDiceEffect();
 		HideActorTransmitEffect();
-		_1?.Invoke();
+		p6?.Invoke();
 	}
 
-	private IEnumerator PlayDiceNormalAnim(int _1)
+	private IEnumerator PlayDiceNormalAnim(int p1)
 	{
-		Debug.Log("骰子一般动画，point = " + _1);
-		_1 = Mathf.Clamp(_1, 1, 6);
-		string playAnim = "point" + _1;
+		Debug.Log("骰子一般动画，point = " + p1);
+		p1 = Mathf.Clamp(p1, 1, 6);
+		string playAnim = "point" + p1;
 		float endTime = Time.time + 1f;
 		try
 		{
@@ -818,16 +818,16 @@ public class RotaryTableMainUIController : UIControllerBase
 		{
 			Debug.LogError(ex2);
 		}
-		PlayDiceEffect(_1);
+		PlayDiceEffect(p1);
 		while (Time.time < endTime)
 		{
 			yield return null;
 		}
 	}
 
-	private IEnumerator PlayDiceSpecialAnim(int _1)
+	private IEnumerator PlayDiceSpecialAnim(int p1)
 	{
-		Debug.Log("骰子特殊动画，point = " + _1);
+		Debug.Log("骰子特殊动画，point = " + p1);
 		float endTime = Time.time + 1f;
 		try
 		{
@@ -859,27 +859,27 @@ public class RotaryTableMainUIController : UIControllerBase
 		}
 	}
 
-	private IEnumerator PlayActorTransmitAnim(int _1, int _1)
+	private IEnumerator PlayActorTransmitAnim(int p1, int p2)
 	{
-		Debug.Log("传送，from = " + _1 + ", to= " + _1);
-		_1 = Mathf.Max(0, _1) % 20;
-		_1 = Mathf.Max(0, _1) % 20;
+		Debug.Log("传送，from = " + p1 + ", to= " + p2);
+		p1 = Mathf.Max(0, p1) % 20;
+		p2 = Mathf.Max(0, p2) % 20;
 		if (m_actorGraphic == null)
 		{
-			SetActorPos(_1);
+			SetActorPos(p2);
 			yield break;
 		}
-		SetActorPos(_1);
-		PlayActorTransmitEffect(_1);
-		m_actorRoot.SetActiveSafely(_1: false);
+		SetActorPos(p1);
+		PlayActorTransmitEffect(p1);
+		m_actorRoot.SetActiveSafely(p2: false);
 		float endTime = Time.time + actorTransEffectTime;
 		while (Time.time < endTime)
 		{
 			yield return null;
 		}
-		PlayActorTransmitEffect(_1);
-		m_actorRoot.SetActiveSafely(_1: true);
-		SetActorPos(_1);
+		PlayActorTransmitEffect(p2);
+		m_actorRoot.SetActiveSafely(p2: true);
+		SetActorPos(p2);
 		PlayActorIdle();
 		endTime = Time.time + actorTransEffectTime;
 		while (Time.time < endTime)
@@ -888,23 +888,23 @@ public class RotaryTableMainUIController : UIControllerBase
 		}
 	}
 
-	private IEnumerator PlayActorMoveAnim(int _1, int _1)
+	private IEnumerator PlayActorMoveAnim(int p1, int p2)
 	{
-		Debug.Log("移动，from = " + _1 + ", to= " + _1);
-		_1 = Mathf.Max(0, _1);
-		_1 = Mathf.Max(0, _1);
-		m_toAnimCell = _1;
-		m_currAnimCell = _1;
+		Debug.Log("移动，from = " + p1 + ", to= " + p2);
+		p1 = Mathf.Max(0, p1);
+		p2 = Mathf.Max(0, p2);
+		m_toAnimCell = p2;
+		m_currAnimCell = p1;
 		int m_nextAnimCell = (m_currAnimCell + 1) % 20;
-		if (_1 >= _1)
+		if (p1 >= p2)
 		{
-			SetActorPos(_1);
+			SetActorPos(p2);
 			yield break;
 		}
-		SetActorPos(_1);
+		SetActorPos(p1);
 		if (m_actorGraphic == null)
 		{
-			SetActorPos(_1);
+			SetActorPos(p2);
 			yield break;
 		}
 		float time = Time.time;
@@ -916,20 +916,20 @@ public class RotaryTableMainUIController : UIControllerBase
 			time = Time.time;
 			if (time >= startTime + jumpTime)
 			{
-				m_cellUIList[m_currAnimCell % 20].SetUIState(RotaryTableCellUIController.EState.UpAnim, _1: false);
+				m_cellUIList[m_currAnimCell % 20].SetUIState(RotaryTableCellUIController.EState.UpAnim, p2: false);
 				if (m_currAnimCell + 1 == m_toAnimCell)
 				{
-					m_cellUIList[m_nextAnimCell].SetUIState(RotaryTableCellUIController.EState.StopAtAnim, _1: false);
+					m_cellUIList[m_nextAnimCell].SetUIState(RotaryTableCellUIController.EState.StopAtAnim, p2: false);
 				}
 				else
 				{
-					m_cellUIList[m_nextAnimCell].SetUIState(RotaryTableCellUIController.EState.DownAnim, _1: false);
+					m_cellUIList[m_nextAnimCell].SetUIState(RotaryTableCellUIController.EState.DownAnim, p2: false);
 				}
 				m_currAnimCell++;
 				m_nextAnimCell = (m_currAnimCell + 1) % 20;
 				isJumping = false;
 				startTime = time;
-				SetActorPos(m_currAnimCell, _1: false);
+				SetActorPos(m_currAnimCell, p2: false);
 				if (m_currAnimCell >= m_toAnimCell)
 				{
 					PlayActorIdle();
@@ -942,7 +942,7 @@ public class RotaryTableMainUIController : UIControllerBase
 					RotaryTableCellUIController rotaryTableCellUIController = m_cellUIList[m_currAnimCell % 20];
 					if (rotaryTableCellUIController.uiState == RotaryTableCellUIController.EState.DownAnim || rotaryTableCellUIController.uiState == RotaryTableCellUIController.EState.StopAtAnim)
 					{
-						rotaryTableCellUIController.SetUIState(RotaryTableCellUIController.EState.UpAnim, _1: false);
+						rotaryTableCellUIController.SetUIState(RotaryTableCellUIController.EState.UpAnim, p2: false);
 					}
 				}
 				if (!isJumping && m_currAnimCell < m_toAnimCell)
@@ -960,21 +960,21 @@ public class RotaryTableMainUIController : UIControllerBase
 		}
 	}
 
-	private float CycleValue2Progress(int _1)
+	private float CycleValue2Progress(int p1)
 	{
 		for (int i = 0; i < m_progressItemDataList.Count; i++)
 		{
-			if (_1 < m_progressItemDataList.get_Item(i).value)
+			if (p1 < m_progressItemDataList.get_Item(i).value)
 			{
 				if (i > 0)
 				{
 					int value = m_progressItemDataList.get_Item(i - 1).value;
 					float num = Mathf.Max(1, m_progressItemDataList.get_Item(i).value - value);
-					return ((float)(i - 1) + Mathf.Clamp01((float)(_1 - value) / num)) * m_progressItemHeight1 + m_progressItemHeight0;
+					return ((float)(i - 1) + Mathf.Clamp01((float)(p1 - value) / num)) * m_progressItemHeight1 + m_progressItemHeight0;
 				}
 				int num2 = 0;
 				float num3 = Mathf.Max(1, m_progressItemDataList.get_Item(i).value - num2);
-				return Mathf.Clamp01((float)(_1 - num2) / num3) * (m_progressItemHeight0 - m_progressStartHeight) + m_progressStartHeight;
+				return Mathf.Clamp01((float)(p1 - num2) / num3) * (m_progressItemHeight0 - m_progressStartHeight) + m_progressStartHeight;
 			}
 		}
 		return m_progressItemHeight0 + m_progressItemHeight1 * (float)(m_progressItemDataList.Count - 1);
@@ -982,26 +982,26 @@ public class RotaryTableMainUIController : UIControllerBase
 
 	private int GetCurrentCell()
 	{
-		return GameStaticVar.gamePlayer._0024CQD();
+		return GameStaticVar.gamePlayer._0024ERD();
 	}
 
 	private int GetCurrentLuckyValue()
 	{
-		return GameStaticVar.gamePlayer._0024BQD();
+		return GameStaticVar.gamePlayer._0024DRD();
 	}
 
 	private int GetMaxLuckyValue()
 	{
-		return ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DiceMaxLuckyValue);
+		return ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_DiceMaxLuckyValue);
 	}
 
 	private int GetOnePrice()
 	{
-		return Mathf.Max(1, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DiceDrawPrice));
+		return Mathf.Max(1, ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_DiceDrawPrice));
 	}
 
 	private int GetTenPrice()
 	{
-		return Mathf.Max(1, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DiceTenDrawPrice));
+		return Mathf.Max(1, ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_DiceTenDrawPrice));
 	}
 }

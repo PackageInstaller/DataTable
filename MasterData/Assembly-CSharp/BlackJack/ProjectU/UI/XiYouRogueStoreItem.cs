@@ -38,26 +38,26 @@ public class XiYouRogueStoreItem : ScrollItemBaseUIController
 	[AutoBind("./ItemValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_price;
 
-	public override void Init(UIControllerBase _1, bool _1 = true)
+	public override void Init(UIControllerBase p1, bool p2 = true)
 	{
-		base.Init(_1, _1);
+		base.Init(p1, p2);
 		m_itemBtn.AddClickListener(OnItemClick);
 	}
 
-	public void FillInfo(XiyouShopEventInfo.ShopItem _1, ConfigDataItemInfo _1)
+	public void FillInfo(XiyouShopEventInfo.ShopItem p1, ConfigDataItemInfo p2)
 	{
-		m_storeItem = _1;
-		string text = string.Empty;
-		string text2 = string.Empty;
+		m_storeItem = p1;
+		string p3 = string.Empty;
+		string p4 = string.Empty;
 		Rarity rarity = Rarity.Rarity_SR;
-		ConfigDataXiyouShopItemInfo configDataXiyouShopItemInfo = ConfigDataLoader.Instance.GetConfigDataXiyouShopItemInfo(_1.Id);
+		ConfigDataXiyouShopItemInfo configDataXiyouShopItemInfo = ConfigDataLoader.Instance.GetConfigDataXiyouShopItemInfo(p1.Id);
 		if (configDataXiyouShopItemInfo.Type == XiyouShopItemType.XiyouShopItemType_CardPack)
 		{
 			ConfigDataXiyouCardPackInfo configDataXiyouCardPackInfo = ConfigDataLoader.Instance.GetConfigDataXiyouCardPackInfo(configDataXiyouShopItemInfo.P1);
 			if (configDataXiyouCardPackInfo != null)
 			{
-				text = configDataXiyouCardPackInfo.IconRes;
-				text2 = configDataXiyouCardPackInfo.Name;
+				p3 = configDataXiyouCardPackInfo.IconRes;
+				p4 = configDataXiyouCardPackInfo.Name;
 			}
 		}
 		else if (configDataXiyouShopItemInfo.Type == XiyouShopItemType.XiyouShopItemType_Relic)
@@ -68,22 +68,22 @@ public class XiYouRogueStoreItem : ScrollItemBaseUIController
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataXiyouRelicsInfo.ItemId);
 				if (configDataItemInfo != null)
 				{
-					text = configDataItemInfo.ItemIcon;
-					text2 = configDataItemInfo.ItemName;
+					p3 = configDataItemInfo.ItemIcon;
+					p4 = configDataItemInfo.ItemName;
 					rarity = configDataItemInfo.Rarity;
 				}
 			}
 		}
-		m_itemImg.SetSpriteSafely(AssetUtility.GetSprite(text));
-		m_itemName.SetTextSafely(text2);
+		m_itemImg.SetSpriteSafely(AssetUtility.GetSprite(p3));
+		m_itemName.SetTextSafely(p4);
 		m_itemCount.SetTextSafely(1);
 		m_qualityImg.SetSpriteSafely(AssetUtility.GetSprite(ConstDefine.StoreItemRarityBg[(int)(rarity - 1)]));
-		if (_1 != null)
+		if (p2 != null)
 		{
-			m_coinIcon.SetSpriteSafely(AssetUtility.GetSprite(_1.ItemIcon));
+			m_coinIcon.SetSpriteSafely(AssetUtility.GetSprite(p2.ItemIcon));
 		}
-		m_price.SetTextSafely(_1.Price);
-		m_itemState.SetToUIStateExtra((_1.BuyTimes >= _1.BuyTimesMax) ? "Seldout" : "Normal");
+		m_price.SetTextSafely(p1.Price);
+		m_itemState.SetToUIStateExtra((p1.BuyTimes >= p1.BuyTimesMax) ? "Seldout" : "Normal");
 	}
 
 	private void OnItemClick()

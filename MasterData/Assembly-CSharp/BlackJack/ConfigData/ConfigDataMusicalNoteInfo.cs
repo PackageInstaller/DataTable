@@ -129,16 +129,16 @@ public sealed class ConfigDataMusicalNoteInfo : IMessage<ConfigDataMusicalNoteIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMusicalNoteInfo(ConfigDataMusicalNoteInfo _1)
+	public ConfigDataMusicalNoteInfo(ConfigDataMusicalNoteInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TrackInfoId_ = _1.TrackInfoId_;
-		NoteType_ = _1.NoteType_;
-		ArriveTs_ = _1.ArriveTs_;
-		StayEndTs_ = _1.StayEndTs_;
-		Duration_ = _1.Duration_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TrackInfoId_ = p1.TrackInfoId_;
+		NoteType_ = p1.NoteType_;
+		ArriveTs_ = p1.ArriveTs_;
+		StayEndTs_ = p1.StayEndTs_;
+		Duration_ = p1.Duration_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ConfigDataMusicalNoteInfo : IMessage<ConfigDataMusicalNoteIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMusicalNoteInfo);
+		return Equals(p1 as ConfigDataMusicalNoteInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMusicalNoteInfo _1)
+	public bool Equals(ConfigDataMusicalNoteInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TrackInfoId != _1.TrackInfoId)
+		if (TrackInfoId != p1.TrackInfoId)
 		{
 			return false;
 		}
-		if (NoteType != _1.NoteType)
+		if (NoteType != p1.NoteType)
 		{
 			return false;
 		}
-		if (ArriveTs != _1.ArriveTs)
+		if (ArriveTs != p1.ArriveTs)
 		{
 			return false;
 		}
-		if (StayEndTs != _1.StayEndTs)
+		if (StayEndTs != p1.StayEndTs)
 		{
 			return false;
 		}
-		if (Duration != _1.Duration)
+		if (Duration != p1.Duration)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ConfigDataMusicalNoteInfo : IMessage<ConfigDataMusicalNoteIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TrackInfoId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TrackInfoId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TrackInfoId);
 		}
 		if (NoteType != MusicalNoteType.MusicalNoteType_Left)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)NoteType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)NoteType);
 		}
 		if (ArriveTs.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(ArriveTs);
+			p1.WriteRawTag(42);
+			p1.WriteString(ArriveTs);
 		}
 		if (StayEndTs.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(StayEndTs);
+			p1.WriteRawTag(50);
+			p1.WriteString(StayEndTs);
 		}
 		if (Duration.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Duration);
+			p1.WriteRawTag(58);
+			p1.WriteString(Duration);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ConfigDataMusicalNoteInfo : IMessage<ConfigDataMusicalNoteIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMusicalNoteInfo _1)
+	public void MergeFrom(ConfigDataMusicalNoteInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.TrackInfoId != 0)
+			if (p1.TrackInfoId != 0)
 			{
-				TrackInfoId = _1.TrackInfoId;
+				TrackInfoId = p1.TrackInfoId;
 			}
-			if (_1.NoteType != MusicalNoteType.MusicalNoteType_Left)
+			if (p1.NoteType != MusicalNoteType.MusicalNoteType_Left)
 			{
-				NoteType = _1.NoteType;
+				NoteType = p1.NoteType;
 			}
-			if (_1.ArriveTs.Length != 0)
+			if (p1.ArriveTs.Length != 0)
 			{
-				ArriveTs = _1.ArriveTs;
+				ArriveTs = p1.ArriveTs;
 			}
-			if (_1.StayEndTs.Length != 0)
+			if (p1.StayEndTs.Length != 0)
 			{
-				StayEndTs = _1.StayEndTs;
+				StayEndTs = p1.StayEndTs;
 			}
-			if (_1.Duration.Length != 0)
+			if (p1.Duration.Length != 0)
 			{
-				Duration = _1.Duration;
+				Duration = p1.Duration;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TrackInfoId = _1.ReadInt32();
+				TrackInfoId = p1.ReadInt32();
 				break;
 			case 32u:
-				NoteType_ = (MusicalNoteType)_1.ReadEnum();
+				NoteType_ = (MusicalNoteType)p1.ReadEnum();
 				break;
 			case 42u:
-				ArriveTs = string.Intern(_1.ReadString());
+				ArriveTs = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				StayEndTs = string.Intern(_1.ReadString());
+				StayEndTs = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				Duration = string.Intern(_1.ReadString());
+				Duration = string.Intern(p1.ReadString());
 				break;
 			}
 		}

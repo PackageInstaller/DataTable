@@ -140,18 +140,18 @@ public sealed class ConfigDataRefineDemonOrderInfo : IMessage<ConfigDataRefineDe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRefineDemonOrderInfo(ConfigDataRefineDemonOrderInfo _1)
+	public ConfigDataRefineDemonOrderInfo(ConfigDataRefineDemonOrderInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		IsCondOrder_ = _1.IsCondOrder_;
-		ExistMilliSeconds_ = _1.ExistMilliSeconds_;
-		LeftTimeRewards_ = _1.LeftTimeRewards_.Clone();
-		FinishScore_ = _1.FinishScore_;
-		RandomRecipes_ = _1.RandomRecipes_;
-		FixRecipe_ = _1.FixRecipe_.Clone();
-		UnlockCond_ = _1.UnlockCond_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		IsCondOrder_ = p1.IsCondOrder_;
+		ExistMilliSeconds_ = p1.ExistMilliSeconds_;
+		LeftTimeRewards_ = p1.LeftTimeRewards_.Clone();
+		FinishScore_ = p1.FinishScore_;
+		RandomRecipes_ = p1.RandomRecipes_;
+		FixRecipe_ = p1.FixRecipe_.Clone();
+		UnlockCond_ = p1.UnlockCond_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -161,55 +161,55 @@ public sealed class ConfigDataRefineDemonOrderInfo : IMessage<ConfigDataRefineDe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRefineDemonOrderInfo);
+		return Equals(p1 as ConfigDataRefineDemonOrderInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRefineDemonOrderInfo _1)
+	public bool Equals(ConfigDataRefineDemonOrderInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (IsCondOrder != _1.IsCondOrder)
+		if (IsCondOrder != p1.IsCondOrder)
 		{
 			return false;
 		}
-		if (ExistMilliSeconds != _1.ExistMilliSeconds)
+		if (ExistMilliSeconds != p1.ExistMilliSeconds)
 		{
 			return false;
 		}
-		if (!LeftTimeRewards_.Equals(_1.LeftTimeRewards_))
+		if (!LeftTimeRewards_.Equals(p1.LeftTimeRewards_))
 		{
 			return false;
 		}
-		if (FinishScore != _1.FinishScore)
+		if (FinishScore != p1.FinishScore)
 		{
 			return false;
 		}
-		if (RandomRecipes != _1.RandomRecipes)
+		if (RandomRecipes != p1.RandomRecipes)
 		{
 			return false;
 		}
-		if (!FixRecipe_.Equals(_1.FixRecipe_))
+		if (!FixRecipe_.Equals(p1.FixRecipe_))
 		{
 			return false;
 		}
-		if (!UnlockCond_.Equals(_1.UnlockCond_))
+		if (!UnlockCond_.Equals(p1.UnlockCond_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -253,39 +253,39 @@ public sealed class ConfigDataRefineDemonOrderInfo : IMessage<ConfigDataRefineDe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (IsCondOrder)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsCondOrder);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsCondOrder);
 		}
 		if (ExistMilliSeconds != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ExistMilliSeconds);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ExistMilliSeconds);
 		}
-		LeftTimeRewards_.WriteTo(_1, _repeated_LeftTimeRewards_codec);
+		LeftTimeRewards_.WriteTo(p1, _repeated_LeftTimeRewards_codec);
 		if (FinishScore != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FinishScore);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FinishScore);
 		}
 		if (RandomRecipes != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(RandomRecipes);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(RandomRecipes);
 		}
-		FixRecipe_.WriteTo(_1, _repeated_FixRecipe_codec);
-		UnlockCond_.WriteTo(_1, _repeated_UnlockCond_codec);
+		FixRecipe_.WriteTo(p1, _repeated_FixRecipe_codec);
+		UnlockCond_.WriteTo(p1, _repeated_UnlockCond_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -324,28 +324,28 @@ public sealed class ConfigDataRefineDemonOrderInfo : IMessage<ConfigDataRefineDe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRefineDemonOrderInfo _1)
+	public void MergeFrom(ConfigDataRefineDemonOrderInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.IsCondOrder)
+		if (p1.IsCondOrder)
 		{
-			IsCondOrder = _1.IsCondOrder;
+			IsCondOrder = p1.IsCondOrder;
 		}
-		if (_1.ExistMilliSeconds != 0)
+		if (p1.ExistMilliSeconds != 0)
 		{
-			ExistMilliSeconds = _1.ExistMilliSeconds;
+			ExistMilliSeconds = p1.ExistMilliSeconds;
 		}
 		if (LeftTimeRewards_ == CommonFields.DefaultLeftTime2ScoreRates)
 		{
 			LeftTimeRewards_ = CommonFields.TempLeftTime2ScoreRates;
-			LeftTimeRewards_.Add(_1.LeftTimeRewards_);
+			LeftTimeRewards_.Add(p1.LeftTimeRewards_);
 			if (LeftTimeRewards_.Count != 0)
 			{
 				CommonFields.TempLeftTime2ScoreRates = new RepeatedField<LeftTime2ScoreRate>();
@@ -357,20 +357,20 @@ public sealed class ConfigDataRefineDemonOrderInfo : IMessage<ConfigDataRefineDe
 		}
 		else
 		{
-			LeftTimeRewards_.Add(_1.LeftTimeRewards_);
+			LeftTimeRewards_.Add(p1.LeftTimeRewards_);
 		}
-		if (_1.FinishScore != 0)
+		if (p1.FinishScore != 0)
 		{
-			FinishScore = _1.FinishScore;
+			FinishScore = p1.FinishScore;
 		}
-		if (_1.RandomRecipes != 0)
+		if (p1.RandomRecipes != 0)
 		{
-			RandomRecipes = _1.RandomRecipes;
+			RandomRecipes = p1.RandomRecipes;
 		}
 		if (FixRecipe_ == CommonFields.DefaultInts)
 		{
 			FixRecipe_ = CommonFields.TempInts;
-			FixRecipe_.Add(_1.FixRecipe_);
+			FixRecipe_.Add(p1.FixRecipe_);
 			if (FixRecipe_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -382,12 +382,12 @@ public sealed class ConfigDataRefineDemonOrderInfo : IMessage<ConfigDataRefineDe
 		}
 		else
 		{
-			FixRecipe_.Add(_1.FixRecipe_);
+			FixRecipe_.Add(p1.FixRecipe_);
 		}
 		if (UnlockCond_ == CommonFields.DefaultInts)
 		{
 			UnlockCond_ = CommonFields.TempInts;
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 			if (UnlockCond_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -399,36 +399,36 @@ public sealed class ConfigDataRefineDemonOrderInfo : IMessage<ConfigDataRefineDe
 		}
 		else
 		{
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				IsCondOrder = _1.ReadBool();
+				IsCondOrder = p1.ReadBool();
 				break;
 			case 32u:
-				ExistMilliSeconds = _1.ReadInt32();
+				ExistMilliSeconds = p1.ReadInt32();
 				break;
 			case 42u:
 				if (LeftTimeRewards_ == CommonFields.DefaultLeftTime2ScoreRates)
 				{
 					LeftTimeRewards_ = CommonFields.TempLeftTime2ScoreRates;
-					LeftTimeRewards_.AddEntriesFrom(_1, _repeated_LeftTimeRewards_codec);
+					LeftTimeRewards_.AddEntriesFrom(p1, _repeated_LeftTimeRewards_codec);
 					if (LeftTimeRewards_.Count != 0)
 					{
 						CommonFields.TempLeftTime2ScoreRates = new RepeatedField<LeftTime2ScoreRate>();
@@ -440,21 +440,21 @@ public sealed class ConfigDataRefineDemonOrderInfo : IMessage<ConfigDataRefineDe
 				}
 				else
 				{
-					LeftTimeRewards_.AddEntriesFrom(_1, _repeated_LeftTimeRewards_codec);
+					LeftTimeRewards_.AddEntriesFrom(p1, _repeated_LeftTimeRewards_codec);
 				}
 				break;
 			case 48u:
-				FinishScore = _1.ReadInt32();
+				FinishScore = p1.ReadInt32();
 				break;
 			case 56u:
-				RandomRecipes = _1.ReadInt32();
+				RandomRecipes = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (FixRecipe_ == CommonFields.DefaultInts)
 				{
 					FixRecipe_ = CommonFields.TempInts;
-					FixRecipe_.AddEntriesFrom(_1, _repeated_FixRecipe_codec);
+					FixRecipe_.AddEntriesFrom(p1, _repeated_FixRecipe_codec);
 					if (FixRecipe_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -466,7 +466,7 @@ public sealed class ConfigDataRefineDemonOrderInfo : IMessage<ConfigDataRefineDe
 				}
 				else
 				{
-					FixRecipe_.AddEntriesFrom(_1, _repeated_FixRecipe_codec);
+					FixRecipe_.AddEntriesFrom(p1, _repeated_FixRecipe_codec);
 				}
 				break;
 			case 72u:
@@ -474,7 +474,7 @@ public sealed class ConfigDataRefineDemonOrderInfo : IMessage<ConfigDataRefineDe
 				if (UnlockCond_ == CommonFields.DefaultInts)
 				{
 					UnlockCond_ = CommonFields.TempInts;
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 					if (UnlockCond_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -486,7 +486,7 @@ public sealed class ConfigDataRefineDemonOrderInfo : IMessage<ConfigDataRefineDe
 				}
 				else
 				{
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 				}
 				break;
 			}

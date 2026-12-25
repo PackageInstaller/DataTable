@@ -22,10 +22,10 @@ public abstract class ProcessAdapter : ClassPoolObj
 
 	public void PrefetchResources()
 	{
-		BattleResourcePlan battleResourcePlan = new BattleResourcePlan(GetType().Name);
-		BindResourcePlan(battleResourcePlan);
-		CollectStaticResources(battleResourcePlan);
-		Singleton<BattleResourceScheduler>.Instance.Prefetch(battleResourcePlan);
+		BattleResourcePlan p = new BattleResourcePlan(GetType().Name);
+		BindResourcePlan(p);
+		CollectStaticResources(p);
+		Singleton<BattleResourceScheduler>.Instance.Prefetch(p);
 	}
 
 	public ProcessClip GetClip()
@@ -40,8 +40,8 @@ public abstract class ProcessAdapter : ClassPoolObj
 			OnPrepareGetClip();
 			if (CheckInit())
 			{
-				ProcessClip processClip = OnGetClip();
-				sequenceProcessClip.Add(processClip);
+				ProcessClip p = OnGetClip();
+				sequenceProcessClip.Add(p);
 				sequenceProcessClip.Add(ExecuteDeadActorProcessClip.Create());
 			}
 		}
@@ -64,21 +64,21 @@ public abstract class ProcessAdapter : ClassPoolObj
 	{
 	}
 
-	internal virtual void BindResourcePlan(BattleResourcePlan _1)
+	internal virtual void BindResourcePlan(BattleResourcePlan p1)
 	{
-		m_resourcePlan = _1;
+		m_resourcePlan = p1;
 	}
 
-	internal virtual void CollectStaticResources(BattleResourcePlan _1)
+	internal virtual void CollectStaticResources(BattleResourcePlan p1)
 	{
-		OnCollectStaticResources(_1);
+		OnCollectStaticResources(p1);
 	}
 
-	protected virtual void OnCollectStaticResources(BattleResourcePlan _1)
+	protected virtual void OnCollectStaticResources(BattleResourcePlan p1)
 	{
 	}
 
-	protected virtual void OnCollectRuntimeResources(BattleResourcePlan _1)
+	protected virtual void OnCollectRuntimeResources(BattleResourcePlan p1)
 	{
 	}
 
@@ -92,28 +92,28 @@ public abstract class ProcessAdapter : ClassPoolObj
 		return null;
 	}
 
-	public ActionProcess GetProcessByTrigerByProcessId(List<ActionProcess> _1, int _1)
+	public ActionProcess GetProcessByTrigerByProcessId(List<ActionProcess> p1, int p2)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (_1.get_Item(i).m_trigerByProcessId == _1)
+			if (p1.get_Item(i).m_trigerByProcessId == p2)
 			{
-				return _1.get_Item(i);
+				return p1.get_Item(i);
 			}
 		}
 		return null;
 	}
 
-	public bool HasParentOf(ProcessType _1)
+	public bool HasParentOf(ProcessType p1)
 	{
-		return GetParentOf(_1) != null;
+		return GetParentOf(p1) != null;
 	}
 
-	public WrapProcessAdapter GetParentOf(ProcessType _1)
+	public WrapProcessAdapter GetParentOf(ProcessType p1)
 	{
 		for (WrapProcessAdapter wrapProcessAdapter = parent; wrapProcessAdapter != null; wrapProcessAdapter = wrapProcessAdapter.parent)
 		{
-			if (wrapProcessAdapter.openType == _1)
+			if (wrapProcessAdapter.openType == p1)
 			{
 				return wrapProcessAdapter;
 			}
@@ -125,27 +125,27 @@ public abstract class ProcessAdapter : ClassPoolObj
 	{
 	}
 
-	protected void SendProcessEnd(ActionProcess _1)
+	protected void SendProcessEnd(ActionProcess p1)
 	{
-		if (_1 is IActionProcessPretend actionProcessPretend)
+		if (p1 is IActionProcessPretend actionProcessPretend)
 		{
-			_1 = actionProcessPretend.real;
+			p1 = actionProcessPretend.real;
 		}
-		battleInstance._0024EWA(_1);
+		battleInstance._0024YWA(p1);
 	}
 
-	protected ProcessClip GetCallbackClip(Action _1)
+	protected ProcessClip GetCallbackClip(Action p1)
 	{
 		CallbackProcessClip callbackProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<CallbackProcessClip>();
-		callbackProcessClip.action = _1;
+		callbackProcessClip.action = p1;
 		return callbackProcessClip;
 	}
 
-	protected bool CheckProcessOwnerId(ActionProcess _1, int _1)
+	protected bool CheckProcessOwnerId(ActionProcess p1, int p2)
 	{
-		if (_1 != null && _1.m_owner != null)
+		if (p1 != null && p1.m_owner != null)
 		{
-			return _1.m_owner._0024AFC() == _1;
+			return p1.m_owner._0024wgC() == p2;
 		}
 		return false;
 	}
@@ -160,16 +160,16 @@ public abstract class ProcessAdapter : ClassPoolObj
 		return processAdapter;
 	}
 
-	public virtual void TransferActionProcessByProcessType(ProcessType _1, List<ActionProcess> _1, bool _1 = false, bool _1 = false)
+	public virtual void TransferActionProcessByProcessType(ProcessType p1, List<ActionProcess> p2, bool p3 = false, bool p4 = false)
 	{
 	}
 
-	public virtual ActionProcess FindActionProcessByProcessType(ProcessType _1)
+	public virtual ActionProcess FindActionProcessByProcessType(ProcessType p1)
 	{
 		return null;
 	}
 
-	public virtual ActionProcess FindActionProcess(ProcessType _1, int _1)
+	public virtual ActionProcess FindActionProcess(ProcessType p1, int p2)
 	{
 		return null;
 	}

@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SimulationGameRecruitActorSuccessUITask(string _1) : UITask(typeof(SimulationGameRecruitActorSuccessUITask).Name)
+public sealed class SimulationGameRecruitActorSuccessUITask(string p1) : UITask(typeof(SimulationGameRecruitActorSuccessUITask).Name)
 {
 	private SimulationGameRecruitActorSuccessUIController m_mainCtrl;
 
@@ -38,11 +38,11 @@ public sealed class SimulationGameRecruitActorSuccessUITask(string _1) : UITask(
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SimulationGameRecruitActorSuccessUITask StartUITask(UIIntent _1, int _1)
+	public static SimulationGameRecruitActorSuccessUITask StartUITask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "SimulationGameRecruitActorSuccessUITask");
-		uIIntentReturnable.SetParam("ActorId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is SimulationGameRecruitActorSuccessUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "SimulationGameRecruitActorSuccessUITask");
+		uIIntentReturnable.SetParam("ActorId", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is SimulationGameRecruitActorSuccessUITask result))
 		{
 			Debug.LogError("start SimulationGameRecruitActorSuccessUITask error! ");
 			return null;
@@ -50,9 +50,9 @@ public sealed class SimulationGameRecruitActorSuccessUITask(string _1) : UITask(
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -65,9 +65,9 @@ public sealed class SimulationGameRecruitActorSuccessUITask(string _1) : UITask(
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -118,7 +118,7 @@ public sealed class SimulationGameRecruitActorSuccessUITask(string _1) : UITask(
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: true), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
 				m_mainCtrl.PlaySound();
 			});
@@ -143,13 +143,13 @@ public sealed class SimulationGameRecruitActorSuccessUITask(string _1) : UITask(
 	{
 		ReturnPrevUITask();
 		AudioPlayUtility.StopAudio(AudioType.NpcSpeech);
-		PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnCloseBtnCb(UIControllerBase _1)
+	private void OnCloseBtnCb(UIControllerBase p1)
 	{
 		OnCloseCb();
 	}

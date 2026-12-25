@@ -27,18 +27,18 @@ public class FlopGameMissionHighlightTabBar : UIControllerBase
 		base.Clear();
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
-	public void SetRedPointActive(bool _1)
+	public void SetRedPointActive(bool p1)
 	{
-		m_redPoint.SetActiveSafely(_1);
+		m_redPoint.SetActiveSafely(p1);
 	}
 
-	public void SetBtnClick(Action<UIControllerBase> _1)
+	public void SetBtnClick(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btn", _1);
+		SetButtonClickListener("m_btn", p1);
 	}
 }

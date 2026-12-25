@@ -45,21 +45,21 @@ public class BattleSceneActor : SceneActorBase
 		AnimatorMove(AnimCtrl, gameObject);
 	}
 
-	protected void AnimatorMove(AnimController _1, GameObject _1)
+	protected void AnimatorMove(AnimController p1, GameObject p2)
 	{
-		if (!(_1 == null) && _1 != null && _1.rootMotionEnabled)
+		if (!(p2 == null) && p1 != null && p1.rootMotionEnabled)
 		{
-			Vector3 rootMotionDeltaPos = _1.rootMotionDeltaPos;
+			Vector3 rootMotionDeltaPos = p1.rootMotionDeltaPos;
 			if (!((double)rootMotionDeltaPos.magnitude <= 1E-05))
 			{
-				float rootMotionRatioXZ = _1.rootMotionRatioXZ;
+				float rootMotionRatioXZ = p1.rootMotionRatioXZ;
 				rootMotionRatioXZ = (((double)Mathf.Abs(rootMotionRatioXZ) > 0.0001) ? rootMotionRatioXZ : 0f);
-				float rootMotionRatioY = _1.rootMotionRatioY;
+				float rootMotionRatioY = p1.rootMotionRatioY;
 				rootMotionRatioY = (((double)Mathf.Abs(rootMotionRatioY) > 0.0001) ? rootMotionRatioY : 0f);
-				Vector3 physicsGroundPosition = SceneUtility.GetPhysicsGroundPosition(_1.transform.position);
-				Vector3 vector = new Vector3(rootMotionDeltaPos.x * rootMotionRatioXZ / _1.transform.localScale.x, rootMotionDeltaPos.y * rootMotionRatioY / _1.transform.localScale.y, rootMotionDeltaPos.z * rootMotionRatioXZ / _1.transform.localScale.z);
-				_1.transform.position = physicsGroundPosition + vector;
-				_1.transform.rotation = _1.rootMotionTargetRotation;
+				Vector3 physicsGroundPosition = SceneUtility.GetPhysicsGroundPosition(p2.transform.position);
+				Vector3 vector = new Vector3(rootMotionDeltaPos.x * rootMotionRatioXZ / p2.transform.localScale.x, rootMotionDeltaPos.y * rootMotionRatioY / p2.transform.localScale.y, rootMotionDeltaPos.z * rootMotionRatioXZ / p2.transform.localScale.z);
+				p2.transform.position = physicsGroundPosition + vector;
+				p2.transform.rotation = p1.rootMotionTargetRotation;
 			}
 		}
 	}
@@ -70,9 +70,9 @@ public class BattleSceneActor : SceneActorBase
 		m_morphEventHandler.Tick(Time.deltaTime);
 	}
 
-	public override void Initialize(BattleActorInfo _1, bool _1 = true)
+	public override void Initialize(BattleActorInfo p1, bool p2 = true)
 	{
-		base.Initialize(_1, _1);
+		base.Initialize(p1, p2);
 		InitInventoryContainer();
 		InitActorDivineWeapon();
 		PostInitBattleSceneActor();
@@ -98,14 +98,14 @@ public class BattleSceneActor : SceneActorBase
 		}
 		foreach (Transform item2 in m_divineWeaponEffect)
 		{
-			Singleton<ParticleManager>.Instance._0024COb(item2);
+			Singleton<ParticleManager>.Instance._0024Ipb(item2);
 		}
 		m_divineWeaponEffect = null;
 	}
 
-	public void SetMorphEventQueue(string _1)
+	public void SetMorphEventQueue(string p1)
 	{
-		m_morphEventHandler.Set(_1);
+		m_morphEventHandler.Set(p1);
 	}
 
 	public void HandleMorphEventQueue()
@@ -118,11 +118,11 @@ public class BattleSceneActor : SceneActorBase
 		m_morphEventHandler.HandleToEndImmediately();
 	}
 
-	public void PlayMorphAnimation(string _1, float _1)
+	public void PlayMorphAnimation(string p1, float p2)
 	{
 		if (!(MorphAnimator == null))
 		{
-			MorphAnimator.Play(_1, _1);
+			MorphAnimator.Play(p1, p2);
 		}
 	}
 
@@ -134,11 +134,11 @@ public class BattleSceneActor : SceneActorBase
 		}
 	}
 
-	public void StartTalkMorphAnimation(bool _1, bool _1)
+	public void StartTalkMorphAnimation(bool p1, bool p2)
 	{
 		if (!(m_mouthCtrl == null))
 		{
-			m_mouthCtrl.StartTalk(_1, _1);
+			m_mouthCtrl.StartTalk(p1, p2);
 		}
 	}
 
@@ -150,58 +150,58 @@ public class BattleSceneActor : SceneActorBase
 		}
 	}
 
-	public void Move(Vector3 _1, float _1)
+	public void Move(Vector3 p1, float p2)
 	{
 		DOTween.To(() => transform.position, (Vector3 vector) =>
 		{
 			transform.position = new Vector3(vector.x, transform.position.y, vector.z);
-		}, transform.position + _1, _1);
+		}, transform.position + p1, p2);
 	}
 
-	public override void ShowOrHideActor(bool _1, bool _1 = false)
+	public override void ShowOrHideActor(bool p1, bool p2 = false)
 	{
 		if (SceneActorMaterialHandle.IsGray)
 		{
-			bool isGray = BattleActorInfo._0024jTb();
+			bool isGray = BattleActorInfo._0024Qub();
 			SceneActorMaterialHandle.IsGray = isGray;
 		}
-		else if (_1)
+		else if (p1)
 		{
-			SceneActorMaterialHandle.Transparent = (_1 ? SceneActorMaterialHandle.TransparentStruct.ImmediatelyShow : SceneActorMaterialHandle.TransparentStruct.GraduallyShow);
+			SceneActorMaterialHandle.Transparent = (p2 ? SceneActorMaterialHandle.TransparentStruct.ImmediatelyShow : SceneActorMaterialHandle.TransparentStruct.GraduallyShow);
 		}
 		else
 		{
-			SceneActorMaterialHandle.Transparent = (_1 ? SceneActorMaterialHandle.TransparentStruct.ImmediatelyHide : SceneActorMaterialHandle.TransparentStruct.GraduallyHide);
+			SceneActorMaterialHandle.Transparent = (p2 ? SceneActorMaterialHandle.TransparentStruct.ImmediatelyHide : SceneActorMaterialHandle.TransparentStruct.GraduallyHide);
 		}
 	}
 
-	public void ShowOrHideActorInCombatImmediately(bool _1)
+	public void ShowOrHideActorInCombatImmediately(bool p1)
 	{
-		SceneActorMaterialHandle.Transparent = (_1 ? SceneActorMaterialHandle.TransparentStruct.ImmediatelyForceShowInCombat : SceneActorMaterialHandle.TransparentStruct.ImmediatelyForceHideInCombat);
+		SceneActorMaterialHandle.Transparent = (p1 ? SceneActorMaterialHandle.TransparentStruct.ImmediatelyForceShowInCombat : SceneActorMaterialHandle.TransparentStruct.ImmediatelyForceHideInCombat);
 	}
 
-	public override void ShowOrHideActorEffect(bool _1)
+	public override void ShowOrHideActorEffect(bool p1)
 	{
 		foreach (KeyValuePair<int, long> item in m_bufDict)
 		{
-			Singleton<BattleSceneEffectManager>.Instance.ShowOrHideEffect(item.Value, _1);
+			Singleton<BattleSceneEffectManager>.Instance.ShowOrHideEffect(item.Value, p1);
 		}
 	}
 
-	public override void AttachBuf(int _1, int _1 = 0)
+	public override void AttachBuf(int p1, int p2 = 0)
 	{
 		if (IsDead)
 		{
 			return;
 		}
-		Buf buf = BattleActorInfo._0024bTb(_1);
+		Buf buf = BattleActorInfo._0024Iub(p1);
 		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(buf.BufId);
 		if (configDataActorBufInfo == null)
 		{
 			Debug.LogErrorFormat("Missing BufId {0}", buf.BufId);
 			return;
 		}
-		if (!BattleLocalManager.Instance.needSkipPerform && BattleHelper._0024qUb(ActorId))
+		if (!BattleLocalManager.Instance.needSkipPerform && BattleHelper._0024Xvb(ActorId))
 		{
 			if (configDataActorBufInfo.AddEffect != 0)
 			{
@@ -210,7 +210,7 @@ public class BattleSceneActor : SceneActorBase
 					EfxId = configDataActorBufInfo.AddEffect,
 					ActorId = ActorId,
 					Offset = Vector3.zero,
-					OwnerActorId = _1
+					OwnerActorId = p2
 				});
 			}
 			if (!string.IsNullOrEmpty(configDataActorBufInfo.AddSound))
@@ -234,7 +234,7 @@ public class BattleSceneActor : SceneActorBase
 					Offset = Vector3.zero,
 					AddActorContainer = true,
 					MapType = mapType,
-					OwnerActorId = _1
+					OwnerActorId = p2
 				});
 				m_bufDict.Add(buf.BufInstanceId, value);
 			}
@@ -261,7 +261,7 @@ public class BattleSceneActor : SceneActorBase
 					Offset = Vector3.zero,
 					AddActorContainer = true,
 					MapType = mapType2,
-					OwnerActorId = _1
+					OwnerActorId = p2
 				});
 				m_bufDict.Add(buf.BufInstanceId, value2);
 			}
@@ -337,29 +337,58 @@ public class BattleSceneActor : SceneActorBase
 		}
 	}
 
-	public override void DetachBuf(int _1, int _1)
+	public override void DetachBuf(int p1, int p2)
 	{
-		if (m_bufDict.ContainsKey(_1))
+		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p2);
+		Vector3? vector = null;
+		Quaternion rotation = Quaternion.identity;
+		if (m_bufDict.ContainsKey(p1))
 		{
-			Singleton<BattleSceneEffectManager>.Instance.RemoveEffect(m_bufDict.get_Item(_1));
-			m_bufDict.Remove(_1);
+			if (configDataActorBufInfo != null && configDataActorBufInfo.FuncType == BufFuncType.BufFuncType_CreateAreaBySelfLocation && configDataActorBufInfo.LoopEffect != 0 && configDataActorBufInfo.RemoveEffect != 0)
+			{
+				ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(configDataActorBufInfo.LoopEffect);
+				ConfigDataCharacterEffectInfo configDataCharacterEffectInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(configDataActorBufInfo.RemoveEffect);
+				if (configDataCharacterEffectInfo != null && configDataCharacterEffectInfo2 != null && !configDataCharacterEffectInfo.IsFollow && !configDataCharacterEffectInfo2.IsFollow)
+				{
+					Transform effect = Singleton<BattleSceneEffectManager>.Instance.GetEffect(m_bufDict.get_Item(p1));
+					if (effect != null)
+					{
+						vector = effect.position;
+						rotation = effect.rotation;
+					}
+				}
+			}
+			Singleton<BattleSceneEffectManager>.Instance.RemoveEffect(m_bufDict.get_Item(p1));
+			m_bufDict.Remove(p1);
 		}
-		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1);
 		if (configDataActorBufInfo == null)
 		{
-			Debug.LogErrorFormat("Missing BufId {0}", _1);
+			Debug.LogErrorFormat("Missing BufId {0}", p2);
 		}
-		else if (!BattleLocalManager.Instance.needSkipPerform)
+		else
 		{
+			if (BattleLocalManager.Instance.needSkipPerform)
+			{
+				return;
+			}
 			if (configDataActorBufInfo.RemoveEffect != 0)
 			{
-				Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
+				long p3 = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 				{
 					EfxId = configDataActorBufInfo.RemoveEffect,
 					ActorId = ActorId,
 					Offset = Vector3.zero,
 					AddActorContainer = true
 				});
+				if (vector.HasValue)
+				{
+					Transform effect2 = Singleton<BattleSceneEffectManager>.Instance.GetEffect(p3);
+					if (effect2 != null)
+					{
+						effect2.position = vector.Value;
+						effect2.rotation = rotation;
+					}
+				}
 			}
 			if (!string.IsNullOrEmpty(configDataActorBufInfo.RemoveSound))
 			{
@@ -368,13 +397,13 @@ public class BattleSceneActor : SceneActorBase
 		}
 	}
 
-	public override void UpdateActorBufLevel(int _1)
+	public override void UpdateActorBufLevel(int p1)
 	{
 		if (IsDead)
 		{
 			return;
 		}
-		Buf buf = BattleActorInfo.Bufs.Find((Buf buf2) => buf2.BufInstanceId == _1);
+		Buf buf = BattleActorInfo.Bufs.Find((Buf buf2) => buf2.BufInstanceId == p1);
 		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(buf.BufId);
 		if (configDataActorBufInfo == null)
 		{
@@ -388,8 +417,8 @@ public class BattleSceneActor : SceneActorBase
 			}
 			if (m_bufDict.ContainsKey(buf.BufInstanceId))
 			{
-				Singleton<BattleSceneEffectManager>.Instance.RemoveEffect(m_bufDict.get_Item(_1));
-				m_bufDict.Remove(_1);
+				Singleton<BattleSceneEffectManager>.Instance.RemoveEffect(m_bufDict.get_Item(p1));
+				m_bufDict.Remove(p1);
 			}
 			int num = buf.Level - 1;
 			if (num >= 0)
@@ -426,28 +455,28 @@ public class BattleSceneActor : SceneActorBase
 		return false;
 	}
 
-	public void FocuGrid(Grid2D? _1)
+	public void FocuGrid(Grid2D? p1)
 	{
-		m_lockActorLookAtGrid = _1;
+		m_lockActorLookAtGrid = p1;
 	}
 
 	public void TryUpdateActorBuffState()
 	{
 		IsStun = IsActorStun();
-		IsGuardIdle = BattleActorInfo._0024ITb();
+		IsGuardIdle = BattleActorInfo._0024qub();
 		UpdateStunState();
 		UpdateGuardAttackState();
 		UpdateStoneState();
 	}
 
-	public void TryUpdateActorBuffState(ActorBufBase _1)
+	public void TryUpdateActorBuffState(ActorBufBase p1)
 	{
-		if (_1._0024Ul(FightLogicFlag.FightLogicFlag_Stun) || _1._0024Ul(FightLogicFlag.FightLogicFlag_JinBi))
+		if (p1._0024Ul(FightLogicFlag.FightLogicFlag_Stun) || p1._0024Ul(FightLogicFlag.FightLogicFlag_JinBi))
 		{
 			IsStun = true;
 			UpdateStunState();
 		}
-		if ((_1._0024VK() == BufFuncType.BufFuncType_CanGuardAttack || _1._0024VK() == BufFuncType.BufFuncType_PassiveGuardAttack) && !_1._0024Nl())
+		if ((p1._0024VK() == BufFuncType.BufFuncType_CanGuardAttack || p1._0024VK() == BufFuncType.BufFuncType_PassiveGuardAttack) && !p1._0024Nl())
 		{
 			IsGuardIdle = true;
 			UpdateGuardAttackState();
@@ -455,17 +484,17 @@ public class BattleSceneActor : SceneActorBase
 		UpdateStoneState();
 	}
 
-	public void ShowOrHideBuffEffect(int _1, bool _1)
+	public void ShowOrHideBuffEffect(int p1, bool p2)
 	{
-		if (m_bufDict.TryGetValue(_1, out var value))
+		if (m_bufDict.TryGetValue(p1, out var value))
 		{
-			Singleton<BattleSceneEffectManager>.Instance.ShowOrHideEffect(value, _1);
+			Singleton<BattleSceneEffectManager>.Instance.ShowOrHideEffect(value, p2);
 		}
 	}
 
-	public void TryUpdateBuffLoopEffect(List<int> _1)
+	public void TryUpdateBuffLoopEffect(List<int> p1)
 	{
-		m_disableBufInstanceIdList = _1;
+		m_disableBufInstanceIdList = p1;
 		if (BattleActorInfo.Bufs == null)
 		{
 			return;
@@ -477,7 +506,7 @@ public class BattleSceneActor : SceneActorBase
 			{
 				continue;
 			}
-			if (_1 != null && _1.Contains(buf.BufInstanceId))
+			if (p1 != null && p1.Contains(buf.BufInstanceId))
 			{
 				if (m_bufDict.ContainsKey(buf.BufInstanceId))
 				{
@@ -485,14 +514,18 @@ public class BattleSceneActor : SceneActorBase
 					m_bufDict.Remove(buf.BufInstanceId);
 				}
 			}
-			else if (!m_bufDict.ContainsKey(buf.BufInstanceId))
+			else
 			{
+				if (m_bufDict.ContainsKey(buf.BufInstanceId))
+				{
+					continue;
+				}
 				MapType mapType = MapType.E_MAIN;
 				if (configDataActorBufInfo.DisplayEffectInShow)
 				{
 					mapType = MapType.E_MAX;
 				}
-				long value = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
+				long num = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 				{
 					EfxId = configDataActorBufInfo.LoopEffect,
 					ActorId = ActorId,
@@ -500,14 +533,23 @@ public class BattleSceneActor : SceneActorBase
 					AddActorContainer = true,
 					MapType = mapType
 				});
-				m_bufDict.Add(buf.BufInstanceId, value);
+				Transform effect = Singleton<BattleSceneEffectManager>.Instance.GetEffect(num);
+				if (effect != null)
+				{
+					BattleSceneUnitMaterialSet component = effect.GetComponent<BattleSceneUnitMaterialSet>();
+					if (component != null)
+					{
+						component.SetMaterialByCamp(TeamUtility.IsHostCamp(ActorId));
+					}
+				}
+				m_bufDict.Add(buf.BufInstanceId, num);
 			}
 		}
 	}
 
 	private bool IsActorStun()
 	{
-		foreach (ActorBufBase item in BattleActorInfo._0024GTb())
+		foreach (ActorBufBase item in BattleActorInfo._0024oub())
 		{
 			if (m_disableBufInstanceIdList == null || !m_disableBufInstanceIdList.Contains(item._0024WK()))
 			{
@@ -519,7 +561,7 @@ public class BattleSceneActor : SceneActorBase
 
 	private void UpdateStunState()
 	{
-		if (BattleActorInfo._0024jTb())
+		if (BattleActorInfo._0024Qub())
 		{
 			return;
 		}
@@ -538,7 +580,7 @@ public class BattleSceneActor : SceneActorBase
 
 	private void UpdateGuardAttackState()
 	{
-		if (!BattleActorInfo._0024jTb())
+		if (!BattleActorInfo._0024Qub())
 		{
 			if (IsGuardIdle && AnimCtrl.CanReplaceClip("NormalIdle", "GuardIdle"))
 			{
@@ -553,7 +595,7 @@ public class BattleSceneActor : SceneActorBase
 
 	public void UpdateStoneState()
 	{
-		if (BattleActorInfo._0024jTb())
+		if (BattleActorInfo._0024Qub())
 		{
 			AnimCtrl.SetSpeed(EActorAnimSpeedPriority.Stone, 0f);
 			SceneActorMaterialHandle.IsStone = true;
@@ -595,7 +637,7 @@ public class BattleSceneActor : SceneActorBase
 
 	protected void InitActorDivineWeapon()
 	{
-		if (BattleActorInfo._0024XTb() <= 0 && !CharacterShowInfo.DivineWeaponEffectEnable)
+		if (BattleActorInfo._0024fUb() <= 0 && !CharacterShowInfo.DivineWeaponEffectEnable)
 		{
 			return;
 		}
@@ -607,7 +649,7 @@ public class BattleSceneActor : SceneActorBase
 		{
 			foreach (Transform item in m_divineWeaponEffect)
 			{
-				Singleton<ParticleManager>.Instance._0024COb(item);
+				Singleton<ParticleManager>.Instance._0024Ipb(item);
 			}
 			m_divineWeaponEffect.Clear();
 		}
@@ -617,28 +659,28 @@ public class BattleSceneActor : SceneActorBase
 		}
 		foreach (int divineWeaponEffect in CharacterShowInfo.DivineWeaponEffectList)
 		{
-			EfxOptions efxOptions = new EfxOptions
+			EfxOptions p = new EfxOptions
 			{
 				EfxId = divineWeaponEffect,
 				ActorId = ActorId,
 				Offset = Vector3.zero,
 				AddActorContainer = true
 			};
-			m_divineWeaponEffect.Add(Singleton<ParticleManager>.Instance._0024yob(efxOptions));
+			m_divineWeaponEffect.Add(Singleton<ParticleManager>.Instance._0024epb(p));
 		}
 	}
 
-	public void PlayDeathSound(string _1)
+	public void PlayDeathSound(string p1)
 	{
-		AudioPlayUtility.PlaySoundIndependently(_1);
+		AudioPlayUtility.PlaySoundIndependently(p1);
 	}
 
-	public void PlayQingGongEfx(int _1)
+	public void PlayQingGongEfx(int p1)
 	{
 		DramaSequence dramaSequence = new DramaSequence();
 		if (dramaSequence.CreateDrama(DramaBase.E_DramaType.E_PlayEfx) is DramaPlayEfx dramaPlayEfx)
 		{
-			dramaPlayEfx.Set("efxId", _1);
+			dramaPlayEfx.Set("efxId", p1);
 			dramaPlayEfx.AddActorId(ActorId);
 			dramaPlayEfx.ParseData();
 		}
@@ -647,28 +689,28 @@ public class BattleSceneActor : SceneActorBase
 		dramaTimeline.Start();
 	}
 
-	public void AddDramaKey(int _1)
+	public void AddDramaKey(int p1)
 	{
 	}
 
-	public void PlaySound(AnimationEvent _1)
+	public void PlaySound(AnimationEvent p1)
 	{
 		m_switchList.Clear();
 		m_switchList.Add(AudioPlayUtility.GetAudioState4ActorSign(BattleActorInfo.ActorSign));
-		AudioPlayUtility.Play3DSound(_1.stringParameter, soundRoot, m_switchList);
+		AudioPlayUtility.Play3DSound(p1.stringParameter, soundRoot, m_switchList);
 	}
 
-	public void PlayStepSound(AnimationEvent _1)
+	public void PlayStepSound(AnimationEvent p1)
 	{
 		if (!AnimCtrl.IsInTransition(0))
 		{
 			BattleGridInfo gridInfo = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetGridInfo(BattleActorInfo.RawLocation.m_x, BattleActorInfo.RawLocation.m_y);
 			m_switchList.Clear();
-			m_switchList.Add(AudioPlayUtility.GetAudioState4ActorAction(_1.intParameter));
+			m_switchList.Add(AudioPlayUtility.GetAudioState4ActorAction(p1.intParameter));
 			m_switchList.Add(AudioPlayUtility.GetAudioState4ActorBody(BattleActorInfo.CharacterShowInfo.BodyType));
 			m_switchList.Add(AudioPlayUtility.GetAudioState4ActorFoot(BattleActorInfo.CharacterShowInfo.FootType));
 			m_switchList.Add(AudioPlayUtility.GetAudioState4GridType(gridInfo.GridType));
-			AudioPlayUtility.Play3DSound(_1.stringParameter, soundRoot, m_switchList);
+			AudioPlayUtility.Play3DSound(p1.stringParameter, soundRoot, m_switchList);
 		}
 	}
 }

@@ -5,26 +5,26 @@ namespace BlackJack.ProjectU.Common;
 public class LogicEventCooperateAttack : LogicEvent
 {
 	[CompilerGenerated]
-	private BattleActorChar _0024MK;
+	private BattleActorChar _0024nK;
 
 	public BattleActorChar Actor
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024MK;
+			return _0024nK;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024MK = value;
+			_0024nK = value;
 		}
 	}
 
-	public LogicEventCooperateAttack(BattleActorChar _1)
+	public LogicEventCooperateAttack(BattleActorChar p1)
 	{
 		m_eventCategory = LogicEventCategory.LogicEventCategory_SkillAndBattle;
 		m_eventId = LogicEventIDDefine.LogicEventIDDefine_CooperateAttack;
-		Actor = _1;
+		Actor = p1;
 	}
 }

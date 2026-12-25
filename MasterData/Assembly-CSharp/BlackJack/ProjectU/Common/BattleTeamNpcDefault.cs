@@ -4,10 +4,10 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleTeamNpcDefault : BattleTeamBase
 {
-	public BattleTeamNpcDefault(int _1, BattleTeamType _1, TeamAIType _1, IBattleTeamEnv _1)
-		: base(_1, _1, _1)
+	public BattleTeamNpcDefault(int p1, BattleTeamType p2, TeamAIType p3, IBattleTeamEnv p4)
+		: base(p1, p2, p4)
 	{
-		m_teamAIType = _1;
-		_0024OHA(ControllerId.ControllerId_AI);
+		m_teamAIType = p3;
+		_0024diA(ControllerId.ControllerId_AI);
 	}
 }

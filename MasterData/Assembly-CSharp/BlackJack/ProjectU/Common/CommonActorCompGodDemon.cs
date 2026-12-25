@@ -7,52 +7,52 @@ namespace BlackJack.ProjectU.Common;
 
 public class CommonActorCompGodDemon : CommonActorCompBase, ICommonActorCompGodDemon, ICommonActorComp, ICommonActorGodDemon
 {
-	private ICommonActorGodDemonDataContainer _0024NJ;
+	private ICommonActorGodDemonDataContainer _0024oJ;
 
-	private ICommonActorCompBasic _0024oJ;
+	private ICommonActorCompBasic _0024OJ;
 
 	[CompilerGenerated]
-	private ConfigDataCharacterBaseGodDemonInfo _0024OJ;
+	private ConfigDataCharacterBaseGodDemonInfo _0024pJ;
 
 	private ConfigDataCharacterBaseGodDemonInfo _0024a
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024OJ;
+			return _0024pJ;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OJ = value;
+			_0024pJ = value;
 		}
 	}
 
-	public CommonActorCompGodDemon(ICommonActorCompOwner _1, ICommonActorGodDemonDataContainer _1)
-		: base(_1)
+	public CommonActorCompGodDemon(ICommonActorCompOwner p1, ICommonActorGodDemonDataContainer p2)
+		: base(p1)
 	{
-		_0024NJ = _1;
+		_0024oJ = p2;
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		base._0024dnC();
-		_0024oJ = m_owner._0024SGd();
+		base._0024BoC();
+		_0024OJ = m_owner._0024UHd();
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024UiC()
+	public bool _0024QjC()
 	{
-		ActorSign actorSign = _0024oJ._0024cFC();
+		ActorSign actorSign = _0024OJ._0024XgC();
 		if (actorSign != ActorSign.ActorSign_God)
 		{
 			return actorSign == ActorSign.ActorSign_Demon;
@@ -60,107 +60,107 @@ public class CommonActorCompGodDemon : CommonActorCompBase, ICommonActorCompGodD
 		return true;
 	}
 
-	public CharInstanceGodDemonRefInfo _0024GoC()
+	public CharInstanceGodDemonRefInfo _0024fpC()
 	{
-		return _0024NJ._0024KRC();
+		return _0024oJ._0024jSC();
 	}
 
-	public ConfigDataCharacterBaseGodDemonInfo _0024viC()
+	public ConfigDataCharacterBaseGodDemonInfo _0024rjC()
 	{
-		if (!_0024UiC())
+		if (!_0024QjC())
 		{
 			return null;
 		}
 		if (_0024a == null)
 		{
-			_0024a = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)_0024oJ._0024cFC());
+			_0024a = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)_0024OJ._0024XgC());
 		}
 		return _0024a;
 	}
 
-	public bool _0024ViC(bool _1, int _1, out int _1)
+	public bool _0024RjC(bool p1, int p2, out int p3)
 	{
-		_1 = 0;
-		if (!_0024UiC())
+		p3 = 0;
+		if (!_0024QjC())
 		{
-			_1 = 15151;
+			p3 = 15151;
 			return false;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024viC();
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024rjC();
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
-			_1 = -111;
+			p3 = -111;
 			return false;
 		}
 		RepeatedField<int> repeatedField = configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds;
-		if (_1)
+		if (p1)
 		{
 			repeatedField = configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds;
 		}
-		if (!repeatedField.Contains(_1))
+		if (!repeatedField.Contains(p2))
 		{
-			_1 = 15152;
+			p3 = 15152;
 			return false;
 		}
-		ConfigDataCharGodDemonLinkSlotInfo configDataCharGodDemonLinkSlotInfo = ConfigDataLoader.Instance.GetConfigDataCharGodDemonLinkSlotInfo(_1);
+		ConfigDataCharGodDemonLinkSlotInfo configDataCharGodDemonLinkSlotInfo = ConfigDataLoader.Instance.GetConfigDataCharGodDemonLinkSlotInfo(p2);
 		if (configDataCharGodDemonLinkSlotInfo == null)
 		{
-			_1 = -111;
+			p3 = -111;
 			return false;
 		}
-		if (_0024oJ._0024BFC() < configDataCharGodDemonLinkSlotInfo.UnLockStar)
+		if (_0024OJ._0024xgC() < configDataCharGodDemonLinkSlotInfo.UnLockStar)
 		{
-			_1 = 15153;
+			p3 = 15153;
 			return false;
 		}
 		return true;
 	}
 
-	public int _0024wiC(bool _1, int _1)
+	public int _0024sjC(bool p1, int p2)
 	{
-		if (!_0024UiC())
+		if (!_0024QjC())
 		{
 			return 0;
 		}
-		return _0024NJ._0024lRC(_1, _1);
+		return _0024oJ._0024JSC(p1, p2);
 	}
 
-	public int _0024WiC(bool _1, int _1)
+	public int _0024SjC(bool p1, int p2)
 	{
-		if (!_0024UiC())
+		if (!_0024QjC())
 		{
 			return 0;
 		}
-		int num = _0024NJ._0024LRC(_1, _1);
-		return ConfigDataLoader.Instance.GetConfigDataGodDemonLinkSlotRatioInfo(num)?.Ratio ?? 0;
+		int p3 = _0024oJ._0024kSC(p1, p2);
+		return ConfigDataLoader.Instance.GetConfigDataGodDemonLinkSlotRatioInfo(p3)?.Ratio ?? 0;
 	}
 
-	public Dictionary<ActorSign, int> _0024hoC(bool _1, List<int> _1)
+	public Dictionary<ActorSign, int> _0024FpC(bool p1, List<int> p2)
 	{
 		Dictionary<ActorSign, int> dictionary = new Dictionary<ActorSign, int>(EqualityComparer.s_actorSignComparer);
-		if (!_0024UiC())
+		if (!_0024QjC())
 		{
 			return dictionary;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024viC();
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024rjC();
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
 			return dictionary;
 		}
 		RepeatedField<int> repeatedField = configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds;
-		if (_1)
+		if (p1)
 		{
 			repeatedField = configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds;
 		}
 		foreach (int item in repeatedField)
 		{
-			int num = _0024NJ._0024LRC(_1, item);
-			int num2 = _0024NJ._0024lRC(_1, item);
+			int num = _0024oJ._0024kSC(p1, item);
+			int num2 = _0024oJ._0024JSC(p1, item);
 			if (num != 0 && num2 != 0)
 			{
 				ConfigDataGodDemonLinkSlotRatioInfo configDataGodDemonLinkSlotRatioInfo = ConfigDataLoader.Instance.GetConfigDataGodDemonLinkSlotRatioInfo(num);
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num2);
-				if (configDataGodDemonLinkSlotRatioInfo != null && configDataCharacterInfo != null && (_1 == null || !_1.Contains(num2)))
+				if (configDataGodDemonLinkSlotRatioInfo != null && configDataCharacterInfo != null && (p2 == null || !p2.Contains(num2)))
 				{
 					int value = 0;
 					dictionary.TryGetValue(configDataCharacterInfo.ActorSign, out value);
@@ -172,32 +172,32 @@ public class CommonActorCompGodDemon : CommonActorCompBase, ICommonActorCompGodD
 		return dictionary;
 	}
 
-	public bool _0024xiC(bool _1, out ActorSign _1)
+	public bool _0024tjC(bool p1, out ActorSign p2)
 	{
-		_1 = ActorSign.ActorSign_Fire;
-		if (!_0024UiC())
+		p2 = ActorSign.ActorSign_Fire;
+		if (!_0024QjC())
 		{
 			return false;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024viC();
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024rjC();
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
 			return false;
 		}
 		RepeatedField<int> repeatedField = configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds;
-		if (_1)
+		if (p1)
 		{
 			repeatedField = configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds;
 		}
 		foreach (int item in repeatedField)
 		{
-			int num = _0024NJ._0024lRC(_1, item);
+			int num = _0024oJ._0024JSC(p1, item);
 			if (num > 0)
 			{
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
 				if (configDataCharacterInfo != null)
 				{
-					_1 = configDataCharacterInfo.ActorSign;
+					p2 = configDataCharacterInfo.ActorSign;
 					return true;
 				}
 			}
@@ -205,27 +205,27 @@ public class CommonActorCompGodDemon : CommonActorCompBase, ICommonActorCompGodD
 		return false;
 	}
 
-	public int _0024XiC(bool _1, List<int> _1 = null)
+	public int _0024TjC(bool p1, List<int> p2 = null)
 	{
-		if (!_0024UiC())
+		if (!_0024QjC())
 		{
 			return 0;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024viC();
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024rjC();
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
 			return 0;
 		}
 		List<int> list = configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds;
-		if (_1)
+		if (p1)
 		{
 			list = configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds;
 		}
 		int num = 0;
 		foreach (int item in list)
 		{
-			int num2 = _0024NJ._0024lRC(_1, item);
-			if (num2 > 0 && (_1 == null || !_1.Contains(num2)))
+			int num2 = _0024oJ._0024JSC(p1, item);
+			if (num2 > 0 && (p2 == null || !p2.Contains(num2)))
 			{
 				num++;
 			}
@@ -233,41 +233,41 @@ public class CommonActorCompGodDemon : CommonActorCompBase, ICommonActorCompGodD
 		return num;
 	}
 
-	public bool _0024HoC(bool _1, List<int> _1, out int _1)
+	public bool _0024gpC(bool p1, List<int> p2, out int p3)
 	{
-		_1 = 0;
-		if (!_0024UiC())
+		p3 = 0;
+		if (!_0024QjC())
 		{
 			return false;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024viC();
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024rjC();
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
 			return false;
 		}
 		List<int> list = configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds;
-		if (_1)
+		if (p1)
 		{
 			list = configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds;
 		}
 		foreach (int item in list)
 		{
-			int num = _0024NJ._0024lRC(_1, item);
+			int num = _0024oJ._0024JSC(p1, item);
 			if (num <= 0)
 			{
 				return false;
 			}
-			if (_1 != null && _1.Contains(num))
+			if (p2 != null && p2.Contains(num))
 			{
 				return false;
 			}
 		}
-		if (!_0024xiC(_1, out var _2))
+		if (!_0024tjC(p1, out var p4))
 		{
 			return false;
 		}
 		List<LinkExtInfo> list2 = configDataCharacterBaseGodDemonInfo.DefendLinkExtRatioes;
-		if (_1)
+		if (p1)
 		{
 			list2 = configDataCharacterBaseGodDemonInfo.AttackLinkExtRatioes;
 		}
@@ -277,116 +277,116 @@ public class CommonActorCompGodDemon : CommonActorCompBase, ICommonActorCompGodD
 		}
 		foreach (LinkExtInfo item2 in list2)
 		{
-			if (item2.Sign == _2)
+			if (item2.Sign == p4)
 			{
-				_1 = item2.Ratio;
+				p3 = item2.Ratio;
 				return true;
 			}
 		}
 		return false;
 	}
 
-	public int _0024yiC(bool _1, List<int> _1, ActorSign _1)
+	public int _0024ujC(bool p1, List<int> p2, ActorSign p3)
 	{
-		if (!_0024UiC())
+		if (!_0024QjC())
 		{
 			return 0;
 		}
-		if (!_0024xiC(_1, out var _2))
+		if (!_0024tjC(p1, out var p4))
 		{
 			return 0;
 		}
-		if (ActorSignMultHelper.GetActorSignRestraint(_2, _1) <= 0)
+		if (ActorSignMultHelper.GetActorSignRestraint(p4, p3) <= 0)
 		{
 			return 0;
 		}
 		int num = 0;
-		foreach (KeyValuePair<ActorSign, int> item in _0024hoC(_1, _1))
+		foreach (KeyValuePair<ActorSign, int> item in _0024FpC(p1, p2))
 		{
 			num += item.Value;
 		}
-		if (num > 0 && _0024HoC(_1, _1, out var _3))
+		if (num > 0 && _0024gpC(p1, p2, out var p5))
 		{
-			num += _3;
+			num += p5;
 		}
 		return num;
 	}
 
-	public bool _0024aIC(bool _1, int _1, int _1, int _1, out int _1)
+	public bool _0024wjC(bool p1, int p2, int p3, int p4, out int p5)
 	{
-		if (!_0024ViC(_1, _1, out _1))
+		if (!_0024RjC(p1, p2, out p5))
 		{
 			return false;
 		}
-		int num = _0024NJ._0024lRC(_1, _1);
-		if (num == _1)
+		int num = _0024oJ._0024JSC(p1, p2);
+		if (num == p3)
 		{
-			_1 = 15158;
+			p5 = 15158;
 			return false;
 		}
-		if (num > 0 && _1 > 0)
+		if (num > 0 && p3 > 0)
 		{
-			_1 = 15160;
+			p5 = 15160;
 			return false;
 		}
-		if (_1 > 0)
+		if (p3 > 0)
 		{
-			ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024viC();
-			ConfigDataCharGodDemonLinkSlotInfo configDataCharGodDemonLinkSlotInfo = ConfigDataLoader.Instance.GetConfigDataCharGodDemonLinkSlotInfo(_1);
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024rjC();
+			ConfigDataCharGodDemonLinkSlotInfo configDataCharGodDemonLinkSlotInfo = ConfigDataLoader.Instance.GetConfigDataCharGodDemonLinkSlotInfo(p2);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p3);
 			if (configDataCharacterInfo == null || configDataCharGodDemonLinkSlotInfo == null)
 			{
-				_1 = 3101;
+				p5 = 3101;
 				return false;
 			}
 			List<ActorSign> list = configDataCharacterBaseGodDemonInfo.DefendSign;
-			if (_1)
+			if (p1)
 			{
 				list = configDataCharacterBaseGodDemonInfo.AttackSign;
 			}
 			if (!list.Contains(configDataCharacterInfo.ActorSign))
 			{
-				_1 = 15155;
+				p5 = 15155;
 				return false;
 			}
 			List<Rarity> list2 = configDataCharacterBaseGodDemonInfo.DefendRarity;
-			if (_1)
+			if (p1)
 			{
 				list2 = configDataCharacterBaseGodDemonInfo.AttackRarity;
 			}
-			if (!list2.Contains(configDataCharacterInfo.GetRarity(_1)))
+			if (!list2.Contains(configDataCharacterInfo.GetRarity(p4)))
 			{
-				_1 = 15156;
+				p5 = 15156;
 				return false;
 			}
-			if (_0024xiC(_1, out var _2) && _2 != configDataCharacterInfo.ActorSign)
+			if (_0024tjC(p1, out var p6) && p6 != configDataCharacterInfo.ActorSign)
 			{
-				_1 = 15162;
+				p5 = 15162;
 				return false;
 			}
-			if (configDataCharGodDemonLinkSlotInfo.GetRatioByParam(configDataCharacterInfo.GetRarity(_1), _1) == null)
+			if (configDataCharGodDemonLinkSlotInfo.GetRatioByParam(configDataCharacterInfo.GetRarity(p4), p4) == null)
 			{
-				_1 = 15156;
+				p5 = 15156;
 				return false;
 			}
 		}
 		return true;
 	}
 
-	public int _0024AIC(bool _1, int _1, int _1, int _1)
+	public int _0024WjC(bool p1, int p2, int p3, int p4)
 	{
-		if (!_0024UiC())
+		if (!_0024QjC())
 		{
 			return 0;
 		}
 		int num = 0;
-		if (_1 > 0)
+		if (p3 > 0)
 		{
-			ConfigDataCharGodDemonLinkSlotInfo configDataCharGodDemonLinkSlotInfo = ConfigDataLoader.Instance.GetConfigDataCharGodDemonLinkSlotInfo(_1);
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			ConfigDataCharGodDemonLinkSlotInfo configDataCharGodDemonLinkSlotInfo = ConfigDataLoader.Instance.GetConfigDataCharGodDemonLinkSlotInfo(p2);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p3);
 			if (configDataCharacterInfo != null && configDataCharGodDemonLinkSlotInfo != null)
 			{
-				ConfigDataGodDemonLinkSlotRatioInfo ratioByParam = configDataCharGodDemonLinkSlotInfo.GetRatioByParam(configDataCharacterInfo.GetRarity(_1), _1);
+				ConfigDataGodDemonLinkSlotRatioInfo ratioByParam = configDataCharGodDemonLinkSlotInfo.GetRatioByParam(configDataCharacterInfo.GetRarity(p4), p4);
 				if (ratioByParam != null)
 				{
 					num = ratioByParam.ID;
@@ -394,34 +394,34 @@ public class CommonActorCompGodDemon : CommonActorCompBase, ICommonActorCompGodD
 			}
 			if (num == 0)
 			{
-				DebugUtility._0024rdb("CharacterGodDemonCharJoinSlot goddemon:{0} bAttackOrDefend:{1} slotId:{2} charId:{3} charStar:{4} not get ratioConf", _0024oJ._0024MIC(), _1, _1, _1, _1);
+				DebugUtility._0024WDb("CharacterGodDemonCharJoinSlot goddemon:{0} bAttackOrDefend:{1} slotId:{2} charId:{3} charStar:{4} not get ratioConf", _0024OJ._0024IJC(), p1, p2, p3, p4);
 			}
 		}
-		return _0024NJ._0024MRC(_1, _1, _1, num);
+		return _0024oJ._0024lSC(p1, p2, p3, num);
 	}
 
-	public void _0024bIC(int _1)
+	public void _0024xjC(int p1)
 	{
-		if (_0024UiC() && _1 > 0)
+		if (_0024QjC() && p1 > 0)
 		{
-			_0024NJ._0024nRC(_1);
+			_0024oJ._0024LSC(p1);
 		}
 	}
 
-	public IEnumerable<int> _0024BIC()
+	public IEnumerable<int> _0024XjC()
 	{
-		if (!_0024UiC())
+		if (!_0024QjC())
 		{
 			yield break;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024viC();
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024rjC();
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
 			yield break;
 		}
 		foreach (int attackLinkSlotId in configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds)
 		{
-			int num = _0024NJ._0024lRC(_1: true, attackLinkSlotId);
+			int num = _0024oJ._0024JSC(p1: true, attackLinkSlotId);
 			if (num > 0)
 			{
 				yield return num;
@@ -429,7 +429,7 @@ public class CommonActorCompGodDemon : CommonActorCompBase, ICommonActorCompGodD
 		}
 		foreach (int defendLinkSlotId in configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds)
 		{
-			int num2 = _0024NJ._0024lRC(_1: false, defendLinkSlotId);
+			int num2 = _0024oJ._0024JSC(p1: false, defendLinkSlotId);
 			if (num2 > 0)
 			{
 				yield return num2;
@@ -437,48 +437,48 @@ public class CommonActorCompGodDemon : CommonActorCompBase, ICommonActorCompGodD
 		}
 	}
 
-	public int _0024cIC(int _1, int _1, out int _1)
+	public int _0024yjC(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		if (!_0024UiC())
+		p3 = 0;
+		if (!_0024QjC())
 		{
-			_1 = 15151;
+			p3 = 15151;
 			return 0;
 		}
-		if (!_0024NJ._0024NRC(_1, out var _2, out var _3, out var _))
+		if (!_0024oJ._0024mSC(p1, out var p4, out var p5, out var _))
 		{
-			_1 = 15161;
+			p3 = 15161;
 			return 0;
 		}
-		ConfigDataCharGodDemonLinkSlotInfo configDataCharGodDemonLinkSlotInfo = ConfigDataLoader.Instance.GetConfigDataCharGodDemonLinkSlotInfo(_3);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharGodDemonLinkSlotInfo configDataCharGodDemonLinkSlotInfo = ConfigDataLoader.Instance.GetConfigDataCharGodDemonLinkSlotInfo(p5);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo != null && configDataCharGodDemonLinkSlotInfo != null)
 		{
-			ConfigDataGodDemonLinkSlotRatioInfo ratioByParam = configDataCharGodDemonLinkSlotInfo.GetRatioByParam(configDataCharacterInfo.GetRarity(_1), _1);
+			ConfigDataGodDemonLinkSlotRatioInfo ratioByParam = configDataCharGodDemonLinkSlotInfo.GetRatioByParam(configDataCharacterInfo.GetRarity(p2), p2);
 			if (ratioByParam != null)
 			{
-				_0024NJ._0024oRC(_2, _3, ratioByParam.ID);
+				_0024oJ._0024MSC(p4, p5, ratioByParam.ID);
 				return ratioByParam.ID;
 			}
 		}
-		_1 = 3101;
+		p3 = 3101;
 		return 0;
 	}
 
-	public List<int> _0024YiC(bool _1)
+	public List<int> _0024UjC(bool p1)
 	{
 		List<int> list = new List<int>();
-		if (!_0024UiC())
+		if (!_0024QjC())
 		{
 			return list;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024viC();
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024rjC();
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
 			return list;
 		}
 		List<int> list2 = configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds;
-		if (_1)
+		if (p1)
 		{
 			list2 = configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds;
 		}
@@ -486,10 +486,10 @@ public class CommonActorCompGodDemon : CommonActorCompBase, ICommonActorCompGodD
 		List<int> list4 = new List<int>();
 		foreach (int item in list2)
 		{
-			int num = _0024NJ._0024mRC(_1, item);
+			int num = _0024oJ._0024KSC(p1, item);
 			if (num == int.MaxValue)
 			{
-				if (_0024ViC(_1, item, out var _))
+				if (_0024RjC(p1, item, out var _))
 				{
 					list3.Add(new int[2] { item, num });
 				}
@@ -512,26 +512,26 @@ public class CommonActorCompGodDemon : CommonActorCompBase, ICommonActorCompGodD
 		return list;
 	}
 
-	public List<int> _0024ziC(bool _1)
+	public List<int> _0024vjC(bool p1)
 	{
 		List<int> list = new List<int>();
-		if (!_0024UiC())
+		if (!_0024QjC())
 		{
 			return list;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024viC();
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024rjC();
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
 			return list;
 		}
 		List<int> list2 = configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds;
-		if (_1)
+		if (p1)
 		{
 			list2 = configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds;
 		}
 		foreach (int item in list2)
 		{
-			if (_0024NJ._0024lRC(_1, item) <= 0 && _0024ViC(_1, item, out var _))
+			if (_0024oJ._0024JSC(p1, item) <= 0 && _0024RjC(p1, item, out var _))
 			{
 				list.Add(item);
 			}
@@ -539,7 +539,7 @@ public class CommonActorCompGodDemon : CommonActorCompBase, ICommonActorCompGodD
 		return list;
 	}
 
-	public void _0024ZiC(bool _1, ActorSign? _1, int? _1)
+	public void _0024CIe(bool p1, ActorSign? p2, int? p3, Dictionary<ActorSign, int> p4 = null, int? p5 = null)
 	{
 	}
 }

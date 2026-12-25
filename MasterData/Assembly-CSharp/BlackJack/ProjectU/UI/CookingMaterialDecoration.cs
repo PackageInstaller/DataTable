@@ -13,9 +13,9 @@ public class CookingMaterialDecoration : UIControllerBase
 	[AutoBind("./DarkCover2", AutoBindAttribute.InitState.NotInit, false)]
 	private GameObject m_darkMask;
 
-	public void UpdateDecoration(string _1, bool _1)
+	public void UpdateDecoration(string p1, bool p2)
 	{
-		m_valueText.text = _1;
-		m_darkMask.SetActiveSafely(_1);
+		m_valueText.text = p1;
+		m_darkMask.SetActiveSafely(p2);
 	}
 }

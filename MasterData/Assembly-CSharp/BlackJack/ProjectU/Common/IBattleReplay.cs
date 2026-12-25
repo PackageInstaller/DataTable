@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleReplay
 {
-	bool _0024eId();
+	bool _0024gJd();
 }

@@ -8,9 +8,9 @@ public class FriendAddNetTask : NetWorkTaskBase
 {
 	private List<string> m_userIDList;
 
-	public FriendAddNetTask(List<string> _1)
+	public FriendAddNetTask(List<string> p1)
 	{
-		m_userIDList = new List<string>(_1);
+		m_userIDList = new List<string>(p1);
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -37,9 +37,9 @@ public class FriendAddNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendFriendInivteReq(m_userIDList);
 	}
 
-	protected void OnFriendAddAck(int _1)
+	protected void OnFriendAddAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

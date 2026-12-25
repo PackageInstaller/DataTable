@@ -21,11 +21,11 @@ public class RiftBookItemUIController : UIControllerBase
 
 	public event Action<int> EventOnToggleChange;
 
-	public void Init(int _1, Action<int> _1)
+	public void Init(int p1, Action<int> p2)
 	{
-		m_bookId = _1;
+		m_bookId = p1;
 		EventOnToggleChange = null;
-		EventOnToggleChange += _1;
+		EventOnToggleChange += p2;
 		m_toggleEx.onValueChanged.AddListener(OnToggleChange);
 		ToggleEx toggleEx = m_toggleEx;
 		toggleEx.OnClickBefore = (Func<bool>)Delegate.Combine(toggleEx.OnClickBefore, new Func<bool>(OnToggleClickBefore));
@@ -35,14 +35,14 @@ public class RiftBookItemUIController : UIControllerBase
 		}
 	}
 
-	public void SetOn(int _1)
+	public void SetOn(int p1)
 	{
-		m_toggleEx.isOn = _1 == m_bookId;
+		m_toggleEx.isOn = p1 == m_bookId;
 	}
 
-	private void OnToggleChange(bool _1)
+	private void OnToggleChange(bool p1)
 	{
-		if (_1 && EventOnToggleChange != null)
+		if (p1 && EventOnToggleChange != null)
 		{
 			EventOnToggleChange(m_bookId);
 		}
@@ -56,8 +56,8 @@ public class RiftBookItemUIController : UIControllerBase
 		{
 			return false;
 		}
-		int  = 0;
-		bool flag = projectUPlayerContext.GamePlayer._0024PWD(configDataRiftBookInfo.Chapters.get_Item(0), out );
+		int p = 0;
+		bool flag = projectUPlayerContext.GamePlayer._0024RXD(configDataRiftBookInfo.Chapters.get_Item(0), out p);
 		if (!flag)
 		{
 			UnLockHintUITask.StartByRiftChapter(configDataRiftBookInfo.Chapters.get_Item(0));

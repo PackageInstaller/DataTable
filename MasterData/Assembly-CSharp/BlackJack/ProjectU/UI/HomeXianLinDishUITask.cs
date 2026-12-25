@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HomeXianLinDishUITask(string _1) : UITask("HomeXianLinDishUITask")
+public class HomeXianLinDishUITask(string p1) : UITask("HomeXianLinDishUITask")
 {
 	private Action<int> m_onDishChoose;
 
@@ -47,12 +47,12 @@ public class HomeXianLinDishUITask(string _1) : UITask("HomeXianLinDishUITask")
 		}
 	};
 
-	public static HomeXianLinDishUITask StartUITask(int _1, Action<int> _1)
+	public static HomeXianLinDishUITask StartUITask(int p1, Action<int> p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("HomeXianLinDishUITask");
-		uIIntentCustom.SetParam("ChooseDishID", _1);
-		uIIntentCustom.SetParam("EventOnDishChoose", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is HomeXianLinDishUITask result))
+		uIIntentCustom.SetParam("ChooseDishID", p1);
+		uIIntentCustom.SetParam("EventOnDishChoose", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is HomeXianLinDishUITask result))
 		{
 			Debug.LogError("start HomeXianLinDishUITask failure");
 			return null;
@@ -60,10 +60,10 @@ public class HomeXianLinDishUITask(string _1) : UITask("HomeXianLinDishUITask")
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -90,15 +90,15 @@ public class HomeXianLinDishUITask(string _1) : UITask("HomeXianLinDishUITask")
 	protected override void UpdateDataCache()
 	{
 		IEnumerable allConfigDataHomeTravelFoodFixInfoEx = ConfigDataLoader.Instance.GetAllConfigDataHomeTravelFoodFixInfoEx();
-		List<int> list = GameStaticVar.gamePlayer._0024Lbe();
+		List<int> list = GameStaticVar.gamePlayer._0024Nce();
 		foreach (ConfigDataHomeTravelFoodFixInfo item2 in allConfigDataHomeTravelFoodFixInfoEx)
 		{
 			if (item2.IsAutoFood)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item2.ID);
 				string descLoc = item2.DescLoc;
-				string dishName = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
-				string dishDesc = ConfigDataUtils._0024MGb(descLoc);
+				string dishName = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
+				string dishDesc = ConfigDataUtils._0024Shb(descLoc);
 				Sprite sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 				bool isUnlocked = list.Contains(item2.ID);
 				HomeXianLinDishUIController.AutoDishInfo item = new HomeXianLinDishUIController.AutoDishInfo
@@ -139,9 +139,9 @@ public class HomeXianLinDishUITask(string _1) : UITask("HomeXianLinDishUITask")
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_curDishID = uIIntentCustom.GetStructParam<int>("ChooseDishID");
 			if (ConfigDataLoader.Instance.GetConfigDataHomeTravelFoodFixInfo(m_curDishID) == null)
@@ -159,7 +159,7 @@ public class HomeXianLinDishUITask(string _1) : UITask("HomeXianLinDishUITask")
 			m_onDishChoose(m_mainUICtrl.GetCurChooseDishID());
 		}
 		m_onDishChoose = null;
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 		});

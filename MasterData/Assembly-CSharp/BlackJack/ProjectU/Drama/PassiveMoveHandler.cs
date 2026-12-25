@@ -37,18 +37,18 @@ public class PassiveMoveHandler
 			BattleSceneActor battleSceneActor = m_actor as BattleSceneActor;
 			if (battleSceneActor != null)
 			{
-				battleSceneActor.ShowOrHideActorInCombatImmediately(_1: false);
+				battleSceneActor.ShowOrHideActorInCombatImmediately(p1: false);
 			}
 		}
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (IsEnd)
 		{
 			return;
 		}
-		m_curTime += _1;
+		m_curTime += p1;
 		float t = 1f;
 		if (duration > 0f)
 		{
@@ -59,13 +59,13 @@ public class PassiveMoveHandler
 		{
 			m_actor.transform.position = m_targetPos;
 			m_actor.BattleActorInfo.RawLocation = targetGridPos;
-			m_actor.BattleActorInfo._0024Ntb(targetGridPos);
+			m_actor.BattleActorInfo._0024vTb(targetGridPos);
 			if (m_hideInMoveProcess)
 			{
 				BattleSceneActor battleSceneActor = m_actor as BattleSceneActor;
 				if (battleSceneActor != null)
 				{
-					battleSceneActor.ShowOrHideActorInCombatImmediately(_1: true);
+					battleSceneActor.ShowOrHideActorInCombatImmediately(p1: true);
 				}
 			}
 			Singleton<BattleSceneEffectManager>.Instance.UpdateChainEffectById(actorId);

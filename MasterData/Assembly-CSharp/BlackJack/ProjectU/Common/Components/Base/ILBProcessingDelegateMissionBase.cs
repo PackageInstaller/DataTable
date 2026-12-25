@@ -6,27 +6,27 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ILBProcessingDelegateMissionBase
 {
-	int _0024uqD();
+	int _0024wrD();
 
-	ConfigDataDelegateMissionInfo _0024UqD();
+	ConfigDataDelegateMissionInfo _0024WrD();
 
-	List<int> _0024vqD();
+	List<int> _0024xrD();
 
-	DateTime _0024VqD();
+	DateTime _0024XrD();
 
-	DateTime _0024wqD();
+	DateTime _0024yrD();
 
-	int _0024WqD();
+	int _0024YrD();
 
-	int _0024xqD(DateTime _1);
+	int _0024zrD(DateTime p1);
 
-	bool _0024XqD();
+	bool _0024ZrD();
 
-	int _0024yqD();
+	int _0024aRD();
 
-	DelegateMissionGuildSharedInfo _0024YqD();
+	DelegateMissionGuildSharedInfo _0024ARD();
 
-	DelegateMissionGuildCooperateInfo _0024zqD();
+	DelegateMissionGuildCooperateInfo _0024bRD();
 
-	bool _0024ZqD();
+	bool _0024BRD();
 }

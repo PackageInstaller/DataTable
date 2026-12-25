@@ -398,16 +398,16 @@ public class PDSDK_PC
 		}
 	}
 
-	public static void OpenWebBrowser(string _1, int _1, int _1, bool _1 = true)
+	public static void OpenWebBrowser(string p1, int p2, int p3, bool p4 = true)
 	{
 		if (webViewEnable != 0)
 		{
-			_1 += "&lang=";
-			_1 += SDKLanguage;
-			_1 += "&country=";
-			_1 += GetSysCountry();
-			Debug.Log("OpenWebBrowser : " + _1);
-			PDWebViewManager.Manager.OpenWebBrowser(_1, _1, _1, _1);
+			p1 += "&lang=";
+			p1 += SDKLanguage;
+			p1 += "&country=";
+			p1 += GetSysCountry();
+			Debug.Log("OpenWebBrowser : " + p1);
+			PDWebViewManager.Manager.OpenWebBrowser(p1, p4, p2, p3);
 		}
 	}
 
@@ -500,27 +500,27 @@ public class PDSDK_PC
 		PDSDK.Instance.onInitSuccess(jsonData.ToJson());
 	}
 
-	public static void setCommonProperty(string _1, string _1)
+	public static void setCommonProperty(string p1, string p2)
 	{
-		commonPropertyJson[_1] = _1;
+		commonPropertyJson[p1] = p2;
 	}
 
-	public static string getCommonProperty(string _1, string _1 = "")
+	public static string getCommonProperty(string p1, string p2 = "")
 	{
-		if (commonPropertyJson != null && ((IDictionary)commonPropertyJson).Contains((object)_1))
+		if (commonPropertyJson != null && ((IDictionary)commonPropertyJson).Contains((object)p1))
 		{
-			return (string)commonPropertyJson[_1];
+			return (string)commonPropertyJson[p1];
 		}
-		return _1;
+		return p2;
 	}
 
-	public static void Login(string _1)
+	public static void Login(string p1)
 	{
 		Debug.Log("pc Login ");
 		PrintGameEventLog(CMBI_SDK_LOGIN_START_ID, "");
-		string text = string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(LoginUrl + "&deviceId=", GetDeviceID()), "&appKey="), getCommonProperty("app_key")), "&customParams="), _1), "&channel="), getCommonProperty("channel_id")), "&ecid="), getCommonProperty("ecid"));
-		_login_customparams = _1;
-		OpenWebBrowser(text, 400, 450, _1: false);
+		string p2 = string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(LoginUrl + "&deviceId=", GetDeviceID()), "&appKey="), getCommonProperty("app_key")), "&customParams="), p1), "&channel="), getCommonProperty("channel_id")), "&ecid="), getCommonProperty("ecid"));
+		_login_customparams = p1;
+		OpenWebBrowser(p2, 400, 450, p4: false);
 	}
 
 	public static void Login()
@@ -551,21 +551,21 @@ public class PDSDK_PC
 		return "zlongame";
 	}
 
-	public static void Logout(string _1)
+	public static void Logout(string p1)
 	{
 		Debug.Log("pc Logout ");
 		PDWebViewManager.Manager.ClearCookie();
 		JsonData jsonData = new JsonData();
-		jsonData["customparams"] = _1;
+		jsonData["customparams"] = p1;
 		PDSDK.Instance.onLogoutSuccess(jsonData.ToJson());
 		aas_polling = 0L;
 		AasRequest("end");
 	}
 
-	public static void StartGame(string _1)
+	public static void StartGame(string p1)
 	{
-		Debug.Log("pc StartGame : " + _1);
-		gameInfo = _1;
+		Debug.Log("pc StartGame : " + p1);
+		gameInfo = p1;
 		PrintLoginLog();
 		PrintAdEventLog("startgame", "");
 		CheckPayBack();
@@ -583,16 +583,16 @@ public class PDSDK_PC
 		PDSDK.DoCoroutine(GET_GOODSLIST(GetProductsListUrl));
 	}
 
-	public static void DoPay(string _1, int _1, string _1, string _1, double _1, string _1, string _1)
+	public static void DoPay(string p1, int p2, string p3, string p4, double p5, string p6, string p7)
 	{
 		Debug.Log("pc DoPay ");
-		_goodsName = _1;
-		_goodsNumber = _1;
-		_goodsId = _1;
-		_goodsRegisterId = _1;
-		_goodsPrice = _1;
-		_customparams = _1;
-		_goodsDes = _1;
+		_goodsName = p1;
+		_goodsNumber = p2;
+		_goodsId = p3;
+		_goodsRegisterId = p4;
+		_goodsPrice = p5;
+		_customparams = p6;
+		_goodsDes = p7;
 		if (getCommonProperty("pc_store") == "steam")
 		{
 			PDSDK.DoCoroutine(GET_CREATORDER(BillingCreateOrderUrl));
@@ -636,7 +636,7 @@ public class PDSDK_PC
 
 	public static void OpenCertificationReal()
 	{
-		OpenWebBrowser(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(LoginUrl + "&deviceId=", GetDeviceID()), "&appKey="), getCommonProperty("app_key")), "&channel="), getCommonProperty("channel_id")), "&ecid="), getCommonProperty("ecid")), "&userid="), aas_userId), "&token="), userToken), "&authpop=show"), 456, 623, _1: false);
+		OpenWebBrowser(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(LoginUrl + "&deviceId=", GetDeviceID()), "&appKey="), getCommonProperty("app_key")), "&channel="), getCommonProperty("channel_id")), "&ecid="), getCommonProperty("ecid")), "&userid="), aas_userId), "&token="), userToken), "&authpop=show"), 456, 623, p4: false);
 	}
 
 	public static void UserCenter()
@@ -735,10 +735,10 @@ public class PDSDK_PC
 		OpenWebBrowser(usercenterUrl, 1136, 640);
 	}
 
-	public static void OpenAasTips(int _1, int _1)
+	public static void OpenAasTips(int p1, int p2)
 	{
 		string text = "";
-		switch (_1)
+		switch (p1)
 		{
 		default:
 			return;
@@ -761,7 +761,7 @@ public class PDSDK_PC
 			text = "child_guard_pay";
 			break;
 		}
-		OpenWebBrowser(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(AasTipsUrl + text, "&deviceId="), GetDeviceID()), "&appKey="), getCommonProperty("app_key")), "&channel="), getCommonProperty("channel_id")), "&ecid="), getCommonProperty("ecid")), "&userid="), aas_userId), "&token="), userToken), "&remainTime="), _1.ToString()), 456, 623, _1: false);
+		OpenWebBrowser(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(string.Concat(AasTipsUrl + text, "&deviceId="), GetDeviceID()), "&appKey="), getCommonProperty("app_key")), "&channel="), getCommonProperty("channel_id")), "&ecid="), getCommonProperty("ecid")), "&userid="), aas_userId), "&token="), userToken), "&remainTime="), p2.ToString()), 456, 623, p4: false);
 	}
 
 	public static void Exit()
@@ -774,25 +774,25 @@ public class PDSDK_PC
 	{
 		if (deviceId == null)
 		{
-			string text = "deviceid";
-			if (IsRegeditExist(text))
+			string p = "deviceid";
+			if (IsRegeditExist(p))
 			{
-				deviceId = GetRegedit(text);
+				deviceId = GetRegedit(p);
 			}
 			else
 			{
 				deviceId = "UNITYPC" + INNER_SEPARATOR + SystemInfo.deviceUniqueIdentifier + INNER_SEPARATOR + Guid.NewGuid().ToString();
-				SetRegedit(text, deviceId);
+				SetRegedit(p, deviceId);
 			}
 		}
 		return deviceId;
 	}
 
-	private static bool IsRegeditExist(string _1)
+	private static bool IsRegeditExist(string p1)
 	{
 		try
 		{
-			return PlayerPrefs.HasKey(_1);
+			return PlayerPrefs.HasKey(p1);
 		}
 		catch (Exception)
 		{
@@ -800,11 +800,11 @@ public class PDSDK_PC
 		}
 	}
 
-	private static void SetRegedit(string _1, string _1)
+	private static void SetRegedit(string p1, string p2)
 	{
 		try
 		{
-			PlayerPrefs.SetString(_1, _1);
+			PlayerPrefs.SetString(p1, p2);
 		}
 		catch (Exception ex)
 		{
@@ -812,11 +812,11 @@ public class PDSDK_PC
 		}
 	}
 
-	private static string GetRegedit(string _1)
+	private static string GetRegedit(string p1)
 	{
 		try
 		{
-			return PlayerPrefs.GetString(_1);
+			return PlayerPrefs.GetString(p1);
 		}
 		catch (Exception ex)
 		{
@@ -854,7 +854,7 @@ public class PDSDK_PC
 		string platform_webview_url = Platform_webview_url;
 		string text4 = DateTime.Now.ToString("MM/dd/yy HH:mm:ss");
 		string text5 = "ecDzNFx-:$^/ E})K]'#CIXiV";
-		string text6 = Encrypt_MD5(text + text2 + text3 + text4 + text5);
+		string p = Encrypt_MD5(text + text2 + text3 + text4 + text5);
 		platform_webview_url += "?a=";
 		platform_webview_url += WWW.EscapeURL(WWW.EscapeURL(decode(text, 120)));
 		platform_webview_url += "&r=";
@@ -862,7 +862,7 @@ public class PDSDK_PC
 		platform_webview_url += "&l=";
 		platform_webview_url += WWW.EscapeURL(WWW.EscapeURL(decode(text3, 15)));
 		platform_webview_url += "&s=";
-		platform_webview_url += WWW.EscapeURL(WWW.EscapeURL(decode(text6, 64)));
+		platform_webview_url += WWW.EscapeURL(WWW.EscapeURL(decode(p, 64)));
 		platform_webview_url += "&t=";
 		platform_webview_url += WWW.EscapeURL(WWW.EscapeURL(decode(text4, 19)));
 		platform_webview_url += "&k=";
@@ -872,7 +872,7 @@ public class PDSDK_PC
 		OpenWebBrowser(platform_webview_url, 1136, 640);
 	}
 
-	public static void CallWebView(string _1, int _1, int _1, string _1, string _1)
+	public static void CallWebView(string p1, int p2, int p3, string p4, string p5)
 	{
 		Debug.Log("pc CallWebView ");
 		string text = "";
@@ -931,7 +931,7 @@ public class PDSDK_PC
 				num2 = (int)jsonData["VipLevel"];
 			}
 		}
-		if (countersideAppkey.Contains(getCommonProperty("app_key")) && _1.Equals("notice"))
+		if (countersideAppkey.Contains(getCommonProperty("app_key")) && p4.Equals("notice"))
 		{
 			string text5 = counterside_notice_path + "?qatype=";
 			text5 = ((!(getCommonProperty("debug_mode", "0") == "1")) ? (text5 + "0&appkey=") : (text5 + "1&appkey="));
@@ -943,7 +943,7 @@ public class PDSDK_PC
 				text5 += "&ecid=";
 				text5 += getCommonProperty("ecid");
 			}
-			_webviewAction = _1;
+			_webviewAction = p4;
 			PDWebViewManager.Manager.m_PageType = "webview";
 			OpenWebBrowser(text5, 1136, 640);
 			return;
@@ -954,9 +954,9 @@ public class PDSDK_PC
 		DateTime dateTime = TimeZone.CurrentTimeZone.ToLocalTime(new DateTime(1970, 1, 1));
 		long num3 = (long)(DateTime.Now - dateTime).TotalMilliseconds;
 		string text7 = Encrypt_MD5(num + getCommonProperty("channel_id") + text2 + text3 + text4 + num2);
-		string text8 = Encrypt_MD5(_1 + num3 + text7 + text + text6);
+		string text8 = Encrypt_MD5(p4 + num3 + text7 + text + text6);
 		platform_webview_url += "?action=";
-		platform_webview_url += _1;
+		platform_webview_url += p4;
 		platform_webview_url += "&balance=";
 		platform_webview_url += num;
 		platform_webview_url += "&channelId=";
@@ -987,14 +987,14 @@ public class PDSDK_PC
 		platform_webview_url += "&partyname=";
 		platform_webview_url += WWW.EscapeURL(s3);
 		platform_webview_url += "&customparams=";
-		platform_webview_url += WWW.EscapeURL(_1);
+		platform_webview_url += WWW.EscapeURL(p5);
 		platform_webview_url += "&t=";
 		platform_webview_url += num3;
 		platform_webview_url += "&sign=";
 		platform_webview_url += text8;
-		_webviewAction = _1;
+		_webviewAction = p4;
 		PDWebViewManager.Manager.m_PageType = "webview";
-		if (_1 == 0 || _1 == 1)
+		if (p2 == 0 || p2 == 1)
 		{
 			OpenWebBrowser(platform_webview_url, 0, 0);
 		}
@@ -1040,12 +1040,12 @@ public class PDSDK_PC
 		return "US";
 	}
 
-	public static void SetSDKLanguage(string _1, Action<string> _1 = null)
+	public static void SetSDKLanguage(string p1, Action<string> p2 = null)
 	{
-		SDKLanguage = _1;
+		SDKLanguage = p1;
 		PlayerPrefs.SetString("kSDKLanguage", SDKLanguage);
 		PlayerPrefs.Save();
-		_1?.Invoke(DefaultCallbackMessage("1", "切换语言成功"));
+		p2?.Invoke(DefaultCallbackMessage("1", "切换语言成功"));
 	}
 
 	public static bool IsEuCountry()
@@ -1063,22 +1063,22 @@ public class PDSDK_PC
 		return getCommonProperty("ecid");
 	}
 
-	public static void NoticeCenterState(int _1, string _1)
+	public static void NoticeCenterState(int p1, string p2)
 	{
 		string text = "";
 		text = ((!(getCommonProperty("debug_mode", "0") == "1")) ? getCommonProperty("platform_notify_url") : getCommonProperty("debug_notify_url"));
 		text += "/notice-service/red/notice/singleNode.do";
-		PDSDK.DoCoroutine(GET_NOTICECENTER(text, _1));
+		PDSDK.DoCoroutine(GET_NOTICECENTER(text, p2));
 	}
 
-	public static void AasRequest(string _1)
+	public static void AasRequest(string p1)
 	{
 		string text = "";
 		text = ((!(getCommonProperty("debug_mode", "0") == "1")) ? getCommonProperty("platform_aas_url") : getCommonProperty("debug_aas_url"));
 		if (!string.IsNullOrEmpty(text))
 		{
 			text += "/AASService/aas/v2/timeCheck.do";
-			PDSDK.DoCoroutine(ASS_REQUEST(text, _1));
+			PDSDK.DoCoroutine(ASS_REQUEST(text, p1));
 		}
 	}
 
@@ -1090,15 +1090,15 @@ public class PDSDK_PC
 		}
 	}
 
-	public static void SaveImageToPhotoLibrary(string _1)
+	public static void SaveImageToPhotoLibrary(string p1)
 	{
-		int num = _1.LastIndexOf(".");
+		int num = p1.LastIndexOf(".");
 		if (num > 0)
 		{
 			long ticks = DateTime.Now.Ticks;
 			string path = Application.dataPath + "/Screenshots";
-			string text = Application.dataPath + "/Screenshots/Screenshots_" + ticks + _1.Substring(num);
-			Debug.Log("src " + _1);
+			string text = Application.dataPath + "/Screenshots/Screenshots_" + ticks + p1.Substring(num);
+			Debug.Log("src " + p1);
 			Debug.Log("dest " + text);
 			try
 			{
@@ -1107,7 +1107,7 @@ public class PDSDK_PC
 				{
 					File.Delete(text);
 				}
-				File.Move(_1, text);
+				File.Move(p1, text);
 				JsonData jsonData = new JsonData();
 				jsonData["state_code"] = "1500";
 				jsonData["message"] = "onDoSaveImageToPhotoLibrarySuccess";
@@ -1189,9 +1189,9 @@ public class PDSDK_PC
 		}
 	}
 
-	public static void PrintAdEventLog(string _1, string _1)
+	public static void PrintAdEventLog(string p1, string p2)
 	{
-		Debug.Log("pc PrintAdEventLog " + _1);
+		Debug.Log("pc PrintAdEventLog " + p1);
 		string text = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
 		string text2 = Screen.width + "*" + Screen.height;
 		string text3 = "";
@@ -1211,65 +1211,65 @@ public class PDSDK_PC
 		text3 += SEPARATOR;
 		text3 += SEPARATOR;
 		text3 = text3 + GetCpsId() + SEPARATOR;
-		text3 = text3 + _1 + SEPARATOR;
-		text3 += _1;
+		text3 = text3 + p1 + SEPARATOR;
+		text3 += p2;
 		PDSDK.DoCoroutine(POST_SENDHTTPBILOG("adevent", text3));
 	}
 
 	public static void PrintAdEventLog_activate()
 	{
-		string text = "AdEventLog_activate_" + getCommonProperty("app_key");
-		if (!IsRegeditExist(text))
+		string p = "AdEventLog_activate_" + getCommonProperty("app_key");
+		if (!IsRegeditExist(p))
 		{
 			PrintAdEventLog("activate", "");
-			string text2 = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
-			SetRegedit(text, text2);
+			string p2 = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
+			SetRegedit(p, p2);
 		}
 	}
 
 	public static void PrintAdEventLog_login()
 	{
-		string text = "AdEventLog_register_" + getCommonProperty("app_key");
-		if (!IsRegeditExist(text))
+		string p = "AdEventLog_register_" + getCommonProperty("app_key");
+		if (!IsRegeditExist(p))
 		{
 			PrintAdEventLog("register", "");
-			string text2 = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
-			SetRegedit(text, text2);
+			string p2 = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
+			SetRegedit(p, p2);
 		}
 		PrintAdEventLog("login", "");
 	}
 
 	public static void PrintAdEventLog_purchase()
 	{
-		string text = "AdEventLog_first_purchase_" + getCommonProperty("app_key");
-		if (!IsRegeditExist(text))
+		string p = "AdEventLog_first_purchase_" + getCommonProperty("app_key");
+		if (!IsRegeditExist(p))
 		{
 			PrintAdEventLog("first_purchase", "");
-			string text2 = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
-			SetRegedit(text, text2);
+			string p2 = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
+			SetRegedit(p, p2);
 		}
 		PrintAdEventLog("finish_order", "");
 	}
 
 	public static void PrintAdEventLog_remain()
 	{
-		string text = "AdEventLog_first_day_" + getCommonProperty("app_key");
-		string text2 = "AdEventLog_print_day_" + getCommonProperty("app_key");
-		string text3 = DateTime.Now.ToString("yyyy-MM-dd");
-		if (!IsRegeditExist(text))
+		string p = "AdEventLog_first_day_" + getCommonProperty("app_key");
+		string p2 = "AdEventLog_print_day_" + getCommonProperty("app_key");
+		string text = DateTime.Now.ToString("yyyy-MM-dd");
+		if (!IsRegeditExist(p))
 		{
-			SetRegedit(text, text3);
-			SetRegedit(text2, text3);
+			SetRegedit(p, text);
+			SetRegedit(p2, text);
 		}
-		string regedit = GetRegedit(text);
-		string regedit2 = GetRegedit(text2);
-		if (!text3.Equals(regedit2))
+		string regedit = GetRegedit(p);
+		string regedit2 = GetRegedit(p2);
+		if (!text.Equals(regedit2))
 		{
-			int num = Convert.ToDateTime(text3).Subtract(Convert.ToDateTime(regedit)).Days + 1;
+			int num = Convert.ToDateTime(text).Subtract(Convert.ToDateTime(regedit)).Days + 1;
 			if (num > 1 && num <= 30)
 			{
 				PrintAdEventLog("remain_" + num, "");
-				SetRegedit(text2, text3);
+				SetRegedit(p2, text);
 			}
 		}
 	}
@@ -1288,7 +1288,7 @@ public class PDSDK_PC
 		}
 	}
 
-	public static void PrintGameEventLog(string _1, string _1)
+	public static void PrintGameEventLog(string p1, string p2)
 	{
 		Debug.Log("pc PrintGameEventLog ");
 		JsonData jsonData = JsonMapper.ToObject(gameInfo);
@@ -1317,9 +1317,9 @@ public class PDSDK_PC
 		text4 = text4 + text + SEPARATOR;
 		text4 = text4 + "V" + mbi_version + SEPARATOR;
 		text4 = text4 + text3 + SEPARATOR;
-		text4 = text4 + _1 + SEPARATOR;
+		text4 = text4 + p1 + SEPARATOR;
 		text4 = text4 + "winpc" + SEPARATOR;
-		text4 += _1;
+		text4 += p2;
 		if (getCommonProperty("platform", "Zlongame") != "Zlongame")
 		{
 			text4 = text4 + SEPARATOR + "0";
@@ -1413,12 +1413,12 @@ public class PDSDK_PC
 		PDSDK.DoCoroutine(POST_SENDHTTPBILOG("start", text2));
 	}
 
-	public static string DoSetExtData(string _1, string _1)
+	public static string DoSetExtData(string p1, string p2)
 	{
-		Debug.Log("pc DoSetExtData " + _1 + " " + _1);
-		if (_1.Equals("RoleLevelUp"))
+		Debug.Log("pc DoSetExtData " + p2 + " " + p1);
+		if (p2.Equals("RoleLevelUp"))
 		{
-			JsonData jsonData = JsonMapper.ToObject(_1);
+			JsonData jsonData = JsonMapper.ToObject(p1);
 			string text = "";
 			if (((IDictionary)jsonData).Contains((object)"RoleLevel"))
 			{
@@ -1429,11 +1429,11 @@ public class PDSDK_PC
 		return "";
 	}
 
-	private static IEnumerator POST_SENDHTTPBILOG(string _1, string _1)
+	private static IEnumerator POST_SENDHTTPBILOG(string p1, string p2)
 	{
 		if (string.IsNullOrEmpty(getCommonProperty("platformBIBaseUrl")))
 		{
-			Debug.LogWarningFormat("[PDSDK_PC]POST_SENDHTTPBILOG get platformBIBaseUrl failed. logType={0}", _1);
+			Debug.LogWarningFormat("[PDSDK_PC]POST_SENDHTTPBILOG get platformBIBaseUrl failed. logType={0}", p1);
 			yield break;
 		}
 		WWWForm wWWForm = new WWWForm();
@@ -1447,8 +1447,8 @@ public class PDSDK_PC
 		{
 			wWWForm.AddField("appkey", getCommonProperty("app_key"));
 		}
-		wWWForm.AddField("type", _1);
-		wWWForm.AddField("log", _1);
+		wWWForm.AddField("type", p1);
+		wWWForm.AddField("log", p2);
 		WWW www = new WWW(getCommonProperty("platformBIBaseUrl"), wWWForm);
 		yield return www;
 		if (www.error != null)
@@ -1457,23 +1457,23 @@ public class PDSDK_PC
 		}
 	}
 
-	public static void verifyToken(string _1)
+	public static void verifyToken(string p1)
 	{
 		if (!(getCommonProperty("debug_mode", "0") == "0"))
 		{
-			JsonData jsonData = JsonMapper.ToObject(_1);
-			string text = (string)jsonData["data"];
-			string text2 = (string)jsonData["opcode"];
-			string text3 = (string)jsonData["channel_id"];
+			JsonData jsonData = JsonMapper.ToObject(p1);
+			string p2 = (string)jsonData["data"];
+			string p3 = (string)jsonData["opcode"];
+			string p4 = (string)jsonData["channel_id"];
 			_ = (string)jsonData["customparams"];
-			PDSDK.DoCoroutine(GET_SUPERME(getCommonProperty("debug_billing_url") + "/sdk-gameserver/" + getCommonProperty("app_key") + "/superme?version=1.1", text, text2, text3));
+			PDSDK.DoCoroutine(GET_SUPERME(getCommonProperty("debug_billing_url") + "/sdk-gameserver/" + getCommonProperty("app_key") + "/superme?version=1.1", p2, p3, p4));
 		}
 	}
 
-	public static void onLoginSuccess(string _1)
+	public static void onLoginSuccess(string p1)
 	{
-		Debug.Log("pcsss onLoginSuccess : " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1)[0];
+		Debug.Log("pcsss onLoginSuccess : " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1)[0];
 		if (int.Parse(jsonData["status"].ToJson()) == 1)
 		{
 			string text = jsonData["opcode"].ToString();
@@ -1573,9 +1573,9 @@ public class PDSDK_PC
 		}
 	}
 
-	public static void onLoginFailed(string _1)
+	public static void onLoginFailed(string p1)
 	{
-		Debug.Log("pcsss onLoginFailed : " + _1);
+		Debug.Log("pcsss onLoginFailed : " + p1);
 		JsonData jsonData = new JsonData();
 		jsonData["state_code"] = "301";
 		jsonData["message"] = "pcloginfailed";
@@ -1583,9 +1583,9 @@ public class PDSDK_PC
 		PDSDK.Instance.onLoginFailed(jsonData.ToJson());
 	}
 
-	public static void onLoginCancel(string _1)
+	public static void onLoginCancel(string p1)
 	{
-		Debug.Log("pcsss onLoginCancel : " + _1);
+		Debug.Log("pcsss onLoginCancel : " + p1);
 		JsonData jsonData = new JsonData();
 		jsonData["state_code"] = "302";
 		jsonData["message"] = "pclogincancel";
@@ -1593,15 +1593,15 @@ public class PDSDK_PC
 		PDSDK.Instance.onLoginCancel(jsonData.ToJson());
 	}
 
-	public static void onCallWebviewSuccess(string _1)
+	public static void onCallWebviewSuccess(string p1)
 	{
-		Debug.Log("pcsss onCallWebviewSuccess : " + _1);
+		Debug.Log("pcsss onCallWebviewSuccess : " + p1);
 		JsonData jsonData = new JsonData();
 		jsonData["state_code"] = "1600";
 		jsonData["message"] = "onCallWebviewSuccess";
 		JsonData jsonData2 = new JsonData();
 		jsonData2["action"] = _webviewAction;
-		jsonData2["res"] = _1;
+		jsonData2["res"] = p1;
 		if (getCommonProperty("app_key") == hxsyAppkey)
 		{
 			jsonData["data"] = jsonData2;
@@ -1632,12 +1632,12 @@ public class PDSDK_PC
 		PDSDK.Instance.oncallWebViewCancel(jsonData.ToJson());
 	}
 
-	public static void onRnaSuccess(string _1)
+	public static void onRnaSuccess(string p1)
 	{
-		Debug.Log("pcsss onRnaSuccess " + _1);
+		Debug.Log("pcsss onRnaSuccess " + p1);
 		try
 		{
-			JsonData jsonData = JsonMapper.ToObject(_1)[0];
+			JsonData jsonData = JsonMapper.ToObject(p1)[0];
 			aas_idcard = jsonData["idcard"].ToString();
 			if (((IDictionary)jsonData).Contains((object)"id_token"))
 			{
@@ -1660,7 +1660,7 @@ public class PDSDK_PC
 		AasRequest("start");
 	}
 
-	public static void onRnaCancel(string _1)
+	public static void onRnaCancel(string p1)
 	{
 		if (loginResultJson != "")
 		{
@@ -1670,9 +1670,9 @@ public class PDSDK_PC
 		AasRequest("heartbeat");
 	}
 
-	public static void onPcPaySuccess(string _1)
+	public static void onPcPaySuccess(string p1)
 	{
-		Debug.Log("pcsss onPcPaySuccess : " + _1);
+		Debug.Log("pcsss onPcPaySuccess : " + p1);
 		JsonData jsonData = new JsonData();
 		jsonData["state_code"] = "100";
 		jsonData["message"] = "onPcPaySuccess";
@@ -1680,52 +1680,52 @@ public class PDSDK_PC
 		PrintAdEventLog_purchase();
 	}
 
-	public static void onPcPayFailed(string _1)
+	public static void onPcPayFailed(string p1)
 	{
-		Debug.Log("pcsss onPcPayFailed : " + _1);
+		Debug.Log("pcsss onPcPayFailed : " + p1);
 		JsonData jsonData = new JsonData();
 		jsonData["state_code"] = "101";
 		jsonData["message"] = "onPcPayFailed";
 		PDSDK.Instance.onPayFailed(jsonData.ToJson());
 	}
 
-	public static void onPcPayCancel(string _1)
+	public static void onPcPayCancel(string p1)
 	{
-		Debug.Log("pcsss onPcPayCancel : " + _1);
+		Debug.Log("pcsss onPcPayCancel : " + p1);
 		JsonData jsonData = new JsonData();
 		jsonData["state_code"] = "102";
 		jsonData["message"] = "onPcPayCancel";
 		PDSDK.Instance.onPayCancel(jsonData.ToJson());
 	}
 
-	public static void onNoticeCenterStateSuccess(string _1, string _1)
+	public static void onNoticeCenterStateSuccess(string p1, string p2)
 	{
-		Debug.Log("pcsss onNoticeCenterStateSuccess : " + _1);
+		Debug.Log("pcsss onNoticeCenterStateSuccess : " + p2);
 		JsonData jsonData = new JsonData();
 		jsonData["state_code"] = "1";
 		jsonData["message"] = "onNoticeCenterStateSuccess";
-		jsonData["notice_id"] = _1;
-		jsonData["data"] = _1;
+		jsonData["notice_id"] = p1;
+		jsonData["data"] = p2;
 		PDSDK.Instance.onNoticeCenterStateSuccess(jsonData.ToJson());
 	}
 
-	public static void onNoticeCenterStateFailed(string _1, string _1)
+	public static void onNoticeCenterStateFailed(string p1, string p2)
 	{
-		Debug.Log("pcsss onNoticeCenterStateFailed : " + _1);
+		Debug.Log("pcsss onNoticeCenterStateFailed : " + p2);
 		JsonData jsonData = new JsonData();
 		jsonData["state_code"] = "0";
 		jsonData["message"] = "onNoticeCenterStateFailed";
-		jsonData["notice_id"] = _1;
-		jsonData["data"] = _1;
+		jsonData["notice_id"] = p1;
+		jsonData["data"] = p2;
 		PDSDK.Instance.onNoticeCenterStateFailed(jsonData.ToJson());
 	}
 
-	public static string Encode_DES(string _1, string _1)
+	public static string Encode_DES(string p1, string p2)
 	{
 		DESCryptoServiceProvider dESCryptoServiceProvider = new DESCryptoServiceProvider();
 		dESCryptoServiceProvider.Mode = CipherMode.ECB;
-		byte[] bytes = Encoding.UTF8.GetBytes(_1);
-		byte[] bytes2 = Encoding.UTF8.GetBytes(_1);
+		byte[] bytes = Encoding.UTF8.GetBytes(p2);
+		byte[] bytes2 = Encoding.UTF8.GetBytes(p1);
 		MemoryStream memoryStream = new MemoryStream();
 		CryptoStream cryptoStream = new CryptoStream(memoryStream, dESCryptoServiceProvider.CreateEncryptor(bytes, bytes), CryptoStreamMode.Write);
 		cryptoStream.Write(bytes2, 0, bytes2.Length);
@@ -1739,18 +1739,18 @@ public class PDSDK_PC
 		return stringBuilder.ToString();
 	}
 
-	public static void OnLangueChangeSuccess(string _1)
+	public static void OnLangueChangeSuccess(string p1)
 	{
 	}
 
-	public static void OnLangueChangeFailed(string _1)
+	public static void OnLangueChangeFailed(string p1)
 	{
 	}
 
-	public static string Encrypt_MD5(string _1)
+	public static string Encrypt_MD5(string p1)
 	{
 		MD5CryptoServiceProvider mD5CryptoServiceProvider = new MD5CryptoServiceProvider();
-		byte[] bytes = Encoding.Default.GetBytes(_1);
+		byte[] bytes = Encoding.Default.GetBytes(p1);
 		byte[] array = mD5CryptoServiceProvider.ComputeHash(bytes);
 		mD5CryptoServiceProvider.Clear();
 		string text = "";
@@ -1761,14 +1761,14 @@ public class PDSDK_PC
 		return text;
 	}
 
-	private static IEnumerator GET_SUPERME(string _1, string _1, string _1, string _1)
+	private static IEnumerator GET_SUPERME(string p1, string p2, string p3, string p4)
 	{
-		Debug.Log(_1);
+		Debug.Log(p1);
 		WWWForm wWWForm = new WWWForm();
-		wWWForm.AddField("data", _1);
-		wWWForm.AddField("opcode", _1);
-		wWWForm.AddField("channelid", _1);
-		WWW www = new WWW(_1, wWWForm);
+		wWWForm.AddField("data", p2);
+		wWWForm.AddField("opcode", p3);
+		wWWForm.AddField("channelid", p4);
+		WWW www = new WWW(p1, wWWForm);
 		yield return www;
 		if (www.error != null)
 		{
@@ -1779,16 +1779,16 @@ public class PDSDK_PC
 		testUserId = JsonMapper.ToObject(www.text)["data"]["userid"].ToString();
 	}
 
-	private static IEnumerator GET_WXORDER(string _1)
+	private static IEnumerator GET_WXORDER(string p1)
 	{
-		Debug.Log(_1);
+		Debug.Log(p1);
 		WWWForm wWWForm = new WWWForm();
 		wWWForm.AddField("app_id", getCommonProperty("app_key"));
 		wWWForm.AddField("subject", _goodsName);
 		wWWForm.AddField("body", _goodsName);
 		wWWForm.AddField("total_fee", ((int)(_goodsPrice * 100.0)).ToString());
 		wWWForm.AddField("pd_device_id", GetDeviceID());
-		WWW www = new WWW(_1, wWWForm);
+		WWW www = new WWW(p1, wWWForm);
 		yield return www;
 		if (www.error != null)
 		{
@@ -1818,9 +1818,9 @@ public class PDSDK_PC
 		}
 	}
 
-	private static IEnumerator GET_CREATORDER(string _1)
+	private static IEnumerator GET_CREATORDER(string p1)
 	{
-		Debug.Log(_1);
+		Debug.Log(p1);
 		JsonData jsonData = JsonMapper.ToObject(gameInfo);
 		string userId = "";
 		if (((IDictionary)jsonData).Contains((object)"GameUid"))
@@ -1895,7 +1895,7 @@ public class PDSDK_PC
 		dictionary.Add("sign", "b694fd55b8107149");
 		string s = jsonData2.ToJson();
 		byte[] bytes = Encoding.UTF8.GetBytes(s);
-		WWW www = new WWW(_1, bytes, dictionary);
+		WWW www = new WWW(p1, bytes, dictionary);
 		yield return www;
 		if (www.error != null)
 		{
@@ -2065,9 +2065,9 @@ public class PDSDK_PC
 		}
 	}
 
-	private static IEnumerator GET_PAYBACK(string _1)
+	private static IEnumerator GET_PAYBACK(string p1)
 	{
-		Debug.Log(_1);
+		Debug.Log(p1);
 		JsonData jsonData = JsonMapper.ToObject(gameInfo);
 		string text = "";
 		if (((IDictionary)jsonData).Contains((object)"GameUid"))
@@ -2109,7 +2109,7 @@ public class PDSDK_PC
 		dictionary.Add("lang", SDKLanguage);
 		string s = jsonData2.ToJson();
 		byte[] bytes = Encoding.UTF8.GetBytes(s);
-		WWW www = new WWW(_1, bytes, dictionary);
+		WWW www = new WWW(p1, bytes, dictionary);
 		yield return www;
 		if (www.error != null)
 		{
@@ -2119,13 +2119,13 @@ public class PDSDK_PC
 		Debug.Log("request ok : " + www.text);
 		if ((int)JsonMapper.ToObject(www.text)["total"] > 0)
 		{
-			OpenWebBrowser(Platform_pay_payback_url, 918, 512, _1: false);
+			OpenWebBrowser(Platform_pay_payback_url, 918, 512, p4: false);
 		}
 	}
 
-	private static IEnumerator GET_GOODSLIST(string _1)
+	private static IEnumerator GET_GOODSLIST(string p1)
 	{
-		Debug.Log(_1);
+		Debug.Log(p1);
 		Dictionary<string, string> dictionary = new Dictionary<string, string>();
 		dictionary.Add("debug", getCommonProperty("debug_mode", "0"));
 		dictionary.Add("tag", "123456");
@@ -2138,7 +2138,7 @@ public class PDSDK_PC
 		}
 		dictionary.Add("clientVersion", getCommonProperty("sdk_version_name", "1.0"));
 		dictionary.Add("sign", Encrypt_MD5(getCommonProperty("app_key")).Substring(8, 16));
-		WWW www = new WWW(_1, null, dictionary);
+		WWW www = new WWW(p1, null, dictionary);
 		yield return www;
 		if (www.error != null)
 		{
@@ -2149,19 +2149,19 @@ public class PDSDK_PC
 		}
 		else
 		{
-			string text = new JsonData
+			string p2 = new JsonData
 			{
 				["state_code"] = "800",
 				["message"] = "",
 				["data"] = www.text
 			}.ToJson();
-			PDSDK.Instance.onGetProductsListSuccess(text);
+			PDSDK.Instance.onGetProductsListSuccess(p2);
 		}
 	}
 
-	private static IEnumerator GET_NEWVERSION(string _1)
+	private static IEnumerator GET_NEWVERSION(string p1)
 	{
-		Debug.Log(_1);
+		Debug.Log(p1);
 		Dictionary<string, string> dictionary = new Dictionary<string, string>();
 		dictionary.Add("debug", getCommonProperty("debug_mode", "0"));
 		dictionary.Add("tag", "123456");
@@ -2174,7 +2174,7 @@ public class PDSDK_PC
 		}
 		dictionary.Add("clientVersion", getCommonProperty("sdk_version_name", "1.0"));
 		dictionary.Add("sign", Encrypt_MD5(getCommonProperty("app_key") + "app_version=" + getCommonProperty("version_name", "1.0.0")).Substring(8, 16));
-		WWW www = new WWW(_1 + "?app_version=" + getCommonProperty("version_name", "1.0.0"), null, dictionary);
+		WWW www = new WWW(p1 + "?app_version=" + getCommonProperty("version_name", "1.0.0"), null, dictionary);
 		yield return www;
 		if (www.error != null)
 		{
@@ -2190,9 +2190,9 @@ public class PDSDK_PC
 		}
 	}
 
-	private static IEnumerator GET_NOTICECENTER(string _1, string _1)
+	private static IEnumerator GET_NOTICECENTER(string p1, string p2)
 	{
-		Debug.Log(_1);
+		Debug.Log(p1);
 		JsonData jsonData = JsonMapper.ToObject(gameInfo);
 		string text = "";
 		if (((IDictionary)jsonData).Contains((object)"GameUid"))
@@ -2244,35 +2244,35 @@ public class PDSDK_PC
 			["serverId"] = text4,
 			["vip"] = num,
 			["level"] = text3,
-			["nodeId"] = _1
+			["nodeId"] = p2
 		}.ToJson();
 		byte[] bytes = Encoding.UTF8.GetBytes(s);
-		WWW www = new WWW(_1, bytes, dictionary);
+		WWW www = new WWW(p1, bytes, dictionary);
 		yield return www;
 		if (www.error != null)
 		{
 			Debug.Log("error is :" + www.error);
-			onNoticeCenterStateFailed(_1, "");
+			onNoticeCenterStateFailed(p2, "");
 			yield break;
 		}
 		Debug.Log("request ok : " + www.text);
 		JsonData jsonData2 = JsonMapper.ToObject(www.text);
 		int num2 = (int)jsonData2["code"];
 		_ = (string)jsonData2["msg"];
-		string text5 = jsonData2["data"].ToJson();
+		string p3 = jsonData2["data"].ToJson();
 		if (num2 == 0)
 		{
-			onNoticeCenterStateSuccess(_1, text5);
+			onNoticeCenterStateSuccess(p2, p3);
 		}
 		else
 		{
-			onNoticeCenterStateFailed(_1, "");
+			onNoticeCenterStateFailed(p2, "");
 		}
 	}
 
-	private static IEnumerator ASS_REQUEST(string _1, string _1)
+	private static IEnumerator ASS_REQUEST(string p1, string p2)
 	{
-		Debug.Log(_1);
+		Debug.Log(p1);
 		string text = new JsonData
 		{
 			["appKey"] = getCommonProperty("app_key"),
@@ -2280,7 +2280,7 @@ public class PDSDK_PC
 			["channelId"] = getCommonProperty("channel_id"),
 			["ecid"] = getCommonProperty("ecid"),
 			["userId"] = aas_userId,
-			["type"] = _1,
+			["type"] = p2,
 			["isRealName"] = aas_isRealName,
 			["idcard"] = aas_idcard,
 			["isAdUser"] = aas_isAdUser,
@@ -2292,7 +2292,7 @@ public class PDSDK_PC
 		byte[] bytes = Encoding.UTF8.GetBytes(text);
 		Dictionary<string, string> dictionary = new Dictionary<string, string>();
 		dictionary.Add("Content-Type", "application/json;charset=utf-8");
-		WWW www = new WWW(_1, bytes, dictionary);
+		WWW www = new WWW(p1, bytes, dictionary);
 		yield return www;
 		if (www.error != null)
 		{
@@ -2304,18 +2304,18 @@ public class PDSDK_PC
 		if ((int)jsonData["code"] == 0)
 		{
 			int num = (int)jsonData["polling"];
-			if (_1 != "end")
+			if (p2 != "end")
 			{
 				aas_polling = num;
 			}
 			lastAASTicks = DateTime.Now.Ticks;
-			int num2 = (int)jsonData["playStatus"];
-			int num3 = (int)jsonData["remainTime"];
-			if (num3 > 0)
+			int p3 = (int)jsonData["playStatus"];
+			int num2 = (int)jsonData["remainTime"];
+			if (num2 > 0)
 			{
-				num3 /= 60000;
+				num2 /= 60000;
 			}
-			OpenAasTips(num2, num3 + 1);
+			OpenAasTips(p3, num2 + 1);
 		}
 	}
 
@@ -2333,22 +2333,22 @@ public class PDSDK_PC
 		PrintAdEventLog_online();
 	}
 
-	private static string decode(string _1, byte _1)
+	private static string decode(string p1, byte p2)
 	{
-		byte[] bytes = Encoding.UTF8.GetBytes(_1);
+		byte[] bytes = Encoding.UTF8.GetBytes(p1);
 		for (int i = 0; i < bytes.Length; i++)
 		{
-			bytes[i] ^= _1;
+			bytes[i] ^= p2;
 		}
 		return Encoding.UTF8.GetString(bytes);
 	}
 
-	private static string DefaultCallbackMessage(string _1, string _1)
+	private static string DefaultCallbackMessage(string p1, string p2)
 	{
 		return new JsonData
 		{
-			["code"] = _1,
-			["message"] = _1
+			["code"] = p1,
+			["message"] = p2
 		}.ToJson();
 	}
 }

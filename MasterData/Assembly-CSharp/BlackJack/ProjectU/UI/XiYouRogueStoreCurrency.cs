@@ -28,17 +28,17 @@ public class XiYouRogueStoreCurrency : UIControllerBase
 		m_clickAreaButton.onClick.AddListener(OnCurrencyClickCb);
 	}
 
-	public void ShowItem(int _1, int _1)
+	public void ShowItem(int p1, int p2)
 	{
-		m_currencyItemId = _1;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		m_currencyItemId = p1;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null)
 		{
-			Debug.LogError("itemConf == null:" + _1);
+			Debug.LogError("itemConf == null:" + p1);
 			return;
 		}
 		m_coinIcon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_coinCount.text = _1.ToString();
+		m_coinCount.text = p2.ToString();
 	}
 
 	private void OnCurrencyClickCb()

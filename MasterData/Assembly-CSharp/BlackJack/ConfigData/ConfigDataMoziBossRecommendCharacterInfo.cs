@@ -139,17 +139,17 @@ public sealed class ConfigDataMoziBossRecommendCharacterInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMoziBossRecommendCharacterInfo(ConfigDataMoziBossRecommendCharacterInfo _1)
+	public ConfigDataMoziBossRecommendCharacterInfo(ConfigDataMoziBossRecommendCharacterInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ContentId_ = _1.ContentId_;
-		Sort_ = _1.Sort_;
-		CharId_ = _1.CharId_;
-		ScoreOfReward_ = _1.ScoreOfReward_;
-		BufIds_ = _1.BufIds_.Clone();
-		IsSpecial_ = _1.IsSpecial_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ContentId_ = p1.ContentId_;
+		Sort_ = p1.Sort_;
+		CharId_ = p1.CharId_;
+		ScoreOfReward_ = p1.ScoreOfReward_;
+		BufIds_ = p1.BufIds_.Clone();
+		IsSpecial_ = p1.IsSpecial_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -159,51 +159,51 @@ public sealed class ConfigDataMoziBossRecommendCharacterInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMoziBossRecommendCharacterInfo);
+		return Equals(p1 as ConfigDataMoziBossRecommendCharacterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMoziBossRecommendCharacterInfo _1)
+	public bool Equals(ConfigDataMoziBossRecommendCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ContentId != _1.ContentId)
+		if (ContentId != p1.ContentId)
 		{
 			return false;
 		}
-		if (Sort != _1.Sort)
+		if (Sort != p1.Sort)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (ScoreOfReward != _1.ScoreOfReward)
+		if (ScoreOfReward != p1.ScoreOfReward)
 		{
 			return false;
 		}
-		if (!BufIds_.Equals(_1.BufIds_))
+		if (!BufIds_.Equals(p1.BufIds_))
 		{
 			return false;
 		}
-		if (IsSpecial != _1.IsSpecial)
+		if (IsSpecial != p1.IsSpecial)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -249,42 +249,42 @@ public sealed class ConfigDataMoziBossRecommendCharacterInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ContentId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ContentId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ContentId);
 		}
 		if (Sort != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Sort);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Sort);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CharId);
 		}
 		if (ScoreOfReward != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ScoreOfReward);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ScoreOfReward);
 		}
-		BufIds_.WriteTo(_1, _repeated_BufIds_codec);
+		BufIds_.WriteTo(p1, _repeated_BufIds_codec);
 		if (IsSpecial)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(IsSpecial);
+			p1.WriteRawTag(64);
+			p1.WriteBool(IsSpecial);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -325,36 +325,36 @@ public sealed class ConfigDataMoziBossRecommendCharacterInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMoziBossRecommendCharacterInfo _1)
+	public void MergeFrom(ConfigDataMoziBossRecommendCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ContentId != 0)
+		if (p1.ContentId != 0)
 		{
-			ContentId = _1.ContentId;
+			ContentId = p1.ContentId;
 		}
-		if (_1.Sort != 0)
+		if (p1.Sort != 0)
 		{
-			Sort = _1.Sort;
+			Sort = p1.Sort;
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		if (_1.ScoreOfReward != 0)
+		if (p1.ScoreOfReward != 0)
 		{
-			ScoreOfReward = _1.ScoreOfReward;
+			ScoreOfReward = p1.ScoreOfReward;
 		}
 		if (BufIds_ == CommonFields.DefaultInts)
 		{
 			BufIds_ = CommonFields.TempInts;
-			BufIds_.Add(_1.BufIds_);
+			BufIds_.Add(p1.BufIds_);
 			if (BufIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -366,47 +366,47 @@ public sealed class ConfigDataMoziBossRecommendCharacterInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			BufIds_.Add(_1.BufIds_);
+			BufIds_.Add(p1.BufIds_);
 		}
-		if (_1.IsSpecial)
+		if (p1.IsSpecial)
 		{
-			IsSpecial = _1.IsSpecial;
+			IsSpecial = p1.IsSpecial;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ContentId = _1.ReadInt32();
+				ContentId = p1.ReadInt32();
 				break;
 			case 32u:
-				Sort = _1.ReadInt32();
+				Sort = p1.ReadInt32();
 				break;
 			case 40u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 48u:
-				ScoreOfReward = _1.ReadInt32();
+				ScoreOfReward = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (BufIds_ == CommonFields.DefaultInts)
 				{
 					BufIds_ = CommonFields.TempInts;
-					BufIds_.AddEntriesFrom(_1, _repeated_BufIds_codec);
+					BufIds_.AddEntriesFrom(p1, _repeated_BufIds_codec);
 					if (BufIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -418,11 +418,11 @@ public sealed class ConfigDataMoziBossRecommendCharacterInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					BufIds_.AddEntriesFrom(_1, _repeated_BufIds_codec);
+					BufIds_.AddEntriesFrom(p1, _repeated_BufIds_codec);
 				}
 				break;
 			case 64u:
-				IsSpecial = _1.ReadBool();
+				IsSpecial = p1.ReadBool();
 				break;
 			}
 		}

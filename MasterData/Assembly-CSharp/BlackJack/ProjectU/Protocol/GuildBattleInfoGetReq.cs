@@ -46,12 +46,12 @@ public sealed class GuildBattleInfoGetReq : IMessage<GuildBattleInfoGetReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public GuildBattleInfoGetReq(GuildBattleInfoGetReq _1)
+	public GuildBattleInfoGetReq(GuildBattleInfoGetReq p1)
 		: this()
 	{
-		InfoTypes_ = _1.InfoTypes_.Clone();
-		Versions_ = _1.Versions_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InfoTypes_ = p1.InfoTypes_.Clone();
+		Versions_ = p1.Versions_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -61,31 +61,31 @@ public sealed class GuildBattleInfoGetReq : IMessage<GuildBattleInfoGetReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildBattleInfoGetReq);
+		return Equals(p1 as GuildBattleInfoGetReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildBattleInfoGetReq _1)
+	public bool Equals(GuildBattleInfoGetReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!InfoTypes_.Equals(_1.InfoTypes_))
+		if (!InfoTypes_.Equals(p1.InfoTypes_))
 		{
 			return false;
 		}
-		if (!Versions_.Equals(_1.Versions_))
+		if (!Versions_.Equals(p1.Versions_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -108,13 +108,13 @@ public sealed class GuildBattleInfoGetReq : IMessage<GuildBattleInfoGetReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		InfoTypes_.WriteTo(_1, _repeated_InfoTypes_codec);
-		Versions_.WriteTo(_1, _repeated_Versions_codec);
+		InfoTypes_.WriteTo(p1, _repeated_InfoTypes_codec);
+		Versions_.WriteTo(p1, _repeated_Versions_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,34 +132,34 @@ public sealed class GuildBattleInfoGetReq : IMessage<GuildBattleInfoGetReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildBattleInfoGetReq _1)
+	public void MergeFrom(GuildBattleInfoGetReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			InfoTypes_.Add(_1.InfoTypes_);
-			Versions_.Add(_1.Versions_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			InfoTypes_.Add(p1.InfoTypes_);
+			Versions_.Add(p1.Versions_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
 			case 10u:
-				InfoTypes_.AddEntriesFrom(_1, _repeated_InfoTypes_codec);
+				InfoTypes_.AddEntriesFrom(p1, _repeated_InfoTypes_codec);
 				break;
 			case 16u:
 			case 18u:
-				Versions_.AddEntriesFrom(_1, _repeated_Versions_codec);
+				Versions_.AddEntriesFrom(p1, _repeated_Versions_codec);
 				break;
 			}
 		}

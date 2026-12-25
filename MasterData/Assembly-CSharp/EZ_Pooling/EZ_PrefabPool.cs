@@ -37,13 +37,13 @@ public class EZ_PrefabPool
 		despawnedList.Clear();
 	}
 
-	public EZ_PrefabPool(List<Transform> _1)
+	public EZ_PrefabPool(List<Transform> p1)
 	{
 		spawnedList.Clear();
-		despawnedList = _1;
+		despawnedList = p1;
 	}
 
-	public Transform Spawn(Transform _1, Vector3 _1, Quaternion _1)
+	public Transform Spawn(Transform p1, Vector3 p2, Quaternion p3)
 	{
 		if (despawnedList.Count == 0)
 		{
@@ -53,12 +53,12 @@ public class EZ_PrefabPool
 				{
 					if (showDebugLog)
 					{
-						Debug.Log(_1.name + " has been recycled. Despawning and Spawning Immediately.");
+						Debug.Log(p1.name + " has been recycled. Despawning and Spawning Immediately.");
 					}
 					Despawn(spawnedList.get_Item(0));
-					return Spawn(_1, _1, _1);
+					return Spawn(p1, p2, p3);
 				}
-				Debug.LogWarning(_1.name + " has used up all the free preallocated instances. Please increase your Preload Amount.");
+				Debug.LogWarning(p1.name + " has used up all the free preallocated instances. Please increase your Preload Amount.");
 				return null;
 			}
 			if (enableHardLimit && spawnedList.Count >= hardLimit)
@@ -67,21 +67,21 @@ public class EZ_PrefabPool
 				{
 					if (showDebugLog)
 					{
-						Debug.Log(_1.name + " has been recycled. Despawning and Spawning Immediately.");
+						Debug.Log(p1.name + " has been recycled. Despawning and Spawning Immediately.");
 					}
 					Despawn(spawnedList.get_Item(0));
-					return Spawn(_1, _1, _1);
+					return Spawn(p1, p2, p3);
 				}
-				Debug.LogWarning(_1.name + " has already reached its hard limit. Please increase your hard limit Qty.");
+				Debug.LogWarning(p1.name + " has already reached its hard limit. Please increase your hard limit Qty.");
 				return null;
 			}
-			Transform transform = GameObjectInstanteUtil.Instantiate(_1, _1, _1);
-			transform.name = _1.name;
+			Transform transform = GameObjectInstanteUtil.Instantiate(p1, p2, p3);
+			transform.name = p1.name;
 			transform.SetParent(parentTransform, worldPositionStays: false);
 			despawnedList.Add(transform);
 			if (showDebugLog)
 			{
-				Debug.Log("EZ_PoolManager Instantiated an extra '" + _1.name);
+				Debug.Log("EZ_PoolManager Instantiated an extra '" + p1.name);
 			}
 		}
 		Transform transform2 = despawnedList.get_Item(0);
@@ -90,12 +90,12 @@ public class EZ_PrefabPool
 			Debug.LogWarning("User cannot destroy a gameobject while in the despawnedList.");
 			return null;
 		}
-		transform2.position = _1;
-		transform2.rotation = _1;
+		transform2.position = p2;
+		transform2.rotation = p3;
 		transform2.gameObject.SetActive(value: true);
 		if (showDebugLog)
 		{
-			Debug.Log("EZ_PoolManager spawned " + _1.name);
+			Debug.Log("EZ_PoolManager spawned " + p1.name);
 		}
 		transform2.BroadcastMessage("OnSpawned", SendMessageOptions.DontRequireReceiver);
 		despawnedList.Remove(transform2);
@@ -103,18 +103,18 @@ public class EZ_PrefabPool
 		return transform2;
 	}
 
-	public void Despawn(Transform _1)
+	public void Despawn(Transform p1)
 	{
-		_1.BroadcastMessage("OnDespawned", SendMessageOptions.DontRequireReceiver);
-		_1.gameObject.SetActive(value: false);
-		_1.SetParent(parentTransform, worldPositionStays: false);
+		p1.BroadcastMessage("OnDespawned", SendMessageOptions.DontRequireReceiver);
+		p1.gameObject.SetActive(value: false);
+		p1.SetParent(parentTransform, worldPositionStays: false);
 		if (showDebugLog)
 		{
-			Debug.Log("EZ_PoolManager despawned " + _1.name);
+			Debug.Log("EZ_PoolManager despawned " + p1.name);
 		}
-		if (spawnedList.Remove(_1))
+		if (spawnedList.Remove(p1))
 		{
-			despawnedList.Add(_1);
+			despawnedList.Add(p1);
 		}
 	}
 

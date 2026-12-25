@@ -258,25 +258,25 @@ public sealed class BagUIController : UIControllerBase
 
 	public event Action EventOnJewelryFilterButtonClick;
 
-	public UIProcess CreateShowUIProcess(bool _1 = false)
+	public UIProcess CreateShowUIProcess(bool p1 = false)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show1" : "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show1" : "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(BagType _1, List<BagItem> _1, BagItem _1, int _1 = 1, bool _1 = false)
+	public void UpdateView(BagType p1, List<BagItem> p2, BagItem p3, int p4 = 1, bool p5 = false)
 	{
-		m_displayType = _1;
-		m_bagCache = _1;
-		m_curbagItem = _1;
-		m_isAscend = _1;
-		UpdateBagList(_1);
+		m_displayType = p1;
+		m_bagCache = p2;
+		m_curbagItem = p3;
+		m_isAscend = p4;
+		UpdateBagList(p5);
 		TroggleUpdate();
 		SetItemInfopanel(m_curbagItem);
 		UpdateOtherButton();
 	}
 
-	public void UpdateBagList(bool _1)
+	public void UpdateBagList(bool p1)
 	{
 		if (m_bagCache.Count > 0 && m_curbagItem == null)
 		{
@@ -289,7 +289,7 @@ public sealed class BagUIController : UIControllerBase
 		if (m_curbagItem != null)
 		{
 			_ = m_loopScrollView.normalizedPosition;
-			m_loopScrollView.RefillCells((!_1) ? m_loopScrollView.StartItemIndex : 0, _1);
+			m_loopScrollView.RefillCells((!p1) ? m_loopScrollView.StartItemIndex : 0, p1);
 		}
 		else
 		{
@@ -297,11 +297,11 @@ public sealed class BagUIController : UIControllerBase
 		}
 		UpdatePointScrollViewRect();
 		UpdatePatternScrollViewRect();
-		if ((m_curbagItem == null) | _1)
+		if ((m_curbagItem == null) | p1)
 		{
 			ResetScrollViewToTop();
 		}
-		m_upLimit.SetActiveSafely(_1: false);
+		m_upLimit.SetActiveSafely(p2: false);
 		if (m_displayType == BagType.BagType_Soul || m_displayType == BagType.BagType_EnchantmentScroll)
 		{
 			m_upLimit.SetActiveSafely(m_bagCache.Count > 250);
@@ -319,11 +319,11 @@ public sealed class BagUIController : UIControllerBase
 		m_isAscend = 1;
 	}
 
-	public void UpdateJeweryFilterButton(bool _1)
+	public void UpdateJeweryFilterButton(bool p1)
 	{
 		if (m_displayType == BagType.BagType_EnchantmentScroll && !(null == m_jewelryFilterButtonCtrl))
 		{
-			m_jewelryFilterButtonCtrl.SetToUIStateExtra(_1 ? "Select" : "UnSelect");
+			m_jewelryFilterButtonCtrl.SetToUIStateExtra(p1 ? "Select" : "UnSelect");
 		}
 	}
 
@@ -352,14 +352,14 @@ public sealed class BagUIController : UIControllerBase
 		}
 		m_inputField.onEndEdit.AddListener(OnUserFieldTextChange);
 		m_lockState.onClick.AddListener(OnLockItemCb);
-		m_loopScrollView.onValueChanged.AddListener(delegate
+		m_loopScrollView.onValueChanged.AddListener((Vector2 p1) =>
 		{
 			RectTransform component = m_scrollViewPointContent.GetComponent<RectTransform>();
 			RectTransform component2 = m_scrollViewBagItemContent.GetComponent<RectTransform>();
 			component.anchoredPosition = component2.anchoredPosition;
 		});
 		m_pointInsPool.Setup(m_listScrollViewPointTemplateObj, m_scrollViewPointContent);
-		m_patternImage.SetActiveSafely(_1: false);
+		m_patternImage.SetActiveSafely(p2: false);
 		m_pattenLeftImgInsPool.Setup(m_patternImage, m_leftPatternList);
 		m_pattenRightImgInsPool.Setup(m_patternImage, m_rightPatternList);
 	}
@@ -381,8 +381,8 @@ public sealed class BagUIController : UIControllerBase
 		int num = 8;
 		for (int i = 0; i < num; i++)
 		{
-			m_pattenLeftImgInsPool.Allocate(out var );
-			m_pattenRightImgInsPool.Allocate(out );
+			m_pattenLeftImgInsPool.Allocate(out var p);
+			m_pattenRightImgInsPool.Allocate(out p);
 		}
 	}
 
@@ -396,34 +396,34 @@ public sealed class BagUIController : UIControllerBase
 		m_listItemPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		CommonItemIconUIController component = _1.gameObject.GetComponent<CommonItemIconUIController>();
+		CommonItemIconUIController component = p2.gameObject.GetComponent<CommonItemIconUIController>();
 		component.Init();
 		component.RegisterItemClickEvent(OnBagItemClick);
 		component.RegisterItemNeedFillEvent(OnBagItemNeedFill);
 		m_itemCtrlList.Add(component);
 	}
 
-	private void OnBagItemClick(UIControllerBase _1)
+	private void OnBagItemClick(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (commonItemIconUIController == null || commonItemIconUIController.BagItem == null || m_curbagItem == commonItemIconUIController.BagItem)
 		{
 			return;
 		}
 		foreach (CommonItemIconUIController itemCtrl in m_itemCtrlList)
 		{
-			itemCtrl.ShowFrame(_1: false);
+			itemCtrl.ShowFrame(p1: false);
 		}
-		commonItemIconUIController.ShowFrame(_1: true);
+		commonItemIconUIController.ShowFrame(p1: true);
 		m_curbagItem = commonItemIconUIController.BagItem;
 		SetItemInfopanel(m_curbagItem);
 	}
 
-	private void OnBagItemNeedFill(UIControllerBase _1)
+	private void OnBagItemNeedFill(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (commonItemIconUIController == null)
 		{
 			return;
@@ -432,18 +432,18 @@ public sealed class BagUIController : UIControllerBase
 		int num = itemIndex % 5;
 		if (num == 0 || num == 2 || num == 4)
 		{
-			commonItemIconUIController.ShowListUpState(_1: true);
+			commonItemIconUIController.ShowListUpState(p1: true);
 		}
 		else
 		{
-			commonItemIconUIController.ShowListUpState(_1: false);
+			commonItemIconUIController.ShowListUpState(p1: false);
 		}
 		if (itemIndex < m_bagCache.Count)
 		{
 			BagItem bagItem = m_bagCache.get_Item(itemIndex);
 			if (bagItem.m_type == ItemType.ItemType_Soul || bagItem.m_type == ItemType.ItemType_EnchantmentScroll)
 			{
-				commonItemIconUIController.SetItemInfo(bagItem, _1: false, CharacterDetailDataType.Normal);
+				commonItemIconUIController.SetItemInfo(bagItem, p2: false);
 			}
 			else
 			{
@@ -468,7 +468,7 @@ public sealed class BagUIController : UIControllerBase
 		else
 		{
 			commonItemIconUIController.SetNoItemInfo();
-			commonItemIconUIController.SetNoItemState(_1: true);
+			commonItemIconUIController.SetNoItemState(p1: true);
 		}
 	}
 
@@ -519,48 +519,48 @@ public sealed class BagUIController : UIControllerBase
 		}
 	}
 
-	private void SetItemInfopanel(BagItem _1)
+	private void SetItemInfopanel(BagItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_detailUIStateCtl.SetToUIStateExtra("Empty", true);
-			m_itemInfoItemCountBg.SetActiveSafely(_1: false);
-			m_soulDetailCtrl.SetActiveSafely(_1: false);
-			m_lockState.SetActiveSafely(_1: false);
-			m_suitTextGroup.SetActiveSafely(_1: false);
-			m_arrangeButton.SetActiveSafely(_1: false);
-			m_zhuanShu.SetActiveSafely(_1: false);
-			m_timeLimit.SetActiveSafely(_1: false);
-			m_timeLimitGroup.SetActiveSafely(_1: false);
-			m_autoDecomposedBtn.SetActiveSafely(_1: false);
+			m_detailUIStateCtl.SetToUIStateExtra("Empty", p2: true);
+			m_itemInfoItemCountBg.SetActiveSafely(p2: false);
+			m_soulDetailCtrl.SetActiveSafely(p2: false);
+			m_lockState.SetActiveSafely(p2: false);
+			m_suitTextGroup.SetActiveSafely(p2: false);
+			m_arrangeButton.SetActiveSafely(p2: false);
+			m_zhuanShu.SetActiveSafely(p2: false);
+			m_timeLimit.SetActiveSafely(p2: false);
+			m_timeLimitGroup.SetActiveSafely(p2: false);
+			m_autoDecomposedBtn.SetActiveSafely(p2: false);
 			return;
 		}
-		m_zhuanShu.SetActiveSafely(SpecificMaterialUtility.IsExclusiveMaterial(_1.m_itemId, out var _));
-		m_timeLimit.SetActiveSafely(SpecificMaterialUtility.IsTimeLimitItem(_1.m_itemId, out var _3, out var _4));
-		if (!string.IsNullOrEmpty(_4))
+		m_zhuanShu.SetActiveSafely(SpecificMaterialUtility.IsExclusiveMaterial(p1.m_itemId, out var _));
+		m_timeLimit.SetActiveSafely(SpecificMaterialUtility.IsTimeLimitItem(p1.m_itemId, out var p3, out var p4));
+		if (!string.IsNullOrEmpty(p4))
 		{
-			m_timeLimit.SetToUIStateExtra(_4);
-			TimeSpan timeSpan = _3 - GameStaticVar.playerContext.GetCurrServerTime();
+			m_timeLimit.SetToUIStateExtra(p4);
+			TimeSpan timeSpan = p3 - GameStaticVar.playerContext.GetCurrServerTime();
 			m_timeLimitText.SetTextSafely(UIUtility.TimeSpanToString((timeSpan > TimeSpan.Zero) ? timeSpan : TimeSpan.Zero));
-			m_timeLimitGroup.SetActiveSafely(_1: true);
+			m_timeLimitGroup.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_timeLimitGroup.SetActiveSafely(_1: false);
+			m_timeLimitGroup.SetActiveSafely(p2: false);
 		}
 		m_deScrollRect.normalizedPosition = Vector2.one;
-		m_soulDetailCtrl.SetActiveSafely(_1: false);
-		if (_1.m_type == ItemType.ItemType_Soul)
+		m_soulDetailCtrl.SetActiveSafely(p2: false);
+		if (p1.m_type == ItemType.ItemType_Soul)
 		{
-			m_detailUIStateCtl.SetActiveSafely(_1: false);
-			m_soulDetailCtrl.SetActiveSafely(_1: true);
-			m_soulDetailCtrl.ShowSoulView(_1 as SoulItemInfo);
+			m_detailUIStateCtl.SetActiveSafely(p2: false);
+			m_soulDetailCtrl.SetActiveSafely(p2: true);
+			m_soulDetailCtrl.ShowSoulView(p1 as SoulItemInfo);
 		}
 		else
 		{
 			m_detailUIStateCtl.SetToUIStateExtra("Normal");
-			m_itemInfoName.text = UIUtility.GetItemName(_1.m_itemId, _1.m_type);
-			string itemDesc = UIUtility.GetItemDesc(_1.m_itemId, _1.m_type);
+			m_itemInfoName.text = UIUtility.GetItemName(p1.m_itemId, p1.m_type);
+			string itemDesc = UIUtility.GetItemDesc(p1.m_itemId, p1.m_type);
 			if ((object)m_itemInfoDesc != null)
 			{
 				m_itemInfoDesc.SetContentText(itemDesc);
@@ -569,45 +569,45 @@ public sealed class BagUIController : UIControllerBase
 			{
 				m_itemInfoDesc.text = UnderscoreLinkText.ReplaceLink(itemDesc);
 			}
-			m_propState.SetActiveSafely(_1: false);
-			UIUtility.SetItemIcon(m_itemInfoIcon, _1.m_itemId, _1.m_type);
+			m_propState.SetActiveSafely(p2: false);
+			UIUtility.SetItemIcon(m_itemInfoIcon, p1.m_itemId, p1.m_type);
 		}
 		UpdateBtnGroup();
 		m_orderButton.GetComponent<CommonUIStateController>().SetToUIStateExtra((m_isAscend == 1) ? "Down" : "UP");
-		m_lockState.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1.IsLocked ? "Lock" : "Unlock", true);
-		m_lockState.SetActiveSafely(_1: false);
-		if (_1.m_type == ItemType.ItemType_EnchantmentScroll)
+		m_lockState.GetComponent<CommonUIStateController>().SetToUIStateExtra(p1.IsLocked ? "Lock" : "Unlock", p2: true);
+		m_lockState.SetActiveSafely(p2: false);
+		if (p1.m_type == ItemType.ItemType_EnchantmentScroll)
 		{
-			m_lockState.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ItemDecompose, _1: false));
+			m_lockState.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ItemDecompose, p2: false));
 		}
-		m_itemInfoTitleText.SetActiveSafely(_1: true);
-		m_itemInfoNumText.text = ((_1.m_count > 999) ? "+999" : _1.m_count.ToString());
-		m_itemInfoItemCountBg.SetActiveSafely(_1: true);
-		m_itemInfoNumText.SetActiveSafely(_1: true);
+		m_itemInfoTitleText.SetActiveSafely(p2: true);
+		m_itemInfoNumText.text = ((p1.m_count > 999) ? "+999" : p1.m_count.ToString());
+		m_itemInfoItemCountBg.SetActiveSafely(p2: true);
+		m_itemInfoNumText.SetActiveSafely(p2: true);
 		if (m_displayType == BagType.BagType_Soul || m_displayType == BagType.BagType_EnchantmentScroll)
 		{
-			m_itemInfoTitleText.SetActiveSafely(_1: false);
-			m_itemInfoItemCountBg.SetActiveSafely(_1: false);
-			m_itemInfoNumText.SetActiveSafely(_1: false);
+			m_itemInfoTitleText.SetActiveSafely(p2: false);
+			m_itemInfoItemCountBg.SetActiveSafely(p2: false);
+			m_itemInfoNumText.SetActiveSafely(p2: false);
 		}
-		UpdateSuitInfo(_1);
+		UpdateSuitInfo(p1);
 	}
 
-	private void UpdateSuitInfo(BagItem _1)
+	private void UpdateSuitInfo(BagItem p1)
 	{
-		m_suitTextGroup.SetActiveSafely(_1: false);
-		if (m_displayType == BagType.BagType_EnchantmentScroll && ConfigDataLoader.Instance.JewelrySuitInfoGet(_1.m_itemId) != null)
+		m_suitTextGroup.SetActiveSafely(p2: false);
+		if (m_displayType == BagType.BagType_EnchantmentScroll && ConfigDataLoader.Instance.JewelrySuitInfoGet(p1.m_itemId) != null)
 		{
-			m_suitTextGroup.SetActiveSafely(_1: true);
-			ConfigDataJewelrySuitInfo configDataJewelrySuitInfo = ConfigDataLoader.Instance.JewelrySuitInfoGet(_1.m_itemId);
+			m_suitTextGroup.SetActiveSafely(p2: true);
+			ConfigDataJewelrySuitInfo configDataJewelrySuitInfo = ConfigDataLoader.Instance.JewelrySuitInfoGet(p1.m_itemId);
 			string format = "『<link type=item>{0}</link>』";
-			m_suitInfoNameText.text = string.Format(format, ConfigDataUtils._0024MGb(configDataJewelrySuitInfo.NameStrKey));
+			m_suitInfoNameText.text = string.Format(format, ConfigDataUtils._0024Shb(configDataJewelrySuitInfo.NameStrKey));
 		}
 	}
 
 	private void UpdateOtherButton()
 	{
-		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulFilter, _1: false);
+		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulFilter, p2: false);
 		bool flag2 = m_displayType == BagType.BagType_Soul;
 		m_dissovleSoulButton.SetActiveSafely(flag & flag2);
 		m_jewelryFilterButton.SetActiveSafely(m_displayType == BagType.BagType_EnchantmentScroll);
@@ -617,15 +617,15 @@ public sealed class BagUIController : UIControllerBase
 	{
 		if (m_curbagItem == null)
 		{
-			m_arrangeButton.SetActiveSafely(_1: false);
+			m_arrangeButton.SetActiveSafely(p2: false);
 			return;
 		}
-		m_itemUseButton.gameObject.SetActiveSafely(_1: false);
-		m_useRedMark.SetActiveSafely(_1: false);
+		m_itemUseButton.gameObject.SetActiveSafely(p2: false);
+		m_useRedMark.SetActiveSafely(p2: false);
 		ItemFunType itemFunType = UIUtility.GetItemFunType(m_curbagItem.m_itemId, m_curbagItem.m_type);
 		if (itemFunType == ItemFunType.ItemFunType_TreasureBox || itemFunType == ItemFunType.ItemFunType_AddEnergy || itemFunType == ItemFunType.ItemFunType_SelfSkinBox || itemFunType == ItemFunType.ItemFunType_TriggerDialog || itemFunType == ItemFunType.ItemFunType_AddPlayerExp || itemFunType == ItemFunType.ItemFunType_SelfTreasureBox || itemFunType == ItemFunType.ItemFunType_AddJiuruTowerLeftTimes || itemFunType == ItemFunType.ItemFunType_AddSecretsDailyRewardTimes || m_curbagItem.m_type == ItemType.ItemType_Shenlinjindan || itemFunType == ItemFunType.ItemFunType_UnlockDelegateMission || itemFunType == ItemFunType.ItemFunType_AddCliqueChallengeSweep)
 		{
-			m_itemUseButton.SetActiveSafely(_1: true);
+			m_itemUseButton.SetActiveSafely(p2: true);
 		}
 		else
 		{
@@ -634,40 +634,40 @@ public sealed class BagUIController : UIControllerBase
 			case ItemFunType.ItemFunType_SoulParticle:
 			{
 				ConfigDataSoulRarityInfo soulRarityInfoByParticleId = BagUtilty.GetSoulRarityInfoByParticleId(m_curbagItem.m_itemId);
-				bool flag2 = soulRarityInfoByParticleId != null && m_curbagItem.m_count >= soulRarityInfoByParticleId.SoulParticleCount;
-				m_itemUseButton.SetActiveSafely(flag2);
-				m_useRedMark.SetActiveSafely(flag2);
+				bool p2 = soulRarityInfoByParticleId != null && m_curbagItem.m_count >= soulRarityInfoByParticleId.SoulParticleCount;
+				m_itemUseButton.SetActiveSafely(p2);
+				m_useRedMark.SetActiveSafely(p2);
 				break;
 			}
 			case ItemFunType.ItemFunType_ComposeRecipe:
 				if (m_curbagItem.ItemConfig.FunParams.Count == 3)
 				{
 					int num = m_curbagItem.ItemConfig.FunParams.get_Item(2);
-					bool flag = m_curbagItem.m_count >= num;
-					m_itemUseButton.SetActiveSafely(flag);
-					m_useRedMark.SetActiveSafely(flag);
+					bool p = m_curbagItem.m_count >= num;
+					m_itemUseButton.SetActiveSafely(p);
+					m_useRedMark.SetActiveSafely(p);
 				}
 				break;
 			}
 		}
-		m_arrangeButton.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulArrage, _1: false) && m_displayType == BagType.BagType_Soul);
+		m_arrangeButton.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulArrage, p2: false) && m_displayType == BagType.BagType_Soul);
 		m_soulButton.SetActiveSafely(m_displayType == BagType.BagType_Soul);
-		bool flag3 = m_bagCache != null && m_bagCache.Count > 0;
-		bool flag4 = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulPropRefine, _1: false);
-		m_soulRefineButton.SetActiveSafely((m_displayType == BagType.BagType_Soul) & flag3 & flag4);
-		bool flag5 = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Suhun, _1: false);
-		m_soulSuHunButton.SetActiveSafely((m_displayType == BagType.BagType_Soul) & flag3 & flag5);
+		bool flag = m_bagCache != null && m_bagCache.Count > 0;
+		bool flag2 = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulPropRefine, p2: false);
+		m_soulRefineButton.SetActiveSafely((m_displayType == BagType.BagType_Soul) & flag & flag2);
+		bool flag3 = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Suhun, p2: false);
+		m_soulSuHunButton.SetActiveSafely((m_displayType == BagType.BagType_Soul) & flag & flag3);
 		m_recommendButton.SetActiveSafely(m_displayType == BagType.BagType_EnchantmentScroll);
-		m_autoDecomposedBtn.SetActiveSafely(m_displayType == BagType.BagType_Item && GameStaticVar.gamePlayer._0024BUD(GameFunctionType.GameFunctionType_TreasureBoxAutoDecompose) && TreasureBoxAutoDecomposeUITask.HaveDecomposeTreasureBox());
+		m_autoDecomposedBtn.SetActiveSafely(m_displayType == BagType.BagType_Item && GameStaticVar.gamePlayer._0024DVD(GameFunctionType.GameFunctionType_TreasureBoxAutoDecompose) && TreasureBoxAutoDecomposeUITask.HaveDecomposeTreasureBox());
 	}
 
 	private int GetSelectableMaxCount()
 	{
 		int num = 0;
-		num = m_playerContext.GamePlayer._0024Qtd(m_curbagItem.m_itemId, m_curbagItem.m_type);
-		if (ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId) == m_curbagItem.m_itemId)
+		num = m_playerContext.GamePlayer._0024Sud(m_curbagItem.m_itemId, m_curbagItem.m_type);
+		if (ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_EngeryFishItemId) == m_curbagItem.m_itemId)
 		{
-			num = Mathf.Min(num, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxFishPerClick));
+			num = Mathf.Min(num, ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_MaxFishPerClick));
 		}
 		else if (m_curbagItem.ItemConfig.FunType == ItemFunType.ItemFunType_SoulParticle)
 		{
@@ -761,7 +761,7 @@ public sealed class BagUIController : UIControllerBase
 
 	private void OnUseItemBackBtnCb()
 	{
-		m_userUIStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_userUIStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			Debug.Log("OnUseItemBackBtnCb  end!!!");
 		});
@@ -785,14 +785,14 @@ public sealed class BagUIController : UIControllerBase
 		UpdateUsePanel(selectableMaxCount);
 	}
 
-	private void UpdateUsePanel(int _1)
+	private void UpdateUsePanel(int p1)
 	{
 		int selectableMaxCount = GetSelectableMaxCount();
-		_1 = Mathf.Clamp(_1, 1, selectableMaxCount);
-		m_inputField.text = _1.ToString();
-		m_minusButtonStateCtrl.SetToUIStateExtra((_1 == 1) ? "Grey" : "Normal");
-		m_addButtonStateCtrl.SetToUIStateExtra((_1 == selectableMaxCount) ? "Grey" : "Normal");
-		m_maxButtonStateCtrl.SetToUIStateExtra((_1 == selectableMaxCount) ? "Grey" : "Normal");
+		p1 = Mathf.Clamp(p1, 1, selectableMaxCount);
+		m_inputField.text = p1.ToString();
+		m_minusButtonStateCtrl.SetToUIStateExtra((p1 == 1) ? "Grey" : "Normal");
+		m_addButtonStateCtrl.SetToUIStateExtra((p1 == selectableMaxCount) ? "Grey" : "Normal");
+		m_maxButtonStateCtrl.SetToUIStateExtra((p1 == selectableMaxCount) ? "Grey" : "Normal");
 		m_maxButtonTextStateCtrl.SetToUIStateExtra(GetUsePanelMaxButtonStateName());
 	}
 
@@ -804,7 +804,7 @@ public sealed class BagUIController : UIControllerBase
 			return;
 		}
 		m_inputField.text = "";
-		m_userUIStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_userUIStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			switch (UIUtility.GetItemFunType(m_curbagItem.m_itemId, m_curbagItem.m_type))
 			{
@@ -830,16 +830,16 @@ public sealed class BagUIController : UIControllerBase
 		});
 	}
 
-	private void OnUserFieldTextChange(string _1)
+	private void OnUserFieldTextChange(string p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = m_inputField.text;
+			p1 = m_inputField.text;
 		}
-		if (_1 != "")
+		if (p1 != "")
 		{
 			int result = 0;
-			int.TryParse(_1, out result);
+			int.TryParse(p1, out result);
 			int selectableMaxCount = GetSelectableMaxCount();
 			if (selectableMaxCount < result)
 			{
@@ -888,38 +888,38 @@ public sealed class BagUIController : UIControllerBase
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("item") && int.TryParse(_1, out var result) && ConfigDataLoader.Instance.GetConfigDataItemInfo(result) != null)
+		if (p1.Equals("item") && int.TryParse(p2, out var result) && ConfigDataLoader.Instance.GetConfigDataItemInfo(result) != null)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(result);
 			CommonItemIconUIController.ShowDefaultItemClickDesc(configDataItemInfo.ItemType, configDataItemInfo.ID, m_itemInfoDesc.gameObject);
 		}
-		else if (_1.Equals("JewelrySuitInfo"))
+		else if (p1.Equals("JewelrySuitInfo"))
 		{
 			ShowEnchantmentTipUI();
 		}
 		else
 		{
-			UIUtility.OnContentLinkTextClick(_1, _1, m_itemInfoDesc.gameObject);
+			UIUtility.OnContentLinkTextClick(p1, p2, m_itemInfoDesc.gameObject);
 		}
 	}
 
-	private void OnSuitLinkCb(string _1)
+	private void OnSuitLinkCb(string p1)
 	{
 		ShowEnchantmentTipUI();
 	}
 
 	private void ShowEnchantmentTipUI()
 	{
-		int num = GameStaticVar.gamePlayer._0024whD(m_curbagItem.InstanceId);
-		StaticActor staticActor = ((num > 0) ? (GameStaticVar.gamePlayer._0024qmD(num) as StaticActor) : null);
-		EnchantmentTipUITask.StartUITask(m_curbagItem, staticActor);
+		int num = GameStaticVar.gamePlayer._0024yiD(m_curbagItem.InstanceId);
+		StaticActor p = ((num > 0) ? (GameStaticVar.gamePlayer._0024snD(num) as StaticActor) : null);
+		EnchantmentTipUITask.StartUITask(m_curbagItem, p);
 	}
 
 	private string GetUsePanelMaxButtonStateName()
 	{
-		if (ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId) == m_curbagItem.m_itemId)
+		if (ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_EngeryFishItemId) == m_curbagItem.m_itemId)
 		{
 			return "Food";
 		}

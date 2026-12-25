@@ -61,12 +61,12 @@ public sealed class FaBaoChallengeBattleStartReq : IMessage<FaBaoChallengeBattle
 	}
 
 	[DebuggerNonUserCode]
-	public FaBaoChallengeBattleStartReq(FaBaoChallengeBattleStartReq _1)
+	public FaBaoChallengeBattleStartReq(FaBaoChallengeBattleStartReq p1)
 		: this()
 	{
-		LevelDifficulty_ = _1.LevelDifficulty_;
-		LevelNumber_ = _1.LevelNumber_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LevelDifficulty_ = p1.LevelDifficulty_;
+		LevelNumber_ = p1.LevelNumber_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class FaBaoChallengeBattleStartReq : IMessage<FaBaoChallengeBattle
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FaBaoChallengeBattleStartReq);
+		return Equals(p1 as FaBaoChallengeBattleStartReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FaBaoChallengeBattleStartReq _1)
+	public bool Equals(FaBaoChallengeBattleStartReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LevelDifficulty != _1.LevelDifficulty)
+		if (LevelDifficulty != p1.LevelDifficulty)
 		{
 			return false;
 		}
-		if (LevelNumber != _1.LevelNumber)
+		if (LevelNumber != p1.LevelNumber)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class FaBaoChallengeBattleStartReq : IMessage<FaBaoChallengeBattle
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LevelDifficulty != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LevelDifficulty);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LevelDifficulty);
 		}
 		if (LevelNumber != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LevelNumber);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LevelNumber);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class FaBaoChallengeBattleStartReq : IMessage<FaBaoChallengeBattle
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FaBaoChallengeBattleStartReq _1)
+	public void MergeFrom(FaBaoChallengeBattleStartReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LevelDifficulty != 0)
+			if (p1.LevelDifficulty != 0)
 			{
-				LevelDifficulty = _1.LevelDifficulty;
+				LevelDifficulty = p1.LevelDifficulty;
 			}
-			if (_1.LevelNumber != 0)
+			if (p1.LevelNumber != 0)
 			{
-				LevelNumber = _1.LevelNumber;
+				LevelNumber = p1.LevelNumber;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LevelDifficulty = _1.ReadInt32();
+				LevelDifficulty = p1.ReadInt32();
 				break;
 			case 16u:
-				LevelNumber = _1.ReadInt32();
+				LevelNumber = p1.ReadInt32();
 				break;
 			}
 		}

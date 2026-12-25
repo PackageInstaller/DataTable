@@ -7,23 +7,23 @@ internal sealed class TaiWuXiShuaiMainMapPositionComponent : TaiWuMapComponentBa
 {
 	private IReadOnlyList<TaiWuXiShuaiMainNodeViewData> m_nodeList;
 
-	public void UpdateInfo(IReadOnlyList<TaiWuXiShuaiMainNodeViewData> _1)
+	public void UpdateInfo(IReadOnlyList<TaiWuXiShuaiMainNodeViewData> p1)
 	{
-		m_nodeList = _1;
+		m_nodeList = p1;
 	}
 
-	public bool TryGetMapAnchoredPosition(out Vector2 _1)
+	public bool TryGetMapAnchoredPosition(out Vector2 p1)
 	{
-		_1 = Vector2.zero;
+		p1 = Vector2.zero;
 		if (Owner == null || Owner.MapScrollContent == null)
 		{
 			return false;
 		}
-		_1 = Owner.MapScrollContent.anchoredPosition;
+		p1 = Owner.MapScrollContent.anchoredPosition;
 		return true;
 	}
 
-	public bool RestoreMapAnchoredPosition(Vector2 _1)
+	public bool RestoreMapAnchoredPosition(Vector2 p1)
 	{
 		if (Owner == null || Owner.MapScrollContent == null || Owner.MapViewport == null)
 		{
@@ -34,14 +34,14 @@ internal sealed class TaiWuXiShuaiMainMapPositionComponent : TaiWuMapComponentBa
 			Owner.MapScrollRect.StopMovement();
 			Owner.MapScrollRect.velocity = Vector2.zero;
 		}
-		Owner.MapScrollContent.anchoredPosition = TaiWuMapViewportComponent.ClampContentPosition(Owner.MapScrollContent, Owner.MapViewport, _1);
+		Owner.MapScrollContent.anchoredPosition = TaiWuMapViewportComponent.ClampContentPosition(Owner.MapScrollContent, Owner.MapViewport, p1);
 		return true;
 	}
 
 	public bool FocusFirstUnlockedNode()
 	{
-		TaiWuXiShuaiMainNodeViewData taiWuXiShuaiMainNodeViewData = FindFirstUnlockedNode();
-		return FocusNode(taiWuXiShuaiMainNodeViewData);
+		TaiWuXiShuaiMainNodeViewData p = FindFirstUnlockedNode();
+		return FocusNode(p);
 	}
 
 	public override void Clear()
@@ -49,13 +49,13 @@ internal sealed class TaiWuXiShuaiMainMapPositionComponent : TaiWuMapComponentBa
 		m_nodeList = null;
 	}
 
-	private bool FocusNode(TaiWuXiShuaiMainNodeViewData _1)
+	private bool FocusNode(TaiWuXiShuaiMainNodeViewData p1)
 	{
-		if (Owner == null || _1 == null || _1.LinkageMapClientId != Owner.CurrentMapId)
+		if (Owner == null || p1 == null || p1.LinkageMapClientId != Owner.CurrentMapId)
 		{
 			return false;
 		}
-		return Owner.FocusGrid(_1.GridX, _1.GridY);
+		return Owner.FocusGrid(p1.GridX, p1.GridY);
 	}
 
 	private TaiWuXiShuaiMainNodeViewData FindFirstUnlockedNode()
@@ -75,8 +75,8 @@ internal sealed class TaiWuXiShuaiMainMapPositionComponent : TaiWuMapComponentBa
 		return null;
 	}
 
-	private static bool IsDefaultFocusNode(TaiWuXiShuaiMainNodeViewData _1)
+	private static bool IsDefaultFocusNode(TaiWuXiShuaiMainNodeViewData p1)
 	{
-		return TaiWuXiShuaiViewDataUtility.IsMainMapNodeVisible(_1);
+		return TaiWuXiShuaiViewDataUtility.IsMainMapNodeVisible(p1);
 	}
 }

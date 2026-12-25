@@ -22,11 +22,11 @@ public struct Triangle3Triangle3Intr
 
 	public Vector3D Point5;
 
-	public Vector3D this[int _1]
+	public Vector3D this[int p1]
 	{
 		get
 		{
-			return _1 switch
+			return p1 switch
 			{
 				0 => Point0, 
 				1 => Point1, 
@@ -39,7 +39,7 @@ public struct Triangle3Triangle3Intr
 		}
 		internal set
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case 0:
 				Point0 = value;

@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class GDTribulationBossBattleCompletedInfo
 {
 	[CompilerGenerated]
-	private int _0024ugA;
+	private int _0024mGA;
 
 	[CompilerGenerated]
-	private string _0024UgA;
+	private string _0024MGA;
 
 	[CompilerGenerated]
-	private Dictionary<int, List<GDTribulationBattleRecordInfo>> _0024vgA;
+	private Dictionary<int, List<GDTribulationBattleRecordInfo>> _0024nGA;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ugA;
+			return _0024mGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ugA = value;
+			_0024mGA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class GDTribulationBossBattleCompletedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UgA;
+			return _0024MGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UgA = value;
+			_0024MGA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class GDTribulationBossBattleCompletedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vgA;
+			return _0024nGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vgA = value;
+			_0024nGA = value;
 		}
 	}
 

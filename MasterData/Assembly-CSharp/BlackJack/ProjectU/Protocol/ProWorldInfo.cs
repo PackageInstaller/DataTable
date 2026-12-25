@@ -61,12 +61,12 @@ public sealed class ProWorldInfo : IMessage<ProWorldInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public ProWorldInfo(ProWorldInfo _1)
+	public ProWorldInfo(ProWorldInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		PlayerStayWayPointId_ = _1.PlayerStayWayPointId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		PlayerStayWayPointId_ = p1.PlayerStayWayPointId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProWorldInfo : IMessage<ProWorldInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProWorldInfo);
+		return Equals(p1 as ProWorldInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProWorldInfo _1)
+	public bool Equals(ProWorldInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (PlayerStayWayPointId != _1.PlayerStayWayPointId)
+		if (PlayerStayWayPointId != p1.PlayerStayWayPointId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProWorldInfo : IMessage<ProWorldInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (PlayerStayWayPointId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(PlayerStayWayPointId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(PlayerStayWayPointId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProWorldInfo : IMessage<ProWorldInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProWorldInfo _1)
+	public void MergeFrom(ProWorldInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.PlayerStayWayPointId != 0)
+			if (p1.PlayerStayWayPointId != 0)
 			{
-				PlayerStayWayPointId = _1.PlayerStayWayPointId;
+				PlayerStayWayPointId = p1.PlayerStayWayPointId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				PlayerStayWayPointId = _1.ReadInt32();
+				PlayerStayWayPointId = p1.ReadInt32();
 				break;
 			}
 		}

@@ -28,23 +28,23 @@ public class YiJianLuBookHeroCard : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_redPoint.SetActiveSafely(_1: false);
+		m_redPoint.SetActiveSafely(p2: false);
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
-	public void SetSelectState(bool _1)
+	public void SetSelectState(bool p1)
 	{
-		m_imgSelect.SetActiveSafely(_1);
+		m_imgSelect.SetActiveSafely(p1);
 	}
 
-	public void Inflate(ConfigDataSwordCompetitionCharacterInfo _1)
+	public void Inflate(ConfigDataSwordCompetitionCharacterInfo p1)
 	{
-		Data = _1;
-		m_imgHead.SetSpriteSafely(AssetUtility.GetSprite(_1.HeadImage));
+		Data = p1;
+		m_imgHead.SetSpriteSafely(AssetUtility.GetSprite(p1.HeadImage));
 		RefreshRedPoint();
 	}
 
@@ -52,10 +52,10 @@ public class YiJianLuBookHeroCard : UIControllerBase
 	{
 		if (Data == null || Data.SwordAchievements.IsNullOrEmpty())
 		{
-			m_redPoint.SetActiveSafely(_1: false);
+			m_redPoint.SetActiveSafely(p2: false);
 			return;
 		}
-		bool flag = Data.SwordAchievements.Any((int num) => GameStaticVar.gamePlayer._0024mxD(num)?._0024tHe() ?? false);
-		m_redPoint.SetActiveSafely(flag);
+		bool p = Data.SwordAchievements.Any((int p2) => GameStaticVar.gamePlayer._0024oyD(p2)?._0024ije() ?? false);
+		m_redPoint.SetActiveSafely(p);
 	}
 }

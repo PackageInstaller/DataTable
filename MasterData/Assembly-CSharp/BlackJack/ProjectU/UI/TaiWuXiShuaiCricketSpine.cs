@@ -20,45 +20,45 @@ public sealed class TaiWuXiShuaiCricketSpine : MonoBehaviour
 
 	private float m_animationSpeed = 1f;
 
-	public bool SetData(TaiWuXiShuaiCricketInfo _1, bool _1 = false)
+	public bool SetData(TaiWuXiShuaiCricketInfo p1, bool p2 = false)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		return SetData(_1.CricketType, _1.ColorId, _1.PartId, _1.SpecialId, _1);
+		return SetData(p1.CricketType, p1.ColorId, p1.PartId, p1.SpecialId, p2);
 	}
 
-	public bool SetData(TaiWuXiShuaiBattleCricketSnapshot _1, bool _1 = false)
+	public bool SetData(TaiWuXiShuaiBattleCricketSnapshot p1, bool p2 = false)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		return SetData(_1.CricketType, _1.ColorId, _1.PartId, _1.SpecialId, _1);
+		return SetData(p1.CricketType, p1.ColorId, p1.PartId, p1.SpecialId, p2);
 	}
 
-	public bool SetData(TaiWuXiShuaiCricketType _1, int _1, int _1, int _1, bool _1 = false)
+	public bool SetData(TaiWuXiShuaiCricketType p1, int p2, int p3, int p4, bool p5 = false)
 	{
 		if (!EnsureInitialized())
 		{
 			return false;
 		}
-		if (!TaiWuXiShuaiCricketSpineUtility.TrySetDisplay(m_skeletonGraphic, _1, _1, _1, _1, _1, out var _2))
+		if (!TaiWuXiShuaiCricketSpineUtility.TrySetDisplay(m_skeletonGraphic, p1, p2, p3, p4, p5, out var p6))
 		{
 			return false;
 		}
-		SetDisplayColor(_2);
+		SetDisplayColor(p6);
 		return true;
 	}
 
-	public float PlayAnimation(string _1, bool _1 = false)
+	public float PlayAnimation(string p1, bool p2 = false)
 	{
-		if (!EnsureInitialized() || string.IsNullOrEmpty(_1))
+		if (!EnsureInitialized() || string.IsNullOrEmpty(p1))
 		{
 			return 0f;
 		}
-		TrackEntry trackEntry = m_skeletonGraphic.AnimationState.SetAnimation(0, _1, _1);
+		TrackEntry trackEntry = m_skeletonGraphic.AnimationState.SetAnimation(0, p1, p2);
 		if (trackEntry == null)
 		{
 			return 0f;
@@ -73,12 +73,12 @@ public sealed class TaiWuXiShuaiCricketSpine : MonoBehaviour
 
 	public void PlayIdle()
 	{
-		PlayAnimation("idle", _1: true);
+		PlayAnimation("idle", p2: true);
 	}
 
-	public void SetAnimationSpeed(float _1)
+	public void SetAnimationSpeed(float p1)
 	{
-		m_animationSpeed = Mathf.Max(0.01f, _1);
+		m_animationSpeed = Mathf.Max(0.01f, p1);
 		if (EnsureInitialized())
 		{
 			TrackEntry current = m_skeletonGraphic.AnimationState.GetCurrent(0);
@@ -89,21 +89,21 @@ public sealed class TaiWuXiShuaiCricketSpine : MonoBehaviour
 		}
 	}
 
-	public void SetAlpha(float _1)
+	public void SetAlpha(float p1)
 	{
 		if (EnsureInitialized())
 		{
 			Color color = m_skeletonGraphic.color;
-			color.a = Mathf.Clamp01(_1);
+			color.a = Mathf.Clamp01(p1);
 			m_skeletonGraphic.color = color;
 		}
 	}
 
-	public void SetSpineColor(Color _1)
+	public void SetSpineColor(Color p1)
 	{
 		try
 		{
-			m_skeletonGraphic.color = _1;
+			m_skeletonGraphic.color = p1;
 		}
 		catch
 		{
@@ -136,7 +136,7 @@ public sealed class TaiWuXiShuaiCricketSpine : MonoBehaviour
 		return true;
 	}
 
-	private void SetDisplayColor(Color _1)
+	private void SetDisplayColor(Color p1)
 	{
 		Color color = m_skeletonGraphic.color;
 		color.r = 1f;
@@ -144,7 +144,7 @@ public sealed class TaiWuXiShuaiCricketSpine : MonoBehaviour
 		color.b = 1f;
 		color.a = 1f;
 		m_skeletonGraphic.color = color;
-		m_runtimeMaterial.SetColor(m_targetColor, _1);
+		m_runtimeMaterial.SetColor(m_targetColor, p1);
 		m_skeletonGraphic.SetMaterialDirty();
 	}
 

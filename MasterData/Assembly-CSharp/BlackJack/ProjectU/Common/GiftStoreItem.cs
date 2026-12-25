@@ -6,38 +6,38 @@ namespace BlackJack.ProjectU.Common;
 public class GiftStoreItem
 {
 	[CompilerGenerated]
-	private int _0024VhA;
+	private int _0024NHA;
 
 	[CompilerGenerated]
-	private int _0024whA;
+	private int _0024oHA;
 
 	[CompilerGenerated]
-	private int _0024WhA;
+	private int _0024OHA;
 
 	[CompilerGenerated]
-	private DateTime _0024xhA;
+	private DateTime _0024pHA;
 
 	public DateTime LastSendPeriodGiftMailTime = DateTime.MinValue;
 
 	public long BoughtSaleStartTime;
 
 	[CompilerGenerated]
-	private int _0024XhA;
+	private int _0024PHA;
 
 	[CompilerGenerated]
-	private DateTime _0024yhA;
+	private DateTime _0024qHA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024VhA;
+			return _0024NHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VhA = value;
+			_0024NHA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class GiftStoreItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024whA;
+			return _0024oHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024whA = value;
+			_0024oHA = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class GiftStoreItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024WhA;
+			return _0024OHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WhA = value;
+			_0024OHA = value;
 		}
 	}
 
@@ -74,12 +74,12 @@ public class GiftStoreItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024xhA;
+			return _0024pHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xhA = value;
+			_0024pHA = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class GiftStoreItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024XhA;
+			return _0024PHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XhA = value;
+			_0024PHA = value;
 		}
 	}
 
@@ -102,16 +102,16 @@ public class GiftStoreItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024yhA;
+			return _0024qHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yhA = value;
+			_0024qHA = value;
 		}
 	}
 
-	public GiftStoreItem _0024gIb()
+	public GiftStoreItem _0024mjb()
 	{
 		return new GiftStoreItem
 		{

@@ -123,50 +123,50 @@ public class MiniGameShiLiPoGameGroundUIController : UIControllerBase
 
 	public UIProcess CreateRoundUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Round", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Round", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateBattleUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Battle", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Battle", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateGameOverUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Gameover", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Gameover", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateRedScreenUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_redEffectUIStateController, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_redEffectUIStateController, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateGameOverCloseUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "GameoverClose", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "GameoverClose", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateCloseUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateKillNumIncreaseUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_killNumGroup, "NumberIncrease", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_killNumGroup, "NumberIncrease", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void Tick(int _1, int _1)
+	public void Tick(int p1, int p2)
 	{
-		EnemyMove(_1);
-		if (_1 % m_sortEnemyUIFrame == 0)
+		EnemyMove(p1);
+		if (p2 % m_sortEnemyUIFrame == 0)
 		{
 			m_aliveEnemyList.SortGameObjectsLayer();
 		}
@@ -183,96 +183,96 @@ public class MiniGameShiLiPoGameGroundUIController : UIControllerBase
 		Clear();
 	}
 
-	public void OnEnemyKilled(int _1)
+	public void OnEnemyKilled(int p1)
 	{
 		if (EventOnEnemyKilled != null)
 		{
-			EventOnEnemyKilled(_1);
+			EventOnEnemyKilled(p1);
 		}
 	}
 
-	public void PlayerLevelUpView(int _1)
+	public void PlayerLevelUpView(int p1)
 	{
 		PlayLevelUpEffect();
-		SetPlayerLevelTxt(_1);
+		SetPlayerLevelTxt(p1);
 	}
 
-	public void RefreshCDTimeUI(int _1)
+	public void RefreshCDTimeUI(int p1)
 	{
-		m_countDownNumText.text = _1.ToString();
+		m_countDownNumText.text = p1.ToString();
 	}
 
-	public void EnemySpawn(int _1, ConfigDataXianJianGameEnemyInfo _1, bool _1)
+	public void EnemySpawn(int p1, ConfigDataXianJianGameEnemyInfo p2, bool p3)
 	{
-		Vector2 enemyStartPosByIndex = GetEnemyStartPosByIndex(_1);
-		Vector2 enemyTargetPosByIndex = GetEnemyTargetPosByIndex(_1);
-		MiniGameShiLiPoEnemyUIController miniGameShiLiPoEnemyUIController = CreateEnemyInstance(_1);
-		miniGameShiLiPoEnemyUIController.InitEnemy(_1.ID, enemyStartPosByIndex, enemyTargetPosByIndex, _1.Speed, _1.Hp, _1);
+		Vector2 enemyStartPosByIndex = GetEnemyStartPosByIndex(p1);
+		Vector2 enemyTargetPosByIndex = GetEnemyTargetPosByIndex(p1);
+		MiniGameShiLiPoEnemyUIController miniGameShiLiPoEnemyUIController = CreateEnemyInstance(p2);
+		miniGameShiLiPoEnemyUIController.InitEnemy(p2.ID, enemyStartPosByIndex, enemyTargetPosByIndex, p2.Speed, p2.Hp, p3);
 		m_aliveEnemyList.Add(miniGameShiLiPoEnemyUIController);
 	}
 
-	public void BuffSpawn(int _1, ConfigDataXianJianGameEnemyInfo _1)
+	public void BuffSpawn(int p1, ConfigDataXianJianGameEnemyInfo p2)
 	{
-		Vector2 enemyStartPosByIndex = GetEnemyStartPosByIndex(_1);
-		Vector2 enemyTargetPosByIndex = GetEnemyTargetPosByIndex(_1);
-		MiniGameShiLiPoEnemyUIController miniGameShiLiPoEnemyUIController = CreateBuffInstance(_1);
-		miniGameShiLiPoEnemyUIController.InitEnemy(_1.ID, enemyStartPosByIndex, enemyTargetPosByIndex, _1.Speed, _1.Hp, _1: false);
+		Vector2 enemyStartPosByIndex = GetEnemyStartPosByIndex(p1);
+		Vector2 enemyTargetPosByIndex = GetEnemyTargetPosByIndex(p1);
+		MiniGameShiLiPoEnemyUIController miniGameShiLiPoEnemyUIController = CreateBuffInstance(p2);
+		miniGameShiLiPoEnemyUIController.InitEnemy(p2.ID, enemyStartPosByIndex, enemyTargetPosByIndex, p2.Speed, p2.Hp, p6: false);
 		m_aliveEnemyList.Add(miniGameShiLiPoEnemyUIController);
 	}
 
-	public void TryAttackEnemyByTouchPos(Vector2 _1, int _1)
+	public void TryAttackEnemyByTouchPos(Vector2 p1, int p2)
 	{
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_enemyLayer.transform as RectTransform, _1, uiSceneGroup1Camera, out var localPoint);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_enemyLayer.transform as RectTransform, p1, uiSceneGroup1Camera, out var localPoint);
 		for (int i = 0; i < m_aliveEnemyList.Count; i++)
 		{
 			if (Vector2.Distance(m_aliveEnemyList.get_Item(i).transform.localPosition, localPoint) <= (float)m_AttackRadius)
 			{
-				m_aliveEnemyList.get_Item(i).BeAttacked(_1);
+				m_aliveEnemyList.get_Item(i).BeAttacked(p2);
 			}
 		}
 		PlayPlayerAttackAnim();
 	}
 
-	public void AttackAllEnemy(int _1)
+	public void AttackAllEnemy(int p1)
 	{
 		for (int i = 0; i < m_aliveEnemyList.Count; i++)
 		{
-			m_aliveEnemyList.get_Item(i).BeAttacked(_1);
+			m_aliveEnemyList.get_Item(i).BeAttacked(p1);
 		}
 	}
 
-	public void SetGameResultUI(int _1, int _1)
+	public void SetGameResultUI(int p1, int p2)
 	{
-		m_thisTimeKillNumText.text = _1.ToString();
-		m_highestRecordNumText.text = _1.ToString();
+		m_thisTimeKillNumText.text = p1.ToString();
+		m_highestRecordNumText.text = p2.ToString();
 	}
 
-	public void SetPlayerLevelTxt(int _1)
+	public void SetPlayerLevelTxt(int p1)
 	{
-		m_playerLevelNumText.text = _1.ToString();
+		m_playerLevelNumText.text = p1.ToString();
 	}
 
-	public void SetPlayerKillNum(int _1)
+	public void SetPlayerKillNum(int p1)
 	{
-		m_killNumText.text = _1.ToString();
+		m_killNumText.text = p1.ToString();
 	}
 
 	public void HideUIBeforeStartGame()
 	{
-		m_killNumGroup.SetActiveSafely(_1: false);
+		m_killNumGroup.SetActiveSafely(p2: false);
 	}
 
 	public void ShowUIAfterStartGame()
 	{
-		m_killNumGroup.SetActiveSafely(_1: true);
+		m_killNumGroup.SetActiveSafely(p2: true);
 	}
 
 	public void PlayBuffEffectIdle()
 	{
-		m_buffSpine.SetActiveSafely(_1: true);
+		m_buffSpine.SetActiveSafely(p2: true);
 		AudioPlayUtility.PlaySoundIndependently("UI_XianJianQiXiaZhuan_Buff");
-		m_buffSpine.PlayInternal("idle", false, 0, 0.2f, false);
+		m_buffSpine.PlayInternal("idle", p2: false, 0, 0.2f, p5: false);
 		try
 		{
 			m_buffGraphic.Update();
@@ -285,10 +285,10 @@ public class MiniGameShiLiPoGameGroundUIController : UIControllerBase
 
 	private void PlayBuffEffectStar()
 	{
-		m_buffSpine.PlayInternal("buffStar", _1: false, 0, 0.2f, _1: true, () =>
+		m_buffSpine.PlayInternal("buffStar", p2: false, 0, 0.2f, p5: true, () =>
 		{
 			m_buffSpine.Stop(0f);
-			m_buffSpine.SetActiveSafely(_1: false);
+			m_buffSpine.SetActiveSafely(p2: false);
 		});
 		try
 		{
@@ -299,27 +299,27 @@ public class MiniGameShiLiPoGameGroundUIController : UIControllerBase
 		}
 	}
 
-	public void ShowBuffUI(XianJianKilledEffectType _1, int _1)
+	public void ShowBuffUI(XianJianKilledEffectType p1, int p2)
 	{
 		string text = null;
-		switch (_1)
+		switch (p1)
 		{
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_A:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffA);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ShilipoBuffA);
 			break;
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_B:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffB);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ShilipoBuffB);
 			break;
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_C:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffC);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ShilipoBuffC);
 			break;
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_D:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffD);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ShilipoBuffD);
 			break;
 		}
 		if (text != null)
 		{
-			CreateBuffItem(string.Format(text, _1.ToString()));
+			CreateBuffItem(string.Format(text, p2.ToString()));
 		}
 	}
 
@@ -334,8 +334,8 @@ public class MiniGameShiLiPoGameGroundUIController : UIControllerBase
 	public void ShowRedScreenEffect()
 	{
 		Debug.LogError("全屏红色特效");
-		m_redEffectObj.SetActiveSafely(_1: true);
-		m_redEffectUIStateController.SetToUIStateExtra("Show", _1: true, _1: false, delegate
+		m_redEffectObj.SetActiveSafely(p2: true);
+		m_redEffectUIStateController.SetToUIStateExtra("Show", p2: true, p3: false, (bool p1) =>
 		{
 		});
 	}
@@ -365,16 +365,16 @@ public class MiniGameShiLiPoGameGroundUIController : UIControllerBase
 		m_levelUpGraphic = m_levelupSpine.gameObject.GetComponent<SkeletonGraphic>();
 		m_buffSpine.Init();
 		m_buffGraphic = m_buffSpine.gameObject.GetComponent<SkeletonGraphic>();
-		m_buffSpine.SetActiveSafely(_1: false);
+		m_buffSpine.SetActiveSafely(p2: false);
 		InitEnemyPool();
 		m_AttackRadius = ConfigDataLoader.Instance.GetConfigDataConfigableConst(324).Value;
 	}
 
-	private void EnemyMove(int _1)
+	private void EnemyMove(int p1)
 	{
 		for (int i = 0; i < m_aliveEnemyList.Count; i++)
 		{
-			m_aliveEnemyList.get_Item(i).DeltaMove(Time.deltaTime, _1);
+			m_aliveEnemyList.get_Item(i).DeltaMove(Time.deltaTime, p1);
 		}
 	}
 
@@ -401,9 +401,9 @@ public class MiniGameShiLiPoGameGroundUIController : UIControllerBase
 		}
 	}
 
-	private Vector2 GetEnemyStartPosByIndex(int _1)
+	private Vector2 GetEnemyStartPosByIndex(int p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			1 => (Vector2)m_startPointUp.transform.position, 
 			2 => (Vector2)m_startPointDown.transform.position, 
@@ -415,9 +415,9 @@ public class MiniGameShiLiPoGameGroundUIController : UIControllerBase
 		};
 	}
 
-	private Vector2 GetEnemyTargetPosByIndex(int _1)
+	private Vector2 GetEnemyTargetPosByIndex(int p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			2 => (Vector2)m_startPointUp.transform.position, 
 			1 => (Vector2)m_startPointDown.transform.position, 
@@ -431,28 +431,28 @@ public class MiniGameShiLiPoGameGroundUIController : UIControllerBase
 
 	private void InitEnemyPool()
 	{
-		m_enemyJiuPool = base.gameObject.AddComponent<GameObjectPool>();
-		m_enemyMaoqiuPool = base.gameObject.AddComponent<GameObjectPool>();
-		m_enemyMifengPool = base.gameObject.AddComponent<GameObjectPool>();
-		m_enemyYongPool = base.gameObject.AddComponent<GameObjectPool>();
-		m_monsterGroupPool = base.gameObject.AddComponent<GameObjectPool>();
-		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/jiu/jiu_Graphic_Prefab.prefab");
-		GameObject gameObject2 = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/maoqiu/maoqiu_Graphic_Prefab.prefab");
-		GameObject gameObject3 = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/mifeng/mifeng_Graphic_Prefab.prefab");
-		GameObject gameObject4 = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/yong/yong_Graphic_Prefab.prefab");
-		GameObject gameObject5 = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/CriticalHit/CriticalHit_Graphic_Prefab.prefab");
-		GameObject gameObject6 = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/iceDebuff/iceDebuff_Graphic_Prefab.prefab");
-		GameObjectUtility.AddControllerToGameObject<MiniGameShiLiPoEnemyUIController>(m_monsterGroup).InitBuffSpine(gameObject5, gameObject6);
-		m_enemyJiuPool.Init(gameObject);
-		m_enemyMaoqiuPool.Init(gameObject2);
-		m_enemyMifengPool.Init(gameObject3);
-		m_enemyYongPool.Init(gameObject4);
+		m_enemyJiuPool = gameObject.AddComponent<GameObjectPool>();
+		m_enemyMaoqiuPool = gameObject.AddComponent<GameObjectPool>();
+		m_enemyMifengPool = gameObject.AddComponent<GameObjectPool>();
+		m_enemyYongPool = gameObject.AddComponent<GameObjectPool>();
+		m_monsterGroupPool = gameObject.AddComponent<GameObjectPool>();
+		GameObject p = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/jiu/jiu_Graphic_Prefab.prefab");
+		GameObject p2 = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/maoqiu/maoqiu_Graphic_Prefab.prefab");
+		GameObject p3 = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/mifeng/mifeng_Graphic_Prefab.prefab");
+		GameObject p4 = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/yong/yong_Graphic_Prefab.prefab");
+		GameObject p5 = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/CriticalHit/CriticalHit_Graphic_Prefab.prefab");
+		GameObject p6 = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/iceDebuff/iceDebuff_Graphic_Prefab.prefab");
+		GameObjectUtility.AddControllerToGameObject<MiniGameShiLiPoEnemyUIController>(m_monsterGroup).InitBuffSpine(p5, p6);
+		m_enemyJiuPool.Init(p);
+		m_enemyMaoqiuPool.Init(p2);
+		m_enemyMifengPool.Init(p3);
+		m_enemyYongPool.Init(p4);
 		m_monsterGroupPool.Init(m_monsterGroup);
 	}
 
-	private MiniGameShiLiPoEnemyUIController CreateEnemyInstance(ConfigDataXianJianGameEnemyInfo _1)
+	private MiniGameShiLiPoEnemyUIController CreateEnemyInstance(ConfigDataXianJianGameEnemyInfo p1)
 	{
-		GameObjectPool enemyPoolByEnemyInfo = GetEnemyPoolByEnemyInfo(_1);
+		GameObjectPool enemyPoolByEnemyInfo = GetEnemyPoolByEnemyInfo(p1);
 		GameObjectPool.PoolObjHolder poolObjHolder = enemyPoolByEnemyInfo.Fetch();
 		MiniGameShiLiPoEnemyUIController component = m_monsterGroupPool.Fetch().GetComponent<MiniGameShiLiPoEnemyUIController>();
 		component.SetEnemyObj(enemyPoolByEnemyInfo, poolObjHolder.obj, m_monsterGroupPool);
@@ -460,10 +460,10 @@ public class MiniGameShiLiPoGameGroundUIController : UIControllerBase
 		return component;
 	}
 
-	private MiniGameShiLiPoEnemyUIController CreateBuffInstance(ConfigDataXianJianGameEnemyInfo _1)
+	private MiniGameShiLiPoEnemyUIController CreateBuffInstance(ConfigDataXianJianGameEnemyInfo p1)
 	{
 		string text = null;
-		switch (_1.XianJianKilledEffectType)
+		switch (p1.XianJianKilledEffectType)
 		{
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_A:
 			text = "Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/shilipo_ABS/denglong2/denglong2_Graphic_Prefab.prefab";
@@ -482,16 +482,16 @@ public class MiniGameShiLiPoGameGroundUIController : UIControllerBase
 		{
 			return null;
 		}
-		GameObject gameObject = UnityEngine.Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>(text), m_enemyLayer.transform);
+		GameObject p2 = UnityEngine.Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>(text), m_enemyLayer.transform);
 		MiniGameShiLiPoEnemyUIController component = m_monsterGroupPool.Fetch().GetComponent<MiniGameShiLiPoEnemyUIController>();
-		component.SetEnemyObj(null, gameObject, m_monsterGroupPool);
+		component.SetEnemyObj(null, p2, m_monsterGroupPool);
 		component.gameObject.SetParent(m_enemyLayer);
 		return component;
 	}
 
-	private GameObjectPool GetEnemyPoolByEnemyInfo(ConfigDataXianJianGameEnemyInfo _1)
+	private GameObjectPool GetEnemyPoolByEnemyInfo(ConfigDataXianJianGameEnemyInfo p1)
 	{
-		return _1.ID switch
+		return p1.ID switch
 		{
 			1 => m_enemyMaoqiuPool, 
 			2 => m_enemyJiuPool, 
@@ -503,7 +503,7 @@ public class MiniGameShiLiPoGameGroundUIController : UIControllerBase
 
 	private void PlayLevelUpEffect()
 	{
-		m_levelupSpine.PlayInternal("levelup", _1: false, 0, 0.2f, _1: true, () =>
+		m_levelupSpine.PlayInternal("levelup", p2: false, 0, 0.2f, p5: true, () =>
 		{
 			m_levelupSpine.Stop(0f);
 		});
@@ -519,12 +519,12 @@ public class MiniGameShiLiPoGameGroundUIController : UIControllerBase
 
 	private void PlayPlayerIdleAnim()
 	{
-		m_playerSpine.Play("idle", 0f, true);
+		m_playerSpine.Play("idle", 0f, p3: true);
 	}
 
 	private void PlayPlayerAttackAnim()
 	{
-		m_playerSpine.PlayInternal("attack", _1: true, 0, 0.2f, _1: true, () =>
+		m_playerSpine.PlayInternal("attack", p2: true, 0, 0.2f, p5: true, () =>
 		{
 			m_playerSpine.Stop(0f);
 		});
@@ -538,11 +538,11 @@ public class MiniGameShiLiPoGameGroundUIController : UIControllerBase
 		}
 	}
 
-	private void CreateBuffItem(string _1)
+	private void CreateBuffItem(string p1)
 	{
 		GameObject obj = UnityEngine.Object.Instantiate(m_buffItem, m_buffGroup.transform);
-		obj.SetActiveSafely(_1: true);
-		obj.GetComponentInChildren<Text>().text = _1;
+		obj.SetActiveSafely(p2: true);
+		obj.GetComponentInChildren<Text>().text = p1;
 		m_buffItemList.Add(obj);
 		Singleton<TimerManager>.Instance.Start(5f, () =>
 		{

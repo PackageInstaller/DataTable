@@ -193,23 +193,23 @@ public sealed class ProGameSessionInitInfo : IMessage<ProGameSessionInitInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProGameSessionInitInfo(ProGameSessionInitInfo _1)
+	public ProGameSessionInitInfo(ProGameSessionInitInfo p1)
 		: this()
 	{
-		BattleType_ = _1.BattleType_;
-		BattleParams_ = _1.BattleParams_.Clone();
-		BattleSceneId_ = _1.BattleSceneId_;
-		BattleRandomSeed_ = _1.BattleRandomSeed_;
-		FormationInfos_ = _1.FormationInfos_.Clone();
-		ControllerInfos_ = _1.ControllerInfos_.Clone();
-		PlayerEnvInfos_ = _1.PlayerEnvInfos_.Clone();
-		TeamType_ = _1.TeamType_;
-		TeamId_ = _1.TeamId_;
-		AttackBattleAssistIds_ = _1.AttackBattleAssistIds_.Clone();
-		DefendBattleAssistIds_ = _1.DefendBattleAssistIds_.Clone();
-		PublicBoxPlayerCount_ = _1.PublicBoxPlayerCount_;
-		BattleParamExts_ = _1.BattleParamExts_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BattleType_ = p1.BattleType_;
+		BattleParams_ = p1.BattleParams_.Clone();
+		BattleSceneId_ = p1.BattleSceneId_;
+		BattleRandomSeed_ = p1.BattleRandomSeed_;
+		FormationInfos_ = p1.FormationInfos_.Clone();
+		ControllerInfos_ = p1.ControllerInfos_.Clone();
+		PlayerEnvInfos_ = p1.PlayerEnvInfos_.Clone();
+		TeamType_ = p1.TeamType_;
+		TeamId_ = p1.TeamId_;
+		AttackBattleAssistIds_ = p1.AttackBattleAssistIds_.Clone();
+		DefendBattleAssistIds_ = p1.DefendBattleAssistIds_.Clone();
+		PublicBoxPlayerCount_ = p1.PublicBoxPlayerCount_;
+		BattleParamExts_ = p1.BattleParamExts_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -219,75 +219,75 @@ public sealed class ProGameSessionInitInfo : IMessage<ProGameSessionInitInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGameSessionInitInfo);
+		return Equals(p1 as ProGameSessionInitInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGameSessionInitInfo _1)
+	public bool Equals(ProGameSessionInitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (BattleType != _1.BattleType)
+		if (BattleType != p1.BattleType)
 		{
 			return false;
 		}
-		if (!BattleParams_.Equals(_1.BattleParams_))
+		if (!BattleParams_.Equals(p1.BattleParams_))
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (BattleRandomSeed != _1.BattleRandomSeed)
+		if (BattleRandomSeed != p1.BattleRandomSeed)
 		{
 			return false;
 		}
-		if (!FormationInfos_.Equals(_1.FormationInfos_))
+		if (!FormationInfos_.Equals(p1.FormationInfos_))
 		{
 			return false;
 		}
-		if (!ControllerInfos_.Equals(_1.ControllerInfos_))
+		if (!ControllerInfos_.Equals(p1.ControllerInfos_))
 		{
 			return false;
 		}
-		if (!PlayerEnvInfos_.Equals(_1.PlayerEnvInfos_))
+		if (!PlayerEnvInfos_.Equals(p1.PlayerEnvInfos_))
 		{
 			return false;
 		}
-		if (TeamType != _1.TeamType)
+		if (TeamType != p1.TeamType)
 		{
 			return false;
 		}
-		if (TeamId != _1.TeamId)
+		if (TeamId != p1.TeamId)
 		{
 			return false;
 		}
-		if (!AttackBattleAssistIds_.Equals(_1.AttackBattleAssistIds_))
+		if (!AttackBattleAssistIds_.Equals(p1.AttackBattleAssistIds_))
 		{
 			return false;
 		}
-		if (!DefendBattleAssistIds_.Equals(_1.DefendBattleAssistIds_))
+		if (!DefendBattleAssistIds_.Equals(p1.DefendBattleAssistIds_))
 		{
 			return false;
 		}
-		if (PublicBoxPlayerCount != _1.PublicBoxPlayerCount)
+		if (PublicBoxPlayerCount != p1.PublicBoxPlayerCount)
 		{
 			return false;
 		}
-		if (!BattleParamExts.Equals(_1.BattleParamExts))
+		if (!BattleParamExts.Equals(p1.BattleParamExts))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -339,48 +339,48 @@ public sealed class ProGameSessionInitInfo : IMessage<ProGameSessionInitInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BattleType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(BattleType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(BattleType);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (BattleRandomSeed != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleRandomSeed);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleRandomSeed);
 		}
-		FormationInfos_.WriteTo(_1, _repeated_FormationInfos_codec);
-		ControllerInfos_.WriteTo(_1, _repeated_ControllerInfos_codec);
-		BattleParams_.WriteTo(_1, _repeated_BattleParams_codec);
-		PlayerEnvInfos_.WriteTo(_1, _repeated_PlayerEnvInfos_codec);
+		FormationInfos_.WriteTo(p1, _repeated_FormationInfos_codec);
+		ControllerInfos_.WriteTo(p1, _repeated_ControllerInfos_codec);
+		BattleParams_.WriteTo(p1, _repeated_BattleParams_codec);
+		PlayerEnvInfos_.WriteTo(p1, _repeated_PlayerEnvInfos_codec);
 		if (TeamType != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(TeamType);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(TeamType);
 		}
 		if (TeamId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(TeamId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(TeamId);
 		}
-		AttackBattleAssistIds_.WriteTo(_1, _repeated_AttackBattleAssistIds_codec);
-		DefendBattleAssistIds_.WriteTo(_1, _repeated_DefendBattleAssistIds_codec);
+		AttackBattleAssistIds_.WriteTo(p1, _repeated_AttackBattleAssistIds_codec);
+		DefendBattleAssistIds_.WriteTo(p1, _repeated_DefendBattleAssistIds_codec);
 		if (PublicBoxPlayerCount != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(PublicBoxPlayerCount);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(PublicBoxPlayerCount);
 		}
-		BattleParamExts_.WriteTo(_1, _map_BattleParamExts_codec);
+		BattleParamExts_.WriteTo(p1, _map_BattleParamExts_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -427,97 +427,97 @@ public sealed class ProGameSessionInitInfo : IMessage<ProGameSessionInitInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGameSessionInitInfo _1)
+	public void MergeFrom(ProGameSessionInitInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.BattleType != 0)
+			if (p1.BattleType != 0)
 			{
-				BattleType = _1.BattleType;
+				BattleType = p1.BattleType;
 			}
-			BattleParams_.Add(_1.BattleParams_);
-			if (_1.BattleSceneId != 0)
+			BattleParams_.Add(p1.BattleParams_);
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			if (_1.BattleRandomSeed != 0)
+			if (p1.BattleRandomSeed != 0)
 			{
-				BattleRandomSeed = _1.BattleRandomSeed;
+				BattleRandomSeed = p1.BattleRandomSeed;
 			}
-			FormationInfos_.Add(_1.FormationInfos_);
-			ControllerInfos_.Add(_1.ControllerInfos_);
-			PlayerEnvInfos_.Add(_1.PlayerEnvInfos_);
-			if (_1.TeamType != 0)
+			FormationInfos_.Add(p1.FormationInfos_);
+			ControllerInfos_.Add(p1.ControllerInfos_);
+			PlayerEnvInfos_.Add(p1.PlayerEnvInfos_);
+			if (p1.TeamType != 0)
 			{
-				TeamType = _1.TeamType;
+				TeamType = p1.TeamType;
 			}
-			if (_1.TeamId != 0)
+			if (p1.TeamId != 0)
 			{
-				TeamId = _1.TeamId;
+				TeamId = p1.TeamId;
 			}
-			AttackBattleAssistIds_.Add(_1.AttackBattleAssistIds_);
-			DefendBattleAssistIds_.Add(_1.DefendBattleAssistIds_);
-			if (_1.PublicBoxPlayerCount != 0)
+			AttackBattleAssistIds_.Add(p1.AttackBattleAssistIds_);
+			DefendBattleAssistIds_.Add(p1.DefendBattleAssistIds_);
+			if (p1.PublicBoxPlayerCount != 0)
 			{
-				PublicBoxPlayerCount = _1.PublicBoxPlayerCount;
+				PublicBoxPlayerCount = p1.PublicBoxPlayerCount;
 			}
-			BattleParamExts_.Add(_1.BattleParamExts_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			BattleParamExts_.Add(p1.BattleParamExts_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				BattleType = _1.ReadInt32();
+				BattleType = p1.ReadInt32();
 				break;
 			case 16u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleRandomSeed = _1.ReadInt32();
+				BattleRandomSeed = p1.ReadInt32();
 				break;
 			case 34u:
-				FormationInfos_.AddEntriesFrom(_1, _repeated_FormationInfos_codec);
+				FormationInfos_.AddEntriesFrom(p1, _repeated_FormationInfos_codec);
 				break;
 			case 42u:
-				ControllerInfos_.AddEntriesFrom(_1, _repeated_ControllerInfos_codec);
+				ControllerInfos_.AddEntriesFrom(p1, _repeated_ControllerInfos_codec);
 				break;
 			case 48u:
 			case 50u:
-				BattleParams_.AddEntriesFrom(_1, _repeated_BattleParams_codec);
+				BattleParams_.AddEntriesFrom(p1, _repeated_BattleParams_codec);
 				break;
 			case 58u:
-				PlayerEnvInfos_.AddEntriesFrom(_1, _repeated_PlayerEnvInfos_codec);
+				PlayerEnvInfos_.AddEntriesFrom(p1, _repeated_PlayerEnvInfos_codec);
 				break;
 			case 64u:
-				TeamType = _1.ReadInt32();
+				TeamType = p1.ReadInt32();
 				break;
 			case 72u:
-				TeamId = _1.ReadInt32();
+				TeamId = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
-				AttackBattleAssistIds_.AddEntriesFrom(_1, _repeated_AttackBattleAssistIds_codec);
+				AttackBattleAssistIds_.AddEntriesFrom(p1, _repeated_AttackBattleAssistIds_codec);
 				break;
 			case 88u:
 			case 90u:
-				DefendBattleAssistIds_.AddEntriesFrom(_1, _repeated_DefendBattleAssistIds_codec);
+				DefendBattleAssistIds_.AddEntriesFrom(p1, _repeated_DefendBattleAssistIds_codec);
 				break;
 			case 96u:
-				PublicBoxPlayerCount = _1.ReadInt32();
+				PublicBoxPlayerCount = p1.ReadInt32();
 				break;
 			case 106u:
-				BattleParamExts_.AddEntriesFrom(_1, _map_BattleParamExts_codec);
+				BattleParamExts_.AddEntriesFrom(p1, _map_BattleParamExts_codec);
 				break;
 			}
 		}

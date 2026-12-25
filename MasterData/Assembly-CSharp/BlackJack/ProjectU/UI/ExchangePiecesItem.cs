@@ -57,35 +57,35 @@ public class ExchangePiecesItem : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Show((List<ItemInfo> before, List<ItemInfo> after, int cfgId, bool isNew) _1)
+	public void Show((List<ItemInfo> before, List<ItemInfo> after, int cfgId, bool isNew) p1)
 	{
 		StopAllCoroutines();
-		m_exchangeItem = _1;
+		m_exchangeItem = p1;
 		int num = 0;
 		int num2 = 0;
-		if (_1.isNew)
+		if (p1.isNew)
 		{
-			ConfigDataCardPoolExchangeNewInfo configDataCardPoolExchangeNewInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolExchangeNewInfo(_1.cfgId);
+			ConfigDataCardPoolExchangeNewInfo configDataCardPoolExchangeNewInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolExchangeNewInfo(p1.cfgId);
 			num2 = configDataCardPoolExchangeNewInfo.ExchangeTimes;
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.before.get_Item(0).ItemId);
-			int num3 = ((configDataItemInfo.ItemType == ItemType.ItemType_CharacterFragment) ? configDataItemInfo.ID : 0);
-			ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.after.get_Item(0).ItemId);
-			int num4 = ((configDataItemInfo2.ItemType == ItemType.ItemType_CharacterFragment) ? configDataItemInfo2.ID : 0);
-			num = GameStaticVar.gamePlayer._0024BxD(configDataCardPoolExchangeNewInfo.ID, num3, num4);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.before.get_Item(0).ItemId);
+			int p2 = ((configDataItemInfo.ItemType == ItemType.ItemType_CharacterFragment) ? configDataItemInfo.ID : 0);
+			ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.after.get_Item(0).ItemId);
+			int p3 = ((configDataItemInfo2.ItemType == ItemType.ItemType_CharacterFragment) ? configDataItemInfo2.ID : 0);
+			num = GameStaticVar.gamePlayer._0024DyD(configDataCardPoolExchangeNewInfo.ID, p2, p3);
 			m_newCfg = configDataCardPoolExchangeNewInfo;
 		}
 		else
 		{
-			ConfigDataCardPoolExchangeInfo configDataCardPoolExchangeInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolExchangeInfo(_1.cfgId);
+			ConfigDataCardPoolExchangeInfo configDataCardPoolExchangeInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolExchangeInfo(p1.cfgId);
 			num2 = configDataCardPoolExchangeInfo.ExchangeTimes;
-			num = GameStaticVar.gamePlayer._0024bxD(configDataCardPoolExchangeInfo.ID);
+			num = GameStaticVar.gamePlayer._0024dyD(configDataCardPoolExchangeInfo.ID);
 			m_oldCfg = configDataCardPoolExchangeInfo;
 		}
 		m_txtChangeTimes.text = $"{num}/{num2}";
 		bool flag = true;
-		m_itemConsumeDummy.SetActiveSafely(_1: false);
-		m_itemConsumeDummy1.SetActiveSafely(_1: false);
-		for (int i = 0; i < _1.before.Count && i < 2; i++)
+		m_itemConsumeDummy.SetActiveSafely(p2: false);
+		m_itemConsumeDummy1.SetActiveSafely(p2: false);
+		for (int i = 0; i < p1.before.Count && i < 2; i++)
 		{
 			if (m_itemConsumeCtrl[i] == null)
 			{
@@ -105,26 +105,26 @@ public class ExchangePiecesItem : UIControllerBase
 			}
 			if (i == 0)
 			{
-				m_itemConsumeDummy.SetActiveSafely(_1: true);
+				m_itemConsumeDummy.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_itemConsumeDummy1.SetActiveSafely(_1: true);
+				m_itemConsumeDummy1.SetActiveSafely(p2: true);
 			}
-			int num5 = GameStaticVar.gamePlayer._0024Qtd(_1.before.get_Item(i).ItemId, _1.before.get_Item(i).ItemType);
-			string text = num5.ToString();
-			if (num5 < _1.before.get_Item(i).Count)
+			int num3 = GameStaticVar.gamePlayer._0024Sud(p1.before.get_Item(i).ItemId, p1.before.get_Item(i).ItemType);
+			string text = num3.ToString();
+			if (num3 < p1.before.get_Item(i).Count)
 			{
 				flag = false;
 				text = UIUtility.AddColorTag(text, Color.red);
 			}
 			if (m_itemConsumeCtrl[i] != null)
 			{
-				m_itemConsumeCtrl[i].SetItemInfo(_1.before.get_Item(i));
-				m_itemConsumeCtrl[i].SetItemCountStr($"{text}/{_1.before.get_Item(i).Count}");
+				m_itemConsumeCtrl[i].SetItemInfo(p1.before.get_Item(i));
+				m_itemConsumeCtrl[i].SetItemCountStr($"{text}/{p1.before.get_Item(i).Count}");
 			}
 		}
-		for (int j = 0; j < _1.after.Count && j < 1; j++)
+		for (int j = 0; j < p1.after.Count && j < 1; j++)
 		{
 			if (m_itemRwdCtrl == null)
 			{
@@ -135,7 +135,7 @@ public class ExchangePiecesItem : UIControllerBase
 				m_itemRwdCtrl.Init();
 				m_itemRwdCtrl.RegisterDefaultItemClick();
 			}
-			m_itemRwdCtrl.SetItemInfo(_1.after.get_Item(j));
+			m_itemRwdCtrl.SetItemInfo(p1.after.get_Item(j));
 		}
 		if ((num2 > num) & flag)
 		{
@@ -162,12 +162,12 @@ public class ExchangePiecesItem : UIControllerBase
 				goto IL_04c3;
 			}
 		}
-		ItemInfo fragmentItemInfo = _1.before.Find((ItemInfo itemInfo) => itemInfo.ItemType == ItemType.ItemType_CharacterFragment);
+		ItemInfo fragmentItemInfo = p1.before.Find((ItemInfo itemInfo) => itemInfo.ItemType == ItemType.ItemType_CharacterFragment);
 		int iD = ConfigDataLoader.Instance.GetAllConfigDataCharacterBaseInfo().FirstOrDefault((KeyValuePair<int, ConfigDataCharacterBaseInfo> keyValuePair) => keyValuePair.Value.FragmentItem_ID == fragmentItemInfo.ItemId).Value.ID;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(iD);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(iD);
 		if (staticActor != null)
 		{
-			flag2 = staticActor._0024Fld();
+			flag2 = staticActor._0024Hmd();
 		}
 		if (!flag2 && iD > 0)
 		{
@@ -188,11 +188,11 @@ public class ExchangePiecesItem : UIControllerBase
 		}
 		if (m_exchangeItem.after.get_Item(0).ItemType == ItemType.ItemType_CharacterFragment)
 		{
-			int num = CharacterUtil.FragmentToCharId(m_exchangeItem.after.get_Item(0).ItemId);
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(num);
-			if (staticActor != null && staticActor._0024Fld())
+			int p = CharacterUtil.FragmentToCharId(m_exchangeItem.after.get_Item(0).ItemId);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p);
+			if (staticActor != null && staticActor._0024Hmd())
 			{
-				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShiZhiShaExchangeTip), () =>
+				MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_ShiZhiShaExchangeTip), () =>
 				{
 					StopAllCoroutines();
 					StartCoroutine(ExchangeDelay());
@@ -218,7 +218,7 @@ public class ExchangePiecesItem : UIControllerBase
 		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_exchangeItem.after.get_Item(0).ItemId);
 		int toId = ((m_exchangeItem.isNew && configDataItemInfo2.ItemType == ItemType.ItemType_CharacterFragment) ? configDataItemInfo2.ID : 0);
 		ConfigDataItemInfo configDataItemInfo3 = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_exchangeItem.after.get_Item(0).ItemId);
-		MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DustExchangeWarning), ConfigDataUtils._0024MGb(configDataItemInfo3.ItemNameStrKey), m_exchangeItem.after.get_Item(0).Count), () =>
+		MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_DustExchangeWarning), ConfigDataUtils._0024Shb(configDataItemInfo3.ItemNameStrKey), m_exchangeItem.after.get_Item(0).Count), () =>
 		{
 			SelectCardGetAccRewardNetTask selectCardGetAccRewardNetTask = new SelectCardGetAccRewardNetTask(m_exchangeItem.cfgId, m_exchangeItem.isNew, fromId, toId);
 			selectCardGetAccRewardNetTask.onGetRwd = OnGetRwd;
@@ -228,11 +228,11 @@ public class ExchangePiecesItem : UIControllerBase
 		});
 	}
 
-	private void OnGetRwd(int _1, List<BagItem> _1)
+	private void OnGetRwd(int p1, List<BagItem> p2)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p2);
 			if (onExchange != null)
 			{
 				onExchange();
@@ -240,7 +240,7 @@ public class ExchangePiecesItem : UIControllerBase
 		}
 		else
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 		}
 	}
 }

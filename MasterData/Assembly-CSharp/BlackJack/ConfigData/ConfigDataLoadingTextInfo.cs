@@ -60,7 +60,7 @@ public sealed class ConfigDataLoadingTextInfo : IMessage<ConfigDataLoadingTextIn
 		}
 	}
 
-	public string LoadingTitleText => ConfigDataUtils._0024MGb(LoadingTitleTextStrKey);
+	public string LoadingTitleText => ConfigDataUtils._0024Shb(LoadingTitleTextStrKey);
 
 	[DebuggerNonUserCode]
 	public string LoadingDescTextStrKey
@@ -75,7 +75,7 @@ public sealed class ConfigDataLoadingTextInfo : IMessage<ConfigDataLoadingTextIn
 		}
 	}
 
-	public string LoadingDescText => ConfigDataUtils._0024MGb(LoadingDescTextStrKey);
+	public string LoadingDescText => ConfigDataUtils._0024Shb(LoadingDescTextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataLoadingTextInfo()
@@ -83,13 +83,13 @@ public sealed class ConfigDataLoadingTextInfo : IMessage<ConfigDataLoadingTextIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataLoadingTextInfo(ConfigDataLoadingTextInfo _1)
+	public ConfigDataLoadingTextInfo(ConfigDataLoadingTextInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LoadingTitleTextStrKey_ = _1.LoadingTitleTextStrKey_;
-		LoadingDescTextStrKey_ = _1.LoadingDescTextStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LoadingTitleTextStrKey_ = p1.LoadingTitleTextStrKey_;
+		LoadingDescTextStrKey_ = p1.LoadingDescTextStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -99,35 +99,35 @@ public sealed class ConfigDataLoadingTextInfo : IMessage<ConfigDataLoadingTextIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataLoadingTextInfo);
+		return Equals(p1 as ConfigDataLoadingTextInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataLoadingTextInfo _1)
+	public bool Equals(ConfigDataLoadingTextInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (LoadingTitleTextStrKey != _1.LoadingTitleTextStrKey)
+		if (LoadingTitleTextStrKey != p1.LoadingTitleTextStrKey)
 		{
 			return false;
 		}
-		if (LoadingDescTextStrKey != _1.LoadingDescTextStrKey)
+		if (LoadingDescTextStrKey != p1.LoadingDescTextStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,26 +160,26 @@ public sealed class ConfigDataLoadingTextInfo : IMessage<ConfigDataLoadingTextIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LoadingTitleTextStrKey.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(LoadingTitleTextStrKey);
+			p1.WriteRawTag(26);
+			p1.WriteString(LoadingTitleTextStrKey);
 		}
 		if (LoadingDescTextStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(LoadingDescTextStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(LoadingDescTextStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -207,45 +207,45 @@ public sealed class ConfigDataLoadingTextInfo : IMessage<ConfigDataLoadingTextIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataLoadingTextInfo _1)
+	public void MergeFrom(ConfigDataLoadingTextInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.LoadingTitleTextStrKey.Length != 0)
+			if (p1.LoadingTitleTextStrKey.Length != 0)
 			{
-				LoadingTitleTextStrKey = _1.LoadingTitleTextStrKey;
+				LoadingTitleTextStrKey = p1.LoadingTitleTextStrKey;
 			}
-			if (_1.LoadingDescTextStrKey.Length != 0)
+			if (p1.LoadingDescTextStrKey.Length != 0)
 			{
-				LoadingDescTextStrKey = _1.LoadingDescTextStrKey;
+				LoadingDescTextStrKey = p1.LoadingDescTextStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				LoadingTitleTextStrKey = string.Intern(_1.ReadString());
+				LoadingTitleTextStrKey = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				LoadingDescTextStrKey = string.Intern(_1.ReadString());
+				LoadingDescTextStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

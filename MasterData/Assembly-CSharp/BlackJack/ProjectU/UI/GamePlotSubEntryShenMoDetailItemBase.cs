@@ -10,7 +10,7 @@ internal abstract class GamePlotSubEntryShenMoDetailItemBase : UIControllerBase
 
 	public abstract Action<int, int> ActionOnItemClick { get; set; }
 
-	public abstract void UpdateView(ConfigDataStorySumItemInfo _1, int _1, int _1);
+	public abstract void UpdateView(ConfigDataStorySumItemInfo p1, int p2, int p3);
 
-	public abstract void UpdateProgress(float _1);
+	public abstract void UpdateProgress(float p1);
 }

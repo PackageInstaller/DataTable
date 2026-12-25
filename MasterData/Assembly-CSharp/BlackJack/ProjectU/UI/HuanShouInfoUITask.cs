@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HuanShouInfoUITask(string _1) : UITask(typeof(HuanShouInfoUITask).Name)
+public class HuanShouInfoUITask(string p1) : UITask(typeof(HuanShouInfoUITask).Name)
 {
 	public enum E_HuanShouInfoUIType
 	{
@@ -61,40 +61,40 @@ public class HuanShouInfoUITask(string _1) : UITask(typeof(HuanShouInfoUITask).N
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HuanShouInfoUITask StartUITask(UIIntent _1, int _1)
+	public static HuanShouInfoUITask StartUITask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HuanShouInfoUITask).Name);
-		uIIntentReturnable.SetParam("Index", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(HuanShouInfoUITask).Name);
+		uIIntentReturnable.SetParam("Index", p2);
 		uIIntentReturnable.SetParam("HuanShouUIType", E_HuanShouInfoUIType.List);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as HuanShouInfoUITask;
 	}
 
-	public static HuanShouInfoUITask StartUITask(UIIntent _1, SBSectHuanShouPrefabInstance _1)
+	public static HuanShouInfoUITask StartUITask(UIIntent p1, SBSectHuanShouPrefabInstance p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HuanShouInfoUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(HuanShouInfoUITask).Name);
 		uIIntentReturnable.SetParam("HuanShouUIType", E_HuanShouInfoUIType.Single);
-		uIIntentReturnable.SetParam("SBSectHuanShouPrefabInstance", _1);
+		uIIntentReturnable.SetParam("SBSectHuanShouPrefabInstance", p2);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as HuanShouInfoUITask;
 	}
 
-	public static HuanShouInfoUITask StartSnapUITask(UIIntent _1, SBSectHuanShouSnapshotInstanceInfo _1)
+	public static HuanShouInfoUITask StartSnapUITask(UIIntent p1, SBSectHuanShouSnapshotInstanceInfo p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HuanShouInfoUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(HuanShouInfoUITask).Name);
 		uIIntentReturnable.SetParam("HuanShouUIType", E_HuanShouInfoUIType.SnapShot);
-		uIIntentReturnable.SetParam("SBSectHuanShouSnapshotInfo", _1);
+		uIIntentReturnable.SetParam("SBSectHuanShouSnapshotInfo", p2);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as HuanShouInfoUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -136,7 +136,7 @@ public class HuanShouInfoUITask(string _1) : UITask(typeof(HuanShouInfoUITask).N
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true, m_uiType == E_HuanShouInfoUIType.List));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true, m_uiType == E_HuanShouInfoUIType.List));
 		}
 		m_mainCtrl.m_uiType = m_uiType;
 		if (m_uiType == E_HuanShouInfoUIType.List)
@@ -153,12 +153,12 @@ public class HuanShouInfoUITask(string _1) : UITask(typeof(HuanShouInfoUITask).N
 		}
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		Stop();
 	}
 
-	private void OnSureCb(UIControllerBase _1)
+	private void OnSureCb(UIControllerBase p1)
 	{
 		SBSectHuanShouPrefabChangeBaseNetTask sBSectHuanShouPrefabChangeBaseNetTask = new SBSectHuanShouPrefabChangeBaseNetTask(m_index, m_mainCtrl.m_curItem.m_huanShouConf.ID);
 		sBSectHuanShouPrefabChangeBaseNetTask.EventOnStop += (Task task) =>
@@ -167,7 +167,7 @@ public class HuanShouInfoUITask(string _1) : UITask(typeof(HuanShouInfoUITask).N
 			if (sBSectHuanShouPrefabChangeBaseNetTask2.Result == 0)
 			{
 				Stop();
-				Singleton<EventManager>.Instance._0024VNb(EventID.HuanShou_PrefabChangeBase, m_index);
+				Singleton<EventManager>.Instance._0024BOb(EventID.HuanShou_PrefabChangeBase, m_index);
 			}
 			else
 			{
@@ -177,23 +177,23 @@ public class HuanShouInfoUITask(string _1) : UITask(typeof(HuanShouInfoUITask).N
 		sBSectHuanShouPrefabChangeBaseNetTask.Start();
 	}
 
-	private void OnConditionCb(UIControllerBase _1)
+	private void OnConditionCb(UIControllerBase p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024qde(m_mainCtrl.ConfHuanShouInfo.ID))
+		if (!GameStaticVar.gamePlayer._0024Yee(m_mainCtrl.ConfHuanShouInfo.ID))
 		{
 			m_unLockCtrl.UpdateInfo(m_mainCtrl.ConfHuanShouInfo);
-			m_unLockCtrl.Show(_1: true);
+			m_unLockCtrl.Show(p1: true);
 		}
 	}
 
-	private void OnLockUIClose(UIControllerBase _1)
+	private void OnLockUIClose(UIControllerBase p1)
 	{
-		m_unLockCtrl.Show(_1: false);
+		m_unLockCtrl.Show(p1: false);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_index = uIIntentCustom.GetStructParam<int>("Index");
 			m_uiType = uIIntentCustom.GetStructParam<E_HuanShouInfoUIType>("HuanShouUIType");

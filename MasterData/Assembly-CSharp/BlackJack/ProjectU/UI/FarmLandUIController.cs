@@ -111,10 +111,10 @@ public class FarmLandUIController : UIControllerBase
 		m_fertilizeBubble.onClick.AddListener(OnFertilizeBubbleClicked);
 	}
 
-	public void UpdateBubbleStatus(PlantHomeBuilding _1, int _1)
+	public void UpdateBubbleStatus(PlantHomeBuilding p1, int p2)
 	{
-		m_landIndex = _1;
-		LandStateType landState = _1.GetLandState(_1, GameStaticVar.gamePlayer._0024NTd());
+		m_landIndex = p2;
+		LandStateType landState = p1.GetLandState(p2, GameStaticVar.gamePlayer._0024PUd());
 		string text = string.Empty;
 		switch (landState)
 		{
@@ -129,11 +129,11 @@ public class FarmLandUIController : UIControllerBase
 		case LandStateType.Planting:
 		{
 			text = "Seedling";
-			PlantSeedEventInfo currTimeSeedEvent = _1.GetCurrTimeSeedEvent(_1, GameStaticVar.gamePlayer._0024NTd());
+			PlantSeedEventInfo currTimeSeedEvent = p1.GetCurrTimeSeedEvent(p2, GameStaticVar.gamePlayer._0024PUd());
 			if (currTimeSeedEvent != null && !currTimeSeedEvent.IsComplete)
 			{
 				Debug.LogWarningFormat("seedEventId : {0}, seedEventStartTime: {1}, seedEventEndTime: {2}, landIndex : {3}", currTimeSeedEvent.EventId, currTimeSeedEvent.StartTime, currTimeSeedEvent.EndTime, m_landIndex);
-				Debug.LogWarning(GameStaticVar.gamePlayer._0024NTd());
+				Debug.LogWarning(GameStaticVar.gamePlayer._0024PUd());
 				m_curSeedEventId = currTimeSeedEvent.EventId;
 				SetSeedEventSpine(m_curSeedEventId);
 				text = "Fertilize";
@@ -146,22 +146,22 @@ public class FarmLandUIController : UIControllerBase
 		}
 		if (text != string.Empty)
 		{
-			m_bubbleState.SetToUIStateExtra(text, false, false);
+			m_bubbleState.SetToUIStateExtra(text, p2: false, p3: false);
 		}
 	}
 
-	public void UpdateLandContent(PlantInfo _1)
+	public void UpdateLandContent(PlantInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_landIndex = _1.Index;
-			ConfigDataHomeSeedInfo configDataHomeSeedInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(_1.SeedId);
+			m_landIndex = p1.Index;
+			ConfigDataHomeSeedInfo configDataHomeSeedInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(p1.SeedId);
 			Sprite sprite;
 			int num;
 			if (configDataHomeSeedInfo.SeedItemID == 0)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataHomeSeedInfo.Produce.get_Item(0).ItemId);
-				List<ItemInfo> list = GameStaticVar.gamePlayer._0024bBe(_1.Index, _1.SeedId);
+				List<ItemInfo> list = GameStaticVar.gamePlayer._0024dCe(p1.Index, p1.SeedId);
 				sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 				num = list.get_Item(0).Count;
 			}
@@ -170,36 +170,36 @@ public class FarmLandUIController : UIControllerBase
 				RepeatedField<int> constantDropIds = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(configDataHomeSeedInfo.Produce2).ConstantDropIds;
 				ItemInfo itemInfo = ConfigDataLoader.Instance.GetConfigDataDropRewardInfo(constantDropIds.get_Item(0)).DropRewards.get_Item(0);
 				ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
-				List<ItemInfo> list2 = GameStaticVar.gamePlayer._0024bBe(_1.Index, _1.SeedId);
+				List<ItemInfo> list2 = GameStaticVar.gamePlayer._0024dCe(p1.Index, p1.SeedId);
 				sprite = AssetUtility.GetSprite(configDataItemInfo2.ItemIcon);
 				num = ((list2.Count == 0) ? itemInfo.Count : list2.get_Item(0).Count);
 			}
 			m_airCropIcon.sprite = sprite;
 			m_harvestText.text = num.ToString();
 			m_progressIconImage.sprite = sprite;
-			UpdateLandGrowingStatus(_1);
-			UpdateProgress(_1);
+			UpdateLandGrowingStatus(p1);
+			UpdateProgress(p1);
 		}
 	}
 
-	public void UpdateProgress(PlantInfo _1)
+	public void UpdateProgress(PlantInfo p1)
 	{
-		TimeSpan timeSpan = _1.GetRipenTime() - GameStaticVar.gamePlayer._0024NTd();
-		int completeTime = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(_1.SeedId).CompleteTime;
+		TimeSpan timeSpan = p1.GetRipenTime() - GameStaticVar.gamePlayer._0024PUd();
+		int completeTime = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(p1.SeedId).CompleteTime;
 		m_progress.fillAmount = (float)(1.0 - timeSpan.TotalSeconds / (double)completeTime);
 	}
 
-	public void UpdateLandGrowingStatus(PlantInfo _1)
+	public void UpdateLandGrowingStatus(PlantInfo p1)
 	{
-		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
-		ConfigDataHomeSeedInfo configDataHomeSeedInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(_1.SeedId);
+		DateTime p2 = GameStaticVar.gamePlayer._0024PUd();
+		ConfigDataHomeSeedInfo configDataHomeSeedInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(p1.SeedId);
 		float num = (float)configDataHomeSeedInfo.Percentage / 100f * (float)configDataHomeSeedInfo.CompleteTime;
-		double totalSeconds = (_1.GetRipenTime() - GameStaticVar.gamePlayer._0024NTd()).TotalSeconds;
+		double totalSeconds = (p1.GetRipenTime() - GameStaticVar.gamePlayer._0024PUd()).TotalSeconds;
 		if (totalSeconds >= (double)((float)configDataHomeSeedInfo.CompleteTime - num) && totalSeconds > 0.0)
 		{
 			UpdateSoilStatusByType(configDataHomeSeedInfo);
 		}
-		else if (_1.IsRipe(dateTime))
+		else if (p1.IsRipe(p2))
 		{
 			UpdateHarvestStatusByType(configDataHomeSeedInfo);
 		}
@@ -209,100 +209,100 @@ public class FarmLandUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateSoilStatusByType(ConfigDataHomeSeedInfo _1)
+	private void UpdateSoilStatusByType(ConfigDataHomeSeedInfo p1)
 	{
-		string text = string.Empty;
-		switch (_1.SeedType)
+		string p2 = string.Empty;
+		switch (p1.SeedType)
 		{
 		case SeedType.SeedType_Root:
-			text = "JustSeedRoot";
-			SetPlantImage(m_soilRootImage, _1.SoilIcon);
+			p2 = "JustSeedRoot";
+			SetPlantImage(m_soilRootImage, p1.SoilIcon);
 			break;
 		case SeedType.SeedType_Tree:
-			text = "JustSeedTree";
+			p2 = "JustSeedTree";
 			break;
 		case SeedType.SeedType_Vine:
-			text = "JustSeedVines";
+			p2 = "JustSeedVines";
 			break;
 		}
-		m_mainState.SetToUIStateExtra(text, false, false);
+		m_mainState.SetToUIStateExtra(p2, p2: false, p3: false);
 	}
 
-	private void UpdateSeedingStatusByType(ConfigDataHomeSeedInfo _1)
+	private void UpdateSeedingStatusByType(ConfigDataHomeSeedInfo p1)
 	{
-		string text = string.Empty;
-		switch (_1.SeedType)
+		string p2 = string.Empty;
+		switch (p1.SeedType)
 		{
 		case SeedType.SeedType_Root:
-			text = "SeedlingRoot";
-			SetPlantImage(m_seedingRootImage, _1.SeedingIcon);
+			p2 = "SeedlingRoot";
+			SetPlantImage(m_seedingRootImage, p1.SeedingIcon);
 			break;
 		case SeedType.SeedType_Tree:
-			text = "SeedlingTree";
+			p2 = "SeedlingTree";
 			break;
 		case SeedType.SeedType_Vine:
-			text = "SeedlingVines";
+			p2 = "SeedlingVines";
 			break;
 		}
-		m_mainState.SetToUIStateExtra(text, false, false);
+		m_mainState.SetToUIStateExtra(p2, p2: false, p3: false);
 	}
 
-	private void UpdateHarvestStatusByType(ConfigDataHomeSeedInfo _1)
+	private void UpdateHarvestStatusByType(ConfigDataHomeSeedInfo p1)
 	{
-		string text = string.Empty;
-		switch (_1.SeedType)
+		string p2 = string.Empty;
+		switch (p1.SeedType)
 		{
 		case SeedType.SeedType_Root:
-			text = "HarvestRoot";
-			SetPlantImage(m_rootHarvestImage, _1.RipeIcon);
+			p2 = "HarvestRoot";
+			SetPlantImage(m_rootHarvestImage, p1.RipeIcon);
 			break;
 		case SeedType.SeedType_Tree:
-			text = "HarvestTree";
-			SetPlantImage(m_treeHarvestImage, _1.RipeIcon);
+			p2 = "HarvestTree";
+			SetPlantImage(m_treeHarvestImage, p1.RipeIcon);
 			break;
 		case SeedType.SeedType_Vine:
-			text = "HarvestVines";
-			SetPlantImage(m_vineHarvestImage, _1.RipeIcon);
+			p2 = "HarvestVines";
+			SetPlantImage(m_vineHarvestImage, p1.RipeIcon);
 			break;
 		}
-		m_mainState.SetToUIStateExtra(text, false, false);
+		m_mainState.SetToUIStateExtra(p2, p2: false, p3: false);
 	}
 
-	public void DisplayYieldUp(int _1)
+	public void DisplayYieldUp(int p1)
 	{
-		ConfigDataHomeSeedEventInfo configDataHomeSeedEventInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedEventInfo(_1);
+		ConfigDataHomeSeedEventInfo configDataHomeSeedEventInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedEventInfo(p1);
 		m_yieldUpText.text = $"+{configDataHomeSeedEventInfo.ProduceFix}%";
 		m_yieldUpState.SetToUIStateExtra("Show");
 	}
 
-	public void DisplayHarvestMessage(BagItem _1)
+	public void DisplayHarvestMessage(BagItem p1)
 	{
-		m_cropAmountText.text = _1.m_count.ToString();
-		m_cropImageIcon.sprite = AssetUtility.GetSprite(_1.ItemConfig.ItemIcon);
+		m_cropAmountText.text = p1.m_count.ToString();
+		m_cropImageIcon.sprite = AssetUtility.GetSprite(p1.ItemConfig.ItemIcon);
 		m_harvestRemindState.SetToUIStateExtra("Show");
 	}
 
-	private void SetPlantImage(Image _1, string _1)
+	private void SetPlantImage(Image p1, string p2)
 	{
-		if (m_cachedImages.ContainsKey(_1))
+		if (m_cachedImages.ContainsKey(p2))
 		{
-			_1.sprite = m_cachedImages.get_Item(_1);
+			p1.sprite = m_cachedImages.get_Item(p2);
 		}
 		else
 		{
-			Sprite value = (_1.sprite = AssetUtility.GetSprite(_1));
-			m_cachedImages.set_Item(_1, value);
+			Sprite value = (p1.sprite = AssetUtility.GetSprite(p2));
+			m_cachedImages.set_Item(p2, value);
 		}
-		_1.SetNativeSize();
+		p1.SetNativeSize();
 	}
 
-	private void SetSeedEventSpine(int _1)
+	private void SetSeedEventSpine(int p1)
 	{
 		if (m_seedEventSpineDummy.GetChildren().Count() != 1)
 		{
-			ConfigDataHomeSeedEventInfo configDataHomeSeedEventInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedEventInfo(_1);
-			GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(configDataHomeSeedEventInfo.EventSpinePath);
-			m_spineInstance = GameObjectInstanteUtil.Instantiate(gameObject, m_seedEventSpineDummy.transform);
+			ConfigDataHomeSeedEventInfo configDataHomeSeedEventInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedEventInfo(p1);
+			GameObject p2 = ResourceManager.Instance.LoadAssetSync<GameObject>(configDataHomeSeedEventInfo.EventSpinePath);
+			m_spineInstance = GameObjectInstanteUtil.Instantiate(p2, m_seedEventSpineDummy.transform);
 			m_spineInstance.GetComponent<SpineActor>().Init();
 		}
 	}

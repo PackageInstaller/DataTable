@@ -6,15 +6,15 @@ public class ActorBufActiveCondAttackStage : ActorBufActiveCondWithActionCtx
 {
 	private readonly int _0024Rg;
 
-	public ActorBufActiveCondAttackStage(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondAttackStage(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024Rg = _1.CondParam1;
+		_0024Rg = p1.CondParam1;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}

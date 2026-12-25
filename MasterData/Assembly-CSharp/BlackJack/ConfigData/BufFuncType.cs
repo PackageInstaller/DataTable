@@ -833,5 +833,7 @@ public enum BufFuncType
 	[OriginalName("BufFuncType_SummonFacilitiesBySelfImm")]
 	BufFuncType_SummonFacilitiesBySelfImm = 413,
 	[OriginalName("BufFuncType_CreateAreaBySelfLocation")]
-	BufFuncType_CreateAreaBySelfLocation = 414
+	BufFuncType_CreateAreaBySelfLocation = 414,
+	[OriginalName("BufFuncType_DodgeBySkillGroup")]
+	BufFuncType_DodgeBySkillGroup = 418
 }

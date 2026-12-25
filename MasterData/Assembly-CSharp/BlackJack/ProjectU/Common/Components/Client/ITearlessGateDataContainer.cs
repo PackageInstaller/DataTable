@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface ITearlessGateDataContainer : ITearlessGateDataContainerBase
 {
-	IEnumerable<TearlessGateStoreItem> _0024LfD(Grid2D _1);
+	IEnumerable<TearlessGateStoreItem> _0024NgD(Grid2D p1);
 
-	TearlessGateStoreItem _0024mfD(Grid2D _1, int _1);
+	TearlessGateStoreItem _0024ogD(Grid2D p1, int p2);
 
-	IEnumerable<TearlessGateStoreItem> _0024MfD();
+	IEnumerable<TearlessGateStoreItem> _0024OgD();
 
-	TearlessGateStoreItem _0024nfD(int _1);
+	TearlessGateStoreItem _0024pgD(int p1);
 }

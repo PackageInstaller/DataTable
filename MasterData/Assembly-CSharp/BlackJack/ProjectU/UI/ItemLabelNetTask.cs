@@ -11,18 +11,18 @@ public class ItemLabelNetTask : NetWorkTaskBase
 
 	public int m_label;
 
-	public ItemLabelNetTask(long _1, int _1)
+	public ItemLabelNetTask(long p1, int p2)
 	{
 		m_instanceId.Clear();
-		m_instanceId.Add(_1);
-		m_label = _1;
+		m_instanceId.Add(p1);
+		m_label = p2;
 	}
 
-	public ItemLabelNetTask(List<long> _1, int _1)
+	public ItemLabelNetTask(List<long> p1, int p2)
 	{
 		m_instanceId.Clear();
-		m_instanceId.AddRange(_1);
-		m_label = _1;
+		m_instanceId.AddRange(p1);
+		m_label = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,9 +40,9 @@ public class ItemLabelNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnSoulLabelAck(int _1, int _1, IEnumerable<long> _1)
+	protected void OnSoulLabelAck(int p1, int p2, IEnumerable<long> p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

@@ -141,7 +141,7 @@ public sealed class ConfigDataBossChallengeInfo : IMessage<ConfigDataBossChallen
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string InfoStrKey
@@ -156,7 +156,7 @@ public sealed class ConfigDataBossChallengeInfo : IMessage<ConfigDataBossChallen
 		}
 	}
 
-	public string Info => ConfigDataUtils._0024MGb(InfoStrKey);
+	public string Info => ConfigDataUtils._0024Shb(InfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBossChallengeInfo()
@@ -164,18 +164,18 @@ public sealed class ConfigDataBossChallengeInfo : IMessage<ConfigDataBossChallen
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBossChallengeInfo(ConfigDataBossChallengeInfo _1)
+	public ConfigDataBossChallengeInfo(ConfigDataBossChallengeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LevelList_ = _1.LevelList_.Clone();
-		EntryId_ = _1.EntryId_;
-		ActorSignId_ = _1.ActorSignId_;
-		BgImageStr_ = _1.BgImageStr_;
-		BgSignImageStr_ = _1.BgSignImageStr_;
-		NameStrKey_ = _1.NameStrKey_;
-		InfoStrKey_ = _1.InfoStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LevelList_ = p1.LevelList_.Clone();
+		EntryId_ = p1.EntryId_;
+		ActorSignId_ = p1.ActorSignId_;
+		BgImageStr_ = p1.BgImageStr_;
+		BgSignImageStr_ = p1.BgSignImageStr_;
+		NameStrKey_ = p1.NameStrKey_;
+		InfoStrKey_ = p1.InfoStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -185,55 +185,55 @@ public sealed class ConfigDataBossChallengeInfo : IMessage<ConfigDataBossChallen
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBossChallengeInfo);
+		return Equals(p1 as ConfigDataBossChallengeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBossChallengeInfo _1)
+	public bool Equals(ConfigDataBossChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!LevelList_.Equals(_1.LevelList_))
+		if (!LevelList_.Equals(p1.LevelList_))
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (ActorSignId != _1.ActorSignId)
+		if (ActorSignId != p1.ActorSignId)
 		{
 			return false;
 		}
-		if (BgImageStr != _1.BgImageStr)
+		if (BgImageStr != p1.BgImageStr)
 		{
 			return false;
 		}
-		if (BgSignImageStr != _1.BgSignImageStr)
+		if (BgSignImageStr != p1.BgSignImageStr)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (InfoStrKey != _1.InfoStrKey)
+		if (InfoStrKey != p1.InfoStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -283,47 +283,47 @@ public sealed class ConfigDataBossChallengeInfo : IMessage<ConfigDataBossChallen
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		LevelList_.WriteTo(_1, _repeated_LevelList_codec);
+		LevelList_.WriteTo(p1, _repeated_LevelList_codec);
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(EntryId);
 		}
 		if (ActorSignId != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)ActorSignId);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)ActorSignId);
 		}
 		if (BgImageStr.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(BgImageStr);
+			p1.WriteRawTag(50);
+			p1.WriteString(BgImageStr);
 		}
 		if (BgSignImageStr.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(BgSignImageStr);
+			p1.WriteRawTag(58);
+			p1.WriteString(BgSignImageStr);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(NameStrKey);
 		}
 		if (InfoStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(InfoStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(InfoStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -368,20 +368,20 @@ public sealed class ConfigDataBossChallengeInfo : IMessage<ConfigDataBossChallen
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBossChallengeInfo _1)
+	public void MergeFrom(ConfigDataBossChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (LevelList_ == CommonFields.DefaultInts)
 		{
 			LevelList_ = CommonFields.TempInts;
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 			if (LevelList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -393,55 +393,55 @@ public sealed class ConfigDataBossChallengeInfo : IMessage<ConfigDataBossChallen
 		}
 		else
 		{
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 		}
-		if (_1.EntryId != 0)
+		if (p1.EntryId != 0)
 		{
-			EntryId = _1.EntryId;
+			EntryId = p1.EntryId;
 		}
-		if (_1.ActorSignId != ActorSign.ActorSign_Unknow)
+		if (p1.ActorSignId != ActorSign.ActorSign_Unknow)
 		{
-			ActorSignId = _1.ActorSignId;
+			ActorSignId = p1.ActorSignId;
 		}
-		if (_1.BgImageStr.Length != 0)
+		if (p1.BgImageStr.Length != 0)
 		{
-			BgImageStr = _1.BgImageStr;
+			BgImageStr = p1.BgImageStr;
 		}
-		if (_1.BgSignImageStr.Length != 0)
+		if (p1.BgSignImageStr.Length != 0)
 		{
-			BgSignImageStr = _1.BgSignImageStr;
+			BgSignImageStr = p1.BgSignImageStr;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.InfoStrKey.Length != 0)
+		if (p1.InfoStrKey.Length != 0)
 		{
-			InfoStrKey = _1.InfoStrKey;
+			InfoStrKey = p1.InfoStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (LevelList_ == CommonFields.DefaultInts)
 				{
 					LevelList_ = CommonFields.TempInts;
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 					if (LevelList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -453,26 +453,26 @@ public sealed class ConfigDataBossChallengeInfo : IMessage<ConfigDataBossChallen
 				}
 				else
 				{
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 				}
 				break;
 			case 32u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 40u:
-				ActorSignId_ = (ActorSign)_1.ReadEnum();
+				ActorSignId_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 50u:
-				BgImageStr = string.Intern(_1.ReadString());
+				BgImageStr = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				BgSignImageStr = string.Intern(_1.ReadString());
+				BgSignImageStr = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				InfoStrKey = string.Intern(_1.ReadString());
+				InfoStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -9,7 +9,7 @@ public class WorldMapPlayerStandState : WorldMapHappenStateBase
 
 	public override void OnEnter()
 	{
-		MonoSingleton<WorldMapCameraManager>.Instance.LockCamera(_1: false);
+		MonoSingleton<WorldMapCameraManager>.Instance.LockCamera(p1: false);
 		m_stageCtrl.SetPlayerStandState();
 		base.OnEnter();
 	}

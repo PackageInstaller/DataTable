@@ -43,10 +43,10 @@ public class OPATPanelAccumulateSelectCardUIController : OPATPanelBaseUIControll
 		m_summonButton.OnClick.AddListener(OnSummonButtonClick);
 	}
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		if (!(_1 is ILBAccumulateSelectCardOperationalActivityBase iLBAccumulateSelectCardOperationalActivityBase))
+		base.UpdateInfo(p1);
+		if (!(p1 is ILBAccumulateSelectCardOperationalActivityBase iLBAccumulateSelectCardOperationalActivityBase))
 		{
 			return;
 		}
@@ -61,9 +61,9 @@ public class OPATPanelAccumulateSelectCardUIController : OPATPanelBaseUIControll
 			num = AccumulateSelectCardHelper.ReceivableNewRewardPhaseIdGet(iLBAccumulateSelectCardOperationalActivityBase);
 			if (num == 0)
 			{
-				num = iLBAccumulateSelectCardOperationalActivityBase._0024eIe();
+				num = iLBAccumulateSelectCardOperationalActivityBase._0024tJe();
 			}
-			List<AccumulateSelectCardPhaseInfo> list = iLBAccumulateSelectCardOperationalActivityBase._0024CIe();
+			List<AccumulateSelectCardPhaseInfo> list = iLBAccumulateSelectCardOperationalActivityBase._0024RJe();
 			if (num == 0 && list != null && list.Count > 0)
 			{
 				num = list.get_Item(0).PhaseId;
@@ -72,22 +72,22 @@ public class OPATPanelAccumulateSelectCardUIController : OPATPanelBaseUIControll
 		UpdatePhasePanel(num);
 	}
 
-	private void UpdatePhasePanel(int _1)
+	private void UpdatePhasePanel(int p1)
 	{
 		if (ActivityInfo is ILBAccumulateSelectCardOperationalActivityBase iLBAccumulateSelectCardOperationalActivityBase)
 		{
-			m_viewPhaseId = _1;
-			List<AccumulateSelectCardPhaseInfo> list = iLBAccumulateSelectCardOperationalActivityBase._0024CIe();
+			m_viewPhaseId = p1;
+			List<AccumulateSelectCardPhaseInfo> list = iLBAccumulateSelectCardOperationalActivityBase._0024RJe();
 			int num = list.FindIndex((AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo2) => accumulateSelectCardPhaseInfo2.PhaseId == m_viewPhaseId);
 			m_leftButton.gameObject.SetActiveSafely(num > 0);
 			m_rightButton.gameObject.SetActiveSafely(num < list.Count - 1);
-			int num2 = iLBAccumulateSelectCardOperationalActivityBase._0024eIe();
+			int num2 = iLBAccumulateSelectCardOperationalActivityBase._0024tJe();
 			m_summonUIStateCtrl.SetToUIStateExtra((num2 == m_viewPhaseId) ? "Button" : "Text");
-			AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = iLBAccumulateSelectCardOperationalActivityBase._0024dIe(m_viewPhaseId);
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AccumulateSelectCardPhaseTip4);
+			AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = iLBAccumulateSelectCardOperationalActivityBase._0024sJe(m_viewPhaseId);
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_AccumulateSelectCardPhaseTip4);
 			string arg = $"{accumulateSelectCardPhaseInfo.PhaseSelectCardCount}/{accumulateSelectCardPhaseInfo.ConfigData.PhaseMaxSelectCardCountGet()}";
 			m_summonCountText.text = string.Format(format, arg);
-			m_phaseCtrl.UpdatePanel(ActivityInstanceId, _1);
+			m_phaseCtrl.UpdatePanel(ActivityInstanceId, p1);
 		}
 	}
 
@@ -95,8 +95,8 @@ public class OPATPanelAccumulateSelectCardUIController : OPATPanelBaseUIControll
 	{
 		if (ActivityInfo is ILBAccumulateSelectCardOperationalActivityBase iLBAccumulateSelectCardOperationalActivityBase)
 		{
-			List<AccumulateSelectCardPhaseInfo> list = iLBAccumulateSelectCardOperationalActivityBase._0024CIe();
-			int num = list.FindIndex((AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo) => accumulateSelectCardPhaseInfo.PhaseId == m_viewPhaseId);
+			List<AccumulateSelectCardPhaseInfo> list = iLBAccumulateSelectCardOperationalActivityBase._0024RJe();
+			int num = list.FindIndex((AccumulateSelectCardPhaseInfo p1) => p1.PhaseId == m_viewPhaseId);
 			if (num > 0)
 			{
 				UpdatePhasePanel(list.get_Item(num - 1).PhaseId);
@@ -108,8 +108,8 @@ public class OPATPanelAccumulateSelectCardUIController : OPATPanelBaseUIControll
 	{
 		if (ActivityInfo is ILBAccumulateSelectCardOperationalActivityBase iLBAccumulateSelectCardOperationalActivityBase)
 		{
-			List<AccumulateSelectCardPhaseInfo> list = iLBAccumulateSelectCardOperationalActivityBase._0024CIe();
-			int num = list.FindIndex((AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo) => accumulateSelectCardPhaseInfo.PhaseId == m_viewPhaseId);
+			List<AccumulateSelectCardPhaseInfo> list = iLBAccumulateSelectCardOperationalActivityBase._0024RJe();
+			int num = list.FindIndex((AccumulateSelectCardPhaseInfo p1) => p1.PhaseId == m_viewPhaseId);
 			if (num != -1 && num < list.Count - 1)
 			{
 				UpdatePhasePanel(list.get_Item(num + 1).PhaseId);
@@ -125,11 +125,11 @@ public class OPATPanelAccumulateSelectCardUIController : OPATPanelBaseUIControll
 		}
 	}
 
-	private void OnItemClick(ActivityParam _1)
+	private void OnItemClick(ActivityParam p1)
 	{
 		if (m_onPanelItemClickCb != null)
 		{
-			m_onPanelItemClickCb(ActivityInfo, _1);
+			m_onPanelItemClickCb(ActivityInfo, p1);
 			m_isUpdate4Reward = true;
 		}
 	}

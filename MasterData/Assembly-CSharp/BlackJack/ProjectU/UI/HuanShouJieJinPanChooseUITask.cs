@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
@@ -58,29 +59,29 @@ public class HuanShouJieJinPanChooseUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HuanShouJieJinPanChooseUITask StartTask(UIIntent _1, int _1, int _1 = 0)
+	public static HuanShouJieJinPanChooseUITask StartTask(UIIntent p1, int p2, int p3 = 0)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HuanShouJieJinPanChooseUITask).Name);
-		uIIntentReturnable.SetParam("p1", _1);
-		uIIntentReturnable.SetParam("p2", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(HuanShouJieJinPanChooseUITask).Name);
+		uIIntentReturnable.SetParam("p1", p3);
+		uIIntentReturnable.SetParam("p2", p2);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as HuanShouJieJinPanChooseUITask;
 	}
 
-	public HuanShouJieJinPanChooseUITask(string _1)
+	public HuanShouJieJinPanChooseUITask(string p1)
 		: base(typeof(HuanShouJieJinPanChooseUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -131,65 +132,65 @@ public class HuanShouJieJinPanChooseUITask : UITask
 				m_data.Add(item.Value);
 			}
 		}
-		List<SBSectHuanShouCrystalPlanInfo> list = GameStaticVar.gamePlayer._0024ude();
-		m_crystalPlanInfo = list.GetValueSafely(m_crystalPlanId);
+		List<SBSectHuanShouCrystalPlanInfo> p = GameStaticVar.gamePlayer._0024CEe();
+		m_crystalPlanInfo = p.GetValueSafely(m_crystalPlanId);
 	}
 
 	protected override void UpdateView()
 	{
 		if (IsNeedUpdateDataCache())
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: true);
-			PlayUIProcess(uIProcess);
+			UIProcess p = m_mainCtrl.CreateUIProcess(p1: true);
+			PlayUIProcess(p);
 			m_mainCtrl.UpdateData(m_data, m_crystalPlanInfo);
 		}
 		m_mainCtrl.UpdateView(m_selectIndex);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_selectIndex = _1.GetStructParam<int>("p1");
-		m_crystalPlanId = _1.GetStructParam<int>("p2");
+		m_selectIndex = p1.GetStructParam<int>("p1");
+		m_crystalPlanId = p1.GetStructParam<int>("p2");
 	}
 
-	private void OnToggleClick(int _1)
+	private void OnToggleClick(int p1)
 	{
-		if (m_selectIndex != _1)
+		if (m_selectIndex != p1)
 		{
-			m_selectIndex = _1;
+			m_selectIndex = p1;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnBackClick(UIControllerBase _1)
+	private void OnBackClick(UIControllerBase p1)
 	{
-		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: false);
-		PlayUIProcess(uIProcess, _1: true, delegate
+		UIProcess p2 = m_mainCtrl.CreateUIProcess(p1: false);
+		PlayUIProcess(p2, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnUnLockConditionClick(UIControllerBase _1)
+	private void OnUnLockConditionClick(UIControllerBase p1)
 	{
 		ConfigDataSBSectHuanShouCrystalPlateInfo valueSafely = m_data.GetValueSafely(m_selectIndex);
-		if (valueSafely != null && !GameStaticVar.gamePlayer._0024Qde(valueSafely.ID))
+		if (valueSafely != null && !GameStaticVar.gamePlayer._0024zee(valueSafely.ID))
 		{
 			m_unLockCtrl.UpdateInfo(valueSafely);
-			m_unLockCtrl.Show(_1: true);
+			m_unLockCtrl.Show(p1: true);
 		}
 	}
 
-	private void OnSelectClick(UIControllerBase _1)
+	private void OnSelectClick(UIControllerBase p1)
 	{
 		ConfigDataSBSectHuanShouCrystalPlateInfo plateConfig = m_data.GetValueSafely(m_selectIndex);
-		if (plateConfig == null || !GameStaticVar.gamePlayer._0024Qde(plateConfig.ID))
+		if (plateConfig == null || !GameStaticVar.gamePlayer._0024zee(plateConfig.ID))
 		{
 			return;
 		}
 		SBSectHuanShouCrystalPlanChangePlateNetTask netTask = new SBSectHuanShouCrystalPlanChangePlateNetTask(m_crystalPlanId, plateConfig.ID);
-		netTask.EventOnStop += delegate
+		netTask.EventOnStop += (Task task) =>
 		{
 			if (netTask.Result != 0)
 			{
@@ -197,20 +198,20 @@ public class HuanShouJieJinPanChooseUITask : UITask
 			}
 			else
 			{
-				UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: false);
-				PlayUIProcess(uIProcess, _1: true, delegate
+				UIProcess p2 = m_mainCtrl.CreateUIProcess(p1: false);
+				PlayUIProcess(p2, p2: true, (UIProcess uIProcess, bool flag) =>
 				{
 					Pause();
 					ReturnPrevUITask();
-					Singleton<EventManager>.Instance._0024wNb(EventID.HuanShou_PlateChooseChg, m_crystalPlanId, plateConfig.ID);
+					Singleton<EventManager>.Instance._0024cOb(EventID.HuanShou_PlateChooseChg, m_crystalPlanId, plateConfig.ID);
 				});
 			}
 		};
 		netTask.Start();
 	}
 
-	private void OnLockUIClose(UIControllerBase _1)
+	private void OnLockUIClose(UIControllerBase p1)
 	{
-		m_unLockCtrl.Show(_1: false);
+		m_unLockCtrl.Show(p1: false);
 	}
 }

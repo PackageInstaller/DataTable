@@ -5,34 +5,34 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenExploreClientData
 {
 	[CompilerGenerated]
-	private int _0024osA;
+	private int _0024hSA;
 
 	[CompilerGenerated]
-	private int _0024OsA;
+	private int _0024HSA;
 
 	[CompilerGenerated]
-	private float _0024psA;
+	private float _0024iSA;
 
 	[CompilerGenerated]
-	private float _0024PsA;
+	private float _0024ISA;
 
 	[CompilerGenerated]
-	private float _0024qsA;
+	private float _0024jSA;
 
 	[CompilerGenerated]
-	private long _0024QsA;
+	private long _0024JSA;
 
 	public int AreaId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024osA;
+			return _0024hSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024osA = value;
+			_0024hSA = value;
 		}
 	}
 
@@ -41,12 +41,12 @@ public class SouShenExploreClientData
 		[CompilerGenerated]
 		get
 		{
-			return _0024OsA;
+			return _0024HSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OsA = value;
+			_0024HSA = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class SouShenExploreClientData
 		[CompilerGenerated]
 		get
 		{
-			return _0024psA;
+			return _0024iSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024psA = value;
+			_0024iSA = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class SouShenExploreClientData
 		[CompilerGenerated]
 		get
 		{
-			return _0024PsA;
+			return _0024ISA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PsA = value;
+			_0024ISA = value;
 		}
 	}
 
@@ -83,12 +83,12 @@ public class SouShenExploreClientData
 		[CompilerGenerated]
 		get
 		{
-			return _0024qsA;
+			return _0024jSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qsA = value;
+			_0024jSA = value;
 		}
 	}
 
@@ -97,12 +97,12 @@ public class SouShenExploreClientData
 		[CompilerGenerated]
 		get
 		{
-			return _0024QsA;
+			return _0024JSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QsA = value;
+			_0024JSA = value;
 		}
 	}
 }

@@ -44,22 +44,22 @@ public class CampShrineChangeUICtrl : UIControllerBase
 		m_configs.Sort(SortConfig);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "show" : "close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "show" : "close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
 	public void UpdateView()
 	{
-		int num = GameStaticVar.gamePlayer._0024qYD();
+		int p = GameStaticVar.gamePlayer._0024sZD();
 		bool flag = false;
 		if (m_itemCtrls.IsNullOrEmpty())
 		{
 			flag = true;
 			m_itemCtrls = new List<CampShrineChangeItemUICtrl>(m_configs.Count);
 		}
-		int num2 = 0;
+		int num = 0;
 		foreach (ConfigDataShrineShowInfo config in m_configs)
 		{
 			CampShrineChangeItemUICtrl campShrineChangeItemUICtrl = null;
@@ -71,41 +71,41 @@ public class CampShrineChangeUICtrl : UIControllerBase
 			}
 			else
 			{
-				campShrineChangeItemUICtrl = m_itemCtrls.get_Item(num2++);
+				campShrineChangeItemUICtrl = m_itemCtrls.get_Item(num++);
 			}
 			if (!(campShrineChangeItemUICtrl == null))
 			{
-				campShrineChangeItemUICtrl.UpdateInfo(config, num);
+				campShrineChangeItemUICtrl.UpdateInfo(config, p);
 			}
 		}
 	}
 
-	private void OnItemClick(int _1)
+	private void OnItemClick(int p1)
 	{
 		if (EventOnItemClick != null)
 		{
-			EventOnItemClick(_1);
+			EventOnItemClick(p1);
 		}
 		foreach (CampShrineChangeItemUICtrl itemCtrl in m_itemCtrls)
 		{
-			itemCtrl.UpdateSelectState(_1);
+			itemCtrl.UpdateSelectState(p1);
 		}
 	}
 
-	private int SortConfig(ConfigDataShrineShowInfo _1, ConfigDataShrineShowInfo _1)
+	private int SortConfig(ConfigDataShrineShowInfo p1, ConfigDataShrineShowInfo p2)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024pYD(_1.ID, out var _2);
-		bool flag2 = GameStaticVar.gamePlayer._0024pYD(_1.ID, out _2);
+		bool flag = GameStaticVar.gamePlayer._0024rZD(p1.ID, out var p3);
+		bool flag2 = GameStaticVar.gamePlayer._0024rZD(p2.ID, out p3);
 		if (flag != flag2)
 		{
 			return flag2.CompareTo(flag);
 		}
-		bool flag3 = !_1.UnlockCondition.IsNullOrEmpty() && _1.UnlockCondition.get_Item(0).CondType == ConditionType.ConditionType_URLBoxVersionUnlock;
-		bool flag4 = !_1.UnlockCondition.IsNullOrEmpty() && _1.UnlockCondition.get_Item(0).CondType == ConditionType.ConditionType_URLBoxVersionUnlock;
+		bool flag3 = !p1.UnlockCondition.IsNullOrEmpty() && p1.UnlockCondition.get_Item(0).CondType == ConditionType.ConditionType_URLBoxVersionUnlock;
+		bool flag4 = !p1.UnlockCondition.IsNullOrEmpty() && p1.UnlockCondition.get_Item(0).CondType == ConditionType.ConditionType_URLBoxVersionUnlock;
 		if (flag3 != flag4)
 		{
 			return flag4.CompareTo(flag3);
 		}
-		return _1.ID.CompareTo(_1.ID);
+		return p1.ID.CompareTo(p2.ID);
 	}
 }

@@ -50,45 +50,45 @@ public class LTBFPanelShopUIController : LTBFPanelBaseUIController
 	{
 		base.OnBindFiledsCompleted();
 		m_itemPool.Setup(m_giftItemProto, m_giftItemsRoot);
-		m_giftItemProto.SetActiveSafely(_1: false);
+		m_giftItemProto.SetActiveSafely(p2: false);
 		m_convertCurrencyBtn.AddClickListener(OnCurrencyClick);
 	}
 
-	public static void UpdateRedPoint(ConfigDataBackFlowActivity _1, bool _1 = false)
+	public static void UpdateRedPoint(ConfigDataBackFlowActivity p1, bool p2 = false)
 	{
 		int dayOfYear = GameStaticVar.playerContext.GetCurrServerTime().DayOfYear;
-		if (!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, _1.ID, out var _2) || _2 != dayOfYear)
+		if (!GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, p1.ID, out var p3) || p3 != dayOfYear)
 		{
-			long num = GameStaticVar.gamePlayer._0024ajD(CurrencyType.CurrencyType_BackFlow);
-			int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(_1.BackFlowID);
+			long num = GameStaticVar.gamePlayer._0024ckD(CurrencyType.CurrencyType_BackFlow);
+			int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(p1.BackFlowID);
 			if (num <= 0 || !recycleStoreInstanceId.HasValue)
 			{
 				return;
 			}
 			{
-				foreach (ExchangeStoreItem storeItem in GetStoreItemList(_1.BackFlowID))
+				foreach (ExchangeStoreItem storeItem in GetStoreItemList(p1.BackFlowID))
 				{
-					if (GameStaticVar.gamePlayer._0024SsD(recycleStoreInstanceId.Value, storeItem._0024hhb(), 1, out var _, out var _))
+					if (GameStaticVar.gamePlayer._0024UtD(recycleStoreInstanceId.Value, storeItem._0024nHb(), 1, out var _, out var _))
 					{
-						GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, _1.ID);
-						GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, _1.ID, dayOfYear);
-						Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 1, _1.ID);
+						GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, p1.ID);
+						GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, p1.ID, dayOfYear);
+						Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 1, p1.ID);
 						break;
 					}
 				}
 				return;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 0, _1.ID);
+		Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 0, p1.ID);
 	}
 
-	public override void UpdatePanel(ConfigDataBackFlowActivity _1, bool _1)
+	public override void UpdatePanel(ConfigDataBackFlowActivity p1, bool p2)
 	{
-		base.UpdatePanel(_1, _1);
-		UpdateRedPoint(_1);
+		base.UpdatePanel(p1, p2);
+		UpdateRedPoint(p1);
 		m_itemPool.Deactive();
 		foreach (ExchangeStoreItem item in from exchangeStoreItem in GetStoreItemList(BackFlowInfo.BackFlowID)
-			orderby exchangeStoreItem._0024hhb()
+			orderby exchangeStoreItem._0024nHb()
 			select exchangeStoreItem)
 		{
 			BackFlowStoreExchangeWareItem backFlowStoreExchangeWareItem = m_itemPool.Allocate();
@@ -104,24 +104,24 @@ public class LTBFPanelShopUIController : LTBFPanelBaseUIController
 		UpdateCurrency();
 	}
 
-	public static List<ExchangeStoreItem> GetStoreItemList(int _1)
+	public static List<ExchangeStoreItem> GetStoreItemList(int p1)
 	{
 		List<ExchangeStoreItem> list = new List<ExchangeStoreItem>();
-		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(_1);
+		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(p1);
 		if (!recycleStoreInstanceId.HasValue)
 		{
-			Debug.LogErrorFormat("LTBF exchange storeId is null ! activityId = {0}", _1);
+			Debug.LogErrorFormat("LTBF exchange storeId is null ! activityId = {0}", p1);
 			return list;
 		}
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Axd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null)
 		{
 			Debug.LogErrorFormat("LTBF exchange storeInfo is null , storeId = {0}", recycleStoreInstanceId.Value);
 			return list;
 		}
-		foreach (ExchangeStoreItem item in exchangeStore._0024vhb())
+		foreach (ExchangeStoreItem item in exchangeStore._0024bib())
 		{
-			if (item._0024Hhb() != null && item._0024shb())
+			if (item._0024NHb() != null && item._0024yHb())
 			{
 				list.Add(item);
 			}
@@ -131,24 +131,24 @@ public class LTBFPanelShopUIController : LTBFPanelBaseUIController
 
 	private void UpdateCurrency()
 	{
-		long num = GameStaticVar.gamePlayer._0024ajD(CurrencyType.CurrencyType_BackFlow);
+		long num = GameStaticVar.gamePlayer._0024ckD(CurrencyType.CurrencyType_BackFlow);
 		UIUtility.SetCurrencyImg(m_convertCurrencyIcon, CurrencyType.CurrencyType_BackFlow);
 		m_convertCurrencyNum.SetTextSafely(num.ToString());
 		int num2 = 0;
 		int num3 = 0;
-		ConfigDataBackFlowActivity configDataBackFlowActivity = OperationalActivityHelper._0024Wjb(BackFlowInfo.BackFlowID, BackFlowType.BackFlowType_ExchangeStore);
+		ConfigDataBackFlowActivity configDataBackFlowActivity = OperationalActivityHelper._0024Ckb(BackFlowInfo.BackFlowID, BackFlowType.BackFlowType_ExchangeStore);
 		if (configDataBackFlowActivity != null && configDataBackFlowActivity.OperationalActivityParms.Count > 0)
 		{
 			num2 = configDataBackFlowActivity.OperationalActivityParms.get_Item(0).P1;
 			num3 = configDataBackFlowActivity.OperationalActivityParms.get_Item(0).P2;
 		}
-		long val = GameStaticVar.gamePlayer._0024OPD(StatisticalDataType.CurrencyGot, 23);
+		long val = GameStaticVar.gamePlayer._0024QQD(StatisticalDataType.CurrencyGot, 23);
 		int num4 = num2 * num3;
 		val = Math.Min(val, num4);
 		m_convertCurrencyProgress.SetTextSafely($"{val}/{num4}");
 		m_convertCurrencyProgressImg.fillAmount = 1f * (float)val / (float)num4;
 		ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataLoader.Instance.GetConfigDataCurrencyInfo(23);
-		long num5 = GameStaticVar.gamePlayer._0024MPD(StatisticalDataType.CurrencyGot, 23);
+		long num5 = GameStaticVar.gamePlayer._0024OQD(StatisticalDataType.CurrencyGot, 23);
 		m_convertCurrencyLimit.SetTextSafely($"{num5}/{configDataCurrencyInfo.AccumulateGotMax}");
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(23);
 		m_convertTip.SetTextSafely(string.Format(StringTableId.StringTableId_BackFlowCurrencyConvertTip.GetString(), num3 + configDataItemInfo.ItemName));

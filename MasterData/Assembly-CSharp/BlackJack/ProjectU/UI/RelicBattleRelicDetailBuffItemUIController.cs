@@ -32,19 +32,19 @@ public class RelicBattleRelicDetailBuffItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateBufItem(int _1)
+	public void UpdateBufItem(int p1)
 	{
-		ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1);
-		ConfigDataRelicBattleBufIconInfo configDataRelicBattleBufIconInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleBufIconInfo(_1);
+		ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p1);
+		ConfigDataRelicBattleBufIconInfo configDataRelicBattleBufIconInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleBufIconInfo(p1);
 		m_image.sprite = AssetUtility.GetSprite((configDataRelicBattleBufIconInfo != null) ? configDataRelicBattleBufIconInfo.Path : string.Empty);
 		m_nameText.SetTextSafely((configDataRelicBattleBufIconInfo != null) ? configDataRelicBattleBufIconInfo.Name : string.Empty);
 		SetDescText((configDataRelicBattleBufIconInfo != null) ? configDataRelicBattleBufIconInfo.Desc : string.Empty);
 	}
 
-	public void UpdateBattleAssistItem(int _1)
+	public void UpdateBattleAssistItem(int p1)
 	{
-		ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
-		ConfigDataRelicBattleBufIconInfo configDataRelicBattleBufIconInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleBufIconInfo(_1);
+		ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p1);
+		ConfigDataRelicBattleBufIconInfo configDataRelicBattleBufIconInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleBufIconInfo(p1);
 		m_image.sprite = AssetUtility.GetSprite((configDataRelicBattleBufIconInfo != null) ? configDataRelicBattleBufIconInfo.Path : string.Empty);
 		m_nameText.SetTextSafely((configDataRelicBattleBufIconInfo != null) ? configDataRelicBattleBufIconInfo.Name : string.Empty);
 		SetDescText((configDataRelicBattleBufIconInfo != null) ? configDataRelicBattleBufIconInfo.Desc : string.Empty);
@@ -66,20 +66,20 @@ public class RelicBattleRelicDetailBuffItemUIController : UIControllerBase
 		}
 	}
 
-	private void SetDescText(string _1)
+	private void SetDescText(string p1)
 	{
 		if (m_descText is UnderscoreLinkText)
 		{
-			((UnderscoreLinkText)m_descText).SetContentText(_1);
+			((UnderscoreLinkText)m_descText).SetContentText(p1);
 		}
 		else
 		{
-			m_descText.text = UnderscoreLinkText.ReplaceLink(_1);
+			m_descText.text = UnderscoreLinkText.ReplaceLink(p1);
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		UIUtility.OnContentLinkTextClick(_1, _1, m_descText.gameObject);
+		UIUtility.OnContentLinkTextClick(p1, p2, m_descText.gameObject);
 	}
 }

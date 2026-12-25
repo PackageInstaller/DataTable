@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class KillEffectInfo
 {
 	[CompilerGenerated]
-	private int _0024GJA;
+	private int _0024YJA;
 
 	[CompilerGenerated]
-	private int _0024hJA;
+	private int _0024zJA;
 
 	[CompilerGenerated]
-	private int _0024HJA;
+	private int _0024ZJA;
 
 	public int KillEffectId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024GJA;
+			return _0024YJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GJA = value;
+			_0024YJA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class KillEffectInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hJA;
+			return _0024zJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hJA = value;
+			_0024zJA = value;
 		}
 	}
 
@@ -46,18 +46,18 @@ public class KillEffectInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HJA;
+			return _0024ZJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HJA = value;
+			_0024ZJA = value;
 		}
 	}
 
-	public KillEffectInfo(int _1)
+	public KillEffectInfo(int p1)
 	{
-		KillEffectId = _1;
+		KillEffectId = p1;
 		SlotCount = 1;
 	}
 
@@ -66,9 +66,9 @@ public class KillEffectInfo
 		return base.GetHashCode();
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (_1 is KillEffectInfo killEffectInfo)
+		if (p1 is KillEffectInfo killEffectInfo)
 		{
 			return KillEffectId == killEffectInfo.KillEffectId;
 		}

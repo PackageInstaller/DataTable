@@ -14,13 +14,13 @@ public class WishJewelryRewardRecordItemUIController : UIControllerBase
 	[AutoBind("./DescText (1)", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_timeText;
 
-	public void UpdateItem(WishJewelrySelectRecordInfo _1)
+	public void UpdateItem(WishJewelrySelectRecordInfo p1)
 	{
-		ConfigDataWishJewelryItemInfo configDataWishJewelryItemInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryItemInfo(_1.WishJewelryItemId);
-		ConfigDataWishJewelryGroupInfo configDataWishJewelryGroupInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryGroupInfo(_1.GroupId);
+		ConfigDataWishJewelryItemInfo configDataWishJewelryItemInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryItemInfo(p1.WishJewelryItemId);
+		ConfigDataWishJewelryGroupInfo configDataWishJewelryGroupInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryGroupInfo(p1.GroupId);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataWishJewelryItemInfo.Items.get_Item(0).ItemId);
 		string arg = (configDataWishJewelryGroupInfo.IsRare ? $"<color=#F16C24>{configDataItemInfo.ItemName}</color>" : configDataItemInfo.ItemName);
 		m_nameText.SetTextSafely($"{arg}x{configDataWishJewelryItemInfo.Items.get_Item(0).Count}");
-		m_timeText.SetTextSafely(_1.SelectedTime.ToString("yyyy-M-d HH:mm:ss"));
+		m_timeText.SetTextSafely(p1.SelectedTime.ToString("yyyy-M-d HH:mm:ss"));
 	}
 }

@@ -78,13 +78,13 @@ public sealed class ProPlayerTeamBattleFormationFaBaoItem : IMessage<ProPlayerTe
 	}
 
 	[DebuggerNonUserCode]
-	public ProPlayerTeamBattleFormationFaBaoItem(ProPlayerTeamBattleFormationFaBaoItem _1)
+	public ProPlayerTeamBattleFormationFaBaoItem(ProPlayerTeamBattleFormationFaBaoItem p1)
 		: this()
 	{
-		ActorId_ = _1.ActorId_;
-		SlotId_ = _1.SlotId_;
-		FaBaoInstanceInfo_ = ((_1.FaBaoInstanceInfo_ != null) ? _1.FaBaoInstanceInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ActorId_ = p1.ActorId_;
+		SlotId_ = p1.SlotId_;
+		FaBaoInstanceInfo_ = ((p1.FaBaoInstanceInfo_ != null) ? p1.FaBaoInstanceInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProPlayerTeamBattleFormationFaBaoItem : IMessage<ProPlayerTe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPlayerTeamBattleFormationFaBaoItem);
+		return Equals(p1 as ProPlayerTeamBattleFormationFaBaoItem);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPlayerTeamBattleFormationFaBaoItem _1)
+	public bool Equals(ProPlayerTeamBattleFormationFaBaoItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ActorId != _1.ActorId)
+		if (ActorId != p1.ActorId)
 		{
 			return false;
 		}
-		if (SlotId != _1.SlotId)
+		if (SlotId != p1.SlotId)
 		{
 			return false;
 		}
-		if (!object.Equals(FaBaoInstanceInfo, _1.FaBaoInstanceInfo))
+		if (!object.Equals(FaBaoInstanceInfo, p1.FaBaoInstanceInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProPlayerTeamBattleFormationFaBaoItem : IMessage<ProPlayerTe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ActorId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ActorId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ActorId);
 		}
 		if (SlotId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SlotId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SlotId);
 		}
 		if (FaBaoInstanceInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(FaBaoInstanceInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(FaBaoInstanceInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class ProPlayerTeamBattleFormationFaBaoItem : IMessage<ProPlayerTe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPlayerTeamBattleFormationFaBaoItem _1)
+	public void MergeFrom(ProPlayerTeamBattleFormationFaBaoItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ActorId != 0)
+		if (p1.ActorId != 0)
 		{
-			ActorId = _1.ActorId;
+			ActorId = p1.ActorId;
 		}
-		if (_1.SlotId != 0)
+		if (p1.SlotId != 0)
 		{
-			SlotId = _1.SlotId;
+			SlotId = p1.SlotId;
 		}
-		if (_1.FaBaoInstanceInfo_ != null)
+		if (p1.FaBaoInstanceInfo_ != null)
 		{
 			if (FaBaoInstanceInfo_ == null)
 			{
 				FaBaoInstanceInfo_ = new ProFaBaoInstanceInfo();
 			}
-			FaBaoInstanceInfo.MergeFrom(_1.FaBaoInstanceInfo);
+			FaBaoInstanceInfo.MergeFrom(p1.FaBaoInstanceInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ActorId = _1.ReadInt32();
+				ActorId = p1.ReadInt32();
 				break;
 			case 16u:
-				SlotId = _1.ReadInt32();
+				SlotId = p1.ReadInt32();
 				break;
 			case 26u:
 				if (FaBaoInstanceInfo_ == null)
 				{
 					FaBaoInstanceInfo_ = new ProFaBaoInstanceInfo();
 				}
-				_1.ReadMessage(FaBaoInstanceInfo_);
+				p1.ReadMessage(FaBaoInstanceInfo_);
 				break;
 			}
 		}

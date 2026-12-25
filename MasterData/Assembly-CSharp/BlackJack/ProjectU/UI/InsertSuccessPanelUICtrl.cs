@@ -58,22 +58,22 @@ public class InsertSuccessPanelUICtrl : UIControllerBase
 	private void OnClose()
 	{
 		m_panelState.SetToUIStateExtra("Close");
-		m_btnClose.SetActiveSafely(_1: false);
+		m_btnClose.SetActiveSafely(p2: false);
 	}
 
-	public void ShowPropMod(Dictionary<PropertiesId, Fix64> _1, Dictionary<PropertiesId, Fix64> _1, int _1, string _1, string _1)
+	public void ShowPropMod(Dictionary<PropertiesId, Fix64> p1, Dictionary<PropertiesId, Fix64> p2, int p3, string p4, string p5)
 	{
 		m_panelState.SetToUIStateExtra("Show");
-		m_btnClose.SetActiveSafely(_1: true);
+		m_btnClose.SetActiveSafely(p2: true);
 		m_resultItem.ClearItem();
 		m_propList.Clear();
-		foreach (KeyValuePair<PropertiesId, Fix64> item in _1)
+		foreach (KeyValuePair<PropertiesId, Fix64> item in p1)
 		{
-			if (_1.ContainsKey(item.Key))
+			if (p2.ContainsKey(item.Key))
 			{
-				if (item.Value != _1.get_Item(item.Key))
+				if (item.Value != p2.get_Item(item.Key))
 				{
-					m_propList.Add(new Turple<PropertiesId, int, int>(item.Key, (int)(long)item.Value, (int)(long)_1.get_Item(item.Key)));
+					m_propList.Add(new Turple<PropertiesId, int, int>(item.Key, (int)(long)item.Value, (int)(long)p2.get_Item(item.Key)));
 				}
 			}
 			else
@@ -81,9 +81,9 @@ public class InsertSuccessPanelUICtrl : UIControllerBase
 				m_propList.Add(new Turple<PropertiesId, int, int>(item.Key, (int)(long)item.Value, 0));
 			}
 		}
-		foreach (KeyValuePair<PropertiesId, Fix64> item2 in _1)
+		foreach (KeyValuePair<PropertiesId, Fix64> item2 in p2)
 		{
-			if (!_1.ContainsKey(item2.Key))
+			if (!p1.ContainsKey(item2.Key))
 			{
 				m_propList.Add(new Turple<PropertiesId, int, int>(item2.Key, 0, (int)(long)item2.Value));
 			}
@@ -100,16 +100,16 @@ public class InsertSuccessPanelUICtrl : UIControllerBase
 		{
 			m_resultItem.CreateItem().ShowProp(prop.Elem1, prop.Elem2, prop.Elem3);
 		}
-		ShowSuit(_1, _1, _1);
+		ShowSuit(p3, p4, p5);
 	}
 
-	public void ShowPropModCompare(Dictionary<PropertiesId, SoulPackSetUIController.PropValueCompare> _1, int _1, string _1, string _1)
+	public void ShowPropModCompare(Dictionary<PropertiesId, SoulPackSetUIController.PropValueCompare> p1, int p2, string p3, string p4)
 	{
 		m_panelState.SetToUIStateExtra("Show");
-		m_btnClose.SetActiveSafely(_1: true);
+		m_btnClose.SetActiveSafely(p2: true);
 		m_resultItem.ClearItem();
 		m_propList.Clear();
-		foreach (KeyValuePair<PropertiesId, SoulPackSetUIController.PropValueCompare> item in _1)
+		foreach (KeyValuePair<PropertiesId, SoulPackSetUIController.PropValueCompare> item in p1)
 		{
 			if ((int)(long)item.Value.cur != (int)(long)item.Value.next)
 			{
@@ -128,20 +128,20 @@ public class InsertSuccessPanelUICtrl : UIControllerBase
 		{
 			m_resultItem.CreateItem().ShowProp(prop.Elem1, prop.Elem2, prop.Elem3);
 		}
-		ShowSuit(_1, _1, _1);
+		ShowSuit(p2, p3, p4);
 	}
 
-	public void ShowSuit(int _1, string _1, string _1)
+	public void ShowSuit(int p1, string p2, string p3)
 	{
-		if (_1 > 1)
+		if (p1 > 1)
 		{
 			m_suitState.SetToUIStateExtra("Normal");
 			m_suitItem1.SetToUIStateExtra("Normal");
-			if (string.IsNullOrEmpty(_1))
+			if (string.IsNullOrEmpty(p3))
 			{
-				m_suitItem2.SetActiveSafely(_1: false);
+				m_suitItem2.SetActiveSafely(p2: false);
 			}
-			else if (_1 < 3)
+			else if (p1 < 3)
 			{
 				m_suitItem2.SetToUIStateExtra("Grey");
 			}
@@ -149,8 +149,8 @@ public class InsertSuccessPanelUICtrl : UIControllerBase
 			{
 				m_suitItem2.SetToUIStateExtra("Normal");
 			}
-			m_suit1Txt.text = _1;
-			m_suit2Txt.text = _1;
+			m_suit1Txt.text = p2;
+			m_suit2Txt.text = p3;
 		}
 		else
 		{

@@ -32,40 +32,40 @@ public class BaoQingTianCaseNoteUIController : UIControllerBase
 	{
 		GameObjectUtility.AddControllerToGameObject<BaoQingTianCaseDescItemController>(m_caseDescItemObj);
 		m_caseDescItemPool.Setup(m_caseDescItemObj, m_caseDescItemRoot);
-		m_caseDescItemObj.SetActiveSafely(_1: false);
+		m_caseDescItemObj.SetActiveSafely(p2: false);
 	}
 
-	public void InitCaseList(List<int> _1)
+	public void InitCaseList(List<int> p1)
 	{
 		m_caseItemList.Clear();
 		List<GameObject> list = new List<GameObject>(m_caseItemRoot.GetChildren());
 		for (int i = 0; i < Enumerable.Count(list); i++)
 		{
-			if (_1.Count > i)
+			if (p1.Count > i)
 			{
-				list.get_Item(i).SetActiveSafely(_1: true);
+				list.get_Item(i).SetActiveSafely(p2: true);
 				BaoQingTianCaseItemUIController baoQingTianCaseItemUIController = GameObjectUtility.AddControllerToGameObject<BaoQingTianCaseItemUIController>(list.get_Item(i));
-				baoQingTianCaseItemUIController.InitItem(_1.get_Item(i), OnCaseItemClick);
+				baoQingTianCaseItemUIController.InitItem(p1.get_Item(i), OnCaseItemClick);
 				m_caseItemList.Add(baoQingTianCaseItemUIController);
 			}
 			else
 			{
-				list.get_Item(i).SetActiveSafely(_1: false);
+				list.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	public void UpdatePanel(int _1, List<int> _1)
+	public void UpdatePanel(int p1, List<int> p2)
 	{
 		foreach (BaoQingTianCaseItemUIController caseItem in m_caseItemList)
 		{
-			caseItem.UpdateItem(_1);
+			caseItem.UpdateItem(p1);
 		}
 		m_caseDescItemPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			BaoQingTianCaseDescItemController baoQingTianCaseDescItemController = m_caseDescItemPool.Allocate(out var _2);
-			if (_2)
+			BaoQingTianCaseDescItemController baoQingTianCaseDescItemController = m_caseDescItemPool.Allocate(out var p3);
+			if (p3)
 			{
 				baoQingTianCaseDescItemController.InitItem(OnCaseDescRecallButtonClick);
 			}
@@ -74,19 +74,19 @@ public class BaoQingTianCaseNoteUIController : UIControllerBase
 		m_caseDescItemRoot.transform.localPosition = Vector3.zero;
 	}
 
-	private void OnCaseDescRecallButtonClick(int _1)
+	private void OnCaseDescRecallButtonClick(int p1)
 	{
 		if (EventOnCaseDescRecallButtonClick != null)
 		{
-			EventOnCaseDescRecallButtonClick(_1);
+			EventOnCaseDescRecallButtonClick(p1);
 		}
 	}
 
-	private void OnCaseItemClick(int _1)
+	private void OnCaseItemClick(int p1)
 	{
 		if (EventOnCaseItemClick != null)
 		{
-			EventOnCaseItemClick(_1);
+			EventOnCaseItemClick(p1);
 		}
 	}
 }

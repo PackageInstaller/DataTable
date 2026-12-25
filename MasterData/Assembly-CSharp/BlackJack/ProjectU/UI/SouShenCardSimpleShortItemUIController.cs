@@ -65,9 +65,9 @@ public class SouShenCardSimpleShortItemUIController : UIControllerBase
 	[AutoBind("./Root/TipsButton/MaterialState", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_detailButtonStateCtrl;
 
-	public static SouShenCardSimpleShortItemUIController CreateUIController(Transform _1)
+	public static SouShenCardSimpleShortItemUIController CreateUIController(Transform p1)
 	{
-		return UIUtility.CreateUIController<SouShenCardSimpleShortItemUIController>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodShortCardPrefab.prefab", _1);
+		return UIUtility.CreateUIController<SouShenCardSimpleShortItemUIController>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodShortCardPrefab.prefab", p1);
 	}
 
 	public void Init()
@@ -83,11 +83,11 @@ public class SouShenCardSimpleShortItemUIController : UIControllerBase
 		m_button.OnClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1, bool _1 = false, bool _1 = true, bool _1 = true, bool _1 = false)
+	public void UpdateItem(int p1, bool p2 = false, bool p3 = true, bool p4 = true, bool p5 = false)
 	{
-		m_detailButton.SetActiveSafely(_1);
-		m_have = _1;
-		m_cardId = _1;
+		m_detailButton.SetActiveSafely(p3);
+		m_have = p4;
+		m_cardId = p1;
 		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(m_cardId);
 		if (configDataSouShenCardInfo != null)
 		{
@@ -95,7 +95,7 @@ public class SouShenCardSimpleShortItemUIController : UIControllerBase
 			switch (configDataSouShenCardInfo.CardType)
 			{
 			case SouShenCardType.SouShenCardType_Character:
-				UpdateCharacterCard(_1);
+				UpdateCharacterCard(p5);
 				break;
 			case SouShenCardType.SouShenCardType_Monster:
 				UpdateMonsterCard();
@@ -108,9 +108,9 @@ public class SouShenCardSimpleShortItemUIController : UIControllerBase
 		}
 	}
 
-	public void SetCostText(int _1)
+	public void SetCostText(int p1)
 	{
-		m_costText.text = _1.ToString();
+		m_costText.text = p1.ToString();
 	}
 
 	private void UpdateSkillCard()
@@ -122,13 +122,13 @@ public class SouShenCardSimpleShortItemUIController : UIControllerBase
 		m_skillRarityStateCtrl.SetToUIStateExtra(UIUtility.GetRarityStateName(configDataSouShenCardInfo.Rarity));
 	}
 
-	private void UpdateCharacterCard(bool _1)
+	private void UpdateCharacterCard(bool p1)
 	{
 		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(m_cardId);
 		ConfigDataSouShenCharacterCardInfo configDataSouShenCharacterCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(m_cardId);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataSouShenCharacterCardInfo.CharacterId);
 		m_typeStateCtrl.SetToUIStateExtra("Character");
-		m_heroImage.sprite = (_1 ? UIUtility.GetHeadIconWithSkin(configDataSouShenCharacterCardInfo.CharacterId) : AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath()));
+		m_heroImage.sprite = (p1 ? UIUtility.GetHeadIconWithSkin(configDataSouShenCharacterCardInfo.CharacterId) : AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath()));
 		ActorSignCareerCtrl.SetInfo(configDataCharacterInfo.ID, m_characterPropertyDummy);
 		m_characterHaveStateCtrl.SetToUIStateExtra(m_have ? "Normal" : "Gray");
 		m_characterRarityStateCtrl.SetToUIStateExtra(UIUtility.GetRarityStateName(configDataSouShenCardInfo.Rarity, configDataCharacterInfo.ID));

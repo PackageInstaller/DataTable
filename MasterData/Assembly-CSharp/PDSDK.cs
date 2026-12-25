@@ -15,19 +15,19 @@ public class PDSDK : MonoBehaviour
 		Huawei
 	}
 
-	public struct LoginSuccessMsg(string _1, string _1, string _1, string _1)
+	public struct LoginSuccessMsg(string p1, string p2, string p3, string p4)
 	{
-		public string data = _1;
+		public string data = p1;
 
-		public string opcode = _1;
+		public string opcode = p2;
 
-		public string channel_id = _1;
+		public string channel_id = p3;
 
-		public string customparams = _1;
+		public string customparams = p4;
 
-		public static LoginSuccessMsg Parse(string _1)
+		public static LoginSuccessMsg Parse(string p1)
 		{
-			JsonData jsonData = JsonMapper.ToObject(_1);
+			JsonData jsonData = JsonMapper.ToObject(p1);
 			return new LoginSuccessMsg((string)jsonData["data"], (string)jsonData["opcode"], (string)jsonData["channel_id"], (string)jsonData["customparams"]);
 		}
 	}
@@ -188,7 +188,7 @@ public class PDSDK : MonoBehaviour
 		PDSDK_PC.Update();
 	}
 
-	public void Login(string _1)
+	public void Login(string p1)
 	{
 		if (_isLogining)
 		{
@@ -206,27 +206,27 @@ public class PDSDK : MonoBehaviour
 		else
 		{
 			_isLogining = true;
-			PDSDK_PC.Login(_1);
+			PDSDK_PC.Login(p1);
 		}
 	}
 
-	public void ResetGuest(string _1)
+	public void ResetGuest(string p1)
 	{
 	}
 
-	public void LoginWithType(string _1, string _1)
+	public void LoginWithType(string p1, string p2)
 	{
-		PDSDK_PC.Login(_1);
+		PDSDK_PC.Login(p2);
 	}
 
-	public void Logout(string _1)
+	public void Logout(string p1)
 	{
-		PDSDK_PC.Logout(_1);
+		PDSDK_PC.Logout(p1);
 	}
 
-	public void StartGame(string _1)
+	public void StartGame(string p1)
 	{
-		PDSDK_PC.StartGame(_1);
+		PDSDK_PC.StartGame(p1);
 	}
 
 	public void GetProductsList()
@@ -238,25 +238,25 @@ public class PDSDK : MonoBehaviour
 	{
 	}
 
-	public void DoPay(string _1, int _1, string _1, string _1, double _1, string _1, string _1)
+	public void DoPay(string p1, int p2, string p3, string p4, double p5, string p6, string p7)
 	{
-		PDSDK_PC.DoPay(_1, _1, _1, _1, _1, _1, _1);
+		PDSDK_PC.DoPay(p1, p2, p3, p4, p5, p6, p7);
 	}
 
-	public void DoPayWithLimit(int _1, string _1, int _1, string _1, string _1, double _1, string _1, string _1)
+	public void DoPayWithLimit(int p1, string p2, int p3, string p4, string p5, double p6, string p7, string p8)
 	{
-		PDSDK_PC.DoPay(_1, _1, _1, _1, _1, _1, _1);
+		PDSDK_PC.DoPay(p2, p3, p4, p5, p6, p7, p8);
 	}
 
-	public void DoPromotingPay(string _1, int _1, string _1, string _1, double _1, string _1, string _1)
-	{
-	}
-
-	public void DoPromotingWithLimitPay(int _1, string _1, int _1, string _1, string _1, double _1, string _1, string _1)
+	public void DoPromotingPay(string p1, int p2, string p3, string p4, double p5, string p6, string p7)
 	{
 	}
 
-	public void doAddLocalPush(string _1, string _1, string _1, string _1, string _1)
+	public void DoPromotingWithLimitPay(int p1, string p2, int p3, string p4, string p5, double p6, string p7, string p8)
+	{
+	}
+
+	public void doAddLocalPush(string p1, string p2, string p3, string p4, string p5)
 	{
 	}
 
@@ -284,7 +284,7 @@ public class PDSDK : MonoBehaviour
 		return "";
 	}
 
-	public void bindPushAccount(string _1)
+	public void bindPushAccount(string p1)
 	{
 	}
 
@@ -303,10 +303,10 @@ public class PDSDK : MonoBehaviour
 		PDSDK_PC.WebInvestigation();
 	}
 
-	public void OpenInvestigation(int _1 = 1)
+	public void OpenInvestigation(int p1 = 1)
 	{
 		Debug.Log("PDSDK.OpenInvestigation()");
-		callWebView(string.Empty, 1, 0, "enq", "{\"tag\": \"100" + _1 + "\"}");
+		callWebView(string.Empty, 1, 0, "enq", "{\"tag\": \"100" + p1 + "\"}");
 	}
 
 	public void PathOrder()
@@ -317,14 +317,14 @@ public class PDSDK : MonoBehaviour
 	{
 	}
 
-	public void printGameEventLog(string _1, string _1)
+	public void printGameEventLog(string p1, string p2)
 	{
-		PDSDK_PC.PrintGameEventLog(_1, _1);
+		PDSDK_PC.PrintGameEventLog(p1, p2);
 	}
 
-	public string doSetExtData(string _1, string _1)
+	public string doSetExtData(string p1, string p2)
 	{
-		PDSDK_PC.DoSetExtData(_1, _1);
+		PDSDK_PC.DoSetExtData(p1, p2);
 		return "";
 	}
 
@@ -333,18 +333,18 @@ public class PDSDK : MonoBehaviour
 		return PDSDK_PC.getCommonProperty("channel_id");
 	}
 
-	public void doSaveImageToPhotoLibrary(string _1)
+	public void doSaveImageToPhotoLibrary(string p1)
 	{
-		PDSDK_PC.SaveImageToPhotoLibrary(_1);
+		PDSDK_PC.SaveImageToPhotoLibrary(p1);
 	}
 
 	public void doQQVIP()
 	{
 	}
 
-	public void callWebView(string _1, int _1, int _1, string _1, string _1)
+	public void callWebView(string p1, int p2, int p3, string p4, string p5)
 	{
-		PDSDK_PC.CallWebView(_1, _1, _1, _1, _1);
+		PDSDK_PC.CallWebView(p1, p2, p3, p4, p5);
 	}
 
 	public void clearLocalNotifications()
@@ -361,11 +361,11 @@ public class PDSDK : MonoBehaviour
 	{
 	}
 
-	public void doshare(string _1)
+	public void doshare(string p1)
 	{
 	}
 
-	public void doGetImagePath(int _1, int _1)
+	public void doGetImagePath(int p1, int p2)
 	{
 	}
 
@@ -380,14 +380,14 @@ public class PDSDK : MonoBehaviour
 	{
 	}
 
-	public void doBindGuest(string _1)
+	public void doBindGuest(string p1)
 	{
 	}
 
-	public void setSDKLangue(string _1)
+	public void setSDKLangue(string p1)
 	{
-		Debug.Log("setSDKLangue " + _1);
-		PDSDK_PC.SetSDKLanguage(_1, onLangueChangeSuccess);
+		Debug.Log("setSDKLangue " + p1);
+		PDSDK_PC.SetSDKLanguage(p1, onLangueChangeSuccess);
 	}
 
 	public string getSysCountry()
@@ -422,29 +422,29 @@ public class PDSDK : MonoBehaviour
 		return PDSDK_PC.IsEuCountry();
 	}
 
-	public void payGiftCard(string _1, string _1)
+	public void payGiftCard(string p1, string p2)
 	{
 	}
 
-	public bool requestPermission(string _1, string _1)
+	public bool requestPermission(string p1, string p2)
 	{
 		return false;
 	}
 
-	public bool checkPermission(string _1, string _1)
+	public bool checkPermission(string p1, string p2)
 	{
 		return false;
 	}
 
-	public void singleFileDownload(string _1, ref int _1)
+	public void singleFileDownload(string p1, ref int p2)
 	{
-		_1 = -1;
-		Debug.Log("singleFileDownload:" + _1);
+		p2 = -1;
+		Debug.Log("singleFileDownload:" + p1);
 	}
 
-	public void noticeCenterState(int _1, string _1)
+	public void noticeCenterState(int p1, string p2)
 	{
-		PDSDK_PC.NoticeCenterState(_1, _1);
+		PDSDK_PC.NoticeCenterState(p1, p2);
 	}
 
 	public void doStartRecord()
@@ -463,7 +463,7 @@ public class PDSDK : MonoBehaviour
 	{
 	}
 
-	public void doStartQRLogin(string _1)
+	public void doStartQRLogin(string p1)
 	{
 	}
 
@@ -495,50 +495,50 @@ public class PDSDK : MonoBehaviour
 		return 4;
 	}
 
-	public void doOpenURI(string _1)
+	public void doOpenURI(string p1)
 	{
 	}
 
-	public void onCheckGiftCardItemInfoSuccess(string _1)
+	public void onCheckGiftCardItemInfoSuccess(string p1)
 	{
-		Debug.Log("onCheckGiftCardItemInfoSuccess " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("onCheckGiftCardItemInfoSuccess " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		string arg = (string)jsonData["message"];
 		string arg2 = (string)jsonData["data"];
-		showAndroidToast("onCheckGiftCardItemInfoSuccess " + _1);
+		showAndroidToast("onCheckGiftCardItemInfoSuccess " + p1);
 		if (EventOnCheckGiftCardItemInfoSuccess != null)
 		{
 			EventOnCheckGiftCardItemInfoSuccess(arg, arg2);
 		}
 	}
 
-	public void onPayGiftCardSuccess(string _1)
+	public void onPayGiftCardSuccess(string p1)
 	{
-		Debug.Log("onPayGiftCardSuccess " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("onPayGiftCardSuccess " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		_ = (string)jsonData["message"];
 		_ = (string)jsonData["data"];
-		showAndroidToast("onPayGiftCardSuccess " + _1);
+		showAndroidToast("onPayGiftCardSuccess " + p1);
 	}
 
-	public void onPayGiftCardFailed(string _1)
+	public void onPayGiftCardFailed(string p1)
 	{
-		Debug.Log("onPayGiftCardFailed " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("onPayGiftCardFailed " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		_ = (string)jsonData["message"];
 		_ = (string)jsonData["data"];
-		showAndroidToast("onPayGiftCardFailed " + _1);
+		showAndroidToast("onPayGiftCardFailed " + p1);
 	}
 
-	public void onLoginSuccess(string _1)
+	public void onLoginSuccess(string p1)
 	{
-		Debug.Log("onLoginSuccess " + _1);
+		Debug.Log("onLoginSuccess " + p1);
 		isLogin = true;
-		InitLoginResult(_1);
-		showAndroidToast("login success" + _1);
+		InitLoginResult(p1);
+		showAndroidToast("login success" + p1);
 		if (isDebug && isVerfy)
 		{
-			verifyToken(_1);
+			verifyToken(p1);
 		}
 		_isLogining = false;
 		isLogin = true;
@@ -548,10 +548,10 @@ public class PDSDK : MonoBehaviour
 		}
 	}
 
-	public void onLoginFailed(string _1)
+	public void onLoginFailed(string p1)
 	{
-		Debug.Log("onLoginFailed " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("onLoginFailed " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		string text = (string)jsonData["message"];
 		string item = (string)jsonData["customparams"];
 		showAndroidToast("login failed" + text);
@@ -565,10 +565,10 @@ public class PDSDK : MonoBehaviour
 		}
 	}
 
-	public void onLoginCancel(string _1)
+	public void onLoginCancel(string p1)
 	{
-		Debug.Log("onLoginCancel " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("onLoginCancel " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		_ = (string)jsonData["message"];
 		_ = (string)jsonData["customparams"];
 		if (m_eventLoginCallback != null)
@@ -578,11 +578,11 @@ public class PDSDK : MonoBehaviour
 		_isLogining = false;
 	}
 
-	public void onLogoutSuccess(string _1)
+	public void onLogoutSuccess(string p1)
 	{
-		Debug.Log("onLogoutSuccess " + _1);
+		Debug.Log("onLogoutSuccess " + p1);
 		isLogin = false;
-		_ = (string)JsonMapper.ToObject(_1)["customparams"];
+		_ = (string)JsonMapper.ToObject(p1)["customparams"];
 		showAndroidToast("logout success");
 		if (m_eventLogoutCallback != null)
 		{
@@ -590,10 +590,10 @@ public class PDSDK : MonoBehaviour
 		}
 	}
 
-	public void onLogoutFailed(string _1)
+	public void onLogoutFailed(string p1)
 	{
-		Debug.Log("onLogoutFailed " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("onLogoutFailed " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		string text = (string)jsonData["message"];
 		_ = (string)jsonData["customparams"];
 		showAndroidToast("logout failed" + text);
@@ -603,121 +603,121 @@ public class PDSDK : MonoBehaviour
 		}
 	}
 
-	public void onLogoutCancel(string _1)
+	public void onLogoutCancel(string p1)
 	{
-		Debug.Log("onLogoutCancel " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("onLogoutCancel " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		string text = (string)jsonData["message"];
 		_ = (string)jsonData["customparams"];
 		showAndroidToast("logout cancel" + text);
 	}
 
-	public void onGetProductsListSuccess(string _1)
+	public void onGetProductsListSuccess(string p1)
 	{
-		Debug.Log("onGetProductsListSuccess " + _1);
-		goodlistjson = JsonMapper.ToObject(JsonMapper.ToObject(_1)["data"].ToString());
-		showAndroidToast("GetProductsList success " + _1);
+		Debug.Log("onGetProductsListSuccess " + p1);
+		goodlistjson = JsonMapper.ToObject(JsonMapper.ToObject(p1)["data"].ToString());
+		showAndroidToast("GetProductsList success " + p1);
 		if (m_eventOnGetProductsList != null)
 		{
 			m_eventOnGetProductsList(obj: true);
 		}
 	}
 
-	public void onGetProductsListFailed(string _1)
+	public void onGetProductsListFailed(string p1)
 	{
-		Debug.Log("onGetProductsListFailed " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("GetProductsList failed " + _1);
+		Debug.Log("onGetProductsListFailed " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("GetProductsList failed " + p1);
 		if (m_eventOnGetProductsList != null)
 		{
 			m_eventOnGetProductsList(obj: false);
 		}
 	}
 
-	public void onPaySuccess(string _1)
+	public void onPaySuccess(string p1)
 	{
-		Debug.Log("onPaySuccess " + _1);
-		JsonMapper.ToObject(_1);
-		showAndroidToast("onPaySuccess success " + _1);
+		Debug.Log("onPaySuccess " + p1);
+		JsonMapper.ToObject(p1);
+		showAndroidToast("onPaySuccess success " + p1);
 		if (m_eventOnPayCallback != null)
 		{
 			m_eventOnPayCallback(obj: true);
 		}
 	}
 
-	public void onPayFailed(string _1)
+	public void onPayFailed(string p1)
 	{
-		Debug.Log("onPayFailed " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onPayFailed " + _1);
+		Debug.Log("onPayFailed " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onPayFailed " + p1);
 		if (m_eventOnPayCallback != null)
 		{
 			m_eventOnPayCallback(obj: false);
 		}
 	}
 
-	public void onPayCancel(string _1)
+	public void onPayCancel(string p1)
 	{
-		Debug.Log("onPayCancel " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onPayCancel " + _1);
+		Debug.Log("onPayCancel " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onPayCancel " + p1);
 		if (m_eventOnPayCancel != null)
 		{
 			m_eventOnPayCancel();
 		}
 	}
 
-	public void onSDKPromotingPaySuccess(string _1)
+	public void onSDKPromotingPaySuccess(string p1)
 	{
-		Debug.Log("PDSDK.onSDKPromotingPaySuccess " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("PDSDK.onSDKPromotingPaySuccess " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		m_promotingPayGoodsRegisterId = (string)jsonData["goodsRegisterID"];
 		if (m_eventOnSDKPromotingPaySuccess != null)
 		{
 			m_eventOnSDKPromotingPaySuccess(m_promotingPayGoodsRegisterId);
 		}
-		showAndroidToast("onSDKPromotingPaySuccess success " + _1);
+		showAndroidToast("onSDKPromotingPaySuccess success " + p1);
 	}
 
-	public void onSDKPromotingPayFailed(string _1)
+	public void onSDKPromotingPayFailed(string p1)
 	{
-		Debug.Log("PDSDK.onSDKPromotingPayFailed " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onSDKPromotingPayFailed " + _1);
+		Debug.Log("PDSDK.onSDKPromotingPayFailed " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onSDKPromotingPayFailed " + p1);
 	}
 
-	public void onSDKPromotingPayCancel(string _1)
+	public void onSDKPromotingPayCancel(string p1)
 	{
-		Debug.Log("PDSDK.onSDKPromotingPayCancel " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onSDKPromotingPayCancel " + _1);
+		Debug.Log("PDSDK.onSDKPromotingPayCancel " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onSDKPromotingPayCancel " + p1);
 	}
 
-	public void onGetPayHistorySuccess(string _1)
+	public void onGetPayHistorySuccess(string p1)
 	{
-		Debug.Log("onGetPayHistorySuccess " + _1);
-		JsonMapper.ToObject(_1);
-		showAndroidToast("GetPayHistory success " + _1);
+		Debug.Log("onGetPayHistorySuccess " + p1);
+		JsonMapper.ToObject(p1);
+		showAndroidToast("GetPayHistory success " + p1);
 	}
 
-	public void onGetPayHistoryFailed(string _1)
+	public void onGetPayHistoryFailed(string p1)
 	{
-		Debug.Log("onGetPayHistoryFailed " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("GetPayHistory failed " + _1);
+		Debug.Log("onGetPayHistoryFailed " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("GetPayHistory failed " + p1);
 	}
 
-	public void OnHarmonyBackPressed(string _1)
+	public void OnHarmonyBackPressed(string p1)
 	{
-		Debug.Log("OnHarmonyBackPressed " + _1);
+		Debug.Log("OnHarmonyBackPressed " + p1);
 	}
 
-	public void onInitSuccess(string _1)
+	public void onInitSuccess(string p1)
 	{
-		Debug.Log("onInitSuccess " + _1);
-		if (!string.IsNullOrEmpty(_1))
+		Debug.Log("onInitSuccess " + p1);
+		if (!string.IsNullOrEmpty(p1))
 		{
-			JsonData jsonData = JsonMapper.ToObject(_1);
+			JsonData jsonData = JsonMapper.ToObject(p1);
 			if (((IDictionary)jsonData).Contains((object)"isReview"))
 			{
 				SDKHelper.IsIosReview = jsonData["isReview"].ToString() == "1";
@@ -730,10 +730,10 @@ public class PDSDK : MonoBehaviour
 		}
 	}
 
-	public void onInitFailed(string _1)
+	public void onInitFailed(string p1)
 	{
-		Debug.Log("onInitFailed " + _1);
-		showAndroidToast("Init failed " + _1);
+		Debug.Log("onInitFailed " + p1);
+		showAndroidToast("Init failed " + p1);
 		_isInit = false;
 		if (m_eventInitCallback != null)
 		{
@@ -741,218 +741,218 @@ public class PDSDK : MonoBehaviour
 		}
 	}
 
-	public void onForceUpdate(string _1)
+	public void onForceUpdate(string p1)
 	{
-		Debug.Log("onForceUpdate " + _1);
+		Debug.Log("onForceUpdate " + p1);
 		if (EventOnForceUpdate != null)
 		{
 			EventOnForceUpdate();
 		}
 	}
 
-	public void onswitchUserSuccess(string _1)
+	public void onswitchUserSuccess(string p1)
 	{
-		Debug.Log("onswitchUserSuccess " + _1);
-		showAndroidToast("switchUser Success " + _1);
-		InitLoginResult(_1);
+		Debug.Log("onswitchUserSuccess " + p1);
+		showAndroidToast("switchUser Success " + p1);
+		InitLoginResult(p1);
 		if (eventSwitchUserSuccessCallback != null)
 		{
 			eventSwitchUserSuccessCallback(obj: true);
 		}
 	}
 
-	public void onswitchUserFailed(string _1)
+	public void onswitchUserFailed(string p1)
 	{
-		Debug.Log("onswitchUserFailed " + _1);
-		showAndroidToast("switchUser Failed " + _1);
+		Debug.Log("onswitchUserFailed " + p1);
+		showAndroidToast("switchUser Failed " + p1);
 		if (eventSwitchUserSuccessCallback != null)
 		{
 			eventSwitchUserSuccessCallback(obj: false);
 		}
 	}
 
-	public void onswitchUserCancel(string _1)
+	public void onswitchUserCancel(string p1)
 	{
-		Debug.Log("onswitchUserCancel " + _1);
-		showAndroidToast("switchUser Cancel " + _1);
+		Debug.Log("onswitchUserCancel " + p1);
+		showAndroidToast("switchUser Cancel " + p1);
 		if (eventSwitchUserSuccessCallback != null)
 		{
 			eventSwitchUserSuccessCallback(obj: false);
 		}
 	}
 
-	public void onVerifyTokenSuccess(string _1)
+	public void onVerifyTokenSuccess(string p1)
 	{
-		Debug.Log("onVerifyTokenSuccess " + _1);
-		showAndroidToast("VerifyToken Success " + _1);
+		Debug.Log("onVerifyTokenSuccess " + p1);
+		showAndroidToast("VerifyToken Success " + p1);
 	}
 
-	public void onVerifyTokenFailed(string _1)
+	public void onVerifyTokenFailed(string p1)
 	{
-		Debug.Log("onVerifyTokenFailed " + _1);
-		showAndroidToast("VerifyToken Failed " + _1);
+		Debug.Log("onVerifyTokenFailed " + p1);
+		showAndroidToast("VerifyToken Failed " + p1);
 	}
 
-	public void onDoSetExtDataSuccess(string _1)
+	public void onDoSetExtDataSuccess(string p1)
 	{
-		Debug.Log("onDoSetExtDataSuccess " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("onDoSetExtDataSuccess " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		string text = (string)jsonData["data"];
 		string text2 = (string)jsonData["message"];
 		string text3 = (string)jsonData["type"];
 		showAndroidToast("[onDoSetExtDataSuccess] message ：" + text2 + " data :" + text + " type ：" + text3);
 	}
 
-	public void onDoSetExtDataFailed(string _1)
+	public void onDoSetExtDataFailed(string p1)
 	{
-		Debug.Log("onDoSetExtDataFailed " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("onDoSetExtDataFailed " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		string text = (string)jsonData["data"];
 		string text2 = (string)jsonData["message"];
 		string text3 = (string)jsonData["type"];
 		showAndroidToast("[onDoSetExtDataFailed] message ：" + text2 + " data :" + text + " type ：" + text3);
 	}
 
-	public void onExitSuccess(string _1)
+	public void onExitSuccess(string p1)
 	{
-		Debug.Log("onExitSuccess " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("onExitSuccess " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		_ = (string)jsonData["data"];
 		_ = (string)jsonData["message"];
-		showAndroidToast("onDoSetExtDataFailed " + _1);
+		showAndroidToast("onDoSetExtDataFailed " + p1);
 		_isExitSuccess = true;
 	}
 
-	public void onExitFailed(string _1)
+	public void onExitFailed(string p1)
 	{
-		Debug.Log("onExitFailed " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("onExitFailed " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		_ = (string)jsonData["data"];
 		_ = (string)jsonData["message"];
-		showAndroidToast("onExitFailed " + _1);
+		showAndroidToast("onExitFailed " + p1);
 		_isExitSuccess = false;
 	}
 
-	public void onMemoryWarning(string _1)
+	public void onMemoryWarning(string p1)
 	{
-		Debug.Log("onMemoryWarning " + _1);
-		stringToEdit = stringToEdit + " onMemoryWarning  callback is " + _1 + "\n";
+		Debug.Log("onMemoryWarning " + p1);
+		stringToEdit = stringToEdit + " onMemoryWarning  callback is " + p1 + "\n";
 		if (m_eventOnMemoryWarning != null)
 		{
 			m_eventOnMemoryWarning();
 		}
 	}
 
-	public void onShareSuccess(string _1)
+	public void onShareSuccess(string p1)
 	{
-		Debug.Log("onShareSuccess " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onShareSuccess" + _1);
-		Debug.Log("onShareSuccess:" + _1);
+		Debug.Log("onShareSuccess " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onShareSuccess" + p1);
+		Debug.Log("onShareSuccess:" + p1);
 		if (EventOnDoShareCallBack != null)
 		{
 			EventOnDoShareCallBack(obj: true);
 		}
 	}
 
-	public void onShareFailed(string _1)
+	public void onShareFailed(string p1)
 	{
-		Debug.Log("onShareFailed " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onShareFailed" + _1);
-		Debug.Log("onShareFailed:" + _1);
+		Debug.Log("onShareFailed " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onShareFailed" + p1);
+		Debug.Log("onShareFailed:" + p1);
 		if (EventOnDoShareCallBack != null)
 		{
 			EventOnDoShareCallBack(obj: false);
 		}
 	}
 
-	public void onShareCancel(string _1)
+	public void onShareCancel(string p1)
 	{
-		Debug.Log("onShareCancel " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onShareCancel" + _1);
-		Debug.Log("onShareCancel:" + _1);
+		Debug.Log("onShareCancel " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onShareCancel" + p1);
+		Debug.Log("onShareCancel:" + p1);
 		if (EventOnDoShareCancel != null)
 		{
 			EventOnDoShareCancel();
 		}
 	}
 
-	private void onGetImagePathFailed(string _1)
+	private void onGetImagePathFailed(string p1)
 	{
-		Debug.Log("onGetImagePathFailed " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onGetImagePathFailed" + _1);
+		Debug.Log("onGetImagePathFailed " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onGetImagePathFailed" + p1);
 	}
 
-	private void onGetImagePathSuccess(string _1)
+	private void onGetImagePathSuccess(string p1)
 	{
-		Debug.Log("onGetImagePathSuccess " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onGetImagePathSuccess" + _1);
+		Debug.Log("onGetImagePathSuccess " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onGetImagePathSuccess" + p1);
 	}
 
-	public void onRecordStartSuccess(string _1)
+	public void onRecordStartSuccess(string p1)
 	{
-		Debug.Log("onRecordStartSuccess " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onShareCancel" + _1);
+		Debug.Log("onRecordStartSuccess " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onShareCancel" + p1);
 	}
 
-	public void onRecordStartFail(string _1)
+	public void onRecordStartFail(string p1)
 	{
-		Debug.Log("onRecordStartFail " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onShareCancel" + _1);
+		Debug.Log("onRecordStartFail " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onShareCancel" + p1);
 	}
 
-	public void onRecordStopSuccess(string _1)
+	public void onRecordStopSuccess(string p1)
 	{
-		Debug.Log("onRecordStopSuccess " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onShareCancel" + _1);
+		Debug.Log("onRecordStopSuccess " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onShareCancel" + p1);
 	}
 
-	public void onRecordStopFail(string _1)
+	public void onRecordStopFail(string p1)
 	{
-		Debug.Log("onRecordStopFail " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onShareCancel" + _1);
+		Debug.Log("onRecordStopFail " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onShareCancel" + p1);
 	}
 
-	public void onBoradcastSuccess(string _1)
+	public void onBoradcastSuccess(string p1)
 	{
-		Debug.Log("onBoradcastSuccess " + _1);
-		showAndroidToast("onShareCancel" + _1);
+		Debug.Log("onBoradcastSuccess " + p1);
+		showAndroidToast("onShareCancel" + p1);
 	}
 
-	public void onBoradcastFail(string _1)
+	public void onBoradcastFail(string p1)
 	{
-		Debug.Log("onBoradcastFail " + _1);
-		showAndroidToast("onShareCancel" + _1);
+		Debug.Log("onBoradcastFail " + p1);
+		showAndroidToast("onShareCancel" + p1);
 	}
 
-	public void onDoQuestionSuccess(string _1)
+	public void onDoQuestionSuccess(string p1)
 	{
-		Debug.Log("onDoQuestionSuccess " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onDoQuestionSuccess" + _1);
+		Debug.Log("onDoQuestionSuccess " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onDoQuestionSuccess" + p1);
 	}
 
-	public void onDoQuestionFailed(string _1)
+	public void onDoQuestionFailed(string p1)
 	{
-		Debug.Log("onDoQuestionFailed " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onDoQuestionFailed" + _1);
+		Debug.Log("onDoQuestionFailed " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onDoQuestionFailed" + p1);
 	}
 
-	public void oncallWebViewSuccess(string _1)
+	public void oncallWebViewSuccess(string p1)
 	{
-		Debug.Log("oncallWebViewSuccess " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("oncallWebViewSuccess " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		_ = (string)jsonData["message"];
-		showAndroidToast("oncallWebViewSuccess" + _1);
+		showAndroidToast("oncallWebViewSuccess" + p1);
 		try
 		{
 			JsonData jsonData2 = JsonMapper.ToObject(jsonData["data"].ToString());
@@ -995,12 +995,12 @@ public class PDSDK : MonoBehaviour
 		}
 	}
 
-	public void oncallWebViewFailed(string _1)
+	public void oncallWebViewFailed(string p1)
 	{
-		Debug.Log("oncallWebViewFailed " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("oncallWebViewFailed " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		_ = (string)jsonData["message"];
-		showAndroidToast("oncallWebViewFailed" + _1);
+		showAndroidToast("oncallWebViewFailed" + p1);
 		try
 		{
 			JsonData jsonData2 = JsonMapper.ToObject(jsonData["data"].ToString());
@@ -1036,12 +1036,12 @@ public class PDSDK : MonoBehaviour
 		}
 	}
 
-	public void oncallWebViewCancel(string _1)
+	public void oncallWebViewCancel(string p1)
 	{
-		Debug.Log("oncallWebViewCancel " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("oncallWebViewCancel " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		_ = (string)jsonData["message"];
-		showAndroidToast("oncallWebViewCancel" + _1);
+		showAndroidToast("oncallWebViewCancel" + p1);
 		try
 		{
 			JsonData jsonData2 = JsonMapper.ToObject(jsonData["data"].ToString());
@@ -1079,159 +1079,159 @@ public class PDSDK : MonoBehaviour
 
 	public void onWebViewOpen()
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.SDK_WEBVIEW, _1: true);
+		Singleton<EventManager>.Instance._0024BOb(EventID.SDK_WEBVIEW, p2: true);
 		Debug.Log("onWebViewOpen ");
 	}
 
 	public void onWebViewClose()
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.SDK_WEBVIEW, _1: false);
+		Singleton<EventManager>.Instance._0024BOb(EventID.SDK_WEBVIEW, p2: false);
 		Debug.Log("onWebViewClose ");
 	}
 
-	private void onQRLoginSuccess(string _1)
+	private void onQRLoginSuccess(string p1)
 	{
-		Debug.Log("onQRLoginSuccess " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onQRLoginSuccess" + _1);
+		Debug.Log("onQRLoginSuccess " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onQRLoginSuccess" + p1);
 		if (EventOnQRLoginCallBack != null)
 		{
 			EventOnQRLoginCallBack(obj: true);
 		}
 	}
 
-	private void onQRLoginFailed(string _1)
+	private void onQRLoginFailed(string p1)
 	{
-		Debug.Log("onQRLoginFailed " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onQRLoginFailed" + _1);
+		Debug.Log("onQRLoginFailed " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onQRLoginFailed" + p1);
 		if (EventOnQRLoginCallBack != null)
 		{
 			EventOnQRLoginCallBack(obj: false);
 		}
 	}
 
-	private void onQRLoginCancel(string _1)
+	private void onQRLoginCancel(string p1)
 	{
-		Debug.Log("onQRLoginCancel " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onQRLoginCancel" + _1);
+		Debug.Log("onQRLoginCancel " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onQRLoginCancel" + p1);
 		if (EventOnQRLoginCallBack != null)
 		{
 			EventOnQRLoginCallBack(obj: false);
 		}
 	}
 
-	public void onDoSaveImageToPhotoLibrarySuccess(string _1)
+	public void onDoSaveImageToPhotoLibrarySuccess(string p1)
 	{
-		Debug.Log("onDoSaveImageToPhotoLibrarySuccess " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onDoSaveImageToPhotoLibrarySuccess" + _1);
+		Debug.Log("onDoSaveImageToPhotoLibrarySuccess " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onDoSaveImageToPhotoLibrarySuccess" + p1);
 		if (EventOnSaveImageRet != null)
 		{
 			EventOnSaveImageRet(obj: true);
 		}
 	}
 
-	public void onDoSaveImageToPhotoLibraryFailed(string _1)
+	public void onDoSaveImageToPhotoLibraryFailed(string p1)
 	{
-		Debug.Log("onDoSaveImageToPhotoLibraryFailed " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onDoSaveImageToPhotoLibraryFailed" + _1);
+		Debug.Log("onDoSaveImageToPhotoLibraryFailed " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onDoSaveImageToPhotoLibraryFailed" + p1);
 		if (EventOnSaveImageRet != null)
 		{
 			EventOnSaveImageRet(obj: false);
 		}
 	}
 
-	private void onBindGuestSuccess(string _1)
+	private void onBindGuestSuccess(string p1)
 	{
-		Debug.Log("onBindGuestSuccess " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onBindGuestSuccess" + _1);
+		Debug.Log("onBindGuestSuccess " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onBindGuestSuccess" + p1);
 		if (EventOnBindGuestEnd != null)
 		{
 			EventOnBindGuestEnd();
 		}
 	}
 
-	private void onBindGuestFailed(string _1)
+	private void onBindGuestFailed(string p1)
 	{
-		Debug.Log("onBindGuestFailed " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onBindGuestFailed" + _1);
+		Debug.Log("onBindGuestFailed " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onBindGuestFailed" + p1);
 		if (EventOnBindGuestEnd != null)
 		{
 			EventOnBindGuestEnd();
 		}
 	}
 
-	private void onBindGuestCancel(string _1)
+	private void onBindGuestCancel(string p1)
 	{
-		Debug.Log("onBindGuestCancel " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onBindGuestCancel" + _1);
+		Debug.Log("onBindGuestCancel " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onBindGuestCancel" + p1);
 		if (EventOnBindGuestEnd != null)
 		{
 			EventOnBindGuestEnd();
 		}
 	}
 
-	private void onLangueChangeSuccess(string _1)
+	private void onLangueChangeSuccess(string p1)
 	{
-		Debug.Log("onLangueChangeSuccess" + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onLangueChangeSuccess" + _1);
+		Debug.Log("onLangueChangeSuccess" + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onLangueChangeSuccess" + p1);
 	}
 
-	private void onLangueChangeFailed(string _1)
+	private void onLangueChangeFailed(string p1)
 	{
-		Debug.Log("onLangueChangeFailed " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onLangueChangeFailed" + _1);
+		Debug.Log("onLangueChangeFailed " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onLangueChangeFailed" + p1);
 	}
 
-	private void onUnBindSuccess(string _1)
+	private void onUnBindSuccess(string p1)
 	{
-		Debug.Log("onUnBindSuccess " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onUnBindSuccess" + _1);
+		Debug.Log("onUnBindSuccess " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onUnBindSuccess" + p1);
 	}
 
-	private void onUnBindFailed(string _1)
+	private void onUnBindFailed(string p1)
 	{
-		Debug.Log("onUnBindFailed " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onUnBindFailed" + _1);
+		Debug.Log("onUnBindFailed " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onUnBindFailed" + p1);
 	}
 
-	private void onUnBindCancel(string _1)
+	private void onUnBindCancel(string p1)
 	{
-		Debug.Log("onUnBindCancel " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onUnBindCancel" + _1);
+		Debug.Log("onUnBindCancel " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onUnBindCancel" + p1);
 	}
 
-	private void onRequestPermissionSuccess(string _1)
+	private void onRequestPermissionSuccess(string p1)
 	{
-		Debug.Log("onRequestPermissionSuccess " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onRequestPermissionSuccess" + _1);
+		Debug.Log("onRequestPermissionSuccess " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onRequestPermissionSuccess" + p1);
 	}
 
-	private void onRequestPermissionFailed(string _1)
+	private void onRequestPermissionFailed(string p1)
 	{
-		Debug.Log("onRequestPermissionFailed " + _1);
-		_ = (string)JsonMapper.ToObject(_1)["message"];
-		showAndroidToast("onRequestPermissionFailed" + _1);
+		Debug.Log("onRequestPermissionFailed " + p1);
+		_ = (string)JsonMapper.ToObject(p1)["message"];
+		showAndroidToast("onRequestPermissionFailed" + p1);
 	}
 
-	public void onNoticeCenterStateSuccess(string _1)
+	public void onNoticeCenterStateSuccess(string p1)
 	{
-		Debug.Log("onNoticeCenterStateSuccess " + _1);
+		Debug.Log("onNoticeCenterStateSuccess " + p1);
 		try
 		{
-			string text = JsonMapper.ToObject(_1)["data"].ToString();
+			string text = JsonMapper.ToObject(p1)["data"].ToString();
 			JsonData jsonData = JsonMapper.ToObject(text);
 			JsonData jsonData2 = jsonData["redInfo"];
 			double value = double.Parse(jsonData["polling"].ToString());
@@ -1247,14 +1247,14 @@ public class PDSDK : MonoBehaviour
 		}
 		catch (Exception)
 		{
-			Debug.LogError("onNoticeCenterStateSuccess 解析失败 :" + _1);
+			Debug.LogError("onNoticeCenterStateSuccess 解析失败 :" + p1);
 		}
 	}
 
-	public void onNoticeCenterStateFailed(string _1)
+	public void onNoticeCenterStateFailed(string p1)
 	{
-		Debug.Log("onNoticeCenterStateFailed " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("onNoticeCenterStateFailed " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		string obj = (string)jsonData["data"];
 		_ = (string)jsonData["message"];
 		_ = (string)jsonData["notice_id"];
@@ -1264,10 +1264,10 @@ public class PDSDK : MonoBehaviour
 		}
 	}
 
-	private void onSingalFileDownloadSuccess(string _1)
+	private void onSingalFileDownloadSuccess(string p1)
 	{
-		Debug.Log("onSingalFileDownloadSuccess " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		Debug.Log("onSingalFileDownloadSuccess " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		_ = (string)jsonData["message"];
 		string text = (string)jsonData["data"];
 		showAndroidToast("onSingalFileDownloadSuccess" + text);
@@ -1283,19 +1283,19 @@ public class PDSDK : MonoBehaviour
 			}
 			catch (Exception)
 			{
-				Debug.LogError("onSingalFileDownloadSuccess 解析失败 :" + _1);
+				Debug.LogError("onSingalFileDownloadSuccess 解析失败 :" + p1);
 			}
 		}
 	}
 
-	private void onConfigurationChangedWindows(string _1)
+	private void onConfigurationChangedWindows(string p1)
 	{
-		Debug.Log("onConfigurationChangedWindows " + _1);
-		JsonData jsonData = JsonMapper.ToObject(_1);
-		int num = (int)jsonData["width"];
-		int num2 = (int)jsonData["heigh"];
-		showAndroidToast("onConfigurationChangedWindows success:" + num + "*" + num2);
-		Singleton<QualityManager>.Instance._0024apb(num, num2, _1: true);
+		Debug.Log("onConfigurationChangedWindows " + p1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
+		int p2 = (int)jsonData["width"];
+		int p3 = (int)jsonData["heigh"];
+		showAndroidToast("onConfigurationChangedWindows success:" + p2 + "*" + p3);
+		Singleton<QualityManager>.Instance._0024HPb(p2, p3, p3: true);
 	}
 
 	public static string GetLastErrorMsg()
@@ -1303,39 +1303,39 @@ public class PDSDK : MonoBehaviour
 		return msLastErrorMsg;
 	}
 
-	public void showAndroidToast(string _1)
+	public void showAndroidToast(string p1)
 	{
-		msLastErrorMsg = _1;
+		msLastErrorMsg = p1;
 	}
 
-	public void verifyToken(string _1)
+	public void verifyToken(string p1)
 	{
 	}
 
-	private IEnumerator Perform(IEnumerator _1, Action _1 = null)
+	private IEnumerator Perform(IEnumerator p1, Action p2 = null)
 	{
-		_1 = _1 ?? ((Action)(() =>
+		p2 = p2 ?? ((Action)(() =>
 		{
 		}));
-		yield return StartCoroutine(_1);
-		_1();
+		yield return StartCoroutine(p1);
+		p2();
 	}
 
-	public static void DoCoroutine(IEnumerator _1, Action _1 = null)
+	public static void DoCoroutine(IEnumerator p1, Action p2 = null)
 	{
-		_instance.StartCoroutine(_instance.Perform(_1, _1));
+		_instance.StartCoroutine(_instance.Perform(p1, p2));
 	}
 
-	public string MakeRoleExchangeCode(string _1, string _1, string _1, string _1)
+	public string MakeRoleExchangeCode(string p1, string p2, string p3, string p4)
 	{
-		string text = "#" + _1 + "#" + _1 + "#" + _1 + "#" + _1 + "#";
+		string text = "#" + p1 + "#" + p2 + "#" + p3 + "#" + p4 + "#";
 		string text2 = ToCRC16(text + "MakeRoleExchangeCode");
 		return text + text2;
 	}
 
-	public string ToCRC16(string _1)
+	public string ToCRC16(string p1)
 	{
-		byte[] bytes = Encoding.UTF8.GetBytes(_1);
+		byte[] bytes = Encoding.UTF8.GetBytes(p1);
 		byte[] array = CRC16(bytes);
 		StringBuilder stringBuilder = new StringBuilder(4);
 		stringBuilder.Append(Convert.ToString(array[0], 16).PadLeft(2, '0'));
@@ -1343,15 +1343,15 @@ public class PDSDK : MonoBehaviour
 		return stringBuilder.ToString().ToUpper();
 	}
 
-	public byte[] CRC16(byte[] _1)
+	public byte[] CRC16(byte[] p1)
 	{
-		int num = _1.Length;
+		int num = p1.Length;
 		if (num > 0)
 		{
 			ushort num2 = ushort.MaxValue;
 			for (int i = 0; i < num; i++)
 			{
-				num2 ^= _1[i];
+				num2 ^= p1[i];
 				for (int j = 0; j < 8; j++)
 				{
 					num2 = (((num2 & 1) == 0) ? ((ushort)(num2 >> 1)) : ((ushort)((num2 >> 1) ^ 0xA001)));
@@ -1364,9 +1364,9 @@ public class PDSDK : MonoBehaviour
 		return new byte[2];
 	}
 
-	private void InitLoginResult(string _1)
+	private void InitLoginResult(string p1)
 	{
-		JsonData jsonData = JsonMapper.ToObject(_1);
+		JsonData jsonData = JsonMapper.ToObject(p1);
 		string item = (string)jsonData["data"];
 		string item2 = (string)jsonData["opcode"];
 		string item3 = (string)jsonData["channel_id"];

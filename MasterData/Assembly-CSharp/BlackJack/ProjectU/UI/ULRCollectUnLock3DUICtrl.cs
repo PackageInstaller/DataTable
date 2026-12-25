@@ -27,11 +27,11 @@ public class ULRCollectUnLock3DUICtrl : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_mainStateController;
 
-	public void UpdateModel(ConfigDataULRBoxOtherInfo _1)
+	public void UpdateModel(ConfigDataULRBoxOtherInfo p1)
 	{
 		m_mainStateController.SetToUIStateExtra("Show");
 		ClearActor();
-		m_actorIns = AddActor(_1);
+		m_actorIns = AddActor(p1);
 		m_sceneOverlay.UpdateSceneGlobalParam();
 	}
 
@@ -50,9 +50,9 @@ public class ULRCollectUnLock3DUICtrl : UIControllerBase
 		ClearActor();
 	}
 
-	private GameObject AddActor(ConfigDataULRBoxOtherInfo _1)
+	private GameObject AddActor(ConfigDataULRBoxOtherInfo p1)
 	{
-		if (_1 == null || string.IsNullOrEmpty(_1.BoxAsset))
+		if (p1 == null || string.IsNullOrEmpty(p1.BoxAsset))
 		{
 			Debug.LogError("in the AddActor , confBox is null !");
 			GameObject gameObject = GameObject.CreatePrimitive(PrimitiveType.Cube);
@@ -61,40 +61,40 @@ public class ULRCollectUnLock3DUICtrl : UIControllerBase
 			gameObject.SetLayer(LayerMask.NameToLayer("3DUI"));
 			return gameObject;
 		}
-		GameObject gameObject2 = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(_1.BoxAsset), m_actorDummy);
+		GameObject gameObject2 = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(p1.BoxAsset), m_actorDummy);
 		gameObject2.SetLayer(LayerMask.NameToLayer("3DUI"));
 		return gameObject2;
 	}
 
-	private NormalSceneActor AddActor(int _1, int _1, int _1, Transform _1)
+	private NormalSceneActor AddActor(int p1, int p2, int p3, Transform p4)
 	{
-		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(_1, _1, _1, _1);
+		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(p1, p3, p2, p4);
 		normalSceneActor.gameObject.SetLayer(LayerMask.NameToLayer("3DUI"));
 		normalSceneActor.transform.localPosition = Vector3.zero;
 		normalSceneActor.transform.localRotation = Quaternion.Euler(Vector3.zero);
-		normalSceneActor.SetStandByEnable(_1: true);
-		UIUtility.SetColliderEnable(normalSceneActor.gameObject, _1: false);
+		normalSceneActor.SetStandByEnable(p1: true);
+		UIUtility.SetColliderEnable(normalSceneActor.gameObject, p2: false);
 		return normalSceneActor;
 	}
 
-	public void AdjustActorPos(GameObject _1)
+	public void AdjustActorPos(GameObject p1)
 	{
-		if (!(m_actorIns == null) && !(_1 == null))
+		if (!(m_actorIns == null) && !(p1 == null))
 		{
-			Camera componentInParent = _1.GetComponentInParent<Camera>();
+			Camera componentInParent = p1.GetComponentInParent<Camera>();
 			if (componentInParent == null)
 			{
 				Debug.LogError("in the AdjustActorPos , get camera error !");
 				return;
 			}
-			Vector3 position = componentInParent.WorldToScreenPoint(_1.transform.position);
+			Vector3 position = componentInParent.WorldToScreenPoint(p1.transform.position);
 			m_camera.ScreenToWorldPoint(position);
 		}
 	}
 
-	public void UpdateRaoation(Vector3 _1)
+	public void UpdateRaoation(Vector3 p1)
 	{
-		Quaternion localRotation = Quaternion.Euler(0f, m_actorIns.transform.localEulerAngles.y - _1.x * m_deltRotation, 0f);
+		Quaternion localRotation = Quaternion.Euler(0f, m_actorIns.transform.localEulerAngles.y - p1.x * m_deltRotation, 0f);
 		m_actorIns.transform.localRotation = localRotation;
 	}
 }

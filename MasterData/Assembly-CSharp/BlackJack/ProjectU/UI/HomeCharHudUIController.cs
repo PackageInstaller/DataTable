@@ -24,7 +24,7 @@ public class HomeCharHudUIController : UIControllerBase
 	public void Init()
 	{
 		DeactiveList();
-		Dictionary<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> dictionary = GameStaticVar.gamePlayer._0024dbe().ToDictionary((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Key, (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Value);
+		Dictionary<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> dictionary = GameStaticVar.gamePlayer._0024fce().ToDictionary((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> p1) => p1.Key, (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> p1) => p1.Value);
 		int num = 0;
 		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in dictionary)
 		{
@@ -45,27 +45,27 @@ public class HomeCharHudUIController : UIControllerBase
 		}
 	}
 
-	public void OnInteractionChar(int _1)
+	public void OnInteractionChar(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return;
 		}
 		foreach (HomeCharHudItemUIController chrHudPopMsg in m_chrHudPopMsgList)
 		{
-			if (chrHudPopMsg.CharId == _1)
+			if (chrHudPopMsg.CharId == p1)
 			{
 				chrHudPopMsg.ShowClickMsg();
 			}
 		}
 	}
 
-	public void SetBelongTask(HomeMainUITask _1)
+	public void SetBelongTask(HomeMainUITask p1)
 	{
-		m_belongTask = _1;
+		m_belongTask = p1;
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		int count = m_chrHudPopMsgList.Count;
 		if (count == 0)
@@ -92,7 +92,7 @@ public class HomeCharHudUIController : UIControllerBase
 		}
 		foreach (HomeCharHudItemUIController chrHudPopMsg2 in m_chrHudPopMsgList)
 		{
-			chrHudPopMsg2.Tick(_1);
+			chrHudPopMsg2.Tick(p1);
 		}
 	}
 
@@ -101,11 +101,11 @@ public class HomeCharHudUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public HomeCharHudItemUIController GetItemCtrl(int _1)
+	public HomeCharHudItemUIController GetItemCtrl(int p1)
 	{
-		if (_1 < m_chrHudPopMsgList.Count)
+		if (p1 < m_chrHudPopMsgList.Count)
 		{
-			return m_chrHudPopMsgList.get_Item(_1);
+			return m_chrHudPopMsgList.get_Item(p1);
 		}
 		HomeCharHudItemUIController homeCharHudItemUIController = CreateItem();
 		m_chrHudPopMsgList.Add(homeCharHudItemUIController);
@@ -116,7 +116,7 @@ public class HomeCharHudUIController : UIControllerBase
 	{
 		foreach (HomeCharHudItemUIController chrHudPopMsg in m_chrHudPopMsgList)
 		{
-			chrHudPopMsg.SetActiveSafely(_1: false);
+			chrHudPopMsg.SetActiveSafely(p2: false);
 			chrHudPopMsg.Init(null, null);
 		}
 	}
@@ -126,7 +126,7 @@ public class HomeCharHudUIController : UIControllerBase
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_chatPopMsg.gameObject);
 		if (gameObject != null)
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 			HomeCharHudItemUIController homeCharHudItemUIController = GameObjectUtility.AddControllerToGameObject<HomeCharHudItemUIController>(gameObject);
 			if (homeCharHudItemUIController != null)
 			{

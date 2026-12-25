@@ -33,19 +33,19 @@ public class CaveRaidDialogSelectionUIController : UIControllerBase
 		m_itemCtrl = GameObjectUtility.AddControllerToGameObject<CaveRaidDialogSelectionItemUIController>(m_itemGroup);
 	}
 
-	public void UpdateView(int _1, MountainDialogInfo _1, ItemInfo _1)
+	public void UpdateView(int p1, MountainDialogInfo p2, ItemInfo p3)
 	{
-		m_id = _1;
-		if (_1 == null)
+		m_id = p1;
+		if (p3 == null)
 		{
 			m_text.text = string.Empty;
-			m_itemCtrl.SetActiveSafely(_1: false);
+			m_itemCtrl.SetActiveSafely(p2: false);
 			return;
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
-		m_text.text = ((configDataItemInfo != null) ? ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey) : string.Empty);
-		m_itemCtrl.SetActiveSafely(_1: true);
-		m_itemCtrl.UpdateView(_1.ItemId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p3.ItemId);
+		m_text.text = ((configDataItemInfo != null) ? ConfigDataUtils._0024Shb(configDataItemInfo.ItemDescStrKey) : string.Empty);
+		m_itemCtrl.SetActiveSafely(p2: true);
+		m_itemCtrl.UpdateView(p3.ItemId);
 	}
 
 	private void OnBtnClicked()

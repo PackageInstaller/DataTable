@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectDefenceOrganSimpleInfo
 {
 	[CompilerGenerated]
-	private int _0024eqA;
+	private int _0024xqA;
 
 	[CompilerGenerated]
-	private Grid2D _0024EqA;
+	private Grid2D _0024XqA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024eqA;
+			return _0024xqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eqA = value;
+			_0024xqA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class SBSectDefenceOrganSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EqA;
+			return _0024XqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EqA = value;
+			_0024XqA = value;
 		}
 	}
 }

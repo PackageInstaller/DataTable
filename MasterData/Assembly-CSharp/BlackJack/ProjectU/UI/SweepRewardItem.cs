@@ -10,10 +10,10 @@ public class SweepRewardItem
 
 	public bool HighlightCount { get; private set; }
 
-	public SweepRewardItem(BagItem _1, RewardItemWithTagUIController.ERewardState _1 = RewardItemWithTagUIController.ERewardState.None, bool _1 = false)
+	public SweepRewardItem(BagItem p1, RewardItemWithTagUIController.ERewardState p2 = RewardItemWithTagUIController.ERewardState.None, bool p3 = false)
 	{
-		RewardBagItem = _1;
-		RewardState = _1;
-		HighlightCount = _1;
+		RewardBagItem = p1;
+		RewardState = p2;
+		HighlightCount = p3;
 	}
 }

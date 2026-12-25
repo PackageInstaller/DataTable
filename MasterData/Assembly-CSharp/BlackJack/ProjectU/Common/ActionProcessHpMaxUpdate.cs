@@ -12,8 +12,8 @@ public class ActionProcessHpMaxUpdate : ActionProcess
 
 	public int m_hpShieldCur;
 
-	public ActionProcessHpMaxUpdate(int _1)
-		: base(_1)
+	public ActionProcessHpMaxUpdate(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_HpMaxUpdate;
 	}

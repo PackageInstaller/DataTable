@@ -20,7 +20,7 @@ public class PlayCardEndProcessClip : ActionProcessClip
 		}
 		if (Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId != actionProcessPlayCardEnd.m_controllerId)
 		{
-			Singleton<EventManager>.Instance._0024vNb(EventID.SouShenBattlePlayerInfoChange);
+			Singleton<EventManager>.Instance._0024bOb(EventID.SouShenBattlePlayerInfoChange);
 			End();
 			return;
 		}
@@ -39,8 +39,8 @@ public class PlayCardEndProcessClip : ActionProcessClip
 	private void OnCardCostUpdateEnd()
 	{
 		ActionProcessPlayCardEnd actionProcessPlayCardEnd = m_actionProcess as ActionProcessPlayCardEnd;
-		Singleton<EventManager>.Instance._0024VNb(EventID.SouShenBattlePlayCardEnd, actionProcessPlayCardEnd.m_card);
-		Singleton<EventManager>.Instance._0024vNb(EventID.SouShenBattlePlayerInfoChange);
+		Singleton<EventManager>.Instance._0024BOb(EventID.SouShenBattlePlayCardEnd, actionProcessPlayCardEnd.m_card);
+		Singleton<EventManager>.Instance._0024bOb(EventID.SouShenBattlePlayerInfoChange);
 		End();
 	}
 }

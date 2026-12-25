@@ -61,7 +61,7 @@ public sealed class ConfigDataSoulStoneInfo : IMessage<ConfigDataSoulStoneInfo>,
 
 	public const int CareersFieldNumber = 11;
 
-	private static readonly FieldCodec<CareerType> _repeated_Careers_codec = FieldCodec.ForEnum(90u, (CareerType result) => (int)result, (int result) => (CareerType)result);
+	private static readonly FieldCodec<CareerType> _repeated_Careers_codec = FieldCodec.ForEnum(90u, (CareerType p1) => (int)p1, (int p1) => (CareerType)p1);
 
 	private RepeatedField<CareerType> Careers_ = CommonFields.DefaultCareerTypes;
 
@@ -227,7 +227,7 @@ public sealed class ConfigDataSoulStoneInfo : IMessage<ConfigDataSoulStoneInfo>,
 		}
 	}
 
-	public string SoulStoneDesc => ConfigDataUtils._0024MGb(ItemDescStrKey);
+	public string SoulStoneDesc => ConfigDataUtils._0024Shb(ItemDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSoulStoneInfo()
@@ -235,23 +235,23 @@ public sealed class ConfigDataSoulStoneInfo : IMessage<ConfigDataSoulStoneInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSoulStoneInfo(ConfigDataSoulStoneInfo _1)
+	public ConfigDataSoulStoneInfo(ConfigDataSoulStoneInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RandomPropertyGroupId_ = _1.RandomPropertyGroupId_;
-		BaseProperties_ = _1.BaseProperties_.Clone();
-		BaseGrowGroupId_ = _1.BaseGrowGroupId_;
-		SuitGroupId_ = _1.SuitGroupId_;
-		SoulType_ = _1.SoulType_;
-		Group_ = _1.Group_;
-		SoulNameId_ = _1.SoulNameId_;
-		CommonMaterialIds_ = _1.CommonMaterialIds_.Clone();
-		Careers_ = _1.Careers_.Clone();
-		Icon_ = _1.Icon_;
-		BaseTemplateId_ = _1.BaseTemplateId_;
-		ItemDescStrKey_ = _1.ItemDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RandomPropertyGroupId_ = p1.RandomPropertyGroupId_;
+		BaseProperties_ = p1.BaseProperties_.Clone();
+		BaseGrowGroupId_ = p1.BaseGrowGroupId_;
+		SuitGroupId_ = p1.SuitGroupId_;
+		SoulType_ = p1.SoulType_;
+		Group_ = p1.Group_;
+		SoulNameId_ = p1.SoulNameId_;
+		CommonMaterialIds_ = p1.CommonMaterialIds_.Clone();
+		Careers_ = p1.Careers_.Clone();
+		Icon_ = p1.Icon_;
+		BaseTemplateId_ = p1.BaseTemplateId_;
+		ItemDescStrKey_ = p1.ItemDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -261,75 +261,75 @@ public sealed class ConfigDataSoulStoneInfo : IMessage<ConfigDataSoulStoneInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSoulStoneInfo);
+		return Equals(p1 as ConfigDataSoulStoneInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSoulStoneInfo _1)
+	public bool Equals(ConfigDataSoulStoneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (RandomPropertyGroupId != _1.RandomPropertyGroupId)
+		if (RandomPropertyGroupId != p1.RandomPropertyGroupId)
 		{
 			return false;
 		}
-		if (!BaseProperties_.Equals(_1.BaseProperties_))
+		if (!BaseProperties_.Equals(p1.BaseProperties_))
 		{
 			return false;
 		}
-		if (BaseGrowGroupId != _1.BaseGrowGroupId)
+		if (BaseGrowGroupId != p1.BaseGrowGroupId)
 		{
 			return false;
 		}
-		if (SuitGroupId != _1.SuitGroupId)
+		if (SuitGroupId != p1.SuitGroupId)
 		{
 			return false;
 		}
-		if (SoulType != _1.SoulType)
+		if (SoulType != p1.SoulType)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		if (SoulNameId != _1.SoulNameId)
+		if (SoulNameId != p1.SoulNameId)
 		{
 			return false;
 		}
-		if (!CommonMaterialIds_.Equals(_1.CommonMaterialIds_))
+		if (!CommonMaterialIds_.Equals(p1.CommonMaterialIds_))
 		{
 			return false;
 		}
-		if (!Careers_.Equals(_1.Careers_))
+		if (!Careers_.Equals(p1.Careers_))
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (BaseTemplateId != _1.BaseTemplateId)
+		if (BaseTemplateId != p1.BaseTemplateId)
 		{
 			return false;
 		}
-		if (ItemDescStrKey != _1.ItemDescStrKey)
+		if (ItemDescStrKey != p1.ItemDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -393,64 +393,64 @@ public sealed class ConfigDataSoulStoneInfo : IMessage<ConfigDataSoulStoneInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (RandomPropertyGroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RandomPropertyGroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RandomPropertyGroupId);
 		}
-		BaseProperties_.WriteTo(_1, _repeated_BaseProperties_codec);
+		BaseProperties_.WriteTo(p1, _repeated_BaseProperties_codec);
 		if (BaseGrowGroupId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(BaseGrowGroupId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(BaseGrowGroupId);
 		}
 		if (SuitGroupId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SuitGroupId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SuitGroupId);
 		}
 		if (SoulType != SoulStoneType.SoulStoneType_None)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteEnum((int)SoulType);
+			p1.WriteRawTag(56);
+			p1.WriteEnum((int)SoulType);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(Group);
 		}
 		if (SoulNameId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SoulNameId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SoulNameId);
 		}
-		CommonMaterialIds_.WriteTo(_1, _repeated_CommonMaterialIds_codec);
-		Careers_.WriteTo(_1, _repeated_Careers_codec);
+		CommonMaterialIds_.WriteTo(p1, _repeated_CommonMaterialIds_codec);
+		Careers_.WriteTo(p1, _repeated_Careers_codec);
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(98);
+			p1.WriteString(Icon);
 		}
 		if (BaseTemplateId != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(BaseTemplateId);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(BaseTemplateId);
 		}
 		if (ItemDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(ItemDescStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(ItemDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -509,24 +509,24 @@ public sealed class ConfigDataSoulStoneInfo : IMessage<ConfigDataSoulStoneInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSoulStoneInfo _1)
+	public void MergeFrom(ConfigDataSoulStoneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.RandomPropertyGroupId != 0)
+		if (p1.RandomPropertyGroupId != 0)
 		{
-			RandomPropertyGroupId = _1.RandomPropertyGroupId;
+			RandomPropertyGroupId = p1.RandomPropertyGroupId;
 		}
 		if (BaseProperties_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			BaseProperties_ = CommonFields.TempCommonPropertyInfos;
-			BaseProperties_.Add(_1.BaseProperties_);
+			BaseProperties_.Add(p1.BaseProperties_);
 			if (BaseProperties_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -538,32 +538,32 @@ public sealed class ConfigDataSoulStoneInfo : IMessage<ConfigDataSoulStoneInfo>,
 		}
 		else
 		{
-			BaseProperties_.Add(_1.BaseProperties_);
+			BaseProperties_.Add(p1.BaseProperties_);
 		}
-		if (_1.BaseGrowGroupId != 0)
+		if (p1.BaseGrowGroupId != 0)
 		{
-			BaseGrowGroupId = _1.BaseGrowGroupId;
+			BaseGrowGroupId = p1.BaseGrowGroupId;
 		}
-		if (_1.SuitGroupId != 0)
+		if (p1.SuitGroupId != 0)
 		{
-			SuitGroupId = _1.SuitGroupId;
+			SuitGroupId = p1.SuitGroupId;
 		}
-		if (_1.SoulType != SoulStoneType.SoulStoneType_None)
+		if (p1.SoulType != SoulStoneType.SoulStoneType_None)
 		{
-			SoulType = _1.SoulType;
+			SoulType = p1.SoulType;
 		}
-		if (_1.Group != 0)
+		if (p1.Group != 0)
 		{
-			Group = _1.Group;
+			Group = p1.Group;
 		}
-		if (_1.SoulNameId != 0)
+		if (p1.SoulNameId != 0)
 		{
-			SoulNameId = _1.SoulNameId;
+			SoulNameId = p1.SoulNameId;
 		}
 		if (CommonMaterialIds_ == CommonFields.DefaultInts)
 		{
 			CommonMaterialIds_ = CommonFields.TempInts;
-			CommonMaterialIds_.Add(_1.CommonMaterialIds_);
+			CommonMaterialIds_.Add(p1.CommonMaterialIds_);
 			if (CommonMaterialIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -575,12 +575,12 @@ public sealed class ConfigDataSoulStoneInfo : IMessage<ConfigDataSoulStoneInfo>,
 		}
 		else
 		{
-			CommonMaterialIds_.Add(_1.CommonMaterialIds_);
+			CommonMaterialIds_.Add(p1.CommonMaterialIds_);
 		}
 		if (Careers_ == CommonFields.DefaultCareerTypes)
 		{
 			Careers_ = CommonFields.TempCareerTypes;
-			Careers_.Add(_1.Careers_);
+			Careers_.Add(p1.Careers_);
 			if (Careers_.Count != 0)
 			{
 				CommonFields.TempCareerTypes = new RepeatedField<CareerType>();
@@ -592,45 +592,45 @@ public sealed class ConfigDataSoulStoneInfo : IMessage<ConfigDataSoulStoneInfo>,
 		}
 		else
 		{
-			Careers_.Add(_1.Careers_);
+			Careers_.Add(p1.Careers_);
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.BaseTemplateId != 0)
+		if (p1.BaseTemplateId != 0)
 		{
-			BaseTemplateId = _1.BaseTemplateId;
+			BaseTemplateId = p1.BaseTemplateId;
 		}
-		if (_1.ItemDescStrKey.Length != 0)
+		if (p1.ItemDescStrKey.Length != 0)
 		{
-			ItemDescStrKey = _1.ItemDescStrKey;
+			ItemDescStrKey = p1.ItemDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				RandomPropertyGroupId = _1.ReadInt32();
+				RandomPropertyGroupId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (BaseProperties_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					BaseProperties_ = CommonFields.TempCommonPropertyInfos;
-					BaseProperties_.AddEntriesFrom(_1, _repeated_BaseProperties_codec);
+					BaseProperties_.AddEntriesFrom(p1, _repeated_BaseProperties_codec);
 					if (BaseProperties_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -642,30 +642,30 @@ public sealed class ConfigDataSoulStoneInfo : IMessage<ConfigDataSoulStoneInfo>,
 				}
 				else
 				{
-					BaseProperties_.AddEntriesFrom(_1, _repeated_BaseProperties_codec);
+					BaseProperties_.AddEntriesFrom(p1, _repeated_BaseProperties_codec);
 				}
 				break;
 			case 40u:
-				BaseGrowGroupId = _1.ReadInt32();
+				BaseGrowGroupId = p1.ReadInt32();
 				break;
 			case 48u:
-				SuitGroupId = _1.ReadInt32();
+				SuitGroupId = p1.ReadInt32();
 				break;
 			case 56u:
-				SoulType_ = (SoulStoneType)_1.ReadEnum();
+				SoulType_ = (SoulStoneType)p1.ReadEnum();
 				break;
 			case 64u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			case 72u:
-				SoulNameId = _1.ReadInt32();
+				SoulNameId = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
 				if (CommonMaterialIds_ == CommonFields.DefaultInts)
 				{
 					CommonMaterialIds_ = CommonFields.TempInts;
-					CommonMaterialIds_.AddEntriesFrom(_1, _repeated_CommonMaterialIds_codec);
+					CommonMaterialIds_.AddEntriesFrom(p1, _repeated_CommonMaterialIds_codec);
 					if (CommonMaterialIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -677,7 +677,7 @@ public sealed class ConfigDataSoulStoneInfo : IMessage<ConfigDataSoulStoneInfo>,
 				}
 				else
 				{
-					CommonMaterialIds_.AddEntriesFrom(_1, _repeated_CommonMaterialIds_codec);
+					CommonMaterialIds_.AddEntriesFrom(p1, _repeated_CommonMaterialIds_codec);
 				}
 				break;
 			case 88u:
@@ -685,7 +685,7 @@ public sealed class ConfigDataSoulStoneInfo : IMessage<ConfigDataSoulStoneInfo>,
 				if (Careers_ == CommonFields.DefaultCareerTypes)
 				{
 					Careers_ = CommonFields.TempCareerTypes;
-					Careers_.AddEntriesFrom(_1, _repeated_Careers_codec);
+					Careers_.AddEntriesFrom(p1, _repeated_Careers_codec);
 					if (Careers_.Count != 0)
 					{
 						CommonFields.TempCareerTypes = new RepeatedField<CareerType>();
@@ -697,17 +697,17 @@ public sealed class ConfigDataSoulStoneInfo : IMessage<ConfigDataSoulStoneInfo>,
 				}
 				else
 				{
-					Careers_.AddEntriesFrom(_1, _repeated_Careers_codec);
+					Careers_.AddEntriesFrom(p1, _repeated_Careers_codec);
 				}
 				break;
 			case 98u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 104u:
-				BaseTemplateId = _1.ReadInt32();
+				BaseTemplateId = p1.ReadInt32();
 				break;
 			case 114u:
-				ItemDescStrKey = string.Intern(_1.ReadString());
+				ItemDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

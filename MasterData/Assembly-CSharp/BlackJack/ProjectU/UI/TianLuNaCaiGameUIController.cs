@@ -150,10 +150,10 @@ public class TianLuNaCaiGameUIController : UIControllerBase
 		m_dropItemPool.Init(m_monsterGroup);
 	}
 
-	public void Tick(int _1)
+	public void Tick(int p1)
 	{
 		MoveAllDropItem();
-		if (_1 % s_sortDropFrameInterval == 0)
+		if (p1 % s_sortDropFrameInterval == 0)
 		{
 			m_aliveDropItemList.SortGameObjectsLayer();
 		}
@@ -191,48 +191,48 @@ public class TianLuNaCaiGameUIController : UIControllerBase
 		}
 	}
 
-	private void FreeDropItem(TianLuNaCaiDropItemUIController _1)
+	private void FreeDropItem(TianLuNaCaiDropItemUIController p1)
 	{
-		m_dropItemPoolList.get_Item(_1.m_id - 1).Release(_1.m_spineActor.gameObject);
-		m_dropItemPool.Release(_1.gameObject);
+		m_dropItemPoolList.get_Item(p1.m_id - 1).Release(p1.m_spineActor.gameObject);
+		m_dropItemPool.Release(p1.gameObject);
 	}
 
-	public void TryCollectMoneyByTouchPos(Vector2 _1, int _1)
+	public void TryCollectMoneyByTouchPos(Vector2 p1, int p2)
 	{
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_dropItemLayer.transform as RectTransform, _1, uiSceneGroup1Camera, out var localPoint);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_dropItemLayer.transform as RectTransform, p1, uiSceneGroup1Camera, out var localPoint);
 		for (int i = 0; i < m_aliveDropItemList.Count; i++)
 		{
 			if (Vector2.Distance(m_aliveDropItemList.get_Item(i).transform.localPosition, localPoint) <= (float)m_validRadius)
 			{
-				m_aliveDropItemList.get_Item(i).TappedByPlayer(_1);
+				m_aliveDropItemList.get_Item(i).TappedByPlayer(p2);
 			}
 		}
 	}
 
-	public void SpawnDropItem(int _1, ConfigDataTianLuNaCaiDropInfo _1)
+	public void SpawnDropItem(int p1, ConfigDataTianLuNaCaiDropInfo p2)
 	{
-		GameObject gameObject = m_startPosList.get_Item(_1);
-		GameObject gameObject2 = m_targetPosList.get_Item(_1);
-		TianLuNaCaiDropItemUIController tianLuNaCaiDropItemUIController = CreateDropItemInstance(_1);
-		tianLuNaCaiDropItemUIController.InitInstance(_1.ID, gameObject.transform.position, gameObject2.transform.position, _1.Speed, _1.Hp);
+		GameObject gameObject = m_startPosList.get_Item(p1);
+		GameObject gameObject2 = m_targetPosList.get_Item(p1);
+		TianLuNaCaiDropItemUIController tianLuNaCaiDropItemUIController = CreateDropItemInstance(p2);
+		tianLuNaCaiDropItemUIController.InitInstance(p2.ID, gameObject.transform.position, gameObject2.transform.position, p2.Speed, p2.Hp);
 		m_aliveDropItemList.Add(tianLuNaCaiDropItemUIController);
 	}
 
-	private TianLuNaCaiDropItemUIController CreateDropItemInstance(ConfigDataTianLuNaCaiDropInfo _1)
+	private TianLuNaCaiDropItemUIController CreateDropItemInstance(ConfigDataTianLuNaCaiDropInfo p1)
 	{
-		GameObject obj = m_dropItemPoolList.get_Item(_1.ID - 1).Fetch().obj;
+		GameObject obj = m_dropItemPoolList.get_Item(p1.ID - 1).Fetch().obj;
 		TianLuNaCaiDropItemUIController component = m_dropItemPool.Fetch().GetComponent<TianLuNaCaiDropItemUIController>();
 		component.SetAvatarObj(obj);
 		component.gameObject.SetParent(m_dropItemLayer);
 		return component;
 	}
 
-	private void OnDropItemCollected(int _1)
+	private void OnDropItemCollected(int p1)
 	{
 		if (EventOnDropItemCollected != null)
 		{
-			EventOnDropItemCollected(_1);
+			EventOnDropItemCollected(p1);
 		}
 	}
 
@@ -278,38 +278,38 @@ public class TianLuNaCaiGameUIController : UIControllerBase
 		}
 	}
 
-	public void SetPlayerScore(int _1)
+	public void SetPlayerScore(int p1)
 	{
-		m_scoreText.text = _1.ToString();
+		m_scoreText.text = p1.ToString();
 	}
 
-	public void SetPlayerLevelText(int _1)
+	public void SetPlayerLevelText(int p1)
 	{
-		m_playerLevelNumText.text = _1.ToString();
+		m_playerLevelNumText.text = p1.ToString();
 	}
 
-	public void UpdateGameResultUI(EncryptInt _1, int _1, int _1, EncryptInt _1)
+	public void UpdateGameResultUI(EncryptInt p1, int p2, int p3, EncryptInt p4)
 	{
-		m_thisTimeKillNumText.text = _1.Value.ToString();
-		m_highestRecordNumText.text = _1.ToString();
-		m_richnessEnterLevel.text = _1.ToString();
-		m_richnessAfterGame.text = _1.Value.ToString();
+		m_thisTimeKillNumText.text = p1.Value.ToString();
+		m_highestRecordNumText.text = p2.ToString();
+		m_richnessEnterLevel.text = p3.ToString();
+		m_richnessAfterGame.text = p4.Value.ToString();
 	}
 
-	public void RefreshCDTimeUI(int _1)
+	public void RefreshCDTimeUI(int p1)
 	{
-		m_countDownNumText.text = _1.ToString();
+		m_countDownNumText.text = p1.ToString();
 	}
 
-	public void RefreshPlayerLevel(int _1)
+	public void RefreshPlayerLevel(int p1)
 	{
 		PlayLevelUpUIAnimation();
-		SetPlayerLevelText(_1);
+		SetPlayerLevelText(p1);
 	}
 
 	public void PlayGetCoinUIAnimation()
 	{
-		m_baopenSpine.PlayInternal("getCoin", _1: false, 0, 0.2f, _1: true, () =>
+		m_baopenSpine.PlayInternal("getCoin", p2: false, 0, 0.2f, p5: true, () =>
 		{
 			m_baopenSpine.Stop(0f);
 		});
@@ -319,7 +319,7 @@ public class TianLuNaCaiGameUIController : UIControllerBase
 
 	public void PlayLevelUpUIAnimation()
 	{
-		m_levelupSpine.PlayInternal("levelup", _1: false, 0, 0.2f, _1: false, () =>
+		m_levelupSpine.PlayInternal("levelup", p2: false, 0, 0.2f, p5: false, () =>
 		{
 			m_levelupSpine.Stop(0f);
 		});
@@ -327,9 +327,9 @@ public class TianLuNaCaiGameUIController : UIControllerBase
 		m_levelUpGraphic.Update();
 	}
 
-	private UIProcess CreateUIProcess(CommonUIStateController _1, string _1)
+	private UIProcess CreateUIProcess(CommonUIStateController p1, string p2)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(_1, _1, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(p1, p2, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 }

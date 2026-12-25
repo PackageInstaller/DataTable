@@ -7,11 +7,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GuildBattleDataSection : GuildBattleDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		GuildBattleDataSectionNtf guildBattleDataSectionNtf = _1 as GuildBattleDataSectionNtf;
-		_0024Kcb((ushort)guildBattleDataSectionNtf.Version, (ushort)guildBattleDataSectionNtf.Version);
+		GuildBattleDataSectionNtf guildBattleDataSectionNtf = p1 as GuildBattleDataSectionNtf;
+		_0024PCb((ushort)guildBattleDataSectionNtf.Version, (ushort)guildBattleDataSectionNtf.Version);
 		if (guildBattleDataSectionNtf.LastSetDefFormation != null)
 		{
 			m_lastSetDefFormation = new GuildBattleSetDefFormationInfo();
@@ -23,16 +23,16 @@ public class GuildBattleDataSection : GuildBattleDataSectionBase, IClientDataSec
 					m_lastSetDefFormation.Actors.Clear();
 					break;
 				}
-				m_lastSetDefFormation.Actors.Add(PBTransformer._0024zaB(actor));
+				m_lastSetDefFormation.Actors.Add(PBTransformer._0024GbB(actor));
 			}
 		}
 		if (guildBattleDataSectionNtf.CurAttackBattleInfo != null)
 		{
-			m_curAttackBattleInfo = PBTransformer._0024CAB(guildBattleDataSectionNtf.CurAttackBattleInfo);
+			m_curAttackBattleInfo = PBTransformer._0024kbB(guildBattleDataSectionNtf.CurAttackBattleInfo);
 		}
 		if (guildBattleDataSectionNtf.CurPVEBattleInfo != null)
 		{
-			m_curPVEBattleInfo = PBTransformer._0024EAB(guildBattleDataSectionNtf.CurPVEBattleInfo);
+			m_curPVEBattleInfo = PBTransformer._0024mbB(guildBattleDataSectionNtf.CurPVEBattleInfo);
 		}
 		m_sweepStorageCount = guildBattleDataSectionNtf.SweepStorageCount;
 		foreach (KeyValuePair<int, ProInt32List> finishPveLevelInfo in guildBattleDataSectionNtf.FinishPveLevelInfos)

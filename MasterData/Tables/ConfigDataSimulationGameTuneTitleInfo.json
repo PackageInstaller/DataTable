@@ -9,7 +9,9 @@
     ],
     "Sort": 2,
     "FamePointsBase": 120,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_1",
+    "WorldVoiceIds": [
+      2000
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorTags",
@@ -25,7 +27,6 @@
     "TotalTime": 18,
     "WordSpeed": 6,
     "NameStrKey": "ST:260376",
-    "WordStrKey": "ST:261270",
     "ShowCond1MsgStrKey": "ST:260440",
     "IntroductionStrKey": "ST:261274"
   },
@@ -39,7 +40,9 @@
     ],
     "Sort": 6,
     "FamePointsBase": 200,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_2",
+    "WorldVoiceIds": [
+      2001
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorTags",
@@ -60,7 +63,6 @@
     "TotalTime": 19,
     "WordSpeed": 6,
     "NameStrKey": "ST:260377",
-    "WordStrKey": "ST:260417",
     "ShowCond1MsgStrKey": "ST:260440",
     "ShowCond2MsgStrKey": "ST:260441",
     "IntroductionStrKey": "ST:261275"
@@ -75,7 +77,9 @@
     ],
     "Sort": 11,
     "FamePointsBase": 400,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_3",
+    "WorldVoiceIds": [
+      2002
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorTags",
@@ -96,7 +100,6 @@
     "TotalTime": 20,
     "WordSpeed": 6,
     "NameStrKey": "ST:260378",
-    "WordStrKey": "ST:260418",
     "ShowCond1MsgStrKey": "ST:260441",
     "ShowCond2MsgStrKey": "ST:260439",
     "IntroductionStrKey": "ST:261276"
@@ -111,7 +114,9 @@
     ],
     "Sort": 7,
     "FamePointsBase": 240,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_4",
+    "WorldVoiceIds": [
+      2003
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorTags",
@@ -132,7 +137,6 @@
     "TotalTime": 19,
     "WordSpeed": 6,
     "NameStrKey": "ST:260379",
-    "WordStrKey": "ST:260419",
     "ShowCond1MsgStrKey": "ST:260440",
     "ShowCond2MsgStrKey": "ST:260441",
     "IntroductionStrKey": "ST:261277"
@@ -147,7 +151,9 @@
     ],
     "Sort": 10,
     "FamePointsBase": 360,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_5",
+    "WorldVoiceIds": [
+      2004
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_SpecialActor",
@@ -167,7 +173,6 @@
     "TotalTime": 20,
     "WordSpeed": 6,
     "NameStrKey": "ST:260380",
-    "WordStrKey": "ST:260420",
     "ShowCond1MsgStrKey": "ST:260442",
     "ShowCond2MsgStrKey": "ST:260445",
     "IntroductionStrKey": "ST:261278"
@@ -182,7 +187,9 @@
     ],
     "Sort": 15,
     "FamePointsBase": 600,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_6",
+    "WorldVoiceIds": [
+      2005
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_SpecialActor",
@@ -202,7 +209,6 @@
     "TotalTime": 20,
     "WordSpeed": 6,
     "NameStrKey": "ST:260381",
-    "WordStrKey": "ST:260421",
     "ShowCond1MsgStrKey": "ST:260443",
     "ShowCond2MsgStrKey": "ST:261273",
     "IntroductionStrKey": "ST:261279"
@@ -217,7 +223,9 @@
     ],
     "Sort": 8,
     "FamePointsBase": 280,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_7",
+    "WorldVoiceIds": [
+      2006
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_SpecialActor",
@@ -237,7 +245,6 @@
     "TotalTime": 19,
     "WordSpeed": 6,
     "NameStrKey": "ST:260382",
-    "WordStrKey": "ST:260422",
     "ShowCond1MsgStrKey": "ST:260444",
     "ShowCond2MsgStrKey": "ST:260445",
     "IntroductionStrKey": "ST:261280"
@@ -252,7 +259,9 @@
     ],
     "Sort": 3,
     "FamePointsBase": 140,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_8",
+    "WorldVoiceIds": [
+      2007
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorTags",
@@ -268,7 +277,6 @@
     "TotalTime": 18,
     "WordSpeed": 6,
     "NameStrKey": "ST:260383",
-    "WordStrKey": "ST:260423",
     "ShowCond1MsgStrKey": "ST:260441",
     "IntroductionStrKey": "ST:261281"
   },
@@ -282,7 +290,9 @@
     ],
     "Sort": 14,
     "FamePointsBase": 550,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_9",
+    "WorldVoiceIds": [
+      2008
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorTags",
@@ -303,7 +313,6 @@
     "TotalTime": 20,
     "WordSpeed": 6,
     "NameStrKey": "ST:260384",
-    "WordStrKey": "ST:260424",
     "ShowCond1MsgStrKey": "ST:260441",
     "ShowCond2MsgStrKey": "ST:260532",
     "IntroductionStrKey": "ST:261282"
@@ -318,7 +327,9 @@
     ],
     "Sort": 5,
     "FamePointsBase": 180,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_10",
+    "WorldVoiceIds": [
+      2009
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorTags",
@@ -334,7 +345,6 @@
     "TotalTime": 18,
     "WordSpeed": 6,
     "NameStrKey": "ST:260385",
-    "WordStrKey": "ST:260425",
     "ShowCond1MsgStrKey": "ST:260445",
     "IntroductionStrKey": "ST:261283"
   },
@@ -348,7 +358,9 @@
     ],
     "Sort": 4,
     "FamePointsBase": 160,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_11",
+    "WorldVoiceIds": [
+      2010
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorTags",
@@ -364,7 +376,6 @@
     "TotalTime": 18,
     "WordSpeed": 6,
     "NameStrKey": "ST:260386",
-    "WordStrKey": "ST:260426",
     "ShowCond1MsgStrKey": "ST:260439",
     "IntroductionStrKey": "ST:261284"
   },
@@ -378,7 +389,9 @@
     ],
     "Sort": 12,
     "FamePointsBase": 450,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_12",
+    "WorldVoiceIds": [
+      2011
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorTags",
@@ -399,7 +412,6 @@
     "TotalTime": 20,
     "WordSpeed": 6,
     "NameStrKey": "ST:260387",
-    "WordStrKey": "ST:260427",
     "ShowCond1MsgStrKey": "ST:260439",
     "ShowCond2MsgStrKey": "ST:260447",
     "IntroductionStrKey": "ST:261285"
@@ -414,7 +426,9 @@
     ],
     "Sort": 12,
     "FamePointsBase": 450,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_13",
+    "WorldVoiceIds": [
+      2012
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorTags",
@@ -435,7 +449,6 @@
     "TotalTime": 20,
     "WordSpeed": 6,
     "NameStrKey": "ST:260388",
-    "WordStrKey": "ST:260428",
     "ShowCond1MsgStrKey": "ST:260445",
     "ShowCond2MsgStrKey": "ST:260531",
     "IntroductionStrKey": "ST:261286"
@@ -450,7 +463,9 @@
     ],
     "Sort": 6,
     "FamePointsBase": 200,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_14",
+    "WorldVoiceIds": [
+      2013
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorTags",
@@ -471,7 +486,6 @@
     "TotalTime": 19,
     "WordSpeed": 6,
     "NameStrKey": "ST:260389",
-    "WordStrKey": "ST:260429",
     "ShowCond1MsgStrKey": "ST:260445",
     "ShowCond2MsgStrKey": "ST:260532",
     "IntroductionStrKey": "ST:261287"
@@ -486,7 +500,9 @@
     ],
     "Sort": 14,
     "FamePointsBase": 550,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_15",
+    "WorldVoiceIds": [
+      2014
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorTags",
@@ -507,7 +523,6 @@
     "TotalTime": 20,
     "WordSpeed": 6,
     "NameStrKey": "ST:260390",
-    "WordStrKey": "ST:260430",
     "ShowCond1MsgStrKey": "ST:260445",
     "ShowCond2MsgStrKey": "ST:260439",
     "IntroductionStrKey": "ST:261288"
@@ -522,7 +537,9 @@
     ],
     "Sort": 8,
     "FamePointsBase": 280,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_16",
+    "WorldVoiceIds": [
+      2015
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorTags",
@@ -543,7 +560,6 @@
     "TotalTime": 20,
     "WordSpeed": 6,
     "NameStrKey": "ST:260391",
-    "WordStrKey": "ST:260431",
     "ShowCond1MsgStrKey": "ST:260440",
     "ShowCond2MsgStrKey": "ST:260531",
     "IntroductionStrKey": "ST:261289"
@@ -558,7 +574,9 @@
     ],
     "Sort": 13,
     "FamePointsBase": 500,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_17",
+    "WorldVoiceIds": [
+      2016
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorTags",
@@ -579,7 +597,6 @@
     "TotalTime": 20,
     "WordSpeed": 6,
     "NameStrKey": "ST:260392",
-    "WordStrKey": "ST:262508",
     "ShowCond1MsgStrKey": "ST:260440",
     "ShowCond2MsgStrKey": "ST:260439",
     "IntroductionStrKey": "ST:261290"
@@ -588,7 +605,9 @@
     "ID": 2017,
     "Sort": 1,
     "FamePointsBase": 100,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_18",
+    "WorldVoiceIds": [
+      2017
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorGenderNum",
@@ -604,7 +623,6 @@
     "TotalTime": 18,
     "WordSpeed": 6,
     "NameStrKey": "ST:260393",
-    "WordStrKey": "ST:260433",
     "ShowCond1MsgStrKey": "ST:260532",
     "IntroductionStrKey": "ST:261291"
   },
@@ -618,7 +636,9 @@
     ],
     "Sort": 9,
     "FamePointsBase": 320,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_19",
+    "WorldVoiceIds": [
+      2018
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorTags",
@@ -639,7 +659,6 @@
     "TotalTime": 20,
     "WordSpeed": 6,
     "NameStrKey": "ST:260394",
-    "WordStrKey": "ST:260434",
     "ShowCond1MsgStrKey": "ST:260439",
     "ShowCond2MsgStrKey": "ST:260532",
     "IntroductionStrKey": "ST:261292"
@@ -654,7 +673,9 @@
     ],
     "Sort": 10,
     "FamePointsBase": 360,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_20",
+    "WorldVoiceIds": [
+      2019
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorGenderNum",
@@ -675,7 +696,6 @@
     "TotalTime": 20,
     "WordSpeed": 6,
     "NameStrKey": "ST:260395",
-    "WordStrKey": "ST:260435",
     "ShowCond1MsgStrKey": "ST:260448",
     "ShowCond2MsgStrKey": "ST:260446",
     "IntroductionStrKey": "ST:261293"
@@ -690,7 +710,9 @@
     ],
     "Sort": 6101,
     "FamePointsBase": 100,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_21",
+    "WorldVoiceIds": [
+      2100
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorNeedNum"
@@ -700,7 +722,6 @@
     "TotalTime": 20,
     "WordSpeed": 6,
     "NameStrKey": "ST:259811",
-    "WordStrKey": "ST:260488",
     "ShowCond1MsgStrKey": "ST:262509",
     "IntroductionStrKey": "ST:261294"
   },
@@ -714,7 +735,9 @@
     ],
     "Sort": 6102,
     "FamePointsBase": 100,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_22",
+    "WorldVoiceIds": [
+      2101
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorNeedNum"
@@ -724,7 +747,6 @@
     "TotalTime": 20,
     "WordSpeed": 6,
     "NameStrKey": "ST:260486",
-    "WordStrKey": "ST:260489",
     "ShowCond1MsgStrKey": "ST:262510",
     "IntroductionStrKey": "ST:261295"
   },
@@ -738,7 +760,9 @@
     ],
     "Sort": 6103,
     "FamePointsBase": 100,
-    "Voice": "VO_A_SGSHP_XYX_LNSSF_1_23",
+    "WorldVoiceIds": [
+      2102
+    ],
     "ShowConds": [
       {
         "Type": "SimulationGameShowType_ActorNeedNum"
@@ -748,8 +772,41 @@
     "TotalTime": 20,
     "WordSpeed": 6,
     "NameStrKey": "ST:260487",
-    "WordStrKey": "ST:260490",
     "ShowCond1MsgStrKey": "ST:262511",
     "IntroductionStrKey": "ST:261296"
+  },
+  {
+    "ID": 3101,
+    "Sort": 1,
+    "WorldVoiceIds": [
+      3101,
+      3102,
+      3103,
+      3104
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/SanGuoOB68_ABS/Icon_qupai_bai.png@Icon_qupai_bai",
+    "NameStrKey": "ST:275061"
+  },
+  {
+    "ID": 3102,
+    "Sort": 2,
+    "WorldVoiceIds": [
+      3201,
+      3202,
+      3203
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/SanGuoOB68_ABS/Icon_qupai_bai.png@Icon_qupai_bai",
+    "NameStrKey": "ST:275062"
+  },
+  {
+    "ID": 3103,
+    "Sort": 3,
+    "WorldVoiceIds": [
+      3301,
+      3302,
+      3303
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/SanGuoOB68_ABS/Icon_qupai_bai.png@Icon_qupai_bai",
+    "NameStrKey": "ST:275063"
   }
 ]

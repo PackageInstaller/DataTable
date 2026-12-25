@@ -12,7 +12,7 @@ public abstract class GamePlayerCompSwordCompetitionBase : GamePlayerCompBase, I
 
 	protected IGamePlayerCompBasicCtxBase m_compBasicBase;
 
-	private IGamePlayerCompConditionBase _0024Xpb;
+	private IGamePlayerCompConditionBase _0024vPb;
 
 	protected IGamePlayerCompBagBase m_compBagBase;
 
@@ -28,8 +28,8 @@ public abstract class GamePlayerCompSwordCompetitionBase : GamePlayerCompBase, I
 
 	protected IOperateLog m_operateLog;
 
-	protected GamePlayerCompSwordCompetitionBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompSwordCompetitionBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -44,47 +44,47 @@ public abstract class GamePlayerCompSwordCompetitionBase : GamePlayerCompBase, I
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024aQd();
-		m_compBasicBase = _0024fQB()._0024ypD<GamePlayerCompBasicCtxBase>("BasicCtx");
-		_0024Xpb = _0024fQB()._0024ypD<GamePlayerCompConditionBase>("Condition");
-		m_compBagBase = _0024fQB()._0024ypD<GamePlayerCompBagBase>("Bag");
-		m_compPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		m_compBattleBase = _0024fQB()._0024ypD<GamePlayerCompBattleBase>("Battle");
-		m_compCharBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		m_compMissionBase = _0024fQB()._0024ypD<IGamePlayerCompMissionBase>("Mission");
-		m_compPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
+		m_dcBase = _0024NrB()._0024cRd();
+		m_compBasicBase = _0024NrB()._0024aQD<GamePlayerCompBasicCtxBase>("BasicCtx");
+		_0024vPb = _0024NrB()._0024aQD<GamePlayerCompConditionBase>("Condition");
+		m_compBagBase = _0024NrB()._0024aQD<GamePlayerCompBagBase>("Bag");
+		m_compPeakArenaBase = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		m_compBattleBase = _0024NrB()._0024aQD<GamePlayerCompBattleBase>("Battle");
+		m_compCharBase = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		m_compMissionBase = _0024NrB()._0024aQD<IGamePlayerCompMissionBase>("Mission");
+		m_compPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024Ikd(this);
-		_0024Vjc();
+		m_compBattleBase._0024Kld(this);
+		_0024Jkc();
 		return true;
 	}
 
-	private void _0024Vjc()
+	private void _0024Jkc()
 	{
 		foreach (int allSwordCompetitionAchievement in ConfigDataLoader.Instance.GetAllSwordCompetitionAchievements())
 		{
-			m_compMissionBase._0024TXD(allSwordCompetitionAchievement, out var _, out var _);
+			m_compMissionBase._0024VYD(allSwordCompetitionAchievement, out var _, out var _);
 		}
 	}
 
-	public bool _0024pBe(int _1, out int _1)
+	public bool _0024rCe(int p1, out int p2)
 	{
-		ConfigDataSwordCompetitionPointInfo configDataSwordCompetitionPointInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(_1);
+		ConfigDataSwordCompetitionPointInfo configDataSwordCompetitionPointInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(p1);
 		if (configDataSwordCompetitionPointInfo == null)
 		{
-			_1 = 12400;
+			p2 = 12400;
 			return false;
 		}
-		if (!_0024PBe(_1, out _1))
+		if (!_0024RCe(p1, out p2))
 		{
 			return false;
 		}
@@ -92,379 +92,379 @@ public abstract class GamePlayerCompSwordCompetitionBase : GamePlayerCompBase, I
 		{
 			if (configDataSwordCompetitionPointInfo.BattleInfo == null)
 			{
-				_1 = 12404;
+				p2 = 12404;
 				return false;
 			}
 			int iD = configDataSwordCompetitionPointInfo.BelongChapterInfo.ID;
-			int num = ((!m_dcBase._0024YiE(iD, _1)) ? configDataSwordCompetitionPointInfo.BattleInfo.FirstEnergySuccess : configDataSwordCompetitionPointInfo.BattleInfo.EnergySuccess);
-			if (!m_compBasicBase._0024ZiD(num))
+			int p3 = ((!m_dcBase._0024pJE(iD, p1)) ? configDataSwordCompetitionPointInfo.BattleInfo.FirstEnergySuccess : configDataSwordCompetitionPointInfo.BattleInfo.EnergySuccess);
+			if (!m_compBasicBase._0024BJD(p3))
 			{
-				_1 = 2005;
+				p2 = 2005;
 				return false;
 			}
 		}
-		if (m_compBagBase._0024RhD())
+		if (m_compBagBase._0024TiD())
 		{
-			_1 = 3001;
+			p2 = 3001;
 			return false;
 		}
-		if (m_compPeakArenaBase != null && m_compPeakArenaBase._0024aae())
+		if (m_compPeakArenaBase != null && m_compPeakArenaBase._0024cbe())
 		{
-			_1 = 8946;
+			p2 = 8946;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024PBe(int _1, out int _1)
+	public bool _0024RCe(int p1, out int p2)
 	{
-		ConfigDataSwordCompetitionPointInfo configDataSwordCompetitionPointInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(_1);
+		ConfigDataSwordCompetitionPointInfo configDataSwordCompetitionPointInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(p1);
 		if (configDataSwordCompetitionPointInfo == null)
 		{
-			_1 = 12400;
+			p2 = 12400;
 			return false;
 		}
 		if (configDataSwordCompetitionPointInfo.BelongChapterInfo == null)
 		{
-			_1 = 12401;
+			p2 = 12401;
 			return false;
 		}
-		if (!_0024wjc(configDataSwordCompetitionPointInfo.BelongChapterInfo, out _1))
+		if (!_0024kkc(configDataSwordCompetitionPointInfo.BelongChapterInfo, out p2))
 		{
 			return false;
 		}
 		int iD = configDataSwordCompetitionPointInfo.BelongChapterInfo.ID;
-		if (configDataSwordCompetitionPointInfo.PrePointId != 0 && !m_dcBase._0024YiE(iD, configDataSwordCompetitionPointInfo.PrePointId))
+		if (configDataSwordCompetitionPointInfo.PrePointId != 0 && !m_dcBase._0024pJE(iD, configDataSwordCompetitionPointInfo.PrePointId))
 		{
-			_1 = 12403;
+			p2 = 12403;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024qBe(int _1, out int _1)
+	public bool _0024sCe(int p1, out int p2)
 	{
-		ConfigDataSwordCompetitionChapterInfo configDataSwordCompetitionChapterInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionChapterInfo(_1);
+		ConfigDataSwordCompetitionChapterInfo configDataSwordCompetitionChapterInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionChapterInfo(p1);
 		if (configDataSwordCompetitionChapterInfo == null)
 		{
-			_1 = 12401;
+			p2 = 12401;
 			return false;
 		}
-		return _0024wjc(configDataSwordCompetitionChapterInfo, out _1);
+		return _0024kkc(configDataSwordCompetitionChapterInfo, out p2);
 	}
 
-	public bool _0024QBe(int _1)
+	public bool _0024SCe(int p1)
 	{
-		ConfigDataSwordCompetitionPointInfo configDataSwordCompetitionPointInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(_1);
+		ConfigDataSwordCompetitionPointInfo configDataSwordCompetitionPointInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(p1);
 		if (configDataSwordCompetitionPointInfo == null || configDataSwordCompetitionPointInfo.BelongChapterInfo == null)
 		{
 			return false;
 		}
 		int iD = configDataSwordCompetitionPointInfo.BelongChapterInfo.ID;
-		return m_dcBase._0024YiE(iD, _1);
+		return m_dcBase._0024pJE(iD, p1);
 	}
 
-	public void _0024oNe(int _1)
+	public void _0024dpe(int p1)
 	{
-		ConfigDataSwordCompetitionPointInfo configDataSwordCompetitionPointInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(_1);
+		ConfigDataSwordCompetitionPointInfo configDataSwordCompetitionPointInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(p1);
 		if (configDataSwordCompetitionPointInfo != null && configDataSwordCompetitionPointInfo.BelongChapterInfo != null)
 		{
 			int iD = configDataSwordCompetitionPointInfo.BelongChapterInfo.ID;
-			m_dcBase._0024ziE(iD, _1);
+			m_dcBase._0024PJE(iD, p1);
 		}
 	}
 
-	protected bool _0024wjc(ConfigDataSwordCompetitionChapterInfo _1, out int _1)
+	protected bool _0024kkc(ConfigDataSwordCompetitionChapterInfo p1, out int p2)
 	{
-		if (!_1.IsOpened)
+		if (!p1.IsOpened)
 		{
-			_1 = 12402;
+			p2 = 12402;
 			return false;
 		}
-		return _0024Xpb._0024aPD(_1.UnlockConditions, out _1);
+		return _0024vPb._0024cQD(p1.UnlockConditions, out p2);
 	}
 
-	public bool _0024rBe(int _1, List<BagItem> _1, out int _1)
+	public bool _0024tCe(int p1, List<BagItem> p2, out int p3)
 	{
-		if (!_0024pBe(_1, out _1))
+		if (!_0024rCe(p1, out p3))
 		{
 			return false;
 		}
-		ConfigDataSwordCompetitionPointInfo configDataSwordCompetitionPointInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(_1);
+		ConfigDataSwordCompetitionPointInfo configDataSwordCompetitionPointInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(p1);
 		switch (configDataSwordCompetitionPointInfo.SwordCompetitionType)
 		{
 		case SwordCompetitionType.SwordCompetitionType_Dialog:
-			if (!_0024QBe(_1))
+			if (!_0024SCe(p1))
 			{
-				_0024oNe(_1);
-				GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.SwordCompetitionPointCompleted, _1);
-				m_compPipeBase._0024QsD(gameEventDefault);
-				if (_1 != null && configDataSwordCompetitionPointInfo.DialogPointRewardDropId > 0 && !_0024ONe(configDataSwordCompetitionPointInfo.DialogPointRewardDropId, GameFunctionType.GameFunctionType_YiJianLu, _1, out _1))
+				_0024dpe(p1);
+				GameEventDefault p4 = new GameEventDefault(GameEventIdDefine.SwordCompetitionPointCompleted, p1);
+				m_compPipeBase._0024StD(p4);
+				if (p2 != null && configDataSwordCompetitionPointInfo.DialogPointRewardDropId > 0 && !_0024Dpe(configDataSwordCompetitionPointInfo.DialogPointRewardDropId, GameFunctionType.GameFunctionType_YiJianLu, p2, out p3))
 				{
 					return false;
 				}
 			}
-			m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_YiJianLu, BattleControlType.BattleControlType_Mone, BattleResult.Win);
+			m_operateLog.OutputFightOperateLog(p1, BattleType.BattleType_YiJianLu, BattleControlType.BattleControlType_Mone, BattleResult.Win);
 			break;
 		case SwordCompetitionType.SwordCompetitionType_Battle:
-			m_compBattleBase._0024JJd(BattleType.BattleType_YiJianLu, _1, configDataSwordCompetitionPointInfo.BattleInfo.BattleSceneId, configDataSwordCompetitionPointInfo.SwordCompetitionBattleId);
-			m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_YiJianLu, BattleControlType.BattleControlType_Mone, BattleResult.Start);
+			m_compBattleBase._0024LKd(BattleType.BattleType_YiJianLu, p1, configDataSwordCompetitionPointInfo.BattleInfo.BattleSceneId, configDataSwordCompetitionPointInfo.SwordCompetitionBattleId);
+			m_operateLog.OutputFightOperateLog(p1, BattleType.BattleType_YiJianLu, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 			break;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	protected virtual bool _0024ONe(int _1, GameFunctionType _1, List<BagItem> _1, out int _1)
+	protected virtual bool _0024Dpe(int p1, GameFunctionType p2, List<BagItem> p3, out int p4)
 	{
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	public int _0024RBe()
+	public int _0024TCe()
 	{
-		return m_dcBase._0024aIE();
+		return m_dcBase._0024QJE();
 	}
 
-	public void _0024pNe(int _1, bool _1, List<int> _1, BattleRecord _1, BattleStatisticsInfo _1, List<int> _1)
+	public void _0024epe(int p1, bool p2, List<int> p3, BattleRecord p4, BattleStatisticsInfo p5, List<int> p6)
 	{
-		ConfigDataSwordCompetitionBattleInfo battleInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(_1).BattleInfo;
+		ConfigDataSwordCompetitionBattleInfo battleInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(p1).BattleInfo;
 		string text = battleInfo.ID.ToString();
-		if (_1)
+		if (p2)
 		{
-			if (_0024QBe(_1))
+			if (_0024SCe(p1))
 			{
 				if (battleInfo.EnergySuccess > 0)
 				{
-					m_compBasicBase._0024BjD(-battleInfo.EnergySuccess, GameFunctionType.GameFunctionType_YiJianLu, _1: true, text);
+					m_compBasicBase._0024DkD(-battleInfo.EnergySuccess, GameFunctionType.GameFunctionType_YiJianLu, p3: true, text);
 				}
 				if (battleInfo.PlayerExpReward > 0)
 				{
-					m_compBasicBase._0024bjD(battleInfo.PlayerExpReward, GameFunctionType.GameFunctionType_YiJianLu, text);
+					m_compBasicBase._0024dkD(battleInfo.PlayerExpReward, GameFunctionType.GameFunctionType_YiJianLu, text);
 				}
-				if (_1 != null && battleInfo.CharacterExpReward > 0)
+				if (p3 != null && battleInfo.CharacterExpReward > 0)
 				{
-					foreach (int item in _1)
+					foreach (int item in p3)
 					{
-						m_compCharBase._0024smD(item, battleInfo.CharacterExpReward, GameFunctionType.GameFunctionType_YiJianLu);
+						m_compCharBase._0024unD(item, battleInfo.CharacterExpReward, GameFunctionType.GameFunctionType_YiJianLu);
 					}
 				}
 			}
 			else
 			{
-				_0024oNe(_1);
-				m_compBasicBase._0024BjD(-battleInfo.FirstEnergySuccess, GameFunctionType.GameFunctionType_YiJianLu, _1: true, text);
-				m_compBasicBase._0024bjD(battleInfo.FirstPlayerExpReward, GameFunctionType.GameFunctionType_YiJianLu, text);
-				if (_1 != null)
+				_0024dpe(p1);
+				m_compBasicBase._0024DkD(-battleInfo.FirstEnergySuccess, GameFunctionType.GameFunctionType_YiJianLu, p3: true, text);
+				m_compBasicBase._0024dkD(battleInfo.FirstPlayerExpReward, GameFunctionType.GameFunctionType_YiJianLu, text);
+				if (p3 != null)
 				{
-					foreach (int item2 in _1)
+					foreach (int item2 in p3)
 					{
-						m_compCharBase._0024smD(item2, battleInfo.FirstCharacterExpReward, GameFunctionType.GameFunctionType_YiJianLu);
+						m_compCharBase._0024unD(item2, battleInfo.FirstCharacterExpReward, GameFunctionType.GameFunctionType_YiJianLu);
 					}
 				}
-				GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.SwordCompetitionPointCompleted, _1);
-				m_compPipeBase._0024QsD(gameEventDefault);
+				GameEventDefault p7 = new GameEventDefault(GameEventIdDefine.SwordCompetitionPointCompleted, p1);
+				m_compPipeBase._0024StD(p7);
 			}
-			if (_1 != null)
+			if (p4 != null)
 			{
-				m_compBattleBase._0024Ckd(BattleType.BattleType_YiJianLu, _1, _1);
+				m_compBattleBase._0024Eld(BattleType.BattleType_YiJianLu, p4, p5);
 			}
-			if (_1 != null && _1.Count > 0)
+			if (p6 != null && p6.Count > 0)
 			{
-				foreach (int item3 in _1)
+				foreach (int item3 in p6)
 				{
-					if (!m_compBattleBase._0024wJd(item3))
+					if (!m_compBattleBase._0024yKd(item3))
 					{
-						m_compBattleBase._0024WJd(item3);
+						m_compBattleBase._0024YKd(item3);
 					}
 				}
 			}
 		}
 		else if (battleInfo.EnergyFail > 0)
 		{
-			m_compBasicBase._0024BjD(-battleInfo.EnergyFail, GameFunctionType.GameFunctionType_YiJianLu, _1: true, text);
+			m_compBasicBase._0024DkD(-battleInfo.EnergyFail, GameFunctionType.GameFunctionType_YiJianLu, p3: true, text);
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_YiJianLu, _1.m_controlTypes.get_Item(0), _1 ? BattleResult.Win : BattleResult.Fail, _1, _1);
+			m_operateLog.OutputFightOperateLog(p1, BattleType.BattleType_YiJianLu, p4.m_controlTypes.get_Item(0), p2 ? BattleResult.Win : BattleResult.Fail, p4, p5);
 		}
-		m_compBattleBase._0024pJd();
+		m_compBattleBase._0024rKd();
 	}
 
-	public int _0024PNe()
+	public int _0024Epe()
 	{
-		return m_dcBase._0024AIE().Count((SwordCompetitionChapterInfo swordCompetitionChapterInfo) => swordCompetitionChapterInfo._0024rmb());
+		return m_dcBase._0024rJE().Count((SwordCompetitionChapterInfo p1) => p1._0024xMb());
 	}
 
-	private IEnumerable<BattleType> _0024qNe()
+	private IEnumerable<BattleType> _0024fpe()
 	{
 		return new List<BattleType> { BattleType.BattleType_YiJianLu };
 	}
 
-	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Pkd()
+	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Rld()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $qNe
-		return this._0024qNe();
+		//ILSpy generated this explicit interface implementation from .override directive in $fpe
+		return this._0024fpe();
 	}
 
-	private bool _0024QNe(BattleType _1, out int _1)
+	private bool _0024Fpe(BattleType p1, out int p2)
 	{
-		if (_1 == BattleType.BattleType_YiJianLu)
+		if (p1 == BattleType.BattleType_YiJianLu)
 		{
-			int num = m_compBattleBase._0024IJd(1);
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(num);
+			int p3 = m_compBattleBase._0024KKd(1);
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p3);
 			if (configDataBattleSceneInfo != null && !configDataBattleSceneInfo.IsSkipInit)
 			{
-				_1 = 0;
+				p2 = 0;
 				return true;
 			}
 		}
-		_1 = 4181;
+		p2 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024sld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $QNe
-		return this._0024QNe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Fpe
+		return this._0024Fpe(p1, out p2);
 	}
 
-	private IEnumerable<int> _0024rNe(BattleType _1)
+	private IEnumerable<int> _0024gpe(BattleType p1)
 	{
 		return null;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Sld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $rNe
-		return this._0024rNe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $gpe
+		return this._0024gpe(p1);
 	}
 
-	private BattleBase _0024RNe(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024Gpe(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		return new Battle4SinglePlayer(_1);
+		return new Battle4SinglePlayer(p2);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024tld(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $RNe
-		return this._0024RNe(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Gpe
+		return this._0024Gpe(p1, p2);
 	}
 
-	private void _0024sNe(BattleType _1)
+	private void _0024hpe(BattleType p1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Tld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $sNe
-		this._0024sNe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $hpe
+		this._0024hpe(p1);
 	}
 
-	private void _0024SNe(BattleType _1, out int _1)
+	private void _0024Hpe(BattleType p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024uld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $SNe
-		this._0024SNe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Hpe
+		this._0024Hpe(p1, out p2);
 	}
 
-	private BattleCamp _0024tNe(BattleType _1)
+	private BattleCamp _0024ipe(BattleType p1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Uld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $tNe
-		return this._0024tNe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ipe
+		return this._0024ipe(p1);
 	}
 
-	private bool _0024TNe(BattleType _1)
-	{
-		return false;
-	}
-
-	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $TNe
-		return this._0024TNe(_1);
-	}
-
-	private bool _0024uNe(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		throw new NotImplementedException();
-	}
-
-	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $uNe
-		return this._0024uNe(_1, _1, out _1);
-	}
-
-	public bool _0024wjd(BattleType _1)
+	private bool _0024Ipe(BattleType p1)
 	{
 		return false;
 	}
 
-	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	bool ICustomizedProviderForBattle._0024vld(BattleType p1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $Ipe
+		return this._0024Ipe(p1);
+	}
+
+	private bool _0024jpe(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024UNe(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	bool ICustomizedProviderForBattle._0024Vld(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $jpe
+		return this._0024jpe(p1, p2, out p3);
+	}
+
+	public bool _0024ykd(BattleType p1)
+	{
+		return false;
+	}
+
+	public bool _0024Ykd(BattleType p1, int p2, out int p3)
+	{
+		throw new NotImplementedException();
+	}
+
+	private void _0024Jpe(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024wld(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $UNe
-		this._0024UNe(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Jpe
+		this._0024Jpe(p1, ref p2, ref p3, ref p4, ref p5);
 	}
 
-	private void _0024vNe(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
-	{
-	}
-
-	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $vNe
-		this._0024vNe(_1, ref _1, ref _1, _1);
-	}
-
-	private void _0024VNe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	private void _0024kpe(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	void ICustomizedProviderForBattle._0024Wld(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $VNe
-		this._0024VNe(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $kpe
+		this._0024kpe(p1, ref p2, ref p3, p4);
 	}
 
-	private void _0024wNe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024Kpe(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $wNe
-		this._0024wNe(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Kpe
+		this._0024Kpe(p1, p2, ref p3, ref p4);
 	}
 
-	private IEnumerable<int> _0024WNe(BattleType _1)
+	private void _0024lpe(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
+	{
+	}
+
+	void ICustomizedProviderForBattle._0024Xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $lpe
+		this._0024lpe(p1, p2, ref p3, ref p4);
+	}
+
+	private IEnumerable<int> _0024Lpe(BattleType p1)
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024yld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $WNe
-		return this._0024WNe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Lpe
+		return this._0024Lpe(p1);
 	}
 }

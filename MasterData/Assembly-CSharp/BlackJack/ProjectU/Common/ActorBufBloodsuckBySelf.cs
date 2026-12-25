@@ -9,82 +9,82 @@ public class ActorBufBloodsuckBySelf : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	public ActorBufBloodsuckBySelf(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufBloodsuckBySelf(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override bool _0024rkC()
+	public override bool _0024OlC()
 	{
-		if (m_owner._0024kgC().ActiveSkillAttackInfo == null)
+		if (m_owner._0024ghC().ActiveSkillAttackInfo == null)
 		{
 			return false;
 		}
-		return base._0024rkC();
+		return base._0024OlC();
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		FightCtx fightCtx = m_owner._0024kgC();
+		FightCtx fightCtx = m_owner._0024ghC();
 		if (fightCtx.ActiveSkillAttackInfo == null)
 		{
 			return;
 		}
 		int num = 0;
-		foreach (AttackEffectInfo item in fightCtx.ActiveSkillAttackInfo._0024wyA())
+		foreach (AttackEffectInfo item in fightCtx.ActiveSkillAttackInfo._0024qYA())
 		{
 			if (item.m_damageInfo != null)
 			{
 				num += item.m_damageInfo.AllDamageOverFlow;
 			}
 		}
-		foreach (BattleActorBase item2 in _0024JkC())
+		foreach (BattleActorBase item2 in _0024hlC())
 		{
-			Fix64 fix = item2._0024qFC(PropertiesId.PropertiesId_HealAdd_F);
-			Fix64 fix2 = item2._0024qFC(PropertiesId.PropertiesId_BeHealSub_F);
-			int num2 = (int)(long)Formula._0024WF((Fix64)num, (Fix64)_0024eL(), fix, fix2);
+			Fix64 p = item2._0024LGC(PropertiesId.PropertiesId_HealAdd_F);
+			Fix64 p2 = item2._0024LGC(PropertiesId.PropertiesId_BeHealSub_F);
+			int num2 = (int)(long)Formula._0024WF((Fix64)num, (Fix64)_0024eL(), p, p2);
 			HealInfo healInfo = new HealInfo();
 			healInfo.m_showHeal = num2;
 			healInfo.m_heal = num2;
 			healInfo.m_isHealSelf = true;
 			healInfo.m_destActor = item2 as BattleActorChar;
 			healInfo.m_srcActor = m_owner;
-			item2._0024MGC(healInfo);
-			ActorSkillNormalAttackBase._0024ChA(healInfo, DeadType.DeadType_Normal);
+			item2._0024IHC(healInfo);
+			ActorSkillNormalAttackBase._0024rhA(healInfo, DeadType.DeadType_Normal);
 			if (healInfo.m_reverseHealInfo.Count > 0)
 			{
 				AttackInfo attackInfo = new AttackInfo();
 				attackInfo.m_srcActor = m_owner;
 				for (int i = 0; i < healInfo.m_reverseHealInfo.Count; i++)
 				{
-					attackInfo._0024VyA(item2, healInfo.m_reverseHealInfo.get_Item(i), null);
-					m_owner._0024kgC()._0024RyA(healInfo.m_reverseHealInfo.get_Item(i));
+					attackInfo._0024PYA(item2, healInfo.m_reverseHealInfo.get_Item(i), null);
+					m_owner._0024ghC()._0024LYA(healInfo.m_reverseHealInfo.get_Item(i));
 				}
-				m_owner._0024kgC()._0024OyA(attackInfo);
-				m_owner._0024kgC()._0024SyA(attackInfo);
+				m_owner._0024ghC()._0024IYA(attackInfo);
+				m_owner._0024ghC()._0024MYA(attackInfo);
 			}
 		}
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024CL(), _0024dL(), _0024DL());
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
 	private int _0024CL()

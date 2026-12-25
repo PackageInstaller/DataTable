@@ -156,18 +156,18 @@ public sealed class ConfigDataPrizeInfo : IMessage<ConfigDataPrizeInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPrizeInfo(ConfigDataPrizeInfo _1)
+	public ConfigDataPrizeInfo(ConfigDataPrizeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PrizePoolId_ = _1.PrizePoolId_;
-		PrizeItem_ = _1.PrizeItem_.Clone();
-		PrizeItemCout_ = _1.PrizeItemCout_;
-		IsGrandPrize_ = _1.IsGrandPrize_;
-		IsScendPrize_ = _1.IsScendPrize_;
-		AccSelectTimes_ = _1.AccSelectTimes_;
-		Weight_ = _1.Weight_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PrizePoolId_ = p1.PrizePoolId_;
+		PrizeItem_ = p1.PrizeItem_.Clone();
+		PrizeItemCout_ = p1.PrizeItemCout_;
+		IsGrandPrize_ = p1.IsGrandPrize_;
+		IsScendPrize_ = p1.IsScendPrize_;
+		AccSelectTimes_ = p1.AccSelectTimes_;
+		Weight_ = p1.Weight_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -177,55 +177,55 @@ public sealed class ConfigDataPrizeInfo : IMessage<ConfigDataPrizeInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPrizeInfo);
+		return Equals(p1 as ConfigDataPrizeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPrizeInfo _1)
+	public bool Equals(ConfigDataPrizeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PrizePoolId != _1.PrizePoolId)
+		if (PrizePoolId != p1.PrizePoolId)
 		{
 			return false;
 		}
-		if (!PrizeItem_.Equals(_1.PrizeItem_))
+		if (!PrizeItem_.Equals(p1.PrizeItem_))
 		{
 			return false;
 		}
-		if (PrizeItemCout != _1.PrizeItemCout)
+		if (PrizeItemCout != p1.PrizeItemCout)
 		{
 			return false;
 		}
-		if (IsGrandPrize != _1.IsGrandPrize)
+		if (IsGrandPrize != p1.IsGrandPrize)
 		{
 			return false;
 		}
-		if (IsScendPrize != _1.IsScendPrize)
+		if (IsScendPrize != p1.IsScendPrize)
 		{
 			return false;
 		}
-		if (AccSelectTimes != _1.AccSelectTimes)
+		if (AccSelectTimes != p1.AccSelectTimes)
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -275,47 +275,47 @@ public sealed class ConfigDataPrizeInfo : IMessage<ConfigDataPrizeInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PrizePoolId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PrizePoolId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PrizePoolId);
 		}
-		PrizeItem_.WriteTo(_1, _repeated_PrizeItem_codec);
+		PrizeItem_.WriteTo(p1, _repeated_PrizeItem_codec);
 		if (PrizeItemCout != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PrizeItemCout);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PrizeItemCout);
 		}
 		if (IsGrandPrize)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsGrandPrize);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsGrandPrize);
 		}
 		if (IsScendPrize)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsScendPrize);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsScendPrize);
 		}
 		if (AccSelectTimes != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(AccSelectTimes);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(AccSelectTimes);
 		}
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(Weight);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -360,24 +360,24 @@ public sealed class ConfigDataPrizeInfo : IMessage<ConfigDataPrizeInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPrizeInfo _1)
+	public void MergeFrom(ConfigDataPrizeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.PrizePoolId != 0)
+		if (p1.PrizePoolId != 0)
 		{
-			PrizePoolId = _1.PrizePoolId;
+			PrizePoolId = p1.PrizePoolId;
 		}
 		if (PrizeItem_ == CommonFields.DefaultItemInfos)
 		{
 			PrizeItem_ = CommonFields.TempItemInfos;
-			PrizeItem_.Add(_1.PrizeItem_);
+			PrizeItem_.Add(p1.PrizeItem_);
 			if (PrizeItem_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -389,53 +389,53 @@ public sealed class ConfigDataPrizeInfo : IMessage<ConfigDataPrizeInfo>, IMessag
 		}
 		else
 		{
-			PrizeItem_.Add(_1.PrizeItem_);
+			PrizeItem_.Add(p1.PrizeItem_);
 		}
-		if (_1.PrizeItemCout != 0)
+		if (p1.PrizeItemCout != 0)
 		{
-			PrizeItemCout = _1.PrizeItemCout;
+			PrizeItemCout = p1.PrizeItemCout;
 		}
-		if (_1.IsGrandPrize)
+		if (p1.IsGrandPrize)
 		{
-			IsGrandPrize = _1.IsGrandPrize;
+			IsGrandPrize = p1.IsGrandPrize;
 		}
-		if (_1.IsScendPrize)
+		if (p1.IsScendPrize)
 		{
-			IsScendPrize = _1.IsScendPrize;
+			IsScendPrize = p1.IsScendPrize;
 		}
-		if (_1.AccSelectTimes != 0)
+		if (p1.AccSelectTimes != 0)
 		{
-			AccSelectTimes = _1.AccSelectTimes;
+			AccSelectTimes = p1.AccSelectTimes;
 		}
-		if (_1.Weight != 0)
+		if (p1.Weight != 0)
 		{
-			Weight = _1.Weight;
+			Weight = p1.Weight;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PrizePoolId = _1.ReadInt32();
+				PrizePoolId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (PrizeItem_ == CommonFields.DefaultItemInfos)
 				{
 					PrizeItem_ = CommonFields.TempItemInfos;
-					PrizeItem_.AddEntriesFrom(_1, _repeated_PrizeItem_codec);
+					PrizeItem_.AddEntriesFrom(p1, _repeated_PrizeItem_codec);
 					if (PrizeItem_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -447,23 +447,23 @@ public sealed class ConfigDataPrizeInfo : IMessage<ConfigDataPrizeInfo>, IMessag
 				}
 				else
 				{
-					PrizeItem_.AddEntriesFrom(_1, _repeated_PrizeItem_codec);
+					PrizeItem_.AddEntriesFrom(p1, _repeated_PrizeItem_codec);
 				}
 				break;
 			case 40u:
-				PrizeItemCout = _1.ReadInt32();
+				PrizeItemCout = p1.ReadInt32();
 				break;
 			case 48u:
-				IsGrandPrize = _1.ReadBool();
+				IsGrandPrize = p1.ReadBool();
 				break;
 			case 56u:
-				IsScendPrize = _1.ReadBool();
+				IsScendPrize = p1.ReadBool();
 				break;
 			case 64u:
-				AccSelectTimes = _1.ReadInt32();
+				AccSelectTimes = p1.ReadInt32();
 				break;
 			case 72u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			}
 		}

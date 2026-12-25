@@ -42,49 +42,49 @@ public class DramaSequenceAnimationWrap : MonoBehaviour
 
 		public SerializeDictionary m_dramaParamsDict;
 
-		public void GetCtx(ref Dictionary<string, object> _1)
+		public void GetCtx(ref Dictionary<string, object> p1)
 		{
 			foreach (KeyValuePair<string, SerializeType> item in m_dramaParamsDict)
 			{
 				switch (item.Value.m_type)
 				{
 				case "INT":
-					_1.Add(item.Key, item.Value.m_intValue);
+					p1.Add(item.Key, item.Value.m_intValue);
 					break;
 				case "LONG":
-					_1.Add(item.Key, item.Value.m_longValue);
+					p1.Add(item.Key, item.Value.m_longValue);
 					break;
 				case "FLOAT":
-					_1.Add(item.Key, item.Value.m_floatValue);
+					p1.Add(item.Key, item.Value.m_floatValue);
 					break;
 				case "DOUBLE":
-					_1.Add(item.Key, item.Value.m_doubleValue);
+					p1.Add(item.Key, item.Value.m_doubleValue);
 					break;
 				case "BOOL":
-					_1.Add(item.Key, item.Value.m_boolValue);
+					p1.Add(item.Key, item.Value.m_boolValue);
 					break;
 				case "STRING":
-					_1.Add(item.Key, item.Value.m_stringValue);
+					p1.Add(item.Key, item.Value.m_stringValue);
 					break;
 				case "VECTOR3":
-					_1.Add(item.Key, item.Value.m_vector3Value);
+					p1.Add(item.Key, item.Value.m_vector3Value);
 					break;
 				case "COLOR":
-					_1.Add(item.Key, item.Value.m_colorValue);
+					p1.Add(item.Key, item.Value.m_colorValue);
 					break;
 				case "GAMEOBJECT":
-					_1.Add(item.Key, item.Value.m_objectReference);
+					p1.Add(item.Key, item.Value.m_objectReference);
 					break;
 				case "ENUM":
-					_1.Add(item.Key, item.Value.m_enumValueIndex);
+					p1.Add(item.Key, item.Value.m_enumValueIndex);
 					break;
 				}
 			}
 		}
 
-		public void GetCtx(DramaBase _1)
+		public void GetCtx(DramaBase p1)
 		{
-			if (_1 == null)
+			if (p1 == null)
 			{
 				return;
 			}
@@ -93,34 +93,34 @@ public class DramaSequenceAnimationWrap : MonoBehaviour
 				switch (item.Value.m_type)
 				{
 				case "INT":
-					_1.Set(item.Key, item.Value.m_intValue);
+					p1.Set(item.Key, item.Value.m_intValue);
 					break;
 				case "LONG":
-					_1.Set(item.Key, item.Value.m_longValue);
+					p1.Set(item.Key, item.Value.m_longValue);
 					break;
 				case "FLOAT":
-					_1.Set(item.Key, item.Value.m_floatValue);
+					p1.Set(item.Key, item.Value.m_floatValue);
 					break;
 				case "DOUBLE":
-					_1.Set(item.Key, item.Value.m_doubleValue);
+					p1.Set(item.Key, item.Value.m_doubleValue);
 					break;
 				case "BOOL":
-					_1.Set(item.Key, item.Value.m_boolValue);
+					p1.Set(item.Key, item.Value.m_boolValue);
 					break;
 				case "STRING":
-					_1.Set(item.Key, item.Value.m_stringValue);
+					p1.Set(item.Key, item.Value.m_stringValue);
 					break;
 				case "VECTOR3":
-					_1.Set(item.Key, item.Value.m_vector3Value);
+					p1.Set(item.Key, item.Value.m_vector3Value);
 					break;
 				case "COLOR":
-					_1.Set(item.Key, item.Value.m_colorValue);
+					p1.Set(item.Key, item.Value.m_colorValue);
 					break;
 				case "GAMEOBJECT":
-					_1.Set(item.Key, item.Value.m_objectReference);
+					p1.Set(item.Key, item.Value.m_objectReference);
 					break;
 				case "ENUM":
-					_1.Set(item.Key, item.Value.m_enumValueIndex);
+					p1.Set(item.Key, item.Value.m_enumValueIndex);
 					break;
 				}
 			}
@@ -182,24 +182,24 @@ public class DramaSequenceAnimationWrap : MonoBehaviour
 
 	public GameObject ActorRoot { get; set; }
 
-	public DramaTimeline Register(GameObject _1 = null)
+	public DramaTimeline Register(GameObject p1 = null)
 	{
 		DramaTimeline dramaTimeline = MonoSingleton<DramaManager>.Instance.CreateDramaTimeline();
-		ActorRoot = _1;
+		ActorRoot = p1;
 		CreateDramaListFromParamInfo(dramaTimeline);
 		return dramaTimeline;
 	}
 
-	public DramaTimeline Register(SceneActorBase _1)
+	public DramaTimeline Register(SceneActorBase p1)
 	{
 		DramaTimelineActor dramaTimelineActor = MonoSingleton<DramaManager>.Instance.CreateDramaTimelineActor();
-		dramaTimelineActor.sceneActor = _1;
-		ActorRoot = ((_1 != null) ? _1.gameObject : null);
+		dramaTimelineActor.sceneActor = p1;
+		ActorRoot = ((p1 != null) ? p1.gameObject : null);
 		CreateDramaListFromParamInfo(dramaTimelineActor);
 		return dramaTimelineActor;
 	}
 
-	public void CreateDramaListFromParamInfo(DramaTimeline _1)
+	public void CreateDramaListFromParamInfo(DramaTimeline p1)
 	{
 		foreach (DramaPramaInfo dramaPramaInfo in m_dramaPramaInfos)
 		{
@@ -215,18 +215,18 @@ public class DramaSequenceAnimationWrap : MonoBehaviour
 			DramaBase dramaBase2 = ParseDramaParamInfo(dramaSequence, dramaPramaInfo, num);
 			dramaBase2.miStartFrame = num;
 			dramaSequence.AppendDrama(dramaBase2);
-			_1.AddDramaSequence(dramaSequence);
+			p1.AddDramaSequence(dramaSequence);
 		}
 	}
 
-	public List<DramaParam> GetDramaParamInfos(DramaBase.E_DramaType _1)
+	public List<DramaParam> GetDramaParamInfos(DramaBase.E_DramaType p1)
 	{
 		List<DramaParam> list = new List<DramaParam>();
 		foreach (DramaPramaInfo dramaPramaInfo in m_dramaPramaInfos)
 		{
 			foreach (DramaParam dramaParam in dramaPramaInfo.m_dramaParams)
 			{
-				if (dramaParam.m_dramaType == _1)
+				if (dramaParam.m_dramaType == p1)
 				{
 					list.Add(dramaParam);
 				}
@@ -235,22 +235,22 @@ public class DramaSequenceAnimationWrap : MonoBehaviour
 		return list;
 	}
 
-	protected DramaBase ParseDramaParamInfo(DramaSequence _1, DramaPramaInfo _1, float _1 = 0f)
+	protected DramaBase ParseDramaParamInfo(DramaSequence p1, DramaPramaInfo p2, float p3 = 0f)
 	{
 		List<DramaBase> list = new List<DramaBase>();
-		if (_1.m_runtimeType == DramaExcuteType.Parallel)
+		if (p2.m_runtimeType == DramaExcuteType.Parallel)
 		{
 			DramaParallel dramaParallel = (DramaParallel)DramaBase.CreateDrama(DramaBase.E_DramaType.E_DramaParallel);
-			foreach (DramaParam dramaParam in _1.m_dramaParams)
+			foreach (DramaParam dramaParam in p2.m_dramaParams)
 			{
-				DramaBase dramaBase = _1.CreateDramaFromParamContext(dramaParam, ActorRoot);
+				DramaBase dramaBase = p1.CreateDramaFromParamContext(dramaParam, ActorRoot);
 				if (dramaBase != null)
 				{
-					dramaBase.miStartFrame = _1;
+					dramaBase.miStartFrame = p3;
 					if (dramaParam.m_dramaType == DramaBase.E_DramaType.E_DramaParallel)
 					{
-						DramaPramaInfo dramaPramaInfo = FindDramaParamInfo(((DramaParallel)dramaBase).DramaParamListId);
-						dramaBase = ParseDramaParamInfo(_1, dramaPramaInfo, _1);
+						DramaPramaInfo p4 = FindDramaParamInfo(((DramaParallel)dramaBase).DramaParamListId);
+						dramaBase = ParseDramaParamInfo(p1, p4, p3);
 						dramaBase.ParseData();
 					}
 					list.Add(dramaBase);
@@ -260,15 +260,15 @@ public class DramaSequenceAnimationWrap : MonoBehaviour
 			return dramaParallel;
 		}
 		DramaChain dramaChain = (DramaChain)DramaBase.CreateDrama(DramaBase.E_DramaType.E_DramaChain);
-		foreach (DramaParam dramaParam2 in _1.m_dramaParams)
+		foreach (DramaParam dramaParam2 in p2.m_dramaParams)
 		{
-			DramaBase dramaBase2 = _1.CreateDramaFromParamContext(dramaParam2, ActorRoot);
+			DramaBase dramaBase2 = p1.CreateDramaFromParamContext(dramaParam2, ActorRoot);
 			if (dramaBase2 != null)
 			{
 				if (dramaParam2.m_dramaType == DramaBase.E_DramaType.E_DramaParallel)
 				{
-					DramaPramaInfo dramaPramaInfo2 = FindDramaParamInfo(((DramaParallel)dramaBase2).DramaParamListId);
-					dramaBase2 = ParseDramaParamInfo(_1, dramaPramaInfo2);
+					DramaPramaInfo p5 = FindDramaParamInfo(((DramaParallel)dramaBase2).DramaParamListId);
+					dramaBase2 = ParseDramaParamInfo(p1, p5);
 					dramaBase2.ParseData();
 				}
 				list.Add(dramaBase2);
@@ -278,11 +278,11 @@ public class DramaSequenceAnimationWrap : MonoBehaviour
 		return dramaChain;
 	}
 
-	protected DramaPramaInfo FindDramaParamInfo(int _1)
+	protected DramaPramaInfo FindDramaParamInfo(int p1)
 	{
 		foreach (DramaPramaInfo dramaPramaInfo in m_dramaPramaInfos)
 		{
-			if (dramaPramaInfo.m_id == _1)
+			if (dramaPramaInfo.m_id == p1)
 			{
 				return dramaPramaInfo;
 			}

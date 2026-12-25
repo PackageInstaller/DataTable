@@ -168,7 +168,7 @@ public sealed class ConfigDataTaiWuXiShuaiMasterNodeInfo : IMessage<ConfigDataTa
 		}
 	}
 
-	public string MasterName => ConfigDataUtils._0024MGb(MasterStrKey);
+	public string MasterName => ConfigDataUtils._0024Shb(MasterStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTaiWuXiShuaiMasterNodeInfo()
@@ -176,19 +176,19 @@ public sealed class ConfigDataTaiWuXiShuaiMasterNodeInfo : IMessage<ConfigDataTa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuXiShuaiMasterNodeInfo(ConfigDataTaiWuXiShuaiMasterNodeInfo _1)
+	public ConfigDataTaiWuXiShuaiMasterNodeInfo(ConfigDataTaiWuXiShuaiMasterNodeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FirstRewardDropId_ = _1.FirstRewardDropId_;
-		BattleCrickets_ = _1.BattleCrickets_.Clone();
-		ConstId_ = _1.ConstId_;
-		MasterPortrait_ = _1.MasterPortrait_;
-		DisplayCricketIndex_ = _1.DisplayCricketIndex_;
-		CharSpine_ = _1.CharSpine_;
-		Dialog_ = _1.Dialog_;
-		MasterStrKey_ = _1.MasterStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FirstRewardDropId_ = p1.FirstRewardDropId_;
+		BattleCrickets_ = p1.BattleCrickets_.Clone();
+		ConstId_ = p1.ConstId_;
+		MasterPortrait_ = p1.MasterPortrait_;
+		DisplayCricketIndex_ = p1.DisplayCricketIndex_;
+		CharSpine_ = p1.CharSpine_;
+		Dialog_ = p1.Dialog_;
+		MasterStrKey_ = p1.MasterStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -198,59 +198,59 @@ public sealed class ConfigDataTaiWuXiShuaiMasterNodeInfo : IMessage<ConfigDataTa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuXiShuaiMasterNodeInfo);
+		return Equals(p1 as ConfigDataTaiWuXiShuaiMasterNodeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuXiShuaiMasterNodeInfo _1)
+	public bool Equals(ConfigDataTaiWuXiShuaiMasterNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FirstRewardDropId != _1.FirstRewardDropId)
+		if (FirstRewardDropId != p1.FirstRewardDropId)
 		{
 			return false;
 		}
-		if (!BattleCrickets_.Equals(_1.BattleCrickets_))
+		if (!BattleCrickets_.Equals(p1.BattleCrickets_))
 		{
 			return false;
 		}
-		if (ConstId != _1.ConstId)
+		if (ConstId != p1.ConstId)
 		{
 			return false;
 		}
-		if (MasterPortrait != _1.MasterPortrait)
+		if (MasterPortrait != p1.MasterPortrait)
 		{
 			return false;
 		}
-		if (DisplayCricketIndex != _1.DisplayCricketIndex)
+		if (DisplayCricketIndex != p1.DisplayCricketIndex)
 		{
 			return false;
 		}
-		if (CharSpine != _1.CharSpine)
+		if (CharSpine != p1.CharSpine)
 		{
 			return false;
 		}
-		if (Dialog != _1.Dialog)
+		if (Dialog != p1.Dialog)
 		{
 			return false;
 		}
-		if (MasterStrKey != _1.MasterStrKey)
+		if (MasterStrKey != p1.MasterStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -304,52 +304,52 @@ public sealed class ConfigDataTaiWuXiShuaiMasterNodeInfo : IMessage<ConfigDataTa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FirstRewardDropId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FirstRewardDropId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FirstRewardDropId);
 		}
-		BattleCrickets_.WriteTo(_1, _repeated_BattleCrickets_codec);
+		BattleCrickets_.WriteTo(p1, _repeated_BattleCrickets_codec);
 		if (ConstId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ConstId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ConstId);
 		}
 		if (MasterPortrait.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(MasterPortrait);
+			p1.WriteRawTag(50);
+			p1.WriteString(MasterPortrait);
 		}
 		if (DisplayCricketIndex != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(DisplayCricketIndex);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(DisplayCricketIndex);
 		}
 		if (CharSpine != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CharSpine);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CharSpine);
 		}
 		if (Dialog != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(Dialog);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(Dialog);
 		}
 		if (MasterStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(MasterStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(MasterStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -398,24 +398,24 @@ public sealed class ConfigDataTaiWuXiShuaiMasterNodeInfo : IMessage<ConfigDataTa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuXiShuaiMasterNodeInfo _1)
+	public void MergeFrom(ConfigDataTaiWuXiShuaiMasterNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.FirstRewardDropId != 0)
+		if (p1.FirstRewardDropId != 0)
 		{
-			FirstRewardDropId = _1.FirstRewardDropId;
+			FirstRewardDropId = p1.FirstRewardDropId;
 		}
 		if (BattleCrickets_ == CommonFields.DefaultTaiWuXSBattleCricketInfos)
 		{
 			BattleCrickets_ = CommonFields.TempTaiWuXSBattleCricketInfos;
-			BattleCrickets_.Add(_1.BattleCrickets_);
+			BattleCrickets_.Add(p1.BattleCrickets_);
 			if (BattleCrickets_.Count != 0)
 			{
 				CommonFields.TempTaiWuXSBattleCricketInfos = new RepeatedField<TaiWuXSBattleCricketInfo>();
@@ -427,57 +427,57 @@ public sealed class ConfigDataTaiWuXiShuaiMasterNodeInfo : IMessage<ConfigDataTa
 		}
 		else
 		{
-			BattleCrickets_.Add(_1.BattleCrickets_);
+			BattleCrickets_.Add(p1.BattleCrickets_);
 		}
-		if (_1.ConstId != 0)
+		if (p1.ConstId != 0)
 		{
-			ConstId = _1.ConstId;
+			ConstId = p1.ConstId;
 		}
-		if (_1.MasterPortrait.Length != 0)
+		if (p1.MasterPortrait.Length != 0)
 		{
-			MasterPortrait = _1.MasterPortrait;
+			MasterPortrait = p1.MasterPortrait;
 		}
-		if (_1.DisplayCricketIndex != 0)
+		if (p1.DisplayCricketIndex != 0)
 		{
-			DisplayCricketIndex = _1.DisplayCricketIndex;
+			DisplayCricketIndex = p1.DisplayCricketIndex;
 		}
-		if (_1.CharSpine != 0)
+		if (p1.CharSpine != 0)
 		{
-			CharSpine = _1.CharSpine;
+			CharSpine = p1.CharSpine;
 		}
-		if (_1.Dialog != 0)
+		if (p1.Dialog != 0)
 		{
-			Dialog = _1.Dialog;
+			Dialog = p1.Dialog;
 		}
-		if (_1.MasterStrKey.Length != 0)
+		if (p1.MasterStrKey.Length != 0)
 		{
-			MasterStrKey = _1.MasterStrKey;
+			MasterStrKey = p1.MasterStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FirstRewardDropId = _1.ReadInt32();
+				FirstRewardDropId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (BattleCrickets_ == CommonFields.DefaultTaiWuXSBattleCricketInfos)
 				{
 					BattleCrickets_ = CommonFields.TempTaiWuXSBattleCricketInfos;
-					BattleCrickets_.AddEntriesFrom(_1, _repeated_BattleCrickets_codec);
+					BattleCrickets_.AddEntriesFrom(p1, _repeated_BattleCrickets_codec);
 					if (BattleCrickets_.Count != 0)
 					{
 						CommonFields.TempTaiWuXSBattleCricketInfos = new RepeatedField<TaiWuXSBattleCricketInfo>();
@@ -489,26 +489,26 @@ public sealed class ConfigDataTaiWuXiShuaiMasterNodeInfo : IMessage<ConfigDataTa
 				}
 				else
 				{
-					BattleCrickets_.AddEntriesFrom(_1, _repeated_BattleCrickets_codec);
+					BattleCrickets_.AddEntriesFrom(p1, _repeated_BattleCrickets_codec);
 				}
 				break;
 			case 40u:
-				ConstId = _1.ReadInt32();
+				ConstId = p1.ReadInt32();
 				break;
 			case 50u:
-				MasterPortrait = string.Intern(_1.ReadString());
+				MasterPortrait = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				DisplayCricketIndex = _1.ReadInt32();
+				DisplayCricketIndex = p1.ReadInt32();
 				break;
 			case 64u:
-				CharSpine = _1.ReadInt32();
+				CharSpine = p1.ReadInt32();
 				break;
 			case 72u:
-				Dialog = _1.ReadInt32();
+				Dialog = p1.ReadInt32();
 				break;
 			case 82u:
-				MasterStrKey = string.Intern(_1.ReadString());
+				MasterStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

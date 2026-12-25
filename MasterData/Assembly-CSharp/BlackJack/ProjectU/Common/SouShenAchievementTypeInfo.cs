@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenAchievementTypeInfo
 {
 	[CompilerGenerated]
-	private SouShenAchieveType _0024MsA;
+	private SouShenAchieveType _0024FSA;
 
 	[CompilerGenerated]
-	private int _0024nsA;
+	private int _0024gSA;
 
 	[CompilerGenerated]
-	private bool _0024NsA;
+	private bool _0024GSA;
 
 	public SouShenAchieveType AchievementType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024MsA;
+			return _0024FSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MsA = value;
+			_0024FSA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class SouShenAchievementTypeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nsA;
+			return _0024gSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nsA = value;
+			_0024gSA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class SouShenAchievementTypeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NsA;
+			return _0024GSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NsA = value;
+			_0024GSA = value;
 		}
 	}
 }

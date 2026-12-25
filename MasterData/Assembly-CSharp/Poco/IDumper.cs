@@ -8,7 +8,7 @@ public interface IDumper
 
 	Dictionary<string, object> dumpHierarchy();
 
-	Dictionary<string, object> dumpHierarchy(bool _1);
+	Dictionary<string, object> dumpHierarchy(bool p1);
 
 	List<float> getPortSize();
 }

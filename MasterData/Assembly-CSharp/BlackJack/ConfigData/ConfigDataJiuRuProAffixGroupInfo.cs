@@ -66,13 +66,13 @@ public sealed class ConfigDataJiuRuProAffixGroupInfo : IMessage<ConfigDataJiuRuP
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataJiuRuProAffixGroupInfo(ConfigDataJiuRuProAffixGroupInfo _1)
+	public ConfigDataJiuRuProAffixGroupInfo(ConfigDataJiuRuProAffixGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		AffixIds_ = _1.AffixIds_.Clone();
-		LevelRange_ = _1.LevelRange_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		AffixIds_ = p1.AffixIds_.Clone();
+		LevelRange_ = p1.LevelRange_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -82,35 +82,35 @@ public sealed class ConfigDataJiuRuProAffixGroupInfo : IMessage<ConfigDataJiuRuP
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataJiuRuProAffixGroupInfo);
+		return Equals(p1 as ConfigDataJiuRuProAffixGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataJiuRuProAffixGroupInfo _1)
+	public bool Equals(ConfigDataJiuRuProAffixGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!AffixIds_.Equals(_1.AffixIds_))
+		if (!AffixIds_.Equals(p1.AffixIds_))
 		{
 			return false;
 		}
-		if (!LevelRange_.Equals(_1.LevelRange_))
+		if (!LevelRange_.Equals(p1.LevelRange_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -137,18 +137,18 @@ public sealed class ConfigDataJiuRuProAffixGroupInfo : IMessage<ConfigDataJiuRuP
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		AffixIds_.WriteTo(_1, _repeated_AffixIds_codec);
-		LevelRange_.WriteTo(_1, _repeated_LevelRange_codec);
+		AffixIds_.WriteTo(p1, _repeated_AffixIds_codec);
+		LevelRange_.WriteTo(p1, _repeated_LevelRange_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -170,20 +170,20 @@ public sealed class ConfigDataJiuRuProAffixGroupInfo : IMessage<ConfigDataJiuRuP
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataJiuRuProAffixGroupInfo _1)
+	public void MergeFrom(ConfigDataJiuRuProAffixGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (AffixIds_ == CommonFields.DefaultInts)
 		{
 			AffixIds_ = CommonFields.TempInts;
-			AffixIds_.Add(_1.AffixIds_);
+			AffixIds_.Add(p1.AffixIds_);
 			if (AffixIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -195,12 +195,12 @@ public sealed class ConfigDataJiuRuProAffixGroupInfo : IMessage<ConfigDataJiuRuP
 		}
 		else
 		{
-			AffixIds_.Add(_1.AffixIds_);
+			AffixIds_.Add(p1.AffixIds_);
 		}
 		if (LevelRange_ == CommonFields.DefaultInts)
 		{
 			LevelRange_ = CommonFields.TempInts;
-			LevelRange_.Add(_1.LevelRange_);
+			LevelRange_.Add(p1.LevelRange_);
 			if (LevelRange_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -212,31 +212,31 @@ public sealed class ConfigDataJiuRuProAffixGroupInfo : IMessage<ConfigDataJiuRuP
 		}
 		else
 		{
-			LevelRange_.Add(_1.LevelRange_);
+			LevelRange_.Add(p1.LevelRange_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (AffixIds_ == CommonFields.DefaultInts)
 				{
 					AffixIds_ = CommonFields.TempInts;
-					AffixIds_.AddEntriesFrom(_1, _repeated_AffixIds_codec);
+					AffixIds_.AddEntriesFrom(p1, _repeated_AffixIds_codec);
 					if (AffixIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -248,7 +248,7 @@ public sealed class ConfigDataJiuRuProAffixGroupInfo : IMessage<ConfigDataJiuRuP
 				}
 				else
 				{
-					AffixIds_.AddEntriesFrom(_1, _repeated_AffixIds_codec);
+					AffixIds_.AddEntriesFrom(p1, _repeated_AffixIds_codec);
 				}
 				break;
 			case 32u:
@@ -256,7 +256,7 @@ public sealed class ConfigDataJiuRuProAffixGroupInfo : IMessage<ConfigDataJiuRuP
 				if (LevelRange_ == CommonFields.DefaultInts)
 				{
 					LevelRange_ = CommonFields.TempInts;
-					LevelRange_.AddEntriesFrom(_1, _repeated_LevelRange_codec);
+					LevelRange_.AddEntriesFrom(p1, _repeated_LevelRange_codec);
 					if (LevelRange_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -268,7 +268,7 @@ public sealed class ConfigDataJiuRuProAffixGroupInfo : IMessage<ConfigDataJiuRuP
 				}
 				else
 				{
-					LevelRange_.AddEntriesFrom(_1, _repeated_LevelRange_codec);
+					LevelRange_.AddEntriesFrom(p1, _repeated_LevelRange_codec);
 				}
 				break;
 			}

@@ -37,11 +37,11 @@ public sealed class ChasmSubmitItemInfoNtf : IMessage<ChasmSubmitItemInfoNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ChasmSubmitItemInfoNtf(ChasmSubmitItemInfoNtf _1)
+	public ChasmSubmitItemInfoNtf(ChasmSubmitItemInfoNtf p1)
 		: this()
 	{
-		SubmitInfos_ = _1.SubmitInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SubmitInfos_ = p1.SubmitInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class ChasmSubmitItemInfoNtf : IMessage<ChasmSubmitItemInfoNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ChasmSubmitItemInfoNtf);
+		return Equals(p1 as ChasmSubmitItemInfoNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ChasmSubmitItemInfoNtf _1)
+	public bool Equals(ChasmSubmitItemInfoNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!SubmitInfos_.Equals(_1.SubmitInfos_))
+		if (!SubmitInfos_.Equals(p1.SubmitInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class ChasmSubmitItemInfoNtf : IMessage<ChasmSubmitItemInfoNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		SubmitInfos_.WriteTo(_1, _repeated_SubmitInfos_codec);
+		SubmitInfos_.WriteTo(p1, _repeated_SubmitInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class ChasmSubmitItemInfoNtf : IMessage<ChasmSubmitItemInfoNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ChasmSubmitItemInfoNtf _1)
+	public void MergeFrom(ChasmSubmitItemInfoNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			SubmitInfos_.Add(_1.SubmitInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			SubmitInfos_.Add(p1.SubmitInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				SubmitInfos_.AddEntriesFrom(_1, _repeated_SubmitInfos_codec);
+				SubmitInfos_.AddEntriesFrom(p1, _repeated_SubmitInfos_codec);
 			}
 		}
 	}

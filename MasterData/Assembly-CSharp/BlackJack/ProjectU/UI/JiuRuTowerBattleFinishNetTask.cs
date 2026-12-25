@@ -25,12 +25,12 @@ public class JiuRuTowerBattleFinishNetTask : NetWorkTaskBase
 
 	public int SubLevelId => m_subLevelId;
 
-	public JiuRuTowerBattleFinishNetTask(JiuruTowerType _1, int _1, int _1, BattleRecord _1)
+	public JiuRuTowerBattleFinishNetTask(JiuruTowerType p1, int p2, int p3, BattleRecord p4)
 	{
-		m_towerType = _1;
-		m_levelId = _1;
-		m_subLevelId = _1;
-		m_record = _1;
+		m_towerType = p1;
+		m_levelId = p2;
+		m_subLevelId = p3;
+		m_record = p4;
 	}
 
 	protected override bool StartNetWorking()
@@ -50,16 +50,16 @@ public class JiuRuTowerBattleFinishNetTask : NetWorkTaskBase
 		m_playerContext.EventOnJiuruTowerBattleFinishAck -= OnJiuRuTowerBattleFinishAck;
 	}
 
-	private void OnJiuRuTowerBattleFinishAck(int _1, JiuruTowerBattleFinishInterfaceInfo _1)
+	private void OnJiuRuTowerBattleFinishAck(int p1, JiuruTowerBattleFinishInterfaceInfo p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			m_completedRewards.AddRange(_1.CompletedRewards);
+			m_completedRewards.AddRange(p2.CompletedRewards);
 		}
 		OnTransactionComplete();
 	}

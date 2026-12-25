@@ -38,10 +38,10 @@ public class NetWorkTransactionTask : Task
 
 	public static event Action<Action> EventReLoginBySession;
 
-	public NetWorkTransactionTask(float _1 = 10f, bool _1 = true, bool _1 = false)
+	public NetWorkTransactionTask(float p1 = 10f, bool p2 = true, bool p3 = false)
 		: base(null)
 	{
-		m_timeout = _1;
+		m_timeout = p1;
 		DateTime now = DateTime.Now;
 		if ((double)m_timeout > 0.001)
 		{
@@ -54,9 +54,9 @@ public class NetWorkTransactionTask : Task
 				m_timeoutTime = now.AddSeconds(m_timeout);
 			}
 		}
-		m_blockedUI = _1;
+		m_blockedUI = p2;
 		m_showWaitingUITime = now.AddSeconds(m_delayTimeForUIWaiting);
-		m_autoRetry = _1;
+		m_autoRetry = p3;
 	}
 
 	public void SetAutoRetry()
@@ -64,13 +64,13 @@ public class NetWorkTransactionTask : Task
 		m_autoRetry = true;
 	}
 
-	protected override bool OnStart(object _1, Action<bool> _1)
+	protected override bool OnStart(object p1, Action<bool> p2)
 	{
 		Debug.Log($"{GetType().Name}::OnStart");
 		RegisterNetworkEvent();
 		if (m_blockedUI)
 		{
-			UIManager.Instance.GlobalUIInputEnable(GetType().Name, _1: false);
+			UIManager.Instance.GlobalUIInputEnable(GetType().Name, p2: false);
 		}
 		if (!StartNetWorking())
 		{
@@ -90,7 +90,7 @@ public class NetWorkTransactionTask : Task
 		}
 		if (m_blockedUI)
 		{
-			UIManager.Instance.GlobalUIInputEnable(GetType().Name, _1: true);
+			UIManager.Instance.GlobalUIInputEnable(GetType().Name, p2: true);
 		}
 		if (m_isUIWaitingShown)
 		{
@@ -108,17 +108,17 @@ public class NetWorkTransactionTask : Task
 		Debug.Log($"{GetType().Name}::OnPause");
 		if (m_blockedUI)
 		{
-			UIManager.Instance.GlobalUIInputEnable(GetType().Name, _1: true);
+			UIManager.Instance.GlobalUIInputEnable(GetType().Name, p2: true);
 		}
 	}
 
-	protected override bool OnResume(object _1 = null, Action<bool> _1 = null)
+	protected override bool OnResume(object p1 = null, Action<bool> p2 = null)
 	{
 		if (m_blockedUI)
 		{
-			UIManager.Instance.GlobalUIInputEnable(GetType().Name, _1: false);
+			UIManager.Instance.GlobalUIInputEnable(GetType().Name, p2: false);
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected virtual bool StartNetWorking()
@@ -276,7 +276,7 @@ public class NetWorkTransactionTask : Task
 		}
 	}
 
-	protected virtual void OnUIManagerReturnToLoginUI(bool _1)
+	protected virtual void OnUIManagerReturnToLoginUI(bool p1)
 	{
 		Stop();
 	}

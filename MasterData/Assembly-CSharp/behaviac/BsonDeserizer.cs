@@ -50,11 +50,11 @@ public class BsonDeserizer
 
 	private BinaryReader _0024Te;
 
-	public bool _0024Jd(byte[] _1)
+	public bool _0024Jd(byte[] p1)
 	{
 		try
 		{
-			_0024te = _1;
+			_0024te = p1;
 			if (_0024te != null && _0024te.Length != 0)
 			{
 				_0024Te = new BinaryReader(new MemoryStream(_0024te));
@@ -88,10 +88,10 @@ public class BsonDeserizer
 		return false;
 	}
 
-	public void _0024ld(bool _1)
+	public void _0024ld(bool p1)
 	{
 		int num = _0024kd();
-		if (_1)
+		if (p1)
 		{
 			_0024Te.BaseStream.Position++;
 		}

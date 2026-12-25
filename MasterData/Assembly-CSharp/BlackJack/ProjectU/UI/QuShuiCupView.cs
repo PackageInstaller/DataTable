@@ -88,20 +88,20 @@ public class QuShuiCupView : UIControllerBase
 		SetClickListener(null);
 	}
 
-	public QuShuiCupView SetActive(bool _1)
+	public QuShuiCupView SetActive(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			StopFloatAnim();
 		}
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 		return this;
 	}
 
-	public QuShuiCupView SetInnerPosY(float _1)
+	public QuShuiCupView SetInnerPosY(float p1)
 	{
-		m_innerY = _1;
-		m_innerRectTrans.SetAnchoredPositionY(_1);
+		m_innerY = p1;
+		m_innerRectTrans.SetAnchoredPositionY(p1);
 		return this;
 	}
 
@@ -110,66 +110,66 @@ public class QuShuiCupView : UIControllerBase
 		m_innerRectTrans.SetAnchoredPositionY(m_innerY);
 	}
 
-	public QuShuiCupView SetFloatAnimIndex(int _1)
+	public QuShuiCupView SetFloatAnimIndex(int p1)
 	{
-		m_floatAnimIndex = _1;
+		m_floatAnimIndex = p1;
 		return this;
 	}
 
-	public QuShuiCupView SetClickListener(Action<UIControllerBase> _1)
+	public QuShuiCupView SetClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btnCup", _1);
+		SetButtonClickListener("m_btnCup", p1);
 		if ((bool)m_itemCtrl && (bool)m_itemCtrl.ScrollItemCtrl)
 		{
-			if (_1 == null)
+			if (p1 == null)
 			{
 				m_itemCtrl.RegisterItemClickEvent(null);
 			}
 			else
 			{
-				m_itemCtrl.RegisterItemClickEvent(delegate
+				m_itemCtrl.RegisterItemClickEvent((UIControllerBase uIControllerBase) =>
 				{
-					_1(this);
+					p1(this);
 				});
 			}
 		}
 		return this;
 	}
 
-	public void Refresh(int _1, ConfigDataMissionInfo _1)
+	public void Refresh(int p1, ConfigDataMissionInfo p2)
 	{
-		m_dataIndex = _1;
-		m_missionCfg = _1;
-		m_missionId = _1.ID;
-		int num = (_1.CompleteCondList.IsIndexValid(0) ? _1.CompleteCondList.get_Item(0).P2 : 0);
-		m_txtNum.SetTextSafely(num);
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.DropReward, out var _2);
-		if (_2.IsIndexValid(0))
+		m_dataIndex = p1;
+		m_missionCfg = p2;
+		m_missionId = p2.ID;
+		int p3 = (p2.CompleteCondList.IsIndexValid(0) ? p2.CompleteCondList.get_Item(0).P2 : 0);
+		m_txtNum.SetTextSafely(p3);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p2.DropReward, out var p4);
+		if (p4.IsIndexValid(0))
 		{
-			m_itemCtrl.SetItemInfo(_2.get_Item(0));
-			m_itemCtrl.SetActiveSafely(_1: true);
+			m_itemCtrl.SetItemInfo(p4.get_Item(0));
+			m_itemCtrl.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_itemCtrl.SetActiveSafely(_1: false);
+			m_itemCtrl.SetActiveSafely(p2: false);
 		}
 		GetRewardState getRewardStyle = GetRewardState.DisableGet;
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(m_missionId);
-		if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024oyD(m_missionId);
+		if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024ije())
 		{
 			getRewardStyle = GetRewardState.EnableGet;
 		}
-		else if (GameStaticVar.gamePlayer._0024rxD(m_missionId))
+		else if (GameStaticVar.gamePlayer._0024tyD(m_missionId))
 		{
 			getRewardStyle = GetRewardState.AlreadyGot;
 		}
 		SetGetRewardStyle(getRewardStyle);
 	}
 
-	public void SetGetRewardStyle(GetRewardState _1)
+	public void SetGetRewardStyle(GetRewardState p1)
 	{
-		m_rewardState = _1;
-		switch (_1)
+		m_rewardState = p1;
+		switch (p1)
 		{
 		case GetRewardState.DisableGet:
 			m_stateCtrl.SetToUIStateExtra("Lock");
@@ -252,8 +252,7 @@ public class QuShuiCupView : UIControllerBase
 			if (p < 2f)
 			{
 				p += spd * Time.deltaTime;
-				float num = ((!(p < 1f)) ? Mathf.Lerp(higherY, lowerY, p - 1f) : Mathf.Lerp(lowerY, higherY, p));
-				m_innerRectTrans.SetAnchoredPositionY(num);
+				MonoExtension.SetAnchoredPositionY(p2: (!(p < 1f)) ? Mathf.Lerp(higherY, lowerY, p - 1f) : Mathf.Lerp(lowerY, higherY, p), p1: m_innerRectTrans);
 				yield return null;
 			}
 			else

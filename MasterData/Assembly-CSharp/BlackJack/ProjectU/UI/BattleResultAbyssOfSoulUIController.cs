@@ -32,21 +32,21 @@ public class BattleResultAbyssOfSoulUIController : BattleResultProcessUIControll
 
 	public void PlayShow()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		int num = _1.statInfo._0024NEb(GameStaticVar.gamePlayer._0024ojD());
+		int num = p1.statInfo._0024Tfb(GameStaticVar.gamePlayer._0024qkD());
 		m_recordText.text = SoulAbyssUtility.GetFormatDamageNum(num);
-		int _2 = _1.preTotalBossDamage;
-		string _3 = string.Empty;
-		string text = "Harm";
+		int p2 = p1.preTotalBossDamage;
+		string p3 = string.Empty;
+		string p4 = "Harm";
 		switch (BattleStaticVar.battleType)
 		{
 		case BattleType.BattleType_SouShenBoss:
 		{
-			int abyssLevelId2 = _1.abyssLevelId;
+			int abyssLevelId2 = p1.abyssLevelId;
 			ConfigDataSouShenBossChallengeInfo configDataSouShenBossChallengeInfo = ConfigDataLoader.Instance.GetConfigDataSouShenBossChallengeInfo(abyssLevelId2);
 			if (configDataSouShenBossChallengeInfo == null)
 			{
@@ -57,65 +57,65 @@ public class BattleResultAbyssOfSoulUIController : BattleResultProcessUIControll
 			{
 				if (num < configDataSouShenBossChallengeInfo.DamageRewards.get_Item(i).Damage)
 				{
-					_3 = UIUtility.GetRarityStateName((Rarity)configDataSouShenBossChallengeInfo.DamageRewards.get_Item(i).Rarity);
+					p3 = UIUtility.GetRarityStateName((Rarity)configDataSouShenBossChallengeInfo.DamageRewards.get_Item(i).Rarity);
 					break;
 				}
 			}
-			if (_3 == string.Empty && count > 0)
+			if (p3 == string.Empty && count > 0)
 			{
-				_3 = UIUtility.GetRarityStateName((Rarity)configDataSouShenBossChallengeInfo.DamageRewards.get_Item(count - 1).Rarity);
+				p3 = UIUtility.GetRarityStateName((Rarity)configDataSouShenBossChallengeInfo.DamageRewards.get_Item(count - 1).Rarity);
 			}
-			SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024vee();
+			SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024DFe();
 			if (souShenGuildHallInfo != null)
 			{
-				_2 = souShenGuildHallInfo._0024wLb(abyssLevelId2)?.DamageMax ?? 0;
+				p2 = souShenGuildHallInfo._0024cMb(abyssLevelId2)?.DamageMax ?? 0;
 			}
 			break;
 		}
 		case BattleType.BattleType_XiyouBoss:
-			UpdateView4XiYouBoss(_1, num, out _2, out _3);
-			text = "Score";
+			UpdateView4XiYouBoss(p1, num, out p2, out p3);
+			p4 = "Score";
 			break;
 		case BattleType.BattleType_BotGame:
 		case BattleType.BattleType_BotGameReward:
 		case BattleType.BattleType_BotGameOldWorld:
 		case BattleType.BattleType_BotGameRewardOldWorld:
-			UpdateView4BotGame(_1, num, out _3);
-			text = "Score";
+			UpdateView4BotGame(p1, num, out p3);
+			p4 = "Score";
 			break;
 		case BattleType.BattleType_AbysslChallengeNewHard:
 		{
 			int newHardDamageGroupId = ConfigDataAbysslChallengeExtInfo.Default.NewHardDamageGroupId;
-			_3 = GetTargetDamageConf(num, newHardDamageGroupId).DamageEvaluate;
+			p3 = GetTargetDamageConf(num, newHardDamageGroupId).DamageEvaluate;
 			break;
 		}
 		case BattleType.BattleType_SixXuanXu:
-			UpdateView4SixXuanXu(_1);
+			UpdateView4SixXuanXu(p1);
 			break;
 		default:
 		{
-			int abyssLevelId = _1.abyssLevelId;
+			int abyssLevelId = p1.abyssLevelId;
 			int damageGroupId = ConfigDataHelper.ConfigDataLoader.GetConfigDataAbysslChallengeLevelInfo(abyssLevelId).DamageGroupId;
-			_3 = GetTargetDamageConf(num, damageGroupId).DamageEvaluate;
+			p3 = GetTargetDamageConf(num, damageGroupId).DamageEvaluate;
 			break;
 		}
 		}
-		m_qualityStateCtrl.SetToUIStateExtra(_3);
-		m_recordStateCtrl.SetToUIStateExtra(text, true);
-		bool flag = num > _2;
-		m_newTipObj.SetActiveSafely(flag);
+		m_qualityStateCtrl.SetToUIStateExtra(p3);
+		m_recordStateCtrl.SetToUIStateExtra(p4, p2: true);
+		bool p5 = num > p2;
+		m_newTipObj.SetActiveSafely(p5);
 	}
 
-	private void UpdateView4SixXuanXu(BattleResultDataCollection _1)
+	private void UpdateView4SixXuanXu(BattleResultDataCollection p1)
 	{
-		m_recordText.text = SoulAbyssUtility.GetFormatDamageNum(_1.finalScore);
-		m_recordStateCtrl.SetToUIStateExtra("Harm", true);
-		bool flag = _1.GetIntParam("sixXuanXuIsRecordUpdated", out var _2) && _2 > 0;
-		m_newTipObj.SetActiveSafely(flag);
+		m_recordText.text = SoulAbyssUtility.GetFormatDamageNum(p1.finalScore);
+		m_recordStateCtrl.SetToUIStateExtra("Harm", p2: true);
+		bool p2 = p1.GetIntParam("sixXuanXuIsRecordUpdated", out var p3) && p3 > 0;
+		m_newTipObj.SetActiveSafely(p2);
 		string text = string.Empty;
-		if (_1.GetIntParam("sixXuanXuEntryId", out var _3))
+		if (p1.GetIntParam("sixXuanXuEntryId", out var p4))
 		{
-			text = GetSixXuanXuDamageEvaluate(_3, _1.finalScore);
+			text = GetSixXuanXuDamageEvaluate(p4, p1.finalScore);
 		}
 		m_qualityStateCtrl.SetActiveSafely(!string.IsNullOrEmpty(text));
 		if (!string.IsNullOrEmpty(text))
@@ -124,9 +124,9 @@ public class BattleResultAbyssOfSoulUIController : BattleResultProcessUIControll
 		}
 	}
 
-	private string GetSixXuanXuDamageEvaluate(int _1, int _1)
+	private string GetSixXuanXuDamageEvaluate(int p1, int p2)
 	{
-		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(_1);
+		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(p1);
 		if (configDataSixXuanXuEntryInfo == null || configDataSixXuanXuEntryInfo.DamageRewardGroupId <= 0)
 		{
 			return string.Empty;
@@ -158,7 +158,7 @@ public class BattleResultAbyssOfSoulUIController : BattleResultProcessUIControll
 		for (int num = 0; num < list.Count; num++)
 		{
 			ConfigDataSixXuanXuDamageRewardInfo configDataSixXuanXuDamageRewardInfo2 = list.get_Item(num);
-			if (configDataSixXuanXuDamageRewardInfo2.NeedDamage > _1)
+			if (configDataSixXuanXuDamageRewardInfo2.NeedDamage > p2)
 			{
 				break;
 			}
@@ -167,23 +167,23 @@ public class BattleResultAbyssOfSoulUIController : BattleResultProcessUIControll
 		return configDataSixXuanXuDamageRewardInfo.DamageEvaluate;
 	}
 
-	private void UpdateView4XiYouBoss(BattleResultDataCollection _1, int _1, out int _1, out string _1)
+	private void UpdateView4XiYouBoss(BattleResultDataCollection p1, int p2, out int p3, out string p4)
 	{
-		_1 = string.Empty;
-		_1 = 0;
-		int abyssLevelId = _1.abyssLevelId;
+		p4 = string.Empty;
+		p3 = 0;
+		int abyssLevelId = p1.abyssLevelId;
 		ConfigDataXiyouBossChallengeInfo configDataXiyouBossChallengeInfo = ConfigDataLoader.Instance.GetConfigDataXiyouBossChallengeInfo(abyssLevelId);
 		if (configDataXiyouBossChallengeInfo == null)
 		{
 			return;
 		}
-		long num = _1;
-		if (_1.GetIntParam("difficultId", out var _2) && _2 != 0)
+		long num = p2;
+		if (p1.GetIntParam("difficultId", out var p5) && p5 != 0)
 		{
-			ConfigDataXiyouDifficultyEffectInfo configDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouDifficultyEffectInfo(_2);
+			ConfigDataXiyouDifficultyEffectInfo configDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouDifficultyEffectInfo(p5);
 			if (configDataXiyouDifficultyEffectInfo != null)
 			{
-				num = (long)_1 * (long)configDataXiyouDifficultyEffectInfo.BossDamageRate / 10000;
+				num = (long)p2 * (long)configDataXiyouDifficultyEffectInfo.BossDamageRate / 10000;
 			}
 		}
 		m_recordText.text = SoulAbyssUtility.GetFormatDamageNum(num);
@@ -192,58 +192,58 @@ public class BattleResultAbyssOfSoulUIController : BattleResultProcessUIControll
 		{
 			if (num < configDataXiyouBossChallengeInfo.DamageRewards.get_Item(i).Damage)
 			{
-				_1 = UIUtility.GetRarityStateName((Rarity)configDataXiyouBossChallengeInfo.DamageRewards.get_Item(i).Rarity);
+				p4 = UIUtility.GetRarityStateName((Rarity)configDataXiyouBossChallengeInfo.DamageRewards.get_Item(i).Rarity);
 				break;
 			}
 		}
-		if (_1 == string.Empty && count > 0)
+		if (p4 == string.Empty && count > 0)
 		{
-			_1 = UIUtility.GetRarityStateName((Rarity)configDataXiyouBossChallengeInfo.DamageRewards.get_Item(count - 1).Rarity);
+			p4 = UIUtility.GetRarityStateName((Rarity)configDataXiyouBossChallengeInfo.DamageRewards.get_Item(count - 1).Rarity);
 		}
-		foreach (XiyouBossBattleInfo item in GameStaticVar.gamePlayer._0024KFe())
+		foreach (XiyouBossBattleInfo item in GameStaticVar.gamePlayer._0024vGe())
 		{
 			if (item.Id == abyssLevelId)
 			{
-				_1 = item.DamageMax;
+				p3 = item.DamageMax;
 				break;
 			}
 		}
 	}
 
-	private void UpdateView4BotGame(BattleResultDataCollection _1, int _1, out string _1)
+	private void UpdateView4BotGame(BattleResultDataCollection p1, int p2, out string p3)
 	{
-		_1 = string.Empty;
-		long num = _1;
+		p3 = string.Empty;
+		long num = p2;
 		m_recordText.text = SoulAbyssUtility.GetFormatDamageNum(num);
-		int num2 = GameStaticVar.gamePlayer._0024RkD();
-		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(num2);
+		int p4 = GameStaticVar.gamePlayer._0024TlD();
+		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(p4);
 		int count = configDataBotGameEntryInfo.BattleRewardInfo.Count;
 		for (int i = 0; i < count; i++)
 		{
 			if (num < configDataBotGameEntryInfo.BattleRewardInfo.get_Item(i).Score)
 			{
-				_1 = BotGameUtility.GetBotGameRarityName(configDataBotGameEntryInfo.BattleRewardInfo.get_Item(i).Rarity);
+				p3 = BotGameUtility.GetBotGameRarityName(configDataBotGameEntryInfo.BattleRewardInfo.get_Item(i).Rarity);
 				break;
 			}
 		}
-		if (_1 == string.Empty && count > 0)
+		if (p3 == string.Empty && count > 0)
 		{
-			_1 = BotGameUtility.GetBotGameRarityName(configDataBotGameEntryInfo.BattleRewardInfo.get_Item(count - 1).Rarity);
+			p3 = BotGameUtility.GetBotGameRarityName(configDataBotGameEntryInfo.BattleRewardInfo.get_Item(count - 1).Rarity);
 		}
 	}
 
-	private ConfigDataAbysslChallengeDamageInfo GetTargetDamageConf(int _1, int _1)
+	private ConfigDataAbysslChallengeDamageInfo GetTargetDamageConf(int p1, int p2)
 	{
 		List<ConfigDataAbysslChallengeDamageInfo> list = new List<ConfigDataAbysslChallengeDamageInfo>();
 		foreach (ConfigDataAbysslChallengeDamageInfo item in ConfigDataHelper.ConfigDataLoader.GetAllConfigDataAbysslChallengeDamageInfoEx())
 		{
 			if (item != null)
 			{
-				if (item.DamageGroupId == _1)
+				if (item.DamageGroupId == p2)
 				{
 					list.Add(item);
 				}
-				if (list.Count > 0 && item.DamageGroupId != _1)
+				if (list.Count > 0 && item.DamageGroupId != p2)
 				{
 					break;
 				}
@@ -257,7 +257,7 @@ public class BattleResultAbyssOfSoulUIController : BattleResultProcessUIControll
 		for (int i = 0; i < list.Count; i++)
 		{
 			ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo2 = list.get_Item(i);
-			if (configDataAbysslChallengeDamageInfo2.StageDamage > _1)
+			if (configDataAbysslChallengeDamageInfo2.StageDamage > p1)
 			{
 				break;
 			}

@@ -11,48 +11,48 @@ public sealed class BattleResourceAdapterProcessClip : ProcessClip
 
 	private bool m_buildingAdapterClip;
 
-	public static BattleResourceAdapterProcessClip Create(ProcessAdapter _1)
+	public static BattleResourceAdapterProcessClip Create(ProcessAdapter p1)
 	{
 		BattleResourceAdapterProcessClip battleResourceAdapterProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<BattleResourceAdapterProcessClip>();
-		battleResourceAdapterProcessClip.m_adapter = _1;
+		battleResourceAdapterProcessClip.m_adapter = p1;
 		return battleResourceAdapterProcessClip;
 	}
 
 	protected override void OnStartClip()
 	{
-		StartSubClip(BattleResourceBarrierProcessClip.Create((m_adapter == null) ? null : m_adapter.resourcePlan, "Static"), _1: false);
+		StartSubClip(BattleResourceBarrierProcessClip.Create((m_adapter == null) ? null : m_adapter.resourcePlan, "Static"), p2: false);
 	}
 
-	protected override void OnUpdate(float _1)
+	protected override void OnUpdate(float p1)
 	{
 		if (m_subClip != null && m_subClip.isStart)
 		{
-			m_subClip.Update(_1);
+			m_subClip.Update(p1);
 		}
 	}
 
 	protected override void OnSkipClip()
 	{
-		ReleaseSubClip(_1: true);
+		ReleaseSubClip(p1: true);
 	}
 
 	protected override void OnUninit()
 	{
-		ReleaseSubClip(_1: false);
+		ReleaseSubClip(p1: false);
 	}
 
 	public override void OnRelease()
 	{
-		ReleaseSubClip(_1: false);
+		ReleaseSubClip(p1: false);
 		m_adapter = null;
 		m_buildingAdapterClip = false;
 		base.OnRelease();
 	}
 
-	private void StartSubClip(ProcessClip _1, bool _1)
+	private void StartSubClip(ProcessClip p1, bool p2)
 	{
-		m_subClip = _1;
-		m_buildingAdapterClip = _1;
+		m_subClip = p1;
+		m_buildingAdapterClip = p2;
 		if (m_subClip == null)
 		{
 			End();
@@ -73,14 +73,14 @@ public sealed class BattleResourceAdapterProcessClip : ProcessClip
 		}
 	}
 
-	private void OnSubClipEnd(ProcessClip _1)
+	private void OnSubClipEnd(ProcessClip p1)
 	{
-		if (m_subClip != _1)
+		if (m_subClip != p1)
 		{
 			return;
 		}
 		bool buildingAdapterClip = m_buildingAdapterClip;
-		_1.UnInit();
+		p1.UnInit();
 		m_subClip = null;
 		if (buildingAdapterClip || m_adapter == null || !isStart)
 		{
@@ -92,18 +92,18 @@ public sealed class BattleResourceAdapterProcessClip : ProcessClip
 		else
 		{
 			ProcessClip clip = m_adapter.GetClip();
-			StartSubClip(clip, _1: true);
+			StartSubClip(clip, p2: true);
 		}
 	}
 
-	private void ReleaseSubClip(bool _1)
+	private void ReleaseSubClip(bool p1)
 	{
 		if (m_subClip != null)
 		{
 			ProcessClip subClip = m_subClip;
 			m_subClip = null;
 			subClip.actionOnEnd = (Action<ProcessClip>)Delegate.Remove(subClip.actionOnEnd, new Action<ProcessClip>(OnSubClipEnd));
-			if (_1 && subClip.isStart)
+			if (p1 && subClip.isStart)
 			{
 				subClip.Skip();
 			}

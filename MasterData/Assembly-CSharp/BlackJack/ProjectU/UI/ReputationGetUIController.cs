@@ -12,17 +12,17 @@ public sealed class ReputationGetUIController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_uiState;
 
-	public void Show(int _1)
+	public void Show(int p1)
 	{
-		m_uiState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_uiState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			this.SetActiveSafely(_1: false);
+			this.SetActiveSafely(p2: false);
 		});
-		m_txtExp.text = _1.ToString();
+		m_txtExp.text = p1.ToString();
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
-		m_uiState.SetActiveSafely(_1: false);
+		m_uiState.SetActiveSafely(p2: false);
 	}
 }

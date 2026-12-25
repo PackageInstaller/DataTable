@@ -56,9 +56,9 @@ public class XiYouEntryUIController : UIControllerBase
 	[AutoBind("./Root/Main/MainBodyGroup/PlayButton", AutoBindAttribute.InitState.NotInit, false)]
 	private Button m_playButton;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdatePanel()
@@ -69,18 +69,18 @@ public class XiYouEntryUIController : UIControllerBase
 			return;
 		}
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = null;
-		if (ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(activityInfo._0024pIe(), out var value))
+		if (ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(activityInfo._0024eke(), out var value))
 		{
 			int startID = value.StartID;
 			int endID = value.EndID;
-			int  = 0;
+			int p = 0;
 			for (int i = startID; i <= endID; i++)
 			{
 				ConfigDataUnrealSeaInfo configDataUnrealSeaInfo2 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(i);
 				if (configDataUnrealSeaInfo2 != null)
 				{
-					bool flag = GameStaticVar.gamePlayer._0024PzD(activityInfo._0024pIe(), configDataUnrealSeaInfo2.ID, out );
-					bool flag2 = GameStaticVar.gamePlayer._0024OzD(configDataUnrealSeaInfo2.ID);
+					bool flag = GameStaticVar.gamePlayer._0024Rae(activityInfo._0024eke(), configDataUnrealSeaInfo2.ID, out p);
+					bool flag2 = GameStaticVar.gamePlayer._0024Qae(configDataUnrealSeaInfo2.ID);
 					if (flag && (!flag2 || i == endID))
 					{
 						configDataUnrealSeaInfo = configDataUnrealSeaInfo2;
@@ -96,36 +96,36 @@ public class XiYouEntryUIController : UIControllerBase
 		CommonUIStateController component = m_bossBattleButton.GetComponent<CommonUIStateController>();
 		if (component != null)
 		{
-			component.SetToUIStateExtra(XianJianChallengeUtils.CheckXianJianChallenge(_1: false) ? "Common" : "Grey");
+			component.SetToUIStateExtra(XianJianChallengeUtils.CheckXianJianChallenge(p1: false) ? "Common" : "Grey");
 		}
 		CommonUIStateController component2 = m_lingYangBianButton.GetComponent<CommonUIStateController>();
 		if (component != null)
 		{
-			component2.SetToUIStateExtra(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_XiYouRogue, _1: false) ? "Common" : "Grey");
+			component2.SetToUIStateExtra(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_XiYouRogue, p2: false) ? "Common" : "Grey");
 		}
 		UIUtility.RefreshRedComp(m_buttonLObj);
 		UpdateCardInfo(activityInfo);
 	}
 
-	private void UpdateCardInfo(ILBOperationalActivityBase _1)
+	private void UpdateCardInfo(ILBOperationalActivityBase p1)
 	{
-		m_cardButton.SetActiveSafely(_1: false);
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = _1._0024QIe();
-		int num = ((OperateActivityUIUtil.IsActivityOpen(_1) && configDataOperationalActivityInfo.OperationalActivityParms.Count > 0) ? configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P2 : 0);
-		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(num);
-		GameStaticVar.gamePlayer._0024dxD(num, out var _2);
-		if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024dxD(num, out _2))
+		m_cardButton.SetActiveSafely(p2: false);
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = p1._0024Fke();
+		int p2 = ((OperateActivityUIUtil.IsActivityOpen(p1) && configDataOperationalActivityInfo.OperationalActivityParms.Count > 0) ? configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P2 : 0);
+		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(p2);
+		GameStaticVar.gamePlayer._0024fyD(p2, out var p3);
+		if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024fyD(p2, out p3))
 		{
-			m_cardButton.SetActiveSafely(_1: true);
+			m_cardButton.SetActiveSafely(p2: true);
 			return;
 		}
-		if (GameStaticVar.gamePlayer._0024zWD(num) <= GameStaticVar.playerContext.GetCurrServerTime())
+		if (GameStaticVar.gamePlayer._0024byD(p2) <= GameStaticVar.playerContext.GetCurrServerTime())
 		{
-			m_cardButton.SetActiveSafely(_1: false);
+			m_cardButton.SetActiveSafely(p2: false);
 			return;
 		}
-		m_cardButton.SetActiveSafely(_1: true);
-		if (_2 == 3625)
+		m_cardButton.SetActiveSafely(p2: true);
+		if (p3 == 3625)
 		{
 			m_cardText.SetTextSafely(configDataCardPoolInfo.Name);
 		}
@@ -141,7 +141,7 @@ public class XiYouEntryUIController : UIControllerBase
 		ILBOperationalActivityBase activityInfo = XiYouUtils.GetActivityInfo();
 		if (activityInfo != null)
 		{
-			text = XiYouUtils.GetFormatDateTime(activityInfo._0024RIe(), activityInfo._0024sIe());
+			text = XiYouUtils.GetFormatDateTime(activityInfo._0024Gke(), activityInfo._0024hke());
 		}
 		m_activityText.text = text;
 		m_activityText.gameObject.SetActiveSafely(!string.IsNullOrEmpty(text));
@@ -159,8 +159,8 @@ public class XiYouEntryUIController : UIControllerBase
 
 	private void OnPlayVideoCb()
 	{
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_XiYouShowPv);
-		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(num);
+		int p = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_XiYouShowPv);
+		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(p);
 		CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, null);
 	}
 }

@@ -24,7 +24,7 @@ public class WinCloseGUIWindow : MonoSingleton<WinCloseGUIWindow>
 		}
 	}
 
-	private void DoMyWindow(int _1)
+	private void DoMyWindow(int p1)
 	{
 		if (GUI.Button(new Rect(10f, 20f, 100f, 20f), "yes"))
 		{
@@ -36,9 +36,9 @@ public class WinCloseGUIWindow : MonoSingleton<WinCloseGUIWindow>
 		}
 	}
 
-	public void Show(bool _1)
+	public void Show(bool p1)
 	{
-		m_isShow = _1;
+		m_isShow = p1;
 		gameObject.SetActive(m_isShow);
 	}
 }

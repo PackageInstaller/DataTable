@@ -4,8 +4,8 @@ public class GuildExpeditionTeamDataContainerBase : IGuildExpeditionTeamDataCont
 {
 	protected GuildExpeditionTeamDataSectionBase m_dsBase;
 
-	public virtual void Init(GuildExpeditionTeamDataSectionBase _1)
+	public virtual void Init(GuildExpeditionTeamDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 }

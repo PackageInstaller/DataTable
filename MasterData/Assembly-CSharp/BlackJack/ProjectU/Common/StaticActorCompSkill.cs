@@ -11,157 +11,157 @@ public class StaticActorCompSkill : StaticActorCompBase, IStaticActorCompSkill, 
 
 	public ICommonActorCompInnerPower m_compInnerPowerCommon;
 
-	private readonly IStaticActorSkillDataContainer _0024RzA;
+	private readonly IStaticActorSkillDataContainer _0024pZA;
 
-	private ConfigDataCharacterInfo _0024szA;
+	private ConfigDataCharacterInfo _0024PZA;
 
-	private ConfigDataCharacterBaseInfo _0024SzA;
+	private ConfigDataCharacterBaseInfo _0024qZA;
 
-	public StaticActorCompSkill(IStaticActorCompOwner _1, IStaticActorSkillDataContainer _1)
-		: base(_1)
+	public StaticActorCompSkill(IStaticActorCompOwner p1, IStaticActorSkillDataContainer p2)
+		: base(p1)
 	{
-		_0024RzA = _1;
+		_0024pZA = p2;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		base._0024DnC();
-		m_compSkillCommon = m_owner._0024TGd();
-		int num = m_owner._0024SGd()._0024MIC();
-		_0024szA = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
-		_0024SzA = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(num);
+		base._0024coC();
+		m_compSkillCommon = m_owner._0024VHd();
+		int p = m_owner._0024UHd()._0024IJC();
+		_0024PZA = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p);
+		_0024qZA = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(p);
 		return true;
 	}
 
-	public SkillFormType _0024Rmd(int _1)
+	public SkillFormType _0024Tnd(int p1)
 	{
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
 		if (configDataSkillInfo != null)
 		{
-			ICommonActorCompPropertiesEntry commonActorCompPropertiesEntry = m_owner._0024tGd();
+			ICommonActorCompPropertiesEntry commonActorCompPropertiesEntry = m_owner._0024vHd();
 			if (configDataSkillInfo.IsCommonSkill)
 			{
-				return SkillRangeInfoHelper.GetCommonSkillSelectFormByAdditionalRange(configDataSkillInfo.GridSelectFormType, commonActorCompPropertiesEntry._0024XfC());
+				return SkillRangeInfoHelper.GetCommonSkillSelectFormByAdditionalRange(configDataSkillInfo.GridSelectFormType, commonActorCompPropertiesEntry._0024tgC());
 			}
-			return SkillRangeInfoHelper.GetUnCommonSkillSelectFormByAdditionalRange(configDataSkillInfo.GridSelectFormType, commonActorCompPropertiesEntry._0024yfC());
+			return SkillRangeInfoHelper.GetUnCommonSkillSelectFormByAdditionalRange(configDataSkillInfo.GridSelectFormType, commonActorCompPropertiesEntry._0024TgC());
 		}
-		throw new Exception("GetSkillSelectForm SkillFormType error skillId:" + _1);
+		throw new Exception("GetSkillSelectForm SkillFormType error skillId:" + p1);
 	}
 
-	public SkillFormType _0024smd(int _1)
+	public SkillFormType _0024und(int p1)
 	{
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
 		if (configDataSkillInfo != null)
 		{
-			ICommonActorCompPropertiesEntry commonActorCompPropertiesEntry = m_owner._0024tGd();
-			return SkillRangeInfoHelper.GetEffectFormByAdditionalRange(configDataSkillInfo.CastAreaFormType, commonActorCompPropertiesEntry._0024YfC());
+			ICommonActorCompPropertiesEntry commonActorCompPropertiesEntry = m_owner._0024vHd();
+			return SkillRangeInfoHelper.GetEffectFormByAdditionalRange(configDataSkillInfo.CastAreaFormType, commonActorCompPropertiesEntry._0024ugC());
 		}
-		throw new Exception("GetSkillSelectEffectForm SkillFormType error skillId:" + _1);
+		throw new Exception("GetSkillSelectEffectForm SkillFormType error skillId:" + p1);
 	}
 
-	public ConfigDataSkillRangeInfo _0024Smd()
+	public ConfigDataSkillRangeInfo _0024Und()
 	{
-		return SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(_0024Rmd(_0024szA.InitNormalSkillId));
+		return SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(_0024Tnd(_0024PZA.InitNormalSkillId));
 	}
 
-	public bool _0024omd(bool _1, int _1, out int _1)
+	public bool _0024qnd(bool p1, int p2, out int p3)
 	{
-		IEnumerable<int> source = ((!_1) ? _0024RzA._0024rRC() : _0024RzA._0024QRC());
-		if (!source.Contains(_1))
+		IEnumerable<int> source = ((!p1) ? _0024pZA._0024PSC() : _0024pZA._0024pSC());
+		if (!source.Contains(p2))
 		{
-			_1 = 3207;
+			p3 = 3207;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024Omd(bool _1, int _1, out int _1)
+	public bool _0024Qnd(bool p1, int p2, out int p3)
 	{
-		bool result = _0024pmd(_1, _1, out _1);
-		int num = (_1 ? 21 : 22);
-		int num2 = m_owner._0024SGd()._0024MIC();
-		GameEventDefault gameEventDefault = new GameEventDefault((GameEventIdDefine)num, num2, _1);
-		m_env._0024FNd(gameEventDefault);
+		bool result = _0024rnd(p1, p2, out p3);
+		int p4 = (p1 ? 21 : 22);
+		int p5 = m_owner._0024UHd()._0024IJC();
+		GameEventDefault p6 = new GameEventDefault((GameEventIdDefine)p4, p5, p2);
+		m_env._0024HOd(p6);
 		return result;
 	}
 
-	public bool _0024pmd(bool _1, int _1, out int _1)
+	public bool _0024rnd(bool p1, int p2, out int p3)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_compSkillCommon._0024LhC(_1);
+			m_compSkillCommon._0024HiC(p2);
 		}
 		else
 		{
-			m_compSkillCommon._0024phC(_1);
+			m_compSkillCommon._0024liC(p2);
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024Mmd(bool _1, int _1, out int _1)
+	public bool _0024Ond(bool p1, int p2, out int p3)
 	{
-		if (!_0024Qmd(_1, _1))
+		if (!_0024Snd(p1, p2))
 		{
-			_1 = 1025;
+			p3 = 1025;
 			return false;
 		}
-		return m_compSkillCommon._0024rhC(_1, _1, out _1);
+		return m_compSkillCommon._0024niC(p1, p2, out p3);
 	}
 
-	public bool _0024nmd(bool _1, int _1, out int _1)
+	public bool _0024pnd(bool p1, int p2, out int p3)
 	{
-		bool result = _0024Nmd(_1, _1, out _1);
-		int num = (_1 ? 5 : 6);
-		int num2 = m_owner._0024SGd()._0024MIC();
-		GameEventDefault gameEventDefault = new GameEventDefault((GameEventIdDefine)num, num2, _1);
-		m_env._0024FNd(gameEventDefault);
+		bool result = _0024Pnd(p1, p2, out p3);
+		int p4 = (p1 ? 5 : 6);
+		int p5 = m_owner._0024UHd()._0024IJC();
+		GameEventDefault p6 = new GameEventDefault((GameEventIdDefine)p4, p5, p2);
+		m_env._0024HOd(p6);
 		return result;
 	}
 
-	public bool _0024Nmd(bool _1, int _1, out int _1)
+	public bool _0024Pnd(bool p1, int p2, out int p3)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_compSkillCommon._0024KhC(_1);
+			m_compSkillCommon._0024GiC(p2);
 		}
 		else
 		{
-			m_compSkillCommon._0024ohC(_1);
+			m_compSkillCommon._0024kiC(p2);
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024qmd(int _1)
+	public bool _0024snd(int p1)
 	{
-		return m_owner._0024TGd()._0024MhC().Contains(_1);
+		return m_owner._0024VHd()._0024IiC().Contains(p1);
 	}
 
-	public bool _0024Qmd(bool _1, int _1, bool _1 = false)
+	public bool _0024Snd(bool p1, int p2, bool p3 = false)
 	{
-		if (_1)
+		if (p1)
 		{
-			return m_owner._0024TGd()._0024MhC(_1).Contains(_1);
+			return m_owner._0024VHd()._0024IiC(p3).Contains(p2);
 		}
-		return m_owner._0024TGd()._0024QhC(_1).Contains(_1);
+		return m_owner._0024VHd()._0024MiC(p3).Contains(p2);
 	}
 
-	public bool _0024rmd(int _1)
+	public bool _0024tnd(int p1)
 	{
-		return m_owner._0024TGd()._0024QhC().Contains(_1);
+		return m_owner._0024VHd()._0024MiC().Contains(p1);
 	}
 
-	public void _0024Pmd()
+	public void _0024Rnd()
 	{
-		foreach (int item in m_compSkillCommon._0024khC().ToList())
+		foreach (int item in m_compSkillCommon._0024giC().ToList())
 		{
-			m_compSkillCommon._0024LhC(item);
+			m_compSkillCommon._0024HiC(item);
 		}
-		foreach (int item2 in m_compSkillCommon._0024NhC().ToList())
+		foreach (int item2 in m_compSkillCommon._0024JiC().ToList())
 		{
-			m_compSkillCommon._0024phC(item2);
+			m_compSkillCommon._0024liC(item2);
 		}
 	}
 }

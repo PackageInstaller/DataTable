@@ -37,14 +37,14 @@ public class SixXuanXuPeriodListUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SixXuanXuPeriodListUITask StartUITask(UIIntent _1 = null, Action<bool> _1 = null)
+	public static SixXuanXuPeriodListUITask StartUITask(UIIntent p1 = null, Action<bool> p2 = null)
 	{
-		UIIntent uIIntent = ((_1 == null) ? new UIIntent(typeof(SixXuanXuPeriodListUITask).Name) : new UIIntentReturnable(_1, typeof(SixXuanXuPeriodListUITask).Name));
-		return UIManager.Instance.StartUITask(uIIntent, _1: true, _1: false, null, _1) as SixXuanXuPeriodListUITask;
+		UIIntent p3 = ((p1 == null) ? new UIIntent(typeof(SixXuanXuPeriodListUITask).Name) : new UIIntentReturnable(p1, typeof(SixXuanXuPeriodListUITask).Name));
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2) as SixXuanXuPeriodListUITask;
 	}
 
-	public SixXuanXuPeriodListUITask(string _1)
-		: base(_1)
+	public SixXuanXuPeriodListUITask(string p1)
+		: base(p1)
 	{
 	}
 
@@ -100,29 +100,29 @@ public class SixXuanXuPeriodListUITask : UITask
 			m_mainCtrl.UpdateEntryList(m_entryConfigs);
 			if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 			{
-				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			}
 		}
 	}
 
-	private void OnEntryClick(ConfigDataSixXuanXuEntryInfo _1)
+	private void OnEntryClick(ConfigDataSixXuanXuEntryInfo p1)
 	{
-		if (!SixXuanXuUtil.IsEntryOpen(_1))
+		if (!SixXuanXuUtil.IsEntryOpen(p1))
 		{
 			return;
 		}
-		SixXuanXuMainUITask.StartUITask(m_currIntent, _1.ID, (bool flag) =>
+		SixXuanXuMainUITask.StartUITask(m_currIntent, p1.ID, (bool flag) =>
 		{
 			if (flag)
 			{
 				Pause();
 			}
-		});
+		}, p4: true);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -132,32 +132,32 @@ public class SixXuanXuPeriodListUITask : UITask
 		});
 	}
 
-	private void OnHelpButtonClick(UIControllerBase _1)
+	private void OnHelpButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SixXuanXu);
 	}
 
-	private void OnLeaderBoardClick(UIControllerBase _1)
+	private void OnLeaderBoardClick(UIControllerBase p1)
 	{
 		SixXuanXuRankUITask.StartUITask(m_currIntent, 710001);
 	}
 
-	private void OnTaskClick(UIControllerBase _1)
+	private void OnTaskClick(UIControllerBase p1)
 	{
 		SixXuanXuTaskUITask.StartUITask(m_currIntent, 710001);
 	}
 
-	private void OnSmallLevelClick(UIControllerBase _1)
+	private void OnSmallLevelClick(UIControllerBase p1)
 	{
 		SixXuanXuLevelDetailUITask.StartUITask(m_currIntent, 710001, 7100101);
 	}
 
-	private void OnBigLevelClick(UIControllerBase _1)
+	private void OnBigLevelClick(UIControllerBase p1)
 	{
 		SixXuanXuLevelDetailUITask.StartUITask(m_currIntent, 710001, 7100103);
 	}
 
-	private void OnChallengeLevelClick(UIControllerBase _1)
+	private void OnChallengeLevelClick(UIControllerBase p1)
 	{
 		SixXuanXuLevelDetailUITask.StartUITask(m_currIntent, 710001, 7101101);
 	}

@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XiYouRelicTipUITask(string _1) : UITask(typeof(XiYouRelicTipUITask).Name)
+public class XiYouRelicTipUITask(string p1) : UITask(typeof(XiYouRelicTipUITask).Name)
 {
 	private static string ParamKey_RelicInstance = "RelicInstance";
 
@@ -55,24 +55,24 @@ public class XiYouRelicTipUITask(string _1) : UITask(typeof(XiYouRelicTipUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static XiYouRelicTipUITask StartUITask(UIIntent _1, int _1, GameObject _1, List<XiyouRelicInfo> _1)
+	public static XiYouRelicTipUITask StartUITask(UIIntent p1, int p2, GameObject p3, List<XiyouRelicInfo> p4)
 	{
-		return StartUITask(_1, null, _1, _1, _1);
+		return StartUITask(p1, null, p2, p3, p4);
 	}
 
-	public static XiYouRelicTipUITask StartUITask(UIIntent _1, XiyouRelicInfo _1, GameObject _1, List<XiyouRelicInfo> _1, Action<bool> _1 = null)
+	public static XiYouRelicTipUITask StartUITask(UIIntent p1, XiyouRelicInfo p2, GameObject p3, List<XiyouRelicInfo> p4, Action<bool> p5 = null)
 	{
-		return StartUITask(_1, _1, _1.m_id, _1, _1, _1);
+		return StartUITask(p1, p2, p2.m_id, p3, p4, p5);
 	}
 
-	private static XiYouRelicTipUITask StartUITask(UIIntent _1, XiyouRelicInfo _1, int _1, GameObject _1, List<XiyouRelicInfo> _1, Action<bool> _1 = null)
+	private static XiYouRelicTipUITask StartUITask(UIIntent p1, XiyouRelicInfo p2, int p3, GameObject p4, List<XiyouRelicInfo> p5, Action<bool> p6 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouRelicTipUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_RelicInstance, _1);
-		uIIntentReturnable.SetParam(ParamKey_RelicId, _1);
-		uIIntentReturnable.SetParam(ParamKey_PosObj, _1);
-		uIIntentReturnable.SetParam(ParamKey_RelicInfoList, _1);
-		XiYouRelicTipUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as XiYouRelicTipUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(XiYouRelicTipUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_RelicInstance, p2);
+		uIIntentReturnable.SetParam(ParamKey_RelicId, p3);
+		uIIntentReturnable.SetParam(ParamKey_PosObj, p4);
+		uIIntentReturnable.SetParam(ParamKey_RelicInfoList, p5);
+		XiYouRelicTipUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p6) as XiYouRelicTipUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start XiYouRelicTipUITask failed.");
@@ -80,22 +80,22 @@ public class XiYouRelicTipUITask(string _1) : UITask(typeof(XiYouRelicTipUITask)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -163,25 +163,25 @@ public class XiYouRelicTipUITask(string _1) : UITask(typeof(XiYouRelicTipUITask)
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.UpdatePos(m_posObj);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XiYouRelicTipUITask.OnBackButtonClick");
 		if (BattleStaticVar.mainBattle == null || !m_mainCtrl.m_infoCtrl.m_isCardDetailOpened)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				Pause();
 			});
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_relicInfo = uIIntentCustom.GetClassParam<XiyouRelicInfo>(ParamKey_RelicInstance);
 			m_relicId = uIIntentCustom.GetStructParam<int>(ParamKey_RelicId);

@@ -31,12 +31,12 @@ public class CTriditionalStyleLevelItemUIController : UIControllerBase
 		m_levelBtn.AddClickListener(OnLevelClick);
 	}
 
-	public void UpdateInfo(int _1, bool _1, bool _1)
+	public void UpdateInfo(int p1, bool p2, bool p3)
 	{
-		m_levelId = _1;
-		m_levelPassTag.SetActiveSafely(_1);
-		m_levelUnlockState.SetToUIStateExtra(_1 ? "Unlock" : "Lock");
-		ConfigDataCTriditionalStyleLevelInfo configDataCTriditionalStyleLevelInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleLevelInfo(_1);
+		m_levelId = p1;
+		m_levelPassTag.SetActiveSafely(p3);
+		m_levelUnlockState.SetToUIStateExtra(p2 ? "Unlock" : "Lock");
+		ConfigDataCTriditionalStyleLevelInfo configDataCTriditionalStyleLevelInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleLevelInfo(p1);
 		m_levelName.SetTextSafely(configDataCTriditionalStyleLevelInfo.LevelName);
 	}
 

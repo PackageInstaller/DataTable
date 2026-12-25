@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class GDChallengeRankRecordUITask(string _1) : UITask(typeof(GDChallengeRankRecordUITask).Name)
+public sealed class GDChallengeRankRecordUITask(string p1) : UITask(typeof(GDChallengeRankRecordUITask).Name)
 {
 	private GDChallengeRankRecordUIController m_rankRecordCtrl;
 
@@ -58,29 +58,29 @@ public sealed class GDChallengeRankRecordUITask(string _1) : UITask(typeof(GDCha
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartTask(int _1, string _1, int _1)
+	public static void StartTask(int p1, string p2, int p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("GDChallengeRankRecordUITask");
-		uIIntentCustom.SetParam("entryId", _1);
-		uIIntentCustom.SetParam("userId", _1);
-		uIIntentCustom.SetParam("challengeLevelId", _1);
+		uIIntentCustom.SetParam("entryId", p1);
+		uIIntentCustom.SetParam("userId", p2);
+		uIIntentCustom.SetParam("challengeLevelId", p3);
 		UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 
-	private void ExtractIntentParam(UIIntentCustom _1)
+	private void ExtractIntentParam(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_entryId = _1.GetStructParam<int>("entryId");
-			m_userId = _1.GetClassParam<string>("userId");
-			m_challengeLevelId = _1.GetStructParam<int>("challengeLevelId");
+			m_entryId = p1.GetStructParam<int>("entryId");
+			m_userId = p1.GetClassParam<string>("userId");
+			m_challengeLevelId = p1.GetStructParam<int>("challengeLevelId");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractIntentParam(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		ExtractIntentParam(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -93,10 +93,10 @@ public sealed class GDChallengeRankRecordUITask(string _1) : UITask(typeof(GDCha
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractIntentParam(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		ExtractIntentParam(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -106,12 +106,12 @@ public sealed class GDChallengeRankRecordUITask(string _1) : UITask(typeof(GDCha
 
 	protected override void UpdateDataCache()
 	{
-		new GDTribulationBossBattleRecordInfoNetTask(m_entryId, new List<string> { m_userId }, m_challengeLevelId).Send((GDTribulationBossBattleRecordInfoNetTask gDTribulationBossBattleRecordInfoNetTask) =>
+		new GDTribulationBossBattleRecordInfoNetTask(m_entryId, new List<string> { m_userId }, m_challengeLevelId).Send((GDTribulationBossBattleRecordInfoNetTask p1) =>
 		{
-			if (gDTribulationBossBattleRecordInfoNetTask.Result == 0 && gDTribulationBossBattleRecordInfoNetTask.CompletRecords.Count > 0)
+			if (p1.Result == 0 && p1.CompletRecords.Count > 0)
 			{
-				m_completeRecord = gDTribulationBossBattleRecordInfoNetTask.CompletRecords.get_Item(0);
-				m_rankRecordCtrl.ShowUI(m_completeRecord, m_challengeLevelId, _1: false);
+				m_completeRecord = p1.CompletRecords.get_Item(0);
+				m_rankRecordCtrl.ShowUI(m_completeRecord, m_challengeLevelId, p3: false);
 			}
 		});
 	}
@@ -167,17 +167,17 @@ public sealed class GDChallengeRankRecordUITask(string _1) : UITask(typeof(GDCha
 		m_rankRecordCtrl.CloseUI(Stop);
 	}
 
-	private void OnHeroHeadClick(int _1)
+	private void OnHeroHeadClick(int p1)
 	{
-		ShowOrHideLayer(_1: true, m_layerArray[1]);
-		m_challengeRankUICtrl.ShowUI(_1);
+		ShowOrHideLayer(p1: true, m_layerArray[1]);
+		m_challengeRankUICtrl.ShowUI(p1);
 	}
 
 	private void OnTipBGBtnClick()
 	{
 		m_challengeRankUICtrl.CloseUI(() =>
 		{
-			ShowOrHideLayer(_1: false, m_layerArray[1]);
+			ShowOrHideLayer(p1: false, m_layerArray[1]);
 		});
 	}
 }

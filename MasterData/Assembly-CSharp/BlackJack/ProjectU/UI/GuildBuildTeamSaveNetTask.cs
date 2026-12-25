@@ -10,10 +10,10 @@ public class GuildBuildTeamSaveNetTask : NetWorkTaskBase
 
 	private List<int> m_charList;
 
-	public GuildBuildTeamSaveNetTask(int _1, List<int> _1)
+	public GuildBuildTeamSaveNetTask(int p1, List<int> p2)
 	{
-		m_index = _1;
-		m_charList = _1;
+		m_index = p1;
+		m_charList = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -41,9 +41,9 @@ public class GuildBuildTeamSaveNetTask : NetWorkTaskBase
 		return GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().SendGuildExpeditionTeamSaveReq(m_index, m_charList);
 	}
 
-	private void OnGuildBuildTeamSaveAck(int _1)
+	private void OnGuildBuildTeamSaveAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

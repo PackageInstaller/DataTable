@@ -12,9 +12,9 @@ public class AttackAchieveItemUIController : UIControllerBase
 	[AutoBind("./FinishGroup/Text", AutoBindAttribute.InitState.NotInit, true)]
 	public Text m_achievementTextAttack;
 
-	public void SetInfo(string _1, bool _1)
+	public void SetInfo(string p1, bool p2)
 	{
-		m_achievementTextAttack.SetTextSafely(_1);
-		m_finishState.SetToUIStateExtra(_1 ? "Finish" : "Target");
+		m_achievementTextAttack.SetTextSafely(p1);
+		m_finishState.SetToUIStateExtra(p2 ? "Finish" : "Target");
 	}
 }

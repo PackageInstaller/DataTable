@@ -6,18 +6,18 @@ public class ActorBufActiveCondHasSpecialSkillFlag : ActorBufActiveCondWithActio
 {
 	private readonly int _0024lG;
 
-	public ActorBufActiveCondHasSpecialSkillFlag(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondHasSpecialSkillFlag(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024lG = _1.CondParam1;
+		_0024lG = p1.CondParam1;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
-		return _0024tj().ActiveSkill?._0024ydA(_0024lG) ?? false;
+		return _0024tj().ActiveSkill?._0024dDA(_0024lG) ?? false;
 	}
 }

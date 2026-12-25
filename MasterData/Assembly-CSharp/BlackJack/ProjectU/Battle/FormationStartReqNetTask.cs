@@ -34,24 +34,24 @@ public class FormationStartReqNetTask : BattleNetTaskBase
 		{
 			return false;
 		}
-		string text = projectUPlayerContext.GamePlayer._0024ojD();
-		BattleCamp battleCamp = BattleStaticVar.mainBattle._0024ZUC(text);
-		int num = BattleStaticVar.mainBattle._0024Qcd(battleCamp);
-		IList<int> list = BattleStaticVar.mainBattle._0024txC(text);
+		string p = projectUPlayerContext.GamePlayer._0024qkD();
+		BattleCamp p2 = BattleStaticVar.mainBattle._0024awC(p);
+		int p3 = BattleStaticVar.mainBattle._0024Rdd(p2);
+		IList<int> list = BattleStaticVar.mainBattle._0024TyC(p);
 		BattleFormationArchiveType formationArchiveType = GameStaticVar.playerContext.GetFormationArchiveType();
-		ControllerId controllerId = BattleStaticVar.mainBattle._0024zUC(text)?._0024oHA() ?? BattleStaticVar.hostTeamControllerId;
-		List<int> list2 = BattleStaticVar.mainBattle._0024CXC(controllerId);
-		int num2 = projectUPlayerContext.GamePlayer._0024sJd();
-		if (num2 > 0)
+		ControllerId p4 = BattleStaticVar.mainBattle._0024ZVC(p)?._0024CiA() ?? BattleStaticVar.hostTeamControllerId;
+		List<int> list2 = BattleStaticVar.mainBattle._0024dYC(p4);
+		int num = projectUPlayerContext.GamePlayer._0024uKd();
+		if (num > 0)
 		{
-			int num3 = list.IndexOf(num2);
-			if (num3 >= 0)
+			int num2 = list.IndexOf(num);
+			if (num2 >= 0)
 			{
-				list.set_Item(num3, 0);
+				list.set_Item(num2, 0);
 			}
-			list2.Remove(num2);
+			list2.Remove(num);
 		}
-		List<PlayerTeamBattleFormationInfo.ReInforceItem> list3 = BattleStaticVar.mainBattle._0024OuC(controllerId);
+		List<PlayerTeamBattleFormationInfo.ReInforceItem> list3 = BattleStaticVar.mainBattle._0024pvC(p4);
 		List<PlayerTeamBattleFormationInfo.ReInforceItem> list4 = new List<PlayerTeamBattleFormationInfo.ReInforceItem>();
 		foreach (PlayerTeamBattleFormationInfo.ReInforceItem item in list3)
 		{
@@ -60,11 +60,11 @@ public class FormationStartReqNetTask : BattleNetTaskBase
 				list4.Add(item);
 			}
 		}
-		return projectUPlayerContext.SendBattleFormationUpdateReq(formationArchiveType, list, list2, num, list4);
+		return projectUPlayerContext.SendBattleFormationUpdateReq(formationArchiveType, list, list2, p3, list4);
 	}
 
-	private void OnFormationHeroUpdateAck(BattleFormationArchiveUpdateAck _1)
+	private void OnFormationHeroUpdateAck(BattleFormationArchiveUpdateAck p1)
 	{
-		OnMessageAck(_1.Result);
+		OnMessageAck(p1.Result);
 	}
 }

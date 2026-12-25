@@ -7,12 +7,12 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompRelicBattle : GamePlayerCompRelicBattleBase, IGamePlayerCompRelicBattle, IGamePlayerCompRelicBattleBase, IGamePlayerComp, IGamePlayerRelicBattleBase, IGamePlayerRelicBattle, ICustomizedProviderClientForBattle, ICustomizedProviderForBattle
 {
-	private IRelicBattleDataContainer _0024veb;
+	private IRelicBattleDataContainer _0024SEb;
 
-	private IGamePlayerCompBag _0024Veb;
+	private IGamePlayerCompBag _0024tEb;
 
-	public GamePlayerCompRelicBattle(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompRelicBattle(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -22,75 +22,75 @@ public class GamePlayerCompRelicBattle : GamePlayerCompRelicBattleBase, IGamePla
 		{
 			return false;
 		}
-		_0024veb = _0024fQB()._0024qQd() as IRelicBattleDataContainer;
-		_0024Veb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
+		_0024SEb = _0024NrB()._0024sRd() as IRelicBattleDataContainer;
+		_0024tEb = _0024NrB()._0024aQD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public void _0024dZd(int _1, int _1)
+	public void _0024fAD(int p1, int p2)
 	{
-		_0024BEc(_1, _1);
+		_0024Pfc(p1, p2);
 	}
 
-	public void _0024DZd(int _1, int _1, List<int> _1, List<BagItem> _1, BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024FAD(int p1, int p2, List<int> p3, List<BagItem> p4, BattleRecord p5, BattleResultStatInfo p6)
 	{
-		if (_1 != null && _1.Count > 0)
+		if (p4 != null && p4.Count > 0)
 		{
-			_0024Veb._0024Ptd(_1, GameFunctionType.GameFunctionType_RelicBattle);
+			_0024tEb._0024Rud(p4, GameFunctionType.GameFunctionType_RelicBattle);
 		}
-		RelicBattleEntryInfo relicBattleEntryInfo = _0024veb._0024qEE(_1);
-		ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleLevelInfo(_1);
+		RelicBattleEntryInfo relicBattleEntryInfo = _0024SEb._0024GgE(p1);
+		ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleLevelInfo(p2);
 		if (relicBattleEntryInfo == null || configDataRelicBattleLevelInfo == null)
 		{
 			return;
 		}
-		if (!_0024veb._0024sEE(_1, _1).FirstPass)
+		if (!_0024SEb._0024IgE(p1, p2).FirstPass)
 		{
 			foreach (int lowDifficultyLevel in relicBattleEntryInfo.Config.GetLowDifficultyLevels(configDataRelicBattleLevelInfo))
 			{
-				if (!_0024veb._0024sEE(_1, lowDifficultyLevel).FirstPass)
+				if (!_0024SEb._0024IgE(p1, lowDifficultyLevel).FirstPass)
 				{
-					_0024veb._0024tEE(_1, lowDifficultyLevel);
+					_0024SEb._0024JgE(p1, lowDifficultyLevel);
 				}
 			}
 		}
-		RelicBattleLevelRecordInfo relicBattleLevelRecordInfo = _0024eEc(_1, _1, _1.m_battleSceneId, _1, _1, _1);
+		RelicBattleLevelRecordInfo relicBattleLevelRecordInfo = _0024sfc(p1, p2, p5.m_battleSceneId, p3, p5, p6);
 		if (relicBattleLevelRecordInfo != null)
 		{
-			int num = relicBattleEntryInfo._0024IKb(relicBattleEntryInfo.Config.GetLevelIdsOfDiff2(configDataRelicBattleLevelInfo.Difficulty));
-			if (num > relicBattleEntryInfo._0024JKb(configDataRelicBattleLevelInfo.Difficulty))
+			int num = relicBattleEntryInfo._0024Olb(relicBattleEntryInfo.Config.GetLevelIdsOfDiff2(configDataRelicBattleLevelInfo.Difficulty));
+			if (num > relicBattleEntryInfo._0024Plb(configDataRelicBattleLevelInfo.Difficulty))
 			{
-				_0024veb._0024uEE(_1, configDataRelicBattleLevelInfo.Difficulty, num);
+				_0024SEb._0024KgE(p1, configDataRelicBattleLevelInfo.Difficulty, num);
 			}
-			if (relicBattleLevelRecordInfo.Damage > relicBattleEntryInfo._0024JKb(configDataRelicBattleLevelInfo.Difficulty))
+			if (relicBattleLevelRecordInfo.Damage > relicBattleEntryInfo._0024Plb(configDataRelicBattleLevelInfo.Difficulty))
 			{
-				_0024veb._0024UEE(_1, configDataRelicBattleLevelInfo.Difficulty, relicBattleLevelRecordInfo.Damage);
+				_0024SEb._0024lgE(p1, configDataRelicBattleLevelInfo.Difficulty, relicBattleLevelRecordInfo.Damage);
 				if (configDataRelicBattleLevelInfo.Difficulty == relicBattleEntryInfo.Config.RankDifficulty)
 				{
-					_0024veb._0024vEE(_1, relicBattleLevelRecordInfo.RelicCharId);
+					_0024SEb._0024LgE(p1, relicBattleLevelRecordInfo.RelicCharId);
 				}
 			}
-			if (relicBattleLevelRecordInfo.SkillDamage > relicBattleEntryInfo._0024kKb(configDataRelicBattleLevelInfo.Difficulty))
+			if (relicBattleLevelRecordInfo.SkillDamage > relicBattleEntryInfo._0024qlb(configDataRelicBattleLevelInfo.Difficulty))
 			{
-				_0024veb._0024VEE(_1, configDataRelicBattleLevelInfo.Difficulty, relicBattleLevelRecordInfo.SkillDamage);
+				_0024SEb._0024mgE(p1, configDataRelicBattleLevelInfo.Difficulty, relicBattleLevelRecordInfo.SkillDamage);
 				if (configDataRelicBattleLevelInfo.Difficulty == relicBattleEntryInfo.Config.RankDifficulty)
 				{
-					_0024veb._0024wEE(_1, relicBattleLevelRecordInfo.RelicCharId);
+					_0024SEb._0024MgE(p1, relicBattleLevelRecordInfo.RelicCharId);
 				}
 			}
 		}
-		_0024EEc(_1, _1, _1.m_battleSceneId, _1, _1);
+		_0024Sfc(p1, p2, p5.m_battleSceneId, p5, p6);
 	}
 
-	public void _0024eZd(int _1, int _1)
+	public void _0024gAD(int p1, int p2)
 	{
-		_0024gEc(_1, _1);
+		_0024ufc(p1, p2);
 	}
 
-	public IEnumerable<RelicBattleEntryInfo> _0024EZd()
+	public IEnumerable<RelicBattleEntryInfo> _0024GAD()
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		foreach (RelicBattleEntryInfo item in _0024veb._0024PEE())
+		DateTime dateTime = m_compBasicCtxBase._0024PUd();
+		foreach (RelicBattleEntryInfo item in _0024SEb._0024ggE())
 		{
 			if (dateTime >= item.EndTime)
 			{
@@ -99,48 +99,48 @@ public class GamePlayerCompRelicBattle : GamePlayerCompRelicBattleBase, IGamePla
 		}
 	}
 
-	public IEnumerable<int> _0024fZd()
+	public IEnumerable<int> _0024hAD()
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		foreach (RelicBattleEntryInfo item in _0024veb._0024PEE())
+		DateTime p = m_compBasicCtxBase._0024PUd();
+		foreach (RelicBattleEntryInfo item in _0024SEb._0024ggE())
 		{
-			if (item._0024iKb(dateTime))
+			if (item._0024olb(p))
 			{
 				yield return item.Id;
 			}
 		}
 	}
 
-	public int _0024FZd()
+	public int _0024HAD()
 	{
-		return _0024CEc();
+		return _0024Qfc();
 	}
 
-	public int _0024gZd()
+	public int _0024iAD()
 	{
-		return _0024dEc();
+		return _0024rfc();
 	}
 
-	public int _0024GZd()
+	public int _0024IAD()
 	{
-		return _0024DEc();
+		return _0024Rfc();
 	}
 
-	public bool _0024QSd(BattleType _1, List<int> _1)
+	public bool _0024STd(BattleType p1, List<int> p2)
 	{
 		return true;
 	}
 
-	public bool _0024rSd(BattleType _1)
+	public bool _0024tTd(BattleType p1)
 	{
 		return false;
 	}
 
-	public void _0024RSd(BattleType _1, bool _1, ref bool _1, List<int> _1)
+	public void _0024TTd(BattleType p1, bool p2, ref bool p3, List<int> p4)
 	{
 	}
 
-	public bool _0024sSd(BattleType _1, int _1)
+	public bool _0024uTd(BattleType p1, int p2)
 	{
 		return true;
 	}

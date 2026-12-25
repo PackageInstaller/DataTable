@@ -83,7 +83,7 @@ public sealed class ConfigDataYunShanGuardInfo : IMessage<ConfigDataYunShanGuard
 		}
 	}
 
-	public string BuffDesc => ConfigDataUtils._0024MGb(BuffDescStrKey);
+	public string BuffDesc => ConfigDataUtils._0024Shb(BuffDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataYunShanGuardInfo()
@@ -91,14 +91,14 @@ public sealed class ConfigDataYunShanGuardInfo : IMessage<ConfigDataYunShanGuard
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataYunShanGuardInfo(ConfigDataYunShanGuardInfo _1)
+	public ConfigDataYunShanGuardInfo(ConfigDataYunShanGuardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Buff_ = _1.Buff_.Clone();
-		Icon_ = _1.Icon_;
-		BuffDescStrKey_ = _1.BuffDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Buff_ = p1.Buff_.Clone();
+		Icon_ = p1.Icon_;
+		BuffDescStrKey_ = p1.BuffDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -108,39 +108,39 @@ public sealed class ConfigDataYunShanGuardInfo : IMessage<ConfigDataYunShanGuard
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataYunShanGuardInfo);
+		return Equals(p1 as ConfigDataYunShanGuardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataYunShanGuardInfo _1)
+	public bool Equals(ConfigDataYunShanGuardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Buff_.Equals(_1.Buff_))
+		if (!Buff_.Equals(p1.Buff_))
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (BuffDescStrKey != _1.BuffDescStrKey)
+		if (BuffDescStrKey != p1.BuffDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -174,27 +174,27 @@ public sealed class ConfigDataYunShanGuardInfo : IMessage<ConfigDataYunShanGuard
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Buff_.WriteTo(_1, _repeated_Buff_codec);
+		Buff_.WriteTo(p1, _repeated_Buff_codec);
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(34);
+			p1.WriteString(Icon);
 		}
 		if (BuffDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(BuffDescStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(BuffDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -223,20 +223,20 @@ public sealed class ConfigDataYunShanGuardInfo : IMessage<ConfigDataYunShanGuard
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataYunShanGuardInfo _1)
+	public void MergeFrom(ConfigDataYunShanGuardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Buff_ == CommonFields.DefaultInts)
 		{
 			Buff_ = CommonFields.TempInts;
-			Buff_.Add(_1.Buff_);
+			Buff_.Add(p1.Buff_);
 			if (Buff_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -248,39 +248,39 @@ public sealed class ConfigDataYunShanGuardInfo : IMessage<ConfigDataYunShanGuard
 		}
 		else
 		{
-			Buff_.Add(_1.Buff_);
+			Buff_.Add(p1.Buff_);
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.BuffDescStrKey.Length != 0)
+		if (p1.BuffDescStrKey.Length != 0)
 		{
-			BuffDescStrKey = _1.BuffDescStrKey;
+			BuffDescStrKey = p1.BuffDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (Buff_ == CommonFields.DefaultInts)
 				{
 					Buff_ = CommonFields.TempInts;
-					Buff_.AddEntriesFrom(_1, _repeated_Buff_codec);
+					Buff_.AddEntriesFrom(p1, _repeated_Buff_codec);
 					if (Buff_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -292,14 +292,14 @@ public sealed class ConfigDataYunShanGuardInfo : IMessage<ConfigDataYunShanGuard
 				}
 				else
 				{
-					Buff_.AddEntriesFrom(_1, _repeated_Buff_codec);
+					Buff_.AddEntriesFrom(p1, _repeated_Buff_codec);
 				}
 				break;
 			case 34u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				BuffDescStrKey = string.Intern(_1.ReadString());
+				BuffDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

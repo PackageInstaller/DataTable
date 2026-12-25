@@ -71,13 +71,13 @@ public sealed class OperationalActivityGainRewardReq : IMessage<OperationalActiv
 	}
 
 	[DebuggerNonUserCode]
-	public OperationalActivityGainRewardReq(OperationalActivityGainRewardReq _1)
+	public OperationalActivityGainRewardReq(OperationalActivityGainRewardReq p1)
 		: this()
 	{
-		InstanceId_ = _1.InstanceId_;
-		MissionIndex_ = _1.MissionIndex_;
-		RewardExt_ = _1.RewardExt_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceId_ = p1.InstanceId_;
+		MissionIndex_ = p1.MissionIndex_;
+		RewardExt_ = p1.RewardExt_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class OperationalActivityGainRewardReq : IMessage<OperationalActiv
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as OperationalActivityGainRewardReq);
+		return Equals(p1 as OperationalActivityGainRewardReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(OperationalActivityGainRewardReq _1)
+	public bool Equals(OperationalActivityGainRewardReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (MissionIndex != _1.MissionIndex)
+		if (MissionIndex != p1.MissionIndex)
 		{
 			return false;
 		}
-		if (!RewardExt_.Equals(_1.RewardExt_))
+		if (!RewardExt_.Equals(p1.RewardExt_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class OperationalActivityGainRewardReq : IMessage<OperationalActiv
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(InstanceId);
 		}
 		if (MissionIndex != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(MissionIndex);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(MissionIndex);
 		}
-		RewardExt_.WriteTo(_1, _repeated_RewardExt_codec);
+		RewardExt_.WriteTo(p1, _repeated_RewardExt_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class OperationalActivityGainRewardReq : IMessage<OperationalActiv
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(OperationalActivityGainRewardReq _1)
+	public void MergeFrom(OperationalActivityGainRewardReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.InstanceId != 0L)
+			if (p1.InstanceId != 0L)
 			{
-				InstanceId = _1.InstanceId;
+				InstanceId = p1.InstanceId;
 			}
-			if (_1.MissionIndex != 0)
+			if (p1.MissionIndex != 0)
 			{
-				MissionIndex = _1.MissionIndex;
+				MissionIndex = p1.MissionIndex;
 			}
-			RewardExt_.Add(_1.RewardExt_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			RewardExt_.Add(p1.RewardExt_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			case 16u:
-				MissionIndex = _1.ReadInt32();
+				MissionIndex = p1.ReadInt32();
 				break;
 			case 26u:
-				RewardExt_.AddEntriesFrom(_1, _repeated_RewardExt_codec);
+				RewardExt_.AddEntriesFrom(p1, _repeated_RewardExt_codec);
 				break;
 			}
 		}

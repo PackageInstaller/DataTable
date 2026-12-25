@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SimulationGamePerformanceTuneUITask(string _1) : UITask(typeof(SimulationGamePerformanceTuneUITask).Name)
+public sealed class SimulationGamePerformanceTuneUITask(string p1) : UITask(typeof(SimulationGamePerformanceTuneUITask).Name)
 {
 	private SimulationGamePerformanceTuneUIController m_mainCtrl;
 
@@ -38,10 +38,10 @@ public sealed class SimulationGamePerformanceTuneUITask(string _1) : UITask(type
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SimulationGamePerformanceTuneUITask StartUITask(UIIntent _1)
+	public static SimulationGamePerformanceTuneUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "SimulationGamePerformanceTuneUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is SimulationGamePerformanceTuneUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, "SimulationGamePerformanceTuneUITask");
+		if (!(UIManager.Instance.StartUITask(p2, p2: true) is SimulationGamePerformanceTuneUITask result))
 		{
 			Debug.LogError("start SimulationGamePerformanceTuneUITask error! ");
 			return null;
@@ -49,9 +49,9 @@ public sealed class SimulationGamePerformanceTuneUITask(string _1) : UITask(type
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -64,9 +64,9 @@ public sealed class SimulationGamePerformanceTuneUITask(string _1) : UITask(type
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -120,7 +120,7 @@ public sealed class SimulationGamePerformanceTuneUITask(string _1) : UITask(type
 		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: true));
 			LoadTuneList();
 		}
 		m_mainCtrl.UpdateTuneList(m_tuneList, flag);
@@ -139,19 +139,19 @@ public sealed class SimulationGamePerformanceTuneUITask(string _1) : UITask(type
 		}
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnTuneItemClick(SimulationGameTuneTitleInfo _1)
+	private void OnTuneItemClick(SimulationGameTuneTitleInfo p1)
 	{
-		SimulationGameAssignActorUITask.StartUITask(m_currIntent, _1);
-		PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		SimulationGameAssignActorUITask.StartUITask(m_currIntent, p1);
+		PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
@@ -163,12 +163,12 @@ public sealed class SimulationGamePerformanceTuneUITask(string _1) : UITask(type
 		if (simulationGameInfo != null)
 		{
 			m_tuneList = new List<SimulationGameTuneTitleInfo>(simulationGameInfo.UnlockedTuneTitles.Values);
-			m_tuneList.Sort((SimulationGameTuneTitleInfo simulationGameTuneTitleInfo, SimulationGameTuneTitleInfo simulationGameTuneTitleInfo2) =>
+			m_tuneList.Sort((SimulationGameTuneTitleInfo p1, SimulationGameTuneTitleInfo p2) =>
 			{
-				int num = ((simulationGameTuneTitleInfo.Conf != null) ? simulationGameTuneTitleInfo.Conf.Sort : 0);
-				int num2 = ((simulationGameTuneTitleInfo2.Conf != null) ? simulationGameTuneTitleInfo2.Conf.Sort : 0);
-				int num3 = ((simulationGameTuneTitleInfo.Conf != null) ? simulationGameTuneTitleInfo.Conf.ID : 0);
-				int num4 = ((simulationGameTuneTitleInfo2.Conf != null) ? simulationGameTuneTitleInfo2.Conf.ID : 0);
+				int num = ((p1.Conf != null) ? p1.Conf.Sort : 0);
+				int num2 = ((p2.Conf != null) ? p2.Conf.Sort : 0);
+				int num3 = ((p1.Conf != null) ? p1.Conf.ID : 0);
+				int num4 = ((p2.Conf != null) ? p2.Conf.ID : 0);
 				return (num != num2) ? (num - num2) : (num3 - num4);
 			});
 		}

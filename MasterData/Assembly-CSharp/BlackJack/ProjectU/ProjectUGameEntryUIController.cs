@@ -82,49 +82,49 @@ public class ProjectUGameEntryUIController : UIControllerBase
 		MsgBoxCtrl = GameObjectUtility.AddControllerToGameObject<ProjectUGameEntryMsgBoxUICtrl>(MsgBox);
 	}
 
-	public void SetEntryLoc(ProjectUGameEntryLoc _1)
+	public void SetEntryLoc(ProjectUGameEntryLoc p1)
 	{
-		m_downloadText.text = _1[ProjectUGameEntryLoc_EText.DownloadingUpdates];
-		m_healthGameNotice1.text = _1[ProjectUGameEntryLoc_EText.HealthGameNotice1];
-		m_healthGameNotice2.text = _1[ProjectUGameEntryLoc_EText.HealthGameNotice2];
-		m_reminder_part1.text = _1[ProjectUGameEntryLoc_EText.ReminderPart1];
-		m_reminder_part2.text = _1[ProjectUGameEntryLoc_EText.ReminderPart2];
-		m_dontShowThisLogin.text = _1[ProjectUGameEntryLoc_EText.DontShowThisLogin];
-		m_confirm.text = _1[ProjectUGameEntryLoc_EText.Confirm];
-		m_cancel.text = _1[ProjectUGameEntryLoc_EText.Cancel];
+		m_downloadText.text = p1[ProjectUGameEntryLoc_EText.DownloadingUpdates];
+		m_healthGameNotice1.text = p1[ProjectUGameEntryLoc_EText.HealthGameNotice1];
+		m_healthGameNotice2.text = p1[ProjectUGameEntryLoc_EText.HealthGameNotice2];
+		m_reminder_part1.text = p1[ProjectUGameEntryLoc_EText.ReminderPart1];
+		m_reminder_part2.text = p1[ProjectUGameEntryLoc_EText.ReminderPart2];
+		m_dontShowThisLogin.text = p1[ProjectUGameEntryLoc_EText.DontShowThisLogin];
+		m_confirm.text = p1[ProjectUGameEntryLoc_EText.Confirm];
+		m_cancel.text = p1[ProjectUGameEntryLoc_EText.Cancel];
 	}
 
 	public UIProcess CreateShowUIProcess()
 	{
 		if (m_commonUIState != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: true);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
-	public void SetMsg(string _1)
+	public void SetMsg(string p1)
 	{
-		msMsg = _1;
-		Msg.text = _1;
-		ProcessBarTxt.gameObject.SetActiveSafely(_1: false);
+		msMsg = p1;
+		Msg.text = p1;
+		ProcessBarTxt.gameObject.SetActiveSafely(p2: false);
 	}
 
-	public void SetProcessBar(bool _1, float _1)
+	public void SetProcessBar(bool p1, float p2)
 	{
-		ProcessBar.gameObject.SetActive(_1);
-		ProcessBar.value = _1;
+		ProcessBar.gameObject.SetActive(p1);
+		ProcessBar.value = p2;
 	}
 
-	public void SetProcessBarTxt(string _1)
+	public void SetProcessBarTxt(string p1)
 	{
-		ProcessBarTxt.gameObject.SetActiveSafely(_1: true);
-		ProcessBarTxt.text = _1;
+		ProcessBarTxt.gameObject.SetActiveSafely(p2: true);
+		ProcessBarTxt.text = p1;
 	}
 
 	public void Update()

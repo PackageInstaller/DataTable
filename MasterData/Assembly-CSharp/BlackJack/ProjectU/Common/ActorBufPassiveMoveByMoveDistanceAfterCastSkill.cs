@@ -5,63 +5,63 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufPassiveMoveByMoveDistanceAfterCastSkill : ActorBufPassiveMoveBase
 {
-	public ActorBufPassiveMoveByMoveDistanceAfterCastSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufPassiveMoveByMoveDistanceAfterCastSkill(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override int _0024emC()
+	protected override int _0024BnC()
 	{
-		int val = _0024jq() / _0024kq();
-		return _0024Jq() + Math.Min(val, _0024Kq());
+		int val = _0024Jq() / _0024Kq();
+		return _0024kq() + Math.Min(val, _0024lq());
 	}
 
-	private int _0024jq()
+	private int _0024Jq()
 	{
-		return m_owner._0024CjC();
+		return m_owner._0024YJC();
 	}
 
-	protected override PassiveMoveType _0024uKC()
+	protected override PassiveMoveType _0024RLC()
 	{
 		return (PassiveMoveType)m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int? _0024UKC()
+	protected override int? _0024sLC()
 	{
-		return _0024Eq(2);
+		return _0024fq(2);
 	}
 
-	protected override int? _0024hmC()
+	protected override int? _0024EnC()
 	{
-		return _0024Eq(5);
+		return _0024fq(5);
 	}
 
-	protected override PositveMoveType _0024EmC()
+	protected override PositveMoveType _0024cnC()
 	{
 		return PositveMoveType.PositveMoveType_None;
 	}
 
-	protected override int _0024fmC()
+	protected override int _0024CnC()
 	{
 		return 0;
 	}
 
-	protected override bool _0024FmC()
+	protected override bool _0024dnC()
 	{
 		return false;
 	}
 
-	protected int _0024Jq()
+	protected int _0024kq()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024kq()
+	private int _0024Kq()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	private int _0024Kq()
+	private int _0024lq()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}

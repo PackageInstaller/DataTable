@@ -345,5 +345,9 @@ public enum GameEventIdDefine
 	SimulationRecuitActor,
 	SixXuanXuProgress,
 	TaiWuXiShuaiProgress,
+	MajorBattleFieldTargetOccupied,
+	MajorBattleFieldOccupiedGridCountChanged,
+	MajorBattleFieldEnemyDefeated,
+	MajorBattleFieldRunWon,
 	EventIdMax
 }

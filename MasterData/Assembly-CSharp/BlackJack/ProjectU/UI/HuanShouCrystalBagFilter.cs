@@ -14,53 +14,53 @@ public class HuanShouCrystalBagFilter
 		m_value = (HuanShouCrystalFilterFlag)0;
 	}
 
-	public void SetFlagOn(HuanShouCrystalFilterFlag _1)
+	public void SetFlagOn(HuanShouCrystalFilterFlag p1)
 	{
-		m_value |= _1;
+		m_value |= p1;
 	}
 
-	public void SetFlagOff(HuanShouCrystalFilterFlag _1)
+	public void SetFlagOff(HuanShouCrystalFilterFlag p1)
 	{
-		m_value &= ~_1;
+		m_value &= ~p1;
 	}
 
-	public void SetFlagsOn(params HuanShouCrystalFilterFlag[] _1)
+	public void SetFlagsOn(params HuanShouCrystalFilterFlag[] p1)
 	{
-		if (_1 != null && _1.Length != 0)
+		if (p1 != null && p1.Length != 0)
 		{
 			HuanShouCrystalFilterFlag huanShouCrystalFilterFlag = (HuanShouCrystalFilterFlag)0;
-			for (int i = 0; i < _1.Length; i++)
+			for (int i = 0; i < p1.Length; i++)
 			{
-				huanShouCrystalFilterFlag |= _1[i];
+				huanShouCrystalFilterFlag |= p1[i];
 			}
 			m_value |= huanShouCrystalFilterFlag;
 		}
 	}
 
-	public void SetFlagsOff(params HuanShouCrystalFilterFlag[] _1)
+	public void SetFlagsOff(params HuanShouCrystalFilterFlag[] p1)
 	{
-		if (_1 != null && _1.Length != 0)
+		if (p1 != null && p1.Length != 0)
 		{
 			HuanShouCrystalFilterFlag huanShouCrystalFilterFlag = (HuanShouCrystalFilterFlag)0;
-			for (int i = 0; i < _1.Length; i++)
+			for (int i = 0; i < p1.Length; i++)
 			{
-				huanShouCrystalFilterFlag |= _1[i];
+				huanShouCrystalFilterFlag |= p1[i];
 			}
 			m_value &= ~huanShouCrystalFilterFlag;
 		}
 	}
 
-	public bool IsFlagOn(HuanShouCrystalFilterFlag _1)
+	public bool IsFlagOn(HuanShouCrystalFilterFlag p1)
 	{
-		return (m_value & _1) == _1;
+		return (m_value & p1) == p1;
 	}
 
-	public bool IsFlagOff(HuanShouCrystalFilterFlag _1)
+	public bool IsFlagOff(HuanShouCrystalFilterFlag p1)
 	{
-		return (m_value & _1) == 0;
+		return (m_value & p1) == 0;
 	}
 
-	public void Filt(List<SBSectHuanShouCrystalInstance> _1, List<SBSectHuanShouCrystalInstance> _1)
+	public void Filt(List<SBSectHuanShouCrystalInstance> p1, List<SBSectHuanShouCrystalInstance> p2)
 	{
 	}
 }

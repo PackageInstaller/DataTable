@@ -7,26 +7,26 @@ public class GuildCompTalent : GuildCompTalentBase, IGuildCompTalent, IGuildComp
 {
 	private IGuildTalentDataContainer m_dc;
 
-	public GuildCompTalent(IGuildCompOwner _1, IGuildTalentDataContainer _1)
-		: base(_1, _1)
+	public GuildCompTalent(IGuildCompOwner p1, IGuildTalentDataContainer p2)
+		: base(p1, p2)
 	{
-		m_dc = _1;
+		m_dc = p2;
 	}
 
-	public bool CheckTalentLevelFull(int _1)
+	public bool CheckTalentLevelFull(int p1)
 	{
-		return _0024FG(_1);
+		return _0024FG(p1);
 	}
 
-	public bool CheckTalentPrerequestsFilled(int _1)
+	public bool CheckTalentPrerequestsFilled(int p1)
 	{
-		return _0024fG(_1);
+		return _0024fG(p1);
 	}
 
-	public void UpdateTalentLevelExp(int _1, int _1, int _1, string _1, bool _1)
+	public void UpdateTalentLevelExp(int p1, int p2, int p3, string p4, bool p5)
 	{
-		_0024EG(_1, _1, _1);
-		m_compMembersBase._0024nBC(_1, _1);
+		_0024EG(p1, p2, p3);
+		m_compMembersBase._0024iCC(p4, p5);
 	}
 
 	public int GetTalentTodayItem()

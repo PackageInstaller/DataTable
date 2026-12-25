@@ -8,9 +8,9 @@ public class FriendInviteDeclineNetTask : NetWorkTaskBase
 {
 	private List<string> m_userIDList;
 
-	public FriendInviteDeclineNetTask(List<string> _1)
+	public FriendInviteDeclineNetTask(List<string> p1)
 	{
-		m_userIDList = new List<string>(_1);
+		m_userIDList = new List<string>(p1);
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -37,9 +37,9 @@ public class FriendInviteDeclineNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendFriendDeclineReq(m_userIDList);
 	}
 
-	protected void OnFriendInviteDeclineAck(int _1)
+	protected void OnFriendInviteDeclineAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

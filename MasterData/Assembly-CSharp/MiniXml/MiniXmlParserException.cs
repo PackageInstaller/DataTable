@@ -12,10 +12,10 @@ internal class MiniXmlParserException : SystemException
 
 	public int Column => column;
 
-	public MiniXmlParserException(string _1, int _1, int _1)
-		: base($"{_1}. At ({_1},{_1})")
+	public MiniXmlParserException(string p1, int p2, int p3)
+		: base($"{p1}. At ({p2},{p3})")
 	{
-		line = _1;
-		column = _1;
+		line = p2;
+		column = p3;
 	}
 }

@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.UI;
 
 public static class UIRCollectSoundUtils
 {
-	public static int GetVoiceLength(int _1)
+	public static int GetVoiceLength(int p1)
 	{
-		ConfigDataULRBoxCDVoiceInfo configDataULRBoxCDVoiceInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCDVoiceInfo(_1);
+		ConfigDataULRBoxCDVoiceInfo configDataULRBoxCDVoiceInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCDVoiceInfo(p1);
 		float eventLength = AudioPlayUtility.GetEventLength(configDataULRBoxCDVoiceInfo.VoiceAsset);
 		if (eventLength > float.Epsilon)
 		{

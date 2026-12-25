@@ -25,11 +25,11 @@ public class YunShanMapEventController : YunShanMapEventControllerBase, IPointer
 		}
 	}
 
-	public static YunShanMapEventController CreateEventController(YunShanMapEventDesc _1, YunShanMapSceneController _1)
+	public static YunShanMapEventController CreateEventController(YunShanMapEventDesc p1, YunShanMapSceneController p2)
 	{
-		YunShanMapEventController yunShanMapEventController = _1.gameObject.AddComponent<YunShanMapEventController>();
-		yunShanMapEventController.Init(_1);
-		yunShanMapEventController.m_container = _1;
+		YunShanMapEventController yunShanMapEventController = p1.gameObject.AddComponent<YunShanMapEventController>();
+		yunShanMapEventController.Init(p1);
+		yunShanMapEventController.m_container = p2;
 		return yunShanMapEventController;
 	}
 
@@ -41,7 +41,7 @@ public class YunShanMapEventController : YunShanMapEventControllerBase, IPointer
 			GameObject asset = AssetUtility.GetAsset<GameObject>(m_config.BubbleResPath);
 			if (asset != null)
 			{
-				GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, m_desc.m_bubbleDummy, _1: false);
+				GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, m_desc.m_bubbleDummy, p3: false);
 				gameObject.transform.localScale = Vector3.one;
 				gameObject.transform.localPosition = Vector3.zero;
 			}
@@ -97,7 +97,7 @@ public class YunShanMapEventController : YunShanMapEventControllerBase, IPointer
 		return false;
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if (IsRunning)
 		{
@@ -111,6 +111,6 @@ public class YunShanMapEventController : YunShanMapEventControllerBase, IPointer
 
 	private void HandleEvent()
 	{
-		m_container.HandleEvent(this, _1: false);
+		m_container.HandleEvent(this, p2: false);
 	}
 }

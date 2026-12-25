@@ -95,14 +95,14 @@ public sealed class CharacterStarCrystalReforgeAck : IMessage<CharacterStarCryst
 	}
 
 	[DebuggerNonUserCode]
-	public CharacterStarCrystalReforgeAck(CharacterStarCrystalReforgeAck _1)
+	public CharacterStarCrystalReforgeAck(CharacterStarCrystalReforgeAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CharacterId_ = _1.CharacterId_;
-		SlotId_ = _1.SlotId_;
-		StarCrystalId_ = _1.StarCrystalId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CharacterId_ = p1.CharacterId_;
+		SlotId_ = p1.SlotId_;
+		StarCrystalId_ = p1.StarCrystalId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class CharacterStarCrystalReforgeAck : IMessage<CharacterStarCryst
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CharacterStarCrystalReforgeAck);
+		return Equals(p1 as CharacterStarCrystalReforgeAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CharacterStarCrystalReforgeAck _1)
+	public bool Equals(CharacterStarCrystalReforgeAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (SlotId != _1.SlotId)
+		if (SlotId != p1.SlotId)
 		{
 			return false;
 		}
-		if (StarCrystalId != _1.StarCrystalId)
+		if (StarCrystalId != p1.StarCrystalId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class CharacterStarCrystalReforgeAck : IMessage<CharacterStarCryst
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CharacterId);
 		}
 		if (SlotId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SlotId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SlotId);
 		}
 		if (StarCrystalId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StarCrystalId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StarCrystalId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class CharacterStarCrystalReforgeAck : IMessage<CharacterStarCryst
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CharacterStarCrystalReforgeAck _1)
+	public void MergeFrom(CharacterStarCrystalReforgeAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.CharacterId != 0)
+			if (p1.CharacterId != 0)
 			{
-				CharacterId = _1.CharacterId;
+				CharacterId = p1.CharacterId;
 			}
-			if (_1.SlotId != 0)
+			if (p1.SlotId != 0)
 			{
-				SlotId = _1.SlotId;
+				SlotId = p1.SlotId;
 			}
-			if (_1.StarCrystalId != 0)
+			if (p1.StarCrystalId != 0)
 			{
-				StarCrystalId = _1.StarCrystalId;
+				StarCrystalId = p1.StarCrystalId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 24u:
-				SlotId = _1.ReadInt32();
+				SlotId = p1.ReadInt32();
 				break;
 			case 32u:
-				StarCrystalId = _1.ReadInt32();
+				StarCrystalId = p1.ReadInt32();
 				break;
 			}
 		}

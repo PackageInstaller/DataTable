@@ -68,78 +68,78 @@ public class HuanShouCrystalGrowBagItemUIController : UIControllerBase
 		EventOnClick = null;
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectObj.SetActiveSafely(_1);
+		m_selectObj.SetActiveSafely(p1);
 	}
 
-	public void Refresh(SBSectHuanShouCrystalInstance _1, long _1, bool _1)
+	public void Refresh(SBSectHuanShouCrystalInstance p1, long p2, bool p3)
 	{
-		m_crystal = _1;
-		m_rootStateCtrl.SetToUIStateExtra(_1 ? "Select" : "Activate", true);
+		m_crystal = p1;
+		m_rootStateCtrl.SetToUIStateExtra(p3 ? "Select" : "Activate", p2: true);
 		RefreshIcon();
 		RefreshLevel();
 		RefreshStage();
 		RefreshResetTag();
 		RefreshNewTag();
-		SetSelect(_1 != null && _1._0024gme() == _1);
+		SetSelect(p1 != null && p1._0024vne() == p2);
 	}
 
 	public void SetEmpty()
 	{
 		m_crystal = null;
-		m_rootStateCtrl.SetToUIStateExtra("Empty", true);
-		SetSelect(_1: false);
+		m_rootStateCtrl.SetToUIStateExtra("Empty", p2: true);
+		SetSelect(p1: false);
 	}
 
 	public void SetAdd()
 	{
 		m_crystal = null;
-		m_rootStateCtrl.SetToUIStateExtra("Inactivate", true);
-		SetSelect(_1: false);
+		m_rootStateCtrl.SetToUIStateExtra("Inactivate", p2: true);
+		SetSelect(p1: false);
 	}
 
 	private void RefreshIcon()
 	{
-		string text = string.Empty;
+		string p = string.Empty;
 		if (m_crystal != null)
 		{
-			ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024Fme();
+			ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024Une();
 			if (configDataSBSectHuanShouCrystalInfo != null)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataSBSectHuanShouCrystalInfo.ID);
 				if (configDataItemInfo != null)
 				{
-					text = configDataItemInfo.ItemIcon;
+					p = configDataItemInfo.ItemIcon;
 				}
 			}
 		}
-		m_iconImg.SetSpriteSafely(text);
+		m_iconImg.SetSpriteSafely(p);
 	}
 
 	private void RefreshLevel()
 	{
-		int num = ((m_crystal != null) ? m_crystal._0024Gme() : 0);
+		int num = ((m_crystal != null) ? m_crystal._0024Vne() : 0);
 		m_levelTxt.text = num.ToString();
 	}
 
 	private void RefreshStage()
 	{
-		int num = ((m_crystal == null) ? 1 : (m_crystal._0024hme() + 1));
+		int num = ((m_crystal == null) ? 1 : (m_crystal._0024wne() + 1));
 		m_stageNumStateCtrl.SetToUIStateExtra(num.ToString());
 	}
 
 	private void RefreshResetTag()
 	{
-		m_resetTagRoot.SetActiveSafely(m_crystal != null && m_crystal._0024jme());
+		m_resetTagRoot.SetActiveSafely(m_crystal != null && m_crystal._0024yne());
 	}
 
 	private void RefreshNewTag()
 	{
-		m_newTagObj.SetActiveSafely(_1: false);
+		m_newTagObj.SetActiveSafely(p2: false);
 	}
 
-	private void OnItemBtnClick(UIControllerBase _1)
+	private void OnItemBtnClick(UIControllerBase p1)
 	{
 		if (EventOnClick != null)
 		{
@@ -147,9 +147,9 @@ public class HuanShouCrystalGrowBagItemUIController : UIControllerBase
 		}
 	}
 
-	private void ScrollCellIndex(int _1)
+	private void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnUpdate != null)
 		{
 			EventOnUpdate(this);

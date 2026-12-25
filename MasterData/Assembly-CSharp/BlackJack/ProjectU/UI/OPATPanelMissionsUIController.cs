@@ -25,44 +25,44 @@ public class OPATPanelMissionsUIController : MonoBehaviour
 		m_missionItemPrefab.gameObject.AddComponent<OPATItemMissionUIController>();
 	}
 
-	public void UpdateInfo(ILBOperationalActivityBase _1, Action<ILBOperationalActivityBase, ActivityParam> _1)
+	public void UpdateInfo(ILBOperationalActivityBase p1, Action<ILBOperationalActivityBase, ActivityParam> p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		m_tempInfo = _1;
+		m_tempInfo = p1;
 		m_tempList.Clear();
-		m_tempList.AddRange(_1._0024QIe().OperationalActivityParms);
+		m_tempList.AddRange(p1._0024Fke().OperationalActivityParms);
 		m_tempList.Sort(SortMissionItem);
 		for (int i = 0; i < m_tempList.Count; i++)
 		{
-			ActivityParam activityParam = m_tempList.get_Item(i);
+			ActivityParam p3 = m_tempList.get_Item(i);
 			OPATItemMissionUIController itemCtrl = GetItemCtrl(i);
 			if (itemCtrl != null)
 			{
-				itemCtrl.SetInfo(_1, activityParam, _1);
+				itemCtrl.SetInfo(p1, p3, p2);
 			}
 		}
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_missionItemsParent.gameObject, m_tempList.Count);
 	}
 
-	private int SortMissionItem(ActivityParam _1, ActivityParam _1)
+	private int SortMissionItem(ActivityParam p1, ActivityParam p2)
 	{
-		int num = ((OperateActivityUIUtil.GetMissionStatus(m_tempInfo, _1) == OperationalActivityMissionStatus.GetReward) ? 1 : 0);
-		int num2 = ((OperateActivityUIUtil.GetMissionStatus(m_tempInfo, _1) == OperationalActivityMissionStatus.GetReward) ? 1 : 0);
+		int num = ((OperateActivityUIUtil.GetMissionStatus(m_tempInfo, p1) == OperationalActivityMissionStatus.GetReward) ? 1 : 0);
+		int num2 = ((OperateActivityUIUtil.GetMissionStatus(m_tempInfo, p2) == OperationalActivityMissionStatus.GetReward) ? 1 : 0);
 		if (num != num2)
 		{
 			return num - num2;
 		}
-		return m_tempInfo._0024QIe().OperationalActivityParms.IndexOf(_1) - m_tempInfo._0024QIe().OperationalActivityParms.IndexOf(_1);
+		return m_tempInfo._0024Fke().OperationalActivityParms.IndexOf(p1) - m_tempInfo._0024Fke().OperationalActivityParms.IndexOf(p2);
 	}
 
-	private OPATItemMissionUIController GetItemCtrl(int _1)
+	private OPATItemMissionUIController GetItemCtrl(int p1)
 	{
-		if (m_missionItemsParent.childCount > _1)
+		if (m_missionItemsParent.childCount > p1)
 		{
-			return m_missionItemsParent.GetChild(_1).GetComponent<OPATItemMissionUIController>();
+			return m_missionItemsParent.GetChild(p1).GetComponent<OPATItemMissionUIController>();
 		}
 		return GameObjectInstanteUtil.Instantiate(m_missionItemPrefab, m_missionItemsParent).GetComponent<OPATItemMissionUIController>();
 	}

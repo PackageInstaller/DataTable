@@ -20,18 +20,18 @@ public class SoulAbyssNewHardSceneController : UIControllerBase
 	[AutoBind("./Chatacter", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_characterRoot;
 
-	public void SetActor(AbyssChallengeRoundInfo _1, int _1)
+	public void SetActor(AbyssChallengeRoundInfo p1, int p2)
 	{
-		ConfigDataAbysslChallengeHalfPartInfo configDataAbysslChallengeHalfPartInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(_1);
+		ConfigDataAbysslChallengeHalfPartInfo configDataAbysslChallengeHalfPartInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(p2);
 		ConfigDataAbysslChallengeBattleSceneInfo configDataAbysslChallengeBattleSceneInfo = null;
 		if (configDataAbysslChallengeHalfPartInfo.IsFirstHalf)
 		{
-			ConfigDataAbysslChallengeBattlePoolInfo configDataAbysslChallengeBattlePoolInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattlePoolInfo(_1.FirstBattlePoolId);
+			ConfigDataAbysslChallengeBattlePoolInfo configDataAbysslChallengeBattlePoolInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattlePoolInfo(p1.FirstBattlePoolId);
 			configDataAbysslChallengeBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattleSceneInfo(configDataAbysslChallengeBattlePoolInfo.BattleSceneId);
 		}
 		else
 		{
-			configDataAbysslChallengeBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattleSceneInfo(_1.SecondBattleSceneId);
+			configDataAbysslChallengeBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattleSceneInfo(p1.SecondBattleSceneId);
 		}
 		if (configDataAbysslChallengeBattleSceneInfo != null && (!(m_actor != null) || m_charId != configDataAbysslChallengeBattleSceneInfo.CharId))
 		{
@@ -53,9 +53,9 @@ public class SoulAbyssNewHardSceneController : UIControllerBase
 		m_charId = 0;
 	}
 
-	private NormalSceneActor AddActor(int _1, int _1, int _1, Transform _1)
+	private NormalSceneActor AddActor(int p1, int p2, int p3, Transform p4)
 	{
-		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(_1, _1, _1, _1);
+		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(p1, p3, p2, p4);
 		normalSceneActor.transform.localPosition = Vector3.zero;
 		normalSceneActor.transform.localRotation = Quaternion.Euler(Vector3.zero);
 		return normalSceneActor;

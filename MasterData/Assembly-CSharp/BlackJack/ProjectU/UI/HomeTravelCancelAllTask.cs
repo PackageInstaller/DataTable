@@ -33,10 +33,10 @@ public sealed class HomeTravelCancelAllTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendHomeTravelCancelAllReq();
 	}
 
-	private void OnHomeTravelCancelAllAck(int _1, List<BagItem> _1)
+	private void OnHomeTravelCancelAllAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_items = _1;
+		Result = p1;
+		m_items = p2;
 		OnTransactionComplete();
 	}
 }

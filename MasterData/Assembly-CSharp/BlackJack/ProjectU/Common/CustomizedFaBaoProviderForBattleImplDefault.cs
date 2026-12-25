@@ -6,47 +6,47 @@ namespace BlackJack.ProjectU.Common;
 
 public class CustomizedFaBaoProviderForBattleImplDefault : ICustomizedFaBaoProviderForBattle
 {
-	private IEnumerable<BattleType> _0024dJd()
+	private IEnumerable<BattleType> _0024fKd()
 	{
 		yield break;
 	}
 
-	IEnumerable<BattleType> ICustomizedFaBaoProviderForBattle._0024aKd()
+	IEnumerable<BattleType> ICustomizedFaBaoProviderForBattle._0024cLd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $dJd
-		return this._0024dJd();
+		//ILSpy generated this explicit interface implementation from .override directive in $fKd
+		return this._0024fKd();
 	}
 
-	private bool _0024DJd(BattleType _1)
+	private bool _0024FKd(BattleType p1)
 	{
 		return false;
 	}
 
-	bool ICustomizedFaBaoProviderForBattle._0024AKd(BattleType _1)
+	bool ICustomizedFaBaoProviderForBattle._0024CLd(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $DJd
-		return this._0024DJd(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $FKd
+		return this._0024FKd(p1);
 	}
 
-	private void _0024eJd(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	private void _0024gKd(BattleType p1, PlayerTeamBattleFormationInfo p2)
 	{
 		throw new NotSupportedException();
 	}
 
-	void ICustomizedFaBaoProviderForBattle._0024bKd(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	void ICustomizedFaBaoProviderForBattle._0024dLd(BattleType p1, PlayerTeamBattleFormationInfo p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $eJd
-		this._0024eJd(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $gKd
+		this._0024gKd(p1, p2);
 	}
 
-	private bool _0024EJd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	private bool _0024GKd(BattleType p1, PlayerTeamBattleFormationInfo p2, out int p3)
 	{
 		throw new NotSupportedException();
 	}
 
-	bool ICustomizedFaBaoProviderForBattle._0024BKd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	bool ICustomizedFaBaoProviderForBattle._0024DLd(BattleType p1, PlayerTeamBattleFormationInfo p2, out int p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $EJd
-		return this._0024EJd(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $GKd
+		return this._0024GKd(p1, p2, out p3);
 	}
 }

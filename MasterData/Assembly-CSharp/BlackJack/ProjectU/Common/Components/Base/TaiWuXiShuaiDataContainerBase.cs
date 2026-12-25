@@ -9,136 +9,136 @@ public class TaiWuXiShuaiDataContainerBase : ITaiWuXiShuaiDataContainerBase
 {
 	protected TaiWuXiShuaiDataSectionBase m_dsBase;
 
-	public virtual void _0024lfD(TaiWuXiShuaiDataSectionBase _1)
+	public virtual void _0024ngD(TaiWuXiShuaiDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public TaiWuXiShuaiEntryInfo _0024bIE(int _1)
+	public TaiWuXiShuaiEntryInfo _0024RJE(int p1)
 	{
-		if (!m_dsBase.m_entryInfos.TryGetValue(_1, out var value))
+		if (!m_dsBase.m_entryInfos.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public bool _0024BIE(int _1)
+	public bool _0024sJE(int p1)
 	{
-		if (m_dsBase.m_entryInfos.ContainsKey(_1))
+		if (m_dsBase.m_entryInfos.ContainsKey(p1))
 		{
 			return false;
 		}
-		m_dsBase.m_entryInfos.set_Item(_1, new TaiWuXiShuaiEntryInfo
+		m_dsBase.m_entryInfos.set_Item(p1, new TaiWuXiShuaiEntryInfo
 		{
-			EntryId = _1
+			EntryId = p1
 		});
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 		return true;
 	}
 
-	public bool _0024cIE(int _1)
+	public bool _0024SJE(int p1)
 	{
-		if (!m_dsBase.m_entryInfos.ContainsKey(_1))
+		if (!m_dsBase.m_entryInfos.ContainsKey(p1))
 		{
 			return false;
 		}
-		m_dsBase.m_entryInfos.set_Item(_1, new TaiWuXiShuaiEntryInfo
+		m_dsBase.m_entryInfos.set_Item(p1, new TaiWuXiShuaiEntryInfo
 		{
-			EntryId = _1
+			EntryId = p1
 		});
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 		return true;
 	}
 
-	public IEnumerable<TaiWuXiShuaiEntryInfo> _0024CIE()
+	public IEnumerable<TaiWuXiShuaiEntryInfo> _0024tJE()
 	{
 		return m_dsBase.m_entryInfos.Values;
 	}
 
-	public bool _0024dIE(int _1)
+	public bool _0024TJE(int p1)
 	{
-		return m_dsBase.m_entryInfos.ContainsKey(_1);
+		return m_dsBase.m_entryInfos.ContainsKey(p1);
 	}
 
-	public void _0024DIE(int _1)
+	public void _0024uJE(int p1)
 	{
-		m_dsBase._0024Awc(_1);
+		m_dsBase._0024VWc(p1);
 	}
 
-	public void _0024eIE(int _1, int _1)
+	public void _0024UJE(int p1, int p2)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
-		if (taiWuXiShuaiEntryInfo != null && taiWuXiShuaiEntryInfo.CricketLuck != _1)
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
+		if (taiWuXiShuaiEntryInfo != null && taiWuXiShuaiEntryInfo.CricketLuck != p2)
 		{
-			taiWuXiShuaiEntryInfo.CricketLuck = _1;
-			m_dsBase._0024uGd();
+			taiWuXiShuaiEntryInfo.CricketLuck = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public TaiWuXiShuaiCatchNodeState _0024EIE(int _1, int _1)
+	public TaiWuXiShuaiCatchNodeState _0024vJE(int p1, int p2)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
 		if (taiWuXiShuaiEntryInfo == null)
 		{
 			return null;
 		}
-		if (!taiWuXiShuaiEntryInfo.CatchNodeStates.TryGetValue(_1, out var value))
+		if (!taiWuXiShuaiEntryInfo.CatchNodeStates.TryGetValue(p2, out var value))
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public TaiWuXiShuaiCatchNodeState _0024fIE(int _1, int _1, int _1, int _1)
+	public TaiWuXiShuaiCatchNodeState _0024VJE(int p1, int p2, int p3, int p4)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
 		if (taiWuXiShuaiEntryInfo == null)
 		{
 			return null;
 		}
-		if (taiWuXiShuaiEntryInfo.CatchNodeStates.TryGetValue(_1, out var value))
+		if (taiWuXiShuaiEntryInfo.CatchNodeStates.TryGetValue(p2, out var value))
 		{
 			return value;
 		}
 		value = new TaiWuXiShuaiCatchNodeState
 		{
-			CatchNodeId = _1,
-			CurrentCount = _1,
-			LastRecoverTime = _1
+			CatchNodeId = p2,
+			CurrentCount = p3,
+			LastRecoverTime = p4
 		};
-		taiWuXiShuaiEntryInfo.CatchNodeStates.set_Item(_1, value);
-		m_dsBase._0024uGd();
+		taiWuXiShuaiEntryInfo.CatchNodeStates.set_Item(p2, value);
+		m_dsBase._0024wHd();
 		return value;
 	}
 
-	public void _0024FIE(int _1, TaiWuXiShuaiCatchNodeState _1)
+	public void _0024wJE(int p1, TaiWuXiShuaiCatchNodeState p2)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
-		if (taiWuXiShuaiEntryInfo != null && _1 != null)
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
+		if (taiWuXiShuaiEntryInfo != null && p2 != null)
 		{
-			taiWuXiShuaiEntryInfo.CatchNodeStates.set_Item(_1.CatchNodeId, _1);
-			m_dsBase._0024uGd();
+			taiWuXiShuaiEntryInfo.CatchNodeStates.set_Item(p2.CatchNodeId, p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public TaiWuXiShuaiCricketInfo _0024gIE(int _1, long _1)
+	public TaiWuXiShuaiCricketInfo _0024WJE(int p1, long p2)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
 		if (taiWuXiShuaiEntryInfo == null)
 		{
 			return null;
 		}
-		if (!taiWuXiShuaiEntryInfo.CricketInfos.TryGetValue(_1, out var value))
+		if (!taiWuXiShuaiEntryInfo.CricketInfos.TryGetValue(p2, out var value))
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public IEnumerable<TaiWuXiShuaiCricketInfo> _0024GIE(int _1)
+	public IEnumerable<TaiWuXiShuaiCricketInfo> _0024xJE(int p1)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
 		if (taiWuXiShuaiEntryInfo != null)
 		{
 			return taiWuXiShuaiEntryInfo.CricketInfos.Values;
@@ -146,14 +146,14 @@ public class TaiWuXiShuaiDataContainerBase : ITaiWuXiShuaiDataContainerBase
 		return Enumerable.Empty<TaiWuXiShuaiCricketInfo>();
 	}
 
-	public int _0024hIE(int _1)
+	public int _0024XJE(int p1)
 	{
-		return _0024bIE(_1)?.CricketInfos.Count ?? 0;
+		return _0024RJE(p1)?.CricketInfos.Count ?? 0;
 	}
 
-	public IReadOnlyList<long> _0024HIE(int _1)
+	public IReadOnlyList<long> _0024yJE(int p1)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
 		if (taiWuXiShuaiEntryInfo != null)
 		{
 			return taiWuXiShuaiEntryInfo.CommonCricketUids.ToArray();
@@ -161,136 +161,136 @@ public class TaiWuXiShuaiDataContainerBase : ITaiWuXiShuaiDataContainerBase
 		return Array.Empty<long>();
 	}
 
-	public void _0024iIE(int _1, IEnumerable<long> _1)
+	public void _0024YJE(int p1, IEnumerable<long> p2)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
 		if (taiWuXiShuaiEntryInfo != null)
 		{
-			List<long> list = ((_1 == null) ? new List<long>() : _1.ToList());
+			List<long> list = ((p2 == null) ? new List<long>() : p2.ToList());
 			if (!taiWuXiShuaiEntryInfo.CommonCricketUids.SequenceEqual(list))
 			{
 				taiWuXiShuaiEntryInfo.CommonCricketUids.Clear();
 				taiWuXiShuaiEntryInfo.CommonCricketUids.AddRange(list);
-				m_dsBase._0024uGd();
+				m_dsBase._0024wHd();
 			}
 		}
 	}
 
-	public int _0024IIE(int _1, int _1)
+	public int _0024zJE(int p1, int p2)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
-		if (taiWuXiShuaiEntryInfo == null || _1 <= 0)
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
+		if (taiWuXiShuaiEntryInfo == null || p2 <= 0)
 		{
 			return 0;
 		}
-		if (!taiWuXiShuaiEntryInfo.ToolInfos.TryGetValue(_1, out var value))
+		if (!taiWuXiShuaiEntryInfo.ToolInfos.TryGetValue(p2, out var value))
 		{
 			return 0;
 		}
 		return value;
 	}
 
-	public void _0024jIE(int _1, int _1, int _1)
+	public void _0024ZJE(int p1, int p2, int p3)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
-		if (taiWuXiShuaiEntryInfo == null || _1 <= 0)
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
+		if (taiWuXiShuaiEntryInfo == null || p2 <= 0)
 		{
 			return;
 		}
-		_1 = Math.Max(0, _1);
-		if (!taiWuXiShuaiEntryInfo.ToolInfos.TryGetValue(_1, out var value) || value != _1)
+		p3 = Math.Max(0, p3);
+		if (!taiWuXiShuaiEntryInfo.ToolInfos.TryGetValue(p2, out var value) || value != p3)
 		{
-			if (_1 <= 0)
+			if (p3 <= 0)
 			{
-				taiWuXiShuaiEntryInfo.ToolInfos.Remove(_1);
+				taiWuXiShuaiEntryInfo.ToolInfos.Remove(p2);
 			}
 			else
 			{
-				taiWuXiShuaiEntryInfo.ToolInfos.set_Item(_1, _1);
+				taiWuXiShuaiEntryInfo.ToolInfos.set_Item(p2, p3);
 			}
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024JIE(int _1, int _1, int _1)
+	public void _0024akE(int p1, int p2, int p3)
 	{
-		if (_1 > 0)
+		if (p3 > 0)
 		{
-			_0024jIE(_1, _1, _0024IIE(_1, _1) + _1);
+			_0024ZJE(p1, p2, _0024zJE(p1, p2) + p3);
 		}
 	}
 
-	public bool _0024kIE(int _1, int _1, int _1)
+	public bool _0024AkE(int p1, int p2, int p3)
 	{
-		if (_1 <= 0)
+		if (p3 <= 0)
 		{
 			return true;
 		}
-		int num = _0024IIE(_1, _1);
-		if (num < _1)
+		int num = _0024zJE(p1, p2);
+		if (num < p3)
 		{
 			return false;
 		}
-		_0024jIE(_1, _1, num - _1);
+		_0024ZJE(p1, p2, num - p3);
 		return true;
 	}
 
-	public long _0024KIE(int _1)
+	public long _0024bkE(int p1)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
 		if (taiWuXiShuaiEntryInfo == null)
 		{
 			return 0L;
 		}
 		taiWuXiShuaiEntryInfo.CricketUidSeed++;
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 		return taiWuXiShuaiEntryInfo.CricketUidSeed;
 	}
 
-	public void _0024lIE(int _1, TaiWuXiShuaiCricketInfo _1)
+	public void _0024BkE(int p1, TaiWuXiShuaiCricketInfo p2)
 	{
-		if (_1 != null && _1.CricketUid > 0)
+		if (p2 != null && p2.CricketUid > 0)
 		{
-			TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
+			TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
 			if (taiWuXiShuaiEntryInfo != null)
 			{
-				taiWuXiShuaiEntryInfo.CricketInfos.set_Item(_1.CricketUid, _1);
-				m_dsBase._0024uGd();
+				taiWuXiShuaiEntryInfo.CricketInfos.set_Item(p2.CricketUid, p2);
+				m_dsBase._0024wHd();
 			}
 		}
 	}
 
-	public void _0024LIE(int _1, TaiWuXiShuaiCricketInfo _1)
+	public void _0024ckE(int p1, TaiWuXiShuaiCricketInfo p2)
 	{
-		_0024lIE(_1, _1);
+		_0024BkE(p1, p2);
 	}
 
-	public bool _0024mIE(int _1, long _1)
+	public bool _0024CkE(int p1, long p2)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
-		if (taiWuXiShuaiEntryInfo == null || !taiWuXiShuaiEntryInfo.CricketInfos.Remove(_1))
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
+		if (taiWuXiShuaiEntryInfo == null || !taiWuXiShuaiEntryInfo.CricketInfos.Remove(p2))
 		{
 			return false;
 		}
 		for (int i = 0; i < taiWuXiShuaiEntryInfo.CommonCricketUids.Count; i++)
 		{
-			if (taiWuXiShuaiEntryInfo.CommonCricketUids.get_Item(i) == _1)
+			if (taiWuXiShuaiEntryInfo.CommonCricketUids.get_Item(i) == p2)
 			{
 				taiWuXiShuaiEntryInfo.CommonCricketUids.set_Item(i, 0L);
 			}
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 		return true;
 	}
 
-	public bool _0024MIE(int _1, TaiWuXiShuaiCricketInfo _1, int _1)
+	public bool _0024dkE(int p1, TaiWuXiShuaiCricketInfo p2, int p3)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
-		if (taiWuXiShuaiEntryInfo == null || _1 == null)
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
+		if (taiWuXiShuaiEntryInfo == null || p2 == null)
 		{
 			return false;
 		}
-		TaiWuXiShuaiHandbookInfo taiWuXiShuaiHandbookInfo = _0024BTc(_1, _1);
+		TaiWuXiShuaiHandbookInfo taiWuXiShuaiHandbookInfo = _0024wuc(p2, p3);
 		for (int i = 0; i < taiWuXiShuaiEntryInfo.HandbookInfos.Count; i++)
 		{
 			if (taiWuXiShuaiEntryInfo.HandbookInfos.get_Item(i).Equals(taiWuXiShuaiHandbookInfo))
@@ -302,110 +302,110 @@ public class TaiWuXiShuaiDataContainerBase : ITaiWuXiShuaiDataContainerBase
 					value.Grade = taiWuXiShuaiHandbookInfo.Grade;
 				}
 				taiWuXiShuaiEntryInfo.HandbookInfos.set_Item(i, value);
-				m_dsBase._0024uGd();
+				m_dsBase._0024wHd();
 				return false;
 			}
 		}
 		taiWuXiShuaiEntryInfo.HandbookInfos.Add(taiWuXiShuaiHandbookInfo);
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 		return true;
 	}
 
-	public int _0024nIE(int _1)
+	public int _0024DkE(int p1)
 	{
-		return _0024bIE(_1)?.HandbookInfos.Count ?? 0;
+		return _0024RJE(p1)?.HandbookInfos.Count ?? 0;
 	}
 
-	public bool _0024NIE(int _1, int _1)
+	public bool _0024ekE(int p1, int p2)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
 		if (taiWuXiShuaiEntryInfo != null)
 		{
-			return taiWuXiShuaiEntryInfo.HandbookRewardOfNum >= _1;
+			return taiWuXiShuaiEntryInfo.HandbookRewardOfNum >= p2;
 		}
 		return false;
 	}
 
-	public void _0024oIE(int _1, int _1)
+	public void _0024EkE(int p1, int p2)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
-		if (taiWuXiShuaiEntryInfo != null && taiWuXiShuaiEntryInfo.HandbookRewardOfNum < _1)
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
+		if (taiWuXiShuaiEntryInfo != null && taiWuXiShuaiEntryInfo.HandbookRewardOfNum < p2)
 		{
-			taiWuXiShuaiEntryInfo.HandbookRewardOfNum = _1;
-			m_dsBase._0024uGd();
+			taiWuXiShuaiEntryInfo.HandbookRewardOfNum = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public bool _0024OIE(int _1, int _1)
+	public bool _0024fkE(int p1, int p2)
 	{
 		bool value = default;
-		return (_0024bIE(_1)?.PassedMasterNodeIds.TryGetValue(_1, out value) ?? false) & value;
+		return (_0024RJE(p1)?.PassedMasterNodeIds.TryGetValue(p2, out value) ?? false) & value;
 	}
 
-	public void _0024pIE(int _1, int _1)
+	public void _0024FkE(int p1, int p2)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
-		if (taiWuXiShuaiEntryInfo != null && !_0024OIE(_1, _1))
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
+		if (taiWuXiShuaiEntryInfo != null && !_0024fkE(p1, p2))
 		{
-			taiWuXiShuaiEntryInfo.PassedMasterNodeIds.set_Item(_1, true);
-			m_dsBase._0024uGd();
+			taiWuXiShuaiEntryInfo.PassedMasterNodeIds.set_Item(p2, true);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public bool _0024PIE(int _1, int _1)
+	public bool _0024gkE(int p1, int p2)
 	{
-		return _0024bIE(_1)?.ReceivedTreasureNodeIds.Contains(_1) ?? false;
+		return _0024RJE(p1)?.ReceivedTreasureNodeIds.Contains(p2) ?? false;
 	}
 
-	public void _0024qIE(int _1, int _1)
+	public void _0024GkE(int p1, int p2)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
-		if (taiWuXiShuaiEntryInfo != null && taiWuXiShuaiEntryInfo.ReceivedTreasureNodeIds.Add(_1))
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
+		if (taiWuXiShuaiEntryInfo != null && taiWuXiShuaiEntryInfo.ReceivedTreasureNodeIds.Add(p2))
 		{
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024QIE(int _1, TaiWuXiShuaiCaptureSessionInfo _1)
+	public void _0024hkE(int p1, TaiWuXiShuaiCaptureSessionInfo p2)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
 		if (taiWuXiShuaiEntryInfo != null)
 		{
-			taiWuXiShuaiEntryInfo.CurCaptureSeason = _1;
+			taiWuXiShuaiEntryInfo.CurCaptureSeason = p2;
 		}
 	}
 
-	public TaiWuXiShuaiCaptureSessionInfo _0024rIE(int _1)
+	public TaiWuXiShuaiCaptureSessionInfo _0024HkE(int p1)
 	{
-		return _0024bIE(_1)?.CurCaptureSeason;
+		return _0024RJE(p1)?.CurCaptureSeason;
 	}
 
-	public void _0024RIE(int _1)
+	public void _0024ikE(int p1)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024bIE(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = _0024RJE(p1);
 		if (taiWuXiShuaiEntryInfo != null)
 		{
 			taiWuXiShuaiEntryInfo.CurCaptureSeason = null;
 		}
 	}
 
-	protected TaiWuXiShuaiHandbookInfo _0024BTc(TaiWuXiShuaiCricketInfo _1, int _1)
+	protected TaiWuXiShuaiHandbookInfo _0024wuc(TaiWuXiShuaiCricketInfo p1, int p2)
 	{
 		TaiWuXiShuaiHandbookInfo result = new TaiWuXiShuaiHandbookInfo
 		{
-			CricketType = _1.CricketType,
-			Grade = _1.Grade,
+			CricketType = p1.CricketType,
+			Grade = p1.Grade,
 			Count = 1,
-			FirstGotTime = _1
+			FirstGotTime = p2
 		};
-		if (_1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal)
+		if (p1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal)
 		{
-			result.ColorId = _1.ColorId;
-			result.PartId = _1.PartId;
+			result.ColorId = p1.ColorId;
+			result.PartId = p1.PartId;
 		}
 		else
 		{
-			result.SpecialId = _1.SpecialId;
+			result.SpecialId = p1.SpecialId;
 		}
 		return result;
 	}

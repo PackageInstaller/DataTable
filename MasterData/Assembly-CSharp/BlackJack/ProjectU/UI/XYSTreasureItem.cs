@@ -5,15 +5,15 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public struct XYSTreasureItem(int _1, bool _1, int _1 = 0)
+public struct XYSTreasureItem(int p1, bool p2, int p3 = 0)
 {
-	public int m_treasureItemConfigId = _1;
+	public int m_treasureItemConfigId = p1;
 
-	public bool m_isOwn = _1;
+	public bool m_isOwn = p2;
 
 	public bool m_isNew = false;
 
-	public int m_num = _1;
+	public int m_num = p3;
 
 	private ConfigDataClimbTowerTreasureCardInfo m_cfg = null;
 
@@ -45,11 +45,11 @@ public struct XYSTreasureItem(int _1, bool _1, int _1 = 0)
 		}
 	}
 
-	public string TreasureName => ConfigDataUtils._0024MGb(m_treasureConfig.NameStrKey);
+	public string TreasureName => ConfigDataUtils._0024Shb(m_treasureConfig.NameStrKey);
 
-	public string TreasureDes => ConfigDataUtils._0024MGb(m_treasureConfig.ItemDescriptStrKey);
+	public string TreasureDes => ConfigDataUtils._0024Shb(m_treasureConfig.ItemDescriptStrKey);
 
-	public string TreasureStory => ConfigDataUtils._0024MGb(m_treasureConfig.StoryDescriptStrKey);
+	public string TreasureStory => ConfigDataUtils._0024Shb(m_treasureConfig.StoryDescriptStrKey);
 
 	public Sprite TreasureIconImage => ResourceManager.Instance.LoadAssetSync<Sprite>(m_treasureConfig.Icon);
 }

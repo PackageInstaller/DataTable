@@ -122,16 +122,16 @@ public sealed class ConfigDataCliqueChallengeLinBaoMatCollectInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCliqueChallengeLinBaoMatCollectInfo(ConfigDataCliqueChallengeLinBaoMatCollectInfo _1)
+	public ConfigDataCliqueChallengeLinBaoMatCollectInfo(ConfigDataCliqueChallengeLinBaoMatCollectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Conditions_ = _1.Conditions_.Clone();
-		SweepPlayerExp_ = _1.SweepPlayerExp_;
-		SweepEnergyCost_ = _1.SweepEnergyCost_;
-		IsAccumulateTimes_ = _1.IsAccumulateTimes_;
-		MatDropId_ = _1.MatDropId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Conditions_ = p1.Conditions_.Clone();
+		SweepPlayerExp_ = p1.SweepPlayerExp_;
+		SweepEnergyCost_ = p1.SweepEnergyCost_;
+		IsAccumulateTimes_ = p1.IsAccumulateTimes_;
+		MatDropId_ = p1.MatDropId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ConfigDataCliqueChallengeLinBaoMatCollectInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCliqueChallengeLinBaoMatCollectInfo);
+		return Equals(p1 as ConfigDataCliqueChallengeLinBaoMatCollectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCliqueChallengeLinBaoMatCollectInfo _1)
+	public bool Equals(ConfigDataCliqueChallengeLinBaoMatCollectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Conditions_.Equals(_1.Conditions_))
+		if (!Conditions_.Equals(p1.Conditions_))
 		{
 			return false;
 		}
-		if (SweepPlayerExp != _1.SweepPlayerExp)
+		if (SweepPlayerExp != p1.SweepPlayerExp)
 		{
 			return false;
 		}
-		if (SweepEnergyCost != _1.SweepEnergyCost)
+		if (SweepEnergyCost != p1.SweepEnergyCost)
 		{
 			return false;
 		}
-		if (IsAccumulateTimes != _1.IsAccumulateTimes)
+		if (IsAccumulateTimes != p1.IsAccumulateTimes)
 		{
 			return false;
 		}
-		if (MatDropId != _1.MatDropId)
+		if (MatDropId != p1.MatDropId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ConfigDataCliqueChallengeLinBaoMatCollectInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Conditions_.WriteTo(_1, _repeated_Conditions_codec);
+		Conditions_.WriteTo(p1, _repeated_Conditions_codec);
 		if (SweepPlayerExp != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SweepPlayerExp);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SweepPlayerExp);
 		}
 		if (SweepEnergyCost != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SweepEnergyCost);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SweepEnergyCost);
 		}
 		if (IsAccumulateTimes)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsAccumulateTimes);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsAccumulateTimes);
 		}
 		if (MatDropId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(MatDropId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MatDropId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,20 +290,20 @@ public sealed class ConfigDataCliqueChallengeLinBaoMatCollectInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCliqueChallengeLinBaoMatCollectInfo _1)
+	public void MergeFrom(ConfigDataCliqueChallengeLinBaoMatCollectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Conditions_ == CommonFields.DefaultConditionInfos)
 		{
 			Conditions_ = CommonFields.TempConditionInfos;
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 			if (Conditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -315,46 +315,46 @@ public sealed class ConfigDataCliqueChallengeLinBaoMatCollectInfo : IMessage<Con
 		}
 		else
 		{
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 		}
-		if (_1.SweepPlayerExp != 0)
+		if (p1.SweepPlayerExp != 0)
 		{
-			SweepPlayerExp = _1.SweepPlayerExp;
+			SweepPlayerExp = p1.SweepPlayerExp;
 		}
-		if (_1.SweepEnergyCost != 0)
+		if (p1.SweepEnergyCost != 0)
 		{
-			SweepEnergyCost = _1.SweepEnergyCost;
+			SweepEnergyCost = p1.SweepEnergyCost;
 		}
-		if (_1.IsAccumulateTimes)
+		if (p1.IsAccumulateTimes)
 		{
-			IsAccumulateTimes = _1.IsAccumulateTimes;
+			IsAccumulateTimes = p1.IsAccumulateTimes;
 		}
-		if (_1.MatDropId != 0)
+		if (p1.MatDropId != 0)
 		{
-			MatDropId = _1.MatDropId;
+			MatDropId = p1.MatDropId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (Conditions_ == CommonFields.DefaultConditionInfos)
 				{
 					Conditions_ = CommonFields.TempConditionInfos;
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 					if (Conditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -366,20 +366,20 @@ public sealed class ConfigDataCliqueChallengeLinBaoMatCollectInfo : IMessage<Con
 				}
 				else
 				{
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 				}
 				break;
 			case 32u:
-				SweepPlayerExp = _1.ReadInt32();
+				SweepPlayerExp = p1.ReadInt32();
 				break;
 			case 40u:
-				SweepEnergyCost = _1.ReadInt32();
+				SweepEnergyCost = p1.ReadInt32();
 				break;
 			case 48u:
-				IsAccumulateTimes = _1.ReadBool();
+				IsAccumulateTimes = p1.ReadBool();
 				break;
 			case 56u:
-				MatDropId = _1.ReadInt32();
+				MatDropId = p1.ReadInt32();
 				break;
 			}
 		}

@@ -8,7 +8,7 @@ namespace BlackJack.ProjectU.Common;
 public class BusinessCardInfoSet
 {
 	[CompilerGenerated]
-	private string _0024bBA;
+	private string _0024tBA;
 
 	public Dictionary<BusinessCardDisPlayCharacterSite, int> DisplayCharacterIdDic = new Dictionary<BusinessCardDisPlayCharacterSite, int>();
 
@@ -17,12 +17,12 @@ public class BusinessCardInfoSet
 		[CompilerGenerated]
 		get
 		{
-			return _0024bBA;
+			return _0024tBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bBA = value;
+			_0024tBA = value;
 		}
 	}
 }

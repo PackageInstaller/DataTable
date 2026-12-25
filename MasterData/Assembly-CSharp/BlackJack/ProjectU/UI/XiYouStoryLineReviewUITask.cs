@@ -11,7 +11,7 @@ using IngameDebugConsole;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class XiYouStoryLineReviewUITask(string _1) : UITask(typeof(XiYouStoryLineReviewUITask).Name)
+public sealed class XiYouStoryLineReviewUITask(string p1) : UITask(typeof(XiYouStoryLineReviewUITask).Name)
 {
 	private List<ConfigDataUnrealSeaLineExtInfo> m_allUnrealSeaLineCfgs = new List<ConfigDataUnrealSeaLineExtInfo>();
 
@@ -43,10 +43,10 @@ public sealed class XiYouStoryLineReviewUITask(string _1) : UITask(typeof(XiYouS
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
 	[ConsoleMethod("xiyoustoryline", "打开西游剧情回顾UITask", new string[] { })]
-	public static XiYouStoryLineReviewUITask StartUITask(UIIntent _1)
+	public static XiYouStoryLineReviewUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouStoryLineReviewUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is XiYouStoryLineReviewUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(XiYouStoryLineReviewUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p2, p2: true) is XiYouStoryLineReviewUITask result))
 		{
 			Debug.LogError("start XiYouStoryLineReviewUITask error! ");
 			return null;
@@ -54,9 +54,9 @@ public sealed class XiYouStoryLineReviewUITask(string _1) : UITask(typeof(XiYouS
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -69,9 +69,9 @@ public sealed class XiYouStoryLineReviewUITask(string _1) : UITask(typeof(XiYouS
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -88,7 +88,7 @@ public sealed class XiYouStoryLineReviewUITask(string _1) : UITask(typeof(XiYouS
 		{
 			int unrealSeaSettingId = ConfigDataLoader.Instance.GetUnrealSeaSettingId(item.ID);
 			ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(unrealSeaSettingId);
-			if (configDataUnrealSeaSetting != null && activityInfo != null && configDataUnrealSeaSetting.ActivityID == activityInfo._0024pIe())
+			if (configDataUnrealSeaSetting != null && activityInfo != null && configDataUnrealSeaSetting.ActivityID == activityInfo._0024eke())
 			{
 				m_allUnrealSeaLineCfgs.Add(item);
 			}
@@ -128,8 +128,8 @@ public sealed class XiYouStoryLineReviewUITask(string _1) : UITask(typeof(XiYouS
 
 	protected override void UpdateView()
 	{
-		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
-		m_mainUICtrl.ShowUI(m_allUnrealSeaLineCfgs, flag);
+		bool p = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
+		m_mainUICtrl.ShowUI(m_allUnrealSeaLineCfgs, p);
 	}
 
 	protected override void PostUpdateView()
@@ -142,32 +142,32 @@ public sealed class XiYouStoryLineReviewUITask(string _1) : UITask(typeof(XiYouS
 		m_mainUICtrl.CloseUI(Pause);
 	}
 
-	private void OnGotoReview(ConfigDataUnrealSeaInfo _1, LineSectionInfo _1)
+	private void OnGotoReview(ConfigDataUnrealSeaInfo p1, LineSectionInfo p2)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Xiyou))
 		{
 			return;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_XiyouStory).FirstOrDefault();
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024XIe())
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VZD(OperationalActivityType.OperationalActivityType_XiyouStory).FirstOrDefault();
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024Mke())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 		}
-		else if (_1.SectionType == UnrealSeaLineSectionType.UnrealSeaLineSectionType_Battle)
+		else if (p2.SectionType == UnrealSeaLineSectionType.UnrealSeaLineSectionType_Battle)
 		{
-			if (ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.SectionId) == null)
+			if (ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(p2.SectionId) == null)
 			{
-				Debug.LogError("can't find UnrealSeaBattleSectionInfo: " + _1.SectionId);
+				Debug.LogError("can't find UnrealSeaBattleSectionInfo: " + p2.SectionId);
 			}
 			else if (UIManager.Instance.FindUITaskWithName(typeof(XiYouMainUITask).Name) is XiYouMainUITask xiYouMainUITask)
 			{
-				xiYouMainUITask.StartReviewShow(_1, _1);
+				xiYouMainUITask.StartReviewShow(p1, p2);
 				Pause();
 			}
 		}
-		else if (_1.SectionType == UnrealSeaLineSectionType.UnrealSeaLineSectionType_Dialog && UIManager.Instance.FindUITaskWithName(typeof(XiYouMainUITask).Name) is XiYouMainUITask xiYouMainUITask2)
+		else if (p2.SectionType == UnrealSeaLineSectionType.UnrealSeaLineSectionType_Dialog && UIManager.Instance.FindUITaskWithName(typeof(XiYouMainUITask).Name) is XiYouMainUITask xiYouMainUITask2)
 		{
-			xiYouMainUITask2.StartReviewShow(_1, _1);
+			xiYouMainUITask2.StartReviewShow(p1, p2);
 			Pause();
 		}
 	}

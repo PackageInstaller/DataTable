@@ -521,7 +521,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 
 	private ProjectUPlayerContext playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	private string myUserId => GameStaticVar.gamePlayer._0024ojD();
+	private string myUserId => GameStaticVar.gamePlayer._0024qkD();
 
 	public List<PeakArenaHeroUIController> leftHeroUIList => m_LeftHeroUIList;
 
@@ -589,9 +589,9 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			string text;
 			if (Singleton<PeakArenaManager>.Instance.isPlayback)
@@ -602,8 +602,8 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				text = (IsShowRightPlayer() ? "Show" : "ShowWithoutRight");
 			}
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, text, false, true);
-			UIPlayingEffectInfo uIPlayingEffectInfo2 = (m_decideFirstHandCtrl ? m_decideFirstHandCtrl.GetUIPlayInfo(_1: true) : null);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, text, p3: false, p4: true);
+			UIPlayingEffectInfo uIPlayingEffectInfo2 = (m_decideFirstHandCtrl ? m_decideFirstHandCtrl.GetUIPlayInfo(p1: true) : null);
 			UIPlayingEffectInfo uIPlayingEffectInfo3 = new UIPlayingEffectInfo(m_mapRootState, "ShowAll");
 			Debug.Log($"[PeakArenaBanPickUIController]GetUIProcess,showAnim={text},p2={uIPlayingEffectInfo2 != null}");
 			if (uIPlayingEffectInfo2 == null)
@@ -612,7 +612,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			}
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo, uIPlayingEffectInfo2, uIPlayingEffectInfo3);
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo4 = new UIPlayingEffectInfo(m_rootStateCtrl, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo4 = new UIPlayingEffectInfo(m_rootStateCtrl, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo4);
 	}
 
@@ -622,11 +622,11 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		Debug.Log($"[PeakArenaBanPickUIController]InitUI,initAnim={text}");
 		if (!m_rootStateCtrl.CheckCurrentUIState(text))
 		{
-			m_rootStateCtrl.SetToUIStateExtra(text, true, false);
+			m_rootStateCtrl.SetToUIStateExtra(text, p2: true, p3: false);
 			Debug.Log("[PeakArenaBanPickUIController]InitUI,初始化UI状态");
 		}
 		UpdateEmotionShieldInfo();
-		ShowOrHideEmotionShieldUI(_1: false);
+		ShowOrHideEmotionShieldUI(p1: false);
 		InitAssistUI();
 	}
 
@@ -669,9 +669,9 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		AssistInfoAutoRefresh();
 	}
 
-	public void RefreshStageOnActionDone(PeakArenaStage _1)
+	public void RefreshStageOnActionDone(PeakArenaStage p1)
 	{
-		if (_1 == PeakArenaStage.AdjustHero)
+		if (p1 == PeakArenaStage.AdjustHero)
 		{
 			Debug.Log("[PeakArenaBanPickUIController]RefreshStageOnActionDone,stage=AdjustHero");
 			RefreshOkBtn();
@@ -687,11 +687,11 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		m_mapRoot.SetActiveSafely(flag);
 		if (flag)
 		{
-			GetMapInfo(currentProcess.battleSceneID, out var , out var _2);
-			m_mapNameTxt.text = ;
+			GetMapInfo(currentProcess.battleSceneID, out var p, out var p2);
+			m_mapNameTxt.text = p;
 			if ((bool)m_mapImg)
 			{
-				m_mapImg.sprite = (string.IsNullOrEmpty(_2) ? null : AssetUtility.GetSprite(_2));
+				m_mapImg.sprite = (string.IsNullOrEmpty(p2) ? null : AssetUtility.GetSprite(p2));
 			}
 		}
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
@@ -717,7 +717,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshFirstHand(bool _1 = false)
+	public void RefreshFirstHand(bool p1 = false)
 	{
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		if (currentProcess.currentStage > PeakArenaStage.DecideFirstHand)
@@ -727,30 +727,30 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (flag)
 				{
-					m_leftPlayerFirstHandStateCtrl.SetToUIStateExtra("FirstHand", _1: false, _1);
-					m_rightPlayerFirstHandStateCtrl.SetToUIStateExtra("SecondHand", _1: false, _1);
+					m_leftPlayerFirstHandStateCtrl.SetToUIStateExtra("FirstHand", p2: false, p1);
+					m_rightPlayerFirstHandStateCtrl.SetToUIStateExtra("SecondHand", p2: false, p1);
 				}
 				else
 				{
-					m_leftPlayerFirstHandStateCtrl.SetToUIStateExtra("SecondHand", _1: false, _1);
-					m_rightPlayerFirstHandStateCtrl.SetToUIStateExtra("FirstHand", _1: false, _1);
+					m_leftPlayerFirstHandStateCtrl.SetToUIStateExtra("SecondHand", p2: false, p1);
+					m_rightPlayerFirstHandStateCtrl.SetToUIStateExtra("FirstHand", p2: false, p1);
 				}
 			}
 			else if (flag)
 			{
-				m_leftPlayerFirstHandStateCtrl.SetToUIStateExtra("SecondHand", _1: false, _1);
-				m_rightPlayerFirstHandStateCtrl.SetToUIStateExtra("FirstHand", _1: false, _1);
+				m_leftPlayerFirstHandStateCtrl.SetToUIStateExtra("SecondHand", p2: false, p1);
+				m_rightPlayerFirstHandStateCtrl.SetToUIStateExtra("FirstHand", p2: false, p1);
 			}
 			else
 			{
-				m_leftPlayerFirstHandStateCtrl.SetToUIStateExtra("FirstHand", _1: false, _1);
-				m_rightPlayerFirstHandStateCtrl.SetToUIStateExtra("SecondHand", _1: false, _1);
+				m_leftPlayerFirstHandStateCtrl.SetToUIStateExtra("FirstHand", p2: false, p1);
+				m_rightPlayerFirstHandStateCtrl.SetToUIStateExtra("SecondHand", p2: false, p1);
 			}
 		}
 		else
 		{
-			m_leftPlayerFirstHandStateCtrl.SetToUIStateExtra("None", true, false);
-			m_rightPlayerFirstHandStateCtrl.SetToUIStateExtra("None", true, false);
+			m_leftPlayerFirstHandStateCtrl.SetToUIStateExtra("None", p2: true, p3: false);
+			m_rightPlayerFirstHandStateCtrl.SetToUIStateExtra("None", p2: true, p3: false);
 		}
 	}
 
@@ -791,41 +791,41 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshBlueHero(bool _1 = true)
+	public void RefreshBlueHero(bool p1 = true)
 	{
 		if (IsBlueOnLeft())
 		{
-			RefreshLeftHero(_1);
+			RefreshLeftHero(p1);
 		}
 		else
 		{
-			RefreshRightHero(_1);
+			RefreshRightHero(p1);
 		}
 	}
 
-	public void RefreshRedHero(bool _1 = true)
+	public void RefreshRedHero(bool p1 = true)
 	{
 		if (IsBlueOnLeft())
 		{
-			RefreshRightHero(_1);
+			RefreshRightHero(p1);
 		}
 		else
 		{
-			RefreshLeftHero(_1);
+			RefreshLeftHero(p1);
 		}
 	}
 
 	public void RefreshBlueSelectHero()
 	{
-		RefreshBlueHero(_1: false);
-		RefreshOperateNotice(_1: false);
+		RefreshBlueHero(p1: false);
+		RefreshOperateNotice(p1: false);
 		RefreshOkBtnGrayState();
 	}
 
 	public void RefreshRedSelectHero()
 	{
-		RefreshRedHero(_1: false);
-		RefreshOperateNotice(_1: false);
+		RefreshRedHero(p1: false);
+		RefreshOperateNotice(p1: false);
 		RefreshOkBtnGrayState();
 	}
 
@@ -898,14 +898,14 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	public void ShowBannedHero(PeakArenaPlayerType _1, List<int> _1)
+	public void ShowBannedHero(PeakArenaPlayerType p1, List<int> p2)
 	{
 		bool flag = IsBlueOnLeft();
 		bool flag2 = false;
-		float num = 2f;
+		float p3 = 2f;
 		PeakArenaPlayerData peakArenaPlayerData = null;
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
-		if (_1 == PeakArenaPlayerType.Blue)
+		if (p1 == PeakArenaPlayerType.Blue)
 		{
 			peakArenaPlayerData = currentProcess.m_redPlayer;
 			flag2 = !flag;
@@ -913,31 +913,31 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (flag2)
 				{
-					m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_OpponentBannedHero);
+					m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_OpponentBannedHero);
 				}
 				else
 				{
-					m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_OpponentBannedHero);
+					m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_OpponentBannedHero);
 				}
 			}
 			else if (currentProcess.myRole == PeakArenaRoleType.Red)
 			{
 				if (flag2)
 				{
-					m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MyBannedHero);
+					m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MyBannedHero);
 				}
 				else
 				{
-					m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MyBannedHero);
+					m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MyBannedHero);
 				}
 			}
 			else if (flag2)
 			{
-				m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_RedBannedHero);
+				m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_RedBannedHero);
 			}
 			else
 			{
-				m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_RedBannedHero);
+				m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_RedBannedHero);
 			}
 		}
 		else
@@ -948,84 +948,84 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (flag2)
 				{
-					m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MyBannedHero);
+					m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MyBannedHero);
 				}
 				else
 				{
-					m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MyBannedHero);
+					m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MyBannedHero);
 				}
 			}
 			else if (currentProcess.myRole == PeakArenaRoleType.Red)
 			{
 				if (flag2)
 				{
-					m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_OpponentBannedHero);
+					m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_OpponentBannedHero);
 				}
 				else
 				{
-					m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_OpponentBannedHero);
+					m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_OpponentBannedHero);
 				}
 			}
 			else if (flag2)
 			{
-				m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BlueBannedHero);
+				m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BlueBannedHero);
 			}
 			else
 			{
-				m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BlueBannedHero);
+				m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BlueBannedHero);
 			}
 		}
 		if (flag2)
 		{
 			m_currStepOfLeftShowBannedHero = currentProcess.m_currentBanPickStep;
-			int num2 = ((_1 != null) ? _1.Count : 0);
-			m_leftPlayerBannedHeroStateCtrl.SetActiveSafely(_1: true);
-			m_leftPlayerBannedHeroStateCtrl.SetToUIStateExtra("Show", false, false);
-			m_leftPlayerBannedHeroStateCtrl.GetComponent<PeakArenaUITimer>().StartTimer(num, () =>
+			int num = ((p2 != null) ? p2.Count : 0);
+			m_leftPlayerBannedHeroStateCtrl.SetActiveSafely(p2: true);
+			m_leftPlayerBannedHeroStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
+			m_leftPlayerBannedHeroStateCtrl.GetComponent<PeakArenaUITimer>().StartTimer(p3, () =>
 			{
-				m_leftPlayerBannedHeroStateCtrl.SetToUIStateExtra("Close", false, false);
+				m_leftPlayerBannedHeroStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 			});
 			int i;
 			for (i = 0; i < m_leftBannedHeroUIList.Length; i++)
 			{
-				m_leftBannedHeroUIList[i].SetActiveSafely(i < num2);
-				if (i < num2)
+				m_leftBannedHeroUIList[i].SetActiveSafely(i < num);
+				if (i < num)
 				{
-					PeakArenaHeroData peakArenaHeroData = peakArenaPlayerData.presentHeros.Find((PeakArenaHeroData peakArenaHeroData3) => peakArenaHeroData3.heroId == _1.get_Item(i));
-					m_leftBannedHeroUIList[i].RefreshBan(peakArenaHeroData);
+					PeakArenaHeroData p4 = peakArenaPlayerData.presentHeros.Find((PeakArenaHeroData peakArenaHeroData) => peakArenaHeroData.heroId == p2.get_Item(i));
+					m_leftBannedHeroUIList[i].RefreshBan(p4);
 				}
 			}
 			return;
 		}
 		m_currStepOfRightShowBannedHero = currentProcess.m_currentBanPickStep;
-		int num3 = ((_1 != null) ? _1.Count : 0);
-		m_rightPlayerBannedHeroStateCtrl.SetActiveSafely(_1: true);
-		m_rightPlayerBannedHeroStateCtrl.SetToUIStateExtra("Show", false, false);
-		m_rightPlayerBannedHeroStateCtrl.GetComponent<PeakArenaUITimer>().StartTimer(num, () =>
+		int num2 = ((p2 != null) ? p2.Count : 0);
+		m_rightPlayerBannedHeroStateCtrl.SetActiveSafely(p2: true);
+		m_rightPlayerBannedHeroStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
+		m_rightPlayerBannedHeroStateCtrl.GetComponent<PeakArenaUITimer>().StartTimer(p3, () =>
 		{
-			m_rightPlayerBannedHeroStateCtrl.SetToUIStateExtra("Close", false, false);
+			m_rightPlayerBannedHeroStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 		});
 		int i2;
 		for (i2 = 0; i2 < m_rightBannedHeroUIList.Length; i2++)
 		{
-			m_rightBannedHeroUIList[i2].SetActiveSafely(i2 < num3);
-			if (i2 < num3)
+			m_rightBannedHeroUIList[i2].SetActiveSafely(i2 < num2);
+			if (i2 < num2)
 			{
-				PeakArenaHeroData peakArenaHeroData2 = peakArenaPlayerData.presentHeros.Find((PeakArenaHeroData peakArenaHeroData3) => peakArenaHeroData3.heroId == _1.get_Item(i2));
-				m_rightBannedHeroUIList[i2].RefreshBan(peakArenaHeroData2);
+				PeakArenaHeroData p5 = peakArenaPlayerData.presentHeros.Find((PeakArenaHeroData peakArenaHeroData) => peakArenaHeroData.heroId == p2.get_Item(i2));
+				m_rightBannedHeroUIList[i2].RefreshBan(p5);
 			}
 		}
 	}
 
-	public void ShowPickedHero(PeakArenaPlayerType _1, List<int> _1)
+	public void ShowPickedHero(PeakArenaPlayerType p1, List<int> p2)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p2 == null || p2.Count == 0)
 		{
 			return;
 		}
 		bool flag = IsBlueOnLeft();
 		_ = Singleton<PeakArenaManager>.Instance.currentProcess;
-		switch (_1)
+		switch (p1)
 		{
 		case PeakArenaPlayerType.Blue:
 		{
@@ -1034,7 +1034,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				PeakArenaPlayerData leftPlayer2 = GetLeftPlayer();
 				for (int k = 0; k < m_LeftPickUIList.Count; k++)
 				{
-					if (k < leftPlayer2.chooseHeros.Count && _1.Contains(leftPlayer2.chooseHeros.get_Item(k)))
+					if (k < leftPlayer2.chooseHeros.Count && p2.Contains(leftPlayer2.chooseHeros.get_Item(k)))
 					{
 						m_LeftPickUIList.get_Item(k).PlayPickShow();
 					}
@@ -1044,7 +1044,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			PeakArenaPlayerData rightPlayer2 = GetRightPlayer();
 			for (int l = 0; l < m_RightPickUIList.Count; l++)
 			{
-				if (l < rightPlayer2.chooseHeros.Count && _1.Contains(rightPlayer2.chooseHeros.get_Item(l)))
+				if (l < rightPlayer2.chooseHeros.Count && p2.Contains(rightPlayer2.chooseHeros.get_Item(l)))
 				{
 					m_RightPickUIList.get_Item(l).PlayPickShow();
 				}
@@ -1058,7 +1058,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				PeakArenaPlayerData rightPlayer = GetRightPlayer();
 				for (int i = 0; i < m_RightPickUIList.Count; i++)
 				{
-					if (i < rightPlayer.chooseHeros.Count && _1.Contains(rightPlayer.chooseHeros.get_Item(i)))
+					if (i < rightPlayer.chooseHeros.Count && p2.Contains(rightPlayer.chooseHeros.get_Item(i)))
 					{
 						m_RightPickUIList.get_Item(i).PlayPickShow();
 					}
@@ -1068,7 +1068,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			PeakArenaPlayerData leftPlayer = GetLeftPlayer();
 			for (int j = 0; j < m_LeftPickUIList.Count; j++)
 			{
-				if (j < leftPlayer.chooseHeros.Count && _1.Contains(leftPlayer.chooseHeros.get_Item(j)))
+				if (j < leftPlayer.chooseHeros.Count && p2.Contains(leftPlayer.chooseHeros.get_Item(j)))
 				{
 					m_LeftPickUIList.get_Item(j).PlayPickShow();
 				}
@@ -1078,7 +1078,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	public void ShowEmotionMsg(string _1, string _1, int _1)
+	public void ShowEmotionMsg(string p1, string p2, int p3)
 	{
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
 		{
@@ -1089,13 +1089,13 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataBigExpressionInfo configDataBigExpressionInfo = ConfigDataLoader.Instance.GetConfigDataBigExpressionInfo(_1);
-		if (configDataBigExpressionInfo == null || (BattleStaticVar.ForbidEmoji && !(_1 == myUserId)))
+		ConfigDataBigExpressionInfo configDataBigExpressionInfo = ConfigDataLoader.Instance.GetConfigDataBigExpressionInfo(p3);
+		if (configDataBigExpressionInfo == null || (BattleStaticVar.ForbidEmoji && !(p1 == myUserId)))
 		{
 			return;
 		}
 		bool flag = IsBlueOnLeft();
-		if (currentProcess.m_bluePlayer.playerId == _1)
+		if (currentProcess.m_bluePlayer.playerId == p1)
 		{
 			if (flag)
 			{
@@ -1108,7 +1108,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				m_rightPlayerEmotionStateCtrl.SetToUIStateExtra("ShowOnce");
 			}
 		}
-		else if (currentProcess.m_redPlayer.playerId == _1)
+		else if (currentProcess.m_redPlayer.playerId == p1)
 		{
 			if (flag)
 			{
@@ -1125,12 +1125,12 @@ public class PeakArenaBanPickUIController : UIControllerBase
 
 	public void ShowAdjustHeroResult()
 	{
-		float num = Mathf.Max(1, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaAdjustHeroResultAutoShowTime));
+		float p = Mathf.Max(1, ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PeakArenaAdjustHeroResultAutoShowTime));
 		m_isBtnOnOfLeftShowAdjustHeroResult = true;
 		m_isBtnOnOfRightShowAdjustHeroResult = true;
 		RefreshShowAdjustHeroResultBtn();
-		RefreshLeftAdjustHeroResult(_1: true, num);
-		RefreshRightAdjustHeroResult(_1: true, num);
+		RefreshLeftAdjustHeroResult(p1: true, p);
+		RefreshRightAdjustHeroResult(p1: true, p);
 	}
 
 	private void RefreshTitle()
@@ -1139,119 +1139,119 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		if (currentProcess.currentStage == PeakArenaStage.None)
 		{
-			m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleReady);
+			m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleReady);
 		}
 		else if (currentProcess.currentStage == PeakArenaStage.Matching)
 		{
-			m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleReady);
+			m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleReady);
 		}
 		else if (currentProcess.currentStage == PeakArenaStage.DecideFirstHand)
 		{
-			m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleReady);
+			m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleReady);
 		}
 		else if (currentProcess.currentStage == PeakArenaStage.AdjustHero)
 		{
-			m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleReady);
+			m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleReady);
 		}
 		else if (currentProcess.currentStage == PeakArenaStage.BluePlayerBanHero)
 		{
 			if (currentProcess.myRole == PeakArenaRoleType.Blue)
 			{
-				m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleIAction);
+				m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleIAction);
 			}
 			else if (currentProcess.myRole == PeakArenaRoleType.Red)
 			{
-				m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleOpponentAction);
+				m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleOpponentAction);
 			}
 			else
 			{
-				m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleBlueAction);
+				m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleBlueAction);
 			}
 		}
 		else if (currentProcess.currentStage == PeakArenaStage.BluePlayerChooseHero)
 		{
 			if (currentProcess.myRole == PeakArenaRoleType.Blue)
 			{
-				m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleIAction);
+				m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleIAction);
 			}
 			else if (currentProcess.myRole == PeakArenaRoleType.Red)
 			{
-				m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleOpponentAction);
+				m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleOpponentAction);
 			}
 			else
 			{
-				m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleBlueAction);
+				m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleBlueAction);
 			}
 		}
 		else if (currentProcess.currentStage == PeakArenaStage.RedPlayerBanHero)
 		{
 			if (currentProcess.myRole == PeakArenaRoleType.Blue)
 			{
-				m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleOpponentAction);
+				m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleOpponentAction);
 			}
 			else if (currentProcess.myRole == PeakArenaRoleType.Red)
 			{
-				m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleIAction);
+				m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleIAction);
 			}
 			else
 			{
-				m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleRedAction);
+				m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleRedAction);
 			}
 		}
 		else if (currentProcess.currentStage == PeakArenaStage.RedPlayerChooseHero)
 		{
 			if (currentProcess.myRole == PeakArenaRoleType.Blue)
 			{
-				m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleOpponentAction);
+				m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleOpponentAction);
 			}
 			else if (currentProcess.myRole == PeakArenaRoleType.Red)
 			{
-				m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleIAction);
+				m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleIAction);
 			}
 			else
 			{
-				m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleRedAction);
+				m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleRedAction);
 			}
 		}
 		else if (currentProcess.currentStage == PeakArenaStage.BattleReady)
 		{
-			m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleReady);
+			m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleReady);
 		}
 		else if (currentProcess.currentStage == PeakArenaStage.Battling)
 		{
-			m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TitleReady);
+			m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TitleReady);
 		}
 	}
 
-	public static void GetMapInfo(int _1, out string _1, out string _1)
+	public static void GetMapInfo(int p1, out string p2, out string p3)
 	{
-		_1 = string.Empty;
-		_1 = string.Empty;
+		p2 = string.Empty;
+		p3 = string.Empty;
 		BattleBase battleBase = (Singleton<BattleManager>.HasInstance ? Singleton<BattleManager>.Instance.mainBattle : null);
 		if (BattleStaticVar.battleType == BattleType.BattleType_PeakArenaLobby && battleBase != null)
 		{
-			ConfigDataPVPLobbyBattleSceneInfo configDataPVPLobbyBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataPVPLobbyBattleSceneInfo(_1);
+			ConfigDataPVPLobbyBattleSceneInfo configDataPVPLobbyBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataPVPLobbyBattleSceneInfo(p1);
 			if (configDataPVPLobbyBattleSceneInfo != null)
 			{
-				_1 = configDataPVPLobbyBattleSceneInfo.MapName;
-				_1 = configDataPVPLobbyBattleSceneInfo.MapImage;
+				p2 = configDataPVPLobbyBattleSceneInfo.MapName;
+				p3 = configDataPVPLobbyBattleSceneInfo.MapImage;
 			}
 			else
 			{
-				_1 = "battleSceneID:" + _1;
+				p2 = "battleSceneID:" + p1;
 			}
 		}
 		else
 		{
-			ConfigDataPeakArenaBattleInfo battleInfoByBattleSceneID = PeakArenaUtils.GetBattleInfoByBattleSceneID(_1);
+			ConfigDataPeakArenaBattleInfo battleInfoByBattleSceneID = PeakArenaUtils.GetBattleInfoByBattleSceneID(p1);
 			if (battleInfoByBattleSceneID != null)
 			{
-				_1 = battleInfoByBattleSceneID.MapName;
-				_1 = battleInfoByBattleSceneID.MapImage;
+				p2 = battleInfoByBattleSceneID.MapName;
+				p3 = battleInfoByBattleSceneID.MapImage;
 			}
 			else
 			{
-				_1 = "battleSceneID:" + _1;
+				p2 = "battleSceneID:" + p1;
 			}
 		}
 	}
@@ -1264,82 +1264,82 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		{
 			if (flag)
 			{
-				m_leftPlayerTagTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TagMyHero);
-				m_rightPlayerTagTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TagOpponentHero);
+				m_leftPlayerTagTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TagMyHero);
+				m_rightPlayerTagTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TagOpponentHero);
 			}
 			else
 			{
-				m_leftPlayerTagTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TagOpponentHero);
-				m_rightPlayerTagTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TagMyHero);
+				m_leftPlayerTagTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TagOpponentHero);
+				m_rightPlayerTagTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TagMyHero);
 			}
 		}
 		else if (currentProcess.myRole == PeakArenaRoleType.Red)
 		{
 			if (flag)
 			{
-				m_leftPlayerTagTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TagOpponentHero);
-				m_rightPlayerTagTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TagMyHero);
+				m_leftPlayerTagTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TagOpponentHero);
+				m_rightPlayerTagTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TagMyHero);
 			}
 			else
 			{
-				m_leftPlayerTagTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TagMyHero);
-				m_rightPlayerTagTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TagOpponentHero);
+				m_leftPlayerTagTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TagMyHero);
+				m_rightPlayerTagTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TagOpponentHero);
 			}
 		}
 		else if (flag)
 		{
-			m_leftPlayerTagTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TagBlueHero);
-			m_rightPlayerTagTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TagRedHero);
+			m_leftPlayerTagTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TagBlueHero);
+			m_rightPlayerTagTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TagRedHero);
 		}
 		else
 		{
-			m_leftPlayerTagTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TagRedHero);
-			m_rightPlayerTagTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TagBlueHero);
+			m_leftPlayerTagTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TagRedHero);
+			m_rightPlayerTagTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TagBlueHero);
 		}
 	}
 
 	private void RefreshChatBtn()
 	{
-		bool flag = !Singleton<PeakArenaManager>.Instance.isPlayback && Singleton<PeakArenaManager>.Instance.realTimeProcess.myRole != PeakArenaRoleType.Audience;
-		m_chatBtn.enabled = flag;
+		bool p = !Singleton<PeakArenaManager>.Instance.isPlayback && Singleton<PeakArenaManager>.Instance.realTimeProcess.myRole != PeakArenaRoleType.Audience;
+		m_chatBtn.enabled = p;
 		EmptyImage component = m_chatBtn.gameObject.GetComponent<EmptyImage>();
 		if ((bool)component)
 		{
-			component.enabled = flag;
+			component.enabled = p;
 		}
 		for (int i = 0; i < m_chatBtn.transform.childCount; i++)
 		{
-			m_chatBtn.transform.GetChild(i).SetActiveSafely(flag);
+			m_chatBtn.transform.GetChild(i).SetActiveSafely(p);
 		}
 	}
 
 	private void RefreshExitBtn()
 	{
-		bool flag = !Singleton<PeakArenaManager>.Instance.isPlayback && Singleton<PeakArenaManager>.Instance.currentProcess.myRole == PeakArenaRoleType.Audience;
-		m_exitBtn.enabled = flag;
+		bool p = !Singleton<PeakArenaManager>.Instance.isPlayback && Singleton<PeakArenaManager>.Instance.currentProcess.myRole == PeakArenaRoleType.Audience;
+		m_exitBtn.enabled = p;
 		EmptyImage component = m_exitBtn.gameObject.GetComponent<EmptyImage>();
 		if ((bool)component)
 		{
-			component.enabled = flag;
+			component.enabled = p;
 		}
 		for (int i = 0; i < m_exitBtn.transform.childCount; i++)
 		{
-			m_exitBtn.transform.GetChild(i).SetActiveSafely(flag);
+			m_exitBtn.transform.GetChild(i).SetActiveSafely(p);
 		}
 	}
 
-	private void RefreshOkBtn(bool _1 = true)
+	private void RefreshOkBtn(bool p1 = true)
 	{
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
 		{
-			m_confirmStateCtrl.SetActiveSafely(_1: false);
+			m_confirmStateCtrl.SetActiveSafely(p2: false);
 			Debug.Log($"[PeakArenaBanPickUIController]RefreshOkBtn,active={false}");
 			return;
 		}
-		m_confirmStateCtrl.SetActiveSafely(_1: true);
+		m_confirmStateCtrl.SetActiveSafely(p2: true);
 		bool flag = currentProcess.myRole == PeakArenaRoleType.Audience || (currentProcess.currentStage == PeakArenaStage.DecideFirstHand && ((currentProcess.myRole == PeakArenaRoleType.Blue && currentProcess.whoDecideFirstHand != PeakArenaPlayerType.Blue) || (currentProcess.myRole == PeakArenaRoleType.Red && currentProcess.whoDecideFirstHand != PeakArenaPlayerType.Red))) || (currentProcess.currentStage == PeakArenaStage.AdjustHero && currentProcess.isActionDone) || (currentProcess.currentStage == PeakArenaStage.BluePlayerBanHero && currentProcess.myRole == PeakArenaRoleType.Red) || (currentProcess.currentStage == PeakArenaStage.BluePlayerChooseHero && currentProcess.myRole == PeakArenaRoleType.Red) || (currentProcess.currentStage == PeakArenaStage.RedPlayerBanHero && currentProcess.myRole == PeakArenaRoleType.Blue) || (currentProcess.currentStage == PeakArenaStage.RedPlayerChooseHero && currentProcess.myRole == PeakArenaRoleType.Blue) || currentProcess.currentStage >= PeakArenaStage.BattleReady;
-		m_confirmStateCtrl.SetToUIStateExtra(flag ? "CoverClose" : "CoverOpen", !_1, false);
+		m_confirmStateCtrl.SetToUIStateExtra(flag ? "CoverClose" : "CoverOpen", !p1, p3: false);
 		Debug.Log($"[PeakArenaBanPickUIController]RefreshOkBtn,active={true}, isClose={flag}");
 		if ((bool)m_confirmStateCtrl)
 		{
@@ -1361,13 +1361,13 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
 		{
-			m_okBtnStateCtrl.SetToUIStateExtra("Active", false, false);
+			m_okBtnStateCtrl.SetToUIStateExtra("Active", p2: false, p3: false);
 			Debug.Log("[PeakArenaBanPickUIController]RefreshOkBtnGrayState,set active");
 		}
 		else
 		{
 			bool flag = (currentProcess.currentStage == PeakArenaStage.DecideFirstHand && ((currentProcess.myRole == PeakArenaRoleType.Blue && currentProcess.whoDecideFirstHand == PeakArenaPlayerType.Blue) || (currentProcess.myRole == PeakArenaRoleType.Red && currentProcess.whoDecideFirstHand == PeakArenaPlayerType.Red))) || (currentProcess.currentStage == PeakArenaStage.AdjustHero && (currentProcess.myRole == PeakArenaRoleType.Blue || currentProcess.myRole == PeakArenaRoleType.Red) && !currentProcess.isActionDone) || (currentProcess.currentStage == PeakArenaStage.BluePlayerBanHero && currentProcess.myRole == PeakArenaRoleType.Blue && m_tempBlueBanList.Count == currentProcess.currentStepBanNum) || (currentProcess.currentStage == PeakArenaStage.BluePlayerChooseHero && currentProcess.myRole == PeakArenaRoleType.Blue && m_tempBluePickList.Count == currentProcess.currentStepPickNum) || (currentProcess.currentStage == PeakArenaStage.RedPlayerBanHero && currentProcess.myRole == PeakArenaRoleType.Red && m_tempRedBanList.Count == currentProcess.currentStepBanNum) || (currentProcess.currentStage == PeakArenaStage.RedPlayerChooseHero && currentProcess.myRole == PeakArenaRoleType.Red && m_tempRedPickList.Count == currentProcess.currentStepPickNum);
-			m_okBtnStateCtrl.SetToUIStateExtra(flag ? "Active" : "Inactive", false, false);
+			m_okBtnStateCtrl.SetToUIStateExtra(flag ? "Active" : "Inactive", p2: false, p3: false);
 			Debug.Log($"[PeakArenaBanPickUIController]RefreshOkBtnGrayState,canConfirm={flag}");
 		}
 	}
@@ -1385,8 +1385,8 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			m_rightShowAdjustHeroResultBtn.SetActiveSafely(flag3);
 			if (flag3)
 			{
-				m_leftShowAdjustHeroResultBtnStateCtrl.SetToUIStateExtra(m_isBtnOnOfLeftShowAdjustHeroResult ? "Activate" : "Normal", true, false);
-				m_rightShowAdjustHeroResultBtnStateCtrl.SetToUIStateExtra(m_isBtnOnOfRightShowAdjustHeroResult ? "Activate" : "Normal", true, false);
+				m_leftShowAdjustHeroResultBtnStateCtrl.SetToUIStateExtra(m_isBtnOnOfLeftShowAdjustHeroResult ? "Activate" : "Normal", p2: true, p3: false);
+				m_rightShowAdjustHeroResultBtnStateCtrl.SetToUIStateExtra(m_isBtnOnOfRightShowAdjustHeroResult ? "Activate" : "Normal", p2: true, p3: false);
 			}
 			return;
 		}
@@ -1426,8 +1426,8 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		m_rightShowAdjustHeroResultBtn.SetActiveSafely(flag4);
 		if (flag4)
 		{
-			m_leftShowAdjustHeroResultBtnStateCtrl.SetToUIStateExtra(m_isBtnOnOfLeftShowAdjustHeroResult ? "Activate" : "Normal", true, false);
-			m_rightShowAdjustHeroResultBtnStateCtrl.SetToUIStateExtra(m_isBtnOnOfRightShowAdjustHeroResult ? "Activate" : "Normal", true, false);
+			m_leftShowAdjustHeroResultBtnStateCtrl.SetToUIStateExtra(m_isBtnOnOfLeftShowAdjustHeroResult ? "Activate" : "Normal", p2: true, p3: false);
+			m_rightShowAdjustHeroResultBtnStateCtrl.SetToUIStateExtra(m_isBtnOnOfRightShowAdjustHeroResult ? "Activate" : "Normal", p2: true, p3: false);
 		}
 	}
 
@@ -1439,52 +1439,52 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		if (currentProcess.currentStage == PeakArenaStage.BluePlayerBanHero)
 		{
-			m_leftPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text : text2, false, false);
-			m_rightPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text2 : text, false, false);
+			m_leftPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text : text2, p2: false, p3: false);
+			m_rightPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text2 : text, p2: false, p3: false);
 		}
 		else if (currentProcess.currentStage == PeakArenaStage.BluePlayerChooseHero)
 		{
-			m_leftPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text : text2, false, false);
-			m_rightPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text2 : text, false, false);
+			m_leftPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text : text2, p2: false, p3: false);
+			m_rightPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text2 : text, p2: false, p3: false);
 		}
 		else if (currentProcess.currentStage == PeakArenaStage.RedPlayerBanHero)
 		{
-			m_leftPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text2 : text, false, false);
-			m_rightPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text : text2, false, false);
+			m_leftPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text2 : text, p2: false, p3: false);
+			m_rightPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text : text2, p2: false, p3: false);
 		}
 		else if (currentProcess.currentStage == PeakArenaStage.RedPlayerChooseHero)
 		{
-			m_leftPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text2 : text, false, false);
-			m_rightPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text : text2, false, false);
+			m_leftPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text2 : text, p2: false, p3: false);
+			m_rightPlayerHeadStateCtrl.SetToUIStateExtra(flag ? text : text2, p2: false, p3: false);
 		}
 		else
 		{
-			m_leftPlayerHeadStateCtrl.SetToUIStateExtra(text2, false, false);
-			m_rightPlayerHeadStateCtrl.SetToUIStateExtra(text2, false, false);
+			m_leftPlayerHeadStateCtrl.SetToUIStateExtra(text2, p2: false, p3: false);
+			m_rightPlayerHeadStateCtrl.SetToUIStateExtra(text2, p2: false, p3: false);
 		}
 	}
 
-	private void RefreshStageTip(bool _1 = true)
+	private void RefreshStageTip(bool p1 = true)
 	{
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
 		{
-			RefreshStageTip_Playback(_1);
+			RefreshStageTip_Playback(p1);
 		}
 		else
 		{
-			RefreshStageTip_RealTime(_1);
+			RefreshStageTip_RealTime(p1);
 		}
 	}
 
-	private void RefreshOperateNotice(bool _1 = true)
+	private void RefreshOperateNotice(bool p1 = true)
 	{
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
 		{
-			RefreshOperateNotice_Playback(_1);
+			RefreshOperateNotice_Playback(p1);
 		}
 		else
 		{
-			RefreshOperateNotice_RealTime(_1);
+			RefreshOperateNotice_RealTime(p1);
 		}
 	}
 
@@ -1493,11 +1493,11 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		if (currentProcess.currentStage <= PeakArenaStage.AdjustHero || currentProcess.m_currentBanPickStep != m_currStepOfLeftShowBannedHero)
 		{
-			m_leftPlayerBannedHeroStateCtrl.SetActiveSafely(_1: false);
+			m_leftPlayerBannedHeroStateCtrl.SetActiveSafely(p2: false);
 		}
 		if (currentProcess.currentStage <= PeakArenaStage.AdjustHero || currentProcess.m_currentBanPickStep != m_currStepOfRightShowBannedHero)
 		{
-			m_rightPlayerBannedHeroStateCtrl.SetActiveSafely(_1: false);
+			m_rightPlayerBannedHeroStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -1520,8 +1520,8 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		if (!Singleton<PeakArenaManager>.Instance.isComparePractice && !Singleton<PeakArenaManager>.Instance.isPlayback && BattleStaticVar.battleType != BattleType.BattleType_PeakArenaLobby && currentProcess.winRule == PeakArenaWinRule.SingleRound && ((leftPlayer.playerType == PeakArenaPlayerType.Blue && currentProcess.myRole == PeakArenaRoleType.Red) || (leftPlayer.playerType == PeakArenaPlayerType.Red && currentProcess.myRole == PeakArenaRoleType.Blue)))
 		{
-			m_leftPlayerLevelTxt.transform.parent.SetActiveSafely(_1: false);
-			m_leftPlayerNameTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaUnknownEnemy);
+			m_leftPlayerLevelTxt.transform.parent.SetActiveSafely(p2: false);
+			m_leftPlayerNameTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaUnknownEnemy);
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(9999970);
 			if (configDataCharacterShowInfo != null)
 			{
@@ -1534,7 +1534,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 		else
 		{
-			m_leftPlayerLevelTxt.transform.parent.SetActiveSafely(_1: true);
+			m_leftPlayerLevelTxt.transform.parent.SetActiveSafely(p2: true);
 			if (leftPlayer.playerInfo != null)
 			{
 				m_leftPlayerNameTxt.text = leftPlayer.playerInfo.Name;
@@ -1548,13 +1548,13 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 		if (currentProcess.winRule == PeakArenaWinRule.ThreeRound)
 		{
-			m_leftPlayerWinRoot.SetActiveSafely(_1: true);
-			m_leftPlayerWin1StateCtrl.SetToUIStateExtra((leftPlayer.winNum >= 1) ? "Active" : "Inactive", true, false);
-			m_leftPlayerWin2StateCtrl.SetToUIStateExtra((leftPlayer.winNum >= 2) ? "Active" : "Inactive", true, false);
+			m_leftPlayerWinRoot.SetActiveSafely(p2: true);
+			m_leftPlayerWin1StateCtrl.SetToUIStateExtra((leftPlayer.winNum >= 1) ? "Active" : "Inactive", p2: true, p3: false);
+			m_leftPlayerWin2StateCtrl.SetToUIStateExtra((leftPlayer.winNum >= 2) ? "Active" : "Inactive", p2: true, p3: false);
 		}
 		else
 		{
-			m_leftPlayerWinRoot.SetActiveSafely(_1: false);
+			m_leftPlayerWinRoot.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -1564,8 +1564,8 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		if (!Singleton<PeakArenaManager>.Instance.isComparePractice && !Singleton<PeakArenaManager>.Instance.isPlayback && BattleStaticVar.battleType != BattleType.BattleType_PeakArenaLobby && currentProcess.winRule == PeakArenaWinRule.SingleRound && ((rightPlayer.playerType == PeakArenaPlayerType.Blue && currentProcess.myRole == PeakArenaRoleType.Red) || (rightPlayer.playerType == PeakArenaPlayerType.Red && currentProcess.myRole == PeakArenaRoleType.Blue)))
 		{
-			m_rightPlayerLevelTxt.transform.parent.SetActiveSafely(_1: false);
-			m_rightPlayerNameTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaUnknownEnemy);
+			m_rightPlayerLevelTxt.transform.parent.SetActiveSafely(p2: false);
+			m_rightPlayerNameTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaUnknownEnemy);
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(9999970);
 			if (configDataCharacterShowInfo != null)
 			{
@@ -1578,7 +1578,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 		else
 		{
-			m_rightPlayerLevelTxt.transform.parent.SetActiveSafely(_1: true);
+			m_rightPlayerLevelTxt.transform.parent.SetActiveSafely(p2: true);
 			if (rightPlayer.playerInfo != null)
 			{
 				m_rightPlayerNameTxt.text = rightPlayer.playerInfo.Name;
@@ -1592,17 +1592,17 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 		if (currentProcess.winRule == PeakArenaWinRule.ThreeRound)
 		{
-			m_rightPlayerWinRoot.SetActiveSafely(_1: true);
-			m_rightPlayerWin1StateCtrl.SetToUIStateExtra((rightPlayer.winNum >= 1) ? "Active" : "Inactive", true, false);
-			m_rightPlayerWin2StateCtrl.SetToUIStateExtra((rightPlayer.winNum >= 2) ? "Active" : "Inactive", true, false);
+			m_rightPlayerWinRoot.SetActiveSafely(p2: true);
+			m_rightPlayerWin1StateCtrl.SetToUIStateExtra((rightPlayer.winNum >= 1) ? "Active" : "Inactive", p2: true, p3: false);
+			m_rightPlayerWin2StateCtrl.SetToUIStateExtra((rightPlayer.winNum >= 2) ? "Active" : "Inactive", p2: true, p3: false);
 		}
 		else
 		{
-			m_rightPlayerWinRoot.SetActiveSafely(_1: false);
+			m_rightPlayerWinRoot.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void RefreshLeftHero(bool _1 = true)
+	private void RefreshLeftHero(bool p1 = true)
 	{
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		PeakArenaPlayerData leftPlayer = GetLeftPlayer();
@@ -1626,7 +1626,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		for (int i = 0; i < m_leftHeroUIDataList.Count; i++)
 		{
 			PeakArenaHeroUIData peakArenaHeroUIData = m_leftHeroUIDataList.get_Item(i);
-			if (_1)
+			if (p1)
 			{
 				if (i < leftPlayer.presentHeros.Count)
 				{
@@ -1655,7 +1655,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		{
 			Debug.LogErrorFormat("[PeakArenaBanPickUIController]左侧队伍人数错误，HeroCount={0}", leftPlayer.presentHeros.Count);
 		}
-		if (_1)
+		if (p1)
 		{
 			m_leftHeroUIDataList.Sort(HeroUIDataSortor);
 		}
@@ -1672,11 +1672,11 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			if (j < m_leftHeroUIDataList.Count && m_leftHeroUIDataList.get_Item(j).heroData != null)
 			{
 				m_LeftHeroUIList.get_Item(j).RefreshHero(m_leftHeroUIDataList.get_Item(j));
-				m_LeftHeroUIList.get_Item(j).SetActiveSafely(_1: true);
+				m_LeftHeroUIList.get_Item(j).SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_LeftHeroUIList.get_Item(j).SetActiveSafely(_1: false);
+				m_LeftHeroUIList.get_Item(j).SetActiveSafely(p2: false);
 			}
 		}
 		int k;
@@ -1693,7 +1693,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			if (k < leftPlayer.chooseHeros.Count)
 			{
 				PeakArenaHeroData peakArenaHeroData = leftPlayer.presentHeros.Find((PeakArenaHeroData peakArenaHeroData3) => peakArenaHeroData3.heroId == leftPlayer.chooseHeros.get_Item(k));
-				m_LeftPickUIList.get_Item(k).RefreshPick(peakArenaHeroData, _1: false, flag2);
+				m_LeftPickUIList.get_Item(k).RefreshPick(peakArenaHeroData, p2: false, flag2);
 				if (peakArenaHeroData != null)
 				{
 					if (!m_heroAssistDict.ContainsKey(peakArenaHeroData.heroId))
@@ -1710,7 +1710,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				int hid = list2.get_Item(k - leftPlayer.chooseHeros.Count);
 				PeakArenaHeroData peakArenaHeroData2 = leftPlayer.presentHeros.Find((PeakArenaHeroData peakArenaHeroData3) => peakArenaHeroData3.heroId == hid);
-				m_LeftPickUIList.get_Item(k).RefreshPick(peakArenaHeroData2, _1: false, flag2);
+				m_LeftPickUIList.get_Item(k).RefreshPick(peakArenaHeroData2, p2: false, flag2);
 				if (peakArenaHeroData2 == null)
 				{
 					Debug.LogError("[PeakArenaBanPickUIController]左方英雄错误" + leftPlayer.chooseHeros.get_Item(k));
@@ -1718,15 +1718,15 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			}
 			else
 			{
-				bool flag5 = (flag && currentProcess.currentStage == PeakArenaStage.BluePlayerChooseHero && k < leftPlayer.chooseHeros.Count + currentProcess.currentStepPickNum) || (!flag && currentProcess.currentStage == PeakArenaStage.RedPlayerChooseHero && k < leftPlayer.chooseHeros.Count + currentProcess.currentStepPickNum);
-				m_LeftPickUIList.get_Item(k).RefreshPick(null, flag5, flag2);
+				bool p2 = (flag && currentProcess.currentStage == PeakArenaStage.BluePlayerChooseHero && k < leftPlayer.chooseHeros.Count + currentProcess.currentStepPickNum) || (!flag && currentProcess.currentStage == PeakArenaStage.RedPlayerChooseHero && k < leftPlayer.chooseHeros.Count + currentProcess.currentStepPickNum);
+				m_LeftPickUIList.get_Item(k).RefreshPick(null, p2, flag2);
 			}
 		}
-		RefreshAssistInfo(_1: true);
-		RefreshAssistPanel(_1: true);
+		RefreshAssistInfo(p1: true);
+		RefreshAssistPanel(p1: true);
 	}
 
-	private void RefreshRightHero(bool _1 = true)
+	private void RefreshRightHero(bool p1 = true)
 	{
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		PeakArenaPlayerData leftPlayer = GetLeftPlayer();
@@ -1750,7 +1750,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		for (int i = 0; i < m_rightHeroUIDataList.Count; i++)
 		{
 			PeakArenaHeroUIData peakArenaHeroUIData = m_rightHeroUIDataList.get_Item(i);
-			if (_1)
+			if (p1)
 			{
 				if (i < rightPlayer.presentHeros.Count)
 				{
@@ -1779,7 +1779,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		{
 			Debug.LogErrorFormat("[PeakArenaBanPickUIController]右侧队伍人数错误，HeroCount={0}", rightPlayer.presentHeros.Count);
 		}
-		if (_1)
+		if (p1)
 		{
 			m_rightHeroUIDataList.Sort(HeroUIDataSortor);
 		}
@@ -1796,11 +1796,11 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			if (j < m_rightHeroUIDataList.Count && m_rightHeroUIDataList.get_Item(j).heroData != null)
 			{
 				m_RightHeroUIList.get_Item(j).RefreshHero(m_rightHeroUIDataList.get_Item(j));
-				m_RightHeroUIList.get_Item(j).SetActiveSafely(_1: true);
+				m_RightHeroUIList.get_Item(j).SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_RightHeroUIList.get_Item(j).SetActiveSafely(_1: false);
+				m_RightHeroUIList.get_Item(j).SetActiveSafely(p2: false);
 			}
 		}
 		int k;
@@ -1817,7 +1817,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			if (k < rightPlayer.chooseHeros.Count)
 			{
 				PeakArenaHeroData peakArenaHeroData = rightPlayer.presentHeros.Find((PeakArenaHeroData peakArenaHeroData3) => peakArenaHeroData3.heroId == rightPlayer.chooseHeros.get_Item(k));
-				m_RightPickUIList.get_Item(k).RefreshPick(peakArenaHeroData, _1: false, flag2);
+				m_RightPickUIList.get_Item(k).RefreshPick(peakArenaHeroData, p2: false, flag2);
 				if (peakArenaHeroData != null)
 				{
 					if (!m_heroAssistDict.ContainsKey(peakArenaHeroData.heroId))
@@ -1834,7 +1834,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				int hid = list2.get_Item(k - rightPlayer.chooseHeros.Count);
 				PeakArenaHeroData peakArenaHeroData2 = rightPlayer.presentHeros.Find((PeakArenaHeroData peakArenaHeroData3) => peakArenaHeroData3.heroId == hid);
-				m_RightPickUIList.get_Item(k).RefreshPick(peakArenaHeroData2, _1: false, flag2);
+				m_RightPickUIList.get_Item(k).RefreshPick(peakArenaHeroData2, p2: false, flag2);
 				if (peakArenaHeroData2 == null)
 				{
 					Debug.LogError("[PeakArenaBanPickUIController]右方英雄错误" + rightPlayer.chooseHeros.get_Item(k));
@@ -1842,12 +1842,12 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			}
 			else
 			{
-				bool flag5 = (flag && currentProcess.currentStage == PeakArenaStage.RedPlayerChooseHero && k < rightPlayer.chooseHeros.Count + currentProcess.currentStepPickNum) || (!flag && currentProcess.currentStage == PeakArenaStage.BluePlayerChooseHero && k < rightPlayer.chooseHeros.Count + currentProcess.currentStepPickNum);
-				m_RightPickUIList.get_Item(k).RefreshPick(null, flag5, flag2);
+				bool p2 = (flag && currentProcess.currentStage == PeakArenaStage.RedPlayerChooseHero && k < rightPlayer.chooseHeros.Count + currentProcess.currentStepPickNum) || (!flag && currentProcess.currentStage == PeakArenaStage.BluePlayerChooseHero && k < rightPlayer.chooseHeros.Count + currentProcess.currentStepPickNum);
+				m_RightPickUIList.get_Item(k).RefreshPick(null, p2, flag2);
 			}
 		}
-		RefreshAssistInfo(_1: false);
-		RefreshAssistPanel(_1: false);
+		RefreshAssistInfo(p1: false);
+		RefreshAssistPanel(p1: false);
 	}
 
 	private void RefreshAdjustHeroResultState()
@@ -1862,9 +1862,9 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshLeftAdjustHeroResult(bool _1, float _1 = 0f)
+	private void RefreshLeftAdjustHeroResult(bool p1, float p2 = 0f)
 	{
-		if (_1)
+		if (p1)
 		{
 			PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 			PeakArenaPlayerData leftPlayer = GetLeftPlayer();
@@ -1873,31 +1873,31 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (flag)
 				{
-					m_leftAdjustTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_IAdjustHeroResult);
+					m_leftAdjustTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_IAdjustHeroResult);
 				}
 				else
 				{
-					m_leftAdjustTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_OpponentAdjustHeroResult);
+					m_leftAdjustTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_OpponentAdjustHeroResult);
 				}
 			}
 			else if (currentProcess.myRole == PeakArenaRoleType.Red)
 			{
 				if (flag)
 				{
-					m_leftAdjustTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_OpponentAdjustHeroResult);
+					m_leftAdjustTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_OpponentAdjustHeroResult);
 				}
 				else
 				{
-					m_leftAdjustTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_IAdjustHeroResult);
+					m_leftAdjustTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_IAdjustHeroResult);
 				}
 			}
 			else if (flag)
 			{
-				m_leftAdjustTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_BlueAdjustHeroResult);
+				m_leftAdjustTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_BlueAdjustHeroResult);
 			}
 			else
 			{
-				m_leftAdjustTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_RedAdjustHeroResult);
+				m_leftAdjustTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_RedAdjustHeroResult);
 			}
 			int num = leftPlayer.changeInHeros.Count + leftPlayer.changeOutHeros.Count - m_LeftAdjustUIList.Count;
 			for (int i = 0; i < num; i++)
@@ -1934,9 +1934,9 @@ public class PeakArenaBanPickUIController : UIControllerBase
 					peakArenaHeroUIController.RefreshAdjust(value);
 				}
 			}
-			if (_1 > 0f)
+			if (p2 > 0f)
 			{
-				m_leftAdjustRootStateCtrl.GetComponent<PeakArenaUITimer>().StartTimer(_1, () =>
+				m_leftAdjustRootStateCtrl.GetComponent<PeakArenaUITimer>().StartTimer(p2, () =>
 				{
 					m_isBtnOnOfLeftShowAdjustHeroResult = true;
 					OnLeftShowAdjustHeroResultBtnClick(null);
@@ -1946,18 +1946,18 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				m_leftAdjustRootStateCtrl.GetComponent<PeakArenaUITimer>().DisableTimer();
 			}
-			m_leftAdjustRootStateCtrl.SetActiveSafely(_1: true);
+			m_leftAdjustRootStateCtrl.SetActiveSafely(p2: true);
 			m_leftAdjustRootStateCtrl.SetToUIStateExtra("Show");
 		}
 		else
 		{
-			m_leftAdjustRootStateCtrl.SetActiveSafely(_1: false);
+			m_leftAdjustRootStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void RefreshRightAdjustHeroResult(bool _1, float _1 = 0f)
+	private void RefreshRightAdjustHeroResult(bool p1, float p2 = 0f)
 	{
-		if (_1)
+		if (p1)
 		{
 			PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 			PeakArenaPlayerData rightPlayer = GetRightPlayer();
@@ -1966,31 +1966,31 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (flag)
 				{
-					m_rightAdjustTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_OpponentAdjustHeroResult);
+					m_rightAdjustTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_OpponentAdjustHeroResult);
 				}
 				else
 				{
-					m_rightAdjustTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_IAdjustHeroResult);
+					m_rightAdjustTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_IAdjustHeroResult);
 				}
 			}
 			else if (currentProcess.myRole == PeakArenaRoleType.Red)
 			{
 				if (flag)
 				{
-					m_rightAdjustTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_IAdjustHeroResult);
+					m_rightAdjustTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_IAdjustHeroResult);
 				}
 				else
 				{
-					m_rightAdjustTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_OpponentAdjustHeroResult);
+					m_rightAdjustTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_OpponentAdjustHeroResult);
 				}
 			}
 			else if (flag)
 			{
-				m_rightAdjustTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_RedAdjustHeroResult);
+				m_rightAdjustTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_RedAdjustHeroResult);
 			}
 			else
 			{
-				m_rightAdjustTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_BlueAdjustHeroResult);
+				m_rightAdjustTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_BlueAdjustHeroResult);
 			}
 			int num = rightPlayer.changeInHeros.Count + rightPlayer.changeOutHeros.Count - m_RightAdjustUIList.Count;
 			for (int i = 0; i < num; i++)
@@ -2027,9 +2027,9 @@ public class PeakArenaBanPickUIController : UIControllerBase
 					peakArenaHeroUIController.RefreshAdjust(value);
 				}
 			}
-			if (_1 > 0f)
+			if (p2 > 0f)
 			{
-				m_rightAdjustRootStateCtrl.GetComponent<PeakArenaUITimer>().StartTimer(_1, () =>
+				m_rightAdjustRootStateCtrl.GetComponent<PeakArenaUITimer>().StartTimer(p2, () =>
 				{
 					m_isBtnOnOfRightShowAdjustHeroResult = true;
 					OnRightShowAdjustHeroResultBtnClick(null);
@@ -2039,16 +2039,16 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				m_rightAdjustRootStateCtrl.GetComponent<PeakArenaUITimer>().DisableTimer();
 			}
-			m_rightAdjustRootStateCtrl.SetActiveSafely(_1: true);
+			m_rightAdjustRootStateCtrl.SetActiveSafely(p2: true);
 			m_rightAdjustRootStateCtrl.SetToUIStateExtra("Show");
 		}
 		else
 		{
-			m_rightAdjustRootStateCtrl.SetActiveSafely(_1: false);
+			m_rightAdjustRootStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnOkBtnClick(UIControllerBase _1)
+	private void OnOkBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("[PeakArenaBanPickUIController]点击确定按钮");
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
@@ -2061,83 +2061,83 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	private void OnBlueHeroClick(int _1)
+	private void OnBlueHeroClick(int p1)
 	{
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
 		{
-			OnBlueHeroClick_Playback(_1);
+			OnBlueHeroClick_Playback(p1);
 		}
 		else
 		{
-			OnBlueHeroClick_RealTime(_1);
+			OnBlueHeroClick_RealTime(p1);
 		}
 	}
 
-	private void OnBluePickClick(int _1)
+	private void OnBluePickClick(int p1)
 	{
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
 		{
-			OnBluePickClick_Playback(_1);
+			OnBluePickClick_Playback(p1);
 		}
 		else
 		{
-			OnBluePickClick_RealTime(_1);
+			OnBluePickClick_RealTime(p1);
 		}
 	}
 
-	private void OnRedHeroClick(int _1)
+	private void OnRedHeroClick(int p1)
 	{
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
 		{
-			OnRedHeroClick_Playback(_1);
+			OnRedHeroClick_Playback(p1);
 		}
 		else
 		{
-			OnRedHeroClick_RealTime(_1);
+			OnRedHeroClick_RealTime(p1);
 		}
 	}
 
-	private void OnRedPickClick(int _1)
+	private void OnRedPickClick(int p1)
 	{
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
 		{
-			OnRedPickClick_Playback(_1);
+			OnRedPickClick_Playback(p1);
 		}
 		else
 		{
-			OnRedPickClick_RealTime(_1);
+			OnRedPickClick_RealTime(p1);
 		}
 	}
 
-	private void OnLeftShowAdjustHeroResultBtnClick(UIControllerBase _1)
+	private void OnLeftShowAdjustHeroResultBtnClick(UIControllerBase p1)
 	{
 		if (m_isBtnOnOfLeftShowAdjustHeroResult)
 		{
 			m_isBtnOnOfLeftShowAdjustHeroResult = false;
 			RefreshShowAdjustHeroResultBtn();
-			RefreshLeftAdjustHeroResult(false);
+			RefreshLeftAdjustHeroResult(p1: false);
 		}
 		else
 		{
 			m_isBtnOnOfLeftShowAdjustHeroResult = true;
 			RefreshShowAdjustHeroResultBtn();
-			RefreshLeftAdjustHeroResult(_1: true, -1f);
+			RefreshLeftAdjustHeroResult(p1: true, -1f);
 		}
 	}
 
-	private void OnRightShowAdjustHeroResultBtnClick(UIControllerBase _1)
+	private void OnRightShowAdjustHeroResultBtnClick(UIControllerBase p1)
 	{
 		if (m_isBtnOnOfRightShowAdjustHeroResult)
 		{
 			m_isBtnOnOfRightShowAdjustHeroResult = false;
 			RefreshShowAdjustHeroResultBtn();
-			RefreshRightAdjustHeroResult(false);
+			RefreshRightAdjustHeroResult(p1: false);
 		}
 		else
 		{
 			m_isBtnOnOfRightShowAdjustHeroResult = true;
 			RefreshShowAdjustHeroResultBtn();
-			RefreshRightAdjustHeroResult(_1: true, -1f);
+			RefreshRightAdjustHeroResult(p1: true, -1f);
 		}
 	}
 
@@ -2172,30 +2172,30 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		InitRightPickHero(m_rightPlayerPickHero5);
 		m_leftPlayerBannedHeroStateCtrl.gameObject.AddComponent<PeakArenaUITimer>();
 		GameObject gameObject = m_leftPlayerBannedHeroGroupRoot.GetChild(0).gameObject;
-		GameObject gameObject2 = UnityEngine.Object.Instantiate(gameObject, m_leftPlayerBannedHeroGroupRoot);
+		GameObject p = UnityEngine.Object.Instantiate(gameObject, m_leftPlayerBannedHeroGroupRoot);
 		m_leftBannedHeroUIList[0] = GameObjectUtility.AddControllerToGameObject<PeakArenaHeroUIController>(gameObject);
-		m_leftBannedHeroUIList[1] = GameObjectUtility.AddControllerToGameObject<PeakArenaHeroUIController>(gameObject2);
+		m_leftBannedHeroUIList[1] = GameObjectUtility.AddControllerToGameObject<PeakArenaHeroUIController>(p);
 		m_rightPlayerBannedHeroStateCtrl.gameObject.AddComponent<PeakArenaUITimer>();
-		GameObject gameObject3 = m_rightPlayerBannedHeroGroupRoot.GetChild(0).gameObject;
-		GameObject gameObject4 = UnityEngine.Object.Instantiate(gameObject3, m_rightPlayerBannedHeroGroupRoot);
-		m_rightBannedHeroUIList[0] = GameObjectUtility.AddControllerToGameObject<PeakArenaHeroUIController>(gameObject3);
-		m_rightBannedHeroUIList[1] = GameObjectUtility.AddControllerToGameObject<PeakArenaHeroUIController>(gameObject4);
+		GameObject gameObject2 = m_rightPlayerBannedHeroGroupRoot.GetChild(0).gameObject;
+		GameObject p2 = UnityEngine.Object.Instantiate(gameObject2, m_rightPlayerBannedHeroGroupRoot);
+		m_rightBannedHeroUIList[0] = GameObjectUtility.AddControllerToGameObject<PeakArenaHeroUIController>(gameObject2);
+		m_rightBannedHeroUIList[1] = GameObjectUtility.AddControllerToGameObject<PeakArenaHeroUIController>(p2);
 		m_leftAdjustRootStateCtrl.gameObject.AddComponent<PeakArenaUITimer>();
 		m_rightAdjustRootStateCtrl.gameObject.AddComponent<PeakArenaUITimer>();
-		m_adjustResultHeroPrefab.SetActiveSafely(_1: false);
-		m_adjustResultHeroPrefab2.SetActiveSafely(_1: false);
+		m_adjustResultHeroPrefab.SetActiveSafely(p2: false);
+		m_adjustResultHeroPrefab2.SetActiveSafely(p2: false);
 	}
 
-	private void InitLeftPickHero(GameObject _1)
+	private void InitLeftPickHero(GameObject p1)
 	{
-		_1.SetActiveSafely(_1: true);
-		m_LeftPickUIList.Add(GameObjectUtility.AddControllerToGameObject<PeakArenaHeroUIController>(_1));
+		p1.SetActiveSafely(p2: true);
+		m_LeftPickUIList.Add(GameObjectUtility.AddControllerToGameObject<PeakArenaHeroUIController>(p1));
 	}
 
-	private void InitRightPickHero(GameObject _1)
+	private void InitRightPickHero(GameObject p1)
 	{
-		_1.SetActiveSafely(_1: true);
-		m_RightPickUIList.Add(GameObjectUtility.AddControllerToGameObject<PeakArenaHeroUIController>(_1));
+		p1.SetActiveSafely(p2: true);
+		m_RightPickUIList.Add(GameObjectUtility.AddControllerToGameObject<PeakArenaHeroUIController>(p1));
 	}
 
 	private bool IsBlueOnLeft()
@@ -2221,49 +2221,49 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		return Singleton<PeakArenaManager>.Instance.currentProcess.m_redPlayer;
 	}
 
-	private int HeroUIDataSortor(PeakArenaHeroUIData _1, PeakArenaHeroUIData _1)
+	private int HeroUIDataSortor(PeakArenaHeroUIData p1, PeakArenaHeroUIData p2)
 	{
-		if (_1.heroData == null)
+		if (p2.heroData == null)
 		{
 			return -1;
 		}
-		if (_1.heroData == null)
+		if (p1.heroData == null)
 		{
 			return 1;
 		}
-		int sortLayer = GetSortLayer(_1);
-		int sortLayer2 = GetSortLayer(_1);
+		int sortLayer = GetSortLayer(p1);
+		int sortLayer2 = GetSortLayer(p2);
 		if (sortLayer != sortLayer2)
 		{
 			return sortLayer - sortLayer2;
 		}
-		return _1.heroData.heroId - _1.heroData.heroId;
+		return p1.heroData.heroId - p2.heroData.heroId;
 	}
 
-	private int GetSortLayer(PeakArenaHeroUIData _1)
+	private int GetSortLayer(PeakArenaHeroUIData p1)
 	{
-		if (_1.isPicked)
+		if (p1.isPicked)
 		{
 			return 0;
 		}
-		if (_1.isBanned)
+		if (p1.isBanned)
 		{
 			return 2;
 		}
 		return 1;
 	}
 
-	private int HeroDataSortByPower(PeakArenaHeroData _1, PeakArenaHeroData _1)
+	private int HeroDataSortByPower(PeakArenaHeroData p1, PeakArenaHeroData p2)
 	{
-		if (_1.charInfo == null)
+		if (p2.charInfo == null)
 		{
 			return -1;
 		}
-		if (_1.charInfo == null)
+		if (p1.charInfo == null)
 		{
 			return 1;
 		}
-		return _1.charInfo.m_battlePower - _1.charInfo.m_battlePower;
+		return p2.charInfo.m_battlePower - p1.charInfo.m_battlePower;
 	}
 
 	private bool IsShowRightPlayer()
@@ -2280,35 +2280,35 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		return true;
 	}
 
-	private void PlayVoice(string _1)
+	private void PlayVoice(string p1)
 	{
 	}
 
-	private int GetAssistId(int _1)
+	private int GetAssistId(int p1)
 	{
 		int value = 0;
-		if (m_heroAssistDict.TryGetValue(_1, out value))
+		if (m_heroAssistDict.TryGetValue(p1, out value))
 		{
 			return value;
 		}
-		value = CharacterUtil.GetBattleAssistByCharId(_1);
+		value = CharacterUtil.GetBattleAssistByCharId(p1);
 		if (value > 0)
 		{
-			m_heroAssistDict.set_Item(_1, value);
+			m_heroAssistDict.set_Item(p1, value);
 		}
 		return value;
 	}
 
-	private void OnAssistClick(int _1, bool _1)
+	private void OnAssistClick(int p1, bool p2)
 	{
 		foreach (PeakArenaAssistUICtrl item in m_assistIconPool)
 		{
 			if (item.gameObject.activeSelf)
 			{
-				item.SetSelectState(item.AssistId == _1);
+				item.SetSelectState(item.AssistId == p1);
 			}
 		}
-		UpdateSelectAssistPanel(_1, _1);
+		UpdateSelectAssistPanel(p1, p2);
 	}
 
 	private void InitAssistInfo()
@@ -2339,8 +2339,8 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		{
 			m_heroAssistInfoDict.get_Item(1).Add(new PeakArenaAssistInfo(0, 0));
 		}
-		m_assistIconPrefab.SetActiveSafely(_1: false);
-		m_assistHeroPrefab.SetActiveSafely(_1: false);
+		m_assistIconPrefab.SetActiveSafely(p2: false);
+		m_assistHeroPrefab.SetActiveSafely(p2: false);
 		m_assistIconPool.Clear();
 		int num = Math.Max(m_heroAssistInfoDict.get_Item(0).Count, m_heroAssistInfoDict.get_Item(1).Count);
 		for (int i = 0; i < num; i++)
@@ -2350,7 +2350,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		for (int j = 0; j < 5; j++)
 		{
 			BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController = GameObjectUtility.AddControllerToGameObject<BattleAssistConditionBaseItemUIController>(GameObjectInstanteUtil.Instantiate(m_assistHeroPrefab, m_assistHeroPrefab.transform.parent));
-			battleAssistConditionBaseItemUIController.SetActiveSafely(_1: false);
+			battleAssistConditionBaseItemUIController.SetActiveSafely(p2: false);
 			m_assistHeroPool.Add(battleAssistConditionBaseItemUIController);
 		}
 	}
@@ -2358,15 +2358,15 @@ public class PeakArenaBanPickUIController : UIControllerBase
 	private PeakArenaAssistUICtrl CreatePeakArenaAssistUICtrl()
 	{
 		PeakArenaAssistUICtrl peakArenaAssistUICtrl = GameObjectUtility.AddControllerToGameObject<PeakArenaAssistUICtrl>(GameObjectInstanteUtil.Instantiate(m_assistIconPrefab, m_assistIconPrefab.transform.parent));
-		peakArenaAssistUICtrl.SetActiveSafely(_1: false);
-		peakArenaAssistUICtrl.SetSelectState(_1: false);
+		peakArenaAssistUICtrl.SetActiveSafely(p2: false);
+		peakArenaAssistUICtrl.SetSelectState(p1: false);
 		peakArenaAssistUICtrl.ActionOnClick = OnAssistClick;
 		return peakArenaAssistUICtrl;
 	}
 
-	public void UpdateAssistInfoForAdjustStage(bool _1 = false)
+	public void UpdateAssistInfoForAdjustStage(bool p1 = false)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_heroAssistInfoDict.get_Item(1).Clear();
 			foreach (PeakArenaHeroData presentHero in GetRightPlayer().presentHeros)
@@ -2411,25 +2411,25 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				m_assistIconPool.Add(CreatePeakArenaAssistUICtrl());
 			}
 		}
-		RefreshAssistInfo(_1: true);
-		RefreshAssistPanel(_1: true);
+		RefreshAssistInfo(p1: true);
+		RefreshAssistPanel(p1: true);
 	}
 
 	private void InitAssistUI()
 	{
 		m_isAssistToggle = false;
 		m_curAssistSelectIndex = 0;
-		m_assistSwitchState.SetToUIStateExtra("BattleGround", true);
+		m_assistSwitchState.SetToUIStateExtra("BattleGround", p2: true);
 		UpdatePreviewBtnBtnState();
 	}
 
-	private void RefreshAssistInfo(bool _1)
+	private void RefreshAssistInfo(bool p1)
 	{
-		int key = ((!_1) ? 1 : 0);
-		PeakArenaPlayerData peakArenaPlayerData = (_1 ? GetLeftPlayer() : GetRightPlayer());
+		int key = ((!p1) ? 1 : 0);
+		PeakArenaPlayerData peakArenaPlayerData = (p1 ? GetLeftPlayer() : GetRightPlayer());
 		List<int> list = new List<int>();
-		list.AddRange(_1 ? GetRightPlayer().banOpponent : GetLeftPlayer().banOpponent);
-		list.AddRange(_1 ? m_tempBlueBanList : m_tempRedBanList);
+		list.AddRange(p1 ? GetRightPlayer().banOpponent : GetLeftPlayer().banOpponent);
+		list.AddRange(p1 ? m_tempBlueBanList : m_tempRedBanList);
 		List<int> list2 = (IsBlueOnLeft() ? m_tempBluePickList : m_tempRedPickList);
 		List<PeakArenaAssistInfo> list3 = m_heroAssistInfoDict.get_Item(key);
 		m_heroTempList.Clear();
@@ -2463,7 +2463,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			m_heroTempList2.Clear();
 			m_heroTempList2.AddRange(m_heroTempList);
 			PeakArenaAssistInfo.StateFlag stateFlag = PeakArenaAssistInfo.StateFlag.Active;
-			if (!BattleAssistHelper._0024XDb(assistInfo.m_configId, m_heroTempList2, out var _))
+			if (!BattleAssistHelper._0024dEb(assistInfo.m_configId, m_heroTempList2, out var _))
 			{
 				m_tempIdList.Clear();
 				foreach (CharAssistUint heroTemp in m_heroTempList)
@@ -2499,41 +2499,41 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		list3.Sort(SortAssist);
 	}
 
-	private int SortAssist(PeakArenaAssistInfo _1, PeakArenaAssistInfo _1)
+	private int SortAssist(PeakArenaAssistInfo p1, PeakArenaAssistInfo p2)
 	{
-		int stateFlag = (int)_1.m_stateFlag;
-		int stateFlag2 = (int)_1.m_stateFlag;
+		int stateFlag = (int)p1.m_stateFlag;
+		int stateFlag2 = (int)p2.m_stateFlag;
 		if (stateFlag != stateFlag2)
 		{
 			return -stateFlag.CompareTo(stateFlag2);
 		}
-		int condSatisfiedCnt = _1.CondSatisfiedCnt;
-		int condSatisfiedCnt2 = _1.CondSatisfiedCnt;
+		int condSatisfiedCnt = p1.CondSatisfiedCnt;
+		int condSatisfiedCnt2 = p2.CondSatisfiedCnt;
 		if (condSatisfiedCnt != condSatisfiedCnt2)
 		{
 			return -condSatisfiedCnt.CompareTo(condSatisfiedCnt2);
 		}
-		if (_1.m_heroOrder != _1.m_heroOrder)
+		if (p1.m_heroOrder != p2.m_heroOrder)
 		{
-			return -_1.m_heroOrder.CompareTo(_1.m_heroOrder);
+			return -p1.m_heroOrder.CompareTo(p2.m_heroOrder);
 		}
-		return _1.m_configId.CompareTo(_1.m_configId);
+		return p1.m_configId.CompareTo(p2.m_configId);
 	}
 
-	private void RefreshAssistPanel(bool _1)
+	private void RefreshAssistPanel(bool p1)
 	{
-		if (!m_isAssistToggle || (m_curAssistSelectIndex == 0 && !_1) || ((m_curAssistSelectIndex == 1) & _1))
+		if (!m_isAssistToggle || (m_curAssistSelectIndex == 0 && !p1) || ((m_curAssistSelectIndex == 1) & p1))
 		{
 			return;
 		}
 		int num = 0;
-		List<PeakArenaAssistInfo> list = (_1 ? m_heroAssistInfoDict.get_Item(0) : m_heroAssistInfoDict.get_Item(1));
-		int selectAssistId = (_1 ? m_leftClickAssistId : m_rightClickAssistId);
+		List<PeakArenaAssistInfo> list = (p1 ? m_heroAssistInfoDict.get_Item(0) : m_heroAssistInfoDict.get_Item(1));
+		int selectAssistId = (p1 ? m_leftClickAssistId : m_rightClickAssistId);
 		if (selectAssistId == 0 || !list.Exists((PeakArenaAssistInfo peakArenaAssistInfo) => peakArenaAssistInfo.m_configId == selectAssistId))
 		{
 			selectAssistId = list.Find((PeakArenaAssistInfo peakArenaAssistInfo) => peakArenaAssistInfo.m_configId > 0)?.m_configId ?? 0;
 		}
-		if (_1)
+		if (p1)
 		{
 			m_leftClickAssistId = selectAssistId;
 		}
@@ -2544,11 +2544,11 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		foreach (PeakArenaAssistInfo item in list)
 		{
 			PeakArenaAssistUICtrl peakArenaAssistUICtrl = m_assistIconPool.get_Item(num++);
-			peakArenaAssistUICtrl.SetActiveSafely(_1: true);
+			peakArenaAssistUICtrl.SetActiveSafely(p2: true);
 			if (selectAssistId != 0)
 			{
 				peakArenaAssistUICtrl.SetSelectState(item.m_configId == selectAssistId);
-				peakArenaAssistUICtrl.UpdateView(item, _1);
+				peakArenaAssistUICtrl.UpdateView(item, p1);
 			}
 			else
 			{
@@ -2558,38 +2558,38 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		int count = m_assistIconPool.Count;
 		for (int num2 = num; num2 < count; num2++)
 		{
-			m_assistIconPool.get_Item(num2).SetActiveSafely(_1: false);
+			m_assistIconPool.get_Item(num2).SetActiveSafely(p2: false);
 		}
-		UpdateSelectAssistPanel(selectAssistId, _1);
+		UpdateSelectAssistPanel(selectAssistId, p1);
 	}
 
-	private void UpdateSelectAssistPanel(int _1, bool _1)
+	private void UpdateSelectAssistPanel(int p1, bool p2)
 	{
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p1);
 		if (configDataBattleAssistInfo == null)
 		{
 			for (int i = 0; i < 5; i++)
 			{
-				m_assistHeroPool.get_Item(i).SetActiveSafely(_1: false);
+				m_assistHeroPool.get_Item(i).SetActiveSafely(p2: false);
 			}
 			m_assistTitleText.text = string.Empty;
 			m_assistInfoText.text = string.Empty;
-			m_emptyGroup.SetActiveSafely(_1: true);
+			m_emptyGroup.SetActiveSafely(p2: true);
 			return;
 		}
-		m_emptyGroup.SetActiveSafely(_1: false);
+		m_emptyGroup.SetActiveSafely(p2: false);
 		m_assistTitleText.text = configDataBattleAssistInfo.AssistName;
 		m_assistInfoText.text = configDataBattleAssistInfo.AssistDesc;
 		PeakArenaAssistInfo peakArenaAssistInfo = null;
-		if (_1)
+		if (p2)
 		{
-			m_leftClickAssistId = _1;
-			peakArenaAssistInfo = m_heroAssistInfoDict.get_Item(0).Find((PeakArenaAssistInfo peakArenaAssistInfo2) => peakArenaAssistInfo2.m_configId == _1);
+			m_leftClickAssistId = p1;
+			peakArenaAssistInfo = m_heroAssistInfoDict.get_Item(0).Find((PeakArenaAssistInfo peakArenaAssistInfo2) => peakArenaAssistInfo2.m_configId == p1);
 		}
 		else
 		{
-			m_rightClickAssistId = _1;
-			peakArenaAssistInfo = m_heroAssistInfoDict.get_Item(1).Find((PeakArenaAssistInfo peakArenaAssistInfo2) => peakArenaAssistInfo2.m_configId == _1);
+			m_rightClickAssistId = p1;
+			peakArenaAssistInfo = m_heroAssistInfoDict.get_Item(1).Find((PeakArenaAssistInfo peakArenaAssistInfo2) => peakArenaAssistInfo2.m_configId == p1);
 		}
 		if (peakArenaAssistInfo == null)
 		{
@@ -2600,32 +2600,32 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		if (configDataBattleAssistActiveCondGroupInfo != null)
 		{
 			BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController = m_assistHeroPool.get_Item(num++);
-			battleAssistConditionBaseItemUIController.SetActiveSafely(_1: true);
+			battleAssistConditionBaseItemUIController.SetActiveSafely(p2: true);
 			battleAssistConditionBaseItemUIController.UpdateInfo(configDataBattleAssistInfo.EyeCharacter);
 			battleAssistConditionBaseItemUIController.Gray(!peakArenaAssistInfo.HasEyeCharacter);
 			bool flag = peakArenaAssistInfo.m_stateFlag == PeakArenaAssistInfo.StateFlag.Active;
 			int count = configDataBattleAssistActiveCondGroupInfo.ActiveCondList.Count;
 			for (int num2 = 0; num2 < count; num2++)
 			{
-				int num3 = configDataBattleAssistActiveCondGroupInfo.ActiveCondList.get_Item(num2);
+				int p3 = configDataBattleAssistActiveCondGroupInfo.ActiveCondList.get_Item(num2);
 				if (num >= 5)
 				{
 					break;
 				}
-				ConfigDataBattleAssistActiveCondInfo configDataBattleAssistActiveCondInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondInfo(num3);
+				ConfigDataBattleAssistActiveCondInfo configDataBattleAssistActiveCondInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondInfo(p3);
 				if (configDataBattleAssistActiveCondInfo != null)
 				{
 					bool flag2 = !peakArenaAssistInfo.m_condData.GetValueSafely(num2).Value;
 					BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController2 = m_assistHeroPool.get_Item(num++);
-					battleAssistConditionBaseItemUIController2.SetActiveSafely(_1: true);
+					battleAssistConditionBaseItemUIController2.SetActiveSafely(p2: true);
 					battleAssistConditionBaseItemUIController2.UpdateInfo(configDataBattleAssistActiveCondInfo);
 					battleAssistConditionBaseItemUIController2.Gray(!flag & flag2);
 				}
 			}
 		}
-		for (int num4 = num; num4 < 5; num4++)
+		for (int num3 = num; num3 < 5; num3++)
 		{
-			m_assistHeroPool.get_Item(num4).SetActiveSafely(_1: false);
+			m_assistHeroPool.get_Item(num3).SetActiveSafely(p2: false);
 		}
 	}
 
@@ -2636,7 +2636,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			m_isAssistToggle = false;
 			m_assistSwitchState.SetToUIStateExtra("BattleGround");
 			UpdatePreviewBtnBtnState();
-			m_emptyGroup.SetActiveSafely(_1: false);
+			m_emptyGroup.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -2655,21 +2655,21 @@ public class PeakArenaBanPickUIController : UIControllerBase
 
 	private void UpdatePreviewBtnBtnState()
 	{
-		m_battlegroundPreviewBtnState.SetToUIStateExtra((!m_isAssistToggle) ? "Selected" : "Unselected", true);
-		m_battleFormationPreviewBtnState.SetToUIStateExtra(m_isAssistToggle ? "Selected" : "Unselected", true);
+		m_battlegroundPreviewBtnState.SetToUIStateExtra((!m_isAssistToggle) ? "Selected" : "Unselected", p2: true);
+		m_battleFormationPreviewBtnState.SetToUIStateExtra(m_isAssistToggle ? "Selected" : "Unselected", p2: true);
 	}
 
 	private void OnAssistMyClick()
 	{
 		m_curAssistSelectIndex = 0;
-		RefreshAssistPanel(_1: true);
+		RefreshAssistPanel(p1: true);
 		UpdateAssistBtnState();
 	}
 
 	private void OnAssistEnemyClick()
 	{
 		m_curAssistSelectIndex = 1;
-		RefreshAssistPanel(_1: false);
+		RefreshAssistPanel(p1: false);
 		UpdateAssistBtnState();
 	}
 
@@ -2703,15 +2703,15 @@ public class PeakArenaBanPickUIController : UIControllerBase
 
 	private void UpdateAssistBtnState()
 	{
-		m_assistAutoBtnState.SetToUIStateExtra(m_assistInfoAuto ? "Activate" : "Inactivate", true);
-		m_assistPlayerBtnState.SetToUIStateExtra((m_curAssistSelectIndex == 0) ? "Activate" : "Inactivate", true);
-		m_assistEnemyBtnState.SetToUIStateExtra((m_curAssistSelectIndex == 1) ? "Activate" : "Inactivate", true);
-		m_centerState.SetToUIStateExtra((m_curAssistSelectIndex == 0) ? "Left" : "Right", true);
+		m_assistAutoBtnState.SetToUIStateExtra(m_assistInfoAuto ? "Activate" : "Inactivate", p2: true);
+		m_assistPlayerBtnState.SetToUIStateExtra((m_curAssistSelectIndex == 0) ? "Activate" : "Inactivate", p2: true);
+		m_assistEnemyBtnState.SetToUIStateExtra((m_curAssistSelectIndex == 1) ? "Activate" : "Inactivate", p2: true);
+		m_centerState.SetToUIStateExtra((m_curAssistSelectIndex == 0) ? "Left" : "Right", p2: true);
 	}
 
-	public UIProcess GetPlaybackGroupUIProcess(string _1)
+	public UIProcess GetPlaybackGroupUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_playbackGroupStateCtrl, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_playbackGroupStateCtrl, p1);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
@@ -2722,19 +2722,19 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			PeakArenaPlaybackProcess playbackProcess = Singleton<PeakArenaManager>.Instance.playbackProcess;
 			if (playbackProcess.currentStage >= PeakArenaStage.Battling)
 			{
-				m_playbackGroupStateCtrl.SetActiveSafely(_1: false);
+				m_playbackGroupStateCtrl.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				m_playbackGroupStateCtrl.SetActiveSafely(_1: true);
-				m_playbackGroupStateCtrl.SetToUIStateExtra(playbackProcess.Pausing ? "Pause" : "Normal", true, false);
+				m_playbackGroupStateCtrl.SetActiveSafely(p2: true);
+				m_playbackGroupStateCtrl.SetToUIStateExtra(playbackProcess.Pausing ? "Pause" : "Normal", p2: true, p3: false);
 			}
-			m_playbackSkipBtn.SetActiveSafely(_1: true);
+			m_playbackSkipBtn.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_playbackSkipBtn.SetActiveSafely(_1: false);
-			m_playbackGroupStateCtrl.SetActiveSafely(_1: false);
+			m_playbackSkipBtn.SetActiveSafely(p2: false);
+			m_playbackGroupStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -2748,7 +2748,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshPauseResume(bool _1 = false)
+	public void RefreshPauseResume(bool p1 = false)
 	{
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
 		{
@@ -2757,8 +2757,8 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (playbackProcess.Pausing)
 				{
-					m_middlePauseTipStateCtrl.gameObject.SetActiveSafely(_1: true);
-					m_middlePauseTipStateCtrl.SetToUIStateExtra("Show", !_1, false);
+					m_middlePauseTipStateCtrl.gameObject.SetActiveSafely(p2: true);
+					m_middlePauseTipStateCtrl.SetToUIStateExtra("Show", !p1, p3: false);
 					if (m_leftPlayerOpTipStateCtrl.CheckCurrentUIState("Show"))
 					{
 						m_leftPlayerOpTipStateCtrl.Pause();
@@ -2770,28 +2770,28 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				}
 				else
 				{
-					m_middlePauseTipStateCtrl.gameObject.SetActiveSafely(_1: true);
-					m_middlePauseTipStateCtrl.SetToUIStateExtra("Close", !_1, false);
+					m_middlePauseTipStateCtrl.gameObject.SetActiveSafely(p2: true);
+					m_middlePauseTipStateCtrl.SetToUIStateExtra("Close", !p1, p3: false);
 					m_leftPlayerOpTipStateCtrl.Resume();
 					m_rightPlayerOpTipStateCtrl.Resume();
 				}
 			}
 			else
 			{
-				m_middlePauseTipStateCtrl.gameObject.SetActiveSafely(_1: false);
+				m_middlePauseTipStateCtrl.gameObject.SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
-			m_middlePauseTipStateCtrl.gameObject.SetActiveSafely(_1: false);
+			m_middlePauseTipStateCtrl.gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
 	public void PreviewAdjustHeroResult()
 	{
 		Debug.Log("PeakArenaBanPickUITask 展示 PreviewAdjustHeroResult");
-		RefreshLeftAdjustHeroResult(_1: true, -1f);
-		RefreshRightAdjustHeroResult(_1: true, -1f);
+		RefreshLeftAdjustHeroResult(p1: true, -1f);
+		RefreshRightAdjustHeroResult(p1: true, -1f);
 		if (GetLeftPlayer().changeInHeros.Count > 0)
 		{
 			RefreshLeftHero();
@@ -2812,44 +2812,44 @@ public class PeakArenaBanPickUIController : UIControllerBase
 	{
 	}
 
-	private void RefreshStageTip_Playback(bool _1 = true)
+	private void RefreshStageTip_Playback(bool p1 = true)
 	{
 		PeakArenaPlaybackProcess playbackProcess = Singleton<PeakArenaManager>.Instance.playbackProcess;
 		if (playbackProcess.currentStage == PeakArenaStage.DecideFirstHand)
 		{
-			m_middleUpOpTipStateCtrl.SetActiveSafely(_1: false);
-			m_middleCenterOpTipStateCtrl.SetActiveSafely(_1: false);
-			m_middleBottomOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_PlaybackDecideFirstHand);
-			m_middleBottomOpTipStateCtrl.SetActiveSafely(_1: true);
-			m_middleBottomOpTipStateCtrl.SetToUIStateExtra("Show", !_1, _1);
+			m_middleUpOpTipStateCtrl.SetActiveSafely(p2: false);
+			m_middleCenterOpTipStateCtrl.SetActiveSafely(p2: false);
+			m_middleBottomOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_PlaybackDecideFirstHand);
+			m_middleBottomOpTipStateCtrl.SetActiveSafely(p2: true);
+			m_middleBottomOpTipStateCtrl.SetToUIStateExtra("Show", !p1, p1);
 		}
 		else if (playbackProcess.currentStage == PeakArenaStage.AdjustHero)
 		{
-			m_middleUpOpTipStateCtrl.SetActiveSafely(_1: false);
-			m_middleCenterOpTipStateCtrl.SetActiveSafely(_1: false);
-			m_middleBottomOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_PlaybackAdjustHero);
-			m_middleBottomOpTipStateCtrl.SetActiveSafely(_1: true);
-			m_middleBottomOpTipStateCtrl.SetToUIStateExtra("Show", !_1, _1);
+			m_middleUpOpTipStateCtrl.SetActiveSafely(p2: false);
+			m_middleCenterOpTipStateCtrl.SetActiveSafely(p2: false);
+			m_middleBottomOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_PlaybackAdjustHero);
+			m_middleBottomOpTipStateCtrl.SetActiveSafely(p2: true);
+			m_middleBottomOpTipStateCtrl.SetToUIStateExtra("Show", !p1, p1);
 		}
 		else if (playbackProcess.currentStage >= PeakArenaStage.BattleReady)
 		{
-			m_middleUpOpTipStateCtrl.SetActiveSafely(_1: false);
-			m_middleCenterOpTipStateCtrl.SetActiveSafely(_1: false);
-			m_middleBottomOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_PlaybackFormationSetup);
-			m_middleBottomOpTipStateCtrl.SetActiveSafely(_1: true);
-			m_middleBottomOpTipStateCtrl.SetToUIStateExtra("Show", !_1, _1);
+			m_middleUpOpTipStateCtrl.SetActiveSafely(p2: false);
+			m_middleCenterOpTipStateCtrl.SetActiveSafely(p2: false);
+			m_middleBottomOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_PlaybackFormationSetup);
+			m_middleBottomOpTipStateCtrl.SetActiveSafely(p2: true);
+			m_middleBottomOpTipStateCtrl.SetToUIStateExtra("Show", !p1, p1);
 		}
 		else
 		{
-			m_middleUpOpTipStateCtrl.SetActiveSafely(_1: false);
-			m_middleCenterOpTipStateCtrl.SetActiveSafely(_1: false);
-			m_middleBottomOpTipStateCtrl.SetActiveSafely(_1: false);
+			m_middleUpOpTipStateCtrl.SetActiveSafely(p2: false);
+			m_middleCenterOpTipStateCtrl.SetActiveSafely(p2: false);
+			m_middleBottomOpTipStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void RefreshOperateNotice_Playback(bool _1 = true)
+	private void RefreshOperateNotice_Playback(bool p1 = true)
 	{
-		RefreshOperateNotice_RealTime(_1);
+		RefreshOperateNotice_RealTime(p1);
 	}
 
 	private void RefreshHeroMask_Playback()
@@ -2863,21 +2863,21 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			bool flag2 = (playbackProcess.currentStage == PeakArenaStage.BluePlayerChooseHero && !flag && playbackProcess.myRole != PeakArenaRoleType.Blue) || (((playbackProcess.currentStage == PeakArenaStage.RedPlayerChooseHero) & flag) && playbackProcess.myRole != PeakArenaRoleType.Red);
 			if (num)
 			{
-				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Show", true);
+				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Show", p2: true);
 				m_leftPlayerOpTipStateCtrl.Pause();
 			}
 			else if (!m_leftPlayerOpTipStateCtrl.CheckCurrentUIState("Close"))
 			{
-				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", true, false);
+				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: true, p3: false);
 			}
 			if (flag2)
 			{
-				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Show", true);
+				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Show", p2: true);
 				m_rightPlayerOpTipStateCtrl.Pause();
 			}
 			else if (!m_rightPlayerOpTipStateCtrl.CheckCurrentUIState("Close"))
 			{
-				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", true, false);
+				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: true, p3: false);
 			}
 		}
 	}
@@ -2888,11 +2888,11 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		{
 			if (!m_isBtnOnOfLeftShowAdjustHeroResult && m_leftAdjustRootStateCtrl.gameObject.activeSelf)
 			{
-				RefreshLeftAdjustHeroResult(false);
+				RefreshLeftAdjustHeroResult(p1: false);
 			}
 			if (!m_isBtnOnOfRightShowAdjustHeroResult && m_rightAdjustRootStateCtrl.gameObject.activeSelf)
 			{
-				RefreshRightAdjustHeroResult(false);
+				RefreshRightAdjustHeroResult(p1: false);
 			}
 		}
 	}
@@ -2901,67 +2901,67 @@ public class PeakArenaBanPickUIController : UIControllerBase
 	{
 	}
 
-	private void OnBlueHeroClick_Playback(int _1)
+	private void OnBlueHeroClick_Playback(int p1)
 	{
 	}
 
-	private void OnBluePickClick_Playback(int _1)
+	private void OnBluePickClick_Playback(int p1)
 	{
 	}
 
-	private void OnRedHeroClick_Playback(int _1)
+	private void OnRedHeroClick_Playback(int p1)
 	{
 	}
 
-	private void OnRedPickClick_Playback(int _1)
+	private void OnRedPickClick_Playback(int p1)
 	{
 	}
 
-	public void ShowOperation(string _1, List<int> _1)
+	public void ShowOperation(string p1, List<int> p2)
 	{
-		Debug.Log("[ShowOperation]" + _1);
-		switch (_1)
+		Debug.Log("[ShowOperation]" + p1);
+		switch (p1)
 		{
 		case "BlueBan":
-			if (!IsSame(m_tempBlueBanList, _1))
+			if (!IsSame(m_tempBlueBanList, p2))
 			{
 				m_tempBlueBanList.Clear();
-				if (_1 != null && _1.Count > 0)
+				if (p2 != null && p2.Count > 0)
 				{
-					m_tempBlueBanList.AddRange(_1);
+					m_tempBlueBanList.AddRange(p2);
 				}
 				RefreshRedSelectHero();
 			}
 			break;
 		case "BluePick":
-			if (!IsSame(m_tempBluePickList, _1))
+			if (!IsSame(m_tempBluePickList, p2))
 			{
 				m_tempBluePickList.Clear();
-				if (_1 != null && _1.Count > 0)
+				if (p2 != null && p2.Count > 0)
 				{
-					m_tempBluePickList.AddRange(_1);
+					m_tempBluePickList.AddRange(p2);
 				}
 				RefreshBlueSelectHero();
 			}
 			break;
 		case "RedBan":
-			if (!IsSame(m_tempRedBanList, _1))
+			if (!IsSame(m_tempRedBanList, p2))
 			{
 				m_tempRedBanList.Clear();
-				if (_1 != null && _1.Count > 0)
+				if (p2 != null && p2.Count > 0)
 				{
-					m_tempRedBanList.AddRange(_1);
+					m_tempRedBanList.AddRange(p2);
 				}
 				RefreshBlueSelectHero();
 			}
 			break;
 		case "RedPick":
-			if (!IsSame(m_tempRedPickList, _1))
+			if (!IsSame(m_tempRedPickList, p2))
 			{
 				m_tempRedPickList.Clear();
-				if (_1 != null && _1.Count > 0)
+				if (p2 != null && p2.Count > 0)
 				{
-					m_tempRedPickList.AddRange(_1);
+					m_tempRedPickList.AddRange(p2);
 				}
 				RefreshRedSelectHero();
 			}
@@ -2969,7 +2969,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	public void AutoActionOnBanPickTimeOut(PeakArenaStage _1)
+	public void AutoActionOnBanPickTimeOut(PeakArenaStage p1)
 	{
 		Debug.Log("在这里处理禁选超时");
 		Debug.Log("[PeakArenaBanPickUIController]禁选超时等待后端处理");
@@ -2984,14 +2984,14 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		{
 			bool flag = (currentProcess.myRole == PeakArenaRoleType.Blue && currentProcess.whoDecideFirstHand == PeakArenaPlayerType.Blue) || (currentProcess.myRole == PeakArenaRoleType.Red && currentProcess.whoDecideFirstHand == PeakArenaPlayerType.Red);
 			m_mapRoot.transform.localPosition = (flag ? vector2 : vector);
-			m_assistSwitchState.SetToUIStateExtra("BattleGround", true);
+			m_assistSwitchState.SetToUIStateExtra("BattleGround", p2: true);
 			if (flag)
 			{
-				m_mapRootState.SetToUIStateExtra("Show", true);
+				m_mapRootState.SetToUIStateExtra("Show", p2: true);
 			}
 			else
 			{
-				m_mapRootState.SetToUIStateExtra("ShowAll", true);
+				m_mapRootState.SetToUIStateExtra("ShowAll", p2: true);
 			}
 		}
 		else if (currentProcess.currentStage == PeakArenaStage.AdjustHero)
@@ -3020,7 +3020,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshStageTip_RealTime(bool _1 = true)
+	private void RefreshStageTip_RealTime(bool p1 = true)
 	{
 		PeakArenaRealTimeProcess realTimeProcess = Singleton<PeakArenaManager>.Instance.realTimeProcess;
 		if (realTimeProcess.currentStage == PeakArenaStage.DecideFirstHand)
@@ -3029,44 +3029,44 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (realTimeProcess.whoDecideFirstHand == PeakArenaPlayerType.Blue)
 				{
-					m_middleUpOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_IDecideFirstHand);
-					m_middleUpOpTipStateCtrl.SetActiveSafely(_1: true);
-					m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !_1, _1);
-					m_middleCenterOpTipStateCtrl.SetActiveSafely(_1: false);
+					m_middleUpOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_IDecideFirstHand);
+					m_middleUpOpTipStateCtrl.SetActiveSafely(p2: true);
+					m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !p1, p1);
+					m_middleCenterOpTipStateCtrl.SetActiveSafely(p2: false);
 				}
 				else
 				{
-					m_middleUpOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_OpponentDecideFirstHand);
-					m_middleUpOpTipStateCtrl.SetActiveSafely(_1: true);
-					m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !_1, _1);
-					m_middleCenterOpTipStateCtrl.SetActiveSafely(_1: false);
+					m_middleUpOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_OpponentDecideFirstHand);
+					m_middleUpOpTipStateCtrl.SetActiveSafely(p2: true);
+					m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !p1, p1);
+					m_middleCenterOpTipStateCtrl.SetActiveSafely(p2: false);
 				}
 			}
 			else if (realTimeProcess.myRole == PeakArenaRoleType.Red)
 			{
 				if (realTimeProcess.whoDecideFirstHand == PeakArenaPlayerType.Blue)
 				{
-					m_middleUpOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_OpponentDecideFirstHand);
-					m_middleUpOpTipStateCtrl.SetActiveSafely(_1: true);
-					m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !_1, _1);
-					m_middleCenterOpTipStateCtrl.SetActiveSafely(_1: false);
+					m_middleUpOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_OpponentDecideFirstHand);
+					m_middleUpOpTipStateCtrl.SetActiveSafely(p2: true);
+					m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !p1, p1);
+					m_middleCenterOpTipStateCtrl.SetActiveSafely(p2: false);
 				}
 				else
 				{
-					m_middleUpOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_IDecideFirstHand);
-					m_middleUpOpTipStateCtrl.SetActiveSafely(_1: true);
-					m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !_1, _1);
-					m_middleCenterOpTipStateCtrl.SetActiveSafely(_1: false);
+					m_middleUpOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_IDecideFirstHand);
+					m_middleUpOpTipStateCtrl.SetActiveSafely(p2: true);
+					m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !p1, p1);
+					m_middleCenterOpTipStateCtrl.SetActiveSafely(p2: false);
 				}
 			}
 			else
 			{
-				m_middleUpOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_AudienceWaitDecideFirstHand);
-				m_middleUpOpTipStateCtrl.SetActiveSafely(_1: true);
-				m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !_1, _1);
-				m_middleCenterOpTipStateCtrl.SetActiveSafely(_1: false);
+				m_middleUpOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_AudienceWaitDecideFirstHand);
+				m_middleUpOpTipStateCtrl.SetActiveSafely(p2: true);
+				m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !p1, p1);
+				m_middleCenterOpTipStateCtrl.SetActiveSafely(p2: false);
 			}
-			m_middleBottomOpTipStateCtrl.SetActiveSafely(_1: false);
+			m_middleBottomOpTipStateCtrl.SetActiveSafely(p2: false);
 		}
 		else if (realTimeProcess.currentStage == PeakArenaStage.AdjustHero)
 		{
@@ -3074,54 +3074,54 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (realTimeProcess.isActionDone)
 				{
-					m_middleUpOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_OpponentAdjustHero);
-					m_middleUpOpTipStateCtrl.SetActiveSafely(_1: true);
-					m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !_1, _1);
-					m_middleCenterOpTipStateCtrl.SetActiveSafely(_1: false);
+					m_middleUpOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_OpponentAdjustHero);
+					m_middleUpOpTipStateCtrl.SetActiveSafely(p2: true);
+					m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !p1, p1);
+					m_middleCenterOpTipStateCtrl.SetActiveSafely(p2: false);
 				}
 				else
 				{
-					m_middleUpOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_IAdjustHero);
-					m_middleUpOpTipStateCtrl.SetActiveSafely(_1: true);
-					m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !_1, _1);
-					m_middleCenterOpTipStateCtrl.SetActiveSafely(_1: false);
+					m_middleUpOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_IAdjustHero);
+					m_middleUpOpTipStateCtrl.SetActiveSafely(p2: true);
+					m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !p1, p1);
+					m_middleCenterOpTipStateCtrl.SetActiveSafely(p2: false);
 				}
 			}
 			else
 			{
-				m_middleUpOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_AudienceWaitAdjustHero);
-				m_middleUpOpTipStateCtrl.SetActiveSafely(_1: true);
-				m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !_1, _1);
-				m_middleCenterOpTipStateCtrl.SetActiveSafely(_1: false);
+				m_middleUpOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_AudienceWaitAdjustHero);
+				m_middleUpOpTipStateCtrl.SetActiveSafely(p2: true);
+				m_middleUpOpTipStateCtrl.SetToUIStateExtra("Show", !p1, p1);
+				m_middleCenterOpTipStateCtrl.SetActiveSafely(p2: false);
 			}
-			m_middleBottomOpTipStateCtrl.SetActiveSafely(_1: false);
+			m_middleBottomOpTipStateCtrl.SetActiveSafely(p2: false);
 		}
 		else if (realTimeProcess.currentStage >= PeakArenaStage.BattleReady)
 		{
 			if (realTimeProcess.myRole == PeakArenaRoleType.Blue || realTimeProcess.myRole == PeakArenaRoleType.Red)
 			{
-				m_middleUpOpTipStateCtrl.SetActiveSafely(_1: false);
-				m_middleCenterOpTipStateCtrl.SetActiveSafely(_1: false);
-				m_middleBottomOpTipStateCtrl.SetActiveSafely(_1: false);
+				m_middleUpOpTipStateCtrl.SetActiveSafely(p2: false);
+				m_middleCenterOpTipStateCtrl.SetActiveSafely(p2: false);
+				m_middleBottomOpTipStateCtrl.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				m_middleUpOpTipStateCtrl.SetActiveSafely(_1: false);
-				m_middleCenterOpTipStateCtrl.SetActiveSafely(_1: false);
-				m_middleBottomOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_AudienceWaitFormationSetupEnd);
-				m_middleBottomOpTipStateCtrl.SetActiveSafely(_1: true);
-				m_middleBottomOpTipStateCtrl.SetToUIStateExtra("Show", !_1, _1);
+				m_middleUpOpTipStateCtrl.SetActiveSafely(p2: false);
+				m_middleCenterOpTipStateCtrl.SetActiveSafely(p2: false);
+				m_middleBottomOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_AudienceWaitFormationSetupEnd);
+				m_middleBottomOpTipStateCtrl.SetActiveSafely(p2: true);
+				m_middleBottomOpTipStateCtrl.SetToUIStateExtra("Show", !p1, p1);
 			}
 		}
 		else
 		{
-			m_middleUpOpTipStateCtrl.SetActiveSafely(_1: false);
-			m_middleCenterOpTipStateCtrl.SetActiveSafely(_1: false);
-			m_middleBottomOpTipStateCtrl.SetActiveSafely(_1: false);
+			m_middleUpOpTipStateCtrl.SetActiveSafely(p2: false);
+			m_middleCenterOpTipStateCtrl.SetActiveSafely(p2: false);
+			m_middleBottomOpTipStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void RefreshOperateNotice_RealTime(bool _1 = true)
+	private void RefreshOperateNotice_RealTime(bool p1 = true)
 	{
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		bool flag = IsBlueOnLeft();
@@ -3131,17 +3131,17 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		{
 			if (currentProcess.myRole == PeakArenaRoleType.Blue)
 			{
-				m_noticeTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_IBanHero);
+				m_noticeTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_IBanHero);
 			}
 			else if (currentProcess.myRole == PeakArenaRoleType.Red)
 			{
-				m_noticeTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_OpponentBanHero);
+				m_noticeTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_OpponentBanHero);
 			}
 			else
 			{
-				m_noticeTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BlueBan);
+				m_noticeTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BlueBan);
 			}
-			m_operateNoticeStateCtrl.SetToUIStateExtra(flag ? text2 : text, !_1, _1);
+			m_operateNoticeStateCtrl.SetToUIStateExtra(flag ? text2 : text, !p1, p1);
 			int currentStepBanNum = currentProcess.currentStepBanNum;
 			int count = m_tempBlueBanList.Count;
 			for (int i = 0; i < m_opNoticeCharacterStateCtrlArr.Length; i++)
@@ -3149,8 +3149,8 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				m_opNoticeCharacterStateCtrlArr[i].SetActiveSafely(i < currentStepBanNum);
 				if (i < currentStepBanNum)
 				{
-					string text3 = ((i < count) ? "Has" : "None");
-					m_opNoticeCharacterStateCtrlArr[i].SetToUIStateExtra(text3);
+					string p2 = ((i < count) ? "Has" : "None");
+					m_opNoticeCharacterStateCtrlArr[i].SetToUIStateExtra(p2);
 				}
 			}
 		}
@@ -3158,17 +3158,17 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		{
 			if (currentProcess.myRole == PeakArenaRoleType.Blue)
 			{
-				m_noticeTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_IPickHero);
+				m_noticeTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_IPickHero);
 			}
 			else if (currentProcess.myRole == PeakArenaRoleType.Red)
 			{
-				m_noticeTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_OpponentPickHero);
+				m_noticeTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_OpponentPickHero);
 			}
 			else
 			{
-				m_noticeTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BluePick);
+				m_noticeTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BluePick);
 			}
-			m_operateNoticeStateCtrl.SetToUIStateExtra(flag ? text : text2, !_1, _1);
+			m_operateNoticeStateCtrl.SetToUIStateExtra(flag ? text : text2, !p1, p1);
 			int currentStepPickNum = currentProcess.currentStepPickNum;
 			int count2 = m_tempBluePickList.Count;
 			for (int j = 0; j < m_opNoticeCharacterStateCtrlArr.Length; j++)
@@ -3176,8 +3176,8 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				m_opNoticeCharacterStateCtrlArr[j].SetActiveSafely(j < currentStepPickNum);
 				if (j < currentStepPickNum)
 				{
-					string text4 = ((j < count2) ? "Has" : "None");
-					m_opNoticeCharacterStateCtrlArr[j].SetToUIStateExtra(text4);
+					string p3 = ((j < count2) ? "Has" : "None");
+					m_opNoticeCharacterStateCtrlArr[j].SetToUIStateExtra(p3);
 				}
 			}
 		}
@@ -3185,17 +3185,17 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		{
 			if (currentProcess.myRole == PeakArenaRoleType.Blue)
 			{
-				m_noticeTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_OpponentBanHero);
+				m_noticeTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_OpponentBanHero);
 			}
 			else if (currentProcess.myRole == PeakArenaRoleType.Red)
 			{
-				m_noticeTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_IBanHero);
+				m_noticeTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_IBanHero);
 			}
 			else
 			{
-				m_noticeTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_RedBan);
+				m_noticeTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_RedBan);
 			}
-			m_operateNoticeStateCtrl.SetToUIStateExtra(flag ? text : text2, !_1, _1);
+			m_operateNoticeStateCtrl.SetToUIStateExtra(flag ? text : text2, !p1, p1);
 			int currentStepBanNum2 = currentProcess.currentStepBanNum;
 			int count3 = m_tempRedBanList.Count;
 			for (int k = 0; k < m_opNoticeCharacterStateCtrlArr.Length; k++)
@@ -3203,8 +3203,8 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				m_opNoticeCharacterStateCtrlArr[k].SetActiveSafely(k < currentStepBanNum2);
 				if (k < currentStepBanNum2)
 				{
-					string text5 = ((k < count3) ? "Has" : "None");
-					m_opNoticeCharacterStateCtrlArr[k].SetToUIStateExtra(text5);
+					string p4 = ((k < count3) ? "Has" : "None");
+					m_opNoticeCharacterStateCtrlArr[k].SetToUIStateExtra(p4);
 				}
 			}
 		}
@@ -3212,17 +3212,17 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		{
 			if (currentProcess.myRole == PeakArenaRoleType.Blue)
 			{
-				m_noticeTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_OpponentPickHero);
+				m_noticeTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_OpponentPickHero);
 			}
 			else if (currentProcess.myRole == PeakArenaRoleType.Red)
 			{
-				m_noticeTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_IPickHero);
+				m_noticeTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_IPickHero);
 			}
 			else
 			{
-				m_noticeTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_RedPick);
+				m_noticeTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_RedPick);
 			}
-			m_operateNoticeStateCtrl.SetToUIStateExtra(flag ? text2 : text, !_1, _1);
+			m_operateNoticeStateCtrl.SetToUIStateExtra(flag ? text2 : text, !p1, p1);
 			int currentStepPickNum2 = currentProcess.currentStepPickNum;
 			int count4 = m_tempRedPickList.Count;
 			for (int l = 0; l < m_opNoticeCharacterStateCtrlArr.Length; l++)
@@ -3230,14 +3230,14 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				m_opNoticeCharacterStateCtrlArr[l].SetActiveSafely(l < currentStepPickNum2);
 				if (l < currentStepPickNum2)
 				{
-					string text6 = ((l < count4) ? "Has" : "None");
-					m_opNoticeCharacterStateCtrlArr[l].SetToUIStateExtra(text6);
+					string p5 = ((l < count4) ? "Has" : "None");
+					m_opNoticeCharacterStateCtrlArr[l].SetToUIStateExtra(p5);
 				}
 			}
 		}
 		else
 		{
-			m_operateNoticeStateCtrl.SetActiveSafely(_1: false);
+			m_operateNoticeStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -3247,13 +3247,13 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		if (currentProcess.currentStage == PeakArenaStage.DecideFirstHand || currentProcess.currentStage == PeakArenaStage.AdjustHero)
 		{
-			bool flag2 = IsShowRightPlayer();
-			m_leftPlayerHeroMaskObj.SetActiveSafely(_1: false);
-			m_rightPlayerHeroMaskObj.SetActiveSafely(_1: false);
-			m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-			m_rightPlayerRootStateCtrl.SetActiveSafely(flag2);
-			m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", true, false);
-			m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", true, false);
+			bool p = IsShowRightPlayer();
+			m_leftPlayerHeroMaskObj.SetActiveSafely(p2: false);
+			m_rightPlayerHeroMaskObj.SetActiveSafely(p2: false);
+			m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+			m_rightPlayerRootStateCtrl.SetActiveSafely(p);
+			m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: true, p3: false);
+			m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: true, p3: false);
 		}
 		else if (currentProcess.currentStage == PeakArenaStage.BluePlayerBanHero)
 		{
@@ -3261,21 +3261,21 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (flag)
 				{
-					m_leftPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_rightPlayerHeroMaskObj.SetActiveSafely(_1: false);
-					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Activate", true, false);
-					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+					m_leftPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_rightPlayerHeroMaskObj.SetActiveSafely(p2: false);
+					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Activate", p2: true, p3: false);
+					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 				}
 				else
 				{
-					m_leftPlayerHeroMaskObj.SetActiveSafely(_1: false);
-					m_rightPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Activate", true, false);
-					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+					m_leftPlayerHeroMaskObj.SetActiveSafely(p2: false);
+					m_rightPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Activate", p2: true, p3: false);
+					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 				}
 				return;
 			}
@@ -3283,15 +3283,15 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (flag)
 				{
-					m_leftPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_rightPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+					m_leftPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_rightPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 					m_rightPlayerBannedHeroStateCtrl.GetComponent<PeakArenaUITimer>().DisableTimer();
 					m_rightPlayerBannedHeroStateCtrl.SetToUIStateExtra("Show");
-					m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfOpponentBanHero);
+					m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfOpponentBanHero);
 					int currentStepBanNum = currentProcess.currentStepBanNum;
 					for (int i = 0; i < m_rightBannedHeroUIList.Length; i++)
 					{
@@ -3303,15 +3303,15 @@ public class PeakArenaBanPickUIController : UIControllerBase
 					}
 					return;
 				}
-				m_leftPlayerHeroMaskObj.SetActiveSafely(_1: true);
-				m_rightPlayerHeroMaskObj.SetActiveSafely(_1: true);
-				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+				m_leftPlayerHeroMaskObj.SetActiveSafely(p2: true);
+				m_rightPlayerHeroMaskObj.SetActiveSafely(p2: true);
+				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 				m_leftPlayerBannedHeroStateCtrl.GetComponent<PeakArenaUITimer>().DisableTimer();
 				m_leftPlayerBannedHeroStateCtrl.SetToUIStateExtra("Show");
-				m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfOpponentBanHero);
+				m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfOpponentBanHero);
 				int currentStepBanNum2 = currentProcess.currentStepBanNum;
 				for (int j = 0; j < m_leftBannedHeroUIList.Length; j++)
 				{
@@ -3325,15 +3325,15 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			}
 			if (flag)
 			{
-				m_leftPlayerHeroMaskObj.SetActiveSafely(_1: false);
-				m_rightPlayerHeroMaskObj.SetActiveSafely(_1: false);
-				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+				m_leftPlayerHeroMaskObj.SetActiveSafely(p2: false);
+				m_rightPlayerHeroMaskObj.SetActiveSafely(p2: false);
+				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 				m_rightPlayerBannedHeroStateCtrl.GetComponent<PeakArenaUITimer>().DisableTimer();
 				m_rightPlayerBannedHeroStateCtrl.SetToUIStateExtra("Show");
-				m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfBlueBanHero);
+				m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfBlueBanHero);
 				int currentStepBanNum3 = currentProcess.currentStepBanNum;
 				for (int k = 0; k < m_rightBannedHeroUIList.Length; k++)
 				{
@@ -3345,15 +3345,15 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				}
 				return;
 			}
-			m_leftPlayerHeroMaskObj.SetActiveSafely(_1: false);
-			m_rightPlayerHeroMaskObj.SetActiveSafely(_1: false);
-			m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-			m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-			m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-			m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+			m_leftPlayerHeroMaskObj.SetActiveSafely(p2: false);
+			m_rightPlayerHeroMaskObj.SetActiveSafely(p2: false);
+			m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+			m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+			m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+			m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 			m_leftPlayerBannedHeroStateCtrl.GetComponent<PeakArenaUITimer>().DisableTimer();
 			m_leftPlayerBannedHeroStateCtrl.SetToUIStateExtra("Show");
-			m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfBlueBanHero);
+			m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfBlueBanHero);
 			int currentStepBanNum4 = currentProcess.currentStepBanNum;
 			for (int l = 0; l < m_leftBannedHeroUIList.Length; l++)
 			{
@@ -3370,65 +3370,65 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (flag)
 				{
-					m_leftPlayerHeroMaskObj.SetActiveSafely(_1: false);
-					m_rightPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Activate", true, false);
-					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+					m_leftPlayerHeroMaskObj.SetActiveSafely(p2: false);
+					m_rightPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Activate", p2: true, p3: false);
+					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 				}
 				else
 				{
-					m_leftPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_rightPlayerHeroMaskObj.SetActiveSafely(_1: false);
-					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Activate", true, false);
-					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+					m_leftPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_rightPlayerHeroMaskObj.SetActiveSafely(p2: false);
+					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Activate", p2: true, p3: false);
+					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 				}
 			}
 			else if (currentProcess.myRole == PeakArenaRoleType.Red)
 			{
 				if (flag)
 				{
-					m_leftPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_rightPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
+					m_leftPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_rightPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
 					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Show");
-					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-					m_leftPlayerOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfOpponentPickHero);
+					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+					m_leftPlayerOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfOpponentPickHero);
 				}
 				else
 				{
-					m_leftPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_rightPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+					m_leftPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_rightPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Show");
-					m_rightPlayerOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfOpponentPickHero);
+					m_rightPlayerOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfOpponentPickHero);
 				}
 			}
 			else if (flag)
 			{
-				m_leftPlayerHeroMaskObj.SetActiveSafely(_1: false);
-				m_rightPlayerHeroMaskObj.SetActiveSafely(_1: false);
-				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
+				m_leftPlayerHeroMaskObj.SetActiveSafely(p2: false);
+				m_rightPlayerHeroMaskObj.SetActiveSafely(p2: false);
+				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
 				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Show");
-				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-				m_leftPlayerOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfBluePickHero);
+				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+				m_leftPlayerOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfBluePickHero);
 			}
 			else
 			{
-				m_leftPlayerHeroMaskObj.SetActiveSafely(_1: false);
-				m_rightPlayerHeroMaskObj.SetActiveSafely(_1: false);
-				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+				m_leftPlayerHeroMaskObj.SetActiveSafely(p2: false);
+				m_rightPlayerHeroMaskObj.SetActiveSafely(p2: false);
+				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Show");
-				m_rightPlayerOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfBluePickHero);
+				m_rightPlayerOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfBluePickHero);
 			}
 		}
 		else if (currentProcess.currentStage == PeakArenaStage.RedPlayerBanHero)
@@ -3437,21 +3437,21 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (flag)
 				{
-					m_leftPlayerHeroMaskObj.SetActiveSafely(_1: false);
-					m_rightPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Activate", true, false);
-					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+					m_leftPlayerHeroMaskObj.SetActiveSafely(p2: false);
+					m_rightPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Activate", p2: true, p3: false);
+					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 				}
 				else
 				{
-					m_leftPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_rightPlayerHeroMaskObj.SetActiveSafely(_1: false);
-					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Activate", true, false);
-					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+					m_leftPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_rightPlayerHeroMaskObj.SetActiveSafely(p2: false);
+					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Activate", p2: true, p3: false);
+					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 				}
 				return;
 			}
@@ -3459,15 +3459,15 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (flag)
 				{
-					m_leftPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_rightPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+					m_leftPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_rightPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 					m_leftPlayerBannedHeroStateCtrl.GetComponent<PeakArenaUITimer>().DisableTimer();
 					m_leftPlayerBannedHeroStateCtrl.SetToUIStateExtra("Show");
-					m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfOpponentBanHero);
+					m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfOpponentBanHero);
 					int currentStepBanNum5 = currentProcess.currentStepBanNum;
 					for (int m = 0; m < m_leftBannedHeroUIList.Length; m++)
 					{
@@ -3479,15 +3479,15 @@ public class PeakArenaBanPickUIController : UIControllerBase
 					}
 					return;
 				}
-				m_leftPlayerHeroMaskObj.SetActiveSafely(_1: true);
-				m_rightPlayerHeroMaskObj.SetActiveSafely(_1: true);
-				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+				m_leftPlayerHeroMaskObj.SetActiveSafely(p2: true);
+				m_rightPlayerHeroMaskObj.SetActiveSafely(p2: true);
+				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 				m_rightPlayerBannedHeroStateCtrl.GetComponent<PeakArenaUITimer>().DisableTimer();
 				m_rightPlayerBannedHeroStateCtrl.SetToUIStateExtra("Show");
-				m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfOpponentBanHero);
+				m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfOpponentBanHero);
 				int currentStepBanNum6 = currentProcess.currentStepBanNum;
 				for (int n = 0; n < m_rightBannedHeroUIList.Length; n++)
 				{
@@ -3501,15 +3501,15 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			}
 			if (flag)
 			{
-				m_leftPlayerHeroMaskObj.SetActiveSafely(_1: false);
-				m_rightPlayerHeroMaskObj.SetActiveSafely(_1: false);
-				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+				m_leftPlayerHeroMaskObj.SetActiveSafely(p2: false);
+				m_rightPlayerHeroMaskObj.SetActiveSafely(p2: false);
+				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 				m_leftPlayerBannedHeroStateCtrl.GetComponent<PeakArenaUITimer>().DisableTimer();
 				m_leftPlayerBannedHeroStateCtrl.SetToUIStateExtra("Show");
-				m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfRedBanHero);
+				m_leftPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfRedBanHero);
 				int currentStepBanNum7 = currentProcess.currentStepBanNum;
 				for (int num = 0; num < m_leftBannedHeroUIList.Length; num++)
 				{
@@ -3521,15 +3521,15 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				}
 				return;
 			}
-			m_leftPlayerHeroMaskObj.SetActiveSafely(_1: false);
-			m_rightPlayerHeroMaskObj.SetActiveSafely(_1: false);
-			m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-			m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-			m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-			m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+			m_leftPlayerHeroMaskObj.SetActiveSafely(p2: false);
+			m_rightPlayerHeroMaskObj.SetActiveSafely(p2: false);
+			m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+			m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+			m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+			m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 			m_rightPlayerBannedHeroStateCtrl.GetComponent<PeakArenaUITimer>().DisableTimer();
 			m_rightPlayerBannedHeroStateCtrl.SetToUIStateExtra("Show");
-			m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfRedBanHero);
+			m_rightPlayerBannedHeroTitleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfRedBanHero);
 			int currentStepBanNum8 = currentProcess.currentStepBanNum;
 			for (int num2 = 0; num2 < m_rightBannedHeroUIList.Length; num2++)
 			{
@@ -3546,75 +3546,75 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (flag)
 				{
-					m_leftPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_rightPlayerHeroMaskObj.SetActiveSafely(_1: false);
-					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Activate", true, false);
-					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+					m_leftPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_rightPlayerHeroMaskObj.SetActiveSafely(p2: false);
+					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Activate", p2: true, p3: false);
+					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 				}
 				else
 				{
-					m_leftPlayerHeroMaskObj.SetActiveSafely(_1: false);
-					m_rightPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Activate", true, false);
-					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+					m_leftPlayerHeroMaskObj.SetActiveSafely(p2: false);
+					m_rightPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Activate", p2: true, p3: false);
+					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 				}
 			}
 			else if (currentProcess.myRole == PeakArenaRoleType.Blue)
 			{
 				if (flag)
 				{
-					m_leftPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_rightPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+					m_leftPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_rightPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Show");
-					m_rightPlayerOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfOpponentPickHero);
+					m_rightPlayerOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfOpponentPickHero);
 				}
 				else
 				{
-					m_leftPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_rightPlayerHeroMaskObj.SetActiveSafely(_1: true);
-					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
+					m_leftPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_rightPlayerHeroMaskObj.SetActiveSafely(p2: true);
+					m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+					m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
 					m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Show");
-					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-					m_leftPlayerOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfOpponentPickHero);
+					m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+					m_leftPlayerOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfOpponentPickHero);
 				}
 			}
 			else if (flag)
 			{
-				m_leftPlayerHeroMaskObj.SetActiveSafely(_1: false);
-				m_rightPlayerHeroMaskObj.SetActiveSafely(_1: false);
-				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+				m_leftPlayerHeroMaskObj.SetActiveSafely(p2: false);
+				m_rightPlayerHeroMaskObj.SetActiveSafely(p2: false);
+				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Show");
-				m_rightPlayerOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfRedPickHero);
+				m_rightPlayerOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfRedPickHero);
 			}
 			else
 			{
-				m_leftPlayerHeroMaskObj.SetActiveSafely(_1: false);
-				m_rightPlayerHeroMaskObj.SetActiveSafely(_1: false);
-				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
+				m_leftPlayerHeroMaskObj.SetActiveSafely(p2: false);
+				m_rightPlayerHeroMaskObj.SetActiveSafely(p2: false);
+				m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
 				m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Show");
-				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-				m_leftPlayerOpTipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MaskOfRedPickHero);
+				m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+				m_leftPlayerOpTipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MaskOfRedPickHero);
 			}
 		}
 		else
 		{
-			m_leftPlayerHeroMaskObj.SetActiveSafely(_1: false);
-			m_rightPlayerHeroMaskObj.SetActiveSafely(_1: false);
-			m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-			m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", true, false);
-			m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
-			m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", false, false);
+			m_leftPlayerHeroMaskObj.SetActiveSafely(p2: false);
+			m_rightPlayerHeroMaskObj.SetActiveSafely(p2: false);
+			m_leftPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+			m_rightPlayerRootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+			m_leftPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
+			m_rightPlayerOpTipStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 		}
 	}
 
@@ -3624,11 +3624,11 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		{
 			if (!m_isBtnOnOfLeftShowAdjustHeroResult && m_leftAdjustRootStateCtrl.gameObject.activeSelf)
 			{
-				RefreshLeftAdjustHeroResult(false);
+				RefreshLeftAdjustHeroResult(p1: false);
 			}
 			if (!m_isBtnOnOfRightShowAdjustHeroResult && m_rightAdjustRootStateCtrl.gameObject.activeSelf)
 			{
-				RefreshRightAdjustHeroResult(false);
+				RefreshRightAdjustHeroResult(p1: false);
 			}
 		}
 	}
@@ -3673,9 +3673,9 @@ public class PeakArenaBanPickUIController : UIControllerBase
 					}
 					else
 					{
-						string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NeedSelectHero), realTimeProcess.currentStepBanNum);
-						Debug.Log(text);
-						TipWindowUITask.ShowTipWindow(text);
+						string p = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_NeedSelectHero), realTimeProcess.currentStepBanNum);
+						Debug.Log(p);
+						TipWindowUITask.ShowTipWindow(p);
 					}
 				}
 				else
@@ -3696,9 +3696,9 @@ public class PeakArenaBanPickUIController : UIControllerBase
 					}
 					else
 					{
-						string text2 = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NeedSelectHero), realTimeProcess.currentStepPickNum);
-						Debug.Log(text2);
-						TipWindowUITask.ShowTipWindow(text2);
+						string p2 = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_NeedSelectHero), realTimeProcess.currentStepPickNum);
+						Debug.Log(p2);
+						TipWindowUITask.ShowTipWindow(p2);
 					}
 				}
 				else
@@ -3719,9 +3719,9 @@ public class PeakArenaBanPickUIController : UIControllerBase
 					}
 					else
 					{
-						string text3 = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NeedSelectHero), realTimeProcess.currentStepBanNum);
-						Debug.Log(text3);
-						TipWindowUITask.ShowTipWindow(text3);
+						string p3 = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_NeedSelectHero), realTimeProcess.currentStepBanNum);
+						Debug.Log(p3);
+						TipWindowUITask.ShowTipWindow(p3);
 					}
 				}
 				else
@@ -3746,9 +3746,9 @@ public class PeakArenaBanPickUIController : UIControllerBase
 					}
 					else
 					{
-						string text4 = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NeedSelectHero), realTimeProcess.currentStepPickNum);
-						Debug.Log(text4);
-						TipWindowUITask.ShowTipWindow(text4);
+						string p4 = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_NeedSelectHero), realTimeProcess.currentStepPickNum);
+						Debug.Log(p4);
+						TipWindowUITask.ShowTipWindow(p4);
 					}
 				}
 				else
@@ -3759,9 +3759,9 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	private void OnBlueHeroClick_RealTime(int _1)
+	private void OnBlueHeroClick_RealTime(int p1)
 	{
-		Debug.Log("点击蓝方英雄：" + _1);
+		Debug.Log("点击蓝方英雄：" + p1);
 		PeakArenaRealTimeProcess realTimeProcess = Singleton<PeakArenaManager>.Instance.realTimeProcess;
 		if (realTimeProcess.myRole == PeakArenaRoleType.Audience)
 		{
@@ -3778,17 +3778,17 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				if (realTimeProcess.myRole == PeakArenaRoleType.Blue)
 				{
 					PeakArenaPlayerData bluePlayer = realTimeProcess.m_bluePlayer;
-					if (realTimeProcess.m_redPlayer.banOpponent.Contains(_1))
+					if (realTimeProcess.m_redPlayer.banOpponent.Contains(p1))
 					{
 						Debug.Log("该英雄已被禁用");
 					}
-					else if (bluePlayer.chooseHeros.Contains(_1))
+					else if (bluePlayer.chooseHeros.Contains(p1))
 					{
 						Debug.Log("该英雄已上阵");
 					}
-					else if (m_tempBluePickList.Contains(_1))
+					else if (m_tempBluePickList.Contains(p1))
 					{
-						m_tempBluePickList.Remove(_1);
+						m_tempBluePickList.Remove(p1);
 						RefreshBlueSelectHero();
 						if (EventOnBluePick != null)
 						{
@@ -3797,18 +3797,18 @@ public class PeakArenaBanPickUIController : UIControllerBase
 					}
 					else if (m_tempBluePickList.Count < realTimeProcess.currentStepPickNum)
 					{
-						m_tempBluePickList.Add(_1);
+						m_tempBluePickList.Add(p1);
 						RefreshBlueSelectHero();
 						if (EventOnBluePick != null)
 						{
 							EventOnBluePick(arg1: false, m_tempBluePickList);
 						}
-						PeakArenaUtils.TryShowGodDemonConflictTip(_1, m_tempBluePickList, bluePlayer);
-						PeakArenaUtils.TryShowGodDemonNotFull(_1, bluePlayer);
+						PeakArenaUtils.TryShowGodDemonConflictTip(p1, m_tempBluePickList, bluePlayer);
+						PeakArenaUtils.TryShowGodDemonNotFull(p1, bluePlayer);
 					}
 					else
 					{
-						Debug.Log(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CanntPickMore));
+						Debug.Log(ConfigDataUtils._0024thb(StringTableId.StringTableId_CanntPickMore));
 						TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CanntPickMore);
 					}
 				}
@@ -3825,17 +3825,17 @@ public class PeakArenaBanPickUIController : UIControllerBase
 					return;
 				}
 				PeakArenaPlayerData bluePlayer2 = realTimeProcess.m_bluePlayer;
-				if (realTimeProcess.m_redPlayer.banOpponent.Contains(_1))
+				if (realTimeProcess.m_redPlayer.banOpponent.Contains(p1))
 				{
 					Debug.Log("该英雄已被禁用");
 				}
-				else if (bluePlayer2.chooseHeros.Contains(_1))
+				else if (bluePlayer2.chooseHeros.Contains(p1))
 				{
 					Debug.Log("不能禁用已上阵英雄");
 				}
-				else if (m_tempRedBanList.Contains(_1))
+				else if (m_tempRedBanList.Contains(p1))
 				{
-					m_tempRedBanList.Remove(_1);
+					m_tempRedBanList.Remove(p1);
 					RefreshBlueSelectHero();
 					if (EventOnRedBan != null)
 					{
@@ -3844,7 +3844,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				}
 				else if (m_tempRedBanList.Count < realTimeProcess.currentStepBanNum)
 				{
-					m_tempRedBanList.Add(_1);
+					m_tempRedBanList.Add(p1);
 					RefreshBlueSelectHero();
 					if (EventOnRedBan != null)
 					{
@@ -3853,7 +3853,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				}
 				else
 				{
-					Debug.Log(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CanntBanMore));
+					Debug.Log(ConfigDataUtils._0024thb(StringTableId.StringTableId_CanntBanMore));
 					TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CanntBanMore);
 				}
 			}
@@ -3882,9 +3882,9 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	private void OnBluePickClick_RealTime(int _1)
+	private void OnBluePickClick_RealTime(int p1)
 	{
-		Debug.Log("点击蓝方已选：" + _1);
+		Debug.Log("点击蓝方已选：" + p1);
 		PeakArenaRealTimeProcess realTimeProcess = Singleton<PeakArenaManager>.Instance.realTimeProcess;
 		if (realTimeProcess.myRole == PeakArenaRoleType.Audience)
 		{
@@ -3900,9 +3900,9 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (realTimeProcess.myRole == PeakArenaRoleType.Blue)
 				{
-					if (m_tempBluePickList.Contains(_1))
+					if (m_tempBluePickList.Contains(p1))
 					{
-						m_tempBluePickList.Remove(_1);
+						m_tempBluePickList.Remove(p1);
 						RefreshBlueSelectHero();
 						if (EventOnBluePick != null)
 						{
@@ -3911,7 +3911,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 					}
 					else
 					{
-						Debug.Log(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CanntRemovePickedHero));
+						Debug.Log(ConfigDataUtils._0024thb(StringTableId.StringTableId_CanntRemovePickedHero));
 						TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CanntRemovePickedHero);
 					}
 				}
@@ -3956,9 +3956,9 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	private void OnRedHeroClick_RealTime(int _1)
+	private void OnRedHeroClick_RealTime(int p1)
 	{
-		Debug.Log("点击红方英雄：" + _1);
+		Debug.Log("点击红方英雄：" + p1);
 		PeakArenaRealTimeProcess realTimeProcess = Singleton<PeakArenaManager>.Instance.realTimeProcess;
 		if (realTimeProcess.myRole == PeakArenaRoleType.Audience)
 		{
@@ -3976,17 +3976,17 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				{
 					PeakArenaPlayerData bluePlayer = realTimeProcess.m_bluePlayer;
 					PeakArenaPlayerData redPlayer = realTimeProcess.m_redPlayer;
-					if (bluePlayer.banOpponent.Contains(_1))
+					if (bluePlayer.banOpponent.Contains(p1))
 					{
 						Debug.Log("该英雄已被禁用");
 					}
-					else if (redPlayer.chooseHeros.Contains(_1))
+					else if (redPlayer.chooseHeros.Contains(p1))
 					{
 						Debug.Log("该英雄已上阵");
 					}
-					else if (m_tempRedPickList.Contains(_1))
+					else if (m_tempRedPickList.Contains(p1))
 					{
-						m_tempRedPickList.Remove(_1);
+						m_tempRedPickList.Remove(p1);
 						RefreshRedSelectHero();
 						if (EventOnRedPick != null)
 						{
@@ -3995,18 +3995,18 @@ public class PeakArenaBanPickUIController : UIControllerBase
 					}
 					else if (m_tempRedPickList.Count < realTimeProcess.currentStepPickNum)
 					{
-						m_tempRedPickList.Add(_1);
+						m_tempRedPickList.Add(p1);
 						RefreshRedSelectHero();
 						if (EventOnRedPick != null)
 						{
 							EventOnRedPick(arg1: false, m_tempRedPickList);
 						}
-						PeakArenaUtils.TryShowGodDemonConflictTip(_1, m_tempRedPickList, redPlayer);
-						PeakArenaUtils.TryShowGodDemonNotFull(_1, redPlayer);
+						PeakArenaUtils.TryShowGodDemonConflictTip(p1, m_tempRedPickList, redPlayer);
+						PeakArenaUtils.TryShowGodDemonNotFull(p1, redPlayer);
 					}
 					else
 					{
-						Debug.Log(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CanntPickMore));
+						Debug.Log(ConfigDataUtils._0024thb(StringTableId.StringTableId_CanntPickMore));
 						TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CanntPickMore);
 					}
 				}
@@ -4024,17 +4024,17 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				}
 				PeakArenaPlayerData bluePlayer2 = realTimeProcess.m_bluePlayer;
 				PeakArenaPlayerData redPlayer2 = realTimeProcess.m_redPlayer;
-				if (bluePlayer2.banOpponent.Contains(_1))
+				if (bluePlayer2.banOpponent.Contains(p1))
 				{
 					Debug.Log("该英雄已被禁用");
 				}
-				else if (redPlayer2.chooseHeros.Contains(_1))
+				else if (redPlayer2.chooseHeros.Contains(p1))
 				{
 					Debug.Log("不能禁用已上阵英雄");
 				}
-				else if (m_tempBlueBanList.Contains(_1))
+				else if (m_tempBlueBanList.Contains(p1))
 				{
-					m_tempBlueBanList.Remove(_1);
+					m_tempBlueBanList.Remove(p1);
 					RefreshRedSelectHero();
 					if (EventOnBlueBan != null)
 					{
@@ -4043,7 +4043,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				}
 				else if (m_tempBlueBanList.Count < realTimeProcess.currentStepBanNum)
 				{
-					m_tempBlueBanList.Add(_1);
+					m_tempBlueBanList.Add(p1);
 					RefreshRedSelectHero();
 					if (EventOnBlueBan != null)
 					{
@@ -4052,7 +4052,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 				}
 				else
 				{
-					Debug.Log(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CanntBanMore));
+					Debug.Log(ConfigDataUtils._0024thb(StringTableId.StringTableId_CanntBanMore));
 					TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CanntBanMore);
 				}
 			}
@@ -4081,9 +4081,9 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	private void OnRedPickClick_RealTime(int _1)
+	private void OnRedPickClick_RealTime(int p1)
 	{
-		Debug.Log("点击红方已选：" + _1);
+		Debug.Log("点击红方已选：" + p1);
 		PeakArenaRealTimeProcess realTimeProcess = Singleton<PeakArenaManager>.Instance.realTimeProcess;
 		if (realTimeProcess.myRole == PeakArenaRoleType.Audience)
 		{
@@ -4099,9 +4099,9 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			{
 				if (realTimeProcess.myRole == PeakArenaRoleType.Red)
 				{
-					if (m_tempRedPickList.Contains(_1))
+					if (m_tempRedPickList.Contains(p1))
 					{
-						m_tempRedPickList.Remove(_1);
+						m_tempRedPickList.Remove(p1);
 						RefreshRedSelectHero();
 						if (EventOnRedPick != null)
 						{
@@ -4110,7 +4110,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 					}
 					else
 					{
-						Debug.Log(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CanntRemovePickedHero));
+						Debug.Log(ConfigDataUtils._0024thb(StringTableId.StringTableId_CanntRemovePickedHero));
 						TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CanntRemovePickedHero);
 					}
 				}
@@ -4155,28 +4155,28 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	private bool IsSame(List<int> _1, List<int> _1)
+	private bool IsSame(List<int> p1, List<int> p2)
 	{
-		if (_1 == _1)
+		if (p1 == p2)
 		{
 			return true;
 		}
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return false;
 		}
-		if (_1.Count != _1.Count)
+		if (p1.Count != p2.Count)
 		{
 			return false;
 		}
-		if (_1.Count == 0)
+		if (p1.Count == 0)
 		{
 			return true;
 		}
 		m_tempLh.Clear();
-		m_tempLh.AddRange(_1);
+		m_tempLh.AddRange(p1);
 		m_tempRh.Clear();
-		m_tempRh.AddRange(_1);
+		m_tempRh.AddRange(p2);
 		for (int num = m_tempLh.Count - 1; num >= 0; num--)
 		{
 			int num2 = m_tempRh.IndexOf(m_tempLh.get_Item(num));
@@ -4195,7 +4195,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 
 	private void InitReinforceUI()
 	{
-		if (!ReinforceHelper._0024kvb())
+		if (!ReinforceHelper._0024RVb())
 		{
 			m_leftReinforceGroup.parent.gameObject.SetActive(value: false);
 			m_rightReinforceGroup.parent.gameObject.SetActive(value: false);
@@ -4220,7 +4220,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 
 	private void RefreshReinforceInfo()
 	{
-		if (ReinforceHelper._0024kvb())
+		if (ReinforceHelper._0024RVb())
 		{
 			m_leftReinforceState.SetToUIStateExtra(IsShowRightPlayer() ? "Down" : "Up");
 			if (!m_reinforceHasRefresh)
@@ -4234,22 +4234,22 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshReinforceInfo(PeakArenaPlayerData _1, BanPickReinforceItemUICtrl[] _1)
+	private void RefreshReinforceInfo(PeakArenaPlayerData p1, BanPickReinforceItemUICtrl[] p2)
 	{
 		BattleBase mainBattle = BattleStaticVar.mainBattle;
-		if (mainBattle == null || !(mainBattle._0024RCd() is BattleCompFormationSetupBase battleCompFormationSetupBase))
+		if (mainBattle == null || !(mainBattle._0024TDd() is BattleCompFormationSetupBase battleCompFormationSetupBase))
 		{
 			return;
 		}
-		ControllerId controllerId = battleCompFormationSetupBase._0024iMA(_1.playerInfo.UserId);
-		List<PlayerTeamBattleFormationInfo.ReInforceItem> list = mainBattle._0024OuC(controllerId);
+		ControllerId p3 = battleCompFormationSetupBase._0024yMA(p1.playerInfo.UserId);
+		List<PlayerTeamBattleFormationInfo.ReInforceItem> list = mainBattle._0024pvC(p3);
 		for (int i = 0; i < ConstDefine.ReinforceHeroNum; i++)
 		{
-			PlayerTeamBattleFormationInfo.ReInforceItem reInforceItem = ((i < list.Count) ? list.get_Item(i) : null);
-			BanPickReinforceItemUICtrl banPickReinforceItemUICtrl = _1[i];
+			PlayerTeamBattleFormationInfo.ReInforceItem p4 = ((i < list.Count) ? list.get_Item(i) : null);
+			BanPickReinforceItemUICtrl banPickReinforceItemUICtrl = p2[i];
 			if (!(banPickReinforceItemUICtrl == null))
 			{
-				banPickReinforceItemUICtrl.UpdateInfo(reInforceItem);
+				banPickReinforceItemUICtrl.UpdateInfo(p4);
 			}
 		}
 	}
@@ -4261,7 +4261,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 			m_shieldUIShowTime -= Time.deltaTime;
 			if (m_shieldUIShowTime < 0f)
 			{
-				ShowOrHideEmotionShieldUI(_1: false);
+				ShowOrHideEmotionShieldUI(p1: false);
 			}
 			CheckClick();
 		}
@@ -4285,18 +4285,18 @@ public class PeakArenaBanPickUIController : UIControllerBase
 	{
 		if (!(m_shieldUIShowTime >= 0f))
 		{
-			ShowOrHideEmotionShieldUI(_1: true);
+			ShowOrHideEmotionShieldUI(p1: true);
 		}
 	}
 
-	private void ShowOrHideEmotionShieldUI(bool _1)
+	private void ShowOrHideEmotionShieldUI(bool p1)
 	{
 		CommonUIStateController commonUIStateController = (SelfInLeft() ? m_rightShieldCancelUIState : m_leftShieldCancelUIState);
 		CommonUIStateController commonUIStateController2 = (SelfInLeft() ? m_leftShieldCancelUIState : m_rightShieldCancelUIState);
-		commonUIStateController.SetToUIStateExtra(_1 ? "Show" : "Close", false, false);
-		commonUIStateController2.SetToUIStateExtra("Close", false, false);
+		commonUIStateController.SetToUIStateExtra(p1 ? "Show" : "Close", p2: false, p3: false);
+		commonUIStateController2.SetToUIStateExtra("Close", p2: false, p3: false);
 		m_shieldUIShowTime = -1f;
-		if (_1)
+		if (p1)
 		{
 			(SelfInLeft() ? m_rightShieldCancelState : m_leftShieldCancelState).SetToUIStateExtra(BattleStaticVar.ForbidEmoji ? "Cancel" : "Shield");
 			m_shieldUIShowTime = 5f;
@@ -4345,7 +4345,7 @@ public class PeakArenaBanPickUIController : UIControllerBase
 		}
 		if (!flag)
 		{
-			ShowOrHideEmotionShieldUI(_1: false);
+			ShowOrHideEmotionShieldUI(p1: false);
 		}
 	}
 

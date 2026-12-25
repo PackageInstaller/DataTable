@@ -64,7 +64,7 @@ public sealed class ConfigDataFaBaoChallengeFabaoLevelInfo : IMessage<ConfigData
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024Shb(EffectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string RecoveDescStrKey
@@ -79,7 +79,7 @@ public sealed class ConfigDataFaBaoChallengeFabaoLevelInfo : IMessage<ConfigData
 		}
 	}
 
-	public string RecoveDesc => ConfigDataUtils._0024MGb(RecoveDescStrKey);
+	public string RecoveDesc => ConfigDataUtils._0024Shb(RecoveDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescStrKey
@@ -94,7 +94,7 @@ public sealed class ConfigDataFaBaoChallengeFabaoLevelInfo : IMessage<ConfigData
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024Shb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFaBaoChallengeFabaoLevelInfo()
@@ -102,14 +102,14 @@ public sealed class ConfigDataFaBaoChallengeFabaoLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFaBaoChallengeFabaoLevelInfo(ConfigDataFaBaoChallengeFabaoLevelInfo _1)
+	public ConfigDataFaBaoChallengeFabaoLevelInfo(ConfigDataFaBaoChallengeFabaoLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EffectDescStrKey_ = _1.EffectDescStrKey_;
-		RecoveDescStrKey_ = _1.RecoveDescStrKey_;
-		UnlockDescStrKey_ = _1.UnlockDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EffectDescStrKey_ = p1.EffectDescStrKey_;
+		RecoveDescStrKey_ = p1.RecoveDescStrKey_;
+		UnlockDescStrKey_ = p1.UnlockDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,39 +119,39 @@ public sealed class ConfigDataFaBaoChallengeFabaoLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFaBaoChallengeFabaoLevelInfo);
+		return Equals(p1 as ConfigDataFaBaoChallengeFabaoLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFaBaoChallengeFabaoLevelInfo _1)
+	public bool Equals(ConfigDataFaBaoChallengeFabaoLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EffectDescStrKey != _1.EffectDescStrKey)
+		if (EffectDescStrKey != p1.EffectDescStrKey)
 		{
 			return false;
 		}
-		if (RecoveDescStrKey != _1.RecoveDescStrKey)
+		if (RecoveDescStrKey != p1.RecoveDescStrKey)
 		{
 			return false;
 		}
-		if (UnlockDescStrKey != _1.UnlockDescStrKey)
+		if (UnlockDescStrKey != p1.UnlockDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -188,31 +188,31 @@ public sealed class ConfigDataFaBaoChallengeFabaoLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EffectDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(EffectDescStrKey);
+			p1.WriteRawTag(26);
+			p1.WriteString(EffectDescStrKey);
 		}
 		if (RecoveDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(RecoveDescStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(RecoveDescStrKey);
 		}
 		if (UnlockDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(UnlockDescStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(UnlockDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -244,52 +244,52 @@ public sealed class ConfigDataFaBaoChallengeFabaoLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFaBaoChallengeFabaoLevelInfo _1)
+	public void MergeFrom(ConfigDataFaBaoChallengeFabaoLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.EffectDescStrKey.Length != 0)
+			if (p1.EffectDescStrKey.Length != 0)
 			{
-				EffectDescStrKey = _1.EffectDescStrKey;
+				EffectDescStrKey = p1.EffectDescStrKey;
 			}
-			if (_1.RecoveDescStrKey.Length != 0)
+			if (p1.RecoveDescStrKey.Length != 0)
 			{
-				RecoveDescStrKey = _1.RecoveDescStrKey;
+				RecoveDescStrKey = p1.RecoveDescStrKey;
 			}
-			if (_1.UnlockDescStrKey.Length != 0)
+			if (p1.UnlockDescStrKey.Length != 0)
 			{
-				UnlockDescStrKey = _1.UnlockDescStrKey;
+				UnlockDescStrKey = p1.UnlockDescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				EffectDescStrKey = string.Intern(_1.ReadString());
+				EffectDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				RecoveDescStrKey = string.Intern(_1.ReadString());
+				RecoveDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				UnlockDescStrKey = string.Intern(_1.ReadString());
+				UnlockDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

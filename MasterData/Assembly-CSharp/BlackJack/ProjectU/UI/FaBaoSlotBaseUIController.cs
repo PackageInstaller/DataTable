@@ -47,30 +47,30 @@ public abstract class FaBaoSlotBaseUIController : UIControllerBase
 	{
 		get
 		{
-			int num = ((m_slotInfo != null) ? m_slotInfo.PointLevel : 0);
-			return m_slotConf.GetPointLevelInfo(num);
+			int p = ((m_slotInfo != null) ? m_slotInfo.PointLevel : 0);
+			return m_slotConf.GetPointLevelInfo(p);
 		}
 	}
 
 	public event Action<FaBaoSlotBaseUIController> EventOnClick;
 
-	public void ShowView(int _1, FaBaoActor _1)
+	public void ShowView(int p1, FaBaoActor p2)
 	{
-		m_slotId = _1;
-		m_faBaoActor = _1;
-		m_slotConf = ConfigDataLoader.Instance.GetConfigDataFaBaoSoulSlotInfo(_1);
-		m_slotInfo = _1._0024wNC(_1, out m_soulType);
+		m_slotId = p1;
+		m_faBaoActor = p2;
+		m_slotConf = ConfigDataLoader.Instance.GetConfigDataFaBaoSoulSlotInfo(p1);
+		m_slotInfo = p2._0024UOC(p1, out m_soulType);
 		ShowInternal();
 	}
 
-	public virtual void ShowOpenEff(Action _1)
+	public virtual void ShowOpenEff(Action p1)
 	{
-		m_activeEffect.SetToUIStateExtra("Active", _1: false, _1: true, delegate
+		m_activeEffect.SetToUIStateExtra("Active", p2: false, p3: true, (bool flag) =>
 		{
-			m_activeEffect.SetActiveSafely(_1: false);
-			if (_1 != null)
+			m_activeEffect.SetActiveSafely(p2: false);
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -97,9 +97,9 @@ public abstract class FaBaoSlotBaseUIController : UIControllerBase
 	{
 		if (m_redCmp != null)
 		{
-			m_redCmp._0024Gpb(0, m_faBaoActor._0024Dpd().ID.ToString(), _1: false);
-			m_redCmp._0024Gpb(1, m_slotId.ToString());
-			m_redCmp._0024Fpb();
+			m_redCmp._0024oPb(0, m_faBaoActor._0024Fqd().ID.ToString(), p3: false);
+			m_redCmp._0024oPb(1, m_slotId.ToString());
+			m_redCmp._0024nPb();
 		}
 	}
 }

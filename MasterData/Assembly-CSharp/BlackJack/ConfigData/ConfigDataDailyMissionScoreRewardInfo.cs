@@ -71,27 +71,27 @@ public sealed class ConfigDataDailyMissionScoreRewardInfo : IMessage<ConfigDataD
 	[DebuggerNonUserCode]
 	public RepeatedField<int> NoviceSpeedDropList => NoviceSpeedDropList_;
 
-	public static void AddScoreRewardInfo(ConfigDataDailyMissionScoreRewardInfo _1)
+	public static void AddScoreRewardInfo(ConfigDataDailyMissionScoreRewardInfo p1)
 	{
-		if (_1.ID > 0)
+		if (p1.ID > 0)
 		{
 			if (m_sortedRewardInfos == null)
 			{
 				m_sortedRewardInfos = new List<ConfigDataDailyMissionScoreRewardInfo>();
 			}
-			m_sortedRewardInfos.Add(_1);
+			m_sortedRewardInfos.Add(p1);
 			m_sortedRewardInfos.Sort((ConfigDataDailyMissionScoreRewardInfo configDataDailyMissionScoreRewardInfo, ConfigDataDailyMissionScoreRewardInfo configDataDailyMissionScoreRewardInfo2) => configDataDailyMissionScoreRewardInfo.ID - configDataDailyMissionScoreRewardInfo2.ID);
 		}
 	}
 
-	public static ConfigDataDailyMissionScoreRewardInfo GetRewardInfo(int _1)
+	public static ConfigDataDailyMissionScoreRewardInfo GetRewardInfo(int p1)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataDailyMissionScoreRewardInfo();
 		if (m_sortedRewardInfos == null)
 		{
 			return null;
 		}
-		return m_sortedRewardInfos.Find((ConfigDataDailyMissionScoreRewardInfo configDataDailyMissionScoreRewardInfo) => _1 <= configDataDailyMissionScoreRewardInfo.ID);
+		return m_sortedRewardInfos.Find((ConfigDataDailyMissionScoreRewardInfo configDataDailyMissionScoreRewardInfo) => p1 <= configDataDailyMissionScoreRewardInfo.ID);
 	}
 
 	[DebuggerNonUserCode]
@@ -100,14 +100,14 @@ public sealed class ConfigDataDailyMissionScoreRewardInfo : IMessage<ConfigDataD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDailyMissionScoreRewardInfo(ConfigDataDailyMissionScoreRewardInfo _1)
+	public ConfigDataDailyMissionScoreRewardInfo(ConfigDataDailyMissionScoreRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ScoreList_ = _1.ScoreList_.Clone();
-		DropList_ = _1.DropList_.Clone();
-		NoviceSpeedDropList_ = _1.NoviceSpeedDropList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ScoreList_ = p1.ScoreList_.Clone();
+		DropList_ = p1.DropList_.Clone();
+		NoviceSpeedDropList_ = p1.NoviceSpeedDropList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -117,39 +117,39 @@ public sealed class ConfigDataDailyMissionScoreRewardInfo : IMessage<ConfigDataD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDailyMissionScoreRewardInfo);
+		return Equals(p1 as ConfigDataDailyMissionScoreRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDailyMissionScoreRewardInfo _1)
+	public bool Equals(ConfigDataDailyMissionScoreRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ScoreList_.Equals(_1.ScoreList_))
+		if (!ScoreList_.Equals(p1.ScoreList_))
 		{
 			return false;
 		}
-		if (!DropList_.Equals(_1.DropList_))
+		if (!DropList_.Equals(p1.DropList_))
 		{
 			return false;
 		}
-		if (!NoviceSpeedDropList_.Equals(_1.NoviceSpeedDropList_))
+		if (!NoviceSpeedDropList_.Equals(p1.NoviceSpeedDropList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -177,19 +177,19 @@ public sealed class ConfigDataDailyMissionScoreRewardInfo : IMessage<ConfigDataD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ScoreList_.WriteTo(_1, _repeated_ScoreList_codec);
-		DropList_.WriteTo(_1, _repeated_DropList_codec);
-		NoviceSpeedDropList_.WriteTo(_1, _repeated_NoviceSpeedDropList_codec);
+		ScoreList_.WriteTo(p1, _repeated_ScoreList_codec);
+		DropList_.WriteTo(p1, _repeated_DropList_codec);
+		NoviceSpeedDropList_.WriteTo(p1, _repeated_NoviceSpeedDropList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -212,20 +212,20 @@ public sealed class ConfigDataDailyMissionScoreRewardInfo : IMessage<ConfigDataD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDailyMissionScoreRewardInfo _1)
+	public void MergeFrom(ConfigDataDailyMissionScoreRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ScoreList_ == CommonFields.DefaultInts)
 		{
 			ScoreList_ = CommonFields.TempInts;
-			ScoreList_.Add(_1.ScoreList_);
+			ScoreList_.Add(p1.ScoreList_);
 			if (ScoreList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -237,12 +237,12 @@ public sealed class ConfigDataDailyMissionScoreRewardInfo : IMessage<ConfigDataD
 		}
 		else
 		{
-			ScoreList_.Add(_1.ScoreList_);
+			ScoreList_.Add(p1.ScoreList_);
 		}
 		if (DropList_ == CommonFields.DefaultInts)
 		{
 			DropList_ = CommonFields.TempInts;
-			DropList_.Add(_1.DropList_);
+			DropList_.Add(p1.DropList_);
 			if (DropList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -254,12 +254,12 @@ public sealed class ConfigDataDailyMissionScoreRewardInfo : IMessage<ConfigDataD
 		}
 		else
 		{
-			DropList_.Add(_1.DropList_);
+			DropList_.Add(p1.DropList_);
 		}
 		if (NoviceSpeedDropList_ == CommonFields.DefaultInts)
 		{
 			NoviceSpeedDropList_ = CommonFields.TempInts;
-			NoviceSpeedDropList_.Add(_1.NoviceSpeedDropList_);
+			NoviceSpeedDropList_.Add(p1.NoviceSpeedDropList_);
 			if (NoviceSpeedDropList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -271,31 +271,31 @@ public sealed class ConfigDataDailyMissionScoreRewardInfo : IMessage<ConfigDataD
 		}
 		else
 		{
-			NoviceSpeedDropList_.Add(_1.NoviceSpeedDropList_);
+			NoviceSpeedDropList_.Add(p1.NoviceSpeedDropList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (ScoreList_ == CommonFields.DefaultInts)
 				{
 					ScoreList_ = CommonFields.TempInts;
-					ScoreList_.AddEntriesFrom(_1, _repeated_ScoreList_codec);
+					ScoreList_.AddEntriesFrom(p1, _repeated_ScoreList_codec);
 					if (ScoreList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -307,7 +307,7 @@ public sealed class ConfigDataDailyMissionScoreRewardInfo : IMessage<ConfigDataD
 				}
 				else
 				{
-					ScoreList_.AddEntriesFrom(_1, _repeated_ScoreList_codec);
+					ScoreList_.AddEntriesFrom(p1, _repeated_ScoreList_codec);
 				}
 				break;
 			case 32u:
@@ -315,7 +315,7 @@ public sealed class ConfigDataDailyMissionScoreRewardInfo : IMessage<ConfigDataD
 				if (DropList_ == CommonFields.DefaultInts)
 				{
 					DropList_ = CommonFields.TempInts;
-					DropList_.AddEntriesFrom(_1, _repeated_DropList_codec);
+					DropList_.AddEntriesFrom(p1, _repeated_DropList_codec);
 					if (DropList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -327,7 +327,7 @@ public sealed class ConfigDataDailyMissionScoreRewardInfo : IMessage<ConfigDataD
 				}
 				else
 				{
-					DropList_.AddEntriesFrom(_1, _repeated_DropList_codec);
+					DropList_.AddEntriesFrom(p1, _repeated_DropList_codec);
 				}
 				break;
 			case 40u:
@@ -335,7 +335,7 @@ public sealed class ConfigDataDailyMissionScoreRewardInfo : IMessage<ConfigDataD
 				if (NoviceSpeedDropList_ == CommonFields.DefaultInts)
 				{
 					NoviceSpeedDropList_ = CommonFields.TempInts;
-					NoviceSpeedDropList_.AddEntriesFrom(_1, _repeated_NoviceSpeedDropList_codec);
+					NoviceSpeedDropList_.AddEntriesFrom(p1, _repeated_NoviceSpeedDropList_codec);
 					if (NoviceSpeedDropList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -347,7 +347,7 @@ public sealed class ConfigDataDailyMissionScoreRewardInfo : IMessage<ConfigDataD
 				}
 				else
 				{
-					NoviceSpeedDropList_.AddEntriesFrom(_1, _repeated_NoviceSpeedDropList_codec);
+					NoviceSpeedDropList_.AddEntriesFrom(p1, _repeated_NoviceSpeedDropList_codec);
 				}
 				break;
 			}

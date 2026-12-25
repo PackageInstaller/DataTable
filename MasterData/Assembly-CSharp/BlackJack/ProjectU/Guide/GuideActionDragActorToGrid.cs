@@ -46,13 +46,13 @@ public class GuideActionDragActorToGrid : GuideAction
 		{
 			m_vertexList.get_Item(i) += gridItem.BattleGridDecal.Position;
 		}
-		Singleton<EventManager>.Instance._0024QNb<BattleActorInfo>(EventID.Formation_SceneActorAdd, OnSceneActorSetUp);
-		Singleton<EventManager>.Instance._0024wNb(EventID.GuideDragActorToGrid, heroItemObject, m_vertexList);
+		Singleton<EventManager>.Instance._0024Wob<BattleActorInfo>(EventID.Formation_SceneActorAdd, OnSceneActorSetUp);
+		Singleton<EventManager>.Instance._0024cOb(EventID.GuideDragActorToGrid, heroItemObject, m_vertexList);
 	}
 
-	private void OnSceneActorSetUp(BattleActorInfo _1)
+	private void OnSceneActorSetUp(BattleActorInfo p1)
 	{
-		if (_1.CharacterId == m_charId)
+		if (p1.CharacterId == m_charId)
 		{
 			End();
 		}
@@ -61,7 +61,7 @@ public class GuideActionDragActorToGrid : GuideAction
 	protected override void OnEnd()
 	{
 		base.OnEnd();
-		Singleton<EventManager>.Instance._0024vNb(EventID.GuideDragActorToGridEnd);
-		Singleton<EventManager>.Instance._0024tNb<BattleActorInfo>(EventID.Formation_SceneActorAdd, OnSceneActorSetUp);
+		Singleton<EventManager>.Instance._0024bOb(EventID.GuideDragActorToGridEnd);
+		Singleton<EventManager>.Instance._0024zob<BattleActorInfo>(EventID.Formation_SceneActorAdd, OnSceneActorSetUp);
 	}
 }

@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class NewBossChallengePassTeamUITask(string _1) : UITask(_1)
+public class NewBossChallengePassTeamUITask(string p1) : UITask(p1)
 {
 	private NewBossChallengePassTeamUIController m_mainCtrl;
 
@@ -53,26 +53,26 @@ public class NewBossChallengePassTeamUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, RankingListType _1, UserSummary _1, int _1 = 0, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, RankingListType p2, UserSummary p3, int p4 = 0, Action<bool> p5 = null, Action<bool> p6 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		uIIntentReturnable.SetParam("UserInfo", _1);
-		uIIntentReturnable.SetParam("RankType", _1);
-		uIIntentReturnable.SetParam("Params", _1);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
+		uIIntentReturnable.SetParam("UserInfo", p3);
+		uIIntentReturnable.SetParam("RankType", p2);
+		uIIntentReturnable.SetParam("Params", p4);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p5, p3: true, p6);
 	}
 
-	public static void StartUITask(UIIntent _1, UserSummary _1, BossChallengeExResultInfo _1)
+	public static void StartUITask(UIIntent p1, UserSummary p2, BossChallengeExResultInfo p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		uIIntentReturnable.SetParam("UserInfo", _1);
-		uIIntentReturnable.SetParam("ResultInfo", _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, true);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
+		uIIntentReturnable.SetParam("UserInfo", p2);
+		uIIntentReturnable.SetParam("ResultInfo", p3);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		UIIntentCustom customIntent = _1 as UIIntentCustom;
+		UIIntentCustom customIntent = p1 as UIIntentCustom;
 		if (customIntent == null)
 		{
 			return;
@@ -82,7 +82,7 @@ public class NewBossChallengePassTeamUITask(string _1) : UITask(_1)
 		int structParam2 = customIntent.GetStructParam<int>("Params");
 		if (structParam == RankingListType.RankingListType_BossChallengeExTotalScore)
 		{
-			NewBossChallengeRankResultInfoNetTask newBossChallengeRankResultInfoNetTask = new NewBossChallengeRankResultInfoNetTask(classParam.UserId, m_playerContext.GamePlayer._0024wTd());
+			NewBossChallengeRankResultInfoNetTask newBossChallengeRankResultInfoNetTask = new NewBossChallengeRankResultInfoNetTask(classParam.UserId, m_playerContext.GamePlayer._0024yUd());
 			newBossChallengeRankResultInfoNetTask.EventOnStop += (Task task) =>
 			{
 				bool obj = true;
@@ -92,23 +92,23 @@ public class NewBossChallengePassTeamUITask(string _1) : UITask(_1)
 					obj = false;
 				}
 				customIntent.SetParam("ResultInfo", newBossChallengeRankResultInfoNetTask2.ResultInfo);
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj);
+					p2(obj);
 				}
 			};
 			newBossChallengeRankResultInfoNetTask.Start();
 		}
 		else if (JianghuPracticeUtil.SwitchRankTypeToCliqueChallengeType(structParam) != 0 || structParam == RankingListType.RankingListType_CliqueChallengeEnergyAct)
 		{
-			bool flag = false;
-			int num = JianghuPracticeUtil.SwitchRankTypeToCliqueChallengeType(structParam);
+			bool p3 = false;
+			int p4 = JianghuPracticeUtil.SwitchRankTypeToCliqueChallengeType(structParam);
 			if (structParam == RankingListType.RankingListType_CliqueChallengeEnergyAct)
 			{
-				num = structParam2;
-				flag = true;
+				p4 = structParam2;
+				p3 = true;
 			}
-			JianghuRankResultInfoNetTask jianghuRankResultInfoNetTask = new JianghuRankResultInfoNetTask(classParam.UserId, num, flag);
+			JianghuRankResultInfoNetTask jianghuRankResultInfoNetTask = new JianghuRankResultInfoNetTask(classParam.UserId, p4, p3);
 			jianghuRankResultInfoNetTask.EventOnStop += (Task task) =>
 			{
 				bool obj = true;
@@ -118,23 +118,23 @@ public class NewBossChallengePassTeamUITask(string _1) : UITask(_1)
 					obj = false;
 				}
 				customIntent.SetParam("ResultInfo", jianghuRankResultInfoNetTask2.ResultInfo);
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj);
+					p2(obj);
 				}
 			};
 			jianghuRankResultInfoNetTask.Start();
 		}
-		else if (_1 != null)
+		else if (p2 != null)
 		{
-			_1(obj: false);
+			p2(obj: false);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -152,10 +152,10 @@ public class NewBossChallengePassTeamUITask(string _1) : UITask(_1)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -196,14 +196,14 @@ public class NewBossChallengePassTeamUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdatePanel(m_userInfo, m_resultInfo, m_rankType);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("NewBossChallengePassTeamUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -212,15 +212,15 @@ public class NewBossChallengePassTeamUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnHeroItemClick(CharSimpleInfo _1)
+	private void OnHeroItemClick(CharSimpleInfo p1)
 	{
 		Debug.Log("NewBossChallengePassTeamUITask.OnHeroItemClick");
-		CharacterSinlgeDetailUITask.StartUITask(_1, null, false);
+		CharacterSinlgeDetailUITask.StartUITask(p1, null, p3: false);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_userInfo = uIIntentCustom.GetClassParam<UserSummary>("UserInfo");
 			m_resultInfo = uIIntentCustom.GetClassParam<object>("ResultInfo");

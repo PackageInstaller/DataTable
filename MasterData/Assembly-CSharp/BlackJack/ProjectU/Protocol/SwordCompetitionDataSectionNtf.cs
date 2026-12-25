@@ -71,13 +71,13 @@ public sealed class SwordCompetitionDataSectionNtf : IMessage<SwordCompetitionDa
 	}
 
 	[DebuggerNonUserCode]
-	public SwordCompetitionDataSectionNtf(SwordCompetitionDataSectionNtf _1)
+	public SwordCompetitionDataSectionNtf(SwordCompetitionDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		ChapterInfos_ = _1.ChapterInfos_.Clone();
-		SelectedChapter_ = _1.SelectedChapter_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		ChapterInfos_ = p1.ChapterInfos_.Clone();
+		SelectedChapter_ = p1.SelectedChapter_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class SwordCompetitionDataSectionNtf : IMessage<SwordCompetitionDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SwordCompetitionDataSectionNtf);
+		return Equals(p1 as SwordCompetitionDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SwordCompetitionDataSectionNtf _1)
+	public bool Equals(SwordCompetitionDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!ChapterInfos_.Equals(_1.ChapterInfos_))
+		if (!ChapterInfos_.Equals(p1.ChapterInfos_))
 		{
 			return false;
 		}
-		if (SelectedChapter != _1.SelectedChapter)
+		if (SelectedChapter != p1.SelectedChapter)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class SwordCompetitionDataSectionNtf : IMessage<SwordCompetitionDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		ChapterInfos_.WriteTo(_1, _repeated_ChapterInfos_codec);
+		ChapterInfos_.WriteTo(p1, _repeated_ChapterInfos_codec);
 		if (SelectedChapter != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SelectedChapter);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SelectedChapter);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class SwordCompetitionDataSectionNtf : IMessage<SwordCompetitionDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SwordCompetitionDataSectionNtf _1)
+	public void MergeFrom(SwordCompetitionDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			ChapterInfos_.Add(_1.ChapterInfos_);
-			if (_1.SelectedChapter != 0)
+			ChapterInfos_.Add(p1.ChapterInfos_);
+			if (p1.SelectedChapter != 0)
 			{
-				SelectedChapter = _1.SelectedChapter;
+				SelectedChapter = p1.SelectedChapter;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				ChapterInfos_.AddEntriesFrom(_1, _repeated_ChapterInfos_codec);
+				ChapterInfos_.AddEntriesFrom(p1, _repeated_ChapterInfos_codec);
 				break;
 			case 24u:
-				SelectedChapter = _1.ReadInt32();
+				SelectedChapter = p1.ReadInt32();
 				break;
 			}
 		}

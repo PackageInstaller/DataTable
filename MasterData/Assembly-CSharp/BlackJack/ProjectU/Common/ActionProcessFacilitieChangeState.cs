@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActionProcessFacilitieChangeState : ActionProcess
 {
-	public ActionProcessFacilitieChangeState(int _1)
-		: base(_1)
+	public ActionProcessFacilitieChangeState(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_FacilitieChangeState;
 	}

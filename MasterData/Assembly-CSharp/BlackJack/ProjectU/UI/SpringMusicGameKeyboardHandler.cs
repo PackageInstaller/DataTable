@@ -19,13 +19,13 @@ public class SpringMusicGameKeyboardHandler : MonoBehaviour
 
 	public KeyCode RightKey = KeyCode.K;
 
-	public void Init(Action _1, Action _1, Action _1, Action _1, Action _1 = null)
+	public void Init(Action p1, Action p2, Action p3, Action p4, Action p5 = null)
 	{
-		m_onLeftKeyDown = _1;
-		m_onLeftKeyUp = _1;
-		m_onRightKeyDown = _1;
-		m_onRightKeyUp = _1;
-		m_onDevKeyUp = _1;
+		m_onLeftKeyDown = p1;
+		m_onLeftKeyUp = p2;
+		m_onRightKeyDown = p3;
+		m_onRightKeyUp = p4;
+		m_onDevKeyUp = p5;
 	}
 
 	private void Update()

@@ -7,40 +7,40 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenPVPFastMatchingInfo
 {
 	[CompilerGenerated]
-	private string _0024SsA;
+	private string _0024LSA;
 
 	[CompilerGenerated]
-	private BattleType _0024tsA;
+	private BattleType _0024mSA;
 
 	[CompilerGenerated]
-	private DateTime _0024TsA;
+	private DateTime _0024MSA;
 
 	[CompilerGenerated]
-	private DateTime _0024usA;
+	private DateTime _0024nSA;
 
 	[CompilerGenerated]
-	private SouShenPVPFastMatchingStatus _0024UsA;
+	private SouShenPVPFastMatchingStatus _0024NSA;
 
 	[CompilerGenerated]
-	private FormationPlayerInfo _0024vsA;
+	private FormationPlayerInfo _0024oSA;
 
 	[CompilerGenerated]
-	private SouShenCardGroupInfo _0024VsA;
+	private SouShenCardGroupInfo _0024OSA;
 
 	[CompilerGenerated]
-	private int _0024wsA;
+	private int _0024pSA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024SsA;
+			return _0024LSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SsA = value;
+			_0024LSA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class SouShenPVPFastMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tsA;
+			return _0024mSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tsA = value;
+			_0024mSA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class SouShenPVPFastMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TsA;
+			return _0024MSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TsA = value;
+			_0024MSA = value;
 		}
 	}
 
@@ -77,12 +77,12 @@ public class SouShenPVPFastMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024usA;
+			return _0024nSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024usA = value;
+			_0024nSA = value;
 		}
 	}
 
@@ -91,12 +91,12 @@ public class SouShenPVPFastMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UsA;
+			return _0024NSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UsA = value;
+			_0024NSA = value;
 		}
 	}
 
@@ -105,12 +105,12 @@ public class SouShenPVPFastMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vsA;
+			return _0024oSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vsA = value;
+			_0024oSA = value;
 		}
 	}
 
@@ -119,12 +119,12 @@ public class SouShenPVPFastMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VsA;
+			return _0024OSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VsA = value;
+			_0024OSA = value;
 		}
 	}
 
@@ -133,30 +133,30 @@ public class SouShenPVPFastMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wsA;
+			return _0024pSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wsA = value;
+			_0024pSA = value;
 		}
 	}
 
-	public bool _0024bmb(DateTime _1, int _1)
+	public bool _0024hMb(DateTime p1, int p2)
 	{
 		if (Status != SouShenPVPFastMatchingStatus.Waiting)
 		{
 			return false;
 		}
-		return _1 > StartMatchTime.AddSeconds(_1);
+		return p1 > StartMatchTime.AddSeconds(p2);
 	}
 
-	public bool _0024Bmb(DateTime _1, int _1)
+	public bool _0024HMb(DateTime p1, int p2)
 	{
 		if (Status != SouShenPVPFastMatchingStatus.Matched)
 		{
 			return false;
 		}
-		return _1 > MatchedTime.AddSeconds(_1);
+		return p1 > MatchedTime.AddSeconds(p2);
 	}
 }

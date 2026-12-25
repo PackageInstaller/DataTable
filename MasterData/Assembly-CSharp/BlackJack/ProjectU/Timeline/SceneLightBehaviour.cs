@@ -19,7 +19,7 @@ public class SceneLightBehaviour : PlayableBehaviour
 
 	public float m_intensity;
 
-	public override void OnBehaviourPlay(Playable _1, FrameData _1)
+	public override void OnBehaviourPlay(Playable p1, FrameData p2)
 	{
 		if (Singleton<BattleSceneManager>.HasInstance)
 		{
@@ -35,6 +35,6 @@ public class SceneLightBehaviour : PlayableBehaviour
 				Singleton<BattleSceneManager>.Instance.SceneOverlay.FadeOut();
 			}
 		}
-		base.OnBehaviourPlay(_1, _1);
+		base.OnBehaviourPlay(p1, p2);
 	}
 }

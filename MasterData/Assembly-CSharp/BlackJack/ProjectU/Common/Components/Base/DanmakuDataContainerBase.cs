@@ -6,18 +6,18 @@ public class DanmakuDataContainerBase : IDanmakuDataContainerBase
 {
 	protected DanmakuDataSectionBase m_dsBase;
 
-	public virtual void _0024gWe(DanmakuDataSectionBase _1)
+	public virtual void _0024vXe(DanmakuDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public bool _0024fWe(DateTime _1)
+	public bool _0024uXe(DateTime p1)
 	{
-		return m_dsBase._0024TUc(_1);
+		return m_dsBase._0024OVc(p1);
 	}
 
-	public bool _0024FWe(DateTime _1)
+	public bool _0024UXe(DateTime p1)
 	{
-		return m_dsBase._0024uUc(_1);
+		return m_dsBase._0024pVc(p1);
 	}
 }

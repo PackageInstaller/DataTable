@@ -28,12 +28,12 @@ public class OPTAPanelCusGiftUIController : OPATPanelBaseUIController
 		m_giftCtrls.Create(transform.gameObject, transform.transform, transform2.gameObject, 3);
 	}
 
-	public override void OpenInfo(ILBOperationalActivityBase _1)
+	public override void OpenInfo(ILBOperationalActivityBase p1)
 	{
 		PlayerContext.EventOnGiftStoreBuyItemNtf -= PlayerContex_OnGiftStoreBuyNtf;
 		PlayerContext.EventOnGiftStoreBuyItemNtf += PlayerContex_OnGiftStoreBuyNtf;
-		m_timeText.text = OperateActivityUIUtil.GetTimeStr(_1);
-		base.OpenInfo(_1);
+		m_timeText.text = OperateActivityUIUtil.GetTimeStr(p1);
+		base.OpenInfo(p1);
 	}
 
 	public override void CloseInfo()
@@ -42,18 +42,18 @@ public class OPTAPanelCusGiftUIController : OPATPanelBaseUIController
 		PlayerContext.EventOnGiftStoreBuyItemNtf -= PlayerContex_OnGiftStoreBuyNtf;
 	}
 
-	private void PlayerContex_OnGiftStoreBuyNtf(string _1)
+	private void PlayerContex_OnGiftStoreBuyNtf(string p1)
 	{
 		Refresh();
 	}
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
+		base.UpdateInfo(p1);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
+		if (p1 != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			mActivityCfg = _1._0024QIe();
+			mActivityCfg = p1._0024Fke();
 			Refresh();
 		}
 	}
@@ -76,8 +76,8 @@ public class OPTAPanelCusGiftUIController : OPATPanelBaseUIController
 			ConfigDataCollectionParamInfo configDataCollectionParamInfo = ConfigDataLoader.Instance.GetConfigDataCollectionParamInfo(p);
 			if (configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_Collection)
 			{
-				GiftStoreItem giftStoreItem = projectUPlayerContext.GamePlayer._0024lzD(p);
-				if (GameDoPay.CheckGoods(configDataGiftStoreItemInfo.CommodityID) && StoreGiftPanel.IsValidGiftGood(ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p), giftStoreItem, currServerTime, _1: true))
+				GiftStoreItem p3 = projectUPlayerContext.GamePlayer._0024nae(p);
+				if (GameDoPay.CheckGoods(configDataGiftStoreItemInfo.CommodityID) && StoreGiftPanel.IsValidGiftGood(ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p), p3, currServerTime, p4: true))
 				{
 					m_giftCtrls.CreateItem().ShowItem(p, p2, configDataCollectionParamInfo.AllChoices.Count);
 				}

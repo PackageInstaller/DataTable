@@ -8,7 +8,7 @@ public struct QuadraticRoots
 
 	public int RootCount;
 
-	public double this[int _1] => _1 switch
+	public double this[int p1] => p1 switch
 	{
 		0 => X0, 
 		1 => X1, 

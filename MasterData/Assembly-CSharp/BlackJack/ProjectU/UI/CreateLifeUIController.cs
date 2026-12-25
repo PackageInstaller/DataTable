@@ -103,44 +103,44 @@ public class CreateLifeUIController : UnchartedDailyUIController
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void UpdateView(int _1, CreateLifeGroupInfo _1)
+	public void UpdateView(int p1, CreateLifeGroupInfo p2)
 	{
 		Singleton<UnchartedManager>.Instance.UpdateState(GameFunctionType.GameFunctionType_CreateLife);
 		Singleton<UnchartedManager>.Instance.UpdateOpenedEntrustList();
-		m_actorWrap.SetActor(_1.config.SpineCharId, EFlatActorRootType.CreateLife);
-		RefreshItemList(_1, _1: true);
+		m_actorWrap.SetActor(p2.config.SpineCharId, EFlatActorRootType.CreateLife);
+		RefreshItemList(p2, p2: true);
 		RefreshResourceGroup();
-		RefreshSoulList(_1);
-		RefreshPropertyCtrl(_1);
+		RefreshSoulList(p2);
+		RefreshPropertyCtrl(p1);
 	}
 
-	private void RefreshPropertyCtrl(int _1)
+	private void RefreshPropertyCtrl(int p1)
 	{
 		foreach (CreateLifePropertyUICtrl propertyUICtrl in m_propertyUICtrls)
 		{
-			propertyUICtrl.UpdateView(_1);
+			propertyUICtrl.UpdateView(p1);
 		}
 	}
 
-	private void OnSoulPoolInit(GameObjectPool.PoolObjHolder _1)
+	private void OnSoulPoolInit(GameObjectPool.PoolObjHolder p1)
 	{
-		CreateLifeSoulItemUIController createLifeSoulItemUIController = GameObjectUtility.AddControllerToGameObject<CreateLifeSoulItemUIController>(_1.obj);
+		CreateLifeSoulItemUIController createLifeSoulItemUIController = GameObjectUtility.AddControllerToGameObject<CreateLifeSoulItemUIController>(p1.obj);
 		createLifeSoulItemUIController.actionOnClicked = OnSoulItemClicked;
-		_1.AddComponent(createLifeSoulItemUIController);
+		p1.AddComponent(createLifeSoulItemUIController);
 	}
 
-	private void OnSoulItemClicked(CreateLifeSoulItemUIController _1)
+	private void OnSoulItemClicked(CreateLifeSoulItemUIController p1)
 	{
 		if (actionOnSoulItemClicked != null)
 		{
-			actionOnSoulItemClicked(_1);
+			actionOnSoulItemClicked(p1);
 		}
 	}
 
-	private void RefreshSoulList(CreateLifeGroupInfo _1)
+	private void RefreshSoulList(CreateLifeGroupInfo p1)
 	{
 		m_soulPool.ReleaseAll();
-		foreach (int item in _1.config.SoulGroup)
+		foreach (int item in p1.config.SoulGroup)
 		{
 			int soulSuitId = GetSoulSuitId(item);
 			if (soulSuitId >= 0)
@@ -151,11 +151,11 @@ public class CreateLifeUIController : UnchartedDailyUIController
 		m_soulScroll.horizontalNormalizedPosition = 0f;
 	}
 
-	private int GetSoulSuitId(int _1)
+	private int GetSoulSuitId(int p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataSoulSuitInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSoulSuitInfo())
 		{
-			if (item.Value.Group == _1)
+			if (item.Value.Group == p1)
 			{
 				return item.Value.ID;
 			}
@@ -163,16 +163,16 @@ public class CreateLifeUIController : UnchartedDailyUIController
 		return -1;
 	}
 
-	private void OnPropertyUIClick(int _1)
+	private void OnPropertyUIClick(int p1)
 	{
 		if (ActionOnPropertyClick != null)
 		{
-			ActionOnPropertyClick(_1);
+			ActionOnPropertyClick(p1);
 		}
 	}
 
-	protected override UnchartedDailyTrainItemUIController AddItemComponent(GameObject _1)
+	protected override UnchartedDailyTrainItemUIController AddItemComponent(GameObject p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<CreateLifeTrainItemUIController>(_1);
+		return GameObjectUtility.AddControllerToGameObject<CreateLifeTrainItemUIController>(p1);
 	}
 }

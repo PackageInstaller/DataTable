@@ -60,19 +60,19 @@ public class TianDiZhanJiChallengeLevelListUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_bigLevelItem.SetActiveSafely(_1: false);
+		m_bigLevelItem.SetActiveSafely(p2: false);
 		m_bigLevelPool.Setup(m_bigLevelItem, m_content.gameObject);
-		m_smallLevelItem.SetActiveSafely(_1: false);
+		m_smallLevelItem.SetActiveSafely(p2: false);
 		m_smallLevelPool.Setup(m_smallLevelItem, m_content.gameObject);
-		m_line1.SetActiveSafely(_1: false);
+		m_line1.SetActiveSafely(p2: false);
 		m_line1Pool.Setup(m_line1, m_content.gameObject);
-		m_line2.SetActiveSafely(_1: false);
+		m_line2.SetActiveSafely(p2: false);
 		m_line2Pool.Setup(m_line2, m_content.gameObject);
 	}
 
-	public void RefreshView(ConfigDataTianDiZhanJiEntryInfo _1)
+	public void RefreshView(ConfigDataTianDiZhanJiEntryInfo p1)
 	{
-		RepeatedField<int> challengeLevelIds = _1.ChallengeLevelIds;
+		RepeatedField<int> challengeLevelIds = p1.ChallengeLevelIds;
 		m_bigLevelPool.Deactive();
 		m_smallLevelPool.Deactive();
 		m_line1Pool.Deactive();
@@ -102,9 +102,9 @@ public class TianDiZhanJiChallengeLevelListUIController : UIControllerBase
 			}
 			if (configDataTianDiZhanJiChallengeLevelInfo.ChallengeType == TianDiZhanJiChallengeLeveType.TianDiZhanJiChallengeLeveType_Small)
 			{
-				TianDiZhanJiChallengeSmallLevelUIController tianDiZhanJiChallengeSmallLevelUIController = m_smallLevelPool.Allocate(out var _4);
+				TianDiZhanJiChallengeSmallLevelUIController tianDiZhanJiChallengeSmallLevelUIController = m_smallLevelPool.Allocate(out var p4);
 				tianDiZhanJiChallengeSmallLevelUIController.RefreshView(item, TianDiZhanJiUtils.IsChanllengeLevelUnlock(item), TianDiZhanJiUtils.CanChanllengeLevelSweep(item));
-				if (_4)
+				if (p4)
 				{
 					tianDiZhanJiChallengeSmallLevelUIController.SetButtonClickListener("m_button", OnSmallLevelClick);
 				}
@@ -114,9 +114,9 @@ public class TianDiZhanJiChallengeLevelListUIController : UIControllerBase
 			}
 			else if (configDataTianDiZhanJiChallengeLevelInfo.ChallengeType == TianDiZhanJiChallengeLeveType.TianDiZhanJiChallengeLeveType_Big)
 			{
-				TianDiZhanJiChallengeBigLevelUIController tianDiZhanJiChallengeBigLevelUIController = m_bigLevelPool.Allocate(out var _5);
+				TianDiZhanJiChallengeBigLevelUIController tianDiZhanJiChallengeBigLevelUIController = m_bigLevelPool.Allocate(out var p5);
 				tianDiZhanJiChallengeBigLevelUIController.RefreshView(item, TianDiZhanJiUtils.IsChanllengeLevelUnlock(item), TianDiZhanJiUtils.GetChanllengeLevelScore(item));
-				if (_5)
+				if (p5)
 				{
 					tianDiZhanJiChallengeBigLevelUIController.SetButtonClickListener("m_button", OnBigLevelClick);
 				}
@@ -129,58 +129,58 @@ public class TianDiZhanJiChallengeLevelListUIController : UIControllerBase
 		LayoutRebuilder.ForceRebuildLayoutImmediate(m_content);
 	}
 
-	public void SetSelectedLevel(int _1)
+	public void SetSelectedLevel(int p1)
 	{
 		foreach (TianDiZhanJiChallengeBigLevelUIController bigLevel in m_bigLevelList)
 		{
-			bigLevel.SetSelected(bigLevel.GetLevelId() == _1);
+			bigLevel.SetSelected(bigLevel.GetLevelId() == p1);
 		}
 		foreach (TianDiZhanJiChallengeSmallLevelUIController smallLevel in m_smallLevelList)
 		{
-			smallLevel.SetSelected(smallLevel.GetLevelId() == _1);
+			smallLevel.SetSelected(smallLevel.GetLevelId() == p1);
 		}
 	}
 
-	public void KeepSelectedLevelInCenter(int _1)
+	public void KeepSelectedLevelInCenter(int p1)
 	{
 		float width = m_viewPort.rect.width;
 		float width2 = m_scrollRect.content.rect.width;
-		float x = GetLevelItemPos(_1).x;
+		float x = GetLevelItemPos(p1).x;
 		float value = width / 2f - x;
 		value = Mathf.Clamp(value, (width2 > width) ? (width - width2) : 0f, 0f);
 		m_scrollRect.content.anchoredPosition = new Vector2(value - width / 2f, 0f);
 	}
 
-	private void OnBigLevelClick(UIControllerBase _1)
+	private void OnBigLevelClick(UIControllerBase p1)
 	{
-		TianDiZhanJiChallengeBigLevelUIController tianDiZhanJiChallengeBigLevelUIController = _1 as TianDiZhanJiChallengeBigLevelUIController;
+		TianDiZhanJiChallengeBigLevelUIController tianDiZhanJiChallengeBigLevelUIController = p1 as TianDiZhanJiChallengeBigLevelUIController;
 		if (EventOnSelectLevel != null)
 		{
 			EventOnSelectLevel(tianDiZhanJiChallengeBigLevelUIController.GetLevelId());
 		}
 	}
 
-	private void OnSmallLevelClick(UIControllerBase _1)
+	private void OnSmallLevelClick(UIControllerBase p1)
 	{
-		TianDiZhanJiChallengeSmallLevelUIController tianDiZhanJiChallengeSmallLevelUIController = _1 as TianDiZhanJiChallengeSmallLevelUIController;
+		TianDiZhanJiChallengeSmallLevelUIController tianDiZhanJiChallengeSmallLevelUIController = p1 as TianDiZhanJiChallengeSmallLevelUIController;
 		if (EventOnSelectLevel != null)
 		{
 			EventOnSelectLevel(tianDiZhanJiChallengeSmallLevelUIController.GetLevelId());
 		}
 	}
 
-	private Vector3 GetLevelItemPos(int _1)
+	private Vector3 GetLevelItemPos(int p1)
 	{
 		foreach (TianDiZhanJiChallengeBigLevelUIController bigLevel in m_bigLevelList)
 		{
-			if (bigLevel.GetLevelId() == _1)
+			if (bigLevel.GetLevelId() == p1)
 			{
 				return (bigLevel.transform as RectTransform).anchoredPosition;
 			}
 		}
 		foreach (TianDiZhanJiChallengeSmallLevelUIController smallLevel in m_smallLevelList)
 		{
-			if (smallLevel.GetLevelId() == _1)
+			if (smallLevel.GetLevelId() == p1)
 			{
 				return (smallLevel.transform as RectTransform).anchoredPosition;
 			}

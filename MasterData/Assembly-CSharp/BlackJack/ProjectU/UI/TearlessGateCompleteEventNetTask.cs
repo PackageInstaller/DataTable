@@ -15,11 +15,11 @@ public sealed class TearlessGateCompleteEventNetTask : NetWorkTaskBase
 
 	public List<TearlessGateResultInfo> m_resultInfos;
 
-	public TearlessGateCompleteEventNetTask(Grid2D _1, int _1, int _1)
+	public TearlessGateCompleteEventNetTask(Grid2D p1, int p2, int p3)
 	{
-		m_pos = _1;
-		m_eventId = _1;
-		m_intParam = _1;
+		m_pos = p1;
+		m_eventId = p2;
+		m_intParam = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -46,11 +46,11 @@ public sealed class TearlessGateCompleteEventNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendTearlessGateCompleteEventReq(m_pos, m_eventId, m_intParam);
 	}
 
-	private void OnTearlessGateCompleteEventAck(int _1, Grid2D _1, int _1, List<TearlessGateResultInfo> _1)
+	private void OnTearlessGateCompleteEventAck(int p1, Grid2D p2, int p3, List<TearlessGateResultInfo> p4)
 	{
-		Result = _1;
-		m_eventId = _1;
-		m_resultInfos = _1;
+		Result = p1;
+		m_eventId = p3;
+		m_resultInfos = p4;
 		OnTransactionComplete();
 	}
 }

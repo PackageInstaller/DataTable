@@ -16,9 +16,9 @@ public class ColorGradingClip : PlayableAsset, ITimelineClipAsset
 
 	public ClipCaps clipCaps => ClipCaps.Blending;
 
-	public override Playable CreatePlayable(PlayableGraph _1, GameObject _1)
+	public override Playable CreatePlayable(PlayableGraph p1, GameObject p2)
 	{
-		ScriptPlayable<ColorGradingBehaviour> scriptPlayable = ScriptPlayable<ColorGradingBehaviour>.Create(_1, template);
+		ScriptPlayable<ColorGradingBehaviour> scriptPlayable = ScriptPlayable<ColorGradingBehaviour>.Create(p1, template);
 		scriptPlayable.GetBehaviour().volume = volume;
 		return scriptPlayable;
 	}

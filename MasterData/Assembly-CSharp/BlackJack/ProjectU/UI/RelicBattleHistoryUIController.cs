@@ -41,34 +41,34 @@ public class RelicBattleHistoryUIController : UIControllerBase
 		m_easyObjectPool.GetPoolInfoByName(ItemPoolName).prefab = m_historyItemObj;
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
-		m_historyItemObj.SetActiveSafely(_1: false);
+		m_historyItemObj.SetActiveSafely(p2: false);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!(ItemPoolName != _1))
+		if (!(ItemPoolName != p1))
 		{
-			RelicBattleHistoryItemUIController component = _1.GetComponent<RelicBattleHistoryItemUIController>();
+			RelicBattleHistoryItemUIController component = p2.GetComponent<RelicBattleHistoryItemUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnRewardItemFill);
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(List<RelicBattleEntryInfo> _1)
+	public void UpdatePanel(List<RelicBattleEntryInfo> p1)
 	{
-		m_historyEntryInfoList = _1;
-		m_scrollRect.totalCount = _1.Count;
+		m_historyEntryInfoList = p1;
+		m_scrollRect.totalCount = p1.Count;
 		m_scrollRect.RefillCells();
 	}
 
-	private void OnRewardItemFill(UIControllerBase _1)
+	private void OnRewardItemFill(UIControllerBase p1)
 	{
-		RelicBattleHistoryItemUIController relicBattleHistoryItemUIController = _1 as RelicBattleHistoryItemUIController;
+		RelicBattleHistoryItemUIController relicBattleHistoryItemUIController = p1 as RelicBattleHistoryItemUIController;
 		if (!(relicBattleHistoryItemUIController == null))
 		{
 			relicBattleHistoryItemUIController.UpdateItem(m_historyEntryInfoList.get_Item(relicBattleHistoryItemUIController.Index));

@@ -30,15 +30,15 @@ public class HuanShouJieJinPanToggleCtrl : ToggleUIController
 		m_button.OnClick.AddListener(OnClicked);
 	}
 
-	public void UpdateView(ConfigDataSBSectHuanShouCrystalPlateInfo _1)
+	public void UpdateView(ConfigDataSBSectHuanShouCrystalPlateInfo p1)
 	{
-		m_isUnlock = GameStaticVar.gamePlayer._0024Qde(_1.ID);
+		m_isUnlock = GameStaticVar.gamePlayer._0024zee(p1.ID);
 		m_mainStateCtrl.SetToUIStateExtra(m_isUnlock ? "Nornal" : "Lock");
-		m_iconImage.sprite = AssetUtility.GetSprite(_1.Icon);
+		m_iconImage.sprite = AssetUtility.GetSprite(p1.Icon);
 	}
 
-	protected override void OnToggleViewChanged(bool _1)
+	protected override void OnToggleViewChanged(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 }

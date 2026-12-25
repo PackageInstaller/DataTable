@@ -9,10 +9,10 @@ public sealed class SBSectHuanShouCrystalPlanChangePlateNetTask : NetWorkTaskBas
 
 	private int m_plateId;
 
-	public SBSectHuanShouCrystalPlanChangePlateNetTask(int _1, int _1)
+	public SBSectHuanShouCrystalPlanChangePlateNetTask(int p1, int p2)
 	{
-		m_crystalPlanId = _1;
-		m_plateId = _1;
+		m_crystalPlanId = p1;
+		m_plateId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,9 +39,9 @@ public sealed class SBSectHuanShouCrystalPlanChangePlateNetTask : NetWorkTaskBas
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendSBSectHuanShouCrystalPlanChangePlateReq(m_crystalPlanId, m_plateId);
 	}
 
-	private void OnSBSectHuanShouCrystalPlanChangePlateAck(int _1, int _1, int _1)
+	private void OnSBSectHuanShouCrystalPlanChangePlateAck(int p1, int p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

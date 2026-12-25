@@ -44,11 +44,11 @@ public sealed class OperationActivityUpdateNtf : IMessage<OperationActivityUpdat
 	}
 
 	[DebuggerNonUserCode]
-	public OperationActivityUpdateNtf(OperationActivityUpdateNtf _1)
+	public OperationActivityUpdateNtf(OperationActivityUpdateNtf p1)
 		: this()
 	{
-		info_ = ((_1.info_ != null) ? _1.info_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		info_ = ((p1.info_ != null) ? p1.info_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class OperationActivityUpdateNtf : IMessage<OperationActivityUpdat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as OperationActivityUpdateNtf);
+		return Equals(p1 as OperationActivityUpdateNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(OperationActivityUpdateNtf _1)
+	public bool Equals(OperationActivityUpdateNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(info, _1.info))
+		if (!object.Equals(info, p1.info))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class OperationActivityUpdateNtf : IMessage<OperationActivityUpdat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (info_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(info);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(info);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class OperationActivityUpdateNtf : IMessage<OperationActivityUpdat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(OperationActivityUpdateNtf _1)
+	public void MergeFrom(OperationActivityUpdateNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.info_ != null)
+		if (p1.info_ != null)
 		{
 			if (info_ == null)
 			{
 				info_ = new ProOperationalActivityBasInfo();
 			}
-			info.MergeFrom(_1.info);
+			info.MergeFrom(p1.info);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (info_ == null)
 			{
 				info_ = new ProOperationalActivityBasInfo();
 			}
-			_1.ReadMessage(info_);
+			p1.ReadMessage(info_);
 		}
 	}
 }

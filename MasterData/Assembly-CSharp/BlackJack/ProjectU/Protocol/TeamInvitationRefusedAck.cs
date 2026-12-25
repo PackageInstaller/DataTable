@@ -78,13 +78,13 @@ public sealed class TeamInvitationRefusedAck : IMessage<TeamInvitationRefusedAck
 	}
 
 	[DebuggerNonUserCode]
-	public TeamInvitationRefusedAck(TeamInvitationRefusedAck _1)
+	public TeamInvitationRefusedAck(TeamInvitationRefusedAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		TeamInstanceId_ = _1.TeamInstanceId_;
-		InviterUserId_ = _1.InviterUserId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		TeamInstanceId_ = p1.TeamInstanceId_;
+		InviterUserId_ = p1.InviterUserId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class TeamInvitationRefusedAck : IMessage<TeamInvitationRefusedAck
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TeamInvitationRefusedAck);
+		return Equals(p1 as TeamInvitationRefusedAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TeamInvitationRefusedAck _1)
+	public bool Equals(TeamInvitationRefusedAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (TeamInstanceId != _1.TeamInstanceId)
+		if (TeamInstanceId != p1.TeamInstanceId)
 		{
 			return false;
 		}
-		if (InviterUserId != _1.InviterUserId)
+		if (InviterUserId != p1.InviterUserId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class TeamInvitationRefusedAck : IMessage<TeamInvitationRefusedAck
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (TeamInstanceId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TeamInstanceId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TeamInstanceId);
 		}
 		if (InviterUserId.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(InviterUserId);
+			p1.WriteRawTag(26);
+			p1.WriteString(InviterUserId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class TeamInvitationRefusedAck : IMessage<TeamInvitationRefusedAck
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TeamInvitationRefusedAck _1)
+	public void MergeFrom(TeamInvitationRefusedAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.TeamInstanceId != 0)
+			if (p1.TeamInstanceId != 0)
 			{
-				TeamInstanceId = _1.TeamInstanceId;
+				TeamInstanceId = p1.TeamInstanceId;
 			}
-			if (_1.InviterUserId.Length != 0)
+			if (p1.InviterUserId.Length != 0)
 			{
-				InviterUserId = _1.InviterUserId;
+				InviterUserId = p1.InviterUserId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				TeamInstanceId = _1.ReadInt32();
+				TeamInstanceId = p1.ReadInt32();
 				break;
 			case 26u:
-				InviterUserId = _1.ReadString();
+				InviterUserId = p1.ReadString();
 				break;
 			}
 		}

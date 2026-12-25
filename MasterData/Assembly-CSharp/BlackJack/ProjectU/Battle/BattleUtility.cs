@@ -7,16 +7,16 @@ namespace BlackJack.ProjectU.Battle;
 
 public static class BattleUtility
 {
-	public static bool IsBuffLifeTimeInfinite(int _1)
+	public static bool IsBuffLifeTimeInfinite(int p1)
 	{
-		if (_1 < 999)
+		if (p1 < 999)
 		{
-			return _1 < 0;
+			return p1 < 0;
 		}
 		return true;
 	}
 
-	public static bool CanShowPerformance(BattleActorInfo _1, ConfigDataSkillInfo _1 = null)
+	public static bool CanShowPerformance(BattleActorInfo p1, ConfigDataSkillInfo p2 = null)
 	{
 		if (BattleStaticVar.isInCutSceneState || BattleStaticVar.isPerformanceBattle || BattleStaticVar.isCutsceneExcuting)
 		{
@@ -36,13 +36,13 @@ public static class BattleUtility
 			flag = true;
 			break;
 		case CombatAniMode.Mine:
-			if (_1 != null)
+			if (p1 != null)
 			{
-				flag = TeamUtility.IsFriendTeamActorId(_1.ActorId);
+				flag = TeamUtility.IsFriendTeamActorId(p1.ActorId);
 			}
 			break;
 		}
-		if (!flag && _1 != null && _1.IsFadeCamera == 2)
+		if (!flag && p2 != null && p2.IsFadeCamera == 2)
 		{
 			switch ((CombatAniMode)BattleStaticVar.CombatSpeAniMode)
 			{
@@ -53,9 +53,9 @@ public static class BattleUtility
 				flag = true;
 				break;
 			case CombatAniMode.Mine:
-				if (_1 != null)
+				if (p1 != null)
 				{
-					flag = TeamUtility.IsFriendTeamActorId(_1.ActorId);
+					flag = TeamUtility.IsFriendTeamActorId(p1.ActorId);
 				}
 				break;
 			}
@@ -63,34 +63,34 @@ public static class BattleUtility
 		return flag;
 	}
 
-	public static void UpdateShieldLifeTime(GameObject _1, Text _1, int _1, int _1)
+	public static void UpdateShieldLifeTime(GameObject p1, Text p2, int p3, int p4)
 	{
-		if (_1 > 0)
+		if (p3 > 0)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1.SetActiveSafely(_1: true);
+					p1.SetActiveSafely(p2: true);
 				}
-				if (_1 > 0)
+				if (p4 > 0)
 				{
-					_1.SetActiveSafely(_1: true);
-					_1.text = _1.ToString();
+					p2.SetActiveSafely(p2: true);
+					p2.text = p4.ToString();
 				}
-				else if (_1 == 0)
+				else if (p4 == 0)
 				{
-					_1.SetActiveSafely(_1: false);
+					p2.SetActiveSafely(p2: false);
 				}
 				else
 				{
-					_1.SetActiveSafely(_1: false);
+					p2.SetActiveSafely(p2: false);
 				}
 			}
 		}
-		else if (_1 != null)
+		else if (p1 != null)
 		{
-			_1.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 		}
 	}
 }

@@ -92,14 +92,14 @@ public class FormationActorEquipInfoUIController : UIControllerBase
 			m_soulStoneCtrls[i] = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(asset, array[i]));
 			m_soulStoneCtrls[i].Init();
 			int idx = i;
-			m_soulStoneCtrls[i].RegisterItemClickEvent((UIControllerBase uIControllerBase) =>
+			m_soulStoneCtrls[i].RegisterItemClickEvent((UIControllerBase p1) =>
 			{
-				OnSoulStoneClick(idx, uIControllerBase);
+				OnSoulStoneClick(idx, p1);
 			});
 		}
 		SetButtonClickListener("m_changeSoulStoneBtn", OnChangeSoulStoneBtnClick);
 		SetButtonClickListener("m_changeAccessoriesBtn", OnChangeAccessoriesBtnClick);
-		CloseActorEquipUI(_1: true);
+		CloseActorEquipUI(p1: true);
 	}
 
 	public override void Clear()
@@ -119,112 +119,112 @@ public class FormationActorEquipInfoUIController : UIControllerBase
 		m_equipOfHand = null;
 	}
 
-	public void UpdateAndShowActorEquipInfo(StaticActor _1, CharacterDetailDataType _1 = CharacterDetailDataType.Normal)
+	public void UpdateAndShowActorEquipInfo(StaticActor p1, CharacterDetailDataType p2 = CharacterDetailDataType.Normal)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024SiC(_1._0024RiC());
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = p1._0024OjC(p1._0024NjC());
 		if (configDataWeaponGradeInfo != null)
 		{
-			int num = _1._0024QiC();
+			int num = p1._0024MjC();
 			m_equipLevelText.text = num.ToString();
 			m_equipIcon.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Icon);
-			m_equipLevelGroup.SetActiveSafely(_1: true);
-			m_equipIcon.SetActiveSafely(_1: true);
+			m_equipLevelGroup.SetActiveSafely(p2: true);
+			m_equipIcon.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_equipLevelGroup.SetActiveSafely(_1: false);
-			m_equipIcon.SetActiveSafely(_1: false);
+			m_equipLevelGroup.SetActiveSafely(p2: false);
+			m_equipIcon.SetActiveSafely(p2: false);
 		}
 		for (int i = 0; i < 3; i++)
 		{
-			m_soulStoneCtrls[i].SetActiveSafely(_1: false);
+			m_soulStoneCtrls[i].SetActiveSafely(p2: false);
 		}
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024gMd();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = p1._0024iNd();
 		for (int j = 0; j < array.Length && j < 3; j++)
 		{
 			KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = array[j];
 			if (keyValuePair.Key == WeaponSlotStatus.Inlayed)
 			{
-				m_soulStoneCtrls[j].SetActiveSafely(_1: true);
-				m_soulStoneCtrls[j].SetItemInfo(keyValuePair.Value, _1: false, _1);
-				m_soulStoneCtrls[j].SetLock(_1: false);
-				m_soulStoneCtrls[j].SetInsertHero(_1._0024MIC());
+				m_soulStoneCtrls[j].SetActiveSafely(p2: true);
+				m_soulStoneCtrls[j].SetItemInfo(keyValuePair.Value, p2: false, p2);
+				m_soulStoneCtrls[j].SetLock(p1: false);
+				m_soulStoneCtrls[j].SetInsertHero(p1._0024IJC());
 			}
 		}
-		m_equipOfHead.UpdateView(_1, _1._0024DLd(CharacterEquipType.CharacterEquipType_Cuirass));
-		m_equipOfBody.UpdateView(_1, _1._0024DLd(CharacterEquipType.CharacterEquipType_Helmet));
-		m_equipOfBelt.UpdateView(_1, _1._0024DLd(CharacterEquipType.CharacterEquipType_Hangings));
-		m_equipOfHand.UpdateView(_1, _1._0024DLd(CharacterEquipType.CharacterEquipType_Utensil));
-		UpdateCurrentSoulItems(_1);
-		m_mainRootUIController.SetToUIStateExtra("Show", false, false);
+		m_equipOfHead.UpdateView(p1, p1._0024FMd(CharacterEquipType.CharacterEquipType_Cuirass));
+		m_equipOfBody.UpdateView(p1, p1._0024FMd(CharacterEquipType.CharacterEquipType_Helmet));
+		m_equipOfBelt.UpdateView(p1, p1._0024FMd(CharacterEquipType.CharacterEquipType_Hangings));
+		m_equipOfHand.UpdateView(p1, p1._0024FMd(CharacterEquipType.CharacterEquipType_Utensil));
+		UpdateCurrentSoulItems(p1);
+		m_mainRootUIController.SetToUIStateExtra("Show", p2: false, p3: false);
 	}
 
-	public void UpdateAndShowActorEquipInfo(BattleActorInfo _1, StaticActor _1 = null, CharacterDetailDataType _1 = CharacterDetailDataType.Normal)
+	public void UpdateAndShowActorEquipInfo(BattleActorInfo p1, StaticActor p2 = null, CharacterDetailDataType p3 = CharacterDetailDataType.Normal)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		int num = _1.BattleActor._0024RiC();
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1.BattleActor._0024SiC(num);
+		int p4 = p1.BattleActor._0024NjC();
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = p1.BattleActor._0024OjC(p4);
 		if (configDataWeaponGradeInfo != null)
 		{
-			int num2 = _1.BattleActor._0024QiC();
-			m_equipLevelText.text = num2.ToString();
+			int num = p1.BattleActor._0024MjC();
+			m_equipLevelText.text = num.ToString();
 			m_equipIcon.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Icon);
-			m_equipLevelGroup.SetActiveSafely(_1: true);
-			m_equipIcon.SetActiveSafely(_1: true);
+			m_equipLevelGroup.SetActiveSafely(p2: true);
+			m_equipIcon.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_equipLevelGroup.SetActiveSafely(_1: false);
-			m_equipIcon.SetActiveSafely(_1: false);
+			m_equipLevelGroup.SetActiveSafely(p2: false);
+			m_equipIcon.SetActiveSafely(p2: false);
 		}
 		for (int i = 0; i < 3; i++)
 		{
-			m_soulStoneCtrls[i].SetActiveSafely(_1: false);
+			m_soulStoneCtrls[i].SetActiveSafely(p2: false);
 		}
-		SoulItemInfo[] array = _1.BattleActor._0024riC();
+		SoulItemInfo[] array = p1.BattleActor._0024njC();
 		for (int j = 0; j < array.Length && j < 3; j++)
 		{
 			SoulItemInfo soulItemInfo = array[j];
 			if (soulItemInfo != null)
 			{
-				m_soulStoneCtrls[j].SetActiveSafely(_1: true);
-				m_soulStoneCtrls[j].SetItemInfo(soulItemInfo, _1: false, _1);
-				m_soulStoneCtrls[j].SetLock(_1: false);
-				m_soulStoneCtrls[j].SetInsertHero(_1.CharacterId);
+				m_soulStoneCtrls[j].SetActiveSafely(p2: true);
+				m_soulStoneCtrls[j].SetItemInfo(soulItemInfo, p2: false, p3);
+				m_soulStoneCtrls[j].SetLock(p1: false);
+				m_soulStoneCtrls[j].SetInsertHero(p1.CharacterId);
 			}
 		}
-		CharInstanceInfo charInstanceInfo = _1.BattleActor._0024mI();
+		CharInstanceInfo charInstanceInfo = p1.BattleActor._0024mI();
 		if (charInstanceInfo != null && charInstanceInfo.m_equips != null)
 		{
-			CharacterEquipInstanceInfo characterEquipInstanceInfo = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo5) => characterEquipInstanceInfo5.m_equipType == CharacterEquipType.CharacterEquipType_Cuirass);
-			m_equipOfHead.UpdateView(_1, CharacterEquipInfo._0024Pgb(characterEquipInstanceInfo));
-			CharacterEquipInstanceInfo characterEquipInstanceInfo2 = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo5) => characterEquipInstanceInfo5.m_equipType == CharacterEquipType.CharacterEquipType_Helmet);
-			m_equipOfBody.UpdateView(_1, CharacterEquipInfo._0024Pgb(characterEquipInstanceInfo2));
-			CharacterEquipInstanceInfo characterEquipInstanceInfo3 = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo5) => characterEquipInstanceInfo5.m_equipType == CharacterEquipType.CharacterEquipType_Hangings);
-			m_equipOfBelt.UpdateView(_1, CharacterEquipInfo._0024Pgb(characterEquipInstanceInfo3));
-			CharacterEquipInstanceInfo characterEquipInstanceInfo4 = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo5) => characterEquipInstanceInfo5.m_equipType == CharacterEquipType.CharacterEquipType_Utensil);
-			m_equipOfHand.UpdateView(_1, CharacterEquipInfo._0024Pgb(characterEquipInstanceInfo4));
+			CharacterEquipInstanceInfo p5 = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo) => characterEquipInstanceInfo.m_equipType == CharacterEquipType.CharacterEquipType_Cuirass);
+			m_equipOfHead.UpdateView(p2, CharacterEquipInfo._0024VGb(p5));
+			CharacterEquipInstanceInfo p6 = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo) => characterEquipInstanceInfo.m_equipType == CharacterEquipType.CharacterEquipType_Helmet);
+			m_equipOfBody.UpdateView(p2, CharacterEquipInfo._0024VGb(p6));
+			CharacterEquipInstanceInfo p7 = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo) => characterEquipInstanceInfo.m_equipType == CharacterEquipType.CharacterEquipType_Hangings);
+			m_equipOfBelt.UpdateView(p2, CharacterEquipInfo._0024VGb(p7));
+			CharacterEquipInstanceInfo p8 = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo) => characterEquipInstanceInfo.m_equipType == CharacterEquipType.CharacterEquipType_Utensil);
+			m_equipOfHand.UpdateView(p2, CharacterEquipInfo._0024VGb(p8));
 		}
-		UpdateCurrentSoulItems(_1);
-		m_mainRootUIController.SetToUIStateExtra("Show", false, false);
+		UpdateCurrentSoulItems(p1);
+		m_mainRootUIController.SetToUIStateExtra("Show", p2: false, p3: false);
 	}
 
-	public void CloseActorEquipUI(bool _1 = false, bool _1 = false)
+	public void CloseActorEquipUI(bool p1 = false, bool p2 = false)
 	{
-		m_mainRootUIController.SetToUIStateExtra("Close", _1, _1);
+		m_mainRootUIController.SetToUIStateExtra("Close", p1, p2);
 	}
 
-	private void UpdateCurrentSoulItems(StaticActor _1)
+	private void UpdateCurrentSoulItems(StaticActor p1)
 	{
 		m_soulItems.Clear();
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024gMd();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = p1._0024iNd();
 		for (int i = 0; i < 3; i++)
 		{
 			SoulItemInfo item = null;
@@ -236,14 +236,14 @@ public class FormationActorEquipInfoUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateCurrentSoulItems(BattleActorInfo _1)
+	private void UpdateCurrentSoulItems(BattleActorInfo p1)
 	{
 		m_soulItems.Clear();
-		if (_1 == null || _1.BattleActor == null)
+		if (p1 == null || p1.BattleActor == null)
 		{
 			return;
 		}
-		SoulItemInfo[] array = _1.BattleActor._0024riC();
+		SoulItemInfo[] array = p1.BattleActor._0024njC();
 		for (int i = 0; i < 3; i++)
 		{
 			SoulItemInfo item = null;
@@ -255,24 +255,24 @@ public class FormationActorEquipInfoUIController : UIControllerBase
 		}
 	}
 
-	private void OnSoulStoneClick(int _1, UIControllerBase _1)
+	private void OnSoulStoneClick(int p1, UIControllerBase p2)
 	{
-		if (m_soulItems.Count > _1 && m_soulItems.get_Item(_1) != null && m_soulItems.get_Item(_1)._0024dhd() is SoulItemInfo soulItemInfo)
+		if (m_soulItems.Count > p1 && m_soulItems.get_Item(p1) != null && m_soulItems.get_Item(p1)._0024fid() is SoulItemInfo soulItemInfo)
 		{
 			soulItemInfo.InstanceId = 0L;
-			SoulStoneDesTask.StartTask(soulItemInfo, _1.gameObject);
+			SoulStoneDesTask.StartTask(soulItemInfo, p2.gameObject);
 		}
 	}
 
-	private void OnEquipClick(GameObject _1, CharacterEquipInfo _1, StaticActor _1)
+	private void OnEquipClick(GameObject p1, CharacterEquipInfo p2, StaticActor p3)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1.ScrollId) != null)
+		if (ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(p2.ScrollId) != null)
 		{
-			EnchantmentTipUITask.StartUITask(_1, EnchantmentTipMode.InBattleTipMode, _1, null, null, _1);
+			EnchantmentTipUITask.StartUITask(p2, EnchantmentTipMode.InBattleTipMode, p1, null, null, p3);
 		}
 	}
 
-	private void OnChangeSoulStoneBtnClick(UIControllerBase _1)
+	private void OnChangeSoulStoneBtnClick(UIControllerBase p1)
 	{
 		if (EventOnChangeSoulStonePackBtnClick != null)
 		{
@@ -280,7 +280,7 @@ public class FormationActorEquipInfoUIController : UIControllerBase
 		}
 	}
 
-	private void OnChangeAccessoriesBtnClick(UIControllerBase _1)
+	private void OnChangeAccessoriesBtnClick(UIControllerBase p1)
 	{
 		if (EventOnChangeAccessoriesBtnClick != null)
 		{

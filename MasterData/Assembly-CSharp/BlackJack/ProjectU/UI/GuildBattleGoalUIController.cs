@@ -22,12 +22,12 @@ public class GuildBattleGoalUIController : UIControllerBase
 
 	public int BattleSceneId { get; private set; }
 
-	public void UpdateItem(string _1, int _1, int _1)
+	public void UpdateItem(string p1, int p2, int p3)
 	{
-		AchievementId = _1;
-		BattleSceneId = _1;
-		m_descText.text = ConfigDataUtils._0024MGb(_1);
-		ConfigDataGuildBattlePveAchieveInfo configDataGuildBattlePveAchieveInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveAchieveInfo(_1);
+		AchievementId = p2;
+		BattleSceneId = p3;
+		m_descText.text = ConfigDataUtils._0024Shb(p1);
+		ConfigDataGuildBattlePveAchieveInfo configDataGuildBattlePveAchieveInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveAchieveInfo(p2);
 		m_scoreText.text = ((configDataGuildBattlePveAchieveInfo != null) ? configDataGuildBattlePveAchieveInfo.Score.ToString() : "0");
 	}
 }

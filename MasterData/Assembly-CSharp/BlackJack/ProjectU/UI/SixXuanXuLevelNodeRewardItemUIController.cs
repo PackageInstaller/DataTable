@@ -30,48 +30,48 @@ public class SixXuanXuLevelNodeRewardItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		if (m_iconDummy != null)
 		{
-			m_itemIconCtrl = CommonItemIconUIController.CreateItemIcon(m_iconDummy, null, false, true);
+			m_itemIconCtrl = CommonItemIconUIController.CreateItemIcon(m_iconDummy, null, p3: false, p4: true);
 		}
 	}
 
-	public void UpdateView(BagItem _1, bool _1)
+	public void UpdateView(BagItem p1, bool p2)
 	{
-		bool flag = _1 != null;
-		string text = "None";
+		bool flag = p1 != null;
+		string p3 = "None";
 		if (flag)
 		{
-			text = (_1 ? "Collect" : "Normal");
+			p3 = (p2 ? "Collect" : "Normal");
 		}
-		m_stateCtrl.SetToUIStateExtra(text);
-		m_achieveObj.SetActiveSafely(_1: false);
+		m_stateCtrl.SetToUIStateExtra(p3);
+		m_achieveObj.SetActiveSafely(p2: false);
 		if (flag)
 		{
 			if (m_itemIconCtrl != null)
 			{
-				m_itemIconCtrl.SetItemInfo(_1, _1: false, CharacterDetailDataType.Normal);
+				m_itemIconCtrl.SetItemInfo(p1, p2: false);
 				m_itemIconCtrl.ShowNorState();
 			}
-			bool flag2 = _1.m_count > 0;
-			SetCountText(flag2 ? _1.m_count.ToString() : string.Empty, flag2);
+			bool flag2 = p1.m_count > 0;
+			SetCountText(flag2 ? p1.m_count.ToString() : string.Empty, flag2);
 		}
 	}
 
-	public void UpdateView(SixXuanXuAchievementRewardInfo _1)
+	public void UpdateView(SixXuanXuAchievementRewardInfo p1)
 	{
-		UpdateView(_1?.Reward, _1?.IsComplete ?? false);
-		if (_1 != null)
+		UpdateView(p1?.Reward, p1?.IsComplete ?? false);
+		if (p1 != null)
 		{
-			m_achieveObj.SetActiveSafely(_1: true);
-			m_achieveText.SetTextSafely(_1.Title);
+			m_achieveObj.SetActiveSafely(p2: true);
+			m_achieveText.SetTextSafely(p1.Title);
 		}
 	}
 
-	private void SetCountText(string _1, bool _1)
+	private void SetCountText(string p1, bool p2)
 	{
-		m_numText.SetTextSafely(_1);
+		m_numText.SetTextSafely(p1);
 		if (m_numText != null)
 		{
-			m_numText.gameObject.SetActiveSafely(_1);
+			m_numText.gameObject.SetActiveSafely(p2);
 		}
 	}
 }

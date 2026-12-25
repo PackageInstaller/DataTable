@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 public abstract class XiyouDataSectionBase : DataSection
 {
 	[CompilerGenerated]
-	private XiyouGameInfo _0024LTb;
+	private XiyouGameInfo _0024iub;
 
 	public Dictionary<int, XiyouGameRecordInfo> GameRecordInfos = new Dictionary<int, XiyouGameRecordInfo>();
 
@@ -21,16 +21,16 @@ public abstract class XiyouDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024LTb;
+			return _0024iub;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LTb = value;
+			_0024iub = value;
 		}
 	}
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Xiyou;
 	}

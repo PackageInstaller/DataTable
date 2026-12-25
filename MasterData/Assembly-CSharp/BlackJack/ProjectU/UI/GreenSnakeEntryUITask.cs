@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GreenSnakeEntryUITask(string _1) : UITask(typeof(GreenSnakeEntryUITask).Name)
+public class GreenSnakeEntryUITask(string p1) : UITask(typeof(GreenSnakeEntryUITask).Name)
 {
 	private GreenSnakeEntryUIController m_mainCtrl;
 
@@ -39,10 +39,10 @@ public class GreenSnakeEntryUITask(string _1) : UITask(typeof(GreenSnakeEntryUIT
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GreenSnakeEntryUITask StartTask(UIIntent _1, Action _1 = null)
+	public static GreenSnakeEntryUITask StartTask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GreenSnakeEntryUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is GreenSnakeEntryUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(GreenSnakeEntryUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is GreenSnakeEntryUITask result))
 		{
 			Debug.LogError("start GreenSnakeEntryUITask error! ");
 			return null;
@@ -50,19 +50,19 @@ public class GreenSnakeEntryUITask(string _1) : UITask(typeof(GreenSnakeEntryUIT
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		GreenSnakeUITask.m_staticNodeId = 0;
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -82,7 +82,7 @@ public class GreenSnakeEntryUITask(string _1) : UITask(typeof(GreenSnakeEntryUIT
 			m_mainCtrl.SetButtonClickListener("m_closeButton", OnBackButtonClick);
 			m_mainCtrl.SetButtonClickListener("m_summonButton", OnSelectCard);
 			m_mainCtrl.SetButtonClickListener("m_bossButton", OnBossChallengeCb);
-			m_mainCtrl.SetButtonClickListener("m_storeButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_storeButton", (UIControllerBase p1) =>
 			{
 				OnEventEnterFunType(GameFunctionType.GameFunctionType_ExchangeStore);
 			});
@@ -128,12 +128,12 @@ public class GreenSnakeEntryUITask(string _1) : UITask(typeof(GreenSnakeEntryUIT
 			m_needShowBg = false;
 			if (IsFirstEnter())
 			{
-				ConfigDataUnrealSeaSetting  = null;
-				List<ConfigDataUnrealSeaInfo> list = new List<ConfigDataUnrealSeaInfo>();
-				GreenSnakeUtils.GetConfList(ref , list);
-				if ( != null)
+				ConfigDataUnrealSeaSetting p = null;
+				List<ConfigDataUnrealSeaInfo> p2 = new List<ConfigDataUnrealSeaInfo>();
+				GreenSnakeUtils.GetConfList(ref p, p2);
+				if (p != null)
 				{
-					ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(.Video);
+					ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(p.Video);
 					if (configDataCutInVideo != null)
 					{
 						CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, () =>
@@ -158,29 +158,29 @@ public class GreenSnakeEntryUITask(string _1) : UITask(typeof(GreenSnakeEntryUIT
 
 	private void ShowProcess()
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		m_mainCtrl.PlaySpineBgAni();
 	}
 
 	public bool IsFirstEnter()
 	{
 		ILBOperationalActivityBase snakeActivityInfo = GreenSnakeUtils.GetSnakeActivityInfo();
-		if (snakeActivityInfo != null && !m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_GreenSnake, snakeActivityInfo._0024pIe()))
+		if (snakeActivityInfo != null && !m_playerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_GreenSnake, snakeActivityInfo._0024eke()))
 		{
-			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_GreenSnake, snakeActivityInfo._0024pIe());
+			m_playerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_GreenSnake, snakeActivityInfo._0024eke());
 			return true;
 		}
 		return false;
 	}
 
-	private void OnSelectCard(UIControllerBase _1)
+	private void OnSelectCard(UIControllerBase p1)
 	{
 		OperateActivityUIUtil.JumpToSelectCard(OperationalActivityType.OperationalActivityType_GreenSnake, m_currIntent, Pause);
 	}
 
-	private void OnGotoSnake(UIControllerBase _1)
+	private void OnGotoSnake(UIControllerBase p1)
 	{
-		if (GreenSnakeUtils.IsActivityOpen(_1: true))
+		if (GreenSnakeUtils.IsActivityOpen(p1: true))
 		{
 			m_needShowBg = true;
 			GreenSnakeUITask.StartTask(m_currIntent, GreenSnakeUITask.m_staticNodeId);
@@ -188,28 +188,28 @@ public class GreenSnakeEntryUITask(string _1) : UITask(typeof(GreenSnakeEntryUIT
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Stop();
 		ReturnPrevUITask();
 	}
 
-	private void OnEventEnterFunType(GameFunctionType _1)
+	private void OnEventEnterFunType(GameFunctionType p1)
 	{
-		if (!MidAutumnActivityUtils.CanActivityGameFunOpen(_1, _1: true))
+		if (!MidAutumnActivityUtils.CanActivityGameFunOpen(p1, p2: true))
 		{
 			return;
 		}
-		if (_1 == GameFunctionType.GameFunctionType_ExchangeStore)
+		if (p1 == GameFunctionType.GameFunctionType_ExchangeStore)
 		{
 			StartStore();
 			return;
 		}
-		WindowJumpIntent windowJumpIntent = new WindowJumpIntent
+		WindowJumpIntent p2 = new WindowJumpIntent
 		{
 			m_prevIntent = CurrentIntent
 		};
-		if (WindowJump.JumpTo(_1, windowJumpIntent, true))
+		if (WindowJump.JumpTo(p1, p2, p3: true))
 		{
 			Pause();
 		}
@@ -217,11 +217,11 @@ public class GreenSnakeEntryUITask(string _1) : UITask(typeof(GreenSnakeEntryUIT
 
 	private void StartStore()
 	{
-		int num = GreenSnakeUtils.GetSnakeActivityInfo()?._0024pIe() ?? 0;
-		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(num);
+		int p = GreenSnakeUtils.GetSnakeActivityInfo()?._0024eke() ?? 0;
+		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(p);
 		if (!storeId.HasValue)
 		{
-			Debug.LogError("MidAutumnActivityEntryUITask storeId is null ! ActivityId=" + num);
+			Debug.LogError("MidAutumnActivityEntryUITask storeId is null ! ActivityId=" + p);
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
@@ -234,10 +234,10 @@ public class GreenSnakeEntryUITask(string _1) : UITask(typeof(GreenSnakeEntryUIT
 		});
 	}
 
-	private void OnBossChallengeCb(UIControllerBase _1)
+	private void OnBossChallengeCb(UIControllerBase p1)
 	{
 		Debug.Log("BaoQTBookUITask.OnBossChallengeCb");
-		if (!XianJianChallengeUtils.CheckXianJianChallenge(_1: true))
+		if (!XianJianChallengeUtils.CheckXianJianChallenge(p1: true))
 		{
 			AudioPlayUtility.PlayUISound("UI_General_ButtonClick_6");
 			return;
@@ -250,9 +250,9 @@ public class GreenSnakeEntryUITask(string _1) : UITask(typeof(GreenSnakeEntryUIT
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void HandleUIAudio()

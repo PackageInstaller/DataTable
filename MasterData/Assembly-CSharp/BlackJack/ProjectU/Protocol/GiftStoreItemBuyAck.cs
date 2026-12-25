@@ -95,14 +95,14 @@ public sealed class GiftStoreItemBuyAck : IMessage<GiftStoreItemBuyAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public GiftStoreItemBuyAck(GiftStoreItemBuyAck _1)
+	public GiftStoreItemBuyAck(GiftStoreItemBuyAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Id_ = _1.Id_;
-		CustomParams_ = _1.CustomParams_;
-		InstanceId_ = _1.InstanceId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Id_ = p1.Id_;
+		CustomParams_ = p1.CustomParams_;
+		InstanceId_ = p1.InstanceId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class GiftStoreItemBuyAck : IMessage<GiftStoreItemBuyAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GiftStoreItemBuyAck);
+		return Equals(p1 as GiftStoreItemBuyAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GiftStoreItemBuyAck _1)
+	public bool Equals(GiftStoreItemBuyAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (CustomParams != _1.CustomParams)
+		if (CustomParams != p1.CustomParams)
 		{
 			return false;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class GiftStoreItemBuyAck : IMessage<GiftStoreItemBuyAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (Id != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Id);
 		}
 		if (CustomParams.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(CustomParams);
+			p1.WriteRawTag(26);
+			p1.WriteString(CustomParams);
 		}
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(InstanceId);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(InstanceId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class GiftStoreItemBuyAck : IMessage<GiftStoreItemBuyAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GiftStoreItemBuyAck _1)
+	public void MergeFrom(GiftStoreItemBuyAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.CustomParams.Length != 0)
+			if (p1.CustomParams.Length != 0)
 			{
-				CustomParams = _1.CustomParams;
+				CustomParams = p1.CustomParams;
 			}
-			if (_1.InstanceId != 0L)
+			if (p1.InstanceId != 0L)
 			{
-				InstanceId = _1.InstanceId;
+				InstanceId = p1.InstanceId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 26u:
-				CustomParams = _1.ReadString();
+				CustomParams = p1.ReadString();
 				break;
 			case 32u:
-				InstanceId = _1.ReadInt64();
+				InstanceId = p1.ReadInt64();
 				break;
 			}
 		}

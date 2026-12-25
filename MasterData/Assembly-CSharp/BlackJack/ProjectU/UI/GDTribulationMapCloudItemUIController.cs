@@ -11,29 +11,29 @@ public class GDTribulationMapCloudItemUIController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, true)]
 	public CommonUIStateController m_stateCtrl;
 
-	public void InitItem(int _1)
+	public void InitItem(int p1)
 	{
-		m_bindLevelId = _1;
+		m_bindLevelId = p1;
 	}
 
-	public void UpdateItem(int _1, bool _1, Action _1)
+	public void UpdateItem(int p1, bool p2, Action p3)
 	{
 		if (m_stateCtrl != null)
 		{
-			m_stateCtrl.SetToUIStateExtra((!GDTribulationMainUtil.IsCloudUnlocked(_1, m_bindLevelId)) ? "Show" : "Hide", _1, _1: true, delegate
+			m_stateCtrl.SetToUIStateExtra((!GDTribulationMainUtil.IsCloudUnlocked(p1, m_bindLevelId)) ? "Show" : "Hide", p2, p3: true, (bool flag) =>
 			{
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
 			});
 		}
 		else
 		{
-			gameObject.SetActiveSafely(!GDTribulationMainUtil.IsCloudUnlocked(_1, m_bindLevelId));
-			if (_1 != null)
+			gameObject.SetActiveSafely(!GDTribulationMainUtil.IsCloudUnlocked(p1, m_bindLevelId));
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 		}
 	}

@@ -106,16 +106,16 @@ public sealed class ConfigDataBattleStatCondInfo : IMessage<ConfigDataBattleStat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleStatCondInfo(ConfigDataBattleStatCondInfo _1)
+	public ConfigDataBattleStatCondInfo(ConfigDataBattleStatCondInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ConditonType_ = _1.ConditonType_;
-		P1_ = _1.P1_.Clone();
-		P2_ = _1.P2_.Clone();
-		P3_ = _1.P3_.Clone();
-		CanRepeat_ = _1.CanRepeat_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ConditonType_ = p1.ConditonType_;
+		P1_ = p1.P1_.Clone();
+		P2_ = p1.P2_.Clone();
+		P3_ = p1.P3_.Clone();
+		CanRepeat_ = p1.CanRepeat_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,47 +125,47 @@ public sealed class ConfigDataBattleStatCondInfo : IMessage<ConfigDataBattleStat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleStatCondInfo);
+		return Equals(p1 as ConfigDataBattleStatCondInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleStatCondInfo _1)
+	public bool Equals(ConfigDataBattleStatCondInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ConditonType != _1.ConditonType)
+		if (ConditonType != p1.ConditonType)
 		{
 			return false;
 		}
-		if (!P1_.Equals(_1.P1_))
+		if (!P1_.Equals(p1.P1_))
 		{
 			return false;
 		}
-		if (!P2_.Equals(_1.P2_))
+		if (!P2_.Equals(p1.P2_))
 		{
 			return false;
 		}
-		if (!P3_.Equals(_1.P3_))
+		if (!P3_.Equals(p1.P3_))
 		{
 			return false;
 		}
-		if (CanRepeat != _1.CanRepeat)
+		if (CanRepeat != p1.CanRepeat)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,29 +201,29 @@ public sealed class ConfigDataBattleStatCondInfo : IMessage<ConfigDataBattleStat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ConditonType != BattleStatCondType.BattleStatCondType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ConditonType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ConditonType);
 		}
-		P1_.WriteTo(_1, _repeated_P1_codec);
-		P2_.WriteTo(_1, _repeated_P2_codec);
-		P3_.WriteTo(_1, _repeated_P3_codec);
+		P1_.WriteTo(p1, _repeated_P1_codec);
+		P2_.WriteTo(p1, _repeated_P2_codec);
+		P3_.WriteTo(p1, _repeated_P3_codec);
 		if (CanRepeat)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(CanRepeat);
+			p1.WriteRawTag(56);
+			p1.WriteBool(CanRepeat);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -254,24 +254,24 @@ public sealed class ConfigDataBattleStatCondInfo : IMessage<ConfigDataBattleStat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleStatCondInfo _1)
+	public void MergeFrom(ConfigDataBattleStatCondInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ConditonType != BattleStatCondType.BattleStatCondType_None)
+		if (p1.ConditonType != BattleStatCondType.BattleStatCondType_None)
 		{
-			ConditonType = _1.ConditonType;
+			ConditonType = p1.ConditonType;
 		}
 		if (P1_ == CommonFields.DefaultInts)
 		{
 			P1_ = CommonFields.TempInts;
-			P1_.Add(_1.P1_);
+			P1_.Add(p1.P1_);
 			if (P1_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -283,12 +283,12 @@ public sealed class ConfigDataBattleStatCondInfo : IMessage<ConfigDataBattleStat
 		}
 		else
 		{
-			P1_.Add(_1.P1_);
+			P1_.Add(p1.P1_);
 		}
 		if (P2_ == CommonFields.DefaultInts)
 		{
 			P2_ = CommonFields.TempInts;
-			P2_.Add(_1.P2_);
+			P2_.Add(p1.P2_);
 			if (P2_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -300,12 +300,12 @@ public sealed class ConfigDataBattleStatCondInfo : IMessage<ConfigDataBattleStat
 		}
 		else
 		{
-			P2_.Add(_1.P2_);
+			P2_.Add(p1.P2_);
 		}
 		if (P3_ == CommonFields.DefaultGridPositions)
 		{
 			P3_ = CommonFields.TempGridPositions;
-			P3_.Add(_1.P3_);
+			P3_.Add(p1.P3_);
 			if (P3_.Count != 0)
 			{
 				CommonFields.TempGridPositions = new RepeatedField<GridPosition>();
@@ -317,38 +317,38 @@ public sealed class ConfigDataBattleStatCondInfo : IMessage<ConfigDataBattleStat
 		}
 		else
 		{
-			P3_.Add(_1.P3_);
+			P3_.Add(p1.P3_);
 		}
-		if (_1.CanRepeat)
+		if (p1.CanRepeat)
 		{
-			CanRepeat = _1.CanRepeat;
+			CanRepeat = p1.CanRepeat;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ConditonType_ = (BattleStatCondType)_1.ReadEnum();
+				ConditonType_ = (BattleStatCondType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (P1_ == CommonFields.DefaultInts)
 				{
 					P1_ = CommonFields.TempInts;
-					P1_.AddEntriesFrom(_1, _repeated_P1_codec);
+					P1_.AddEntriesFrom(p1, _repeated_P1_codec);
 					if (P1_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -360,7 +360,7 @@ public sealed class ConfigDataBattleStatCondInfo : IMessage<ConfigDataBattleStat
 				}
 				else
 				{
-					P1_.AddEntriesFrom(_1, _repeated_P1_codec);
+					P1_.AddEntriesFrom(p1, _repeated_P1_codec);
 				}
 				break;
 			case 40u:
@@ -368,7 +368,7 @@ public sealed class ConfigDataBattleStatCondInfo : IMessage<ConfigDataBattleStat
 				if (P2_ == CommonFields.DefaultInts)
 				{
 					P2_ = CommonFields.TempInts;
-					P2_.AddEntriesFrom(_1, _repeated_P2_codec);
+					P2_.AddEntriesFrom(p1, _repeated_P2_codec);
 					if (P2_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -380,14 +380,14 @@ public sealed class ConfigDataBattleStatCondInfo : IMessage<ConfigDataBattleStat
 				}
 				else
 				{
-					P2_.AddEntriesFrom(_1, _repeated_P2_codec);
+					P2_.AddEntriesFrom(p1, _repeated_P2_codec);
 				}
 				break;
 			case 50u:
 				if (P3_ == CommonFields.DefaultGridPositions)
 				{
 					P3_ = CommonFields.TempGridPositions;
-					P3_.AddEntriesFrom(_1, _repeated_P3_codec);
+					P3_.AddEntriesFrom(p1, _repeated_P3_codec);
 					if (P3_.Count != 0)
 					{
 						CommonFields.TempGridPositions = new RepeatedField<GridPosition>();
@@ -399,11 +399,11 @@ public sealed class ConfigDataBattleStatCondInfo : IMessage<ConfigDataBattleStat
 				}
 				else
 				{
-					P3_.AddEntriesFrom(_1, _repeated_P3_codec);
+					P3_.AddEntriesFrom(p1, _repeated_P3_codec);
 				}
 				break;
 			case 56u:
-				CanRepeat = _1.ReadBool();
+				CanRepeat = p1.ReadBool();
 				break;
 			}
 		}

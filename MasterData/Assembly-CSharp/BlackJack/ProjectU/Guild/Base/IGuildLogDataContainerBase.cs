@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildLogDataContainerBase
 {
-	void _0024YCC(GuildLogInfo _1);
+	void _0024TDC(GuildLogInfo p1);
 
-	void _0024zCC();
+	void _0024uDC();
 
-	IEnumerable<GuildLogInfo> _0024ZCC();
+	IEnumerable<GuildLogInfo> _0024UDC();
 }

@@ -124,7 +124,7 @@ public sealed class ConfigDataTearlessGateFatigueRuleInfo : IMessage<ConfigDataT
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateFatigueRuleInfo()
@@ -132,16 +132,16 @@ public sealed class ConfigDataTearlessGateFatigueRuleInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateFatigueRuleInfo(ConfigDataTearlessGateFatigueRuleInfo _1)
+	public ConfigDataTearlessGateFatigueRuleInfo(ConfigDataTearlessGateFatigueRuleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FatigueValue_ = _1.FatigueValue_;
-		BattleAssistId_ = _1.BattleAssistId_;
-		Group_ = _1.Group_;
-		CanStartBattle_ = _1.CanStartBattle_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FatigueValue_ = p1.FatigueValue_;
+		BattleAssistId_ = p1.BattleAssistId_;
+		Group_ = p1.Group_;
+		CanStartBattle_ = p1.CanStartBattle_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,47 +151,47 @@ public sealed class ConfigDataTearlessGateFatigueRuleInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateFatigueRuleInfo);
+		return Equals(p1 as ConfigDataTearlessGateFatigueRuleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateFatigueRuleInfo _1)
+	public bool Equals(ConfigDataTearlessGateFatigueRuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FatigueValue != _1.FatigueValue)
+		if (FatigueValue != p1.FatigueValue)
 		{
 			return false;
 		}
-		if (BattleAssistId != _1.BattleAssistId)
+		if (BattleAssistId != p1.BattleAssistId)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		if (CanStartBattle != _1.CanStartBattle)
+		if (CanStartBattle != p1.CanStartBattle)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -236,41 +236,41 @@ public sealed class ConfigDataTearlessGateFatigueRuleInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FatigueValue != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FatigueValue);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FatigueValue);
 		}
 		if (BattleAssistId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BattleAssistId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BattleAssistId);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Group);
 		}
 		if (CanStartBattle)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(CanStartBattle);
+			p1.WriteRawTag(48);
+			p1.WriteBool(CanStartBattle);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -310,66 +310,66 @@ public sealed class ConfigDataTearlessGateFatigueRuleInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateFatigueRuleInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateFatigueRuleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.FatigueValue != 0)
+			if (p1.FatigueValue != 0)
 			{
-				FatigueValue = _1.FatigueValue;
+				FatigueValue = p1.FatigueValue;
 			}
-			if (_1.BattleAssistId != 0)
+			if (p1.BattleAssistId != 0)
 			{
-				BattleAssistId = _1.BattleAssistId;
+				BattleAssistId = p1.BattleAssistId;
 			}
-			if (_1.Group != 0)
+			if (p1.Group != 0)
 			{
-				Group = _1.Group;
+				Group = p1.Group;
 			}
-			if (_1.CanStartBattle)
+			if (p1.CanStartBattle)
 			{
-				CanStartBattle = _1.CanStartBattle;
+				CanStartBattle = p1.CanStartBattle;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FatigueValue = _1.ReadInt32();
+				FatigueValue = p1.ReadInt32();
 				break;
 			case 32u:
-				BattleAssistId = _1.ReadInt32();
+				BattleAssistId = p1.ReadInt32();
 				break;
 			case 40u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			case 48u:
-				CanStartBattle = _1.ReadBool();
+				CanStartBattle = p1.ReadBool();
 				break;
 			case 58u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

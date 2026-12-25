@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SoulTemplateRecommendUITask(string _1) : UITask(typeof(SoulTemplateRecommendUITask).Name)
+public sealed class SoulTemplateRecommendUITask(string p1) : UITask(typeof(SoulTemplateRecommendUITask).Name)
 {
 	private SoulTemplateRecommendMainUIController m_recMainCtrl;
 
@@ -34,15 +34,15 @@ public sealed class SoulTemplateRecommendUITask(string _1) : UITask(typeof(SoulT
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SoulTemplateRecommendUITask StartUITask(UIIntent _1)
+	public static SoulTemplateRecommendUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SoulTemplateRecommendUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable) as SoulTemplateRecommendUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(SoulTemplateRecommendUITask).Name);
+		return UIManager.Instance.StartUITask(p2) as SoulTemplateRecommendUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -55,9 +55,9 @@ public sealed class SoulTemplateRecommendUITask(string _1) : UITask(typeof(SoulT
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -109,7 +109,7 @@ public sealed class SoulTemplateRecommendUITask(string _1) : UITask(typeof(SoulT
 	{
 	}
 
-	private void OnImportBtnClick(IEnumerable<int> _1)
+	private void OnImportBtnClick(IEnumerable<int> p1)
 	{
 	}
 

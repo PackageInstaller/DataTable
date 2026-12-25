@@ -22,9 +22,11 @@ public sealed class ConfigDataSixXuanXuEntryInfo : IMessage<ConfigDataSixXuanXuE
 
 	private int ActivityId_;
 
-	public const int ActorSignFieldNumber = 4;
+	public const int ActorSignListFieldNumber = 4;
 
-	private ActorSign ActorSign_;
+	private static readonly FieldCodec<ActorSign> _repeated_ActorSignList_codec = FieldCodec.ForEnum(34u, (ActorSign p1) => (int)p1, (int p1) => (ActorSign)p1);
+
+	private RepeatedField<ActorSign> ActorSignList_ = CommonFields.DefaultActorSigns;
 
 	public const int IsResidentFieldNumber = 5;
 
@@ -108,17 +110,7 @@ public sealed class ConfigDataSixXuanXuEntryInfo : IMessage<ConfigDataSixXuanXuE
 	}
 
 	[DebuggerNonUserCode]
-	public ActorSign ActorSign
-	{
-		get
-		{
-			return ActorSign_;
-		}
-		set
-		{
-			ActorSign_ = value;
-		}
-	}
+	public RepeatedField<ActorSign> ActorSignList => ActorSignList_;
 
 	[DebuggerNonUserCode]
 	public bool IsResident
@@ -240,7 +232,7 @@ public sealed class ConfigDataSixXuanXuEntryInfo : IMessage<ConfigDataSixXuanXuE
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string EffectDescStrKey
@@ -255,7 +247,7 @@ public sealed class ConfigDataSixXuanXuEntryInfo : IMessage<ConfigDataSixXuanXuE
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024Shb(EffectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSixXuanXuEntryInfo()
@@ -263,24 +255,24 @@ public sealed class ConfigDataSixXuanXuEntryInfo : IMessage<ConfigDataSixXuanXuE
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSixXuanXuEntryInfo(ConfigDataSixXuanXuEntryInfo _1)
+	public ConfigDataSixXuanXuEntryInfo(ConfigDataSixXuanXuEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityId_ = _1.ActivityId_;
-		ActorSign_ = _1.ActorSign_;
-		IsResident_ = _1.IsResident_;
-		LevelGroupId_ = _1.LevelGroupId_;
-		TalismanGroupId_ = _1.TalismanGroupId_;
-		SlotGroupId_ = _1.SlotGroupId_;
-		DamageRewardGroupId_ = _1.DamageRewardGroupId_;
-		PermanentMissionList_ = _1.PermanentMissionList_.Clone();
-		ESType_ = _1.ESType_;
-		Icon_ = _1.Icon_;
-		BaseAddDamageRate_ = _1.BaseAddDamageRate_;
-		NameStrKey_ = _1.NameStrKey_;
-		EffectDescStrKey_ = _1.EffectDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityId_ = p1.ActivityId_;
+		ActorSignList_ = p1.ActorSignList_.Clone();
+		IsResident_ = p1.IsResident_;
+		LevelGroupId_ = p1.LevelGroupId_;
+		TalismanGroupId_ = p1.TalismanGroupId_;
+		SlotGroupId_ = p1.SlotGroupId_;
+		DamageRewardGroupId_ = p1.DamageRewardGroupId_;
+		PermanentMissionList_ = p1.PermanentMissionList_.Clone();
+		ESType_ = p1.ESType_;
+		Icon_ = p1.Icon_;
+		BaseAddDamageRate_ = p1.BaseAddDamageRate_;
+		NameStrKey_ = p1.NameStrKey_;
+		EffectDescStrKey_ = p1.EffectDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -290,79 +282,79 @@ public sealed class ConfigDataSixXuanXuEntryInfo : IMessage<ConfigDataSixXuanXuE
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSixXuanXuEntryInfo);
+		return Equals(p1 as ConfigDataSixXuanXuEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSixXuanXuEntryInfo _1)
+	public bool Equals(ConfigDataSixXuanXuEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (ActorSign != _1.ActorSign)
+		if (!ActorSignList_.Equals(p1.ActorSignList_))
 		{
 			return false;
 		}
-		if (IsResident != _1.IsResident)
+		if (IsResident != p1.IsResident)
 		{
 			return false;
 		}
-		if (LevelGroupId != _1.LevelGroupId)
+		if (LevelGroupId != p1.LevelGroupId)
 		{
 			return false;
 		}
-		if (TalismanGroupId != _1.TalismanGroupId)
+		if (TalismanGroupId != p1.TalismanGroupId)
 		{
 			return false;
 		}
-		if (SlotGroupId != _1.SlotGroupId)
+		if (SlotGroupId != p1.SlotGroupId)
 		{
 			return false;
 		}
-		if (DamageRewardGroupId != _1.DamageRewardGroupId)
+		if (DamageRewardGroupId != p1.DamageRewardGroupId)
 		{
 			return false;
 		}
-		if (!PermanentMissionList_.Equals(_1.PermanentMissionList_))
+		if (!PermanentMissionList_.Equals(p1.PermanentMissionList_))
 		{
 			return false;
 		}
-		if (ESType != _1.ESType)
+		if (ESType != p1.ESType)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (BaseAddDamageRate != _1.BaseAddDamageRate)
+		if (BaseAddDamageRate != p1.BaseAddDamageRate)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (EffectDescStrKey != _1.EffectDescStrKey)
+		if (EffectDescStrKey != p1.EffectDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -377,10 +369,7 @@ public sealed class ConfigDataSixXuanXuEntryInfo : IMessage<ConfigDataSixXuanXuE
 		{
 			num ^= ActivityId.GetHashCode();
 		}
-		if (ActorSign != ActorSign.ActorSign_Unknow)
-		{
-			num ^= ActorSign.GetHashCode();
-		}
+		num ^= ActorSignList_.GetHashCode();
 		if (IsResident)
 		{
 			num ^= IsResident.GetHashCode();
@@ -436,77 +425,73 @@ public sealed class ConfigDataSixXuanXuEntryInfo : IMessage<ConfigDataSixXuanXuE
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityId);
 		}
-		if (ActorSign != ActorSign.ActorSign_Unknow)
-		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)ActorSign);
-		}
+		ActorSignList_.WriteTo(p1, _repeated_ActorSignList_codec);
 		if (IsResident)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsResident);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsResident);
 		}
 		if (LevelGroupId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(LevelGroupId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(LevelGroupId);
 		}
 		if (TalismanGroupId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(TalismanGroupId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(TalismanGroupId);
 		}
 		if (SlotGroupId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SlotGroupId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SlotGroupId);
 		}
 		if (DamageRewardGroupId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(DamageRewardGroupId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(DamageRewardGroupId);
 		}
-		PermanentMissionList_.WriteTo(_1, _repeated_PermanentMissionList_codec);
+		PermanentMissionList_.WriteTo(p1, _repeated_PermanentMissionList_codec);
 		if (ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteEnum((int)ESType);
+			p1.WriteRawTag(88);
+			p1.WriteEnum((int)ESType);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(98);
+			p1.WriteString(Icon);
 		}
 		if (BaseAddDamageRate != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(BaseAddDamageRate);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(BaseAddDamageRate);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(NameStrKey);
 		}
 		if (EffectDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(EffectDescStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(EffectDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -522,10 +507,7 @@ public sealed class ConfigDataSixXuanXuEntryInfo : IMessage<ConfigDataSixXuanXuE
 		{
 			num += 1 + CodedOutputStream.ComputeInt32Size(ActivityId);
 		}
-		if (ActorSign != ActorSign.ActorSign_Unknow)
-		{
-			num += 1 + CodedOutputStream.ComputeEnumSize((int)ActorSign);
-		}
+		num += ActorSignList_.CalculateSize(_repeated_ActorSignList_codec);
 		if (IsResident)
 		{
 			num += 2;
@@ -575,48 +557,61 @@ public sealed class ConfigDataSixXuanXuEntryInfo : IMessage<ConfigDataSixXuanXuE
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSixXuanXuEntryInfo _1)
+	public void MergeFrom(ConfigDataSixXuanXuEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
-		if (_1.ActorSign != ActorSign.ActorSign_Unknow)
+		if (ActorSignList_ == CommonFields.DefaultActorSigns)
 		{
-			ActorSign = _1.ActorSign;
+			ActorSignList_ = CommonFields.TempActorSigns;
+			ActorSignList_.Add(p1.ActorSignList_);
+			if (ActorSignList_.Count != 0)
+			{
+				CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
+			}
+			else
+			{
+				ActorSignList_ = CommonFields.DefaultActorSigns;
+			}
 		}
-		if (_1.IsResident)
+		else
 		{
-			IsResident = _1.IsResident;
+			ActorSignList_.Add(p1.ActorSignList_);
 		}
-		if (_1.LevelGroupId != 0)
+		if (p1.IsResident)
 		{
-			LevelGroupId = _1.LevelGroupId;
+			IsResident = p1.IsResident;
 		}
-		if (_1.TalismanGroupId != 0)
+		if (p1.LevelGroupId != 0)
 		{
-			TalismanGroupId = _1.TalismanGroupId;
+			LevelGroupId = p1.LevelGroupId;
 		}
-		if (_1.SlotGroupId != 0)
+		if (p1.TalismanGroupId != 0)
 		{
-			SlotGroupId = _1.SlotGroupId;
+			TalismanGroupId = p1.TalismanGroupId;
 		}
-		if (_1.DamageRewardGroupId != 0)
+		if (p1.SlotGroupId != 0)
 		{
-			DamageRewardGroupId = _1.DamageRewardGroupId;
+			SlotGroupId = p1.SlotGroupId;
+		}
+		if (p1.DamageRewardGroupId != 0)
+		{
+			DamageRewardGroupId = p1.DamageRewardGroupId;
 		}
 		if (PermanentMissionList_ == CommonFields.DefaultInts)
 		{
 			PermanentMissionList_ = CommonFields.TempInts;
-			PermanentMissionList_.Add(_1.PermanentMissionList_);
+			PermanentMissionList_.Add(p1.PermanentMissionList_);
 			if (PermanentMissionList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -628,72 +623,89 @@ public sealed class ConfigDataSixXuanXuEntryInfo : IMessage<ConfigDataSixXuanXuE
 		}
 		else
 		{
-			PermanentMissionList_.Add(_1.PermanentMissionList_);
+			PermanentMissionList_.Add(p1.PermanentMissionList_);
 		}
-		if (_1.ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
+		if (p1.ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			ESType = _1.ESType;
+			ESType = p1.ESType;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.BaseAddDamageRate != 0)
+		if (p1.BaseAddDamageRate != 0)
 		{
-			BaseAddDamageRate = _1.BaseAddDamageRate;
+			BaseAddDamageRate = p1.BaseAddDamageRate;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.EffectDescStrKey.Length != 0)
+		if (p1.EffectDescStrKey.Length != 0)
 		{
-			EffectDescStrKey = _1.EffectDescStrKey;
+			EffectDescStrKey = p1.EffectDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 32u:
-				ActorSign_ = (ActorSign)_1.ReadEnum();
+			case 34u:
+				if (ActorSignList_ == CommonFields.DefaultActorSigns)
+				{
+					ActorSignList_ = CommonFields.TempActorSigns;
+					ActorSignList_.AddEntriesFrom(p1, _repeated_ActorSignList_codec);
+					if (ActorSignList_.Count != 0)
+					{
+						CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
+					}
+					else
+					{
+						ActorSignList_ = CommonFields.DefaultActorSigns;
+					}
+				}
+				else
+				{
+					ActorSignList_.AddEntriesFrom(p1, _repeated_ActorSignList_codec);
+				}
 				break;
 			case 40u:
-				IsResident = _1.ReadBool();
+				IsResident = p1.ReadBool();
 				break;
 			case 48u:
-				LevelGroupId = _1.ReadInt32();
+				LevelGroupId = p1.ReadInt32();
 				break;
 			case 56u:
-				TalismanGroupId = _1.ReadInt32();
+				TalismanGroupId = p1.ReadInt32();
 				break;
 			case 64u:
-				SlotGroupId = _1.ReadInt32();
+				SlotGroupId = p1.ReadInt32();
 				break;
 			case 72u:
-				DamageRewardGroupId = _1.ReadInt32();
+				DamageRewardGroupId = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
 				if (PermanentMissionList_ == CommonFields.DefaultInts)
 				{
 					PermanentMissionList_ = CommonFields.TempInts;
-					PermanentMissionList_.AddEntriesFrom(_1, _repeated_PermanentMissionList_codec);
+					PermanentMissionList_.AddEntriesFrom(p1, _repeated_PermanentMissionList_codec);
 					if (PermanentMissionList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -705,23 +717,23 @@ public sealed class ConfigDataSixXuanXuEntryInfo : IMessage<ConfigDataSixXuanXuE
 				}
 				else
 				{
-					PermanentMissionList_.AddEntriesFrom(_1, _repeated_PermanentMissionList_codec);
+					PermanentMissionList_.AddEntriesFrom(p1, _repeated_PermanentMissionList_codec);
 				}
 				break;
 			case 88u:
-				ESType_ = (EquipSeparatorType)_1.ReadEnum();
+				ESType_ = (EquipSeparatorType)p1.ReadEnum();
 				break;
 			case 98u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 104u:
-				BaseAddDamageRate = _1.ReadInt32();
+				BaseAddDamageRate = p1.ReadInt32();
 				break;
 			case 114u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				EffectDescStrKey = string.Intern(_1.ReadString());
+				EffectDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

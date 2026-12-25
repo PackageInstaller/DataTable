@@ -20,10 +20,10 @@ public class TaiWuBattleChapterItemInfoUIController : UIControllerBase
 
 		public CommonItemIconUIController ItemIconController;
 
-		public RewardItemRuntimeData(CommonUIStateController _1, GameObject _1)
+		public RewardItemRuntimeData(CommonUIStateController p1, GameObject p2)
 		{
-			StateController = _1;
-			ItemDummy = _1;
+			StateController = p1;
+			ItemDummy = p2;
 		}
 	}
 
@@ -111,11 +111,11 @@ public class TaiWuBattleChapterItemInfoUIController : UIControllerBase
 		m_pointDescComponent = GameObjectUtility.AddControllerToGameObject<PointDescComponent>(gameObject);
 		if (m_pointDescComponent != null)
 		{
-			m_pointDescComponent.SetGameObject(gameObject, _1: true, null, gameObject);
-			m_pointDescComponent.ShowReturnBgImage(_1: false);
+			m_pointDescComponent.SetGameObject(gameObject, p2: true, null, gameObject);
+			m_pointDescComponent.ShowReturnBgImage(p1: false);
 			m_pointDescComponent.EventOnClose += OnPointDescClose;
 		}
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -131,23 +131,23 @@ public class TaiWuBattleChapterItemInfoUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateInfo(TaiWuUnrealSeaNodeViewData _1)
+	public void UpdateInfo(TaiWuUnrealSeaNodeViewData p1)
 	{
-		m_nodeData = _1;
-		m_currentLevelId = ((_1 != null && _1.IsBattle) ? _1.GetShowLevelId() : 0);
+		m_nodeData = p1;
+		m_currentLevelId = ((p1 != null && p1.IsBattle) ? p1.GetShowLevelId() : 0);
 		UpdateLevelDetail(m_currentLevelId);
 	}
 
-	public bool AttachToChapterItem(TaiWuBattleChapterItemUIController _1)
+	public bool AttachToChapterItem(TaiWuBattleChapterItemUIController p1)
 	{
-		if (m_rectTransform == null || _1 == null || _1.RectTransform == null)
+		if (m_rectTransform == null || p1 == null || p1.RectTransform == null)
 		{
 			return false;
 		}
-		_1.RectTransform.SetAsLastSibling();
-		if (m_rectTransform.parent != _1.InfoDummy)
+		p1.RectTransform.SetAsLastSibling();
+		if (m_rectTransform.parent != p1.InfoDummy)
 		{
-			m_rectTransform.SetParent(_1.InfoDummy, worldPositionStays: false);
+			m_rectTransform.SetParent(p1.InfoDummy, worldPositionStays: false);
 			m_rectTransform.anchoredPosition = Vector2.zero;
 		}
 		return true;
@@ -155,10 +155,10 @@ public class TaiWuBattleChapterItemInfoUIController : UIControllerBase
 
 	public void PlayShow()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		if (m_pointDescComponent != null)
 		{
-			m_pointDescComponent.ShowReturnBgImage(_1: true);
+			m_pointDescComponent.ShowReturnBgImage(p1: true);
 		}
 		if (m_stateController != null && m_stateController.GetUIStateDescByName("Show") != null)
 		{
@@ -170,34 +170,34 @@ public class TaiWuBattleChapterItemInfoUIController : UIControllerBase
 	{
 		if (m_pointDescComponent != null)
 		{
-			m_pointDescComponent.ShowReturnBgImage(_1: false);
+			m_pointDescComponent.ShowReturnBgImage(p1: false);
 		}
 		if (m_stateController != null && m_stateController.GetUIStateDescByName("Close") != null)
 		{
-			m_stateController.SetToUIStateExtra("Close", _1: false, _1: true, OnCloseStateFinished);
+			m_stateController.SetToUIStateExtra("Close", p2: false, p3: true, OnCloseStateFinished);
 		}
 		else
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void UpdateActionButton(ConfigDataUnrealSeaLevelInfo _1)
+	private void UpdateActionButton(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		bool flag = m_nodeData != null && m_nodeData.IsBattle && _1 != null;
+		bool flag = m_nodeData != null && m_nodeData.IsBattle && p1 != null;
 		if (m_actionButton != null)
 		{
 			m_actionButton.gameObject.SetActiveSafely(flag);
 		}
 		if (m_actionCostText != null)
 		{
-			m_actionCostText.text = (flag ? GetEnergyText(_1) : string.Empty);
+			m_actionCostText.text = (flag ? GetEnergyText(p1) : string.Empty);
 		}
 	}
 
-	private void OnCloseStateFinished(bool _1)
+	private void OnCloseStateFinished(bool p1)
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	private void InitRewardItems()
@@ -207,24 +207,24 @@ public class TaiWuBattleChapterItemInfoUIController : UIControllerBase
 		AddRewardItem(m_rewardItem3, m_rewardItemDummy3);
 	}
 
-	private void AddRewardItem(CommonUIStateController _1, GameObject _1)
+	private void AddRewardItem(CommonUIStateController p1, GameObject p2)
 	{
-		if (!(_1 == null) && !(_1 == null))
+		if (!(p1 == null) && !(p2 == null))
 		{
-			m_rewardItems.Add(new RewardItemRuntimeData(_1, _1));
+			m_rewardItems.Add(new RewardItemRuntimeData(p1, p2));
 		}
 	}
 
-	private void UpdateLevelDetail(int _1)
+	private void UpdateLevelDetail(int p1)
 	{
-		m_currentLevelId = _1;
-		ConfigDataUnrealSeaLevelInfo levelInfo = GetLevelInfo(_1);
+		m_currentLevelId = p1;
+		ConfigDataUnrealSeaLevelInfo levelInfo = GetLevelInfo(p1);
 		UpdateTopGroup(levelInfo);
 		UpdateRewardItems(levelInfo);
 		UpdateActionButton(levelInfo);
 	}
 
-	private void UpdateTopGroup(ConfigDataUnrealSeaLevelInfo _1)
+	private void UpdateTopGroup(ConfigDataUnrealSeaLevelInfo p1)
 	{
 		bool flag = m_nodeData != null && m_nodeData.IsBattle && m_nodeData.LevelIdList.Count > 1 && m_nodeData.IsCompleteFirstLevel();
 		if (m_topGroupRoot != null)
@@ -233,105 +233,105 @@ public class TaiWuBattleChapterItemInfoUIController : UIControllerBase
 		}
 		if (!flag)
 		{
-			UpdateLevelText(_1, _1: false);
+			UpdateLevelText(p1, p2: false);
 			return;
 		}
 		int levelIdByShowType = GetLevelIdByShowType(UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario);
 		int levelIdByShowType2 = GetLevelIdByShowType(UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Hard);
 		int levelIdByShowType3 = GetLevelIdByShowType(UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Difficult);
-		bool flag2 = _1 != null && _1.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario;
-		bool flag3 = _1 != null && _1.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Hard;
-		bool flag4 = _1 != null && _1.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Difficult;
+		bool p2 = p1 != null && p1.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario;
+		bool p3 = p1 != null && p1.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Hard;
+		bool p4 = p1 != null && p1.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Difficult;
 		m_normalButton.SetActiveSafely(levelIdByShowType > 0);
 		m_challengeButton.SetActiveSafely(levelIdByShowType2 > 0);
 		m_difficultButton.SetActiveSafely(levelIdByShowType3 > 0);
 		if (levelIdByShowType > 0)
 		{
-			SetButtonSelectState(m_normalButton, flag2);
+			SetButtonSelectState(m_normalButton, p2);
 		}
 		if (levelIdByShowType2 > 0)
 		{
-			SetButtonSelectState(m_challengeButton, flag3);
+			SetButtonSelectState(m_challengeButton, p3);
 		}
 		if (levelIdByShowType3 > 0)
 		{
-			SetButtonSelectState(m_difficultButton, flag4);
+			SetButtonSelectState(m_difficultButton, p4);
 		}
-		UpdateLevelText(_1, _1 != null && _1.ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario);
+		UpdateLevelText(p1, p1 != null && p1.ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario);
 	}
 
-	private void UpdateLevelText(ConfigDataUnrealSeaLevelInfo _1, bool _1)
+	private void UpdateLevelText(ConfigDataUnrealSeaLevelInfo p1, bool p2)
 	{
 		if (!(m_levelValueText == null))
 		{
-			m_levelValueText.gameObject.SetActiveSafely(_1);
-			if (!_1)
+			m_levelValueText.gameObject.SetActiveSafely(p2);
+			if (!p2)
 			{
 				m_levelValueText.text = string.Empty;
 				return;
 			}
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ((_1 != null) ? ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.BattleSceneId) : null);
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ((p1 != null) ? ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.BattleSceneId) : null);
 			m_levelValueText.text = ((configDataBattleSceneInfo != null) ? configDataBattleSceneInfo.DefaultNpcLevel.ToString() : string.Empty);
 		}
 	}
 
-	private void UpdateRewardItems(ConfigDataUnrealSeaLevelInfo _1)
+	private void UpdateRewardItems(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		List<BagItem> _2 = null;
-		if (_1 != null && _1.FirstRewardDropId > 0)
+		List<BagItem> p2 = null;
+		if (p1 != null && p1.FirstRewardDropId > 0)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(_1.FirstRewardDropId, out _2);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(p1.FirstRewardDropId, out p2);
 		}
-		bool flag = IsLevelComplete(_1);
-		int num = _2?.Count ?? 0;
+		bool p3 = IsLevelComplete(p1);
+		int num = p2?.Count ?? 0;
 		for (int i = 0; i < m_rewardItems.Count; i++)
 		{
-			bool flag2 = i < num;
-			UpdateRewardItem(m_rewardItems.get_Item(i), flag2 ? _2.get_Item(i) : null, flag2, flag);
+			bool flag = i < num;
+			UpdateRewardItem(m_rewardItems.get_Item(i), flag ? p2.get_Item(i) : null, flag, p3);
 		}
 	}
 
-	private void UpdateRewardItem(RewardItemRuntimeData _1, BagItem _1, bool _1, bool _1)
+	private void UpdateRewardItem(RewardItemRuntimeData p1, BagItem p2, bool p3, bool p4)
 	{
-		if (_1 == null || _1.StateController == null)
+		if (p1 == null || p1.StateController == null)
 		{
 			return;
 		}
-		if (!_1)
+		if (!p3)
 		{
-			TaiWuUnrealSeaUIUtility.SetState(_1.StateController, "Empty");
-			if (_1.ItemIconController != null)
+			TaiWuUnrealSeaUIUtility.SetState(p1.StateController, "Empty");
+			if (p1.ItemIconController != null)
 			{
-				_1.ItemIconController.gameObject.SetActiveSafely(_1: false);
+				p1.ItemIconController.gameObject.SetActiveSafely(p2: false);
 			}
 			return;
 		}
-		if (_1.ItemIconController == null)
+		if (p1.ItemIconController == null)
 		{
-			_1.ItemIconController = CommonItemIconUIController.CreateItemIcon(_1.ItemDummy.transform, _1, true, true);
+			p1.ItemIconController = CommonItemIconUIController.CreateItemIcon(p1.ItemDummy.transform, p2, p3: true, p4: true);
 		}
 		else
 		{
-			_1.ItemIconController.gameObject.SetActiveSafely(_1: true);
-			_1.ItemIconController.SetItemInfo(_1);
+			p1.ItemIconController.gameObject.SetActiveSafely(p2: true);
+			p1.ItemIconController.SetItemInfo(p2);
 		}
-		TaiWuUnrealSeaUIUtility.SetState(_1.StateController, _1 ? "Got" : "Normal");
+		TaiWuUnrealSeaUIUtility.SetState(p1.StateController, p4 ? "Got" : "Normal");
 	}
 
-	private static string GetEnergyText(ConfigDataUnrealSeaLevelInfo _1)
+	private static string GetEnergyText(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		if (!IsLevelComplete(_1))
+		if (!IsLevelComplete(p1))
 		{
-			return _1.FirstEnergySuccess.ToString();
+			return p1.FirstEnergySuccess.ToString();
 		}
 		return "0";
 	}
 
-	private void OnActionButtonClick(UIControllerBase _1)
+	private void OnActionButtonClick(UIControllerBase p1)
 	{
 		if (m_nodeData != null && m_nodeData.IsBattle && m_currentLevelId > 0)
 		{
@@ -339,17 +339,17 @@ public class TaiWuBattleChapterItemInfoUIController : UIControllerBase
 		}
 	}
 
-	private void OnNormalButtonClick(UIControllerBase _1)
+	private void OnNormalButtonClick(UIControllerBase p1)
 	{
 		SelectLevelByShowType(UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario);
 	}
 
-	private void OnChallengeButtonClick(UIControllerBase _1)
+	private void OnChallengeButtonClick(UIControllerBase p1)
 	{
 		SelectLevelByShowType(UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Hard);
 	}
 
-	private void OnDifficultButtonClick(UIControllerBase _1)
+	private void OnDifficultButtonClick(UIControllerBase p1)
 	{
 		SelectLevelByShowType(UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Difficult);
 	}
@@ -359,16 +359,16 @@ public class TaiWuBattleChapterItemInfoUIController : UIControllerBase
 		EventOnCloseClick?.Invoke();
 	}
 
-	private void SelectLevelByShowType(UnrealSeaLevelInfotShowType _1)
+	private void SelectLevelByShowType(UnrealSeaLevelInfotShowType p1)
 	{
-		int levelIdByShowType = GetLevelIdByShowType(_1);
+		int levelIdByShowType = GetLevelIdByShowType(p1);
 		if (levelIdByShowType > 0)
 		{
 			UpdateLevelDetail(levelIdByShowType);
 		}
 	}
 
-	private int GetLevelIdByShowType(UnrealSeaLevelInfotShowType _1)
+	private int GetLevelIdByShowType(UnrealSeaLevelInfotShowType p1)
 	{
 		if (m_nodeData == null)
 		{
@@ -378,7 +378,7 @@ public class TaiWuBattleChapterItemInfoUIController : UIControllerBase
 		for (int i = 0; i < levelIdList.Count; i++)
 		{
 			ConfigDataUnrealSeaLevelInfo levelInfo = GetLevelInfo(levelIdList.get_Item(i));
-			if (levelInfo != null && levelInfo.ShowType == _1)
+			if (levelInfo != null && levelInfo.ShowType == p1)
 			{
 				return levelInfo.ID;
 			}
@@ -386,29 +386,29 @@ public class TaiWuBattleChapterItemInfoUIController : UIControllerBase
 		return 0;
 	}
 
-	private static ConfigDataUnrealSeaLevelInfo GetLevelInfo(int _1)
+	private static ConfigDataUnrealSeaLevelInfo GetLevelInfo(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return null;
 		}
-		return ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
+		return ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p1);
 	}
 
-	private static bool IsLevelComplete(ConfigDataUnrealSeaLevelInfo _1)
+	private static bool IsLevelComplete(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		if (_1 != null && GameStaticVar.gamePlayer != null)
+		if (p1 != null && GameStaticVar.gamePlayer != null)
 		{
-			return GameStaticVar.gamePlayer._0024ozD(_1.ID);
+			return GameStaticVar.gamePlayer._0024qae(p1.ID);
 		}
 		return false;
 	}
 
-	private static void SetButtonSelectState(ButtonEx _1, bool _1)
+	private static void SetButtonSelectState(ButtonEx p1, bool p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			TaiWuUnrealSeaUIUtility.SetState(_1.GetComponent<CommonUIStateController>(), _1 ? "Select" : "Unselect");
+			TaiWuUnrealSeaUIUtility.SetState(p1.GetComponent<CommonUIStateController>(), p2 ? "Select" : "Unselect");
 		}
 	}
 }

@@ -59,51 +59,51 @@ public class GDTribulationBossChallengeMainUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, List<int> _1)
+	public void UpdatePanel(int p1, List<int> p2)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024zXd(p1);
 		foreach (GDTribulationBossChallengeMainLevelItemUIController value in m_levelItemDic.Values)
 		{
-			value.SetActiveSafely(_1: false);
+			value.SetActiveSafely(p2: false);
 		}
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			ConfigDataGDTribulationBossBattleInfo configDataGDTribulationBossBattleInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationBossBattleInfo(item);
 			if (configDataGDTribulationBossBattleInfo != null && m_levelItemDic.ContainsKey(configDataGDTribulationBossBattleInfo.DummyName))
 			{
-				m_levelItemDic.get_Item(configDataGDTribulationBossBattleInfo.DummyName).UpdateItem(_1, item);
+				m_levelItemDic.get_Item(configDataGDTribulationBossBattleInfo.DummyName).UpdateItem(p1, item);
 			}
 		}
 		m_scoreText.SetTextSafely(gDTribulationEntryInfo.BossBattleTotalScoreMax);
-		m_rewardButton2.SetActiveSafely(_1: true);
+		m_rewardButton2.SetActiveSafely(p2: true);
 	}
 
-	public void ResetRankInfo(int _1)
+	public void ResetRankInfo(int p1)
 	{
-		if (!ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1).IsResident)
+		if (!ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1).IsResident)
 		{
-			m_rankButton.SetActiveSafely(_1: true);
-			m_rankPercentText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotInRank));
+			m_rankButton.SetActiveSafely(p2: true);
+			m_rankPercentText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_NotInRank));
 		}
 		else
 		{
-			m_rankButton.SetActiveSafely(_1: false);
+			m_rankButton.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void UpdateRankInfo(int _1)
+	public void UpdateRankInfo(int p1)
 	{
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_GDTribulationLS, _1);
-		rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+		string p2 = RankingListHelper._0024Elb(RankingListType.RankingListType_GDTribulationLS, p1);
+		rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p2);
 		if (rankingListInfo == null || rankingListInfo.CurrRank == int.MaxValue || rankingListInfo.RankCount == 0)
 		{
-			m_rankPercentText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotInRank));
+			m_rankPercentText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_NotInRank));
 			return;
 		}
 		if (rankingListInfo.CurrRank <= 100)
@@ -116,14 +116,14 @@ public class GDTribulationBossChallengeMainUIController : UIControllerBase
 		{
 			num++;
 		}
-		m_rankPercentText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GDTribulationBossChallengeRankPercentTip), num));
+		m_rankPercentText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GDTribulationBossChallengeRankPercentTip), num));
 	}
 
-	private void OnLevelItemClick(int _1)
+	private void OnLevelItemClick(int p1)
 	{
 		if (EventOnLeveItemClick != null)
 		{
-			EventOnLeveItemClick(_1);
+			EventOnLeveItemClick(p1);
 		}
 	}
 }

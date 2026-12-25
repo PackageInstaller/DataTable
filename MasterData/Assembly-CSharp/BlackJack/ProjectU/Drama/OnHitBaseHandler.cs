@@ -32,62 +32,62 @@ public abstract class OnHitBaseHandler
 
 	protected virtual string DramaTag => "";
 
-	public OnHitBaseHandler(DramaBase _1)
+	public OnHitBaseHandler(DramaBase p1)
 	{
-		m_dramaBase = _1;
+		m_dramaBase = p1;
 	}
 
 	public virtual void OnStart()
 	{
 	}
 
-	protected void InitDramaMorph(DramaTimeline _1, SceneActorBase _1, string _1)
+	protected void InitDramaMorph(DramaTimeline p1, SceneActorBase p2, string p3)
 	{
-		foreach (DramaPlayMorphAnimation item in _1.FindDramas<DramaPlayMorphAnimation>())
+		foreach (DramaPlayMorphAnimation item in p1.FindDramas<DramaPlayMorphAnimation>())
 		{
-			if (item.Tag == _1)
+			if (item.Tag == p3)
 			{
-				item.SetActor(_1);
-				item.Set("mute", _1: false);
+				item.SetActor(p2);
+				item.Set("mute", p2: false);
 			}
 			else
 			{
-				item.Set("mute", _1: true);
+				item.Set("mute", p2: true);
 			}
 			item.ParseData();
 		}
 	}
 
-	protected void MuteUnrelatedDrama(DramaTimeline _1)
+	protected void MuteUnrelatedDrama(DramaTimeline p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (DramaBase item in _1.FindAllDramas())
+		foreach (DramaBase item in p1.FindAllDramas())
 		{
 			if (!string.IsNullOrEmpty(item.Tag) && !item.Tag.StartsWith(DramaTag))
 			{
-				item.Set("mute", _1: true);
+				item.Set("mute", p2: true);
 				item.ParseData();
 			}
 		}
 	}
 
-	protected int GetRandonIndex(int _1)
+	protected int GetRandonIndex(int p1)
 	{
-		if (_1 <= 1)
+		if (p1 <= 1)
 		{
 			return 0;
 		}
 		int num;
 		if (m_lastRandonIndex < 0)
 		{
-			num = Random.Range(0, _1);
+			num = Random.Range(0, p1);
 		}
 		else
 		{
-			num = Random.Range(0, _1 - 1);
+			num = Random.Range(0, p1 - 1);
 			if (num >= m_lastRandonIndex)
 			{
 				num++;
@@ -101,32 +101,32 @@ public abstract class OnHitBaseHandler
 	{
 	}
 
-	protected void HandleBloodChange(BloodChangeWrap _1)
+	protected void HandleBloodChange(BloodChangeWrap p1)
 	{
-		BattleActorInfoManager.Instance.UpdateActorHp(_1.ActorId, _1.BloodChange, _1.ShieldChange);
-		if (_1.IsScenePerformance)
+		BattleActorInfoManager.Instance.UpdateActorHp(p1.ActorId, p1.BloodChange, p1.ShieldChange);
+		if (p1.IsScenePerformance)
 		{
-			ActorDamageParam actorDamageParam = new ActorDamageParam
+			ActorDamageParam p2 = new ActorDamageParam
 			{
-				m_actorId = _1.ActorId,
-				m_value = _1.ShowBloodChange + _1.ShowShieldChange,
-				m_isDamage = _1.IsDamage,
-				m_restraint = _1.Restraint,
-				m_isCritical = _1.IsCritical,
+				m_actorId = p1.ActorId,
+				m_value = p1.ShowBloodChange + p1.ShowShieldChange,
+				m_isDamage = p1.IsDamage,
+				m_restraint = p1.Restraint,
+				m_isCritical = p1.IsCritical,
 				m_disableDamageNum = disableDamage,
-				m_isDodge = _1.IsDodge,
-				m_shieldRestore = _1.ShieldRestoreFlag,
-				m_grid = _1.TargetGrid
+				m_isDodge = p1.IsDodge,
+				m_shieldRestore = p1.ShieldRestoreFlag,
+				m_grid = p1.TargetGrid
 			};
-			Singleton<EventManager>.Instance._0024VNb(EventID.SceneBloodValueChange, actorDamageParam);
+			Singleton<EventManager>.Instance._0024BOb(EventID.SceneBloodValueChange, p2);
 		}
 		else if (BattleStaticVar.isInMainBattleState)
 		{
-			if (_1.BloodChange != 0 || _1.ShieldChange != 0)
+			if (p1.BloodChange != 0 || p1.ShieldChange != 0)
 			{
-				Singleton<EventManager>.Instance._0024VNb(EventID.UpdateSceneActorBloodValue, _1.ActorId);
+				Singleton<EventManager>.Instance._0024BOb(EventID.UpdateSceneActorBloodValue, p1.ActorId);
 			}
-			Singleton<EventManager>.Instance._0024wNb(EventID.CombatMultipleBloodChange, _1, disableDamage);
+			Singleton<EventManager>.Instance._0024cOb(EventID.CombatMultipleBloodChange, p1, disableDamage);
 		}
 	}
 }

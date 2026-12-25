@@ -20,17 +20,17 @@ public class SoulAbyssNewHardBuffItemUIController : UIControllerBase
 
 	private event Action<int, GameObject> EventOnButtonClick;
 
-	public void Init(Action<int, GameObject> _1)
+	public void Init(Action<int, GameObject> p1)
 	{
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
 		EventOnButtonClick = null;
-		EventOnButtonClick = _1;
+		EventOnButtonClick = p1;
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_assistId = _1;
+		m_assistId = p1;
 		ConfigDataAbysslChallengeAchieveAssistInfo configDataAbysslChallengeAchieveAssistInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeAchieveAssistInfo(m_assistId);
 		if (configDataAbysslChallengeAchieveAssistInfo != null)
 		{

@@ -11,10 +11,10 @@ public class AppointSetUseDailyRewardTimesNetTask : NetWorkTaskBase
 
 	private bool m_canUse;
 
-	public AppointSetUseDailyRewardTimesNetTask(GameFunctionType _1, bool _1)
+	public AppointSetUseDailyRewardTimesNetTask(GameFunctionType p1, bool p2)
 	{
-		m_functionType = _1;
-		m_canUse = _1;
+		m_functionType = p1;
+		m_canUse = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -42,9 +42,9 @@ public class AppointSetUseDailyRewardTimesNetTask : NetWorkTaskBase
 		return GameStaticVar.playerContext.SendAppointSetUseDailyRewardTimesReq(m_functionType, m_canUse);
 	}
 
-	protected void OnAppointSetUseDailyRewardTimesAck(int _1, GameFunctionType _1, bool _1)
+	protected void OnAppointSetUseDailyRewardTimesAck(int p1, GameFunctionType p2, bool p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

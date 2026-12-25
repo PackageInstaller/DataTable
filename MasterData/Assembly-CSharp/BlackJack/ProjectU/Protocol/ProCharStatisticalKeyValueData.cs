@@ -54,12 +54,12 @@ public sealed class ProCharStatisticalKeyValueData : IMessage<ProCharStatistical
 	}
 
 	[DebuggerNonUserCode]
-	public ProCharStatisticalKeyValueData(ProCharStatisticalKeyValueData _1)
+	public ProCharStatisticalKeyValueData(ProCharStatisticalKeyValueData p1)
 		: this()
 	{
-		CharId_ = _1.CharId_;
-		KeyData_ = _1.KeyData_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharId_ = p1.CharId_;
+		KeyData_ = p1.KeyData_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProCharStatisticalKeyValueData : IMessage<ProCharStatistical
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCharStatisticalKeyValueData);
+		return Equals(p1 as ProCharStatisticalKeyValueData);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCharStatisticalKeyValueData _1)
+	public bool Equals(ProCharStatisticalKeyValueData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (!KeyData_.Equals(_1.KeyData_))
+		if (!KeyData_.Equals(p1.KeyData_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProCharStatisticalKeyValueData : IMessage<ProCharStatistical
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharId);
 		}
-		KeyData_.WriteTo(_1, _repeated_KeyData_codec);
+		KeyData_.WriteTo(p1, _repeated_KeyData_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProCharStatisticalKeyValueData : IMessage<ProCharStatistical
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCharStatisticalKeyValueData _1)
+	public void MergeFrom(ProCharStatisticalKeyValueData p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			KeyData_.Add(_1.KeyData_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			KeyData_.Add(p1.KeyData_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 18u:
-				KeyData_.AddEntriesFrom(_1, _repeated_KeyData_codec);
+				KeyData_.AddEntriesFrom(p1, _repeated_KeyData_codec);
 				break;
 			}
 		}

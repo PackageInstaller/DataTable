@@ -87,16 +87,16 @@ public abstract class ProcessClip : ClassPoolObj
 		}
 	}
 
-	public void DelayEnd(float _1, bool _1 = true)
+	public void DelayEnd(float p1, bool p2 = true)
 	{
-		if (_1 > float.Epsilon || !_1)
+		if (p1 > float.Epsilon || !p2)
 		{
 			if (m_timer == null)
 			{
 				m_timer = Singleton<ClassPoolManager>.Instance.Fetch<Timer>();
 				m_timer.actionTimeUp = OnTimeUp;
 			}
-			m_timer.Start(_1);
+			m_timer.Start(p1);
 		}
 		else
 		{
@@ -104,11 +104,11 @@ public abstract class ProcessClip : ClassPoolObj
 		}
 	}
 
-	public void StopDelayEnd(bool _1)
+	public void StopDelayEnd(bool p1)
 	{
 		if (m_timer != null)
 		{
-			if (_1)
+			if (p1)
 			{
 				m_timer.Finish();
 			}
@@ -125,13 +125,13 @@ public abstract class ProcessClip : ClassPoolObj
 		OnSkipClip();
 	}
 
-	public void Update(float _1)
+	public void Update(float p1)
 	{
 		if (m_timer != null)
 		{
-			m_timer.Tick(_1);
+			m_timer.Tick(p1);
 		}
-		OnUpdate(_1);
+		OnUpdate(p1);
 	}
 
 	protected virtual void OnUninit()
@@ -150,7 +150,7 @@ public abstract class ProcessClip : ClassPoolObj
 	{
 	}
 
-	protected virtual void OnUpdate(float _1)
+	protected virtual void OnUpdate(float p1)
 	{
 	}
 

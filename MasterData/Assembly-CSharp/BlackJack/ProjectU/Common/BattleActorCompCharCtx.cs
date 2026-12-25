@@ -11,59 +11,59 @@ public class BattleActorCompCharCtx : BattleActorCompBase, IBattleActorCompCharC
 
 	protected int m_star;
 
-	private MoveType? _0024DK;
+	private MoveType? _0024eK;
 
 	protected IBattleActorCharCompOwner OwnerChar => (IBattleActorCharCompOwner)m_owner;
 
-	public BattleActorCompCharCtx(IBattleActorCharCompOwner _1, ConfigDataCharacterInfo _1)
-		: base(_1)
+	public BattleActorCompCharCtx(IBattleActorCharCompOwner p1, ConfigDataCharacterInfo p2)
+		: base(p1)
 	{
-		m_confInfo = _1;
+		m_confInfo = p2;
 	}
 
-	public MoveType _0024xOC()
+	public MoveType _0024VPC()
 	{
-		if (_0024DK.HasValue)
+		if (_0024eK.HasValue)
 		{
-			return _0024DK.Value;
+			return _0024eK.Value;
 		}
 		return m_confInfo.MoveType;
 	}
 
-	private void _0024XOC(MoveType? _1)
+	private void _0024wPC(MoveType? p1)
 	{
-		_0024DK = _1;
+		_0024eK = p1;
 	}
 
-	void IBattleActorCompCharCtx._0024apC(MoveType? _1)
+	void IBattleActorCompCharCtx._0024YPC(MoveType? p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $XOC
-		this._0024XOC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $wPC
+		this._0024wPC(p1);
 	}
 
-	public EthnicType _0024aw()
+	public EthnicType _0024Bw()
 	{
 		return m_confInfo.Ethnic;
 	}
 
-	public IEnumerable<CliqueType> _0024Aw()
+	public IEnumerable<CliqueType> _0024cw()
 	{
 		return m_confInfo.Clique;
 	}
 
-	public ActorGender _0024bw()
+	public ActorGender _0024Cw()
 	{
 		return m_confInfo.Gender;
 	}
 
-	public Rarity _0024Bw()
+	public Rarity _0024dw()
 	{
-		return OwnerChar._0024SGd()._0024EFC();
+		return OwnerChar._0024UHd()._0024aGC();
 	}
 
-	public bool _0024yOC()
+	public bool _0024WPC()
 	{
-		MoveType moveType = _0024xOC();
+		MoveType moveType = _0024VPC();
 		if (moveType != MoveType.MoveType_Fly)
 		{
 			return moveType == MoveType.MoveType_FlyJump;
@@ -71,9 +71,9 @@ public class BattleActorCompCharCtx : BattleActorCompBase, IBattleActorCompCharC
 		return true;
 	}
 
-	public bool _0024YOC()
+	public bool _0024xPC()
 	{
-		MoveType moveType = _0024xOC();
+		MoveType moveType = _0024VPC();
 		if (moveType != MoveType.MoveType_Walk && moveType != MoveType.MoveType_Jump)
 		{
 			return moveType == MoveType.MoveType_QingKuang;
@@ -81,12 +81,12 @@ public class BattleActorCompCharCtx : BattleActorCompBase, IBattleActorCompCharC
 		return true;
 	}
 
-	public bool _0024zOC()
+	public bool _0024XPC()
 	{
-		return _0024xOC() == MoveType.MoveType_QingKuang;
+		return _0024VPC() == MoveType.MoveType_QingKuang;
 	}
 
-	public virtual bool _0024ZOC()
+	public virtual bool _0024yPC()
 	{
 		return m_confInfo.IsGiantism;
 	}

@@ -39,13 +39,13 @@ public class FengShenLoopBattleFabaoSkillItemUIController : UIControllerBase
 		m_skillButton.AddClickListener(OnSkillButtonClick);
 	}
 
-	public void UpdateSkillItem(int _1, string _1)
+	public void UpdateSkillItem(int p1, string p2)
 	{
-		FaBaoId = _1;
-		ConfigDataSkillInfo skillInfoByFaBaoId = FengShenGameUtil.GetSkillInfoByFaBaoId(_1);
+		FaBaoId = p1;
+		ConfigDataSkillInfo skillInfoByFaBaoId = FengShenGameUtil.GetSkillInfoByFaBaoId(p1);
 		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(skillInfoByFaBaoId.ID);
 		m_iconImage.sprite = AssetUtility.GetAsset<Sprite>(configDataSkillInfo.Icon);
-		m_mainStateController.SetToUIStateExtra(_1);
+		m_mainStateController.SetToUIStateExtra(p2);
 	}
 
 	private void OnSkillButtonClick()

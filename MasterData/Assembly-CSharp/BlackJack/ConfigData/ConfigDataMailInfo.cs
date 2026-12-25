@@ -189,7 +189,7 @@ public sealed class ConfigDataMailInfo : IMessage<ConfigDataMailInfo>, IMessage,
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024Shb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string ContentStrKey
@@ -204,7 +204,7 @@ public sealed class ConfigDataMailInfo : IMessage<ConfigDataMailInfo>, IMessage,
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024Shb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMailInfo()
@@ -212,21 +212,21 @@ public sealed class ConfigDataMailInfo : IMessage<ConfigDataMailInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMailInfo(ConfigDataMailInfo _1)
+	public ConfigDataMailInfo(ConfigDataMailInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		MailType_ = _1.MailType_;
-		Attachments_ = _1.Attachments_.Clone();
-		ExpiredTime_ = _1.ExpiredTime_;
-		ReadExpiredTime_ = _1.ReadExpiredTime_;
-		GotDeleted_ = _1.GotDeleted_;
-		FuncType_ = _1.FuncType_;
-		JumpFuncType_ = _1.JumpFuncType_;
-		TitleStrKey_ = _1.TitleStrKey_;
-		ContentStrKey_ = _1.ContentStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		MailType_ = p1.MailType_;
+		Attachments_ = p1.Attachments_.Clone();
+		ExpiredTime_ = p1.ExpiredTime_;
+		ReadExpiredTime_ = p1.ReadExpiredTime_;
+		GotDeleted_ = p1.GotDeleted_;
+		FuncType_ = p1.FuncType_;
+		JumpFuncType_ = p1.JumpFuncType_;
+		TitleStrKey_ = p1.TitleStrKey_;
+		ContentStrKey_ = p1.ContentStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -236,67 +236,67 @@ public sealed class ConfigDataMailInfo : IMessage<ConfigDataMailInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMailInfo);
+		return Equals(p1 as ConfigDataMailInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMailInfo _1)
+	public bool Equals(ConfigDataMailInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (MailType != _1.MailType)
+		if (MailType != p1.MailType)
 		{
 			return false;
 		}
-		if (!Attachments_.Equals(_1.Attachments_))
+		if (!Attachments_.Equals(p1.Attachments_))
 		{
 			return false;
 		}
-		if (ExpiredTime != _1.ExpiredTime)
+		if (ExpiredTime != p1.ExpiredTime)
 		{
 			return false;
 		}
-		if (ReadExpiredTime != _1.ReadExpiredTime)
+		if (ReadExpiredTime != p1.ReadExpiredTime)
 		{
 			return false;
 		}
-		if (GotDeleted != _1.GotDeleted)
+		if (GotDeleted != p1.GotDeleted)
 		{
 			return false;
 		}
-		if (FuncType != _1.FuncType)
+		if (FuncType != p1.FuncType)
 		{
 			return false;
 		}
-		if (JumpFuncType != _1.JumpFuncType)
+		if (JumpFuncType != p1.JumpFuncType)
 		{
 			return false;
 		}
-		if (TitleStrKey != _1.TitleStrKey)
+		if (TitleStrKey != p1.TitleStrKey)
 		{
 			return false;
 		}
-		if (ContentStrKey != _1.ContentStrKey)
+		if (ContentStrKey != p1.ContentStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -358,62 +358,62 @@ public sealed class ConfigDataMailInfo : IMessage<ConfigDataMailInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (MailType != MailType.MailType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)MailType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)MailType);
 		}
-		Attachments_.WriteTo(_1, _repeated_Attachments_codec);
+		Attachments_.WriteTo(p1, _repeated_Attachments_codec);
 		if (ExpiredTime != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteUInt32(ExpiredTime);
+			p1.WriteRawTag(48);
+			p1.WriteUInt32(ExpiredTime);
 		}
 		if (ReadExpiredTime != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteUInt32(ReadExpiredTime);
+			p1.WriteRawTag(56);
+			p1.WriteUInt32(ReadExpiredTime);
 		}
 		if (GotDeleted)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(GotDeleted);
+			p1.WriteRawTag(64);
+			p1.WriteBool(GotDeleted);
 		}
 		if (FuncType != GameFunctionType.GameFunctionType_None)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteEnum((int)FuncType);
+			p1.WriteRawTag(72);
+			p1.WriteEnum((int)FuncType);
 		}
 		if (JumpFuncType != GameFunctionType.GameFunctionType_None)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteEnum((int)JumpFuncType);
+			p1.WriteRawTag(80);
+			p1.WriteEnum((int)JumpFuncType);
 		}
 		if (TitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(TitleStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(TitleStrKey);
 		}
 		if (ContentStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(ContentStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(ContentStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -470,28 +470,28 @@ public sealed class ConfigDataMailInfo : IMessage<ConfigDataMailInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMailInfo _1)
+	public void MergeFrom(ConfigDataMailInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.MailType != MailType.MailType_Unknow)
+		if (p1.MailType != MailType.MailType_Unknow)
 		{
-			MailType = _1.MailType;
+			MailType = p1.MailType;
 		}
 		if (Attachments_ == CommonFields.DefaultItemInfos)
 		{
 			Attachments_ = CommonFields.TempItemInfos;
-			Attachments_.Add(_1.Attachments_);
+			Attachments_.Add(p1.Attachments_);
 			if (Attachments_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -503,64 +503,64 @@ public sealed class ConfigDataMailInfo : IMessage<ConfigDataMailInfo>, IMessage,
 		}
 		else
 		{
-			Attachments_.Add(_1.Attachments_);
+			Attachments_.Add(p1.Attachments_);
 		}
-		if (_1.ExpiredTime != 0)
+		if (p1.ExpiredTime != 0)
 		{
-			ExpiredTime = _1.ExpiredTime;
+			ExpiredTime = p1.ExpiredTime;
 		}
-		if (_1.ReadExpiredTime != 0)
+		if (p1.ReadExpiredTime != 0)
 		{
-			ReadExpiredTime = _1.ReadExpiredTime;
+			ReadExpiredTime = p1.ReadExpiredTime;
 		}
-		if (_1.GotDeleted)
+		if (p1.GotDeleted)
 		{
-			GotDeleted = _1.GotDeleted;
+			GotDeleted = p1.GotDeleted;
 		}
-		if (_1.FuncType != GameFunctionType.GameFunctionType_None)
+		if (p1.FuncType != GameFunctionType.GameFunctionType_None)
 		{
-			FuncType = _1.FuncType;
+			FuncType = p1.FuncType;
 		}
-		if (_1.JumpFuncType != GameFunctionType.GameFunctionType_None)
+		if (p1.JumpFuncType != GameFunctionType.GameFunctionType_None)
 		{
-			JumpFuncType = _1.JumpFuncType;
+			JumpFuncType = p1.JumpFuncType;
 		}
-		if (_1.TitleStrKey.Length != 0)
+		if (p1.TitleStrKey.Length != 0)
 		{
-			TitleStrKey = _1.TitleStrKey;
+			TitleStrKey = p1.TitleStrKey;
 		}
-		if (_1.ContentStrKey.Length != 0)
+		if (p1.ContentStrKey.Length != 0)
 		{
-			ContentStrKey = _1.ContentStrKey;
+			ContentStrKey = p1.ContentStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				MailType_ = (MailType)_1.ReadEnum();
+				MailType_ = (MailType)p1.ReadEnum();
 				break;
 			case 42u:
 				if (Attachments_ == CommonFields.DefaultItemInfos)
 				{
 					Attachments_ = CommonFields.TempItemInfos;
-					Attachments_.AddEntriesFrom(_1, _repeated_Attachments_codec);
+					Attachments_.AddEntriesFrom(p1, _repeated_Attachments_codec);
 					if (Attachments_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -572,29 +572,29 @@ public sealed class ConfigDataMailInfo : IMessage<ConfigDataMailInfo>, IMessage,
 				}
 				else
 				{
-					Attachments_.AddEntriesFrom(_1, _repeated_Attachments_codec);
+					Attachments_.AddEntriesFrom(p1, _repeated_Attachments_codec);
 				}
 				break;
 			case 48u:
-				ExpiredTime = _1.ReadUInt32();
+				ExpiredTime = p1.ReadUInt32();
 				break;
 			case 56u:
-				ReadExpiredTime = _1.ReadUInt32();
+				ReadExpiredTime = p1.ReadUInt32();
 				break;
 			case 64u:
-				GotDeleted = _1.ReadBool();
+				GotDeleted = p1.ReadBool();
 				break;
 			case 72u:
-				FuncType_ = (GameFunctionType)_1.ReadEnum();
+				FuncType_ = (GameFunctionType)p1.ReadEnum();
 				break;
 			case 80u:
-				JumpFuncType_ = (GameFunctionType)_1.ReadEnum();
+				JumpFuncType_ = (GameFunctionType)p1.ReadEnum();
 				break;
 			case 90u:
-				TitleStrKey = string.Intern(_1.ReadString());
+				TitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				ContentStrKey = string.Intern(_1.ReadString());
+				ContentStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -5,8 +5,8 @@ namespace BlackJack.ProjectU.LibClient;
 
 public class ClientFactory
 {
-	public static IClient CreateClient(IClientEventHandler _1, Func<Stream, Type, int, object> _1 = null)
+	public static IClient CreateClient(IClientEventHandler p1, Func<Stream, Type, int, object> p2 = null)
 	{
-		return new Client(_1, _1);
+		return new Client(p1, p2);
 	}
 }

@@ -27,46 +27,46 @@ public class LTBFPanelRecActivityUIController : LTBFPanelBaseUIController
 	{
 		base.OnBindFiledsCompleted();
 		m_activityRecItems.Setup(m_activityRecItemProto, m_recItemsRoot);
-		m_activityRecItemProto.SetActiveSafely(_1: false);
+		m_activityRecItemProto.SetActiveSafely(p2: false);
 	}
 
-	public void InitRecInfo(int[] _1, RecActivityPreviewUIController _1)
+	public void InitRecInfo(int[] p1, RecActivityPreviewUIController p2)
 	{
-		m_recItemInfoIds = _1;
-		m_previewUICtrl = _1;
+		m_recItemInfoIds = p1;
+		m_previewUICtrl = p2;
 	}
 
-	public override void UpdatePanel(ConfigDataBackFlowActivity _1, bool _1)
+	public override void UpdatePanel(ConfigDataBackFlowActivity p1, bool p2)
 	{
 		if (m_previewUICtrl == null)
 		{
 			Debug.LogError("m_previewUICtrl is null！");
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		float verticalNormalizedPosition = m_recScrollRect.verticalNormalizedPosition;
 		m_activityRecItems.Deactive();
 		int[] recItemInfoIds = m_recItemInfoIds;
-		foreach (int num in recItemInfoIds)
+		foreach (int p3 in recItemInfoIds)
 		{
 			RecActivityItemUIController recActivityItemUIController = m_activityRecItems.Allocate();
-			recActivityItemUIController.SetPreviewClickReward(_1, num);
+			recActivityItemUIController.SetPreviewClickReward(p1, p3);
 			recActivityItemUIController.ActionOnRecActivityPreview = OnRecActivityPreview;
 			recActivityItemUIController.ActionOnRecActivityPreviewReward = OnRecActivityPreview;
 		}
-		if (_1)
+		if (p2)
 		{
 			m_previewUICtrl.HidePreview();
 		}
 		else if (m_previewUICtrl.isActiveAndEnabled)
 		{
-			m_previewUICtrl.ShowPreview(_1, m_previewUICtrl.RecPreviewInfoId);
+			m_previewUICtrl.ShowPreview(p1, m_previewUICtrl.RecPreviewInfoId);
 		}
-		m_recScrollRect.verticalNormalizedPosition = (_1 ? 1f : verticalNormalizedPosition);
+		m_recScrollRect.verticalNormalizedPosition = (p2 ? 1f : verticalNormalizedPosition);
 	}
 
-	private void OnRecActivityPreview(ConfigDataBackFlowActivity _1, int _1)
+	private void OnRecActivityPreview(ConfigDataBackFlowActivity p1, int p2)
 	{
-		m_previewUICtrl.ShowPreview(_1, _1);
+		m_previewUICtrl.ShowPreview(p1, p2);
 	}
 }

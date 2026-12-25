@@ -60,13 +60,13 @@ public sealed class HomeHeroGiftInternalUIController : UIControllerBase
 
 	public event Action<BagItem> EventOnAddGift;
 
-	public void ShowView(StaticActor _1, HomeTravelCharacterInfo _1, HomeGiftType _1 = HomeGiftType.HomeGiftType_None)
+	public void ShowView(StaticActor p1, HomeTravelCharacterInfo p2, HomeGiftType p3 = HomeGiftType.HomeGiftType_None)
 	{
-		Actor = _1;
-		HomeCharInfo = _1;
-		if (_1 != HomeGiftType.HomeGiftType_None)
+		Actor = p1;
+		HomeCharInfo = p2;
+		if (p3 != HomeGiftType.HomeGiftType_None)
 		{
-			m_giftType = _1;
+			m_giftType = p3;
 		}
 		UpdateTitle();
 		ShowList();
@@ -83,36 +83,36 @@ public sealed class HomeHeroGiftInternalUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_itemPool.Setup(m_item, m_content);
-		m_item.SetActiveSafely(_1: false);
+		m_item.SetActiveSafely(p2: false);
 		m_giftButton.onClick.AddListener(OnGiftCb);
 		m_button.onClick.AddListener(OnOneAddGift);
 		m_longCtrl = GameObjectUtility.AddControllerToGameObject<LevelLongPressUIController>(m_giftButton.gameObject);
 		m_longCtrl.EventOnLongPress += OnQuenchLongIngCb;
 		m_longCtrl.EventOnItemPointUp += OnQuenchUpCb;
 		m_longCtrl.Init();
-		m_toggle1.onValueChanged.AddListener((bool flag) =>
+		m_toggle1.onValueChanged.AddListener((bool p1) =>
 		{
-			OnGiftTypeChg(flag, HomeGiftType.HomeGiftType_GiftMackup);
+			OnGiftTypeChg(p1, HomeGiftType.HomeGiftType_GiftMackup);
 		});
-		m_toggle2.onValueChanged.AddListener((bool flag) =>
+		m_toggle2.onValueChanged.AddListener((bool p1) =>
 		{
-			OnGiftTypeChg(flag, HomeGiftType.HomeGiftType_FoodDrink);
+			OnGiftTypeChg(p1, HomeGiftType.HomeGiftType_FoodDrink);
 		});
-		m_toggle3.onValueChanged.AddListener((bool flag) =>
+		m_toggle3.onValueChanged.AddListener((bool p1) =>
 		{
-			OnGiftTypeChg(flag, HomeGiftType.HomeGiftType_Wenwan);
+			OnGiftTypeChg(p1, HomeGiftType.HomeGiftType_Wenwan);
 		});
-		m_toggle4.onValueChanged.AddListener((bool flag) =>
+		m_toggle4.onValueChanged.AddListener((bool p1) =>
 		{
-			OnGiftTypeChg(flag, HomeGiftType.HomeGiftType_Jewelry);
+			OnGiftTypeChg(p1, HomeGiftType.HomeGiftType_Jewelry);
 		});
 	}
 
 	public void ShowList()
 	{
 		List<BagItem> list = new List<BagItem>();
-		IEnumerable<BagItem> enumerable = GameStaticVar.gamePlayer._0024Rtd<BagItem>(ItemType.ItemType_HomeGift);
-		IEnumerable<BagItem> enumerable2 = GameStaticVar.gamePlayer._0024Rtd<BagItem>(ItemType.ItemType_HomeFood);
+		IEnumerable<BagItem> enumerable = GameStaticVar.gamePlayer._0024Tud<BagItem>(ItemType.ItemType_HomeGift);
+		IEnumerable<BagItem> enumerable2 = GameStaticVar.gamePlayer._0024Tud<BagItem>(ItemType.ItemType_HomeFood);
 		if (enumerable != null)
 		{
 			list.AddRange(enumerable);
@@ -130,46 +130,46 @@ public sealed class HomeHeroGiftInternalUIController : UIControllerBase
 				m_bagCache.Add(item);
 			}
 		}
-		m_giftDescScrollView.SetActiveSafely(_1: true);
+		m_giftDescScrollView.SetActiveSafely(p2: true);
 		m_itemPool.Deactive();
 		foreach (BagItem item2 in m_bagCache)
 		{
-			bool  = false;
-			HomeGiftInternalItemUIController homeGiftInternalItemUIController = m_itemPool.Allocate(out , m_content);
+			bool p = false;
+			HomeGiftInternalItemUIController homeGiftInternalItemUIController = m_itemPool.Allocate(out p, m_content);
 			homeGiftInternalItemUIController.ShowView(Actor, HomeCharInfo, item2);
-			if ()
+			if (p)
 			{
 				homeGiftInternalItemUIController.OnEventItemClick += CtrlOnOnEventItemClick;
 			}
 			if (m_curItemCtrl != null && m_curItemCtrl == homeGiftInternalItemUIController)
 			{
-				m_curItemCtrl.m_itemCtrl.ShowFrame(_1: true);
+				m_curItemCtrl.m_itemCtrl.ShowFrame(p1: true);
 			}
 		}
 		if (m_curItemCtrl != null && m_curItemCtrl.BagItem.m_count <= 0)
 		{
-			m_curItemCtrl.m_itemCtrl.ShowFrame(_1: false);
+			m_curItemCtrl.m_itemCtrl.ShowFrame(p1: false);
 			m_curItemCtrl = null;
 		}
-		int num = GameStaticVar.gamePlayer._0024pbe();
+		int num = GameStaticVar.gamePlayer._0024rce();
 		int num2 = num - HomeCharInfo.DailyReceivedGiftCount;
 		m_textNum.text = num2 + "/" + num;
 		UpdateGiftBtn();
 	}
 
-	private void CtrlOnOnEventItemClick(HomeGiftInternalItemUIController _1)
+	private void CtrlOnOnEventItemClick(HomeGiftInternalItemUIController p1)
 	{
 		if (m_curItemCtrl != null)
 		{
-			m_curItemCtrl.m_itemCtrl.ShowFrame(_1: false);
+			m_curItemCtrl.m_itemCtrl.ShowFrame(p1: false);
 		}
-		if (m_curItemCtrl == null || m_curItemCtrl != _1)
+		if (m_curItemCtrl == null || m_curItemCtrl != p1)
 		{
-			m_curItemCtrl = _1;
+			m_curItemCtrl = p1;
 		}
-		m_curItemCtrl.m_itemCtrl.ShowFrame(_1: true);
-		CommonUITask.Instance.ShowItemDescView(_1.BagItem.m_type, _1.BagItem.m_itemId, _1.gameObject, 1);
-		CommonUITask.Instance.ShowReturnBgImage(_1: true);
+		m_curItemCtrl.m_itemCtrl.ShowFrame(p1: true);
+		CommonUITask.Instance.ShowItemDescView(p1.BagItem.m_type, p1.BagItem.m_itemId, p1.gameObject, 1);
+		CommonUITask.Instance.ShowReturnBgImage(p1: true);
 		UpdateGiftBtn();
 	}
 
@@ -208,12 +208,12 @@ public sealed class HomeHeroGiftInternalUIController : UIControllerBase
 		AddGift();
 	}
 
-	private void OnQuenchLongIngCb(LevelLongPressUIController _1)
+	private void OnQuenchLongIngCb(LevelLongPressUIController p1)
 	{
 		AddGift();
 	}
 
-	private void OnQuenchUpCb(LevelLongPressUIController _1)
+	private void OnQuenchUpCb(LevelLongPressUIController p1)
 	{
 	}
 
@@ -234,15 +234,15 @@ public sealed class HomeHeroGiftInternalUIController : UIControllerBase
 			return;
 		}
 		BagItem item = new BagItem(m_curItemCtrl.BagItem.m_type, m_curItemCtrl.BagItem.m_itemId, 1);
-		if (!GameStaticVar.gamePlayer._0024Obe(Actor._0024MIC(), item, out var ))
+		if (!GameStaticVar.gamePlayer._0024Qce(Actor._0024IJC(), item, out var p))
 		{
-			CommonUtility.ShowErrorCodeStringInfo();
+			CommonUtility.ShowErrorCodeStringInfo(p);
 			SetQuenchBtnUp();
 		}
 		else if (IsFullExp())
 		{
 			SetQuenchBtnUp();
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTip15), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeTip15), () =>
 			{
 				if (EventOnAddGift != null)
 				{
@@ -265,20 +265,20 @@ public sealed class HomeHeroGiftInternalUIController : UIControllerBase
 			return;
 		}
 		BagItem item = new BagItem(m_curItemCtrl.BagItem.m_type, m_curItemCtrl.BagItem.m_itemId, 1);
-		int val = GameStaticVar.gamePlayer._0024pbe() - HomeCharInfo.DailyReceivedGiftCount;
-		int val2 = GameStaticVar.gamePlayer._0024qbe(Actor._0024MIC(), item);
+		int val = GameStaticVar.gamePlayer._0024rce() - HomeCharInfo.DailyReceivedGiftCount;
+		int val2 = GameStaticVar.gamePlayer._0024sce(Actor._0024IJC(), item);
 		item.m_count = Math.Min(Math.Min(m_curItemCtrl.BagItem.m_count, val), val2);
-		bool flag = GameStaticVar.gamePlayer._0024Obe(Actor._0024MIC(), item, out var );
-		Debug.LogError("err is " + );
+		bool flag = GameStaticVar.gamePlayer._0024Qce(Actor._0024IJC(), item, out var p);
+		Debug.LogError("err is " + p);
 		if (!flag)
 		{
-			CommonUtility.ShowErrorCodeStringInfo();
+			CommonUtility.ShowErrorCodeStringInfo(p);
 			SetQuenchBtnUp();
 		}
 		else if (IsFullExp())
 		{
 			SetQuenchBtnUp();
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTip15), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeTip15), () =>
 			{
 				if (EventOnAddGift != null)
 				{
@@ -299,11 +299,11 @@ public sealed class HomeHeroGiftInternalUIController : UIControllerBase
 		return flag & flag2;
 	}
 
-	private void OnGiftTypeChg(bool _1, HomeGiftType _1)
+	private void OnGiftTypeChg(bool p1, HomeGiftType p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_giftType = _1;
+			m_giftType = p2;
 			ShowList();
 		}
 	}

@@ -12,19 +12,19 @@ public static class StoreItemBuyUITask_Helper
 
 	private static Action<bool> m_callBack;
 
-	public static void BuySoulStoneItem(int _1, UIIntent _1 = null, Action<bool> _1 = null)
+	public static void BuySoulStoneItem(int p1, UIIntent p2 = null, Action<bool> p3 = null)
 	{
-		FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD(36);
+		FixedStore fixedStore = GameStaticVar.gamePlayer._0024fvD(36);
 		if (fixedStore == null)
 		{
 			return;
 		}
-		m_callBack = _1;
-		m_callIntent = _1;
+		m_callBack = p3;
+		m_callIntent = p2;
 		BagItem bagItem = null;
-		int num = 0;
-		int num2 = 0;
-		foreach (FixedStoreItem item in fixedStore._0024kib())
+		int p4 = 0;
+		int p5 = 0;
+		foreach (FixedStoreItem item in fixedStore._0024qIb())
 		{
 			if (!StoreGoldPanel.IsShouldShow(item))
 			{
@@ -43,62 +43,62 @@ public static class StoreItemBuyUITask_Helper
 			for (int i = 0; i < configDataSelfSelectedBoxInfo.InnerItems.Count; i++)
 			{
 				ItemInfo itemInfo = configDataSelfSelectedBoxInfo.InnerItems.get_Item(i);
-				if (itemInfo.ItemId == _1)
+				if (itemInfo.ItemId == p1)
 				{
-					num2 = i;
+					p5 = i;
 					bagItem = new BagItem(itemInfo.ItemType, itemInfo.ItemId, itemInfo.Count);
 					break;
 				}
 			}
 			if (bagItem != null)
 			{
-				num = item._0024mHb();
+				p4 = item._0024sib();
 				break;
 			}
 		}
 		if (bagItem == null)
 		{
-			OnResult(_1: false);
+			OnResult(p1: false);
 		}
 		else
 		{
-			BuyFixStoreItem(StoreId.StoreId_SoulStone, num, bagItem, num2);
+			BuyFixStoreItem(StoreId.StoreId_SoulStone, p4, bagItem, p5);
 		}
 	}
 
-	public static void BuyFixStoreItem(StoreId _1, int _1, BagItem _1, int _1)
+	public static void BuyFixStoreItem(StoreId p1, int p2, BagItem p3, int p4)
 	{
-		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo((int)_1);
-		FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD((int)_1);
+		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo((int)p1);
+		FixedStore fixedStore = GameStaticVar.gamePlayer._0024fvD((int)p1);
 		if (configDataStoreInfo == null || fixedStore == null)
 		{
-			OnResult(_1: false);
+			OnResult(p1: false);
 			return;
 		}
 		GoldWareItemData goldWareItemData = default;
 		bool flag = false;
 		int num = 0;
-		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
-		foreach (FixedStoreItem item in fixedStore._0024kib())
+		DateTime p5 = GameStaticVar.gamePlayer._0024PUd();
+		foreach (FixedStoreItem item in fixedStore._0024qIb())
 		{
-			if (StoreGoldPanel.IsShouldShow(item) && item.Cfg.ID == _1)
+			if (StoreGoldPanel.IsShouldShow(item) && item.Cfg.ID == p2)
 			{
-				goldWareItemData.currencyType = item._0024nHb();
-				goldWareItemData.info = item._0024MHb();
-				goldWareItemData.price = item._0024NHb(dateTime);
-				goldWareItemData.storeitemId = item._0024mHb();
+				goldWareItemData.currencyType = item._0024tib();
+				goldWareItemData.info = item._0024Sib();
+				goldWareItemData.price = item._0024Tib(p5);
+				goldWareItemData.storeitemId = item._0024sib();
 				goldWareItemData.storeitemIdx = num++;
-				goldWareItemData.showrefresh = item._0024XHb();
-				goldWareItemData.refreshTime = item._0024yHb();
-				goldWareItemData.limittimes = item._0024THb();
-				goldWareItemData.maxtimes = item._0024uHb();
+				goldWareItemData.showrefresh = item._0024DIb();
+				goldWareItemData.refreshTime = item._0024eIb();
+				goldWareItemData.limittimes = item._0024Zib();
+				goldWareItemData.maxtimes = item._0024aIb();
 				goldWareItemData.refreshType = item.RefreshType;
 				goldWareItemData.resetParam = item.ResetParam;
 				goldWareItemData.lockedType = item.LockType;
-				goldWareItemData.lockParam1 = item._0024dib();
-				goldWareItemData.lockLevel = item._0024Dib();
-				goldWareItemData.normalprice = item._0024tHb();
-				goldWareItemData.hasdiscount = item._0024PHb(dateTime);
+				goldWareItemData.lockParam1 = item._0024jIb();
+				goldWareItemData.lockLevel = item._0024JIb();
+				goldWareItemData.normalprice = item._0024zib();
+				goldWareItemData.hasdiscount = item._0024Vib(p5);
 				goldWareItemData.itemrandom = null;
 				goldWareItemData.itemfix = item;
 				flag = true;
@@ -107,93 +107,93 @@ public static class StoreItemBuyUITask_Helper
 		}
 		if (!flag)
 		{
-			OnResult(_1: false);
+			OnResult(p1: false);
 			return;
 		}
-		StoreItemBuyUITask.StartTask(goldWareItemData, _1, (int num2) =>
+		StoreItemBuyUITask.StartTask(goldWareItemData, p3, (int p6) =>
 		{
-			bool flag2 = OnBuyFixStoreItemRet(_1, _1, _1, num2);
+			bool flag2 = OnBuyFixStoreItemRet(p1, p2, p4, p6);
 			if (!flag2)
 			{
-				OnResult(_1: false);
+				OnResult(p1: false);
 			}
 			return flag2;
 		}, goldWareItemData.info.Count);
 	}
 
-	private static bool OnBuyFixStoreItemRet(StoreId _1, int _1, int _1, int _1)
+	private static bool OnBuyFixStoreItemRet(StoreId p1, int p2, int p3, int p4)
 	{
-		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo((int)_1);
+		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo((int)p1);
 		if (configDataStoreInfo == null)
 		{
 			return false;
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD((int)_1);
+			FixedStore fixedStore = GameStaticVar.gamePlayer._0024fvD((int)p1);
 			if (fixedStore == null)
 			{
 				return false;
 			}
-			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1);
+			FixedStoreItem fixedStoreItem = fixedStore._0024rIb(p2);
 			if (fixedStoreItem == null)
 			{
 				return false;
 			}
-			int _2 = int.MinValue;
-			if (GameStaticVar.gamePlayer._0024ywd(fixedStore, fixedStoreItem, _1, out _2))
+			int p5 = int.MinValue;
+			if (GameStaticVar.gamePlayer._0024aXd(fixedStore, fixedStoreItem, p4, out p5))
 			{
-				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask((int)_1, _1, _1, _1);
+				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask((int)p1, p2, p3, p4);
 				storeBuyFixItemNetTask.OnAck = OnFixedStoreBuytemAck;
 				storeBuyFixItemNetTask.Start();
 				return true;
 			}
-			StoreUICtrl.OnStoreError(_2, fixedStoreItem);
-			if (_2 == 5002)
+			StoreUICtrl.OnStoreError(p5, fixedStoreItem);
+			if (p5 == 5002)
 			{
-				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, fixedStoreItem._0024nHb(), m_callIntent, StoreUICtrl.CloseWndBuy);
+				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, fixedStoreItem._0024tib(), m_callIntent, StoreUICtrl.CloseWndBuy);
 			}
 		}
 		return false;
 	}
 
-	private static void OnFixedStoreBuytemAck(int _1, int _1, int _1, List<BagItem> _1)
+	private static void OnFixedStoreBuytemAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			StoreUITask.HandleNetError(_1, _1, _1);
-			OnResult(_1: false);
+			StoreUITask.HandleNetError(p2, p3, p1);
+			OnResult(p1: false);
 			return;
 		}
-		if (_1 != null && _1.Count > 0)
+		if (p4 != null && p4.Count > 0)
 		{
-			if (_1 == 36)
+			if (p2 == 36)
 			{
-				ShowRewardUITask.StartUITask(_1, _1: false, () =>
+				ShowRewardUITask.StartUITask(p4, p2: false, () =>
 				{
 					BagUtilty.TryShowBagSoulFullWarning(null);
 				});
 			}
 			else
 			{
-				ShowRewardUITask.StartUITask(_1);
+				ShowRewardUITask.StartUITask(p4);
 			}
 		}
 		else
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SkinGetSucceed);
 		}
-		OnResult(_1: true);
+		OnResult(p1: true);
 	}
 
-	private static void OnResult(bool _1)
+	private static void OnResult(bool p1)
 	{
 		m_callIntent = null;
 		if (m_callBack != null)
 		{
 			Action<bool> callBack = m_callBack;
 			m_callBack = null;
-			callBack(_1);
+			callBack(p1);
 		}
 	}
 }

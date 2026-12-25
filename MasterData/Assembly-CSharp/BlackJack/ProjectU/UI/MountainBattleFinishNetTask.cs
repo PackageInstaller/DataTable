@@ -18,9 +18,9 @@ public class MountainBattleFinishNetTask : ProjectUNetWorkTansactionTask
 
 	public List<BagItem> rewardList => m_rewardList;
 
-	public MountainBattleFinishNetTask(BattleRecord _1)
+	public MountainBattleFinishNetTask(BattleRecord p1)
 	{
-		m_record = _1;
+		m_record = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -51,11 +51,11 @@ public class MountainBattleFinishNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnMountainBattleFinish(int _1, bool _1, List<BagItem> _1)
+	private void OnMountainBattleFinish(int p1, bool p2, List<BagItem> p3)
 	{
-		m_result = _1;
-		m_isWin = _1;
-		m_rewardList = _1;
+		m_result = p1;
+		m_isWin = p2;
+		m_rewardList = p3;
 		OnTransactionComplete();
 	}
 }

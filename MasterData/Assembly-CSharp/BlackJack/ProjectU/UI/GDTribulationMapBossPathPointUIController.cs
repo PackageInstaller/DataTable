@@ -7,12 +7,12 @@ public class GDTribulationMapBossPathPointUIController : GDTribulationMapPathPoi
 {
 	private GameObject m_bossImageRedPoint;
 
-	public override void Init(int _1, JianghuStoryMapPathPointParam _1, GameObject _1, Vector3 _1)
+	public override void Init(int p1, JianghuStoryMapPathPointParam p2, GameObject p3, Vector3 p4)
 	{
-		base.Init(_1, _1, _1, _1);
-		if (_1 != null)
+		base.Init(p1, p2, p3, p4);
+		if (p3 != null)
 		{
-			Transform transform = _1.transform.Find("BossImage");
+			Transform transform = p3.transform.Find("BossImage");
 			if (transform != null)
 			{
 				Button orAddComponent = transform.gameObject.GetOrAddComponent<Button>();

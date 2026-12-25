@@ -25,10 +25,10 @@ public class BotGameAssistGetUserListNetTask : NetWorkTaskBase<BotGameAssistGetU
 		return GameStaticVar.playerContext.SendBotGameAssistAllUsersGetReq();
 	}
 
-	protected void OnNetWorkAck(int _1, List<BotGameAssistUserInfo> _1)
+	protected void OnNetWorkAck(int p1, List<BotGameAssistUserInfo> p2)
 	{
-		Result = _1;
-		UserList = _1;
+		Result = p1;
+		UserList = p2;
 		OnTransactionComplete();
 	}
 }

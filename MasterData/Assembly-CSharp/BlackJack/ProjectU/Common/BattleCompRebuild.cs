@@ -15,134 +15,134 @@ public class BattleCompRebuild : BattleCompBase, IBattleCompRebuild, IBattleComp
 
 	protected IBattleCompChoose m_compChoose;
 
-	private readonly BattleRecord _0024HU;
+	private readonly BattleRecord _0024tU;
 
-	private readonly bool _0024iU;
+	private readonly bool _0024TU;
 
-	private bool _0024IU;
+	private bool _0024uU;
 
-	private int _0024jU;
+	private int _0024UU;
 
-	private readonly bool _0024JU;
+	private readonly bool _0024vU;
 
-	private readonly bool _0024kU;
+	private readonly bool _0024VU;
 
-	private int _0024KU;
+	private int _0024wU;
 
-	private bool _0024lU;
+	private bool _0024WU;
 
-	private bool _0024LU;
+	private bool _0024xU;
 
-	private bool _0024mU;
+	private bool _0024XU;
 
 	protected int m_aiFightCmdCheckFrequency = 10;
 
-	private int _0024MU;
+	private int _0024yU;
 
-	private bool _0024nU;
+	private bool _0024YU;
 
 	public bool NeedWaitView
 	{
 		get
 		{
-			return _0024mU;
+			return _0024XU;
 		}
 		set
 		{
-			_0024mU = value;
+			_0024XU = value;
 		}
 	}
 
-	public BattleCompRebuild(IBattleCompOwner _1, BattleRecord _1, bool _1, bool _1, bool _1, bool _1)
-		: base(_1)
+	public BattleCompRebuild(IBattleCompOwner p1, BattleRecord p2, bool p3, bool p4, bool p5, bool p6)
+		: base(p1)
 	{
-		_0024HU = _1;
-		_0024iU = _1;
-		_0024JU = _1;
-		_0024kU = _1;
-		_0024nU = _1;
+		_0024tU = p2;
+		_0024TU = p3;
+		_0024vU = p4;
+		_0024VU = p5;
+		_0024YU = p6;
 	}
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
-		m_compFormationSetup = m_owner._0024RCd() as BattleCompFormationSetupBase;
-		m_compProcessQueue = m_owner._0024qCd() as BattleCompProcessQueue;
-		m_compFight = m_owner._0024TCd() as BattleCompFightBase;
-		m_compSceneActionHandler = m_owner._0024VCd() as BattleCompSceneActionHandler;
-		m_compChoose = m_owner._0024yCd();
-		_0024OUA();
+		m_compFormationSetup = m_owner._0024TDd() as BattleCompFormationSetupBase;
+		m_compProcessQueue = m_owner._0024sDd() as BattleCompProcessQueue;
+		m_compFight = m_owner._0024VDd() as BattleCompFightBase;
+		m_compSceneActionHandler = m_owner._0024XDd() as BattleCompSceneActionHandler;
+		m_compChoose = m_owner._0024aed();
+		_0024IvA();
 		return true;
 	}
 
-	public override void _0024jUC()
+	public override void _0024JVC()
 	{
-		base._0024jUC();
-		_0024pUA();
+		base._0024JVC();
+		_0024jvA();
 	}
 
-	public override void _0024CDC(uint _1)
+	public override void _0024XeC(uint p1)
 	{
-		if (_0024iU)
+		if (_0024TU)
 		{
-			if (_0024IU)
+			if (_0024uU)
 			{
-				if (_0024jU++ >= 1000)
+				if (_0024UU++ >= 1000)
 				{
-					_0024LU = true;
+					_0024xU = true;
 					throw new Exception("BattleRebuildFail");
 				}
-				if (m_compBasicCtx._0024eDC())
+				if (m_compBasicCtx._0024zeC())
 				{
-					_0024YUA();
-					_0024IU = false;
+					_0024SvA();
+					_0024uU = false;
 				}
 			}
-			else if (m_compBasicCtx._0024eDC())
+			else if (m_compBasicCtx._0024zeC())
 			{
-				_0024YUA();
+				_0024SvA();
 			}
 		}
-		else if (m_compBasicCtx._0024eDC())
+		else if (m_compBasicCtx._0024zeC())
 		{
-			_0024YUA();
+			_0024SvA();
 		}
 	}
 
-	private void _0024OUA()
+	private void _0024IvA()
 	{
-		m_compBasicCtx.EventOnPreCutsceneStart += (Battle4CutScene battle4CutScene) =>
+		m_compBasicCtx.EventOnPreCutsceneStart += (Battle4CutScene p1) =>
 		{
-			if (_0024JU)
+			if (_0024vU)
 			{
-				battle4CutScene._0024Wcd();
+				p1._0024Ydd();
 			}
 		};
 		m_compBasicCtx.EventOnPreCutsceneEnd += () =>
 		{
 		};
-		m_compProcessQueue.EventOnActorAction += (List<ActionProcess> list) =>
+		m_compProcessQueue.EventOnActorAction += (List<ActionProcess> p1) =>
 		{
-			if (_0024mU)
+			if (_0024XU)
 			{
 				return;
 			}
-			foreach (ActionProcess item in list)
+			foreach (ActionProcess item in p1)
 			{
-				m_compProcessQueue._0024yDC(item);
+				m_compProcessQueue._0024TEC(item);
 			}
 		};
-		m_compFormationSetup.EventOnFormationSetupStart += delegate
+		m_compFormationSetup.EventOnFormationSetupStart += (List<BattleCompFormationSetupBase.PlayerAndTeam> p1) =>
 		{
 		};
-		m_compFormationSetup.EventOnTeamFormationSetupStart += (BattleTeamPlayer battleTeamPlayer) =>
+		m_compFormationSetup.EventOnTeamFormationSetupStart += (BattleTeamPlayer p1) =>
 		{
-			if (_0024HU.m_battleState != 4)
+			if (_0024tU.m_battleState != 4)
 			{
-				m_compFormationSetup._0024SXC(battleTeamPlayer._0024oHA(), out var _);
+				m_compFormationSetup._0024tYC(p1._0024CiA(), out var _);
 			}
 		};
 		m_compFormationSetup.EventOnFormationSetupEnd += () =>
@@ -151,142 +151,142 @@ public class BattleCompRebuild : BattleCompBase, IBattleCompRebuild, IBattleComp
 		m_compFormationSetup.EventOnFormationSetupAllTeamStarted += () =>
 		{
 		};
-		m_compFight.EventOnBattleStarting += delegate
+		m_compFight.EventOnBattleStarting += (bool p1) =>
 		{
-			if (!_0024mU)
+			if (!_0024XU)
 			{
-				m_compFight._0024iZC(BattleViewProcessType.Starting);
+				m_compFight._0024jAd(BattleViewProcessType.Starting);
 			}
 		};
-		m_compFight.EventOnBattleTurnStarting += delegate
+		m_compFight.EventOnBattleTurnStarting += (bool p1) =>
 		{
-			if (!_0024mU)
+			if (!_0024XU)
 			{
-				m_compFight._0024iZC(BattleViewProcessType.BattleTurnStarting);
+				m_compFight._0024jAd(BattleViewProcessType.BattleTurnStarting);
 			}
 		};
 		BattleCompFightBase compFight = m_compFight;
-		compFight.EventOnBattleCampActionStarting = (Action<BattleCamp, bool>)Delegate.Combine(compFight.EventOnBattleCampActionStarting, (Action<BattleCamp, bool>)delegate
+		compFight.EventOnBattleCampActionStarting = (Action<BattleCamp, bool>)Delegate.Combine(compFight.EventOnBattleCampActionStarting, (Action<BattleCamp, bool>)((BattleCamp p1, bool p2) =>
 		{
-			if (!_0024mU)
+			if (!_0024XU)
 			{
-				m_compFight._0024iZC(BattleViewProcessType.BattleCampActionStarting);
+				m_compFight._0024jAd(BattleViewProcessType.BattleCampActionStarting);
 			}
-		});
+		}));
 		BattleCompFightBase compFight2 = m_compFight;
-		compFight2.EventOnBattleTeamActiving = (Action<BattleTeamBase, bool>)Delegate.Combine(compFight2.EventOnBattleTeamActiving, (Action<BattleTeamBase, bool>)delegate
+		compFight2.EventOnBattleTeamActiving = (Action<BattleTeamBase, bool>)Delegate.Combine(compFight2.EventOnBattleTeamActiving, (Action<BattleTeamBase, bool>)((BattleTeamBase p1, bool p2) =>
 		{
-			if (!_0024mU)
+			if (!_0024XU)
 			{
-				m_compFight._0024iZC(BattleViewProcessType.TeamActiving);
+				m_compFight._0024jAd(BattleViewProcessType.TeamActiving);
 			}
-		});
+		}));
 		BattleCompFightBase compFight3 = m_compFight;
-		compFight3.EventOnTeamTurnStarting = (Action<BattleTeamBase, BattleTeamType, bool>)Delegate.Combine(compFight3.EventOnTeamTurnStarting, (Action<BattleTeamBase, BattleTeamType, bool>)delegate
+		compFight3.EventOnTeamTurnStarting = (Action<BattleTeamBase, BattleTeamType, bool>)Delegate.Combine(compFight3.EventOnTeamTurnStarting, (Action<BattleTeamBase, BattleTeamType, bool>)((BattleTeamBase p1, BattleTeamType p2, bool p3) =>
 		{
-			if (!_0024mU)
+			if (!_0024XU)
 			{
-				m_compFight._0024iZC(BattleViewProcessType.TeamTurnStarting);
+				m_compFight._0024jAd(BattleViewProcessType.TeamTurnStarting);
 			}
-		});
+		}));
 		BattleCompFightBase compFight4 = m_compFight;
-		compFight4.EventOnTeamTurnEnding = (Action<BattleTeamBase, bool>)Delegate.Combine(compFight4.EventOnTeamTurnEnding, (Action<BattleTeamBase, bool>)delegate
+		compFight4.EventOnTeamTurnEnding = (Action<BattleTeamBase, bool>)Delegate.Combine(compFight4.EventOnTeamTurnEnding, (Action<BattleTeamBase, bool>)((BattleTeamBase p1, bool p2) =>
 		{
-			if (!_0024mU)
+			if (!_0024XU)
 			{
-				m_compFight._0024iZC(BattleViewProcessType.TeamTurnEnding);
+				m_compFight._0024jAd(BattleViewProcessType.TeamTurnEnding);
 			}
-		});
-		m_compFight.EventOnBattleTurnEnding += delegate
+		}));
+		m_compFight.EventOnBattleTurnEnding += (bool p1) =>
 		{
-			if (!_0024mU)
+			if (!_0024XU)
 			{
-				m_compFight._0024iZC(BattleViewProcessType.BattleTurnEnding);
-			}
-		};
-		m_compFight.EventOnBattleEnding += delegate
-		{
-			if (!_0024mU)
-			{
-				m_compFight._0024iZC(BattleViewProcessType.BattleEnding);
+				m_compFight._0024jAd(BattleViewProcessType.BattleTurnEnding);
 			}
 		};
-		m_compFight.EventOnBattleEnd += delegate
+		m_compFight.EventOnBattleEnding += (BattleRecord p1, bool p2) =>
+		{
+			if (!_0024XU)
+			{
+				m_compFight._0024jAd(BattleViewProcessType.BattleEnding);
+			}
+		};
+		m_compFight.EventOnBattleEnd += (BattleRecord p1) =>
 		{
 		};
 		BattleCompFightBase compFight5 = m_compFight;
-		compFight5.EventOnWaitInput = (Action<BattleTeamBase>)Delegate.Combine(compFight5.EventOnWaitInput, (Action<BattleTeamBase>)((BattleTeamBase battleTeamBase) =>
+		compFight5.EventOnWaitInput = (Action<BattleTeamBase>)Delegate.Combine(compFight5.EventOnWaitInput, (Action<BattleTeamBase>)((BattleTeamBase p1) =>
 		{
-			if (!_0024xBd())
+			if (!_0024yCd())
 			{
-				if (battleTeamBase._0024quC() && !battleTeamBase._0024MHA())
+				if (p1._0024QvC() && !p1._0024biA())
 				{
-					if (_0024XUA() == null)
+					if (_0024RvA() == null)
 					{
-						BattleActorChar battleActorChar = battleTeamBase._0024kHA() as BattleActorChar;
-						FightCmd fightCmd = m_compFight._0024yYC(battleTeamBase._0024oHA(), battleActorChar);
-						fightCmd.m_extraInfo.m_battleTeamType = battleTeamBase._0024hHA();
-						fightCmd.m_extraInfo.m_curTurn = m_compFight._0024izC();
-						m_compFight._0024IZC(fightCmd);
-						if (_0024iU && !m_compFight._0024GzC())
+						BattleActorChar p2 = p1._0024YHA() as BattleActorChar;
+						FightCmd fightCmd = m_compFight._0024zZC(p1._0024CiA(), p2);
+						fightCmd.m_extraInfo.m_battleTeamType = p1._0024VHA();
+						fightCmd.m_extraInfo.m_curTurn = m_compFight._0024jad();
+						m_compFight._0024JAd(fightCmd);
+						if (_0024TU && !m_compFight._0024Had())
 						{
-							_0024IU = true;
+							_0024uU = true;
 						}
 						else
 						{
-							_0024YUA();
+							_0024SvA();
 						}
 						return;
 					}
-					if (_0024bcd())
+					if (_0024cdd())
 					{
-						BattleActorChar battleActorChar2 = battleTeamBase._0024kHA() as BattleActorChar;
-						FightCmd fightCmd2 = m_compFight._0024yYC(battleTeamBase._0024oHA(), battleActorChar2);
+						BattleActorChar p3 = p1._0024YHA() as BattleActorChar;
+						FightCmd fightCmd2 = m_compFight._0024zZC(p1._0024CiA(), p3);
 						if (fightCmd2 != null)
 						{
-							FightCmd fightCmd3 = _0024XUA();
+							FightCmd fightCmd3 = _0024RvA();
 							if (fightCmd3 != null && !fightCmd2.Equals(fightCmd3))
 							{
-								DebugUtility._0024Qdb("BattleCompRebuild::OnWaitInput expectFightCmd:{0} != fightCmd:{1}", fightCmd2, fightCmd3);
+								DebugUtility._0024wDb("BattleCompRebuild::OnWaitInput expectFightCmd:{0} != fightCmd:{1}", fightCmd2, fightCmd3);
 							}
 						}
 					}
 				}
-				_0024yUA();
+				_0024svA();
 			}
 		}));
 		m_compSceneActionHandler.EventOnWait4ChooseConfirm += () =>
 		{
-			if (!_0024xBd())
+			if (!_0024yCd())
 			{
-				FightCmd fightCmd = _0024acd();
+				FightCmd fightCmd = _0024bdd();
 				if (fightCmd != null)
 				{
 					if (fightCmd.m_cmdType == FightCmdType.Choose)
 					{
-						m_compChoose._0024fFd(0, fightCmd.m_param1, fightCmd.m_param2);
+						m_compChoose._0024hGd(0, fightCmd.m_param1, fightCmd.m_param2);
 					}
 					else
 					{
 						if (fightCmd.m_cmdType == FightCmdType.GiveUp)
 						{
-							m_compFight._0024MQA(fightCmd);
-							m_compChoose._0024FFd();
+							m_compFight._0024FrA(fightCmd);
+							m_compChoose._0024HGd();
 						}
-						DebugUtility._0024Qdb("BattleCompRebuild.OnWait4ChooseConfirm, cmd:{0}", fightCmd.ToString());
+						DebugUtility._0024wDb("BattleCompRebuild.OnWait4ChooseConfirm, cmd:{0}", fightCmd.ToString());
 					}
 				}
 				else
 				{
-					_0024YUA();
+					_0024SvA();
 				}
 			}
 		};
-		m_compBasicCtx.EventOnPostCutsceneStart += (Battle4CutScene battle4CutScene) =>
+		m_compBasicCtx.EventOnPostCutsceneStart += (Battle4CutScene p1) =>
 		{
-			if (_0024kU)
+			if (_0024VU)
 			{
-				battle4CutScene._0024Wcd();
+				p1._0024Ydd();
 			}
 		};
 		m_compBasicCtx.EventOnPostCutsceneEnd += () =>
@@ -294,37 +294,37 @@ public class BattleCompRebuild : BattleCompBase, IBattleCompRebuild, IBattleComp
 		};
 	}
 
-	private void _0024pUA()
+	private void _0024jvA()
 	{
-		m_compBasicCtx.EventOnPreCutsceneStart -= (Battle4CutScene battle4CutScene) =>
+		m_compBasicCtx.EventOnPreCutsceneStart -= (Battle4CutScene p1) =>
 		{
-			if (_0024JU)
+			if (_0024vU)
 			{
-				battle4CutScene._0024Wcd();
+				p1._0024Ydd();
 			}
 		};
 		m_compBasicCtx.EventOnPreCutsceneEnd -= () =>
 		{
 		};
-		m_compProcessQueue.EventOnActorAction -= (List<ActionProcess> list) =>
+		m_compProcessQueue.EventOnActorAction -= (List<ActionProcess> p1) =>
 		{
-			if (_0024mU)
+			if (_0024XU)
 			{
 				return;
 			}
-			foreach (ActionProcess item in list)
+			foreach (ActionProcess item in p1)
 			{
-				m_compProcessQueue._0024yDC(item);
+				m_compProcessQueue._0024TEC(item);
 			}
 		};
-		m_compFormationSetup.EventOnFormationSetupStart -= delegate
+		m_compFormationSetup.EventOnFormationSetupStart -= (List<BattleCompFormationSetupBase.PlayerAndTeam> p1) =>
 		{
 		};
-		m_compFormationSetup.EventOnTeamFormationSetupStart -= (BattleTeamPlayer battleTeamPlayer) =>
+		m_compFormationSetup.EventOnTeamFormationSetupStart -= (BattleTeamPlayer p1) =>
 		{
-			if (_0024HU.m_battleState != 4)
+			if (_0024tU.m_battleState != 4)
 			{
-				m_compFormationSetup._0024SXC(battleTeamPlayer._0024oHA(), out var _);
+				m_compFormationSetup._0024tYC(p1._0024CiA(), out var _);
 			}
 		};
 		m_compFormationSetup.EventOnFormationSetupEnd -= () =>
@@ -333,142 +333,142 @@ public class BattleCompRebuild : BattleCompBase, IBattleCompRebuild, IBattleComp
 		m_compFormationSetup.EventOnFormationSetupAllTeamStarted -= () =>
 		{
 		};
-		m_compFight.EventOnBattleStarting -= delegate
+		m_compFight.EventOnBattleStarting -= (bool p1) =>
 		{
-			if (!_0024mU)
+			if (!_0024XU)
 			{
-				m_compFight._0024iZC(BattleViewProcessType.Starting);
+				m_compFight._0024jAd(BattleViewProcessType.Starting);
 			}
 		};
-		m_compFight.EventOnBattleTurnStarting -= delegate
+		m_compFight.EventOnBattleTurnStarting -= (bool p1) =>
 		{
-			if (!_0024mU)
+			if (!_0024XU)
 			{
-				m_compFight._0024iZC(BattleViewProcessType.BattleTurnStarting);
+				m_compFight._0024jAd(BattleViewProcessType.BattleTurnStarting);
 			}
 		};
 		BattleCompFightBase compFight = m_compFight;
-		compFight.EventOnBattleCampActionStarting = (Action<BattleCamp, bool>)Delegate.Remove(compFight.EventOnBattleCampActionStarting, (Action<BattleCamp, bool>)delegate
+		compFight.EventOnBattleCampActionStarting = (Action<BattleCamp, bool>)Delegate.Remove(compFight.EventOnBattleCampActionStarting, (Action<BattleCamp, bool>)((BattleCamp p1, bool p2) =>
 		{
-			if (!_0024mU)
+			if (!_0024XU)
 			{
-				m_compFight._0024iZC(BattleViewProcessType.BattleCampActionStarting);
+				m_compFight._0024jAd(BattleViewProcessType.BattleCampActionStarting);
 			}
-		});
+		}));
 		BattleCompFightBase compFight2 = m_compFight;
-		compFight2.EventOnBattleTeamActiving = (Action<BattleTeamBase, bool>)Delegate.Remove(compFight2.EventOnBattleTeamActiving, (Action<BattleTeamBase, bool>)delegate
+		compFight2.EventOnBattleTeamActiving = (Action<BattleTeamBase, bool>)Delegate.Remove(compFight2.EventOnBattleTeamActiving, (Action<BattleTeamBase, bool>)((BattleTeamBase p1, bool p2) =>
 		{
-			if (!_0024mU)
+			if (!_0024XU)
 			{
-				m_compFight._0024iZC(BattleViewProcessType.TeamActiving);
+				m_compFight._0024jAd(BattleViewProcessType.TeamActiving);
 			}
-		});
+		}));
 		BattleCompFightBase compFight3 = m_compFight;
-		compFight3.EventOnTeamTurnStarting = (Action<BattleTeamBase, BattleTeamType, bool>)Delegate.Remove(compFight3.EventOnTeamTurnStarting, (Action<BattleTeamBase, BattleTeamType, bool>)delegate
+		compFight3.EventOnTeamTurnStarting = (Action<BattleTeamBase, BattleTeamType, bool>)Delegate.Remove(compFight3.EventOnTeamTurnStarting, (Action<BattleTeamBase, BattleTeamType, bool>)((BattleTeamBase p1, BattleTeamType p2, bool p3) =>
 		{
-			if (!_0024mU)
+			if (!_0024XU)
 			{
-				m_compFight._0024iZC(BattleViewProcessType.TeamTurnStarting);
+				m_compFight._0024jAd(BattleViewProcessType.TeamTurnStarting);
 			}
-		});
+		}));
 		BattleCompFightBase compFight4 = m_compFight;
-		compFight4.EventOnTeamTurnEnding = (Action<BattleTeamBase, bool>)Delegate.Remove(compFight4.EventOnTeamTurnEnding, (Action<BattleTeamBase, bool>)delegate
+		compFight4.EventOnTeamTurnEnding = (Action<BattleTeamBase, bool>)Delegate.Remove(compFight4.EventOnTeamTurnEnding, (Action<BattleTeamBase, bool>)((BattleTeamBase p1, bool p2) =>
 		{
-			if (!_0024mU)
+			if (!_0024XU)
 			{
-				m_compFight._0024iZC(BattleViewProcessType.TeamTurnEnding);
+				m_compFight._0024jAd(BattleViewProcessType.TeamTurnEnding);
 			}
-		});
-		m_compFight.EventOnBattleTurnEnding -= delegate
+		}));
+		m_compFight.EventOnBattleTurnEnding -= (bool p1) =>
 		{
-			if (!_0024mU)
+			if (!_0024XU)
 			{
-				m_compFight._0024iZC(BattleViewProcessType.BattleTurnEnding);
-			}
-		};
-		m_compFight.EventOnBattleEnding -= delegate
-		{
-			if (!_0024mU)
-			{
-				m_compFight._0024iZC(BattleViewProcessType.BattleEnding);
+				m_compFight._0024jAd(BattleViewProcessType.BattleTurnEnding);
 			}
 		};
-		m_compFight.EventOnBattleEnd -= delegate
+		m_compFight.EventOnBattleEnding -= (BattleRecord p1, bool p2) =>
+		{
+			if (!_0024XU)
+			{
+				m_compFight._0024jAd(BattleViewProcessType.BattleEnding);
+			}
+		};
+		m_compFight.EventOnBattleEnd -= (BattleRecord p1) =>
 		{
 		};
 		BattleCompFightBase compFight5 = m_compFight;
-		compFight5.EventOnWaitInput = (Action<BattleTeamBase>)Delegate.Remove(compFight5.EventOnWaitInput, (Action<BattleTeamBase>)((BattleTeamBase battleTeamBase) =>
+		compFight5.EventOnWaitInput = (Action<BattleTeamBase>)Delegate.Remove(compFight5.EventOnWaitInput, (Action<BattleTeamBase>)((BattleTeamBase p1) =>
 		{
-			if (!_0024xBd())
+			if (!_0024yCd())
 			{
-				if (battleTeamBase._0024quC() && !battleTeamBase._0024MHA())
+				if (p1._0024QvC() && !p1._0024biA())
 				{
-					if (_0024XUA() == null)
+					if (_0024RvA() == null)
 					{
-						BattleActorChar battleActorChar = battleTeamBase._0024kHA() as BattleActorChar;
-						FightCmd fightCmd = m_compFight._0024yYC(battleTeamBase._0024oHA(), battleActorChar);
-						fightCmd.m_extraInfo.m_battleTeamType = battleTeamBase._0024hHA();
-						fightCmd.m_extraInfo.m_curTurn = m_compFight._0024izC();
-						m_compFight._0024IZC(fightCmd);
-						if (_0024iU && !m_compFight._0024GzC())
+						BattleActorChar p2 = p1._0024YHA() as BattleActorChar;
+						FightCmd fightCmd = m_compFight._0024zZC(p1._0024CiA(), p2);
+						fightCmd.m_extraInfo.m_battleTeamType = p1._0024VHA();
+						fightCmd.m_extraInfo.m_curTurn = m_compFight._0024jad();
+						m_compFight._0024JAd(fightCmd);
+						if (_0024TU && !m_compFight._0024Had())
 						{
-							_0024IU = true;
+							_0024uU = true;
 						}
 						else
 						{
-							_0024YUA();
+							_0024SvA();
 						}
 						return;
 					}
-					if (_0024bcd())
+					if (_0024cdd())
 					{
-						BattleActorChar battleActorChar2 = battleTeamBase._0024kHA() as BattleActorChar;
-						FightCmd fightCmd2 = m_compFight._0024yYC(battleTeamBase._0024oHA(), battleActorChar2);
+						BattleActorChar p3 = p1._0024YHA() as BattleActorChar;
+						FightCmd fightCmd2 = m_compFight._0024zZC(p1._0024CiA(), p3);
 						if (fightCmd2 != null)
 						{
-							FightCmd fightCmd3 = _0024XUA();
+							FightCmd fightCmd3 = _0024RvA();
 							if (fightCmd3 != null && !fightCmd2.Equals(fightCmd3))
 							{
-								DebugUtility._0024Qdb("BattleCompRebuild::OnWaitInput expectFightCmd:{0} != fightCmd:{1}", fightCmd2, fightCmd3);
+								DebugUtility._0024wDb("BattleCompRebuild::OnWaitInput expectFightCmd:{0} != fightCmd:{1}", fightCmd2, fightCmd3);
 							}
 						}
 					}
 				}
-				_0024yUA();
+				_0024svA();
 			}
 		}));
 		m_compSceneActionHandler.EventOnWait4ChooseConfirm -= () =>
 		{
-			if (!_0024xBd())
+			if (!_0024yCd())
 			{
-				FightCmd fightCmd = _0024acd();
+				FightCmd fightCmd = _0024bdd();
 				if (fightCmd != null)
 				{
 					if (fightCmd.m_cmdType == FightCmdType.Choose)
 					{
-						m_compChoose._0024fFd(0, fightCmd.m_param1, fightCmd.m_param2);
+						m_compChoose._0024hGd(0, fightCmd.m_param1, fightCmd.m_param2);
 					}
 					else
 					{
 						if (fightCmd.m_cmdType == FightCmdType.GiveUp)
 						{
-							m_compFight._0024MQA(fightCmd);
-							m_compChoose._0024FFd();
+							m_compFight._0024FrA(fightCmd);
+							m_compChoose._0024HGd();
 						}
-						DebugUtility._0024Qdb("BattleCompRebuild.OnWait4ChooseConfirm, cmd:{0}", fightCmd.ToString());
+						DebugUtility._0024wDb("BattleCompRebuild.OnWait4ChooseConfirm, cmd:{0}", fightCmd.ToString());
 					}
 				}
 				else
 				{
-					_0024YUA();
+					_0024SvA();
 				}
 			}
 		};
-		m_compBasicCtx.EventOnPostCutsceneStart -= (Battle4CutScene battle4CutScene) =>
+		m_compBasicCtx.EventOnPostCutsceneStart -= (Battle4CutScene p1) =>
 		{
-			if (_0024kU)
+			if (_0024VU)
 			{
-				battle4CutScene._0024Wcd();
+				p1._0024Ydd();
 			}
 		};
 		m_compBasicCtx.EventOnPostCutsceneEnd -= () =>
@@ -476,312 +476,312 @@ public class BattleCompRebuild : BattleCompBase, IBattleCompRebuild, IBattleComp
 		};
 	}
 
-	private void _0024PUA(Battle4CutScene _1)
+	private void _0024JvA(Battle4CutScene p1)
 	{
-		if (_0024JU)
+		if (_0024vU)
 		{
-			_1._0024Wcd();
+			p1._0024Ydd();
 		}
 	}
 
-	private void _0024qUA()
+	private void _0024kvA()
 	{
 	}
 
-	private void _0024QUA(List<BattleCompFormationSetupBase.PlayerAndTeam> _1)
+	private void _0024KvA(List<BattleCompFormationSetupBase.PlayerAndTeam> p1)
 	{
 	}
 
-	protected virtual void _0024VBd(BattleTeamPlayer _1)
+	protected virtual void _0024WCd(BattleTeamPlayer p1)
 	{
-		if (_0024HU.m_battleState != 4)
+		if (_0024tU.m_battleState != 4)
 		{
-			m_compFormationSetup._0024SXC(_1._0024oHA(), out var _);
+			m_compFormationSetup._0024tYC(p1._0024CiA(), out var _);
 		}
 	}
 
-	private void _0024rUA()
+	private void _0024lvA()
 	{
 	}
 
-	protected virtual void _0024wBd()
+	protected virtual void _0024xCd()
 	{
 	}
 
-	protected virtual void _0024WBd(bool _1)
+	protected virtual void _0024XCd(bool p1)
 	{
-		if (!_0024mU)
+		if (!_0024XU)
 		{
-			m_compFight._0024iZC(BattleViewProcessType.Starting);
+			m_compFight._0024jAd(BattleViewProcessType.Starting);
 		}
 	}
 
-	private void _0024RUA(bool _1)
+	private void _0024LvA(bool p1)
 	{
-		if (!_0024mU)
+		if (!_0024XU)
 		{
-			m_compFight._0024iZC(BattleViewProcessType.BattleTurnStarting);
+			m_compFight._0024jAd(BattleViewProcessType.BattleTurnStarting);
 		}
 	}
 
-	private void _0024sUA(BattleCamp _1, bool _1)
+	private void _0024mvA(BattleCamp p1, bool p2)
 	{
-		if (!_0024mU)
+		if (!_0024XU)
 		{
-			m_compFight._0024iZC(BattleViewProcessType.BattleCampActionStarting);
+			m_compFight._0024jAd(BattleViewProcessType.BattleCampActionStarting);
 		}
 	}
 
-	private void _0024SUA(BattleTeamBase _1, bool _1)
+	private void _0024MvA(BattleTeamBase p1, bool p2)
 	{
-		if (!_0024mU)
+		if (!_0024XU)
 		{
-			m_compFight._0024iZC(BattleViewProcessType.TeamActiving);
+			m_compFight._0024jAd(BattleViewProcessType.TeamActiving);
 		}
 	}
 
-	private void _0024tUA(BattleTeamBase _1, BattleTeamType _1, bool _1)
+	private void _0024nvA(BattleTeamBase p1, BattleTeamType p2, bool p3)
 	{
-		if (!_0024mU)
+		if (!_0024XU)
 		{
-			m_compFight._0024iZC(BattleViewProcessType.TeamTurnStarting);
+			m_compFight._0024jAd(BattleViewProcessType.TeamTurnStarting);
 		}
 	}
 
-	private void _0024TUA(bool _1)
+	private void _0024NvA(bool p1)
 	{
-		if (!_0024mU)
+		if (!_0024XU)
 		{
-			m_compFight._0024iZC(BattleViewProcessType.BattleTurnEnding);
+			m_compFight._0024jAd(BattleViewProcessType.BattleTurnEnding);
 		}
 	}
 
-	private void _0024uUA(BattleTeamBase _1)
+	private void _0024ovA(BattleTeamBase p1)
 	{
 	}
 
-	private void _0024UUA(BattleTeamBase _1, bool _1)
+	private void _0024OvA(BattleTeamBase p1, bool p2)
 	{
-		if (!_0024mU)
+		if (!_0024XU)
 		{
-			m_compFight._0024iZC(BattleViewProcessType.TeamTurnEnding);
+			m_compFight._0024jAd(BattleViewProcessType.TeamTurnEnding);
 		}
 	}
 
-	private void _0024vUA(List<ActionProcess> _1)
+	private void _0024pvA(List<ActionProcess> p1)
 	{
-		if (_0024mU)
+		if (_0024XU)
 		{
 			return;
 		}
-		foreach (ActionProcess item in _1)
+		foreach (ActionProcess item in p1)
 		{
-			m_compProcessQueue._0024yDC(item);
+			m_compProcessQueue._0024TEC(item);
 		}
 	}
 
-	private void _0024VUA(BattleRecord _1, bool _1)
+	private void _0024PvA(BattleRecord p1, bool p2)
 	{
-		if (!_0024mU)
+		if (!_0024XU)
 		{
-			m_compFight._0024iZC(BattleViewProcessType.BattleEnding);
+			m_compFight._0024jAd(BattleViewProcessType.BattleEnding);
 		}
 	}
 
-	private void _0024wUA(BattleRecord _1)
+	private void _0024qvA(BattleRecord p1)
 	{
 	}
 
-	private void _0024WUA(Battle4CutScene _1)
+	private void _0024QvA(Battle4CutScene p1)
 	{
-		if (_0024kU)
+		if (_0024VU)
 		{
-			_1._0024Wcd();
+			p1._0024Ydd();
 		}
 	}
 
-	private void _0024xUA()
+	private void _0024rvA()
 	{
 	}
 
-	public bool _0024xBd()
+	public bool _0024yCd()
 	{
-		return _0024lU;
+		return _0024WU;
 	}
 
-	public bool _0024XBd()
+	public bool _0024YCd()
 	{
-		return _0024LU;
+		return _0024xU;
 	}
 
-	public bool _0024yBd()
+	public bool _0024zCd()
 	{
-		return _0024JU;
+		return _0024vU;
 	}
 
-	public bool _0024YBd()
+	public bool _0024ZCd()
 	{
-		return _0024kU;
+		return _0024VU;
 	}
 
-	public BattleRecord _0024zBd()
+	public BattleRecord _0024add()
 	{
-		return _0024HU;
+		return _0024tU;
 	}
 
-	public int _0024ZBd()
+	public int _0024Add()
 	{
-		return _0024KU;
+		return _0024wU;
 	}
 
-	public FightCmd _0024acd()
+	public FightCmd _0024bdd()
 	{
 		FightCmd result = null;
-		if (_0024KU < _0024HU._0024aEb())
+		if (_0024wU < _0024tU._0024gfb())
 		{
-			result = _0024HU._0024Zeb(_0024KU++);
+			result = _0024tU._0024Ffb(_0024wU++);
 		}
 		return result;
 	}
 
-	private FightCmd _0024XUA()
+	private FightCmd _0024RvA()
 	{
 		FightCmd result = null;
-		if (_0024KU < _0024HU._0024aEb())
+		if (_0024wU < _0024tU._0024gfb())
 		{
-			result = _0024HU._0024Zeb(_0024KU);
+			result = _0024tU._0024Ffb(_0024wU);
 		}
 		return result;
 	}
 
-	protected virtual void _0024Acd(BattleTeamBase _1)
+	protected virtual void _0024Bdd(BattleTeamBase p1)
 	{
-		if (_0024xBd())
+		if (_0024yCd())
 		{
 			return;
 		}
-		if (_1._0024quC() && !_1._0024MHA())
+		if (p1._0024QvC() && !p1._0024biA())
 		{
-			if (_0024XUA() == null)
+			if (_0024RvA() == null)
 			{
-				BattleActorChar battleActorChar = _1._0024kHA() as BattleActorChar;
-				FightCmd fightCmd = m_compFight._0024yYC(_1._0024oHA(), battleActorChar);
-				fightCmd.m_extraInfo.m_battleTeamType = _1._0024hHA();
-				fightCmd.m_extraInfo.m_curTurn = m_compFight._0024izC();
-				m_compFight._0024IZC(fightCmd);
-				if (_0024iU && !m_compFight._0024GzC())
+				BattleActorChar p2 = p1._0024YHA() as BattleActorChar;
+				FightCmd fightCmd = m_compFight._0024zZC(p1._0024CiA(), p2);
+				fightCmd.m_extraInfo.m_battleTeamType = p1._0024VHA();
+				fightCmd.m_extraInfo.m_curTurn = m_compFight._0024jad();
+				m_compFight._0024JAd(fightCmd);
+				if (_0024TU && !m_compFight._0024Had())
 				{
-					_0024IU = true;
+					_0024uU = true;
 				}
 				else
 				{
-					_0024YUA();
+					_0024SvA();
 				}
 				return;
 			}
-			if (_0024bcd())
+			if (_0024cdd())
 			{
-				BattleActorChar battleActorChar2 = _1._0024kHA() as BattleActorChar;
-				FightCmd fightCmd2 = m_compFight._0024yYC(_1._0024oHA(), battleActorChar2);
+				BattleActorChar p3 = p1._0024YHA() as BattleActorChar;
+				FightCmd fightCmd2 = m_compFight._0024zZC(p1._0024CiA(), p3);
 				if (fightCmd2 != null)
 				{
-					FightCmd fightCmd3 = _0024XUA();
+					FightCmd fightCmd3 = _0024RvA();
 					if (fightCmd3 != null && !fightCmd2.Equals(fightCmd3))
 					{
-						DebugUtility._0024Qdb("BattleCompRebuild::OnWaitInput expectFightCmd:{0} != fightCmd:{1}", fightCmd2, fightCmd3);
+						DebugUtility._0024wDb("BattleCompRebuild::OnWaitInput expectFightCmd:{0} != fightCmd:{1}", fightCmd2, fightCmd3);
 					}
 				}
 			}
 		}
-		_0024yUA();
+		_0024svA();
 	}
 
-	protected virtual bool _0024bcd()
+	protected virtual bool _0024cdd()
 	{
-		if (_0024iU)
+		if (_0024TU)
 		{
-			return _0024MU++ % m_aiFightCmdCheckFrequency == 0;
+			return _0024yU++ % m_aiFightCmdCheckFrequency == 0;
 		}
 		return false;
 	}
 
-	protected void _0024yUA()
+	protected void _0024svA()
 	{
-		FightCmd fightCmd = _0024acd();
+		FightCmd fightCmd = _0024bdd();
 		if (fightCmd != null)
 		{
-			if (fightCmd.m_cmdType == FightCmdType.GMCmd && !_0024nU)
+			if (fightCmd.m_cmdType == FightCmdType.GMCmd && !_0024YU)
 			{
-				DebugUtility._0024rdb("TryExecFightCmdFromRecord m_enableFightGMCmd is false, cmd:{0}", fightCmd);
-				_0024YUA();
+				DebugUtility._0024WDb("TryExecFightCmdFromRecord m_enableFightGMCmd is false, cmd:{0}", fightCmd);
+				_0024SvA();
 			}
 			else
 			{
-				m_compFight._0024IZC(fightCmd);
+				m_compFight._0024JAd(fightCmd);
 			}
 		}
-		else if (_0024iU && !m_compFight._0024GzC())
+		else if (_0024TU && !m_compFight._0024Had())
 		{
-			_0024IU = true;
+			_0024uU = true;
 		}
 		else
 		{
-			_0024YUA();
+			_0024SvA();
 		}
 	}
 
-	private void _0024YUA()
+	private void _0024SvA()
 	{
-		if (!_0024lU)
+		if (!_0024WU)
 		{
-			_0024lU = true;
-			_0024Bcd();
+			_0024WU = true;
+			_0024Cdd();
 		}
 	}
 
-	protected virtual void _0024Bcd()
+	protected virtual void _0024Cdd()
 	{
-		_0024pUA();
+		_0024jvA();
 	}
 
-	protected virtual void _0024ccd()
+	protected virtual void _0024ddd()
 	{
-		_0024OUA();
+		_0024IvA();
 	}
 
-	private void _0024zUA()
+	private void _0024tvA()
 	{
-		if (_0024xBd())
+		if (_0024yCd())
 		{
 			return;
 		}
-		FightCmd fightCmd = _0024acd();
+		FightCmd fightCmd = _0024bdd();
 		if (fightCmd != null)
 		{
 			if (fightCmd.m_cmdType == FightCmdType.Choose)
 			{
-				m_compChoose._0024fFd(0, fightCmd.m_param1, fightCmd.m_param2);
+				m_compChoose._0024hGd(0, fightCmd.m_param1, fightCmd.m_param2);
 				return;
 			}
 			if (fightCmd.m_cmdType == FightCmdType.GiveUp)
 			{
-				m_compFight._0024MQA(fightCmd);
-				m_compChoose._0024FFd();
+				m_compFight._0024FrA(fightCmd);
+				m_compChoose._0024HGd();
 			}
-			DebugUtility._0024Qdb("BattleCompRebuild.OnWait4ChooseConfirm, cmd:{0}", fightCmd.ToString());
+			DebugUtility._0024wDb("BattleCompRebuild.OnWait4ChooseConfirm, cmd:{0}", fightCmd.ToString());
 		}
 		else
 		{
-			_0024YUA();
+			_0024SvA();
 		}
 	}
 
-	public void _0024Ccd()
+	public void _0024Ddd()
 	{
-		_0024lU = false;
-		_0024LU = false;
-		_0024yUA();
+		_0024WU = false;
+		_0024xU = false;
+		_0024svA();
 		m_compBasicCtx._0024mh();
-		_0024ccd();
+		_0024ddd();
 	}
 }

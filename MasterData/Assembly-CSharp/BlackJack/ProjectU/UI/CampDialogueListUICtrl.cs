@@ -57,63 +57,63 @@ public class CampDialogueListUICtrl : UIControllerBase
 	{
 		if (m_uiControllerState != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiControllerState, "Close", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiControllerState, "Close", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: true);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
-	public void Show(CampCharacter _1)
+	public void Show(CampCharacter p1)
 	{
 		m_uiControllerState.SetToUIStateExtra("Show");
 		for (int i = 0; i < DlgListItem.Count; i++)
 		{
-			if (i >= _1.AvailableOpes.Count)
+			if (i >= p1.AvailableOpes.Count)
 			{
-				DlgListItem.get_Item(i).gameObject.SetActiveSafely(_1: false);
+				DlgListItem.get_Item(i).gameObject.SetActiveSafely(p2: false);
 				continue;
 			}
-			DlgListItem.get_Item(i).gameObject.SetActiveSafely(_1: true);
-			DlgListItem.get_Item(i).ShowDialogue(_1.AvailableOpes.get_Item(i));
+			DlgListItem.get_Item(i).gameObject.SetActiveSafely(p2: true);
+			DlgListItem.get_Item(i).ShowDialogue(p1.AvailableOpes.get_Item(i));
 		}
-		m_ActorWraper.SetActor(_1.CharacterID, EFlatActorRootType.None);
+		m_ActorWraper.SetActor(p1.CharacterID, EFlatActorRootType.None);
 		m_ActorCommonState.SetToUIStateExtra("Show");
-		if (string.IsNullOrEmpty(_1.Config.DialogueQuitTitle))
+		if (string.IsNullOrEmpty(p1.Config.DialogueQuitTitle))
 		{
-			m_btnQuit.SetActiveSafely(_1: false);
+			m_btnQuit.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_btnQuit.SetActiveSafely(_1: true);
+			m_btnQuit.SetActiveSafely(p2: true);
 		}
 	}
 
-	public void ShowActivity(ActivityCampCharacter _1)
+	public void ShowActivity(ActivityCampCharacter p1)
 	{
 		m_uiControllerState.SetToUIStateExtra("Show");
 		for (int i = 0; i < DlgListItem.Count; i++)
 		{
-			if (i >= _1.AvailableOpes.Count)
+			if (i >= p1.AvailableOpes.Count)
 			{
-				DlgListItem.get_Item(i).gameObject.SetActiveSafely(_1: false);
+				DlgListItem.get_Item(i).gameObject.SetActiveSafely(p2: false);
 				continue;
 			}
-			DlgListItem.get_Item(i).gameObject.SetActiveSafely(_1: true);
-			DlgListItem.get_Item(i).ShowActivityDialogue(_1.AvailableOpes.get_Item(i));
+			DlgListItem.get_Item(i).gameObject.SetActiveSafely(p2: true);
+			DlgListItem.get_Item(i).ShowActivityDialogue(p1.AvailableOpes.get_Item(i));
 		}
-		m_ActorWraper.SetActor(_1.CharacterID, EFlatActorRootType.None);
+		m_ActorWraper.SetActor(p1.CharacterID, EFlatActorRootType.None);
 		m_ActorCommonState.SetToUIStateExtra("Show");
-		if (string.IsNullOrEmpty(_1.Config.DialogueQuitTitle))
+		if (string.IsNullOrEmpty(p1.Config.DialogueQuitTitle))
 		{
-			m_btnQuit.SetActiveSafely(_1: false);
+			m_btnQuit.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_btnQuit.SetActiveSafely(_1: true);
+			m_btnQuit.SetActiveSafely(p2: true);
 		}
 	}
 }

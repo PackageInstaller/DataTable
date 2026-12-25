@@ -37,11 +37,11 @@ public sealed class ProCliqueChallengeSMatchChallengeInfo : IMessage<ProCliqueCh
 	}
 
 	[DebuggerNonUserCode]
-	public ProCliqueChallengeSMatchChallengeInfo(ProCliqueChallengeSMatchChallengeInfo _1)
+	public ProCliqueChallengeSMatchChallengeInfo(ProCliqueChallengeSMatchChallengeInfo p1)
 		: this()
 	{
-		ChallengeRewards_ = _1.ChallengeRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ChallengeRewards_ = p1.ChallengeRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class ProCliqueChallengeSMatchChallengeInfo : IMessage<ProCliqueCh
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCliqueChallengeSMatchChallengeInfo);
+		return Equals(p1 as ProCliqueChallengeSMatchChallengeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCliqueChallengeSMatchChallengeInfo _1)
+	public bool Equals(ProCliqueChallengeSMatchChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!ChallengeRewards.Equals(_1.ChallengeRewards))
+		if (!ChallengeRewards.Equals(p1.ChallengeRewards))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class ProCliqueChallengeSMatchChallengeInfo : IMessage<ProCliqueCh
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		ChallengeRewards_.WriteTo(_1, _map_ChallengeRewards_codec);
+		ChallengeRewards_.WriteTo(p1, _map_ChallengeRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class ProCliqueChallengeSMatchChallengeInfo : IMessage<ProCliqueCh
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCliqueChallengeSMatchChallengeInfo _1)
+	public void MergeFrom(ProCliqueChallengeSMatchChallengeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ChallengeRewards_.Add(_1.ChallengeRewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ChallengeRewards_.Add(p1.ChallengeRewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				ChallengeRewards_.AddEntriesFrom(_1, _map_ChallengeRewards_codec);
+				ChallengeRewards_.AddEntriesFrom(p1, _map_ChallengeRewards_codec);
 			}
 		}
 	}

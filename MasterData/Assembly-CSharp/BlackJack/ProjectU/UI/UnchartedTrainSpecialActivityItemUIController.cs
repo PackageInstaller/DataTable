@@ -18,17 +18,17 @@ public class UnchartedTrainSpecialActivityItemUIController : UnchartedTrainItemU
 		UnchartedBtnConfig = GetComponent<UnchartedSpecialActivityButtonConfig>();
 	}
 
-	public override void UpdateView(ConfigDataSecretsInfo _1)
+	public override void UpdateView(ConfigDataSecretsInfo p1)
 	{
-		m_info = _1;
+		m_info = p1;
 		m_isUnlocked = false;
 		if (UnchartedBtnConfig != null)
 		{
-			m_isUnlocked = GameStaticVar.gamePlayer._0024bUD(UnchartedBtnConfig.gameFuncType, out m_errorCode);
+			m_isUnlocked = GameStaticVar.gamePlayer._0024dVD(UnchartedBtnConfig.gameFuncType, out m_errorCode);
 		}
 		m_newChapterTag.SetActiveSafely(SouShenUIUtility.ShowNewChapterTag());
 		m_highLightStateCtrl.SetToUIStateExtra("Hide");
-		m_greyStateCtrl.SetToUIStateExtra(m_isUnlocked ? "Normal" : "Grey", true);
+		m_greyStateCtrl.SetToUIStateExtra(m_isUnlocked ? "Normal" : "Grey", p2: true);
 	}
 
 	public override bool CheckActive()
@@ -42,18 +42,18 @@ public class UnchartedTrainSpecialActivityItemUIController : UnchartedTrainItemU
 
 	public override void UpdateRedMark()
 	{
-		bool flag = false;
+		bool p = false;
 		if (m_info != null)
 		{
 			if (m_info.CopyType == SecretsCopyType.SecretsCopyType_SouShen)
 			{
-				flag = SouShenEntryUITask.HasRootRedPoint();
+				p = SouShenEntryUITask.HasRootRedPoint();
 			}
 			else
 			{
-				flag = ((m_info.CopyType != SecretsCopyType.SecretsCopyType_GDTribulation) ? UnchartedUIUtility.NeedShowRedMarkOnSpecialTopType(m_info.ID) : GDTribulationMainUtil.UpdateRedPoint(m_info.Params.GetValueSafely(0, 0)));
+				p = ((m_info.CopyType != SecretsCopyType.SecretsCopyType_GDTribulation) ? UnchartedUIUtility.NeedShowRedMarkOnSpecialTopType(m_info.ID) : GDTribulationMainUtil.UpdateRedPoint(m_info.Params.GetValueSafely(0, 0)));
 			}
 		}
-		m_redMark.SetActiveSafely(flag);
+		m_redMark.SetActiveSafely(p);
 	}
 }

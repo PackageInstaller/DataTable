@@ -6,8 +6,8 @@ public class ActionProcessActionPointUpdate : ActionProcess
 {
 	public int m_actionPoint;
 
-	public ActionProcessActionPointUpdate(int _1)
-		: base(_1)
+	public ActionProcessActionPointUpdate(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ActionPointUpdate;
 	}

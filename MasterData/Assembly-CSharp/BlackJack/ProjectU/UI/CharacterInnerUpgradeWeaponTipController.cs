@@ -84,93 +84,93 @@ public class CharacterInnerUpgradeWeaponTipController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(ENInnerPipeLineMaskType _1, object _1, int _1, Action _1 = null)
+	public void UpdateView(ENInnerPipeLineMaskType p1, object p2, int p3, Action p4 = null)
 	{
-		OnTipPanelClose = _1;
-		m_TipType = _1;
-		if (_1 != null)
+		OnTipPanelClose = p4;
+		m_TipType = p1;
+		if (p2 != null)
 		{
-			string text = string.Empty;
-			ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = ((_1 == ENInnerPipeLineMaskType.ShowTipInnerInfo) ? (_1 as ConfigDataInnerPowerUnitInfo) : null);
-			InnerPowerSkillInfo innerPowerSkillInfo = ((_1 == ENInnerPipeLineMaskType.ShowTipDSkill) ? (_1 as InnerPowerSkillInfo) : null);
-			InnerPowerUnitTypeWrap innerPowerUnitTypeWrap = ((_1 == ENInnerPipeLineMaskType.ShowTipDSkill) ? InnerPowerUnitTypeWrap.DSKILL : CharacterInnerUIUtil.GetInnerTypeWrap(_1, configDataInnerPowerUnitInfo));
+			string p5 = string.Empty;
+			ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = ((p1 == ENInnerPipeLineMaskType.ShowTipInnerInfo) ? (p2 as ConfigDataInnerPowerUnitInfo) : null);
+			InnerPowerSkillInfo innerPowerSkillInfo = ((p1 == ENInnerPipeLineMaskType.ShowTipDSkill) ? (p2 as InnerPowerSkillInfo) : null);
+			InnerPowerUnitTypeWrap innerPowerUnitTypeWrap = ((p1 == ENInnerPipeLineMaskType.ShowTipDSkill) ? InnerPowerUnitTypeWrap.DSKILL : CharacterInnerUIUtil.GetInnerTypeWrap(p3, configDataInnerPowerUnitInfo));
 			switch (innerPowerUnitTypeWrap)
 			{
 			case InnerPowerUnitTypeWrap.Buff:
-				text = "AbilitySimple";
+				p5 = "AbilitySimple";
 				CharacterUtil.ShowPropertyGroup(PropertyGroup, configDataInnerPowerUnitInfo.Properties);
 				BuffInfoTextParent.anchoredPosition = new Vector2(BuffInfoTextParent.anchoredPosition.x, 0f);
 				CharacterInnerUIUtil.UpdateBuffTool(configDataInnerPowerUnitInfo.BuffId, BuffInfoDescText, NameText);
 				break;
 			case InnerPowerUnitTypeWrap.BattleAssit:
-				text = "AbilitySimple";
+				p5 = "AbilitySimple";
 				CharacterUtil.ShowPropertyGroup(PropertyGroup, configDataInnerPowerUnitInfo.Properties);
 				BuffInfoTextParent.anchoredPosition = new Vector2(BuffInfoTextParent.anchoredPosition.x, 0f);
 				CharacterInnerUIUtil.UpdateBattleAssitTool(configDataInnerPowerUnitInfo.BattleAssistId, BuffInfoDescText, NameText);
 				break;
 			case InnerPowerUnitTypeWrap.SSKILL:
 			{
-				text = "Ability";
+				p5 = "Ability";
 				CharacterUtil.ShowPropertyGroup(PropertyGroup, configDataInnerPowerUnitInfo.Properties);
-				InnerPowerSkillInfo innerSkill = CharacterInnerUIUtil.GetInnerSkill(_1, configDataInnerPowerUnitInfo);
+				InnerPowerSkillInfo innerSkill = CharacterInnerUIUtil.GetInnerSkill(p3, configDataInnerPowerUnitInfo);
 				UpdateSkillTip(innerSkill.Id, innerSkill.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
 				break;
 			}
 			case InnerPowerUnitTypeWrap.DSKILL:
-				text = "Skill";
+				p5 = "Skill";
 				UpdateSkillTip(innerPowerSkillInfo.Id, innerPowerSkillInfo.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
 				break;
 			case InnerPowerUnitTypeWrap.PropertyExt:
 			case InnerPowerUnitTypeWrap.WeaponLevel:
 			{
-				text = "AllAttributes";
+				p5 = "AllAttributes";
 				CharacterUtil.ShowPropertyGroup(PropertyGroup, configDataInnerPowerUnitInfo.Properties);
-				string text2 = ((innerPowerUnitTypeWrap == InnerPowerUnitTypeWrap.PropertyExt) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerPropertyExt) : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VarstrInfo_3), configDataInnerPowerUnitInfo.WeaponLevel));
-				PassiveInfoText.text = text2;
+				string text = ((innerPowerUnitTypeWrap == InnerPowerUnitTypeWrap.PropertyExt) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerPropertyExt) : string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_VarstrInfo_3), configDataInnerPowerUnitInfo.WeaponLevel));
+				PassiveInfoText.text = text;
 				break;
 			}
 			case InnerPowerUnitTypeWrap.Property:
-				text = "Attributes";
+				p5 = "Attributes";
 				CharacterUtil.ShowPropertyGroup(PropertyGroup, configDataInnerPowerUnitInfo.Properties);
 				break;
 			}
-			FunCtrl.SetToUIStateExtra(text);
-			InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(_1, configDataInnerPowerUnitInfo);
+			FunCtrl.SetToUIStateExtra(p5);
+			InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(p3, configDataInnerPowerUnitInfo);
 			ClaimText1.SetTextSafely(string.Empty);
-			ClaimText2.SetTextSafely(CharacterInnerUIUtil.InnerLevel2Str(_1, configDataInnerPowerUnitInfo));
-			ClaimText2.SetColorSafely((CharacterInnerUIUtil.GetCurInnerLevel(_1, innerPowerBranch) >= CharacterInnerUIUtil.GetInnerLevel(_1, configDataInnerPowerUnitInfo)) ? CharacterInnerUIUtil.TextActiveColor : CharacterInnerUIUtil.TextNoActiveColor);
-			List<InnerDSkillInfo> innerDSkillInfos = CharacterInnerUIUtil.GetInnerDSkillInfos(_1, innerPowerSkillInfo);
+			ClaimText2.SetTextSafely(CharacterInnerUIUtil.InnerLevel2Str(p3, configDataInnerPowerUnitInfo));
+			ClaimText2.SetColorSafely((CharacterInnerUIUtil.GetCurInnerLevel(p3, innerPowerBranch) >= CharacterInnerUIUtil.GetInnerLevel(p3, configDataInnerPowerUnitInfo)) ? CharacterInnerUIUtil.TextActiveColor : CharacterInnerUIUtil.TextNoActiveColor);
+			List<InnerDSkillInfo> innerDSkillInfos = CharacterInnerUIUtil.GetInnerDSkillInfos(p3, innerPowerSkillInfo);
 			if (innerDSkillInfos.Count > 1)
 			{
-				InnerPowerBranch innerPowerBranch2 = CharacterInnerUIUtil.GetInnerPowerBranch(_1, innerDSkillInfos.get_Item(0).InnerInfo);
-				InnerPowerBranch innerPowerBranch3 = CharacterInnerUIUtil.GetInnerPowerBranch(_1, innerDSkillInfos.get_Item(1).InnerInfo);
-				ClaimText1.SetTextSafely(CharacterInnerUIUtil.InnerLevel2Str(_1, innerDSkillInfos.get_Item(0).InnerInfo));
-				ClaimText2.SetTextSafely(CharacterInnerUIUtil.InnerLevel2Str(_1, innerDSkillInfos.get_Item(1).InnerInfo));
-				ClaimText1.SetColorSafely((CharacterInnerUIUtil.GetCurInnerLevel(_1, innerPowerBranch2) >= CharacterInnerUIUtil.GetInnerLevel(_1, innerDSkillInfos.get_Item(0).InnerInfo)) ? CharacterInnerUIUtil.TextActiveColor : CharacterInnerUIUtil.TextNoActiveColor);
-				ClaimText2.SetColorSafely((CharacterInnerUIUtil.GetCurInnerLevel(_1, innerPowerBranch3) >= CharacterInnerUIUtil.GetInnerLevel(_1, innerDSkillInfos.get_Item(1).InnerInfo)) ? CharacterInnerUIUtil.TextActiveColor : CharacterInnerUIUtil.TextNoActiveColor);
+				InnerPowerBranch innerPowerBranch2 = CharacterInnerUIUtil.GetInnerPowerBranch(p3, innerDSkillInfos.get_Item(0).InnerInfo);
+				InnerPowerBranch innerPowerBranch3 = CharacterInnerUIUtil.GetInnerPowerBranch(p3, innerDSkillInfos.get_Item(1).InnerInfo);
+				ClaimText1.SetTextSafely(CharacterInnerUIUtil.InnerLevel2Str(p3, innerDSkillInfos.get_Item(0).InnerInfo));
+				ClaimText2.SetTextSafely(CharacterInnerUIUtil.InnerLevel2Str(p3, innerDSkillInfos.get_Item(1).InnerInfo));
+				ClaimText1.SetColorSafely((CharacterInnerUIUtil.GetCurInnerLevel(p3, innerPowerBranch2) >= CharacterInnerUIUtil.GetInnerLevel(p3, innerDSkillInfos.get_Item(0).InnerInfo)) ? CharacterInnerUIUtil.TextActiveColor : CharacterInnerUIUtil.TextNoActiveColor);
+				ClaimText2.SetColorSafely((CharacterInnerUIUtil.GetCurInnerLevel(p3, innerPowerBranch3) >= CharacterInnerUIUtil.GetInnerLevel(p3, innerDSkillInfos.get_Item(1).InnerInfo)) ? CharacterInnerUIUtil.TextActiveColor : CharacterInnerUIUtil.TextNoActiveColor);
 			}
 		}
 	}
 
-	private void UpdateSkillTip(int _1, SkillTypeEnum _1)
+	private void UpdateSkillTip(int p1, SkillTypeEnum p2)
 	{
-		SkillUIInfo skillUIInfo = new SkillUIInfo(_1, _1);
+		SkillUIInfo p3 = new SkillUIInfo(p1, p2);
 		SkillDescParent.anchoredPosition = new Vector2(SkillDescParent.anchoredPosition.x, 0f);
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, CostGroup, NameText, SkillDesc);
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, CDText, TypeText, RangeText, SelectRangeText);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p3, CostGroup, NameText, SkillDesc);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p3, CDText, TypeText, RangeText, SelectRangeText);
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("skill"))
+		if (p1.Equals("skill"))
 		{
 			float width = transform.GetComponent<RectTransform>().rect.width;
-			CommonSkillSimpleDescUIController.ShowSkillDesc(_1, transform.parent, new Vector2((0f - width) / 2f, 0f));
+			CommonSkillSimpleDescUIController.ShowSkillDesc(p2, transform.parent, new Vector2((0f - width) / 2f, 0f));
 		}
-		else if (_1.Equals("buff"))
+		else if (p1.Equals("buff"))
 		{
 			float width2 = transform.GetComponent<RectTransform>().rect.width;
-			CommonSkillSimpleDescUIController.ShowBuffDesc(_1, transform.parent, new Vector2((0f - width2) / 2f, 0f));
+			CommonSkillSimpleDescUIController.ShowBuffDesc(p2, transform.parent, new Vector2((0f - width2) / 2f, 0f));
 		}
 	}
 }

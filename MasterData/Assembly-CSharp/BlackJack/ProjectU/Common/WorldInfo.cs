@@ -10,10 +10,10 @@ public class WorldInfo
 
 	public ConfigDataWorldMapInfo m_config;
 
-	public WorldInfo(int _1)
+	public WorldInfo(int p1)
 	{
-		m_id = _1;
-		m_config = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(_1);
+		m_id = p1;
+		m_config = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p1);
 		m_playerStayWayPointId = m_config.StartWayPoint;
 	}
 }

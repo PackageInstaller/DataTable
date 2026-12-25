@@ -82,87 +82,87 @@ public class ReinforceFormationUICtrl : UIControllerBase
 			m_itemPool[i] = reinforceFormationItemUICtrl;
 		}
 		m_tipButton.OnClick.AddListener(OnTipClick);
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(GetComponent<PrefabResourceContainer>().GetAsset<GameObject>("YuanxipanelPrefab"), m_skillDetailParent);
-		m_skillDescUICtrl = gameObject.AddPrefabController<CommonReinforceSkillDescUIController>();
-		m_skillDescUICtrl.ShowOrHidePanel(_1: false, null, _1: true);
-		m_skillDescUICtrl.DisablePointClose(_1: true);
+		GameObject p = GameObjectInstanteUtil.Instantiate(GetComponent<PrefabResourceContainer>().GetAsset<GameObject>("YuanxipanelPrefab"), m_skillDetailParent);
+		m_skillDescUICtrl = p.AddPrefabController<CommonReinforceSkillDescUIController>();
+		m_skillDescUICtrl.ShowOrHidePanel(p1: false, null, p3: true);
+		m_skillDescUICtrl.DisablePointClose(p1: true);
 		m_skillDescUICtrl.EventOnEquipOrRemoveSkill += EquipOrRemoveSkill;
 		m_dragItem = m_dragGo.gameObject.AddPrefabController<ReinforceDragUICtrl>();
-		m_dragItem.SetActiveSafely(_1: false);
+		m_dragItem.SetActiveSafely(p2: false);
 		m_blackBtn.OnClick.AddListener(OnCloseClick);
 	}
 
-	public void ShowOrHide(bool _1)
+	public void ShowOrHide(bool p1)
 	{
-		m_isShow = _1;
-		m_mainState.SetToUIStateExtra(_1 ? "show" : "close");
-		if (!_1)
+		m_isShow = p1;
+		m_mainState.SetToUIStateExtra(p1 ? "show" : "close");
+		if (!p1)
 		{
-			m_skillDescUICtrl.ShowOrHidePanel(_1: false, null, _1: false);
+			m_skillDescUICtrl.ShowOrHidePanel(p1: false);
 		}
 	}
 
-	public void UpdateView(List<PlayerTeamBattleFormationInfo.ReInforceItem> _1)
+	public void UpdateView(List<PlayerTeamBattleFormationInfo.ReInforceItem> p1)
 	{
 		if (m_isShow)
 		{
 			for (int i = 0; i < ConstDefine.ReinforceHeroNum; i++)
 			{
-				PlayerTeamBattleFormationInfo.ReInforceItem reInforceItem = ((_1.Count <= i) ? null : _1.get_Item(i));
-				m_itemPool[i].UpdateInfo(reInforceItem);
+				PlayerTeamBattleFormationInfo.ReInforceItem p2 = ((p1.Count <= i) ? null : p1.get_Item(i));
+				m_itemPool[i].UpdateInfo(p2);
 			}
 		}
 	}
 
-	public void ShowSkillDetailInfo(int _1, int _1, int _1, int _1, bool _1 = true)
+	public void ShowSkillDetailInfo(int p1, int p2, int p3, int p4, bool p5 = true)
 	{
 		ReinforceFormationItemUICtrl[] itemPool = m_itemPool;
 		for (int i = 0; i < itemPool.Length; i++)
 		{
-			itemPool[i].UpdateSelectInfo(_1);
+			itemPool[i].UpdateSelectInfo(p1);
 		}
 		if (m_curSelectReinforceItem == null)
 		{
 			m_curSelectReinforceItem = new PlayerTeamBattleFormationInfo.ReInforceItem();
 		}
-		m_curSelectReinforceItem.m_charId = _1;
-		m_curSelectReinforceItem.m_skillId = _1;
-		m_curSelectReinforceItem.m_skinId = _1;
-		m_curSelectReinforceItem.m_star = _1;
-		m_skillDescUICtrl.ShowOrHidePanel(_1 != 0);
-		if (_1 != 0)
+		m_curSelectReinforceItem.m_charId = p1;
+		m_curSelectReinforceItem.m_skillId = p2;
+		m_curSelectReinforceItem.m_skinId = p3;
+		m_curSelectReinforceItem.m_star = p4;
+		m_skillDescUICtrl.ShowOrHidePanel(p1 != 0);
+		if (p1 != 0)
 		{
-			m_skillDescUICtrl.ShowSkillDesc(_1, _1, _1, _1, null);
-			m_skillDescUICtrl.ShowNotLearnedGroup(_1);
-			if (_1)
+			m_skillDescUICtrl.ShowSkillDesc(p2, p1, p3, p4, null);
+			m_skillDescUICtrl.ShowNotLearnedGroup(p5);
+			if (p5)
 			{
-				bool flag = ReinforceHelper._0024nvb(_1);
-				m_skillDescUICtrl.ShowEquipBtnGroup(flag);
+				bool p6 = ReinforceHelper._0024UVb(p1);
+				m_skillDescUICtrl.ShowEquipBtnGroup(p6);
 			}
 		}
 	}
 
-	public void UpdateDragItemInfo(int _1, int _1, int _1, int _1)
+	public void UpdateDragItemInfo(int p1, int p2, int p3, int p4)
 	{
 		if (!(m_dragItem == null))
 		{
-			m_dragItem.ReinforceItem.m_charId = _1;
-			m_dragItem.ReinforceItem.m_skillId = _1;
-			m_dragItem.ReinforceItem.m_skinId = _1;
-			m_dragItem.ReinforceItem.m_star = _1;
+			m_dragItem.ReinforceItem.m_charId = p1;
+			m_dragItem.ReinforceItem.m_skillId = p2;
+			m_dragItem.ReinforceItem.m_skinId = p3;
+			m_dragItem.ReinforceItem.m_star = p4;
 		}
 	}
 
-	public void FormationChanged(EBattleEventID _1)
+	public void FormationChanged(EBattleEventID p1)
 	{
 		if (!m_isShow)
 		{
 			return;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case EBattleEventID.ReInforceActorFormationRemove:
-			m_skillDescUICtrl.ShowOrHidePanel(_1: false, null, _1: false);
+			m_skillDescUICtrl.ShowOrHidePanel(p1: false);
 			if (m_curSelectReinforceItem != null)
 			{
 				m_curSelectReinforceItem.m_charId = (m_curSelectReinforceItem.m_skillId = 0);
@@ -178,17 +178,17 @@ public class ReinforceFormationUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnDragBegin(PlayerTeamBattleFormationInfo.ReInforceItem _1)
+	private void OnDragBegin(PlayerTeamBattleFormationInfo.ReInforceItem p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			IsDraging = true;
-			m_dragItem.UpdateInfo(_1);
-			m_dragItem.SetActiveSafely(_1: true);
+			m_dragItem.UpdateInfo(p1);
+			m_dragItem.SetActiveSafely(p2: true);
 		}
 	}
 
-	private void OnDraging(Vector2 _1)
+	private void OnDraging(Vector2 p1)
 	{
 		if (IsDraging)
 		{
@@ -200,29 +200,29 @@ public class ReinforceFormationUICtrl : UIControllerBase
 			{
 				m_canvasCamera = m_transform.GetComponentInParent<Camera>();
 			}
-			if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, _1, m_canvasCamera, out var localPoint))
+			if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, p1, m_canvasCamera, out var localPoint))
 			{
 				m_dragGo.anchoredPosition = localPoint;
 			}
 		}
 	}
 
-	public void OnDragEnd(Vector2 _1)
+	public void OnDragEnd(Vector2 p1)
 	{
 		bool activeSelf = m_dragItem.gameObject.activeSelf;
 		IsDraging = false;
-		m_dragItem.SetActiveSafely(_1: false);
+		m_dragItem.SetActiveSafely(p2: false);
 		if (ActionOnReinforceFormation == null)
 		{
 			return;
 		}
-		PlayerTeamBattleFormationInfo.ReInforceItem _2 = null;
+		PlayerTeamBattleFormationInfo.ReInforceItem p2 = null;
 		bool flag = false;
-		int num = (activeSelf ? m_dragItem.ReinforceItem.m_charId : 0);
+		int p3 = (activeSelf ? m_dragItem.ReinforceItem.m_charId : 0);
 		ReinforceFormationItemUICtrl[] itemPool = m_itemPool;
 		for (int i = 0; i < itemPool.Length; i++)
 		{
-			if (itemPool[i].IsDragInRect(_1, num, out _2))
+			if (itemPool[i].IsDragInRect(p1, p3, out p2))
 			{
 				flag = true;
 				break;
@@ -232,18 +232,18 @@ public class ReinforceFormationUICtrl : UIControllerBase
 		{
 			if (!activeSelf)
 			{
-				if (_2 != null)
+				if (p2 != null)
 				{
-					ActionOnReinforceFormation(3, m_dragItem.ReinforceItem, _2);
+					ActionOnReinforceFormation(3, m_dragItem.ReinforceItem, p2);
 				}
 				else
 				{
 					ActionOnReinforceFormation(0, m_dragItem.ReinforceItem, null);
 				}
 			}
-			else if (_2 != null)
+			else if (p2 != null)
 			{
-				ActionOnReinforceFormation(1, m_dragItem.ReinforceItem, _2);
+				ActionOnReinforceFormation(1, m_dragItem.ReinforceItem, p2);
 			}
 		}
 		else if (activeSelf)
@@ -260,23 +260,23 @@ public class ReinforceFormationUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnItemClick(PlayerTeamBattleFormationInfo.ReInforceItem _1)
+	private void OnItemClick(PlayerTeamBattleFormationInfo.ReInforceItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			ShowSkillDetailInfo(0, 0, 0, 0);
 		}
 		else
 		{
-			ShowSkillDetailInfo(_1.m_charId, _1.m_skillId, _1.m_skinId, _1.m_star);
+			ShowSkillDetailInfo(p1.m_charId, p1.m_skillId, p1.m_skinId, p1.m_star);
 		}
 	}
 
-	private void EquipOrRemoveSkill(bool _1)
+	private void EquipOrRemoveSkill(bool p1)
 	{
 		if (ActionOnReinforceFormation != null && m_curSelectReinforceItem != null && m_curSelectReinforceItem.m_charId != 0)
 		{
-			if (_1)
+			if (p1)
 			{
 				ActionOnReinforceFormation(0, m_curSelectReinforceItem, null);
 			}

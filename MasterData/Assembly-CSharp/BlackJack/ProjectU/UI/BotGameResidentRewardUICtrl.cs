@@ -39,24 +39,24 @@ public class BotGameResidentRewardUICtrl : UIControllerBase
 		m_pool.Setup(m_itemPrefab, m_itemPrefab.transform.parent.gameObject);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataBotGameEntryInfo _1)
+	public void UpdateView(ConfigDataBotGameEntryInfo p1)
 	{
-		if (_1 == null || _1.ResidentRewardInfo.IsNullOrEmpty())
+		if (p1 == null || p1.ResidentRewardInfo.IsNullOrEmpty())
 		{
 			return;
 		}
 		m_pool.Deactive();
-		foreach (int item in _1.ResidentRewardInfo)
+		foreach (int item in p1.ResidentRewardInfo)
 		{
 			m_pool.Allocate(out var _).UpdateInfo(item);
 		}
-		ConfigDataCharacterKillEffectInfo configDataCharacterKillEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterKillEffectInfo(_1.KillEffectId);
+		ConfigDataCharacterKillEffectInfo configDataCharacterKillEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterKillEffectInfo(p1.KillEffectId);
 		m_killFxName.SetTextSafely(configDataCharacterKillEffectInfo.Name);
 	}
 }

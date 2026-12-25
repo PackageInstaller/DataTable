@@ -28,7 +28,7 @@ public class DelegateMissionDataSectionBase : DataSection
 
 	public Dictionary<int, List<int>> m_delegateId2LastSetCharIds = new Dictionary<int, List<int>>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_DelegateMission;
 	}

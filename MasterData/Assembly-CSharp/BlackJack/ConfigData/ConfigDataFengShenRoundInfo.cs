@@ -228,7 +228,7 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024Shb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -243,7 +243,7 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string TitleStrKey
@@ -258,7 +258,7 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024Shb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFengShenRoundInfo()
@@ -266,25 +266,25 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFengShenRoundInfo(ConfigDataFengShenRoundInfo _1)
+	public ConfigDataFengShenRoundInfo(ConfigDataFengShenRoundInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NextRoundId_ = _1.NextRoundId_;
-		UnlockConditions_ = _1.UnlockConditions_.Clone();
-		InitTeamLevel_ = _1.InitTeamLevel_;
-		InitStar_ = _1.InitStar_;
-		IsSixSkillPoint_ = _1.IsSixSkillPoint_;
-		InitTrainingInstructions_ = _1.InitTrainingInstructions_.Clone();
-		LoopInitMorale_ = _1.LoopInitMorale_;
-		DailyAddGold_ = _1.DailyAddGold_;
-		MaxLoopCount_ = _1.MaxLoopCount_;
-		TrainingEventPoolId_ = _1.TrainingEventPoolId_;
-		PropertyGrade_ = _1.PropertyGrade_.Clone();
-		UnlockDescStrKey_ = _1.UnlockDescStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		TitleStrKey_ = _1.TitleStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NextRoundId_ = p1.NextRoundId_;
+		UnlockConditions_ = p1.UnlockConditions_.Clone();
+		InitTeamLevel_ = p1.InitTeamLevel_;
+		InitStar_ = p1.InitStar_;
+		IsSixSkillPoint_ = p1.IsSixSkillPoint_;
+		InitTrainingInstructions_ = p1.InitTrainingInstructions_.Clone();
+		LoopInitMorale_ = p1.LoopInitMorale_;
+		DailyAddGold_ = p1.DailyAddGold_;
+		MaxLoopCount_ = p1.MaxLoopCount_;
+		TrainingEventPoolId_ = p1.TrainingEventPoolId_;
+		PropertyGrade_ = p1.PropertyGrade_.Clone();
+		UnlockDescStrKey_ = p1.UnlockDescStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		TitleStrKey_ = p1.TitleStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -294,83 +294,83 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFengShenRoundInfo);
+		return Equals(p1 as ConfigDataFengShenRoundInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFengShenRoundInfo _1)
+	public bool Equals(ConfigDataFengShenRoundInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NextRoundId != _1.NextRoundId)
+		if (NextRoundId != p1.NextRoundId)
 		{
 			return false;
 		}
-		if (!UnlockConditions_.Equals(_1.UnlockConditions_))
+		if (!UnlockConditions_.Equals(p1.UnlockConditions_))
 		{
 			return false;
 		}
-		if (InitTeamLevel != _1.InitTeamLevel)
+		if (InitTeamLevel != p1.InitTeamLevel)
 		{
 			return false;
 		}
-		if (InitStar != _1.InitStar)
+		if (InitStar != p1.InitStar)
 		{
 			return false;
 		}
-		if (IsSixSkillPoint != _1.IsSixSkillPoint)
+		if (IsSixSkillPoint != p1.IsSixSkillPoint)
 		{
 			return false;
 		}
-		if (!InitTrainingInstructions_.Equals(_1.InitTrainingInstructions_))
+		if (!InitTrainingInstructions_.Equals(p1.InitTrainingInstructions_))
 		{
 			return false;
 		}
-		if (LoopInitMorale != _1.LoopInitMorale)
+		if (LoopInitMorale != p1.LoopInitMorale)
 		{
 			return false;
 		}
-		if (DailyAddGold != _1.DailyAddGold)
+		if (DailyAddGold != p1.DailyAddGold)
 		{
 			return false;
 		}
-		if (MaxLoopCount != _1.MaxLoopCount)
+		if (MaxLoopCount != p1.MaxLoopCount)
 		{
 			return false;
 		}
-		if (TrainingEventPoolId != _1.TrainingEventPoolId)
+		if (TrainingEventPoolId != p1.TrainingEventPoolId)
 		{
 			return false;
 		}
-		if (!PropertyGrade_.Equals(_1.PropertyGrade_))
+		if (!PropertyGrade_.Equals(p1.PropertyGrade_))
 		{
 			return false;
 		}
-		if (UnlockDescStrKey != _1.UnlockDescStrKey)
+		if (UnlockDescStrKey != p1.UnlockDescStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (TitleStrKey != _1.TitleStrKey)
+		if (TitleStrKey != p1.TitleStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -442,74 +442,74 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NextRoundId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(NextRoundId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(NextRoundId);
 		}
-		UnlockConditions_.WriteTo(_1, _repeated_UnlockConditions_codec);
+		UnlockConditions_.WriteTo(p1, _repeated_UnlockConditions_codec);
 		if (InitTeamLevel != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(InitTeamLevel);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(InitTeamLevel);
 		}
 		if (InitStar != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(InitStar);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(InitStar);
 		}
 		if (IsSixSkillPoint)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsSixSkillPoint);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsSixSkillPoint);
 		}
-		InitTrainingInstructions_.WriteTo(_1, _repeated_InitTrainingInstructions_codec);
+		InitTrainingInstructions_.WriteTo(p1, _repeated_InitTrainingInstructions_codec);
 		if (LoopInitMorale != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(LoopInitMorale);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(LoopInitMorale);
 		}
 		if (DailyAddGold != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(DailyAddGold);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(DailyAddGold);
 		}
 		if (MaxLoopCount != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(MaxLoopCount);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(MaxLoopCount);
 		}
 		if (TrainingEventPoolId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(TrainingEventPoolId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(TrainingEventPoolId);
 		}
-		PropertyGrade_.WriteTo(_1, _repeated_PropertyGrade_codec);
+		PropertyGrade_.WriteTo(p1, _repeated_PropertyGrade_codec);
 		if (UnlockDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(UnlockDescStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(UnlockDescStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(DescStrKey);
 		}
 		if (TitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(TitleStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(TitleStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -576,24 +576,24 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFengShenRoundInfo _1)
+	public void MergeFrom(ConfigDataFengShenRoundInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.NextRoundId != 0)
+		if (p1.NextRoundId != 0)
 		{
-			NextRoundId = _1.NextRoundId;
+			NextRoundId = p1.NextRoundId;
 		}
 		if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockConditions_ = CommonFields.TempConditionInfos;
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 			if (UnlockConditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -605,24 +605,24 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 		}
 		else
 		{
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 		}
-		if (_1.InitTeamLevel != 0)
+		if (p1.InitTeamLevel != 0)
 		{
-			InitTeamLevel = _1.InitTeamLevel;
+			InitTeamLevel = p1.InitTeamLevel;
 		}
-		if (_1.InitStar != 0)
+		if (p1.InitStar != 0)
 		{
-			InitStar = _1.InitStar;
+			InitStar = p1.InitStar;
 		}
-		if (_1.IsSixSkillPoint)
+		if (p1.IsSixSkillPoint)
 		{
-			IsSixSkillPoint = _1.IsSixSkillPoint;
+			IsSixSkillPoint = p1.IsSixSkillPoint;
 		}
 		if (InitTrainingInstructions_ == CommonFields.DefaultInts)
 		{
 			InitTrainingInstructions_ = CommonFields.TempInts;
-			InitTrainingInstructions_.Add(_1.InitTrainingInstructions_);
+			InitTrainingInstructions_.Add(p1.InitTrainingInstructions_);
 			if (InitTrainingInstructions_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -634,28 +634,28 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 		}
 		else
 		{
-			InitTrainingInstructions_.Add(_1.InitTrainingInstructions_);
+			InitTrainingInstructions_.Add(p1.InitTrainingInstructions_);
 		}
-		if (_1.LoopInitMorale != 0)
+		if (p1.LoopInitMorale != 0)
 		{
-			LoopInitMorale = _1.LoopInitMorale;
+			LoopInitMorale = p1.LoopInitMorale;
 		}
-		if (_1.DailyAddGold != 0)
+		if (p1.DailyAddGold != 0)
 		{
-			DailyAddGold = _1.DailyAddGold;
+			DailyAddGold = p1.DailyAddGold;
 		}
-		if (_1.MaxLoopCount != 0)
+		if (p1.MaxLoopCount != 0)
 		{
-			MaxLoopCount = _1.MaxLoopCount;
+			MaxLoopCount = p1.MaxLoopCount;
 		}
-		if (_1.TrainingEventPoolId != 0)
+		if (p1.TrainingEventPoolId != 0)
 		{
-			TrainingEventPoolId = _1.TrainingEventPoolId;
+			TrainingEventPoolId = p1.TrainingEventPoolId;
 		}
 		if (PropertyGrade_ == CommonFields.DefaultInts)
 		{
 			PropertyGrade_ = CommonFields.TempInts;
-			PropertyGrade_.Add(_1.PropertyGrade_);
+			PropertyGrade_.Add(p1.PropertyGrade_);
 			if (PropertyGrade_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -667,45 +667,45 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 		}
 		else
 		{
-			PropertyGrade_.Add(_1.PropertyGrade_);
+			PropertyGrade_.Add(p1.PropertyGrade_);
 		}
-		if (_1.UnlockDescStrKey.Length != 0)
+		if (p1.UnlockDescStrKey.Length != 0)
 		{
-			UnlockDescStrKey = _1.UnlockDescStrKey;
+			UnlockDescStrKey = p1.UnlockDescStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.TitleStrKey.Length != 0)
+		if (p1.TitleStrKey.Length != 0)
 		{
-			TitleStrKey = _1.TitleStrKey;
+			TitleStrKey = p1.TitleStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				NextRoundId = _1.ReadInt32();
+				NextRoundId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockConditions_ = CommonFields.TempConditionInfos;
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 					if (UnlockConditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -717,24 +717,24 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 				}
 				else
 				{
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 				}
 				break;
 			case 40u:
-				InitTeamLevel = _1.ReadInt32();
+				InitTeamLevel = p1.ReadInt32();
 				break;
 			case 48u:
-				InitStar = _1.ReadInt32();
+				InitStar = p1.ReadInt32();
 				break;
 			case 56u:
-				IsSixSkillPoint = _1.ReadBool();
+				IsSixSkillPoint = p1.ReadBool();
 				break;
 			case 64u:
 			case 66u:
 				if (InitTrainingInstructions_ == CommonFields.DefaultInts)
 				{
 					InitTrainingInstructions_ = CommonFields.TempInts;
-					InitTrainingInstructions_.AddEntriesFrom(_1, _repeated_InitTrainingInstructions_codec);
+					InitTrainingInstructions_.AddEntriesFrom(p1, _repeated_InitTrainingInstructions_codec);
 					if (InitTrainingInstructions_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -746,27 +746,27 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 				}
 				else
 				{
-					InitTrainingInstructions_.AddEntriesFrom(_1, _repeated_InitTrainingInstructions_codec);
+					InitTrainingInstructions_.AddEntriesFrom(p1, _repeated_InitTrainingInstructions_codec);
 				}
 				break;
 			case 72u:
-				LoopInitMorale = _1.ReadInt32();
+				LoopInitMorale = p1.ReadInt32();
 				break;
 			case 80u:
-				DailyAddGold = _1.ReadInt32();
+				DailyAddGold = p1.ReadInt32();
 				break;
 			case 88u:
-				MaxLoopCount = _1.ReadInt32();
+				MaxLoopCount = p1.ReadInt32();
 				break;
 			case 96u:
-				TrainingEventPoolId = _1.ReadInt32();
+				TrainingEventPoolId = p1.ReadInt32();
 				break;
 			case 104u:
 			case 106u:
 				if (PropertyGrade_ == CommonFields.DefaultInts)
 				{
 					PropertyGrade_ = CommonFields.TempInts;
-					PropertyGrade_.AddEntriesFrom(_1, _repeated_PropertyGrade_codec);
+					PropertyGrade_.AddEntriesFrom(p1, _repeated_PropertyGrade_codec);
 					if (PropertyGrade_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -778,17 +778,17 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 				}
 				else
 				{
-					PropertyGrade_.AddEntriesFrom(_1, _repeated_PropertyGrade_codec);
+					PropertyGrade_.AddEntriesFrom(p1, _repeated_PropertyGrade_codec);
 				}
 				break;
 			case 114u:
-				UnlockDescStrKey = string.Intern(_1.ReadString());
+				UnlockDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				TitleStrKey = string.Intern(_1.ReadString());
+				TitleStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

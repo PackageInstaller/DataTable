@@ -79,9 +79,9 @@ public class UniqueShadow : MonoBehaviour
 
 	private Matrix4x4 m_shadowSpaceMatrix;
 
-	public void SetDownscale(int _1)
+	public void SetDownscale(int p1)
 	{
-		m_downscale = _1;
+		m_downscale = p1;
 		if ((bool)m_shadowTexture)
 		{
 			ReleaseTarget();
@@ -246,19 +246,19 @@ public class UniqueShadow : MonoBehaviour
 		}
 	}
 
-	private void SetStaticShaderUniforms(Material _1)
+	private void SetStaticShaderUniforms(Material p1)
 	{
-		_1.SetTexture("u_UniqueShadowTextureFakePoint", ms_shadowTextureFakePoint);
+		p1.SetTexture("u_UniqueShadowTextureFakePoint", ms_shadowTextureFakePoint);
 		float num = (float)shadowMapSize;
 		float num2 = num / 2048f;
-		_1.SetVector("u_UniqueShadowFilterWidth", new Vector2(1f / (float)shadowMapSize, 1f / (float)shadowMapSize) * fallbackFilterWidth * num2);
+		p1.SetVector("u_UniqueShadowFilterWidth", new Vector2(1f / (float)shadowMapSize, 1f / (float)shadowMapSize) * fallbackFilterWidth * num2);
 		float num3 = num2 * blockerSearchDistance / num;
-		_1.SetVector("u_UniqueShadowBlockerWidth", Vector4.one * num3);
+		p1.SetVector("u_UniqueShadowBlockerWidth", Vector4.one * num3);
 		FocusSetup focusSetup = shadowFoci[m_activeFocus];
 		float value = blockerDistanceScale * focusSetup.radius * 0.5f / 10f;
-		_1.SetFloat("u_UniqueShadowBlockerDistanceScale", value);
+		p1.SetFloat("u_UniqueShadowBlockerDistanceScale", value);
 		Vector2 vector = new Vector2(lightNearSize, lightFarSize) * num2 / num;
-		_1.SetVector("u_UniqueShadowLightWidth", vector);
+		p1.SetVector("u_UniqueShadowLightWidth", vector);
 	}
 
 	private bool EnsureLightSource()
@@ -277,13 +277,13 @@ public class UniqueShadow : MonoBehaviour
 		return true;
 	}
 
-	private void UpdateAutoFocus(FocusSetup _1)
+	private void UpdateAutoFocus(FocusSetup p1)
 	{
-		if (!_1.autoFocus)
+		if (!p1.autoFocus)
 		{
 			return;
 		}
-		Vector3 center = _1.target.position + _1.target.right * _1.offset.x + _1.target.up * _1.offset.y + _1.target.forward * _1.offset.z;
+		Vector3 center = p1.target.position + p1.target.right * p1.offset.x + p1.target.up * p1.offset.y + p1.target.forward * p1.offset.z;
 		Renderer component = GetComponent<Renderer>();
 		Bounds bounds = new Bounds(center, Vector3.one * 0.1f);
 		Renderer[] componentsInChildren = GetComponentsInChildren<Renderer>();
@@ -294,18 +294,18 @@ public class UniqueShadow : MonoBehaviour
 				bounds.Encapsulate(renderer.bounds);
 			}
 		}
-		_1.offset = bounds.center - _1.target.position;
-		_1.radius = _1.autoFocusRadiusBias + bounds.extents.magnitude;
+		p1.offset = bounds.center - p1.target.position;
+		p1.radius = p1.autoFocusRadiusBias + bounds.extents.magnitude;
 	}
 
-	private void SetFocus(int _1)
+	private void SetFocus(int p1)
 	{
-		if (_1 < 0 || _1 >= shadowFoci.Length)
+		if (p1 < 0 || p1 >= shadowFoci.Length)
 		{
 			Debug.LogError("Invalid active focus: " + m_activeFocus);
 			return;
 		}
-		m_activeFocus = _1;
+		m_activeFocus = p1;
 		FocusSetup focusSetup = shadowFoci[m_activeFocus];
 		UpdateAutoFocus(focusSetup);
 		m_shadowCamera.orthographicSize = focusSetup.radius;
@@ -342,22 +342,22 @@ public class UniqueShadow : MonoBehaviour
 		m_shadowMatrix = m_shadowSpaceMatrix * gPUProjectionMatrix * worldToCameraMatrix;
 	}
 
-	private bool CheckVisibility(Camera _1)
+	private bool CheckVisibility(Camera p1)
 	{
 		FocusSetup focusSetup = shadowFoci[m_activeFocus];
 		UpdateAutoFocus(focusSetup);
 		Vector3 vector = focusSetup.target.position + focusSetup.target.right * focusSetup.offset.x + focusSetup.target.up * focusSetup.offset.y + focusSetup.target.forward * focusSetup.offset.z;
 		Bounds bounds = new Bounds(vector, Vector3.one * focusSetup.radius * 2f);
-		if ((vector - _1.transform.position).sqrMagnitude < cullingDistance * cullingDistance)
+		if ((vector - p1.transform.position).sqrMagnitude < cullingDistance * cullingDistance)
 		{
-			return GeometryUtility.TestPlanesAABB(GeometryUtility.CalculateFrustumPlanes(_1), bounds);
+			return GeometryUtility.TestPlanesAABB(GeometryUtility.CalculateFrustumPlanes(p1), bounds);
 		}
 		return false;
 	}
 
-	private bool CheckCamera(Camera _1)
+	private bool CheckCamera(Camera p1)
 	{
-		if (_1 == Camera.main)
+		if (p1 == Camera.main)
 		{
 			return true;
 		}

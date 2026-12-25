@@ -20,42 +20,42 @@ public class DramaCameraShake : DramaBase
 
 	private ShakeType m_shakeType = ShakeType.Middle;
 
-	public override bool TryGet(string _1, ref int _1)
+	public override bool TryGet(string p1, ref int p2)
 	{
-		if (_1 != null && _1 == "ShakeType")
+		if (p1 != null && p1 == "ShakeType")
 		{
-			_1 = (int)m_shakeType;
+			p2 = (int)m_shakeType;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override bool TryGet(string _1, ref float _1)
+	public override bool TryGet(string p1, ref float p2)
 	{
-		if (_1 != null && _1 == "duration")
+		if (p1 != null && p1 == "duration")
 		{
-			_1 = m_duration;
+			p2 = m_duration;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, int _1)
+	public override void Set(string p1, int p2)
 	{
-		if (_1 != null && _1 == "ShakeType")
+		if (p1 != null && p1 == "ShakeType")
 		{
-			m_shakeType = (ShakeType)_1;
+			m_shakeType = (ShakeType)p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public override void Set(string _1, float _1)
+	public override void Set(string p1, float p2)
 	{
-		if (_1 != null && _1 == "duration")
+		if (p1 != null && p1 == "duration")
 		{
-			m_duration = _1;
+			m_duration = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -88,13 +88,13 @@ public class DramaCameraShake : DramaBase
 		return true;
 	}
 
-	public override bool SetDataFromActionProcess(ActionProcess _1)
+	public override bool SetDataFromActionProcess(ActionProcess p1)
 	{
-		ActionProcessCameraShake actionProcessCameraShake = (ActionProcessCameraShake)_1;
+		ActionProcessCameraShake actionProcessCameraShake = (ActionProcessCameraShake)p1;
 		m_duration = actionProcessCameraShake.m_duration;
 		m_amplitude = actionProcessCameraShake.m_amplitude;
 		m_frequency = actionProcessCameraShake.m_frequency;
-		return base.SetDataFromActionProcess(_1);
+		return base.SetDataFromActionProcess(p1);
 	}
 
 	protected override void OnStart()

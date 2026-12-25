@@ -15,12 +15,12 @@ public class ChasmNodeBaseUIController : MonoBehaviour
 
 	public event Action<ENChasmNodeType, ConfigDataChasmNodeInfo> EventOnBtnClick;
 
-	public virtual void Init(ENChasmNodeType _1, int _1, Action<ENChasmNodeType, ConfigDataChasmNodeInfo> _1 = null)
+	public virtual void Init(ENChasmNodeType p1, int p2, Action<ENChasmNodeType, ConfigDataChasmNodeInfo> p3 = null)
 	{
-		m_nodeType = _1;
-		m_nodeIndex = _1;
-		m_nodeConfig = ChasmUIUtil.GetNodeConfig(_1, _1);
-		EventOnBtnClick = _1;
+		m_nodeType = p1;
+		m_nodeIndex = p2;
+		m_nodeConfig = ChasmUIUtil.GetNodeConfig(p1, p2);
+		EventOnBtnClick = p3;
 		Button component = transform.GetComponent<Button>();
 		if (null != component)
 		{

@@ -71,13 +71,13 @@ public sealed class ArenaBattleReportBasicDataGetAck : IMessage<ArenaBattleRepor
 	}
 
 	[DebuggerNonUserCode]
-	public ArenaBattleReportBasicDataGetAck(ArenaBattleReportBasicDataGetAck _1)
+	public ArenaBattleReportBasicDataGetAck(ArenaBattleReportBasicDataGetAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Reports_ = _1.Reports_.Clone();
-		NextBattleReportIndex_ = _1.NextBattleReportIndex_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Reports_ = p1.Reports_.Clone();
+		NextBattleReportIndex_ = p1.NextBattleReportIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ArenaBattleReportBasicDataGetAck : IMessage<ArenaBattleRepor
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ArenaBattleReportBasicDataGetAck);
+		return Equals(p1 as ArenaBattleReportBasicDataGetAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ArenaBattleReportBasicDataGetAck _1)
+	public bool Equals(ArenaBattleReportBasicDataGetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!Reports_.Equals(_1.Reports_))
+		if (!Reports_.Equals(p1.Reports_))
 		{
 			return false;
 		}
-		if (NextBattleReportIndex != _1.NextBattleReportIndex)
+		if (NextBattleReportIndex != p1.NextBattleReportIndex)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ArenaBattleReportBasicDataGetAck : IMessage<ArenaBattleRepor
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
-		Reports_.WriteTo(_1, _repeated_Reports_codec);
+		Reports_.WriteTo(p1, _repeated_Reports_codec);
 		if (NextBattleReportIndex != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(NextBattleReportIndex);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(NextBattleReportIndex);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ArenaBattleReportBasicDataGetAck : IMessage<ArenaBattleRepor
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ArenaBattleReportBasicDataGetAck _1)
+	public void MergeFrom(ArenaBattleReportBasicDataGetAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			Reports_.Add(_1.Reports_);
-			if (_1.NextBattleReportIndex != 0)
+			Reports_.Add(p1.Reports_);
+			if (p1.NextBattleReportIndex != 0)
 			{
-				NextBattleReportIndex = _1.NextBattleReportIndex;
+				NextBattleReportIndex = p1.NextBattleReportIndex;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
-				Reports_.AddEntriesFrom(_1, _repeated_Reports_codec);
+				Reports_.AddEntriesFrom(p1, _repeated_Reports_codec);
 				break;
 			case 24u:
-				NextBattleReportIndex = _1.ReadInt32();
+				NextBattleReportIndex = p1.ReadInt32();
 				break;
 			}
 		}

@@ -8,9 +8,9 @@ public sealed class PutOffHomeSceneCustomizeObjectNetTask : NetWorkTaskBase
 {
 	private HomeSceneCustsomizePosType m_homePosType;
 
-	public PutOffHomeSceneCustomizeObjectNetTask(HomeSceneCustsomizePosType _1)
+	public PutOffHomeSceneCustomizeObjectNetTask(HomeSceneCustsomizePosType p1)
 	{
-		m_homePosType = _1;
+		m_homePosType = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -37,9 +37,9 @@ public sealed class PutOffHomeSceneCustomizeObjectNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendPutOffHomeSceneCustomizeObjectReq(m_homePosType);
 	}
 
-	private void OnPutOffHomeSceneCustomizeObjectAck(int _1)
+	private void OnPutOffHomeSceneCustomizeObjectAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -8,7 +8,7 @@ namespace BlackJack.ProjectU.Scene;
 
 public class SceneActorMaterialHandle
 {
-	public delegate void ActorStateChanged(ActorMaterialType _1, float _1, params object[] _1);
+	public delegate void ActorStateChanged(ActorMaterialType p1, float p2, params object[] p3);
 
 	public enum ActorMaterialType : byte
 	{
@@ -46,11 +46,11 @@ public class SceneActorMaterialHandle
 		SemiTransparent
 	}
 
-	public struct TransparentStruct(TransparentType _1, float _1) : IEquatable<TransparentStruct>
+	public struct TransparentStruct(TransparentType p1, float p2) : IEquatable<TransparentStruct>
 	{
-		public TransparentType m_targetTransparentType = _1;
+		public TransparentType m_targetTransparentType = p1;
 
-		public float m_duration = _1;
+		public float m_duration = p2;
 
 		public float m_transValue = -1f;
 
@@ -78,33 +78,33 @@ public class SceneActorMaterialHandle
 
 		public static TransparentStruct ImmediatelyForceHideInCombat => m_immediatelyForceHideInCombat;
 
-		public bool Equals(TransparentStruct _1)
+		public bool Equals(TransparentStruct p1)
 		{
-			if (m_targetTransparentType != _1.m_targetTransparentType)
+			if (m_targetTransparentType != p1.m_targetTransparentType)
 			{
 				return false;
 			}
-			if (m_duration != _1.m_duration)
+			if (m_duration != p1.m_duration)
 			{
 				return false;
 			}
-			return m_transValue == _1.m_transValue;
+			return m_transValue == p1.m_transValue;
 		}
 	}
 
-	public struct FogState(bool _1, float _1) : IEquatable<FogState>
+	public struct FogState(bool p1, float p2) : IEquatable<FogState>
 	{
-		public bool m_isInFog = _1;
+		public bool m_isInFog = p1;
 
-		public float m_duration = _1;
+		public float m_duration = p2;
 
-		private static readonly FogState m_graduallyShow = new FogState(_1: false, 1f);
+		private static readonly FogState m_graduallyShow = new FogState(p1: false, 1f);
 
-		private static readonly FogState m_graduallyHide = new FogState(_1: true, 1f);
+		private static readonly FogState m_graduallyHide = new FogState(p1: true, 1f);
 
-		private static readonly FogState m_immediatelyShow = new FogState(_1: false, 0f);
+		private static readonly FogState m_immediatelyShow = new FogState(p1: false, 0f);
 
-		private static readonly FogState m_immediatelyHide = new FogState(_1: true, 0f);
+		private static readonly FogState m_immediatelyHide = new FogState(p1: true, 0f);
 
 		public static FogState GraduallyOutFog => m_graduallyShow;
 
@@ -114,31 +114,31 @@ public class SceneActorMaterialHandle
 
 		public static FogState ImmediatelyInFog => m_immediatelyHide;
 
-		public bool Equals(FogState _1)
+		public bool Equals(FogState p1)
 		{
-			if (m_isInFog != _1.m_isInFog)
+			if (m_isInFog != p1.m_isInFog)
 			{
 				return false;
 			}
-			return m_duration != _1.m_duration;
+			return m_duration != p1.m_duration;
 		}
 	}
 
-	public struct Switch2CombatState(bool _1, bool _1, bool _1) : IEquatable<Switch2CombatState>
+	public struct Switch2CombatState(bool p1, bool p2, bool p3) : IEquatable<Switch2CombatState>
 	{
-		public bool m_inCombat = _1;
+		public bool m_inCombat = p1;
 
-		public bool m_positive = _1;
+		public bool m_positive = p2;
 
-		public bool m_blackInFog = _1;
+		public bool m_blackInFog = p3;
 
-		private static readonly Switch2CombatState m_positiveSwitch2CombatScene = new Switch2CombatState(true, true, false);
+		private static readonly Switch2CombatState m_positiveSwitch2CombatScene = new Switch2CombatState(p1: true, p2: true, p3: false);
 
-		private static readonly Switch2CombatState m_passiveSwitch2CombatScene = new Switch2CombatState(true, false, false);
+		private static readonly Switch2CombatState m_passiveSwitch2CombatScene = new Switch2CombatState(p1: true, p2: false, p3: false);
 
-		private static readonly Switch2CombatState m_passiveBlackInFogSwitch2CombatScene = new Switch2CombatState(true, false, true);
+		private static readonly Switch2CombatState m_passiveBlackInFogSwitch2CombatScene = new Switch2CombatState(p1: true, p2: false, p3: true);
 
-		private static readonly Switch2CombatState m_switch2BattleScene = new Switch2CombatState(false, true, false);
+		private static readonly Switch2CombatState m_switch2BattleScene = new Switch2CombatState(p1: false, p2: true, p3: false);
 
 		public static Switch2CombatState PositiveSwitch2CombatScene => m_positiveSwitch2CombatScene;
 
@@ -148,17 +148,17 @@ public class SceneActorMaterialHandle
 
 		public static Switch2CombatState Switch2BattleScene => m_switch2BattleScene;
 
-		public bool Equals(Switch2CombatState _1)
+		public bool Equals(Switch2CombatState p1)
 		{
-			if (m_inCombat != _1.m_inCombat)
+			if (m_inCombat != p1.m_inCombat)
 			{
 				return false;
 			}
-			if (m_blackInFog != _1.m_blackInFog)
+			if (m_blackInFog != p1.m_blackInFog)
 			{
 				return false;
 			}
-			return m_positive == _1.m_positive;
+			return m_positive == p1.m_positive;
 		}
 	}
 
@@ -355,87 +355,87 @@ public class SceneActorMaterialHandle
 
 	public void UnInitialize()
 	{
-		m_binder._0024jOb(this);
+		m_binder._0024Qpb(this);
 		EventOnValueChange = null;
 		m_transValue = 1f;
 	}
 
 	private void Initialize()
 	{
-		m_binder._0024iOb<bool>("m_isActionEnd", EventOnActionEndValueChanged, BindingFlags.NonPublic);
-		m_binder._0024iOb<bool>("m_isGray", EventOnGrayValueChanged, BindingFlags.NonPublic);
-		m_binder._0024iOb<Switch2CombatState>("m_isSwitch2Combat", EventOnSwitch2CombatValueChanged, BindingFlags.NonPublic);
-		m_binder._0024iOb<TransparentStruct>("m_transparent", EventOnTransparentValueChanged, BindingFlags.NonPublic);
-		m_binder._0024iOb<bool>("m_isSummon", EventOnSummonValueChanged, BindingFlags.NonPublic);
-		m_binder._0024iOb<bool>("m_isRetreat", EventOnRetreatValueChanged, BindingFlags.NonPublic);
-		m_binder._0024iOb<int>("m_onHitInfo", EventOnOnHitValueChanged, BindingFlags.NonPublic);
-		m_binder._0024iOb<int>("m_skillSelectInfo", EventOnSkillSelectValueChanged, BindingFlags.NonPublic);
-		m_binder._0024iOb<bool>("m_isDead", EventOnDeadValueChanged, BindingFlags.NonPublic);
-		m_binder._0024iOb<bool>("m_isBlack", EventOnBlackValueChanged, BindingFlags.NonPublic);
-		m_binder._0024iOb<FogState>("m_inFogState", EventOnInFogValueChanged, BindingFlags.NonPublic);
-		m_binder._0024iOb<bool>("m_isStone", EventOnGrayValueChanged, BindingFlags.NonPublic);
-		m_binder._0024IOb(this);
+		m_binder._0024Ppb<bool>("m_isActionEnd", EventOnActionEndValueChanged, BindingFlags.NonPublic);
+		m_binder._0024Ppb<bool>("m_isGray", EventOnGrayValueChanged, BindingFlags.NonPublic);
+		m_binder._0024Ppb<Switch2CombatState>("m_isSwitch2Combat", EventOnSwitch2CombatValueChanged, BindingFlags.NonPublic);
+		m_binder._0024Ppb<TransparentStruct>("m_transparent", EventOnTransparentValueChanged, BindingFlags.NonPublic);
+		m_binder._0024Ppb<bool>("m_isSummon", EventOnSummonValueChanged, BindingFlags.NonPublic);
+		m_binder._0024Ppb<bool>("m_isRetreat", EventOnRetreatValueChanged, BindingFlags.NonPublic);
+		m_binder._0024Ppb<int>("m_onHitInfo", EventOnOnHitValueChanged, BindingFlags.NonPublic);
+		m_binder._0024Ppb<int>("m_skillSelectInfo", EventOnSkillSelectValueChanged, BindingFlags.NonPublic);
+		m_binder._0024Ppb<bool>("m_isDead", EventOnDeadValueChanged, BindingFlags.NonPublic);
+		m_binder._0024Ppb<bool>("m_isBlack", EventOnBlackValueChanged, BindingFlags.NonPublic);
+		m_binder._0024Ppb<FogState>("m_inFogState", EventOnInFogValueChanged, BindingFlags.NonPublic);
+		m_binder._0024Ppb<bool>("m_isStone", EventOnGrayValueChanged, BindingFlags.NonPublic);
+		m_binder._0024qpb(this);
 	}
 
-	private void EventOnActionEndValueChanged(bool _1, bool _1)
+	private void EventOnActionEndValueChanged(bool p1, bool p2)
 	{
 		ProcessActionEnd(0.2f);
 	}
 
-	private void EventOnGrayValueChanged(bool _1, bool _1)
+	private void EventOnGrayValueChanged(bool p1, bool p2)
 	{
 		ProcessGray();
 	}
 
-	private void EventOnSwitch2CombatValueChanged(Switch2CombatState _1, Switch2CombatState _1)
+	private void EventOnSwitch2CombatValueChanged(Switch2CombatState p1, Switch2CombatState p2)
 	{
 		ProcessSwitch2Combat();
 	}
 
-	private void EventOnTransparentValueChanged(TransparentStruct _1, TransparentStruct _1)
+	private void EventOnTransparentValueChanged(TransparentStruct p1, TransparentStruct p2)
 	{
 		ProcessTransparent();
 	}
 
-	private void EventOnSummonValueChanged(bool _1, bool _1)
+	private void EventOnSummonValueChanged(bool p1, bool p2)
 	{
 		ProcessSummon();
 	}
 
-	private void EventOnRetreatValueChanged(bool _1, bool _1)
+	private void EventOnRetreatValueChanged(bool p1, bool p2)
 	{
 		ProcessRetreat();
 	}
 
-	private void EventOnOnHitValueChanged(int _1, int _1)
+	private void EventOnOnHitValueChanged(int p1, int p2)
 	{
 		ProcessOnHit();
 	}
 
-	private void EventOnSkillSelectValueChanged(int _1, int _1)
+	private void EventOnSkillSelectValueChanged(int p1, int p2)
 	{
 		ProcessSkillSelect();
 	}
 
-	private void EventOnDeadValueChanged(bool _1, bool _1)
+	private void EventOnDeadValueChanged(bool p1, bool p2)
 	{
 		ProcessDead();
 	}
 
-	private void EventOnBlackValueChanged(bool _1, bool _1)
+	private void EventOnBlackValueChanged(bool p1, bool p2)
 	{
 		ProcessBlack();
 	}
 
-	private void EventOnInFogValueChanged(FogState _1, FogState _1)
+	private void EventOnInFogValueChanged(FogState p1, FogState p2)
 	{
-		if (_1.m_isInFog != _1.m_isInFog)
+		if (p1.m_isInFog != p2.m_isInFog)
 		{
 			ProcessInFog();
 		}
 	}
 
-	private void ProcessActionEnd(float _1)
+	private void ProcessActionEnd(float p1)
 	{
 		if (EventOnValueChange != null && !m_inFogState.Value.m_isInFog)
 		{
@@ -445,7 +445,7 @@ public class SceneActorMaterialHandle
 			}
 			else
 			{
-				EventOnValueChange((m_isActionEnd.Value || m_isStone.Value) ? ActorMaterialType.ActionEndGray : ActorMaterialType.Normal, _1);
+				EventOnValueChange((m_isActionEnd.Value || m_isStone.Value) ? ActorMaterialType.ActionEndGray : ActorMaterialType.Normal, p1);
 			}
 		}
 	}
@@ -529,7 +529,7 @@ public class SceneActorMaterialHandle
 		{
 			if (m_inFogState.Value.m_isInFog)
 			{
-				if (m_isSwitch2Combat.Value.m_positive && BattleStaticVar.mainBattle._0024kdd() != BattleFogVisualFieldRuleType.ModifyByBuf)
+				if (m_isSwitch2Combat.Value.m_positive && BattleStaticVar.mainBattle._0024med() != BattleFogVisualFieldRuleType.ModifyByBuf)
 				{
 					EventOnValueChange(ActorMaterialType.Normal, 0f);
 				}

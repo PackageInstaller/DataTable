@@ -24,7 +24,7 @@ public sealed class ConfigDataAbysslChallengeBattleSceneInfo : IMessage<ConfigDa
 
 	public const int MonsterSignActorFieldNumber = 4;
 
-	private static readonly FieldCodec<ActorSign> _repeated_MonsterSignActor_codec = FieldCodec.ForEnum(34u, (ActorSign result) => (int)result, (int result) => (ActorSign)result);
+	private static readonly FieldCodec<ActorSign> _repeated_MonsterSignActor_codec = FieldCodec.ForEnum(34u, (ActorSign p1) => (int)p1, (int p1) => (ActorSign)p1);
 
 	private RepeatedField<ActorSign> MonsterSignActor_ = CommonFields.DefaultActorSigns;
 
@@ -134,7 +134,7 @@ public sealed class ConfigDataAbysslChallengeBattleSceneInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataAbysslChallengeBattleSceneInfo()
@@ -142,17 +142,17 @@ public sealed class ConfigDataAbysslChallengeBattleSceneInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAbysslChallengeBattleSceneInfo(ConfigDataAbysslChallengeBattleSceneInfo _1)
+	public ConfigDataAbysslChallengeBattleSceneInfo(ConfigDataAbysslChallengeBattleSceneInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Desc_ = _1.Desc_;
-		MonsterSignActor_ = _1.MonsterSignActor_.Clone();
-		CharId_ = _1.CharId_;
-		MonsterPos_ = _1.MonsterPos_;
-		EntryImagePath_ = _1.EntryImagePath_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Desc_ = p1.Desc_;
+		MonsterSignActor_ = p1.MonsterSignActor_.Clone();
+		CharId_ = p1.CharId_;
+		MonsterPos_ = p1.MonsterPos_;
+		EntryImagePath_ = p1.EntryImagePath_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -162,51 +162,51 @@ public sealed class ConfigDataAbysslChallengeBattleSceneInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAbysslChallengeBattleSceneInfo);
+		return Equals(p1 as ConfigDataAbysslChallengeBattleSceneInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAbysslChallengeBattleSceneInfo _1)
+	public bool Equals(ConfigDataAbysslChallengeBattleSceneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Desc != _1.Desc)
+		if (Desc != p1.Desc)
 		{
 			return false;
 		}
-		if (!MonsterSignActor_.Equals(_1.MonsterSignActor_))
+		if (!MonsterSignActor_.Equals(p1.MonsterSignActor_))
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (MonsterPos != _1.MonsterPos)
+		if (MonsterPos != p1.MonsterPos)
 		{
 			return false;
 		}
-		if (EntryImagePath != _1.EntryImagePath)
+		if (EntryImagePath != p1.EntryImagePath)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -252,42 +252,42 @@ public sealed class ConfigDataAbysslChallengeBattleSceneInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Desc.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Desc);
+			p1.WriteRawTag(26);
+			p1.WriteString(Desc);
 		}
-		MonsterSignActor_.WriteTo(_1, _repeated_MonsterSignActor_codec);
+		MonsterSignActor_.WriteTo(p1, _repeated_MonsterSignActor_codec);
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CharId);
 		}
 		if (MonsterPos.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(MonsterPos);
+			p1.WriteRawTag(50);
+			p1.WriteString(MonsterPos);
 		}
 		if (EntryImagePath.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(EntryImagePath);
+			p1.WriteRawTag(58);
+			p1.WriteString(EntryImagePath);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -328,24 +328,24 @@ public sealed class ConfigDataAbysslChallengeBattleSceneInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAbysslChallengeBattleSceneInfo _1)
+	public void MergeFrom(ConfigDataAbysslChallengeBattleSceneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Desc.Length != 0)
+		if (p1.Desc.Length != 0)
 		{
-			Desc = _1.Desc;
+			Desc = p1.Desc;
 		}
 		if (MonsterSignActor_ == CommonFields.DefaultActorSigns)
 		{
 			MonsterSignActor_ = CommonFields.TempActorSigns;
-			MonsterSignActor_.Add(_1.MonsterSignActor_);
+			MonsterSignActor_.Add(p1.MonsterSignActor_);
 			if (MonsterSignActor_.Count != 0)
 			{
 				CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -357,50 +357,50 @@ public sealed class ConfigDataAbysslChallengeBattleSceneInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			MonsterSignActor_.Add(_1.MonsterSignActor_);
+			MonsterSignActor_.Add(p1.MonsterSignActor_);
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		if (_1.MonsterPos.Length != 0)
+		if (p1.MonsterPos.Length != 0)
 		{
-			MonsterPos = _1.MonsterPos;
+			MonsterPos = p1.MonsterPos;
 		}
-		if (_1.EntryImagePath.Length != 0)
+		if (p1.EntryImagePath.Length != 0)
 		{
-			EntryImagePath = _1.EntryImagePath;
+			EntryImagePath = p1.EntryImagePath;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Desc = string.Intern(_1.ReadString());
+				Desc = string.Intern(p1.ReadString());
 				break;
 			case 32u:
 			case 34u:
 				if (MonsterSignActor_ == CommonFields.DefaultActorSigns)
 				{
 					MonsterSignActor_ = CommonFields.TempActorSigns;
-					MonsterSignActor_.AddEntriesFrom(_1, _repeated_MonsterSignActor_codec);
+					MonsterSignActor_.AddEntriesFrom(p1, _repeated_MonsterSignActor_codec);
 					if (MonsterSignActor_.Count != 0)
 					{
 						CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -412,20 +412,20 @@ public sealed class ConfigDataAbysslChallengeBattleSceneInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					MonsterSignActor_.AddEntriesFrom(_1, _repeated_MonsterSignActor_codec);
+					MonsterSignActor_.AddEntriesFrom(p1, _repeated_MonsterSignActor_codec);
 				}
 				break;
 			case 40u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 50u:
-				MonsterPos = string.Intern(_1.ReadString());
+				MonsterPos = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				EntryImagePath = string.Intern(_1.ReadString());
+				EntryImagePath = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

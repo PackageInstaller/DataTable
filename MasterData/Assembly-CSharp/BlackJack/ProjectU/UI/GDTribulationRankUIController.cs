@@ -62,8 +62,8 @@ public class GDTribulationRankUIController : RankingListUIController
 		{
 			if (null == m_allTipCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/RankPrefab_ABS/ShenMoPassTeamUIPrefab.prefab"), transform);
-				m_allTipCtrl = GameObjectUtility.AddControllerToGameObject<GDTribulationRankUIAllTipController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/RankPrefab_ABS/ShenMoPassTeamUIPrefab.prefab"), transform);
+				m_allTipCtrl = GameObjectUtility.AddControllerToGameObject<GDTribulationRankUIAllTipController>(p);
 			}
 			return m_allTipCtrl;
 		}
@@ -83,15 +83,15 @@ public class GDTribulationRankUIController : RankingListUIController
 		m_timeTxt.text = string.Empty;
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Open" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Open" : "Close"));
 	}
 
-	public void UpdateRank(RankingListType _1, int _1, RankingListInfo _1)
+	public void UpdateRank(RankingListType p1, int p2, RankingListInfo p3)
 	{
-		ShowRankingList(_1, _1);
-		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
+		ShowRankingList(p3, p1);
+		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)p1);
 		if (configDataRankingListInfo != null)
 		{
 			Text rankName = m_rankName1;
@@ -100,23 +100,23 @@ public class GDTribulationRankUIController : RankingListUIController
 		}
 		if (string.IsNullOrEmpty(m_timeTxt.text))
 		{
-			ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
-			ILBOperationalActivityBase iLBOperationalActivityBase = ((configDataGDTribulationEntryInfo != null) ? GameStaticVar.gamePlayer._0024VYD(configDataGDTribulationEntryInfo.ActivityID) : null);
+			ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p2);
+			ILBOperationalActivityBase iLBOperationalActivityBase = ((configDataGDTribulationEntryInfo != null) ? GameStaticVar.gamePlayer._0024XZD(configDataGDTribulationEntryInfo.ActivityID) : null);
 			if (iLBOperationalActivityBase != null)
 			{
-				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuilBattleSeasonRankDate) + " {3}";
-				DateTime dateTime = iLBOperationalActivityBase._0024sIe();
+				string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuilBattleSeasonRankDate) + " {3}";
+				DateTime dateTime = iLBOperationalActivityBase._0024hke();
 				m_timeTxt.text = string.Format(format, dateTime.ToString("yyyy"), dateTime.ToString("MM"), dateTime.ToString("dd"), dateTime.ToString("HH:mm"));
 			}
 		}
-		UpdateBtnsState(_1: true);
+		UpdateBtnsState(p1: true);
 	}
 
-	public void UpdateRewardInfo(int _1, RankingListInfo _1)
+	public void UpdateRewardInfo(int p1, RankingListInfo p2)
 	{
 		m_contentCtrl.SetToUIStateExtra("Reward");
 		m_rewardConfs.Clear();
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1);
 		if (configDataGDTribulationEntryInfo != null)
 		{
 			foreach (KeyValuePair<int, ConfigDataGDTribulationSeasonRankRewardInfo> item in ConfigDataLoader.Instance.GetAllConfigDataGDTribulationSeasonRankRewardInfo())
@@ -126,35 +126,35 @@ public class GDTribulationRankUIController : RankingListUIController
 					m_rewardConfs.Add(item.Value);
 				}
 			}
-			m_rewardConfs.Sort((ConfigDataGDTribulationSeasonRankRewardInfo configDataGDTribulationSeasonRankRewardInfo2, ConfigDataGDTribulationSeasonRankRewardInfo configDataGDTribulationSeasonRankRewardInfo3) => configDataGDTribulationSeasonRankRewardInfo2.ID - configDataGDTribulationSeasonRankRewardInfo3.ID);
+			m_rewardConfs.Sort((ConfigDataGDTribulationSeasonRankRewardInfo configDataGDTribulationSeasonRankRewardInfo, ConfigDataGDTribulationSeasonRankRewardInfo configDataGDTribulationSeasonRankRewardInfo2) => configDataGDTribulationSeasonRankRewardInfo.ID - configDataGDTribulationSeasonRankRewardInfo2.ID);
 		}
 		m_rewardScrollView.totalCount = m_rewardConfs.Count;
 		m_rewardScrollView.RefillCells();
-		ConfigDataGDTribulationSeasonRankRewardInfo configDataGDTribulationSeasonRankRewardInfo = ((_1 == null || _1.CurrRank == int.MaxValue) ? null : ConfigDataGDTribulationSeasonRankRewardInfo.GetRankReward(configDataGDTribulationEntryInfo.SeaonRankRewardGroupID, _1.CurrRank));
-		(m_selfItemCtrl as GDTribulationRankListItemController).UpdateItem(configDataGDTribulationSeasonRankRewardInfo);
-		UpdateBtnsState(_1: false);
+		ConfigDataGDTribulationSeasonRankRewardInfo p3 = ((p2 == null || p2.CurrRank == int.MaxValue) ? null : ConfigDataGDTribulationSeasonRankRewardInfo.GetRankReward(configDataGDTribulationEntryInfo.SeaonRankRewardGroupID, p2.CurrRank));
+		(m_selfItemCtrl as GDTribulationRankListItemController).UpdateItem(p3);
+		UpdateBtnsState(p1: false);
 	}
 
-	public void ShowDetailTip(GDTribulationBossBattleCompletedInfo _1, RankingListPlayerInfo _1)
+	public void ShowDetailTip(GDTribulationBossBattleCompletedInfo p1, RankingListPlayerInfo p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_RelicBattleRankNoRecordTip);
 			return;
 		}
-		AllTipCtrl.ShowOrHidePanel(true, false);
-		AllTipCtrl.UpdatePanel(_1, _1);
+		AllTipCtrl.ShowOrHidePanel(p1: true, p2: false);
+		AllTipCtrl.UpdatePanel(p1, p2);
 	}
 
-	private void OnUIItemCharDetailBtnClick(RankingListPlayerInfo _1)
+	private void OnUIItemCharDetailBtnClick(RankingListPlayerInfo p1)
 	{
-		if (EventOnDetailBtnClick != null && _1 != null)
+		if (EventOnDetailBtnClick != null && p1 != null)
 		{
-			EventOnDetailBtnClick(_1);
+			EventOnDetailBtnClick(p1);
 		}
 	}
 
-	private void OnSelfDetailBtnClick(UIControllerBase _1)
+	private void OnSelfDetailBtnClick(UIControllerBase p1)
 	{
 		if (EventOnDetailBtnClick != null)
 		{
@@ -163,24 +163,24 @@ public class GDTribulationRankUIController : RankingListUIController
 		}
 	}
 
-	private void OnRewardPoolObjectCreated(string _1, GameObject _1)
+	private void OnRewardPoolObjectCreated(string p1, GameObject p2)
 	{
-		GDTribulationRankRewardItemController component = _1.GetComponent<GDTribulationRankRewardItemController>();
+		GDTribulationRankRewardItemController component = p2.GetComponent<GDTribulationRankRewardItemController>();
 		component.Init(component);
 		component.EventOnUIItemNeedFill = OnRewardUIItemNeedFill;
 	}
 
-	private void OnRewardUIItemNeedFill(UIControllerBase _1)
+	private void OnRewardUIItemNeedFill(UIControllerBase p1)
 	{
-		GDTribulationRankRewardItemController gDTribulationRankRewardItemController = _1 as GDTribulationRankRewardItemController;
-		ConfigDataGDTribulationSeasonRankRewardInfo configDataGDTribulationSeasonRankRewardInfo = m_rewardConfs.get_Item(gDTribulationRankRewardItemController.ItemIndex);
-		gDTribulationRankRewardItemController.UpdateItem(configDataGDTribulationSeasonRankRewardInfo);
+		GDTribulationRankRewardItemController gDTribulationRankRewardItemController = p1 as GDTribulationRankRewardItemController;
+		ConfigDataGDTribulationSeasonRankRewardInfo p2 = m_rewardConfs.get_Item(gDTribulationRankRewardItemController.ItemIndex);
+		gDTribulationRankRewardItemController.UpdateItem(p2);
 	}
 
-	private void UpdateBtnsState(bool _1)
+	private void UpdateBtnsState(bool p1)
 	{
-		m_rankBtnCtrl.SetToUIStateExtra(_1 ? "Select" : "Normal");
-		m_rewardBtnCtrl.SetToUIStateExtra((!_1) ? "Select" : "Normal");
-		m_selfStateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Reward");
+		m_rankBtnCtrl.SetToUIStateExtra(p1 ? "Select" : "Normal");
+		m_rewardBtnCtrl.SetToUIStateExtra((!p1) ? "Select" : "Normal");
+		m_selfStateCtrl.SetToUIStateExtra(p1 ? "Normal" : "Reward");
 	}
 }

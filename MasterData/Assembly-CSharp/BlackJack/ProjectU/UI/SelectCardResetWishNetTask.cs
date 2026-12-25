@@ -7,9 +7,9 @@ public class SelectCardResetWishNetTask : NetWorkTaskBase
 {
 	public int m_iPoolID;
 
-	public SelectCardResetWishNetTask(int _1)
+	public SelectCardResetWishNetTask(int p1)
 	{
-		m_iPoolID = _1;
+		m_iPoolID = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -27,9 +27,9 @@ public class SelectCardResetWishNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCardPoolWishResetAck(int _1, int _1)
+	private void OnCardPoolWishResetAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

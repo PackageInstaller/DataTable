@@ -32,7 +32,7 @@ public class FaBaoLingBaoReclaimUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemDummyPrefab.SetActiveSafely(_1: false);
+		m_itemDummyPrefab.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -48,19 +48,19 @@ public class FaBaoLingBaoReclaimUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(List<BagItem> _1, bool _1 = true)
+	public void RefreshView(List<BagItem> p1, bool p2 = true)
 	{
-		m_fromItems = _1;
-		RefreshListViewItems(_1);
+		m_fromItems = p1;
+		RefreshListViewItems(p2);
 	}
 
-	private void RefreshListViewItems(bool _1 = true)
+	private void RefreshListViewItems(bool p1 = true)
 	{
 		int i = 0;
 		if (m_fromItems != null)
@@ -70,7 +70,7 @@ public class FaBaoLingBaoReclaimUIController : UIControllerBase
 				for (int k = 0; k < m_fromItems.get_Item(j).m_count; k++)
 				{
 					FaBaoLingBaoReclaimItemUIController orCreateItem = GetOrCreateItem(i);
-					orCreateItem.SetActiveSafely(_1: true);
+					orCreateItem.SetActiveSafely(p2: true);
 					orCreateItem.Refresh(m_fromItems.get_Item(j));
 					i++;
 				}
@@ -78,25 +78,25 @@ public class FaBaoLingBaoReclaimUIController : UIControllerBase
 		}
 		for (; i < m_itemCtrls.Count; i++)
 		{
-			m_itemCtrls.get_Item(i).SetActiveSafely(_1: false);
+			m_itemCtrls.get_Item(i).SetActiveSafely(p2: false);
 		}
-		if (_1)
+		if (p1)
 		{
 			m_listView.horizontalNormalizedPosition = 0f;
 		}
 	}
 
-	private FaBaoLingBaoReclaimItemUIController GetOrCreateItem(int _1)
+	private FaBaoLingBaoReclaimItemUIController GetOrCreateItem(int p1)
 	{
-		if (_1 < m_itemCtrls.Count)
+		if (p1 < m_itemCtrls.Count)
 		{
-			return m_itemCtrls.get_Item(_1);
+			return m_itemCtrls.get_Item(p1);
 		}
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_itemDummyPrefab, m_contentObj.transform);
-		gameObject.SetActiveSafely(_1: true);
-		FaBaoSlotIconUIController faBaoSlotIconUIController = FaBaoSlotIconUIController.CreateItemIcon(gameObject.transform);
+		gameObject.SetActiveSafely(p2: true);
+		FaBaoSlotIconUIController p2 = FaBaoSlotIconUIController.CreateItemIcon(gameObject.transform);
 		FaBaoLingBaoReclaimItemUIController faBaoLingBaoReclaimItemUIController = GameObjectUtility.AddControllerToGameObject<FaBaoLingBaoReclaimItemUIController>(gameObject);
-		faBaoLingBaoReclaimItemUIController.Init(faBaoSlotIconUIController);
+		faBaoLingBaoReclaimItemUIController.Init(p2);
 		m_itemCtrls.Add(faBaoLingBaoReclaimItemUIController);
 		return faBaoLingBaoReclaimItemUIController;
 	}

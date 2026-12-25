@@ -13,7 +13,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
+public sealed class FriendUITask(string p1) : UITask(typeof(FriendUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -64,15 +64,15 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FriendUITask StartTask(UIIntent _1, Action _1)
+	public static FriendUITask StartTask(UIIntent p1, Action p2)
 	{
 		_ = GameManager.Instance.PlayerContext;
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_Friend))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FriendUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is FriendUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(FriendUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is FriendUITask result))
 		{
 			Debug.LogError("start FriendUITask error! ");
 			return null;
@@ -80,12 +80,12 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		return result;
 	}
 
-	public static bool IsFriendshipGivingFunctionOpen(bool _1 = false)
+	public static bool IsFriendshipGivingFunctionOpen(bool p1 = false)
 	{
-		return UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FriendshipGiving, _1);
+		return UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FriendshipGiving, p1);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
@@ -97,7 +97,7 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -110,7 +110,7 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
@@ -122,10 +122,10 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
@@ -137,7 +137,7 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -198,10 +198,10 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		m_playerContext.EventOnFriendReceivedReputationNtf += OnFriendReceivedReputationNtf;
 	}
 
-	private void OnAidSetCharacters(List<int> _1)
+	private void OnAidSetCharacters(List<int> p1)
 	{
 		PlayUIProcess(m_friendUIController.GetFriendHelperCloseProcess());
-		FriendAidSetCharactersNetTask friendAidSetCharactersNetTask = new FriendAidSetCharactersNetTask(_1);
+		FriendAidSetCharactersNetTask friendAidSetCharactersNetTask = new FriendAidSetCharactersNetTask(p1);
 		friendAidSetCharactersNetTask.EventOnStop += (Task task) =>
 		{
 			FriendAidSetCharactersNetTask friendAidSetCharactersNetTask2 = task as FriendAidSetCharactersNetTask;
@@ -217,24 +217,24 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		friendAidSetCharactersNetTask.Start();
 	}
 
-	private void OnFriendGetSocialRelation(int _1)
+	private void OnFriendGetSocialRelation(int p1)
 	{
 		m_currPipeLineCtx.m_blockGlobalUIInput = false;
-		StartUpdatePipeLine(null, true);
+		StartUpdatePipeLine(null, p2: true);
 	}
 
-	private void OnFriendReceivedReputationNtf(string _1)
+	private void OnFriendReceivedReputationNtf(string p1)
 	{
 		if (State == TaskState.Running)
 		{
-			Debug.Log($"OnFriendReceivedReputationNtf FriendUITask, giverUserId: {_1}");
+			Debug.Log($"OnFriendReceivedReputationNtf FriendUITask, giverUserId: {p1}");
 			FriendUIController_OnShowPanel(m_panelType);
 		}
 	}
 
-	private void FriendUIController_OnGetSocialRelation(FriendSocialRelationFlag _1 = FriendSocialRelationFlag.All)
+	private void FriendUIController_OnGetSocialRelation(FriendSocialRelationFlag p1 = FriendSocialRelationFlag.All)
 	{
-		StartUpdatePipeLine(null, true);
+		StartUpdatePipeLine(null, p2: true);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -260,7 +260,7 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		{
 			UpdatePanel();
 		}
-		m_friendUIController.InitViews(m_playerContext.GamePlayer._0024Zwd().Count);
+		m_friendUIController.InitViews(m_playerContext.GamePlayer._0024BXd().Count);
 		UpdateRedPoint();
 	}
 
@@ -278,7 +278,7 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 	{
 		m_panelType = FriendPanelType.Friend;
 		CleanCache();
-		PlayUIProcess(m_friendUIController.GetFriendHelperCloseProcess(_1: true));
+		PlayUIProcess(m_friendUIController.GetFriendHelperCloseProcess(p1: true));
 		Pause();
 		ReturnPrevUITask();
 	}
@@ -289,26 +289,26 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		m_tmpInvitedList.Clear();
 	}
 
-	private void FriendUIController_OnShowHelp(UIControllerBase _1)
+	private void FriendUIController_OnShowHelp(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Friend);
 	}
 
 	public void UpdateRedPoint()
 	{
-		List<UserSummary> list = m_playerContext.GamePlayer._0024bWd();
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_FRIEND_APPLY, list.Count);
+		List<UserSummary> list = m_playerContext.GamePlayer._0024dXd();
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_FRIEND_APPLY, list.Count);
 		if (IsFriendshipGivingFunctionOpen())
 		{
-			bool flag = m_playerContext.GamePlayer._0024nWd(out var _);
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_FRIEND_GIVE_ALL, flag ? 1 : 0);
-			bool flag2 = m_playerContext.GamePlayer._0024muD(out var _);
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_FRIEND_RECEIVE_ALL, flag2 ? 1 : 0);
+			bool flag = m_playerContext.GamePlayer._0024pXd(out var _);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_FRIEND_GIVE_ALL, flag ? 1 : 0);
+			bool flag2 = m_playerContext.GamePlayer._0024ovD(out var _);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_FRIEND_RECEIVE_ALL, flag2 ? 1 : 0);
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_FRIEND_GIVE_ALL, 0);
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_FRIEND_RECEIVE_ALL, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_FRIEND_GIVE_ALL, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_FRIEND_RECEIVE_ALL, 0);
 		}
 	}
 
@@ -316,11 +316,11 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 	{
 		if (m_panelType == FriendPanelType.Friend)
 		{
-			m_friendUIController.SetFriendPanel(m_playerContext.GamePlayer._0024Zwd());
+			m_friendUIController.SetFriendPanel(m_playerContext.GamePlayer._0024BXd());
 		}
 		else if (m_panelType == FriendPanelType.AcrossServerFriend)
 		{
-			m_friendUIController.SetAcrossServerFriendPanel(m_playerContext.GamePlayer._0024aWd());
+			m_friendUIController.SetAcrossServerFriendPanel(m_playerContext.GamePlayer._0024cXd());
 		}
 		else if (m_panelType == FriendPanelType.Recent)
 		{
@@ -334,7 +334,7 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 			}
 			if (m_panelType == FriendPanelType.Shield)
 			{
-				m_friendUIController.SetShieldPanel(m_playerContext.GamePlayer._0024AWd());
+				m_friendUIController.SetShieldPanel(m_playerContext.GamePlayer._0024CXd());
 			}
 			else if (m_panelType == FriendPanelType.AddFriend)
 			{
@@ -346,7 +346,7 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 				{
 					SetCurrentRecommedFriendList();
 				}
-				m_friendUIController.SetApplyFriendsList(m_playerContext.GamePlayer._0024bWd());
+				m_friendUIController.SetApplyFriendsList(m_playerContext.GamePlayer._0024dXd());
 			}
 			else if (m_panelType == FriendPanelType.FriendInviteToGroup)
 			{
@@ -359,11 +359,11 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		}
 	}
 
-	private void FriendUIController_OnShowPanel(FriendPanelType _1)
+	private void FriendUIController_OnShowPanel(FriendPanelType p1)
 	{
-		bool flag = _1 == FriendPanelType.FriendHelper;
-		m_friendUIController.ToggleFriendHelperMode(flag);
-		m_panelType = _1;
+		bool p2 = p1 == FriendPanelType.FriendHelper;
+		m_friendUIController.ToggleFriendHelperMode(p2);
+		m_panelType = p1;
 		switch (m_panelType)
 		{
 		case FriendPanelType.Friend:
@@ -393,9 +393,9 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		}
 	}
 
-	private void OnShowPlayerSimpleInfo(BusinessCard _1, UserSummary _1, Vector3 _1, PostionType _1)
+	private void OnShowPlayerSimpleInfo(BusinessCard p1, UserSummary p2, Vector3 p3, PostionType p4)
 	{
-		PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, _1, _1, m_currIntent);
+		PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(p2, p3, p4, m_currIntent);
 		if (playerSimpleInfoUITask != null)
 		{
 			playerSimpleInfoUITask.EventOnClose += PlayerSimpleInfoUITask_OnClose;
@@ -404,13 +404,13 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnGetSocialRelation -= PlayerSimpleInfoUITask_GetSocialRelation;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnGetSocialRelation -= PlayerSimpleInfoUITask_GetSocialRelation;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
@@ -419,44 +419,44 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		FriendUIController_OnGetSocialRelation();
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
-		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, p2.UserId);
 	}
 
-	private void ShowErrorMessage(int _1)
+	private void ShowErrorMessage(int p1)
 	{
-		m_friendUIController.ShowFriendShipPointTip(ConfigDataUtils._0024NGb(_1));
+		m_friendUIController.ShowFriendShipPointTip(ConfigDataUtils._0024Thb(p1));
 	}
 
-	private void ShowMessage(string _1)
+	private void ShowMessage(string p1)
 	{
-		m_friendUIController.ShowFriendShipPointTip(_1);
+		m_friendUIController.ShowFriendShipPointTip(p1);
 	}
 
-	private void ShowMessageForFriendshipPointSend(int _1)
+	private void ShowMessageForFriendshipPointSend(int p1)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			CommonUITask.Instance.ShowReputationGet(_1);
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ReceiveReputation), _1));
+			CommonUITask.Instance.ShowReputationGet(p1);
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ReceiveReputation), p1));
 		}
 	}
 
-	private void ShowMessageForFriendshipPointReceive(int _1)
+	private void ShowMessageForFriendshipPointReceive(int p1)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			int num = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_FriendReceiveEnergyValue) * _1;
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuyEnergyTip4), num));
+			int num = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_FriendReceiveEnergyValue) * p1;
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_BuyEnergyTip4), num));
 		}
 	}
 
-	private void OnGetSocialRelation(FriendSocialRelationFlag _1 = FriendSocialRelationFlag.All)
+	private void OnGetSocialRelation(FriendSocialRelationFlag p1 = FriendSocialRelationFlag.All)
 	{
-		FriendUIController_OnGetUserSummary(m_playerContext.GamePlayer._0024CoD(), _1: true, () =>
+		FriendUIController_OnGetUserSummary(m_playerContext.GamePlayer._0024EpD(), p2: true, () =>
 		{
-			GetFriendSocialRelationNetTask getFriendSocialRelationNetTask = new GetFriendSocialRelationNetTask(_1);
+			GetFriendSocialRelationNetTask getFriendSocialRelationNetTask = new GetFriendSocialRelationNetTask(p1);
 			getFriendSocialRelationNetTask.EventOnStop += (Task task) =>
 			{
 				GetFriendSocialRelationNetTask getFriendSocialRelationNetTask2 = task as GetFriendSocialRelationNetTask;
@@ -469,34 +469,34 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		});
 	}
 
-	private void FriendUIController_OnGetUserSummary(List<string> _1, bool _1, Action _1 = null)
+	private void FriendUIController_OnGetUserSummary(List<string> p1, bool p2, Action p3 = null)
 	{
-		if (_1.Count == 0)
+		if (p1.Count == 0)
 		{
 			m_recentChatPlayerList.Clear();
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
-			_1 = null;
+			p3 = null;
 			return;
 		}
-		GetUserSummaryNetTask getUserSummaryNetTask = new GetUserSummaryNetTask(_1);
+		GetUserSummaryNetTask getUserSummaryNetTask = new GetUserSummaryNetTask(p1);
 		getUserSummaryNetTask.EventOnStop += (Task task) =>
 		{
 			GetUserSummaryNetTask getUserSummaryNetTask2 = task as GetUserSummaryNetTask;
 			if (getUserSummaryNetTask2.Result == 0)
 			{
-				if (_1)
+				if (p2)
 				{
 					m_recentChatPlayerList = getUserSummaryNetTask2.m_summaries;
 					m_recentChatPlayerList.Sort(FriendUIController_Sort);
 				}
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
-				_1 = null;
+				p3 = null;
 			}
 			else
 			{
@@ -506,19 +506,19 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		getUserSummaryNetTask.Start();
 	}
 
-	private void FriendUIController_OnShowPlayerInfo(UserSummary _1, Vector3 _1, PostionType _1)
+	private void FriendUIController_OnShowPlayerInfo(UserSummary p1, Vector3 p2, PostionType p3)
 	{
-		if (!(m_playerContext.GamePlayer._0024ojD() != _1.UserId))
+		if (!(m_playerContext.GamePlayer._0024qkD() != p1.UserId))
 		{
 			return;
 		}
-		BusinessCardGetNetTask businessCardGetNetTask = new BusinessCardGetNetTask(_1.UserId);
+		BusinessCardGetNetTask businessCardGetNetTask = new BusinessCardGetNetTask(p1.UserId);
 		businessCardGetNetTask.EventOnStop += (Task task) =>
 		{
 			BusinessCardGetNetTask businessCardGetNetTask2 = task as BusinessCardGetNetTask;
 			if (businessCardGetNetTask2.Result == 0)
 			{
-				OnShowPlayerSimpleInfo(businessCardGetNetTask2.BusinessCard, _1, _1, _1);
+				OnShowPlayerSimpleInfo(businessCardGetNetTask2.BusinessCard, p1, p2, p3);
 			}
 			else
 			{
@@ -528,14 +528,14 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		businessCardGetNetTask.Start();
 	}
 
-	private void FriendUIController_OnAddFriend(List<string> _1)
+	private void FriendUIController_OnAddFriend(List<string> p1)
 	{
-		FriendAddNetTask friendAddNetTask = new FriendAddNetTask(_1);
+		FriendAddNetTask friendAddNetTask = new FriendAddNetTask(p1);
 		friendAddNetTask.EventOnStop += (Task task) =>
 		{
 			FriendAddNetTask friendAddNetTask2 = task as FriendAddNetTask;
-			m_invitedRecommendFriendIDList.AddRange(_1);
-			m_tmpInvitedList.AddRange(_1);
+			m_invitedRecommendFriendIDList.AddRange(p1);
+			m_tmpInvitedList.AddRange(p1);
 			if (friendAddNetTask2.Result == 0)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_Friend_InviteFriendSuccess);
@@ -549,9 +549,9 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		friendAddNetTask.Start();
 	}
 
-	private void FriendUIController_OnFriendInviteAceept(List<string> _1)
+	private void FriendUIController_OnFriendInviteAceept(List<string> p1)
 	{
-		FriendInviteAcceptNetTask friendInviteAcceptNetTask = new FriendInviteAcceptNetTask(_1);
+		FriendInviteAcceptNetTask friendInviteAcceptNetTask = new FriendInviteAcceptNetTask(p1);
 		friendInviteAcceptNetTask.EventOnStop += (Task task) =>
 		{
 			FriendInviteAcceptNetTask friendInviteAcceptNetTask2 = task as FriendInviteAcceptNetTask;
@@ -561,27 +561,27 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 			}
 			else if (friendInviteAcceptNetTask2.Result == 4111)
 			{
-				ShowMessage(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Friend_FriendIsFull), friendInviteAcceptNetTask2.FailedUser.Name));
+				ShowMessage(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_Friend_FriendIsFull), friendInviteAcceptNetTask2.FailedUser.Name));
 			}
 			else if (friendInviteAcceptNetTask2.Result == 4113)
 			{
-				ShowMessage(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Friend_AlreadyIsFriend), friendInviteAcceptNetTask2.FailedUser.Name));
+				ShowMessage(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_Friend_AlreadyIsFriend), friendInviteAcceptNetTask2.FailedUser.Name));
 			}
 			else if (friendInviteAcceptNetTask2.Result == 4114)
 			{
-				ShowMessage(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Friend_AlreadyBlock), friendInviteAcceptNetTask2.FailedUser.Name));
+				ShowMessage(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_Friend_AlreadyBlock), friendInviteAcceptNetTask2.FailedUser.Name));
 			}
 			else if (friendInviteAcceptNetTask2.Result == 4115)
 			{
-				ShowMessage(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Friend_BeBlockedInvite), friendInviteAcceptNetTask2.FailedUser.Name));
+				ShowMessage(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_Friend_BeBlockedInvite), friendInviteAcceptNetTask2.FailedUser.Name));
 			}
 			else if (friendInviteAcceptNetTask2.Result == 4118)
 			{
-				ShowMessage(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Friend_BeInvited), friendInviteAcceptNetTask2.FailedUser.Name));
+				ShowMessage(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_Friend_BeInvited), friendInviteAcceptNetTask2.FailedUser.Name));
 			}
 			else if (friendInviteAcceptNetTask2.Result == 4120)
 			{
-				ShowMessage(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Friend_BeBlockedFriend), friendInviteAcceptNetTask2.FailedUser.Name));
+				ShowMessage(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_Friend_BeBlockedFriend), friendInviteAcceptNetTask2.FailedUser.Name));
 			}
 			else
 			{
@@ -591,9 +591,9 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		friendInviteAcceptNetTask.Start();
 	}
 
-	private void FriendUIController_OnFriendInviteDecline(List<string> _1)
+	private void FriendUIController_OnFriendInviteDecline(List<string> p1)
 	{
-		FriendInviteDeclineNetTask friendInviteDeclineNetTask = new FriendInviteDeclineNetTask(_1);
+		FriendInviteDeclineNetTask friendInviteDeclineNetTask = new FriendInviteDeclineNetTask(p1);
 		friendInviteDeclineNetTask.EventOnStop += (Task task) =>
 		{
 			FriendInviteDeclineNetTask friendInviteDeclineNetTask2 = task as FriendInviteDeclineNetTask;
@@ -609,22 +609,22 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		friendInviteDeclineNetTask.Start();
 	}
 
-	private void FriendUIController_OnUnblockPlayer(string _1)
+	private void FriendUIController_OnUnblockPlayer(string p1)
 	{
-		m_unblockPlayerUserId = _1;
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Friend_ConfirmUnblockPlayer), UnblockPlayerCallback, null);
+		m_unblockPlayerUserId = p1;
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_Friend_ConfirmUnblockPlayer), UnblockPlayerCallback, null);
 	}
 
 	private void UnblockPlayerCallback()
 	{
 		PlayerUnblockNetTask playerUnblockNetTask = new PlayerUnblockNetTask(m_unblockPlayerUserId);
-		playerUnblockNetTask.EventOnStop += (Task task) =>
+		playerUnblockNetTask.EventOnStop += (Task p1) =>
 		{
-			PlayerUnblockNetTask playerUnblockNetTask2 = task as PlayerUnblockNetTask;
+			PlayerUnblockNetTask playerUnblockNetTask2 = p1 as PlayerUnblockNetTask;
 			if (playerUnblockNetTask2.Result == 0)
 			{
 				FriendUIController_OnGetSocialRelation(FriendSocialRelationFlag.Block);
-				ShowMessage(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Friend_UnblockPlayerSuccess));
+				ShowMessage(ConfigDataUtils._0024thb(StringTableId.StringTableId_Friend_UnblockPlayerSuccess));
 			}
 			else
 			{
@@ -634,15 +634,15 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		playerUnblockNetTask.Start();
 	}
 
-	private void FriendUIController_OnFindFriend(int _1, string _1)
+	private void FriendUIController_OnFindFriend(int p1, string p2)
 	{
-		FriendFindNetTask friendFindNetTask = new FriendFindNetTask(_1, _1);
+		FriendFindNetTask friendFindNetTask = new FriendFindNetTask(p1, p2);
 		friendFindNetTask.EventOnStop += (Task task) =>
 		{
 			FriendFindNetTask friendFindNetTask2 = task as FriendFindNetTask;
 			if (friendFindNetTask2.Result == 0)
 			{
-				m_friendUIController.SetFindFriendList(m_playerContext.GamePlayer._0024CWd());
+				m_friendUIController.SetFindFriendList(m_playerContext.GamePlayer._0024EXd());
 			}
 			else
 			{
@@ -655,9 +655,9 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 	private void SetCurrentFindFriendList()
 	{
 		m_findFriendList.Clear();
-		foreach (UserSummary i in m_playerContext.GamePlayer._0024CWd())
+		foreach (UserSummary i in m_playerContext.GamePlayer._0024EXd())
 		{
-			if (m_tmpInvitedList.FindIndex((string text) => text == i.UserId) < 0)
+			if (m_tmpInvitedList.FindIndex((string p1) => p1 == i.UserId) < 0)
 			{
 				m_findFriendList.Add(i);
 			}
@@ -668,13 +668,13 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 	private void FriendUIController_OnGetRecommendFriendList()
 	{
 		FriendSuggestedNetTask friendSuggestedNetTask = new FriendSuggestedNetTask();
-		friendSuggestedNetTask.EventOnStop += (Task task) =>
+		friendSuggestedNetTask.EventOnStop += (Task p1) =>
 		{
-			FriendSuggestedNetTask friendSuggestedNetTask2 = task as FriendSuggestedNetTask;
+			FriendSuggestedNetTask friendSuggestedNetTask2 = p1 as FriendSuggestedNetTask;
 			if (friendSuggestedNetTask2.Result == 0)
 			{
 				m_invitedRecommendFriendIDList.Clear();
-				m_friendUIController.SetRecommendFriendsList(m_playerContext.GamePlayer._0024dWd());
+				m_friendUIController.SetRecommendFriendsList(m_playerContext.GamePlayer._0024fXd());
 			}
 			else
 			{
@@ -687,9 +687,9 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 	private void SetCurrentRecommedFriendList()
 	{
 		m_recommendFriendList.Clear();
-		foreach (UserSummary i in m_playerContext.GamePlayer._0024dWd())
+		foreach (UserSummary i in m_playerContext.GamePlayer._0024fXd())
 		{
-			if (m_invitedRecommendFriendIDList.FindIndex((string text) => text == i.UserId) < 0)
+			if (m_invitedRecommendFriendIDList.FindIndex((string p1) => p1 == i.UserId) < 0)
 			{
 				m_recommendFriendList.Add(i);
 			}
@@ -700,9 +700,9 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 	private void FriendUIController_OnGetAllGroup()
 	{
 		FriendGroupAllGetNetTask friendGroupAllGetNetTask = new FriendGroupAllGetNetTask();
-		friendGroupAllGetNetTask.EventOnStop += (Task task) =>
+		friendGroupAllGetNetTask.EventOnStop += (Task p1) =>
 		{
-			FriendGroupAllGetNetTask friendGroupAllGetNetTask2 = task as FriendGroupAllGetNetTask;
+			FriendGroupAllGetNetTask friendGroupAllGetNetTask2 = p1 as FriendGroupAllGetNetTask;
 			if (friendGroupAllGetNetTask2.Result != 0)
 			{
 				ShowErrorMessage(friendGroupAllGetNetTask2.Result);
@@ -711,23 +711,23 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		friendGroupAllGetNetTask.Start();
 	}
 
-	private void FriendUIController_OnChat(UserSummary _1)
+	private void FriendUIController_OnChat(UserSummary p1)
 	{
-		ChatUITask.StartPrivateChat(_1);
+		ChatUITask.StartPrivateChat(p1);
 	}
 
-	private void FriendUIController_OnClickExplainCb(UIControllerBase _1)
+	private void FriendUIController_OnClickExplainCb(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Friend);
 	}
 
-	private void FriendUIController_OnFinishStateFriendshipPoint(string _1)
+	private void FriendUIController_OnFinishStateFriendshipPoint(string p1)
 	{
 	}
 
-	private void FriendUIController_OnSendFriendshipPoint(string _1)
+	private void FriendUIController_OnSendFriendshipPoint(string p1)
 	{
-		FriendReputationSendNetTask friendReputationSendNetTask = new FriendReputationSendNetTask(_1);
+		FriendReputationSendNetTask friendReputationSendNetTask = new FriendReputationSendNetTask(p1);
 		friendReputationSendNetTask.EventOnStop += (Task task) =>
 		{
 			FriendReputationSendNetTask friendReputationSendNetTask2 = task as FriendReputationSendNetTask;
@@ -739,20 +739,20 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 			{
 				ShowErrorMessage(friendReputationSendNetTask2.Result);
 			}
-			Debug.Log($"发送单个好友名声值：{friendReputationSendNetTask2.Result}, userID {_1}");
+			Debug.Log($"发送单个好友名声值：{friendReputationSendNetTask2.Result}, userID {p1}");
 			FriendUIController_OnShowPanel(FriendPanelType.Friend);
 		};
 		friendReputationSendNetTask.Start();
 	}
 
-	private void FriendUIController_OnGetFriendshipPoint(string _1)
+	private void FriendUIController_OnGetFriendshipPoint(string p1)
 	{
-		if (!m_playerContext.GamePlayer._0024KuD(_1, out var _2) && _2 == 4156)
+		if (!m_playerContext.GamePlayer._0024MvD(p1, out var p2) && p2 == 4156)
 		{
-			ShowErrorMessage(_2);
+			ShowErrorMessage(p2);
 			return;
 		}
-		FriendReputationReceiveNetTask friendReputationReceiveNetTask = new FriendReputationReceiveNetTask(_1);
+		FriendReputationReceiveNetTask friendReputationReceiveNetTask = new FriendReputationReceiveNetTask(p1);
 		friendReputationReceiveNetTask.EventOnStop += (Task task) =>
 		{
 			FriendReputationReceiveNetTask friendReputationReceiveNetTask2 = task as FriendReputationReceiveNetTask;
@@ -764,7 +764,7 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 			{
 				ShowErrorMessage(friendReputationReceiveNetTask2.Result);
 			}
-			Debug.Log($"领取单个好友名声值：{friendReputationReceiveNetTask2.Result}, userID {_1}");
+			Debug.Log($"领取单个好友名声值：{friendReputationReceiveNetTask2.Result}, userID {p1}");
 			FriendUIController_OnShowPanel(FriendPanelType.Friend);
 		};
 		friendReputationReceiveNetTask.Start();
@@ -773,9 +773,9 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 	private void FriendUIController_OnSendAllFriendshipPoint()
 	{
 		FriendReputationSendAllNetTask friendReputationSendAllNetTask = new FriendReputationSendAllNetTask();
-		friendReputationSendAllNetTask.EventOnStop += (Task task) =>
+		friendReputationSendAllNetTask.EventOnStop += (Task p1) =>
 		{
-			FriendReputationSendAllNetTask friendReputationSendAllNetTask2 = task as FriendReputationSendAllNetTask;
+			FriendReputationSendAllNetTask friendReputationSendAllNetTask2 = p1 as FriendReputationSendAllNetTask;
 			if (friendReputationSendAllNetTask2.Result == 0)
 			{
 				ShowMessageForFriendshipPointSend(friendReputationSendAllNetTask2.Added);
@@ -792,9 +792,9 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 
 	private void FriendUIController_OnGetAllFriendshipPoint()
 	{
-		if (!m_playerContext.GamePlayer._0024muD(out var ) &&  == 4156)
+		if (!m_playerContext.GamePlayer._0024ovD(out var p) && p == 4156)
 		{
-			ShowErrorMessage();
+			ShowErrorMessage(p);
 			return;
 		}
 		FriendReputationReceiveAllNetTask friendReputationReceiveAllNetTask = new FriendReputationReceiveAllNetTask();
@@ -815,11 +815,11 @@ public sealed class FriendUITask(string _1) : UITask(typeof(FriendUITask).Name)
 		friendReputationReceiveAllNetTask.Start();
 	}
 
-	private int FriendUIController_Sort(UserSummary _1, UserSummary _1)
+	private int FriendUIController_Sort(UserSummary p1, UserSummary p2)
 	{
-		int num = (_1.Online ? 1 : 0);
-		int num2 = (_1.Online ? 1 : 0) - num;
-		int num3 = _1.AllCharBattlePower - _1.AllCharBattlePower;
+		int num = (p1.Online ? 1 : 0);
+		int num2 = (p2.Online ? 1 : 0) - num;
+		int num3 = p2.AllCharBattlePower - p1.AllCharBattlePower;
 		int result = 1;
 		if (num2 != 0)
 		{

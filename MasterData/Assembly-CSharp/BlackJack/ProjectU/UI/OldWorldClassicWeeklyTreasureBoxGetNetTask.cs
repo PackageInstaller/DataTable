@@ -10,9 +10,9 @@ public class OldWorldClassicWeeklyTreasureBoxGetNetTask : NetWorkTaskBase<OldWor
 
 	public List<BagItem> Reward { get; private set; }
 
-	public OldWorldClassicWeeklyTreasureBoxGetNetTask(GameFunctionType _1)
+	public OldWorldClassicWeeklyTreasureBoxGetNetTask(GameFunctionType p1)
 	{
-		m_functionType = _1;
+		m_functionType = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,10 +32,10 @@ public class OldWorldClassicWeeklyTreasureBoxGetNetTask : NetWorkTaskBase<OldWor
 		m_playerContext.EventOnOldWorldClassisWeeklyTreasureBoxGetAck -= OnAck;
 	}
 
-	private void OnAck(int _1, List<BagItem> _1)
+	private void OnAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Reward = _1;
+		Result = p1;
+		Reward = p2;
 		OnTransactionComplete();
 	}
 }

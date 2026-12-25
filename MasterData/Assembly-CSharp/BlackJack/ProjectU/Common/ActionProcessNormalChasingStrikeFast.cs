@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActionProcessNormalChasingStrikeFast : ActionProcessAttackBase
 {
-	public ActionProcessNormalChasingStrikeFast(int _1)
-		: base(_1)
+	public ActionProcessNormalChasingStrikeFast(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_NormalChasingStrikeFast;
 	}

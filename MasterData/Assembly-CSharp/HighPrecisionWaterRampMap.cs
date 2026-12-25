@@ -33,8 +33,8 @@ public class HighPrecisionWaterRampMap : MonoBehaviour
 		}
 	}
 
-	private void SetGlobalOceanLightDir(Vector3 _1)
+	private void SetGlobalOceanLightDir(Vector3 p1)
 	{
-		Shader.SetGlobalVector("_Global_hpwSpecularLightDir", _1);
+		Shader.SetGlobalVector("_Global_hpwSpecularLightDir", p1);
 	}
 }

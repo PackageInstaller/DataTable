@@ -13,9 +13,9 @@ public class BattleReportWallBattleInfoNetTask : NetWorkTaskBase
 
 	public LevelDanmaku LevelDanmaku { get; set; }
 
-	public BattleReportWallBattleInfoNetTask(ulong _1)
+	public BattleReportWallBattleInfoNetTask(ulong p1)
 	{
-		m_instanceId = _1;
+		m_instanceId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -46,11 +46,11 @@ public class BattleReportWallBattleInfoNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	private void OnMessageAck(int _1, PeakArenaBattleReport _1, LevelDanmaku _1)
+	private void OnMessageAck(int p1, PeakArenaBattleReport p2, LevelDanmaku p3)
 	{
-		ReportInfo = _1;
-		LevelDanmaku = _1;
-		Result = _1;
+		ReportInfo = p2;
+		LevelDanmaku = p3;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

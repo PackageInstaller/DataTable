@@ -30,11 +30,11 @@ public class OdeRungeKutta4 : OdeSolver
 		}
 	}
 
-	public OdeRungeKutta4(int _1, double _1, OdeFunction _1)
-		: base(_1, _1, _1)
+	public OdeRungeKutta4(int p1, double p2, OdeFunction p3)
+		: base(p1, p2, p3)
 	{
-		_halfStep = 0.5 * _1;
-		_sixthStep = _1 / 6.0;
+		_halfStep = 0.5 * p2;
+		_sixthStep = p2 / 6.0;
 		_temp1 = new double[_dim];
 		_temp2 = new double[_dim];
 		_temp3 = new double[_dim];
@@ -42,29 +42,29 @@ public class OdeRungeKutta4 : OdeSolver
 		_yTemp = new double[_dim];
 	}
 
-	public override void Update(double _1, double[] _1, ref double _1, double[] _1)
+	public override void Update(double p1, double[] p2, ref double p3, double[] p4)
 	{
-		_function(_1, _1, _temp1);
+		_function(p1, p2, _temp1);
 		for (int i = 0; i < _dim; i++)
 		{
-			_yTemp[i] = _1[i] + _halfStep * _temp1[i];
+			_yTemp[i] = p2[i] + _halfStep * _temp1[i];
 		}
-		double num = _1 + _halfStep;
-		_function(num, _yTemp, _temp2);
+		double p5 = p1 + _halfStep;
+		_function(p5, _yTemp, _temp2);
 		for (int i = 0; i < _dim; i++)
 		{
-			_yTemp[i] = _1[i] + _halfStep * _temp2[i];
+			_yTemp[i] = p2[i] + _halfStep * _temp2[i];
 		}
-		_function(num, _yTemp, _temp3);
+		_function(p5, _yTemp, _temp3);
 		for (int i = 0; i < _dim; i++)
 		{
-			_yTemp[i] = _1[i] + _step * _temp3[i];
+			_yTemp[i] = p2[i] + _step * _temp3[i];
 		}
-		_1 += _step;
-		_function(_1, _yTemp, _temp4);
+		p3 = p1 + _step;
+		_function(p3, _yTemp, _temp4);
 		for (int i = 0; i < _dim; i++)
 		{
-			_1[i] += _sixthStep * (_temp1[i] + 2.0 * (_temp2[i] + _temp3[i]) + _temp4[i]);
+			p4[i] = p2[i] + _sixthStep * (_temp1[i] + 2.0 * (_temp2[i] + _temp3[i]) + _temp4[i]);
 		}
 	}
 }

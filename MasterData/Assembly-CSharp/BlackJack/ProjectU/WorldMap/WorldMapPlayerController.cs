@@ -72,7 +72,7 @@ public class WorldMapPlayerController : PrefabControllerBase
 		m_collider = GetComponentInChildren<CapsuleCollider>();
 	}
 
-	public static WorldMapPlayerController CreateMapPlayerController(int _1, Transform _1, WorldMapTaskBase _1)
+	public static WorldMapPlayerController CreateMapPlayerController(int p1, Transform p2, WorldMapTaskBase p3)
 	{
 		GameObject resource = Singleton<LoaderManager>.Instance.GetResource<GameObject>("Assets/GameProject/RuntimeAssets/Scenes/WorldMap/World/Prefab/WorldMap_Player.prefab");
 		if (resource == null)
@@ -80,33 +80,33 @@ public class WorldMapPlayerController : PrefabControllerBase
 			Debug.LogError("in CreateMapPlayerController , asset error !");
 			return null;
 		}
-		WorldMapPlayerController worldMapPlayerController = GameObjectUtility.AddControllerToGameObject<WorldMapPlayerController>(GameObjectUtility.CreateObject(resource, _1).gameObject);
-		worldMapPlayerController.Init(_1);
+		WorldMapPlayerController worldMapPlayerController = GameObjectUtility.AddControllerToGameObject<WorldMapPlayerController>(GameObjectUtility.CreateObject(resource, p2).gameObject);
+		worldMapPlayerController.Init(p3);
 		return worldMapPlayerController;
 	}
 
-	protected virtual void Init(WorldMapTaskBase _1)
+	protected virtual void Init(WorldMapTaskBase p1)
 	{
-		m_mapTask = _1;
-		int num = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bWD();
-		WorldMapWayPointBaseController wayPoint = _1.GetWayPoint(num);
-		float num2 = 0.8f;
+		m_mapTask = p1;
+		int p2 = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024dXD();
+		WorldMapWayPointBaseController wayPoint = p1.GetWayPoint(p2);
+		float num = 0.8f;
 		gameObject.AddComponent<WorldMapBiliboard>();
 		m_uiState = gameObject.GetComponent<CommonUIStateController>();
-		transform.localScale = num2 * Vector3.one;
+		transform.localScale = num * Vector3.one;
 		UpdatePlayController(wayPoint);
 	}
 
-	public void UpdatePlayController(WorldMapWayPointBaseController _1)
+	public void UpdatePlayController(WorldMapWayPointBaseController p1)
 	{
 		SetIdleAnim();
-		SetCapsuleEnable(_1: false);
+		SetCapsuleEnable(p1: false);
 		UpdatePlayerIcon();
 		InitPlayerSortLayer();
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			m_curStopWayPointId = _1.WayPointInfo.m_id;
-			SetPositionImmediate(_1.GetDescStayPoint(), _1: true);
+			m_curStopWayPointId = p1.WayPointInfo.m_id;
+			SetPositionImmediate(p1.GetDescStayPoint(), p2: true);
 			SetPlayerSortingOrder(m_curStopWayPointId);
 		}
 		else
@@ -118,7 +118,7 @@ public class WorldMapPlayerController : PrefabControllerBase
 
 	public virtual void UpdatePlayerIcon()
 	{
-		string headSmallIconNameByHeadIcon = UIUtility.GetHeadSmallIconNameByHeadIcon(m_playerContext.GamePlayer._0024wiD());
+		string headSmallIconNameByHeadIcon = UIUtility.GetHeadSmallIconNameByHeadIcon(m_playerContext.GamePlayer._0024yjD());
 		GameObject gameObject = GameObjectUtility.FindChildGameObject_R(base.gameObject, "PlayerIcon");
 		if (gameObject != null)
 		{
@@ -128,7 +128,7 @@ public class WorldMapPlayerController : PrefabControllerBase
 				component.sprite = AssetUtility.GetSprite(headSmallIconNameByHeadIcon);
 			}
 		}
-		headSmallIconNameByHeadIcon = UIUtility.GetHeadRarityPathByHeadIcon(m_playerContext.GamePlayer._0024wiD());
+		headSmallIconNameByHeadIcon = UIUtility.GetHeadRarityPathByHeadIcon(m_playerContext.GamePlayer._0024yjD());
 		gameObject = GameObjectUtility.FindChildGameObject_R(base.gameObject, "PlayerBg");
 		if (gameObject != null)
 		{
@@ -140,54 +140,54 @@ public class WorldMapPlayerController : PrefabControllerBase
 		}
 	}
 
-	public void MovePath(List<int> _1, Action _1 = null)
+	public void MovePath(List<int> p1, Action p2 = null)
 	{
-		if (_1.Count == 0 || (_1.Count == 1 && _1.get_Item(0) == m_playerContext.GamePlayer._0024bWD()))
+		if (p1.Count == 0 || (p1.Count == 1 && p1.get_Item(0) == m_playerContext.GamePlayer._0024dXD()))
 		{
-			SetCapsuleEnable(_1: false);
-			_1?.Invoke();
+			SetCapsuleEnable(p1: false);
+			p2?.Invoke();
 			return;
 		}
 		m_moveWayPoints.Clear();
-		m_moveWayPoints = _1;
+		m_moveWayPoints = p1;
 		m_tick = 0f;
 		m_isMoving = true;
 		SetWalkAnim();
-		m_onMoveEnd = _1;
+		m_onMoveEnd = p2;
 		UIUtility.SetSortingOrder(gameObject, 2);
-		SetCapsuleEnable(_1: true);
+		SetCapsuleEnable(p1: true);
 		InitPlayerMovingSpeed();
 	}
 
-	public void TelePath(int _1, Action _1 = null)
+	public void TelePath(int p1, Action p2 = null)
 	{
 		m_isMoving = true;
-		WorldMapWayPointBaseController wayPoint = m_mapTask.GetWayPoint(_1);
+		WorldMapWayPointBaseController wayPoint = m_mapTask.GetWayPoint(p1);
 		if ((bool)wayPoint)
 		{
 			m_teleWayPointCtrl = wayPoint;
-			m_onTeleEnd = _1;
+			m_onTeleEnd = p2;
 			m_teleportAppearCountdown = 0.5f;
 			m_teleportEndActionCountdown = 0f;
 			AudioPlayUtility.PlaySoundIndependently("EFT_Teleport_1");
 			PlayEff();
-			SetVisible(_1: false);
+			SetVisible(p1: false);
 			UIUtility.SetSortingOrder(gameObject, 2);
 		}
 		else
 		{
-			_1?.Invoke();
+			p2?.Invoke();
 		}
 	}
 
-	public void SetPositionAndDirection(WayPointInfo _1, int _1)
+	public void SetPositionAndDirection(WayPointInfo p1, int p2)
 	{
-		WorldMapWayPointBaseController wayPoint = m_mapTask.GetWayPoint(_1.m_id);
+		WorldMapWayPointBaseController wayPoint = m_mapTask.GetWayPoint(p1.m_id);
 		if ((bool)wayPoint)
 		{
 			SetPositionImmediate(wayPoint.GetDescStayPoint());
 		}
-		SetPlayerSortingOrder(_1.m_id);
+		SetPlayerSortingOrder(p1.m_id);
 	}
 
 	private void Update()
@@ -206,7 +206,7 @@ public class WorldMapPlayerController : PrefabControllerBase
 					m_teleportAppearCountdown = 0f;
 					m_teleportEndActionCountdown = 0.7f;
 					SetPositionImmediate(m_teleWayPointCtrl.GetDescStayPoint());
-					SetVisible(_1: true);
+					SetVisible(p1: true);
 					PlayEff();
 				}
 			}
@@ -226,9 +226,9 @@ public class WorldMapPlayerController : PrefabControllerBase
 			{
 				return;
 			}
-			bool  = false;
-			Vector3 vector = m_posList.get_Item(0);
-			if (MoveToDestStep(vector, ref ))
+			bool p = false;
+			Vector3 p2 = m_posList.get_Item(0);
+			if (MoveToDestStep(p2, ref p))
 			{
 				m_posList.RemoveAt(0);
 				if (m_posList.Count == 0)
@@ -243,43 +243,43 @@ public class WorldMapPlayerController : PrefabControllerBase
 	{
 		m_isMoving = false;
 		WorldMapWayPointBaseController wayPoint = m_mapTask.GetWayPoint(m_moveWayPoints.get_Item(m_moveWayPoints.Count - 1));
-		SetPositionAndRotation(wayPoint.GetDescStayPoint(), Quaternion.identity, _1: true);
+		SetPositionAndRotation(wayPoint.GetDescStayPoint(), Quaternion.identity, p3: true);
 		OnFindDestEnd(m_moveWayPoints.get_Item(m_moveWayPoints.Count - 1));
 	}
 
-	private bool MoveToDestStep(Vector3 _1, ref bool _1)
+	private bool MoveToDestStep(Vector3 p1, ref bool p2)
 	{
 		bool result = false;
-		_1 = false;
-		Vector3 vector = _1 - transform.position;
+		p2 = false;
+		Vector3 vector = p1 - transform.position;
 		float num = Time.deltaTime * MoveSpeed;
 		m_tick += Time.deltaTime;
 		Vector3 normalized = vector.normalized;
 		normalized *= num;
-		Vector3 vector2 = transform.position + normalized;
+		Vector3 p3 = transform.position + normalized;
 		if (vector.sqrMagnitude > num * num)
 		{
-			SetPositionAndRotation(vector2, Quaternion.identity, _1: true);
-			_1 = true;
+			SetPositionAndRotation(p3, Quaternion.identity, p3: true);
+			p2 = true;
 		}
 		else
 		{
-			SetPositionAndRotation(vector2, Quaternion.identity, _1: true);
-			_1 = true;
+			SetPositionAndRotation(p3, Quaternion.identity, p3: true);
+			p2 = true;
 			result = true;
 		}
 		return result;
 	}
 
-	private void SetPositionImmediate(Vector3 _1, bool _1 = false)
+	private void SetPositionImmediate(Vector3 p1, bool p2 = false)
 	{
-		Quaternion quaternion = Quaternion.Euler(-15f, 180f, 0f);
-		SetPositionAndRotation(_1, quaternion, _1: true);
+		Quaternion p3 = Quaternion.Euler(-15f, 180f, 0f);
+		SetPositionAndRotation(p1, p3, p3: true);
 	}
 
-	private void SetPositionAndRotation(Vector3 _1, Quaternion _1, bool _1 = false)
+	private void SetPositionAndRotation(Vector3 p1, Quaternion p2, bool p3 = false)
 	{
-		transform.position = (_1 ? _1 : SceneUtility.GetPhysicsPosition(_1));
+		transform.position = (p3 ? p1 : SceneUtility.GetPhysicsPosition(p1));
 	}
 
 	public void InitPlayerMovingSpeed()
@@ -328,17 +328,17 @@ public class WorldMapPlayerController : PrefabControllerBase
 		}
 	}
 
-	private void SetCapsuleEnable(bool _1)
+	private void SetCapsuleEnable(bool p1)
 	{
 		if ((bool)m_collider)
 		{
-			m_collider.enabled = _1;
+			m_collider.enabled = p1;
 		}
 	}
 
-	private void OnFindDestEnd(int _1)
+	private void OnFindDestEnd(int p1)
 	{
-		SetCapsuleEnable(_1: false);
+		SetCapsuleEnable(p1: false);
 		m_isMoving = false;
 		SetIdleAnim();
 		if (m_onMoveEnd != null)
@@ -346,12 +346,12 @@ public class WorldMapPlayerController : PrefabControllerBase
 			m_onMoveEnd();
 		}
 		m_onMoveEnd = null;
-		SetPlayerSortingOrder(_1);
+		SetPlayerSortingOrder(p1);
 	}
 
-	private void SetPlayerSortingOrder(int _1)
+	private void SetPlayerSortingOrder(int p1)
 	{
-		if (WorldMapUtil.GetHappeningEventIdOnWayPoint(_1) > 0 || _1 == m_playerContext.GamePlayer._0024KDD())
+		if (WorldMapUtil.GetHappeningEventIdOnWayPoint(p1) > 0 || p1 == m_playerContext.GamePlayer._0024MED())
 		{
 			UIUtility.SetSortingOrder(gameObject, 2);
 		}
@@ -376,19 +376,19 @@ public class WorldMapPlayerController : PrefabControllerBase
 		m_teleWayPointCtrl = null;
 	}
 
-	private void SetVisible(bool _1)
+	private void SetVisible(bool p1)
 	{
-		m_isVisible = _1;
+		m_isVisible = p1;
 		Renderer[] componentsInChildren = GetComponentsInChildren<Renderer>();
 		for (int i = 0; i < componentsInChildren.Length; i++)
 		{
-			componentsInChildren[i].enabled = _1;
+			componentsInChildren[i].enabled = p1;
 		}
 	}
 
 	private void PlayEff()
 	{
-		Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+		Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 		{
 			EfxId = 10000025,
 			Offset = gameObject.transform.position,
@@ -396,7 +396,7 @@ public class WorldMapPlayerController : PrefabControllerBase
 		});
 	}
 
-	public void PlayStepSound(AnimationEvent _1)
+	public void PlayStepSound(AnimationEvent p1)
 	{
 	}
 }

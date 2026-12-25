@@ -40,21 +40,21 @@ public class GuildBattleMainTeamIconUIController : MonoBehaviour
 		m_btn.OnClick.AddListener(OnBtnClick);
 	}
 
-	public void UpdateView(GuildExpeditionTeamInfo _1, bool _1, Action<GuildExpeditionTeamInfo, bool, int> _1, int _1 = 0)
+	public void UpdateView(GuildExpeditionTeamInfo p1, bool p2, Action<GuildExpeditionTeamInfo, bool, int> p3, int p4 = 0)
 	{
-		Slot = _1;
-		m_teamInfo = _1;
-		m_isLock = _1;
-		m_onItemClickCb = _1;
-		if (_1)
+		Slot = p4;
+		m_teamInfo = p1;
+		m_isLock = p2;
+		m_onItemClickCb = p3;
+		if (p2)
 		{
 			m_stateCtrl.SetToUIStateExtra("Lock");
 		}
-		else if (_1 != null && _1.ColdState)
+		else if (p1 != null && p1.ColdState)
 		{
 			m_stateCtrl.SetToUIStateExtra("ColdDown");
 		}
-		else if (_1 == null || _1.CharIds == null || _1.CharIds.Count < 1)
+		else if (p1 == null || p1.CharIds == null || p1.CharIds.Count < 1)
 		{
 			m_stateCtrl.SetToUIStateExtra("Empty");
 		}
@@ -62,16 +62,16 @@ public class GuildBattleMainTeamIconUIController : MonoBehaviour
 		{
 			m_stateCtrl.SetToUIStateExtra("Normal");
 		}
-		if (_1 != null && _1.CharIds.Count > 0)
+		if (p1 != null && p1.CharIds.Count > 0)
 		{
-			UIUtility.SetSmallHeadIcon(m_headImage, m_headBgImage, _1.CharIds.get_Item(0));
-			m_headImage.SetActiveSafely(_1: true);
-			m_emptyImage.SetActiveSafely(_1: false);
+			UIUtility.SetSmallHeadIcon(m_headImage, m_headBgImage, p1.CharIds.get_Item(0));
+			m_headImage.SetActiveSafely(p2: true);
+			m_emptyImage.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_headImage.SetActiveSafely(_1: false);
-			m_emptyImage.SetActiveSafely(_1: true);
+			m_headImage.SetActiveSafely(p2: false);
+			m_emptyImage.SetActiveSafely(p2: true);
 		}
 		m_selectCtrl.SetToUIStateExtra("Normal");
 	}

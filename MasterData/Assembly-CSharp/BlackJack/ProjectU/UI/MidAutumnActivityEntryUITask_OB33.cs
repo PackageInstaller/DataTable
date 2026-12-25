@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class MidAutumnActivityEntryUITask_OB33(string _1) : UITask(typeof(MidAutumnActivityEntryUITask_OB33).Name)
+public class MidAutumnActivityEntryUITask_OB33(string p1) : UITask(typeof(MidAutumnActivityEntryUITask_OB33).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -38,11 +38,11 @@ public class MidAutumnActivityEntryUITask_OB33(string _1) : UITask(typeof(MidAut
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool StartUITask(UIIntent _1, Action _1 = null)
+	public static bool StartUITask(UIIntent p1, Action p2 = null)
 	{
 		string name = typeof(MidAutumnActivityEntryUITask_OB33).Name;
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is MidAutumnActivityEntryUITask_OB33))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is MidAutumnActivityEntryUITask_OB33))
 		{
 			Debug.LogError($"start {name} error!");
 			return false;
@@ -50,44 +50,44 @@ public class MidAutumnActivityEntryUITask_OB33(string _1) : UITask(typeof(MidAut
 		return true;
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[MidAutumnActivityEntryUITask_OB33] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[MidAutumnActivityEntryUITask_OB33] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[MidAutumnActivityEntryUITask_OB33] {_1}");
+			Debug.Log($"[MidAutumnActivityEntryUITask_OB33] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[MidAutumnActivityEntryUITask_OB33] {_1}");
+		Debug.LogWarning($"[MidAutumnActivityEntryUITask_OB33] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[MidAutumnActivityEntryUITask_OB33] {_1}");
+		Debug.LogError($"[MidAutumnActivityEntryUITask_OB33] {p1}");
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1, _1: true);
+		InitData(p1, p2: true);
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.ActivityEntryBase);
 		}
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1, _1: false);
+		InitData(p1, p2: false);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -104,9 +104,9 @@ public class MidAutumnActivityEntryUITask_OB33(string _1) : UITask(typeof(MidAut
 		base.OnPause();
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -157,23 +157,23 @@ public class MidAutumnActivityEntryUITask_OB33(string _1) : UITask(typeof(MidAut
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: true));
 		}
 		RefreshViews();
 	}
 
-	public void OnCloseBtnClick(UIControllerBase _1)
+	public void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Quit();
 	}
 
-	public void OnFuncItemClicked(GameFunctionType _1)
+	public void OnFuncItemClicked(GameFunctionType p1)
 	{
-		if (!MidAutumnActivityUtils.CanActivityGameFunOpen(_1, _1: true))
+		if (!MidAutumnActivityUtils.CanActivityGameFunOpen(p1, p2: true))
 		{
 			return;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case GameFunctionType.GameFunctionType_ExchangeStore:
 			OpenExchangeStore();
@@ -182,11 +182,11 @@ public class MidAutumnActivityEntryUITask_OB33(string _1) : UITask(typeof(MidAut
 			MidAutumnActivityUtils.OpenWebActivity(MidAutumnActivityVersion.OB33);
 			return;
 		}
-		WindowJumpIntent windowJumpIntent = new WindowJumpIntent
+		WindowJumpIntent p2 = new WindowJumpIntent
 		{
 			m_prevIntent = CurrentIntent
 		};
-		if (WindowJump.JumpTo(_1, windowJumpIntent, true) && _1 != GameFunctionType.GameFunctionType_WebActivityJump)
+		if (WindowJump.JumpTo(p1, p2, p3: true) && p1 != GameFunctionType.GameFunctionType_WebActivityJump)
 		{
 			Pause();
 		}
@@ -206,7 +206,7 @@ public class MidAutumnActivityEntryUITask_OB33(string _1) : UITask(typeof(MidAut
 		}
 	}
 
-	public void OnOpenLevelPanelClick(UIControllerBase _1)
+	public void OnOpenLevelPanelClick(UIControllerBase p1)
 	{
 		int activityId = MidAutumnActivityUtils.GetActivityId();
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(activityId);
@@ -215,14 +215,14 @@ public class MidAutumnActivityEntryUITask_OB33(string _1) : UITask(typeof(MidAut
 			LogError("OpenLevelPanel: activity is null!");
 			return;
 		}
-		OperationalActivityType operationalActivityType = activityInfo._0024qIe();
+		OperationalActivityType operationalActivityType = activityInfo._0024fke();
 		if (operationalActivityType != OperationalActivityType.OperationalActivityType_UnrealSea)
 		{
 			LogError("OpenLevelPanel: activity type isn't UnrealSea! " + operationalActivityType);
 			return;
 		}
-		int num = 0;
-		UnRealSeaUITask_ZhongQiuOB33.StartUITask(m_currIntent, activityId, num, () =>
+		int p2 = 0;
+		UnRealSeaUITask_ZhongQiuOB33.StartUITask(m_currIntent, activityId, p2, () =>
 		{
 			UIUtility.UITaskLoadAllResCompleted(typeof(UnRealSeaUITask_ZhongQiuOB33));
 		});
@@ -243,7 +243,7 @@ public class MidAutumnActivityEntryUITask_OB33(string _1) : UITask(typeof(MidAut
 		base.OnReconnectInitEnd();
 	}
 
-	public void InitData(UIIntent _1, bool _1)
+	public void InitData(UIIntent p1, bool p2)
 	{
 	}
 
@@ -261,19 +261,19 @@ public class MidAutumnActivityEntryUITask_OB33(string _1) : UITask(typeof(MidAut
 		MidAutumnActivityUtils.UpdateRedPoint(MidAutumnActivityVersion.OB33);
 	}
 
-	public void RefreshBookState(int _1)
+	public void RefreshBookState(int p1)
 	{
-		List<ConfigDataUnrealSeaInfo> unrealSeaConfigs = MidAutumnActivityUtils.GetUnrealSeaConfigs(MidAutumnActivityUtils.GetSettingConfig(_1));
-		int num = -1;
+		List<ConfigDataUnrealSeaInfo> unrealSeaConfigs = MidAutumnActivityUtils.GetUnrealSeaConfigs(MidAutumnActivityUtils.GetSettingConfig(p1));
+		int p2 = -1;
 		for (int i = 0; i < unrealSeaConfigs.Count; i++)
 		{
 			int iD = unrealSeaConfigs.get_Item(i).ID;
-			if (m_playerContext.GamePlayer._0024OzD(iD))
+			if (m_playerContext.GamePlayer._0024Qae(iD))
 			{
-				num = iD;
+				p2 = iD;
 			}
 		}
-		m_uiCtrl.RefreshBookState(num);
+		m_uiCtrl.RefreshBookState(p2);
 	}
 
 	protected void HandleUIAudio()

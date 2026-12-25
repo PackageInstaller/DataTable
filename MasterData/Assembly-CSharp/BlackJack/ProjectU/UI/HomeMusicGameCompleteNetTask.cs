@@ -12,9 +12,9 @@ public class HomeMusicGameCompleteNetTask : NetWorkTaskBase
 
 	public List<BagItem> ResponseBagItems { get; private set; }
 
-	public HomeMusicGameCompleteNetTask(MusicGameSongPlayResult _1)
+	public HomeMusicGameCompleteNetTask(MusicGameSongPlayResult p1)
 	{
-		m_reqData = _1;
+		m_reqData = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,10 +32,10 @@ public class HomeMusicGameCompleteNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnHomeMusicSongCompletedAck(int _1, List<BagItem> _1)
+	protected void OnHomeMusicSongCompletedAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		ResponseBagItems = _1 ?? new List<BagItem>();
+		Result = p1;
+		ResponseBagItems = p2 ?? new List<BagItem>();
 		OnTransactionComplete();
 	}
 

@@ -36,15 +36,15 @@ public class ReinforceSkillUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ReinforceSkillUITask StartTask(int _1, int _1)
+	public static ReinforceSkillUITask StartTask(int p1, int p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("ReinforceSkillUITask");
-		uIIntentCustom.SetParam("1", _1);
-		uIIntentCustom.SetParam("0", _1);
+		uIIntentCustom.SetParam("1", p1);
+		uIIntentCustom.SetParam("0", p2);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as ReinforceSkillUITask;
 	}
 
-	public ReinforceSkillUITask(string _1)
+	public ReinforceSkillUITask(string p1)
 		: base("ReinforceSkillUITask")
 	{
 	}
@@ -58,16 +58,16 @@ public class ReinforceSkillUITask : UITask
 
 	protected override void UpdateView()
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		UIIntentCustom obj = m_currIntent as UIIntentCustom;
 		int structParam = obj.GetStructParam<int>("1");
 		int structParam2 = obj.GetStructParam<int>("0");
 		m_mainCtrl.UpdateView(structParam2, structParam);
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

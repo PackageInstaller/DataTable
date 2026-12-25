@@ -4,17 +4,17 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufActiveCondStandOnAir : ActorBufActiveCondBase
 {
-	public ActorBufActiveCondStandOnAir(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondStandOnAir(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		BattleActorChar battleActorChar = _1._0024al();
+		BattleActorChar battleActorChar = p1._0024al();
 		if (battleActorChar != null)
 		{
-			BattleGrid battleGrid = battleActorChar._0024SFC();
+			BattleGrid battleGrid = battleActorChar._0024oGC();
 			if (battleGrid._0024gH(MoveType.MoveType_Fly) && !battleGrid._0024gH(MoveType.MoveType_Walk))
 			{
 				return true;

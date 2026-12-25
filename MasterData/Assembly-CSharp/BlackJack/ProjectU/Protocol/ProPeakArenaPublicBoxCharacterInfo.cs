@@ -78,13 +78,13 @@ public sealed class ProPeakArenaPublicBoxCharacterInfo : IMessage<ProPeakArenaPu
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaPublicBoxCharacterInfo(ProPeakArenaPublicBoxCharacterInfo _1)
+	public ProPeakArenaPublicBoxCharacterInfo(ProPeakArenaPublicBoxCharacterInfo p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		UserName_ = _1.UserName_;
-		CharInstance_ = ((_1.CharInstance_ != null) ? _1.CharInstance_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		UserName_ = p1.UserName_;
+		CharInstance_ = ((p1.CharInstance_ != null) ? p1.CharInstance_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProPeakArenaPublicBoxCharacterInfo : IMessage<ProPeakArenaPu
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaPublicBoxCharacterInfo);
+		return Equals(p1 as ProPeakArenaPublicBoxCharacterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaPublicBoxCharacterInfo _1)
+	public bool Equals(ProPeakArenaPublicBoxCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (UserName != _1.UserName)
+		if (UserName != p1.UserName)
 		{
 			return false;
 		}
-		if (!object.Equals(CharInstance, _1.CharInstance))
+		if (!object.Equals(CharInstance, p1.CharInstance))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProPeakArenaPublicBoxCharacterInfo : IMessage<ProPeakArenaPu
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (UserName.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(UserName);
+			p1.WriteRawTag(18);
+			p1.WriteString(UserName);
 		}
 		if (CharInstance_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(CharInstance);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(CharInstance);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class ProPeakArenaPublicBoxCharacterInfo : IMessage<ProPeakArenaPu
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaPublicBoxCharacterInfo _1)
+	public void MergeFrom(ProPeakArenaPublicBoxCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.UserId.Length != 0)
+		if (p1.UserId.Length != 0)
 		{
-			UserId = _1.UserId;
+			UserId = p1.UserId;
 		}
-		if (_1.UserName.Length != 0)
+		if (p1.UserName.Length != 0)
 		{
-			UserName = _1.UserName;
+			UserName = p1.UserName;
 		}
-		if (_1.CharInstance_ != null)
+		if (p1.CharInstance_ != null)
 		{
 			if (CharInstance_ == null)
 			{
 				CharInstance_ = new ProCharInstanceInfo();
 			}
-			CharInstance.MergeFrom(_1.CharInstance);
+			CharInstance.MergeFrom(p1.CharInstance);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 18u:
-				UserName = _1.ReadString();
+				UserName = p1.ReadString();
 				break;
 			case 26u:
 				if (CharInstance_ == null)
 				{
 					CharInstance_ = new ProCharInstanceInfo();
 				}
-				_1.ReadMessage(CharInstance_);
+				p1.ReadMessage(CharInstance_);
 				break;
 			}
 		}

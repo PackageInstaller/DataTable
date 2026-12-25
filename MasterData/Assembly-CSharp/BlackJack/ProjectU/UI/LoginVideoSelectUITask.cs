@@ -38,27 +38,27 @@ public class LoginVideoSelectUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static LoginVideoSelectUITask StartTask(UIIntent _1 = null)
+	public static LoginVideoSelectUITask StartTask(UIIntent p1 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(LoginVideoSelectUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable) as LoginVideoSelectUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(LoginVideoSelectUITask).Name);
+		return UIManager.Instance.StartUITask(p2) as LoginVideoSelectUITask;
 	}
 
-	public LoginVideoSelectUITask(string _1)
+	public LoginVideoSelectUITask(string p1)
 		: base(typeof(LoginVideoSelectUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -92,37 +92,37 @@ public class LoginVideoSelectUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_configs, m_selectIndex);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
 	}
 
-	private void OnIndexSelect(int _1)
+	private void OnIndexSelect(int p1)
 	{
 		if (m_configs.IsNullOrEmpty())
 		{
 			Debug.LogError("video data error");
 			return;
 		}
-		if (_1 >= m_configs.Length)
+		if (p1 >= m_configs.Length)
 		{
-			Debug.LogError($"index error data:{_1}");
+			Debug.LogError($"index error data:{p1}");
 			return;
 		}
-		LocalConfig.Instance.Data.LoginVideoId = m_configs[_1];
+		LocalConfig.Instance.Data.LoginVideoId = m_configs[p1];
 		LocalConfig.Instance.Apply();
 		LocalConfig.Instance.Save();
-		m_selectIndex = _1;
+		m_selectIndex = p1;
 		StartUpdatePipeLine();
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

@@ -50,40 +50,40 @@ public class OPATJiangHuFastRankPanelUIController : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<OPATJiangHuFastRankPanelItemUIController>(m_rankItemObj);
 		m_scrollPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_scrollPool.CreatePools();
-		m_rankItemObj.transform.parent.SetActiveSafely(_1: false);
+		m_rankItemObj.transform.parent.SetActiveSafely(p2: false);
 	}
 
-	protected virtual void OnPoolObjectCreated(string _1, GameObject _1)
+	protected virtual void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!(m_itemPoolName != _1))
+		if (!(m_itemPoolName != p1))
 		{
-			OPATJiangHuFastRankPanelItemUIController component = _1.GetComponent<OPATJiangHuFastRankPanelItemUIController>();
+			OPATJiangHuFastRankPanelItemUIController component = p2.GetComponent<OPATJiangHuFastRankPanelItemUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnUIItemNeedFill);
 			component.EventOnStrongCharBtnClick += OnPlayerStrongCharClickCb;
 		}
 	}
 
-	protected virtual void OnUIItemNeedFill(UIControllerBase _1)
+	protected virtual void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		OPATJiangHuFastRankPanelItemUIController oPATJiangHuFastRankPanelItemUIController = _1 as OPATJiangHuFastRankPanelItemUIController;
+		OPATJiangHuFastRankPanelItemUIController oPATJiangHuFastRankPanelItemUIController = p1 as OPATJiangHuFastRankPanelItemUIController;
 		if (!(oPATJiangHuFastRankPanelItemUIController == null))
 		{
 			oPATJiangHuFastRankPanelItemUIController.UpdatePanel((m_rankingListInfo.PlayerList.Count > oPATJiangHuFastRankPanelItemUIController.ItemIndex) ? m_rankingListInfo.PlayerList.get_Item(oPATJiangHuFastRankPanelItemUIController.ItemIndex) : null, oPATJiangHuFastRankPanelItemUIController.ItemIndex);
 		}
 	}
 
-	public void UpdatePanel(ConfigDataCliqueChallengeSMatchInfo _1, RankingListType _1, int _1)
+	public void UpdatePanel(ConfigDataCliqueChallengeSMatchInfo p1, RankingListType p2, int p3)
 	{
-		m_matchInfo = _1;
-		m_rankType = _1;
-		m_param = _1;
-		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo((int)_1.RacingCliqueType);
-		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1);
-		m_titleText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OPATJianghuFastRankTip), configDataCliqueChallengeLevelInfo.Name));
-		m_titleText2.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OPATJianghuRaceRankDescTip), configDataCliqueChallengeCliqueInfo.Name));
-		string text = RankingListHelper._0024Ykb(_1, _1);
-		if (GameStaticVar.gamePlayer._0024Lzd(text) != null)
+		m_matchInfo = p1;
+		m_rankType = p2;
+		m_param = p3;
+		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo((int)p1.RacingCliqueType);
+		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(p3);
+		m_titleText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OPATJianghuFastRankTip), configDataCliqueChallengeLevelInfo.Name));
+		m_titleText2.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OPATJianghuRaceRankDescTip), configDataCliqueChallengeCliqueInfo.Name));
+		string p4 = RankingListHelper._0024Elb(p2, p3);
+		if (GameStaticVar.gamePlayer._0024NaD(p4) != null)
 		{
 			UpdateInfo();
 			return;
@@ -102,8 +102,8 @@ public class OPATJiangHuFastRankPanelUIController : UIControllerBase
 	private void UpdateInfo()
 	{
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024Ykb(m_rankType, m_param);
-		rankingListInfo = (m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text));
+		string p = RankingListHelper._0024Elb(m_rankType, m_param);
+		rankingListInfo = (m_rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p));
 		if (rankingListInfo != null)
 		{
 			m_scrollView.totalCount = Mathf.Min(rankingListInfo.PlayerList.Count, m_matchInfo.RankListNum);
@@ -116,11 +116,11 @@ public class OPATJiangHuFastRankPanelUIController : UIControllerBase
 		}
 	}
 
-	private void OnPlayerStrongCharClickCb(UserSummary _1)
+	private void OnPlayerStrongCharClickCb(UserSummary p1)
 	{
 		if (EventOnStrongCharBtnClick != null)
 		{
-			EventOnStrongCharBtnClick(_1);
+			EventOnStrongCharBtnClick(p1);
 		}
 	}
 }

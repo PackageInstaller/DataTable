@@ -7,12 +7,12 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompOldRegion : GamePlayerCompOldRegionBase, IGamePlayerCompOldRegion, IGamePlayerCompOldRegionBase, IGamePlayerComp, IGamePlayerOldRegionBase, IGamePlayerOldRegion, ICustomizedProviderClientForBattle, ICustomizedProviderForBattle
 {
-	private IGamePlayerCompBasicCtx _0024wDb;
+	private IGamePlayerCompBasicCtx _0024Teb;
 
-	private IOldRegionDataContainer _0024WDb;
+	private IOldRegionDataContainer _0024ueb;
 
-	public GamePlayerCompOldRegion(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompOldRegion(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -22,19 +22,19 @@ public sealed class GamePlayerCompOldRegion : GamePlayerCompOldRegionBase, IGame
 		{
 			return false;
 		}
-		_0024wDb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
-		_0024WDb = _0024fQB()._0024Rqd() as IOldRegionDataContainer;
+		_0024Teb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtx>("BasicCtx");
+		_0024ueb = _0024NrB()._0024Trd() as IOldRegionDataContainer;
 		return true;
 	}
 
-	public IEnumerable<int> _0024oyd()
+	public IEnumerable<int> _0024qzd()
 	{
-		return _0024WDb._0024rED();
+		return _0024ueb._0024tFD();
 	}
 
-	public int? _0024Oyd()
+	public int? _0024Qzd()
 	{
-		DateTime dateTime = _0024wDb._0024NTd();
+		DateTime dateTime = _0024Teb._0024PUd();
 		foreach (KeyValuePair<int, ConfigDataOldRegionInfo> item in ConfigDataLoader.Instance.GetAllConfigDataOldRegionInfo())
 		{
 			if (item.Value.IsOpening(dateTime))
@@ -42,7 +42,7 @@ public sealed class GamePlayerCompOldRegion : GamePlayerCompOldRegionBase, IGame
 				return item.Key;
 			}
 		}
-		if (m_compChasmBase._0024zud())
+		if (m_compChasmBase._0024bVd())
 		{
 			foreach (KeyValuePair<int, ConfigDataOldRegionInfo> item2 in ConfigDataLoader.Instance.GetAllConfigDataOldRegionInfo())
 			{
@@ -56,114 +56,114 @@ public sealed class GamePlayerCompOldRegion : GamePlayerCompOldRegionBase, IGame
 		return null;
 	}
 
-	public void _0024pyd(bool _1, int _1, int _1, int _1, BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024rzd(bool p1, int p2, int p3, int p4, BattleRecord p5, BattleResultStatInfo p6)
 	{
-		if (_1 && _1 != null)
+		if (p1 && p6 != null)
 		{
-			if (_1.m_completedAchievementIds != null && _1.m_completedAchievementIds.Count > 0)
+			if (p6.m_completedAchievementIds != null && p6.m_completedAchievementIds.Count > 0)
 			{
-				foreach (int completedAchievementId in _1.m_completedAchievementIds)
+				foreach (int completedAchievementId in p6.m_completedAchievementIds)
 				{
-					m_compBattleBase._0024WJd(completedAchievementId);
+					m_compBattleBase._0024YKd(completedAchievementId);
 				}
 			}
-			if (_1.m_gainedTreasureBoxIds != null && _1.m_gainedTreasureBoxIds.Count > 0)
+			if (p6.m_gainedTreasureBoxIds != null && p6.m_gainedTreasureBoxIds.Count > 0)
 			{
-				foreach (int gainedTreasureBoxId in _1.m_gainedTreasureBoxIds)
+				foreach (int gainedTreasureBoxId in p6.m_gainedTreasureBoxIds)
 				{
-					m_compBattleBase._0024zJd(gainedTreasureBoxId);
+					m_compBattleBase._0024bld(gainedTreasureBoxId);
 				}
 			}
 		}
-		_0024Pae(_1, _1, _1, _1, _1, _1);
+		_0024Rbe(p1, p2, p3, p4, p5, p6);
 	}
 
-	public void _0024Pyd(int _1, bool _1, List<int> _1)
+	public void _0024Rzd(int p1, bool p2, List<int> p3)
 	{
-		ConfigDataOldRegionLevelInfo configDataOldRegionLevelInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(_1);
+		ConfigDataOldRegionLevelInfo configDataOldRegionLevelInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(p1);
 		if (configDataOldRegionLevelInfo != null)
 		{
-			bool flag = !_0024Nae(_1);
-			_0024Ddc(configDataOldRegionLevelInfo, OldRegionCopyType.OldRegionCopyType_Team, GameFunctionType.GameFunctionType_OldRegionTeamBattle, _1, flag, _1);
-			if (_1 & flag)
+			bool flag = !_0024Pbe(p1);
+			_0024RDc(configDataOldRegionLevelInfo, OldRegionCopyType.OldRegionCopyType_Team, GameFunctionType.GameFunctionType_OldRegionTeamBattle, p2, flag, p3);
+			if (p2 & flag)
 			{
-				_0024WDb._0024yCE(_1, 0);
+				_0024ueb._0024OeE(p1, 0);
 			}
 		}
 	}
 
-	public void _0024qyd(int _1)
+	public void _0024szd(int p1)
 	{
-		bool flag = !_0024Nae(_1);
-		OldRegionCopyBattleType oldRegionCopyBattleType = _0024Edc(_1);
-		OldRegionHighestInfo oldRegionHighestInfo = _0024WDb._0024adE(oldRegionCopyBattleType);
-		foreach (int item in _0024gdc(_1, oldRegionHighestInfo.BattleAchievementIndexes))
+		bool p2 = !_0024Pbe(p1);
+		OldRegionCopyBattleType p3 = _0024SDc(p1);
+		OldRegionHighestInfo oldRegionHighestInfo = _0024ueb._0024QeE(p3);
+		foreach (int item in _0024uDc(p1, oldRegionHighestInfo.BattleAchievementIndexes))
 		{
-			if (!m_compBattleBase._0024wJd(item))
+			if (!m_compBattleBase._0024yKd(item))
 			{
-				m_compBattleBase._0024WJd(item);
+				m_compBattleBase._0024YKd(item);
 			}
 		}
-		_0024edc(_1, flag, oldRegionHighestInfo.Score);
+		_0024sDc(p1, p2, oldRegionHighestInfo.Score);
 	}
 
-	public bool _0024Qyd(int _1, out int _1, out string _1)
+	public bool _0024Szd(int p1, out int p2, out string p3)
 	{
-		ConfigDataOldRegionLevelInfo configDataOldRegionLevelInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(_1);
+		ConfigDataOldRegionLevelInfo configDataOldRegionLevelInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(p1);
 		if (configDataOldRegionLevelInfo == null)
 		{
-			_1 = 7900;
-			_1 = $"{_1} OldRegionLevelIdNotExists, levelId {_1}";
+			p2 = 7900;
+			p3 = $"{p2} OldRegionLevelIdNotExists, levelId {p1}";
 			return false;
 		}
-		OldRegionCopyBattleType oldRegionCopyBattleType = _0024Edc(_1);
+		OldRegionCopyBattleType oldRegionCopyBattleType = _0024SDc(p1);
 		if (oldRegionCopyBattleType == OldRegionCopyBattleType.OldRegionCopyBattleType_None)
 		{
-			_1 = 7907;
-			_1 = $"{_1} OldRegionSweepCopyBattleTypeInvalid, levelId {_1}";
+			p2 = 7907;
+			p3 = $"{p2} OldRegionSweepCopyBattleTypeInvalid, levelId {p1}";
 			return false;
 		}
-		OldRegionHighestInfo oldRegionHighestInfo = m_dcBase._0024adE(oldRegionCopyBattleType);
+		OldRegionHighestInfo oldRegionHighestInfo = m_dcBase._0024QeE(oldRegionCopyBattleType);
 		if (oldRegionHighestInfo == null)
 		{
-			_1 = 7908;
-			_1 = $"{_1} OldRegionSweepHighestInfoNotExist, levelId {_1}";
+			p2 = 7908;
+			p3 = $"{p2} OldRegionSweepHighestInfoNotExist, levelId {p1}";
 			return false;
 		}
-		bool flag = _0024Nae(_1);
-		bool flag2 = _0024Gdc(_1, oldRegionHighestInfo.BattleAchievementIndexes);
+		bool flag = _0024Pbe(p1);
+		bool flag2 = _0024UDc(p1, oldRegionHighestInfo.BattleAchievementIndexes);
 		if ((flag && (configDataOldRegionLevelInfo.EnergySuccess == 0 || configDataOldRegionLevelInfo.DropId == 0)) & flag2)
 		{
-			_1 = 7909;
-			_1 = $"{_1} OldRegionSweepHighestInfoSweepRewardNotExit, levelId {_1}, isPass {flag}, dropId {configDataOldRegionLevelInfo.DropId}, energy {configDataOldRegionLevelInfo.EnergySuccess}, isAchievementAllCompleted {flag2}";
+			p2 = 7909;
+			p3 = $"{p2} OldRegionSweepHighestInfoSweepRewardNotExit, levelId {p1}, isPass {flag}, dropId {configDataOldRegionLevelInfo.DropId}, energy {configDataOldRegionLevelInfo.EnergySuccess}, isAchievementAllCompleted {flag2}";
 			return false;
 		}
-		_1 = 0;
-		_1 = $"{_1} OK, levelId {_1}, isPass {flag}, dropId {configDataOldRegionLevelInfo.DropId}, energy {configDataOldRegionLevelInfo.EnergySuccess}, isAchievementAllCompleted {flag2}";
+		p2 = 0;
+		p3 = $"{p2} OK, levelId {p1}, isPass {flag}, dropId {configDataOldRegionLevelInfo.DropId}, energy {configDataOldRegionLevelInfo.EnergySuccess}, isAchievementAllCompleted {flag2}";
 		return true;
 	}
 
-	public bool _0024QSd(BattleType _1, List<int> _1)
+	public bool _0024STd(BattleType p1, List<int> p2)
 	{
 		return false;
 	}
 
-	public bool _0024rSd(BattleType _1)
+	public bool _0024tTd(BattleType p1)
 	{
 		return true;
 	}
 
-	public void _0024RSd(BattleType _1, bool _1, ref bool _1, List<int> _1)
+	public void _0024TTd(BattleType p1, bool p2, ref bool p3, List<int> p4)
 	{
-		if (_1 == BattleType.BattleType_OldRegionTeam)
+		if (p1 == BattleType.BattleType_OldRegionTeam)
 		{
-			_1 = true;
-			int num = m_compBattleBase._0024IJd(0);
-			_0024Pyd(num, _1, _1);
+			p3 = true;
+			int p5 = m_compBattleBase._0024KKd(0);
+			_0024Rzd(p5, p2, p4);
 		}
 	}
 
-	public bool _0024sSd(BattleType _1, int _1)
+	public bool _0024uTd(BattleType p1, int p2)
 	{
 		return true;
 	}

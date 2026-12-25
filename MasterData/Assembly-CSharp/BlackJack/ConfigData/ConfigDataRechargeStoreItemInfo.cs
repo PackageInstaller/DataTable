@@ -181,19 +181,19 @@ public sealed class ConfigDataRechargeStoreItemInfo : IMessage<ConfigDataRecharg
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRechargeStoreItemInfo(ConfigDataRechargeStoreItemInfo _1)
+	public ConfigDataRechargeStoreItemInfo(ConfigDataRechargeStoreItemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CommodityID_ = _1.CommodityID_;
-		GoodsRegisterId_ = _1.GoodsRegisterId_;
-		Price_ = _1.Price_;
-		GotCrystalNums_ = _1.GotCrystalNums_;
-		FirstBoughtReward_ = _1.FirstBoughtReward_;
-		RepeatlyBoughtReward_ = _1.RepeatlyBoughtReward_;
-		Icon_ = _1.Icon_;
-		RechargeThred_ = _1.RechargeThred_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CommodityID_ = p1.CommodityID_;
+		GoodsRegisterId_ = p1.GoodsRegisterId_;
+		Price_ = p1.Price_;
+		GotCrystalNums_ = p1.GotCrystalNums_;
+		FirstBoughtReward_ = p1.FirstBoughtReward_;
+		RepeatlyBoughtReward_ = p1.RepeatlyBoughtReward_;
+		Icon_ = p1.Icon_;
+		RechargeThred_ = p1.RechargeThred_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -203,59 +203,59 @@ public sealed class ConfigDataRechargeStoreItemInfo : IMessage<ConfigDataRecharg
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRechargeStoreItemInfo);
+		return Equals(p1 as ConfigDataRechargeStoreItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRechargeStoreItemInfo _1)
+	public bool Equals(ConfigDataRechargeStoreItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CommodityID != _1.CommodityID)
+		if (CommodityID != p1.CommodityID)
 		{
 			return false;
 		}
-		if (GoodsRegisterId != _1.GoodsRegisterId)
+		if (GoodsRegisterId != p1.GoodsRegisterId)
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseDoubleEqualityComparer.Equals(Price, _1.Price))
+		if (!ProtobufEqualityComparers.BitwiseDoubleEqualityComparer.Equals(Price, p1.Price))
 		{
 			return false;
 		}
-		if (GotCrystalNums != _1.GotCrystalNums)
+		if (GotCrystalNums != p1.GotCrystalNums)
 		{
 			return false;
 		}
-		if (FirstBoughtReward != _1.FirstBoughtReward)
+		if (FirstBoughtReward != p1.FirstBoughtReward)
 		{
 			return false;
 		}
-		if (RepeatlyBoughtReward != _1.RepeatlyBoughtReward)
+		if (RepeatlyBoughtReward != p1.RepeatlyBoughtReward)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (RechargeThred != _1.RechargeThred)
+		if (RechargeThred != p1.RechargeThred)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -312,56 +312,56 @@ public sealed class ConfigDataRechargeStoreItemInfo : IMessage<ConfigDataRecharg
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CommodityID.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(CommodityID);
+			p1.WriteRawTag(26);
+			p1.WriteString(CommodityID);
 		}
 		if (GoodsRegisterId.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(GoodsRegisterId);
+			p1.WriteRawTag(34);
+			p1.WriteString(GoodsRegisterId);
 		}
 		if (Price != 0.0)
 		{
-			_1.WriteRawTag(41);
-			_1.WriteDouble(Price);
+			p1.WriteRawTag(41);
+			p1.WriteDouble(Price);
 		}
 		if (GotCrystalNums != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(GotCrystalNums);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(GotCrystalNums);
 		}
 		if (FirstBoughtReward != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(FirstBoughtReward);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(FirstBoughtReward);
 		}
 		if (RepeatlyBoughtReward != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(RepeatlyBoughtReward);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(RepeatlyBoughtReward);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(74);
+			p1.WriteString(Icon);
 		}
 		if (RechargeThred != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(RechargeThred);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(RechargeThred);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -413,87 +413,87 @@ public sealed class ConfigDataRechargeStoreItemInfo : IMessage<ConfigDataRecharg
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRechargeStoreItemInfo _1)
+	public void MergeFrom(ConfigDataRechargeStoreItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.CommodityID.Length != 0)
+			if (p1.CommodityID.Length != 0)
 			{
-				CommodityID = _1.CommodityID;
+				CommodityID = p1.CommodityID;
 			}
-			if (_1.GoodsRegisterId.Length != 0)
+			if (p1.GoodsRegisterId.Length != 0)
 			{
-				GoodsRegisterId = _1.GoodsRegisterId;
+				GoodsRegisterId = p1.GoodsRegisterId;
 			}
-			if (_1.Price != 0.0)
+			if (p1.Price != 0.0)
 			{
-				Price = _1.Price;
+				Price = p1.Price;
 			}
-			if (_1.GotCrystalNums != 0)
+			if (p1.GotCrystalNums != 0)
 			{
-				GotCrystalNums = _1.GotCrystalNums;
+				GotCrystalNums = p1.GotCrystalNums;
 			}
-			if (_1.FirstBoughtReward != 0)
+			if (p1.FirstBoughtReward != 0)
 			{
-				FirstBoughtReward = _1.FirstBoughtReward;
+				FirstBoughtReward = p1.FirstBoughtReward;
 			}
-			if (_1.RepeatlyBoughtReward != 0)
+			if (p1.RepeatlyBoughtReward != 0)
 			{
-				RepeatlyBoughtReward = _1.RepeatlyBoughtReward;
+				RepeatlyBoughtReward = p1.RepeatlyBoughtReward;
 			}
-			if (_1.Icon.Length != 0)
+			if (p1.Icon.Length != 0)
 			{
-				Icon = _1.Icon;
+				Icon = p1.Icon;
 			}
-			if (_1.RechargeThred != 0)
+			if (p1.RechargeThred != 0)
 			{
-				RechargeThred = _1.RechargeThred;
+				RechargeThred = p1.RechargeThred;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				CommodityID = string.Intern(_1.ReadString());
+				CommodityID = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				GoodsRegisterId = string.Intern(_1.ReadString());
+				GoodsRegisterId = string.Intern(p1.ReadString());
 				break;
 			case 41u:
-				Price = _1.ReadDouble();
+				Price = p1.ReadDouble();
 				break;
 			case 48u:
-				GotCrystalNums = _1.ReadInt32();
+				GotCrystalNums = p1.ReadInt32();
 				break;
 			case 56u:
-				FirstBoughtReward = _1.ReadInt32();
+				FirstBoughtReward = p1.ReadInt32();
 				break;
 			case 64u:
-				RepeatlyBoughtReward = _1.ReadInt32();
+				RepeatlyBoughtReward = p1.ReadInt32();
 				break;
 			case 74u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 80u:
-				RechargeThred = _1.ReadInt32();
+				RechargeThred = p1.ReadInt32();
 				break;
 			}
 		}

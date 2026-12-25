@@ -35,23 +35,23 @@ public class XiYouRogueEnterRelicItemUIController : ScrollItemBaseUIController
 		m_tipButton.OnClick.AddListener(OnTipButtonClick);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		RelicId = _1;
-		ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRelicsInfo(_1);
+		RelicId = p1;
+		ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRelicsInfo(p1);
 		if (configDataXiyouRelicsInfo != null)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataXiyouRelicsInfo.ItemId);
 			m_iconImage.sprite = ((configDataItemInfo != null) ? AssetUtility.GetSprite(configDataItemInfo.ItemIcon) : null);
 			XiYouRogueUIUtil.SetRelicRarityImage(configDataItemInfo.Rarity, null, m_rarityImage);
 			m_unlockTipText.SetTextSafely(configDataXiyouRelicsInfo.UnlockDesc);
-			m_mainStateCtrl.SetToUIStateExtra(XiYouRogueEnterRelicsSelectUIController.IsRelicUnlock(_1) ? "Common" : "Gray");
+			m_mainStateCtrl.SetToUIStateExtra(XiYouRogueEnterRelicsSelectUIController.IsRelicUnlock(p1) ? "Common" : "Gray");
 		}
 	}
 
-	public void UpdateSelect(int _1)
+	public void UpdateSelect(int p1)
 	{
-		m_selectTrans.SetActiveSafely(_1 == RelicId);
+		m_selectTrans.SetActiveSafely(p1 == RelicId);
 	}
 
 	private void OnTipButtonClick()

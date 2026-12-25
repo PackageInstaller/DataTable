@@ -33,24 +33,24 @@ public class SouShenPvpSelectCardGroupItemInfoUIController : UIControllerBase
 	[AutoBind("./QuantityText1", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_cardCountText1;
 
-	public void UpdateItemInfo(int _1, string _1, int _1)
+	public void UpdateItemInfo(int p1, string p2, int p3)
 	{
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1);
-		m_image.SetActiveSafely(_1: false);
-		m_skillIconImg.SetActiveSafely(_1: false);
-		m_skillFireTag.SetActiveSafely(_1: false);
-		m_skillFireNumText.SetActiveSafely(_1: false);
-		m_cardGroupNameText.text = _1;
-		m_cardGroupNameText2.text = _1;
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(p1);
+		m_image.SetActiveSafely(p2: false);
+		m_skillIconImg.SetActiveSafely(p2: false);
+		m_skillFireTag.SetActiveSafely(p2: false);
+		m_skillFireNumText.SetActiveSafely(p2: false);
+		m_cardGroupNameText.text = p2;
+		m_cardGroupNameText2.text = p2;
 		string format = "{0}/{1}";
-		m_cardCountText.text = string.Format(format, _1, ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum);
-		m_cardCountText1.text = string.Format(format, _1, ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum);
-		SetTextColorState(_1 < ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum, m_cardCountText.gameObject);
-		SetTextColorState(_1 < ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum, m_cardCountText1.gameObject);
+		m_cardCountText.text = string.Format(format, p3, ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum);
+		m_cardCountText1.text = string.Format(format, p3, ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum);
+		SetTextColorState(p3 < ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum, m_cardCountText.gameObject);
+		SetTextColorState(p3 < ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum, m_cardCountText1.gameObject);
 		if (configDataSouShenMonsterRefinerInfo != null)
 		{
-			m_image.SetActiveSafely(_1: true);
-			m_skillIconImg.SetActiveSafely(_1: true);
+			m_image.SetActiveSafely(p2: true);
+			m_skillIconImg.SetActiveSafely(p2: true);
 			m_image.sprite = UIUtility.GetHeadIconWithSkin((configDataSouShenMonsterRefinerInfo.CharacterId != 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId);
 			m_skillIconImg.sprite = AssetUtility.GetSprite(configDataSouShenMonsterRefinerInfo.SepllIcon);
 			m_skillFireTag.SetActiveSafely(configDataSouShenMonsterRefinerInfo.MonsterRefinerSpellCost > 0);
@@ -59,8 +59,8 @@ public class SouShenPvpSelectCardGroupItemInfoUIController : UIControllerBase
 		}
 	}
 
-	private void SetTextColorState(bool _1, GameObject _1)
+	private void SetTextColorState(bool p1, GameObject p2)
 	{
-		_1.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1 ? "Red" : "Common");
+		p2.GetComponent<CommonUIStateController>().SetToUIStateExtra(p1 ? "Red" : "Common");
 	}
 }

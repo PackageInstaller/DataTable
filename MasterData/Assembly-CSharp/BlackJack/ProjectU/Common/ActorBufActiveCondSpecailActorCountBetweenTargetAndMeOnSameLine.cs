@@ -13,60 +13,60 @@ public class ActorBufActiveCondSpecailActorCountBetweenTargetAndMeOnSameLine : A
 
 	private readonly int _0024kh;
 
-	public ActorBufActiveCondSpecailActorCountBetweenTargetAndMeOnSameLine(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondSpecailActorCountBetweenTargetAndMeOnSameLine(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024jh = _1.CondParam1;
-		_0024Jh = _1.CondParam2;
-		_0024kh = _1.CondParam3;
+		_0024jh = p1.CondParam1;
+		_0024Jh = p1.CondParam2;
+		_0024kh = p1.CondParam3;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
-		ActorSkillBase actorSkillBase = _1._0024el();
+		ActorSkillBase actorSkillBase = p1._0024el();
 		if (actorSkillBase == null)
 		{
 			return false;
 		}
-		bool flag = _1._0024al() == actorSkillBase._0024ysC();
-		if (actorSkillBase._0024XeA().Count == 0)
+		bool flag = p1._0024al() == actorSkillBase._0024WtC();
+		if (actorSkillBase._0024cEA().Count == 0)
 		{
 			return false;
 		}
-		BattleActorBase battleActorBase = (flag ? actorSkillBase._0024XeA().First() : actorSkillBase._0024ysC());
-		BattleActorChar battleActorChar = battleActorBase as BattleActorChar;
-		if (!_1._0024al()._0024fj(battleActorChar, out var _2, out var _3))
+		BattleActorBase battleActorBase = (flag ? actorSkillBase._0024cEA().First() : actorSkillBase._0024WtC());
+		BattleActorChar p2 = battleActorBase as BattleActorChar;
+		if (!p1._0024al()._0024fj(p2, out var p3, out var p4))
 		{
 			return false;
 		}
-		List<Grid2D> list = Grid2D._0024Cfb(_2, _3);
+		List<Grid2D> list = Grid2D._0024IFb(p3, p4);
 		List<BattleActorBase> list2 = new List<BattleActorBase>
 		{
-			_1._0024al(),
+			p1._0024al(),
 			battleActorBase
 		};
-		IBattleCompMap battleCompMap = ((IBattleCompOwner)((IBattleActorCompOwner)_1._0024al())._0024qsC())._0024QCd();
+		IBattleCompMap battleCompMap = ((IBattleCompOwner)((IBattleActorCompOwner)p1._0024al())._0024OtC())._0024SDd();
 		List<BattleActorBase> list3 = new List<BattleActorBase>();
 		foreach (Grid2D item in list)
 		{
-			BattleGrid battleGrid = battleCompMap._0024AeC(item);
+			BattleGrid battleGrid = battleCompMap._0024wEC(item);
 			if (battleGrid != null)
 			{
-				BattleActorChar battleActorChar2 = battleGrid._0024JH();
-				if (battleActorChar2 != null && !list2.Contains(battleActorChar2))
+				BattleActorChar battleActorChar = battleGrid._0024JH();
+				if (battleActorChar != null && !list2.Contains(battleActorChar))
 				{
-					list3.Add(battleActorChar2);
+					list3.Add(battleActorChar);
 				}
 			}
 		}
 		int num = 0;
 		foreach (BattleActorBase item2 in list3)
 		{
-			if (ActorBufTargetFilter._0024vT(_1._0024al(), item2, _0024jh, _1))
+			if (ActorBufTargetFilter._0024vx(p1._0024al(), item2, _0024jh, p1))
 			{
 				num++;
 			}

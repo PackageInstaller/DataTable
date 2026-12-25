@@ -59,73 +59,73 @@ public class ActionRemainTimeUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_mineActionTip.SetToUIStateExtra("Close", true);
-		m_otherActionTip.SetToUIStateExtra("Close", true);
-		m_otherBaseTimeUIState.SetToUIStateExtra("Normal", true);
-		m_otherExtraTimeUIState.SetToUIStateExtra("Normal", true);
+		m_mineActionTip.SetToUIStateExtra("Close", p2: true);
+		m_otherActionTip.SetToUIStateExtra("Close", p2: true);
+		m_otherBaseTimeUIState.SetToUIStateExtra("Normal", p2: true);
+		m_otherExtraTimeUIState.SetToUIStateExtra("Normal", p2: true);
 	}
 
-	public void UpdateActorActionRemainTimeText(float _1, float _1, ControllerId _1)
+	public void UpdateActorActionRemainTimeText(float p1, float p2, ControllerId p3)
 	{
-		if (m_activeControllerId == ControllerId.ControllerId_None || _1 != m_activeControllerId)
+		if (m_activeControllerId == ControllerId.ControllerId_None || p3 != m_activeControllerId)
 		{
 			return;
 		}
-		if (BattleHelper._0024nUb())
+		if (BattleHelper._0024Uvb())
 		{
 			if (BattleStaticVar.isSpectator)
 			{
-				m_normalActionTitleStateCtrl.SetActiveSafely(_1: false);
+				m_normalActionTitleStateCtrl.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				m_normalActionTitleStateCtrl.SetToUIStateExtra((_1 != BattleStaticVar.hostTeamControllerId) ? "Enemy" : "Mine");
+				m_normalActionTitleStateCtrl.SetToUIStateExtra((p3 != BattleStaticVar.hostTeamControllerId) ? "Enemy" : "Mine");
 			}
-			if (_1 >= 0f)
+			if (p1 >= 0f)
 			{
-				m_normalBaseTimeStateCtrl.SetToUIStateExtra((_1 <= 10f) ? "Reciprocal" : "Normal");
-				m_normalBaseTime.text = Mathf.CeilToInt(_1).ToString();
+				m_normalBaseTimeStateCtrl.SetToUIStateExtra((p1 <= 10f) ? "Reciprocal" : "Normal");
+				m_normalBaseTime.text = Mathf.CeilToInt(p1).ToString();
 			}
 			else
 			{
-				m_normalBaseTimeStateCtrl.SetToUIStateExtra("Reciprocal", true, false);
+				m_normalBaseTimeStateCtrl.SetToUIStateExtra("Reciprocal", p2: true, p3: false);
 				m_normalBaseTime.text = "0";
 			}
 		}
-		else if (_1 == BattleStaticVar.hostTeamControllerId)
+		else if (p3 == BattleStaticVar.hostTeamControllerId)
 		{
-			if (_1 >= 0f)
+			if (p1 >= 0f)
 			{
-				m_mineBaseTimeUIState.SetToUIStateExtra((_1 <= 10f) ? "Reciprocal" : "Normal");
-				m_mineBaseTime.text = Mathf.CeilToInt(_1).ToString();
-				m_mineExtraTimeUIState.SetToUIStateExtra("Normal", true, false);
-				m_mineExtraTime.text = Mathf.CeilToInt(_1).ToString();
+				m_mineBaseTimeUIState.SetToUIStateExtra((p1 <= 10f) ? "Reciprocal" : "Normal");
+				m_mineBaseTime.text = Mathf.CeilToInt(p1).ToString();
+				m_mineExtraTimeUIState.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_mineExtraTime.text = Mathf.CeilToInt(p2).ToString();
 			}
 			else
 			{
-				m_mineBaseTimeUIState.SetToUIStateExtra("Reciprocal", true, false);
+				m_mineBaseTimeUIState.SetToUIStateExtra("Reciprocal", p2: true, p3: false);
 				m_mineBaseTime.text = "0";
-				int num = Mathf.CeilToInt(_1 + _1);
+				int num = Mathf.CeilToInt(p2 + p1);
 				m_mineExtraTimeUIState.SetToUIStateExtra((num <= 10) ? "Reciprocal" : "Normal");
 				m_mineExtraTime.text = num.ToString();
 			}
 		}
-		else if (_1 >= 0f)
+		else if (p1 >= 0f)
 		{
-			m_otherBaseTime.text = Mathf.CeilToInt(_1).ToString();
-			m_otherExtraTime.text = Mathf.CeilToInt(_1).ToString();
+			m_otherBaseTime.text = Mathf.CeilToInt(p1).ToString();
+			m_otherExtraTime.text = Mathf.CeilToInt(p2).ToString();
 		}
 		else
 		{
 			m_otherBaseTime.text = "0";
-			m_otherExtraTime.text = Mathf.CeilToInt(_1 + _1).ToString();
+			m_otherExtraTime.text = Mathf.CeilToInt(p2 + p1).ToString();
 		}
 	}
 
-	public void StartActorActionRemainTiming(ControllerId _1)
+	public void StartActorActionRemainTiming(ControllerId p1)
 	{
-		m_activeControllerId = _1;
-		ShowOrHideRemainTime(true, false, false);
+		m_activeControllerId = p1;
+		ShowOrHideRemainTime(p1: true, p2: false, p3: false);
 	}
 
 	public void FinishActorActionRemainTiming()
@@ -133,32 +133,32 @@ public class ActionRemainTimeUIController : UIControllerBase
 		if (m_activeControllerId != ControllerId.ControllerId_None)
 		{
 			m_activeControllerId = ControllerId.ControllerId_None;
-			ShowOrHideRemainTime(false, false, false);
+			ShowOrHideRemainTime(p1: false, p2: false, p3: false);
 		}
 	}
 
-	public void TryShowOrHideRemainTime(bool _1, bool _1 = false, bool _1 = true)
+	public void TryShowOrHideRemainTime(bool p1, bool p2 = false, bool p3 = true)
 	{
 		if (m_activeControllerId != ControllerId.ControllerId_None && BattleStaticVar.hostTeamControllerId != ControllerId.ControllerId_None)
 		{
-			ShowOrHideRemainTime(_1, _1, _1);
+			ShowOrHideRemainTime(p1, p2, p3);
 		}
 	}
 
-	private void ShowOrHideRemainTime(bool _1, bool _1 = false, bool _1 = true)
+	private void ShowOrHideRemainTime(bool p1, bool p2 = false, bool p3 = true)
 	{
-		if (BattleHelper._0024nUb())
+		if (BattleHelper._0024Uvb())
 		{
-			m_mineActionTip.SetActiveSafely(_1: false);
-			m_otherActionTip.SetActiveSafely(_1: false);
-			m_normalActionStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1, _1);
+			m_mineActionTip.SetActiveSafely(p2: false);
+			m_otherActionTip.SetActiveSafely(p2: false);
+			m_normalActionStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3);
 			return;
 		}
-		m_normalActionStateCtrl.SetActiveSafely(_1: false);
-		string text = ((_1 && m_activeControllerId == BattleStaticVar.hostTeamControllerId) ? "Show" : "Close");
-		m_mineActionTip.SetToUIStateExtra(text, _1, _1);
-		string text2 = ((_1 && m_activeControllerId != BattleStaticVar.hostTeamControllerId) ? "Show" : "Close");
-		m_otherActionTip.SetToUIStateExtra(text2, _1, _1);
+		m_normalActionStateCtrl.SetActiveSafely(p2: false);
+		string p4 = ((p1 && m_activeControllerId == BattleStaticVar.hostTeamControllerId) ? "Show" : "Close");
+		m_mineActionTip.SetToUIStateExtra(p4, p2, p3);
+		string p5 = ((p1 && m_activeControllerId != BattleStaticVar.hostTeamControllerId) ? "Show" : "Close");
+		m_otherActionTip.SetToUIStateExtra(p5, p2, p3);
 		m_otherActionTitleText.enabled = !BattleStaticVar.isSpectator;
 	}
 }

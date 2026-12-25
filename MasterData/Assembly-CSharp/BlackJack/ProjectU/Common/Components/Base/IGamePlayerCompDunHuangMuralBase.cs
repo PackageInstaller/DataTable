@@ -2,9 +2,9 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompDunHuangMuralBase : IGamePlayerComp, IGamePlayerDunHuangMuralBase
 {
-	void _0024NQD();
+	void _0024PRD();
 
-	void _0024oQD();
+	void _0024qRD();
 
-	bool _0024OQD(int _1, out int _1);
+	bool _0024QRD(int p1, out int p2);
 }

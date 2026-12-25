@@ -5,7 +5,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FengShenMissionUITask(string _1) : CommonActivityAchievementUITask(_1)
+public class FengShenMissionUITask(string p1) : CommonActivityAchievementUITask(p1)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -32,17 +32,17 @@ public class FengShenMissionUITask(string _1) : CommonActivityAchievementUITask(
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action _1 = null, Action _1 = null, string _1 = null, bool _1 = false)
+	public static void StartUITask(UIIntent p1, Action p2 = null, Action p3 = null, string p4 = null, bool p5 = false)
 	{
 		if (FengShenGameUtil.CanOpen())
 		{
 			ConfigDataFengShenEntryInfo entryInfo = FengShenGameUtil.GetEntryInfo();
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "FengShenMissionUITask");
+			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "FengShenMissionUITask");
 			uIIntentReturnable.SetParam("id", entryInfo.MissionIds);
-			uIIntentReturnable.SetParam("pause", _1);
-			uIIntentReturnable.SetParam("get", _1);
-			uIIntentReturnable.SetParam("title", _1);
-			uIIntentReturnable.SetParam("all", _1);
+			uIIntentReturnable.SetParam("pause", p2);
+			uIIntentReturnable.SetParam("get", p3);
+			uIIntentReturnable.SetParam("title", p4);
+			uIIntentReturnable.SetParam("all", p5);
 			if (!(UIManager.Instance.StartUITask(uIIntentReturnable) is FengShenMissionUITask))
 			{
 				Debug.LogError("FengShenMissionUITask.StartUITask start fail");

@@ -62,19 +62,19 @@ public class InnerAwakenUnitUIController : MonoBehaviour, IInnerUpgradeUnitInfoU
 		AddPropertyCtrl(transform.Find("MainRoot/DescGroup/WuNeiInternalForceGroup/PrimaryNodeGroup/PropertyGroup/Group3"));
 	}
 
-	public void UpdateView(int _1, ConfigDataInnerPowerUnitInfo _1, bool _1 = true, int _1 = 0)
+	public void UpdateView(int p1, ConfigDataInnerPowerUnitInfo p2, bool p3 = true, int p4 = 0)
 	{
-		m_charId = _1;
+		m_charId = p1;
 		if (!m_stateCtrl.CheckCurrentUIState("Show"))
 		{
 			m_stateCtrl.SetToUIStateExtra("Show");
 		}
-		CharacterInnerForceInfo characterInnerForceInfo = InnerFakeStaticActorHelper.GetStaticActor(m_charId)?._0024Amd();
+		CharacterInnerForceInfo characterInnerForceInfo = InnerFakeStaticActorHelper.GetStaticActor(m_charId)?._0024Cnd();
 		m_desGroupStateCtrl.SetToUIStateExtra("PrimaryNode");
 		m_skillStateCtrl.SetToUIStateExtra("PrimaryNodeGroup");
 		int num = ((characterInnerForceInfo != null) ? Mathf.Min(characterInnerForceInfo.Point, 6) : 6);
 		m_awakenForceStateCtrl.SetToUIStateExtra(num.ToString());
-		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1);
+		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(p1);
 		ConfigDataInnerForceRefinedTemplateInfo configDataInnerForceRefinedTemplateInfo = ((configDataInnerForceCharacterInfo != null) ? ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(configDataInnerForceCharacterInfo.RefinedTemplateId) : null);
 		int num2 = configDataInnerForceRefinedTemplateInfo?.TotalProperties.Count ?? 0;
 		int num3 = 1;
@@ -86,17 +86,17 @@ public class InnerAwakenUnitUIController : MonoBehaviour, IInnerUpgradeUnitInfoU
 			num4 = ((characterInnerForceInfo == null) ? num3 : (characterInnerForceInfo.TotalProperties.ContainsKey(propertiesId) ? characterInnerForceInfo.TotalProperties.get_Item(propertiesId) : 0));
 			m_awakenProCtrls.get_Item(i).UpdateView(m_charId, propertiesId, num3, num4, i < num2);
 		}
-		m_materialCtrl.UpdateViewForAwaken(_1);
+		m_materialCtrl.UpdateViewForAwaken(p1);
 	}
 
-	public void UpdateView(int _1, int _1)
+	public void UpdateView(int p1, int p2)
 	{
-		m_charId = _1;
-		m_orgSkillId = _1;
-		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(_1, m_orgSkillId);
-		bool flag = CharacterInnerUIUtil.HaveLearnedInnerSkill(_1, _1);
-		bool flag2 = configDataInnerForceArcaneSkillInfo != null && CharacterInnerUIUtil.HaveLearnedArcaneSkillId(_1, configDataInnerForceArcaneSkillInfo.Skill1);
-		bool flag3 = configDataInnerForceArcaneSkillInfo != null && CharacterInnerUIUtil.HaveLearnedArcaneSkillId(_1, configDataInnerForceArcaneSkillInfo.Skill2);
+		m_charId = p1;
+		m_orgSkillId = p2;
+		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(p1, m_orgSkillId);
+		bool flag = CharacterInnerUIUtil.HaveLearnedInnerSkill(p1, p2);
+		bool flag2 = configDataInnerForceArcaneSkillInfo != null && CharacterInnerUIUtil.HaveLearnedArcaneSkillId(p1, configDataInnerForceArcaneSkillInfo.Skill1);
+		bool flag3 = configDataInnerForceArcaneSkillInfo != null && CharacterInnerUIUtil.HaveLearnedArcaneSkillId(p1, configDataInnerForceArcaneSkillInfo.Skill2);
 		if (configDataInnerForceArcaneSkillInfo != null)
 		{
 			int selectSkilId;
@@ -106,7 +106,7 @@ public class InnerAwakenUnitUIController : MonoBehaviour, IInnerUpgradeUnitInfoU
 			}
 			else
 			{
-				selectSkilId = _1;
+				selectSkilId = p2;
 			}
 			if (!m_stateCtrl.CheckCurrentUIState("Show"))
 			{
@@ -119,20 +119,20 @@ public class InnerAwakenUnitUIController : MonoBehaviour, IInnerUpgradeUnitInfoU
 			m_skills.get_Item(0).ShowSkillItemInfo(configDataInnerForceArcaneSkillInfo.OriginalSkillId, configDataInnerForceArcaneSkillInfo.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill, (!flag) ? SkillStatus.Locked : SkillStatus.Learned, staticActor);
 			m_skills.get_Item(1).ShowSkillItemInfo(configDataInnerForceArcaneSkillInfo.Skill1, configDataInnerForceArcaneSkillInfo.IsActive1 ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill, (!flag2) ? SkillStatus.Locked : SkillStatus.Learned, staticActor);
 			m_skills.get_Item(2).ShowSkillItemInfo(configDataInnerForceArcaneSkillInfo.Skill2, configDataInnerForceArcaneSkillInfo.IsActive2 ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill, (!flag3) ? SkillStatus.Locked : SkillStatus.Learned, staticActor);
-			InnerAwakenUnitSkillItemUICtrl innerAwakenUnitSkillItemUICtrl;
+			InnerAwakenUnitSkillItemUICtrl p3;
 			if (flag)
 			{
-				innerAwakenUnitSkillItemUICtrl = ((!flag2) ? m_skills.get_Item(1) : m_skills.get_Item(2));
+				p3 = ((!flag2) ? m_skills.get_Item(1) : m_skills.get_Item(2));
 			}
 			else
 			{
-				innerAwakenUnitSkillItemUICtrl = m_skills.get_Item(0);
+				p3 = m_skills.get_Item(0);
 			}
 			if (m_selectSkilId == configDataInnerForceArcaneSkillInfo.OriginalSkillId)
 			{
-				innerAwakenUnitSkillItemUICtrl = m_skills.get_Item(0);
+				p3 = m_skills.get_Item(0);
 			}
-			OnSkillClick(innerAwakenUnitSkillItemUICtrl, staticActor);
+			OnSkillClick(p3, staticActor);
 		}
 	}
 
@@ -144,11 +144,11 @@ public class InnerAwakenUnitUIController : MonoBehaviour, IInnerUpgradeUnitInfoU
 		}
 	}
 
-	private void OnNeedMaterialClickCb(CharacterInnerMatUIController _1)
+	private void OnNeedMaterialClickCb(CharacterInnerMatUIController p1)
 	{
 		if (EventOnNeedMaterialClick != null)
 		{
-			EventOnNeedMaterialClick(_1.ItemInfo);
+			EventOnNeedMaterialClick(p1.ItemInfo);
 		}
 	}
 
@@ -161,44 +161,44 @@ public class InnerAwakenUnitUIController : MonoBehaviour, IInnerUpgradeUnitInfoU
 		}
 	}
 
-	private void OnConfirmSkillBtnClickCb(int _1, int _1)
+	private void OnConfirmSkillBtnClickCb(int p1, int p2)
 	{
 		if (EventOnConfirmSkillBtnClick != null)
 		{
-			EventOnConfirmSkillBtnClick(_1, _1);
+			EventOnConfirmSkillBtnClick(p1, p2);
 		}
 	}
 
-	private void AddSkillCtrl(Transform _1)
+	private void AddSkillCtrl(Transform p1)
 	{
-		if (!(null == _1))
+		if (!(null == p1))
 		{
-			InnerAwakenUnitSkillItemUICtrl innerAwakenUnitSkillItemUICtrl = GameObjectUtility.AddControllerToGameObject<InnerAwakenUnitSkillItemUICtrl>(_1.gameObject);
+			InnerAwakenUnitSkillItemUICtrl innerAwakenUnitSkillItemUICtrl = GameObjectUtility.AddControllerToGameObject<InnerAwakenUnitSkillItemUICtrl>(p1.gameObject);
 			innerAwakenUnitSkillItemUICtrl.EventOnSkillItemClick += OnSkillClick;
 			m_skills.Add(innerAwakenUnitSkillItemUICtrl);
 		}
 	}
 
-	private void AddPropertyCtrl(Transform _1)
+	private void AddPropertyCtrl(Transform p1)
 	{
-		if (!(null == _1))
+		if (!(null == p1))
 		{
-			m_awakenProCtrls.Add(_1.gameObject.AddComponent<InnerAwakenPropertyItemUIController>());
+			m_awakenProCtrls.Add(p1.gameObject.AddComponent<InnerAwakenPropertyItemUIController>());
 		}
 	}
 
-	private void OnSkillClick(InnerAwakenUnitSkillItemUICtrl _1, IStaticActor _1)
+	private void OnSkillClick(InnerAwakenUnitSkillItemUICtrl p1, IStaticActor p2)
 	{
-		m_skillInfoCtrl.UpdateView(_1.SkillId, _1.SkillType, _1, _1.SkillStatus);
-		m_selectSkilId = _1.SkillId;
-		_1.SetSelectActive(_1: true);
+		m_skillInfoCtrl.UpdateView(p1.SkillId, p1.SkillType, p2, p1.SkillStatus);
+		m_selectSkilId = p1.SkillId;
+		p1.SetSelectActive(p1: true);
 		for (int i = 0; i < m_skills.Count; i++)
 		{
-			if (m_skills.get_Item(i) != _1)
+			if (m_skills.get_Item(i) != p1)
 			{
-				m_skills.get_Item(i).SetSelectActive(_1: false);
+				m_skills.get_Item(i).SetSelectActive(p1: false);
 			}
 		}
-		m_materialCtrl.UpdateViewForAwakenSkill(m_charId, m_orgSkillId, _1.SkillId);
+		m_materialCtrl.UpdateViewForAwakenSkill(m_charId, m_orgSkillId, p1.SkillId);
 	}
 }

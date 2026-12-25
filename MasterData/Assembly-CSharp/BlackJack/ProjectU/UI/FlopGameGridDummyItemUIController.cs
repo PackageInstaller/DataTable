@@ -7,9 +7,9 @@ public class FlopGameGridDummyItemUIController : UIControllerBase
 {
 	public TearlessGateGridInfo m_gridInfo;
 
-	public void ShowView(TearlessGateGridInfo _1)
+	public void ShowView(TearlessGateGridInfo p1)
 	{
-		m_gridInfo = _1;
+		m_gridInfo = p1;
 	}
 
 	protected override void OnBindFiledsCompleted()

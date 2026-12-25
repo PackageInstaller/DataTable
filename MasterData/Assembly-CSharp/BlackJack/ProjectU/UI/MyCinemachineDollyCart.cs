@@ -22,11 +22,11 @@ public class MyCinemachineDollyCart : MonoBehaviour
 		SetCartPosition(m_Position + num * Time.deltaTime);
 	}
 
-	private void SetCartPosition(float _1)
+	private void SetCartPosition(float p1)
 	{
 		if (m_Path != null)
 		{
-			m_Position = m_Path.StandardizeUnit(_1, m_PositionUnits);
+			m_Position = m_Path.StandardizeUnit(p1, m_PositionUnits);
 			transform.position = m_Path.EvaluatePositionAtUnit(m_Position, m_PositionUnits);
 			transform.rotation = m_Path.EvaluateOrientationAtUnit(m_Position, m_PositionUnits);
 		}

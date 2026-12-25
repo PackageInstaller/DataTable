@@ -95,127 +95,127 @@ public sealed class EnchantmentTipUIController : UIControllerBase
 
 	public event Action EventOnRecommend;
 
-	public UIProcess CreateShowPanelState(bool _1, CharacterEquipInfo _1, bool _1)
+	public UIProcess CreateShowPanelState(bool p1, CharacterEquipInfo p2, bool p3)
 	{
-		string text = (_1 ? "ShowLeft" : "ShowRight");
-		if (_1 && ((ConfigDataLoader.Instance.JewelrySuitInfoGet(_1.ScrollId) != null) & _1) && GameStaticVar.gamePlayer._0024JhD<BagItem>(_1.ScrollInstanceId) != null)
+		string p4 = (p1 ? "ShowLeft" : "ShowRight");
+		if (p1 && ((ConfigDataLoader.Instance.JewelrySuitInfoGet(p2.ScrollId) != null) & p3) && GameStaticVar.gamePlayer._0024LiD<BagItem>(p2.ScrollInstanceId) != null)
 		{
-			text = "ShowAll";
+			p4 = "ShowAll";
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, text, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p4, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateClosePanelState()
 	{
-		string text = "CloseLeft";
+		string p = "CloseLeft";
 		if (m_detailLeft.activeSelf && m_right.activeSelf)
 		{
-			text = "CloseAll";
+			p = "CloseAll";
 		}
 		else if (!m_detailLeft.activeSelf && m_right.activeSelf)
 		{
-			text = "CloseRight";
+			p = "CloseRight";
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, text, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void ShowView(CharacterEquipInfo _1, EnchantmentTipMode _1, StaticActor _1)
+	public void ShowView(CharacterEquipInfo p1, EnchantmentTipMode p2, StaticActor p3)
 	{
-		m_equipInfo = _1;
-		m_actor = _1;
-		UpdateBtn(_1, _1);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ScrollId);
-		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1.ScrollId);
+		m_equipInfo = p1;
+		m_actor = p3;
+		UpdateBtn(p1, p2);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.ScrollId);
+		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(p1.ScrollId);
 		if (configDataItemInfo != null && configDataEnchantmentScrollInfo != null)
 		{
-			m_itemCtrl.SetItemInfo(configDataItemInfo.ItemType, configDataItemInfo.ID, "", _1: false);
-			m_text.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.DescStrKey);
-			m_nameText.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.NameStrKey);
+			m_itemCtrl.SetItemInfo(configDataItemInfo.ItemType, configDataItemInfo.ID, "", p4: false);
+			m_text.text = ConfigDataUtils._0024Shb(configDataEnchantmentScrollInfo.DescStrKey);
+			m_nameText.text = ConfigDataUtils._0024Shb(configDataEnchantmentScrollInfo.NameStrKey);
 			UpdateEquipJob(configDataEnchantmentScrollInfo);
-			m_suitGroup.SetActiveSafely(_1: false);
+			m_suitGroup.SetActiveSafely(p2: false);
 			ConfigDataJewelrySuitInfo configDataJewelrySuitInfo = ConfigDataLoader.Instance.JewelrySuitInfoGet(m_equipInfo.ScrollId);
-			if (configDataJewelrySuitInfo != null && _1 != null)
+			if (configDataJewelrySuitInfo != null && p3 != null)
 			{
 				string format = "『<link type=item>{0}</link>』";
-				m_setText.text = string.Format(format, ConfigDataUtils._0024MGb(configDataJewelrySuitInfo.NameStrKey));
-				m_suitGroup.SetActiveSafely(_1: true);
+				m_setText.text = string.Format(format, ConfigDataUtils._0024Shb(configDataJewelrySuitInfo.NameStrKey));
+				m_suitGroup.SetActiveSafely(p2: true);
 			}
-			if (_1 != null)
+			if (p3 != null)
 			{
-				BagItem bagItem = GameStaticVar.gamePlayer._0024JhD<BagItem>(m_equipInfo.ScrollInstanceId);
-				ShowSuitView(bagItem, m_actor);
+				BagItem p4 = GameStaticVar.gamePlayer._0024LiD<BagItem>(m_equipInfo.ScrollInstanceId);
+				ShowSuitView(p4, m_actor);
 			}
 		}
 	}
 
-	public void ShowSuitView(BagItem _1, StaticActor _1)
+	public void ShowSuitView(BagItem p1, StaticActor p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ConfigDataJewelrySuitInfo configDataJewelrySuitInfo = ConfigDataLoader.Instance.JewelrySuitInfoGet(_1.m_itemId);
+			ConfigDataJewelrySuitInfo configDataJewelrySuitInfo = ConfigDataLoader.Instance.JewelrySuitInfoGet(p1.m_itemId);
 			if (configDataJewelrySuitInfo != null)
 			{
-				m_tipCtrl.ShowView(configDataJewelrySuitInfo, _1.m_itemId, _1);
+				m_tipCtrl.ShowView(configDataJewelrySuitInfo, p1.m_itemId, p2);
 			}
 		}
 		else
 		{
-			m_tipCtrl.SetActiveSafely(_1: false);
+			m_tipCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void ShowSuitPreviewView(int _1, List<int> _1)
+	public void ShowSuitPreviewView(int p1, List<int> p2)
 	{
-		m_tipCtrl.ShowPreviewView(_1, _1);
+		m_tipCtrl.ShowPreviewView(p1, p2);
 	}
 
-	public void UpdatePos(GameObject _1)
+	public void UpdatePos(GameObject p1)
 	{
 		ResetDetailTransform();
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			Vector3 position = _1.transform.position;
+			Vector3 position = p1.transform.position;
 			RectTransform rectTransform = m_detail.transform as RectTransform;
-			if (RectTransformUtility.ScreenPointToLocalPointInRectangle(screenPoint: m_canvasCamera.WorldToScreenPoint(_1.transform.position), rect: m_parentTransform, cam: m_canvasCamera, localPoint: out var localPoint))
+			if (RectTransformUtility.ScreenPointToLocalPointInRectangle(screenPoint: m_canvasCamera.WorldToScreenPoint(p1.transform.position), rect: m_parentTransform, cam: m_canvasCamera, localPoint: out var localPoint))
 			{
 				rectTransform.anchoredPosition = new Vector2(localPoint.x, rectTransform.anchoredPosition.y);
 			}
 			LayoutRebuilder.ForceRebuildLayoutImmediate(m_detail.transform as RectTransform);
 			float num = 0f;
 			float num2 = 0f;
-			float num3 = _1.GetComponent<RectTransform>().rect.width * 0.5f;
+			float num3 = p1.GetComponent<RectTransform>().rect.width * 0.5f;
 			num = rectTransform.rect.width / 2f + num3;
 			if (position.x > 0f)
 			{
 				num = 0f - num;
 			}
-			_ = _1.GetComponent<RectTransform>().anchoredPosition;
+			_ = p1.GetComponent<RectTransform>().anchoredPosition;
 			float x = Mathf.Min(Mathf.Max(0f, rectTransform.anchoredPosition.x + num), m_parentTransform.rect.width - rectTransform.rect.width);
 			float y = rectTransform.anchoredPosition.y + num2;
 			rectTransform.anchoredPosition = new Vector2(x, y);
 		}
 	}
 
-	public void UpdateLocationByType(GameObject _1, int _1)
+	public void UpdateLocationByType(GameObject p1, int p2)
 	{
 		ResetDetailTransform();
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			float num = (m_detailLeft.activeSelf ? (m_detailLeft.transform as RectTransform).rect.width : 0f) + (m_right.activeSelf ? (m_right.transform as RectTransform).rect.width : 0f);
-			RectTransform rectTransform = m_detail.transform as RectTransform;
-			rectTransform.SetWidth(num);
-			if (_1 == 1)
+			float p3 = (m_detailLeft.activeSelf ? (m_detailLeft.transform as RectTransform).rect.width : 0f) + (m_right.activeSelf ? (m_right.transform as RectTransform).rect.width : 0f);
+			RectTransform p4 = m_detail.transform as RectTransform;
+			p4.SetWidth(p3);
+			if (p2 == 1)
 			{
-				UIUtility.RefreshTipPos(rectTransform, _1.transform as RectTransform, 0f, false, true, true);
+				UIUtility.RefreshTipPos(p4, p1.transform as RectTransform, 0f, p4: false, p5: true, p6: true);
 			}
 		}
 	}
 
-	private void UpdateEquipJob(ConfigDataEnchantmentScrollInfo _1)
+	private void UpdateEquipJob(ConfigDataEnchantmentScrollInfo p1)
 	{
-		if (_1.Careers.Count > m_iconGroup.childCount)
+		if (p1.Careers.Count > m_iconGroup.childCount)
 		{
 			m_equipGroup.SetToUIStateExtra("All");
 			return;
@@ -224,12 +224,12 @@ public sealed class EnchantmentTipUIController : UIControllerBase
 		for (int i = 0; i < m_iconGroup.childCount; i++)
 		{
 			Transform child = m_iconGroup.GetChild(i);
-			if (i >= _1.Careers.Count)
+			if (i >= p1.Careers.Count)
 			{
-				child.SetActiveSafely(_1: false);
+				child.SetActiveSafely(p2: false);
 				continue;
 			}
-			child.SetActiveSafely(_1: true);
+			child.SetActiveSafely(p2: true);
 			Transform child2 = child.GetChild(0);
 			if (!(child2 != null))
 			{
@@ -238,7 +238,7 @@ public sealed class EnchantmentTipUIController : UIControllerBase
 			Image component = child2.GetComponent<Image>();
 			if (component != null)
 			{
-				ConfigDataCareerShowInfo careerShowInfo = ConfigDataLoader.Instance.GetCareerShowInfo(_1.Careers.get_Item(i));
+				ConfigDataCareerShowInfo careerShowInfo = ConfigDataLoader.Instance.GetCareerShowInfo(p1.Careers.get_Item(i));
 				if (careerShowInfo != null && !string.IsNullOrEmpty(careerShowInfo.CareerImg))
 				{
 					component.SetSpriteSafely(AssetUtility.GetSprite(careerShowInfo.CareerImg));
@@ -262,8 +262,8 @@ public sealed class EnchantmentTipUIController : UIControllerBase
 		m_canvasCamera = gameObject.GetComponentInParent<Camera>();
 		m_parentTransform = transform.GetComponentInParent<Canvas>().GetComponent<RectTransform>();
 		m_tipCtrl = GameObjectUtility.AddControllerToGameObject<EnchantmentTipSuitUIController>(m_right);
-		m_right.SetActiveSafely(_1: false);
-		m_linkGroup.SetActiveSafely(_1: false);
+		m_right.SetActiveSafely(p2: false);
+		m_linkGroup.SetActiveSafely(p2: false);
 		m_btn.onClick.AddListener(OnShowSuitCb);
 	}
 
@@ -275,26 +275,26 @@ public sealed class EnchantmentTipUIController : UIControllerBase
 		obj.SetWidth(m_detailOriginWidth);
 	}
 
-	private void UpdateBtn(CharacterEquipInfo _1, EnchantmentTipMode _1)
+	private void UpdateBtn(CharacterEquipInfo p1, EnchantmentTipMode p2)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case EnchantmentTipMode.TipMode:
-			m_confirmButton.SetActiveSafely(_1: false);
-			m_unloadButton.SetActiveSafely(_1: false);
-			m_recommendButton.SetActiveSafely(_1: true);
+			m_confirmButton.SetActiveSafely(p2: false);
+			m_unloadButton.SetActiveSafely(p2: false);
+			m_recommendButton.SetActiveSafely(p2: true);
 			break;
 		case EnchantmentTipMode.InBattleTipMode:
-			m_confirmButton.SetActiveSafely(_1: false);
-			m_unloadButton.SetActiveSafely(_1: false);
-			m_recommendButton.SetActiveSafely(_1: false);
+			m_confirmButton.SetActiveSafely(p2: false);
+			m_unloadButton.SetActiveSafely(p2: false);
+			m_recommendButton.SetActiveSafely(p2: false);
 			break;
 		default:
 		{
-			m_confirmButton.SetActiveSafely(_1: true);
-			InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<InstanceBagItem>(_1.ScrollInstanceId);
+			m_confirmButton.SetActiveSafely(p2: true);
+			InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LiD<InstanceBagItem>(p1.ScrollInstanceId);
 			m_unloadButton.SetActiveSafely(instanceBagItem != null);
-			m_recommendButton.SetActiveSafely(_1: true);
+			m_recommendButton.SetActiveSafely(p2: true);
 			break;
 		}
 		}

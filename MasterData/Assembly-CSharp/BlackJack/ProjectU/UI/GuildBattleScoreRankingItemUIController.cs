@@ -46,24 +46,24 @@ public class GuildBattleScoreRankingItemUIController : UIControllerBase
 		m_distanceButton.onClick.AddListener(OnDistanceIconClick);
 	}
 
-	public void UpdateItem(int _1, List<GuildBattleEntityGroupInfo.EntitySummary> _1)
+	public void UpdateItem(int p1, List<GuildBattleEntityGroupInfo.EntitySummary> p2)
 	{
-		m_guildInfo = _1.get_Item(_1);
+		m_guildInfo = p2.get_Item(p1);
 		bool flag = m_guildInfo.Score == 0 && m_guildInfo.ReachDestinationTime == DateTime.MaxValue;
-		m_bgStateCtrl.SetToUIStateExtra((_1 % 2 == 0) ? "White" : "Normal");
-		string text = (flag ? "Other" : (_1 switch
+		m_bgStateCtrl.SetToUIStateExtra((p1 % 2 == 0) ? "White" : "Normal");
+		string p3 = (flag ? "Other" : (p1 switch
 		{
 			2 => "Third", 
 			1 => "Second", 
 			0 => "First", 
 			_ => "Other", 
 		}));
-		m_rankNumStateCtrl.SetToUIStateExtra(text);
-		m_rankNumText.text = ((!flag) ? (_1 + 1).ToString() : ConfigDataUtils._0024nGb(StringTableId.StringTableId_None));
+		m_rankNumStateCtrl.SetToUIStateExtra(p3);
+		m_rankNumText.text = ((!flag) ? (p1 + 1).ToString() : ConfigDataUtils._0024thb(StringTableId.StringTableId_None));
 		m_nameText.text = m_guildInfo.GuildInfo.GuildName;
 		m_scoreText.text = m_guildInfo.Score.ToString();
 		m_distanceStateCtrl.SetToUIStateExtra((m_guildInfo.ReachDestinationTime == DateTime.MaxValue) ? "Value" : "Reached");
-		m_distanceText.text = $"+{GetBalanceAddDistance(_1, m_guildInfo.Score)}";
+		m_distanceText.text = $"+{GetBalanceAddDistance(p2, m_guildInfo.Score)}";
 	}
 
 	private void OnShowPlayerSummaryButtonClick()
@@ -78,10 +78,10 @@ public class GuildBattleScoreRankingItemUIController : UIControllerBase
 		}
 	}
 
-	private int GetBalanceAddDistance(List<GuildBattleEntityGroupInfo.EntitySummary> _1, int _1)
+	private int GetBalanceAddDistance(List<GuildBattleEntityGroupInfo.EntitySummary> p1, int p2)
 	{
 		int num = 0;
-		foreach (GuildBattleEntityGroupInfo.EntitySummary item in _1)
+		foreach (GuildBattleEntityGroupInfo.EntitySummary item in p1)
 		{
 			if (item.GuildId == m_guildInfo.GuildId)
 			{
@@ -93,7 +93,7 @@ public class GuildBattleScoreRankingItemUIController : UIControllerBase
 			}
 		}
 		ConfigDataGuildBattleBalanceInfo configDataGuildBattleBalanceInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleBalanceInfo(num + 1);
-		if (configDataGuildBattleBalanceInfo == null || _1 <= 0)
+		if (configDataGuildBattleBalanceInfo == null || p2 <= 0)
 		{
 			return 0;
 		}

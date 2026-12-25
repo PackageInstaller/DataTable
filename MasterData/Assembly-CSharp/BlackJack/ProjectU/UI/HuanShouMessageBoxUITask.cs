@@ -39,13 +39,13 @@ public class HuanShouMessageBoxUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HuanShouMessageBoxUITask Show(string _1, Action _1, Action _1)
+	public static HuanShouMessageBoxUITask Show(string p1, Action p2, Action p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(HuanShouMessageBoxUITask).Name);
-		uIIntentCustom.SetParam("confirm", _1);
-		uIIntentCustom.SetParam("cancel", _1);
-		uIIntentCustom.SetParam("contentStr", _1);
-		HuanShouMessageBoxUITask huanShouMessageBoxUITask = UIManager.Instance.StartUITask(uIIntentCustom, true) as HuanShouMessageBoxUITask;
+		uIIntentCustom.SetParam("confirm", p2);
+		uIIntentCustom.SetParam("cancel", p3);
+		uIIntentCustom.SetParam("contentStr", p1);
+		HuanShouMessageBoxUITask huanShouMessageBoxUITask = UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as HuanShouMessageBoxUITask;
 		if (huanShouMessageBoxUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(HuanShouMessageBoxUITask).Name);
@@ -53,34 +53,34 @@ public class HuanShouMessageBoxUITask : UITask
 		return huanShouMessageBoxUITask;
 	}
 
-	public HuanShouMessageBoxUITask(string _1)
-		: base(_1)
+	public HuanShouMessageBoxUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_okCallback = uIIntentCustom.GetClassParam<Action>("confirm");
 			m_cancelCallback = uIIntentCustom.GetClassParam<Action>("cancel");
@@ -158,14 +158,14 @@ public class HuanShouMessageBoxUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
 		}
 		m_mainCtrl.RefreshView(m_content);
 	}
 
-	private void OnCancelBtnClick(UIControllerBase _1)
+	private void OnCancelBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (m_cancelCallback != null)
@@ -175,9 +175,9 @@ public class HuanShouMessageBoxUITask : UITask
 		});
 	}
 
-	private void OnOkBtnClick(UIControllerBase _1)
+	private void OnOkBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (m_okCallback != null)

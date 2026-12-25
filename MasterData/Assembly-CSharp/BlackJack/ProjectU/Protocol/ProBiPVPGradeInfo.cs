@@ -71,13 +71,13 @@ public sealed class ProBiPVPGradeInfo : IMessage<ProBiPVPGradeInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProBiPVPGradeInfo(ProBiPVPGradeInfo _1)
+	public ProBiPVPGradeInfo(ProBiPVPGradeInfo p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		Adjustment_ = _1.Adjustment_;
-		BiRoundInfos_ = _1.BiRoundInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		Adjustment_ = p1.Adjustment_;
+		BiRoundInfos_ = p1.BiRoundInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProBiPVPGradeInfo : IMessage<ProBiPVPGradeInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBiPVPGradeInfo);
+		return Equals(p1 as ProBiPVPGradeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBiPVPGradeInfo _1)
+	public bool Equals(ProBiPVPGradeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (Adjustment != _1.Adjustment)
+		if (Adjustment != p1.Adjustment)
 		{
 			return false;
 		}
-		if (!BiRoundInfos_.Equals(_1.BiRoundInfos_))
+		if (!BiRoundInfos_.Equals(p1.BiRoundInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProBiPVPGradeInfo : IMessage<ProBiPVPGradeInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (Adjustment != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Adjustment);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Adjustment);
 		}
-		BiRoundInfos_.WriteTo(_1, _repeated_BiRoundInfos_codec);
+		BiRoundInfos_.WriteTo(p1, _repeated_BiRoundInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProBiPVPGradeInfo : IMessage<ProBiPVPGradeInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBiPVPGradeInfo _1)
+	public void MergeFrom(ProBiPVPGradeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.Adjustment != 0)
+			if (p1.Adjustment != 0)
 			{
-				Adjustment = _1.Adjustment;
+				Adjustment = p1.Adjustment;
 			}
-			BiRoundInfos_.Add(_1.BiRoundInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			BiRoundInfos_.Add(p1.BiRoundInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 16u:
-				Adjustment = _1.ReadInt32();
+				Adjustment = p1.ReadInt32();
 				break;
 			case 26u:
-				BiRoundInfos_.AddEntriesFrom(_1, _repeated_BiRoundInfos_codec);
+				BiRoundInfos_.AddEntriesFrom(p1, _repeated_BiRoundInfos_codec);
 				break;
 			}
 		}

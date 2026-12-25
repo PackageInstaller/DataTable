@@ -117,7 +117,7 @@ public sealed class ConfigDataClimbTowerTreasureCardItemInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -132,7 +132,7 @@ public sealed class ConfigDataClimbTowerTreasureCardItemInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataClimbTowerTreasureCardItemInfo()
@@ -140,16 +140,16 @@ public sealed class ConfigDataClimbTowerTreasureCardItemInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataClimbTowerTreasureCardItemInfo(ConfigDataClimbTowerTreasureCardItemInfo _1)
+	public ConfigDataClimbTowerTreasureCardItemInfo(ConfigDataClimbTowerTreasureCardItemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TreasureCardId_ = _1.TreasureCardId_;
-		CurrencyType_ = _1.CurrencyType_;
-		NormalPrice_ = _1.NormalPrice_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TreasureCardId_ = p1.TreasureCardId_;
+		CurrencyType_ = p1.CurrencyType_;
+		NormalPrice_ = p1.NormalPrice_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -159,47 +159,47 @@ public sealed class ConfigDataClimbTowerTreasureCardItemInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataClimbTowerTreasureCardItemInfo);
+		return Equals(p1 as ConfigDataClimbTowerTreasureCardItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataClimbTowerTreasureCardItemInfo _1)
+	public bool Equals(ConfigDataClimbTowerTreasureCardItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TreasureCardId != _1.TreasureCardId)
+		if (TreasureCardId != p1.TreasureCardId)
 		{
 			return false;
 		}
-		if (CurrencyType != _1.CurrencyType)
+		if (CurrencyType != p1.CurrencyType)
 		{
 			return false;
 		}
-		if (NormalPrice != _1.NormalPrice)
+		if (NormalPrice != p1.NormalPrice)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -244,41 +244,41 @@ public sealed class ConfigDataClimbTowerTreasureCardItemInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TreasureCardId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TreasureCardId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TreasureCardId);
 		}
 		if (CurrencyType != CurrencyType.CurrencyType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)CurrencyType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)CurrencyType);
 		}
 		if (NormalPrice != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(NormalPrice);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(NormalPrice);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -318,66 +318,66 @@ public sealed class ConfigDataClimbTowerTreasureCardItemInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataClimbTowerTreasureCardItemInfo _1)
+	public void MergeFrom(ConfigDataClimbTowerTreasureCardItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.TreasureCardId != 0)
+			if (p1.TreasureCardId != 0)
 			{
-				TreasureCardId = _1.TreasureCardId;
+				TreasureCardId = p1.TreasureCardId;
 			}
-			if (_1.CurrencyType != CurrencyType.CurrencyType_Unknow)
+			if (p1.CurrencyType != CurrencyType.CurrencyType_Unknow)
 			{
-				CurrencyType = _1.CurrencyType;
+				CurrencyType = p1.CurrencyType;
 			}
-			if (_1.NormalPrice != 0)
+			if (p1.NormalPrice != 0)
 			{
-				NormalPrice = _1.NormalPrice;
+				NormalPrice = p1.NormalPrice;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.DescriptionStrKey.Length != 0)
+			if (p1.DescriptionStrKey.Length != 0)
 			{
-				DescriptionStrKey = _1.DescriptionStrKey;
+				DescriptionStrKey = p1.DescriptionStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TreasureCardId = _1.ReadInt32();
+				TreasureCardId = p1.ReadInt32();
 				break;
 			case 32u:
-				CurrencyType_ = (CurrencyType)_1.ReadEnum();
+				CurrencyType_ = (CurrencyType)p1.ReadEnum();
 				break;
 			case 40u:
-				NormalPrice = _1.ReadInt32();
+				NormalPrice = p1.ReadInt32();
 				break;
 			case 50u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

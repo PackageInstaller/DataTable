@@ -50,15 +50,15 @@ public class SixXuanXuPeriodListUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateEntryList(IEnumerable<ConfigDataSixXuanXuEntryInfo> _1)
+	public void UpdateEntryList(IEnumerable<ConfigDataSixXuanXuEntryInfo> p1)
 	{
 		m_itemPool.Deactive();
 		int num = 0;
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (ConfigDataSixXuanXuEntryInfo item in _1)
+		foreach (ConfigDataSixXuanXuEntryInfo item in p1)
 		{
 			SixXuanXuPeriodListItemUIController sixXuanXuPeriodListItemUIController = AllocItemCtrl();
 			if (!(sixXuanXuPeriodListItemUIController == null))
@@ -68,16 +68,16 @@ public class SixXuanXuPeriodListUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(StateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(StateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	private void OnItemClick(ConfigDataSixXuanXuEntryInfo _1)
+	private void OnItemClick(ConfigDataSixXuanXuEntryInfo p1)
 	{
 		if (EventOnEntryClick != null)
 		{
-			EventOnEntryClick(_1);
+			EventOnEntryClick(p1);
 		}
 	}
 
@@ -85,20 +85,20 @@ public class SixXuanXuPeriodListUIController : UIControllerBase
 	{
 		if (!(m_itemRoot == null) && m_itemRoot.transform.childCount > 0)
 		{
-			GameObject gameObject = m_itemRoot.transform.GetChild(0).gameObject;
-			gameObject.SetActiveSafely(_1: false);
-			m_itemPool.Setup(gameObject, m_itemRoot);
+			GameObject p = m_itemRoot.transform.GetChild(0).gameObject;
+			p.SetActiveSafely(p2: false);
+			m_itemPool.Setup(p, m_itemRoot);
 		}
 	}
 
 	private SixXuanXuPeriodListItemUIController AllocItemCtrl()
 	{
-		SixXuanXuPeriodListItemUIController sixXuanXuPeriodListItemUIController = m_itemPool.Allocate(out var );
+		SixXuanXuPeriodListItemUIController sixXuanXuPeriodListItemUIController = m_itemPool.Allocate(out var p);
 		if (sixXuanXuPeriodListItemUIController == null)
 		{
 			return null;
 		}
-		if ()
+		if (p)
 		{
 			sixXuanXuPeriodListItemUIController.EventOnClick -= OnItemClick;
 			sixXuanXuPeriodListItemUIController.EventOnClick += OnItemClick;

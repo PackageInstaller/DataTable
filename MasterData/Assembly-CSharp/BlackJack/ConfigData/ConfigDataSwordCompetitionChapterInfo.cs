@@ -130,7 +130,7 @@ public sealed class ConfigDataSwordCompetitionChapterInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -145,7 +145,7 @@ public sealed class ConfigDataSwordCompetitionChapterInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSwordCompetitionChapterInfo()
@@ -153,18 +153,18 @@ public sealed class ConfigDataSwordCompetitionChapterInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSwordCompetitionChapterInfo(ConfigDataSwordCompetitionChapterInfo _1)
+	public ConfigDataSwordCompetitionChapterInfo(ConfigDataSwordCompetitionChapterInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockConditions_ = _1.UnlockConditions_.Clone();
-		SwordCompetitionPointIds_ = _1.SwordCompetitionPointIds_.Clone();
-		IsOpened_ = _1.IsOpened_;
-		NewChapter_ = _1.NewChapter_;
-		ActivityID_ = _1.ActivityID_;
-		DescStrKey_ = _1.DescStrKey_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockConditions_ = p1.UnlockConditions_.Clone();
+		SwordCompetitionPointIds_ = p1.SwordCompetitionPointIds_.Clone();
+		IsOpened_ = p1.IsOpened_;
+		NewChapter_ = p1.NewChapter_;
+		ActivityID_ = p1.ActivityID_;
+		DescStrKey_ = p1.DescStrKey_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -174,55 +174,55 @@ public sealed class ConfigDataSwordCompetitionChapterInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSwordCompetitionChapterInfo);
+		return Equals(p1 as ConfigDataSwordCompetitionChapterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSwordCompetitionChapterInfo _1)
+	public bool Equals(ConfigDataSwordCompetitionChapterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UnlockConditions_.Equals(_1.UnlockConditions_))
+		if (!UnlockConditions_.Equals(p1.UnlockConditions_))
 		{
 			return false;
 		}
-		if (!SwordCompetitionPointIds_.Equals(_1.SwordCompetitionPointIds_))
+		if (!SwordCompetitionPointIds_.Equals(p1.SwordCompetitionPointIds_))
 		{
 			return false;
 		}
-		if (IsOpened != _1.IsOpened)
+		if (IsOpened != p1.IsOpened)
 		{
 			return false;
 		}
-		if (NewChapter != _1.NewChapter)
+		if (NewChapter != p1.NewChapter)
 		{
 			return false;
 		}
-		if (ActivityID != _1.ActivityID)
+		if (ActivityID != p1.ActivityID)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -269,43 +269,43 @@ public sealed class ConfigDataSwordCompetitionChapterInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UnlockConditions_.WriteTo(_1, _repeated_UnlockConditions_codec);
-		SwordCompetitionPointIds_.WriteTo(_1, _repeated_SwordCompetitionPointIds_codec);
+		UnlockConditions_.WriteTo(p1, _repeated_UnlockConditions_codec);
+		SwordCompetitionPointIds_.WriteTo(p1, _repeated_SwordCompetitionPointIds_codec);
 		if (IsOpened)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsOpened);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsOpened);
 		}
 		if (NewChapter)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(NewChapter);
+			p1.WriteRawTag(48);
+			p1.WriteBool(NewChapter);
 		}
 		if (ActivityID != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ActivityID);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ActivityID);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(DescStrKey);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -347,20 +347,20 @@ public sealed class ConfigDataSwordCompetitionChapterInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSwordCompetitionChapterInfo _1)
+	public void MergeFrom(ConfigDataSwordCompetitionChapterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockConditions_ = CommonFields.TempConditionInfos;
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 			if (UnlockConditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -372,12 +372,12 @@ public sealed class ConfigDataSwordCompetitionChapterInfo : IMessage<ConfigDataS
 		}
 		else
 		{
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 		}
 		if (SwordCompetitionPointIds_ == CommonFields.DefaultInts)
 		{
 			SwordCompetitionPointIds_ = CommonFields.TempInts;
-			SwordCompetitionPointIds_.Add(_1.SwordCompetitionPointIds_);
+			SwordCompetitionPointIds_.Add(p1.SwordCompetitionPointIds_);
 			if (SwordCompetitionPointIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -389,50 +389,50 @@ public sealed class ConfigDataSwordCompetitionChapterInfo : IMessage<ConfigDataS
 		}
 		else
 		{
-			SwordCompetitionPointIds_.Add(_1.SwordCompetitionPointIds_);
+			SwordCompetitionPointIds_.Add(p1.SwordCompetitionPointIds_);
 		}
-		if (_1.IsOpened)
+		if (p1.IsOpened)
 		{
-			IsOpened = _1.IsOpened;
+			IsOpened = p1.IsOpened;
 		}
-		if (_1.NewChapter)
+		if (p1.NewChapter)
 		{
-			NewChapter = _1.NewChapter;
+			NewChapter = p1.NewChapter;
 		}
-		if (_1.ActivityID != 0)
+		if (p1.ActivityID != 0)
 		{
-			ActivityID = _1.ActivityID;
+			ActivityID = p1.ActivityID;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockConditions_ = CommonFields.TempConditionInfos;
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 					if (UnlockConditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -444,7 +444,7 @@ public sealed class ConfigDataSwordCompetitionChapterInfo : IMessage<ConfigDataS
 				}
 				else
 				{
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 				}
 				break;
 			case 32u:
@@ -452,7 +452,7 @@ public sealed class ConfigDataSwordCompetitionChapterInfo : IMessage<ConfigDataS
 				if (SwordCompetitionPointIds_ == CommonFields.DefaultInts)
 				{
 					SwordCompetitionPointIds_ = CommonFields.TempInts;
-					SwordCompetitionPointIds_.AddEntriesFrom(_1, _repeated_SwordCompetitionPointIds_codec);
+					SwordCompetitionPointIds_.AddEntriesFrom(p1, _repeated_SwordCompetitionPointIds_codec);
 					if (SwordCompetitionPointIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -464,23 +464,23 @@ public sealed class ConfigDataSwordCompetitionChapterInfo : IMessage<ConfigDataS
 				}
 				else
 				{
-					SwordCompetitionPointIds_.AddEntriesFrom(_1, _repeated_SwordCompetitionPointIds_codec);
+					SwordCompetitionPointIds_.AddEntriesFrom(p1, _repeated_SwordCompetitionPointIds_codec);
 				}
 				break;
 			case 40u:
-				IsOpened = _1.ReadBool();
+				IsOpened = p1.ReadBool();
 				break;
 			case 48u:
-				NewChapter = _1.ReadBool();
+				NewChapter = p1.ReadBool();
 				break;
 			case 56u:
-				ActivityID = _1.ReadInt32();
+				ActivityID = p1.ReadInt32();
 				break;
 			case 66u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

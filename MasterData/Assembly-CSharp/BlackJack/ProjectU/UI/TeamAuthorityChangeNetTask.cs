@@ -7,9 +7,9 @@ public class TeamAuthorityChangeNetTask : ProjectUNetWorkTansactionTask
 {
 	private TeamAuthority m_authority;
 
-	public TeamAuthorityChangeNetTask(TeamAuthority _1)
+	public TeamAuthorityChangeNetTask(TeamAuthority p1)
 	{
-		m_authority = _1;
+		m_authority = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,9 +40,9 @@ public class TeamAuthorityChangeNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnTeamAuthorityChangeAck(int _1)
+	private void OnTeamAuthorityChangeAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -13,25 +13,25 @@ public class AutoPlayRecordSequenceTask : Task
 
 	private bool m_skipPerform;
 
-	public AutoPlayRecordSequenceTask(string _1, bool _1)
+	public AutoPlayRecordSequenceTask(string p1, bool p2)
 	{
-		m_skipPerform = _1;
-		AnalyzeInputStr(_1);
+		m_skipPerform = p2;
+		AnalyzeInputStr(p1);
 	}
 
-	protected override bool OnStart(object _1, Action<bool> _1)
+	protected override bool OnStart(object p1, Action<bool> p2)
 	{
 		m_index = 0;
 		StartPlayRecordTask(m_index);
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	private void StartPlayRecordTask(int _1)
+	private void StartPlayRecordTask(int p1)
 	{
-		if (_1 < m_pathList.Count)
+		if (p1 < m_pathList.Count)
 		{
 			Singleton<BattleManager>.DestroyInstance();
-			AutoPlayRecordTask autoPlayRecordTask = new AutoPlayRecordTask(m_pathList.get_Item(_1), m_skipPerform);
+			AutoPlayRecordTask autoPlayRecordTask = new AutoPlayRecordTask(m_pathList.get_Item(p1), m_skipPerform);
 			autoPlayRecordTask.EventOnStop += OnSubTaskStop;
 			autoPlayRecordTask.Start();
 		}
@@ -42,20 +42,20 @@ public class AutoPlayRecordSequenceTask : Task
 		}
 	}
 
-	private void OnSubTaskStop(Task _1)
+	private void OnSubTaskStop(Task p1)
 	{
 		m_index++;
 		StartPlayRecordTask(m_index);
 	}
 
-	private void AnalyzeInputStr(string _1)
+	private void AnalyzeInputStr(string p1)
 	{
 		m_pathList.Clear();
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return;
 		}
-		string[] array = _1.Split('|');
+		string[] array = p1.Split('|');
 		foreach (string text in array)
 		{
 			if (!string.IsNullOrEmpty(text))

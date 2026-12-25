@@ -17,11 +17,11 @@ public class GDTribulationBossChallengeHeroItemUIController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_spStateCtrl;
 
-	public void UpdateItem(int _1, bool _1)
+	public void UpdateItem(int p1, bool p2)
 	{
-		Rarity rarity = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1).Rarity;
-		m_headIcon.sprite = UIUtility.GetHeadIconWithSkin(_1);
-		UIUtility.SetCircleRarityImgByCharId(_1, rarity, m_headBgIcon);
-		m_spStateCtrl.SetToUIStateExtra((!_1) ? "Normal" : "SP");
+		Rarity rarity = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1).Rarity;
+		m_headIcon.sprite = UIUtility.GetHeadIconWithSkin(p1);
+		UIUtility.SetCircleRarityImgByCharId(p1, rarity, m_headBgIcon);
+		m_spStateCtrl.SetToUIStateExtra((!p2) ? "Normal" : "SP");
 	}
 }

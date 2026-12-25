@@ -43,9 +43,9 @@ public class MiniFishGameEntrancePoolItemUIController : UIControllerBase
 		m_btn.OnClick.AddListener(OnBtnClick);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_poolId = _1;
+		m_poolId = p1;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		ConfigDataFishLevelInfo configDataFishLevelInfo = ConfigDataLoader.Instance.GetConfigDataFishLevelInfo(m_poolId);
 		if (configDataFishLevelInfo != null)
@@ -54,28 +54,28 @@ public class MiniFishGameEntrancePoolItemUIController : UIControllerBase
 		}
 		if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			bool flag = projectUPlayerContext.GamePlayer._0024Wwd(_1);
-			int num = projectUPlayerContext.GamePlayer._0024wwd(_1);
-			int _2 = 0;
-			bool flag2 = projectUPlayerContext.GamePlayer._0024auD(_1, 0, EnumerableEmptyRefs.EmptyListInts, out _2);
+			bool flag = projectUPlayerContext.GamePlayer._0024Yxd(p1);
+			int num = projectUPlayerContext.GamePlayer._0024yxd(p1);
+			int p2 = 0;
+			bool flag2 = projectUPlayerContext.GamePlayer._0024cvD(p1, 0, EnumerableEmptyRefs.EmptyListInts, out p2);
 			bool flag3 = configDataFishLevelInfo != null && projectUPlayerContext.GetCurrServerTime() < configDataFishLevelInfo.OpenTime;
 			m_topScoreTxt.text = num.ToString();
-			string text;
+			string p3;
 			if (flag)
 			{
-				text = "Clear";
+				p3 = "Clear";
 			}
 			else
 			{
-				text = ((!flag2) ? "Lock" : "Normal");
+				p3 = ((!flag2) ? "Lock" : "Normal");
 			}
-			m_stateCtrl.SetToUIStateExtra(text);
+			m_stateCtrl.SetToUIStateExtra(p3);
 			m_lockTimeTxt.transform.parent.SetActiveSafely(flag3);
 			if (flag3)
 			{
-				m_lockTimeTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString(configDataFishLevelInfo.OpenTime - projectUPlayerContext.GetCurrServerTime(), true));
+				m_lockTimeTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString(configDataFishLevelInfo.OpenTime - projectUPlayerContext.GetCurrServerTime(), p2: true));
 			}
-			m_nameTxt.text = ConfigDataUtils._0024MGb(configDataFishLevelInfo.NameStrKey);
+			m_nameTxt.text = ConfigDataUtils._0024Shb(configDataFishLevelInfo.NameStrKey);
 			m_icon.sprite = AssetUtility.GetSprite(configDataFishLevelInfo.ICON);
 		}
 	}

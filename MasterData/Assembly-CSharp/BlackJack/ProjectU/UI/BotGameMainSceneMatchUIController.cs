@@ -34,11 +34,11 @@ public class BotGameMainSceneMatchUIController : UIControllerBase
 		}
 	}
 
-	protected void OnTaskClick(int _1)
+	protected void OnTaskClick(int p1)
 	{
 		if (EventOnMissionClick != null)
 		{
-			EventOnMissionClick(_1);
+			EventOnMissionClick(p1);
 		}
 	}
 
@@ -48,20 +48,20 @@ public class BotGameMainSceneMatchUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateView(int _1, BotGameSeasonStage _1)
+	public void UpdateView(int p1, BotGameSeasonStage p2)
 	{
-		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(_1);
+		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(p1);
 		for (int i = 0; i < m_taskCtrls.Count; i++)
 		{
 			BotGameMainSceneTaskItemUIController botGameMainSceneTaskItemUIController = m_taskCtrls.get_Item(i);
-			RepeatedField<int> repeatedField = ((_1 < BotGameSeasonStage.BattleStage) ? configDataBotGameEntryInfo.MissionIds : configDataBotGameEntryInfo.BattleMissionIds);
+			RepeatedField<int> repeatedField = ((p2 < BotGameSeasonStage.BattleStage) ? configDataBotGameEntryInfo.MissionIds : configDataBotGameEntryInfo.BattleMissionIds);
 			if (i >= repeatedField.Count)
 			{
-				botGameMainSceneTaskItemUIController.gameObject.SetActiveSafely(_1: false);
+				botGameMainSceneTaskItemUIController.gameObject.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				botGameMainSceneTaskItemUIController.UpdateView(repeatedField.get_Item(i), _1);
+				botGameMainSceneTaskItemUIController.UpdateView(repeatedField.get_Item(i), p2);
 			}
 		}
 	}

@@ -1,5 +1,57 @@
 [
   {
+    "ID": 2018001,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100201800,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_2018_Voice_Line_Interaction",
+    "WordStrKey": "ST:189891"
+  },
+  {
+    "ID": 2018002,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100201800,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Sad",
+    "Voice": "HO_2018_Voice_Line_Interaction_2",
+    "WordStrKey": "ST:189892"
+  },
+  {
+    "ID": 2018003,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100201800,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_2018_Voice_Line_Victory",
+    "WordStrKey": "ST:189893"
+  },
+  {
+    "ID": 2018004,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100201800,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_2018_Voice_Line_Victory_2",
+    "WordStrKey": "ST:189894"
+  },
+  {
     "ID": 2018005,
     "UnlockValue": [
       {
@@ -1028,61 +1080,5 @@
     "Voice": "HO_2021_Voice_Line_Victory_2",
     "NameStrKey": "ST:52088",
     "WordStrKey": "ST:212383"
-  },
-  {
-    "ID": 2021015,
-    "UnlockValue": [
-      {
-        "CondType": "ConditionType_CharacterLevel",
-        "P1": 100202100,
-        "P2": 1
-      }
-    ],
-    "Animation": "idle_Angry",
-    "Voice": "HO_2021_Voice_Line_Victory_3",
-    "NameStrKey": "ST:52088",
-    "WordStrKey": "ST:212384"
-  },
-  {
-    "ID": 2021016,
-    "UnlockValue": [
-      {
-        "CondType": "ConditionType_CharacterLevel",
-        "P1": 100202100,
-        "P2": 1
-      }
-    ],
-    "Animation": "idle_Sad",
-    "Voice": "HO_2021_Voice_Line_Failure",
-    "NameStrKey": "ST:52090",
-    "WordStrKey": "ST:212387"
-  },
-  {
-    "ID": 2021017,
-    "UnlockValue": [
-      {
-        "CondType": "ConditionType_CharacterLevel",
-        "P1": 100202100,
-        "P2": 1
-      }
-    ],
-    "Animation": "idle_Sad",
-    "Voice": "HO_2021_Voice_Line_Failure_2",
-    "NameStrKey": "ST:52090",
-    "WordStrKey": "ST:212388"
-  },
-  {
-    "ID": 2021018,
-    "UnlockValue": [
-      {
-        "CondType": "ConditionType_CharacterLevel",
-        "P1": 100202100,
-        "P2": 1
-      }
-    ],
-    "Animation": "idle_Sad",
-    "Voice": "HO_2021_Voice_Line_Failure_3",
-    "NameStrKey": "ST:52090",
-    "WordStrKey": "ST:212389"
   }
 ]

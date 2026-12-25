@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class ArenaPlayerSimpleInfo : PlayerSimpleInfo
 {
 	[CompilerGenerated]
-	private ushort _0024MY;
+	private ushort _0024dz;
 
 	[CompilerGenerated]
-	private int _0024nY;
+	private int _0024Dz;
 
 	public ushort ArenaPoints
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024MY;
+			return _0024dz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MY = value;
+			_0024dz = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class ArenaPlayerSimpleInfo : PlayerSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nY;
+			return _0024Dz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nY = value;
+			_0024Dz = value;
 		}
 	}
 }

@@ -55,24 +55,24 @@ public class MLMovePathSetting : MonoBehaviour
 		Nodes = GetComponentsInChildren<MLMovePathNode>();
 	}
 
-	public void Initial(MultiplexLinearActivityMapTask _1)
+	public void Initial(MultiplexLinearActivityMapTask p1)
 	{
 		if (mMoveCharacter != null)
 		{
-			_1.NewCharacterManager.RemoveActor(mMoveCharacter.mChrShowID);
+			p1.NewCharacterManager.RemoveActor(mMoveCharacter.mChrShowID);
 			mMoveCharacter.Destroy();
 		}
 		else
 		{
 			mMoveCharacter = new MLMoveCharacter();
 		}
-		mTask = _1;
+		mTask = p1;
 		mMoveCharacter.SetParent(MoveNode);
 		mMoveCharacter.CreateCharacterByShowID(CharacterShowID);
-		_1.NewCharacterManager.AddActor(CharacterShowID, mMoveCharacter.ChrObj);
+		p1.NewCharacterManager.AddActor(CharacterShowID, mMoveCharacter.ChrObj);
 		for (int i = 0; i < Nodes.Length; i++)
 		{
-			Nodes[i].Cfg = _1.mCfgs.get_Item(i);
+			Nodes[i].Cfg = p1.mCfgs.get_Item(i);
 		}
 		int num = -1;
 		for (int j = 0; j < Nodes.Length && Nodes[j].Cfg != null && Nodes[j].IsComplete(); j++)
@@ -93,7 +93,7 @@ public class MLMovePathSetting : MonoBehaviour
 		}
 	}
 
-	public void OnClickNode(MLMovePathNode _1)
+	public void OnClickNode(MLMovePathNode p1)
 	{
 		if (IsMoving())
 		{
@@ -102,7 +102,7 @@ public class MLMovePathSetting : MonoBehaviour
 		int num = -1;
 		for (int i = 0; i < Nodes.Length; i++)
 		{
-			if (Nodes[i] == _1)
+			if (Nodes[i] == p1)
 			{
 				num = i;
 				break;
@@ -114,9 +114,9 @@ public class MLMovePathSetting : MonoBehaviour
 		}
 	}
 
-	public void StayOnNode(int _1, bool _1 = false)
+	public void StayOnNode(int p1, bool p2 = false)
 	{
-		CurNodeIdx = Mathf.Clamp(_1, 0, Nodes.Length - 1);
+		CurNodeIdx = Mathf.Clamp(p1, 0, Nodes.Length - 1);
 		mCurStayTime = 0f;
 		string maintainAnimation = DefStayAnimation;
 		mMoveCharacter.AniPlayer.RandomAnimation.Clear();
@@ -132,8 +132,8 @@ public class MLMovePathSetting : MonoBehaviour
 			mMoveCharacter.AniPlayer.RandomAnimation.Add(mLMovePathNode.RandAnimation);
 		}
 		mMoveCharacter.AniPlayer.MaintainAnimation = maintainAnimation;
-		mMoveCharacter.AniPlayer._0024lNb();
-		if (_1)
+		mMoveCharacter.AniPlayer._0024rob();
+		if (p2)
 		{
 			mTask.mSceneActionPlayer.PlayActionList(mLMovePathNode.Cfg.UnLockBeforeAction.ToList(), () =>
 			{
@@ -142,63 +142,63 @@ public class MLMovePathSetting : MonoBehaviour
 		}
 	}
 
-	public bool MoveTo(int _1)
+	public bool MoveTo(int p1)
 	{
-		int _2 = 0;
-		if (_1 <= CurNodeIdx)
+		int p2 = 0;
+		if (p1 <= CurNodeIdx)
 		{
-			if (CurNodeIdx == _1)
+			if (CurNodeIdx == p1)
 			{
 				if (Nodes[CurNodeIdx].IsComplete())
 				{
 					ShowLevelDesUI(CurNodeIdx);
 				}
-				else if (Nodes[CurNodeIdx].IsUnlock(ref _2))
+				else if (Nodes[CurNodeIdx].IsUnlock(ref p2))
 				{
-					StayOnNode(CurNodeIdx, _1: true);
+					StayOnNode(CurNodeIdx, p2: true);
 				}
 				else
 				{
-					TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+					TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 				}
 			}
 			else
 			{
-				ShowLevelDesUI(_1);
+				ShowLevelDesUI(p1);
 			}
 			return false;
 		}
-		if (!Nodes[_1].IsUnlock(ref _2))
+		if (!Nodes[p1].IsUnlock(ref p2))
 		{
-			if (_2 == 7310)
+			if (p2 == 7310)
 			{
-				ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024VYD(mTask.mSetting.ActivityID);
+				ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024XZD(mTask.mSetting.ActivityID);
 				if (iLBOperationalActivityBase != null)
 				{
 					DateTime currServerTime = PlayerContext.GetCurrServerTime();
-					DateTime dateTime = iLBOperationalActivityBase._0024RIe();
-					if (Nodes[_1].Cfg.DaysSinceFuncOpen > 0)
+					DateTime dateTime = iLBOperationalActivityBase._0024Gke();
+					if (Nodes[p1].Cfg.DaysSinceFuncOpen > 0)
 					{
-						DateTime dateTime2 = dateTime.AddDays(Nodes[_1].Cfg.DaysSinceFuncOpen);
+						DateTime dateTime2 = dateTime.AddDays(Nodes[p1].Cfg.DaysSinceFuncOpen);
 						if (currServerTime.Date < dateTime2.Date)
 						{
 							int days = (dateTime2.Date - currServerTime.Date).Days;
 							if (days > 0)
 							{
-								TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days));
+								TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityUnLockAfterDays), days));
 								return false;
 							}
 						}
 					}
 				}
 			}
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return false;
 		}
-		DestNodeIdx = _1;
+		DestNodeIdx = p1;
 		mMoveCharacter.AniPlayer.RandomAnimation.Clear();
 		mMoveCharacter.AniPlayer.MaintainAnimation = MoveAnimation;
-		mMoveCharacter.AniPlayer._0024lNb();
+		mMoveCharacter.AniPlayer._0024rob();
 		return true;
 	}
 
@@ -211,7 +211,7 @@ public class MLMovePathSetting : MonoBehaviour
 		return false;
 	}
 
-	public void UpdateMove(float _1)
+	public void UpdateMove(float p1)
 	{
 		if (DestNodeIdx < 0 || DestNodeIdx >= Nodes.Length || DestNodeIdx == CurNodeIdx)
 		{
@@ -227,34 +227,34 @@ public class MLMovePathSetting : MonoBehaviour
 			return;
 		}
 		Vector3 vector = mLMovePathNode.transform.position - MoveTrans.position;
-		float num = _1 * MoveSpeed;
+		float num = p1 * MoveSpeed;
 		if (vector.sqrMagnitude < num * num)
 		{
 			CurNodeIdx = curNodeIdx;
 			if (CurNodeIdx == DestNodeIdx)
 			{
-				StayOnNode(CurNodeIdx, _1: true);
-				mTask.FollowMoveCharacter(_1: false);
+				StayOnNode(CurNodeIdx, p2: true);
+				mTask.FollowMoveCharacter(p1: false);
 			}
 			else
 			{
 				MoveTrans.position = Vector3.MoveTowards(MoveTrans.position, mLMovePathNode.transform.position, num);
-				mTask.FocusToMoveCharacter(_1: false);
+				mTask.FocusToMoveCharacter(p1: false);
 			}
 		}
 		else
 		{
 			MoveTrans.transform.rotation = Quaternion.LookRotation(vector.normalized);
 			MoveTrans.position = Vector3.MoveTowards(MoveTrans.position, mLMovePathNode.transform.position, num);
-			mTask.FocusToMoveCharacter(_1: false);
+			mTask.FocusToMoveCharacter(p1: false);
 		}
 	}
 
-	public void ShowLevelDesUI(int _1)
+	public void ShowLevelDesUI(int p1)
 	{
-		if (_1 >= 0 && _1 < Nodes.Length)
+		if (p1 >= 0 && p1 < Nodes.Length)
 		{
-			MLMovePathNode mLMovePathNode = Nodes[_1];
+			MLMovePathNode mLMovePathNode = Nodes[p1];
 			mTask.mUITask.m_ctrl.Show(mLMovePathNode.Cfg);
 		}
 	}

@@ -90,7 +90,7 @@ public class FengShenLoopBattleFabaoUIController : UIControllerBase
 			if (m_skillDetailUIController == null)
 			{
 				m_skillDetailUIController = BattleSkillDescItemUIController.Create(m_mainStateController.transform);
-				m_skillDetailUIController.SetActiveSafely(_1: false);
+				m_skillDetailUIController.SetActiveSafely(p2: false);
 			}
 			return m_skillDetailUIController;
 		}
@@ -103,7 +103,7 @@ public class FengShenLoopBattleFabaoUIController : UIControllerBase
 			if (m_buffDetailUIController == null)
 			{
 				m_buffDetailUIController = BuffDescItemUIController.Create(m_mainStateController.transform);
-				m_buffDetailUIController.SetActiveSafely(_1: false);
+				m_buffDetailUIController.SetActiveSafely(p2: false);
 			}
 			return m_buffDetailUIController;
 		}
@@ -120,18 +120,18 @@ public class FengShenLoopBattleFabaoUIController : UIControllerBase
 		m_effectText.OnLinkClick.AddListener(OnClickLinkText);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(List<int> _1, List<int> _1)
+	public void UpdatePanel(List<int> p1, List<int> p2)
 	{
-		UpdateEquippedSkillPanel(_1);
-		if (_1 != null && _1.Count >= 1)
+		UpdateEquippedSkillPanel(p1);
+		if (p2 != null && p2.Count >= 1)
 		{
-			m_gainedFaBaoIdList = _1;
-			m_selectedFaBaoId = _1.get_Item(0);
+			m_gainedFaBaoIdList = p2;
+			m_selectedFaBaoId = p2.get_Item(0);
 			UpdateSkillItemUI();
 			UpdateRightPanel(m_selectedFaBaoId);
 		}
@@ -142,20 +142,20 @@ public class FengShenLoopBattleFabaoUIController : UIControllerBase
 		m_skillItemPool.Deactive();
 		foreach (int gainedFaBaoId in m_gainedFaBaoIdList)
 		{
-			FengShenLoopBattleFabaoSkillItemUIController fengShenLoopBattleFabaoSkillItemUIController = m_skillItemPool.Allocate(out var );
+			FengShenLoopBattleFabaoSkillItemUIController fengShenLoopBattleFabaoSkillItemUIController = m_skillItemPool.Allocate(out var p);
 			fengShenLoopBattleFabaoSkillItemUIController.UpdateSkillItem(gainedFaBaoId, SkillItemUIStateGet(gainedFaBaoId, m_selectedFaBaoId == gainedFaBaoId));
-			if ()
+			if (p)
 			{
 				fengShenLoopBattleFabaoSkillItemUIController.EventOnSkillItemClick += OnSkillItemClick;
 			}
 		}
 	}
 
-	private void OnSkillItemClick(FengShenLoopBattleFabaoSkillItemUIController _1)
+	private void OnSkillItemClick(FengShenLoopBattleFabaoSkillItemUIController p1)
 	{
-		m_selectedFaBaoId = _1.FaBaoId;
+		m_selectedFaBaoId = p1.FaBaoId;
 		UpdateSkillItemUI();
-		UpdateRightPanel(_1.FaBaoId);
+		UpdateRightPanel(p1.FaBaoId);
 	}
 
 	private void OnChangeEquipButtonClick()
@@ -172,17 +172,17 @@ public class FengShenLoopBattleFabaoUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateEquippedSkillPanel(List<int> _1)
+	private void UpdateEquippedSkillPanel(List<int> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_equippedItem1UIStateCtrl.SetToUIStateExtra("None");
 			m_equippedItem2UIStateCtrl.SetToUIStateExtra("None");
 			return;
 		}
-		if (_1.Count >= 1)
+		if (p1.Count >= 1)
 		{
-			ConfigDataSkillInfo skillInfoByFaBaoId = FengShenGameUtil.GetSkillInfoByFaBaoId(_1.get_Item(0));
+			ConfigDataSkillInfo skillInfoByFaBaoId = FengShenGameUtil.GetSkillInfoByFaBaoId(p1.get_Item(0));
 			m_equippedIconImage1.sprite = AssetUtility.GetAsset<Sprite>(skillInfoByFaBaoId.Icon);
 			m_equippedItem1UIStateCtrl.SetToUIStateExtra("Normal");
 		}
@@ -190,9 +190,9 @@ public class FengShenLoopBattleFabaoUIController : UIControllerBase
 		{
 			m_equippedItem1UIStateCtrl.SetToUIStateExtra("None");
 		}
-		if (_1.Count >= 2)
+		if (p1.Count >= 2)
 		{
-			ConfigDataSkillInfo skillInfoByFaBaoId2 = FengShenGameUtil.GetSkillInfoByFaBaoId(_1.get_Item(1));
+			ConfigDataSkillInfo skillInfoByFaBaoId2 = FengShenGameUtil.GetSkillInfoByFaBaoId(p1.get_Item(1));
 			m_equippedIconImage2.sprite = AssetUtility.GetAsset<Sprite>(skillInfoByFaBaoId2.Icon);
 			m_equippedItem2UIStateCtrl.SetToUIStateExtra("Normal");
 		}
@@ -202,9 +202,9 @@ public class FengShenLoopBattleFabaoUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateRightPanel(int _1)
+	private void UpdateRightPanel(int p1)
 	{
-		ConfigDataSkillInfo skillInfoByFaBaoId = FengShenGameUtil.GetSkillInfoByFaBaoId(_1);
+		ConfigDataSkillInfo skillInfoByFaBaoId = FengShenGameUtil.GetSkillInfoByFaBaoId(p1);
 		SkillTypeEnum skillType = SBSectMechanismUIUtil.GetSkillType(skillInfoByFaBaoId.ID);
 		SkillUIInfo skillUIInfo = new SkillUIInfo(skillInfoByFaBaoId.ID, skillType);
 		m_rightSkillIcon.sprite = AssetUtility.GetAsset<Sprite>(skillInfoByFaBaoId.Icon);
@@ -214,41 +214,41 @@ public class FengShenLoopBattleFabaoUIController : UIControllerBase
 		m_selectRangeText.text = skillUIInfo.m_selectRangleValue;
 		m_rangeText.text = skillUIInfo.m_rangeValue;
 		m_effectText.SetContentText(skillUIInfo.m_desc);
-		bool flag = FengShenGameUtil.GetRoundInfo().SelectedFaBao.Contains(_1);
+		bool flag = FengShenGameUtil.GetRoundInfo().SelectedFaBao.Contains(p1);
 		m_buttonStateCtrl.SetToUIStateExtra(flag ? "Remove" : "Add");
 	}
 
-	private string SkillItemUIStateGet(int _1, bool _1)
+	private string SkillItemUIStateGet(int p1, bool p2)
 	{
 		FengShenRoundInfo roundInfo = FengShenGameUtil.GetRoundInfo();
 		if (roundInfo == null)
 		{
 			return "Normal";
 		}
-		if (roundInfo.SelectedFaBao.Contains(_1))
+		if (roundInfo.SelectedFaBao.Contains(p1))
 		{
-			if (!_1)
+			if (!p2)
 			{
 				return "Selected1";
 			}
 			return "SelectedAll";
 		}
-		if (!_1)
+		if (!p2)
 		{
 			return "Normal";
 		}
 		return "Selected";
 	}
 
-	private void OnClickLinkText(string _1, string _1)
+	private void OnClickLinkText(string p1, string p2)
 	{
-		if (int.TryParse(_1, out var result))
+		if (int.TryParse(p2, out var result))
 		{
-			if (_1 == "skill")
+			if (p1 == "skill")
 			{
-				SkillDetailUIController.UpdateSkillInfoWithId(result, SkillTypeEnum.PositiveSkill, _1: false);
+				SkillDetailUIController.UpdateSkillInfoWithId(result, SkillTypeEnum.PositiveSkill, p3: false);
 			}
-			else if (_1 == "buff")
+			else if (p1 == "buff")
 			{
 				BuffDetailUIController.UpdateAndShow(result);
 			}

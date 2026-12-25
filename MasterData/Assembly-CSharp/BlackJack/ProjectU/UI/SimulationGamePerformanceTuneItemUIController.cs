@@ -54,28 +54,28 @@ public sealed class SimulationGamePerformanceTuneItemUIController : ScrollItemBa
 
 	public SimulationGameTuneTitleInfo TuneInfo { get; private set; }
 
-	public void UpdateItem(SimulationGameTuneTitleInfo _1)
+	public void UpdateItem(SimulationGameTuneTitleInfo p1)
 	{
-		TuneInfo = _1;
-		if (_1 != null && _1.Conf != null)
+		TuneInfo = p1;
+		if (p1 != null && p1.Conf != null)
 		{
-			if (m_tuneIcon != null && !string.IsNullOrEmpty(_1.Conf.Icon))
+			if (m_tuneIcon != null && !string.IsNullOrEmpty(p1.Conf.Icon))
 			{
-				m_tuneIcon.sprite = AssetUtility.GetSprite(_1.Conf.Icon);
+				m_tuneIcon.sprite = AssetUtility.GetSprite(p1.Conf.Icon);
 			}
 			if (m_tuneNameText != null)
 			{
-				m_tuneNameText.text = _1.Conf.Name;
+				m_tuneNameText.text = p1.Conf.Name;
 			}
 			SimulationGameInfo simulationGameInfo = SimulationGameUtility.GetSimulationGameInfo();
 			ConfigDataSimulationGameFameInfo curFrameInfo = SimulationGameUtility.GetCurFrameInfo();
-			int num = GameStaticVar.gamePlayer._0024jee(_1, simulationGameInfo, curFrameInfo);
+			int num = GameStaticVar.gamePlayer._0024Rfe(p1, simulationGameInfo, curFrameInfo);
 			m_incomeTxt.SetTextSafely(string.Format(StringTableId.StringTableId_SimulationGamePerDay.GetString(), "+" + num));
-			m_incomeAdd.SetActive(num > _1.Conf.FamePointsBase);
-			bool flag = GameStaticVar.gamePlayer._0024iee(_1, simulationGameInfo);
+			m_incomeAdd.SetActive(num > p1.Conf.FamePointsBase);
+			bool flag = GameStaticVar.gamePlayer._0024Qfe(p1, simulationGameInfo);
 			m_performanceState.SetToUIStateExtra(flag ? "Normal" : "Gray");
 			m_bgImage.SetActiveSafely(ItemIndex % 2 != 0);
-			UpdateActorIcons(_1.JoinActorIds);
+			UpdateActorIcons(p1.JoinActorIds);
 			UpdateConditionItems();
 		}
 	}
@@ -85,7 +85,7 @@ public sealed class SimulationGamePerformanceTuneItemUIController : ScrollItemBa
 		SimulationGameInfo simulationGameInfo = SimulationGameUtility.GetSimulationGameInfo();
 		if (simulationGameInfo != null && TuneInfo != null)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024iee(TuneInfo, simulationGameInfo);
+			bool flag = GameStaticVar.gamePlayer._0024Qfe(TuneInfo, simulationGameInfo);
 			if ((null != m_fxStateCtrl) & flag)
 			{
 				m_fxStateCtrl.SetToUIStateExtra("Show");
@@ -93,13 +93,13 @@ public sealed class SimulationGamePerformanceTuneItemUIController : ScrollItemBa
 		}
 	}
 
-	private void UpdateActorIcons(HashSet<int> _1)
+	private void UpdateActorIcons(HashSet<int> p1)
 	{
 		for (int i = 0; i < m_actorCtrlList.Count; i++)
 		{
-			int num = ((_1 != null && i < _1.Count) ? _1.ElementAt(i) : 0);
+			int p2 = ((p1 != null && i < p1.Count) ? p1.ElementAt(i) : 0);
 			SimulationGamePerformanceTuneActorItemUIController simulationGamePerformanceTuneActorItemUIController = m_actorCtrlList.get_Item(i);
-			simulationGamePerformanceTuneActorItemUIController.UpdateItem(TuneInfo, num);
+			simulationGamePerformanceTuneActorItemUIController.UpdateItem(TuneInfo, p2);
 			simulationGamePerformanceTuneActorItemUIController.SetSlotIndex(i);
 		}
 	}
@@ -109,14 +109,14 @@ public sealed class SimulationGamePerformanceTuneItemUIController : ScrollItemBa
 		m_actorStateCtrl.SetToUIStateExtra((TuneInfo.Conf.SlotCount() > 0) ? "Normal" : "Empty");
 		for (int i = 0; i < m_conditionList.Count; i++)
 		{
-			SGShowCond sGShowCond = ((TuneInfo.Conf.ShowConds.Count > i) ? TuneInfo.Conf.ShowConds.get_Item(i) : null);
-			m_conditionList.get_Item(i).UpdateItem(TuneInfo, sGShowCond);
+			SGShowCond p = ((TuneInfo.Conf.ShowConds.Count > i) ? TuneInfo.Conf.ShowConds.get_Item(i) : null);
+			m_conditionList.get_Item(i).UpdateItem(TuneInfo, p);
 		}
 	}
 
-	private void OnActorSlotClick(SimulationGameTuneTitleInfo _1, int _1)
+	private void OnActorSlotClick(SimulationGameTuneTitleInfo p1, int p2)
 	{
-		EventOnActorSlotClick?.Invoke(_1, _1);
+		EventOnActorSlotClick?.Invoke(p1, p2);
 	}
 
 	protected override void OnBindFiledsCompleted()

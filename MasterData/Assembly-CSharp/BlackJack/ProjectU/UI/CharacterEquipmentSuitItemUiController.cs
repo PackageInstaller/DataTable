@@ -18,11 +18,11 @@ public sealed class CharacterEquipmentSuitItemUiController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_text;
 
-	public void Initialize(StaticActor _1, int _1)
+	public void Initialize(StaticActor p1, int p2)
 	{
-		bool flag = CharacterUtil.IsCharacterSuitInfoActive(_1, _1);
-		ConfigDataCharacterEquipSuitInfo configDataCharacterEquipSuitInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEquipSuitInfo(_1);
-		m_text.text = ConfigDataUtils._0024MGb(configDataCharacterEquipSuitInfo.DescStrKey);
+		bool flag = CharacterUtil.IsCharacterSuitInfoActive(p1, p2);
+		ConfigDataCharacterEquipSuitInfo configDataCharacterEquipSuitInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEquipSuitInfo(p2);
+		m_text.text = ConfigDataUtils._0024Shb(configDataCharacterEquipSuitInfo.DescStrKey);
 		if (flag)
 		{
 			m_stateCtrl.SetToUIStateExtra("Normal");

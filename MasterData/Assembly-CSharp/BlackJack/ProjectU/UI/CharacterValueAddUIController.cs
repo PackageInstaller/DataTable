@@ -26,22 +26,22 @@ public class CharacterValueAddUIController : UIControllerBase
 	[AutoBind("./TipsGroup/TipsWindow1/HeadImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_headImage;
 
-	public void ShowInnerPower(ConfigDataCharacterInfo _1, int _1)
+	public void ShowInnerPower(ConfigDataCharacterInfo p1, int p2)
 	{
-		m_panelState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			m_panelState.SetActiveSafely(_1: false);
+			m_panelState.SetActiveSafely(p2: false);
 		});
 		m_tipsWindow1.SetToUIStateExtra("Icon");
-		string arg = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuyEnergyTip2);
+		string arg = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_BuyEnergyTip2);
 		m_titleText.text = string.Format(format, arg);
-		m_tipsWindowNum.SetActiveSafely(_1: true);
-		m_tipsWindowNum.text = _1.ToString() ?? "";
+		m_tipsWindowNum.SetActiveSafely(p2: true);
+		m_tipsWindowNum.text = p2.ToString() ?? "";
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
-		m_panelState.SetActiveSafely(_1: false);
+		m_panelState.SetActiveSafely(p2: false);
 	}
 }

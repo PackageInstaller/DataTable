@@ -2,19 +2,19 @@ namespace BlackJack.ProjectU.Other;
 
 public static class ClassPoolExtension
 {
-	public static void Release(this IClassPoolObj _1, bool _1 = true)
+	public static void Release(this IClassPoolObj p1, bool p2 = true)
 	{
-		if (_1.creater != null)
+		if (p1.creater != null)
 		{
-			_1.creater.Release(_1, _1);
+			p1.creater.Release(p1, p2);
 		}
 	}
 
-	public static bool IsReleased(this IClassPoolObj _1)
+	public static bool IsReleased(this IClassPoolObj p1)
 	{
-		if (_1.creater != null)
+		if (p1.creater != null)
 		{
-			return _1.creater.IsReleased(_1);
+			return p1.creater.IsReleased(p1);
 		}
 		return false;
 	}

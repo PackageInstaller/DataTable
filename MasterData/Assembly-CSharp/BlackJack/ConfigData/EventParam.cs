@@ -61,12 +61,12 @@ public sealed class EventParam : IMessage<EventParam>, IMessage, IEquatable<Even
 	}
 
 	[DebuggerNonUserCode]
-	public EventParam(EventParam _1)
+	public EventParam(EventParam p1)
 		: this()
 	{
-		ParamDesc_ = _1.ParamDesc_;
-		ParamWeight_ = _1.ParamWeight_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ParamDesc_ = p1.ParamDesc_;
+		ParamWeight_ = p1.ParamWeight_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class EventParam : IMessage<EventParam>, IMessage, IEquatable<Even
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as EventParam);
+		return Equals(p1 as EventParam);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(EventParam _1)
+	public bool Equals(EventParam p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ParamDesc != _1.ParamDesc)
+		if (ParamDesc != p1.ParamDesc)
 		{
 			return false;
 		}
-		if (ParamWeight != _1.ParamWeight)
+		if (ParamWeight != p1.ParamWeight)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class EventParam : IMessage<EventParam>, IMessage, IEquatable<Even
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ParamDesc.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(ParamDesc);
+			p1.WriteRawTag(10);
+			p1.WriteString(ParamDesc);
 		}
 		if (ParamWeight != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ParamWeight);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ParamWeight);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class EventParam : IMessage<EventParam>, IMessage, IEquatable<Even
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(EventParam _1)
+	public void MergeFrom(EventParam p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ParamDesc.Length != 0)
+			if (p1.ParamDesc.Length != 0)
 			{
-				ParamDesc = _1.ParamDesc;
+				ParamDesc = p1.ParamDesc;
 			}
-			if (_1.ParamWeight != 0)
+			if (p1.ParamWeight != 0)
 			{
-				ParamWeight = _1.ParamWeight;
+				ParamWeight = p1.ParamWeight;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				ParamDesc = string.Intern(_1.ReadString());
+				ParamDesc = string.Intern(p1.ReadString());
 				break;
 			case 16u:
-				ParamWeight = _1.ReadInt32();
+				ParamWeight = p1.ReadInt32();
 				break;
 			}
 		}

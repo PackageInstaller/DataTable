@@ -7,14 +7,14 @@ namespace BlackJack.ProjectU.UI;
 
 public static class AtlasUtils
 {
-	public static bool IsAtlasItemOpen(int _1)
+	public static bool IsAtlasItemOpen(int p1)
 	{
-		return ControllerUtility.PlayerContext.GamePlayer._0024Xtd().FirstOrDefault((int num) => num == _1) != 0;
+		return ControllerUtility.PlayerContext.GamePlayer._0024Zud().FirstOrDefault((int num) => num == p1) != 0;
 	}
 
-	public static void SetAtlasEnchantmentRareBg(Image _1, Rarity _1)
+	public static void SetAtlasEnchantmentRareBg(Image p1, Rarity p2)
 	{
-		_1.sprite = AssetUtility.GetSprite(_1 switch
+		p1.sprite = AssetUtility.GetSprite(p2 switch
 		{
 			Rarity.Rarity_R => "Assets/GameProject/RuntimeAssets/UI/UIImage/LinYanPu_ABS/Linyanpu_R.png@Linyanpu_R", 
 			Rarity.Rarity_SR => "Assets/GameProject/RuntimeAssets/UI/UIImage/LinYanPu_ABS/Linyanpu_SR.png@Linyanpu_SR", 
@@ -23,9 +23,9 @@ public static class AtlasUtils
 		});
 	}
 
-	public static void SetAtlas3cSkillFrame(Image _1, ActorSign _1)
+	public static void SetAtlas3cSkillFrame(Image p1, ActorSign p2)
 	{
-		_1.sprite = AssetUtility.GetSprite(_1 switch
+		p1.sprite = AssetUtility.GetSprite(p2 switch
 		{
 			ActorSign.ActorSign_Fire => "Assets/GameProject/RuntimeAssets/UI/UIImage/LinYanPu_ABS/Linyanpu_30.png@Linyanpu_30", 
 			ActorSign.ActorSign_Ice => "Assets/GameProject/RuntimeAssets/UI/UIImage/LinYanPu_ABS/Linyanpu_28.png@Linyanpu_28", 

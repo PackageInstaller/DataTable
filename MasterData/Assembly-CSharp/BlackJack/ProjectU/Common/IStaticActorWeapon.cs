@@ -6,37 +6,37 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorWeapon
 {
-	bool _0024AMd(int _1, out int _1);
+	bool _0024CNd(int p1, out int p2);
 
-	bool _0024bMd(int _1, ref int _1, out int _1);
+	bool _0024dNd(int p1, ref int p2, out int p3);
 
-	bool _0024BMd(WeaponOutSideEnhanceInfo _1);
+	bool _0024DNd(WeaponOutSideEnhanceInfo p1);
 
-	WeaponOutSideEnhanceInfo _0024cMd();
+	WeaponOutSideEnhanceInfo _0024eNd();
 
-	bool _0024CMd(out int _1);
+	bool _0024ENd(out int p1);
 
-	void _0024dMd();
+	void _0024fNd();
 
-	bool _0024DMd(SoulItemInfo _1, int _1, out int _1);
+	bool _0024FNd(SoulItemInfo p1, int p2, out int p3);
 
-	bool _0024eMd(SoulItemInfo _1, int _1, out int _1);
+	bool _0024gNd(SoulItemInfo p1, int p2, out int p3);
 
-	bool _0024EMd(SoulItemInfo _1, int _1, out int _1);
+	bool _0024GNd(SoulItemInfo p1, int p2, out int p3);
 
-	bool _0024fMd(long _1, out int _1);
+	bool _0024hNd(long p1, out int p2);
 
-	bool _0024FMd(long _1, out int _1);
+	bool _0024HNd(long p1, out int p2);
 
-	KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] _0024gMd();
+	KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] _0024iNd();
 
-	long _0024GMd(int _1);
+	long _0024INd(int p1);
 
-	WeaponSlotStatus _0024hMd(int _1);
+	WeaponSlotStatus _0024jNd(int p1);
 
-	WeaponInfo _0024HMd();
+	WeaponInfo _0024JNd();
 
-	int _0024iMd(long _1);
+	int _0024kNd(long p1);
 
-	List<ItemInfo> _0024IMd(int _1);
+	List<ItemInfo> _0024KNd(int p1);
 }

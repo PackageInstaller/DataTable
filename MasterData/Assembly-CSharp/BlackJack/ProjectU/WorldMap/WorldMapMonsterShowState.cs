@@ -25,7 +25,7 @@ public class WorldMapMonsterShowState : WorldMapHappenStateBase
 			{
 				OnMonsterShowEnd();
 			}
-			m_mapTask.EnableUIInput(_1: false);
+			m_mapTask.EnableUIInput(p1: false);
 		}
 		base.OnEnter();
 	}
@@ -58,7 +58,7 @@ public class WorldMapMonsterShowState : WorldMapHappenStateBase
 
 	public override void OnExit()
 	{
-		m_mapTask.EnableUIInput(_1: true);
+		m_mapTask.EnableUIInput(p1: true);
 		base.OnExit();
 	}
 

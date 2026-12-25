@@ -55,13 +55,13 @@ public sealed class ProCharacterStarCrystalInfo : IMessage<ProCharacterStarCryst
 	}
 
 	[DebuggerNonUserCode]
-	public ProCharacterStarCrystalInfo(ProCharacterStarCrystalInfo _1)
+	public ProCharacterStarCrystalInfo(ProCharacterStarCrystalInfo p1)
 		: this()
 	{
-		StarCrystalSlot_ = _1.StarCrystalSlot_.Clone();
-		StarCrystalSlotRandomResult_ = _1.StarCrystalSlotRandomResult_.Clone();
-		StarCrystalSparkleStep_ = _1.StarCrystalSparkleStep_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		StarCrystalSlot_ = p1.StarCrystalSlot_.Clone();
+		StarCrystalSlotRandomResult_ = p1.StarCrystalSlotRandomResult_.Clone();
+		StarCrystalSparkleStep_ = p1.StarCrystalSparkleStep_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -71,35 +71,35 @@ public sealed class ProCharacterStarCrystalInfo : IMessage<ProCharacterStarCryst
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCharacterStarCrystalInfo);
+		return Equals(p1 as ProCharacterStarCrystalInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCharacterStarCrystalInfo _1)
+	public bool Equals(ProCharacterStarCrystalInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!StarCrystalSlot_.Equals(_1.StarCrystalSlot_))
+		if (!StarCrystalSlot_.Equals(p1.StarCrystalSlot_))
 		{
 			return false;
 		}
-		if (!StarCrystalSlotRandomResult_.Equals(_1.StarCrystalSlotRandomResult_))
+		if (!StarCrystalSlotRandomResult_.Equals(p1.StarCrystalSlotRandomResult_))
 		{
 			return false;
 		}
-		if (!StarCrystalSparkleStep_.Equals(_1.StarCrystalSparkleStep_))
+		if (!StarCrystalSparkleStep_.Equals(p1.StarCrystalSparkleStep_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,14 +123,14 @@ public sealed class ProCharacterStarCrystalInfo : IMessage<ProCharacterStarCryst
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		StarCrystalSlot_.WriteTo(_1, _repeated_StarCrystalSlot_codec);
-		StarCrystalSlotRandomResult_.WriteTo(_1, _repeated_StarCrystalSlotRandomResult_codec);
-		StarCrystalSparkleStep_.WriteTo(_1, _repeated_StarCrystalSparkleStep_codec);
+		StarCrystalSlot_.WriteTo(p1, _repeated_StarCrystalSlot_codec);
+		StarCrystalSlotRandomResult_.WriteTo(p1, _repeated_StarCrystalSlotRandomResult_codec);
+		StarCrystalSparkleStep_.WriteTo(p1, _repeated_StarCrystalSparkleStep_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -149,36 +149,36 @@ public sealed class ProCharacterStarCrystalInfo : IMessage<ProCharacterStarCryst
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCharacterStarCrystalInfo _1)
+	public void MergeFrom(ProCharacterStarCrystalInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			StarCrystalSlot_.Add(_1.StarCrystalSlot_);
-			StarCrystalSlotRandomResult_.Add(_1.StarCrystalSlotRandomResult_);
-			StarCrystalSparkleStep_.Add(_1.StarCrystalSparkleStep_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			StarCrystalSlot_.Add(p1.StarCrystalSlot_);
+			StarCrystalSlotRandomResult_.Add(p1.StarCrystalSlotRandomResult_);
+			StarCrystalSparkleStep_.Add(p1.StarCrystalSparkleStep_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				StarCrystalSlot_.AddEntriesFrom(_1, _repeated_StarCrystalSlot_codec);
+				StarCrystalSlot_.AddEntriesFrom(p1, _repeated_StarCrystalSlot_codec);
 				break;
 			case 18u:
-				StarCrystalSlotRandomResult_.AddEntriesFrom(_1, _repeated_StarCrystalSlotRandomResult_codec);
+				StarCrystalSlotRandomResult_.AddEntriesFrom(p1, _repeated_StarCrystalSlotRandomResult_codec);
 				break;
 			case 26u:
-				StarCrystalSparkleStep_.AddEntriesFrom(_1, _repeated_StarCrystalSparkleStep_codec);
+				StarCrystalSparkleStep_.AddEntriesFrom(p1, _repeated_StarCrystalSparkleStep_codec);
 				break;
 			}
 		}

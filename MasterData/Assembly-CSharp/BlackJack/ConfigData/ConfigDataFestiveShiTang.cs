@@ -74,7 +74,7 @@ public sealed class ConfigDataFestiveShiTang : IMessage<ConfigDataFestiveShiTang
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string PageContentStrKey
@@ -89,7 +89,7 @@ public sealed class ConfigDataFestiveShiTang : IMessage<ConfigDataFestiveShiTang
 		}
 	}
 
-	public string PageContent => ConfigDataUtils._0024MGb(PageContentStrKey);
+	public string PageContent => ConfigDataUtils._0024Shb(PageContentStrKey);
 
 	[DebuggerNonUserCode]
 	public string PageBottomStrKey
@@ -104,7 +104,7 @@ public sealed class ConfigDataFestiveShiTang : IMessage<ConfigDataFestiveShiTang
 		}
 	}
 
-	public string PageBottom => ConfigDataUtils._0024MGb(PageBottomStrKey);
+	public string PageBottom => ConfigDataUtils._0024Shb(PageBottomStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFestiveShiTang()
@@ -112,15 +112,15 @@ public sealed class ConfigDataFestiveShiTang : IMessage<ConfigDataFestiveShiTang
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFestiveShiTang(ConfigDataFestiveShiTang _1)
+	public ConfigDataFestiveShiTang(ConfigDataFestiveShiTang p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActorList_ = _1.ActorList_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		PageContentStrKey_ = _1.PageContentStrKey_;
-		PageBottomStrKey_ = _1.PageBottomStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActorList_ = p1.ActorList_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		PageContentStrKey_ = p1.PageContentStrKey_;
+		PageBottomStrKey_ = p1.PageBottomStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataFestiveShiTang : IMessage<ConfigDataFestiveShiTang
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFestiveShiTang);
+		return Equals(p1 as ConfigDataFestiveShiTang);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFestiveShiTang _1)
+	public bool Equals(ConfigDataFestiveShiTang p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ActorList_.Equals(_1.ActorList_))
+		if (!ActorList_.Equals(p1.ActorList_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (PageContentStrKey != _1.PageContentStrKey)
+		if (PageContentStrKey != p1.PageContentStrKey)
 		{
 			return false;
 		}
-		if (PageBottomStrKey != _1.PageBottomStrKey)
+		if (PageBottomStrKey != p1.PageBottomStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -204,32 +204,32 @@ public sealed class ConfigDataFestiveShiTang : IMessage<ConfigDataFestiveShiTang
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ActorList_.WriteTo(_1, _repeated_ActorList_codec);
+		ActorList_.WriteTo(p1, _repeated_ActorList_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(NameStrKey);
 		}
 		if (PageContentStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(PageContentStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(PageContentStrKey);
 		}
 		if (PageBottomStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(PageBottomStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(PageBottomStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -262,20 +262,20 @@ public sealed class ConfigDataFestiveShiTang : IMessage<ConfigDataFestiveShiTang
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFestiveShiTang _1)
+	public void MergeFrom(ConfigDataFestiveShiTang p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ActorList_ == CommonFields.DefaultShenMoActorInfos)
 		{
 			ActorList_ = CommonFields.TempShenMoActorInfos;
-			ActorList_.Add(_1.ActorList_);
+			ActorList_.Add(p1.ActorList_);
 			if (ActorList_.Count != 0)
 			{
 				CommonFields.TempShenMoActorInfos = new RepeatedField<ShenMoActorInfo>();
@@ -287,42 +287,42 @@ public sealed class ConfigDataFestiveShiTang : IMessage<ConfigDataFestiveShiTang
 		}
 		else
 		{
-			ActorList_.Add(_1.ActorList_);
+			ActorList_.Add(p1.ActorList_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.PageContentStrKey.Length != 0)
+		if (p1.PageContentStrKey.Length != 0)
 		{
-			PageContentStrKey = _1.PageContentStrKey;
+			PageContentStrKey = p1.PageContentStrKey;
 		}
-		if (_1.PageBottomStrKey.Length != 0)
+		if (p1.PageBottomStrKey.Length != 0)
 		{
-			PageBottomStrKey = _1.PageBottomStrKey;
+			PageBottomStrKey = p1.PageBottomStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (ActorList_ == CommonFields.DefaultShenMoActorInfos)
 				{
 					ActorList_ = CommonFields.TempShenMoActorInfos;
-					ActorList_.AddEntriesFrom(_1, _repeated_ActorList_codec);
+					ActorList_.AddEntriesFrom(p1, _repeated_ActorList_codec);
 					if (ActorList_.Count != 0)
 					{
 						CommonFields.TempShenMoActorInfos = new RepeatedField<ShenMoActorInfo>();
@@ -334,17 +334,17 @@ public sealed class ConfigDataFestiveShiTang : IMessage<ConfigDataFestiveShiTang
 				}
 				else
 				{
-					ActorList_.AddEntriesFrom(_1, _repeated_ActorList_codec);
+					ActorList_.AddEntriesFrom(p1, _repeated_ActorList_codec);
 				}
 				break;
 			case 34u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				PageContentStrKey = string.Intern(_1.ReadString());
+				PageContentStrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				PageBottomStrKey = string.Intern(_1.ReadString());
+				PageBottomStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

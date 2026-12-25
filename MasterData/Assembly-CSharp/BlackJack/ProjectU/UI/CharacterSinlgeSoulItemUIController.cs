@@ -29,37 +29,37 @@ public sealed class CharacterSinlgeSoulItemUIController : UIControllerBase
 	[AutoBind("./Empty", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_empty;
 
-	public void ShowInfo(WeaponInstanceInfo _1, int _1, CharSimpleInfo _1)
+	public void ShowInfo(WeaponInstanceInfo p1, int p2, CharSimpleInfo p3)
 	{
 		if (m_soulItemCtrl == null)
 		{
 			m_soulItemCtrl = CommonItemIconUIController.CreateItemIcon(m_itemDummy.transform, null);
 		}
-		m_soulItemCtrl.SetActiveSafely(_1: false);
-		ConfigDataCharacterWeaponInfo configDataCharacterWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterWeaponInfo(_1.WeaponId);
-		if (configDataCharacterWeaponInfo.OpenSlotEnhanceLevels.Count <= _1)
+		m_soulItemCtrl.SetActiveSafely(p2: false);
+		ConfigDataCharacterWeaponInfo configDataCharacterWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterWeaponInfo(p1.WeaponId);
+		if (configDataCharacterWeaponInfo.OpenSlotEnhanceLevels.Count <= p2)
 		{
 			Debug.LogError("武器槽位超过了总的槽位数");
 			return;
 		}
-		int num = configDataCharacterWeaponInfo.OpenSlotEnhanceLevels.get_Item(_1);
+		int num = configDataCharacterWeaponInfo.OpenSlotEnhanceLevels.get_Item(p2);
 		m_valueText.text = num.ToString();
-		int enhanceLevel = _1.EnhanceLevel;
-		SoulItemInfo soulItemInfo = _1.SoulItemInfos[_1];
+		int enhanceLevel = p1.EnhanceLevel;
+		SoulItemInfo soulItemInfo = p1.SoulItemInfos[p2];
 		if (soulItemInfo != null)
 		{
-			m_stateCtrl.SetActiveSafely(_1: true);
+			m_stateCtrl.SetActiveSafely(p2: true);
 			m_stateCtrl.SetToUIStateExtra("Skill");
-			m_soulItemCtrl.SetItemInfo(soulItemInfo, false);
+			m_soulItemCtrl.SetItemInfo(soulItemInfo, p2: false);
 			m_soulItemCtrl.SetInsertHero(0);
-			m_soulItemCtrl.SetLock(_1: false);
-			m_soulItemCtrl.UpdateSoulLabel(soulItemInfo, _1: false);
+			m_soulItemCtrl.SetLock(p1: false);
+			m_soulItemCtrl.UpdateSoulLabel(soulItemInfo, p2: false);
 			m_soulItemCtrl.Init();
-			m_soulItemCtrl.RegisterItemClickEvent(delegate
+			m_soulItemCtrl.RegisterItemClickEvent((UIControllerBase uIControllerBase) =>
 			{
 				if (OnEventShowOpenSlot != null)
 				{
-					OnEventShowOpenSlot(_1, _1);
+					OnEventShowOpenSlot(p1, p2);
 				}
 			});
 		}

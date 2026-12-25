@@ -37,11 +37,11 @@ public class FaBaoChooseHeroUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FaBaoChooseHeroUITask StartTask(UIIntent _1, int _1, Action _1 = null)
+	public static FaBaoChooseHeroUITask StartTask(UIIntent p1, int p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FaBaoChooseHeroUITask).Name);
-		uIIntentReturnable.SetParam("FaBaoId", _1);
-		FaBaoChooseHeroUITask faBaoChooseHeroUITask = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as FaBaoChooseHeroUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FaBaoChooseHeroUITask).Name);
+		uIIntentReturnable.SetParam("FaBaoId", p2);
+		FaBaoChooseHeroUITask faBaoChooseHeroUITask = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) as FaBaoChooseHeroUITask;
 		if (faBaoChooseHeroUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(FaBaoChooseHeroUITask).Name);
@@ -49,34 +49,34 @@ public class FaBaoChooseHeroUITask : UITask
 		return faBaoChooseHeroUITask;
 	}
 
-	public FaBaoChooseHeroUITask(string _1)
-		: base(_1)
+	public FaBaoChooseHeroUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_fabaoId = uIIntentCustom.GetStructParam<int>("FaBaoId");
 		}
@@ -155,11 +155,11 @@ public class FaBaoChooseHeroUITask : UITask
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.m_rootCanvasGroup.alpha = 0f;
-			m_mainCtrl.RefreshView(_1: true);
+			m_mainCtrl.RefreshView(p1: true);
 			ExecAfterTicks(() =>
 			{
 				m_mainCtrl.m_heroListView.enabled = false;
-				PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true), _1: true, delegate
+				PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 				{
 					m_mainCtrl.m_heroListView.enabled = true;
 					m_mainCtrl.m_rootCanvasGroup.alpha = 1f;
@@ -168,20 +168,20 @@ public class FaBaoChooseHeroUITask : UITask
 		}
 		else
 		{
-			m_mainCtrl.RefreshView(_1: false);
+			m_mainCtrl.RefreshView(p1: false);
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 	}
 

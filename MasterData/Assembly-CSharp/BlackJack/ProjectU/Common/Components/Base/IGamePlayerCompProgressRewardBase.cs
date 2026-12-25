@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompProgressRewardBase : IGamePlayerComp, IGamePlayerProgressRewardBase
 {
-	void _0024Wke(ProgressRewardType _1, Func<int, int> _1);
+	void _0024LLe(ProgressRewardType p1, Func<int, int> p2);
 
-	void _0024xke(ProgressRewardType _1);
+	void _0024mLe(ProgressRewardType p1);
 }

@@ -5,16 +5,16 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class OldRegionDataContainer : OldRegionDataContainerBase, IOldRegionDataContainer, IOldRegionDataContainerBase
 {
-	private OldRegionDataSection _0024Bgb;
+	private OldRegionDataSection _0024zgb;
 
-	public override void _0024RED(OldRegionDataSectionBase _1)
+	public override void _0024TFD(OldRegionDataSectionBase p1)
 	{
-		base._0024RED(_1);
-		_0024Bgb = _1 as OldRegionDataSection;
+		base._0024TFD(p1);
+		_0024zgb = p1 as OldRegionDataSection;
 	}
 
-	public IEnumerable<int> _0024rED()
+	public IEnumerable<int> _0024tFD()
 	{
-		return _0024Bgb._0024fVc();
+		return _0024zgb._0024aWc();
 	}
 }

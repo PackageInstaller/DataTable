@@ -37,11 +37,11 @@ public sealed class RecycleCharacterFragmentsReq : IMessage<RecycleCharacterFrag
 	}
 
 	[DebuggerNonUserCode]
-	public RecycleCharacterFragmentsReq(RecycleCharacterFragmentsReq _1)
+	public RecycleCharacterFragmentsReq(RecycleCharacterFragmentsReq p1)
 		: this()
 	{
-		Fragments_ = _1.Fragments_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Fragments_ = p1.Fragments_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class RecycleCharacterFragmentsReq : IMessage<RecycleCharacterFrag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as RecycleCharacterFragmentsReq);
+		return Equals(p1 as RecycleCharacterFragmentsReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(RecycleCharacterFragmentsReq _1)
+	public bool Equals(RecycleCharacterFragmentsReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!Fragments_.Equals(_1.Fragments_))
+		if (!Fragments_.Equals(p1.Fragments_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class RecycleCharacterFragmentsReq : IMessage<RecycleCharacterFrag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		Fragments_.WriteTo(_1, _repeated_Fragments_codec);
+		Fragments_.WriteTo(p1, _repeated_Fragments_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class RecycleCharacterFragmentsReq : IMessage<RecycleCharacterFrag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(RecycleCharacterFragmentsReq _1)
+	public void MergeFrom(RecycleCharacterFragmentsReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Fragments_.Add(_1.Fragments_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Fragments_.Add(p1.Fragments_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8 && num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				Fragments_.AddEntriesFrom(_1, _repeated_Fragments_codec);
+				Fragments_.AddEntriesFrom(p1, _repeated_Fragments_codec);
 			}
 		}
 	}

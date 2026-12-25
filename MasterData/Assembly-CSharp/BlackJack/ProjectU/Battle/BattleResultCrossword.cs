@@ -12,7 +12,7 @@ public class BattleResultCrossword : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(0);
 	}
 
 	protected override bool IsLevelCompleted()
@@ -33,9 +33,9 @@ public class BattleResultCrossword : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		CrosswordBattleNetTask crosswordBattleNetTask = _1 as CrosswordBattleNetTask;
+		CrosswordBattleNetTask crosswordBattleNetTask = p1 as CrosswordBattleNetTask;
 		HandleRestartBattleNetTask(crosswordBattleNetTask.IsNetworkError, crosswordBattleNetTask.Result);
 	}
 

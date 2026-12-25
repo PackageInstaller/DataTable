@@ -52,25 +52,25 @@ public class HotSpringGameWishTipUI : UIControllerBase
 		StopAllCoroutines();
 	}
 
-	public void Init(int _1, GameInstance _1)
+	public void Init(int p1, GameInstance p2)
 	{
-		m_charId = _1;
-		m_gameInstance = _1;
-		HotSpringActor hotSpringActor = m_gameInstance._0024nWc(_1);
+		m_charId = p1;
+		m_gameInstance = p2;
+		HotSpringActor hotSpringActor = m_gameInstance._0024iXc(p1);
 		if (hotSpringActor == null || !hotSpringActor.m_currentWishData.HasValue)
 		{
-			Debug.LogError($"HotSpringGameWishTipUI Init error charId:{_1}");
+			Debug.LogError($"HotSpringGameWishTipUI Init error charId:{p1}");
 			return;
 		}
 		SetWishIcon(hotSpringActor.m_currentWishData.Value.m_wishType, hotSpringActor.m_currentWishData.Value.m_teaType);
 		if (hotSpringActor.m_state == HotSpringActor.State.HasWishCombo)
 		{
-			SwitchUIState(State.RequireWithProgressbar, _1: false);
+			SwitchUIState(State.RequireWithProgressbar, p2: false);
 			SetWishComboLeftProgress((float)hotSpringActor.m_canComboLeftTimeProgress);
 		}
 		else
 		{
-			SwitchUIState(State.Require, _1: false);
+			SwitchUIState(State.Require, p2: false);
 		}
 	}
 
@@ -92,73 +92,73 @@ public class HotSpringGameWishTipUI : UIControllerBase
 		}
 	}
 
-	public void SwitchUIState(State _1, bool _1)
+	public void SwitchUIState(State p1, bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case State.NormalGet:
-			m_mainUIState.SetToUIStateExtra("NormalGet", _1);
+			m_mainUIState.SetToUIStateExtra("NormalGet", p2);
 			break;
 		case State.Perfect:
-			m_mainUIState.SetToUIStateExtra("Perfect", _1);
+			m_mainUIState.SetToUIStateExtra("Perfect", p2);
 			break;
 		case State.NotSatisfied:
-			m_mainUIState.SetToUIStateExtra("NotSatisfied", _1);
+			m_mainUIState.SetToUIStateExtra("NotSatisfied", p2);
 			break;
 		case State.Require:
-			m_mainUIState.SetToUIStateExtra("Require", _1);
+			m_mainUIState.SetToUIStateExtra("Require", p2);
 			break;
 		case State.RequireWithProgressbar:
-			m_mainUIState.SetToUIStateExtra("RequireWithProgressbar", _1);
+			m_mainUIState.SetToUIStateExtra("RequireWithProgressbar", p2);
 			break;
 		}
 	}
 
-	public void SetScoreValue(int _1)
+	public void SetScoreValue(int p1)
 	{
-		m_scoreNumText1.text = $"+{_1.ToString()}";
-		m_scoreNumText2.text = $"+{_1.ToString()}";
+		m_scoreNumText1.text = $"+{p1.ToString()}";
+		m_scoreNumText2.text = $"+{p1.ToString()}";
 	}
 
-	public void SetWishIcon(HotSpringGameWishType _1, TeaCup.TeaType? _1)
+	public void SetWishIcon(HotSpringGameWishType p1, TeaCup.TeaType? p2)
 	{
-		string text = null;
-		switch (_1)
+		string p3 = null;
+		switch (p1)
 		{
 		case HotSpringGameWishType.HotSpringGameWishType_Tea:
-			switch (_1)
+			switch (p2)
 			{
 			case TeaCup.TeaType.Lemon:
-				text = ConfigableConstId.ConfigableConstId_HotSpringLemonTealWishTipIconPath.GetString();
+				p3 = ConfigableConstId.ConfigableConstId_HotSpringLemonTealWishTipIconPath.GetString();
 				break;
 			case TeaCup.TeaType.Green:
-				text = ConfigableConstId.ConfigableConstId_HotSpringGreenTeaWishTipIconPath.GetString();
+				p3 = ConfigableConstId.ConfigableConstId_HotSpringGreenTeaWishTipIconPath.GetString();
 				break;
 			case TeaCup.TeaType.Flower:
-				text = ConfigableConstId.ConfigableConstId_HotSpringFlowerTeaWishTipIconPath.GetString();
+				p3 = ConfigableConstId.ConfigableConstId_HotSpringFlowerTeaWishTipIconPath.GetString();
 				break;
 			case TeaCup.TeaType.Oolong:
-				text = ConfigableConstId.ConfigableConstId_HotSpringOolongTeaWishTipIconPath.GetString();
+				p3 = ConfigableConstId.ConfigableConstId_HotSpringOolongTeaWishTipIconPath.GetString();
 				break;
 			}
 			break;
 		case HotSpringGameWishType.HotSpringGameWishType_Towel:
-			text = ConfigableConstId.ConfigableConstId_HotSpringTowelWishTipIconPath.GetString();
+			p3 = ConfigableConstId.ConfigableConstId_HotSpringTowelWishTipIconPath.GetString();
 			break;
 		case HotSpringGameWishType.HotSpringGameWishType_ZaoDou:
-			text = ConfigableConstId.ConfigableConstId_HotSpringZaoDouWishTipIconPath.GetString();
+			p3 = ConfigableConstId.ConfigableConstId_HotSpringZaoDouWishTipIconPath.GetString();
 			break;
 		case HotSpringGameWishType.HotSpringGameWishType_Flower:
-			text = ConfigableConstId.ConfigableConstId_HotSpringFlowerWishTipIconPath.GetString();
+			p3 = ConfigableConstId.ConfigableConstId_HotSpringFlowerWishTipIconPath.GetString();
 			break;
 		}
-		m_wishImage1.sprite = AssetUtility.GetSprite(text);
-		m_wishImage2.sprite = AssetUtility.GetSprite(text);
+		m_wishImage1.sprite = AssetUtility.GetSprite(p3);
+		m_wishImage2.sprite = AssetUtility.GetSprite(p3);
 	}
 
-	public void SetWishComboLeftProgress(float _1)
+	public void SetWishComboLeftProgress(float p1)
 	{
-		m_wishComboProgressImage.fillAmount = _1;
+		m_wishComboProgressImage.fillAmount = p1;
 	}
 
 	public void HandleAngry()
@@ -167,34 +167,34 @@ public class HotSpringGameWishTipUI : UIControllerBase
 		StartCoroutine(HandleAngryCoroutine());
 	}
 
-	public void HandleWishComplete(bool _1, int _1, GameObjectPool<HotSpringGameWishTipUI> _1)
+	public void HandleWishComplete(bool p1, int p2, GameObjectPool<HotSpringGameWishTipUI> p3)
 	{
 		StopAllCoroutines();
-		StartCoroutine(HandleWishCompleteCoroutine(_1, _1, _1));
+		StartCoroutine(HandleWishCompleteCoroutine(p1, p2, p3));
 	}
 
 	private IEnumerator HandleAngryCoroutine()
 	{
-		SwitchUIState(State.NotSatisfied, _1: false);
+		SwitchUIState(State.NotSatisfied, p2: false);
 		yield return new WaitForSeconds(2f);
 		Init(m_charId, m_gameInstance);
 	}
 
-	private IEnumerator HandleWishCompleteCoroutine(bool _1, int _1, GameObjectPool<HotSpringGameWishTipUI> _1)
+	private IEnumerator HandleWishCompleteCoroutine(bool p1, int p2, GameObjectPool<HotSpringGameWishTipUI> p3)
 	{
 		m_isWaitForRelease = true;
-		if (_1)
+		if (p1)
 		{
-			SetScoreValue(_1);
-			SwitchUIState(State.Perfect, _1: false);
+			SetScoreValue(p2);
+			SwitchUIState(State.Perfect, p2: false);
 		}
 		else
 		{
-			SetScoreValue(_1);
-			SwitchUIState(State.NormalGet, _1: false);
+			SetScoreValue(p2);
+			SwitchUIState(State.NormalGet, p2: false);
 		}
 		yield return new WaitForSeconds(2f);
 		Release();
-		_1.DeactiveGoByComp(this);
+		p3.DeactiveGoByComp(this);
 	}
 }

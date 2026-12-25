@@ -835,6 +835,25 @@
     "DescStrKey": "ST:31481"
   },
   {
+    "ID": 158,
+    "NeedCharLevel": 35,
+    "UnitType": "InnerPowerUnitType_BattleAssist",
+    "BattleAssistId": 105,
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBase",
+        "Value": 18
+      },
+      {
+        "Id": "PropertiesId_SpiritBase",
+        "Value": 5
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroWuNeiImage_ABS/Wunei-WAtttack.png@Wunei-WAtttack",
+    "NameStrKey": "ST:31481",
+    "DescStrKey": "ST:31481"
+  },
+  {
     "ID": 160,
     "NeedCharLevel": 40,
     "DependencyUnitId": 150,
@@ -987,6 +1006,25 @@
     "DescStrKey": "ST:31490"
   },
   {
+    "ID": 168,
+    "NeedCharLevel": 40,
+    "DependencyUnitId": 158,
+    "CostPointCount": 1,
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 70
+      },
+      {
+        "Id": "PropertiesId_CriticalRateBase_S",
+        "Value": 78
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroWuNeiImage_ABS/Wunei-Life.png@Wunei-Life",
+    "NameStrKey": "ST:31490",
+    "DescStrKey": "ST:31490"
+  },
+  {
     "ID": 170,
     "NeedCharLevel": 40,
     "DependencyUnitId": 150,
@@ -1123,6 +1161,25 @@
     "ID": 177,
     "NeedCharLevel": 40,
     "DependencyUnitId": 157,
+    "CostPointCount": 1,
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBase",
+        "Value": 13
+      },
+      {
+        "Id": "PropertiesId_MagicDefendBase",
+        "Value": 8
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroWuNeiImage_ABS/Wunei-PhysicsPrevention.png@Wunei-PhysicsPrevention",
+    "NameStrKey": "ST:31979",
+    "DescStrKey": "ST:31979"
+  },
+  {
+    "ID": 178,
+    "NeedCharLevel": 40,
+    "DependencyUnitId": 158,
     "CostPointCount": 1,
     "Properties": [
       {
@@ -12279,6 +12336,25 @@
     "DescStrKey": "ST:249922"
   },
   {
+    "ID": 1353,
+    "NeedCharLevel": 35,
+    "UnitType": "InnerPowerUnitType_BattleAssist",
+    "BattleAssistId": 104,
+    "Properties": [
+      {
+        "Id": "PropertiesId_AttackBase",
+        "Value": 20
+      },
+      {
+        "Id": "PropertiesId_SpiritBase",
+        "Value": 5
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroWuNeiImage_ABS/Wunei-WAtttack.png@Wunei-WAtttack",
+    "NameStrKey": "ST:249922",
+    "DescStrKey": "ST:249922"
+  },
+  {
     "ID": 1360,
     "NeedCharLevel": 40,
     "DependencyUnitId": 1350,
@@ -12336,6 +12412,25 @@
     "DescStrKey": "ST:249932"
   },
   {
+    "ID": 1363,
+    "NeedCharLevel": 40,
+    "DependencyUnitId": 1353,
+    "CostPointCount": 1,
+    "Properties": [
+      {
+        "Id": "PropertiesId_HpBaseMax",
+        "Value": 57
+      },
+      {
+        "Id": "PropertiesId_CriticalRateBase_S",
+        "Value": 91
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroWuNeiImage_ABS/Wunei-Life.png@Wunei-Life",
+    "NameStrKey": "ST:249932",
+    "DescStrKey": "ST:249932"
+  },
+  {
     "ID": 1370,
     "NeedCharLevel": 40,
     "DependencyUnitId": 1350,
@@ -12377,6 +12472,25 @@
     "ID": 1372,
     "NeedCharLevel": 40,
     "DependencyUnitId": 1352,
+    "CostPointCount": 1,
+    "Properties": [
+      {
+        "Id": "PropertiesId_PhysicDefendBase",
+        "Value": 13
+      },
+      {
+        "Id": "PropertiesId_MagicDefendBase",
+        "Value": 10
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroWuNeiImage_ABS/Wunei-PhysicsPrevention.png@Wunei-PhysicsPrevention",
+    "NameStrKey": "ST:249940",
+    "DescStrKey": "ST:249940"
+  },
+  {
+    "ID": 1373,
+    "NeedCharLevel": 40,
+    "DependencyUnitId": 1353,
     "CostPointCount": 1,
     "Properties": [
       {

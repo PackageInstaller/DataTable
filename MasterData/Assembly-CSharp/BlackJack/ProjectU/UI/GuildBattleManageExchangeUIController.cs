@@ -27,15 +27,15 @@ public class GuildBattleManageExchangeUIController : MonoBehaviour
 
 	private event Action EventOnChangeEnd;
 
-	public void ExchangeItem(RectTransform _1, RectTransform _1, float _1, Action _1 = null)
+	public void ExchangeItem(RectTransform p1, RectTransform p2, float p3, Action p4 = null)
 	{
-		EventOnChangeEnd = _1;
-		m_obj1 = _1;
-		m_obj2 = _1;
-		m_startPosition1 = _1.anchoredPosition;
-		m_startPosition2 = _1.anchoredPosition;
+		EventOnChangeEnd = p4;
+		m_obj1 = p1;
+		m_obj2 = p2;
+		m_startPosition1 = p1.anchoredPosition;
+		m_startPosition2 = p2.anchoredPosition;
 		m_targetPosition2 = m_startPosition1;
-		m_targetPosition1 = m_targetPosition2 - new Vector2(0f, _1.rect.height + _1);
+		m_targetPosition1 = m_targetPosition2 - new Vector2(0f, p2.rect.height + p3);
 		m_timeProcess = 0f;
 		m_isChanging = true;
 	}
@@ -57,16 +57,16 @@ public class GuildBattleManageExchangeUIController : MonoBehaviour
 		m_timeProcess += Time.deltaTime;
 		float time = Mathf.Clamp01(m_timeProcess / TotalTime);
 		float t = FunctionCurve.Evaluate(time);
-		float num = Mathf.Lerp(m_startPosition1.y, m_targetPosition1.y, t);
-		float num2 = Mathf.Lerp(m_startPosition2.y, m_targetPosition2.y, t);
-		SetObjPositionY(m_obj2, num2);
-		SetObjPositionY(m_obj1, num);
+		float p = Mathf.Lerp(m_startPosition1.y, m_targetPosition1.y, t);
+		float p2 = Mathf.Lerp(m_startPosition2.y, m_targetPosition2.y, t);
+		SetObjPositionY(m_obj2, p2);
+		SetObjPositionY(m_obj1, p);
 	}
 
-	private void SetObjPositionY(RectTransform _1, float _1)
+	private void SetObjPositionY(RectTransform p1, float p2)
 	{
-		Vector2 anchoredPosition = _1.anchoredPosition;
-		anchoredPosition.y = _1;
-		_1.anchoredPosition = anchoredPosition;
+		Vector2 anchoredPosition = p1.anchoredPosition;
+		anchoredPosition.y = p2;
+		p1.anchoredPosition = anchoredPosition;
 	}
 }

@@ -16,11 +16,11 @@ public class BotGameBringWealthRankItemUIController : BotGameBetRankItemUIContro
 	[AutoBind("./Record", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_battleRankStateCtrl;
 
-	public void UpdateItem(int _1, RankingListPlayerInfo _1, int _1)
+	public void UpdateItem(int p1, RankingListPlayerInfo p2, int p3)
 	{
-		UpdateBaseInfo(_1, _1);
-		m_scrollText.SetTextSafely(_1.Score);
-		m_battleRankStateCtrl.SetToUIStateExtra((_1 > 0) ? "Normal" : "None");
-		m_battleRankText.SetTextSafely($"榜{_1}");
+		UpdateBaseInfo(p1, p2);
+		m_scrollText.SetTextSafely(p2.Score);
+		m_battleRankStateCtrl.SetToUIStateExtra((p3 > 0) ? "Normal" : "None");
+		m_battleRankText.SetTextSafely($"榜{p3}");
 	}
 }

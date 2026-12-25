@@ -163,18 +163,18 @@ public sealed class ConfigDataActorBufActiveCondInfo : IMessage<ConfigDataActorB
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataActorBufActiveCondInfo(ConfigDataActorBufActiveCondInfo _1)
+	public ConfigDataActorBufActiveCondInfo(ConfigDataActorBufActiveCondInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActiveCondType_ = _1.ActiveCondType_;
-		CondParam1_ = _1.CondParam1_;
-		CondParam2_ = _1.CondParam2_;
-		CondParam3_ = _1.CondParam3_;
-		CondParam4_ = _1.CondParam4_;
-		CondParam5_ = _1.CondParam5_;
-		ConditionInverse_ = _1.ConditionInverse_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActiveCondType_ = p1.ActiveCondType_;
+		CondParam1_ = p1.CondParam1_;
+		CondParam2_ = p1.CondParam2_;
+		CondParam3_ = p1.CondParam3_;
+		CondParam4_ = p1.CondParam4_;
+		CondParam5_ = p1.CondParam5_;
+		ConditionInverse_ = p1.ConditionInverse_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ConfigDataActorBufActiveCondInfo : IMessage<ConfigDataActorB
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataActorBufActiveCondInfo);
+		return Equals(p1 as ConfigDataActorBufActiveCondInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataActorBufActiveCondInfo _1)
+	public bool Equals(ConfigDataActorBufActiveCondInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActiveCondType != _1.ActiveCondType)
+		if (ActiveCondType != p1.ActiveCondType)
 		{
 			return false;
 		}
-		if (CondParam1 != _1.CondParam1)
+		if (CondParam1 != p1.CondParam1)
 		{
 			return false;
 		}
-		if (CondParam2 != _1.CondParam2)
+		if (CondParam2 != p1.CondParam2)
 		{
 			return false;
 		}
-		if (CondParam3 != _1.CondParam3)
+		if (CondParam3 != p1.CondParam3)
 		{
 			return false;
 		}
-		if (CondParam4 != _1.CondParam4)
+		if (CondParam4 != p1.CondParam4)
 		{
 			return false;
 		}
-		if (CondParam5 != _1.CondParam5)
+		if (CondParam5 != p1.CondParam5)
 		{
 			return false;
 		}
-		if (ConditionInverse != _1.ConditionInverse)
+		if (ConditionInverse != p1.ConditionInverse)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ConfigDataActorBufActiveCondInfo : IMessage<ConfigDataActorB
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActiveCondType != ActorBufActiveCondType.ActorBufActiveCondType_TriggerStageTypeStage)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ActiveCondType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ActiveCondType);
 		}
 		if (CondParam1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CondParam1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CondParam1);
 		}
 		if (CondParam2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CondParam2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CondParam2);
 		}
 		if (CondParam3 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(CondParam3);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(CondParam3);
 		}
 		if (CondParam4 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CondParam4);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CondParam4);
 		}
 		if (CondParam5 != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CondParam5);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CondParam5);
 		}
 		if (ConditionInverse)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(ConditionInverse);
+			p1.WriteRawTag(72);
+			p1.WriteBool(ConditionInverse);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,80 +377,80 @@ public sealed class ConfigDataActorBufActiveCondInfo : IMessage<ConfigDataActorB
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataActorBufActiveCondInfo _1)
+	public void MergeFrom(ConfigDataActorBufActiveCondInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ActiveCondType != ActorBufActiveCondType.ActorBufActiveCondType_TriggerStageTypeStage)
+			if (p1.ActiveCondType != ActorBufActiveCondType.ActorBufActiveCondType_TriggerStageTypeStage)
 			{
-				ActiveCondType = _1.ActiveCondType;
+				ActiveCondType = p1.ActiveCondType;
 			}
-			if (_1.CondParam1 != 0)
+			if (p1.CondParam1 != 0)
 			{
-				CondParam1 = _1.CondParam1;
+				CondParam1 = p1.CondParam1;
 			}
-			if (_1.CondParam2 != 0)
+			if (p1.CondParam2 != 0)
 			{
-				CondParam2 = _1.CondParam2;
+				CondParam2 = p1.CondParam2;
 			}
-			if (_1.CondParam3 != 0)
+			if (p1.CondParam3 != 0)
 			{
-				CondParam3 = _1.CondParam3;
+				CondParam3 = p1.CondParam3;
 			}
-			if (_1.CondParam4 != 0)
+			if (p1.CondParam4 != 0)
 			{
-				CondParam4 = _1.CondParam4;
+				CondParam4 = p1.CondParam4;
 			}
-			if (_1.CondParam5 != 0)
+			if (p1.CondParam5 != 0)
 			{
-				CondParam5 = _1.CondParam5;
+				CondParam5 = p1.CondParam5;
 			}
-			if (_1.ConditionInverse)
+			if (p1.ConditionInverse)
 			{
-				ConditionInverse = _1.ConditionInverse;
+				ConditionInverse = p1.ConditionInverse;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActiveCondType_ = (ActorBufActiveCondType)_1.ReadEnum();
+				ActiveCondType_ = (ActorBufActiveCondType)p1.ReadEnum();
 				break;
 			case 32u:
-				CondParam1 = _1.ReadInt32();
+				CondParam1 = p1.ReadInt32();
 				break;
 			case 40u:
-				CondParam2 = _1.ReadInt32();
+				CondParam2 = p1.ReadInt32();
 				break;
 			case 48u:
-				CondParam3 = _1.ReadInt32();
+				CondParam3 = p1.ReadInt32();
 				break;
 			case 56u:
-				CondParam4 = _1.ReadInt32();
+				CondParam4 = p1.ReadInt32();
 				break;
 			case 64u:
-				CondParam5 = _1.ReadInt32();
+				CondParam5 = p1.ReadInt32();
 				break;
 			case 72u:
-				ConditionInverse = _1.ReadBool();
+				ConditionInverse = p1.ReadBool();
 				break;
 			}
 		}

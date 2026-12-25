@@ -35,11 +35,11 @@ public class TravelPathMoveable : MonoBehaviour
 
 	public bool IsForward => m_data.IsForward;
 
-	public void Play(TravelPathMoveableData _1, Action _1 = null, Action _1 = null)
+	public void Play(TravelPathMoveableData p1, Action p2 = null, Action p3 = null)
 	{
-		m_data = _1;
-		m_onPlayBegin = _1;
-		m_onPlayEnd = _1;
+		m_data = p1;
+		m_onPlayBegin = p2;
+		m_onPlayEnd = p3;
 		Stop();
 		m_coroutine = Go();
 		StartCoroutine(m_coroutine);
@@ -211,7 +211,7 @@ public class TravelPathMoveable : MonoBehaviour
 		}
 	}
 
-	public TravelPathDirection GetPathDirection(bool _1 = true)
+	public TravelPathDirection GetPathDirection(bool p1 = true)
 	{
 		if (m_data == null || Path == null || Path.DrawingPoints == null || Path.DrawingPoints.Count <= 1)
 		{
@@ -221,7 +221,7 @@ public class TravelPathMoveable : MonoBehaviour
 		Vector2 vector2 = Path.DrawingPoints.get_Item(Path.DrawingPoints.Count - 1);
 		if (Mathf.Abs(vector.x - vector2.x) >= Mathf.Abs(vector.y - vector2.y))
 		{
-			if (_1)
+			if (p1)
 			{
 				if (!(vector.x <= vector2.x))
 				{
@@ -235,7 +235,7 @@ public class TravelPathMoveable : MonoBehaviour
 			}
 			return TravelPathDirection.RightToLeft;
 		}
-		if (_1)
+		if (p1)
 		{
 			if (!(vector.y <= vector2.y))
 			{

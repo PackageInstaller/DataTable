@@ -49,18 +49,18 @@ public class FaBaoMainLockCtrl : UIControllerBase
 
 	public event Action<ItemType, int, int> EventWeaponShowMat;
 
-	public void ShowView(ConfigDataFaBaoInfo _1, bool _1)
+	public void ShowView(ConfigDataFaBaoInfo p1, bool p2)
 	{
-		m_conf = _1;
-		if (_1.UnlockNeedItems == null || _1.UnlockNeedItems.Count == 0)
+		m_conf = p1;
+		if (p1.UnlockNeedItems == null || p1.UnlockNeedItems.Count == 0)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		ShowInternal();
-		m_redCmp._0024Gpb(0, _1.ID.ToString());
-		m_redCmp._0024Fpb();
+		m_redCmp._0024oPb(0, p1.ID.ToString());
+		m_redCmp._0024nPb();
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -72,7 +72,7 @@ public class FaBaoMainLockCtrl : UIControllerBase
 		m_objLst.Add(m_itemDummy2);
 		m_objLst.Add(m_itemDummy3);
 		m_objLst.Add(m_itemDummy4);
-		m_itemLittle.SetActiveSafely(_1: false);
+		m_itemLittle.SetActiveSafely(p2: false);
 	}
 
 	private void ShowInternal()
@@ -80,26 +80,26 @@ public class FaBaoMainLockCtrl : UIControllerBase
 		m_itemsCtrls.Deactive();
 		foreach (GameObject item in m_objLst)
 		{
-			item.SetActiveSafely(_1: false);
+			item.SetActiveSafely(p2: false);
 		}
 		for (int i = 0; i < m_objLst.Count && i < m_conf.UnlockNeedItems.Count; i++)
 		{
-			bool  = false;
-			FaBaoMainItemLockCtrl faBaoMainItemLockCtrl = m_itemsCtrls.Allocate(out , m_objLst.get_Item(i));
-			if ()
+			bool p = false;
+			FaBaoMainItemLockCtrl faBaoMainItemLockCtrl = m_itemsCtrls.Allocate(out p, m_objLst.get_Item(i));
+			if (p)
 			{
 				faBaoMainItemLockCtrl.EventOnUnClick += OnEventOnUnClick;
 			}
 			faBaoMainItemLockCtrl.ShowView(m_conf.UnlockNeedItems.get_Item(i));
-			m_objLst.get_Item(i).SetActiveSafely(_1: true);
+			m_objLst.get_Item(i).SetActiveSafely(p2: true);
 		}
 	}
 
-	private void OnEventOnUnClick(ItemInfo _1)
+	private void OnEventOnUnClick(ItemInfo p1)
 	{
 		if (EventWeaponShowMat != null)
 		{
-			EventWeaponShowMat(_1.ItemType, _1.ItemId, _1.Count);
+			EventWeaponShowMat(p1.ItemType, p1.ItemId, p1.Count);
 		}
 	}
 

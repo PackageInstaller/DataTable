@@ -7,73 +7,73 @@ public class ActorBufExtraActive2Other : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	public ActorBufExtraActive2Other(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufExtraActive2Other(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024oO(), _0024OO(), _0024pO());
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		if (_0024nO() && base._0024jkC())
+		if (_0024nO() && base._0024GlC())
 		{
-			return _0024JkC().Count > 0;
+			return _0024hlC().Count > 0;
 		}
 		return false;
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override List<Grid2D> _0024kkC()
+	protected override List<Grid2D> _0024HlC()
 	{
-		return m_bufEffectTargetsCollector._0024ZkC();
+		return m_bufEffectTargetsCollector._0024xlC();
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		List<BattleActorBase> list = new List<BattleActorBase>();
-		foreach (BattleActorBase item in _0024JkC())
+		foreach (BattleActorBase item in _0024hlC())
 		{
 			BattleActorChar battleActorChar = item as BattleActorChar;
 			if (_0024NO(battleActorChar))
 			{
-				if (item._0024bGC(FightLogicFlag.FightLogicFlag_BanBeExtraActive))
+				if (item._0024xhC(FightLogicFlag.FightLogicFlag_BanBeExtraActive))
 				{
-					_0024El()._0024Jab(item, ProcessImmuneType.ExtraActive);
+					_0024El()._0024oAb(item, ProcessImmuneType.ExtraActive);
 					continue;
 				}
 				list.Add(item);
 				battleActorChar._0024qI(_0024PO(), m_owner);
 			}
 		}
-		m_owner._0024Cab();
-		int num = 0;
+		m_owner._0024hAb();
+		int p = 0;
 		foreach (BattleActorBase item2 in list)
 		{
-			m_owner._0024zZA(m_owner, item2 as BattleActorChar, num, 0);
+			m_owner._0024DAb(m_owner, item2 as BattleActorChar, p, 0);
 		}
-		m_owner._0024Cab();
+		m_owner._0024hAb();
 	}
 
 	private bool _0024nO()
 	{
-		foreach (BattleActorBase item in _0024JkC())
+		foreach (BattleActorBase item in _0024hlC())
 		{
-			BattleActorChar battleActorChar = item as BattleActorChar;
-			if (_0024NO(battleActorChar))
+			BattleActorChar p = item as BattleActorChar;
+			if (_0024NO(p))
 			{
 				return true;
 			}
@@ -81,19 +81,19 @@ public class ActorBufExtraActive2Other : ActorBufTriggerable
 		return false;
 	}
 
-	private bool _0024NO(BattleActorChar _1)
+	private bool _0024NO(BattleActorChar p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1._0024LjC())
+		if (p1._0024HkC())
 		{
 			return true;
 		}
-		if (_0024El()._0024Udd().ActionInitiator == _1)
+		if (_0024El()._0024Wed().ActionInitiator == p1)
 		{
-			return !_1._0024HFC();
+			return !p1._0024dGC();
 		}
 		return false;
 	}

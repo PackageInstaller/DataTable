@@ -16,13 +16,13 @@ public class ProjectUGameEntryLoc
 
 	private const string FallbackLoc = "CN";
 
-	public string this[ProjectUGameEntryLoc_EText _1]
+	public string this[ProjectUGameEntryLoc_EText p1]
 	{
 		get
 		{
-			if (m_gameLangTextDict.ContainsKey((int)_1))
+			if (m_gameLangTextDict.ContainsKey((int)p1))
 			{
-				return m_gameLangTextDict.get_Item((int)_1);
+				return m_gameLangTextDict.get_Item((int)p1);
 			}
 			Debug.LogError("index 找不到对应的loc key");
 			return string.Empty;
@@ -33,10 +33,10 @@ public class ProjectUGameEntryLoc
 
 	private string GameEntryLangTextResPath => GetGameEntryLangTextResPath(m_curLoc);
 
-	public ProjectUGameEntryLoc(string _1)
+	public ProjectUGameEntryLoc(string p1)
 	{
-		m_curLoc = _1;
-		Debug.Log($"ProjectUGameEntryLoc:{_1}");
+		m_curLoc = p1;
+		Debug.Log($"ProjectUGameEntryLoc:{p1}");
 	}
 
 	public void ReadGameEntryLang()
@@ -66,8 +66,8 @@ public class ProjectUGameEntryLoc
 		}
 	}
 
-	private static string GetGameEntryLangTextResPath(string _1)
+	private static string GetGameEntryLangTextResPath(string p1)
 	{
-		return string.Format("{0}/{1}/{2}_{3}", "UI", "GameEntryLocalization", "GameEntryLang", _1);
+		return string.Format("{0}/{1}/{2}_{3}", "UI", "GameEntryLocalization", "GameEntryLang", p1);
 	}
 }

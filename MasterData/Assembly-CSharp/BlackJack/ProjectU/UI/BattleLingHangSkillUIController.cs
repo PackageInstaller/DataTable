@@ -26,10 +26,10 @@ public class BattleLingHangSkillUIController : UIControllerBase
 
 	public const string m_resPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleLingHangSkillUIPrefab.prefab";
 
-	public static BattleLingHangSkillUIController Create(Transform _1, bool _1)
+	public static BattleLingHangSkillUIController Create(Transform p1, bool p2)
 	{
-		BattleLingHangSkillUIController battleLingHangSkillUIController = GameObjectUtility.AddControllerToGameObject<BattleLingHangSkillUIController>(GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleLingHangSkillUIPrefab.prefab"), _1));
-		battleLingHangSkillUIController.SetExpanded(_1);
+		BattleLingHangSkillUIController battleLingHangSkillUIController = GameObjectUtility.AddControllerToGameObject<BattleLingHangSkillUIController>(GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleLingHangSkillUIPrefab.prefab"), p1));
+		battleLingHangSkillUIController.SetExpanded(p2);
 		return battleLingHangSkillUIController;
 	}
 
@@ -45,17 +45,17 @@ public class BattleLingHangSkillUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		gameObject.SetActiveSafely(_1: false);
-		if (!BattleHelper._0024uUb() || _1 <= 0 || !GameStaticVar.gamePlayer._0024cxd(_1))
+		gameObject.SetActiveSafely(p2: false);
+		if (!BattleHelper._0024BVb() || p1 <= 0 || !GameStaticVar.gamePlayer._0024eyd(p1))
 		{
 			return;
 		}
 		ConfigDataGDTribulationLeaderInfo configDataGDTribulationLeaderInfo = null;
 		foreach (ConfigDataGDTribulationLeaderInfo value in ConfigDataLoader.Instance.GetAllConfigDataGDTribulationLeaderInfo().Values)
 		{
-			if (value.CharId == _1)
+			if (value.CharId == p1)
 			{
 				configDataGDTribulationLeaderInfo = value;
 				break;
@@ -67,7 +67,7 @@ public class BattleLingHangSkillUIController : UIControllerBase
 		}
 		foreach (int skillId in configDataGDTribulationLeaderInfo.SkillIds)
 		{
-			if (GameStaticVar.gamePlayer._0024FUD(skillId))
+			if (GameStaticVar.gamePlayer._0024HVD(skillId))
 			{
 				ConfigDataGDTribulationLeaderSkillInfo configDataGDTribulationLeaderSkillInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLeaderSkillInfo(skillId);
 				ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(configDataGDTribulationLeaderSkillInfo.BufId);
@@ -75,23 +75,23 @@ public class BattleLingHangSkillUIController : UIControllerBase
 				m_descText.SetTextSafely(configDataGDTribulationLeaderSkillInfo.SkillDesc);
 				if (string.IsNullOrEmpty(configDataActorBufInfo.Icon))
 				{
-					m_iconImage.transform.parent.SetActiveSafely(_1: false);
+					m_iconImage.transform.parent.SetActiveSafely(p2: false);
 				}
 				else
 				{
 					m_iconImage.sprite = AssetUtility.GetSprite(configDataActorBufInfo.Icon);
-					m_iconImage.transform.parent.SetActiveSafely(_1: true);
+					m_iconImage.transform.parent.SetActiveSafely(p2: true);
 				}
 				SetExpanded(m_isExpanded);
-				gameObject.SetActiveSafely(_1: true);
+				gameObject.SetActiveSafely(p2: true);
 				break;
 			}
 		}
 	}
 
-	public void SetExpanded(bool _1)
+	public void SetExpanded(bool p1)
 	{
-		m_isExpanded = _1;
+		m_isExpanded = p1;
 		m_descText.SetActiveSafely(m_isExpanded);
 	}
 

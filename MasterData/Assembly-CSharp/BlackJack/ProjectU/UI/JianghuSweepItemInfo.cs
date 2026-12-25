@@ -29,7 +29,7 @@ public class JianghuSweepItemInfo
 			{
 				return 0;
 			}
-			return GameStaticVar.gamePlayer._0024mOD()?.GetSweepNormalLevelNeedEnergy(m_storyList.get_Item(0)) ?? 0;
+			return GameStaticVar.gamePlayer._0024oPD()?.GetSweepNormalLevelNeedEnergy(m_storyList.get_Item(0)) ?? 0;
 		}
 	}
 
@@ -49,35 +49,35 @@ public class JianghuSweepItemInfo
 	{
 	}
 
-	public JianghuSweepItemInfo(int _1, ItemInfo _1)
+	public JianghuSweepItemInfo(int p1, ItemInfo p2)
 	{
-		ItemId = _1.ItemId;
-		if (!m_storyList.Contains(_1))
+		ItemId = p2.ItemId;
+		if (!m_storyList.Contains(p1))
 		{
-			m_storyList.Add(_1);
+			m_storyList.Add(p1);
 		}
-		m_itemInfoDic.set_Item(_1, _1);
+		m_itemInfoDic.set_Item(p1, p2);
 	}
 
-	public void AddSweepInfo(int _1, ItemInfo _1)
+	public void AddSweepInfo(int p1, ItemInfo p2)
 	{
-		if (ItemId == _1.ItemId)
+		if (ItemId == p2.ItemId)
 		{
-			if (!m_storyList.Contains(_1))
+			if (!m_storyList.Contains(p1))
 			{
-				m_storyList.Add(_1);
+				m_storyList.Add(p1);
 			}
-			m_itemInfoDic.set_Item(_1, _1);
+			m_itemInfoDic.set_Item(p1, p2);
 		}
 	}
 
-	public void AddUnlockLevel(int _1, int _1)
+	public void AddUnlockLevel(int p1, int p2)
 	{
-		if (!m_unlockLevelIdDic.ContainsKey(_1))
+		if (!m_unlockLevelIdDic.ContainsKey(p1))
 		{
-			m_unlockLevelIdDic.set_Item(_1, new List<int>());
+			m_unlockLevelIdDic.set_Item(p1, new List<int>());
 		}
-		m_unlockLevelIdDic.get_Item(_1).Add(_1);
+		m_unlockLevelIdDic.get_Item(p1).Add(p2);
 	}
 
 	public virtual int GetCurStoryLevelItemCount()
@@ -124,20 +124,20 @@ public class JianghuSweepItemInfo
 		return -1;
 	}
 
-	public int GetNextUnlockLevel(int _1)
+	public int GetNextUnlockLevel(int p1)
 	{
-		if (!m_storyList.Contains(_1) || !m_itemInfoDic.ContainsKey(_1))
+		if (!m_storyList.Contains(p1) || !m_itemInfoDic.ContainsKey(p1))
 		{
 			return -1;
 		}
-		m_unlockLevelIdDic.get_Item(_1).Sort();
-		int num = JianghuPracticeUtil.GetCurStoryLevelId(_1, CliqueChallengeMode.CliqueChallengeMode_Normal);
-		if (num == 0 && ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(_1).CanPassFirstLevel)
+		m_unlockLevelIdDic.get_Item(p1).Sort();
+		int num = JianghuPracticeUtil.GetCurStoryLevelId(p1, CliqueChallengeMode.CliqueChallengeMode_Normal);
+		if (num == 0 && ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(p1).CanPassFirstLevel)
 		{
-			List<int> levelListByStoryId = JianghuPracticeUtil.GetLevelListByStoryId(_1, CliqueChallengeMode.CliqueChallengeMode_Normal);
+			List<int> levelListByStoryId = JianghuPracticeUtil.GetLevelListByStoryId(p1, CliqueChallengeMode.CliqueChallengeMode_Normal);
 			num = ((levelListByStoryId != null && levelListByStoryId.Count > 0) ? levelListByStoryId.get_Item(0) : 0);
 		}
-		foreach (int item in m_unlockLevelIdDic.get_Item(_1))
+		foreach (int item in m_unlockLevelIdDic.get_Item(p1))
 		{
 			if (item > num)
 			{
@@ -147,25 +147,25 @@ public class JianghuSweepItemInfo
 		return -1;
 	}
 
-	public bool ContainStoryId(int _1)
+	public bool ContainStoryId(int p1)
 	{
-		return m_storyList.Contains(_1);
+		return m_storyList.Contains(p1);
 	}
 
-	public int GetItemCount(int _1)
+	public int GetItemCount(int p1)
 	{
-		if (m_storyList.Contains(_1) && m_itemInfoDic.ContainsKey(_1))
+		if (m_storyList.Contains(p1) && m_itemInfoDic.ContainsKey(p1))
 		{
-			return m_itemInfoDic.get_Item(_1).Count;
+			return m_itemInfoDic.get_Item(p1).Count;
 		}
 		return -1;
 	}
 
-	public void RepalceItemInfo(int _1, ItemInfo _1)
+	public void RepalceItemInfo(int p1, ItemInfo p2)
 	{
-		if (m_storyList.Contains(_1) && m_itemInfoDic.ContainsKey(_1))
+		if (m_storyList.Contains(p1) && m_itemInfoDic.ContainsKey(p1))
 		{
-			m_itemInfoDic.set_Item(_1, _1);
+			m_itemInfoDic.set_Item(p1, p2);
 		}
 	}
 }

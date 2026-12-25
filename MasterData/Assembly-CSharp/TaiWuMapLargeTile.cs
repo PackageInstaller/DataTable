@@ -113,13 +113,13 @@ public sealed class TaiWuMapLargeTile : MonoBehaviour
 
 	public RectTransform RectTransform => transform as RectTransform;
 
-	public void Configure(int _1, int _1, int _1, int _1, int _1, bool _1)
+	public void Configure(int p1, int p2, int p3, int p4, int p5, bool p6)
 	{
-		anchorRow = Mathf.Max(0, _1);
-		anchorColumn = Mathf.Max(0, _1);
-		footprintRows = Mathf.Max(1, _1);
-		footprintColumns = Mathf.Max(1, _1);
-		siblingOffset = _1;
-		reserveCoveredCells = _1;
+		anchorRow = Mathf.Max(0, p1);
+		anchorColumn = Mathf.Max(0, p2);
+		footprintRows = Mathf.Max(1, p3);
+		footprintColumns = Mathf.Max(1, p4);
+		siblingOffset = p5;
+		reserveCoveredCells = p6;
 	}
 }

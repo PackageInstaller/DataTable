@@ -30,33 +30,33 @@ public class ArenaFormationUIController : FormationUIControllerBase
 	[AutoBind("./Components/ArenaBattleBufRoot/Item/BufDescText", AutoBindAttribute.InitState.NotInit, false)]
 	protected Text m_bufDescText;
 
-	public override void EnableOrDisableButton(bool _1)
+	public override void EnableOrDisableButton(bool p1)
 	{
-		base.EnableOrDisableButton(_1);
-		m_saveButton.interactable = _1;
-		m_backButton.interactable = _1;
-		m_battleTypeButton.interactable = _1;
+		base.EnableOrDisableButton(p1);
+		m_saveButton.interactable = p1;
+		m_backButton.interactable = p1;
+		m_battleTypeButton.interactable = p1;
 	}
 
-	public void UpdateBattleAssistInfo(int _1)
+	public void UpdateBattleAssistInfo(int p1)
 	{
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p1);
 		if (configDataBattleAssistInfo != null)
 		{
-			m_battleBufRoot.SetActiveSafely(_1: true);
-			m_mapNameText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey);
-			m_bufDescText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
+			m_battleBufRoot.SetActiveSafely(p2: true);
+			m_mapNameText.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.SceneNameStrKey);
+			m_bufDescText.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.AssistDescStrKey);
 		}
 		else
 		{
-			m_battleBufRoot.SetActiveSafely(_1: false);
+			m_battleBufRoot.SetActiveSafely(p2: false);
 		}
 	}
 
-	protected override bool CheckCharacterValid(FormationStaticActor _1)
+	protected override bool CheckCharacterValid(FormationStaticActor p1)
 	{
-		int characterId = _1.CharacterId;
-		if (m_formationedActors.Exists((FormationStaticActor formationStaticActor) => formationStaticActor.IsSameActor(_1)))
+		int characterId = p1.CharacterId;
+		if (m_formationedActors.Exists((FormationStaticActor formationStaticActor) => formationStaticActor.IsSameActor(p1)))
 		{
 			return false;
 		}
@@ -65,15 +65,15 @@ public class ArenaFormationUIController : FormationUIControllerBase
 		{
 			return false;
 		}
-		if (!PropertyCheck(configDataCharacterInfo.ActorSign) || !CheckCareer(configDataCharacterInfo.Career) || !CheckRarity(_1.m_staticActor._0024EFC(), _1.CharacterId))
+		if (!PropertyCheck(configDataCharacterInfo.ActorSign) || !CheckCareer(configDataCharacterInfo.Career) || !CheckRarity(p1.m_staticActor._0024aGC(), p1.CharacterId))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override void UpdateFormationWinCondition(string _1)
+	public override void UpdateFormationWinCondition(string p1)
 	{
-		m_conditionText.text = _1;
+		m_conditionText.text = p1;
 	}
 }

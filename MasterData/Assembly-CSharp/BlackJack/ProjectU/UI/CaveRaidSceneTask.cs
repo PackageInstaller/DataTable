@@ -130,8 +130,8 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		TaskManager.Instance.StopTaskWithTaskName(typeof(CloudGalleryLevelSceneTask).Name);
 	}
 
-	public CaveRaidSceneTask(string _1)
-		: base(_1)
+	public CaveRaidSceneTask(string p1)
+		: base(p1)
 	{
 	}
 
@@ -147,7 +147,7 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		base.OnStop();
 	}
 
-	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		UnitySceneLayer unitySceneLayer = m_layerArray[0] as UnitySceneLayer;
 		if (unitySceneLayer == null)
@@ -194,7 +194,7 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		m_doorSceneObjList.Add(item);
 		m_newCharacterManager = new NewCharacterManager();
 		m_newCharacterManager.Init(null, m_charCamera);
-		base.OnLoadStaticResCompleted(_1);
+		base.OnLoadStaticResCompleted(p1);
 		m_isLoadComplete = true;
 	}
 
@@ -210,22 +210,22 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 			m_actorCtrlList.Add(orAddComponent);
 		}
 		List<int> list = new List<int> { 100100000, 100100700, 100100200 };
-		IStaticActor[] array = GameStaticVar.gamePlayer._0024QmD().ToArray();
+		IStaticActor[] array = GameStaticVar.gamePlayer._0024SnD().ToArray();
 		int num = Mathf.Min(m_actorCtrlList.Count, array.Length);
 		while (list.Count < num)
 		{
 			int num2 = UnityEngine.Random.Range(0, array.Length);
-			int num3 = array[num2]._0024MIC();
-			if (!list.Contains(num3) && GameStaticVar.gamePlayer._0024qmD(num3) != null)
+			int num3 = array[num2]._0024IJC();
+			if (!list.Contains(num3) && GameStaticVar.gamePlayer._0024snD(num3) != null)
 			{
 				list.Add(num3);
 			}
 		}
 		for (int j = 0; j < list.Count; j++)
 		{
-			int num4 = list.get_Item(j);
-			m_actorCtrlList.get_Item(j).Init(num4, m_newCharacterManager);
-			m_actorCtrlList.get_Item(j).SetActiveSafely(_1: true);
+			int p = list.get_Item(j);
+			m_actorCtrlList.get_Item(j).Init(p, m_newCharacterManager);
+			m_actorCtrlList.get_Item(j).SetActiveSafely(p2: true);
 		}
 		for (int k = list.Count; k < m_actorCtrlList.Count; k++)
 		{
@@ -233,9 +233,9 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		}
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			UnityEngine.SceneManagement.SceneManager.SetActiveScene(m_scene);
 		}
@@ -243,7 +243,7 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		{
 			ClearActorCtrlList();
 		}
-		m_rootObj.SetActiveSafely(_1);
+		m_rootObj.SetActiveSafely(p1);
 	}
 
 	public float GetPos()
@@ -251,30 +251,30 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		return m_pos;
 	}
 
-	public void SetPos(float _1)
+	public void SetPos(float p1)
 	{
-		m_pos = _1;
+		m_pos = p1;
 		for (int i = 0; i < m_bgList.Count; i++)
 		{
-			m_bgList.get_Item(i).SetPos(_1);
+			m_bgList.get_Item(i).SetPos(p1);
 		}
-		SetSceneObjListPos(m_dynamicSceneObjList, _1);
-		SetSceneObjListPos(m_summonSceneObjList, _1);
-		SetSceneObjListPos(m_doorSceneObjList, _1);
+		SetSceneObjListPos(m_dynamicSceneObjList, p1);
+		SetSceneObjListPos(m_summonSceneObjList, p1);
+		SetSceneObjListPos(m_doorSceneObjList, p1);
 	}
 
-	public GameObject CreateSceneObj(ConfigDataMountainModelInfo _1, float _1)
+	public GameObject CreateSceneObj(ConfigDataMountainModelInfo p1, float p2)
 	{
 		m_lastSceneObj = null;
 		GameObject gameObject = null;
-		GameObject gameObject2 = ResourceManager.Instance.LoadAssetSync<GameObject>(_1.ResPath);
+		GameObject gameObject2 = ResourceManager.Instance.LoadAssetSync<GameObject>(p1.ResPath);
 		gameObject = ((!(gameObject2 != null)) ? GameObject.CreatePrimitive(PrimitiveType.Cube) : GameObjectInstanteUtil.Instantiate(gameObject2, m_sceneObjRoot.transform));
 		if (gameObject != null)
 		{
 			gameObject.SetLayer(LayerMask.NameToLayer("Default"));
-			gameObject.transform.localEulerAngles = new Vector3(_1.RotX, _1.RotY, _1.RotZ);
-			float num = _1 + 2f + _1.Offset;
-			AddSceneObj(gameObject, num, _1.Depth);
+			gameObject.transform.localEulerAngles = new Vector3(p1.RotX, p1.RotY, p1.RotZ);
+			float p3 = p2 + 2f + p1.Offset;
+			AddSceneObj(gameObject, p3, p1.Depth);
 			Collider collider = gameObject.GetComponentInChildren<Collider>();
 			if (collider == null)
 			{
@@ -294,13 +294,13 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		return gameObject;
 	}
 
-	public void AddSceneObj(GameObject _1, float _1, float _1)
+	public void AddSceneObj(GameObject p1, float p2, float p3)
 	{
 		SceneObj item = new SceneObj
 		{
-			go = _1,
-			pos = _1,
-			depth = _1
+			go = p1,
+			pos = p2,
+			depth = p3
 		};
 		m_dynamicSceneObjList.Add(item);
 		SetPos(m_pos);
@@ -315,11 +315,11 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		m_dynamicSceneObjList.Clear();
 		for (int j = 0; j < m_summonSceneObjList.Count; j++)
 		{
-			m_summonSceneObjList.get_Item(j).go.SetActiveSafely(_1: false);
+			m_summonSceneObjList.get_Item(j).go.SetActiveSafely(p2: false);
 		}
 		for (int k = 0; k < m_doorSceneObjList.Count; k++)
 		{
-			m_doorSceneObjList.get_Item(k).go.SetActiveSafely(_1: false);
+			m_doorSceneObjList.get_Item(k).go.SetActiveSafely(p2: false);
 		}
 		for (int l = 0; l < m_actorCtrlList.Count; l++)
 		{
@@ -335,16 +335,16 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		{
 			m_moveCtrl.ResetState();
 		}
-		m_escapeEfxCtrl.SetActiveSafely(_1: false);
-		m_angryEfxCtrl.SetActiveSafely(_1: false);
-		m_prayEfxCtrl.SetActiveSafely(_1: false);
-		m_lotteryEfxCtrl.SetActiveSafely(_1: false);
+		m_escapeEfxCtrl.SetActiveSafely(p2: false);
+		m_angryEfxCtrl.SetActiveSafely(p2: false);
+		m_prayEfxCtrl.SetActiveSafely(p2: false);
+		m_lotteryEfxCtrl.SetActiveSafely(p2: false);
 		m_lastSceneObj = null;
 	}
 
-	public void SetActorPos(Vector3 _1)
+	public void SetActorPos(Vector3 p1)
 	{
-		m_actorRootObj.transform.position = _1;
+		m_actorRootObj.transform.position = p1;
 	}
 
 	public void ActorPrepareEnter()
@@ -352,113 +352,113 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		m_moveCtrl.PrepareEnter();
 	}
 
-	public void ActorEnter(Action _1, bool _1 = false)
+	public void ActorEnter(Action p1, bool p2 = false)
 	{
-		m_moveCtrl.Enter(_1, _1);
+		m_moveCtrl.Enter(p1, p2);
 	}
 
-	public void ActorExit(Action _1, bool _1 = false)
+	public void ActorExit(Action p1, bool p2 = false)
 	{
-		m_moveCtrl.Exit(_1, _1);
+		m_moveCtrl.Exit(p1, p2);
 	}
 
-	public void ActorMove(float _1, bool _1, Action _1, bool _1 = false)
+	public void ActorMove(float p1, bool p2, Action p3, bool p4 = false)
 	{
-		m_moveCtrl.Move(_1, _1, _1, _1);
+		m_moveCtrl.Move(p1, p2, p3, p4);
 	}
 
-	public void ActorDead(Action _1)
+	public void ActorDead(Action p1)
 	{
-		_1?.Invoke();
+		p1?.Invoke();
 	}
 
-	public void ActorPickDown(Action _1)
+	public void ActorPickDown(Action p1)
 	{
-		m_actorCtrlList.get_Item(0).PlayPickDown(0.2f, _1);
+		m_actorCtrlList.get_Item(0).PlayPickDown(0.2f, p1);
 	}
 
-	public void ActorPickUp(Action _1)
+	public void ActorPickUp(Action p1)
 	{
-		m_actorCtrlList.get_Item(0).PlayPickUp(0.2f, _1);
+		m_actorCtrlList.get_Item(0).PlayPickUp(0.2f, p1);
 	}
 
-	public void ShowDoor(float _1)
+	public void ShowDoor(float p1)
 	{
 		Vector3 vector = m_charCamera.ScreenToWorldPoint(new Vector2(Screen.width, 0f));
 		SceneObj value = new SceneObj
 		{
 			go = m_doorSceneObjList.get_Item(0).go,
-			pos = _1 + vector.x - m_actorRootObj.transform.position.x
+			pos = p1 + vector.x - m_actorRootObj.transform.position.x
 		};
 		m_doorSceneObjList.set_Item(0, value);
-		m_doorObj.SetActiveSafely(_1: true);
+		m_doorObj.SetActiveSafely(p2: true);
 		SetPos(m_pos);
 	}
 
 	public void HideDoor()
 	{
-		m_doorObj.SetActiveSafely(_1: false);
+		m_doorObj.SetActiveSafely(p2: false);
 	}
 
-	public void PlayAngry(Vector3 _1, Action _1, bool _1)
+	public void PlayAngry(Vector3 p1, Action p2, bool p3)
 	{
-		m_angryEfxCtrl.transform.position = _1;
-		m_angryEfxCtrl.SetActiveSafely(_1: true);
+		m_angryEfxCtrl.transform.position = p1;
+		m_angryEfxCtrl.SetActiveSafely(p2: true);
 		m_angryEfxCtrl.Play(null, () =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
-			m_angryEfxCtrl.SetActiveSafely(_1: false);
-		}, _1);
+			m_angryEfxCtrl.SetActiveSafely(p2: false);
+		}, p3);
 	}
 
-	public void PlayEscape(Vector3 _1, Action _1, bool _1)
+	public void PlayEscape(Vector3 p1, Action p2, bool p3)
 	{
-		m_escapeEfxCtrl.transform.position = _1;
-		m_escapeEfxCtrl.SetActiveSafely(_1: true);
+		m_escapeEfxCtrl.transform.position = p1;
+		m_escapeEfxCtrl.SetActiveSafely(p2: true);
 		m_escapeEfxCtrl.Play(null, () =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
-			m_escapeEfxCtrl.SetActiveSafely(_1: false);
-		}, _1);
+			m_escapeEfxCtrl.SetActiveSafely(p2: false);
+		}, p3);
 	}
 
-	public void PlayLottery(Action _1, bool _1)
+	public void PlayLottery(Action p1, bool p2)
 	{
 		m_lotteryEfxCtrl.transform.position = m_lastSceneObj.transform.position;
-		m_lotteryEfxCtrl.SetActiveSafely(_1: true);
+		m_lotteryEfxCtrl.SetActiveSafely(p2: true);
 		m_lotteryEfxCtrl.Play(null, () =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
-			m_lotteryEfxCtrl.SetActiveSafely(_1: false);
-		}, _1);
+			m_lotteryEfxCtrl.SetActiveSafely(p2: false);
+		}, p2);
 	}
 
-	public void PlayPray(Action _1, bool _1)
+	public void PlayPray(Action p1, bool p2)
 	{
 		m_prayEfxCtrl.transform.position = m_lastSceneObj.transform.position;
-		m_prayEfxCtrl.SetActiveSafely(_1: true);
+		m_prayEfxCtrl.SetActiveSafely(p2: true);
 		m_prayEfxCtrl.Play(null, () =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
-			m_prayEfxCtrl.SetActiveSafely(_1: false);
-		}, _1);
+			m_prayEfxCtrl.SetActiveSafely(p2: false);
+		}, p2);
 	}
 
-	public void ActiveGate(MountainBattleGateType _1, float _1)
+	public void ActiveGate(MountainBattleGateType p1, float p2)
 	{
-		if (!m_triggerMap.TryGetValue((int)_1, out var value))
+		if (!m_triggerMap.TryGetValue((int)p1, out var value))
 		{
 			return;
 		}
@@ -470,23 +470,23 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 				SceneObj value2 = new SceneObj
 				{
 					go = go,
-					pos = _1,
+					pos = p2,
 					depth = m_summonSceneObjList.get_Item(i).depth
 				};
 				m_summonSceneObjList.set_Item(i, value2);
 				break;
 			}
 		}
-		value.SetActiveSafely(_1: true);
+		value.SetActiveSafely(p2: true);
 		value.Ready();
 		SetPos(m_pos);
 	}
 
-	public void CloseGate(MountainBattleGateType _1)
+	public void CloseGate(MountainBattleGateType p1)
 	{
-		if (m_triggerMap.TryGetValue((int)_1, out var value))
+		if (m_triggerMap.TryGetValue((int)p1, out var value))
 		{
-			value.SetActiveSafely(_1: false);
+			value.SetActiveSafely(p2: false);
 			if (m_enemyObj != null)
 			{
 				m_enemyObj.UnInitialize();
@@ -496,31 +496,31 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		}
 	}
 
-	public void Summon(CaveRaidBattleNodeInfo _1, Action _1, bool _1, bool _1)
+	public void Summon(CaveRaidBattleNodeInfo p1, Action p2, bool p3, bool p4)
 	{
-		ConfigDataMountainBattleInfo battleConfig = ConfigDataLoader.Instance.GetConfigDataMountainBattleInfo(_1.info.BattleId);
+		ConfigDataMountainBattleInfo battleConfig = ConfigDataLoader.Instance.GetConfigDataMountainBattleInfo(p1.info.BattleId);
 		MountainBattleGateType gateType = battleConfig.GateType;
 		if (m_triggerMap.TryGetValue((int)gateType, out var ctrl))
 		{
-			ctrl.Play(delegate
+			ctrl.Play((int num) =>
 			{
-				if (_1)
+				if (p4)
 				{
 					CreateEnemy(battleConfig.CharacterID, ctrl.transform);
 				}
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
-			}, null, _1);
+			}, null, p3);
 		}
-		else if (_1 != null)
+		else if (p2 != null)
 		{
-			_1();
+			p2();
 		}
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (!m_isLoadComplete)
 		{
@@ -528,40 +528,40 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		}
 		foreach (CaveRaidActorController actorCtrl in m_actorCtrlList)
 		{
-			actorCtrl.Tick(_1);
+			actorCtrl.Tick(p1);
 		}
-		m_moveCtrl.Tick(_1);
-		m_lotteryEfxCtrl.Tick(_1);
+		m_moveCtrl.Tick(p1);
+		m_lotteryEfxCtrl.Tick(p1);
 	}
 
-	public void StartActorMove(float _1)
+	public void StartActorMove(float p1)
 	{
 		foreach (CaveRaidActorController actorCtrl in m_actorCtrlList)
 		{
 			if (!actorCtrl.isEmpty)
 			{
-				actorCtrl.StartMove(_1);
+				actorCtrl.StartMove(p1);
 			}
 		}
 	}
 
-	public void StopActorMove(float _1)
+	public void StopActorMove(float p1)
 	{
 		foreach (CaveRaidActorController actorCtrl in m_actorCtrlList)
 		{
 			if (!actorCtrl.isEmpty)
 			{
-				actorCtrl.StopMove(_1);
+				actorCtrl.StopMove(p1);
 			}
 		}
 	}
 
-	private void InitActiveTrigger(GameObjectInventory _1, EObj _1, MountainBattleGateType _1)
+	private void InitActiveTrigger(GameObjectInventory p1, EObj p2, MountainBattleGateType p3)
 	{
-		ActiveTriggerController component = _1.GetComponent<ActiveTriggerController>((int)_1);
+		ActiveTriggerController component = p1.GetComponent<ActiveTriggerController>((int)p2);
 		if (!(component == null))
 		{
-			m_triggerMap.Add((int)_1, component);
+			m_triggerMap.Add((int)p3, component);
 			SceneObj item = new SceneObj
 			{
 				go = component.gameObject
@@ -570,31 +570,31 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		}
 	}
 
-	private void SetSceneObjListPos(List<SceneObj> _1, float _1)
+	private void SetSceneObjListPos(List<SceneObj> p1, float p2)
 	{
-		foreach (SceneObj item in _1)
+		foreach (SceneObj item in p1)
 		{
-			float num = item.pos - _1;
+			float num = item.pos - p2;
 			Vector3 position = m_actorRootObj.transform.position;
 			item.go.transform.position = new Vector3(position.x + num, position.y, position.z + item.depth);
 		}
 	}
 
-	private void CreateEnemy(int _1, Transform _1)
+	private void CreateEnemy(int p1, Transform p2)
 	{
-		int num = 0;
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		int p3 = 0;
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo != null)
 		{
-			num = configDataCharacterInfo.CharacterShowId;
+			p3 = configDataCharacterInfo.CharacterShowId;
 		}
-		m_enemyObj = SceneActorUtility.CreateNormalSceneActor(_1, 0, num, _1);
+		m_enemyObj = SceneActorUtility.CreateNormalSceneActor(p1, 0, p3, p2);
 		if (m_enemyObj != null)
 		{
 			m_enemyObj.gameObject.SetLayer(LayerMask.NameToLayer("Character"));
 			m_enemyObj.transform.localPosition = Vector3.zero;
 			m_enemyObj.transform.localEulerAngles = new Vector3(0f, -90f, 0f);
-			m_newCharacterManager.AddActor(_1, m_enemyObj);
+			m_newCharacterManager.AddActor(p1, m_enemyObj);
 			GameObject gameObject = m_enemyObj.gameObject.FindChild("CapsuleCollider");
 			if (gameObject != null)
 			{
@@ -603,7 +603,7 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		}
 	}
 
-	private void OnSceneObjColliderClick(GameObject _1)
+	private void OnSceneObjColliderClick(GameObject p1)
 	{
 		if (actionOnSceneObjClicked != null)
 		{
@@ -611,7 +611,7 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		}
 	}
 
-	private void OnEnemyColliderClick(GameObject _1)
+	private void OnEnemyColliderClick(GameObject p1)
 	{
 		if (actionOnEnemyClicked != null)
 		{
@@ -631,7 +631,7 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 		for (int i = 0; i < m_actorCtrlList.Count; i++)
 		{
 			m_actorCtrlList.get_Item(i).Empty();
-			m_actorCtrlList.get_Item(i).SetActiveSafely(_1: false);
+			m_actorCtrlList.get_Item(i).SetActiveSafely(p2: false);
 		}
 		ResourceManager.Instance.UnloadUnusedAssets();
 	}

@@ -6,10 +6,10 @@ public class BattleEventOnActorOnCooperateAttack : BattleEvent
 
 	public CooperateAttackEventInfo AttackEventInfo => m_params[1] as CooperateAttackEventInfo;
 
-	public BattleEventOnActorOnCooperateAttack(BattleActorChar _1, CooperateAttackEventInfo _1)
+	public BattleEventOnActorOnCooperateAttack(BattleActorChar p1, CooperateAttackEventInfo p2)
 	{
 		m_type = BattleEventType.BattleEventType_CooperateAttack;
-		m_params[0] = _1;
-		m_params[1] = _1;
+		m_params[0] = p1;
+		m_params[1] = p2;
 	}
 }

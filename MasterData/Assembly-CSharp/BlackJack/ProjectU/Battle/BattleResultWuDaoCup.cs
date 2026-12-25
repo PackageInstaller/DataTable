@@ -20,8 +20,8 @@ public class BattleResultWuDaoCup : BattleResultLocal
 	protected override void OnInit()
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		m_levelId = gamePlayer._0024IJd(0);
-		m_entryId = gamePlayer._0024IJd(2);
+		m_levelId = gamePlayer._0024KKd(0);
+		m_entryId = gamePlayer._0024KKd(2);
 		m_oldProsperityLevel = WuDaoCupUtility.GetProsperityLevel(m_entryId);
 	}
 
@@ -38,9 +38,9 @@ public class BattleResultWuDaoCup : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		WuDaoCupBattleStartNetTask wuDaoCupBattleStartNetTask = _1 as WuDaoCupBattleStartNetTask;
+		WuDaoCupBattleStartNetTask wuDaoCupBattleStartNetTask = p1 as WuDaoCupBattleStartNetTask;
 		HandleRestartBattleNetTask(wuDaoCupBattleStartNetTask.IsNetworkError, wuDaoCupBattleStartNetTask.Result);
 	}
 

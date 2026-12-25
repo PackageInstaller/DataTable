@@ -149,20 +149,20 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleEventTriggerInfo(ConfigDataBattleEventTriggerInfo _1)
+	public ConfigDataBattleEventTriggerInfo(ConfigDataBattleEventTriggerInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TriggerType_ = _1.TriggerType_;
-		Param1_ = _1.Param1_.Clone();
-		Param2_ = _1.Param2_.Clone();
-		Param3_ = _1.Param3_.Clone();
-		Param4_ = _1.Param4_.Clone();
-		SceneActionGroupIdLst_ = _1.SceneActionGroupIdLst_.Clone();
-		SceneActionGroupWtLst_ = _1.SceneActionGroupWtLst_.Clone();
-		CanRepeat_ = _1.CanRepeat_;
-		Param5_ = _1.Param5_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TriggerType_ = p1.TriggerType_;
+		Param1_ = p1.Param1_.Clone();
+		Param2_ = p1.Param2_.Clone();
+		Param3_ = p1.Param3_.Clone();
+		Param4_ = p1.Param4_.Clone();
+		SceneActionGroupIdLst_ = p1.SceneActionGroupIdLst_.Clone();
+		SceneActionGroupWtLst_ = p1.SceneActionGroupWtLst_.Clone();
+		CanRepeat_ = p1.CanRepeat_;
+		Param5_ = p1.Param5_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -172,63 +172,63 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleEventTriggerInfo);
+		return Equals(p1 as ConfigDataBattleEventTriggerInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleEventTriggerInfo _1)
+	public bool Equals(ConfigDataBattleEventTriggerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TriggerType != _1.TriggerType)
+		if (TriggerType != p1.TriggerType)
 		{
 			return false;
 		}
-		if (!Param1_.Equals(_1.Param1_))
+		if (!Param1_.Equals(p1.Param1_))
 		{
 			return false;
 		}
-		if (!Param2_.Equals(_1.Param2_))
+		if (!Param2_.Equals(p1.Param2_))
 		{
 			return false;
 		}
-		if (!Param3_.Equals(_1.Param3_))
+		if (!Param3_.Equals(p1.Param3_))
 		{
 			return false;
 		}
-		if (!Param4_.Equals(_1.Param4_))
+		if (!Param4_.Equals(p1.Param4_))
 		{
 			return false;
 		}
-		if (!SceneActionGroupIdLst_.Equals(_1.SceneActionGroupIdLst_))
+		if (!SceneActionGroupIdLst_.Equals(p1.SceneActionGroupIdLst_))
 		{
 			return false;
 		}
-		if (!SceneActionGroupWtLst_.Equals(_1.SceneActionGroupWtLst_))
+		if (!SceneActionGroupWtLst_.Equals(p1.SceneActionGroupWtLst_))
 		{
 			return false;
 		}
-		if (CanRepeat != _1.CanRepeat)
+		if (CanRepeat != p1.CanRepeat)
 		{
 			return false;
 		}
-		if (!Param5_.Equals(_1.Param5_))
+		if (!Param5_.Equals(p1.Param5_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -268,33 +268,33 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TriggerType != BattleEventTriggerType.BattleEventTriggerType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)TriggerType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)TriggerType);
 		}
-		Param1_.WriteTo(_1, _repeated_Param1_codec);
-		Param2_.WriteTo(_1, _repeated_Param2_codec);
-		Param3_.WriteTo(_1, _repeated_Param3_codec);
-		Param4_.WriteTo(_1, _repeated_Param4_codec);
-		SceneActionGroupIdLst_.WriteTo(_1, _repeated_SceneActionGroupIdLst_codec);
-		SceneActionGroupWtLst_.WriteTo(_1, _repeated_SceneActionGroupWtLst_codec);
+		Param1_.WriteTo(p1, _repeated_Param1_codec);
+		Param2_.WriteTo(p1, _repeated_Param2_codec);
+		Param3_.WriteTo(p1, _repeated_Param3_codec);
+		Param4_.WriteTo(p1, _repeated_Param4_codec);
+		SceneActionGroupIdLst_.WriteTo(p1, _repeated_SceneActionGroupIdLst_codec);
+		SceneActionGroupWtLst_.WriteTo(p1, _repeated_SceneActionGroupWtLst_codec);
 		if (CanRepeat)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteBool(CanRepeat);
+			p1.WriteRawTag(80);
+			p1.WriteBool(CanRepeat);
 		}
-		Param5_.WriteTo(_1, _repeated_Param5_codec);
+		Param5_.WriteTo(p1, _repeated_Param5_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -329,24 +329,24 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleEventTriggerInfo _1)
+	public void MergeFrom(ConfigDataBattleEventTriggerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.TriggerType != BattleEventTriggerType.BattleEventTriggerType_None)
+		if (p1.TriggerType != BattleEventTriggerType.BattleEventTriggerType_None)
 		{
-			TriggerType = _1.TriggerType;
+			TriggerType = p1.TriggerType;
 		}
 		if (Param1_ == CommonFields.DefaultInts)
 		{
 			Param1_ = CommonFields.TempInts;
-			Param1_.Add(_1.Param1_);
+			Param1_.Add(p1.Param1_);
 			if (Param1_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -358,12 +358,12 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 		}
 		else
 		{
-			Param1_.Add(_1.Param1_);
+			Param1_.Add(p1.Param1_);
 		}
 		if (Param2_ == CommonFields.DefaultInts)
 		{
 			Param2_ = CommonFields.TempInts;
-			Param2_.Add(_1.Param2_);
+			Param2_.Add(p1.Param2_);
 			if (Param2_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -375,12 +375,12 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 		}
 		else
 		{
-			Param2_.Add(_1.Param2_);
+			Param2_.Add(p1.Param2_);
 		}
 		if (Param3_ == CommonFields.DefaultGridPositions)
 		{
 			Param3_ = CommonFields.TempGridPositions;
-			Param3_.Add(_1.Param3_);
+			Param3_.Add(p1.Param3_);
 			if (Param3_.Count != 0)
 			{
 				CommonFields.TempGridPositions = new RepeatedField<GridPosition>();
@@ -392,12 +392,12 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 		}
 		else
 		{
-			Param3_.Add(_1.Param3_);
+			Param3_.Add(p1.Param3_);
 		}
 		if (Param4_ == CommonFields.DefaultInts)
 		{
 			Param4_ = CommonFields.TempInts;
-			Param4_.Add(_1.Param4_);
+			Param4_.Add(p1.Param4_);
 			if (Param4_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -409,12 +409,12 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 		}
 		else
 		{
-			Param4_.Add(_1.Param4_);
+			Param4_.Add(p1.Param4_);
 		}
 		if (SceneActionGroupIdLst_ == CommonFields.DefaultInts)
 		{
 			SceneActionGroupIdLst_ = CommonFields.TempInts;
-			SceneActionGroupIdLst_.Add(_1.SceneActionGroupIdLst_);
+			SceneActionGroupIdLst_.Add(p1.SceneActionGroupIdLst_);
 			if (SceneActionGroupIdLst_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -426,12 +426,12 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 		}
 		else
 		{
-			SceneActionGroupIdLst_.Add(_1.SceneActionGroupIdLst_);
+			SceneActionGroupIdLst_.Add(p1.SceneActionGroupIdLst_);
 		}
 		if (SceneActionGroupWtLst_ == CommonFields.DefaultInts)
 		{
 			SceneActionGroupWtLst_ = CommonFields.TempInts;
-			SceneActionGroupWtLst_.Add(_1.SceneActionGroupWtLst_);
+			SceneActionGroupWtLst_.Add(p1.SceneActionGroupWtLst_);
 			if (SceneActionGroupWtLst_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -443,16 +443,16 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 		}
 		else
 		{
-			SceneActionGroupWtLst_.Add(_1.SceneActionGroupWtLst_);
+			SceneActionGroupWtLst_.Add(p1.SceneActionGroupWtLst_);
 		}
-		if (_1.CanRepeat)
+		if (p1.CanRepeat)
 		{
-			CanRepeat = _1.CanRepeat;
+			CanRepeat = p1.CanRepeat;
 		}
 		if (Param5_ == CommonFields.DefaultInts)
 		{
 			Param5_ = CommonFields.TempInts;
-			Param5_.Add(_1.Param5_);
+			Param5_.Add(p1.Param5_);
 			if (Param5_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -464,34 +464,34 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 		}
 		else
 		{
-			Param5_.Add(_1.Param5_);
+			Param5_.Add(p1.Param5_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TriggerType_ = (BattleEventTriggerType)_1.ReadEnum();
+				TriggerType_ = (BattleEventTriggerType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (Param1_ == CommonFields.DefaultInts)
 				{
 					Param1_ = CommonFields.TempInts;
-					Param1_.AddEntriesFrom(_1, _repeated_Param1_codec);
+					Param1_.AddEntriesFrom(p1, _repeated_Param1_codec);
 					if (Param1_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -503,7 +503,7 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 				}
 				else
 				{
-					Param1_.AddEntriesFrom(_1, _repeated_Param1_codec);
+					Param1_.AddEntriesFrom(p1, _repeated_Param1_codec);
 				}
 				break;
 			case 40u:
@@ -511,7 +511,7 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 				if (Param2_ == CommonFields.DefaultInts)
 				{
 					Param2_ = CommonFields.TempInts;
-					Param2_.AddEntriesFrom(_1, _repeated_Param2_codec);
+					Param2_.AddEntriesFrom(p1, _repeated_Param2_codec);
 					if (Param2_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -523,14 +523,14 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 				}
 				else
 				{
-					Param2_.AddEntriesFrom(_1, _repeated_Param2_codec);
+					Param2_.AddEntriesFrom(p1, _repeated_Param2_codec);
 				}
 				break;
 			case 50u:
 				if (Param3_ == CommonFields.DefaultGridPositions)
 				{
 					Param3_ = CommonFields.TempGridPositions;
-					Param3_.AddEntriesFrom(_1, _repeated_Param3_codec);
+					Param3_.AddEntriesFrom(p1, _repeated_Param3_codec);
 					if (Param3_.Count != 0)
 					{
 						CommonFields.TempGridPositions = new RepeatedField<GridPosition>();
@@ -542,7 +542,7 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 				}
 				else
 				{
-					Param3_.AddEntriesFrom(_1, _repeated_Param3_codec);
+					Param3_.AddEntriesFrom(p1, _repeated_Param3_codec);
 				}
 				break;
 			case 56u:
@@ -550,7 +550,7 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 				if (Param4_ == CommonFields.DefaultInts)
 				{
 					Param4_ = CommonFields.TempInts;
-					Param4_.AddEntriesFrom(_1, _repeated_Param4_codec);
+					Param4_.AddEntriesFrom(p1, _repeated_Param4_codec);
 					if (Param4_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -562,7 +562,7 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 				}
 				else
 				{
-					Param4_.AddEntriesFrom(_1, _repeated_Param4_codec);
+					Param4_.AddEntriesFrom(p1, _repeated_Param4_codec);
 				}
 				break;
 			case 64u:
@@ -570,7 +570,7 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 				if (SceneActionGroupIdLst_ == CommonFields.DefaultInts)
 				{
 					SceneActionGroupIdLst_ = CommonFields.TempInts;
-					SceneActionGroupIdLst_.AddEntriesFrom(_1, _repeated_SceneActionGroupIdLst_codec);
+					SceneActionGroupIdLst_.AddEntriesFrom(p1, _repeated_SceneActionGroupIdLst_codec);
 					if (SceneActionGroupIdLst_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -582,7 +582,7 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 				}
 				else
 				{
-					SceneActionGroupIdLst_.AddEntriesFrom(_1, _repeated_SceneActionGroupIdLst_codec);
+					SceneActionGroupIdLst_.AddEntriesFrom(p1, _repeated_SceneActionGroupIdLst_codec);
 				}
 				break;
 			case 72u:
@@ -590,7 +590,7 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 				if (SceneActionGroupWtLst_ == CommonFields.DefaultInts)
 				{
 					SceneActionGroupWtLst_ = CommonFields.TempInts;
-					SceneActionGroupWtLst_.AddEntriesFrom(_1, _repeated_SceneActionGroupWtLst_codec);
+					SceneActionGroupWtLst_.AddEntriesFrom(p1, _repeated_SceneActionGroupWtLst_codec);
 					if (SceneActionGroupWtLst_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -602,18 +602,18 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 				}
 				else
 				{
-					SceneActionGroupWtLst_.AddEntriesFrom(_1, _repeated_SceneActionGroupWtLst_codec);
+					SceneActionGroupWtLst_.AddEntriesFrom(p1, _repeated_SceneActionGroupWtLst_codec);
 				}
 				break;
 			case 80u:
-				CanRepeat = _1.ReadBool();
+				CanRepeat = p1.ReadBool();
 				break;
 			case 88u:
 			case 90u:
 				if (Param5_ == CommonFields.DefaultInts)
 				{
 					Param5_ = CommonFields.TempInts;
-					Param5_.AddEntriesFrom(_1, _repeated_Param5_codec);
+					Param5_.AddEntriesFrom(p1, _repeated_Param5_codec);
 					if (Param5_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -625,7 +625,7 @@ public sealed class ConfigDataBattleEventTriggerInfo : IMessage<ConfigDataBattle
 				}
 				else
 				{
-					Param5_.AddEntriesFrom(_1, _repeated_Param5_codec);
+					Param5_.AddEntriesFrom(p1, _repeated_Param5_codec);
 				}
 				break;
 			}

@@ -40,53 +40,53 @@ public class UnRealSea3DBLZCVoiceUIController : UIControllerBase
 		m_itemPool.Setup(m_voiceItem, m_voicePanelTrans);
 	}
 
-	public UIProcess GetShowUIProcess(bool _1)
+	public UIProcess GetShowUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", _1: false, _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", p3: false, p1));
 	}
 
-	public UIProcess GetCloseUIProcess(bool _1 = false)
+	public UIProcess GetCloseUIProcess(bool p1 = false)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", p1));
 	}
 
-	public void UpdateInfo(int _1, List<ConfigDataUnrealSeaAnniversaryVoiceInfo> _1)
+	public void UpdateInfo(int p1, List<ConfigDataUnrealSeaAnniversaryVoiceInfo> p2)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p2.Count; i++)
 		{
-			ConfigDataUnrealSeaAnniversaryVoiceInfo configDataUnrealSeaAnniversaryVoiceInfo = _1.get_Item(i);
-			UnRealSea3DBLZCVoiceUIItemController unRealSea3DBLZCVoiceUIItemController = m_itemPool.Refresh(i, out var _2);
-			if (_2)
+			ConfigDataUnrealSeaAnniversaryVoiceInfo p3 = p2.get_Item(i);
+			UnRealSea3DBLZCVoiceUIItemController unRealSea3DBLZCVoiceUIItemController = m_itemPool.Refresh(i, out var p4);
+			if (p4)
 			{
 				unRealSea3DBLZCVoiceUIItemController.EventOnVoiceItemClick = OnVoiceItemClick;
 			}
-			unRealSea3DBLZCVoiceUIItemController.UpdateInfo(_1, i, configDataUnrealSeaAnniversaryVoiceInfo);
+			unRealSea3DBLZCVoiceUIItemController.UpdateInfo(p1, i, p3);
 		}
-		m_itemPool.DeactiveFrom(_1.Count);
-		if (_1.Count > 0)
+		m_itemPool.DeactiveFrom(p2.Count);
+		if (p2.Count > 0)
 		{
-			UpdateSpine(_1.get_Item(0).CharId);
+			UpdateSpine(p2.get_Item(0).CharId);
 		}
 	}
 
-	private void UpdateSpine(int _1)
+	private void UpdateSpine(int p1)
 	{
-		int num = GameStaticVar.gamePlayer._0024qmD(_1)?._0024NIC() ?? 0;
-		num = UIUtility.GetCharacterShowInfo(_1, num)?.ID ?? 0;
-		m_heroWrap.SetActor(num, EFlatActorRootType.ActorSkin, EFlatActorResourceType.CharacterShow, EFlatActorType.Spine);
+		int p2 = GameStaticVar.gamePlayer._0024snD(p1)?._0024JJC() ?? 0;
+		p2 = UIUtility.GetCharacterShowInfo(p1, p2)?.ID ?? 0;
+		m_heroWrap.SetActor(p2, EFlatActorRootType.ActorSkin, EFlatActorResourceType.CharacterShow, EFlatActorType.Spine);
 		m_heroWrap.SetNormalColor();
 	}
 
-	private void OnVoiceItemClick(ConfigDataUnrealSeaAnniversaryVoiceInfo _1)
+	private void OnVoiceItemClick(ConfigDataUnrealSeaAnniversaryVoiceInfo p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024ZzD(_1.ID))
+		if (!GameStaticVar.gamePlayer._0024BAe(p1.ID))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_LockedTip);
 			return;
 		}
-		ConfigDataCharacterPerformanceInfo configDataCharacterPerformanceInfo = ConfigDataLoader.Instance.GetConfigDataCharacterPerformanceInfo(_1.PerformanceId);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharId);
-		UpdateSpine(_1.CharId);
+		ConfigDataCharacterPerformanceInfo configDataCharacterPerformanceInfo = ConfigDataLoader.Instance.GetConfigDataCharacterPerformanceInfo(p1.PerformanceId);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.CharId);
+		UpdateSpine(p1.CharId);
 		m_dialogUICtrl.InitDialog(configDataCharacterInfo.CharacterShowId, CharacterDialogUIController.DialogShowState.All, m_heroWrap);
 		m_dialogUICtrl.PlayOnePerformance(configDataCharacterPerformanceInfo);
 		CharacterLifeRedMarkUtil.SetHaveReaded(configDataCharacterPerformanceInfo);

@@ -15,12 +15,12 @@ public class NewBossChallengeFormationSetNetTask : NetWorkTaskBase
 
 	private List<int> m_charIds;
 
-	public NewBossChallengeFormationSetNetTask(int _1, bool _1, bool _1, List<int> _1)
+	public NewBossChallengeFormationSetNetTask(int p1, bool p2, bool p3, List<int> p4)
 	{
-		m_levelId = _1;
-		m_isEquip = _1;
-		m_isReset = _1;
-		m_charIds = ((_1 == null) ? EnumerableEmptyRefs.EmptyListInts : _1);
+		m_levelId = p1;
+		m_isEquip = p2;
+		m_isReset = p3;
+		m_charIds = ((p4 == null) ? EnumerableEmptyRefs.EmptyListInts : p4);
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -38,9 +38,9 @@ public class NewBossChallengeFormationSetNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnBossChallengeExFormationSetAck(int _1, int _1, bool _1, List<int> _1)
+	protected void OnBossChallengeExFormationSetAck(int p1, int p2, bool p3, List<int> p4)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

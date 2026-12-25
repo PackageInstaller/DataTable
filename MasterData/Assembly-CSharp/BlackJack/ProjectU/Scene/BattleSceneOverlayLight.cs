@@ -42,31 +42,31 @@ public class BattleSceneOverlayLight : MonoBehaviour
 		}
 	}
 
-	public void StartChangeDir(Vector3 _1, float _1)
+	public void StartChangeDir(Vector3 p1, float p2)
 	{
 		m_startDir = transform.rotation;
-		m_targetDir = Quaternion.Euler(_1);
+		m_targetDir = Quaternion.Euler(p1);
 		m_isLerping = true;
 		m_curTime = 0f;
-		m_lerpTime = _1;
+		m_lerpTime = p2;
 		Tick(0f);
 	}
 
-	public void StartResetDir(float _1)
+	public void StartResetDir(float p1)
 	{
 		m_startDir = transform.rotation;
 		m_targetDir = Quaternion.Euler(m_initDir);
 		m_isLerping = true;
 		m_curTime = 0f;
-		m_lerpTime = _1;
+		m_lerpTime = p1;
 		Tick(0f);
 	}
 
-	private void Tick(float _1)
+	private void Tick(float p1)
 	{
 		if (m_isLerping)
 		{
-			m_curTime += _1;
+			m_curTime += p1;
 			float t = 1f;
 			if (m_lerpTime <= float.Epsilon)
 			{

@@ -51,37 +51,37 @@ public class GuildNoGuildUIController : UIControllerBase
 		m_createCtrl = gameObject.AddComponent<GuildCreateGuildUIController>();
 	}
 
-	public void PlayShowState(bool _1 = false)
+	public void PlayShowState(bool p1 = false)
 	{
 		if (m_stateCtrl != null)
 		{
-			m_stateCtrl.SetToUIStateExtra("Show", _1: false, _1);
+			m_stateCtrl.SetToUIStateExtra("Show", p2: false, p1);
 		}
 	}
 
 	public UIProcess CreateUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowRecommondList(List<GuildSummaryInfo> _1)
+	public void ShowRecommondList(List<GuildSummaryInfo> p1)
 	{
 		m_switchCtrl.SetToUIStateExtra("Join");
 		m_recommendCtrl.scrollView.content.anchoredPosition = new Vector2(m_recommendCtrl.scrollView.content.anchoredPosition.x, 0f);
 		GuildSummaryInfo selectInfo = m_recommendCtrl.selectInfo;
-		m_recommendCtrl.ShowList(_1);
-		GuildSummaryInfo guildSummaryInfo;
-		if (_1 == null || _1.Count < 1)
+		m_recommendCtrl.ShowList(p1);
+		GuildSummaryInfo p2;
+		if (p1 == null || p1.Count < 1)
 		{
-			guildSummaryInfo = null;
+			p2 = null;
 		}
 		else
 		{
-			guildSummaryInfo = (_1.Contains(selectInfo) ? selectInfo : _1.get_Item(0));
+			p2 = (p1.Contains(selectInfo) ? selectInfo : p1.get_Item(0));
 		}
-		m_recommendCtrl.SelectGuild(guildSummaryInfo);
-		m_goNone.SetActiveSafely(_1 == null || _1.Count <= 0);
+		m_recommendCtrl.SelectGuild(p2);
+		m_goNone.SetActiveSafely(p1 == null || p1.Count <= 0);
 	}
 
 	public void ShowCreateGuildPage()
@@ -90,11 +90,11 @@ public class GuildNoGuildUIController : UIControllerBase
 		m_createCtrl.UpdateItemCount();
 	}
 
-	public void OnRecommondApplyBtnClick(GuildSummaryInfo _1)
+	public void OnRecommondApplyBtnClick(GuildSummaryInfo p1)
 	{
-		if (_1 != null && EventOnApplyGuild != null)
+		if (p1 != null && EventOnApplyGuild != null)
 		{
-			EventOnApplyGuild(_1);
+			EventOnApplyGuild(p1);
 		}
 	}
 
@@ -106,11 +106,11 @@ public class GuildNoGuildUIController : UIControllerBase
 		}
 	}
 
-	public void OnSearchBtnClick(string _1)
+	public void OnSearchBtnClick(string p1)
 	{
 		if (EventOnSearchList != null)
 		{
-			EventOnSearchList(_1);
+			EventOnSearchList(p1);
 		}
 	}
 
@@ -130,19 +130,19 @@ public class GuildNoGuildUIController : UIControllerBase
 		}
 	}
 
-	public void OnCreateBtnClick(string _1, string _1, bool _1)
+	public void OnCreateBtnClick(string p1, string p2, bool p3)
 	{
 		if (EventOnCreateGuild != null)
 		{
-			EventOnCreateGuild(_1, _1, _1);
+			EventOnCreateGuild(p1, p2, p3);
 		}
 	}
 
-	public void OnGuildManifestoBtnClick(GuildSummaryInfo _1)
+	public void OnGuildManifestoBtnClick(GuildSummaryInfo p1)
 	{
 		if (EventOnGuildManifesto != null)
 		{
-			EventOnGuildManifesto(_1);
+			EventOnGuildManifesto(p1);
 		}
 	}
 

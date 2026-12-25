@@ -14,8 +14,8 @@ public class GamePlayerCompHalloweenBase : GamePlayerCompBase, IGamePlayerCompHa
 
 	protected IOperateLog m_operateLog;
 
-	public GamePlayerCompHalloweenBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompHalloweenBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -30,61 +30,61 @@ public class GamePlayerCompHalloweenBase : GamePlayerCompBase, IGamePlayerCompHa
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024Lqd();
-		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
-		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
+		m_dcBase = _0024NrB()._0024Nrd();
+		m_compBattleBase = _0024NrB()._0024aQD<IGamePlayerCompBattleBase>("Battle");
+		m_compBagBase = _0024NrB()._0024aQD<IGamePlayerCompBagBase>("Bag");
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
 		return true;
 	}
 
-	public bool _0024QYD(int _1, out int _1)
+	public bool _0024SZD(int p1, out int p2)
 	{
-		ConfigDataHalloweenLevel configDataHalloweenLevel = ConfigDataLoader.Instance.GetConfigDataHalloweenLevel(_1);
+		ConfigDataHalloweenLevel configDataHalloweenLevel = ConfigDataLoader.Instance.GetConfigDataHalloweenLevel(p1);
 		if (configDataHalloweenLevel == null)
 		{
-			_1 = 6704;
+			p2 = 6704;
 			return false;
 		}
-		if (!m_dcBase._0024yaE().Contains(_1) && !m_compBagBase._0024WhD(ItemType.ItemType_Material, configDataHalloweenLevel.NeedItemId, 1))
+		if (!m_dcBase._0024nBE().Contains(p1) && !m_compBagBase._0024YiD(ItemType.ItemType_Material, configDataHalloweenLevel.NeedItemId, 1))
 		{
-			_1 = 3005;
+			p2 = 3005;
 			return false;
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024cbe())
 		{
-			_1 = 8946;
+			p2 = 8946;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public void _0024rYD(int _1)
+	public void _0024tZD(int p1)
 	{
-		ConfigDataHalloweenLevel configDataHalloweenLevel = ConfigDataLoader.Instance.GetConfigDataHalloweenLevel(_1);
+		ConfigDataHalloweenLevel configDataHalloweenLevel = ConfigDataLoader.Instance.GetConfigDataHalloweenLevel(p1);
 		if (configDataHalloweenLevel != null)
 		{
 			m_operateLog.OutputFightOperateLog(configDataHalloweenLevel.BattleSceneId, BattleType.BattleType_Halloween, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 		}
-		m_compBattleBase._0024JJd(BattleType.BattleType_Halloween, _1, configDataHalloweenLevel.BattleSceneId);
+		m_compBattleBase._0024LKd(BattleType.BattleType_Halloween, p1, configDataHalloweenLevel.BattleSceneId);
 	}
 
-	public void _0024RYD(bool _1, int _1, BattleRecord _1, BattleStatisticsInfo _1)
+	public void _0024TZD(bool p1, int p2, BattleRecord p3, BattleStatisticsInfo p4)
 	{
-		if (_1)
+		if (p1)
 		{
-			if (!m_dcBase._0024yaE().Contains(_1))
+			if (!m_dcBase._0024nBE().Contains(p2))
 			{
-				ConfigDataHalloweenLevel configDataHalloweenLevel = ConfigDataLoader.Instance.GetConfigDataHalloweenLevel(_1);
-				m_compBagBase._0024MhD(ItemType.ItemType_Material, configDataHalloweenLevel.NeedItemId, 1, GameFunctionType.GameFunctionType_HalloweenLevel);
-				m_dcBase._0024YaE(_1);
+				ConfigDataHalloweenLevel configDataHalloweenLevel = ConfigDataLoader.Instance.GetConfigDataHalloweenLevel(p2);
+				m_compBagBase._0024OiD(ItemType.ItemType_Material, configDataHalloweenLevel.NeedItemId, 1, GameFunctionType.GameFunctionType_HalloweenLevel);
+				m_dcBase._0024NBE(p2);
 				int groupId = configDataHalloweenLevel.GroupId;
 				bool flag = true;
-				foreach (int item in m_dcBase._0024yaE())
+				foreach (int item in m_dcBase._0024nBE())
 				{
 					ConfigDataHalloweenLevel configDataHalloweenLevel2 = ConfigDataLoader.Instance.GetConfigDataHalloweenLevel(item);
-					if (configDataHalloweenLevel2 != null && item != _1 && configDataHalloweenLevel2.GroupId == groupId)
+					if (configDataHalloweenLevel2 != null && item != p2 && configDataHalloweenLevel2.GroupId == groupId)
 					{
 						flag = false;
 						break;
@@ -92,37 +92,37 @@ public class GamePlayerCompHalloweenBase : GamePlayerCompBase, IGamePlayerCompHa
 				}
 				if (flag)
 				{
-					_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new GameEventDefault(GameEventIdDefine.HalloweenBattleNewGroupComplete, groupId));
+					_0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe")._0024StD(new GameEventDefault(GameEventIdDefine.HalloweenBattleNewGroupComplete, groupId));
 				}
-				_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new GameEventDefault(GameEventIdDefine.HalloweenBattleFinish, _1));
+				_0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe")._0024StD(new GameEventDefault(GameEventIdDefine.HalloweenBattleFinish, p2));
 			}
-			m_compBattleBase._0024Ckd(BattleType.BattleType_Halloween, _1, _1);
+			m_compBattleBase._0024Eld(BattleType.BattleType_Halloween, p3, p4);
 		}
-		m_compBattleBase._0024pJd();
+		m_compBattleBase._0024rKd();
 	}
 
-	public bool _0024sYD(int _1, out int _1)
+	public bool _0024uZD(int p1, out int p2)
 	{
-		if (m_dcBase._0024zaE().Contains(_1))
+		if (m_dcBase._0024oBE().Contains(p1))
 		{
-			_1 = 6703;
+			p2 = 6703;
 			return false;
 		}
-		HashSet<int> hashSet = m_dcBase._0024yaE();
-		foreach (ConfigDataHalloweenLevel level in ConfigDataLoader.Instance.GetConfigDataHalloweenLevelGroup(_1).Levels)
+		HashSet<int> hashSet = m_dcBase._0024nBE();
+		foreach (ConfigDataHalloweenLevel level in ConfigDataLoader.Instance.GetConfigDataHalloweenLevelGroup(p1).Levels)
 		{
 			if (!hashSet.Contains(level.ID))
 			{
-				_1 = 6702;
+				p2 = 6702;
 				return false;
 			}
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public void _0024SYD(int _1)
+	public void _0024UZD(int p1)
 	{
-		m_dcBase._0024ZaE(_1);
+		m_dcBase._0024OBE(p1);
 	}
 }

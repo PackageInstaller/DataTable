@@ -420,6 +420,20 @@
     "DescStrKey": "ST:253327"
   },
   {
+    "ID": 9907401,
+    "AchievementConditionId": 20,
+    "IsHide": true,
+    "NameStrKey": "ST:272433",
+    "DescStrKey": "ST:39837"
+  },
+  {
+    "ID": 9907402,
+    "AchievementConditionId": 10,
+    "IsHide": true,
+    "NameStrKey": "ST:272434",
+    "DescStrKey": "ST:2436"
+  },
+  {
     "ID": 9920101,
     "AchievementConditionId": 5070301,
     "Reward": 351010631,
@@ -681,19 +695,5 @@
     "IsHide": true,
     "NameStrKey": "ST:192661",
     "DescStrKey": "ST:264321"
-  },
-  {
-    "ID": 27000600,
-    "AchievementConditionId": 27000600,
-    "Reward": 351703601,
-    "NameStrKey": "ST:90052",
-    "DescStrKey": "ST:2436"
-  },
-  {
-    "ID": 27000601,
-    "AchievementConditionId": 27000601,
-    "Reward": 351703602,
-    "NameStrKey": "ST:240607",
-    "DescStrKey": "ST:232293"
   }
 ]

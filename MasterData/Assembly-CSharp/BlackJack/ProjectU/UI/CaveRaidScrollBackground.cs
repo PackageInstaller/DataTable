@@ -48,16 +48,16 @@ public class CaveRaidScrollBackground : MonoBehaviour
 		SetPos(0f);
 	}
 
-	public void Move(float _1)
+	public void Move(float p1)
 	{
-		SetPos(m_curPos + _1);
+		SetPos(m_curPos + p1);
 	}
 
-	public void SetPos(float _1)
+	public void SetPos(float p1)
 	{
-		m_curPos = _1;
-		_1 *= m_scale;
-		float localPos = GetLocalPos(_1, m_curCenterCellIndex);
+		m_curPos = p1;
+		p1 *= m_scale;
+		float localPos = GetLocalPos(p1, m_curCenterCellIndex);
 		if (localPos > m_protectSize)
 		{
 			m_curCenterCellIndex += Mathf.CeilToInt((localPos - m_protectSize) / m_cellSize);
@@ -66,43 +66,43 @@ public class CaveRaidScrollBackground : MonoBehaviour
 		{
 			m_curCenterCellIndex += Mathf.CeilToInt((localPos + m_protectSize) / m_cellSize);
 		}
-		CalcPosInfo(_1, out var _2, out var _3);
-		if (_2 - m_protectCount < m_showingCellMinIndex)
+		CalcPosInfo(p1, out var p2, out var p3);
+		if (p2 - m_protectCount < m_showingCellMinIndex)
 		{
-			m_showingCellMaxIndex = _2 - m_protectCount + (m_cellList.Count - 1);
-			m_showingCellMinIndex = _2 - m_protectCount;
+			m_showingCellMaxIndex = p2 - m_protectCount + (m_cellList.Count - 1);
+			m_showingCellMinIndex = p2 - m_protectCount;
 		}
-		else if (_2 + m_protectCount > m_showingCellMaxIndex)
+		else if (p2 + m_protectCount > m_showingCellMaxIndex)
 		{
-			m_showingCellMinIndex = _2 + m_protectCount - (m_cellList.Count - 1);
-			m_showingCellMaxIndex = _2 + m_protectCount;
+			m_showingCellMinIndex = p2 + m_protectCount - (m_cellList.Count - 1);
+			m_showingCellMaxIndex = p2 + m_protectCount;
 		}
 		for (int i = m_showingCellMinIndex; i <= m_showingCellMaxIndex; i++)
 		{
 			int index = Repeat(i, m_cellList.Count);
 			GameObject gameObject = m_cellList.get_Item(index);
-			float num = (float)(i - m_curCenterCellIndex) * m_cellSize + _3;
+			float num = (float)(i - m_curCenterCellIndex) * m_cellSize + p3;
 			gameObject.transform.position = new Vector3(0f - num, gameObject.transform.position.y, gameObject.transform.position.z);
 		}
 	}
 
-	private void CalcPosInfo(float _1, out int _1, out float _1)
+	private void CalcPosInfo(float p1, out int p2, out float p3)
 	{
-		_1 = Mathf.CeilToInt((_1 - m_cellSize / 2f) / m_cellSize);
-		_1 = GetLocalPos(_1, _1);
+		p2 = Mathf.CeilToInt((p1 - m_cellSize / 2f) / m_cellSize);
+		p3 = GetLocalPos(p1, p2);
 	}
 
-	private float GetLocalPos(float _1, int _1)
+	private float GetLocalPos(float p1, int p2)
 	{
-		return _1 - (float)_1 * m_cellSize;
+		return p1 - (float)p2 * m_cellSize;
 	}
 
-	public int Repeat(int _1, int _1)
+	public int Repeat(int p1, int p2)
 	{
-		int num = _1 % _1;
+		int num = p1 % p2;
 		if (num < 0)
 		{
-			num += _1;
+			num += p2;
 		}
 		return num;
 	}

@@ -77,50 +77,50 @@ public class TianDiJourneyItemActivity : TianDiJourneyUIDetailItemBase
 		m_detailBtn.OnClick.AddListener(OnDetailBtnClick);
 	}
 
-	public override void UpdateView(TianDiJourneyMilestoneItem _1)
+	public override void UpdateView(TianDiJourneyMilestoneItem p1)
 	{
-		UpdateTimeText(_1, m_timeTxt);
-		string text = "Normal";
-		if (_1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Activity_Miss)
+		UpdateTimeText(p1, m_timeTxt);
+		string p2 = "Normal";
+		if (p1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Activity_Miss)
 		{
-			text = "Uncommitted";
+			p2 = "Uncommitted";
 		}
-		if (_1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Activity_Join)
+		if (p1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Activity_Join)
 		{
-			text = "Light";
+			p2 = "Light";
 		}
-		m_stateCtrl.SetToUIStateExtra(text);
-		m_completeGroup.SetActiveSafely(_1: false);
-		m_completePercentGroup.SetActiveSafely(_1: false);
-		m_completeRankGroup.SetActiveSafely(_1: false);
-		m_completeScoreGroup.SetActiveSafely(_1: false);
-		m_difficultGroup.SetActiveSafely(_1: false);
-		m_damageGroup.SetActiveSafely(_1: false);
-		m_detailBtn.SetActiveSafely(_1: false);
-		m_text1.SetActiveSafely(_1: true);
-		m_text2.SetActiveSafely(_1: false);
-		m_repeat.SetActiveSafely(_1: false);
-		m_levelGroup.SetActiveSafely(_1: false);
+		m_stateCtrl.SetToUIStateExtra(p2);
+		m_completeGroup.SetActiveSafely(p2: false);
+		m_completePercentGroup.SetActiveSafely(p2: false);
+		m_completeRankGroup.SetActiveSafely(p2: false);
+		m_completeScoreGroup.SetActiveSafely(p2: false);
+		m_difficultGroup.SetActiveSafely(p2: false);
+		m_damageGroup.SetActiveSafely(p2: false);
+		m_detailBtn.SetActiveSafely(p2: false);
+		m_text1.SetActiveSafely(p2: true);
+		m_text2.SetActiveSafely(p2: false);
+		m_repeat.SetActiveSafely(p2: false);
+		m_levelGroup.SetActiveSafely(p2: false);
 		m_icon.sprite = null;
 		m_text1.text = string.Empty;
-		ConfigDataTianDiJourneyMilestoneActivityInfo configDataTianDiJourneyMilestoneActivityInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneActivityInfo(_1.KeyId);
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1.KeyId);
-		ConfigDataTianDiJourneyMilestoneTypeInfo configDataTianDiJourneyMilestoneTypeInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneTypeInfo((int)_1.MilestoneItemType);
+		ConfigDataTianDiJourneyMilestoneActivityInfo configDataTianDiJourneyMilestoneActivityInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneActivityInfo(p1.KeyId);
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(p1.KeyId);
+		ConfigDataTianDiJourneyMilestoneTypeInfo configDataTianDiJourneyMilestoneTypeInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneTypeInfo((int)p1.MilestoneItemType);
 		m_repeat.SetActiveSafely(configDataTianDiJourneyMilestoneActivityInfo?.Repeat ?? false);
 		if (configDataTianDiJourneyMilestoneActivityInfo != null)
 		{
 			m_icon.sprite = AssetUtility.GetSprite(configDataTianDiJourneyMilestoneActivityInfo.ItemIcon);
 		}
-		if (_1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Activity_Join)
+		if (p1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Activity_Join)
 		{
-			TianDiJourneyMilestoneItem_ActivityBase tianDiJourneyMilestoneItem_ActivityBase = _1 as TianDiJourneyMilestoneItem_ActivityBase;
-			bool flag = configDataTianDiJourneyMilestoneActivityInfo.ActivityProgress || configDataTianDiJourneyMilestoneActivityInfo.ActivityPoints || configDataTianDiJourneyMilestoneActivityInfo.ActivityRank || configDataTianDiJourneyMilestoneActivityInfo.ActivityModel;
-			m_completeGroup.SetActiveSafely(flag);
-			m_detailBtn.SetActiveSafely(flag);
+			TianDiJourneyMilestoneItem_ActivityBase tianDiJourneyMilestoneItem_ActivityBase = p1 as TianDiJourneyMilestoneItem_ActivityBase;
+			bool p3 = configDataTianDiJourneyMilestoneActivityInfo.ActivityProgress || configDataTianDiJourneyMilestoneActivityInfo.ActivityPoints || configDataTianDiJourneyMilestoneActivityInfo.ActivityRank || configDataTianDiJourneyMilestoneActivityInfo.ActivityModel;
+			m_completeGroup.SetActiveSafely(p3);
+			m_detailBtn.SetActiveSafely(p3);
 			m_completePercentGroup.SetActiveSafely(configDataTianDiJourneyMilestoneActivityInfo.ActivityProgress);
 			m_completePercentText.text = $"{tianDiJourneyMilestoneItem_ActivityBase.CompleteRate}%";
 			m_completeRankGroup.SetActiveSafely(configDataTianDiJourneyMilestoneActivityInfo.ActivityRank);
-			m_completeRankText.text = ((tianDiJourneyMilestoneItem_ActivityBase.Rank != int.MaxValue && tianDiJourneyMilestoneItem_ActivityBase.Rank != 0) ? tianDiJourneyMilestoneItem_ActivityBase.Rank.ToString() : ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeNoCondition));
+			m_completeRankText.text = ((tianDiJourneyMilestoneItem_ActivityBase.Rank != int.MaxValue && tianDiJourneyMilestoneItem_ActivityBase.Rank != 0) ? tianDiJourneyMilestoneItem_ActivityBase.Rank.ToString() : ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeNoCondition));
 			m_completeScoreGroup.SetActiveSafely(configDataTianDiJourneyMilestoneActivityInfo.ActivityPoints);
 			m_completeScoreText.text = tianDiJourneyMilestoneItem_ActivityBase.Score.ToString();
 			m_difficultGroup.SetActiveSafely(configDataTianDiJourneyMilestoneActivityInfo.ActivityModel);
@@ -128,34 +128,34 @@ public class TianDiJourneyItemActivity : TianDiJourneyUIDetailItemBase
 		}
 		if (configDataOperationalActivityInfo != null)
 		{
-			string text2 = ConfigDataUtils._0024MGb(configDataOperationalActivityInfo.TitleStrKey);
-			string arg = ((text2.Length > 0) ? text2.Substring(0, 1) : string.Empty);
+			string text = ConfigDataUtils._0024Shb(configDataOperationalActivityInfo.TitleStrKey);
+			string arg = ((text.Length > 0) ? text.Substring(0, 1) : string.Empty);
 			string arg2;
-			if (text2.Length > 2)
+			if (text.Length > 2)
 			{
-				arg2 = text2.Substring(1, text2.Length - 2);
+				arg2 = text.Substring(1, text.Length - 2);
 			}
 			else
 			{
-				arg2 = ((text2.Length > 1) ? text2.Substring(1, text2.Length - 1) : text2);
+				arg2 = ((text.Length > 1) ? text.Substring(1, text.Length - 1) : text);
 			}
-			string arg3 = ((text2.Length > 2) ? text2.Substring(text2.Length - 1, 1) : string.Empty);
+			string arg3 = ((text.Length > 2) ? text.Substring(text.Length - 1, 1) : string.Empty);
 			m_text1.text = $"{arg}<size=45>{arg2}</size>{arg3}";
 		}
-		if (_1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_AbyssChallengeNormal)
+		if (p1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_AbyssChallengeNormal)
 		{
-			m_levelGroup.SetActiveSafely(_1: true);
+			m_levelGroup.SetActiveSafely(p2: true);
 			m_qualityState.SetToUIStateExtra("SSSR");
 			string format = string.Empty;
 			string arg4 = string.Empty;
 			if (configDataTianDiJourneyMilestoneTypeInfo != null)
 			{
-				format = ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey);
+				format = ConfigDataUtils._0024Shb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey);
 			}
-			ConfigDataAbysslChallengeLevelInfo configDataAbysslChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeLevelInfo(_1.KeyId);
+			ConfigDataAbysslChallengeLevelInfo configDataAbysslChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeLevelInfo(p1.KeyId);
 			if (configDataAbysslChallengeLevelInfo != null)
 			{
-				arg4 = ConfigDataUtils._0024MGb(configDataAbysslChallengeLevelInfo.NameStrKey);
+				arg4 = ConfigDataUtils._0024Shb(configDataAbysslChallengeLevelInfo.NameStrKey);
 			}
 			if (configDataAbysslChallengeLevelInfo != null)
 			{
@@ -163,10 +163,10 @@ public class TianDiJourneyItemActivity : TianDiJourneyUIDetailItemBase
 			}
 			m_text1.text = string.Format(format, arg4);
 		}
-		if (_1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_AbyssChallengeHard)
+		if (p1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_AbyssChallengeHard)
 		{
-			TianDiJourneyMilestoneItem_AbysslChallenge tianDiJourneyMilestoneItem_AbysslChallenge = _1 as TianDiJourneyMilestoneItem_AbysslChallenge;
-			string text3 = "SSSR";
+			TianDiJourneyMilestoneItem_AbysslChallenge tianDiJourneyMilestoneItem_AbysslChallenge = p1 as TianDiJourneyMilestoneItem_AbysslChallenge;
+			string p4 = "SSSR";
 			string format2 = string.Empty;
 			string arg5 = string.Empty;
 			if (tianDiJourneyMilestoneItem_AbysslChallenge.IsNewHard)
@@ -176,18 +176,18 @@ public class TianDiJourneyItemActivity : TianDiJourneyUIDetailItemBase
 				{
 					if (damageGroupInfo.get_Item(num).StageDamage <= tianDiJourneyMilestoneItem_AbysslChallenge.Score)
 					{
-						text3 = damageGroupInfo.get_Item(num).DamageEvaluate;
+						p4 = damageGroupInfo.get_Item(num).DamageEvaluate;
 						break;
 					}
 				}
-				ConfigDataAbysslChallengeExTianDiJourney configDataAbysslChallengeExTianDiJourney = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeExTianDiJourney(_1.KeyId);
+				ConfigDataAbysslChallengeExTianDiJourney configDataAbysslChallengeExTianDiJourney = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeExTianDiJourney(p1.KeyId);
 				if (configDataAbysslChallengeExTianDiJourney != null)
 				{
-					format2 = ConfigDataUtils._0024MGb(configDataAbysslChallengeExTianDiJourney.ShowTextStrKey);
+					format2 = ConfigDataUtils._0024Shb(configDataAbysslChallengeExTianDiJourney.ShowTextStrKey);
 				}
 				if (configDataAbysslChallengeExTianDiJourney != null)
 				{
-					arg5 = ConfigDataUtils._0024MGb(configDataAbysslChallengeExTianDiJourney.NameStrKey);
+					arg5 = ConfigDataUtils._0024Shb(configDataAbysslChallengeExTianDiJourney.NameStrKey);
 				}
 				if (configDataAbysslChallengeExTianDiJourney != null)
 				{
@@ -198,44 +198,44 @@ public class TianDiJourneyItemActivity : TianDiJourneyUIDetailItemBase
 			{
 				if (configDataTianDiJourneyMilestoneTypeInfo != null)
 				{
-					format2 = ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey);
+					format2 = ConfigDataUtils._0024Shb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey);
 				}
-				ConfigDataAbysslChallengeLevelInfo configDataAbysslChallengeLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeLevelInfo(_1.KeyId);
+				ConfigDataAbysslChallengeLevelInfo configDataAbysslChallengeLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeLevelInfo(p1.KeyId);
 				for (int num2 = configDataAbysslChallengeLevelInfo2.ChallengeDamageInfos.Count - 1; num2 >= 0; num2--)
 				{
 					if (configDataAbysslChallengeLevelInfo2.ChallengeDamageInfos.get_Item(num2).StageDamage <= tianDiJourneyMilestoneItem_AbysslChallenge.Score)
 					{
-						text3 = configDataAbysslChallengeLevelInfo2.ChallengeDamageInfos.get_Item(num2).DamageEvaluate;
+						p4 = configDataAbysslChallengeLevelInfo2.ChallengeDamageInfos.get_Item(num2).DamageEvaluate;
 						break;
 					}
 				}
 				if (configDataAbysslChallengeLevelInfo2 != null)
 				{
-					arg5 = ConfigDataUtils._0024MGb(configDataAbysslChallengeLevelInfo2.NameStrKey);
+					arg5 = ConfigDataUtils._0024Shb(configDataAbysslChallengeLevelInfo2.NameStrKey);
 				}
 				if (configDataAbysslChallengeLevelInfo2 != null)
 				{
 					m_icon.sprite = AssetUtility.GetSprite(configDataAbysslChallengeLevelInfo2.ItemIcon);
 				}
 			}
-			m_levelGroup.SetActiveSafely(_1: true);
+			m_levelGroup.SetActiveSafely(p2: true);
 			m_text1.text = string.Format(format2, arg5);
-			m_qualityState.SetToUIStateExtra(text3);
-			m_completeGroup.SetActiveSafely(_1: true);
-			m_detailBtn.SetActiveSafely(_1: true);
-			m_damageGroup.SetActiveSafely(_1: true);
+			m_qualityState.SetToUIStateExtra(p4);
+			m_completeGroup.SetActiveSafely(p2: true);
+			m_detailBtn.SetActiveSafely(p2: true);
+			m_damageGroup.SetActiveSafely(p2: true);
 			m_damageText.text = SoulAbyssUtility.GetFormatDamageNum(tianDiJourneyMilestoneItem_AbysslChallenge.Score);
-			m_completeRankGroup.SetActiveSafely(_1: true);
-			m_completeRankText.text = ((tianDiJourneyMilestoneItem_AbysslChallenge.Rank != int.MaxValue && tianDiJourneyMilestoneItem_AbysslChallenge.Rank != 0) ? tianDiJourneyMilestoneItem_AbysslChallenge.Rank.ToString() : ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeNoCondition));
+			m_completeRankGroup.SetActiveSafely(p2: true);
+			m_completeRankText.text = ((tianDiJourneyMilestoneItem_AbysslChallenge.Rank != int.MaxValue && tianDiJourneyMilestoneItem_AbysslChallenge.Rank != 0) ? tianDiJourneyMilestoneItem_AbysslChallenge.Rank.ToString() : ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeNoCondition));
 		}
-		if (_1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_TearlessGameReachMax)
+		if (p1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_TearlessGameReachMax)
 		{
 			string format3 = string.Empty;
 			if (configDataTianDiJourneyMilestoneTypeInfo != null)
 			{
-				format3 = ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey);
+				format3 = ConfigDataUtils._0024Shb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey);
 			}
-			m_text1.text = string.Format(format3, _1.KeyId);
+			m_text1.text = string.Format(format3, p1.KeyId);
 			m_icon.sprite = AssetUtility.GetSprite("Assets/GameProject/RuntimeAssets/UI/UIImage/BadgeImage_ABS/NoTag/CourseSunianzhimen.png@CourseSunianzhimen");
 		}
 	}

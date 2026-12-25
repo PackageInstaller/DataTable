@@ -33,7 +33,7 @@ public class PeakArenaPlusBpPropertyFilterUIController : UIControllerBase
 				continue;
 			}
 			ActorSign actorSignType = (ActorSign)Enum.Parse(typeof(ActorSign), text + commonUIStateController.gameObject.name);
-			m_actorSignFilterRoot.SetActiveSafely(_1: true);
+			m_actorSignFilterRoot.SetActiveSafely(p2: true);
 			commonUIStateController.GetComponent<ButtonEx>().AddClickListener(() =>
 			{
 				OnJobFilterBtnClicked(actorSignType);
@@ -42,13 +42,13 @@ public class PeakArenaPlusBpPropertyFilterUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateFilters(bool _1, ActorSign _1, HashSet<ActorSign> _1)
+	public void UpdateFilters(bool p1, ActorSign p2, HashSet<ActorSign> p3)
 	{
-		m_currFilterToggleOn = _1;
-		m_currFilterActorSign = _1;
+		m_currFilterToggleOn = p1;
+		m_currFilterActorSign = p2;
 		foreach (KeyValuePair<ActorSign, CommonUIStateController> actorSignFilter in m_actorSignFilters)
 		{
-			if (!_1.Contains(actorSignFilter.Key))
+			if (!p3.Contains(actorSignFilter.Key))
 			{
 				if ((bool)actorSignFilter.Value && actorSignFilter.Value.gameObject != null)
 				{
@@ -57,17 +57,17 @@ public class PeakArenaPlusBpPropertyFilterUIController : UIControllerBase
 			}
 			else if (!(actorSignFilter.Value == null) && !(actorSignFilter.Value.gameObject == null))
 			{
-				actorSignFilter.Value.SetToUIStateExtra((!_1 || actorSignFilter.Key == _1) ? "Normal" : "Gray");
+				actorSignFilter.Value.SetToUIStateExtra((!p1 || actorSignFilter.Key == p2) ? "Normal" : "Gray");
 			}
 		}
 	}
 
-	private void OnJobFilterBtnClicked(ActorSign _1)
+	private void OnJobFilterBtnClicked(ActorSign p1)
 	{
 		if (ActionOnActorSignFilter != null)
 		{
-			bool flag = m_currFilterActorSign == _1 && m_currFilterToggleOn;
-			ActionOnActorSignFilter(!flag, _1);
+			bool flag = m_currFilterActorSign == p1 && m_currFilterToggleOn;
+			ActionOnActorSignFilter(!flag, p1);
 		}
 	}
 }

@@ -104,22 +104,22 @@ public class ChasmUIController : UIControllerBase
 		ConfigDataItemInfo itemConfig = ChasmUIUtil.GetItemConfig();
 		m_iconImage.sprite = ((itemConfig != null) ? AssetUtility.GetSprite(itemConfig.ItemIcon) : m_iconImage.sprite);
 		IGlobalEventOfChasm chasm = ChasmUIUtil.GetChasm();
-		m_slider.value = ((chasm != null) ? ((float)chasm._0024Zhd() / 100f) : 0f);
-		m_percentTxt.text = ((chasm != null) ? (chasm._0024Zhd() + "%") : "0%");
+		m_slider.value = ((chasm != null) ? ((float)chasm._0024BId() / 100f) : 0f);
+		m_percentTxt.text = ((chasm != null) ? (chasm._0024BId() + "%") : "0%");
 		if (chasm != null)
 		{
-			DateTime dateTime = chasm._0024AHd();
-			DateTime dateTime2 = chasm._0024bHd();
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
+			DateTime dateTime = chasm._0024CId();
+			DateTime dateTime2 = chasm._0024dId();
+			string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
 			string arg = string.Format(text + " {2:D2}:{3:D2}", dateTime.Month, dateTime.Day, dateTime.TimeOfDay.Hours, dateTime.TimeOfDay.Minutes);
 			string arg2 = string.Format(text + " {2:D2}:{3:D2}", dateTime2.Month, dateTime2.Day, dateTime2.TimeOfDay.Hours, dateTime2.TimeOfDay.Minutes);
-			m_timeTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime), arg, arg2);
+			m_timeTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityTime), arg, arg2);
 		}
 	}
 
 	public CommonUIStateEffectProcess CreateShowEffect()
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_stateCtrl, "Show", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_stateCtrl, "Show", p3: false, p4: true));
 	}
 
 	private void SerialPlayDotOpenEffect()
@@ -138,19 +138,19 @@ public class ChasmUIController : UIControllerBase
 		}
 	}
 
-	private void OnNodeBtnClick(ENChasmNodeType _1, ConfigDataChasmNodeInfo _1)
+	private void OnNodeBtnClick(ENChasmNodeType p1, ConfigDataChasmNodeInfo p2)
 	{
-		if (_1 == ENChasmNodeType.Map && EventOnMapBtnClick != null)
+		if (p1 == ENChasmNodeType.Map && EventOnMapBtnClick != null)
 		{
 			EventOnMapBtnClick();
 		}
-		else if (_1 == ENChasmNodeType.Boss && EventOnBossInfoNodeBtnClick != null)
+		else if (p1 == ENChasmNodeType.Boss && EventOnBossInfoNodeBtnClick != null)
 		{
-			EventOnBossInfoNodeBtnClick(_1);
+			EventOnBossInfoNodeBtnClick(p2);
 		}
-		else if (_1 == ENChasmNodeType.Information && EventOnInformationNodeBtnClick != null)
+		else if (p1 == ENChasmNodeType.Information && EventOnInformationNodeBtnClick != null)
 		{
-			EventOnInformationNodeBtnClick(_1);
+			EventOnInformationNodeBtnClick(p2);
 		}
 	}
 

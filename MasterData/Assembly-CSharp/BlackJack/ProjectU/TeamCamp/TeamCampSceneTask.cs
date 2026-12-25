@@ -36,8 +36,8 @@ public class TeamCampSceneTask : MapSceneTaskBase
 		public void Reset()
 		{
 			m_isJoined = false;
-			joinCtrl.SetActiveSafely(_1: false);
-			leaveCtrl.SetActiveSafely(_1: true);
+			joinCtrl.SetActiveSafely(p2: false);
+			leaveCtrl.SetActiveSafely(p2: true);
 			leaveCtrl.Play(null, null);
 		}
 
@@ -46,8 +46,8 @@ public class TeamCampSceneTask : MapSceneTaskBase
 			if (!m_isJoined)
 			{
 				m_isJoined = true;
-				leaveCtrl.SetActiveSafely(_1: false);
-				joinCtrl.SetActiveSafely(_1: true);
+				leaveCtrl.SetActiveSafely(p2: false);
+				joinCtrl.SetActiveSafely(p2: true);
 				joinCtrl.Play(null, null);
 			}
 		}
@@ -57,8 +57,8 @@ public class TeamCampSceneTask : MapSceneTaskBase
 			if (m_isJoined)
 			{
 				m_isJoined = false;
-				joinCtrl.SetActiveSafely(_1: false);
-				leaveCtrl.SetActiveSafely(_1: true);
+				joinCtrl.SetActiveSafely(p2: false);
+				leaveCtrl.SetActiveSafely(p2: true);
 				leaveCtrl.Play(null, null);
 			}
 		}
@@ -107,25 +107,25 @@ public class TeamCampSceneTask : MapSceneTaskBase
 		TaskManager.Instance.StopTaskWithTaskName(typeof(TeamCampSceneTask).Name);
 	}
 
-	public TeamCampSceneTask(string _1)
-		: base(_1)
+	public TeamCampSceneTask(string p1)
+		: base(p1)
 	{
-		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.TeamCamp_ShowHighlight, OnShowHighlight);
-		Singleton<EventManager>.Instance._0024qNb(EventID.TeamCamp_HideHighlight, OnHideHighlight);
+		Singleton<EventManager>.Instance._0024xob<int, int>(EventID.TeamCamp_ShowHighlight, OnShowHighlight);
+		Singleton<EventManager>.Instance._0024wob(EventID.TeamCamp_HideHighlight, OnHideHighlight);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.TeamCamp_ShowHighlight, OnShowHighlight);
-		Singleton<EventManager>.Instance._0024SNb(EventID.TeamCamp_HideHighlight, OnHideHighlight);
+		Singleton<EventManager>.Instance._0024Zob<int, int>(EventID.TeamCamp_ShowHighlight, OnShowHighlight);
+		Singleton<EventManager>.Instance._0024Yob(EventID.TeamCamp_HideHighlight, OnHideHighlight);
 	}
 
-	private void OnShowHighlight(int _1, int _1)
+	private void OnShowHighlight(int p1, int p2)
 	{
 		for (int i = 0; i < m_slotList.Count; i++)
 		{
-			m_slotList.get_Item(i).selectEfxObj.SetActiveSafely(i == _1 || i == _1);
+			m_slotList.get_Item(i).selectEfxObj.SetActiveSafely(i == p1 || i == p2);
 		}
 	}
 
@@ -133,11 +133,11 @@ public class TeamCampSceneTask : MapSceneTaskBase
 	{
 		for (int i = 0; i < m_slotList.Count; i++)
 		{
-			m_slotList.get_Item(i).selectEfxObj.SetActiveSafely(_1: false);
+			m_slotList.get_Item(i).selectEfxObj.SetActiveSafely(p2: false);
 		}
 	}
 
-	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		UnitySceneLayer unitySceneLayer = m_layerArray[0] as UnitySceneLayer;
 		if (unitySceneLayer == null)
@@ -145,7 +145,7 @@ public class TeamCampSceneTask : MapSceneTaskBase
 			return;
 		}
 		m_scene = unitySceneLayer.Scene;
-		m_rootObj = unitySceneLayer.UnitySceneRootObjs.Find((GameObject gameObject3) => gameObject3.name == "Root");
+		m_rootObj = unitySceneLayer.UnitySceneRootObjs.Find((GameObject gameObject2) => gameObject2.name == "Root");
 		if (m_rootObj == null)
 		{
 			return;
@@ -158,20 +158,20 @@ public class TeamCampSceneTask : MapSceneTaskBase
 			for (int num = 0; num < gameObject.transform.childCount; num++)
 			{
 				TeamCampPlayerSlot teamCampPlayerSlot = new TeamCampPlayerSlot();
-				GameObject gameObject2 = (teamCampPlayerSlot.rootObj = gameObject.transform.GetChild(num).gameObject);
-				teamCampPlayerSlot.selectEfxObj = gameObject2.FindChild("SelectEfx");
-				teamCampPlayerSlot.attachRoot = gameObject2.FindChild("AttachRoot");
-				teamCampPlayerSlot.joinCtrl = gameObject2.FindChild("Join").GetComponent<ActiveTriggerController>();
-				teamCampPlayerSlot.leaveCtrl = gameObject2.FindChild("Leave").GetComponent<ActiveTriggerController>();
-				EventTriggerListener.Get(teamCampPlayerSlot.colliderObj = gameObject2.FindChild("Collider")).onClick = OnColliderClick;
-				teamCampPlayerSlot.selectEfxObj.SetActiveSafely(_1: false);
+				GameObject p2 = (teamCampPlayerSlot.rootObj = gameObject.transform.GetChild(num).gameObject);
+				teamCampPlayerSlot.selectEfxObj = p2.FindChild("SelectEfx");
+				teamCampPlayerSlot.attachRoot = p2.FindChild("AttachRoot");
+				teamCampPlayerSlot.joinCtrl = p2.FindChild("Join").GetComponent<ActiveTriggerController>();
+				teamCampPlayerSlot.leaveCtrl = p2.FindChild("Leave").GetComponent<ActiveTriggerController>();
+				EventTriggerListener.Get(teamCampPlayerSlot.colliderObj = p2.FindChild("Collider")).onClick = OnColliderClick;
+				teamCampPlayerSlot.selectEfxObj.SetActiveSafely(p2: false);
 				m_slotList.Add(teamCampPlayerSlot);
 			}
 		}
 		m_newCharacterManager = new NewCharacterManager();
 		m_newCharacterManager.Init(null, m_mainCamera);
 		m_isLoadComplete = true;
-		base.OnLoadStaticResCompleted(_1);
+		base.OnLoadStaticResCompleted(p1);
 	}
 
 	public void ResetAllSlots()
@@ -182,17 +182,17 @@ public class TeamCampSceneTask : MapSceneTaskBase
 		}
 	}
 
-	public void SetTeam(ISectionTeam _1)
+	public void SetTeam(ISectionTeam p1)
 	{
-		if (m_team != _1)
+		if (m_team != p1)
 		{
 			m_needResetInviteList = true;
 		}
-		m_team = _1;
+		m_team = p1;
 		m_memberList.Clear();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_memberList.AddRange(_1._0024Bid());
+			m_memberList.AddRange(p1._0024Djd());
 		}
 		for (int i = 0; i < m_slotList.Count; i++)
 		{
@@ -209,19 +209,19 @@ public class TeamCampSceneTask : MapSceneTaskBase
 		StartUpdatePipeLine();
 	}
 
-	public void AddPlayer(ISectionTeamMember _1)
+	public void AddPlayer(ISectionTeamMember p1)
 	{
 		SetTeam(m_team);
 	}
 
-	public void RemovePlayer(ISectionTeamMember _1)
+	public void RemovePlayer(ISectionTeamMember p1)
 	{
 		SetTeam(m_team);
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			UnityEngine.SceneManagement.SceneManager.SetActiveScene(m_scene);
 		}
@@ -230,10 +230,10 @@ public class TeamCampSceneTask : MapSceneTaskBase
 			RemoveSlotPlayer();
 			ResourceManager.Instance.UnloadUnusedAssets();
 		}
-		m_rootObj.SetActiveSafely(_1);
+		m_rootObj.SetActiveSafely(p1);
 	}
 
-	public int GetSlotIndex(Vector2 _1)
+	public int GetSlotIndex(Vector2 p1)
 	{
 		if (m_mainCamera != null)
 		{
@@ -243,7 +243,7 @@ public class TeamCampSceneTask : MapSceneTaskBase
 			for (int i = 0; i < m_slotList.Count; i++)
 			{
 				Vector2 vector3 = m_mainCamera.WorldToScreenPoint(m_slotList.get_Item(i).rootObj.transform.position);
-				if (Mathf.Abs(_1.x - vector3.x) < num / 2f)
+				if (Mathf.Abs(p1.x - vector3.x) < num / 2f)
 				{
 					return i;
 				}
@@ -252,26 +252,26 @@ public class TeamCampSceneTask : MapSceneTaskBase
 		return -1;
 	}
 
-	protected override void UpdateView(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void UpdateView(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		base.UpdateView(_1);
+		base.UpdateView(p1);
 		RemoveSlotPlayer();
 		for (int i = 0; i < m_memberList.Count; i++)
 		{
 			ISectionTeamMember sectionTeamMember = m_memberList.get_Item(i);
 			TeamCampPlayerSlot teamCampPlayerSlot = m_slotList.get_Item(sectionTeamMember.Position);
-			int num = 0;
-			int num2 = 0;
+			int p2 = 0;
+			int p3 = 0;
 			ConfigDataCharacterShowInfo characterShowInfoByHeadIcon = UIUtility.GetCharacterShowInfoByHeadIcon(sectionTeamMember.Summary.Sumamry.HeadIcon, sectionTeamMember.Summary.Sumamry.BattleShowIcon);
 			if (characterShowInfoByHeadIcon != null)
 			{
-				num2 = characterShowInfoByHeadIcon.ID;
-				num = characterShowInfoByHeadIcon.OwnerCharId;
+				p3 = characterShowInfoByHeadIcon.ID;
+				p2 = characterShowInfoByHeadIcon.OwnerCharId;
 			}
 			int weaponGrade = sectionTeamMember.Summary.WeaponGrade;
-			NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(num, weaponGrade, num2, teamCampPlayerSlot.attachRoot.transform);
+			NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(p2, weaponGrade, p3, teamCampPlayerSlot.attachRoot.transform);
 			teamCampPlayerSlot.actorObj = normalSceneActor.gameObject;
-			m_newCharacterManager.AddActor(num, normalSceneActor);
+			m_newCharacterManager.AddActor(p2, normalSceneActor);
 		}
 	}
 
@@ -297,12 +297,12 @@ public class TeamCampSceneTask : MapSceneTaskBase
 		m_newCharacterManager.RemoveAll();
 	}
 
-	private void OnColliderClick(GameObject _1)
+	private void OnColliderClick(GameObject p1)
 	{
 		for (int i = 0; i < m_slotList.Count; i++)
 		{
 			TeamCampPlayerSlot teamCampPlayerSlot = m_slotList.get_Item(i);
-			if (IsSlotEmpty(i) && teamCampPlayerSlot.colliderObj == _1)
+			if (IsSlotEmpty(i) && teamCampPlayerSlot.colliderObj == p1)
 			{
 				TeamInviteListUITask.StartTask(m_needResetInviteList);
 				m_needResetInviteList = false;
@@ -311,11 +311,11 @@ public class TeamCampSceneTask : MapSceneTaskBase
 		}
 	}
 
-	private bool IsSlotEmpty(int _1)
+	private bool IsSlotEmpty(int p1)
 	{
 		foreach (ISectionTeamMember member in m_memberList)
 		{
-			if (member.Position == _1)
+			if (member.Position == p1)
 			{
 				return false;
 			}

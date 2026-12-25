@@ -88,14 +88,14 @@ public sealed class ArenaDataSectionNtf : IMessage<ArenaDataSectionNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ArenaDataSectionNtf(ArenaDataSectionNtf _1)
+	public ArenaDataSectionNtf(ArenaDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		ArenaPlayerData_ = ((_1.ArenaPlayerData_ != null) ? _1.ArenaPlayerData_.Clone() : null);
-		CurBattleInfo_ = ((_1.CurBattleInfo_ != null) ? _1.CurBattleInfo_.Clone() : null);
-		ArenaReports_ = _1.ArenaReports_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		ArenaPlayerData_ = ((p1.ArenaPlayerData_ != null) ? p1.ArenaPlayerData_.Clone() : null);
+		CurBattleInfo_ = ((p1.CurBattleInfo_ != null) ? p1.CurBattleInfo_.Clone() : null);
+		ArenaReports_ = p1.ArenaReports_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ArenaDataSectionNtf : IMessage<ArenaDataSectionNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ArenaDataSectionNtf);
+		return Equals(p1 as ArenaDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ArenaDataSectionNtf _1)
+	public bool Equals(ArenaDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!object.Equals(ArenaPlayerData, _1.ArenaPlayerData))
+		if (!object.Equals(ArenaPlayerData, p1.ArenaPlayerData))
 		{
 			return false;
 		}
-		if (!object.Equals(CurBattleInfo, _1.CurBattleInfo))
+		if (!object.Equals(CurBattleInfo, p1.CurBattleInfo))
 		{
 			return false;
 		}
-		if (!ArenaReports_.Equals(_1.ArenaReports_))
+		if (!ArenaReports_.Equals(p1.ArenaReports_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ArenaDataSectionNtf : IMessage<ArenaDataSectionNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (ArenaPlayerData_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(ArenaPlayerData);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(ArenaPlayerData);
 		}
 		if (CurBattleInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(CurBattleInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(CurBattleInfo);
 		}
-		ArenaReports_.WriteTo(_1, _repeated_ArenaReports_codec);
+		ArenaReports_.WriteTo(p1, _repeated_ArenaReports_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,66 +220,66 @@ public sealed class ArenaDataSectionNtf : IMessage<ArenaDataSectionNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ArenaDataSectionNtf _1)
+	public void MergeFrom(ArenaDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		if (_1.ArenaPlayerData_ != null)
+		if (p1.ArenaPlayerData_ != null)
 		{
 			if (ArenaPlayerData_ == null)
 			{
 				ArenaPlayerData_ = new ProArenaPlayerInfo();
 			}
-			ArenaPlayerData.MergeFrom(_1.ArenaPlayerData);
+			ArenaPlayerData.MergeFrom(p1.ArenaPlayerData);
 		}
-		if (_1.CurBattleInfo_ != null)
+		if (p1.CurBattleInfo_ != null)
 		{
 			if (CurBattleInfo_ == null)
 			{
 				CurBattleInfo_ = new ProArenaBattleInfo();
 			}
-			CurBattleInfo.MergeFrom(_1.CurBattleInfo);
+			CurBattleInfo.MergeFrom(p1.CurBattleInfo);
 		}
-		ArenaReports_.Add(_1.ArenaReports_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		ArenaReports_.Add(p1.ArenaReports_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
 				if (ArenaPlayerData_ == null)
 				{
 					ArenaPlayerData_ = new ProArenaPlayerInfo();
 				}
-				_1.ReadMessage(ArenaPlayerData_);
+				p1.ReadMessage(ArenaPlayerData_);
 				break;
 			case 26u:
 				if (CurBattleInfo_ == null)
 				{
 					CurBattleInfo_ = new ProArenaBattleInfo();
 				}
-				_1.ReadMessage(CurBattleInfo_);
+				p1.ReadMessage(CurBattleInfo_);
 				break;
 			case 34u:
-				ArenaReports_.AddEntriesFrom(_1, _repeated_ArenaReports_codec);
+				ArenaReports_.AddEntriesFrom(p1, _repeated_ArenaReports_codec);
 				break;
 			}
 		}

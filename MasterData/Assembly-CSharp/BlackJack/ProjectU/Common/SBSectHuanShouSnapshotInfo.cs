@@ -6,27 +6,27 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectHuanShouSnapshotInfo
 {
 	[CompilerGenerated]
-	private int _0024zQA;
+	private int _0024srA;
 
 	[CompilerGenerated]
-	private int _0024ZQA;
+	private int _0024SrA;
 
 	public List<SBSectHuanShouCrystalInfo> CrystalSlotSnapshots = new List<SBSectHuanShouCrystalInfo>();
 
 	[CompilerGenerated]
-	private int _0024arA;
+	private int _0024trA;
 
 	public int HuanShouId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024zQA;
+			return _0024srA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zQA = value;
+			_0024srA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class SBSectHuanShouSnapshotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZQA;
+			return _0024SrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZQA = value;
+			_0024SrA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class SBSectHuanShouSnapshotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024arA;
+			return _0024trA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024arA = value;
+			_0024trA = value;
 		}
 	}
 }

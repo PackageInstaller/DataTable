@@ -69,15 +69,15 @@ public class GuildBattleMainNPCUIController : MonoBehaviour
 		m_fxParent = transform.Find("LightGroup/EmenyIcon6/FX_Dummy");
 	}
 
-	public void UpdateView(Action<int, string> _1, int _1)
+	public void UpdateView(Action<int, string> p1, int p2)
 	{
-		m_groupCtrl.SetToUIStateExtra("Normal", false, false);
+		m_groupCtrl.SetToUIStateExtra("Normal", p2: false, p3: false);
 		bool flag = transform.GetSiblingIndex() == 0;
-		_1 = ((_1 < m_itemPngPaths.Count) ? _1 : 0);
-		_1 = (flag ? (_1 % 2) : _1);
-		string text = (flag ? m_firstItemPngPaths.get_Item(_1) : m_itemPngPaths.get_Item(_1));
-		string text2 = (flag ? m_firstItemFxPaths.get_Item(_1) : m_itemFxPaths.get_Item(_1));
-		string value = (flag ? m_firstItemFxNames.get_Item(_1) : m_itemFxNames.get_Item(_1));
+		p2 = ((p2 < m_itemPngPaths.Count) ? p2 : 0);
+		p2 = (flag ? (p2 % 2) : p2);
+		string p3 = (flag ? m_firstItemPngPaths.get_Item(p2) : m_itemPngPaths.get_Item(p2));
+		string p4 = (flag ? m_firstItemFxPaths.get_Item(p2) : m_itemFxPaths.get_Item(p2));
+		string value = (flag ? m_firstItemFxNames.get_Item(p2) : m_itemFxNames.get_Item(p2));
 		if (m_fxParent.childCount > 0)
 		{
 			GameObject gameObject = m_fxParent.GetChild(0).gameObject;
@@ -89,15 +89,15 @@ public class GuildBattleMainNPCUIController : MonoBehaviour
 		}
 		if (m_fxParent.childCount <= 0)
 		{
-			GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(text2), m_fxParent);
+			GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(p4), m_fxParent);
 		}
-		m_pvePng1.sprite = AssetUtility.GetSprite(text);
-		m_pvePng2.sprite = AssetUtility.GetSprite(text);
+		m_pvePng1.sprite = AssetUtility.GetSprite(p3);
+		m_pvePng2.sprite = AssetUtility.GetSprite(p3);
 		m_pvePng1.SetNativeSize();
 		m_pvePng2.SetNativeSize();
 		ConfigDataGuildBattlePveLevelInfo pVEBattleLevelByLibraryId = GuildBattleMainUIUtil.GetPVEBattleLevelByLibraryId(LibraryId);
 		m_valueTxt.text = " X" + ((pVEBattleLevelByLibraryId != null) ? pVEBattleLevelByLibraryId.SuccessScore.ToString() : "0");
-		m_itemClickCb = _1;
+		m_itemClickCb = p1;
 	}
 
 	private void OnItemClick()

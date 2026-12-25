@@ -20,11 +20,11 @@ public class BattleResultPeakArena : BattleResultMultiPlayer
 		}
 	}
 
-	public void ReceivePeakArena(int _1, int _1, int _1, int _1, BattleResultDataCollection _1)
+	public void ReceivePeakArena(int p1, int p2, int p3, int p4, BattleResultDataCollection p5)
 	{
 		m_isReceivePeakArena = true;
-		m_collection = _1;
-		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024AFD();
+		m_collection = p5;
+		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024CGD();
 		if (peakArenaPlayerInfo != null)
 		{
 			m_collection.peakArenaResultFeatureData.curPeakArenaGrade = peakArenaPlayerInfo.Grade;
@@ -32,13 +32,13 @@ public class BattleResultPeakArena : BattleResultMultiPlayer
 			m_collection.peakArenaResultFeatureData.curPeakArenaScore = peakArenaPlayerInfo.Score;
 			m_collection.peakArenaResultFeatureData.curPeakArenaHotExp = peakArenaPlayerInfo.Hot;
 			int totalExp = LevelExpUtility.GetTotalExp(LevelExpUtility.EExpType.PeakArenaStar, m_collection.peakArenaResultFeatureData.prePeakArenaGrade, m_collection.peakArenaResultFeatureData.prePeakArenaStar);
-			totalExp += _1;
+			totalExp += p1;
 			LevelExpUtility.GetLevelExp(LevelExpUtility.EExpType.PeakArenaStar, totalExp, out m_collection.peakArenaResultFeatureData.peakArenaWinGrade, out m_collection.peakArenaResultFeatureData.peakArenaWinStar);
-			m_collection.peakArenaResultFeatureData.deltaPeakArenaHotExp = _1;
-			m_collection.peakArenaResultFeatureData.peakArenaHotExpLevelUp = _1 > 0;
-			Debug.Log($"CurGrade:{m_collection.peakArenaResultFeatureData.curPeakArenaGrade},CurStar:{m_collection.peakArenaResultFeatureData.curPeakArenaStar},CurScore:{m_collection.peakArenaResultFeatureData.curPeakArenaScore},CurHot:{m_collection.peakArenaResultFeatureData.curPeakArenaHotExp},WinGrade:{m_collection.peakArenaResultFeatureData.peakArenaWinGrade},WinStar:{m_collection.peakArenaResultFeatureData.peakArenaWinStar},DeltaHot:{m_collection.peakArenaResultFeatureData.deltaPeakArenaHotExp},LevelUp:{m_collection.peakArenaResultFeatureData.peakArenaHotExpLevelUp},StarWinLose:{_1},StarHot:{_1},");
+			m_collection.peakArenaResultFeatureData.deltaPeakArenaHotExp = p3;
+			m_collection.peakArenaResultFeatureData.peakArenaHotExpLevelUp = p2 > 0;
+			Debug.Log($"CurGrade:{m_collection.peakArenaResultFeatureData.curPeakArenaGrade},CurStar:{m_collection.peakArenaResultFeatureData.curPeakArenaStar},CurScore:{m_collection.peakArenaResultFeatureData.curPeakArenaScore},CurHot:{m_collection.peakArenaResultFeatureData.curPeakArenaHotExp},WinGrade:{m_collection.peakArenaResultFeatureData.peakArenaWinGrade},WinStar:{m_collection.peakArenaResultFeatureData.peakArenaWinStar},DeltaHot:{m_collection.peakArenaResultFeatureData.deltaPeakArenaHotExp},LevelUp:{m_collection.peakArenaResultFeatureData.peakArenaHotExpLevelUp},StarWinLose:{p1},StarHot:{p2},");
 		}
-		PeakArenaSeasonInfo peakArenaSeasonInfo = GameStaticVar.gamePlayer._0024bFD();
+		PeakArenaSeasonInfo peakArenaSeasonInfo = GameStaticVar.gamePlayer._0024dGD();
 		if (peakArenaSeasonInfo != null)
 		{
 			if (peakArenaSeasonInfo.RankingMatch != null)
@@ -54,7 +54,7 @@ public class BattleResultPeakArena : BattleResultMultiPlayer
 		{
 			Debug.LogError("[Result]PeakArenaSeasonInfo is Null");
 		}
-		m_collection.SetIntParam("extraScore", _1);
+		m_collection.SetIntParam("extraScore", p4);
 		TryStartHandleResult();
 	}
 
@@ -62,7 +62,7 @@ public class BattleResultPeakArena : BattleResultMultiPlayer
 	{
 		if (m_record.m_isGiveUp && TeamUtility.IsFriendTeamType(m_record.m_winTeam.GetValueOrDefault()))
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaReportTip_AttackerEscape), base.OnStartHandleResult);
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_ArenaReportTip_AttackerEscape), base.OnStartHandleResult);
 		}
 		else
 		{

@@ -6,72 +6,72 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class ChatDataContainerBase : IChatDataContainerBase
 {
-	private ChatDataSectionBase _0024PRb;
+	private ChatDataSectionBase _0024msb;
 
-	public virtual void _0024Uve(ChatDataSectionBase _1)
+	public virtual void _0024JWe(ChatDataSectionBase p1)
 	{
-		_0024PRb = _1;
+		_0024msb = p1;
 	}
 
-	public void _0024qve(int _1, DateTime _1, string _1 = "")
+	public void _0024fWe(int p1, DateTime p2, string p3 = "")
 	{
-		_0024PRb.m_bannedType = _1;
-		_0024PRb.m_bannedTime = _1;
-		_0024PRb.m_bannedReason = _1;
-		_0024PRb._0024uGd();
+		_0024msb.m_bannedType = p1;
+		_0024msb.m_bannedTime = p2;
+		_0024msb.m_bannedReason = p3;
+		_0024msb._0024wHd();
 	}
 
-	public void _0024Qve()
+	public void _0024FWe()
 	{
-		_0024PRb.m_bannedType = 0;
-		_0024PRb.m_bannedTime = DateTime.MinValue;
-		_0024PRb.m_bannedReason = string.Empty;
-		_0024PRb._0024uGd();
+		_0024msb.m_bannedType = 0;
+		_0024msb.m_bannedTime = DateTime.MinValue;
+		_0024msb.m_bannedReason = string.Empty;
+		_0024msb._0024wHd();
 	}
 
-	public DateTime _0024rve()
+	public DateTime _0024gWe()
 	{
-		return _0024PRb.m_bannedTime;
+		return _0024msb.m_bannedTime;
 	}
 
-	public string _0024Rve()
+	public string _0024GWe()
 	{
-		return _0024PRb.m_bannedReason;
+		return _0024msb.m_bannedReason;
 	}
 
-	public int _0024sve()
+	public int _0024hWe()
 	{
-		return _0024PRb.m_bannedType;
+		return _0024msb.m_bannedType;
 	}
 
-	public void _0024Sve(ChatReportEntry _1)
+	public void _0024HWe(ChatReportEntry p1)
 	{
-		_0024PRb.m_chatReportEntries.Add(_1);
-		_0024PRb._0024uGd();
+		_0024msb.m_chatReportEntries.Add(p1);
+		_0024msb._0024wHd();
 	}
 
-	public IEnumerable<ChatReportEntry> _0024tve()
+	public IEnumerable<ChatReportEntry> _0024iWe()
 	{
-		return _0024PRb.m_chatReportEntries;
+		return _0024msb.m_chatReportEntries;
 	}
 
-	public List<string> _0024Tve()
+	public List<string> _0024IWe()
 	{
-		return _0024PRb.m_recentChatPlayerList;
+		return _0024msb.m_recentChatPlayerList;
 	}
 
-	public void _0024uve(string _1)
+	public void _0024jWe(string p1)
 	{
-		List<string> recentChatPlayerList = _0024PRb.m_recentChatPlayerList;
-		if (recentChatPlayerList.Count <= 0 || !(recentChatPlayerList.get_Item(recentChatPlayerList.Count - 1) == _1))
+		List<string> recentChatPlayerList = _0024msb.m_recentChatPlayerList;
+		if (recentChatPlayerList.Count <= 0 || !(recentChatPlayerList.get_Item(recentChatPlayerList.Count - 1) == p1))
 		{
-			recentChatPlayerList.RemoveAll((string text) => text == _1);
+			recentChatPlayerList.RemoveAll((string text) => text == p1);
 			if (recentChatPlayerList.Count >= ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_RecentContactsMaxCount))
 			{
 				recentChatPlayerList.RemoveAt(0);
 			}
-			recentChatPlayerList.Add(_1);
-			_0024PRb._0024uGd();
+			recentChatPlayerList.Add(p1);
+			_0024msb._0024wHd();
 		}
 	}
 }

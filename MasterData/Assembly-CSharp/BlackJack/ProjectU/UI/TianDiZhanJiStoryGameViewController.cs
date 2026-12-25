@@ -109,16 +109,16 @@ public class TianDiZhanJiStoryGameViewController : UIControllerBase
 		base.Clear();
 	}
 
-	public void ChangeScene(string _1)
+	public void ChangeScene(string p1)
 	{
 		m_scrollRect.enabled = true;
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryGameViewController ChangeScene Error. sceneName is null");
 		}
 		else
 		{
-			if (m_currSceneCtrl != null && m_currSceneCtrl.sceneName == _1)
+			if (m_currSceneCtrl != null && m_currSceneCtrl.sceneName == p1)
 			{
 				return;
 			}
@@ -126,26 +126,26 @@ public class TianDiZhanJiStoryGameViewController : UIControllerBase
 			ReclaimPlayer();
 			foreach (KeyValuePair<string, TianDiZhanJiStorySceneUIController> item in m_scenesDic)
 			{
-				item.Value.SetActiveSafely(_1: false);
+				item.Value.SetActiveSafely(p2: false);
 			}
-			m_currSceneCtrl = LoadScene(_1);
-			m_currSceneCtrl.SetActiveSafely(_1: true);
+			m_currSceneCtrl = LoadScene(p1);
+			m_currSceneCtrl.SetActiveSafely(p2: true);
 		}
 	}
 
-	public void LoadPlayer(string _1, int _1, int _1 = 1)
+	public void LoadPlayer(string p1, int p2, int p3 = 1)
 	{
 		if ((bool)m_currSceneCtrl)
 		{
-			m_playerCtrl.ChangeActor(_1, m_currSceneCtrl.m_centerLayer);
+			m_playerCtrl.ChangeActor(p1, m_currSceneCtrl.m_centerLayer);
 		}
 		else
 		{
-			m_playerCtrl.ChangeActor(_1, m_contentRoot);
+			m_playerCtrl.ChangeActor(p1, m_contentRoot);
 		}
-		if (!SetPlayerPos(_1, _1))
+		if (!SetPlayerPos(p2, p3))
 		{
-			SetPlayerPos(new Vector2(200f, -125f), _1);
+			SetPlayerPos(new Vector2(200f, -125f), p3);
 		}
 		PlayPlayerAnim("Idle");
 		m_isPlaying = false;
@@ -160,15 +160,15 @@ public class TianDiZhanJiStoryGameViewController : UIControllerBase
 		}
 	}
 
-	public void PlayPlayerAnim(string _1)
+	public void PlayPlayerAnim(string p1)
 	{
-		m_playerCtrl.PlayAnim(_1);
+		m_playerCtrl.PlayAnim(p1);
 	}
 
-	public void PlayPlayerMove(int _1, int _1, int _1, Action _1)
+	public void PlayPlayerMove(int p1, int p2, int p3, Action p4)
 	{
-		m_playEndCallback = _1;
-		if (m_currSceneCtrl == null || !m_currSceneCtrl.GetPath(_1, _1, _1, m_playerMovePath) || m_playerMovePath.Count < 1)
+		m_playEndCallback = p4;
+		if (m_currSceneCtrl == null || !m_currSceneCtrl.GetPath(p1, p2, p3, m_playerMovePath) || m_playerMovePath.Count < 1)
 		{
 			RaisePlayEndEvent();
 			return;
@@ -191,45 +191,45 @@ public class TianDiZhanJiStoryGameViewController : UIControllerBase
 		m_playerMoveDuration = pathLength / m_playerMoveSpeed;
 		m_nextPathIndex = 1;
 		Debug.Log($"[TianDiZhanJi]PlayerMove pathLength={pathLength},speed={m_playerMoveSpeed},duration={m_playerMoveDuration}");
-		float num = Mathf.Min(m_playerMoveDuration * 0.2f, 1f);
-		FocusPlayer(_1: false, num);
+		float p5 = Mathf.Min(m_playerMoveDuration * 0.2f, 1f);
+		FocusPlayer(p1: false, p5);
 		PlayPlayerAnim("Run");
 		m_scrollRect.enabled = false;
 	}
 
-	public bool SetPlayerPos(int _1, int _1)
+	public bool SetPlayerPos(int p1, int p2)
 	{
-		if ((bool)m_currSceneCtrl && m_currSceneCtrl.GetPosition(_1, out var _2))
+		if ((bool)m_currSceneCtrl && m_currSceneCtrl.GetPosition(p1, out var p3))
 		{
-			SetPlayerPos(_2, _1);
+			SetPlayerPos(p3, p2);
 			return true;
 		}
 		return false;
 	}
 
-	public void SetPlayerPos(Vector2 _1, int _1)
+	public void SetPlayerPos(Vector2 p1, int p2)
 	{
-		m_playerCtrl.SetPos(_1, _1);
+		m_playerCtrl.SetPos(p1, p2);
 	}
 
-	public void MovePlayer(int _1)
+	public void MovePlayer(int p1)
 	{
 		float num = 400f;
-		float x = (float)_1 * num * Time.deltaTime;
+		float x = (float)p1 * num * Time.deltaTime;
 		MovePlayer(new Vector2(x, 0f));
 	}
 
-	public void MovePlayer(Vector2 _1)
+	public void MovePlayer(Vector2 p1)
 	{
-		Vector2 vector = m_playerCtrl.GetPos() + _1;
-		int num = ((_1.x >= 0f) ? 1 : (-1));
-		m_playerCtrl.SetPos(vector, num);
-		FocusPlayer(true);
+		Vector2 p2 = m_playerCtrl.GetPos() + p1;
+		int p3 = ((p1.x >= 0f) ? 1 : (-1));
+		m_playerCtrl.SetPos(p2, p3);
+		FocusPlayer(p1: true);
 	}
 
-	public void FocusPlayer(bool _1, float _1 = 1f)
+	public void FocusPlayer(bool p1, float p2 = 1f)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_scrollRect.horizontalNormalizedPosition = GetViewFocusTarget();
 			OnScrollRectValueChanged();
@@ -237,44 +237,44 @@ public class TianDiZhanJiStoryGameViewController : UIControllerBase
 		else
 		{
 			m_isFocusing = true;
-			m_viewFocusDuration = Mathf.Max(0.02f, _1);
+			m_viewFocusDuration = Mathf.Max(0.02f, p2);
 			m_viewFocusTimer = 0f;
 		}
 	}
 
-	public void LoadAllNpc(List<TianDiZhanJiWaypointData> _1)
+	public void LoadAllNpc(List<TianDiZhanJiWaypointData> p1)
 	{
 		ReclaimAllNpc();
-		if (_1 != null && _1.Count != 0)
+		if (p1 != null && p1.Count != 0)
 		{
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p1.Count; i++)
 			{
-				LoadNpc(_1.get_Item(i));
+				LoadNpc(p1.get_Item(i));
 			}
 		}
 	}
 
-	public void LoadNpc(TianDiZhanJiWaypointData _1)
+	public void LoadNpc(TianDiZhanJiWaypointData p1)
 	{
-		if (m_currSceneCtrl == null || _1 == null || _1.waypointType == TianDiZhanJiWaypointType.None || _1.waypointType == TianDiZhanJiWaypointType.Transfer || _1.state == TianDiZhanJiWaypointState.Completed || string.IsNullOrEmpty(_1.npcName))
+		if (m_currSceneCtrl == null || p1 == null || p1.waypointType == TianDiZhanJiWaypointType.None || p1.waypointType == TianDiZhanJiWaypointType.Transfer || p1.state == TianDiZhanJiWaypointState.Completed || string.IsNullOrEmpty(p1.npcName))
 		{
 			return;
 		}
-		Transform attachParent = m_currSceneCtrl.GetAttachParent(_1.ID);
+		Transform attachParent = m_currSceneCtrl.GetAttachParent(p1.ID);
 		if (!(attachParent == null))
 		{
-			TianDiZhanJiStoryNpcUIController tianDiZhanJiStoryNpcUIController = LoadNpcInternal(_1.npcName, attachParent);
+			TianDiZhanJiStoryNpcUIController tianDiZhanJiStoryNpcUIController = LoadNpcInternal(p1.npcName, attachParent);
 			if (tianDiZhanJiStoryNpcUIController != null)
 			{
-				tianDiZhanJiStoryNpcUIController.m_waypoint = _1.ID;
-				m_npcsDic.set_Item(_1.ID, tianDiZhanJiStoryNpcUIController);
+				tianDiZhanJiStoryNpcUIController.m_waypoint = p1.ID;
+				m_npcsDic.set_Item(p1.ID, tianDiZhanJiStoryNpcUIController);
 				tianDiZhanJiStoryNpcUIController.SetPos(Vector2.zero, -1);
 				tianDiZhanJiStoryNpcUIController.PlayAnim("Idle");
-				tianDiZhanJiStoryNpcUIController.HideBubble(_1: false);
+				tianDiZhanJiStoryNpcUIController.HideBubble(p1: false);
 			}
 			else
 			{
-				Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryGameViewController LoadNpc failed. waypoint={0}", _1.ID);
+				Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryGameViewController LoadNpc failed. waypoint={0}", p1.ID);
 			}
 		}
 	}
@@ -303,10 +303,10 @@ public class TianDiZhanJiStoryGameViewController : UIControllerBase
 		m_npcsDic.Clear();
 	}
 
-	public void ReclaimNpc(int _1)
+	public void ReclaimNpc(int p1)
 	{
 		TianDiZhanJiStoryNpcUIController value = null;
-		if (m_npcsDic.TryGetValue(_1, out value))
+		if (m_npcsDic.TryGetValue(p1, out value))
 		{
 			if (m_goCacheRoot != null)
 			{
@@ -318,38 +318,38 @@ public class TianDiZhanJiStoryGameViewController : UIControllerBase
 				value.Clear();
 				UnityEngine.Object.Destroy(value.gameObject);
 			}
-			m_npcsDic.Remove(_1);
+			m_npcsDic.Remove(p1);
 		}
 	}
 
-	public void PlayNpcAnim(int _1, string _1)
+	public void PlayNpcAnim(int p1, string p2)
 	{
 		TianDiZhanJiStoryNpcUIController value = null;
-		if (m_npcsDic.TryGetValue(_1, out value))
+		if (m_npcsDic.TryGetValue(p1, out value))
 		{
-			value.PlayAnim(_1);
+			value.PlayAnim(p2);
 		}
 	}
 
-	public void ShowNpcBubble(int _1, int _1 = 0)
+	public void ShowNpcBubble(int p1, int p2 = 0)
 	{
 		TianDiZhanJiStoryNpcUIController value = null;
-		if (m_npcsDic.TryGetValue(_1, out value))
+		if (m_npcsDic.TryGetValue(p1, out value))
 		{
-			value.ShowBubble(_1, LoadBubble(GetBubbleAssetName(_1)));
+			value.ShowBubble(p2, LoadBubble(GetBubbleAssetName(p2)));
 		}
 	}
 
-	public void HideNpcBubble(int _1)
+	public void HideNpcBubble(int p1)
 	{
 		TianDiZhanJiStoryNpcUIController value = null;
-		if (m_npcsDic.TryGetValue(_1, out value))
+		if (m_npcsDic.TryGetValue(p1, out value))
 		{
 			value.HideBubble();
 		}
 	}
 
-	private void OnScrollRectValueChanged(Vector2 _1 = default(Vector2))
+	private void OnScrollRectValueChanged(Vector2 p1 = default(Vector2))
 	{
 		if ((bool)m_currSceneCtrl)
 		{
@@ -357,11 +357,11 @@ public class TianDiZhanJiStoryGameViewController : UIControllerBase
 		}
 	}
 
-	private void OnEventNpcBubbleClick(int _1)
+	private void OnEventNpcBubbleClick(int p1)
 	{
 		if (EventOnClickNpcBubble != null)
 		{
-			EventOnClickNpcBubble(_1);
+			EventOnClickNpcBubble(p1);
 		}
 	}
 
@@ -371,7 +371,7 @@ public class TianDiZhanJiStoryGameViewController : UIControllerBase
 		UpdateViewFocus(Time.deltaTime);
 	}
 
-	private void UpdatePlayerMove(float _1)
+	private void UpdatePlayerMove(float p1)
 	{
 		if (!m_isPlaying)
 		{
@@ -385,7 +385,7 @@ public class TianDiZhanJiStoryGameViewController : UIControllerBase
 			return;
 		}
 		Vector2 vector = m_playerCtrl.GetPos();
-		float num = m_playerMoveSpeed * _1;
+		float num = m_playerMoveSpeed * p1;
 		if (m_nextPathIndex < m_playerMovePath.Count - 1)
 		{
 			int num2 = 10;
@@ -399,43 +399,43 @@ public class TianDiZhanJiStoryGameViewController : UIControllerBase
 					m_nextPathIndex++;
 					if (m_nextPathIndex == m_playerMovePath.Count - 1)
 					{
-						int num4 = (((m_playerMovePath.get_Item(m_nextPathIndex) - vector).x >= 0f) ? 1 : (-1));
-						m_playerCtrl.SetPos(vector, num4);
+						int p2 = (((m_playerMovePath.get_Item(m_nextPathIndex) - vector).x >= 0f) ? 1 : (-1));
+						m_playerCtrl.SetPos(vector, p2);
 						break;
 					}
 				}
 				else
 				{
 					Vector2 vector2 = m_playerMovePath.get_Item(m_nextPathIndex) - vector;
-					Vector2 vector3 = vector + vector2.normalized * num;
-					int num5 = ((vector2.x >= 0f) ? 1 : (-1));
+					Vector2 p3 = vector + vector2.normalized * num;
+					int p4 = ((vector2.x >= 0f) ? 1 : (-1));
 					num -= num3;
-					m_playerCtrl.SetPos(vector3, num5);
+					m_playerCtrl.SetPos(p3, p4);
 				}
 			}
 		}
 		if (m_nextPathIndex == m_playerMovePath.Count - 1)
 		{
-			float num6 = Vector2.Distance(vector, m_playerMovePath.get_Item(m_nextPathIndex));
-			if (num >= num6)
+			float num4 = Vector2.Distance(vector, m_playerMovePath.get_Item(m_nextPathIndex));
+			if (num >= num4)
 			{
 				m_playerCtrl.SetPos(m_playerMovePath.get_Item(m_nextPathIndex), m_playerCtrl.GetDirection());
 				m_isPlaying = false;
-				FocusPlayer(true);
+				FocusPlayer(p1: true);
 				PlayPlayerAnim("Idle");
 				RaisePlayEndEvent();
 			}
 			else
 			{
-				Vector2 vector4 = m_playerMovePath.get_Item(m_nextPathIndex) - vector;
-				Vector2 vector5 = vector + vector4.normalized * num;
-				int num7 = ((vector4.x >= 0f) ? 1 : (-1));
-				m_playerCtrl.SetPos(vector5, num7);
+				Vector2 vector3 = m_playerMovePath.get_Item(m_nextPathIndex) - vector;
+				Vector2 p5 = vector + vector3.normalized * num;
+				int p6 = ((vector3.x >= 0f) ? 1 : (-1));
+				m_playerCtrl.SetPos(p5, p6);
 			}
 		}
 	}
 
-	private void UpdateViewFocus(float _1)
+	private void UpdateViewFocus(float p1)
 	{
 		if (!m_isPlaying && !m_isFocusing)
 		{
@@ -443,7 +443,7 @@ public class TianDiZhanJiStoryGameViewController : UIControllerBase
 		}
 		if (m_isFocusing)
 		{
-			m_viewFocusTimer += _1;
+			m_viewFocusTimer += p1;
 			if (m_viewFocusTimer >= m_viewFocusDuration)
 			{
 				m_isFocusing = false;
@@ -478,39 +478,39 @@ public class TianDiZhanJiStoryGameViewController : UIControllerBase
 		return Mathf.Clamp01((m_playerCtrl.GetPos().x - num) / (width2 - width));
 	}
 
-	private bool IsApproach(Vector2 _1, Vector2 _1)
+	private bool IsApproach(Vector2 p1, Vector2 p2)
 	{
-		return (_1 - _1).sqrMagnitude <= 0.16000001f;
+		return (p1 - p2).sqrMagnitude <= 0.16000001f;
 	}
 
-	private float GetPathLength(List<Vector2> _1)
+	private float GetPathLength(List<Vector2> p1)
 	{
-		if (_1 == null || _1.Count <= 1)
+		if (p1 == null || p1.Count <= 1)
 		{
 			return 0f;
 		}
 		float num = 0f;
-		for (int i = 1; i < _1.Count; i++)
+		for (int i = 1; i < p1.Count; i++)
 		{
-			num += Vector2.Distance(_1.get_Item(i - 1), _1.get_Item(i));
+			num += Vector2.Distance(p1.get_Item(i - 1), p1.get_Item(i));
 		}
 		return num;
 	}
 
-	private int GetStartDirection(List<Vector2> _1, int _1)
+	private int GetStartDirection(List<Vector2> p1, int p2)
 	{
-		if (_1 == null || _1.Count <= 1)
+		if (p1 == null || p1.Count <= 1)
 		{
-			return _1;
+			return p2;
 		}
-		if (!((_1.get_Item(1) - _1.get_Item(0)).x >= 0f))
+		if (!((p1.get_Item(1) - p1.get_Item(0)).x >= 0f))
 		{
 			return -1;
 		}
 		return 1;
 	}
 
-	private string GetBubbleAssetName(int _1)
+	private string GetBubbleAssetName(int p1)
 	{
 		return "Assets/GameProject/RuntimeAssets/UI/UIPrefab/TiandizhanPrefab_ABS/NoticeSign.prefab";
 	}
@@ -526,29 +526,29 @@ public class TianDiZhanJiStoryGameViewController : UIControllerBase
 		}
 	}
 
-	private TianDiZhanJiStorySceneUIController LoadScene(string _1)
+	private TianDiZhanJiStorySceneUIController LoadScene(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryGameViewController LoadScene failed. sceneName=null");
 			return null;
 		}
 		TianDiZhanJiStorySceneUIController value = null;
-		if (!m_scenesDic.TryGetValue(_1, out value))
+		if (!m_scenesDic.TryGetValue(p1, out value))
 		{
-			GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(_1);
+			GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(p1);
 			if (gameObject == null)
 			{
-				Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryGameViewController LoadScene failed. sceneName={0}", _1);
+				Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryGameViewController LoadScene failed. sceneName={0}", p1);
 				return null;
 			}
 			GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(gameObject, m_contentRoot.transform);
 			gameObject2.transform.localScale = Vector3.one;
 			gameObject2.transform.localRotation = Quaternion.identity;
 			value = GameObjectUtility.AddControllerToGameObject<TianDiZhanJiStorySceneUIController>(gameObject2);
-			value.sceneName = _1;
+			value.sceneName = p1;
 			value.viewportWidth = m_viewport.rect.width;
-			m_scenesDic.set_Item(_1, value);
+			m_scenesDic.set_Item(p1, value);
 		}
 		m_contentRoot.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, value.sceneWidth);
 		m_contentRoot.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, value.sceneHeight);
@@ -560,45 +560,45 @@ public class TianDiZhanJiStoryGameViewController : UIControllerBase
 		return value;
 	}
 
-	private TianDiZhanJiStoryNpcUIController LoadNpcInternal(string _1, Transform _1)
+	private TianDiZhanJiStoryNpcUIController LoadNpcInternal(string p1, Transform p2)
 	{
-		if (_1 == null || string.IsNullOrEmpty(_1))
+		if (p2 == null || string.IsNullOrEmpty(p1))
 		{
-			Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryGameViewController LoadNpcAsset failed. Args invalid! NpcName={0}", _1);
+			Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryGameViewController LoadNpcAsset failed. Args invalid! NpcName={0}", p1);
 			return null;
 		}
 		for (int i = 0; i < m_npcCaches.Count; i++)
 		{
 			TianDiZhanJiStoryNpcUIController tianDiZhanJiStoryNpcUIController = m_npcCaches.get_Item(i);
-			if (tianDiZhanJiStoryNpcUIController.name == _1)
+			if (tianDiZhanJiStoryNpcUIController.name == p1)
 			{
 				m_npcCaches.RemoveAt(i);
-				tianDiZhanJiStoryNpcUIController.transform.SetParent(_1);
+				tianDiZhanJiStoryNpcUIController.transform.SetParent(p2);
 				return tianDiZhanJiStoryNpcUIController;
 			}
 		}
-		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(_1);
+		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(p1);
 		if (gameObject == null)
 		{
-			Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryGameViewController LoadNpcAsset failed. NpcName={0}", _1);
+			Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryGameViewController LoadNpcAsset failed. NpcName={0}", p1);
 			return null;
 		}
-		TianDiZhanJiStoryNpcUIController tianDiZhanJiStoryNpcUIController2 = GameObjectUtility.AddControllerToGameObject<TianDiZhanJiStoryNpcUIController>(GameObjectInstanteUtil.Instantiate(gameObject, _1));
-		tianDiZhanJiStoryNpcUIController2.name = _1;
+		TianDiZhanJiStoryNpcUIController tianDiZhanJiStoryNpcUIController2 = GameObjectUtility.AddControllerToGameObject<TianDiZhanJiStoryNpcUIController>(GameObjectInstanteUtil.Instantiate(gameObject, p2));
+		tianDiZhanJiStoryNpcUIController2.name = p1;
 		return tianDiZhanJiStoryNpcUIController2;
 	}
 
-	private GameObject LoadBubble(string _1)
+	private GameObject LoadBubble(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryGameViewController LoadBubble failed. assetName=null");
 			return null;
 		}
-		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(_1);
+		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(p1);
 		if (gameObject == null)
 		{
-			Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryGameViewController LoadBubble failed. assetName={0}", _1);
+			Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryGameViewController LoadBubble failed. assetName={0}", p1);
 			return null;
 		}
 		return gameObject;

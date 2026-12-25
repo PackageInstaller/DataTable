@@ -78,13 +78,13 @@ public sealed class DrawFromPinBallSlotMachineReq : IMessage<DrawFromPinBallSlot
 	}
 
 	[DebuggerNonUserCode]
-	public DrawFromPinBallSlotMachineReq(DrawFromPinBallSlotMachineReq _1)
+	public DrawFromPinBallSlotMachineReq(DrawFromPinBallSlotMachineReq p1)
 		: this()
 	{
-		PinBallSlotMachineId_ = _1.PinBallSlotMachineId_;
-		DrawCount_ = _1.DrawCount_;
-		PrizePoolId_ = _1.PrizePoolId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PinBallSlotMachineId_ = p1.PinBallSlotMachineId_;
+		DrawCount_ = p1.DrawCount_;
+		PrizePoolId_ = p1.PrizePoolId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class DrawFromPinBallSlotMachineReq : IMessage<DrawFromPinBallSlot
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as DrawFromPinBallSlotMachineReq);
+		return Equals(p1 as DrawFromPinBallSlotMachineReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(DrawFromPinBallSlotMachineReq _1)
+	public bool Equals(DrawFromPinBallSlotMachineReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PinBallSlotMachineId != _1.PinBallSlotMachineId)
+		if (PinBallSlotMachineId != p1.PinBallSlotMachineId)
 		{
 			return false;
 		}
-		if (DrawCount != _1.DrawCount)
+		if (DrawCount != p1.DrawCount)
 		{
 			return false;
 		}
-		if (PrizePoolId != _1.PrizePoolId)
+		if (PrizePoolId != p1.PrizePoolId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class DrawFromPinBallSlotMachineReq : IMessage<DrawFromPinBallSlot
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PinBallSlotMachineId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PinBallSlotMachineId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PinBallSlotMachineId);
 		}
 		if (DrawCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(DrawCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(DrawCount);
 		}
 		if (PrizePoolId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PrizePoolId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PrizePoolId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class DrawFromPinBallSlotMachineReq : IMessage<DrawFromPinBallSlot
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(DrawFromPinBallSlotMachineReq _1)
+	public void MergeFrom(DrawFromPinBallSlotMachineReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PinBallSlotMachineId != 0)
+			if (p1.PinBallSlotMachineId != 0)
 			{
-				PinBallSlotMachineId = _1.PinBallSlotMachineId;
+				PinBallSlotMachineId = p1.PinBallSlotMachineId;
 			}
-			if (_1.DrawCount != 0)
+			if (p1.DrawCount != 0)
 			{
-				DrawCount = _1.DrawCount;
+				DrawCount = p1.DrawCount;
 			}
-			if (_1.PrizePoolId != 0)
+			if (p1.PrizePoolId != 0)
 			{
-				PrizePoolId = _1.PrizePoolId;
+				PrizePoolId = p1.PrizePoolId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PinBallSlotMachineId = _1.ReadInt32();
+				PinBallSlotMachineId = p1.ReadInt32();
 				break;
 			case 16u:
-				DrawCount = _1.ReadInt32();
+				DrawCount = p1.ReadInt32();
 				break;
 			case 24u:
-				PrizePoolId = _1.ReadInt32();
+				PrizePoolId = p1.ReadInt32();
 				break;
 			}
 		}

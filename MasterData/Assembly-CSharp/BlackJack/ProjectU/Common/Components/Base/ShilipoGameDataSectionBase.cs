@@ -12,7 +12,7 @@ public abstract class ShilipoGameDataSectionBase : DataSection
 
 	public int m_highestKillCount;
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_ShilipoGame;
 	}

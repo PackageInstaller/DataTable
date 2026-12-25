@@ -69,27 +69,27 @@ public class SouShenDateTimeUIController : UIControllerBase
 		}
 	}
 
-	public static SouShenDateTimeUIController CreateUIController(Transform _1, bool _1 = true)
+	public static SouShenDateTimeUIController CreateUIController(Transform p1, bool p2 = true)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodRightTimeGroup.prefab"), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodRightTimeGroup.prefab"), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		SouShenDateTimeUIController souShenDateTimeUIController = GameObjectUtility.AddControllerToGameObject<SouShenDateTimeUIController>(gameObject);
-		souShenDateTimeUIController.InitPanel(_1);
+		souShenDateTimeUIController.InitPanel(p2);
 		return souShenDateTimeUIController;
 	}
 
-	public void UpdateView(int _1 = 0, bool _1 = false)
+	public void UpdateView(int p1 = 0, bool p2 = false)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			_1 = 10;
+			p1 = 10;
 		}
-		m_areaId = _1;
+		m_areaId = p1;
 		ConfigDataSouShenExploreAreaInfo configDataSouShenExploreAreaInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreAreaInfo(m_areaId);
 		if (configDataSouShenExploreAreaInfo == null || !configDataSouShenExploreAreaInfo.HideTimeChange)
 		{
-			SouShenTimeInfo souShenTimeInfo = GameStaticVar.gamePlayer._0024Uee();
+			SouShenTimeInfo souShenTimeInfo = GameStaticVar.gamePlayer._0024dFe();
 			if (souShenTimeInfo == null)
 			{
 				return;
@@ -97,80 +97,80 @@ public class SouShenDateTimeUIController : UIControllerBase
 			switch (souShenTimeInfo.DayPeriod)
 			{
 			case SouShenDayPeriod.SouShenDayPeriod_Morning:
-				m_dateStateCtrl.SetToUIStateExtra("Morning", false, false);
+				m_dateStateCtrl.SetToUIStateExtra("Morning", p2: false, p3: false);
 				break;
 			case SouShenDayPeriod.SouShenDayPeriod_Noon:
-				m_dateStateCtrl.SetToUIStateExtra("Noon", false, false);
+				m_dateStateCtrl.SetToUIStateExtra("Noon", p2: false, p3: false);
 				break;
 			case SouShenDayPeriod.SouShenDayPeriod_Evening:
-				m_dateStateCtrl.SetToUIStateExtra("Evening", false, false);
+				m_dateStateCtrl.SetToUIStateExtra("Evening", p2: false, p3: false);
 				break;
 			case SouShenDayPeriod.SouShenDayPeriod_MidNight:
-				m_dateStateCtrl.SetToUIStateExtra("Midnight", false, false);
+				m_dateStateCtrl.SetToUIStateExtra("Midnight", p2: false, p3: false);
 				break;
 			}
 		}
 		else
 		{
-			m_dateStateCtrl.SetToUIStateExtra("None", false, false);
+			m_dateStateCtrl.SetToUIStateExtra("None", p2: false, p3: false);
 			m_timeTipText1.SetTextSafely(configDataSouShenExploreAreaInfo.TimeTip);
 			m_timeTipText2.SetTextSafely(configDataSouShenExploreAreaInfo.TimeTip);
 		}
 		Debug.LogWarning("Area id is " + m_areaId);
-		UpdateQuestList(_1);
+		UpdateQuestList(p2);
 	}
 
-	public void SetCurrentPlaceName(string _1)
+	public void SetCurrentPlaceName(string p1)
 	{
-		m_placeNameText.text = _1;
+		m_placeNameText.text = p1;
 	}
 
-	private void UpdateQuestList(bool _1)
+	private void UpdateQuestList(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			QuestScrollRect.ScrollToTop();
 		}
-		AllocateQuestItem(m_mainQuestItemPool, _1: true);
-		AllocateQuestItem(m_sideQuestItemPool, _1: false);
+		AllocateQuestItem(m_mainQuestItemPool, p2: true);
+		AllocateQuestItem(m_sideQuestItemPool, p2: false);
 	}
 
-	private void InitPanel(bool _1)
+	private void InitPanel(bool p1)
 	{
-		m_isFromHall = _1;
+		m_isFromHall = p1;
 		m_panelStateCtrl.SetToUIStateExtra("GuildHall");
-		m_contentStateCtrl.SetToUIStateExtra(_1 ? "Common" : "Map");
-		GameObject gameObject = (_1 ? m_mainQuestItemTemplate : m_mapMainQuestItemTemplate);
-		GameObject gameObject2 = (_1 ? m_sideQuestItemTemplate : m_mapSideQuestItemTemplate);
+		m_contentStateCtrl.SetToUIStateExtra(p1 ? "Common" : "Map");
+		GameObject gameObject = (p1 ? m_mainQuestItemTemplate : m_mapMainQuestItemTemplate);
+		GameObject gameObject2 = (p1 ? m_sideQuestItemTemplate : m_mapSideQuestItemTemplate);
 		GameObjectUtility.AddControllerToGameObject<SouShenQuestItemUIController>(gameObject);
 		GameObjectUtility.AddControllerToGameObject<SouShenQuestItemUIController>(gameObject2);
 		m_mainQuestItemPool.Setup(gameObject, gameObject.transform.parent.gameObject);
 		m_sideQuestItemPool.Setup(gameObject2, gameObject2.transform.parent.gameObject);
 	}
 
-	private void AllocateQuestItem(GameObjectPool<SouShenQuestItemUIController> _1, bool _1)
+	private void AllocateQuestItem(GameObjectPool<SouShenQuestItemUIController> p1, bool p2)
 	{
-		_1.Deactive();
+		p1.Deactive();
 		foreach (ConfigDataSouShenQuestInfo item in ConfigDataLoader.Instance.GetAllConfigDataSouShenQuestInfoEx())
 		{
-			if (item == null || (item.IsMaster ^ _1) || item.Area == null || !item.Area.Contains(m_areaId))
+			if (item == null || (item.IsMaster ^ p2) || item.Area == null || !item.Area.Contains(m_areaId))
 			{
 				continue;
 			}
-			DateTime _2 = DateTime.MinValue;
+			DateTime p3 = DateTime.MinValue;
 			bool flag = true;
 			foreach (SouShenExploreEventUnlockCondition showCondition in item.ShowConditionList)
 			{
 				if (showCondition.Type == SouShenExploreEventUnlockType.SouShenExploreEventUnlockType_FixedTime)
 				{
-					if (!GameStaticVar.gamePlayer._0024fbD(item.Param1, out _2))
+					if (!GameStaticVar.gamePlayer._0024hcD(item.Param1, out p3))
 					{
 						flag = false;
 						break;
 					}
-					_2 = _2.AddMinutes(showCondition.P1);
+					p3 = p3.AddMinutes(showCondition.P1);
 				}
-				else if (!GameStaticVar.gamePlayer._0024EbD(item.Param1, showCondition))
+				else if (!GameStaticVar.gamePlayer._0024GcD(item.Param1, showCondition))
 				{
 					flag = false;
 					break;
@@ -190,9 +190,9 @@ public class SouShenDateTimeUIController : UIControllerBase
 			}
 			if (num != item.DisapperEventList.Count)
 			{
-				SouShenQuestItemUIController souShenQuestItemUIController = _1.Allocate();
+				SouShenQuestItemUIController souShenQuestItemUIController = p1.Allocate();
 				souShenQuestItemUIController.transform.SetAsLastSibling();
-				souShenQuestItemUIController.UpdateView(item, num, _2);
+				souShenQuestItemUIController.UpdateView(item, num, p3);
 			}
 		}
 	}

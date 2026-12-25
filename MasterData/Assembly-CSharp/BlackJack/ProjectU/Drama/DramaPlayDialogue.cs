@@ -6,23 +6,23 @@ public class DramaPlayDialogue : DramaBase
 {
 	private int m_dialogueId;
 
-	public override bool TryGet(string _1, ref int _1)
+	public override bool TryGet(string p1, ref int p2)
 	{
-		if (_1 != null && _1 == "dialogueId")
+		if (p1 != null && p1 == "dialogueId")
 		{
-			_1 = m_dialogueId;
+			p2 = m_dialogueId;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, int _1)
+	public override void Set(string p1, int p2)
 	{
-		if (_1 != null && _1 == "dialogueId")
+		if (p1 != null && p1 == "dialogueId")
 		{
-			m_dialogueId = _1;
+			m_dialogueId = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -32,15 +32,15 @@ public class DramaPlayDialogue : DramaBase
 
 	protected override void OnStart()
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.Timeline_Dialog_Resume, OnResumeDialogue);
+		Singleton<EventManager>.Instance._0024wob(EventID.Timeline_Dialog_Resume, OnResumeDialogue);
 		Debug.Log($"[Dialogue] Play. ID: {m_dialogueId}");
-		Singleton<EventManager>.Instance._0024VNb(EventID.Timeline_Dialog_Open, m_dialogueId);
+		Singleton<EventManager>.Instance._0024BOb(EventID.Timeline_Dialog_Open, m_dialogueId);
 		base.OnStart();
 	}
 
 	protected override void OnEnd()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.Timeline_Dialog_Resume, OnResumeDialogue);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Timeline_Dialog_Resume, OnResumeDialogue);
 		base.OnEnd();
 	}
 

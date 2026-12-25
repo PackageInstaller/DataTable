@@ -38,28 +38,28 @@ public class MessageTipBoxUIController : UIControllerBase
 		m_closeButton.AddClickListener(OnCloseBtn);
 	}
 
-	public void ShowUI(string _1, string _1, DateTime _1)
+	public void ShowUI(string p1, string p2, DateTime p3)
 	{
-		m_titleText.SetTextSafely(_1);
-		m_contentText.SetTextSafely(_1);
-		m_endTime = _1;
-		if (_1 != DateTime.MinValue)
+		m_titleText.SetTextSafely(p1);
+		m_contentText.SetTextSafely(p2);
+		m_endTime = p3;
+		if (p3 != DateTime.MinValue)
 		{
-			m_timeText.SetTextSafely(GetTimeText(_1));
-			m_timeText.SetActiveSafely(_1: true);
+			m_timeText.SetTextSafely(GetTimeText(p3));
+			m_timeText.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_timeText.SetActiveSafely(_1: false);
+			m_timeText.SetActiveSafely(p2: false);
 		}
 		m_mainState.SetToUIStateExtra("Open");
 	}
 
 	private void OnCloseBtn()
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			if (flag && ActionOnClose != null)
+			if (p1 && ActionOnClose != null)
 			{
 				ActionOnClose();
 			}
@@ -75,10 +75,10 @@ public class MessageTipBoxUIController : UIControllerBase
 		}
 	}
 
-	private string GetTimeText(DateTime _1)
+	private string GetTimeText(DateTime p1)
 	{
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		TimeSpan timeSpan = _1 - currServerTime;
-		return StringTableId.StringTableId_RemainTimeTip.GetString() + UIUtility.TimeSpanToString(timeSpan, true);
+		TimeSpan p2 = p1 - currServerTime;
+		return StringTableId.StringTableId_RemainTimeTip.GetString() + UIUtility.TimeSpanToString(p2, p2: true);
 	}
 }

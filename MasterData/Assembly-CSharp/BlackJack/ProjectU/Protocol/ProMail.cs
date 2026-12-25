@@ -180,19 +180,19 @@ public sealed class ProMail : IMessage<ProMail>, IMessage, IEquatable<ProMail>, 
 	}
 
 	[DebuggerNonUserCode]
-	public ProMail(ProMail _1)
+	public ProMail(ProMail p1)
 		: this()
 	{
-		MailType_ = _1.MailType_;
-		InstanceId_ = _1.InstanceId_;
-		Status_ = _1.Status_;
-		SendTime_ = _1.SendTime_;
-		TargetTypeId_ = _1.TargetTypeId_;
-		ReadedOrGotAttachmentTime_ = _1.ReadedOrGotAttachmentTime_;
-		CustomInfo_ = ((_1.CustomInfo_ != null) ? _1.CustomInfo_.Clone() : null);
-		TemplateInfo_ = ((_1.TemplateInfo_ != null) ? _1.TemplateInfo_.Clone() : null);
-		ExtParams_ = _1.ExtParams_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MailType_ = p1.MailType_;
+		InstanceId_ = p1.InstanceId_;
+		Status_ = p1.Status_;
+		SendTime_ = p1.SendTime_;
+		TargetTypeId_ = p1.TargetTypeId_;
+		ReadedOrGotAttachmentTime_ = p1.ReadedOrGotAttachmentTime_;
+		CustomInfo_ = ((p1.CustomInfo_ != null) ? p1.CustomInfo_.Clone() : null);
+		TemplateInfo_ = ((p1.TemplateInfo_ != null) ? p1.TemplateInfo_.Clone() : null);
+		ExtParams_ = p1.ExtParams_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,59 +202,59 @@ public sealed class ProMail : IMessage<ProMail>, IMessage, IEquatable<ProMail>, 
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProMail);
+		return Equals(p1 as ProMail);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProMail _1)
+	public bool Equals(ProMail p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MailType != _1.MailType)
+		if (MailType != p1.MailType)
 		{
 			return false;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (Status != _1.Status)
+		if (Status != p1.Status)
 		{
 			return false;
 		}
-		if (SendTime != _1.SendTime)
+		if (SendTime != p1.SendTime)
 		{
 			return false;
 		}
-		if (TargetTypeId != _1.TargetTypeId)
+		if (TargetTypeId != p1.TargetTypeId)
 		{
 			return false;
 		}
-		if (ReadedOrGotAttachmentTime != _1.ReadedOrGotAttachmentTime)
+		if (ReadedOrGotAttachmentTime != p1.ReadedOrGotAttachmentTime)
 		{
 			return false;
 		}
-		if (!object.Equals(CustomInfo, _1.CustomInfo))
+		if (!object.Equals(CustomInfo, p1.CustomInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(TemplateInfo, _1.TemplateInfo))
+		if (!object.Equals(TemplateInfo, p1.TemplateInfo))
 		{
 			return false;
 		}
-		if (ExtParams != _1.ExtParams)
+		if (ExtParams != p1.ExtParams)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -311,56 +311,56 @@ public sealed class ProMail : IMessage<ProMail>, IMessage, IEquatable<ProMail>, 
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MailType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MailType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MailType);
 		}
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(16);
+			p1.WriteUInt64(InstanceId);
 		}
 		if (Status != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Status);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Status);
 		}
 		if (SendTime != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(SendTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(SendTime);
 		}
 		if (TargetTypeId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(TargetTypeId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(TargetTypeId);
 		}
 		if (ReadedOrGotAttachmentTime != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(ReadedOrGotAttachmentTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(ReadedOrGotAttachmentTime);
 		}
 		if (CustomInfo_ != null)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteMessage(CustomInfo);
+			p1.WriteRawTag(58);
+			p1.WriteMessage(CustomInfo);
 		}
 		if (TemplateInfo_ != null)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteMessage(TemplateInfo);
+			p1.WriteRawTag(66);
+			p1.WriteMessage(TemplateInfo);
 		}
 		if (ExtParams.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(ExtParams);
+			p1.WriteRawTag(74);
+			p1.WriteString(ExtParams);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,104 +412,104 @@ public sealed class ProMail : IMessage<ProMail>, IMessage, IEquatable<ProMail>, 
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProMail _1)
+	public void MergeFrom(ProMail p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.MailType != 0)
+		if (p1.MailType != 0)
 		{
-			MailType = _1.MailType;
+			MailType = p1.MailType;
 		}
-		if (_1.InstanceId != 0L)
+		if (p1.InstanceId != 0L)
 		{
-			InstanceId = _1.InstanceId;
+			InstanceId = p1.InstanceId;
 		}
-		if (_1.Status != 0)
+		if (p1.Status != 0)
 		{
-			Status = _1.Status;
+			Status = p1.Status;
 		}
-		if (_1.SendTime != 0L)
+		if (p1.SendTime != 0L)
 		{
-			SendTime = _1.SendTime;
+			SendTime = p1.SendTime;
 		}
-		if (_1.TargetTypeId != 0)
+		if (p1.TargetTypeId != 0)
 		{
-			TargetTypeId = _1.TargetTypeId;
+			TargetTypeId = p1.TargetTypeId;
 		}
-		if (_1.ReadedOrGotAttachmentTime != 0L)
+		if (p1.ReadedOrGotAttachmentTime != 0L)
 		{
-			ReadedOrGotAttachmentTime = _1.ReadedOrGotAttachmentTime;
+			ReadedOrGotAttachmentTime = p1.ReadedOrGotAttachmentTime;
 		}
-		if (_1.CustomInfo_ != null)
+		if (p1.CustomInfo_ != null)
 		{
 			if (CustomInfo_ == null)
 			{
 				CustomInfo_ = new ProCustomMailInfo();
 			}
-			CustomInfo.MergeFrom(_1.CustomInfo);
+			CustomInfo.MergeFrom(p1.CustomInfo);
 		}
-		if (_1.TemplateInfo_ != null)
+		if (p1.TemplateInfo_ != null)
 		{
 			if (TemplateInfo_ == null)
 			{
 				TemplateInfo_ = new ProTemplateMailInfo();
 			}
-			TemplateInfo.MergeFrom(_1.TemplateInfo);
+			TemplateInfo.MergeFrom(p1.TemplateInfo);
 		}
-		if (_1.ExtParams.Length != 0)
+		if (p1.ExtParams.Length != 0)
 		{
-			ExtParams = _1.ExtParams;
+			ExtParams = p1.ExtParams;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MailType = _1.ReadInt32();
+				MailType = p1.ReadInt32();
 				break;
 			case 16u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			case 24u:
-				Status = _1.ReadInt32();
+				Status = p1.ReadInt32();
 				break;
 			case 32u:
-				SendTime = _1.ReadInt64();
+				SendTime = p1.ReadInt64();
 				break;
 			case 40u:
-				TargetTypeId = _1.ReadInt32();
+				TargetTypeId = p1.ReadInt32();
 				break;
 			case 48u:
-				ReadedOrGotAttachmentTime = _1.ReadInt64();
+				ReadedOrGotAttachmentTime = p1.ReadInt64();
 				break;
 			case 58u:
 				if (CustomInfo_ == null)
 				{
 					CustomInfo_ = new ProCustomMailInfo();
 				}
-				_1.ReadMessage(CustomInfo_);
+				p1.ReadMessage(CustomInfo_);
 				break;
 			case 66u:
 				if (TemplateInfo_ == null)
 				{
 					TemplateInfo_ = new ProTemplateMailInfo();
 				}
-				_1.ReadMessage(TemplateInfo_);
+				p1.ReadMessage(TemplateInfo_);
 				break;
 			case 74u:
-				ExtParams = _1.ReadString();
+				ExtParams = p1.ReadString();
 				break;
 			}
 		}

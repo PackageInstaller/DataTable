@@ -48,21 +48,21 @@ public class ServerListItemUIController : UIControllerBase
 		SetButtonClickListener("m_confirm", OnConfirm);
 	}
 
-	public void UpdateInfo(LoginUIServerInfo.ServerInfo _1, LoginUIServerInfo.ExistCharInfo _1, bool _1)
+	public void UpdateInfo(LoginUIServerInfo.ServerInfo p1, LoginUIServerInfo.ExistCharInfo p2, bool p3)
 	{
-		m_serverInfo = _1;
+		m_serverInfo = p1;
 		m_serverName.text = m_serverInfo.m_serverName;
 		m_new.SetActiveSafely(m_serverInfo.m_isNewServer);
 		m_root.SetToUIStateExtra("Show");
 		m_serverState.SetToUIStateExtra(ServerState2String());
-		m_existChar = _1;
-		m_select.SetActiveSafely(_1);
+		m_existChar = p2;
+		m_select.SetActiveSafely(p3);
 		if (m_existChar == null)
 		{
-			m_charRoot.SetActiveSafely(_1: false);
+			m_charRoot.SetActiveSafely(p2: false);
 			return;
 		}
-		m_charRoot.SetActiveSafely(_1: true);
+		m_charRoot.SetActiveSafely(p2: true);
 		m_charLevel.text = m_existChar.PlayerLevel.ToString();
 		m_charImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadSmallIconNameByHeadIcon(m_existChar.HeadIcon));
 	}
@@ -88,7 +88,7 @@ public class ServerListItemUIController : UIControllerBase
 		return "";
 	}
 
-	private void OnConfirm(UIControllerBase _1)
+	private void OnConfirm(UIControllerBase p1)
 	{
 		if (EventOnToggleSelected != null)
 		{

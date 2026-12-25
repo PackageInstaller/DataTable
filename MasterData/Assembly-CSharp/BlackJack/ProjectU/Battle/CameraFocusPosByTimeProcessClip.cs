@@ -22,8 +22,8 @@ public class CameraFocusPosByTimeProcessClip : ProcessClip
 			End();
 			return;
 		}
-		Vector3 vector = ((lookAtTrans != null) ? lookAtTrans.position : lookAtPos);
-		float num = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPosByTime(vector, Time / 1000f);
+		Vector3 p = ((lookAtTrans != null) ? lookAtTrans.position : lookAtPos);
+		float num = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPosByTime(p, Time / 1000f);
 		if (ImmediatelyEnd)
 		{
 			End();

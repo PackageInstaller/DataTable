@@ -4,13 +4,13 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufRemoveCD4ActiveSkillByMoveGridsOnStage : ActorBufRemoveCD4ActiveSkillBySkillTypeVersion2
 {
-	public ActorBufRemoveCD4ActiveSkillByMoveGridsOnStage(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufRemoveCD4ActiveSkillByMoveGridsOnStage(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override int _0024lkC()
+	public override int _0024IlC()
 	{
-		return m_owner._0024EjC();
+		return m_owner._0024AkC();
 	}
 }

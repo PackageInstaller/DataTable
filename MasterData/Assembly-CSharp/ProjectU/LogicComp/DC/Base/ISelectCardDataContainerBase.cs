@@ -6,75 +6,75 @@ namespace ProjectU.LogicComp.DC.Base;
 
 public interface ISelectCardDataContainerBase
 {
-	bool IsFirstSelect(int _1, bool _1);
+	bool IsFirstSelect(int p1, bool p2);
 
-	void IncreaseCardPoolSelectedTimes(int _1, bool _1);
+	void IncreaseCardPoolSelectedTimes(int p1, bool p2);
 
-	void SetSummonRareCharacter(int _1);
+	void SetSummonRareCharacter(int p1);
 
-	int GetSelectedTimes(int _1, bool _1);
+	int GetSelectedTimes(int p1, bool p2);
 
 	Dictionary<int, CardPoolInfo> GetCardPools();
 
-	CardPoolInfo GetCardPoolInfo(int _1);
+	CardPoolInfo GetCardPoolInfo(int p1);
 
-	void AddCardPoolInfo(CardPoolInfo _1);
+	void AddCardPoolInfo(CardPoolInfo p1);
 
-	int GetContinuousSelectTimesWithoutRare(int _1);
+	int GetContinuousSelectTimesWithoutRare(int p1);
 
-	void SetContinuousSelectTimesWithoutRare(int _1, int _1);
+	void SetContinuousSelectTimesWithoutRare(int p1, int p2);
 
-	CardGuaranteeTimesInfo GetCardGuaranteeTimesInfo(int _1);
+	CardGuaranteeTimesInfo GetCardGuaranteeTimesInfo(int p1);
 
-	void SetGuaranteeTimesInfo(CardGuaranteeTimesInfo _1);
+	void SetGuaranteeTimesInfo(CardGuaranteeTimesInfo p1);
 
-	void SetGuaranteeCurTimes(int _1, int _1);
+	void SetGuaranteeCurTimes(int p1, int p2);
 
-	void SetGuaranteeLoopTimes(int _1, int _1);
+	void SetGuaranteeLoopTimes(int p1, int p2);
 
-	void SetGuaranteeTimes(int _1, int _1);
+	void SetGuaranteeTimes(int p1, int p2);
 
 	HashSet<int> GetDailySelectedPoolIds();
 
-	void AddDailySelectedPoolId(int _1);
+	void AddDailySelectedPoolId(int p1);
 
 	void ClearDailySelectedPoolIds();
 
-	void SetNoExchangeSelectTimesInCurOpen(int _1, int _1);
+	void SetNoExchangeSelectTimesInCurOpen(int p1, int p2);
 
-	void SetLastSelectTime(int _1, DateTime _1);
+	void SetLastSelectTime(int p1, DateTime p2);
 
-	void SetExchangeRewardTimes(int _1, int _1);
+	void SetExchangeRewardTimes(int p1, int p2);
 
-	int GetExchangeRewardTimes(int _1);
+	int GetExchangeRewardTimes(int p1);
 
-	void SetExchangeItemTimes(int _1, int _1);
+	void SetExchangeItemTimes(int p1, int p2);
 
-	void SetNewExchangeItemTimes(int _1, int _1, int _1, int _1);
+	void SetNewExchangeItemTimes(int p1, int p2, int p3, int p4);
 
-	int GetExchangeItemTimes(int _1);
+	int GetExchangeItemTimes(int p1);
 
-	int GetNewExchangeItemTimes(int _1, int _1, int _1);
+	int GetNewExchangeItemTimes(int p1, int p2, int p3);
 
-	void GMReset(int _1);
+	void GMReset(int p1);
 
-	void SetCustomCardIds(int _1, IEnumerable<int> _1);
+	void SetCustomCardIds(int p1, IEnumerable<int> p2);
 
-	void CustomReset(int _1);
+	void CustomReset(int p1);
 
-	CondCardPoolUnlockInfo GetCondCardPoolUnlockInfo(int _1);
+	CondCardPoolUnlockInfo GetCondCardPoolUnlockInfo(int p1);
 
-	void SetCondCardPoolUnlockInfo(int _1, CondCardPoolUnlockInfo _1);
+	void SetCondCardPoolUnlockInfo(int p1, CondCardPoolUnlockInfo p2);
 
 	Dictionary<int, int> GetBackFlowGiftId2UsedFreeTimes();
 
-	void AddBackFlowGiftUsedFreeTimes(int _1);
+	void AddBackFlowGiftUsedFreeTimes(int p1);
 
 	void ResetBackFlowGiftUsedFreeTimes();
 
-	void ResetBackFlowCardPool(int _1);
+	void ResetBackFlowCardPool(int p1);
 
 	int GetSelectTimesByMonthCardDailyFree();
 
-	void SetSelectTimesByMonthCardDailyFree(int _1);
+	void SetSelectTimesByMonthCardDailyFree(int p1);
 }

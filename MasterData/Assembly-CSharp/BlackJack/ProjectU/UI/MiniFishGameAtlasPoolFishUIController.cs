@@ -32,22 +32,22 @@ public class MiniFishGameAtlasPoolFishUIController : MonoBehaviour
 		}
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
 		Init();
-		ConfigDataFishInfo configDataFishInfo = ConfigDataLoader.Instance.GetConfigDataFishInfo(_1);
+		ConfigDataFishInfo configDataFishInfo = ConfigDataLoader.Instance.GetConfigDataFishInfo(p1);
 		if (configDataFishInfo != null)
 		{
 			m_numTxt.text = "+" + configDataFishInfo.Score;
 			m_qualityImage.sprite = FishGameUtils.GetFishSpriteByRarity(configDataFishInfo.Rarity);
 			m_icon.sprite = AssetUtility.GetSprite(configDataFishInfo.Icon);
-			m_nameTxt.text = ConfigDataUtils._0024MGb(configDataFishInfo.NameStrKey);
+			m_nameTxt.text = ConfigDataUtils._0024Shb(configDataFishInfo.NameStrKey);
 		}
 	}
 
-	public void UpdateView(int _1, int _1)
+	public void UpdateView(int p1, int p2)
 	{
-		UpdateView(_1);
-		m_numTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FishGameResultRecord2), _1);
+		UpdateView(p1);
+		m_numTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_FishGameResultRecord2), p2);
 	}
 }

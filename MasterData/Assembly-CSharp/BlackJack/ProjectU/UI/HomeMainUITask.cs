@@ -20,7 +20,7 @@ using UnityEngine.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
+public class HomeMainUITask(string p1) : UITask(typeof(HomeMainUITask).Name)
 {
 	public enum HomeMainUIState
 	{
@@ -180,10 +180,10 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HomeMainUITask StartUITask(Action _1)
+	public static HomeMainUITask StartUITask(Action p1)
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(HomeMainUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, _1: true, _1: false, _1) is HomeMainUITask result))
+		UIIntentCustom p2 = new UIIntentCustom(typeof(HomeMainUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p2, p2: true, p3: false, p1) is HomeMainUITask result))
 		{
 			Debug.LogError("start HomeMainUITask error! ");
 			return null;
@@ -192,27 +192,27 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		PlayBgMusic();
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.Home);
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	public void ShowScene(bool _1)
+	public void ShowScene(bool p1)
 	{
 		if (m_unitySceneLayer != null)
 		{
 			foreach (GameObject unitySceneRootObj in m_unitySceneLayer.UnitySceneRootObjs)
 			{
-				unitySceneRootObj.SetActiveSafely(_1);
+				unitySceneRootObj.SetActiveSafely(p1);
 			}
 		}
-		if (_1)
+		if (p1)
 		{
 			UnityEngine.SceneManagement.SceneManager.SetActiveScene(m_unitySceneLayer.Scene);
 			m_sceneCtrl.RefreshActor();
@@ -234,16 +234,16 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		{
 			m_sceneCtrl.StopCameraTouchMoving();
 		}
-		ShowScene(_1: false);
+		ShowScene(p1: false);
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		PlayBgMusic();
-		ShowScene(_1: true);
-		return base.OnResume(_1, _1);
+		ShowScene(p1: true);
+		return base.OnResume(p1, p2);
 	}
 
 	public static void PlayBgMusic()
@@ -285,7 +285,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 	{
 		foreach (KeyValuePair<int, ConfigDataHomeBuildingInfo> item in ConfigDataLoader.Instance.GetAllConfigDataHomeBuildingInfo())
 		{
-			HomeBuilding homeBuilding = m_playerContext.GamePlayer._0024ZAe<HomeBuilding>(item.Key);
+			HomeBuilding homeBuilding = m_playerContext.GamePlayer._0024Bce<HomeBuilding>(item.Key);
 			if (homeBuilding == null)
 			{
 				continue;
@@ -311,8 +311,8 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 	{
 		CollectSprite(m_assets, "Assets/GameProject/RuntimeAssets/UI/UIImage/Home_ABS/Bubble_Travel1.png@Bubble_Travel1");
 		CollectSprite(m_assets, "Assets/GameProject/RuntimeAssets/UI/UIImage/Home_ABS/Bubble_Travel2.png@Bubble_Travel2");
-		CollectSprite(m_assets, ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_HomeTipBubbleDefault));
-		CollectSprite(m_assets, ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_HomeFlowerBubbleImg));
+		CollectSprite(m_assets, ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_HomeTipBubbleDefault));
+		CollectSprite(m_assets, ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_HomeFlowerBubbleImg));
 		foreach (ConfigDataHomeSeedInfo value in ConfigDataLoader.Instance.GetAllConfigDataHomeSeedInfo().Values)
 		{
 			CollectSprite(m_assets, value.SeedIcon);
@@ -437,15 +437,15 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 			m_charUICtrl = m_uiCtrlArray[5] as HomeCharHudUIController;
 			m_charLayerBase = m_layerArray[3];
 			m_charUICtrl.SetBelongTask(this);
-			Singleton<EventManager>.Instance._0024rNb<ChatInfo, ChatChannelType>(EventID.ChatChannelMessage, OnChatMessage);
-			Singleton<EventManager>.Instance._0024QNb<HomeBuildingType>(EventID.HomeBuilding_Click, OnHomeBuildingClick);
-			Singleton<EventManager>.Instance._0024QNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
-			m_playerContext.GamePlayer._0024kOd(OnEventGetBagItem, ItemType.ItemType_HomeMaterial, 0);
-			Singleton<EventManager>.Instance._0024QNb<int>(EventID.HomeBuilding_CharClick, OnCharActorClick);
-			Singleton<EventManager>.Instance._0024QNb<HomeBuildingType>(EventID.HomeBuilding_BubbleTipClick, OnBubbleTipClick);
-			Singleton<EventManager>.Instance._0024QNb<HomeCustomizeSlotSetting>(EventID.HomeBuilding_CustomizeSlotClick, OnHomeCustomizeSlotSetting);
+			Singleton<EventManager>.Instance._0024xob<ChatInfo, ChatChannelType>(EventID.ChatChannelMessage, OnChatMessage);
+			Singleton<EventManager>.Instance._0024Wob<HomeBuildingType>(EventID.HomeBuilding_Click, OnHomeBuildingClick);
+			Singleton<EventManager>.Instance._0024Wob<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
+			m_playerContext.GamePlayer._0024mPd(OnEventGetBagItem, ItemType.ItemType_HomeMaterial, 0);
+			Singleton<EventManager>.Instance._0024Wob<int>(EventID.HomeBuilding_CharClick, OnCharActorClick);
+			Singleton<EventManager>.Instance._0024Wob<HomeBuildingType>(EventID.HomeBuilding_BubbleTipClick, OnBubbleTipClick);
+			Singleton<EventManager>.Instance._0024Wob<HomeCustomizeSlotSetting>(EventID.HomeBuilding_CustomizeSlotClick, OnHomeCustomizeSlotSetting);
 			m_playerContext.EventOnUnlockFlowerPoolNodeCompleteNtf += PlayerContextOnEventOnUnlockFlowerPoolNodeCompleteNtf;
-			Singleton<EventManager>.Instance._0024qNb(EventID.HomeBuilding_Refresh, OnRefresh);
+			Singleton<EventManager>.Instance._0024wob(EventID.HomeBuilding_Refresh, OnRefresh);
 			RefreshBuildingSign();
 		}
 	}
@@ -471,22 +471,22 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		m_sceneCtrl.Clear();
 		m_bubbleCtrl.OnSceneActorClick -= BubbleCtrlOnOnSceneActorClick;
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024TNb<ChatInfo, ChatChannelType>(EventID.ChatChannelMessage, OnChatMessage);
-		Singleton<EventManager>.Instance._0024tNb<HomeBuildingType>(EventID.HomeBuilding_Click, OnHomeBuildingClick);
-		Singleton<EventManager>.Instance._0024tNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
-		Singleton<EventManager>.Instance._0024tNb<HomeBuildingType>(EventID.HomeBuilding_BubbleTipClick, OnBubbleTipClick);
-		m_playerContext.GamePlayer._0024KOd(OnEventGetBagItem, ItemType.ItemType_HomeMaterial, 0);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.HomeBuilding_CharClick, OnCharActorClick);
+		Singleton<EventManager>.Instance._0024Zob<ChatInfo, ChatChannelType>(EventID.ChatChannelMessage, OnChatMessage);
+		Singleton<EventManager>.Instance._0024zob<HomeBuildingType>(EventID.HomeBuilding_Click, OnHomeBuildingClick);
+		Singleton<EventManager>.Instance._0024zob<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
+		Singleton<EventManager>.Instance._0024zob<HomeBuildingType>(EventID.HomeBuilding_BubbleTipClick, OnBubbleTipClick);
+		m_playerContext.GamePlayer._0024MPd(OnEventGetBagItem, ItemType.ItemType_HomeMaterial, 0);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.HomeBuilding_CharClick, OnCharActorClick);
 		m_playerContext.EventOnUnlockFlowerPoolNodeCompleteNtf -= PlayerContextOnEventOnUnlockFlowerPoolNodeCompleteNtf;
-		Singleton<EventManager>.Instance._0024tNb<HomeCustomizeSlotSetting>(EventID.HomeBuilding_CustomizeSlotClick, OnHomeCustomizeSlotSetting);
-		Singleton<EventManager>.Instance._0024SNb(EventID.HomeBuilding_Refresh, OnRefresh);
+		Singleton<EventManager>.Instance._0024zob<HomeCustomizeSlotSetting>(EventID.HomeBuilding_CustomizeSlotClick, OnHomeCustomizeSlotSetting);
+		Singleton<EventManager>.Instance._0024Yob(EventID.HomeBuilding_Refresh, OnRefresh);
 	}
 
-	private void OnChatMessage(ChatInfo _1, ChatChannelType _1)
+	private void OnChatMessage(ChatInfo p1, ChatChannelType p2)
 	{
 		if ((bool)m_mapChatUICtrl && State == TaskState.Running && m_curUIState == HomeMainUIState.Main)
 		{
-			m_mapChatUICtrl.AddChatMsg(_1, _1);
+			m_mapChatUICtrl.AddChatMsg(p1, p2);
 		}
 	}
 
@@ -495,7 +495,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		UpdateLayerState();
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			m_mapChatUICtrl.SetTextActive(_1: false);
+			m_mapChatUICtrl.SetTextActive(p1: false);
 			if (IsFirstEnter())
 			{
 				PlayEnterVideo(OnPlayVideoEnd);
@@ -509,13 +509,13 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		if (m_curUIState == HomeMainUIState.Main)
 		{
 			m_mainCtrl.UpdateView();
-			m_sceneCtrl.SetSettingsEffectVisible(_1: false);
+			m_sceneCtrl.SetSettingsEffectVisible(p1: false);
 			m_bubbleCtrl.ShowView(this);
 			RefreshBuildingSign();
 		}
 		else
 		{
-			m_sceneCtrl.SetSettingsEffectVisible(_1: true);
+			m_sceneCtrl.SetSettingsEffectVisible(p1: true);
 			m_decorateCtrl.UpdateView();
 			if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.LayerChg))
 			{
@@ -527,7 +527,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 
 	public void OnPlayVideoEnd()
 	{
-		if (!PlayTimeLine(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_HomeTimeLine), () =>
+		if (!PlayTimeLine(ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_HomeTimeLine), () =>
 		{
 			UpdateWhenInit();
 		}))
@@ -542,17 +542,17 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		{
 			PlayUIProcess(m_mainCtrl.CreateUIProcess());
 		}
-		Singleton<EventManager>.Instance._0024vNb(EventID.Home_Enter);
-		ShowOrHideLayer(_1: true, m_charLayerBase);
+		Singleton<EventManager>.Instance._0024bOb(EventID.Home_Enter);
+		ShowOrHideLayer(p1: true, m_charLayerBase);
 		m_charUICtrl.Init();
 	}
 
-	public void PlayEnterVideo(Action _1)
+	public void PlayEnterVideo(Action p1)
 	{
 		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(10026);
 		if (configDataCutInVideo != null)
 		{
-			CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, _1);
+			CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, p1);
 		}
 	}
 
@@ -562,15 +562,15 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		{
 			return false;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_Home))
+		if (!projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_Home))
 		{
-			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_Home);
+			projectUPlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_Home);
 			return true;
 		}
 		return false;
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
 	}
 
@@ -578,37 +578,37 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 	{
 		if (m_curUIState == HomeMainUIState.Main)
 		{
-			ShowOrHideLayer(_1: true, MainLayer);
-			ShowOrHideLayer(_1: false, m_decorateLayer);
+			ShowOrHideLayer(p1: true, MainLayer);
+			ShowOrHideLayer(p1: false, m_decorateLayer);
 		}
 		else
 		{
-			ShowOrHideLayer(_1: false, MainLayer);
-			ShowOrHideLayer(_1: true, m_decorateLayer);
+			ShowOrHideLayer(p1: false, MainLayer);
+			ShowOrHideLayer(p1: true, m_decorateLayer);
 		}
 	}
 
-	public void SetCameraEnable(bool _1)
+	public void SetCameraEnable(bool p1)
 	{
 		if (m_sceneCtrl != null)
 		{
-			m_sceneCtrl.SetCameraEnable(_1);
+			m_sceneCtrl.SetCameraEnable(p1);
 		}
 	}
 
-	public bool PlayTimeLine(string _1, Action _1, GameObject _1 = null)
+	public bool PlayTimeLine(string p1, Action p2, GameObject p3 = null)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return true;
 		}
-		GameObject asset = AssetUtility.GetAsset<GameObject>(_1);
+		GameObject asset = AssetUtility.GetAsset<GameObject>(p1);
 		if (asset != null)
 		{
 			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset);
-			if (gameObject != null && _1 != null)
+			if (gameObject != null && p3 != null)
 			{
-				gameObject.SetParent(_1);
+				gameObject.SetParent(p3);
 				gameObject.transform.localPosition = Vector3.zero;
 				Button componentInChildren = gameObject.GetComponentInChildren<Button>(includeInactive: true);
 				if (componentInChildren != null)
@@ -618,13 +618,13 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 				}
 			}
 			m_isPlayTimeLine = true;
-			m_mainCtrl.SetActiveSafely(_1: false);
-			m_timeLinePlayer.PlayTimeLine(gameObject, _1: true, m_sceneCtrl.CampCamera.GetComponent<CinemachineBrain>(), () =>
+			m_mainCtrl.SetActiveSafely(p2: false);
+			m_timeLinePlayer.PlayTimeLine(gameObject, p2: true, m_sceneCtrl.CampCamera.GetComponent<CinemachineBrain>(), () =>
 			{
-				m_mainCtrl.SetActiveSafely(_1: true);
-				if (_1 != null)
+				m_mainCtrl.SetActiveSafely(p2: true);
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 				m_isPlayTimeLine = false;
 			}, null);
@@ -633,7 +633,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		return false;
 	}
 
-	public void OnEventGetBagItem(BagItem _1)
+	public void OnEventGetBagItem(BagItem p1)
 	{
 		if (State == TaskState.Running)
 		{
@@ -649,14 +649,14 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		}
 	}
 
-	private void BubbleCtrlOnOnSceneActorClick(HomeDecBubbleUIItemController _1)
+	private void BubbleCtrlOnOnSceneActorClick(HomeDecBubbleUIItemController p1)
 	{
-		StartGetHomeSceneObjectGiftNetTask(_1.PosType);
+		StartGetHomeSceneObjectGiftNetTask(p1.PosType);
 	}
 
-	public void DecorateCtrlOnEventOnCameraLookAt(HomeSceneCustsomizePosType _1)
+	public void DecorateCtrlOnEventOnCameraLookAt(HomeSceneCustsomizePosType p1)
 	{
-		m_sceneCtrl.SetCameraLookAtPos(_1);
+		m_sceneCtrl.SetCameraLookAtPos(p1);
 	}
 
 	private void OnTimelineStop()
@@ -669,63 +669,63 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		return m_sceneCtrl.CampCamera;
 	}
 
-	public BuildingSlotSetting GetBuildingSlot(HomeBuildingType _1)
+	public BuildingSlotSetting GetBuildingSlot(HomeBuildingType p1)
 	{
-		return m_sceneCtrl.GetSlotSettingByType(_1);
+		return m_sceneCtrl.GetSlotSettingByType(p1);
 	}
 
-	public bool SetCameraToBuilding(HomeBuildingType _1, Action _1 = null)
+	public bool SetCameraToBuilding(HomeBuildingType p1, Action p2 = null)
 	{
-		return m_sceneCtrl.SetCameraToBuilding(_1, _1);
+		return m_sceneCtrl.SetCameraToBuilding(p1, p2);
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
+		UIIntentCustom uIIntentCustom = p1 as UIIntentCustom;
 	}
 
-	private void EventOnDragBegin(long _1)
+	private void EventOnDragBegin(long p1)
 	{
-		m_selectCharacterId = _1;
+		m_selectCharacterId = p1;
 	}
 
-	private void EventOnDragEnd(Vector2 _1)
+	private void EventOnDragEnd(Vector2 p1)
 	{
 		if (m_selectCharacterId != -1)
 		{
-			if (m_sceneCtrl.GetPositionByScreenPosition(_1, out var _2) && m_sceneCtrl.CheckIsFormationGrid(_2, out var _3) && _3 != null && _3.ObjectType == m_decorateCtrl.m_tabGroupType)
+			if (m_sceneCtrl.GetPositionByScreenPosition(p1, out var p2) && m_sceneCtrl.CheckIsFormationGrid(p2, out var p3) && p3 != null && p3.ObjectType == m_decorateCtrl.m_tabGroupType)
 			{
-				StartPutOnSceneObjNetTask(_3.PosType, _3.ObjectType, m_selectCharacterId);
+				StartPutOnSceneObjNetTask(p3.PosType, p3.ObjectType, m_selectCharacterId);
 			}
 			m_selectCharacterId = -1L;
 		}
 	}
 
-	protected void EventOnFingerDragBegin(Vector2 _1)
+	protected void EventOnFingerDragBegin(Vector2 p1)
 	{
 		m_isTouchMove = true;
 		if (IsDraging || IsPlayTimeLine || m_curUIState != HomeMainUIState.Decorate)
 		{
 			return;
 		}
-		if (m_sceneCtrl.GetPositionByScreenPosition(_1, out var _2) && m_sceneCtrl.CheckIsFormationGrid(_2, out var _3) && _3 != null)
+		if (m_sceneCtrl.GetPositionByScreenPosition(p1, out var p2) && m_sceneCtrl.CheckIsFormationGrid(p2, out var p3) && p3 != null)
 		{
-			HomeSceneActorBase actorByPos = m_sceneCtrl.GetActorByPos(_3.PosType);
+			HomeSceneActorBase actorByPos = m_sceneCtrl.GetActorByPos(p3.PosType);
 			if (actorByPos != null && actorByPos.HomeCustomizeSlotSetting.ObjectType == m_decorateCtrl.m_tabGroupType)
 			{
-				m_sourceLocation = _3;
+				m_sourceLocation = p3;
 				IsDraging = true;
-				m_decorateCtrl.SetDragImagePos(_1);
+				m_decorateCtrl.SetDragImagePos(p1);
 				long num = actorByPos.Id;
 				if (actorByPos as HomeCharActor != null && m_decorateCtrl.m_tabGroupType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_ShowerCharacter)
 				{
@@ -737,20 +737,20 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		}
 		if (IsDraging)
 		{
-			Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.HomeActor, _1: true);
-			Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.HomeActor, _1: true);
+			Singleton<EventManager>.Instance._0024cOb(EventID.TouchMoveLockEvent, TouchLockType.HomeActor, p3: true);
+			Singleton<EventManager>.Instance._0024cOb(EventID.TouchClickLockEvent, TouchLockType.HomeActor, p3: true);
 		}
 	}
 
-	protected void EventOnFingerDrag(Vector2 _1)
+	protected void EventOnFingerDrag(Vector2 p1)
 	{
 		if (m_curUIState == HomeMainUIState.Decorate && IsDraging)
 		{
-			m_decorateCtrl.SetDragImagePos(_1);
+			m_decorateCtrl.SetDragImagePos(p1);
 		}
 	}
 
-	protected void EventOnFingerDragEnd(Vector2 _1)
+	protected void EventOnFingerDragEnd(Vector2 p1)
 	{
 		m_isTouchMove = false;
 		if (m_curUIState != HomeMainUIState.Decorate)
@@ -759,8 +759,8 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		}
 		if (IsDraging)
 		{
-			Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.HomeActor, _1: false);
-			Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.HomeActor, _1: false);
+			Singleton<EventManager>.Instance._0024cOb(EventID.TouchMoveLockEvent, TouchLockType.HomeActor, p3: false);
+			Singleton<EventManager>.Instance._0024cOb(EventID.TouchClickLockEvent, TouchLockType.HomeActor, p3: false);
 		}
 		if (!IsDraging)
 		{
@@ -771,11 +771,11 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		if (!(m_sourceLocation == null))
 		{
 			m_decorateCtrl.ReleaseDragImage();
-			m_sceneCtrl.GetPositionByScreenPosition(_1, out var _2);
-			if (m_sceneCtrl.CheckIsFormationGrid(_2, out var _3) && m_sourceLocation != _3 && m_sourceLocation.ObjectType == _3.ObjectType)
+			m_sceneCtrl.GetPositionByScreenPosition(p1, out var p2);
+			if (m_sceneCtrl.CheckIsFormationGrid(p2, out var p3) && m_sourceLocation != p3 && m_sourceLocation.ObjectType == p3.ObjectType)
 			{
-				m_sceneCtrl.GetActorByPos(_3.PosType);
-				StartPutOnSceneObjNetTask(_3.PosType, _3.ObjectType, m_selectCharacterId);
+				m_sceneCtrl.GetActorByPos(p3.PosType);
+				StartPutOnSceneObjNetTask(p3.PosType, p3.ObjectType, m_selectCharacterId);
 				m_selectCharacterId = -1L;
 			}
 			else
@@ -787,32 +787,32 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		}
 	}
 
-	private void DecorateCtrlOnEventOnClick(long _1)
+	private void DecorateCtrlOnEventOnClick(long p1)
 	{
 	}
 
-	private void DecorateCtrlOnBagItemClick(BagItem _1)
+	private void DecorateCtrlOnBagItemClick(BagItem p1)
 	{
-		HomeSceneCustsomizePosType homeSceneCustsomizePosType = ((m_curCustomSlot != null) ? m_curCustomSlot.PosType : HomeSceneCustsomizePosType.HomeSceneCustsomizePosType_CharacterPos1);
-		if (m_sceneCtrl.GetActorByPos(homeSceneCustsomizePosType) != null)
+		HomeSceneCustsomizePosType p2 = ((m_curCustomSlot != null) ? m_curCustomSlot.PosType : HomeSceneCustsomizePosType.HomeSceneCustsomizePosType_CharacterPos1);
+		if (m_sceneCtrl.GetActorByPos(p2) != null)
 		{
-			StartPutOffSceneObjNetTask(homeSceneCustsomizePosType);
+			StartPutOffSceneObjNetTask(p2);
 		}
 		else
 		{
-			StartPutOnSceneObjNetTask(homeSceneCustsomizePosType, HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Animal, _1.InstanceId);
+			StartPutOnSceneObjNetTask(p2, HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Animal, p1.InstanceId);
 		}
 	}
 
-	private void OnHomeBuildingClick(HomeBuildingType _1)
+	private void OnHomeBuildingClick(HomeBuildingType p1)
 	{
-		if (State != TaskState.Running || m_curUIState != HomeMainUIState.Main || (!UIUtility.CheckUILayerIsTop("HomeMainUILayer") && !UIUtility.CheckUILayerIsTop("HomeCharHudUILayer")) || m_isTouchMove || IsPlayTimeLine || !HomeUtility.CanShowBuildSign(_1))
+		if (State != TaskState.Running || m_curUIState != HomeMainUIState.Main || (!UIUtility.CheckUILayerIsTop("HomeMainUILayer") && !UIUtility.CheckUILayerIsTop("HomeCharHudUILayer")) || m_isTouchMove || IsPlayTimeLine || !HomeUtility.CanShowBuildSign(p1))
 		{
 			return;
 		}
-		if (!HomeUtility.IsEntryBuildingType(_1))
+		if (!HomeUtility.IsEntryBuildingType(p1))
 		{
-			IHomeBuilding homeBuilding = m_playerContext.GamePlayer._0024zAe<IHomeBuilding>(_1);
+			IHomeBuilding homeBuilding = m_playerContext.GamePlayer._0024bce<IHomeBuilding>(p1);
 			if (homeBuilding != null)
 			{
 				switch (homeBuilding.GetState(m_playerContext.GetCurrServerTime()))
@@ -823,7 +823,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 				case HomeBuildingState.Unlock:
 				case HomeBuildingState.Normal:
 				{
-					if (homeBuilding.GetLevel() == 0 && GameStaticVar.gamePlayer._0024abe(homeBuilding.GetId(), out var _))
+					if (homeBuilding.GetLevel() == 0 && GameStaticVar.gamePlayer._0024cce(homeBuilding.GetId(), out var _))
 					{
 						BuildingUpgradeDescUITask.StartUITask(m_currIntent, homeBuilding.GetBuildingType());
 						return;
@@ -833,12 +833,12 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 				}
 			}
 		}
-		if (HomeUtility.IsFuncBuildingType(_1))
+		if (HomeUtility.IsFuncBuildingType(p1))
 		{
-			BuildingUpgradePopUpUITask.StartUITask(_1);
+			BuildingUpgradePopUpUITask.StartUITask(p1);
 			return;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case HomeBuildingType.HomeBuildingType_FlowerPool:
 			if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_FlowerPool))
@@ -890,14 +890,14 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 			OnClickBGMBuilding();
 			break;
 		default:
-			Debug.LogError("OnHomeBuildingClick , type is " + _1);
+			Debug.LogError("OnHomeBuildingClick , type is " + p1);
 			break;
 		}
 	}
 
 	private void OnClickHomePlantBuilding()
 	{
-		if (!FarmUtility.IsFuncOpen(_1: true))
+		if (!FarmUtility.IsFuncOpen(p1: true))
 		{
 			return;
 		}
@@ -913,7 +913,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 
 	private void OnClickCookingBuilding()
 	{
-		if (!MiniGameUtility.IsMiniGameOpen(_1: true))
+		if (!MiniGameUtility.IsMiniGameOpen(p1: true))
 		{
 			return;
 		}
@@ -929,7 +929,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 
 	private void OnClickTravelBuilding()
 	{
-		if (!TravelUITask.CheckOpen(_1: true))
+		if (!TravelUITask.CheckOpen(p1: true))
 		{
 			return;
 		}
@@ -945,7 +945,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 
 	private void OnClickMusicGameBuilding()
 	{
-		if (!MusicGameUITask.CheckOpen(_1: true))
+		if (!MusicGameUITask.CheckOpen(p1: true))
 		{
 			return;
 		}
@@ -964,35 +964,35 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		HomeBGMUITask.StartTask(m_currIntent);
 	}
 
-	public void StartShowFadeOutLoadingFadeIn(Action _1, FadeStyle _1 = FadeStyle.Black)
+	public void StartShowFadeOutLoadingFadeIn(Action p1, FadeStyle p2 = FadeStyle.Black)
 	{
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
-		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(_1, _1);
+		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(p1, p2);
 	}
 
-	private void HomeBuildingUpgrade(HomeBuildingType _1)
+	private void HomeBuildingUpgrade(HomeBuildingType p1)
 	{
 		RefreshBuildingSign();
-		m_sceneCtrl.RemoveBuilding(_1);
-		m_sceneCtrl.AddBuilding(_1);
+		m_sceneCtrl.RemoveBuilding(p1);
+		m_sceneCtrl.AddBuilding(p1);
 	}
 
-	private void OnCharActorClick(int _1)
+	private void OnCharActorClick(int p1)
 	{
 		if (!IsPlayTimeLine)
 		{
-			m_charUICtrl.OnInteractionChar(_1);
+			m_charUICtrl.OnInteractionChar(p1);
 		}
 	}
 
-	private void OnBubbleTipClick(HomeBuildingType _1)
+	private void OnBubbleTipClick(HomeBuildingType p1)
 	{
-		SetCameraToBuilding(_1);
+		SetCameraToBuilding(p1);
 	}
 
-	private void OnHomeCustomizeSlotSetting(HomeCustomizeSlotSetting _1)
+	private void OnHomeCustomizeSlotSetting(HomeCustomizeSlotSetting p1)
 	{
-		m_sceneCtrl.OnHomeCustomizeSlotSetting(_1);
+		m_sceneCtrl.OnHomeCustomizeSlotSetting(p1);
 	}
 
 	private void PlayerContextOnEventOnUnlockFlowerPoolNodeCompleteNtf()
@@ -1003,9 +1003,9 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		}
 	}
 
-	public void StartUpgradeCompleteNetTask(int _1)
+	public void StartUpgradeCompleteNetTask(int p1)
 	{
-		HomeBuildingUpgradeCompleteNetTask homeBuildingUpgradeCompleteNetTask = new HomeBuildingUpgradeCompleteNetTask(_1);
+		HomeBuildingUpgradeCompleteNetTask homeBuildingUpgradeCompleteNetTask = new HomeBuildingUpgradeCompleteNetTask(p1);
 		homeBuildingUpgradeCompleteNetTask.EventOnStop += (Task task) =>
 		{
 			HomeBuildingUpgradeCompleteNetTask homeBuildingUpgradeCompleteNetTask2 = task as HomeBuildingUpgradeCompleteNetTask;
@@ -1015,19 +1015,19 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 			}
 			else
 			{
-				HomeBuilding homeBuilding = m_playerContext.GamePlayer._0024ZAe<HomeBuilding>(_1);
+				HomeBuilding homeBuilding = m_playerContext.GamePlayer._0024Bce<HomeBuilding>(p1);
 				m_sceneCtrl.RemoveBuilding(homeBuilding.BuildingType);
 				m_sceneCtrl.AddBuilding(homeBuilding.BuildingType);
 				HomeBuildingActorBase buildingByType = m_sceneCtrl.GetBuildingByType(homeBuilding.BuildingType);
-				int efxId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeBuildUpgradeEffId);
-				Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+				int efxId = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_HomeBuildUpgradeEffId);
+				Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 				{
 					EfxId = efxId,
 					Offset = new Vector3(0f, 0f, 0f),
 					Parent = buildingByType.transform,
 					AutoRelease = true
 				});
-				PlayTimeLine(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_HomeBuildUpgradeTime), () =>
+				PlayTimeLine(ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_HomeBuildUpgradeTime), () =>
 				{
 					EnablePipelineStateMask(PipeLineStateMaskType.BuildingSignRefresh);
 					StartUpdatePipeLine();
@@ -1038,22 +1038,22 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		homeBuildingUpgradeCompleteNetTask.Start();
 	}
 
-	private void StartPutOnSceneObjNetTask(HomeSceneCustsomizePosType _1, HomeSceneCustsomizeObjectType _1, long _1)
+	private void StartPutOnSceneObjNetTask(HomeSceneCustsomizePosType p1, HomeSceneCustsomizeObjectType p2, long p3)
 	{
-		if (!m_playerContext.GamePlayer._0024Dbe(_1, _1, _1, out var _2))
+		if (!m_playerContext.GamePlayer._0024Fce(p1, p2, p3, out var p4))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p4);
 			return;
 		}
 		HomeSceneCustsomizePosType? oldPosType = null;
-		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in GameStaticVar.gamePlayer._0024dbe().ToDictionary((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Key, (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Value))
+		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in GameStaticVar.gamePlayer._0024fce().ToDictionary((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Key, (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Value))
 		{
-			if (item.Value.CustomizeObjectId == _1 && item.Value.CustomizeObjectType == _1)
+			if (item.Value.CustomizeObjectId == p3 && item.Value.CustomizeObjectType == p2)
 			{
 				oldPosType = item.Key;
 			}
 		}
-		PutOnHomeSceneCustomizeObjectNetTask putOnHomeSceneCustomizeObjectNetTask = new PutOnHomeSceneCustomizeObjectNetTask(_1, _1, _1);
+		PutOnHomeSceneCustomizeObjectNetTask putOnHomeSceneCustomizeObjectNetTask = new PutOnHomeSceneCustomizeObjectNetTask(p1, p2, p3);
 		putOnHomeSceneCustomizeObjectNetTask.EventOnStop += (Task task) =>
 		{
 			PutOnHomeSceneCustomizeObjectNetTask putOnHomeSceneCustomizeObjectNetTask2 = task as PutOnHomeSceneCustomizeObjectNetTask;
@@ -1063,13 +1063,13 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 			}
 			else
 			{
-				m_sceneCtrl.RemoveActor(_1);
+				m_sceneCtrl.RemoveActor(p1);
 				if (oldPosType.HasValue)
 				{
 					m_sceneCtrl.RemoveActor(oldPosType.Value);
 					m_sceneCtrl.AddActor(oldPosType.Value);
 				}
-				m_sceneCtrl.AddActor(_1);
+				m_sceneCtrl.AddActor(p1);
 				m_decorateCtrl.UpdateView();
 				m_charUICtrl.Init();
 			}
@@ -1077,9 +1077,9 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		putOnHomeSceneCustomizeObjectNetTask.Start();
 	}
 
-	private void StartPutOffSceneObjNetTask(HomeSceneCustsomizePosType _1)
+	private void StartPutOffSceneObjNetTask(HomeSceneCustsomizePosType p1)
 	{
-		PutOffHomeSceneCustomizeObjectNetTask putOffHomeSceneCustomizeObjectNetTask = new PutOffHomeSceneCustomizeObjectNetTask(_1);
+		PutOffHomeSceneCustomizeObjectNetTask putOffHomeSceneCustomizeObjectNetTask = new PutOffHomeSceneCustomizeObjectNetTask(p1);
 		putOffHomeSceneCustomizeObjectNetTask.EventOnStop += (Task task) =>
 		{
 			PutOffHomeSceneCustomizeObjectNetTask putOffHomeSceneCustomizeObjectNetTask2 = task as PutOffHomeSceneCustomizeObjectNetTask;
@@ -1089,7 +1089,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 			}
 			else
 			{
-				m_sceneCtrl.RemoveActor(_1);
+				m_sceneCtrl.RemoveActor(p1);
 				m_charUICtrl.Init();
 				m_decorateCtrl.UpdateView();
 			}
@@ -1097,9 +1097,9 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		putOffHomeSceneCustomizeObjectNetTask.Start();
 	}
 
-	private void StartGetHomeSceneObjectGiftNetTask(HomeSceneCustsomizePosType _1)
+	private void StartGetHomeSceneObjectGiftNetTask(HomeSceneCustsomizePosType p1)
 	{
-		GetHomeSceneObjectGiftNetTask getHomeSceneObjectGiftNetTask = new GetHomeSceneObjectGiftNetTask(_1);
+		GetHomeSceneObjectGiftNetTask getHomeSceneObjectGiftNetTask = new GetHomeSceneObjectGiftNetTask(p1);
 		getHomeSceneObjectGiftNetTask.EventOnStop += (Task task) =>
 		{
 			GetHomeSceneObjectGiftNetTask returnTask = task as GetHomeSceneObjectGiftNetTask;
@@ -1109,13 +1109,13 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 			}
 			else
 			{
-				HomeSceneActorBase actorByPos = m_sceneCtrl.GetActorByPos(_1);
-				int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeGiftEffId);
+				HomeSceneActorBase actorByPos = m_sceneCtrl.GetActorByPos(p1);
+				int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_HomeGiftEffId);
 				ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(num);
-				float num2 = ((configDataCharacterEffectInfo.HoldTime > 0f) ? configDataCharacterEffectInfo.HoldTime : 1.3f);
+				float p2 = ((configDataCharacterEffectInfo.HoldTime > 0f) ? configDataCharacterEffectInfo.HoldTime : 1.3f);
 				if (actorByPos != null)
 				{
-					Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+					Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 					{
 						EfxId = num,
 						Offset = new Vector3(0f, 0f, 0f),
@@ -1124,7 +1124,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 					});
 					LockUITask.ShowLockUI(LockUIType.GameLock);
 				}
-				Singleton<TimerManager>.Instance.Start(num2, () =>
+				Singleton<TimerManager>.Instance.Start(p2, () =>
 				{
 					LockUITask.HideLockUI();
 					if (returnTask.m_rewardItems != null && returnTask.m_rewardItems.Count > 0)
@@ -1138,7 +1138,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		getHomeSceneObjectGiftNetTask.Start();
 	}
 
-	private void OnQuickCb(UIControllerBase _1)
+	private void OnQuickCb(UIControllerBase p1)
 	{
 		if (!IsPlayTimeLine)
 		{
@@ -1146,33 +1146,33 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		}
 	}
 
-	private void OnWatchCb(UIControllerBase _1)
+	private void OnWatchCb(UIControllerBase p1)
 	{
 		if (!IsPlayTimeLine)
 		{
 			m_curUIState = HomeMainUIState.SceneShow;
-			SetMainUIShow(_1: false);
+			SetMainUIShow(p1: false);
 		}
 	}
 
-	private void OnReturnCb(UIControllerBase _1)
+	private void OnReturnCb(UIControllerBase p1)
 	{
 		if (!IsPlayTimeLine)
 		{
 			m_curUIState = HomeMainUIState.Main;
-			SetMainUIShow(_1: true);
+			SetMainUIShow(p1: true);
 		}
 	}
 
-	public void SetMainUIShow(bool _1)
+	public void SetMainUIShow(bool p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateInOutProcess(_1));
-		m_mainCtrl.m_signGroupDummy.SetActiveSafely(_1);
-		m_bubbleCtrl.SetActiveSafely(_1);
-		m_charUICtrl.SetActiveSafely(_1);
+		PlayUIProcess(m_mainCtrl.CreateInOutProcess(p1));
+		m_mainCtrl.m_signGroupDummy.SetActiveSafely(p1);
+		m_bubbleCtrl.SetActiveSafely(p1);
+		m_charUICtrl.SetActiveSafely(p1);
 	}
 
-	private void OnReputationCb(UIControllerBase _1)
+	private void OnReputationCb(UIControllerBase p1)
 	{
 		if (!IsPlayTimeLine && !UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_HomeReputation))
 		{
@@ -1180,7 +1180,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		}
 	}
 
-	private void OnHomeXianLinCb(UIControllerBase _1)
+	private void OnHomeXianLinCb(UIControllerBase p1)
 	{
 		if (HomeUtility.IsAutoOpen())
 		{
@@ -1188,14 +1188,14 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		}
 	}
 
-	private void OnSceneSetCb(UIControllerBase _1)
+	private void OnSceneSetCb(UIControllerBase p1)
 	{
 		m_curUIState = HomeMainUIState.Decorate;
 		EnablePipelineStateMask(PipeLineStateMaskType.LayerChg);
 		StartUpdatePipeLine();
 	}
 
-	private void OnBack(UIControllerBase _1)
+	private void OnBack(UIControllerBase p1)
 	{
 		Stop();
 		TryStopSubUITask();
@@ -1215,24 +1215,24 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		UIManager.Instance.StopUITask(typeof(HomeDailyUITask).Name);
 	}
 
-	private void HomeDecorateUI_OnBack(UIControllerBase _1)
+	private void HomeDecorateUI_OnBack(UIControllerBase p1)
 	{
 		m_curUIState = HomeMainUIState.Main;
 		EnablePipelineStateMask(PipeLineStateMaskType.LayerChg);
 		StartUpdatePipeLine();
 	}
 
-	private void HomeDecorateUI_OnSetSaveCb(UIControllerBase _1)
+	private void HomeDecorateUI_OnSetSaveCb(UIControllerBase p1)
 	{
 	}
 
-	private void HomeDecorateUI_OnWatchCb(UIControllerBase _1)
+	private void HomeDecorateUI_OnWatchCb(UIControllerBase p1)
 	{
 		m_decorateCtrl.UpdateCameraSetting();
 	}
 
-	public void SetCameraLookAtPos(HomeSceneCustsomizePosType _1, Action _1 = null)
+	public void SetCameraLookAtPos(HomeSceneCustsomizePosType p1, Action p2 = null)
 	{
-		m_sceneCtrl.SetCameraLookAtPos(_1);
+		m_sceneCtrl.SetCameraLookAtPos(p1);
 	}
 }

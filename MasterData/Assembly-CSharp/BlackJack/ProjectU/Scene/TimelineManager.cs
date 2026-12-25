@@ -58,71 +58,71 @@ public class TimelineManager : MonoSingleton<TimelineManager>
 		}
 	}
 
-	public bool PlayTimeline(int _1, int _1, DirectorWrapMode _1, Action<int> _1 = null)
+	public bool PlayTimeline(int p1, int p2, DirectorWrapMode p3, Action<int> p4 = null)
 	{
-		if (m_currentTimelineId == _1)
+		if (m_currentTimelineId == p1)
 		{
 			return false;
 		}
 		StopTimeline();
-		m_eventOnTimelinePlayEnd = _1;
-		m_currentTimelineId = _1;
-		m_currentTimelineDirectorWrapMode = _1;
-		return PlayNormalTimeline(m_currentTimelineId, _1, _1);
+		m_eventOnTimelinePlayEnd = p4;
+		m_currentTimelineId = p1;
+		m_currentTimelineDirectorWrapMode = p3;
+		return PlayNormalTimeline(m_currentTimelineId, p2, p3);
 	}
 
-	public bool PlayTimeline(int _1, GameObject _1, DirectorWrapMode _1)
+	public bool PlayTimeline(int p1, GameObject p2, DirectorWrapMode p3)
 	{
-		if (m_currentTimelineId == _1)
+		if (m_currentTimelineId == p1)
 		{
 			return true;
 		}
 		StopTimeline();
-		m_currentTimelineId = _1;
-		m_currentTimelineDirectorWrapMode = _1;
-		return PlayNormalTimeline(m_currentTimelineId, _1, _1);
+		m_currentTimelineId = p1;
+		m_currentTimelineDirectorWrapMode = p3;
+		return PlayNormalTimeline(m_currentTimelineId, p2, p3);
 	}
 
-	public bool PlayTimeline(int _1, Grid2D _1, DirectorWrapMode _1)
+	public bool PlayTimeline(int p1, Grid2D p2, DirectorWrapMode p3)
 	{
-		if (m_currentTimelineId == _1)
+		if (m_currentTimelineId == p1)
 		{
 			return true;
 		}
-		Vector3 vector = new Vector3(_1.m_x, 0f, _1.m_y);
+		Vector3 p4 = new Vector3(p2.m_x, 0f, p2.m_y);
 		if (Singleton<BattleSceneManager>.Instance.BattleMapInfo != null)
 		{
-			vector = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(_1);
+			p4 = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(p2);
 		}
 		StopTimeline();
-		m_currentTimelineId = _1;
-		m_currentTimelineDirectorWrapMode = _1;
-		return PlayNormalTimeline(m_currentTimelineId, vector, _1);
+		m_currentTimelineId = p1;
+		m_currentTimelineDirectorWrapMode = p3;
+		return PlayNormalTimeline(m_currentTimelineId, p4, p3);
 	}
 
-	public bool PlayTimeline(int _1, Vector3 _1, Vector3 _1, DirectorWrapMode _1, Action<int> _1 = null)
+	public bool PlayTimeline(int p1, Vector3 p2, Vector3 p3, DirectorWrapMode p4, Action<int> p5 = null)
 	{
-		if (m_currentTimelineId == _1)
+		if (m_currentTimelineId == p1)
 		{
 			return true;
 		}
 		StopTimeline();
-		m_eventOnTimelinePlayEnd = _1;
-		m_currentTimelineId = _1;
-		m_currentTimelineDirectorWrapMode = _1;
-		return PlayNormalTimeline(m_currentTimelineId, _1, _1, _1);
+		m_eventOnTimelinePlayEnd = p5;
+		m_currentTimelineId = p1;
+		m_currentTimelineDirectorWrapMode = p4;
+		return PlayNormalTimeline(m_currentTimelineId, p2, p3, p4);
 	}
 
-	public bool PlayTimeline(int _1, DirectorWrapMode _1)
+	public bool PlayTimeline(int p1, DirectorWrapMode p2)
 	{
-		if (m_currentTimelineId == _1)
+		if (m_currentTimelineId == p1)
 		{
 			return true;
 		}
 		StopTimeline();
-		m_currentTimelineId = _1;
-		m_currentTimelineDirectorWrapMode = _1;
-		return PlayIndependentTimeline(_1, _1);
+		m_currentTimelineId = p1;
+		m_currentTimelineDirectorWrapMode = p2;
+		return PlayIndependentTimeline(p1, p2);
 	}
 
 	public void StopTimeline()
@@ -130,10 +130,10 @@ public class TimelineManager : MonoSingleton<TimelineManager>
 		if (m_state != TimelineMode.Stoped)
 		{
 			m_curTime = 0f;
-			Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.Timeline, _1: true);
+			Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.Timeline, p3: true);
 			if (m_playableDirector != null)
 			{
-				Singleton<EventManager>.Instance._0024vNb(EventID.UnityTimelineEnd);
+				Singleton<EventManager>.Instance._0024bOb(EventID.UnityTimelineEnd);
 				m_playableDirector.Stop();
 				m_playableDirector = null;
 			}
@@ -154,9 +154,9 @@ public class TimelineManager : MonoSingleton<TimelineManager>
 		}
 	}
 
-	public void PasueTimeline(int _1)
+	public void PasueTimeline(int p1)
 	{
-		if (m_currentTimelineId == _1 && m_state == TimelineMode.Playing)
+		if (m_currentTimelineId == p1 && m_state == TimelineMode.Playing)
 		{
 			if (m_playableDirector != null)
 			{
@@ -166,9 +166,9 @@ public class TimelineManager : MonoSingleton<TimelineManager>
 		}
 	}
 
-	public void ResumeTimeline(int _1)
+	public void ResumeTimeline(int p1)
 	{
-		if (m_currentTimelineId == _1 && m_state == TimelineMode.Paused)
+		if (m_currentTimelineId == p1 && m_state == TimelineMode.Paused)
 		{
 			if (m_playableDirector != null)
 			{
@@ -178,13 +178,13 @@ public class TimelineManager : MonoSingleton<TimelineManager>
 		}
 	}
 
-	public bool IsPlaying(float _1 = 0f)
+	public bool IsPlaying(float p1 = 0f)
 	{
 		if (m_state == TimelineMode.Stoped || m_playableDirector == null)
 		{
 			return false;
 		}
-		return (double)(m_curTime + _1) < m_durationTime;
+		return (double)(m_curTime + p1) < m_durationTime;
 	}
 
 	public void Clear()
@@ -200,68 +200,68 @@ public class TimelineManager : MonoSingleton<TimelineManager>
 		}
 	}
 
-	private bool PlayIndependentTimeline(int _1, DirectorWrapMode _1)
+	private bool PlayIndependentTimeline(int p1, DirectorWrapMode p2)
 	{
-		Transform timelineObject = GetTimelineObject(_1, Vector3.one * 10000f, Quaternion.identity);
-		return Play(timelineObject, _1);
+		Transform timelineObject = GetTimelineObject(p1, Vector3.one * 10000f, Quaternion.identity);
+		return Play(timelineObject, p2);
 	}
 
-	private bool PlayNormalTimeline(int _1, GameObject _1, DirectorWrapMode _1)
+	private bool PlayNormalTimeline(int p1, GameObject p2, DirectorWrapMode p3)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return false;
 		}
-		Transform timelineObject = GetTimelineObject(_1, _1.transform.position, _1.transform.rotation);
-		return Play(timelineObject, _1);
+		Transform timelineObject = GetTimelineObject(p1, p2.transform.position, p2.transform.rotation);
+		return Play(timelineObject, p3);
 	}
 
-	private bool PlayNormalTimeline(int _1, int _1, DirectorWrapMode _1)
+	private bool PlayNormalTimeline(int p1, int p2, DirectorWrapMode p3)
 	{
-		GameObject actorGameObject = GetActorGameObject(_1);
+		GameObject actorGameObject = GetActorGameObject(p2);
 		if (actorGameObject == null)
 		{
 			return false;
 		}
-		Transform timelineObject = GetTimelineObject(_1, actorGameObject.transform.position, actorGameObject.transform.rotation);
-		return Play(timelineObject, _1);
+		Transform timelineObject = GetTimelineObject(p1, actorGameObject.transform.position, actorGameObject.transform.rotation);
+		return Play(timelineObject, p3);
 	}
 
-	private bool PlayNormalTimeline(int _1, Vector3 _1, DirectorWrapMode _1)
+	private bool PlayNormalTimeline(int p1, Vector3 p2, DirectorWrapMode p3)
 	{
-		Transform timelineObject = GetTimelineObject(_1, _1, Quaternion.identity);
-		return Play(timelineObject, _1);
+		Transform timelineObject = GetTimelineObject(p1, p2, Quaternion.identity);
+		return Play(timelineObject, p3);
 	}
 
-	private bool PlayNormalTimeline(int _1, Vector3 _1, Vector3 _1, DirectorWrapMode _1)
+	private bool PlayNormalTimeline(int p1, Vector3 p2, Vector3 p3, DirectorWrapMode p4)
 	{
-		Transform timelineObject = GetTimelineObject(_1, _1, Quaternion.Euler(_1));
-		return Play(timelineObject, _1);
+		Transform timelineObject = GetTimelineObject(p1, p2, Quaternion.Euler(p3));
+		return Play(timelineObject, p4);
 	}
 
-	private bool Play(Transform _1, DirectorWrapMode _1)
+	private bool Play(Transform p1, DirectorWrapMode p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		CommonUtility.ConfigureVideoPlaybackInChildren(_1.gameObject);
-		m_timelineTransform = _1;
+		CommonUtility.ConfigureVideoPlaybackInChildren(p1.gameObject);
+		m_timelineTransform = p1;
 		m_state = TimelineMode.Playing;
 		m_curTime = 0f;
-		m_playableDirector = _1.GetComponent<PlayableDirector>();
+		m_playableDirector = p1.GetComponent<PlayableDirector>();
 		if (m_playableDirector == null)
 		{
-			m_playableDirector = _1.GetComponentInChildren<PlayableDirector>();
+			m_playableDirector = p1.GetComponentInChildren<PlayableDirector>();
 		}
 		if (m_playableDirector == null)
 		{
 			return false;
 		}
-		m_playableDirector.extrapolationMode = _1;
+		m_playableDirector.extrapolationMode = p2;
 		PretreatmentTimeline(m_playableDirector);
-		Singleton<EventManager>.Instance._0024vNb(EventID.UnityTimelineBegin);
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.Timeline, _1: false);
+		Singleton<EventManager>.Instance._0024bOb(EventID.UnityTimelineBegin);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.Timeline, p3: false);
 		m_durationTime = m_playableDirector.duration;
 		m_playableDirector.Play();
 		TimelineSyncController component = m_playableDirector.GetComponent<TimelineSyncController>();
@@ -272,13 +272,13 @@ public class TimelineManager : MonoSingleton<TimelineManager>
 		return true;
 	}
 
-	private GameObject GetActorGameObject(int _1)
+	private GameObject GetActorGameObject(int p1)
 	{
 		if (BattleSceneActorManager.Instance == null)
 		{
 			return null;
 		}
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1);
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p1);
 		if (!(sceneActor != null))
 		{
 			return null;
@@ -286,14 +286,14 @@ public class TimelineManager : MonoSingleton<TimelineManager>
 		return sceneActor.gameObject;
 	}
 
-	private Transform GetTimelineObject(int _1, Vector3 _1, Quaternion _1)
+	private Transform GetTimelineObject(int p1, Vector3 p2, Quaternion p3)
 	{
-		if (!m_timelinePairs.TryGetValue(_1, out var value))
+		if (!m_timelinePairs.TryGetValue(p1, out var value))
 		{
-			ConfigDataTimeLineInfo configDataTimeLineInfo = ((_1 > 0) ? ConfigDataLoader.Instance.GetConfigDataTimeLineInfo(_1) : null);
+			ConfigDataTimeLineInfo configDataTimeLineInfo = ((p1 > 0) ? ConfigDataLoader.Instance.GetConfigDataTimeLineInfo(p1) : null);
 			if (configDataTimeLineInfo == null)
 			{
-				Debug.LogError("Timeline数据获取失败，ID: " + _1);
+				Debug.LogError("Timeline数据获取失败，ID: " + p1);
 				return null;
 			}
 			if (!Singleton<BattleResourceScheduler>.HasInstance)
@@ -306,14 +306,14 @@ public class TimelineManager : MonoSingleton<TimelineManager>
 				value = ResourceManager.Instance.LoadAssetSync<GameObject>(configDataTimeLineInfo.ResPath);
 				Singleton<BattleResourceScheduler>.Instance.RegisterSyncResource(configDataTimeLineInfo.ResPath, value);
 			}
-			m_timelinePairs.Add(_1, value);
+			m_timelinePairs.Add(p1, value);
 		}
 		if (value == null)
 		{
-			Debug.LogErrorFormat("初始化TimelinePrefab失败，ID: {0}", _1);
+			Debug.LogErrorFormat("初始化TimelinePrefab失败，ID: {0}", p1);
 			return null;
 		}
-		Transform transform = EZ_PoolManager.Spawn(value.transform, _1, _1);
+		Transform transform = EZ_PoolManager.Spawn(value.transform, p2, p3);
 		transform.GetComponentsInChildren<CinemachineVirtualCamera>().ToList().ForEach((CinemachineVirtualCamera cinemachineVirtualCamera) =>
 		{
 			cinemachineVirtualCamera.Priority = m_timelineCinemachinePiority;
@@ -321,9 +321,9 @@ public class TimelineManager : MonoSingleton<TimelineManager>
 		return transform;
 	}
 
-	private void PretreatmentTimeline([NotNull] PlayableDirector _1)
+	private void PretreatmentTimeline([NotNull] PlayableDirector p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("playableDirector");
 		}
@@ -337,22 +337,22 @@ public class TimelineManager : MonoSingleton<TimelineManager>
 		{
 			return;
 		}
-		foreach (PlayableBinding output in _1.playableAsset.outputs)
+		foreach (PlayableBinding output in p1.playableAsset.outputs)
 		{
 			if (output.outputTargetType != null && output.outputTargetType == typeof(CinemachineBrain))
 			{
-				_1.SetGenericBinding(output.sourceObject, component);
+				p1.SetGenericBinding(output.sourceObject, component);
 			}
 		}
 	}
 
-	protected void TestTimeline(PlayableDirector _1)
+	protected void TestTimeline(PlayableDirector p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		TimelineAsset timelineAsset = _1.playableAsset as TimelineAsset;
+		TimelineAsset timelineAsset = p1.playableAsset as TimelineAsset;
 		if (!(timelineAsset != null))
 		{
 			return;
@@ -362,9 +362,9 @@ public class TimelineManager : MonoSingleton<TimelineManager>
 			foreach (TimelineClip clip in outputTrack.GetClips())
 			{
 				CinemachineShot cinemachineShot = clip.asset as CinemachineShot;
-				if (cinemachineShot != null && _1.playableGraph.IsValid())
+				if (cinemachineShot != null && p1.playableGraph.IsValid())
 				{
-					CinemachineVirtualCameraBase cinemachineVirtualCameraBase = cinemachineShot.VirtualCamera.Resolve(_1.playableGraph.GetResolver());
+					CinemachineVirtualCameraBase cinemachineVirtualCameraBase = cinemachineShot.VirtualCamera.Resolve(p1.playableGraph.GetResolver());
 					Debug.LogError(string.Format("[CTL] VirtualCamera:[{0}]  ExposedName:[{1}]", (cinemachineVirtualCameraBase == null) ? "vm == null" : cinemachineVirtualCameraBase.name, cinemachineShot.VirtualCamera.exposedName));
 				}
 			}

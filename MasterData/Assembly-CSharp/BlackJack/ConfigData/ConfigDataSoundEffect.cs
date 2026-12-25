@@ -115,17 +115,17 @@ public sealed class ConfigDataSoundEffect : IMessage<ConfigDataSoundEffect>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSoundEffect(ConfigDataSoundEffect _1)
+	public ConfigDataSoundEffect(ConfigDataSoundEffect p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UniqueName_ = _1.UniqueName_;
-		EventName_ = _1.EventName_;
-		StateGroups_ = _1.StateGroups_.Clone();
-		StateNames_ = _1.StateNames_.Clone();
-		SwitchGroups_ = _1.SwitchGroups_.Clone();
-		SwitchNames_ = _1.SwitchNames_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UniqueName_ = p1.UniqueName_;
+		EventName_ = p1.EventName_;
+		StateGroups_ = p1.StateGroups_.Clone();
+		StateNames_ = p1.StateNames_.Clone();
+		SwitchGroups_ = p1.SwitchGroups_.Clone();
+		SwitchNames_ = p1.SwitchNames_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -135,51 +135,51 @@ public sealed class ConfigDataSoundEffect : IMessage<ConfigDataSoundEffect>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSoundEffect);
+		return Equals(p1 as ConfigDataSoundEffect);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSoundEffect _1)
+	public bool Equals(ConfigDataSoundEffect p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UniqueName != _1.UniqueName)
+		if (UniqueName != p1.UniqueName)
 		{
 			return false;
 		}
-		if (EventName != _1.EventName)
+		if (EventName != p1.EventName)
 		{
 			return false;
 		}
-		if (!StateGroups_.Equals(_1.StateGroups_))
+		if (!StateGroups_.Equals(p1.StateGroups_))
 		{
 			return false;
 		}
-		if (!StateNames_.Equals(_1.StateNames_))
+		if (!StateNames_.Equals(p1.StateNames_))
 		{
 			return false;
 		}
-		if (!SwitchGroups_.Equals(_1.SwitchGroups_))
+		if (!SwitchGroups_.Equals(p1.SwitchGroups_))
 		{
 			return false;
 		}
-		if (!SwitchNames_.Equals(_1.SwitchNames_))
+		if (!SwitchNames_.Equals(p1.SwitchNames_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -216,30 +216,30 @@ public sealed class ConfigDataSoundEffect : IMessage<ConfigDataSoundEffect>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UniqueName.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(UniqueName);
+			p1.WriteRawTag(26);
+			p1.WriteString(UniqueName);
 		}
 		if (EventName.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(EventName);
+			p1.WriteRawTag(34);
+			p1.WriteString(EventName);
 		}
-		StateGroups_.WriteTo(_1, _repeated_StateGroups_codec);
-		StateNames_.WriteTo(_1, _repeated_StateNames_codec);
-		SwitchGroups_.WriteTo(_1, _repeated_SwitchGroups_codec);
-		SwitchNames_.WriteTo(_1, _repeated_SwitchNames_codec);
+		StateGroups_.WriteTo(p1, _repeated_StateGroups_codec);
+		StateNames_.WriteTo(p1, _repeated_StateNames_codec);
+		SwitchGroups_.WriteTo(p1, _repeated_SwitchGroups_codec);
+		SwitchNames_.WriteTo(p1, _repeated_SwitchNames_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -271,28 +271,28 @@ public sealed class ConfigDataSoundEffect : IMessage<ConfigDataSoundEffect>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSoundEffect _1)
+	public void MergeFrom(ConfigDataSoundEffect p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.UniqueName.Length != 0)
+		if (p1.UniqueName.Length != 0)
 		{
-			UniqueName = _1.UniqueName;
+			UniqueName = p1.UniqueName;
 		}
-		if (_1.EventName.Length != 0)
+		if (p1.EventName.Length != 0)
 		{
-			EventName = _1.EventName;
+			EventName = p1.EventName;
 		}
 		if (StateGroups_ == CommonFields.DefaultStrings)
 		{
 			StateGroups_ = CommonFields.TempStrings;
-			StateGroups_.Add(_1.StateGroups_);
+			StateGroups_.Add(p1.StateGroups_);
 			if (StateGroups_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -304,12 +304,12 @@ public sealed class ConfigDataSoundEffect : IMessage<ConfigDataSoundEffect>, IMe
 		}
 		else
 		{
-			StateGroups_.Add(_1.StateGroups_);
+			StateGroups_.Add(p1.StateGroups_);
 		}
 		if (StateNames_ == CommonFields.DefaultStrings)
 		{
 			StateNames_ = CommonFields.TempStrings;
-			StateNames_.Add(_1.StateNames_);
+			StateNames_.Add(p1.StateNames_);
 			if (StateNames_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -321,12 +321,12 @@ public sealed class ConfigDataSoundEffect : IMessage<ConfigDataSoundEffect>, IMe
 		}
 		else
 		{
-			StateNames_.Add(_1.StateNames_);
+			StateNames_.Add(p1.StateNames_);
 		}
 		if (SwitchGroups_ == CommonFields.DefaultStrings)
 		{
 			SwitchGroups_ = CommonFields.TempStrings;
-			SwitchGroups_.Add(_1.SwitchGroups_);
+			SwitchGroups_.Add(p1.SwitchGroups_);
 			if (SwitchGroups_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -338,12 +338,12 @@ public sealed class ConfigDataSoundEffect : IMessage<ConfigDataSoundEffect>, IMe
 		}
 		else
 		{
-			SwitchGroups_.Add(_1.SwitchGroups_);
+			SwitchGroups_.Add(p1.SwitchGroups_);
 		}
 		if (SwitchNames_ == CommonFields.DefaultStrings)
 		{
 			SwitchNames_ = CommonFields.TempStrings;
-			SwitchNames_.Add(_1.SwitchNames_);
+			SwitchNames_.Add(p1.SwitchNames_);
 			if (SwitchNames_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -355,36 +355,36 @@ public sealed class ConfigDataSoundEffect : IMessage<ConfigDataSoundEffect>, IMe
 		}
 		else
 		{
-			SwitchNames_.Add(_1.SwitchNames_);
+			SwitchNames_.Add(p1.SwitchNames_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				UniqueName = string.Intern(_1.ReadString());
+				UniqueName = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				EventName = string.Intern(_1.ReadString());
+				EventName = string.Intern(p1.ReadString());
 				break;
 			case 42u:
 				if (StateGroups_ == CommonFields.DefaultStrings)
 				{
 					StateGroups_ = CommonFields.TempStrings;
-					StateGroups_.AddEntriesFrom(_1, _repeated_StateGroups_codec);
+					StateGroups_.AddEntriesFrom(p1, _repeated_StateGroups_codec);
 					if (StateGroups_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -396,14 +396,14 @@ public sealed class ConfigDataSoundEffect : IMessage<ConfigDataSoundEffect>, IMe
 				}
 				else
 				{
-					StateGroups_.AddEntriesFrom(_1, _repeated_StateGroups_codec);
+					StateGroups_.AddEntriesFrom(p1, _repeated_StateGroups_codec);
 				}
 				break;
 			case 50u:
 				if (StateNames_ == CommonFields.DefaultStrings)
 				{
 					StateNames_ = CommonFields.TempStrings;
-					StateNames_.AddEntriesFrom(_1, _repeated_StateNames_codec);
+					StateNames_.AddEntriesFrom(p1, _repeated_StateNames_codec);
 					if (StateNames_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -415,14 +415,14 @@ public sealed class ConfigDataSoundEffect : IMessage<ConfigDataSoundEffect>, IMe
 				}
 				else
 				{
-					StateNames_.AddEntriesFrom(_1, _repeated_StateNames_codec);
+					StateNames_.AddEntriesFrom(p1, _repeated_StateNames_codec);
 				}
 				break;
 			case 58u:
 				if (SwitchGroups_ == CommonFields.DefaultStrings)
 				{
 					SwitchGroups_ = CommonFields.TempStrings;
-					SwitchGroups_.AddEntriesFrom(_1, _repeated_SwitchGroups_codec);
+					SwitchGroups_.AddEntriesFrom(p1, _repeated_SwitchGroups_codec);
 					if (SwitchGroups_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -434,14 +434,14 @@ public sealed class ConfigDataSoundEffect : IMessage<ConfigDataSoundEffect>, IMe
 				}
 				else
 				{
-					SwitchGroups_.AddEntriesFrom(_1, _repeated_SwitchGroups_codec);
+					SwitchGroups_.AddEntriesFrom(p1, _repeated_SwitchGroups_codec);
 				}
 				break;
 			case 66u:
 				if (SwitchNames_ == CommonFields.DefaultStrings)
 				{
 					SwitchNames_ = CommonFields.TempStrings;
-					SwitchNames_.AddEntriesFrom(_1, _repeated_SwitchNames_codec);
+					SwitchNames_.AddEntriesFrom(p1, _repeated_SwitchNames_codec);
 					if (SwitchNames_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -453,7 +453,7 @@ public sealed class ConfigDataSoundEffect : IMessage<ConfigDataSoundEffect>, IMe
 				}
 				else
 				{
-					SwitchNames_.AddEntriesFrom(_1, _repeated_SwitchNames_codec);
+					SwitchNames_.AddEntriesFrom(p1, _repeated_SwitchNames_codec);
 				}
 				break;
 			}

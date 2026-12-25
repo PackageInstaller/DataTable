@@ -57,14 +57,14 @@ public class GuildFetterGroupUIController : UIControllerBase
 		m_fetterButtonUIState.SetToUIStateExtra("Selected");
 	}
 
-	private void OnFetterButtonClick(UIControllerBase _1)
+	private void OnFetterButtonClick(UIControllerBase p1)
 	{
 		m_fetterButtonUIState.SetToUIStateExtra("Selected");
 		m_characterButtonUIState.SetToUIStateExtra("UnSelect");
 		m_panelUIState.SetToUIStateExtra("Fetter");
 	}
 
-	private void OnCharacterButtonClick(UIControllerBase _1)
+	private void OnCharacterButtonClick(UIControllerBase p1)
 	{
 		m_characterButtonUIState.SetToUIStateExtra("Selected");
 		m_fetterButtonUIState.SetToUIStateExtra("UnSelect");

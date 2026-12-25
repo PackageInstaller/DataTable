@@ -241,23 +241,23 @@ public sealed class ConfigDataSwordCompetitionBattleInfo : IMessage<ConfigDataSw
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSwordCompetitionBattleInfo(ConfigDataSwordCompetitionBattleInfo _1)
+	public ConfigDataSwordCompetitionBattleInfo(ConfigDataSwordCompetitionBattleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FirstEnergySuccess_ = _1.FirstEnergySuccess_;
-		EnergySuccess_ = _1.EnergySuccess_;
-		EnergyFail_ = _1.EnergyFail_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		FirstPlayerExpReward_ = _1.FirstPlayerExpReward_;
-		PlayerExpReward_ = _1.PlayerExpReward_;
-		FirstCharacterExpReward_ = _1.FirstCharacterExpReward_;
-		CharacterExpReward_ = _1.CharacterExpReward_;
-		FirstDropId_ = _1.FirstDropId_;
-		DropId_ = _1.DropId_;
-		YongIds_ = _1.YongIds_.Clone();
-		YongLevelInc_ = _1.YongLevelInc_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FirstEnergySuccess_ = p1.FirstEnergySuccess_;
+		EnergySuccess_ = p1.EnergySuccess_;
+		EnergyFail_ = p1.EnergyFail_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		FirstPlayerExpReward_ = p1.FirstPlayerExpReward_;
+		PlayerExpReward_ = p1.PlayerExpReward_;
+		FirstCharacterExpReward_ = p1.FirstCharacterExpReward_;
+		CharacterExpReward_ = p1.CharacterExpReward_;
+		FirstDropId_ = p1.FirstDropId_;
+		DropId_ = p1.DropId_;
+		YongIds_ = p1.YongIds_.Clone();
+		YongLevelInc_ = p1.YongLevelInc_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -267,75 +267,75 @@ public sealed class ConfigDataSwordCompetitionBattleInfo : IMessage<ConfigDataSw
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSwordCompetitionBattleInfo);
+		return Equals(p1 as ConfigDataSwordCompetitionBattleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSwordCompetitionBattleInfo _1)
+	public bool Equals(ConfigDataSwordCompetitionBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FirstEnergySuccess != _1.FirstEnergySuccess)
+		if (FirstEnergySuccess != p1.FirstEnergySuccess)
 		{
 			return false;
 		}
-		if (EnergySuccess != _1.EnergySuccess)
+		if (EnergySuccess != p1.EnergySuccess)
 		{
 			return false;
 		}
-		if (EnergyFail != _1.EnergyFail)
+		if (EnergyFail != p1.EnergyFail)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (FirstPlayerExpReward != _1.FirstPlayerExpReward)
+		if (FirstPlayerExpReward != p1.FirstPlayerExpReward)
 		{
 			return false;
 		}
-		if (PlayerExpReward != _1.PlayerExpReward)
+		if (PlayerExpReward != p1.PlayerExpReward)
 		{
 			return false;
 		}
-		if (FirstCharacterExpReward != _1.FirstCharacterExpReward)
+		if (FirstCharacterExpReward != p1.FirstCharacterExpReward)
 		{
 			return false;
 		}
-		if (CharacterExpReward != _1.CharacterExpReward)
+		if (CharacterExpReward != p1.CharacterExpReward)
 		{
 			return false;
 		}
-		if (FirstDropId != _1.FirstDropId)
+		if (FirstDropId != p1.FirstDropId)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		if (!YongIds_.Equals(_1.YongIds_))
+		if (!YongIds_.Equals(p1.YongIds_))
 		{
 			return false;
 		}
-		if (YongLevelInc != _1.YongLevelInc)
+		if (YongLevelInc != p1.YongLevelInc)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -405,72 +405,72 @@ public sealed class ConfigDataSwordCompetitionBattleInfo : IMessage<ConfigDataSw
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FirstEnergySuccess != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FirstEnergySuccess);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FirstEnergySuccess);
 		}
 		if (EnergySuccess != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(EnergySuccess);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(EnergySuccess);
 		}
 		if (EnergyFail != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EnergyFail);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EnergyFail);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (FirstPlayerExpReward != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(FirstPlayerExpReward);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(FirstPlayerExpReward);
 		}
 		if (PlayerExpReward != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(PlayerExpReward);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(PlayerExpReward);
 		}
 		if (FirstCharacterExpReward != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(FirstCharacterExpReward);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(FirstCharacterExpReward);
 		}
 		if (CharacterExpReward != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(CharacterExpReward);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(CharacterExpReward);
 		}
 		if (FirstDropId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(FirstDropId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(FirstDropId);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(DropId);
 		}
-		YongIds_.WriteTo(_1, _repeated_YongIds_codec);
+		YongIds_.WriteTo(p1, _repeated_YongIds_codec);
 		if (YongLevelInc != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(YongLevelInc);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(YongLevelInc);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -535,60 +535,60 @@ public sealed class ConfigDataSwordCompetitionBattleInfo : IMessage<ConfigDataSw
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSwordCompetitionBattleInfo _1)
+	public void MergeFrom(ConfigDataSwordCompetitionBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.FirstEnergySuccess != 0)
+		if (p1.FirstEnergySuccess != 0)
 		{
-			FirstEnergySuccess = _1.FirstEnergySuccess;
+			FirstEnergySuccess = p1.FirstEnergySuccess;
 		}
-		if (_1.EnergySuccess != 0)
+		if (p1.EnergySuccess != 0)
 		{
-			EnergySuccess = _1.EnergySuccess;
+			EnergySuccess = p1.EnergySuccess;
 		}
-		if (_1.EnergyFail != 0)
+		if (p1.EnergyFail != 0)
 		{
-			EnergyFail = _1.EnergyFail;
+			EnergyFail = p1.EnergyFail;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.FirstPlayerExpReward != 0)
+		if (p1.FirstPlayerExpReward != 0)
 		{
-			FirstPlayerExpReward = _1.FirstPlayerExpReward;
+			FirstPlayerExpReward = p1.FirstPlayerExpReward;
 		}
-		if (_1.PlayerExpReward != 0)
+		if (p1.PlayerExpReward != 0)
 		{
-			PlayerExpReward = _1.PlayerExpReward;
+			PlayerExpReward = p1.PlayerExpReward;
 		}
-		if (_1.FirstCharacterExpReward != 0)
+		if (p1.FirstCharacterExpReward != 0)
 		{
-			FirstCharacterExpReward = _1.FirstCharacterExpReward;
+			FirstCharacterExpReward = p1.FirstCharacterExpReward;
 		}
-		if (_1.CharacterExpReward != 0)
+		if (p1.CharacterExpReward != 0)
 		{
-			CharacterExpReward = _1.CharacterExpReward;
+			CharacterExpReward = p1.CharacterExpReward;
 		}
-		if (_1.FirstDropId != 0)
+		if (p1.FirstDropId != 0)
 		{
-			FirstDropId = _1.FirstDropId;
+			FirstDropId = p1.FirstDropId;
 		}
-		if (_1.DropId != 0)
+		if (p1.DropId != 0)
 		{
-			DropId = _1.DropId;
+			DropId = p1.DropId;
 		}
 		if (YongIds_ == CommonFields.DefaultInts)
 		{
 			YongIds_ = CommonFields.TempInts;
-			YongIds_.Add(_1.YongIds_);
+			YongIds_.Add(p1.YongIds_);
 			if (YongIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -600,65 +600,65 @@ public sealed class ConfigDataSwordCompetitionBattleInfo : IMessage<ConfigDataSw
 		}
 		else
 		{
-			YongIds_.Add(_1.YongIds_);
+			YongIds_.Add(p1.YongIds_);
 		}
-		if (_1.YongLevelInc != 0)
+		if (p1.YongLevelInc != 0)
 		{
-			YongLevelInc = _1.YongLevelInc;
+			YongLevelInc = p1.YongLevelInc;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FirstEnergySuccess = _1.ReadInt32();
+				FirstEnergySuccess = p1.ReadInt32();
 				break;
 			case 32u:
-				EnergySuccess = _1.ReadInt32();
+				EnergySuccess = p1.ReadInt32();
 				break;
 			case 40u:
-				EnergyFail = _1.ReadInt32();
+				EnergyFail = p1.ReadInt32();
 				break;
 			case 48u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 56u:
-				FirstPlayerExpReward = _1.ReadInt32();
+				FirstPlayerExpReward = p1.ReadInt32();
 				break;
 			case 64u:
-				PlayerExpReward = _1.ReadInt32();
+				PlayerExpReward = p1.ReadInt32();
 				break;
 			case 72u:
-				FirstCharacterExpReward = _1.ReadInt32();
+				FirstCharacterExpReward = p1.ReadInt32();
 				break;
 			case 80u:
-				CharacterExpReward = _1.ReadInt32();
+				CharacterExpReward = p1.ReadInt32();
 				break;
 			case 88u:
-				FirstDropId = _1.ReadInt32();
+				FirstDropId = p1.ReadInt32();
 				break;
 			case 96u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			case 104u:
 			case 106u:
 				if (YongIds_ == CommonFields.DefaultInts)
 				{
 					YongIds_ = CommonFields.TempInts;
-					YongIds_.AddEntriesFrom(_1, _repeated_YongIds_codec);
+					YongIds_.AddEntriesFrom(p1, _repeated_YongIds_codec);
 					if (YongIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -670,11 +670,11 @@ public sealed class ConfigDataSwordCompetitionBattleInfo : IMessage<ConfigDataSw
 				}
 				else
 				{
-					YongIds_.AddEntriesFrom(_1, _repeated_YongIds_codec);
+					YongIds_.AddEntriesFrom(p1, _repeated_YongIds_codec);
 				}
 				break;
 			case 112u:
-				YongLevelInc = _1.ReadInt32();
+				YongLevelInc = p1.ReadInt32();
 				break;
 			}
 		}

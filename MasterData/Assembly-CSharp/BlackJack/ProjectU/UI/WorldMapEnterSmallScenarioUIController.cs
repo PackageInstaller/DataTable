@@ -12,15 +12,15 @@ public class WorldMapEnterSmallScenarioUIController : UIControllerBase
 
 	public event Action EventonClose;
 
-	public void ShowEnterScenario(int _1, Action _1 = null)
+	public void ShowEnterScenario(int p1, Action p2 = null)
 	{
-		m_enterScenarioUIStateController.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_enterScenarioUIStateController.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
-			_1 = null;
+			p2 = null;
 			StartCoroutine(DelayHideEnterStory());
 		});
 	}
@@ -29,7 +29,7 @@ public class WorldMapEnterSmallScenarioUIController : UIControllerBase
 	{
 		yield return null;
 		yield return null;
-		m_enterScenarioUIStateController.SetActiveSafely(_1: false);
+		m_enterScenarioUIStateController.SetActiveSafely(p2: false);
 		if (EventonClose != null)
 		{
 			EventonClose();

@@ -10,23 +10,23 @@ public class SceneActorAnimEventHandler : MonoBehaviour
 
 	private List<AudioPlayUtility.AudioState> m_switchList = new List<AudioPlayUtility.AudioState>();
 
-	public void Init(SceneActorBase _1)
+	public void Init(SceneActorBase p1)
 	{
-		m_sceneActor = _1;
+		m_sceneActor = p1;
 	}
 
-	public void PlaySound(AnimationEvent _1)
+	public void PlaySound(AnimationEvent p1)
 	{
 		if (!(m_sceneActor == null) && !m_sceneActor.AnimCtrl.IsInTransition(0))
 		{
 			m_switchList.Clear();
 			m_switchList.Add(AudioPlayUtility.GetAudioState4ActorSign(m_sceneActor.BattleActorInfo.ActorSign));
-			AudioPlayUtility.Play3DSound(_1.stringParameter, m_sceneActor.soundRoot, m_switchList);
+			AudioPlayUtility.Play3DSound(p1.stringParameter, m_sceneActor.soundRoot, m_switchList);
 		}
 	}
 
-	public void PlayDeathSound(string _1)
+	public void PlayDeathSound(string p1)
 	{
-		AudioPlayUtility.PlaySoundIndependently(_1);
+		AudioPlayUtility.PlaySoundIndependently(p1);
 	}
 }

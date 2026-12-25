@@ -15,9 +15,9 @@ public class BotGameFormationNameGroupUIController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_nameRoot;
 
-	public static BotGameFormationNameGroupUIController CreatePrefab(Transform _1)
+	public static BotGameFormationNameGroupUIController CreatePrefab(Transform p1)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/XiaZhuPrefab_ABS/XiaZhuNameGroupPrefab.prefab"), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/XiaZhuPrefab_ABS/XiaZhuNameGroupPrefab.prefab"), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		return GameObjectUtility.AddControllerToGameObject<BotGameFormationNameGroupUIController>(gameObject);
@@ -34,19 +34,21 @@ public class BotGameFormationNameGroupUIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePanel(List<int> _1)
+	public void UpdatePanel(List<int> p1, ICollection<int> p2 = null)
 	{
 		for (int i = 0; i < m_nameItemList.Count; i++)
 		{
-			m_nameItemList.get_Item(i).UpdateItem((i < _1.Count) ? _1.get_Item(i) : 0);
+			int num = ((i < p1.Count) ? p1.get_Item(i) : 0);
+			m_nameItemList.get_Item(i).UpdateItem((p2 == null || !p2.Contains(num)) ? num : 0);
 		}
 	}
 
-	public void UpdatePanel(List<CharSimplestInfo> _1)
+	public void UpdatePanel(List<CharSimplestInfo> p1, ICollection<int> p2 = null)
 	{
 		for (int i = 0; i < m_nameItemList.Count; i++)
 		{
-			m_nameItemList.get_Item(i).UpdateItem((i < _1.Count) ? _1.get_Item(i) : null);
+			CharSimplestInfo charSimplestInfo = ((i < p1.Count) ? p1.get_Item(i) : null);
+			m_nameItemList.get_Item(i).UpdateItem((charSimplestInfo != null && p2 != null && p2.Contains(charSimplestInfo.CharId)) ? null : charSimplestInfo);
 		}
 	}
 }

@@ -95,14 +95,14 @@ public sealed class ProAbyssReappearLevelInfo : IMessage<ProAbyssReappearLevelIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProAbyssReappearLevelInfo(ProAbyssReappearLevelInfo _1)
+	public ProAbyssReappearLevelInfo(ProAbyssReappearLevelInfo p1)
 		: this()
 	{
-		LevelId_ = _1.LevelId_;
-		TopDamage_ = _1.TopDamage_;
-		RewardRelatedValue_ = _1.RewardRelatedValue_;
-		ClaimedTopRewardIndex_ = _1.ClaimedTopRewardIndex_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LevelId_ = p1.LevelId_;
+		TopDamage_ = p1.TopDamage_;
+		RewardRelatedValue_ = p1.RewardRelatedValue_;
+		ClaimedTopRewardIndex_ = p1.ClaimedTopRewardIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProAbyssReappearLevelInfo : IMessage<ProAbyssReappearLevelIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProAbyssReappearLevelInfo);
+		return Equals(p1 as ProAbyssReappearLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProAbyssReappearLevelInfo _1)
+	public bool Equals(ProAbyssReappearLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (TopDamage != _1.TopDamage)
+		if (TopDamage != p1.TopDamage)
 		{
 			return false;
 		}
-		if (RewardRelatedValue != _1.RewardRelatedValue)
+		if (RewardRelatedValue != p1.RewardRelatedValue)
 		{
 			return false;
 		}
-		if (ClaimedTopRewardIndex != _1.ClaimedTopRewardIndex)
+		if (ClaimedTopRewardIndex != p1.ClaimedTopRewardIndex)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProAbyssReappearLevelInfo : IMessage<ProAbyssReappearLevelIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LevelId);
 		}
 		if (TopDamage != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TopDamage);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TopDamage);
 		}
 		if (RewardRelatedValue != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RewardRelatedValue);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RewardRelatedValue);
 		}
 		if (ClaimedTopRewardIndex != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ClaimedTopRewardIndex);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ClaimedTopRewardIndex);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProAbyssReappearLevelInfo : IMessage<ProAbyssReappearLevelIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProAbyssReappearLevelInfo _1)
+	public void MergeFrom(ProAbyssReappearLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LevelId != 0)
+			if (p1.LevelId != 0)
 			{
-				LevelId = _1.LevelId;
+				LevelId = p1.LevelId;
 			}
-			if (_1.TopDamage != 0)
+			if (p1.TopDamage != 0)
 			{
-				TopDamage = _1.TopDamage;
+				TopDamage = p1.TopDamage;
 			}
-			if (_1.RewardRelatedValue != 0)
+			if (p1.RewardRelatedValue != 0)
 			{
-				RewardRelatedValue = _1.RewardRelatedValue;
+				RewardRelatedValue = p1.RewardRelatedValue;
 			}
-			if (_1.ClaimedTopRewardIndex != 0)
+			if (p1.ClaimedTopRewardIndex != 0)
 			{
-				ClaimedTopRewardIndex = _1.ClaimedTopRewardIndex;
+				ClaimedTopRewardIndex = p1.ClaimedTopRewardIndex;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 16u:
-				TopDamage = _1.ReadInt32();
+				TopDamage = p1.ReadInt32();
 				break;
 			case 24u:
-				RewardRelatedValue = _1.ReadInt32();
+				RewardRelatedValue = p1.ReadInt32();
 				break;
 			case 32u:
-				ClaimedTopRewardIndex = _1.ReadInt32();
+				ClaimedTopRewardIndex = p1.ReadInt32();
 				break;
 			}
 		}

@@ -6,15 +6,15 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillAttachBufWithDir : ActorSkillNonNormalAttackBase
 {
-	public ActorSkillAttachBufWithDir(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillAttachBufWithDir(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024eTC(BattleGrid p1, bool p2 = false, List<int> p3 = null)
 	{
-		m_owner._0024Cab();
-		ActionProcessAttackBase actionProcessAttackBase = _0024TtC();
+		m_owner._0024hAb();
+		ActionProcessAttackBase actionProcessAttackBase = _0024TuC();
 		List<int> list = m_conf.FuncParams.ToList();
 		if (list.Count < 2)
 		{
@@ -22,10 +22,10 @@ public class ActorSkillAttachBufWithDir : ActorSkillNonNormalAttackBase
 		}
 		foreach (BattleActorBase skillPipeTarget in m_skillPipeTargetList)
 		{
-			actionProcessAttackBase._0024mZA(skillPipeTarget._0024AFC());
+			actionProcessAttackBase._0024Qab(skillPipeTarget._0024wgC());
 		}
 		int num = list.get_Item(0);
-		BattleDir battleDir = m_charOwner._0024mFC(_1._0024DH());
+		BattleDir battleDir = m_charOwner._0024HGC(p1._0024DH());
 		int num2 = (int)(battleDir + 1);
 		int num3 = ((num2 < list.Count) ? list.get_Item(num2) : list.get_Item(1));
 		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(num3);
@@ -43,12 +43,12 @@ public class ActorSkillAttachBufWithDir : ActorSkillNonNormalAttackBase
 		}
 		foreach (BattleActorBase skillPipeTarget2 in m_skillPipeTargetList)
 		{
-			skillPipeTarget2._0024EGC(num3, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
+			skillPipeTarget2._0024AHC(num3, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
 			foreach (int item in list2)
 			{
-				if (skillPipeTarget2._0024MgC(item, m_charOwner) is IActorBufWithDir actorBufWithDir)
+				if (skillPipeTarget2._0024IhC(item, m_charOwner) is IActorBufWithDir actorBufWithDir)
 				{
-					actorBufWithDir._0024xkC(battleDir);
+					actorBufWithDir._0024UlC(battleDir);
 				}
 			}
 			if (num > 0 && --num == 0)
@@ -56,6 +56,6 @@ public class ActorSkillAttachBufWithDir : ActorSkillNonNormalAttackBase
 				break;
 			}
 		}
-		m_owner._0024Cab();
+		m_owner._0024hAb();
 	}
 }

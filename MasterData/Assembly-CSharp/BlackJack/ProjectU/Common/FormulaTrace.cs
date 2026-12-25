@@ -17,23 +17,23 @@ public class FormulaTrace
 
 	public int m_iTargetID;
 
-	public void _0024pYA(string _1, BattleActorChar _1, BattleActorChar _1)
+	public void _0024kzA(string p1, BattleActorChar p2, BattleActorChar p3)
 	{
-		m_strFormulaName = _1;
-		m_strCastName = $"{ConfigDataUtils._0024MGb(_1._0024EI().NameStrKey)}({_1._0024AFC()})";
-		m_iCastID = _1._0024AFC();
-		m_strTargetName = $"{ConfigDataUtils._0024MGb(_1._0024EI().NameStrKey)}({_1._0024AFC()})";
-		m_iTargetID = _1._0024AFC();
+		m_strFormulaName = p1;
+		m_strCastName = $"{ConfigDataUtils._0024Shb(p2._0024EI().NameStrKey)}({p2._0024wgC()})";
+		m_iCastID = p2._0024wgC();
+		m_strTargetName = $"{ConfigDataUtils._0024Shb(p3._0024EI().NameStrKey)}({p3._0024wgC()})";
+		m_iTargetID = p3._0024wgC();
 	}
 
-	public void _0024PYA(string _1, Fix64 _1)
+	public void _0024KzA(string p1, Fix64 p2)
 	{
-		FormulaContext.Add(_1, _1);
+		FormulaContext.Add(p1, p2);
 	}
 
-	public void _0024qYA(string _1, Fix64 _1)
+	public void _0024lzA(string p1, Fix64 p2)
 	{
-		FormulaContext.Remove(_1);
-		FormulaContext.Add(_1, _1);
+		FormulaContext.Remove(p1);
+		FormulaContext.Add(p1, p2);
 	}
 }

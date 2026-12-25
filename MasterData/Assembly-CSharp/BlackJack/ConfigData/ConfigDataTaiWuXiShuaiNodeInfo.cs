@@ -122,16 +122,16 @@ public sealed class ConfigDataTaiWuXiShuaiNodeInfo : IMessage<ConfigDataTaiWuXiS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuXiShuaiNodeInfo(ConfigDataTaiWuXiShuaiNodeInfo _1)
+	public ConfigDataTaiWuXiShuaiNodeInfo(ConfigDataTaiWuXiShuaiNodeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NodeType_ = _1.NodeType_;
-		UnlockConditionList_ = _1.UnlockConditionList_.Clone();
-		GridX_ = _1.GridX_;
-		GridY_ = _1.GridY_;
-		isOnce_ = _1.isOnce_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NodeType_ = p1.NodeType_;
+		UnlockConditionList_ = p1.UnlockConditionList_.Clone();
+		GridX_ = p1.GridX_;
+		GridY_ = p1.GridY_;
+		isOnce_ = p1.isOnce_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ConfigDataTaiWuXiShuaiNodeInfo : IMessage<ConfigDataTaiWuXiS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuXiShuaiNodeInfo);
+		return Equals(p1 as ConfigDataTaiWuXiShuaiNodeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuXiShuaiNodeInfo _1)
+	public bool Equals(ConfigDataTaiWuXiShuaiNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NodeType != _1.NodeType)
+		if (NodeType != p1.NodeType)
 		{
 			return false;
 		}
-		if (!UnlockConditionList_.Equals(_1.UnlockConditionList_))
+		if (!UnlockConditionList_.Equals(p1.UnlockConditionList_))
 		{
 			return false;
 		}
-		if (GridX != _1.GridX)
+		if (GridX != p1.GridX)
 		{
 			return false;
 		}
-		if (GridY != _1.GridY)
+		if (GridY != p1.GridY)
 		{
 			return false;
 		}
-		if (isOnce != _1.isOnce)
+		if (isOnce != p1.isOnce)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ConfigDataTaiWuXiShuaiNodeInfo : IMessage<ConfigDataTaiWuXiS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NodeType != TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)NodeType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)NodeType);
 		}
-		UnlockConditionList_.WriteTo(_1, _repeated_UnlockConditionList_codec);
+		UnlockConditionList_.WriteTo(p1, _repeated_UnlockConditionList_codec);
 		if (GridX != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GridX);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GridX);
 		}
 		if (GridY != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(GridY);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(GridY);
 		}
 		if (isOnce != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(isOnce);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(isOnce);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,24 +290,24 @@ public sealed class ConfigDataTaiWuXiShuaiNodeInfo : IMessage<ConfigDataTaiWuXiS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuXiShuaiNodeInfo _1)
+	public void MergeFrom(ConfigDataTaiWuXiShuaiNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.NodeType != TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Unknow)
+		if (p1.NodeType != TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Unknow)
 		{
-			NodeType = _1.NodeType;
+			NodeType = p1.NodeType;
 		}
 		if (UnlockConditionList_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockConditionList_ = CommonFields.TempConditionInfos;
-			UnlockConditionList_.Add(_1.UnlockConditionList_);
+			UnlockConditionList_.Add(p1.UnlockConditionList_);
 			if (UnlockConditionList_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -319,45 +319,45 @@ public sealed class ConfigDataTaiWuXiShuaiNodeInfo : IMessage<ConfigDataTaiWuXiS
 		}
 		else
 		{
-			UnlockConditionList_.Add(_1.UnlockConditionList_);
+			UnlockConditionList_.Add(p1.UnlockConditionList_);
 		}
-		if (_1.GridX != 0)
+		if (p1.GridX != 0)
 		{
-			GridX = _1.GridX;
+			GridX = p1.GridX;
 		}
-		if (_1.GridY != 0)
+		if (p1.GridY != 0)
 		{
-			GridY = _1.GridY;
+			GridY = p1.GridY;
 		}
-		if (_1.isOnce != 0)
+		if (p1.isOnce != 0)
 		{
-			isOnce = _1.isOnce;
+			isOnce = p1.isOnce;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				NodeType_ = (TaiWuXiShuaiNodeType)_1.ReadEnum();
+				NodeType_ = (TaiWuXiShuaiNodeType)p1.ReadEnum();
 				break;
 			case 34u:
 				if (UnlockConditionList_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockConditionList_ = CommonFields.TempConditionInfos;
-					UnlockConditionList_.AddEntriesFrom(_1, _repeated_UnlockConditionList_codec);
+					UnlockConditionList_.AddEntriesFrom(p1, _repeated_UnlockConditionList_codec);
 					if (UnlockConditionList_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -369,17 +369,17 @@ public sealed class ConfigDataTaiWuXiShuaiNodeInfo : IMessage<ConfigDataTaiWuXiS
 				}
 				else
 				{
-					UnlockConditionList_.AddEntriesFrom(_1, _repeated_UnlockConditionList_codec);
+					UnlockConditionList_.AddEntriesFrom(p1, _repeated_UnlockConditionList_codec);
 				}
 				break;
 			case 40u:
-				GridX = _1.ReadInt32();
+				GridX = p1.ReadInt32();
 				break;
 			case 48u:
-				GridY = _1.ReadInt32();
+				GridY = p1.ReadInt32();
 				break;
 			case 56u:
-				isOnce = _1.ReadInt32();
+				isOnce = p1.ReadInt32();
 				break;
 			}
 		}

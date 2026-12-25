@@ -36,43 +36,43 @@ public class BattleAssistItemUIController : UIControllerBase
 		SetToggleValueChangedListener("m_toggle", OnAssistItemButtonClick);
 	}
 
-	public void UpdateInfo(ConfigDataBattleAssistInfo _1, Action<int> _1, bool _1, bool _1)
+	public void UpdateInfo(ConfigDataBattleAssistInfo p1, Action<int> p2, bool p3, bool p4)
 	{
-		m_battleAssistInfo = _1;
-		OnAssistItemClick = _1;
+		m_battleAssistInfo = p1;
+		OnAssistItemClick = p2;
 		m_icon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(m_battleAssistInfo.Icon);
-		m_mainUIStateController.SetToUIStateExtra(_1 ? "Normal" : "Dark");
+		m_mainUIStateController.SetToUIStateExtra(p4 ? "Normal" : "Dark");
 		if (BattleStaticVar.battleType == BattleType.BattleType_EightDiagram)
 		{
-			m_state.SetToUIStateExtra("EightDiagram", true);
+			m_state.SetToUIStateExtra("EightDiagram", p2: true);
 		}
 		else
 		{
-			m_state.SetToUIStateExtra("Normal", true);
+			m_state.SetToUIStateExtra("Normal", p2: true);
 		}
-		ShowOrHide(_1);
+		ShowOrHide(p3);
 	}
 
-	public void ShowOrHide(bool _1, bool _1 = false)
+	public void ShowOrHide(bool p1, bool p2 = false)
 	{
-		if (!_1 || m_battleAssistInfo != null)
+		if (!p1 || m_battleAssistInfo != null)
 		{
-			m_selectImage.SetActiveSafely(_1: false);
-			m_mainUIStateController.SetActiveSafely(_1);
+			m_selectImage.SetActiveSafely(p2: false);
+			m_mainUIStateController.SetActiveSafely(p1);
 		}
 	}
 
 	public void Hide()
 	{
-		m_selectImage.SetActiveSafely(_1: false);
-		m_mainUIStateController.SetActiveSafely(_1: false);
+		m_selectImage.SetActiveSafely(p2: false);
+		m_mainUIStateController.SetActiveSafely(p2: false);
 		m_battleAssistInfo = null;
 	}
 
-	private void OnAssistItemButtonClick(UIControllerBase _1, bool _1)
+	private void OnAssistItemButtonClick(UIControllerBase p1, bool p2)
 	{
-		m_selectImage.SetActiveSafely(_1);
-		if (_1 && OnAssistItemClick != null)
+		m_selectImage.SetActiveSafely(p2);
+		if (p2 && OnAssistItemClick != null)
 		{
 			OnAssistItemClick(m_battleAssistInfo.ID);
 		}

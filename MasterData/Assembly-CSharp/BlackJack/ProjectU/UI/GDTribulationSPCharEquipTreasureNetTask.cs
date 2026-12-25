@@ -13,12 +13,12 @@ public class GDTribulationSPCharEquipTreasureNetTask : NetWorkTaskBase
 
 	private bool m_isEquip;
 
-	public GDTribulationSPCharEquipTreasureNetTask(int _1, int _1, int _1, bool _1)
+	public GDTribulationSPCharEquipTreasureNetTask(int p1, int p2, int p3, bool p4)
 	{
-		m_entryId = _1;
-		m_charId = _1;
-		m_treasureId = _1;
-		m_isEquip = _1;
+		m_entryId = p1;
+		m_charId = p2;
+		m_treasureId = p3;
+		m_isEquip = p4;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,9 +36,9 @@ public class GDTribulationSPCharEquipTreasureNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnGDTribulationSPCharEquipTreasureAck(int _1)
+	protected void OnGDTribulationSPCharEquipTreasureAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

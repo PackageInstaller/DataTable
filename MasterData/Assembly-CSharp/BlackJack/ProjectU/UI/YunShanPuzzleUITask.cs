@@ -5,7 +5,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class YunShanPuzzleUITask(string _1) : UITask(typeof(YunShanPuzzleUITask).Name)
+public class YunShanPuzzleUITask(string p1) : UITask(typeof(YunShanPuzzleUITask).Name)
 {
 	private static string ParamKeyPuzzleId = "PuzzleId";
 
@@ -42,12 +42,12 @@ public class YunShanPuzzleUITask(string _1) : UITask(typeof(YunShanPuzzleUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(int _1, Action<bool> _1)
+	public static void StartUITask(int p1, Action<bool> p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(YunShanPuzzleUITask).Name);
-		uIIntentCustom.SetParam(ParamKeyPuzzleId, _1);
-		uIIntentCustom.SetParam(ParamKeyOnEndAction, _1);
-		UIManager.Instance.StartUITask(uIIntentCustom, true);
+		uIIntentCustom.SetParam(ParamKeyPuzzleId, p1);
+		uIIntentCustom.SetParam(ParamKeyOnEndAction, p2);
+		UIManager.Instance.StartUITask(uIIntentCustom, p2: true);
 	}
 
 	protected override void InitAllUIControllers()
@@ -62,7 +62,7 @@ public class YunShanPuzzleUITask(string _1) : UITask(typeof(YunShanPuzzleUITask)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
 				if (m_puzzleInfo.PreDialogId > 0)
 				{
@@ -73,21 +73,21 @@ public class YunShanPuzzleUITask(string _1) : UITask(typeof(YunShanPuzzleUITask)
 		m_mainCtrl.UpdateView(m_puzzleInfo);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnStart(_1, _1);
+		InitFromIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnResume(_1, _1);
+		InitFromIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			int structParam = uIIntentCustom.GetStructParam<int>(ParamKeyPuzzleId);
 			m_puzzleInfo = ConfigDataLoader.Instance.GetConfigDataYunShanPuzzleInfo(structParam);
@@ -95,9 +95,9 @@ public class YunShanPuzzleUITask(string _1) : UITask(typeof(YunShanPuzzleUITask)
 		}
 	}
 
-	private void OnClickClose(UIControllerBase _1)
+	private void OnClickClose(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (m_onEndAction != null)
@@ -107,16 +107,16 @@ public class YunShanPuzzleUITask(string _1) : UITask(typeof(YunShanPuzzleUITask)
 		});
 	}
 
-	private void OnChooseOption(bool _1)
+	private void OnChooseOption(bool p1)
 	{
-		if ((_1 && m_puzzleInfo.SuccessDialogId > 0) || (!_1 && m_puzzleInfo.FailDialogId > 0))
+		if ((p1 && m_puzzleInfo.SuccessDialogId > 0) || (!p1 && m_puzzleInfo.FailDialogId > 0))
 		{
-			DialogUITask.StartDialogUITask(_1 ? m_puzzleInfo.SuccessDialogId : m_puzzleInfo.FailDialogId, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(p1 ? m_puzzleInfo.SuccessDialogId : m_puzzleInfo.FailDialogId, DialogCallType.Normal, (int num) =>
 			{
 				OnClickClose(null);
 				if (m_onEndAction != null)
 				{
-					m_onEndAction(_1);
+					m_onEndAction(p1);
 				}
 			});
 		}
@@ -125,7 +125,7 @@ public class YunShanPuzzleUITask(string _1) : UITask(typeof(YunShanPuzzleUITask)
 			OnClickClose(null);
 			if (m_onEndAction != null)
 			{
-				m_onEndAction(_1);
+				m_onEndAction(p1);
 			}
 		}
 	}

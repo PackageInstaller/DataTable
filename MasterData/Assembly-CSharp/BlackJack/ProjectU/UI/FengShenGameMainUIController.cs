@@ -144,26 +144,26 @@ public class FengShenGameMainUIController : UIControllerBase
 		}
 		m_skipBtn.onClick.AddListener(OnSkipBtnClick);
 		m_buffItemPool.Setup(m_buffItem, m_buffItemParentTran);
-		m_buffTipCtrl.SetToUIStateExtra("Close", true);
+		m_buffTipCtrl.SetToUIStateExtra("Close", p2: true);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(bool _1)
+	public void UpdatePanel(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			SetUIState(_1: true);
+			SetUIState(p1: true);
 		}
 		FengShenRoundInfo roundInfo = FengShenGameUtil.GetRoundInfo();
 		if (roundInfo != null)
 		{
-			m_dayTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TheDayth), UIUtility.GetSingleChineseNumber(FengShenGameUtil.GetServerTotalDay()));
+			m_dayTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_TheDayth), UIUtility.GetSingleChineseNumber(FengShenGameUtil.GetServerTotalDay()));
 			m_dayCtrl.SetToUIStateExtra(FengShenGameUtil.IsBattleDay() ? "Battle" : "Normal");
-			m_addGoldTxt.text = (FengShenGameUtil.IsBattleDay() ? "0" : ("+" + GameStaticVar.gamePlayer._0024PtD()));
+			m_addGoldTxt.text = (FengShenGameUtil.IsBattleDay() ? "0" : ("+" + GameStaticVar.gamePlayer._0024RuD()));
 			m_goldTxt.text = roundInfo.Gold.ToString();
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(FengShenGameUtil.GetEntryInfo().CurrencyId);
 			m_goldIcon.sprite = ((configDataItemInfo != null) ? AssetUtility.GetSprite(configDataItemInfo.ItemIcon) : null);
@@ -171,10 +171,10 @@ public class FengShenGameMainUIController : UIControllerBase
 			m_levelTxt.text = roundInfo.TeamLevel.ToString();
 			bool flag = FengShenGameUtil.IsBattleDay();
 			m_battleTxt.transform.parent.SetActiveSafely(!flag);
-			m_battleCtrl.SetToUIStateExtra(flag ? "Normal" : "Gray", true);
+			m_battleCtrl.SetToUIStateExtra(flag ? "Normal" : "Gray", p2: true);
 			if (!flag)
 			{
-				m_battleTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTip5), FengShenGameUtil.GetBattleDayTimer());
+				m_battleTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_FengShenTip5), FengShenGameUtil.GetBattleDayTimer());
 			}
 			UpdateMissionRedMark();
 			UpdateButton();
@@ -198,12 +198,12 @@ public class FengShenGameMainUIController : UIControllerBase
 	{
 		m_skipFunLst.Clear();
 		m_selectEffecGroupId = 0;
-		m_buffTipCtrl.SetToUIStateExtra("Close", true);
+		m_buffTipCtrl.SetToUIStateExtra("Close", p2: true);
 	}
 
-	public void SetUIState(bool _1)
+	public void SetUIState(bool p1)
 	{
-		m_uiStateController.SetToUIStateExtra(_1 ? "Show" : "Hide");
+		m_uiStateController.SetToUIStateExtra(p1 ? "Show" : "Hide");
 	}
 
 	private void UpdateButton()
@@ -218,7 +218,7 @@ public class FengShenGameMainUIController : UIControllerBase
 		if (flag)
 		{
 			UpdateFuncQueue(ENFengShenGameGoToFunc.XiuXing, flag2);
-			UpdateFuncQueue(ENFengShenGameGoToFunc.Battle, _1: true);
+			UpdateFuncQueue(ENFengShenGameGoToFunc.Battle, p2: true);
 			m_gotoRedMark.SetActiveSafely(flag2 && m_gotoFunQueue.Count > 1);
 		}
 		else
@@ -232,7 +232,7 @@ public class FengShenGameMainUIController : UIControllerBase
 			UpdateFuncQueue(ENFengShenGameGoToFunc.JunXie, flag4);
 			UpdateFuncQueue(ENFengShenGameGoToFunc.LianBing, flag3);
 			UpdateFuncQueue(ENFengShenGameGoToFunc.XiuXing, flag2);
-			UpdateFuncQueue(ENFengShenGameGoToFunc.EndDay, _1: true);
+			UpdateFuncQueue(ENFengShenGameGoToFunc.EndDay, p2: true);
 			m_gotoRedMark.SetActiveSafely((flag3 | flag4 | flag2 | flag5) && m_gotoFunQueue.Count > 1);
 			UpdateEventButton();
 		}
@@ -248,13 +248,13 @@ public class FengShenGameMainUIController : UIControllerBase
 		}
 		for (int i = 0; i < m_eventParentTrans.childCount; i++)
 		{
-			m_eventParentTrans.GetChild(i).SetActiveSafely(_1: false);
+			m_eventParentTrans.GetChild(i).SetActiveSafely(p2: false);
 		}
 		for (int j = 0; j < roundInfo.MapEvents.Count; j++)
 		{
 			if (!roundInfo.MapEvents.get_Item(j).IsFinished && m_eventParentTrans.childCount > roundInfo.MapEvents.get_Item(j).Location)
 			{
-				m_eventParentTrans.GetChild(roundInfo.MapEvents.get_Item(j).Location).SetActiveSafely(_1: true);
+				m_eventParentTrans.GetChild(roundInfo.MapEvents.get_Item(j).Location).SetActiveSafely(p2: true);
 			}
 		}
 	}
@@ -264,35 +264,35 @@ public class FengShenGameMainUIController : UIControllerBase
 		switch (m_gotoFunQueue.Peek())
 		{
 		case ENFengShenGameGoToFunc.XiuXing:
-			m_goCtrl.SetToUIStateExtra("XiuXing", true);
+			m_goCtrl.SetToUIStateExtra("XiuXing", p2: true);
 			break;
 		case ENFengShenGameGoToFunc.JunXie:
-			m_goCtrl.SetToUIStateExtra("JunXie", true);
+			m_goCtrl.SetToUIStateExtra("JunXie", p2: true);
 			break;
 		case ENFengShenGameGoToFunc.LianBing:
-			m_goCtrl.SetToUIStateExtra("LianBin", true);
+			m_goCtrl.SetToUIStateExtra("LianBin", p2: true);
 			break;
 		case ENFengShenGameGoToFunc.MapEvent:
-			m_goCtrl.SetToUIStateExtra("ShiJian", true);
+			m_goCtrl.SetToUIStateExtra("ShiJian", p2: true);
 			break;
 		case ENFengShenGameGoToFunc.Battle:
-			m_goCtrl.SetToUIStateExtra("ZhanDou", true);
+			m_goCtrl.SetToUIStateExtra("ZhanDou", p2: true);
 			break;
 		case ENFengShenGameGoToFunc.EndDay:
-			m_goCtrl.SetToUIStateExtra("End", true);
+			m_goCtrl.SetToUIStateExtra("End", p2: true);
 			break;
 		}
 		m_skipBtn.gameObject.SetActiveSafely(CanSkipQueueTopFunc(m_gotoFunQueue.Peek()));
 	}
 
-	private bool CanSkipQueueTopFunc(ENFengShenGameGoToFunc _1)
+	private bool CanSkipQueueTopFunc(ENFengShenGameGoToFunc p1)
 	{
 		bool result = true;
-		if (_1 == ENFengShenGameGoToFunc.EndDay || _1 == ENFengShenGameGoToFunc.Battle)
+		if (p1 == ENFengShenGameGoToFunc.EndDay || p1 == ENFengShenGameGoToFunc.Battle)
 		{
 			result = false;
 		}
-		if (_1 == ENFengShenGameGoToFunc.MapEvent && FengShenGameUtil.HaveMustHandleMapEvent())
+		if (p1 == ENFengShenGameGoToFunc.MapEvent && FengShenGameUtil.HaveMustHandleMapEvent())
 		{
 			result = false;
 		}
@@ -307,8 +307,8 @@ public class FengShenGameMainUIController : UIControllerBase
 		{
 			for (int i = 0; i < num; i++)
 			{
-				FengShenGameMainBuffItemUIController fengShenGameMainBuffItemUIController = m_buffItemPool.Refresh(i, out var );
-				if ()
+				FengShenGameMainBuffItemUIController fengShenGameMainBuffItemUIController = m_buffItemPool.Refresh(i, out var p);
+				if (p)
 				{
 					fengShenGameMainBuffItemUIController.OnBuffBtnClick += OnBuffClick;
 				}
@@ -326,8 +326,8 @@ public class FengShenGameMainUIController : UIControllerBase
 				if (!list.Contains(effectGroupId))
 				{
 					list.Add(effectGroupId);
-					FengShenGameMainBuffItemUIController fengShenGameMainBuffItemUIController2 = m_buffItemPool.Refresh(j + num, out var _2);
-					if (_2)
+					FengShenGameMainBuffItemUIController fengShenGameMainBuffItemUIController2 = m_buffItemPool.Refresh(j + num, out var p2);
+					if (p2)
 					{
 						fengShenGameMainBuffItemUIController2.OnBuffBtnClick += OnBuffClick;
 					}
@@ -341,15 +341,15 @@ public class FengShenGameMainUIController : UIControllerBase
 		m_buffItemPool.DeactiveFrom(num + num3);
 	}
 
-	private void OnBuffClick(int _1, int _1)
+	private void OnBuffClick(int p1, int p2)
 	{
-		if (_1 == m_selectEffecGroupId)
+		if (p1 == m_selectEffecGroupId)
 		{
 			m_selectEffecGroupId = 0;
 		}
 		else
 		{
-			m_selectEffecGroupId = _1;
+			m_selectEffecGroupId = p1;
 		}
 		List<FengShenGameMainBuffItemUIController> list = m_buffItemPool.GetList();
 		for (int i = 0; i < list.Count; i++)
@@ -360,18 +360,18 @@ public class FengShenGameMainUIController : UIControllerBase
 		ConfigDataFengShenEffectGroupInfo configDataFengShenEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(m_selectEffecGroupId);
 		if (configDataFengShenEffectGroupInfo != null)
 		{
-			m_buffTimeTxt.SetActiveSafely(_1 > 0);
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-			text = _1 + text;
+			m_buffTimeTxt.SetActiveSafely(p2 > 0);
+			string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+			text = p2 + text;
 			string text2 = string.Format(StringTableId.StringTableId_OperationalActivityRemainTime.GetString(), text);
 			m_buffTimeTxt.text = text2;
-			m_buffTxt.text = ConfigDataUtils._0024MGb(configDataFengShenEffectGroupInfo.EffectNameStrKey) + ":" + ConfigDataUtils._0024MGb(configDataFengShenEffectGroupInfo.EffectDescStrKey);
+			m_buffTxt.text = ConfigDataUtils._0024Shb(configDataFengShenEffectGroupInfo.EffectNameStrKey) + ":" + ConfigDataUtils._0024Shb(configDataFengShenEffectGroupInfo.EffectDescStrKey);
 		}
 	}
 
 	private void OnCurrencyIconBtnClick()
 	{
-		ConfigDataFengShenEntryInfo entryInfo = FengShenGameUtil.GetEntryInfo(_1: true);
+		ConfigDataFengShenEntryInfo entryInfo = FengShenGameUtil.GetEntryInfo(p1: true);
 		if (entryInfo != null)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(entryInfo.CurrencyId);
@@ -379,11 +379,11 @@ public class FengShenGameMainUIController : UIControllerBase
 		}
 	}
 
-	private void OnEventBtnClick(ButtonEx _1)
+	private void OnEventBtnClick(ButtonEx p1)
 	{
 		if (EventOnMapEventBtnClick != null)
 		{
-			EventOnMapEventBtnClick(_1.transform.name);
+			EventOnMapEventBtnClick(p1.transform.name);
 		}
 	}
 
@@ -397,20 +397,20 @@ public class FengShenGameMainUIController : UIControllerBase
 		UpdateButton();
 	}
 
-	private void UpdateFuncQueue(ENFengShenGameGoToFunc _1, bool _1)
+	private void UpdateFuncQueue(ENFengShenGameGoToFunc p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			EnqueueFunc(_1);
+			EnqueueFunc(p1);
 		}
 	}
 
-	private void EnqueueFunc(ENFengShenGameGoToFunc _1)
+	private void EnqueueFunc(ENFengShenGameGoToFunc p1)
 	{
-		bool flag = CanSkipQueueTopFunc(_1);
-		if (!(m_skipFunLst.Contains(_1) & flag) && !m_gotoFunQueue.Contains(_1))
+		bool flag = CanSkipQueueTopFunc(p1);
+		if (!(m_skipFunLst.Contains(p1) & flag) && !m_gotoFunQueue.Contains(p1))
 		{
-			m_gotoFunQueue.Enqueue(_1);
+			m_gotoFunQueue.Enqueue(p1);
 		}
 	}
 }

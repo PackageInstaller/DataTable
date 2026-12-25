@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SBSectPreparePVPMatchUITask(string _1) : UITask(typeof(SBSectPreparePVPMatchUITask).Name)
+public sealed class SBSectPreparePVPMatchUITask(string p1) : UITask(typeof(SBSectPreparePVPMatchUITask).Name)
 {
 	private int m_selfCurRank;
 
@@ -37,25 +37,25 @@ public sealed class SBSectPreparePVPMatchUITask(string _1) : UITask(typeof(SBSec
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SBSectPreparePVPMatchUITask StartUITask(int _1, UIIntent _1)
+	public static SBSectPreparePVPMatchUITask StartUITask(int p1, UIIntent p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectPreparePVPMatchUITask).Name);
-		uIIntentReturnable.SetParam("SelfCurRank", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(SBSectPreparePVPMatchUITask).Name);
+		uIIntentReturnable.SetParam("SelfCurRank", p1);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as SBSectPreparePVPMatchUITask;
 	}
 
-	private void ExtractParam(UIIntent _1)
+	private void ExtractParam(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_selfCurRank = uIIntentCustom.GetStructParam<int>("SelfCurRank");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnStart(_1, _1);
+		ExtractParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -68,10 +68,10 @@ public sealed class SBSectPreparePVPMatchUITask(string _1) : UITask(typeof(SBSec
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnResume(_1, _1);
+		ExtractParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -130,18 +130,18 @@ public sealed class SBSectPreparePVPMatchUITask(string _1) : UITask(typeof(SBSec
 
 	private void OnMatchBtnClick()
 	{
-		if (!GameStaticVar.gamePlayer._0024rDe(out var , out var _))
+		if (!GameStaticVar.gamePlayer._0024ZEe(out var p, out var _))
 		{
-			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p, TipWindowUITask.TipType.Normal);
 			StartUpdatePipeLine(CurrentIntent);
 			return;
 		}
 		UIIntentReturnable returnableIntent = CurrentIntent as UIIntentReturnable;
-		SBSectAttackDefenseUtility.StartSBSectPVPMatch((returnableIntent != null) ? returnableIntent.PrevTaskIntent : CurrentIntent, (bool flag, int num) =>
+		SBSectAttackDefenseUtility.StartSBSectPVPMatch((returnableIntent != null) ? returnableIntent.PrevTaskIntent : CurrentIntent, (bool flag, int p3) =>
 		{
 			if (!flag)
 			{
-				TipWindowUITask.ShowTipWindow(num, TipWindowUITask.TipType.Normal);
+				TipWindowUITask.ShowTipWindow(p3, TipWindowUITask.TipType.Normal);
 			}
 			else
 			{

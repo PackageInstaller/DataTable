@@ -47,13 +47,13 @@ public class HuanShouCrystalCiTiaoLibraryUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HuanShouCrystalCiTiaoLibraryUITask StartTask(HuanShouCiTiaoLibraryUIType _1 = HuanShouCiTiaoLibraryUIType.OnlyView, long _1 = 0L, Action _1 = null, Action _1 = null)
+	public static HuanShouCrystalCiTiaoLibraryUITask StartTask(HuanShouCiTiaoLibraryUIType p1 = HuanShouCiTiaoLibraryUIType.OnlyView, long p2 = 0L, Action p3 = null, Action p4 = null)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, typeof(HuanShouCrystalCiTiaoLibraryUITask).Name);
-		uIIntentReturnable.SetParam("UIType", _1);
-		uIIntentReturnable.SetParam("CrystalId", _1);
-		uIIntentReturnable.SetParam("EvolveAction", _1);
-		HuanShouCrystalCiTiaoLibraryUITask huanShouCrystalCiTiaoLibraryUITask = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as HuanShouCrystalCiTiaoLibraryUITask;
+		uIIntentReturnable.SetParam("UIType", p1);
+		uIIntentReturnable.SetParam("CrystalId", p2);
+		uIIntentReturnable.SetParam("EvolveAction", p3);
+		HuanShouCrystalCiTiaoLibraryUITask huanShouCrystalCiTiaoLibraryUITask = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) as HuanShouCrystalCiTiaoLibraryUITask;
 		if (huanShouCrystalCiTiaoLibraryUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(HuanShouCrystalCiTiaoLibraryUITask).Name);
@@ -61,34 +61,34 @@ public class HuanShouCrystalCiTiaoLibraryUITask : UITask
 		return huanShouCrystalCiTiaoLibraryUITask;
 	}
 
-	public HuanShouCrystalCiTiaoLibraryUITask(string _1)
-		: base(_1)
+	public HuanShouCrystalCiTiaoLibraryUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_uiType = uIIntentCustom.GetStructParam<HuanShouCiTiaoLibraryUIType>("UIType");
 			m_crystalInsId = uIIntentCustom.GetStructParam<long>("CrystalId");
@@ -172,7 +172,7 @@ public class HuanShouCrystalCiTiaoLibraryUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 			m_mainCtrl.RefreshView(m_uiType, SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Basic, m_crystalInsId);
 		}
 		else
@@ -181,19 +181,19 @@ public class HuanShouCrystalCiTiaoLibraryUITask : UITask
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		PlayAndClose();
 	}
 
-	private void PlayAndClose(Action _1 = null)
+	private void PlayAndClose(Action p1 = null)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -222,9 +222,9 @@ public class HuanShouCrystalCiTiaoLibraryUITask : UITask
 		{
 			list.Add(m_mainCtrl.removeList.get_Item(i).ID);
 		}
-		new SBSectHuanShouCrystalEvolveReqNetTask(m_crystalInsId, list).Send((SBSectHuanShouCrystalEvolveReqNetTask sBSectHuanShouCrystalEvolveReqNetTask) =>
+		new SBSectHuanShouCrystalEvolveReqNetTask(m_crystalInsId, list).Send((SBSectHuanShouCrystalEvolveReqNetTask p1) =>
 		{
-			if (sBSectHuanShouCrystalEvolveReqNetTask.Result == 0)
+			if (p1.Result == 0)
 			{
 				PlayAndClose();
 				if (m_evolveSuccessCallback != null)

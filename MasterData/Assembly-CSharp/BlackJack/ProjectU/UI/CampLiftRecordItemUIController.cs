@@ -37,19 +37,19 @@ public class CampLiftRecordItemUIController : UIControllerBase
 
 	public event Action<CampLiftRecordItemUIController> EventOnItemCb;
 
-	public void ShowItem(ConfigDataPictureAlbumOpenInfo _1)
+	public void ShowItem(ConfigDataPictureAlbumOpenInfo p1)
 	{
-		PictureAlbumOpenInfo = _1;
-		PictureAlbumState pictureAlbumState = m_playerContext.GamePlayer._0024QAD(_1.ID);
+		PictureAlbumOpenInfo = p1;
+		PictureAlbumState pictureAlbumState = m_playerContext.GamePlayer._0024SBD(p1.ID);
 		bool flag = pictureAlbumState != PictureAlbumState.Lock;
 		m_panelState.SetToUIStateExtra(flag ? "Normal" : "Lock");
 		if (flag)
 		{
-			m_text.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-			m_iconImage.sprite = AssetUtility.GetSprite(_1.Image);
-			string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_DIARY_RECORD_ID), _1.ID);
-			m_redPointComponent._0024Gpb(0, _1.ID.ToString());
-			m_redPointComponent._0024Fpb();
+			m_text.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+			m_iconImage.sprite = AssetUtility.GetSprite(p1.Image);
+			string.Format(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_DIARY_RECORD_ID), p1.ID);
+			m_redPointComponent._0024oPb(0, p1.ID.ToString());
+			m_redPointComponent._0024nPb();
 			m_share.SetActiveSafely(pictureAlbumState == PictureAlbumState.Share);
 		}
 	}
@@ -62,9 +62,9 @@ public class CampLiftRecordItemUIController : UIControllerBase
 
 	private void OnItemCb()
 	{
-		if (m_playerContext.GamePlayer._0024QAD(PictureAlbumOpenInfo.ID) == PictureAlbumState.Lock)
+		if (m_playerContext.GamePlayer._0024SBD(PictureAlbumOpenInfo.ID) == PictureAlbumState.Lock)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024MGb(PictureAlbumOpenInfo.DesStrKey));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Shb(PictureAlbumOpenInfo.DesStrKey));
 		}
 		else if (EventOnItemCb != null)
 		{

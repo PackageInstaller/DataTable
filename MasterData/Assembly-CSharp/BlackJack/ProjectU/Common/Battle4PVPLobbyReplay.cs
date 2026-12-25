@@ -11,50 +11,50 @@ public class Battle4PVPLobbyReplay : Battle4MultiPlayer
 
 	protected PVPLobbyBattleModeType m_battleMode;
 
-	public Battle4PVPLobbyReplay(BattleType _1, PVPLobbyBattleReport _1, IPropertiesCalculaterPool _1 = null)
-		: base(_1, _1)
+	public Battle4PVPLobbyReplay(BattleType p1, PVPLobbyBattleReport p2, IPropertiesCalculaterPool p3 = null)
+		: base(p1, p3)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			m_battleRecord = _1.BattleRecord;
-			m_reportInfo = _1.ReportInfo;
+			m_battleRecord = p2.BattleRecord;
+			m_reportInfo = p2.ReportInfo;
 		}
 	}
 
-	protected override bool _0024bCd(BattleInitInfo _1)
+	protected override bool _0024dDd(BattleInitInfo p1)
 	{
-		m_battleMode = (PVPLobbyBattleModeType)_1._0024hYA(GameInitParamType.PVPLobby_BattleMode);
-		return base._0024bCd(_1);
+		m_battleMode = (PVPLobbyBattleModeType)p1._0024BzA(GameInitParamType.PVPLobby_BattleMode);
+		return base._0024dDd(p1);
 	}
 
-	protected override BattleCompReferee _0024lCd()
+	protected override BattleCompReferee _0024nDd()
 	{
 		return new BattleCompPVPLobbyReferee(this);
 	}
 
-	protected override BattleCompFightBase _0024ycd()
+	protected override BattleCompFightBase _0024aDd()
 	{
 		return new BattleCompFight4PVPLobby(this, m_playerTeamInputTimeout);
 	}
 
-	protected override BattleCompController _0024kCd()
+	protected override BattleCompController _0024mDd()
 	{
 		return new BattleCompControllerPVPLobby(this);
 	}
 
-	protected override BattleCompFormationSetupBase _0024Xcd()
+	protected override BattleCompFormationSetupBase _0024Zdd()
 	{
 		return new BattleCompFormationSetupPVPLobby(this, m_playerTeamInitFormations, m_formationConfirmTimeout);
 	}
 
-	protected override bool _0024cCd()
+	protected override bool _0024eDd()
 	{
-		bool result = base._0024cCd();
-		m_playerTeamInputTimeout = (uint)(_0024nDC(GameInitParamType.PVPLobby_RoundTime) * 1000);
+		bool result = base._0024eDd();
+		m_playerTeamInputTimeout = (uint)(_0024iEC(GameInitParamType.PVPLobby_RoundTime) * 1000);
 		if (m_battleRecord != null)
 		{
 			BattleRecordExtraInfo extraInfo = m_battleRecord.m_extraInfo;
-			if (extraInfo != null && extraInfo._0024Ehd() == 1 && extraInfo is BattleRecordBanPickExtraInfo battleRecordBanPickExtraInfo)
+			if (extraInfo != null && extraInfo._0024Gid() == 1 && extraInfo is BattleRecordBanPickExtraInfo battleRecordBanPickExtraInfo)
 			{
 				foreach (BanPickCmd banPickCmd in battleRecordBanPickExtraInfo.m_banPickCmdList)
 				{
@@ -63,9 +63,9 @@ public class Battle4PVPLobbyReplay : Battle4MultiPlayer
 						if (banPickCmd.m_paramList.Count != 0)
 						{
 							bool flag = banPickCmd.m_paramList.get_Item(0) > 0;
-							IBattleCompRule battleCompRule = _0024uCd();
-							BattleCamp battleCamp = ((!flag) ? BattleCamp.Defend : BattleCamp.Attack);
-							battleCompRule._0024uad(battleCamp);
+							IBattleCompRule battleCompRule = _0024wDd();
+							BattleCamp p = ((!flag) ? BattleCamp.Defend : BattleCamp.Attack);
+							battleCompRule._0024vbd(p);
 						}
 						break;
 					}
@@ -75,45 +75,45 @@ public class Battle4PVPLobbyReplay : Battle4MultiPlayer
 		return result;
 	}
 
-	protected override IBattleCompBanPick _0024OCd(BattleInitInfo _1)
+	protected override IBattleCompBanPick _0024QDd(BattleInitInfo p1)
 	{
-		if (_0024eFd(_1))
+		if (_0024gGd(p1))
 		{
 			return new BattleCompPVPLobbyBanPick4Replay(this, m_battleRecord);
 		}
 		return null;
 	}
 
-	public override int _0024Sed()
+	public override int _0024Ufd()
 	{
 		return (int)m_battleMode;
 	}
 
-	public override long _0024ted()
+	public override long _0024vfd()
 	{
 		if (m_compBanPick != null)
 		{
-			return m_compBanPick._0024JxC();
+			return m_compBanPick._0024kyC();
 		}
-		return base._0024ted();
+		return base._0024vfd();
 	}
 
-	public PVPLobbyBattleReportInfo _0024zYA()
+	public PVPLobbyBattleReportInfo _0024DZA()
 	{
 		return m_reportInfo;
 	}
 
-	public bool _0024ZYA(ControllerId _1)
+	public bool _0024eZA(ControllerId p1)
 	{
 		if (m_battleRecord == null)
 		{
 			return false;
 		}
-		BattleTeamType battleTeamType = ControllerIdHelper._0024ceb(_1);
-		return m_battleRecord._0024AEb(battleTeamType);
+		BattleTeamType p2 = ControllerIdHelper._0024HEb(p1);
+		return m_battleRecord._0024Gfb(p2);
 	}
 
-	protected virtual bool _0024eFd(BattleInitInfo _1)
+	protected virtual bool _0024gGd(BattleInitInfo p1)
 	{
 		if (BattleLocalManager.Instance.needSkipPerform)
 		{
@@ -123,7 +123,7 @@ public class Battle4PVPLobbyReplay : Battle4MultiPlayer
 		{
 			return false;
 		}
-		if (m_battleRecord.m_extraInfo == null || m_battleRecord.m_extraInfo._0024Ehd() != 1)
+		if (m_battleRecord.m_extraInfo == null || m_battleRecord.m_extraInfo._0024Gid() != 1)
 		{
 			return false;
 		}

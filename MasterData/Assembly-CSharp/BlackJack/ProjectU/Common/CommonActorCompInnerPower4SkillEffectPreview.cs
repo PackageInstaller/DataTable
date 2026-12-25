@@ -4,17 +4,17 @@ namespace BlackJack.ProjectU.Common;
 
 public class CommonActorCompInnerPower4SkillEffectPreview : CommonActorCompInnerPower
 {
-	private readonly int _0024Ck;
+	private readonly int _0024dk;
 
-	public CommonActorCompInnerPower4SkillEffectPreview(ICommonActorCompOwner _1, ICommonActorInnerPowerDataContainer _1, int _1)
-		: base(_1, _1)
+	public CommonActorCompInnerPower4SkillEffectPreview(ICommonActorCompOwner p1, ICommonActorInnerPowerDataContainer p2, int p3)
+		: base(p1, p2)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-		_0024Ck = configDataCharacterInfo.RelationalBasicCharacterId;
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p3);
+		_0024dk = configDataCharacterInfo.RelationalBasicCharacterId;
 	}
 
-	protected override int _0024voC()
+	protected override int _0024TpC()
 	{
-		return _0024Ck;
+		return _0024dk;
 	}
 }

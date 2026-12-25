@@ -146,17 +146,17 @@ public sealed class ConfigDataBattleTreasureBoxInfo : IMessage<ConfigDataBattleT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleTreasureBoxInfo(ConfigDataBattleTreasureBoxInfo _1)
+	public ConfigDataBattleTreasureBoxInfo(ConfigDataBattleTreasureBoxInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Desc_ = _1.Desc_;
-		PositionX_ = _1.PositionX_;
-		PositionY_ = _1.PositionY_;
-		DropId_ = _1.DropId_;
-		Model_ = _1.Model_;
-		OpenTime_ = _1.OpenTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Desc_ = p1.Desc_;
+		PositionX_ = p1.PositionX_;
+		PositionY_ = p1.PositionY_;
+		DropId_ = p1.DropId_;
+		Model_ = p1.Model_;
+		OpenTime_ = p1.OpenTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ConfigDataBattleTreasureBoxInfo : IMessage<ConfigDataBattleT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleTreasureBoxInfo);
+		return Equals(p1 as ConfigDataBattleTreasureBoxInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleTreasureBoxInfo _1)
+	public bool Equals(ConfigDataBattleTreasureBoxInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Desc != _1.Desc)
+		if (Desc != p1.Desc)
 		{
 			return false;
 		}
-		if (PositionX != _1.PositionX)
+		if (PositionX != p1.PositionX)
 		{
 			return false;
 		}
-		if (PositionY != _1.PositionY)
+		if (PositionY != p1.PositionY)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		if (Model != _1.Model)
+		if (Model != p1.Model)
 		{
 			return false;
 		}
-		if (OpenTime != _1.OpenTime)
+		if (OpenTime != p1.OpenTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ConfigDataBattleTreasureBoxInfo : IMessage<ConfigDataBattleT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Desc.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Desc);
+			p1.WriteRawTag(26);
+			p1.WriteString(Desc);
 		}
 		if (PositionX != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PositionX);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PositionX);
 		}
 		if (PositionY != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PositionY);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PositionY);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DropId);
 		}
 		if (Model.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Model);
+			p1.WriteRawTag(58);
+			p1.WriteString(Model);
 		}
 		if (OpenTime != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(OpenTime);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(OpenTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,73 +342,73 @@ public sealed class ConfigDataBattleTreasureBoxInfo : IMessage<ConfigDataBattleT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleTreasureBoxInfo _1)
+	public void MergeFrom(ConfigDataBattleTreasureBoxInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Desc.Length != 0)
+			if (p1.Desc.Length != 0)
 			{
-				Desc = _1.Desc;
+				Desc = p1.Desc;
 			}
-			if (_1.PositionX != 0)
+			if (p1.PositionX != 0)
 			{
-				PositionX = _1.PositionX;
+				PositionX = p1.PositionX;
 			}
-			if (_1.PositionY != 0)
+			if (p1.PositionY != 0)
 			{
-				PositionY = _1.PositionY;
+				PositionY = p1.PositionY;
 			}
-			if (_1.DropId != 0)
+			if (p1.DropId != 0)
 			{
-				DropId = _1.DropId;
+				DropId = p1.DropId;
 			}
-			if (_1.Model.Length != 0)
+			if (p1.Model.Length != 0)
 			{
-				Model = _1.Model;
+				Model = p1.Model;
 			}
-			if (_1.OpenTime != 0)
+			if (p1.OpenTime != 0)
 			{
-				OpenTime = _1.OpenTime;
+				OpenTime = p1.OpenTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Desc = string.Intern(_1.ReadString());
+				Desc = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				PositionX = _1.ReadInt32();
+				PositionX = p1.ReadInt32();
 				break;
 			case 40u:
-				PositionY = _1.ReadInt32();
+				PositionY = p1.ReadInt32();
 				break;
 			case 48u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			case 58u:
-				Model = string.Intern(_1.ReadString());
+				Model = string.Intern(p1.ReadString());
 				break;
 			case 64u:
-				OpenTime = _1.ReadInt32();
+				OpenTime = p1.ReadInt32();
 				break;
 			}
 		}

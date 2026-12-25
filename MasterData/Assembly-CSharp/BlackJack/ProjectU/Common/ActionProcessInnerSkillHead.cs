@@ -8,8 +8,8 @@ public class ActionProcessInnerSkillHead : ActionProcess
 
 	public int? m_srcBufId;
 
-	public ActionProcessInnerSkillHead(int _1)
-		: base(_1)
+	public ActionProcessInnerSkillHead(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_InnerSkillHead;
 	}

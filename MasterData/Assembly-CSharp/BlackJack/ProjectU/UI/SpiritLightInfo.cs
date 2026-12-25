@@ -30,8 +30,8 @@ public class SpiritLightInfo : UnchartedDailyGroupItemInfo
 
 	public override int openedLevel => config.OpenPlayerLevel;
 
-	public void Init(ConfigDataSpiritLightLevelInfo _1)
+	public void Init(ConfigDataSpiritLightLevelInfo p1)
 	{
-		config = _1;
+		config = p1;
 	}
 }

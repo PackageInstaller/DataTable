@@ -1,0 +1,25 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum MajorBattleFieldEventConditionType
+{
+	[OriginalName("MajorBattleFieldEventConditionType_Unknow")]
+	MajorBattleFieldEventConditionType_Unknow,
+	[OriginalName("MajorBattleFieldEventConditionType_DayReached")]
+	MajorBattleFieldEventConditionType_DayReached,
+	[OriginalName("MajorBattleFieldEventConditionType_GridOccupied")]
+	MajorBattleFieldEventConditionType_GridOccupied,
+	[OriginalName("MajorBattleFieldEventConditionType_EnemyDefeated")]
+	MajorBattleFieldEventConditionType_EnemyDefeated,
+	[OriginalName("MajorBattleFieldEventConditionType_GridNotOccupied")]
+	MajorBattleFieldEventConditionType_GridNotOccupied,
+	[OriginalName("MajorBattleFieldEventConditionType_EnemyAlive")]
+	MajorBattleFieldEventConditionType_EnemyAlive,
+	[OriginalName("MajorBattleFieldEventConditionType_EnemyAtGrid")]
+	MajorBattleFieldEventConditionType_EnemyAtGrid,
+	[OriginalName("MajorBattleFieldEventConditionType_SupplyCompare")]
+	MajorBattleFieldEventConditionType_SupplyCompare,
+	[OriginalName("MajorBattleFieldEventConditionType_TeamHaveCareerNum")]
+	MajorBattleFieldEventConditionType_TeamHaveCareerNum
+}

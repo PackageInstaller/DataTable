@@ -13,11 +13,11 @@ public class EclipseParamInfo
 
 	public Vector4 m_eclipseParam = Vector4.zero;
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
 		if (m_eclipseEffect != null)
 		{
-			m_eclipseEffect.SetActiveSafely(_1);
+			m_eclipseEffect.SetActiveSafely(p1);
 		}
 	}
 }

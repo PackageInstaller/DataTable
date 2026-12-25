@@ -49,21 +49,21 @@ public class TaiWuUnrealSeaRoleItemController : UIControllerBase
 		}
 	}
 
-	public void SetVisible(bool _1)
+	public void SetVisible(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
-		if (!_1)
+		gameObject.SetActiveSafely(p1);
+		if (!p1)
 		{
 			StopArriveEffect();
 		}
 	}
 
-	public void SetLocalPosition(Vector3 _1)
+	public void SetLocalPosition(Vector3 p1)
 	{
 		RectTransform rectTransform = RectTransform;
 		if (!(rectTransform == null))
 		{
-			rectTransform.localPosition = _1;
+			rectTransform.localPosition = p1;
 		}
 	}
 
@@ -71,12 +71,12 @@ public class TaiWuUnrealSeaRoleItemController : UIControllerBase
 	{
 		if (m_arriveEffectRoot != null)
 		{
-			m_arriveEffectRoot.SetActiveSafely(_1: true);
+			m_arriveEffectRoot.SetActiveSafely(p2: true);
 		}
 		if (m_arriveEffectRoot != null)
 		{
-			m_arriveEffectRoot.SetActiveSafely(_1: false);
-			m_arriveEffectRoot.SetActiveSafely(_1: true);
+			m_arriveEffectRoot.SetActiveSafely(p2: false);
+			m_arriveEffectRoot.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -84,7 +84,7 @@ public class TaiWuUnrealSeaRoleItemController : UIControllerBase
 	{
 		if (m_arriveEffectRoot != null)
 		{
-			m_arriveEffectRoot.SetActiveSafely(_1: false);
+			m_arriveEffectRoot.SetActiveSafely(p2: false);
 		}
 	}
 

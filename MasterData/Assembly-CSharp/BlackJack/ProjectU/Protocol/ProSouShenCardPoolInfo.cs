@@ -95,14 +95,14 @@ public sealed class ProSouShenCardPoolInfo : IMessage<ProSouShenCardPoolInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenCardPoolInfo(ProSouShenCardPoolInfo _1)
+	public ProSouShenCardPoolInfo(ProSouShenCardPoolInfo p1)
 		: this()
 	{
-		PoolId_ = _1.PoolId_;
-		SelectedTimes_ = _1.SelectedTimes_;
-		IsRareSelected_ = _1.IsRareSelected_;
-		LastSelectTime_ = _1.LastSelectTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PoolId_ = p1.PoolId_;
+		SelectedTimes_ = p1.SelectedTimes_;
+		IsRareSelected_ = p1.IsRareSelected_;
+		LastSelectTime_ = p1.LastSelectTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProSouShenCardPoolInfo : IMessage<ProSouShenCardPoolInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenCardPoolInfo);
+		return Equals(p1 as ProSouShenCardPoolInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenCardPoolInfo _1)
+	public bool Equals(ProSouShenCardPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PoolId != _1.PoolId)
+		if (PoolId != p1.PoolId)
 		{
 			return false;
 		}
-		if (SelectedTimes != _1.SelectedTimes)
+		if (SelectedTimes != p1.SelectedTimes)
 		{
 			return false;
 		}
-		if (IsRareSelected != _1.IsRareSelected)
+		if (IsRareSelected != p1.IsRareSelected)
 		{
 			return false;
 		}
-		if (LastSelectTime != _1.LastSelectTime)
+		if (LastSelectTime != p1.LastSelectTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProSouShenCardPoolInfo : IMessage<ProSouShenCardPoolInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PoolId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PoolId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PoolId);
 		}
 		if (SelectedTimes != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SelectedTimes);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SelectedTimes);
 		}
 		if (IsRareSelected)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsRareSelected);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsRareSelected);
 		}
 		if (LastSelectTime != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(LastSelectTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(LastSelectTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProSouShenCardPoolInfo : IMessage<ProSouShenCardPoolInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenCardPoolInfo _1)
+	public void MergeFrom(ProSouShenCardPoolInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PoolId != 0)
+			if (p1.PoolId != 0)
 			{
-				PoolId = _1.PoolId;
+				PoolId = p1.PoolId;
 			}
-			if (_1.SelectedTimes != 0)
+			if (p1.SelectedTimes != 0)
 			{
-				SelectedTimes = _1.SelectedTimes;
+				SelectedTimes = p1.SelectedTimes;
 			}
-			if (_1.IsRareSelected)
+			if (p1.IsRareSelected)
 			{
-				IsRareSelected = _1.IsRareSelected;
+				IsRareSelected = p1.IsRareSelected;
 			}
-			if (_1.LastSelectTime != 0L)
+			if (p1.LastSelectTime != 0L)
 			{
-				LastSelectTime = _1.LastSelectTime;
+				LastSelectTime = p1.LastSelectTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PoolId = _1.ReadInt32();
+				PoolId = p1.ReadInt32();
 				break;
 			case 16u:
-				SelectedTimes = _1.ReadInt32();
+				SelectedTimes = p1.ReadInt32();
 				break;
 			case 24u:
-				IsRareSelected = _1.ReadBool();
+				IsRareSelected = p1.ReadBool();
 				break;
 			case 32u:
-				LastSelectTime = _1.ReadInt64();
+				LastSelectTime = p1.ReadInt64();
 				break;
 			}
 		}

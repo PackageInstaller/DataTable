@@ -47,26 +47,26 @@ public class BattlePassPurchaseAdvanceItemUIController : BattlePassPurchaseItemU
 		{
 			string realMoneySymbol = BattlePassUtil.GetRealMoneySymbol(m_giftId);
 			double showPrice = BattlePassUtil.GetShowPrice(m_giftId);
-			m_gottenGroup.SetActiveSafely(_1: false);
-			m_purchaseButton.SetActiveSafely(_1: true);
+			m_gottenGroup.SetActiveSafely(p2: false);
+			m_purchaseButton.SetActiveSafely(p2: true);
 			m_purchaseButtonStateCtrl.SetToUIStateExtra("Cash");
 			m_valueText.text = string.Format("{0}{1}", realMoneySymbol, showPrice.ToString("0.##"));
 			double advanceOrginalPrice = BattlePassUtil.GetAdvanceOrginalPrice();
 			if (m_isAdvanceActivation && showPrice < advanceOrginalPrice)
 			{
-				m_originalCostRoot.SetActiveSafely(_1: true);
+				m_originalCostRoot.SetActiveSafely(p2: true);
 				m_originalCost.text = string.Format("{0}{1}", realMoneySymbol, advanceOrginalPrice.ToString("0.##"));
 			}
 			else
 			{
-				m_originalCostRoot.SetActiveSafely(_1: false);
+				m_originalCostRoot.SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
-			m_gottenGroup.SetActiveSafely(_1: true);
-			m_purchaseButton.SetActiveSafely(_1: false);
-			m_originalCostRoot.SetActiveSafely(_1: false);
+			m_gottenGroup.SetActiveSafely(p2: true);
+			m_purchaseButton.SetActiveSafely(p2: false);
+			m_originalCostRoot.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -79,9 +79,9 @@ public class BattlePassPurchaseAdvanceItemUIController : BattlePassPurchaseItemU
 		m_objectPool.Deactive();
 		for (int i = 0; i < list.Count; i++)
 		{
-			bool  = false;
-			BattlePassRewardPreviewItemUIController battlePassRewardPreviewItemUIController = m_objectPool.Allocate(out );
-			if ()
+			bool p = false;
+			BattlePassRewardPreviewItemUIController battlePassRewardPreviewItemUIController = m_objectPool.Allocate(out p);
+			if (p)
 			{
 				battlePassRewardPreviewItemUIController.Init();
 			}
@@ -92,18 +92,18 @@ public class BattlePassPurchaseAdvanceItemUIController : BattlePassPurchaseItemU
 		m_advanceObjectPool.Deactive();
 		for (int j = 0; j < list.Count; j++)
 		{
-			bool _2 = false;
-			BattlePassRewardPreviewItemUIController battlePassRewardPreviewItemUIController2 = m_advanceObjectPool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			BattlePassRewardPreviewItemUIController battlePassRewardPreviewItemUIController2 = m_advanceObjectPool.Allocate(out p2);
+			if (p2)
 			{
 				battlePassRewardPreviewItemUIController2.Init();
 			}
 			battlePassRewardPreviewItemUIController2.UpdateItem(list.get_Item(j));
 		}
-		m_tipsButton.SetActiveSafely(_1: false);
+		m_tipsButton.SetActiveSafely(p2: false);
 		if (BattlePassUtil.CanShowBugLevelTip())
 		{
-			m_tipsButton.SetActiveSafely(_1: true);
+			m_tipsButton.SetActiveSafely(p2: true);
 		}
 	}
 }

@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IActorBufWithSpecialTarget
 {
-	BattleActorChar _0024jlC();
+	BattleActorChar _0024GmC();
 }

@@ -43,11 +43,11 @@ public class GrassDataController : MonoBehaviour
 		m_grassRoot.GetComponent<MeshFilter>().mesh.colors = m_vertColors;
 	}
 
-	public void SetPoint(Vector3 _1)
+	public void SetPoint(Vector3 p1)
 	{
 		foreach (GrassData grassData in m_grassDatas)
 		{
-			float num = (_1.x - grassData.Position.x) * (_1.x - grassData.Position.x) + (_1.z - grassData.Position.z) * (_1.z - grassData.Position.z);
+			float num = (p1.x - grassData.Position.x) * (p1.x - grassData.Position.x) + (p1.z - grassData.Position.z) * (p1.z - grassData.Position.z);
 			if (num < m_range)
 			{
 				grassData.Weight = 1f - num / m_range;
@@ -57,7 +57,7 @@ public class GrassDataController : MonoBehaviour
 					continue;
 				}
 				m_dirMoveDeltaTime -= 0.2f;
-				Vector3 vector = grassData.Position - _1;
+				Vector3 vector = grassData.Position - p1;
 				Vector2 vector2 = new Vector2(vector.x, vector.z);
 				float num2 = Mathf.Atan2(vector2.normalized.y, vector2.normalized.x) * 180f / (float)Math.PI;
 				num2 -= 90f;
@@ -74,8 +74,8 @@ public class GrassDataController : MonoBehaviour
 		}
 	}
 
-	public void SetGrassData(List<GrassData> _1)
+	public void SetGrassData(List<GrassData> p1)
 	{
-		m_grassDatas = _1;
+		m_grassDatas = p1;
 	}
 }

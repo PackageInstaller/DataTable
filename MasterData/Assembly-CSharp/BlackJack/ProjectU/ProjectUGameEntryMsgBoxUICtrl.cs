@@ -59,27 +59,27 @@ public class ProjectUGameEntryMsgBoxUICtrl : UIControllerBase
 		Close(null);
 	}
 
-	public void Show(string _1, Action _1, Action _1, int _1)
+	public void Show(string p1, Action p2, Action p3, int p4)
 	{
 		m_mainStateCtrl.SetToUIStateExtra("Show");
-		if (_1.Contains("\\n"))
+		if (p1.Contains("\\n"))
 		{
-			_1 = _1.Replace("\\n", "\n");
+			p1 = p1.Replace("\\n", "\n");
 		}
-		m_contentText.text = _1;
-		m_yesBtn.SetActiveSafely(_1 >= 1);
-		m_noBtn.SetActiveSafely(_1 >= 2);
-		m_actionOnYesBtnClicked = _1;
-		m_actionOnNoBtnClicked = _1;
+		m_contentText.text = p1;
+		m_yesBtn.SetActiveSafely(p4 >= 1);
+		m_noBtn.SetActiveSafely(p4 >= 2);
+		m_actionOnYesBtnClicked = p2;
+		m_actionOnNoBtnClicked = p3;
 	}
 
-	public void Close(Action _1)
+	public void Close(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

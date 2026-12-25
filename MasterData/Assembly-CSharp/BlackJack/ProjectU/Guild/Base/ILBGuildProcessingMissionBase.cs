@@ -5,23 +5,23 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface ILBGuildProcessingMissionBase
 {
-	int _0024uBC();
+	int _0024pCC();
 
-	int _0024UBC();
+	int _0024PCC();
 
-	DateTime _0024vBC();
+	DateTime _0024qCC();
 
-	ConfigDataGuildMissionInfo _0024VBC();
+	ConfigDataGuildMissionInfo _0024QCC();
 
-	bool _0024wBC();
+	bool _0024rCC();
 
-	bool _0024WBC(string _1);
+	bool _0024RCC(string p1);
 
-	void _0024xBC();
+	void _0024sCC();
 
-	int _0024XBC();
+	int _0024SCC();
 
-	int _0024yBC();
+	int _0024tCC();
 
-	void _0024YBC(int _1);
+	void _0024TCC(int p1);
 }

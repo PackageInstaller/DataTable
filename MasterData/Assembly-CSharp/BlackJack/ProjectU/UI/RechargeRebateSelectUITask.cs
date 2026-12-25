@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class RechargeRebateSelectUITask(string _1) : UITask(_1)
+public class RechargeRebateSelectUITask(string p1) : UITask(p1)
 {
 	private RechargeRebateSelectUIController m_mainCtrl;
 
@@ -46,31 +46,31 @@ public class RechargeRebateSelectUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlDess;
 
-	public static RechargeRebateSelectUITask StartRechargeRebateSelectUITask(int _1, EmbedMissionInfoForClient _1, Action<int> _1)
+	public static RechargeRebateSelectUITask StartRechargeRebateSelectUITask(int p1, EmbedMissionInfoForClient p2, Action<int> p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(RechargeRebateSelectUITask).Name);
-		uIIntentCustom.SetParam("m_multiRewordsInfoId", _1);
-		uIIntentCustom.SetParam("m_missionInfo", _1);
-		uIIntentCustom.SetParam("m_actionOnSelectReward", _1);
+		uIIntentCustom.SetParam("m_multiRewordsInfoId", p1);
+		uIIntentCustom.SetParam("m_missionInfo", p2);
+		uIIntentCustom.SetParam("m_actionOnSelectReward", p3);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as RechargeRebateSelectUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitBeforePipeline(_1);
-		return base.OnStart(_1, _1);
+		InitBeforePipeline(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitBeforePipeline(_1);
-		return base.OnResume(_1, _1);
+		InitBeforePipeline(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	private void InitBeforePipeline(UIIntent _1)
+	private void InitBeforePipeline(UIIntent p1)
 	{
 		m_multiRewordsInfoId = 0;
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_multiRewordsInfoId = uIIntentCustom.GetStructParam<int>("m_multiRewordsInfoId");
 			m_missionInfo = uIIntentCustom.GetClassParam<EmbedMissionInfoForClient>("m_missionInfo");
@@ -91,13 +91,13 @@ public class RechargeRebateSelectUITask(string _1) : UITask(_1)
 		m_mainCtrl.Show(m_multiRewordsInfoId, m_missionInfo);
 	}
 
-	private void OnSelectReward(int _1)
+	private void OnSelectReward(int p1)
 	{
 		m_mainCtrl.Close(() =>
 		{
 			if (m_actionOnSelectReward != null)
 			{
-				m_actionOnSelectReward(_1);
+				m_actionOnSelectReward(p1);
 			}
 			Stop();
 		});

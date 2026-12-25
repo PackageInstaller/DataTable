@@ -24,43 +24,43 @@ public class HuanShouInheritRateItemCtrl : UIControllerBase
 	[AutoBind("./InfoGroup/IconGroup/NumText1", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_numText1;
 
-	public void ShowProp(PropertiesId _1, int _1)
+	public void ShowProp(PropertiesId p1, int p2)
 	{
-		string propertyValueById = CharacterUtil.GetPropertyValueById((int)_1, _1);
+		string propertyValueById = CharacterUtil.GetPropertyValueById((int)p1, p2);
 		m_numText.text = propertyValueById;
 		m_numText1.text = "";
 	}
 
-	public void ShowProp(PropertiesId _1, SBSectHuanShouPrefabInstance _1)
+	public void ShowProp(PropertiesId p1, SBSectHuanShouPrefabInstance p2)
 	{
 		string text = "0";
 		int num = 0;
-		switch (_1)
+		switch (p1)
 		{
 		case PropertiesId.PropertiesId_HpBaseMax:
-			text = ((int)(long)_1._0024Ume()).ToString();
-			num = (int)(long)(_1._0024vme() - _1._0024Ume());
+			text = ((int)(long)p2._0024JNe()).ToString();
+			num = (int)(long)(p2._0024kNe() - p2._0024JNe());
 			break;
 		case PropertiesId.PropertiesId_AttackBase:
-			text = ((int)(long)_1._0024Vme()).ToString();
-			num = (int)(long)(_1._0024wme() - _1._0024Vme());
+			text = ((int)(long)p2._0024KNe()).ToString();
+			num = (int)(long)(p2._0024lNe() - p2._0024KNe());
 			break;
 		case PropertiesId.PropertiesId_PhysicDefendBase:
-			text = ((int)(long)_1._0024Wme()).ToString();
-			num = (int)(long)(_1._0024xme() - _1._0024Wme());
+			text = ((int)(long)p2._0024LNe()).ToString();
+			num = (int)(long)(p2._0024mNe() - p2._0024LNe());
 			break;
 		case PropertiesId.PropertiesId_SpiritBase:
-			text = ((int)(long)_1._0024Xme()).ToString();
-			num = (int)(long)(_1._0024yme() - _1._0024Xme());
+			text = ((int)(long)p2._0024MNe()).ToString();
+			num = (int)(long)(p2._0024nNe() - p2._0024MNe());
 			break;
 		case PropertiesId.PropertiesId_MagicDefendBase:
-			text = ((int)(long)_1._0024Yme()).ToString();
-			num = (int)(long)(_1._0024zme() - _1._0024Yme());
+			text = ((int)(long)p2._0024NNe()).ToString();
+			num = (int)(long)(p2._0024oNe() - p2._0024NNe());
 			break;
 		case PropertiesId.PropertiesId_CriticalRateBase_S:
 		{
-			int num2 = Mathf.RoundToInt((float)_1._0024Zme() / 10f);
-			int num3 = Mathf.RoundToInt((float)(_1._0024aMe() - _1._0024Zme()) / 10f);
+			int num2 = Mathf.RoundToInt((float)p2._0024ONe() / 10f);
+			int num3 = Mathf.RoundToInt((float)(p2._0024pNe() - p2._0024ONe()) / 10f);
 			text = $"{num2}";
 			num = num3;
 			break;
@@ -70,36 +70,36 @@ public class HuanShouInheritRateItemCtrl : UIControllerBase
 		m_numText1.text = "+" + num;
 	}
 
-	public void ShowProp(PropertiesId _1, SBSectHuanShouSnapshotInstanceInfo _1)
+	public void ShowProp(PropertiesId p1, SBSectHuanShouSnapshotInstanceInfo p2)
 	{
 		string text = "0";
 		int num = 0;
-		switch (_1)
+		switch (p1)
 		{
 		case PropertiesId.PropertiesId_HpBaseMax:
-			text = ((int)(long)_1._0024FMe()).ToString();
-			num = (int)(long)(_1._0024gMe() - _1._0024FMe());
+			text = ((int)(long)p2._0024UNe()).ToString();
+			num = (int)(long)(p2._0024vNe() - p2._0024UNe());
 			break;
 		case PropertiesId.PropertiesId_AttackBase:
-			text = ((int)(long)_1._0024GMe()).ToString();
-			num = (int)(long)(_1._0024hMe() - _1._0024GMe());
+			text = ((int)(long)p2._0024VNe()).ToString();
+			num = (int)(long)(p2._0024wNe() - p2._0024VNe());
 			break;
 		case PropertiesId.PropertiesId_PhysicDefendBase:
-			text = ((int)(long)_1._0024HMe()).ToString();
-			num = (int)(long)(_1._0024iMe() - _1._0024HMe());
+			text = ((int)(long)p2._0024WNe()).ToString();
+			num = (int)(long)(p2._0024xNe() - p2._0024WNe());
 			break;
 		case PropertiesId.PropertiesId_SpiritBase:
-			text = ((int)(long)_1._0024IMe()).ToString();
-			num = (int)(long)(_1._0024jMe() - _1._0024IMe());
+			text = ((int)(long)p2._0024XNe()).ToString();
+			num = (int)(long)(p2._0024yNe() - p2._0024XNe());
 			break;
 		case PropertiesId.PropertiesId_MagicDefendBase:
-			text = ((int)(long)_1._0024JMe()).ToString();
-			num = (int)(long)(_1._0024kMe() - _1._0024JMe());
+			text = ((int)(long)p2._0024YNe()).ToString();
+			num = (int)(long)(p2._0024zNe() - p2._0024YNe());
 			break;
 		case PropertiesId.PropertiesId_CriticalRateBase_S:
 		{
-			int num2 = Mathf.RoundToInt((float)_1._0024KMe() / 10f);
-			int num3 = Mathf.RoundToInt((float)(_1._0024lMe() - _1._0024KMe()) / 10f);
+			int num2 = Mathf.RoundToInt((float)p2._0024ZNe() / 10f);
+			int num3 = Mathf.RoundToInt((float)(p2._0024aoe() - p2._0024ZNe()) / 10f);
 			text = $"{num2}";
 			num = num3;
 			break;
@@ -109,10 +109,10 @@ public class HuanShouInheritRateItemCtrl : UIControllerBase
 		m_numText1.text = "+" + num;
 	}
 
-	public void ShowRate(int _1)
+	public void ShowRate(int p1)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		m_numText.text = _1 + "%";
+		gameObject.SetActiveSafely(p2: true);
+		m_numText.text = p1 + "%";
 		m_numText1.text = "";
 	}
 }

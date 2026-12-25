@@ -1,4 +1,5 @@
 using System;
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Battle;
 using BlackJack.ProjectU.Utility;
@@ -11,16 +12,16 @@ public class SweepInstanceSpiritLight : SweepInstanceBase
 
 	protected override bool IsSupportMultiSweep => true;
 
-	public SweepInstanceSpiritLight(int _1, ItemGetApproachData _1)
-		: base(_1)
+	public SweepInstanceSpiritLight(int p1, ItemGetApproachData p2)
+		: base(p2)
 	{
-		m_sectionId = _1;
+		m_sectionId = p1;
 	}
 
-	protected override void SendMultiSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
+	protected override void SendMultiSweepNetTask(BattleResultDataCollection p1, Action<int> p2)
 	{
 		SweepSpiritLightNetTask netTask = new SweepSpiritLightNetTask(m_sectionId, SweepTotalCount);
-		netTask.EventOnStop += delegate
+		netTask.EventOnStop += (Task task) =>
 		{
 			if (netTask.Result != 0)
 			{
@@ -28,13 +29,13 @@ public class SweepInstanceSpiritLight : SweepInstanceBase
 			}
 			else
 			{
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1.CollectFromTaskAfterReceive(netTask);
+					p1.CollectFromTaskAfterReceive(netTask);
 				}
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(netTask.Result);
+					p2(netTask.Result);
 				}
 			}
 		};
@@ -46,8 +47,8 @@ public class SweepInstanceSpiritLight : SweepInstanceBase
 		return true;
 	}
 
-	public override int GetTotalEnergyNeeded(int _1)
+	public override int GetTotalEnergyNeeded(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataSpiritLightInfo(m_sectionId).SweepEnergy * _1;
+		return ConfigDataLoader.Instance.GetConfigDataSpiritLightInfo(m_sectionId).SweepEnergy * p1;
 	}
 }

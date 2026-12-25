@@ -8,9 +8,9 @@ public class TeamMemberPositionChangeNetTask : ProjectUNetWorkTansactionTask
 {
 	private List<TeamMemberPositionInfo> m_positionInfos;
 
-	public TeamMemberPositionChangeNetTask(List<TeamMemberPositionInfo> _1)
+	public TeamMemberPositionChangeNetTask(List<TeamMemberPositionInfo> p1)
 	{
-		m_positionInfos = _1;
+		m_positionInfos = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -41,9 +41,9 @@ public class TeamMemberPositionChangeNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnTeamMemberPositionChangeAck(int _1)
+	private void OnTeamMemberPositionChangeAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

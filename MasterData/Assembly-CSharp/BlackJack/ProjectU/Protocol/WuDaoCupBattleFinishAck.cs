@@ -158,20 +158,20 @@ public sealed class WuDaoCupBattleFinishAck : IMessage<WuDaoCupBattleFinishAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public WuDaoCupBattleFinishAck(WuDaoCupBattleFinishAck _1)
+	public WuDaoCupBattleFinishAck(WuDaoCupBattleFinishAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		EntryId_ = _1.EntryId_;
-		LevelId_ = _1.LevelId_;
-		Rewards_ = _1.Rewards_.Clone();
-		RewardSlots_ = _1.RewardSlots_.Clone();
-		NewProsperityLevel_ = _1.NewProsperityLevel_;
-		ChallengeUnlocked_ = _1.ChallengeUnlocked_;
-		FinishedLevels_ = _1.FinishedLevels_.Clone();
-		CompleteAchievementIds_ = _1.CompleteAchievementIds_.Clone();
-		AchievementRewards_ = _1.AchievementRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		EntryId_ = p1.EntryId_;
+		LevelId_ = p1.LevelId_;
+		Rewards_ = p1.Rewards_.Clone();
+		RewardSlots_ = p1.RewardSlots_.Clone();
+		NewProsperityLevel_ = p1.NewProsperityLevel_;
+		ChallengeUnlocked_ = p1.ChallengeUnlocked_;
+		FinishedLevels_ = p1.FinishedLevels_.Clone();
+		CompleteAchievementIds_ = p1.CompleteAchievementIds_.Clone();
+		AchievementRewards_ = p1.AchievementRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,63 +181,63 @@ public sealed class WuDaoCupBattleFinishAck : IMessage<WuDaoCupBattleFinishAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as WuDaoCupBattleFinishAck);
+		return Equals(p1 as WuDaoCupBattleFinishAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(WuDaoCupBattleFinishAck _1)
+	public bool Equals(WuDaoCupBattleFinishAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		if (!RewardSlots_.Equals(_1.RewardSlots_))
+		if (!RewardSlots_.Equals(p1.RewardSlots_))
 		{
 			return false;
 		}
-		if (NewProsperityLevel != _1.NewProsperityLevel)
+		if (NewProsperityLevel != p1.NewProsperityLevel)
 		{
 			return false;
 		}
-		if (ChallengeUnlocked != _1.ChallengeUnlocked)
+		if (ChallengeUnlocked != p1.ChallengeUnlocked)
 		{
 			return false;
 		}
-		if (!FinishedLevels_.Equals(_1.FinishedLevels_))
+		if (!FinishedLevels_.Equals(p1.FinishedLevels_))
 		{
 			return false;
 		}
-		if (!CompleteAchievementIds_.Equals(_1.CompleteAchievementIds_))
+		if (!CompleteAchievementIds_.Equals(p1.CompleteAchievementIds_))
 		{
 			return false;
 		}
-		if (!AchievementRewards_.Equals(_1.AchievementRewards_))
+		if (!AchievementRewards_.Equals(p1.AchievementRewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -283,41 +283,41 @@ public sealed class WuDaoCupBattleFinishAck : IMessage<WuDaoCupBattleFinishAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EntryId);
 		}
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LevelId);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
-		RewardSlots_.WriteTo(_1, _repeated_RewardSlots_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
+		RewardSlots_.WriteTo(p1, _repeated_RewardSlots_codec);
 		if (NewProsperityLevel != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(NewProsperityLevel);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(NewProsperityLevel);
 		}
 		if (ChallengeUnlocked)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(ChallengeUnlocked);
+			p1.WriteRawTag(56);
+			p1.WriteBool(ChallengeUnlocked);
 		}
-		FinishedLevels_.WriteTo(_1, _repeated_FinishedLevels_codec);
-		CompleteAchievementIds_.WriteTo(_1, _repeated_CompleteAchievementIds_codec);
-		AchievementRewards_.WriteTo(_1, _repeated_AchievementRewards_codec);
+		FinishedLevels_.WriteTo(p1, _repeated_FinishedLevels_codec);
+		CompleteAchievementIds_.WriteTo(p1, _repeated_CompleteAchievementIds_codec);
+		AchievementRewards_.WriteTo(p1, _repeated_AchievementRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -358,81 +358,81 @@ public sealed class WuDaoCupBattleFinishAck : IMessage<WuDaoCupBattleFinishAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(WuDaoCupBattleFinishAck _1)
+	public void MergeFrom(WuDaoCupBattleFinishAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.LevelId != 0)
+			if (p1.LevelId != 0)
 			{
-				LevelId = _1.LevelId;
+				LevelId = p1.LevelId;
 			}
-			Rewards_.Add(_1.Rewards_);
-			RewardSlots_.Add(_1.RewardSlots_);
-			if (_1.NewProsperityLevel != 0)
+			Rewards_.Add(p1.Rewards_);
+			RewardSlots_.Add(p1.RewardSlots_);
+			if (p1.NewProsperityLevel != 0)
 			{
-				NewProsperityLevel = _1.NewProsperityLevel;
+				NewProsperityLevel = p1.NewProsperityLevel;
 			}
-			if (_1.ChallengeUnlocked)
+			if (p1.ChallengeUnlocked)
 			{
-				ChallengeUnlocked = _1.ChallengeUnlocked;
+				ChallengeUnlocked = p1.ChallengeUnlocked;
 			}
-			FinishedLevels_.Add(_1.FinishedLevels_);
-			CompleteAchievementIds_.Add(_1.CompleteAchievementIds_);
-			AchievementRewards_.Add(_1.AchievementRewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			FinishedLevels_.Add(p1.FinishedLevels_);
+			CompleteAchievementIds_.Add(p1.CompleteAchievementIds_);
+			AchievementRewards_.Add(p1.AchievementRewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 34u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			case 42u:
-				RewardSlots_.AddEntriesFrom(_1, _repeated_RewardSlots_codec);
+				RewardSlots_.AddEntriesFrom(p1, _repeated_RewardSlots_codec);
 				break;
 			case 48u:
-				NewProsperityLevel = _1.ReadInt32();
+				NewProsperityLevel = p1.ReadInt32();
 				break;
 			case 56u:
-				ChallengeUnlocked = _1.ReadBool();
+				ChallengeUnlocked = p1.ReadBool();
 				break;
 			case 64u:
 			case 66u:
-				FinishedLevels_.AddEntriesFrom(_1, _repeated_FinishedLevels_codec);
+				FinishedLevels_.AddEntriesFrom(p1, _repeated_FinishedLevels_codec);
 				break;
 			case 72u:
 			case 74u:
-				CompleteAchievementIds_.AddEntriesFrom(_1, _repeated_CompleteAchievementIds_codec);
+				CompleteAchievementIds_.AddEntriesFrom(p1, _repeated_CompleteAchievementIds_codec);
 				break;
 			case 82u:
-				AchievementRewards_.AddEntriesFrom(_1, _repeated_AchievementRewards_codec);
+				AchievementRewards_.AddEntriesFrom(p1, _repeated_AchievementRewards_codec);
 				break;
 			}
 		}

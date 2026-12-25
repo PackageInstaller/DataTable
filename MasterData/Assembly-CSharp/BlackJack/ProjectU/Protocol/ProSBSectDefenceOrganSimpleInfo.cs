@@ -61,12 +61,12 @@ public sealed class ProSBSectDefenceOrganSimpleInfo : IMessage<ProSBSectDefenceO
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectDefenceOrganSimpleInfo(ProSBSectDefenceOrganSimpleInfo _1)
+	public ProSBSectDefenceOrganSimpleInfo(ProSBSectDefenceOrganSimpleInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Position_ = ((_1.Position_ != null) ? _1.Position_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Position_ = ((p1.Position_ != null) ? p1.Position_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProSBSectDefenceOrganSimpleInfo : IMessage<ProSBSectDefenceO
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectDefenceOrganSimpleInfo);
+		return Equals(p1 as ProSBSectDefenceOrganSimpleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectDefenceOrganSimpleInfo _1)
+	public bool Equals(ProSBSectDefenceOrganSimpleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (!object.Equals(Position, _1.Position))
+		if (!object.Equals(Position, p1.Position))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProSBSectDefenceOrganSimpleInfo : IMessage<ProSBSectDefenceO
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (Position_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(Position);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(Position);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class ProSBSectDefenceOrganSimpleInfo : IMessage<ProSBSectDefenceO
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectDefenceOrganSimpleInfo _1)
+	public void MergeFrom(ProSBSectDefenceOrganSimpleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Id != 0)
+		if (p1.Id != 0)
 		{
-			Id = _1.Id;
+			Id = p1.Id;
 		}
-		if (_1.Position_ != null)
+		if (p1.Position_ != null)
 		{
 			if (Position_ == null)
 			{
 				Position_ = new ProGrid2D();
 			}
-			Position.MergeFrom(_1.Position);
+			Position.MergeFrom(p1.Position);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 18u:
 				if (Position_ == null)
 				{
 					Position_ = new ProGrid2D();
 				}
-				_1.ReadMessage(Position_);
+				p1.ReadMessage(Position_);
 				break;
 			}
 		}

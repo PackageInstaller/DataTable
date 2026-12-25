@@ -427,7 +427,7 @@ public sealed class ConfigDataUnrealSeaLevelInfo : IMessage<ConfigDataUnrealSeaL
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaLevelInfo()
@@ -435,34 +435,34 @@ public sealed class ConfigDataUnrealSeaLevelInfo : IMessage<ConfigDataUnrealSeaL
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaLevelInfo(ConfigDataUnrealSeaLevelInfo _1)
+	public ConfigDataUnrealSeaLevelInfo(ConfigDataUnrealSeaLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		Next_ = _1.Next_;
-		DialogBeforeId_ = _1.DialogBeforeId_;
-		DialogAfterId_ = _1.DialogAfterId_;
-		FirstEnergySuccess_ = _1.FirstEnergySuccess_;
-		EnergySuccess_ = _1.EnergySuccess_;
-		EnergyFail_ = _1.EnergyFail_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		FirstCharExp_ = _1.FirstCharExp_;
-		CharExp_ = _1.CharExp_;
-		FirstPlayerExp_ = _1.FirstPlayerExp_;
-		PlayerExp_ = _1.PlayerExp_;
-		DropId_ = _1.DropId_;
-		FirstRewardDropId_ = _1.FirstRewardDropId_;
-		CommonFirstRewardDropId_ = _1.CommonFirstRewardDropId_;
-		LoopStage_ = _1.LoopStage_;
-		ItemId_ = _1.ItemId_;
-		Buff_ = _1.Buff_.Clone();
-		UI_ = _1.UI_;
-		CutInVideoBefId_ = _1.CutInVideoBefId_;
-		CutInVideoId_ = _1.CutInVideoId_;
-		ShowType_ = _1.ShowType_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		Next_ = p1.Next_;
+		DialogBeforeId_ = p1.DialogBeforeId_;
+		DialogAfterId_ = p1.DialogAfterId_;
+		FirstEnergySuccess_ = p1.FirstEnergySuccess_;
+		EnergySuccess_ = p1.EnergySuccess_;
+		EnergyFail_ = p1.EnergyFail_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		FirstCharExp_ = p1.FirstCharExp_;
+		CharExp_ = p1.CharExp_;
+		FirstPlayerExp_ = p1.FirstPlayerExp_;
+		PlayerExp_ = p1.PlayerExp_;
+		DropId_ = p1.DropId_;
+		FirstRewardDropId_ = p1.FirstRewardDropId_;
+		CommonFirstRewardDropId_ = p1.CommonFirstRewardDropId_;
+		LoopStage_ = p1.LoopStage_;
+		ItemId_ = p1.ItemId_;
+		Buff_ = p1.Buff_.Clone();
+		UI_ = p1.UI_;
+		CutInVideoBefId_ = p1.CutInVideoBefId_;
+		CutInVideoId_ = p1.CutInVideoId_;
+		ShowType_ = p1.ShowType_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -472,119 +472,119 @@ public sealed class ConfigDataUnrealSeaLevelInfo : IMessage<ConfigDataUnrealSeaL
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaLevelInfo);
+		return Equals(p1 as ConfigDataUnrealSeaLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaLevelInfo _1)
+	public bool Equals(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (Next != _1.Next)
+		if (Next != p1.Next)
 		{
 			return false;
 		}
-		if (DialogBeforeId != _1.DialogBeforeId)
+		if (DialogBeforeId != p1.DialogBeforeId)
 		{
 			return false;
 		}
-		if (DialogAfterId != _1.DialogAfterId)
+		if (DialogAfterId != p1.DialogAfterId)
 		{
 			return false;
 		}
-		if (FirstEnergySuccess != _1.FirstEnergySuccess)
+		if (FirstEnergySuccess != p1.FirstEnergySuccess)
 		{
 			return false;
 		}
-		if (EnergySuccess != _1.EnergySuccess)
+		if (EnergySuccess != p1.EnergySuccess)
 		{
 			return false;
 		}
-		if (EnergyFail != _1.EnergyFail)
+		if (EnergyFail != p1.EnergyFail)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (FirstCharExp != _1.FirstCharExp)
+		if (FirstCharExp != p1.FirstCharExp)
 		{
 			return false;
 		}
-		if (CharExp != _1.CharExp)
+		if (CharExp != p1.CharExp)
 		{
 			return false;
 		}
-		if (FirstPlayerExp != _1.FirstPlayerExp)
+		if (FirstPlayerExp != p1.FirstPlayerExp)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		if (FirstRewardDropId != _1.FirstRewardDropId)
+		if (FirstRewardDropId != p1.FirstRewardDropId)
 		{
 			return false;
 		}
-		if (CommonFirstRewardDropId != _1.CommonFirstRewardDropId)
+		if (CommonFirstRewardDropId != p1.CommonFirstRewardDropId)
 		{
 			return false;
 		}
-		if (LoopStage != _1.LoopStage)
+		if (LoopStage != p1.LoopStage)
 		{
 			return false;
 		}
-		if (ItemId != _1.ItemId)
+		if (ItemId != p1.ItemId)
 		{
 			return false;
 		}
-		if (!Buff_.Equals(_1.Buff_))
+		if (!Buff_.Equals(p1.Buff_))
 		{
 			return false;
 		}
-		if (UI != _1.UI)
+		if (UI != p1.UI)
 		{
 			return false;
 		}
-		if (CutInVideoBefId != _1.CutInVideoBefId)
+		if (CutInVideoBefId != p1.CutInVideoBefId)
 		{
 			return false;
 		}
-		if (CutInVideoId != _1.CutInVideoId)
+		if (CutInVideoId != p1.CutInVideoId)
 		{
 			return false;
 		}
-		if (ShowType != _1.ShowType)
+		if (ShowType != p1.ShowType)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -698,127 +698,127 @@ public sealed class ConfigDataUnrealSeaLevelInfo : IMessage<ConfigDataUnrealSeaL
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (Next != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Next);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Next);
 		}
 		if (DialogBeforeId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DialogBeforeId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DialogBeforeId);
 		}
 		if (DialogAfterId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DialogAfterId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DialogAfterId);
 		}
 		if (FirstEnergySuccess != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(FirstEnergySuccess);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(FirstEnergySuccess);
 		}
 		if (EnergySuccess != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(EnergySuccess);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(EnergySuccess);
 		}
 		if (EnergyFail != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(EnergyFail);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(EnergyFail);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (FirstCharExp != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(FirstCharExp);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(FirstCharExp);
 		}
 		if (CharExp != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(CharExp);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(CharExp);
 		}
 		if (FirstPlayerExp != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(FirstPlayerExp);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(FirstPlayerExp);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(PlayerExp);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(DropId);
 		}
 		if (FirstRewardDropId != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(FirstRewardDropId);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(FirstRewardDropId);
 		}
 		if (CommonFirstRewardDropId != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(CommonFirstRewardDropId);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(CommonFirstRewardDropId);
 		}
 		if (LoopStage)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteBool(LoopStage);
+			p1.WriteRawTag(144, 1);
+			p1.WriteBool(LoopStage);
 		}
 		if (ItemId != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(ItemId);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(ItemId);
 		}
-		Buff_.WriteTo(_1, _repeated_Buff_codec);
+		Buff_.WriteTo(p1, _repeated_Buff_codec);
 		if (UI != UnrealSeaUI.UnrealSeaUI_Default)
 		{
-			_1.WriteRawTag(168, 1);
-			_1.WriteEnum((int)UI);
+			p1.WriteRawTag(168, 1);
+			p1.WriteEnum((int)UI);
 		}
 		if (CutInVideoBefId != 0)
 		{
-			_1.WriteRawTag(176, 1);
-			_1.WriteInt32(CutInVideoBefId);
+			p1.WriteRawTag(176, 1);
+			p1.WriteInt32(CutInVideoBefId);
 		}
 		if (CutInVideoId != 0)
 		{
-			_1.WriteRawTag(184, 1);
-			_1.WriteInt32(CutInVideoId);
+			p1.WriteRawTag(184, 1);
+			p1.WriteInt32(CutInVideoId);
 		}
 		if (ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_UnKnown)
 		{
-			_1.WriteRawTag(192, 1);
-			_1.WriteEnum((int)ShowType);
+			p1.WriteRawTag(192, 1);
+			p1.WriteEnum((int)ShowType);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(202, 1);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(202, 1);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -927,88 +927,88 @@ public sealed class ConfigDataUnrealSeaLevelInfo : IMessage<ConfigDataUnrealSeaL
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaLevelInfo _1)
+	public void MergeFrom(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.Next != 0)
+		if (p1.Next != 0)
 		{
-			Next = _1.Next;
+			Next = p1.Next;
 		}
-		if (_1.DialogBeforeId != 0)
+		if (p1.DialogBeforeId != 0)
 		{
-			DialogBeforeId = _1.DialogBeforeId;
+			DialogBeforeId = p1.DialogBeforeId;
 		}
-		if (_1.DialogAfterId != 0)
+		if (p1.DialogAfterId != 0)
 		{
-			DialogAfterId = _1.DialogAfterId;
+			DialogAfterId = p1.DialogAfterId;
 		}
-		if (_1.FirstEnergySuccess != 0)
+		if (p1.FirstEnergySuccess != 0)
 		{
-			FirstEnergySuccess = _1.FirstEnergySuccess;
+			FirstEnergySuccess = p1.FirstEnergySuccess;
 		}
-		if (_1.EnergySuccess != 0)
+		if (p1.EnergySuccess != 0)
 		{
-			EnergySuccess = _1.EnergySuccess;
+			EnergySuccess = p1.EnergySuccess;
 		}
-		if (_1.EnergyFail != 0)
+		if (p1.EnergyFail != 0)
 		{
-			EnergyFail = _1.EnergyFail;
+			EnergyFail = p1.EnergyFail;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.FirstCharExp != 0)
+		if (p1.FirstCharExp != 0)
 		{
-			FirstCharExp = _1.FirstCharExp;
+			FirstCharExp = p1.FirstCharExp;
 		}
-		if (_1.CharExp != 0)
+		if (p1.CharExp != 0)
 		{
-			CharExp = _1.CharExp;
+			CharExp = p1.CharExp;
 		}
-		if (_1.FirstPlayerExp != 0)
+		if (p1.FirstPlayerExp != 0)
 		{
-			FirstPlayerExp = _1.FirstPlayerExp;
+			FirstPlayerExp = p1.FirstPlayerExp;
 		}
-		if (_1.PlayerExp != 0)
+		if (p1.PlayerExp != 0)
 		{
-			PlayerExp = _1.PlayerExp;
+			PlayerExp = p1.PlayerExp;
 		}
-		if (_1.DropId != 0)
+		if (p1.DropId != 0)
 		{
-			DropId = _1.DropId;
+			DropId = p1.DropId;
 		}
-		if (_1.FirstRewardDropId != 0)
+		if (p1.FirstRewardDropId != 0)
 		{
-			FirstRewardDropId = _1.FirstRewardDropId;
+			FirstRewardDropId = p1.FirstRewardDropId;
 		}
-		if (_1.CommonFirstRewardDropId != 0)
+		if (p1.CommonFirstRewardDropId != 0)
 		{
-			CommonFirstRewardDropId = _1.CommonFirstRewardDropId;
+			CommonFirstRewardDropId = p1.CommonFirstRewardDropId;
 		}
-		if (_1.LoopStage)
+		if (p1.LoopStage)
 		{
-			LoopStage = _1.LoopStage;
+			LoopStage = p1.LoopStage;
 		}
-		if (_1.ItemId != 0)
+		if (p1.ItemId != 0)
 		{
-			ItemId = _1.ItemId;
+			ItemId = p1.ItemId;
 		}
 		if (Buff_ == CommonFields.DefaultInts)
 		{
 			Buff_ = CommonFields.TempInts;
-			Buff_.Add(_1.Buff_);
+			Buff_.Add(p1.Buff_);
 			if (Buff_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1020,102 +1020,102 @@ public sealed class ConfigDataUnrealSeaLevelInfo : IMessage<ConfigDataUnrealSeaL
 		}
 		else
 		{
-			Buff_.Add(_1.Buff_);
+			Buff_.Add(p1.Buff_);
 		}
-		if (_1.UI != UnrealSeaUI.UnrealSeaUI_Default)
+		if (p1.UI != UnrealSeaUI.UnrealSeaUI_Default)
 		{
-			UI = _1.UI;
+			UI = p1.UI;
 		}
-		if (_1.CutInVideoBefId != 0)
+		if (p1.CutInVideoBefId != 0)
 		{
-			CutInVideoBefId = _1.CutInVideoBefId;
+			CutInVideoBefId = p1.CutInVideoBefId;
 		}
-		if (_1.CutInVideoId != 0)
+		if (p1.CutInVideoId != 0)
 		{
-			CutInVideoId = _1.CutInVideoId;
+			CutInVideoId = p1.CutInVideoId;
 		}
-		if (_1.ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_UnKnown)
+		if (p1.ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_UnKnown)
 		{
-			ShowType = _1.ShowType;
+			ShowType = p1.ShowType;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				Next = _1.ReadInt32();
+				Next = p1.ReadInt32();
 				break;
 			case 40u:
-				DialogBeforeId = _1.ReadInt32();
+				DialogBeforeId = p1.ReadInt32();
 				break;
 			case 48u:
-				DialogAfterId = _1.ReadInt32();
+				DialogAfterId = p1.ReadInt32();
 				break;
 			case 56u:
-				FirstEnergySuccess = _1.ReadInt32();
+				FirstEnergySuccess = p1.ReadInt32();
 				break;
 			case 64u:
-				EnergySuccess = _1.ReadInt32();
+				EnergySuccess = p1.ReadInt32();
 				break;
 			case 72u:
-				EnergyFail = _1.ReadInt32();
+				EnergyFail = p1.ReadInt32();
 				break;
 			case 80u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 88u:
-				FirstCharExp = _1.ReadInt32();
+				FirstCharExp = p1.ReadInt32();
 				break;
 			case 96u:
-				CharExp = _1.ReadInt32();
+				CharExp = p1.ReadInt32();
 				break;
 			case 104u:
-				FirstPlayerExp = _1.ReadInt32();
+				FirstPlayerExp = p1.ReadInt32();
 				break;
 			case 112u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 120u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			case 128u:
-				FirstRewardDropId = _1.ReadInt32();
+				FirstRewardDropId = p1.ReadInt32();
 				break;
 			case 136u:
-				CommonFirstRewardDropId = _1.ReadInt32();
+				CommonFirstRewardDropId = p1.ReadInt32();
 				break;
 			case 144u:
-				LoopStage = _1.ReadBool();
+				LoopStage = p1.ReadBool();
 				break;
 			case 152u:
-				ItemId = _1.ReadInt32();
+				ItemId = p1.ReadInt32();
 				break;
 			case 160u:
 			case 162u:
 				if (Buff_ == CommonFields.DefaultInts)
 				{
 					Buff_ = CommonFields.TempInts;
-					Buff_.AddEntriesFrom(_1, _repeated_Buff_codec);
+					Buff_.AddEntriesFrom(p1, _repeated_Buff_codec);
 					if (Buff_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1127,23 +1127,23 @@ public sealed class ConfigDataUnrealSeaLevelInfo : IMessage<ConfigDataUnrealSeaL
 				}
 				else
 				{
-					Buff_.AddEntriesFrom(_1, _repeated_Buff_codec);
+					Buff_.AddEntriesFrom(p1, _repeated_Buff_codec);
 				}
 				break;
 			case 168u:
-				UI_ = (UnrealSeaUI)_1.ReadEnum();
+				UI_ = (UnrealSeaUI)p1.ReadEnum();
 				break;
 			case 176u:
-				CutInVideoBefId = _1.ReadInt32();
+				CutInVideoBefId = p1.ReadInt32();
 				break;
 			case 184u:
-				CutInVideoId = _1.ReadInt32();
+				CutInVideoId = p1.ReadInt32();
 				break;
 			case 192u:
-				ShowType_ = (UnrealSeaLevelInfotShowType)_1.ReadEnum();
+				ShowType_ = (UnrealSeaLevelInfotShowType)p1.ReadEnum();
 				break;
 			case 202u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

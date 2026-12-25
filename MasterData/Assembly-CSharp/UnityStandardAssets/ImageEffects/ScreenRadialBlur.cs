@@ -35,7 +35,7 @@ public class ScreenRadialBlur : PostEffectsBase
 
 	public override bool CheckResources()
 	{
-		CheckSupport(_1: false);
+		CheckSupport(p1: false);
 		m_blurMaterial = CheckShaderAndCreateMaterial(m_blurShader, m_blurMaterial);
 		if (!m_isSupported)
 		{
@@ -66,30 +66,30 @@ public class ScreenRadialBlur : PostEffectsBase
 		}
 	}
 
-	public void StartScreenColorReverse(float _1, Vector2 _1, float _1)
+	public void StartScreenColorReverse(float p1, Vector2 p2, float p3)
 	{
-		m_duration = _1;
-		m_blurCenter = _1;
-		m_blurFactor = _1;
+		m_duration = p1;
+		m_blurCenter = p2;
+		m_blurFactor = p3;
 		m_isRunning = true;
 		enabled = true;
 	}
 
-	protected void OnRenderImage(RenderTexture _1, RenderTexture _1)
+	protected void OnRenderImage(RenderTexture p1, RenderTexture p2)
 	{
 		if (!CheckResources())
 		{
-			Graphics.Blit(_1, _1);
+			Graphics.Blit(p1, p2);
 		}
 		else if ((bool)m_blurMaterial)
 		{
 			m_blurMaterial.SetFloat("_BlurFactor", m_blurFactor);
 			m_blurMaterial.SetVector("_BlurCenter", m_blurCenter);
-			Graphics.Blit(_1, _1, m_blurMaterial);
+			Graphics.Blit(p1, p2, m_blurMaterial);
 		}
 		else
 		{
-			Graphics.Blit(_1, _1);
+			Graphics.Blit(p1, p2);
 		}
 	}
 }

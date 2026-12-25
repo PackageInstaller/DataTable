@@ -5,27 +5,27 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerChatBase
 {
-	bool _0024XND(ChatChannelType _1, out int _1);
+	bool _0024ZOD(ChatChannelType p1, out int p2);
 
-	void _0024yND(ChatChannelType _1, string _1 = null, string _1 = null);
+	void _0024apD(ChatChannelType p1, string p2 = null, string p3 = null);
 
-	DateTime _0024YND();
+	DateTime _0024ApD();
 
-	string _0024zND();
+	string _0024bpD();
 
-	bool _0024ZND();
+	bool _0024BpD();
 
-	bool _0024aoD();
+	bool _0024cpD();
 
-	void _0024AoD(int _1, DateTime _1, string _1 = "");
+	void _0024CpD(int p1, DateTime p2, string p3 = "");
 
-	void _0024boD();
+	void _0024dpD();
 
-	string _0024BoD();
+	string _0024DpD();
 
-	void _0024coD(string _1, int _1, string _1);
+	void _0024epD(string p1, int p2, string p3);
 
-	List<string> _0024CoD();
+	List<string> _0024EpD();
 
-	void _0024doD(string _1);
+	void _0024fpD(string p1);
 }

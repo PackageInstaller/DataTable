@@ -4,7 +4,7 @@ using System.Text;
 
 internal class Lexer
 {
-	private delegate bool StateHandler(FsmContext _1);
+	private delegate bool StateHandler(FsmContext p1);
 
 	private static int[] fsm_return_table;
 
@@ -69,7 +69,7 @@ internal class Lexer
 		PopulateFsmTables();
 	}
 
-	public Lexer(TextReader _1)
+	public Lexer(TextReader p1)
 	{
 		allow_comments = true;
 		allow_single_quoted_strings = true;
@@ -77,14 +77,14 @@ internal class Lexer
 		string_buffer = new StringBuilder(128);
 		state = 1;
 		end_of_input = false;
-		reader = _1;
+		reader = p1;
 		fsm_context = new FsmContext();
 		fsm_context.L = this;
 	}
 
-	private static int HexValue(int _1)
+	private static int HexValue(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 65:
 		case 97:
@@ -105,7 +105,7 @@ internal class Lexer
 		case 102:
 			return 15;
 		default:
-			return _1 - 48;
+			return p1 - 48;
 		}
 	}
 
@@ -125,15 +125,15 @@ internal class Lexer
 		};
 	}
 
-	private static char ProcessEscChar(int _1)
+	private static char ProcessEscChar(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 34:
 		case 39:
 		case 47:
 		case 92:
-			return Convert.ToChar(_1);
+			return Convert.ToChar(p1);
 		case 110:
 			return '\n';
 		case 116:
@@ -149,25 +149,25 @@ internal class Lexer
 		}
 	}
 
-	private static bool State1(FsmContext _1)
+	private static bool State1(FsmContext p1)
 	{
-		while (_1.L.GetChar())
+		while (p1.L.GetChar())
 		{
-			if (_1.L.input_char == 32 || (_1.L.input_char >= 9 && _1.L.input_char <= 13))
+			if (p1.L.input_char == 32 || (p1.L.input_char >= 9 && p1.L.input_char <= 13))
 			{
 				continue;
 			}
-			if (_1.L.input_char >= 49 && _1.L.input_char <= 57)
+			if (p1.L.input_char >= 49 && p1.L.input_char <= 57)
 			{
-				_1.L.string_buffer.Append((char)_1.L.input_char);
-				_1.NextState = 3;
+				p1.L.string_buffer.Append((char)p1.L.input_char);
+				p1.NextState = 3;
 				return true;
 			}
-			switch (_1.L.input_char)
+			switch (p1.L.input_char)
 			{
 			case 34:
-				_1.NextState = 19;
-				_1.Return = true;
+				p1.NextState = 19;
+				p1.Return = true;
 				return true;
 			case 44:
 			case 58:
@@ -175,41 +175,41 @@ internal class Lexer
 			case 93:
 			case 123:
 			case 125:
-				_1.NextState = 1;
-				_1.Return = true;
+				p1.NextState = 1;
+				p1.Return = true;
 				return true;
 			case 45:
-				_1.L.string_buffer.Append((char)_1.L.input_char);
-				_1.NextState = 2;
+				p1.L.string_buffer.Append((char)p1.L.input_char);
+				p1.NextState = 2;
 				return true;
 			case 48:
-				_1.L.string_buffer.Append((char)_1.L.input_char);
-				_1.NextState = 4;
+				p1.L.string_buffer.Append((char)p1.L.input_char);
+				p1.NextState = 4;
 				return true;
 			case 102:
-				_1.NextState = 12;
+				p1.NextState = 12;
 				return true;
 			case 110:
-				_1.NextState = 16;
+				p1.NextState = 16;
 				return true;
 			case 116:
-				_1.NextState = 9;
+				p1.NextState = 9;
 				return true;
 			case 39:
-				if (!_1.L.allow_single_quoted_strings)
+				if (!p1.L.allow_single_quoted_strings)
 				{
 					return false;
 				}
-				_1.L.input_char = 34;
-				_1.NextState = 23;
-				_1.Return = true;
+				p1.L.input_char = 34;
+				p1.NextState = 23;
+				p1.Return = true;
 				return true;
 			case 47:
-				if (!_1.L.allow_comments)
+				if (!p1.L.allow_comments)
 				{
 					return false;
 				}
-				_1.NextState = 25;
+				p1.NextState = 25;
 				return true;
 			default:
 				return false;
@@ -218,56 +218,56 @@ internal class Lexer
 		return true;
 	}
 
-	private static bool State2(FsmContext _1)
+	private static bool State2(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char >= 49 && _1.L.input_char <= 57)
+		p1.L.GetChar();
+		if (p1.L.input_char >= 49 && p1.L.input_char <= 57)
 		{
-			_1.L.string_buffer.Append((char)_1.L.input_char);
-			_1.NextState = 3;
+			p1.L.string_buffer.Append((char)p1.L.input_char);
+			p1.NextState = 3;
 			return true;
 		}
-		if (_1.L.input_char == 48)
+		if (p1.L.input_char == 48)
 		{
-			_1.L.string_buffer.Append((char)_1.L.input_char);
-			_1.NextState = 4;
+			p1.L.string_buffer.Append((char)p1.L.input_char);
+			p1.NextState = 4;
 			return true;
 		}
 		return false;
 	}
 
-	private static bool State3(FsmContext _1)
+	private static bool State3(FsmContext p1)
 	{
-		while (_1.L.GetChar())
+		while (p1.L.GetChar())
 		{
-			if (_1.L.input_char >= 48 && _1.L.input_char <= 57)
+			if (p1.L.input_char >= 48 && p1.L.input_char <= 57)
 			{
-				_1.L.string_buffer.Append((char)_1.L.input_char);
+				p1.L.string_buffer.Append((char)p1.L.input_char);
 				continue;
 			}
-			if (_1.L.input_char == 32 || (_1.L.input_char >= 9 && _1.L.input_char <= 13))
+			if (p1.L.input_char == 32 || (p1.L.input_char >= 9 && p1.L.input_char <= 13))
 			{
-				_1.Return = true;
-				_1.NextState = 1;
+				p1.Return = true;
+				p1.NextState = 1;
 				return true;
 			}
-			switch (_1.L.input_char)
+			switch (p1.L.input_char)
 			{
 			case 44:
 			case 93:
 			case 125:
-				_1.L.UngetChar();
-				_1.Return = true;
-				_1.NextState = 1;
+				p1.L.UngetChar();
+				p1.Return = true;
+				p1.NextState = 1;
 				return true;
 			case 46:
-				_1.L.string_buffer.Append((char)_1.L.input_char);
-				_1.NextState = 5;
+				p1.L.string_buffer.Append((char)p1.L.input_char);
+				p1.NextState = 5;
 				return true;
 			case 69:
 			case 101:
-				_1.L.string_buffer.Append((char)_1.L.input_char);
-				_1.NextState = 7;
+				p1.L.string_buffer.Append((char)p1.L.input_char);
+				p1.NextState = 7;
 				return true;
 			default:
 				return false;
@@ -276,78 +276,78 @@ internal class Lexer
 		return true;
 	}
 
-	private static bool State4(FsmContext _1)
+	private static bool State4(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char == 32 || (_1.L.input_char >= 9 && _1.L.input_char <= 13))
+		p1.L.GetChar();
+		if (p1.L.input_char == 32 || (p1.L.input_char >= 9 && p1.L.input_char <= 13))
 		{
-			_1.Return = true;
-			_1.NextState = 1;
+			p1.Return = true;
+			p1.NextState = 1;
 			return true;
 		}
-		switch (_1.L.input_char)
+		switch (p1.L.input_char)
 		{
 		case 44:
 		case 93:
 		case 125:
-			_1.L.UngetChar();
-			_1.Return = true;
-			_1.NextState = 1;
+			p1.L.UngetChar();
+			p1.Return = true;
+			p1.NextState = 1;
 			return true;
 		case 46:
-			_1.L.string_buffer.Append((char)_1.L.input_char);
-			_1.NextState = 5;
+			p1.L.string_buffer.Append((char)p1.L.input_char);
+			p1.NextState = 5;
 			return true;
 		case 69:
 		case 101:
-			_1.L.string_buffer.Append((char)_1.L.input_char);
-			_1.NextState = 7;
+			p1.L.string_buffer.Append((char)p1.L.input_char);
+			p1.NextState = 7;
 			return true;
 		default:
 			return false;
 		}
 	}
 
-	private static bool State5(FsmContext _1)
+	private static bool State5(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char >= 48 && _1.L.input_char <= 57)
+		p1.L.GetChar();
+		if (p1.L.input_char >= 48 && p1.L.input_char <= 57)
 		{
-			_1.L.string_buffer.Append((char)_1.L.input_char);
-			_1.NextState = 6;
+			p1.L.string_buffer.Append((char)p1.L.input_char);
+			p1.NextState = 6;
 			return true;
 		}
 		return false;
 	}
 
-	private static bool State6(FsmContext _1)
+	private static bool State6(FsmContext p1)
 	{
-		while (_1.L.GetChar())
+		while (p1.L.GetChar())
 		{
-			if (_1.L.input_char >= 48 && _1.L.input_char <= 57)
+			if (p1.L.input_char >= 48 && p1.L.input_char <= 57)
 			{
-				_1.L.string_buffer.Append((char)_1.L.input_char);
+				p1.L.string_buffer.Append((char)p1.L.input_char);
 				continue;
 			}
-			if (_1.L.input_char == 32 || (_1.L.input_char >= 9 && _1.L.input_char <= 13))
+			if (p1.L.input_char == 32 || (p1.L.input_char >= 9 && p1.L.input_char <= 13))
 			{
-				_1.Return = true;
-				_1.NextState = 1;
+				p1.Return = true;
+				p1.NextState = 1;
 				return true;
 			}
-			switch (_1.L.input_char)
+			switch (p1.L.input_char)
 			{
 			case 44:
 			case 93:
 			case 125:
-				_1.L.UngetChar();
-				_1.Return = true;
-				_1.NextState = 1;
+				p1.L.UngetChar();
+				p1.Return = true;
+				p1.NextState = 1;
 				return true;
 			case 69:
 			case 101:
-				_1.L.string_buffer.Append((char)_1.L.input_char);
-				_1.NextState = 7;
+				p1.L.string_buffer.Append((char)p1.L.input_char);
+				p1.NextState = 7;
 				return true;
 			default:
 				return false;
@@ -356,46 +356,46 @@ internal class Lexer
 		return true;
 	}
 
-	private static bool State7(FsmContext _1)
+	private static bool State7(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char >= 48 && _1.L.input_char <= 57)
+		p1.L.GetChar();
+		if (p1.L.input_char >= 48 && p1.L.input_char <= 57)
 		{
-			_1.L.string_buffer.Append((char)_1.L.input_char);
-			_1.NextState = 8;
+			p1.L.string_buffer.Append((char)p1.L.input_char);
+			p1.NextState = 8;
 			return true;
 		}
-		int num = _1.L.input_char;
+		int num = p1.L.input_char;
 		if (num == 43 || num == 45)
 		{
-			_1.L.string_buffer.Append((char)_1.L.input_char);
-			_1.NextState = 8;
+			p1.L.string_buffer.Append((char)p1.L.input_char);
+			p1.NextState = 8;
 			return true;
 		}
 		return false;
 	}
 
-	private static bool State8(FsmContext _1)
+	private static bool State8(FsmContext p1)
 	{
-		while (_1.L.GetChar())
+		while (p1.L.GetChar())
 		{
-			if (_1.L.input_char >= 48 && _1.L.input_char <= 57)
+			if (p1.L.input_char >= 48 && p1.L.input_char <= 57)
 			{
-				_1.L.string_buffer.Append((char)_1.L.input_char);
+				p1.L.string_buffer.Append((char)p1.L.input_char);
 				continue;
 			}
-			if (_1.L.input_char == 32 || (_1.L.input_char >= 9 && _1.L.input_char <= 13))
+			if (p1.L.input_char == 32 || (p1.L.input_char >= 9 && p1.L.input_char <= 13))
 			{
-				_1.Return = true;
-				_1.NextState = 1;
+				p1.Return = true;
+				p1.NextState = 1;
 				return true;
 			}
-			int num = _1.L.input_char;
+			int num = p1.L.input_char;
 			if (num == 44 || num == 93 || num == 125)
 			{
-				_1.L.UngetChar();
-				_1.Return = true;
-				_1.NextState = 1;
+				p1.L.UngetChar();
+				p1.Return = true;
+				p1.NextState = 1;
 				return true;
 			}
 			return false;
@@ -403,159 +403,159 @@ internal class Lexer
 		return true;
 	}
 
-	private static bool State9(FsmContext _1)
+	private static bool State9(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char == 114)
+		p1.L.GetChar();
+		if (p1.L.input_char == 114)
 		{
-			_1.NextState = 10;
+			p1.NextState = 10;
 			return true;
 		}
 		return false;
 	}
 
-	private static bool State10(FsmContext _1)
+	private static bool State10(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char == 117)
+		p1.L.GetChar();
+		if (p1.L.input_char == 117)
 		{
-			_1.NextState = 11;
+			p1.NextState = 11;
 			return true;
 		}
 		return false;
 	}
 
-	private static bool State11(FsmContext _1)
+	private static bool State11(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char == 101)
+		p1.L.GetChar();
+		if (p1.L.input_char == 101)
 		{
-			_1.Return = true;
-			_1.NextState = 1;
+			p1.Return = true;
+			p1.NextState = 1;
 			return true;
 		}
 		return false;
 	}
 
-	private static bool State12(FsmContext _1)
+	private static bool State12(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char == 97)
+		p1.L.GetChar();
+		if (p1.L.input_char == 97)
 		{
-			_1.NextState = 13;
+			p1.NextState = 13;
 			return true;
 		}
 		return false;
 	}
 
-	private static bool State13(FsmContext _1)
+	private static bool State13(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char == 108)
+		p1.L.GetChar();
+		if (p1.L.input_char == 108)
 		{
-			_1.NextState = 14;
+			p1.NextState = 14;
 			return true;
 		}
 		return false;
 	}
 
-	private static bool State14(FsmContext _1)
+	private static bool State14(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char == 115)
+		p1.L.GetChar();
+		if (p1.L.input_char == 115)
 		{
-			_1.NextState = 15;
+			p1.NextState = 15;
 			return true;
 		}
 		return false;
 	}
 
-	private static bool State15(FsmContext _1)
+	private static bool State15(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char == 101)
+		p1.L.GetChar();
+		if (p1.L.input_char == 101)
 		{
-			_1.Return = true;
-			_1.NextState = 1;
+			p1.Return = true;
+			p1.NextState = 1;
 			return true;
 		}
 		return false;
 	}
 
-	private static bool State16(FsmContext _1)
+	private static bool State16(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char == 117)
+		p1.L.GetChar();
+		if (p1.L.input_char == 117)
 		{
-			_1.NextState = 17;
+			p1.NextState = 17;
 			return true;
 		}
 		return false;
 	}
 
-	private static bool State17(FsmContext _1)
+	private static bool State17(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char == 108)
+		p1.L.GetChar();
+		if (p1.L.input_char == 108)
 		{
-			_1.NextState = 18;
+			p1.NextState = 18;
 			return true;
 		}
 		return false;
 	}
 
-	private static bool State18(FsmContext _1)
+	private static bool State18(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char == 108)
+		p1.L.GetChar();
+		if (p1.L.input_char == 108)
 		{
-			_1.Return = true;
-			_1.NextState = 1;
+			p1.Return = true;
+			p1.NextState = 1;
 			return true;
 		}
 		return false;
 	}
 
-	private static bool State19(FsmContext _1)
+	private static bool State19(FsmContext p1)
 	{
-		while (_1.L.GetChar())
+		while (p1.L.GetChar())
 		{
-			switch (_1.L.input_char)
+			switch (p1.L.input_char)
 			{
 			case 34:
-				_1.L.UngetChar();
-				_1.Return = true;
-				_1.NextState = 20;
+				p1.L.UngetChar();
+				p1.Return = true;
+				p1.NextState = 20;
 				return true;
 			case 92:
-				_1.StateStack = 19;
-				_1.NextState = 21;
+				p1.StateStack = 19;
+				p1.NextState = 21;
 				return true;
 			}
-			_1.L.string_buffer.Append((char)_1.L.input_char);
+			p1.L.string_buffer.Append((char)p1.L.input_char);
 		}
 		return true;
 	}
 
-	private static bool State20(FsmContext _1)
+	private static bool State20(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char == 34)
+		p1.L.GetChar();
+		if (p1.L.input_char == 34)
 		{
-			_1.Return = true;
-			_1.NextState = 1;
+			p1.Return = true;
+			p1.NextState = 1;
 			return true;
 		}
 		return false;
 	}
 
-	private static bool State21(FsmContext _1)
+	private static bool State21(FsmContext p1)
 	{
-		_1.L.GetChar();
-		switch (_1.L.input_char)
+		p1.L.GetChar();
+		switch (p1.L.input_char)
 		{
 		case 117:
-			_1.NextState = 22;
+			p1.NextState = 22;
 			return true;
 		case 34:
 		case 39:
@@ -566,30 +566,30 @@ internal class Lexer
 		case 110:
 		case 114:
 		case 116:
-			_1.L.string_buffer.Append(ProcessEscChar(_1.L.input_char));
-			_1.NextState = _1.StateStack;
+			p1.L.string_buffer.Append(ProcessEscChar(p1.L.input_char));
+			p1.NextState = p1.StateStack;
 			return true;
 		default:
 			return false;
 		}
 	}
 
-	private static bool State22(FsmContext _1)
+	private static bool State22(FsmContext p1)
 	{
 		int num = 0;
 		int num2 = 4096;
-		_1.L.unichar = 0;
-		while (_1.L.GetChar())
+		p1.L.unichar = 0;
+		while (p1.L.GetChar())
 		{
-			if ((_1.L.input_char >= 48 && _1.L.input_char <= 57) || (_1.L.input_char >= 65 && _1.L.input_char <= 70) || (_1.L.input_char >= 97 && _1.L.input_char <= 102))
+			if ((p1.L.input_char >= 48 && p1.L.input_char <= 57) || (p1.L.input_char >= 65 && p1.L.input_char <= 70) || (p1.L.input_char >= 97 && p1.L.input_char <= 102))
 			{
-				_1.L.unichar += HexValue(_1.L.input_char) * num2;
+				p1.L.unichar += HexValue(p1.L.input_char) * num2;
 				num++;
 				num2 /= 16;
 				if (num == 4)
 				{
-					_1.L.string_buffer.Append(Convert.ToChar(_1.L.unichar));
-					_1.NextState = _1.StateStack;
+					p1.L.string_buffer.Append(Convert.ToChar(p1.L.unichar));
+					p1.NextState = p1.StateStack;
 					return true;
 				}
 				continue;
@@ -599,94 +599,94 @@ internal class Lexer
 		return true;
 	}
 
-	private static bool State23(FsmContext _1)
+	private static bool State23(FsmContext p1)
 	{
-		while (_1.L.GetChar())
+		while (p1.L.GetChar())
 		{
-			switch (_1.L.input_char)
+			switch (p1.L.input_char)
 			{
 			case 39:
-				_1.L.UngetChar();
-				_1.Return = true;
-				_1.NextState = 24;
+				p1.L.UngetChar();
+				p1.Return = true;
+				p1.NextState = 24;
 				return true;
 			case 92:
-				_1.StateStack = 23;
-				_1.NextState = 21;
+				p1.StateStack = 23;
+				p1.NextState = 21;
 				return true;
 			}
-			_1.L.string_buffer.Append((char)_1.L.input_char);
+			p1.L.string_buffer.Append((char)p1.L.input_char);
 		}
 		return true;
 	}
 
-	private static bool State24(FsmContext _1)
+	private static bool State24(FsmContext p1)
 	{
-		_1.L.GetChar();
-		if (_1.L.input_char == 39)
+		p1.L.GetChar();
+		if (p1.L.input_char == 39)
 		{
-			_1.L.input_char = 34;
-			_1.Return = true;
-			_1.NextState = 1;
+			p1.L.input_char = 34;
+			p1.Return = true;
+			p1.NextState = 1;
 			return true;
 		}
 		return false;
 	}
 
-	private static bool State25(FsmContext _1)
+	private static bool State25(FsmContext p1)
 	{
-		_1.L.GetChar();
-		switch (_1.L.input_char)
+		p1.L.GetChar();
+		switch (p1.L.input_char)
 		{
 		case 42:
-			_1.NextState = 27;
+			p1.NextState = 27;
 			return true;
 		case 47:
-			_1.NextState = 26;
+			p1.NextState = 26;
 			return true;
 		default:
 			return false;
 		}
 	}
 
-	private static bool State26(FsmContext _1)
+	private static bool State26(FsmContext p1)
 	{
-		while (_1.L.GetChar())
+		while (p1.L.GetChar())
 		{
-			if (_1.L.input_char == 10)
+			if (p1.L.input_char == 10)
 			{
-				_1.NextState = 1;
+				p1.NextState = 1;
 				return true;
 			}
 		}
 		return true;
 	}
 
-	private static bool State27(FsmContext _1)
+	private static bool State27(FsmContext p1)
 	{
-		while (_1.L.GetChar())
+		while (p1.L.GetChar())
 		{
-			if (_1.L.input_char == 42)
+			if (p1.L.input_char == 42)
 			{
-				_1.NextState = 28;
+				p1.NextState = 28;
 				return true;
 			}
 		}
 		return true;
 	}
 
-	private static bool State28(FsmContext _1)
+	private static bool State28(FsmContext p1)
 	{
-		while (_1.L.GetChar())
+		while (p1.L.GetChar())
 		{
-			if (_1.L.input_char != 42)
+			if (p1.L.input_char != 42)
 			{
-				if (_1.L.input_char == 47)
+				if (p1.L.input_char == 47)
 				{
-					_1.NextState = 1;
+					p1.NextState = 1;
 					return true;
 				}
-				_1.NextState = 27;
+				p1.NextState = 27;
 				return true;
 			}
 		}

@@ -5,43 +5,43 @@ namespace BlackJack.ProjectU.Battle;
 
 public class ModeOfSelectSkillSecondTarget : ModeOfSelectSkillTarget
 {
-	public override void Process(BattleModeHandler _1, Grid2D _1)
+	public override void Process(BattleModeHandler p1, Grid2D p2)
 	{
-		if (Grid2D._0024bfb(_1.SkillTarget, Grid2D.Null))
+		if (Grid2D._0024hFb(p1.SkillTarget, Grid2D.Null))
 		{
 			Debug.LogError("第一个英灵都没有选");
-			_1.SetUIState2SelectSkillTarget(_1.CastSkillInfo);
+			p1.SetUIState2SelectSkillTarget(p1.CastSkillInfo);
 			return;
 		}
-		if (!BattleHelper._0024Avb(_1.CastSkillInfo))
+		if (!BattleHelper._0024iVb(p1.CastSkillInfo))
 		{
 			Debug.LogError("非双目标技能，不应该进入此模式");
-			_1.SetUIState2Default();
+			p1.SetUIState2Default();
 			return;
 		}
-		if (Grid2D._0024bfb(_1.SkillTarget, _1))
+		if (Grid2D._0024hFb(p1.SkillTarget, p2))
 		{
-			Debug.Log($"点击到已选择的第一目标格子 clickGrid:{_1}");
+			Debug.Log($"点击到已选择的第一目标格子 clickGrid:{p2}");
 			return;
 		}
-		if (_1.SouShenCardTargetData == null)
+		if (p1.SouShenCardTargetData == null)
 		{
 			Debug.Log("modeHandler.SouShenCardTargetData 数据错误");
 			return;
 		}
-		Grid2D firstTarget = _1.SouShenCardTargetData.FirstTarget;
-		BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024YwA(firstTarget);
-		List<BattleGridInfo4Select> list = _1.CastSkillInfo._0024VeA(battleGrid);
-		int num = list.FindIndex((BattleGridInfo4Select battleGridInfo4Select) => Grid2D._0024bfb(battleGridInfo4Select.m_battleGrid._0024DH(), _1));
+		Grid2D firstTarget = p1.SouShenCardTargetData.FirstTarget;
+		BattleGrid p3 = Singleton<BattleManager>.Instance.mainBattle._0024SWA(firstTarget);
+		List<BattleGridInfo4Select> list = p1.CastSkillInfo._0024aEA(p3);
+		int num = list.FindIndex((BattleGridInfo4Select battleGridInfo4Select) => Grid2D._0024hFb(battleGridInfo4Select.m_battleGrid._0024DH(), p2));
 		if (num != -1 && list.get_Item(num).m_selectable)
 		{
-			_1.SetUIState2ConfirmSkill(_1);
+			p1.SetUIState2ConfirmSkill(p2);
 			return;
 		}
-		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1, _1: true);
-		if ((actor == null || _1.ActionActor._0024DTb(actor)) && (actor == null || actor.IsVisible) && IsSelectActor(_1, actor, list, ref _1))
+		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(p2, p2: true);
+		if ((actor == null || p1.ActionActor._0024lub(actor)) && (actor == null || actor.IsVisible) && IsSelectActor(p1, actor, list, ref p2))
 		{
-			_1.SetUIState2ConfirmSkill(_1);
+			p1.SetUIState2ConfirmSkill(p2);
 		}
 	}
 }

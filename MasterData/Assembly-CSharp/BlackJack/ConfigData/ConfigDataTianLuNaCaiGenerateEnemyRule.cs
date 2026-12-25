@@ -95,14 +95,14 @@ public sealed class ConfigDataTianLuNaCaiGenerateEnemyRule : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTianLuNaCaiGenerateEnemyRule(ConfigDataTianLuNaCaiGenerateEnemyRule _1)
+	public ConfigDataTianLuNaCaiGenerateEnemyRule(ConfigDataTianLuNaCaiGenerateEnemyRule p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		StageOneTotalHP_ = _1.StageOneTotalHP_;
-		StageTwoTotalHp_ = _1.StageTwoTotalHp_;
-		StageThreeTotalHp_ = _1.StageThreeTotalHp_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		StageOneTotalHP_ = p1.StageOneTotalHP_;
+		StageTwoTotalHp_ = p1.StageTwoTotalHp_;
+		StageThreeTotalHp_ = p1.StageThreeTotalHp_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataTianLuNaCaiGenerateEnemyRule : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTianLuNaCaiGenerateEnemyRule);
+		return Equals(p1 as ConfigDataTianLuNaCaiGenerateEnemyRule);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTianLuNaCaiGenerateEnemyRule _1)
+	public bool Equals(ConfigDataTianLuNaCaiGenerateEnemyRule p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (StageOneTotalHP != _1.StageOneTotalHP)
+		if (StageOneTotalHP != p1.StageOneTotalHP)
 		{
 			return false;
 		}
-		if (StageTwoTotalHp != _1.StageTwoTotalHp)
+		if (StageTwoTotalHp != p1.StageTwoTotalHp)
 		{
 			return false;
 		}
-		if (StageThreeTotalHp != _1.StageThreeTotalHp)
+		if (StageThreeTotalHp != p1.StageThreeTotalHp)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataTianLuNaCaiGenerateEnemyRule : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (StageOneTotalHP != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(StageOneTotalHP);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(StageOneTotalHP);
 		}
 		if (StageTwoTotalHp != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StageTwoTotalHp);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StageTwoTotalHp);
 		}
 		if (StageThreeTotalHp != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(StageThreeTotalHp);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(StageThreeTotalHp);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataTianLuNaCaiGenerateEnemyRule : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTianLuNaCaiGenerateEnemyRule _1)
+	public void MergeFrom(ConfigDataTianLuNaCaiGenerateEnemyRule p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.StageOneTotalHP != 0)
+			if (p1.StageOneTotalHP != 0)
 			{
-				StageOneTotalHP = _1.StageOneTotalHP;
+				StageOneTotalHP = p1.StageOneTotalHP;
 			}
-			if (_1.StageTwoTotalHp != 0)
+			if (p1.StageTwoTotalHp != 0)
 			{
-				StageTwoTotalHp = _1.StageTwoTotalHp;
+				StageTwoTotalHp = p1.StageTwoTotalHp;
 			}
-			if (_1.StageThreeTotalHp != 0)
+			if (p1.StageThreeTotalHp != 0)
 			{
-				StageThreeTotalHp = _1.StageThreeTotalHp;
+				StageThreeTotalHp = p1.StageThreeTotalHp;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				StageOneTotalHP = _1.ReadInt32();
+				StageOneTotalHP = p1.ReadInt32();
 				break;
 			case 32u:
-				StageTwoTotalHp = _1.ReadInt32();
+				StageTwoTotalHp = p1.ReadInt32();
 				break;
 			case 40u:
-				StageThreeTotalHp = _1.ReadInt32();
+				StageThreeTotalHp = p1.ReadInt32();
 				break;
 			}
 		}

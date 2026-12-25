@@ -1,14 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""《天地劫：幽城再临》CodePhil (CDPH) 热更程序集纯 Python 解密、PE 重建与 ilspycmd 反编译模块。
-
-核心能力：
-1. 内置与 libil2cpp.so (sub_2DA4E24) 256/256 操作码 100% 比特等价的纯 Python CodePhil VM，
-   无需依赖 libil2cpp.so 或 Unicorn 即可独立解密 CDPH 容器；
-2. 针对固定 (prog, key) 预编译字节码指令，高速解密 #~ / #Strings / #Blob / #US / TypeDef / IL 方法体，
-   重建标准 .NET PE/CLI 头输出可反编译的 Assembly-CSharp.dll；
-3. 自动调用 ilspycmd -r <dll_dir> --nested-directories -p 反编译至 MasterData/Assembly-CSharp/。
-"""
 from __future__ import annotations
 
 import shutil
@@ -28,6 +17,8 @@ from KalpaCommon import (
     load_json_file,
     save_json_file,
 )
+
+import KalpaObfuz
 
 
 def _u32(x: int) -> int:
@@ -666,10 +657,15 @@ def decrypt_and_decompile_hotupdate_dll(
     dll_ref_dir: Optional[Path] = None,
     force: bool = False,
     decompile: bool = True,
+    obfuz_deobf: bool = True,
 ) -> Optional[Path]:
     """
     解密重建 HotUpdate/Default/StandaloneWindows64/Assembly-CSharp.dll.bytes，
-    并使用 ilspycmd -r <dll_ref_dir> 反编译至 MasterData/Assembly-CSharp/。
+    生成 Obfuz 可读版本（参数名修复 + 包装类/接口方法名恢复），并反编译至 MasterData/Assembly-CSharp/。
+
+    原始重建 DLL 保留在 MasterData/HotFix/Assembly-CSharp.dll；
+    可读 DLL 为 Assembly-CSharp.readable.dll，恢复名映射为 Assembly-CSharp.readable.names.json。
+    obfuz_deobf=False 时退回旧行为：直接反编译原始重建 DLL。
     """
     if not hotupdate_dll_bytes.is_file():
         console.print(f"[yellow]⚠ 未找到热更程序集 {hotupdate_dll_bytes}，跳过反编译[/yellow]")
@@ -680,10 +676,13 @@ def decrypt_and_decompile_hotupdate_dll(
     csharp_dir = master_root / HOTFIX_CSHARP_SUBDIR
     state_path = master_root / HOTFIX_STATE_FILE
     rebuilt_dll = hotfix_dir / "Assembly-CSharp.dll"
+    readable_dll = hotfix_dir / KalpaObfuz.READABLE_DLL_NAME
+    names_path = hotfix_dir / KalpaObfuz.RECOVERED_NAMES_NAME
 
     src_size = hotupdate_dll_bytes.stat().st_size
     src_md5 = file_md5(hotupdate_dll_bytes)
     state = {} if force else load_json_file(state_path)
+    prev_obfuz_enabled = bool(state.get("obfuz_enabled", False))
 
     dll_up_to_date = (
         not force
@@ -723,6 +722,34 @@ def decrypt_and_decompile_hotupdate_dll(
     if not decompile:
         return rebuilt_dll
 
+    # Obfuz 参数名修复：生成 readable DLL（不覆盖原始重建 DLL）
+    if obfuz_deobf:
+        readable_valid = (
+            not force
+            and readable_dll.is_file()
+            and state.get("source_md5") == src_md5
+            and state.get("obfuz_enabled") is True
+            and state.get("obfuz_version") == KalpaObfuz.DEOBF_VERSION
+            and state.get("obfuz_stage") in ("params", "names")
+        )
+        if not readable_valid:
+            t_obf = time.time()
+            console.print(
+                f"[bold cyan]正在修复 Obfuz 参数名并生成可读 DLL:[/bold cyan] {readable_dll.name} ..."
+            )
+            stats = KalpaObfuz.deobfuscate_dll(rebuilt_dll, readable_dll, None)
+            state.update({
+                "obfuz_enabled": True,
+                "obfuz_version": KalpaObfuz.DEOBF_VERSION,
+                "obfuz_stage": "params",
+                "obfuz_names": 0,
+                "readable_size": readable_dll.stat().st_size,
+            })
+            save_json_file(state_path, state)
+            console.print(
+                f"[bold green]✓ Obfuz 参数名修复完成[/bold green] "
+                f"({stats['params_fixed']} 个参数, 耗时 {time.time() - t_obf:.1f}s) -> {readable_dll}"
+            )
     ilspy = shutil.which("ilspycmd")
     if not ilspy:
         console.print("[yellow]⚠ 未检测到 ilspycmd，跳过热更 DLL 反编译（已保留解密后 .dll）[/yellow]")
@@ -734,30 +761,116 @@ def decrypt_and_decompile_hotupdate_dll(
         and state.get("decompiled")
         and csharp_dir.is_dir()
         and any(csharp_dir.glob("*.csproj"))
+        and prev_obfuz_enabled == bool(obfuz_deobf)
+        and (
+            not obfuz_deobf
+            or (
+                state.get("obfuz_version") == KalpaObfuz.DEOBF_VERSION
+                and state.get("obfuz_stage") == "names"
+                and readable_dll.is_file()
+            )
+        )
     )
     if decompiled_ok:
         console.print(f"[green]✓ 热更 C# 源码已是最新，跳过反编译:[/green] {csharp_dir}")
         return rebuilt_dll
 
+    if obfuz_deobf:
+        # 重新反编译时始终从“仅有参数名修复”的 readable DLL 开始，
+        # 这样反编译后可以重新从当前版本树恢复方法名。
+        if (
+            state.get("obfuz_stage") != "params"
+            or not readable_dll.is_file()
+            or state.get("source_md5") != src_md5
+        ):
+            stats = KalpaObfuz.deobfuscate_dll(rebuilt_dll, readable_dll, None)
+            state.update({
+                "obfuz_enabled": True,
+                "obfuz_version": KalpaObfuz.DEOBF_VERSION,
+                "obfuz_stage": "params",
+                "obfuz_names": 0,
+                "readable_size": readable_dll.stat().st_size,
+            })
+            save_json_file(state_path, state)
+            console.print(
+                f"[cyan]Obfuz 参数名已就绪[/cyan] ({stats['params_fixed']} 个) -> {readable_dll}"
+            )
+        decompile_src = readable_dll
+    else:
+        decompile_src = rebuilt_dll
+
     if csharp_dir.is_dir():
         shutil.rmtree(csharp_dir, ignore_errors=True)
     csharp_dir.mkdir(parents=True, exist_ok=True)
+    state["decompiled"] = False
+    save_json_file(state_path, state)
 
     cmd = [ilspy, "-p", "--nested-directories", "--disable-updatecheck"]
     if ref_dir.is_dir():
         cmd.extend(["-r", str(ref_dir)])
         console.print(
-            f"[bold cyan]正在调用 ilspycmd 反编译 {rebuilt_dll.name}[/bold cyan] "
+            f"[bold cyan]正在调用 ilspycmd 反编译 {decompile_src.name}[/bold cyan] "
             f"(依赖目录: {ref_dir}) -> {csharp_dir} ..."
         )
     else:
-        console.print(f"[bold cyan]正在调用 ilspycmd 反编译 {rebuilt_dll.name}[/bold cyan] -> {csharp_dir} ...")
-    cmd.extend(["-o", str(csharp_dir), str(rebuilt_dll)])
+        console.print(f"[bold cyan]正在调用 ilspycmd 反编译 {decompile_src.name}[/bold cyan] -> {csharp_dir} ...")
+    cmd.extend(["-o", str(csharp_dir), str(decompile_src)])
 
     t1 = time.time()
     res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, check=False)
     cs_count = sum(1 for _ in csharp_dir.rglob("*.cs"))
     if res.returncode == 0 or cs_count > 0:
+        if obfuz_deobf:
+            try:
+                recovered = KalpaObfuz.recover_names_from_tree(csharp_dir)
+                if recovered.get("count"):
+                    collisions = KalpaObfuz.find_name_collisions(readable_dll, recovered.get("names"))
+                    if collisions:
+                        collision_set = set(collisions)
+                        recovered["names"] = {
+                            k: v for k, v in recovered["names"].items() if k not in collision_set
+                        }
+                        recovered["count"] = len(recovered["names"])
+                        recovered["skipped_collisions"] = collisions
+                        console.print(
+                            f"[yellow]⚠ Obfuz 有 {len(collisions)} 个方法名与非方法符号重名，已跳过其回填: "
+                            f"{', '.join(collisions[:5])}{' ...' if len(collisions) > 5 else ''}[/yellow]"
+                        )
+                KalpaObfuz.save_recovered_names(names_path, recovered)
+                tree_stats = {"files_changed": 0, "tokens_changed": 0}
+                if recovered.get("count"):
+                    tree_stats = KalpaObfuz.apply_name_map_to_tree(csharp_dir, recovered)
+                    if tree_stats.get("tokens_changed", 0) == 0:
+                        raise RuntimeError("恢复名在反编译树中未匹配到 _0024 标识符")
+                    KalpaObfuz.deobfuscate_dll(rebuilt_dll, readable_dll, recovered["names"])
+                    state["readable_size"] = readable_dll.stat().st_size
+                state.update({
+                    "obfuz_enabled": True,
+                    "obfuz_version": KalpaObfuz.DEOBF_VERSION,
+                    "obfuz_stage": "names",
+                    "obfuz_names": int(recovered.get("count", 0)),
+                    "obfuz_names_file": names_path.name,
+                    "obfuz_tree_files": int(tree_stats.get("files_changed", 0)),
+                    "obfuz_tree_tokens": int(tree_stats.get("tokens_changed", 0)),
+                })
+                if recovered.get("count"):
+                    console.print(
+                        f"[bold green]✓ Obfuz 方法名恢复完成[/bold green] "
+                        f"({recovered.get('count')} 个方法名, 树中替换 {tree_stats.get('tokens_changed')} 处/"
+                        f"{tree_stats.get('files_changed')} 个文件) -> {names_path.name}"
+                    )
+                else:
+                    console.print("[cyan]Obfuz 方法名恢复: 未找到薄包装委派，仅保留参数名修复[/cyan]")
+            except Exception as exc:  # noqa: BLE001
+                console.print(
+                    f"[yellow]⚠ Obfuz 方法名恢复/回填失败: {exc}；保留已修复参数名的反编译树[/yellow]"
+                )
+                state["obfuz_stage"] = "params"
+                state["obfuz_names"] = 0
+        else:
+            state["obfuz_enabled"] = False
+            state["obfuz_stage"] = "disabled"
+            state["obfuz_names"] = 0
         state["decompiled"] = True
         state["cs_files"] = cs_count
         state["ref_dir"] = str(ref_dir) if ref_dir.is_dir() else ""

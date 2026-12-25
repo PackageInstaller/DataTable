@@ -10,7 +10,7 @@ public class GuideActionShowHintNextClick : GuideAction
 	{
 		int param = GetParam<int>(0);
 		Debug.Log($"StartGuide: ShowHintNextClick {param}");
-		Singleton<EventManager>.Instance._0024VNb(EventID.GuideHintShowNextClick, param);
+		Singleton<EventManager>.Instance._0024BOb(EventID.GuideHintShowNextClick, param);
 		End();
 	}
 }

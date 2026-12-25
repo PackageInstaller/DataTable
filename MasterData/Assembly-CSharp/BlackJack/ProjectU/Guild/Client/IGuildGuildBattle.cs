@@ -7,29 +7,29 @@ namespace BlackJack.ProjectU.Guild.Client;
 
 public interface IGuildGuildBattle : IGuildGuildBattleBase
 {
-	void OnGuildBattleApplyAck(bool _1);
+	void OnGuildBattleApplyAck(bool p1);
 
-	void OnGuildBattleSetAutoApplyAck(bool _1, bool _1);
+	void OnGuildBattleSetAutoApplyAck(bool p1, bool p2);
 
-	void OnGuildBattleSetDefFormationInfoAck(GuildBattleDefFormationSimpleInfo _1);
+	void OnGuildBattleSetDefFormationInfoAck(GuildBattleDefFormationSimpleInfo p1);
 
-	void OnGuildBattleDefFormationInfoGetAck(ulong _1, GuildBattleAttackIndexInfo _1, List<GuildBattleDefFormationSimpleInfo> _1);
+	void OnGuildBattleDefFormationInfoGetAck(ulong p1, GuildBattleAttackIndexInfo p2, List<GuildBattleDefFormationSimpleInfo> p3);
 
-	void OnGuildBattleResetDefFormationInfoAck(int _1);
+	void OnGuildBattleResetDefFormationInfoAck(int p1);
 
-	void OnGuildBattleSwapDefFormationIndexAck(int _1, int _1);
+	void OnGuildBattleSwapDefFormationIndexAck(int p1, int p2);
 
-	void OnGuildBattleOrderDefFormationAck(List<GuildBattleDefFormationSimpleInfo> _1);
+	void OnGuildBattleOrderDefFormationAck(List<GuildBattleDefFormationSimpleInfo> p1);
 
-	void OnGuildBattleAttackFormationFinishAck(string _1, int _1, List<int> _1, GuildBattleAttackFormationFinishInterfaceInfo _1);
+	void OnGuildBattleAttackFormationFinishAck(string p1, int p2, List<int> p3, GuildBattleAttackFormationFinishInterfaceInfo p4);
 
-	void OnGuildBattlePVEFinishAck(string _1, int _1, List<int> _1, GuildBattlePVEFinishInterfaceInfo _1);
+	void OnGuildBattlePVEFinishAck(string p1, int p2, List<int> p3, GuildBattlePVEFinishInterfaceInfo p4);
 
-	void OnGuildBattleUrgeAttackAck(string _1);
+	void OnGuildBattleUrgeAttackAck(string p1);
 
 	void OnGuildBattleAutoUrgeAttackAck();
 
-	void OnGuildBattleSetAttackInstructionAck(ulong _1, int _1);
+	void OnGuildBattleSetAttackInstructionAck(ulong p1, int p2);
 
 	GuildBattleEntityStaticInfo GetGuildBattleEntityStaticInfo();
 
@@ -41,11 +41,11 @@ public interface IGuildGuildBattle : IGuildGuildBattleBase
 
 	bool InBattle();
 
-	bool CanGuildBattleSetDefFormationAtIndex(string _1, int _1, out int _1);
+	bool CanGuildBattleSetDefFormationAtIndex(string p1, int p2, out int p3);
 
-	bool CanGuildBattleSimulateAttackFormationStart(int _1, out int _1);
+	bool CanGuildBattleSimulateAttackFormationStart(int p1, out int p2);
 
 	List<GuildBattleReportInfo> GetAllBattleReports();
 
-	void OnGuildBattlePveSweepAck(string _1, int _1, int _1, int _1, int _1);
+	void OnGuildBattlePveSweepAck(string p1, int p2, int p3, int p4, int p5);
 }

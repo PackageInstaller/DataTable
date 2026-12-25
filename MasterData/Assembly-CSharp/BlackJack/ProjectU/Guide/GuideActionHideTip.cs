@@ -9,7 +9,7 @@ public class GuideActionHideTip : GuideAction
 	protected override void OnHandle()
 	{
 		Debug.Log("StartGuide: HideTip");
-		Singleton<EventManager>.Instance._0024vNb(EventID.GuideTipHide);
+		Singleton<EventManager>.Instance._0024bOb(EventID.GuideTipHide);
 		End();
 	}
 }

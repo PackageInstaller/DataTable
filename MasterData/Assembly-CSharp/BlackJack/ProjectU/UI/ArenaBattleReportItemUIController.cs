@@ -80,19 +80,19 @@ public class ArenaBattleReportItemUIController : UIControllerBase
 		SetButtonClickListener("m_openButton", OnOpenButtonClick);
 	}
 
-	public void UpdateView(ArenaBattleReportInfoWrap _1, int _1)
+	public void UpdateView(ArenaBattleReportInfoWrap p1, int p2)
 	{
-		m_arenaBattleReport = _1;
+		m_arenaBattleReport = p1;
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext))
 		{
 			return;
 		}
-		if (m_arenaBattleReport.ReportInfo.AttackerInfo.UserId == projectUPlayerContext.GamePlayer._0024ojD())
+		if (m_arenaBattleReport.ReportInfo.AttackerInfo.UserId == projectUPlayerContext.GamePlayer._0024qkD())
 		{
 			int gotArenaPoints = m_arenaBattleReport.ReportInfo.AttackerInfo.GotArenaPoints;
 			ShowInfo(m_arenaBattleReport.ReportInfo.DefenderInfo.Name, m_arenaBattleReport.ReportInfo.DefenderInfo.Level, gotArenaPoints);
 			m_resultUIState.SetToUIStateExtra((gotArenaPoints > 0) ? "AttackWin" : "AttackLose");
-			m_revengeButton.SetActiveSafely(_1: false);
+			m_revengeButton.SetActiveSafely(p2: false);
 			UIUtility.SetPlayerHeadIcon(m_arenaBattleReport.ReportInfo.DefenderInfo.HeadIcon, m_headIcon, m_rarityImage, m_heroFrameDummy);
 			UIUtility.SetPlayerNameplate(m_nameTagDummy, m_arenaBattleReport.ReportInfo.DefenderInfo.EquipTitle);
 		}
@@ -106,50 +106,50 @@ public class ArenaBattleReportItemUIController : UIControllerBase
 			case ArenaBattleReportStatus.Defend:
 				if (gotArenaPoints2 < 0)
 				{
-					m_revengeButton.SetActiveSafely(_1: true);
+					m_revengeButton.SetActiveSafely(p2: true);
 					m_revengeButtonUIState.SetToUIStateExtra("Normal");
 					m_revengeButton.enabled = true;
 				}
 				else
 				{
-					m_revengeButton.SetActiveSafely(_1: false);
+					m_revengeButton.SetActiveSafely(p2: false);
 				}
 				break;
 			case ArenaBattleReportStatus.Revenged:
-				m_revengeButton.SetActiveSafely(_1: true);
+				m_revengeButton.SetActiveSafely(p2: true);
 				m_revengeButtonUIState.SetToUIStateExtra("Grey");
 				m_revengeButton.enabled = false;
 				break;
 			case ArenaBattleReportStatus.Attack:
 			case ArenaBattleReportStatus.RevengeDefend:
-				m_revengeButton.SetActiveSafely(_1: false);
+				m_revengeButton.SetActiveSafely(p2: false);
 				break;
 			}
 			UIUtility.SetPlayerHeadIcon(m_arenaBattleReport.ReportInfo.AttackerInfo.HeadIcon, m_headIcon, m_rarityImage, m_heroFrameDummy);
 			UIUtility.SetPlayerNameplate(m_nameTagDummy, m_arenaBattleReport.ReportInfo.AttackerInfo.EquipTitle);
 		}
 		ShowTime(m_arenaBattleReport.ReportInfo.CreateTime);
-		m_bgUIState.SetToUIStateExtra((_1 % 2 == 0) ? "One" : "Two");
+		m_bgUIState.SetToUIStateExtra((p2 % 2 == 0) ? "One" : "Two");
 		m_shareButton.SetActiveSafely(m_arenaBattleReport.ReportInfo.BattleReportVersion == ConfigDataLoader.Instance.GetConfigDataVersionInfo(3).Value);
 		m_openUIState.SetToUIStateExtra(m_arenaBattleReport.OpenBoxFlag ? "Down" : "Up");
 		m_buttonGroup.SetActiveSafely(m_arenaBattleReport.OpenBoxFlag);
 	}
 
-	private void ShowInfo(string _1, int _1, int _1)
+	private void ShowInfo(string p1, int p2, int p3)
 	{
-		m_nameValue.text = _1;
-		m_levelValue.text = _1.ToString();
-		m_raputationChangeValue.text = string.Format("{0}{1}", (_1 >= 0) ? "+" : "", _1);
+		m_nameValue.text = p1;
+		m_levelValue.text = p2.ToString();
+		m_raputationChangeValue.text = string.Format("{0}{1}", (p3 >= 0) ? "+" : "", p3);
 	}
 
-	private void ShowTime(long _1)
+	private void ShowTime(long p1)
 	{
 		DateTime dateTime = DateTime.Now;
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			dateTime = projectUPlayerContext.GamePlayer._0024NTd();
+			dateTime = projectUPlayerContext.GamePlayer._0024PUd();
 		}
-		m_timeValue.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaReportTimeFormatText), UIUtility.TimeSpanToString(dateTime - new DateTime(_1)));
+		m_timeValue.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ArenaReportTimeFormatText), UIUtility.TimeSpanToString(dateTime - new DateTime(p1)));
 	}
 
 	public void Init()
@@ -158,37 +158,37 @@ public class ArenaBattleReportItemUIController : UIControllerBase
 		ScrollItemCtrl.Init(this);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		if (ScrollItemCtrl == null)
 		{
 			ScrollItemCtrl = gameObject.GetComponent<ScrollItemBaseUIController>();
 		}
-		ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
-	public void RegisterRevengeOnClickEvent(Action<ulong> _1)
+	public void RegisterRevengeOnClickEvent(Action<ulong> p1)
 	{
 		m_revengeButton.onClick.RemoveListener(OnRevengeButtonClick);
 		m_revengeButton.onClick.AddListener(OnRevengeButtonClick);
-		EventOnRevengeButtonClick = _1;
+		EventOnRevengeButtonClick = p1;
 	}
 
-	public void RegisterReviewOnClickEvent(Action<ArenaBattleReportInfo> _1)
+	public void RegisterReviewOnClickEvent(Action<ArenaBattleReportInfo> p1)
 	{
 		m_reviewButton.onClick.RemoveListener(OnReviewButtonClick);
 		m_reviewButton.onClick.AddListener(OnReviewButtonClick);
-		EventOnReviewButtonClick = _1;
+		EventOnReviewButtonClick = p1;
 	}
 
-	public void RegisterShareOnClickEvent(Action<ulong> _1)
+	public void RegisterShareOnClickEvent(Action<ulong> p1)
 	{
 		m_shareButton.onClick.RemoveListener(OnShareButtonClick);
 		m_shareButton.onClick.AddListener(OnShareButtonClick);
-		EventOnShareButtonClick = _1;
+		EventOnShareButtonClick = p1;
 	}
 
-	private void OnOpenButtonClick(UIControllerBase _1)
+	private void OnOpenButtonClick(UIControllerBase p1)
 	{
 		m_arenaBattleReport.OpenBoxFlag = !m_arenaBattleReport.OpenBoxFlag;
 		m_openUIState.SetToUIStateExtra(m_arenaBattleReport.OpenBoxFlag ? "Down" : "Up");

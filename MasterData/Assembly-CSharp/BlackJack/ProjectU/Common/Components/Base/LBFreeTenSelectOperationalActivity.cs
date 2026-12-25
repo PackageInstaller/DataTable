@@ -7,96 +7,96 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class LBFreeTenSelectOperationalActivity : LBOperationalActivityBase, ILBFreeTenSelectOperationalActivity, ILBOperationalActivityBase
 {
-	private FreeTenSelectOperationalActivityInfo _0024bNb;
+	private FreeTenSelectOperationalActivityInfo _0024YNb;
 
 	[CompilerGenerated]
-	private ConfigDataFreeTenSelectTimesInfo _0024BNb;
+	private ConfigDataFreeTenSelectTimesInfo _0024zNb;
 
 	public ConfigDataFreeTenSelectTimesInfo Config
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024BNb;
+			return _0024zNb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024BNb = value;
+			_0024zNb = value;
 		}
 	}
 
-	public LBFreeTenSelectOperationalActivity(OperationalActivityInfoBase _1, ILBOperationalActivityEnv _1)
-		: base(_1, _1)
+	public LBFreeTenSelectOperationalActivity(OperationalActivityInfoBase p1, ILBOperationalActivityEnv p2)
+		: base(p1, p2)
 	{
-		_0024bNb = _1 as FreeTenSelectOperationalActivityInfo;
-		int p = _0024QIe().OperationalActivityParms.get_Item(0).P1;
-		Config = ConfigDataLoader.Instance.GetConfigDataFreeTenSelectTimesInfo(p);
+		_0024YNb = p1 as FreeTenSelectOperationalActivityInfo;
+		int p3 = _0024Fke().OperationalActivityParms.get_Item(0).P1;
+		Config = ConfigDataLoader.Instance.GetConfigDataFreeTenSelectTimesInfo(p3);
 	}
 
-	public bool _0024iIe(int _1, bool _1, DateTime _1, out int _1)
+	public bool _0024xJe(int p1, bool p2, DateTime p3, out int p4)
 	{
-		if (!Config.CardPoolId.Contains(_1))
+		if (!Config.CardPoolId.Contains(p1))
 		{
-			_1 = 6952;
+			p4 = 6952;
 			return false;
 		}
-		if (!_1.InRange(_0024RIe(), _0024sIe()))
+		if (!p3.InRange(_0024Gke(), _0024hke()))
 		{
-			_1 = 6950;
+			p4 = 6950;
 			return false;
 		}
-		if (_0024qdc(_1))
+		if (_0024eec(p3))
 		{
-			_1 = 6953;
+			p4 = 6953;
 			return false;
 		}
-		if (_1)
+		if (p2)
 		{
 			if (Config.SingleSelectTimes > 0)
 			{
-				if (_0024bNb.SelectedTimes >= Config.SingleSelectTimes)
+				if (_0024YNb.SelectedTimes >= Config.SingleSelectTimes)
 				{
-					_1 = 6951;
+					p4 = 6951;
 					return false;
 				}
-				_1 = 0;
+				p4 = 0;
 				return true;
 			}
 		}
 		else if (Config.TenSelectTimes > 0)
 		{
-			if (_0024bNb.SelectedTimes >= Config.TenSelectTimes)
+			if (_0024YNb.SelectedTimes >= Config.TenSelectTimes)
 			{
-				_1 = 6951;
+				p4 = 6951;
 				return false;
 			}
-			_1 = 0;
+			p4 = 0;
 			return true;
 		}
-		_1 = 6951;
+		p4 = 6951;
 		return false;
 	}
 
-	private bool _0024qdc(DateTime _1)
+	private bool _0024eec(DateTime p1)
 	{
-		if (_0024bNb.LastSelectDateTime == DateTime.MinValue)
+		if (_0024YNb.LastSelectDateTime == DateTime.MinValue)
 		{
 			return false;
 		}
-		return UnnaturalTimeCalculator._0024vMb(_1) == UnnaturalTimeCalculator._0024vMb(_0024bNb.LastSelectDateTime);
+		return UnnaturalTimeCalculator._0024bNb(p1) == UnnaturalTimeCalculator._0024bNb(_0024YNb.LastSelectDateTime);
 	}
 
-	public DateTime _0024IIe(int _1, DateTime _1)
+	public DateTime _0024XJe(int p1, DateTime p2)
 	{
-		if (!_0024iIe(_1, _1: true, _1, out var _2) && !_0024iIe(_1, _1: false, _1, out _2))
+		if (!_0024xJe(p1, p2: true, p2, out var p3) && !_0024xJe(p1, p2: false, p2, out p3))
 		{
 			return DateTime.MinValue;
 		}
-		if (_0024bNb.LastSelectDateTime == DateTime.MinValue)
+		if (_0024YNb.LastSelectDateTime == DateTime.MinValue)
 		{
-			return UnnaturalTimeCalculator._0024vMb(_1.Date);
+			return UnnaturalTimeCalculator._0024bNb(p2.Date);
 		}
-		return UnnaturalTimeCalculator._0024vMb(_1);
+		return UnnaturalTimeCalculator._0024bNb(p2);
 	}
 }

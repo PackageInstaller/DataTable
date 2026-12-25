@@ -32,9 +32,9 @@ public class DestinyUIHeroFettersItem : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_uiState;
 
-	public void Show(int _1, IStaticActor _1)
+	public void Show(int p1, IStaticActor p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			m_uiState.SetToUIStateExtra("Gray");
 		}
@@ -42,34 +42,34 @@ public class DestinyUIHeroFettersItem : UIControllerBase
 		{
 			m_uiState.SetToUIStateExtra("Normal");
 		}
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo != null && ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId) != null)
 		{
-			UIUtility.SetSmallHeadIcon(m_imgHeroIcon, m_imgQuality, _1);
+			UIUtility.SetSmallHeadIcon(m_imgHeroIcon, m_imgQuality, p1);
 			m_imgGrayHeroIcon.SetSpriteSafely(m_imgHeroIcon.sprite);
-			if (_1 != null)
+			if (p2 != null)
 			{
-				ShowStarGroup(_1._0024BFC());
+				ShowStarGroup(p2._0024xgC());
 			}
 			else
 			{
 				ShowStarGroup(0);
 			}
 			GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-			m_chrID = _1;
+			m_chrID = p1;
 		}
 	}
 
-	private void ShowStarGroup(int _1)
+	private void ShowStarGroup(int p1)
 	{
-		m_starRoot.SetActiveSafely(_1: true);
+		m_starRoot.SetActiveSafely(p2: true);
 		int childCount = m_starRoot.transform.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
 			CommonUIStateController componentInChildren = m_starRoot.transform.GetChild(i).gameObject.GetComponentInChildren<CommonUIStateController>();
 			if (componentInChildren != null)
 			{
-				if (i < _1)
+				if (i < p1)
 				{
 					componentInChildren.SetToUIStateExtra("Light");
 				}
@@ -83,7 +83,7 @@ public class DestinyUIHeroFettersItem : UIControllerBase
 
 	public void UpdateView()
 	{
-		if (GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024qmD(m_chrID) != null)
+		if (GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024snD(m_chrID) != null)
 		{
 			m_uiState.SetToUIStateExtra("Normal");
 		}

@@ -11,7 +11,7 @@ using IngameDebugConsole;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class XiYouRogueStoreUITask(string _1) : UITask(typeof(XiYouRogueStoreUITask).Name)
+public sealed class XiYouRogueStoreUITask(string p1) : UITask(typeof(XiYouRogueStoreUITask).Name)
 {
 	private XiyouGameInfo m_xiyouGameInfo;
 
@@ -62,11 +62,11 @@ public sealed class XiYouRogueStoreUITask(string _1) : UITask(typeof(XiYouRogueS
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
 	[ConsoleMethod("xiyouroguestore", "打开西游肉鸽商店", new string[] { })]
-	public static XiYouRogueStoreUITask StartUITask(UIIntent _1, XiyouShopEventInfo _1)
+	public static XiYouRogueStoreUITask StartUITask(UIIntent p1, XiyouShopEventInfo p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouRogueStoreUITask).Name);
-		uIIntentReturnable.SetParam("eventInfo", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is XiYouRogueStoreUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(XiYouRogueStoreUITask).Name);
+		uIIntentReturnable.SetParam("eventInfo", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is XiYouRogueStoreUITask result))
 		{
 			Debug.LogError("start XiYouRogueStoreUITask error! ");
 			return null;
@@ -74,18 +74,18 @@ public sealed class XiYouRogueStoreUITask(string _1) : UITask(typeof(XiYouRogueS
 		return result;
 	}
 
-	private void ExtractParam(UIIntent _1)
+	private void ExtractParam(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_eventInfo = uIIntentCustom.GetClassParam<XiyouShopEventInfo>("eventInfo");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnStart(_1, _1);
+		ExtractParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -98,10 +98,10 @@ public sealed class XiYouRogueStoreUITask(string _1) : UITask(typeof(XiYouRogueS
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnResume(_1, _1);
+		ExtractParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -113,7 +113,7 @@ public sealed class XiYouRogueStoreUITask(string _1) : UITask(typeof(XiYouRogueS
 	{
 		if (m_eventInfo != null)
 		{
-			m_xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
+			m_xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
 			m_shopItemList = m_eventInfo.ShopItems;
 		}
 	}
@@ -161,8 +161,8 @@ public sealed class XiYouRogueStoreUITask(string _1) : UITask(typeof(XiYouRogueS
 
 	protected override void UpdateView()
 	{
-		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
-		m_rogueStoreUI.ShowStoreUI(m_xiyouGameInfo, m_shopItemList, flag);
+		bool p = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
+		m_rogueStoreUI.ShowStoreUI(m_xiyouGameInfo, m_shopItemList, p);
 	}
 
 	protected override void PostUpdateView()
@@ -170,15 +170,15 @@ public sealed class XiYouRogueStoreUITask(string _1) : UITask(typeof(XiYouRogueS
 		base.PostUpdateView();
 	}
 
-	private void HandleNetReqAck(int _1, List<int> _1 = null)
+	private void HandleNetReqAck(int p1, List<int> p2 = null)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024Iae(_1, _1, out _2))
+		int p3 = 0;
+		if (!GameStaticVar.gamePlayer._0024Kbe(p1, p2, out p3))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p3, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		XiYouRogueBuyOrRemoveCardNetTask xiYouRogueBuyOrRemoveCardNetTask = new XiYouRogueBuyOrRemoveCardNetTask(_1, _1);
+		XiYouRogueBuyOrRemoveCardNetTask xiYouRogueBuyOrRemoveCardNetTask = new XiYouRogueBuyOrRemoveCardNetTask(p1, p2);
 		xiYouRogueBuyOrRemoveCardNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is XiYouRogueBuyOrRemoveCardNetTask { Result: 0 })
@@ -191,9 +191,9 @@ public sealed class XiYouRogueStoreUITask(string _1) : UITask(typeof(XiYouRogueS
 		xiYouRogueBuyOrRemoveCardNetTask.Start();
 	}
 
-	private void OnCloseStoreUI(bool _1)
+	private void OnCloseStoreUI(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			MessageBox.Show(StringTableId.StringTableId_XiyouRogueStoreSkipTip, () =>
 			{
@@ -205,7 +205,7 @@ public sealed class XiYouRogueStoreUITask(string _1) : UITask(typeof(XiYouRogueS
 						{
 							Stop();
 							ReturnPrevUITask();
-							Singleton<EventManager>.Instance._0024vNb(EventID.XiYouWayPointFinish);
+							Singleton<EventManager>.Instance._0024bOb(EventID.XiYouWayPointFinish);
 						});
 					}
 				});
@@ -223,15 +223,15 @@ public sealed class XiYouRogueStoreUITask(string _1) : UITask(typeof(XiYouRogueS
 		}
 	}
 
-	private void OnBuyItemOperation(XiyouShopEventInfo.ShopItem _1)
+	private void OnBuyItemOperation(XiyouShopEventInfo.ShopItem p1)
 	{
 		SceneManager.Instance.BringLayerToTop(m_layerArray[1] as UISceneLayer);
-		m_buyItemCtrl.Show(_1);
+		m_buyItemCtrl.Show(p1);
 	}
 
-	private void OnCurrencyClick(int _1)
+	private void OnCurrencyClick(int p1)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo != null)
 		{
 			ItemGetApproachUITask.StartUITask(configDataItemInfo.ItemType, configDataItemInfo.ID, CurrentIntent, 0);
@@ -243,13 +243,13 @@ public sealed class XiYouRogueStoreUITask(string _1) : UITask(typeof(XiYouRogueS
 		XiYouCardShopUITask.StartUITask(CurrentIntent);
 	}
 
-	private void OnBuyOrRemoveCardClick(XiyouShopEventInfo.ShopItem _1)
+	private void OnBuyOrRemoveCardClick(XiyouShopEventInfo.ShopItem p1)
 	{
-		XiYouRogueBuyOrRemoveCardUITask.StartUITask(CurrentIntent, _1.Id, _1.Price).ActionOnConfirmChoose = (int[] array) =>
+		XiYouRogueBuyOrRemoveCardUITask.StartUITask(CurrentIntent, p1.Id, p1.Price).ActionOnConfirmChoose = (int[] array) =>
 		{
 			if (array.Length != 0)
 			{
-				HandleNetReqAck(_1.Id, array.ToList());
+				HandleNetReqAck(p1.Id, array.ToList());
 			}
 		};
 	}
@@ -263,9 +263,9 @@ public sealed class XiYouRogueStoreUITask(string _1) : UITask(typeof(XiYouRogueS
 		});
 	}
 
-	private void OnBuyItem(int _1)
+	private void OnBuyItem(int p1)
 	{
-		HandleNetReqAck(_1);
+		HandleNetReqAck(p1);
 		OnBuyItemUIClose();
 	}
 }

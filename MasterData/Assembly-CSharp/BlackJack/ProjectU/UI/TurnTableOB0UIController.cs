@@ -37,18 +37,18 @@ public class TurnTableOB0UIController : UIControllerBase
 	[AutoBind("./Detail/ItemGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_itemGroup;
 
-	public void UpdateValueText(int _1)
+	public void UpdateValueText(int p1)
 	{
-		m_freeText.SetActiveSafely(_1 <= 0);
-		m_titleText.SetActiveSafely(_1 != int.MaxValue);
-		m_titleOver.SetActiveSafely(_1 == int.MaxValue);
-		m_valueTxt.transform.parent.SetActiveSafely(_1 > 0 && _1 != int.MaxValue);
-		m_valueTxt.text = _1.ToString();
+		m_freeText.SetActiveSafely(p1 <= 0);
+		m_titleText.SetActiveSafely(p1 != int.MaxValue);
+		m_titleOver.SetActiveSafely(p1 == int.MaxValue);
+		m_valueTxt.transform.parent.SetActiveSafely(p1 > 0 && p1 != int.MaxValue);
+		m_valueTxt.text = p1.ToString();
 	}
 
-	public UIProcess CreateUIProcess(string _1)
+	public UIProcess CreateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 }

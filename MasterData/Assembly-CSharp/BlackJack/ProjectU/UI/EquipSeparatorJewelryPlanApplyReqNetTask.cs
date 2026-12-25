@@ -14,11 +14,11 @@ public class EquipSeparatorJewelryPlanApplyReqNetTask : NetWorkTaskBase<EquipSep
 
 	public List<int> m_effectCharIds;
 
-	public EquipSeparatorJewelryPlanApplyReqNetTask(EquipSeparatorType _1, int _1, int _1)
+	public EquipSeparatorJewelryPlanApplyReqNetTask(EquipSeparatorType p1, int p2, int p3)
 	{
-		m_equipSeparatorType = _1;
-		m_charId = _1;
-		m_jewelryIndex = _1;
+		m_equipSeparatorType = p1;
+		m_charId = p2;
+		m_jewelryIndex = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,10 +39,10 @@ public class EquipSeparatorJewelryPlanApplyReqNetTask : NetWorkTaskBase<EquipSep
 		return GameStaticVar.playerContext.SendEquipSeparatorJewelryPlanApplyReq(m_equipSeparatorType, m_charId, m_jewelryIndex);
 	}
 
-	protected void OnEquipSkillAck(int _1, EquipSeparatorType _1, int _1, int _1, List<int> _1)
+	protected void OnEquipSkillAck(int p1, EquipSeparatorType p2, int p3, int p4, List<int> p5)
 	{
-		Result = _1;
-		m_effectCharIds = _1;
+		Result = p1;
+		m_effectCharIds = p5;
 		OnTransactionComplete();
 	}
 }

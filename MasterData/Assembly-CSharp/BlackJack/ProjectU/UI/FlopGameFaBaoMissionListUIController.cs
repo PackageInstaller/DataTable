@@ -72,7 +72,7 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_objPool.EventOnPoolObjectCreated += OnItemCreate;
 		m_objPool.CreatePools();
-		m_missionItemPrefab.SetActiveSafely(_1: false);
+		m_missionItemPrefab.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -85,12 +85,12 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshView(int _1, bool _1)
+	public void RefreshView(int p1, bool p2)
 	{
-		faBaoID = _1;
+		faBaoID = p1;
 		UpdateMissionData();
 		RefreshName();
-		RefreshListView(_1);
+		RefreshListView(p2);
 	}
 
 	private void RefreshName()
@@ -132,7 +132,7 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshListView(bool _1 = true)
+	private void RefreshListView(bool p1 = true)
 	{
 		bool flag = faBaoID > 0;
 		m_emptyTip.SetActiveSafely(!flag);
@@ -140,29 +140,29 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 		if (flag)
 		{
 			m_missionScrollRect.totalCount = m_missionDatas.Count;
-			m_missionScrollRect.RefillCells((!_1) ? m_missionScrollRect.StartItemIndex : 0, _1);
+			m_missionScrollRect.RefillCells((!p1) ? m_missionScrollRect.StartItemIndex : 0, p1);
 		}
 	}
 
-	private void OnItemCreate(string _1, GameObject _1)
+	private void OnItemCreate(string p1, GameObject p2)
 	{
-		FlopGameFaBaoMissionItemUIController flopGameFaBaoMissionItemUIController = GameObjectUtility.AddControllerToGameObject<FlopGameFaBaoMissionItemUIController>(_1);
+		FlopGameFaBaoMissionItemUIController flopGameFaBaoMissionItemUIController = GameObjectUtility.AddControllerToGameObject<FlopGameFaBaoMissionItemUIController>(p2);
 		flopGameFaBaoMissionItemUIController.EventOnItemUpdate += OnItemUpdate;
 		flopGameFaBaoMissionItemUIController.EventOnItemClick += OnItemClick;
 	}
 
-	private void OnItemUpdate(FlopGameFaBaoMissionItemUIController _1)
+	private void OnItemUpdate(FlopGameFaBaoMissionItemUIController p1)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			MissionUIData valueSafely = m_missionDatas.GetValueSafely(_1.ItemIndex);
-			_1.RefreshView(valueSafely);
+			MissionUIData valueSafely = m_missionDatas.GetValueSafely(p1.ItemIndex);
+			p1.RefreshView(valueSafely);
 		}
 	}
 
-	private void OnItemClick(FlopGameFaBaoMissionItemUIController _1)
+	private void OnItemClick(FlopGameFaBaoMissionItemUIController p1)
 	{
-		_ = _1 == null;
+		_ = p1 == null;
 	}
 
 	private void UpdateMissionData()
@@ -178,19 +178,19 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 			return;
 		}
 		HashSet<int> hashSet = new HashSet<int>(configDataTearlessGateFaBaoFacultyInfo.MissionIds);
-		foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024lxD(MissionType.MissionType_TearlessGateFaBao))
+		foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024nyD(MissionType.MissionType_TearlessGateFaBao))
 		{
-			ConfigDataMissionInfo configDataMissionInfo = item._0024RHe();
-			if (configDataMissionInfo != null && (item._0024tHe() || !configDataMissionInfo.IsClientHide) && hashSet.Contains(item._0024SHe()))
+			ConfigDataMissionInfo configDataMissionInfo = item._0024Gje();
+			if (configDataMissionInfo != null && (item._0024ije() || !configDataMissionInfo.IsClientHide) && hashSet.Contains(item._0024Hje()))
 			{
 				MissionUIData missionUIData = new MissionUIData();
 				m_missionDatas.Add(missionUIData);
 				missionUIData.mission = item;
-				missionUIData.missionCfg = item._0024RHe();
-				missionUIData.sortLayer = ((!item._0024tHe()) ? 1 : 2);
+				missionUIData.missionCfg = item._0024Gje();
+				missionUIData.sortLayer = ((!item._0024ije()) ? 1 : 2);
 			}
 		}
-		foreach (int item2 in playerContext.GamePlayer._0024LxD())
+		foreach (int item2 in playerContext.GamePlayer._0024NyD())
 		{
 			ConfigDataMissionInfo configDataMissionInfo2 = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item2);
 			if (configDataMissionInfo2 != null && hashSet.Contains(item2))
@@ -209,28 +209,28 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 		UpdateMissionData((faBaoID == 1001) ? MissionType.MissionType_DailyMission : MissionType.MissionType_Achievements);
 	}
 
-	private void UpdateMissionData(MissionType _1)
+	private void UpdateMissionData(MissionType p1)
 	{
 		List<ILBGamePlayerProcessingMissionBase> list = new List<ILBGamePlayerProcessingMissionBase>();
 		List<ILBGamePlayerProcessingMissionBase> list2 = new List<ILBGamePlayerProcessingMissionBase>();
 		List<ConfigDataMissionInfo> list3 = new List<ConfigDataMissionInfo>();
 		Dictionary<int, ILBGamePlayerProcessingMissionBase> dictionary = new Dictionary<int, ILBGamePlayerProcessingMissionBase>();
 		Dictionary<int, ILBGamePlayerProcessingMissionBase> dictionary2 = new Dictionary<int, ILBGamePlayerProcessingMissionBase>();
-		foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024KxD())
+		foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024MyD())
 		{
-			ConfigDataMissionInfo configDataMissionInfo = item._0024RHe();
-			if (configDataMissionInfo == null || configDataMissionInfo.MissionType != _1 || (!item._0024tHe() && configDataMissionInfo.IsClientHide))
+			ConfigDataMissionInfo configDataMissionInfo = item._0024Gje();
+			if (configDataMissionInfo == null || configDataMissionInfo.MissionType != p1 || (!item._0024ije() && configDataMissionInfo.IsClientHide))
 			{
 				continue;
 			}
-			if (item._0024tHe())
+			if (item._0024ije())
 			{
 				int groupId = configDataMissionInfo.GroupId;
 				if (groupId != 0)
 				{
 					if (dictionary.TryGetValue(groupId, out var value))
 					{
-						if (value._0024SHe() > configDataMissionInfo.ID)
+						if (value._0024Hje() > configDataMissionInfo.ID)
 						{
 							dictionary.set_Item(groupId, item);
 						}
@@ -251,7 +251,7 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 			{
 				if (dictionary2.TryGetValue(groupId2, out var value2))
 				{
-					if (value2._0024SHe() > configDataMissionInfo.ID)
+					if (value2._0024Hje() > configDataMissionInfo.ID)
 					{
 						dictionary2.Add(groupId2, item);
 					}
@@ -270,10 +270,10 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 		list2.Sort(Compare);
 		list.AddRange(dictionary2.Values);
 		list.Sort(Compare);
-		foreach (int item2 in playerContext.GamePlayer._0024LxD())
+		foreach (int item2 in playerContext.GamePlayer._0024NyD())
 		{
 			ConfigDataMissionInfo configDataMissionInfo2 = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item2);
-			if (configDataMissionInfo2 != null && configDataMissionInfo2.MissionType == _1)
+			if (configDataMissionInfo2 != null && configDataMissionInfo2.MissionType == p1)
 			{
 				list3.Add(configDataMissionInfo2);
 			}
@@ -284,7 +284,7 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 			MissionUIData missionUIData = new MissionUIData();
 			m_missionDatas.Add(missionUIData);
 			missionUIData.mission = list.get_Item(i);
-			missionUIData.missionCfg = missionUIData.mission._0024RHe();
+			missionUIData.missionCfg = missionUIData.mission._0024Gje();
 			missionUIData.sortLayer = 1;
 		}
 		for (int j = 0; j < list2.Count; j++)
@@ -292,7 +292,7 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 			MissionUIData missionUIData2 = new MissionUIData();
 			m_missionDatas.Add(missionUIData2);
 			missionUIData2.mission = list2.get_Item(j);
-			missionUIData2.missionCfg = missionUIData2.mission._0024RHe();
+			missionUIData2.missionCfg = missionUIData2.mission._0024Gje();
 			missionUIData2.sortLayer = 2;
 		}
 		for (int k = 0; k < list3.Count; k++)
@@ -304,47 +304,47 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 		}
 	}
 
-	private int Compare(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
+	private int Compare(ILBGamePlayerProcessingMissionBase p1, ILBGamePlayerProcessingMissionBase p2)
 	{
-		int num = _1._0024RHe().MissionType - _1._0024RHe().MissionType;
+		int num = p2._0024Gje().MissionType - p1._0024Gje().MissionType;
 		if (num != 0)
 		{
 			return num;
 		}
-		int num2 = _1._0024RHe().SortId - _1._0024RHe().SortId;
+		int num2 = p1._0024Gje().SortId - p2._0024Gje().SortId;
 		if (num2 != 0)
 		{
 			return num2;
 		}
-		return _1._0024SHe() - _1._0024SHe();
+		return p1._0024Hje() - p2._0024Hje();
 	}
 
-	private int MissionSorter(MissionUIData _1, MissionUIData _1)
+	private int MissionSorter(MissionUIData p1, MissionUIData p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return -1;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 1;
 		}
-		if (_1.sortLayer != _1.sortLayer)
+		if (p1.sortLayer != p2.sortLayer)
 		{
-			return _1.sortLayer - _1.sortLayer;
+			return p1.sortLayer - p2.sortLayer;
 		}
-		if (_1.missionCfg == null)
+		if (p2.missionCfg == null)
 		{
 			return -1;
 		}
-		if (_1.missionCfg == null)
+		if (p1.missionCfg == null)
 		{
 			return 1;
 		}
-		if (_1.missionCfg.SortId != _1.missionCfg.SortId)
+		if (p1.missionCfg.SortId != p2.missionCfg.SortId)
 		{
-			return _1.missionCfg.SortId - _1.missionCfg.SortId;
+			return p1.missionCfg.SortId - p2.missionCfg.SortId;
 		}
-		return _1.missionCfg.ID - _1.missionCfg.ID;
+		return p1.missionCfg.ID - p2.missionCfg.ID;
 	}
 }

@@ -7,61 +7,61 @@ namespace BlackJack.ProjectU.Common;
 public class PlayerSouShenCardStatistics
 {
 	[CompilerGenerated]
-	private int _0024NZ;
+	private int _0024FaA;
 
 	[CompilerGenerated]
-	private int _0024oZ;
+	private int _0024gaA;
 
 	[CompilerGenerated]
-	private int _0024OZ;
+	private int _0024GaA;
 
 	[CompilerGenerated]
-	private int _0024pZ;
+	private int _0024haA;
 
 	[CompilerGenerated]
-	private List<SouShenCardStat> _0024PZ;
+	private List<SouShenCardStat> _0024HaA;
 
 	public Dictionary<int, int> TeammateAccBuffTotalLayerMap = new Dictionary<int, int>();
 
 	[CompilerGenerated]
-	private int _0024qZ;
+	private int _0024iaA;
 
 	[CompilerGenerated]
-	private int _0024QZ;
+	private int _0024IaA;
 
 	public DamageSourceInfo MonsterRefinerKillSourceInfo = new DamageSourceInfo();
 
 	public Dictionary<int, int> SkillId2Damage = new Dictionary<int, int>();
 
 	[CompilerGenerated]
-	private ulong _0024rZ;
+	private ulong _0024jaA;
 
 	[CompilerGenerated]
-	private ulong _0024RZ;
+	private ulong _0024JaA;
 
 	[CompilerGenerated]
-	private int _0024sZ;
+	private int _0024kaA;
 
 	[CompilerGenerated]
-	private int _0024SZ;
+	private int _0024KaA;
 
 	[CompilerGenerated]
-	private int _0024tZ;
+	private int _0024laA;
 
 	[CompilerGenerated]
-	private int _0024TZ;
+	private int _0024LaA;
 
 	public int MonsterRefinerId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024NZ;
+			return _0024FaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NZ = value;
+			_0024FaA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class PlayerSouShenCardStatistics
 		[CompilerGenerated]
 		get
 		{
-			return _0024oZ;
+			return _0024gaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oZ = value;
+			_0024gaA = value;
 		}
 	}
 
@@ -84,12 +84,12 @@ public class PlayerSouShenCardStatistics
 		[CompilerGenerated]
 		get
 		{
-			return _0024OZ;
+			return _0024GaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OZ = value;
+			_0024GaA = value;
 		}
 	}
 
@@ -98,12 +98,12 @@ public class PlayerSouShenCardStatistics
 		[CompilerGenerated]
 		get
 		{
-			return _0024pZ;
+			return _0024haA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pZ = value;
+			_0024haA = value;
 		}
 	}
 
@@ -112,12 +112,12 @@ public class PlayerSouShenCardStatistics
 		[CompilerGenerated]
 		get
 		{
-			return _0024PZ;
+			return _0024HaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PZ = value;
+			_0024HaA = value;
 		}
 	}
 
@@ -126,12 +126,12 @@ public class PlayerSouShenCardStatistics
 		[CompilerGenerated]
 		get
 		{
-			return _0024qZ;
+			return _0024iaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qZ = value;
+			_0024iaA = value;
 		}
 	}
 
@@ -140,12 +140,12 @@ public class PlayerSouShenCardStatistics
 		[CompilerGenerated]
 		get
 		{
-			return _0024QZ;
+			return _0024IaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QZ = value;
+			_0024IaA = value;
 		}
 	}
 
@@ -154,12 +154,12 @@ public class PlayerSouShenCardStatistics
 		[CompilerGenerated]
 		get
 		{
-			return _0024rZ;
+			return _0024jaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rZ = value;
+			_0024jaA = value;
 		}
 	}
 
@@ -168,12 +168,12 @@ public class PlayerSouShenCardStatistics
 		[CompilerGenerated]
 		get
 		{
-			return _0024RZ;
+			return _0024JaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RZ = value;
+			_0024JaA = value;
 		}
 	}
 
@@ -182,12 +182,12 @@ public class PlayerSouShenCardStatistics
 		[CompilerGenerated]
 		get
 		{
-			return _0024sZ;
+			return _0024kaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sZ = value;
+			_0024kaA = value;
 		}
 	}
 
@@ -196,12 +196,12 @@ public class PlayerSouShenCardStatistics
 		[CompilerGenerated]
 		get
 		{
-			return _0024SZ;
+			return _0024KaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SZ = value;
+			_0024KaA = value;
 		}
 	}
 
@@ -210,12 +210,12 @@ public class PlayerSouShenCardStatistics
 		[CompilerGenerated]
 		get
 		{
-			return _0024tZ;
+			return _0024laA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tZ = value;
+			_0024laA = value;
 		}
 	}
 
@@ -224,18 +224,18 @@ public class PlayerSouShenCardStatistics
 		[CompilerGenerated]
 		get
 		{
-			return _0024TZ;
+			return _0024LaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TZ = value;
+			_0024LaA = value;
 		}
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is PlayerSouShenCardStatistics playerSouShenCardStatistics))
+		if (!(p1 is PlayerSouShenCardStatistics playerSouShenCardStatistics))
 		{
 			return false;
 		}
@@ -289,14 +289,14 @@ public class PlayerSouShenCardStatistics
 		}
 		if (CardStats.Count != playerSouShenCardStatistics.CardStats.Count)
 		{
-			DebugUtility._0024rdb("CardStats length not match, src:{0} dest:{1}", CardStats.Count, playerSouShenCardStatistics.CardStats.Count);
+			DebugUtility._0024WDb("CardStats length not match, src:{0} dest:{1}", CardStats.Count, playerSouShenCardStatistics.CardStats.Count);
 			foreach (SouShenCardStat cardStat in CardStats)
 			{
-				DebugUtility._0024rdb("src char info:{0}", JsonConvert.SerializeObject(cardStat));
+				DebugUtility._0024WDb("src char info:{0}", JsonConvert.SerializeObject(cardStat));
 			}
 			foreach (SouShenCardStat cardStat2 in playerSouShenCardStatistics.CardStats)
 			{
-				DebugUtility._0024rdb("dest char info:{0}", JsonConvert.SerializeObject(cardStat2));
+				DebugUtility._0024WDb("dest char info:{0}", JsonConvert.SerializeObject(cardStat2));
 			}
 			return false;
 		}
@@ -306,37 +306,37 @@ public class PlayerSouShenCardStatistics
 			SouShenCardStat souShenCardStat = playerSouShenCardStatistics.CardStats.Find((SouShenCardStat souShenCardStat2) => souShenCardStat2.CardInstanceId == cardInstanceId);
 			if (souShenCardStat == null)
 			{
-				DebugUtility._0024rdb("CardStats not match, cardInstanceId={0}", cardInstanceId);
+				DebugUtility._0024WDb("CardStats not match, cardInstanceId={0}", cardInstanceId);
 				return false;
 			}
 			if (!cardStat3.Equals(souShenCardStat))
 			{
-				DebugUtility._0024rdb("src card info:{0}", JsonConvert.SerializeObject(cardStat3));
-				DebugUtility._0024rdb("dest card info:{0}", JsonConvert.SerializeObject(souShenCardStat));
+				DebugUtility._0024WDb("src card info:{0}", JsonConvert.SerializeObject(cardStat3));
+				DebugUtility._0024WDb("dest card info:{0}", JsonConvert.SerializeObject(souShenCardStat));
 				return false;
 			}
 		}
-		if (!BattleHepler._0024reb(SkillId2Damage, playerSouShenCardStatistics.SkillId2Damage))
+		if (!BattleHepler._0024xEb(SkillId2Damage, playerSouShenCardStatistics.SkillId2Damage))
 		{
-			DebugUtility._0024Qdb("SkillId2Damage not match");
+			DebugUtility._0024wDb("SkillId2Damage not match");
 			return false;
 		}
-		if (!BattleHepler._0024reb(TeammateAccBuffTotalLayerMap, playerSouShenCardStatistics.TeammateAccBuffTotalLayerMap))
+		if (!BattleHepler._0024xEb(TeammateAccBuffTotalLayerMap, playerSouShenCardStatistics.TeammateAccBuffTotalLayerMap))
 		{
-			DebugUtility._0024Qdb("TeammateAccBuffTotalLayerMap not match");
+			DebugUtility._0024wDb("TeammateAccBuffTotalLayerMap not match");
 			return false;
 		}
 		if (MonsterRefinerKillSourceInfo == null)
 		{
 			if (playerSouShenCardStatistics.MonsterRefinerKillSourceInfo != null)
 			{
-				DebugUtility._0024Qdb("MonsterRefinerKillSourceInfo not match");
+				DebugUtility._0024wDb("MonsterRefinerKillSourceInfo not match");
 				return false;
 			}
 		}
 		else if (!MonsterRefinerKillSourceInfo.Equals(playerSouShenCardStatistics.MonsterRefinerKillSourceInfo))
 		{
-			DebugUtility._0024Qdb("MonsterRefinerKillSourceInfo not match");
+			DebugUtility._0024wDb("MonsterRefinerKillSourceInfo not match");
 			return false;
 		}
 		return true;

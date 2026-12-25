@@ -74,20 +74,20 @@ public class BotGameMissionDetailUIController : UIControllerBase
 		m_rankCtrlPool.Setup(m_missionItemProto, m_missionListRoot);
 	}
 
-	public void ShowUI(bool _1, int _1, List<UserSummary> _1 = null, int _1 = 0, bool _1 = true)
+	public void ShowUI(bool p1, int p2, List<UserSummary> p3 = null, int p4 = 0, bool p5 = true)
 	{
-		if (_1)
+		if (p5)
 		{
 			m_mainState.SetToUIStateExtra("Show");
 		}
 		m_rwdCtrlPool.Deactive();
 		m_rankCtrlPool.Deactive();
 		bool value = false;
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
-		List<BagItem> _2;
-		if (_1)
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
+		List<BagItem> p6;
+		if (p1)
 		{
-			ConfigDataBotGameMissionInfo configDataBotGameMissionInfo = ConfigDataLoader.Instance.GetConfigDataBotGameMissionInfo(_1);
+			ConfigDataBotGameMissionInfo configDataBotGameMissionInfo = ConfigDataLoader.Instance.GetConfigDataBotGameMissionInfo(p2);
 			if (configDataBotGameMissionInfo == null)
 			{
 				return;
@@ -95,14 +95,14 @@ public class BotGameMissionDetailUIController : UIControllerBase
 			m_missionIcon.SetSpriteSafely(AssetUtility.GetAsset<Sprite>(configDataBotGameMissionInfo.MissionIcon));
 			m_missionTitle.SetTextSafely(configDataBotGameMissionInfo.MissionTitle);
 			m_missionDesc.SetTextSafely(configDataBotGameMissionInfo.MissionDesc);
-			int num = ((_1 > configDataBotGameMissionInfo.RewardCond2) ? configDataBotGameMissionInfo.RewardCond2 : _1);
+			int num = ((p4 > configDataBotGameMissionInfo.RewardCond2) ? configDataBotGameMissionInfo.RewardCond2 : p4);
 			m_missionProgressText.SetTextSafely($"{num}/{configDataBotGameMissionInfo.RewardCond2}");
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataBotGameMissionInfo.RewardDropId, out _2);
-			botGameGSEntryInfo.MissionRewardGet.TryGetValue(_1, out value);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataBotGameMissionInfo.RewardDropId, out p6);
+			botGameGSEntryInfo.MissionRewardGet.TryGetValue(p2, out value);
 		}
 		else
 		{
-			ConfigDataBotGameBattleMissionInfo configDataBotGameBattleMissionInfo = ConfigDataLoader.Instance.GetConfigDataBotGameBattleMissionInfo(_1);
+			ConfigDataBotGameBattleMissionInfo configDataBotGameBattleMissionInfo = ConfigDataLoader.Instance.GetConfigDataBotGameBattleMissionInfo(p2);
 			if (configDataBotGameBattleMissionInfo == null)
 			{
 				return;
@@ -110,41 +110,41 @@ public class BotGameMissionDetailUIController : UIControllerBase
 			m_missionIcon.SetSpriteSafely(AssetUtility.GetAsset<Sprite>(configDataBotGameBattleMissionInfo.Icon));
 			m_missionTitle.SetTextSafely(configDataBotGameBattleMissionInfo.MissionTitle);
 			m_missionDesc.SetTextSafely(configDataBotGameBattleMissionInfo.MissionDesc);
-			int num2 = ((_1 > configDataBotGameBattleMissionInfo.ArchCond2) ? configDataBotGameBattleMissionInfo.ArchCond2 : _1);
+			int num2 = ((p4 > configDataBotGameBattleMissionInfo.ArchCond2) ? configDataBotGameBattleMissionInfo.ArchCond2 : p4);
 			m_missionProgressText.SetTextSafely($"{num2}/{configDataBotGameBattleMissionInfo.ArchCond2}");
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataBotGameBattleMissionInfo.RewardDropId, out _2);
-			botGameGSEntryInfo.BattleMissionRewardGet.TryGetValue(_1, out value);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataBotGameBattleMissionInfo.RewardDropId, out p6);
+			botGameGSEntryInfo.BattleMissionRewardGet.TryGetValue(p2, out value);
 		}
-		foreach (BagItem item in _2)
+		foreach (BagItem item in p6)
 		{
 			m_rwdCtrlPool.Allocate().FillInfo(item, value);
 		}
-		if (_1 != null && _1.Count > 0)
+		if (p3 != null && p3.Count > 0)
 		{
-			foreach (UserSummary item2 in _1)
+			foreach (UserSummary item2 in p3)
 			{
 				BotGameMissionRankItemUICtrl botGameMissionRankItemUICtrl = m_rankCtrlPool.Allocate();
 				botGameMissionRankItemUICtrl.FillInfo(item2);
 				botGameMissionRankItemUICtrl.ActionOnPreviewBtnClick = OnPlayerItemBtnClick;
 			}
 		}
-		m_rwdState.SetToUIStateExtra((_2 != null && _2.Count > 0) ? "Normal" : "None");
-		m_rankListState.SetToUIStateExtra((_1 != null && _1.Count > 0) ? "Normal" : "None");
+		m_rwdState.SetToUIStateExtra((p6 != null && p6.Count > 0) ? "Normal" : "None");
+		m_rankListState.SetToUIStateExtra((p3 != null && p3.Count > 0) ? "Normal" : "None");
 	}
 
-	public void Close(Action _1 = null)
+	public void Close(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
 
-	private void OnPlayerItemBtnClick(UserSummary _1)
+	private void OnPlayerItemBtnClick(UserSummary p1)
 	{
-		ActionOnPlayerItemBtnClick?.Invoke(_1);
+		ActionOnPlayerItemBtnClick?.Invoke(p1);
 	}
 }

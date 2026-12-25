@@ -8,49 +8,49 @@ public abstract class ActorBufDamageStatAfterCastSkill : ActorBufTriggerable
 
 	protected ActorSkillBase m_activeSkill;
 
-	protected ActorBufDamageStatAfterCastSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufDamageStatAfterCastSkill(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
 		m_count = 0;
-		m_activeSkill = m_owner._0024kgC().ActiveSkill;
+		m_activeSkill = m_owner._0024ghC().ActiveSkill;
 		if (m_activeSkill != null)
 		{
 			_0024PN();
 		}
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
 		return m_count > 0;
 	}
 
 	private void _0024PN()
 	{
-		AttackInfo attackInfo = m_activeSkill._0024rDA();
+		AttackInfo p = m_activeSkill._0024VDA();
 		switch (_0024QN())
 		{
 		case 1:
-			m_count = _0024qN(attackInfo, DamageFlag.DamageFlag_Damage);
+			m_count = _0024qN(p, DamageFlag.DamageFlag_Damage);
 			break;
 		case 2:
-			m_count = _0024qN(attackInfo, DamageFlag.DamageFlag_Critical);
+			m_count = _0024qN(p, DamageFlag.DamageFlag_Critical);
 			break;
 		case 3:
-			m_count = _0024qN(attackInfo, DamageFlag.DamageFlag_Death);
+			m_count = _0024qN(p, DamageFlag.DamageFlag_Death);
 			break;
 		}
 	}
 
-	private int _0024qN(AttackInfo _1, DamageFlag _1)
+	private int _0024qN(AttackInfo p1, DamageFlag p2)
 	{
 		int num = 0;
-		foreach (AttackEffectInfo item in _1._0024wyA())
+		foreach (AttackEffectInfo item in p1._0024qYA())
 		{
-			if (((uint)item.m_damageInfo.m_damageFlag & (uint)_1) == (uint)_1)
+			if (((uint)item.m_damageInfo.m_damageFlag & (uint)p2) == (uint)p2)
 			{
 				num++;
 			}

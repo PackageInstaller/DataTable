@@ -9,11 +9,11 @@ public class FinishSceneOverlayProcessClip : ProcessClip
 
 	public SceneOverlayType overlayType;
 
-	public static FinishSceneOverlayProcessClip Create(float _1, SceneOverlayType _1)
+	public static FinishSceneOverlayProcessClip Create(float p1, SceneOverlayType p2)
 	{
 		FinishSceneOverlayProcessClip finishSceneOverlayProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<FinishSceneOverlayProcessClip>();
-		finishSceneOverlayProcessClip.outTime = _1;
-		finishSceneOverlayProcessClip.overlayType = _1;
+		finishSceneOverlayProcessClip.outTime = p1;
+		finishSceneOverlayProcessClip.overlayType = p2;
 		return finishSceneOverlayProcessClip;
 	}
 

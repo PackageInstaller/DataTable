@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FaBaoSoulChangeUITask(string _1) : UITask(typeof(FaBaoSoulChangeUITask).Name)
+public class FaBaoSoulChangeUITask(string p1) : UITask(typeof(FaBaoSoulChangeUITask).Name)
 {
 	private FaBaoSoulChangeUIController m_mainCtrl;
 
@@ -47,24 +47,24 @@ public class FaBaoSoulChangeUITask(string _1) : UITask(typeof(FaBaoSoulChangeUIT
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FaBaoSoulChangeUITask StartUITask(FaBaoSoulSlotInfo _1, FaBaoActor _1, UIIntent _1)
+	public static FaBaoSoulChangeUITask StartUITask(FaBaoSoulSlotInfo p1, FaBaoActor p2, UIIntent p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FaBaoSoulChangeUITask).Name);
-		uIIntentReturnable.SetParam("FaBaoSoulSlotInfo", _1);
-		uIIntentReturnable.SetParam("FaBaoActor", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(FaBaoSoulChangeUITask).Name);
+		uIIntentReturnable.SetParam("FaBaoSoulSlotInfo", p1);
+		uIIntentReturnable.SetParam("FaBaoActor", p2);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as FaBaoSoulChangeUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -102,7 +102,7 @@ public class FaBaoSoulChangeUITask(string _1) : UITask(typeof(FaBaoSoulChangeUIT
 	protected override void UpdateDataCache()
 	{
 		m_bagItems.Clear();
-		List<FaBaoLinbaoHandBookInfo> list = GameStaticVar.gamePlayer._0024BSD().ToList();
+		List<FaBaoLinbaoHandBookInfo> list = GameStaticVar.gamePlayer._0024DTD().ToList();
 		if (list.Count <= 0)
 		{
 			return;
@@ -124,29 +124,29 @@ public class FaBaoSoulChangeUITask(string _1) : UITask(typeof(FaBaoSoulChangeUIT
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel(m_bagItems, m_faBaoActor, m_soulSlotInfo);
 	}
 
-	private void OnCloseCb(UIControllerBase _1)
+	private void OnCloseCb(UIControllerBase p1)
 	{
 		Pause();
 		ReturnPrevUITask();
 	}
 
-	private void OnSureCb(UIControllerBase _1)
+	private void OnSureCb(UIControllerBase p1)
 	{
 		AddOrChgLinBao();
 		Pause();
 	}
 
-	protected void OnUnEquipCb(UIControllerBase _1)
+	protected void OnUnEquipCb(UIControllerBase p1)
 	{
-		StartSoulSlotLinbaoEquipNetTask(m_faBaoActor._0024RNC(), m_soulSlotInfo.SlotId, 0, () =>
+		StartSoulSlotLinbaoEquipNetTask(m_faBaoActor._0024qOC(), m_soulSlotInfo.SlotId, 0, () =>
 		{
 			Stop();
-			Singleton<EventManager>.Instance._0024wNb(EventID.FaBao_SlotLinBaoChg, m_faBaoActor._0024RNC(), m_soulSlotInfo.SlotId);
+			Singleton<EventManager>.Instance._0024cOb(EventID.FaBao_SlotLinBaoChg, m_faBaoActor._0024qOC(), m_soulSlotInfo.SlotId);
 		});
 	}
 
@@ -161,46 +161,46 @@ public class FaBaoSoulChangeUITask(string _1) : UITask(typeof(FaBaoSoulChangeUIT
 		int slotId = m_soulSlotInfo.SlotId;
 		if (m_mainCtrl.m_curBagItem.FaBaoId != 0)
 		{
-			IFaBaoActor faBaoActor = m_playerContext.GamePlayer._0024WsD(m_mainCtrl.m_curBagItem.FaBaoId);
+			IFaBaoActor faBaoActor = m_playerContext.GamePlayer._0024YtD(m_mainCtrl.m_curBagItem.FaBaoId);
 			FaBaoSoulSlotInfo faBaoSoulSlotInfo = null;
-			foreach (int soulSlot in faBaoActor._0024Dpd().SoulSlots)
+			foreach (int soulSlot in faBaoActor._0024Fqd().SoulSlots)
 			{
-				FaBaoSoulSlotInfo faBaoSoulSlotInfo2 = faBaoActor._0024wNC(soulSlot, out var _);
+				FaBaoSoulSlotInfo faBaoSoulSlotInfo2 = faBaoActor._0024UOC(soulSlot, out var _);
 				if (faBaoSoulSlotInfo2.LinbaoId == linbaoId)
 				{
 					faBaoSoulSlotInfo = faBaoSoulSlotInfo2;
 					break;
 				}
 			}
-			StartSoulSlotLinbaoEquipNetTask(faBaoActor._0024RNC(), faBaoSoulSlotInfo.SlotId, 0, () =>
+			StartSoulSlotLinbaoEquipNetTask(faBaoActor._0024qOC(), faBaoSoulSlotInfo.SlotId, 0, () =>
 			{
-				StartSoulSlotLinbaoEquipNetTask(m_faBaoActor._0024RNC(), slotId, linBaoBookId, () =>
+				StartSoulSlotLinbaoEquipNetTask(m_faBaoActor._0024qOC(), slotId, linBaoBookId, () =>
 				{
 					Stop();
-					Singleton<EventManager>.Instance._0024wNb(EventID.FaBao_SlotLinBaoChg, m_faBaoActor._0024RNC(), m_soulSlotInfo.SlotId);
+					Singleton<EventManager>.Instance._0024cOb(EventID.FaBao_SlotLinBaoChg, m_faBaoActor._0024qOC(), m_soulSlotInfo.SlotId);
 				});
 			});
 		}
 		else
 		{
-			StartSoulSlotLinbaoEquipNetTask(m_faBaoActor._0024RNC(), m_soulSlotInfo.SlotId, linBaoBookId, () =>
+			StartSoulSlotLinbaoEquipNetTask(m_faBaoActor._0024qOC(), m_soulSlotInfo.SlotId, linBaoBookId, () =>
 			{
 				Stop();
-				Singleton<EventManager>.Instance._0024wNb(EventID.FaBao_SlotLinBaoChg, m_faBaoActor._0024RNC(), m_soulSlotInfo.SlotId);
+				Singleton<EventManager>.Instance._0024cOb(EventID.FaBao_SlotLinBaoChg, m_faBaoActor._0024qOC(), m_soulSlotInfo.SlotId);
 			});
 		}
 	}
 
-	protected void StartSoulSlotLinbaoEquipNetTask(int _1, int _1, int _1, Action _1)
+	protected void StartSoulSlotLinbaoEquipNetTask(int p1, int p2, int p3, Action p4)
 	{
-		FaBaoSoulSlotLinbaoEquipNetTask faBaoSoulSlotLinbaoEquipNetTask = new FaBaoSoulSlotLinbaoEquipNetTask(_1, _1, _1);
+		FaBaoSoulSlotLinbaoEquipNetTask faBaoSoulSlotLinbaoEquipNetTask = new FaBaoSoulSlotLinbaoEquipNetTask(p1, p2, p3);
 		faBaoSoulSlotLinbaoEquipNetTask.EventOnStop += (Task task) =>
 		{
 			FaBaoSoulSlotLinbaoEquipNetTask faBaoSoulSlotLinbaoEquipNetTask2 = task as FaBaoSoulSlotLinbaoEquipNetTask;
 			if (faBaoSoulSlotLinbaoEquipNetTask2.Result == 0)
 			{
-				_ = _1;
-				_1();
+				_ = p4;
+				p4();
 			}
 			else
 			{
@@ -210,9 +210,9 @@ public class FaBaoSoulChangeUITask(string _1) : UITask(typeof(FaBaoSoulChangeUIT
 		faBaoSoulSlotLinbaoEquipNetTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_faBaoActor = uIIntentCustom.GetClassParam<FaBaoActor>("FaBaoActor");
 			m_soulSlotInfo = uIIntentCustom.GetClassParam<FaBaoSoulSlotInfo>("FaBaoSoulSlotInfo");

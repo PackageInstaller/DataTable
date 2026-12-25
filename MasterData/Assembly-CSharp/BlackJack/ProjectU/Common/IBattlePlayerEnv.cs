@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattlePlayerEnv
 {
-	IEnumerable<int> _0024yed(string _1, BufSrcType _1);
+	IEnumerable<int> _0024aFd(string p1, BufSrcType p2);
 }

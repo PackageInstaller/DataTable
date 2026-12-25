@@ -10,19 +10,19 @@ public class SweepInstanceRift : SweepInstanceBase
 {
 	private readonly int m_sectionId;
 
-	public SweepInstanceRift(int _1, ItemGetApproachData _1)
-		: base(_1)
+	public SweepInstanceRift(int p1, ItemGetApproachData p2)
+		: base(p2)
 	{
-		m_sectionId = _1;
+		m_sectionId = p1;
 	}
 
-	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
+	protected override void SendSingleSweepNetTask(BattleResultDataCollection p1, Action<int> p2)
 	{
-		if (!GameStaticVar.gamePlayer._0024OWD(m_sectionId, 1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024QXD(m_sectionId, 1, out var p3))
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(_2);
+				p2(p3);
 			}
 			return;
 		}
@@ -30,26 +30,26 @@ public class SweepInstanceRift : SweepInstanceBase
 		riftBattleSectionRaidNetTask.EventOnStop += (Task task) =>
 		{
 			RiftBattleSectionRaidNetTask riftBattleSectionRaidNetTask2 = task as RiftBattleSectionRaidNetTask;
-			if (riftBattleSectionRaidNetTask2.Result == 0 && _1 != null)
+			if (riftBattleSectionRaidNetTask2.Result == 0 && p1 != null)
 			{
-				_1.CollectFromTaskAfterReceive(riftBattleSectionRaidNetTask2);
-				_1.AddGoldItem();
+				p1.CollectFromTaskAfterReceive(riftBattleSectionRaidNetTask2);
+				p1.AddGoldItem();
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(riftBattleSectionRaidNetTask2.Result);
+				p2(riftBattleSectionRaidNetTask2.Result);
 			}
 		};
 		riftBattleSectionRaidNetTask.Start();
 	}
 
-	public override int GetTotalEnergyNeeded(int _1)
+	public override int GetTotalEnergyNeeded(int p1)
 	{
 		ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(m_sectionId);
 		if (configDataRiftSectionInfo == null || configDataRiftSectionInfo.RiftLevelInfo == null)
 		{
 			return int.MaxValue;
 		}
-		return configDataRiftSectionInfo.RiftLevelInfo.EnergySuccess * _1;
+		return configDataRiftSectionInfo.RiftLevelInfo.EnergySuccess * p1;
 	}
 }

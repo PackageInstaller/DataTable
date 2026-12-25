@@ -13,11 +13,11 @@ public class GDBattleStartNetTask : NetWorkTaskBase<GDBattleStartNetTask>
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public GDBattleStartNetTask(int _1, int _1, int _1 = 1)
+	public GDBattleStartNetTask(int p1, int p2, int p3 = 1)
 	{
-		m_entryId = _1;
-		m_levelId = _1;
-		m_difficulty = _1;
+		m_entryId = p1;
+		m_levelId = p2;
+		m_difficulty = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -37,10 +37,10 @@ public class GDBattleStartNetTask : NetWorkTaskBase<GDBattleStartNetTask>
 		m_playerContext.EventOnGDTribulationBattleStartAck -= OnAck;
 	}
 
-	private void OnAck(int _1, List<BagItem> _1)
+	private void OnAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p2;
 		OnTransactionComplete();
 	}
 }

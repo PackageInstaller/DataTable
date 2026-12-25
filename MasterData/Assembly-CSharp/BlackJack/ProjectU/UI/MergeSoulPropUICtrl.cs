@@ -39,74 +39,74 @@ public class MergeSoulPropUICtrl : UIControllerBase
 		m_PropItems.Create(m_propRootItemLeft, m_propRootItemLeft.transform, m_propItemObj, 4);
 	}
 
-	public void ShowSoulItem(SoulItemInfo _1)
+	public void ShowSoulItem(SoulItemInfo p1)
 	{
 		m_PropItems.ClearItem();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_state.SetToUIStateExtra("Empty");
 			return;
 		}
 		m_state.SetToUIStateExtra("Normal");
-		m_nameText.text = ConfigDataUtils._0024MGb(_1.ItemConfig.ItemNameStrKey);
-		if (_1.AdvanceProperties != null)
+		m_nameText.text = ConfigDataUtils._0024Shb(p1.ItemConfig.ItemNameStrKey);
+		if (p1.AdvanceProperties != null)
 		{
-			for (int i = 0; i < _1.AdvanceProperties.Count; i++)
+			for (int i = 0; i < p1.AdvanceProperties.Count; i++)
 			{
 				PropertyItemMergeCtrlWithLock propertyItemMergeCtrlWithLock = m_PropItems.CreateItem();
-				propertyItemMergeCtrlWithLock.ShowProp(_1.AdvanceProperties.get_Item(i).Id, 0);
-				propertyItemMergeCtrlWithLock.ShowLock(_1: false);
+				propertyItemMergeCtrlWithLock.ShowProp(p1.AdvanceProperties.get_Item(i).Id, 0);
+				propertyItemMergeCtrlWithLock.ShowLock(p1: false);
 				propertyItemMergeCtrlWithLock.onLockSwitch = OnPropLockSwitch;
 			}
 		}
 	}
 
-	public void UpdateLockState(SoulItemInfo _1)
+	public void UpdateLockState(SoulItemInfo p1)
 	{
-		if (_1 == null || _1.AdvanceProperties == null)
+		if (p1 == null || p1.AdvanceProperties == null)
 		{
 			for (int i = 0; i < m_PropItems.m_ItemList.Count; i++)
 			{
-				m_PropItems.m_ItemList.get_Item(i).ShowLock(_1: false);
+				m_PropItems.m_ItemList.get_Item(i).ShowLock(p1: false);
 			}
 			return;
 		}
 		int i2 = 0;
 		while (i2 < m_PropItems.m_ItemList.Count)
 		{
-			if (_1.AdvanceProperties.Find((CommonPropertyInfo commonPropertyInfo) => commonPropertyInfo.Id == m_PropItems.m_ItemList.get_Item(i2).mPropId) != null)
+			if (p1.AdvanceProperties.Find((CommonPropertyInfo commonPropertyInfo) => commonPropertyInfo.Id == m_PropItems.m_ItemList.get_Item(i2).mPropId) != null)
 			{
-				m_PropItems.m_ItemList.get_Item(i2).ShowLock(_1: true);
-				m_PropItems.m_ItemList.get_Item(i2).SetLock(_1: false);
+				m_PropItems.m_ItemList.get_Item(i2).ShowLock(p1: true);
+				m_PropItems.m_ItemList.get_Item(i2).SetLock(p1: false);
 			}
 			else
 			{
-				m_PropItems.m_ItemList.get_Item(i2).ShowLock(_1: false);
+				m_PropItems.m_ItemList.get_Item(i2).ShowLock(p1: false);
 			}
 			int num = i2 + 1;
 			i2 = num;
 		}
 	}
 
-	public void OnPropLockSwitch(PropertyItemMergeCtrlWithLock _1)
+	public void OnPropLockSwitch(PropertyItemMergeCtrlWithLock p1)
 	{
 		if (onLockPropAction != null)
 		{
-			onLockPropAction(_1.mPropId);
+			onLockPropAction(p1.mPropId);
 		}
 	}
 
-	public void SetLockProp(PropertiesId _1)
+	public void SetLockProp(PropertiesId p1)
 	{
 		for (int i = 0; i < m_PropItems.m_ItemList.Count; i++)
 		{
-			if (m_PropItems.m_ItemList.get_Item(i).mPropId == _1)
+			if (m_PropItems.m_ItemList.get_Item(i).mPropId == p1)
 			{
-				m_PropItems.m_ItemList.get_Item(i).SetLock(_1: true);
+				m_PropItems.m_ItemList.get_Item(i).SetLock(p1: true);
 			}
 			else
 			{
-				m_PropItems.m_ItemList.get_Item(i).ShowLock(_1: false);
+				m_PropItems.m_ItemList.get_Item(i).ShowLock(p1: false);
 			}
 		}
 	}

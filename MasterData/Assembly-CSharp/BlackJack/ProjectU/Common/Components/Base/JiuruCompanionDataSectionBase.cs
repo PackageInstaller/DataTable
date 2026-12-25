@@ -22,26 +22,26 @@ public abstract class JiuruCompanionDataSectionBase : DataSection
 		m_passedEnterInfos.Clear();
 	}
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_JiuruCompanion;
 	}
 
-	public void _0024Zvc()
+	public void _0024Uwc()
 	{
 		m_lastDifficultyLevel = int.MaxValue;
 		m_finishedGrades.Clear();
 		m_usedEnterInfos.Clear();
-		_0024uGd();
+		_0024wHd();
 	}
 
-	public void _0024aVc()
+	public void _0024vwc()
 	{
 		m_lastDifficultyLevel = int.MaxValue;
 		m_finishedGrades.Clear();
 		m_usedEnterInfos.Clear();
 		m_rewardedDifficulties.Clear();
 		m_passedEnterInfos.Clear();
-		_0024uGd();
+		_0024wHd();
 	}
 }

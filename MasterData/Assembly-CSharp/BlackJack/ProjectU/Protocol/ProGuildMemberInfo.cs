@@ -248,23 +248,23 @@ public sealed class ProGuildMemberInfo : IMessage<ProGuildMemberInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildMemberInfo(ProGuildMemberInfo _1)
+	public ProGuildMemberInfo(ProGuildMemberInfo p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		EnergyConsume_ = _1.EnergyConsume_;
-		Title_ = _1.Title_;
-		Summary_ = ((_1.Summary_ != null) ? _1.Summary_.Clone() : null);
-		JoinTime_ = _1.JoinTime_;
-		WeekDonationCrystal_ = _1.WeekDonationCrystal_;
-		WeekDonationItem_ = _1.WeekDonationItem_;
-		GuildBattleWeekScore_ = _1.GuildBattleWeekScore_;
-		GuildBattleSeasonScore_ = _1.GuildBattleSeasonScore_;
-		GuildBattleStageBattleTimes_ = _1.GuildBattleStageBattleTimes_;
-		GuildBattleSeasonBattleTimes_ = _1.GuildBattleSeasonBattleTimes_;
-		IsJoinCurrentStage_ = _1.IsJoinCurrentStage_;
-		IsUrgeAttack_ = _1.IsUrgeAttack_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		EnergyConsume_ = p1.EnergyConsume_;
+		Title_ = p1.Title_;
+		Summary_ = ((p1.Summary_ != null) ? p1.Summary_.Clone() : null);
+		JoinTime_ = p1.JoinTime_;
+		WeekDonationCrystal_ = p1.WeekDonationCrystal_;
+		WeekDonationItem_ = p1.WeekDonationItem_;
+		GuildBattleWeekScore_ = p1.GuildBattleWeekScore_;
+		GuildBattleSeasonScore_ = p1.GuildBattleSeasonScore_;
+		GuildBattleStageBattleTimes_ = p1.GuildBattleStageBattleTimes_;
+		GuildBattleSeasonBattleTimes_ = p1.GuildBattleSeasonBattleTimes_;
+		IsJoinCurrentStage_ = p1.IsJoinCurrentStage_;
+		IsUrgeAttack_ = p1.IsUrgeAttack_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -274,75 +274,75 @@ public sealed class ProGuildMemberInfo : IMessage<ProGuildMemberInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildMemberInfo);
+		return Equals(p1 as ProGuildMemberInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildMemberInfo _1)
+	public bool Equals(ProGuildMemberInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (EnergyConsume != _1.EnergyConsume)
+		if (EnergyConsume != p1.EnergyConsume)
 		{
 			return false;
 		}
-		if (Title != _1.Title)
+		if (Title != p1.Title)
 		{
 			return false;
 		}
-		if (!object.Equals(Summary, _1.Summary))
+		if (!object.Equals(Summary, p1.Summary))
 		{
 			return false;
 		}
-		if (JoinTime != _1.JoinTime)
+		if (JoinTime != p1.JoinTime)
 		{
 			return false;
 		}
-		if (WeekDonationCrystal != _1.WeekDonationCrystal)
+		if (WeekDonationCrystal != p1.WeekDonationCrystal)
 		{
 			return false;
 		}
-		if (WeekDonationItem != _1.WeekDonationItem)
+		if (WeekDonationItem != p1.WeekDonationItem)
 		{
 			return false;
 		}
-		if (GuildBattleWeekScore != _1.GuildBattleWeekScore)
+		if (GuildBattleWeekScore != p1.GuildBattleWeekScore)
 		{
 			return false;
 		}
-		if (GuildBattleSeasonScore != _1.GuildBattleSeasonScore)
+		if (GuildBattleSeasonScore != p1.GuildBattleSeasonScore)
 		{
 			return false;
 		}
-		if (GuildBattleStageBattleTimes != _1.GuildBattleStageBattleTimes)
+		if (GuildBattleStageBattleTimes != p1.GuildBattleStageBattleTimes)
 		{
 			return false;
 		}
-		if (GuildBattleSeasonBattleTimes != _1.GuildBattleSeasonBattleTimes)
+		if (GuildBattleSeasonBattleTimes != p1.GuildBattleSeasonBattleTimes)
 		{
 			return false;
 		}
-		if (IsJoinCurrentStage != _1.IsJoinCurrentStage)
+		if (IsJoinCurrentStage != p1.IsJoinCurrentStage)
 		{
 			return false;
 		}
-		if (IsUrgeAttack != _1.IsUrgeAttack)
+		if (IsUrgeAttack != p1.IsUrgeAttack)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -415,76 +415,76 @@ public sealed class ProGuildMemberInfo : IMessage<ProGuildMemberInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (EnergyConsume != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EnergyConsume);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EnergyConsume);
 		}
 		if (Title != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Title);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Title);
 		}
 		if (Summary_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(Summary);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(Summary);
 		}
 		if (JoinTime != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(JoinTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(JoinTime);
 		}
 		if (WeekDonationCrystal != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(WeekDonationCrystal);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(WeekDonationCrystal);
 		}
 		if (WeekDonationItem != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(WeekDonationItem);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(WeekDonationItem);
 		}
 		if (GuildBattleWeekScore != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(GuildBattleWeekScore);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(GuildBattleWeekScore);
 		}
 		if (GuildBattleSeasonScore != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(GuildBattleSeasonScore);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(GuildBattleSeasonScore);
 		}
 		if (GuildBattleStageBattleTimes != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(GuildBattleStageBattleTimes);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(GuildBattleStageBattleTimes);
 		}
 		if (GuildBattleSeasonBattleTimes != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(GuildBattleSeasonBattleTimes);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(GuildBattleSeasonBattleTimes);
 		}
 		if (IsJoinCurrentStage)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteBool(IsJoinCurrentStage);
+			p1.WriteRawTag(104);
+			p1.WriteBool(IsJoinCurrentStage);
 		}
 		if (IsUrgeAttack)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteBool(IsUrgeAttack);
+			p1.WriteRawTag(112);
+			p1.WriteBool(IsUrgeAttack);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -552,124 +552,124 @@ public sealed class ProGuildMemberInfo : IMessage<ProGuildMemberInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildMemberInfo _1)
+	public void MergeFrom(ProGuildMemberInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.UserId.Length != 0)
+		if (p1.UserId.Length != 0)
 		{
-			UserId = _1.UserId;
+			UserId = p1.UserId;
 		}
-		if (_1.EnergyConsume != 0)
+		if (p1.EnergyConsume != 0)
 		{
-			EnergyConsume = _1.EnergyConsume;
+			EnergyConsume = p1.EnergyConsume;
 		}
-		if (_1.Title != 0)
+		if (p1.Title != 0)
 		{
-			Title = _1.Title;
+			Title = p1.Title;
 		}
-		if (_1.Summary_ != null)
+		if (p1.Summary_ != null)
 		{
 			if (Summary_ == null)
 			{
 				Summary_ = new ProUserSummary();
 			}
-			Summary.MergeFrom(_1.Summary);
+			Summary.MergeFrom(p1.Summary);
 		}
-		if (_1.JoinTime != 0L)
+		if (p1.JoinTime != 0L)
 		{
-			JoinTime = _1.JoinTime;
+			JoinTime = p1.JoinTime;
 		}
-		if (_1.WeekDonationCrystal != 0)
+		if (p1.WeekDonationCrystal != 0)
 		{
-			WeekDonationCrystal = _1.WeekDonationCrystal;
+			WeekDonationCrystal = p1.WeekDonationCrystal;
 		}
-		if (_1.WeekDonationItem != 0)
+		if (p1.WeekDonationItem != 0)
 		{
-			WeekDonationItem = _1.WeekDonationItem;
+			WeekDonationItem = p1.WeekDonationItem;
 		}
-		if (_1.GuildBattleWeekScore != 0)
+		if (p1.GuildBattleWeekScore != 0)
 		{
-			GuildBattleWeekScore = _1.GuildBattleWeekScore;
+			GuildBattleWeekScore = p1.GuildBattleWeekScore;
 		}
-		if (_1.GuildBattleSeasonScore != 0)
+		if (p1.GuildBattleSeasonScore != 0)
 		{
-			GuildBattleSeasonScore = _1.GuildBattleSeasonScore;
+			GuildBattleSeasonScore = p1.GuildBattleSeasonScore;
 		}
-		if (_1.GuildBattleStageBattleTimes != 0)
+		if (p1.GuildBattleStageBattleTimes != 0)
 		{
-			GuildBattleStageBattleTimes = _1.GuildBattleStageBattleTimes;
+			GuildBattleStageBattleTimes = p1.GuildBattleStageBattleTimes;
 		}
-		if (_1.GuildBattleSeasonBattleTimes != 0)
+		if (p1.GuildBattleSeasonBattleTimes != 0)
 		{
-			GuildBattleSeasonBattleTimes = _1.GuildBattleSeasonBattleTimes;
+			GuildBattleSeasonBattleTimes = p1.GuildBattleSeasonBattleTimes;
 		}
-		if (_1.IsJoinCurrentStage)
+		if (p1.IsJoinCurrentStage)
 		{
-			IsJoinCurrentStage = _1.IsJoinCurrentStage;
+			IsJoinCurrentStage = p1.IsJoinCurrentStage;
 		}
-		if (_1.IsUrgeAttack)
+		if (p1.IsUrgeAttack)
 		{
-			IsUrgeAttack = _1.IsUrgeAttack;
+			IsUrgeAttack = p1.IsUrgeAttack;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 16u:
-				EnergyConsume = _1.ReadInt32();
+				EnergyConsume = p1.ReadInt32();
 				break;
 			case 32u:
-				Title = _1.ReadInt32();
+				Title = p1.ReadInt32();
 				break;
 			case 42u:
 				if (Summary_ == null)
 				{
 					Summary_ = new ProUserSummary();
 				}
-				_1.ReadMessage(Summary_);
+				p1.ReadMessage(Summary_);
 				break;
 			case 48u:
-				JoinTime = _1.ReadInt64();
+				JoinTime = p1.ReadInt64();
 				break;
 			case 56u:
-				WeekDonationCrystal = _1.ReadInt32();
+				WeekDonationCrystal = p1.ReadInt32();
 				break;
 			case 64u:
-				WeekDonationItem = _1.ReadInt32();
+				WeekDonationItem = p1.ReadInt32();
 				break;
 			case 72u:
-				GuildBattleWeekScore = _1.ReadInt32();
+				GuildBattleWeekScore = p1.ReadInt32();
 				break;
 			case 80u:
-				GuildBattleSeasonScore = _1.ReadInt32();
+				GuildBattleSeasonScore = p1.ReadInt32();
 				break;
 			case 88u:
-				GuildBattleStageBattleTimes = _1.ReadInt32();
+				GuildBattleStageBattleTimes = p1.ReadInt32();
 				break;
 			case 96u:
-				GuildBattleSeasonBattleTimes = _1.ReadInt32();
+				GuildBattleSeasonBattleTimes = p1.ReadInt32();
 				break;
 			case 104u:
-				IsJoinCurrentStage = _1.ReadBool();
+				IsJoinCurrentStage = p1.ReadBool();
 				break;
 			case 112u:
-				IsUrgeAttack = _1.ReadBool();
+				IsUrgeAttack = p1.ReadBool();
 				break;
 			}
 		}

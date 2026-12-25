@@ -9,6 +9,11 @@ public class TimeLineProcessClip : ActionProcessClip
 {
 	protected override void OnStartClip()
 	{
+		if (isInstant)
+		{
+			End();
+			return;
+		}
 		if (m_actionProcess is ActionProcessTimeLine { m_timeLineId: var timeLineId, m_actor: var actor } actionProcessTimeLine)
 		{
 			DirectorWrapMode directorWrapMode = (actionProcessTimeLine.m_isLoopMode ? DirectorWrapMode.Loop : DirectorWrapMode.Hold);
@@ -22,8 +27,8 @@ public class TimeLineProcessClip : ActionProcessClip
 			}
 			else
 			{
-				Vector3 vector = new Vector3(actionProcessTimeLine.m_positionX, actionProcessTimeLine.m_positionY, actionProcessTimeLine.m_positionZ);
-				MonoSingleton<TimelineManager>.Instance.PlayTimeline(timeLineId, vector, Vector3.zero, directorWrapMode);
+				Vector3 p = new Vector3(actionProcessTimeLine.m_positionX, actionProcessTimeLine.m_positionY, actionProcessTimeLine.m_positionZ);
+				MonoSingleton<TimelineManager>.Instance.PlayTimeline(timeLineId, p, Vector3.zero, directorWrapMode);
 			}
 		}
 		End();

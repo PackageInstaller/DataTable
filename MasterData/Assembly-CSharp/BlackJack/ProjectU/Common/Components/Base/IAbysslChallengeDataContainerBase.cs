@@ -5,49 +5,49 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IAbysslChallengeDataContainerBase
 {
-	T _0024nRe<T>(int _1) where T : IAbysslChallengeLevelBase;
+	T _0024cte<T>(int p1) where T : IAbysslChallengeLevelBase;
 
-	IEnumerable<T> _0024NRe<T>() where T : IAbysslChallengeLevelBase;
+	IEnumerable<T> _0024Cte<T>() where T : IAbysslChallengeLevelBase;
 
-	int _0024oRe();
+	int _0024dte();
 
-	void _0024ORe(int _1);
+	void _0024Dte(int p1);
 
-	AbyssChallengeRoundInfo _0024pRe();
+	AbyssChallengeRoundInfo _0024ete();
 
-	void _0024PRe(AbyssChallengeRoundInfo _1);
+	void _0024Ete(AbyssChallengeRoundInfo p1);
 
-	void _0024qRe();
+	void _0024fte();
 
-	void _0024QRe();
+	void _0024Fte();
 
-	void _0024rRe();
+	void _0024gte();
 
-	void _0024RRe(IEnumerable<int> _1);
+	void _0024Gte(IEnumerable<int> p1);
 
-	IEnumerable<int> _0024sRe();
+	IEnumerable<int> _0024hte();
 
-	void _0024SRe(IEnumerable<CharSimpleInfo> _1);
+	void _0024Hte(IEnumerable<CharSimpleInfo> p1);
 
-	void _0024tRe(int _1, int _1);
+	void _0024ite(int p1, int p2);
 
-	int _0024TRe();
+	int _0024Ite();
 
-	void _0024uRe(int _1, IEnumerable<CharSimpleInfo> _1, List<PlayerTeamBattleFormationInfo.ReInforceItem> _1);
+	void _0024jte(int p1, IEnumerable<CharSimpleInfo> p2, List<PlayerTeamBattleFormationInfo.ReInforceItem> p3);
 
-	int _0024URe();
+	int _0024Jte();
 
-	void _0024vRe(int _1, bool _1);
+	void _0024kte(int p1, bool p2);
 
-	void _0024VRe(int _1);
+	void _0024Kte(int p1);
 
-	void _0024wRe();
+	void _0024lte();
 
-	void _0024WRe(int _1);
+	void _0024Lte(int p1);
 
-	void _0024xRe(DateTime _1);
+	void _0024mte(DateTime p1);
 
-	void _0024XRe(Dictionary<int, int> _1);
+	void _0024Mte(Dictionary<int, int> p1);
 
-	Dictionary<int, int> _0024yRe();
+	Dictionary<int, int> _0024nte();
 }

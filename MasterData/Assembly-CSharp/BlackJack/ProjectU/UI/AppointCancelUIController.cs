@@ -107,14 +107,14 @@ public class AppointCancelUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(AppointInfo _1)
+	public void UpdatePanel(AppointInfo p1)
 	{
-		m_appointInfo = _1;
+		m_appointInfo = p1;
 		if (m_appointInfo == null || m_appointInfo.AppointInfoId == 0)
 		{
 			Debug.LogWarning("In UpdatePanel appoint is null or full ");
@@ -128,7 +128,7 @@ public class AppointCancelUIController : UIControllerBase
 		m_pasteButton.SetActiveSafely(m_appointInfo.State != AppointState.Complete);
 	}
 
-	public void ShowFullPanel(List<BagItem> _1)
+	public void ShowFullPanel(List<BagItem> p1)
 	{
 		m_endTime = GameStaticVar.playerContext.GetCurrServerTime();
 		ShowFullTitle();
@@ -139,7 +139,7 @@ public class AppointCancelUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_currencyUICtrl = GameObjectUtility.AddControllerToGameObject<AppointTitleUIController>(m_countsGroup.gameObject);
-		m_item.SetActiveSafely(_1: false);
+		m_item.SetActiveSafely(p2: false);
 		InitLoopScrollViewRect();
 		m_explainButton.onClick.AddListener(() =>
 		{
@@ -147,7 +147,7 @@ public class AppointCancelUIController : UIControllerBase
 		});
 	}
 
-	public void ShowReward(bool _1 = true)
+	public void ShowReward(bool p1 = true)
 	{
 		m_loopScrollView.totalCount = m_highReward.Count + m_norReward.Count;
 		m_loopScrollView.RefillCells();
@@ -171,9 +171,9 @@ public class AppointCancelUIController : UIControllerBase
 				m_norReward.AddRange(reward.Rewards);
 			}
 		}
-		m_highReward = BagItemHelper._0024MLB(m_highReward);
+		m_highReward = BagItemHelper._0024vmB(m_highReward);
 		m_highReward.Sort(BagUtilty.BagItemRareCompare2);
-		m_norReward = BagItemHelper._0024MLB(m_norReward);
+		m_norReward = BagItemHelper._0024vmB(m_norReward);
 		m_norReward.Sort(BagUtilty.BagItemRareCompare2);
 	}
 
@@ -189,17 +189,17 @@ public class AppointCancelUIController : UIControllerBase
 		m_listItemPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		AppointCancelRewardItemUICtrl appointCancelRewardItemUICtrl = GameObjectUtility.AddControllerToGameObject<AppointCancelRewardItemUICtrl>(_1);
+		AppointCancelRewardItemUICtrl appointCancelRewardItemUICtrl = GameObjectUtility.AddControllerToGameObject<AppointCancelRewardItemUICtrl>(p2);
 		appointCancelRewardItemUICtrl.Init();
 		appointCancelRewardItemUICtrl.RegisterItemNeedFillEvent(OnBagItemNeedFill);
 		m_itemCtrlList.Add(appointCancelRewardItemUICtrl);
 	}
 
-	private void OnBagItemNeedFill(UIControllerBase _1)
+	private void OnBagItemNeedFill(UIControllerBase p1)
 	{
-		AppointCancelRewardItemUICtrl appointCancelRewardItemUICtrl = _1 as AppointCancelRewardItemUICtrl;
+		AppointCancelRewardItemUICtrl appointCancelRewardItemUICtrl = p1 as AppointCancelRewardItemUICtrl;
 		if (appointCancelRewardItemUICtrl == null)
 		{
 			return;
@@ -210,18 +210,18 @@ public class AppointCancelUIController : UIControllerBase
 			BagItem valueSafely = m_highReward.GetValueSafely(itemIndex);
 			if (valueSafely != null)
 			{
-				appointCancelRewardItemUICtrl.SetItemInfo(valueSafely, _1: true);
+				appointCancelRewardItemUICtrl.SetItemInfo(valueSafely, p2: true);
 			}
 			else if (m_norReward.GetValueSafely(itemIndex - m_highReward.Count) != null)
 			{
 				valueSafely = m_norReward.GetValueSafely(itemIndex - m_highReward.Count);
-				appointCancelRewardItemUICtrl.SetItemInfo(valueSafely, _1: false);
+				appointCancelRewardItemUICtrl.SetItemInfo(valueSafely, p2: false);
 			}
-			appointCancelRewardItemUICtrl.SetActiveSafely(_1: true);
+			appointCancelRewardItemUICtrl.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			appointCancelRewardItemUICtrl.SetActiveSafely(_1: false);
+			appointCancelRewardItemUICtrl.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -241,38 +241,38 @@ public class AppointCancelUIController : UIControllerBase
 		m_text1.text = ConfAppoint.Name;
 		m_curProgeress.text = completeRound.ToString();
 		m_totalProgress.text = "/" + m_appointInfo.TotalRound;
-		m_lvText.text = GameStaticVar.gamePlayer._0024uiD().ToString();
+		m_lvText.text = GameStaticVar.gamePlayer._0024wjD().ToString();
 		int num2 = m_appointConf.PlayerExp * completeRound;
-		int differenceTotalExp = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, GameStaticVar.gamePlayer._0024UiD(), 0, m_appointInfo.OriginPlayerLevel, m_appointInfo.OriginPlayerExp);
+		int differenceTotalExp = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, GameStaticVar.gamePlayer._0024WjD(), 0, m_appointInfo.OriginPlayerLevel, m_appointInfo.OriginPlayerExp);
 		if (num2 > differenceTotalExp)
 		{
 			num2 = differenceTotalExp;
 		}
 		m_addExp = num2;
 		m_addExpTxt.text = ((m_appointInfo.OriginPlayerLevel == 1) ? "0" : num2.ToString());
-		m_levelProgress.fillAmount = (float)GameStaticVar.gamePlayer._0024viD() / (float)GameStaticVar.gamePlayer._0024ViD();
+		m_levelProgress.fillAmount = (float)GameStaticVar.gamePlayer._0024xjD() / (float)GameStaticVar.gamePlayer._0024XjD();
 		int num3 = m_appointInfo.LeftCompleteTimeSec + m_appointInfo.LeftRound * m_appointInfo.CompleteTimeSecPerRound;
 		m_endTime = m_appointInfo.StartTime.AddSeconds(num3);
-		m_emptyGroup.SetActiveSafely(_1: false);
+		m_emptyGroup.SetActiveSafely(p2: false);
 		if (m_appointInfo.State == AppointState.Running && m_appointInfo.TotalRound - m_appointInfo.LeftRound == 1)
 		{
-			m_emptyGroup.SetActiveSafely(_1: true);
+			m_emptyGroup.SetActiveSafely(p2: true);
 		}
-		bool flag = GameStaticVar.gamePlayer._0024Atd().State == AppointState.Complete && num < 1f;
+		bool flag = GameStaticVar.gamePlayer._0024Cud().State == AppointState.Complete && num < 1f;
 		m_winPointGroup.SetToUIStateExtra(flag ? "Stop" : "Common");
 		ShowTimes();
 	}
 
-	public int ShowAddProgress(int _1, int _1)
+	public int ShowAddProgress(int p1, int p2)
 	{
-		m_lvText.text = GameStaticVar.gamePlayer._0024uiD().ToString();
-		float num = (float)GameStaticVar.gamePlayer._0024viD() / (float)GameStaticVar.gamePlayer._0024ViD();
+		m_lvText.text = GameStaticVar.gamePlayer._0024wjD().ToString();
+		float p3 = (float)GameStaticVar.gamePlayer._0024xjD() / (float)GameStaticVar.gamePlayer._0024XjD();
 		m_addExpTxt.text = m_addExp.ToString();
 		if (m_addExp > 0)
 		{
-			int num2 = GameStaticVar.gamePlayer._0024uiD() - _1;
-			StartCoroutine(UIUtility.AddProgressBar(m_levelProgress, m_levelProgress.fillAmount, num, num2, 0.2f));
-			return num2;
+			int num = GameStaticVar.gamePlayer._0024wjD() - p1;
+			StartCoroutine(UIUtility.AddProgressBar(m_levelProgress, m_levelProgress.fillAmount, p3, num, 0.2f));
+			return num;
 		}
 		return -1;
 	}
@@ -280,9 +280,9 @@ public class AppointCancelUIController : UIControllerBase
 	private void ShowFullTitle()
 	{
 		m_expProgressBar.fillAmount = 1f;
-		m_lvText.text = GameStaticVar.gamePlayer._0024uiD().ToString();
-		m_addExpTxt.text = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, GameStaticVar.gamePlayer._0024uiD(), GameStaticVar.gamePlayer._0024viD(), m_originLv, m_originExp).ToString();
-		m_levelProgress.fillAmount = (float)GameStaticVar.gamePlayer._0024viD() / (float)GameStaticVar.gamePlayer._0024ViD();
+		m_lvText.text = GameStaticVar.gamePlayer._0024wjD().ToString();
+		m_addExpTxt.text = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, GameStaticVar.gamePlayer._0024wjD(), GameStaticVar.gamePlayer._0024xjD(), m_originLv, m_originExp).ToString();
+		m_levelProgress.fillAmount = (float)GameStaticVar.gamePlayer._0024xjD() / (float)GameStaticVar.gamePlayer._0024XjD();
 		ShowTimes();
 	}
 

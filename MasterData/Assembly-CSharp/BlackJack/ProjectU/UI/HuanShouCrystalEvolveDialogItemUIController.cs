@@ -15,9 +15,9 @@ public class HuanShouCrystalEvolveDialogItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Refresh(int _1, int _1)
+	public void Refresh(int p1, int p2)
 	{
-		ConfigDataSBSectHuanShouCrystalTermInfo configDataSBSectHuanShouCrystalTermInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermInfo(_1);
+		ConfigDataSBSectHuanShouCrystalTermInfo configDataSBSectHuanShouCrystalTermInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermInfo(p2);
 		if (configDataSBSectHuanShouCrystalTermInfo != null)
 		{
 			m_contentTxt.text = configDataSBSectHuanShouCrystalTermInfo.Desc;

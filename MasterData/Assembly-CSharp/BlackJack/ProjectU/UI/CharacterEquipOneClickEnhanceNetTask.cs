@@ -12,11 +12,11 @@ public sealed class CharacterEquipOneClickEnhanceNetTask : NetWorkTaskBase
 
 	public int m_distLevel;
 
-	public CharacterEquipOneClickEnhanceNetTask(int _1, CharacterEquipType _1, int _1)
+	public CharacterEquipOneClickEnhanceNetTask(int p1, CharacterEquipType p2, int p3)
 	{
-		m_charId = _1;
-		m_equipType = _1;
-		m_distLevel = _1;
+		m_charId = p1;
+		m_equipType = p2;
+		m_distLevel = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -37,9 +37,9 @@ public sealed class CharacterEquipOneClickEnhanceNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCharacterEquipEnhanceAck(int _1)
+	private void OnCharacterEquipEnhanceAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

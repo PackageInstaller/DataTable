@@ -10,10 +10,10 @@ public class FriendInviteToGroupGetNetTask : NetWorkTaskBase
 
 	private string m_chatGroupID;
 
-	public FriendInviteToGroupGetNetTask(string _1, List<string> _1)
+	public FriendInviteToGroupGetNetTask(string p1, List<string> p2)
 	{
-		m_chatGroupID = _1;
-		m_userIDList = new List<string>(_1);
+		m_chatGroupID = p1;
+		m_userIDList = new List<string>(p2);
 	}
 
 	protected override void RegisterNetworkEvent()

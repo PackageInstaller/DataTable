@@ -9,9 +9,9 @@ public class YunShanRepeatChallengeStartBattleNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public YunShanRepeatChallengeStartBattleNetTask(int _1)
+	public YunShanRepeatChallengeStartBattleNetTask(int p1)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,9 +31,9 @@ public class YunShanRepeatChallengeStartBattleNetTask : NetWorkTaskBase
 		m_playerContext.EventOnYunShanRepeatBattleStartAck -= OnBattleStartAck;
 	}
 
-	private void OnBattleStartAck(int _1, int _1)
+	private void OnBattleStartAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

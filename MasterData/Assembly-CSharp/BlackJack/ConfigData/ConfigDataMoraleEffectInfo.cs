@@ -141,19 +141,19 @@ public sealed class ConfigDataMoraleEffectInfo : IMessage<ConfigDataMoraleEffect
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMoraleEffectInfo(ConfigDataMoraleEffectInfo _1)
+	public ConfigDataMoraleEffectInfo(ConfigDataMoraleEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ItemInfo_ = _1.ItemInfo_.Clone();
-		Efx_ = _1.Efx_;
-		Point_ = _1.Point_.Clone();
-		RightPoint_ = _1.RightPoint_.Clone();
-		StartPoint_ = _1.StartPoint_;
-		ShowInfo_ = _1.ShowInfo_.Clone();
-		BasePoint_ = _1.BasePoint_;
-		State_ = _1.State_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ItemInfo_ = p1.ItemInfo_.Clone();
+		Efx_ = p1.Efx_;
+		Point_ = p1.Point_.Clone();
+		RightPoint_ = p1.RightPoint_.Clone();
+		StartPoint_ = p1.StartPoint_;
+		ShowInfo_ = p1.ShowInfo_.Clone();
+		BasePoint_ = p1.BasePoint_;
+		State_ = p1.State_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -163,59 +163,59 @@ public sealed class ConfigDataMoraleEffectInfo : IMessage<ConfigDataMoraleEffect
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMoraleEffectInfo);
+		return Equals(p1 as ConfigDataMoraleEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMoraleEffectInfo _1)
+	public bool Equals(ConfigDataMoraleEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ItemInfo_.Equals(_1.ItemInfo_))
+		if (!ItemInfo_.Equals(p1.ItemInfo_))
 		{
 			return false;
 		}
-		if (Efx != _1.Efx)
+		if (Efx != p1.Efx)
 		{
 			return false;
 		}
-		if (!Point_.Equals(_1.Point_))
+		if (!Point_.Equals(p1.Point_))
 		{
 			return false;
 		}
-		if (!RightPoint_.Equals(_1.RightPoint_))
+		if (!RightPoint_.Equals(p1.RightPoint_))
 		{
 			return false;
 		}
-		if (StartPoint != _1.StartPoint)
+		if (StartPoint != p1.StartPoint)
 		{
 			return false;
 		}
-		if (!ShowInfo_.Equals(_1.ShowInfo_))
+		if (!ShowInfo_.Equals(p1.ShowInfo_))
 		{
 			return false;
 		}
-		if (BasePoint != _1.BasePoint)
+		if (BasePoint != p1.BasePoint)
 		{
 			return false;
 		}
-		if (!State_.Equals(_1.State_))
+		if (!State_.Equals(p1.State_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -257,36 +257,36 @@ public sealed class ConfigDataMoraleEffectInfo : IMessage<ConfigDataMoraleEffect
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ItemInfo_.WriteTo(_1, _repeated_ItemInfo_codec);
+		ItemInfo_.WriteTo(p1, _repeated_ItemInfo_codec);
 		if (Efx.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Efx);
+			p1.WriteRawTag(34);
+			p1.WriteString(Efx);
 		}
-		Point_.WriteTo(_1, _repeated_Point_codec);
-		RightPoint_.WriteTo(_1, _repeated_RightPoint_codec);
+		Point_.WriteTo(p1, _repeated_Point_codec);
+		RightPoint_.WriteTo(p1, _repeated_RightPoint_codec);
 		if (StartPoint != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(StartPoint);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(StartPoint);
 		}
-		ShowInfo_.WriteTo(_1, _repeated_ShowInfo_codec);
+		ShowInfo_.WriteTo(p1, _repeated_ShowInfo_codec);
 		if (BasePoint != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(BasePoint);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(BasePoint);
 		}
-		State_.WriteTo(_1, _repeated_State_codec);
+		State_.WriteTo(p1, _repeated_State_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -323,20 +323,20 @@ public sealed class ConfigDataMoraleEffectInfo : IMessage<ConfigDataMoraleEffect
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMoraleEffectInfo _1)
+	public void MergeFrom(ConfigDataMoraleEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ItemInfo_ == CommonFields.DefaultInts)
 		{
 			ItemInfo_ = CommonFields.TempInts;
-			ItemInfo_.Add(_1.ItemInfo_);
+			ItemInfo_.Add(p1.ItemInfo_);
 			if (ItemInfo_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -348,16 +348,16 @@ public sealed class ConfigDataMoraleEffectInfo : IMessage<ConfigDataMoraleEffect
 		}
 		else
 		{
-			ItemInfo_.Add(_1.ItemInfo_);
+			ItemInfo_.Add(p1.ItemInfo_);
 		}
-		if (_1.Efx.Length != 0)
+		if (p1.Efx.Length != 0)
 		{
-			Efx = _1.Efx;
+			Efx = p1.Efx;
 		}
 		if (Point_ == CommonFields.DefaultInts)
 		{
 			Point_ = CommonFields.TempInts;
-			Point_.Add(_1.Point_);
+			Point_.Add(p1.Point_);
 			if (Point_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -369,12 +369,12 @@ public sealed class ConfigDataMoraleEffectInfo : IMessage<ConfigDataMoraleEffect
 		}
 		else
 		{
-			Point_.Add(_1.Point_);
+			Point_.Add(p1.Point_);
 		}
 		if (RightPoint_ == CommonFields.DefaultInts)
 		{
 			RightPoint_ = CommonFields.TempInts;
-			RightPoint_.Add(_1.RightPoint_);
+			RightPoint_.Add(p1.RightPoint_);
 			if (RightPoint_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -386,16 +386,16 @@ public sealed class ConfigDataMoraleEffectInfo : IMessage<ConfigDataMoraleEffect
 		}
 		else
 		{
-			RightPoint_.Add(_1.RightPoint_);
+			RightPoint_.Add(p1.RightPoint_);
 		}
-		if (_1.StartPoint != 0)
+		if (p1.StartPoint != 0)
 		{
-			StartPoint = _1.StartPoint;
+			StartPoint = p1.StartPoint;
 		}
 		if (ShowInfo_ == CommonFields.DefaultMoraleShowInfos)
 		{
 			ShowInfo_ = CommonFields.TempMoraleShowInfos;
-			ShowInfo_.Add(_1.ShowInfo_);
+			ShowInfo_.Add(p1.ShowInfo_);
 			if (ShowInfo_.Count != 0)
 			{
 				CommonFields.TempMoraleShowInfos = new RepeatedField<MoraleShowInfo>();
@@ -407,16 +407,16 @@ public sealed class ConfigDataMoraleEffectInfo : IMessage<ConfigDataMoraleEffect
 		}
 		else
 		{
-			ShowInfo_.Add(_1.ShowInfo_);
+			ShowInfo_.Add(p1.ShowInfo_);
 		}
-		if (_1.BasePoint != 0)
+		if (p1.BasePoint != 0)
 		{
-			BasePoint = _1.BasePoint;
+			BasePoint = p1.BasePoint;
 		}
 		if (State_ == CommonFields.DefaultMoraleShowInfos)
 		{
 			State_ = CommonFields.TempMoraleShowInfos;
-			State_.Add(_1.State_);
+			State_.Add(p1.State_);
 			if (State_.Count != 0)
 			{
 				CommonFields.TempMoraleShowInfos = new RepeatedField<MoraleShowInfo>();
@@ -428,31 +428,31 @@ public sealed class ConfigDataMoraleEffectInfo : IMessage<ConfigDataMoraleEffect
 		}
 		else
 		{
-			State_.Add(_1.State_);
+			State_.Add(p1.State_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (ItemInfo_ == CommonFields.DefaultInts)
 				{
 					ItemInfo_ = CommonFields.TempInts;
-					ItemInfo_.AddEntriesFrom(_1, _repeated_ItemInfo_codec);
+					ItemInfo_.AddEntriesFrom(p1, _repeated_ItemInfo_codec);
 					if (ItemInfo_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -464,18 +464,18 @@ public sealed class ConfigDataMoraleEffectInfo : IMessage<ConfigDataMoraleEffect
 				}
 				else
 				{
-					ItemInfo_.AddEntriesFrom(_1, _repeated_ItemInfo_codec);
+					ItemInfo_.AddEntriesFrom(p1, _repeated_ItemInfo_codec);
 				}
 				break;
 			case 34u:
-				Efx = string.Intern(_1.ReadString());
+				Efx = string.Intern(p1.ReadString());
 				break;
 			case 40u:
 			case 42u:
 				if (Point_ == CommonFields.DefaultInts)
 				{
 					Point_ = CommonFields.TempInts;
-					Point_.AddEntriesFrom(_1, _repeated_Point_codec);
+					Point_.AddEntriesFrom(p1, _repeated_Point_codec);
 					if (Point_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -487,7 +487,7 @@ public sealed class ConfigDataMoraleEffectInfo : IMessage<ConfigDataMoraleEffect
 				}
 				else
 				{
-					Point_.AddEntriesFrom(_1, _repeated_Point_codec);
+					Point_.AddEntriesFrom(p1, _repeated_Point_codec);
 				}
 				break;
 			case 48u:
@@ -495,7 +495,7 @@ public sealed class ConfigDataMoraleEffectInfo : IMessage<ConfigDataMoraleEffect
 				if (RightPoint_ == CommonFields.DefaultInts)
 				{
 					RightPoint_ = CommonFields.TempInts;
-					RightPoint_.AddEntriesFrom(_1, _repeated_RightPoint_codec);
+					RightPoint_.AddEntriesFrom(p1, _repeated_RightPoint_codec);
 					if (RightPoint_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -507,17 +507,17 @@ public sealed class ConfigDataMoraleEffectInfo : IMessage<ConfigDataMoraleEffect
 				}
 				else
 				{
-					RightPoint_.AddEntriesFrom(_1, _repeated_RightPoint_codec);
+					RightPoint_.AddEntriesFrom(p1, _repeated_RightPoint_codec);
 				}
 				break;
 			case 56u:
-				StartPoint = _1.ReadInt32();
+				StartPoint = p1.ReadInt32();
 				break;
 			case 66u:
 				if (ShowInfo_ == CommonFields.DefaultMoraleShowInfos)
 				{
 					ShowInfo_ = CommonFields.TempMoraleShowInfos;
-					ShowInfo_.AddEntriesFrom(_1, _repeated_ShowInfo_codec);
+					ShowInfo_.AddEntriesFrom(p1, _repeated_ShowInfo_codec);
 					if (ShowInfo_.Count != 0)
 					{
 						CommonFields.TempMoraleShowInfos = new RepeatedField<MoraleShowInfo>();
@@ -529,17 +529,17 @@ public sealed class ConfigDataMoraleEffectInfo : IMessage<ConfigDataMoraleEffect
 				}
 				else
 				{
-					ShowInfo_.AddEntriesFrom(_1, _repeated_ShowInfo_codec);
+					ShowInfo_.AddEntriesFrom(p1, _repeated_ShowInfo_codec);
 				}
 				break;
 			case 72u:
-				BasePoint = _1.ReadInt32();
+				BasePoint = p1.ReadInt32();
 				break;
 			case 82u:
 				if (State_ == CommonFields.DefaultMoraleShowInfos)
 				{
 					State_ = CommonFields.TempMoraleShowInfos;
-					State_.AddEntriesFrom(_1, _repeated_State_codec);
+					State_.AddEntriesFrom(p1, _repeated_State_codec);
 					if (State_.Count != 0)
 					{
 						CommonFields.TempMoraleShowInfos = new RepeatedField<MoraleShowInfo>();
@@ -551,7 +551,7 @@ public sealed class ConfigDataMoraleEffectInfo : IMessage<ConfigDataMoraleEffect
 				}
 				else
 				{
-					State_.AddEntriesFrom(_1, _repeated_State_codec);
+					State_.AddEntriesFrom(p1, _repeated_State_codec);
 				}
 				break;
 			}

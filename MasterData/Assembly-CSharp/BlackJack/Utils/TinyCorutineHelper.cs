@@ -10,14 +10,14 @@ public class TinyCorutineHelper
 
 	private bool m_cancel;
 
-	public void StartCorutine(Func<IEnumerator> _1)
+	public void StartCorutine(Func<IEnumerator> p1)
 	{
-		m_corutineList.AddLast(_1());
+		m_corutineList.AddLast(p1());
 	}
 
-	public void StartCorutine(IEnumerator _1)
+	public void StartCorutine(IEnumerator p1)
 	{
-		m_corutineList.AddLast(_1);
+		m_corutineList.AddLast(p1);
 	}
 
 	public void CancelAll()
@@ -55,20 +55,20 @@ public class TinyCorutineHelper
 		return true;
 	}
 
-	protected bool MoveNext(IEnumerator _1)
+	protected bool MoveNext(IEnumerator p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1.Current != null)
+		if (p1.Current != null)
 		{
-			IEnumerator enumerator = _1.Current as IEnumerator;
-			if (MoveNext(enumerator))
+			IEnumerator p2 = p1.Current as IEnumerator;
+			if (MoveNext(p2))
 			{
 				return true;
 			}
 		}
-		return _1.MoveNext();
+		return p1.MoveNext();
 	}
 }

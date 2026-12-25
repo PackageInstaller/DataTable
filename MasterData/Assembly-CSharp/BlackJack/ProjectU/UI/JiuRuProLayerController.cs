@@ -74,7 +74,7 @@ public class JiuRuProLayerController : UIControllerBase
 
 	public void Init()
 	{
-		m_scrollItemCtrl.Init(this, _1: false);
+		m_scrollItemCtrl.Init(this, p2: false);
 		EventOnBattleButtonClick = null;
 		m_mainButton.AddClickListener(OnBattleButtonClick);
 		RectTransform component = m_frontBgRoot.GetComponent<RectTransform>();
@@ -89,121 +89,121 @@ public class JiuRuProLayerController : UIControllerBase
 		return m_scrollItemCtrl.ItemIndex;
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollItemCtrl = m_scrollItemCtrl;
-		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, _1);
+		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, p1);
 	}
 
 	public void UpdateEmptyItem()
 	{
 		Level = int.MaxValue;
 		LevelId = 0;
-		m_towerTypeStateCtrl.gameObject.SetActiveSafely(_1: false);
-		m_levelButtonStateCtrl.gameObject.SetActiveSafely(_1: false);
-		m_frontBgRoot.SetActiveSafely(_1: false);
+		m_towerTypeStateCtrl.gameObject.SetActiveSafely(p2: false);
+		m_levelButtonStateCtrl.gameObject.SetActiveSafely(p2: false);
+		m_frontBgRoot.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateItem(int _1, int _1, int _1, ConfigDataJiuRuProLevelInfo _1, JiuRuProEntryInfo _1, bool _1, bool _1 = false, JiuRuProUIController _1 = null)
+	public void UpdateItem(int p1, int p2, int p3, ConfigDataJiuRuProLevelInfo p4, JiuRuProEntryInfo p5, bool p6, bool p7 = false, JiuRuProUIController p8 = null)
 	{
-		UpdateFrontBg(_1, _1);
-		LevelId = _1.ID;
-		Level = _1;
-		bool flag = (_1.BattleHeighLevel >= Level || (_1 && _1 >= Level)) && JiuRuProUtility.IsLevelUnlock(Level);
-		m_isLevelClear = _1.BattleHeighLevel >= Level;
-		m_isNodeLevel = _1.IsNode;
+		UpdateFrontBg(p7, p8);
+		LevelId = p4.ID;
+		Level = p3;
+		bool flag = (p5.BattleHeighLevel >= Level || (p6 && p1 >= Level)) && JiuRuProUtility.IsLevelUnlock(Level);
+		m_isLevelClear = p5.BattleHeighLevel >= Level;
+		m_isNodeLevel = p4.IsNode;
 		if (flag)
 		{
-			m_stateCtrl.SetToUIStateExtra(m_isNodeLevel ? "MainOpen" : "SideOpen", true);
+			m_stateCtrl.SetToUIStateExtra(m_isNodeLevel ? "MainOpen" : "SideOpen", p2: true);
 			if (!m_isLevelClear)
 			{
-				m_mirrorStateCtrl.SetToUIStateExtra((!m_isNodeLevel) ? "Normal" : "Special2", true);
+				m_mirrorStateCtrl.SetToUIStateExtra((!m_isNodeLevel) ? "Normal" : "Special2", p2: true);
 			}
 			else
 			{
-				m_mirrorStateCtrl.SetToUIStateExtra((!m_isNodeLevel) ? "Pass3" : "Pass1", true);
+				m_mirrorStateCtrl.SetToUIStateExtra((!m_isNodeLevel) ? "Pass3" : "Pass1", p2: true);
 			}
-			m_mirrorStateCtrl.gameObject.SetActiveSafely(_1: true);
+			m_mirrorStateCtrl.gameObject.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_stateCtrl.SetToUIStateExtra(m_isNodeLevel ? "MainLock" : "SideLock", true);
-			m_mirrorStateCtrl.gameObject.SetActiveSafely(_1: false);
+			m_stateCtrl.SetToUIStateExtra(m_isNodeLevel ? "MainLock" : "SideLock", p2: true);
+			m_mirrorStateCtrl.gameObject.SetActiveSafely(p2: false);
 		}
 		CommonUIStateController levelButtonStateCtrl = m_levelButtonStateCtrl;
-		string text;
+		string p9;
 		if (m_isLevelClear)
 		{
-			text = "NowLevelPass";
+			p9 = "NowLevelPass";
 		}
 		else
 		{
-			text = (flag ? "NowLevel" : "NextLevel");
+			p9 = (flag ? "NowLevel" : "NextLevel");
 		}
-		levelButtonStateCtrl.SetToUIStateExtra(text);
+		levelButtonStateCtrl.SetToUIStateExtra(p9);
 		m_towerTypeStateCtrl.SetToUIStateExtra("Main");
-		SetEffectObjActive(m_isLevelClear || Level == _1, m_isNodeLevel);
+		SetEffectObjActive(m_isLevelClear || Level == p1, m_isNodeLevel);
 		m_levelText.text = Level.ToString();
 		m_clearTip.SetActiveSafely(m_isLevelClear);
-		SetSelect(_1);
+		SetSelect(p2);
 	}
 
-	public void SetSelect(int _1)
+	public void SetSelect(int p1)
 	{
-		m_selectStateCtrl.SetToUIStateExtra((_1 == Level) ? "Select" : "Normal");
+		m_selectStateCtrl.SetToUIStateExtra((p1 == Level) ? "Select" : "Normal");
 	}
 
-	private void UpdateFrontBg(bool _1, JiuRuProUIController _1)
+	private void UpdateFrontBg(bool p1, JiuRuProUIController p2)
 	{
-		m_frontBgRoot.SetActiveSafely(_1);
-		if (_1 && _1 != null)
+		m_frontBgRoot.SetActiveSafely(p1);
+		if (p1 && p2 != null)
 		{
-			GameObject frontBgObj = _1.GetFrontBgObj();
+			GameObject frontBgObj = p2.GetFrontBgObj();
 			frontBgObj.gameObject.SetParent(m_frontBgRoot);
-			frontBgObj.SetActiveSafely(_1: true);
+			frontBgObj.SetActiveSafely(p2: true);
 			RectTransform component = frontBgObj.GetComponent<RectTransform>();
 			component.anchoredPosition = new Vector2(0f, -135f);
 			component.localScale = Vector3.one;
 		}
 	}
 
-	public void ShowUnlockAni(Action _1)
+	public void ShowUnlockAni(Action p1)
 	{
 		if (!JiuRuProUtility.IsLevelUnlock(Level))
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 			return;
 		}
-		m_stateCtrl.SetToUIStateExtra(m_isNodeLevel ? "MainOpen" : "SideOpen", _1: false, _1: true, delegate
+		m_stateCtrl.SetToUIStateExtra(m_isNodeLevel ? "MainOpen" : "SideOpen", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 		m_mirrorStateCtrl.SetToUIStateExtra((!m_isNodeLevel) ? "Normal" : "Special2");
-		m_mirrorStateCtrl.gameObject.SetActiveSafely(_1: true);
+		m_mirrorStateCtrl.gameObject.SetActiveSafely(p2: true);
 		CommonUIStateController levelButtonStateCtrl = m_levelButtonStateCtrl;
-		string text;
+		string p2;
 		if (m_isLevelClear)
 		{
-			text = "NowLevelPass";
+			p2 = "NowLevelPass";
 		}
 		else
 		{
-			text = (JiuRuProUtility.IsLevelUnlock(Level) ? "NowLevel" : "NextLevel");
+			p2 = (JiuRuProUtility.IsLevelUnlock(Level) ? "NowLevel" : "NextLevel");
 		}
-		levelButtonStateCtrl.SetToUIStateExtra(text);
+		levelButtonStateCtrl.SetToUIStateExtra(p2);
 	}
 
-	private void SetEffectObjActive(bool _1, bool _1)
+	private void SetEffectObjActive(bool p1, bool p2)
 	{
-		m_mainEffectObj.SetActiveSafely(_1 & _1);
-		m_SideEffectObj.SetActiveSafely(_1 && !_1);
-		m_smokeEffectObj.SetActiveSafely(_1: false);
+		m_mainEffectObj.SetActiveSafely(p1 & p2);
+		m_SideEffectObj.SetActiveSafely(p1 && !p2);
+		m_smokeEffectObj.SetActiveSafely(p2: false);
 	}
 
 	private void OnBattleButtonClick()
@@ -214,7 +214,7 @@ public class JiuRuProLayerController : UIControllerBase
 		}
 	}
 
-	private void OnLayerDescButtonClick(UIControllerBase _1)
+	private void OnLayerDescButtonClick(UIControllerBase p1)
 	{
 		if (EventOnLayerDescButtonClick != null)
 		{

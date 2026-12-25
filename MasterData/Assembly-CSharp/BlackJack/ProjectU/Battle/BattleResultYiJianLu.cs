@@ -18,8 +18,8 @@ public class BattleResultYiJianLu : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		LevelId = GameStaticVar.gamePlayer._0024IJd(0);
-		BattleSceneId = GameStaticVar.gamePlayer._0024IJd(1);
+		LevelId = GameStaticVar.gamePlayer._0024KKd(0);
+		BattleSceneId = GameStaticVar.gamePlayer._0024KKd(1);
 	}
 
 	protected override bool IsLevelCompleted()
@@ -35,9 +35,9 @@ public class BattleResultYiJianLu : BattleResultLocal
 		return true;
 	}
 
-	private void InternalOnStartBattleNetTaskStop(Task _1)
+	private void InternalOnStartBattleNetTaskStop(Task p1)
 	{
-		YiJianLuLevelStartNetTask yiJianLuLevelStartNetTask = _1 as YiJianLuLevelStartNetTask;
+		YiJianLuLevelStartNetTask yiJianLuLevelStartNetTask = p1 as YiJianLuLevelStartNetTask;
 		HandleRestartBattleNetTask(yiJianLuLevelStartNetTask.IsNetworkError, yiJianLuLevelStartNetTask.Result);
 	}
 
@@ -46,9 +46,9 @@ public class BattleResultYiJianLu : BattleResultLocal
 		return new YiJianLuLevelFinishNetTask(LevelId, m_record);
 	}
 
-	protected override void OnBattleFinishNetTaskStop(Task _1)
+	protected override void OnBattleFinishNetTaskStop(Task p1)
 	{
-		base.OnBattleFinishNetTaskStop(_1);
+		base.OnBattleFinishNetTaskStop(p1);
 	}
 
 	protected override void CollectBattleEndStepParam()

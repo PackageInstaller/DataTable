@@ -58,25 +58,25 @@ public class AppointAddTicketInternalUIController : UIControllerBase
 		});
 	}
 
-	private void OnChgItem(int _1)
+	private void OnChgItem(int p1)
 	{
 		int needItemCount = m_addTicketContext.needItemCount;
-		needItemCount += _1;
+		needItemCount += p1;
 		needItemCount = ((needItemCount > m_addTicketContext.leftItemCount) ? m_addTicketContext.leftItemCount : needItemCount);
 		needItemCount = ((needItemCount <= 1) ? 1 : needItemCount);
 		m_addTicketContext.needItemCount = needItemCount;
 		ShowInternal();
 	}
 
-	public void UpdateView(AddTicketContext _1)
+	public void UpdateView(AddTicketContext p1)
 	{
-		m_addTicketContext = _1;
+		m_addTicketContext = p1;
 		ShowInternal();
 	}
 
 	private void ShowInternal()
 	{
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeTip);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_TimeTip);
 		m_leftItemCountText.text = string.Format(format, m_addTicketContext.leftItemCount);
 		m_needItemCountText.text = m_addTicketContext.needItemCount.ToString();
 		m_ticketCountText.text = (m_addTicketContext.changeTicketCount * m_addTicketContext.needItemCount).ToString();

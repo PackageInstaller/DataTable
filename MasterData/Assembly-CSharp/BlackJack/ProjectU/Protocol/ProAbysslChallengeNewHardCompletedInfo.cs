@@ -63,13 +63,13 @@ public sealed class ProAbysslChallengeNewHardCompletedInfo : IMessage<ProAbysslC
 	}
 
 	[DebuggerNonUserCode]
-	public ProAbysslChallengeNewHardCompletedInfo(ProAbysslChallengeNewHardCompletedInfo _1)
+	public ProAbysslChallengeNewHardCompletedInfo(ProAbysslChallengeNewHardCompletedInfo p1)
 		: this()
 	{
-		CharSimpleInfos_ = _1.CharSimpleInfos_.Clone();
-		Round_ = _1.Round_;
-		ReInforceSkills_ = _1.ReInforceSkills_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharSimpleInfos_ = p1.CharSimpleInfos_.Clone();
+		Round_ = p1.Round_;
+		ReInforceSkills_ = p1.ReInforceSkills_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ProAbysslChallengeNewHardCompletedInfo : IMessage<ProAbysslC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProAbysslChallengeNewHardCompletedInfo);
+		return Equals(p1 as ProAbysslChallengeNewHardCompletedInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProAbysslChallengeNewHardCompletedInfo _1)
+	public bool Equals(ProAbysslChallengeNewHardCompletedInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!CharSimpleInfos_.Equals(_1.CharSimpleInfos_))
+		if (!CharSimpleInfos_.Equals(p1.CharSimpleInfos_))
 		{
 			return false;
 		}
-		if (Round != _1.Round)
+		if (Round != p1.Round)
 		{
 			return false;
 		}
-		if (!ReInforceSkills_.Equals(_1.ReInforceSkills_))
+		if (!ReInforceSkills_.Equals(p1.ReInforceSkills_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ProAbysslChallengeNewHardCompletedInfo : IMessage<ProAbysslC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		CharSimpleInfos_.WriteTo(_1, _repeated_CharSimpleInfos_codec);
+		CharSimpleInfos_.WriteTo(p1, _repeated_CharSimpleInfos_codec);
 		if (Round != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Round);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Round);
 		}
-		ReInforceSkills_.WriteTo(_1, _repeated_ReInforceSkills_codec);
+		ReInforceSkills_.WriteTo(p1, _repeated_ReInforceSkills_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,39 +167,39 @@ public sealed class ProAbysslChallengeNewHardCompletedInfo : IMessage<ProAbysslC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProAbysslChallengeNewHardCompletedInfo _1)
+	public void MergeFrom(ProAbysslChallengeNewHardCompletedInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			CharSimpleInfos_.Add(_1.CharSimpleInfos_);
-			if (_1.Round != 0)
+			CharSimpleInfos_.Add(p1.CharSimpleInfos_);
+			if (p1.Round != 0)
 			{
-				Round = _1.Round;
+				Round = p1.Round;
 			}
-			ReInforceSkills_.Add(_1.ReInforceSkills_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ReInforceSkills_.Add(p1.ReInforceSkills_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				CharSimpleInfos_.AddEntriesFrom(_1, _repeated_CharSimpleInfos_codec);
+				CharSimpleInfos_.AddEntriesFrom(p1, _repeated_CharSimpleInfos_codec);
 				break;
 			case 16u:
-				Round = _1.ReadInt32();
+				Round = p1.ReadInt32();
 				break;
 			case 26u:
-				ReInforceSkills_.AddEntriesFrom(_1, _repeated_ReInforceSkills_codec);
+				ReInforceSkills_.AddEntriesFrom(p1, _repeated_ReInforceSkills_codec);
 				break;
 			}
 		}

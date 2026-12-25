@@ -27,10 +27,10 @@ public class CreateLifeSoulItemUIController : UIControllerBase
 		m_btn.AddClickListener(OnClicked);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_id = _1;
-		ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(_1);
+		m_id = p1;
+		ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(p1);
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataSoulSuitInfo.Icon);
 	}
 

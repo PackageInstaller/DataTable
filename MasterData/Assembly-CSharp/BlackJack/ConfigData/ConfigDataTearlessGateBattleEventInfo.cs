@@ -223,7 +223,7 @@ public sealed class ConfigDataTearlessGateBattleEventInfo : IMessage<ConfigDataT
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -238,7 +238,7 @@ public sealed class ConfigDataTearlessGateBattleEventInfo : IMessage<ConfigDataT
 		}
 	}
 
-	public string Attributes => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Attributes => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateBattleEventInfo()
@@ -246,23 +246,23 @@ public sealed class ConfigDataTearlessGateBattleEventInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateBattleEventInfo(ConfigDataTearlessGateBattleEventInfo _1)
+	public ConfigDataTearlessGateBattleEventInfo(ConfigDataTearlessGateBattleEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		MonsterType_ = _1.MonsterType_;
-		ActSign_ = _1.ActSign_;
-		MonsterHp_ = _1.MonsterHp_;
-		DropId_ = _1.DropId_;
-		Bufs_ = _1.Bufs_.Clone();
-		IsFromEvent_ = _1.IsFromEvent_;
-		SignIcon_ = _1.SignIcon_;
-		HpDisplayYOffset_ = _1.HpDisplayYOffset_;
-		Score_ = _1.Score_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		MonsterType_ = p1.MonsterType_;
+		ActSign_ = p1.ActSign_;
+		MonsterHp_ = p1.MonsterHp_;
+		DropId_ = p1.DropId_;
+		Bufs_ = p1.Bufs_.Clone();
+		IsFromEvent_ = p1.IsFromEvent_;
+		SignIcon_ = p1.SignIcon_;
+		HpDisplayYOffset_ = p1.HpDisplayYOffset_;
+		Score_ = p1.Score_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -272,75 +272,75 @@ public sealed class ConfigDataTearlessGateBattleEventInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateBattleEventInfo);
+		return Equals(p1 as ConfigDataTearlessGateBattleEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateBattleEventInfo _1)
+	public bool Equals(ConfigDataTearlessGateBattleEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (MonsterType != _1.MonsterType)
+		if (MonsterType != p1.MonsterType)
 		{
 			return false;
 		}
-		if (ActSign != _1.ActSign)
+		if (ActSign != p1.ActSign)
 		{
 			return false;
 		}
-		if (MonsterHp != _1.MonsterHp)
+		if (MonsterHp != p1.MonsterHp)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		if (!Bufs_.Equals(_1.Bufs_))
+		if (!Bufs_.Equals(p1.Bufs_))
 		{
 			return false;
 		}
-		if (IsFromEvent != _1.IsFromEvent)
+		if (IsFromEvent != p1.IsFromEvent)
 		{
 			return false;
 		}
-		if (SignIcon != _1.SignIcon)
+		if (SignIcon != p1.SignIcon)
 		{
 			return false;
 		}
-		if (HpDisplayYOffset != _1.HpDisplayYOffset)
+		if (HpDisplayYOffset != p1.HpDisplayYOffset)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -410,72 +410,72 @@ public sealed class ConfigDataTearlessGateBattleEventInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (MonsterType != TearlessGateMonsterType.TearlessGateMonsterType_Invalid)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)MonsterType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)MonsterType);
 		}
 		if (ActSign != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)ActSign);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)ActSign);
 		}
 		if (MonsterHp != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MonsterHp);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MonsterHp);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(DropId);
 		}
-		Bufs_.WriteTo(_1, _repeated_Bufs_codec);
+		Bufs_.WriteTo(p1, _repeated_Bufs_codec);
 		if (IsFromEvent)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(IsFromEvent);
+			p1.WriteRawTag(72);
+			p1.WriteBool(IsFromEvent);
 		}
 		if (SignIcon.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(SignIcon);
+			p1.WriteRawTag(82);
+			p1.WriteString(SignIcon);
 		}
 		if (HpDisplayYOffset != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(HpDisplayYOffset);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(HpDisplayYOffset);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(Score);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -540,40 +540,40 @@ public sealed class ConfigDataTearlessGateBattleEventInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateBattleEventInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateBattleEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.MonsterType != TearlessGateMonsterType.TearlessGateMonsterType_Invalid)
+		if (p1.MonsterType != TearlessGateMonsterType.TearlessGateMonsterType_Invalid)
 		{
-			MonsterType = _1.MonsterType;
+			MonsterType = p1.MonsterType;
 		}
-		if (_1.ActSign != ActorSign.ActorSign_Unknow)
+		if (p1.ActSign != ActorSign.ActorSign_Unknow)
 		{
-			ActSign = _1.ActSign;
+			ActSign = p1.ActSign;
 		}
-		if (_1.MonsterHp != 0)
+		if (p1.MonsterHp != 0)
 		{
-			MonsterHp = _1.MonsterHp;
+			MonsterHp = p1.MonsterHp;
 		}
-		if (_1.DropId != 0)
+		if (p1.DropId != 0)
 		{
-			DropId = _1.DropId;
+			DropId = p1.DropId;
 		}
 		if (Bufs_ == CommonFields.DefaultInts)
 		{
 			Bufs_ = CommonFields.TempInts;
-			Bufs_.Add(_1.Bufs_);
+			Bufs_.Add(p1.Bufs_);
 			if (Bufs_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -585,70 +585,70 @@ public sealed class ConfigDataTearlessGateBattleEventInfo : IMessage<ConfigDataT
 		}
 		else
 		{
-			Bufs_.Add(_1.Bufs_);
+			Bufs_.Add(p1.Bufs_);
 		}
-		if (_1.IsFromEvent)
+		if (p1.IsFromEvent)
 		{
-			IsFromEvent = _1.IsFromEvent;
+			IsFromEvent = p1.IsFromEvent;
 		}
-		if (_1.SignIcon.Length != 0)
+		if (p1.SignIcon.Length != 0)
 		{
-			SignIcon = _1.SignIcon;
+			SignIcon = p1.SignIcon;
 		}
-		if (_1.HpDisplayYOffset != 0)
+		if (p1.HpDisplayYOffset != 0)
 		{
-			HpDisplayYOffset = _1.HpDisplayYOffset;
+			HpDisplayYOffset = p1.HpDisplayYOffset;
 		}
-		if (_1.Score != 0)
+		if (p1.Score != 0)
 		{
-			Score = _1.Score;
+			Score = p1.Score;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 32u:
-				MonsterType_ = (TearlessGateMonsterType)_1.ReadEnum();
+				MonsterType_ = (TearlessGateMonsterType)p1.ReadEnum();
 				break;
 			case 40u:
-				ActSign_ = (ActorSign)_1.ReadEnum();
+				ActSign_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 48u:
-				MonsterHp = _1.ReadInt32();
+				MonsterHp = p1.ReadInt32();
 				break;
 			case 56u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (Bufs_ == CommonFields.DefaultInts)
 				{
 					Bufs_ = CommonFields.TempInts;
-					Bufs_.AddEntriesFrom(_1, _repeated_Bufs_codec);
+					Bufs_.AddEntriesFrom(p1, _repeated_Bufs_codec);
 					if (Bufs_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -660,26 +660,26 @@ public sealed class ConfigDataTearlessGateBattleEventInfo : IMessage<ConfigDataT
 				}
 				else
 				{
-					Bufs_.AddEntriesFrom(_1, _repeated_Bufs_codec);
+					Bufs_.AddEntriesFrom(p1, _repeated_Bufs_codec);
 				}
 				break;
 			case 72u:
-				IsFromEvent = _1.ReadBool();
+				IsFromEvent = p1.ReadBool();
 				break;
 			case 82u:
-				SignIcon = string.Intern(_1.ReadString());
+				SignIcon = string.Intern(p1.ReadString());
 				break;
 			case 88u:
-				HpDisplayYOffset = _1.ReadInt32();
+				HpDisplayYOffset = p1.ReadInt32();
 				break;
 			case 96u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 106u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

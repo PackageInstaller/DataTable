@@ -29,7 +29,7 @@ public class MissionDataSectionBase : DataSection
 
 	public HashSet<int> m_dailyMissionScoreRewards = new HashSet<int>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Mission;
 	}

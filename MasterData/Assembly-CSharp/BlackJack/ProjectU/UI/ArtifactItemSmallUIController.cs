@@ -20,14 +20,14 @@ public class ArtifactItemSmallUIController : ArtifactItemBaseUIController
 
 	protected override RedPointComponent RedPointComp => m_redCmp;
 
-	public override void ShowOpeningState(Action<ConfigDataDivineWeaponEnhanceUnitInfo> _1, ConfigDataDivineWeaponEnhanceUnitInfo _1)
+	public override void ShowOpeningState(Action<ConfigDataDivineWeaponEnhanceUnitInfo> p1, ConfigDataDivineWeaponEnhanceUnitInfo p2)
 	{
 		SetNor();
-		m_panelState.SetToUIStateExtra((DivineWeaponEnhanceUnitInfo.Level == DivineWeaponEnhanceUnitInfo.Config.UnitLevelInfos.Count) ? "OpeningFinal" : "OpeningNormal", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra((DivineWeaponEnhanceUnitInfo.Level == DivineWeaponEnhanceUnitInfo.Config.UnitLevelInfos.Count) ? "OpeningFinal" : "OpeningNormal", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1(_1);
+				p1(p2);
 			}
 		});
 	}

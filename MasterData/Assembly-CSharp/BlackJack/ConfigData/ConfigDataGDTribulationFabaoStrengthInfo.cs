@@ -117,7 +117,7 @@ public sealed class ConfigDataGDTribulationFabaoStrengthInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescFullStrKey
@@ -132,7 +132,7 @@ public sealed class ConfigDataGDTribulationFabaoStrengthInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string DescFull => ConfigDataUtils._0024MGb(DescFullStrKey);
+	public string DescFull => ConfigDataUtils._0024Shb(DescFullStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -147,7 +147,7 @@ public sealed class ConfigDataGDTribulationFabaoStrengthInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulationFabaoStrengthInfo()
@@ -155,18 +155,18 @@ public sealed class ConfigDataGDTribulationFabaoStrengthInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGDTribulationFabaoStrengthInfo(ConfigDataGDTribulationFabaoStrengthInfo _1)
+	public ConfigDataGDTribulationFabaoStrengthInfo(ConfigDataGDTribulationFabaoStrengthInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SType_ = _1.SType_;
-		DescEffects_ = _1.DescEffects_.Clone();
-		LevelInfos_ = _1.LevelInfos_.Clone();
-		Icon_ = _1.Icon_;
-		DescStrKey_ = _1.DescStrKey_;
-		DescFullStrKey_ = _1.DescFullStrKey_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SType_ = p1.SType_;
+		DescEffects_ = p1.DescEffects_.Clone();
+		LevelInfos_ = p1.LevelInfos_.Clone();
+		Icon_ = p1.Icon_;
+		DescStrKey_ = p1.DescStrKey_;
+		DescFullStrKey_ = p1.DescFullStrKey_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -176,55 +176,55 @@ public sealed class ConfigDataGDTribulationFabaoStrengthInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGDTribulationFabaoStrengthInfo);
+		return Equals(p1 as ConfigDataGDTribulationFabaoStrengthInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGDTribulationFabaoStrengthInfo _1)
+	public bool Equals(ConfigDataGDTribulationFabaoStrengthInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SType != _1.SType)
+		if (SType != p1.SType)
 		{
 			return false;
 		}
-		if (!DescEffects_.Equals(_1.DescEffects_))
+		if (!DescEffects_.Equals(p1.DescEffects_))
 		{
 			return false;
 		}
-		if (!LevelInfos_.Equals(_1.LevelInfos_))
+		if (!LevelInfos_.Equals(p1.LevelInfos_))
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (DescFullStrKey != _1.DescFullStrKey)
+		if (DescFullStrKey != p1.DescFullStrKey)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -271,43 +271,43 @@ public sealed class ConfigDataGDTribulationFabaoStrengthInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SType != GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)SType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)SType);
 		}
-		DescEffects_.WriteTo(_1, _repeated_DescEffects_codec);
-		LevelInfos_.WriteTo(_1, _repeated_LevelInfos_codec);
+		DescEffects_.WriteTo(p1, _repeated_DescEffects_codec);
+		LevelInfos_.WriteTo(p1, _repeated_LevelInfos_codec);
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(50);
+			p1.WriteString(Icon);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(DescStrKey);
 		}
 		if (DescFullStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DescFullStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(DescFullStrKey);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -349,24 +349,24 @@ public sealed class ConfigDataGDTribulationFabaoStrengthInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGDTribulationFabaoStrengthInfo _1)
+	public void MergeFrom(ConfigDataGDTribulationFabaoStrengthInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SType != GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_Unknow)
+		if (p1.SType != GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_Unknow)
 		{
-			SType = _1.SType;
+			SType = p1.SType;
 		}
 		if (DescEffects_ == CommonFields.DefaultInts)
 		{
 			DescEffects_ = CommonFields.TempInts;
-			DescEffects_.Add(_1.DescEffects_);
+			DescEffects_.Add(p1.DescEffects_);
 			if (DescEffects_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -378,12 +378,12 @@ public sealed class ConfigDataGDTribulationFabaoStrengthInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			DescEffects_.Add(_1.DescEffects_);
+			DescEffects_.Add(p1.DescEffects_);
 		}
 		if (LevelInfos_ == CommonFields.DefaultFaBaoStrengthLevelInfos)
 		{
 			LevelInfos_ = CommonFields.TempFaBaoStrengthLevelInfos;
-			LevelInfos_.Add(_1.LevelInfos_);
+			LevelInfos_.Add(p1.LevelInfos_);
 			if (LevelInfos_.Count != 0)
 			{
 				CommonFields.TempFaBaoStrengthLevelInfos = new RepeatedField<FaBaoStrengthLevelInfo>();
@@ -395,50 +395,50 @@ public sealed class ConfigDataGDTribulationFabaoStrengthInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			LevelInfos_.Add(_1.LevelInfos_);
+			LevelInfos_.Add(p1.LevelInfos_);
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.DescFullStrKey.Length != 0)
+		if (p1.DescFullStrKey.Length != 0)
 		{
-			DescFullStrKey = _1.DescFullStrKey;
+			DescFullStrKey = p1.DescFullStrKey;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SType_ = (GDTribulationFabaoStrengthType)_1.ReadEnum();
+				SType_ = (GDTribulationFabaoStrengthType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (DescEffects_ == CommonFields.DefaultInts)
 				{
 					DescEffects_ = CommonFields.TempInts;
-					DescEffects_.AddEntriesFrom(_1, _repeated_DescEffects_codec);
+					DescEffects_.AddEntriesFrom(p1, _repeated_DescEffects_codec);
 					if (DescEffects_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -450,14 +450,14 @@ public sealed class ConfigDataGDTribulationFabaoStrengthInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					DescEffects_.AddEntriesFrom(_1, _repeated_DescEffects_codec);
+					DescEffects_.AddEntriesFrom(p1, _repeated_DescEffects_codec);
 				}
 				break;
 			case 42u:
 				if (LevelInfos_ == CommonFields.DefaultFaBaoStrengthLevelInfos)
 				{
 					LevelInfos_ = CommonFields.TempFaBaoStrengthLevelInfos;
-					LevelInfos_.AddEntriesFrom(_1, _repeated_LevelInfos_codec);
+					LevelInfos_.AddEntriesFrom(p1, _repeated_LevelInfos_codec);
 					if (LevelInfos_.Count != 0)
 					{
 						CommonFields.TempFaBaoStrengthLevelInfos = new RepeatedField<FaBaoStrengthLevelInfo>();
@@ -469,20 +469,20 @@ public sealed class ConfigDataGDTribulationFabaoStrengthInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					LevelInfos_.AddEntriesFrom(_1, _repeated_LevelInfos_codec);
+					LevelInfos_.AddEntriesFrom(p1, _repeated_LevelInfos_codec);
 				}
 				break;
 			case 50u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				DescFullStrKey = string.Intern(_1.ReadString());
+				DescFullStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

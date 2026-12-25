@@ -6,7 +6,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class HomeBuildingLevelUpUITask(string _1) : UITask(typeof(HomeBuildingLevelUpUITask).Name)
+public sealed class HomeBuildingLevelUpUITask(string p1) : UITask(typeof(HomeBuildingLevelUpUITask).Name)
 {
 	private HomeBuildingLevelUpUIController m_mainCtrl;
 
@@ -37,11 +37,11 @@ public sealed class HomeBuildingLevelUpUITask(string _1) : UITask(typeof(HomeBui
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HomeBuildingLevelUpUITask StartUITask(HomeBuildingType _1)
+	public static HomeBuildingLevelUpUITask StartUITask(HomeBuildingType p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(HomeBuildingLevelUpUITask).Name);
-		uIIntentCustom.SetParam("HomeBuildingType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is HomeBuildingLevelUpUITask result))
+		uIIntentCustom.SetParam("HomeBuildingType", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is HomeBuildingLevelUpUITask result))
 		{
 			Debug.LogError("start HomeMainUITask error! ");
 			return null;
@@ -49,10 +49,10 @@ public sealed class HomeBuildingLevelUpUITask(string _1) : UITask(typeof(HomeBui
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -65,10 +65,10 @@ public sealed class HomeBuildingLevelUpUITask(string _1) : UITask(typeof(HomeBui
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -110,9 +110,9 @@ public sealed class HomeBuildingLevelUpUITask(string _1) : UITask(typeof(HomeBui
 		}
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
@@ -131,11 +131,11 @@ public sealed class HomeBuildingLevelUpUITask(string _1) : UITask(typeof(HomeBui
 	{
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_buildingType = _1.GetStructParam<HomeBuildingType>("HomeBuildingType");
+			m_buildingType = p1.GetStructParam<HomeBuildingType>("HomeBuildingType");
 		}
 	}
 }

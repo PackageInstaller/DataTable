@@ -59,19 +59,19 @@ public class DelegateActorListUIController : UIControllerBase
 		m_sortBtn.onClick.AddListener(OnSortBtnClicked);
 		m_scrollRect.prefabPool.EventOnPoolObjectCreated += OnActorItemCreate;
 		m_scrollRect.prefabPool.CreatePools();
-		m_itemProto.SetActiveSafely(_1: false);
+		m_itemProto.SetActiveSafely(p2: false);
 	}
 
-	private void OnActorItemCreate(string _1, GameObject _1)
+	private void OnActorItemCreate(string p1, GameObject p2)
 	{
-		DelegateActorUIController delegateActorUIController = GameObjectUtility.AddControllerToGameObject<DelegateActorUIController>(_1);
+		DelegateActorUIController delegateActorUIController = GameObjectUtility.AddControllerToGameObject<DelegateActorUIController>(p2);
 		delegateActorUIController.Init(delegateActorUIController);
 		delegateActorUIController.EventOnUIItemNeedFill = OnItemNeedFill;
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		DelegateActorUIController delegateActorUIController = _1 as DelegateActorUIController;
+		DelegateActorUIController delegateActorUIController = p1 as DelegateActorUIController;
 		if (delegateActorUIController == null || delegateActorUIController.ItemIndex >= m_actorIdList.Count)
 		{
 			Debug.LogError("mentorCtrl == null || mentorCtrl.ItemIndex >= m_actorIdList.Count");
@@ -85,11 +85,11 @@ public class DelegateActorListUIController : UIControllerBase
 		m_itemCtrlMap.set_Item(num, delegateActorUIController);
 	}
 
-	private void OnActorItemClick(int _1)
+	private void OnActorItemClick(int p1)
 	{
 		if (actionOnHandleActorClick != null)
 		{
-			actionOnHandleActorClick(_1, m_selectActorIdList.Contains(_1));
+			actionOnHandleActorClick(p1, m_selectActorIdList.Contains(p1));
 		}
 	}
 
@@ -110,23 +110,23 @@ public class DelegateActorListUIController : UIControllerBase
 		UpdateListInternal();
 	}
 
-	public void UpdateView(int _1, List<int> _1, List<int> _1)
+	public void UpdateView(int p1, List<int> p2, List<int> p3)
 	{
-		m_isMissionOfCharacterFregment = DelegateUIUtility.IsMissionActorPiece(_1);
-		m_actorIdList = _1;
+		m_isMissionOfCharacterFregment = DelegateUIUtility.IsMissionActorPiece(p1);
+		m_actorIdList = p2;
 		ClearSelectionState();
-		if (_1 != null)
+		if (p3 != null)
 		{
-			m_selectActorIdList.AddRange(_1);
+			m_selectActorIdList.AddRange(p3);
 		}
 		UpdateListInternal();
 	}
 
-	public void UpdateView(List<int> _1)
+	public void UpdateView(List<int> p1)
 	{
 		m_isMissionOfCharacterFregment = false;
 		m_actorIdList.Clear();
-		m_actorIdList.AddRange(_1);
+		m_actorIdList.AddRange(p1);
 		ClearSelectionState();
 		UpdateListInternal();
 	}
@@ -137,31 +137,31 @@ public class DelegateActorListUIController : UIControllerBase
 		{
 			if (m_itemCtrlMap.ContainsKey(selectActorId))
 			{
-				m_itemCtrlMap.get_Item(selectActorId).SetSelect(_1: false);
+				m_itemCtrlMap.get_Item(selectActorId).SetSelect(p1: false);
 			}
 		}
 		m_selectActorIdList.Clear();
 	}
 
-	public void SelectActor(int _1, bool _1)
+	public void SelectActor(int p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			if (!m_selectActorIdList.Contains(_1))
+			if (!m_selectActorIdList.Contains(p1))
 			{
-				m_selectActorIdList.Add(_1);
+				m_selectActorIdList.Add(p1);
 			}
-			if (m_itemCtrlMap.ContainsKey(_1))
+			if (m_itemCtrlMap.ContainsKey(p1))
 			{
-				m_itemCtrlMap.get_Item(_1).SetSelect(_1: true);
+				m_itemCtrlMap.get_Item(p1).SetSelect(p1: true);
 			}
 		}
 		else
 		{
-			m_selectActorIdList.Remove(_1);
-			if (m_itemCtrlMap.ContainsKey(_1))
+			m_selectActorIdList.Remove(p1);
+			if (m_itemCtrlMap.ContainsKey(p1))
 			{
-				m_itemCtrlMap.get_Item(_1).SetSelect(_1: false);
+				m_itemCtrlMap.get_Item(p1).SetSelect(p1: false);
 			}
 		}
 	}
@@ -179,20 +179,20 @@ public class DelegateActorListUIController : UIControllerBase
 		switch (m_sortType)
 		{
 		case ESortType.Quality:
-			m_sortText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Rarity);
+			m_sortText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Character_Rarity);
 			m_actorIdList.Sort(OnSortByQuality);
 			break;
 		case ESortType.Condition:
-			m_sortText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Delegate_ConditionFit);
+			m_sortText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Delegate_ConditionFit);
 			m_actorIdList.Sort(OnSortByCondition);
 			actionAfterSortByCondition?.Invoke(m_actorIdList);
 			break;
 		case ESortType.BattlePowerDown:
-			m_sortText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Power));
+			m_sortText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_Character_Power));
 			m_actorIdList.Sort(OnSortByPowerDown);
 			break;
 		case ESortType.BattlePowerUp:
-			m_sortText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Power));
+			m_sortText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_Character_Power));
 			m_actorIdList.Sort(OnSortByPowerUp);
 			break;
 		case ESortType.Max:
@@ -200,15 +200,15 @@ public class DelegateActorListUIController : UIControllerBase
 		}
 	}
 
-	private int OnSortByQuality(int _1, int _1)
+	private int OnSortByQuality(int p1, int p2)
 	{
 		GamePlayer obj = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer;
-		IStaticActor staticActor = obj._0024qmD(_1);
-		IStaticActor staticActor2 = obj._0024qmD(_1);
+		IStaticActor staticActor = obj._0024snD(p1);
+		IStaticActor staticActor2 = obj._0024snD(p2);
 		if (m_isMissionOfCharacterFregment)
 		{
-			int num = staticActor._0024BFC();
-			int num2 = staticActor2._0024BFC();
+			int num = staticActor._0024xgC();
+			int num2 = staticActor2._0024xgC();
 			if (num == 6 && num2 != 6)
 			{
 				return 1;
@@ -218,34 +218,34 @@ public class DelegateActorListUIController : UIControllerBase
 				return -1;
 			}
 		}
-		int num3 = (int)staticActor2._0024EFC();
-		if (CharacterUtil.IsURLCollectionChr(_1))
+		int num3 = (int)staticActor2._0024aGC();
+		if (CharacterUtil.IsURLCollectionChr(p2))
 		{
 			num3++;
 		}
-		int num4 = (int)staticActor._0024EFC();
-		if (CharacterUtil.IsURLCollectionChr(_1))
+		int num4 = (int)staticActor._0024aGC();
+		if (CharacterUtil.IsURLCollectionChr(p1))
 		{
 			num4++;
 		}
 		int num5 = num3.CompareTo(num4);
 		if (num5 == 0)
 		{
-			num5 = _1.CompareTo(_1);
+			num5 = p1.CompareTo(p2);
 		}
 		return num5;
 	}
 
-	private int OnSortByCondition(int _1, int _1)
+	private int OnSortByCondition(int p1, int p2)
 	{
 		IStaticActor staticActor = null;
 		IStaticActor staticActor2 = null;
 		if (m_isMissionOfCharacterFregment)
 		{
-			staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
-			staticActor2 = GameStaticVar.gamePlayer._0024qmD(_1);
-			int num = staticActor._0024BFC();
-			int num2 = staticActor2._0024BFC();
+			staticActor = GameStaticVar.gamePlayer._0024snD(p1);
+			staticActor2 = GameStaticVar.gamePlayer._0024snD(p2);
+			int num = staticActor._0024xgC();
+			int num2 = staticActor2._0024xgC();
 			if (num == 6 && num2 != 6)
 			{
 				return 1;
@@ -255,47 +255,47 @@ public class DelegateActorListUIController : UIControllerBase
 				return -1;
 			}
 		}
-		int value = funcOnCalcActorConditionFit(_1, arg2: false);
-		int num3 = funcOnCalcActorConditionFit(_1, arg2: false).CompareTo(value);
+		int value = funcOnCalcActorConditionFit(p1, arg2: false);
+		int num3 = funcOnCalcActorConditionFit(p2, arg2: false).CompareTo(value);
 		if (num3 == 0)
 		{
-			int value2 = funcOnCalcActorConditionFit(_1, arg2: true);
-			num3 = funcOnCalcActorConditionFit(_1, arg2: true).CompareTo(value2);
+			int value2 = funcOnCalcActorConditionFit(p1, arg2: true);
+			num3 = funcOnCalcActorConditionFit(p2, arg2: true).CompareTo(value2);
 			if (num3 == 0)
 			{
-				IStaticActor staticActor3 = ((staticActor != null) ? staticActor : GameStaticVar.gamePlayer._0024qmD(_1));
-				num3 = ((staticActor2 != null) ? staticActor2 : GameStaticVar.gamePlayer._0024qmD(_1))._0024dJC().CompareTo(staticActor3._0024dJC());
+				IStaticActor staticActor3 = ((staticActor != null) ? staticActor : GameStaticVar.gamePlayer._0024snD(p1));
+				num3 = ((staticActor2 != null) ? staticActor2 : GameStaticVar.gamePlayer._0024snD(p2))._0024AKC().CompareTo(staticActor3._0024AKC());
 				if (num3 == 0)
 				{
-					num3 = _1.CompareTo(_1);
+					num3 = p1.CompareTo(p2);
 				}
 			}
 		}
 		return num3;
 	}
 
-	private int OnSortByPowerUp(int _1, int _1)
+	private int OnSortByPowerUp(int p1, int p2)
 	{
 		if (!(PlayerContextBase.GetInstance() is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return 0;
 		}
-		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(_1);
-		IStaticActor staticActor2 = projectUPlayerContext.GamePlayer._0024qmD(_1);
-		int num = staticActor?._0024dJC() ?? 0;
-		return (staticActor2?._0024dJC() ?? 0) - num;
+		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024snD(p1);
+		IStaticActor staticActor2 = projectUPlayerContext.GamePlayer._0024snD(p2);
+		int num = staticActor?._0024AKC() ?? 0;
+		return (staticActor2?._0024AKC() ?? 0) - num;
 	}
 
-	private int OnSortByPowerDown(int _1, int _1)
+	private int OnSortByPowerDown(int p1, int p2)
 	{
 		if (!(PlayerContextBase.GetInstance() is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return 0;
 		}
-		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(_1);
-		IStaticActor staticActor2 = projectUPlayerContext.GamePlayer._0024qmD(_1);
-		int num = staticActor?._0024dJC() ?? 0;
-		int num2 = staticActor2?._0024dJC() ?? 0;
+		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024snD(p1);
+		IStaticActor staticActor2 = projectUPlayerContext.GamePlayer._0024snD(p2);
+		int num = staticActor?._0024AKC() ?? 0;
+		int num2 = staticActor2?._0024AKC() ?? 0;
 		return num - num2;
 	}
 }

@@ -7,127 +7,127 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerSouShen : IGamePlayerSouShenBase
 {
-	SouShenCharacterMonsterRefinerCard _0024ibD(int _1);
+	SouShenCharacterMonsterRefinerCard _0024kcD(int p1);
 
-	SouShenCharacterCard _0024IbD(int _1);
+	SouShenCharacterCard _0024KcD(int p1);
 
-	SouShenMonsterCard _0024jbD(int _1);
+	SouShenMonsterCard _0024lcD(int p1);
 
-	SouShenSpellCard _0024JbD(int _1);
+	SouShenSpellCard _0024LcD(int p1);
 
-	int _0024kbD(int _1);
+	int _0024mcD(int p1);
 
-	IStaticActor _0024hbD(int _1);
+	IStaticActor _0024jcD(int p1);
 
-	IStaticActor _0024HbD(int _1);
+	IStaticActor _0024JcD(int p1);
 
-	IStaticActor _0024mbD(int _1);
+	IStaticActor _0024ocD(int p1);
 
-	IStaticActor _0024MbD(int _1);
+	IStaticActor _0024OcD(int p1);
 
-	IStaticActor _0024nbD(int _1);
+	IStaticActor _0024pcD(int p1);
 
-	bool _0024KbD(int _1, out SouShenCharacterMonsterRefinerCard _1, out List<SouShenCharacterCard> _1, out List<SouShenMonsterCard> _1, out List<SouShenSpellCard> _1);
+	bool _0024McD(int p1, out SouShenCharacterMonsterRefinerCard p2, out List<SouShenCharacterCard> p3, out List<SouShenMonsterCard> p4, out List<SouShenSpellCard> p5);
 
-	SouShenCharacterCard _0024lbD(int _1, int _1);
+	SouShenCharacterCard _0024ncD(int p1, int p2);
 
-	IStaticActor _0024LbD(int _1, int _1);
+	IStaticActor _0024NcD(int p1, int p2);
 
-	SouShenCharacterMonsterRefinerCard _0024NbD(int _1);
+	SouShenCharacterMonsterRefinerCard _0024PcD(int p1);
 
-	SouShenMonsterCard _0024obD(int _1, int _1);
+	SouShenMonsterCard _0024qcD(int p1, int p2);
 
-	SouShenSpellCard _0024ObD(int _1, int _1);
+	SouShenSpellCard _0024QcD(int p1, int p2);
 
-	IEnumerable<SouShenCharacterMonsterRefinerCard> _0024pbD();
+	IEnumerable<SouShenCharacterMonsterRefinerCard> _0024rcD();
 
-	IEnumerable<int> _0024PbD();
+	IEnumerable<int> _0024RcD();
 
-	IEnumerable<SouShenCharacterCard> _0024qbD();
+	IEnumerable<SouShenCharacterCard> _0024scD();
 
-	IEnumerable<int> _0024QbD();
+	IEnumerable<int> _0024ScD();
 
-	IEnumerable<SouShenMonsterCard> _0024rbD();
+	IEnumerable<SouShenMonsterCard> _0024tcD();
 
-	IEnumerable<int> _0024RbD();
+	IEnumerable<int> _0024TcD();
 
-	IEnumerable<SouShenSpellCard> _0024sbD();
+	IEnumerable<SouShenSpellCard> _0024ucD();
 
-	IEnumerable<int> _0024SbD();
+	IEnumerable<int> _0024UcD();
 
-	void _0024tbD(SouShenCardGroupInfo _1);
+	void _0024vcD(SouShenCardGroupInfo p1);
 
-	void _0024TbD(int _1, int _1, List<int> _1, List<int> _1);
+	void _0024VcD(int p1, int p2, List<int> p3, List<int> p4);
 
-	void _0024ubD(bool _1, int _1, int _1, bool _1);
+	void _0024wcD(bool p1, int p2, int p3, bool p4);
 
-	void _0024UbD(int _1, string _1);
+	void _0024WcD(int p1, string p2);
 
-	void _0024vbD(int _1, List<int> _1);
+	void _0024xcD(int p1, List<int> p2);
 
-	void _0024wbD(List<int> _1);
+	void _0024ycD(List<int> p1);
 
-	void _0024WbD(int _1, int _1, int _1, bool _1, bool _1);
+	void _0024YcD(int p1, int p2, int p3, bool p4, bool p5);
 
-	void _0024xbD(int _1);
+	void _0024zcD(int p1);
 
-	void _0024XbD(int _1, List<int> _1);
+	void _0024ZcD(int p1, List<int> p2);
 
-	void _0024ybD(List<int> _1, List<BagItem> _1);
+	void _0024aCD(List<int> p1, List<BagItem> p2);
 
-	void _0024YbD(int _1, SouShenCardGroupExportInfo _1);
+	void _0024ACD(int p1, SouShenCardGroupExportInfo p2);
 
-	void _0024zbD(List<int> _1, DateTime _1);
+	void _0024bCD(List<int> p1, DateTime p2);
 
-	IEnumerable<SouShenMissionNPCInfo> _0024ZbD();
+	IEnumerable<SouShenMissionNPCInfo> _0024BCD();
 
-	void _0024aBD(int _1);
+	void _0024cCD(int p1);
 
-	IEnumerable<SouShenBossChallengeInfo> _0024ABD();
+	IEnumerable<SouShenBossChallengeInfo> _0024CCD();
 
-	void _0024CBD(bool _1, int _1, int _1, int _1);
+	void _0024ECD(bool p1, int p2, int p3, int p4);
 
-	void _0024dBD(BattleRecord _1, SouShenBattleResultInfo _1);
+	void _0024fCD(BattleRecord p1, SouShenBattleResultInfo p2);
 
-	IEnumerable<SouShenCardGroupInfo> _0024bBD();
+	IEnumerable<SouShenCardGroupInfo> _0024dCD();
 
-	void _0024BBD(int _1);
+	void _0024DCD(int p1);
 
-	int _0024cBD();
+	int _0024eCD();
 
-	void _0024CbD(SouShenAchieveType _1);
+	void _0024EcD(SouShenAchieveType p1);
 
-	void _0024dbD(int _1);
+	void _0024fcD(int p1);
 
-	bool _0024DbD(int _1);
+	bool _0024FcD(int p1);
 
-	bool _0024ebD(int _1);
+	bool _0024gcD(int p1);
 
-	bool _0024EbD(int _1, SouShenExploreEventUnlockCondition _1);
+	bool _0024GcD(int p1, SouShenExploreEventUnlockCondition p2);
 
-	bool _0024fbD(int _1, out DateTime _1);
+	bool _0024hcD(int p1, out DateTime p2);
 
-	void _0024FbD(int _1, List<BagItem> _1);
+	void _0024HcD(int p1, List<BagItem> p2);
 
-	bool _0024gbD(int _1, out SouShenExploreClientData _1);
+	bool _0024icD(int p1, out SouShenExploreClientData p2);
 
-	void _0024DBD(List<BagItem> _1);
+	void _0024FCD(List<BagItem> p1);
 
-	void _0024eBD(SouShenPVPBattleReportInfo _1);
+	void _0024gCD(SouShenPVPBattleReportInfo p1);
 
-	IEnumerable<SouShenPVPBattleReportInfo> _0024EBD();
+	IEnumerable<SouShenPVPBattleReportInfo> _0024GCD();
 
-	void _0024fBD(SouShenCardPoolInfo _1, int _1, List<int> _1, List<int> _1, int _1);
+	void _0024hCD(SouShenCardPoolInfo p1, int p2, List<int> p3, List<int> p4, int p5);
 
-	void _0024FBD(int _1);
+	void _0024HCD(int p1);
 
-	void _0024gBD(int _1);
+	void _0024iCD(int p1);
 
-	IEnumerable<ConfigDataSouShenSelectCardPoolInfo> _0024GBD();
+	IEnumerable<ConfigDataSouShenSelectCardPoolInfo> _0024ICD();
 
-	bool _0024hBD();
+	bool _0024jCD();
 
-	int _0024HBD();
+	int _0024JCD();
 
-	int _0024iBD();
+	int _0024kCD();
 }

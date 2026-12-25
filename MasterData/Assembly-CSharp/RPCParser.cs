@@ -7,7 +7,7 @@ using UnityEngine;
 
 public class RPCParser
 {
-	public delegate object RpcMethod(List<object> _1);
+	public delegate object RpcMethod(List<object> p1);
 
 	protected Dictionary<string, RpcMethod> RPCHandler = new Dictionary<string, RpcMethod>();
 
@@ -18,94 +18,94 @@ public class RPCParser
 		StringEscapeHandling = StringEscapeHandling.EscapeNonAscii
 	};
 
-	public string HandleMessage(string _1)
+	public string HandleMessage(string p1)
 	{
-		Dictionary<string, object> dictionary = JsonConvert.DeserializeObject<Dictionary<string, object>>(_1, settings);
+		Dictionary<string, object> dictionary = JsonConvert.DeserializeObject<Dictionary<string, object>>(p1, settings);
 		if (!dictionary.TryGetValue("method", out var value))
 		{
 			UnityEngine.Debug.Log("ignore message without method");
 			return null;
 		}
 		string text = value.ToString();
-		object obj = (dictionary.TryGetValue("id", out var value2) ? value2 : null);
+		object p2 = (dictionary.TryGetValue("id", out var value2) ? value2 : null);
 		try
 		{
-			object obj2;
+			object p3;
 			if (text != null && text == "Invoke")
 			{
-				obj2 = PocoListenerUtils.HandleInvocation(Listeners, dictionary);
+				p3 = PocoListenerUtils.HandleInvocation(Listeners, dictionary);
 			}
 			else
 			{
-				List<object> list = null;
+				List<object> p4 = null;
 				if (dictionary.TryGetValue("params", out var value3))
 				{
-					list = ((JArray)value3).ToObject<List<object>>();
+					p4 = ((JArray)value3).ToObject<List<object>>();
 				}
-				obj2 = RPCHandler.get_Item(text)(list);
+				p3 = RPCHandler.get_Item(text)(p4);
 			}
-			return formatResponse(obj, obj2);
+			return formatResponse(p2, p3);
 		}
 		catch (Exception ex)
 		{
 			UnityEngine.Debug.LogError(ex);
-			return formatResponseError(obj, null, ex);
+			return formatResponseError(p2, null, ex);
 		}
 	}
 
-	public string formatRequest(string _1, object _1, List<object> _1 = null)
+	public string formatRequest(string p1, object p2, List<object> p3 = null)
 	{
 		Dictionary<string, object> dictionary = new Dictionary<string, object>();
 		dictionary.set_Item("jsonrpc", (object)"2.0");
-		dictionary.set_Item("method", (object)_1);
-		if (_1 != null)
+		dictionary.set_Item("method", (object)p1);
+		if (p3 != null)
 		{
-			dictionary.set_Item("params", (object)JsonConvert.SerializeObject(_1, settings));
+			dictionary.set_Item("params", (object)JsonConvert.SerializeObject(p3, settings));
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			dictionary.set_Item("id", _1);
+			dictionary.set_Item("id", p2);
 		}
 		return JsonConvert.SerializeObject(dictionary, settings);
 	}
 
-	public string formatResponse(object _1, object _1)
+	public string formatResponse(object p1, object p2)
 	{
 		return JsonConvert.SerializeObject(new Dictionary<string, object>
 		{
 			["jsonrpc"] = "2.0",
-			["id"] = _1,
-			["result"] = _1
+			["id"] = p1,
+			["result"] = p2
 		}, settings);
 	}
 
-	public string formatResponseError(object _1, IDictionary<string, object> _1, Exception _1)
+	public string formatResponseError(object p1, IDictionary<string, object> p2, Exception p3)
 	{
 		Dictionary<string, object> dictionary = new Dictionary<string, object>
 		{
 			["jsonrpc"] = "2.0",
-			["id"] = _1
+			["id"] = p1
 		};
 		Dictionary<string, object> dictionary2 = new Dictionary<string, object>
 		{
 			["code"] = 1,
-			["message"] = _1.ToString()
+			["message"] = p3.ToString()
 		};
-		if (_1 != null)
+		if (p2 != null)
 		{
-			dictionary2.set_Item("data", (object)_1);
+			dictionary2.set_Item("data", (object)p2);
 		}
 		dictionary.set_Item("error", (object)dictionary2);
 		return JsonConvert.SerializeObject(dictionary, settings);
 	}
 
-	public void addRpcMethod(string _1, RpcMethod _1)
+	public void addRpcMethod(string p1, RpcMethod p2)
 	{
-		RPCHandler.set_Item(_1, _1);
+		RPCHandler.set_Item(p1, p2);
 	}
 
-	public void addListener(object _1, string _1, MethodInfo _1)
+	public void addListener(object p1, string p2, MethodInfo p3)
 	{
-		Listeners.set_Item(_1, (_1, _1));
+		Listeners.set_Item(p2, (p1, p3));
 	}
 }

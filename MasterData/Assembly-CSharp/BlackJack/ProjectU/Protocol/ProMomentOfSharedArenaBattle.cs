@@ -44,11 +44,11 @@ public sealed class ProMomentOfSharedArenaBattle : IMessage<ProMomentOfSharedAre
 	}
 
 	[DebuggerNonUserCode]
-	public ProMomentOfSharedArenaBattle(ProMomentOfSharedArenaBattle _1)
+	public ProMomentOfSharedArenaBattle(ProMomentOfSharedArenaBattle p1)
 		: this()
 	{
-		ReportInfo_ = ((_1.ReportInfo_ != null) ? _1.ReportInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ReportInfo_ = ((p1.ReportInfo_ != null) ? p1.ReportInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class ProMomentOfSharedArenaBattle : IMessage<ProMomentOfSharedAre
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProMomentOfSharedArenaBattle);
+		return Equals(p1 as ProMomentOfSharedArenaBattle);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProMomentOfSharedArenaBattle _1)
+	public bool Equals(ProMomentOfSharedArenaBattle p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(ReportInfo, _1.ReportInfo))
+		if (!object.Equals(ReportInfo, p1.ReportInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class ProMomentOfSharedArenaBattle : IMessage<ProMomentOfSharedAre
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ReportInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(ReportInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(ReportInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class ProMomentOfSharedArenaBattle : IMessage<ProMomentOfSharedAre
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProMomentOfSharedArenaBattle _1)
+	public void MergeFrom(ProMomentOfSharedArenaBattle p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ReportInfo_ != null)
+		if (p1.ReportInfo_ != null)
 		{
 			if (ReportInfo_ == null)
 			{
 				ReportInfo_ = new ProArenaBattleReportInfo();
 			}
-			ReportInfo.MergeFrom(_1.ReportInfo);
+			ReportInfo.MergeFrom(p1.ReportInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (ReportInfo_ == null)
 			{
 				ReportInfo_ = new ProArenaBattleReportInfo();
 			}
-			_1.ReadMessage(ReportInfo_);
+			p1.ReadMessage(ReportInfo_);
 		}
 	}
 }

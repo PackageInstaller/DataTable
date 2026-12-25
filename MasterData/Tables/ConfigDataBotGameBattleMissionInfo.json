@@ -623,7 +623,7 @@
     ],
     "ArchCond2": 10,
     "RewardDropId": 351731211,
-    "MissionDescStrKey": "ST:272568",
+    "MissionDescStrKey": "ST:272498",
     "MissionTitleStrKey": "ST:263827"
   },
   {
@@ -634,7 +634,7 @@
     ],
     "ArchCond2": 10,
     "RewardDropId": 351731212,
-    "MissionDescStrKey": "ST:273876",
+    "MissionDescStrKey": "ST:273966",
     "MissionTitleStrKey": "ST:57705"
   },
   {
@@ -645,7 +645,7 @@
     ],
     "ArchCond2": 10,
     "RewardDropId": 351731213,
-    "MissionDescStrKey": "ST:272570",
+    "MissionDescStrKey": "ST:272500",
     "MissionTitleStrKey": "ST:62751"
   },
   {
@@ -656,7 +656,7 @@
     ],
     "ArchCond2": 7,
     "RewardDropId": 351731214,
-    "MissionDescStrKey": "ST:272571",
+    "MissionDescStrKey": "ST:272501",
     "MissionTitleStrKey": "ST:43681"
   },
   {
@@ -667,7 +667,7 @@
     ],
     "ArchCond2": 7,
     "RewardDropId": 351731215,
-    "MissionDescStrKey": "ST:272572",
+    "MissionDescStrKey": "ST:272502",
     "MissionTitleStrKey": "ST:264486"
   },
   {
@@ -678,7 +678,7 @@
     ],
     "ArchCond2": 7,
     "RewardDropId": 351731216,
-    "MissionDescStrKey": "ST:272573",
+    "MissionDescStrKey": "ST:272503",
     "MissionTitleStrKey": "ST:264487"
   },
   {
@@ -689,7 +689,7 @@
     ],
     "ArchCond2": 7,
     "RewardDropId": 351731217,
-    "MissionDescStrKey": "ST:272574",
+    "MissionDescStrKey": "ST:272504",
     "MissionTitleStrKey": "ST:244343"
   },
   {
@@ -700,7 +700,7 @@
     ],
     "ArchCond2": 3,
     "RewardDropId": 351731218,
-    "MissionDescStrKey": "ST:272575",
+    "MissionDescStrKey": "ST:272505",
     "MissionTitleStrKey": "ST:244344"
   },
   {
@@ -711,7 +711,7 @@
     ],
     "ArchCond2": 10,
     "RewardDropId": 351741211,
-    "MissionDescStrKey": "ST:273794",
+    "MissionDescStrKey": "ST:273771",
     "MissionTitleStrKey": "ST:263827"
   },
   {
@@ -722,7 +722,7 @@
     ],
     "ArchCond2": 10,
     "RewardDropId": 351741212,
-    "MissionDescStrKey": "ST:273876",
+    "MissionDescStrKey": "ST:273966",
     "MissionTitleStrKey": "ST:57705"
   },
   {
@@ -733,7 +733,7 @@
     ],
     "ArchCond2": 7,
     "RewardDropId": 351741214,
-    "MissionDescStrKey": "ST:273795",
+    "MissionDescStrKey": "ST:273772",
     "MissionTitleStrKey": "ST:43681"
   },
   {
@@ -744,7 +744,7 @@
     ],
     "ArchCond2": 7,
     "RewardDropId": 351741215,
-    "MissionDescStrKey": "ST:273796",
+    "MissionDescStrKey": "ST:273773",
     "MissionTitleStrKey": "ST:264486"
   },
   {
@@ -755,7 +755,7 @@
     ],
     "ArchCond2": 7,
     "RewardDropId": 351741216,
-    "MissionDescStrKey": "ST:273797",
+    "MissionDescStrKey": "ST:273774",
     "MissionTitleStrKey": "ST:264487"
   },
   {
@@ -766,7 +766,7 @@
     ],
     "ArchCond2": 10,
     "RewardDropId": 351741213,
-    "MissionDescStrKey": "ST:272570",
+    "MissionDescStrKey": "ST:272500",
     "MissionTitleStrKey": "ST:66195"
   },
   {
@@ -777,7 +777,7 @@
     ],
     "ArchCond2": 7,
     "RewardDropId": 351741217,
-    "MissionDescStrKey": "ST:273798",
+    "MissionDescStrKey": "ST:273775",
     "MissionTitleStrKey": "ST:62751"
   },
   {
@@ -788,7 +788,95 @@
     ],
     "ArchCond2": 3,
     "RewardDropId": 351741218,
-    "MissionDescStrKey": "ST:273799",
+    "MissionDescStrKey": "ST:273776",
+    "MissionTitleStrKey": "ST:244344"
+  },
+  {
+    "ID": 7501,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/XiaZhuImage_ABS/Dashi_20w.png@Dashi_20w",
+    "AchCond1": [
+      27506201
+    ],
+    "ArchCond2": 10,
+    "RewardDropId": 351751211,
+    "MissionDescStrKey": "ST:272498",
+    "MissionTitleStrKey": "ST:263827"
+  },
+  {
+    "ID": 7502,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/XiaZhuImage_ABS/Dashi_30w.png@Dashi_30w",
+    "AchCond1": [
+      27506202
+    ],
+    "ArchCond2": 10,
+    "RewardDropId": 351751212,
+    "MissionDescStrKey": "ST:273966",
+    "MissionTitleStrKey": "ST:57705"
+  },
+  {
+    "ID": 7503,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/XiaZhuImage_ABS/Dashi_50w.png@Dashi_50w",
+    "AchCond1": [
+      27506203
+    ],
+    "ArchCond2": 10,
+    "RewardDropId": 351751213,
+    "MissionDescStrKey": "ST:276361",
+    "MissionTitleStrKey": "ST:62751"
+  },
+  {
+    "ID": 7504,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/XiaZhuImage_ABS/Dashi_100w.png@Dashi_100w",
+    "AchCond1": [
+      27506204
+    ],
+    "ArchCond2": 7,
+    "RewardDropId": 351751214,
+    "MissionDescStrKey": "ST:276517",
+    "MissionTitleStrKey": "ST:43681"
+  },
+  {
+    "ID": 7505,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/XiaZhuImage_ABS/Dashi_100w.png@Dashi_100w",
+    "AchCond1": [
+      27506205
+    ],
+    "ArchCond2": 7,
+    "RewardDropId": 351751215,
+    "MissionDescStrKey": "ST:276362",
+    "MissionTitleStrKey": "ST:264486"
+  },
+  {
+    "ID": 7506,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/XiaZhuImage_ABS/Dashi_100w.png@Dashi_100w",
+    "AchCond1": [
+      27506206
+    ],
+    "ArchCond2": 7,
+    "RewardDropId": 351751216,
+    "MissionDescStrKey": "ST:276363",
+    "MissionTitleStrKey": "ST:264487"
+  },
+  {
+    "ID": 7507,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/XiaZhuImage_ABS/Dashi_300w.png@Dashi_300w",
+    "AchCond1": [
+      27506207
+    ],
+    "ArchCond2": 7,
+    "RewardDropId": 351751217,
+    "MissionDescStrKey": "ST:276622",
+    "MissionTitleStrKey": "ST:244343"
+  },
+  {
+    "ID": 7508,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/XiaZhuImage_ABS/Dashi_500w.png@Dashi_500w",
+    "AchCond1": [
+      27506208
+    ],
+    "ArchCond2": 3,
+    "RewardDropId": 351751218,
+    "MissionDescStrKey": "ST:276365",
     "MissionTitleStrKey": "ST:244344"
   },
   {

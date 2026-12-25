@@ -1,0 +1,49 @@
+using System;
+using BlackJack.ConfigData;
+using BlackJack.ProjectU.Common;
+using BlackJack.ProjectU.Common.Components.Base;
+using UnityEngine;
+
+namespace BlackJack.ProjectU.UI;
+
+public class UnchartedActivityButtonConfig : UnchartedButtonConfig
+{
+	[SerializeField]
+	private int m_activityButtonId;
+
+	public int activityId => ConfigDataLoader.Instance.GetConfigDataOperationalActivityButtonInfo(m_activityButtonId)?.ActivityId ?? 0;
+
+	public OperationalActivityType activityType => ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(activityId)?.ActivityType ?? OperationalActivityType.OperationalActivityType_None;
+
+	public override GameFunctionType gameFuncType => UnchartedUIUtility.AdaptGameFunctionType(activityType);
+
+	public void SetActivityButtonId(int p1)
+	{
+		m_activityButtonId = p1;
+	}
+
+	protected override void OnRefresh()
+	{
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(activityId);
+		if (iLBOperationalActivityBase != null && !OperateActivityUIUtil.IsPastActivity(activityId))
+		{
+			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
+			if (currServerTime < iLBOperationalActivityBase._0024gke())
+			{
+				RefreshByState(EState.Prepare);
+			}
+			else if (currServerTime < iLBOperationalActivityBase._0024hke())
+			{
+				RefreshByState(EState.During, iLBOperationalActivityBase._0024Gke(), iLBOperationalActivityBase._0024hke());
+			}
+			else if (currServerTime < iLBOperationalActivityBase._0024Hke())
+			{
+				RefreshByState(EState.Reward, iLBOperationalActivityBase._0024Hke());
+			}
+			else
+			{
+				RefreshByState(EState.None);
+			}
+		}
+	}
+}

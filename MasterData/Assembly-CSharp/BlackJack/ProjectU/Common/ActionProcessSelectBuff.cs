@@ -11,8 +11,8 @@ public class ActionProcessSelectBuff : ActionProcess
 
 	public List<int> m_bufList = new List<int>();
 
-	public ActionProcessSelectBuff(int _1)
-		: base(_1)
+	public ActionProcessSelectBuff(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SelectBuff;
 	}

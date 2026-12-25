@@ -87,13 +87,13 @@ public sealed class WorldMapStrangeMazeUIController : UIControllerBase
 
 	public UIProcess CreateShowUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataWorldMapInfo _1)
+	public void UpdateView(ConfigDataWorldMapInfo p1)
 	{
-		WorldMapInfo = _1;
+		WorldMapInfo = p1;
 		UpdateMonsterAndBoxNum();
 		UpdateEvent();
 		StrangeMazeUtil.UpdateStrangeMazeMission();
@@ -102,9 +102,9 @@ public sealed class WorldMapStrangeMazeUIController : UIControllerBase
 		m_currencyCtrl.Refresh();
 	}
 
-	public void ShowOrHidePanel(bool _1)
+	public void ShowOrHidePanel(bool p1)
 	{
-		m_panelState.SetActiveSafely(_1);
+		m_panelState.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -125,40 +125,40 @@ public sealed class WorldMapStrangeMazeUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void SetBelongUITask(UITaskBase _1)
+	public void SetBelongUITask(UITaskBase p1)
 	{
 	}
 
 	public void UpdateMonsterAndBoxNum()
 	{
-		int  = 0;
-		int _2 = 0;
-		int _3 = 0;
-		int _4 = 0;
-		WorldMapUtil.GetMapGroupEventAndMonsterCount(WorldMapInfo.ID, ref , ref _2, ref _3, ref _4);
-		string text = _2 + "/" + ;
-		string text2 = _4 + "/" + _3;
+		int p = 0;
+		int p2 = 0;
+		int p3 = 0;
+		int p4 = 0;
+		WorldMapUtil.GetMapGroupEventAndMonsterCount(WorldMapInfo.ID, ref p, ref p2, ref p3, ref p4);
+		string text = p2 + "/" + p;
+		string text2 = p4 + "/" + p3;
 		Color color = new Color(0.4666f, 0.949f, 0.675f);
-		m_bossText.text = UIUtility.AddColorTag(text.ToString(), ( == _2) ? color : Color.white);
-		m_chestText.text = UIUtility.AddColorTag(text2.ToString(), (_3 == _4) ? color : Color.white);
+		m_bossText.text = UIUtility.AddColorTag(text.ToString(), (p == p2) ? color : Color.white);
+		m_chestText.text = UIUtility.AddColorTag(text2.ToString(), (p3 == p4) ? color : Color.white);
 	}
 
 	public void UpdateEvent()
 	{
-		m_bossGroup.SetActiveSafely(_1: false);
-		m_tipsGroup2.SetActiveSafely(_1: false);
+		m_bossGroup.SetActiveSafely(p2: false);
+		m_tipsGroup2.SetActiveSafely(p2: false);
 		ConfigDataStrangeMazeInfo strangeMazeConf = StrangeMazeUtil.GetStrangeMazeConf();
 		RepeatedField<IntPair> unLockedEvents = strangeMazeConf.UnLockedEvents;
 		int num = 0;
 		foreach (IntPair item in unLockedEvents)
 		{
-			if (m_playerContext.GamePlayer._0024dWD(item.Key, item.Value))
+			if (m_playerContext.GamePlayer._0024fXD(item.Key, item.Value))
 			{
 				num++;
 			}
 		}
 		m_valueText.text = num + "/" + unLockedEvents.Count;
-		DateTime dateTime = m_playerContext.GamePlayer._0024NTd();
+		DateTime p = m_playerContext.GamePlayer._0024PUd();
 		int bossEventGroupId = strangeMazeConf.BossEventGroupId;
 		ConfigDataWayPointEventGroupInfo configDataWayPointEventGroupInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventGroupInfo(bossEventGroupId);
 		if (configDataWayPointEventGroupInfo == null)
@@ -167,20 +167,20 @@ public sealed class WorldMapStrangeMazeUIController : UIControllerBase
 		}
 		foreach (WayAndEventId item2 in strangeMazeConf.BossNormalEventInfo)
 		{
-			IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(item2.WayPointId);
-			if (pointNode != null && pointNode._0024WME(item2.EventId) != null)
+			IPointNode pointNode = m_playerContext.GamePlayer._0024lXD(item2.WayPointId);
+			if (pointNode != null && pointNode._0024ooE(item2.EventId) != null)
 			{
-				pointNode._0024WME(item2.EventId)._0024kME(0);
+				pointNode._0024ooE(item2.EventId)._0024BoE(0);
 			}
 		}
-		int num2 = m_playerContext.GamePlayer._0024rDD(bossEventGroupId);
+		int num2 = m_playerContext.GamePlayer._0024tED(bossEventGroupId);
 		_ = 0;
-		m_bossRefreshText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StriangeMazeTip1), num2 + "/" + configDataWayPointEventGroupInfo.DailyTimesLimit);
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024VYD(strangeMazeConf.ActivityId);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024uIe(dateTime) && !iLBOperationalActivityBase._0024UIe(dateTime))
+		m_bossRefreshText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_StriangeMazeTip1), num2 + "/" + configDataWayPointEventGroupInfo.DailyTimesLimit);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024XZD(strangeMazeConf.ActivityId);
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024jke(p) && !iLBOperationalActivityBase._0024Jke(p))
 		{
-			m_tipsGroup2.SetActiveSafely(_1: false);
-			m_bossRefreshText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_EventReviewTip3);
+			m_tipsGroup2.SetActiveSafely(p2: false);
+			m_bossRefreshText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_EventReviewTip3);
 		}
 	}
 
@@ -193,10 +193,10 @@ public sealed class WorldMapStrangeMazeUIController : UIControllerBase
 		}
 		else
 		{
-			m_shopRedMark.SetActiveSafely(_1: false);
+			m_shopRedMark.SetActiveSafely(p2: false);
 		}
 		XianJianChallengeUtils.UpdateChallengeRedPoint();
-		m_bossRedPoint._0024Fpb();
+		m_bossRedPoint._0024nPb();
 	}
 
 	private void OnBackCb()

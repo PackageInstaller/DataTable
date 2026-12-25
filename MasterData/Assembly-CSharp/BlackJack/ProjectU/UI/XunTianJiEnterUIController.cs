@@ -32,14 +32,14 @@ public class XunTianJiEnterUIController : UIControllerBase
 		m_itemPool.Setup(m_itemObj, m_itemRoot);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		string text = (_1 ? "Show" : "Close");
+		string text = (p1 ? "Show" : "Close");
 		if (m_mainStateCtrl.GetUIStateDescByName(text) == null)
 		{
 			return null;
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, text, false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, text, p3: false, p4: true));
 	}
 
 	public void UpdatePanel()
@@ -47,9 +47,9 @@ public class XunTianJiEnterUIController : UIControllerBase
 		m_itemPool.Deactive();
 		foreach (int key in ConfigDataLoader.Instance.GetAllConfigDataTianDiCollectXunTianJiInfo().Keys)
 		{
-			bool  = false;
-			XunTianJiEnterItemUIController xunTianJiEnterItemUIController = m_itemPool.Allocate(out );
-			if ()
+			bool p = false;
+			XunTianJiEnterItemUIController xunTianJiEnterItemUIController = m_itemPool.Allocate(out p);
+			if (p)
 			{
 				xunTianJiEnterItemUIController.Init(OnItemClick);
 			}
@@ -57,11 +57,11 @@ public class XunTianJiEnterUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemClick(int _1)
+	private void OnItemClick(int p1)
 	{
 		if (EventOnItemClick != null)
 		{
-			EventOnItemClick(_1);
+			EventOnItemClick(p1);
 		}
 	}
 }

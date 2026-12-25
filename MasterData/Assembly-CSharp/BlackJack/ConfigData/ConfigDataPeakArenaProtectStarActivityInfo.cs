@@ -112,15 +112,15 @@ public sealed class ConfigDataPeakArenaProtectStarActivityInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPeakArenaProtectStarActivityInfo(ConfigDataPeakArenaProtectStarActivityInfo _1)
+	public ConfigDataPeakArenaProtectStarActivityInfo(ConfigDataPeakArenaProtectStarActivityInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MinGrade_ = _1.MinGrade_;
-		MaxGrade_ = _1.MaxGrade_;
-		ProtectCountDaily_ = _1.ProtectCountDaily_;
-		ProtectItemID_ = _1.ProtectItemID_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MinGrade_ = p1.MinGrade_;
+		MaxGrade_ = p1.MaxGrade_;
+		ProtectCountDaily_ = p1.ProtectCountDaily_;
+		ProtectItemID_ = p1.ProtectItemID_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataPeakArenaProtectStarActivityInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPeakArenaProtectStarActivityInfo);
+		return Equals(p1 as ConfigDataPeakArenaProtectStarActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPeakArenaProtectStarActivityInfo _1)
+	public bool Equals(ConfigDataPeakArenaProtectStarActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MinGrade != _1.MinGrade)
+		if (MinGrade != p1.MinGrade)
 		{
 			return false;
 		}
-		if (MaxGrade != _1.MaxGrade)
+		if (MaxGrade != p1.MaxGrade)
 		{
 			return false;
 		}
-		if (ProtectCountDaily != _1.ProtectCountDaily)
+		if (ProtectCountDaily != p1.ProtectCountDaily)
 		{
 			return false;
 		}
-		if (ProtectItemID != _1.ProtectItemID)
+		if (ProtectItemID != p1.ProtectItemID)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataPeakArenaProtectStarActivityInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MinGrade != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MinGrade);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MinGrade);
 		}
 		if (MaxGrade != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MaxGrade);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MaxGrade);
 		}
 		if (ProtectCountDaily != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ProtectCountDaily);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ProtectCountDaily);
 		}
 		if (ProtectItemID != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ProtectItemID);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ProtectItemID);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataPeakArenaProtectStarActivityInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPeakArenaProtectStarActivityInfo _1)
+	public void MergeFrom(ConfigDataPeakArenaProtectStarActivityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.MinGrade != 0)
+			if (p1.MinGrade != 0)
 			{
-				MinGrade = _1.MinGrade;
+				MinGrade = p1.MinGrade;
 			}
-			if (_1.MaxGrade != 0)
+			if (p1.MaxGrade != 0)
 			{
-				MaxGrade = _1.MaxGrade;
+				MaxGrade = p1.MaxGrade;
 			}
-			if (_1.ProtectCountDaily != 0)
+			if (p1.ProtectCountDaily != 0)
 			{
-				ProtectCountDaily = _1.ProtectCountDaily;
+				ProtectCountDaily = p1.ProtectCountDaily;
 			}
-			if (_1.ProtectItemID != 0)
+			if (p1.ProtectItemID != 0)
 			{
-				ProtectItemID = _1.ProtectItemID;
+				ProtectItemID = p1.ProtectItemID;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MinGrade = _1.ReadInt32();
+				MinGrade = p1.ReadInt32();
 				break;
 			case 32u:
-				MaxGrade = _1.ReadInt32();
+				MaxGrade = p1.ReadInt32();
 				break;
 			case 40u:
-				ProtectCountDaily = _1.ReadInt32();
+				ProtectCountDaily = p1.ReadInt32();
 				break;
 			case 48u:
-				ProtectItemID = _1.ReadInt32();
+				ProtectItemID = p1.ReadInt32();
 				break;
 			}
 		}

@@ -50,17 +50,17 @@ public class HuanShouSaveUIController : UIControllerBase
 
 	public event Action<HuanShouSaveItemUIController> EventOnReplace;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(List<SBSectHuanShouSnapshotInfo> _1)
+	public void UpdatePanel(List<SBSectHuanShouSnapshotInfo> p1)
 	{
 		for (int i = 0; i < m_itemCtrls.Count; i++)
 		{
 			HuanShouSaveItemUIController huanShouSaveItemUIController = m_itemCtrls.get_Item(i);
-			SBSectHuanShouSnapshotInfo valueSafely = _1.GetValueSafely(i);
+			SBSectHuanShouSnapshotInfo valueSafely = p1.GetValueSafely(i);
 			huanShouSaveItemUIController.ShowItem(valueSafely, i);
 		}
 		m_befallButton.SetActiveSafely(HuanShouUtils.CanSave(out var _) && SBSectHomeUIUtil.IsInReward());
@@ -72,11 +72,11 @@ public class HuanShouSaveUIController : UIControllerBase
 		ConfigDataSelfBuildSectSeasonInfo curSeasonConfig = SBSectHomeUIUtil.GetCurSeasonConfig();
 		if (SBSectHomeUIUtil.IsInReward() || SBSectHomeUIUtil.IsOnSeason())
 		{
-			m_dateText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip8), curSeasonConfig.RewardStartDate.Year, curSeasonConfig.RewardStartDate.Month, curSeasonConfig.RewardStartDate.Day) + "-" + string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip8), curSeasonConfig.RewardEndDate.Year, curSeasonConfig.RewardEndDate.Month, curSeasonConfig.RewardEndDate.Day);
+			m_dateText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_HuanShouTip8), curSeasonConfig.RewardStartDate.Year, curSeasonConfig.RewardStartDate.Month, curSeasonConfig.RewardStartDate.Day) + "-" + string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_HuanShouTip8), curSeasonConfig.RewardEndDate.Year, curSeasonConfig.RewardEndDate.Month, curSeasonConfig.RewardEndDate.Day);
 		}
 		else
 		{
-			m_dateText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip10);
+			m_dateText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_HuanShouTip10);
 		}
 	}
 
@@ -106,27 +106,27 @@ public class HuanShouSaveUIController : UIControllerBase
 		});
 	}
 
-	private void AddCtrl(GameObject _1)
+	private void AddCtrl(GameObject p1)
 	{
-		HuanShouSaveItemUIController huanShouSaveItemUIController = GameObjectUtility.AddControllerToGameObject<HuanShouSaveItemUIController>(_1);
+		HuanShouSaveItemUIController huanShouSaveItemUIController = GameObjectUtility.AddControllerToGameObject<HuanShouSaveItemUIController>(p1);
 		huanShouSaveItemUIController.EventOnClick += CtrlOnEventOnClick;
 		huanShouSaveItemUIController.EventOnReplace += CtrlOnEventOnReplace;
 		m_itemCtrls.Add(huanShouSaveItemUIController);
 	}
 
-	private void CtrlOnEventOnClick(HuanShouSaveItemUIController _1)
+	private void CtrlOnEventOnClick(HuanShouSaveItemUIController p1)
 	{
 		if (EventOnClick != null)
 		{
-			EventOnClick(_1);
+			EventOnClick(p1);
 		}
 	}
 
-	private void CtrlOnEventOnReplace(HuanShouSaveItemUIController _1)
+	private void CtrlOnEventOnReplace(HuanShouSaveItemUIController p1)
 	{
 		if (EventOnReplace != null)
 		{
-			EventOnReplace(_1);
+			EventOnReplace(p1);
 		}
 	}
 }

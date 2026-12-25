@@ -10,7 +10,7 @@ public class GuildBattleSeasonRecordReqNetTask : NetWorkTaskBase
 	public List<GuildBattleSeasonRecord> m_rankRecords;
 
 	public GuildBattleSeasonRecordReqNetTask()
-		: base(10f, true, false)
+		: base(10f, p2: true, p3: false)
 	{
 	}
 
@@ -42,10 +42,10 @@ public class GuildBattleSeasonRecordReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnGuildBattleGetSeasonRecordAck(int _1, List<GuildBattleSeasonRecord> _1)
+	private void OnGuildBattleGetSeasonRecordAck(int p1, List<GuildBattleSeasonRecord> p2)
 	{
-		Result = _1;
-		m_rankRecords = _1;
+		Result = p1;
+		m_rankRecords = p2;
 		OnTransactionComplete();
 	}
 }

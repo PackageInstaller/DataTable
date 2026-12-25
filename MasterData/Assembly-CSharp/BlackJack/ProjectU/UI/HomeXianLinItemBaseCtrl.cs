@@ -15,9 +15,9 @@ public class HomeXianLinItemBaseCtrl : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_btn;
 
-	public void ShowItem(HomeBuilding _1)
+	public void ShowItem(HomeBuilding p1)
 	{
-		m_building = _1;
+		m_building = p1;
 		ShowInternal();
 	}
 

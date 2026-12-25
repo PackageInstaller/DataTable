@@ -128,9 +128,9 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 		}
 	}
 
-	public List<WordFillInfo> GetWordFillInfos(CoupletsScrollType _1)
+	public List<WordFillInfo> GetWordFillInfos(CoupletsScrollType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			CoupletsScrollType.CoupletsScrollType_TopScroll => TopScroll, 
 			CoupletsScrollType.CoupletsScrollType_RightScroll => RightScroll, 
@@ -145,19 +145,19 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWordsAuspiciousCoupletsInfo(ConfigDataWordsAuspiciousCoupletsInfo _1)
+	public ConfigDataWordsAuspiciousCoupletsInfo(ConfigDataWordsAuspiciousCoupletsInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TopScroll_ = _1.TopScroll_.Clone();
-		TopScrollContent_ = _1.TopScrollContent_.Clone();
-		RightScroll_ = _1.RightScroll_.Clone();
-		RightScrollContent_ = _1.RightScrollContent_.Clone();
-		LeftScroll_ = _1.LeftScroll_.Clone();
-		LeftScrollContent_ = _1.LeftScrollContent_.Clone();
-		Reward_ = _1.Reward_;
-		PreCouplets_ = _1.PreCouplets_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TopScroll_ = p1.TopScroll_.Clone();
+		TopScrollContent_ = p1.TopScrollContent_.Clone();
+		RightScroll_ = p1.RightScroll_.Clone();
+		RightScrollContent_ = p1.RightScrollContent_.Clone();
+		LeftScroll_ = p1.LeftScroll_.Clone();
+		LeftScrollContent_ = p1.LeftScrollContent_.Clone();
+		Reward_ = p1.Reward_;
+		PreCouplets_ = p1.PreCouplets_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -167,59 +167,59 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWordsAuspiciousCoupletsInfo);
+		return Equals(p1 as ConfigDataWordsAuspiciousCoupletsInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWordsAuspiciousCoupletsInfo _1)
+	public bool Equals(ConfigDataWordsAuspiciousCoupletsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!TopScroll_.Equals(_1.TopScroll_))
+		if (!TopScroll_.Equals(p1.TopScroll_))
 		{
 			return false;
 		}
-		if (!TopScrollContent_.Equals(_1.TopScrollContent_))
+		if (!TopScrollContent_.Equals(p1.TopScrollContent_))
 		{
 			return false;
 		}
-		if (!RightScroll_.Equals(_1.RightScroll_))
+		if (!RightScroll_.Equals(p1.RightScroll_))
 		{
 			return false;
 		}
-		if (!RightScrollContent_.Equals(_1.RightScrollContent_))
+		if (!RightScrollContent_.Equals(p1.RightScrollContent_))
 		{
 			return false;
 		}
-		if (!LeftScroll_.Equals(_1.LeftScroll_))
+		if (!LeftScroll_.Equals(p1.LeftScroll_))
 		{
 			return false;
 		}
-		if (!LeftScrollContent_.Equals(_1.LeftScrollContent_))
+		if (!LeftScrollContent_.Equals(p1.LeftScrollContent_))
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (PreCouplets != _1.PreCouplets)
+		if (PreCouplets != p1.PreCouplets)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -258,32 +258,32 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		TopScroll_.WriteTo(_1, _repeated_TopScroll_codec);
-		TopScrollContent_.WriteTo(_1, _repeated_TopScrollContent_codec);
-		RightScroll_.WriteTo(_1, _repeated_RightScroll_codec);
-		RightScrollContent_.WriteTo(_1, _repeated_RightScrollContent_codec);
-		LeftScroll_.WriteTo(_1, _repeated_LeftScroll_codec);
-		LeftScrollContent_.WriteTo(_1, _repeated_LeftScrollContent_codec);
+		TopScroll_.WriteTo(p1, _repeated_TopScroll_codec);
+		TopScrollContent_.WriteTo(p1, _repeated_TopScrollContent_codec);
+		RightScroll_.WriteTo(p1, _repeated_RightScroll_codec);
+		RightScrollContent_.WriteTo(p1, _repeated_RightScrollContent_codec);
+		LeftScroll_.WriteTo(p1, _repeated_LeftScroll_codec);
+		LeftScrollContent_.WriteTo(p1, _repeated_LeftScrollContent_codec);
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(Reward);
 		}
 		if (PreCouplets != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(PreCouplets);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(PreCouplets);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -317,20 +317,20 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWordsAuspiciousCoupletsInfo _1)
+	public void MergeFrom(ConfigDataWordsAuspiciousCoupletsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (TopScroll_ == CommonFields.DefaultWordFillInfos)
 		{
 			TopScroll_ = CommonFields.TempWordFillInfos;
-			TopScroll_.Add(_1.TopScroll_);
+			TopScroll_.Add(p1.TopScroll_);
 			if (TopScroll_.Count != 0)
 			{
 				CommonFields.TempWordFillInfos = new RepeatedField<WordFillInfo>();
@@ -342,12 +342,12 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 		}
 		else
 		{
-			TopScroll_.Add(_1.TopScroll_);
+			TopScroll_.Add(p1.TopScroll_);
 		}
 		if (TopScrollContent_ == CommonFields.DefaultInts)
 		{
 			TopScrollContent_ = CommonFields.TempInts;
-			TopScrollContent_.Add(_1.TopScrollContent_);
+			TopScrollContent_.Add(p1.TopScrollContent_);
 			if (TopScrollContent_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -359,12 +359,12 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 		}
 		else
 		{
-			TopScrollContent_.Add(_1.TopScrollContent_);
+			TopScrollContent_.Add(p1.TopScrollContent_);
 		}
 		if (RightScroll_ == CommonFields.DefaultWordFillInfos)
 		{
 			RightScroll_ = CommonFields.TempWordFillInfos;
-			RightScroll_.Add(_1.RightScroll_);
+			RightScroll_.Add(p1.RightScroll_);
 			if (RightScroll_.Count != 0)
 			{
 				CommonFields.TempWordFillInfos = new RepeatedField<WordFillInfo>();
@@ -376,12 +376,12 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 		}
 		else
 		{
-			RightScroll_.Add(_1.RightScroll_);
+			RightScroll_.Add(p1.RightScroll_);
 		}
 		if (RightScrollContent_ == CommonFields.DefaultInts)
 		{
 			RightScrollContent_ = CommonFields.TempInts;
-			RightScrollContent_.Add(_1.RightScrollContent_);
+			RightScrollContent_.Add(p1.RightScrollContent_);
 			if (RightScrollContent_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -393,12 +393,12 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 		}
 		else
 		{
-			RightScrollContent_.Add(_1.RightScrollContent_);
+			RightScrollContent_.Add(p1.RightScrollContent_);
 		}
 		if (LeftScroll_ == CommonFields.DefaultWordFillInfos)
 		{
 			LeftScroll_ = CommonFields.TempWordFillInfos;
-			LeftScroll_.Add(_1.LeftScroll_);
+			LeftScroll_.Add(p1.LeftScroll_);
 			if (LeftScroll_.Count != 0)
 			{
 				CommonFields.TempWordFillInfos = new RepeatedField<WordFillInfo>();
@@ -410,12 +410,12 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 		}
 		else
 		{
-			LeftScroll_.Add(_1.LeftScroll_);
+			LeftScroll_.Add(p1.LeftScroll_);
 		}
 		if (LeftScrollContent_ == CommonFields.DefaultInts)
 		{
 			LeftScrollContent_ = CommonFields.TempInts;
-			LeftScrollContent_.Add(_1.LeftScrollContent_);
+			LeftScrollContent_.Add(p1.LeftScrollContent_);
 			if (LeftScrollContent_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -427,38 +427,38 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 		}
 		else
 		{
-			LeftScrollContent_.Add(_1.LeftScrollContent_);
+			LeftScrollContent_.Add(p1.LeftScrollContent_);
 		}
-		if (_1.Reward != 0)
+		if (p1.Reward != 0)
 		{
-			Reward = _1.Reward;
+			Reward = p1.Reward;
 		}
-		if (_1.PreCouplets != 0)
+		if (p1.PreCouplets != 0)
 		{
-			PreCouplets = _1.PreCouplets;
+			PreCouplets = p1.PreCouplets;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (TopScroll_ == CommonFields.DefaultWordFillInfos)
 				{
 					TopScroll_ = CommonFields.TempWordFillInfos;
-					TopScroll_.AddEntriesFrom(_1, _repeated_TopScroll_codec);
+					TopScroll_.AddEntriesFrom(p1, _repeated_TopScroll_codec);
 					if (TopScroll_.Count != 0)
 					{
 						CommonFields.TempWordFillInfos = new RepeatedField<WordFillInfo>();
@@ -470,7 +470,7 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 				}
 				else
 				{
-					TopScroll_.AddEntriesFrom(_1, _repeated_TopScroll_codec);
+					TopScroll_.AddEntriesFrom(p1, _repeated_TopScroll_codec);
 				}
 				break;
 			case 32u:
@@ -478,7 +478,7 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 				if (TopScrollContent_ == CommonFields.DefaultInts)
 				{
 					TopScrollContent_ = CommonFields.TempInts;
-					TopScrollContent_.AddEntriesFrom(_1, _repeated_TopScrollContent_codec);
+					TopScrollContent_.AddEntriesFrom(p1, _repeated_TopScrollContent_codec);
 					if (TopScrollContent_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -490,14 +490,14 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 				}
 				else
 				{
-					TopScrollContent_.AddEntriesFrom(_1, _repeated_TopScrollContent_codec);
+					TopScrollContent_.AddEntriesFrom(p1, _repeated_TopScrollContent_codec);
 				}
 				break;
 			case 42u:
 				if (RightScroll_ == CommonFields.DefaultWordFillInfos)
 				{
 					RightScroll_ = CommonFields.TempWordFillInfos;
-					RightScroll_.AddEntriesFrom(_1, _repeated_RightScroll_codec);
+					RightScroll_.AddEntriesFrom(p1, _repeated_RightScroll_codec);
 					if (RightScroll_.Count != 0)
 					{
 						CommonFields.TempWordFillInfos = new RepeatedField<WordFillInfo>();
@@ -509,7 +509,7 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 				}
 				else
 				{
-					RightScroll_.AddEntriesFrom(_1, _repeated_RightScroll_codec);
+					RightScroll_.AddEntriesFrom(p1, _repeated_RightScroll_codec);
 				}
 				break;
 			case 48u:
@@ -517,7 +517,7 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 				if (RightScrollContent_ == CommonFields.DefaultInts)
 				{
 					RightScrollContent_ = CommonFields.TempInts;
-					RightScrollContent_.AddEntriesFrom(_1, _repeated_RightScrollContent_codec);
+					RightScrollContent_.AddEntriesFrom(p1, _repeated_RightScrollContent_codec);
 					if (RightScrollContent_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -529,14 +529,14 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 				}
 				else
 				{
-					RightScrollContent_.AddEntriesFrom(_1, _repeated_RightScrollContent_codec);
+					RightScrollContent_.AddEntriesFrom(p1, _repeated_RightScrollContent_codec);
 				}
 				break;
 			case 58u:
 				if (LeftScroll_ == CommonFields.DefaultWordFillInfos)
 				{
 					LeftScroll_ = CommonFields.TempWordFillInfos;
-					LeftScroll_.AddEntriesFrom(_1, _repeated_LeftScroll_codec);
+					LeftScroll_.AddEntriesFrom(p1, _repeated_LeftScroll_codec);
 					if (LeftScroll_.Count != 0)
 					{
 						CommonFields.TempWordFillInfos = new RepeatedField<WordFillInfo>();
@@ -548,7 +548,7 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 				}
 				else
 				{
-					LeftScroll_.AddEntriesFrom(_1, _repeated_LeftScroll_codec);
+					LeftScroll_.AddEntriesFrom(p1, _repeated_LeftScroll_codec);
 				}
 				break;
 			case 64u:
@@ -556,7 +556,7 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 				if (LeftScrollContent_ == CommonFields.DefaultInts)
 				{
 					LeftScrollContent_ = CommonFields.TempInts;
-					LeftScrollContent_.AddEntriesFrom(_1, _repeated_LeftScrollContent_codec);
+					LeftScrollContent_.AddEntriesFrom(p1, _repeated_LeftScrollContent_codec);
 					if (LeftScrollContent_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -568,14 +568,14 @@ public sealed class ConfigDataWordsAuspiciousCoupletsInfo : IMessage<ConfigDataW
 				}
 				else
 				{
-					LeftScrollContent_.AddEntriesFrom(_1, _repeated_LeftScrollContent_codec);
+					LeftScrollContent_.AddEntriesFrom(p1, _repeated_LeftScrollContent_codec);
 				}
 				break;
 			case 72u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 80u:
-				PreCouplets = _1.ReadInt32();
+				PreCouplets = p1.ReadInt32();
 				break;
 			}
 		}

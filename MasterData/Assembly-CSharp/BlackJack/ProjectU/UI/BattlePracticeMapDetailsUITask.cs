@@ -51,14 +51,14 @@ public class BattlePracticeMapDetailsUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BattlePracticeMapDetailsUITask StartTask(BattleType _1, int _1, Action _1, Action _1)
+	public static BattlePracticeMapDetailsUITask StartTask(BattleType p1, int p2, Action p3, Action p4)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, typeof(BattlePracticeMapDetailsUITask).Name);
-		uIIntentReturnable.SetParam("BattleType", _1);
-		uIIntentReturnable.SetParam("BattleSceneID", _1);
-		uIIntentReturnable.SetParam("OKCallback", _1);
-		uIIntentReturnable.SetParam("CancelCallback", _1);
-		BattlePracticeMapDetailsUITask battlePracticeMapDetailsUITask = UIManager.Instance.StartUITask(uIIntentReturnable, true) as BattlePracticeMapDetailsUITask;
+		uIIntentReturnable.SetParam("BattleType", p1);
+		uIIntentReturnable.SetParam("BattleSceneID", p2);
+		uIIntentReturnable.SetParam("OKCallback", p3);
+		uIIntentReturnable.SetParam("CancelCallback", p4);
+		BattlePracticeMapDetailsUITask battlePracticeMapDetailsUITask = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as BattlePracticeMapDetailsUITask;
 		if (battlePracticeMapDetailsUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(BattlePracticeMapDetailsUITask).Name);
@@ -68,42 +68,42 @@ public class BattlePracticeMapDetailsUITask : UITask
 
 	public static void PauseTask()
 	{
-		UIManager.Instance.FindUITaskWithName(typeof(BattlePracticeMapDetailsUITask).Name, _1: false)?.Pause();
+		UIManager.Instance.FindUITaskWithName(typeof(BattlePracticeMapDetailsUITask).Name, p2: false)?.Pause();
 	}
 
 	public static void StopTask()
 	{
-		UIManager.Instance.FindUITaskWithName(typeof(BattlePracticeMapDetailsUITask).Name, _1: false)?.Stop();
+		UIManager.Instance.FindUITaskWithName(typeof(BattlePracticeMapDetailsUITask).Name, p2: false)?.Stop();
 	}
 
-	public BattlePracticeMapDetailsUITask(string _1)
-		: base(_1)
+	public BattlePracticeMapDetailsUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_battleType = uIIntentCustom.GetStructParam<BattleType>("BattleType");
 			m_battleSceneId = uIIntentCustom.GetStructParam<int>("BattleSceneID");
@@ -189,14 +189,14 @@ public class BattlePracticeMapDetailsUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
 		}
 		m_mainCtrl.RefreshView(m_battleType, m_battleSceneId);
 	}
 
-	private void OnCancelBtnClick(UIControllerBase _1)
+	private void OnCancelBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (m_cancelCallback != null)
@@ -206,9 +206,9 @@ public class BattlePracticeMapDetailsUITask : UITask
 		});
 	}
 
-	private void OnOkBtnClick(UIControllerBase _1)
+	private void OnOkBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (m_okCallback != null)

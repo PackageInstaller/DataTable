@@ -166,18 +166,18 @@ public sealed class ConfigDataArenaOpponentPointZoneInfo : IMessage<ConfigDataAr
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataArenaOpponentPointZoneInfo(ConfigDataArenaOpponentPointZoneInfo _1)
+	public ConfigDataArenaOpponentPointZoneInfo(ConfigDataArenaOpponentPointZoneInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		Index_ = _1.Index_;
-		MinPercent_ = _1.MinPercent_;
-		MaxPercent_ = _1.MaxPercent_;
-		VictoryPoint_ = _1.VictoryPoint_;
-		MinBattlePower_ = _1.MinBattlePower_;
-		MaxBattlePower_ = _1.MaxBattlePower_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		Index_ = p1.Index_;
+		MinPercent_ = p1.MinPercent_;
+		MaxPercent_ = p1.MaxPercent_;
+		VictoryPoint_ = p1.VictoryPoint_;
+		MinBattlePower_ = p1.MinBattlePower_;
+		MaxBattlePower_ = p1.MaxBattlePower_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -187,55 +187,55 @@ public sealed class ConfigDataArenaOpponentPointZoneInfo : IMessage<ConfigDataAr
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataArenaOpponentPointZoneInfo);
+		return Equals(p1 as ConfigDataArenaOpponentPointZoneInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataArenaOpponentPointZoneInfo _1)
+	public bool Equals(ConfigDataArenaOpponentPointZoneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (Index != _1.Index)
+		if (Index != p1.Index)
 		{
 			return false;
 		}
-		if (MinPercent != _1.MinPercent)
+		if (MinPercent != p1.MinPercent)
 		{
 			return false;
 		}
-		if (MaxPercent != _1.MaxPercent)
+		if (MaxPercent != p1.MaxPercent)
 		{
 			return false;
 		}
-		if (VictoryPoint != _1.VictoryPoint)
+		if (VictoryPoint != p1.VictoryPoint)
 		{
 			return false;
 		}
-		if (MinBattlePower != _1.MinBattlePower)
+		if (MinBattlePower != p1.MinBattlePower)
 		{
 			return false;
 		}
-		if (MaxBattlePower != _1.MaxBattlePower)
+		if (MaxBattlePower != p1.MaxBattlePower)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -288,51 +288,51 @@ public sealed class ConfigDataArenaOpponentPointZoneInfo : IMessage<ConfigDataAr
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (Index != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Index);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Index);
 		}
 		if (MinPercent != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(MinPercent);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(MinPercent);
 		}
 		if (MaxPercent != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MaxPercent);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MaxPercent);
 		}
 		if (VictoryPoint != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(VictoryPoint);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(VictoryPoint);
 		}
 		if (MinBattlePower != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(MinBattlePower);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(MinBattlePower);
 		}
 		if (MaxBattlePower != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(MaxBattlePower);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(MaxBattlePower);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -380,80 +380,80 @@ public sealed class ConfigDataArenaOpponentPointZoneInfo : IMessage<ConfigDataAr
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataArenaOpponentPointZoneInfo _1)
+	public void MergeFrom(ConfigDataArenaOpponentPointZoneInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.Index != 0)
+			if (p1.Index != 0)
 			{
-				Index = _1.Index;
+				Index = p1.Index;
 			}
-			if (_1.MinPercent != 0)
+			if (p1.MinPercent != 0)
 			{
-				MinPercent = _1.MinPercent;
+				MinPercent = p1.MinPercent;
 			}
-			if (_1.MaxPercent != 0)
+			if (p1.MaxPercent != 0)
 			{
-				MaxPercent = _1.MaxPercent;
+				MaxPercent = p1.MaxPercent;
 			}
-			if (_1.VictoryPoint != 0)
+			if (p1.VictoryPoint != 0)
 			{
-				VictoryPoint = _1.VictoryPoint;
+				VictoryPoint = p1.VictoryPoint;
 			}
-			if (_1.MinBattlePower != 0)
+			if (p1.MinBattlePower != 0)
 			{
-				MinBattlePower = _1.MinBattlePower;
+				MinBattlePower = p1.MinBattlePower;
 			}
-			if (_1.MaxBattlePower != 0)
+			if (p1.MaxBattlePower != 0)
 			{
-				MaxBattlePower = _1.MaxBattlePower;
+				MaxBattlePower = p1.MaxBattlePower;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				Index = _1.ReadInt32();
+				Index = p1.ReadInt32();
 				break;
 			case 40u:
-				MinPercent = _1.ReadInt32();
+				MinPercent = p1.ReadInt32();
 				break;
 			case 48u:
-				MaxPercent = _1.ReadInt32();
+				MaxPercent = p1.ReadInt32();
 				break;
 			case 56u:
-				VictoryPoint = _1.ReadInt32();
+				VictoryPoint = p1.ReadInt32();
 				break;
 			case 64u:
-				MinBattlePower = _1.ReadInt32();
+				MinBattlePower = p1.ReadInt32();
 				break;
 			case 72u:
-				MaxBattlePower = _1.ReadInt32();
+				MaxBattlePower = p1.ReadInt32();
 				break;
 			}
 		}

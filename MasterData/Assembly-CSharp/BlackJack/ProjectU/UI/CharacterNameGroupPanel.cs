@@ -28,37 +28,37 @@ public sealed class CharacterNameGroupPanel : UIControllerBase
 	[AutoBind("./PropertyDummy", AutoBindAttribute.InitState.NotInit, true)]
 	public Transform m_propertyDummy;
 
-	public void ShowCharacter(StaticActor _1)
+	public void ShowCharacter(StaticActor p1)
 	{
-		UpdateInfo(_1._0024Old(), _1._0024EFC(), _1._0024BFC());
+		UpdateInfo(p1._0024Qmd(), p1._0024aGC(), p1._0024xgC());
 	}
 
-	public void ShowCharacter(ConfigDataCharacterInfo _1)
+	public void ShowCharacter(ConfigDataCharacterInfo p1)
 	{
-		UpdateInfo(_1, _1.Rarity, _1.InitStar);
+		UpdateInfo(p1, p1.Rarity, p1.InitStar);
 	}
 
-	public void ShowCharacter(CharSimplestInfo _1)
+	public void ShowCharacter(CharSimplestInfo p1)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharId);
-		UpdateInfo(configDataCharacterInfo, _1._0024cgb(), _1.Star);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.CharId);
+		UpdateInfo(configDataCharacterInfo, p1._0024iGb(), p1.Star);
 	}
 
-	private void UpdateInfo(ConfigDataCharacterInfo _1, Rarity _1, int _1)
+	private void UpdateInfo(ConfigDataCharacterInfo p1, Rarity p2, int p3)
 	{
-		m_nameText.SetTextSafely(_1.GetCharacterShowInfo().NamePingYing);
-		UIUtility.SetRareImg(m_qualityIcon, _1, _1.ID);
-		UIUtility.SetGameObjectChildrenActive(m_starGroup.gameObject, _1);
+		m_nameText.SetTextSafely(p1.GetCharacterShowInfo().NamePingYing);
+		UIUtility.SetRareImg(m_qualityIcon, p2, p1.ID);
+		UIUtility.SetGameObjectChildrenActive(m_starGroup.gameObject, p3);
 		if (m_nameImage != null)
 		{
-			if (!string.IsNullOrEmpty(_1.GetCharacterNameImgPath()))
+			if (!string.IsNullOrEmpty(p1.GetCharacterNameImgPath()))
 			{
-				m_nameImage.SetActiveSafely(_1: true);
+				m_nameImage.SetActiveSafely(p2: true);
 				if (m_namePrefabObj != null)
 				{
 					Object.DestroyImmediate(m_namePrefabObj);
 				}
-				GameObject asset = AssetUtility.GetAsset<GameObject>(_1.GetCharacterNameImgPath());
+				GameObject asset = AssetUtility.GetAsset<GameObject>(p1.GetCharacterNameImgPath());
 				if ((bool)asset)
 				{
 					m_namePrefabObj = GameObjectInstanteUtil.Instantiate(asset);
@@ -67,12 +67,12 @@ public sealed class CharacterNameGroupPanel : UIControllerBase
 			}
 			else
 			{
-				m_nameImage.SetActiveSafely(_1: false);
+				m_nameImage.SetActiveSafely(p2: false);
 			}
 		}
 		if (m_propertyDummy != null)
 		{
-			ActorSignCareerCtrl.SetInfo(_1.ID, m_propertyDummy);
+			ActorSignCareerCtrl.SetInfo(p1.ID, m_propertyDummy);
 		}
 	}
 }

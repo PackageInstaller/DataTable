@@ -263,35 +263,35 @@ public class UIGradient : BaseMeshEffect
 		}
 	}
 
-	public override void ModifyMesh(VertexHelper _1, Graphic _1)
+	public override void ModifyMesh(VertexHelper p1, Graphic p2)
 	{
 		if (!isActiveAndEnabled)
 		{
 			return;
 		}
-		Rect rect = default;
+		Rect p3 = default;
 		UIVertex vertex = default;
 		switch (m_GradientStyle)
 		{
 		case GradientStyle.Rect:
-			rect = _1.rectTransform.rect;
+			p3 = p2.rectTransform.rect;
 			break;
 		case GradientStyle.Split:
-			rect.Set(0f, 0f, 1f, 1f);
+			p3.Set(0f, 0f, 1f, 1f);
 			break;
 		case GradientStyle.Fit:
 		{
-			float xMin = (rect.yMin = float.MaxValue);
-			rect.xMin = xMin;
-			xMin = (rect.yMax = float.MinValue);
-			rect.xMax = xMin;
-			for (int i = 0; i < _1.currentVertCount; i++)
+			float xMin = (p3.yMin = float.MaxValue);
+			p3.xMin = xMin;
+			xMin = (p3.yMax = float.MinValue);
+			p3.xMax = xMin;
+			for (int i = 0; i < p1.currentVertCount; i++)
 			{
-				_1.PopulateUIVertex(ref vertex, i);
-				rect.xMin = Mathf.Min(rect.xMin, vertex.position.x);
-				rect.yMin = Mathf.Min(rect.yMin, vertex.position.y);
-				rect.xMax = Mathf.Max(rect.xMax, vertex.position.x);
-				rect.yMax = Mathf.Max(rect.yMax, vertex.position.y);
+				p1.PopulateUIVertex(ref vertex, i);
+				p3.xMin = Mathf.Min(p3.xMin, vertex.position.x);
+				p3.yMin = Mathf.Min(p3.yMin, vertex.position.y);
+				p3.xMax = Mathf.Max(p3.xMax, vertex.position.x);
+				p3.yMax = Mathf.Max(p3.yMax, vertex.position.y);
 			}
 			break;
 		}
@@ -300,13 +300,13 @@ public class UIGradient : BaseMeshEffect
 		Vector2 vector = new Vector2(Mathf.Cos(f), Mathf.Sin(f));
 		if (!m_IgnoreAspectRatio && Direction.Angle <= m_Direction)
 		{
-			vector.x *= rect.height / rect.width;
+			vector.x *= p3.height / p3.width;
 			vector = vector.normalized;
 		}
-		Matrix2x3 matrix2x = new Matrix2x3(rect, vector.x, vector.y);
-		for (int j = 0; j < _1.currentVertCount; j++)
+		Matrix2x3 matrix2x = new Matrix2x3(p3, vector.x, vector.y);
+		for (int j = 0; j < p1.currentVertCount; j++)
 		{
-			_1.PopulateUIVertex(ref vertex, j);
+			p1.PopulateUIVertex(ref vertex, j);
 			Vector2 vector2 = ((m_GradientStyle != GradientStyle.Split) ? (matrix2x * vertex.position + offset2) : (matrix2x * s_SplitedCharacterPosition[j % 4] + offset2));
 			Color color = ((direction != Direction.Diagonal) ? Color.LerpUnclamped(m_Color2, m_Color1, vector2.y) : Color.LerpUnclamped(Color.LerpUnclamped(m_Color1, m_Color2, vector2.x), Color.LerpUnclamped(m_Color3, m_Color4, vector2.x), vector2.y));
 			ref Color32 color2 = ref vertex.color;
@@ -321,7 +321,7 @@ public class UIGradient : BaseMeshEffect
 				color4 = color.gamma;
 			}
 			color2 = color3 * color4;
-			_1.SetUIVertex(vertex, j);
+			p1.SetUIVertex(vertex, j);
 		}
 	}
 }

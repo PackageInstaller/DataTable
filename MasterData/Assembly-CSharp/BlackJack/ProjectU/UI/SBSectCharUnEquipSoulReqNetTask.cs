@@ -6,10 +6,10 @@ public class SBSectCharUnEquipSoulReqNetTask : PeakArenaNetTaskBase<SBSectCharUn
 
 	public long soulInstanceId { get; private set; }
 
-	public SBSectCharUnEquipSoulReqNetTask(int _1, long _1)
+	public SBSectCharUnEquipSoulReqNetTask(int p1, long p2)
 	{
-		charId = _1;
-		soulInstanceId = _1;
+		charId = p1;
+		soulInstanceId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,11 +29,11 @@ public class SBSectCharUnEquipSoulReqNetTask : PeakArenaNetTaskBase<SBSectCharUn
 		m_playerContext.EventOnCustomizedCharUnEquipSoulAck -= OnReqSBSectCharUnEquipSoulAck;
 	}
 
-	private void OnReqSBSectCharUnEquipSoulAck(int _1, int _1, long _1)
+	private void OnReqSBSectCharUnEquipSoulAck(int p1, int p2, long p3)
 	{
-		if (_1 == charId && _1 == soulInstanceId)
+		if (p2 == charId && p3 == soulInstanceId)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

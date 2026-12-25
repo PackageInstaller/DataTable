@@ -29,7 +29,7 @@ public class DSUpgradeCostItemUICtrl : UIControllerBase, IPointerClickHandler, I
 
 	public int ItemCost;
 
-	void IPointerClickHandler.OnPointerClick(PointerEventData _1)
+	void IPointerClickHandler.OnPointerClick(PointerEventData p1)
 	{
 		if (ItemID > 0)
 		{
@@ -37,30 +37,30 @@ public class DSUpgradeCostItemUICtrl : UIControllerBase, IPointerClickHandler, I
 		}
 	}
 
-	public void SetMatItem(int _1, int _1, long _1)
+	public void SetMatItem(int p1, int p2, long p3)
 	{
 		ItemTp = ItemType.ItemType_Material;
-		ItemID = _1;
-		ItemCost = _1;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ItemID = p1;
+		ItemCost = p2;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo != null)
 		{
 			m_imgIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
 		}
-		ItemLackCount = (int)(_1 - _1);
-		m_txttotalvalue.text = ((ItemLackCount > 0) ? UIUtility.AddColorTag(_1.ToString(), Color.red) : _1.ToString());
-		m_txtconsumvalue.text = _1.ToString();
+		ItemLackCount = (int)(p2 - p3);
+		m_txttotalvalue.text = ((ItemLackCount > 0) ? UIUtility.AddColorTag(p3.ToString(), Color.red) : p3.ToString());
+		m_txtconsumvalue.text = p2.ToString();
 	}
 
-	public void SetItem(int _1, ItemType _1, Sprite _1, int _1, long _1)
+	public void SetItem(int p1, ItemType p2, Sprite p3, int p4, long p5)
 	{
-		m_imgIcon.SetSpriteSafely(_1);
-		ItemID = _1;
-		ItemCost = _1;
-		ItemTp = _1;
-		ItemLackCount = (int)(_1 - _1);
-		m_txttotalvalue.text = ((ItemLackCount > 0) ? UIUtility.AddColorTag(_1.ToString(), Color.red) : _1.ToString());
-		m_txtconsumvalue.text = _1.ToString();
+		m_imgIcon.SetSpriteSafely(p3);
+		ItemID = p1;
+		ItemCost = p4;
+		ItemTp = p2;
+		ItemLackCount = (int)(p4 - p5);
+		m_txttotalvalue.text = ((ItemLackCount > 0) ? UIUtility.AddColorTag(p5.ToString(), Color.red) : p5.ToString());
+		m_txtconsumvalue.text = p4.ToString();
 	}
 
 	public void Reset()

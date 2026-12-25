@@ -2,47 +2,47 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class FundDataContainerBase : IFundDataContainerBase
 {
-	private FundDataSectionBase _0024msb;
+	private FundDataSectionBase _0024ISb;
 
-	public virtual void _0024kED(FundDataSectionBase _1)
+	public virtual void _0024mFD(FundDataSectionBase p1)
 	{
-		_0024msb = _1;
+		_0024ISb = p1;
 	}
 
-	public FundInfo _0024Sze()
+	public FundInfo _0024HAE()
 	{
-		return _0024msb.FundInfo;
+		return _0024ISb.FundInfo;
 	}
 
-	public void _0024tze()
+	public void _0024iAE()
 	{
-		_0024msb.FundInfo.SignDayCount++;
-		_0024msb._0024uGd();
+		_0024ISb.FundInfo.SignDayCount++;
+		_0024ISb._0024wHd();
 	}
 
-	public void _0024Uze(int _1)
+	public void _0024JAE(int p1)
 	{
-		_0024msb.FundInfo.AlreadyGotRewardIds.Add(_1);
-		_0024msb._0024uGd();
+		_0024ISb.FundInfo.AlreadyGotRewardIds.Add(p1);
+		_0024ISb._0024wHd();
 	}
 
-	public void _0024uze()
+	public void _0024jAE()
 	{
-		_0024msb.FundInfo.IsActive = true;
-		_0024msb._0024uGd();
+		_0024ISb.FundInfo.IsActive = true;
+		_0024ISb._0024wHd();
 	}
 
-	public int _0024sze()
+	public int _0024hAE()
 	{
-		return _0024msb.FundInfo.Id;
+		return _0024ISb.FundInfo.Id;
 	}
 
-	public void _0024Tze(int _1)
+	public void _0024IAE(int p1)
 	{
-		_0024msb.FundInfo.Id = _1;
-		_0024msb.FundInfo.IsActive = false;
-		_0024msb.FundInfo.SignDayCount = 0;
-		_0024msb.FundInfo.AlreadyGotRewardIds.Clear();
-		_0024msb._0024uGd();
+		_0024ISb.FundInfo.Id = p1;
+		_0024ISb.FundInfo.IsActive = false;
+		_0024ISb.FundInfo.SignDayCount = 0;
+		_0024ISb.FundInfo.AlreadyGotRewardIds.Clear();
+		_0024ISb._0024wHd();
 	}
 }

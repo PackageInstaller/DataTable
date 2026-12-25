@@ -88,14 +88,14 @@ public sealed class GuildInfoGetAck : IMessage<GuildInfoGetAck>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public GuildInfoGetAck(GuildInfoGetAck _1)
+	public GuildInfoGetAck(GuildInfoGetAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		GuildId_ = _1.GuildId_;
-		Guild_ = ((_1.Guild_ != null) ? _1.Guild_.Clone() : null);
-		DataSectionIds_ = _1.DataSectionIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		GuildId_ = p1.GuildId_;
+		Guild_ = ((p1.Guild_ != null) ? p1.Guild_.Clone() : null);
+		DataSectionIds_ = p1.DataSectionIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class GuildInfoGetAck : IMessage<GuildInfoGetAck>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildInfoGetAck);
+		return Equals(p1 as GuildInfoGetAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildInfoGetAck _1)
+	public bool Equals(GuildInfoGetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (GuildId != _1.GuildId)
+		if (GuildId != p1.GuildId)
 		{
 			return false;
 		}
-		if (!object.Equals(Guild, _1.Guild))
+		if (!object.Equals(Guild, p1.Guild))
 		{
 			return false;
 		}
-		if (!DataSectionIds_.Equals(_1.DataSectionIds_))
+		if (!DataSectionIds_.Equals(p1.DataSectionIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class GuildInfoGetAck : IMessage<GuildInfoGetAck>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (GuildId != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteUInt64(GuildId);
+			p1.WriteRawTag(16);
+			p1.WriteUInt64(GuildId);
 		}
 		if (Guild_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(Guild);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(Guild);
 		}
-		DataSectionIds_.WriteTo(_1, _repeated_DataSectionIds_codec);
+		DataSectionIds_.WriteTo(p1, _repeated_DataSectionIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,59 +220,59 @@ public sealed class GuildInfoGetAck : IMessage<GuildInfoGetAck>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildInfoGetAck _1)
+	public void MergeFrom(GuildInfoGetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.GuildId != 0L)
+		if (p1.GuildId != 0L)
 		{
-			GuildId = _1.GuildId;
+			GuildId = p1.GuildId;
 		}
-		if (_1.Guild_ != null)
+		if (p1.Guild_ != null)
 		{
 			if (Guild_ == null)
 			{
 				Guild_ = new ProGuildInfo();
 			}
-			Guild.MergeFrom(_1.Guild);
+			Guild.MergeFrom(p1.Guild);
 		}
-		DataSectionIds_.Add(_1.DataSectionIds_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		DataSectionIds_.Add(p1.DataSectionIds_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				GuildId = _1.ReadUInt64();
+				GuildId = p1.ReadUInt64();
 				break;
 			case 26u:
 				if (Guild_ == null)
 				{
 					Guild_ = new ProGuildInfo();
 				}
-				_1.ReadMessage(Guild_);
+				p1.ReadMessage(Guild_);
 				break;
 			case 32u:
 			case 34u:
-				DataSectionIds_.AddEntriesFrom(_1, _repeated_DataSectionIds_codec);
+				DataSectionIds_.AddEntriesFrom(p1, _repeated_DataSectionIds_codec);
 				break;
 			}
 		}

@@ -44,19 +44,19 @@ public class WisperPlayerUIController : UIControllerBase
 		SetButtonClickListener("m_selectButton", OnClick);
 	}
 
-	public void UpdateInfo(UserSummary _1, bool _1, int _1)
+	public void UpdateInfo(UserSummary p1, bool p2, int p3)
 	{
-		m_selectUIState.SetToUIStateExtra(_1 ? "Select" : "Normal");
-		m_userInfo = _1;
-		UIUtility.SetPlayerHeadIcon(_1, m_icon, m_rarityImage, m_headFrameDummy);
-		m_name.text = _1.Name;
-		m_redPointNum.text = _1.ToString();
-		m_nameRedPoint._0024Gpb(0, _1.UserId);
-		m_nameRedPoint._0024Fpb();
-		Singleton<RedPointSystem>.Instance._0024ppb(m_nameRedPoint.msTreeNodeName, _1);
+		m_selectUIState.SetToUIStateExtra(p2 ? "Select" : "Normal");
+		m_userInfo = p1;
+		UIUtility.SetPlayerHeadIcon(p1, m_icon, m_rarityImage, m_headFrameDummy);
+		m_name.text = p1.Name;
+		m_redPointNum.text = p3.ToString();
+		m_nameRedPoint._0024oPb(0, p1.UserId);
+		m_nameRedPoint._0024nPb();
+		Singleton<RedPointSystem>.Instance._0024WPb(m_nameRedPoint.msTreeNodeName, p3);
 	}
 
-	private void OnClick(UIControllerBase _1)
+	private void OnClick(UIControllerBase p1)
 	{
 		if (EventOnSelect != null)
 		{

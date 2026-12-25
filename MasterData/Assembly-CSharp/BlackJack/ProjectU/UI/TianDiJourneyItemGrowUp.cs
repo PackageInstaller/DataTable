@@ -54,13 +54,13 @@ public class TianDiJourneyItemGrowUp : TianDiJourneyUIDetailItemBase
 		m_clickBtn.OnClick.AddListener(OnBtnClick);
 	}
 
-	public override void UpdateView(TianDiJourneyMilestoneItem _1)
+	public override void UpdateView(TianDiJourneyMilestoneItem p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		TianDiJourneyMilestoneItem_Collect tianDiJourneyMilestoneItem_Collect = _1 as TianDiJourneyMilestoneItem_Collect;
+		TianDiJourneyMilestoneItem_Collect tianDiJourneyMilestoneItem_Collect = p1 as TianDiJourneyMilestoneItem_Collect;
 		if (m_collectData != tianDiJourneyMilestoneItem_Collect)
 		{
 			m_itemId = 0;
@@ -71,13 +71,13 @@ public class TianDiJourneyItemGrowUp : TianDiJourneyUIDetailItemBase
 			Debug.LogError("TianDiJourneyItemGrowUp collectData is null");
 			return;
 		}
-		UpdateTimeText(_1, m_timeTxt);
+		UpdateTimeText(p1, m_timeTxt);
 		m_countTxt.text = tianDiJourneyMilestoneItem_Collect.CollectCount.ToString() ?? "";
 		m_stateCtrl.SetToUIStateExtra((tianDiJourneyMilestoneItem_Collect.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Collect_HeadFrame) ? "Headframe" : "Other");
 		m_starGroup.SetActiveSafely(tianDiJourneyMilestoneItem_Collect.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Character_Star6);
 		m_littleItemGroup.SetActiveSafely(tianDiJourneyMilestoneItem_Collect.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Character_GainSkin || tianDiJourneyMilestoneItem_Collect.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Character_DivineWeaponEnhance);
 		ConfigDataTianDiJourneyMilestoneTypeInfo configDataTianDiJourneyMilestoneTypeInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneTypeInfo((int)tianDiJourneyMilestoneItem_Collect.MilestoneItemType);
-		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(tianDiJourneyMilestoneItem_Collect.KeyId);
+		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024snD(tianDiJourneyMilestoneItem_Collect.KeyId);
 		if (configDataTianDiJourneyMilestoneTypeInfo == null)
 		{
 			Debug.LogError("TianDiJourneyItemGrowUp cnf is null " + tianDiJourneyMilestoneItem_Collect.MilestoneItemType);
@@ -91,7 +91,7 @@ public class TianDiJourneyItemGrowUp : TianDiJourneyUIDetailItemBase
 				return;
 			}
 			m_iconImage.sprite = AssetUtility.GetSprite(UIUtility.GetPlayerSmallHeadIconImageName(tianDiJourneyMilestoneItem_Collect.KeyId));
-			m_nameTxt.text = string.Format(ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024MGb(staticActor._0024Old().NameStrKey));
+			m_nameTxt.text = string.Format(ConfigDataUtils._0024Shb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024Shb(staticActor._0024Qmd().NameStrKey));
 		}
 		if (tianDiJourneyMilestoneItem_Collect.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Collect_Pet)
 		{
@@ -102,7 +102,7 @@ public class TianDiJourneyItemGrowUp : TianDiJourneyUIDetailItemBase
 				return;
 			}
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataPetInfo.Icon);
-			m_nameTxt.text = string.Format(ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024MGb(configDataPetInfo.NameStrKey));
+			m_nameTxt.text = string.Format(ConfigDataUtils._0024Shb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024Shb(configDataPetInfo.NameStrKey));
 		}
 		if (tianDiJourneyMilestoneItem_Collect.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Collect_Jewelry)
 		{
@@ -113,7 +113,7 @@ public class TianDiJourneyItemGrowUp : TianDiJourneyUIDetailItemBase
 				return;
 			}
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataEnchantmentScrollInfo.Icon);
-			m_nameTxt.text = string.Format(ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.NameStrKey));
+			m_nameTxt.text = string.Format(ConfigDataUtils._0024Shb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024Shb(configDataEnchantmentScrollInfo.NameStrKey));
 		}
 		if (tianDiJourneyMilestoneItem_Collect.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Character_GainSkin)
 		{
@@ -124,24 +124,24 @@ public class TianDiJourneyItemGrowUp : TianDiJourneyUIDetailItemBase
 				return;
 			}
 			m_iconImage.sprite = AssetUtility.GetSprite(UIUtility.GetPlayerSmallHeadIconImageName(configDataCharacterSkinInfo.OwnCharShowInfo.OwnerCharId, tianDiJourneyMilestoneItem_Collect.KeyId));
-			m_nameTxt.text = string.Format(ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024MGb(configDataCharacterSkinInfo.NameStrKey));
+			m_nameTxt.text = string.Format(ConfigDataUtils._0024Shb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024Shb(configDataCharacterSkinInfo.NameStrKey));
 			m_littleItemImage.sprite = AssetUtility.GetSprite(LittlePngPath());
 		}
 		if (tianDiJourneyMilestoneItem_Collect.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Character_DivineWeaponEnhance)
 		{
-			if (staticActor == null || staticActor._0024uld() == null)
+			if (staticActor == null || staticActor._0024wmd() == null)
 			{
 				Debug.LogError("TianDiJourneyItemGrowUp staticActor or staticActor.GetDivineWeaponConf() is null " + tianDiJourneyMilestoneItem_Collect.KeyId);
 				return;
 			}
-			ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = ConfigDataLoader.Instance.GetConfigDataWeaponGradeInfo(staticActor._0024uld().ID);
+			ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = ConfigDataLoader.Instance.GetConfigDataWeaponGradeInfo(staticActor._0024wmd().ID);
 			if (configDataWeaponGradeInfo == null)
 			{
-				Debug.LogError("TianDiJourneyItemGrowUp weapon is null " + staticActor._0024uld().ID);
+				Debug.LogError("TianDiJourneyItemGrowUp weapon is null " + staticActor._0024wmd().ID);
 				return;
 			}
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Icon);
-			m_nameTxt.text = string.Format(ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024MGb(configDataWeaponGradeInfo.NameStrKey));
+			m_nameTxt.text = string.Format(ConfigDataUtils._0024Shb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024Shb(configDataWeaponGradeInfo.NameStrKey));
 			m_littleItemImage.sprite = AssetUtility.GetSprite(UIUtility.GetPlayerSmallHeadIconImageName(tianDiJourneyMilestoneItem_Collect.KeyId));
 		}
 		if (tianDiJourneyMilestoneItem_Collect.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Collect_HeadFrame)
@@ -152,8 +152,8 @@ public class TianDiJourneyItemGrowUp : TianDiJourneyUIDetailItemBase
 				Debug.LogError("TianDiJourneyItemGrowUp headframe is null " + tianDiJourneyMilestoneItem_Collect.KeyId);
 				return;
 			}
-			UIUtility.SetPlayerHeadFrame(m_frameDummy, configDataHeadFrameInfo.ID, "Normal", _1: true);
-			m_nameTxt.text = string.Format(ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024MGb(configDataHeadFrameInfo.NameStrKey));
+			UIUtility.SetPlayerHeadFrame(m_frameDummy, configDataHeadFrameInfo.ID, "Normal", p4: true);
+			m_nameTxt.text = string.Format(ConfigDataUtils._0024Shb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024Shb(configDataHeadFrameInfo.NameStrKey));
 		}
 	}
 
@@ -168,22 +168,22 @@ public class TianDiJourneyItemGrowUp : TianDiJourneyUIDetailItemBase
 		{
 			return;
 		}
-		ItemType itemType = ItemType.ItemType_Item;
+		ItemType p = ItemType.ItemType_Item;
 		switch (m_collectData.MilestoneItemType)
 		{
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Collect_Jewelry:
-			itemType = ItemType.ItemType_EnchantmentScroll;
+			p = ItemType.ItemType_EnchantmentScroll;
 			m_itemId = m_collectData.KeyId;
 			break;
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Character_GainSkin:
-			itemType = ItemType.ItemType_CharacterSkin;
+			p = ItemType.ItemType_CharacterSkin;
 			if (m_itemId == 0)
 			{
 				m_itemId = ConfigDataLoader.Instance.GetAllConfigDataItemInfo().Values.FirstOrDefault((ConfigDataItemInfo configDataItemInfo) => configDataItemInfo.FunType == ItemFunType.ItemFunType_AddCharacterSkin && configDataItemInfo.FunParams.Count > 0 && configDataItemInfo.FunParams.get_Item(0) == m_collectData.KeyId)?.ID ?? (-1);
 			}
 			break;
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Collect_HeadFrame:
-			itemType = ItemType.ItemType_Item;
+			p = ItemType.ItemType_Item;
 			if (m_itemId == 0)
 			{
 				m_itemId = ConfigDataLoader.Instance.GetAllConfigDataItemInfo().Values.FirstOrDefault((ConfigDataItemInfo configDataItemInfo) => configDataItemInfo.FunType == ItemFunType.ItemFunType_AddFrame && configDataItemInfo.FunParams.Count > 0 && configDataItemInfo.FunParams.get_Item(0) == m_collectData.KeyId)?.ID ?? (-1);
@@ -192,7 +192,7 @@ public class TianDiJourneyItemGrowUp : TianDiJourneyUIDetailItemBase
 		}
 		if (m_itemId > 0)
 		{
-			CommonItemIconUIController.ShowDefaultItemClickDesc(itemType, m_itemId, gameObject);
+			CommonItemIconUIController.ShowDefaultItemClickDesc(p, m_itemId, gameObject);
 		}
 	}
 }

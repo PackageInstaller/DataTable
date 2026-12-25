@@ -4,8 +4,8 @@ public class ClassValue<T>
 {
 	public T value;
 
-	public ClassValue(T _1)
+	public ClassValue(T p1)
 	{
-		value = _1;
+		value = p1;
 	}
 }

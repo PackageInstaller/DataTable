@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Common.Components.Base;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JiuRuCompanionLevelDescUITask(string _1) : UITask(typeof(JiuRuCompanionLevelDescUITask).Name)
+public class JiuRuCompanionLevelDescUITask(string p1) : UITask(typeof(JiuRuCompanionLevelDescUITask).Name)
 {
 	protected const string ParamKey_Level = "Level";
 
@@ -42,11 +42,11 @@ public class JiuRuCompanionLevelDescUITask(string _1) : UITask(typeof(JiuRuCompa
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static JiuRuCompanionLevelDescUITask StartUITask(UIIntent _1, int _1)
+	public static JiuRuCompanionLevelDescUITask StartUITask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(JiuRuCompanionLevelDescUITask).Name);
-		uIIntentReturnable.SetParam("Level", _1);
-		JiuRuCompanionLevelDescUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as JiuRuCompanionLevelDescUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(JiuRuCompanionLevelDescUITask).Name);
+		uIIntentReturnable.SetParam("Level", p2);
+		JiuRuCompanionLevelDescUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as JiuRuCompanionLevelDescUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start JiuRuCompanionLevelDescUITask failed.");
@@ -54,21 +54,21 @@ public class JiuRuCompanionLevelDescUITask(string _1) : UITask(typeof(JiuRuCompa
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -119,21 +119,21 @@ public class JiuRuCompanionLevelDescUITask(string _1) : UITask(typeof(JiuRuCompa
 		m_mainCtrl.UpdateAffixDescPanel(configDataJiuruCompanionLevelInfo.AffixList);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	protected void OnBattleButtonClick(UIControllerBase _1)
+	protected void OnBattleButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuCompanionLevelDescUITask.OnBattleButtonClick");
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_JiuruCompanion);
-		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_JiuruCompanion);
+		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024jke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
 		}
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024BCe(m_level, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024DDe(m_level, out p2))
 		{
 			JiuRuTowerCompanionStartBattleNetTask jiuRuTowerCompanionStartBattleNetTask = new JiuRuTowerCompanionStartBattleNetTask(m_level);
 			jiuRuTowerCompanionStartBattleNetTask.EventOnStop += (Task task) =>
@@ -172,24 +172,24 @@ public class JiuRuCompanionLevelDescUITask(string _1) : UITask(typeof(JiuRuCompa
 		jiuRuCompanionSweepNetTask.Start();
 	}
 
-	private void OnAffixTabDescButtonClick(int _1)
+	private void OnAffixTabDescButtonClick(int p1)
 	{
 		Debug.Log("JiuRuCompanionLevelDescUITask.OnAffixTabDescButtonClick");
-		m_mainCtrl.ShowOrCloseAffixDescPanel(_1: true);
+		m_mainCtrl.ShowOrCloseAffixDescPanel(p1: true);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuCompanionLevelDescUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	protected void InitPipeLineCtx(UIIntent _1)
+	protected void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_level = uIIntentCustom.GetStructParam<int>("Level");
 		}

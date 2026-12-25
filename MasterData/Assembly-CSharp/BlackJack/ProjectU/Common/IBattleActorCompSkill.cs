@@ -4,17 +4,17 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorCompSkill : IBattleActorComp, ICommonActorComp, IBattleActorSkill
 {
-	IEnumerable<ActorSkillBase> _0024SqC();
+	IEnumerable<ActorSkillBase> _0024rrC();
 
-	bool _0024sqC();
+	bool _0024QrC();
 
-	void _0024TqC();
+	void _0024srC();
 
-	void _0024uqC(TurnBackTimeSkillInfoOld _1);
+	void _0024SrC(TurnBackTimeSkillInfoOld p1);
 
-	void _0024UqC(TurnBackTimeSkillInfoOld _1);
+	void _0024trC(TurnBackTimeSkillInfoOld p1);
 
-	void _0024vqC();
+	void _0024TrC();
 
-	bool _0024VqC(int _1);
+	bool _0024urC(int p1);
 }

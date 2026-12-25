@@ -13,9 +13,9 @@ public class RewardSoulItemInfo : SoulItemInfo, IRewardItem
 		m_rwdstate = RewardItemWithTagUIController.ERewardState.None;
 	}
 
-	public RewardSoulItemInfo(SoulItemInfo _1, RewardItemWithTagUIController.ERewardState _1)
-		: base(_1.m_type, _1.m_itemId, _1.InstanceId, _1.Level)
+	public RewardSoulItemInfo(SoulItemInfo p1, RewardItemWithTagUIController.ERewardState p2)
+		: base(p1.m_type, p1.m_itemId, p1.InstanceId, p1.Level)
 	{
-		m_rwdstate = _1;
+		m_rwdstate = p2;
 	}
 }

@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.UI;
 
 public class EquipSeparatorTest : MonoBehaviour
 {
-	public void OpenEquipSeparatorMainUITask(EquipSeparatorType _1)
+	public void OpenEquipSeparatorMainUITask(EquipSeparatorType p1)
 	{
-		new EquipSeparatorEnterReqNetTask(_1).Send((EquipSeparatorEnterReqNetTask equipSeparatorEnterReqNetTask) =>
+		new EquipSeparatorEnterReqNetTask(p1).Send((EquipSeparatorEnterReqNetTask equipSeparatorEnterReqNetTask) =>
 		{
 			if (equipSeparatorEnterReqNetTask.Result == 0)
 			{
-				EquipSeparatorMainUITask.StartUITask(_1, null, null);
+				EquipSeparatorMainUITask.StartUITask(p1, null, null);
 			}
 		});
 	}

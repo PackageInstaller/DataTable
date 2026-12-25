@@ -8,51 +8,51 @@ namespace BlackJack.ProjectU.UI;
 
 public static class ArtifactUtils
 {
-	public static void GetEnhanceGroupTypAndIndex(StaticActor _1, ConfigDataDivineWeaponEnhanceUnitInfo _1, ref DivineWeaponEnhanceGroupType _1, ref int _1)
+	public static void GetEnhanceGroupTypAndIndex(StaticActor p1, ConfigDataDivineWeaponEnhanceUnitInfo p2, ref DivineWeaponEnhanceGroupType p3, ref int p4)
 	{
-		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = _1._0024tNd()._0024uld();
-		_1 = _1.GroupType;
+		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = p1._0024vOd()._0024wmd();
+		p3 = p2.GroupType;
 		List<ConfigDataDivineWeaponEnhanceUnitInfo> value = null;
-		if (!configDataDivineWeaponInfo.EnhanceGroupInfoDic.TryGetValue(_1, out value))
+		if (!configDataDivineWeaponInfo.EnhanceGroupInfoDic.TryGetValue(p3, out value))
 		{
 			return;
 		}
 		for (int i = 0; i < value.Count; i++)
 		{
-			if (_1.ID == value.get_Item(i).ID)
+			if (p2.ID == value.get_Item(i).ID)
 			{
-				_1 = i;
+				p4 = i;
 			}
 		}
 	}
 
-	public static void GetDivineWeaponConf(int _1)
+	public static void GetDivineWeaponConf(int p1)
 	{
 	}
 
-	public static ConfigDataDivineWeaponEnhanceUnitLevelInfo GetUnitLevelConf(int _1, int _1)
+	public static ConfigDataDivineWeaponEnhanceUnitLevelInfo GetUnitLevelConf(int p1, int p2)
 	{
-		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024snD(p1) is StaticActor staticActor))
 		{
 			return null;
 		}
-		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = staticActor._0024Tld(_1);
+		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = staticActor._0024Vmd(p2);
 		if (characterDivineWeaponEnhanceUnitInfo == null)
 		{
 			return null;
 		}
-		int num = ((characterDivineWeaponEnhanceUnitInfo.Level <= 0) ? 1 : characterDivineWeaponEnhanceUnitInfo.Level);
-		return characterDivineWeaponEnhanceUnitInfo.GetLevelConf(num);
+		int p3 = ((characterDivineWeaponEnhanceUnitInfo.Level <= 0) ? 1 : characterDivineWeaponEnhanceUnitInfo.Level);
+		return characterDivineWeaponEnhanceUnitInfo.GetLevelConf(p3);
 	}
 
-	public static void UpdateOtherArtifactRedPoint(StaticActor _1)
+	public static void UpdateOtherArtifactRedPoint(StaticActor p1)
 	{
-		IStaticActorCompDivineWeapon staticActorCompDivineWeapon = _1._0024tNd();
+		IStaticActorCompDivineWeapon staticActorCompDivineWeapon = p1._0024vOd();
 		if (staticActorCompDivineWeapon == null)
 		{
 			return;
 		}
-		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = staticActorCompDivineWeapon._0024uld();
+		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = staticActorCompDivineWeapon._0024wmd();
 		if (configDataDivineWeaponInfo == null)
 		{
 			return;
@@ -63,20 +63,20 @@ public static class ArtifactUtils
 			{
 				if (item2 != null)
 				{
-					string text = Singleton<RedPointSystem>.Instance._0024Spb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_DIVINE_ID, _1._0024MIC(), item2.ID);
-					Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
+					string p2 = Singleton<RedPointSystem>.Instance._0024aqb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_DIVINE_ID, p1._0024IJC(), item2.ID);
+					Singleton<RedPointSystem>.Instance._0024WPb(p2, 0);
 				}
 			}
 		}
 	}
 
-	public static void UpdateArtifactRedPoint(StaticActor _1)
+	public static void UpdateArtifactRedPoint(StaticActor p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = _1._0024tNd()._0024uld();
+		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = p1._0024vOd()._0024wmd();
 		if (configDataDivineWeaponInfo == null)
 		{
 			return;
@@ -85,48 +85,48 @@ public static class ArtifactUtils
 		{
 			foreach (ConfigDataDivineWeaponEnhanceUnitInfo item2 in item.Value)
 			{
-				UpdateSingleUnitRedPoint(_1, item2);
+				UpdateSingleUnitRedPoint(p1, item2);
 			}
 		}
 	}
 
-	public static void UpdateSingleUnitRedPoint(StaticActor _1, ConfigDataDivineWeaponEnhanceUnitInfo _1)
+	public static void UpdateSingleUnitRedPoint(StaticActor p1, ConfigDataDivineWeaponEnhanceUnitInfo p2)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			DivineWeaponEnhanceGroupType _2 = DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Attack;
-			int _3 = 0;
-			GetEnhanceGroupTypAndIndex(_1, _1, ref _2, ref _3);
-			int _4 = 0;
-			bool flag = GameStaticVar.gamePlayer._0024rMD(_1._0024MIC(), _2, _3, out _4);
-			string text = Singleton<RedPointSystem>.Instance._0024Spb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_DIVINE_ID, _1._0024MIC(), _1.ID);
-			Singleton<RedPointSystem>.Instance._0024ppb(text, flag ? 1 : 0);
+			DivineWeaponEnhanceGroupType p3 = DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Attack;
+			int p4 = 0;
+			GetEnhanceGroupTypAndIndex(p1, p2, ref p3, ref p4);
+			int p5 = 0;
+			bool flag = GameStaticVar.gamePlayer._0024tND(p1._0024IJC(), p3, p4, out p5);
+			string p6 = Singleton<RedPointSystem>.Instance._0024aqb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_DIVINE_ID, p1._0024IJC(), p2.ID);
+			Singleton<RedPointSystem>.Instance._0024WPb(p6, flag ? 1 : 0);
 		}
 	}
 
-	public static bool IsDivineUnlock(IStaticActor _1)
+	public static bool IsDivineUnlock(IStaticActor p1)
 	{
-		if (!_1._0024Rld())
+		if (!p1._0024Tmd())
 		{
 			return false;
 		}
-		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = _1._0024uld();
-		if (configDataDivineWeaponInfo == null || _1._0024HMd().Grade < configDataDivineWeaponInfo.WeaponGrade)
+		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = p1._0024wmd();
+		if (configDataDivineWeaponInfo == null || p1._0024JNd().Grade < configDataDivineWeaponInfo.WeaponGrade)
 		{
 			return false;
 		}
-		return _1._0024xld();
+		return p1._0024zmd();
 	}
 
-	public static bool IsDivineQuestComplete(StaticActor _1)
+	public static bool IsDivineQuestComplete(StaticActor p1)
 	{
-		if (_1._0024HMd().Config.GradeInfos.Count < 5 || _1._0024uld() == null)
+		if (p1._0024JNd().Config.GradeInfos.Count < 5 || p1._0024wmd() == null)
 		{
 			return false;
 		}
-		foreach (int achievement in _1._0024uld().Achievements)
+		foreach (int achievement in p1._0024wmd().Achievements)
 		{
-			if (!DestinyUIUtility.IsAchComplete(ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(achievement), _1))
+			if (!DestinyUIUtility.IsAchComplete(ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(achievement), p1))
 			{
 				return false;
 			}
@@ -134,46 +134,46 @@ public static class ArtifactUtils
 		return true;
 	}
 
-	public static bool UseNewDivineWeapon(StaticActor _1)
+	public static bool UseNewDivineWeapon(StaticActor p1)
 	{
-		return _1._0024uld()?.Achievements.IsNullOrEmpty() ?? false;
+		return p1._0024wmd()?.Achievements.IsNullOrEmpty() ?? false;
 	}
 
-	public static bool IsNewDivineWeaponDivineUnlock(StaticActor _1)
+	public static bool IsNewDivineWeaponDivineUnlock(StaticActor p1)
 	{
-		if (!_1._0024Rld())
+		if (!p1._0024Tmd())
 		{
 			return false;
 		}
-		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = _1._0024uld();
-		if (configDataDivineWeaponInfo == null || _1._0024HMd().Grade < configDataDivineWeaponInfo.WeaponGrade)
+		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = p1._0024wmd();
+		if (configDataDivineWeaponInfo == null || p1._0024JNd().Grade < configDataDivineWeaponInfo.WeaponGrade)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static void GetArtifactGroupNum(StaticActor _1, DivineWeaponEnhanceGroupType _1, ref int _1)
+	public static void GetArtifactGroupNum(StaticActor p1, DivineWeaponEnhanceGroupType p2, ref int p3)
 	{
-		Dictionary<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> enhanceGroupInfoDic = _1._0024tNd()._0024uld().EnhanceGroupInfoDic;
-		_1 = 0;
-		if (!enhanceGroupInfoDic.TryGetValue(_1, out var value))
+		Dictionary<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> enhanceGroupInfoDic = p1._0024vOd()._0024wmd().EnhanceGroupInfoDic;
+		p3 = 0;
+		if (!enhanceGroupInfoDic.TryGetValue(p2, out var value))
 		{
 			return;
 		}
 		foreach (ConfigDataDivineWeaponEnhanceUnitInfo item in value)
 		{
-			CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = _1._0024Tld(item.ID);
+			CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = p1._0024Vmd(item.ID);
 			if (characterDivineWeaponEnhanceUnitInfo != null)
 			{
-				_1 += characterDivineWeaponEnhanceUnitInfo.Level;
+				p3 += characterDivineWeaponEnhanceUnitInfo.Level;
 			}
 		}
 	}
 
-	public static bool IsStaryCryOpen(StaticActor _1)
+	public static bool IsStaryCryOpen(StaticActor p1)
 	{
-		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = _1._0024tNd()._0024uld();
+		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = p1._0024vOd()._0024wmd();
 		if (configDataDivineWeaponInfo == null)
 		{
 			return false;
@@ -182,7 +182,7 @@ public static class ArtifactUtils
 		{
 			foreach (ConfigDataDivineWeaponEnhanceUnitInfo item2 in item.Value)
 			{
-				if (_1._0024Tld(item2.ID).Level > 0 && item2.UnitType == DivineWeaponEnhanceUnitType.DivineWeaponEnhanceUnitType_StarCrystalUnit)
+				if (p1._0024Vmd(item2.ID).Level > 0 && item2.UnitType == DivineWeaponEnhanceUnitType.DivineWeaponEnhanceUnitType_StarCrystalUnit)
 				{
 					return true;
 				}

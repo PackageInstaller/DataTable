@@ -45,13 +45,13 @@ public class XiYouRogueWayPointItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1, int _1, int _1)
+	public void UpdateItem(int p1, int p2, int p3)
 	{
-		m_wayPointGroupId = _1;
-		m_level = _1;
-		m_index = _1;
+		m_wayPointGroupId = p1;
+		m_level = p2;
+		m_index = p3;
 		m_typeStateCtrl.SetToUIStateExtra("Normal");
-		ConfigDataXiyouWayPointGroupInfo configDataXiyouWayPointGroupInfo = ConfigDataLoader.Instance.GetConfigDataXiyouWayPointGroupInfo(_1);
+		ConfigDataXiyouWayPointGroupInfo configDataXiyouWayPointGroupInfo = ConfigDataLoader.Instance.GetConfigDataXiyouWayPointGroupInfo(p1);
 		if (configDataXiyouWayPointGroupInfo != null)
 		{
 			ConfigDataXiyouWayPointTypeInfo configDataXiyouWayPointTypeInfo = ConfigDataLoader.Instance.GetConfigDataXiyouWayPointTypeInfo((int)configDataXiyouWayPointGroupInfo.Type);
@@ -69,32 +69,32 @@ public class XiYouRogueWayPointItemUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshItem(int _1, bool _1, bool _1, bool _1)
+	public void RefreshItem(int p1, bool p2, bool p3, bool p4)
 	{
 		UIStateDesc currentUIState = m_reachStateCtrl.GetCurrentUIState();
-		string text = "Normal";
-		if (!_1 && !_1)
+		string p5 = "Normal";
+		if (!p4 && !p3)
 		{
-			text = "Gray";
+			p5 = "Gray";
 		}
-		else if (_1 > m_level)
+		else if (p1 > m_level)
 		{
-			text = ((currentUIState != null && currentUIState.StateName == "Next") ? "NextToComplete" : "Complete");
+			p5 = ((currentUIState != null && currentUIState.StateName == "Next") ? "NextToComplete" : "Complete");
 		}
-		else if (_1 == m_level)
+		else if (p1 == m_level)
 		{
-			text = "Next";
+			p5 = "Next";
 		}
-		m_reachStateCtrl.SetToUIStateExtra(text);
+		m_reachStateCtrl.SetToUIStateExtra(p5);
 	}
 
-	public void UpdatePos(float _1)
+	public void UpdatePos(float p1)
 	{
 		RectTransform component = gameObject.GetComponent<RectTransform>();
 		if (!(component == null))
 		{
 			Vector2 anchoredPosition = component.anchoredPosition;
-			anchoredPosition.x = _1;
+			anchoredPosition.x = p1;
 			component.anchoredPosition = anchoredPosition;
 		}
 	}

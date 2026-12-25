@@ -11,7 +11,7 @@ public abstract class YunShanDataSectionBase : DataSection
 		m_entries.Clear();
 	}
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_YunShan;
 	}

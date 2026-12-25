@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class OldRegionCopyInfo
 {
 	[CompilerGenerated]
-	private int _0024QKA;
+	private int _0024JlA;
 
 	[CompilerGenerated]
-	private int _0024rKA;
+	private int _0024klA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024QKA;
+			return _0024JlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QKA = value;
+			_0024JlA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class OldRegionCopyInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rKA;
+			return _0024klA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rKA = value;
+			_0024klA = value;
 		}
 	}
 }

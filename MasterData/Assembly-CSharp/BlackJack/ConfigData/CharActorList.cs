@@ -78,13 +78,13 @@ public sealed class CharActorList : IMessage<CharActorList>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public CharActorList(CharActorList _1)
+	public CharActorList(CharActorList p1)
 		: this()
 	{
-		SignId_ = _1.SignId_;
-		CareerId_ = _1.CareerId_;
-		ActorType_ = _1.ActorType_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SignId_ = p1.SignId_;
+		CareerId_ = p1.CareerId_;
+		ActorType_ = p1.ActorType_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class CharActorList : IMessage<CharActorList>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CharActorList);
+		return Equals(p1 as CharActorList);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CharActorList _1)
+	public bool Equals(CharActorList p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SignId != _1.SignId)
+		if (SignId != p1.SignId)
 		{
 			return false;
 		}
-		if (CareerId != _1.CareerId)
+		if (CareerId != p1.CareerId)
 		{
 			return false;
 		}
-		if (ActorType != _1.ActorType)
+		if (ActorType != p1.ActorType)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class CharActorList : IMessage<CharActorList>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SignId != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)SignId);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)SignId);
 		}
 		if (CareerId != CareerType.CareerType_Swordsman)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteEnum((int)CareerId);
+			p1.WriteRawTag(16);
+			p1.WriteEnum((int)CareerId);
 		}
 		if (ActorType != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActorType);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActorType);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class CharActorList : IMessage<CharActorList>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CharActorList _1)
+	public void MergeFrom(CharActorList p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SignId != ActorSign.ActorSign_Unknow)
+			if (p1.SignId != ActorSign.ActorSign_Unknow)
 			{
-				SignId = _1.SignId;
+				SignId = p1.SignId;
 			}
-			if (_1.CareerId != CareerType.CareerType_Swordsman)
+			if (p1.CareerId != CareerType.CareerType_Swordsman)
 			{
-				CareerId = _1.CareerId;
+				CareerId = p1.CareerId;
 			}
-			if (_1.ActorType != 0)
+			if (p1.ActorType != 0)
 			{
-				ActorType = _1.ActorType;
+				ActorType = p1.ActorType;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SignId_ = (ActorSign)_1.ReadEnum();
+				SignId_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 16u:
-				CareerId_ = (CareerType)_1.ReadEnum();
+				CareerId_ = (CareerType)p1.ReadEnum();
 				break;
 			case 24u:
-				ActorType = _1.ReadInt32();
+				ActorType = p1.ReadInt32();
 				break;
 			}
 		}

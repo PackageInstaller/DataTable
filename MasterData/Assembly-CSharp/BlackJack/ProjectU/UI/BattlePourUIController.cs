@@ -12,17 +12,17 @@ public class BattlePourUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_mainUIState.SetActiveSafely(_1: false);
+		m_mainUIState.SetActiveSafely(p2: false);
 	}
 
-	public void ShowBattleCondition(Action _1)
+	public void ShowBattleCondition(Action p1)
 	{
-		m_mainUIState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_mainUIState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			m_mainUIState.SetActiveSafely(_1: false);
-			if (_1 != null)
+			m_mainUIState.SetActiveSafely(p2: false);
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

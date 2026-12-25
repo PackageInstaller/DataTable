@@ -71,13 +71,13 @@ public sealed class ProXiyouRelicInfo : IMessage<ProXiyouRelicInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProXiyouRelicInfo(ProXiyouRelicInfo _1)
+	public ProXiyouRelicInfo(ProXiyouRelicInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		InsId_ = _1.InsId_;
-		ParamsInt_ = _1.ParamsInt_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		InsId_ = p1.InsId_;
+		ParamsInt_ = p1.ParamsInt_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProXiyouRelicInfo : IMessage<ProXiyouRelicInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProXiyouRelicInfo);
+		return Equals(p1 as ProXiyouRelicInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProXiyouRelicInfo _1)
+	public bool Equals(ProXiyouRelicInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (InsId != _1.InsId)
+		if (InsId != p1.InsId)
 		{
 			return false;
 		}
-		if (!ParamsInt_.Equals(_1.ParamsInt_))
+		if (!ParamsInt_.Equals(p1.ParamsInt_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProXiyouRelicInfo : IMessage<ProXiyouRelicInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (InsId != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteUInt64(InsId);
+			p1.WriteRawTag(16);
+			p1.WriteUInt64(InsId);
 		}
-		ParamsInt_.WriteTo(_1, _repeated_ParamsInt_codec);
+		ParamsInt_.WriteTo(p1, _repeated_ParamsInt_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class ProXiyouRelicInfo : IMessage<ProXiyouRelicInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProXiyouRelicInfo _1)
+	public void MergeFrom(ProXiyouRelicInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.InsId != 0L)
+			if (p1.InsId != 0L)
 			{
-				InsId = _1.InsId;
+				InsId = p1.InsId;
 			}
-			ParamsInt_.Add(_1.ParamsInt_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ParamsInt_.Add(p1.ParamsInt_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				InsId = _1.ReadUInt64();
+				InsId = p1.ReadUInt64();
 				break;
 			case 24u:
 			case 26u:
-				ParamsInt_.AddEntriesFrom(_1, _repeated_ParamsInt_codec);
+				ParamsInt_.AddEntriesFrom(p1, _repeated_ParamsInt_codec);
 				break;
 			}
 		}

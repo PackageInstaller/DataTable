@@ -12,8 +12,8 @@ public class ActionProcessDead : ActionProcess
 
 	public int m_killEffectId;
 
-	public ActionProcessDead(int _1)
-		: base(_1)
+	public ActionProcessDead(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_Dead;
 	}

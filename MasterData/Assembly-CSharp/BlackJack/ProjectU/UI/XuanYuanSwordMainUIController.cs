@@ -64,24 +64,24 @@ public class XuanYuanSwordMainUIController : UIControllerBase
 		SetButtonClickListener("m_bossChallengeButton", OnBossChallengeButtonClick);
 	}
 
-	public UIProcess GetShowOrHideUIProcess(bool _1)
+	public UIProcess GetShowOrHideUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdateRemainChallengeTime(int _1, int _1)
+	public void UpdateRemainChallengeTime(int p1, int p2)
 	{
-		m_remainTime.text = $"<color=#F39800FF>{_1}</color>/{_1}";
+		m_remainTime.text = $"<color=#F39800FF>{p1}</color>/{p2}";
 	}
 
-	public void UpdateButtonState(int _1)
+	public void UpdateButtonState(int p1)
 	{
-		m_mainStoryButtonStateCtrl.SetToUIStateExtra(XuanYuanSwordMainUtil.IsClimbingTower(_1) ? m_buttonDoingStateName : m_buttonNormalStateName);
-		m_bossChallengeStateCtrl.SetToUIStateExtra(XianJianChallengeUtils.CheckXianJianChallenge(_1: false) ? m_buttonNormalStateName : m_buttonLockStateName);
-		m_talentTreeButtonState.SetToUIStateExtra(XuanYuanSwordMainUtil.IsClimbingTower(_1) ? "Lock" : "Normal");
+		m_mainStoryButtonStateCtrl.SetToUIStateExtra(XuanYuanSwordMainUtil.IsClimbingTower(p1) ? m_buttonDoingStateName : m_buttonNormalStateName);
+		m_bossChallengeStateCtrl.SetToUIStateExtra(XianJianChallengeUtils.CheckXianJianChallenge(p1: false) ? m_buttonNormalStateName : m_buttonLockStateName);
+		m_talentTreeButtonState.SetToUIStateExtra(XuanYuanSwordMainUtil.IsClimbingTower(p1) ? "Lock" : "Normal");
 	}
 
-	private void OnMainStoryButtonClick(UIControllerBase _1)
+	private void OnMainStoryButtonClick(UIControllerBase p1)
 	{
 		if (EventOnMainStoryButtonClick != null)
 		{
@@ -89,7 +89,7 @@ public class XuanYuanSwordMainUIController : UIControllerBase
 		}
 	}
 
-	private void OnBossChallengeButtonClick(UIControllerBase _1)
+	private void OnBossChallengeButtonClick(UIControllerBase p1)
 	{
 		if (EventOnBossChallengeButtonClick != null)
 		{

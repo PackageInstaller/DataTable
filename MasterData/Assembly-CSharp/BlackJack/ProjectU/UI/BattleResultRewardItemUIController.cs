@@ -16,38 +16,38 @@ public class BattleResultRewardItemUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemCtrl = UIUtility.AttachRewardItemWithTagCtrl(transform, true, true);
+		m_itemCtrl = UIUtility.AttachRewardItemWithTagCtrl(transform, p2: true, p3: true);
 	}
 
-	public void SetItem(BagItem _1)
+	public void SetItem(BagItem p1)
 	{
-		m_itemCtrl.SetItemInfo(_1);
+		m_itemCtrl.SetItemInfo(p1);
 	}
 
-	public void SetRewardState(RewardItemWithTagUIController.ERewardState _1)
+	public void SetRewardState(RewardItemWithTagUIController.ERewardState p1)
 	{
-		m_itemCtrl.SetRewardState(_1);
+		m_itemCtrl.SetRewardState(p1);
 	}
 
 	public void SetEmpty()
 	{
 		m_itemCtrl.ItemCtrl.SetNoItemInfo();
-		m_itemCtrl.ItemCtrl.SetNoItemState(_1: false);
+		m_itemCtrl.ItemCtrl.SetNoItemState(p1: false);
 	}
 
-	public void ShowListUpState(bool _1)
+	public void ShowListUpState(bool p1)
 	{
-		m_itemCtrl.ItemCtrl.ShowListUpState(_1);
+		m_itemCtrl.ItemCtrl.ShowListUpState(p1);
 	}
 
-	public void Show(bool _1, Action _1)
+	public void Show(bool p1, Action p2)
 	{
-		m_itemCtrl.SetActiveSafely(_1: true);
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1, _1: true, delegate
+		m_itemCtrl.SetActiveSafely(p2: true);
+		m_mainStateCtrl.SetToUIStateExtra("Show", p1, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}

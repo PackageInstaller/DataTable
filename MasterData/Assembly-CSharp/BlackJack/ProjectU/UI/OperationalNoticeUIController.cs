@@ -61,32 +61,32 @@ public class OperationalNoticeUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateView(ulong _1, bool _1, bool _1, Action _1 = null)
+	public void UpdateView(ulong p1, bool p2, bool p3, Action p4 = null)
 	{
-		m_instanceId = _1;
-		if (_1)
+		m_instanceId = p1;
+		if (p2)
 		{
-			m_stateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+			m_stateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 			{
-				if (_1 != null)
+				if (p4 != null)
 				{
-					_1();
+					p4();
 				}
 			});
 		}
-		else if (_1 != null)
+		else if (p4 != null)
 		{
-			_1();
+			p4();
 		}
-		m_shareReward.SetActiveSafely(OperationalNoticeUtil.NeedShowNoticeReward(_1));
-		m_descText.SetActiveSafely(_1);
-		LBShareOperationalActivityBase notice = OperationalNoticeUtil.GetNotice(_1);
+		m_shareReward.SetActiveSafely(OperationalNoticeUtil.NeedShowNoticeReward(p1));
+		m_descText.SetActiveSafely(p3);
+		LBShareOperationalActivityBase notice = OperationalNoticeUtil.GetNotice(p1);
 		string timeStr = OperateActivityUIUtil.GetTimeStr(notice);
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
 		string text = timeStr;
 		if (notice != null)
 		{
-			DateTime dateTime = notice._0024RIe();
+			DateTime dateTime = notice._0024Gke();
 			text = string.Format(format, dateTime.Month, dateTime.Day);
 		}
 		if (null != m_timeText)
@@ -109,12 +109,12 @@ public class OperationalNoticeUIController : UIControllerBase
 
 	public void OnShareCaptureStart()
 	{
-		m_sharePic.SetActiveSafely(_1: true);
+		m_sharePic.SetActiveSafely(p2: true);
 	}
 
 	public void OnShareCaptureEnd()
 	{
-		m_sharePic.SetActiveSafely(_1: false);
+		m_sharePic.SetActiveSafely(p2: false);
 	}
 
 	public void ScaleLarge()

@@ -56,18 +56,18 @@ public class GridOffset
 		}
 	}
 
-	public static GridOffset _0024Bf(int _1, int _1)
+	public static GridOffset _0024Bf(int p1, int p2)
 	{
-		if (_1 < -WidthMax || _1 > WidthMax || _1 < -WidthMax || _1 > WidthMax)
+		if (p1 < -WidthMax || p1 > WidthMax || p2 < -WidthMax || p2 > WidthMax)
 		{
-			throw new Exception($"GridOffset is overflow x:{_1} y:{_1}");
+			throw new Exception($"GridOffset is overflow x:{p1} y:{p2}");
 		}
-		return _0024Ff[_1 + WidthMax, _1 + WidthMax];
+		return _0024Ff[p1 + WidthMax, p2 + WidthMax];
 	}
 
-	protected GridOffset(int _1, int _1)
+	protected GridOffset(int p1, int p2)
 	{
-		X = _1;
-		Y = _1;
+		X = p1;
+		Y = p2;
 	}
 }

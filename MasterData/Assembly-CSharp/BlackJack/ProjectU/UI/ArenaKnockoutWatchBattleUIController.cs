@@ -115,13 +115,13 @@ public class ArenaKnockoutWatchBattleUIController : UIControllerBase
 		Init();
 	}
 
-	public void SetInfo(WatchBattlePanelType _1, PeakArenaPlayOffMatchupInfo _1, long _1 = 0L)
+	public void SetInfo(WatchBattlePanelType p1, PeakArenaPlayOffMatchupInfo p2, long p3 = 0L)
 	{
-		m_battlePanelType = _1;
-		m_matchupInfo = _1;
-		m_selectedMatchId = _1.MatchupId;
-		m_leftUserSummary = m_playerContext.GamePlayer._0024mYd(_1.PlayerOnLeft.UserId);
-		m_rightUserSummary = m_playerContext.GamePlayer._0024mYd(_1.PlayerOnRight.UserId);
+		m_battlePanelType = p1;
+		m_matchupInfo = p2;
+		m_selectedMatchId = p2.MatchupId;
+		m_leftUserSummary = m_playerContext.GamePlayer._0024oZd(p2.PlayerOnLeft.UserId);
+		m_rightUserSummary = m_playerContext.GamePlayer._0024oZd(p2.PlayerOnRight.UserId);
 		SetBetInfo();
 		SetRoundWinUI();
 		m_leftLevelValueText.text = m_leftUserSummary.Level.ToString();
@@ -130,21 +130,21 @@ public class ArenaKnockoutWatchBattleUIController : UIControllerBase
 		m_rightNameText.text = m_rightUserSummary.Name;
 		m_leftCharImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(m_leftUserSummary.HeadIcon, m_leftUserSummary.BattleShowIcon));
 		m_rightCharImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(m_rightUserSummary.HeadIcon, m_rightUserSummary.BattleShowIcon));
-		m_createRoomTime = _1;
-		if (_1 == WatchBattlePanelType.Live)
+		m_createRoomTime = p3;
+		if (p1 == WatchBattlePanelType.Live)
 		{
-			m_leftWinOrLose.SetActiveSafely(_1: false);
-			m_rightWinOrLose.SetActiveSafely(_1: false);
-			m_timeInBattlePanel.SetActiveSafely(_1: true);
+			m_leftWinOrLose.SetActiveSafely(p2: false);
+			m_rightWinOrLose.SetActiveSafely(p2: false);
+			m_timeInBattlePanel.SetActiveSafely(p2: true);
 			m_enterBtnText.text = StringTableId.StringTableId_PeakArenaBattleReportWatch.GetString();
 			m_titleText.text = StringTableId.StringTableId_PeakArenaBattleReportIsWatching.GetString();
 		}
 		else
 		{
-			m_leftWinOrLose.SetActiveSafely(_1: true);
-			m_rightWinOrLose.SetActiveSafely(_1: true);
-			m_timeInBattlePanel.SetActiveSafely(_1: false);
-			bool flag = _1.WinnerId == m_leftUserSummary.UserId;
+			m_leftWinOrLose.SetActiveSafely(p2: true);
+			m_rightWinOrLose.SetActiveSafely(p2: true);
+			m_timeInBattlePanel.SetActiveSafely(p2: false);
+			bool flag = p2.WinnerId == m_leftUserSummary.UserId;
 			m_enterBtnText.text = StringTableId.StringTableId_PeakArenaBattleReportReplay.GetString();
 			m_leftWinOrLose.SetToUIStateExtra(flag ? "Win" : "Lose");
 			m_rightWinOrLose.SetToUIStateExtra(flag ? "Lose" : "Win");
@@ -154,8 +154,8 @@ public class ArenaKnockoutWatchBattleUIController : UIControllerBase
 
 	private void SetBetInfo()
 	{
-		m_leftBetGroup.SetActiveSafely(_1: false);
-		m_rightBetGroup.SetActiveSafely(_1: false);
+		m_leftBetGroup.SetActiveSafely(p2: false);
+		m_rightBetGroup.SetActiveSafely(p2: false);
 	}
 
 	private void SetRoundWinUI()
@@ -189,21 +189,21 @@ public class ArenaKnockoutWatchBattleUIController : UIControllerBase
 		}
 	}
 
-	public void EnablePanel(bool _1)
+	public void EnablePanel(bool p1)
 	{
-		if ((m_isPanelActive & _1) || (!m_isPanelActive && !_1))
+		if ((m_isPanelActive & p1) || (!m_isPanelActive && !p1))
 		{
 			return;
 		}
-		m_isPanelActive = _1;
-		m_rootUIStateController.SetToUIStateExtra(_1 ? "Show1" : "Close");
-		m_replayPanel.SetToUIStateExtra("Close", true);
+		m_isPanelActive = p1;
+		m_rootUIStateController.SetToUIStateExtra(p1 ? "Show1" : "Close");
+		m_replayPanel.SetToUIStateExtra("Close", p2: true);
 		if (m_isPanelActive)
 		{
 			ArenaKnockoutsReplayItemUIController[] replayItemUIControllers = m_replayItemUIControllers;
 			for (int i = 0; i < replayItemUIControllers.Length; i++)
 			{
-				replayItemUIControllers[i].SetActiveSafely(_1: false);
+				replayItemUIControllers[i].SetActiveSafely(p2: false);
 			}
 			if (m_battlePanelType == WatchBattlePanelType.Live)
 			{
@@ -219,7 +219,7 @@ public class ArenaKnockoutWatchBattleUIController : UIControllerBase
 	public void NoFightingBattle()
 	{
 		TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PeakArenaNoBattleReplay);
-		EnablePanel(_1: false);
+		EnablePanel(p1: false);
 	}
 
 	private void Init()
@@ -231,7 +231,7 @@ public class ArenaKnockoutWatchBattleUIController : UIControllerBase
 			if (m_battlePanelType == WatchBattlePanelType.Live)
 			{
 				Debug.Log("m_EnterButton Live");
-				Singleton<EventManager>.Instance._0024VNb(EventID.ArenaKnockouts_WatchBattleLive, m_selectedMatchId);
+				Singleton<EventManager>.Instance._0024BOb(EventID.ArenaKnockouts_WatchBattleLive, m_selectedMatchId);
 			}
 			else
 			{
@@ -241,7 +241,7 @@ public class ArenaKnockoutWatchBattleUIController : UIControllerBase
 		});
 		m_blackBGButton.OnClick.AddListener(() =>
 		{
-			EnablePanel(_1: false);
+			EnablePanel(p1: false);
 		});
 		m_replayPanelBGBtn.OnClick.AddListener(() =>
 		{
@@ -266,8 +266,8 @@ public class ArenaKnockoutWatchBattleUIController : UIControllerBase
 		{
 			if (!string.IsNullOrEmpty(battleInfo.WinnerId))
 			{
-				UserSummary userSummary = m_playerContext.GamePlayer._0024mYd(battleInfo.WinnerId);
-				m_replayItemUIControllers[num].SetActiveSafely(_1: true);
+				UserSummary userSummary = m_playerContext.GamePlayer._0024oZd(battleInfo.WinnerId);
+				m_replayItemUIControllers[num].SetActiveSafely(p2: true);
 				m_replayItemUIControllers[num].SetInfo(num + 1, userSummary.Level, userSummary.Name, battleInfo.BattleReportId, userSummary.HeadIcon);
 				Debug.Log("Show replayItem: " + num);
 				num++;
@@ -284,7 +284,7 @@ public class ArenaKnockoutWatchBattleUIController : UIControllerBase
 		m_replayPanel.SetToUIStateExtra("Close");
 	}
 
-	private void Tick(float _1)
+	private void Tick(float p1)
 	{
 		if (m_battlePanelType == WatchBattlePanelType.Live)
 		{
@@ -302,6 +302,6 @@ public class ArenaKnockoutWatchBattleUIController : UIControllerBase
 
 	private void OnDisable()
 	{
-		EnablePanel(_1: false);
+		EnablePanel(p1: false);
 	}
 }

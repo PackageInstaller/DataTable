@@ -37,11 +37,11 @@ public class EnergyDescUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static EnergyDescUITask StartTask(Vector3[] _1 = null)
+	public static EnergyDescUITask StartTask(Vector3[] p1 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(EnergyDescUITask).Name);
-		uIIntentCustom.SetParam(m_worldCornerKey, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is EnergyDescUITask result))
+		uIIntentCustom.SetParam(m_worldCornerKey, p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is EnergyDescUITask result))
 		{
 			Debug.LogError("start EnergyDescUITask error! ");
 			return null;
@@ -49,8 +49,8 @@ public class EnergyDescUITask : UITask
 		return result;
 	}
 
-	public EnergyDescUITask(string _1)
-		: base(_1)
+	public EnergyDescUITask(string p1)
+		: base(p1)
 	{
 	}
 
@@ -127,7 +127,7 @@ public class EnergyDescUITask : UITask
 
 	private void OnCloseCb()
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 		});

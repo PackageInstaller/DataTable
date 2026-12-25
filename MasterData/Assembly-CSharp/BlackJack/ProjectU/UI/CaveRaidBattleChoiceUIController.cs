@@ -45,28 +45,28 @@ public class CaveRaidBattleChoiceUIController : UIControllerBase
 		m_returnBtn.onClick.AddListener(OnReturnBtnClicked);
 	}
 
-	public void PlayShow(CaveRaidBattleNodeInfo _1)
+	public void PlayShow(CaveRaidBattleNodeInfo p1)
 	{
 		m_canClick = true;
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 		m_boxStateCtrl.SetToUIStateExtra("Show");
 		m_itemStateCtrl.SetToUIStateExtra("Show");
-		ConfigDataMountainBattleInfo configDataMountainBattleInfo = ConfigDataLoader.Instance.GetConfigDataMountainBattleInfo(_1.info.BattleId);
+		ConfigDataMountainBattleInfo configDataMountainBattleInfo = ConfigDataLoader.Instance.GetConfigDataMountainBattleInfo(p1.info.BattleId);
 		if (configDataMountainBattleInfo != null)
 		{
 			m_freeCostText.text = $"-{configDataMountainBattleInfo.EnergySuccess}";
 		}
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
 		m_canClick = false;
 		m_boxStateCtrl.SetToUIStateExtra("Close");
-		m_itemStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_itemStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

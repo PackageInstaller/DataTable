@@ -6,60 +6,60 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufEffectTargetsCollectorBySelfOnlyGrids : IActorBufEffectTargetsCollector
 {
-	private readonly int _0024Pi;
+	private readonly int _0024qi;
 
 	protected readonly ActorBufBase m_buf;
 
-	private readonly List<Grid2D> _0024qi = new List<Grid2D>();
+	private readonly List<Grid2D> _0024Qi = new List<Grid2D>();
 
-	public ActorBufEffectTargetsCollectorBySelfOnlyGrids(ActorBufBase _1, int _1)
+	public ActorBufEffectTargetsCollectorBySelfOnlyGrids(ActorBufBase p1, int p2)
 	{
-		m_buf = _1;
-		_0024Pi = _1;
+		m_buf = p1;
+		_0024qi = p2;
 	}
 
-	public void _0024UlC()
+	public void _0024smC()
 	{
-		_0024qi.Clear();
-		ConfigDataBufRangeToForm configDataBufRangeToForm = ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(_0024Pi);
+		_0024Qi.Clear();
+		ConfigDataBufRangeToForm configDataBufRangeToForm = ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(_0024qi);
 		if (configDataBufRangeToForm == null)
 		{
 			return;
 		}
 		if (configDataBufRangeToForm.FormType == SkillFormType.SkillFormType_All)
 		{
-			m_buf._0024El()._0024TEd((BattleGrid battleGrid2) =>
+			m_buf._0024El()._0024VFd((BattleGrid battleGrid) =>
 			{
-				if (battleGrid2 != null)
+				if (battleGrid != null)
 				{
-					_0024qi.Add(battleGrid2._0024DH());
+					_0024Qi.Add(battleGrid._0024DH());
 				}
 			});
 			return;
 		}
-		BattleGrid battleGrid = m_buf._0024al()._0024SFC();
-		ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_buf._0024al())._0024nsC()._0024buC(battleGrid, configDataBufRangeToForm.FormType, m_buf._0024al()._0024LFC());
+		BattleGrid p = m_buf._0024al()._0024oGC();
+		ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_buf._0024al())._0024LtC()._0024BvC(p, configDataBufRangeToForm.FormType, m_buf._0024al()._0024hGC());
 		foreach (BattleGrid item in listUsePool)
 		{
 			if (item != null)
 			{
-				_0024qi.Add(item._0024DH());
+				_0024Qi.Add(item._0024DH());
 			}
 		}
 		listUsePool._0024if();
 	}
 
-	public List<BattleActorBase> _0024vlC()
+	public List<BattleActorBase> _0024SmC()
 	{
 		return EnumerableEmptyRefs.EmptyActorList;
 	}
 
-	public List<Grid2D> _0024ZkC()
+	public List<Grid2D> _0024xlC()
 	{
-		return _0024qi;
+		return _0024Qi;
 	}
 
-	public void _0024RkC()
+	public void _0024plC()
 	{
 	}
 }

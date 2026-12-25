@@ -5,7 +5,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HuanShouGrowUpUITask(string _1) : UITask(typeof(HuanShouGrowUpUITask).Name)
+public class HuanShouGrowUpUITask(string p1) : UITask(typeof(HuanShouGrowUpUITask).Name)
 {
 	private HuanShouGrowUpUIController m_mainCtrl;
 
@@ -36,23 +36,23 @@ public class HuanShouGrowUpUITask(string _1) : UITask(typeof(HuanShouGrowUpUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HuanShouGrowUpUITask StartUITask(UIIntent _1, int _1)
+	public static HuanShouGrowUpUITask StartUITask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HuanShouGrowUpUITask).Name);
-		uIIntentReturnable.SetParam("HuanShouId", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(HuanShouGrowUpUITask).Name);
+		uIIntentReturnable.SetParam("HuanShouId", p2);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as HuanShouGrowUpUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -86,20 +86,20 @@ public class HuanShouGrowUpUITask(string _1) : UITask(typeof(HuanShouGrowUpUITas
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_huanShouId);
 		m_mainCtrl.UpdatePanel(configDataSBSectHuanShouBaseInfo);
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		Stop();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_huanShouId = uIIntentCustom.GetStructParam<int>("HuanShouId");
 		}

@@ -35,51 +35,51 @@ public class BossChallengePassTeamItemUIController : UIControllerBase
 
 	private event Action<CharSimpleInfo> EventOnHeroItemClick;
 
-	public void Init(Action<UIControllerBase> _1, Action<CharSimpleInfo> _1)
+	public void Init(Action<UIControllerBase> p1, Action<CharSimpleInfo> p2)
 	{
-		m_scrollCtrl.Init(this, _1: false);
+		m_scrollCtrl.Init(this, p2: false);
 		ScrollItemBaseUIController scrollCtrl = m_scrollCtrl;
-		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, _1);
+		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, p1);
 		EventOnHeroItemClick = null;
-		EventOnHeroItemClick += _1;
+		EventOnHeroItemClick += p2;
 		GameObjectUtility.AddControllerToGameObject<JiuRuTowerHeroIconUIController>(m_heroIconObj);
-		m_heroIconObj.SetActiveSafely(_1: false);
+		m_heroIconObj.SetActiveSafely(p2: false);
 		m_passItemPool.Setup(m_heroIconObj, m_heroIconContent);
 	}
 
-	public void UpdateItem(object _1)
+	public void UpdateItem(object p1)
 	{
-		if (_1 is BossChallengeExResultLevelInfo bossChallengeExResultLevelInfo)
+		if (p1 is BossChallengeExResultLevelInfo p2)
 		{
-			UpdateBossChallengeExItem(bossChallengeExResultLevelInfo);
+			UpdateBossChallengeExItem(p2);
 		}
-		if (_1 is CliqueChallengeLevelInfo cliqueChallengeLevelInfo)
+		if (p1 is CliqueChallengeLevelInfo p3)
 		{
-			UpdateCliqueChallengeItem(cliqueChallengeLevelInfo);
+			UpdateCliqueChallengeItem(p3);
 		}
 		m_stateCtrl.SetToUIStateExtra((m_scrollCtrl.ItemIndex % 2 == 0) ? "White" : "Normal");
 	}
 
-	private void UpdateBossChallengeExItem(BossChallengeExResultLevelInfo _1)
+	private void UpdateBossChallengeExItem(BossChallengeExResultLevelInfo p1)
 	{
-		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1.Id);
-		m_levelText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordDifficulty), configDataBossChallengeExLevelInfo?.LevelDifficulty ?? 0);
-		m_roundText.text = $"{_1.RoundCount}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
-		UpdateHeroList(_1.UsedCharSimpleInfos);
+		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p1.Id);
+		m_levelText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanSwordDifficulty), configDataBossChallengeExLevelInfo?.LevelDifficulty ?? 0);
+		m_roundText.text = $"{p1.RoundCount}{ConfigDataUtils._0024thb(StringTableId.StringTableId_TurnTip)}";
+		UpdateHeroList(p1.UsedCharSimpleInfos);
 	}
 
-	private void UpdateCliqueChallengeItem(CliqueChallengeLevelInfo _1)
+	private void UpdateCliqueChallengeItem(CliqueChallengeLevelInfo p1)
 	{
-		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1.Id);
-		m_levelText.text = ConfigDataUtils._0024MGb(configDataCliqueChallengeLevelInfo.NameStrKey);
-		m_roundText.text = $"{_1.RoundNum}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
-		UpdateHeroList(_1.UsedCharSimpleInfos);
+		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(p1.Id);
+		m_levelText.text = ConfigDataUtils._0024Shb(configDataCliqueChallengeLevelInfo.NameStrKey);
+		m_roundText.text = $"{p1.RoundNum}{ConfigDataUtils._0024thb(StringTableId.StringTableId_TurnTip)}";
+		UpdateHeroList(p1.UsedCharSimpleInfos);
 	}
 
-	private void UpdateHeroList(List<CharSimpleInfo> _1)
+	private void UpdateHeroList(List<CharSimpleInfo> p1)
 	{
 		m_passItemPool.Deactive();
-		foreach (CharSimpleInfo item in _1)
+		foreach (CharSimpleInfo item in p1)
 		{
 			JiuRuTowerHeroIconUIController jiuRuTowerHeroIconUIController = m_passItemPool.Allocate();
 			jiuRuTowerHeroIconUIController.UpdateHeroIcon(item);

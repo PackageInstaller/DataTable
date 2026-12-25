@@ -37,37 +37,37 @@ public class FaBaoJuHuaLingJiUIController : UIControllerBase
 		EventOnClick = null;
 	}
 
-	public void Refresh(FaBaoActor _1, ConfigDataFaBaoForgeSlotInfo _1)
+	public void Refresh(FaBaoActor p1, ConfigDataFaBaoForgeSlotInfo p2)
 	{
-		m_forgeCfg = _1;
-		if (_1 != null)
+		m_forgeCfg = p2;
+		if (p2 != null)
 		{
 			ItemInfo itemInfo = null;
-			if (_1.ActiveNeedItems != null && _1.ActiveNeedItems.Count > 0)
+			if (p2.ActiveNeedItems != null && p2.ActiveNeedItems.Count > 0)
 			{
-				itemInfo = _1.ActiveNeedItems.get_Item(0);
+				itemInfo = p2.ActiveNeedItems.get_Item(0);
 				UIUtility.SetItemIcon(m_itemImg, itemInfo.ItemId, itemInfo.ItemType);
 			}
-			if (_1 != null && _1._0024tNC(_1.ID))
+			if (p1 != null && p1._0024ROC(p2.ID))
 			{
-				m_rootStateCtrl.SetToUIStateExtra("Normal", true, false);
+				m_rootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
 			}
 			else if (itemInfo != null && BagUtilty.GetItemNum(itemInfo.ItemId) >= itemInfo.Count)
 			{
-				m_rootStateCtrl.SetToUIStateExtra("Add", true, false);
+				m_rootStateCtrl.SetToUIStateExtra("Add", p2: true, p3: false);
 			}
 			else
 			{
-				m_rootStateCtrl.SetToUIStateExtra("Gray", true, false);
+				m_rootStateCtrl.SetToUIStateExtra("Gray", p2: true, p3: false);
 			}
 		}
 		else
 		{
-			m_rootStateCtrl.SetToUIStateExtra("Gray", true);
+			m_rootStateCtrl.SetToUIStateExtra("Gray", p2: true);
 		}
 	}
 
-	private void OnItemBtnClick(UIControllerBase _1)
+	private void OnItemBtnClick(UIControllerBase p1)
 	{
 		if (EventOnClick != null)
 		{

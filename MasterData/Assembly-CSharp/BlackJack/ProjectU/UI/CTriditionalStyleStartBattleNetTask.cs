@@ -8,11 +8,11 @@ public class CTriditionalStyleStartBattleNetTask : NetWorkTaskBase<CTriditionalS
 
 	private readonly int m_initSecretId;
 
-	public CTriditionalStyleStartBattleNetTask(int _1, int _1, int _1 = 0)
+	public CTriditionalStyleStartBattleNetTask(int p1, int p2, int p3 = 0)
 	{
-		m_entryId = _1;
-		m_levelId = _1;
-		m_initSecretId = _1;
+		m_entryId = p1;
+		m_levelId = p2;
+		m_initSecretId = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class CTriditionalStyleStartBattleNetTask : NetWorkTaskBase<CTriditionalS
 		m_playerContext.EventOnCTriditionalStyleStartBattleAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

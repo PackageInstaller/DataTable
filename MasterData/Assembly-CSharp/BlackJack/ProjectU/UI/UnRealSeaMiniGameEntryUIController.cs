@@ -40,15 +40,15 @@ public class UnRealSeaMiniGameEntryUIController : UIControllerBase
 
 	public event Action EventOnAchievementCloseBtn;
 
-	public UIProcess CreateUIProcess(string _1)
+	public UIProcess CreateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, _1, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, p1, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateAchievementView(List<ILBGamePlayerProcessingMissionBase> _1, List<int> _1)
+	public void UpdateAchievementView(List<ILBGamePlayerProcessingMissionBase> p1, List<int> p2)
 	{
-		m_achievementUIController.UpdateView(_1, _1);
+		m_achievementUIController.UpdateView(p1, p2);
 	}
 
 	public void AchievementUIScrollToTop()
@@ -61,15 +61,15 @@ public class UnRealSeaMiniGameEntryUIController : UIControllerBase
 		m_achievementUIController.ClearOnClose();
 	}
 
-	public void RegisterRewardEvent(Action<int> _1)
+	public void RegisterRewardEvent(Action<int> p1)
 	{
-		m_achievementUIController.EventOnRewardBtnClick -= _1;
-		m_achievementUIController.EventOnRewardBtnClick += _1;
+		m_achievementUIController.EventOnRewardBtnClick -= p1;
+		m_achievementUIController.EventOnRewardBtnClick += p1;
 	}
 
-	public void UpdateGameNumTxt(int _1, int _1)
+	public void UpdateGameNumTxt(int p1, int p2)
 	{
-		m_challengeNumText.text = $"{_1.ToString()}/{_1.ToString()}";
+		m_challengeNumText.text = $"{p1.ToString()}/{p2.ToString()}";
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -83,10 +83,10 @@ public class UnRealSeaMiniGameEntryUIController : UIControllerBase
 		m_achievementUIController = GameObjectUtility.AddControllerToGameObject<UnRealSeaMiniGameAchievementUIController>(m_achievementView);
 		m_achievementUIController.m_entryUITask = m_entryUITask;
 		m_achievementUIController.SetButtonClickListener("m_backButton", OnCloseAchievementBtnClick);
-		m_achievementView.SetActiveSafely(_1: false);
+		m_achievementView.SetActiveSafely(p2: false);
 	}
 
-	private void OnCloseAchievementBtnClick(UIControllerBase _1)
+	private void OnCloseAchievementBtnClick(UIControllerBase p1)
 	{
 		if (EventOnAchievementCloseBtn != null)
 		{

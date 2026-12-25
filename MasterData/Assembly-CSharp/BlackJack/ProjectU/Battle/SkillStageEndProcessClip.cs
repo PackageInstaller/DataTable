@@ -10,11 +10,11 @@ public class SkillStageEndProcessClip : ActionProcessClip
 		{
 			End();
 		}
-		else if (!SkillStageHelper.PlaySkillStageOnStartOrEndDrama(_1: false, this, m_actionProcess, (int num2, int num) =>
+		else if (!SkillStageHelper.PlaySkillStageOnStartOrEndDrama(p1: false, this, m_actionProcess, (int p1, int p2) =>
 		{
-			if (num == num2)
+			if (p2 == p1)
 			{
-				SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(m_actionProcess.m_owner._0024AFC());
+				SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(m_actionProcess.m_owner._0024wgC());
 				if ((bool)sceneActor)
 				{
 					sceneActor.PlayAnimation("Idle.NormalIdle");

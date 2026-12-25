@@ -39,9 +39,9 @@ public class HomeSceneController : UIControllerBase
 
 	public Camera CampCamera { get; private set; }
 
-	public void Init(UnitySceneLayer _1)
+	public void Init(UnitySceneLayer p1)
 	{
-		m_sceneLayer = _1;
+		m_sceneLayer = p1;
 		m_slotSettings.Clear();
 		m_sceneActor.Clear();
 		if (m_newCharacterManager != null)
@@ -74,52 +74,52 @@ public class HomeSceneController : UIControllerBase
 		}
 	}
 
-	public void RemoveBuilding(HomeBuildingType _1)
+	public void RemoveBuilding(HomeBuildingType p1)
 	{
-		m_buildingWrap.RemoveBuildingByType(_1);
+		m_buildingWrap.RemoveBuildingByType(p1);
 	}
 
-	public void AddBuilding(HomeBuildingType _1)
+	public void AddBuilding(HomeBuildingType p1)
 	{
-		m_buildingWrap.AddBuilding(_1);
+		m_buildingWrap.AddBuilding(p1);
 	}
 
-	public HomeBuildingActorBase GetBuildingByType(HomeBuildingType _1)
+	public HomeBuildingActorBase GetBuildingByType(HomeBuildingType p1)
 	{
-		return m_buildingWrap.GetBuildingByType(_1);
+		return m_buildingWrap.GetBuildingByType(p1);
 	}
 
-	public void SetCameraEnable(bool _1)
+	public void SetCameraEnable(bool p1)
 	{
 		if (CampCamera != null)
 		{
-			CampCamera.enabled = _1;
+			CampCamera.enabled = p1;
 		}
 	}
 
-	public void LockCamera(bool _1)
+	public void LockCamera(bool p1)
 	{
 		if (mCameraCtrl != null)
 		{
-			mCameraCtrl.ProcessLock4TouchMove(TouchLockType.Worldmap, _1);
+			mCameraCtrl.ProcessLock4TouchMove(TouchLockType.Worldmap, p1);
 		}
 	}
 
-	public void SetCameraLookAtPos(HomeSceneCustsomizePosType _1, Action _1 = null)
+	public void SetCameraLookAtPos(HomeSceneCustsomizePosType p1, Action p2 = null)
 	{
-		HomeCustomizeSlotSetting homeCustomizeSlotSetting = m_slotSettings.Find((HomeCustomizeSlotSetting homeCustomizeSlotSetting2) => homeCustomizeSlotSetting2.PosType == _1);
+		HomeCustomizeSlotSetting homeCustomizeSlotSetting = m_slotSettings.Find((HomeCustomizeSlotSetting homeCustomizeSlotSetting2) => homeCustomizeSlotSetting2.PosType == p1);
 		if (homeCustomizeSlotSetting != null)
 		{
-			Vector3 vector = homeCustomizeSlotSetting.transform.position + new Vector3(2.1f, -1f, 0f);
-			SetCameraPosition(vector);
+			Vector3 p3 = homeCustomizeSlotSetting.transform.position + new Vector3(2.1f, -1f, 0f);
+			SetCameraPosition(p3);
 		}
 	}
 
-	public void SetCameraPosition(Vector3 _1, Action _1 = null, bool _1 = false)
+	public void SetCameraPosition(Vector3 p1, Action p2 = null, bool p3 = false)
 	{
 		if (mCameraCtrl != null)
 		{
-			mCameraCtrl.SetCameraPosition(new Vector3(_1.x, 0f, _1.z), 0f, _1, _1);
+			mCameraCtrl.SetCameraPosition(new Vector3(p1.x, 0f, p1.z), 0f, p3, p2);
 		}
 	}
 
@@ -136,24 +136,24 @@ public class HomeSceneController : UIControllerBase
 		return m_buildSettings;
 	}
 
-	public BuildingSlotSetting GetSlotSettingByType(HomeBuildingType _1)
+	public BuildingSlotSetting GetSlotSettingByType(HomeBuildingType p1)
 	{
-		return m_buildSettings.Find((BuildingSlotSetting buildingSlotSetting) => buildingSlotSetting.BuildType == _1);
+		return m_buildSettings.Find((BuildingSlotSetting buildingSlotSetting) => buildingSlotSetting.BuildType == p1);
 	}
 
-	public bool SetCameraToBuilding(HomeBuildingType _1, Action _1 = null)
+	public bool SetCameraToBuilding(HomeBuildingType p1, Action p2 = null)
 	{
-		BuildingSlotSetting slotSettingByType = GetSlotSettingByType(_1);
+		BuildingSlotSetting slotSettingByType = GetSlotSettingByType(p1);
 		if (slotSettingByType == null || mCameraCtrl == null)
 		{
 			return false;
 		}
 		Vector3 position = slotSettingByType.gameObject.transform.position;
-		if (_1 == HomeBuildingType.HomeBuildingType_Travel)
+		if (p1 == HomeBuildingType.HomeBuildingType_Travel)
 		{
 			position += new Vector3(4f, 0f, 3f);
 		}
-		SetCameraPosition(position, _1);
+		SetCameraPosition(position, p2);
 		return true;
 	}
 
@@ -223,9 +223,9 @@ public class HomeSceneController : UIControllerBase
 		m_newCharacterManager.RemoveAll();
 	}
 
-	public void RemoveActor(HomeSceneCustsomizePosType _1)
+	public void RemoveActor(HomeSceneCustsomizePosType p1)
 	{
-		HomeSceneActorBase actorByPos = GetActorByPos(_1);
+		HomeSceneActorBase actorByPos = GetActorByPos(p1);
 		if (!(actorByPos == null))
 		{
 			if (actorByPos is HomeCharActor)
@@ -243,33 +243,33 @@ public class HomeSceneController : UIControllerBase
 				homeDecorateActor.Stop();
 				homeDecorateActor = null;
 			}
-			HomeCustomizeSlotSetting customizeSlotSettingByPos = GetCustomizeSlotSettingByPos(_1);
+			HomeCustomizeSlotSetting customizeSlotSettingByPos = GetCustomizeSlotSettingByPos(p1);
 			if (customizeSlotSettingByPos != null)
 			{
-				customizeSlotSettingByPos.SetEffectActive(_1: true);
+				customizeSlotSettingByPos.SetEffectActive(p1: true);
 			}
 		}
 	}
 
-	public void SetSettingsEffectVisible(bool _1)
+	public void SetSettingsEffectVisible(bool p1)
 	{
 		foreach (HomeCustomizeSlotSetting slotSetting in m_slotSettings)
 		{
-			slotSetting.SetEffectActive(_1);
+			slotSetting.SetEffectActive(p1);
 		}
 	}
 
-	public void ShowSettingEffectVisibleByType(HomeSceneCustsomizeObjectType _1)
+	public void ShowSettingEffectVisibleByType(HomeSceneCustsomizeObjectType p1)
 	{
 		foreach (HomeCustomizeSlotSetting slotSetting in m_slotSettings)
 		{
-			if (slotSetting.ObjectType == _1)
+			if (slotSetting.ObjectType == p1)
 			{
-				slotSetting.SetEffectActive(_1: true);
+				slotSetting.SetEffectActive(p1: true);
 			}
 			else
 			{
-				slotSetting.SetEffectActive(_1: false);
+				slotSetting.SetEffectActive(p1: false);
 			}
 		}
 	}
@@ -283,50 +283,50 @@ public class HomeSceneController : UIControllerBase
 		}
 	}
 
-	public void AddActor(HomeSceneCustsomizePosType _1)
+	public void AddActor(HomeSceneCustsomizePosType p1)
 	{
-		HomeCustomizeSlotSetting customizeSlotSettingByPos = GetCustomizeSlotSettingByPos(_1);
+		HomeCustomizeSlotSetting customizeSlotSettingByPos = GetCustomizeSlotSettingByPos(p1);
 		AddActor(customizeSlotSettingByPos);
 	}
 
-	protected void AddActor(HomeCustomizeSlotSetting _1)
+	protected void AddActor(HomeCustomizeSlotSetting p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("In AddActor, setting is null !!!");
 			return;
 		}
-		HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo = GameStaticVar.gamePlayer._0024Cbe(_1.PosType);
+		HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo = GameStaticVar.gamePlayer._0024Ece(p1.PosType);
 		if (homeSceneCustsomizeObjectInfo == null)
 		{
 			return;
 		}
-		if (_1.ObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Character)
+		if (p1.ObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Character)
 		{
-			HomeCharActor homeCharActor = HomeCharActor.Create((int)homeSceneCustsomizeObjectInfo.CustomizeObjectId, _1);
+			HomeCharActor homeCharActor = HomeCharActor.Create((int)homeSceneCustsomizeObjectInfo.CustomizeObjectId, p1);
 			if (homeCharActor != null)
 			{
 				m_newCharacterManager.AddActor((int)homeSceneCustsomizeObjectInfo.CustomizeObjectId, homeCharActor.gameObject);
 				m_sceneActor.Add(homeCharActor);
 			}
 		}
-		else if (_1.ObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Animal || _1.ObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Fish || _1.ObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Decorate)
+		else if (p1.ObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Animal || p1.ObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Fish || p1.ObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Decorate)
 		{
-			BagItem bagItem = GameStaticVar.gamePlayer._0024JhD<BagItem>(homeSceneCustsomizeObjectInfo.CustomizeObjectId);
+			BagItem bagItem = GameStaticVar.gamePlayer._0024LiD<BagItem>(homeSceneCustsomizeObjectInfo.CustomizeObjectId);
 			if (bagItem != null)
 			{
-				HomeDecorateActor homeDecorateActor = HomeDecorateActor.Create(bagItem, _1);
+				HomeDecorateActor homeDecorateActor = HomeDecorateActor.Create(bagItem, p1);
 				if (homeDecorateActor != null)
 				{
 					m_decorateActors.Add(homeDecorateActor);
 				}
 			}
 		}
-		else if (_1.ObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_ShowerCharacter)
+		else if (p1.ObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_ShowerCharacter)
 		{
 			int num = (int)homeSceneCustsomizeObjectInfo.CustomizeObjectId;
 			int ownerCharId = ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(num).OwnCharShowInfo.OwnerCharId;
-			HomeCharActor homeCharActor2 = HomeCharActor.Create(ownerCharId, _1, num);
+			HomeCharActor homeCharActor2 = HomeCharActor.Create(ownerCharId, p1, num);
 			if (homeCharActor2 != null)
 			{
 				m_newCharacterManager.AddActor(ownerCharId, homeCharActor2.gameObject);
@@ -346,23 +346,23 @@ public class HomeSceneController : UIControllerBase
 		}
 	}
 
-	public HomeCustomizeSlotSetting GetCustomizeSlotSettingByPos(HomeSceneCustsomizePosType _1)
+	public HomeCustomizeSlotSetting GetCustomizeSlotSettingByPos(HomeSceneCustsomizePosType p1)
 	{
-		return m_slotSettings.Find((HomeCustomizeSlotSetting homeCustomizeSlotSetting) => homeCustomizeSlotSetting.PosType == _1);
+		return m_slotSettings.Find((HomeCustomizeSlotSetting homeCustomizeSlotSetting) => homeCustomizeSlotSetting.PosType == p1);
 	}
 
-	public HomeSceneActorBase GetActorByPos(HomeSceneCustsomizePosType _1)
+	public HomeSceneActorBase GetActorByPos(HomeSceneCustsomizePosType p1)
 	{
 		foreach (HomeCharActor item in m_sceneActor)
 		{
-			if (item.HomeCustomizeSlotSetting.PosType == _1)
+			if (item.HomeCustomizeSlotSetting.PosType == p1)
 			{
 				return item;
 			}
 		}
 		foreach (HomeDecorateActor decorateActor in m_decorateActors)
 		{
-			if (decorateActor.HomeCustomizeSlotSetting.PosType == _1)
+			if (decorateActor.HomeCustomizeSlotSetting.PosType == p1)
 			{
 				return decorateActor;
 			}
@@ -370,57 +370,57 @@ public class HomeSceneController : UIControllerBase
 		return null;
 	}
 
-	private Vector3 ScreenPosition2ViewPort(Vector2 _1)
+	private Vector3 ScreenPosition2ViewPort(Vector2 p1)
 	{
-		Vector3 position = new Vector3(_1.x, _1.y, 0f);
+		Vector3 position = new Vector3(p1.x, p1.y, 0f);
 		return CampCamera.ScreenToViewportPoint(position);
 	}
 
-	public void OnHomeCustomizeSlotSetting(HomeCustomizeSlotSetting _1)
+	public void OnHomeCustomizeSlotSetting(HomeCustomizeSlotSetting p1)
 	{
-		HomeSceneActorBase actorByPos = GetActorByPos(_1.PosType);
+		HomeSceneActorBase actorByPos = GetActorByPos(p1.PosType);
 		if (actorByPos != null)
 		{
 			actorByPos.PointClick();
 		}
 	}
 
-	public bool GetPositionByScreenPosition(Vector2 _1, out Vector3 _1)
+	public bool GetPositionByScreenPosition(Vector2 p1, out Vector3 p2)
 	{
-		Vector3 position = ScreenPosition2ViewPort(_1);
+		Vector3 position = ScreenPosition2ViewPort(p1);
 		position.z = CampCamera.nearClipPlane;
 		Vector3 normalized = (CampCamera.ViewportToWorldPoint(position) - CampCamera.transform.position).normalized;
 		Ray ray = new Ray(CampCamera.transform.position, normalized);
-		_1 = Vector3.zero;
+		p2 = Vector3.zero;
 		int num = LayerMask.NameToLayer("HomeActor");
 		int num2 = LayerMask.NameToLayer("Character");
 		if (Physics.Raycast(ray, out var hitInfo, 1000f, (1 << num) | (1 << num2)))
 		{
-			_1 = ((hitInfo.transform.gameObject.layer == num2) ? hitInfo.transform.parent.position : hitInfo.point);
+			p2 = ((hitInfo.transform.gameObject.layer == num2) ? hitInfo.transform.parent.position : hitInfo.point);
 			return true;
 		}
-		_1 = Vector3.zero * 10000f;
+		p2 = Vector3.zero * 10000f;
 		return false;
 	}
 
-	public bool CheckIsFormationGrid(Vector3 _1, out HomeCustomizeSlotSetting _1)
+	public bool CheckIsFormationGrid(Vector3 p1, out HomeCustomizeSlotSetting p2)
 	{
-		_1 = null;
+		p2 = null;
 		foreach (HomeCustomizeSlotSetting slotSetting in m_slotSettings)
 		{
-			if (IsPosInSetting(_1, slotSetting))
+			if (IsPosInSetting(p1, slotSetting))
 			{
-				_1 = slotSetting;
+				p2 = slotSetting;
 				return true;
 			}
 		}
 		return false;
 	}
 
-	private bool IsPosInSetting(Vector3 _1, HomeCustomizeSlotSetting _1)
+	private bool IsPosInSetting(Vector3 p1, HomeCustomizeSlotSetting p2)
 	{
-		Vector3 position = _1.gameObject.transform.position;
-		if (_1.x > position.x - 0.8f && _1.x < position.x + 0.8f && _1.z > position.z - 0.8f && _1.z < position.z + 0.8f)
+		Vector3 position = p2.gameObject.transform.position;
+		if (p1.x > position.x - 0.8f && p1.x < position.x + 0.8f && p1.z > position.z - 0.8f && p1.z < position.z + 0.8f)
 		{
 			return true;
 		}

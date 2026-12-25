@@ -101,7 +101,7 @@ public sealed class ConfigDataHomeBuildingInfo : IMessage<ConfigDataHomeBuilding
 		}
 	}
 
-	public string BuildingDesc => ConfigDataUtils._0024MGb(BuildingDescStrKey);
+	public string BuildingDesc => ConfigDataUtils._0024Shb(BuildingDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string BuildingNameStrKey
@@ -116,7 +116,7 @@ public sealed class ConfigDataHomeBuildingInfo : IMessage<ConfigDataHomeBuilding
 		}
 	}
 
-	public string BuildingName => ConfigDataUtils._0024MGb(BuildingNameStrKey);
+	public string BuildingName => ConfigDataUtils._0024Shb(BuildingNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string FunctionNameStrKey
@@ -131,11 +131,11 @@ public sealed class ConfigDataHomeBuildingInfo : IMessage<ConfigDataHomeBuilding
 		}
 	}
 
-	public string FunctionName => ConfigDataUtils._0024MGb(FunctionNameStrKey);
+	public string FunctionName => ConfigDataUtils._0024Shb(FunctionNameStrKey);
 
-	public ConfigDataHomeBuildingLevelInfo GetLevelConfInfo(int _1)
+	public ConfigDataHomeBuildingLevelInfo GetLevelConfInfo(int p1)
 	{
-		return BuildingLevelInfos.Find((ConfigDataHomeBuildingLevelInfo configDataHomeBuildingLevelInfo) => configDataHomeBuildingLevelInfo.Level == _1);
+		return BuildingLevelInfos.Find((ConfigDataHomeBuildingLevelInfo configDataHomeBuildingLevelInfo) => configDataHomeBuildingLevelInfo.Level == p1);
 	}
 
 	[DebuggerNonUserCode]
@@ -144,16 +144,16 @@ public sealed class ConfigDataHomeBuildingInfo : IMessage<ConfigDataHomeBuilding
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeBuildingInfo(ConfigDataHomeBuildingInfo _1)
+	public ConfigDataHomeBuildingInfo(ConfigDataHomeBuildingInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BuildingType_ = _1.BuildingType_;
-		InitLevel_ = _1.InitLevel_;
-		BuildingDescStrKey_ = _1.BuildingDescStrKey_;
-		BuildingNameStrKey_ = _1.BuildingNameStrKey_;
-		FunctionNameStrKey_ = _1.FunctionNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BuildingType_ = p1.BuildingType_;
+		InitLevel_ = p1.InitLevel_;
+		BuildingDescStrKey_ = p1.BuildingDescStrKey_;
+		BuildingNameStrKey_ = p1.BuildingNameStrKey_;
+		FunctionNameStrKey_ = p1.FunctionNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -163,47 +163,47 @@ public sealed class ConfigDataHomeBuildingInfo : IMessage<ConfigDataHomeBuilding
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeBuildingInfo);
+		return Equals(p1 as ConfigDataHomeBuildingInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeBuildingInfo _1)
+	public bool Equals(ConfigDataHomeBuildingInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BuildingType != _1.BuildingType)
+		if (BuildingType != p1.BuildingType)
 		{
 			return false;
 		}
-		if (InitLevel != _1.InitLevel)
+		if (InitLevel != p1.InitLevel)
 		{
 			return false;
 		}
-		if (BuildingDescStrKey != _1.BuildingDescStrKey)
+		if (BuildingDescStrKey != p1.BuildingDescStrKey)
 		{
 			return false;
 		}
-		if (BuildingNameStrKey != _1.BuildingNameStrKey)
+		if (BuildingNameStrKey != p1.BuildingNameStrKey)
 		{
 			return false;
 		}
-		if (FunctionNameStrKey != _1.FunctionNameStrKey)
+		if (FunctionNameStrKey != p1.FunctionNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -248,41 +248,41 @@ public sealed class ConfigDataHomeBuildingInfo : IMessage<ConfigDataHomeBuilding
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BuildingType != HomeBuildingType.HomeBuildingType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)BuildingType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)BuildingType);
 		}
 		if (InitLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(InitLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(InitLevel);
 		}
 		if (BuildingDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(BuildingDescStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(BuildingDescStrKey);
 		}
 		if (BuildingNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(BuildingNameStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(BuildingNameStrKey);
 		}
 		if (FunctionNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(FunctionNameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(FunctionNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -322,66 +322,66 @@ public sealed class ConfigDataHomeBuildingInfo : IMessage<ConfigDataHomeBuilding
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeBuildingInfo _1)
+	public void MergeFrom(ConfigDataHomeBuildingInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BuildingType != HomeBuildingType.HomeBuildingType_None)
+			if (p1.BuildingType != HomeBuildingType.HomeBuildingType_None)
 			{
-				BuildingType = _1.BuildingType;
+				BuildingType = p1.BuildingType;
 			}
-			if (_1.InitLevel != 0)
+			if (p1.InitLevel != 0)
 			{
-				InitLevel = _1.InitLevel;
+				InitLevel = p1.InitLevel;
 			}
-			if (_1.BuildingDescStrKey.Length != 0)
+			if (p1.BuildingDescStrKey.Length != 0)
 			{
-				BuildingDescStrKey = _1.BuildingDescStrKey;
+				BuildingDescStrKey = p1.BuildingDescStrKey;
 			}
-			if (_1.BuildingNameStrKey.Length != 0)
+			if (p1.BuildingNameStrKey.Length != 0)
 			{
-				BuildingNameStrKey = _1.BuildingNameStrKey;
+				BuildingNameStrKey = p1.BuildingNameStrKey;
 			}
-			if (_1.FunctionNameStrKey.Length != 0)
+			if (p1.FunctionNameStrKey.Length != 0)
 			{
-				FunctionNameStrKey = _1.FunctionNameStrKey;
+				FunctionNameStrKey = p1.FunctionNameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BuildingType_ = (HomeBuildingType)_1.ReadEnum();
+				BuildingType_ = (HomeBuildingType)p1.ReadEnum();
 				break;
 			case 32u:
-				InitLevel = _1.ReadInt32();
+				InitLevel = p1.ReadInt32();
 				break;
 			case 42u:
-				BuildingDescStrKey = string.Intern(_1.ReadString());
+				BuildingDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				BuildingNameStrKey = string.Intern(_1.ReadString());
+				BuildingNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				FunctionNameStrKey = string.Intern(_1.ReadString());
+				FunctionNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

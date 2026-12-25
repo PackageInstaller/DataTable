@@ -5,15 +5,15 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGiftStoreDataContainerBase
 {
-	IEnumerable<GiftStoreItem> _0024mZe();
+	IEnumerable<GiftStoreItem> _0024bbE();
 
-	void _0024MZe(GiftStoreItem _1);
+	void _0024BbE(GiftStoreItem p1);
 
-	GiftStoreItem _0024nZe(int _1);
+	GiftStoreItem _0024cbE(int p1);
 
-	void _0024NZe(int _1, DateTime _1);
+	void _0024CbE(int p1, DateTime p2);
 
-	void _0024oZe(IEnumerable<int> _1);
+	void _0024dbE(IEnumerable<int> p1);
 
-	void _0024OZe(GiftStoreItem _1);
+	void _0024DbE(GiftStoreItem p1);
 }

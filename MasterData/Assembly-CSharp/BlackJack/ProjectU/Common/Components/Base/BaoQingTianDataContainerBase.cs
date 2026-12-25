@@ -6,27 +6,27 @@ public class BaoQingTianDataContainerBase : IBaoQingTianDataContainerBase
 {
 	protected BaoQingTianDataSectionBase m_dsBase;
 
-	public void _0024Zsc(BaoQingTianDataSectionBase _1)
+	public void _0024Ttc(BaoQingTianDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public int _0024fTe()
+	public int _0024uUe()
 	{
 		return m_dsBase.ActivityId;
 	}
 
-	public void _0024FTe(int _1)
+	public void _0024UUe(int p1)
 	{
-		m_dsBase.ActivityId = _1;
-		m_dsBase._0024uGd();
+		m_dsBase.ActivityId = p1;
+		m_dsBase._0024wHd();
 	}
 
-	public BaoQingTianCaseInfo _0024gTe(int _1)
+	public BaoQingTianCaseInfo _0024vUe(int p1)
 	{
 		foreach (BaoQingTianCaseInfo caseInfo in m_dsBase.CaseInfos)
 		{
-			if (caseInfo.Id == _1)
+			if (caseInfo.Id == p1)
 			{
 				return caseInfo;
 			}
@@ -34,115 +34,115 @@ public class BaoQingTianDataContainerBase : IBaoQingTianDataContainerBase
 		return null;
 	}
 
-	public List<BaoQingTianCaseInfo> _0024GTe()
+	public List<BaoQingTianCaseInfo> _0024VUe()
 	{
 		return m_dsBase.CaseInfos;
 	}
 
-	public void _0024hTe(BaoQingTianCaseInfo _1)
+	public void _0024wUe(BaoQingTianCaseInfo p1)
 	{
-		if (_1 != null && _0024gTe(_1.Id) == null)
+		if (p1 != null && _0024vUe(p1.Id) == null)
 		{
-			m_dsBase.CaseInfos.Add(_1);
-			m_dsBase._0024uGd();
+			m_dsBase.CaseInfos.Add(p1);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024HTe(int _1)
+	public void _0024WUe(int p1)
 	{
 		for (int i = 0; i < m_dsBase.CaseInfos.Count; i++)
 		{
-			if (m_dsBase.CaseInfos.get_Item(i).Id == _1)
+			if (m_dsBase.CaseInfos.get_Item(i).Id == p1)
 			{
 				m_dsBase.CaseInfos.RemoveAt(i);
-				m_dsBase._0024uGd();
+				m_dsBase._0024wHd();
 				break;
 			}
 		}
 	}
 
-	public void _0024iTe(int _1, int _1)
+	public void _0024xUe(int p1, int p2)
 	{
-		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024gTe(_1);
-		if (baoQingTianCaseInfo != null && !baoQingTianCaseInfo.CaseDescriptIds.Contains(_1))
+		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024vUe(p1);
+		if (baoQingTianCaseInfo != null && !baoQingTianCaseInfo.CaseDescriptIds.Contains(p2))
 		{
-			baoQingTianCaseInfo.CaseDescriptIds.Add(_1);
-			m_dsBase._0024uGd();
+			baoQingTianCaseInfo.CaseDescriptIds.Add(p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024ITe(int _1, int _1)
+	public void _0024XUe(int p1, int p2)
 	{
-		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024gTe(_1);
-		if (baoQingTianCaseInfo != null && !baoQingTianCaseInfo.NoteIds.Contains(_1))
+		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024vUe(p1);
+		if (baoQingTianCaseInfo != null && !baoQingTianCaseInfo.NoteIds.Contains(p2))
 		{
-			baoQingTianCaseInfo.NoteIds.Add(_1);
-			m_dsBase._0024uGd();
+			baoQingTianCaseInfo.NoteIds.Add(p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024jTe(int _1, BaoQingTianQuestionInfo _1)
+	public void _0024yUe(int p1, BaoQingTianQuestionInfo p2)
 	{
-		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024gTe(_1);
-		if (baoQingTianCaseInfo != null && _0024JTe(_1, _1.Id) == null)
+		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024vUe(p1);
+		if (baoQingTianCaseInfo != null && _0024YUe(p1, p2.Id) == null)
 		{
-			baoQingTianCaseInfo.QuestionInfos.Add(_1);
-			m_dsBase._0024uGd();
+			baoQingTianCaseInfo.QuestionInfos.Add(p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public BaoQingTianQuestionInfo _0024JTe(int _1, int _1)
+	public BaoQingTianQuestionInfo _0024YUe(int p1, int p2)
 	{
-		return _0024gTe(_1)?._0024WDb(_1);
+		return _0024vUe(p1)?._0024cEb(p2);
 	}
 
-	public void _0024kTe(int _1, int _1, bool _1)
+	public void _0024zUe(int p1, int p2, bool p3)
 	{
-		BaoQingTianQuestionInfo baoQingTianQuestionInfo = _0024JTe(_1, _1);
+		BaoQingTianQuestionInfo baoQingTianQuestionInfo = _0024YUe(p1, p2);
 		if (baoQingTianQuestionInfo != null)
 		{
-			baoQingTianQuestionInfo.IsCompleted = _1;
-			m_dsBase._0024uGd();
+			baoQingTianQuestionInfo.IsCompleted = p3;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024KTe(int _1, int _1)
+	public void _0024ZUe(int p1, int p2)
 	{
-		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024gTe(_1);
-		if (baoQingTianCaseInfo != null && !baoQingTianCaseInfo.QuestionClueIds.Contains(_1))
+		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024vUe(p1);
+		if (baoQingTianCaseInfo != null && !baoQingTianCaseInfo.QuestionClueIds.Contains(p2))
 		{
-			baoQingTianCaseInfo.QuestionClueIds.Add(_1);
-			m_dsBase._0024uGd();
+			baoQingTianCaseInfo.QuestionClueIds.Add(p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024lTe(int _1, bool _1)
+	public void _0024ave(int p1, bool p2)
 	{
-		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024gTe(_1);
+		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024vUe(p1);
 		if (baoQingTianCaseInfo != null)
 		{
-			baoQingTianCaseInfo.IsCompletedCourtBattle = _1;
-			m_dsBase._0024uGd();
+			baoQingTianCaseInfo.IsCompletedCourtBattle = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024LTe(int _1)
+	public void _0024Ave(int p1)
 	{
-		if (!m_dsBase.BookDialogueIds.Contains(_1))
+		if (!m_dsBase.BookDialogueIds.Contains(p1))
 		{
-			m_dsBase.BookDialogueIds.Add(_1);
-			m_dsBase._0024uGd();
+			m_dsBase.BookDialogueIds.Add(p1);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public List<int> _0024mTe()
+	public List<int> _0024bve()
 	{
 		return m_dsBase.BookDialogueIds;
 	}
 
-	public void _0024MTe()
+	public void _0024Bve()
 	{
 		m_dsBase.ClearInitedData();
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 }

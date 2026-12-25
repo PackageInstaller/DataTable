@@ -7,15 +7,15 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandBanPick : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024NGA;
+	private int _0024FhA;
 
 	public List<int> TargetCharIds = new List<int>();
 
 	[CompilerGenerated]
-	private uint _0024oGA;
+	private uint _0024ghA;
 
 	[CompilerGenerated]
-	private long _0024OGA;
+	private long _0024GhA;
 
 	public List<CharInstanceInfo> PickedCharInfos = new List<CharInstanceInfo>();
 
@@ -24,12 +24,12 @@ public class RawBattleCommandBanPick : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024NGA;
+			return _0024FhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NGA = value;
+			_0024FhA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class RawBattleCommandBanPick : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024oGA;
+			return _0024ghA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024oGA = value;
+			_0024ghA = value;
 		}
 	}
 
@@ -52,31 +52,31 @@ public class RawBattleCommandBanPick : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024OGA;
+			return _0024GhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OGA = value;
+			_0024GhA = value;
 		}
 	}
 
-	public RawBattleCommandBanPick(ControllerId _1, int _1, List<int> _1, uint _1)
-		: base(_1, BattleCommandType.BanPick)
+	public RawBattleCommandBanPick(ControllerId p1, int p2, List<int> p3, uint p4)
+		: base(p1, BattleCommandType.BanPick)
 	{
-		BanPickType = _1;
-		TargetCharIds.AddRange(_1);
-		UsedPublicBanPickTimeOut = _1;
+		BanPickType = p2;
+		TargetCharIds.AddRange(p3);
+		UsedPublicBanPickTimeOut = p4;
 	}
 
 	public override string ToString()
 	{
-		string text = $"CommandType:{_0024pHd()}, ControllerId:{_0024OHd()}, BanPickType:{BanPickType}, TargetCharIds:";
-		return CommonReportLog.CollectionReportLog(TargetCharIds, text, ",");
+		string p = $"CommandType:{_0024rId()}, ControllerId:{_0024QId()}, BanPickType:{BanPickType}, TargetCharIds:";
+		return CommonReportLog.CollectionReportLog(TargetCharIds, p, ",");
 	}
 
-	public void _0024dIb(uint _1)
+	public void _0024jjb(uint p1)
 	{
-		UsedPublicBanPickTimeOut = _1;
+		UsedPublicBanPickTimeOut = p1;
 	}
 }

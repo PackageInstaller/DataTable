@@ -44,11 +44,11 @@ public sealed class TearlessGateHandbookSeriesRewardReceiveReq : IMessage<Tearle
 	}
 
 	[DebuggerNonUserCode]
-	public TearlessGateHandbookSeriesRewardReceiveReq(TearlessGateHandbookSeriesRewardReceiveReq _1)
+	public TearlessGateHandbookSeriesRewardReceiveReq(TearlessGateHandbookSeriesRewardReceiveReq p1)
 		: this()
 	{
-		SeriesId_ = _1.SeriesId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SeriesId_ = p1.SeriesId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class TearlessGateHandbookSeriesRewardReceiveReq : IMessage<Tearle
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TearlessGateHandbookSeriesRewardReceiveReq);
+		return Equals(p1 as TearlessGateHandbookSeriesRewardReceiveReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TearlessGateHandbookSeriesRewardReceiveReq _1)
+	public bool Equals(TearlessGateHandbookSeriesRewardReceiveReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SeriesId != _1.SeriesId)
+		if (SeriesId != p1.SeriesId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class TearlessGateHandbookSeriesRewardReceiveReq : IMessage<Tearle
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SeriesId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SeriesId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SeriesId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class TearlessGateHandbookSeriesRewardReceiveReq : IMessage<Tearle
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TearlessGateHandbookSeriesRewardReceiveReq _1)
+	public void MergeFrom(TearlessGateHandbookSeriesRewardReceiveReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SeriesId != 0)
+			if (p1.SeriesId != 0)
 			{
-				SeriesId = _1.SeriesId;
+				SeriesId = p1.SeriesId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				SeriesId = _1.ReadInt32();
+				SeriesId = p1.ReadInt32();
 			}
 		}
 	}

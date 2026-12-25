@@ -32,12 +32,12 @@ public class JiuRuProAffixChooseItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1, int _1, bool _1, bool _1)
+	public void UpdateItem(int p1, int p2, bool p3, bool p4)
 	{
-		m_affixId = _1;
-		m_index = _1;
-		m_selectStateCtrl.SetToUIStateExtra(_1 ? "Select" : "Normal");
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Active" : "Normal");
+		m_affixId = p1;
+		m_index = p2;
+		m_selectStateCtrl.SetToUIStateExtra(p3 ? "Select" : "Normal");
+		m_stateCtrl.SetToUIStateExtra(p4 ? "Active" : "Normal");
 		ConfigDataJiuRuProAffixInfo configDataJiuRuProAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuRuProAffixInfo(m_affixId);
 		if (configDataJiuRuProAffixInfo != null)
 		{

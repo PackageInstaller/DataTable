@@ -7,10 +7,10 @@ public class SetSceneBloodStateProcessClip : ProcessClip
 {
 	public bool state;
 
-	public static SetSceneBloodStateProcessClip Create(bool _1)
+	public static SetSceneBloodStateProcessClip Create(bool p1)
 	{
 		SetSceneBloodStateProcessClip setSceneBloodStateProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<SetSceneBloodStateProcessClip>();
-		setSceneBloodStateProcessClip.state = _1;
+		setSceneBloodStateProcessClip.state = p1;
 		return setSceneBloodStateProcessClip;
 	}
 

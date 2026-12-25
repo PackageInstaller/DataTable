@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FengShenEventDialogueUITask(string _1) : UITask(typeof(FengShenEventDialogueUITask).Name)
+public class FengShenEventDialogueUITask(string p1) : UITask(typeof(FengShenEventDialogueUITask).Name)
 {
 	private FengShenEventDialogueUIController m_mainController;
 
@@ -105,52 +105,52 @@ public class FengShenEventDialogueUITask(string _1) : UITask(typeof(FengShenEven
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FengShenEventDialogueUITask StartUITask(int _1, int _1, Action<int, int, bool> _1 = null, bool _1 = false, List<int> _1 = null)
+	public static FengShenEventDialogueUITask StartUITask(int p1, int p2, Action<int, int, bool> p3 = null, bool p4 = false, List<int> p5 = null)
 	{
-		ConfigDataFengShenMapEventInfo configDataFengShenMapEventInfo = ConfigDataLoader.Instance.GetConfigDataFengShenMapEventInfo(_1);
+		ConfigDataFengShenMapEventInfo configDataFengShenMapEventInfo = ConfigDataLoader.Instance.GetConfigDataFengShenMapEventInfo(p1);
 		if (configDataFengShenMapEventInfo == null || configDataFengShenMapEventInfo.DialogId == 0)
 		{
-			Debug.LogErrorFormat("FengShenEventDialogueUITask.StartUITask eventInfo == null || eventInfo.DialogId == 0  eventId:{0}", _1);
+			Debug.LogErrorFormat("FengShenEventDialogueUITask.StartUITask eventInfo == null || eventInfo.DialogId == 0  eventId:{0}", p1);
 			return null;
 		}
-		return StartInternal(_1, _1, DialogCallType.Normal, _1, _1: false, _1, _1);
+		return StartInternal(p1, p2, DialogCallType.Normal, p3, p5: false, p4, p5);
 	}
 
-	private static FengShenEventDialogueUITask StartInternal(int _1, int _1, DialogCallType _1, Action<int, int, bool> _1, bool _1, bool _1, List<int> _1)
+	private static FengShenEventDialogueUITask StartInternal(int p1, int p2, DialogCallType p3, Action<int, int, bool> p4, bool p5, bool p6, List<int> p7)
 	{
-		ConfigDataFengShenMapEventInfo configDataFengShenMapEventInfo = ConfigDataLoader.Instance.GetConfigDataFengShenMapEventInfo(_1);
-		Debug.Log($"[Dialog] Start dialog id: {configDataFengShenMapEventInfo.DialogId}. fireEndEventOnPanelPreClose: {_1}");
+		ConfigDataFengShenMapEventInfo configDataFengShenMapEventInfo = ConfigDataLoader.Instance.GetConfigDataFengShenMapEventInfo(p1);
+		Debug.Log($"[Dialog] Start dialog id: {configDataFengShenMapEventInfo.DialogId}. fireEndEventOnPanelPreClose: {p6}");
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(FengShenEventDialogueUITask).Name);
 		uIIntentCustom.SetParam(m_dialogIdString, configDataFengShenMapEventInfo.DialogId);
-		uIIntentCustom.SetParam(m_locationIdString, _1);
-		uIIntentCustom.SetParam(m_eventIdString, _1);
-		uIIntentCustom.SetParam(m_dialogCallTypeString, _1);
-		uIIntentCustom.SetParam(m_dialogOnEndCallBackString, _1);
-		uIIntentCustom.SetParam(m_dialogIsForChooseItemString, _1);
-		uIIntentCustom.SetParam(m_fireEndEventOnPanelPreCloseString, _1);
-		uIIntentCustom.SetParam(m_ignoreOptionIndexListString, _1);
+		uIIntentCustom.SetParam(m_locationIdString, p2);
+		uIIntentCustom.SetParam(m_eventIdString, p1);
+		uIIntentCustom.SetParam(m_dialogCallTypeString, p3);
+		uIIntentCustom.SetParam(m_dialogOnEndCallBackString, p4);
+		uIIntentCustom.SetParam(m_dialogIsForChooseItemString, p5);
+		uIIntentCustom.SetParam(m_fireEndEventOnPanelPreCloseString, p6);
+		uIIntentCustom.SetParam(m_ignoreOptionIndexListString, p7);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as FengShenEventDialogueUITask;
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.Dialog);
 		}
-		InitDataFromUIIntent(_1);
+		InitDataFromUIIntent(p1);
 		InitLayerStateOnLoadAllResCompleted();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.Dialog);
 		}
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -174,9 +174,9 @@ public class FengShenEventDialogueUITask(string _1) : UITask(typeof(FengShenEven
 		base.OnStop();
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			HandleEndCallBack();
 			m_eventId = uIIntentCustom.GetStructParam<int>(m_eventIdString);
@@ -205,10 +205,10 @@ public class FengShenEventDialogueUITask(string _1) : UITask(typeof(FengShenEven
 		DialogSkipBoxUITask.CloseDialogueSkipBox();
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -324,7 +324,7 @@ public class FengShenEventDialogueUITask(string _1) : UITask(typeof(FengShenEven
 
 	private void PlayShowPanelInfo()
 	{
-		PlayUIProcess(m_mainController.CreateShowUIProcess(), _1: true, delegate
+		PlayUIProcess(m_mainController.CreateShowUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 		{
 			PlayDialogueInfo();
 		});
@@ -334,18 +334,18 @@ public class FengShenEventDialogueUITask(string _1) : UITask(typeof(FengShenEven
 	{
 		if (!(m_mainController == null))
 		{
-			PlayUIProcess(m_mainController.CreateSpineUIProcess(), _1: false, PlayDialogueText);
+			PlayUIProcess(m_mainController.CreateSpineUIProcess(), p2: false, PlayDialogueText);
 		}
 	}
 
-	private void PlayDialogueText(UIProcess _1, bool _1)
+	private void PlayDialogueText(UIProcess p1, bool p2)
 	{
-		if (m_mainController == null || !_1 || m_mainController == null)
+		if (m_mainController == null || !p2 || m_mainController == null)
 		{
 			return;
 		}
 		int curDialogId = m_currentDialogueInfo.ID;
-		PlayUIProcess(m_mainController.CreateDialogBoxUIProcess(), _1: false, delegate
+		PlayUIProcess(m_mainController.CreateDialogBoxUIProcess(), p2: false, (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_mainController != null)
 			{
@@ -376,21 +376,21 @@ public class FengShenEventDialogueUITask(string _1) : UITask(typeof(FengShenEven
 		if (m_currentDialogueInfo != null && m_currentDialogueInfo.Background != 0)
 		{
 			AudioPlayUtility.ExitBackgroundDialogAndUnmuteEnvSound();
-			AudioPlayUtility.PlayBackGroundMusic("BGM_SkipStory", false, false);
+			AudioPlayUtility.PlayBackGroundMusic("BGM_SkipStory", p2: false, p3: false);
 		}
 	}
 
-	private void FireSDKEvent(bool _1, int _1)
+	private void FireSDKEvent(bool p1, int p2)
 	{
 		foreach (KeyValuePair<int, ConfigDataDialogMonitorInfo> item in ConfigDataLoader.Instance.GetAllConfigDataDialogMonitorInfo())
 		{
-			if (item.Value.IsComplete != _1)
+			if (item.Value.IsComplete != p1)
 			{
 				continue;
 			}
 			foreach (int dialogId in item.Value.DialogIdList)
 			{
-				if (dialogId == _1)
+				if (dialogId == p2)
 				{
 					Singleton<SDKProxy>.Instance.Event(item.Value.FireEventId);
 					return;
@@ -403,7 +403,7 @@ public class FengShenEventDialogueUITask(string _1) : UITask(typeof(FengShenEven
 	{
 		if (m_currentDialogueInfo.NextID == 0)
 		{
-			FireSDKEvent(_1: true, m_currentDialogueInfo.ID);
+			FireSDKEvent(p1: true, m_currentDialogueInfo.ID);
 			ProcessLastDialogue(m_currentDialogueInfo.NextStillDialog);
 		}
 		else
@@ -412,31 +412,31 @@ public class FengShenEventDialogueUITask(string _1) : UITask(typeof(FengShenEven
 		}
 	}
 
-	private void EventOnContinueDialogue(int _1)
+	private void EventOnContinueDialogue(int p1)
 	{
-		ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(_1);
+		ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(p1);
 		if (configDataDialogueInfo != null && configDataDialogueInfo.FrameType == FrameType.FrameType_FullScreenAside && m_currentDialogueInfo != null && m_currentDialogueInfo.FrameType == FrameType.FrameType_FullScreenAside)
 		{
-			OnContinuePlayDialogue(_1);
+			OnContinuePlayDialogue(p1);
 			return;
 		}
 		UIProcess dialogueTextFadeOutProcess = m_mainController.GetDialogueTextFadeOutProcess();
-		PlayUIProcess(dialogueTextFadeOutProcess, _1: true, delegate
+		PlayUIProcess(dialogueTextFadeOutProcess, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
-			OnContinuePlayDialogue(_1);
+			OnContinuePlayDialogue(p1);
 		});
 	}
 
-	private void OnContinuePlayDialogue(int _1)
+	private void OnContinuePlayDialogue(int p1)
 	{
 		m_currPipeLineCtx.AddUpdateMask(0);
-		m_dialogInfoId = _1;
+		m_dialogInfoId = p1;
 		StartUpdatePipeLine();
 	}
 
 	private void EventOnSkipDialogue()
 	{
-		FireSDKEvent(_1: false, m_currentDialogueInfo.ID);
+		FireSDKEvent(p1: false, m_currentDialogueInfo.ID);
 		int nextChooseDialogueId = FengShenEventUtil.GetNextChooseDialogueId(m_currentDialogueInfo.ID);
 		if (nextChooseDialogueId != 0)
 		{
@@ -448,15 +448,15 @@ public class FengShenEventDialogueUITask(string _1) : UITask(typeof(FengShenEven
 		}
 	}
 
-	private void EventOnChooseDialogue(int _1, int _1)
+	private void EventOnChooseDialogue(int p1, int p2)
 	{
 		Action action = () =>
 		{
-			m_curOptionIndex = _1;
-			m_curOptionChooseId = _1;
+			m_curOptionIndex = p2;
+			m_curOptionChooseId = p1;
 			m_isCancel = false;
 			m_ignoreOptionIndexList = null;
-			ConfigDataDialogChooseItem configDataDialogChooseItem = ConfigDataLoader.Instance.GetConfigDataDialogChooseItem(_1);
+			ConfigDataDialogChooseItem configDataDialogChooseItem = ConfigDataLoader.Instance.GetConfigDataDialogChooseItem(p1);
 			if (configDataDialogChooseItem != null && configDataDialogChooseItem.IsFireDialog)
 			{
 				EventOnContinueDialogue(configDataDialogChooseItem.DialogId);
@@ -465,7 +465,7 @@ public class FengShenEventDialogueUITask(string _1) : UITask(typeof(FengShenEven
 			{
 				if (IsNeedShowChoiceFrame && Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.curBattle != null && !BattleLocalManager.Instance.IsReplaying)
 				{
-					Singleton<BattleManager>.Instance.curBattle._0024fXA(0, _1);
+					Singleton<BattleManager>.Instance.curBattle._0024zXA(0, p1);
 				}
 				EventOnContinueDialogue();
 				if (!BattleLocalManager.Instance.IsReplaying)
@@ -480,14 +480,14 @@ public class FengShenEventDialogueUITask(string _1) : UITask(typeof(FengShenEven
 		}
 		else
 		{
-			m_propCtrl.PlayPropChangeEffect(m_eventId, _1, action);
+			m_propCtrl.PlayPropChangeEffect(m_eventId, p2, action);
 		}
 	}
 
-	private void ProcessLastDialogue(bool _1)
+	private void ProcessLastDialogue(bool p1)
 	{
 		HandleMusicOnPreEnd();
-		if (_1)
+		if (p1)
 		{
 			HandleEndCallBack();
 		}
@@ -506,9 +506,9 @@ public class FengShenEventDialogueUITask(string _1) : UITask(typeof(FengShenEven
 	{
 		m_isOpening = false;
 		m_currentPlayDialogueId = m_currentDialogueInfo.ID;
-		PlayUIProcess(m_mainController.GetDialogueEndProcess(), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainController.GetDialogueEndProcess(), p2: true, (UIProcess p1, bool p2) =>
 		{
-			if (flag && m_currentDialogueInfo.ID == m_currentPlayDialogueId && !m_isOpening)
+			if (p2 && m_currentDialogueInfo.ID == m_currentPlayDialogueId && !m_isOpening)
 			{
 				m_isOpening = true;
 				Pause();
@@ -517,7 +517,7 @@ public class FengShenEventDialogueUITask(string _1) : UITask(typeof(FengShenEven
 		});
 	}
 
-	private void OnCancelDialogue(UIControllerBase _1)
+	private void OnCancelDialogue(UIControllerBase p1)
 	{
 		m_isCancel = true;
 		PlayUIProcessCloseDialog();

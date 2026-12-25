@@ -14,12 +14,12 @@ public class SouShenMapAreaPlaceDesc : MonoBehaviour
 		m_boxCollider = GetComponent<BoxCollider>();
 	}
 
-	public bool CheckHeroIsInBox(Vector3 _1)
+	public bool CheckHeroIsInBox(Vector3 p1)
 	{
 		if (m_boxCollider == null)
 		{
 			return false;
 		}
-		return m_boxCollider.bounds.Contains(_1);
+		return m_boxCollider.bounds.Contains(p1);
 	}
 }

@@ -10,8 +10,8 @@ public class ActionProcessCameraFade : ActionProcess
 
 	public float m_duration;
 
-	public ActionProcessCameraFade(int _1)
-		: base(_1)
+	public ActionProcessCameraFade(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_CameraFade;
 	}

@@ -56,10 +56,10 @@ public class ReplayReportUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ReplayReportUITask StartTask(UIIntent _1)
+	public static ReplayReportUITask StartTask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ReplayReportUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is ReplayReportUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(ReplayReportUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p2, p2: true) is ReplayReportUITask result))
 		{
 			Debug.LogError("start ReplayReportUITask error! ");
 			return null;
@@ -69,8 +69,8 @@ public class ReplayReportUITask : UITask
 
 	public static ReplayReportUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ReplayReportUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is ReplayReportUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(ReplayReportUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is ReplayReportUITask result))
 		{
 			Debug.LogError("start ReplayReportUITask error! ");
 			return null;
@@ -78,25 +78,25 @@ public class ReplayReportUITask : UITask
 		return result;
 	}
 
-	public ReplayReportUITask(string _1)
-		: base(_1)
+	public ReplayReportUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
 	}
 
@@ -134,8 +134,8 @@ public class ReplayReportUITask : UITask
 	protected override void InitLayerStateOnLoadAllResCompleted()
 	{
 		base.InitLayerStateOnLoadAllResCompleted();
-		int num = 99;
-		UIUtility.SetLayerProperty(MainLayer, num);
+		int p = 99;
+		UIUtility.SetLayerProperty(MainLayer, p);
 	}
 
 	private void RegisterListener()
@@ -176,7 +176,7 @@ public class ReplayReportUITask : UITask
 				Singleton<BattleManager>.Instance.PauseBattle();
 				Singleton<BattleManager>.Instance.IsPausedInReplayReport = true;
 				Singleton<BattleManager>.Instance.PauseProcess(ProcessHandlerState.EPauseId.Main);
-				Singleton<BattleWithdrawManager>.Instance.StartWithdraw(_1: true, BattleWithdrawManager.EWithdrawMode.StopSkipByIndex);
+				Singleton<BattleWithdrawManager>.Instance.StartWithdraw(p1: true, BattleWithdrawManager.EWithdrawMode.StopSkipByIndex);
 				m_mainCtrl.SetState(ReplayReportUIController.EState.Pause);
 			}));
 		}
@@ -186,7 +186,7 @@ public class ReplayReportUITask : UITask
 	{
 		if (Singleton<BattleWithdrawManager>.HasInstance)
 		{
-			Singleton<BattleWithdrawManager>.Instance.PreStep(_1: true);
+			Singleton<BattleWithdrawManager>.Instance.PreStep(p1: true);
 		}
 	}
 
@@ -194,7 +194,7 @@ public class ReplayReportUITask : UITask
 	{
 		if (Singleton<BattleWithdrawManager>.HasInstance)
 		{
-			Singleton<BattleWithdrawManager>.Instance.PreTurn(_1: true);
+			Singleton<BattleWithdrawManager>.Instance.PreTurn(p1: true);
 		}
 	}
 
@@ -202,7 +202,7 @@ public class ReplayReportUITask : UITask
 	{
 		if (Singleton<BattleWithdrawManager>.HasInstance)
 		{
-			Singleton<BattleWithdrawManager>.Instance.NextStep(_1: true);
+			Singleton<BattleWithdrawManager>.Instance.NextStep(p1: true);
 		}
 	}
 
@@ -210,7 +210,7 @@ public class ReplayReportUITask : UITask
 	{
 		if (Singleton<BattleWithdrawManager>.HasInstance)
 		{
-			Singleton<BattleWithdrawManager>.Instance.NextTurn(_1: true);
+			Singleton<BattleWithdrawManager>.Instance.NextTurn(p1: true);
 		}
 	}
 

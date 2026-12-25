@@ -65,38 +65,38 @@ public class SoulFilterPlanManagerDataUIController : UIControllerBase
 		m_lockBtn.onClick.AddListener(LockBtnClick);
 	}
 
-	public void UpdateView(SoulFilterPlanUIData _1, Transform _1 = null, bool _1 = true)
+	public void UpdateView(SoulFilterPlanUIData p1, Transform p2 = null, bool p3 = true)
 	{
-		m_planData = _1;
-		if (null != _1)
+		m_planData = p1;
+		if (null != p2)
 		{
-			m_tonghunFilterRoot = _1;
+			m_tonghunFilterRoot = p2;
 		}
-		SetInteractable(_1);
-		m_filterCtrl.UpdateView(_1);
+		SetInteractable(p3);
+		m_filterCtrl.UpdateView(p1);
 		UpdateAutoMask();
 		UpdateTonghunIcons();
 	}
 
-	public void SetInteractable(bool _1)
+	public void SetInteractable(bool p1)
 	{
-		m_chooseBtn.SetActiveSafely(_1);
-		m_discardBtn.interactable = _1;
-		m_lockBtn.interactable = _1;
-		m_filterCtrl.SetInteractable(_1);
+		m_chooseBtn.SetActiveSafely(p1);
+		m_discardBtn.interactable = p1;
+		m_lockBtn.interactable = p1;
+		m_filterCtrl.SetInteractable(p1);
 	}
 
-	public void SetAutoMaskInteractable(bool _1)
+	public void SetAutoMaskInteractable(bool p1)
 	{
-		m_discardBtn.interactable = _1;
-		m_lockBtn.interactable = _1;
+		m_discardBtn.interactable = p1;
+		m_lockBtn.interactable = p1;
 	}
 
 	public void CloseTongHunCtrl()
 	{
 		if (null != m_tonghunCtrl && m_tonghunCtrl.mbShow)
 		{
-			m_tonghunCtrl.Close(_1: true);
+			m_tonghunCtrl.Close(p1: true);
 		}
 	}
 
@@ -131,7 +131,7 @@ public class SoulFilterPlanManagerDataUIController : UIControllerBase
 		{
 			return false;
 		}
-		IEnumerable<SoulItemInfo> enumerable = projectUPlayerContext.GamePlayer._0024Rtd<SoulItemInfo>(ItemType.ItemType_Soul);
+		IEnumerable<SoulItemInfo> enumerable = projectUPlayerContext.GamePlayer._0024Tud<SoulItemInfo>(ItemType.ItemType_Soul);
 		m_nofilterbagItems.Clear();
 		foreach (SoulItemInfo item in enumerable)
 		{
@@ -143,7 +143,7 @@ public class SoulFilterPlanManagerDataUIController : UIControllerBase
 		return true;
 	}
 
-	private void OnTongHunClose(bool _1)
+	private void OnTongHunClose(bool p1)
 	{
 		if (m_planData != null)
 		{
@@ -152,11 +152,11 @@ public class SoulFilterPlanManagerDataUIController : UIControllerBase
 		UpdateTonghunIcons();
 	}
 
-	private void OnFilterItemWatch(ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
+	private void OnFilterItemWatch(ConfigDataSoulSuitInfo p1, List<SoulItemInfo> p2)
 	{
 		if (EventOnWatchSoulGetApproach != null)
 		{
-			EventOnWatchSoulGetApproach(_1, _1);
+			EventOnWatchSoulGetApproach(p1, p2);
 		}
 	}
 
@@ -168,10 +168,10 @@ public class SoulFilterPlanManagerDataUIController : UIControllerBase
 		for (int i = 0; i < num; i++)
 		{
 			CommonItemIconUIController commonItemIconUIController = m_tonghunIconPool.Allocate(out var _);
-			int num2 = m_planData.SoulTypeIds.get_Item(i);
-			commonItemIconUIController.SetItemInfo(ItemType.ItemType_Soul, 0, "", _1: false);
-			commonItemIconUIController.SetSoulLevelGroup(_1: false);
-			ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(num2);
+			int p2 = m_planData.SoulTypeIds.get_Item(i);
+			commonItemIconUIController.SetItemInfo(ItemType.ItemType_Soul, 0, "", p4: false);
+			commonItemIconUIController.SetSoulLevelGroup(p1: false);
+			ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(p2);
 			commonItemIconUIController.m_iconSoulImage.sprite = ((configDataSoulSuitInfo != null) ? AssetUtility.GetSprite(configDataSoulSuitInfo.SmallIcon) : commonItemIconUIController.m_iconSoulImage.sprite);
 		}
 	}
@@ -186,19 +186,19 @@ public class SoulFilterPlanManagerDataUIController : UIControllerBase
 		ChangeAutoMask(2);
 	}
 
-	private void ChangeAutoMask(byte _1)
+	private void ChangeAutoMask(byte p1)
 	{
 		if (m_planData != null)
 		{
 			bool flag = m_planData.DicFilterValues.HaveFilterValue(SoulFilterPlanKey.SoulFilterPlanKey_AutoMark);
-			bool flag2 = m_planData.DicFilterValues.HaveFilterValue(SoulFilterPlanKey.SoulFilterPlanKey_AutoMark, _1);
+			bool flag2 = m_planData.DicFilterValues.HaveFilterValue(SoulFilterPlanKey.SoulFilterPlanKey_AutoMark, p1);
 			if (flag & flag2)
 			{
-				m_planData.RemoveFilterValue(SoulFilterPlanKey.SoulFilterPlanKey_AutoMark, _1);
+				m_planData.RemoveFilterValue(SoulFilterPlanKey.SoulFilterPlanKey_AutoMark, p1);
 			}
 			else
 			{
-				m_planData.SetFilterValue(SoulFilterPlanKey.SoulFilterPlanKey_AutoMark, _1);
+				m_planData.SetFilterValue(SoulFilterPlanKey.SoulFilterPlanKey_AutoMark, p1);
 			}
 			UpdateAutoMask();
 		}

@@ -17,13 +17,13 @@ public class BattleCompPVPLobbyReferee : BattleCompReferee
 
 	protected bool m_isPendingWin;
 
-	public BattleCompPVPLobbyReferee(IBattleCompOwner _1)
-		: base(_1)
+	public BattleCompPVPLobbyReferee(IBattleCompOwner p1)
+		: base(p1)
 	{
 		m_maxOfflineTimeout = (uint)(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaPlayerMaxOfflineTimeOut) * 1000);
 	}
 
-	protected override void _0024jad(BattleEvent _1)
+	protected override void _0024kbd(BattleEvent p1)
 	{
 		if (m_isPendingWin)
 		{
@@ -31,22 +31,22 @@ public class BattleCompPVPLobbyReferee : BattleCompReferee
 		}
 		bool flag = false;
 		bool flag2 = false;
-		if (m_attackWinCondGroups.Any((BattleWinCondGroup battleWinCondGroup) => battleWinCondGroup._0024iRA()))
+		if (m_attackWinCondGroups.Any((BattleWinCondGroup battleWinCondGroup) => battleWinCondGroup._0024bsA()))
 		{
 			m_winTeamType = BattleTeamType.TeamA;
 			flag = true;
 		}
-		if (m_defendWinCondGroups.Any((BattleWinCondGroup battleWinCondGroup) => battleWinCondGroup._0024iRA()))
+		if (m_defendWinCondGroups.Any((BattleWinCondGroup battleWinCondGroup) => battleWinCondGroup._0024bsA()))
 		{
 			m_winTeamType = BattleTeamType.TeamB;
 			flag2 = true;
 		}
 		if (flag & flag2)
 		{
-			m_winTeamType = _0024sad();
-			if (_1._0024GYA() == BattleEventType.BattleEventType_OnActorDie && _1 is BattleEventOnActorDie { DeadActor: not null } battleEventOnActorDie)
+			m_winTeamType = _0024tbd();
+			if (p1._0024bzA() == BattleEventType.BattleEventType_OnActorDie && p1 is BattleEventOnActorDie { DeadActor: not null } battleEventOnActorDie)
 			{
-				switch (battleEventOnActorDie.DeadActor._0024gFC())
+				switch (battleEventOnActorDie.DeadActor._0024BGC())
 				{
 				case BattleTeamType.TeamA:
 					m_winTeamType = BattleTeamType.TeamB;
@@ -59,77 +59,77 @@ public class BattleCompPVPLobbyReferee : BattleCompReferee
 		}
 		else if (m_isReachTurnMax && !flag && !flag2)
 		{
-			_0024jrA(GiveUpType.MaxTurn);
+			_0024cRA(GiveUpType.MaxTurn);
 		}
 		if (m_winTeamType.HasValue)
 		{
-			m_compRecord._0024XAd().m_winTeam = m_winTeamType;
+			m_compRecord._0024YBd().m_winTeam = m_winTeamType;
 		}
 	}
 
-	public override void _0024CDC(uint _1)
+	public override void _0024XeC(uint p1)
 	{
 		if (!m_bInited)
 		{
-			foreach (BattleTeamBase item in m_owner._0024rCd()._0024JUC())
+			foreach (BattleTeamBase item in m_owner._0024tDd()._0024kVC())
 			{
-				m_allControllerIds.Add(item._0024oHA());
+				m_allControllerIds.Add(item._0024CiA());
 			}
 			m_bInited = true;
 		}
-		if (_0024lad() || m_isPendingWin)
+		if (_0024mbd() || m_isPendingWin)
 		{
 			return;
 		}
 		if (DateTime.Now > m_maxBattleEndTime)
 		{
-			m_compFight._0024jZC(2015);
+			m_compFight._0024kAd(2015);
 			return;
 		}
 		foreach (ControllerId allControllerId in m_allControllerIds)
 		{
-			if (!m_compController._0024QDC(allControllerId) && m_compController._0024Sh(allControllerId) >= m_maxOfflineTimeout && m_owner._0024TCd() is BattleCompFightBase)
+			if (!m_compController._0024LEC(allControllerId) && m_compController._0024Sh(allControllerId) >= m_maxOfflineTimeout && m_owner._0024VDd() is BattleCompFightBase)
 			{
-				_0024OrA(allControllerId, GiveUpType.GiveUp);
+				_0024HRA(allControllerId, GiveUpType.GiveUp);
 			}
 		}
 	}
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
-		m_compController = m_owner._0024PCd() as BattleCompController;
-		m_compFight.EventOnBattleStarting += delegate
+		m_compController = m_owner._0024RDd() as BattleCompController;
+		m_compFight.EventOnBattleStarting += (bool p1) =>
 		{
 		};
 		return true;
 	}
 
-	public override int _0024Jad()
+	public override int _0024Kbd()
 	{
-		return m_owner._0024nDC(GameInitParamType.PVPLobby_RoundNumMax);
+		return m_owner._0024iEC(GameInitParamType.PVPLobby_RoundNumMax);
 	}
 
-	protected void _0024IrA(bool _1)
+	protected void _0024BRA(bool p1)
 	{
 	}
 
-	protected void _0024jrA(GiveUpType _1)
+	protected void _0024cRA(GiveUpType p1)
 	{
 		int num = 0;
 		m_winTeamType = BattleTeamType.TeamC;
-		IBattleCompStat battleCompStat = m_owner._0024ZCd();
-		foreach (BattleTeamBase item in m_owner._0024rCd()._0024JUC())
+		IBattleCompStat battleCompStat = m_owner._0024Bed();
+		foreach (BattleTeamBase item in m_owner._0024tDd()._0024kVC())
 		{
 			if (!(item is BattleTeamPlayer battleTeamPlayer))
 			{
 				continue;
 			}
-			int num2 = battleCompStat._0024wed(battleTeamPlayer._0024EIA());
-			DebugUtility._0024qdb("CheckDamageForWinner team:{0}, damage:{1}", battleTeamPlayer._0024hHA(), num2);
+			int num2 = battleCompStat._0024yfd(battleTeamPlayer._0024uIA());
+			DebugUtility._0024VDb("CheckDamageForWinner team:{0}, damage:{1}", battleTeamPlayer._0024VHA(), num2);
 			if (num2 != 0)
 			{
 				if (num > 0 && num2 == num)
@@ -140,13 +140,13 @@ public class BattleCompPVPLobbyReferee : BattleCompReferee
 				if (num2 > num)
 				{
 					num = num2;
-					m_winTeamType = item._0024hHA();
+					m_winTeamType = item._0024VHA();
 				}
 			}
 		}
 		if (m_winTeamType == BattleTeamType.TeamC && m_owner is BattleBase battleBase)
 		{
-			switch (battleBase._0024wXA())
+			switch (battleBase._0024qyA())
 			{
 			case BattleCamp.Attack:
 				m_winTeamType = BattleTeamType.TeamB;
@@ -156,9 +156,9 @@ public class BattleCompPVPLobbyReferee : BattleCompReferee
 				break;
 			}
 		}
-		DebugUtility._0024qdb("CheckDamageForWinner win team:{0}", m_winTeamType);
-		m_compRecord._0024XAd().m_isAllAlive = true;
-		if (_1 == GiveUpType.MaxBattleTime)
+		DebugUtility._0024VDb("CheckDamageForWinner win team:{0}", m_winTeamType);
+		m_compRecord._0024YBd().m_isAllAlive = true;
+		if (p1 == GiveUpType.MaxBattleTime)
 		{
 			ControllerId controllerId = ControllerId.ControllerId_None;
 			if (m_winTeamType == BattleTeamType.TeamA)
@@ -173,7 +173,7 @@ public class BattleCompPVPLobbyReferee : BattleCompReferee
 			{
 				m_winTeamType = null;
 				m_isPendingWin = true;
-				_0024OrA(controllerId, _1);
+				_0024HRA(controllerId, p1);
 			}
 		}
 	}

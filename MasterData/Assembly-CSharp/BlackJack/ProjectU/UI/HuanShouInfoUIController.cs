@@ -109,18 +109,18 @@ public class HuanShouInfoUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1, bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1, bool p2)
 	{
-		string text;
-		if (_1)
+		string p3;
+		if (p1)
 		{
-			text = (_1 ? "Show" : "Show1");
+			p3 = (p2 ? "Show" : "Show1");
 		}
 		else
 		{
-			text = (_1 ? "Close" : "Close1");
+			p3 = (p2 ? "Close" : "Close1");
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, text));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p3));
 	}
 
 	public void UpdatePanel()
@@ -135,21 +135,21 @@ public class HuanShouInfoUIController : UIControllerBase
 		UpdateUseBtn();
 	}
 
-	public void UpdateSinglePanel(SBSectHuanShouPrefabInstance _1)
+	public void UpdateSinglePanel(SBSectHuanShouPrefabInstance p1)
 	{
-		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = (m_singleConf = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(_1._0024qme()));
-		UpdateBasic(configDataSBSectHuanShouBaseInfo, _1: false);
-		ShowBasicProp(_1, configDataSBSectHuanShouBaseInfo);
+		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = (m_singleConf = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(p1._0024fNe()));
+		UpdateBasic(configDataSBSectHuanShouBaseInfo, p2: false);
+		ShowBasicProp(p1, configDataSBSectHuanShouBaseInfo);
 		ShowTalent(configDataSBSectHuanShouBaseInfo);
 		UpdateArrDes(configDataSBSectHuanShouBaseInfo);
 		UpdateUseBtn();
 	}
 
-	public void UpdateSnapPanel(SBSectHuanShouSnapshotInstanceInfo _1)
+	public void UpdateSnapPanel(SBSectHuanShouSnapshotInstanceInfo p1)
 	{
-		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = (m_singleConf = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(_1._0024dMe()));
+		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = (m_singleConf = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(p1._0024sNe()));
 		UpdateBasic(configDataSBSectHuanShouBaseInfo);
-		ShowBasicProp(_1, configDataSBSectHuanShouBaseInfo);
+		ShowBasicProp(p1, configDataSBSectHuanShouBaseInfo);
 		ShowTalent(configDataSBSectHuanShouBaseInfo);
 		UpdateArrDes(configDataSBSectHuanShouBaseInfo);
 		UpdateUseBtn();
@@ -157,8 +157,8 @@ public class HuanShouInfoUIController : UIControllerBase
 
 	private void UpdateUseBtn()
 	{
-		m_useButton.SetActiveSafely(_1: false);
-		m_conditionButton.SetActiveSafely(_1: false);
+		m_useButton.SetActiveSafely(p2: false);
+		m_conditionButton.SetActiveSafely(p2: false);
 		m_blackBG.enabled = m_uiType != HuanShouInfoUITask.E_HuanShouInfoUIType.List;
 		if (m_uiType == HuanShouInfoUITask.E_HuanShouInfoUIType.List && m_curItem != null)
 		{
@@ -172,8 +172,8 @@ public class HuanShouInfoUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_heroWrap.Init(m_staticHeroWrap);
 		m_skillPool.Setup(m_skill1.gameObject, m_skillGroup);
-		m_skill1.SetActiveSafely(_1: false);
-		m_plan1.SetActiveSafely(_1: false);
+		m_skill1.SetActiveSafely(p2: false);
+		m_plan1.SetActiveSafely(p2: false);
 		m_pool.Setup(m_plan1.gameObject, m_content);
 		int childCount = m_rateAttributeGroup.transform.childCount;
 		for (int i = 0; i < childCount; i++)
@@ -188,7 +188,7 @@ public class HuanShouInfoUIController : UIControllerBase
 			m_basicCtrl.Add(item2);
 		}
 		m_arriPool.Setup(m_verb1, m_verbLayout);
-		m_verb1.SetActiveSafely(_1: false);
+		m_verb1.SetActiveSafely(p2: false);
 		m_giftBtn.onClick.AddListener(OnTalentCb);
 	}
 
@@ -202,48 +202,48 @@ public class HuanShouInfoUIController : UIControllerBase
 		int curSeasonID = SBSectHomeUIUtil.GetCurSeasonID();
 		foreach (ConfigDataSBSectHuanShouBaseInfo item2 in m_confLst)
 		{
-			bool  = false;
-			bool flag = GameStaticVar.gamePlayer._0024qde(item2.ID);
+			bool p = false;
+			bool p2 = GameStaticVar.gamePlayer._0024Yee(item2.ID);
 			if (item2.SeasonId == curSeasonID)
 			{
-				HuanShouInfoHeadItemUIController huanShouInfoHeadItemUIController = m_pool.Allocate(out );
-				huanShouInfoHeadItemUIController.ShowItem(item2, flag);
-				if ()
+				HuanShouInfoHeadItemUIController huanShouInfoHeadItemUIController = m_pool.Allocate(out p);
+				huanShouInfoHeadItemUIController.ShowItem(item2, p2);
+				if (p)
 				{
 					huanShouInfoHeadItemUIController.EventOnClick += ItemCtrlOnEventOnClick;
 				}
 				if (m_curItem == null)
 				{
 					m_curItem = huanShouInfoHeadItemUIController;
-					m_curItem.SetSelect(_1: true);
+					m_curItem.SetSelect(p1: true);
 				}
 			}
 		}
 	}
 
-	private void ItemCtrlOnEventOnClick(HuanShouInfoHeadItemUIController _1)
+	private void ItemCtrlOnEventOnClick(HuanShouInfoHeadItemUIController p1)
 	{
-		if (_1 == m_curItem)
+		if (p1 == m_curItem)
 		{
 			Debug.Log("ItemCtrlOnEventOnClick, click the same !!!!");
 			return;
 		}
-		m_curItem.SetSelect(_1: false);
-		m_curItem = _1;
-		m_curItem.SetSelect(_1: true);
+		m_curItem.SetSelect(p1: false);
+		m_curItem = p1;
+		m_curItem.SetSelect(p1: true);
 		UpdateLstRightInfo(m_curItem.m_huanShouConf);
 	}
 
-	private void UpdateLstRightInfo(ConfigDataSBSectHuanShouBaseInfo _1)
+	private void UpdateLstRightInfo(ConfigDataSBSectHuanShouBaseInfo p1)
 	{
-		UpdateBasic(_1);
-		ShowBasicProp(_1);
-		ShowTalent(_1);
-		UpdateArrDes(_1);
+		UpdateBasic(p1);
+		ShowBasicProp(p1);
+		ShowTalent(p1);
+		UpdateArrDes(p1);
 		UpdateUseBtn();
 	}
 
-	private void ShowBasicProp(SBSectHuanShouPrefabInstance _1, ConfigDataSBSectHuanShouBaseInfo _1)
+	private void ShowBasicProp(SBSectHuanShouPrefabInstance p1, ConfigDataSBSectHuanShouBaseInfo p2)
 	{
 		PropertiesId[] array = new PropertiesId[6]
 		{
@@ -256,12 +256,12 @@ public class HuanShouInfoUIController : UIControllerBase
 		};
 		for (int i = 0; i < array.Length; i++)
 		{
-			PropertiesId propertiesId = array[i];
-			m_basicCtrl.get_Item(i).ShowProp(propertiesId, _1);
+			PropertiesId p3 = array[i];
+			m_basicCtrl.get_Item(i).ShowProp(p3, p1);
 		}
 	}
 
-	private void ShowBasicProp(SBSectHuanShouSnapshotInstanceInfo _1, ConfigDataSBSectHuanShouBaseInfo _1)
+	private void ShowBasicProp(SBSectHuanShouSnapshotInstanceInfo p1, ConfigDataSBSectHuanShouBaseInfo p2)
 	{
 		PropertiesId[] array = new PropertiesId[6]
 		{
@@ -274,12 +274,12 @@ public class HuanShouInfoUIController : UIControllerBase
 		};
 		for (int i = 0; i < array.Length; i++)
 		{
-			PropertiesId propertiesId = array[i];
-			m_basicCtrl.get_Item(i).ShowProp(propertiesId, _1);
+			PropertiesId p3 = array[i];
+			m_basicCtrl.get_Item(i).ShowProp(p3, p1);
 		}
 	}
 
-	private void ShowBasicProp(ConfigDataSBSectHuanShouBaseInfo _1)
+	private void ShowBasicProp(ConfigDataSBSectHuanShouBaseInfo p1)
 	{
 		PropertiesId[] propIds = new PropertiesId[6]
 		{
@@ -299,7 +299,7 @@ public class HuanShouInfoUIController : UIControllerBase
 			PropertiesId.PropertiesId_MagicDefendGrowth,
 			PropertiesId.PropertiesId_CriticalRateGrowth_S
 		};
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharId);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.CharId);
 		if (configDataCharacterInfo == null)
 		{
 			Debug.LogError("in ShowBasicProp, conf is null ~~~");
@@ -321,19 +321,19 @@ public class HuanShouInfoUIController : UIControllerBase
 				CommonPropertyInfo commonPropertyInfo = propertiesList.Find((CommonPropertyInfo commonPropertyInfo2) => commonPropertyInfo2.Id == propIds[i]);
 				int num = propertiesList.Find((CommonPropertyInfo commonPropertyInfo2) => commonPropertyInfo2.Id == propGrowthIds[i])?.Value ?? 0;
 				num = Mathf.RoundToInt((float)num / 100f);
-				int num2 = (commonPropertyInfo?.Value ?? 0) + num;
-				huanShouInheritRateItemCtrl.ShowProp(propIds[i], num2);
+				int p2 = (commonPropertyInfo?.Value ?? 0) + num;
+				huanShouInheritRateItemCtrl.ShowProp(propIds[i], p2);
 			}
 			else
 			{
-				huanShouInheritRateItemCtrl.SetActiveSafely(_1: false);
+				huanShouInheritRateItemCtrl.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private void ShowTalent(ConfigDataSBSectHuanShouBaseInfo _1)
+	private void ShowTalent(ConfigDataSBSectHuanShouBaseInfo p1)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharId);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.CharId);
 		if (configDataCharacterInfo.StarSkillIdList.Count > 0)
 		{
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(configDataCharacterInfo.StarSkillIdList.get_Item(0));
@@ -348,9 +348,9 @@ public class HuanShouInfoUIController : UIControllerBase
 			{
 				break;
 			}
-			HuanShouSkillItemUIController huanShouSkillItemUIController = m_skillPool.Allocate(out var _2);
+			HuanShouSkillItemUIController huanShouSkillItemUIController = m_skillPool.Allocate(out var p2);
 			huanShouSkillItemUIController.ShowSkill(initSkillId, SkillTypeEnum.PositiveSkill);
-			if (_2)
+			if (p2)
 			{
 				huanShouSkillItemUIController.EventOnSkill += SkillItemCtrlOnEvent;
 			}
@@ -362,9 +362,9 @@ public class HuanShouInfoUIController : UIControllerBase
 			{
 				break;
 			}
-			HuanShouSkillItemUIController huanShouSkillItemUIController2 = m_skillPool.Allocate(out var _3);
+			HuanShouSkillItemUIController huanShouSkillItemUIController2 = m_skillPool.Allocate(out var p3);
 			huanShouSkillItemUIController2.ShowSkill(initPassiveSkillId, SkillTypeEnum.PassiveSkill);
-			if (_3)
+			if (p3)
 			{
 				huanShouSkillItemUIController2.EventOnSkill += SkillItemCtrlOnEvent;
 			}
@@ -375,18 +375,18 @@ public class HuanShouInfoUIController : UIControllerBase
 	private void OnTalentCb()
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(ConfHuanShouInfo.CharId);
-		HuanShouSkillUITask.StartUITask(null, configDataCharacterInfo.StarSkillIdList.get_Item(0), SkillTypeEnum.PassiveSkill, true);
+		HuanShouSkillUITask.StartUITask(null, configDataCharacterInfo.StarSkillIdList.get_Item(0), SkillTypeEnum.PassiveSkill, p4: true);
 	}
 
-	private void SkillItemCtrlOnEvent(int _1, SkillTypeEnum _1)
+	private void SkillItemCtrlOnEvent(int p1, SkillTypeEnum p2)
 	{
-		HuanShouSkillUITask.StartUITask(null, _1, _1);
+		HuanShouSkillUITask.StartUITask(null, p1, p2);
 	}
 
-	private void UpdateBasic(ConfigDataSBSectHuanShouBaseInfo _1, bool _1 = true)
+	private void UpdateBasic(ConfigDataSBSectHuanShouBaseInfo p1, bool p2 = true)
 	{
-		int charId = _1.CharId;
-		if ((charId != 0) & _1)
+		int charId = p1.CharId;
+		if ((charId != 0) & p2)
 		{
 			m_heroWrap.SetActor(charId, EFlatActorRootType.ActorDetail);
 			m_heroWrap.SetNormalColor();
@@ -409,10 +409,10 @@ public class HuanShouInfoUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateArrDes(ConfigDataSBSectHuanShouBaseInfo _1)
+	private void UpdateArrDes(ConfigDataSBSectHuanShouBaseInfo p1)
 	{
 		m_arriPool.Deactive();
-		string[] array = new string[3] { _1.ArriveDesc1, _1.ArriveDesc2, _1.ArriveDesc3 };
+		string[] array = new string[3] { p1.ArriveDesc1, p1.ArriveDesc2, p1.ArriveDesc3 };
 		for (int i = 0; i < 3; i++)
 		{
 			if (!string.IsNullOrEmpty(array[i]))

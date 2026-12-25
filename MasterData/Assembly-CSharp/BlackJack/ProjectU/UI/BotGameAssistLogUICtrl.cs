@@ -49,15 +49,15 @@ public class BotGameAssistLogUICtrl : UIControllerBase
 		m_easyObjectPool.CreatePools();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
 	public void UpdateView()
 	{
-		m_data = GameStaticVar.gamePlayer._0024aKD();
+		m_data = GameStaticVar.gamePlayer._0024cLD();
 		m_scrollRect.totalCount = m_data.Count;
 		m_scrollRect.RefillCells();
 		m_panelState.SetToUIStateExtra(m_data.IsNullOrEmpty() ? "None" : "Normal");
@@ -78,19 +78,19 @@ public class BotGameAssistLogUICtrl : UIControllerBase
 		m_tipState.SetToUIStateExtra(data.BotGameAssistLogRecord.isNotShowTip ? "Select" : "Unselect");
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("LogItem" != _1))
+		if (!("LogItem" != p1))
 		{
-			BotGameAssistLogItemUICtrl botGameAssistLogItemUICtrl = _1.AddPrefabController<BotGameAssistLogItemUICtrl>();
+			BotGameAssistLogItemUICtrl botGameAssistLogItemUICtrl = p2.AddPrefabController<BotGameAssistLogItemUICtrl>();
 			botGameAssistLogItemUICtrl.Init();
 			botGameAssistLogItemUICtrl.RegisterItemNeedFillEvent(OnItemFill);
 		}
 	}
 
-	private void OnItemFill(UIControllerBase _1)
+	private void OnItemFill(UIControllerBase p1)
 	{
-		BotGameAssistLogItemUICtrl botGameAssistLogItemUICtrl = _1 as BotGameAssistLogItemUICtrl;
+		BotGameAssistLogItemUICtrl botGameAssistLogItemUICtrl = p1 as BotGameAssistLogItemUICtrl;
 		if (!(botGameAssistLogItemUICtrl == null))
 		{
 			BotGameAidLogInfo valueSafely = m_data.GetValueSafely(botGameAssistLogItemUICtrl.GetItemIndex());

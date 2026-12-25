@@ -52,12 +52,12 @@ public class BattleResultTearlessEnergyUIController : BattleResultProcessUIContr
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
 		m_canStart = true;
-		int num = GameStaticVar.gamePlayer._0024pCD()?.MaxFatigueValue ?? 1;
-		int preTearlessEnergy = _1.preTearlessEnergy;
-		int a = _1.preTearlessEnergy - _1.tearlessEnergyCost;
+		int num = GameStaticVar.gamePlayer._0024rDD()?.MaxFatigueValue ?? 1;
+		int preTearlessEnergy = p1.preTearlessEnergy;
+		int a = p1.preTearlessEnergy - p1.tearlessEnergyCost;
 		a = Mathf.Max(a, 0);
 		preTearlessEnergy = Mathf.Max(preTearlessEnergy, 0);
 		m_curText.text = a.ToString();

@@ -37,11 +37,11 @@ public sealed class ClientFuncEntryUpdateNtf : IMessage<ClientFuncEntryUpdateNtf
 	}
 
 	[DebuggerNonUserCode]
-	public ClientFuncEntryUpdateNtf(ClientFuncEntryUpdateNtf _1)
+	public ClientFuncEntryUpdateNtf(ClientFuncEntryUpdateNtf p1)
 		: this()
 	{
-		ClientFuncEntries_ = _1.ClientFuncEntries_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ClientFuncEntries_ = p1.ClientFuncEntries_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class ClientFuncEntryUpdateNtf : IMessage<ClientFuncEntryUpdateNtf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ClientFuncEntryUpdateNtf);
+		return Equals(p1 as ClientFuncEntryUpdateNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ClientFuncEntryUpdateNtf _1)
+	public bool Equals(ClientFuncEntryUpdateNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!ClientFuncEntries_.Equals(_1.ClientFuncEntries_))
+		if (!ClientFuncEntries_.Equals(p1.ClientFuncEntries_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class ClientFuncEntryUpdateNtf : IMessage<ClientFuncEntryUpdateNtf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		ClientFuncEntries_.WriteTo(_1, _repeated_ClientFuncEntries_codec);
+		ClientFuncEntries_.WriteTo(p1, _repeated_ClientFuncEntries_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class ClientFuncEntryUpdateNtf : IMessage<ClientFuncEntryUpdateNtf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ClientFuncEntryUpdateNtf _1)
+	public void MergeFrom(ClientFuncEntryUpdateNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ClientFuncEntries_.Add(_1.ClientFuncEntries_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ClientFuncEntries_.Add(p1.ClientFuncEntries_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8 && num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				ClientFuncEntries_.AddEntriesFrom(_1, _repeated_ClientFuncEntries_codec);
+				ClientFuncEntries_.AddEntriesFrom(p1, _repeated_ClientFuncEntries_codec);
 			}
 		}
 	}

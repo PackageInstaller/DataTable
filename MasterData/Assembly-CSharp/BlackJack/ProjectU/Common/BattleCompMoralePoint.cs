@@ -13,100 +13,100 @@ public class BattleCompMoralePoint : BattleCompBase, IBattleCompMoralePoint, IBa
 
 	protected IBattleCompProcessQueue m_compProcessQueue;
 
-	public BattleCompMoralePoint(IBattleCompOwner _1, ConfigDataBattleSceneMoraleInfo _1)
-		: base(_1)
+	public BattleCompMoralePoint(IBattleCompOwner p1, ConfigDataBattleSceneMoraleInfo p2)
+		: base(p1)
 	{
-		m_moralConf = _1;
+		m_moralConf = p2;
 		m_curMoral = m_moralConf.InitPoint;
 	}
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
-		m_compFight = m_owner._0024TCd();
-		m_compProcessQueue = m_owner._0024qCd();
+		m_compFight = m_owner._0024VDd();
+		m_compProcessQueue = m_owner._0024sDd();
 		return true;
 	}
 
-	public void _0024KUC(BattleEvent _1)
+	public void _0024lVC(BattleEvent p1)
 	{
-		if (_1._0024GYA() == BattleEventType.BattleEventType_OnBattleTurnStart)
+		if (p1._0024bzA() == BattleEventType.BattleEventType_OnBattleTurnStart)
 		{
-			if (_1 is BattleEventOnBattleTurnStart)
+			if (p1 is BattleEventOnBattleTurnStart)
 			{
-				_0024BEd(m_moralConf.TurnStartAddPoint);
+				_0024DFd(m_moralConf.TurnStartAddPoint);
 			}
 		}
-		else if (_1._0024GYA() == BattleEventType.BattleEventType_OnBattleTurnEnd && _1 is BattleEventOnBattleTurnEnd)
+		else if (p1._0024bzA() == BattleEventType.BattleEventType_OnBattleTurnEnd && p1 is BattleEventOnBattleTurnEnd)
 		{
-			_0024BEd(m_moralConf.TurnEndAddPoint);
+			_0024DFd(m_moralConf.TurnEndAddPoint);
 		}
 	}
 
-	public bool _0024pFd()
+	public bool _0024rGd()
 	{
-		return _0024dEd();
+		return _0024fFd();
 	}
 
-	public void _0024PFd(int _1, bool _1)
+	public void _0024RGd(int p1, bool p2)
 	{
-		ConfigDataBattleSceneMoraleInfo configDataBattleSceneMoraleInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneMoraleInfo(_1);
+		ConfigDataBattleSceneMoraleInfo configDataBattleSceneMoraleInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneMoraleInfo(p1);
 		if (configDataBattleSceneMoraleInfo != null)
 		{
 			m_moralConf = configDataBattleSceneMoraleInfo;
-			int num = (_1 ? m_curMoral : m_moralConf.InitPoint);
-			_0024cEd(num);
-			m_compProcessQueue._0024EAb(_1, m_curMoral);
+			int p3 = (p2 ? m_curMoral : m_moralConf.InitPoint);
+			_0024eFd(p3);
+			m_compProcessQueue._0024Jbb(p1, m_curMoral);
 		}
 	}
 
-	public int _0024aEd()
+	public int _0024cFd()
 	{
 		return m_curMoral;
 	}
 
-	public int _0024AEd()
+	public int _0024CFd()
 	{
 		return m_moralConf.MaxPoint;
 	}
 
-	public int _0024bEd()
+	public int _0024dFd()
 	{
 		return m_moralConf.MinPoint;
 	}
 
-	public void _0024BEd(int _1)
+	public void _0024DFd(int p1)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
 			int curMoral = m_curMoral;
-			m_curMoral += _1;
-			m_curMoral = MathUtility.Clamp(m_curMoral, _0024bEd(), _0024AEd());
-			_1 = m_curMoral - curMoral;
-			if (_1 != 0)
+			m_curMoral += p1;
+			m_curMoral = MathUtility.Clamp(m_curMoral, _0024dFd(), _0024CFd());
+			p1 = m_curMoral - curMoral;
+			if (p1 != 0)
 			{
-				BattleEventChangeMoralePoint battleEventChangeMoralePoint = new BattleEventChangeMoralePoint(_1, m_curMoral);
-				m_compFight._0024vZC(battleEventChangeMoralePoint);
-				m_compProcessQueue._0024eAb(curMoral, m_curMoral, _1);
+				BattleEventChangeMoralePoint p2 = new BattleEventChangeMoralePoint(p1, m_curMoral);
+				m_compFight._0024wAd(p2);
+				m_compProcessQueue._0024Ibb(curMoral, m_curMoral, p1);
 			}
 		}
 	}
 
-	public void _0024cEd(int _1)
+	public void _0024eFd(int p1)
 	{
-		int num = MathUtility.Clamp(_1, _0024bEd(), _0024AEd()) - m_curMoral;
-		_0024BEd(num);
+		int p2 = MathUtility.Clamp(p1, _0024dFd(), _0024CFd()) - m_curMoral;
+		_0024DFd(p2);
 	}
 
-	public bool _0024dEd()
+	public bool _0024fFd()
 	{
 		return true;
 	}
 
-	public int _0024DEd()
+	public int _0024FFd()
 	{
 		return m_moralConf.ID;
 	}

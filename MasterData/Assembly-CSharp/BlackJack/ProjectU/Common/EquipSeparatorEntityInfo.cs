@@ -7,13 +7,16 @@ namespace BlackJack.ProjectU.Common;
 public class EquipSeparatorEntityInfo
 {
 	[CompilerGenerated]
-	private Dictionary<int, EquipSeparatorCharacterInfo> _0024aEA;
+	private Dictionary<int, EquipSeparatorCharacterInfo> _0024sEA;
 
 	[CompilerGenerated]
-	private List<int> _0024AEA;
+	private List<int> _0024SEA;
 
 	[CompilerGenerated]
-	private ConfigDataEquipSeparatorTypeInfo _0024bEA;
+	private List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024mnb;
+
+	[CompilerGenerated]
+	private ConfigDataEquipSeparatorTypeInfo _0024tEA;
 
 	public EquipSeparatorType ESType => (EquipSeparatorType)ESConf.ID;
 
@@ -22,12 +25,12 @@ public class EquipSeparatorEntityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aEA;
+			return _0024sEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aEA = value;
+			_0024sEA = value;
 		}
 	}
 
@@ -36,12 +39,26 @@ public class EquipSeparatorEntityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AEA;
+			return _0024SEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AEA = value;
+			_0024SEA = value;
+		}
+	}
+
+	public List<PlayerTeamBattleFormationInfo.ReInforceItem> ReInforceItems
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024mnb;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024mnb = value;
 		}
 	}
 
@@ -50,23 +67,24 @@ public class EquipSeparatorEntityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bEA;
+			return _0024tEA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024bEA = value;
+			_0024tEA = value;
 		}
 	}
 
-	public EquipSeparatorEntityInfo(EquipSeparatorType _1)
+	public EquipSeparatorEntityInfo(EquipSeparatorType p1)
 	{
-		ESConf = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorTypeInfo((int)_1);
+		ESConf = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorTypeInfo((int)p1);
 		AllCharacters = new Dictionary<int, EquipSeparatorCharacterInfo>();
 		NewCharacterIds = new List<int>();
+		ReInforceItems = new List<PlayerTeamBattleFormationInfo.ReInforceItem>();
 	}
 
-	public bool _0024wGb()
+	public bool _0024cHb()
 	{
 		if (ESConf.SaveType == 1)
 		{

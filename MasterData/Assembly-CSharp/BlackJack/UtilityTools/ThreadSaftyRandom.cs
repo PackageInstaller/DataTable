@@ -10,8 +10,8 @@ public class ThreadSaftyRandom : Random
 	{
 	}
 
-	public ThreadSaftyRandom(int _1)
-		: base(_1)
+	public ThreadSaftyRandom(int p1)
+		: base(p1)
 	{
 	}
 
@@ -23,19 +23,19 @@ public class ThreadSaftyRandom : Random
 		}
 	}
 
-	public override int Next(int _1)
+	public override int Next(int p1)
 	{
 		lock (m_lockToken)
 		{
-			return base.Next(_1);
+			return base.Next(p1);
 		}
 	}
 
-	public override int Next(int _1, int _1)
+	public override int Next(int p1, int p2)
 	{
 		lock (m_lockToken)
 		{
-			return base.Next(_1, _1);
+			return base.Next(p1, p2);
 		}
 	}
 

@@ -51,52 +51,52 @@ public class DelegateDispatchDetailUIController : UIControllerBase
 		m_progressDetailCtrl = GameObjectUtility.AddControllerToGameObject<DelegateProgressDetailUIController>(m_progressDetailObj);
 	}
 
-	public void UpdateView(List<ILBProcessingDelegateMissionBase> _1, List<WaitCooperateDelegateMissionInfo> _1, bool _1)
+	public void UpdateView(List<ILBProcessingDelegateMissionBase> p1, List<WaitCooperateDelegateMissionInfo> p2, bool p3)
 	{
 		m_pool.ReleaseAll();
-		foreach (ILBProcessingDelegateMissionBase item in _1)
+		foreach (ILBProcessingDelegateMissionBase item in p1)
 		{
-			if (item._0024XqD() && item._0024UqD() != null && item._0024UqD().Type != DelegateType.DelegateType_Assist)
+			if (item._0024ZrD() && item._0024WrD() != null && item._0024WrD().Type != DelegateType.DelegateType_Assist)
 			{
 				m_pool.FetchComponent<DelegateDispatchDetailItemUIController>().UpdateView(item);
 			}
 		}
-		foreach (ILBProcessingDelegateMissionBase item2 in _1)
+		foreach (ILBProcessingDelegateMissionBase item2 in p1)
 		{
-			if (!item2._0024XqD() && item2._0024UqD() != null && item2._0024UqD().Type != DelegateType.DelegateType_Assist)
+			if (!item2._0024ZrD() && item2._0024WrD() != null && item2._0024WrD().Type != DelegateType.DelegateType_Assist)
 			{
 				m_pool.FetchComponent<DelegateDispatchDetailItemUIController>().UpdateView(item2);
 			}
 		}
-		foreach (ILBProcessingDelegateMissionBase item3 in _1)
+		foreach (ILBProcessingDelegateMissionBase item3 in p1)
 		{
-			if (item3._0024UqD() != null && item3._0024UqD().Type == DelegateType.DelegateType_Assist)
+			if (item3._0024WrD() != null && item3._0024WrD().Type == DelegateType.DelegateType_Assist)
 			{
 				m_pool.FetchComponent<DelegateDispatchDetailItemUIController>().UpdateView(item3);
 			}
 		}
-		foreach (WaitCooperateDelegateMissionInfo item4 in _1)
+		foreach (WaitCooperateDelegateMissionInfo item4 in p2)
 		{
 			m_pool.FetchComponent<DelegateDispatchDetailItemUIController>().UpdateView(item4);
 		}
-		bool flag = true;
-		foreach (PendingDelegateMissionInfo item5 in GameStaticVar.gamePlayer._0024SqD())
+		bool p4 = true;
+		foreach (PendingDelegateMissionInfo item5 in GameStaticVar.gamePlayer._0024UrD())
 		{
-			m_pool.FetchComponent<DelegateDispatchDetailItemUIController>().UpdateView(item5, flag);
-			flag = false;
+			m_pool.FetchComponent<DelegateDispatchDetailItemUIController>().UpdateView(item5, p4);
+			p4 = false;
 		}
-		if (_1)
+		if (p3)
 		{
 			m_scrollRect.verticalNormalizedPosition = 1f;
 		}
 		if (DelegateUIUtility.GetStashMissionSlotCount() > 0)
 		{
-			m_progressDetailCtrl.SetActiveSafely(_1: true);
+			m_progressDetailCtrl.SetActiveSafely(p2: true);
 			m_progressDetailCtrl.UpdateView();
 		}
 		else
 		{
-			m_progressDetailCtrl.SetActiveSafely(_1: false);
+			m_progressDetailCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -105,24 +105,24 @@ public class DelegateDispatchDetailUIController : UIControllerBase
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		DelegateDispatchDetailItemUIController delegateDispatchDetailItemUIController = GameObjectUtility.AddControllerToGameObject<DelegateDispatchDetailItemUIController>(_1.obj);
+		DelegateDispatchDetailItemUIController delegateDispatchDetailItemUIController = GameObjectUtility.AddControllerToGameObject<DelegateDispatchDetailItemUIController>(p1.obj);
 		delegateDispatchDetailItemUIController.actionOnBackBtnClicked = OnItemCtrlBackBtnClicked;
 		delegateDispatchDetailItemUIController.actionOnShareBtnClicked = OnItemCtrlShareBtnClicked;
 		delegateDispatchDetailItemUIController.actionOnMoveUpBtnClicked = OnItemCtrlMoveUpBtnClicked;
-		_1.AddComponent(delegateDispatchDetailItemUIController);
+		p1.AddComponent(delegateDispatchDetailItemUIController);
 	}
 
 	private void OnCloseBtnClicked()
@@ -133,27 +133,27 @@ public class DelegateDispatchDetailUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemCtrlBackBtnClicked(int _1)
+	private void OnItemCtrlBackBtnClicked(int p1)
 	{
 		if (actionOnItemCtrlBackBtnClicked != null)
 		{
-			actionOnItemCtrlBackBtnClicked(_1);
+			actionOnItemCtrlBackBtnClicked(p1);
 		}
 	}
 
-	private void OnItemCtrlShareBtnClicked(int _1)
+	private void OnItemCtrlShareBtnClicked(int p1)
 	{
 		if (actionOnItemCtrlShareBtnClicked != null)
 		{
-			actionOnItemCtrlShareBtnClicked(_1);
+			actionOnItemCtrlShareBtnClicked(p1);
 		}
 	}
 
-	private void OnItemCtrlMoveUpBtnClicked(int _1)
+	private void OnItemCtrlMoveUpBtnClicked(int p1)
 	{
 		if (actionOnItemCtrlMoveUpBtnClicked != null)
 		{
-			actionOnItemCtrlMoveUpBtnClicked(_1);
+			actionOnItemCtrlMoveUpBtnClicked(p1);
 		}
 	}
 }

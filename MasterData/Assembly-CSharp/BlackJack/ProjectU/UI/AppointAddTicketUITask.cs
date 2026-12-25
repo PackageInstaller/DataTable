@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
@@ -39,11 +40,11 @@ public class AppointAddTicketUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static AppointAddTicketUITask StartTask(List<AddTicketContext> _1)
+	public static AppointAddTicketUITask StartTask(List<AddTicketContext> p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(AppointAddTicketUITask).Name);
-		uIIntentCustom.SetParam("context", _1);
-		AppointAddTicketUITask obj = UIManager.Instance.StartUITask(uIIntentCustom, true) as AppointAddTicketUITask;
+		uIIntentCustom.SetParam("context", p1);
+		AppointAddTicketUITask obj = UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as AppointAddTicketUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start AppointAddTicketUITask error! ");
@@ -51,26 +52,26 @@ public class AppointAddTicketUITask : UITask
 		return obj;
 	}
 
-	public AppointAddTicketUITask(string _1)
-		: base(_1)
+	public AppointAddTicketUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_contexts = _1.GetClassParam<List<AddTicketContext>>("context");
+		m_contexts = p1.GetClassParam<List<AddTicketContext>>("context");
 	}
 
 	protected override void InitAllUIControllers()
@@ -111,14 +112,14 @@ public class AppointAddTicketUITask : UITask
 		m_mainCtrl.UpdateView(m_contexts);
 	}
 
-	private void OnAddBtnClicked(AddTicketContext _1)
+	private void OnAddBtnClicked(AddTicketContext p1)
 	{
-		ItemUseNetTask netTask = new ItemUseNetTask(_1.itemId, ItemType.ItemType_Item, _1.needItemCount);
-		netTask.EventOnStop += delegate
+		ItemUseNetTask netTask = new ItemUseNetTask(p1.itemId, ItemType.ItemType_Item, p1.needItemCount);
+		netTask.EventOnStop += (Task task) =>
 		{
 			if (!netTask.IsNetworkError && netTask.Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024vNb(EventID.Appoint_SetUseDailyRewardTimes);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Appoint_SetUseDailyRewardTimes);
 				m_mainCtrl.PlayClose(Pause);
 			}
 			else

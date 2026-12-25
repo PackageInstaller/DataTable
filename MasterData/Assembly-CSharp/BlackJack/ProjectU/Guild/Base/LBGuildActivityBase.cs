@@ -12,57 +12,57 @@ public abstract class LBGuildActivityBase : ILBGuildActivityBase
 
 	protected IGuildEnvBase m_envBase;
 
-	public LBGuildActivityBase(GuildActivityInfo _1, IGuildContextEnvBase _1, IGuildEnvBase _1)
+	public LBGuildActivityBase(GuildActivityInfo p1, IGuildContextEnvBase p2, IGuildEnvBase p3)
 	{
-		m_readOnlyIBasenfo = _1;
-		m_contextEnvBase = _1;
-		m_envBase = _1;
+		m_readOnlyIBasenfo = p1;
+		m_contextEnvBase = p2;
+		m_envBase = p3;
 	}
 
-	public ulong _0024KAC()
+	public ulong _0024FBC()
 	{
 		return m_readOnlyIBasenfo.InstanceId;
 	}
 
-	public GuildActivityType _0024lAC()
+	public GuildActivityType _0024gBC()
 	{
 		return m_readOnlyIBasenfo.ActivityType;
 	}
 
-	public int _0024LAC()
+	public int _0024GBC()
 	{
 		return m_readOnlyIBasenfo.ActivityId;
 	}
 
-	public DateTime _0024mAC()
+	public DateTime _0024hBC()
 	{
 		return m_readOnlyIBasenfo.StartTime;
 	}
 
-	public DateTime _0024MAC()
+	public DateTime _0024HBC()
 	{
 		return m_readOnlyIBasenfo.EndTime;
 	}
 
-	public bool _0024nAC()
+	public bool _0024iBC()
 	{
-		return m_contextEnvBase.GetCurrDateTime() >= _0024mAC();
+		return m_contextEnvBase.GetCurrDateTime() >= _0024hBC();
 	}
 
-	public bool _0024NAC()
+	public bool _0024IBC()
 	{
-		return m_contextEnvBase.GetCurrDateTime() >= _0024MAC();
+		return m_contextEnvBase.GetCurrDateTime() >= _0024HBC();
 	}
 
-	public virtual void _0024IAC()
-	{
-	}
-
-	public virtual void _0024iAC()
+	public virtual void _0024DBC()
 	{
 	}
 
-	public virtual bool _0024HAC()
+	public virtual void _0024dBC()
+	{
+	}
+
+	public virtual bool _0024CBC()
 	{
 		return true;
 	}

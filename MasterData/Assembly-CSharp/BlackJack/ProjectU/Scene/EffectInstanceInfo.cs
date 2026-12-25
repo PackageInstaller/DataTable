@@ -41,20 +41,20 @@ public class EffectInstanceInfo : ClassPoolObj
 
 	public BattleLineData? BattleLineData { get; private set; }
 
-	public void Initialize(long _1, Transform _1, int _1, MapType _1 = MapType.E_MAIN, bool _1 = false, BattleLineData? _1 = null)
+	public void Initialize(long p1, Transform p2, int p3, MapType p4 = MapType.E_MAIN, bool p5 = false, BattleLineData? p6 = null)
 	{
-		Id = _1;
-		Effect = _1;
-		OwnerActorId = _1;
-		m_ownerActorInfo = BattleActorInfoManager.Instance.GetActor(_1);
-		OwnerMap = _1;
+		Id = p1;
+		Effect = p2;
+		OwnerActorId = p3;
+		m_ownerActorInfo = BattleActorInfoManager.Instance.GetActor(p3);
+		OwnerMap = p4;
 		m_duration = 0f;
 		m_isLoop = Effect.CheckParticleLoop();
 		m_duration = Effect.GetParticleDuration();
 		m_curTime = 0f;
 		m_isShow = true;
-		IsDistortion = _1;
-		BattleLineData = _1;
+		IsDistortion = p5;
+		BattleLineData = p6;
 	}
 
 	public override void OnRelease()
@@ -64,7 +64,7 @@ public class EffectInstanceInfo : ClassPoolObj
 		m_isShow = false;
 		if (Effect != null)
 		{
-			Singleton<ParticleManager>.Instance._0024COb(Effect);
+			Singleton<ParticleManager>.Instance._0024Ipb(Effect);
 			Effect = null;
 		}
 	}
@@ -83,9 +83,9 @@ public class EffectInstanceInfo : ClassPoolObj
 		return m_curTime <= m_duration;
 	}
 
-	public void ShowOrHideEffectWithMapType(MapType _1)
+	public void ShowOrHideEffectWithMapType(MapType p1)
 	{
-		bool flag = _1 == OwnerMap;
+		bool flag = p1 == OwnerMap;
 		if (OwnerMap == MapType.E_MAX || !(flag ^ m_isShow))
 		{
 			return;
@@ -101,13 +101,13 @@ public class EffectInstanceInfo : ClassPoolObj
 		}
 	}
 
-	public void ShowOrHideEffect(bool _1, MapType _1)
+	public void ShowOrHideEffect(bool p1, MapType p2)
 	{
-		if (OwnerMap != _1)
+		if (OwnerMap != p2)
 		{
 			return;
 		}
-		m_isShow = _1;
+		m_isShow = p1;
 		if (Effect != null)
 		{
 			Effect.SetActiveSafely(m_isShow && IsVisible);

@@ -6,19 +6,19 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IBusinessCardDataContainerBase
 {
-	PlayerBusinessCardInfo _0024pZe();
+	PlayerBusinessCardInfo _0024ebE();
 
-	void _0024PZe(PlayerBusinessCardInfo _1);
+	void _0024EbE(PlayerBusinessCardInfo p1);
 
-	void _0024qZe(IList<KeyValuePair<int, DateTime>> _1);
+	void _0024fbE(IList<KeyValuePair<int, DateTime>> p1);
 
-	void _0024QZe(int _1);
+	void _0024FbE(int p1);
 
-	IList<KeyValuePair<int, DateTime>> _0024rZe();
+	IList<KeyValuePair<int, DateTime>> _0024gbE();
 
-	IDictionary<Rarity, int> _0024RZe();
+	IDictionary<Rarity, int> _0024GbE();
 
-	void _0024sZe(IDictionary<Rarity, int> _1);
+	void _0024hbE(IDictionary<Rarity, int> p1);
 
-	void _0024SZe(PlayerBusinessCardInfo _1);
+	void _0024HbE(PlayerBusinessCardInfo p1);
 }

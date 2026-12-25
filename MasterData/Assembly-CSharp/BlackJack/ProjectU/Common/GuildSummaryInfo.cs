@@ -7,58 +7,58 @@ namespace BlackJack.ProjectU.Common;
 public class GuildSummaryInfo
 {
 	[CompilerGenerated]
-	private ulong _0024tHA;
+	private ulong _0024liA;
 
 	[CompilerGenerated]
-	private string _0024THA;
+	private string _0024LiA;
 
 	[CompilerGenerated]
-	private int _0024uHA;
+	private int _0024miA;
 
 	[CompilerGenerated]
-	private int _0024UHA;
+	private int _0024MiA;
 
 	[CompilerGenerated]
-	private string _0024vHA;
+	private string _0024niA;
 
 	[CompilerGenerated]
-	private GuildMemberInfo _0024VHA;
+	private GuildMemberInfo _0024NiA;
 
 	[CompilerGenerated]
-	private bool _0024wHA;
+	private bool _0024oiA;
 
 	[CompilerGenerated]
-	private int _0024WHA;
+	private int _0024OiA;
 
 	[CompilerGenerated]
-	private bool _0024xHA;
+	private bool _0024piA;
 
 	[CompilerGenerated]
-	private bool _0024XHA;
+	private bool _0024PiA;
 
 	[CompilerGenerated]
-	private long _0024yHA;
+	private long _0024qiA;
 
 	[CompilerGenerated]
-	private DateTime _0024YHA;
+	private DateTime _0024QiA;
 
 	[CompilerGenerated]
-	private int _0024zHA;
+	private int _0024riA;
 
 	[CompilerGenerated]
-	private int _0024ZHA;
+	private int _0024RiA;
 
 	public ulong GuildId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024tHA;
+			return _0024liA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tHA = value;
+			_0024liA = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class GuildSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024THA;
+			return _0024LiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024THA = value;
+			_0024LiA = value;
 		}
 	}
 
@@ -81,12 +81,12 @@ public class GuildSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024uHA;
+			return _0024miA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uHA = value;
+			_0024miA = value;
 		}
 	}
 
@@ -95,12 +95,12 @@ public class GuildSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UHA;
+			return _0024MiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UHA = value;
+			_0024MiA = value;
 		}
 	}
 
@@ -109,12 +109,12 @@ public class GuildSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vHA;
+			return _0024niA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vHA = value;
+			_0024niA = value;
 		}
 	}
 
@@ -123,12 +123,12 @@ public class GuildSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VHA;
+			return _0024NiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VHA = value;
+			_0024NiA = value;
 		}
 	}
 
@@ -137,12 +137,12 @@ public class GuildSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wHA;
+			return _0024oiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wHA = value;
+			_0024oiA = value;
 		}
 	}
 
@@ -151,12 +151,12 @@ public class GuildSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WHA;
+			return _0024OiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WHA = value;
+			_0024OiA = value;
 		}
 	}
 
@@ -165,12 +165,12 @@ public class GuildSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xHA;
+			return _0024piA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xHA = value;
+			_0024piA = value;
 		}
 	}
 
@@ -179,12 +179,12 @@ public class GuildSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XHA;
+			return _0024PiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XHA = value;
+			_0024PiA = value;
 		}
 	}
 
@@ -193,12 +193,12 @@ public class GuildSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yHA;
+			return _0024qiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yHA = value;
+			_0024qiA = value;
 		}
 	}
 
@@ -207,12 +207,12 @@ public class GuildSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YHA;
+			return _0024QiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YHA = value;
+			_0024QiA = value;
 		}
 	}
 
@@ -221,12 +221,12 @@ public class GuildSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zHA;
+			return _0024riA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zHA = value;
+			_0024riA = value;
 		}
 	}
 
@@ -235,16 +235,16 @@ public class GuildSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZHA;
+			return _0024RiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZHA = value;
+			_0024RiA = value;
 		}
 	}
 
-	public GuildSimpleInfo _0024jIb()
+	public GuildSimpleInfo _0024pjb()
 	{
 		return new GuildSimpleInfo
 		{

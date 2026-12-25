@@ -124,7 +124,7 @@ public class SouShenCardLibraryUIController : UIControllerBase
 		SouShenCardDetailPanelUIController cardDetailPanelCtrl = m_cardDetailPanelCtrl;
 		cardDetailPanelCtrl.EventOnSkillClick = (Action<int, SkillTypeEnum>)Delegate.Combine(cardDetailPanelCtrl.EventOnSkillClick, new Action<int, SkillTypeEnum>(OnSkillClick));
 		m_cardDetailPanelCtrl.EventOnContentLinkTextClick += OnContentLinkTextClick;
-		m_cardItemObj.SetActiveSafely(_1: false);
+		m_cardItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_cardItemObj);
 		GameObjectUtility.AddControllerToGameObject<SouShenCardLibraryCardItemUIController>(m_cardItemObj);
 		m_easyPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
@@ -151,44 +151,44 @@ public class SouShenCardLibraryUIController : UIControllerBase
 		{
 			int idx = j;
 			ButtonEx component = m_costBtnParent.GetChild(j).GetComponent<ButtonEx>();
-			component.SetCanTriggerLongPress(_1: true);
+			component.SetCanTriggerLongPress(p1: true);
 			component.OnClick.AddListener(() =>
 			{
 				OnChgPanelToCostBtnClick(idx + 1);
 			});
 			component.onLongPressEnd.AddListener(OnClearPanelCostBtnClick);
 		}
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodSkillDescUIPrefab.prefab"), base.gameObject.transform);
-		m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardSkillDetailUIController>(gameObject);
-		m_skillDescCtrl.SetActiveSafely(_1: false);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodSkillDescUIPrefab.prefab"), gameObject.transform);
+		m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardSkillDetailUIController>(p);
+		m_skillDescCtrl.SetActiveSafely(p2: false);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("item" != _1))
+		if (!("item" != p1))
 		{
-			SouShenCardLibraryCardItemUIController component = _1.GetComponent<SouShenCardLibraryCardItemUIController>();
+			SouShenCardLibraryCardItemUIController component = p2.GetComponent<SouShenCardLibraryCardItemUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnRewardItemFill);
 			component.EventOnButtonClick += OnCardItemClick;
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdateCardList(SouShenCardType _1, List<int> _1, List<int> _1, ENSouShenCardGroupViewType _1, bool _1)
+	public void UpdateCardList(SouShenCardType p1, List<int> p2, List<int> p3, ENSouShenCardGroupViewType p4, bool p5)
 	{
-		m_cardType = _1;
-		m_cardIdList = _1;
-		m_panelCostTypes = _1;
-		m_viewType = _1;
-		int num = _1.IndexOf(m_selectedCardId);
+		m_cardType = p1;
+		m_cardIdList = p2;
+		m_panelCostTypes = p3;
+		m_viewType = p4;
+		int num = p2.IndexOf(m_selectedCardId);
 		m_scrollView.totalCount = m_cardIdList.Count;
-		int num2 = (_1 ? Mathf.Min(num / 4 * 4, Mathf.Max(0, (_1.Count / 4 - 2) * 4)) : m_scrollView.StartItemIndex);
-		m_scrollView.RefillCells(num2, _1);
+		int p6 = (p5 ? Mathf.Min(num / 4 * 4, Mathf.Max(0, (p2.Count / 4 - 2) * 4)) : m_scrollView.StartItemIndex);
+		m_scrollView.RefillCells(p6, p5);
 		UpdatePanelCost();
 	}
 
@@ -197,39 +197,39 @@ public class SouShenCardLibraryUIController : UIControllerBase
 		for (int i = 0; i < m_costBtnParent.childCount; i++)
 		{
 			CommonUIStateController component = m_costBtnParent.GetChild(i).GetComponent<CommonUIStateController>();
-			string text = (m_panelCostTypes.Contains(i + 1) ? "Normal" : "Dark");
-			component.SetToUIStateExtra(text);
+			string p = (m_panelCostTypes.Contains(i + 1) ? "Normal" : "Dark");
+			component.SetToUIStateExtra(p);
 		}
 		m_viewTypeCtrl.SetToUIStateExtra((m_viewType == ENSouShenCardGroupViewType.Have) ? "Owned" : "All");
 	}
 
-	public void UpdateCardTabList(SouShenCardType _1, Dictionary<SouShenCardType, List<int>> _1)
+	public void UpdateCardTabList(SouShenCardType p1, Dictionary<SouShenCardType, List<int>> p2)
 	{
 		foreach (SouShenCardLibraryLibraryTabUIController tab in m_tabList)
 		{
-			tab.UpdateTab(_1, _1.ContainsKey(tab.CardType) ? _1.get_Item(tab.CardType).Count : 0);
+			tab.UpdateTab(p1, p2.ContainsKey(tab.CardType) ? p2.get_Item(tab.CardType).Count : 0);
 		}
 	}
 
-	public void UpdateCardDetail(int _1)
+	public void UpdateCardDetail(int p1)
 	{
-		m_selectedCardId = _1;
-		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
+		m_selectedCardId = p1;
+		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
 		if (configDataSouShenCardInfo == null)
 		{
-			m_cardDetailRoot.SetActiveSafely(_1: false);
+			m_cardDetailRoot.SetActiveSafely(p2: false);
 			return;
 		}
-		m_cardDetailRoot.SetActiveSafely(_1: true);
-		m_cardDetailPanelCtrl.UpdatePanel(0, _1, GameStaticVar.gamePlayer._0024nbD(m_selectedCardId) as StaticActor, null, _1: false);
+		m_cardDetailRoot.SetActiveSafely(p2: true);
+		m_cardDetailPanelCtrl.UpdatePanel(0, p1, GameStaticVar.gamePlayer._0024pcD(m_selectedCardId) as StaticActor, null, p5: false);
 		m_cardPoolRoot.SetActiveSafely(!configDataSouShenCardInfo.CardPoolNameStrKey.IsNullOrWhitespace());
 		m_cardPoolRoot2.SetActiveSafely(!configDataSouShenCardInfo.CardPoolNameStrKey.IsNullOrWhitespace());
 		m_cardPoolNameText.text = configDataSouShenCardInfo.CardPoolName;
 		m_cardPoolNameText2.text = configDataSouShenCardInfo.CardPoolName;
 		if (configDataSouShenCardInfo.CanComposed)
 		{
-			int _2 = 0;
-			bool flag = GameStaticVar.gamePlayer._0024OEe(m_selectedCardId, out _2);
+			int p2 = 0;
+			bool flag = GameStaticVar.gamePlayer._0024xFe(m_selectedCardId, out p2);
 			m_composeStateCtrl.SetToUIStateExtra(flag ? "Celected" : "None");
 			if (flag)
 			{
@@ -238,7 +238,7 @@ public class SouShenCardLibraryUIController : UIControllerBase
 				{
 					ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(composeItemInfo.ItemId);
 					m_composeItemImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-					int num = GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType);
+					int num = GameStaticVar.gamePlayer._0024Sud(configDataItemInfo.ID, configDataItemInfo.ItemType);
 					m_composeItemCountText.SetTextSafely($"{num}/{composeItemInfo.Num}");
 				}
 			}
@@ -250,21 +250,21 @@ public class SouShenCardLibraryUIController : UIControllerBase
 		m_costText.SetTextSafely(configDataSouShenCardInfo.InitCost / 100);
 	}
 
-	public void ShowSkillDesc(int _1, SkillTypeEnum _1, bool _1)
+	public void ShowSkillDesc(int p1, SkillTypeEnum p2, bool p3)
 	{
-		m_skillDescCtrl.ShowSkillDesc(_1, _1, _1);
+		m_skillDescCtrl.ShowSkillDesc(p1, p2, p3);
 	}
 
-	public void ShowBufDesc(int _1)
+	public void ShowBufDesc(int p1)
 	{
-		m_skillDescCtrl.ShowSingleBufDesc(_1);
+		m_skillDescCtrl.ShowSingleBufDesc(p1);
 	}
 
-	private void OnChgPanelToCostBtnClick(int _1)
+	private void OnChgPanelToCostBtnClick(int p1)
 	{
 		if (EventOnChangePanelCost != null)
 		{
-			EventOnChangePanelCost(_1);
+			EventOnChangePanelCost(p1);
 		}
 	}
 
@@ -276,49 +276,49 @@ public class SouShenCardLibraryUIController : UIControllerBase
 		}
 	}
 
-	private void OnCardTypeButtonClick(SouShenCardType _1)
+	private void OnCardTypeButtonClick(SouShenCardType p1)
 	{
 		if (EventOnCardTypeTabClick != null)
 		{
-			EventOnCardTypeTabClick(_1);
+			EventOnCardTypeTabClick(p1);
 		}
 	}
 
-	private void OnCardItemClick(int _1)
+	private void OnCardItemClick(int p1)
 	{
 		if (EventOnCardItemClick != null)
 		{
-			EventOnCardItemClick(_1);
+			EventOnCardItemClick(p1);
 		}
 	}
 
-	private void OnRewardItemFill(UIControllerBase _1)
+	private void OnRewardItemFill(UIControllerBase p1)
 	{
-		SouShenCardLibraryCardItemUIController souShenCardLibraryCardItemUIController = _1 as SouShenCardLibraryCardItemUIController;
+		SouShenCardLibraryCardItemUIController souShenCardLibraryCardItemUIController = p1 as SouShenCardLibraryCardItemUIController;
 		if (!(souShenCardLibraryCardItemUIController == null) && souShenCardLibraryCardItemUIController.GetIndex() < m_cardIdList.Count && souShenCardLibraryCardItemUIController.GetIndex() >= 0)
 		{
 			souShenCardLibraryCardItemUIController.UpdateItem(m_cardIdList.get_Item(souShenCardLibraryCardItemUIController.GetIndex()), m_selectedCardId);
 		}
 	}
 
-	private void OnScrollValueChange(Vector2 _1)
+	private void OnScrollValueChange(Vector2 p1)
 	{
 		m_bgFlagScroll.content.anchoredPosition = m_scrollView.content.anchoredPosition;
 	}
 
-	private void OnSkillClick(int _1, SkillTypeEnum _1)
+	private void OnSkillClick(int p1, SkillTypeEnum p2)
 	{
 		if (EventOnSkillClick != null)
 		{
-			EventOnSkillClick(_1, _1);
+			EventOnSkillClick(p1, p2);
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
 		if (EventOnContentLinkTextClick != null)
 		{
-			EventOnContentLinkTextClick(_1, _1);
+			EventOnContentLinkTextClick(p1, p2);
 		}
 	}
 }

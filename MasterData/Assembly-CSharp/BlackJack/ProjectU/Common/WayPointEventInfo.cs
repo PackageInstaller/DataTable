@@ -16,9 +16,9 @@ public class WayPointEventInfo
 
 	public int m_battleSceneId;
 
-	public WayPointEventInfo(int _1, WayPointInfo _1)
+	public WayPointEventInfo(int p1, WayPointInfo p2)
 	{
-		m_eventConfInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1);
+		m_eventConfInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p1);
 		if (m_eventConfInfo.DialogBeforeId != 0)
 		{
 			m_dialogInfoBefore = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(m_eventConfInfo.DialogBeforeId);
@@ -37,6 +37,6 @@ public class WayPointEventInfo
 		{
 			m_battleSceneId = m_eventConfInfo.FuncTypeParam;
 		}
-		m_wayPointInfo = _1;
+		m_wayPointInfo = p2;
 	}
 }

@@ -12,7 +12,7 @@ public class GuildMissionDataSectionBase : GuildSelfDataSectionBase
 		m_guildMissionInfos.Clear();
 	}
 
-	public override GuildDataSectionId _0024WdC()
+	public override GuildDataSectionId _0024ReC()
 	{
 		return GuildDataSectionId.MissionDS;
 	}

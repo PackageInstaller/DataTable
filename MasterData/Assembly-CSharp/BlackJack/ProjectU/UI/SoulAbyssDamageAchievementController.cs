@@ -40,32 +40,32 @@ internal class SoulAbyssDamageAchievementController : UIControllerBase
 		m_achievementItems.Create(m_itemPool, m_itemPool.transform, m_itemProto, 5);
 	}
 
-	public void FillItems(SoulAbyssGroupInfo _1)
+	public void FillItems(SoulAbyssGroupInfo p1)
 	{
 		m_achievementItems.ClearItem();
-		m_damagePanelState.SetToUIStateExtra((_1.AbyssChangeLevel._0024yLE() == AbysslChallengeType.AbysslChallengeType_Hard) ? "Boss" : "Normal");
-		long num = _1.AbyssChangeLevel._0024yfD();
-		int num2 = _1.AbyssChangeLevel._0024fmE();
-		List<ConfigDataAbysslChallengeDamageInfo> list = _1.AbyssChangeLevel._0024hmE().ToList();
+		m_damagePanelState.SetToUIStateExtra((p1.AbyssChangeLevel._0024PnE() == AbysslChallengeType.AbysslChallengeType_Hard) ? "Boss" : "Normal");
+		long num = p1.AbyssChangeLevel._0024aGD();
+		int num2 = p1.AbyssChangeLevel._0024WnE();
+		List<ConfigDataAbysslChallengeDamageInfo> list = p1.AbyssChangeLevel._0024YnE().ToList();
 		list.Sort((ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo3, ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo2) => configDataAbysslChallengeDamageInfo2.StageIndex - configDataAbysslChallengeDamageInfo3.StageIndex);
 		foreach (ConfigDataAbysslChallengeDamageInfo item in list)
 		{
 			SoulAbyssDamageAchievementItemController soulAbyssDamageAchievementItemController = m_achievementItems.CreateItem();
-			CommonLogicUtil.ConvertDropIdToBagItemBase(item.FirstCompletedDropId, out var _2);
-			soulAbyssDamageAchievementItemController.FillItem(_2, item.StageIndex <= num2, item.StageDamage, item.DamageEvaluate);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(item.FirstCompletedDropId, out var p2);
+			soulAbyssDamageAchievementItemController.FillItem(p2, item.StageIndex <= num2, item.StageDamage, item.DamageEvaluate);
 		}
 		string formatDamageNum = SoulAbyssUtility.GetFormatDamageNum(num);
 		m_maxDamageNum.SetTextSafely(formatDamageNum);
-		m_lishiTag.SetActiveSafely(_1.AbyssChangeLevel._0024bmE() < num);
-		if (_1.AbyssChangeLevel._0024fmE() < 0)
+		m_lishiTag.SetActiveSafely(p1.AbyssChangeLevel._0024SnE() < num);
+		if (p1.AbyssChangeLevel._0024WnE() < 0)
 		{
-			m_maxDamageLevelState.SetActiveSafely(_1: false);
+			m_maxDamageLevelState.SetActiveSafely(p2: false);
 			m_damageScroll.verticalNormalizedPosition = 0f;
 		}
 		else
 		{
-			m_maxDamageLevelState.SetActiveSafely(_1: true);
-			ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo = _1.AbyssChangeLevel._0024gmE();
+			m_maxDamageLevelState.SetActiveSafely(p2: true);
+			ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo = p1.AbyssChangeLevel._0024XnE();
 			m_maxDamageLevelState.SetToUIStateExtra(configDataAbysslChallengeDamageInfo.DamageEvaluate);
 		}
 		m_damageScroll.verticalNormalizedPosition = Mathf.Clamp01(1f * (float)num2 / (float)(list.Count - 1));

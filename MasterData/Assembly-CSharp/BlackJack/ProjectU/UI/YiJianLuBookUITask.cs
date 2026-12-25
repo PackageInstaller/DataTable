@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).Name)
+public class YiJianLuBookUITask(string p1) : UITask(typeof(YiJianLuBookUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -48,12 +48,12 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool StartTask(YiJianLuBookUIParam _1, Action _1 = null)
+	public static bool StartTask(YiJianLuBookUIParam p1, Action p2 = null)
 	{
 		string name = typeof(YiJianLuBookUITask).Name;
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(name);
-		uIIntentCustom.SetParam("data", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, _1: true, _1: false, _1) is YiJianLuBookUITask))
+		uIIntentCustom.SetParam("data", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true, p3: false, p2) is YiJianLuBookUITask))
 		{
 			Debug.LogError($"start {name} error!");
 			return false;
@@ -61,29 +61,29 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 		return true;
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[YiJianLuBookUITask] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[YiJianLuBookUITask] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[YiJianLuBookUITask] {_1}");
+			Debug.Log($"[YiJianLuBookUITask] {p1}");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1);
+		InitData(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -137,15 +137,15 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: true));
 		}
 		RefreshViews();
 	}
 
-	private void OnActivityButtonClick(UIControllerBase _1)
+	private void OnActivityButtonClick(UIControllerBase p1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter);
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024kke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(YiJianLuMainUITask).Name);
 			OperateActivityUITask.StartTask(uITaskBase.CurrentIntent, iLBOperationalActivityBase);
@@ -158,51 +158,51 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 		}
 	}
 
-	public void OnCloseBtnClick(UIControllerBase _1)
+	public void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Quit();
 	}
 
-	public void OnHeroCardClick(YiJianLuBookHeroCard _1, ScrollItemBaseUIController _1)
+	public void OnHeroCardClick(YiJianLuBookHeroCard p1, ScrollItemBaseUIController p2)
 	{
-		int itemIndex = _1.ItemIndex;
+		int itemIndex = p2.ItemIndex;
 		if (itemIndex != m_currHeroIndex)
 		{
 			m_currHeroIndex = itemIndex;
 			m_uiCtrl.SelectOneHeroCard(m_currHeroIndex);
 			RefreshHeroDetails();
-			RefreshHeroAchievementCards(_1: true);
+			RefreshHeroAchievementCards(p1: true);
 		}
 	}
 
-	public void OnHeroCardNeedFill(YiJianLuBookHeroCard _1, ScrollItemBaseUIController _1)
+	public void OnHeroCardNeedFill(YiJianLuBookHeroCard p1, ScrollItemBaseUIController p2)
 	{
-		int itemIndex = _1.ItemIndex;
-		ConfigDataSwordCompetitionCharacterInfo configDataSwordCompetitionCharacterInfo = m_heroDataList.get_Item(itemIndex);
-		_1.Inflate(configDataSwordCompetitionCharacterInfo);
-		_1.SetSelectState(itemIndex == m_currHeroIndex);
+		int itemIndex = p2.ItemIndex;
+		ConfigDataSwordCompetitionCharacterInfo p3 = m_heroDataList.get_Item(itemIndex);
+		p1.Inflate(p3);
+		p1.SetSelectState(itemIndex == m_currHeroIndex);
 	}
 
-	public void OnAchievementGetRewardClick(UIControllerBase _1)
+	public void OnAchievementGetRewardClick(UIControllerBase p1)
 	{
-		YiJianLuBookAchievementCard yiJianLuBookAchievementCard = _1 as YiJianLuBookAchievementCard;
+		YiJianLuBookAchievementCard yiJianLuBookAchievementCard = p1 as YiJianLuBookAchievementCard;
 		int missionId = yiJianLuBookAchievementCard.MissionConfigId;
 		if (missionId == -1)
 		{
 			return;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024mxD(missionId);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024oyD(missionId);
 		if (iLBGamePlayerProcessingMissionBase == null)
 		{
 			return;
 		}
-		if (!iLBGamePlayerProcessingMissionBase._0024tHe())
+		if (!iLBGamePlayerProcessingMissionBase._0024ije())
 		{
 			TipWindowUITask.ShowTipWindow(4605, TipWindowUITask.TipType.Normal);
 		}
-		else if (m_playerContext.GamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
+		else if (m_playerContext.GamePlayer._0024pYD(iLBGamePlayerProcessingMissionBase))
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
 			{
 				MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = new MissionCompletedConfirmReqNetTask(missionId);
 				missionCompletedConfirmReqNetTask2.EventOnStop += OnMissionCompletedConfirmAck;
@@ -217,9 +217,9 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 		}
 	}
 
-	public void OnMissionCompletedConfirmAck(Task _1)
+	public void OnMissionCompletedConfirmAck(Task p1)
 	{
-		if (!(_1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
+		if (!(p1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
 		{
 			Debug.LogError("MissionCompletedConfirmReqNetTask == null");
 		}
@@ -233,16 +233,16 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 			{
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask.Rewards);
 			}
-			else if (GameStaticVar.gamePlayer._0024nXD(missionCompletedConfirmReqNetTask.MissionInfo))
+			else if (GameStaticVar.gamePlayer._0024pYD(missionCompletedConfirmReqNetTask.MissionInfo))
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024SXD(missionCompletedConfirmReqNetTask.MissionInfo._0024SHe()), out var _2);
-				ShowRewardUITask.StartUITask(_2);
+				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024UYD(missionCompletedConfirmReqNetTask.MissionInfo._0024Hje()), out var p2);
+				ShowRewardUITask.StartUITask(p2);
 			}
-			RefreshHeroAchievementCards(_1: false);
+			RefreshHeroAchievementCards(p1: false);
 			RefreshSelectedHeroCard();
 			if (m_uiParam != null && m_uiParam.OnGetReward != null)
 			{
-				m_uiParam.OnGetReward(missionCompletedConfirmReqNetTask.MissionInfo._0024SHe());
+				m_uiParam.OnGetReward(missionCompletedConfirmReqNetTask.MissionInfo._0024Hje());
 			}
 		}
 		else
@@ -251,23 +251,23 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 		}
 	}
 
-	public void InitData(UIIntent _1)
+	public void InitData(UIIntent p1)
 	{
-		m_uiParam = (_1 as UIIntentCustom).GetClassParam<YiJianLuBookUIParam>("data");
+		m_uiParam = (p1 as UIIntentCustom).GetClassParam<YiJianLuBookUIParam>("data");
 		m_heroDataList = YiJianLuHelper.GetDisplayCharacterInfos();
 		m_currHeroIndex = (m_heroDataList.IsNullOrEmpty() ? (-1) : 0);
 	}
 
-	public List<ILBGamePlayerProcessingMissionBase> GetProcessingMissions(ConfigDataSwordCompetitionCharacterInfo _1)
+	public List<ILBGamePlayerProcessingMissionBase> GetProcessingMissions(ConfigDataSwordCompetitionCharacterInfo p1)
 	{
-		if (_1 == null || _1.SwordAchievements.IsNullOrEmpty())
+		if (p1 == null || p1.SwordAchievements.IsNullOrEmpty())
 		{
 			return new List<ILBGamePlayerProcessingMissionBase>();
 		}
-		HashSet<int> achievementIds = new HashSet<int>(_1.SwordAchievements);
-		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024lxD(MissionType.MissionType_YiJianLu).ToList().FindAll((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) =>
+		HashSet<int> achievementIds = new HashSet<int>(p1.SwordAchievements);
+		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024nyD(MissionType.MissionType_YiJianLu).ToList().FindAll((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) =>
 		{
-			ConfigDataMissionInfo configDataMissionInfo = iLBGamePlayerProcessingMissionBase._0024RHe();
+			ConfigDataMissionInfo configDataMissionInfo = iLBGamePlayerProcessingMissionBase._0024Gje();
 			return configDataMissionInfo != null && achievementIds.Contains(configDataMissionInfo.ID);
 		});
 		list.Sort(SortProcessingMissions);
@@ -275,15 +275,15 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 		return list;
 	}
 
-	public List<ConfigDataMissionInfo> GetCompletedMissions(ConfigDataSwordCompetitionCharacterInfo _1)
+	public List<ConfigDataMissionInfo> GetCompletedMissions(ConfigDataSwordCompetitionCharacterInfo p1)
 	{
 		List<ConfigDataMissionInfo> list = new List<ConfigDataMissionInfo>();
-		if (_1 == null || _1.SwordAchievements.IsNullOrEmpty())
+		if (p1 == null || p1.SwordAchievements.IsNullOrEmpty())
 		{
 			return list;
 		}
-		HashSet<int> hashSet = new HashSet<int>(_1.SwordAchievements);
-		foreach (int item in m_playerContext.GamePlayer._0024LxD())
+		HashSet<int> hashSet = new HashSet<int>(p1.SwordAchievements);
+		foreach (int item in m_playerContext.GamePlayer._0024NyD())
 		{
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item);
 			if (configDataMissionInfo != null && configDataMissionInfo.MissionType == MissionType.MissionType_YiJianLu && hashSet.Contains(item))
@@ -296,16 +296,16 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 		return list;
 	}
 
-	private int SortProcessingMissions(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
+	private int SortProcessingMissions(ILBGamePlayerProcessingMissionBase p1, ILBGamePlayerProcessingMissionBase p2)
 	{
-		int num = (_1._0024tHe() ? 1 : 0);
-		int num2 = (_1._0024tHe() ? 1 : 0);
+		int num = (p1._0024ije() ? 1 : 0);
+		int num2 = (p2._0024ije() ? 1 : 0);
 		if (num != num2)
 		{
 			return -num.CompareTo(num2);
 		}
-		ConfigDataMissionInfo configDataMissionInfo = _1._0024RHe();
-		ConfigDataMissionInfo configDataMissionInfo2 = _1._0024RHe();
+		ConfigDataMissionInfo configDataMissionInfo = p1._0024Gje();
+		ConfigDataMissionInfo configDataMissionInfo2 = p2._0024Gje();
 		if (configDataMissionInfo.SortId != configDataMissionInfo2.SortId)
 		{
 			return configDataMissionInfo.SortId.CompareTo(configDataMissionInfo2.SortId);
@@ -313,18 +313,18 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 		return configDataMissionInfo.ID.CompareTo(configDataMissionInfo2.ID);
 	}
 
-	private int SortCompletedMissions(ConfigDataMissionInfo _1, ConfigDataMissionInfo _1)
+	private int SortCompletedMissions(ConfigDataMissionInfo p1, ConfigDataMissionInfo p2)
 	{
-		if (_1.SortId != _1.SortId)
+		if (p1.SortId != p2.SortId)
 		{
-			return _1.SortId.CompareTo(_1.SortId);
+			return p1.SortId.CompareTo(p2.SortId);
 		}
-		return _1.ID.CompareTo(_1.ID);
+		return p1.ID.CompareTo(p2.ID);
 	}
 
 	public void Quit()
 	{
-		PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 			ReturnPrevUITask();
@@ -357,8 +357,8 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 	{
 		if (m_heroDataList.IsIndexValid(m_currHeroIndex))
 		{
-			ConfigDataSwordCompetitionCharacterInfo configDataSwordCompetitionCharacterInfo = m_heroDataList.get_Item(m_currHeroIndex);
-			m_uiCtrl.ShowHeroDetails(configDataSwordCompetitionCharacterInfo);
+			ConfigDataSwordCompetitionCharacterInfo p = m_heroDataList.get_Item(m_currHeroIndex);
+			m_uiCtrl.ShowHeroDetails(p);
 		}
 		else
 		{
@@ -366,14 +366,14 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 		}
 	}
 
-	public void RefreshHeroAchievementCards(bool _1)
+	public void RefreshHeroAchievementCards(bool p1)
 	{
 		if (m_heroDataList.IsIndexValid(m_currHeroIndex))
 		{
-			ConfigDataSwordCompetitionCharacterInfo configDataSwordCompetitionCharacterInfo = m_heroDataList.get_Item(m_currHeroIndex);
-			List<ILBGamePlayerProcessingMissionBase> processingMissions = GetProcessingMissions(configDataSwordCompetitionCharacterInfo);
-			List<ConfigDataMissionInfo> completedMissions = GetCompletedMissions(configDataSwordCompetitionCharacterInfo);
-			m_uiCtrl.ShowAchievementCards(processingMissions, completedMissions, OnAchievementGetRewardClick, _1);
+			ConfigDataSwordCompetitionCharacterInfo p2 = m_heroDataList.get_Item(m_currHeroIndex);
+			List<ILBGamePlayerProcessingMissionBase> processingMissions = GetProcessingMissions(p2);
+			List<ConfigDataMissionInfo> completedMissions = GetCompletedMissions(p2);
+			m_uiCtrl.ShowAchievementCards(processingMissions, completedMissions, OnAchievementGetRewardClick, p1);
 		}
 		else
 		{

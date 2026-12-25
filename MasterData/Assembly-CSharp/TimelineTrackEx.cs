@@ -14,22 +14,22 @@ public class TimelineTrackEx : PlayableTrack
 	{
 	}
 
-	public override void GatherProperties(PlayableDirector _1, IPropertyCollector _1)
+	public override void GatherProperties(PlayableDirector p1, IPropertyCollector p2)
 	{
-		base.GatherProperties(_1, _1);
-		m_director = _1;
+		base.GatherProperties(p1, p2);
+		m_director = p1;
 		Init();
 	}
 
-	protected override Playable CreatePlayable(PlayableGraph _1, GameObject _1, TimelineClip _1)
+	protected override Playable CreatePlayable(PlayableGraph p1, GameObject p2, TimelineClip p3)
 	{
 		Init();
-		TimelineClipEx timelineClipEx = _1.asset as TimelineClipEx;
+		TimelineClipEx timelineClipEx = p3.asset as TimelineClipEx;
 		if (timelineClipEx != null)
 		{
 			timelineClipEx.Init(this);
 		}
-		return base.CreatePlayable(_1, _1, _1);
+		return base.CreatePlayable(p1, p2, p3);
 	}
 
 	private void Init()

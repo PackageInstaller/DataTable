@@ -29,40 +29,40 @@ public class DivineWeaponSkillDescUIController : SKillDescItemBase
 		m_descText.OnLinkClick.AddListener(EventOnClickLinkText);
 	}
 
-	public void UpdateDivineWeaponSkillInfo(int _1, int _1)
+	public void UpdateDivineWeaponSkillInfo(int p1, int p2)
 	{
 		foreach (KeyValuePair<int, ConfigDataDivineWeaponEnhanceUnitLevelInfo> item in ConfigDataHelper.ConfigDataLoader.GetAllConfigDataDivineWeaponEnhanceUnitLevelInfo())
 		{
 			ConfigDataDivineWeaponEnhanceUnitLevelInfo value = item.Value;
-			if (value.UnitId == _1 && value.Level == _1)
+			if (value.UnitId == p1 && value.Level == p2)
 			{
-				UpdateSkillName(m_nameText, ConfigDataUtils._0024MGb(value.NameStrKey));
-				UpdateSkillDesc(m_descText, ConfigDataUtils._0024MGb(value.DescStrKey));
+				UpdateSkillName(m_nameText, ConfigDataUtils._0024Shb(value.NameStrKey));
+				UpdateSkillDesc(m_descText, ConfigDataUtils._0024Shb(value.DescStrKey));
 				break;
 			}
 		}
-		m_mainStateCtrl.SetActiveSafely(_1: true);
+		m_mainStateCtrl.SetActiveSafely(p2: true);
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void UpdateSouShenMonsterEffect(ConfigDataSouShenMonsterCardInfo _1)
+	public void UpdateSouShenMonsterEffect(ConfigDataSouShenMonsterCardInfo p1)
 	{
-		m_nameText.text = _1.CardEffectName;
-		m_descText.text = _1.CardEffectDesc;
-		m_mainStateCtrl.SetActiveSafely(_1: true);
+		m_nameText.text = p1.CardEffectName;
+		m_descText.text = p1.CardEffectDesc;
+		m_mainStateCtrl.SetActiveSafely(p2: true);
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
 	public void Close()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
-	private void OnClickQuitButton(UIControllerBase _1)
+	private void OnClickQuitButton(UIControllerBase p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			m_mainStateCtrl.SetActiveSafely(_1: false);
+			m_mainStateCtrl.SetActiveSafely(p2: false);
 		});
 	}
 

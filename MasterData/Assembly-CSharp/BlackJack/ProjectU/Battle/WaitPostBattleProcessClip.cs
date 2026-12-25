@@ -1,5 +1,6 @@
 using BlackJack.ProjectU.Common;
 using BlackJack.ProjectU.Scene;
+using UnityEngine.Playables;
 
 namespace BlackJack.ProjectU.Battle;
 
@@ -25,34 +26,43 @@ public class WaitPostBattleProcessClip : ProcessClip
 
 	protected override void OnStartClip()
 	{
-		float num = MonoSingleton<BattleSceneCameraManager>.Instance.Switch2SceneMapCamera(() =>
+		float p = MonoSingleton<BattleSceneCameraManager>.Instance.Switch2SceneMapCamera(() =>
 		{
+			PlayableDirector playableDirector = (MonoSingleton<TimelineManager>.HasInstance() ? MonoSingleton<TimelineManager>.Instance.CurDirector : null);
+			if (playableDirector != null)
+			{
+				TimelineCollection component = playableDirector.GetComponent<TimelineCollection>();
+				if (component != null && (component.ContainsActor(attackerId) || component.ContainsActor(hitterId)))
+				{
+					component.ResetAllActor();
+				}
+			}
 			Singleton<BattleSceneManager>.Instance.ToggleScene(MapType.E_MAIN);
 			BattleSceneActorManager.Instance.RevertAllActorNormalPosition();
 			SetActorExitCombatTrigger(attackerId);
 			SetActorExitCombatTrigger(hitterId);
 			if (!CheckActorOverrideSceneObj(attackerId) && !CheckActorOverrideSceneObj(hitterId))
 			{
-				Singleton<EventManager>.Instance._0024VNb(EventID.Battle_SetAllSceneObjActive, _1: true);
+				Singleton<EventManager>.Instance._0024BOb(EventID.Battle_SetAllSceneObjActive, p2: true);
 			}
 		});
-		DelayEnd(num);
+		DelayEnd(p);
 	}
 
-	private bool CheckActorOverrideSceneObj(int _1)
+	private bool CheckActorOverrideSceneObj(int p1)
 	{
-		return BattleSceneActorManager.Instance.GetSceneActor(_1) is BattleSceneActorOverride;
+		return BattleSceneActorManager.Instance.GetSceneActor(p1) is BattleSceneActorOverride;
 	}
 
-	private void SetActorExitCombatTrigger(int _1)
+	private void SetActorExitCombatTrigger(int p1)
 	{
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1);
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p1);
 		if (sceneActor != null)
 		{
 			sceneActor.SetRootMotionDisable();
-			sceneActor.SetAnimatorParam("IsInCombat", _1: false);
-			BattleSceneActorManager.Instance.UpdateSceneActorInFogState(_1);
-			if (sceneActor.BattleActorInfo != null && sceneActor.BattleActorInfo._0024jTb())
+			sceneActor.SetAnimatorParam("IsInCombat", p2: false);
+			BattleSceneActorManager.Instance.UpdateSceneActorInFogState(p1);
+			if (sceneActor.BattleActorInfo != null && sceneActor.BattleActorInfo._0024Qub())
 			{
 				sceneActor.SetAnimatorSpeed(EActorAnimSpeedPriority.Stone, 0f);
 				sceneActor.SceneActorMaterialHandle.IsStone = true;

@@ -43,15 +43,15 @@ public sealed class SimulationGameActorListUIController : UIControllerBase
 	[AutoBind("./Root/Detail/MoneyGroup/ValueText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_moneyText;
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateActorList(List<int> _1, bool _1)
+	public void UpdateActorList(List<int> p1, bool p2)
 	{
-		m_actorIds = _1 ?? new List<int>();
+		m_actorIds = p1 ?? new List<int>();
 		SimulationGameInfo gameInfo = SimulationGameUtility.GetSimulationGameInfo();
 		m_money.SetTextSafely("X" + gameInfo.Conf.GetRecruitCost(gameInfo.RecuritActorIds.Count + 1));
 		m_count.SetTextSafely(gameInfo.RecuritActorIds.Count + "/" + m_actorIds.Count);
@@ -62,7 +62,7 @@ public sealed class SimulationGameActorListUIController : UIControllerBase
 			bool flag2 = gameInfo != null && gameInfo.RecuritActorIds.Contains(num2);
 			return (flag != flag2) ? (flag ? 1 : (-1)) : (num - num2);
 		});
-		RefreshScrollView(_1);
+		RefreshScrollView(p2);
 		if (m_moneyText != null)
 		{
 			m_moneyText.text = $"{gameInfo.CurInComes}";
@@ -79,23 +79,23 @@ public sealed class SimulationGameActorListUIController : UIControllerBase
 	{
 		if (!(m_scrollRect == null) && !(m_easyObjectPool == null))
 		{
-			m_actorItemPrefab.SetActiveSafely(_1: false);
+			m_actorItemPrefab.SetActiveSafely(p2: false);
 			m_easyObjectPool.poolInfo[0].prefab = m_actorItemPrefab;
 			m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 			m_easyObjectPool.CreatePools();
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		SimulationGameActorListItemUIController simulationGameActorListItemUIController = GameObjectUtility.AddControllerToGameObject<SimulationGameActorListItemUIController>(_1);
+		SimulationGameActorListItemUIController simulationGameActorListItemUIController = GameObjectUtility.AddControllerToGameObject<SimulationGameActorListItemUIController>(p2);
 		simulationGameActorListItemUIController.Init(simulationGameActorListItemUIController);
 		simulationGameActorListItemUIController.RegisterItemNeedFillEvent(OnActorItemNeedFill);
 	}
 
-	private void OnActorItemNeedFill(UIControllerBase _1)
+	private void OnActorItemNeedFill(UIControllerBase p1)
 	{
-		SimulationGameActorListItemUIController simulationGameActorListItemUIController = _1 as SimulationGameActorListItemUIController;
+		SimulationGameActorListItemUIController simulationGameActorListItemUIController = p1 as SimulationGameActorListItemUIController;
 		if (simulationGameActorListItemUIController == null)
 		{
 			return;
@@ -115,13 +115,13 @@ public sealed class SimulationGameActorListUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshScrollView(bool _1 = false)
+	private void RefreshScrollView(bool p1 = false)
 	{
 		if (!(m_scrollRect == null))
 		{
 			m_scrollRect.totalCount = m_actorIds.Count;
-			int num = ((!_1) ? m_scrollRect.StartItemIndex : 0);
-			m_scrollRect.RefillCells(num, _1);
+			int p2 = ((!p1) ? m_scrollRect.StartItemIndex : 0);
+			m_scrollRect.RefillCells(p2, p1);
 		}
 	}
 }

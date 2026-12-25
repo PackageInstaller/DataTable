@@ -47,8 +47,8 @@ public class DelegateDispatchDetailUITask : UITask
 
 	public static DelegateDispatchDetailUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(DelegateDispatchDetailUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is DelegateDispatchDetailUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(DelegateDispatchDetailUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is DelegateDispatchDetailUITask result))
 		{
 			Debug.LogError("start DelegateDispatchDetailUITask error! ");
 			return null;
@@ -56,24 +56,24 @@ public class DelegateDispatchDetailUITask : UITask
 		return result;
 	}
 
-	public DelegateDispatchDetailUITask(string _1)
-		: base(_1)
+	public DelegateDispatchDetailUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
 	}
 
@@ -112,7 +112,7 @@ public class DelegateDispatchDetailUITask : UITask
 	{
 		base.RegisterPlayerContextEvents();
 		ProjectUPlayerContext obj = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		obj.GamePlayer._0024sod(OnDelegateMissionSlotUpdate);
+		obj.GamePlayer._0024upd(OnDelegateMissionSlotUpdate);
 		obj.EventOnProcessingDelegateMissionCompleted += OnProcessingDelegateMissionCompleted;
 		obj.EventOnProcessingDelegateMissionEndTimeUpdate += OnProcessingDelegateMissionEndTimeUpdate;
 		obj.EventOnCooperateDelegateMissionAssistedNtf += OnCooperateDelegateMissionAssisted;
@@ -123,7 +123,7 @@ public class DelegateDispatchDetailUITask : UITask
 	{
 		base.UnregisterPlayerContextEvents();
 		ProjectUPlayerContext obj = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		obj.GamePlayer._0024Sod(OnDelegateMissionSlotUpdate);
+		obj.GamePlayer._0024Upd(OnDelegateMissionSlotUpdate);
 		obj.EventOnProcessingDelegateMissionCompleted -= OnProcessingDelegateMissionCompleted;
 		obj.EventOnProcessingDelegateMissionEndTimeUpdate -= OnProcessingDelegateMissionEndTimeUpdate;
 		obj.EventOnCooperateDelegateMissionAssistedNtf -= OnCooperateDelegateMissionAssisted;
@@ -146,21 +146,21 @@ public class DelegateDispatchDetailUITask : UITask
 		HandleReturn();
 	}
 
-	private void OnItemCtrlBackBtnClicked(int _1)
+	private void OnItemCtrlBackBtnClicked(int p1)
 	{
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Delegate_Cancel), () =>
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_Delegate_Cancel), () =>
 		{
-			SendDelegateCancelMission(_1);
+			SendDelegateCancelMission(p1);
 		}, null);
 	}
 
-	private void OnItemCtrlShareBtnClicked(int _1)
+	private void OnItemCtrlShareBtnClicked(int p1)
 	{
-		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1);
+		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1);
 		if (configDataDelegateMissionInfo.Type == DelegateType.DelegateType_Assist)
 		{
-			DelegateMissionRefreshCooperateNetTask task = new DelegateMissionRefreshCooperateNetTask(_1);
-			task.EventOnStop += delegate
+			DelegateMissionRefreshCooperateNetTask task = new DelegateMissionRefreshCooperateNetTask(p1);
+			task.EventOnStop += (Task task3) =>
 			{
 				if (task.Result == 0)
 				{
@@ -176,8 +176,8 @@ public class DelegateDispatchDetailUITask : UITask
 			{
 				return;
 			}
-			DelegateMissionRefreshSharedNetTask task2 = new DelegateMissionRefreshSharedNetTask(_1);
-			task2.EventOnStop += delegate
+			DelegateMissionRefreshSharedNetTask task2 = new DelegateMissionRefreshSharedNetTask(p1);
+			task2.EventOnStop += (Task task3) =>
 			{
 				if (task2.Result == 0)
 				{
@@ -189,21 +189,21 @@ public class DelegateDispatchDetailUITask : UITask
 		}
 	}
 
-	private void OnItemCtrlMoveUpBtnClicked(int _1)
+	private void OnItemCtrlMoveUpBtnClicked(int p1)
 	{
-		int num = -1;
-		int num2 = 0;
-		foreach (PendingDelegateMissionInfo item in GameStaticVar.gamePlayer._0024SqD())
+		int p2 = -1;
+		int num = 0;
+		foreach (PendingDelegateMissionInfo item in GameStaticVar.gamePlayer._0024UrD())
 		{
-			if (item.Id == _1)
+			if (item.Id == p1)
 			{
-				num = num2;
+				p2 = num;
 				break;
 			}
-			num2++;
+			num++;
 		}
-		DelegateMoveUpPendingMissionNetTask delegateMoveUpPendingMissionNetTask = new DelegateMoveUpPendingMissionNetTask(num);
-		delegateMoveUpPendingMissionNetTask.EventOnStop += delegate
+		DelegateMoveUpPendingMissionNetTask delegateMoveUpPendingMissionNetTask = new DelegateMoveUpPendingMissionNetTask(p2);
+		delegateMoveUpPendingMissionNetTask.EventOnStop += (Task task) =>
 		{
 			StartUpdatePipeLine();
 		};
@@ -215,27 +215,27 @@ public class DelegateDispatchDetailUITask : UITask
 		StartUpdatePipeLine();
 	}
 
-	private void OnProcessingDelegateMissionCompleted(int _1)
+	private void OnProcessingDelegateMissionCompleted(int p1)
 	{
 		StartUpdatePipeLine();
 	}
 
-	private void OnProcessingDelegateMissionEndTimeUpdate(int _1)
+	private void OnProcessingDelegateMissionEndTimeUpdate(int p1)
 	{
 		StartUpdatePipeLine();
 	}
 
-	private void OnCooperateDelegateMissionAssisted(int _1)
+	private void OnCooperateDelegateMissionAssisted(int p1)
 	{
 		StartUpdatePipeLine();
 	}
 
-	private void OnSharedDelegateMissionAssisted(int _1)
+	private void OnSharedDelegateMissionAssisted(int p1)
 	{
 		StartUpdatePipeLine();
 	}
 
-	private void OnDelegateCancelMissionAck(Task _1)
+	private void OnDelegateCancelMissionAck(Task p1)
 	{
 		CollectMissions();
 		if (m_processingMissionList.Count == 0 && m_waitMissionList.Count == 0)
@@ -246,12 +246,12 @@ public class DelegateDispatchDetailUITask : UITask
 		{
 			StartUpdatePipeLine();
 		}
-		Singleton<EventManager>.Instance._0024vNb(EventID.Delegate_CancelComplete);
+		Singleton<EventManager>.Instance._0024bOb(EventID.Delegate_CancelComplete);
 	}
 
-	private void SendDelegateCancelMission(int _1)
+	private void SendDelegateCancelMission(int p1)
 	{
-		DelegateCancelMissionNetTask delegateCancelMissionNetTask = new DelegateCancelMissionNetTask(_1);
+		DelegateCancelMissionNetTask delegateCancelMissionNetTask = new DelegateCancelMissionNetTask(p1);
 		delegateCancelMissionNetTask.EventOnStop += OnDelegateCancelMissionAck;
 		delegateCancelMissionNetTask.Start();
 	}
@@ -260,9 +260,9 @@ public class DelegateDispatchDetailUITask : UITask
 	{
 		m_processingMissionList.Clear();
 		List<int> list = new List<int>();
-		foreach (ILBProcessingDelegateMissionBase item2 in GameStaticVar.gamePlayer._0024wPD())
+		foreach (ILBProcessingDelegateMissionBase item2 in GameStaticVar.gamePlayer._0024yQD())
 		{
-			int item = item2._0024uqD();
+			int item = item2._0024wrD();
 			if (!list.Contains(item))
 			{
 				list.Add(item);
@@ -270,7 +270,7 @@ public class DelegateDispatchDetailUITask : UITask
 			}
 		}
 		m_waitMissionList.Clear();
-		foreach (WaitCooperateDelegateMissionInfo item3 in GameStaticVar.gamePlayer._0024FqD())
+		foreach (WaitCooperateDelegateMissionInfo item3 in GameStaticVar.gamePlayer._0024HrD())
 		{
 			int id = item3.m_id;
 			if (!list.Contains(id))

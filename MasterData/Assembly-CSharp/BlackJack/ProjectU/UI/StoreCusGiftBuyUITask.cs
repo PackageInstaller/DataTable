@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class StoreCusGiftBuyUITask(string _1) : UITask(typeof(StoreCusGiftBuyUITask).Name)
+public sealed class StoreCusGiftBuyUITask(string p1) : UITask(typeof(StoreCusGiftBuyUITask).Name)
 {
 	private static string ParamStoreItemObj = "GiftStoreItem";
 
@@ -40,27 +40,27 @@ public sealed class StoreCusGiftBuyUITask(string _1) : UITask(typeof(StoreCusGif
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static StoreCusGiftBuyUITask StartTask(object _1, int[] _1, Func<int[], bool, string, bool> _1 = null)
+	public static StoreCusGiftBuyUITask StartTask(object p1, int[] p2, Func<int[], bool, string, bool> p3 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(StoreCusGiftBuyUITask).Name);
-		uIIntentCustom.SetParam(ParamStoreItemObj, _1);
-		uIIntentCustom.SetParam(ParamStoreItemSelIdx, _1);
-		uIIntentCustom.SetParam(ParamStoreItemOnBuy, _1);
+		uIIntentCustom.SetParam(ParamStoreItemObj, p1);
+		uIIntentCustom.SetParam(ParamStoreItemSelIdx, p2);
+		uIIntentCustom.SetParam(ParamStoreItemOnBuy, p3);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as StoreCusGiftBuyUITask;
 	}
 
 	protected override void UpdateView()
 	{
 		UIIntentCustom uIIntentCustom = m_currIntent as UIIntentCustom;
-		if (uIIntentCustom.TryGetParam(ParamStoreItemObj, out var ) &&  is GiftWareItemData)
+		if (uIIntentCustom.TryGetParam(ParamStoreItemObj, out var p) && p is GiftWareItemData)
 		{
-			object _2 = null;
-			uIIntentCustom.TryGetParam(ParamStoreItemSelIdx, out _2);
-			m_mainCtrl.ShowGift((GiftWareItemData), (int[])_2);
+			object p2 = null;
+			uIIntentCustom.TryGetParam(ParamStoreItemSelIdx, out p2);
+			m_mainCtrl.ShowGift((GiftWareItemData)p, (int[])p2);
 		}
-		if (uIIntentCustom.TryGetParam(ParamStoreItemOnBuy, out var _3))
+		if (uIIntentCustom.TryGetParam(ParamStoreItemOnBuy, out var p3))
 		{
-			m_mainCtrl.OnBuyConfirm = (Func<int[], bool, string, bool>)_3;
+			m_mainCtrl.OnBuyConfirm = (Func<int[], bool, string, bool>)p3;
 		}
 	}
 
@@ -83,11 +83,11 @@ public sealed class StoreCusGiftBuyUITask(string _1) : UITask(typeof(StoreCusGif
 
 	public void OnBuyRet()
 	{
-		m_mainCtrl.OnClose(Pause, _1: false);
+		m_mainCtrl.OnClose(Pause, p2: false);
 	}
 
-	public void OnCloseUI(UIControllerBase _1)
+	public void OnCloseUI(UIControllerBase p1)
 	{
-		m_mainCtrl.OnClose(Pause, _1: true);
+		m_mainCtrl.OnClose(Pause, p2: true);
 	}
 }

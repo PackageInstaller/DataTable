@@ -116,19 +116,19 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 
 	public event Action<ItemType, int, int> OnItemPath;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1, CharacterStargazingStepInfo _1, bool _1 = true)
+	public void UpdateView(int p1, CharacterStargazingStepInfo p2, bool p3 = true)
 	{
-		m_charId = _1;
-		m_actor = GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
-		m_stepInfo = _1;
+		m_charId = p1;
+		m_actor = GameStaticVar.gamePlayer._0024snD(p1) as StaticActor;
+		m_stepInfo = p2;
 		m_confStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(m_stepInfo.StepId);
-		if (_1)
+		if (p3)
 		{
 			InitLevel();
 		}
@@ -146,7 +146,7 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_itemPool.Setup(m_costGroup0.gameObject, m_content);
-		m_costGroup0.SetActiveSafely(_1: false);
+		m_costGroup0.SetActiveSafely(p2: false);
 		m_minusButton.onClick.AddListener(OnMinusClick);
 		m_addButton.onClick.AddListener(OnAddClick);
 		m_slider.onValueChanged.AddListener(OnProgressCb);
@@ -164,10 +164,10 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 
 	private void InitLevel()
 	{
-		int  = 0;
+		int p = 0;
 		m_minLevel = m_stepInfo.Level;
 		m_curLevel = m_minLevel;
-		for (int i = m_stepInfo.Level + 1; i <= m_confStepInfo.LevelNum && GameStaticVar.gamePlayer._0024fND(m_charId, m_stepInfo.StepId, i, out ); i++)
+		for (int i = m_stepInfo.Level + 1; i <= m_confStepInfo.LevelNum && GameStaticVar.gamePlayer._0024hOD(m_charId, m_stepInfo.StepId, i, out p); i++)
 		{
 			m_curLevel = i;
 		}
@@ -193,36 +193,36 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 		m_itemPool.Deactive();
 		foreach (ItemInfo confItem in m_confItems)
 		{
-			bool  = false;
-			DestinyOneGradeMatItemUIController destinyOneGradeMatItemUIController = m_itemPool.Allocate(out );
-			if ()
+			bool p = false;
+			DestinyOneGradeMatItemUIController destinyOneGradeMatItemUIController = m_itemPool.Allocate(out p);
+			if (p)
 			{
 				destinyOneGradeMatItemUIController.EventOnItemClick += OnItemClick;
 			}
-			int num = (int)BagUtilty.GetItemNum(confItem.ItemId, confItem.ItemType);
+			int p2 = (int)BagUtilty.GetItemNum(confItem.ItemId, confItem.ItemType);
 			if (confItem.ItemId == 405000033)
 			{
-				num = m_actor._0024LKd();
+				p2 = m_actor._0024NLd();
 			}
-			destinyOneGradeMatItemUIController.ShowView(confItem, num);
+			destinyOneGradeMatItemUIController.ShowView(confItem, p2);
 		}
 		RefreshOneKeyCompleteView();
 	}
 
 	private void RefreshOneKeyCompleteView()
 	{
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_OneKeyCompletionItemId3);
+		int p = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_OneKeyCompletionItemId3);
 		if ((bool)m_oneKeyCompletionView)
 		{
-			m_oneKeyCompletionView.Refresh(m_confItems, num);
+			m_oneKeyCompletionView.Refresh(m_confItems, p);
 		}
 	}
 
-	private void CalCostMat(int _1)
+	private void CalCostMat(int p1)
 	{
 		m_confItems.Clear();
-		ImmediateGradeUtils.CalculateDestinyMat(m_actor, m_stepInfo, _1, m_confItems);
-		m_confItems = BagItemHelper._0024pLB(m_confItems);
+		ImmediateGradeUtils.CalculateDestinyMat(m_actor, m_stepInfo, p1, m_confItems);
+		m_confItems = BagItemHelper._0024XmB(m_confItems);
 	}
 
 	private void ShowBasic()
@@ -236,30 +236,30 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 		m_curLevelText.text = m_stepInfo.Level.ToString();
 		m_numText.text = m_stepInfo.Level.ToString();
 		m_nameText.text = m_confStepInfo.Name;
-		m_group.SetActiveSafely(_1: false);
-		m_sideIcon.SetActiveSafely(_1: false);
+		m_group.SetActiveSafely(p2: false);
+		m_sideIcon.SetActiveSafely(p2: false);
 		m_defaultIcon.SetActiveSafely(flag);
-		m_amountGroup.SetActiveSafely(_1: true);
+		m_amountGroup.SetActiveSafely(p2: true);
 		if (!flag)
 		{
 			if (m_confStepInfo.StepType == StargazingStepType.StargazingStepType_Normal)
 			{
-				m_group.SetActiveSafely(_1: true);
+				m_group.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_sideIcon.SetActiveSafely(_1: true);
+				m_sideIcon.SetActiveSafely(p2: true);
 			}
 		}
 	}
 
 	private void ShowProp()
 	{
-		ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo = m_actor._0024TKd(m_stepInfo.StepId, m_minLevel);
-		ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo2 = m_actor._0024TKd(m_stepInfo.StepId, m_curLevel);
-		m_propItemCtrlLst.ForEach((DestinyOneGradePropItemUIController destinyOneGradePropItemUIController) =>
+		ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo = m_actor._0024VLd(m_stepInfo.StepId, m_minLevel);
+		ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo2 = m_actor._0024VLd(m_stepInfo.StepId, m_curLevel);
+		m_propItemCtrlLst.ForEach((DestinyOneGradePropItemUIController p2) =>
 		{
-			destinyOneGradePropItemUIController.SetActiveSafely(_1: false);
+			p2.SetActiveSafely(p2: false);
 		});
 		if (configDataCharacterStargazingLevelInfo2 == null)
 		{
@@ -267,34 +267,34 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 		}
 		else if (configDataCharacterStargazingLevelInfo2.Properties.Count > 0)
 		{
-			string[] array = ConfigDataUtils._0024MGb(configDataCharacterStargazingLevelInfo2.Descript2StrKey).Split('/');
+			string[] array = ConfigDataUtils._0024Shb(configDataCharacterStargazingLevelInfo2.Descript2StrKey).Split('/');
 			for (int num = 0; num < configDataCharacterStargazingLevelInfo2.Properties.Count; num++)
 			{
 				CommonPropertyInfo commonPropertyInfo = configDataCharacterStargazingLevelInfo2.Properties.get_Item(num);
-				int num2 = 0;
+				int p = 0;
 				if (configDataCharacterStargazingLevelInfo != null && configDataCharacterStargazingLevelInfo.Properties.Count > num)
 				{
-					num2 = configDataCharacterStargazingLevelInfo.Properties.get_Item(num).Value;
+					p = configDataCharacterStargazingLevelInfo.Properties.get_Item(num).Value;
 				}
 				ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)commonPropertyInfo.Id);
-				m_propItemCtrlLst.get_Item(num).ShowProperty(configDataPropertiesInfo, num2, commonPropertyInfo.Value, (configDataCharacterStargazingLevelInfo != null) ? array[num] : null, array[num]);
+				m_propItemCtrlLst.get_Item(num).ShowProperty(configDataPropertiesInfo, p, commonPropertyInfo.Value, (configDataCharacterStargazingLevelInfo != null) ? array[num] : null, array[num]);
 			}
 		}
 		else
 		{
-			m_propItemCtrlLst.get_Item(0).ShowProperty(null, 0, 0, (configDataCharacterStargazingLevelInfo != null) ? ConfigDataUtils._0024MGb(configDataCharacterStargazingLevelInfo.Descript2StrKey) : null, ConfigDataUtils._0024MGb(configDataCharacterStargazingLevelInfo2.Descript2StrKey));
+			m_propItemCtrlLst.get_Item(0).ShowProperty(null, 0, 0, (configDataCharacterStargazingLevelInfo != null) ? ConfigDataUtils._0024Shb(configDataCharacterStargazingLevelInfo.Descript2StrKey) : null, ConfigDataUtils._0024Shb(configDataCharacterStargazingLevelInfo2.Descript2StrKey));
 		}
 	}
 
-	private void OnItemClick(ItemInfo _1, int _1)
+	private void OnItemClick(ItemInfo p1, int p2)
 	{
 		if (OnItemPath != null)
 		{
-			OnItemPath(_1.ItemType, _1.ItemId, _1.Count);
+			OnItemPath(p1.ItemType, p1.ItemId, p1.Count);
 		}
 	}
 
-	private void OnSliderEndDrag(GameObject _1, PointerEventData _1)
+	private void OnSliderEndDrag(GameObject p1, PointerEventData p2)
 	{
 		UpdateBar();
 	}
@@ -313,7 +313,7 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 		bool flag = m_curLevel > m_minLevel;
 		m_confirmButton.GetComponent<CommonUIStateController>();
 		m_confirmButton.SetActiveSafely(flag);
-		bool flag2 = GameStaticVar.gamePlayer._0024fND(m_actor._0024MIC(), m_stepInfo.StepId, m_curLevel, out var _);
+		bool flag2 = GameStaticVar.gamePlayer._0024hOD(m_actor._0024IJC(), m_stepInfo.StepId, m_curLevel, out var _);
 		if (flag)
 		{
 			if (flag2)
@@ -345,9 +345,9 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 		}
 	}
 
-	private void OnProgressCb(float _1)
+	private void OnProgressCb(float p1)
 	{
-		int num = m_minLevel + Mathf.RoundToInt(_1 * (float)(m_maxLevel - m_minLevel));
+		int num = m_minLevel + Mathf.RoundToInt(p1 * (float)(m_maxLevel - m_minLevel));
 		if (num != m_curLevel)
 		{
 			m_curLevel = num;

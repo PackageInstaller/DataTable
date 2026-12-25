@@ -17,28 +17,28 @@ public class BattleSceneGBuf : SceneActorBase
 
 	public override ActorType ActorType => ActorType.GroundBuf;
 
-	public override void Initialize(BattleActorInfo _1, bool _1 = true)
+	public override void Initialize(BattleActorInfo p1, bool p2 = true)
 	{
 		m_colliderFlagComponent = GetComponent<ColliderFlagComponent>();
-		base.Initialize(_1);
+		base.Initialize(p1);
 		SceneActorMaterialHandle.EventOnValueChange += EventOnChangeMaterial;
 		SceneActorMaterialHandle.IsActionEnd = false;
 		m_battleSceneUnitMaterialSet = GetComponent<BattleSceneUnitMaterialSet>();
 		UpdateTeamCampInfo();
-		ShowOrHideActor(_1.IsVisible, _1: true);
+		ShowOrHideActor(p1.IsVisible, p2: true);
 	}
 
 	public override void UnInitialize()
 	{
 		m_location = BattleActorInfo.Location;
-		Action action = () =>
+		Action p = () =>
 		{
 			if (BattleSceneActorManager.Instance != null)
 			{
 				BattleSceneActorManager.Instance.UpdateOtherActorPhysicsHeight(m_location);
 			}
 		};
-		Singleton<TimerManager>.Instance.Start(0f, action);
+		Singleton<TimerManager>.Instance.Start(0f, p);
 		base.UnInitialize();
 		if (m_battleSceneUnitMaterialSet != null)
 		{
@@ -57,23 +57,23 @@ public class BattleSceneGBuf : SceneActorBase
 		base.UnInitMaterialHandle();
 	}
 
-	public void EventOnChangeMaterial(SceneActorMaterialHandle.ActorMaterialType _1, float _1, params object[] _1)
+	public void EventOnChangeMaterial(SceneActorMaterialHandle.ActorMaterialType p1, float p2, params object[] p3)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case SceneActorMaterialHandle.ActorMaterialType.Normal:
 		case SceneActorMaterialHandle.ActorMaterialType.Black:
-			ShowOrHideActor(true, false);
+			ShowOrHideActor(p1: true);
 			break;
 		case SceneActorMaterialHandle.ActorMaterialType.Transparent:
-			ShowOrHideActor(false, false);
+			ShowOrHideActor(p1: false);
 			break;
 		}
 	}
 
-	public override void ShowOrHideActor(bool _1, bool _1 = false)
+	public override void ShowOrHideActor(bool p1, bool p2 = false)
 	{
-		bool flag = _1 && IsVisible;
+		bool flag = p1 && IsVisible;
 		if (gameObject.activeInHierarchy != flag)
 		{
 			gameObject.SetActiveSafely(flag);

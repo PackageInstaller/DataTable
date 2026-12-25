@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class ClimbTowerTalentInfo
 {
 	[CompilerGenerated]
-	private int _0024hDA;
+	private int _0024zDA;
 
 	[CompilerGenerated]
-	private int _0024HDA;
+	private int _0024ZDA;
 
 	public HashSet<int> UnlockedIds = new HashSet<int>();
 
@@ -18,12 +18,12 @@ public class ClimbTowerTalentInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hDA;
+			return _0024zDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hDA = value;
+			_0024zDA = value;
 		}
 	}
 
@@ -32,18 +32,18 @@ public class ClimbTowerTalentInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HDA;
+			return _0024ZDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HDA = value;
+			_0024ZDA = value;
 		}
 	}
 
 	public int TotalGotTalentPoints => TalentPoints + UsedTalentPoints;
 
-	public void _0024kGb()
+	public void _0024qhb()
 	{
 		TalentPoints = 0;
 		UsedTalentPoints = 0;

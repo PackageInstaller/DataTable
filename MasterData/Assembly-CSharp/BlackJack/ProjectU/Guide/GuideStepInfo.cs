@@ -16,9 +16,9 @@ public class GuideStepInfo
 
 	public GameFunctionType gameFuncType => m_funcType;
 
-	public GuideStepInfo(ConfigDataUserGuideStep _1)
+	public GuideStepInfo(ConfigDataUserGuideStep p1)
 	{
-		m_config = _1;
+		m_config = p1;
 		if (m_config.TriggerActionType == UserGuideTriggerActionType.UserGuideTriggerActionType_NewFuncOpen && m_config.TriggerActionParamList.Count > 0)
 		{
 			m_funcType = GuideActionNewFuncOpen.GetFuncType(m_config.TriggerActionParamList.get_Item(0));

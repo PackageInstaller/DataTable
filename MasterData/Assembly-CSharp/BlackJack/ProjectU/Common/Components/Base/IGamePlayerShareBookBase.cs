@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerShareBookBase
 {
-	IEnumerable<int> _0024izD();
+	IEnumerable<int> _0024kae();
 
-	IEnumerable<int> _0024IzD();
+	IEnumerable<int> _0024Kae();
 
-	bool _0024jzD(int _1);
+	bool _0024lae(int p1);
 
-	int _0024JzD(int _1);
+	int _0024Lae(int p1);
 }

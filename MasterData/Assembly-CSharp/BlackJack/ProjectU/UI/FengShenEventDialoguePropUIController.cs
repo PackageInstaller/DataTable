@@ -43,13 +43,13 @@ public class FengShenEventDialoguePropUIController : UIControllerBase
 		m_moraleCtrl.UpdateItem();
 	}
 
-	public void PlayPropChangeEffect(int _1, int _1, Action _1)
+	public void PlayPropChangeEffect(int p1, int p2, Action p3)
 	{
 		List<int> list = new List<int>();
-		ConfigDataFengShenMapEventInfo configDataFengShenMapEventInfo = ConfigDataLoader.Instance.GetConfigDataFengShenMapEventInfo(_1);
-		if (configDataFengShenMapEventInfo.DialogSelectedEffects.IsIndexValid(_1))
+		ConfigDataFengShenMapEventInfo configDataFengShenMapEventInfo = ConfigDataLoader.Instance.GetConfigDataFengShenMapEventInfo(p1);
+		if (configDataFengShenMapEventInfo.DialogSelectedEffects.IsIndexValid(p2))
 		{
-			ConfigDataFengShenEffectGroupInfo configDataFengShenEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(configDataFengShenMapEventInfo.DialogSelectedEffects.get_Item(_1));
+			ConfigDataFengShenEffectGroupInfo configDataFengShenEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(configDataFengShenMapEventInfo.DialogSelectedEffects.get_Item(p2));
 			if (configDataFengShenEffectGroupInfo != null)
 			{
 				list.AddRange(configDataFengShenEffectGroupInfo.EffectIds);
@@ -76,14 +76,14 @@ public class FengShenEventDialoguePropUIController : UIControllerBase
 		}
 		if (num2 < float.Epsilon)
 		{
-			_1?.Invoke();
+			p3?.Invoke();
 			return;
 		}
 		if (m_endAction != null)
 		{
 			m_endAction();
 		}
-		m_endAction = _1;
+		m_endAction = p3;
 		CancelInvoke("OnTimeUpEnd");
 		Invoke("OnTimeUpEnd", num2);
 	}

@@ -13,23 +13,23 @@ public class DramaHideSceneGameObject : DramaBase
 
 	private bool m_wasActive;
 
-	public override bool TryGet(string _1, ref float _1)
+	public override bool TryGet(string p1, ref float p2)
 	{
-		if (_1 == "Duration")
+		if (p1 == "Duration")
 		{
-			_1 = m_duration;
+			p2 = m_duration;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, float _1)
+	public override void Set(string p1, float p2)
 	{
-		if (_1 == "Duration")
+		if (p1 == "Duration")
 		{
-			m_duration = _1;
+			m_duration = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -51,16 +51,16 @@ public class DramaHideSceneGameObject : DramaBase
 		else
 		{
 			m_wasActive = m_sceneGameObject.activeSelf;
-			m_sceneGameObject.SetActiveSafely(_1: false);
+			m_sceneGameObject.SetActiveSafely(p2: false);
 		}
 		base.OnStart();
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		if (!IsEnd())
 		{
-			m_duration -= _1;
+			m_duration -= p1;
 			if (m_duration <= 0f)
 			{
 				mbCheckEnd = true;

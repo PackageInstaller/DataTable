@@ -79,38 +79,38 @@ public class SouShenCardGroupSelectUIController : UIControllerBase
 		m_groupScroll.PreLoadLength = m_groupPrefab.GetComponent<LayoutElement>().preferredHeight + 2f;
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanelInfo(bool _1, bool _1 = false)
+	public void UpdatePanelInfo(bool p1, bool p2 = false)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			m_groupLst.Clear();
-			m_groupLst.AddRange(projectUPlayerContext.GamePlayer._0024AEe());
+			m_groupLst.AddRange(projectUPlayerContext.GamePlayer._0024jFe());
 			m_groupLst.Sort((SouShenCardGroupInfo souShenCardGroupInfo, SouShenCardGroupInfo souShenCardGroupInfo2) => souShenCardGroupInfo.SortId - souShenCardGroupInfo2.SortId);
-			UpdatePanelView(_1, _1);
+			UpdatePanelView(p1, p2);
 		}
 	}
 
-	private void UpdatePanelView(bool _1, bool _1 = false)
+	private void UpdatePanelView(bool p1, bool p2 = false)
 	{
 		m_groupScroll.totalCount = m_groupLst.Count;
-		if (_1)
+		if (p2)
 		{
-			int num = ((m_groupLst.Count > 0) ? (m_groupLst.Count - 1) : 0);
-			m_groupScroll.RefillCells(num);
+			int p3 = ((m_groupLst.Count > 0) ? (m_groupLst.Count - 1) : 0);
+			m_groupScroll.RefillCells(p3);
 			m_groupScroll.verticalNormalizedPosition = 0f;
 		}
 		else
 		{
 			float verticalNormalizedPosition = m_groupScroll.verticalNormalizedPosition;
-			int num2 = ((!_1) ? m_groupScroll.StartItemIndex : 0);
-			num2 = ((m_groupLst.Count > num2) ? num2 : 0);
-			m_groupScroll.RefillCells(num2, _1);
-			if (!_1)
+			int num = ((!p1) ? m_groupScroll.StartItemIndex : 0);
+			num = ((m_groupLst.Count > num) ? num : 0);
+			m_groupScroll.RefillCells(num, p1);
+			if (!p1)
 			{
 				m_groupScroll.verticalNormalizedPosition = verticalNormalizedPosition;
 			}
@@ -118,33 +118,33 @@ public class SouShenCardGroupSelectUIController : UIControllerBase
 		m_contentCtrl.SetToUIStateExtra((m_groupLst.Count > 0) ? "Normal" : "Empty");
 	}
 
-	private void OnGroupPoolObjectCreated(string _1, GameObject _1)
+	private void OnGroupPoolObjectCreated(string p1, GameObject p2)
 	{
-		SouShenCardGroupSelectItemUIController souShenCardGroupSelectItemUIController = GameObjectUtility.AddControllerToGameObject<SouShenCardGroupSelectItemUIController>(_1);
+		SouShenCardGroupSelectItemUIController souShenCardGroupSelectItemUIController = GameObjectUtility.AddControllerToGameObject<SouShenCardGroupSelectItemUIController>(p2);
 		souShenCardGroupSelectItemUIController.Init(souShenCardGroupSelectItemUIController);
 		souShenCardGroupSelectItemUIController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(souShenCardGroupSelectItemUIController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnItemNeedFill));
 		souShenCardGroupSelectItemUIController.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(souShenCardGroupSelectItemUIController.EventOnUIItemClick, new Action<UIControllerBase>(OnItemClick));
 		souShenCardGroupSelectItemUIController.EventOnUIItemEditClick = OnItemEditClick;
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		SouShenCardGroupSelectItemUIController souShenCardGroupSelectItemUIController = _1 as SouShenCardGroupSelectItemUIController;
+		SouShenCardGroupSelectItemUIController souShenCardGroupSelectItemUIController = p1 as SouShenCardGroupSelectItemUIController;
 		souShenCardGroupSelectItemUIController.UpdateView(m_groupLst.get_Item(souShenCardGroupSelectItemUIController.ItemIndex));
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
-		SouShenCardGroupSelectItemUIController souShenCardGroupSelectItemUIController = _1 as SouShenCardGroupSelectItemUIController;
+		SouShenCardGroupSelectItemUIController souShenCardGroupSelectItemUIController = p1 as SouShenCardGroupSelectItemUIController;
 		if (EventOnSelectGroup != null)
 		{
 			EventOnSelectGroup(souShenCardGroupSelectItemUIController.GroupId);
 		}
 	}
 
-	private void OnItemEditClick(UIControllerBase _1)
+	private void OnItemEditClick(UIControllerBase p1)
 	{
-		SouShenCardGroupSelectItemUIController souShenCardGroupSelectItemUIController = _1 as SouShenCardGroupSelectItemUIController;
+		SouShenCardGroupSelectItemUIController souShenCardGroupSelectItemUIController = p1 as SouShenCardGroupSelectItemUIController;
 		m_selectGroupId = souShenCardGroupSelectItemUIController.GroupId;
 		m_editPanelCtrl.ShowAllButton();
 		if (souShenCardGroupSelectItemUIController.ItemIndex == 0)
@@ -155,7 +155,7 @@ public class SouShenCardGroupSelectUIController : UIControllerBase
 		{
 			m_editPanelCtrl.HideButton(1);
 		}
-		Vector3 vector = m_editTrans.worldToLocalMatrix.MultiplyPoint3x4(_1.transform.position);
+		Vector3 vector = m_editTrans.worldToLocalMatrix.MultiplyPoint3x4(p1.transform.position);
 		m_editPanelCtrl.Show(new Vector2(vector.x - 470f, vector.y + 200f));
 	}
 
@@ -168,14 +168,14 @@ public class SouShenCardGroupSelectUIController : UIControllerBase
 	{
 		int selectGroupId = m_selectGroupId;
 		m_editPanelCtrl.Close();
-		MoveItem(selectGroupId, _1: true);
+		MoveItem(selectGroupId, p2: true);
 	}
 
 	private void OnMoveDownBtnClick()
 	{
 		int selectGroupId = m_selectGroupId;
 		m_editPanelCtrl.Close();
-		MoveItem(selectGroupId, _1: false);
+		MoveItem(selectGroupId, p2: false);
 	}
 
 	private void OnDelBtnClick()
@@ -198,24 +198,24 @@ public class SouShenCardGroupSelectUIController : UIControllerBase
 		}
 	}
 
-	private void MoveItem(int _1, bool _1)
+	private void MoveItem(int p1, bool p2)
 	{
 		int num = -1;
 		SouShenCardGroupInfo souShenCardGroupInfo = null;
 		for (int i = 0; i < m_groupLst.Count; i++)
 		{
-			if (_1 == m_groupLst.get_Item(i).GroupId)
+			if (p1 == m_groupLst.get_Item(i).GroupId)
 			{
 				num = i;
 				souShenCardGroupInfo = m_groupLst.get_Item(i);
 				break;
 			}
 		}
-		if (num < 0 || ((num == 0) & _1) || (num == m_groupLst.Count - 1 && !_1) || IsMovingItem())
+		if (num < 0 || ((num == 0) & p2) || (num == m_groupLst.Count - 1 && !p2) || IsMovingItem())
 		{
 			return;
 		}
-		int index = (_1 ? (num - 1) : (num + 1));
+		int index = (p2 ? (num - 1) : (num + 1));
 		SouShenCardGroupInfo souShenCardGroupInfo2 = m_groupLst.get_Item(index);
 		SouShenCardGroupSelectItemUIController switchItem = null;
 		SouShenCardGroupSelectItemUIController switchToItem = null;
@@ -277,7 +277,7 @@ public class SouShenCardGroupSelectUIController : UIControllerBase
 		m_groupScroll.content.GetComponent<ContentSizeFitter>().enabled = true;
 		m_groupScroll.content.GetComponent<VerticalLayoutGroup>().enabled = true;
 		m_groupScroll.enabled = true;
-		UpdatePanelView(false, false);
+		UpdatePanelView(p1: false);
 	}
 
 	private bool IsMovingItem()

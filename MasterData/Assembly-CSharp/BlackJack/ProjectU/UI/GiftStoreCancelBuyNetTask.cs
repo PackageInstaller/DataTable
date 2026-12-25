@@ -7,9 +7,9 @@ public class GiftStoreCancelBuyNetTask : NetWorkTaskBase
 {
 	private int m_giftStoreItemId;
 
-	public GiftStoreCancelBuyNetTask(int _1)
+	public GiftStoreCancelBuyNetTask(int p1)
 	{
-		m_giftStoreItemId = _1;
+		m_giftStoreItemId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public class GiftStoreCancelBuyNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendGiftStoreCancelBuyReq(m_giftStoreItemId);
 	}
 
-	protected void OnGiftStoreCancelBuyStoreItemAck(int _1, int _1)
+	protected void OnGiftStoreCancelBuyStoreItemAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 }

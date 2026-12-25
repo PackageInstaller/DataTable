@@ -105,7 +105,7 @@ public class BotGameFormationUIController : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(gameObject);
 		GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(gameObject);
 		m_easyObjectPool.GetPoolInfoByName("Item").prefab = gameObject;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
 		int num = 0;
@@ -114,10 +114,10 @@ public class BotGameFormationUIController : UIControllerBase
 		{
 			if (num >= m_actorSignList.Count)
 			{
-				child.SetActiveSafely(_1: false);
+				child.SetActiveSafely(p2: false);
 				break;
 			}
-			child.SetActiveSafely(_1: true);
+			child.SetActiveSafely(p2: true);
 			BotGameFormationEnumItemUIController botGameFormationEnumItemUIController = GameObjectUtility.AddControllerToGameObject<BotGameFormationEnumItemUIController>(child);
 			botGameFormationEnumItemUIController.Init((int)m_actorSignList.get_Item(num));
 			botGameFormationEnumItemUIController.EventOnItemClick += OnActorSignItemClick;
@@ -130,10 +130,10 @@ public class BotGameFormationUIController : UIControllerBase
 		{
 			if (num >= m_careerTypeList.Count)
 			{
-				child2.SetActiveSafely(_1: false);
+				child2.SetActiveSafely(p2: false);
 				break;
 			}
-			child2.SetActiveSafely(_1: true);
+			child2.SetActiveSafely(p2: true);
 			BotGameFormationEnumItemUIController botGameFormationEnumItemUIController2 = GameObjectUtility.AddControllerToGameObject<BotGameFormationEnumItemUIController>(child2);
 			botGameFormationEnumItemUIController2.Init((int)m_careerTypeList.get_Item(num));
 			botGameFormationEnumItemUIController2.EventOnItemClick += OnCareerTypeItemClick;
@@ -143,11 +143,11 @@ public class BotGameFormationUIController : UIControllerBase
 		m_nameGroupCtrl = BotGameFormationNameGroupUIController.CreatePrefab(m_nameRoot.transform);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("Item" != _1))
+		if (!("Item" != p1))
 		{
-			CharacterListItemUIController component = _1.GetComponent<CharacterListItemUIController>();
+			CharacterListItemUIController component = p2.GetComponent<CharacterListItemUIController>();
 			component.BindFields();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnItemNeedFill);
@@ -156,44 +156,44 @@ public class BotGameFormationUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(ActorSign _1, CareerType _1, List<int> _1, List<int> _1, bool _1)
+	public void UpdatePanel(ActorSign p1, CareerType p2, List<int> p3, List<int> p4, bool p5, ICollection<int> p6)
 	{
-		m_charList = _1;
-		m_selectedCharIdList = _1;
+		m_charList = p3;
+		m_selectedCharIdList = p4;
 		foreach (BotGameFormationEnumItemUIController actorSignCtrl in m_actorSignCtrlList)
 		{
-			actorSignCtrl.UpdateItem((int)_1);
+			actorSignCtrl.UpdateItem((int)p1);
 		}
 		foreach (BotGameFormationEnumItemUIController careerTypeCtrl in m_careerTypeCtrlList)
 		{
-			careerTypeCtrl.UpdateItem((int)_1);
+			careerTypeCtrl.UpdateItem((int)p2);
 		}
-		if (_1)
+		if (p5)
 		{
-			m_scrollView.totalCount = _1.Count;
+			m_scrollView.totalCount = p3.Count;
 			m_scrollView.RefillCells();
 		}
 		else
 		{
-			m_scrollView.RefillCells(m_scrollView.StartItemIndex, _1: false);
+			m_scrollView.RefillCells(m_scrollView.StartItemIndex, p2: false);
 		}
-		m_nameGroupCtrl.UpdatePanel(m_selectedCharIdList);
-		m_countStateCtrl.SetToUIStateExtra((_1.Count > 0) ? "Normal" : "None");
+		m_nameGroupCtrl.UpdatePanel(m_selectedCharIdList, p6);
+		m_countStateCtrl.SetToUIStateExtra((p3.Count > 0) ? "Normal" : "None");
 		if (m_gameModeTagObj != null)
 		{
-			bool flag = BotGameUtility.IsOldWorldMode(GameStaticVar.gamePlayer._0024UkD().EntryId);
-			m_gameModeTagObj.SetActiveSafely(flag && _1.Count == 0);
+			bool flag = BotGameUtility.IsOldWorldMode(GameStaticVar.gamePlayer._0024WlD().EntryId);
+			m_gameModeTagObj.SetActiveSafely(flag && p3.Count == 0);
 		}
 	}
 
 	public void UpdateTime()
 	{
-		DateTime dateTime = GameStaticVar.gamePlayer._0024UkD()._0024Tfb();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024WlD()._0024ZFb();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (dateTime > currServerTime)
 		{
@@ -201,55 +201,55 @@ public class BotGameFormationUIController : UIControllerBase
 		}
 		else
 		{
-			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleStageEndTip));
 		}
 	}
 
-	protected virtual void OnItemNeedFill(UIControllerBase _1)
+	protected virtual void OnItemNeedFill(UIControllerBase p1)
 	{
-		CharacterListItemUIController characterListItemUIController = _1 as CharacterListItemUIController;
+		CharacterListItemUIController characterListItemUIController = p1 as CharacterListItemUIController;
 		if (!(characterListItemUIController == null))
 		{
 			int valueSafely = m_charList.GetValueSafely(characterListItemUIController.ItemIndex(), 0);
 			if (valueSafely > 0)
 			{
-				CharacterShowInfo characterShowInfo = new CharacterShowInfo(GameStaticVar.gamePlayer._0024qmD(valueSafely) as StaticActor);
-				characterListItemUIController.Initialize(characterShowInfo, 0, CharacterListItemUIController.CharacterListItemType.MonterRiver);
-				characterListItemUIController.SetCheckBtnActive(_1: true);
+				CharacterShowInfo p2 = new CharacterShowInfo(GameStaticVar.gamePlayer._0024snD(valueSafely) as StaticActor);
+				characterListItemUIController.Initialize(p2, 0, CharacterListItemUIController.CharacterListItemType.MonterRiver);
+				characterListItemUIController.SetCheckBtnActive(p1: true);
 				characterListItemUIController.SetSelect(m_selectedCharIdList.Contains(valueSafely));
 			}
 		}
 	}
 
-	private void OnHeroItemClick(CharacterListItemUIController _1)
+	private void OnHeroItemClick(CharacterListItemUIController p1)
 	{
 		if (EventOnHeroItemClick != null)
 		{
-			EventOnHeroItemClick(_1.ShowInfo.m_confInfo.ID);
+			EventOnHeroItemClick(p1.ShowInfo.m_confInfo.ID);
 		}
 	}
 
-	private void OnHeroItemCheckButtonClick(CharacterListItemUIController _1)
+	private void OnHeroItemCheckButtonClick(CharacterListItemUIController p1)
 	{
 		if (EventOnHeroItemCheckButtonClick != null)
 		{
-			EventOnHeroItemCheckButtonClick(_1.ShowInfo.m_confInfo.ID);
+			EventOnHeroItemCheckButtonClick(p1.ShowInfo.m_confInfo.ID);
 		}
 	}
 
-	private void OnActorSignItemClick(int _1)
+	private void OnActorSignItemClick(int p1)
 	{
 		if (EventOnActorSignItemClick != null)
 		{
-			EventOnActorSignItemClick((ActorSign)_1);
+			EventOnActorSignItemClick((ActorSign)p1);
 		}
 	}
 
-	private void OnCareerTypeItemClick(int _1)
+	private void OnCareerTypeItemClick(int p1)
 	{
 		if (EventOnCareerTypeItemClick != null)
 		{
-			EventOnCareerTypeItemClick((CareerType)_1);
+			EventOnCareerTypeItemClick((CareerType)p1);
 		}
 	}
 }

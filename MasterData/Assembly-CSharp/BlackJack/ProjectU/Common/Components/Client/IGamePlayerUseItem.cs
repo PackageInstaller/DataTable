@@ -6,5 +6,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerUseItem : IGamePlayerUseItemBase
 {
-	bool _0024iDD(ItemType _1, int _1, long _1, int _1, List<int> _1, bool _1, GameFunctionType _1, string _1);
+	bool _0024kED(ItemType p1, int p2, long p3, int p4, List<int> p5, bool p6, GameFunctionType p7, string p8);
 }

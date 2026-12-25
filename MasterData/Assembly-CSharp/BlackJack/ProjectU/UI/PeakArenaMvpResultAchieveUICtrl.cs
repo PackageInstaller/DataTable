@@ -14,13 +14,13 @@ public class PeakArenaMvpResultAchieveUICtrl : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_text;
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		if (_1 < 0)
+		if (p1 < 0)
 		{
 			return;
 		}
-		ConfigDataPeakArenaAchieveTagInfo configDataPeakArenaAchieveTagInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaAchieveTagInfo(_1);
+		ConfigDataPeakArenaAchieveTagInfo configDataPeakArenaAchieveTagInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaAchieveTagInfo(p1);
 		if (configDataPeakArenaAchieveTagInfo != null)
 		{
 			m_text.SetTextSafely(configDataPeakArenaAchieveTagInfo.TagContent);

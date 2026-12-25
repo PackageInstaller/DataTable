@@ -75,12 +75,12 @@ public class FaBaoSkillItemUIController : UIControllerBase
 			int val = 0;
 			if (FaBaoSkill != null)
 			{
-				val = FaBaoSkill._0024YsC();
+				val = FaBaoSkill._0024xtC();
 			}
 			int val2 = 0;
 			if (BattleStaticVar.hostTeam != null)
 			{
-				val2 = BattleStaticVar.hostTeam._0024suC();
+				val2 = BattleStaticVar.hostTeam._0024SvC();
 			}
 			return Math.Max(val, val2);
 		}
@@ -117,12 +117,12 @@ public class FaBaoSkillItemUIController : UIControllerBase
 		m_currentFaBaoSkillEnergyCost = int.MaxValue;
 	}
 
-	public void UpdateBaseInfo(IFaBaoActor _1, bool _1, int _1)
+	public void UpdateBaseInfo(IFaBaoActor p1, bool p2, int p3)
 	{
 		BattleFaBaoHelper.DebugLogError("FaBaoSkillItemUIController.UpdateBaseInfo");
-		FaBaoActor = _1;
-		m_isUnLock = _1;
-		m_currentUnLockFaBaoSlotCount = _1;
+		FaBaoActor = p1;
+		m_isUnLock = p2;
+		m_currentUnLockFaBaoSlotCount = p3;
 		m_currentFaBaoSkillEnergyCost = int.MaxValue;
 		gameObject.SetActiveSafely(m_isUnLock);
 		m_isEmpty = true;
@@ -133,29 +133,29 @@ public class FaBaoSkillItemUIController : UIControllerBase
 		if (FaBaoActor != null)
 		{
 			m_isEmpty = false;
-			ActorInfo = BattleActorInfoManager.Instance.GetFaBaoActorInfo(FaBaoActor._0024RNC());
+			ActorInfo = BattleActorInfoManager.Instance.GetFaBaoActorInfo(FaBaoActor._0024qOC());
 			if (ActorInfo != null && ActorInfo.PositiveSkills.Count > 0)
 			{
 				FaBaoSkill = ActorInfo.PositiveSkills.get_Item(0).Skill;
 			}
-			_1._0024uNC(out var _2, out var _3);
-			if (_3 != null)
+			p1._0024SOC(out var p4, out var p5);
+			if (p5 != null)
 			{
-				m_iconImage.sprite = AssetUtility.GetSprite(_2.Icon);
-				int num = (m_currentFaBaoSkillEnergyCost = BattleHelper._0024evb(_3, _2, FaBaoCustomizeType.SkillConsume));
+				m_iconImage.sprite = AssetUtility.GetSprite(p4.Icon);
+				int num = (m_currentFaBaoSkillEnergyCost = BattleHelper._0024LVb(p5, p4, FaBaoCustomizeType.SkillConsume));
 				m_powerCastText.text = num.ToString();
 			}
 		}
 		m_iconImage.SetActiveSafely(!m_isEmpty);
 	}
 
-	public void UpdateBaseInfo(BattleActorFaBao _1, bool _1, int _1)
+	public void UpdateBaseInfo(BattleActorFaBao p1, bool p2, int p3)
 	{
 		BattleFaBaoHelper.DebugLogError("FaBaoSkillItemUIController.UpdateBaseInfo");
-		BattleActorFaBao = _1;
+		BattleActorFaBao = p1;
 		FaBaoActor = null;
-		m_isUnLock = _1;
-		m_currentUnLockFaBaoSlotCount = _1;
+		m_isUnLock = p2;
+		m_currentUnLockFaBaoSlotCount = p3;
 		m_currentFaBaoSkillEnergyCost = int.MaxValue;
 		gameObject.SetActiveSafely(m_isUnLock);
 		m_isEmpty = true;
@@ -171,20 +171,20 @@ public class FaBaoSkillItemUIController : UIControllerBase
 			{
 				FaBaoSkill = ActorInfo.PositiveSkills.get_Item(0).Skill;
 			}
-			BattleActorFaBao._0024pfC()._0024uNC(out var _2, out var _3);
-			if (_3 != null)
+			BattleActorFaBao._0024KgC()._0024SOC(out var p4, out var p5);
+			if (p5 != null)
 			{
-				m_iconImage.sprite = AssetUtility.GetSprite(_2.Icon);
-				int num = (m_currentFaBaoSkillEnergyCost = BattleHelper._0024evb(_3, _2, FaBaoCustomizeType.SkillConsume));
+				m_iconImage.sprite = AssetUtility.GetSprite(p4.Icon);
+				int num = (m_currentFaBaoSkillEnergyCost = BattleHelper._0024LVb(p5, p4, FaBaoCustomizeType.SkillConsume));
 				m_powerCastText.text = num.ToString();
 			}
 		}
 		m_iconImage.SetActiveSafely(!m_isEmpty);
 	}
 
-	public void UpdateDynamicInfo(int _1)
+	public void UpdateDynamicInfo(int p1)
 	{
-		m_currentTotalPowerEnergy = _1;
+		m_currentTotalPowerEnergy = p1;
 		if (FaBaoActor != null || BattleActorFaBao != null)
 		{
 			int faBaoSkillCd = FaBaoSkillCd;
@@ -195,42 +195,42 @@ public class FaBaoSkillItemUIController : UIControllerBase
 		else
 		{
 			m_powerCastText.text = "";
-			m_cdText.SetActiveSafely(_1: false);
+			m_cdText.SetActiveSafely(p2: false);
 		}
 		m_skillParentRoot.SetToUIStateExtra(m_isEmpty ? "Empty" : "Normal");
 		UpdateSkillActiveState();
 	}
 
-	public void ExpandOrShrinkUI(bool _1, bool _1, bool _1)
+	public void ExpandOrShrinkUI(bool p1, bool p2, bool p3)
 	{
 		if (m_isUnLock)
 		{
-			m_isExpand = _1;
+			m_isExpand = p1;
 			m_cdText.SetActiveSafely(!m_isEmpty && FaBaoSkillCd > 0);
-			m_numUIState.SetToUIStateExtra((m_isExpand && !m_isEmpty) ? "Show" : "Close", _1, _1);
+			m_numUIState.SetToUIStateExtra((m_isExpand && !m_isEmpty) ? "Show" : "Close", p2, p3);
 			m_skillButton.SetActiveSafely(m_isExpand);
 			switch (m_currentUnLockFaBaoSlotCount)
 			{
 			case 1:
-				m_posChangeState.SetToUIStateExtra(_1 ? "1/1Expand" : "1/1Shrink", _1, _1);
+				m_posChangeState.SetToUIStateExtra(p1 ? "1/1Expand" : "1/1Shrink", p2, p3);
 				break;
 			case 2:
-				m_posChangeState.SetToUIStateExtra(_1 ? "1/2Expand" : "1/2Shrink", _1, _1);
+				m_posChangeState.SetToUIStateExtra(p1 ? "1/2Expand" : "1/2Shrink", p2, p3);
 				break;
 			case 3:
-				m_posChangeState.SetToUIStateExtra(_1 ? "1/3Expand" : "1/3Shrink", _1, _1);
+				m_posChangeState.SetToUIStateExtra(p1 ? "1/3Expand" : "1/3Shrink", p2, p3);
 				break;
 			}
 			UpdateSkillActiveState();
 		}
 	}
 
-	public void UpdateGreyState(bool _1)
+	public void UpdateGreyState(bool p1)
 	{
 		if (m_isUnLock && !m_isEmpty)
 		{
-			m_iconImageUIState.SetToUIStateExtra(_1 ? "Grey" : "Activate");
-			m_numGroup.SetToUIStateExtra(_1 ? "Grey" : "Normal");
+			m_iconImageUIState.SetToUIStateExtra(p1 ? "Grey" : "Activate");
+			m_numGroup.SetToUIStateExtra(p1 ? "Grey" : "Normal");
 		}
 	}
 
@@ -238,37 +238,37 @@ public class FaBaoSkillItemUIController : UIControllerBase
 	{
 		if (m_isUnLock)
 		{
-			bool flag = !m_isEmpty && FaBaoSkillCd == 0 && m_currentTotalPowerEnergy >= m_currentFaBaoSkillEnergyCost;
-			m_glow.SetActiveSafely(flag);
-			m_breatheLight.SetActiveSafely(flag);
+			bool p = !m_isEmpty && FaBaoSkillCd == 0 && m_currentTotalPowerEnergy >= m_currentFaBaoSkillEnergyCost;
+			m_glow.SetActiveSafely(p);
+			m_breatheLight.SetActiveSafely(p);
 		}
 		else
 		{
-			m_glow.SetActiveSafely(_1: false);
-			m_breatheLight.SetActiveSafely(_1: false);
+			m_glow.SetActiveSafely(p2: false);
+			m_breatheLight.SetActiveSafely(p2: false);
 		}
 	}
 
-	private bool CanUseSkill(ISkill _1, out int _1)
+	private bool CanUseSkill(ISkill p1, out int p2)
 	{
 		bool result = false;
-		if (BattleStaticVar.hostTeam._0024suC() > 0)
+		if (BattleStaticVar.hostTeam._0024SvC() > 0)
 		{
-			_1 = 1027;
+			p2 = 1027;
 		}
-		else if (_1 == null)
+		else if (p1 == null)
 		{
 			Debug.LogError("FaBaoSkillItemUIController.CanUseSkill  skill == null");
-			_1 = int.MinValue;
+			p2 = int.MinValue;
 		}
-		else if (ActorInfo._0024MTb(_1._0024XsC(), out _1))
+		else if (ActorInfo._0024uub(p1._0024wtC(), out p2))
 		{
 			result = true;
 		}
 		return result;
 	}
 
-	private void OnSkillButtonClick(UIControllerBase _1)
+	private void OnSkillButtonClick(UIControllerBase p1)
 	{
 		BattleFaBaoHelper.DebugLogError("FaBaoSkillItemUIController.OnSkillButtonClick");
 		if (!m_isUnLock || m_isEmpty)
@@ -280,7 +280,7 @@ public class FaBaoSkillItemUIController : UIControllerBase
 			m_clickInvokeFlag = true;
 			return;
 		}
-		if (CanUseSkill(FaBaoSkill, out var _2))
+		if (CanUseSkill(FaBaoSkill, out var p2))
 		{
 			if (EventOnSkillButtonClick != null)
 			{
@@ -288,7 +288,7 @@ public class FaBaoSkillItemUIController : UIControllerBase
 			}
 			return;
 		}
-		switch (_2)
+		switch (p2)
 		{
 		case 1027:
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_FaBaoSkillInCDTip);
@@ -300,12 +300,12 @@ public class FaBaoSkillItemUIController : UIControllerBase
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SkillAngerNotEnoughTip);
 			break;
 		default:
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			break;
 		}
 	}
 
-	private void SkillButtonOnLongPressBegin(UIControllerBase _1)
+	private void SkillButtonOnLongPressBegin(UIControllerBase p1)
 	{
 		if (FaBaoSkill != null && !Singleton<GuideManager>.Instance.isGuidingAction)
 		{
@@ -318,7 +318,7 @@ public class FaBaoSkillItemUIController : UIControllerBase
 		}
 	}
 
-	private void SkillButtonOnLongPressEnd(UIControllerBase _1)
+	private void SkillButtonOnLongPressEnd(UIControllerBase p1)
 	{
 		if (FaBaoSkill == null)
 		{
@@ -326,7 +326,7 @@ public class FaBaoSkillItemUIController : UIControllerBase
 		}
 		if (Singleton<GuideManager>.Instance.isGuidingAction)
 		{
-			OnSkillButtonClick(_1);
+			OnSkillButtonClick(p1);
 			return;
 		}
 		BattleFaBaoHelper.DebugLogError("FaBaoSkillItemUIController.SkillButtonOnLongPressEnd");

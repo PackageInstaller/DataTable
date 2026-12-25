@@ -30,11 +30,11 @@ public class CharItemPairCtrl : UIControllerBase
 		m_itemIconCtrl.RegisterDefaultItemClick();
 	}
 
-	public void UpdateView(int _1, int _1)
+	public void UpdateView(int p1, int p2)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
 		m_itemIconCtrl.SetItemInfo(configDataItemInfo);
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
-		m_charImage.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024Old().GetCharacterHeadIconPath(staticActor._0024NIC()));
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
+		m_charImage.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024Qmd().GetCharacterHeadIconPath(staticActor._0024JJC()));
 	}
 }

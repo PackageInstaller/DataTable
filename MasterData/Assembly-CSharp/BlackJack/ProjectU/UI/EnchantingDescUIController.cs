@@ -34,16 +34,16 @@ public sealed class EnchantingDescUIController : UIControllerBase
 	[AutoBind("./EnchantingNameText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_nameText;
 
-	public void ShowView(int _1, ConfigDataEnchantmentScrollInfo _1)
+	public void ShowView(int p1, ConfigDataEnchantmentScrollInfo p2)
 	{
 		if (!m_isShow)
 		{
 			m_panelState.SetToUIStateExtra("Show");
 		}
 		m_isShow = true;
-		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(p2.NameStrKey);
 		m_desc2Text.GetComponent<CommonUIStateController>().SetToUIStateExtra("Active");
-		m_desc2Text.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
+		m_desc2Text.text = ConfigDataUtils._0024Shb(p2.DescStrKey);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -51,7 +51,7 @@ public sealed class EnchantingDescUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_bgButton.onClick.AddListener(CloseBtnCb);
 		propCtrlPool.Create(propRoot.gameObject, propRoot.transform, propertyCtrlProtype, 5);
-		m_desc4Text.SetActiveSafely(_1: false);
+		m_desc4Text.SetActiveSafely(p2: false);
 	}
 
 	public void Close()

@@ -18,7 +18,7 @@ public static class WebInfoUIUtil
 		{
 			return false;
 		}
-		WebInfoShowControl webInfoShowControl = projectUPlayerContext.GamePlayer._0024wyd();
+		WebInfoShowControl webInfoShowControl = projectUPlayerContext.GamePlayer._0024yzd();
 		if (webInfoShowControl == null)
 		{
 			return false;
@@ -45,11 +45,11 @@ public static class WebInfoUIUtil
 		m_askPollingLeftTime = m_askPollingTime;
 	}
 
-	public static void UpdateUserInfoRed(float _1, int _1)
+	public static void UpdateUserInfoRed(float p1, int p2)
 	{
-		m_askPollingTime = _1;
+		m_askPollingTime = p1;
 		m_askPollingLeftTime = m_askPollingTime;
-		m_askStatus = _1;
+		m_askStatus = p2;
 		if (WorldMapUITask.Instance != null)
 		{
 			WorldMapUITask.Instance.UpdateWebInfoBtn();

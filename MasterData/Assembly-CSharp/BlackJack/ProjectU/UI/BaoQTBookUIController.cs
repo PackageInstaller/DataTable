@@ -51,9 +51,9 @@ public sealed class BaoQTBookUIController : UIControllerBase
 
 	public event Action EventOnClose;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -65,15 +65,15 @@ public sealed class BaoQTBookUIController : UIControllerBase
 		int activityId = BaoQTUtilty.GetActivityId();
 		if (OperateActivityUIUtil.IsPastActivity(activityId))
 		{
-			m_bossBattleButton.SetActiveSafely(_1: false);
+			m_bossBattleButton.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_bossBattleButton.SetActiveSafely(_1: true);
+			m_bossBattleButton.SetActiveSafely(p2: true);
 			CommonUIStateController component = m_bossBattleButton.GetComponent<CommonUIStateController>();
 			if (component != null)
 			{
-				component.SetToUIStateExtra(XianJianChallengeUtils.CheckXianJianChallenge(_1: false) ? "Unlock" : "Lock");
+				component.SetToUIStateExtra(XianJianChallengeUtils.CheckXianJianChallenge(p1: false) ? "Unlock" : "Lock");
 			}
 		}
 		OperateActivityUIUtil.SetSelectCardButtonState(activityId, m_linkSelectCardButton.GetComponent<CommonUIStateController>());
@@ -85,11 +85,11 @@ public sealed class BaoQTBookUIController : UIControllerBase
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_BaoQingTian);
 		if (activityInfo != null)
 		{
-			m_exchangeStoreRedMark.SetActiveSafely(StrangeMazeUtil.HasExchangeNewGood(activityInfo._0024pIe()));
+			m_exchangeStoreRedMark.SetActiveSafely(StrangeMazeUtil.HasExchangeNewGood(activityInfo._0024eke()));
 		}
 		else
 		{
-			m_exchangeStoreRedMark.SetActiveSafely(_1: false);
+			m_exchangeStoreRedMark.SetActiveSafely(p2: false);
 		}
 		m_juanZhongRedMark.SetActiveSafely(BaoQTUtilty.HasNoteUITaskRedPoint());
 		if (BaoQTUtilty.HasCaseCanOpenBattle())
@@ -106,7 +106,7 @@ public sealed class BaoQTBookUIController : UIControllerBase
 		}
 		else
 		{
-			m_shouJiNew.SetActiveSafely(_1: false);
+			m_shouJiNew.SetActiveSafely(p2: false);
 		}
 	}
 

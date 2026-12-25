@@ -95,14 +95,14 @@ public sealed class ProSBSectDefenceOrganInfo : IMessage<ProSBSectDefenceOrganIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectDefenceOrganInfo(ProSBSectDefenceOrganInfo _1)
+	public ProSBSectDefenceOrganInfo(ProSBSectDefenceOrganInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Level_ = _1.Level_;
-		Position_ = ((_1.Position_ != null) ? _1.Position_.Clone() : null);
-		ActorId_ = _1.ActorId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Level_ = p1.Level_;
+		Position_ = ((p1.Position_ != null) ? p1.Position_.Clone() : null);
+		ActorId_ = p1.ActorId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProSBSectDefenceOrganInfo : IMessage<ProSBSectDefenceOrganIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectDefenceOrganInfo);
+		return Equals(p1 as ProSBSectDefenceOrganInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectDefenceOrganInfo _1)
+	public bool Equals(ProSBSectDefenceOrganInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (!object.Equals(Position, _1.Position))
+		if (!object.Equals(Position, p1.Position))
 		{
 			return false;
 		}
-		if (ActorId != _1.ActorId)
+		if (ActorId != p1.ActorId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProSBSectDefenceOrganInfo : IMessage<ProSBSectDefenceOrganIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Level);
 		}
 		if (Position_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(Position);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(Position);
 		}
 		if (ActorId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ActorId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ActorId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,61 +237,61 @@ public sealed class ProSBSectDefenceOrganInfo : IMessage<ProSBSectDefenceOrganIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectDefenceOrganInfo _1)
+	public void MergeFrom(ProSBSectDefenceOrganInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Id != 0)
+		if (p1.Id != 0)
 		{
-			Id = _1.Id;
+			Id = p1.Id;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.Position_ != null)
+		if (p1.Position_ != null)
 		{
 			if (Position_ == null)
 			{
 				Position_ = new ProGrid2D();
 			}
-			Position.MergeFrom(_1.Position);
+			Position.MergeFrom(p1.Position);
 		}
-		if (_1.ActorId != 0)
+		if (p1.ActorId != 0)
 		{
-			ActorId = _1.ActorId;
+			ActorId = p1.ActorId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 26u:
 				if (Position_ == null)
 				{
 					Position_ = new ProGrid2D();
 				}
-				_1.ReadMessage(Position_);
+				p1.ReadMessage(Position_);
 				break;
 			case 32u:
-				ActorId = _1.ReadInt32();
+				ActorId = p1.ReadInt32();
 				break;
 			}
 		}

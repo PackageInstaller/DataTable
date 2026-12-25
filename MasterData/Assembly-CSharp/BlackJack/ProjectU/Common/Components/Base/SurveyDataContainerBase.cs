@@ -4,92 +4,92 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class SurveyDataContainerBase : ISurveyDataContainerBase
 {
-	private SurveyDataSectionBase _0024rSb;
+	private SurveyDataSectionBase _0024Ntb;
 
-	public virtual void _0024JfD(SurveyDataSectionBase _1)
+	public virtual void _0024LgD(SurveyDataSectionBase p1)
 	{
-		_0024rSb = _1;
+		_0024Ntb = p1;
 	}
 
-	public Survey _0024TiE(int _1)
+	public Survey _0024kJE(int p1)
 	{
-		return _0024rSb.CurrentSurveys.Find((Survey survey) => survey.Id == _1);
+		return _0024Ntb.CurrentSurveys.Find((Survey survey) => survey.Id == p1);
 	}
 
-	public List<Survey> _0024uiE()
+	public List<Survey> _0024KJE()
 	{
-		return _0024rSb.CurrentSurveys;
+		return _0024Ntb.CurrentSurveys;
 	}
 
-	public void _0024UiE(Survey _1)
+	public void _0024lJE(Survey p1)
 	{
-		Survey survey = _0024TiE(_1.Id);
+		Survey survey = _0024kJE(p1.Id);
 		if (survey != null)
 		{
-			_0024rSb.CurrentSurveys.Remove(survey);
+			_0024Ntb.CurrentSurveys.Remove(survey);
 		}
-		_0024rSb.CurrentSurveys.Add(_1);
-		_0024rSb._0024uGd();
+		_0024Ntb.CurrentSurveys.Add(p1);
+		_0024Ntb._0024wHd();
 	}
 
-	public void _0024viE(Survey _1)
+	public void _0024LJE(Survey p1)
 	{
-		Survey survey = _0024TiE(_1.Id);
+		Survey survey = _0024kJE(p1.Id);
 		if (survey != null)
 		{
-			survey.IsHide = _1.IsHide;
-			survey.StartTime = _1.StartTime;
-			survey.EndTime = _1.EndTime;
-			survey.StartLevel = _1.StartLevel;
-			survey.EndLevel = _1.EndLevel;
-			_0024rSb._0024uGd();
-		}
-	}
-
-	public void _0024ViE(int _1)
-	{
-		Survey survey = _0024TiE(_1);
-		if (survey != null)
-		{
-			_0024rSb.CurrentSurveys.Remove(survey);
-			_0024rSb.FinishedSurveyIds.Add(_1);
-			_0024rSb._0024uGd();
+			survey.IsHide = p1.IsHide;
+			survey.StartTime = p1.StartTime;
+			survey.EndTime = p1.EndTime;
+			survey.StartLevel = p1.StartLevel;
+			survey.EndLevel = p1.EndLevel;
+			_0024Ntb._0024wHd();
 		}
 	}
 
-	public void _0024wiE(int _1)
+	public void _0024mJE(int p1)
 	{
-		Survey survey = _0024TiE(_1);
+		Survey survey = _0024kJE(p1);
 		if (survey != null)
 		{
-			_0024rSb.CurrentSurveys.Remove(survey);
-			_0024rSb.FinishedSurveyIds.Add(_1);
-			_0024rSb._0024uGd();
+			_0024Ntb.CurrentSurveys.Remove(survey);
+			_0024Ntb.FinishedSurveyIds.Add(p1);
+			_0024Ntb._0024wHd();
 		}
 	}
 
-	public void _0024WiE(int _1, bool _1)
+	public void _0024MJE(int p1)
 	{
-		Survey survey = _0024TiE(_1);
+		Survey survey = _0024kJE(p1);
 		if (survey != null)
 		{
-			survey.IsHide = _1;
-			_0024rSb._0024uGd();
+			_0024Ntb.CurrentSurveys.Remove(survey);
+			_0024Ntb.FinishedSurveyIds.Add(p1);
+			_0024Ntb._0024wHd();
 		}
 	}
 
-	public bool _0024xiE(int _1)
+	public void _0024nJE(int p1, bool p2)
 	{
-		return _0024rSb.FinishedSurveyIds.Contains(_1);
-	}
-
-	public void _0024XiE(int _1, SurveyStatus _1)
-	{
-		Survey survey = _0024TiE(_1);
+		Survey survey = _0024kJE(p1);
 		if (survey != null)
 		{
-			survey.Status = _1;
-			_0024rSb._0024uGd();
+			survey.IsHide = p2;
+			_0024Ntb._0024wHd();
+		}
+	}
+
+	public bool _0024NJE(int p1)
+	{
+		return _0024Ntb.FinishedSurveyIds.Contains(p1);
+	}
+
+	public void _0024oJE(int p1, SurveyStatus p2)
+	{
+		Survey survey = _0024kJE(p1);
+		if (survey != null)
+		{
+			survey.Status = p2;
+			_0024Ntb._0024wHd();
 		}
 	}
 }

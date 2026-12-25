@@ -56,20 +56,20 @@ public class LimitedHeroDisplayUIControllerBase : UIControllerBase
 		m_easyPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyPool.CreatePools();
 		m_limitedActorPool.Setup(m_heroItemGO, m_limitActorContent.gameObject);
-		m_heroItemGO.SetActiveSafely(_1: false);
+		m_heroItemGO.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<ConfigDataCharacterInfo> _1, List<ConfigDataCharacterInfo> _1, List<ConfigDataCharacterInfo> _1)
+	public void UpdateView(List<ConfigDataCharacterInfo> p1, List<ConfigDataCharacterInfo> p2, List<ConfigDataCharacterInfo> p3)
 	{
-		m_youChengActors = _1;
-		m_limitedActors = _1;
-		m_ownedActors = _1;
+		m_youChengActors = p1;
+		m_limitedActors = p2;
+		m_ownedActors = p3;
 		UpdateOwnerActorInfo();
 		UpdateLimitedActors();
 		m_scrollView.totalCount = m_youChengActors.Count;
@@ -104,27 +104,27 @@ public class LimitedHeroDisplayUIControllerBase : UIControllerBase
 		foreach (ConfigDataCharacterInfo limitedActor in m_limitedActors)
 		{
 			LimitedHeroDisplayItemUIControllerBase limitedHeroDisplayItemUIControllerBase = m_limitedActorPool.Allocate();
-			bool flag = m_ownedActors.Contains(limitedActor);
-			limitedHeroDisplayItemUIControllerBase.UpdateView(limitedActor, flag);
+			bool p = m_ownedActors.Contains(limitedActor);
+			limitedHeroDisplayItemUIControllerBase.UpdateView(limitedActor, p);
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		GameObjectUtility.AddControllerToGameObject<LimitedHeroDisplayItemUIControllerBase>(_1).RegisterItemNeedFillEvent(OnHeroItemNeedFill);
+		GameObjectUtility.AddControllerToGameObject<LimitedHeroDisplayItemUIControllerBase>(p2).RegisterItemNeedFillEvent(OnHeroItemNeedFill);
 	}
 
-	private void OnHeroItemNeedFill(UIControllerBase _1)
+	private void OnHeroItemNeedFill(UIControllerBase p1)
 	{
-		LimitedHeroDisplayItemUIControllerBase limitedHeroDisplayItemUIControllerBase = _1 as LimitedHeroDisplayItemUIControllerBase;
+		LimitedHeroDisplayItemUIControllerBase limitedHeroDisplayItemUIControllerBase = p1 as LimitedHeroDisplayItemUIControllerBase;
 		if (!(limitedHeroDisplayItemUIControllerBase == null))
 		{
 			int itemIndex = limitedHeroDisplayItemUIControllerBase.ScrollItemCtrl.ItemIndex;
 			if (itemIndex < m_youChengActors.Count)
 			{
 				ConfigDataCharacterInfo configDataCharacterInfo = m_youChengActors.get_Item(itemIndex);
-				bool flag = m_ownedActors.Contains(configDataCharacterInfo);
-				limitedHeroDisplayItemUIControllerBase.UpdateView(configDataCharacterInfo, flag);
+				bool p2 = m_ownedActors.Contains(configDataCharacterInfo);
+				limitedHeroDisplayItemUIControllerBase.UpdateView(configDataCharacterInfo, p2);
 			}
 		}
 	}

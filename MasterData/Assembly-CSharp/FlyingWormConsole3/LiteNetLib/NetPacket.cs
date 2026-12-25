@@ -142,23 +142,23 @@ internal sealed class NetPacket
 		RawData[0] |= 128;
 	}
 
-	public NetPacket(int _1)
+	public NetPacket(int p1)
 	{
-		RawData = new byte[_1];
-		Size = _1;
+		RawData = new byte[p1];
+		Size = p1;
 	}
 
-	public NetPacket(PacketProperty _1, int _1)
+	public NetPacket(PacketProperty p1, int p2)
 	{
-		_1 += GetHeaderSize(_1);
-		RawData = new byte[_1];
-		Property = _1;
-		Size = _1;
+		p2 += GetHeaderSize(p1);
+		RawData = new byte[p2];
+		Property = p1;
+		Size = p2;
 	}
 
-	public static int GetHeaderSize(PacketProperty _1)
+	public static int GetHeaderSize(PacketProperty p1)
 	{
-		return HeaderSizes[(uint)_1];
+		return HeaderSizes[(uint)p1];
 	}
 
 	public int GetHeaderSize()

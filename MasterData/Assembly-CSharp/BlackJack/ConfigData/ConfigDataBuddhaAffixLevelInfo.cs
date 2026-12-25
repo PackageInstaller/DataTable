@@ -308,28 +308,28 @@ public sealed class ConfigDataBuddhaAffixLevelInfo : IMessage<ConfigDataBuddhaAf
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBuddhaAffixLevelInfo(ConfigDataBuddhaAffixLevelInfo _1)
+	public ConfigDataBuddhaAffixLevelInfo(ConfigDataBuddhaAffixLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Group_ = _1.Group_;
-		CopyBattleType_ = _1.CopyBattleType_;
-		Level_ = _1.Level_;
-		MinLevel_ = _1.MinLevel_;
-		MaxLevel_ = _1.MaxLevel_;
-		UnlockMaxScore_ = _1.UnlockMaxScore_;
-		OurAffixIds_ = _1.OurAffixIds_.Clone();
-		SelectSupportAffixMaxCount_ = _1.SelectSupportAffixMaxCount_;
-		EnemyAffixIds_ = _1.EnemyAffixIds_.Clone();
-		ScoreMax_ = _1.ScoreMax_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		ScoreRewardIds_ = _1.ScoreRewardIds_.Clone();
-		Energy_ = _1.Energy_;
-		PlayerExp_ = _1.PlayerExp_;
-		CharacterExp_ = _1.CharacterExp_;
-		DropId_ = _1.DropId_;
-		DifficultyScoreBattleAssistIds_ = _1.DifficultyScoreBattleAssistIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Group_ = p1.Group_;
+		CopyBattleType_ = p1.CopyBattleType_;
+		Level_ = p1.Level_;
+		MinLevel_ = p1.MinLevel_;
+		MaxLevel_ = p1.MaxLevel_;
+		UnlockMaxScore_ = p1.UnlockMaxScore_;
+		OurAffixIds_ = p1.OurAffixIds_.Clone();
+		SelectSupportAffixMaxCount_ = p1.SelectSupportAffixMaxCount_;
+		EnemyAffixIds_ = p1.EnemyAffixIds_.Clone();
+		ScoreMax_ = p1.ScoreMax_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		ScoreRewardIds_ = p1.ScoreRewardIds_.Clone();
+		Energy_ = p1.Energy_;
+		PlayerExp_ = p1.PlayerExp_;
+		CharacterExp_ = p1.CharacterExp_;
+		DropId_ = p1.DropId_;
+		DifficultyScoreBattleAssistIds_ = p1.DifficultyScoreBattleAssistIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -339,95 +339,95 @@ public sealed class ConfigDataBuddhaAffixLevelInfo : IMessage<ConfigDataBuddhaAf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBuddhaAffixLevelInfo);
+		return Equals(p1 as ConfigDataBuddhaAffixLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBuddhaAffixLevelInfo _1)
+	public bool Equals(ConfigDataBuddhaAffixLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		if (CopyBattleType != _1.CopyBattleType)
+		if (CopyBattleType != p1.CopyBattleType)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (MinLevel != _1.MinLevel)
+		if (MinLevel != p1.MinLevel)
 		{
 			return false;
 		}
-		if (MaxLevel != _1.MaxLevel)
+		if (MaxLevel != p1.MaxLevel)
 		{
 			return false;
 		}
-		if (UnlockMaxScore != _1.UnlockMaxScore)
+		if (UnlockMaxScore != p1.UnlockMaxScore)
 		{
 			return false;
 		}
-		if (!OurAffixIds_.Equals(_1.OurAffixIds_))
+		if (!OurAffixIds_.Equals(p1.OurAffixIds_))
 		{
 			return false;
 		}
-		if (SelectSupportAffixMaxCount != _1.SelectSupportAffixMaxCount)
+		if (SelectSupportAffixMaxCount != p1.SelectSupportAffixMaxCount)
 		{
 			return false;
 		}
-		if (!EnemyAffixIds_.Equals(_1.EnemyAffixIds_))
+		if (!EnemyAffixIds_.Equals(p1.EnemyAffixIds_))
 		{
 			return false;
 		}
-		if (ScoreMax != _1.ScoreMax)
+		if (ScoreMax != p1.ScoreMax)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (!ScoreRewardIds_.Equals(_1.ScoreRewardIds_))
+		if (!ScoreRewardIds_.Equals(p1.ScoreRewardIds_))
 		{
 			return false;
 		}
-		if (Energy != _1.Energy)
+		if (Energy != p1.Energy)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (CharacterExp != _1.CharacterExp)
+		if (CharacterExp != p1.CharacterExp)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		if (!DifficultyScoreBattleAssistIds_.Equals(_1.DifficultyScoreBattleAssistIds_))
+		if (!DifficultyScoreBattleAssistIds_.Equals(p1.DifficultyScoreBattleAssistIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -508,85 +508,85 @@ public sealed class ConfigDataBuddhaAffixLevelInfo : IMessage<ConfigDataBuddhaAf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Group);
 		}
 		if (CopyBattleType != OldRegionCopyBattleType.OldRegionCopyBattleType_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)CopyBattleType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)CopyBattleType);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Level);
 		}
 		if (MinLevel != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MinLevel);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MinLevel);
 		}
 		if (MaxLevel != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(MaxLevel);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MaxLevel);
 		}
 		if (UnlockMaxScore != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(UnlockMaxScore);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(UnlockMaxScore);
 		}
-		OurAffixIds_.WriteTo(_1, _repeated_OurAffixIds_codec);
+		OurAffixIds_.WriteTo(p1, _repeated_OurAffixIds_codec);
 		if (SelectSupportAffixMaxCount != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(SelectSupportAffixMaxCount);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(SelectSupportAffixMaxCount);
 		}
-		EnemyAffixIds_.WriteTo(_1, _repeated_EnemyAffixIds_codec);
+		EnemyAffixIds_.WriteTo(p1, _repeated_EnemyAffixIds_codec);
 		if (ScoreMax != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(ScoreMax);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(ScoreMax);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(BattleSceneId);
 		}
-		ScoreRewardIds_.WriteTo(_1, _repeated_ScoreRewardIds_codec);
+		ScoreRewardIds_.WriteTo(p1, _repeated_ScoreRewardIds_codec);
 		if (Energy != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(Energy);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(Energy);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(PlayerExp);
 		}
 		if (CharacterExp != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(CharacterExp);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(CharacterExp);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(DropId);
 		}
-		DifficultyScoreBattleAssistIds_.WriteTo(_1, _repeated_DifficultyScoreBattleAssistIds_codec);
+		DifficultyScoreBattleAssistIds_.WriteTo(p1, _repeated_DifficultyScoreBattleAssistIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -662,44 +662,44 @@ public sealed class ConfigDataBuddhaAffixLevelInfo : IMessage<ConfigDataBuddhaAf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBuddhaAffixLevelInfo _1)
+	public void MergeFrom(ConfigDataBuddhaAffixLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Group != 0)
+		if (p1.Group != 0)
 		{
-			Group = _1.Group;
+			Group = p1.Group;
 		}
-		if (_1.CopyBattleType != OldRegionCopyBattleType.OldRegionCopyBattleType_None)
+		if (p1.CopyBattleType != OldRegionCopyBattleType.OldRegionCopyBattleType_None)
 		{
-			CopyBattleType = _1.CopyBattleType;
+			CopyBattleType = p1.CopyBattleType;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.MinLevel != 0)
+		if (p1.MinLevel != 0)
 		{
-			MinLevel = _1.MinLevel;
+			MinLevel = p1.MinLevel;
 		}
-		if (_1.MaxLevel != 0)
+		if (p1.MaxLevel != 0)
 		{
-			MaxLevel = _1.MaxLevel;
+			MaxLevel = p1.MaxLevel;
 		}
-		if (_1.UnlockMaxScore != 0)
+		if (p1.UnlockMaxScore != 0)
 		{
-			UnlockMaxScore = _1.UnlockMaxScore;
+			UnlockMaxScore = p1.UnlockMaxScore;
 		}
 		if (OurAffixIds_ == CommonFields.DefaultInts)
 		{
 			OurAffixIds_ = CommonFields.TempInts;
-			OurAffixIds_.Add(_1.OurAffixIds_);
+			OurAffixIds_.Add(p1.OurAffixIds_);
 			if (OurAffixIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -711,16 +711,16 @@ public sealed class ConfigDataBuddhaAffixLevelInfo : IMessage<ConfigDataBuddhaAf
 		}
 		else
 		{
-			OurAffixIds_.Add(_1.OurAffixIds_);
+			OurAffixIds_.Add(p1.OurAffixIds_);
 		}
-		if (_1.SelectSupportAffixMaxCount != 0)
+		if (p1.SelectSupportAffixMaxCount != 0)
 		{
-			SelectSupportAffixMaxCount = _1.SelectSupportAffixMaxCount;
+			SelectSupportAffixMaxCount = p1.SelectSupportAffixMaxCount;
 		}
 		if (EnemyAffixIds_ == CommonFields.DefaultInts)
 		{
 			EnemyAffixIds_ = CommonFields.TempInts;
-			EnemyAffixIds_.Add(_1.EnemyAffixIds_);
+			EnemyAffixIds_.Add(p1.EnemyAffixIds_);
 			if (EnemyAffixIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -732,20 +732,20 @@ public sealed class ConfigDataBuddhaAffixLevelInfo : IMessage<ConfigDataBuddhaAf
 		}
 		else
 		{
-			EnemyAffixIds_.Add(_1.EnemyAffixIds_);
+			EnemyAffixIds_.Add(p1.EnemyAffixIds_);
 		}
-		if (_1.ScoreMax != 0)
+		if (p1.ScoreMax != 0)
 		{
-			ScoreMax = _1.ScoreMax;
+			ScoreMax = p1.ScoreMax;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
 		if (ScoreRewardIds_ == CommonFields.DefaultInts)
 		{
 			ScoreRewardIds_ = CommonFields.TempInts;
-			ScoreRewardIds_.Add(_1.ScoreRewardIds_);
+			ScoreRewardIds_.Add(p1.ScoreRewardIds_);
 			if (ScoreRewardIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -757,28 +757,28 @@ public sealed class ConfigDataBuddhaAffixLevelInfo : IMessage<ConfigDataBuddhaAf
 		}
 		else
 		{
-			ScoreRewardIds_.Add(_1.ScoreRewardIds_);
+			ScoreRewardIds_.Add(p1.ScoreRewardIds_);
 		}
-		if (_1.Energy != 0)
+		if (p1.Energy != 0)
 		{
-			Energy = _1.Energy;
+			Energy = p1.Energy;
 		}
-		if (_1.PlayerExp != 0)
+		if (p1.PlayerExp != 0)
 		{
-			PlayerExp = _1.PlayerExp;
+			PlayerExp = p1.PlayerExp;
 		}
-		if (_1.CharacterExp != 0)
+		if (p1.CharacterExp != 0)
 		{
-			CharacterExp = _1.CharacterExp;
+			CharacterExp = p1.CharacterExp;
 		}
-		if (_1.DropId != 0)
+		if (p1.DropId != 0)
 		{
-			DropId = _1.DropId;
+			DropId = p1.DropId;
 		}
 		if (DifficultyScoreBattleAssistIds_ == CommonFields.DefaultInts)
 		{
 			DifficultyScoreBattleAssistIds_ = CommonFields.TempInts;
-			DifficultyScoreBattleAssistIds_.Add(_1.DifficultyScoreBattleAssistIds_);
+			DifficultyScoreBattleAssistIds_.Add(p1.DifficultyScoreBattleAssistIds_);
 			if (DifficultyScoreBattleAssistIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -790,49 +790,49 @@ public sealed class ConfigDataBuddhaAffixLevelInfo : IMessage<ConfigDataBuddhaAf
 		}
 		else
 		{
-			DifficultyScoreBattleAssistIds_.Add(_1.DifficultyScoreBattleAssistIds_);
+			DifficultyScoreBattleAssistIds_.Add(p1.DifficultyScoreBattleAssistIds_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			case 32u:
-				CopyBattleType_ = (OldRegionCopyBattleType)_1.ReadEnum();
+				CopyBattleType_ = (OldRegionCopyBattleType)p1.ReadEnum();
 				break;
 			case 40u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 48u:
-				MinLevel = _1.ReadInt32();
+				MinLevel = p1.ReadInt32();
 				break;
 			case 56u:
-				MaxLevel = _1.ReadInt32();
+				MaxLevel = p1.ReadInt32();
 				break;
 			case 64u:
-				UnlockMaxScore = _1.ReadInt32();
+				UnlockMaxScore = p1.ReadInt32();
 				break;
 			case 72u:
 			case 74u:
 				if (OurAffixIds_ == CommonFields.DefaultInts)
 				{
 					OurAffixIds_ = CommonFields.TempInts;
-					OurAffixIds_.AddEntriesFrom(_1, _repeated_OurAffixIds_codec);
+					OurAffixIds_.AddEntriesFrom(p1, _repeated_OurAffixIds_codec);
 					if (OurAffixIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -844,18 +844,18 @@ public sealed class ConfigDataBuddhaAffixLevelInfo : IMessage<ConfigDataBuddhaAf
 				}
 				else
 				{
-					OurAffixIds_.AddEntriesFrom(_1, _repeated_OurAffixIds_codec);
+					OurAffixIds_.AddEntriesFrom(p1, _repeated_OurAffixIds_codec);
 				}
 				break;
 			case 80u:
-				SelectSupportAffixMaxCount = _1.ReadInt32();
+				SelectSupportAffixMaxCount = p1.ReadInt32();
 				break;
 			case 88u:
 			case 90u:
 				if (EnemyAffixIds_ == CommonFields.DefaultInts)
 				{
 					EnemyAffixIds_ = CommonFields.TempInts;
-					EnemyAffixIds_.AddEntriesFrom(_1, _repeated_EnemyAffixIds_codec);
+					EnemyAffixIds_.AddEntriesFrom(p1, _repeated_EnemyAffixIds_codec);
 					if (EnemyAffixIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -867,21 +867,21 @@ public sealed class ConfigDataBuddhaAffixLevelInfo : IMessage<ConfigDataBuddhaAf
 				}
 				else
 				{
-					EnemyAffixIds_.AddEntriesFrom(_1, _repeated_EnemyAffixIds_codec);
+					EnemyAffixIds_.AddEntriesFrom(p1, _repeated_EnemyAffixIds_codec);
 				}
 				break;
 			case 96u:
-				ScoreMax = _1.ReadInt32();
+				ScoreMax = p1.ReadInt32();
 				break;
 			case 104u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 112u:
 			case 114u:
 				if (ScoreRewardIds_ == CommonFields.DefaultInts)
 				{
 					ScoreRewardIds_ = CommonFields.TempInts;
-					ScoreRewardIds_.AddEntriesFrom(_1, _repeated_ScoreRewardIds_codec);
+					ScoreRewardIds_.AddEntriesFrom(p1, _repeated_ScoreRewardIds_codec);
 					if (ScoreRewardIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -893,27 +893,27 @@ public sealed class ConfigDataBuddhaAffixLevelInfo : IMessage<ConfigDataBuddhaAf
 				}
 				else
 				{
-					ScoreRewardIds_.AddEntriesFrom(_1, _repeated_ScoreRewardIds_codec);
+					ScoreRewardIds_.AddEntriesFrom(p1, _repeated_ScoreRewardIds_codec);
 				}
 				break;
 			case 120u:
-				Energy = _1.ReadInt32();
+				Energy = p1.ReadInt32();
 				break;
 			case 128u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 136u:
-				CharacterExp = _1.ReadInt32();
+				CharacterExp = p1.ReadInt32();
 				break;
 			case 144u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			case 152u:
 			case 154u:
 				if (DifficultyScoreBattleAssistIds_ == CommonFields.DefaultInts)
 				{
 					DifficultyScoreBattleAssistIds_ = CommonFields.TempInts;
-					DifficultyScoreBattleAssistIds_.AddEntriesFrom(_1, _repeated_DifficultyScoreBattleAssistIds_codec);
+					DifficultyScoreBattleAssistIds_.AddEntriesFrom(p1, _repeated_DifficultyScoreBattleAssistIds_codec);
 					if (DifficultyScoreBattleAssistIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -925,7 +925,7 @@ public sealed class ConfigDataBuddhaAffixLevelInfo : IMessage<ConfigDataBuddhaAf
 				}
 				else
 				{
-					DifficultyScoreBattleAssistIds_.AddEntriesFrom(_1, _repeated_DifficultyScoreBattleAssistIds_codec);
+					DifficultyScoreBattleAssistIds_.AddEntriesFrom(p1, _repeated_DifficultyScoreBattleAssistIds_codec);
 				}
 				break;
 			}

@@ -7,128 +7,128 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufShieldHealBySelf : ActorBufShieldHeal4Self
 {
-	protected ActorBufShieldHealBySelf(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufShieldHealBySelf(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024zR(), _0024ZR(), _0024as());
-	}
-
-	protected int _0024zR()
-	{
-		return m_confInfo.FuncParams.get_Item(0);
-	}
-
-	protected int _0024ZR()
-	{
-		return m_confInfo.FuncParams.get_Item(1);
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024as(), _0024As(), _0024bs());
 	}
 
 	protected int _0024as()
 	{
+		return m_confInfo.FuncParams.get_Item(0);
+	}
+
+	protected int _0024As()
+	{
+		return m_confInfo.FuncParams.get_Item(1);
+	}
+
+	protected int _0024bs()
+	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	public override bool _0024ykC()
+	public override bool _0024VlC()
 	{
 		return m_confInfo.FuncParams.get_Item(3) == 1;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		int num = _0024As();
+		int num = _0024Bs();
 		if (num != 3)
 		{
-			base._0024ikC();
+			base._0024FlC();
 		}
-		int num2 = _0024bs();
-		foreach (BattleActorBase item in _0024JkC())
+		int p = _0024cs();
+		foreach (BattleActorBase item in _0024hlC())
 		{
-			if (item is BattleActorChar battleActorChar)
+			if (item is BattleActorChar p2)
 			{
-				ActorBufTriggerHelper._0024GU(battleActorChar, num, num2);
+				ActorBufTriggerHelper._0024iU(p2, num, p);
 			}
 		}
 	}
 
-	protected override int _0024omC()
+	protected override int _0024LnC()
 	{
-		if (_0024Bs())
+		if (_0024Cs())
 		{
-			List<BattleActorBase> list = _0024JkC();
+			List<BattleActorBase> list = _0024hlC();
 			if (list.Count > 0)
 			{
-				Fix64 fix = (Fix64)m_owner._0024zFC();
+				Fix64 fix = (Fix64)m_owner._0024UGC();
 				Fix64 fix2 = (Fix64)m_owner.GetCurrHp();
-				Fix64 fix3 = (Fix64)list.get_Item(0)._0024zFC();
+				Fix64 fix3 = (Fix64)list.get_Item(0)._0024UGC();
 				Fix64 fix4 = new Fix64(m_confInfo.FuncParams.get_Item(14)) / Formula.Fix64_10000;
 				return (int)(long)((fix - fix2) / fix * fix3 * fix4);
 			}
 		}
-		int num = _0024cs();
+		int num = _0024ds();
 		if (num > 0)
 		{
-			List<BattleActorBase> list2 = _0024JkC();
+			List<BattleActorBase> list2 = _0024hlC();
 			if (list2.Count > 0 && list2.get_Item(0) is BattleActorChar battleActorChar)
 			{
-				Fix64 fix5 = (Fix64)m_owner._0024zjC();
-				Fix64 fix6 = (Fix64)m_owner._0024XjC();
-				Fix64 fix7 = (Fix64)battleActorChar._0024zjC();
+				Fix64 fix5 = (Fix64)m_owner._0024xkC();
+				Fix64 fix6 = (Fix64)m_owner._0024VkC();
+				Fix64 fix7 = (Fix64)battleActorChar._0024xkC();
 				return (int)(long)(fix6 / fix5 * fix7 * new Fix64(num) / Formula.Fix64_10000);
 			}
 		}
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	protected override int _0024OmC()
+	protected override int _0024mnC()
 	{
 		return m_confInfo.FuncParams.get_Item(5);
 	}
 
-	protected override int _0024pmC()
+	protected override int _0024MnC()
 	{
 		return m_confInfo.FuncParams.get_Item(6);
 	}
 
-	protected override int _0024PmC()
+	protected override int _0024nnC()
 	{
 		return m_confInfo.FuncParams.get_Item(7);
 	}
 
-	protected override int _0024qmC()
+	protected override int _0024NnC()
 	{
 		return m_confInfo.FuncParams.get_Item(8);
 	}
 
-	protected override int _0024QmC()
+	protected override int _0024onC()
 	{
 		return m_confInfo.FuncParams.get_Item(9);
 	}
 
-	protected override int _0024rmC()
+	protected override int _0024OnC()
 	{
 		return m_confInfo.FuncParams.get_Item(10);
 	}
 
-	protected override int _0024RmC()
+	protected override int _0024pnC()
 	{
 		return m_confInfo.FuncParams.get_Item(11);
 	}
 
-	protected int _0024As()
+	protected int _0024Bs()
 	{
 		return m_confInfo.FuncParams.get_Item(12);
 	}
 
-	protected int _0024bs()
+	protected int _0024cs()
 	{
 		return m_confInfo.FuncParams.get_Item(13);
 	}
 
-	protected bool _0024Bs()
+	protected bool _0024Cs()
 	{
 		if (m_confInfo.FuncParams.Count > 14)
 		{
@@ -137,7 +137,7 @@ public abstract class ActorBufShieldHealBySelf : ActorBufShieldHeal4Self
 		return false;
 	}
 
-	protected int _0024cs()
+	protected int _0024ds()
 	{
 		if (m_confInfo.FuncParams.Count > 15)
 		{

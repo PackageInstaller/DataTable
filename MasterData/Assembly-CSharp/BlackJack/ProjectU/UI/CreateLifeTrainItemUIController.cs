@@ -74,10 +74,10 @@ public class CreateLifeTrainItemUIController : UnchartedDailyTrainItemUIControll
 		InstantiateItemCtrl(m_itemSlotObj4);
 	}
 
-	public override void UpdateView(UnchartedDailyGroupItemInfo _1)
+	public override void UpdateView(UnchartedDailyGroupItemInfo p1)
 	{
-		base.UpdateView(_1);
-		ActorSign valueSafely = (_1.groupInfo as CreateLifeGroupInfo).config.SuperioritySignActors.GetValueSafely(0, ActorSign.ActorSign_Unknow);
+		base.UpdateView(p1);
+		ActorSign valueSafely = (p1.groupInfo as CreateLifeGroupInfo).config.SuperioritySignActors.GetValueSafely(0, ActorSign.ActorSign_Unknow);
 		SetPropertyImage(m_propertyImage, valueSafely);
 	}
 }

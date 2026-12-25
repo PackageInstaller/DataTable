@@ -21,33 +21,33 @@ public static class SpringMusicDataHelper
 		return OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_SpringFestivalLionDance) as ILBSpringFestivalLionDanceOperationalActivityBase;
 	}
 
-	public static bool IsLionDanceActivityInTimeRange(ILBSpringFestivalLionDanceOperationalActivityBase _1)
+	public static bool IsLionDanceActivityInTimeRange(ILBSpringFestivalLionDanceOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
-		return _1._0024tIe(dateTime);
+		DateTime p2 = GameStaticVar.gamePlayer._0024PUd();
+		return p1._0024ike(p2);
 	}
 
-	public static bool IsLionDanceActivityInRewardTimeRange(ILBSpringFestivalLionDanceOperationalActivityBase _1)
+	public static bool IsLionDanceActivityInRewardTimeRange(ILBSpringFestivalLionDanceOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
-		if (_1._0024VIe(dateTime))
+		DateTime p2 = GameStaticVar.gamePlayer._0024PUd();
+		if (p1._0024Kke(p2))
 		{
-			return !_1._0024UIe(dateTime);
+			return !p1._0024Jke(p2);
 		}
 		return false;
 	}
 
-	public static bool IsUnlockSong(int _1)
+	public static bool IsUnlockSong(int p1)
 	{
-		return GetLionDanceActivity()?._0024mje().Contains(_1) ?? false;
+		return GetLionDanceActivity()?._0024bKe().Contains(p1) ?? false;
 	}
 
 	public static List<ConfigDataMusicalSongInfo> GetAllSongInfos()
@@ -73,29 +73,29 @@ public static class SpringMusicDataHelper
 		}
 	}
 
-	public static int GetEasySongHighestScore(MusicalSongType _1, out ConfigDataMusicalSongInfo _1)
+	public static int GetEasySongHighestScore(MusicalSongType p1, out ConfigDataMusicalSongInfo p2)
 	{
-		_1 = MusicGameHelper.GetEasySongInfo(_1);
-		if (_1 != null)
+		p2 = MusicGameHelper.GetEasySongInfo(p1);
+		if (p2 != null)
 		{
 			ILBSpringFestivalLionDanceOperationalActivityBase lionDanceActivity = GetLionDanceActivity();
 			if (lionDanceActivity != null)
 			{
-				return lionDanceActivity._0024kje(_1.ID);
+				return lionDanceActivity._0024zke(p2.ID);
 			}
 		}
 		return 0;
 	}
 
-	public static int GetHardSongHighestScore(MusicalSongType _1, out ConfigDataMusicalSongInfo _1)
+	public static int GetHardSongHighestScore(MusicalSongType p1, out ConfigDataMusicalSongInfo p2)
 	{
-		_1 = MusicGameHelper.GetHardSongInfo(_1);
-		if (_1 != null)
+		p2 = MusicGameHelper.GetHardSongInfo(p1);
+		if (p2 != null)
 		{
 			ILBSpringFestivalLionDanceOperationalActivityBase lionDanceActivity = GetLionDanceActivity();
 			if (lionDanceActivity != null)
 			{
-				return lionDanceActivity._0024kje(_1.ID);
+				return lionDanceActivity._0024zke(p2.ID);
 			}
 		}
 		return 0;
@@ -103,7 +103,7 @@ public static class SpringMusicDataHelper
 
 	public static bool HasLionDanceRedPoint()
 	{
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SpringLionDance, _1: false))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SpringLionDance, p2: false))
 		{
 			return false;
 		}
@@ -137,7 +137,7 @@ public static class SpringMusicDataHelper
 		}
 		foreach (ConfigDataSpringFestivalLionDanceInfo item in list)
 		{
-			if (IsUnlockSong(item.ID) && gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_SpringFestivalLionDance, item.ID, out var ) &&  == 0)
+			if (IsUnlockSong(item.ID) && gamePlayer._0024BAD(GameFunctionType.GameFunctionType_SpringFestivalLionDance, item.ID, out var p) && p == 0)
 			{
 				return true;
 			}
@@ -145,25 +145,25 @@ public static class SpringMusicDataHelper
 		return false;
 	}
 
-	public static void MarkUnlockSongAsRead(List<int> _1)
+	public static void MarkUnlockSongAsRead(List<int> p1)
 	{
-		if (_1.IsNullOrEmpty())
+		if (p1.IsNullOrEmpty())
 		{
 			return;
 		}
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			MarkUnlockSongAsRead(item);
 		}
 	}
 
-	public static void MarkUnlockSongAsRead(int _1)
+	public static void MarkUnlockSongAsRead(int p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer != null)
 		{
-			gamePlayer._0024zzd(GameFunctionType.GameFunctionType_SpringFestivalLionDance, _1);
-			gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_SpringFestivalLionDance, _1, 1);
+			gamePlayer._0024bAD(GameFunctionType.GameFunctionType_SpringFestivalLionDance, p1);
+			gamePlayer._0024AAD(GameFunctionType.GameFunctionType_SpringFestivalLionDance, p1, 1);
 		}
 	}
 
@@ -183,24 +183,24 @@ public static class SpringMusicDataHelper
 		foreach (ConfigDataSpringFestivalLionDanceInfo value in ConfigDataLoader.Instance.GetAllConfigDataSpringFestivalLionDanceInfo().Values)
 		{
 			int iD = value.ID;
-			int _2;
+			int p2;
 			if (IsUnlockSong(iD))
 			{
-				if (!gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_SpringFestivalLionDance, iD, out var _))
+				if (!gamePlayer._0024BAD(GameFunctionType.GameFunctionType_SpringFestivalLionDance, iD, out var _))
 				{
-					gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_SpringFestivalLionDance, iD, 0);
+					gamePlayer._0024AAD(GameFunctionType.GameFunctionType_SpringFestivalLionDance, iD, 0);
 				}
 			}
-			else if (gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_SpringFestivalLionDance, iD, out _2) && _2 == 1)
+			else if (gamePlayer._0024BAD(GameFunctionType.GameFunctionType_SpringFestivalLionDance, iD, out p2) && p2 == 1)
 			{
-				gamePlayer._0024zzd(GameFunctionType.GameFunctionType_SpringFestivalLionDance, iD);
-				gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_SpringFestivalLionDance, iD, 0);
+				gamePlayer._0024bAD(GameFunctionType.GameFunctionType_SpringFestivalLionDance, iD);
+				gamePlayer._0024AAD(GameFunctionType.GameFunctionType_SpringFestivalLionDance, iD, 0);
 			}
 		}
 	}
 
 	public static void ClearAllSpringMusicSongFlags()
 	{
-		GameStaticVar.gamePlayer?._0024yzd(GameFunctionType.GameFunctionType_SpringFestivalLionDance);
+		GameStaticVar.gamePlayer?._0024aAD(GameFunctionType.GameFunctionType_SpringFestivalLionDance);
 	}
 }

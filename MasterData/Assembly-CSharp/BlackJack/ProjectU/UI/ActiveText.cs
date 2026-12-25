@@ -91,27 +91,27 @@ public class ActiveText : Text
 		m_isPlaying = true;
 	}
 
-	public void SetText(string _1, bool _1 = false)
+	public void SetText(string p1, bool p2 = false)
 	{
-		text = PreparePunctuationWrapping(_1);
-		if (_1)
+		text = PreparePunctuationWrapping(p1);
+		if (p2)
 		{
 			Finish();
 		}
 	}
 
-	public void SetSpeed(float _1)
+	public void SetSpeed(float p1)
 	{
 		m_playMode = EPlayMode.Speed;
-		m_speed = _1;
+		m_speed = p1;
 	}
 
-	public void PlayTime(string _1, float _1)
+	public void PlayTime(string p1, float p2)
 	{
 		ResetInternal();
-		text = PreparePunctuationWrapping(_1);
+		text = PreparePunctuationWrapping(p1);
 		m_playMode = EPlayMode.Time;
-		m_totalTime = _1;
+		m_totalTime = p2;
 		if (m_totalTime > 0f)
 		{
 			m_playCurve = m_linearCurve;
@@ -120,42 +120,42 @@ public class ActiveText : Text
 		}
 	}
 
-	public void PlaySpeed(string _1, float _1)
+	public void PlaySpeed(string p1, float p2)
 	{
 		ResetInternal();
-		text = PreparePunctuationWrapping(_1);
+		text = PreparePunctuationWrapping(p1);
 		m_playMode = EPlayMode.Speed;
-		m_speed = _1;
+		m_speed = p2;
 		if (m_speed > 0f)
 		{
 			PlayInternal(text);
 		}
 	}
 
-	public void PlayCurve(string _1, AnimationCurve _1)
+	public void PlayCurve(string p1, AnimationCurve p2)
 	{
 		ResetInternal();
-		text = PreparePunctuationWrapping(_1);
+		text = PreparePunctuationWrapping(p1);
 		m_playMode = EPlayMode.Curve;
-		SetCurveMaxTime(_1, ref m_totalTime);
+		SetCurveMaxTime(p2, ref m_totalTime);
 		if (m_totalTime > 0f)
 		{
-			m_playCurve = _1;
+			m_playCurve = p2;
 			PlayInternal(text);
 		}
 	}
 
-	private string PreparePunctuationWrapping(string _1)
+	private string PreparePunctuationWrapping(string p1)
 	{
-		if (!EnableLineHeadPunctuationHanging || string.IsNullOrEmpty(_1))
+		if (!EnableLineHeadPunctuationHanging || string.IsNullOrEmpty(p1))
 		{
-			return _1;
+			return p1;
 		}
 		Vector2 size = rectTransform.rect.size;
 		TextGenerationSettings generationSettings = GetGenerationSettings(size);
-		StringBuilder stringBuilder = new StringBuilder(_1);
-		TextGenerator textGenerator = new TextGenerator(_1.Length);
-		for (int i = 0; i < _1.Length; i++)
+		StringBuilder stringBuilder = new StringBuilder(p1);
+		TextGenerator textGenerator = new TextGenerator(p1.Length);
+		for (int i = 0; i < p1.Length; i++)
 		{
 			string text = stringBuilder.ToString();
 			textGenerator.PopulateWithErrors(text, generationSettings, gameObject);
@@ -169,55 +169,55 @@ public class ActiveText : Text
 		return stringBuilder.ToString();
 	}
 
-	private int FindLongPunctuationWrappingCharacterIndex(string _1, TextGenerator _1)
+	private int FindLongPunctuationWrappingCharacterIndex(string p1, TextGenerator p2)
 	{
-		int num = FindNextContentCharacterIndex(_1, 0);
+		int num = FindNextContentCharacterIndex(p1, 0);
 		while (num >= 0)
 		{
-			if ("，。、；：！？…’”）〕〉》」』】〗〙〛,.;:!?%)]}>".IndexOf(_1.get_Chars(num)) < 0)
+			if ("，。、；：！？…’”）〕〉》」』】〗〙〛,.;:!?%)]}>".IndexOf(p1.get_Chars(num)) < 0)
 			{
-				num = FindNextContentCharacterIndex(_1, num + 1);
+				num = FindNextContentCharacterIndex(p1, num + 1);
 				continue;
 			}
-			int punctuationSequenceCount = GetPunctuationSequenceCount(_1, num, out var _2);
-			int num2 = num;
-			int num3 = FindNextContentCharacterIndex(_1, num + 1);
-			while (num3 >= 0 && "，。、；：！？…’”）〕〉》」』】〗〙〛,.;:!?%)]}>".IndexOf(_1.get_Chars(num3)) >= 0)
+			int punctuationSequenceCount = GetPunctuationSequenceCount(p1, num, out var p3);
+			int p4 = num;
+			int num2 = FindNextContentCharacterIndex(p1, num + 1);
+			while (num2 >= 0 && "，。、；：！？…’”）〕〉》」』】〗〙〛,.;:!?%)]}>".IndexOf(p1.get_Chars(num2)) >= 0)
 			{
-				num2 = num3;
-				num3 = FindNextContentCharacterIndex(_1, num3 + 1);
+				p4 = num2;
+				num2 = FindNextContentCharacterIndex(p1, num2 + 1);
 			}
-			if (punctuationSequenceCount > 3 && _2 >= 0 && !HasManualLineBreakBefore(_1, _2))
+			if (punctuationSequenceCount > 3 && p3 >= 0 && !HasManualLineBreakBefore(p1, p3))
 			{
-				int generatedCharacterIndex = GetGeneratedCharacterIndex(_1, _2, _1.characters.Count);
-				int generatedCharacterIndex2 = GetGeneratedCharacterIndex(_1, num2, _1.characters.Count);
-				int generatedLineIndex = GetGeneratedLineIndex(_1.lines, generatedCharacterIndex);
-				int generatedLineIndex2 = GetGeneratedLineIndex(_1.lines, generatedCharacterIndex2);
+				int generatedCharacterIndex = GetGeneratedCharacterIndex(p1, p3, p2.characters.Count);
+				int generatedCharacterIndex2 = GetGeneratedCharacterIndex(p1, p4, p2.characters.Count);
+				int generatedLineIndex = GetGeneratedLineIndex(p2.lines, generatedCharacterIndex);
+				int generatedLineIndex2 = GetGeneratedLineIndex(p2.lines, generatedCharacterIndex2);
 				if (generatedLineIndex >= 0 && generatedLineIndex2 > generatedLineIndex)
 				{
-					return _2;
+					return p3;
 				}
 			}
-			num = num3;
+			num = num2;
 		}
 		return -1;
 	}
 
-	private int GetGeneratedCharacterIndex(string _1, int _1, int _1)
+	private int GetGeneratedCharacterIndex(string p1, int p2, int p3)
 	{
-		if (_1 < 0 || _1 >= _1.Length)
+		if (p2 < 0 || p2 >= p1.Length)
 		{
 			return -1;
 		}
-		if (_1 >= _1.Length)
+		if (p3 >= p1.Length)
 		{
-			return _1;
+			return p2;
 		}
 		int num = 0;
 		bool flag = false;
-		for (int i = 0; i < _1; i++)
+		for (int i = 0; i < p2; i++)
 		{
-			char c = _1.get_Chars(i);
+			char c = p1.get_Chars(i);
 			if (c == '<')
 			{
 				flag = true;
@@ -237,25 +237,25 @@ public class ActiveText : Text
 		return num;
 	}
 
-	private int GetSourceCharacterIndex(string _1, int _1, int _1)
+	private int GetSourceCharacterIndex(string p1, int p2, int p3)
 	{
-		if (_1 < 0)
+		if (p2 < 0)
 		{
 			return -1;
 		}
-		if (_1 >= _1.Length)
+		if (p3 >= p1.Length)
 		{
-			if (_1 > _1.Length)
+			if (p2 > p1.Length)
 			{
 				return -1;
 			}
-			return _1;
+			return p2;
 		}
 		int num = 0;
 		bool flag = false;
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p1.Length; i++)
 		{
-			char c = _1.get_Chars(i);
+			char c = p1.get_Chars(i);
 			if (c == '<')
 			{
 				flag = true;
@@ -269,28 +269,28 @@ public class ActiveText : Text
 				}
 				continue;
 			}
-			if (num == _1)
+			if (num == p2)
 			{
 				return i;
 			}
 			num++;
 		}
-		if (num != _1)
+		if (num != p2)
 		{
 			return -1;
 		}
-		return _1.Length;
+		return p1.Length;
 	}
 
-	private int GetGeneratedLineIndex(IList<UILineInfo> _1, int _1)
+	private int GetGeneratedLineIndex(IList<UILineInfo> p1, int p2)
 	{
-		if (_1 < 0)
+		if (p2 < 0)
 		{
 			return -1;
 		}
-		for (int num = _1.Count - 1; num >= 0; num--)
+		for (int num = p1.Count - 1; num >= 0; num--)
 		{
-			if (_1 >= _1.get_Item(num).startCharIdx)
+			if (p2 >= p1.get_Item(num).startCharIdx)
 			{
 				return num;
 			}
@@ -298,35 +298,35 @@ public class ActiveText : Text
 		return -1;
 	}
 
-	public void Finish(bool _1 = false)
+	public void Finish(bool p1 = false)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_actionOnFinish = null;
 		}
-		FinishInternal(_1: true);
+		FinishInternal(p1: true);
 	}
 
-	private void PlayInternal(string _1)
+	private void PlayInternal(string p1)
 	{
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
 			m_watingFirstPopulate = true;
 			m_isPlaying = true;
 			if (m_useAnim)
 			{
-				ExactCurveStateCount(_1.Length);
+				ExactCurveStateCount(p1.Length);
 				ResetAllCurveState();
 			}
 			UpdateGeometry();
 		}
 	}
 
-	private void FinishInternal(bool _1)
+	private void FinishInternal(bool p1)
 	{
 		m_isPlaying = false;
 		m_curShowLength = -1;
-		if (_1)
+		if (p1)
 		{
 			UpdateGeometry();
 		}
@@ -346,39 +346,39 @@ public class ActiveText : Text
 		m_isPlaying = false;
 	}
 
-	private void SetCurveMaxTime(AnimationCurve _1, ref float _1)
+	private void SetCurveMaxTime(AnimationCurve p1, ref float p2)
 	{
-		for (int i = 0; i < _1.length; i++)
+		for (int i = 0; i < p1.length; i++)
 		{
-			float time = _1.keys[i].time;
-			if (time > _1)
+			float time = p1.keys[i].time;
+			if (time > p2)
 			{
-				_1 = time;
+				p2 = time;
 			}
 		}
 	}
 
-	private void ExactCurveStateCount(int _1)
+	private void ExactCurveStateCount(int p1)
 	{
-		if (_1 > m_curveTimeList.Capacity)
+		if (p1 > m_curveTimeList.Capacity)
 		{
-			m_curveTimeList.Capacity = _1;
-			m_curveStartList.Capacity = _1;
+			m_curveTimeList.Capacity = p1;
+			m_curveStartList.Capacity = p1;
 		}
-		for (int i = m_curveTimeList.Count; i < _1; i++)
+		for (int i = m_curveTimeList.Count; i < p1; i++)
 		{
 			m_curveTimeList.Add(0f);
 			m_curveStartList.Add(item: false);
 		}
 	}
 
-	private void UpdateCurveState(float _1)
+	private void UpdateCurveState(float p1)
 	{
 		for (int i = 0; i < m_curveTimeList.Count; i++)
 		{
 			if (m_curveStartList.get_Item(i))
 			{
-				m_curveTimeList.get_Item(i) += _1;
+				m_curveTimeList.get_Item(i) += p1;
 				if (m_curveTimeList.get_Item(i) > m_curveMaxTime)
 				{
 					m_curveStartList.set_Item(i, false);
@@ -387,9 +387,9 @@ public class ActiveText : Text
 		}
 	}
 
-	private void SetCurveStateStart(int _1, int _1)
+	private void SetCurveStateStart(int p1, int p2)
 	{
-		for (int i = _1; i <= _1; i++)
+		for (int i = p1; i <= p2; i++)
 		{
 			m_curveStartList.set_Item(i, true);
 		}
@@ -422,7 +422,7 @@ public class ActiveText : Text
 		UpdateCurveMaxTime();
 	}
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
 		if (font == null)
 		{
@@ -439,10 +439,10 @@ public class ActiveText : Text
 		float y = ((verts.Count > 0) ? verts.get_Item(0).position.y : 0f);
 		Vector2 vector = new Vector2(x, y) * num;
 		vector = PixelAdjustPoint(vector) - vector;
-		_1.Clear();
+		p1.Clear();
 		int num2 = 0;
 		bool flag = vector != Vector2.zero;
-		bool flag2 = false;
+		bool p2 = false;
 		int num3 = -1;
 		float num4 = 0f;
 		for (int i = 0; i < count; i++)
@@ -492,20 +492,20 @@ public class ActiveText : Text
 							m_tempVerts[l].position.x += num4;
 						}
 					}
-					if (TryApplyLineHeadPunctuationHanging(num2, flag2, num, out var _2, out var _3))
+					if (TryApplyLineHeadPunctuationHanging(num2, p2, num, out var p3, out var p4))
 					{
-						if (num3 == _2)
+						if (num3 == p3)
 						{
-							num4 += _3;
+							num4 += p4;
 						}
 						else
 						{
-							num3 = _2;
-							num4 = _3;
+							num3 = p3;
+							num4 = p4;
 						}
 					}
 				}
-				_1.AddUIVertexQuad(m_tempVerts);
+				p1.AddUIVertexQuad(m_tempVerts);
 			}
 			if (!(Math.Abs(m_tempVerts[0].position.x - m_tempVerts[1].position.x) > float.Epsilon))
 			{
@@ -517,7 +517,7 @@ public class ActiveText : Text
 				{
 					m_previousCharacterVerts[m] = m_tempVerts[m];
 				}
-				flag2 = true;
+				p2 = true;
 			}
 			num2++;
 			if (m_curShowLength >= 0 && !m_watingFirstPopulate && m_isPlaying && num2 >= m_curShowLength)
@@ -533,11 +533,11 @@ public class ActiveText : Text
 		m_DisableFontTextureRebuiltCallback = false;
 	}
 
-	private bool TryApplyLineHeadPunctuationHanging(int _1, bool _1, float _1, out int _1, out float _1)
+	private bool TryApplyLineHeadPunctuationHanging(int p1, bool p2, float p3, out int p4, out float p5)
 	{
-		_1 = -1;
-		_1 = 0f;
-		if (!EnableLineHeadPunctuationHanging || !_1 || !TryGetLineHeadPunctuationLineIndex(_1, out var _2))
+		p4 = -1;
+		p5 = 0f;
+		if (!EnableLineHeadPunctuationHanging || !p2 || !TryGetLineHeadPunctuationLineIndex(p1, out var p6))
 		{
 			return false;
 		}
@@ -548,28 +548,28 @@ public class ActiveText : Text
 			num = Mathf.Max(num, m_previousCharacterVerts[i].position.x);
 			num2 = Mathf.Min(num2, m_tempVerts[i].position.x);
 		}
-		UILineInfo uILineInfo = cachedTextGenerator.lines.get_Item(_2 - 1);
-		UILineInfo uILineInfo2 = cachedTextGenerator.lines.get_Item(_2);
-		float y = (uILineInfo.topY - uILineInfo2.topY) * _1;
+		UILineInfo uILineInfo = cachedTextGenerator.lines.get_Item(p6 - 1);
+		UILineInfo uILineInfo2 = cachedTextGenerator.lines.get_Item(p6);
+		float y = (uILineInfo.topY - uILineInfo2.topY) * p3;
 		Vector3 vector = new Vector3(num - num2, y, 0f);
 		for (int j = 0; j < m_tempVerts.Length; j++)
 		{
 			m_tempVerts[j].position += vector;
 		}
 		IList<UICharInfo> characters = cachedTextGenerator.characters;
-		int sourceCharacterIndex = GetSourceCharacterIndex(_1);
+		int sourceCharacterIndex = GetSourceCharacterIndex(p1);
 		int generatedCharacterIndex = GetGeneratedCharacterIndex(text, sourceCharacterIndex, characters.Count);
 		if (generatedCharacterIndex >= 0 && generatedCharacterIndex < characters.Count)
 		{
-			_1 = (0f - characters.get_Item(generatedCharacterIndex).charWidth) * _1;
+			p5 = (0f - characters.get_Item(generatedCharacterIndex).charWidth) * p3;
 		}
-		_1 = _2;
+		p4 = p6;
 		return true;
 	}
 
-	private int GetGeneratedLineIndex(int _1)
+	private int GetGeneratedLineIndex(int p1)
 	{
-		int sourceCharacterIndex = GetSourceCharacterIndex(_1);
+		int sourceCharacterIndex = GetSourceCharacterIndex(p1);
 		if (sourceCharacterIndex < 0)
 		{
 			return -1;
@@ -578,10 +578,10 @@ public class ActiveText : Text
 		return GetGeneratedLineIndex(cachedTextGenerator.lines, generatedCharacterIndex);
 	}
 
-	private bool TryGetLineHeadPunctuationLineIndex(int _1, out int _1)
+	private bool TryGetLineHeadPunctuationLineIndex(int p1, out int p2)
 	{
-		_1 = -1;
-		int sourceCharacterIndex = GetSourceCharacterIndex(_1);
+		p2 = -1;
+		int sourceCharacterIndex = GetSourceCharacterIndex(p1);
 		if (sourceCharacterIndex <= 0)
 		{
 			return false;
@@ -620,7 +620,7 @@ public class ActiveText : Text
 				int num3 = FindNextContentCharacterIndex(text, sourceCharacterIndex2);
 				if (num3 >= 0 && num3 < num2 && !HasManualLineBreakBefore(text, num3) && IsLineLeadingPunctuationSequence(sourceCharacterIndex2, sourceCharacterIndex))
 				{
-					_1 = i;
+					p2 = i;
 					return true;
 				}
 			}
@@ -628,15 +628,15 @@ public class ActiveText : Text
 		return false;
 	}
 
-	private bool HasManualLineBreakBefore(string _1, int _1)
+	private bool HasManualLineBreakBefore(string p1, int p2)
 	{
-		for (int num = _1 - 1; num >= 0; num--)
+		for (int num = p2 - 1; num >= 0; num--)
 		{
-			char c = _1.get_Chars(num);
+			char c = p1.get_Chars(num);
 			switch (c)
 			{
 			case '>':
-				while (num >= 0 && _1.get_Chars(num) != '<')
+				while (num >= 0 && p1.get_Chars(num) != '<')
 				{
 					num--;
 				}
@@ -650,12 +650,12 @@ public class ActiveText : Text
 		return false;
 	}
 
-	private int FindNextContentCharacterIndex(string _1, int _1)
+	private int FindNextContentCharacterIndex(string p1, int p2)
 	{
 		bool flag = false;
-		for (int i = _1; i < _1.Length; i++)
+		for (int i = p2; i < p1.Length; i++)
 		{
-			char c = _1.get_Chars(i);
+			char c = p1.get_Chars(i);
 			if (c == '<')
 			{
 				flag = true;
@@ -675,14 +675,14 @@ public class ActiveText : Text
 		return -1;
 	}
 
-	private int FindPreviousContentCharacterIndex(string _1, int _1)
+	private int FindPreviousContentCharacterIndex(string p1, int p2)
 	{
-		for (int num = _1 - 1; num >= 0; num--)
+		for (int num = p2 - 1; num >= 0; num--)
 		{
-			switch (_1.get_Chars(num))
+			switch (p1.get_Chars(num))
 			{
 			case '>':
-				while (num >= 0 && _1.get_Chars(num) != '<')
+				while (num >= 0 && p1.get_Chars(num) != '<')
 				{
 					num--;
 				}
@@ -696,37 +696,37 @@ public class ActiveText : Text
 		return -1;
 	}
 
-	private int GetPunctuationSequenceCount(string _1, int _1, out int _1)
+	private int GetPunctuationSequenceCount(string p1, int p2, out int p3)
 	{
-		_1 = -1;
-		if (_1 < 0 || _1 >= _1.Length || "，。、；：！？…’”）〕〉》」』】〗〙〛,.;:!?%)]}>".IndexOf(_1.get_Chars(_1)) < 0)
+		p3 = -1;
+		if (p2 < 0 || p2 >= p1.Length || "，。、；：！？…’”）〕〉》」』】〗〙〛,.;:!?%)]}>".IndexOf(p1.get_Chars(p2)) < 0)
 		{
 			return 0;
 		}
 		int num = 1;
-		int num2 = FindPreviousContentCharacterIndex(_1, _1);
-		while (num2 >= 0 && "，。、；：！？…’”）〕〉》」』】〗〙〛,.;:!?%)]}>".IndexOf(_1.get_Chars(num2)) >= 0)
+		int num2 = FindPreviousContentCharacterIndex(p1, p2);
+		while (num2 >= 0 && "，。、；：！？…’”）〕〉》」』】〗〙〛,.;:!?%)]}>".IndexOf(p1.get_Chars(num2)) >= 0)
 		{
 			num++;
-			num2 = FindPreviousContentCharacterIndex(_1, num2);
+			num2 = FindPreviousContentCharacterIndex(p1, num2);
 		}
-		if (num2 >= 0 && _1.get_Chars(num2) != '\n')
+		if (num2 >= 0 && p1.get_Chars(num2) != '\n')
 		{
-			_1 = num2;
+			p3 = num2;
 		}
-		int num3 = FindNextContentCharacterIndex(_1, _1 + 1);
-		while (num3 >= 0 && "，。、；：！？…’”）〕〉》」』】〗〙〛,.;:!?%)]}>".IndexOf(_1.get_Chars(num3)) >= 0)
+		int num3 = FindNextContentCharacterIndex(p1, p2 + 1);
+		while (num3 >= 0 && "，。、；：！？…’”）〕〉》」』】〗〙〛,.;:!?%)]}>".IndexOf(p1.get_Chars(num3)) >= 0)
 		{
 			num++;
-			num3 = FindNextContentCharacterIndex(_1, num3 + 1);
+			num3 = FindNextContentCharacterIndex(p1, num3 + 1);
 		}
 		return num;
 	}
 
-	private bool IsLineLeadingPunctuationSequence(int _1, int _1)
+	private bool IsLineLeadingPunctuationSequence(int p1, int p2)
 	{
 		bool flag = false;
-		for (int i = _1; i <= _1; i++)
+		for (int i = p1; i <= p2; i++)
 		{
 			char c = text.get_Chars(i);
 			if (c == '<')
@@ -748,7 +748,7 @@ public class ActiveText : Text
 		return true;
 	}
 
-	private int GetSourceCharacterIndex(int _1)
+	private int GetSourceCharacterIndex(int p1)
 	{
 		int num = 0;
 		bool flag = false;
@@ -768,7 +768,7 @@ public class ActiveText : Text
 			}
 			else if (c != '\r' && c != '\n' && !char.IsWhiteSpace(c))
 			{
-				if (num == _1)
+				if (num == p1)
 				{
 					return i;
 				}
@@ -816,7 +816,7 @@ public class ActiveText : Text
 		}
 		if (m_curShowLength == m_textShowLength && (!m_useAnim || IsCurveStateAllEnd()))
 		{
-			FinishInternal(_1: false);
+			FinishInternal(p1: false);
 		}
 	}
 }

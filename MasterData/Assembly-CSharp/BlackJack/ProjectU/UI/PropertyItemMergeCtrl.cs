@@ -23,24 +23,24 @@ public class PropertyItemMergeCtrl : UIControllerBase
 	[AutoBind("./TitleText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_txtTitle;
 
-	public void ShowProp(PropertiesId _1, int _1)
+	public void ShowProp(PropertiesId p1, int p2)
 	{
 		m_stateCtrl.SetToUIStateExtra("Normal");
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		m_txtTitle.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-		UIUtility.SetCharacterPropImg(m_imgIcon, _1);
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
+		m_txtTitle.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+		UIUtility.SetCharacterPropImg(m_imgIcon, p1);
 		if (m_unlocktxt != null)
 		{
-			if (_1 > 0)
+			if (p2 > 0)
 			{
-				m_unlocktxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock), _1);
+				m_unlocktxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulPropUnLock), p2);
 			}
 			else
 			{
 				m_unlocktxt.text = "";
 			}
 		}
-		mPropId = _1;
+		mPropId = p1;
 	}
 
 	public void SetGreyState()

@@ -27,16 +27,16 @@ public class BattleResultRelicUICtrl : BattleResultProcessUIController
 		End();
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
 		m_canStart = true;
-		_1.GetIntParam("relicTotalDamage", out var _2);
-		_1.GetIntParam("relicMaxDamage", out var _3);
-		bool flag = _1.GetIntParam("relicTotalNew", out var _4) && _4 > 0;
-		bool flag2 = _1.GetIntParam("relicMaxNew", out _4) && _4 > 0;
-		m_newRelicHurtTxt.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(_2));
-		m_newOnceHurtTxt.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(_3));
-		m_newGroupRelicHurt.SetActiveSafely(flag);
-		m_newGroupOnceHurt.SetActiveSafely(flag2);
+		p1.GetIntParam("relicTotalDamage", out var p2);
+		p1.GetIntParam("relicMaxDamage", out var p3);
+		bool p4 = p1.GetIntParam("relicTotalNew", out var p5) && p5 > 0;
+		bool p6 = p1.GetIntParam("relicMaxNew", out p5) && p5 > 0;
+		m_newRelicHurtTxt.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(p2));
+		m_newOnceHurtTxt.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(p3));
+		m_newGroupRelicHurt.SetActiveSafely(p4);
+		m_newGroupOnceHurt.SetActiveSafely(p6);
 	}
 }

@@ -172,17 +172,17 @@ public sealed class ConfigDataCharacterReInforceInfo : IMessage<ConfigDataCharac
 		}
 	}
 
-	public int GetSkillId(int _1, bool _1 = false)
+	public int GetSkillId(int p1, bool p2 = false)
 	{
-		if (_1 == 4)
+		if (p1 == 4)
 		{
 			return Skill4Star;
 		}
-		if (_1 > 4)
+		if (p1 > 4)
 		{
 			return Skill56Star;
 		}
-		if (_1)
+		if (p2)
 		{
 			if (Skill4Star <= 0)
 			{
@@ -193,9 +193,9 @@ public sealed class ConfigDataCharacterReInforceInfo : IMessage<ConfigDataCharac
 		return 0;
 	}
 
-	public static bool BattleIsSupportReInforce(BattleType _1)
+	public static bool BattleIsSupportReInforce(BattleType p1)
 	{
-		return s_reinforceBattleType.Contains(_1);
+		return s_reinforceBattleType.Contains(p1);
 	}
 
 	[DebuggerNonUserCode]
@@ -204,18 +204,18 @@ public sealed class ConfigDataCharacterReInforceInfo : IMessage<ConfigDataCharac
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterReInforceInfo(ConfigDataCharacterReInforceInfo _1)
+	public ConfigDataCharacterReInforceInfo(ConfigDataCharacterReInforceInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharId_ = _1.CharId_;
-		UnlockNeedStar_ = _1.UnlockNeedStar_;
-		UnlockNeedItems_ = _1.UnlockNeedItems_.Clone();
-		Skill4Star_ = _1.Skill4Star_;
-		Skill56Star_ = _1.Skill56Star_;
-		AssistId4Star_ = _1.AssistId4Star_;
-		AssistId56Star_ = _1.AssistId56Star_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharId_ = p1.CharId_;
+		UnlockNeedStar_ = p1.UnlockNeedStar_;
+		UnlockNeedItems_ = p1.UnlockNeedItems_.Clone();
+		Skill4Star_ = p1.Skill4Star_;
+		Skill56Star_ = p1.Skill56Star_;
+		AssistId4Star_ = p1.AssistId4Star_;
+		AssistId56Star_ = p1.AssistId56Star_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -225,55 +225,55 @@ public sealed class ConfigDataCharacterReInforceInfo : IMessage<ConfigDataCharac
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterReInforceInfo);
+		return Equals(p1 as ConfigDataCharacterReInforceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterReInforceInfo _1)
+	public bool Equals(ConfigDataCharacterReInforceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (UnlockNeedStar != _1.UnlockNeedStar)
+		if (UnlockNeedStar != p1.UnlockNeedStar)
 		{
 			return false;
 		}
-		if (!UnlockNeedItems_.Equals(_1.UnlockNeedItems_))
+		if (!UnlockNeedItems_.Equals(p1.UnlockNeedItems_))
 		{
 			return false;
 		}
-		if (Skill4Star != _1.Skill4Star)
+		if (Skill4Star != p1.Skill4Star)
 		{
 			return false;
 		}
-		if (Skill56Star != _1.Skill56Star)
+		if (Skill56Star != p1.Skill56Star)
 		{
 			return false;
 		}
-		if (AssistId4Star != _1.AssistId4Star)
+		if (AssistId4Star != p1.AssistId4Star)
 		{
 			return false;
 		}
-		if (AssistId56Star != _1.AssistId56Star)
+		if (AssistId56Star != p1.AssistId56Star)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -323,47 +323,47 @@ public sealed class ConfigDataCharacterReInforceInfo : IMessage<ConfigDataCharac
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharId);
 		}
 		if (UnlockNeedStar != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UnlockNeedStar);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UnlockNeedStar);
 		}
-		UnlockNeedItems_.WriteTo(_1, _repeated_UnlockNeedItems_codec);
+		UnlockNeedItems_.WriteTo(p1, _repeated_UnlockNeedItems_codec);
 		if (Skill4Star != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Skill4Star);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Skill4Star);
 		}
 		if (Skill56Star != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Skill56Star);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Skill56Star);
 		}
 		if (AssistId4Star != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(AssistId4Star);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(AssistId4Star);
 		}
 		if (AssistId56Star != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(AssistId56Star);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(AssistId56Star);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -408,28 +408,28 @@ public sealed class ConfigDataCharacterReInforceInfo : IMessage<ConfigDataCharac
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterReInforceInfo _1)
+	public void MergeFrom(ConfigDataCharacterReInforceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		if (_1.UnlockNeedStar != 0)
+		if (p1.UnlockNeedStar != 0)
 		{
-			UnlockNeedStar = _1.UnlockNeedStar;
+			UnlockNeedStar = p1.UnlockNeedStar;
 		}
 		if (UnlockNeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			UnlockNeedItems_ = CommonFields.TempItemInfos;
-			UnlockNeedItems_.Add(_1.UnlockNeedItems_);
+			UnlockNeedItems_.Add(p1.UnlockNeedItems_);
 			if (UnlockNeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -441,52 +441,52 @@ public sealed class ConfigDataCharacterReInforceInfo : IMessage<ConfigDataCharac
 		}
 		else
 		{
-			UnlockNeedItems_.Add(_1.UnlockNeedItems_);
+			UnlockNeedItems_.Add(p1.UnlockNeedItems_);
 		}
-		if (_1.Skill4Star != 0)
+		if (p1.Skill4Star != 0)
 		{
-			Skill4Star = _1.Skill4Star;
+			Skill4Star = p1.Skill4Star;
 		}
-		if (_1.Skill56Star != 0)
+		if (p1.Skill56Star != 0)
 		{
-			Skill56Star = _1.Skill56Star;
+			Skill56Star = p1.Skill56Star;
 		}
-		if (_1.AssistId4Star != 0)
+		if (p1.AssistId4Star != 0)
 		{
-			AssistId4Star = _1.AssistId4Star;
+			AssistId4Star = p1.AssistId4Star;
 		}
-		if (_1.AssistId56Star != 0)
+		if (p1.AssistId56Star != 0)
 		{
-			AssistId56Star = _1.AssistId56Star;
+			AssistId56Star = p1.AssistId56Star;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 32u:
-				UnlockNeedStar = _1.ReadInt32();
+				UnlockNeedStar = p1.ReadInt32();
 				break;
 			case 42u:
 				if (UnlockNeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					UnlockNeedItems_ = CommonFields.TempItemInfos;
-					UnlockNeedItems_.AddEntriesFrom(_1, _repeated_UnlockNeedItems_codec);
+					UnlockNeedItems_.AddEntriesFrom(p1, _repeated_UnlockNeedItems_codec);
 					if (UnlockNeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -498,20 +498,20 @@ public sealed class ConfigDataCharacterReInforceInfo : IMessage<ConfigDataCharac
 				}
 				else
 				{
-					UnlockNeedItems_.AddEntriesFrom(_1, _repeated_UnlockNeedItems_codec);
+					UnlockNeedItems_.AddEntriesFrom(p1, _repeated_UnlockNeedItems_codec);
 				}
 				break;
 			case 48u:
-				Skill4Star = _1.ReadInt32();
+				Skill4Star = p1.ReadInt32();
 				break;
 			case 56u:
-				Skill56Star = _1.ReadInt32();
+				Skill56Star = p1.ReadInt32();
 				break;
 			case 64u:
-				AssistId4Star = _1.ReadInt32();
+				AssistId4Star = p1.ReadInt32();
 				break;
 			case 72u:
-				AssistId56Star = _1.ReadInt32();
+				AssistId56Star = p1.ReadInt32();
 				break;
 			}
 		}

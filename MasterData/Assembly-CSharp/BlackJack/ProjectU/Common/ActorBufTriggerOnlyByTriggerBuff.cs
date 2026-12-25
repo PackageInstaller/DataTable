@@ -4,17 +4,17 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufTriggerOnlyByTriggerBuff : ActorBufTriggerable
 {
-	public ActorBufTriggerOnlyByTriggerBuff(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufTriggerOnlyByTriggerBuff(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		base._0024HkC();
+		base._0024flC();
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 	}
 }

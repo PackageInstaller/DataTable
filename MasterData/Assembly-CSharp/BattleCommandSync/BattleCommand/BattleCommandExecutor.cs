@@ -7,318 +7,318 @@ public class BattleCommandExecutor
 {
 	protected readonly BattleBase m_battle;
 
-	public BattleCommandExecutor(BattleBase _1)
+	public BattleCommandExecutor(BattleBase p1)
 	{
-		m_battle = _1;
+		m_battle = p1;
 	}
 
-	public virtual bool CheckCommandExec(IRawBattleCommand _1, out int _1)
+	public virtual bool CheckCommandExec(IRawBattleCommand p1, out int p2)
 	{
-		switch (_1._0024pHd())
+		switch (p1._0024rId())
 		{
 		case BattleCommandType.Echo:
-			_1 = 0;
+			p2 = 0;
 			return true;
 		case BattleCommandType.SetPlayerActorInFormation:
 		{
-			RawBattleCommandSetPlayerActorInFormation rawBattleCommandSetPlayerActorInFormation = _1 as RawBattleCommandSetPlayerActorInFormation;
-			return m_battle._0024IXC(rawBattleCommandSetPlayerActorInFormation._0024OHd(), rawBattleCommandSetPlayerActorInFormation.CharInstanceInfo, rawBattleCommandSetPlayerActorInFormation.Location, out _1);
+			RawBattleCommandSetPlayerActorInFormation rawBattleCommandSetPlayerActorInFormation = p1 as RawBattleCommandSetPlayerActorInFormation;
+			return m_battle._0024jYC(rawBattleCommandSetPlayerActorInFormation._0024QId(), rawBattleCommandSetPlayerActorInFormation.CharInstanceInfo, rawBattleCommandSetPlayerActorInFormation.Location, out p2);
 		}
 		case BattleCommandType.RemovePlayerActorInFormation:
 		{
-			RawBattleCommandRemovePlayerActorInFormation rawBattleCommandRemovePlayerActorInFormation = _1 as RawBattleCommandRemovePlayerActorInFormation;
-			return m_battle._0024bWA(rawBattleCommandRemovePlayerActorInFormation._0024OHd(), rawBattleCommandRemovePlayerActorInFormation.ActorId, Grid2D.Null, out _1);
+			RawBattleCommandRemovePlayerActorInFormation rawBattleCommandRemovePlayerActorInFormation = p1 as RawBattleCommandRemovePlayerActorInFormation;
+			return m_battle._0024vWA(rawBattleCommandRemovePlayerActorInFormation._0024QId(), rawBattleCommandRemovePlayerActorInFormation.ActorId, Grid2D.Null, out p2);
 		}
 		case BattleCommandType.MovePlayerActorInFormation:
 		{
-			RawBattleCommandMovePlayerActorInFormation rawBattleCommandMovePlayerActorInFormation = _1 as RawBattleCommandMovePlayerActorInFormation;
-			return m_battle._0024KXC(rawBattleCommandMovePlayerActorInFormation._0024OHd(), rawBattleCommandMovePlayerActorInFormation.ActorId, rawBattleCommandMovePlayerActorInFormation.Location, out _1);
+			RawBattleCommandMovePlayerActorInFormation rawBattleCommandMovePlayerActorInFormation = p1 as RawBattleCommandMovePlayerActorInFormation;
+			return m_battle._0024lYC(rawBattleCommandMovePlayerActorInFormation._0024QId(), rawBattleCommandMovePlayerActorInFormation.ActorId, rawBattleCommandMovePlayerActorInFormation.Location, out p2);
 		}
 		case BattleCommandType.FormationConfirm:
 		{
-			RawBattleCommandFormationConfirm rawBattleCommandFormationConfirm = _1 as RawBattleCommandFormationConfirm;
+			RawBattleCommandFormationConfirm rawBattleCommandFormationConfirm = p1 as RawBattleCommandFormationConfirm;
 			if (rawBattleCommandFormationConfirm.ExecuteTime == 0L)
 			{
 				rawBattleCommandFormationConfirm.ExecuteTime = DateTime.Now.Ticks;
 			}
-			return m_battle._0024SXC(rawBattleCommandFormationConfirm._0024OHd(), out _1);
+			return m_battle._0024tYC(rawBattleCommandFormationConfirm._0024QId(), out p2);
 		}
 		case BattleCommandType.CancelFormationConfirm:
 		{
-			RawBattleCommandCancelFormationConfirm rawBattleCommandCancelFormationConfirm = _1 as RawBattleCommandCancelFormationConfirm;
-			return m_battle._0024NxC(rawBattleCommandCancelFormationConfirm._0024OHd(), out _1);
+			RawBattleCommandCancelFormationConfirm rawBattleCommandCancelFormationConfirm = p1 as RawBattleCommandCancelFormationConfirm;
+			return m_battle._0024oyC(rawBattleCommandCancelFormationConfirm._0024QId(), out p2);
 		}
 		case BattleCommandType.SelectSkill:
 		{
-			_1 = 0;
-			RawBattleCommandActorSelectSkill rawBattleCommandActorSelectSkill = _1 as RawBattleCommandActorSelectSkill;
+			p2 = 0;
+			RawBattleCommandActorSelectSkill rawBattleCommandActorSelectSkill = p1 as RawBattleCommandActorSelectSkill;
 			if (rawBattleCommandActorSelectSkill.SkillType == SkillTypeEnum.PositiveSkill)
 			{
 				if (rawBattleCommandActorSelectSkill.IsSelect)
 				{
-					m_battle._0024lWA(rawBattleCommandActorSelectSkill._0024OHd(), rawBattleCommandActorSelectSkill.ActorId, rawBattleCommandActorSelectSkill.SkillId, out _1);
+					m_battle._0024fxA(rawBattleCommandActorSelectSkill._0024QId(), rawBattleCommandActorSelectSkill.ActorId, rawBattleCommandActorSelectSkill.SkillId, out p2);
 				}
 				else
 				{
-					m_battle._0024mWA(rawBattleCommandActorSelectSkill._0024OHd(), rawBattleCommandActorSelectSkill.ActorId, rawBattleCommandActorSelectSkill.SkillId, out _1);
+					m_battle._0024gxA(rawBattleCommandActorSelectSkill._0024QId(), rawBattleCommandActorSelectSkill.ActorId, rawBattleCommandActorSelectSkill.SkillId, out p2);
 				}
 			}
 			else if (rawBattleCommandActorSelectSkill.SkillType == SkillTypeEnum.PassiveSkill)
 			{
 				if (rawBattleCommandActorSelectSkill.IsSelect)
 				{
-					m_battle._0024MWA(rawBattleCommandActorSelectSkill._0024OHd(), rawBattleCommandActorSelectSkill.ActorId, rawBattleCommandActorSelectSkill.SkillId, out _1);
+					m_battle._0024GxA(rawBattleCommandActorSelectSkill._0024QId(), rawBattleCommandActorSelectSkill.ActorId, rawBattleCommandActorSelectSkill.SkillId, out p2);
 				}
 				else
 				{
-					m_battle._0024nWA(rawBattleCommandActorSelectSkill._0024OHd(), rawBattleCommandActorSelectSkill.ActorId, rawBattleCommandActorSelectSkill.SkillId, out _1);
+					m_battle._0024hxA(rawBattleCommandActorSelectSkill._0024QId(), rawBattleCommandActorSelectSkill.ActorId, rawBattleCommandActorSelectSkill.SkillId, out p2);
 				}
 			}
-			return _1 == 0;
+			return p2 == 0;
 		}
 		case BattleCommandType.CastSkill:
 		{
-			RawBattleCommandActorCastSkill rawBattleCommandActorCastSkill = _1 as RawBattleCommandActorCastSkill;
-			if (rawBattleCommandActorCastSkill.FightStep != m_battle._0024IzC())
+			RawBattleCommandActorCastSkill rawBattleCommandActorCastSkill = p1 as RawBattleCommandActorCastSkill;
+			if (rawBattleCommandActorCastSkill.FightStep != m_battle._0024Jad())
 			{
-				_1 = 1054;
+				p2 = 1054;
 				return false;
 			}
-			foreach (BattleActorChar item in m_battle._0024qUC())
+			foreach (BattleActorChar item in m_battle._0024QVC())
 			{
-				if (item is BattleActorPlayer battleActorPlayer2 && battleActorPlayer2._0024qJC() && battleActorPlayer2._0024AFC() != rawBattleCommandActorCastSkill.ActorId)
+				if (item is BattleActorPlayer battleActorPlayer2 && battleActorPlayer2._0024NKC() && battleActorPlayer2._0024wgC() != rawBattleCommandActorCastSkill.ActorId)
 				{
-					m_battle._0024HWA(battleActorPlayer2._0024UJC(), battleActorPlayer2._0024AFC());
+					m_battle._0024BxA(battleActorPlayer2._0024sKC(), battleActorPlayer2._0024wgC());
 				}
 			}
-			if (!m_battle._0024GWA(rawBattleCommandActorCastSkill._0024OHd(), rawBattleCommandActorCastSkill.ActorId))
+			if (!m_battle._0024AxA(rawBattleCommandActorCastSkill._0024QId(), rawBattleCommandActorCastSkill.ActorId))
 			{
-				_1 = 1009;
+				p2 = 1009;
 				return false;
 			}
-			m_battle._0024Tdd(rawBattleCommandActorCastSkill.ActorId)?._0024IHC();
+			m_battle._0024Ved(rawBattleCommandActorCastSkill.ActorId)?._0024EIC();
 			if (rawBattleCommandActorCastSkill.UsedPublicInputTimeOut != 0)
 			{
-				m_battle._0024oXA(rawBattleCommandActorCastSkill._0024OHd(), rawBattleCommandActorCastSkill.UsedPublicInputTimeOut);
+				m_battle._0024iyA(rawBattleCommandActorCastSkill._0024QId(), rawBattleCommandActorCastSkill.UsedPublicInputTimeOut);
 			}
 			else
 			{
-				uint num4 = m_battle._0024NXA(rawBattleCommandActorCastSkill._0024OHd());
+				uint num4 = m_battle._0024HyA(rawBattleCommandActorCastSkill._0024QId());
 				if (num4 != 0)
 				{
-					rawBattleCommandActorCastSkill._0024BIb(num4);
+					rawBattleCommandActorCastSkill._0024Hjb(num4);
 				}
 			}
 			if (rawBattleCommandActorCastSkill.ExecuteTime == 0L)
 			{
 				rawBattleCommandActorCastSkill.ExecuteTime = DateTime.Now.Ticks;
 			}
-			return m_battle._0024IWA(rawBattleCommandActorCastSkill._0024OHd(), rawBattleCommandActorCastSkill.ActorId, rawBattleCommandActorCastSkill.SkillId, rawBattleCommandActorCastSkill.MoveLocation, rawBattleCommandActorCastSkill.CastLocation1, rawBattleCommandActorCastSkill.CastLocation2, out _1);
+			return m_battle._0024CxA(rawBattleCommandActorCastSkill._0024QId(), rawBattleCommandActorCastSkill.ActorId, rawBattleCommandActorCastSkill.SkillId, rawBattleCommandActorCastSkill.MoveLocation, rawBattleCommandActorCastSkill.CastLocation1, rawBattleCommandActorCastSkill.CastLocation2, out p2);
 		}
 		case BattleCommandType.Wait:
 		{
-			RawBattleCommandActorWait rawBattleCommandActorWait = _1 as RawBattleCommandActorWait;
-			if (rawBattleCommandActorWait.FightStep != m_battle._0024IzC())
+			RawBattleCommandActorWait rawBattleCommandActorWait = p1 as RawBattleCommandActorWait;
+			if (rawBattleCommandActorWait.FightStep != m_battle._0024Jad())
 			{
-				_1 = 1054;
+				p2 = 1054;
 				return false;
 			}
-			foreach (BattleActorChar item2 in m_battle._0024qUC())
+			foreach (BattleActorChar item2 in m_battle._0024QVC())
 			{
-				if (item2 is BattleActorPlayer battleActorPlayer && battleActorPlayer._0024qJC() && battleActorPlayer._0024AFC() != rawBattleCommandActorWait.ActorId)
+				if (item2 is BattleActorPlayer battleActorPlayer && battleActorPlayer._0024NKC() && battleActorPlayer._0024wgC() != rawBattleCommandActorWait.ActorId)
 				{
-					m_battle._0024HWA(battleActorPlayer._0024UJC(), battleActorPlayer._0024AFC());
+					m_battle._0024BxA(battleActorPlayer._0024sKC(), battleActorPlayer._0024wgC());
 				}
 			}
-			if (!m_battle._0024GWA(rawBattleCommandActorWait._0024OHd(), rawBattleCommandActorWait.ActorId))
+			if (!m_battle._0024AxA(rawBattleCommandActorWait._0024QId(), rawBattleCommandActorWait.ActorId))
 			{
-				_1 = 1009;
+				p2 = 1009;
 				return false;
 			}
-			m_battle._0024Tdd(rawBattleCommandActorWait.ActorId)?._0024IHC();
+			m_battle._0024Ved(rawBattleCommandActorWait.ActorId)?._0024EIC();
 			if (rawBattleCommandActorWait.UsedPublicInputTimeOut != 0)
 			{
-				m_battle._0024oXA(rawBattleCommandActorWait._0024OHd(), rawBattleCommandActorWait.UsedPublicInputTimeOut);
+				m_battle._0024iyA(rawBattleCommandActorWait._0024QId(), rawBattleCommandActorWait.UsedPublicInputTimeOut);
 			}
 			else
 			{
-				uint num = m_battle._0024NXA(rawBattleCommandActorWait._0024OHd());
+				uint num = m_battle._0024HyA(rawBattleCommandActorWait._0024QId());
 				if (num != 0)
 				{
-					rawBattleCommandActorWait._0024cIb(num);
+					rawBattleCommandActorWait._0024ijb(num);
 				}
 			}
 			if (rawBattleCommandActorWait.ExecuteTime == 0L)
 			{
 				rawBattleCommandActorWait.ExecuteTime = DateTime.Now.Ticks;
 			}
-			return m_battle._0024jWA(rawBattleCommandActorWait._0024OHd(), rawBattleCommandActorWait.ActorId, rawBattleCommandActorWait.MoveLocation, out _1);
+			return m_battle._0024dxA(rawBattleCommandActorWait._0024QId(), rawBattleCommandActorWait.ActorId, rawBattleCommandActorWait.MoveLocation, out p2);
 		}
 		case BattleCommandType.SetTrusteeship:
 		{
-			RawBattleCommandSetTrusteeship rawBattleCommandSetTrusteeship = _1 as RawBattleCommandSetTrusteeship;
-			m_battle._0024KWA(rawBattleCommandSetTrusteeship._0024OHd(), rawBattleCommandSetTrusteeship.IsTrusteeship);
-			_1 = 0;
+			RawBattleCommandSetTrusteeship rawBattleCommandSetTrusteeship = p1 as RawBattleCommandSetTrusteeship;
+			m_battle._0024ExA(rawBattleCommandSetTrusteeship._0024QId(), rawBattleCommandSetTrusteeship.IsTrusteeship);
+			p2 = 0;
 			return true;
 		}
 		case BattleCommandType.GiveUp:
 		{
-			RawBattleCommandGiveUp rawBattleCommandGiveUp = _1 as RawBattleCommandGiveUp;
-			return m_battle._0024VDd(rawBattleCommandGiveUp._0024OHd(), rawBattleCommandGiveUp.GiveUpType, out _1);
+			RawBattleCommandGiveUp rawBattleCommandGiveUp = p1 as RawBattleCommandGiveUp;
+			return m_battle._0024XEd(rawBattleCommandGiveUp._0024QId(), rawBattleCommandGiveUp.GiveUpType, out p2);
 		}
 		case BattleCommandType.SetBattleAssist:
 		{
-			RawBattleCommandSetBattleAssist rawBattleCommandSetBattleAssist = _1 as RawBattleCommandSetBattleAssist;
-			ControllerId controllerId = rawBattleCommandSetBattleAssist._0024OHd();
-			return m_battle._0024Rcd(controllerId, rawBattleCommandSetBattleAssist.BattleAssistId, out _1);
+			RawBattleCommandSetBattleAssist rawBattleCommandSetBattleAssist = p1 as RawBattleCommandSetBattleAssist;
+			ControllerId p3 = rawBattleCommandSetBattleAssist._0024QId();
+			return m_battle._0024Sdd(p3, rawBattleCommandSetBattleAssist.BattleAssistId, out p2);
 		}
 		case BattleCommandType.ConnectStatusUpdate:
 		{
-			RawBattleCommandConnectStatusUpdate rawBattleCommandConnectStatusUpdate = _1 as RawBattleCommandConnectStatusUpdate;
-			_1 = 0;
-			m_battle._0024rDC(rawBattleCommandConnectStatusUpdate._0024OHd(), rawBattleCommandConnectStatusUpdate.IsConnected);
+			RawBattleCommandConnectStatusUpdate rawBattleCommandConnectStatusUpdate = p1 as RawBattleCommandConnectStatusUpdate;
+			p2 = 0;
+			m_battle._0024mEC(rawBattleCommandConnectStatusUpdate._0024QId(), rawBattleCommandConnectStatusUpdate.IsConnected);
 			return true;
 		}
 		case BattleCommandType.StartTeamQuitVote:
 		{
-			RawBattleCommandStartTeamQuitVote rawBattleCommandStartTeamQuitVote = _1 as RawBattleCommandStartTeamQuitVote;
-			_1 = 0;
-			return m_battle._0024Ped(rawBattleCommandStartTeamQuitVote._0024OHd(), out _1);
+			RawBattleCommandStartTeamQuitVote rawBattleCommandStartTeamQuitVote = p1 as RawBattleCommandStartTeamQuitVote;
+			p2 = 0;
+			return m_battle._0024Rfd(rawBattleCommandStartTeamQuitVote._0024QId(), out p2);
 		}
 		case BattleCommandType.JoinTeamQuitVote:
 		{
-			RawBattleCommandJoinTeamQuitVote rawBattleCommandJoinTeamQuitVote = _1 as RawBattleCommandJoinTeamQuitVote;
-			_1 = 0;
-			return m_battle._0024Qed(rawBattleCommandJoinTeamQuitVote._0024OHd(), rawBattleCommandJoinTeamQuitVote.Status, out _1);
+			RawBattleCommandJoinTeamQuitVote rawBattleCommandJoinTeamQuitVote = p1 as RawBattleCommandJoinTeamQuitVote;
+			p2 = 0;
+			return m_battle._0024Sfd(rawBattleCommandJoinTeamQuitVote._0024QId(), rawBattleCommandJoinTeamQuitVote.Status, out p2);
 		}
 		case BattleCommandType.GetReady:
 		{
-			RawBattleCommandGetReady rawBattleCommandGetReady = _1 as RawBattleCommandGetReady;
+			RawBattleCommandGetReady rawBattleCommandGetReady = p1 as RawBattleCommandGetReady;
 			if (rawBattleCommandGetReady.GetReadyTime == 0L)
 			{
-				rawBattleCommandGetReady._0024CIb(DateTime.Now.Ticks);
+				rawBattleCommandGetReady._0024Ijb(DateTime.Now.Ticks);
 			}
-			return m_battle._0024tXA(rawBattleCommandGetReady._0024OHd(), rawBattleCommandGetReady.GetReadyTime, out _1);
+			return m_battle._0024nyA(rawBattleCommandGetReady._0024QId(), rawBattleCommandGetReady.GetReadyTime, out p2);
 		}
 		case BattleCommandType.BanPick:
 		{
-			RawBattleCommandBanPick rawBattleCommandBanPick = _1 as RawBattleCommandBanPick;
+			RawBattleCommandBanPick rawBattleCommandBanPick = p1 as RawBattleCommandBanPick;
 			if (rawBattleCommandBanPick.UsedPublicBanPickTimeOut != 0)
 			{
-				m_battle._0024qXA(rawBattleCommandBanPick._0024OHd(), rawBattleCommandBanPick.UsedPublicBanPickTimeOut);
+				m_battle._0024kyA(rawBattleCommandBanPick._0024QId(), rawBattleCommandBanPick.UsedPublicBanPickTimeOut);
 			}
 			else
 			{
-				uint num2 = m_battle._0024PXA(rawBattleCommandBanPick._0024OHd());
+				uint num2 = m_battle._0024JyA(rawBattleCommandBanPick._0024QId());
 				if (num2 != 0)
 				{
-					rawBattleCommandBanPick._0024dIb(num2);
+					rawBattleCommandBanPick._0024jjb(num2);
 				}
 			}
 			if (rawBattleCommandBanPick.ExecuteTime == 0L)
 			{
 				rawBattleCommandBanPick.ExecuteTime = DateTime.Now.Ticks;
 			}
-			return m_battle._0024cxC(rawBattleCommandBanPick._0024OHd(), rawBattleCommandBanPick.BanPickType, rawBattleCommandBanPick.TargetCharIds, rawBattleCommandBanPick.ExecuteTime, out _1, ref rawBattleCommandBanPick.PickedCharInfos);
+			return m_battle._0024CyC(rawBattleCommandBanPick._0024QId(), rawBattleCommandBanPick.BanPickType, rawBattleCommandBanPick.TargetCharIds, rawBattleCommandBanPick.ExecuteTime, out p2, ref rawBattleCommandBanPick.PickedCharInfos);
 		}
 		case BattleCommandType.SetFirstAction:
 		{
-			RawBattleCommandSetFirstAction rawBattleCommandSetFirstAction = _1 as RawBattleCommandSetFirstAction;
+			RawBattleCommandSetFirstAction rawBattleCommandSetFirstAction = p1 as RawBattleCommandSetFirstAction;
 			if (rawBattleCommandSetFirstAction.ExecuteTime == 0L)
 			{
 				rawBattleCommandSetFirstAction.ExecuteTime = DateTime.Now.Ticks;
 			}
-			return m_battle._0024ExC(rawBattleCommandSetFirstAction._0024OHd(), rawBattleCommandSetFirstAction.IsFirstAction, rawBattleCommandSetFirstAction.ExecuteTime, out _1);
+			return m_battle._0024fyC(rawBattleCommandSetFirstAction._0024QId(), rawBattleCommandSetFirstAction.IsFirstAction, rawBattleCommandSetFirstAction.ExecuteTime, out p2);
 		}
 		case BattleCommandType.UpdatePrepareTeam:
 		{
-			RawBattleCommandUpdatePrepareTeam rawBattleCommandUpdatePrepareTeam = _1 as RawBattleCommandUpdatePrepareTeam;
+			RawBattleCommandUpdatePrepareTeam rawBattleCommandUpdatePrepareTeam = p1 as RawBattleCommandUpdatePrepareTeam;
 			if (rawBattleCommandUpdatePrepareTeam.ExecuteTime == 0L)
 			{
 				rawBattleCommandUpdatePrepareTeam.ExecuteTime = DateTime.Now.Ticks;
 			}
-			return m_battle._0024FxC(rawBattleCommandUpdatePrepareTeam._0024OHd(), rawBattleCommandUpdatePrepareTeam.BoxCharIds, rawBattleCommandUpdatePrepareTeam.ExecuteTime, out _1);
+			return m_battle._0024gyC(rawBattleCommandUpdatePrepareTeam._0024QId(), rawBattleCommandUpdatePrepareTeam.BoxCharIds, rawBattleCommandUpdatePrepareTeam.ExecuteTime, out p2);
 		}
 		case BattleCommandType.CardExchangeHandCard:
 		{
-			RawBattleCommandCardExchangeHandCard rawBattleCommandCardExchangeHandCard = _1 as RawBattleCommandCardExchangeHandCard;
+			RawBattleCommandCardExchangeHandCard rawBattleCommandCardExchangeHandCard = p1 as RawBattleCommandCardExchangeHandCard;
 			if (rawBattleCommandCardExchangeHandCard.ExecuteTime == 0L)
 			{
 				rawBattleCommandCardExchangeHandCard.ExecuteTime = DateTime.Now.Ticks;
 			}
-			return m_battle._0024vDd(rawBattleCommandCardExchangeHandCard._0024OHd(), rawBattleCommandCardExchangeHandCard.InstanceCardIds, rawBattleCommandCardExchangeHandCard.ExecuteTime, out _1);
+			return m_battle._0024xEd(rawBattleCommandCardExchangeHandCard._0024QId(), rawBattleCommandCardExchangeHandCard.InstanceCardIds, rawBattleCommandCardExchangeHandCard.ExecuteTime, out p2);
 		}
 		case BattleCommandType.CardPlayCard:
 		{
-			RawBattleCommandCardPlayCard rawBattleCommandCardPlayCard = _1 as RawBattleCommandCardPlayCard;
-			if (rawBattleCommandCardPlayCard.FightStep != m_battle._0024IzC())
+			RawBattleCommandCardPlayCard rawBattleCommandCardPlayCard = p1 as RawBattleCommandCardPlayCard;
+			if (rawBattleCommandCardPlayCard.FightStep != m_battle._0024Jad())
 			{
-				_1 = 1054;
+				p2 = 1054;
 				return false;
 			}
-			return m_battle._0024sWA(rawBattleCommandCardPlayCard._0024OHd(), rawBattleCommandCardPlayCard.CardInstanceId, rawBattleCommandCardPlayCard.ExtraIntParam, rawBattleCommandCardPlayCard.Pos1, rawBattleCommandCardPlayCard.Pos2, out _1);
+			return m_battle._0024mxA(rawBattleCommandCardPlayCard._0024QId(), rawBattleCommandCardPlayCard.CardInstanceId, rawBattleCommandCardPlayCard.ExtraIntParam, rawBattleCommandCardPlayCard.Pos1, rawBattleCommandCardPlayCard.Pos2, out p2);
 		}
 		case BattleCommandType.CardEndTurn:
 		{
-			RawBattleCommandCardEndTurn rawBattleCommandCardEndTurn = _1 as RawBattleCommandCardEndTurn;
-			if (rawBattleCommandCardEndTurn.FightStep != m_battle._0024IzC())
+			RawBattleCommandCardEndTurn rawBattleCommandCardEndTurn = p1 as RawBattleCommandCardEndTurn;
+			if (rawBattleCommandCardEndTurn.FightStep != m_battle._0024Jad())
 			{
-				_1 = 1054;
+				p2 = 1054;
 				return false;
 			}
 			if (rawBattleCommandCardEndTurn.NextTurnInputTimeout > 0)
 			{
-				m_battle._0024rXA(rawBattleCommandCardEndTurn.NextTurnInputTimeout);
+				m_battle._0024lyA(rawBattleCommandCardEndTurn.NextTurnInputTimeout);
 			}
 			else
 			{
-				int num3 = m_battle._0024RXA(rawBattleCommandCardEndTurn._0024OHd());
+				int num3 = m_battle._0024LyA(rawBattleCommandCardEndTurn._0024QId());
 				if (num3 > 0)
 				{
 					rawBattleCommandCardEndTurn.NextTurnInputTimeout = num3;
-					m_battle._0024rXA(rawBattleCommandCardEndTurn.NextTurnInputTimeout);
+					m_battle._0024lyA(rawBattleCommandCardEndTurn.NextTurnInputTimeout);
 				}
 			}
 			if (rawBattleCommandCardEndTurn.ExecuteTime == 0L)
 			{
 				rawBattleCommandCardEndTurn.ExecuteTime = DateTime.Now.Ticks;
 			}
-			return m_battle._0024TWA(rawBattleCommandCardEndTurn._0024OHd(), rawBattleCommandCardEndTurn.TeamId, out _1);
+			return m_battle._0024NxA(rawBattleCommandCardEndTurn._0024QId(), rawBattleCommandCardEndTurn.TeamId, out p2);
 		}
 		case BattleCommandType.CardCastMonsterRefinerSpell:
 		{
-			RawBattleCommandCardCastMonsterRefinerSpell rawBattleCommandCardCastMonsterRefinerSpell = _1 as RawBattleCommandCardCastMonsterRefinerSpell;
-			if (rawBattleCommandCardCastMonsterRefinerSpell.FightStep != m_battle._0024IzC())
+			RawBattleCommandCardCastMonsterRefinerSpell rawBattleCommandCardCastMonsterRefinerSpell = p1 as RawBattleCommandCardCastMonsterRefinerSpell;
+			if (rawBattleCommandCardCastMonsterRefinerSpell.FightStep != m_battle._0024Jad())
 			{
-				_1 = 1054;
+				p2 = 1054;
 				return false;
 			}
-			return m_battle._0024uWA(rawBattleCommandCardCastMonsterRefinerSpell._0024OHd(), rawBattleCommandCardCastMonsterRefinerSpell.Pos1, rawBattleCommandCardCastMonsterRefinerSpell.Pos2, rawBattleCommandCardCastMonsterRefinerSpell.ExtraIntParam, out _1);
+			return m_battle._0024oxA(rawBattleCommandCardCastMonsterRefinerSpell._0024QId(), rawBattleCommandCardCastMonsterRefinerSpell.Pos1, rawBattleCommandCardCastMonsterRefinerSpell.Pos2, rawBattleCommandCardCastMonsterRefinerSpell.ExtraIntParam, out p2);
 		}
 		case BattleCommandType.GMCmd:
 		{
-			RawBattleCommandGMCmd rawBattleCommandGMCmd = _1 as RawBattleCommandGMCmd;
-			if (rawBattleCommandGMCmd.FightStep != m_battle._0024IzC())
+			RawBattleCommandGMCmd rawBattleCommandGMCmd = p1 as RawBattleCommandGMCmd;
+			if (rawBattleCommandGMCmd.FightStep != m_battle._0024Jad())
 			{
-				_1 = 1054;
+				p2 = 1054;
 				return false;
 			}
-			return m_battle._0024UWA(rawBattleCommandGMCmd._0024OHd(), rawBattleCommandGMCmd.StrCmd, out _1);
+			return m_battle._0024OxA(rawBattleCommandGMCmd._0024QId(), rawBattleCommandGMCmd.StrCmd, out p2);
 		}
 		case BattleCommandType.SetReInforceActorInFormation:
 		{
-			RawBattleCommandSetReInforceActorInFormation rawBattleCommandSetReInforceActorInFormation = _1 as RawBattleCommandSetReInforceActorInFormation;
-			return m_battle._0024PXC(rawBattleCommandSetReInforceActorInFormation._0024OHd(), rawBattleCommandSetReInforceActorInFormation.CharId, rawBattleCommandSetReInforceActorInFormation.SkillId, rawBattleCommandSetReInforceActorInFormation.SkinId, rawBattleCommandSetReInforceActorInFormation.Star, out _1);
+			RawBattleCommandSetReInforceActorInFormation rawBattleCommandSetReInforceActorInFormation = p1 as RawBattleCommandSetReInforceActorInFormation;
+			return m_battle._0024qYC(rawBattleCommandSetReInforceActorInFormation._0024QId(), rawBattleCommandSetReInforceActorInFormation.CharId, rawBattleCommandSetReInforceActorInFormation.SkillId, rawBattleCommandSetReInforceActorInFormation.SkinId, rawBattleCommandSetReInforceActorInFormation.Star, out p2);
 		}
 		case BattleCommandType.RemoveReInforceActorInFormation:
 		{
-			RawBattleCommandRemoveReInforceActorInFormation rawBattleCommandRemoveReInforceActorInFormation = _1 as RawBattleCommandRemoveReInforceActorInFormation;
-			return m_battle._0024QXC(rawBattleCommandRemoveReInforceActorInFormation._0024OHd(), rawBattleCommandRemoveReInforceActorInFormation.CharId, rawBattleCommandRemoveReInforceActorInFormation.SkillId, out _1);
+			RawBattleCommandRemoveReInforceActorInFormation rawBattleCommandRemoveReInforceActorInFormation = p1 as RawBattleCommandRemoveReInforceActorInFormation;
+			return m_battle._0024rYC(rawBattleCommandRemoveReInforceActorInFormation._0024QId(), rawBattleCommandRemoveReInforceActorInFormation.CharId, rawBattleCommandRemoveReInforceActorInFormation.SkillId, out p2);
 		}
 		case BattleCommandType.MoveReInforceActorInFormation:
 		{
-			RawBattleCommandMoveReInforceActorInFormation rawBattleCommandMoveReInforceActorInFormation = _1 as RawBattleCommandMoveReInforceActorInFormation;
-			return m_battle._0024RXC(rawBattleCommandMoveReInforceActorInFormation._0024OHd(), rawBattleCommandMoveReInforceActorInFormation.SkillId1, rawBattleCommandMoveReInforceActorInFormation.SkillId2, out _1);
+			RawBattleCommandMoveReInforceActorInFormation rawBattleCommandMoveReInforceActorInFormation = p1 as RawBattleCommandMoveReInforceActorInFormation;
+			return m_battle._0024sYC(rawBattleCommandMoveReInforceActorInFormation._0024QId(), rawBattleCommandMoveReInforceActorInFormation.SkillId1, rawBattleCommandMoveReInforceActorInFormation.SkillId2, out p2);
 		}
 		default:
 			throw new ArgumentOutOfRangeException();

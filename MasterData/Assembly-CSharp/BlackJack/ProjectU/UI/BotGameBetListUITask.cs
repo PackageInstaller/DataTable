@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITask).Name)
+public class BotGameBetListUITask(string p1) : UITask(typeof(BotGameBetListUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -75,16 +75,16 @@ public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BotGameBetListUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(BotGameBetListUITask).Name);
 		uIIntentReturnable.SetParam(ParamKey_Index, 0);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p2, p3: true, p3);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		UIIntentCustom customIntent = _1 as UIIntentCustom;
+		UIIntentCustom customIntent = p1 as UIIntentCustom;
 		if (customIntent == null)
 		{
 			return;
@@ -93,40 +93,40 @@ public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITas
 		botGameGetBotListNetTask.EventOnStop += (Task task) =>
 		{
 			BotGameGetBotListNetTask botGameGetBotListNetTask2 = task as BotGameGetBotListNetTask;
-			if ((botGameGetBotListNetTask2 == null || botGameGetBotListNetTask2.IsNetworkError || botGameGetBotListNetTask2.Result != 0) && _1 != null)
+			if ((botGameGetBotListNetTask2 == null || botGameGetBotListNetTask2.IsNetworkError || botGameGetBotListNetTask2.Result != 0) && p2 != null)
 			{
-				_1(obj: false);
+				p2(obj: false);
 			}
 			else
 			{
 				customIntent.SetParam(ParamKey_BotTopUsers, botGameGetBotListNetTask2.BotTopUsers);
 				customIntent.SetParam(ParamKey_BotUserInfos, botGameGetBotListNetTask2.BotUserInfos);
 				customIntent.SetParam(ParamKey_UsersSummarys, botGameGetBotListNetTask2.UsersSummarys);
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj: true);
+					p2(obj: true);
 				}
 			}
 		};
 		botGameGetBotListNetTask.Start();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -141,6 +141,7 @@ public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITas
 			m_mainCtrl.SetButtonClickListener("m_ruleBtn", null);
 			m_mainCtrl.SetButtonClickListener("m_kuiXingButton", null);
 			m_mainCtrl.SetButtonClickListener("m_rankRewardButton", null);
+			m_mainCtrl.SetButtonClickListener("m_popularityWinnersButton", null);
 			m_mainCtrl.EventOnBetItemDetailButtonClick -= OnPlayerDetailButtonClick;
 		}
 		UnRegisterNetEvent();
@@ -164,6 +165,7 @@ public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITas
 			m_mainCtrl.SetButtonClickListener("m_ruleBtn", OnRuleButtonClick);
 			m_mainCtrl.SetButtonClickListener("m_kuiXingButton", OnKuiXingBtnClick);
 			m_mainCtrl.SetButtonClickListener("m_rankRewardButton", OnRankRewardButtonClick);
+			m_mainCtrl.SetButtonClickListener("m_popularityWinnersButton", OnPopularityWinnersClick);
 			m_mainCtrl.EventOnBetItemDetailButtonClick += OnPlayerDetailButtonClick;
 		}
 	}
@@ -215,11 +217,11 @@ public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITas
 			}
 			m_usersWeightDic.set_Item(showUser, num);
 		}
-		m_showUserList.Sort((string key, string key2) =>
+		m_showUserList.Sort((string p1, string p2) =>
 		{
-			int num2 = ((!m_myBotUsers.ContainsKey(key) || m_myBotUsers.get_Item(key) <= 0) ? 1 : (-1));
-			int num3 = ((!m_myBotUsers.ContainsKey(key2) || m_myBotUsers.get_Item(key2) <= 0) ? 1 : (-1));
-			return (num2 != num3) ? (num2 - num3) : (m_usersWeightDic.get_Item(key2) - m_usersWeightDic.get_Item(key));
+			int num2 = ((!m_myBotUsers.ContainsKey(p1) || m_myBotUsers.get_Item(p1) <= 0) ? 1 : (-1));
+			int num3 = ((!m_myBotUsers.ContainsKey(p2) || m_myBotUsers.get_Item(p2) <= 0) ? 1 : (-1));
+			return (num2 != num3) ? (num2 - num3) : (m_usersWeightDic.get_Item(p2) - m_usersWeightDic.get_Item(p1));
 		});
 	}
 
@@ -236,7 +238,7 @@ public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITas
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
@@ -251,20 +253,29 @@ public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITas
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnPopularityWinnersClick(UIControllerBase p1)
+	{
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
+		if (botGameGSEntryInfo != null)
+		{
+			BotGamePopularityWinnersUITask.StartUITask(botGameGSEntryInfo.EntryId);
+		}
+	}
+
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameBetListUITask.OnBackButtonClick");
 		ReturnPrevUITask();
 		Pause();
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameBetListUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_BotGameBetList);
 	}
 
-	private void OnPreButtonClick(UIControllerBase _1)
+	private void OnPreButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameBetListUITask.OnPreButtonClick");
 		if (m_index - 1 >= 0)
@@ -275,7 +286,7 @@ public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITas
 		}
 	}
 
-	private void OnNextButtonClick(UIControllerBase _1)
+	private void OnNextButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameBetListUITask.OnNextButtonClick");
 		if ((m_index + 1) * 5 < m_showUserList.Count)
@@ -286,7 +297,7 @@ public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITas
 		}
 	}
 
-	private void OnPlayerDetailButtonClick(string _1)
+	private void OnPlayerDetailButtonClick(string p1)
 	{
 		Debug.Log("BotGameBetListUITask.OnPlayerDetailButtonClick");
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
@@ -295,7 +306,7 @@ public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITas
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			BotGameFormationShowUITask.StartUITask(m_currIntent, m_usersSummarys.get_Item(_1), m_botUserInfos.get_Item(_1), () =>
+			BotGameFormationShowUITask.StartUITask(m_currIntent, m_usersSummarys.get_Item(p1), m_botUserInfos.get_Item(p1), () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(BotGameFormationShowUITask));
 			});
@@ -303,16 +314,16 @@ public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITas
 		});
 	}
 
-	private void OnStoreButtonClick(UIControllerBase _1)
+	private void OnStoreButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameBetListUITask.OnStoreButtonClickButtonClick");
-		List<ILBOperationalActivityBase> list = m_playerContext.GamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_BotGame).ToList();
+		List<ILBOperationalActivityBase> list = m_playerContext.GamePlayer._0024VZD(OperationalActivityType.OperationalActivityType_BotGame).ToList();
 		if (list.Count == 0)
 		{
 			Debug.LogError("in OnStoreButtonClickButtonClick,, OperationalActivityType_BaoQingTian isnull ");
 			return;
 		}
-		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(list.get_Item(0)._0024pIe());
+		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(list.get_Item(0)._0024eke());
 		if (!storeId.HasValue)
 		{
 			Debug.LogError("ActivityStoreExchangeUITask storeId is null !");
@@ -328,17 +339,17 @@ public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITas
 		});
 	}
 
-	private void OnRankRewardButtonClick(UIControllerBase _1)
+	private void OnRankRewardButtonClick(UIControllerBase p1)
 	{
 		BotGameRankRewardUITask.StartTask();
 	}
 
-	private void OnRuleButtonClick(UIControllerBase _1)
+	private void OnRuleButtonClick(UIControllerBase p1)
 	{
 		BotGameBetRuleUITask.StartUITask();
 	}
 
-	private void OnKuiXingBtnClick(UIControllerBase _1)
+	private void OnKuiXingBtnClick(UIControllerBase p1)
 	{
 		BotGameChampionsListUITask.StartUITask(m_currIntent, null, (bool flag) =>
 		{
@@ -349,9 +360,9 @@ public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITas
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_botTopUsers = uIIntentCustom.GetClassParam<List<string>>(ParamKey_BotTopUsers);
 			m_botUserInfos = uIIntentCustom.GetClassParam<Dictionary<string, BotGameDisplayInfo>>(ParamKey_BotUserInfos);
@@ -368,13 +379,13 @@ public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITas
 	{
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

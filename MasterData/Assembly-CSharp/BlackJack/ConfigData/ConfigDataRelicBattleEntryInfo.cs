@@ -185,22 +185,22 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 		}
 	}
 
-	public void RegistLevelConf(ConfigDataRelicBattleLevelInfo _1)
+	public void RegistLevelConf(ConfigDataRelicBattleLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (!m_diffToLevelIds.TryGetValue(_1.Difficulty, out var value))
+			if (!m_diffToLevelIds.TryGetValue(p1.Difficulty, out var value))
 			{
 				value = new List<ConfigDataRelicBattleLevelInfo>();
-				m_diffToLevelIds.set_Item(_1.Difficulty, value);
+				m_diffToLevelIds.set_Item(p1.Difficulty, value);
 			}
-			value.Add(_1);
+			value.Add(p1);
 		}
 	}
 
-	public IEnumerable<ConfigDataRelicBattleLevelInfo> GetLevelIdsOfDiff(int _1)
+	public IEnumerable<ConfigDataRelicBattleLevelInfo> GetLevelIdsOfDiff(int p1)
 	{
-		if (!m_diffToLevelIds.TryGetValue(_1, out var value))
+		if (!m_diffToLevelIds.TryGetValue(p1, out var value))
 		{
 			yield break;
 		}
@@ -210,50 +210,50 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 		}
 	}
 
-	public IEnumerable<int> GetLevelIdsOfDiff2(int _1)
+	public IEnumerable<int> GetLevelIdsOfDiff2(int p1)
 	{
-		IEnumerable<ConfigDataRelicBattleLevelInfo> levelIdsOfDiff = GetLevelIdsOfDiff(_1);
+		IEnumerable<ConfigDataRelicBattleLevelInfo> levelIdsOfDiff = GetLevelIdsOfDiff(p1);
 		foreach (ConfigDataRelicBattleLevelInfo item in levelIdsOfDiff)
 		{
 			yield return item.ID;
 		}
 	}
 
-	public bool IsLevelExist(int _1, int _1)
+	public bool IsLevelExist(int p1, int p2)
 	{
-		if (!m_diffToLevelIds.TryGetValue(_1, out var value))
+		if (!m_diffToLevelIds.TryGetValue(p1, out var value))
 		{
 			return false;
 		}
-		return value.FindIndex((ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo) => configDataRelicBattleLevelInfo.ID == _1) != -1;
+		return value.FindIndex((ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo) => configDataRelicBattleLevelInfo.ID == p2) != -1;
 	}
 
-	public IEnumerable<int> GetLowDifficultyLevels(ConfigDataRelicBattleLevelInfo _1)
+	public IEnumerable<int> GetLowDifficultyLevels(ConfigDataRelicBattleLevelInfo p1)
 	{
-		if (_1 == null || !m_diffToLevelIds.TryGetValue(_1.Difficulty, out var value))
+		if (p1 == null || !m_diffToLevelIds.TryGetValue(p1.Difficulty, out var value))
 		{
 			yield break;
 		}
-		int indx = value.FindIndex((ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo) => configDataRelicBattleLevelInfo.ID == _1.ID);
+		int indx = value.FindIndex((ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo) => configDataRelicBattleLevelInfo.ID == p1.ID);
 		if (indx == -1)
 		{
 			yield break;
 		}
 		foreach (int difficuty in Difficuties)
 		{
-			if (difficuty < _1.Difficulty && m_diffToLevelIds.TryGetValue(difficuty, out var value2) && indx < value2.Count)
+			if (difficuty < p1.Difficulty && m_diffToLevelIds.TryGetValue(difficuty, out var value2) && indx < value2.Count)
 			{
 				yield return value2.get_Item(indx).ID;
 			}
 		}
 	}
 
-	public int GetRelicIdOfDifficulty(int _1)
+	public int GetRelicIdOfDifficulty(int p1)
 	{
 		int num = 0;
 		for (int i = 0; i < Difficuties.Count; i++)
 		{
-			if (Difficuties.get_Item(i) == _1)
+			if (Difficuties.get_Item(i) == p1)
 			{
 				num = i;
 				break;
@@ -274,17 +274,17 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 		}
 	}
 
-	public static void RegistEntryInfo(ConfigDataRelicBattleEntryInfo _1)
+	public static void RegistEntryInfo(ConfigDataRelicBattleEntryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			s_activityId2EntryInfos.set_Item(_1.ActivityID, _1);
+			s_activityId2EntryInfos.set_Item(p1.ActivityID, p1);
 		}
 	}
 
-	public static ConfigDataRelicBattleEntryInfo GetEntryConfigByActivityId(int _1)
+	public static ConfigDataRelicBattleEntryInfo GetEntryConfigByActivityId(int p1)
 	{
-		if (s_activityId2EntryInfos.TryGetValue(_1, out var value))
+		if (s_activityId2EntryInfos.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
@@ -297,22 +297,22 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRelicBattleEntryInfo(ConfigDataRelicBattleEntryInfo _1)
+	public ConfigDataRelicBattleEntryInfo(ConfigDataRelicBattleEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityID_ = _1.ActivityID_;
-		Difficuties_ = _1.Difficuties_.Clone();
-		RankDifficulty_ = _1.RankDifficulty_;
-		RelicIds_ = _1.RelicIds_.Clone();
-		LevelIds_ = _1.LevelIds_.Clone();
-		RelicCharIds_ = _1.RelicCharIds_.Clone();
-		YongCharIds_ = _1.YongCharIds_.Clone();
-		MissionIds_ = _1.MissionIds_.Clone();
-		ESType_ = _1.ESType_;
-		StaticPoolId_ = _1.StaticPoolId_;
-		InHistory_ = _1.InHistory_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityID_ = p1.ActivityID_;
+		Difficuties_ = p1.Difficuties_.Clone();
+		RankDifficulty_ = p1.RankDifficulty_;
+		RelicIds_ = p1.RelicIds_.Clone();
+		LevelIds_ = p1.LevelIds_.Clone();
+		RelicCharIds_ = p1.RelicCharIds_.Clone();
+		YongCharIds_ = p1.YongCharIds_.Clone();
+		MissionIds_ = p1.MissionIds_.Clone();
+		ESType_ = p1.ESType_;
+		StaticPoolId_ = p1.StaticPoolId_;
+		InHistory_ = p1.InHistory_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -322,71 +322,71 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRelicBattleEntryInfo);
+		return Equals(p1 as ConfigDataRelicBattleEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRelicBattleEntryInfo _1)
+	public bool Equals(ConfigDataRelicBattleEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityID != _1.ActivityID)
+		if (ActivityID != p1.ActivityID)
 		{
 			return false;
 		}
-		if (!Difficuties_.Equals(_1.Difficuties_))
+		if (!Difficuties_.Equals(p1.Difficuties_))
 		{
 			return false;
 		}
-		if (RankDifficulty != _1.RankDifficulty)
+		if (RankDifficulty != p1.RankDifficulty)
 		{
 			return false;
 		}
-		if (!RelicIds_.Equals(_1.RelicIds_))
+		if (!RelicIds_.Equals(p1.RelicIds_))
 		{
 			return false;
 		}
-		if (!LevelIds_.Equals(_1.LevelIds_))
+		if (!LevelIds_.Equals(p1.LevelIds_))
 		{
 			return false;
 		}
-		if (!RelicCharIds_.Equals(_1.RelicCharIds_))
+		if (!RelicCharIds_.Equals(p1.RelicCharIds_))
 		{
 			return false;
 		}
-		if (!YongCharIds_.Equals(_1.YongCharIds_))
+		if (!YongCharIds_.Equals(p1.YongCharIds_))
 		{
 			return false;
 		}
-		if (!MissionIds_.Equals(_1.MissionIds_))
+		if (!MissionIds_.Equals(p1.MissionIds_))
 		{
 			return false;
 		}
-		if (ESType != _1.ESType)
+		if (ESType != p1.ESType)
 		{
 			return false;
 		}
-		if (StaticPoolId != _1.StaticPoolId)
+		if (StaticPoolId != p1.StaticPoolId)
 		{
 			return false;
 		}
-		if (InHistory != _1.InHistory)
+		if (InHistory != p1.InHistory)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -437,47 +437,47 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityID);
 		}
-		Difficuties_.WriteTo(_1, _repeated_Difficuties_codec);
+		Difficuties_.WriteTo(p1, _repeated_Difficuties_codec);
 		if (RankDifficulty != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(RankDifficulty);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(RankDifficulty);
 		}
-		RelicIds_.WriteTo(_1, _repeated_RelicIds_codec);
-		LevelIds_.WriteTo(_1, _repeated_LevelIds_codec);
-		RelicCharIds_.WriteTo(_1, _repeated_RelicCharIds_codec);
-		YongCharIds_.WriteTo(_1, _repeated_YongCharIds_codec);
-		MissionIds_.WriteTo(_1, _repeated_MissionIds_codec);
+		RelicIds_.WriteTo(p1, _repeated_RelicIds_codec);
+		LevelIds_.WriteTo(p1, _repeated_LevelIds_codec);
+		RelicCharIds_.WriteTo(p1, _repeated_RelicCharIds_codec);
+		YongCharIds_.WriteTo(p1, _repeated_YongCharIds_codec);
+		MissionIds_.WriteTo(p1, _repeated_MissionIds_codec);
 		if (ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteEnum((int)ESType);
+			p1.WriteRawTag(88);
+			p1.WriteEnum((int)ESType);
 		}
 		if (StaticPoolId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(StaticPoolId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(StaticPoolId);
 		}
 		if (InHistory)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteBool(InHistory);
+			p1.WriteRawTag(104);
+			p1.WriteBool(InHistory);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -523,24 +523,24 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRelicBattleEntryInfo _1)
+	public void MergeFrom(ConfigDataRelicBattleEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityID != 0)
+		if (p1.ActivityID != 0)
 		{
-			ActivityID = _1.ActivityID;
+			ActivityID = p1.ActivityID;
 		}
 		if (Difficuties_ == CommonFields.DefaultInts)
 		{
 			Difficuties_ = CommonFields.TempInts;
-			Difficuties_.Add(_1.Difficuties_);
+			Difficuties_.Add(p1.Difficuties_);
 			if (Difficuties_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -552,16 +552,16 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 		}
 		else
 		{
-			Difficuties_.Add(_1.Difficuties_);
+			Difficuties_.Add(p1.Difficuties_);
 		}
-		if (_1.RankDifficulty != 0)
+		if (p1.RankDifficulty != 0)
 		{
-			RankDifficulty = _1.RankDifficulty;
+			RankDifficulty = p1.RankDifficulty;
 		}
 		if (RelicIds_ == CommonFields.DefaultInts)
 		{
 			RelicIds_ = CommonFields.TempInts;
-			RelicIds_.Add(_1.RelicIds_);
+			RelicIds_.Add(p1.RelicIds_);
 			if (RelicIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -573,12 +573,12 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 		}
 		else
 		{
-			RelicIds_.Add(_1.RelicIds_);
+			RelicIds_.Add(p1.RelicIds_);
 		}
 		if (LevelIds_ == CommonFields.DefaultInts)
 		{
 			LevelIds_ = CommonFields.TempInts;
-			LevelIds_.Add(_1.LevelIds_);
+			LevelIds_.Add(p1.LevelIds_);
 			if (LevelIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -590,12 +590,12 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 		}
 		else
 		{
-			LevelIds_.Add(_1.LevelIds_);
+			LevelIds_.Add(p1.LevelIds_);
 		}
 		if (RelicCharIds_ == CommonFields.DefaultInts)
 		{
 			RelicCharIds_ = CommonFields.TempInts;
-			RelicCharIds_.Add(_1.RelicCharIds_);
+			RelicCharIds_.Add(p1.RelicCharIds_);
 			if (RelicCharIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -607,12 +607,12 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 		}
 		else
 		{
-			RelicCharIds_.Add(_1.RelicCharIds_);
+			RelicCharIds_.Add(p1.RelicCharIds_);
 		}
 		if (YongCharIds_ == CommonFields.DefaultInts)
 		{
 			YongCharIds_ = CommonFields.TempInts;
-			YongCharIds_.Add(_1.YongCharIds_);
+			YongCharIds_.Add(p1.YongCharIds_);
 			if (YongCharIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -624,12 +624,12 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 		}
 		else
 		{
-			YongCharIds_.Add(_1.YongCharIds_);
+			YongCharIds_.Add(p1.YongCharIds_);
 		}
 		if (MissionIds_ == CommonFields.DefaultInts)
 		{
 			MissionIds_ = CommonFields.TempInts;
-			MissionIds_.Add(_1.MissionIds_);
+			MissionIds_.Add(p1.MissionIds_);
 			if (MissionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -641,46 +641,46 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 		}
 		else
 		{
-			MissionIds_.Add(_1.MissionIds_);
+			MissionIds_.Add(p1.MissionIds_);
 		}
-		if (_1.ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
+		if (p1.ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			ESType = _1.ESType;
+			ESType = p1.ESType;
 		}
-		if (_1.StaticPoolId != 0)
+		if (p1.StaticPoolId != 0)
 		{
-			StaticPoolId = _1.StaticPoolId;
+			StaticPoolId = p1.StaticPoolId;
 		}
-		if (_1.InHistory)
+		if (p1.InHistory)
 		{
-			InHistory = _1.InHistory;
+			InHistory = p1.InHistory;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityID = _1.ReadInt32();
+				ActivityID = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (Difficuties_ == CommonFields.DefaultInts)
 				{
 					Difficuties_ = CommonFields.TempInts;
-					Difficuties_.AddEntriesFrom(_1, _repeated_Difficuties_codec);
+					Difficuties_.AddEntriesFrom(p1, _repeated_Difficuties_codec);
 					if (Difficuties_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -692,18 +692,18 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 				}
 				else
 				{
-					Difficuties_.AddEntriesFrom(_1, _repeated_Difficuties_codec);
+					Difficuties_.AddEntriesFrom(p1, _repeated_Difficuties_codec);
 				}
 				break;
 			case 40u:
-				RankDifficulty = _1.ReadInt32();
+				RankDifficulty = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (RelicIds_ == CommonFields.DefaultInts)
 				{
 					RelicIds_ = CommonFields.TempInts;
-					RelicIds_.AddEntriesFrom(_1, _repeated_RelicIds_codec);
+					RelicIds_.AddEntriesFrom(p1, _repeated_RelicIds_codec);
 					if (RelicIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -715,7 +715,7 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 				}
 				else
 				{
-					RelicIds_.AddEntriesFrom(_1, _repeated_RelicIds_codec);
+					RelicIds_.AddEntriesFrom(p1, _repeated_RelicIds_codec);
 				}
 				break;
 			case 56u:
@@ -723,7 +723,7 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 				if (LevelIds_ == CommonFields.DefaultInts)
 				{
 					LevelIds_ = CommonFields.TempInts;
-					LevelIds_.AddEntriesFrom(_1, _repeated_LevelIds_codec);
+					LevelIds_.AddEntriesFrom(p1, _repeated_LevelIds_codec);
 					if (LevelIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -735,7 +735,7 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 				}
 				else
 				{
-					LevelIds_.AddEntriesFrom(_1, _repeated_LevelIds_codec);
+					LevelIds_.AddEntriesFrom(p1, _repeated_LevelIds_codec);
 				}
 				break;
 			case 64u:
@@ -743,7 +743,7 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 				if (RelicCharIds_ == CommonFields.DefaultInts)
 				{
 					RelicCharIds_ = CommonFields.TempInts;
-					RelicCharIds_.AddEntriesFrom(_1, _repeated_RelicCharIds_codec);
+					RelicCharIds_.AddEntriesFrom(p1, _repeated_RelicCharIds_codec);
 					if (RelicCharIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -755,7 +755,7 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 				}
 				else
 				{
-					RelicCharIds_.AddEntriesFrom(_1, _repeated_RelicCharIds_codec);
+					RelicCharIds_.AddEntriesFrom(p1, _repeated_RelicCharIds_codec);
 				}
 				break;
 			case 72u:
@@ -763,7 +763,7 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 				if (YongCharIds_ == CommonFields.DefaultInts)
 				{
 					YongCharIds_ = CommonFields.TempInts;
-					YongCharIds_.AddEntriesFrom(_1, _repeated_YongCharIds_codec);
+					YongCharIds_.AddEntriesFrom(p1, _repeated_YongCharIds_codec);
 					if (YongCharIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -775,7 +775,7 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 				}
 				else
 				{
-					YongCharIds_.AddEntriesFrom(_1, _repeated_YongCharIds_codec);
+					YongCharIds_.AddEntriesFrom(p1, _repeated_YongCharIds_codec);
 				}
 				break;
 			case 80u:
@@ -783,7 +783,7 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 				if (MissionIds_ == CommonFields.DefaultInts)
 				{
 					MissionIds_ = CommonFields.TempInts;
-					MissionIds_.AddEntriesFrom(_1, _repeated_MissionIds_codec);
+					MissionIds_.AddEntriesFrom(p1, _repeated_MissionIds_codec);
 					if (MissionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -795,17 +795,17 @@ public sealed class ConfigDataRelicBattleEntryInfo : IMessage<ConfigDataRelicBat
 				}
 				else
 				{
-					MissionIds_.AddEntriesFrom(_1, _repeated_MissionIds_codec);
+					MissionIds_.AddEntriesFrom(p1, _repeated_MissionIds_codec);
 				}
 				break;
 			case 88u:
-				ESType_ = (EquipSeparatorType)_1.ReadEnum();
+				ESType_ = (EquipSeparatorType)p1.ReadEnum();
 				break;
 			case 96u:
-				StaticPoolId = _1.ReadInt32();
+				StaticPoolId = p1.ReadInt32();
 				break;
 			case 104u:
-				InHistory = _1.ReadBool();
+				InHistory = p1.ReadBool();
 				break;
 			}
 		}

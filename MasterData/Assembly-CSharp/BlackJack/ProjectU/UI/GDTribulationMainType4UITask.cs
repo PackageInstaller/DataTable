@@ -7,29 +7,29 @@ public class GDTribulationMainType4UITask : GDTribulationMainType4UITaskBase
 {
 	private const string QianShanPrefabPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/ShenMoJieQiPrefab_ABS/S5/S5QianShanUIPrefab.prefab";
 
-	public GDTribulationMainType4UITask(string _1)
+	public GDTribulationMainType4UITask(string p1)
 		: base(typeof(GDTribulationMainType4UITask).Name, GDTribulationMainType4SceneType.QianShan, "GDTribulationMainType4QianShanUILayer", "GDTribulationMainType4QianShanSceneLayer", "Assets/GameProject/RuntimeAssets/UI/UIPrefab/ShenMoJieQiPrefab_ABS/S5/S5QianShanUIPrefab.prefab")
 	{
 	}
 
-	public static UITaskBase StartUITask(UIIntent _1, int _1, int _1 = 0, Action<bool> _1 = null)
+	public static UITaskBase StartUITask(UIIntent p1, int p2, int p3 = 0, Action<bool> p4 = null)
 	{
-		GDTribulationMainType4SceneType gDTribulationMainType4SceneType = ((_1 > 0) ? GDTribulationMainType4Util.GetOpenSceneType(_1) : GDTribulationMainType4Util.GetDefaultOpenGroundSceneType(_1));
-		Debug.Log($"[GDTribulationMainType4UITask] Start route entryId={_1}, levelFromBattle={_1}, sceneType={gDTribulationMainType4SceneType}");
+		GDTribulationMainType4SceneType gDTribulationMainType4SceneType = ((p3 > 0) ? GDTribulationMainType4Util.GetOpenSceneType(p3) : GDTribulationMainType4Util.GetDefaultOpenGroundSceneType(p2));
+		Debug.Log($"[GDTribulationMainType4UITask] Start route entryId={p2}, levelFromBattle={p3}, sceneType={gDTribulationMainType4SceneType}");
 		switch (gDTribulationMainType4SceneType)
 		{
 		case GDTribulationMainType4SceneType.Boss:
-			Debug.Log($"[GDTribulationMainType4UITask] Start boss challenge entryId={_1}, openLevelId={_1}");
-			return GDTribulationBossChallengeMainUITask.StartUITask(_1, _1, _1, null, _1);
+			Debug.Log($"[GDTribulationMainType4UITask] Start boss challenge entryId={p2}, openLevelId={p3}");
+			return GDTribulationBossChallengeMainUITask.StartUITask(p1, p2, p3, null, p4);
 		case GDTribulationMainType4SceneType.HouShan:
-			return GDTribulationMainType4HouShanUITask.StartUITask(_1, _1, _1, _1);
+			return GDTribulationMainType4HouShanUITask.StartUITask(p1, p2, p3, p4);
 		default:
-			return StartQianShanUITask(_1, _1, _1, _1);
+			return StartQianShanUITask(p1, p2, p3, p4);
 		}
 	}
 
-	internal static GDTribulationMainType4UITask StartQianShanUITask(UIIntent _1, int _1, int _1 = 0, Action<bool> _1 = null, Action _1 = null)
+	internal static GDTribulationMainType4UITask StartQianShanUITask(UIIntent p1, int p2, int p3 = 0, Action<bool> p4 = null, Action p5 = null)
 	{
-		return GDTribulationMainType4UITaskBase.StartSceneUITask<GDTribulationMainType4UITask>(_1, _1, _1, _1, _1);
+		return GDTribulationMainType4UITaskBase.StartSceneUITask<GDTribulationMainType4UITask>(p1, p2, p3, p4, p5);
 	}
 }

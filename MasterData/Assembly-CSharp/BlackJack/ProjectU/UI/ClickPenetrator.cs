@@ -10,39 +10,39 @@ public class ClickPenetrator : MonoBehaviour, IPointerClickHandler, IEventSystem
 
 	public Action<PointerEventData, int> OnDragStep;
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
 		if (OnDragStep != null)
 		{
-			OnDragStep(_1, -1);
+			OnDragStep(p1, -1);
 		}
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 		if (OnDragStep != null)
 		{
-			OnDragStep(_1, 0);
+			OnDragStep(p1, 0);
 		}
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		if (OnDragStep != null)
 		{
-			OnDragStep(_1, 1);
+			OnDragStep(p1, 1);
 		}
 	}
 
-	void IPointerClickHandler.OnPointerClick(PointerEventData _1)
+	void IPointerClickHandler.OnPointerClick(PointerEventData p1)
 	{
-		if (OnClick != null && !_1.dragging)
+		if (OnClick != null && !p1.dragging)
 		{
-			OnClick(_1);
+			OnClick(p1);
 		}
 		if (OnDragStep != null)
 		{
-			OnDragStep(_1, 1);
+			OnDragStep(p1, 1);
 		}
 	}
 }

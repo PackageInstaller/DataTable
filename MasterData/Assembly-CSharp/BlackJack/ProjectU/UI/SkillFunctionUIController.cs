@@ -138,24 +138,24 @@ public class SkillFunctionUIController : UIControllerBase
 		SetButtonClickListener("m_returnButton", OnClickReturnButton);
 		m_parentTransform = transform.GetComponentInParent<Canvas>().GetComponent<RectTransform>();
 		m_canvasCamera = transform.GetComponentInParent<Camera>();
-		m_skillDetailMainRoot.SetActiveSafely(_1: true);
+		m_skillDetailMainRoot.SetActiveSafely(p2: true);
 		PrefabControllerCreater.CreateAllControllers(m_skillDetailMainRoot);
 		m_skillDetailUIController = m_skillDetailMainRoot.GetComponent<BattleSkillDescItemUIController>();
 		m_skillDetailUIController.ActionOnContentClick = OnSkillLinkTextClick;
 		ImmediateHideAllButtonComponent();
 		SetButtonClickListener("m_skillTipBgBtn", OnSKillTipBgBtnClick);
-		m_skillLinkTipBgBtn.SetActiveSafely(_1: false);
-		m_buffLinkTipBgBtn.SetActiveSafely(_1: false);
+		m_skillLinkTipBgBtn.SetActiveSafely(p2: false);
+		m_buffLinkTipBgBtn.SetActiveSafely(p2: false);
 		m_linkSKillDetailUI = GameObjectUtility.AddControllerToGameObject<BattleSkillDescItemUIController>(m_linkSkillDetailObj);
 		m_linkBuffDetailUI = GameObjectUtility.AddControllerToGameObject<BuffDescItemUIController>(m_linkBuffDetailObj);
-		if (ReinforceHelper._0024Kvb())
+		if (ReinforceHelper._0024sVb())
 		{
 			BindResContainer();
-			m_reinforceGroup.SetActiveSafely(_1: true);
+			m_reinforceGroup.SetActiveSafely(p2: true);
 			m_reinforceCtrl = m_reinforceGroup.AddPrefabController<SkillReinforceUICtrl>();
 			m_reinforceCtrl.SetButtonClickListener("m_clickBtn", OnReinforceClick);
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("YuanXiPanelPrefab"), m_skillDetailRoot);
-			m_reinforceSkillDetailUICtrl = gameObject.AddPrefabController<CommonReinforceSkillDescUIController>();
+			GameObject p = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("YuanXiPanelPrefab"), m_skillDetailRoot);
+			m_reinforceSkillDetailUICtrl = p.AddPrefabController<CommonReinforceSkillDescUIController>();
 		}
 	}
 
@@ -169,71 +169,71 @@ public class SkillFunctionUIController : UIControllerBase
 		m_skills.Clear();
 	}
 
-	public void ShowOrHideSkillButtonInfo(bool _1, BattleActorInfo _1, int _1 = 0, bool _1 = false)
+	public void ShowOrHideSkillButtonInfo(bool p1, BattleActorInfo p2, int p3 = 0, bool p4 = false)
 	{
 		m_skillDetailUIController.Close();
 		if (m_reinforceSkillDetailUICtrl != null)
 		{
-			m_reinforceSkillDetailUICtrl.ShowOrHidePanel(_1: false, null, _1: true);
+			m_reinforceSkillDetailUICtrl.ShowOrHidePanel(p1: false, null, p3: true);
 		}
-		m_confirmButtonRoot.SetActiveSafely(_1: false);
-		m_selectTargetCancelButton.SetActiveSafely(_1: false);
-		if (_1 == null || !_1)
+		m_confirmButtonRoot.SetActiveSafely(p2: false);
+		m_selectTargetCancelButton.SetActiveSafely(p2: false);
+		if (p2 == null || !p1)
 		{
-			m_skillUIController.SetActiveSafely(_1: false);
+			m_skillUIController.SetActiveSafely(p2: false);
 			m_actorInfo = null;
 		}
-		else if (_1 != m_actorInfo || _1 != m_parentSkillId || _1)
+		else if (p2 != m_actorInfo || p3 != m_parentSkillId || p4)
 		{
-			m_skipButton.SetActiveSafely(_1 == 0);
-			m_returnButton.SetActiveSafely(_1 != 0);
-			m_skillUIController.SetToUIStateExtra("Show", _1);
-			m_actorInfo = _1;
-			m_parentSkillId = _1;
+			m_skipButton.SetActiveSafely(p3 == 0);
+			m_returnButton.SetActiveSafely(p3 != 0);
+			m_skillUIController.SetToUIStateExtra("Show", p4);
+			m_actorInfo = p2;
+			m_parentSkillId = p3;
 			UpdateSkillInfo(m_actorInfo, m_parentSkillId);
 		}
 	}
 
-	public void ShowExtraSkillButtonInfo(BattleActorInfo _1)
+	public void ShowExtraSkillButtonInfo(BattleActorInfo p1)
 	{
 		m_skillDetailUIController.Close();
 		if (m_reinforceSkillDetailUICtrl != null)
 		{
-			m_reinforceSkillDetailUICtrl.ShowOrHidePanel(_1: false, null, _1: true);
+			m_reinforceSkillDetailUICtrl.ShowOrHidePanel(p1: false, null, p3: true);
 		}
-		m_confirmButtonRoot.SetActiveSafely(_1: false);
-		m_selectTargetCancelButton.SetActiveSafely(_1: false);
-		if (_1 == null)
+		m_confirmButtonRoot.SetActiveSafely(p2: false);
+		m_selectTargetCancelButton.SetActiveSafely(p2: false);
+		if (p1 == null)
 		{
-			m_skillUIController.SetActiveSafely(_1: false);
+			m_skillUIController.SetActiveSafely(p2: false);
 			m_actorInfo = null;
 		}
-		else if (_1 != m_actorInfo)
+		else if (p1 != m_actorInfo)
 		{
-			m_skipButton.SetActiveSafely(_1: true);
-			m_returnButton.SetActiveSafely(_1: false);
+			m_skipButton.SetActiveSafely(p2: true);
+			m_returnButton.SetActiveSafely(p2: false);
 			m_skillUIController.SetToUIStateExtra("Show");
-			m_actorInfo = _1;
+			m_actorInfo = p1;
 			m_parentSkillId = 0;
 			UpdateExtraSkillInfo(m_actorInfo);
 		}
 	}
 
-	public void ShowOrHideActorStandbyButton(BattleActorInfo _1, bool _1)
+	public void ShowOrHideActorStandbyButton(BattleActorInfo p1, bool p2)
 	{
 		ImmediateHideAllButtonComponent();
-		if (!_1 || _1 == null)
+		if (!p2 || p1 == null)
 		{
 			m_actorInfo = null;
 			return;
 		}
 		m_parentSkillId = 0;
-		m_skipButton.SetActiveSafely(_1: true);
-		m_returnButton.SetActiveSafely(_1: false);
-		m_skillUIController.SetActiveSafely(_1: true);
-		bool flag = m_actorInfo != null && m_actorInfo.ActorId != _1.ActorId;
-		m_skillUIController.SetToUIStateExtra("Show", _1: false, flag);
-		m_actorInfo = _1;
+		m_skipButton.SetActiveSafely(p2: true);
+		m_returnButton.SetActiveSafely(p2: false);
+		m_skillUIController.SetActiveSafely(p2: true);
+		bool p3 = m_actorInfo != null && m_actorInfo.ActorId != p1.ActorId;
+		m_skillUIController.SetToUIStateExtra("Show", p2: false, p3);
+		m_actorInfo = p1;
 		foreach (KeyValuePair<int, SkillUIController> skill in m_skills)
 		{
 			if (skill.Value != null)
@@ -242,37 +242,37 @@ public class SkillFunctionUIController : UIControllerBase
 			}
 		}
 		m_skillDetailUIController.Close();
-		UpdateReinforceUI(true, false);
+		UpdateReinforceUI(p1: true, p2: false);
 		if (m_reinforceSkillDetailUICtrl != null)
 		{
-			m_reinforceSkillDetailUICtrl.ShowOrHidePanel(_1: false, null, _1: true);
+			m_reinforceSkillDetailUICtrl.ShowOrHidePanel(p1: false, null, p3: true);
 		}
 	}
 
-	public void EnableOrDisableSkillButtons(bool _1)
+	public void EnableOrDisableSkillButtons(bool p1)
 	{
-		m_skipButton.enabled = _1;
+		m_skipButton.enabled = p1;
 		foreach (KeyValuePair<int, SkillUIController> skill in m_skills)
 		{
 			if (skill.Value != null)
 			{
-				skill.Value.ButtonInteration = _1;
+				skill.Value.ButtonInteration = p1;
 			}
 		}
 	}
 
-	public void ShowOrHideConfirmAndCancelButton(bool _1)
+	public void ShowOrHideConfirmAndCancelButton(bool p1)
 	{
 		m_actorInfo = null;
 		ImmediateHideAllButtonComponent();
-		m_confirmButtonRoot.gameObject.SetActive(_1);
+		m_confirmButtonRoot.gameObject.SetActive(p1);
 	}
 
-	public void ShowOrHideSelectTargetCancelButton(bool _1)
+	public void ShowOrHideSelectTargetCancelButton(bool p1)
 	{
 		m_actorInfo = null;
 		ImmediateHideAllButtonComponent();
-		m_selectTargetCancelButton.gameObject.SetActive(_1);
+		m_selectTargetCancelButton.gameObject.SetActive(p1);
 	}
 
 	public void HideAllButton()
@@ -281,27 +281,27 @@ public class SkillFunctionUIController : UIControllerBase
 		ImmediateHideAllButtonComponent();
 	}
 
-	public void OnSkillLongPressBegin(SkillWrap _1, bool _1, Vector2 _1)
+	public void OnSkillLongPressBegin(SkillWrap p1, bool p2, Vector2 p3)
 	{
-		if (_1.ReinforceItem != null && m_reinforceSkillDetailUICtrl != null)
+		if (p1.ReinforceItem != null && m_reinforceSkillDetailUICtrl != null)
 		{
-			m_skillDetailMainRoot.SetActiveSafely(_1: false);
-			m_skillDetailRoot.SetActiveSafely(_1: true);
+			m_skillDetailMainRoot.SetActiveSafely(p2: false);
+			m_skillDetailRoot.SetActiveSafely(p2: true);
 			m_reinforceSkillOpen = true;
-			m_reinforceSkillDetailUICtrl.ShowSkillDesc(_1.SkillId, _1.ReinforceItem.m_charId, _1.ReinforceItem.m_skinId, _1.ReinforceItem.m_star, null, _1.Skill);
-			m_reinforceSkillDetailUICtrl.AdjustPosByParent(_1);
+			m_reinforceSkillDetailUICtrl.ShowSkillDesc(p1.SkillId, p1.ReinforceItem.m_charId, p1.ReinforceItem.m_skinId, p1.ReinforceItem.m_star, null, p1.Skill);
+			m_reinforceSkillDetailUICtrl.AdjustPosByParent(p3);
 			return;
 		}
 		m_reinforceSkillOpen = false;
 		if (!(m_skillDetailUIController == null))
 		{
-			m_skillDetailRoot.SetActiveSafely(_1: true);
-			m_skillDetailUIController.UpdateSkillInfo(_1.SkillType, _1.SkillId, _1.Skill, _1, _1);
-			m_isGiant = _1;
+			m_skillDetailRoot.SetActiveSafely(p2: true);
+			m_skillDetailUIController.UpdateSkillInfo(p1.SkillType, p1.SkillId, p1.Skill, p2, p3);
+			m_isGiant = p2;
 		}
 	}
 
-	private void UpdateSkillInfo(BattleActorInfo _1, int _1)
+	private void UpdateSkillInfo(BattleActorInfo p1, int p2)
 	{
 		foreach (KeyValuePair<int, SkillUIController> skill in m_skills)
 		{
@@ -310,13 +310,13 @@ public class SkillFunctionUIController : UIControllerBase
 				skill.Value.Clean();
 			}
 		}
-		m_tempGroupParent.SetActiveSafely(_1: false);
+		m_tempGroupParent.SetActiveSafely(p2: false);
 		m_skillState = SkillState.Normal;
 		int num = 0;
-		if (_1 != 0 && _1._0024Xtb(_1))
+		if (p2 != 0 && p1._0024fub(p2))
 		{
-			UpdateReinforceUI(true, false);
-			SkillWrap skillWrap = _1.PositiveSkills.Find((SkillWrap skillWrap2) => skillWrap2.SkillId == _1);
+			UpdateReinforceUI(p1: true, p2: false);
+			SkillWrap skillWrap = p1.PositiveSkills.Find((SkillWrap skillWrap2) => skillWrap2.SkillId == p2);
 			if (skillWrap == null)
 			{
 				return;
@@ -337,13 +337,13 @@ public class SkillFunctionUIController : UIControllerBase
 				return;
 			}
 		}
-		foreach (SkillWrap positiveSkill in _1.PositiveSkills)
+		foreach (SkillWrap positiveSkill in p1.PositiveSkills)
 		{
 			if (num >= 3)
 			{
 				break;
 			}
-			if (_1.NormalSkillId != positiveSkill.SkillId)
+			if (p1.NormalSkillId != positiveSkill.SkillId)
 			{
 				ConfigDataSkillInfo configDataSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataSkillInfo(positiveSkill.SkillId);
 				if (configDataSkillInfo2 != null && configDataSkillInfo2.IsDisplayOnUI)
@@ -352,22 +352,22 @@ public class SkillFunctionUIController : UIControllerBase
 				}
 			}
 		}
-		foreach (SkillWrap passiveSkill in _1.PassiveSkills)
+		foreach (SkillWrap passiveSkill in p1.PassiveSkills)
 		{
 			if (num >= 3)
 			{
 				break;
 			}
-			InitSkillUIController(passiveSkill, num++, true, false);
+			InitSkillUIController(passiveSkill, num++, p3: true, p4: false);
 		}
-		if (_1.TempSkillWrap != null && ((_1.TempSkillWrap.SkillType == SkillTypeEnum.PositiveSkill && _1.m_tempSkillUseCnt != 0) || _1.TempSkillWrap.SkillType == SkillTypeEnum.PassiveSkill))
+		if (p1.TempSkillWrap != null && ((p1.TempSkillWrap.SkillType == SkillTypeEnum.PositiveSkill && p1.m_tempSkillUseCnt != 0) || p1.TempSkillWrap.SkillType == SkillTypeEnum.PassiveSkill))
 		{
-			InitSkillUIController(_1.TempSkillWrap, 101, true, false);
-			m_tempGroupParent.SetActiveSafely(_1: true);
-			m_tempSkillUseCntTxt.text = _1.m_tempSkillUseCnt.ToString();
-			m_tempSkillNumberGroup.SetActiveSafely(_1.m_tempSkillUseCnt > 0);
+			InitSkillUIController(p1.TempSkillWrap, 101, p3: true, p4: false);
+			m_tempGroupParent.SetActiveSafely(p2: true);
+			m_tempSkillUseCntTxt.text = p1.m_tempSkillUseCnt.ToString();
+			m_tempSkillNumberGroup.SetActiveSafely(p1.m_tempSkillUseCnt > 0);
 		}
-		if (ReinforceHelper._0024Kvb())
+		if (ReinforceHelper._0024sVb())
 		{
 			List<SkillWrap> list = Singleton<BattleManager>.Instance.ReinforceSkills(BattleStaticVar.ActiveTeamControllerId);
 			num = ((num < 3) ? 3 : num);
@@ -375,17 +375,17 @@ public class SkillFunctionUIController : UIControllerBase
 			{
 				foreach (SkillWrap item in list)
 				{
-					InitSkillUIController(item, num++, _1: false);
+					InitSkillUIController(item, num++, p3: false);
 				}
 			}
 		}
-		UpdateReinforceUI(true, true);
+		UpdateReinforceUI(p1: true, p2: true);
 	}
 
-	private void UpdateExtraSkillInfo(BattleActorInfo _1)
+	private void UpdateExtraSkillInfo(BattleActorInfo p1)
 	{
 		m_skillState = SkillState.Normal;
-		UpdateReinforceUI(true, false);
+		UpdateReinforceUI(p1: true, p2: false);
 		foreach (KeyValuePair<int, SkillUIController> skill in m_skills)
 		{
 			if (skill.Value != null)
@@ -394,76 +394,76 @@ public class SkillFunctionUIController : UIControllerBase
 			}
 		}
 		int num = 0;
-		foreach (int item in _1.BattleActor._0024jFC())
+		foreach (int item in p1.BattleActor._0024EGC())
 		{
 			if (num >= 3)
 			{
 				break;
 			}
-			if (_1.NormalSkillId != item)
+			if (p1.NormalSkillId != item)
 			{
-				ActorSkillBase actorSkillBase = _1.BattleActor._0024WHC(item);
+				ActorSkillBase actorSkillBase = p1.BattleActor._0024SIC(item);
 				if (actorSkillBase != null)
 				{
-					SkillWrap skillWrap = new SkillWrap(item, actorSkillBase);
-					InitSkillUIController(skillWrap, num++, true, false);
+					SkillWrap p2 = new SkillWrap(item, actorSkillBase);
+					InitSkillUIController(p2, num++, p3: true, p4: false);
 				}
 			}
 		}
 	}
 
-	private void OnClickSkillButton(SkillWrap _1)
+	private void OnClickSkillButton(SkillWrap p1)
 	{
-		if (_1.SkillType == SkillTypeEnum.PassiveSkill)
+		if (p1.SkillType == SkillTypeEnum.PassiveSkill)
 		{
-			OnSkillLongPressBeginCallBack(_1);
+			OnSkillLongPressBeginCallBack(p1);
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024wNb(EventID.SkillFunctionUISkillButtonClick, _1.SkillId, _1.SkillType);
+			Singleton<EventManager>.Instance._0024cOb(EventID.SkillFunctionUISkillButtonClick, p1.SkillId, p1.SkillType);
 		}
 	}
 
-	private void OnSkillLongPressBeginCallBack(SkillWrap _1)
+	private void OnSkillLongPressBeginCallBack(SkillWrap p1)
 	{
 		if (!(m_skillDetailUIController == null) && RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, Input.mousePosition, m_canvasCamera, out var localPoint))
 		{
-			OnSkillLongPressBegin(_1, m_actorInfo.CharacterInfo.IsGiantism, localPoint);
+			OnSkillLongPressBegin(p1, m_actorInfo.CharacterInfo.IsGiantism, localPoint);
 		}
 	}
 
-	private void OnClickComfirmButton(UIControllerBase _1 = null)
+	private void OnClickComfirmButton(UIControllerBase p1 = null)
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.SkillFunctionUISkillConfirmButtonClick);
+		Singleton<EventManager>.Instance._0024bOb(EventID.SkillFunctionUISkillConfirmButtonClick);
 	}
 
-	private void OnClickCancelButton(UIControllerBase _1 = null)
+	private void OnClickCancelButton(UIControllerBase p1 = null)
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.SkillFunctionUISkillCancleButtonClick);
+		Singleton<EventManager>.Instance._0024bOb(EventID.SkillFunctionUISkillCancleButtonClick);
 	}
 
-	private void OnClickSecCancelButton(UIControllerBase _1 = null)
+	private void OnClickSecCancelButton(UIControllerBase p1 = null)
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.SkillFunctionUISkillPreCancelButtonClick);
+		Singleton<EventManager>.Instance._0024bOb(EventID.SkillFunctionUISkillPreCancelButtonClick);
 	}
 
-	private void OnClickSkipButton(UIControllerBase _1 = null)
+	private void OnClickSkipButton(UIControllerBase p1 = null)
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.SkillFunctionUISkipButtonClick);
+		Singleton<EventManager>.Instance._0024bOb(EventID.SkillFunctionUISkipButtonClick);
 	}
 
-	private void OnClickReturnButton(UIControllerBase _1 = null)
+	private void OnClickReturnButton(UIControllerBase p1 = null)
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.SkillFunctionUIReturnButtonClick);
+		Singleton<EventManager>.Instance._0024bOb(EventID.SkillFunctionUIReturnButtonClick);
 	}
 
-	private void OnSKillTipBgBtnClick(UIControllerBase _1)
+	private void OnSKillTipBgBtnClick(UIControllerBase p1)
 	{
 		if (m_reinforceSkillOpen)
 		{
 			m_reinforceSkillOpen = false;
-			m_reinforceSkillDetailUICtrl.ShowOrHidePanel(_1: false, null, _1: false);
-			m_skillDetailRoot.SetActiveSafely(_1: false);
+			m_reinforceSkillDetailUICtrl.ShowOrHidePanel(p1: false);
+			m_skillDetailRoot.SetActiveSafely(p2: false);
 		}
 		else if (m_isLinkSkillOpen)
 		{
@@ -477,12 +477,12 @@ public class SkillFunctionUIController : UIControllerBase
 		}
 		else if (!(m_skillDetailUIController == null))
 		{
-			m_skillDetailRoot.SetActiveSafely(_1: false);
+			m_skillDetailRoot.SetActiveSafely(p2: false);
 			m_skillDetailUIController.Close();
 		}
 	}
 
-	private void OnSKillLinkTipBgBtnClick(UIControllerBase _1)
+	private void OnSKillLinkTipBgBtnClick(UIControllerBase p1)
 	{
 		if (!(m_linkSKillDetailUI == null))
 		{
@@ -490,7 +490,7 @@ public class SkillFunctionUIController : UIControllerBase
 		}
 	}
 
-	private void OnBuffLinkTipBgBtnClick(UIControllerBase _1)
+	private void OnBuffLinkTipBgBtnClick(UIControllerBase p1)
 	{
 		if (!(m_linkBuffDetailUI == null))
 		{
@@ -498,9 +498,9 @@ public class SkillFunctionUIController : UIControllerBase
 		}
 	}
 
-	private void OnSkillLinkTextClick(string _1, int _1)
+	private void OnSkillLinkTextClick(string p1, int p2)
 	{
-		if (_1.Equals("skill"))
+		if (p1.Equals("skill"))
 		{
 			if (m_isLinkBuffOpen)
 			{
@@ -509,24 +509,24 @@ public class SkillFunctionUIController : UIControllerBase
 			}
 			if (m_linkSKillDetailUI != null)
 			{
-				SkillTypeEnum skillTypeEnum = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
+				SkillTypeEnum skillTypeEnum = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(p2) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
 				m_isLinkSkillOpen = true;
 				ISkill skill = null;
 				if (m_actorInfo != null)
 				{
-					skill = ((skillTypeEnum != SkillTypeEnum.PositiveSkill) ? ((ISkill)m_actorInfo._0024RTb(_1)) : ((ISkill)m_actorInfo._0024PTb(_1)));
+					skill = ((skillTypeEnum != SkillTypeEnum.PositiveSkill) ? ((ISkill)m_actorInfo._0024zub(p2)) : ((ISkill)m_actorInfo._0024xub(p2)));
 				}
 				if (skill != null)
 				{
-					m_linkSKillDetailUI.UpdateSkillInfo(skillTypeEnum, _1, skill, m_isGiant);
+					m_linkSKillDetailUI.UpdateSkillInfo(skillTypeEnum, p2, skill, m_isGiant);
 				}
 				else
 				{
-					m_linkSKillDetailUI.UpdateSkillInfoWithId(_1, skillTypeEnum, m_isGiant);
+					m_linkSKillDetailUI.UpdateSkillInfoWithId(p2, skillTypeEnum, m_isGiant);
 				}
 			}
 		}
-		else if (_1.Equals("buff"))
+		else if (p1.Equals("buff"))
 		{
 			if (m_isLinkSkillOpen)
 			{
@@ -536,25 +536,25 @@ public class SkillFunctionUIController : UIControllerBase
 			if (m_linkBuffDetailUI != null)
 			{
 				m_isLinkBuffOpen = true;
-				m_linkBuffDetailUI.UpdateAndShow(_1);
+				m_linkBuffDetailUI.UpdateAndShow(p2);
 			}
 		}
 	}
 
-	private void InitSkillUIController(SkillWrap _1, int _1, bool _1 = true, bool _1 = true)
+	private void InitSkillUIController(SkillWrap p1, int p2, bool p3 = true, bool p4 = true)
 	{
-		if (!m_skills.TryGetValue(_1, out var value))
+		if (!m_skills.TryGetValue(p2, out var value))
 		{
-			value = GetSkillUIController<SkillUIController>("SkillUIPrefab", _1);
+			value = GetSkillUIController<SkillUIController>("SkillUIPrefab", p2);
 		}
-		if (_1)
+		if (p3)
 		{
 			value.transform.SetAsFirstSibling();
 		}
-		value.Initialize(_1, m_actorInfo.BattleActor, _1);
+		value.Initialize(p1, m_actorInfo.BattleActor, p4);
 		value.EventOnSkillButtonClick += OnClickSkillButton;
 		value.EventOnSkillButtonLongPressBegin += OnSkillLongPressBeginCallBack;
-		m_skills.set_Item(_1, value);
+		m_skills.set_Item(p2, value);
 	}
 
 	private void ImmediateHideAllButtonComponent()
@@ -562,30 +562,30 @@ public class SkillFunctionUIController : UIControllerBase
 		m_skillDetailUIController.Close();
 		if (m_reinforceSkillDetailUICtrl != null)
 		{
-			m_reinforceSkillDetailUICtrl.ShowOrHidePanel(_1: false, null, _1: true);
+			m_reinforceSkillDetailUICtrl.ShowOrHidePanel(p1: false, null, p3: true);
 		}
-		m_confirmButtonRoot.SetActiveSafely(_1: false);
-		m_selectTargetCancelButton.SetActiveSafely(_1: false);
-		m_skillUIController.SetActiveSafely(_1: false);
+		m_confirmButtonRoot.SetActiveSafely(p2: false);
+		m_selectTargetCancelButton.SetActiveSafely(p2: false);
+		m_skillUIController.SetActiveSafely(p2: false);
 	}
 
-	private T GetSkillUIController<T>(string _1, int _1) where T : UIControllerBase
+	private T GetSkillUIController<T>(string p1, int p2) where T : UIControllerBase
 	{
-		GameObject asset = base.gameObject.GetComponent<PrefabResourceContainer>().GetAsset<GameObject>(_1);
+		GameObject asset = base.gameObject.GetComponent<PrefabResourceContainer>().GetAsset<GameObject>(p1);
 		if (asset == null)
 		{
-			Debug.LogError("对象获取失败: " + _1);
+			Debug.LogError("对象获取失败: " + p1);
 		}
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset);
 		PrefabControllerCreater.CreateAllControllers(gameObject);
-		gameObject.transform.SetParent(GetSkillParent(_1), worldPositionStays: false);
+		gameObject.transform.SetParent(GetSkillParent(p2), worldPositionStays: false);
 		gameObject.transform.localPosition = Vector3.zero;
 		return gameObject.GetComponent<T>();
 	}
 
-	private Transform GetSkillParent(int _1)
+	private Transform GetSkillParent(int p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			0 => m_skillGroup1, 
 			1 => m_skillGroup2, 
@@ -598,28 +598,28 @@ public class SkillFunctionUIController : UIControllerBase
 		};
 	}
 
-	private void OnReinforceClick(UIControllerBase _1)
+	private void OnReinforceClick(UIControllerBase p1)
 	{
-		if (ReinforceHelper._0024Kvb())
+		if (ReinforceHelper._0024sVb())
 		{
 			m_skillState = ((m_skillState == SkillState.Normal) ? SkillState.Reinforce : SkillState.Normal);
-			UpdateReinforceUI(false, true);
+			UpdateReinforceUI(p1: false, p2: true);
 		}
 	}
 
-	private void UpdateReinforceUI(bool _1, bool _1)
+	private void UpdateReinforceUI(bool p1, bool p2)
 	{
-		if (ReinforceHelper._0024Kvb())
+		if (ReinforceHelper._0024sVb())
 		{
-			if (m_actorInfo == null || !m_actorInfo.BattleActor._0024EIC() || m_actorInfo.BattleActor.Master != null)
+			if (m_actorInfo == null || !m_actorInfo.BattleActor._0024AJC() || m_actorInfo.BattleActor.Master != null)
 			{
-				_1 = false;
+				p2 = false;
 			}
-			string text = ((m_skillState == SkillState.Normal) ? "Hero" : "Houyuan");
-			m_skillStateCtrl.SetToUIStateExtra(text, _1);
-			m_reinforceCtrl.UpdateView(text, _1);
-			List<SkillWrap> list = Singleton<BattleManager>.Instance.ReinforceSkills(BattleStaticVar.ActiveTeamControllerId);
-			m_reinforceCtrl.SetActiveSafely(!list.IsNullOrEmpty() & _1);
+			string p3 = ((m_skillState == SkillState.Normal) ? "Hero" : "Houyuan");
+			m_skillStateCtrl.SetToUIStateExtra(p3, p1);
+			m_reinforceCtrl.UpdateView(p3, p1);
+			List<SkillWrap> p4 = Singleton<BattleManager>.Instance.ReinforceSkills(BattleStaticVar.ActiveTeamControllerId);
+			m_reinforceCtrl.SetActiveSafely(!p4.IsNullOrEmpty() & p2);
 		}
 	}
 }

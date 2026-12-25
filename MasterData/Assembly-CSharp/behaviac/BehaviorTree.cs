@@ -30,31 +30,31 @@ public class BehaviorTree : BehaviorNode
 		}
 	}
 
-	public void _0024fD(string _1, string _1, string _1, string _1)
+	public void _0024fD(string p1, string p2, string p3, string p4)
 	{
-		_0024FD(_1, _1, _1, _1);
+		_0024FD(p1, p2, p3, p4);
 	}
 
-	public void _0024FD(string _1, string _1, string _1, string _1)
+	public void _0024FD(string p1, string p2, string p3, string p4)
 	{
 		if (_0024Ze == null)
 		{
 			_0024Ze = new Dictionary<uint, ICustomizedProperty>();
 		}
-		uint num = Utils._0024fC(_1);
-		ICustomizedProperty value = AgentMeta._0024LB(_1, num, _1, _1);
+		uint num = Utils._0024fC(p3);
+		ICustomizedProperty value = AgentMeta._0024LB(p2, num, p3, p4);
 		_0024Ze.set_Item(num, value);
-		Type type = Utils._0024jC(_1);
+		Type type = Utils._0024jC(p2);
 		if (type != null)
 		{
-			_1 = Utils._0024lC(type);
-			value = AgentMeta._0024mB(_1, num, _1);
-			num = Utils._0024fC(_1 + "[]");
+			p2 = Utils._0024lC(type);
+			value = AgentMeta._0024mB(p2, num, p3);
+			num = Utils._0024fC(p3 + "[]");
 			_0024Ze.set_Item(num, value);
 		}
 	}
 
-	public void _0024gD(Dictionary<uint, IInstantiatedVariable> _1)
+	public void _0024gD(Dictionary<uint, IInstantiatedVariable> p1)
 	{
 		if (_0024Ze != null)
 		{
@@ -62,12 +62,12 @@ public class BehaviorTree : BehaviorNode
 			while (enumerator.MoveNext())
 			{
 				uint current = enumerator.Current;
-				_1.set_Item(current, _0024Ze.get_Item(current)._0024Vyc());
+				p1.set_Item(current, _0024Ze.get_Item(current)._0024Qzc());
 			}
 		}
 	}
 
-	public void _0024GD(Dictionary<uint, IInstantiatedVariable> _1)
+	public void _0024GD(Dictionary<uint, IInstantiatedVariable> p1)
 	{
 		if (_0024Ze != null)
 		{
@@ -75,47 +75,47 @@ public class BehaviorTree : BehaviorNode
 			while (enumerator.MoveNext())
 			{
 				uint current = enumerator.Current;
-				_1.Remove(current);
+				p1.Remove(current);
 			}
 		}
 	}
 
-	protected override void _0024OYc(int _1, string _1, SecurityElement _1)
+	protected override void _0024JZc(int p1, string p2, SecurityElement p3)
 	{
-		if (!(_1.Tag != "par"))
+		if (!(p3.Tag != "par"))
 		{
-			string text = _1.Attribute("name");
-			string text2 = _1.Attribute("type").Replace("::", ".");
-			string text3 = _1.Attribute("value");
-			_0024FD(_1, text2, text, text3);
+			string p4 = p3.Attribute("name");
+			string p5 = p3.Attribute("type").Replace("::", ".");
+			string p6 = p3.Attribute("value");
+			_0024FD(p2, p5, p4, p6);
 		}
 	}
 
-	protected override void _0024pYc(int _1, string _1, BsonDeserizer _1)
+	protected override void _0024kZc(int p1, string p2, BsonDeserizer p3)
 	{
-		_1._0024Kd();
-		string text = _1._0024od();
-		string text2 = _1._0024od().Replace("::", ".");
-		string text3 = _1._0024od();
-		_0024FD(_1, text2, text, text3);
-		_1._0024ld(_1: true);
+		p3._0024Kd();
+		string p4 = p3._0024od();
+		string p5 = p3._0024od().Replace("::", ".");
+		string p6 = p3._0024od();
+		_0024FD(p2, p5, p4, p6);
+		p3._0024ld(p1: true);
 	}
 
-	public bool _0024hD(byte[] _1)
+	public bool _0024hD(byte[] p1)
 	{
 		try
 		{
-			string text = Encoding.UTF8.GetString(_1);
+			string p2 = Encoding.UTF8.GetString(p1);
 			SecurityParser securityParser = new SecurityParser();
-			securityParser.LoadXml(text);
+			securityParser.LoadXml(p2);
 			SecurityElement securityElement = securityParser.ToXml();
 			if (securityElement.Tag != "behavior" && (securityElement.Children == null || securityElement.Children.Count != 1))
 			{
 				return false;
 			}
 			m_name = securityElement.Attribute("name");
-			string text2 = securityElement.Attribute("agenttype").Replace("::", ".");
-			string text3 = securityElement.Attribute("fsm");
+			string p3 = securityElement.Attribute("agenttype").Replace("::", ".");
+			string text = securityElement.Attribute("fsm");
 			int num = int.Parse(securityElement.Attribute("version"));
 			if (num != 5)
 			{
@@ -123,11 +123,11 @@ public class BehaviorTree : BehaviorNode
 			}
 			_0024aD("BehaviorTree");
 			_0024BD(-1);
-			if (!string.IsNullOrEmpty(text3) && text3 == "true")
+			if (!string.IsNullOrEmpty(text) && text == "true")
 			{
 				_0024aE = true;
 			}
-			_0024td(_1: true, num, text2, securityElement);
+			_0024td(p1: true, num, p3, securityElement);
 			return true;
 		}
 		catch (Exception)
@@ -136,16 +136,16 @@ public class BehaviorTree : BehaviorNode
 		return false;
 	}
 
-	public bool _0024HD(byte[] _1)
+	public bool _0024HD(byte[] p1)
 	{
 		try
 		{
 			BsonDeserizer bsonDeserizer = new BsonDeserizer();
-			if (bsonDeserizer._0024Jd(_1) && bsonDeserizer._0024Ld() == BsonDeserizer.BsonTypes.BT_BehaviorElement)
+			if (bsonDeserizer._0024Jd(p1) && bsonDeserizer._0024Ld() == BsonDeserizer.BsonTypes.BT_BehaviorElement)
 			{
 				bsonDeserizer._0024Kd();
 				m_name = bsonDeserizer._0024od();
-				string text = bsonDeserizer._0024od().Replace("::", ".");
+				string p2 = bsonDeserizer._0024od().Replace("::", ".");
 				bool flag = bsonDeserizer._0024Nd();
 				int num = Convert.ToInt32(bsonDeserizer._0024od());
 				if (num != 5)
@@ -155,14 +155,14 @@ public class BehaviorTree : BehaviorNode
 				_0024aD("BehaviorTree");
 				_0024BD(-1);
 				_0024aE = flag;
-				_0024Xd(num, text, bsonDeserizer, _1: false);
-				bsonDeserizer._0024ld(_1: false);
+				_0024Xd(num, p2, bsonDeserizer, p4: false);
+				bsonDeserizer._0024ld(p1: false);
 				return true;
 			}
 		}
 		catch (Exception ex)
 		{
-			Debug._0024TC($"load_bson failed: {ex.ToString()} Length={_1.Length}");
+			Debug._0024TC($"load_bson failed: {ex.ToString()} Length={p1.Length}");
 		}
 		return false;
 	}
@@ -172,12 +172,12 @@ public class BehaviorTree : BehaviorNode
 		return m_name;
 	}
 
-	public void _0024ID(string _1)
+	public void _0024ID(string p1)
 	{
-		m_name = _1;
+		m_name = p1;
 	}
 
-	protected override BehaviorTask _0024MYc()
+	protected override BehaviorTask _0024HZc()
 	{
 		return new BehaviorTreeTask();
 	}

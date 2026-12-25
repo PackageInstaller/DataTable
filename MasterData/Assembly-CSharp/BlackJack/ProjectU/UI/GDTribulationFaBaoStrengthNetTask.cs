@@ -8,11 +8,11 @@ public class GDTribulationFaBaoStrengthNetTask : NetWorkTaskBase<GDTribulationFa
 
 	private int m_targetLevel;
 
-	public GDTribulationFaBaoStrengthNetTask(int _1, int _1, int _1 = 0)
+	public GDTribulationFaBaoStrengthNetTask(int p1, int p2, int p3 = 0)
 	{
-		m_entryId = _1;
-		m_sType = _1;
-		m_targetLevel = _1;
+		m_entryId = p1;
+		m_sType = p2;
+		m_targetLevel = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class GDTribulationFaBaoStrengthNetTask : NetWorkTaskBase<GDTribulationFa
 		m_playerContext.EventOnGDTribulationStrengthLevelUpAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1)
+	private void OnAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

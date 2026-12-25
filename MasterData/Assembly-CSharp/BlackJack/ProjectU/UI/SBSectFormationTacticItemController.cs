@@ -18,14 +18,14 @@ public class SBSectFormationTacticItemController : UIControllerBase
 
 	public ConfigDataSBSectActorAiTacticInfo TacticConfig { get; private set; }
 
-	public void UpdateView(ConfigDataSBSectActorAiTacticInfo _1)
+	public void UpdateView(ConfigDataSBSectActorAiTacticInfo p1)
 	{
-		TacticConfig = _1;
+		TacticConfig = p1;
 		m_nameText.text = TacticConfig.Name;
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectStateCtrl.SetToUIStateExtra(_1 ? "Select" : "Unselect", false, false);
+		m_selectStateCtrl.SetToUIStateExtra(p1 ? "Select" : "Unselect", p2: false, p3: false);
 	}
 }

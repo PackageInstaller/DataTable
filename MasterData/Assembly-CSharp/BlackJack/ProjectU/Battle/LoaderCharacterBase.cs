@@ -14,12 +14,12 @@ public class LoaderCharacterBase : LoaderBase
 
 	protected int m_characterShowId;
 
-	public LoaderCharacterBase(int _1, int _1, int _1)
-		: base(_1)
+	public LoaderCharacterBase(int p1, int p2, int p3)
+		: base(p3)
 	{
-		m_characterId = _1;
-		m_weaponGrade = _1;
-		m_characterShowId = _1;
+		m_characterId = p1;
+		m_weaponGrade = p2;
+		m_characterShowId = p3;
 	}
 
 	protected override void CollectResource()

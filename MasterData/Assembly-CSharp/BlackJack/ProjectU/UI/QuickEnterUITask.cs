@@ -12,7 +12,7 @@ using UnityEngine.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
+public class QuickEnterUITask(string p1) : UITask(typeof(QuickEnterUITask).Name)
 {
 	public enum QuickEnumUIType
 	{
@@ -53,8 +53,8 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 
 	public static QuickEnterUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom("QuickEnterUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is QuickEnterUITask result))
+		UIIntentCustom p = new UIIntentCustom("QuickEnterUITask");
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is QuickEnterUITask result))
 		{
 			Debug.LogError("start QuickEnterUITask error! ");
 			return null;
@@ -62,26 +62,26 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		return result;
 	}
 
-	public static void SetBelongUITask(UITaskBase _1, bool _1 = true, Action _1 = null)
+	public static void SetBelongUITask(UITaskBase p1, bool p2 = true, Action p3 = null)
 	{
 		QuickEnterUITask quickEnterUITask = UIUtility.FindUITaskWithType<QuickEnterUITask>();
 		if (quickEnterUITask != null)
 		{
-			quickEnterUITask.m_belongTask = _1;
-			quickEnterUITask.m_goToAction = _1;
-			if (_1)
+			quickEnterUITask.m_belongTask = p1;
+			quickEnterUITask.m_goToAction = p3;
+			if (p2)
 			{
-				quickEnterUITask.ShowPanelState(true);
+				quickEnterUITask.ShowPanelState(p1: true);
 			}
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_isInTaskPool = false;
 		m_belongTask = null;
 		m_goToAction = null;
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -96,9 +96,9 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -166,7 +166,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 			m_playerContext.EventOnDailyRefreshNtf += OnDailyRefreshNtf;
 			m_playerContext.EventOnAddNewOperationalActivityNtf += OnAddNewOperationalActivity;
 			m_playerContext.EventOnOperationalActivityUpdateNtf += OnUpdateOperationalActivity;
-			m_playerContext.GamePlayer._0024qOd(OnRemoveOperationalActivity);
+			m_playerContext.GamePlayer._0024sPd(OnRemoveOperationalActivity);
 		}
 	}
 
@@ -183,7 +183,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 			m_playerContext.EventOnDailyRefreshNtf -= OnDailyRefreshNtf;
 			m_playerContext.EventOnAddNewOperationalActivityNtf -= OnAddNewOperationalActivity;
 			m_playerContext.EventOnOperationalActivityUpdateNtf -= OnUpdateOperationalActivity;
-			m_playerContext.GamePlayer._0024QOd(OnRemoveOperationalActivity);
+			m_playerContext.GamePlayer._0024SPd(OnRemoveOperationalActivity);
 		}
 	}
 
@@ -199,19 +199,19 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 	private void UpdateInfo()
 	{
 		m_mainCtrl.ShowView();
-		SetBtnEnable(m_mainCtrl.m_fettersButton, _1: true);
-		SetBtnEnable(m_mainCtrl.m_riftButton, _1: true);
-		SetBtnEnable(m_mainCtrl.m_unchartButton, _1: true);
-		SetBtnEnable(m_mainCtrl.m_arenaButton, _1: true);
-		SetBtnEnable(m_mainCtrl.m_peakArenaButton, _1: true);
-		SetBtnEnable(m_mainCtrl.m_heroButton, _1: true);
-		SetBtnEnable(m_mainCtrl.m_heroButton, _1: true);
-		SetBtnEnable(m_mainCtrl.m_bagButton, _1: true);
-		SetBtnEnable(m_mainCtrl.m_summonButton, _1: true);
-		SetBtnEnable(m_mainCtrl.m_storeButton, _1: true);
-		SetBtnEnable(m_mainCtrl.m_wangDingButton, _1: true);
-		SetBtnEnable(m_mainCtrl.m_unionButton, _1: true);
-		SetBtnEnable(m_mainCtrl.m_RButton, _1: true);
+		SetBtnEnable(m_mainCtrl.m_fettersButton, p2: true);
+		SetBtnEnable(m_mainCtrl.m_riftButton, p2: true);
+		SetBtnEnable(m_mainCtrl.m_unchartButton, p2: true);
+		SetBtnEnable(m_mainCtrl.m_arenaButton, p2: true);
+		SetBtnEnable(m_mainCtrl.m_peakArenaButton, p2: true);
+		SetBtnEnable(m_mainCtrl.m_heroButton, p2: true);
+		SetBtnEnable(m_mainCtrl.m_heroButton, p2: true);
+		SetBtnEnable(m_mainCtrl.m_bagButton, p2: true);
+		SetBtnEnable(m_mainCtrl.m_summonButton, p2: true);
+		SetBtnEnable(m_mainCtrl.m_storeButton, p2: true);
+		SetBtnEnable(m_mainCtrl.m_wangDingButton, p2: true);
+		SetBtnEnable(m_mainCtrl.m_unionButton, p2: true);
+		SetBtnEnable(m_mainCtrl.m_RButton, p2: true);
 		if (m_belongTask != null)
 		{
 			if (m_belongTask is DestinyUITask || m_belongTask is DestinyUIAchievementTask || m_belongTask is DestinyUISkillTask)
@@ -221,65 +221,65 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 			}
 			else if (m_belongTask is RiftUITask)
 			{
-				SetBtnEnable(m_mainCtrl.m_riftButton, _1: false);
+				SetBtnEnable(m_mainCtrl.m_riftButton, p2: false);
 			}
 			else if (m_belongTask is UnchartedUITask || m_belongTask is UnchartedDailyUITask || m_belongTask is CaveRaidSelectUITask || m_belongTask is JiuRuTowerUITask || m_belongTask is SoulAbyssUITask)
 			{
-				SetBtnEnable(m_mainCtrl.m_unchartButton, _1: false);
+				SetBtnEnable(m_mainCtrl.m_unchartButton, p2: false);
 			}
 			else if (m_belongTask is ArenaUITask)
 			{
-				SetBtnEnable(m_mainCtrl.m_arenaButton, _1: false);
+				SetBtnEnable(m_mainCtrl.m_arenaButton, p2: false);
 			}
 			else if (m_belongTask is PeakArenaUITask)
 			{
-				SetBtnEnable(m_mainCtrl.m_peakArenaButton, _1: false);
+				SetBtnEnable(m_mainCtrl.m_peakArenaButton, p2: false);
 			}
 			else if (m_belongTask is CharacterListUITask)
 			{
-				SetBtnEnable(m_mainCtrl.m_heroButton, _1: false);
+				SetBtnEnable(m_mainCtrl.m_heroButton, p2: false);
 			}
 			else if (m_belongTask is BagUITask)
 			{
-				SetBtnEnable(m_mainCtrl.m_bagButton, _1: false);
+				SetBtnEnable(m_mainCtrl.m_bagButton, p2: false);
 			}
 			else if (m_belongTask is SelectCardUITask)
 			{
-				SetBtnEnable(m_mainCtrl.m_summonButton, _1: false);
+				SetBtnEnable(m_mainCtrl.m_summonButton, p2: false);
 			}
 			else if (m_belongTask is StoreUITask)
 			{
-				SetBtnEnable(m_mainCtrl.m_storeButton, _1: false);
+				SetBtnEnable(m_mainCtrl.m_storeButton, p2: false);
 			}
 			else if (m_belongTask is ComposeUITask)
 			{
-				SetBtnEnable(m_mainCtrl.m_wangDingButton, _1: false);
+				SetBtnEnable(m_mainCtrl.m_wangDingButton, p2: false);
 			}
 			else if (m_belongTask is GuildUITask)
 			{
-				SetBtnEnable(m_mainCtrl.m_unionButton, _1: false);
+				SetBtnEnable(m_mainCtrl.m_unionButton, p2: false);
 			}
 			else if (m_belongTask is DelegateUITask)
 			{
-				SetBtnEnable(m_mainCtrl.m_RButton, _1: false);
+				SetBtnEnable(m_mainCtrl.m_RButton, p2: false);
 			}
 			else if (m_belongTask is SouShenEntryUITask)
 			{
-				SetBtnEnable(m_mainCtrl.m_souShenButton, _1: false);
+				SetBtnEnable(m_mainCtrl.m_souShenButton, p2: false);
 			}
 		}
 	}
 
-	private void SetBtnEnable(Button _1, bool _1)
+	private void SetBtnEnable(Button p1, bool p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
+			CommonUIStateController component = p1.GetComponent<CommonUIStateController>();
 			if (component != null)
 			{
-				component.SetToUIStateExtra(_1 ? "Normal" : "Gray");
+				component.SetToUIStateExtra(p2 ? "Normal" : "Gray");
 			}
-			_1.enabled = _1;
+			p1.enabled = p2;
 		}
 	}
 
@@ -287,34 +287,34 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 	{
 	}
 
-	public void ShowPanelState(bool _1, Action _1 = null)
+	public void ShowPanelState(bool p1, Action p2 = null)
 	{
 		UpdateInfo();
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public void ShowMainBtnAni(bool _1, Action _1 = null, bool _1 = true)
+	public void ShowMainBtnAni(bool p1, Action p2 = null, bool p3 = true)
 	{
-		PlayUIProcess(m_mainCtrl.CreateMainBtnUIProcess(_1), _1: false, delegate
+		PlayUIProcess(m_mainCtrl.CreateMainBtnUIProcess(p1), p2: false, (UIProcess uIProcess, bool flag) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
 	public void HideRootVisible()
 	{
-		m_mainCtrl.m_clickArea.SetActiveSafely(_1: false);
-		m_mainCtrl.m_mainButton.SetActiveSafely(_1: false);
-		m_mainCtrl.m_detail.SetActiveSafely(_1: false);
+		m_mainCtrl.m_clickArea.SetActiveSafely(p2: false);
+		m_mainCtrl.m_mainButton.SetActiveSafely(p2: false);
+		m_mainCtrl.m_detail.SetActiveSafely(p2: false);
 	}
 
 	private void PauseBelongTask()
@@ -329,16 +329,16 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		}
 	}
 
-	public void StartShowFadeOutLoadingFadeIn(Action _1, FadeStyle _1 = FadeStyle.Black)
+	public void StartShowFadeOutLoadingFadeIn(Action p1, FadeStyle p2 = FadeStyle.Black)
 	{
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
-		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(_1, _1);
+		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(p1, p2);
 	}
 
-	private void UITask_OnLoadAllResCompleted(Type _1, string _1)
+	private void UITask_OnLoadAllResCompleted(Type p1, string p2)
 	{
-		UIUtility.UITaskLoadAllResCompleted(_1);
-		UIManager.Instance.FindUITaskWithName(_1)?.Pause();
+		UIUtility.UITaskLoadAllResCompleted(p1);
+		UIManager.Instance.FindUITaskWithName(p2)?.Pause();
 	}
 
 	private void OnGotoAction()
@@ -363,21 +363,21 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		return m_belongTask.CurrentIntent;
 	}
 
-	private bool CheckFunctionOpen(GameFunctionType _1, bool _1 = true)
+	private bool CheckFunctionOpen(GameFunctionType p1, bool p2 = true)
 	{
 		if (m_belongTask == null)
 		{
 			Debug.LogError("BelongTask is null !");
 			return false;
 		}
-		return UIUtility.CheckFunctionOpen(_1, _1);
+		return UIUtility.CheckFunctionOpen(p1, p2);
 	}
 
-	private bool CheckGuideComplete(int _1, GameFunctionType _1, bool _1 = true)
+	private bool CheckGuideComplete(int p1, GameFunctionType p2, bool p3 = true)
 	{
-		if (!Singleton<GuideManager>.Instance.CheckStepGroupComplete(_1, _1: false))
+		if (!Singleton<GuideManager>.Instance.CheckStepGroupComplete(p1, p2: false))
 		{
-			if (_1)
+			if (p3)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_FriendshipGiving);
 			}
@@ -386,17 +386,17 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		return true;
 	}
 
-	private void OnClickAreaCb(UIControllerBase _1)
+	private void OnClickAreaCb(UIControllerBase p1)
 	{
-		ShowPanelState(false);
+		ShowPanelState(p1: false);
 	}
 
-	private void OnMainCb(UIControllerBase _1)
+	private void OnMainCb(UIControllerBase p1)
 	{
-		ShowPanelState(true);
+		ShowPanelState(p1: true);
 	}
 
-	private void OnUnionCb(UIControllerBase _1)
+	private void OnUnionCb(UIControllerBase p1)
 	{
 		if (!CheckFunctionOpen(GameFunctionType.GameFunctionType_None) || !GuildUITask.CanOpenGuildPage())
 		{
@@ -414,7 +414,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		});
 	}
 
-	private void OnWangDingCb(UIControllerBase _1)
+	private void OnWangDingCb(UIControllerBase p1)
 	{
 		if (!CheckFunctionOpen(GameFunctionType.GameFunctionType_ItemDecompose))
 		{
@@ -433,7 +433,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		});
 	}
 
-	private void OnStoreCb(UIControllerBase _1)
+	private void OnStoreCb(UIControllerBase p1)
 	{
 		if (CheckFunctionOpen(GameFunctionType.GameFunctionType_FixedStore))
 		{
@@ -446,15 +446,15 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 	{
 		StartShowFadeOutLoadingFadeIn(() =>
 		{
-			StoreId storeId = StoreId.StoreId_OldWorldClassic;
-			FixedStore fixedStore = m_playerContext.GamePlayer._0024duD(28);
+			StoreId p = StoreId.StoreId_OldWorldClassic;
+			FixedStore fixedStore = m_playerContext.GamePlayer._0024fvD(28);
 			if (fixedStore != null)
 			{
-				foreach (FixedStoreItem item in fixedStore._0024kib())
+				foreach (FixedStoreItem item in fixedStore._0024qIb())
 				{
-					if (StoreGoldPanel.IsShouldShow(item) && !item._0024wHb())
+					if (StoreGoldPanel.IsShouldShow(item) && !item._0024cIb())
 					{
-						storeId = StoreId.StoreId_SpGift;
+						p = StoreId.StoreId_SpGift;
 						break;
 					}
 				}
@@ -462,14 +462,14 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 			HideRootVisible();
 			OnGotoAction();
 			string belongTaskName = m_belongTask.Name;
-			StoreUITask.StartUITask(storeId, () =>
+			StoreUITask.StartUITask(p, () =>
 			{
 				UITask_OnLoadAllResCompleted(typeof(StoreUITask), belongTaskName);
 			}, GetRootIntent());
 		});
 	}
 
-	private void OnCampCb(UIControllerBase _1)
+	private void OnCampCb(UIControllerBase p1)
 	{
 		HideRootVisible();
 		m_goToAction = null;
@@ -484,7 +484,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		CommonUITask.Instance.EnterCamp();
 	}
 
-	private void OnRCb(UIControllerBase _1)
+	private void OnRCb(UIControllerBase p1)
 	{
 		if (!CheckFunctionOpen(GameFunctionType.GameFunctionType_DelegateMission))
 		{
@@ -502,7 +502,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		});
 	}
 
-	private void OnFetterCb(UIControllerBase _1)
+	private void OnFetterCb(UIControllerBase p1)
 	{
 		if (m_belongTask == null || m_belongTask is DestinyUITask || !CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterStargazingUI))
 		{
@@ -521,7 +521,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		});
 	}
 
-	private void OnSummonCb(UIControllerBase _1)
+	private void OnSummonCb(UIControllerBase p1)
 	{
 		if (!CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterSelect))
 		{
@@ -539,7 +539,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		});
 	}
 
-	private void OnBagCb(UIControllerBase _1)
+	private void OnBagCb(UIControllerBase p1)
 	{
 		if (!CheckFunctionOpen(GameFunctionType.GameFunctionType_None))
 		{
@@ -557,7 +557,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		});
 	}
 
-	private void OnHeroCb(UIControllerBase _1)
+	private void OnHeroCb(UIControllerBase p1)
 	{
 		if (!CheckFunctionOpen(GameFunctionType.GameFunctionType_None))
 		{
@@ -575,9 +575,9 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		});
 	}
 
-	private void OnRiftCb(UIControllerBase _1)
+	private void OnRiftCb(UIControllerBase p1)
 	{
-		if (!CheckFunctionOpen(GameFunctionType.GameFunctionType_Rift) || !CheckGuideComplete(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_UserGuideIDShizhixi), GameFunctionType.GameFunctionType_Rift))
+		if (!CheckFunctionOpen(GameFunctionType.GameFunctionType_Rift) || !CheckGuideComplete(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_UserGuideIDShizhixi), GameFunctionType.GameFunctionType_Rift))
 		{
 			return;
 		}
@@ -593,7 +593,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		});
 	}
 
-	private void OnUnchartedCb(UIControllerBase _1)
+	private void OnUnchartedCb(UIControllerBase p1)
 	{
 		if (!CheckFunctionOpen(GameFunctionType.GameFunctionType_Uncharted))
 		{
@@ -611,9 +611,9 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		});
 	}
 
-	private void OnOldRegionCb(UIControllerBase _1)
+	private void OnOldRegionCb(UIControllerBase p1)
 	{
-		if (!JianghuPracticeUtil.IsFuncOpen(_1: true))
+		if (!JianghuPracticeUtil.IsFuncOpen(p1: true))
 		{
 			return;
 		}
@@ -629,9 +629,9 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		});
 	}
 
-	private void OnArenaCb(UIControllerBase _1)
+	private void OnArenaCb(UIControllerBase p1)
 	{
-		if (!ArenaHelper._0024iDb() || !CheckGuideComplete(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_UserGuideIDHuanjing), GameFunctionType.GameFunctionType_Arena))
+		if (!ArenaHelper._0024Neb() || !CheckGuideComplete(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_UserGuideIDHuanjing), GameFunctionType.GameFunctionType_Arena))
 		{
 			return;
 		}
@@ -647,9 +647,9 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		});
 	}
 
-	private void OnPeakArenaCb(UIControllerBase _1)
+	private void OnPeakArenaCb(UIControllerBase p1)
 	{
-		if (!PeakArenaUtils.IsFuncOpen() || !CheckGuideComplete(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_UserGuideIDHuanjing), GameFunctionType.GameFunctionType_Arena))
+		if (!PeakArenaUtils.IsFuncOpen() || !CheckGuideComplete(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_UserGuideIDHuanjing), GameFunctionType.GameFunctionType_Arena))
 		{
 			return;
 		}
@@ -665,7 +665,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		});
 	}
 
-	private void OnSouShenCb(UIControllerBase _1)
+	private void OnSouShenCb(UIControllerBase p1)
 	{
 		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SouShenEntry))
 		{
@@ -680,7 +680,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		}
 	}
 
-	private void OnAppointCb(UIControllerBase _1)
+	private void OnAppointCb(UIControllerBase p1)
 	{
 		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Appoint))
 		{
@@ -690,7 +690,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		}
 	}
 
-	private void OnOldWorldClassicClick(UIControllerBase _1)
+	private void OnOldWorldClassicClick(UIControllerBase p1)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_OldWorldClassicTruly))
 		{
@@ -707,7 +707,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		});
 	}
 
-	private void OnGamePlotEntryBtnClick(UIControllerBase _1)
+	private void OnGamePlotEntryBtnClick(UIControllerBase p1)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_StorySummaryEntrance))
 		{
@@ -738,11 +738,11 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		}
 	}
 
-	private void OnAddNewOperationalActivity(ILBOperationalActivityBase _1)
+	private void OnAddNewOperationalActivity(ILBOperationalActivityBase p1)
 	{
-		if (_1 != null && _1._0024QIe() != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (p1 != null && p1._0024Fke() != null && p1._0024fke() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"QuickEnterUITask.OnAddNewOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
+			Debug.Log($"QuickEnterUITask.OnAddNewOperationalActivity, id: {p1._0024eke()}, type: MultiDrop");
 			if (m_mainCtrl != null)
 			{
 				m_mainCtrl.UpdateAllMultiDropMarks();
@@ -750,11 +750,11 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		}
 	}
 
-	private void OnUpdateOperationalActivity(ILBOperationalActivityBase _1)
+	private void OnUpdateOperationalActivity(ILBOperationalActivityBase p1)
 	{
-		if (_1 != null && _1._0024QIe() != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (p1 != null && p1._0024Fke() != null && p1._0024fke() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"QuickEnterUITask.OnUpdateOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
+			Debug.Log($"QuickEnterUITask.OnUpdateOperationalActivity, id: {p1._0024eke()}, type: MultiDrop");
 			if (m_mainCtrl != null)
 			{
 				m_mainCtrl.UpdateAllMultiDropMarks();
@@ -762,11 +762,11 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		}
 	}
 
-	private void OnRemoveOperationalActivity(ILBOperationalActivityBase _1)
+	private void OnRemoveOperationalActivity(ILBOperationalActivityBase p1)
 	{
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"QuickEnterUITask.OnRemoveOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
+			Debug.Log($"QuickEnterUITask.OnRemoveOperationalActivity, id: {p1._0024eke()}, type: MultiDrop");
 			if (m_mainCtrl != null)
 			{
 				m_mainCtrl.UpdateAllMultiDropMarks();

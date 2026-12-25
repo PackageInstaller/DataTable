@@ -30,10 +30,10 @@ public class GuildInviteItemUIController : ScrollItemBaseUIController
 		m_agreeBtn.onClick.AddListener(OnAgreeBtnClick);
 	}
 
-	public void UpdateInfo(GuildSimpleInfo _1)
+	public void UpdateInfo(GuildSimpleInfo p1)
 	{
-		m_info = _1;
-		m_nameTxt.text = ((_1 != null) ? _1.GuildName : string.Empty);
+		m_info = p1;
+		m_nameTxt.text = ((p1 != null) ? p1.GuildName : string.Empty);
 	}
 
 	private void OnRefuseBtnClick()

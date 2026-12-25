@@ -12,8 +12,8 @@ public class JsonArray : List<object>
 	{
 	}
 
-	public JsonArray(int _1)
-		: base(_1)
+	public JsonArray(int p1)
+		: base(p1)
 	{
 	}
 

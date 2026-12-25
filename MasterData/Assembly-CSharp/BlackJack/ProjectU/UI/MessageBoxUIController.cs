@@ -69,7 +69,7 @@ public class MessageBoxUIController : UIControllerBase
 		m_Toggle.onValueChanged.AddListener(OnToggleValueChanged);
 	}
 
-	private void OnCancelBtnClicked(GameObject _1)
+	private void OnCancelBtnClicked(GameObject p1)
 	{
 		if (m_cancelClickable && m_canClick)
 		{
@@ -116,77 +116,77 @@ public class MessageBoxUIController : UIControllerBase
 		}
 	}
 
-	private void OnToggleValueChanged(bool _1)
+	private void OnToggleValueChanged(bool p1)
 	{
 		if (m_actionOnToggleValueChanged != null)
 		{
-			m_actionOnToggleValueChanged(_1);
+			m_actionOnToggleValueChanged(p1);
 		}
 	}
 
-	public void Show(MessageBoxParam _1)
+	public void Show(MessageBoxParam p1)
 	{
-		Show(_1.contentStr, _1.actionOnBtn1Clicked1, _1.actionOnBtn1Clicked2, _1.actionOnBtn1Clicked3, _1.showBtns, _1.canClose, _1.actionOnToggleValueChanged, _1.toggleContentStr, _1.btnContentStr1, _1.btnContentStr2, _1.scrollView);
+		Show(p1.contentStr, p1.actionOnBtn1Clicked1, p1.actionOnBtn1Clicked2, p1.actionOnBtn1Clicked3, p1.showBtns, p1.canClose, p1.actionOnToggleValueChanged, p1.toggleContentStr, p1.btnContentStr1, p1.btnContentStr2, p1.scrollView);
 	}
 
-	public void Show(string _1, Action _1, Action _1, Action _1, MessageBoxShowingBtn _1, bool _1, Action<bool> _1, string _1, string _1, string _1, bool _1)
+	public void Show(string p1, Action p2, Action p3, Action p4, MessageBoxShowingBtn p5, bool p6, Action<bool> p7, string p8, string p9, string p10, bool p11)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
 			m_canClick = true;
 		});
 		Text text = null;
-		if (_1)
+		if (p11)
 		{
 			text = m_scrolltext;
 			m_scrollView.ScrollToTop();
-			m_scrolluiState.SetToUIStateExtra("ScrollView", true);
-			m_contentText.SetActiveSafely(_1: false);
+			m_scrolluiState.SetToUIStateExtra("ScrollView", p2: true);
+			m_contentText.SetActiveSafely(p2: false);
 		}
 		else
 		{
 			text = m_contentText;
-			m_scrolluiState.SetToUIStateExtra("Normal", true);
-			m_contentText.SetActiveSafely(_1: true);
+			m_scrolluiState.SetToUIStateExtra("Normal", p2: true);
+			m_contentText.SetActiveSafely(p2: true);
 		}
-		if (_1 != null && _1.Contains("\\n"))
+		if (p1 != null && p1.Contains("\\n"))
 		{
-			_1 = _1.Replace("\\n", "\n");
+			p1 = p1.Replace("\\n", "\n");
 		}
-		text.text = _1;
-		m_ToggleText.text = ((!string.IsNullOrEmpty(_1)) ? _1 : ConfigDataUtils._0024nGb(StringTableId.StringTableId_DontShowThisLogin));
-		m_yesBtnText.text = ((!string.IsNullOrEmpty(_1)) ? _1 : ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxSure));
-		m_noBtnText.text = ((!string.IsNullOrEmpty(_1)) ? _1 : ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxCancel));
+		text.text = p1;
+		m_ToggleText.text = ((!string.IsNullOrEmpty(p8)) ? p8 : ConfigDataUtils._0024thb(StringTableId.StringTableId_DontShowThisLogin));
+		m_yesBtnText.text = ((!string.IsNullOrEmpty(p9)) ? p9 : ConfigDataUtils._0024thb(StringTableId.StringTableId_MessageBoxSure));
+		m_noBtnText.text = ((!string.IsNullOrEmpty(p10)) ? p10 : ConfigDataUtils._0024thb(StringTableId.StringTableId_MessageBoxCancel));
 		m_Toggle.isOn = false;
-		m_cancelClickable = (_1 == MessageBoxShowingBtn.None) | _1;
-		m_yesBtn.SetActiveSafely((_1 & MessageBoxShowingBtn.Ensure) == MessageBoxShowingBtn.Ensure);
-		m_noBtn.SetActiveSafely((_1 & MessageBoxShowingBtn.Cancel) == MessageBoxShowingBtn.Cancel);
-		m_Toggle.SetActiveSafely((_1 & MessageBoxShowingBtn.Toggle) == MessageBoxShowingBtn.Toggle);
-		m_actionOnYesBtnClicked = _1;
-		m_actionOnNoBtnClicked = _1;
-		m_actionOnCancelBtnClicked = _1;
-		m_actionOnToggleValueChanged = _1;
+		m_cancelClickable = (p5 == MessageBoxShowingBtn.None) | p6;
+		m_yesBtn.SetActiveSafely((p5 & MessageBoxShowingBtn.Ensure) == MessageBoxShowingBtn.Ensure);
+		m_noBtn.SetActiveSafely((p5 & MessageBoxShowingBtn.Cancel) == MessageBoxShowingBtn.Cancel);
+		m_Toggle.SetActiveSafely((p5 & MessageBoxShowingBtn.Toggle) == MessageBoxShowingBtn.Toggle);
+		m_actionOnYesBtnClicked = p2;
+		m_actionOnNoBtnClicked = p3;
+		m_actionOnCancelBtnClicked = p4;
+		m_actionOnToggleValueChanged = p7;
 	}
 
-	public void Close(Action _1)
+	public void Close(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void Inivoke(ref Action _1)
+	private void Inivoke(ref Action p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			try
 			{
-				Action obj = _1;
-				_1 = null;
+				Action obj = p1;
+				p1 = null;
 				obj();
 			}
 			catch (Exception ex)
@@ -196,13 +196,13 @@ public class MessageBoxUIController : UIControllerBase
 		}
 	}
 
-	private void Inivoke(ref Action<bool> _1, bool _1)
+	private void Inivoke(ref Action<bool> p1, bool p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Action<bool> obj = _1;
-			_1 = null;
-			obj(_1);
+			Action<bool> obj = p1;
+			p1 = null;
+			obj(p2);
 		}
 	}
 }

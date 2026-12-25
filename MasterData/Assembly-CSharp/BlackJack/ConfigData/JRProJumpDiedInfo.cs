@@ -61,12 +61,12 @@ public sealed class JRProJumpDiedInfo : IMessage<JRProJumpDiedInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public JRProJumpDiedInfo(JRProJumpDiedInfo _1)
+	public JRProJumpDiedInfo(JRProJumpDiedInfo p1)
 		: this()
 	{
-		DiedNum_ = _1.DiedNum_;
-		LevelIncMax_ = _1.LevelIncMax_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		DiedNum_ = p1.DiedNum_;
+		LevelIncMax_ = p1.LevelIncMax_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class JRProJumpDiedInfo : IMessage<JRProJumpDiedInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as JRProJumpDiedInfo);
+		return Equals(p1 as JRProJumpDiedInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(JRProJumpDiedInfo _1)
+	public bool Equals(JRProJumpDiedInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (DiedNum != _1.DiedNum)
+		if (DiedNum != p1.DiedNum)
 		{
 			return false;
 		}
-		if (LevelIncMax != _1.LevelIncMax)
+		if (LevelIncMax != p1.LevelIncMax)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class JRProJumpDiedInfo : IMessage<JRProJumpDiedInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (DiedNum != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(DiedNum);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(DiedNum);
 		}
 		if (LevelIncMax != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LevelIncMax);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LevelIncMax);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class JRProJumpDiedInfo : IMessage<JRProJumpDiedInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(JRProJumpDiedInfo _1)
+	public void MergeFrom(JRProJumpDiedInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.DiedNum != 0)
+			if (p1.DiedNum != 0)
 			{
-				DiedNum = _1.DiedNum;
+				DiedNum = p1.DiedNum;
 			}
-			if (_1.LevelIncMax != 0)
+			if (p1.LevelIncMax != 0)
 			{
-				LevelIncMax = _1.LevelIncMax;
+				LevelIncMax = p1.LevelIncMax;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				DiedNum = _1.ReadInt32();
+				DiedNum = p1.ReadInt32();
 				break;
 			case 16u:
-				LevelIncMax = _1.ReadInt32();
+				LevelIncMax = p1.ReadInt32();
 				break;
 			}
 		}

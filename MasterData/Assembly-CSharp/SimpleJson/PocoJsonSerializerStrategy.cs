@@ -30,20 +30,20 @@ public class PocoJsonSerializerStrategy : IJsonSerializerStrategy
 		SetCache = new ReflectionUtils.ThreadSafeDictionary<Type, IDictionary<string, KeyValuePair<Type, ReflectionUtils.SetDelegate>>>(SetterValueFactory);
 	}
 
-	protected virtual string MapClrMemberNameToJsonFieldName(string _1)
+	protected virtual string MapClrMemberNameToJsonFieldName(string p1)
 	{
-		return _1;
+		return p1;
 	}
 
-	internal virtual ReflectionUtils.ConstructorDelegate ContructorDelegateFactory(Type _1)
+	internal virtual ReflectionUtils.ConstructorDelegate ContructorDelegateFactory(Type p1)
 	{
-		return ReflectionUtils.GetContructor(_1, _1.IsArray ? ArrayConstructorParameterTypes : EmptyTypes);
+		return ReflectionUtils.GetContructor(p1, p1.IsArray ? ArrayConstructorParameterTypes : EmptyTypes);
 	}
 
-	internal virtual IDictionary<string, ReflectionUtils.GetDelegate> GetterValueFactory(Type _1)
+	internal virtual IDictionary<string, ReflectionUtils.GetDelegate> GetterValueFactory(Type p1)
 	{
 		IDictionary<string, ReflectionUtils.GetDelegate> dictionary = new Dictionary<string, ReflectionUtils.GetDelegate>();
-		foreach (PropertyInfo property in ReflectionUtils.GetProperties(_1))
+		foreach (PropertyInfo property in ReflectionUtils.GetProperties(p1))
 		{
 			if (property.CanRead)
 			{
@@ -54,7 +54,7 @@ public class PocoJsonSerializerStrategy : IJsonSerializerStrategy
 				}
 			}
 		}
-		foreach (FieldInfo field in ReflectionUtils.GetFields(_1))
+		foreach (FieldInfo field in ReflectionUtils.GetFields(p1))
 		{
 			if (!field.IsStatic && field.IsPublic)
 			{
@@ -64,10 +64,10 @@ public class PocoJsonSerializerStrategy : IJsonSerializerStrategy
 		return dictionary;
 	}
 
-	internal virtual IDictionary<string, KeyValuePair<Type, ReflectionUtils.SetDelegate>> SetterValueFactory(Type _1)
+	internal virtual IDictionary<string, KeyValuePair<Type, ReflectionUtils.SetDelegate>> SetterValueFactory(Type p1)
 	{
 		IDictionary<string, KeyValuePair<Type, ReflectionUtils.SetDelegate>> dictionary = new Dictionary<string, KeyValuePair<Type, ReflectionUtils.SetDelegate>>();
-		foreach (PropertyInfo property in ReflectionUtils.GetProperties(_1))
+		foreach (PropertyInfo property in ReflectionUtils.GetProperties(p1))
 		{
 			if (property.CanWrite)
 			{
@@ -78,7 +78,7 @@ public class PocoJsonSerializerStrategy : IJsonSerializerStrategy
 				}
 			}
 		}
-		foreach (FieldInfo field in ReflectionUtils.GetFields(_1))
+		foreach (FieldInfo field in ReflectionUtils.GetFields(p1))
 		{
 			if (!field.IsInitOnly && !field.IsStatic && field.IsPublic)
 			{
@@ -88,27 +88,27 @@ public class PocoJsonSerializerStrategy : IJsonSerializerStrategy
 		return dictionary;
 	}
 
-	public virtual bool TrySerializeNonPrimitiveObject(object _1, out object _1)
+	public virtual bool TrySerializeNonPrimitiveObject(object p1, out object p2)
 	{
-		if (!TrySerializeKnownTypes(_1, out _1))
+		if (!TrySerializeKnownTypes(p1, out p2))
 		{
-			return TrySerializeUnknownTypes(_1, out _1);
+			return TrySerializeUnknownTypes(p1, out p2);
 		}
 		return true;
 	}
 
-	public virtual object DeserializeObject(object _1, Type _1)
+	public virtual object DeserializeObject(object p1, Type p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			throw new ArgumentNullException("type");
 		}
-		string text = _1 as string;
-		if (_1 == typeof(Guid) && string.IsNullOrEmpty(text))
+		string text = p1 as string;
+		if (p2 == typeof(Guid) && string.IsNullOrEmpty(text))
 		{
 			return default(Guid);
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
@@ -117,19 +117,19 @@ public class PocoJsonSerializerStrategy : IJsonSerializerStrategy
 		{
 			if (text.Length != 0)
 			{
-				if (_1 == typeof(DateTime) || (ReflectionUtils.IsNullableType(_1) && Nullable.GetUnderlyingType(_1) == typeof(DateTime)))
+				if (p2 == typeof(DateTime) || (ReflectionUtils.IsNullableType(p2) && Nullable.GetUnderlyingType(p2) == typeof(DateTime)))
 				{
 					return DateTime.ParseExact(text, Iso8601Format, CultureInfo.InvariantCulture, DateTimeStyles.AdjustToUniversal | DateTimeStyles.AssumeUniversal);
 				}
-				if (_1 == typeof(DateTimeOffset) || (ReflectionUtils.IsNullableType(_1) && Nullable.GetUnderlyingType(_1) == typeof(DateTimeOffset)))
+				if (p2 == typeof(DateTimeOffset) || (ReflectionUtils.IsNullableType(p2) && Nullable.GetUnderlyingType(p2) == typeof(DateTimeOffset)))
 				{
 					return DateTimeOffset.ParseExact(text, Iso8601Format, CultureInfo.InvariantCulture, DateTimeStyles.AdjustToUniversal | DateTimeStyles.AssumeUniversal);
 				}
-				if (_1 == typeof(Guid) || (ReflectionUtils.IsNullableType(_1) && Nullable.GetUnderlyingType(_1) == typeof(Guid)))
+				if (p2 == typeof(Guid) || (ReflectionUtils.IsNullableType(p2) && Nullable.GetUnderlyingType(p2) == typeof(Guid)))
 				{
 					return new Guid(text);
 				}
-				if (_1 == typeof(Uri))
+				if (p2 == typeof(Uri))
 				{
 					if (Uri.IsWellFormedUriString(text, UriKind.RelativeOrAbsolute) && Uri.TryCreate(text, UriKind.RelativeOrAbsolute, out var result))
 					{
@@ -137,50 +137,50 @@ public class PocoJsonSerializerStrategy : IJsonSerializerStrategy
 					}
 					return null;
 				}
-				if (_1 == typeof(string))
+				if (p2 == typeof(string))
 				{
 					return text;
 				}
-				return Convert.ChangeType(text, _1, CultureInfo.InvariantCulture);
+				return Convert.ChangeType(text, p2, CultureInfo.InvariantCulture);
 			}
-			if (_1 == typeof(Guid))
+			if (p2 == typeof(Guid))
 			{
 				obj = default(Guid);
 			}
 			else
 			{
-				obj = ((!ReflectionUtils.IsNullableType(_1) || !(Nullable.GetUnderlyingType(_1) == typeof(Guid))) ? text : null);
+				obj = ((!ReflectionUtils.IsNullableType(p2) || !(Nullable.GetUnderlyingType(p2) == typeof(Guid))) ? text : null);
 			}
-			if (!ReflectionUtils.IsNullableType(_1) && Nullable.GetUnderlyingType(_1) == typeof(Guid))
+			if (!ReflectionUtils.IsNullableType(p2) && Nullable.GetUnderlyingType(p2) == typeof(Guid))
 			{
 				return text;
 			}
 		}
-		else if (_1 is bool)
+		else if (p1 is bool)
 		{
-			return _1;
+			return p1;
 		}
-		bool flag = _1 is long;
-		bool flag2 = _1 is double;
-		if ((flag && _1 == typeof(long)) || (flag2 && _1 == typeof(double)))
+		bool flag = p1 is long;
+		bool flag2 = p1 is double;
+		if ((flag && p2 == typeof(long)) || (flag2 && p2 == typeof(double)))
 		{
-			return _1;
+			return p1;
 		}
-		if ((flag2 && _1 != typeof(double)) || (flag && _1 != typeof(long)))
+		if ((flag2 && p2 != typeof(double)) || (flag && p2 != typeof(long)))
 		{
-			obj = ((_1 == typeof(int) || _1 == typeof(long) || _1 == typeof(double) || _1 == typeof(float) || _1 == typeof(bool) || _1 == typeof(decimal) || _1 == typeof(byte) || _1 == typeof(short)) ? Convert.ChangeType(_1, _1, CultureInfo.InvariantCulture) : _1);
-			if (ReflectionUtils.IsNullableType(_1))
+			obj = ((p2 == typeof(int) || p2 == typeof(long) || p2 == typeof(double) || p2 == typeof(float) || p2 == typeof(bool) || p2 == typeof(decimal) || p2 == typeof(byte) || p2 == typeof(short)) ? Convert.ChangeType(p1, p2, CultureInfo.InvariantCulture) : p1);
+			if (ReflectionUtils.IsNullableType(p2))
 			{
-				return ReflectionUtils.ToNullableType(obj, _1);
+				return ReflectionUtils.ToNullableType(obj, p2);
 			}
 			return obj;
 		}
-		if (_1 is IDictionary<string, object> dictionary)
+		if (p1 is IDictionary<string, object> dictionary)
 		{
 			IDictionary<string, object> dictionary2 = dictionary;
-			if (ReflectionUtils.IsTypeDictionary(_1))
+			if (ReflectionUtils.IsTypeDictionary(p2))
 			{
-				Type[] genericTypeArguments = ReflectionUtils.GetGenericTypeArguments(_1);
+				Type[] genericTypeArguments = ReflectionUtils.GetGenericTypeArguments(p2);
 				Type type = genericTypeArguments[0];
 				Type type2 = genericTypeArguments[1];
 				Type key = typeof(Dictionary<, >).MakeGenericType(type, type2);
@@ -191,14 +191,14 @@ public class PocoJsonSerializerStrategy : IJsonSerializerStrategy
 				}
 				obj = dictionary3;
 			}
-			else if (_1 == typeof(object))
+			else if (p2 == typeof(object))
 			{
-				obj = _1;
+				obj = p1;
 			}
 			else
 			{
-				obj = ConstructorCache.get_Item(_1)();
-				foreach (KeyValuePair<string, KeyValuePair<Type, ReflectionUtils.SetDelegate>> item2 in SetCache.get_Item(_1))
+				obj = ConstructorCache.get_Item(p2)();
+				foreach (KeyValuePair<string, KeyValuePair<Type, ReflectionUtils.SetDelegate>> item2 in SetCache.get_Item(p2))
 				{
 					if (dictionary2.TryGetValue(item2.Key, out var value))
 					{
@@ -208,23 +208,23 @@ public class PocoJsonSerializerStrategy : IJsonSerializerStrategy
 				}
 			}
 		}
-		else if (_1 is IList<object> list)
+		else if (p1 is IList<object> list)
 		{
 			IList<object> list2 = list;
 			IList list3 = null;
-			if (_1.IsArray)
+			if (p2.IsArray)
 			{
-				list3 = (IList)ConstructorCache.get_Item(_1)(list2.Count);
+				list3 = (IList)ConstructorCache.get_Item(p2)(list2.Count);
 				int num = 0;
 				foreach (object item3 in list2)
 				{
-					list3.set_Item(num++, DeserializeObject(item3, _1.GetElementType()));
+					list3.set_Item(num++, DeserializeObject(item3, p2.GetElementType()));
 				}
 			}
-			else if (ReflectionUtils.IsTypeGenericeCollectionInterface(_1) || ReflectionUtils.IsAssignableFrom(typeof(IList), _1))
+			else if (ReflectionUtils.IsTypeGenericeCollectionInterface(p2) || ReflectionUtils.IsAssignableFrom(typeof(IList), p2))
 			{
-				Type genericListElementType = ReflectionUtils.GetGenericListElementType(_1);
-				list3 = (IList)(ConstructorCache.get_Item(_1) ?? ConstructorCache.get_Item(typeof(List<>).MakeGenericType(genericListElementType)))(list2.Count);
+				Type genericListElementType = ReflectionUtils.GetGenericListElementType(p2);
+				list3 = (IList)(ConstructorCache.get_Item(p2) ?? ConstructorCache.get_Item(typeof(List<>).MakeGenericType(genericListElementType)))(list2.Count);
 				foreach (object item4 in list2)
 				{
 					list3.Add(DeserializeObject(item4, genericListElementType));
@@ -235,50 +235,50 @@ public class PocoJsonSerializerStrategy : IJsonSerializerStrategy
 		return obj;
 	}
 
-	protected virtual object SerializeEnum(Enum _1)
+	protected virtual object SerializeEnum(Enum p1)
 	{
-		return Convert.ToDouble(_1, CultureInfo.InvariantCulture);
+		return Convert.ToDouble(p1, CultureInfo.InvariantCulture);
 	}
 
-	protected virtual bool TrySerializeKnownTypes(object _1, out object _1)
+	protected virtual bool TrySerializeKnownTypes(object p1, out object p2)
 	{
 		bool result = true;
-		if (_1 is DateTime)
+		if (p1 is DateTime)
 		{
-			_1 = ((DateTime)_1).ToUniversalTime().ToString(Iso8601Format[0], CultureInfo.InvariantCulture);
+			p2 = ((DateTime)p1).ToUniversalTime().ToString(Iso8601Format[0], CultureInfo.InvariantCulture);
 		}
-		else if (_1 is DateTimeOffset)
+		else if (p1 is DateTimeOffset)
 		{
-			_1 = ((DateTimeOffset)_1).ToUniversalTime().ToString(Iso8601Format[0], CultureInfo.InvariantCulture);
+			p2 = ((DateTimeOffset)p1).ToUniversalTime().ToString(Iso8601Format[0], CultureInfo.InvariantCulture);
 		}
-		else if (_1 is Guid)
+		else if (p1 is Guid)
 		{
-			_1 = ((Guid)_1).ToString("D");
+			p2 = ((Guid)p1).ToString("D");
 		}
-		else if (_1 is Uri)
+		else if (p1 is Uri)
 		{
-			_1 = _1.ToString();
+			p2 = p1.ToString();
 		}
-		else if (_1 is Enum obj)
+		else if (p1 is Enum p3)
 		{
-			_1 = SerializeEnum(obj);
+			p2 = SerializeEnum(p3);
 		}
 		else
 		{
 			result = false;
-			_1 = null;
+			p2 = null;
 		}
 		return result;
 	}
 
-	protected virtual bool TrySerializeUnknownTypes(object _1, out object _1)
+	protected virtual bool TrySerializeUnknownTypes(object p1, out object p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("input");
 		}
-		_1 = null;
-		Type type = _1.GetType();
+		p2 = null;
+		Type type = p1.GetType();
 		if (type.FullName == null)
 		{
 			return false;
@@ -288,10 +288,10 @@ public class PocoJsonSerializerStrategy : IJsonSerializerStrategy
 		{
 			if (item.Value != null)
 			{
-				dictionary.Add(MapClrMemberNameToJsonFieldName(item.Key), item.Value(_1));
+				dictionary.Add(MapClrMemberNameToJsonFieldName(item.Key), item.Value(p1));
 			}
 		}
-		_1 = dictionary;
+		p2 = dictionary;
 		return true;
 	}
 }

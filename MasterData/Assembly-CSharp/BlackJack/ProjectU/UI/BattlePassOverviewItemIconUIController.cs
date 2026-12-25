@@ -53,81 +53,81 @@ public class BattlePassOverviewItemIconUIController : UIControllerBase
 		m_itemCtrl.RegisterDefaultItemClick();
 	}
 
-	public void RegisterOwnerCtrl(BattlePassOverviewRewardItemUIController _1)
+	public void RegisterOwnerCtrl(BattlePassOverviewRewardItemUIController p1)
 	{
-		m_ownerCtrl = _1;
+		m_ownerCtrl = p1;
 	}
 
-	public void UpdateItem(int _1, ItemInfo _1, int _1, int _1, int _1, int _1, bool _1)
+	public void UpdateItem(int p1, ItemInfo p2, int p3, int p4, int p5, int p6, bool p7)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
-			m_stateCtrl.SetActiveSafely(_1: false);
+			m_stateCtrl.SetActiveSafely(p2: false);
 			return;
 		}
-		m_stateCtrl.SetActiveSafely(_1: true);
-		m_itemCtrl.SetItemInfo(_1);
-		bool flag = _1 == 0;
-		int num = ((!flag) ? _1 : _1);
-		bool flag2 = ((!m_ownerCtrl.IsExtra) ? IsRewardCanGet(num, _1) : IsExtraRewardCanGet(num, _1, _1));
-		bool flag3 = ((!m_ownerCtrl.IsExtra) ? IsRewardGot(num) : IsExtraRewardGot(num, _1, _1));
-		bool flag4 = flag | _1;
+		m_stateCtrl.SetActiveSafely(p2: true);
+		m_itemCtrl.SetItemInfo(p2);
+		bool flag = p1 == 0;
+		int p8 = ((!flag) ? p3 : p4);
+		bool flag2 = ((!m_ownerCtrl.IsExtra) ? IsRewardCanGet(p8, p5) : IsExtraRewardCanGet(p8, p5, p6));
+		bool flag3 = ((!m_ownerCtrl.IsExtra) ? IsRewardGot(p8) : IsExtraRewardGot(p8, p5, p6));
+		bool flag4 = flag | p7;
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p9;
 		if (flag3)
 		{
-			text = "Gotten";
+			p9 = "Gotten";
 		}
 		else if (flag4)
 		{
-			text = (flag2 ? "CanGet" : "Normal");
+			p9 = (flag2 ? "CanGet" : "Normal");
 		}
 		else
 		{
-			text = "Lock";
+			p9 = "Lock";
 		}
-		stateCtrl.SetToUIStateExtra(text);
+		stateCtrl.SetToUIStateExtra(p9);
 		if (flag3 && !m_ownerCtrl.IsPreview)
 		{
 			m_itemCtrl.ShowGreyState();
-			m_greyNumText.SetActiveSafely(_1: true);
-			m_greyNumText.text = _1.Count.ToString();
+			m_greyNumText.SetActiveSafely(p2: true);
+			m_greyNumText.text = p2.Count.ToString();
 		}
 		else
 		{
 			m_itemCtrl.ShowNorState();
-			m_greyNumText.SetActiveSafely(_1: false);
+			m_greyNumText.SetActiveSafely(p2: false);
 		}
 	}
 
-	private bool IsRewardCanGet(int _1, int _1)
+	private bool IsRewardCanGet(int p1, int p2)
 	{
-		if (_1 < m_ownerCtrl.Level)
+		if (p1 < m_ownerCtrl.Level)
 		{
-			return m_ownerCtrl.Level <= _1;
-		}
-		return false;
-	}
-
-	private bool IsExtraRewardCanGet(int _1, int _1, int _1)
-	{
-		if (_1 < _1)
-		{
-			return _1 > _1;
+			return m_ownerCtrl.Level <= p2;
 		}
 		return false;
 	}
 
-	private bool IsRewardGot(int _1)
+	private bool IsExtraRewardCanGet(int p1, int p2, int p3)
 	{
-		return _1 >= m_ownerCtrl.Level;
+		if (p1 < p2)
+		{
+			return p2 > p3;
+		}
+		return false;
 	}
 
-	private bool IsExtraRewardGot(int _1, int _1, int _1)
+	private bool IsRewardGot(int p1)
 	{
-		if (_1 >= _1)
+		return p1 >= m_ownerCtrl.Level;
+	}
+
+	private bool IsExtraRewardGot(int p1, int p2, int p3)
+	{
+		if (p1 >= p2)
 		{
-			return _1 > _1;
+			return p2 > p3;
 		}
 		return false;
 	}

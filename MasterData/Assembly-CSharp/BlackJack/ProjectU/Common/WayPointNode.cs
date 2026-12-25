@@ -5,10 +5,10 @@ namespace BlackJack.ProjectU.Common;
 public class WayPointNode
 {
 	[CompilerGenerated]
-	private WayPointNode _0024ewA;
+	private WayPointNode _0024ZwA;
 
 	[CompilerGenerated]
-	private WayPointNode _0024EwA;
+	private WayPointNode _0024aWA;
 
 	public int WayPointId;
 
@@ -17,12 +17,12 @@ public class WayPointNode
 		[CompilerGenerated]
 		get
 		{
-			return _0024ewA;
+			return _0024ZwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ewA = value;
+			_0024ZwA = value;
 		}
 	}
 
@@ -31,12 +31,12 @@ public class WayPointNode
 		[CompilerGenerated]
 		get
 		{
-			return _0024EwA;
+			return _0024aWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EwA = value;
+			_0024aWA = value;
 		}
 	}
 }

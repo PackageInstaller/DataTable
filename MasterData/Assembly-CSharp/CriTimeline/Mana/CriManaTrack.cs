@@ -18,10 +18,10 @@ public class CriManaTrack : TrackAsset
 
 	private static Dictionary<int, Guid> bindDict = new Dictionary<int, Guid>();
 
-	public override Playable CreateTrackMixer(PlayableGraph _1, GameObject _1, int _1)
+	public override Playable CreateTrackMixer(PlayableGraph p1, GameObject p2, int p3)
 	{
-		ScriptPlayable<CriManaMixerBehaviour> scriptPlayable = ScriptPlayable<CriManaMixerBehaviour>.Create(_1, _1);
-		PlayableDirector component = _1.GetComponent<PlayableDirector>();
+		ScriptPlayable<CriManaMixerBehaviour> scriptPlayable = ScriptPlayable<CriManaMixerBehaviour>.Create(p1, p3);
+		PlayableDirector component = p2.GetComponent<PlayableDirector>();
 		if (component != null)
 		{
 			CriManaMovieMaterial criManaMovieMaterial = component.GetGenericBinding(this) as CriManaMovieMaterial;
@@ -90,12 +90,12 @@ public class CriManaTrack : TrackAsset
 		RemoveTrackFromBindDict(this);
 	}
 
-	private static void RemoveTrackFromBindDict(CriManaTrack _1)
+	private static void RemoveTrackFromBindDict(CriManaTrack p1)
 	{
 		List<int> list = new List<int>();
 		foreach (KeyValuePair<int, Guid> item in bindDict)
 		{
-			if (item.Value == _1.guid)
+			if (item.Value == p1.guid)
 			{
 				list.Add(item.Key);
 			}

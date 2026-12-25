@@ -8,142 +8,142 @@ public class ClimbTowerDataContainerBase : IClimbTowerDataContainerBase
 {
 	protected ClimbTowerDataSectionBase m_dsBase;
 
-	public void _0024eSc(ClimbTowerDataSectionBase _1)
+	public void _0024ytc(ClimbTowerDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public int _0024vve()
+	public int _0024kWe()
 	{
 		return m_dsBase.m_climbTowerActivityId;
 	}
 
-	public void _0024Vve(int _1)
+	public void _0024KWe(int p1)
 	{
-		m_dsBase.m_climbTowerActivityId = _1;
-		m_dsBase._0024uGd();
+		m_dsBase.m_climbTowerActivityId = p1;
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024wve()
+	public void _0024lWe()
 	{
 		m_dsBase.m_climbTowerGlobalGameInfo.Clear();
 		m_dsBase.m_climbTowerSingleGameInfos.Clear();
-		m_dsBase.m_talentInfo._0024kGb();
-		m_dsBase._0024uGd();
+		m_dsBase.m_talentInfo._0024qhb();
+		m_dsBase._0024wHd();
 	}
 
-	public IEnumerable<ClimbTowerSingleGameInfo> _0024Wve()
+	public IEnumerable<ClimbTowerSingleGameInfo> _0024LWe()
 	{
 		return m_dsBase.m_climbTowerSingleGameInfos;
 	}
 
-	public void _0024xve(ClimbTowerSingleGameInfo _1)
+	public void _0024mWe(ClimbTowerSingleGameInfo p1)
 	{
-		if (_0024yve(_1.TowerId) != null)
+		if (_0024nWe(p1.TowerId) != null)
 		{
-			DebugUtility._0024rdb("AddClimbTowerGame failed, towerId duplicate,ID={0}", _1.TowerId);
+			DebugUtility._0024WDb("AddClimbTowerGame failed, towerId duplicate,ID={0}", p1.TowerId);
 		}
 		else
 		{
-			m_dsBase.m_climbTowerSingleGameInfos.Add(_1);
-			m_dsBase._0024uGd();
+			m_dsBase.m_climbTowerSingleGameInfos.Add(p1);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024Xve(int _1)
+	public void _0024MWe(int p1)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo != null)
 		{
 			m_dsBase.m_climbTowerSingleGameInfos.Remove(climbTowerSingleGameInfo);
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public ClimbTowerSingleGameInfo _0024yve(int _1)
+	public ClimbTowerSingleGameInfo _0024nWe(int p1)
 	{
-		return m_dsBase.m_climbTowerSingleGameInfos.Find((ClimbTowerSingleGameInfo climbTowerSingleGameInfo) => climbTowerSingleGameInfo.TowerId == _1);
+		return m_dsBase.m_climbTowerSingleGameInfos.Find((ClimbTowerSingleGameInfo climbTowerSingleGameInfo) => climbTowerSingleGameInfo.TowerId == p1);
 	}
 
-	public ClimbTowerGlobalGameInfo _0024ESc(int _1)
+	public ClimbTowerGlobalGameInfo _0024Ytc(int p1)
 	{
-		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = m_dsBase.m_climbTowerGlobalGameInfo.Find((ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo2) => climbTowerGlobalGameInfo2.TowerId == _1);
+		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = m_dsBase.m_climbTowerGlobalGameInfo.Find((ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo2) => climbTowerGlobalGameInfo2.TowerId == p1);
 		if (climbTowerGlobalGameInfo == null)
 		{
 			climbTowerGlobalGameInfo = new ClimbTowerGlobalGameInfo
 			{
-				TowerId = _1
+				TowerId = p1
 			};
 			m_dsBase.m_climbTowerGlobalGameInfo.Add(climbTowerGlobalGameInfo);
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 		return climbTowerGlobalGameInfo;
 	}
 
-	public void _0024Yve(int _1, IEnumerable<ClimbTowerWayPointInitInfo> _1)
+	public void _0024NWe(int p1, IEnumerable<ClimbTowerWayPointInitInfo> p2)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo != null)
 		{
 			climbTowerSingleGameInfo.NextFloorWayPointInitInfos.Clear();
-			climbTowerSingleGameInfo.NextFloorWayPointInitInfos.AddRange(_1);
-			m_dsBase._0024uGd();
+			climbTowerSingleGameInfo.NextFloorWayPointInitInfos.AddRange(p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024zve(int _1)
+	public void _0024oWe(int p1)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo != null)
 		{
 			climbTowerSingleGameInfo.NextFloorWayPointInitInfos.Clear();
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public bool _0024Zve(int _1, int _1, int _1)
+	public bool _0024OWe(int p1, int p2, int p3)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo == null)
 		{
 			return false;
 		}
-		ClimbTowerWayPointInitInfo climbTowerWayPointInitInfo = climbTowerSingleGameInfo.NextFloorWayPointInitInfos.Find((ClimbTowerWayPointInitInfo climbTowerWayPointInitInfo2) => climbTowerWayPointInitInfo2.WayPointId == _1);
+		ClimbTowerWayPointInitInfo climbTowerWayPointInitInfo = climbTowerSingleGameInfo.NextFloorWayPointInitInfos.Find((ClimbTowerWayPointInitInfo climbTowerWayPointInitInfo2) => climbTowerWayPointInitInfo2.WayPointId == p2);
 		if (climbTowerWayPointInitInfo == null)
 		{
 			return false;
 		}
-		climbTowerWayPointInitInfo.InitEventId = _1;
-		m_dsBase._0024uGd();
+		climbTowerWayPointInitInfo.InitEventId = p3;
+		m_dsBase._0024wHd();
 		return true;
 	}
 
-	public void _0024aVe(int _1, int _1)
+	public void _0024pWe(int p1, int p2)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo != null)
 		{
-			climbTowerSingleGameInfo.CurrWayPointId = _1;
-			m_dsBase._0024uGd();
+			climbTowerSingleGameInfo.CurrWayPointId = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024AVe(int _1, ClimbTowerEventInfo _1)
+	public void _0024PWe(int p1, ClimbTowerEventInfo p2)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo != null)
 		{
-			climbTowerSingleGameInfo.CurrEventInfo = _1;
-			m_dsBase._0024uGd();
+			climbTowerSingleGameInfo.CurrEventInfo = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024bVe(int _1, int _1)
+	public void _0024qWe(int p1, int p2)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo != null)
 		{
-			ClimbTowerTreasureCardInfo climbTowerTreasureCardInfo = climbTowerSingleGameInfo.TreasureCardInfos.FirstOrDefault((ClimbTowerTreasureCardInfo climbTowerTreasureCardInfo2) => climbTowerTreasureCardInfo2.TreasureId == _1);
+			ClimbTowerTreasureCardInfo climbTowerTreasureCardInfo = climbTowerSingleGameInfo.TreasureCardInfos.FirstOrDefault((ClimbTowerTreasureCardInfo climbTowerTreasureCardInfo2) => climbTowerTreasureCardInfo2.TreasureId == p2);
 			if (climbTowerTreasureCardInfo != null)
 			{
 				climbTowerTreasureCardInfo.TreasureCount++;
@@ -152,167 +152,167 @@ public class ClimbTowerDataContainerBase : IClimbTowerDataContainerBase
 			{
 				climbTowerTreasureCardInfo = new ClimbTowerTreasureCardInfo
 				{
-					TreasureId = _1,
+					TreasureId = p2,
 					TreasureCount = 1
 				};
 				climbTowerSingleGameInfo.TreasureCardInfos.Add(climbTowerTreasureCardInfo);
 			}
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024BVe(int _1, CurrencyType _1, int _1)
+	public void _0024QWe(int p1, CurrencyType p2, int p3)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
-		if (climbTowerSingleGameInfo == null || _1 == 0)
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
+		if (climbTowerSingleGameInfo == null || p3 == 0)
 		{
 			return;
 		}
-		int num = _0024cVe(_1, _1);
-		if (_1 > 0)
+		int num = _0024rWe(p1, p2);
+		if (p3 > 0)
 		{
-			num = ((num <= 0 || int.MaxValue - num >= _1) ? (num + _1) : int.MaxValue);
+			num = ((num <= 0 || int.MaxValue - num >= p3) ? (num + p3) : int.MaxValue);
 		}
-		else if (_1 < 0)
+		else if (p3 < 0)
 		{
-			num += _1;
+			num += p3;
 			if (num < 0)
 			{
-				DebugUtility._0024rdb("AddGameCurrencyCount invalid, towerId={0} currency={1} oldCount={2}", _1, _1, num);
+				DebugUtility._0024WDb("AddGameCurrencyCount invalid, towerId={0} currency={1} oldCount={2}", p1, p2, num);
 				num = 0;
 			}
 		}
-		if (!climbTowerSingleGameInfo.Currencies.ContainsKey(_1))
+		if (!climbTowerSingleGameInfo.Currencies.ContainsKey(p2))
 		{
-			climbTowerSingleGameInfo.Currencies.Add(_1, num);
+			climbTowerSingleGameInfo.Currencies.Add(p2, num);
 		}
 		else
 		{
-			climbTowerSingleGameInfo.Currencies.set_Item(_1, num);
+			climbTowerSingleGameInfo.Currencies.set_Item(p2, num);
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public int _0024cVe(int _1, CurrencyType _1)
+	public int _0024rWe(int p1, CurrencyType p2)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo == null)
 		{
 			return 0;
 		}
 		int value = 0;
-		climbTowerSingleGameInfo.Currencies.TryGetValue(_1, out value);
+		climbTowerSingleGameInfo.Currencies.TryGetValue(p2, out value);
 		return value;
 	}
 
-	public void _0024CVe(int _1)
+	public void _0024RWe(int p1)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo != null && climbTowerSingleGameInfo.CurrEventInfo != null)
 		{
 			climbTowerSingleGameInfo.CurrEventInfo.IsCompleted = true;
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024dVe(int _1, int _1)
+	public void _0024sWe(int p1, int p2)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
-		if (climbTowerSingleGameInfo != null && climbTowerSingleGameInfo.CurrEventInfo != null && !climbTowerSingleGameInfo.CurrEventInfo.TreasureCardStoreItems.Contains(_1))
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
+		if (climbTowerSingleGameInfo != null && climbTowerSingleGameInfo.CurrEventInfo != null && !climbTowerSingleGameInfo.CurrEventInfo.TreasureCardStoreItems.Contains(p2))
 		{
-			climbTowerSingleGameInfo.CurrEventInfo.TreasureCardStoreItems.Add(_1);
-			m_dsBase._0024uGd();
+			climbTowerSingleGameInfo.CurrEventInfo.TreasureCardStoreItems.Add(p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024DVe(int _1, int _1)
+	public void _0024SWe(int p1, int p2)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
-		if (climbTowerSingleGameInfo != null && !climbTowerSingleGameInfo.CompletedEventIds.Contains(_1))
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
+		if (climbTowerSingleGameInfo != null && !climbTowerSingleGameInfo.CompletedEventIds.Contains(p2))
 		{
-			climbTowerSingleGameInfo.CompletedEventIds.Add(_1);
-			m_dsBase._0024uGd();
+			climbTowerSingleGameInfo.CompletedEventIds.Add(p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024eVe(int _1, int _1)
+	public void _0024tWe(int p1, int p2)
 	{
-		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = _0024ESc(_1);
-		if (climbTowerGlobalGameInfo != null && climbTowerGlobalGameInfo.UnlockedDifficulty < _1)
+		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = _0024Ytc(p1);
+		if (climbTowerGlobalGameInfo != null && climbTowerGlobalGameInfo.UnlockedDifficulty < p2)
 		{
-			climbTowerGlobalGameInfo.UnlockedDifficulty = _1;
-			m_dsBase._0024uGd();
+			climbTowerGlobalGameInfo.UnlockedDifficulty = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024EVe(int _1, int _1)
+	public void _0024TWe(int p1, int p2)
 	{
-		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = _0024ESc(_1);
+		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = _0024Ytc(p1);
 		if (climbTowerGlobalGameInfo != null)
 		{
-			climbTowerGlobalGameInfo.UnlockedDifficulty = _1;
-			m_dsBase._0024uGd();
+			climbTowerGlobalGameInfo.UnlockedDifficulty = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public int _0024fVe(int _1)
+	public int _0024uWe(int p1)
 	{
-		return _0024ESc(_1)?.UnlockedDifficulty ?? 0;
+		return _0024Ytc(p1)?.UnlockedDifficulty ?? 0;
 	}
 
-	public void _0024FVe(int _1, int _1, int _1)
+	public void _0024UWe(int p1, int p2, int p3)
 	{
-		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = _0024ESc(_1);
+		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = _0024Ytc(p1);
 		if (climbTowerGlobalGameInfo != null)
 		{
 			int value = 0;
-			if (!climbTowerGlobalGameInfo.EventCompletedCountRecord.TryGetValue(_1, out value))
+			if (!climbTowerGlobalGameInfo.EventCompletedCountRecord.TryGetValue(p2, out value))
 			{
-				climbTowerGlobalGameInfo.EventCompletedCountRecord.Add(_1, _1);
+				climbTowerGlobalGameInfo.EventCompletedCountRecord.Add(p2, p3);
 			}
 			else
 			{
-				climbTowerGlobalGameInfo.EventCompletedCountRecord.set_Item(_1, value + _1);
+				climbTowerGlobalGameInfo.EventCompletedCountRecord.set_Item(p2, value + p3);
 			}
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public int _0024gVe(int _1, int _1)
+	public int _0024vWe(int p1, int p2)
 	{
-		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = _0024ESc(_1);
+		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = _0024Ytc(p1);
 		if (climbTowerGlobalGameInfo == null)
 		{
 			return 0;
 		}
 		int value = 0;
-		climbTowerGlobalGameInfo.EventCompletedCountRecord.TryGetValue(_1, out value);
+		climbTowerGlobalGameInfo.EventCompletedCountRecord.TryGetValue(p2, out value);
 		return value;
 	}
 
-	public void _0024GVe(int _1, int _1)
+	public void _0024VWe(int p1, int p2)
 	{
-		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = _0024ESc(_1);
+		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = _0024Ytc(p1);
 		if (climbTowerGlobalGameInfo != null)
 		{
-			climbTowerGlobalGameInfo.DailyChallengeCount += _1;
+			climbTowerGlobalGameInfo.DailyChallengeCount += p2;
 			if (climbTowerGlobalGameInfo.DailyChallengeCount < 0)
 			{
-				DebugUtility._0024Qdb("AddTowerDailyChallengeCount, DailyChallengeCount={0}", climbTowerGlobalGameInfo.DailyChallengeCount);
+				DebugUtility._0024wDb("AddTowerDailyChallengeCount, DailyChallengeCount={0}", climbTowerGlobalGameInfo.DailyChallengeCount);
 				climbTowerGlobalGameInfo.DailyChallengeCount = 0;
 			}
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public int _0024hVe(int _1)
+	public int _0024wWe(int p1)
 	{
-		return _0024ESc(_1)?.DailyChallengeCount ?? 0;
+		return _0024Ytc(p1)?.DailyChallengeCount ?? 0;
 	}
 
-	public List<int> _0024HVe(int _1)
+	public List<int> _0024WWe(int p1)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo == null)
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
@@ -320,65 +320,65 @@ public class ClimbTowerDataContainerBase : IClimbTowerDataContainerBase
 		return climbTowerSingleGameInfo.DeadCharIds;
 	}
 
-	public void _0024iVe(int _1, IEnumerable<int> _1)
+	public void _0024xWe(int p1, IEnumerable<int> p2)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo == null)
 		{
 			return;
 		}
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			if (!climbTowerSingleGameInfo.DeadCharIds.Contains(item))
 			{
 				climbTowerSingleGameInfo.DeadCharIds.Add(item);
 			}
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024IVe(int _1, int _1)
+	public void _0024XWe(int p1, int p2)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
-		if (climbTowerSingleGameInfo != null && climbTowerSingleGameInfo.DeadCharIds.Remove(_1))
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
+		if (climbTowerSingleGameInfo != null && climbTowerSingleGameInfo.DeadCharIds.Remove(p2))
 		{
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024jVe(int _1, int _1)
+	public void _0024yWe(int p1, int p2)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo != null)
 		{
-			climbTowerSingleGameInfo.WayPointRoute.Add(_1);
-			m_dsBase._0024uGd();
+			climbTowerSingleGameInfo.WayPointRoute.Add(p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024JVe(int _1, int _1)
+	public void _0024YWe(int p1, int p2)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
-		if (climbTowerSingleGameInfo != null && !climbTowerSingleGameInfo.NoDuplicateCompletedEventIds.Contains(_1))
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
+		if (climbTowerSingleGameInfo != null && !climbTowerSingleGameInfo.NoDuplicateCompletedEventIds.Contains(p2))
 		{
-			climbTowerSingleGameInfo.NoDuplicateCompletedEventIds.Add(_1);
-			m_dsBase._0024uGd();
+			climbTowerSingleGameInfo.NoDuplicateCompletedEventIds.Add(p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024kVe(int _1)
+	public void _0024zWe(int p1)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo != null)
 		{
 			climbTowerSingleGameInfo.NoDuplicateCompletedEventIds.Clear();
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public List<int> _0024KVe(int _1)
+	public List<int> _0024ZWe(int p1)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo == null)
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
@@ -386,137 +386,137 @@ public class ClimbTowerDataContainerBase : IClimbTowerDataContainerBase
 		return climbTowerSingleGameInfo.NoDuplicateCompletedEventIds;
 	}
 
-	public void _0024lVe(int _1)
+	public void _0024axe(int p1)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo != null)
 		{
 			climbTowerSingleGameInfo.BattleCount++;
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024LVe(int _1, int _1)
+	public void _0024Axe(int p1, int p2)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo != null)
 		{
-			climbTowerSingleGameInfo.TreasureCardDropRefreshCount = _1;
-			m_dsBase._0024uGd();
+			climbTowerSingleGameInfo.TreasureCardDropRefreshCount = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024mVe(int _1)
+	public void _0024bxe(int p1)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo != null)
 		{
 			climbTowerSingleGameInfo.TreasureCardDropRefreshCount--;
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024MVe(int _1, int _1, int _1)
+	public void _0024Bxe(int p1, int p2, int p3)
 	{
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024yve(_1);
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = _0024nWe(p1);
 		if (climbTowerSingleGameInfo != null)
 		{
-			if (climbTowerSingleGameInfo.DisplayItems.TryGetValue(_1, out var value))
+			if (climbTowerSingleGameInfo.DisplayItems.TryGetValue(p2, out var value))
 			{
-				climbTowerSingleGameInfo.DisplayItems.set_Item(_1, value + _1);
+				climbTowerSingleGameInfo.DisplayItems.set_Item(p2, value + p3);
 			}
 			else
 			{
-				climbTowerSingleGameInfo.DisplayItems.Add(_1, _1);
+				climbTowerSingleGameInfo.DisplayItems.Add(p2, p3);
 			}
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public int _0024nVe(int _1)
+	public int _0024cxe(int p1)
 	{
-		return _0024ESc(_1)?.FinishCount ?? 0;
+		return _0024Ytc(p1)?.FinishCount ?? 0;
 	}
 
-	public void _0024NVe(int _1)
+	public void _0024Cxe(int p1)
 	{
-		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = _0024ESc(_1);
+		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = _0024Ytc(p1);
 		if (climbTowerGlobalGameInfo != null)
 		{
 			climbTowerGlobalGameInfo.FinishCount++;
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024oVe(int _1, int _1)
+	public void _0024dxe(int p1, int p2)
 	{
-		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = _0024ESc(_1);
+		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = _0024Ytc(p1);
 		if (climbTowerGlobalGameInfo != null)
 		{
-			climbTowerGlobalGameInfo.FinishCount = _1;
-			m_dsBase._0024uGd();
+			climbTowerGlobalGameInfo.FinishCount = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public int _0024OVe()
+	public int _0024Dxe()
 	{
 		return m_dsBase.m_talentInfo.TalentPoints;
 	}
 
-	public void _0024pVe(int _1)
+	public void _0024exe(int p1)
 	{
-		m_dsBase.m_talentInfo.TalentPoints = _1;
-		m_dsBase._0024uGd();
+		m_dsBase.m_talentInfo.TalentPoints = p1;
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024PVe(int _1)
+	public void _0024Exe(int p1)
 	{
-		m_dsBase.m_talentInfo.TalentPoints += _1;
-		m_dsBase._0024uGd();
+		m_dsBase.m_talentInfo.TalentPoints += p1;
+		m_dsBase._0024wHd();
 	}
 
-	public int _0024qVe()
+	public int _0024fxe()
 	{
 		return m_dsBase.m_talentInfo.UsedTalentPoints;
 	}
 
-	public void _0024QVe(int _1)
+	public void _0024Fxe(int p1)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			m_dsBase.m_talentInfo.UsedTalentPoints += _1;
-			m_dsBase._0024uGd();
+			m_dsBase.m_talentInfo.UsedTalentPoints += p1;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public int _0024rVe()
+	public int _0024gxe()
 	{
 		return m_dsBase.m_talentInfo.TotalGotTalentPoints;
 	}
 
-	public IEnumerable<int> _0024RVe()
+	public IEnumerable<int> _0024Gxe()
 	{
 		return m_dsBase.m_talentInfo.UnlockedIds;
 	}
 
-	public bool _0024sVe(int _1)
+	public bool _0024hxe(int p1)
 	{
-		return m_dsBase.m_talentInfo.UnlockedIds.Contains(_1);
+		return m_dsBase.m_talentInfo.UnlockedIds.Contains(p1);
 	}
 
-	public void _0024SVe(int _1, int _1)
+	public void _0024Hxe(int p1, int p2)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			m_dsBase.m_talentInfo.UnlockedIds.Remove(_1);
+			m_dsBase.m_talentInfo.UnlockedIds.Remove(p1);
 		}
-		m_dsBase.m_talentInfo.UnlockedIds.Add(_1);
-		m_dsBase._0024uGd();
+		m_dsBase.m_talentInfo.UnlockedIds.Add(p2);
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024tVe()
+	public void _0024ixe()
 	{
-		m_dsBase.m_talentInfo._0024kGb();
-		m_dsBase._0024uGd();
+		m_dsBase.m_talentInfo._0024qhb();
+		m_dsBase._0024wHd();
 	}
 }

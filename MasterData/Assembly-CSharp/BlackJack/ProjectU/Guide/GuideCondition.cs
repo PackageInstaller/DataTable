@@ -11,19 +11,19 @@ public abstract class GuideCondition
 
 	protected GamePlayer gamePlayer => (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer;
 
-	public bool Check(string _1, string _1)
+	public bool Check(string p1, string p2)
 	{
 		m_paramList.Clear();
-		m_paramList.Add(_1);
-		m_paramList.Add(_1);
+		m_paramList.Add(p1);
+		m_paramList.Add(p2);
 		return OnCheck();
 	}
 
-	protected T GetParam<T>(int _1)
+	protected T GetParam<T>(int p1)
 	{
-		if (_1 >= 0 && _1 < m_paramList.Count && BasicTypeMethodUtility.TryParse<T>(m_paramList.get_Item(_1), out var _2))
+		if (p1 >= 0 && p1 < m_paramList.Count && BasicTypeMethodUtility.TryParse<T>(m_paramList.get_Item(p1), out var p2))
 		{
-			return _2;
+			return p2;
 		}
 		return default;
 	}

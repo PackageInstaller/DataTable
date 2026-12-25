@@ -7,18 +7,18 @@ public class CharacterTotalFightConditionInfo : DelegateConditionInfo
 {
 	public override DelegateCondType condType => DelegateCondType.DelegateCondType_CharacterTotalFight;
 
-	public override int GetCount(IStaticActor _1)
+	public override int GetCount(IStaticActor p1)
 	{
-		return _1._0024dJC();
+		return p1._0024AKC();
 	}
 
-	public override int GetMaxCount(DelegateAcceptCondInfo _1)
+	public override int GetMaxCount(DelegateAcceptCondInfo p1)
 	{
-		return _1.P1;
+		return p1.P1;
 	}
 
-	public override bool CheckCountComplete(int _1, int _1)
+	public override bool CheckCountComplete(int p1, int p2)
 	{
-		return _1 >= _1;
+		return p1 >= p2;
 	}
 }

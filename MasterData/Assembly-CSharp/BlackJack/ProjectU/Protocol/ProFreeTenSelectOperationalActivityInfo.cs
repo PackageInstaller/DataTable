@@ -61,12 +61,12 @@ public sealed class ProFreeTenSelectOperationalActivityInfo : IMessage<ProFreeTe
 	}
 
 	[DebuggerNonUserCode]
-	public ProFreeTenSelectOperationalActivityInfo(ProFreeTenSelectOperationalActivityInfo _1)
+	public ProFreeTenSelectOperationalActivityInfo(ProFreeTenSelectOperationalActivityInfo p1)
 		: this()
 	{
-		LastSelectDateTime_ = _1.LastSelectDateTime_;
-		SelectedTimes_ = _1.SelectedTimes_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LastSelectDateTime_ = p1.LastSelectDateTime_;
+		SelectedTimes_ = p1.SelectedTimes_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProFreeTenSelectOperationalActivityInfo : IMessage<ProFreeTe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFreeTenSelectOperationalActivityInfo);
+		return Equals(p1 as ProFreeTenSelectOperationalActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFreeTenSelectOperationalActivityInfo _1)
+	public bool Equals(ProFreeTenSelectOperationalActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LastSelectDateTime != _1.LastSelectDateTime)
+		if (LastSelectDateTime != p1.LastSelectDateTime)
 		{
 			return false;
 		}
-		if (SelectedTimes != _1.SelectedTimes)
+		if (SelectedTimes != p1.SelectedTimes)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProFreeTenSelectOperationalActivityInfo : IMessage<ProFreeTe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LastSelectDateTime != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt64(LastSelectDateTime);
+			p1.WriteRawTag(8);
+			p1.WriteInt64(LastSelectDateTime);
 		}
 		if (SelectedTimes != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SelectedTimes);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SelectedTimes);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProFreeTenSelectOperationalActivityInfo : IMessage<ProFreeTe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFreeTenSelectOperationalActivityInfo _1)
+	public void MergeFrom(ProFreeTenSelectOperationalActivityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LastSelectDateTime != 0L)
+			if (p1.LastSelectDateTime != 0L)
 			{
-				LastSelectDateTime = _1.LastSelectDateTime;
+				LastSelectDateTime = p1.LastSelectDateTime;
 			}
-			if (_1.SelectedTimes != 0)
+			if (p1.SelectedTimes != 0)
 			{
-				SelectedTimes = _1.SelectedTimes;
+				SelectedTimes = p1.SelectedTimes;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LastSelectDateTime = _1.ReadInt64();
+				LastSelectDateTime = p1.ReadInt64();
 				break;
 			case 16u:
-				SelectedTimes = _1.ReadInt32();
+				SelectedTimes = p1.ReadInt32();
 				break;
 			}
 		}

@@ -6,8 +6,8 @@ public abstract class GamePlayerCompPushBase : GamePlayerCompBase, IGamePlayerCo
 {
 	protected IPushDataContainerBase m_dcBase;
 
-	protected GamePlayerCompPushBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompPushBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -22,22 +22,22 @@ public abstract class GamePlayerCompPushBase : GamePlayerCompBase, IGamePlayerCo
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024cqd();
+		m_dcBase = _0024NrB()._0024erd();
 		return true;
 	}
 
-	public virtual bool _0024kxD(bool _1, SystemPushType _1, out int _1)
+	public virtual bool _0024myD(bool p1, SystemPushType p2, out int p3)
 	{
-		if (_1 <= SystemPushType.SystemPushType_InvalidEnum || _1 >= SystemPushType.SystemPushType_Max)
+		if (p2 <= SystemPushType.SystemPushType_InvalidEnum || p2 >= SystemPushType.SystemPushType_Max)
 		{
-			_1 = 6802;
+			p3 = 6802;
 			return false;
 		}
-		_1 = 0;
-		if (!_1)
+		p3 = 0;
+		if (!p1)
 		{
-			return m_dcBase._0024GEE(_1);
+			return m_dcBase._0024xFE(p2);
 		}
-		return m_dcBase._0024gEE(_1);
+		return m_dcBase._0024WFE(p2);
 	}
 }

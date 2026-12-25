@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FillColorPaintUITask(string _1) : UITask(typeof(FillColorPaintUITask).Name)
+public class FillColorPaintUITask(string p1) : UITask(typeof(FillColorPaintUITask).Name)
 {
 	public enum PaintState
 	{
@@ -84,11 +84,11 @@ public class FillColorPaintUITask(string _1) : UITask(typeof(FillColorPaintUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FillColorPaintUITask StartUITask(UIIntent _1, int _1, Action<bool> _1 = null)
+	public static FillColorPaintUITask StartUITask(UIIntent p1, int p2, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FillColorPaintUITask).Name);
-		uIIntentReturnable.SetParam(PaintAreaIdStrKey, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) is FillColorPaintUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FillColorPaintUITask).Name);
+		uIIntentReturnable.SetParam(PaintAreaIdStrKey, p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) is FillColorPaintUITask result))
 		{
 			Debug.LogError("start FillColorPaintUITask error! ");
 			return null;
@@ -96,25 +96,25 @@ public class FillColorPaintUITask(string _1) : UITask(typeof(FillColorPaintUITas
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
 	{
-		EnableTick(_1: false);
+		EnableTick(p1: false);
 		base.OnStop();
 	}
 
 	protected override void OnPause()
 	{
-		EnableTick(_1: false);
+		EnableTick(p1: false);
 		base.OnPause();
 	}
 
@@ -173,26 +173,26 @@ public class FillColorPaintUITask(string _1) : UITask(typeof(FillColorPaintUITas
 		if (pipeLineCtx.m_isTaskResume || pipeLineCtx.m_isInitPipeLine)
 		{
 			ReSet(structParam);
-			PlayUIProcess(m_mainCtrl.ShowMainUI(_1: true));
+			PlayUIProcess(m_mainCtrl.ShowMainUI(p1: true));
 		}
 	}
 
-	private void OnReturnButtonClick(UIControllerBase _1)
+	private void OnReturnButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("OnReturnButtonClick");
-		EnableTick(_1: false);
-		PlayUIProcess(m_mainCtrl.ShowMainUI(_1: false), _1: true, delegate
+		EnableTick(p1: false);
+		PlayUIProcess(m_mainCtrl.ShowMainUI(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnCheckButtonClick(UIControllerBase _1)
+	private void OnCheckButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("OnCheckButtonClick");
 		SetSelectMuralRegion(0);
-		SetSelectCheckBtn(_1: true);
+		SetSelectCheckBtn(p1: true);
 		FillColorMuralAreaUI currentMuralAreaUI = m_bgUIController.GetCurrentMuralAreaUI();
 		if (currentMuralAreaUI == null)
 		{
@@ -200,11 +200,11 @@ public class FillColorPaintUITask(string _1) : UITask(typeof(FillColorPaintUITas
 		}
 		else
 		{
-			currentMuralAreaUI.AllRegionComplete(_1: true);
+			currentMuralAreaUI.AllRegionComplete(p1: true);
 		}
 	}
 
-	private void OnResetButtonClick(UIControllerBase _1)
+	private void OnResetButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("OnResetButtonClick");
 		m_bgUIController.GetCurrentMuralAreaUI().ReSetAllRegionToNoColor();
@@ -212,7 +212,7 @@ public class FillColorPaintUITask(string _1) : UITask(typeof(FillColorPaintUITas
 		RefreshBottomBtnUI();
 	}
 
-	private void OnCancelButtonClick(UIControllerBase _1)
+	private void OnCancelButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("OnCancelButtonClick");
 		m_bgUIController.GetCurrentMuralAreaUI().RefreshToHistoryOrNoColor();
@@ -220,7 +220,7 @@ public class FillColorPaintUITask(string _1) : UITask(typeof(FillColorPaintUITas
 		RefreshBottomBtnUI();
 	}
 
-	private void OnSaveButtonClick(UIControllerBase _1)
+	private void OnSaveButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("OnSaveButtonClick");
 		int muralAreaId = m_bgUIController.GetCurrentMuralAreaUI().m_muralAreaId;
@@ -242,43 +242,43 @@ public class FillColorPaintUITask(string _1) : UITask(typeof(FillColorPaintUITas
 		dunHuangMuralRepairPaintNetTask.Start();
 	}
 
-	private void OnMuralRegionButtonClick(FillColorPaintMuralRegionBtnUI _1)
+	private void OnMuralRegionButtonClick(FillColorPaintMuralRegionBtnUI p1)
 	{
-		Debug.Log($"OnMuralRegionButtonClick muralRegionId: {_1.m_muralRegionId.ToString()} ");
-		SetSelectCheckBtn(_1: false);
-		SetSelectMuralRegion(_1.m_muralRegionId);
+		Debug.Log($"OnMuralRegionButtonClick muralRegionId: {p1.m_muralRegionId.ToString()} ");
+		SetSelectCheckBtn(p1: false);
+		SetSelectMuralRegion(p1.m_muralRegionId);
 		int structParam = (CurrentIntent as UIIntentReturnable).GetStructParam<int>(PaintAreaIdStrKey);
 		SetSelectColor(DunHuangHelper.GetFirstColorId(structParam));
 	}
 
-	private void OnColorBtnClick(FillColorPaintColorBtnUI _1)
+	private void OnColorBtnClick(FillColorPaintColorBtnUI p1)
 	{
-		Debug.Log($"OnColorBtnClick colorConfigId:{_1.m_colorConfigId} isUnlock:{_1.m_isUnlock}");
-		if (!_1.m_isUnlock)
+		Debug.Log($"OnColorBtnClick colorConfigId:{p1.m_colorConfigId} isUnlock:{p1.m_isUnlock}");
+		if (!p1.m_isUnlock)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_DunHuangDrawColorLockTip);
 		}
 		else
 		{
-			SetSelectColor(_1.m_colorConfigId);
+			SetSelectColor(p1.m_colorConfigId);
 		}
 	}
 
-	private void SetSelectColor(int _1)
+	private void SetSelectColor(int p1)
 	{
-		m_paintState = ((_1 != 0) ? PaintState.WaitToPaint : PaintState.NotSelectColor);
-		m_selectedColorId = _1;
+		m_paintState = ((p1 != 0) ? PaintState.WaitToPaint : PaintState.NotSelectColor);
+		m_selectedColorId = p1;
 		m_mainCtrl.SelectColorBtn(m_selectedColorId);
 	}
 
-	private void SetSelectMuralRegion(int _1)
+	private void SetSelectMuralRegion(int p1)
 	{
-		m_selectedMuralRegionId = _1;
-		m_mainCtrl.SetSelectMuralRegionBtn(_1);
-		if (_1 != 0)
+		m_selectedMuralRegionId = p1;
+		m_mainCtrl.SetSelectMuralRegionBtn(p1);
+		if (p1 != 0)
 		{
-			m_bgUIController.GetCurrentMuralAreaUI().SetSelectRegion(_1);
-			m_currentMuralRegionUI = m_bgUIController.GetCurrentMuralAreaUI().GetMuralRegionUI(_1);
+			m_bgUIController.GetCurrentMuralAreaUI().SetSelectRegion(p1);
+			m_currentMuralRegionUI = m_bgUIController.GetCurrentMuralAreaUI().GetMuralRegionUI(p1);
 		}
 		else
 		{
@@ -287,18 +287,18 @@ public class FillColorPaintUITask(string _1) : UITask(typeof(FillColorPaintUITas
 		SetSelectColor(0);
 	}
 
-	private void SetSelectCheckBtn(bool _1)
+	private void SetSelectCheckBtn(bool p1)
 	{
-		m_isSelectCheckBtn = _1;
-		m_mainCtrl.SetSelectCheckBtn(_1);
-		m_mainCtrl.ShowColorUI(!_1);
+		m_isSelectCheckBtn = p1;
+		m_mainCtrl.SetSelectCheckBtn(p1);
+		m_mainCtrl.ShowColorUI(!p1);
 	}
 
-	public void EnableTick(bool _1)
+	public void EnableTick(bool p1)
 	{
-		if (!(m_enableTick & _1) && (m_enableTick || _1))
+		if (!(m_enableTick & p1) && (m_enableTick || p1))
 		{
-			m_enableTick = _1;
+			m_enableTick = p1;
 			if (m_enableTick)
 			{
 				Singleton<TickManager>.Instance.RegisterGlobalTick(Tick);
@@ -310,17 +310,17 @@ public class FillColorPaintUITask(string _1) : UITask(typeof(FillColorPaintUITas
 		}
 	}
 
-	private void Tick(float _1)
+	private void Tick(float p1)
 	{
 		switch (m_paintState)
 		{
 		case PaintState.WaitToPaint:
 		{
-			if (DunHuangHelper.IsButtonDown() && DunHuangHelper.IsClickTargetRegion(out var _2, m_currentMuralRegionUI.gameObject.name))
+			if (DunHuangHelper.IsButtonDown() && DunHuangHelper.IsClickTargetRegion(out var p2, m_currentMuralRegionUI.gameObject.name))
 			{
 				Debug.LogError("IsButtonDown");
 				m_paintState = PaintState.WaitFingerMove;
-				m_startPaintPos = _2;
+				m_startPaintPos = p2;
 			}
 			break;
 		}
@@ -336,7 +336,7 @@ public class FillColorPaintUITask(string _1) : UITask(typeof(FillColorPaintUITas
 			if (Vector2.Distance(DunHuangHelper.GetPaintingPos(), m_startPaintPos) > (float)num)
 			{
 				m_paintState = PaintState.Painting;
-				m_currentMuralRegionUI.ShowNoneUI(_1: true);
+				m_currentMuralRegionUI.ShowNoneUI(p1: true);
 				m_currentMuralRegionUI.PaintingStart(m_selectedColorId);
 			}
 			break;
@@ -351,7 +351,7 @@ public class FillColorPaintUITask(string _1) : UITask(typeof(FillColorPaintUITas
 			}
 			else
 			{
-				Painting(_1);
+				Painting(p1);
 			}
 			break;
 		case PaintState.NotSelectColor:
@@ -359,14 +359,14 @@ public class FillColorPaintUITask(string _1) : UITask(typeof(FillColorPaintUITas
 		}
 	}
 
-	private void Painting(float _1)
+	private void Painting(float p1)
 	{
 		if (!m_currentMuralRegionUI.IsFillToFinalColor())
 		{
-			m_currentMuralRegionUI.Painting(_1);
+			m_currentMuralRegionUI.Painting(p1);
 			if (m_currentMuralRegionUI.IsFillToFinalColor())
 			{
-				m_currentMuralRegionUI.ShowCompleteUI(_1: false);
+				m_currentMuralRegionUI.ShowCompleteUI(p1: false);
 			}
 		}
 	}
@@ -387,14 +387,14 @@ public class FillColorPaintUITask(string _1) : UITask(typeof(FillColorPaintUITas
 		m_mainCtrl.SetSaveBtnState(saveBtnState);
 	}
 
-	private void ReSet(int _1)
+	private void ReSet(int p1)
 	{
 		m_selectedColorId = 0;
-		m_bgUIController.ShowMuralArea(_1, _1: true);
-		m_mainCtrl.RefreshColorUI(_1);
-		m_mainCtrl.RefreshMuralRegionBtnUI(_1);
+		m_bgUIController.ShowMuralArea(p1, p2: true);
+		m_mainCtrl.RefreshColorUI(p1);
+		m_mainCtrl.RefreshMuralRegionBtnUI(p1);
 		OnCheckButtonClick(null);
-		EnableTick(_1: true);
+		EnableTick(p1: true);
 		m_hasPainted = false;
 		RefreshBottomBtnUI();
 	}

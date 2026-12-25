@@ -78,13 +78,13 @@ public sealed class GuildCreateReq : IMessage<GuildCreateReq>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public GuildCreateReq(GuildCreateReq _1)
+	public GuildCreateReq(GuildCreateReq p1)
 		: this()
 	{
-		GuildName_ = _1.GuildName_;
-		Announcement_ = _1.Announcement_;
-		AutoJoin_ = _1.AutoJoin_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GuildName_ = p1.GuildName_;
+		Announcement_ = p1.Announcement_;
+		AutoJoin_ = p1.AutoJoin_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class GuildCreateReq : IMessage<GuildCreateReq>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildCreateReq);
+		return Equals(p1 as GuildCreateReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildCreateReq _1)
+	public bool Equals(GuildCreateReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GuildName != _1.GuildName)
+		if (GuildName != p1.GuildName)
 		{
 			return false;
 		}
-		if (Announcement != _1.Announcement)
+		if (Announcement != p1.Announcement)
 		{
 			return false;
 		}
-		if (AutoJoin != _1.AutoJoin)
+		if (AutoJoin != p1.AutoJoin)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class GuildCreateReq : IMessage<GuildCreateReq>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GuildName.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(GuildName);
+			p1.WriteRawTag(10);
+			p1.WriteString(GuildName);
 		}
 		if (Announcement.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(Announcement);
+			p1.WriteRawTag(18);
+			p1.WriteString(Announcement);
 		}
 		if (AutoJoin)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(AutoJoin);
+			p1.WriteRawTag(24);
+			p1.WriteBool(AutoJoin);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class GuildCreateReq : IMessage<GuildCreateReq>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildCreateReq _1)
+	public void MergeFrom(GuildCreateReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GuildName.Length != 0)
+			if (p1.GuildName.Length != 0)
 			{
-				GuildName = _1.GuildName;
+				GuildName = p1.GuildName;
 			}
-			if (_1.Announcement.Length != 0)
+			if (p1.Announcement.Length != 0)
 			{
-				Announcement = _1.Announcement;
+				Announcement = p1.Announcement;
 			}
-			if (_1.AutoJoin)
+			if (p1.AutoJoin)
 			{
-				AutoJoin = _1.AutoJoin;
+				AutoJoin = p1.AutoJoin;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				GuildName = _1.ReadString();
+				GuildName = p1.ReadString();
 				break;
 			case 18u:
-				Announcement = _1.ReadString();
+				Announcement = p1.ReadString();
 				break;
 			case 24u:
-				AutoJoin = _1.ReadBool();
+				AutoJoin = p1.ReadBool();
 				break;
 			}
 		}

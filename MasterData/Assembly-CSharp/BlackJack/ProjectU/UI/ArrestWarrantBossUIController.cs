@@ -28,15 +28,15 @@ public class ArrestWarrantBossUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetInfo(List<BattleResultDataCollection.EnemyResultInfo> _1)
+	public void SetInfo(List<BattleResultDataCollection.EnemyResultInfo> p1)
 	{
-		if (_1.Count == 0)
+		if (p1.Count == 0)
 		{
-			this.SetActiveSafely(_1: false);
+			this.SetActiveSafely(p2: false);
 			return;
 		}
-		this.SetActiveSafely(_1: true);
-		BattleResultDataCollection.EnemyResultInfo enemyResultInfo = _1.get_Item(0);
+		this.SetActiveSafely(p2: true);
+		BattleResultDataCollection.EnemyResultInfo enemyResultInfo = p1.get_Item(0);
 		Sprite sprite = AssetUtility.GetSprite(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(enemyResultInfo.charId).GetCharacterHeadIconPath());
 		m_headNormalImage.enabled = enemyResultInfo.count > 0;
 		m_headGreyImage.enabled = enemyResultInfo.count == 0;

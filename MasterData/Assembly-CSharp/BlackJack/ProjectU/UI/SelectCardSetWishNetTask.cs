@@ -10,11 +10,11 @@ public class SelectCardSetWishNetTask : NetWorkTaskBase
 
 	public List<int> m_LstHeroID = new List<int>();
 
-	public SelectCardSetWishNetTask(int _1, List<int> _1)
+	public SelectCardSetWishNetTask(int p1, List<int> p2)
 	{
-		m_iPoolID = _1;
+		m_iPoolID = p1;
 		m_LstHeroID.Clear();
-		m_LstHeroID.AddRange(_1);
+		m_LstHeroID.AddRange(p2);
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,9 +32,9 @@ public class SelectCardSetWishNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCardPoolWishSetAck(int _1, int _1, IEnumerable<int> _1)
+	private void OnCardPoolWishSetAck(int p1, int p2, IEnumerable<int> p3)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

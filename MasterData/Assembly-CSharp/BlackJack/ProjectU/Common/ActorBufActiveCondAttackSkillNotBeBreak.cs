@@ -4,14 +4,14 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufActiveCondAttackSkillNotBeBreak : ActorBufActiveCondWithActionCtx
 {
-	public ActorBufActiveCondAttackSkillNotBeBreak(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondAttackSkillNotBeBreak(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
@@ -21,7 +21,7 @@ public class ActorBufActiveCondAttackSkillNotBeBreak : ActorBufActiveCondWithAct
 			return false;
 		}
 		ActorSkillBase actionInitiatorActiveSkill = fightCtx.ActionInitiatorActiveSkill;
-		if (actionInitiatorActiveSkill != null && actionInitiatorActiveSkill._0024zdA())
+		if (actionInitiatorActiveSkill != null && actionInitiatorActiveSkill._0024eDA())
 		{
 			return false;
 		}

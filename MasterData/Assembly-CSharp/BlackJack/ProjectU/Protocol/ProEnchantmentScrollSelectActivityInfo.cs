@@ -71,13 +71,13 @@ public sealed class ProEnchantmentScrollSelectActivityInfo : IMessage<ProEnchant
 	}
 
 	[DebuggerNonUserCode]
-	public ProEnchantmentScrollSelectActivityInfo(ProEnchantmentScrollSelectActivityInfo _1)
+	public ProEnchantmentScrollSelectActivityInfo(ProEnchantmentScrollSelectActivityInfo p1)
 		: this()
 	{
-		SelectTimes_ = _1.SelectTimes_;
-		SelectTimesRewardIndexes_ = _1.SelectTimesRewardIndexes_.Clone();
-		FreeTimes_ = _1.FreeTimes_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SelectTimes_ = p1.SelectTimes_;
+		SelectTimesRewardIndexes_ = p1.SelectTimesRewardIndexes_.Clone();
+		FreeTimes_ = p1.FreeTimes_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProEnchantmentScrollSelectActivityInfo : IMessage<ProEnchant
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProEnchantmentScrollSelectActivityInfo);
+		return Equals(p1 as ProEnchantmentScrollSelectActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProEnchantmentScrollSelectActivityInfo _1)
+	public bool Equals(ProEnchantmentScrollSelectActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SelectTimes != _1.SelectTimes)
+		if (SelectTimes != p1.SelectTimes)
 		{
 			return false;
 		}
-		if (!SelectTimesRewardIndexes_.Equals(_1.SelectTimesRewardIndexes_))
+		if (!SelectTimesRewardIndexes_.Equals(p1.SelectTimesRewardIndexes_))
 		{
 			return false;
 		}
-		if (FreeTimes != _1.FreeTimes)
+		if (FreeTimes != p1.FreeTimes)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProEnchantmentScrollSelectActivityInfo : IMessage<ProEnchant
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SelectTimes != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SelectTimes);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SelectTimes);
 		}
-		SelectTimesRewardIndexes_.WriteTo(_1, _repeated_SelectTimesRewardIndexes_codec);
+		SelectTimesRewardIndexes_.WriteTo(p1, _repeated_SelectTimesRewardIndexes_codec);
 		if (FreeTimes != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FreeTimes);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FreeTimes);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class ProEnchantmentScrollSelectActivityInfo : IMessage<ProEnchant
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProEnchantmentScrollSelectActivityInfo _1)
+	public void MergeFrom(ProEnchantmentScrollSelectActivityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SelectTimes != 0)
+			if (p1.SelectTimes != 0)
 			{
-				SelectTimes = _1.SelectTimes;
+				SelectTimes = p1.SelectTimes;
 			}
-			SelectTimesRewardIndexes_.Add(_1.SelectTimesRewardIndexes_);
-			if (_1.FreeTimes != 0)
+			SelectTimesRewardIndexes_.Add(p1.SelectTimesRewardIndexes_);
+			if (p1.FreeTimes != 0)
 			{
-				FreeTimes = _1.FreeTimes;
+				FreeTimes = p1.FreeTimes;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SelectTimes = _1.ReadInt32();
+				SelectTimes = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				SelectTimesRewardIndexes_.AddEntriesFrom(_1, _repeated_SelectTimesRewardIndexes_codec);
+				SelectTimesRewardIndexes_.AddEntriesFrom(p1, _repeated_SelectTimesRewardIndexes_codec);
 				break;
 			case 24u:
-				FreeTimes = _1.ReadInt32();
+				FreeTimes = p1.ReadInt32();
 				break;
 			}
 		}

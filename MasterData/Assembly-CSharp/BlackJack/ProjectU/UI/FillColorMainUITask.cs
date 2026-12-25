@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FillColorMainUITask(string _1) : UITask(typeof(FillColorMainUITask).Name)
+public class FillColorMainUITask(string p1) : UITask(typeof(FillColorMainUITask).Name)
 {
 	[Flags]
 	private enum StateMask
@@ -118,11 +118,11 @@ public class FillColorMainUITask(string _1) : UITask(typeof(FillColorMainUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FillColorMainUITask StartUITask(UIIntent _1, Action<bool> _1)
+	public static FillColorMainUITask StartUITask(UIIntent p1, Action<bool> p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FillColorMainUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FillColorMainUITask).Name);
 		uIIntentReturnable.SetParam(InitStrKey, true);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) is FillColorMainUITask result))
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p2) is FillColorMainUITask result))
 		{
 			Debug.LogError("start FillColorMainUITask error! ");
 			return null;
@@ -130,15 +130,15 @@ public class FillColorMainUITask(string _1) : UITask(typeof(FillColorMainUITask)
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_stateMask |= StateMask.Init;
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -195,7 +195,7 @@ public class FillColorMainUITask(string _1) : UITask(typeof(FillColorMainUITask)
 			for (int i = 1; i <= 5; i++)
 			{
 				int index = i;
-				m_mainCtrl.SetButtonClickListener($"m_area{i.ToString()}Btn", delegate
+				m_mainCtrl.SetButtonClickListener($"m_area{i.ToString()}Btn", (UIControllerBase p1) =>
 				{
 					OnFillColorAreaBtnClick(index);
 				});
@@ -203,14 +203,14 @@ public class FillColorMainUITask(string _1) : UITask(typeof(FillColorMainUITask)
 		}
 		if (m_colorTipCtrl != null)
 		{
-			m_colorTipCtrl.SetActiveSafely(_1: false);
+			m_colorTipCtrl.SetActiveSafely(p2: false);
 			m_colorTipCtrl.SetButtonClickListener("m_returnButton", OnColorTipsUIReturnBtnClick);
 			m_colorTipCtrl.SetButtonClickListener("m_leftBtn", OnColorTipsUILeftBtnClick);
 			m_colorTipCtrl.SetButtonClickListener("m_rightBtn", OnColorTipsUIRightBtnClick);
 		}
 		if (m_shareUIController != null)
 		{
-			m_shareUIController.SetActiveSafely(_1: false);
+			m_shareUIController.SetActiveSafely(p2: false);
 			m_shareUIController.SetButtonClickListener("m_backButton", OnShareUIReturnBtnClick);
 			for (int num = 0; num < m_shareUIController.m_sharePictureUis.Count; num++)
 			{
@@ -223,7 +223,7 @@ public class FillColorMainUITask(string _1) : UITask(typeof(FillColorMainUITask)
 		}
 		if (m_shareRecordShowUI != null)
 		{
-			m_shareRecordShowUI.SetActiveSafely(_1: false);
+			m_shareRecordShowUI.SetActiveSafely(p2: false);
 			m_shareRecordShowUI.SetButtonClickListener("m_backButton", OnShareRecordShowUIReturnBtnClick);
 			m_shareRecordShowUI.SetButtonClickListener("m_previousButton", OnShareRecordLeftBtnClick);
 			m_shareRecordShowUI.SetButtonClickListener("m_nextButton", OnShareRecordRightBtnClick);
@@ -247,33 +247,33 @@ public class FillColorMainUITask(string _1) : UITask(typeof(FillColorMainUITask)
 		{
 			m_selectedAreaIndex = 1;
 			m_mainCtrl.m_selectedAreaId = m_selectedAreaConfig.ID;
-			PlayUIProcess(m_mainCtrl.ShowMainUI(_1: true));
-			PlayUIProcess(m_mainCtrl.SelectAreaUI(1, _1: true));
+			PlayUIProcess(m_mainCtrl.ShowMainUI(p1: true));
+			PlayUIProcess(m_mainCtrl.SelectAreaUI(1, p2: true));
 		}
 		m_stateMask = StateMask.None;
 		m_mainCtrl.RefreshColorUI(m_selectedAreaConfig.ID);
 		m_mainCtrl.RefreshShareBtnUI();
-		m_bguiController.ShowMuralArea(m_selectedAreaConfig.ID, _1: true);
+		m_bguiController.ShowMuralArea(m_selectedAreaConfig.ID, p2: true);
 	}
 
-	private void OnReturnBtnClick(UIControllerBase _1)
+	private void OnReturnBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnReturnBtnClick");
-		PlayUIProcess(m_mainCtrl.ShowMainUI(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.ShowMainUI(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnShareBtnClick(UIControllerBase _1)
+	private void OnShareBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnShareBtnClick");
 		m_shareUIController.RefreshUI();
-		PlayUIProcess(m_shareUIController.ShowMainUI(_1: true));
+		PlayUIProcess(m_shareUIController.ShowMainUI(p1: true));
 	}
 
-	private void OnRepairBtnClick(UIControllerBase _1)
+	private void OnRepairBtnClick(UIControllerBase p1)
 	{
 		Debug.Log($"OnRepairBtnClick areaIndex:{m_selectedAreaIndex}");
 		if (!DunHuangHelper.CanPaintMuralArea(m_selectedAreaConfig.ID))
@@ -290,20 +290,20 @@ public class FillColorMainUITask(string _1) : UITask(typeof(FillColorMainUITask)
 		});
 	}
 
-	private void OnColorBtnClick(FillColorMainColorBtnUI _1)
+	private void OnColorBtnClick(FillColorMainColorBtnUI p1)
 	{
-		Debug.Log($"OnColorBtnClick colorConfigId: {_1.m_colorConfigId}");
-		m_colorTipCtrl.RefreshUI(_1.m_colorConfigId, m_selectedAreaConfig.ID);
-		PlayUIProcess(m_colorTipCtrl.ShowMainUI(_1: true));
+		Debug.Log($"OnColorBtnClick colorConfigId: {p1.m_colorConfigId}");
+		m_colorTipCtrl.RefreshUI(p1.m_colorConfigId, m_selectedAreaConfig.ID);
+		PlayUIProcess(m_colorTipCtrl.ShowMainUI(p1: true));
 	}
 
-	private void OnFillColorAreaBtnClick(int _1)
+	private void OnFillColorAreaBtnClick(int p1)
 	{
-		Debug.Log($"OnFillColorAreaBtnClick areaIndex: {_1.ToString()} ");
-		int iD = DunHuangHelper.GetPaintInfoByAreaIndex(DunHuangHelper.GetDunHuangActivityId(), _1).ID;
+		Debug.Log($"OnFillColorAreaBtnClick areaIndex: {p1.ToString()} ");
+		int iD = DunHuangHelper.GetPaintInfoByAreaIndex(DunHuangHelper.GetDunHuangActivityId(), p1).ID;
 		try
 		{
-			if (!GameStaticVar.gamePlayer._0024lQD(iD, _1: false, out var _))
+			if (!GameStaticVar.gamePlayer._0024nRD(iD, p2: false, out var _))
 			{
 				ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(iD);
 				ConfigDataDunHuangUIComplement configDataDunHuangUIComplement = ConfigDataLoader.Instance.GetConfigDataDunHuangUIComplement(configDataDunHuangMuralPaintInfo.PaintUnlock.get_Item(0).CondType);
@@ -315,15 +315,15 @@ public class FillColorMainUITask(string _1) : UITask(typeof(FillColorMainUITask)
 					Debug.LogError("ShowMuralArea battleSectionConfig==null ");
 					return;
 				}
-				string text = ConfigDataUtils._0024MGb(configDataUnrealSeaBattleSectionInfo.NameStrKey);
+				string text = ConfigDataUtils._0024Shb(configDataUnrealSeaBattleSectionInfo.NameStrKey);
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_DunHuangMuralLockTip, TipWindowUITask.TipType.Normal, text);
 			}
 			else
 			{
 				DunHuangHelper.OnDunHuangMuralAreaBtnClick(iD);
-				m_selectedAreaIndex = _1;
+				m_selectedAreaIndex = p1;
 				m_mainCtrl.m_selectedAreaId = iD;
-				PlayUIProcess(m_mainCtrl.SelectAreaUI(_1));
+				PlayUIProcess(m_mainCtrl.SelectAreaUI(p1));
 				m_bguiController.ShowMuralArea(m_selectedAreaConfig.ID);
 				StartUpdatePipeLine();
 			}
@@ -334,73 +334,73 @@ public class FillColorMainUITask(string _1) : UITask(typeof(FillColorMainUITask)
 		}
 	}
 
-	private void OnShareUIReturnBtnClick(UIControllerBase _1)
+	private void OnShareUIReturnBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnShareUIReturnBtnClick");
-		PlayUIProcess(m_shareUIController.ShowMainUI(_1: false), _1: true, delegate
+		PlayUIProcess(m_shareUIController.ShowMainUI(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			StartUpdatePipeLine();
 		});
 	}
 
-	private void OnSharePictureItemClick(int _1)
+	private void OnSharePictureItemClick(int p1)
 	{
-		Debug.Log($"OnSharePictureItemClick bigMuralIndex: {_1.ToString()} ");
-		FillColorShareItemUI fillColorShareItemUI = m_shareUIController.m_sharePictureUis.Find((FillColorShareItemUI fillColorShareItemUI2) => fillColorShareItemUI2.m_bigMuralIndex == _1);
+		Debug.Log($"OnSharePictureItemClick bigMuralIndex: {p1.ToString()} ");
+		FillColorShareItemUI fillColorShareItemUI = m_shareUIController.m_sharePictureUis.Find((FillColorShareItemUI fillColorShareItemUI2) => fillColorShareItemUI2.m_bigMuralIndex == p1);
 		if (fillColorShareItemUI == null)
 		{
-			Debug.LogError($"bigMuralIndex 不存在 {_1}");
+			Debug.LogError($"bigMuralIndex 不存在 {p1}");
 		}
 		else if (fillColorShareItemUI.m_shareState == FillColorShareItemUI.ShareState.CanShare)
 		{
 			m_shareRecordShowUI.RefreshUI(fillColorShareItemUI.m_bigMuralId);
-			PlayUIProcess(m_shareRecordShowUI.ShowMainUI(_1: true));
+			PlayUIProcess(m_shareRecordShowUI.ShowMainUI(p1: true));
 		}
 	}
 
-	private void OnShareRecordShowUIReturnBtnClick(UIControllerBase _1)
+	private void OnShareRecordShowUIReturnBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnShareRecordShowUIReturnBtnClick");
-		PlayUIProcess(m_shareRecordShowUI.ShowMainUI(_1: false), _1: true, delegate
+		PlayUIProcess(m_shareRecordShowUI.ShowMainUI(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			StartUpdatePipeLine();
 		});
 	}
 
-	private void OnColorTipsUIReturnBtnClick(UIControllerBase _1)
+	private void OnColorTipsUIReturnBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnColorTipsUIReturnBtnClick");
-		PlayUIProcess(m_colorTipCtrl.ShowMainUI(_1: false), _1: true, delegate
+		PlayUIProcess(m_colorTipCtrl.ShowMainUI(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
-			m_colorTipCtrl.SetActiveSafely(_1: false);
+			m_colorTipCtrl.SetActiveSafely(p2: false);
 		});
 	}
 
-	private void OnColorTipsUILeftBtnClick(UIControllerBase _1)
+	private void OnColorTipsUILeftBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnColorTipsUILeftBtnClick");
 		m_colorTipCtrl.ShowLeftColor();
 	}
 
-	private void OnColorTipsUIRightBtnClick(UIControllerBase _1)
+	private void OnColorTipsUIRightBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnColorTipsUIRightBtnClick");
 		m_colorTipCtrl.ShowRightColor();
 	}
 
-	private void OnShareRecordLeftBtnClick(UIControllerBase _1)
+	private void OnShareRecordLeftBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnShareRecordLeftBtnClick");
-		m_shareRecordShowUI.SwitchBigMural(_1: true);
+		m_shareRecordShowUI.SwitchBigMural(p1: true);
 	}
 
-	private void OnShareRecordRightBtnClick(UIControllerBase _1)
+	private void OnShareRecordRightBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnShareRecordRightBtnClick");
-		m_shareRecordShowUI.SwitchBigMural(_1: false);
+		m_shareRecordShowUI.SwitchBigMural(p1: false);
 	}
 
-	private void OnShareRecordShareBtnClick(UIControllerBase _1)
+	private void OnShareRecordShareBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnShareRecordShareBtnClick");
 		ShareUITask.StartTask(null, null, OnEnterShare, OnBeforeShare, OnEndShare);
@@ -408,16 +408,16 @@ public class FillColorMainUITask(string _1) : UITask(typeof(FillColorMainUITask)
 
 	private void OnEnterShare()
 	{
-		m_shareRecordShowUI.HideUIForShare(_1: true);
+		m_shareRecordShowUI.HideUIForShare(p1: true);
 	}
 
 	private void OnBeforeShare()
 	{
 		Debug.Log("OnBeforeShare");
 		DunHuangShareMuralNetTask dunHuangShareMuralNetTask = new DunHuangShareMuralNetTask(m_shareRecordShowUI.m_bigMuralId);
-		dunHuangShareMuralNetTask.EventOnStop += (Task task) =>
+		dunHuangShareMuralNetTask.EventOnStop += (Task p1) =>
 		{
-			DunHuangShareMuralNetTask dunHuangShareMuralNetTask2 = task as DunHuangShareMuralNetTask;
+			DunHuangShareMuralNetTask dunHuangShareMuralNetTask2 = p1 as DunHuangShareMuralNetTask;
 			if (dunHuangShareMuralNetTask2.Result != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(dunHuangShareMuralNetTask2.Result);
@@ -426,9 +426,9 @@ public class FillColorMainUITask(string _1) : UITask(typeof(FillColorMainUITask)
 		dunHuangShareMuralNetTask.Start();
 	}
 
-	private void OnEndShare(int _1)
+	private void OnEndShare(int p1)
 	{
-		m_shareRecordShowUI.HideUIForShare(_1: false);
+		m_shareRecordShowUI.HideUIForShare(p1: false);
 		m_shareRecordShowUI.RefreshLeftRightBtnUI();
 	}
 }

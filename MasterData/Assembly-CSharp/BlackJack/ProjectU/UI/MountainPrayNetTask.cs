@@ -8,9 +8,9 @@ public class MountainPrayNetTask : ProjectUNetWorkTansactionTask
 
 	public int id => m_id;
 
-	public MountainPrayNetTask(int _1)
+	public MountainPrayNetTask(int p1)
 	{
-		m_id = _1;
+		m_id = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -41,10 +41,10 @@ public class MountainPrayNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnMountainPray(int _1, int _1)
+	private void OnMountainPray(int p1, int p2)
 	{
-		m_result = _1;
-		m_id = _1;
+		m_result = p1;
+		m_id = p2;
 		OnTransactionComplete();
 	}
 }

@@ -8,86 +8,86 @@ public static class MonoExtension
 {
 	public const float Epsilon = 0.0001f;
 
-	public static T GetOrAddComponent<T>(this GameObject _1) where T : Component
+	public static T GetOrAddComponent<T>(this GameObject p1) where T : Component
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		T component = _1.GetComponent<T>();
+		T component = p1.GetComponent<T>();
 		if (component != null)
 		{
 			return component;
 		}
-		return _1.AddComponent<T>();
+		return p1.AddComponent<T>();
 	}
 
-	public static void SetParent(this GameObject _1, GameObject _1)
+	public static void SetParent(this GameObject p1, GameObject p2)
 	{
-		if (_1 != null && _1 != null)
+		if (p1 != null && p2 != null)
 		{
-			_1.transform.SetParent(_1.transform);
+			p1.transform.SetParent(p2.transform);
 		}
 	}
 
-	public static void SetActiveSafely(this GameObject _1, bool _1)
+	public static void SetActiveSafely(this GameObject p1, bool p2)
 	{
-		if (_1 != null && _1.activeSelf != _1)
+		if (p1 != null && p1.activeSelf != p2)
 		{
-			_1.SetActive(_1);
+			p1.SetActive(p2);
 		}
 	}
 
-	public static void SetSpriteSafely(this Image _1, Sprite _1)
+	public static void SetSpriteSafely(this Image p1, Sprite p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.sprite = _1;
+			p1.sprite = p2;
 		}
 	}
 
-	public static void SetLayer(this GameObject _1, int _1, bool _1 = true)
+	public static void SetLayer(this GameObject p1, int p2, bool p3 = true)
 	{
-		_1.layer = _1;
-		if (_1)
+		p1.layer = p2;
+		if (p3)
 		{
-			Transform[] componentsInChildren = _1.transform.GetComponentsInChildren<Transform>(includeInactive: true);
+			Transform[] componentsInChildren = p1.transform.GetComponentsInChildren<Transform>(includeInactive: true);
 			for (int i = 0; i < componentsInChildren.Length; i++)
 			{
-				componentsInChildren[i].gameObject.layer = _1;
+				componentsInChildren[i].gameObject.layer = p2;
 			}
 		}
 	}
 
-	public static void SetActiveSafely(this Component _1, bool _1)
+	public static void SetActiveSafely(this Component p1, bool p2)
 	{
-		if (_1 != null && _1.gameObject != null && _1.gameObject.activeSelf != _1)
+		if (p1 != null && p1.gameObject != null && p1.gameObject.activeSelf != p2)
 		{
-			_1.gameObject.SetActive(_1);
+			p1.gameObject.SetActive(p2);
 		}
 	}
 
-	public static void SetEnableSafely(this Behaviour _1, bool _1)
+	public static void SetEnableSafely(this Behaviour p1, bool p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.enabled = _1;
+			p1.enabled = p2;
 		}
 	}
 
-	public static void AddClickListener(this Button _1, UnityAction _1)
+	public static void AddClickListener(this Button p1, UnityAction p2)
 	{
-		if (_1 != null && _1 != null)
+		if (p1 != null && p2 != null)
 		{
-			_1.onClick.AddListener(_1);
+			p1.onClick.AddListener(p2);
 		}
 	}
 
-	public static GameObject FindChild(this GameObject _1, string _1)
+	public static GameObject FindChild(this GameObject p1, string p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Transform transform = _1.transform.Find(_1);
+			Transform transform = p1.transform.Find(p2);
 			if (transform != null)
 			{
 				return transform.gameObject;
@@ -96,9 +96,9 @@ public static class MonoExtension
 		return null;
 	}
 
-	public static T FindChildComponent<T>(this GameObject _1, string _1)
+	public static T FindChildComponent<T>(this GameObject p1, string p2)
 	{
-		GameObject gameObject = _1.FindChild(_1);
+		GameObject gameObject = p1.FindChild(p2);
 		if (null == gameObject)
 		{
 			return default;
@@ -111,278 +111,278 @@ public static class MonoExtension
 		return component;
 	}
 
-	public static string GetRoute(this Transform _1, Transform _1 = null, string _1 = "/")
+	public static string GetRoute(this Transform p1, Transform p2 = null, string p3 = "/")
 	{
-		string text = _1.name;
-		Transform parent = _1.parent;
-		while (parent != _1)
+		string text = p1.name;
+		Transform parent = p1.parent;
+		while (parent != p2)
 		{
-			text = $"{parent.name}{_1}{text}";
+			text = $"{parent.name}{p3}{text}";
 			parent = parent.parent;
 		}
 		return text;
 	}
 
-	public static Transform SetPositionX(this Transform _1, float _1)
+	public static Transform SetPositionX(this Transform p1, float p2)
 	{
-		Vector3 position = _1.position;
-		_1.position = new Vector3(_1, position.y, position.z);
-		return _1;
+		Vector3 position = p1.position;
+		p1.position = new Vector3(p2, position.y, position.z);
+		return p1;
 	}
 
-	public static Transform SetPositionY(this Transform _1, float _1)
+	public static Transform SetPositionY(this Transform p1, float p2)
 	{
-		Vector3 position = _1.position;
-		_1.position = new Vector3(position.x, _1, position.z);
-		return _1;
+		Vector3 position = p1.position;
+		p1.position = new Vector3(position.x, p2, position.z);
+		return p1;
 	}
 
-	public static Transform SetPositionZ(this Transform _1, float _1)
+	public static Transform SetPositionZ(this Transform p1, float p2)
 	{
-		Vector3 position = _1.position;
-		_1.position = new Vector3(position.x, position.y, _1);
-		return _1;
+		Vector3 position = p1.position;
+		p1.position = new Vector3(position.x, position.y, p2);
+		return p1;
 	}
 
-	public static Transform SetLocalPositionX(this Transform _1, float _1)
+	public static Transform SetLocalPositionX(this Transform p1, float p2)
 	{
-		Vector3 localPosition = _1.localPosition;
-		localPosition.x = _1;
-		_1.localPosition = localPosition;
-		return _1;
+		Vector3 localPosition = p1.localPosition;
+		localPosition.x = p2;
+		p1.localPosition = localPosition;
+		return p1;
 	}
 
-	public static Transform SetLocalPositionY(this Transform _1, float _1)
+	public static Transform SetLocalPositionY(this Transform p1, float p2)
 	{
-		Vector3 localPosition = _1.localPosition;
-		localPosition.y = _1;
-		_1.localPosition = localPosition;
-		return _1;
+		Vector3 localPosition = p1.localPosition;
+		localPosition.y = p2;
+		p1.localPosition = localPosition;
+		return p1;
 	}
 
-	public static Transform SetLocalPositionZ(this Transform _1, float _1)
+	public static Transform SetLocalPositionZ(this Transform p1, float p2)
 	{
-		Vector3 localPosition = _1.localPosition;
-		localPosition.z = _1;
-		_1.localPosition = localPosition;
-		return _1;
+		Vector3 localPosition = p1.localPosition;
+		localPosition.z = p2;
+		p1.localPosition = localPosition;
+		return p1;
 	}
 
-	public static RectTransform SetAnchoredPositionX(this RectTransform _1, float _1)
+	public static RectTransform SetAnchoredPositionX(this RectTransform p1, float p2)
 	{
-		Vector3 vector = _1.anchoredPosition;
-		vector.x = _1;
-		_1.anchoredPosition = vector;
-		return _1;
+		Vector3 vector = p1.anchoredPosition;
+		vector.x = p2;
+		p1.anchoredPosition = vector;
+		return p1;
 	}
 
-	public static RectTransform SetAnchoredPositionY(this RectTransform _1, float _1)
+	public static RectTransform SetAnchoredPositionY(this RectTransform p1, float p2)
 	{
-		Vector3 vector = _1.anchoredPosition;
-		vector.y = _1;
-		_1.anchoredPosition = vector;
-		return _1;
+		Vector3 vector = p1.anchoredPosition;
+		vector.y = p2;
+		p1.anchoredPosition = vector;
+		return p1;
 	}
 
-	public static RectTransform SetAnchoredPositionZ(this RectTransform _1, float _1)
+	public static RectTransform SetAnchoredPositionZ(this RectTransform p1, float p2)
 	{
-		Vector3 vector = _1.anchoredPosition;
-		vector.z = _1;
-		_1.anchoredPosition = vector;
-		return _1;
+		Vector3 vector = p1.anchoredPosition;
+		vector.z = p2;
+		p1.anchoredPosition = vector;
+		return p1;
 	}
 
-	public static Transform SetLocalScaleX(this Transform _1, float _1)
+	public static Transform SetLocalScaleX(this Transform p1, float p2)
 	{
-		Vector3 localScale = _1.localScale;
-		localScale.x = _1;
-		_1.localScale = localScale;
-		return _1;
+		Vector3 localScale = p1.localScale;
+		localScale.x = p2;
+		p1.localScale = localScale;
+		return p1;
 	}
 
-	public static Transform SetLocalScaleY(this Transform _1, float _1)
+	public static Transform SetLocalScaleY(this Transform p1, float p2)
 	{
-		Vector3 localScale = _1.localScale;
-		localScale.y = _1;
-		_1.localScale = localScale;
-		return _1;
+		Vector3 localScale = p1.localScale;
+		localScale.y = p2;
+		p1.localScale = localScale;
+		return p1;
 	}
 
-	public static Transform SetLocalScaleZ(this Transform _1, float _1)
+	public static Transform SetLocalScaleZ(this Transform p1, float p2)
 	{
-		Vector3 localScale = _1.localScale;
-		localScale.z = _1;
-		_1.localScale = localScale;
-		return _1;
+		Vector3 localScale = p1.localScale;
+		localScale.z = p2;
+		p1.localScale = localScale;
+		return p1;
 	}
 
-	public static Vector2 CenterPosition(this Transform _1)
+	public static Vector2 CenterPosition(this Transform p1)
 	{
-		RectTransform rectTransform = _1 as RectTransform;
+		RectTransform rectTransform = p1 as RectTransform;
 		float x = rectTransform.position.x - rectTransform.rect.width * rectTransform.lossyScale.x * (rectTransform.pivot.x - 0.5f);
 		float y = rectTransform.position.y - rectTransform.rect.height * rectTransform.lossyScale.y * (rectTransform.pivot.y - 0.5f);
 		return new Vector2(x, y);
 	}
 
-	public static bool IsNearlySamePosition(this Transform _1, Transform _1, float _1)
+	public static bool IsNearlySamePosition(this Transform p1, Transform p2, float p3)
 	{
-		return _1.position.IsNearlySamePosition(_1.position, _1);
+		return p1.position.IsNearlySamePosition(p2.position, p3);
 	}
 
-	public static bool IsNearlySamePosition(this Transform _1, Transform _1, float _1, out float _1)
+	public static bool IsNearlySamePosition(this Transform p1, Transform p2, float p3, out float p4)
 	{
-		return _1.position.IsNearlySamePosition(_1.position, _1, out _1);
+		return p1.position.IsNearlySamePosition(p2.position, p3, out p4);
 	}
 
-	public static bool IsNearlySamePosition(this RectTransform _1, RectTransform _1, float _1)
+	public static bool IsNearlySamePosition(this RectTransform p1, RectTransform p2, float p3)
 	{
-		return _1.anchoredPosition.IsNearlySamePosition(_1.anchoredPosition, _1);
+		return p1.anchoredPosition.IsNearlySamePosition(p2.anchoredPosition, p3);
 	}
 
-	public static bool IsNearlySamePosition(this RectTransform _1, RectTransform _1, float _1, out float _1)
+	public static bool IsNearlySamePosition(this RectTransform p1, RectTransform p2, float p3, out float p4)
 	{
-		return _1.anchoredPosition.IsNearlySamePosition(_1.anchoredPosition, _1, out _1);
+		return p1.anchoredPosition.IsNearlySamePosition(p2.anchoredPosition, p3, out p4);
 	}
 
-	public static bool IsNearlySamePosition(this Vector3 _1, Vector3 _1, float _1)
+	public static bool IsNearlySamePosition(this Vector3 p1, Vector3 p2, float p3)
 	{
-		return (_1 - _1).sqrMagnitude <= _1 * _1;
+		return (p1 - p2).sqrMagnitude <= p3 * p3;
 	}
 
-	public static bool IsNearlySamePosition(this Vector3 _1, Vector3 _1, float _1, out float _1)
+	public static bool IsNearlySamePosition(this Vector3 p1, Vector3 p2, float p3, out float p4)
 	{
-		if (_1 < 0f)
+		if (p3 < 0f)
 		{
-			_1 = Mathf.Abs(_1);
+			p3 = Mathf.Abs(p3);
 		}
-		_1 = (_1 - _1).magnitude;
-		return _1 <= _1;
+		p4 = (p1 - p2).magnitude;
+		return p4 <= p3;
 	}
 
-	public static bool IsNearlySamePosition(this Vector2 _1, Vector2 _1, float _1)
+	public static bool IsNearlySamePosition(this Vector2 p1, Vector2 p2, float p3)
 	{
-		return (_1 - _1).sqrMagnitude <= _1 * _1;
+		return (p1 - p2).sqrMagnitude <= p3 * p3;
 	}
 
-	public static bool IsNearlySamePosition(this Vector2 _1, Vector2 _1, float _1, out float _1)
+	public static bool IsNearlySamePosition(this Vector2 p1, Vector2 p2, float p3, out float p4)
 	{
-		if (_1 < 0f)
+		if (p3 < 0f)
 		{
-			_1 = Mathf.Abs(_1);
+			p3 = Mathf.Abs(p3);
 		}
-		_1 = (_1 - _1).magnitude;
-		return _1 <= _1;
+		p4 = (p1 - p2).magnitude;
+		return p4 <= p3;
 	}
 
-	public static void ScrollToTop(this ScrollRect _1)
+	public static void ScrollToTop(this ScrollRect p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.normalizedPosition = new Vector2(0f, 1f);
-		}
-	}
-
-	public static void ScrollToBottom(this ScrollRect _1)
-	{
-		if (_1 != null)
-		{
-			_1.normalizedPosition = new Vector2(1f, 0f);
+			p1.normalizedPosition = new Vector2(0f, 1f);
 		}
 	}
 
-	public static void SetTextSafely(this Text _1, string _1)
+	public static void ScrollToBottom(this ScrollRect p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.text = ((_1 != null) ? _1 : string.Empty);
+			p1.normalizedPosition = new Vector2(1f, 0f);
 		}
 	}
 
-	public static void SetTextSafely(this Text _1, int _1)
+	public static void SetTextSafely(this Text p1, string p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.text = _1.ToString();
+			p1.text = ((p2 != null) ? p2 : string.Empty);
 		}
 	}
 
-	public static void SetFillAmountSafely(this Image _1, float _1)
+	public static void SetTextSafely(this Text p1, int p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.fillAmount = _1;
+			p1.text = p2.ToString();
 		}
 	}
 
-	public static void SetColorSafely(this Graphic _1, Color _1)
+	public static void SetFillAmountSafely(this Image p1, float p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.color = _1;
+			p1.fillAmount = p2;
 		}
 	}
 
-	public static void SetAlpha(this Graphic _1, float _1)
+	public static void SetColorSafely(this Graphic p1, Color p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Color color = _1.color;
-			color.a = Mathf.Clamp01(_1);
-			_1.color = color;
+			p1.color = p2;
 		}
 	}
 
-	public static void SetWidth(this RectTransform _1, float _1)
+	public static void SetAlpha(this Graphic p1, float p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Vector2 sizeDelta = _1.sizeDelta;
-			sizeDelta.x = _1;
-			_1.sizeDelta = sizeDelta;
+			Color color = p1.color;
+			color.a = Mathf.Clamp01(p2);
+			p1.color = color;
 		}
 	}
 
-	public static void SetHeight(this RectTransform _1, float _1)
+	public static void SetWidth(this RectTransform p1, float p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Vector2 sizeDelta = _1.sizeDelta;
-			sizeDelta.y = _1;
-			_1.sizeDelta = sizeDelta;
+			Vector2 sizeDelta = p1.sizeDelta;
+			sizeDelta.x = p2;
+			p1.sizeDelta = sizeDelta;
 		}
 	}
 
-	public static void SetSizeDelta(this RectTransform _1, float _1, float _1)
+	public static void SetHeight(this RectTransform p1, float p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.sizeDelta = new Vector2(_1, _1);
+			Vector2 sizeDelta = p1.sizeDelta;
+			sizeDelta.y = p2;
+			p1.sizeDelta = sizeDelta;
 		}
 	}
 
-	public static void SetSizeDelta(this RectTransform _1, Vector2 _1)
+	public static void SetSizeDelta(this RectTransform p1, float p2, float p3)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.sizeDelta = _1;
+			p1.sizeDelta = new Vector2(p2, p3);
 		}
 	}
 
-	public static void SetAlpha(this CanvasGroup _1, float _1)
+	public static void SetSizeDelta(this RectTransform p1, Vector2 p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.alpha = _1;
+			p1.sizeDelta = p2;
 		}
 	}
 
-	public static bool CheckParticleLoop(this Transform _1)
+	public static void SetAlpha(this CanvasGroup p1, float p2)
 	{
-		if (_1 == null)
+		if (p1 != null)
+		{
+			p1.alpha = p2;
+		}
+	}
+
+	public static bool CheckParticleLoop(this Transform p1)
+	{
+		if (p1 == null)
 		{
 			return false;
 		}
-		Transform transform = _1.transform.Find("Efx");
+		Transform transform = p1.transform.Find("Efx");
 		if (transform != null)
 		{
 			ParticleSystem component = transform.GetComponent<ParticleSystem>();
@@ -392,7 +392,7 @@ public static class MonoExtension
 			}
 			return false;
 		}
-		ParticleSystem[] componentsInChildren = _1.GetComponentsInChildren<ParticleSystem>();
+		ParticleSystem[] componentsInChildren = p1.GetComponentsInChildren<ParticleSystem>();
 		if (componentsInChildren.Length == 0)
 		{
 			return true;
@@ -408,13 +408,13 @@ public static class MonoExtension
 		return false;
 	}
 
-	public static float GetParticleDuration(this Transform _1)
+	public static float GetParticleDuration(this Transform p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 0f;
 		}
-		Transform transform = _1.transform.Find("Efx");
+		Transform transform = p1.transform.Find("Efx");
 		if (transform != null)
 		{
 			ParticleSystem component = transform.GetComponent<ParticleSystem>();
@@ -424,7 +424,7 @@ public static class MonoExtension
 			}
 		}
 		float num = 0f;
-		ParticleSystem[] componentsInChildren = _1.GetComponentsInChildren<ParticleSystem>();
+		ParticleSystem[] componentsInChildren = p1.GetComponentsInChildren<ParticleSystem>();
 		for (int i = 0; i < componentsInChildren.Length; i++)
 		{
 			num = Mathf.Max(componentsInChildren[i].main.duration, num);
@@ -432,40 +432,40 @@ public static class MonoExtension
 		return num;
 	}
 
-	public static void SetParticlePlayOnAwake(this ParticleSystem _1, bool _1)
+	public static void SetParticlePlayOnAwake(this ParticleSystem p1, bool p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ParticleSystem.MainModule main = _1.main;
-			main.playOnAwake = _1;
+			ParticleSystem.MainModule main = p1.main;
+			main.playOnAwake = p2;
 		}
 	}
 
-	public static T GetValueSafely<T>(this IList<T> _1, int _1, T _1 = default(T))
+	public static T GetValueSafely<T>(this IList<T> p1, int p2, T p3 = default(T))
 	{
-		if (_1 != null && _1 >= 0 && _1 < _1.Count)
+		if (p1 != null && p2 >= 0 && p2 < p1.Count)
 		{
-			return _1.get_Item(_1);
+			return p1.get_Item(p2);
 		}
-		return _1;
+		return p3;
 	}
 
-	public static T GetValueSafelyByLast<T>(this IList<T> _1, int _1, T _1 = default(T))
+	public static T GetValueSafelyByLast<T>(this IList<T> p1, int p2, T p3 = default(T))
 	{
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
-			return _1.GetValueSafely(_1, _1.get_Item(_1.Count - 1));
+			return p1.GetValueSafely(p2, p1.get_Item(p1.Count - 1));
 		}
-		return _1;
+		return p3;
 	}
 
-	public static bool ContainsStr(this IList<string> _1, string _1)
+	public static bool ContainsStr(this IList<string> p1, string p2)
 	{
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p1.Count; i++)
 			{
-				if (_1.get_Item(i) == _1)
+				if (p1.get_Item(i) == p2)
 				{
 					return true;
 				}
@@ -474,36 +474,36 @@ public static class MonoExtension
 		return false;
 	}
 
-	public static bool IsNullOrEmpty<T>(this T[] _1)
+	public static bool IsNullOrEmpty<T>(this T[] p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return _1.Length == 0;
+			return p1.Length == 0;
 		}
 		return true;
 	}
 
-	public static bool IsNullOrEmpty(this ICollection _1)
+	public static bool IsNullOrEmpty(this ICollection p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return _1.Count == 0;
+			return p1.Count == 0;
 		}
 		return true;
 	}
 
-	public static bool IsIndexValid(this IList _1, int _1)
+	public static bool IsIndexValid(this IList p1, int p2)
 	{
-		if (_1 != null && _1 >= 0)
+		if (p1 != null && p2 >= 0)
 		{
-			return _1 < _1.Count;
+			return p2 < p1.Count;
 		}
 		return false;
 	}
 
-	public static void SortGameObjectsLayer<T>(this List<T> _1) where T : MonoBehaviour
+	public static void SortGameObjectsLayer<T>(this List<T> p1) where T : MonoBehaviour
 	{
-		_1.Sort((T val, T val2) =>
+		p1.Sort((T val, T val2) =>
 		{
 			float x = val.gameObject.transform.position.x;
 			float y = val.gameObject.transform.position.y;
@@ -519,25 +519,25 @@ public static class MonoExtension
 			}
 			return (!(y > y2)) ? 1 : (-1);
 		});
-		for (int num = 0; num < _1.Count; num++)
+		for (int num = 0; num < p1.Count; num++)
 		{
-			if (_1.get_Item(num).gameObject.transform.GetSiblingIndex() != num)
+			if (p1.get_Item(num).gameObject.transform.GetSiblingIndex() != num)
 			{
-				_1.get_Item(num).gameObject.transform.SetSiblingIndex(num);
+				p1.get_Item(num).gameObject.transform.SetSiblingIndex(num);
 			}
 		}
 	}
 
-	public static void ResetScrollNormalizedPosition(this ScrollRect _1, int _1, bool _1 = true)
+	public static void ResetScrollNormalizedPosition(this ScrollRect p1, int p2, bool p3 = true)
 	{
-		LayoutGroup layoutGroup = ((null == _1 || null == _1.content) ? null : _1.content.GetComponent<LayoutGroup>());
+		LayoutGroup layoutGroup = ((null == p1 || null == p1.content) ? null : p1.content.GetComponent<LayoutGroup>());
 		if (!(layoutGroup != null))
 		{
 			return;
 		}
-		LayoutRebuilder.ForceRebuildLayoutImmediate(_1.content);
-		Vector2 size = _1.content.rect.size;
-		Vector2 size2 = _1.viewport.rect.size;
+		LayoutRebuilder.ForceRebuildLayoutImmediate(p1.content);
+		Vector2 size = p1.content.rect.size;
+		Vector2 size2 = p1.viewport.rect.size;
 		float num = ((layoutGroup is HorizontalLayoutGroup) ? (size.get_Item(0) - size2.get_Item(0)) : (size.get_Item(1) - size2.get_Item(1)));
 		if (num <= 1f)
 		{
@@ -553,22 +553,22 @@ public static class MonoExtension
 			if (!(rectTransform == null) && rectTransform.gameObject.activeSelf)
 			{
 				num4 = ((layoutGroup is HorizontalLayoutGroup) ? rectTransform.rect.width : rectTransform.rect.height);
-				if (num2 >= _1)
+				if (num2 >= p2)
 				{
 					break;
 				}
 				num3 += num4;
-				if (num2 < _1)
+				if (num2 < p2)
 				{
 					num3 += ((layoutGroup is HorizontalOrVerticalLayoutGroup) ? (layoutGroup as HorizontalOrVerticalLayoutGroup).spacing : 0f);
 				}
 				num2++;
 			}
 		}
-		float num5 = ((layoutGroup is HorizontalLayoutGroup) ? _1.horizontalNormalizedPosition : _1.verticalNormalizedPosition);
+		float num5 = ((layoutGroup is HorizontalLayoutGroup) ? p1.horizontalNormalizedPosition : p1.verticalNormalizedPosition);
 		float num6 = num5 * num;
 		float num7 = num6 + ((layoutGroup is HorizontalLayoutGroup) ? size2.get_Item(0) : size2.get_Item(1));
-		if (!_1)
+		if (!p3)
 		{
 			float num8 = num3;
 			if (num8 >= num6 && num8 + num4 <= num7)
@@ -580,12 +580,12 @@ public static class MonoExtension
 		if (layoutGroup is HorizontalLayoutGroup)
 		{
 			num5 = ((layoutGroup.GetComponent<RectTransform>().pivot.x <= 0.5f) ? Mathf.Clamp01(num9) : Mathf.Clamp01(1f - num9));
-			_1.horizontalNormalizedPosition = num5;
+			p1.horizontalNormalizedPosition = num5;
 		}
 		else if (layoutGroup is VerticalLayoutGroup)
 		{
 			num5 = ((layoutGroup.GetComponent<RectTransform>().pivot.y <= 0.5f) ? Mathf.Clamp01(num9) : Mathf.Clamp01(1f - num9));
-			_1.verticalNormalizedPosition = num5;
+			p1.verticalNormalizedPosition = num5;
 		}
 	}
 }

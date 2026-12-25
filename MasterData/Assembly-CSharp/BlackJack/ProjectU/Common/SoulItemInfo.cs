@@ -10,35 +10,35 @@ namespace BlackJack.ProjectU.Common;
 public class SoulItemInfo : InstanceBagItem
 {
 	[CompilerGenerated]
-	private int _0024YY;
+	private int _0024pz;
 
 	[CompilerGenerated]
-	private int _0024zY;
+	private int _0024Pz;
 
 	[CompilerGenerated]
-	private int _0024ZY;
+	private int _0024qz;
 
 	[CompilerGenerated]
-	private bool _0024az;
+	private bool _0024Qz;
 
 	public int m_redefineLockPropertyId = -1;
 
 	public List<CommonPropertyInfo> AdvanceProperties = new List<CommonPropertyInfo>();
 
 	[JsonIgnore]
-	private ConfigDataSoulStoneInfo _0024Az;
+	private ConfigDataSoulStoneInfo _0024rz;
 
 	public int Level
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024YY;
+			return _0024pz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YY = value;
+			_0024pz = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class SoulItemInfo : InstanceBagItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024zY;
+			return _0024Pz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zY = value;
+			_0024Pz = value;
 		}
 	}
 
@@ -61,12 +61,12 @@ public class SoulItemInfo : InstanceBagItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZY;
+			return _0024qz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZY = value;
+			_0024qz = value;
 		}
 	}
 
@@ -75,12 +75,12 @@ public class SoulItemInfo : InstanceBagItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024az;
+			return _0024Qz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024az = value;
+			_0024Qz = value;
 		}
 	}
 
@@ -91,11 +91,11 @@ public class SoulItemInfo : InstanceBagItem
 	{
 		get
 		{
-			if (_0024Az == null)
+			if (_0024rz == null)
 			{
-				_0024Az = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(m_itemId);
+				_0024rz = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(m_itemId);
 			}
-			return _0024Az;
+			return _0024rz;
 		}
 	}
 
@@ -107,25 +107,25 @@ public class SoulItemInfo : InstanceBagItem
 		m_redefineLockPropertyId = -1;
 	}
 
-	public SoulItemInfo(ItemType _1, int _1, long _1)
-		: base(_1, _1, _1)
+	public SoulItemInfo(ItemType p1, int p2, long p3)
+		: base(p1, p2, p3)
 	{
 		Level = 1;
 		Exp = 0;
 		PreDiscard = false;
 	}
 
-	public SoulItemInfo(ItemType _1, int _1, long _1, int _1)
-		: base(_1, _1, _1)
+	public SoulItemInfo(ItemType p1, int p2, long p3, int p4)
+		: base(p1, p2, p3)
 	{
-		Level = _1;
+		Level = p4;
 		Exp = 0;
 		PreDiscard = false;
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is SoulItemInfo soulItemInfo))
+		if (!(p1 is SoulItemInfo soulItemInfo))
 		{
 			return false;
 		}
@@ -160,15 +160,15 @@ public class SoulItemInfo : InstanceBagItem
 		return base.GetHashCode();
 	}
 
-	public override string _0024Dhd(Dictionary<string, object> _1 = null)
+	public override string _0024Fid(Dictionary<string, object> p1 = null)
 	{
 		Dictionary<string, object> dictionary = new Dictionary<string, object>();
 		dictionary.set_Item("realid", (object)InstanceId);
 		dictionary.set_Item("level", (object)Level);
 		dictionary.set_Item("properties", (object)AdvanceProperties);
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
-			foreach (KeyValuePair<string, object> item in _1)
+			foreach (KeyValuePair<string, object> item in p1)
 			{
 				string key = item.Key.ToLower();
 				if (!dictionary.ContainsKey(key))
@@ -180,18 +180,18 @@ public class SoulItemInfo : InstanceBagItem
 		return JsonConvert.SerializeObject(dictionary);
 	}
 
-	public bool _0024VDb()
+	public bool _0024bEb()
 	{
 		if (!ConfigDataSoulRarityInfo.Rarity2Info.ContainsKey(ItemConfig.Rarity))
 		{
-			DebugUtility._0024rdb("soul id:{0} instanceId:{1} rarity:{2}", m_itemId, InstanceId, ItemConfig.Rarity);
+			DebugUtility._0024WDb("soul id:{0} instanceId:{1} rarity:{2}", m_itemId, InstanceId, ItemConfig.Rarity);
 			return true;
 		}
 		int levelLimit = ConfigDataSoulRarityInfo.Rarity2Info.get_Item(ItemConfig.Rarity).LevelLimit;
 		return Level >= levelLimit;
 	}
 
-	public override BagItem _0024dhd()
+	public override BagItem _0024fid()
 	{
 		SoulItemInfo soulItemInfo = new SoulItemInfo(m_type, m_itemId, InstanceId, Level);
 		soulItemInfo.IsLocked = IsLocked;

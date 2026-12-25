@@ -88,43 +88,43 @@ public class CombatActorBloodUIController : UIControllerBase
 
 	public int PropertyAdvantag { get; set; }
 
-	public void OnHit(BloodChangeWrap _1)
+	public void OnHit(BloodChangeWrap p1)
 	{
-		UpdateTotalDamage(_1.ShowBloodChange + _1.ShowShieldChange);
-		UpdateShieldValue(_1.ShieldChange, _1.IsLastHit, _1: false);
+		UpdateTotalDamage(p1.ShowBloodChange + p1.ShowShieldChange);
+		UpdateShieldValue(p1.ShieldChange, p1.IsLastHit, p3: false);
 		UpdateShiValue();
-		int num = -1;
-		int num2 = ((ActorInfo == null) ? (-1) : ActorInfo.ExtraHpBarCurIndex);
-		if (m_bloodValue + _1.BloodChange <= 0 && _1.IsLastHit && num2 == _1.ExtraHpBarCurIndex)
+		int p2 = -1;
+		int num = ((ActorInfo == null) ? (-1) : ActorInfo.ExtraHpBarCurIndex);
+		if (m_bloodValue + p1.BloodChange <= 0 && p1.IsLastHit && num == p1.ExtraHpBarCurIndex)
 		{
-			num = num2;
+			p2 = num;
 		}
-		UpdateBloodValue(_1.BloodChange, _1.IsLastHit, _1: false);
-		UpdateExtraHpBar(num, _1.ExtraHpBarCurIndex, num2);
+		UpdateBloodValue(p1.BloodChange, p1.IsLastHit, p3: false);
+		UpdateExtraHpBar(p2, p1.ExtraHpBarCurIndex, num);
 	}
 
 	public void UpdateActorInfo()
 	{
-		m_damageUIState.SetActiveSafely(_1: false);
+		m_damageUIState.SetActiveSafely(p2: false);
 		m_totalDamageValue = 0;
 		m_icon.sprite = Singleton<LoaderManager>.Instance.GetResource(ActorInfo.CharacterShowInfo.Head) as Sprite;
 		m_name.text = ActorInfo.Name;
 		m_level.text = ActorInfo.Level.ToString();
 		CommonUIStateController propertyComp = m_propertyComp;
-		string text;
+		string p;
 		if (PropertyAdvantag == 1)
 		{
-			text = "Advantage";
+			p = "Advantage";
 		}
 		else
 		{
-			text = ((PropertyAdvantag == -1) ? "Inferiority" : "None");
+			p = ((PropertyAdvantag == -1) ? "Inferiority" : "None");
 		}
-		propertyComp.SetToUIStateExtra(text);
+		propertyComp.SetToUIStateExtra(p);
 		ActorSignCareerCtrl.SetInfo(ActorInfo, m_propertyDummy);
 		if (m_shieldSlider != null)
 		{
-			m_shieldSlider.SetActiveSafely(ActorInfo._0024Rtb());
+			m_shieldSlider.SetActiveSafely(ActorInfo._0024zTb());
 		}
 		if (m_shiSlider != null)
 		{
@@ -132,8 +132,8 @@ public class CombatActorBloodUIController : UIControllerBase
 		}
 		m_bloodValue = ActorInfo.Hp;
 		m_shieldValue = ActorInfo.Shield;
-		UpdateShieldValue(0, true, true);
-		UpdateBloodValue(0, true, true);
+		UpdateShieldValue(0, p2: true, p3: true);
+		UpdateBloodValue(0, p2: true, p3: true);
 		UpdateShiValue();
 		UpdateHeadUIState();
 		int extraHpBarCurIndex = ActorInfo.ExtraHpBarCurIndex;
@@ -148,18 +148,18 @@ public class CombatActorBloodUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateShieldValue(int _1, bool _1, bool _1)
+	private void UpdateShieldValue(int p1, bool p2, bool p3)
 	{
 		if (ActorInfo == null)
 		{
 			return;
 		}
-		m_shieldValue = Mathf.Max(0, Mathf.Min(ActorInfo.MaxShield, m_shieldValue + _1));
+		m_shieldValue = Mathf.Max(0, Mathf.Min(ActorInfo.MaxShield, m_shieldValue + p1));
 		if (m_shieldText != null)
 		{
 			m_shieldText.text = $"{m_shieldValue}/{ActorInfo.MaxShield}";
 		}
-		float duration = (_1 ? 0f : 0.3f);
+		float duration = (p3 ? 0f : 0.3f);
 		if (m_shieldSlider != null)
 		{
 			if (ActorInfo.MaxShield == 0)
@@ -172,7 +172,7 @@ public class CombatActorBloodUIController : UIControllerBase
 			}
 		}
 		BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, ActorInfo.Shield, ActorInfo.ShieldLifeTime);
-		if (_1 && m_shieldBarBack != null)
+		if (p2 && m_shieldBarBack != null)
 		{
 			if (ActorInfo.MaxShield == 0)
 			{
@@ -185,18 +185,18 @@ public class CombatActorBloodUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateBloodValue(int _1, bool _1, bool _1)
+	private void UpdateBloodValue(int p1, bool p2, bool p3)
 	{
 		if (ActorInfo == null)
 		{
 			return;
 		}
-		m_bloodValue = Mathf.Max(0, Mathf.Min(ActorInfo.MaxHp, m_bloodValue + _1));
+		m_bloodValue = Mathf.Max(0, Mathf.Min(ActorInfo.MaxHp, m_bloodValue + p1));
 		if (m_bloodText != null)
 		{
 			m_bloodText.text = $"{m_bloodValue}/{ActorInfo.MaxHp}";
 		}
-		float duration = (_1 ? 0f : 0.3f);
+		float duration = (p3 ? 0f : 0.3f);
 		if (m_bloodSlider != null)
 		{
 			if (ActorInfo.MaxHp == 0)
@@ -208,7 +208,7 @@ public class CombatActorBloodUIController : UIControllerBase
 				m_bloodSlider.value = (float)m_bloodValue * 1f / (float)ActorInfo.MaxHp;
 			}
 		}
-		if (_1 && m_bloodSliderBack != null)
+		if (p2 && m_bloodSliderBack != null)
 		{
 			if (ActorInfo.MaxHp == 0)
 			{
@@ -221,9 +221,9 @@ public class CombatActorBloodUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateTotalDamage(int _1)
+	private void UpdateTotalDamage(int p1)
 	{
-		m_totalDamageValue += _1;
+		m_totalDamageValue += p1;
 		if (m_totalDamageValue == int.MinValue)
 		{
 			m_totalDamageValue++;
@@ -238,15 +238,15 @@ public class CombatActorBloodUIController : UIControllerBase
 		bool flag = TeamUtility.IsFriendTeamType(ActorInfo.TeamType);
 		if (CharacterUtil.IsURLCollectionChr(ActorInfo.CharacterId))
 		{
-			m_headState.SetToUIStateExtra("DianCang", true);
+			m_headState.SetToUIStateExtra("DianCang", p2: true);
 		}
 		else
 		{
-			m_headState.SetToUIStateExtra(flag ? "We" : "Enemy", true);
+			m_headState.SetToUIStateExtra(flag ? "We" : "Enemy", p2: true);
 		}
 	}
 
-	private void UpdateExtraHpBar(int _1 = -1, int _1 = -1, int _1 = -1)
+	private void UpdateExtraHpBar(int p1 = -1, int p2 = -1, int p3 = -1)
 	{
 		if (ActorInfo != null)
 		{
@@ -262,12 +262,12 @@ public class CombatActorBloodUIController : UIControllerBase
 			}
 			if (flag)
 			{
-				m_HpBarMgr.UpdateBloodInfo(ActorInfo, _1, _1, _1);
+				m_HpBarMgr.UpdateBloodInfo(ActorInfo, p1, p2, p3);
 			}
 			else
 			{
-				uint num = Convert.ToUInt32("65E2A2", 16);
-				m_bloodFill.color = UIUtility.HexToColor(num);
+				uint p4 = Convert.ToUInt32("65E2A2", 16);
+				m_bloodFill.color = UIUtility.HexToColor(p4);
 			}
 			m_bloodItemParent.SetActiveSafely(flag);
 			m_nextBloodFill.SetActiveSafely(flag);

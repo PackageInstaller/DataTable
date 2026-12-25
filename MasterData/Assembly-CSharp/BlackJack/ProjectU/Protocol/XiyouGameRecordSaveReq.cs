@@ -44,11 +44,11 @@ public sealed class XiyouGameRecordSaveReq : IMessage<XiyouGameRecordSaveReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public XiyouGameRecordSaveReq(XiyouGameRecordSaveReq _1)
+	public XiyouGameRecordSaveReq(XiyouGameRecordSaveReq p1)
 		: this()
 	{
-		ReplaceGameRecordId_ = _1.ReplaceGameRecordId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ReplaceGameRecordId_ = p1.ReplaceGameRecordId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class XiyouGameRecordSaveReq : IMessage<XiyouGameRecordSaveReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as XiyouGameRecordSaveReq);
+		return Equals(p1 as XiyouGameRecordSaveReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(XiyouGameRecordSaveReq _1)
+	public bool Equals(XiyouGameRecordSaveReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ReplaceGameRecordId != _1.ReplaceGameRecordId)
+		if (ReplaceGameRecordId != p1.ReplaceGameRecordId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class XiyouGameRecordSaveReq : IMessage<XiyouGameRecordSaveReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ReplaceGameRecordId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ReplaceGameRecordId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ReplaceGameRecordId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class XiyouGameRecordSaveReq : IMessage<XiyouGameRecordSaveReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(XiyouGameRecordSaveReq _1)
+	public void MergeFrom(XiyouGameRecordSaveReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ReplaceGameRecordId != 0)
+			if (p1.ReplaceGameRecordId != 0)
 			{
-				ReplaceGameRecordId = _1.ReplaceGameRecordId;
+				ReplaceGameRecordId = p1.ReplaceGameRecordId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				ReplaceGameRecordId = _1.ReadInt32();
+				ReplaceGameRecordId = p1.ReadInt32();
 			}
 		}
 	}

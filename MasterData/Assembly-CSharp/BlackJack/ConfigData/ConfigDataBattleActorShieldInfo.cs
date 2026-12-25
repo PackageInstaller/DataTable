@@ -233,23 +233,23 @@ public sealed class ConfigDataBattleActorShieldInfo : IMessage<ConfigDataBattleA
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleActorShieldInfo(ConfigDataBattleActorShieldInfo _1)
+	public ConfigDataBattleActorShieldInfo(ConfigDataBattleActorShieldInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		InitHp_ = _1.InitHp_;
-		HpMax_ = _1.HpMax_;
-		RestoreInterval_ = _1.RestoreInterval_;
-		AttachBufIdOnRestore_ = _1.AttachBufIdOnRestore_.Clone();
-		AttachBufIdOnBroken_ = _1.AttachBufIdOnBroken_.Clone();
-		DisperseBufCategorySetId_ = _1.DisperseBufCategorySetId_;
-		ShieldHpAddByHpMaxPercent_ = _1.ShieldHpAddByHpMaxPercent_;
-		HpWhenBattleBegin_ = _1.HpWhenBattleBegin_;
-		ShieldType_ = _1.ShieldType_;
-		FixedDamage_ = _1.FixedDamage_;
-		ImmuneAbsoluteDamage_ = _1.ImmuneAbsoluteDamage_;
-		ImmuneBufDamage_ = _1.ImmuneBufDamage_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		InitHp_ = p1.InitHp_;
+		HpMax_ = p1.HpMax_;
+		RestoreInterval_ = p1.RestoreInterval_;
+		AttachBufIdOnRestore_ = p1.AttachBufIdOnRestore_.Clone();
+		AttachBufIdOnBroken_ = p1.AttachBufIdOnBroken_.Clone();
+		DisperseBufCategorySetId_ = p1.DisperseBufCategorySetId_;
+		ShieldHpAddByHpMaxPercent_ = p1.ShieldHpAddByHpMaxPercent_;
+		HpWhenBattleBegin_ = p1.HpWhenBattleBegin_;
+		ShieldType_ = p1.ShieldType_;
+		FixedDamage_ = p1.FixedDamage_;
+		ImmuneAbsoluteDamage_ = p1.ImmuneAbsoluteDamage_;
+		ImmuneBufDamage_ = p1.ImmuneBufDamage_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,75 +259,75 @@ public sealed class ConfigDataBattleActorShieldInfo : IMessage<ConfigDataBattleA
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleActorShieldInfo);
+		return Equals(p1 as ConfigDataBattleActorShieldInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleActorShieldInfo _1)
+	public bool Equals(ConfigDataBattleActorShieldInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (InitHp != _1.InitHp)
+		if (InitHp != p1.InitHp)
 		{
 			return false;
 		}
-		if (HpMax != _1.HpMax)
+		if (HpMax != p1.HpMax)
 		{
 			return false;
 		}
-		if (RestoreInterval != _1.RestoreInterval)
+		if (RestoreInterval != p1.RestoreInterval)
 		{
 			return false;
 		}
-		if (!AttachBufIdOnRestore_.Equals(_1.AttachBufIdOnRestore_))
+		if (!AttachBufIdOnRestore_.Equals(p1.AttachBufIdOnRestore_))
 		{
 			return false;
 		}
-		if (!AttachBufIdOnBroken_.Equals(_1.AttachBufIdOnBroken_))
+		if (!AttachBufIdOnBroken_.Equals(p1.AttachBufIdOnBroken_))
 		{
 			return false;
 		}
-		if (DisperseBufCategorySetId != _1.DisperseBufCategorySetId)
+		if (DisperseBufCategorySetId != p1.DisperseBufCategorySetId)
 		{
 			return false;
 		}
-		if (ShieldHpAddByHpMaxPercent != _1.ShieldHpAddByHpMaxPercent)
+		if (ShieldHpAddByHpMaxPercent != p1.ShieldHpAddByHpMaxPercent)
 		{
 			return false;
 		}
-		if (HpWhenBattleBegin != _1.HpWhenBattleBegin)
+		if (HpWhenBattleBegin != p1.HpWhenBattleBegin)
 		{
 			return false;
 		}
-		if (ShieldType != _1.ShieldType)
+		if (ShieldType != p1.ShieldType)
 		{
 			return false;
 		}
-		if (FixedDamage != _1.FixedDamage)
+		if (FixedDamage != p1.FixedDamage)
 		{
 			return false;
 		}
-		if (ImmuneAbsoluteDamage != _1.ImmuneAbsoluteDamage)
+		if (ImmuneAbsoluteDamage != p1.ImmuneAbsoluteDamage)
 		{
 			return false;
 		}
-		if (ImmuneBufDamage != _1.ImmuneBufDamage)
+		if (ImmuneBufDamage != p1.ImmuneBufDamage)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -394,68 +394,68 @@ public sealed class ConfigDataBattleActorShieldInfo : IMessage<ConfigDataBattleA
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (InitHp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(InitHp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(InitHp);
 		}
 		if (HpMax != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(HpMax);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(HpMax);
 		}
 		if (RestoreInterval != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(RestoreInterval);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(RestoreInterval);
 		}
-		AttachBufIdOnRestore_.WriteTo(_1, _repeated_AttachBufIdOnRestore_codec);
-		AttachBufIdOnBroken_.WriteTo(_1, _repeated_AttachBufIdOnBroken_codec);
+		AttachBufIdOnRestore_.WriteTo(p1, _repeated_AttachBufIdOnRestore_codec);
+		AttachBufIdOnBroken_.WriteTo(p1, _repeated_AttachBufIdOnBroken_codec);
 		if (DisperseBufCategorySetId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(DisperseBufCategorySetId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(DisperseBufCategorySetId);
 		}
 		if (ShieldHpAddByHpMaxPercent != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ShieldHpAddByHpMaxPercent);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ShieldHpAddByHpMaxPercent);
 		}
 		if (HpWhenBattleBegin != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(HpWhenBattleBegin);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(HpWhenBattleBegin);
 		}
 		if (ShieldType != ShieldType.ShieldType_HpShield)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteEnum((int)ShieldType);
+			p1.WriteRawTag(88);
+			p1.WriteEnum((int)ShieldType);
 		}
 		if (FixedDamage != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(FixedDamage);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(FixedDamage);
 		}
 		if (ImmuneAbsoluteDamage != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(ImmuneAbsoluteDamage);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(ImmuneAbsoluteDamage);
 		}
 		if (ImmuneBufDamage != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(ImmuneBufDamage);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(ImmuneBufDamage);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -517,32 +517,32 @@ public sealed class ConfigDataBattleActorShieldInfo : IMessage<ConfigDataBattleA
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleActorShieldInfo _1)
+	public void MergeFrom(ConfigDataBattleActorShieldInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.InitHp != 0)
+		if (p1.InitHp != 0)
 		{
-			InitHp = _1.InitHp;
+			InitHp = p1.InitHp;
 		}
-		if (_1.HpMax != 0)
+		if (p1.HpMax != 0)
 		{
-			HpMax = _1.HpMax;
+			HpMax = p1.HpMax;
 		}
-		if (_1.RestoreInterval != 0)
+		if (p1.RestoreInterval != 0)
 		{
-			RestoreInterval = _1.RestoreInterval;
+			RestoreInterval = p1.RestoreInterval;
 		}
 		if (AttachBufIdOnRestore_ == CommonFields.DefaultInts)
 		{
 			AttachBufIdOnRestore_ = CommonFields.TempInts;
-			AttachBufIdOnRestore_.Add(_1.AttachBufIdOnRestore_);
+			AttachBufIdOnRestore_.Add(p1.AttachBufIdOnRestore_);
 			if (AttachBufIdOnRestore_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -554,12 +554,12 @@ public sealed class ConfigDataBattleActorShieldInfo : IMessage<ConfigDataBattleA
 		}
 		else
 		{
-			AttachBufIdOnRestore_.Add(_1.AttachBufIdOnRestore_);
+			AttachBufIdOnRestore_.Add(p1.AttachBufIdOnRestore_);
 		}
 		if (AttachBufIdOnBroken_ == CommonFields.DefaultInts)
 		{
 			AttachBufIdOnBroken_ = CommonFields.TempInts;
-			AttachBufIdOnBroken_.Add(_1.AttachBufIdOnBroken_);
+			AttachBufIdOnBroken_.Add(p1.AttachBufIdOnBroken_);
 			if (AttachBufIdOnBroken_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -571,68 +571,68 @@ public sealed class ConfigDataBattleActorShieldInfo : IMessage<ConfigDataBattleA
 		}
 		else
 		{
-			AttachBufIdOnBroken_.Add(_1.AttachBufIdOnBroken_);
+			AttachBufIdOnBroken_.Add(p1.AttachBufIdOnBroken_);
 		}
-		if (_1.DisperseBufCategorySetId != 0)
+		if (p1.DisperseBufCategorySetId != 0)
 		{
-			DisperseBufCategorySetId = _1.DisperseBufCategorySetId;
+			DisperseBufCategorySetId = p1.DisperseBufCategorySetId;
 		}
-		if (_1.ShieldHpAddByHpMaxPercent != 0)
+		if (p1.ShieldHpAddByHpMaxPercent != 0)
 		{
-			ShieldHpAddByHpMaxPercent = _1.ShieldHpAddByHpMaxPercent;
+			ShieldHpAddByHpMaxPercent = p1.ShieldHpAddByHpMaxPercent;
 		}
-		if (_1.HpWhenBattleBegin != 0)
+		if (p1.HpWhenBattleBegin != 0)
 		{
-			HpWhenBattleBegin = _1.HpWhenBattleBegin;
+			HpWhenBattleBegin = p1.HpWhenBattleBegin;
 		}
-		if (_1.ShieldType != ShieldType.ShieldType_HpShield)
+		if (p1.ShieldType != ShieldType.ShieldType_HpShield)
 		{
-			ShieldType = _1.ShieldType;
+			ShieldType = p1.ShieldType;
 		}
-		if (_1.FixedDamage != 0)
+		if (p1.FixedDamage != 0)
 		{
-			FixedDamage = _1.FixedDamage;
+			FixedDamage = p1.FixedDamage;
 		}
-		if (_1.ImmuneAbsoluteDamage != 0)
+		if (p1.ImmuneAbsoluteDamage != 0)
 		{
-			ImmuneAbsoluteDamage = _1.ImmuneAbsoluteDamage;
+			ImmuneAbsoluteDamage = p1.ImmuneAbsoluteDamage;
 		}
-		if (_1.ImmuneBufDamage != 0)
+		if (p1.ImmuneBufDamage != 0)
 		{
-			ImmuneBufDamage = _1.ImmuneBufDamage;
+			ImmuneBufDamage = p1.ImmuneBufDamage;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				InitHp = _1.ReadInt32();
+				InitHp = p1.ReadInt32();
 				break;
 			case 32u:
-				HpMax = _1.ReadInt32();
+				HpMax = p1.ReadInt32();
 				break;
 			case 40u:
-				RestoreInterval = _1.ReadInt32();
+				RestoreInterval = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (AttachBufIdOnRestore_ == CommonFields.DefaultInts)
 				{
 					AttachBufIdOnRestore_ = CommonFields.TempInts;
-					AttachBufIdOnRestore_.AddEntriesFrom(_1, _repeated_AttachBufIdOnRestore_codec);
+					AttachBufIdOnRestore_.AddEntriesFrom(p1, _repeated_AttachBufIdOnRestore_codec);
 					if (AttachBufIdOnRestore_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -644,7 +644,7 @@ public sealed class ConfigDataBattleActorShieldInfo : IMessage<ConfigDataBattleA
 				}
 				else
 				{
-					AttachBufIdOnRestore_.AddEntriesFrom(_1, _repeated_AttachBufIdOnRestore_codec);
+					AttachBufIdOnRestore_.AddEntriesFrom(p1, _repeated_AttachBufIdOnRestore_codec);
 				}
 				break;
 			case 56u:
@@ -652,7 +652,7 @@ public sealed class ConfigDataBattleActorShieldInfo : IMessage<ConfigDataBattleA
 				if (AttachBufIdOnBroken_ == CommonFields.DefaultInts)
 				{
 					AttachBufIdOnBroken_ = CommonFields.TempInts;
-					AttachBufIdOnBroken_.AddEntriesFrom(_1, _repeated_AttachBufIdOnBroken_codec);
+					AttachBufIdOnBroken_.AddEntriesFrom(p1, _repeated_AttachBufIdOnBroken_codec);
 					if (AttachBufIdOnBroken_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -664,29 +664,29 @@ public sealed class ConfigDataBattleActorShieldInfo : IMessage<ConfigDataBattleA
 				}
 				else
 				{
-					AttachBufIdOnBroken_.AddEntriesFrom(_1, _repeated_AttachBufIdOnBroken_codec);
+					AttachBufIdOnBroken_.AddEntriesFrom(p1, _repeated_AttachBufIdOnBroken_codec);
 				}
 				break;
 			case 64u:
-				DisperseBufCategorySetId = _1.ReadInt32();
+				DisperseBufCategorySetId = p1.ReadInt32();
 				break;
 			case 72u:
-				ShieldHpAddByHpMaxPercent = _1.ReadInt32();
+				ShieldHpAddByHpMaxPercent = p1.ReadInt32();
 				break;
 			case 80u:
-				HpWhenBattleBegin = _1.ReadInt32();
+				HpWhenBattleBegin = p1.ReadInt32();
 				break;
 			case 88u:
-				ShieldType_ = (ShieldType)_1.ReadEnum();
+				ShieldType_ = (ShieldType)p1.ReadEnum();
 				break;
 			case 96u:
-				FixedDamage = _1.ReadInt32();
+				FixedDamage = p1.ReadInt32();
 				break;
 			case 104u:
-				ImmuneAbsoluteDamage = _1.ReadInt32();
+				ImmuneAbsoluteDamage = p1.ReadInt32();
 				break;
 			case 112u:
-				ImmuneBufDamage = _1.ReadInt32();
+				ImmuneBufDamage = p1.ReadInt32();
 				break;
 			}
 		}

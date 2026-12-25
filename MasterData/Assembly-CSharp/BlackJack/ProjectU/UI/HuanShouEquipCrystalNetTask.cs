@@ -14,11 +14,11 @@ public class HuanShouEquipCrystalNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public HuanShouEquipCrystalNetTask(int _1, int _1, long _1)
+	public HuanShouEquipCrystalNetTask(int p1, int p2, long p3)
 	{
-		m_crystalPlanIndex = _1;
-		m_crystalSlotIndex = _1;
-		m_crystalInsId = _1;
+		m_crystalPlanIndex = p1;
+		m_crystalSlotIndex = p2;
+		m_crystalInsId = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -38,9 +38,9 @@ public class HuanShouEquipCrystalNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSBSectHuanShouCrystalPlanEquipCrystalAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, int _1, int _1, long _1)
+	private void OnNetAck(int p1, int p2, int p3, long p4)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

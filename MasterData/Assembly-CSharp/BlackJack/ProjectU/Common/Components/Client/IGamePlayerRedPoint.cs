@@ -6,37 +6,37 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerRedPoint : IGamePlayerRedPointBase
 {
-	bool _0024Uzd(GameFunctionType _1, int _1 = 0);
+	bool _0024WaD(GameFunctionType p1, int p2 = 0);
 
-	bool _0024vzd(GameFunctionType _1, int _1 = 0, int _1 = 0);
+	bool _0024xaD(GameFunctionType p1, int p2 = 0, int p3 = 0);
 
-	bool _0024Vzd(GameFunctionType _1);
+	bool _0024XaD(GameFunctionType p1);
 
-	bool _0024Xzd(GameFunctionType _1, int _1 = 0);
+	bool _0024ZaD(GameFunctionType p1, int p2 = 0);
 
-	void _0024wzd(GameFunctionType _1);
+	void _0024yaD(GameFunctionType p1);
 
-	void _0024yzd(GameFunctionType _1);
+	void _0024aAD(GameFunctionType p1);
 
-	void _0024Yzd(GameFunctionType _1, int _1, int _1);
+	void _0024AAD(GameFunctionType p1, int p2, int p3);
 
-	bool _0024zzd(GameFunctionType _1, int _1);
+	bool _0024bAD(GameFunctionType p1, int p2);
 
-	bool _0024Zzd(GameFunctionType _1, int _1, out int _1);
+	bool _0024BAD(GameFunctionType p1, int p2, out int p3);
 
-	void _0024aZd(GameFunctionType _1);
+	void _0024cAD(GameFunctionType p1);
 
-	void _0024AZd(GameFunctionType _1, int _1, List<int> _1);
+	void _0024CAD(GameFunctionType p1, int p2, List<int> p3);
 
-	bool _0024bZd(GameFunctionType _1, int _1);
+	bool _0024dAD(GameFunctionType p1, int p2);
 
-	bool _0024BZd(GameFunctionType _1, int _1, out List<int> _1);
+	bool _0024DAD(GameFunctionType p1, int p2, out List<int> p3);
 
-	bool _0024cZd(GameFunctionType _1, int _1, int _1);
+	bool _0024eAD(GameFunctionType p1, int p2, int p3);
 
-	bool _0024CZd(GameFunctionType _1, int _1, int _1);
+	bool _0024EAD(GameFunctionType p1, int p2, int p3);
 
-	RedPointPersistenceData _0024Wzd();
+	RedPointPersistenceData _0024YaD();
 
-	void _0024xzd(RedPointPersistenceData _1);
+	void _0024zaD(RedPointPersistenceData p1);
 }

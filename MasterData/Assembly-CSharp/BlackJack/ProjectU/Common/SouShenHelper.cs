@@ -6,9 +6,9 @@ namespace BlackJack.ProjectU.Common;
 
 public static class SouShenHelper
 {
-	public static int _0024YLb(int _1)
+	public static int _0024EMb(int p1)
 	{
-		ConfigDataSouShenEffectInfo configDataSouShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataSouShenEffectInfo(_1);
+		ConfigDataSouShenEffectInfo configDataSouShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataSouShenEffectInfo(p1);
 		if (configDataSouShenEffectInfo == null)
 		{
 			return 0;
@@ -20,19 +20,19 @@ public static class SouShenHelper
 		return 0;
 	}
 
-	public static bool _0024zLb(int _1)
+	public static bool _0024fMb(int p1)
 	{
-		ConfigDataSouShenSpellCardInfo configDataSouShenSpellCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenSpellCardInfo(_1);
+		ConfigDataSouShenSpellCardInfo configDataSouShenSpellCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenSpellCardInfo(p1);
 		if (configDataSouShenSpellCardInfo == null || configDataSouShenSpellCardInfo.UseCardSelectCond)
 		{
 			return false;
 		}
-		return _0024ZLb(configDataSouShenSpellCardInfo.CardEffects);
+		return _0024FMb(configDataSouShenSpellCardInfo.CardEffects);
 	}
 
-	public static bool _0024ZLb(IEnumerable<int> _1)
+	public static bool _0024FMb(IEnumerable<int> p1)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataSouShenEffectInfo configDataSouShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataSouShenEffectInfo(item);
 			if (configDataSouShenEffectInfo != null && configDataSouShenEffectInfo.EffectType == SouShenEffectType.SouShenEffectType_CastSkill)
@@ -47,13 +47,13 @@ public static class SouShenHelper
 		return false;
 	}
 
-	public static List<ConfigDataSouShenCardInfo> _0024amb(Predicate<ConfigDataSouShenCardInfo> _1)
+	public static List<ConfigDataSouShenCardInfo> _0024gMb(Predicate<ConfigDataSouShenCardInfo> p1)
 	{
 		List<ConfigDataSouShenCardInfo> list = new List<ConfigDataSouShenCardInfo>();
 		foreach (KeyValuePair<int, ConfigDataSouShenCardInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSouShenCardInfo())
 		{
 			ConfigDataSouShenCardInfo value = item.Value;
-			if (!value.IsNPCOnly && !value.IsDisabled && _1(value))
+			if (!value.IsNPCOnly && !value.IsDisabled && p1(value))
 			{
 				list.Add(value);
 			}

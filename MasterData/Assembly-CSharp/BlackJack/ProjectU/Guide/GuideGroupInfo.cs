@@ -16,7 +16,7 @@ public class GuideGroupInfo
 
 	public int battleSceneId => m_config.BattleSceneId;
 
-	public string descStr => ConfigDataUtils._0024MGb(m_config.DescStrKey);
+	public string descStr => ConfigDataUtils._0024Shb(m_config.DescStrKey);
 
 	public bool needRegisterFirstStep
 	{
@@ -90,10 +90,10 @@ public class GuideGroupInfo
 
 	public bool isSuperBranch => m_config.FuncType == UserGuideGroupFuncType.UserGuideGroupFuncType_SuperBranch;
 
-	public GuideGroupInfo(ConfigDataUserGuideGroup _1)
+	public GuideGroupInfo(ConfigDataUserGuideGroup p1)
 	{
-		m_config = _1;
-		m_enabled = _1.Enabled;
+		m_config = p1;
+		m_enabled = p1.Enabled;
 		foreach (KeyValuePair<int, ConfigDataUserGuideStep> item2 in ConfigDataLoader.Instance.GetAllConfigDataUserGuideStep())
 		{
 			if (item2.Key >= m_config.StartStepId && item2.Key <= m_config.EndStepId)
@@ -104,25 +104,25 @@ public class GuideGroupInfo
 		}
 	}
 
-	public bool NeedSortActorId(int _1)
+	public bool NeedSortActorId(int p1)
 	{
-		return m_config.SortCharIds.Contains(_1);
+		return m_config.SortCharIds.Contains(p1);
 	}
 
-	public GuideStepInfo GetStepInfo(int _1)
+	public GuideStepInfo GetStepInfo(int p1)
 	{
-		if (_1 >= 0 && _1 < stepCount)
+		if (p1 >= 0 && p1 < stepCount)
 		{
-			return m_stepList.get_Item(_1);
+			return m_stepList.get_Item(p1);
 		}
 		return null;
 	}
 
-	public bool CheckGameFuncType(GameFunctionType _1)
+	public bool CheckGameFuncType(GameFunctionType p1)
 	{
 		foreach (GuideStepInfo step in m_stepList)
 		{
-			if (step.gameFuncType == _1)
+			if (step.gameFuncType == p1)
 			{
 				return true;
 			}
@@ -130,11 +130,11 @@ public class GuideGroupInfo
 		return false;
 	}
 
-	public bool CheckContainsActionType(UserGuideTriggerActionType _1)
+	public bool CheckContainsActionType(UserGuideTriggerActionType p1)
 	{
 		foreach (GuideStepInfo step in m_stepList)
 		{
-			if (step.config.TriggerActionType == _1)
+			if (step.config.TriggerActionType == p1)
 			{
 				return true;
 			}

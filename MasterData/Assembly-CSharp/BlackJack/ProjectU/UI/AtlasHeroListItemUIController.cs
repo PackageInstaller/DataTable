@@ -44,24 +44,24 @@ public class AtlasHeroListItemUIController : ScrollItemBaseUIController
 	{
 	}
 
-	public void RefreshView(ConfigDataCharacterInfo _1)
+	public void RefreshView(ConfigDataCharacterInfo p1)
 	{
 		IGamePlayer gamePlayer = ControllerUtility.PlayerContext.GamePlayer;
-		m_heroInfo = _1;
-		IStaticActor staticActor = gamePlayer._0024qmD(_1.ID);
+		m_heroInfo = p1;
+		IStaticActor staticActor = gamePlayer._0024snD(p1.ID);
 		m_stateCtrl.SetToUIStateExtra((staticActor != null) ? "Normal" : "Unavailable");
-		m_heroImage.sprite = AssetUtility.GetSprite(_1.GetCharacterHeadIconPath());
-		m_heroName.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		UIUtility.SetCharacterRareBg(m_qualityBgImage, _1.GetRarity(6), _1.ID);
+		m_heroImage.sprite = AssetUtility.GetSprite(p1.GetCharacterHeadIconPath());
+		m_heroName.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		UIUtility.SetCharacterRareBg(m_qualityBgImage, p1.GetRarity(6), p1.ID);
 		if (staticActor != null)
 		{
 			ActorSignCareerCtrl.SetInfo(staticActor as StaticActor, m_propertyDummy);
 		}
 		else
 		{
-			ActorSignCareerCtrl.SetInfo(_1.ID, m_propertyDummy);
+			ActorSignCareerCtrl.SetInfo(p1.ID, m_propertyDummy);
 		}
-		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(_1.ID);
+		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(p1.ID);
 		bool flag = battleAssistByCharId != 0;
 		m_battleAssistIconImage.SetActiveSafely(flag);
 		if (flag)
@@ -72,18 +72,18 @@ public class AtlasHeroListItemUIController : ScrollItemBaseUIController
 				m_battleAssistIconImage.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
 			}
 		}
-		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1.ID);
+		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(p1.ID);
 		if (configDataInnerForceCharacterInfo == null || configDataInnerForceCharacterInfo.ArcaneSkills.Count == 0)
 		{
-			m_3cSkillImage.SetActiveSafely(_1: false);
+			m_3cSkillImage.SetActiveSafely(p2: false);
 			return;
 		}
-		m_3cSkillImage.SetActiveSafely(_1: true);
-		AtlasUtils.SetAtlas3cSkillFrame(m_3cSkillImage, _1.ActorSign);
+		m_3cSkillImage.SetActiveSafely(p2: true);
+		AtlasUtils.SetAtlas3cSkillFrame(m_3cSkillImage, p1.ActorSign);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 }

@@ -20,12 +20,12 @@ public class MLSceneActionPlayer
 
 	public MultiplexLinearActivityMapTask mTask;
 
-	public void PlayActionList(List<int> _1, Action _1)
+	public void PlayActionList(List<int> p1, Action p2)
 	{
 		Stop();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			ConfigDataActivitySceneAction configDataActivitySceneAction = ConfigDataLoader.Instance.GetConfigDataActivitySceneAction(_1.get_Item(i));
+			ConfigDataActivitySceneAction configDataActivitySceneAction = ConfigDataLoader.Instance.GetConfigDataActivitySceneAction(p1.get_Item(i));
 			if (configDataActivitySceneAction != null)
 			{
 				mActionList.Add(configDataActivitySceneAction);
@@ -33,10 +33,10 @@ public class MLSceneActionPlayer
 		}
 		if (mActionList.Count == 0)
 		{
-			_1?.Invoke();
+			p2?.Invoke();
 			return;
 		}
-		mOnEnd = _1;
+		mOnEnd = p2;
 		mActionElapseTime = 0f;
 		mMaxActionElapseTime = 0f;
 	}
@@ -50,11 +50,11 @@ public class MLSceneActionPlayer
 		Stop();
 	}
 
-	public void Stop(bool _1 = false)
+	public void Stop(bool p1 = false)
 	{
 		mActionList.Clear();
 		mCurActionIdx = -1;
-		if (_1)
+		if (p1)
 		{
 			OnActionEnd();
 		}
@@ -66,11 +66,11 @@ public class MLSceneActionPlayer
 		return mActionList.Count == 0;
 	}
 
-	public void Update(float _1)
+	public void Update(float p1)
 	{
 		if (mCurActionIdx >= 0 && mCurActionIdx < mActionList.Count)
 		{
-			mActionElapseTime += _1;
+			mActionElapseTime += p1;
 			if (mMaxActionElapseTime >= 0f && mActionElapseTime >= mMaxActionElapseTime)
 			{
 				mCurActionIdx++;
@@ -91,119 +91,119 @@ public class MLSceneActionPlayer
 		}
 	}
 
-	public void ExeAction(ConfigDataActivitySceneAction _1)
+	public void ExeAction(ConfigDataActivitySceneAction p1)
 	{
 		mMaxActionElapseTime = 0f;
-		switch (_1.ActionType)
+		switch (p1.ActionType)
 		{
 		case ActivitySceneActionType.ActivitySceneActionType_CameraFocus:
-			if (_1.Param1.Count > 0)
+			if (p1.Param1.Count > 0)
 			{
-				mTask.FocusToNode(_1.Param1.get_Item(0));
-				if (_1.TimeElapse >= 0)
+				mTask.FocusToNode(p1.Param1.get_Item(0));
+				if (p1.TimeElapse >= 0)
 				{
-					mMaxActionElapseTime = (float)_1.TimeElapse / 1000f;
+					mMaxActionElapseTime = (float)p1.TimeElapse / 1000f;
 				}
 			}
 			break;
 		case ActivitySceneActionType.ActivitySceneActionType_Dialogue:
-			if (_1.Param1.Count <= 0)
+			if (p1.Param1.Count <= 0)
 			{
 				break;
 			}
-			if (_1.TimeElapse < 0)
+			if (p1.TimeElapse < 0)
 			{
 				mMaxActionElapseTime = -1f;
-				DialogUITask.StartDialogUITask(_1.Param1.get_Item(0), DialogCallType.Normal, delegate
+				DialogUITask.StartDialogUITask(p1.Param1.get_Item(0), DialogCallType.Normal, (int num3) =>
 				{
 					mMaxActionElapseTime = 0f;
 				});
 			}
 			else
 			{
-				mMaxActionElapseTime = (float)_1.TimeElapse / 1000f;
-				DialogUITask.StartDialogUITask(_1.Param1.get_Item(0));
+				mMaxActionElapseTime = (float)p1.TimeElapse / 1000f;
+				DialogUITask.StartDialogUITask(p1.Param1.get_Item(0));
 			}
 			break;
 		case ActivitySceneActionType.ActivitySceneActionType_Music:
-			if (_1.Param2.Count > 0)
+			if (p1.Param2.Count > 0)
 			{
-				if (_1.TimeElapse >= 0)
+				if (p1.TimeElapse >= 0)
 				{
-					mMaxActionElapseTime = (float)_1.TimeElapse / 1000f;
+					mMaxActionElapseTime = (float)p1.TimeElapse / 1000f;
 				}
-				if (!string.IsNullOrEmpty(_1.Param2.get_Item(0)))
+				if (!string.IsNullOrEmpty(p1.Param2.get_Item(0)))
 				{
-					AudioPlayUtility.PlayBackGroundMusic(_1.Param2.get_Item(0));
+					AudioPlayUtility.PlayBackGroundMusic(p1.Param2.get_Item(0));
 				}
 			}
 			break;
 		case ActivitySceneActionType.ActivitySceneActionType_PlayAnimation:
 		{
-			if (_1.Param1.Count <= 0 || _1.Param2.Count <= 0)
+			if (p1.Param1.Count <= 0 || p1.Param2.Count <= 0)
 			{
 				break;
 			}
 			float num = 0f;
-			int num2 = _1.Param1.get_Item(0);
+			int num2 = p1.Param1.get_Item(0);
 			if (num2 < 0)
 			{
-				num = mTask.mMoveSetting.mMoveCharacter.AniPlayer._0024kNb(_1.Param2.get_Item(0));
+				num = mTask.mMoveSetting.mMoveCharacter.AniPlayer._0024qob(p1.Param2.get_Item(0));
 			}
 			else
 			{
 				MLCharacter nodeCharacter = mTask.GetNodeCharacter(num2);
 				if (nodeCharacter != null)
 				{
-					num = nodeCharacter.AniPlayer._0024kNb(_1.Param2.get_Item(0));
+					num = nodeCharacter.AniPlayer._0024qob(p1.Param2.get_Item(0));
 				}
 			}
 			if (num > 0f)
 			{
-				if (_1.TimeElapse >= 0)
+				if (p1.TimeElapse >= 0)
 				{
-					mMaxActionElapseTime = (float)_1.TimeElapse / 1000f;
+					mMaxActionElapseTime = (float)p1.TimeElapse / 1000f;
 				}
 				else
 				{
 					mMaxActionElapseTime = num;
 				}
 			}
-			else if (_1.TimeElapse >= 0)
+			else if (p1.TimeElapse >= 0)
 			{
-				mMaxActionElapseTime = (float)_1.TimeElapse / 1000f;
+				mMaxActionElapseTime = (float)p1.TimeElapse / 1000f;
 			}
 			break;
 		}
 		case ActivitySceneActionType.ActivitySceneActionType_ActiveSceneObj:
-			if (_1.Param1.Count > 0)
+			if (p1.Param1.Count > 0)
 			{
-				for (int k = 0; k < _1.Param1.Count; k++)
+				for (int k = 0; k < p1.Param1.Count; k++)
 				{
-					mTask.ActivateSceneNodeByIdx(_1.Param1.get_Item(k), _1: true);
+					mTask.ActivateSceneNodeByIdx(p1.Param1.get_Item(k), p2: true);
 				}
 			}
-			else if (_1.Param2.Count > 0)
+			else if (p1.Param2.Count > 0)
 			{
-				for (int l = 0; l < _1.Param2.Count; l++)
+				for (int l = 0; l < p1.Param2.Count; l++)
 				{
-					mTask.ActivateSceneNodeByName(_1.Param2.get_Item(0), _1: true);
+					mTask.ActivateSceneNodeByName(p1.Param2.get_Item(0), p2: true);
 				}
 			}
 			break;
 		case ActivitySceneActionType.ActivitySceneActionType_DeactiveSceneObj:
-			if (_1.Param1.Count > 0)
+			if (p1.Param1.Count > 0)
 			{
-				for (int i = 0; i < _1.Param1.Count; i++)
+				for (int i = 0; i < p1.Param1.Count; i++)
 				{
-					mTask.ActivateSceneNodeByIdx(_1.Param1.get_Item(0), _1: false);
+					mTask.ActivateSceneNodeByIdx(p1.Param1.get_Item(0), p2: false);
 				}
 			}
-			else if (_1.Param2.Count > 0)
+			else if (p1.Param2.Count > 0)
 			{
-				for (int j = 0; j < _1.Param2.Count; j++)
+				for (int j = 0; j < p1.Param2.Count; j++)
 				{
-					mTask.ActivateSceneNodeByName(_1.Param2.get_Item(0), _1: false);
+					mTask.ActivateSceneNodeByName(p1.Param2.get_Item(0), p2: false);
 				}
 			}
 			break;

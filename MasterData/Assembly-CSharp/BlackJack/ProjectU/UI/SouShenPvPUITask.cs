@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
+public class SouShenPvPUITask(string p1) : UITask(typeof(SouShenPvPUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -93,32 +93,32 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null, Action<bool> p3 = null)
 	{
-		if (IsPvPFuncOpen(_1: true))
+		if (IsPvPFuncOpen(p1: true))
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SouShenPvPUITask).Name);
-			UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+			UIIntentReturnable p4 = new UIIntentReturnable(p1, typeof(SouShenPvPUITask).Name);
+			UIManager.Instance.StartUITaskWithPrepare(p4, p2, p3: true, p3);
 		}
 	}
 
-	public static bool IsPvPFuncOpen(bool _1 = false)
+	public static bool IsPvPFuncOpen(bool p1 = false)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SouShenPVPFast, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_SouShenPVPFast, out p2))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SouShenPVPFast);
 			}
 			return false;
 		}
-		if (GameStaticVar.gamePlayer._0024vee() == null || GameStaticVar.gamePlayer._0024vee().PVPInfo == null)
+		if (GameStaticVar.gamePlayer._0024DFe() == null || GameStaticVar.gamePlayer._0024DFe().PVPInfo == null)
 		{
 			Debug.LogError("GameStaticVar.gamePlayer.SouShenGuildHallGet() == null || GameStaticVar.gamePlayer.SouShenGuildHallGet().PVPInfo == null");
 			return false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SouShenPvpFast, _1: false))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SouShenPvpFast, p2: false))
 		{
 			return false;
 		}
@@ -147,47 +147,47 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 	{
 		if (!IsPvPFuncOpen())
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SOUSHENPVP_WeekReward, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_SOUSHENPVP_WeekReward, 0);
 			return false;
 		}
-		int  = 0;
-		bool flag = GameStaticVar.gamePlayer._0024KEe(out );
+		int p = 0;
+		bool flag = GameStaticVar.gamePlayer._0024tFe(out p);
 		int dayOfYear = GameStaticVar.playerContext.GetCurrServerTime().StartOfWeek(DayOfWeek.Monday).DayOfYear;
-		int _2 = -1;
-		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_SouShenPVPFast, 0, out _2);
-		bool flag2 = flag || dayOfYear != _2;
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SOUSHENPVP_WeekReward, flag2 ? 1 : 0);
+		int p2 = -1;
+		GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_SouShenPVPFast, 0, out p2);
+		bool flag2 = flag || dayOfYear != p2;
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_SOUSHENPVP_WeekReward, flag2 ? 1 : 0);
 		return flag2;
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom && _1 != null)
+		if (p1 is UIIntentCustom p3 && p2 != null)
 		{
-			SendGetAlterEffectReq(uIIntentCustom, _1);
+			SendGetAlterEffectReq(p3, p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		EnablePipelineStateMask(PipeLineStateMaskType.RefreshData);
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -287,8 +287,8 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 			m_groupIdList.Clear();
 			if (m_alterEffectInfo.CardGroupSelectType == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup)
 			{
-				List<SouShenCardGroupInfo> list = GameStaticVar.gamePlayer._0024AEe().ToList();
-				list.Sort((SouShenCardGroupInfo souShenCardGroupInfo, SouShenCardGroupInfo souShenCardGroupInfo2) => souShenCardGroupInfo.SortId - souShenCardGroupInfo2.SortId);
+				List<SouShenCardGroupInfo> list = GameStaticVar.gamePlayer._0024jFe().ToList();
+				list.Sort((SouShenCardGroupInfo p1, SouShenCardGroupInfo p2) => p1.SortId - p2.SortId);
 				foreach (SouShenCardGroupInfo item in list)
 				{
 					m_groupIdList.Add(item.GroupId);
@@ -322,7 +322,7 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 		{
 			if (!IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ContainCardGroupDetailPanelState) || m_selectedGroupId == 0)
 			{
-				ShowOrHideCardDetailPanel(false, true);
+				ShowOrHideCardDetailPanel(p1: false, p2: true);
 			}
 			else if (m_cardGroupDetailPanelCtrl.gameObject.activeSelf)
 			{
@@ -339,23 +339,23 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 			}
 			if (!IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ContainCardGroupDetailPanelState) || m_selectedGroupId == 0)
 			{
-				ShowOrHideCardDetailPanel(false, false);
+				ShowOrHideCardDetailPanel(p1: false, p2: false);
 			}
 			else if (m_cardGroupDetailPanelCtrl.gameObject.activeSelf)
 			{
 				m_cardGroupDetailPanelCtrl.UpdatePanel(m_alterEffectInfo.CardGroupSelectType, m_selectedGroupId, m_currMode == m_matchingMode);
 			}
-			m_cardGroupListCtrl.ShowOrHidePanel(m_currMode == m_normalMode, _1: false);
+			m_cardGroupListCtrl.ShowOrHidePanel(m_currMode == m_normalMode, p2: false);
 			m_mainCtrl.SetPanelState(m_canMatch, m_currMode != m_normalMode);
 		}
 		if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ShowCardGroupDetail))
 		{
 			m_cardGroupDetailPanelCtrl.UpdatePanel(m_alterEffectInfo.CardGroupSelectType, m_selectedGroupId, m_currMode == m_matchingMode);
-			ShowOrHideCardDetailPanel(true, false);
+			ShowOrHideCardDetailPanel(p1: true, p2: false);
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
@@ -363,8 +363,8 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 	{
 		base.PostUpdateView();
 		int dayOfYear = GameStaticVar.playerContext.GetCurrServerTime().StartOfWeek(DayOfWeek.Monday).DayOfYear;
-		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_SouShenPVPFast, 0);
-		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_SouShenPVPFast, 0, dayOfYear);
+		GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_SouShenPVPFast, 0);
+		GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_SouShenPVPFast, 0, dayOfYear);
 	}
 
 	protected override void OnTick()
@@ -394,7 +394,7 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 			if ((currServerTime - m_startWaitingTime).TotalSeconds >= (double)(configDataSouShenPVPConstInfo.matchWaitMax + 3))
 			{
 				Debug.Log("SouShenPvPUITask match out of max time");
-				OnCancelMatchButtonClick(null, _1: true);
+				OnCancelMatchButtonClick(null, p2: true);
 				return;
 			}
 		}
@@ -410,9 +410,9 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 		{
 			Debug.Log("SouShenPvPUITask.ontick refresh alterEffect");
 			UIIntentCustom intentCustom = m_currIntent as UIIntentCustom;
-			SendGetAlterEffectReq(intentCustom, (bool flag) =>
+			SendGetAlterEffectReq(intentCustom, (bool p1) =>
 			{
-				if (flag)
+				if (p1)
 				{
 					SouShenPVPAlterEffectInfo classParam = intentCustom.GetClassParam<SouShenPVPAlterEffectInfo>(ParamKey_AlterEffectInfo);
 					if (m_alterEffectInfo.EffectId != classParam.EffectId)
@@ -443,7 +443,7 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnBackButtonClick");
 		if (!(m_currMode == m_matchingMode))
@@ -453,11 +453,11 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 		}
 	}
 
-	private void OnWeekFirstRewardButtonClick(UIControllerBase _1)
+	private void OnWeekFirstRewardButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnWeekFirstRewardButtonClick");
-		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024KEe(out _2))
+		int p2 = 0;
+		if (GameStaticVar.gamePlayer._0024tFe(out p2))
 		{
 			SouShenPvpGetWeekRewardNetTask souShenPvpGetWeekRewardNetTask = new SouShenPvpGetWeekRewardNetTask();
 			souShenPvpGetWeekRewardNetTask.EventOnStop += (Task task) =>
@@ -485,17 +485,17 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 					}
 					if (flag)
 					{
-						ShowRewardUITask.StartUITask(souShenPvpGetWeekRewardNetTask2.Rewards, _1: false, () =>
+						ShowRewardUITask.StartUITask(souShenPvpGetWeekRewardNetTask2.Rewards, p2: false, () =>
 						{
 							if (cardsPool.Count > 0)
 							{
-								SouShenLotteryUITask.StartTask(cardsPool, cardsPool, false);
+								SouShenLotteryUITask.StartTask(cardsPool, cardsPool, p3: false);
 							}
 						});
 					}
 					else if (cardsPool.Count > 0)
 					{
-						SouShenLotteryUITask.StartTask(cardsPool, cardsPool, false);
+						SouShenLotteryUITask.StartTask(cardsPool, cardsPool, p3: false);
 					}
 					UpdateRedPoint();
 					EnablePipelineStateMask(PipeLineStateMaskType.RefreshPanel);
@@ -516,7 +516,7 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 		PreviewRewardUITask.StartUITask(m_currIntent, list2);
 	}
 
-	private void OnBattleReportButtonClick(UIControllerBase _1)
+	private void OnBattleReportButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnBattleReportButtonClick");
 		if (m_currIntent is UIIntentReturnable uIIntentReturnable)
@@ -526,20 +526,20 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 		SouShenPVPBattleReportUITask.StartUITask(m_currIntent);
 	}
 
-	private void OnMatchButtonClick(UIControllerBase _1)
+	private void OnMatchButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnMatchButtonClick");
 		if (m_currMode == m_normalMode)
 		{
-			OnStartMatchButtonClick(_1);
+			OnStartMatchButtonClick(p1);
 		}
 		else if (m_currMode == m_matchingMode)
 		{
-			OnCancelMatchButtonClick(_1);
+			OnCancelMatchButtonClick(p1);
 		}
 	}
 
-	private void OnStartMatchButtonClick(UIControllerBase _1)
+	private void OnStartMatchButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnStartMatchButtonClick");
 		if (m_currMode != m_normalMode)
@@ -556,9 +556,9 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 		{
 			Singleton<SouShenLocalDataManager>.Instance.PvpReturnToCamp = uIIntentReturnable.PrevTaskIntent.TargetTaskName != typeof(HallUITask).Name;
 		}
-		int num = ((m_alterEffectInfo.CardGroupSelectType == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup) ? m_selectedGroupId : 0);
-		int num2 = ((m_alterEffectInfo.CardGroupSelectType == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPreCardGroup) ? m_selectedGroupId : 0);
-		SouShenPvpStartMatchNetTask souShenPvpStartMatchNetTask = new SouShenPvpStartMatchNetTask(num, num2, m_alterEffectInfo.EffectId);
+		int p2 = ((m_alterEffectInfo.CardGroupSelectType == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup) ? m_selectedGroupId : 0);
+		int p3 = ((m_alterEffectInfo.CardGroupSelectType == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPreCardGroup) ? m_selectedGroupId : 0);
+		SouShenPvpStartMatchNetTask souShenPvpStartMatchNetTask = new SouShenPvpStartMatchNetTask(p2, p3, m_alterEffectInfo.EffectId);
 		Singleton<SouShenLocalDataManager>.Instance.SavePvpSelectedMatchGroupId(m_alterEffectInfo.CardGroupSelectType, m_selectedGroupId);
 		souShenPvpStartMatchNetTask.EventOnStop += (Task task) =>
 		{
@@ -569,7 +569,7 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 				Debug.LogError("CommonActivityRankUITask.SendRankingListReq fail");
 				if (souShenPvpStartMatchNetTask2.Result == 13902)
 				{
-					OnCancelMatchButtonClick(null, _1: true);
+					OnCancelMatchButtonClick(null, p2: true);
 				}
 			}
 			else
@@ -588,10 +588,10 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 		souShenPvpStartMatchNetTask.Start();
 	}
 
-	private void OnCancelMatchButtonClick(UIControllerBase _1, bool _1 = false)
+	private void OnCancelMatchButtonClick(UIControllerBase p1, bool p2 = false)
 	{
 		Debug.Log("SouShenPvPUITask.OnEndMatchButtonClick");
-		if (m_currMode != m_matchingMode && !_1)
+		if (m_currMode != m_matchingMode && !p2)
 		{
 			return;
 		}
@@ -615,20 +615,20 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 		souShenPvpStartCancelMatchNetTask.Start();
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SouShenPVPFast);
 	}
 
-	private void OnCardGroupEditButtonClick(UIControllerBase _1)
+	private void OnCardGroupEditButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnCardGroupEditButtonClick");
 		if (CheckNotMatchingMode())
 		{
-			if (!GameStaticVar.gamePlayer._0024uee(out var _2))
+			if (!GameStaticVar.gamePlayer._0024CFe(out var p2))
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p2);
 			}
 			else
 			{
@@ -637,109 +637,109 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 		}
 	}
 
-	private void OnCardGroupItemClick(int _1)
+	private void OnCardGroupItemClick(int p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnCardGroupItemClick");
-		if (m_selectedGroupId != _1 || !m_cardGroupDetailPanelCtrl.gameObject.activeSelf)
+		if (m_selectedGroupId != p1 || !m_cardGroupDetailPanelCtrl.gameObject.activeSelf)
 		{
-			m_selectedGroupId = _1;
+			m_selectedGroupId = p1;
 			EnablePipelineStateMask(PipeLineStateMaskType.ShowCardGroupDetail);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnCardGroupPanelCardItemClick(int _1)
+	private void OnCardGroupPanelCardItemClick(int p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnCardGroupPanelCardItemClick");
 	}
 
-	private void OnCardGroupPanelCardDetailButtonClick(int _1)
+	private void OnCardGroupPanelCardDetailButtonClick(int p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnCardGroupPanelCardDetailButtonClick");
-		int num = 0;
+		int p2 = 0;
 		if (m_alterEffectInfo.CardGroupSelectType == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup)
 		{
-			num = m_selectedGroupId;
+			p2 = m_selectedGroupId;
 		}
 		else
 		{
 			ConfigDataSouShenMonsterRefinerNPCInfo configDataSouShenMonsterRefinerNPCInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerNPCInfo(m_selectedGroupId);
 			foreach (int item in ConfigDataLoader.Instance.GetConfigDataSouShenNPCCardGroupInfo(configDataSouShenMonsterRefinerNPCInfo.NPCCardGroupId).CharCardsInfo)
 			{
-				if (ConfigDataLoader.Instance.GetConfigDataSouShenNPCCardGroupCharInfo(item).CardId == _1)
+				if (ConfigDataLoader.Instance.GetConfigDataSouShenNPCCardGroupCharInfo(item).CardId == p1)
 				{
-					num = item;
+					p2 = item;
 				}
 			}
 		}
 		bool flag = m_alterEffectInfo.CardGroupSelectType != SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup;
-		SouShenCardDetailUITask.StartUITask(m_currIntent, num, _1, _1: false, _1: false, flag && CheckNotMatchingMode());
+		SouShenCardDetailUITask.StartUITask(m_currIntent, p2, p1, p4: false, p5: false, flag && CheckNotMatchingMode());
 		EnablePipelineStateMask(PipeLineStateMaskType.ContainCardGroupDetailPanelState);
 	}
 
-	private void OnCardGroupPanelDescButtonClick(UIControllerBase _1)
+	private void OnCardGroupPanelDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnCardGroupPanelDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SouShenCardGroup);
 	}
 
-	private void OnCardGroupPanelEditButtonClick(UIControllerBase _1)
+	private void OnCardGroupPanelEditButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnCardGroupPanelEditButtonClick");
 		if (CheckNotMatchingMode())
 		{
-			SouShenCardGroupEditUITask.StartUITask(m_currIntent, m_selectedGroupId, false);
+			SouShenCardGroupEditUITask.StartUITask(m_currIntent, m_selectedGroupId, p3: false);
 			EnablePipelineStateMask(PipeLineStateMaskType.ContainCardGroupDetailPanelState);
 		}
 	}
 
-	private void OnCardGroupPanelOverviewButtonClick(UIControllerBase _1)
+	private void OnCardGroupPanelOverviewButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnCardGroupPanelOverviewButtonClick");
-		m_cardGroupDetailPanelCtrl.ShowOrHidePreviewPanel(true, false);
+		m_cardGroupDetailPanelCtrl.ShowOrHidePreviewPanel(p1: true, p2: false);
 	}
 
-	private void OnCardGroupListShowButtonClick(UIControllerBase _1)
+	private void OnCardGroupListShowButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnCardGroupListShowButtonClick");
-		m_cardGroupListCtrl.ShowOrHidePanel(true, false);
+		m_cardGroupListCtrl.ShowOrHidePanel(p1: true, p2: false);
 	}
 
-	private void OnCardGroupListCloseButtonClick(UIControllerBase _1)
+	private void OnCardGroupListCloseButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnCardGroupListCloseButtonClick");
 		if (!(m_currMode == m_normalMode))
 		{
-			m_cardGroupListCtrl.ShowOrHidePanel(false, false);
+			m_cardGroupListCtrl.ShowOrHidePanel(p1: false, p2: false);
 		}
 	}
 
-	private void OnSkillDetailLinkClick(string _1, string _1)
+	private void OnSkillDetailLinkClick(string p1, string p2)
 	{
 		Debug.Log("SouShenPvPUITask.OnSkillDetailLinkClick");
-		if (_1.Equals("skill"))
+		if (p1.Equals("skill"))
 		{
-			int num = int.Parse(_1);
-			SkillTypeEnum skillTypeEnum = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(num) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
-			m_mainCtrl.ShowSkillDesc(num, skillTypeEnum);
+			int p3 = int.Parse(p2);
+			SkillTypeEnum p4 = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(p3) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
+			m_mainCtrl.ShowSkillDesc(p3, p4);
 		}
-		else if (_1.Equals("buff"))
+		else if (p1.Equals("buff"))
 		{
-			int num2 = int.Parse(_1);
-			m_mainCtrl.ShowBufDesc(num2);
+			int p5 = int.Parse(p2);
+			m_mainCtrl.ShowBufDesc(p5);
 		}
 	}
 
-	private void OnCardDetailPanelCloseButtonClick(UIControllerBase _1)
+	private void OnCardDetailPanelCloseButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenPvPUITask.OnCardDeatilPanelCloseButtonClick");
-		ShowOrHideCardDetailPanel(false, false);
+		ShowOrHideCardDetailPanel(p1: false, p2: false);
 	}
 
-	private void ShowOrHideCardDetailPanel(bool _1, bool _1)
+	private void ShowOrHideCardDetailPanel(bool p1, bool p2)
 	{
-		m_cardGroupDetailPanelCtrl.ShowOrHidePanel(_1, _1);
-		m_cardGroupListCtrl.SetSelectItemPopState(_1, m_selectedGroupId);
+		m_cardGroupDetailPanelCtrl.ShowOrHidePanel(p1, p2);
+		m_cardGroupListCtrl.SetSelectItemPopState(p1, m_selectedGroupId);
 	}
 
 	private bool CheckNotMatchingMode()
@@ -751,7 +751,7 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 		return true;
 	}
 
-	public void SendGetAlterEffectReq(UIIntentCustom _1, Action<bool> _1 = null)
+	public void SendGetAlterEffectReq(UIIntentCustom p1, Action<bool> p2 = null)
 	{
 		bool result = true;
 		SouShenPvpGetAlterEffectNetTask souShenPvpGetAlterEffectNetTask = new SouShenPvpGetAlterEffectNetTask();
@@ -769,20 +769,20 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 				result = false;
 				Debug.LogError("SouShenPvpGetAlterEffectNetTask Result == Ok EffectInfo == null");
 			}
-			_1.SetParam(ParamKey_AlterEffectInfo, souShenPvpGetAlterEffectNetTask2.EffectInfo);
-			if (_1 != null)
+			p1.SetParam(ParamKey_AlterEffectInfo, souShenPvpGetAlterEffectNetTask2.EffectInfo);
+			if (p2 != null)
 			{
-				_1(result);
+				p2(result);
 			}
 		};
 		souShenPvpGetAlterEffectNetTask.Start();
 	}
 
-	private void OnSouShenPvPMatchingResultNtf(int _1, int _1, ulong _1)
+	private void OnSouShenPvPMatchingResultNtf(int p1, int p2, ulong p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 			EnablePipelineStateMask(PipeLineStateMaskType.SwitchMode);
 			m_currMode = m_normalMode;
 			StartUpdatePipeLine();
@@ -794,9 +794,9 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 		m_cardGroupListCtrl.SetSelectItemPopState(m_cardGroupDetailPanelCtrl.gameObject.activeSelf, m_selectedGroupId);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_alterEffectInfo = uIIntentCustom.GetClassParam<SouShenPVPAlterEffectInfo>(ParamKey_AlterEffectInfo);
 		}
@@ -808,23 +808,23 @@ public class SouShenPvPUITask(string _1) : UITask(typeof(SouShenPvPUITask).Name)
 	private void RegisterNetEvent()
 	{
 		m_playerContext.EventOnSouShenPvPMatchingResultNtf += OnSouShenPvPMatchingResultNtf;
-		Singleton<EventManager>.Instance._0024qNb(EventID.Hall_CharacterCardSkillChange, OnCharacterCardSkillChange);
+		Singleton<EventManager>.Instance._0024wob(EventID.Hall_CharacterCardSkillChange, OnCharacterCardSkillChange);
 	}
 
 	private void UnRegisterNetEvent()
 	{
 		m_playerContext.EventOnSouShenPvPMatchingResultNtf -= OnSouShenPvPMatchingResultNtf;
-		Singleton<EventManager>.Instance._0024SNb(EventID.Hall_CharacterCardSkillChange, OnCharacterCardSkillChange);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Hall_CharacterCardSkillChange, OnCharacterCardSkillChange);
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
 	private void HandleUIAudio()

@@ -56,57 +56,57 @@ public class BattleCTriditionalStyleBufSelectUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true, bool _1 = false)
+	public UIProcess CreateUIProcess(bool p1 = true, bool p2 = false)
 	{
 		CommonUIStateController panelState = m_panelState;
-		string text;
-		if (_1)
+		string p3;
+		if (p1)
 		{
-			text = (_1 ? "Show" : "Show2");
+			p3 = (p2 ? "Show" : "Show2");
 		}
 		else
 		{
-			text = "Close";
+			p3 = "Close";
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(panelState, text, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(panelState, p3, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdatePanel(int _1, List<int> _1)
+	public void UpdatePanel(int p1, List<int> p2)
 	{
-		int num = _1?.Count ?? 0;
-		if (num == 0 || !_1.Contains(SelectBufId))
+		int num = p2?.Count ?? 0;
+		if (num == 0 || !p2.Contains(SelectBufId))
 		{
 			SelectBufId = 0;
 		}
 		SetSelectId(SelectBufId);
-		m_lv1.text = (_1 - 1).ToString();
-		m_lv2.text = _1.ToString();
+		m_lv1.text = (p1 - 1).ToString();
+		m_lv2.text = p1.ToString();
 		for (int i = 0; i < m_bufList.Count; i++)
 		{
 			m_bufList.get_Item(i).gameObject.SetActive(i < num);
 			if (i < num)
 			{
-				int num2 = _1.get_Item(i);
-				m_bufList.get_Item(i).UpdateItem(num2, BattleCTriditionalStyleBufBagUITask.GetRelateBufId(_1, num2));
+				int num2 = p2.get_Item(i);
+				m_bufList.get_Item(i).UpdateItem(num2, BattleCTriditionalStyleBufBagUITask.GetRelateBufId(p2, num2));
 				m_bufList.get_Item(i).UpdateSelect(SelectBufId);
 			}
 		}
 	}
 
-	private void OnSelectBuf(int _1)
+	private void OnSelectBuf(int p1)
 	{
-		SetSelectId(_1);
+		SetSelectId(p1);
 		for (int i = 0; i < m_bufList.Count; i++)
 		{
-			m_bufList.get_Item(i).UpdateSelect(_1);
+			m_bufList.get_Item(i).UpdateSelect(p1);
 		}
 	}
 
-	private void SetSelectId(int _1)
+	private void SetSelectId(int p1)
 	{
-		SelectBufId = _1;
-		m_confirmGray.SetGrayState(_1 == 0);
-		m_confirmBtn.interactable = _1 != 0;
+		SelectBufId = p1;
+		m_confirmGray.SetGrayState(p1 == 0);
+		m_confirmBtn.interactable = p1 != 0;
 	}
 }

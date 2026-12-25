@@ -34,10 +34,10 @@ public class FengShenGiveUpRoundReqNetWork : NetWorkTaskBase<FengShenGiveUpRound
 		}
 	}
 
-	private void OnFengShenGiveUpRoundAck(int _1, FengShenFinalStatisticsInfo _1)
+	private void OnFengShenGiveUpRoundAck(int p1, FengShenFinalStatisticsInfo p2)
 	{
-		m_result = _1;
-		RoundStaticInfo = _1;
+		m_result = p1;
+		RoundStaticInfo = p2;
 		OnTransactionComplete();
 	}
 }

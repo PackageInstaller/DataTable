@@ -129,16 +129,16 @@ public sealed class WayPointEventBattleFinishedReq : IMessage<WayPointEventBattl
 	}
 
 	[DebuggerNonUserCode]
-	public WayPointEventBattleFinishedReq(WayPointEventBattleFinishedReq _1)
+	public WayPointEventBattleFinishedReq(WayPointEventBattleFinishedReq p1)
 		: this()
 	{
-		WayPointId_ = _1.WayPointId_;
-		EventId_ = _1.EventId_;
-		SelectIndex_ = _1.SelectIndex_;
-		BattleRecord_ = ((_1.BattleRecord_ != null) ? _1.BattleRecord_.Clone() : null);
-		StatisticsInfo_ = ((_1.StatisticsInfo_ != null) ? _1.StatisticsInfo_.Clone() : null);
-		UseWorldRiftTicket_ = _1.UseWorldRiftTicket_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		WayPointId_ = p1.WayPointId_;
+		EventId_ = p1.EventId_;
+		SelectIndex_ = p1.SelectIndex_;
+		BattleRecord_ = ((p1.BattleRecord_ != null) ? p1.BattleRecord_.Clone() : null);
+		StatisticsInfo_ = ((p1.StatisticsInfo_ != null) ? p1.StatisticsInfo_.Clone() : null);
+		UseWorldRiftTicket_ = p1.UseWorldRiftTicket_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class WayPointEventBattleFinishedReq : IMessage<WayPointEventBattl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as WayPointEventBattleFinishedReq);
+		return Equals(p1 as WayPointEventBattleFinishedReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(WayPointEventBattleFinishedReq _1)
+	public bool Equals(WayPointEventBattleFinishedReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (WayPointId != _1.WayPointId)
+		if (WayPointId != p1.WayPointId)
 		{
 			return false;
 		}
-		if (EventId != _1.EventId)
+		if (EventId != p1.EventId)
 		{
 			return false;
 		}
-		if (SelectIndex != _1.SelectIndex)
+		if (SelectIndex != p1.SelectIndex)
 		{
 			return false;
 		}
-		if (!object.Equals(BattleRecord, _1.BattleRecord))
+		if (!object.Equals(BattleRecord, p1.BattleRecord))
 		{
 			return false;
 		}
-		if (!object.Equals(StatisticsInfo, _1.StatisticsInfo))
+		if (!object.Equals(StatisticsInfo, p1.StatisticsInfo))
 		{
 			return false;
 		}
-		if (UseWorldRiftTicket != _1.UseWorldRiftTicket)
+		if (UseWorldRiftTicket != p1.UseWorldRiftTicket)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class WayPointEventBattleFinishedReq : IMessage<WayPointEventBattl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (WayPointId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(WayPointId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(WayPointId);
 		}
 		if (EventId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EventId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EventId);
 		}
 		if (SelectIndex != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SelectIndex);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SelectIndex);
 		}
 		if (BattleRecord_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(BattleRecord);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(BattleRecord);
 		}
 		if (StatisticsInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(StatisticsInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(StatisticsInfo);
 		}
 		if (UseWorldRiftTicket)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(UseWorldRiftTicket);
+			p1.WriteRawTag(48);
+			p1.WriteBool(UseWorldRiftTicket);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,83 +307,83 @@ public sealed class WayPointEventBattleFinishedReq : IMessage<WayPointEventBattl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(WayPointEventBattleFinishedReq _1)
+	public void MergeFrom(WayPointEventBattleFinishedReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.WayPointId != 0)
+		if (p1.WayPointId != 0)
 		{
-			WayPointId = _1.WayPointId;
+			WayPointId = p1.WayPointId;
 		}
-		if (_1.EventId != 0)
+		if (p1.EventId != 0)
 		{
-			EventId = _1.EventId;
+			EventId = p1.EventId;
 		}
-		if (_1.SelectIndex != 0)
+		if (p1.SelectIndex != 0)
 		{
-			SelectIndex = _1.SelectIndex;
+			SelectIndex = p1.SelectIndex;
 		}
-		if (_1.BattleRecord_ != null)
+		if (p1.BattleRecord_ != null)
 		{
 			if (BattleRecord_ == null)
 			{
 				BattleRecord_ = new ProBattleRecord();
 			}
-			BattleRecord.MergeFrom(_1.BattleRecord);
+			BattleRecord.MergeFrom(p1.BattleRecord);
 		}
-		if (_1.StatisticsInfo_ != null)
+		if (p1.StatisticsInfo_ != null)
 		{
 			if (StatisticsInfo_ == null)
 			{
 				StatisticsInfo_ = new ProBattleStatisticsInfo();
 			}
-			StatisticsInfo.MergeFrom(_1.StatisticsInfo);
+			StatisticsInfo.MergeFrom(p1.StatisticsInfo);
 		}
-		if (_1.UseWorldRiftTicket)
+		if (p1.UseWorldRiftTicket)
 		{
-			UseWorldRiftTicket = _1.UseWorldRiftTicket;
+			UseWorldRiftTicket = p1.UseWorldRiftTicket;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				WayPointId = _1.ReadInt32();
+				WayPointId = p1.ReadInt32();
 				break;
 			case 16u:
-				EventId = _1.ReadInt32();
+				EventId = p1.ReadInt32();
 				break;
 			case 24u:
-				SelectIndex = _1.ReadInt32();
+				SelectIndex = p1.ReadInt32();
 				break;
 			case 34u:
 				if (BattleRecord_ == null)
 				{
 					BattleRecord_ = new ProBattleRecord();
 				}
-				_1.ReadMessage(BattleRecord_);
+				p1.ReadMessage(BattleRecord_);
 				break;
 			case 42u:
 				if (StatisticsInfo_ == null)
 				{
 					StatisticsInfo_ = new ProBattleStatisticsInfo();
 				}
-				_1.ReadMessage(StatisticsInfo_);
+				p1.ReadMessage(StatisticsInfo_);
 				break;
 			case 48u:
-				UseWorldRiftTicket = _1.ReadBool();
+				UseWorldRiftTicket = p1.ReadBool();
 				break;
 			}
 		}

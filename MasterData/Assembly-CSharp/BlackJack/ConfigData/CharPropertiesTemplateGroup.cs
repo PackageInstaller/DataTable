@@ -8,18 +8,18 @@ public class CharPropertiesTemplateGroup
 
 	private readonly List<ConfigDataCharPropertiesTemplate> m_propertiesTemplates = new List<ConfigDataCharPropertiesTemplate>();
 
-	public void Add(ConfigDataCharPropertiesTemplate _1)
+	public void Add(ConfigDataCharPropertiesTemplate p1)
 	{
-		m_propertiesTemplates.Add(_1);
+		m_propertiesTemplates.Add(p1);
 		m_propertiesTemplates.Sort((ConfigDataCharPropertiesTemplate configDataCharPropertiesTemplate, ConfigDataCharPropertiesTemplate configDataCharPropertiesTemplate2) => configDataCharPropertiesTemplate.ID.CompareTo(configDataCharPropertiesTemplate2.ID));
 	}
 
-	public ConfigDataCharPropertiesTemplate GetTemplateByLevel(int _1)
+	public ConfigDataCharPropertiesTemplate GetTemplateByLevel(int p1)
 	{
 		ConfigDataCharPropertiesTemplate configDataCharPropertiesTemplate = null;
 		foreach (ConfigDataCharPropertiesTemplate propertiesTemplate in m_propertiesTemplates)
 		{
-			if (_1 >= propertiesTemplate.StartLevel)
+			if (p1 >= propertiesTemplate.StartLevel)
 			{
 				configDataCharPropertiesTemplate = propertiesTemplate;
 			}

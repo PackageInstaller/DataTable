@@ -8,11 +8,11 @@ public class PVPLobbyBuildTeamItemUIController : PeakArenaBuildTeamItemUIControl
 	[AutoBind("./ForbiddenTip", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_forbiddenTipObj;
 
-	public void UpdateForbidden(bool _1 = true)
+	public void UpdateForbidden(bool p1 = true)
 	{
-		if (!_1)
+		if (!p1)
 		{
-			m_forbiddenTipObj.SetActiveSafely(_1: false);
+			m_forbiddenTipObj.SetActiveSafely(p2: false);
 		}
 		else
 		{

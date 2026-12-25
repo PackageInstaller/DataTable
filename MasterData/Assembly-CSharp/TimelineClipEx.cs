@@ -12,9 +12,9 @@ public abstract class TimelineClipEx : PlayableAsset, ITimelineClipAsset
 
 	public virtual ClipCaps clipCaps => ClipCaps.None;
 
-	public void Init(TimelineTrackEx _1)
+	public void Init(TimelineTrackEx p1)
 	{
-		m_track = _1;
+		m_track = p1;
 		OnInit();
 		m_isInitialized = true;
 	}
@@ -25,10 +25,10 @@ public abstract class TimelineClipEx : PlayableAsset, ITimelineClipAsset
 }
 public class TimelineClipEx<T> : TimelineClipEx where T : TimelineBehaviourEx, new()
 {
-	public override Playable CreatePlayable(PlayableGraph _1, GameObject _1)
+	public override Playable CreatePlayable(PlayableGraph p1, GameObject p2)
 	{
 		T val = new T();
 		val.Init(this);
-		return ScriptPlayable<T>.Create(_1, val);
+		return ScriptPlayable<T>.Create(p1, val);
 	}
 }

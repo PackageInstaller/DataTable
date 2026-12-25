@@ -74,8 +74,8 @@ public class RiftMapItemBaseController : RollScrollItem
 				return null;
 			}
 			ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(m_msectionBehavieInfo.m_sectionId);
-			RiftChapterBehavieInfo riftChapterBehavieInfo = projectUPlayerContext.GamePlayer._0024RZd(configDataRiftSectionInfo.ChapterInfo.ID);
-			return RiftUtils.GetRiftSectionInfo(m_msectionBehavieInfo.m_sectionId, riftChapterBehavieInfo);
+			RiftChapterBehavieInfo p = projectUPlayerContext.GamePlayer._0024TAD(configDataRiftSectionInfo.ChapterInfo.ID);
+			return RiftUtils.GetRiftSectionInfo(m_msectionBehavieInfo.m_sectionId, p);
 		}
 		set
 		{
@@ -87,11 +87,11 @@ public class RiftMapItemBaseController : RollScrollItem
 
 	public event Action<RiftMapItemBaseController> EventOnItemSelect;
 
-	public virtual void Initialize(ConfigDataRiftSectionInfo _1, int _1, RiftSectionBehavieInfo _1 = null)
+	public virtual void Initialize(ConfigDataRiftSectionInfo p1, int p2, RiftSectionBehavieInfo p3 = null)
 	{
-		m_info = _1;
-		m_index = _1;
-		m_sectionBehavieInfo = _1;
+		m_info = p1;
+		m_index = p2;
+		m_sectionBehavieInfo = p3;
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -101,7 +101,7 @@ public class RiftMapItemBaseController : RollScrollItem
 		gameObject.GetOrAddComponent<DragRollScrollView>();
 	}
 
-	protected void ShowDropItems(int _1)
+	protected void ShowDropItems(int p1)
 	{
 	}
 
@@ -113,17 +113,17 @@ public class RiftMapItemBaseController : RollScrollItem
 		}
 	}
 
-	public void SetSelectActive(bool _1)
+	public void SetSelectActive(bool p1)
 	{
 	}
 
-	public override void SetSelectState(bool _1)
+	public override void SetSelectState(bool p1)
 	{
-		if (m_isCenter != _1)
+		if (m_isCenter != p1)
 		{
-			m_isCenter = _1;
-			SetSelectActive(_1);
-			if (_1 && EventOnItemSelect != null)
+			m_isCenter = p1;
+			SetSelectActive(p1);
+			if (p1 && EventOnItemSelect != null)
 			{
 				EventOnItemSelect(this);
 			}
@@ -136,13 +136,13 @@ public class RiftMapItemBaseController : RollScrollItem
 		RiftSectionContentType sectionContentType = m_info.SectionContentType;
 		if (!m_sectionBehavieInfo.m_isUnlock)
 		{
-			string text = (IsMainBattle(m_info) ? "None" : "EncounterGrey");
-			m_levelTagUIState.SetToUIStateExtra(text, true);
+			string p = (IsMainBattle(m_info) ? "None" : "EncounterGrey");
+			m_levelTagUIState.SetToUIStateExtra(p, p2: true);
 			return;
 		}
 		if (sectionBehavieType == RiftSectionBehavieType.RiftSectionBehavieType_Hide)
 		{
-			m_levelTagUIState.SetToUIStateExtra("Mystery", true);
+			m_levelTagUIState.SetToUIStateExtra("Mystery", p2: true);
 			return;
 		}
 		if (sectionContentType != RiftSectionContentType.RiftSectionContentType_Dialog)
@@ -152,45 +152,45 @@ public class RiftMapItemBaseController : RollScrollItem
 			case RiftSectionBehavieType.RiftSectionBehavieType_Show:
 				break;
 			case RiftSectionBehavieType.RiftSectionBehavieType_Scenario:
-				m_levelTagUIState.SetToUIStateExtra("None", true);
+				m_levelTagUIState.SetToUIStateExtra("None", p2: true);
 				return;
 			case RiftSectionBehavieType.RiftSectionBehavieType_Event:
-				m_levelTagUIState.SetToUIStateExtra("Encounter", true);
+				m_levelTagUIState.SetToUIStateExtra("Encounter", p2: true);
 				return;
 			default:
 				return;
 			}
 		}
-		m_levelTagUIState.SetToUIStateExtra("Story", true);
+		m_levelTagUIState.SetToUIStateExtra("Story", p2: true);
 	}
 
 	protected void UpdatePanelState()
 	{
 		if (!m_sectionBehavieInfo.m_isUnlock)
 		{
-			m_itemUIState.SetToUIStateExtra("Lock", true);
+			m_itemUIState.SetToUIStateExtra("Lock", p2: true);
 			if (m_sectionBehavieInfo.m_isCompleted)
 			{
-				m_clearObj.SetActiveSafely(_1: true);
+				m_clearObj.SetActiveSafely(p2: true);
 			}
 		}
 		else if (!m_sectionBehavieInfo.m_isCompleted)
 		{
-			m_itemUIState.SetToUIStateExtra("New", true);
+			m_itemUIState.SetToUIStateExtra("New", p2: true);
 		}
 		else if (IsPrefectComplete())
 		{
-			m_itemUIState.SetToUIStateExtra("Good", true);
+			m_itemUIState.SetToUIStateExtra("Good", p2: true);
 		}
 		else
 		{
-			m_itemUIState.SetToUIStateExtra("Clear", true);
+			m_itemUIState.SetToUIStateExtra("Clear", p2: true);
 		}
 	}
 
-	protected void ShowStarGroup(bool _1, int _1)
+	protected void ShowStarGroup(bool p1, int p2)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			UIUtility.SetGameObjectChildrenActive(m_starGroup, 0);
 			return;
@@ -199,9 +199,9 @@ public class RiftMapItemBaseController : RollScrollItem
 		for (int i = 0; i < childCount; i++)
 		{
 			GameObject gameObject = m_starGroup.transform.GetChild(i).gameObject;
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 			CommonUIStateController component = gameObject.GetComponent<CommonUIStateController>();
-			if (i < _1)
+			if (i < p2)
 			{
 				component.SetToUIStateExtra("Normal");
 			}
@@ -234,11 +234,11 @@ public class RiftMapItemBaseController : RollScrollItem
 		return false;
 	}
 
-	public bool IsMainBattle(ConfigDataRiftSectionInfo _1)
+	public bool IsMainBattle(ConfigDataRiftSectionInfo p1)
 	{
-		if (_1 != null && _1.SectionBehavieType == RiftSectionBehavieType.RiftSectionBehavieType_Scenario)
+		if (p1 != null && p1.SectionBehavieType == RiftSectionBehavieType.RiftSectionBehavieType_Scenario)
 		{
-			return _1.SectionContentType == RiftSectionContentType.RiftSectionContentType_Battle;
+			return p1.SectionContentType == RiftSectionContentType.RiftSectionContentType_Battle;
 		}
 		return false;
 	}

@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class FengShenMapEventInfo
 {
 	[CompilerGenerated]
-	private int _0024aFA;
+	private int _0024sFA;
 
 	[CompilerGenerated]
-	private int _0024AFA;
+	private int _0024SFA;
 
 	[CompilerGenerated]
-	private bool _0024bFA;
+	private bool _0024tFA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024aFA;
+			return _0024sFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aFA = value;
+			_0024sFA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class FengShenMapEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AFA;
+			return _0024SFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AFA = value;
+			_0024SFA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class FengShenMapEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bFA;
+			return _0024tFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bFA = value;
+			_0024tFA = value;
 		}
 	}
 }

@@ -16,10 +16,10 @@ public class MoziRoadStoryBattleFinishNetTask : BattleFinishedNetTask
 
 	public List<BagItem> TreasureBoxRewards { get; private set; }
 
-	public MoziRoadStoryBattleFinishNetTask(int _1, BattleRecord _1)
+	public MoziRoadStoryBattleFinishNetTask(int p1, BattleRecord p2)
 	{
-		m_levelId = _1;
-		m_record = _1;
+		m_levelId = p1;
+		m_record = p2;
 		m_autoRetry = true;
 	}
 
@@ -40,12 +40,12 @@ public class MoziRoadStoryBattleFinishNetTask : BattleFinishedNetTask
 		m_playerContext.EventOnMotseStoryBattleFinish -= OnStoryBattleFinishAck;
 	}
 
-	private void OnStoryBattleFinishAck(int _1, int _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1)
+	private void OnStoryBattleFinishAck(int p1, int p2, List<BagItem> p3, List<BagItem> p4, List<BagItem> p5)
 	{
-		Result = _1;
-		Rewards = _1;
-		AchievementRewards = _1;
-		TreasureBoxRewards = _1;
+		Result = p1;
+		Rewards = p3;
+		AchievementRewards = p4;
+		TreasureBoxRewards = p5;
 		OnTransactionComplete();
 	}
 }

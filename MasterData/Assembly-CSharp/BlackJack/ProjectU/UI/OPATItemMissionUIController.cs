@@ -50,7 +50,7 @@ public class OPATItemMissionUIController : MonoBehaviour
 			{
 				return null;
 			}
-			return projectUPlayerContext.GamePlayer._0024vYD(ActivityInstanceId);
+			return projectUPlayerContext.GamePlayer._0024xZD(ActivityInstanceId);
 		}
 	}
 
@@ -75,50 +75,50 @@ public class OPATItemMissionUIController : MonoBehaviour
 		}
 	}
 
-	public void SetInfo(ILBOperationalActivityBase _1, ActivityParam _1, Action<ILBOperationalActivityBase, ActivityParam> _1)
+	public void SetInfo(ILBOperationalActivityBase p1, ActivityParam p2, Action<ILBOperationalActivityBase, ActivityParam> p3)
 	{
-		if (_1 != null && _1 != null)
+		if (p1 != null && p2 != null)
 		{
-			m_itemMissionInfo = _1;
-			ActivityInstanceId = _1._0024PIe();
-			m_onPanelItemClickCb = _1;
-			string missionUIState = OperateActivityUIUtil.GetMissionUIState(_1);
+			m_itemMissionInfo = p2;
+			ActivityInstanceId = p1._0024Eke();
+			m_onPanelItemClickCb = p3;
+			string missionUIState = OperateActivityUIUtil.GetMissionUIState(p1);
 			if (!string.IsNullOrEmpty(missionUIState))
 			{
 				m_itemCtrl.SetToUIStateExtra(missionUIState);
 			}
-			OperateActivityUIUtil.SetItemGroup(m_itemGroup, _1, _1);
-			bool flag = OperateActivityUIUtil.CanMissionGetReward(_1, _1);
-			bool flag2 = OperateActivityUIUtil.GetMissionStatus(_1, _1) == OperationalActivityMissionStatus.GetReward;
-			bool flag3 = OperateActivityUIUtil.CanMissionRewardSelect(_1, _1);
-			string text;
+			OperateActivityUIUtil.SetItemGroup(m_itemGroup, p1, p2);
+			bool flag = OperateActivityUIUtil.CanMissionGetReward(p1, p2);
+			bool flag2 = OperateActivityUIUtil.GetMissionStatus(p1, p2) == OperationalActivityMissionStatus.GetReward;
+			bool flag3 = OperateActivityUIUtil.CanMissionRewardSelect(p1, p2);
+			string p4;
 			if (flag2)
 			{
-				text = "Got";
+				p4 = "Got";
 			}
 			else if (flag3)
 			{
-				text = "SelectReward";
+				p4 = "SelectReward";
 			}
 			else
 			{
-				text = (flag ? "Normal" : "CountText");
+				p4 = (flag ? "Normal" : "CountText");
 			}
 			m_button.GetComponent<Button>().interactable = (flag | flag3) && !flag2;
-			m_buttonCtrl.SetToUIStateExtra(text);
-			float num = OperateActivityUIUtil.GetMissionProgress(_1, _1);
-			num = ((_1._0024qIe() == OperationalActivityType.OperationalActivityType_RechargeRebates) ? (num / 100f) : num);
-			float num2 = _1.P1;
-			num2 = ((_1._0024qIe() == OperationalActivityType.OperationalActivityType_RechargeRebates) ? (num2 / 100f) : num2);
+			m_buttonCtrl.SetToUIStateExtra(p4);
+			float num = OperateActivityUIUtil.GetMissionProgress(p1, p2);
+			num = ((p1._0024fke() == OperationalActivityType.OperationalActivityType_RechargeRebates) ? (num / 100f) : num);
+			float num2 = p2.P1;
+			num2 = ((p1._0024fke() == OperationalActivityType.OperationalActivityType_RechargeRebates) ? (num2 / 100f) : num2);
 			m_contentText.text = $"(<color=#FF0000FF>{num}</color>/{num2})";
-			m_textR.SetActiveSafely(_1._0024qIe() == OperationalActivityType.OperationalActivityType_RechargeRebates);
-			m_textL.SetActiveSafely(_1._0024qIe() == OperationalActivityType.OperationalActivityType_PlayerLevelUp);
+			m_textR.SetActiveSafely(p1._0024fke() == OperationalActivityType.OperationalActivityType_RechargeRebates);
+			m_textL.SetActiveSafely(p1._0024fke() == OperationalActivityType.OperationalActivityType_PlayerLevelUp);
 			Text titleRText = m_titleRText;
-			string text2 = (m_titleLText.text = OperateActivityUIUtil.GetMissionItemText(_1, _1));
-			titleRText.text = text2;
+			string text = (m_titleLText.text = OperateActivityUIUtil.GetMissionItemText(p1, p2));
+			titleRText.text = text;
 			Text valueRText = m_valueRText;
-			text2 = (m_valueLText.text = OperateActivityUIUtil.GetMissionItemText2(_1, _1));
-			valueRText.text = text2;
+			text = (m_valueLText.text = OperateActivityUIUtil.GetMissionItemText2(p1, p2));
+			valueRText.text = text;
 		}
 	}
 

@@ -68,39 +68,39 @@ public class DramaParamContext : MonoBehaviour
 
 	public S_MonoObjectListDictionary mMonoObjectListDictionary = new S_MonoObjectListDictionary();
 
-	public void SetCtx(DramaBase _1)
+	public void SetCtx(DramaBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		foreach (KeyValuePair<string, int> mInt in mIntList)
 		{
-			_1.Set(mInt.Key, mInt.Value);
+			p1.Set(mInt.Key, mInt.Value);
 		}
 		foreach (KeyValuePair<string, float> mFloat in mFloatList)
 		{
-			_1.Set(mFloat.Key, mFloat.Value);
+			p1.Set(mFloat.Key, mFloat.Value);
 		}
 		foreach (KeyValuePair<string, string> mString in mStringList)
 		{
-			_1.Set(mString.Key, mString.Value);
+			p1.Set(mString.Key, mString.Value);
 		}
 		foreach (KeyValuePair<string, bool> mBool in mBoolList)
 		{
-			_1.Set(mBool.Key, mBool.Value);
+			p1.Set(mBool.Key, mBool.Value);
 		}
 		foreach (KeyValuePair<string, Vector3> mVector in mVector3List)
 		{
-			_1.Set(mVector.Key, mVector.Value);
+			p1.Set(mVector.Key, mVector.Value);
 		}
 		foreach (KeyValuePair<string, GameObject> mGameObject in mGameObjectList)
 		{
-			_1.Set(mGameObject.Key, mGameObject.Value);
+			p1.Set(mGameObject.Key, mGameObject.Value);
 		}
 		foreach (KeyValuePair<string, MonoList> item in mMonoObjectListDictionary)
 		{
-			_1.Set(item.Key, item.Value);
+			p1.Set(item.Key, item.Value);
 		}
 	}
 
@@ -115,102 +115,102 @@ public class DramaParamContext : MonoBehaviour
 		mMonoObjectListDictionary.Clear();
 	}
 
-	public float GetFloat(string _1)
+	public float GetFloat(string p1)
 	{
-		if (mFloatList.ContainsKey(_1))
+		if (mFloatList.ContainsKey(p1))
 		{
-			return mFloatList[_1];
+			return mFloatList[p1];
 		}
 		return 0f;
 	}
 
-	public void SetFloat(string _1, float _1)
+	public void SetFloat(string p1, float p2)
 	{
-		mFloatList[_1] = _1;
+		mFloatList[p1] = p2;
 	}
 
-	public int GetInt(string _1)
+	public int GetInt(string p1)
 	{
-		if (mIntList.ContainsKey(_1))
+		if (mIntList.ContainsKey(p1))
 		{
-			return mIntList[_1];
+			return mIntList[p1];
 		}
 		return 0;
 	}
 
-	public void SetInt(string _1, int _1)
+	public void SetInt(string p1, int p2)
 	{
-		mIntList[_1] = _1;
+		mIntList[p1] = p2;
 	}
 
-	public string GetString(string _1)
+	public string GetString(string p1)
 	{
-		if (mStringList.ContainsKey(_1))
+		if (mStringList.ContainsKey(p1))
 		{
-			return mStringList[_1];
+			return mStringList[p1];
 		}
 		return "";
 	}
 
-	public void SetString(string _1, string _1)
+	public void SetString(string p1, string p2)
 	{
-		mStringList[_1] = _1;
+		mStringList[p1] = p2;
 	}
 
-	public bool GetBool(string _1)
+	public bool GetBool(string p1)
 	{
-		if (mBoolList.ContainsKey(_1))
+		if (mBoolList.ContainsKey(p1))
 		{
-			return mBoolList[_1];
+			return mBoolList[p1];
 		}
 		return false;
 	}
 
-	public void SetBool(string _1, bool _1)
+	public void SetBool(string p1, bool p2)
 	{
-		mBoolList[_1] = _1;
+		mBoolList[p1] = p2;
 	}
 
-	public Vector3 GetVector3(string _1)
+	public Vector3 GetVector3(string p1)
 	{
-		if (mVector3List.ContainsKey(_1))
+		if (mVector3List.ContainsKey(p1))
 		{
-			return mVector3List[_1];
+			return mVector3List[p1];
 		}
 		return Vector3.zero;
 	}
 
-	public void SetVector3(string _1, Vector3 _1)
+	public void SetVector3(string p1, Vector3 p2)
 	{
-		mVector3List[_1] = _1;
+		mVector3List[p1] = p2;
 	}
 
-	public GameObject GetGameObject(string _1)
+	public GameObject GetGameObject(string p1)
 	{
-		if (mGameObjectList.ContainsKey(_1))
+		if (mGameObjectList.ContainsKey(p1))
 		{
-			return mGameObjectList[_1];
+			return mGameObjectList[p1];
 		}
 		return null;
 	}
 
-	public void SetGameObject(string _1, GameObject _1)
+	public void SetGameObject(string p1, GameObject p2)
 	{
-		mGameObjectList[_1] = _1;
+		mGameObjectList[p1] = p2;
 	}
 
-	public List<MonoBehaviour> GetGameObjectList(string _1)
+	public List<MonoBehaviour> GetGameObjectList(string p1)
 	{
-		if (mMonoObjectListDictionary.ContainsKey(_1))
+		if (mMonoObjectListDictionary.ContainsKey(p1))
 		{
-			return mMonoObjectListDictionary[_1].mMonoBehaviours;
+			return mMonoObjectListDictionary[p1].mMonoBehaviours;
 		}
-		mMonoObjectListDictionary.Add(_1, new MonoList());
-		return mMonoObjectListDictionary[_1].mMonoBehaviours;
+		mMonoObjectListDictionary.Add(p1, new MonoList());
+		return mMonoObjectListDictionary[p1].mMonoBehaviours;
 	}
 
-	public void SetGameObjectList(string _1, MonoList _1)
+	public void SetGameObjectList(string p1, MonoList p2)
 	{
-		mMonoObjectListDictionary[_1] = _1;
+		mMonoObjectListDictionary[p1] = p2;
 	}
 }

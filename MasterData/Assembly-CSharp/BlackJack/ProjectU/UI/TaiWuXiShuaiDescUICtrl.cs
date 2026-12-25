@@ -83,91 +83,91 @@ public sealed class TaiWuXiShuaiDescUICtrl : UIControllerBase
 		}
 	}
 
-	public void Show(TaiWuXiShuaiCricketInfo _1, GameObject _1)
+	public void Show(TaiWuXiShuaiCricketInfo p1, GameObject p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			if ((object)m_cricketSpine == null)
 			{
 				m_cricketSpine = TaiWuXiShuaiUIUtility.SpawnOrDeSpawnCricketSpine(m_spineParent);
 			}
-			m_nameText.text = TaiWuXiShuaiUIUtility.GetCricketName(_1);
-			SetGradeInfo(_1.Grade);
-			m_qualityState.SetToUIStateExtra(TaiWuXiShuaiUIUtility.GetCricketQualityStateName(_1.Grade));
-			m_descText.text = GetCricketPoemText(_1);
-			if (m_cricketSpine.SetData(_1))
+			m_nameText.text = TaiWuXiShuaiUIUtility.GetCricketName(p1);
+			SetGradeInfo(p1.Grade);
+			m_qualityState.SetToUIStateExtra(TaiWuXiShuaiUIUtility.GetCricketQualityStateName(p1.Grade));
+			m_descText.text = GetCricketPoemText(p1);
+			if (m_cricketSpine.SetData(p1))
 			{
 				m_cricketSpine.PlayIdle();
 			}
-			if (TaiWuXiShuaiHelper.Instance._0024PJc(_1, out var _2, out var _))
+			if (TaiWuXiShuaiHelper.Instance._0024DKc(p1, out var p3, out var _))
 			{
-				SetPropertyValues(_2.Core);
+				SetPropertyValues(p3.Core);
 			}
 			else
 			{
 				SetPropertyValues(null);
 			}
 			Canvas.ForceUpdateCanvases();
-			if (_1 != null)
+			if (p2 != null)
 			{
-				m_positionAdjust.AdjustPosition(_1);
+				m_positionAdjust.AdjustPosition(p2);
 			}
 		}
 	}
 
-	private void SetPropertyValues(TaiWuXiShuaiBattleCore? _1)
+	private void SetPropertyValues(TaiWuXiShuaiBattleCore? p1)
 	{
-		m_hpText.text = (_1.HasValue ? _1.Value.Hp.ToString() : "-");
-		m_vigorText.text = (_1.HasValue ? _1.Value.Vigor.ToString() : "-");
-		m_biteText.text = (_1.HasValue ? _1.Value.Bite.ToString() : "-");
-		m_spText.text = (_1.HasValue ? _1.Value.Sp.ToString() : "-");
-		m_strengthText.text = (_1.HasValue ? _1.Value.Strength.ToString() : "-");
+		m_hpText.text = (p1.HasValue ? p1.Value.Hp.ToString() : "-");
+		m_vigorText.text = (p1.HasValue ? p1.Value.Vigor.ToString() : "-");
+		m_biteText.text = (p1.HasValue ? p1.Value.Bite.ToString() : "-");
+		m_spText.text = (p1.HasValue ? p1.Value.Sp.ToString() : "-");
+		m_strengthText.text = (p1.HasValue ? p1.Value.Strength.ToString() : "-");
 	}
 
-	private void SetGradeInfo(int _1)
+	private void SetGradeInfo(int p1)
 	{
-		ConfigDataTaiWuXiShuaiIGradeInfo configDataTaiWuXiShuaiIGradeInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiIGradeInfo(_1);
+		ConfigDataTaiWuXiShuaiIGradeInfo configDataTaiWuXiShuaiIGradeInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiIGradeInfo(p1);
 		m_titleText.text = ((configDataTaiWuXiShuaiIGradeInfo == null) ? string.Empty : configDataTaiWuXiShuaiIGradeInfo.GradeName);
 		SetGradeColor((configDataTaiWuXiShuaiIGradeInfo == null) ? string.Empty : configDataTaiWuXiShuaiIGradeInfo.DisplayColor);
 	}
 
-	private void SetGradeColor(string _1)
+	private void SetGradeColor(string p1)
 	{
-		Color color = (TryParseColor(_1, out var _2) ? _2 : Color.white);
+		Color color = (TryParseColor(p1, out var p2) ? p2 : Color.white);
 		m_titleText.color = color;
 	}
 
-	private static bool TryParseColor(string _1, out Color _1)
+	private static bool TryParseColor(string p1, out Color p2)
 	{
-		_1 = Color.white;
-		if (string.IsNullOrEmpty(_1))
+		p2 = Color.white;
+		if (string.IsNullOrEmpty(p1))
 		{
 			return false;
 		}
-		return ColorUtility.TryParseHtmlString((_1.get_Chars(0) == '#') ? _1 : ("#" + _1), out _1);
+		return ColorUtility.TryParseHtmlString((p1.get_Chars(0) == '#') ? p1 : ("#" + p1), out p2);
 	}
 
-	private static string GetCricketPoemText(TaiWuXiShuaiCricketInfo _1)
+	private static string GetCricketPoemText(TaiWuXiShuaiCricketInfo p1)
 	{
-		if (_1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal)
+		if (p1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal)
 		{
-			ConfigDataTaiWuXiShuaiCricketPartInfo configDataTaiWuXiShuaiCricketPartInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketPartInfo(_1.PartId);
+			ConfigDataTaiWuXiShuaiCricketPartInfo configDataTaiWuXiShuaiCricketPartInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketPartInfo(p1.PartId);
 			if (configDataTaiWuXiShuaiCricketPartInfo != null)
 			{
 				return configDataTaiWuXiShuaiCricketPartInfo.PoemText;
 			}
 			return string.Empty;
 		}
-		if (_1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_TrueColor)
+		if (p1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_TrueColor)
 		{
-			ConfigDataTaiWuXiShuaiTrueColorCricketInfo configDataTaiWuXiShuaiTrueColorCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiTrueColorCricketInfo(_1.SpecialId);
+			ConfigDataTaiWuXiShuaiTrueColorCricketInfo configDataTaiWuXiShuaiTrueColorCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiTrueColorCricketInfo(p1.SpecialId);
 			if (configDataTaiWuXiShuaiTrueColorCricketInfo != null)
 			{
 				return configDataTaiWuXiShuaiTrueColorCricketInfo.PoemText;
 			}
 			return string.Empty;
 		}
-		ConfigDataTaiWuXiShuaiRareCricketInfo configDataTaiWuXiShuaiRareCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiRareCricketInfo(_1.SpecialId);
+		ConfigDataTaiWuXiShuaiRareCricketInfo configDataTaiWuXiShuaiRareCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiRareCricketInfo(p1.SpecialId);
 		if (configDataTaiWuXiShuaiRareCricketInfo != null)
 		{
 			return configDataTaiWuXiShuaiRareCricketInfo.PoemText;

@@ -140,17 +140,17 @@ public class FlopGameLeftBagUIController : UIControllerBase
 		}
 	}
 
-	public void ShowView(FlopGameContext _1, bool _1 = false)
+	public void ShowView(FlopGameContext p1, bool p2 = false)
 	{
-		m_context = _1;
-		m_bagCache = GameStaticVar.gamePlayer._0024khD<BagItem>(ItemType.ItemType_TearlessGateSecret).ToList().FindAll((BagItem bagItem) =>
+		m_context = p1;
+		m_bagCache = GameStaticVar.gamePlayer._0024miD<BagItem>(ItemType.ItemType_TearlessGateSecret).ToList().FindAll((BagItem bagItem) =>
 		{
 			ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(bagItem.m_itemId);
 			return configDataTearlessGateItemInfo != null && (configDataTearlessGateItemInfo.ItemType == TearlessGateItemType.TearlessGateItemType_Active || configDataTearlessGateItemInfo.ItemType == TearlessGateItemType.TearlessGateItemType_MissionActive);
 		})
 			.ToList();
 		m_bagCache.Sort(BagUtilty.BagItemRareCompare);
-		UpdateBagList(_1: false);
+		UpdateBagList(p1: false);
 		UpdateFaBaoInfo();
 	}
 
@@ -164,15 +164,15 @@ public class FlopGameLeftBagUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		InitLoopScrollViewRect();
-		m_prefab.SetActiveSafely(_1: false);
+		m_prefab.SetActiveSafely(p2: false);
 		m_patternPool.Setup(m_image.gameObject, m_patternGroup);
 		m_patternPool1.Setup(m_image1.gameObject, m_patternGroup1);
-		m_loopScrollView.onValueChanged.AddListener(delegate
+		m_loopScrollView.onValueChanged.AddListener((Vector2 p1) =>
 		{
 			RectTransform component = m_content.GetComponent<RectTransform>();
 			m_patternGroup.GetComponent<RectTransform>().anchoredPosition = component.anchoredPosition;
 		});
-		m_loopScrollView1.onValueChanged.AddListener(delegate
+		m_loopScrollView1.onValueChanged.AddListener((Vector2 p1) =>
 		{
 			RectTransform component = m_content1.GetComponent<RectTransform>();
 			m_patternGroup1.GetComponent<RectTransform>().anchoredPosition = component.anchoredPosition;
@@ -187,27 +187,27 @@ public class FlopGameLeftBagUIController : UIControllerBase
 		m_faBao2Ctrl.RegisterItemLongEndEvent(OnFaBaoPointDown);
 	}
 
-	private void OnFaBaoLongPressClick(UIControllerBase _1)
+	private void OnFaBaoLongPressClick(UIControllerBase p1)
 	{
-		FlopGameLeftFaBaoItemUIController flopGameLeftFaBaoItemUIController = _1 as FlopGameLeftFaBaoItemUIController;
+		FlopGameLeftFaBaoItemUIController flopGameLeftFaBaoItemUIController = p1 as FlopGameLeftFaBaoItemUIController;
 		if (!(flopGameLeftFaBaoItemUIController == null) && EventOnFaBaoLongClick != null)
 		{
 			EventOnFaBaoLongClick(flopGameLeftFaBaoItemUIController.m_faBaoConf);
 		}
 	}
 
-	private void OnFaBaoPointDown(UIControllerBase _1)
+	private void OnFaBaoPointDown(UIControllerBase p1)
 	{
-		FlopGameLeftFaBaoItemUIController flopGameLeftFaBaoItemUIController = _1 as FlopGameLeftFaBaoItemUIController;
+		FlopGameLeftFaBaoItemUIController flopGameLeftFaBaoItemUIController = p1 as FlopGameLeftFaBaoItemUIController;
 		if (!(flopGameLeftFaBaoItemUIController == null) && EventOnFaBaoLongEndClick != null)
 		{
 			EventOnFaBaoLongEndClick(flopGameLeftFaBaoItemUIController.m_faBaoConf);
 		}
 	}
 
-	private void FaBaoCtrlEventOnClick(UIControllerBase _1)
+	private void FaBaoCtrlEventOnClick(UIControllerBase p1)
 	{
-		FlopGameLeftFaBaoItemUIController flopGameLeftFaBaoItemUIController = _1 as FlopGameLeftFaBaoItemUIController;
+		FlopGameLeftFaBaoItemUIController flopGameLeftFaBaoItemUIController = p1 as FlopGameLeftFaBaoItemUIController;
 		if (flopGameLeftFaBaoItemUIController == null || flopGameLeftFaBaoItemUIController.IsBan || flopGameLeftFaBaoItemUIController.m_faBaoConf == null)
 		{
 			return;
@@ -233,7 +233,7 @@ public class FlopGameLeftBagUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateBagList(bool _1)
+	public void UpdateBagList(bool p1)
 	{
 		int num = m_bagCache.Count;
 		if (num < 12)
@@ -242,25 +242,25 @@ public class FlopGameLeftBagUIController : UIControllerBase
 		}
 		CurScrollRect.totalCount = num;
 		_ = CurScrollRect.normalizedPosition;
-		CurScrollRect.RefillCells((!_1) ? CurScrollRect.StartItemIndex : 0, _1);
-		if (_1)
+		CurScrollRect.RefillCells((!p1) ? CurScrollRect.StartItemIndex : 0, p1);
+		if (p1)
 		{
 			ResetScrollViewToTop();
 		}
 		UpdatePointScrollViewRect();
-		m_listItemPool.SetActiveSafely(_1: false);
-		m_listItemPool1.SetActiveSafely(_1: false);
-		m_bGImage.SetActiveSafely(_1: false);
-		m_bGImage1.SetActiveSafely(_1: false);
+		m_listItemPool.SetActiveSafely(p2: false);
+		m_listItemPool1.SetActiveSafely(p2: false);
+		m_bGImage.SetActiveSafely(p2: false);
+		m_bGImage1.SetActiveSafely(p2: false);
 		if (m_context.m_gateGameInfo.GameConfId == 1)
 		{
-			m_listItemPool1.SetActiveSafely(_1: true);
-			m_bGImage1.SetActiveSafely(_1: true);
+			m_listItemPool1.SetActiveSafely(p2: true);
+			m_bGImage1.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_listItemPool.SetActiveSafely(_1: true);
-			m_bGImage.SetActiveSafely(_1: true);
+			m_listItemPool.SetActiveSafely(p2: true);
+			m_bGImage.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -295,9 +295,9 @@ public class FlopGameLeftBagUIController : UIControllerBase
 		m_listItemPool1.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		FlopGameLeftBagItemUIController flopGameLeftBagItemUIController = GameObjectUtility.AddControllerToGameObject<FlopGameLeftBagItemUIController>(_1);
+		FlopGameLeftBagItemUIController flopGameLeftBagItemUIController = GameObjectUtility.AddControllerToGameObject<FlopGameLeftBagItemUIController>(p2);
 		flopGameLeftBagItemUIController.Init();
 		flopGameLeftBagItemUIController.RegisterItemClickEvent(OnBagItemClick);
 		flopGameLeftBagItemUIController.RegisterItemNeedFillEvent(OnBagItemNeedFill);
@@ -306,9 +306,9 @@ public class FlopGameLeftBagUIController : UIControllerBase
 		m_itemCtrlList.Add(flopGameLeftBagItemUIController);
 	}
 
-	private void OnBagItemClick(UIControllerBase _1)
+	private void OnBagItemClick(UIControllerBase p1)
 	{
-		FlopGameLeftBagItemUIController flopGameLeftBagItemUIController = _1 as FlopGameLeftBagItemUIController;
+		FlopGameLeftBagItemUIController flopGameLeftBagItemUIController = p1 as FlopGameLeftBagItemUIController;
 		if (flopGameLeftBagItemUIController == null || flopGameLeftBagItemUIController.BagItem == null || flopGameLeftBagItemUIController.IsBan)
 		{
 			return;
@@ -317,13 +317,13 @@ public class FlopGameLeftBagUIController : UIControllerBase
 		{
 			if (itemCtrl.BagItem != null)
 			{
-				itemCtrl.ShowFrame(_1: false);
+				itemCtrl.ShowFrame(p1: false);
 			}
 		}
 		if (m_curBagItem == flopGameLeftBagItemUIController.BagItem)
 		{
 			m_curBagItem = null;
-			flopGameLeftBagItemUIController.ShowFrame(_1: false);
+			flopGameLeftBagItemUIController.ShowFrame(p1: false);
 			if (EventOnItemClick != null)
 			{
 				EventOnItemClick(flopGameLeftBagItemUIController);
@@ -333,11 +333,11 @@ public class FlopGameLeftBagUIController : UIControllerBase
 		ConfigDataTearlessGateEffectInfo flopItemEffectInfo = FlopGameUtils.GetFlopItemEffectInfo(flopGameLeftBagItemUIController.BagItem.m_itemId);
 		if (flopItemEffectInfo != null && flopItemEffectInfo.EffectType == TearlessGateItemEffectType.TearlessGateItemEffectType_Event)
 		{
-			flopGameLeftBagItemUIController.ShowSelect(_1: true);
+			flopGameLeftBagItemUIController.ShowSelect(p1: true);
 		}
 		else
 		{
-			flopGameLeftBagItemUIController.ShowFrame(_1: true);
+			flopGameLeftBagItemUIController.ShowFrame(p1: true);
 		}
 		m_curBagItem = flopGameLeftBagItemUIController.BagItem;
 		if (EventOnItemClick != null)
@@ -346,9 +346,9 @@ public class FlopGameLeftBagUIController : UIControllerBase
 		}
 	}
 
-	private void OnBagItemNeedFill(UIControllerBase _1)
+	private void OnBagItemNeedFill(UIControllerBase p1)
 	{
-		FlopGameLeftBagItemUIController flopGameLeftBagItemUIController = _1 as FlopGameLeftBagItemUIController;
+		FlopGameLeftBagItemUIController flopGameLeftBagItemUIController = p1 as FlopGameLeftBagItemUIController;
 		if (flopGameLeftBagItemUIController == null)
 		{
 			return;
@@ -359,17 +359,17 @@ public class FlopGameLeftBagUIController : UIControllerBase
 		{
 			BagItem bagItem = m_bagCache.get_Item(itemIndex);
 			flopGameLeftBagItemUIController.SetItemInfo(bagItem, e_ItemMode);
-			flopGameLeftBagItemUIController.SetActiveSafely(_1: true);
+			flopGameLeftBagItemUIController.SetActiveSafely(p2: true);
 			if (m_curBagItem == bagItem)
 			{
 				ConfigDataTearlessGateEffectInfo flopItemEffectInfo = FlopGameUtils.GetFlopItemEffectInfo(flopGameLeftBagItemUIController.BagItem.m_itemId);
 				if (flopItemEffectInfo != null && flopItemEffectInfo.EffectType == TearlessGateItemEffectType.TearlessGateItemEffectType_Event)
 				{
-					flopGameLeftBagItemUIController.ShowSelect(_1: true);
+					flopGameLeftBagItemUIController.ShowSelect(p1: true);
 				}
 				else
 				{
-					flopGameLeftBagItemUIController.ShowFrame(_1: true);
+					flopGameLeftBagItemUIController.ShowFrame(p1: true);
 				}
 			}
 		}
@@ -379,18 +379,18 @@ public class FlopGameLeftBagUIController : UIControllerBase
 		}
 	}
 
-	private void OnLongPressClick(UIControllerBase _1)
+	private void OnLongPressClick(UIControllerBase p1)
 	{
-		FlopGameLeftBagItemUIController flopGameLeftBagItemUIController = _1 as FlopGameLeftBagItemUIController;
+		FlopGameLeftBagItemUIController flopGameLeftBagItemUIController = p1 as FlopGameLeftBagItemUIController;
 		if (!(flopGameLeftBagItemUIController == null) && EventOnLongClick != null)
 		{
 			EventOnLongClick(flopGameLeftBagItemUIController.BagItem);
 		}
 	}
 
-	private void OnPointDown(UIControllerBase _1)
+	private void OnPointDown(UIControllerBase p1)
 	{
-		FlopGameLeftBagItemUIController flopGameLeftBagItemUIController = _1 as FlopGameLeftBagItemUIController;
+		FlopGameLeftBagItemUIController flopGameLeftBagItemUIController = p1 as FlopGameLeftBagItemUIController;
 		if (!(flopGameLeftBagItemUIController == null) && EventOnLongEndClick != null)
 		{
 			EventOnLongEndClick(flopGameLeftBagItemUIController.BagItem);
@@ -401,16 +401,16 @@ public class FlopGameLeftBagUIController : UIControllerBase
 	{
 		if (m_context.m_gateGameInfo.GameConfId == 1)
 		{
-			m_faBaoGroup.SetActiveSafely(_1: false);
+			m_faBaoGroup.SetActiveSafely(p2: false);
 			return;
 		}
-		m_faBaoGroup.SetActiveSafely(_1: true);
+		m_faBaoGroup.SetActiveSafely(p2: true);
 		List<int> usedFaBaoList = m_context.m_gateGameInfo.UsedFaBaoList;
-		int num = ((usedFaBaoList.Count > 0) ? usedFaBaoList.get_Item(0) : 0);
-		int num2 = ((usedFaBaoList.Count > 1) ? usedFaBaoList.get_Item(1) : 0);
-		m_faBao1Ctrl.Show(num);
-		m_faBao2Ctrl.Show(num2);
-		m_energyText.text = m_context.m_gateGameInfo.FabaoEnergy + "/" + GameStaticVar.gamePlayer._0024EdD();
+		int p = ((usedFaBaoList.Count > 0) ? usedFaBaoList.get_Item(0) : 0);
+		int p2 = ((usedFaBaoList.Count > 1) ? usedFaBaoList.get_Item(1) : 0);
+		m_faBao1Ctrl.Show(p);
+		m_faBao2Ctrl.Show(p2);
+		m_energyText.text = m_context.m_gateGameInfo.FabaoEnergy + "/" + GameStaticVar.gamePlayer._0024GeD();
 		m_faBao1Ctrl.ShowFrame(m_faBao1Ctrl.Equals(CurFaBaoItemCtrl));
 		m_faBao2Ctrl.ShowFrame(m_faBao2Ctrl.Equals(CurFaBaoItemCtrl));
 	}

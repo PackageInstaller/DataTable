@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class PVPLobbyBuildTeamUITask(string _1) : UITask(_1)
+public class PVPLobbyBuildTeamUITask(string p1) : UITask(p1)
 {
 	private PVPLobbyBuildTeamUIController m_mainCtrl;
 
@@ -38,23 +38,23 @@ public class PVPLobbyBuildTeamUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null, bool _1 = false, PeakArenaBuildTeamUIController.TeamType _1 = PeakArenaBuildTeamUIController.TeamType.Normal)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null, bool p3 = false, PeakArenaBuildTeamUIController.TeamType p4 = PeakArenaBuildTeamUIController.TeamType.Normal)
 	{
 		if (!PVPLobbyUtils.IsFuncOpen())
 		{
 			return;
 		}
-		EquipSeparatorType equipSeparatorType = PVPLobbyBuildTeamUtils.ESType();
-		if (GameStaticVar.gamePlayer._0024FVd(equipSeparatorType))
+		EquipSeparatorType p5 = PVPLobbyBuildTeamUtils.ESType();
+		if (GameStaticVar.gamePlayer._0024HWd(p5))
 		{
-			StartTaskInternal(_1, _1, _1, _1);
+			StartTaskInternal(p1, p2, p3, p4);
 			return;
 		}
-		EquipSeparatorWrapper.SendEnterEquipSeparator(equipSeparatorType, (EquipSeparatorEnterReqNetTask equipSeparatorEnterReqNetTask) =>
+		EquipSeparatorWrapper.SendEnterEquipSeparator(p5, (EquipSeparatorEnterReqNetTask equipSeparatorEnterReqNetTask) =>
 		{
 			if (equipSeparatorEnterReqNetTask.Result == 0)
 			{
-				StartTaskInternal(_1, _1, _1, _1);
+				StartTaskInternal(p1, p2, p3, p4);
 			}
 			else
 			{
@@ -63,27 +63,27 @@ public class PVPLobbyBuildTeamUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private static void StartTaskInternal(UIIntent _1, Action<bool> _1 = null, bool _1 = false, PeakArenaBuildTeamUIController.TeamType _1 = PeakArenaBuildTeamUIController.TeamType.Normal)
+	private static void StartTaskInternal(UIIntent p1, Action<bool> p2 = null, bool p3 = false, PeakArenaBuildTeamUIController.TeamType p4 = PeakArenaBuildTeamUIController.TeamType.Normal)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(PVPLobbyBuildTeamUITask).Name);
-		uIIntentReturnable.SetParam("CloseOther", _1);
-		uIIntentReturnable.SetParam("TeamType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) is PVPLobbyBuildTeamUITask))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(PVPLobbyBuildTeamUITask).Name);
+		uIIntentReturnable.SetParam("CloseOther", p3);
+		uIIntentReturnable.SetParam("TeamType", p4);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p2) is PVPLobbyBuildTeamUITask))
 		{
 			Debug.LogError("start PVPLobbyBuildTeamUITask error! ");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -98,36 +98,36 @@ public class PVPLobbyBuildTeamUITask(string _1) : UITask(_1)
 
 	protected override void UpdateView()
 	{
-		EquipSeparatorType equipSeparatorType = PVPLobbyBuildTeamUtils.ESType();
-		EquipSeparatorWrapper.EnterEquipSeparator(Name, equipSeparatorType, true);
+		EquipSeparatorType p = PVPLobbyBuildTeamUtils.ESType();
+		EquipSeparatorWrapper.EnterEquipSeparator(Name, p, p3: true);
 		bool num = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
 		UIIntentCustom uIIntentCustom = m_currIntent as UIIntentCustom;
+		bool p2 = false;
 		bool flag = false;
-		bool flag2 = false;
 		if (uIIntentCustom != null)
 		{
-			flag = uIIntentCustom.GetStructParam<bool>("isTaskReOpen");
+			p2 = uIIntentCustom.GetStructParam<bool>("isTaskReOpen");
 			uIIntentCustom.RemoveParam("isTaskReOpen");
-			flag2 = uIIntentCustom.GetStructParam<bool>("useSaveData");
+			flag = uIIntentCustom.GetStructParam<bool>("useSaveData");
 			uIIntentCustom.RemoveParam("useSaveData");
 		}
-		m_mainCtrl.RefreshView(m_currIntent as UIIntentCustom, _1: false, flag, flag2, !flag2);
+		m_mainCtrl.RefreshView(m_currIntent as UIIntentCustom, p2: false, p2, flag, !flag);
 		if (num)
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
 			m_mainCtrl.RefreshTeamTab();
-			if (uIIntentCustom.TryGetParam("LastHeroId", out var ))
+			if (uIIntentCustom.TryGetParam("LastHeroId", out var p3))
 			{
-				int num2 = (int);
+				int p4 = (int)p3;
 				uIIntentCustom.RemoveParam("LastHeroId");
-				OnEventCheckHeroDetails(num2, _1: false);
+				OnEventCheckHeroDetails(p4, p2: false);
 			}
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			m_mainCtrl.Dispose();
 			Pause();
@@ -135,27 +135,27 @@ public class PVPLobbyBuildTeamUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_PVPLobby);
 	}
 
-	private void OnEventCheckHeroDetails(int _1, bool _1)
+	private void OnEventCheckHeroDetails(int p1, bool p2)
 	{
-		Debug.Log("查看角色详情： " + _1);
-		if (_1 == 0)
+		Debug.Log("查看角色详情： " + p1);
+		if (p1 == 0)
 		{
 			return;
 		}
 		if (m_mainCtrl.IsReinforceTab(m_mainCtrl.currTeamTab))
 		{
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
-			CommonReinforceSkillDescUITask.StartUITask(ReinforceHelper._0024Mvb(staticActor), _1, staticActor._0024NIC(), staticActor._0024BFC());
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
+			CommonReinforceSkillDescUITask.StartUITask(ReinforceHelper._0024uVb(staticActor), p1, staticActor._0024JJC(), staticActor._0024xgC());
 			return;
 		}
 		SaveDataIntoIntent();
 		EquipSeparatorData equipSeparatorData = new EquipSeparatorData(PVPLobbyBuildTeamUtils.ESType());
-		equipSeparatorData.SelectCharId = _1;
+		equipSeparatorData.SelectCharId = p1;
 		equipSeparatorData.SetPvpTeamData(GetPvpTeamData());
 		equipSeparatorData.ForbidCharIds = PVPLobbyBuildTeamUtils.ForbiddenChars();
 		EquipSeparatorMainUITask.StartUITask(m_currIntent, equipSeparatorData, (bool flag) =>
@@ -167,7 +167,7 @@ public class PVPLobbyBuildTeamUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnEquipBtnClick(UIControllerBase _1)
+	private void OnEquipBtnClick(UIControllerBase p1)
 	{
 		if (m_mainCtrl.IsReinforceTab(m_mainCtrl.currTeamTab))
 		{
@@ -186,15 +186,15 @@ public class PVPLobbyBuildTeamUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void SaveDataIntoIntent(int _1 = 0)
+	private void SaveDataIntoIntent(int p1 = 0)
 	{
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
 			uIIntentCustom.SetParam("TeamType", m_mainCtrl.currTeamType);
 			uIIntentCustom.SetParam("useSaveData", true);
-			if (_1 > 0)
+			if (p1 > 0)
 			{
-				uIIntentCustom.SetParam("LastHeroId", _1);
+				uIIntentCustom.SetParam("LastHeroId", p1);
 			}
 			else
 			{
@@ -213,13 +213,13 @@ public class PVPLobbyBuildTeamUITask(string _1) : UITask(_1)
 		{
 			if (myTeam.source == PeakArenaBuildTeamUIController.HeroTab.MyHero)
 			{
-				pvpTeamData.m_myTeamList.Add(myTeam.sActor._0024MIC());
+				pvpTeamData.m_myTeamList.Add(myTeam.sActor._0024IJC());
 			}
 		}
 		return pvpTeamData;
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
 	}
 }

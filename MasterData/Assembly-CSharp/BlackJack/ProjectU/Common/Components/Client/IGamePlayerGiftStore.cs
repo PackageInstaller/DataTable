@@ -7,13 +7,13 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerGiftStore : IGamePlayerGiftStoreBase
 {
-	IEnumerable<string> _0024jxd();
+	IEnumerable<string> _0024lyd();
 
-	void _0024Jxd(string _1, int _1, int _1, DateTime _1, int _1, bool _1, DateTime _1, DateTime _1);
+	void _0024Lyd(string p1, int p2, int p3, DateTime p4, int p5, bool p6, DateTime p7, DateTime p8);
 
-	void _0024kxd(string _1);
+	void _0024myd(string p1);
 
-	void _0024Kxd(int _1, List<BagItem> _1, DateTime _1);
+	void _0024Myd(int p1, List<BagItem> p2, DateTime p3);
 
-	bool _0024lxd(ConfigDataGiftStoreItemInfo _1);
+	bool _0024nyd(ConfigDataGiftStoreItemInfo p1);
 }

@@ -129,16 +129,16 @@ public sealed class ConfigDataSkillAnnounce : IMessage<ConfigDataSkillAnnounce>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSkillAnnounce(ConfigDataSkillAnnounce _1)
+	public ConfigDataSkillAnnounce(ConfigDataSkillAnnounce p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		IsEnableCamera_ = _1.IsEnableCamera_;
-		MotionName_ = _1.MotionName_;
-		EffectId_ = _1.EffectId_;
-		IsEnableUI_ = _1.IsEnableUI_;
-		Sound_ = _1.Sound_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		IsEnableCamera_ = p1.IsEnableCamera_;
+		MotionName_ = p1.MotionName_;
+		EffectId_ = p1.EffectId_;
+		IsEnableUI_ = p1.IsEnableUI_;
+		Sound_ = p1.Sound_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ConfigDataSkillAnnounce : IMessage<ConfigDataSkillAnnounce>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSkillAnnounce);
+		return Equals(p1 as ConfigDataSkillAnnounce);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSkillAnnounce _1)
+	public bool Equals(ConfigDataSkillAnnounce p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (IsEnableCamera != _1.IsEnableCamera)
+		if (IsEnableCamera != p1.IsEnableCamera)
 		{
 			return false;
 		}
-		if (MotionName != _1.MotionName)
+		if (MotionName != p1.MotionName)
 		{
 			return false;
 		}
-		if (EffectId != _1.EffectId)
+		if (EffectId != p1.EffectId)
 		{
 			return false;
 		}
-		if (IsEnableUI != _1.IsEnableUI)
+		if (IsEnableUI != p1.IsEnableUI)
 		{
 			return false;
 		}
-		if (Sound != _1.Sound)
+		if (Sound != p1.Sound)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ConfigDataSkillAnnounce : IMessage<ConfigDataSkillAnnounce>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (IsEnableCamera)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsEnableCamera);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsEnableCamera);
 		}
 		if (MotionName.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(MotionName);
+			p1.WriteRawTag(34);
+			p1.WriteString(MotionName);
 		}
 		if (EffectId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EffectId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EffectId);
 		}
 		if (IsEnableUI)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsEnableUI);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsEnableUI);
 		}
 		if (Sound.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Sound);
+			p1.WriteRawTag(58);
+			p1.WriteString(Sound);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ConfigDataSkillAnnounce : IMessage<ConfigDataSkillAnnounce>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSkillAnnounce _1)
+	public void MergeFrom(ConfigDataSkillAnnounce p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.IsEnableCamera)
+			if (p1.IsEnableCamera)
 			{
-				IsEnableCamera = _1.IsEnableCamera;
+				IsEnableCamera = p1.IsEnableCamera;
 			}
-			if (_1.MotionName.Length != 0)
+			if (p1.MotionName.Length != 0)
 			{
-				MotionName = _1.MotionName;
+				MotionName = p1.MotionName;
 			}
-			if (_1.EffectId != 0)
+			if (p1.EffectId != 0)
 			{
-				EffectId = _1.EffectId;
+				EffectId = p1.EffectId;
 			}
-			if (_1.IsEnableUI)
+			if (p1.IsEnableUI)
 			{
-				IsEnableUI = _1.IsEnableUI;
+				IsEnableUI = p1.IsEnableUI;
 			}
-			if (_1.Sound.Length != 0)
+			if (p1.Sound.Length != 0)
 			{
-				Sound = _1.Sound;
+				Sound = p1.Sound;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				IsEnableCamera = _1.ReadBool();
+				IsEnableCamera = p1.ReadBool();
 				break;
 			case 34u:
-				MotionName = string.Intern(_1.ReadString());
+				MotionName = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				EffectId = _1.ReadInt32();
+				EffectId = p1.ReadInt32();
 				break;
 			case 48u:
-				IsEnableUI = _1.ReadBool();
+				IsEnableUI = p1.ReadBool();
 				break;
 			case 58u:
-				Sound = string.Intern(_1.ReadString());
+				Sound = string.Intern(p1.ReadString());
 				break;
 			}
 		}

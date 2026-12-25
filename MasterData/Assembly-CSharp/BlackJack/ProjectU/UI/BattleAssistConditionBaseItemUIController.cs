@@ -41,50 +41,50 @@ public class BattleAssistConditionBaseItemUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		Gray(_1: false);
+		Gray(p1: false);
 	}
 
-	public void UpdateInfo(ConfigDataBattleAssistActiveCondInfo _1)
+	public void UpdateInfo(ConfigDataBattleAssistActiveCondInfo p1)
 	{
-		switch (_1.ActiveCondType)
+		switch (p1.ActiveCondType)
 		{
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_Career:
 		{
 			m_mainUIStateController.SetToUIStateExtra("GenderOrJob");
-			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo(_1.CondParam1);
+			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo(p1.CondParam1);
 			m_genderOrJobIcon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataCareerInfo.NormalIconPath);
-			m_rarityImage.SetActiveSafely(_1: false);
+			m_rarityImage.SetActiveSafely(p2: false);
 			break;
 		}
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_Gender:
 		{
 			m_mainUIStateController.SetToUIStateExtra("GenderOrJob");
-			ConfigDataActorGenderInfo configDataActorGenderInfo = ConfigDataLoader.Instance.GetConfigDataActorGenderInfo(_1.CondParam1);
+			ConfigDataActorGenderInfo configDataActorGenderInfo = ConfigDataLoader.Instance.GetConfigDataActorGenderInfo(p1.CondParam1);
 			m_genderOrJobIcon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataActorGenderInfo.IconPath);
-			m_rarityImage.SetActiveSafely(_1: false);
+			m_rarityImage.SetActiveSafely(p2: false);
 			break;
 		}
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_Sign:
 		{
 			m_mainUIStateController.SetToUIStateExtra("Property");
-			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo(_1.CondParam1);
+			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo(p1.CondParam1);
 			m_propertyImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataActorSignInfo.NormalSignIconPath);
 			ColorWeaknessComp component = m_propertyImage.GetComponent<ColorWeaknessComp>();
 			if (component != null)
 			{
 				component.ChangeSprite();
 			}
-			m_rarityImage.SetActiveSafely(_1: false);
+			m_rarityImage.SetActiveSafely(p2: false);
 			break;
 		}
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_SpecifiedCharacter:
 		{
 			m_mainUIStateController.SetToUIStateExtra("Hero");
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CondParam1);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.CondParam1);
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
 			if (m_rarityImage != null)
 			{
-				m_rarityImage.SetActiveSafely(_1: true);
+				m_rarityImage.SetActiveSafely(p2: true);
 				m_rarityImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataCharacterInfo.GetSmallHeadRarityPath());
 			}
 			if (m_headImage != null)
@@ -96,24 +96,24 @@ public class BattleAssistConditionBaseItemUIController : UIControllerBase
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_EyeCharacter:
 			m_mainUIStateController.SetToUIStateExtra("GenderOrJob");
 			m_genderOrJobIcon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>("Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Property_ABS/EyeCharacter.png@EyeCharacter");
-			m_rarityImage.SetActiveSafely(_1: false);
+			m_rarityImage.SetActiveSafely(p2: false);
 			break;
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_CombineOr:
 			m_mainUIStateController.SetToUIStateExtra("GenderOrJob");
-			m_genderOrJobIcon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(_1.Icon);
-			m_rarityImage.SetActiveSafely(_1: false);
+			m_genderOrJobIcon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(p1.Icon);
+			m_rarityImage.SetActiveSafely(p2: false);
 			break;
 		}
 	}
 
-	public void UpdateInfo(int _1)
+	public void UpdateInfo(int p1)
 	{
 		m_mainUIStateController.SetToUIStateExtra("Hero");
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
 		if (m_rarityImage != null)
 		{
-			m_rarityImage.SetActiveSafely(_1: true);
+			m_rarityImage.SetActiveSafely(p2: true);
 			m_rarityImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataCharacterInfo.GetSmallHeadRarityPath());
 		}
 		if (m_headImage != null)
@@ -122,14 +122,14 @@ public class BattleAssistConditionBaseItemUIController : UIControllerBase
 		}
 	}
 
-	public virtual void Gray(bool _1)
+	public virtual void Gray(bool p1)
 	{
-		m_emptyImage.material = (_1 ? GrayMaterial : null);
-		m_headImage.material = (_1 ? GrayMaterial : null);
-		m_rarityImage.material = (_1 ? GrayMaterial : null);
-		m_genderOrJobBGImage.material = (_1 ? GrayMaterial : null);
-		m_genderOrJobIcon.material = (_1 ? GrayMaterial : null);
-		m_propertyImage.material = (_1 ? GrayMaterial : null);
+		m_emptyImage.material = (p1 ? GrayMaterial : null);
+		m_headImage.material = (p1 ? GrayMaterial : null);
+		m_rarityImage.material = (p1 ? GrayMaterial : null);
+		m_genderOrJobBGImage.material = (p1 ? GrayMaterial : null);
+		m_genderOrJobIcon.material = (p1 ? GrayMaterial : null);
+		m_propertyImage.material = (p1 ? GrayMaterial : null);
 	}
 
 	public void Hide()

@@ -9,34 +9,34 @@ public class ScreenRadialBlurBehaviour : TimelineBehaviourEx
 {
 	private bool m_isPlayed;
 
-	public override void OnPlayableCreate(Playable _1)
+	public override void OnPlayableCreate(Playable p1)
 	{
-		base.OnPlayableCreate(_1);
+		base.OnPlayableCreate(p1);
 		m_isPlayed = false;
 	}
 
-	public override void OnBehaviourPause(Playable _1, FrameData _1)
+	public override void OnBehaviourPause(Playable p1, FrameData p2)
 	{
-		base.OnBehaviourPause(_1, _1);
+		base.OnBehaviourPause(p1, p2);
 		if (m_isPlayed)
 		{
 			ScreenRadialBlurClip screenRadialBlurClip = m_clip as ScreenRadialBlurClip;
 			if (screenRadialBlurClip != null)
 			{
-				Singleton<EventManager>.Instance._0024WNb(EventID.Timeline_ScreenRadialBlur, _1: false, screenRadialBlurClip.m_blurCenter, screenRadialBlurClip.m_blurFactor);
+				Singleton<EventManager>.Instance._0024COb(EventID.Timeline_ScreenRadialBlur, p2: false, screenRadialBlurClip.m_blurCenter, screenRadialBlurClip.m_blurFactor);
 			}
 		}
 	}
 
-	public override void PrepareFrame(Playable _1, FrameData _1)
+	public override void PrepareFrame(Playable p1, FrameData p2)
 	{
-		base.PrepareFrame(_1, _1);
+		base.PrepareFrame(p1, p2);
 		if (!m_isPlayed)
 		{
 			ScreenRadialBlurClip screenRadialBlurClip = m_clip as ScreenRadialBlurClip;
 			if (screenRadialBlurClip != null)
 			{
-				Singleton<EventManager>.Instance._0024WNb(EventID.Timeline_ScreenRadialBlur, _1: true, screenRadialBlurClip.m_blurCenter, screenRadialBlurClip.m_blurFactor);
+				Singleton<EventManager>.Instance._0024COb(EventID.Timeline_ScreenRadialBlur, p2: true, screenRadialBlurClip.m_blurCenter, screenRadialBlurClip.m_blurFactor);
 			}
 			m_isPlayed = true;
 		}

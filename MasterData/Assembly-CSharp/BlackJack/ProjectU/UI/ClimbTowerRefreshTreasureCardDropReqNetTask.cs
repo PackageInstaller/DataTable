@@ -10,11 +10,11 @@ public class ClimbTowerRefreshTreasureCardDropReqNetTask : NetWorkTaskBase
 
 	public int m_eventId { get; private set; }
 
-	public ClimbTowerRefreshTreasureCardDropReqNetTask(int _1, int _1)
-		: base(10f, true, false)
+	public ClimbTowerRefreshTreasureCardDropReqNetTask(int p1, int p2)
+		: base(10f, p2: true, p3: false)
 	{
-		m_towerId = _1;
-		m_eventId = _1;
+		m_towerId = p1;
+		m_eventId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -45,9 +45,9 @@ public class ClimbTowerRefreshTreasureCardDropReqNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnClimbTowerReviveCharacterAck(int _1, int _1, ClimbTowerEventInfo _1)
+	private void OnClimbTowerReviveCharacterAck(int p1, int p2, ClimbTowerEventInfo p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

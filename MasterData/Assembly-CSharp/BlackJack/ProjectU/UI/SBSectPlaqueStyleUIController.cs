@@ -86,24 +86,24 @@ public class SBSectPlaqueStyleUIController : UIControllerBase
 		m_plaquePool.EventOnPoolObjectCreated += OnPlaquePoolObjectCreated;
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void PlayEffectWithoutLockUI(bool _1)
+	public void PlayEffectWithoutLockUI(bool p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close");
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close");
 	}
 
-	public void UpdatePanelInfo(bool _1)
+	public void UpdatePanelInfo(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			UpdateData();
 			m_hallScrollView.totalCount = m_hallIds.Count;
 			m_plaqueScrollView.totalCount = m_plaqueIds.Count;
-			ChangeViewTo(0, _1: true);
+			ChangeViewTo(0, p2: true);
 		}
 		else
 		{
@@ -111,138 +111,138 @@ public class SBSectPlaqueStyleUIController : UIControllerBase
 		}
 	}
 
-	private void OnHallPoolObjectCreated(string _1, GameObject _1)
+	private void OnHallPoolObjectCreated(string p1, GameObject p2)
 	{
-		SBSectPlaqueStyleHallItemUIController sBSectPlaqueStyleHallItemUIController = GameObjectUtility.AddControllerToGameObject<SBSectPlaqueStyleHallItemUIController>(_1);
+		SBSectPlaqueStyleHallItemUIController sBSectPlaqueStyleHallItemUIController = GameObjectUtility.AddControllerToGameObject<SBSectPlaqueStyleHallItemUIController>(p2);
 		sBSectPlaqueStyleHallItemUIController.Init(sBSectPlaqueStyleHallItemUIController);
 		sBSectPlaqueStyleHallItemUIController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(sBSectPlaqueStyleHallItemUIController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnHallUIItemNeedFill));
 		sBSectPlaqueStyleHallItemUIController.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(sBSectPlaqueStyleHallItemUIController.EventOnUIItemClick, new Action<UIControllerBase>(OnHallUIItemClick));
 	}
 
-	private void OnHallUIItemNeedFill(UIControllerBase _1)
+	private void OnHallUIItemNeedFill(UIControllerBase p1)
 	{
-		SBSectPlaqueStyleHallItemUIController sBSectPlaqueStyleHallItemUIController = _1 as SBSectPlaqueStyleHallItemUIController;
+		SBSectPlaqueStyleHallItemUIController sBSectPlaqueStyleHallItemUIController = p1 as SBSectPlaqueStyleHallItemUIController;
 		sBSectPlaqueStyleHallItemUIController.UpdateView(m_hallIds.get_Item(sBSectPlaqueStyleHallItemUIController.ItemIndex));
 	}
 
-	private void OnHallUIItemClick(UIControllerBase _1)
+	private void OnHallUIItemClick(UIControllerBase p1)
 	{
-		SBSectPlaqueStyleHallItemUIController sBSectPlaqueStyleHallItemUIController = _1 as SBSectPlaqueStyleHallItemUIController;
+		SBSectPlaqueStyleHallItemUIController sBSectPlaqueStyleHallItemUIController = p1 as SBSectPlaqueStyleHallItemUIController;
 		ChangeSelectView(0, sBSectPlaqueStyleHallItemUIController.m_hallId);
 	}
 
-	private void OnPlaquePoolObjectCreated(string _1, GameObject _1)
+	private void OnPlaquePoolObjectCreated(string p1, GameObject p2)
 	{
-		SBSectPlaqueStylePlaqueItemUIController sBSectPlaqueStylePlaqueItemUIController = GameObjectUtility.AddControllerToGameObject<SBSectPlaqueStylePlaqueItemUIController>(_1);
+		SBSectPlaqueStylePlaqueItemUIController sBSectPlaqueStylePlaqueItemUIController = GameObjectUtility.AddControllerToGameObject<SBSectPlaqueStylePlaqueItemUIController>(p2);
 		sBSectPlaqueStylePlaqueItemUIController.Init(sBSectPlaqueStylePlaqueItemUIController);
 		sBSectPlaqueStylePlaqueItemUIController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(sBSectPlaqueStylePlaqueItemUIController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnPlaqueUIItemNeedFill));
 		sBSectPlaqueStylePlaqueItemUIController.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(sBSectPlaqueStylePlaqueItemUIController.EventOnUIItemClick, new Action<UIControllerBase>(OnPlaqueUIItemClick));
 	}
 
-	private void OnPlaqueUIItemNeedFill(UIControllerBase _1)
+	private void OnPlaqueUIItemNeedFill(UIControllerBase p1)
 	{
-		SBSectPlaqueStylePlaqueItemUIController sBSectPlaqueStylePlaqueItemUIController = _1 as SBSectPlaqueStylePlaqueItemUIController;
+		SBSectPlaqueStylePlaqueItemUIController sBSectPlaqueStylePlaqueItemUIController = p1 as SBSectPlaqueStylePlaqueItemUIController;
 		sBSectPlaqueStylePlaqueItemUIController.UpdateView(m_plaqueIds.get_Item(sBSectPlaqueStylePlaqueItemUIController.ItemIndex));
 	}
 
-	private void OnPlaqueUIItemClick(UIControllerBase _1)
+	private void OnPlaqueUIItemClick(UIControllerBase p1)
 	{
-		SBSectPlaqueStylePlaqueItemUIController sBSectPlaqueStylePlaqueItemUIController = _1 as SBSectPlaqueStylePlaqueItemUIController;
+		SBSectPlaqueStylePlaqueItemUIController sBSectPlaqueStylePlaqueItemUIController = p1 as SBSectPlaqueStylePlaqueItemUIController;
 		ChangeSelectView(1, sBSectPlaqueStylePlaqueItemUIController.m_plaqueId);
 	}
 
-	private void ChangeViewTo(int _1, bool _1 = false)
+	private void ChangeViewTo(int p1, bool p2 = false)
 	{
-		m_curViewType = _1;
-		m_switchCtrl.SetToUIStateExtra((_1 == 0) ? "Sects" : "Brand", _1: false, _1);
-		if (_1 == 0)
+		m_curViewType = p1;
+		m_switchCtrl.SetToUIStateExtra((p1 == 0) ? "Sects" : "Brand", p2: false, p2);
+		if (p1 == 0)
 		{
 			float verticalNormalizedPosition = m_hallScrollView.verticalNormalizedPosition;
-			m_hallScrollView.RefillCells((!_1) ? m_hallScrollView.StartItemIndex : 0, _1);
-			if (!_1)
+			m_hallScrollView.RefillCells((!p2) ? m_hallScrollView.StartItemIndex : 0, p2);
+			if (!p2)
 			{
 				m_hallScrollView.verticalNormalizedPosition = verticalNormalizedPosition;
 			}
 			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 			{
-				ChangeSelectView(0, projectUPlayerContext.GamePlayer._0024hDe());
+				ChangeSelectView(0, projectUPlayerContext.GamePlayer._0024PEe());
 			}
 		}
 		else
 		{
 			float verticalNormalizedPosition2 = m_plaqueScrollView.verticalNormalizedPosition;
-			m_plaqueScrollView.RefillCells((!_1) ? m_plaqueScrollView.StartItemIndex : 0, _1);
-			if (!_1)
+			m_plaqueScrollView.RefillCells((!p2) ? m_plaqueScrollView.StartItemIndex : 0, p2);
+			if (!p2)
 			{
 				m_plaqueScrollView.verticalNormalizedPosition = verticalNormalizedPosition2;
 			}
 			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext2)
 			{
-				ChangeSelectView(1, projectUPlayerContext2.GamePlayer._0024iDe());
+				ChangeSelectView(1, projectUPlayerContext2.GamePlayer._0024QEe());
 			}
 		}
 	}
 
-	private void ChangeSelectView(int _1, int _1)
+	private void ChangeSelectView(int p1, int p2)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			m_hallDummy.SetActiveSafely(_1: true);
-			m_plaqueDummy.SetActiveSafely(_1: false);
-			if (m_lastSelectHall == _1)
+			m_hallDummy.SetActiveSafely(p2: true);
+			m_plaqueDummy.SetActiveSafely(p2: false);
+			if (m_lastSelectHall == p2)
 			{
 				return;
 			}
-			SBSectHomeUIUtil.UpdateHallLocalData(_1);
+			SBSectHomeUIUtil.UpdateHallLocalData(p2);
 			SBSectHomeUIUtil.UpdateHallRedMark();
-			m_lastSelectHall = _1;
+			m_lastSelectHall = p2;
 			for (int i = 0; i < m_hallScrollView.content.childCount; i++)
 			{
 				SBSectPlaqueStyleHallItemUIController component = m_hallScrollView.content.GetChild(i).GetComponent<SBSectPlaqueStyleHallItemUIController>();
 				if (null != component && component.gameObject.activeSelf)
 				{
-					component.UpdateSelect(_1);
+					component.UpdateSelect(p2);
 				}
 			}
-			m_timeTrans.SetActiveSafely(_1: false);
-			SBSectHomeUIUtil.AttachHallPrefab(m_hallDummy, _1);
-			ConfigDataSelfBuildSectHomeStyleInfo configDataSelfBuildSectHomeStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectHomeStyleInfo(_1);
-			m_unlockTxt.text = ((configDataSelfBuildSectHomeStyleInfo != null) ? ConfigDataUtils._0024MGb(configDataSelfBuildSectHomeStyleInfo.UnlockDescStrKey) : null);
+			m_timeTrans.SetActiveSafely(p2: false);
+			SBSectHomeUIUtil.AttachHallPrefab(m_hallDummy, p2);
+			ConfigDataSelfBuildSectHomeStyleInfo configDataSelfBuildSectHomeStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectHomeStyleInfo(p2);
+			m_unlockTxt.text = ((configDataSelfBuildSectHomeStyleInfo != null) ? ConfigDataUtils._0024Shb(configDataSelfBuildSectHomeStyleInfo.UnlockDescStrKey) : null);
 			if (configDataSelfBuildSectHomeStyleInfo != null && configDataSelfBuildSectHomeStyleInfo.IsTimeLimited())
 			{
-				m_timeTrans.SetActiveSafely(_1: true);
+				m_timeTrans.SetActiveSafely(p2: true);
 				DateTime limitStartTime = configDataSelfBuildSectHomeStyleInfo.LimitStartTime;
 				DateTime limitEndTime = configDataSelfBuildSectHomeStyleInfo.LimitEndTime;
-				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
+				string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
 				string text2 = string.Format(text + " {2:D2}:{3:D2}", limitStartTime.Month, limitStartTime.Day, limitStartTime.TimeOfDay.Hours, limitStartTime.TimeOfDay.Minutes);
 				string text3 = string.Format(text + " {2:D2}:{3:D2}", limitEndTime.Month, limitEndTime.Day, limitEndTime.TimeOfDay.Hours, limitEndTime.TimeOfDay.Minutes);
 				m_limitTimeTxt.text = text2 + "-" + text3;
 			}
 			return;
 		}
-		m_timeTrans.SetActiveSafely(_1: false);
-		m_hallDummy.SetActiveSafely(_1: false);
-		m_plaqueDummy.SetActiveSafely(_1: true);
-		if (m_lastSelectPlaque == _1)
+		m_timeTrans.SetActiveSafely(p2: false);
+		m_hallDummy.SetActiveSafely(p2: false);
+		m_plaqueDummy.SetActiveSafely(p2: true);
+		if (m_lastSelectPlaque == p2)
 		{
 			return;
 		}
-		SBSectHomeUIUtil.UpdatePlaqueLocalData(_1);
+		SBSectHomeUIUtil.UpdatePlaqueLocalData(p2);
 		SBSectHomeUIUtil.UpdatePlaqueRedMark();
-		m_lastSelectPlaque = _1;
+		m_lastSelectPlaque = p2;
 		for (int j = 0; j < m_plaqueScrollView.content.childCount; j++)
 		{
 			SBSectPlaqueStylePlaqueItemUIController component2 = m_plaqueScrollView.content.GetChild(j).GetComponent<SBSectPlaqueStylePlaqueItemUIController>();
 			if (null != component2 && component2.gameObject.activeSelf)
 			{
-				component2.UpdateSelect(_1);
+				component2.UpdateSelect(p2);
 			}
 		}
 		GameObjectUtility.DestroyChildren(m_plaqueDummy.gameObject);
 		m_plaqueDummy.DetachChildren();
-		SBSectHomeUIUtil.AttachPlaquePrefab(m_plaqueDummy, _1);
-		ConfigDataSelfBuildSectPlaqueStyleInfo configDataSelfBuildSectPlaqueStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectPlaqueStyleInfo(_1);
-		m_unlockTxt.text = ((configDataSelfBuildSectPlaqueStyleInfo != null) ? ConfigDataUtils._0024MGb(configDataSelfBuildSectPlaqueStyleInfo.UnlockDescStrKey) : null);
+		SBSectHomeUIUtil.AttachPlaquePrefab(m_plaqueDummy, p2);
+		ConfigDataSelfBuildSectPlaqueStyleInfo configDataSelfBuildSectPlaqueStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectPlaqueStyleInfo(p2);
+		m_unlockTxt.text = ((configDataSelfBuildSectPlaqueStyleInfo != null) ? ConfigDataUtils._0024Shb(configDataSelfBuildSectPlaqueStyleInfo.UnlockDescStrKey) : null);
 	}
 
 	private void OnHallClick()
@@ -284,11 +284,11 @@ public class SBSectPlaqueStyleUIController : UIControllerBase
 		{
 			return;
 		}
-		m_hallIds.AddRange(projectUPlayerContext.GamePlayer._0024HDe());
+		m_hallIds.AddRange(projectUPlayerContext.GamePlayer._0024qEe());
 		for (int num = m_hallIds.Count - 1; num >= 0; num--)
 		{
-			int num2 = m_hallIds.get_Item(num);
-			ConfigDataSelfBuildSectHomeStyleInfo configDataSelfBuildSectHomeStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectHomeStyleInfo(num2);
+			int p = m_hallIds.get_Item(num);
+			ConfigDataSelfBuildSectHomeStyleInfo configDataSelfBuildSectHomeStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectHomeStyleInfo(p);
 			if (configDataSelfBuildSectHomeStyleInfo == null)
 			{
 				m_hallIds.RemoveAt(num);
@@ -305,7 +305,7 @@ public class SBSectPlaqueStyleUIController : UIControllerBase
 				m_hallIds.Add(item.Key);
 			}
 		}
-		m_plaqueIds.AddRange(projectUPlayerContext.GamePlayer._0024IDe());
+		m_plaqueIds.AddRange(projectUPlayerContext.GamePlayer._0024rEe());
 		foreach (KeyValuePair<int, ConfigDataSelfBuildSectPlaqueStyleInfo> item2 in ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectPlaqueStyleInfo())
 		{
 			if (!m_plaqueIds.Contains(item2.Key))

@@ -7,15 +7,15 @@ namespace BlackJack.ProjectU.Common;
 public class LocalUserSummary
 {
 	[CompilerGenerated]
-	private string _0024wdA;
+	private string _0024oDA;
 
 	[CompilerGenerated]
-	private string _0024WdA;
+	private string _0024ODA;
 
 	public int Level = 1;
 
 	[CompilerGenerated]
-	private int _0024xdA;
+	private int _0024pDA;
 
 	public long HeadIcon;
 
@@ -34,19 +34,19 @@ public class LocalUserSummary
 	public string GuildName;
 
 	[CompilerGenerated]
-	private int _0024XdA;
+	private int _0024PDA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024wdA;
+			return _0024oDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wdA = value;
+			_0024oDA = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class LocalUserSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024WdA;
+			return _0024ODA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WdA = value;
+			_0024ODA = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class LocalUserSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024xdA;
+			return _0024pDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xdA = value;
+			_0024pDA = value;
 		}
 	}
 
@@ -83,58 +83,58 @@ public class LocalUserSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024XdA;
+			return _0024PDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XdA = value;
+			_0024PDA = value;
 		}
 	}
 
-	public static LocalUserSummary _0024iGb(UserSummary _1)
+	public static LocalUserSummary _0024ohb(UserSummary p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
 		return new LocalUserSummary
 		{
-			UserId = _1.UserId,
-			Name = _1.Name,
-			Level = _1.Level,
-			CurrChannelId = _1.CurrChannelId,
-			HeadIcon = _1.HeadIcon,
-			PeakArenaPlayOffRank = _1.PeakArenaPlayOffRank,
-			LogoutTime = _1.LogoutTime,
-			ChampionCharId = _1.ChampionCharId,
-			AllCharBattlePower = _1.AllCharBattlePower,
-			GuildName = _1.GuildName,
-			SBSectPlaqueStyleId = _1.SBSectPlaqueStyleId,
-			BattleShowIcon = _1.BattleShowIcon
+			UserId = p1.UserId,
+			Name = p1.Name,
+			Level = p1.Level,
+			CurrChannelId = p1.CurrChannelId,
+			HeadIcon = p1.HeadIcon,
+			PeakArenaPlayOffRank = p1.PeakArenaPlayOffRank,
+			LogoutTime = p1.LogoutTime,
+			ChampionCharId = p1.ChampionCharId,
+			AllCharBattlePower = p1.AllCharBattlePower,
+			GuildName = p1.GuildName,
+			SBSectPlaqueStyleId = p1.SBSectPlaqueStyleId,
+			BattleShowIcon = p1.BattleShowIcon
 		};
 	}
 
-	public static UserSummary _0024IGb(LocalUserSummary _1)
+	public static UserSummary _0024Ohb(LocalUserSummary p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
 		return new UserSummary
 		{
-			UserId = _1.UserId,
-			Name = _1.Name,
-			Level = _1.Level,
-			CurrChannelId = _1.CurrChannelId,
-			HeadIcon = _1.HeadIcon,
-			PeakArenaPlayOffRank = _1.PeakArenaPlayOffRank,
-			LogoutTime = _1.LogoutTime,
-			ChampionCharId = _1.ChampionCharId,
-			AllCharBattlePower = _1.AllCharBattlePower,
-			GuildName = _1.GuildName,
-			SBSectPlaqueStyleId = _1.SBSectPlaqueStyleId,
-			BattleShowIcon = _1.BattleShowIcon
+			UserId = p1.UserId,
+			Name = p1.Name,
+			Level = p1.Level,
+			CurrChannelId = p1.CurrChannelId,
+			HeadIcon = p1.HeadIcon,
+			PeakArenaPlayOffRank = p1.PeakArenaPlayOffRank,
+			LogoutTime = p1.LogoutTime,
+			ChampionCharId = p1.ChampionCharId,
+			AllCharBattlePower = p1.AllCharBattlePower,
+			GuildName = p1.GuildName,
+			SBSectPlaqueStyleId = p1.SBSectPlaqueStyleId,
+			BattleShowIcon = p1.BattleShowIcon
 		};
 	}
 }

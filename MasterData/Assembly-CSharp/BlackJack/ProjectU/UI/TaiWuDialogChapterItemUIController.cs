@@ -45,16 +45,16 @@ public class TaiWuDialogChapterItemUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateItem(TaiWuUnrealSeaNodeViewData _1, bool _1)
+	public void UpdateItem(TaiWuUnrealSeaNodeViewData p1, bool p2)
 	{
-		m_nodeData = _1;
-		bool flag = _1 != null && _1.IsDialog && _1.IsVisible;
+		m_nodeData = p1;
+		bool flag = p1 != null && p1.IsDialog && p1.IsVisible;
 		gameObject.SetActiveSafely(flag);
 		if (flag)
 		{
 			UpdateNodeTypeState();
-			UpdateDisplayText(_1);
-			UpdateSelectedState(_1);
+			UpdateDisplayText(p1);
+			UpdateSelectedState(p2);
 		}
 	}
 
@@ -63,15 +63,15 @@ public class TaiWuDialogChapterItemUIController : UIControllerBase
 		TaiWuUnrealSeaUIUtility.SetState(m_contentStateController, "Dialog");
 	}
 
-	private void UpdateDisplayText(TaiWuUnrealSeaNodeViewData _1)
+	private void UpdateDisplayText(TaiWuUnrealSeaNodeViewData p1)
 	{
 		if (m_nameText != null)
 		{
-			m_nameText.text = _1.DisplayName;
+			m_nameText.text = p1.DisplayName;
 		}
 	}
 
-	private void OnRootButtonClick(UIControllerBase _1)
+	private void OnRootButtonClick(UIControllerBase p1)
 	{
 		if (m_nodeData != null && m_nodeData.IsDialog)
 		{
@@ -79,11 +79,11 @@ public class TaiWuDialogChapterItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateSelectedState(bool _1)
+	public void UpdateSelectedState(bool p1)
 	{
 		if (m_selectImage != null)
 		{
-			m_selectImage.SetActiveSafely(_1);
+			m_selectImage.SetActiveSafely(p1);
 		}
 	}
 }

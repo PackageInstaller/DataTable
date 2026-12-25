@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectDefenceInfo
 {
 	[CompilerGenerated]
-	private SBSectDefencePlayerInfo _0024KqA;
+	private SBSectDefencePlayerInfo _0024DQA;
 
 	public Dictionary<int, SBSectCityDefenceInfo> CityDefenceInfos = new Dictionary<int, SBSectCityDefenceInfo>();
 
@@ -16,41 +16,41 @@ public class SBSectDefenceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KqA;
+			return _0024DQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KqA = value;
+			_0024DQA = value;
 		}
 	}
 
-	public SBSectDefenceInfo _0024Slb()
+	public SBSectDefenceInfo _0024YLb()
 	{
 		SBSectDefenceInfo sBSectDefenceInfo = new SBSectDefenceInfo();
 		if (PlayerInfo != null)
 		{
-			sBSectDefenceInfo.PlayerInfo = PlayerInfo._0024Olb();
+			sBSectDefenceInfo.PlayerInfo = PlayerInfo._0024ULb();
 		}
 		foreach (SBSectCityDefenceInfo value in CityDefenceInfos.Values)
 		{
-			SBSectCityDefenceInfo sBSectCityDefenceInfo = value._0024rlb();
+			SBSectCityDefenceInfo sBSectCityDefenceInfo = value._0024xLb();
 			sBSectDefenceInfo.CityDefenceInfos.Add(sBSectCityDefenceInfo.Id, sBSectCityDefenceInfo);
 		}
 		return sBSectDefenceInfo;
 	}
 
-	public void _0024tlb(int _1)
+	public void _0024zLb(int p1)
 	{
 		foreach (KeyValuePair<int, SBSectCityDefenceInfo> cityDefenceInfo in CityDefenceInfos)
 		{
-			cityDefenceInfo.Value._0024Rlb(_1);
+			cityDefenceInfo.Value._0024XLb(p1);
 		}
 	}
 
-	public int _0024Tlb(int _1, int _1)
+	public int _0024ZLb(int p1, int p2)
 	{
-		if (!CityDefenceInfos.TryGetValue(_1, out var value))
+		if (!CityDefenceInfos.TryGetValue(p1, out var value))
 		{
 			return 0;
 		}
@@ -68,13 +68,13 @@ public class SBSectDefenceInfo
 			foreach (int city in configDataSelfBuildSectRobotDefenceInfo.CityList)
 			{
 				ConfigDataSBSectRobotCityInfo configDataSBSectRobotCityInfo = ConfigDataLoader.Instance.GetConfigDataSBSectRobotCityInfo(city);
-				if (configDataSBSectRobotCityInfo.CityID != _1 || configDataSBSectRobotCityInfo.LevelBattlePowers == null)
+				if (configDataSBSectRobotCityInfo.CityID != p1 || configDataSBSectRobotCityInfo.LevelBattlePowers == null)
 				{
 					continue;
 				}
 				foreach (KeyValuePair<int, int> levelBattlePower in configDataSBSectRobotCityInfo.LevelBattlePowers)
 				{
-					if (levelBattlePower.Key == _1)
+					if (levelBattlePower.Key == p2)
 					{
 						return levelBattlePower.Value;
 					}

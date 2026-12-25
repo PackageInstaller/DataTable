@@ -113,18 +113,18 @@ public class GaoHuangJunMainUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void PlayShowOnBattleBack(int _1, int _1)
+	public void PlayShowOnBattleBack(int p1, int p2)
 	{
-		m_BGGroup.SetActiveSafely(_1: true);
-		HideUI(_1: true);
-		int sceneAnimIndex = GetSceneAnimIndex(_1);
-		int sceneAnimIndex2 = GetSceneAnimIndex(_1);
+		m_BGGroup.SetActiveSafely(p2: true);
+		HideUI(p1: true);
+		int sceneAnimIndex = GetSceneAnimIndex(p1);
+		int sceneAnimIndex2 = GetSceneAnimIndex(p2);
 		if (sceneAnimIndex != sceneAnimIndex2)
 		{
 			switch (sceneAnimIndex2)
@@ -155,12 +155,12 @@ public class GaoHuangJunMainUIController : UIControllerBase
 				break;
 			}
 		}
-		PlayRiguiComeout(_1, _1);
+		PlayRiguiComeout(p1, p2);
 	}
 
-	public void PlayShowOnOpen(int _1)
+	public void PlayShowOnOpen(int p1)
 	{
-		switch (GetSceneAnimIndex(_1))
+		switch (GetSceneAnimIndex(p1))
 		{
 		case 0:
 			PlaySceneIdle("bai1_2");
@@ -172,12 +172,12 @@ public class GaoHuangJunMainUIController : UIControllerBase
 			PlaySceneIdle("hei_2");
 			break;
 		}
-		PlayRiguiComeout(_1);
+		PlayRiguiComeout(p1);
 	}
 
-	public void PlayShowIdle(int _1)
+	public void PlayShowIdle(int p1)
 	{
-		switch (GetSceneAnimIndex(_1))
+		switch (GetSceneAnimIndex(p1))
 		{
 		case 0:
 			PlaySceneIdle("bai1_2");
@@ -189,22 +189,22 @@ public class GaoHuangJunMainUIController : UIControllerBase
 			PlaySceneIdle("hei_2");
 			break;
 		}
-		PlayRiguiIdle(_1);
+		PlayRiguiIdle(p1);
 	}
 
-	public void HideUI(bool _1)
+	public void HideUI(bool p1)
 	{
-		_1 &= m_sceneAnimState != null && m_riguiAnimState != null;
-		m_isUIHide = _1;
-		m_leftTopGroup.SetActiveSafely(!_1);
-		m_rightTopGroup.SetActiveSafely(!_1);
-		m_buttomGroup.SetActiveSafely(!_1);
-		m_qiChengBtn.SetActiveSafely(!_1);
+		p1 &= m_sceneAnimState != null && m_riguiAnimState != null;
+		m_isUIHide = p1;
+		m_leftTopGroup.SetActiveSafely(!p1);
+		m_rightTopGroup.SetActiveSafely(!p1);
+		m_buttomGroup.SetActiveSafely(!p1);
+		m_qiChengBtn.SetActiveSafely(!p1);
 	}
 
 	public void ShowUI()
 	{
-		HideUI(_1: false);
+		HideUI(p1: false);
 		m_rootStateCtrl.SetToUIStateExtra("Show");
 		if (EventOnPlayAnimEndShowUI != null)
 		{
@@ -212,13 +212,13 @@ public class GaoHuangJunMainUIController : UIControllerBase
 		}
 	}
 
-	private void PlaySceneIdle(string _1)
+	private void PlaySceneIdle(string p1)
 	{
 		if (m_sceneAnimState != null)
 		{
 			try
 			{
-				m_sceneAnimState.SetAnimation(0, _1, loop: true);
+				m_sceneAnimState.SetAnimation(0, p1, loop: true);
 			}
 			catch
 			{
@@ -277,15 +277,15 @@ public class GaoHuangJunMainUIController : UIControllerBase
 		}
 	}
 
-	private void OnScenePlayEnd(TrackEntry _1)
+	private void OnScenePlayEnd(TrackEntry p1)
 	{
-		if (m_sceneAnimState != null && !(_1.Animation.Name == "bai1_1"))
+		if (m_sceneAnimState != null && !(p1.Animation.Name == "bai1_1"))
 		{
-			_ = _1.Animation.Name == "hei_1";
+			_ = p1.Animation.Name == "hei_1";
 		}
 	}
 
-	private void OnRiguiPlayEnd(TrackEntry _1)
+	private void OnRiguiPlayEnd(TrackEntry p1)
 	{
 		if (m_riguiAnimState == null)
 		{
@@ -294,9 +294,9 @@ public class GaoHuangJunMainUIController : UIControllerBase
 				ShowUI();
 			}
 		}
-		else if (_1.TrackIndex == 0)
+		else if (p1.TrackIndex == 0)
 		{
-			if (!(_1.Animation.Name == "idle_1") && m_isUIHide)
+			if (!(p1.Animation.Name == "idle_1") && m_isUIHide)
 			{
 				TrackEntry current = m_riguiAnimState.GetCurrent(1);
 				if (current == null || (current.IsComplete && current.Next == null))
@@ -305,20 +305,20 @@ public class GaoHuangJunMainUIController : UIControllerBase
 				}
 			}
 		}
-		else if (_1.TrackIndex == 1 && m_isUIHide && _1.Next == null)
+		else if (p1.TrackIndex == 1 && m_isUIHide && p1.Next == null)
 		{
 			ShowUI();
 		}
 	}
 
-	private void PlayRiguiIdle(int _1 = 0)
+	private void PlayRiguiIdle(int p1 = 0)
 	{
 		if (m_riguiAnimState != null)
 		{
 			try
 			{
 				m_riguiAnimState.SetAnimation(0, "idle_2", loop: true).MixDuration = 0f;
-				TrackEntry trackEntry = m_riguiAnimState.SetAnimation(1, GetPointerAnim(_1), loop: false);
+				TrackEntry trackEntry = m_riguiAnimState.SetAnimation(1, GetPointerAnim(p1), loop: false);
 				trackEntry.MixDuration = 0f;
 				trackEntry.TrackTime = trackEntry.Animation.Duration * 0.98f;
 			}
@@ -328,9 +328,9 @@ public class GaoHuangJunMainUIController : UIControllerBase
 		}
 	}
 
-	private string GetPointerAnim(int _1)
+	private string GetPointerAnim(int p1)
 	{
-		int num = _1 % m_pointerAnimNames.Length;
+		int num = p1 % m_pointerAnimNames.Length;
 		if (num < 0)
 		{
 			num += m_pointerAnimNames.Length;
@@ -338,7 +338,7 @@ public class GaoHuangJunMainUIController : UIControllerBase
 		return m_pointerAnimNames[num];
 	}
 
-	private void PlayRiguiComeout(int _1 = 0)
+	private void PlayRiguiComeout(int p1 = 0)
 	{
 		if (m_riguiAnimState != null)
 		{
@@ -348,7 +348,7 @@ public class GaoHuangJunMainUIController : UIControllerBase
 				trackEntry.MixDuration = 0f;
 				trackEntry.TrackTime = 0f;
 				m_riguiAnimState.AddAnimation(0, "idle_2", loop: true, 0f);
-				TrackEntry trackEntry2 = m_riguiAnimState.SetAnimation(1, GetPointerAnim(_1), loop: false);
+				TrackEntry trackEntry2 = m_riguiAnimState.SetAnimation(1, GetPointerAnim(p1), loop: false);
 				trackEntry2.Delay = trackEntry.Animation.Duration;
 				trackEntry2.TrackTime = trackEntry2.Animation.Duration * 0.98f;
 			}
@@ -358,7 +358,7 @@ public class GaoHuangJunMainUIController : UIControllerBase
 		}
 	}
 
-	private void PlayRiguiComeout(int _1, int _1)
+	private void PlayRiguiComeout(int p1, int p2)
 	{
 		if (m_riguiAnimState == null)
 		{
@@ -370,10 +370,10 @@ public class GaoHuangJunMainUIController : UIControllerBase
 			trackEntry.MixDuration = 0f;
 			trackEntry.TrackTime = 0f;
 			m_riguiAnimState.AddAnimation(0, "idle_2", loop: true, 0f);
-			_1 = Mathf.Clamp(_1, 0, m_pointerAnimNames.Length - 1);
-			_1 = Mathf.Clamp(_1, 0, _1);
-			m_riguiAnimState.SetAnimation(1, GetPointerAnim(_1), loop: false).Delay = trackEntry.Animation.Duration * 0.9f;
-			for (int i = _1 + 1; i <= _1; i++)
+			p2 = Mathf.Clamp(p2, 0, m_pointerAnimNames.Length - 1);
+			p1 = Mathf.Clamp(p1, 0, p2);
+			m_riguiAnimState.SetAnimation(1, GetPointerAnim(p1), loop: false).Delay = trackEntry.Animation.Duration * 0.9f;
+			for (int i = p1 + 1; i <= p2; i++)
 			{
 				m_riguiAnimState.AddAnimation(1, GetPointerAnim(i), loop: false, 0f);
 			}
@@ -450,18 +450,18 @@ public class GaoHuangJunMainUIController : UIControllerBase
 		Debug.LogErrorFormat("[GaoHuangJunUITask]找不到日晷立绘（spine），资源路径:{0}", text2);
 	}
 
-	private bool IsDay(int _1)
+	private bool IsDay(int p1)
 	{
-		if (_1 < 0 || _1 >= 4)
+		if (p1 < 0 || p1 >= 4)
 		{
-			return _1 >= 7;
+			return p1 >= 7;
 		}
 		return true;
 	}
 
-	private int GetSceneAnimIndex(int _1)
+	private int GetSceneAnimIndex(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		default:
 			return 0;

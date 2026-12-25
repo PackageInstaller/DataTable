@@ -29,16 +29,16 @@ public class RefineDemonOrder
 
 	public RefineDemonGameContext m_refineDemonGameContext;
 
-	public static RefineDemonOrder _0024Qsc(int _1, bool _1, RefineDemonGameInstance _1)
+	public static RefineDemonOrder _0024Ktc(int p1, bool p2, RefineDemonGameInstance p3)
 	{
-		DebugUtility._0024qdb($"Create RefineDemonOrder orderConfigId:{_1} isBonusOrder:{_1}");
+		DebugUtility._0024VDb($"Create RefineDemonOrder orderConfigId:{p1} isBonusOrder:{p2}");
 		RefineDemonOrder refineDemonOrder = new RefineDemonOrder();
-		refineDemonOrder.m_orderConfigId = _1;
-		refineDemonOrder.m_orderInfoConfig = ConfigDataLoader.Instance.GetConfigDataRefineDemonOrderInfo(_1);
+		refineDemonOrder.m_orderConfigId = p1;
+		refineDemonOrder.m_orderInfoConfig = ConfigDataLoader.Instance.GetConfigDataRefineDemonOrderInfo(p1);
 		refineDemonOrder.m_isConditionalOrder = refineDemonOrder.m_orderInfoConfig.IsCondOrder;
-		refineDemonOrder.m_isBonusOrder = _1;
+		refineDemonOrder.m_isBonusOrder = p2;
 		refineDemonOrder.m_leftTimeMillSeconds = refineDemonOrder.m_orderInfoConfig.ExistMilliSeconds;
-		refineDemonOrder.m_refineDemonGameContext = _1.m_context;
+		refineDemonOrder.m_refineDemonGameContext = p3.m_context;
 		if (refineDemonOrder.m_isConditionalOrder)
 		{
 			int count = refineDemonOrder.m_orderInfoConfig.FixRecipe.Count;
@@ -52,25 +52,25 @@ public class RefineDemonOrder
 		}
 		else
 		{
-			refineDemonOrder.m_requiredWeaponId = _1._0024Psc(_1._0024psc(RefineDemonMaterialType.RefineDemonMaterialType_Armor));
-			refineDemonOrder.m_requiredDemonId = _1._0024Psc(_1._0024psc(RefineDemonMaterialType.RefineDemonMaterialType_Demon));
+			refineDemonOrder.m_requiredWeaponId = p3._0024Jtc(p3._0024jtc(RefineDemonMaterialType.RefineDemonMaterialType_Armor));
+			refineDemonOrder.m_requiredDemonId = p3._0024Jtc(p3._0024jtc(RefineDemonMaterialType.RefineDemonMaterialType_Demon));
 			refineDemonOrder.m_requiredGemIds = new List<int>();
-			_1._0024qsc(_1._0024psc(RefineDemonMaterialType.RefineDemonMaterialType_Color), refineDemonOrder.m_requiredGemIds, refineDemonOrder.m_orderInfoConfig.RandomRecipes);
+			p3._0024ktc(p3._0024jtc(RefineDemonMaterialType.RefineDemonMaterialType_Color), refineDemonOrder.m_requiredGemIds, refineDemonOrder.m_orderInfoConfig.RandomRecipes);
 		}
 		return refineDemonOrder;
 	}
 
-	public void _0024rsc(int _1)
+	public void _0024ltc(int p1)
 	{
-		m_leftTimeMillSeconds = Math.Max(0, m_leftTimeMillSeconds - _1);
+		m_leftTimeMillSeconds = Math.Max(0, m_leftTimeMillSeconds - p1);
 	}
 
-	public float _0024Rsc()
+	public float _0024Ltc()
 	{
 		return (float)m_leftTimeMillSeconds * 1f / (float)m_orderInfoConfig.ExistMilliSeconds;
 	}
 
-	public Rarity _0024ssc()
+	public Rarity _0024mtc()
 	{
 		Rarity rarity = Rarity.Rarity_SSR;
 		foreach (LeftTime2ScoreRate leftTimeReward in m_orderInfoConfig.LeftTimeRewards)
@@ -84,7 +84,7 @@ public class RefineDemonOrder
 		return rarity;
 	}
 
-	public int _0024Ssc()
+	public int _0024Mtc()
 	{
 		int num = 1;
 		for (int i = 0; i < m_orderInfoConfig.LeftTimeRewards.Count; i++)
@@ -98,7 +98,7 @@ public class RefineDemonOrder
 		return num;
 	}
 
-	public bool _0024tsc()
+	public bool _0024ntc()
 	{
 		int count = m_orderInfoConfig.LeftTimeRewards.Count;
 		if (count <= 1)

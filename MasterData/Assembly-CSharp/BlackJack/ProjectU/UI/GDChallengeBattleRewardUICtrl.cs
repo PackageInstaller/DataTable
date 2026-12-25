@@ -26,49 +26,49 @@ public class GDChallengeBattleRewardUICtrl : UIControllerBase
 		m_rewardBtn.onClick.AddListener(OnRewardClick);
 	}
 
-	public GDChallengeRewardState UpdateView(GDTribulationLevelInfo _1, LimitTreasureInfo _1)
+	public GDChallengeRewardState UpdateView(GDTribulationLevelInfo p1, LimitTreasureInfo p2)
 	{
-		m_treasureInfo = _1;
-		m_rewardState = GetChallengeTreasureState(_1.LevelID, _1, _1);
-		string text = "Lock";
+		m_treasureInfo = p2;
+		m_rewardState = GetChallengeTreasureState(p1.LevelID, p2, p1);
+		string p3 = "Lock";
 		switch (m_rewardState)
 		{
 		case GDChallengeRewardState.Got:
-			text = "Got";
+			p3 = "Got";
 			break;
 		case GDChallengeRewardState.CanGet:
-			text = "CanOpen";
+			p3 = "CanOpen";
 			break;
 		case GDChallengeRewardState.Expired:
-			text = "Expired";
+			p3 = "Expired";
 			break;
 		}
-		m_mainStateCtrl.SetToUIStateExtra(text, true);
+		m_mainStateCtrl.SetToUIStateExtra(p3, p2: true);
 		return m_rewardState;
 	}
 
-	private GDChallengeRewardState GetChallengeTreasureState(int _1, LimitTreasureInfo _1, GDTribulationLevelInfo _1 = null)
+	private GDChallengeRewardState GetChallengeTreasureState(int p1, LimitTreasureInfo p2, GDTribulationLevelInfo p3 = null)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
-			_1 = GDTribulationMainUtil.GetGDTribulationLevelInfo(_1);
+			p3 = GDTribulationMainUtil.GetGDTribulationLevelInfo(p1);
 		}
-		if (_1 == null)
+		if (p3 == null)
 		{
 			return GDChallengeRewardState.Lock;
 		}
-		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(_1.LevelID);
+		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(p3.LevelID);
 		bool flag = false;
-		if (_1.EndWeeks > 0)
+		if (p2.EndWeeks > 0)
 		{
-			DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
-			if (GDTribulationMainUtil.GetChallengeTreasureEndTime(configDataGDTribulationLevelInfo.EntryId, _1) < dateTime)
+			DateTime dateTime = GameStaticVar.gamePlayer._0024PUd();
+			if (GDTribulationMainUtil.GetChallengeTreasureEndTime(configDataGDTribulationLevelInfo.EntryId, p2) < dateTime)
 			{
 				flag = true;
 			}
 		}
 		bool value = false;
-		if (!_1.LimitTreasureInfos.TryGetValue(_1.TId, out value))
+		if (!p3.LimitTreasureInfos.TryGetValue(p2.TId, out value))
 		{
 			if (!flag)
 			{

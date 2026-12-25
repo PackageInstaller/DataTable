@@ -14,7 +14,7 @@ using UnityEngine.SceneManagement;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HotSpringGameSceneTask(string _1) : MapSceneTaskBase(typeof(HotSpringGameSceneTask).Name)
+public class HotSpringGameSceneTask(string p1) : MapSceneTaskBase(typeof(HotSpringGameSceneTask).Name)
 {
 	public Action<bool> ActionOnLoadEnd;
 
@@ -50,12 +50,12 @@ public class HotSpringGameSceneTask(string _1) : MapSceneTaskBase(typeof(HotSpri
 
 	protected override LayerDesc[] LayerDescArray => m_layerDes;
 
-	public static void ShowScene(Action<bool> _1)
+	public static void ShowScene(Action<bool> p1)
 	{
 		if (m_isLoading)
 		{
 			Debug.LogError("HotSpringGameSceneTask is loading");
-			_1?.Invoke(obj: false);
+			p1?.Invoke(obj: false);
 			return;
 		}
 		m_isLoading = true;
@@ -85,17 +85,17 @@ public class HotSpringGameSceneTask(string _1) : MapSceneTaskBase(typeof(HotSpri
 		if (Instance != null)
 		{
 			m_isLoading = false;
-			_1?.Invoke(obj: true);
+			p1?.Invoke(obj: true);
 		}
 		else
 		{
 			Instance = new HotSpringGameSceneTask(typeof(HotSpringGameSceneTask).Name);
-			Instance.ActionOnLoadEnd = _1;
+			Instance.ActionOnLoadEnd = p1;
 			Instance.Start();
 		}
 	}
 
-	public static void HideScene(bool _1)
+	public static void HideScene(bool p1)
 	{
 		if (Instance == null)
 		{
@@ -105,7 +105,7 @@ public class HotSpringGameSceneTask(string _1) : MapSceneTaskBase(typeof(HotSpri
 		{
 			if (CommonUITask.Instance.EnterMapType == EnterMapType.World)
 			{
-				WorldMapTask.StartTask(_1: true);
+				WorldMapTask.StartTask(p1: true);
 			}
 			else if (CampMapTask.Instance != null)
 			{
@@ -114,8 +114,8 @@ public class HotSpringGameSceneTask(string _1) : MapSceneTaskBase(typeof(HotSpri
 			CommonUITask.Instance.HideItemDescView();
 		}
 		DialogUITask.PauseUITask();
-		Instance.SetActive(_1: false);
-		if (_1)
+		Instance.SetActive(p1: false);
+		if (p1)
 		{
 			Instance.Stop();
 		}
@@ -139,9 +139,9 @@ public class HotSpringGameSceneTask(string _1) : MapSceneTaskBase(typeof(HotSpri
 		base.OnStop();
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			UnityEngine.SceneManagement.SceneManager.SetActiveScene(m_scene);
 		}
@@ -168,7 +168,7 @@ public class HotSpringGameSceneTask(string _1) : MapSceneTaskBase(typeof(HotSpri
 		m_springGameActorDic.Clear();
 	}
 
-	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		UnitySceneLayer unitySceneLayer = m_layerArray[0] as UnitySceneLayer;
 		if (unitySceneLayer == null)
@@ -189,10 +189,10 @@ public class HotSpringGameSceneTask(string _1) : MapSceneTaskBase(typeof(HotSpri
 			m_ActorSlotList.Add(gameObject.transform.Find("7").gameObject);
 			m_largeFogEfx = gameObject.transform.Find("FX_wenquan_Large").gameObject;
 			m_smallFogEfx = gameObject.transform.Find("FX_wenquan_Small").gameObject;
-			m_smallFogEfx.SetActiveSafely(_1: true);
-			m_largeFogEfx.SetActiveSafely(_1: false);
+			m_smallFogEfx.SetActiveSafely(p2: true);
+			m_largeFogEfx.SetActiveSafely(p2: false);
 			m_enterGameTimeline = unitySceneLayer.UnitySceneRootObjs.Find((GameObject gameObject2) => gameObject2.name == "CutScene_WenQuan_01").GetComponent<PlayableDirector>();
-			base.OnLoadStaticResCompleted(_1);
+			base.OnLoadStaticResCompleted(p1);
 			m_isLoading = false;
 			if (ActionOnLoadEnd != null)
 			{
@@ -201,30 +201,30 @@ public class HotSpringGameSceneTask(string _1) : MapSceneTaskBase(typeof(HotSpri
 		}
 	}
 
-	public void RefreshActors(List<int> _1)
+	public void RefreshActors(List<int> p1)
 	{
 		ClearActors();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			int num = _1.get_Item(i);
+			int num = p1.get_Item(i);
 			GameObject gameObject = m_ActorSlotList.get_Item(i);
 			HotSpringGameActor hotSpringGameActor = HotSpringGameActor.Create(num, gameObject.transform);
 			hotSpringGameActor.transform.localPosition = Vector3.zero;
 			hotSpringGameActor.transform.localRotation = Quaternion.identity;
-			hotSpringGameActor.PlayAnimation(hotSpringGameActor.IdleAnim, _1: false);
+			hotSpringGameActor.PlayAnimation(hotSpringGameActor.IdleAnim, p2: false);
 			m_springGameActorDic.Add(num, hotSpringGameActor);
 		}
 	}
 
-	public HotSpringGameActor GetActor(int _1)
+	public HotSpringGameActor GetActor(int p1)
 	{
-		m_springGameActorDic.TryGetValue(_1, out var value);
+		m_springGameActorDic.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public HotSpringGameActor RaycastFindActor(Vector2 _1)
+	public HotSpringGameActor RaycastFindActor(Vector2 p1)
 	{
-		if (Physics.Raycast(m_mainCamera.ScreenPointToRay(_1), out var hitInfo, float.PositiveInfinity, LayerMask.GetMask("Character")))
+		if (Physics.Raycast(m_mainCamera.ScreenPointToRay(p1), out var hitInfo, float.PositiveInfinity, LayerMask.GetMask("Character")))
 		{
 			HotSpringGameActor componentInParent = hitInfo.collider.gameObject.GetComponentInParent<HotSpringGameActor>();
 			if ((bool)componentInParent)
@@ -235,28 +235,28 @@ public class HotSpringGameSceneTask(string _1) : MapSceneTaskBase(typeof(HotSpri
 		return null;
 	}
 
-	public void PlayEnterGameTimeline(Action _1)
+	public void PlayEnterGameTimeline(Action p1)
 	{
 		if (m_enterGameTimeline == null)
 		{
 			Debug.LogError("m_enterGameTimeline==null");
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 			return;
 		}
-		m_enterGameTimeline.SetActiveSafely(_1: true);
+		m_enterGameTimeline.SetActiveSafely(p2: true);
 		m_enterGameTimeline.time = 0.0;
 		double duration = m_enterGameTimeline.duration;
 		m_enterGameTimeline.Play();
 		Singleton<TimerManager>.Instance.Start((float)duration, () =>
 		{
 			m_enterGameTimeline.Stop();
-			m_enterGameTimeline.SetActiveSafely(_1: false);
-			if (_1 != null)
+			m_enterGameTimeline.SetActiveSafely(p2: false);
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

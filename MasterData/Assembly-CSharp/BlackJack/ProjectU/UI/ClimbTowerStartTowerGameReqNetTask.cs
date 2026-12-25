@@ -14,13 +14,13 @@ public class ClimbTowerStartTowerGameReqNetTask : NetWorkTaskBase
 
 	public IEnumerable<int> m_restrictIds { get; private set; }
 
-	public ClimbTowerStartTowerGameReqNetTask(int _1, IEnumerable<int> _1, int _1, IEnumerable<int> _1)
-		: base(10f, true, false)
+	public ClimbTowerStartTowerGameReqNetTask(int p1, IEnumerable<int> p2, int p3, IEnumerable<int> p4)
+		: base(10f, p2: true, p3: false)
 	{
-		m_towerId = _1;
-		m_difficulty = _1;
-		m_formationCharIds = _1;
-		m_restrictIds = _1;
+		m_towerId = p1;
+		m_difficulty = p3;
+		m_formationCharIds = p2;
+		m_restrictIds = p4;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -51,9 +51,9 @@ public class ClimbTowerStartTowerGameReqNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnClimbTowerStartTowerGameAck(int _1)
+	private void OnClimbTowerStartTowerGameAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

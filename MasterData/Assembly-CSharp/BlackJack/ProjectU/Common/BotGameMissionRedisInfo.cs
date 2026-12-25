@@ -6,27 +6,27 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameMissionRedisInfo
 {
 	[CompilerGenerated]
-	private int _0024eAA;
+	private int _0024wAA;
 
 	public List<string> UserIds = new List<string>();
 
 	[CompilerGenerated]
-	private int _0024EAA;
+	private int _0024WAA;
 
 	[CompilerGenerated]
-	private bool _0024fAA;
+	private bool _0024xAA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024eAA;
+			return _0024wAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eAA = value;
+			_0024wAA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class BotGameMissionRedisInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EAA;
+			return _0024WAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EAA = value;
+			_0024WAA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class BotGameMissionRedisInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fAA;
+			return _0024xAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fAA = value;
+			_0024xAA = value;
 		}
 	}
 }

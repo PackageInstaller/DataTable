@@ -44,68 +44,68 @@ public class MoziRoadLevelItemController : RollScrollItem
 		m_itemButton.onClick.AddListener(OnItemClick);
 	}
 
-	public void Refresh(MoziRoadStoryLevelItemData _1, int _1)
+	public void Refresh(MoziRoadStoryLevelItemData p1, int p2)
 	{
-		m_data = _1;
-		m_rootStateCtrl.SetToUIStateExtra(GetRootStateName(_1));
-		m_bigSmallStateCtrl.SetToUIStateExtra(GetBigSmallStateName(_1));
-		m_nameText.text = ConfigDataUtils._0024MGb(_1.levelConfig.NameStrKey);
-		if (MoziRoadUtils.IsTimeReach(_1.unlockTime))
+		m_data = p1;
+		m_rootStateCtrl.SetToUIStateExtra(GetRootStateName(p1));
+		m_bigSmallStateCtrl.SetToUIStateExtra(GetBigSmallStateName(p1));
+		m_nameText.text = ConfigDataUtils._0024Shb(p1.levelConfig.NameStrKey);
+		if (MoziRoadUtils.IsTimeReach(p1.unlockTime))
 		{
-			m_unlockTimeObj.SetActiveSafely(_1: false);
+			m_unlockTimeObj.SetActiveSafely(p2: false);
 			return;
 		}
-		m_unlockTimeObj.SetActiveSafely(_1: true);
-		m_unlockTimeText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziUnlockTimeInfo4), _1.unlockTime.Month, _1.unlockTime.Day);
+		m_unlockTimeObj.SetActiveSafely(p2: true);
+		m_unlockTimeText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziUnlockTimeInfo4), p1.unlockTime.Month, p1.unlockTime.Day);
 	}
 
-	public override void SetSelectState(bool _1)
+	public override void SetSelectState(bool p1)
 	{
-		if (m_isCenter != _1)
+		if (m_isCenter != p1)
 		{
-			m_isCenter = _1;
-			if (_1 && ItemSelectCallback != null)
+			m_isCenter = p1;
+			if (p1 && ItemSelectCallback != null)
 			{
 				ItemSelectCallback(this);
 			}
 		}
 	}
 
-	private string GetRootStateName(MoziRoadStoryLevelItemData _1)
+	private string GetRootStateName(MoziRoadStoryLevelItemData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return "Lock";
 		}
-		if (!_1.isUnlock)
+		if (!p1.isUnlock)
 		{
 			return "Lock";
 		}
-		if (_1.isCompleted)
+		if (p1.isCompleted)
 		{
 			return "Clear";
 		}
 		return "Normal";
 	}
 
-	private string GetBigSmallStateName(MoziRoadStoryLevelItemData _1)
+	private string GetBigSmallStateName(MoziRoadStoryLevelItemData p1)
 	{
-		if (_1 == null || _1.levelConfig == null)
+		if (p1 == null || p1.levelConfig == null)
 		{
 			return "SmallGrey";
 		}
-		for (int i = 0; i < _1.levelConfig.UnlockUnits.Count; i++)
+		for (int i = 0; i < p1.levelConfig.UnlockUnits.Count; i++)
 		{
-			if (_1.levelConfig.UnlockUnits.get_Item(i).UnitType == MoziBossUnitType.MoziBossUnitType_Core)
+			if (p1.levelConfig.UnlockUnits.get_Item(i).UnitType == MoziBossUnitType.MoziBossUnitType_Core)
 			{
-				if (!_1.isUnlock)
+				if (!p1.isUnlock)
 				{
 					return "BigGrey";
 				}
 				return "Big";
 			}
 		}
-		if (!_1.isUnlock)
+		if (!p1.isUnlock)
 		{
 			return "SmallGrey";
 		}

@@ -75,14 +75,14 @@ public sealed class ConfigDataCollectionParamInfo : IMessage<ConfigDataCollectio
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCollectionParamInfo(ConfigDataCollectionParamInfo _1)
+	public ConfigDataCollectionParamInfo(ConfigDataCollectionParamInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Choice1_ = _1.Choice1_.Clone();
-		Choice2_ = _1.Choice2_.Clone();
-		Choice3_ = _1.Choice3_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Choice1_ = p1.Choice1_.Clone();
+		Choice2_ = p1.Choice2_.Clone();
+		Choice3_ = p1.Choice3_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -92,39 +92,39 @@ public sealed class ConfigDataCollectionParamInfo : IMessage<ConfigDataCollectio
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCollectionParamInfo);
+		return Equals(p1 as ConfigDataCollectionParamInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCollectionParamInfo _1)
+	public bool Equals(ConfigDataCollectionParamInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Choice1_.Equals(_1.Choice1_))
+		if (!Choice1_.Equals(p1.Choice1_))
 		{
 			return false;
 		}
-		if (!Choice2_.Equals(_1.Choice2_))
+		if (!Choice2_.Equals(p1.Choice2_))
 		{
 			return false;
 		}
-		if (!Choice3_.Equals(_1.Choice3_))
+		if (!Choice3_.Equals(p1.Choice3_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -152,19 +152,19 @@ public sealed class ConfigDataCollectionParamInfo : IMessage<ConfigDataCollectio
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Choice1_.WriteTo(_1, _repeated_Choice1_codec);
-		Choice2_.WriteTo(_1, _repeated_Choice2_codec);
-		Choice3_.WriteTo(_1, _repeated_Choice3_codec);
+		Choice1_.WriteTo(p1, _repeated_Choice1_codec);
+		Choice2_.WriteTo(p1, _repeated_Choice2_codec);
+		Choice3_.WriteTo(p1, _repeated_Choice3_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -187,20 +187,20 @@ public sealed class ConfigDataCollectionParamInfo : IMessage<ConfigDataCollectio
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCollectionParamInfo _1)
+	public void MergeFrom(ConfigDataCollectionParamInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Choice1_ == CommonFields.DefaultItemInfos)
 		{
 			Choice1_ = CommonFields.TempItemInfos;
-			Choice1_.Add(_1.Choice1_);
+			Choice1_.Add(p1.Choice1_);
 			if (Choice1_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -212,12 +212,12 @@ public sealed class ConfigDataCollectionParamInfo : IMessage<ConfigDataCollectio
 		}
 		else
 		{
-			Choice1_.Add(_1.Choice1_);
+			Choice1_.Add(p1.Choice1_);
 		}
 		if (Choice2_ == CommonFields.DefaultItemInfos)
 		{
 			Choice2_ = CommonFields.TempItemInfos;
-			Choice2_.Add(_1.Choice2_);
+			Choice2_.Add(p1.Choice2_);
 			if (Choice2_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -229,12 +229,12 @@ public sealed class ConfigDataCollectionParamInfo : IMessage<ConfigDataCollectio
 		}
 		else
 		{
-			Choice2_.Add(_1.Choice2_);
+			Choice2_.Add(p1.Choice2_);
 		}
 		if (Choice3_ == CommonFields.DefaultItemInfos)
 		{
 			Choice3_ = CommonFields.TempItemInfos;
-			Choice3_.Add(_1.Choice3_);
+			Choice3_.Add(p1.Choice3_);
 			if (Choice3_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -246,30 +246,30 @@ public sealed class ConfigDataCollectionParamInfo : IMessage<ConfigDataCollectio
 		}
 		else
 		{
-			Choice3_.Add(_1.Choice3_);
+			Choice3_.Add(p1.Choice3_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (Choice1_ == CommonFields.DefaultItemInfos)
 				{
 					Choice1_ = CommonFields.TempItemInfos;
-					Choice1_.AddEntriesFrom(_1, _repeated_Choice1_codec);
+					Choice1_.AddEntriesFrom(p1, _repeated_Choice1_codec);
 					if (Choice1_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -281,14 +281,14 @@ public sealed class ConfigDataCollectionParamInfo : IMessage<ConfigDataCollectio
 				}
 				else
 				{
-					Choice1_.AddEntriesFrom(_1, _repeated_Choice1_codec);
+					Choice1_.AddEntriesFrom(p1, _repeated_Choice1_codec);
 				}
 				break;
 			case 34u:
 				if (Choice2_ == CommonFields.DefaultItemInfos)
 				{
 					Choice2_ = CommonFields.TempItemInfos;
-					Choice2_.AddEntriesFrom(_1, _repeated_Choice2_codec);
+					Choice2_.AddEntriesFrom(p1, _repeated_Choice2_codec);
 					if (Choice2_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -300,14 +300,14 @@ public sealed class ConfigDataCollectionParamInfo : IMessage<ConfigDataCollectio
 				}
 				else
 				{
-					Choice2_.AddEntriesFrom(_1, _repeated_Choice2_codec);
+					Choice2_.AddEntriesFrom(p1, _repeated_Choice2_codec);
 				}
 				break;
 			case 42u:
 				if (Choice3_ == CommonFields.DefaultItemInfos)
 				{
 					Choice3_ = CommonFields.TempItemInfos;
-					Choice3_.AddEntriesFrom(_1, _repeated_Choice3_codec);
+					Choice3_.AddEntriesFrom(p1, _repeated_Choice3_codec);
 					if (Choice3_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -319,7 +319,7 @@ public sealed class ConfigDataCollectionParamInfo : IMessage<ConfigDataCollectio
 				}
 				else
 				{
-					Choice3_.AddEntriesFrom(_1, _repeated_Choice3_codec);
+					Choice3_.AddEntriesFrom(p1, _repeated_Choice3_codec);
 				}
 				break;
 			}

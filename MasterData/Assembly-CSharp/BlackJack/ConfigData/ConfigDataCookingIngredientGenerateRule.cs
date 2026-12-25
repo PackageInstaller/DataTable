@@ -95,14 +95,14 @@ public sealed class ConfigDataCookingIngredientGenerateRule : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCookingIngredientGenerateRule(ConfigDataCookingIngredientGenerateRule _1)
+	public ConfigDataCookingIngredientGenerateRule(ConfigDataCookingIngredientGenerateRule p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		StageOneTotalIngredientCount_ = _1.StageOneTotalIngredientCount_;
-		StageTwoTotalIngredientCount_ = _1.StageTwoTotalIngredientCount_;
-		StageThreeTotalIngredientCount_ = _1.StageThreeTotalIngredientCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		StageOneTotalIngredientCount_ = p1.StageOneTotalIngredientCount_;
+		StageTwoTotalIngredientCount_ = p1.StageTwoTotalIngredientCount_;
+		StageThreeTotalIngredientCount_ = p1.StageThreeTotalIngredientCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataCookingIngredientGenerateRule : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCookingIngredientGenerateRule);
+		return Equals(p1 as ConfigDataCookingIngredientGenerateRule);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCookingIngredientGenerateRule _1)
+	public bool Equals(ConfigDataCookingIngredientGenerateRule p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (StageOneTotalIngredientCount != _1.StageOneTotalIngredientCount)
+		if (StageOneTotalIngredientCount != p1.StageOneTotalIngredientCount)
 		{
 			return false;
 		}
-		if (StageTwoTotalIngredientCount != _1.StageTwoTotalIngredientCount)
+		if (StageTwoTotalIngredientCount != p1.StageTwoTotalIngredientCount)
 		{
 			return false;
 		}
-		if (StageThreeTotalIngredientCount != _1.StageThreeTotalIngredientCount)
+		if (StageThreeTotalIngredientCount != p1.StageThreeTotalIngredientCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataCookingIngredientGenerateRule : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (StageOneTotalIngredientCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(StageOneTotalIngredientCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(StageOneTotalIngredientCount);
 		}
 		if (StageTwoTotalIngredientCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StageTwoTotalIngredientCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StageTwoTotalIngredientCount);
 		}
 		if (StageThreeTotalIngredientCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(StageThreeTotalIngredientCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(StageThreeTotalIngredientCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataCookingIngredientGenerateRule : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCookingIngredientGenerateRule _1)
+	public void MergeFrom(ConfigDataCookingIngredientGenerateRule p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.StageOneTotalIngredientCount != 0)
+			if (p1.StageOneTotalIngredientCount != 0)
 			{
-				StageOneTotalIngredientCount = _1.StageOneTotalIngredientCount;
+				StageOneTotalIngredientCount = p1.StageOneTotalIngredientCount;
 			}
-			if (_1.StageTwoTotalIngredientCount != 0)
+			if (p1.StageTwoTotalIngredientCount != 0)
 			{
-				StageTwoTotalIngredientCount = _1.StageTwoTotalIngredientCount;
+				StageTwoTotalIngredientCount = p1.StageTwoTotalIngredientCount;
 			}
-			if (_1.StageThreeTotalIngredientCount != 0)
+			if (p1.StageThreeTotalIngredientCount != 0)
 			{
-				StageThreeTotalIngredientCount = _1.StageThreeTotalIngredientCount;
+				StageThreeTotalIngredientCount = p1.StageThreeTotalIngredientCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				StageOneTotalIngredientCount = _1.ReadInt32();
+				StageOneTotalIngredientCount = p1.ReadInt32();
 				break;
 			case 32u:
-				StageTwoTotalIngredientCount = _1.ReadInt32();
+				StageTwoTotalIngredientCount = p1.ReadInt32();
 				break;
 			case 40u:
-				StageThreeTotalIngredientCount = _1.ReadInt32();
+				StageThreeTotalIngredientCount = p1.ReadInt32();
 				break;
 			}
 		}

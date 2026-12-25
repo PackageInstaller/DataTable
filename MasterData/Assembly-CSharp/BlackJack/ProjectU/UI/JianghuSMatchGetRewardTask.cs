@@ -14,11 +14,11 @@ public class JianghuSMatchGetRewardTask : NetWorkTaskBase
 
 	public List<BagItem> RewardList { get; set; }
 
-	public JianghuSMatchGetRewardTask(bool _1, int _1, int _1)
+	public JianghuSMatchGetRewardTask(bool p1, int p2, int p3)
 	{
-		m_racing = ((!_1) ? 1 : 2);
-		m_challengeId = _1;
-		m_index = _1;
+		m_racing = ((!p1) ? 1 : 2);
+		m_challengeId = p2;
+		m_index = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -38,10 +38,10 @@ public class JianghuSMatchGetRewardTask : NetWorkTaskBase
 		m_playerContext.EventOnCliqueChallengeSparringMatchGetRewardAck -= OnAck;
 	}
 
-	private void OnAck(int _1, List<BagItem> _1)
+	private void OnAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		RewardList = _1;
+		Result = p1;
+		RewardList = p2;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

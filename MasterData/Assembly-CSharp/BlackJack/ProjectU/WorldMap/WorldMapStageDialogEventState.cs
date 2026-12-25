@@ -24,18 +24,18 @@ public class WorldMapStageDialogEventState : WorldMapHappenStateBase
 		ConfigDataWayPointEventInfo curWayPointEventConf = CurWayPointEventConf;
 		if (curWayPointEventConf != null)
 		{
-			m_mapTask.ShowUIState(WorldUIShowState.WorldMapOut, null, true, false);
-			m_stageCtrl.SetActorAndGroundSpeed(false, true);
-			Singleton<EventManager>.Instance._0024vNb(EventID.WorldMapStepDialogBeforeStart);
+			m_mapTask.ShowUIState(WorldUIShowState.WorldMapOut, null, p3: true, p4: false);
+			m_stageCtrl.SetActorAndGroundSpeed(p1: false, p2: true);
+			Singleton<EventManager>.Instance._0024bOb(EventID.WorldMapStepDialogBeforeStart);
 			DialogUITask.StartDialogUITask(curWayPointEventConf.DialogEvent, DialogCallType.Normal, DialogEvent_OnDialogFinished);
 		}
 		base.OnEnter();
 	}
 
-	private void DialogEvent_OnDialogFinished(int _1)
+	private void DialogEvent_OnDialogFinished(int p1)
 	{
 		m_isDiaogEnd = true;
-		Singleton<EventManager>.Instance._0024vNb(EventID.WorldMapStepDialogBeforeEnd);
+		Singleton<EventManager>.Instance._0024bOb(EventID.WorldMapStepDialogBeforeEnd);
 		if (CurWayPointEventConf != null && CurWayPointEventConf.FuncType == WayPointEventFuncType.WayPointEventFuncType_TreasureBox)
 		{
 			m_stageCtrl.MonsterPlayOpenAni();

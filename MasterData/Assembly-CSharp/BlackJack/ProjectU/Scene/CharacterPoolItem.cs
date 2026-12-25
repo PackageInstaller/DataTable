@@ -15,9 +15,9 @@ public class CharacterPoolItem
 
 	public int PrefabCount => m_prefabs.Count;
 
-	public CharacterPoolItem(int _1)
+	public CharacterPoolItem(int p1)
 	{
-		m_characterShowId = _1;
+		m_characterShowId = p1;
 	}
 
 	public void Clear()
@@ -29,9 +29,9 @@ public class CharacterPoolItem
 		m_prefabs.Clear();
 	}
 
-	public void AddPrefab(GameObject _1)
+	public void AddPrefab(GameObject p1)
 	{
-		m_prefabs.Add(_1);
+		m_prefabs.Add(p1);
 	}
 
 	public GameObject GetPrefab()

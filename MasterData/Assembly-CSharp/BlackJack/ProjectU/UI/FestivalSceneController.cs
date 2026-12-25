@@ -40,14 +40,14 @@ public class FestivalSceneController : UIControllerBase
 
 	public Camera CampCamera { get; private set; }
 
-	public void Init(UnitySceneLayer _1)
+	public void Init(UnitySceneLayer p1)
 	{
 		m_funDescs.Clear();
 		m_dummysTra.Clear();
-		m_sceneLayer = _1;
-		if (_1 != null)
+		m_sceneLayer = p1;
+		if (p1 != null)
 		{
-			foreach (GameObject unitySceneRootObj in _1.UnitySceneRootObjs)
+			foreach (GameObject unitySceneRootObj in p1.UnitySceneRootObjs)
 			{
 				if (unitySceneRootObj.name.Equals("CampMapCinemachineCamera"))
 				{
@@ -96,9 +96,9 @@ public class FestivalSceneController : UIControllerBase
 		UpdateSlotSetting();
 	}
 
-	private void UpdateGameFunObj(GameObject _1)
+	private void UpdateGameFunObj(GameObject p1)
 	{
-		IEnumerable<GameObject> children = _1.GetChildren();
+		IEnumerable<GameObject> children = p1.GetChildren();
 		if (children == null)
 		{
 			return;
@@ -150,10 +150,10 @@ public class FestivalSceneController : UIControllerBase
 	public void UpdateCharacter()
 	{
 		ClearActor();
-		List<ReceiveWordInfo> list = GameStaticVar.gamePlayer._0024RuD().ToList();
+		List<ReceiveWordInfo> list = GameStaticVar.gamePlayer._0024TvD().ToList();
 		int num = 0;
-		int num2 = GameStaticVar.gamePlayer._0024VuD();
-		ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(num2);
+		int p = GameStaticVar.gamePlayer._0024XvD();
+		ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(p);
 		foreach (ReceiveWordInfo item2 in list)
 		{
 			if (num >= m_dummysTra.Count)
@@ -200,20 +200,20 @@ public class FestivalSceneController : UIControllerBase
 		}
 	}
 
-	private NormalSceneActor AddActor(int _1, int _1, int _1, Transform _1)
+	private NormalSceneActor AddActor(int p1, int p2, int p3, Transform p4)
 	{
-		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(_1, _1, _1, _1);
+		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(p1, p3, p2, p4);
 		normalSceneActor.transform.localPosition = Vector3.zero;
 		normalSceneActor.transform.localRotation = Quaternion.Euler(Vector3.zero);
-		normalSceneActor.SetStandByEnable(_1: true);
-		UIUtility.SetColliderEnable(normalSceneActor.gameObject, _1: false);
-		m_newCharacterManager.AddActor(_1, normalSceneActor);
+		normalSceneActor.SetStandByEnable(p1: true);
+		UIUtility.SetColliderEnable(normalSceneActor.gameObject, p2: false);
+		m_newCharacterManager.AddActor(p1, normalSceneActor);
 		return normalSceneActor;
 	}
 
-	private GameObject AddPetObj(int _1, Transform _1)
+	private GameObject AddPetObj(int p1, Transform p2)
 	{
-		ConfigDataPetInfo configDataPetInfo = ConfigDataLoader.Instance.GetConfigDataPetInfo(_1);
+		ConfigDataPetInfo configDataPetInfo = ConfigDataLoader.Instance.GetConfigDataPetInfo(p1);
 		if (configDataPetInfo == null || string.IsNullOrEmpty(configDataPetInfo.Mode))
 		{
 			return null;
@@ -224,7 +224,7 @@ public class FestivalSceneController : UIControllerBase
 			return null;
 		}
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset);
-		gameObject.transform.SetParent(_1, worldPositionStays: false);
+		gameObject.transform.SetParent(p2, worldPositionStays: false);
 		gameObject.transform.localPosition = Vector3.zero;
 		gameObject.transform.localScale = Vector3.one;
 		return gameObject;

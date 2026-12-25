@@ -26,9 +26,9 @@ public class BattlePracticeCancelNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendArenaBattleCancelReq();
 	}
 
-	protected void OnBattlePracticeCancelAck(int _1)
+	protected void OnBattlePracticeCancelAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

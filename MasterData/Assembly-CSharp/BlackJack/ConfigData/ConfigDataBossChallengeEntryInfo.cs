@@ -182,7 +182,7 @@ public sealed class ConfigDataBossChallengeEntryInfo : IMessage<ConfigDataBossCh
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	public bool IsChineseStyle()
 	{
@@ -195,19 +195,19 @@ public sealed class ConfigDataBossChallengeEntryInfo : IMessage<ConfigDataBossCh
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBossChallengeEntryInfo(ConfigDataBossChallengeEntryInfo _1)
+	public ConfigDataBossChallengeEntryInfo(ConfigDataBossChallengeEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Desc_ = _1.Desc_;
-		ModeType_ = _1.ModeType_;
-		StartTimeStr_ = _1.StartTimeStr_;
-		EndTimeStr_ = _1.EndTimeStr_;
-		UI_ = _1.UI_;
-		EquipSeparatorType_ = _1.EquipSeparatorType_;
-		StoreID_ = _1.StoreID_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Desc_ = p1.Desc_;
+		ModeType_ = p1.ModeType_;
+		StartTimeStr_ = p1.StartTimeStr_;
+		EndTimeStr_ = p1.EndTimeStr_;
+		UI_ = p1.UI_;
+		EquipSeparatorType_ = p1.EquipSeparatorType_;
+		StoreID_ = p1.StoreID_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -217,59 +217,59 @@ public sealed class ConfigDataBossChallengeEntryInfo : IMessage<ConfigDataBossCh
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBossChallengeEntryInfo);
+		return Equals(p1 as ConfigDataBossChallengeEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBossChallengeEntryInfo _1)
+	public bool Equals(ConfigDataBossChallengeEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Desc != _1.Desc)
+		if (Desc != p1.Desc)
 		{
 			return false;
 		}
-		if (ModeType != _1.ModeType)
+		if (ModeType != p1.ModeType)
 		{
 			return false;
 		}
-		if (StartTimeStr != _1.StartTimeStr)
+		if (StartTimeStr != p1.StartTimeStr)
 		{
 			return false;
 		}
-		if (EndTimeStr != _1.EndTimeStr)
+		if (EndTimeStr != p1.EndTimeStr)
 		{
 			return false;
 		}
-		if (UI != _1.UI)
+		if (UI != p1.UI)
 		{
 			return false;
 		}
-		if (EquipSeparatorType != _1.EquipSeparatorType)
+		if (EquipSeparatorType != p1.EquipSeparatorType)
 		{
 			return false;
 		}
-		if (StoreID != _1.StoreID)
+		if (StoreID != p1.StoreID)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -326,56 +326,56 @@ public sealed class ConfigDataBossChallengeEntryInfo : IMessage<ConfigDataBossCh
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Desc.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Desc);
+			p1.WriteRawTag(26);
+			p1.WriteString(Desc);
 		}
 		if (ModeType != BossChallengeModeType.BossChallengeModeType_NONE)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)ModeType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)ModeType);
 		}
 		if (StartTimeStr.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(StartTimeStr);
+			p1.WriteRawTag(42);
+			p1.WriteString(StartTimeStr);
 		}
 		if (EndTimeStr.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(EndTimeStr);
+			p1.WriteRawTag(50);
+			p1.WriteString(EndTimeStr);
 		}
 		if (UI != BossChallengeUI.BossChallengeUI_Default)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteEnum((int)UI);
+			p1.WriteRawTag(56);
+			p1.WriteEnum((int)UI);
 		}
 		if (EquipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)EquipSeparatorType);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)EquipSeparatorType);
 		}
 		if (StoreID != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(StoreID);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(StoreID);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -427,87 +427,87 @@ public sealed class ConfigDataBossChallengeEntryInfo : IMessage<ConfigDataBossCh
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBossChallengeEntryInfo _1)
+	public void MergeFrom(ConfigDataBossChallengeEntryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Desc.Length != 0)
+			if (p1.Desc.Length != 0)
 			{
-				Desc = _1.Desc;
+				Desc = p1.Desc;
 			}
-			if (_1.ModeType != BossChallengeModeType.BossChallengeModeType_NONE)
+			if (p1.ModeType != BossChallengeModeType.BossChallengeModeType_NONE)
 			{
-				ModeType = _1.ModeType;
+				ModeType = p1.ModeType;
 			}
-			if (_1.StartTimeStr.Length != 0)
+			if (p1.StartTimeStr.Length != 0)
 			{
-				StartTimeStr = _1.StartTimeStr;
+				StartTimeStr = p1.StartTimeStr;
 			}
-			if (_1.EndTimeStr.Length != 0)
+			if (p1.EndTimeStr.Length != 0)
 			{
-				EndTimeStr = _1.EndTimeStr;
+				EndTimeStr = p1.EndTimeStr;
 			}
-			if (_1.UI != BossChallengeUI.BossChallengeUI_Default)
+			if (p1.UI != BossChallengeUI.BossChallengeUI_Default)
 			{
-				UI = _1.UI;
+				UI = p1.UI;
 			}
-			if (_1.EquipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow)
+			if (p1.EquipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow)
 			{
-				EquipSeparatorType = _1.EquipSeparatorType;
+				EquipSeparatorType = p1.EquipSeparatorType;
 			}
-			if (_1.StoreID != 0)
+			if (p1.StoreID != 0)
 			{
-				StoreID = _1.StoreID;
+				StoreID = p1.StoreID;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Desc = string.Intern(_1.ReadString());
+				Desc = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				ModeType_ = (BossChallengeModeType)_1.ReadEnum();
+				ModeType_ = (BossChallengeModeType)p1.ReadEnum();
 				break;
 			case 42u:
-				StartTimeStr = string.Intern(_1.ReadString());
+				StartTimeStr = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				EndTimeStr = string.Intern(_1.ReadString());
+				EndTimeStr = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				UI_ = (BossChallengeUI)_1.ReadEnum();
+				UI_ = (BossChallengeUI)p1.ReadEnum();
 				break;
 			case 64u:
-				EquipSeparatorType_ = (EquipSeparatorType)_1.ReadEnum();
+				EquipSeparatorType_ = (EquipSeparatorType)p1.ReadEnum();
 				break;
 			case 72u:
-				StoreID = _1.ReadInt32();
+				StoreID = p1.ReadInt32();
 				break;
 			case 82u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

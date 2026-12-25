@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneySBSectSeasonRecord
 {
 	[CompilerGenerated]
-	private int _0024xuA;
+	private int _0024qUA;
 
 	[CompilerGenerated]
-	private int _0024XuA;
+	private int _0024QUA;
 
 	public int Force
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024xuA;
+			return _0024qUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xuA = value;
+			_0024qUA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class TianDiJourneySBSectSeasonRecord
 		[CompilerGenerated]
 		get
 		{
-			return _0024XuA;
+			return _0024QUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XuA = value;
+			_0024QUA = value;
 		}
 	}
 }

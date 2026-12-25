@@ -4,13 +4,13 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorSBSectOrgan
 {
-	void _0024zJC(int _1, int _1);
+	void _0024WKC(int p1, int p2);
 
-	bool _0024ZJC();
+	bool _0024xKC();
 
-	int _0024akC();
+	int _0024XKC();
 
-	int _0024AkC();
+	int _0024yKC();
 
-	SBSectOrganType _0024bkC();
+	SBSectOrganType _0024YKC();
 }

@@ -6,8 +6,8 @@ namespace BlackJack.ProjectU.Battle;
 
 public class LoaderCombatCharacter : LoaderBattleCharacter
 {
-	public LoaderCombatCharacter(int _1, int _1, int _1)
-		: base(_1, _1, _1)
+	public LoaderCombatCharacter(int p1, int p2, int p3)
+		: base(p1, p2, p3)
 	{
 	}
 
@@ -50,9 +50,9 @@ public class LoaderCombatCharacter : LoaderBattleCharacter
 		}
 	}
 
-	protected override void CollectPositiveSkillResPath(int _1)
+	protected override void CollectPositiveSkillResPath(int p1)
 	{
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
 		if (configDataSkillInfo != null)
 		{
 			AddResourcePath(configDataSkillInfo.Icon);
@@ -63,18 +63,18 @@ public class LoaderCombatCharacter : LoaderBattleCharacter
 			GetSkillBehaviorEffectPath(configDataSkillInfo.CastSkillBehaviorIds);
 			if (configDataSkillInfo.OnHitRestrainEffect != 0)
 			{
-				AddResourcePath(GetSkillEffectPath(_1, configDataSkillInfo.OnHitRestrainEffect));
+				AddResourcePath(GetSkillEffectPath(p1, configDataSkillInfo.OnHitRestrainEffect));
 			}
 			if (configDataSkillInfo.OnHitDefenseEffect != 0)
 			{
-				AddResourcePath(GetSkillEffectPath(_1, configDataSkillInfo.OnHitDefenseEffect));
+				AddResourcePath(GetSkillEffectPath(p1, configDataSkillInfo.OnHitDefenseEffect));
 			}
 		}
 	}
 
-	private void GetSkillBehaviorEffectPath(List<int> _1)
+	private void GetSkillBehaviorEffectPath(List<int> p1)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(item);
 			if (configDataDramaBehavior == null)
@@ -92,23 +92,23 @@ public class LoaderCombatCharacter : LoaderBattleCharacter
 		}
 	}
 
-	private string GetDramaEffectPath(int _1, int _1)
+	private string GetDramaEffectPath(int p1, int p2)
 	{
-		ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(_1);
+		ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(p2);
 		if (configDataCharacterEffectInfo == null)
 		{
-			Debug.LogError($"[Effect] DramaBehavior {_1} 的特效id不存在{_1}");
+			Debug.LogError($"[Effect] DramaBehavior {p1} 的特效id不存在{p2}");
 			return "";
 		}
 		return configDataCharacterEffectInfo.ResPath;
 	}
 
-	private string GetSkillEffectPath(int _1, int _1)
+	private string GetSkillEffectPath(int p1, int p2)
 	{
-		ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(_1);
+		ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(p2);
 		if (configDataCharacterEffectInfo == null)
 		{
-			Debug.LogError($"[Effect] 技能{_1}的特效id不存在{_1}");
+			Debug.LogError($"[Effect] 技能{p1}的特效id不存在{p2}");
 			return "";
 		}
 		return configDataCharacterEffectInfo.ResPath;

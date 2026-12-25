@@ -85,19 +85,19 @@ public sealed class BagSkinGiftUIController : UIControllerBase
 
 	public event Action<ConfigDataCharacterSkillEffectInfo> EventOnWatchSkillEffectClick;
 
-	public UIProcess CreateShowPanelState(bool _1 = true)
+	public UIProcess CreateShowPanelState(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowView(BagItem _1, BagSkinGiftUITask.BagSkinGiftShowMode _1)
+	public void ShowView(BagItem p1, BagSkinGiftUITask.BagSkinGiftShowMode p2)
 	{
-		m_bagItem = _1;
-		m_showMode = _1;
-		m_confirmButton.SetActiveSafely(_1 == BagSkinGiftUITask.BagSkinGiftShowMode.Use);
-		m_selectGroup.SetActiveSafely(_1 == BagSkinGiftUITask.BagSkinGiftShowMode.Use);
-		m_configDataItem = ConfigDataLoader.Instance.GetConfigDataTreasureBoxItemInfo(_1.m_itemId);
+		m_bagItem = p1;
+		m_showMode = p2;
+		m_confirmButton.SetActiveSafely(p2 == BagSkinGiftUITask.BagSkinGiftShowMode.Use);
+		m_selectGroup.SetActiveSafely(p2 == BagSkinGiftUITask.BagSkinGiftShowMode.Use);
+		m_configDataItem = ConfigDataLoader.Instance.GetConfigDataTreasureBoxItemInfo(p1.m_itemId);
 		if (m_configDataItem != null)
 		{
 			m_allBagItems.Clear();
@@ -163,9 +163,9 @@ public sealed class BagSkinGiftUIController : UIControllerBase
 			}
 			if (configDataItemInfo.ItemType == ItemType.ItemType_Currency || configDataItemInfo.ItemType == ItemType.ItemType_Material || configDataItemInfo.ItemType == ItemType.ItemType_Item)
 			{
-				bool  = false;
-				BagSkinGiftMoneyItemUIController bagSkinGiftMoneyItemUIController = MoneyItemCtrlPool.Allocate(out );
-				if ()
+				bool p = false;
+				BagSkinGiftMoneyItemUIController bagSkinGiftMoneyItemUIController = MoneyItemCtrlPool.Allocate(out p);
+				if (p)
 				{
 					bagSkinGiftMoneyItemUIController.EventOnItemClick += OnMoneyItemCtrlClick;
 					bagSkinGiftMoneyItemUIController.EventOnWatchClick += OnSkillEffectWatchCb;
@@ -204,9 +204,9 @@ public sealed class BagSkinGiftUIController : UIControllerBase
 						Debug.LogError("GetConfigDataCharacterSkillEffectInfo failed for FunParams:" + configDataItemInfo.FunParams.get_Item(0));
 						continue;
 					}
-					bool _2 = false;
-					BagSkinGiftMoneyItemUIController bagSkinGiftMoneyItemUIController2 = MoneyItemCtrlPool.Allocate(out _2);
-					if (_2)
+					bool p2 = false;
+					BagSkinGiftMoneyItemUIController bagSkinGiftMoneyItemUIController2 = MoneyItemCtrlPool.Allocate(out p2);
+					if (p2)
 					{
 						bagSkinGiftMoneyItemUIController2.EventOnItemClick += OnMoneyItemCtrlClick;
 						bagSkinGiftMoneyItemUIController2.EventOnWatchClick += OnSkillEffectWatchCb;
@@ -222,64 +222,64 @@ public sealed class BagSkinGiftUIController : UIControllerBase
 		}
 	}
 
-	private CharacterSkinItemUIController CreateSkillItem(ConfigDataCharacterSkinInfo _1)
+	private CharacterSkinItemUIController CreateSkillItem(ConfigDataCharacterSkinInfo p1)
 	{
-		bool _2 = false;
-		CharacterSkinItemUIController characterSkinItemUIController = m_skinItemPool.Allocate(out _2);
-		if (_2)
+		bool p2 = false;
+		CharacterSkinItemUIController characterSkinItemUIController = m_skinItemPool.Allocate(out p2);
+		if (p2)
 		{
 			characterSkinItemUIController.EventOnItemClick += OnSkinItemClick;
 			characterSkinItemUIController.EventOnWatchClick += OnWatchClick;
 		}
 		bool flag = false;
-		bool flag2 = false;
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(_1.OwnCharShowInfo.OwnerCharId);
-		flag = m_playerContext.GamePlayer._0024CMD(_1.ID);
+		bool p3 = false;
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024snD(p1.OwnCharShowInfo.OwnerCharId);
+		flag = m_playerContext.GamePlayer._0024END(p1.ID);
 		if (staticActor != null)
 		{
-			flag2 = staticActor._0024NIC() == _1.ID;
+			p3 = staticActor._0024JJC() == p1.ID;
 		}
-		characterSkinItemUIController.ShowGiftItem(_1, flag, flag2);
+		characterSkinItemUIController.ShowGiftItem(p1, flag, p3);
 		return characterSkinItemUIController;
 	}
 
 	private void UpdateTitle()
 	{
 		m_valueText.text = m_selectBagItems.Count + "/" + m_showBagItems.Count;
-		m_descText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SkinGiftTip1), m_configDataItem.SelectCount);
+		m_descText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SkinGiftTip1), m_configDataItem.SelectCount);
 	}
 
-	private void OnSkinItemClick(CharacterSkinItemUIController _1)
+	private void OnSkinItemClick(CharacterSkinItemUIController p1)
 	{
-		if (!_1.IsGet)
+		if (!p1.IsGet)
 		{
-			SkinItemIndexClick(_1.ItemIndex, _1.IsSelect);
+			SkinItemIndexClick(p1.ItemIndex, p1.IsSelect);
 			UpdateCardList();
 			UpdateTitle();
 		}
 	}
 
-	private void OnMoneyItemCtrlClick(BagSkinGiftMoneyItemUIController _1)
+	private void OnMoneyItemCtrlClick(BagSkinGiftMoneyItemUIController p1)
 	{
-		SkinItemIndexClick(_1.ItemIndex, _1.IsSelect);
+		SkinItemIndexClick(p1.ItemIndex, p1.IsSelect);
 	}
 
-	private void OnSkillEffectWatchCb(BagSkinGiftMoneyItemUIController _1)
+	private void OnSkillEffectWatchCb(BagSkinGiftMoneyItemUIController p1)
 	{
 		if (EventOnWatchSkillEffectClick != null)
 		{
-			EventOnWatchSkillEffectClick(_1.SkillEffectConf);
+			EventOnWatchSkillEffectClick(p1.SkillEffectConf);
 		}
 	}
 
-	private void SkinItemIndexClick(int _1, bool _1)
+	private void SkinItemIndexClick(int p1, bool p2)
 	{
-		if (m_showMode == BagSkinGiftUITask.BagSkinGiftShowMode.Tip || _1 > m_showBagItems.Count)
+		if (m_showMode == BagSkinGiftUITask.BagSkinGiftShowMode.Tip || p1 > m_showBagItems.Count)
 		{
 			return;
 		}
-		BagItem item = m_showBagItems.get_Item(_1);
-		if (_1)
+		BagItem item = m_showBagItems.get_Item(p1);
+		if (p2)
 		{
 			m_selectBagItems.Remove(item);
 		}
@@ -295,11 +295,11 @@ public sealed class BagSkinGiftUIController : UIControllerBase
 		UpdateTitle();
 	}
 
-	private void OnWatchClick(CharacterSkinItemUIController _1)
+	private void OnWatchClick(CharacterSkinItemUIController p1)
 	{
 		if (EventOnWatchClick != null)
 		{
-			EventOnWatchClick(_1.SkinConf);
+			EventOnWatchClick(p1.SkinConf);
 		}
 	}
 }

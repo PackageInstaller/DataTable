@@ -93,20 +93,20 @@ public class StoreRechargePanel : StoreNormalPanel<StoreRechargeWareItem, IRecha
 		}
 	}
 
-	public void OnBuy(StoreRechargeWareItem _1)
+	public void OnBuy(StoreRechargeWareItem p1)
 	{
-		if (_1.m_data is RechargeDataItem)
+		if (p1.m_data is RechargeDataItem)
 		{
 			if (PDSDK.Instance != null && PDSDK.IsLogin)
 			{
-				GameDoPay.PDSDKRequestRechargeTryVoucher(_1.m_data.CommodityID, 1);
+				GameDoPay.PDSDKRequestRechargeTryVoucher(p1.m_data.CommodityID, 1);
 			}
 			else
 			{
 				Debug.LogError("UnValid SDK");
 			}
 		}
-		else if (_1.m_data is RechargeGiftDataItem)
+		else if (p1.m_data is RechargeGiftDataItem)
 		{
 			ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(39);
 			if (configDataStoreInfo != null && configDataStoreInfo.ActivityID > 0 && !OperateActivityUIUtil.IsActivityOpen(OperateActivityUIUtil.GetActivityInfo(configDataStoreInfo.ActivityID)))
@@ -115,29 +115,29 @@ public class StoreRechargePanel : StoreNormalPanel<StoreRechargeWareItem, IRecha
 			}
 			else
 			{
-				GameDoPay.GiftStoreBuyReq((_1.m_data as RechargeGiftDataItem).Cfg, 1);
+				GameDoPay.GiftStoreBuyReq((p1.m_data as RechargeGiftDataItem).Cfg, 1);
 			}
 		}
 	}
 
-	private void OnItemCreated(GameObject _1, bool _1)
+	private void OnItemCreated(GameObject p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			StoreRechargeWareItem ctrl = GameObjectUtility.AddControllerToGameObject<StoreRechargeWareItem>(_1);
+			StoreRechargeWareItem ctrl = GameObjectUtility.AddControllerToGameObject<StoreRechargeWareItem>(p1);
 			ctrl.BuyOperation = OnBuy;
-			_1.GetComponent<PoolObject>().EventOnScrollCellIndex += (int num) =>
+			p1.GetComponent<PoolObject>().EventOnScrollCellIndex += (int p3) =>
 			{
-				FillItem(ctrl, num);
+				FillItem(ctrl, p3);
 			};
 		}
 	}
 
-	public void FillItem(StoreRechargeWareItem _1, int _1)
+	public void FillItem(StoreRechargeWareItem p1, int p2)
 	{
-		if (_1 >= 0 && _1 < m_validItems.Count)
+		if (p2 >= 0 && p2 < m_validItems.Count)
 		{
-			_1.FillItem(m_validItems.get_Item(_1));
+			p1.FillItem(m_validItems.get_Item(p2));
 		}
 	}
 
@@ -145,33 +145,33 @@ public class StoreRechargePanel : StoreNormalPanel<StoreRechargeWareItem, IRecha
 	{
 		if (gameObject.activeSelf)
 		{
-			UpdateContent(StoreId.StoreId_None, _1: false);
+			UpdateContent(StoreId.StoreId_None, p2: false);
 		}
 	}
 
-	public void CreateTabBtn(Transform _1)
+	public void CreateTabBtn(Transform p1)
 	{
-		for (int i = 0; i < _1.childCount; i++)
+		for (int i = 0; i < p1.childCount; i++)
 		{
 			if (i >= storeTab.Length)
 			{
 				break;
 			}
 			StoreId storeTp = storeType[i];
-			storeTab[i] = _1.GetChild(i).GetComponent<ButtonEx>();
+			storeTab[i] = p1.GetChild(i).GetComponent<ButtonEx>();
 			storeTab[i].onClick.AddListener(() =>
 			{
 				OnTabSelectStore(storeTp);
 			});
 		}
-		mTabRoot = _1;
+		mTabRoot = p1;
 	}
 
-	public void OnTabSelectStore(StoreId _1)
+	public void OnTabSelectStore(StoreId p1)
 	{
-		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_Shop, (int)_1))
+		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_Shop, (int)p1))
 		{
-			UpdateContent(_1, _1: true);
+			UpdateContent(p1, p2: true);
 		}
 	}
 
@@ -182,33 +182,33 @@ public class StoreRechargePanel : StoreNormalPanel<StoreRechargeWareItem, IRecha
 		{
 			if (StoreUITask.IsStoreUnlock(storeType[i]))
 			{
-				storeTab[i].SetActiveSafely(_1: true);
+				storeTab[i].SetActiveSafely(p2: true);
 				bool flag = storeType[i] == CurrentStoreId;
 				storeTab[i].GetComponent<CommonUIStateController>().SetToUIStateExtra(flag ? "Select" : "Unselect");
 				num++;
 			}
 			else
 			{
-				storeTab[i].SetActiveSafely(_1: false);
+				storeTab[i].SetActiveSafely(p2: false);
 			}
 		}
 		if (num <= 1)
 		{
-			mTabRoot.SetActiveSafely(_1: false);
+			mTabRoot.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			mTabRoot.SetActiveSafely(_1: true);
+			mTabRoot.SetActiveSafely(p2: true);
 		}
 	}
 
-	public void Show(StoreId _1)
+	public void Show(StoreId p1)
 	{
 		if (StoreUITask.IsStoreUnlock(StoreId.StoreId_RechargeActivity))
 		{
-			_1 = StoreId.StoreId_RechargeActivity;
+			p1 = StoreId.StoreId_RechargeActivity;
 		}
-		UpdateContent(_1, _1: true);
+		UpdateContent(p1, p2: true);
 		if (mTabRoot.gameObject.activeSelf)
 		{
 			m_uiState.SetToUIStateExtra("Double");
@@ -219,11 +219,11 @@ public class StoreRechargePanel : StoreNormalPanel<StoreRechargeWareItem, IRecha
 		}
 	}
 
-	public void UpdateContent(StoreId _1, bool _1)
+	public void UpdateContent(StoreId p1, bool p2)
 	{
-		if (_1 != StoreId.StoreId_None)
+		if (p1 != StoreId.StoreId_None)
 		{
-			CurrentStoreId = _1;
+			CurrentStoreId = p1;
 		}
 		bool flag = StoreUITask.IsStoreUnlock(CurrentStoreId);
 		if (flag && UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_Shop, (int)CurrentStoreId))
@@ -240,16 +240,16 @@ public class StoreRechargePanel : StoreNormalPanel<StoreRechargeWareItem, IRecha
 		}
 		if (CurrentStoreId == StoreId.StoreId_RechargeActivity)
 		{
-			m_goNotice.SetActiveSafely(_1: true);
+			m_goNotice.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_goNotice.SetActiveSafely(_1: false);
+			m_goNotice.SetActiveSafely(p2: false);
 		}
 		StoreUITask.UpdateRedPoint();
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		ItemCount = 0;
-		long totalrechargescore = GameStaticVar.gamePlayer._0024GID() / 100;
+		long totalrechargescore = GameStaticVar.gamePlayer._0024IJD() / 100;
 		m_validItems.Clear();
 		if (CurrentStoreId == StoreId.StoreId_Recharge)
 		{
@@ -269,7 +269,7 @@ public class StoreRechargePanel : StoreNormalPanel<StoreRechargeWareItem, IRecha
 			{
 				if (item.Value.StoreId == CurrentStoreId && GameDoPay.CheckGoods(item.Value.CommodityID))
 				{
-					GiftStoreItem storeitem = PlayerContext.GamePlayer._0024lzD(item.Value.ID);
+					GiftStoreItem storeitem = PlayerContext.GamePlayer._0024nae(item.Value.ID);
 					m_validItems.Add(new RechargeGiftDataItem
 					{
 						Cfg = item.Value,
@@ -279,7 +279,7 @@ public class StoreRechargePanel : StoreNormalPanel<StoreRechargeWareItem, IRecha
 			}
 		}
 		m_loopscrollrc.totalCount = m_validItems.Count;
-		if (_1)
+		if (p2)
 		{
 			m_loopscrollrc.RefillCells();
 		}
@@ -291,7 +291,7 @@ public class StoreRechargePanel : StoreNormalPanel<StoreRechargeWareItem, IRecha
 		}
 		FillShelve(m_validItems.Count);
 		ItemCount = m_validItems.Count;
-		if (_1)
+		if (p2)
 		{
 			m_loopscrollrc.verticalNormalizedPosition = 1f;
 		}
@@ -317,23 +317,23 @@ public class StoreRechargePanel : StoreNormalPanel<StoreRechargeWareItem, IRecha
 		if (configDataStoreInfo.ActivityID > 0)
 		{
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(configDataStoreInfo.ActivityID);
-			if (activityInfo != null && activityInfo._0024vIe(PlayerContext.GetCurrServerTime()))
+			if (activityInfo != null && activityInfo._0024kke(PlayerContext.GetCurrServerTime()))
 			{
-				mtxtActivityStoreTime.text = BattlePassUtil.TimeSpanToString(activityInfo._0024sIe() - PlayerContext.GetCurrServerTime());
-				mgoActivityStoreTime.SetActiveSafely(_1: true);
+				mtxtActivityStoreTime.text = BattlePassUtil.TimeSpanToString(activityInfo._0024hke() - PlayerContext.GetCurrServerTime());
+				mgoActivityStoreTime.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				mgoActivityStoreTime.SetActiveSafely(_1: false);
+				mgoActivityStoreTime.SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
-			mgoActivityStoreTime.SetActiveSafely(_1: false);
+			mgoActivityStoreTime.SetActiveSafely(p2: false);
 		}
 	}
 
-	public bool HasValidGoods(int _1, ref string _1)
+	public bool HasValidGoods(int p1, ref string p2)
 	{
 		return false;
 	}

@@ -71,13 +71,13 @@ public sealed class GuildExpeditionReq : IMessage<GuildExpeditionReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public GuildExpeditionReq(GuildExpeditionReq _1)
+	public GuildExpeditionReq(GuildExpeditionReq p1)
 		: this()
 	{
-		ActivityInstanceId_ = _1.ActivityInstanceId_;
-		BossId_ = _1.BossId_;
-		ExpeditionCharacters_ = _1.ExpeditionCharacters_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ActivityInstanceId_ = p1.ActivityInstanceId_;
+		BossId_ = p1.BossId_;
+		ExpeditionCharacters_ = p1.ExpeditionCharacters_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class GuildExpeditionReq : IMessage<GuildExpeditionReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildExpeditionReq);
+		return Equals(p1 as GuildExpeditionReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildExpeditionReq _1)
+	public bool Equals(GuildExpeditionReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ActivityInstanceId != _1.ActivityInstanceId)
+		if (ActivityInstanceId != p1.ActivityInstanceId)
 		{
 			return false;
 		}
-		if (BossId != _1.BossId)
+		if (BossId != p1.BossId)
 		{
 			return false;
 		}
-		if (!ExpeditionCharacters_.Equals(_1.ExpeditionCharacters_))
+		if (!ExpeditionCharacters_.Equals(p1.ExpeditionCharacters_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class GuildExpeditionReq : IMessage<GuildExpeditionReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ActivityInstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(ActivityInstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(ActivityInstanceId);
 		}
 		if (BossId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BossId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BossId);
 		}
-		ExpeditionCharacters_.WriteTo(_1, _repeated_ExpeditionCharacters_codec);
+		ExpeditionCharacters_.WriteTo(p1, _repeated_ExpeditionCharacters_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class GuildExpeditionReq : IMessage<GuildExpeditionReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildExpeditionReq _1)
+	public void MergeFrom(GuildExpeditionReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ActivityInstanceId != 0L)
+			if (p1.ActivityInstanceId != 0L)
 			{
-				ActivityInstanceId = _1.ActivityInstanceId;
+				ActivityInstanceId = p1.ActivityInstanceId;
 			}
-			if (_1.BossId != 0)
+			if (p1.BossId != 0)
 			{
-				BossId = _1.BossId;
+				BossId = p1.BossId;
 			}
-			ExpeditionCharacters_.Add(_1.ExpeditionCharacters_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ExpeditionCharacters_.Add(p1.ExpeditionCharacters_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ActivityInstanceId = _1.ReadUInt64();
+				ActivityInstanceId = p1.ReadUInt64();
 				break;
 			case 16u:
-				BossId = _1.ReadInt32();
+				BossId = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				ExpeditionCharacters_.AddEntriesFrom(_1, _repeated_ExpeditionCharacters_codec);
+				ExpeditionCharacters_.AddEntriesFrom(p1, _repeated_ExpeditionCharacters_codec);
 				break;
 			}
 		}

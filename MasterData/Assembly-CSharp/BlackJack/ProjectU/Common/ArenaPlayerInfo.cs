@@ -7,90 +7,90 @@ namespace BlackJack.ProjectU.Common;
 public class ArenaPlayerInfo
 {
 	[CompilerGenerated]
-	private bool _0024Qy;
+	private bool _0024hY;
 
 	[CompilerGenerated]
-	private bool _0024ry;
+	private bool _0024HY;
 
 	[CompilerGenerated]
-	private List<ArenaPlayerSimpleInfo> _0024Ry;
+	private List<ArenaPlayerSimpleInfo> _0024iY;
 
 	[CompilerGenerated]
-	private int _0024sy;
+	private int _0024IY;
 
 	[CompilerGenerated]
-	private List<int> _0024Sy;
+	private List<int> _0024jY;
 
 	[CompilerGenerated]
-	private ArenaPlayerSimpleInfo _0024ty;
+	private ArenaPlayerSimpleInfo _0024JY;
 
 	[CompilerGenerated]
-	private ulong _0024Ty;
+	private ulong _0024kY;
 
 	[CompilerGenerated]
-	private int _0024uy;
+	private int _0024KY;
 
 	[CompilerGenerated]
-	private int _0024Uy;
+	private int _0024lY;
 
 	public List<ArenaPlayerCharActionInfo> AttackCharActionInfos = new List<ArenaPlayerCharActionInfo>();
 
 	[CompilerGenerated]
-	private int _0024vy;
+	private int _0024LY;
 
 	[CompilerGenerated]
-	private ushort _0024Vy;
+	private ushort _0024mY;
 
 	[CompilerGenerated]
-	private int _0024wy;
+	private int _0024MY;
 
 	[CompilerGenerated]
-	private int _0024Wy;
+	private int _0024nY;
 
 	[CompilerGenerated]
-	private int _0024xy;
+	private int _0024NY;
 
 	[CompilerGenerated]
-	private int _0024Xy;
+	private int _0024oY;
 
 	[CompilerGenerated]
-	private DateTime _0024yy;
+	private DateTime _0024OY;
 
 	[CompilerGenerated]
-	private int _0024Yy;
+	private int _0024pY;
 
 	[CompilerGenerated]
-	private int _0024zy;
+	private int _0024PY;
 
 	[CompilerGenerated]
-	private int _0024Zy;
+	private int _0024qY;
 
 	[CompilerGenerated]
-	private int _0024aY;
+	private int _0024QY;
 
 	[CompilerGenerated]
-	private bool _0024AY;
+	private bool _0024rY;
 
 	[CompilerGenerated]
-	private int _0024bY;
+	private int _0024RY;
 
 	[CompilerGenerated]
-	private int _0024BY;
+	private int _0024sY;
 
 	public List<int> RewardReceivedLevel = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024cY;
+	private int _0024SY;
 
 	public List<int> OwnBattleMapIds = new List<int>();
 
 	public List<int> NextLevelRewardBattleMapIds = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024CY;
+	private int _0024tY;
 
 	[CompilerGenerated]
-	private int _0024dY;
+	private int _0024TY;
 
 	public List<int> CompletedAchievementIds = new List<int>();
 
@@ -101,19 +101,19 @@ public class ArenaPlayerInfo
 	public Dictionary<int, ArenaDefensiveInfo> BattleMap2Defensive = new Dictionary<int, ArenaDefensiveInfo>();
 
 	[CompilerGenerated]
-	private int _0024DY;
+	private int _0024uY;
 
 	public bool IsInitialized
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Qy;
+			return _0024hY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Qy = value;
+			_0024hY = value;
 		}
 	}
 
@@ -122,12 +122,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ry;
+			return _0024HY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ry = value;
+			_0024HY = value;
 		}
 	}
 
@@ -136,12 +136,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ry;
+			return _0024iY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Ry = value;
+			_0024iY = value;
 		}
 	}
 
@@ -150,12 +150,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sy;
+			return _0024IY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sy = value;
+			_0024IY = value;
 		}
 	}
 
@@ -164,12 +164,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Sy;
+			return _0024jY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Sy = value;
+			_0024jY = value;
 		}
 	}
 
@@ -178,12 +178,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ty;
+			return _0024JY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ty = value;
+			_0024JY = value;
 		}
 	}
 
@@ -192,12 +192,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ty;
+			return _0024kY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Ty = value;
+			_0024kY = value;
 		}
 	}
 
@@ -206,12 +206,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024uy;
+			return _0024KY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uy = value;
+			_0024KY = value;
 		}
 	}
 
@@ -220,12 +220,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Uy;
+			return _0024lY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Uy = value;
+			_0024lY = value;
 		}
 	}
 
@@ -234,12 +234,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vy;
+			return _0024LY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vy = value;
+			_0024LY = value;
 		}
 	}
 
@@ -248,12 +248,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Vy;
+			return _0024mY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Vy = value;
+			_0024mY = value;
 		}
 	}
 
@@ -262,12 +262,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wy;
+			return _0024MY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wy = value;
+			_0024MY = value;
 		}
 	}
 
@@ -276,12 +276,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Wy;
+			return _0024nY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Wy = value;
+			_0024nY = value;
 		}
 	}
 
@@ -290,12 +290,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xy;
+			return _0024NY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xy = value;
+			_0024NY = value;
 		}
 	}
 
@@ -304,12 +304,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Xy;
+			return _0024oY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Xy = value;
+			_0024oY = value;
 		}
 	}
 
@@ -318,12 +318,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yy;
+			return _0024OY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yy = value;
+			_0024OY = value;
 		}
 	}
 
@@ -332,12 +332,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Yy;
+			return _0024pY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Yy = value;
+			_0024pY = value;
 		}
 	}
 
@@ -346,12 +346,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zy;
+			return _0024PY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zy = value;
+			_0024PY = value;
 		}
 	}
 
@@ -360,12 +360,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Zy;
+			return _0024qY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Zy = value;
+			_0024qY = value;
 		}
 	}
 
@@ -374,12 +374,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aY;
+			return _0024QY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aY = value;
+			_0024QY = value;
 		}
 	}
 
@@ -388,12 +388,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AY;
+			return _0024rY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AY = value;
+			_0024rY = value;
 		}
 	}
 
@@ -402,12 +402,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bY;
+			return _0024RY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bY = value;
+			_0024RY = value;
 		}
 	}
 
@@ -416,12 +416,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BY;
+			return _0024sY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BY = value;
+			_0024sY = value;
 		}
 	}
 
@@ -430,12 +430,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cY;
+			return _0024SY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cY = value;
+			_0024SY = value;
 		}
 	}
 
@@ -444,12 +444,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CY;
+			return _0024tY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CY = value;
+			_0024tY = value;
 		}
 	}
 
@@ -458,12 +458,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dY;
+			return _0024TY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dY = value;
+			_0024TY = value;
 		}
 	}
 
@@ -472,12 +472,12 @@ public class ArenaPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DY;
+			return _0024uY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DY = value;
+			_0024uY = value;
 		}
 	}
 

@@ -15,33 +15,33 @@ public class FrameRateOverrideBehaviour : MonoBehaviour
 	[SerializeField]
 	private int m_priority;
 
-	private int _0024RXA = -1;
+	private int _0024pyA = -1;
 
 	private void OnEnable()
 	{
-		if (_0024MOb())
+		if (_0024upb())
 		{
-			_0024RXA = FrameRateOverrideManager._0024OOb(m_targetFrameRate, m_vSyncCount, m_priority);
+			_0024pyA = FrameRateOverrideManager._0024wpb(m_targetFrameRate, m_vSyncCount, m_priority);
 		}
 	}
 
 	private void OnDisable()
 	{
-		_0024mOb();
+		_0024Tpb();
 	}
 
 	private void OnDestroy()
 	{
-		_0024mOb();
+		_0024Tpb();
 	}
 
-	private void _0024mOb()
+	private void _0024Tpb()
 	{
-		FrameRateOverrideManager._0024pOb(_0024RXA);
-		_0024RXA = -1;
+		FrameRateOverrideManager._0024Wpb(_0024pyA);
+		_0024pyA = -1;
 	}
 
-	private bool _0024MOb()
+	private bool _0024upb()
 	{
 		return Application.targetFrameRate > m_targetFrameRate;
 	}

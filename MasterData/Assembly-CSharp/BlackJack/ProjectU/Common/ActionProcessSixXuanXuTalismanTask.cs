@@ -10,8 +10,8 @@ public class ActionProcessSixXuanXuTalismanTask : ActionProcess
 
 	public bool m_isCompleted;
 
-	public ActionProcessSixXuanXuTalismanTask(int _1)
-		: base(_1)
+	public ActionProcessSixXuanXuTalismanTask(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SixXuanXuTalismanTask;
 	}

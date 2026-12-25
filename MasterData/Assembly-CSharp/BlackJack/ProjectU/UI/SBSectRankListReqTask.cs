@@ -12,7 +12,7 @@ internal class SBSectRankListReqTask : NetWorkTaskBase
 	public int CurRank { get; private set; }
 
 	public SBSectRankListReqTask()
-		: base(10f, true, false)
+		: base(10f, p2: true, p3: false)
 	{
 	}
 
@@ -44,11 +44,11 @@ internal class SBSectRankListReqTask : NetWorkTaskBase
 		return flag & projectUPlayerContext.SendSBSectRankListReq();
 	}
 
-	private void OnSBSectRankListAck(int _1, int _1, List<SBSectRankListUserSummaryInfo> _1)
+	private void OnSBSectRankListAck(int p1, int p2, List<SBSectRankListUserSummaryInfo> p3)
 	{
-		Result = _1;
-		CurRank = _1;
-		Users = _1;
+		Result = p1;
+		CurRank = p2;
+		Users = p3;
 		OnTransactionComplete();
 	}
 }

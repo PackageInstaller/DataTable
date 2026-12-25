@@ -24,7 +24,7 @@ public sealed class TurnScore : IMessage<TurnScore>, IMessage, IEquatable<TurnSc
 	public static MessageParser<TurnScore> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(225);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(230);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class TurnScore : IMessage<TurnScore>, IMessage, IEquatable<TurnSc
 	}
 
 	[DebuggerNonUserCode]
-	public TurnScore(TurnScore _1)
+	public TurnScore(TurnScore p1)
 		: this()
 	{
-		Turn_ = _1.Turn_;
-		Score_ = _1.Score_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Turn_ = p1.Turn_;
+		Score_ = p1.Score_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class TurnScore : IMessage<TurnScore>, IMessage, IEquatable<TurnSc
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TurnScore);
+		return Equals(p1 as TurnScore);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TurnScore _1)
+	public bool Equals(TurnScore p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Turn != _1.Turn)
+		if (Turn != p1.Turn)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class TurnScore : IMessage<TurnScore>, IMessage, IEquatable<TurnSc
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Turn != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Turn);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Turn);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Score);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class TurnScore : IMessage<TurnScore>, IMessage, IEquatable<TurnSc
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TurnScore _1)
+	public void MergeFrom(TurnScore p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Turn != 0)
+			if (p1.Turn != 0)
 			{
-				Turn = _1.Turn;
+				Turn = p1.Turn;
 			}
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Turn = _1.ReadInt32();
+				Turn = p1.ReadInt32();
 				break;
 			case 16u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			}
 		}

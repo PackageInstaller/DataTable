@@ -31,15 +31,15 @@ public class SBSectPVPMatchNetTask : NetWorkTaskBase
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnSBSectBattleMatchAck(int _1, ulong _1, SBSectDefenceInfo _1, SBSectDefencePlayerSummaryInfo _1, long _1, int _1)
+	private void OnSBSectBattleMatchAck(int p1, ulong p2, SBSectDefenceInfo p3, SBSectDefencePlayerSummaryInfo p4, long p5, int p6)
 	{
-		Result = _1;
-		MatchInstanceId = _1;
-		DefenseInfo = _1;
-		DefenseSummaryInfo = _1;
-		MatchEndTime = _1;
-		OtherForce = _1;
-		Singleton<SBSectAttackMatchLocalDataManager>.Instance.Save(MatchInstanceId, _1);
+		Result = p1;
+		MatchInstanceId = p2;
+		DefenseInfo = p3;
+		DefenseSummaryInfo = p4;
+		MatchEndTime = p5;
+		OtherForce = p6;
+		Singleton<SBSectAttackMatchLocalDataManager>.Instance.Save(MatchInstanceId, p5);
 		OnTransactionComplete();
 	}
 }

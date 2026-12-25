@@ -66,10 +66,10 @@ public abstract class SingletonLocalDataManager<T, D> : Singleton<T> where T : S
 		m_localData = null;
 	}
 
-	public void Save(bool _1 = false)
+	public void Save(bool p1 = false)
 	{
 		m_isDirty = true;
-		if (_1)
+		if (p1)
 		{
 			FlushSave();
 		}
@@ -95,40 +95,40 @@ public abstract class SingletonLocalDataManager<T, D> : Singleton<T> where T : S
 		PlayerPrefs.Save();
 	}
 
-	public string Encrypt_RijndaelManaged(string _1)
+	public string Encrypt_RijndaelManaged(string p1)
 	{
-		return Encrypt_RijndaelManaged(_1, "02345679323456796234567992345679");
+		return Encrypt_RijndaelManaged(p1, "02345679323456796234567992345679");
 	}
 
-	public string Encrypt_RijndaelManaged(string _1, string _1)
+	public string Encrypt_RijndaelManaged(string p1, string p2)
 	{
-		byte[] bytes = Encoding.UTF8.GetBytes(_1);
+		byte[] bytes = Encoding.UTF8.GetBytes(p2);
 		ICryptoTransform cryptoTransform = new RijndaelManaged
 		{
 			Key = bytes,
 			Mode = CipherMode.ECB,
 			Padding = PaddingMode.PKCS7
 		}.CreateEncryptor();
-		byte[] bytes2 = Encoding.UTF8.GetBytes(_1);
+		byte[] bytes2 = Encoding.UTF8.GetBytes(p1);
 		byte[] array = cryptoTransform.TransformFinalBlock(bytes2, 0, bytes2.Length);
 		return Convert.ToBase64String(array, 0, array.Length);
 	}
 
-	public static string Decrypt_RijndaelManaged(string _1)
+	public static string Decrypt_RijndaelManaged(string p1)
 	{
-		return Decrypt_RijndaelManaged(_1, "02345679323456796234567992345679");
+		return Decrypt_RijndaelManaged(p1, "02345679323456796234567992345679");
 	}
 
-	public static string Decrypt_RijndaelManaged(string _1, string _1)
+	public static string Decrypt_RijndaelManaged(string p1, string p2)
 	{
-		byte[] bytes = Encoding.UTF8.GetBytes(_1);
+		byte[] bytes = Encoding.UTF8.GetBytes(p2);
 		ICryptoTransform cryptoTransform = new RijndaelManaged
 		{
 			Key = bytes,
 			Mode = CipherMode.ECB,
 			Padding = PaddingMode.PKCS7
 		}.CreateDecryptor();
-		byte[] array = Convert.FromBase64String(_1);
+		byte[] array = Convert.FromBase64String(p1);
 		byte[] bytes2 = cryptoTransform.TransformFinalBlock(array, 0, array.Length);
 		return Encoding.UTF8.GetString(bytes2);
 	}

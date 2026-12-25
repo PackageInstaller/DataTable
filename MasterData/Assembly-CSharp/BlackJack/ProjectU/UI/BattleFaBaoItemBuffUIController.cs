@@ -26,26 +26,26 @@ public class BattleFaBaoItemBuffUIController : UIControllerBase
 	[AutoBind("./SkillNameText", AutoBindAttribute.InitState.NotInit, false)]
 	protected Text m_skillNameText;
 
-	public void UpdateInfo(int _1)
+	public void UpdateInfo(int p1)
 	{
-		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1);
+		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p1);
 		if (configDataActorBufInfo == null)
 		{
-			Debug.LogError("BattleFaBaoItemBuffUIController, get conf error !!! id: " + _1);
+			Debug.LogError("BattleFaBaoItemBuffUIController, get conf error !!! id: " + p1);
 			return;
 		}
-		m_skillNameText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey);
+		m_skillNameText.text = ConfigDataUtils._0024Shb(configDataActorBufInfo.NameDescStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataActorBufInfo.BuffDescStrKey);
 		if (configDataActorBufInfo.OtherBuffFlag)
 		{
-			m_infoText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip9);
-			m_dispersedText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip4);
-			m_spreadText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip6);
-			m_stealText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip8);
+			m_infoText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip9);
+			m_dispersedText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip4);
+			m_spreadText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip6);
+			m_stealText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip8);
 		}
 		else
 		{
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip9);
+			string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip9);
 			if (configDataActorBufInfo.Categories.Count != 0)
 			{
 				foreach (BufCategory category in configDataActorBufInfo.Categories)
@@ -53,10 +53,10 @@ public class BattleFaBaoItemBuffUIController : UIControllerBase
 					switch (category)
 					{
 					case BufCategory.BufCategory_Enhance:
-						text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip1);
+						text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip1);
 						goto end_IL_0103;
 					case BufCategory.BufCategory_Weak:
-						text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip2);
+						text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip2);
 						goto end_IL_0103;
 					}
 					continue;
@@ -65,15 +65,15 @@ public class BattleFaBaoItemBuffUIController : UIControllerBase
 				}
 			}
 			m_infoText.text = text;
-			m_dispersedText.text = (configDataActorBufInfo.CanBeDispersed ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip3) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip4));
-			m_spreadText.text = (configDataActorBufInfo.CanSpread ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip5) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip6));
-			m_stealText.text = (configDataActorBufInfo.CanSteal ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip7) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip8));
+			m_dispersedText.text = (configDataActorBufInfo.CanBeDispersed ? ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip3) : ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip4));
+			m_spreadText.text = (configDataActorBufInfo.CanSpread ? ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip5) : ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip6));
+			m_stealText.text = (configDataActorBufInfo.CanSteal ? ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip7) : ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip8));
 		}
-		ShowOrHidePanel(_1: true);
+		ShowOrHidePanel(p1: true);
 	}
 
-	public void ShowOrHidePanel(bool _1)
+	public void ShowOrHidePanel(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 }

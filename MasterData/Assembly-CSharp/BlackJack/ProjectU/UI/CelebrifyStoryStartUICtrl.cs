@@ -89,7 +89,7 @@ public class CelebrifyStoryStartUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_originItemObj.SetActiveSafely(_1: false);
+		m_originItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<CelebrifyStoryOriginItemUICtrl>(m_originItemObj);
 		m_originsItemPool.Setup(m_originItemObj, m_originsContent);
 		m_propsItemList.Add(GameObjectUtility.AddControllerToGameObject<CelebrifyStoryPropItemUICtrl>(m_property1));
@@ -113,15 +113,15 @@ public class CelebrifyStoryStartUICtrl : UIControllerBase
 		m_randomBtn.onClick.AddListener(OnRandomBtnClick);
 	}
 
-	public UIProcess CreateShowUIProcess(bool _1)
+	public UIProcess CreateShowUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public UIProcess CreateGameStageUIProcess(CelebrifyStoryGameStage _1)
+	public UIProcess CreateGameStageUIProcess(CelebrifyStoryGameStage p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_gameStageCtrl, _1 switch
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_gameStageCtrl, p1 switch
 		{
 			CelebrifyStoryGameStage.Start => "1", 
 			CelebrifyStoryGameStage.Playing => "1to2", 
@@ -131,9 +131,9 @@ public class CelebrifyStoryStartUICtrl : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(HashSet<int> _1, Dictionary<int, int> _1, int _1)
+	public void UpdateView(HashSet<int> p1, Dictionary<int, int> p2, int p3)
 	{
-		m_originList = _1;
+		m_originList = p1;
 		m_originsItemPool.Deactive();
 		foreach (int origin in m_originList)
 		{
@@ -143,8 +143,8 @@ public class CelebrifyStoryStartUICtrl : UIControllerBase
 			celebrifyStoryOriginItemUICtrl.UpdateItem(origin, m_originsIdList.Contains(origin));
 			m_originItemDict.set_Item(origin, celebrifyStoryOriginItemUICtrl);
 		}
-		UpdatePropsItem(_1, _1);
-		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(GameStaticVar.gamePlayer._0024KLD());
+		UpdatePropsItem(p2, p3);
+		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(GameStaticVar.gamePlayer._0024MMD());
 		ConfigDataCelebrifyStoryBackGroupPicInfo configDataCelebrifyStoryBackGroupPicInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryBackGroupPicInfo(configDataCelebrifyStoryEntryInfo.BackGroupPicId);
 		if (configDataCelebrifyStoryBackGroupPicInfo != null && configDataCelebrifyStoryBackGroupPicInfo.PicturePath.Length > 0)
 		{
@@ -159,10 +159,10 @@ public class CelebrifyStoryStartUICtrl : UIControllerBase
 		}
 	}
 
-	public void UpdatePropsItem(Dictionary<int, int> _1, int _1)
+	public void UpdatePropsItem(Dictionary<int, int> p1, int p2)
 	{
-		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(GameStaticVar.gamePlayer._0024KLD());
-		foreach (KeyValuePair<int, int> prop in _1)
+		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(GameStaticVar.gamePlayer._0024MMD());
+		foreach (KeyValuePair<int, int> prop in p1)
 		{
 			CelebrifyStoryPropItemUICtrl celebrifyStoryPropItemUICtrl = m_propsItemList.get_Item(prop.Key - 1);
 			celebrifyStoryPropItemUICtrl.UpdatePropVal(prop.Value);
@@ -172,26 +172,26 @@ public class CelebrifyStoryStartUICtrl : UIControllerBase
 			{
 				num = originPropMaxInfo.MaxVal;
 			}
-			if (_1 < 1 || prop.Value + 1 > num)
+			if (p2 < 1 || prop.Value + 1 > num)
 			{
-				celebrifyStoryPropItemUICtrl.SetAddOneBtnState(_1: false);
-				celebrifyStoryPropItemUICtrl.SetAddTenBtnState(_1: false);
+				celebrifyStoryPropItemUICtrl.SetAddOneBtnState(p1: false);
+				celebrifyStoryPropItemUICtrl.SetAddTenBtnState(p1: false);
 			}
 			else
 			{
-				celebrifyStoryPropItemUICtrl.SetAddOneBtnState(_1: true);
-				celebrifyStoryPropItemUICtrl.SetAddTenBtnState(_1: true);
+				celebrifyStoryPropItemUICtrl.SetAddOneBtnState(p1: true);
+				celebrifyStoryPropItemUICtrl.SetAddTenBtnState(p1: true);
 			}
 			if (prop.Value == 0)
 			{
-				celebrifyStoryPropItemUICtrl.SetSubOneBtnState(_1: false);
+				celebrifyStoryPropItemUICtrl.SetSubOneBtnState(p1: false);
 			}
 			else
 			{
-				celebrifyStoryPropItemUICtrl.SetSubOneBtnState(_1: true);
+				celebrifyStoryPropItemUICtrl.SetSubOneBtnState(p1: true);
 			}
 		}
-		m_pointText.SetTextSafely(_1);
+		m_pointText.SetTextSafely(p2);
 	}
 
 	private void OnQuitBtnClick()
@@ -218,46 +218,46 @@ public class CelebrifyStoryStartUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnAddOneBtnClick(CelebrifyStoryOriginPropType _1)
+	private void OnAddOneBtnClick(CelebrifyStoryOriginPropType p1)
 	{
 		if (EventOnAddOneBtnClick != null)
 		{
-			EventOnAddOneBtnClick(_1);
+			EventOnAddOneBtnClick(p1);
 		}
 	}
 
-	private void OnAddTenBtnClick(CelebrifyStoryOriginPropType _1)
+	private void OnAddTenBtnClick(CelebrifyStoryOriginPropType p1)
 	{
 		if (EventOnAddTenBtnClick != null)
 		{
-			EventOnAddTenBtnClick(_1);
+			EventOnAddTenBtnClick(p1);
 		}
 	}
 
-	private void OnSubOneBtnClick(CelebrifyStoryOriginPropType _1)
+	private void OnSubOneBtnClick(CelebrifyStoryOriginPropType p1)
 	{
 		if (EventOnSubOneBtnClick != null)
 		{
-			EventOnSubOneBtnClick(_1);
+			EventOnSubOneBtnClick(p1);
 		}
 	}
 
-	private void OnOriginSelectOneBtnClick(UIControllerBase _1)
+	private void OnOriginSelectOneBtnClick(UIControllerBase p1)
 	{
 		if (EventOnOriginSelectBtnClick != null)
 		{
-			EventOnOriginSelectBtnClick(_1);
+			EventOnOriginSelectBtnClick(p1);
 		}
 	}
 
-	public void SetOriginLockState(CelebrifyStoryOriginItemUICtrl _1)
+	public void SetOriginLockState(CelebrifyStoryOriginItemUICtrl p1)
 	{
-		if (_1 == null || !_1.m_lockState)
+		if (p1 == null || !p1.m_lockState)
 		{
 			return;
 		}
-		bool lockState = !_1.m_selectState;
-		ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryOriginInfo(_1.m_Id);
+		bool lockState = !p1.m_selectState;
+		ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryOriginInfo(p1.m_Id);
 		if (configDataCelebrifyStoryOriginInfo == null || configDataCelebrifyStoryOriginInfo.ConflictIds == null || configDataCelebrifyStoryOriginInfo.ConflictIds.Count == 0)
 		{
 			return;
@@ -278,21 +278,21 @@ public class CelebrifyStoryStartUICtrl : UIControllerBase
 		}
 	}
 
-	public void SetSelectOriginNum(List<int> _1, int _1)
+	public void SetSelectOriginNum(List<int> p1, int p2)
 	{
-		m_originNumText.SetTextSafely(string.Format(StringTableId.StringTableId_CelebrifyStoryOriginCount.GetString(), _1.Count, _1));
+		m_originNumText.SetTextSafely(string.Format(StringTableId.StringTableId_CelebrifyStoryOriginCount.GetString(), p1.Count, p2));
 		foreach (KeyValuePair<int, CelebrifyStoryOriginItemUICtrl> item in m_originItemDict)
 		{
-			if (!_1.Contains(item.Key) && item.Value.m_selectState)
+			if (!p1.Contains(item.Key) && item.Value.m_selectState)
 			{
-				item.Value.SetSelectState(_1: false);
+				item.Value.SetSelectState(p1: false);
 			}
 		}
 	}
 
-	public void SetOriginCtrlOnClick(List<int> _1)
+	public void SetOriginCtrlOnClick(List<int> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
@@ -300,7 +300,7 @@ public class CelebrifyStoryStartUICtrl : UIControllerBase
 		{
 			item.Value.ResetOriginItem();
 		}
-		foreach (int item2 in _1)
+		foreach (int item2 in p1)
 		{
 			if (!m_originItemDict.ContainsKey(item2))
 			{

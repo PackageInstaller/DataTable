@@ -21,13 +21,13 @@ public class PeakArenaSeasonDataMapItemUIController : UIControllerBase
 	[AutoBind("./TextGroup/Text3", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_battleTimes;
 
-	public void FillInfo(PeakArenaBattleMapInfo _1)
+	public void FillInfo(PeakArenaBattleMapInfo p1)
 	{
-		ConfigDataArenaBattlePracticeMapInfo configDataArenaBattlePracticeMapInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattlePracticeMapInfo(_1.MapId);
+		ConfigDataArenaBattlePracticeMapInfo configDataArenaBattlePracticeMapInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattlePracticeMapInfo(p1.MapId);
 		m_mapImg.SetSpriteSafely(AssetUtility.GetSprite(configDataArenaBattlePracticeMapInfo.MapImage));
 		m_mapName.SetTextSafely(configDataArenaBattlePracticeMapInfo.MapName);
-		float num = ((_1.BattleNum > 0) ? (1f * (float)_1.WinNum / (float)_1.BattleNum) : 0f);
+		float num = ((p1.BattleNum > 0) ? (1f * (float)p1.WinNum / (float)p1.BattleNum) : 0f);
 		m_winRate.SetTextSafely(num.ToString("P1"));
-		m_battleTimes.SetTextSafely(_1.BattleNum);
+		m_battleTimes.SetTextSafely(p1.BattleNum);
 	}
 }

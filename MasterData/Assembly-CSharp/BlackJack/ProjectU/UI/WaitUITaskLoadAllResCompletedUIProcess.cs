@@ -8,98 +8,98 @@ public sealed class WaitUITaskLoadAllResCompletedUIProcess : UITaskOpenUIProcess
 {
 	private bool m_isWaitEnded;
 
-	public WaitUITaskLoadAllResCompletedUIProcess(Type _1, Action _1, ProcessExecMode _1)
-		: base(_1, _1, _1)
+	public WaitUITaskLoadAllResCompletedUIProcess(Type p1, Action p2, ProcessExecMode p3)
+		: base(p1, p2, p3)
 	{
 	}
 
 	protected override void OnStart()
 	{
 		base.OnStart();
-		UITask ;
+		UITask p;
 		if (!IsValid())
 		{
-			CompleteWait(_1: false);
+			CompleteWait(p1: false);
 		}
-		else if (TryFindOrStartTargetTask(out ))
+		else if (TryFindOrStartTargetTask(out p))
 		{
-			CompleteIfTargetReadyOrListen();
+			CompleteIfTargetReadyOrListen(p);
 		}
 	}
 
-	private bool TryFindOrStartTargetTask(out UITask _1)
+	private bool TryFindOrStartTargetTask(out UITask p1)
 	{
-		_1 = FindTargetTask();
-		if (_1 == null)
+		p1 = FindTargetTask();
+		if (p1 == null)
 		{
-			return TryStartTargetTaskForWait(out _1);
+			return TryStartTargetTaskForWait(out p1);
 		}
-		if (_1.State == Task.TaskState.Stopped)
+		if (p1.State == Task.TaskState.Stopped)
 		{
-			CompleteWait(_1: false);
+			CompleteWait(p1: false);
 			return false;
 		}
-		if (_1.State != Task.TaskState.Init)
+		if (p1.State != Task.TaskState.Init)
 		{
 			return true;
 		}
-		return TryStartTargetTaskForWait(out _1);
+		return TryStartTargetTaskForWait(out p1);
 	}
 
-	private bool TryStartTargetTaskForWait(out UITask _1)
+	private bool TryStartTargetTaskForWait(out UITask p1)
 	{
-		if (TryStartTargetTask(out _1))
+		if (TryStartTargetTask(out p1))
 		{
 			return true;
 		}
-		CompleteWait(_1: false);
+		CompleteWait(p1: false);
 		return false;
 	}
 
-	private void CompleteIfTargetReadyOrListen(UITask _1)
+	private void CompleteIfTargetReadyOrListen(UITask p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			CompleteWait(_1: false);
+			CompleteWait(p1: false);
 		}
-		else if (_1.IsPipeLineBlockedOnAllResReady() || !_1.IsCurrentPipeLineRunning())
+		else if (p1.IsPipeLineBlockedOnAllResReady() || !p1.IsCurrentPipeLineRunning())
 		{
-			CompleteWait(_1: true);
+			CompleteWait(p1: true);
 		}
 		else
 		{
-			ListenTargetLoadAllResCompleted(_1);
+			ListenTargetLoadAllResCompleted(p1);
 		}
 	}
 
-	private void ListenTargetLoadAllResCompleted(UITask _1)
+	private void ListenTargetLoadAllResCompleted(UITask p1)
 	{
-		if (!UITaskOpenUIProcessBase.TryAppendAllResReadyCallback(_1, OnLoadAllResCompleted))
+		if (!UITaskOpenUIProcessBase.TryAppendAllResReadyCallback(p1, OnLoadAllResCompleted))
 		{
-			CompleteWait(_1: false);
+			CompleteWait(p1: false);
 		}
 		else
 		{
-			UITaskOpenUIProcessBase.TryAppendPipeLineEndCallback(_1, OnPipelineEndBeforeAllResReady);
+			UITaskOpenUIProcessBase.TryAppendPipeLineEndCallback(p1, OnPipelineEndBeforeAllResReady);
 		}
 	}
 
 	private void OnLoadAllResCompleted()
 	{
-		CompleteWait(_1: true);
+		CompleteWait(p1: true);
 	}
 
-	private void OnPipelineEndBeforeAllResReady(bool _1)
+	private void OnPipelineEndBeforeAllResReady(bool p1)
 	{
-		CompleteWait(_1);
+		CompleteWait(p1);
 	}
 
-	private void CompleteWait(bool _1)
+	private void CompleteWait(bool p1)
 	{
 		if (!m_isWaitEnded)
 		{
 			m_isWaitEnded = true;
-			CompleteProcess(_1);
+			CompleteProcess(p1);
 		}
 	}
 }

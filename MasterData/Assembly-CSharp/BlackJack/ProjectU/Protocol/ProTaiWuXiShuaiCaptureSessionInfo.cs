@@ -182,20 +182,20 @@ public sealed class ProTaiWuXiShuaiCaptureSessionInfo : IMessage<ProTaiWuXiShuai
 	}
 
 	[DebuggerNonUserCode]
-	public ProTaiWuXiShuaiCaptureSessionInfo(ProTaiWuXiShuaiCaptureSessionInfo _1)
+	public ProTaiWuXiShuaiCaptureSessionInfo(ProTaiWuXiShuaiCaptureSessionInfo p1)
 		: this()
 	{
-		SessionId_ = _1.SessionId_;
-		EntryId_ = _1.EntryId_;
-		MapId_ = _1.MapId_;
-		CatchNodeId_ = _1.CatchNodeId_;
-		StartTime_ = _1.StartTime_;
-		EndTime_ = _1.EndTime_;
-		State_ = _1.State_;
-		GridInfos_ = _1.GridInfos_.Clone();
-		UsedToolInfos_ = _1.UsedToolInfos_.Clone();
-		SettledGridIndex_ = _1.SettledGridIndex_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SessionId_ = p1.SessionId_;
+		EntryId_ = p1.EntryId_;
+		MapId_ = p1.MapId_;
+		CatchNodeId_ = p1.CatchNodeId_;
+		StartTime_ = p1.StartTime_;
+		EndTime_ = p1.EndTime_;
+		State_ = p1.State_;
+		GridInfos_ = p1.GridInfos_.Clone();
+		UsedToolInfos_ = p1.UsedToolInfos_.Clone();
+		SettledGridIndex_ = p1.SettledGridIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -205,63 +205,63 @@ public sealed class ProTaiWuXiShuaiCaptureSessionInfo : IMessage<ProTaiWuXiShuai
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTaiWuXiShuaiCaptureSessionInfo);
+		return Equals(p1 as ProTaiWuXiShuaiCaptureSessionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTaiWuXiShuaiCaptureSessionInfo _1)
+	public bool Equals(ProTaiWuXiShuaiCaptureSessionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SessionId != _1.SessionId)
+		if (SessionId != p1.SessionId)
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (MapId != _1.MapId)
+		if (MapId != p1.MapId)
 		{
 			return false;
 		}
-		if (CatchNodeId != _1.CatchNodeId)
+		if (CatchNodeId != p1.CatchNodeId)
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		if (State != _1.State)
+		if (State != p1.State)
 		{
 			return false;
 		}
-		if (!GridInfos_.Equals(_1.GridInfos_))
+		if (!GridInfos_.Equals(p1.GridInfos_))
 		{
 			return false;
 		}
-		if (!UsedToolInfos_.Equals(_1.UsedToolInfos_))
+		if (!UsedToolInfos_.Equals(p1.UsedToolInfos_))
 		{
 			return false;
 		}
-		if (SettledGridIndex != _1.SettledGridIndex)
+		if (SettledGridIndex != p1.SettledGridIndex)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -316,53 +316,53 @@ public sealed class ProTaiWuXiShuaiCaptureSessionInfo : IMessage<ProTaiWuXiShuai
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SessionId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt64(SessionId);
+			p1.WriteRawTag(8);
+			p1.WriteInt64(SessionId);
 		}
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EntryId);
 		}
 		if (MapId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MapId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MapId);
 		}
 		if (CatchNodeId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CatchNodeId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CatchNodeId);
 		}
 		if (StartTime != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(StartTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(StartTime);
 		}
 		if (EndTime != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(EndTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(EndTime);
 		}
 		if (State != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(State);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(State);
 		}
-		GridInfos_.WriteTo(_1, _repeated_GridInfos_codec);
-		UsedToolInfos_.WriteTo(_1, _repeated_UsedToolInfos_codec);
+		GridInfos_.WriteTo(p1, _repeated_GridInfos_codec);
+		UsedToolInfos_.WriteTo(p1, _repeated_UsedToolInfos_codec);
 		if (SettledGridIndex != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(SettledGridIndex);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(SettledGridIndex);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,88 +412,88 @@ public sealed class ProTaiWuXiShuaiCaptureSessionInfo : IMessage<ProTaiWuXiShuai
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTaiWuXiShuaiCaptureSessionInfo _1)
+	public void MergeFrom(ProTaiWuXiShuaiCaptureSessionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SessionId != 0L)
+			if (p1.SessionId != 0L)
 			{
-				SessionId = _1.SessionId;
+				SessionId = p1.SessionId;
 			}
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.MapId != 0)
+			if (p1.MapId != 0)
 			{
-				MapId = _1.MapId;
+				MapId = p1.MapId;
 			}
-			if (_1.CatchNodeId != 0)
+			if (p1.CatchNodeId != 0)
 			{
-				CatchNodeId = _1.CatchNodeId;
+				CatchNodeId = p1.CatchNodeId;
 			}
-			if (_1.StartTime != 0)
+			if (p1.StartTime != 0)
 			{
-				StartTime = _1.StartTime;
+				StartTime = p1.StartTime;
 			}
-			if (_1.EndTime != 0)
+			if (p1.EndTime != 0)
 			{
-				EndTime = _1.EndTime;
+				EndTime = p1.EndTime;
 			}
-			if (_1.State != 0)
+			if (p1.State != 0)
 			{
-				State = _1.State;
+				State = p1.State;
 			}
-			GridInfos_.Add(_1.GridInfos_);
-			UsedToolInfos_.Add(_1.UsedToolInfos_);
-			if (_1.SettledGridIndex != 0)
+			GridInfos_.Add(p1.GridInfos_);
+			UsedToolInfos_.Add(p1.UsedToolInfos_);
+			if (p1.SettledGridIndex != 0)
 			{
-				SettledGridIndex = _1.SettledGridIndex;
+				SettledGridIndex = p1.SettledGridIndex;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SessionId = _1.ReadInt64();
+				SessionId = p1.ReadInt64();
 				break;
 			case 16u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 24u:
-				MapId = _1.ReadInt32();
+				MapId = p1.ReadInt32();
 				break;
 			case 32u:
-				CatchNodeId = _1.ReadInt32();
+				CatchNodeId = p1.ReadInt32();
 				break;
 			case 40u:
-				StartTime = _1.ReadInt32();
+				StartTime = p1.ReadInt32();
 				break;
 			case 48u:
-				EndTime = _1.ReadInt32();
+				EndTime = p1.ReadInt32();
 				break;
 			case 56u:
-				State = _1.ReadInt32();
+				State = p1.ReadInt32();
 				break;
 			case 66u:
-				GridInfos_.AddEntriesFrom(_1, _repeated_GridInfos_codec);
+				GridInfos_.AddEntriesFrom(p1, _repeated_GridInfos_codec);
 				break;
 			case 74u:
-				UsedToolInfos_.AddEntriesFrom(_1, _repeated_UsedToolInfos_codec);
+				UsedToolInfos_.AddEntriesFrom(p1, _repeated_UsedToolInfos_codec);
 				break;
 			case 80u:
-				SettledGridIndex = _1.ReadInt32();
+				SettledGridIndex = p1.ReadInt32();
 				break;
 			}
 		}

@@ -33,9 +33,9 @@ public class GetGlobalEventOfChasmInfoNetwork : NetWorkTaskBase
 		return flag | projectUPlayerContext.SendGetGlobalEventOfChasmInfoReq();
 	}
 
-	private void OnGetGlobalEventOfChasmInfoAck(int _1)
+	private void OnGetGlobalEventOfChasmInfoAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

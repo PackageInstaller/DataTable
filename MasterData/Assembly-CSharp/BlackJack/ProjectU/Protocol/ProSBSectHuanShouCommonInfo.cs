@@ -63,13 +63,13 @@ public sealed class ProSBSectHuanShouCommonInfo : IMessage<ProSBSectHuanShouComm
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectHuanShouCommonInfo(ProSBSectHuanShouCommonInfo _1)
+	public ProSBSectHuanShouCommonInfo(ProSBSectHuanShouCommonInfo p1)
 		: this()
 	{
-		HuanShouSnapshotList_ = _1.HuanShouSnapshotList_.Clone();
-		GainedFragRewardList_ = _1.GainedFragRewardList_.Clone();
-		InitFlag_ = _1.InitFlag_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		HuanShouSnapshotList_ = p1.HuanShouSnapshotList_.Clone();
+		GainedFragRewardList_ = p1.GainedFragRewardList_.Clone();
+		InitFlag_ = p1.InitFlag_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ProSBSectHuanShouCommonInfo : IMessage<ProSBSectHuanShouComm
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectHuanShouCommonInfo);
+		return Equals(p1 as ProSBSectHuanShouCommonInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectHuanShouCommonInfo _1)
+	public bool Equals(ProSBSectHuanShouCommonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!HuanShouSnapshotList_.Equals(_1.HuanShouSnapshotList_))
+		if (!HuanShouSnapshotList_.Equals(p1.HuanShouSnapshotList_))
 		{
 			return false;
 		}
-		if (!GainedFragRewardList_.Equals(_1.GainedFragRewardList_))
+		if (!GainedFragRewardList_.Equals(p1.GainedFragRewardList_))
 		{
 			return false;
 		}
-		if (InitFlag != _1.InitFlag)
+		if (InitFlag != p1.InitFlag)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ProSBSectHuanShouCommonInfo : IMessage<ProSBSectHuanShouComm
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		HuanShouSnapshotList_.WriteTo(_1, _repeated_HuanShouSnapshotList_codec);
-		GainedFragRewardList_.WriteTo(_1, _repeated_GainedFragRewardList_codec);
+		HuanShouSnapshotList_.WriteTo(p1, _repeated_HuanShouSnapshotList_codec);
+		GainedFragRewardList_.WriteTo(p1, _repeated_GainedFragRewardList_codec);
 		if (InitFlag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(InitFlag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(InitFlag);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,40 +167,40 @@ public sealed class ProSBSectHuanShouCommonInfo : IMessage<ProSBSectHuanShouComm
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectHuanShouCommonInfo _1)
+	public void MergeFrom(ProSBSectHuanShouCommonInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			HuanShouSnapshotList_.Add(_1.HuanShouSnapshotList_);
-			GainedFragRewardList_.Add(_1.GainedFragRewardList_);
-			if (_1.InitFlag != 0)
+			HuanShouSnapshotList_.Add(p1.HuanShouSnapshotList_);
+			GainedFragRewardList_.Add(p1.GainedFragRewardList_);
+			if (p1.InitFlag != 0)
 			{
-				InitFlag = _1.InitFlag;
+				InitFlag = p1.InitFlag;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				HuanShouSnapshotList_.AddEntriesFrom(_1, _repeated_HuanShouSnapshotList_codec);
+				HuanShouSnapshotList_.AddEntriesFrom(p1, _repeated_HuanShouSnapshotList_codec);
 				break;
 			case 16u:
 			case 18u:
-				GainedFragRewardList_.AddEntriesFrom(_1, _repeated_GainedFragRewardList_codec);
+				GainedFragRewardList_.AddEntriesFrom(p1, _repeated_GainedFragRewardList_codec);
 				break;
 			case 24u:
-				InitFlag = _1.ReadInt32();
+				InitFlag = p1.ReadInt32();
 				break;
 			}
 		}

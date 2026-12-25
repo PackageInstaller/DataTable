@@ -5,30 +5,30 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandConnectStatusUpdate : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private bool _0024mGA;
+	private bool _0024ehA;
 
 	public bool IsConnected
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024mGA;
+			return _0024ehA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024mGA = value;
+			_0024ehA = value;
 		}
 	}
 
-	public RawBattleCommandConnectStatusUpdate(ControllerId _1, bool _1)
-		: base(_1, BattleCommandType.ConnectStatusUpdate)
+	public RawBattleCommandConnectStatusUpdate(ControllerId p1, bool p2)
+		: base(p1, BattleCommandType.ConnectStatusUpdate)
 	{
-		IsConnected = _1;
+		IsConnected = p2;
 	}
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} IsConnected:{IsConnected} ";
+		return $"CommandType:{_0024rId()} ControllerId:{_0024QId()} IsConnected:{IsConnected} ";
 	}
 }

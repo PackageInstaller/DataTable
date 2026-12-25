@@ -5,75 +5,75 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompFormationSetupGDTribulation : BattleCompFormationSetup4SinglePlayer
 {
-	private readonly int _0024Ls;
+	private readonly int _0024Vs;
 
-	private readonly int _0024ms;
+	private readonly int _0024ws;
 
-	public BattleCompFormationSetupGDTribulation(IBattleCompOwner _1, List<PlayerTeamBattleFormationInfo> _1, uint _1, int _1, int _1)
-		: base(_1, _1, _1)
+	public BattleCompFormationSetupGDTribulation(IBattleCompOwner p1, List<PlayerTeamBattleFormationInfo> p2, uint p3, int p4, int p5)
+		: base(p1, p2, p3)
 	{
-		_0024Ls = _1;
-		_0024ms = _1;
+		_0024Vs = p4;
+		_0024ws = p5;
 	}
 
-	protected override bool _0024JXC(int _1, BattleGrid _1, out int _1)
+	protected override bool _0024kYC(int p1, BattleGrid p2, out int p3)
 	{
-		if (_0024QnA(out var _2))
+		if (_0024GNA(out var p4))
 		{
-			bool flag = _1 == _0024ms;
-			bool flag2 = Grid2D._0024bfb(_1._0024DH(), _2);
+			bool flag = p1 == _0024ws;
+			bool flag2 = Grid2D._0024hFb(p2._0024DH(), p4);
 			if (flag != flag2)
 			{
-				_1 = 15293;
+				p3 = 15293;
 				return false;
 			}
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public override bool _0024tXC(ControllerId _1, out int _1)
+	public override bool _0024TYC(ControllerId p1, out int p2)
 	{
-		if (!base._0024tXC(_1, out _1))
+		if (!base._0024TYC(p1, out p2))
 		{
 			return false;
 		}
-		if (!_0024QnA(out var _2))
+		if (!_0024GNA(out var p3))
 		{
-			_1 = 0;
+			p2 = 0;
 			return true;
 		}
-		BattleGrid battleGrid = m_compMap._0024AeC(_2);
+		BattleGrid battleGrid = m_compMap._0024wEC(p3);
 		if (battleGrid == null)
 		{
-			_1 = 1014;
+			p2 = 1014;
 			return false;
 		}
 		BattleActorChar battleActorChar = battleGrid._0024JH();
-		if (battleActorChar == null || battleActorChar._0024MIC() != _0024ms)
+		if (battleActorChar == null || battleActorChar._0024IJC() != _0024ws)
 		{
-			_1 = 15293;
+			p2 = 15293;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private bool _0024QnA(out Grid2D _1)
+	private bool _0024GNA(out Grid2D p1)
 	{
-		_1 = Grid2D.Null;
-		if (_0024ms <= 0)
+		p1 = Grid2D.Null;
+		if (_0024ws <= 0)
 		{
 			return false;
 		}
-		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(_0024Ls);
-		List<ConfActorPose> list = _0024GXC();
+		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(_0024Vs);
+		List<ConfActorPose> list = _0024hYC();
 		if (configDataGDTribulationLevelInfo == null || list == null || configDataGDTribulationLevelInfo.LeaderFormationPos < 0 || configDataGDTribulationLevelInfo.LeaderFormationPos >= list.Count)
 		{
 			return false;
 		}
 		ConfActorPose confActorPose = list.get_Item(configDataGDTribulationLevelInfo.LeaderFormationPos);
-		_1 = new Grid2D(confActorPose.X, confActorPose.Y);
+		p1 = new Grid2D(confActorPose.X, confActorPose.Y);
 		return true;
 	}
 }

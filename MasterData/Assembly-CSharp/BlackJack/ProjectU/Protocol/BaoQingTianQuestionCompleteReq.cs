@@ -71,13 +71,13 @@ public sealed class BaoQingTianQuestionCompleteReq : IMessage<BaoQingTianQuestio
 	}
 
 	[DebuggerNonUserCode]
-	public BaoQingTianQuestionCompleteReq(BaoQingTianQuestionCompleteReq _1)
+	public BaoQingTianQuestionCompleteReq(BaoQingTianQuestionCompleteReq p1)
 		: this()
 	{
-		CaseId_ = _1.CaseId_;
-		QuestionId_ = _1.QuestionId_;
-		ClueIds_ = _1.ClueIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CaseId_ = p1.CaseId_;
+		QuestionId_ = p1.QuestionId_;
+		ClueIds_ = p1.ClueIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class BaoQingTianQuestionCompleteReq : IMessage<BaoQingTianQuestio
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BaoQingTianQuestionCompleteReq);
+		return Equals(p1 as BaoQingTianQuestionCompleteReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BaoQingTianQuestionCompleteReq _1)
+	public bool Equals(BaoQingTianQuestionCompleteReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CaseId != _1.CaseId)
+		if (CaseId != p1.CaseId)
 		{
 			return false;
 		}
-		if (QuestionId != _1.QuestionId)
+		if (QuestionId != p1.QuestionId)
 		{
 			return false;
 		}
-		if (!ClueIds_.Equals(_1.ClueIds_))
+		if (!ClueIds_.Equals(p1.ClueIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class BaoQingTianQuestionCompleteReq : IMessage<BaoQingTianQuestio
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CaseId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CaseId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CaseId);
 		}
 		if (QuestionId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(QuestionId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(QuestionId);
 		}
-		ClueIds_.WriteTo(_1, _repeated_ClueIds_codec);
+		ClueIds_.WriteTo(p1, _repeated_ClueIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class BaoQingTianQuestionCompleteReq : IMessage<BaoQingTianQuestio
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BaoQingTianQuestionCompleteReq _1)
+	public void MergeFrom(BaoQingTianQuestionCompleteReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CaseId != 0)
+			if (p1.CaseId != 0)
 			{
-				CaseId = _1.CaseId;
+				CaseId = p1.CaseId;
 			}
-			if (_1.QuestionId != 0)
+			if (p1.QuestionId != 0)
 			{
-				QuestionId = _1.QuestionId;
+				QuestionId = p1.QuestionId;
 			}
-			ClueIds_.Add(_1.ClueIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ClueIds_.Add(p1.ClueIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CaseId = _1.ReadInt32();
+				CaseId = p1.ReadInt32();
 				break;
 			case 16u:
-				QuestionId = _1.ReadInt32();
+				QuestionId = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				ClueIds_.AddEntriesFrom(_1, _repeated_ClueIds_codec);
+				ClueIds_.AddEntriesFrom(p1, _repeated_ClueIds_codec);
 				break;
 			}
 		}

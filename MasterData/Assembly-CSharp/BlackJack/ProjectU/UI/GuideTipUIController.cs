@@ -30,22 +30,22 @@ public class GuideTipUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		this.SetActiveSafely(_1: false);
+		this.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateView(int _1, int _1, int _1)
+	public void UpdateView(int p1, int p2, int p3)
 	{
-		ShowTipInternal(_1, _1, _1);
+		ShowTipInternal(p1, p2, p3);
 		m_nextShowPosId = -1;
 		m_nextShowStrId = -1;
 		m_nextShowStyleId = 0;
 	}
 
-	public void ShowTipNextClick(int _1, int _1, int _1)
+	public void ShowTipNextClick(int p1, int p2, int p3)
 	{
-		m_nextShowPosId = _1;
-		m_nextShowStrId = _1;
-		m_nextShowStyleId = _1;
+		m_nextShowPosId = p1;
+		m_nextShowStrId = p2;
+		m_nextShowStyleId = p3;
 	}
 
 	public void ShowCachedTip()
@@ -60,9 +60,9 @@ public class GuideTipUIController : UIControllerBase
 	{
 		if (gameObject.activeSelf)
 		{
-			m_showStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_showStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 			{
-				this.SetActiveSafely(_1: false);
+				this.SetActiveSafely(p2: false);
 			});
 		}
 		m_nextShowStrId = -1;
@@ -70,37 +70,37 @@ public class GuideTipUIController : UIControllerBase
 		m_nextShowStyleId = 0;
 	}
 
-	private int GetInventoryId(int _1)
+	private int GetInventoryId(int p1)
 	{
-		return _1 - 1;
+		return p1 - 1;
 	}
 
-	private void ShowTipInternal(int _1, int _1, int _1)
+	private void ShowTipInternal(int p1, int p2, int p3)
 	{
-		GameObject gameObject = m_posInventory.Get(GetInventoryId(_1));
+		GameObject gameObject = m_posInventory.Get(GetInventoryId(p1));
 		if (gameObject != null)
 		{
-			this.SetActiveSafely(_1: true);
-			m_showStateCtrl.SetToUIStateExtra("Show", false, false);
-			ConfigDataUserGuideTipStr configDataUserGuideTipStr = ConfigDataLoader.Instance.GetConfigDataUserGuideTipStr(_1);
+			this.SetActiveSafely(p2: true);
+			m_showStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
+			ConfigDataUserGuideTipStr configDataUserGuideTipStr = ConfigDataLoader.Instance.GetConfigDataUserGuideTipStr(p2);
 			List<GameObject> list = new List<GameObject>(m_root.GetChildren());
 			for (int i = 0; i < Enumerable.Count(list); i++)
 			{
-				if (i == _1)
+				if (i == p3)
 				{
-					list.get_Item(i).SetActiveSafely(_1: true);
+					list.get_Item(i).SetActiveSafely(p2: true);
 					list.get_Item(i).GetComponentInChildren<Text>().text = ((configDataUserGuideTipStr != null) ? configDataUserGuideTipStr.Desc : string.Empty);
 				}
 				else
 				{
-					list.get_Item(i).SetActiveSafely(_1: false);
+					list.get_Item(i).SetActiveSafely(p2: false);
 				}
 			}
 			m_root.transform.position = gameObject.transform.position;
 		}
 		else
 		{
-			this.SetActiveSafely(_1: false);
+			this.SetActiveSafely(p2: false);
 		}
 	}
 }

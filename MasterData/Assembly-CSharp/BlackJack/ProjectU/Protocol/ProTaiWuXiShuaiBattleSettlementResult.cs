@@ -105,15 +105,15 @@ public sealed class ProTaiWuXiShuaiBattleSettlementResult : IMessage<ProTaiWuXiS
 	}
 
 	[DebuggerNonUserCode]
-	public ProTaiWuXiShuaiBattleSettlementResult(ProTaiWuXiShuaiBattleSettlementResult _1)
+	public ProTaiWuXiShuaiBattleSettlementResult(ProTaiWuXiShuaiBattleSettlementResult p1)
 		: this()
 	{
-		IsWin_ = _1.IsWin_;
-		SelfWinCount_ = _1.SelfWinCount_;
-		EnemyWinCount_ = _1.EnemyWinCount_;
-		CompletedMatchCount_ = _1.CompletedMatchCount_;
-		MatchInfos_ = _1.MatchInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		IsWin_ = p1.IsWin_;
+		SelfWinCount_ = p1.SelfWinCount_;
+		EnemyWinCount_ = p1.EnemyWinCount_;
+		CompletedMatchCount_ = p1.CompletedMatchCount_;
+		MatchInfos_ = p1.MatchInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ProTaiWuXiShuaiBattleSettlementResult : IMessage<ProTaiWuXiS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTaiWuXiShuaiBattleSettlementResult);
+		return Equals(p1 as ProTaiWuXiShuaiBattleSettlementResult);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTaiWuXiShuaiBattleSettlementResult _1)
+	public bool Equals(ProTaiWuXiShuaiBattleSettlementResult p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (SelfWinCount != _1.SelfWinCount)
+		if (SelfWinCount != p1.SelfWinCount)
 		{
 			return false;
 		}
-		if (EnemyWinCount != _1.EnemyWinCount)
+		if (EnemyWinCount != p1.EnemyWinCount)
 		{
 			return false;
 		}
-		if (CompletedMatchCount != _1.CompletedMatchCount)
+		if (CompletedMatchCount != p1.CompletedMatchCount)
 		{
 			return false;
 		}
-		if (!MatchInfos_.Equals(_1.MatchInfos_))
+		if (!MatchInfos_.Equals(p1.MatchInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ProTaiWuXiShuaiBattleSettlementResult : IMessage<ProTaiWuXiS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (IsWin)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(8);
+			p1.WriteBool(IsWin);
 		}
 		if (SelfWinCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SelfWinCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SelfWinCount);
 		}
 		if (EnemyWinCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EnemyWinCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EnemyWinCount);
 		}
 		if (CompletedMatchCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CompletedMatchCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CompletedMatchCount);
 		}
-		MatchInfos_.WriteTo(_1, _repeated_MatchInfos_codec);
+		MatchInfos_.WriteTo(p1, _repeated_MatchInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,56 +255,56 @@ public sealed class ProTaiWuXiShuaiBattleSettlementResult : IMessage<ProTaiWuXiS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTaiWuXiShuaiBattleSettlementResult _1)
+	public void MergeFrom(ProTaiWuXiShuaiBattleSettlementResult p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.IsWin)
+			if (p1.IsWin)
 			{
-				IsWin = _1.IsWin;
+				IsWin = p1.IsWin;
 			}
-			if (_1.SelfWinCount != 0)
+			if (p1.SelfWinCount != 0)
 			{
-				SelfWinCount = _1.SelfWinCount;
+				SelfWinCount = p1.SelfWinCount;
 			}
-			if (_1.EnemyWinCount != 0)
+			if (p1.EnemyWinCount != 0)
 			{
-				EnemyWinCount = _1.EnemyWinCount;
+				EnemyWinCount = p1.EnemyWinCount;
 			}
-			if (_1.CompletedMatchCount != 0)
+			if (p1.CompletedMatchCount != 0)
 			{
-				CompletedMatchCount = _1.CompletedMatchCount;
+				CompletedMatchCount = p1.CompletedMatchCount;
 			}
-			MatchInfos_.Add(_1.MatchInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			MatchInfos_.Add(p1.MatchInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 16u:
-				SelfWinCount = _1.ReadInt32();
+				SelfWinCount = p1.ReadInt32();
 				break;
 			case 24u:
-				EnemyWinCount = _1.ReadInt32();
+				EnemyWinCount = p1.ReadInt32();
 				break;
 			case 32u:
-				CompletedMatchCount = _1.ReadInt32();
+				CompletedMatchCount = p1.ReadInt32();
 				break;
 			case 42u:
-				MatchInfos_.AddEntriesFrom(_1, _repeated_MatchInfos_codec);
+				MatchInfos_.AddEntriesFrom(p1, _repeated_MatchInfos_codec);
 				break;
 			}
 		}

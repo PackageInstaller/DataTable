@@ -71,13 +71,13 @@ public sealed class ProSimulationGameTuneTitleInfo : IMessage<ProSimulationGameT
 	}
 
 	[DebuggerNonUserCode]
-	public ProSimulationGameTuneTitleInfo(ProSimulationGameTuneTitleInfo _1)
+	public ProSimulationGameTuneTitleInfo(ProSimulationGameTuneTitleInfo p1)
 		: this()
 	{
-		TuneTitleId_ = _1.TuneTitleId_;
-		JoinActorIds_ = _1.JoinActorIds_.Clone();
-		PlayCount_ = _1.PlayCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TuneTitleId_ = p1.TuneTitleId_;
+		JoinActorIds_ = p1.JoinActorIds_.Clone();
+		PlayCount_ = p1.PlayCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProSimulationGameTuneTitleInfo : IMessage<ProSimulationGameT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSimulationGameTuneTitleInfo);
+		return Equals(p1 as ProSimulationGameTuneTitleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSimulationGameTuneTitleInfo _1)
+	public bool Equals(ProSimulationGameTuneTitleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TuneTitleId != _1.TuneTitleId)
+		if (TuneTitleId != p1.TuneTitleId)
 		{
 			return false;
 		}
-		if (!JoinActorIds_.Equals(_1.JoinActorIds_))
+		if (!JoinActorIds_.Equals(p1.JoinActorIds_))
 		{
 			return false;
 		}
-		if (PlayCount != _1.PlayCount)
+		if (PlayCount != p1.PlayCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProSimulationGameTuneTitleInfo : IMessage<ProSimulationGameT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TuneTitleId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TuneTitleId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TuneTitleId);
 		}
-		JoinActorIds_.WriteTo(_1, _repeated_JoinActorIds_codec);
+		JoinActorIds_.WriteTo(p1, _repeated_JoinActorIds_codec);
 		if (PlayCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PlayCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PlayCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class ProSimulationGameTuneTitleInfo : IMessage<ProSimulationGameT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSimulationGameTuneTitleInfo _1)
+	public void MergeFrom(ProSimulationGameTuneTitleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TuneTitleId != 0)
+			if (p1.TuneTitleId != 0)
 			{
-				TuneTitleId = _1.TuneTitleId;
+				TuneTitleId = p1.TuneTitleId;
 			}
-			JoinActorIds_.Add(_1.JoinActorIds_);
-			if (_1.PlayCount != 0)
+			JoinActorIds_.Add(p1.JoinActorIds_);
+			if (p1.PlayCount != 0)
 			{
-				PlayCount = _1.PlayCount;
+				PlayCount = p1.PlayCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TuneTitleId = _1.ReadInt32();
+				TuneTitleId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				JoinActorIds_.AddEntriesFrom(_1, _repeated_JoinActorIds_codec);
+				JoinActorIds_.AddEntriesFrom(p1, _repeated_JoinActorIds_codec);
 				break;
 			case 24u:
-				PlayCount = _1.ReadInt32();
+				PlayCount = p1.ReadInt32();
 				break;
 			}
 		}

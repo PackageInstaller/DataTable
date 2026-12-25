@@ -47,10 +47,10 @@ public class DestinyTotalRwdPanel : UIControllerBase
 		m_goodsItems.Create(m_itemRoot, m_itemRoot.transform, m_itemProtype, 5);
 	}
 
-	public void Show(IStaticActor _1)
+	public void Show(IStaticActor p1)
 	{
 		m_uiState.SetToUIStateExtra("Show");
-		m_curActor = _1;
+		m_curActor = p1;
 		UpdateView();
 		m_itemScroll.verticalNormalizedPosition = 1f;
 	}
@@ -67,20 +67,20 @@ public class DestinyTotalRwdPanel : UIControllerBase
 	public void UpdateView()
 	{
 		m_goodsItems.ClearItem();
-		m_txtValue.text = m_curActor._0024wKd().ToString();
-		ConfigDataCharacterStargazingLevelRewardInfo configDataCharacterStargazingLevelRewardInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingLevelRewardInfo(m_curActor._0024MIC());
+		m_txtValue.text = m_curActor._0024yLd().ToString();
+		ConfigDataCharacterStargazingLevelRewardInfo configDataCharacterStargazingLevelRewardInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingLevelRewardInfo(m_curActor._0024IJC());
 		if (configDataCharacterStargazingLevelRewardInfo == null)
 		{
 			return;
 		}
 		List<StargazingLevelRewardInfo> list = configDataCharacterStargazingLevelRewardInfo.RewardInfo.ToList();
-		list.Sort((StargazingLevelRewardInfo stargazingLevelRewardInfo, StargazingLevelRewardInfo stargazingLevelRewardInfo2) =>
+		list.Sort((StargazingLevelRewardInfo p1, StargazingLevelRewardInfo p2) =>
 		{
-			bool flag = m_curActor._0024xKd(stargazingLevelRewardInfo.TotalLevel);
-			bool flag2 = m_curActor._0024xKd(stargazingLevelRewardInfo2.TotalLevel);
+			bool flag = m_curActor._0024zLd(p1.TotalLevel);
+			bool flag2 = m_curActor._0024zLd(p2.TotalLevel);
 			if (flag == flag2)
 			{
-				return stargazingLevelRewardInfo.TotalLevel - stargazingLevelRewardInfo2.TotalLevel;
+				return p1.TotalLevel - p2.TotalLevel;
 			}
 			return flag ? 1 : (-1);
 		});

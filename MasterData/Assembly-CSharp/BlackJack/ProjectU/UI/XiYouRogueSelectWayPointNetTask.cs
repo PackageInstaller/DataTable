@@ -11,9 +11,9 @@ public class XiYouRogueSelectWayPointNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public XiYouRogueSelectWayPointNetTask(int _1)
+	public XiYouRogueSelectWayPointNetTask(int p1)
 	{
-		m_index = _1;
+		m_index = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -33,9 +33,9 @@ public class XiYouRogueSelectWayPointNetTask : NetWorkTaskBase
 		m_playerContext.EventOnXiyouSelectWayPointAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, XiyouWayPointInfo _1)
+	private void OnNetAck(int p1, XiyouWayPointInfo p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

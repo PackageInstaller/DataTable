@@ -34,11 +34,11 @@ public class BotGameRankRewardUITask : UITask
 
 	public static BotGameRankRewardUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom("BotGameRankRewardUITask");
-		return UIManager.Instance.StartUITask(uIIntentCustom) as BotGameRankRewardUITask;
+		UIIntentCustom p = new UIIntentCustom("BotGameRankRewardUITask");
+		return UIManager.Instance.StartUITask(p) as BotGameRankRewardUITask;
 	}
 
-	public BotGameRankRewardUITask(string _1)
+	public BotGameRankRewardUITask(string p1)
 		: base("BotGameRankRewardUITask")
 	{
 	}
@@ -57,14 +57,14 @@ public class BotGameRankRewardUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView();
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

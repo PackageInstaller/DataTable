@@ -19,11 +19,11 @@ public sealed class BattleResourceBarrierProcessClip : ProcessClip
 
 	private bool m_active;
 
-	public static BattleResourceBarrierProcessClip Create(BattleResourcePlan _1, string _1)
+	public static BattleResourceBarrierProcessClip Create(BattleResourcePlan p1, string p2)
 	{
 		BattleResourceBarrierProcessClip battleResourceBarrierProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<BattleResourceBarrierProcessClip>();
-		battleResourceBarrierProcessClip.m_plan = _1;
-		battleResourceBarrierProcessClip.m_phase = _1;
+		battleResourceBarrierProcessClip.m_plan = p1;
+		battleResourceBarrierProcessClip.m_phase = p2;
 		battleResourceBarrierProcessClip.m_waitToken++;
 		return battleResourceBarrierProcessClip;
 	}
@@ -41,16 +41,16 @@ public sealed class BattleResourceBarrierProcessClip : ProcessClip
 		bool registrationCompleted = false;
 		bool completedSynchronously = false;
 		bool synchronousSuccess = true;
-		m_waitCount = Singleton<BattleResourceScheduler>.Instance.WaitForBlocking(m_plan, (bool flag) =>
+		m_waitCount = Singleton<BattleResourceScheduler>.Instance.WaitForBlocking(m_plan, (bool p1) =>
 		{
 			if (!registrationCompleted)
 			{
 				completedSynchronously = true;
-				synchronousSuccess = flag;
+				synchronousSuccess = p1;
 			}
 			else
 			{
-				OnResourcesCompleted(waitToken, flag);
+				OnResourcesCompleted(waitToken, p1);
 			}
 		});
 		registrationCompleted = true;
@@ -60,7 +60,7 @@ public sealed class BattleResourceBarrierProcessClip : ProcessClip
 		}
 	}
 
-	protected override void OnUpdate(float _1)
+	protected override void OnUpdate(float p1)
 	{
 		if (m_active && isStart && !(Time.realtimeSinceStartup - m_startTime < 10f))
 		{
@@ -99,14 +99,14 @@ public sealed class BattleResourceBarrierProcessClip : ProcessClip
 		base.OnRelease();
 	}
 
-	private void OnResourcesCompleted(int _1, bool _1)
+	private void OnResourcesCompleted(int p1, bool p2)
 	{
-		if (m_active && isStart && _1 == m_waitToken)
+		if (m_active && isStart && p1 == m_waitToken)
 		{
 			float num = (Time.realtimeSinceStartup - m_startTime) * 1000f;
-			if (m_waitCount > 0 || !_1)
+			if (m_waitCount > 0 || !p2)
 			{
-				Debug.Log($"[BattleResourceBarrier] batch={((m_plan != null) ? m_plan.BatchId : 0)} phase={m_phase} waitCount={m_waitCount} loadingMs={num:F1} success={(_1 ? 1 : 0)} timeout=0");
+				Debug.Log($"[BattleResourceBarrier] batch={((m_plan != null) ? m_plan.BatchId : 0)} phase={m_phase} waitCount={m_waitCount} loadingMs={num:F1} success={(p2 ? 1 : 0)} timeout=0");
 			}
 			m_active = false;
 			End();

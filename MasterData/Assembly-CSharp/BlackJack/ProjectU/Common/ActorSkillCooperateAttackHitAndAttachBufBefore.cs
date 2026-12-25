@@ -5,30 +5,30 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillCooperateAttackHitAndAttachBufBefore : ActorSkillCooperateAttackBase
 {
-	public ActorSkillCooperateAttackHitAndAttachBufBefore(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillCooperateAttackHitAndAttachBufBefore(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024eTC(BattleGrid p1, bool p2 = false, List<int> p3 = null)
 	{
 		bool flag = false;
-		if (_1 != null && _1.Count > 0)
+		if (p3 != null && p3.Count > 0)
 		{
-			flag = _1.get_Item(0) > 0;
+			flag = p3.get_Item(0) > 0;
 		}
 		if (flag)
 		{
-			_0024RDA();
-			_0024uEA(_1, _1, _1, _1: true, _0024vEA(), _0024VEA());
+			_0024wDA();
+			_0024zEA(p1, p2, p3, p4: true, _0024afA(), _0024AfA());
 		}
 		else
 		{
-			_0024UEA(_1, _1, _1, _1: true, _1: true, _0024wEA());
+			_0024ZEA(p1, p2, p3, p4: true, p5: true, _0024bfA());
 		}
 	}
 
-	protected bool _0024vEA()
+	protected bool _0024afA()
 	{
 		if (m_conf.FuncParams.Count > 5)
 		{
@@ -37,7 +37,7 @@ public class ActorSkillCooperateAttackHitAndAttachBufBefore : ActorSkillCooperat
 		return true;
 	}
 
-	protected int _0024VEA()
+	protected int _0024AfA()
 	{
 		if (m_conf.FuncParams.Count > 6)
 		{
@@ -46,7 +46,7 @@ public class ActorSkillCooperateAttackHitAndAttachBufBefore : ActorSkillCooperat
 		return 0;
 	}
 
-	protected int _0024wEA()
+	protected int _0024bfA()
 	{
 		if (m_conf.FuncParams.Count > 7)
 		{

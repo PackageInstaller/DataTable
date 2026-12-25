@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class RelicBattleEntryRankInfo
 {
 	[CompilerGenerated]
-	private int _0024QOA;
+	private int _0024JpA;
 
 	[CompilerGenerated]
-	private int _0024rOA;
+	private int _0024kpA;
 
 	[CompilerGenerated]
-	private int _0024ROA;
+	private int _0024KpA;
 
 	[CompilerGenerated]
-	private int _0024sOA;
+	private int _0024lpA;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024QOA;
+			return _0024JpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QOA = value;
+			_0024JpA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class RelicBattleEntryRankInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rOA;
+			return _0024kpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rOA = value;
+			_0024kpA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class RelicBattleEntryRankInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ROA;
+			return _0024KpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ROA = value;
+			_0024KpA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class RelicBattleEntryRankInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sOA;
+			return _0024lpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sOA = value;
+			_0024lpA = value;
 		}
 	}
 }

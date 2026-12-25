@@ -10,9 +10,9 @@ public class BaoQTBookDialogueCompNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public BaoQTBookDialogueCompNetTask(int _1)
+	public BaoQTBookDialogueCompNetTask(int p1)
 	{
-		m_bookDialogueId = _1;
+		m_bookDialogueId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class BaoQTBookDialogueCompNetTask : NetWorkTaskBase
 		m_playerContext.EventOnBaoQingTianBookDialogueCompleteAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

@@ -1,5 +1,33 @@
 [
   {
+    "ID": 54007,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/BattleAsssit_015.png@BattleAsssit_015",
+    "AssistType": "BattleAssistType_GDTribulation",
+    "AssistEffect": [
+      {
+        "BuffId": 749000018,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:232156",
+    "AssistDescStrKey": "ST:236277"
+  },
+  {
+    "ID": 54008,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/BattleAsssit_015.png@BattleAsssit_015",
+    "AssistType": "BattleAssistType_GDTribulation",
+    "AssistEffect": [
+      {
+        "BuffId": 749000019,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:232157",
+    "AssistDescStrKey": "ST:236278"
+  },
+  {
     "ID": 54009,
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/BattleAsssit_015.png@BattleAsssit_015",
     "AssistType": "BattleAssistType_GDTribulation",
@@ -1227,33 +1255,5 @@
     "EffectCareer": "CareerType_All",
     "SceneNameStrKey": "ST:240587",
     "AssistDescStrKey": "ST:240598"
-  },
-  {
-    "ID": 57002,
-    "VersionTag": 57,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
-    "AssistType": "BattleAssistType_MountainAssist",
-    "AssistEffect": [
-      {
-        "BuffId": 763158802
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:240588",
-    "AssistDescStrKey": "ST:240599"
-  },
-  {
-    "ID": 57003,
-    "VersionTag": 57,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
-    "AssistType": "BattleAssistType_MountainAssist",
-    "AssistEffect": [
-      {
-        "BuffId": 763158804
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:240589",
-    "AssistDescStrKey": "ST:240600"
   }
 ]

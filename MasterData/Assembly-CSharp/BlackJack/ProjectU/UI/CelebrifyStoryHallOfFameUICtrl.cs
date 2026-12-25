@@ -66,7 +66,7 @@ public class CelebrifyStoryHallOfFameUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_playerItemObj.SetActiveSafely(_1: false);
+		m_playerItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<CelebrifyStoryPlayerItemUICtrl>(m_playerItemObj);
 		m_playerIetmPool.Setup(m_playerItemObj, m_rankListContent);
 		m_quitBtn.onClick.AddListener(OnQuitBtnClick);
@@ -91,24 +91,24 @@ public class CelebrifyStoryHallOfFameUICtrl : UIControllerBase
 		{
 			OnRankListTypeBtnClick(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_XianLu);
 		});
-		m_rankListState.SetActiveSafely(_1: false);
+		m_rankListState.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess CreateShowUIProcess(bool _1)
+	public UIProcess CreateShowUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(RankingListInfo _1, List<CelebrityStoryBattleCompletedInfo> _1, CelebrifyStoryOriginPropType _1, bool _1 = false)
+	public void UpdateView(RankingListInfo p1, List<CelebrityStoryBattleCompletedInfo> p2, CelebrifyStoryOriginPropType p3, bool p4 = false)
 	{
-		m_type = _1;
+		m_type = p3;
 		if (m_type != CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_Unknow)
 		{
-			m_palyerInfo = _1;
-			m_rankListInfo = _1;
+			m_palyerInfo = p1;
+			m_rankListInfo = p2;
 			List<int> list = Enumerable.Range(0, m_rankListInfo.Count).ToList();
-			list.Sort((int index3, int index2) => m_rankListInfo.get_Item(index2).CelebrityProps.get_Item((int)_1).CompareTo(m_rankListInfo.get_Item(index3).CelebrityProps.get_Item((int)_1)));
+			list.Sort((int index3, int index2) => m_rankListInfo.get_Item(index2).CelebrityProps.get_Item((int)p3).CompareTo(m_rankListInfo.get_Item(index3).CelebrityProps.get_Item((int)p3)));
 			m_playerIetmPool.Deactive();
 			for (int num = 0; num < m_rankListInfo.Count; num++)
 			{
@@ -116,20 +116,20 @@ public class CelebrifyStoryHallOfFameUICtrl : UIControllerBase
 				m_playerIetmPool.Allocate().UpdateItem(m_palyerInfo.PlayerList.get_Item(index), m_rankListInfo.get_Item(index), m_type, num == 0);
 			}
 		}
-		ShowUIByType(_1);
+		ShowUIByType(p4);
 	}
 
-	public void ShowUIByType(bool _1)
+	public void ShowUIByType(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			if (m_type == CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_Unknow)
 			{
-				m_rankListState.SetToUIStateExtra("Close", false, false);
+				m_rankListState.SetToUIStateExtra("Close", p2: false, p3: false);
 				return;
 			}
 			m_rankTitleState.SetToUIStateExtra(CelebrifyStoryUtility.GetRankTitleStateByType(m_type));
-			m_rankListState.SetToUIStateExtra("Show", false, false);
+			m_rankListState.SetToUIStateExtra("Show", p2: false, p3: false);
 		}
 	}
 
@@ -149,11 +149,11 @@ public class CelebrifyStoryHallOfFameUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnRankListTypeBtnClick(CelebrifyStoryOriginPropType _1)
+	private void OnRankListTypeBtnClick(CelebrifyStoryOriginPropType p1)
 	{
 		if (EventOnRankListTypeBtnClick != null)
 		{
-			EventOnRankListTypeBtnClick(_1);
+			EventOnRankListTypeBtnClick(p1);
 		}
 	}
 }

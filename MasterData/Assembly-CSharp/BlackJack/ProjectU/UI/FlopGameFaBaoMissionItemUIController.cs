@@ -61,26 +61,26 @@ public class FlopGameFaBaoMissionItemUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void RefreshView(FlopGameFaBaoMissionListUIController.MissionUIData _1)
+	public void RefreshView(FlopGameFaBaoMissionListUIController.MissionUIData p1)
 	{
-		RefreshInfo(_1);
-		RefreshProgress(_1);
+		RefreshInfo(p1);
+		RefreshProgress(p1);
 	}
 
-	private void RefreshInfo(FlopGameFaBaoMissionListUIController.MissionUIData _1)
+	private void RefreshInfo(FlopGameFaBaoMissionListUIController.MissionUIData p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ConfigDataMissionInfo missionCfg = _1.missionCfg;
+			ConfigDataMissionInfo missionCfg = p1.missionCfg;
 			if (missionCfg != null)
 			{
-				m_conditionTxt.text = ConfigDataUtils._0024MGb(missionCfg.DescStrKey);
+				m_conditionTxt.text = ConfigDataUtils._0024Shb(missionCfg.DescStrKey);
 			}
 			else
 			{
 				m_conditionTxt.text = "";
 			}
-			ConfigDataTearlessGateFaBaoFacultyMissionEffectInfo configDataTearlessGateFaBaoFacultyMissionEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyMissionEffectInfo(_1.id);
+			ConfigDataTearlessGateFaBaoFacultyMissionEffectInfo configDataTearlessGateFaBaoFacultyMissionEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyMissionEffectInfo(p1.id);
 			ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = ((configDataTearlessGateFaBaoFacultyMissionEffectInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyEffectInfo(configDataTearlessGateFaBaoFacultyMissionEffectInfo.EffectId));
 			if (configDataTearlessGateFacultyEffectInfo != null)
 			{
@@ -99,43 +99,43 @@ public class FlopGameFaBaoMissionItemUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshProgress(FlopGameFaBaoMissionListUIController.MissionUIData _1)
+	private void RefreshProgress(FlopGameFaBaoMissionListUIController.MissionUIData p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ILBGamePlayerProcessingMissionBase mission = _1.mission;
-			bool flag = mission?._0024tHe() ?? false;
+			ILBGamePlayerProcessingMissionBase mission = p1.mission;
+			bool flag = mission?._0024ije() ?? false;
 			bool flag2 = mission == null;
-			int num = ((_1.missionCfg == null) ? 1 : Mathf.Max(1, _1.missionCfg._0024tjb(0)));
-			int num2 = mission?._0024THe() ?? num;
+			int num = ((p1.missionCfg == null) ? 1 : Mathf.Max(1, p1.missionCfg._0024zJb(0)));
+			int num2 = mission?._0024Ije() ?? num;
 			if (flag2 | flag)
 			{
 				m_progressImg.fillAmount = 1f;
 				m_progressTxt.text = $"{num}/{num}";
-				m_activeObj.SetActiveSafely(_1: true);
-				m_leftGroupStateCtrl.SetToUIStateExtra("Activate", true, false);
+				m_activeObj.SetActiveSafely(p2: true);
+				m_leftGroupStateCtrl.SetToUIStateExtra("Activate", p2: true, p3: false);
 			}
 			else
 			{
 				float value = (float)num2 / (float)num;
 				m_progressImg.fillAmount = Mathf.Clamp01(value);
 				m_progressTxt.text = $"{Mathf.Min(num2, num)}/{num}";
-				m_activeObj.SetActiveSafely(_1: false);
-				m_leftGroupStateCtrl.SetToUIStateExtra("Inactivate", true, false);
+				m_activeObj.SetActiveSafely(p2: false);
+				m_leftGroupStateCtrl.SetToUIStateExtra("Inactivate", p2: true, p3: false);
 			}
 		}
 	}
 
-	private void ScrollCellIndex(int _1)
+	private void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnItemUpdate != null)
 		{
 			EventOnItemUpdate(this);
 		}
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
 		if (EventOnItemClick != null)
 		{

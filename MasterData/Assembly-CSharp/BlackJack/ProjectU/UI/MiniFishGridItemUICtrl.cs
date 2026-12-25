@@ -6,8 +6,8 @@ public class MiniFishGridItemUICtrl : UIControllerBase
 {
 	public int m_index;
 
-	public void ShowView(int _1)
+	public void ShowView(int p1)
 	{
-		m_index = _1;
+		m_index = p1;
 	}
 }

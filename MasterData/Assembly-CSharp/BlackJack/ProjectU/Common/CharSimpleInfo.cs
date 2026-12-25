@@ -10,59 +10,59 @@ namespace BlackJack.ProjectU.Common;
 public class CharSimpleInfo
 {
 	[CompilerGenerated]
-	private int _0024HcA;
+	private int _0024ZcA;
 
 	[CompilerGenerated]
-	private int _0024icA;
+	private int _0024aCA;
 
 	[CompilerGenerated]
-	private int _0024IcA;
+	private int _0024ACA;
 
 	[CompilerGenerated]
-	private int _0024jcA;
+	private int _0024bCA;
 
 	[CompilerGenerated]
-	private int _0024JcA;
+	private int _0024BCA;
 
 	public List<int> SelectedActiveSkillIds = new List<int>();
 
 	public List<int> SelectedPassiveSkillIds = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024kcA;
+	private int _0024cCA;
 
 	[CompilerGenerated]
-	private Property _0024KcA;
+	private Property _0024CCA;
 
 	[CompilerGenerated]
-	private WeaponInstanceInfo _0024lcA;
+	private WeaponInstanceInfo _0024dCA;
 
 	[CompilerGenerated]
-	private Dictionary<CharacterEquipType, CharacterEquipInfo> _0024LcA;
+	private Dictionary<CharacterEquipType, CharacterEquipInfo> _0024DCA;
 
 	[CompilerGenerated]
-	private CharInstanceStarCrystalInfo _0024mcA;
+	private CharInstanceStarCrystalInfo _0024eCA;
 
 	[CompilerGenerated]
-	private CharDivineWeaponSimpleInfo _0024McA;
+	private CharDivineWeaponSimpleInfo _0024ECA;
 
 	[CompilerGenerated]
-	private CharInstanceGodDemonRefInfo _0024ncA;
+	private CharInstanceGodDemonRefInfo _0024fCA;
 
 	[CompilerGenerated]
-	private bool _0024NcA;
+	private bool _0024FCA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024HcA;
+			return _0024ZcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HcA = value;
+			_0024ZcA = value;
 		}
 	}
 
@@ -71,12 +71,12 @@ public class CharSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024icA;
+			return _0024aCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024icA = value;
+			_0024aCA = value;
 		}
 	}
 
@@ -85,12 +85,12 @@ public class CharSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024IcA;
+			return _0024ACA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IcA = value;
+			_0024ACA = value;
 		}
 	}
 
@@ -99,12 +99,12 @@ public class CharSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jcA;
+			return _0024bCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jcA = value;
+			_0024bCA = value;
 		}
 	}
 
@@ -113,12 +113,12 @@ public class CharSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JcA;
+			return _0024BCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JcA = value;
+			_0024BCA = value;
 		}
 	}
 
@@ -127,12 +127,12 @@ public class CharSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kcA;
+			return _0024cCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kcA = value;
+			_0024cCA = value;
 		}
 	}
 
@@ -141,12 +141,12 @@ public class CharSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KcA;
+			return _0024CCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KcA = value;
+			_0024CCA = value;
 		}
 	}
 
@@ -155,12 +155,12 @@ public class CharSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lcA;
+			return _0024dCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lcA = value;
+			_0024dCA = value;
 		}
 	}
 
@@ -169,12 +169,12 @@ public class CharSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LcA;
+			return _0024DCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LcA = value;
+			_0024DCA = value;
 		}
 	}
 
@@ -183,12 +183,12 @@ public class CharSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mcA;
+			return _0024eCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mcA = value;
+			_0024eCA = value;
 		}
 	}
 
@@ -197,12 +197,12 @@ public class CharSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024McA;
+			return _0024ECA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024McA = value;
+			_0024ECA = value;
 		}
 	}
 
@@ -211,12 +211,12 @@ public class CharSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ncA;
+			return _0024fCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ncA = value;
+			_0024fCA = value;
 		}
 	}
 
@@ -225,12 +225,12 @@ public class CharSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NcA;
+			return _0024FCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NcA = value;
+			_0024FCA = value;
 		}
 	}
 
@@ -243,7 +243,7 @@ public class CharSimpleInfo
 		DivineWeaponSimpleInfo = new CharDivineWeaponSimpleInfo();
 	}
 
-	public bool _0024bgb()
+	public bool _0024hGb()
 	{
 		if (GodDemonInfo == null)
 		{
@@ -256,7 +256,7 @@ public class CharSimpleInfo
 		return false;
 	}
 
-	public Rarity _0024Bgb()
+	public Rarity _0024HGb()
 	{
 		return CharacterHelper.GetRarity(CharId, Star);
 	}

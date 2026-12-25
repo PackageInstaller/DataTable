@@ -38,12 +38,12 @@ public class FaBaoLingBaoTipUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FaBaoLingBaoTipUITask StartTask(UIIntent _1, int _1, GameObject _1, Action _1 = null)
+	public static FaBaoLingBaoTipUITask StartTask(UIIntent p1, int p2, GameObject p3, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FaBaoLingBaoTipUITask).Name);
-		uIIntentReturnable.SetParam("LingBaoId", _1);
-		uIIntentReturnable.SetParam("TargetObj", _1);
-		FaBaoLingBaoTipUITask faBaoLingBaoTipUITask = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as FaBaoLingBaoTipUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FaBaoLingBaoTipUITask).Name);
+		uIIntentReturnable.SetParam("LingBaoId", p2);
+		uIIntentReturnable.SetParam("TargetObj", p3);
+		FaBaoLingBaoTipUITask faBaoLingBaoTipUITask = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) as FaBaoLingBaoTipUITask;
 		if (faBaoLingBaoTipUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(FaBaoLingBaoTipUITask).Name);
@@ -51,34 +51,34 @@ public class FaBaoLingBaoTipUITask : UITask
 		return faBaoLingBaoTipUITask;
 	}
 
-	public FaBaoLingBaoTipUITask(string _1)
-		: base(_1)
+	public FaBaoLingBaoTipUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_lingBaoId = uIIntentCustom.GetStructParam<int>("LingBaoId");
 			m_targetObjForPos = uIIntentCustom.GetClassParam<GameObject>("TargetObj");
@@ -154,14 +154,14 @@ public class FaBaoLingBaoTipUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
 		}
 		m_mainCtrl.RefreshView(m_lingBaoId, m_targetObjForPos);
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();

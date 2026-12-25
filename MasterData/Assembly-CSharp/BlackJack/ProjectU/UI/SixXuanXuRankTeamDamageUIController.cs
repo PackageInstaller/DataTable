@@ -67,56 +67,56 @@ public class SixXuanXuRankTeamDamageUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void ShowPanel(SixXuanXuRankDetailInfo _1, ConfigDataSixXuanXuEntryInfo _1)
+	public void ShowPanel(SixXuanXuRankDetailInfo p1, ConfigDataSixXuanXuEntryInfo p2)
 	{
-		m_panelRoot.SetActiveSafely(_1: true);
+		m_panelRoot.SetActiveSafely(p2: true);
 		if (m_stateCtrl != null)
 		{
 			m_stateCtrl.SetToUIStateExtra("Show");
 		}
-		int num = _1?.ID ?? _1?.EntryId ?? 0;
-		ConfigDataSixXuanXuLevelInfo levelConfig = SixXuanXuUtil.GetLevelConfig(num, SixXuanXuLevelType.SixXuanXuLevelType_ChallengeSingle);
-		ConfigDataSixXuanXuLevelInfo levelConfig2 = SixXuanXuUtil.GetLevelConfig(num, SixXuanXuLevelType.SixXuanXuLevelType_ChallengeAOE);
-		bool flag = UpdateTeamItem(m_firstTeamCtrl, levelConfig, _1);
-		bool flag2 = UpdateTeamItem(m_secondTeamCtrl, levelConfig2, _1);
+		int p3 = p2?.ID ?? p1?.EntryId ?? 0;
+		ConfigDataSixXuanXuLevelInfo levelConfig = SixXuanXuUtil.GetLevelConfig(p3, SixXuanXuLevelType.SixXuanXuLevelType_ChallengeSingle);
+		ConfigDataSixXuanXuLevelInfo levelConfig2 = SixXuanXuUtil.GetLevelConfig(p3, SixXuanXuLevelType.SixXuanXuLevelType_ChallengeAOE);
+		bool flag = UpdateTeamItem(m_firstTeamCtrl, levelConfig, p1);
+		bool flag2 = UpdateTeamItem(m_secondTeamCtrl, levelConfig2, p1);
 		m_detailCtrl.SetToUIStateExtra((flag | flag2) ? "Normal" : "None");
 	}
 
-	public void HidePanel(bool _1 = false)
+	public void HidePanel(bool p1 = false)
 	{
-		if (!_1 && m_stateCtrl != null)
+		if (!p1 && m_stateCtrl != null)
 		{
-			m_stateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_stateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 			{
-				m_panelRoot.SetActiveSafely(_1: false);
+				m_panelRoot.SetActiveSafely(p2: false);
 			});
 		}
 		else
 		{
-			m_panelRoot.SetActiveSafely(_1: false);
+			m_panelRoot.SetActiveSafely(p2: false);
 		}
 	}
 
-	private bool UpdateTeamItem(SixXuanXuRankTeamDamageItemUIController _1, ConfigDataSixXuanXuLevelInfo _1, SixXuanXuRankDetailInfo _1)
+	private bool UpdateTeamItem(SixXuanXuRankTeamDamageItemUIController p1, ConfigDataSixXuanXuLevelInfo p2, SixXuanXuRankDetailInfo p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == null || _1 == null || _1.ChallengeRecords == null)
+		if (p2 == null || p3 == null || p3.ChallengeRecords == null)
 		{
-			_1.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 			return false;
 		}
 		SixXuanXuChallengeRecordInfo value = null;
-		_1.ChallengeRecords.TryGetValue(_1.ID, out value);
+		p3.ChallengeRecords.TryGetValue(p2.ID, out value);
 		if (value == null)
 		{
-			_1.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 			return false;
 		}
-		_1.SetActiveSafely(_1: true);
-		_1.UpdateView(_1, value);
+		p1.SetActiveSafely(p2: true);
+		p1.UpdateView(p2, value);
 		return true;
 	}
 
@@ -125,11 +125,11 @@ public class SixXuanXuRankTeamDamageUIController : UIControllerBase
 		HidePanel();
 	}
 
-	private void OnHeroItemClick(CharSimpleInfo _1)
+	private void OnHeroItemClick(CharSimpleInfo p1)
 	{
 		if (EventOnHeroItemClick != null)
 		{
-			EventOnHeroItemClick(_1);
+			EventOnHeroItemClick(p1);
 		}
 	}
 }

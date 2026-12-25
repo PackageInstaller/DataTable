@@ -36,7 +36,7 @@ public class EmotionGroupUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		PrefabControllerCreater.CreateAllControllers(m_emojiItem);
 		SetButtonClickListener("m_bgButton", OnCloseButtonClick);
-		ShowOrHideExpressionPanel(_1: false);
+		ShowOrHideExpressionPanel(p1: false);
 		m_emotionEasyPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_emotionEasyPool.CreatePools();
 		m_smallExpressionInfos.Clear();
@@ -49,9 +49,9 @@ public class EmotionGroupUIController : UIControllerBase
 		m_emotionScrollView.RefillCells();
 	}
 
-	public void ShowOrHideExpressionPanel(bool _1)
+	public void ShowOrHideExpressionPanel(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			UIUtility.SetUIStateOpen(m_commonUIState, "Show", null, false, true);
 		}
@@ -74,30 +74,30 @@ public class EmotionGroupUIController : UIControllerBase
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		SmallExpressionItemContrller component = _1.gameObject.GetComponent<SmallExpressionItemContrller>();
+		SmallExpressionItemContrller component = p2.gameObject.GetComponent<SmallExpressionItemContrller>();
 		component.Init();
 		component.RegisterItemClickEvent(OnExpressionButtonClick);
 		component.RegisterItemNeedFillEvent(OnItemNeedFill);
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
-		ShowOrHideExpressionPanel(_1: false);
+		ShowOrHideExpressionPanel(p1: false);
 	}
 
-	private void OnExpressionButtonClick(SmallExpressionItemContrller _1)
+	private void OnExpressionButtonClick(SmallExpressionItemContrller p1)
 	{
 		if (EventOnExpressionButtonClick != null)
 		{
-			EventOnExpressionButtonClick(_1.m_smallExpressionId);
+			EventOnExpressionButtonClick(p1.m_smallExpressionId);
 		}
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		SmallExpressionItemContrller smallExpressionItemContrller = _1 as SmallExpressionItemContrller;
+		SmallExpressionItemContrller smallExpressionItemContrller = p1 as SmallExpressionItemContrller;
 		if (!(smallExpressionItemContrller == null))
 		{
 			int itemIndex = smallExpressionItemContrller.ScrollItemCtrl.ItemIndex;

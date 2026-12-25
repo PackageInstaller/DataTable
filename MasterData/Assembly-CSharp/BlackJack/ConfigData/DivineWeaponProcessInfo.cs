@@ -61,12 +61,12 @@ public sealed class DivineWeaponProcessInfo : IMessage<DivineWeaponProcessInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public DivineWeaponProcessInfo(DivineWeaponProcessInfo _1)
+	public DivineWeaponProcessInfo(DivineWeaponProcessInfo p1)
 		: this()
 	{
-		EnhanceType_ = _1.EnhanceType_;
-		Process_ = _1.Process_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EnhanceType_ = p1.EnhanceType_;
+		Process_ = p1.Process_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class DivineWeaponProcessInfo : IMessage<DivineWeaponProcessInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as DivineWeaponProcessInfo);
+		return Equals(p1 as DivineWeaponProcessInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(DivineWeaponProcessInfo _1)
+	public bool Equals(DivineWeaponProcessInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EnhanceType != _1.EnhanceType)
+		if (EnhanceType != p1.EnhanceType)
 		{
 			return false;
 		}
-		if (Process != _1.Process)
+		if (Process != p1.Process)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class DivineWeaponProcessInfo : IMessage<DivineWeaponProcessInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EnhanceType != DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Unknow)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)EnhanceType);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)EnhanceType);
 		}
 		if (Process != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Process);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Process);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class DivineWeaponProcessInfo : IMessage<DivineWeaponProcessInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(DivineWeaponProcessInfo _1)
+	public void MergeFrom(DivineWeaponProcessInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EnhanceType != DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Unknow)
+			if (p1.EnhanceType != DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Unknow)
 			{
-				EnhanceType = _1.EnhanceType;
+				EnhanceType = p1.EnhanceType;
 			}
-			if (_1.Process != 0)
+			if (p1.Process != 0)
 			{
-				Process = _1.Process;
+				Process = p1.Process;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EnhanceType_ = (DivineWeaponEnhanceGroupType)_1.ReadEnum();
+				EnhanceType_ = (DivineWeaponEnhanceGroupType)p1.ReadEnum();
 				break;
 			case 16u:
-				Process = _1.ReadInt32();
+				Process = p1.ReadInt32();
 				break;
 			}
 		}

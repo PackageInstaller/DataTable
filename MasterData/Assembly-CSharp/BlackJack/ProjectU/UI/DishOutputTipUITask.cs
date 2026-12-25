@@ -38,15 +38,15 @@ public class DishOutputTipUITask : UITask
 		}
 	};
 
-	public DishOutputTipUITask(string _1)
+	public DishOutputTipUITask(string p1)
 		: base("DishOutputTipUITask")
 	{
 	}
 
 	public static DishOutputTipUITask StartUITask()
 	{
-		UIIntent uIIntent = new UIIntent("DishOutputTipUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntent, true) is DishOutputTipUITask result))
+		UIIntent p = new UIIntent("DishOutputTipUITask");
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is DishOutputTipUITask result))
 		{
 			Debug.LogError("start DishOutputTipUITask failure");
 			return null;
@@ -71,10 +71,10 @@ public class DishOutputTipUITask : UITask
 
 	protected override void UpdateDataCache()
 	{
-		PlantHomeBuilding plantHomeBuilding = m_playerContext.GamePlayer._0024zAe<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
+		PlantHomeBuilding plantHomeBuilding = m_playerContext.GamePlayer._0024bce<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
 		m_currPlantLevel = plantHomeBuilding.GetLevel();
 		m_maxPlantLevel = plantHomeBuilding.GetMaxLevel();
-		m_currCookingLevel = m_playerContext.GamePlayer._0024zAe<ICookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetLevel();
+		m_currCookingLevel = m_playerContext.GamePlayer._0024bce<ICookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetLevel();
 		if (ConfigDataLoader.Instance.GetConfigDataHomeAutoProductFoodRate(m_currPlantLevel).CookLevel > m_currCookingLevel)
 		{
 			m_currPlantLevel--;
@@ -94,9 +94,9 @@ public class DishOutputTipUITask : UITask
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});

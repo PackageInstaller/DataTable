@@ -71,13 +71,13 @@ public sealed class ProOldRegionHighestInfo : IMessage<ProOldRegionHighestInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProOldRegionHighestInfo(ProOldRegionHighestInfo _1)
+	public ProOldRegionHighestInfo(ProOldRegionHighestInfo p1)
 		: this()
 	{
-		Type_ = _1.Type_;
-		Score_ = _1.Score_;
-		BattleAchievementIndexes_ = _1.BattleAchievementIndexes_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Type_ = p1.Type_;
+		Score_ = p1.Score_;
+		BattleAchievementIndexes_ = p1.BattleAchievementIndexes_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProOldRegionHighestInfo : IMessage<ProOldRegionHighestInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProOldRegionHighestInfo);
+		return Equals(p1 as ProOldRegionHighestInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProOldRegionHighestInfo _1)
+	public bool Equals(ProOldRegionHighestInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (!BattleAchievementIndexes_.Equals(_1.BattleAchievementIndexes_))
+		if (!BattleAchievementIndexes_.Equals(p1.BattleAchievementIndexes_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProOldRegionHighestInfo : IMessage<ProOldRegionHighestInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Type != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Type);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Type);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Score);
 		}
-		BattleAchievementIndexes_.WriteTo(_1, _repeated_BattleAchievementIndexes_codec);
+		BattleAchievementIndexes_.WriteTo(p1, _repeated_BattleAchievementIndexes_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class ProOldRegionHighestInfo : IMessage<ProOldRegionHighestInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProOldRegionHighestInfo _1)
+	public void MergeFrom(ProOldRegionHighestInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Type != 0)
+			if (p1.Type != 0)
 			{
-				Type = _1.Type;
+				Type = p1.Type;
 			}
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			BattleAchievementIndexes_.Add(_1.BattleAchievementIndexes_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			BattleAchievementIndexes_.Add(p1.BattleAchievementIndexes_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Type = _1.ReadInt32();
+				Type = p1.ReadInt32();
 				break;
 			case 16u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				BattleAchievementIndexes_.AddEntriesFrom(_1, _repeated_BattleAchievementIndexes_codec);
+				BattleAchievementIndexes_.AddEntriesFrom(p1, _repeated_BattleAchievementIndexes_codec);
 				break;
 			}
 		}

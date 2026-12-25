@@ -5,21 +5,21 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IChatDataContainerBase
 {
-	void _0024qve(int _1, DateTime _1, string _1 = "");
+	void _0024fWe(int p1, DateTime p2, string p3 = "");
 
-	void _0024Qve();
+	void _0024FWe();
 
-	DateTime _0024rve();
+	DateTime _0024gWe();
 
-	string _0024Rve();
+	string _0024GWe();
 
-	int _0024sve();
+	int _0024hWe();
 
-	void _0024Sve(ChatReportEntry _1);
+	void _0024HWe(ChatReportEntry p1);
 
-	IEnumerable<ChatReportEntry> _0024tve();
+	IEnumerable<ChatReportEntry> _0024iWe();
 
-	List<string> _0024Tve();
+	List<string> _0024IWe();
 
-	void _0024uve(string _1);
+	void _0024jWe(string p1);
 }

@@ -105,15 +105,15 @@ public sealed class CharacterExclusiveMaterialExchangeAck : IMessage<CharacterEx
 	}
 
 	[DebuggerNonUserCode]
-	public CharacterExclusiveMaterialExchangeAck(CharacterExclusiveMaterialExchangeAck _1)
+	public CharacterExclusiveMaterialExchangeAck(CharacterExclusiveMaterialExchangeAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CharacterId_ = _1.CharacterId_;
-		ExclusiveMaterialId_ = _1.ExclusiveMaterialId_;
-		ExchangeCount_ = _1.ExchangeCount_;
-		ExchangeTargeItems_ = _1.ExchangeTargeItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CharacterId_ = p1.CharacterId_;
+		ExclusiveMaterialId_ = p1.ExclusiveMaterialId_;
+		ExchangeCount_ = p1.ExchangeCount_;
+		ExchangeTargeItems_ = p1.ExchangeTargeItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class CharacterExclusiveMaterialExchangeAck : IMessage<CharacterEx
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CharacterExclusiveMaterialExchangeAck);
+		return Equals(p1 as CharacterExclusiveMaterialExchangeAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CharacterExclusiveMaterialExchangeAck _1)
+	public bool Equals(CharacterExclusiveMaterialExchangeAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (ExclusiveMaterialId != _1.ExclusiveMaterialId)
+		if (ExclusiveMaterialId != p1.ExclusiveMaterialId)
 		{
 			return false;
 		}
-		if (ExchangeCount != _1.ExchangeCount)
+		if (ExchangeCount != p1.ExchangeCount)
 		{
 			return false;
 		}
-		if (!ExchangeTargeItems_.Equals(_1.ExchangeTargeItems_))
+		if (!ExchangeTargeItems_.Equals(p1.ExchangeTargeItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class CharacterExclusiveMaterialExchangeAck : IMessage<CharacterEx
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CharacterId);
 		}
 		if (ExclusiveMaterialId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ExclusiveMaterialId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ExclusiveMaterialId);
 		}
 		if (ExchangeCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ExchangeCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ExchangeCount);
 		}
-		ExchangeTargeItems_.WriteTo(_1, _repeated_ExchangeTargeItems_codec);
+		ExchangeTargeItems_.WriteTo(p1, _repeated_ExchangeTargeItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,56 +255,56 @@ public sealed class CharacterExclusiveMaterialExchangeAck : IMessage<CharacterEx
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CharacterExclusiveMaterialExchangeAck _1)
+	public void MergeFrom(CharacterExclusiveMaterialExchangeAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.CharacterId != 0)
+			if (p1.CharacterId != 0)
 			{
-				CharacterId = _1.CharacterId;
+				CharacterId = p1.CharacterId;
 			}
-			if (_1.ExclusiveMaterialId != 0)
+			if (p1.ExclusiveMaterialId != 0)
 			{
-				ExclusiveMaterialId = _1.ExclusiveMaterialId;
+				ExclusiveMaterialId = p1.ExclusiveMaterialId;
 			}
-			if (_1.ExchangeCount != 0)
+			if (p1.ExchangeCount != 0)
 			{
-				ExchangeCount = _1.ExchangeCount;
+				ExchangeCount = p1.ExchangeCount;
 			}
-			ExchangeTargeItems_.Add(_1.ExchangeTargeItems_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ExchangeTargeItems_.Add(p1.ExchangeTargeItems_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 24u:
-				ExclusiveMaterialId = _1.ReadInt32();
+				ExclusiveMaterialId = p1.ReadInt32();
 				break;
 			case 32u:
-				ExchangeCount = _1.ReadInt32();
+				ExchangeCount = p1.ReadInt32();
 				break;
 			case 42u:
-				ExchangeTargeItems_.AddEntriesFrom(_1, _repeated_ExchangeTargeItems_codec);
+				ExchangeTargeItems_.AddEntriesFrom(p1, _repeated_ExchangeTargeItems_codec);
 				break;
 			}
 		}

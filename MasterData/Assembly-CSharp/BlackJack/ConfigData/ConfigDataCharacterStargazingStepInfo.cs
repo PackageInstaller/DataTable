@@ -192,7 +192,7 @@ public sealed class ConfigDataCharacterStargazingStepInfo : IMessage<ConfigDataC
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterStargazingStepInfo()
@@ -200,20 +200,20 @@ public sealed class ConfigDataCharacterStargazingStepInfo : IMessage<ConfigDataC
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterStargazingStepInfo(ConfigDataCharacterStargazingStepInfo _1)
+	public ConfigDataCharacterStargazingStepInfo(ConfigDataCharacterStargazingStepInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		StepType_ = _1.StepType_;
-		LevelNum_ = _1.LevelNum_;
-		CharacterLevel_ = _1.CharacterLevel_;
-		NeedCheckForRecycle_ = _1.NeedCheckForRecycle_;
-		IsOneGrade_ = _1.IsOneGrade_;
-		Comment_ = _1.Comment_;
-		OrientDes_ = _1.OrientDes_;
-		Icon_ = _1.Icon_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		StepType_ = p1.StepType_;
+		LevelNum_ = p1.LevelNum_;
+		CharacterLevel_ = p1.CharacterLevel_;
+		NeedCheckForRecycle_ = p1.NeedCheckForRecycle_;
+		IsOneGrade_ = p1.IsOneGrade_;
+		Comment_ = p1.Comment_;
+		OrientDes_ = p1.OrientDes_;
+		Icon_ = p1.Icon_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,63 +223,63 @@ public sealed class ConfigDataCharacterStargazingStepInfo : IMessage<ConfigDataC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterStargazingStepInfo);
+		return Equals(p1 as ConfigDataCharacterStargazingStepInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterStargazingStepInfo _1)
+	public bool Equals(ConfigDataCharacterStargazingStepInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (StepType != _1.StepType)
+		if (StepType != p1.StepType)
 		{
 			return false;
 		}
-		if (LevelNum != _1.LevelNum)
+		if (LevelNum != p1.LevelNum)
 		{
 			return false;
 		}
-		if (CharacterLevel != _1.CharacterLevel)
+		if (CharacterLevel != p1.CharacterLevel)
 		{
 			return false;
 		}
-		if (NeedCheckForRecycle != _1.NeedCheckForRecycle)
+		if (NeedCheckForRecycle != p1.NeedCheckForRecycle)
 		{
 			return false;
 		}
-		if (IsOneGrade != _1.IsOneGrade)
+		if (IsOneGrade != p1.IsOneGrade)
 		{
 			return false;
 		}
-		if (Comment != _1.Comment)
+		if (Comment != p1.Comment)
 		{
 			return false;
 		}
-		if (OrientDes != _1.OrientDes)
+		if (OrientDes != p1.OrientDes)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -340,61 +340,61 @@ public sealed class ConfigDataCharacterStargazingStepInfo : IMessage<ConfigDataC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (StepType != StargazingStepType.StargazingStepType_Normal)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)StepType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)StepType);
 		}
 		if (LevelNum != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(LevelNum);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(LevelNum);
 		}
 		if (CharacterLevel != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CharacterLevel);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CharacterLevel);
 		}
 		if (NeedCheckForRecycle)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(NeedCheckForRecycle);
+			p1.WriteRawTag(48);
+			p1.WriteBool(NeedCheckForRecycle);
 		}
 		if (IsOneGrade)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsOneGrade);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsOneGrade);
 		}
 		if (Comment.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(Comment);
+			p1.WriteRawTag(66);
+			p1.WriteString(Comment);
 		}
 		if (OrientDes.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(OrientDes);
+			p1.WriteRawTag(74);
+			p1.WriteString(OrientDes);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(82);
+			p1.WriteString(Icon);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -450,94 +450,94 @@ public sealed class ConfigDataCharacterStargazingStepInfo : IMessage<ConfigDataC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterStargazingStepInfo _1)
+	public void MergeFrom(ConfigDataCharacterStargazingStepInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.StepType != StargazingStepType.StargazingStepType_Normal)
+			if (p1.StepType != StargazingStepType.StargazingStepType_Normal)
 			{
-				StepType = _1.StepType;
+				StepType = p1.StepType;
 			}
-			if (_1.LevelNum != 0)
+			if (p1.LevelNum != 0)
 			{
-				LevelNum = _1.LevelNum;
+				LevelNum = p1.LevelNum;
 			}
-			if (_1.CharacterLevel != 0)
+			if (p1.CharacterLevel != 0)
 			{
-				CharacterLevel = _1.CharacterLevel;
+				CharacterLevel = p1.CharacterLevel;
 			}
-			if (_1.NeedCheckForRecycle)
+			if (p1.NeedCheckForRecycle)
 			{
-				NeedCheckForRecycle = _1.NeedCheckForRecycle;
+				NeedCheckForRecycle = p1.NeedCheckForRecycle;
 			}
-			if (_1.IsOneGrade)
+			if (p1.IsOneGrade)
 			{
-				IsOneGrade = _1.IsOneGrade;
+				IsOneGrade = p1.IsOneGrade;
 			}
-			if (_1.Comment.Length != 0)
+			if (p1.Comment.Length != 0)
 			{
-				Comment = _1.Comment;
+				Comment = p1.Comment;
 			}
-			if (_1.OrientDes.Length != 0)
+			if (p1.OrientDes.Length != 0)
 			{
-				OrientDes = _1.OrientDes;
+				OrientDes = p1.OrientDes;
 			}
-			if (_1.Icon.Length != 0)
+			if (p1.Icon.Length != 0)
 			{
-				Icon = _1.Icon;
+				Icon = p1.Icon;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				StepType_ = (StargazingStepType)_1.ReadEnum();
+				StepType_ = (StargazingStepType)p1.ReadEnum();
 				break;
 			case 32u:
-				LevelNum = _1.ReadInt32();
+				LevelNum = p1.ReadInt32();
 				break;
 			case 40u:
-				CharacterLevel = _1.ReadInt32();
+				CharacterLevel = p1.ReadInt32();
 				break;
 			case 48u:
-				NeedCheckForRecycle = _1.ReadBool();
+				NeedCheckForRecycle = p1.ReadBool();
 				break;
 			case 56u:
-				IsOneGrade = _1.ReadBool();
+				IsOneGrade = p1.ReadBool();
 				break;
 			case 66u:
-				Comment = string.Intern(_1.ReadString());
+				Comment = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				OrientDes = string.Intern(_1.ReadString());
+				OrientDes = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -10,11 +10,11 @@ public class WuDaoCupSelectDifficultyNetTask : NetWorkTaskBase<WuDaoCupSelectDif
 
 	public int Difficulty { get; private set; }
 
-	public WuDaoCupSelectDifficultyNetTask(int _1, int _1, bool _1)
+	public WuDaoCupSelectDifficultyNetTask(int p1, int p2, bool p3)
 	{
-		m_entryId = _1;
-		m_difficulty = _1;
-		m_confirmReset = _1;
+		m_entryId = p1;
+		m_difficulty = p2;
+		m_confirmReset = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -34,10 +34,10 @@ public class WuDaoCupSelectDifficultyNetTask : NetWorkTaskBase<WuDaoCupSelectDif
 		m_playerContext.EventOnWuDaoCupSelectDifficultyAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1)
+	private void OnAck(int p1, int p2)
 	{
-		Result = _1;
-		Difficulty = _1;
+		Result = p1;
+		Difficulty = p2;
 		OnTransactionComplete();
 	}
 }

@@ -35,26 +35,26 @@ public class GuildBattleBuildMissionUIController : UIControllerBase
 		m_scroll.RefillCells();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		GuildBattleBuildMissionItemController component = _1.GetComponent<GuildBattleBuildMissionItemController>();
+		GuildBattleBuildMissionItemController component = p2.GetComponent<GuildBattleBuildMissionItemController>();
 		component.Init(component);
 		component.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnUIItemNeedFill));
 		component.EventOnGotoClick += OnItemGotoBtnClick;
 	}
 
-	private void OnUIItemNeedFill(UIControllerBase _1)
+	private void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		GuildBattleBuildMissionItemController obj = _1 as GuildBattleBuildMissionItemController;
+		GuildBattleBuildMissionItemController obj = p1 as GuildBattleBuildMissionItemController;
 		obj.UpdateInfo(obj.ItemIndex);
 	}
 
-	private void OnItemGotoBtnClick(int _1)
+	private void OnItemGotoBtnClick(int p1)
 	{
-		Debug.Log("!!!!!!!!missionId=" + _1);
+		Debug.Log("!!!!!!!!missionId=" + p1);
 		if (EventOnMissionItemClick != null)
 		{
-			EventOnMissionItemClick(_1);
+			EventOnMissionItemClick(p1);
 		}
 	}
 }

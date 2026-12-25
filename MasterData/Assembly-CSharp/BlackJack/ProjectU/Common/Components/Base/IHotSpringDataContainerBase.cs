@@ -4,31 +4,31 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IHotSpringDataContainerBase
 {
-	void _0024oAE();
+	void _0024dcE();
 
-	int _0024OAE(int _1);
+	int _0024DcE(int p1);
 
-	void _0024pAE(int _1, int _1);
+	void _0024ecE(int p1, int p2);
 
-	int _0024PAE(int _1);
+	int _0024EcE(int p1);
 
-	HotSpringRoleInfo _0024qAE(int _1);
+	HotSpringRoleInfo _0024fcE(int p1);
 
-	void _0024QAE(int _1, int _1, int _1, int _1, int _1);
+	void _0024FcE(int p1, int p2, int p3, int p4, int p5);
 
-	bool _0024rAE(int _1, int _1);
+	bool _0024gcE(int p1, int p2);
 
-	void _0024RAE(int _1, int _1);
+	void _0024GcE(int p1, int p2);
 
-	int _0024sAE(int _1);
+	int _0024hcE(int p1);
 
-	int _0024SAE();
+	int _0024HcE();
 
-	int _0024tAE();
+	int _0024icE();
 
-	bool _0024TAE(int _1);
+	bool _0024IcE(int p1);
 
-	void _0024uAE(int _1, int _1, List<int> _1);
+	void _0024jcE(int p1, int p2, List<int> p3);
 
-	void _0024UAE();
+	void _0024JcE();
 }

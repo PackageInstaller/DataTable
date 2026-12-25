@@ -69,19 +69,19 @@ public class JsonReader
 		PopulateParseTable();
 	}
 
-	public JsonReader(string _1)
-		: this(new StringReader(_1), _1: true)
+	public JsonReader(string p1)
+		: this(new StringReader(p1), p2: true)
 	{
 	}
 
-	public JsonReader(TextReader _1)
-		: this(_1, _1: false)
+	public JsonReader(TextReader p1)
+		: this(p1, p2: false)
 	{
 	}
 
-	private JsonReader(TextReader _1, bool _1)
+	private JsonReader(TextReader p1, bool p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("reader");
 		}
@@ -91,11 +91,11 @@ public class JsonReader
 		automaton_stack = new Stack<int>();
 		automaton_stack.Push(65553);
 		automaton_stack.Push(65543);
-		lexer = new Lexer(_1);
+		lexer = new Lexer(p1);
 		end_of_input = false;
 		end_of_json = false;
-		reader = _1;
-		reader_is_owned = _1;
+		reader = p1;
+		reader_is_owned = p2;
 	}
 
 	private static void PopulateParseTable()
@@ -140,31 +140,31 @@ public class JsonReader
 		TableAddCol(ParserToken.ValueRest, 93, 65554);
 	}
 
-	private static void TableAddCol(ParserToken _1, int _1, params int[] _1)
+	private static void TableAddCol(ParserToken p1, int p2, params int[] p3)
 	{
-		parse_table.get_Item((int)_1).Add(_1, _1);
+		parse_table.get_Item((int)p1).Add(p2, p3);
 	}
 
-	private static void TableAddRow(ParserToken _1)
+	private static void TableAddRow(ParserToken p1)
 	{
-		parse_table.Add((int)_1, new Dictionary<int, int[]>());
+		parse_table.Add((int)p1, new Dictionary<int, int[]>());
 	}
 
-	private void ProcessNumber(string _1)
+	private void ProcessNumber(string p1)
 	{
 		int result2;
 		long result3;
-		if ((_1.IndexOf('.') != -1 || _1.IndexOf('e') != -1 || _1.IndexOf('E') != -1) && double.TryParse(_1, out var result))
+		if ((p1.IndexOf('.') != -1 || p1.IndexOf('e') != -1 || p1.IndexOf('E') != -1) && double.TryParse(p1, out var result))
 		{
 			token = JsonToken.Double;
 			token_value = result;
 		}
-		else if (int.TryParse(_1, out result2))
+		else if (int.TryParse(p1, out result2))
 		{
 			token = JsonToken.Int;
 			token_value = result2;
 		}
-		else if (long.TryParse(_1, out result3))
+		else if (long.TryParse(p1, out result3))
 		{
 			token = JsonToken.Long;
 			token_value = result3;
@@ -324,9 +324,9 @@ public class JsonReader
 			{
 				array = parse_table.get_Item(current_symbol).get_Item(current_input);
 			}
-			catch (KeyNotFoundException ex)
+			catch (KeyNotFoundException p)
 			{
-				throw new JsonException((ParserToken)current_input, ex);
+				throw new JsonException((ParserToken)current_input, p);
 			}
 			if (array[0] != 65554)
 			{

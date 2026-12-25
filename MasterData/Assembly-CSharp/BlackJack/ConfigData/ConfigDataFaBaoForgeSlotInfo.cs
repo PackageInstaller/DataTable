@@ -82,14 +82,14 @@ public sealed class ConfigDataFaBaoForgeSlotInfo : IMessage<ConfigDataFaBaoForge
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFaBaoForgeSlotInfo(ConfigDataFaBaoForgeSlotInfo _1)
+	public ConfigDataFaBaoForgeSlotInfo(ConfigDataFaBaoForgeSlotInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FaBaoId_ = _1.FaBaoId_;
-		PropertiesList_ = _1.PropertiesList_.Clone();
-		ActiveNeedItems_ = _1.ActiveNeedItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FaBaoId_ = p1.FaBaoId_;
+		PropertiesList_ = p1.PropertiesList_.Clone();
+		ActiveNeedItems_ = p1.ActiveNeedItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -99,39 +99,39 @@ public sealed class ConfigDataFaBaoForgeSlotInfo : IMessage<ConfigDataFaBaoForge
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFaBaoForgeSlotInfo);
+		return Equals(p1 as ConfigDataFaBaoForgeSlotInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFaBaoForgeSlotInfo _1)
+	public bool Equals(ConfigDataFaBaoForgeSlotInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FaBaoId != _1.FaBaoId)
+		if (FaBaoId != p1.FaBaoId)
 		{
 			return false;
 		}
-		if (!PropertiesList_.Equals(_1.PropertiesList_))
+		if (!PropertiesList_.Equals(p1.PropertiesList_))
 		{
 			return false;
 		}
-		if (!ActiveNeedItems_.Equals(_1.ActiveNeedItems_))
+		if (!ActiveNeedItems_.Equals(p1.ActiveNeedItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -162,23 +162,23 @@ public sealed class ConfigDataFaBaoForgeSlotInfo : IMessage<ConfigDataFaBaoForge
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FaBaoId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FaBaoId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FaBaoId);
 		}
-		PropertiesList_.WriteTo(_1, _repeated_PropertiesList_codec);
-		ActiveNeedItems_.WriteTo(_1, _repeated_ActiveNeedItems_codec);
+		PropertiesList_.WriteTo(p1, _repeated_PropertiesList_codec);
+		ActiveNeedItems_.WriteTo(p1, _repeated_ActiveNeedItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -204,24 +204,24 @@ public sealed class ConfigDataFaBaoForgeSlotInfo : IMessage<ConfigDataFaBaoForge
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFaBaoForgeSlotInfo _1)
+	public void MergeFrom(ConfigDataFaBaoForgeSlotInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.FaBaoId != 0)
+		if (p1.FaBaoId != 0)
 		{
-			FaBaoId = _1.FaBaoId;
+			FaBaoId = p1.FaBaoId;
 		}
 		if (PropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			PropertiesList_ = CommonFields.TempCommonPropertyInfos;
-			PropertiesList_.Add(_1.PropertiesList_);
+			PropertiesList_.Add(p1.PropertiesList_);
 			if (PropertiesList_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -233,12 +233,12 @@ public sealed class ConfigDataFaBaoForgeSlotInfo : IMessage<ConfigDataFaBaoForge
 		}
 		else
 		{
-			PropertiesList_.Add(_1.PropertiesList_);
+			PropertiesList_.Add(p1.PropertiesList_);
 		}
 		if (ActiveNeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			ActiveNeedItems_ = CommonFields.TempItemInfos;
-			ActiveNeedItems_.Add(_1.ActiveNeedItems_);
+			ActiveNeedItems_.Add(p1.ActiveNeedItems_);
 			if (ActiveNeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -250,33 +250,33 @@ public sealed class ConfigDataFaBaoForgeSlotInfo : IMessage<ConfigDataFaBaoForge
 		}
 		else
 		{
-			ActiveNeedItems_.Add(_1.ActiveNeedItems_);
+			ActiveNeedItems_.Add(p1.ActiveNeedItems_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FaBaoId = _1.ReadInt32();
+				FaBaoId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (PropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					PropertiesList_ = CommonFields.TempCommonPropertyInfos;
-					PropertiesList_.AddEntriesFrom(_1, _repeated_PropertiesList_codec);
+					PropertiesList_.AddEntriesFrom(p1, _repeated_PropertiesList_codec);
 					if (PropertiesList_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -288,14 +288,14 @@ public sealed class ConfigDataFaBaoForgeSlotInfo : IMessage<ConfigDataFaBaoForge
 				}
 				else
 				{
-					PropertiesList_.AddEntriesFrom(_1, _repeated_PropertiesList_codec);
+					PropertiesList_.AddEntriesFrom(p1, _repeated_PropertiesList_codec);
 				}
 				break;
 			case 42u:
 				if (ActiveNeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					ActiveNeedItems_ = CommonFields.TempItemInfos;
-					ActiveNeedItems_.AddEntriesFrom(_1, _repeated_ActiveNeedItems_codec);
+					ActiveNeedItems_.AddEntriesFrom(p1, _repeated_ActiveNeedItems_codec);
 					if (ActiveNeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -307,7 +307,7 @@ public sealed class ConfigDataFaBaoForgeSlotInfo : IMessage<ConfigDataFaBaoForge
 				}
 				else
 				{
-					ActiveNeedItems_.AddEntriesFrom(_1, _repeated_ActiveNeedItems_codec);
+					ActiveNeedItems_.AddEntriesFrom(p1, _repeated_ActiveNeedItems_codec);
 				}
 				break;
 			}

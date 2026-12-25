@@ -55,14 +55,14 @@ public class GDTribulationBossChallengeMainType2UIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void InitPanel(int _1)
+	public void InitPanel(int p1)
 	{
-		int bossChallengeFxGroupId = ConfigDataGDTribulationEntryInfo.GetBossChallengeFxGroupId(_1);
+		int bossChallengeFxGroupId = ConfigDataGDTribulationEntryInfo.GetBossChallengeFxGroupId(p1);
 		m_fxItemCtrlList.Clear();
 		foreach (ConfigDataGDTribulationMapFxInfo value in ConfigDataLoader.Instance.GetAllConfigDataGDTribulationMapFxInfo().Values)
 		{
@@ -98,45 +98,45 @@ public class GDTribulationBossChallengeMainType2UIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePanel(int _1, List<int> _1, bool _1)
+	public void UpdatePanel(int p1, List<int> p2, bool p3)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
-		if (_1)
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024zXd(p1);
+		if (p3)
 		{
 			foreach (GDTribulationBossChallengeMainType2LevelItemUIController value in m_levelItemDic.Values)
 			{
-				value.SetActiveSafely(_1: false);
+				value.SetActiveSafely(p2: false);
 			}
 		}
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			ConfigDataGDTribulationBossBattleInfo configDataGDTribulationBossBattleInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationBossBattleInfo(item);
 			if (configDataGDTribulationBossBattleInfo != null && m_levelItemDic.ContainsKey(configDataGDTribulationBossBattleInfo.DummyName))
 			{
-				m_levelItemDic.get_Item(configDataGDTribulationBossBattleInfo.DummyName).UpdateItem(_1, item);
+				m_levelItemDic.get_Item(configDataGDTribulationBossBattleInfo.DummyName).UpdateItem(p1, item);
 			}
 		}
 		m_scoreText.SetTextSafely(gDTribulationEntryInfo.BossBattleTotalScoreMax);
 	}
 
-	public void ResetRankInfo(int _1)
+	public void ResetRankInfo(int p1)
 	{
-		if (!ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1).IsResident)
+		if (!ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1).IsResident)
 		{
-			m_rankButton.SetActiveSafely(_1: true);
-			m_rankPercentText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotInRank));
+			m_rankButton.SetActiveSafely(p2: true);
+			m_rankPercentText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_NotInRank));
 		}
 		else
 		{
-			m_rankButton.SetActiveSafely(_1: false);
+			m_rankButton.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void UpdateRankInfo(int _1)
+	public void UpdateRankInfo(int p1)
 	{
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_GDTribulationLS, _1);
-		rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+		string p2 = RankingListHelper._0024Elb(RankingListType.RankingListType_GDTribulationLS, p1);
+		rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p2);
 		if (rankingListInfo == null || rankingListInfo.CurrRank == int.MaxValue || rankingListInfo.RankCount == 0)
 		{
 			m_rankStateCtrl.SetToUIStateExtra("None");
@@ -154,15 +154,15 @@ public class GDTribulationBossChallengeMainType2UIController : UIControllerBase
 			num++;
 		}
 		m_rankStateCtrl.SetToUIStateExtra("Normal");
-		m_rankPercentText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GDTribulationBossChallengeRankPercentTip), num));
+		m_rankPercentText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GDTribulationBossChallengeRankPercentTip), num));
 	}
 
-	public void UpdateFxState(bool _1, Action _1)
+	public void UpdateFxState(bool p1, Action p2)
 	{
-		m_fxStateEndAction = _1;
+		m_fxStateEndAction = p2;
 		foreach (GDTribulationMapFxItemUIController fxItemCtrl in m_fxItemCtrlList)
 		{
-			fxItemCtrl.UpdateItem(_1, OnFxStateEnd);
+			fxItemCtrl.UpdateItem(p1, OnFxStateEnd);
 		}
 	}
 
@@ -181,11 +181,11 @@ public class GDTribulationBossChallengeMainType2UIController : UIControllerBase
 		}
 	}
 
-	private void OnLevelItemClick(int _1)
+	private void OnLevelItemClick(int p1)
 	{
 		if (EventOnLeveItemClick != null)
 		{
-			EventOnLeveItemClick(_1);
+			EventOnLeveItemClick(p1);
 		}
 	}
 }

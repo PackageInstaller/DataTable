@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class DestinyUIAchievementTask(string _1) : UITask(_1)
+public sealed class DestinyUIAchievementTask(string p1) : UITask(p1)
 {
 	private List<BagItem> m_items = new List<BagItem>();
 
@@ -71,37 +71,37 @@ public sealed class DestinyUIAchievementTask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, int _1, Action _1 = null)
+	public static void StartUITask(UIIntent p1, int p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(DestinyUIAchievementTask).Name);
-		uIIntentReturnable.SetParam("CharID", _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(DestinyUIAchievementTask).Name);
+		uIIntentReturnable.SetParam("CharID", p2);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_XingLie_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		InitDataFromIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_XingLie_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		InitDataFromIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_XingLie_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -142,21 +142,21 @@ public sealed class DestinyUIAchievementTask(string _1) : UITask(_1)
 		{
 			CommonUITask.Instance.UnLockTeamInvite(ETeamInviteLockType.Destiny);
 		}
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		base.OnStop();
 	}
 
 	protected override void OnPause()
 	{
 		base.OnPause();
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 	}
 
-	public void OnUITaskStopOrPause(string _1)
+	public void OnUITaskStopOrPause(string p1)
 	{
-		if (_1 == typeof(ItemGetApproachUITask).Name)
+		if (p1 == typeof(ItemGetApproachUITask).Name)
 		{
 			_ = State;
 			_ = 1;
@@ -190,16 +190,16 @@ public sealed class DestinyUIAchievementTask(string _1) : UITask(_1)
 		m_charChooseUICtrl.EventOnUpdateViewInListAndDetail += EventOnCharChange;
 	}
 
-	private void OnGoToFootPrint(ConfigDataCharacterAchievementInfo _1)
+	private void OnGoToFootPrint(ConfigDataCharacterAchievementInfo p1)
 	{
 	}
 
-	private void OnOpenItemGetPathTask(ItemType _1, int _1)
+	private void OnOpenItemGetPathTask(ItemType p1, int p2)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, m_currIntent);
+		ItemGetApproachUITask.StartUITask(p1, p2, m_currIntent);
 	}
 
-	private void OnAchieveReturnToMainClick(UIControllerBase _1)
+	private void OnAchieveReturnToMainClick(UIControllerBase p1)
 	{
 		Pause();
 		if (m_currIntent is UIIntentReturnable uIIntentReturnable && uIIntentReturnable.PrevTaskIntent.TargetTaskName == typeof(DestinyUISkillTask).Name && uIIntentReturnable.PrevTaskIntent is UIIntentReturnable uIIntentReturnable2)
@@ -214,45 +214,45 @@ public sealed class DestinyUIAchievementTask(string _1) : UITask(_1)
 		ReturnPrevUITask();
 	}
 
-	private void OnToAstro(UIControllerBase _1)
+	private void OnToAstro(UIControllerBase p1)
 	{
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterStargazingLevelUp, out _2))
+		int p2 = 0;
+		if (!m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_CharacterStargazingLevelUp, out p2))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_CharacterStargazingLevelUp);
 			return;
 		}
-		m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_CharacterStarUp, m_ChrID);
+		m_playerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_CharacterStarUp, m_ChrID);
 		Pause();
 		DestinyUISkillTask.StartUITask(m_currIntent, m_ChrID);
 	}
 
-	private void OnExplainButtonClick(UIControllerBase _1)
+	private void OnExplainButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_CharacterStargazingUnlock);
 	}
 
-	private void OnQuickCb(UIControllerBase _1)
+	private void OnQuickCb(UIControllerBase p1)
 	{
 		QuickEnterUITask.SetBelongUITask(this);
 	}
 
-	private void OnTransformCb(UIControllerBase _1)
+	private void OnTransformCb(UIControllerBase p1)
 	{
 		ShowRecycleReward();
 	}
 
 	public void ShowRecycleReward()
 	{
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(m_ChrID);
-		if (!staticActor._0024yKd(out var ))
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024snD(m_ChrID);
+		if (!staticActor._0024amd(out var p))
 		{
-			CommonUtility.ShowErrorCodeStringInfo();
+			CommonUtility.ShowErrorCodeStringInfo(p);
 			return;
 		}
-		int itemId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_RecycleCharacterFootprintGetItemId);
-		int itemNum = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_RecycleCharacterFootprintGetItemCount);
-		itemNum = staticActor._0024LKd();
+		int itemId = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_RecycleCharacterFootprintGetItemId);
+		int itemNum = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_RecycleCharacterFootprintGetItemCount);
+		itemNum = staticActor._0024NLd();
 		m_items.Clear();
 		RecycleCharacterFootprintNetTask recycleCharacterFootprintNetTask = new RecycleCharacterFootprintNetTask(m_ChrID);
 		recycleCharacterFootprintNetTask.EventOnStop += (Task task) =>
@@ -277,7 +277,7 @@ public sealed class DestinyUIAchievementTask(string _1) : UITask(_1)
 		recycleCharacterFootprintNetTask.Start();
 	}
 
-	private void OnConfirmCb(UIControllerBase _1)
+	private void OnConfirmCb(UIControllerBase p1)
 	{
 		if (m_items != null && m_items.Count > 0)
 		{
@@ -296,47 +296,47 @@ public sealed class DestinyUIAchievementTask(string _1) : UITask(_1)
 		m_mainCtrl.ShowCharacterAchievement(m_ChrID);
 	}
 
-	private void InitDataFromIntent(UIIntent _1)
+	private void InitDataFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_ChrID = uIIntentCustom.GetStructParam<int>("CharID");
 		}
 	}
 
-	private void PlayUIProcessSafe(UIProcess _1, Action<UIProcess, bool> _1 = null)
+	private void PlayUIProcessSafe(UIProcess p1, Action<UIProcess, bool> p2 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlayUIProcess(_1, _1: true, _1);
+			PlayUIProcess(p1, p2: true, p2);
 		}
 	}
 
-	private void EventOnClickChooseChar(UIControllerBase _1)
+	private void EventOnClickChooseChar(UIControllerBase p1)
 	{
 		if (m_charChooseLayer != null && m_charChooseLayer.State != SceneLayerBase.LayerState.InStack)
 		{
 			SceneManager.Instance.PushLayer(m_charChooseLayer);
 		}
-		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(_1: true));
+		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(p1: true));
 		m_charChooseUICtrl.InitStatus(CharacterChooseUIFilterType.Destiny);
 		m_charChooseUICtrl.UpdateView(m_ChrID);
 	}
 
-	private void EventOnClickCloseChooseChar(UIControllerBase _1)
+	private void EventOnClickCloseChooseChar(UIControllerBase p1)
 	{
-		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			SceneManager.Instance.PopLayer(m_charChooseLayer);
 		});
 	}
 
-	private void EventOnCharChange(int _1)
+	private void EventOnCharChange(int p1)
 	{
 		if (State == TaskState.Running)
 		{
-			m_ChrID = _1;
-			(m_currIntent as UIIntentCustom).SetParam("CharID", _1);
+			m_ChrID = p1;
+			(m_currIntent as UIIntentCustom).SetParam("CharID", p1);
 			StartUpdatePipeLine();
 		}
 	}

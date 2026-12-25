@@ -78,13 +78,13 @@ public sealed class ConfigDataAdsReplacePunctuationInfo : IMessage<ConfigDataAds
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAdsReplacePunctuationInfo(ConfigDataAdsReplacePunctuationInfo _1)
+	public ConfigDataAdsReplacePunctuationInfo(ConfigDataAdsReplacePunctuationInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Src_ = _1.Src_;
-		Dest_ = _1.Dest_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Src_ = p1.Src_;
+		Dest_ = p1.Dest_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ConfigDataAdsReplacePunctuationInfo : IMessage<ConfigDataAds
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAdsReplacePunctuationInfo);
+		return Equals(p1 as ConfigDataAdsReplacePunctuationInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAdsReplacePunctuationInfo _1)
+	public bool Equals(ConfigDataAdsReplacePunctuationInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Src != _1.Src)
+		if (Src != p1.Src)
 		{
 			return false;
 		}
-		if (Dest != _1.Dest)
+		if (Dest != p1.Dest)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ConfigDataAdsReplacePunctuationInfo : IMessage<ConfigDataAds
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Src.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Src);
+			p1.WriteRawTag(26);
+			p1.WriteString(Src);
 		}
 		if (Dest.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Dest);
+			p1.WriteRawTag(34);
+			p1.WriteString(Dest);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ConfigDataAdsReplacePunctuationInfo : IMessage<ConfigDataAds
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAdsReplacePunctuationInfo _1)
+	public void MergeFrom(ConfigDataAdsReplacePunctuationInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Src.Length != 0)
+			if (p1.Src.Length != 0)
 			{
-				Src = _1.Src;
+				Src = p1.Src;
 			}
-			if (_1.Dest.Length != 0)
+			if (p1.Dest.Length != 0)
 			{
-				Dest = _1.Dest;
+				Dest = p1.Dest;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Src = string.Intern(_1.ReadString());
+				Src = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				Dest = string.Intern(_1.ReadString());
+				Dest = string.Intern(p1.ReadString());
 				break;
 			}
 		}

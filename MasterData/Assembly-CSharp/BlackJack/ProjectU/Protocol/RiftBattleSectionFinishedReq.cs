@@ -95,14 +95,14 @@ public sealed class RiftBattleSectionFinishedReq : IMessage<RiftBattleSectionFin
 	}
 
 	[DebuggerNonUserCode]
-	public RiftBattleSectionFinishedReq(RiftBattleSectionFinishedReq _1)
+	public RiftBattleSectionFinishedReq(RiftBattleSectionFinishedReq p1)
 		: this()
 	{
-		SectionId_ = _1.SectionId_;
-		BattleReport_ = ((_1.BattleReport_ != null) ? _1.BattleReport_.Clone() : null);
-		StatisticsInfo_ = ((_1.StatisticsInfo_ != null) ? _1.StatisticsInfo_.Clone() : null);
-		UseWorldRiftTicket_ = _1.UseWorldRiftTicket_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SectionId_ = p1.SectionId_;
+		BattleReport_ = ((p1.BattleReport_ != null) ? p1.BattleReport_.Clone() : null);
+		StatisticsInfo_ = ((p1.StatisticsInfo_ != null) ? p1.StatisticsInfo_.Clone() : null);
+		UseWorldRiftTicket_ = p1.UseWorldRiftTicket_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class RiftBattleSectionFinishedReq : IMessage<RiftBattleSectionFin
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as RiftBattleSectionFinishedReq);
+		return Equals(p1 as RiftBattleSectionFinishedReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(RiftBattleSectionFinishedReq _1)
+	public bool Equals(RiftBattleSectionFinishedReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SectionId != _1.SectionId)
+		if (SectionId != p1.SectionId)
 		{
 			return false;
 		}
-		if (!object.Equals(BattleReport, _1.BattleReport))
+		if (!object.Equals(BattleReport, p1.BattleReport))
 		{
 			return false;
 		}
-		if (!object.Equals(StatisticsInfo, _1.StatisticsInfo))
+		if (!object.Equals(StatisticsInfo, p1.StatisticsInfo))
 		{
 			return false;
 		}
-		if (UseWorldRiftTicket != _1.UseWorldRiftTicket)
+		if (UseWorldRiftTicket != p1.UseWorldRiftTicket)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class RiftBattleSectionFinishedReq : IMessage<RiftBattleSectionFin
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SectionId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SectionId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SectionId);
 		}
 		if (BattleReport_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(BattleReport);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(BattleReport);
 		}
 		if (StatisticsInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(StatisticsInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(StatisticsInfo);
 		}
 		if (UseWorldRiftTicket)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(UseWorldRiftTicket);
+			p1.WriteRawTag(32);
+			p1.WriteBool(UseWorldRiftTicket);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,69 +237,69 @@ public sealed class RiftBattleSectionFinishedReq : IMessage<RiftBattleSectionFin
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(RiftBattleSectionFinishedReq _1)
+	public void MergeFrom(RiftBattleSectionFinishedReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.SectionId != 0)
+		if (p1.SectionId != 0)
 		{
-			SectionId = _1.SectionId;
+			SectionId = p1.SectionId;
 		}
-		if (_1.BattleReport_ != null)
+		if (p1.BattleReport_ != null)
 		{
 			if (BattleReport_ == null)
 			{
 				BattleReport_ = new ProBattleRecord();
 			}
-			BattleReport.MergeFrom(_1.BattleReport);
+			BattleReport.MergeFrom(p1.BattleReport);
 		}
-		if (_1.StatisticsInfo_ != null)
+		if (p1.StatisticsInfo_ != null)
 		{
 			if (StatisticsInfo_ == null)
 			{
 				StatisticsInfo_ = new ProBattleStatisticsInfo();
 			}
-			StatisticsInfo.MergeFrom(_1.StatisticsInfo);
+			StatisticsInfo.MergeFrom(p1.StatisticsInfo);
 		}
-		if (_1.UseWorldRiftTicket)
+		if (p1.UseWorldRiftTicket)
 		{
-			UseWorldRiftTicket = _1.UseWorldRiftTicket;
+			UseWorldRiftTicket = p1.UseWorldRiftTicket;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SectionId = _1.ReadInt32();
+				SectionId = p1.ReadInt32();
 				break;
 			case 18u:
 				if (BattleReport_ == null)
 				{
 					BattleReport_ = new ProBattleRecord();
 				}
-				_1.ReadMessage(BattleReport_);
+				p1.ReadMessage(BattleReport_);
 				break;
 			case 26u:
 				if (StatisticsInfo_ == null)
 				{
 					StatisticsInfo_ = new ProBattleStatisticsInfo();
 				}
-				_1.ReadMessage(StatisticsInfo_);
+				p1.ReadMessage(StatisticsInfo_);
 				break;
 			case 32u:
-				UseWorldRiftTicket = _1.ReadBool();
+				UseWorldRiftTicket = p1.ReadBool();
 				break;
 			}
 		}

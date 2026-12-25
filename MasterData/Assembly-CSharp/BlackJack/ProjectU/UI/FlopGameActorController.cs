@@ -172,9 +172,9 @@ public class FlopGameActorController : UIControllerBase
 
 	public event Action<TearlessGateGridInfo> EventOnClick;
 
-	public void ShowView(TearlessGateGridInfo _1)
+	public void ShowView(TearlessGateGridInfo p1)
 	{
-		m_gridInfo = _1;
+		m_gridInfo = p1;
 		m_gateEventInfoConf = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(m_gridInfo.EventId);
 		if (m_gridInfo == null || m_gateEventInfoConf == null)
 		{
@@ -186,97 +186,97 @@ public class FlopGameActorController : UIControllerBase
 		}
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		IsSelect = _1;
-		m_bossSelected.SetActiveSafely(_1: false);
-		m_selected.SetActiveSafely(_1: false);
+		IsSelect = p1;
+		m_bossSelected.SetActiveSafely(p2: false);
+		m_selected.SetActiveSafely(p2: false);
 		if (m_confBattleEvent != null && m_confBattleEvent.MonsterType == TearlessGateMonsterType.TearlessGateMonsterType_Boss)
 		{
-			m_bossSelected.SetActiveSafely(_1);
+			m_bossSelected.SetActiveSafely(p1);
 		}
 		else
 		{
-			m_selected.SetActiveSafely(_1);
+			m_selected.SetActiveSafely(p1);
 		}
-		m_imageGrass.SetActiveSafely(_1);
+		m_imageGrass.SetActiveSafely(p1);
 	}
 
-	public void SetSignRestraint(ActorSign _1)
+	public void SetSignRestraint(ActorSign p1)
 	{
-		int signRestraint = GetSignRestraint(_1);
-		m_upOrDown.SetActiveSafely(_1: false);
+		int signRestraint = GetSignRestraint(p1);
+		m_upOrDown.SetActiveSafely(p2: false);
 		if (signRestraint != 0)
 		{
 			m_upOrDown.SetToUIStateExtra((signRestraint > 0) ? "Up" : "Down");
 		}
 	}
 
-	public void OnHit(TearlessGateDamageViewInfo _1, FlopDamageClientInfo _1, Action _1 = null)
+	public void OnHit(TearlessGateDamageViewInfo p1, FlopDamageClientInfo p2, Action p3 = null)
 	{
-		m_dropBlood.SetActiveSafely(_1: false);
-		m_dropBlood2.SetActiveSafely(_1: false);
-		TearlessGateDamageInfo damage = _1.Damage;
+		m_dropBlood.SetActiveSafely(p2: false);
+		m_dropBlood2.SetActiveSafely(p2: false);
+		TearlessGateDamageInfo damage = p1.Damage;
 		_ = m_gridInfo;
-		string text = "Attacked";
-		if (_1 != null && _1.IsMultiple)
+		string p4 = "Attacked";
+		if (p2 != null && p2.IsMultiple)
 		{
-			text = "Attacked02";
+			p4 = "Attacked02";
 		}
-		bool isDead = _1.CurrHp == 0;
-		m_monsterDummy.SetToUIStateExtra(text, _1: false, _1: true, delegate
+		bool isDead = p1.CurrHp == 0;
+		m_monsterDummy.SetToUIStateExtra(p4, p2: false, p3: true, (bool flag) =>
 		{
-			Debug.LogWarning("damangeView hp is " + _1.CurrHp);
+			Debug.LogWarning("damangeView hp is " + p1.CurrHp);
 			if (isDead)
 			{
-				m_tag.SetActiveSafely(_1: false);
-				m_monsterDummy.SetToUIStateExtra("Disappear", _1: false, _1: true, delegate
+				m_tag.SetActiveSafely(p2: false);
+				m_monsterDummy.SetToUIStateExtra("Disappear", p2: false, p3: true, (bool flag2) =>
 				{
 					OnDead();
-					if (_1 != null)
+					if (p3 != null)
 					{
 						Debug.LogWarning("Damage end ~~~~ ");
-						_1();
+						p3();
 					}
 				});
 			}
-			else if (_1 != null)
+			else if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 		});
-		UpdateHp(_1.CurrHp, _1.MaxHp);
-		if (damage._0024Ymb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_Critical))
+		UpdateHp(p1.CurrHp, p1.MaxHp);
+		if (damage._0024Enb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_Critical))
 		{
 			OnCriticalAttack(damage);
 		}
 		else
 		{
-			OnNormalAttack(damage, _1);
+			OnNormalAttack(damage, p2);
 		}
-		if (_1 != null && (_1.DamageType == SkillFormType.SkillFormType_All || _1.DamageType == SkillFormType.SkillFormType_SpecifiedTarget))
+		if (p2 != null && (p2.DamageType == SkillFormType.SkillFormType_All || p2.DamageType == SkillFormType.SkillFormType_SpecifiedTarget))
 		{
-			OnPlayEfx(_1.Efxld);
+			OnPlayEfx(p2.Efxld);
 		}
 	}
 
-	public void OnHeal(TearlessGateHealViewInfo _1, Action _1 = null)
+	public void OnHeal(TearlessGateHealViewInfo p1, Action p2 = null)
 	{
-		m_dropBlood.SetActiveSafely(_1: false);
-		m_dropBlood2.SetActiveSafely(_1: false);
-		_ = _1.HealInfo;
+		m_dropBlood.SetActiveSafely(p2: false);
+		m_dropBlood2.SetActiveSafely(p2: false);
+		_ = p1.HealInfo;
 		_ = m_gridInfo;
-		m_addBlood.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_addBlood.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
-		m_addHpText.text = _1.HealInfo.HealHp.ToString();
+		m_addHpText.text = p1.HealInfo.HealHp.ToString();
 		Singleton<TimerManager>.Instance.Start(0.1f, () =>
 		{
-			UpdateHp(_1.Hp, _1.MaxHp);
+			UpdateHp(p1.Hp, p1.MaxHp);
 		});
 	}
 
@@ -284,38 +284,38 @@ public class FlopGameActorController : UIControllerBase
 	{
 		if (m_effTransform != null)
 		{
-			Singleton<ParticleManager>.Instance._0024COb(m_effTransform);
+			Singleton<ParticleManager>.Instance._0024Ipb(m_effTransform);
 		}
 		m_effTransform = null;
-		m_key.SetActiveSafely(_1: false);
+		m_key.SetActiveSafely(p2: false);
 		m_preEventId = 0;
 		ClearBufSpine();
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
-	public void OnPlayEfx(int _1)
+	public void OnPlayEfx(int p1)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			m_effTransform = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+			m_effTransform = Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 			{
-				EfxId = _1,
+				EfxId = p1,
 				Offset = gameObject.transform.position,
 				AutoRelease = true
 			});
 		}
 	}
 
-	public void ShowGridChooseSel(bool _1, bool _1)
+	public void ShowGridChooseSel(bool p1, bool p2)
 	{
-		if (!_1)
+		if (!p1)
 		{
-			m_rangeImage.SetActiveSafely(_1: false);
-			m_rangeImageLight.SetActiveSafely(_1: false);
+			m_rangeImage.SetActiveSafely(p2: false);
+			m_rangeImageLight.SetActiveSafely(p2: false);
 			return;
 		}
-		m_rangeImage.SetActiveSafely(!_1);
-		m_rangeImageLight.SetActiveSafely(_1);
+		m_rangeImage.SetActiveSafely(!p2);
+		m_rangeImageLight.SetActiveSafely(p2);
 		FlopGameUtils.ResetTween(m_rangeImage.gameObject);
 		FlopGameUtils.ResetTween(m_rangeImageLight.gameObject);
 	}
@@ -324,7 +324,7 @@ public class FlopGameActorController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_btn.onClick.AddListener(OnClick);
-		m_dropBlood.SetActiveSafely(_1: false);
+		m_dropBlood.SetActiveSafely(p2: false);
 		m_oriLocalPos = m_tag.transform.localPosition;
 	}
 
@@ -339,34 +339,34 @@ public class FlopGameActorController : UIControllerBase
 			}
 		}
 		m_preEventId = m_gateEventInfoConf.ID;
-		m_monsterDummy.SetActiveSafely(_1: true);
+		m_monsterDummy.SetActiveSafely(p2: true);
 		m_monsterDummy.GetComponent<CanvasGroup>().alpha = 1f;
-		m_monsterDummy.StopStateChanging(true, true);
+		m_monsterDummy.StopStateChanging(p1: true);
 		m_key.SetActiveSafely(m_gateEventInfoConf.IsKeyMonster);
-		m_tag.SetActiveSafely(_1: false);
-		m_dropBlood2.SetActiveSafely(_1: false);
-		m_dropBlood.SetActiveSafely(_1: false);
-		m_attributeItem.SetActiveSafely(_1: false);
-		m_break.SetActiveSafely(_1: false);
+		m_tag.SetActiveSafely(p2: false);
+		m_dropBlood2.SetActiveSafely(p2: false);
+		m_dropBlood.SetActiveSafely(p2: false);
+		m_attributeItem.SetActiveSafely(p2: false);
+		m_break.SetActiveSafely(p2: false);
 		ClearBufSpine();
 		if (m_gridInfo is TearlessGateBattleGridInfo)
 		{
 			UpdateBattleTag();
 			UpdateTagPos();
 		}
-		SetSelect(_1: false);
+		SetSelect(p1: false);
 		UpdateImageGrass();
 	}
 
 	private void UpdateImageGrass()
 	{
-		TearlessGateLevelInfo tearlessGateLevelInfo = GameStaticVar.gamePlayer._0024PCD();
+		TearlessGateLevelInfo tearlessGateLevelInfo = GameStaticVar.gamePlayer._0024RDD();
 		RepeatedField<GridMatInfo> gridMaterial = ConfigDataLoader.Instance.GetConfigDataTearlessGateLevelInfo(tearlessGateLevelInfo.LevelConfId).GridMaterial;
 		if (gridMaterial == null || gridMaterial.Count == 0 || (m_random != null && gridMaterial.Equals(m_preListMat)))
 		{
 			return;
 		}
-		m_random = new System.Random(m_gridInfo.Pos._0024yEb());
+		m_random = new System.Random(m_gridInfo.Pos._0024eFb());
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		foreach (GridMatInfo item in gridMaterial)
 		{
@@ -386,35 +386,35 @@ public class FlopGameActorController : UIControllerBase
 		TearlessGateBattleGridInfo tearlessGateBattleGridInfo = m_gridInfo as TearlessGateBattleGridInfo;
 		List<int> bufIds = tearlessGateBattleGridInfo.BufIds;
 		UpdateHp(tearlessGateBattleGridInfo.Hp, tearlessGateBattleGridInfo.MaxHp);
-		m_break.SetActiveSafely(tearlessGateBattleGridInfo._0024Zmb());
-		m_confBattleEvent = tearlessGateBattleGridInfo._0024DMb();
+		m_break.SetActiveSafely(tearlessGateBattleGridInfo._0024Fnb());
+		m_confBattleEvent = tearlessGateBattleGridInfo._0024Jnb();
 		UpdateSign();
 		UpdateBufIcon(tearlessGateBattleGridInfo.BufIds);
 		UpdateBufSpine(bufIds);
 	}
 
-	private void UpdateBufSpine(List<int> _1)
+	private void UpdateBufSpine(List<int> p1)
 	{
 		int num = int.MinValue;
-		string text = string.Empty;
-		foreach (int item in _1)
+		string p2 = string.Empty;
+		foreach (int item in p1)
 		{
 			ConfigDataTearlessGateBufInfo configDataTearlessGateBufInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateBufInfo(item);
 			if (configDataTearlessGateBufInfo.BufSpineProperty > num && !string.IsNullOrEmpty(configDataTearlessGateBufInfo.BufSpine))
 			{
 				num = configDataTearlessGateBufInfo.BufSpineProperty;
-				text = configDataTearlessGateBufInfo.BufSpine;
+				p2 = configDataTearlessGateBufInfo.BufSpine;
 			}
 		}
-		m_monsterBufSpine = CreateSpine(text, m_bufDummy, m_gateEventInfoConf.EventIconScale);
+		m_monsterBufSpine = CreateSpine(p2, m_bufDummy, m_gateEventInfoConf.EventIconScale);
 	}
 
-	private void UpdateBufIcon(List<int> _1)
+	private void UpdateBufIcon(List<int> p1)
 	{
-		m_bufIcon2.SetActiveSafely(_1: false);
+		m_bufIcon2.SetActiveSafely(p2: false);
 		string text = string.Empty;
 		int num = int.MinValue;
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataTearlessGateBufInfo configDataTearlessGateBufInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateBufInfo(item);
 			if (configDataTearlessGateBufInfo.BufSpineProperty > num && !string.IsNullOrEmpty(configDataTearlessGateBufInfo.Icon))
@@ -425,7 +425,7 @@ public class FlopGameActorController : UIControllerBase
 		}
 		if (!string.IsNullOrEmpty(text))
 		{
-			m_bufIcon2.SetActiveSafely(_1: true);
+			m_bufIcon2.SetActiveSafely(p2: true);
 			m_bufIcon2.sprite = AssetUtility.GetSprite(text);
 		}
 		UpdateLockHpBufIcon();
@@ -433,21 +433,21 @@ public class FlopGameActorController : UIControllerBase
 
 	private void UpdateLockHpBufIcon()
 	{
-		m_bufIcon1.SetActiveSafely(_1: false);
-		m_bufMonsterIcon.SetActiveSafely(_1: false);
-		TearlessGateMonster tearlessGateMonster = GameStaticVar.gamePlayer._0024jce(m_gridInfo.Pos);
+		m_bufIcon1.SetActiveSafely(p2: false);
+		m_bufMonsterIcon.SetActiveSafely(p2: false);
+		TearlessGateMonster tearlessGateMonster = GameStaticVar.gamePlayer._0024lde(m_gridInfo.Pos);
 		if (tearlessGateMonster == null)
 		{
 			return;
 		}
-		List<TearlessGateBufMonster_HpLock> list = tearlessGateMonster._0024Dnc<TearlessGateBufMonster_HpLock>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_HpLock);
+		List<TearlessGateBufMonster_HpLock> list = tearlessGateMonster._0024RNc<TearlessGateBufMonster_HpLock>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_HpLock);
 		float num = (float)BattleGrid.Hp / (float)BattleGrid.MaxHp * 10000f;
 		bool flag = false;
 		if (list != null)
 		{
 			foreach (TearlessGateBufMonster_HpLock item in list)
 			{
-				if (num <= (float)item._0024nMc())
+				if (num <= (float)item._0024bNc())
 				{
 					flag = true;
 					break;
@@ -456,12 +456,12 @@ public class FlopGameActorController : UIControllerBase
 		}
 		if (!flag)
 		{
-			List<TearlessGateBufMonster_Invincible> list2 = tearlessGateMonster._0024Dnc<TearlessGateBufMonster_Invincible>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_Invincible);
+			List<TearlessGateBufMonster_Invincible> list2 = tearlessGateMonster._0024RNc<TearlessGateBufMonster_Invincible>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_Invincible);
 			if (list2 != null)
 			{
 				foreach (TearlessGateBufMonster_Invincible item2 in list2)
 				{
-					if (num <= (float)item2._0024oMc())
+					if (num <= (float)item2._0024cNc())
 					{
 						flag = true;
 						break;
@@ -471,9 +471,9 @@ public class FlopGameActorController : UIControllerBase
 		}
 		m_bufIcon1.SetActiveSafely(flag);
 		m_bufMonsterIcon.SetActiveSafely(flag);
-		string text = (flag ? "Assets/GameProject/RuntimeAssets/UI/UIImage/DoorWithoutTears_ABS/Suoxue_02.png@Suoxue_02" : "Assets/GameProject/RuntimeAssets/UI/UIImage/DoorWithoutTears_ABS/Biaozhi_01.png@Biaozhi_01");
-		m_bloodProgess.sprite = AssetUtility.GetSprite(text);
-		m_bossImageProgress.sprite = AssetUtility.GetSprite(text);
+		string p = (flag ? "Assets/GameProject/RuntimeAssets/UI/UIImage/DoorWithoutTears_ABS/Suoxue_02.png@Suoxue_02" : "Assets/GameProject/RuntimeAssets/UI/UIImage/DoorWithoutTears_ABS/Biaozhi_01.png@Biaozhi_01");
+		m_bloodProgess.sprite = AssetUtility.GetSprite(p);
+		m_bossImageProgress.sprite = AssetUtility.GetSprite(p);
 	}
 
 	private void ClearBufSpine()
@@ -497,51 +497,51 @@ public class FlopGameActorController : UIControllerBase
 
 	private void UpdateSign()
 	{
-		m_tag.SetActiveSafely(_1: false);
-		m_bossDi.SetActiveSafely(_1: false);
-		m_monsterDi.SetActiveSafely(_1: false);
-		m_skeletonDi.SetActiveSafely(_1: false);
+		m_tag.SetActiveSafely(p2: false);
+		m_bossDi.SetActiveSafely(p2: false);
+		m_monsterDi.SetActiveSafely(p2: false);
+		m_skeletonDi.SetActiveSafely(p2: false);
 		if (m_confBattleEvent != null)
 		{
 			string signIcon = m_confBattleEvent.SignIcon;
-			string text = string.Empty;
+			string p = string.Empty;
 			if (m_confBattleEvent.ActSign != ActorSign.ActorSign_Unknow)
 			{
-				text = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_confBattleEvent.ActSign).NormalIconPath;
+				p = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_confBattleEvent.ActSign).NormalIconPath;
 			}
 			string empty = string.Empty;
 			if (m_confBattleEvent.MonsterType == TearlessGateMonsterType.TearlessGateMonsterType_Boss)
 			{
 				empty = "Boss";
-				m_bossDi.SetActiveSafely(_1: true);
+				m_bossDi.SetActiveSafely(p2: true);
 				m_bossSign.sprite = AssetUtility.GetSprite(signIcon);
-				m_bossDi.sprite = AssetUtility.GetSprite(text);
+				m_bossDi.sprite = AssetUtility.GetSprite(p);
 			}
 			else if (m_confBattleEvent.MonsterType == TearlessGateMonsterType.TearlessGateMonsterType_Elite)
 			{
 				empty = "MonsterOrKey";
-				m_monsterDi.SetActiveSafely(_1: true);
-				m_monsterKey.SetActiveSafely(_1: false);
-				m_monsterDi.sprite = AssetUtility.GetSprite(text);
+				m_monsterDi.SetActiveSafely(p2: true);
+				m_monsterKey.SetActiveSafely(p2: false);
+				m_monsterDi.sprite = AssetUtility.GetSprite(p);
 				m_monsterSign.sprite = AssetUtility.GetSprite(signIcon);
 			}
 			else
 			{
 				empty = "Skeleton";
-				m_skeletonDi.SetActiveSafely(_1: true);
+				m_skeletonDi.SetActiveSafely(p2: true);
 				m_skeletonSign.sprite = AssetUtility.GetSprite(signIcon);
-				m_skeletonDi.sprite = AssetUtility.GetSprite(text);
+				m_skeletonDi.sprite = AssetUtility.GetSprite(p);
 			}
 			m_tag.SetToUIStateExtra(empty);
 			UIUtility.SetWeakComp(m_propGroup.gameObject);
 		}
 	}
 
-	private void UpdateHp(int _1, int _1)
+	private void UpdateHp(int p1, int p2)
 	{
-		m_tag.SetActiveSafely(_1: true);
-		m_hpText.text = $"{_1}/{_1}";
-		float fillAmount = (float)_1 / (float)_1;
+		m_tag.SetActiveSafely(p2: true);
+		m_hpText.text = $"{p1}/{p2}";
+		float fillAmount = (float)p1 / (float)p2;
 		m_bloodProgess.fillAmount = fillAmount;
 		m_bossImageProgress.fillAmount = fillAmount;
 	}
@@ -557,17 +557,17 @@ public class FlopGameActorController : UIControllerBase
 		m_monsterActor = null;
 	}
 
-	private SpineActor CreateSpine(string _1, GameObject _1, int _1 = 0)
+	private SpineActor CreateSpine(string p1, GameObject p2, int p3 = 0)
 	{
-		if (_1 == null || string.IsNullOrEmpty(_1))
+		if (p2 == null || string.IsNullOrEmpty(p1))
 		{
-			Debug.LogWarning("In CreateSpine, get spine error !!! , res is " + _1);
+			Debug.LogWarning("In CreateSpine, get spine error !!! , res is " + p1);
 			return null;
 		}
-		SpineActor orAddComponent = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(_1), _1.transform).GetOrAddComponent<SpineActor>();
-		_1 = ((_1 <= 0) ? 100 : _1);
-		float num = (float)_1 / 100f;
-		_1.transform.localScale = new Vector3(num, num, num);
+		SpineActor orAddComponent = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(p1), p2.transform).GetOrAddComponent<SpineActor>();
+		p3 = ((p3 <= 0) ? 100 : p3);
+		float num = (float)p3 / 100f;
+		p2.transform.localScale = new Vector3(num, num, num);
 		orAddComponent.Init();
 		return orAddComponent;
 	}
@@ -580,41 +580,41 @@ public class FlopGameActorController : UIControllerBase
 		}
 	}
 
-	private void OnNormalAttack(TearlessGateDamageInfo _1, FlopDamageClientInfo _1, Action _1 = null)
+	private void OnNormalAttack(TearlessGateDamageInfo p1, FlopDamageClientInfo p2, Action p3 = null)
 	{
-		m_dropBlood.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_dropBlood.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
 		});
-		string text = _1.Damage.ToString();
+		string text = p1.Damage.ToString();
 		m_textGray.text = text;
 		m_textRed.text = text;
 		m_textWhite.text = text;
-		m_textGray.SetActiveSafely(_1: false);
-		m_textRed.SetActiveSafely(_1: false);
-		m_textWhite.SetActiveSafely(_1: false);
-		ActorSign actorSign = _1?.Sign ?? ActorSign.ActorSign_None;
-		switch (GetSignRestraint(actorSign))
+		m_textGray.SetActiveSafely(p2: false);
+		m_textRed.SetActiveSafely(p2: false);
+		m_textWhite.SetActiveSafely(p2: false);
+		ActorSign p4 = p2?.Sign ?? ActorSign.ActorSign_None;
+		switch (GetSignRestraint(p4))
 		{
 		case 1:
-			m_textRed.SetActiveSafely(_1: true);
+			m_textRed.SetActiveSafely(p2: true);
 			break;
 		case 0:
-			m_textWhite.SetActiveSafely(_1: true);
+			m_textWhite.SetActiveSafely(p2: true);
 			break;
 		default:
-			m_textGray.SetActiveSafely(_1: true);
+			m_textGray.SetActiveSafely(p2: true);
 			break;
 		}
 	}
 
-	private void OnCriticalAttack(TearlessGateDamageInfo _1, Action _1 = null)
+	private void OnCriticalAttack(TearlessGateDamageInfo p1, Action p2 = null)
 	{
 		m_dropBlood2.SetToUIStateExtra("Show");
-		m_textNum.text = _1.Damage.ToString();
+		m_textNum.text = p1.Damage.ToString();
 	}
 
-	private int GetSignRestraint(ActorSign _1)
+	private int GetSignRestraint(ActorSign p1)
 	{
-		return FlopGameUtils.GetSignRestraint(_1, ActorSign);
+		return FlopGameUtils.GetSignRestraint(p1, ActorSign);
 	}
 }

@@ -11,10 +11,10 @@ public struct InnerDSkillInfo
 
 	public ConfigDataInnerPowerUnitInfo InnerInfo;
 
-	public InnerDSkillInfo(int _1, int _1, InnerPowerType _1, InnerPowerBranch _1)
+	public InnerDSkillInfo(int p1, int p2, InnerPowerType p3, InnerPowerBranch p4)
 	{
-		m_charId = _1;
-		InnerBranch = _1;
-		InnerInfo = ConfigDataHelper.ConfigDataLoader.GetInnerInfoByCharLev(_1, InnerBranch, _1);
+		m_charId = p1;
+		InnerBranch = p4;
+		InnerInfo = ConfigDataHelper.ConfigDataLoader.GetInnerInfoByCharLev(p1, InnerBranch, p2);
 	}
 }

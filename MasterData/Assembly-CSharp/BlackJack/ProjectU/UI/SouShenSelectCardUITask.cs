@@ -12,7 +12,7 @@ using UnityEngine.Playables;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SouShenSelectCardUITask(string _1) : UITask(typeof(SouShenSelectCardUITask).Name)
+public sealed class SouShenSelectCardUITask(string p1) : UITask(typeof(SouShenSelectCardUITask).Name)
 {
 	private List<ConfigDataSouShenSelectCardPoolInfo> m_allSelectCard;
 
@@ -58,15 +58,15 @@ public sealed class SouShenSelectCardUITask(string _1) : UITask(typeof(SouShenSe
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SouShenSelectCardUITask StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static SouShenSelectCardUITask StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SouShenSelectCardUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as SouShenSelectCardUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(SouShenSelectCardUITask).Name);
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2) as SouShenSelectCardUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -79,9 +79,9 @@ public sealed class SouShenSelectCardUITask(string _1) : UITask(typeof(SouShenSe
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -91,7 +91,7 @@ public sealed class SouShenSelectCardUITask(string _1) : UITask(typeof(SouShenSe
 
 	protected override void UpdateDataCache()
 	{
-		m_allSelectCard = GameStaticVar.gamePlayer._0024GBD().ToList();
+		m_allSelectCard = GameStaticVar.gamePlayer._0024ICD().ToList();
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -135,8 +135,8 @@ public sealed class SouShenSelectCardUITask(string _1) : UITask(typeof(SouShenSe
 
 	protected override void UpdateView()
 	{
-		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
-		m_mainUICtrl.ShowUI(m_allSelectCard, flag);
+		bool p = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
+		m_mainUICtrl.ShowUI(m_allSelectCard, p);
 	}
 
 	protected override void PostUpdateView()
@@ -153,18 +153,18 @@ public sealed class SouShenSelectCardUITask(string _1) : UITask(typeof(SouShenSe
 		});
 	}
 
-	private void OnDrawCard(int _1, int _1)
+	private void OnDrawCard(int p1, int p2)
 	{
-		if (!GameStaticVar.gamePlayer._0024oEe(_1, _1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024WFe(p1, p2, out var p3))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p3, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		new SouShenSelectCardNetTask(_1, _1).Send((SouShenSelectCardNetTask souShenSelectCardNetTask) =>
+		new SouShenSelectCardNetTask(p1, p2).Send((SouShenSelectCardNetTask souShenSelectCardNetTask) =>
 		{
 			if (souShenSelectCardNetTask.Result == 0)
 			{
-				MonoSingleton<TimelineManager>.Instance.PlayTimeline(27910679, Vector3.zero, Vector3.zero, DirectorWrapMode.None, delegate
+				MonoSingleton<TimelineManager>.Instance.PlayTimeline(27910679, Vector3.zero, Vector3.zero, DirectorWrapMode.None, (int num) =>
 				{
 					ShowResult(souShenSelectCardNetTask.PoolInfo, souShenSelectCardNetTask.CardNum, souShenSelectCardNetTask.CardIds, souShenSelectCardNetTask.DecomposeCardIds, souShenSelectCardNetTask.DecomposeItemNum);
 				});
@@ -177,16 +177,16 @@ public sealed class SouShenSelectCardUITask(string _1) : UITask(typeof(SouShenSe
 		m_mainUICtrl.RefreshCurrency();
 	}
 
-	private void OnCardPackPreview(int _1)
+	private void OnCardPackPreview(int p1)
 	{
-		ConfigDataSouShenSelectCardPoolInfo configDataSouShenSelectCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataSouShenSelectCardPoolInfo(_1);
+		ConfigDataSouShenSelectCardPoolInfo configDataSouShenSelectCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataSouShenSelectCardPoolInfo(p1);
 		FunctionDescUITask.StartTask(ConfigDataLoader.Instance.GetConfigDataCardContentDescription(configDataSouShenSelectCardPoolInfo.CardPoolDesc), OnContentLinkTextClick);
 	}
 
-	private void ShowResult(SouShenCardPoolInfo _1, int _1, List<int> _1, List<int> _1, int _1)
+	private void ShowResult(SouShenCardPoolInfo p1, int p2, List<int> p3, List<int> p4, int p5)
 	{
 		SceneManager.Instance.BringLayerToTop(m_layerArray[1] as UISceneLayer);
-		m_resultUICtrl.ShowUI(_1, _1, _1, _1, _1);
+		m_resultUICtrl.ShowUI(p1, p2, p3, p4, p5);
 	}
 
 	private void CloseResult()
@@ -198,9 +198,9 @@ public sealed class SouShenSelectCardUITask(string _1) : UITask(typeof(SouShenSe
 		});
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("card") && int.TryParse(_1, out var result) && ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(result) != null)
+		if (p1.Equals("card") && int.TryParse(p2, out var result) && ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(result) != null)
 		{
 			SouShenCardDetailUITask.StartUITask(null, result);
 		}

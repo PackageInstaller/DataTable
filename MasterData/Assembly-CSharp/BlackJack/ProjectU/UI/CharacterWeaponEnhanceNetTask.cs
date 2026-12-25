@@ -13,11 +13,11 @@ public sealed class CharacterWeaponEnhanceNetTask : NetWorkTaskBase
 
 	public int CharId => m_charId;
 
-	public CharacterWeaponEnhanceNetTask(int _1, int _1)
-		: base(10f, true, false)
+	public CharacterWeaponEnhanceNetTask(int p1, int p2)
+		: base(10f, p2: true, p3: false)
 	{
-		m_charId = _1;
-		m_targetLevel = _1;
+		m_charId = p1;
+		m_targetLevel = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -38,11 +38,11 @@ public sealed class CharacterWeaponEnhanceNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnWeaponEnhanceAck(int _1, int _1, int _1)
+	private void OnWeaponEnhanceAck(int p1, int p2, int p3)
 	{
-		Result = _1;
-		m_charId = _1;
-		m_openSlotIndex = _1;
+		Result = p1;
+		m_charId = p2;
+		m_openSlotIndex = p3;
 		Stop();
 	}
 

@@ -23,18 +23,18 @@ public class SeasonDataHistoryBestHeroUIController : UIControllerBase
 		m_defaultRarityImg = m_rarityImg.sprite;
 	}
 
-	public void FillInfo(int _1)
+	public void FillInfo(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
-			m_charImg.SetActiveSafely(_1: false);
+			m_charImg.SetActiveSafely(p2: false);
 			m_rarityImg.SetActiveSafely(m_defaultRarityImg);
 			return;
 		}
-		m_charImg.SetActiveSafely(_1: true);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		m_charImg.SetActiveSafely(p2: true);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo();
 		m_charImg.SetSpriteSafely(AssetUtility.GetSprite(characterShowInfo.CircleHead));
-		UIUtility.SetCircleRarityImgByCharId(_1, configDataCharacterInfo.GetRarity(configDataCharacterInfo.InitStar), m_rarityImg);
+		UIUtility.SetCircleRarityImgByCharId(p1, configDataCharacterInfo.GetRarity(configDataCharacterInfo.InitStar), m_rarityImg);
 	}
 }

@@ -8,9 +8,9 @@ public class BotGameBattleFinishNetTask : NetWorkTaskBase<BotGameBattleFinishNet
 
 	public BotGameBattleDisplayInfo BattleDisplayInfo { get; private set; }
 
-	public BotGameBattleFinishNetTask(BattleRecord _1)
+	public BotGameBattleFinishNetTask(BattleRecord p1)
 	{
-		m_battleRecord = _1;
+		m_battleRecord = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -30,10 +30,10 @@ public class BotGameBattleFinishNetTask : NetWorkTaskBase<BotGameBattleFinishNet
 		m_playerContext.EventOnBotGameBattleFinishAck -= OnAck;
 	}
 
-	private void OnAck(int _1, BotGameBattleDisplayInfo _1)
+	private void OnAck(int p1, BotGameBattleDisplayInfo p2)
 	{
-		Result = _1;
-		BattleDisplayInfo = _1;
+		Result = p1;
+		BattleDisplayInfo = p2;
 		OnTransactionComplete();
 	}
 }

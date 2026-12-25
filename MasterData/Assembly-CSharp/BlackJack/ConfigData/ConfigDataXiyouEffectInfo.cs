@@ -122,16 +122,16 @@ public sealed class ConfigDataXiyouEffectInfo : IMessage<ConfigDataXiyouEffectIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXiyouEffectInfo(ConfigDataXiyouEffectInfo _1)
+	public ConfigDataXiyouEffectInfo(ConfigDataXiyouEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FuncType_ = _1.FuncType_;
-		P1_ = _1.P1_;
-		P2_ = _1.P2_;
-		P3_ = _1.P3_;
-		P4_ = _1.P4_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FuncType_ = p1.FuncType_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		P3_ = p1.P3_;
+		P4_ = p1.P4_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ConfigDataXiyouEffectInfo : IMessage<ConfigDataXiyouEffectIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXiyouEffectInfo);
+		return Equals(p1 as ConfigDataXiyouEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXiyouEffectInfo _1)
+	public bool Equals(ConfigDataXiyouEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FuncType != _1.FuncType)
+		if (FuncType != p1.FuncType)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (P2 != _1.P2)
+		if (P2 != p1.P2)
 		{
 			return false;
 		}
-		if (P3 != _1.P3)
+		if (P3 != p1.P3)
 		{
 			return false;
 		}
-		if (!P4_.Equals(_1.P4_))
+		if (!P4_.Equals(p1.P4_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ConfigDataXiyouEffectInfo : IMessage<ConfigDataXiyouEffectIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FuncType != XiyouEffectType.XiyouEffectType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)FuncType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)FuncType);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(P1);
 		}
 		if (P2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(P2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(P2);
 		}
 		if (P3 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(P3);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(P3);
 		}
-		P4_.WriteTo(_1, _repeated_P4_codec);
+		P4_.WriteTo(p1, _repeated_P4_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,36 +290,36 @@ public sealed class ConfigDataXiyouEffectInfo : IMessage<ConfigDataXiyouEffectIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXiyouEffectInfo _1)
+	public void MergeFrom(ConfigDataXiyouEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.FuncType != XiyouEffectType.XiyouEffectType_None)
+		if (p1.FuncType != XiyouEffectType.XiyouEffectType_None)
 		{
-			FuncType = _1.FuncType;
+			FuncType = p1.FuncType;
 		}
-		if (_1.P1 != 0)
+		if (p1.P1 != 0)
 		{
-			P1 = _1.P1;
+			P1 = p1.P1;
 		}
-		if (_1.P2 != 0)
+		if (p1.P2 != 0)
 		{
-			P2 = _1.P2;
+			P2 = p1.P2;
 		}
-		if (_1.P3 != 0)
+		if (p1.P3 != 0)
 		{
-			P3 = _1.P3;
+			P3 = p1.P3;
 		}
 		if (P4_ == CommonFields.DefaultInts)
 		{
 			P4_ = CommonFields.TempInts;
-			P4_.Add(_1.P4_);
+			P4_.Add(p1.P4_);
 			if (P4_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -331,43 +331,43 @@ public sealed class ConfigDataXiyouEffectInfo : IMessage<ConfigDataXiyouEffectIn
 		}
 		else
 		{
-			P4_.Add(_1.P4_);
+			P4_.Add(p1.P4_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FuncType_ = (XiyouEffectType)_1.ReadEnum();
+				FuncType_ = (XiyouEffectType)p1.ReadEnum();
 				break;
 			case 32u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 40u:
-				P2 = _1.ReadInt32();
+				P2 = p1.ReadInt32();
 				break;
 			case 48u:
-				P3 = _1.ReadInt32();
+				P3 = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (P4_ == CommonFields.DefaultInts)
 				{
 					P4_ = CommonFields.TempInts;
-					P4_.AddEntriesFrom(_1, _repeated_P4_codec);
+					P4_.AddEntriesFrom(p1, _repeated_P4_codec);
 					if (P4_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -379,7 +379,7 @@ public sealed class ConfigDataXiyouEffectInfo : IMessage<ConfigDataXiyouEffectIn
 				}
 				else
 				{
-					P4_.AddEntriesFrom(_1, _repeated_P4_codec);
+					P4_.AddEntriesFrom(p1, _repeated_P4_codec);
 				}
 				break;
 			}

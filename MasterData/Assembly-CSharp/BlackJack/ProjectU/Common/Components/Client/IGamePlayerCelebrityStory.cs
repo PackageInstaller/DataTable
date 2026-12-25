@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerCelebrityStory : IGamePlayerCelebrityStoryBase
 {
-	void _0024iud(int _1, List<int> _1, Dictionary<int, int> _1, CelebrityStoryEventInfo _1);
+	void _0024kvd(int p1, List<int> p2, Dictionary<int, int> p3, CelebrityStoryEventInfo p4);
 
-	void _0024Iud(int _1);
+	void _0024Kvd(int p1);
 
-	void _0024jud(int _1, CelebrityStoryEventInfo _1);
+	void _0024lvd(int p1, CelebrityStoryEventInfo p2);
 
-	Dictionary<int, int> _0024Jud(int _1);
+	Dictionary<int, int> _0024Lvd(int p1);
 }

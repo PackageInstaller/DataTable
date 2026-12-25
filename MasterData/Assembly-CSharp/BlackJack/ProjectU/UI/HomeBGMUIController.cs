@@ -62,36 +62,36 @@ public sealed class HomeBGMUIController : UIControllerBase
 		HideAllCards();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public HomeBGMCard CreateCard(bool _1)
+	public HomeBGMCard CreateCard(bool p1)
 	{
-		HomeBGMCard homeBGMCard = GameObjectUtility.AddControllerToGameObject<HomeBGMCard>(GameObjectInstanteUtil.Instantiate(_1 ? m_prefabCard1 : m_prefabCard2, m_layout.transform));
-		homeBGMCard.Initlize("HomeBGMCard", _1: true);
+		HomeBGMCard homeBGMCard = GameObjectUtility.AddControllerToGameObject<HomeBGMCard>(GameObjectInstanteUtil.Instantiate(p1 ? m_prefabCard1 : m_prefabCard2, m_layout.transform));
+		homeBGMCard.Initlize("HomeBGMCard", p2: true);
 		Cards.Add(homeBGMCard);
 		return homeBGMCard;
 	}
 
-	public void ShowCards(List<ConfigDataBgmSongInfo> _1, Action<UIControllerBase> _1, int _1)
+	public void ShowCards(List<ConfigDataBgmSongInfo> p1, Action<UIControllerBase> p2, int p3)
 	{
-		int num = GameStaticVar.gamePlayer._0024ibe();
-		int num2 = _1?.Count ?? 0;
-		for (int i = 0; i < num2; i++)
+		int p4 = GameStaticVar.gamePlayer._0024kce();
+		int num = p1?.Count ?? 0;
+		for (int i = 0; i < num; i++)
 		{
-			ConfigDataBgmSongInfo configDataBgmSongInfo = _1.get_Item(i);
+			ConfigDataBgmSongInfo p5 = p1.get_Item(i);
 			HomeBGMCard homeBGMCard = (Cards.IsIndexValid(i) ? Cards.get_Item(i) : CreateCard(i % 2 == 0));
 			homeBGMCard.gameObject.name = $"Group{(i + 1).ToString()}";
-			homeBGMCard.Inflate(i, configDataBgmSongInfo, num, _1);
-			homeBGMCard.SetCardClickListener(_1);
-			homeBGMCard.SetActive(_1: true);
+			homeBGMCard.Inflate(i, p5, p4, p3);
+			homeBGMCard.SetCardClickListener(p2);
+			homeBGMCard.SetActive(p1: true);
 		}
-		for (int j = num2; j < Cards.Count; j++)
+		for (int j = num; j < Cards.Count; j++)
 		{
-			Cards.get_Item(j).SetActive(_1: false);
+			Cards.get_Item(j).SetActive(p1: false);
 		}
 	}
 
@@ -99,17 +99,17 @@ public sealed class HomeBGMUIController : UIControllerBase
 	{
 		foreach (HomeBGMCard card in Cards)
 		{
-			card.SetActive(_1: false);
+			card.SetActive(p1: false);
 		}
 	}
 
-	public void RefreshDetail(string _1, string _1, string _1)
+	public void RefreshDetail(string p1, string p2, string p3)
 	{
-		m_detailCompose.SetActiveSafely(!string.IsNullOrEmpty(_1));
-		m_detailComposeText.text = ((_1 == null) ? string.Empty : _1);
-		m_detailSinger.SetActiveSafely(!string.IsNullOrEmpty(_1));
-		m_detailSingerText.text = ((_1 == null) ? string.Empty : _1);
-		m_detailHero.SetActiveSafely(!string.IsNullOrEmpty(_1));
-		m_detailHeroText.text = ((_1 == null) ? string.Empty : _1);
+		m_detailCompose.SetActiveSafely(!string.IsNullOrEmpty(p1));
+		m_detailComposeText.text = ((p1 == null) ? string.Empty : p1);
+		m_detailSinger.SetActiveSafely(!string.IsNullOrEmpty(p2));
+		m_detailSingerText.text = ((p2 == null) ? string.Empty : p2);
+		m_detailHero.SetActiveSafely(!string.IsNullOrEmpty(p3));
+		m_detailHeroText.text = ((p3 == null) ? string.Empty : p3);
 	}
 }

@@ -37,11 +37,11 @@ public sealed class ProArrestWarrantInfo : IMessage<ProArrestWarrantInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProArrestWarrantInfo(ProArrestWarrantInfo _1)
+	public ProArrestWarrantInfo(ProArrestWarrantInfo p1)
 		: this()
 	{
-		HistoryGolds_ = _1.HistoryGolds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		HistoryGolds_ = p1.HistoryGolds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class ProArrestWarrantInfo : IMessage<ProArrestWarrantInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProArrestWarrantInfo);
+		return Equals(p1 as ProArrestWarrantInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProArrestWarrantInfo _1)
+	public bool Equals(ProArrestWarrantInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!HistoryGolds_.Equals(_1.HistoryGolds_))
+		if (!HistoryGolds_.Equals(p1.HistoryGolds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class ProArrestWarrantInfo : IMessage<ProArrestWarrantInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		HistoryGolds_.WriteTo(_1, _repeated_HistoryGolds_codec);
+		HistoryGolds_.WriteTo(p1, _repeated_HistoryGolds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class ProArrestWarrantInfo : IMessage<ProArrestWarrantInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProArrestWarrantInfo _1)
+	public void MergeFrom(ProArrestWarrantInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			HistoryGolds_.Add(_1.HistoryGolds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			HistoryGolds_.Add(p1.HistoryGolds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				HistoryGolds_.AddEntriesFrom(_1, _repeated_HistoryGolds_codec);
+				HistoryGolds_.AddEntriesFrom(p1, _repeated_HistoryGolds_codec);
 			}
 		}
 	}

@@ -13,11 +13,11 @@ public sealed class SoulStoneUpgradeNetTask : NetWorkTaskBase
 
 	private List<BagItem> m_commonItems = new List<BagItem>();
 
-	public SoulStoneUpgradeNetTask(long _1, List<long> _1, List<BagItem> _1)
+	public SoulStoneUpgradeNetTask(long p1, List<long> p2, List<BagItem> p3)
 	{
-		m_instanceId = _1;
-		m_matItems.AddRange(_1);
-		m_commonItems.AddRange(_1);
+		m_instanceId = p1;
+		m_matItems.AddRange(p2);
+		m_commonItems.AddRange(p3);
 		m_autoRetry = false;
 	}
 
@@ -39,10 +39,10 @@ public sealed class SoulStoneUpgradeNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnSoulStoneMerge(int _1, long _1)
+	private void OnSoulStoneMerge(int p1, long p2)
 	{
-		Result = _1;
-		m_instanceId = _1;
+		Result = p1;
+		m_instanceId = p2;
 		Stop();
 	}
 

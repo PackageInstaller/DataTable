@@ -14,7 +14,7 @@ public class GuildLogInfo
 
 	public readonly List<string> m_params = new List<string>();
 
-	public GuildLogInfo _0024hIb()
+	public GuildLogInfo _0024njb()
 	{
 		GuildLogInfo guildLogInfo = new GuildLogInfo();
 		guildLogInfo.m_modeId = m_modeId;
@@ -23,7 +23,7 @@ public class GuildLogInfo
 		return guildLogInfo;
 	}
 
-	public string _0024HIb()
+	public string _0024Njb()
 	{
 		GuildMessageId modeId = (GuildMessageId)m_modeId;
 		string result = "";
@@ -35,7 +35,7 @@ public class GuildLogInfo
 		case GuildMessageId.GuildMessageId_ChairmanTransfer:
 		case GuildMessageId.GuildMessageId_GuildDisappoint:
 		{
-			ConfigDataGuildMessage value2 = ConfigDataLoader.Instance.GetAllConfigDataGuildMessage().FirstOrDefault((KeyValuePair<int, ConfigDataGuildMessage> keyValuePair) => keyValuePair.Value.GuildMessageId == modeId).Value;
+			ConfigDataGuildMessage value2 = ConfigDataLoader.Instance.GetAllConfigDataGuildMessage().FirstOrDefault((KeyValuePair<int, ConfigDataGuildMessage> p1) => p1.Value.GuildMessageId == modeId).Value;
 			if (value2 != null)
 			{
 				result = CombineStringTools.ReplaceHasParamContent(value2.Content, (m_params.Count > 0) ? m_params.get_Item(0) : "");
@@ -46,7 +46,7 @@ public class GuildLogInfo
 		case GuildMessageId.GuildMessageId_ExpeditionBossFightStart:
 		case GuildMessageId.GuildMessageId_ExpeditionBossRewardStart:
 		{
-			ConfigDataGuildMessage value = ConfigDataLoader.Instance.GetAllConfigDataGuildMessage().FirstOrDefault((KeyValuePair<int, ConfigDataGuildMessage> keyValuePair) => keyValuePair.Value.GuildMessageId == modeId).Value;
+			ConfigDataGuildMessage value = ConfigDataLoader.Instance.GetAllConfigDataGuildMessage().FirstOrDefault((KeyValuePair<int, ConfigDataGuildMessage> p1) => p1.Value.GuildMessageId == modeId).Value;
 			if (value != null)
 			{
 				result = value.Content;

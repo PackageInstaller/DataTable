@@ -63,13 +63,13 @@ public sealed class SoulAddExpReq : IMessage<SoulAddExpReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public SoulAddExpReq(SoulAddExpReq _1)
+	public SoulAddExpReq(SoulAddExpReq p1)
 		: this()
 	{
-		PrincipalSoulInstanceId_ = _1.PrincipalSoulInstanceId_;
-		CommonMaterials_ = _1.CommonMaterials_.Clone();
-		SoulMaterialInstanceIds_ = _1.SoulMaterialInstanceIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PrincipalSoulInstanceId_ = p1.PrincipalSoulInstanceId_;
+		CommonMaterials_ = p1.CommonMaterials_.Clone();
+		SoulMaterialInstanceIds_ = p1.SoulMaterialInstanceIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class SoulAddExpReq : IMessage<SoulAddExpReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SoulAddExpReq);
+		return Equals(p1 as SoulAddExpReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SoulAddExpReq _1)
+	public bool Equals(SoulAddExpReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PrincipalSoulInstanceId != _1.PrincipalSoulInstanceId)
+		if (PrincipalSoulInstanceId != p1.PrincipalSoulInstanceId)
 		{
 			return false;
 		}
-		if (!CommonMaterials_.Equals(_1.CommonMaterials_))
+		if (!CommonMaterials_.Equals(p1.CommonMaterials_))
 		{
 			return false;
 		}
-		if (!SoulMaterialInstanceIds_.Equals(_1.SoulMaterialInstanceIds_))
+		if (!SoulMaterialInstanceIds_.Equals(p1.SoulMaterialInstanceIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class SoulAddExpReq : IMessage<SoulAddExpReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PrincipalSoulInstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt64(PrincipalSoulInstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteInt64(PrincipalSoulInstanceId);
 		}
-		CommonMaterials_.WriteTo(_1, _repeated_CommonMaterials_codec);
-		SoulMaterialInstanceIds_.WriteTo(_1, _repeated_SoulMaterialInstanceIds_codec);
+		CommonMaterials_.WriteTo(p1, _repeated_CommonMaterials_codec);
+		SoulMaterialInstanceIds_.WriteTo(p1, _repeated_SoulMaterialInstanceIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,40 +167,40 @@ public sealed class SoulAddExpReq : IMessage<SoulAddExpReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SoulAddExpReq _1)
+	public void MergeFrom(SoulAddExpReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PrincipalSoulInstanceId != 0L)
+			if (p1.PrincipalSoulInstanceId != 0L)
 			{
-				PrincipalSoulInstanceId = _1.PrincipalSoulInstanceId;
+				PrincipalSoulInstanceId = p1.PrincipalSoulInstanceId;
 			}
-			CommonMaterials_.Add(_1.CommonMaterials_);
-			SoulMaterialInstanceIds_.Add(_1.SoulMaterialInstanceIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CommonMaterials_.Add(p1.CommonMaterials_);
+			SoulMaterialInstanceIds_.Add(p1.SoulMaterialInstanceIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PrincipalSoulInstanceId = _1.ReadInt64();
+				PrincipalSoulInstanceId = p1.ReadInt64();
 				break;
 			case 18u:
-				CommonMaterials_.AddEntriesFrom(_1, _repeated_CommonMaterials_codec);
+				CommonMaterials_.AddEntriesFrom(p1, _repeated_CommonMaterials_codec);
 				break;
 			case 24u:
 			case 26u:
-				SoulMaterialInstanceIds_.AddEntriesFrom(_1, _repeated_SoulMaterialInstanceIds_codec);
+				SoulMaterialInstanceIds_.AddEntriesFrom(p1, _repeated_SoulMaterialInstanceIds_codec);
 				break;
 			}
 		}

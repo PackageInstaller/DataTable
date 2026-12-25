@@ -58,23 +58,23 @@ public class CatBoxCountSlideUIController : UIControllerBase
 		m_itemCount.SetTextSafely(0);
 	}
 
-	public void UpdateContent(BagItem _1, int _1, int _1)
+	public void UpdateContent(BagItem p1, int p2, int p3)
 	{
-		m_costItem = _1;
-		m_drawTimesPerCostItem = _1;
-		m_remainPrizeAmount = _1;
+		m_costItem = p1;
+		m_drawTimesPerCostItem = p2;
+		m_remainPrizeAmount = p3;
 		m_countSlider.wholeNumbers = true;
-		m_maxCountLimit = Math.Min(_1.m_count * _1, _1);
+		m_maxCountLimit = Math.Min(p1.m_count * p2, p3);
 		m_countSlider.minValue = Math.Min(m_drawTimesPerCostItem, m_maxCountLimit);
 		m_countSlider.maxValue = Math.Max(m_countSlider.minValue, m_maxCountLimit);
 		m_countSlider.value = Math.Min(m_maxCountLimit, Math.Max(m_drawTimesPerCostItem, m_lastChooseCount));
-		m_itemImg.SetSpriteSafely(AssetUtility.GetSprite(_1.ItemConfig.ItemIcon));
+		m_itemImg.SetSpriteSafely(AssetUtility.GetSprite(p1.ItemConfig.ItemIcon));
 	}
 
-	private void OnSliderValueChanged(float _1)
+	private void OnSliderValueChanged(float p1)
 	{
 		m_countSlider.onValueChanged.RemoveListener(OnSliderValueChanged);
-		int num = (int)_1;
+		int num = (int)p1;
 		if (m_drawTimesPerCostItem <= 0)
 		{
 			num = 0;
@@ -97,12 +97,12 @@ public class CatBoxCountSlideUIController : UIControllerBase
 		m_countSlider.onValueChanged.AddListener(OnSliderValueChanged);
 	}
 
-	private void OnAddBtnClick(UIControllerBase _1)
+	private void OnAddBtnClick(UIControllerBase p1)
 	{
 		int num = (int)m_countSlider.value + m_drawTimesPerCostItem;
 		if (num > m_costItem.m_count * m_drawTimesPerCostItem)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_ItemNotEnough.GetString(), ConfigDataUtils._0024MGb(m_costItem.ItemConfig.ItemNameStrKey)));
+			TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_ItemNotEnough.GetString(), ConfigDataUtils._0024Shb(m_costItem.ItemConfig.ItemNameStrKey)));
 		}
 		else if (num - m_remainPrizeAmount >= m_drawTimesPerCostItem)
 		{
@@ -114,12 +114,12 @@ public class CatBoxCountSlideUIController : UIControllerBase
 		}
 	}
 
-	private void OnAddBtnLongPressStart(UIControllerBase _1)
+	private void OnAddBtnLongPressStart(UIControllerBase p1)
 	{
-		m_currentCoroutine = StartCoroutine(CountChange(_1: true));
+		m_currentCoroutine = StartCoroutine(CountChange(p1: true));
 	}
 
-	private void OnAddBtnLongPressEnd(UIControllerBase _1)
+	private void OnAddBtnLongPressEnd(UIControllerBase p1)
 	{
 		if (m_currentCoroutine != null)
 		{
@@ -127,17 +127,17 @@ public class CatBoxCountSlideUIController : UIControllerBase
 		}
 	}
 
-	private void OnMinusBtnClick(UIControllerBase _1)
+	private void OnMinusBtnClick(UIControllerBase p1)
 	{
 		m_countSlider.value -= m_drawTimesPerCostItem;
 	}
 
-	private void OnMinusBtnLongPressStart(UIControllerBase _1)
+	private void OnMinusBtnLongPressStart(UIControllerBase p1)
 	{
-		m_currentCoroutine = StartCoroutine(CountChange(_1: false));
+		m_currentCoroutine = StartCoroutine(CountChange(p1: false));
 	}
 
-	private void OnMinusBtnLongPressEnd(UIControllerBase _1)
+	private void OnMinusBtnLongPressEnd(UIControllerBase p1)
 	{
 		if (m_currentCoroutine != null)
 		{
@@ -145,11 +145,11 @@ public class CatBoxCountSlideUIController : UIControllerBase
 		}
 	}
 
-	private IEnumerator CountChange(bool _1)
+	private IEnumerator CountChange(bool p1)
 	{
 		while (m_countSlider.value < m_countSlider.maxValue)
 		{
-			if (_1)
+			if (p1)
 			{
 				OnAddBtnClick(this);
 			}

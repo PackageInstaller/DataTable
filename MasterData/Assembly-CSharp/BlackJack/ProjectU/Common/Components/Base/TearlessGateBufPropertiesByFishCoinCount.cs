@@ -5,24 +5,24 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateBufPropertiesByFishCoinCount : TearlessGateBufPropertiesBase
 {
-	public TearlessGateBufPropertiesByFishCoinCount(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	public TearlessGateBufPropertiesByFishCoinCount(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	protected override bool _0024Fpe(PropertiesId _1, out int _1)
+	protected override bool _0024Uqe(PropertiesId p1, out int p2)
 	{
-		_1 = 0;
-		if (_0024ppe() != _1)
+		p2 = 0;
+		if (_0024eQe() != p1)
 		{
 			return false;
 		}
-		int num = m_env._0024COe() / Config.P1;
-		_1 = Math.Min(num * Config.P3, Config.P4);
+		int num = m_env._0024RPe() / Config.P1;
+		p2 = Math.Min(num * Config.P3, Config.P4);
 		return true;
 	}
 
-	protected override PropertiesId _0024ppe()
+	protected override PropertiesId _0024eQe()
 	{
 		return (PropertiesId)Config.P2;
 	}

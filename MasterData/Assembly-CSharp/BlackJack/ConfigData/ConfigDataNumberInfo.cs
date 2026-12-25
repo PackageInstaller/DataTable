@@ -60,7 +60,7 @@ public sealed class ConfigDataNumberInfo : IMessage<ConfigDataNumberInfo>, IMess
 		}
 	}
 
-	public string Complex => ConfigDataUtils._0024MGb(ComplexStrKey);
+	public string Complex => ConfigDataUtils._0024Shb(ComplexStrKey);
 
 	[DebuggerNonUserCode]
 	public string SimplifiedStrKey
@@ -75,7 +75,7 @@ public sealed class ConfigDataNumberInfo : IMessage<ConfigDataNumberInfo>, IMess
 		}
 	}
 
-	public string Simplified => ConfigDataUtils._0024MGb(SimplifiedStrKey);
+	public string Simplified => ConfigDataUtils._0024Shb(SimplifiedStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataNumberInfo()
@@ -83,13 +83,13 @@ public sealed class ConfigDataNumberInfo : IMessage<ConfigDataNumberInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataNumberInfo(ConfigDataNumberInfo _1)
+	public ConfigDataNumberInfo(ConfigDataNumberInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ComplexStrKey_ = _1.ComplexStrKey_;
-		SimplifiedStrKey_ = _1.SimplifiedStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ComplexStrKey_ = p1.ComplexStrKey_;
+		SimplifiedStrKey_ = p1.SimplifiedStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -99,35 +99,35 @@ public sealed class ConfigDataNumberInfo : IMessage<ConfigDataNumberInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataNumberInfo);
+		return Equals(p1 as ConfigDataNumberInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataNumberInfo _1)
+	public bool Equals(ConfigDataNumberInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ComplexStrKey != _1.ComplexStrKey)
+		if (ComplexStrKey != p1.ComplexStrKey)
 		{
 			return false;
 		}
-		if (SimplifiedStrKey != _1.SimplifiedStrKey)
+		if (SimplifiedStrKey != p1.SimplifiedStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,26 +160,26 @@ public sealed class ConfigDataNumberInfo : IMessage<ConfigDataNumberInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ComplexStrKey.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(ComplexStrKey);
+			p1.WriteRawTag(26);
+			p1.WriteString(ComplexStrKey);
 		}
 		if (SimplifiedStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(SimplifiedStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(SimplifiedStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -207,45 +207,45 @@ public sealed class ConfigDataNumberInfo : IMessage<ConfigDataNumberInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataNumberInfo _1)
+	public void MergeFrom(ConfigDataNumberInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ComplexStrKey.Length != 0)
+			if (p1.ComplexStrKey.Length != 0)
 			{
-				ComplexStrKey = _1.ComplexStrKey;
+				ComplexStrKey = p1.ComplexStrKey;
 			}
-			if (_1.SimplifiedStrKey.Length != 0)
+			if (p1.SimplifiedStrKey.Length != 0)
 			{
-				SimplifiedStrKey = _1.SimplifiedStrKey;
+				SimplifiedStrKey = p1.SimplifiedStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				ComplexStrKey = string.Intern(_1.ReadString());
+				ComplexStrKey = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				SimplifiedStrKey = string.Intern(_1.ReadString());
+				SimplifiedStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

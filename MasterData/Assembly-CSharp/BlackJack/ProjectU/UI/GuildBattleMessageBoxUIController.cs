@@ -44,26 +44,26 @@ public class GuildBattleMessageBoxUIController : UIControllerBase
 		m_Toggle.onValueChanged.AddListener(OnToggleValueChanged);
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(int _1, string _1, bool _1)
+	public void RefreshView(int p1, string p2, bool p3)
 	{
-		if (_1)
+		if (p3)
 		{
 			m_Toggle.isOn = false;
 		}
-		m_contentTxt.text = _1;
-		ConfigDataGuildBattlePveLevelInfo configDataGuildBattlePveLevelInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelInfo(_1);
+		m_contentTxt.text = p2;
+		ConfigDataGuildBattlePveLevelInfo configDataGuildBattlePveLevelInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelInfo(p1);
 		m_sweepImg.sprite = AssetUtility.GetSprite(GuildBattleUtil.GetSweepCoinIconPath());
 		m_sweepCoinTxt.text = configDataGuildBattlePveLevelInfo.SuccessAddSweepCount.ToString();
 	}
 
-	private void OnToggleValueChanged(bool _1)
+	private void OnToggleValueChanged(bool p1)
 	{
-		IsToggleOn = _1;
+		IsToggleOn = p1;
 	}
 }

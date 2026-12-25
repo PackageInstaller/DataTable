@@ -45,9 +45,9 @@ public class BattleVoteRetreatUIController : UIControllerBase
 		m_statusList.Add(m_status1);
 		m_statusList.Add(m_status2);
 		m_statusList.Add(m_status3);
-		m_statusList.ForEach((CommonUIStateController commonUIStateController) =>
+		m_statusList.ForEach((CommonUIStateController p1) =>
 		{
-			commonUIStateController.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 		});
 	}
 
@@ -57,29 +57,29 @@ public class BattleVoteRetreatUIController : UIControllerBase
 		m_statusList.Clear();
 	}
 
-	public void UpdateInfo(TeamQuitVoteInfo _1, int _1)
+	public void UpdateInfo(TeamQuitVoteInfo p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		for (int i = 0; i < m_statusList.Count; i++)
 		{
-			m_statusList.get_Item(i).SetActiveSafely(_1 > i);
+			m_statusList.get_Item(i).SetActiveSafely(p2 > i);
 		}
-		for (int j = 0; j < _1 && m_statusList.Count > j; j++)
+		for (int j = 0; j < p2 && m_statusList.Count > j; j++)
 		{
 			CommonUIStateController commonUIStateController = m_statusList.get_Item(j);
-			if (_1.m_voteResults.Count > j)
+			if (p1.m_voteResults.Count > j)
 			{
-				UpdatePlayerStatus(commonUIStateController, _1.m_voteResults.get_Item(j).Value);
+				UpdatePlayerStatus(commonUIStateController, p1.m_voteResults.get_Item(j).Value);
 			}
 			else
 			{
 				commonUIStateController.SetToUIStateExtra("Wait");
 			}
 		}
-		if (!_1._0024sBb(BattleStaticVar.hostTeamControllerId))
+		if (!p1._0024xcb(BattleStaticVar.hostTeamControllerId))
 		{
 			m_bottomUIState.SetToUIStateExtra("ShowButtons");
 		}
@@ -89,33 +89,33 @@ public class BattleVoteRetreatUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateCountDownText(int _1)
+	public void UpdateCountDownText(int p1)
 	{
-		if (_1 < 0)
+		if (p1 < 0)
 		{
-			_1 = 0;
+			p1 = 0;
 		}
-		m_refuseTimeText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleVoteOfRefuseText), _1);
+		m_refuseTimeText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_BattleVoteOfRefuseText), p1);
 	}
 
-	public void UpdateVoteResult(bool _1)
+	public void UpdateVoteResult(bool p1)
 	{
-		m_bottomUIState.SetToUIStateExtra(_1 ? "QuitingBattle" : "BattleContinue");
+		m_bottomUIState.SetToUIStateExtra(p1 ? "QuitingBattle" : "BattleContinue");
 	}
 
-	private void UpdatePlayerStatus(CommonUIStateController _1, TeamVoteStatus _1)
+	private void UpdatePlayerStatus(CommonUIStateController p1, TeamVoteStatus p2)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case TeamVoteStatus.Favour:
-			_1.SetToUIStateExtra("Accept");
+			p1.SetToUIStateExtra("Accept");
 			break;
 		case TeamVoteStatus.Against:
 		case TeamVoteStatus.Abstentions:
-			_1.SetToUIStateExtra("Refuse");
+			p1.SetToUIStateExtra("Refuse");
 			break;
 		default:
-			_1.SetToUIStateExtra("Wait");
+			p1.SetToUIStateExtra("Wait");
 			break;
 		}
 	}

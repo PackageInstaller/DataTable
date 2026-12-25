@@ -2,7 +2,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorBufStoreValueBySkillFromMoveGrids(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufBase(_1, _1, _1, _1), IActorBufStoreValue
+public class ActorBufStoreValueBySkillFromMoveGrids(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufBase(p1, p2, p3, p4), IActorBufStoreValue
 {
 	protected readonly ActorBufStoreValue m_bufStoreValue = new ActorBufStoreValue();
 
@@ -18,51 +18,51 @@ public class ActorBufStoreValueBySkillFromMoveGrids(int _1, ConfigDataActorBufIn
 		}
 	}
 
-	public ActorBufStoreValue _0024NmC()
+	public ActorBufStoreValue _0024lnC()
 	{
 		return m_bufStoreValue;
 	}
 
-	public override void _0024SkC(ActorBufBase _1)
+	public override void _0024qlC(ActorBufBase p1)
 	{
-		base._0024SkC(_1);
-		if (_1 is ActorBufStoreValueBySkillFromMoveGrids actorBufStoreValueBySkillFromMoveGrids)
+		base._0024qlC(p1);
+		if (p1 is ActorBufStoreValueBySkillFromMoveGrids actorBufStoreValueBySkillFromMoveGrids)
 		{
-			m_bufStoreValue._0024Ys(actorBufStoreValueBySkillFromMoveGrids._0024NmC());
+			m_bufStoreValue._0024Zs(actorBufStoreValueBySkillFromMoveGrids._0024lnC());
 		}
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
-		_0024mS();
+		base._0024glC(p1);
+		_0024nS();
 	}
 
-	public override void _0024CKC(BattleActorChar _1)
+	public override void _0024aLC(BattleActorChar p1)
 	{
-		base._0024CKC(_1);
-		_0024LS();
+		base._0024aLC(p1);
+		_0024MS();
 	}
 
-	protected int _0024lS()
+	protected int _0024mS()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected void _0024LS()
+	protected void _0024MS()
 	{
-		ActorBufBase actorBufBase = m_owner._0024mgC(_0024lS());
+		ActorBufBase actorBufBase = m_owner._0024ihC(_0024mS());
 		if (actorBufBase != null)
 		{
-			m_owner._0024rab(m_owner, actorBufBase, _0024NmC());
+			m_owner._0024VAb(m_owner, actorBufBase, _0024lnC());
 		}
 	}
 
-	protected void _0024mS()
+	protected void _0024nS()
 	{
 		if (m_srcActorChar != null)
 		{
-			int moveGrid = m_srcActorChar._0024EjC();
+			int moveGrid = m_srcActorChar._0024AkC();
 			MoveGrid = moveGrid;
 		}
 	}

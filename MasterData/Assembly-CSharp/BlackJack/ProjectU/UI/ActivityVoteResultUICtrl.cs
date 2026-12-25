@@ -48,25 +48,25 @@ public class ActivityVoteResultUICtrl : UIControllerBase
 		m_itemCtrls[3] = m_item04.AddPrefabController<ActivityVoteResultItemUICtrl>();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1, List<KeyValuePair<int, int>> _1)
+	public void UpdateView(int p1, List<KeyValuePair<int, int>> p2)
 	{
-		ConfigDataVoteEntryInfo configDataVoteEntryInfo = ConfigDataLoader.Instance.GetConfigDataVoteEntryInfo(_1);
-		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
-		StringTableId stringTableId = ((configDataVoteEntryInfo.VoteEndTimeDT > dateTime) ? StringTableId.StringTableId_VoteTimeTip1 : StringTableId.StringTableId_VoteTimeTip2);
-		m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(stringTableId));
+		ConfigDataVoteEntryInfo configDataVoteEntryInfo = ConfigDataLoader.Instance.GetConfigDataVoteEntryInfo(p1);
+		DateTime dateTime = GameStaticVar.gamePlayer._0024PUd();
+		StringTableId p3 = ((configDataVoteEntryInfo.VoteEndTimeDT > dateTime) ? StringTableId.StringTableId_VoteTimeTip1 : StringTableId.StringTableId_VoteTimeTip2);
+		m_timeText.SetTextSafely(ConfigDataUtils._0024thb(p3));
 		int num = 0;
 		int num2 = 0;
-		foreach (KeyValuePair<int, int> item in _1)
+		foreach (KeyValuePair<int, int> item in p2)
 		{
 			num2 += item.Value;
 		}
-		foreach (KeyValuePair<int, int> item2 in _1)
+		foreach (KeyValuePair<int, int> item2 in p2)
 		{
 			if (num >= m_itemCtrls.Length)
 			{

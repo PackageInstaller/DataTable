@@ -36,36 +36,36 @@ public class ChasmInformationUIController : ChasmNodeBaseUIController
 		RepeatedField<int> nodeParam = m_nodeConfig.NodeParam;
 		int num = 0;
 		int num2 = 0;
-		int  = 0;
+		int p = 0;
 		for (int i = 0; i < nodeParam.Count; i++)
 		{
 			IChasmNodeBase nodeInfo2 = ChasmUIUtil.GetNodeInfo(nodeParam.get_Item(i));
 			if (nodeInfo2 != null)
 			{
-				num += (nodeInfo2._0024Shd() ? 1 : 0);
-				num2 = ((num2 <= 0 && ChasmUIUtil.CanNodeGetReward(nodeInfo2._0024shd(), out )) ? nodeInfo2._0024shd() : num2);
+				num += (nodeInfo2._0024Uid() ? 1 : 0);
+				num2 = ((num2 <= 0 && ChasmUIUtil.CanNodeGetReward(nodeInfo2._0024uid(), out p)) ? nodeInfo2._0024uid() : num2);
 			}
 		}
 		m_taskNumTxt.text = $"（{num}/{nodeParam.Count}）";
 		CommonUIStateController ctrlState = m_ctrlState;
-		string text;
+		string p2;
 		if (num2 > 0)
 		{
-			text = "CanGet";
+			p2 = "CanGet";
 		}
 		else
 		{
-			text = (nodeInfo._0024Shd() ? "Open" : "NotOpen");
+			p2 = (nodeInfo._0024Uid() ? "Open" : "NotOpen");
 		}
-		ctrlState.SetToUIStateExtra(text);
+		ctrlState.SetToUIStateExtra(p2);
 		ConfigDataChasmNodeInfo configDataChasmNodeInfo = ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(num2);
 		if (configDataChasmNodeInfo != null)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataChasmNodeInfo.DropId, out var _2);
-			if (_2 != null && _2.Count > 0)
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataChasmNodeInfo.DropId, out var p3);
+			if (p3 != null && p3.Count > 0)
 			{
-				m_rewardIcon.sprite = AssetUtility.GetSprite(_2.get_Item(0).ItemConfig.ItemIcon);
-				m_rewardNumTxt.text = _2.get_Item(0).m_count.ToString();
+				m_rewardIcon.sprite = AssetUtility.GetSprite(p3.get_Item(0).ItemConfig.ItemIcon);
+				m_rewardNumTxt.text = p3.get_Item(0).m_count.ToString();
 			}
 		}
 	}

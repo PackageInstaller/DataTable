@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IQualityInterface
 {
-	void ChangeQuality(int _1);
+	void ChangeQuality(int p1);
 
 	void RegisterQualityChange();
 

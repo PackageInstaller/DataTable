@@ -5,53 +5,53 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorBasic
 {
-	void _0024dld(int _1, GameFunctionType _1);
+	void _0024fmd(int p1, GameFunctionType p2);
 
-	int _0024Dld();
+	int _0024Fmd();
 
-	void _0024eld(int _1);
+	void _0024gmd(int p1);
 
-	void _0024Eld(GameFunctionType _1);
+	void _0024Gmd(GameFunctionType p1);
 
-	void _0024fld(int _1, GameFunctionType _1);
+	void _0024hmd(int p1, GameFunctionType p2);
 
-	bool _0024Fld();
+	bool _0024Hmd();
 
-	bool _0024gld(out int _1);
+	bool _0024imd(out int p1);
 
-	bool _0024Gld(out int _1);
+	bool _0024Imd(out int p1);
 
-	ItemInfo _0024hld();
+	ItemInfo _0024jmd();
 
-	ItemInfo _0024Hld();
+	ItemInfo _0024Jmd();
 
-	bool _0024ild(int _1);
+	bool _0024kmd(int p1);
 
-	bool _0024Ild(List<BagItem> _1);
+	bool _0024Kmd(List<BagItem> p1);
 
-	bool _0024jld(ItemType _1, int _1, int _1);
+	bool _0024lmd(ItemType p1, int p2, int p3);
 
-	int _0024Jld();
+	int _0024Lmd();
 
-	bool _0024kld(out int _1);
+	bool _0024mmd(out int p1);
 
-	bool _0024Kld(int _1, out int _1);
+	bool _0024Mmd(int p1, out int p2);
 
-	bool _0024lld(int _1, out int _1);
+	bool _0024nmd(int p1, out int p2);
 
-	HashSet<int> _0024Lld();
+	HashSet<int> _0024Nmd();
 
-	void _0024mld(int _1);
+	void _0024omd(int p1);
 
-	void _0024Mld(int _1);
+	void _0024Omd(int p1);
 
-	HashSet<int> _0024nld();
+	HashSet<int> _0024pmd();
 
-	bool _0024Nld(int _1, out int _1);
+	bool _0024Pmd(int p1, out int p2);
 
-	bool _0024old(int _1, out int _1);
+	bool _0024qmd(int p1, out int p2);
 
-	ConfigDataCharacterInfo _0024Old();
+	ConfigDataCharacterInfo _0024Qmd();
 
-	void _0024pld();
+	void _0024rmd();
 }

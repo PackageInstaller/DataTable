@@ -15,8 +15,8 @@ public class ActionProcessTerrainEffect : ActionProcess
 
 	public float m_delayEndTime;
 
-	public ActionProcessTerrainEffect(int _1)
-		: base(_1)
+	public ActionProcessTerrainEffect(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_TerrainEffect;
 	}

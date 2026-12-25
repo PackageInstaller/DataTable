@@ -381,31 +381,31 @@ public sealed class ConfigDataCreateLifeLevelInfo : IMessage<ConfigDataCreateLif
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCreateLifeLevelInfo(ConfigDataCreateLifeLevelInfo _1)
+	public ConfigDataCreateLifeLevelInfo(ConfigDataCreateLifeLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		PreLevel_ = _1.PreLevel_;
-		EnergySuccess_ = _1.EnergySuccess_;
-		EnergyFail_ = _1.EnergyFail_;
-		TeamRetreatEnergy_ = _1.TeamRetreatEnergy_;
-		MonsterLevel_ = _1.MonsterLevel_;
-		HardDesc_ = _1.HardDesc_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		TeamBattleSceneId_ = _1.TeamBattleSceneId_;
-		Buff_ = _1.Buff_.Clone();
-		PlayerExp_ = _1.PlayerExp_;
-		CharExp_ = _1.CharExp_;
-		Gold_ = _1.Gold_;
-		DropId_ = _1.DropId_;
-		DailyDropId_ = _1.DailyDropId_;
-		FirstRewardDropId_ = _1.FirstRewardDropId_;
-		TeamPlusDropId_ = _1.TeamPlusDropId_;
-		SweepPlusDropId_ = _1.SweepPlusDropId_;
-		NoviceSpeedReward_ = _1.NoviceSpeedReward_;
-		Strategy_ = _1.Strategy_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		PreLevel_ = p1.PreLevel_;
+		EnergySuccess_ = p1.EnergySuccess_;
+		EnergyFail_ = p1.EnergyFail_;
+		TeamRetreatEnergy_ = p1.TeamRetreatEnergy_;
+		MonsterLevel_ = p1.MonsterLevel_;
+		HardDesc_ = p1.HardDesc_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		TeamBattleSceneId_ = p1.TeamBattleSceneId_;
+		Buff_ = p1.Buff_.Clone();
+		PlayerExp_ = p1.PlayerExp_;
+		CharExp_ = p1.CharExp_;
+		Gold_ = p1.Gold_;
+		DropId_ = p1.DropId_;
+		DailyDropId_ = p1.DailyDropId_;
+		FirstRewardDropId_ = p1.FirstRewardDropId_;
+		TeamPlusDropId_ = p1.TeamPlusDropId_;
+		SweepPlusDropId_ = p1.SweepPlusDropId_;
+		NoviceSpeedReward_ = p1.NoviceSpeedReward_;
+		Strategy_ = p1.Strategy_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -415,107 +415,107 @@ public sealed class ConfigDataCreateLifeLevelInfo : IMessage<ConfigDataCreateLif
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCreateLifeLevelInfo);
+		return Equals(p1 as ConfigDataCreateLifeLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCreateLifeLevelInfo _1)
+	public bool Equals(ConfigDataCreateLifeLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (PreLevel != _1.PreLevel)
+		if (PreLevel != p1.PreLevel)
 		{
 			return false;
 		}
-		if (EnergySuccess != _1.EnergySuccess)
+		if (EnergySuccess != p1.EnergySuccess)
 		{
 			return false;
 		}
-		if (EnergyFail != _1.EnergyFail)
+		if (EnergyFail != p1.EnergyFail)
 		{
 			return false;
 		}
-		if (TeamRetreatEnergy != _1.TeamRetreatEnergy)
+		if (TeamRetreatEnergy != p1.TeamRetreatEnergy)
 		{
 			return false;
 		}
-		if (MonsterLevel != _1.MonsterLevel)
+		if (MonsterLevel != p1.MonsterLevel)
 		{
 			return false;
 		}
-		if (HardDesc != _1.HardDesc)
+		if (HardDesc != p1.HardDesc)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (TeamBattleSceneId != _1.TeamBattleSceneId)
+		if (TeamBattleSceneId != p1.TeamBattleSceneId)
 		{
 			return false;
 		}
-		if (!Buff_.Equals(_1.Buff_))
+		if (!Buff_.Equals(p1.Buff_))
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (CharExp != _1.CharExp)
+		if (CharExp != p1.CharExp)
 		{
 			return false;
 		}
-		if (Gold != _1.Gold)
+		if (Gold != p1.Gold)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		if (DailyDropId != _1.DailyDropId)
+		if (DailyDropId != p1.DailyDropId)
 		{
 			return false;
 		}
-		if (FirstRewardDropId != _1.FirstRewardDropId)
+		if (FirstRewardDropId != p1.FirstRewardDropId)
 		{
 			return false;
 		}
-		if (TeamPlusDropId != _1.TeamPlusDropId)
+		if (TeamPlusDropId != p1.TeamPlusDropId)
 		{
 			return false;
 		}
-		if (SweepPlusDropId != _1.SweepPlusDropId)
+		if (SweepPlusDropId != p1.SweepPlusDropId)
 		{
 			return false;
 		}
-		if (NoviceSpeedReward != _1.NoviceSpeedReward)
+		if (NoviceSpeedReward != p1.NoviceSpeedReward)
 		{
 			return false;
 		}
-		if (Strategy != _1.Strategy)
+		if (Strategy != p1.Strategy)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -617,112 +617,112 @@ public sealed class ConfigDataCreateLifeLevelInfo : IMessage<ConfigDataCreateLif
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (PreLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PreLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PreLevel);
 		}
 		if (EnergySuccess != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EnergySuccess);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EnergySuccess);
 		}
 		if (EnergyFail != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(EnergyFail);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(EnergyFail);
 		}
 		if (TeamRetreatEnergy != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(TeamRetreatEnergy);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(TeamRetreatEnergy);
 		}
 		if (MonsterLevel != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(MonsterLevel);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(MonsterLevel);
 		}
 		if (HardDesc.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(HardDesc);
+			p1.WriteRawTag(74);
+			p1.WriteString(HardDesc);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (TeamBattleSceneId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(TeamBattleSceneId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(TeamBattleSceneId);
 		}
-		Buff_.WriteTo(_1, _repeated_Buff_codec);
+		Buff_.WriteTo(p1, _repeated_Buff_codec);
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(PlayerExp);
 		}
 		if (CharExp != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(CharExp);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(CharExp);
 		}
 		if (Gold != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(Gold);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(Gold);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(DropId);
 		}
 		if (DailyDropId != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(DailyDropId);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(DailyDropId);
 		}
 		if (FirstRewardDropId != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(FirstRewardDropId);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(FirstRewardDropId);
 		}
 		if (TeamPlusDropId != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(TeamPlusDropId);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(TeamPlusDropId);
 		}
 		if (SweepPlusDropId != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(SweepPlusDropId);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(SweepPlusDropId);
 		}
 		if (NoviceSpeedReward != 0)
 		{
-			_1.WriteRawTag(168, 1);
-			_1.WriteInt32(NoviceSpeedReward);
+			p1.WriteRawTag(168, 1);
+			p1.WriteInt32(NoviceSpeedReward);
 		}
 		if (Strategy.Length != 0)
 		{
-			_1.WriteRawTag(178, 1);
-			_1.WriteString(Strategy);
+			p1.WriteRawTag(178, 1);
+			p1.WriteString(Strategy);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -819,56 +819,56 @@ public sealed class ConfigDataCreateLifeLevelInfo : IMessage<ConfigDataCreateLif
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCreateLifeLevelInfo _1)
+	public void MergeFrom(ConfigDataCreateLifeLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
-		if (_1.PreLevel != 0)
+		if (p1.PreLevel != 0)
 		{
-			PreLevel = _1.PreLevel;
+			PreLevel = p1.PreLevel;
 		}
-		if (_1.EnergySuccess != 0)
+		if (p1.EnergySuccess != 0)
 		{
-			EnergySuccess = _1.EnergySuccess;
+			EnergySuccess = p1.EnergySuccess;
 		}
-		if (_1.EnergyFail != 0)
+		if (p1.EnergyFail != 0)
 		{
-			EnergyFail = _1.EnergyFail;
+			EnergyFail = p1.EnergyFail;
 		}
-		if (_1.TeamRetreatEnergy != 0)
+		if (p1.TeamRetreatEnergy != 0)
 		{
-			TeamRetreatEnergy = _1.TeamRetreatEnergy;
+			TeamRetreatEnergy = p1.TeamRetreatEnergy;
 		}
-		if (_1.MonsterLevel != 0)
+		if (p1.MonsterLevel != 0)
 		{
-			MonsterLevel = _1.MonsterLevel;
+			MonsterLevel = p1.MonsterLevel;
 		}
-		if (_1.HardDesc.Length != 0)
+		if (p1.HardDesc.Length != 0)
 		{
-			HardDesc = _1.HardDesc;
+			HardDesc = p1.HardDesc;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.TeamBattleSceneId != 0)
+		if (p1.TeamBattleSceneId != 0)
 		{
-			TeamBattleSceneId = _1.TeamBattleSceneId;
+			TeamBattleSceneId = p1.TeamBattleSceneId;
 		}
 		if (Buff_ == CommonFields.DefaultInts)
 		{
 			Buff_ = CommonFields.TempInts;
-			Buff_.Add(_1.Buff_);
+			Buff_.Add(p1.Buff_);
 			if (Buff_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -880,98 +880,98 @@ public sealed class ConfigDataCreateLifeLevelInfo : IMessage<ConfigDataCreateLif
 		}
 		else
 		{
-			Buff_.Add(_1.Buff_);
+			Buff_.Add(p1.Buff_);
 		}
-		if (_1.PlayerExp != 0)
+		if (p1.PlayerExp != 0)
 		{
-			PlayerExp = _1.PlayerExp;
+			PlayerExp = p1.PlayerExp;
 		}
-		if (_1.CharExp != 0)
+		if (p1.CharExp != 0)
 		{
-			CharExp = _1.CharExp;
+			CharExp = p1.CharExp;
 		}
-		if (_1.Gold != 0)
+		if (p1.Gold != 0)
 		{
-			Gold = _1.Gold;
+			Gold = p1.Gold;
 		}
-		if (_1.DropId != 0)
+		if (p1.DropId != 0)
 		{
-			DropId = _1.DropId;
+			DropId = p1.DropId;
 		}
-		if (_1.DailyDropId != 0)
+		if (p1.DailyDropId != 0)
 		{
-			DailyDropId = _1.DailyDropId;
+			DailyDropId = p1.DailyDropId;
 		}
-		if (_1.FirstRewardDropId != 0)
+		if (p1.FirstRewardDropId != 0)
 		{
-			FirstRewardDropId = _1.FirstRewardDropId;
+			FirstRewardDropId = p1.FirstRewardDropId;
 		}
-		if (_1.TeamPlusDropId != 0)
+		if (p1.TeamPlusDropId != 0)
 		{
-			TeamPlusDropId = _1.TeamPlusDropId;
+			TeamPlusDropId = p1.TeamPlusDropId;
 		}
-		if (_1.SweepPlusDropId != 0)
+		if (p1.SweepPlusDropId != 0)
 		{
-			SweepPlusDropId = _1.SweepPlusDropId;
+			SweepPlusDropId = p1.SweepPlusDropId;
 		}
-		if (_1.NoviceSpeedReward != 0)
+		if (p1.NoviceSpeedReward != 0)
 		{
-			NoviceSpeedReward = _1.NoviceSpeedReward;
+			NoviceSpeedReward = p1.NoviceSpeedReward;
 		}
-		if (_1.Strategy.Length != 0)
+		if (p1.Strategy.Length != 0)
 		{
-			Strategy = _1.Strategy;
+			Strategy = p1.Strategy;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				PreLevel = _1.ReadInt32();
+				PreLevel = p1.ReadInt32();
 				break;
 			case 40u:
-				EnergySuccess = _1.ReadInt32();
+				EnergySuccess = p1.ReadInt32();
 				break;
 			case 48u:
-				EnergyFail = _1.ReadInt32();
+				EnergyFail = p1.ReadInt32();
 				break;
 			case 56u:
-				TeamRetreatEnergy = _1.ReadInt32();
+				TeamRetreatEnergy = p1.ReadInt32();
 				break;
 			case 64u:
-				MonsterLevel = _1.ReadInt32();
+				MonsterLevel = p1.ReadInt32();
 				break;
 			case 74u:
-				HardDesc = string.Intern(_1.ReadString());
+				HardDesc = string.Intern(p1.ReadString());
 				break;
 			case 80u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 88u:
-				TeamBattleSceneId = _1.ReadInt32();
+				TeamBattleSceneId = p1.ReadInt32();
 				break;
 			case 96u:
 			case 98u:
 				if (Buff_ == CommonFields.DefaultInts)
 				{
 					Buff_ = CommonFields.TempInts;
-					Buff_.AddEntriesFrom(_1, _repeated_Buff_codec);
+					Buff_.AddEntriesFrom(p1, _repeated_Buff_codec);
 					if (Buff_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -983,38 +983,38 @@ public sealed class ConfigDataCreateLifeLevelInfo : IMessage<ConfigDataCreateLif
 				}
 				else
 				{
-					Buff_.AddEntriesFrom(_1, _repeated_Buff_codec);
+					Buff_.AddEntriesFrom(p1, _repeated_Buff_codec);
 				}
 				break;
 			case 104u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 112u:
-				CharExp = _1.ReadInt32();
+				CharExp = p1.ReadInt32();
 				break;
 			case 120u:
-				Gold = _1.ReadInt32();
+				Gold = p1.ReadInt32();
 				break;
 			case 128u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			case 136u:
-				DailyDropId = _1.ReadInt32();
+				DailyDropId = p1.ReadInt32();
 				break;
 			case 144u:
-				FirstRewardDropId = _1.ReadInt32();
+				FirstRewardDropId = p1.ReadInt32();
 				break;
 			case 152u:
-				TeamPlusDropId = _1.ReadInt32();
+				TeamPlusDropId = p1.ReadInt32();
 				break;
 			case 160u:
-				SweepPlusDropId = _1.ReadInt32();
+				SweepPlusDropId = p1.ReadInt32();
 				break;
 			case 168u:
-				NoviceSpeedReward = _1.ReadInt32();
+				NoviceSpeedReward = p1.ReadInt32();
 				break;
 			case 178u:
-				Strategy = string.Intern(_1.ReadString());
+				Strategy = string.Intern(p1.ReadString());
 				break;
 			}
 		}

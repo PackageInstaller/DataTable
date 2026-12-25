@@ -19,46 +19,46 @@ public static class TaiWuXiShuaiCricketSpineUtility
 
 		public string SkeletonHash { get; private set; }
 
-		public SpineDataParser(SkeletonData _1)
+		public SpineDataParser(SkeletonData p1)
 		{
-			Rebuild(_1);
+			Rebuild(p1);
 		}
 
-		public void Rebuild(SkeletonData _1)
+		public void Rebuild(SkeletonData p1)
 		{
-			SkeletonHash = _1.Hash;
+			SkeletonHash = p1.Hash;
 			m_skinAttachmentMap.Clear();
 			for (int i = 0; i < m_slotNames.Length; i++)
 			{
-				SlotData slotData = _1.FindSlot(m_slotNames[i]);
+				SlotData slotData = p1.FindSlot(m_slotNames[i]);
 				m_slotTypeToIndexMap[i] = slotData?.Index ?? (-1);
 			}
 		}
 
-		public void SetDisplay(int _1, Skeleton _1, Skin _1, bool _1)
+		public void SetDisplay(int p1, Skeleton p2, Skin p3, bool p4)
 		{
-			if (!m_skinAttachmentMap.TryGetValue(_1, out var value))
+			if (!m_skinAttachmentMap.TryGetValue(p3, out var value))
 			{
-				value = new AttachmentDataParser(_1);
-				m_skinAttachmentMap.Add(_1, value);
+				value = new AttachmentDataParser(p3);
+				m_skinAttachmentMap.Add(p3, value);
 			}
 			m_showDefaultSlots.Clear();
-			_1.SetSlotsToSetupPose();
-			Slot[] items = _1.Slots.Items;
+			p2.SetSlotsToSetupPose();
+			Slot[] items = p2.Slots.Items;
 			for (int i = 0; i < m_slotNames.Length; i++)
 			{
 				int num = m_slotTypeToIndexMap[i];
-				if (num < 0 || num >= _1.Slots.Count)
+				if (num < 0 || num >= p2.Slots.Count)
 				{
 					continue;
 				}
 				string text = m_slotNames[i];
 				bool flag = true;
 				bool flag2;
-				if (!(flag2 = value.TryGetAttachment(num, _1, out var _2)))
+				if (!(flag2 = value.TryGetAttachment(num, p1, out var p5)))
 				{
 					flag = !m_optionalSlots.Contains(text);
-					if (value.TryGetAttachment(num, -1, out _2))
+					if (value.TryGetAttachment(num, -1, out p5))
 					{
 						flag2 = true;
 						m_showDefaultSlots.Add(text);
@@ -75,11 +75,11 @@ public static class TaiWuXiShuaiCricketSpineUtility
 				}
 				if (flag2)
 				{
-					_1.SetAttachment(text, _2);
+					p2.SetAttachment(text, p5);
 				}
 				if (m_hideOtherSlots.TryGetValue(text, out var value3))
 				{
-					Slot slot = _1.FindSlot(value3);
+					Slot slot = p2.FindSlot(value3);
 					if (slot != null)
 					{
 						slot.A = 0f;
@@ -87,10 +87,10 @@ public static class TaiWuXiShuaiCricketSpineUtility
 					m_showDefaultSlots.Remove(value3);
 				}
 			}
-			Slot slot2 = _1.FindSlot("Cercus_m");
+			Slot slot2 = p2.FindSlot("Cercus_m");
 			if (slot2 != null)
 			{
-				slot2.A = (_1 ? 1f : 0f);
+				slot2.A = (p4 ? 1f : 0f);
 			}
 		}
 	}
@@ -99,16 +99,16 @@ public static class TaiWuXiShuaiCricketSpineUtility
 	{
 		private readonly Dictionary<int, string> m_attachmentIdToNameMap = new Dictionary<int, string>();
 
-		public AttachmentDataParser(Skin _1)
+		public AttachmentDataParser(Skin p1)
 		{
-			foreach (Skin.SkinEntry attachment in _1.GetAttachments())
+			foreach (Skin.SkinEntry attachment in p1.GetAttachments())
 			{
 				string name = attachment.Name;
 				if (!string.IsNullOrEmpty(name))
 				{
-					if (TryGetAttachmentTemplateId(name, out var _2))
+					if (TryGetAttachmentTemplateId(name, out var p2))
 					{
-						m_attachmentIdToNameMap.set_Item(GetAttachmentKey(attachment.SlotIndex, _2), name);
+						m_attachmentIdToNameMap.set_Item(GetAttachmentKey(attachment.SlotIndex, p2), name);
 					}
 					else if (name.get_Chars(name.Length - 1) == 'c')
 					{
@@ -118,9 +118,9 @@ public static class TaiWuXiShuaiCricketSpineUtility
 			}
 		}
 
-		public bool TryGetAttachment(int _1, int _1, out string _1)
+		public bool TryGetAttachment(int p1, int p2, out string p3)
 		{
-			return m_attachmentIdToNameMap.TryGetValue(GetAttachmentKey(_1, _1), out _1);
+			return m_attachmentIdToNameMap.TryGetValue(GetAttachmentKey(p1, p2), out p3);
 		}
 	}
 
@@ -163,15 +163,15 @@ public static class TaiWuXiShuaiCricketSpineUtility
 
 	private static readonly Dictionary<SkeletonData, SpineDataParser> m_spineDataParsers = new Dictionary<SkeletonData, SpineDataParser>();
 
-	public static bool TrySetDisplay(SkeletonGraphic _1, TaiWuXiShuaiCricketType _1, int _1, int _1, int _1, bool _1, out Color _1)
+	public static bool TrySetDisplay(SkeletonGraphic p1, TaiWuXiShuaiCricketType p2, int p3, int p4, int p5, bool p6, out Color p7)
 	{
-		_1 = Color.white;
-		if (_1 == null || !TryGetDisplayInfo(_1, _1, _1, _1, out var _2, out _1))
+		p7 = Color.white;
+		if (p1 == null || !TryGetDisplayInfo(p2, p3, p4, p5, out var p8, out p7))
 		{
 			return false;
 		}
-		_1.Initialize(overwrite: false);
-		Skeleton skeleton = _1.Skeleton;
+		p1.Initialize(overwrite: false);
+		Skeleton skeleton = p1.Skeleton;
 		if (skeleton == null || skeleton.Data == null)
 		{
 			return false;
@@ -190,89 +190,89 @@ public static class TaiWuXiShuaiCricketSpineUtility
 		{
 			value.Rebuild(skeleton.Data);
 		}
-		value.SetDisplay(_2, skeleton, defaultSkin, _1);
-		_1.SetVerticesDirty();
+		value.SetDisplay(p8, skeleton, defaultSkin, p6);
+		p1.SetVerticesDirty();
 		return true;
 	}
 
-	private static bool TryGetDisplayInfo(TaiWuXiShuaiCricketType _1, int _1, int _1, int _1, out int _1, out Color _1)
+	private static bool TryGetDisplayInfo(TaiWuXiShuaiCricketType p1, int p2, int p3, int p4, out int p5, out Color p6)
 	{
-		_1 = 0;
-		_1 = Color.white;
-		switch (_1)
+		p5 = 0;
+		p6 = Color.white;
+		switch (p1)
 		{
 		case TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal:
 		{
-			ConfigDataTaiWuXiShuaiCricketNormalColorInfo configDataTaiWuXiShuaiCricketNormalColorInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataTaiWuXiShuaiCricketNormalColorInfo(_1);
+			ConfigDataTaiWuXiShuaiCricketNormalColorInfo configDataTaiWuXiShuaiCricketNormalColorInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataTaiWuXiShuaiCricketNormalColorInfo(p2);
 			if (configDataTaiWuXiShuaiCricketNormalColorInfo == null)
 			{
 				return false;
 			}
-			if (_1 <= 0)
+			if (p3 <= 0)
 			{
 				return false;
 			}
-			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataTaiWuXiShuaiCricketPartInfo(_1) == null)
+			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataTaiWuXiShuaiCricketPartInfo(p3) == null)
 			{
 				return false;
 			}
-			_1 = _1;
-			TryParseColor(configDataTaiWuXiShuaiCricketNormalColorInfo.DisplayColor, out _1);
+			p5 = p3;
+			TryParseColor(configDataTaiWuXiShuaiCricketNormalColorInfo.DisplayColor, out p6);
 			break;
 		}
 		case TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_TrueColor:
-			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataTaiWuXiShuaiTrueColorCricketInfo(_1) == null)
+			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataTaiWuXiShuaiTrueColorCricketInfo(p4) == null)
 			{
 				return false;
 			}
-			_1 = _1;
+			p5 = p4;
 			break;
 		case TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Rare:
-			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataTaiWuXiShuaiRareCricketInfo(_1) == null)
+			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataTaiWuXiShuaiRareCricketInfo(p4) == null)
 			{
 				return false;
 			}
-			_1 = _1;
+			p5 = p4;
 			break;
 		default:
 			return false;
 		}
-		return _1 > 0;
+		return p5 > 0;
 	}
 
-	private static bool TryParseColor(string _1, out Color _1)
+	private static bool TryParseColor(string p1, out Color p2)
 	{
-		_1 = Color.white;
-		if (string.IsNullOrEmpty(_1))
+		p2 = Color.white;
+		if (string.IsNullOrEmpty(p1))
 		{
 			return false;
 		}
-		return ColorUtility.TryParseHtmlString((_1.get_Chars(0) == '#') ? _1 : ("#" + _1), out _1);
+		return ColorUtility.TryParseHtmlString((p1.get_Chars(0) == '#') ? p1 : ("#" + p1), out p2);
 	}
 
-	private static int GetAttachmentKey(int _1, int _1)
+	private static int GetAttachmentKey(int p1, int p2)
 	{
-		return _1 * 1000 + _1;
+		return p1 * 1000 + p2;
 	}
 
-	private static bool TryGetAttachmentTemplateId(string _1, out int _1)
+	private static bool TryGetAttachmentTemplateId(string p1, out int p2)
 	{
-		_1 = 0;
-		int num = _1.Length - 1;
-		while (num >= 0 && (_1.get_Chars(num) == '_' || char.IsDigit(_1.get_Chars(num))))
+		p2 = 0;
+		int num = p1.Length - 1;
+		while (num >= 0 && (p1.get_Chars(num) == '_' || char.IsDigit(p1.get_Chars(num))))
 		{
 			num--;
 		}
-		for (num++; num < _1.Length && _1.get_Chars(num) == '_'; num++)
+		for (num++; num < p1.Length && p1.get_Chars(num) == '_'; num++)
 		{
 		}
 		int i;
-		for (i = num; i < _1.Length && char.IsDigit(_1.get_Chars(i)); i++)
+		for (i = num; i < p1.Length && char.IsDigit(p1.get_Chars(i)); i++)
 		{
 		}
 		if (i > num)
 		{
-			return int.TryParse(_1.Substring(num, i - num), out _1);
+			return int.TryParse(p1.Substring(num, i - num), out p2);
 		}
 		return false;
 	}

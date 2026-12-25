@@ -93,7 +93,7 @@ public class RelicBattleMainUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<RelicBattleLevelItemUIController>(m_levelItemObj);
 		m_levelPool.Setup(m_levelItemObj, m_levelItemRoot);
-		m_levelItemObj.SetActiveSafely(_1: false);
+		m_levelItemObj.SetActiveSafely(p2: false);
 		m_rankItemList.Clear();
 		foreach (GameObject child in m_rankRoot.GetChildren())
 		{
@@ -109,93 +109,93 @@ public class RelicBattleMainUIController : UIControllerBase
 		m_currencyCtrl.Init(0, null);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, int _1, int _1, List<int> _1, bool _1)
+	public void UpdatePanel(int p1, int p2, int p3, List<int> p4, bool p5)
 	{
-		m_entryId = _1;
+		m_entryId = p1;
 		m_currencyCtrl.Refresh();
-		UpdateTime(_1);
-		UpdateLevelList(_1, _1);
-		UpdateDifficulty(_1);
-		UpdateRelicInfo(_1);
+		UpdateTime(p2);
+		UpdateLevelList(p4, p5);
+		UpdateDifficulty(p3);
+		UpdateRelicInfo(p3);
 		ConfigDataRelicBattleEntryInfo configDataRelicBattleEntryInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(m_entryId);
 		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorTypeInfo((int)configDataRelicBattleEntryInfo.ESType);
 		m_chuanGongObj.SetActiveSafely(configDataEquipSeparatorTypeInfo != null && configDataEquipSeparatorTypeInfo.CharKongFu > 0);
 	}
 
-	public void UpdateLevelList(List<int> _1, bool _1)
+	public void UpdateLevelList(List<int> p1, bool p2)
 	{
 		m_levelPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			bool _2 = false;
-			RelicBattleLevelItemUIController relicBattleLevelItemUIController = m_levelPool.Allocate(out _2);
-			if (_2)
+			bool p3 = false;
+			RelicBattleLevelItemUIController relicBattleLevelItemUIController = m_levelPool.Allocate(out p3);
+			if (p3)
 			{
 				relicBattleLevelItemUIController.Init();
 				relicBattleLevelItemUIController.EventOnButtonClick += OnLevelItemClick;
 			}
 			relicBattleLevelItemUIController.UpdateItem(m_entryId, item);
 		}
-		if (_1)
+		if (p2)
 		{
 			m_levelItemRoot.transform.localPosition = Vector3.zero;
 		}
 	}
 
-	public void InitRankList(int _1, List<RankingListType> _1)
+	public void InitRankList(int p1, List<RankingListType> p2)
 	{
 		int num = 0;
 		foreach (RelicBattleMainRankItemUIController rankItem in m_rankItemList)
 		{
-			if (num < _1.Count)
+			if (num < p2.Count)
 			{
-				rankItem.SetActiveSafely(_1: true);
-				rankItem.InitItem(_1.get_Item(num), _1);
+				rankItem.SetActiveSafely(p2: true);
+				rankItem.InitItem(p2.get_Item(num), p1);
 			}
 			else
 			{
-				rankItem.SetActiveSafely(_1: false);
-				rankItem.InitItem(RankingListType.RankingListType_None, _1);
+				rankItem.SetActiveSafely(p2: false);
+				rankItem.InitItem(RankingListType.RankingListType_None, p1);
 			}
 			num++;
 		}
 	}
 
-	public void UpdateRankItem(RankingListType _1, int _1, RelicBattleCompletedInfo _1)
+	public void UpdateRankItem(RankingListType p1, int p2, RelicBattleCompletedInfo p3)
 	{
 		foreach (RelicBattleMainRankItemUIController rankItem in m_rankItemList)
 		{
-			if (rankItem.RankType == _1 && rankItem.Param == _1)
+			if (rankItem.RankType == p1 && rankItem.Param == p2)
 			{
-				rankItem.UpdateItem(_1);
+				rankItem.UpdateItem(p3);
 			}
 		}
 	}
 
-	private void UpdateDifficulty(int _1)
+	private void UpdateDifficulty(int p1)
 	{
-		int num = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(m_entryId).Difficuties.IndexOf(_1);
-		string text = "Normal";
+		int num = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(m_entryId).Difficuties.IndexOf(p1);
+		string p2 = "Normal";
 		if (num == 1)
 		{
-			text = "Hard";
+			p2 = "Hard";
 		}
 		else if (num >= 2)
 		{
-			text = "Challenge";
+			p2 = "Challenge";
 		}
-		m_difficultyStateCtrl.SetToUIStateExtra(text);
-		m_difficultyText.SetTextSafely(_1);
+		m_difficultyStateCtrl.SetToUIStateExtra(p2);
+		m_difficultyText.SetTextSafely(p1);
 	}
 
-	private void UpdateRelicInfo(int _1)
+	private void UpdateRelicInfo(int p1)
 	{
-		int relicIdByDifficulty = RelicBattleMainUtil.GetRelicIdByDifficulty(m_entryId, _1);
+		int relicIdByDifficulty = RelicBattleMainUtil.GetRelicIdByDifficulty(m_entryId, p1);
 		if (relicIdByDifficulty != 0)
 		{
 			ConfigDataRelicBattleRelicInfo configDataRelicBattleRelicInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleRelicInfo(relicIdByDifficulty);
@@ -204,42 +204,42 @@ public class RelicBattleMainUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateTime(int _1)
+	private void UpdateTime(int p1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(p1);
 		if (iLBOperationalActivityBase != null)
 		{
-			string arg = iLBOperationalActivityBase._0024RIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-			string arg2 = iLBOperationalActivityBase._0024sIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-			m_activityTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime), arg, arg2));
+			string arg = iLBOperationalActivityBase._0024Gke().ToString(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+			string arg2 = iLBOperationalActivityBase._0024hke().ToString(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+			m_activityTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityTime), arg, arg2));
 		}
 		else
 		{
-			m_activityTimeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityEnded));
+			m_activityTimeText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityEnded));
 		}
 	}
 
-	private void OnLevelItemClick(int _1)
+	private void OnLevelItemClick(int p1)
 	{
 		if (EventOnLevelItemClick != null)
 		{
-			EventOnLevelItemClick(_1);
+			EventOnLevelItemClick(p1);
 		}
 	}
 
-	private void OnRankDetailButtonClick(RankingListType _1, int _1)
+	private void OnRankDetailButtonClick(RankingListType p1, int p2)
 	{
 		if (EventOnRankDetailButtonClick != null)
 		{
-			EventOnRankDetailButtonClick(_1, _1);
+			EventOnRankDetailButtonClick(p1, p2);
 		}
 	}
 
-	private void OnPlayerStrongCharClickCb(UserSummary _1)
+	private void OnPlayerStrongCharClickCb(UserSummary p1)
 	{
 		if (EventOnStrongCharBtnClick != null)
 		{
-			EventOnStrongCharBtnClick(_1);
+			EventOnStrongCharBtnClick(p1);
 		}
 	}
 }

@@ -5,66 +5,72 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufFixBufOnBufAttach : ActorBufBase, IActorBufTriggerableWhenAttachBuf
 {
-	private bool _0024Ri;
+	private bool _0024si;
 
-	public ActorBufFixBufOnBufAttach(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufFixBufOnBufAttach(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	private void _0024zO(ActorBufBase _1)
+	private void _0024zO(ActorBufBase p1)
 	{
-		if (_0024Ri)
+		if (_0024si)
 		{
 			return;
 		}
-		ActorBufBase actorBufBase = _1._0024Cl();
-		if ((actorBufBase != null && ((actorBufBase._0024WK() == _0024WK() && actorBufBase._0024al() == _0024al()) || actorBufBase is ActorBufRankUpBuf2OtherBuf)) || (_0024Ap() != 0 && !_1._0024dl(_0024ap())))
+		ActorBufBase actorBufBase = p1._0024Cl();
+		if ((actorBufBase != null && ((actorBufBase._0024WK() == _0024WK() && actorBufBase._0024al() == _0024al()) || actorBufBase is ActorBufRankUpBuf2OtherBuf || actorBufBase is ActorBufFixBufOnBufAttach)) || (_0024Ap() != 0 && !p1._0024dl(_0024ap())))
 		{
 			return;
 		}
-		_0024Ri = true;
-		ActorBufBase actorBufBase2 = _1;
-		if (_0024bp() != 0)
+		_0024si = true;
+		try
 		{
-			DebugUtility._0024qdb("ActorBufFixBufOnBufAttach ChangeBufRank bufId:{0} owner={1}", actorBufBase2._0024wK(), m_confInfo.ID);
-			actorBufBase2 = _0024ZO(actorBufBase2);
-		}
-		if (actorBufBase2 == null)
-		{
-			return;
-		}
-		int num = _0024Bp();
-		if (num != 0)
-		{
-			DebugUtility._0024qdb("ActorBufFixBufOnBufAttach ChangeLifeTime bufId:{0} owner={1}", actorBufBase2._0024wK(), m_confInfo.ID);
-			if (num > 0)
+			ActorBufBase actorBufBase2 = p1;
+			if (_0024bp() != 0)
 			{
-				actorBufBase2._0024AKC(num);
+				DebugUtility._0024VDb("ActorBufFixBufOnBufAttach ChangeBufRank bufId:{0} owner={1}", actorBufBase2._0024wK(), m_confInfo.ID);
+				actorBufBase2 = _0024ZO(actorBufBase2);
 			}
-			else
+			if (actorBufBase2 == null)
 			{
+				return;
+			}
+			int num = _0024Bp();
+			if (num != 0)
+			{
+				DebugUtility._0024VDb("ActorBufFixBufOnBufAttach ChangeLifeTime bufId:{0} owner={1}", actorBufBase2._0024wK(), m_confInfo.ID);
+				if (num > 0)
+				{
+					actorBufBase2._0024ylC(num);
+					return;
+				}
 				actorBufBase2._0024Gl(-num);
-				m_owner._0024OGC(actorBufBase2, _1: false);
+				m_owner._0024KHC(actorBufBase2, p2: false);
 			}
 		}
-		_0024Ri = false;
+		finally
+		{
+			_0024si = false;
+		}
 	}
 
-	private ActorBufBase _0024ZO(ActorBufBase _1)
+	private ActorBufBase _0024ZO(ActorBufBase p1)
 	{
-		if (m_owner._0024pgC(_1._0024WK()) == null)
+		if (m_owner._0024lhC(p1._0024WK()) == null)
 		{
-			return _1;
+			return p1;
 		}
-		int num = ActorBufHelper._0024Sp(_1._0024wK(), _0024bp());
-		if (num == _1._0024wK())
+		int num = ActorBufHelper._0024Sp(p1._0024wK(), _0024bp());
+		if (num == p1._0024wK())
 		{
-			return _1;
+			return p1;
 		}
-		m_owner._0024fGC(_1);
-		m_owner._0024EGC(num, _1._0024xK(), _1._0024Fl(), _1.SrcType, _1._0024bl(), _1._0024Bl(), _1._0024cl(), _1._0024Cl(), _1._0024Zl());
-		return m_owner._0024mgC(num);
+		int p2 = p1._0024Fl();
+		BuffExtraLifeTimeSetByThisInfoWhenAttach p3 = new BuffExtraLifeTimeSetByThisInfoWhenAttach(p1._0024Il());
+		m_owner._0024bHC(p1);
+		m_owner._0024AHC(num, p1._0024xK(), p2, p1.SrcType, p1._0024bl(), p1._0024Bl(), p1._0024cl(), this, p1._0024Zl(), p3);
+		return m_owner._0024ihC(num);
 	}
 
 	private List<BufCategory> _0024ap()
@@ -92,15 +98,15 @@ public class ActorBufFixBufOnBufAttach : ActorBufBase, IActorBufTriggerableWhenA
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	public void _0024TkC(ActorBufBase _1)
+	public void _0024rlC(ActorBufBase p1)
 	{
-		if (_0024zkC())
+		if (_0024WlC())
 		{
-			_0024zO(_1);
+			_0024zO(p1);
 		}
 	}
 
-	public int _0024ukC()
+	public int _0024RlC()
 	{
 		return 0;
 	}

@@ -65,7 +65,7 @@ public class ArenaRewardItemUIController : UIControllerBase
 		m_itemCtrls.Add(GameObjectInstanteUtil.Instantiate(m_itemPrefab, m_itemDummy4).GetComponent<CommonItemIconUIController>());
 		foreach (CommonItemIconUIController itemCtrl in m_itemCtrls)
 		{
-			itemCtrl.SetActiveSafely(_1: false);
+			itemCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -81,12 +81,12 @@ public class ArenaRewardItemUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateView(ConfigDataArenaSeasonLevelInfo _1, GetAwardState _1)
+	public void UpdateView(ConfigDataArenaSeasonLevelInfo p1, GetAwardState p2)
 	{
-		m_seasonLevelInfo = _1;
-		m_title.text = _1.Title;
-		m_mapImage.SetActiveSafely(_1.HasMapReward);
-		switch (_1)
+		m_seasonLevelInfo = p1;
+		m_title.text = p1.Title;
+		m_mapImage.SetActiveSafely(p1.HasMapReward);
+		switch (p2)
 		{
 		case GetAwardState.Received:
 			m_receiveButton.interactable = false;
@@ -101,19 +101,19 @@ public class ArenaRewardItemUIController : UIControllerBase
 			m_receivedState.SetToUIStateExtra("Gray");
 			break;
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.RewardDrop, out var _2);
-		if (_2 != null)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1.RewardDrop, out var p3);
+		if (p3 != null)
 		{
 			int i;
-			for (i = 0; i < _2.Count && i < m_itemCtrls.Count; i++)
+			for (i = 0; i < p3.Count && i < m_itemCtrls.Count; i++)
 			{
-				m_itemCtrls.get_Item(i).SetItemInfo(_2.get_Item(i), _2.get_Item(i).m_count != 0);
-				m_itemCtrls.get_Item(i).SetActiveSafely(_1: true);
+				m_itemCtrls.get_Item(i).SetItemInfo(p3.get_Item(i), p3.get_Item(i).m_count != 0);
+				m_itemCtrls.get_Item(i).SetActiveSafely(p2: true);
 				m_itemCtrls.get_Item(i).RegisterDefaultItemClick();
 			}
 			while (i < m_itemCtrls.Count)
 			{
-				m_itemCtrls.get_Item(i++).SetActiveSafely(_1: false);
+				m_itemCtrls.get_Item(i++).SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -124,13 +124,13 @@ public class ArenaRewardItemUIController : UIControllerBase
 		ScrollItemCtrl.Init(this);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		if (ScrollItemCtrl == null)
 		{
 			ScrollItemCtrl = gameObject.GetComponent<ScrollItemBaseUIController>();
 		}
-		ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 		m_receiveButton.onClick.RemoveListener(OnReceiveButtonClick);
 		m_receiveButton.onClick.AddListener(OnReceiveButtonClick);
 	}

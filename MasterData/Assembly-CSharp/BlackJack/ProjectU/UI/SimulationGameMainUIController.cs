@@ -19,6 +19,8 @@ public sealed class SimulationGameMainUIController : UIControllerBase
 		Settling
 	}
 
+	public SimulationGameStageUIController m_stageCtrl;
+
 	public SimulationGameMainAudienceUIController m_audienceCtrl;
 
 	public SimulationGameMainIncomeTipUIController m_incomeTipCtrl;
@@ -41,26 +43,11 @@ public sealed class SimulationGameMainUIController : UIControllerBase
 
 	private const float m_sliderChangePlayDuration = 1.5f;
 
-	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
-	public CommonUIStateController m_panelState;
-
-	[AutoBind("./Root", AutoBindAttribute.InitState.NotInit, false)]
-	public Transform m_panelRoot;
-
-	[AutoBind("./Root/FrontBG", AutoBindAttribute.InitState.NotInit, false)]
-	public CommonUIStateController m_performanceState;
-
 	[AutoBind("./Root/InfoGroup/Root", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_dayTipState;
 
-	[AutoBind("./Root/TitleText", AutoBindAttribute.InitState.NotInit, false)]
-	public CommonUIStateController m_openAniStateCtrl;
-
 	[AutoBind("./Root/InfoGroup/ProgressBar", AutoBindAttribute.InitState.NotInit, false)]
 	public Slider m_performanceSlider;
-
-	[AutoBind("./Root/LeftGroup/LeftButtonList/BackButton", AutoBindAttribute.InitState.NotInit, false)]
-	public ButtonEx m_closeButton;
 
 	[AutoBind("./Root/InfoGroup/ExplainButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_explainButton;
@@ -108,15 +95,14 @@ public sealed class SimulationGameMainUIController : UIControllerBase
 
 	public event Action<UIControllerBase> EventOnOpenMarketClick;
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
+		return m_stageCtrl.CreateShowPanelState(p1);
 	}
 
-	public UIProcess CreatePerformanceState(bool _1)
+	public UIProcess CreatePerformanceState(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			SwitchToOpenedState();
 		}
@@ -124,32 +110,31 @@ public sealed class SimulationGameMainUIController : UIControllerBase
 		{
 			SwitchToUnopenedState();
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_performanceState, _1 ? "Open" : "Close", false, true);
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
+		return m_stageCtrl.CreatePerformanceState(p1);
 	}
 
-	public void UpdateView(SimulationGameInfo _1, bool _1, int _1)
+	public void UpdateView(SimulationGameInfo p1, bool p2, int p3)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_gameInfo = _1;
+			m_gameInfo = p1;
 			UpdateFameInfo();
 			UpdateDayInfo();
 			UpdateButtonVisible();
-			UpdateIncomeInfo(_1);
+			UpdateIncomeInfo(p3);
 		}
 	}
 
-	public void UpdateIncomeInfo(int _1)
+	public void UpdateIncomeInfo(int p1)
 	{
 		if (m_gameInfo != null)
 		{
-			m_incomeText.SetTextSafely("+" + _1);
+			m_incomeText.SetTextSafely("+" + p1);
 			m_incomeTotalText.SetTextSafely(m_gameInfo.CurInComes.ToString());
 		}
 	}
 
-	public void StartPerformance(SimulationGameOperateInfo _1, int _1)
+	public void StartPerformance(SimulationGameOperateInfo p1, int p2)
 	{
 		if (m_performancePhase != PerformancePhase.Opening)
 		{
@@ -159,18 +144,18 @@ public sealed class SimulationGameMainUIController : UIControllerBase
 		m_isAudiencePlayEnd = false;
 		m_isSpinePlayEnd = false;
 		m_isSliderChangePlayEnd = false;
-		m_incFamePoints = _1.IncFamePoints;
+		m_incFamePoints = p1.IncFamePoints;
 		m_sliderChangePlayTimer = 0f;
 		if (m_audienceCtrl != null)
 		{
-			if (!m_audienceCtrl.InitPerformanceData(_1, _1))
+			if (!m_audienceCtrl.InitPerformanceData(p1, p2))
 			{
 				Debug.LogError("[SimulationGameMainUIController] StartPerformance: InitPerformanceData failed");
 				return;
 			}
 			m_audienceCtrl.StartPerformance();
 		}
-		m_spineCtrl.ShowDialog(_1);
+		m_spineCtrl.ShowDialog(p1);
 	}
 
 	private void Update()
@@ -189,9 +174,10 @@ public sealed class SimulationGameMainUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_audienceCtrl = GameObjectUtility.AddControllerToGameObject<SimulationGameMainAudienceUIController>(m_panelRoot.gameObject);
-		m_incomeTipCtrl = GameObjectUtility.AddControllerToGameObject<SimulationGameMainIncomeTipUIController>(m_panelRoot.gameObject);
-		m_spineCtrl = GameObjectUtility.AddControllerToGameObject<SimulationGameMainSpineUIController>(m_panelRoot.gameObject);
+		m_stageCtrl = GameObjectUtility.AddControllerToGameObject<SimulationGameStageUIController>(gameObject);
+		m_audienceCtrl = GameObjectUtility.AddControllerToGameObject<SimulationGameMainAudienceUIController>(m_stageCtrl.Root.gameObject);
+		m_incomeTipCtrl = GameObjectUtility.AddControllerToGameObject<SimulationGameMainIncomeTipUIController>(m_stageCtrl.Root.gameObject);
+		m_spineCtrl = m_stageCtrl.SpineController;
 		if (m_audienceCtrl != null)
 		{
 			m_audienceCtrl.EventOnPerformanceEnd += OnAudiencePerformanceEnd;
@@ -208,10 +194,10 @@ public sealed class SimulationGameMainUIController : UIControllerBase
 		m_performancePhase = PerformancePhase.Opening;
 		m_incomeTipCtrl.ClearAllTips();
 		m_spineCtrl.ShowActor();
-		SetButtonsInteractable(_1: false);
+		SetButtonsInteractable(p1: false);
 		m_dayTipState.SetToUIStateExtra("Close");
-		m_openAniStateCtrl.SetToUIStateExtra("Show");
-		m_fameLevelUpFx.SetActiveSafely(_1: false);
+		m_stageCtrl.SetTitleVisible(p1: true);
+		m_fameLevelUpFx.SetActiveSafely(p2: false);
 		UpdatePerformanceSlider();
 	}
 
@@ -221,9 +207,9 @@ public sealed class SimulationGameMainUIController : UIControllerBase
 		m_spineCtrl.Hide();
 		m_audienceCtrl.HideAudience();
 		m_dayTipState.SetToUIStateExtra("Show");
-		m_openAniStateCtrl.SetToUIStateExtra("Close");
-		m_fameLevelUpFx.SetActiveSafely(_1: false);
-		SetButtonsInteractable(_1: true);
+		m_stageCtrl.SetTitleVisible(p1: false);
+		m_fameLevelUpFx.SetActiveSafely(p2: false);
+		SetButtonsInteractable(p1: true);
 	}
 
 	private void UpdateFameInfo()
@@ -263,10 +249,10 @@ public sealed class SimulationGameMainUIController : UIControllerBase
 
 	private void UpdateButtonVisible()
 	{
-		bool flag = GameStaticVar.gamePlayer._0024hee(m_gameInfo, m_gameInfo.Conf.UnlockBuilding, null);
-		bool flag2 = GameStaticVar.gamePlayer._0024hee(m_gameInfo, m_gameInfo.Conf.UnlockComment, null);
-		m_buildingButton.SetActiveSafely(flag);
-		m_commentButton.SetActiveSafely(flag2);
+		bool p = GameStaticVar.gamePlayer._0024Pfe(m_gameInfo, m_gameInfo.Conf.UnlockBuilding, null);
+		bool p2 = GameStaticVar.gamePlayer._0024Pfe(m_gameInfo, m_gameInfo.Conf.UnlockComment, null);
+		m_buildingButton.SetActiveSafely(p);
+		m_commentButton.SetActiveSafely(p2);
 	}
 
 	private void UpdateDayInfo()
@@ -277,31 +263,31 @@ public sealed class SimulationGameMainUIController : UIControllerBase
 		}
 	}
 
-	private void SetButtonsInteractable(bool _1)
+	private void SetButtonsInteractable(bool p1)
 	{
 		if (m_performanceTuneButton != null)
 		{
-			m_performanceTuneButton.interactable = _1;
+			m_performanceTuneButton.interactable = p1;
 		}
 		if (m_buildingButton != null)
 		{
-			m_buildingButton.interactable = _1;
+			m_buildingButton.interactable = p1;
 		}
 		if (m_actorButton != null)
 		{
-			m_actorButton.interactable = _1;
+			m_actorButton.interactable = p1;
 		}
 		if (m_commentButton != null)
 		{
-			m_commentButton.interactable = _1;
+			m_commentButton.interactable = p1;
 		}
 		if (m_taskButton != null)
 		{
-			m_taskButton.interactable = _1;
+			m_taskButton.interactable = p1;
 		}
 		if (m_openMarketButton != null)
 		{
-			m_openMarketButton.interactable = _1;
+			m_openMarketButton.interactable = p1;
 		}
 	}
 
@@ -356,7 +342,7 @@ public sealed class SimulationGameMainUIController : UIControllerBase
 				m_performancePhase = PerformancePhase.Settling;
 				if (m_incFamePoints > 0)
 				{
-					m_fameLevelUpFx.SetActiveSafely(_1: true);
+					m_fameLevelUpFx.SetActiveSafely(p2: true);
 					UpdateFameInfo();
 					m_sliderChangePlayTimer = 0f;
 				}
@@ -384,11 +370,11 @@ public sealed class SimulationGameMainUIController : UIControllerBase
 		}
 	}
 
-	private void OnAudienceEmotionEnd(SimulationGameUtil.EmotionSpawnInfo _1)
+	private void OnAudienceEmotionEnd(SimulationGameUtil.EmotionSpawnInfo p1)
 	{
 		if (m_incomeTipCtrl != null)
 		{
-			m_incomeTipCtrl.ShowIncomeTip(_1);
+			m_incomeTipCtrl.ShowIncomeTip(p1);
 		}
 	}
 }

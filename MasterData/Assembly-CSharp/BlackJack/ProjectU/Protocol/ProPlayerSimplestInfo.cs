@@ -129,16 +129,16 @@ public sealed class ProPlayerSimplestInfo : IMessage<ProPlayerSimplestInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ProPlayerSimplestInfo(ProPlayerSimplestInfo _1)
+	public ProPlayerSimplestInfo(ProPlayerSimplestInfo p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		PlayerName_ = _1.PlayerName_;
-		PlayerLevel_ = _1.PlayerLevel_;
-		HeadIcon_ = _1.HeadIcon_;
-		EquipTitleId_ = _1.EquipTitleId_;
-		BattleShowIcon_ = _1.BattleShowIcon_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		PlayerName_ = p1.PlayerName_;
+		PlayerLevel_ = p1.PlayerLevel_;
+		HeadIcon_ = p1.HeadIcon_;
+		EquipTitleId_ = p1.EquipTitleId_;
+		BattleShowIcon_ = p1.BattleShowIcon_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ProPlayerSimplestInfo : IMessage<ProPlayerSimplestInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPlayerSimplestInfo);
+		return Equals(p1 as ProPlayerSimplestInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPlayerSimplestInfo _1)
+	public bool Equals(ProPlayerSimplestInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (PlayerName != _1.PlayerName)
+		if (PlayerName != p1.PlayerName)
 		{
 			return false;
 		}
-		if (PlayerLevel != _1.PlayerLevel)
+		if (PlayerLevel != p1.PlayerLevel)
 		{
 			return false;
 		}
-		if (HeadIcon != _1.HeadIcon)
+		if (HeadIcon != p1.HeadIcon)
 		{
 			return false;
 		}
-		if (EquipTitleId != _1.EquipTitleId)
+		if (EquipTitleId != p1.EquipTitleId)
 		{
 			return false;
 		}
-		if (BattleShowIcon != _1.BattleShowIcon)
+		if (BattleShowIcon != p1.BattleShowIcon)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ProPlayerSimplestInfo : IMessage<ProPlayerSimplestInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (PlayerName.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(PlayerName);
+			p1.WriteRawTag(18);
+			p1.WriteString(PlayerName);
 		}
 		if (PlayerLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PlayerLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PlayerLevel);
 		}
 		if (HeadIcon != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(HeadIcon);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(HeadIcon);
 		}
 		if (EquipTitleId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EquipTitleId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EquipTitleId);
 		}
 		if (BattleShowIcon != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(BattleShowIcon);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(BattleShowIcon);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ProPlayerSimplestInfo : IMessage<ProPlayerSimplestInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPlayerSimplestInfo _1)
+	public void MergeFrom(ProPlayerSimplestInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.PlayerName.Length != 0)
+			if (p1.PlayerName.Length != 0)
 			{
-				PlayerName = _1.PlayerName;
+				PlayerName = p1.PlayerName;
 			}
-			if (_1.PlayerLevel != 0)
+			if (p1.PlayerLevel != 0)
 			{
-				PlayerLevel = _1.PlayerLevel;
+				PlayerLevel = p1.PlayerLevel;
 			}
-			if (_1.HeadIcon != 0L)
+			if (p1.HeadIcon != 0L)
 			{
-				HeadIcon = _1.HeadIcon;
+				HeadIcon = p1.HeadIcon;
 			}
-			if (_1.EquipTitleId != 0)
+			if (p1.EquipTitleId != 0)
 			{
-				EquipTitleId = _1.EquipTitleId;
+				EquipTitleId = p1.EquipTitleId;
 			}
-			if (_1.BattleShowIcon != 0L)
+			if (p1.BattleShowIcon != 0L)
 			{
-				BattleShowIcon = _1.BattleShowIcon;
+				BattleShowIcon = p1.BattleShowIcon;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 18u:
-				PlayerName = _1.ReadString();
+				PlayerName = p1.ReadString();
 				break;
 			case 24u:
-				PlayerLevel = _1.ReadInt32();
+				PlayerLevel = p1.ReadInt32();
 				break;
 			case 32u:
-				HeadIcon = _1.ReadInt64();
+				HeadIcon = p1.ReadInt64();
 				break;
 			case 40u:
-				EquipTitleId = _1.ReadInt32();
+				EquipTitleId = p1.ReadInt32();
 				break;
 			case 48u:
-				BattleShowIcon = _1.ReadInt64();
+				BattleShowIcon = p1.ReadInt64();
 				break;
 			}
 		}

@@ -21,24 +21,24 @@ internal sealed class TaiWuXiShuaiHandbookItemUIController : ScrollItemBaseUICon
 	[AutoBind("./SelectImage", AutoBindAttribute.InitState.NotInit, true)]
 	public GameObject m_selectImage;
 
-	public void UpdateView(int _1, TaiWuXiShuaiHandbookDisplayItem _1, bool _1)
+	public void UpdateView(int p1, TaiWuXiShuaiHandbookDisplayItem p2, bool p3)
 	{
-		m_item = _1;
-		TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = TaiWuXiShuaiViewDataUtility.BuildHandbookDisplayCricketInfo(_1);
-		bool flag = _1?.TryGetRuntimeHandbookInfo(_1, out var _) ?? false;
+		m_item = p2;
+		TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = TaiWuXiShuaiViewDataUtility.BuildHandbookDisplayCricketInfo(p2);
+		bool flag = p2?.TryGetRuntimeHandbookInfo(p1, out var _) ?? false;
 		if (m_cricketItemCtrl != null)
 		{
 			m_cricketItemCtrl.Refresh(taiWuXiShuaiCricketInfo);
-			m_cricketItemCtrl.SetInteractable(_1 != null);
+			m_cricketItemCtrl.SetInteractable(p2 != null);
 			SetColor((taiWuXiShuaiCricketInfo != null && !flag) ? new Color(0.32f, 0.32f, 0.32f) : Color.white);
 		}
 		if (m_nameText != null)
 		{
-			m_nameText.text = ((_1 == null) ? string.Empty : _1.GetName());
+			m_nameText.text = ((p2 == null) ? string.Empty : p2.GetName());
 		}
 		if (m_selectImage != null)
 		{
-			m_selectImage.SetActiveSafely(_1);
+			m_selectImage.SetActiveSafely(p3);
 		}
 	}
 
@@ -64,16 +64,16 @@ internal sealed class TaiWuXiShuaiHandbookItemUIController : ScrollItemBaseUICon
 		}
 	}
 
-	private void OnCricketClick(TaiWuXiShuaiCricketInfo _1, GameObject _1)
+	private void OnCricketClick(TaiWuXiShuaiCricketInfo p1, GameObject p2)
 	{
 		if (m_item != null)
 		{
-			ActionOnClick?.Invoke(m_item, _1);
+			ActionOnClick?.Invoke(m_item, p2);
 		}
 	}
 
-	private void SetColor(Color _1)
+	private void SetColor(Color p1)
 	{
-		m_cricketItemCtrl?.SetSpineColor(_1);
+		m_cricketItemCtrl?.SetSpineColor(p1);
 	}
 }

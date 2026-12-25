@@ -316,27 +316,27 @@ public sealed class ProTearlessGateCommonResultInfo : IMessage<ProTearlessGateCo
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateCommonResultInfo(ProTearlessGateCommonResultInfo _1)
+	public ProTearlessGateCommonResultInfo(ProTearlessGateCommonResultInfo p1)
 		: this()
 	{
-		CommonResultInfo_ = ((_1.CommonResultInfo_ != null) ? _1.CommonResultInfo_.Clone() : null);
-		CommonEventResultInfo_ = ((_1.CommonEventResultInfo_ != null) ? _1.CommonEventResultInfo_.Clone() : null);
-		DestinationResultInfo_ = ((_1.DestinationResultInfo_ != null) ? _1.DestinationResultInfo_.Clone() : null);
-		DropResultInfo_ = ((_1.DropResultInfo_ != null) ? _1.DropResultInfo_.Clone() : null);
-		RevealGridResultInfo_ = ((_1.RevealGridResultInfo_ != null) ? _1.RevealGridResultInfo_.Clone() : null);
-		PerfectExplorationResultInfo_ = ((_1.PerfectExplorationResultInfo_ != null) ? _1.PerfectExplorationResultInfo_.Clone() : null);
-		ReviveCharacterEventResultInfo_ = ((_1.ReviveCharacterEventResultInfo_ != null) ? _1.ReviveCharacterEventResultInfo_.Clone() : null);
-		BattleEventResultInfo_ = ((_1.BattleEventResultInfo_ != null) ? _1.BattleEventResultInfo_.Clone() : null);
-		PlaceEventEventResultInfo_ = ((_1.PlaceEventEventResultInfo_ != null) ? _1.PlaceEventEventResultInfo_.Clone() : null);
-		ChangeItemRarityEventResultInfo_ = ((_1.ChangeItemRarityEventResultInfo_ != null) ? _1.ChangeItemRarityEventResultInfo_.Clone() : null);
-		DamageUnitResultInfo_ = ((_1.DamageUnitResultInfo_ != null) ? _1.DamageUnitResultInfo_.Clone() : null);
-		ReplaceGridResultInfo_ = ((_1.ReplaceGridResultInfo_ != null) ? _1.ReplaceGridResultInfo_.Clone() : null);
-		HealResultInfo_ = ((_1.HealResultInfo_ != null) ? _1.HealResultInfo_.Clone() : null);
-		GameStartResultInfo_ = ((_1.GameStartResultInfo_ != null) ? _1.GameStartResultInfo_.Clone() : null);
-		EnterHiddenLevelResultInfo_ = ((_1.EnterHiddenLevelResultInfo_ != null) ? _1.EnterHiddenLevelResultInfo_.Clone() : null);
-		MonsterBufChangeResultInfo_ = ((_1.MonsterBufChangeResultInfo_ != null) ? _1.MonsterBufChangeResultInfo_.Clone() : null);
-		CurLevelBufChangeResultInfo_ = ((_1.CurLevelBufChangeResultInfo_ != null) ? _1.CurLevelBufChangeResultInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CommonResultInfo_ = ((p1.CommonResultInfo_ != null) ? p1.CommonResultInfo_.Clone() : null);
+		CommonEventResultInfo_ = ((p1.CommonEventResultInfo_ != null) ? p1.CommonEventResultInfo_.Clone() : null);
+		DestinationResultInfo_ = ((p1.DestinationResultInfo_ != null) ? p1.DestinationResultInfo_.Clone() : null);
+		DropResultInfo_ = ((p1.DropResultInfo_ != null) ? p1.DropResultInfo_.Clone() : null);
+		RevealGridResultInfo_ = ((p1.RevealGridResultInfo_ != null) ? p1.RevealGridResultInfo_.Clone() : null);
+		PerfectExplorationResultInfo_ = ((p1.PerfectExplorationResultInfo_ != null) ? p1.PerfectExplorationResultInfo_.Clone() : null);
+		ReviveCharacterEventResultInfo_ = ((p1.ReviveCharacterEventResultInfo_ != null) ? p1.ReviveCharacterEventResultInfo_.Clone() : null);
+		BattleEventResultInfo_ = ((p1.BattleEventResultInfo_ != null) ? p1.BattleEventResultInfo_.Clone() : null);
+		PlaceEventEventResultInfo_ = ((p1.PlaceEventEventResultInfo_ != null) ? p1.PlaceEventEventResultInfo_.Clone() : null);
+		ChangeItemRarityEventResultInfo_ = ((p1.ChangeItemRarityEventResultInfo_ != null) ? p1.ChangeItemRarityEventResultInfo_.Clone() : null);
+		DamageUnitResultInfo_ = ((p1.DamageUnitResultInfo_ != null) ? p1.DamageUnitResultInfo_.Clone() : null);
+		ReplaceGridResultInfo_ = ((p1.ReplaceGridResultInfo_ != null) ? p1.ReplaceGridResultInfo_.Clone() : null);
+		HealResultInfo_ = ((p1.HealResultInfo_ != null) ? p1.HealResultInfo_.Clone() : null);
+		GameStartResultInfo_ = ((p1.GameStartResultInfo_ != null) ? p1.GameStartResultInfo_.Clone() : null);
+		EnterHiddenLevelResultInfo_ = ((p1.EnterHiddenLevelResultInfo_ != null) ? p1.EnterHiddenLevelResultInfo_.Clone() : null);
+		MonsterBufChangeResultInfo_ = ((p1.MonsterBufChangeResultInfo_ != null) ? p1.MonsterBufChangeResultInfo_.Clone() : null);
+		CurLevelBufChangeResultInfo_ = ((p1.CurLevelBufChangeResultInfo_ != null) ? p1.CurLevelBufChangeResultInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -346,91 +346,91 @@ public sealed class ProTearlessGateCommonResultInfo : IMessage<ProTearlessGateCo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateCommonResultInfo);
+		return Equals(p1 as ProTearlessGateCommonResultInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateCommonResultInfo _1)
+	public bool Equals(ProTearlessGateCommonResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(CommonResultInfo, _1.CommonResultInfo))
+		if (!object.Equals(CommonResultInfo, p1.CommonResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(CommonEventResultInfo, _1.CommonEventResultInfo))
+		if (!object.Equals(CommonEventResultInfo, p1.CommonEventResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(DestinationResultInfo, _1.DestinationResultInfo))
+		if (!object.Equals(DestinationResultInfo, p1.DestinationResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(DropResultInfo, _1.DropResultInfo))
+		if (!object.Equals(DropResultInfo, p1.DropResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(RevealGridResultInfo, _1.RevealGridResultInfo))
+		if (!object.Equals(RevealGridResultInfo, p1.RevealGridResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(PerfectExplorationResultInfo, _1.PerfectExplorationResultInfo))
+		if (!object.Equals(PerfectExplorationResultInfo, p1.PerfectExplorationResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ReviveCharacterEventResultInfo, _1.ReviveCharacterEventResultInfo))
+		if (!object.Equals(ReviveCharacterEventResultInfo, p1.ReviveCharacterEventResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(BattleEventResultInfo, _1.BattleEventResultInfo))
+		if (!object.Equals(BattleEventResultInfo, p1.BattleEventResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(PlaceEventEventResultInfo, _1.PlaceEventEventResultInfo))
+		if (!object.Equals(PlaceEventEventResultInfo, p1.PlaceEventEventResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ChangeItemRarityEventResultInfo, _1.ChangeItemRarityEventResultInfo))
+		if (!object.Equals(ChangeItemRarityEventResultInfo, p1.ChangeItemRarityEventResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(DamageUnitResultInfo, _1.DamageUnitResultInfo))
+		if (!object.Equals(DamageUnitResultInfo, p1.DamageUnitResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ReplaceGridResultInfo, _1.ReplaceGridResultInfo))
+		if (!object.Equals(ReplaceGridResultInfo, p1.ReplaceGridResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(HealResultInfo, _1.HealResultInfo))
+		if (!object.Equals(HealResultInfo, p1.HealResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(GameStartResultInfo, _1.GameStartResultInfo))
+		if (!object.Equals(GameStartResultInfo, p1.GameStartResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(EnterHiddenLevelResultInfo, _1.EnterHiddenLevelResultInfo))
+		if (!object.Equals(EnterHiddenLevelResultInfo, p1.EnterHiddenLevelResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(MonsterBufChangeResultInfo, _1.MonsterBufChangeResultInfo))
+		if (!object.Equals(MonsterBufChangeResultInfo, p1.MonsterBufChangeResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(CurLevelBufChangeResultInfo, _1.CurLevelBufChangeResultInfo))
+		if (!object.Equals(CurLevelBufChangeResultInfo, p1.CurLevelBufChangeResultInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -519,96 +519,96 @@ public sealed class ProTearlessGateCommonResultInfo : IMessage<ProTearlessGateCo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CommonResultInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(CommonResultInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(CommonResultInfo);
 		}
 		if (CommonEventResultInfo_ != null)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteMessage(CommonEventResultInfo);
+			p1.WriteRawTag(82);
+			p1.WriteMessage(CommonEventResultInfo);
 		}
 		if (DestinationResultInfo_ != null)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteMessage(DestinationResultInfo);
+			p1.WriteRawTag(90);
+			p1.WriteMessage(DestinationResultInfo);
 		}
 		if (DropResultInfo_ != null)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteMessage(DropResultInfo);
+			p1.WriteRawTag(98);
+			p1.WriteMessage(DropResultInfo);
 		}
 		if (RevealGridResultInfo_ != null)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteMessage(RevealGridResultInfo);
+			p1.WriteRawTag(106);
+			p1.WriteMessage(RevealGridResultInfo);
 		}
 		if (PerfectExplorationResultInfo_ != null)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteMessage(PerfectExplorationResultInfo);
+			p1.WriteRawTag(114);
+			p1.WriteMessage(PerfectExplorationResultInfo);
 		}
 		if (ReviveCharacterEventResultInfo_ != null)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteMessage(ReviveCharacterEventResultInfo);
+			p1.WriteRawTag(122);
+			p1.WriteMessage(ReviveCharacterEventResultInfo);
 		}
 		if (BattleEventResultInfo_ != null)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteMessage(BattleEventResultInfo);
+			p1.WriteRawTag(130, 1);
+			p1.WriteMessage(BattleEventResultInfo);
 		}
 		if (PlaceEventEventResultInfo_ != null)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteMessage(PlaceEventEventResultInfo);
+			p1.WriteRawTag(138, 1);
+			p1.WriteMessage(PlaceEventEventResultInfo);
 		}
 		if (ChangeItemRarityEventResultInfo_ != null)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteMessage(ChangeItemRarityEventResultInfo);
+			p1.WriteRawTag(146, 1);
+			p1.WriteMessage(ChangeItemRarityEventResultInfo);
 		}
 		if (DamageUnitResultInfo_ != null)
 		{
-			_1.WriteRawTag(242, 1);
-			_1.WriteMessage(DamageUnitResultInfo);
+			p1.WriteRawTag(242, 1);
+			p1.WriteMessage(DamageUnitResultInfo);
 		}
 		if (ReplaceGridResultInfo_ != null)
 		{
-			_1.WriteRawTag(250, 1);
-			_1.WriteMessage(ReplaceGridResultInfo);
+			p1.WriteRawTag(250, 1);
+			p1.WriteMessage(ReplaceGridResultInfo);
 		}
 		if (HealResultInfo_ != null)
 		{
-			_1.WriteRawTag(130, 2);
-			_1.WriteMessage(HealResultInfo);
+			p1.WriteRawTag(130, 2);
+			p1.WriteMessage(HealResultInfo);
 		}
 		if (GameStartResultInfo_ != null)
 		{
-			_1.WriteRawTag(138, 2);
-			_1.WriteMessage(GameStartResultInfo);
+			p1.WriteRawTag(138, 2);
+			p1.WriteMessage(GameStartResultInfo);
 		}
 		if (EnterHiddenLevelResultInfo_ != null)
 		{
-			_1.WriteRawTag(146, 2);
-			_1.WriteMessage(EnterHiddenLevelResultInfo);
+			p1.WriteRawTag(146, 2);
+			p1.WriteMessage(EnterHiddenLevelResultInfo);
 		}
 		if (MonsterBufChangeResultInfo_ != null)
 		{
-			_1.WriteRawTag(154, 2);
-			_1.WriteMessage(MonsterBufChangeResultInfo);
+			p1.WriteRawTag(154, 2);
+			p1.WriteMessage(MonsterBufChangeResultInfo);
 		}
 		if (CurLevelBufChangeResultInfo_ != null)
 		{
-			_1.WriteRawTag(162, 2);
-			_1.WriteMessage(CurLevelBufChangeResultInfo);
+			p1.WriteRawTag(162, 2);
+			p1.WriteMessage(CurLevelBufChangeResultInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -692,280 +692,280 @@ public sealed class ProTearlessGateCommonResultInfo : IMessage<ProTearlessGateCo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateCommonResultInfo _1)
+	public void MergeFrom(ProTearlessGateCommonResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.CommonResultInfo_ != null)
+		if (p1.CommonResultInfo_ != null)
 		{
 			if (CommonResultInfo_ == null)
 			{
 				CommonResultInfo_ = new ProTearlessGateResultInfo();
 			}
-			CommonResultInfo.MergeFrom(_1.CommonResultInfo);
+			CommonResultInfo.MergeFrom(p1.CommonResultInfo);
 		}
-		if (_1.CommonEventResultInfo_ != null)
+		if (p1.CommonEventResultInfo_ != null)
 		{
 			if (CommonEventResultInfo_ == null)
 			{
 				CommonEventResultInfo_ = new ProTearlessGateEventResultInfo();
 			}
-			CommonEventResultInfo.MergeFrom(_1.CommonEventResultInfo);
+			CommonEventResultInfo.MergeFrom(p1.CommonEventResultInfo);
 		}
-		if (_1.DestinationResultInfo_ != null)
+		if (p1.DestinationResultInfo_ != null)
 		{
 			if (DestinationResultInfo_ == null)
 			{
 				DestinationResultInfo_ = new ProTearlessGateDestinationEventResultInfo();
 			}
-			DestinationResultInfo.MergeFrom(_1.DestinationResultInfo);
+			DestinationResultInfo.MergeFrom(p1.DestinationResultInfo);
 		}
-		if (_1.DropResultInfo_ != null)
+		if (p1.DropResultInfo_ != null)
 		{
 			if (DropResultInfo_ == null)
 			{
 				DropResultInfo_ = new ProTearlessGateDropEventResultInfo();
 			}
-			DropResultInfo.MergeFrom(_1.DropResultInfo);
+			DropResultInfo.MergeFrom(p1.DropResultInfo);
 		}
-		if (_1.RevealGridResultInfo_ != null)
+		if (p1.RevealGridResultInfo_ != null)
 		{
 			if (RevealGridResultInfo_ == null)
 			{
 				RevealGridResultInfo_ = new ProTearlessGateRevealGridEventResultInfo();
 			}
-			RevealGridResultInfo.MergeFrom(_1.RevealGridResultInfo);
+			RevealGridResultInfo.MergeFrom(p1.RevealGridResultInfo);
 		}
-		if (_1.PerfectExplorationResultInfo_ != null)
+		if (p1.PerfectExplorationResultInfo_ != null)
 		{
 			if (PerfectExplorationResultInfo_ == null)
 			{
 				PerfectExplorationResultInfo_ = new ProTearlessGatePerfectExplorationEventResultInfo();
 			}
-			PerfectExplorationResultInfo.MergeFrom(_1.PerfectExplorationResultInfo);
+			PerfectExplorationResultInfo.MergeFrom(p1.PerfectExplorationResultInfo);
 		}
-		if (_1.ReviveCharacterEventResultInfo_ != null)
+		if (p1.ReviveCharacterEventResultInfo_ != null)
 		{
 			if (ReviveCharacterEventResultInfo_ == null)
 			{
 				ReviveCharacterEventResultInfo_ = new ProTearlessGateReviveCharacterEventResultInfo();
 			}
-			ReviveCharacterEventResultInfo.MergeFrom(_1.ReviveCharacterEventResultInfo);
+			ReviveCharacterEventResultInfo.MergeFrom(p1.ReviveCharacterEventResultInfo);
 		}
-		if (_1.BattleEventResultInfo_ != null)
+		if (p1.BattleEventResultInfo_ != null)
 		{
 			if (BattleEventResultInfo_ == null)
 			{
 				BattleEventResultInfo_ = new ProTearlessGateBattleEventResultInfo();
 			}
-			BattleEventResultInfo.MergeFrom(_1.BattleEventResultInfo);
+			BattleEventResultInfo.MergeFrom(p1.BattleEventResultInfo);
 		}
-		if (_1.PlaceEventEventResultInfo_ != null)
+		if (p1.PlaceEventEventResultInfo_ != null)
 		{
 			if (PlaceEventEventResultInfo_ == null)
 			{
 				PlaceEventEventResultInfo_ = new ProTearlessGatePlaceEventEventResultInfo();
 			}
-			PlaceEventEventResultInfo.MergeFrom(_1.PlaceEventEventResultInfo);
+			PlaceEventEventResultInfo.MergeFrom(p1.PlaceEventEventResultInfo);
 		}
-		if (_1.ChangeItemRarityEventResultInfo_ != null)
+		if (p1.ChangeItemRarityEventResultInfo_ != null)
 		{
 			if (ChangeItemRarityEventResultInfo_ == null)
 			{
 				ChangeItemRarityEventResultInfo_ = new ProTearlessGateChangeItemRarityEventResultInfo();
 			}
-			ChangeItemRarityEventResultInfo.MergeFrom(_1.ChangeItemRarityEventResultInfo);
+			ChangeItemRarityEventResultInfo.MergeFrom(p1.ChangeItemRarityEventResultInfo);
 		}
-		if (_1.DamageUnitResultInfo_ != null)
+		if (p1.DamageUnitResultInfo_ != null)
 		{
 			if (DamageUnitResultInfo_ == null)
 			{
 				DamageUnitResultInfo_ = new ProTearlessGateDamageUnitResultInfo();
 			}
-			DamageUnitResultInfo.MergeFrom(_1.DamageUnitResultInfo);
+			DamageUnitResultInfo.MergeFrom(p1.DamageUnitResultInfo);
 		}
-		if (_1.ReplaceGridResultInfo_ != null)
+		if (p1.ReplaceGridResultInfo_ != null)
 		{
 			if (ReplaceGridResultInfo_ == null)
 			{
 				ReplaceGridResultInfo_ = new ProTearlessGateReplaceGridResultInfo();
 			}
-			ReplaceGridResultInfo.MergeFrom(_1.ReplaceGridResultInfo);
+			ReplaceGridResultInfo.MergeFrom(p1.ReplaceGridResultInfo);
 		}
-		if (_1.HealResultInfo_ != null)
+		if (p1.HealResultInfo_ != null)
 		{
 			if (HealResultInfo_ == null)
 			{
 				HealResultInfo_ = new ProTearlessGateHealResultInfo();
 			}
-			HealResultInfo.MergeFrom(_1.HealResultInfo);
+			HealResultInfo.MergeFrom(p1.HealResultInfo);
 		}
-		if (_1.GameStartResultInfo_ != null)
+		if (p1.GameStartResultInfo_ != null)
 		{
 			if (GameStartResultInfo_ == null)
 			{
 				GameStartResultInfo_ = new ProTearlessGateGameStartResultInfo();
 			}
-			GameStartResultInfo.MergeFrom(_1.GameStartResultInfo);
+			GameStartResultInfo.MergeFrom(p1.GameStartResultInfo);
 		}
-		if (_1.EnterHiddenLevelResultInfo_ != null)
+		if (p1.EnterHiddenLevelResultInfo_ != null)
 		{
 			if (EnterHiddenLevelResultInfo_ == null)
 			{
 				EnterHiddenLevelResultInfo_ = new ProTearlessGateEnterHiddenLevelResultInfo();
 			}
-			EnterHiddenLevelResultInfo.MergeFrom(_1.EnterHiddenLevelResultInfo);
+			EnterHiddenLevelResultInfo.MergeFrom(p1.EnterHiddenLevelResultInfo);
 		}
-		if (_1.MonsterBufChangeResultInfo_ != null)
+		if (p1.MonsterBufChangeResultInfo_ != null)
 		{
 			if (MonsterBufChangeResultInfo_ == null)
 			{
 				MonsterBufChangeResultInfo_ = new ProTearlessGateMonsterBufChangeResultInfo();
 			}
-			MonsterBufChangeResultInfo.MergeFrom(_1.MonsterBufChangeResultInfo);
+			MonsterBufChangeResultInfo.MergeFrom(p1.MonsterBufChangeResultInfo);
 		}
-		if (_1.CurLevelBufChangeResultInfo_ != null)
+		if (p1.CurLevelBufChangeResultInfo_ != null)
 		{
 			if (CurLevelBufChangeResultInfo_ == null)
 			{
 				CurLevelBufChangeResultInfo_ = new ProTearlessGateCurLevelBufChangeResultInfo();
 			}
-			CurLevelBufChangeResultInfo.MergeFrom(_1.CurLevelBufChangeResultInfo);
+			CurLevelBufChangeResultInfo.MergeFrom(p1.CurLevelBufChangeResultInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (CommonResultInfo_ == null)
 				{
 					CommonResultInfo_ = new ProTearlessGateResultInfo();
 				}
-				_1.ReadMessage(CommonResultInfo_);
+				p1.ReadMessage(CommonResultInfo_);
 				break;
 			case 82u:
 				if (CommonEventResultInfo_ == null)
 				{
 					CommonEventResultInfo_ = new ProTearlessGateEventResultInfo();
 				}
-				_1.ReadMessage(CommonEventResultInfo_);
+				p1.ReadMessage(CommonEventResultInfo_);
 				break;
 			case 90u:
 				if (DestinationResultInfo_ == null)
 				{
 					DestinationResultInfo_ = new ProTearlessGateDestinationEventResultInfo();
 				}
-				_1.ReadMessage(DestinationResultInfo_);
+				p1.ReadMessage(DestinationResultInfo_);
 				break;
 			case 98u:
 				if (DropResultInfo_ == null)
 				{
 					DropResultInfo_ = new ProTearlessGateDropEventResultInfo();
 				}
-				_1.ReadMessage(DropResultInfo_);
+				p1.ReadMessage(DropResultInfo_);
 				break;
 			case 106u:
 				if (RevealGridResultInfo_ == null)
 				{
 					RevealGridResultInfo_ = new ProTearlessGateRevealGridEventResultInfo();
 				}
-				_1.ReadMessage(RevealGridResultInfo_);
+				p1.ReadMessage(RevealGridResultInfo_);
 				break;
 			case 114u:
 				if (PerfectExplorationResultInfo_ == null)
 				{
 					PerfectExplorationResultInfo_ = new ProTearlessGatePerfectExplorationEventResultInfo();
 				}
-				_1.ReadMessage(PerfectExplorationResultInfo_);
+				p1.ReadMessage(PerfectExplorationResultInfo_);
 				break;
 			case 122u:
 				if (ReviveCharacterEventResultInfo_ == null)
 				{
 					ReviveCharacterEventResultInfo_ = new ProTearlessGateReviveCharacterEventResultInfo();
 				}
-				_1.ReadMessage(ReviveCharacterEventResultInfo_);
+				p1.ReadMessage(ReviveCharacterEventResultInfo_);
 				break;
 			case 130u:
 				if (BattleEventResultInfo_ == null)
 				{
 					BattleEventResultInfo_ = new ProTearlessGateBattleEventResultInfo();
 				}
-				_1.ReadMessage(BattleEventResultInfo_);
+				p1.ReadMessage(BattleEventResultInfo_);
 				break;
 			case 138u:
 				if (PlaceEventEventResultInfo_ == null)
 				{
 					PlaceEventEventResultInfo_ = new ProTearlessGatePlaceEventEventResultInfo();
 				}
-				_1.ReadMessage(PlaceEventEventResultInfo_);
+				p1.ReadMessage(PlaceEventEventResultInfo_);
 				break;
 			case 146u:
 				if (ChangeItemRarityEventResultInfo_ == null)
 				{
 					ChangeItemRarityEventResultInfo_ = new ProTearlessGateChangeItemRarityEventResultInfo();
 				}
-				_1.ReadMessage(ChangeItemRarityEventResultInfo_);
+				p1.ReadMessage(ChangeItemRarityEventResultInfo_);
 				break;
 			case 242u:
 				if (DamageUnitResultInfo_ == null)
 				{
 					DamageUnitResultInfo_ = new ProTearlessGateDamageUnitResultInfo();
 				}
-				_1.ReadMessage(DamageUnitResultInfo_);
+				p1.ReadMessage(DamageUnitResultInfo_);
 				break;
 			case 250u:
 				if (ReplaceGridResultInfo_ == null)
 				{
 					ReplaceGridResultInfo_ = new ProTearlessGateReplaceGridResultInfo();
 				}
-				_1.ReadMessage(ReplaceGridResultInfo_);
+				p1.ReadMessage(ReplaceGridResultInfo_);
 				break;
 			case 258u:
 				if (HealResultInfo_ == null)
 				{
 					HealResultInfo_ = new ProTearlessGateHealResultInfo();
 				}
-				_1.ReadMessage(HealResultInfo_);
+				p1.ReadMessage(HealResultInfo_);
 				break;
 			case 266u:
 				if (GameStartResultInfo_ == null)
 				{
 					GameStartResultInfo_ = new ProTearlessGateGameStartResultInfo();
 				}
-				_1.ReadMessage(GameStartResultInfo_);
+				p1.ReadMessage(GameStartResultInfo_);
 				break;
 			case 274u:
 				if (EnterHiddenLevelResultInfo_ == null)
 				{
 					EnterHiddenLevelResultInfo_ = new ProTearlessGateEnterHiddenLevelResultInfo();
 				}
-				_1.ReadMessage(EnterHiddenLevelResultInfo_);
+				p1.ReadMessage(EnterHiddenLevelResultInfo_);
 				break;
 			case 282u:
 				if (MonsterBufChangeResultInfo_ == null)
 				{
 					MonsterBufChangeResultInfo_ = new ProTearlessGateMonsterBufChangeResultInfo();
 				}
-				_1.ReadMessage(MonsterBufChangeResultInfo_);
+				p1.ReadMessage(MonsterBufChangeResultInfo_);
 				break;
 			case 290u:
 				if (CurLevelBufChangeResultInfo_ == null)
 				{
 					CurLevelBufChangeResultInfo_ = new ProTearlessGateCurLevelBufChangeResultInfo();
 				}
-				_1.ReadMessage(CurLevelBufChangeResultInfo_);
+				p1.ReadMessage(CurLevelBufChangeResultInfo_);
 				break;
 			}
 		}

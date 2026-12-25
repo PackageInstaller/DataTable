@@ -71,13 +71,13 @@ public sealed class ProDivineWeaponSimpleInfo : IMessage<ProDivineWeaponSimpleIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProDivineWeaponSimpleInfo(ProDivineWeaponSimpleInfo _1)
+	public ProDivineWeaponSimpleInfo(ProDivineWeaponSimpleInfo p1)
 		: this()
 	{
-		SkillUnitId_ = _1.SkillUnitId_;
-		SkillUnitLevel_ = _1.SkillUnitLevel_;
-		UnitIdsForUnlockStarCrystalSlot_ = _1.UnitIdsForUnlockStarCrystalSlot_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SkillUnitId_ = p1.SkillUnitId_;
+		SkillUnitLevel_ = p1.SkillUnitLevel_;
+		UnitIdsForUnlockStarCrystalSlot_ = p1.UnitIdsForUnlockStarCrystalSlot_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProDivineWeaponSimpleInfo : IMessage<ProDivineWeaponSimpleIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProDivineWeaponSimpleInfo);
+		return Equals(p1 as ProDivineWeaponSimpleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProDivineWeaponSimpleInfo _1)
+	public bool Equals(ProDivineWeaponSimpleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SkillUnitId != _1.SkillUnitId)
+		if (SkillUnitId != p1.SkillUnitId)
 		{
 			return false;
 		}
-		if (SkillUnitLevel != _1.SkillUnitLevel)
+		if (SkillUnitLevel != p1.SkillUnitLevel)
 		{
 			return false;
 		}
-		if (!UnitIdsForUnlockStarCrystalSlot_.Equals(_1.UnitIdsForUnlockStarCrystalSlot_))
+		if (!UnitIdsForUnlockStarCrystalSlot_.Equals(p1.UnitIdsForUnlockStarCrystalSlot_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProDivineWeaponSimpleInfo : IMessage<ProDivineWeaponSimpleIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SkillUnitId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SkillUnitId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SkillUnitId);
 		}
 		if (SkillUnitLevel != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SkillUnitLevel);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SkillUnitLevel);
 		}
-		UnitIdsForUnlockStarCrystalSlot_.WriteTo(_1, _repeated_UnitIdsForUnlockStarCrystalSlot_codec);
+		UnitIdsForUnlockStarCrystalSlot_.WriteTo(p1, _repeated_UnitIdsForUnlockStarCrystalSlot_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class ProDivineWeaponSimpleInfo : IMessage<ProDivineWeaponSimpleIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProDivineWeaponSimpleInfo _1)
+	public void MergeFrom(ProDivineWeaponSimpleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SkillUnitId != 0)
+			if (p1.SkillUnitId != 0)
 			{
-				SkillUnitId = _1.SkillUnitId;
+				SkillUnitId = p1.SkillUnitId;
 			}
-			if (_1.SkillUnitLevel != 0)
+			if (p1.SkillUnitLevel != 0)
 			{
-				SkillUnitLevel = _1.SkillUnitLevel;
+				SkillUnitLevel = p1.SkillUnitLevel;
 			}
-			UnitIdsForUnlockStarCrystalSlot_.Add(_1.UnitIdsForUnlockStarCrystalSlot_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			UnitIdsForUnlockStarCrystalSlot_.Add(p1.UnitIdsForUnlockStarCrystalSlot_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SkillUnitId = _1.ReadInt32();
+				SkillUnitId = p1.ReadInt32();
 				break;
 			case 16u:
-				SkillUnitLevel = _1.ReadInt32();
+				SkillUnitLevel = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				UnitIdsForUnlockStarCrystalSlot_.AddEntriesFrom(_1, _repeated_UnitIdsForUnlockStarCrystalSlot_codec);
+				UnitIdsForUnlockStarCrystalSlot_.AddEntriesFrom(p1, _repeated_UnitIdsForUnlockStarCrystalSlot_codec);
 				break;
 			}
 		}

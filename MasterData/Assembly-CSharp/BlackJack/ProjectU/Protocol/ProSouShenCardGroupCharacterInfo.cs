@@ -80,14 +80,14 @@ public sealed class ProSouShenCardGroupCharacterInfo : IMessage<ProSouShenCardGr
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenCardGroupCharacterInfo(ProSouShenCardGroupCharacterInfo _1)
+	public ProSouShenCardGroupCharacterInfo(ProSouShenCardGroupCharacterInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		ActiveSkillIds_ = _1.ActiveSkillIds_.Clone();
-		PassiveSkillIds_ = _1.PassiveSkillIds_.Clone();
-		SkinId_ = _1.SkinId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		ActiveSkillIds_ = p1.ActiveSkillIds_.Clone();
+		PassiveSkillIds_ = p1.PassiveSkillIds_.Clone();
+		SkinId_ = p1.SkinId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class ProSouShenCardGroupCharacterInfo : IMessage<ProSouShenCardGr
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenCardGroupCharacterInfo);
+		return Equals(p1 as ProSouShenCardGroupCharacterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenCardGroupCharacterInfo _1)
+	public bool Equals(ProSouShenCardGroupCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (!ActiveSkillIds_.Equals(_1.ActiveSkillIds_))
+		if (!ActiveSkillIds_.Equals(p1.ActiveSkillIds_))
 		{
 			return false;
 		}
-		if (!PassiveSkillIds_.Equals(_1.PassiveSkillIds_))
+		if (!PassiveSkillIds_.Equals(p1.PassiveSkillIds_))
 		{
 			return false;
 		}
-		if (SkinId != _1.SkinId)
+		if (SkinId != p1.SkinId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class ProSouShenCardGroupCharacterInfo : IMessage<ProSouShenCardGr
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
-		ActiveSkillIds_.WriteTo(_1, _repeated_ActiveSkillIds_codec);
-		PassiveSkillIds_.WriteTo(_1, _repeated_PassiveSkillIds_codec);
+		ActiveSkillIds_.WriteTo(p1, _repeated_ActiveSkillIds_codec);
+		PassiveSkillIds_.WriteTo(p1, _repeated_PassiveSkillIds_codec);
 		if (SkinId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SkinId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SkinId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,48 +202,48 @@ public sealed class ProSouShenCardGroupCharacterInfo : IMessage<ProSouShenCardGr
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenCardGroupCharacterInfo _1)
+	public void MergeFrom(ProSouShenCardGroupCharacterInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			ActiveSkillIds_.Add(_1.ActiveSkillIds_);
-			PassiveSkillIds_.Add(_1.PassiveSkillIds_);
-			if (_1.SkinId != 0)
+			ActiveSkillIds_.Add(p1.ActiveSkillIds_);
+			PassiveSkillIds_.Add(p1.PassiveSkillIds_);
+			if (p1.SkinId != 0)
 			{
-				SkinId = _1.SkinId;
+				SkinId = p1.SkinId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				ActiveSkillIds_.AddEntriesFrom(_1, _repeated_ActiveSkillIds_codec);
+				ActiveSkillIds_.AddEntriesFrom(p1, _repeated_ActiveSkillIds_codec);
 				break;
 			case 24u:
 			case 26u:
-				PassiveSkillIds_.AddEntriesFrom(_1, _repeated_PassiveSkillIds_codec);
+				PassiveSkillIds_.AddEntriesFrom(p1, _repeated_PassiveSkillIds_codec);
 				break;
 			case 32u:
-				SkinId = _1.ReadInt32();
+				SkinId = p1.ReadInt32();
 				break;
 			}
 		}

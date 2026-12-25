@@ -71,13 +71,13 @@ public sealed class ProLionDanceInfo : IMessage<ProLionDanceInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public ProLionDanceInfo(ProLionDanceInfo _1)
+	public ProLionDanceInfo(ProLionDanceInfo p1)
 		: this()
 	{
-		LionDanceSongs_ = _1.LionDanceSongs_.Clone();
-		TodayPlayTimes_ = _1.TodayPlayTimes_;
-		AccumulateCompletedCount_ = _1.AccumulateCompletedCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LionDanceSongs_ = p1.LionDanceSongs_.Clone();
+		TodayPlayTimes_ = p1.TodayPlayTimes_;
+		AccumulateCompletedCount_ = p1.AccumulateCompletedCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProLionDanceInfo : IMessage<ProLionDanceInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProLionDanceInfo);
+		return Equals(p1 as ProLionDanceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProLionDanceInfo _1)
+	public bool Equals(ProLionDanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!LionDanceSongs_.Equals(_1.LionDanceSongs_))
+		if (!LionDanceSongs_.Equals(p1.LionDanceSongs_))
 		{
 			return false;
 		}
-		if (TodayPlayTimes != _1.TodayPlayTimes)
+		if (TodayPlayTimes != p1.TodayPlayTimes)
 		{
 			return false;
 		}
-		if (AccumulateCompletedCount != _1.AccumulateCompletedCount)
+		if (AccumulateCompletedCount != p1.AccumulateCompletedCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProLionDanceInfo : IMessage<ProLionDanceInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		LionDanceSongs_.WriteTo(_1, _repeated_LionDanceSongs_codec);
+		LionDanceSongs_.WriteTo(p1, _repeated_LionDanceSongs_codec);
 		if (TodayPlayTimes != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TodayPlayTimes);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TodayPlayTimes);
 		}
 		if (AccumulateCompletedCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(AccumulateCompletedCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(AccumulateCompletedCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProLionDanceInfo : IMessage<ProLionDanceInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProLionDanceInfo _1)
+	public void MergeFrom(ProLionDanceInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			LionDanceSongs_.Add(_1.LionDanceSongs_);
-			if (_1.TodayPlayTimes != 0)
+			LionDanceSongs_.Add(p1.LionDanceSongs_);
+			if (p1.TodayPlayTimes != 0)
 			{
-				TodayPlayTimes = _1.TodayPlayTimes;
+				TodayPlayTimes = p1.TodayPlayTimes;
 			}
-			if (_1.AccumulateCompletedCount != 0)
+			if (p1.AccumulateCompletedCount != 0)
 			{
-				AccumulateCompletedCount = _1.AccumulateCompletedCount;
+				AccumulateCompletedCount = p1.AccumulateCompletedCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				LionDanceSongs_.AddEntriesFrom(_1, _repeated_LionDanceSongs_codec);
+				LionDanceSongs_.AddEntriesFrom(p1, _repeated_LionDanceSongs_codec);
 				break;
 			case 16u:
-				TodayPlayTimes = _1.ReadInt32();
+				TodayPlayTimes = p1.ReadInt32();
 				break;
 			case 24u:
-				AccumulateCompletedCount = _1.ReadInt32();
+				AccumulateCompletedCount = p1.ReadInt32();
 				break;
 			}
 		}

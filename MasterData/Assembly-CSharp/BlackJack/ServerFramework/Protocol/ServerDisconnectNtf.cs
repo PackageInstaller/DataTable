@@ -44,11 +44,11 @@ public sealed class ServerDisconnectNtf : IMessage<ServerDisconnectNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ServerDisconnectNtf(ServerDisconnectNtf _1)
+	public ServerDisconnectNtf(ServerDisconnectNtf p1)
 		: this()
 	{
-		ErrorCode_ = _1.ErrorCode_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ErrorCode_ = p1.ErrorCode_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class ServerDisconnectNtf : IMessage<ServerDisconnectNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ServerDisconnectNtf);
+		return Equals(p1 as ServerDisconnectNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ServerDisconnectNtf _1)
+	public bool Equals(ServerDisconnectNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ErrorCode != _1.ErrorCode)
+		if (ErrorCode != p1.ErrorCode)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class ServerDisconnectNtf : IMessage<ServerDisconnectNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ErrorCode != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ErrorCode);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ErrorCode);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class ServerDisconnectNtf : IMessage<ServerDisconnectNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ServerDisconnectNtf _1)
+	public void MergeFrom(ServerDisconnectNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ErrorCode != 0)
+			if (p1.ErrorCode != 0)
 			{
-				ErrorCode = _1.ErrorCode;
+				ErrorCode = p1.ErrorCode;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				ErrorCode = _1.ReadInt32();
+				ErrorCode = p1.ReadInt32();
 			}
 		}
 	}

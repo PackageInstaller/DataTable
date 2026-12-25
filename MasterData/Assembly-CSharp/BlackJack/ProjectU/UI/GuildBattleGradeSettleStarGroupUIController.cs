@@ -27,41 +27,41 @@ public class GuildBattleGradeSettleStarGroupUIController : UIControllerBase
 		m_starList.AddRange(m_starRoot.GetComponentsInChildren<CommonUIStateController>());
 	}
 
-	public void UpdateStar(int _1, int _1, bool _1 = false)
+	public void UpdateStar(int p1, int p2, bool p3 = false)
 	{
-		m_starCount = _1;
-		m_maxStarCount = _1;
+		m_starCount = p1;
+		m_maxStarCount = p2;
 		for (int i = 0; i < m_starList.Count; i++)
 		{
-			m_starList.get_Item(i).SetToUIStateExtra((i < _1) ? "Show" : "Close", _1);
-			m_starList.get_Item(i).SetActiveSafely(i < _1);
+			m_starList.get_Item(i).SetToUIStateExtra((i < p1) ? "Show" : "Close", p3);
+			m_starList.get_Item(i).SetActiveSafely(i < p2);
 		}
 	}
 
-	public List<UIProcess> GetStarChangeProcess(int _1, int _1 = 0, bool _1 = true)
+	public List<UIProcess> GetStarChangeProcess(int p1, int p2 = 0, bool p3 = true)
 	{
-		_1 = Mathf.Min(m_maxStarCount, _1);
-		_1 = Mathf.Max(0, _1);
+		p1 = Mathf.Min(m_maxStarCount, p1);
+		p1 = Mathf.Max(0, p1);
 		List<UIProcess> list = new List<UIProcess>();
-		if (_1 > _1)
+		if (p1 > p2)
 		{
-			for (int i = _1; i < _1; i++)
+			for (int i = p2; i < p1; i++)
 			{
-				list.Add(GetStarUIProcess(_1, m_starList.get_Item(i)));
+				list.Add(GetStarUIProcess(p3, m_starList.get_Item(i)));
 			}
 		}
-		else if (_1 < _1)
+		else if (p1 < p2)
 		{
-			for (int num = _1 - 1; num > _1 - 1; num--)
+			for (int num = p2 - 1; num > p1 - 1; num--)
 			{
-				list.Add(GetStarUIProcess(_1, m_starList.get_Item(num)));
+				list.Add(GetStarUIProcess(p3, m_starList.get_Item(num)));
 			}
 		}
 		return list;
 	}
 
-	private UIProcess GetStarUIProcess(bool _1, CommonUIStateController _1)
+	private UIProcess GetStarUIProcess(bool p1, CommonUIStateController p2)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(_1, _1 ? "Up" : "Down"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(p2, p1 ? "Up" : "Down"));
 	}
 }

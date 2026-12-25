@@ -4,23 +4,23 @@ namespace BlackJack.ProjectU.Common;
 
 public static class GridPostionExtensions
 {
-	public static Grid2D _0024YH(this GridPosition _1)
+	public static Grid2D _0024YH(this GridPosition p1)
 	{
-		return new Grid2D(_1.X, _1.Y);
+		return new Grid2D(p1.X, p1.Y);
 	}
 
-	public static GridPosition _0024zH(this Grid2D _1)
+	public static GridPosition _0024zH(this Grid2D p1)
 	{
 		return new GridPosition
 		{
-			X = _1.X,
-			Y = _1.Y
+			X = p1.X,
+			Y = p1.Y
 		};
 	}
 
-	public static bool _0024ZH(this GridPosition _1, Grid2D _1)
+	public static bool _0024ZH(this GridPosition p1, Grid2D p2)
 	{
-		if (_1.X == _1.m_x && _1.Y == _1.m_y)
+		if (p1.X == p2.m_x && p1.Y == p2.m_y)
 		{
 			return true;
 		}

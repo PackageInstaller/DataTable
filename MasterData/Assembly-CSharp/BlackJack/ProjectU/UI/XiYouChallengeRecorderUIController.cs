@@ -46,7 +46,7 @@ public class XiYouChallengeRecorderUIController : UIControllerBase
 	{
 		get
 		{
-			XiYouChallengeRecordItemUIController xiYouChallengeRecordItemUIController = m_recordPool.GetList().FirstOrDefault((XiYouChallengeRecordItemUIController xiYouChallengeRecordItemUIController2) => xiYouChallengeRecordItemUIController2.isActiveAndEnabled && xiYouChallengeRecordItemUIController2.IsSelect);
+			XiYouChallengeRecordItemUIController xiYouChallengeRecordItemUIController = m_recordPool.GetList().FirstOrDefault((XiYouChallengeRecordItemUIController p1) => p1.isActiveAndEnabled && p1.IsSelect);
 			if (!(xiYouChallengeRecordItemUIController != null) || xiYouChallengeRecordItemUIController.RecordInfo == null)
 			{
 				return 0;
@@ -63,36 +63,36 @@ public class XiYouChallengeRecorderUIController : UIControllerBase
 		m_recordItemProto.SetActive(value: false);
 	}
 
-	public void ShowInfos(List<XiyouGameRecordInfo> _1, bool _1 = false)
+	public void ShowInfos(List<XiyouGameRecordInfo> p1, bool p2 = false)
 	{
 		m_recordPool.Deactive();
-		if (_1 && _1.Count < ConfigDataXiyouConstInfo.ConstValue.GameRecordMax)
+		if (p2 && p1.Count < ConfigDataXiyouConstInfo.ConstValue.GameRecordMax)
 		{
 			XiYouChallengeRecordItemUIController xiYouChallengeRecordItemUIController = m_recordPool.Allocate();
-			xiYouChallengeRecordItemUIController.FillInfo(null, false, true);
+			xiYouChallengeRecordItemUIController.FillInfo(null, p2: false, p3: true);
 			xiYouChallengeRecordItemUIController.ActionOnClickRecord = OnClickRecord;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			XiyouGameRecordInfo xiyouGameRecordInfo = _1.get_Item(i);
+			XiyouGameRecordInfo p3 = p1.get_Item(i);
 			XiYouChallengeRecordItemUIController xiYouChallengeRecordItemUIController2 = m_recordPool.Allocate();
-			xiYouChallengeRecordItemUIController2.FillInfo(xiyouGameRecordInfo, !_1 && i == 0);
+			xiYouChallengeRecordItemUIController2.FillInfo(p3, !p2 && i == 0);
 			xiYouChallengeRecordItemUIController2.ActionOnClickRecord = OnClickRecord;
 			xiYouChallengeRecordItemUIController2.ActionOnReviewRecord = OnRecordReview;
 		}
-		m_topState.SetToUIStateExtra(_1 ? "Normal" : "BlockBackBtn");
-		m_recordBottomTipGo.SetActiveSafely(_1);
-		string text = $"{Enumerable.Count(_1)}/{ConfigDataXiyouConstInfo.ConstValue.GameRecordMax}";
-		m_recordCount.SetTextSafely(text);
+		m_topState.SetToUIStateExtra(p2 ? "Normal" : "BlockBackBtn");
+		m_recordBottomTipGo.SetActiveSafely(p2);
+		string p4 = $"{Enumerable.Count(p1)}/{ConfigDataXiyouConstInfo.ConstValue.GameRecordMax}";
+		m_recordCount.SetTextSafely(p4);
 	}
 
-	public void ShowUI(bool _1, Action _1 = null)
+	public void ShowUI(bool p1, Action p2 = null)
 	{
-		m_recorderState.SetToUIStateExtra(_1 ? "Show" : "Close", _1: false, _1: false, (bool flag) =>
+		m_recorderState.SetToUIStateExtra(p1 ? "Show" : "Close", p2: false, p3: false, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
@@ -105,25 +105,25 @@ public class XiYouChallengeRecorderUIController : UIControllerBase
 		}
 	}
 
-	private void OnClickRecord(int _1)
+	private void OnClickRecord(int p1)
 	{
 		foreach (XiYouChallengeRecordItemUIController item in from xiYouChallengeRecordItemUIController in m_recordPool.GetList()
 			where xiYouChallengeRecordItemUIController.isActiveAndEnabled
 			select xiYouChallengeRecordItemUIController)
 		{
-			item.IsSelect = (_1 == 0 && item.RecordInfo == null) || (item.RecordInfo != null && item.RecordInfo.RecordId == _1);
+			item.IsSelect = (p1 == 0 && item.RecordInfo == null) || (item.RecordInfo != null && item.RecordInfo.RecordId == p1);
 		}
 		if (ActionOnSelectRecord != null)
 		{
-			ActionOnSelectRecord(_1);
+			ActionOnSelectRecord(p1);
 		}
 	}
 
-	private void OnRecordReview(int _1)
+	private void OnRecordReview(int p1)
 	{
 		if (ActionOnRecordReview == null)
 		{
-			XiyouGameRecordInfo xiyouGameRecordInfo = GameStaticVar.gamePlayer._0024jFe(_1);
+			XiyouGameRecordInfo xiyouGameRecordInfo = GameStaticVar.gamePlayer._0024TGe(p1);
 			if (xiyouGameRecordInfo != null)
 			{
 				XiYouRogueGroupInfoUITask.StartUITask(null, xiyouGameRecordInfo);
@@ -131,7 +131,7 @@ public class XiYouChallengeRecorderUIController : UIControllerBase
 		}
 		else
 		{
-			ActionOnRecordReview(_1);
+			ActionOnRecordReview(p1);
 		}
 	}
 }

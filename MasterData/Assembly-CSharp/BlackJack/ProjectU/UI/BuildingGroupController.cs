@@ -25,15 +25,15 @@ public class BuildingGroupController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Refresh(ConfigDataHomeBuildingLevelInfo _1, HomeBuildingType _1, UIIntent _1)
+	public void Refresh(ConfigDataHomeBuildingLevelInfo p1, HomeBuildingType p2, UIIntent p3)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			Debug.Log("BuildingGroupController Started");
-			m_state.SetToUIStateExtra((_1.Level == 0) ? "Empty" : "Normal");
-			Debug.Log(_1.BuildingIconPath);
-			m_buildingImage.sprite = AssetUtility.GetSprite(_1.BuildingIconPath);
-			m_btnCtrl.UpdateStatus(_1);
+			m_state.SetToUIStateExtra((p1.Level == 0) ? "Empty" : "Normal");
+			Debug.Log(p1.BuildingIconPath);
+			m_buildingImage.sprite = AssetUtility.GetSprite(p1.BuildingIconPath);
+			m_btnCtrl.UpdateStatus(p2);
 			Debug.Log("BuildingGroupController Ended");
 		}
 	}

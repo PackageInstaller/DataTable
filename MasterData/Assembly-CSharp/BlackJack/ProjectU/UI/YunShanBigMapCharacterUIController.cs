@@ -21,33 +21,33 @@ public class YunShanBigMapCharacterUIController : UIControllerBase
 
 	public float TeleportEffectDuration => m_playerTeleportEffect.main.duration;
 
-	public void PlayMoveAni(string _1, string _1, Action<bool> _1)
+	public void PlayMoveAni(string p1, string p2, Action<bool> p3)
 	{
-		m_playerStateCtrl.SetToUIStateExtra(_1);
-		m_playerPosStateCtrl.SetToUIStateExtra(_1, _1: false, _1: true, _1);
+		m_playerStateCtrl.SetToUIStateExtra(p1);
+		m_playerPosStateCtrl.SetToUIStateExtra(p2, p2: false, p3: true, p3);
 	}
 
-	public void ShowOrHidePlayer(bool _1)
+	public void ShowOrHidePlayer(bool p1)
 	{
-		m_playerStateRect.gameObject.SetActiveSafely(_1);
+		m_playerStateRect.gameObject.SetActiveSafely(p1);
 	}
 
-	public void UpdateStandState(int _1)
+	public void UpdateStandState(int p1)
 	{
-		string text = $"Stand{_1}";
-		m_playerPosStateCtrl.SetToUIStateExtra(text);
+		string p2 = $"Stand{p1}";
+		m_playerPosStateCtrl.SetToUIStateExtra(p2);
 		m_playerStateCtrl.SetToUIStateExtra("Standby");
 	}
 
 	public void PlayTeleportEffect()
 	{
-		m_playerTeleportEffect.SetActiveSafely(_1: true);
+		m_playerTeleportEffect.SetActiveSafely(p2: true);
 		m_playerTeleportEffect.Simulate(0f);
 		m_playerTeleportEffect.Play();
 	}
 
 	public void StopTeleportEffect()
 	{
-		m_playerTeleportEffect.SetActiveSafely(_1: false);
+		m_playerTeleportEffect.SetActiveSafely(p2: false);
 	}
 }

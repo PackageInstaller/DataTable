@@ -19,21 +19,21 @@ public class JiuRuTowerLevelDescBaseUITask : UITask
 
 	protected const string ParamKey_TowerType = "TowerType";
 
-	public JiuRuTowerLevelDescBaseUITask(string _1)
-		: base(_1)
+	public JiuRuTowerLevelDescBaseUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -82,51 +82,51 @@ public class JiuRuTowerLevelDescBaseUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_baseCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_baseCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnAffixTabDescButtonClick(int _1)
+	private void OnAffixTabDescButtonClick(int p1)
 	{
 		Debug.Log("JiuRuTowerLevelDescBaseUITask.OnAffixTabDescButtonClick");
-		m_baseCtrl.ShowOrCloseAffixDescPanel(_1: true);
+		m_baseCtrl.ShowOrCloseAffixDescPanel(p1: true);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuTowerLevelDescBaseUITask.OnBackButtonClick");
-		PlayUIProcess(m_baseCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_baseCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	protected virtual void OnBattleButtonClick(UIControllerBase _1)
+	protected virtual void OnBattleButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuTowerLevelDescBaseUITask.OnBattleButtonClick");
 	}
 
-	protected virtual void OnWeakenButtonClick(GameObject _1)
+	protected virtual void OnWeakenButtonClick(GameObject p1)
 	{
 		Debug.Log("JiuRuTowerLevelDescBaseUITask.OnWeakenButtonClick");
 		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(m_curLevelId);
 		if (configDataJiuruTowerLevelInfo.IsShowWeakenBuff)
 		{
-			JiuRuTowerBuffDescUITask.StartUITask(configDataJiuruTowerLevelInfo.WeakenAffixId, _1);
+			JiuRuTowerBuffDescUITask.StartUITask(configDataJiuruTowerLevelInfo.WeakenAffixId, p1);
 		}
 	}
 
-	protected virtual void InitPipeLineCtx(UIIntent _1)
+	protected virtual void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_curLevelId = uIIntentCustom.GetStructParam<int>("LevelId");
 			m_towerType = uIIntentCustom.GetStructParam<JiuruTowerType>("TowerType");
 		}
 	}
 
-	protected void SendBattleStartNetTask(JiuruTowerType _1, int _1, int _1, int _1)
+	protected void SendBattleStartNetTask(JiuruTowerType p1, int p2, int p3, int p4)
 	{
-		JiuRuTowerUtil.SendBattleStartNetTask(_1, _1, _1, _1);
+		JiuRuTowerUtil.SendBattleStartNetTask(p1, p2, p3, p4);
 	}
 }

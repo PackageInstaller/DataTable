@@ -8,7 +8,7 @@ using UnityEngine.Events;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class TaiWuXiShuaiBuyUITask(string _1) : UITask(_1)
+public sealed class TaiWuXiShuaiBuyUITask(string p1) : UITask(p1)
 {
 	private const string ParamEntryId = "EntryId";
 
@@ -57,12 +57,12 @@ public sealed class TaiWuXiShuaiBuyUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static TaiWuXiShuaiBuyUITask StartUITask(int _1, UIIntent _1, int _1 = 0, Action _1 = null)
+	public static TaiWuXiShuaiBuyUITask StartUITask(int p1, UIIntent p2, int p3 = 0, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TaiWuXiShuaiBuyUITask).Name);
-		uIIntentReturnable.SetParam("EntryId", _1);
-		uIIntentReturnable.SetParam("SelectedToolId", _1);
-		uIIntentReturnable.SetParam("ActionOnBuySuccess", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(TaiWuXiShuaiBuyUITask).Name);
+		uIIntentReturnable.SetParam("EntryId", p1);
+		uIIntentReturnable.SetParam("SelectedToolId", p3);
+		uIIntentReturnable.SetParam("ActionOnBuySuccess", p4);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as TaiWuXiShuaiBuyUITask;
 	}
 
@@ -110,7 +110,7 @@ public sealed class TaiWuXiShuaiBuyUITask(string _1) : UITask(_1)
 		}
 		if (m_mainCtrl != null && (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume))
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: true);
+			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: true);
 			if (uIProcess != null)
 			{
 				PlayUIProcess(uIProcess);
@@ -131,39 +131,39 @@ public sealed class TaiWuXiShuaiBuyUITask(string _1) : UITask(_1)
 		base.ClearAllContextAndRes();
 	}
 
-	private void BindPanelEvents(int _1, Action<UIControllerBase> _1, Action<UIControllerBase> _1, Action<UIControllerBase> _1, Action<UIControllerBase> _1, UnityAction<string> _1)
+	private void BindPanelEvents(int p1, Action<UIControllerBase> p2, Action<UIControllerBase> p3, Action<UIControllerBase> p4, Action<UIControllerBase> p5, UnityAction<string> p6)
 	{
-		m_mainCtrl.SetPanelButtonClickListener(_1, "m_addButton", _1);
-		m_mainCtrl.SetPanelButtonClickListener(_1, "m_minusButton", _1);
-		m_mainCtrl.SetPanelButtonClickListener(_1, "m_maxButton", _1);
-		m_mainCtrl.SetPanelButtonClickListener(_1, "m_buyButton", _1);
-		m_mainCtrl.AddPanelInputValueChangedListener(_1, _1);
+		m_mainCtrl.SetPanelButtonClickListener(p1, "m_addButton", p2);
+		m_mainCtrl.SetPanelButtonClickListener(p1, "m_minusButton", p3);
+		m_mainCtrl.SetPanelButtonClickListener(p1, "m_maxButton", p4);
+		m_mainCtrl.SetPanelButtonClickListener(p1, "m_buyButton", p5);
+		m_mainCtrl.AddPanelInputValueChangedListener(p1, p6);
 	}
 
-	private void UnbindPanelEvents(int _1, UnityAction<string> _1)
+	private void UnbindPanelEvents(int p1, UnityAction<string> p2)
 	{
-		m_mainCtrl.SetPanelButtonClickListener(_1, "m_addButton", null);
-		m_mainCtrl.SetPanelButtonClickListener(_1, "m_minusButton", null);
-		m_mainCtrl.SetPanelButtonClickListener(_1, "m_maxButton", null);
-		m_mainCtrl.SetPanelButtonClickListener(_1, "m_buyButton", null);
-		m_mainCtrl.RemovePanelInputValueChangedListener(_1, _1);
+		m_mainCtrl.SetPanelButtonClickListener(p1, "m_addButton", null);
+		m_mainCtrl.SetPanelButtonClickListener(p1, "m_minusButton", null);
+		m_mainCtrl.SetPanelButtonClickListener(p1, "m_maxButton", null);
+		m_mainCtrl.SetPanelButtonClickListener(p1, "m_buyButton", null);
+		m_mainCtrl.RemovePanelInputValueChangedListener(p1, p2);
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		UIProcess uIProcess = ((m_mainCtrl == null) ? null : m_mainCtrl.CreateUIProcess(_1: false));
+		UIProcess uIProcess = ((m_mainCtrl == null) ? null : m_mainCtrl.CreateUIProcess(p1: false));
 		if (uIProcess == null)
 		{
 			Pause();
 			return;
 		}
-		PlayUIProcess(uIProcess, _1: true, delegate
+		PlayUIProcess(uIProcess, p2: true, (UIProcess uIProcess2, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnCurrencyClick(UIControllerBase _1)
+	private void OnCurrencyClick(UIControllerBase p1)
 	{
 		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(m_entryId);
 		if (configDataTaiWuXiShuaiEntryInfo != null && configDataTaiWuXiShuaiEntryInfo.CurrencyItemId > 0 && !(m_mainCtrl == null) && !(m_mainCtrl.m_currencyButton == null))
@@ -172,78 +172,78 @@ public sealed class TaiWuXiShuaiBuyUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnLeftAddClick(UIControllerBase _1)
+	private void OnLeftAddClick(UIControllerBase p1)
 	{
 		AddCount(0, 1);
 	}
 
-	private void OnLeftMinusClick(UIControllerBase _1)
+	private void OnLeftMinusClick(UIControllerBase p1)
 	{
 		AddCount(0, -1);
 	}
 
-	private void OnLeftMaxClick(UIControllerBase _1)
+	private void OnLeftMaxClick(UIControllerBase p1)
 	{
 		SetMaxCount(0);
 	}
 
-	private void OnLeftBuyClick(UIControllerBase _1)
+	private void OnLeftBuyClick(UIControllerBase p1)
 	{
 		BuyTool(0);
 	}
 
-	private void OnRightAddClick(UIControllerBase _1)
+	private void OnRightAddClick(UIControllerBase p1)
 	{
 		AddCount(1, 1);
 	}
 
-	private void OnRightMinusClick(UIControllerBase _1)
+	private void OnRightMinusClick(UIControllerBase p1)
 	{
 		AddCount(1, -1);
 	}
 
-	private void OnRightMaxClick(UIControllerBase _1)
+	private void OnRightMaxClick(UIControllerBase p1)
 	{
 		SetMaxCount(1);
 	}
 
-	private void OnRightBuyClick(UIControllerBase _1)
+	private void OnRightBuyClick(UIControllerBase p1)
 	{
 		BuyTool(1);
 	}
 
-	private void OnLeftInputValueChanged(string _1)
+	private void OnLeftInputValueChanged(string p1)
 	{
-		OnInputValueChanged(0, _1);
+		OnInputValueChanged(0, p1);
 	}
 
-	private void OnRightInputValueChanged(string _1)
+	private void OnRightInputValueChanged(string p1)
 	{
-		OnInputValueChanged(1, _1);
+		OnInputValueChanged(1, p1);
 	}
 
-	private void OnInputValueChanged(int _1, string _1)
+	private void OnInputValueChanged(int p1, string p2)
 	{
 		if (!m_isRefreshingView)
 		{
-			SetInputCount(_1, _1, _1: false);
+			SetInputCount(p1, p2, p3: false);
 		}
 	}
 
-	private void AddCount(int _1, int _1)
+	private void AddCount(int p1, int p2)
 	{
-		ConfigDataTaiWuXiShuaiToolInfo toolConfig = GetToolConfig(_1);
+		ConfigDataTaiWuXiShuaiToolInfo toolConfig = GetToolConfig(p1);
 		if (toolConfig != null)
 		{
 			int val = Math.Max(1, TaiWuXiShuaiViewDataUtility.GetToolBuyMaxCount(m_entryId, toolConfig));
-			m_buyCounts.set_Item(toolConfig.ID, Math.Max(1, Math.Min(val, GetBuyCount(toolConfig.ID) + _1)));
+			m_buyCounts.set_Item(toolConfig.ID, Math.Max(1, Math.Min(val, GetBuyCount(toolConfig.ID) + p2)));
 			UpdateView();
 		}
 	}
 
-	private void SetMaxCount(int _1)
+	private void SetMaxCount(int p1)
 	{
-		ConfigDataTaiWuXiShuaiToolInfo toolConfig = GetToolConfig(_1);
+		ConfigDataTaiWuXiShuaiToolInfo toolConfig = GetToolConfig(p1);
 		if (toolConfig != null)
 		{
 			m_buyCounts.set_Item(toolConfig.ID, Math.Max(1, TaiWuXiShuaiViewDataUtility.GetToolBuyMaxCount(m_entryId, toolConfig)));
@@ -251,23 +251,23 @@ public sealed class TaiWuXiShuaiBuyUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private bool SetInputCount(int _1, string _1, bool _1)
+	private bool SetInputCount(int p1, string p2, bool p3)
 	{
-		ConfigDataTaiWuXiShuaiToolInfo toolConfig = GetToolConfig(_1);
+		ConfigDataTaiWuXiShuaiToolInfo toolConfig = GetToolConfig(p1);
 		if (toolConfig == null)
 		{
 			return false;
 		}
 		int result = 1;
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p2))
 		{
 			m_buyCounts.set_Item(toolConfig.ID, 1);
 			UpdateView();
 			return true;
 		}
-		if (!int.TryParse(_1, out result))
+		if (!int.TryParse(p2, out result))
 		{
-			if (_1)
+			if (p3)
 			{
 				TipWindowUITask.ShowTipWindow(16181, TipWindowUITask.TipType.Normal);
 			}
@@ -280,21 +280,21 @@ public sealed class TaiWuXiShuaiBuyUITask(string _1) : UITask(_1)
 		return true;
 	}
 
-	private void BuyTool(int _1)
+	private void BuyTool(int p1)
 	{
-		if (!SetInputCount(_1, (m_mainCtrl == null) ? string.Empty : m_mainCtrl.GetPanelInputText(_1), _1: true))
+		if (!SetInputCount(p1, (m_mainCtrl == null) ? string.Empty : m_mainCtrl.GetPanelInputText(p1), p3: true))
 		{
 			return;
 		}
-		ConfigDataTaiWuXiShuaiToolInfo toolCfg = GetToolConfig(_1);
+		ConfigDataTaiWuXiShuaiToolInfo toolCfg = GetToolConfig(p1);
 		if (toolCfg == null)
 		{
 			return;
 		}
 		int buyCount = GetBuyCount(toolCfg.ID);
-		if (!GameStaticVar.gamePlayer._0024tEe(m_entryId, toolCfg.ID, buyCount, out var _2))
+		if (!GameStaticVar.gamePlayer._0024Bge(m_entryId, toolCfg.ID, buyCount, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		new TaiWuXiShuaiToolBuyNetTask(m_entryId, toolCfg.ID, buyCount).Send((TaiWuXiShuaiToolBuyNetTask taiWuXiShuaiToolBuyNetTask) =>
@@ -335,27 +335,27 @@ public sealed class TaiWuXiShuaiBuyUITask(string _1) : UITask(_1)
 			if (toolConfig != null)
 			{
 				int buyCount = GetBuyCount(toolConfig.ID);
-				m_canBuyStates.set_Item(toolConfig.ID, GameStaticVar.gamePlayer._0024tEe(m_entryId, toolConfig.ID, buyCount, out var _));
+				m_canBuyStates.set_Item(toolConfig.ID, GameStaticVar.gamePlayer._0024Bge(m_entryId, toolConfig.ID, buyCount, out var _));
 			}
 		}
 	}
 
-	private int GetBuyCount(int _1)
+	private int GetBuyCount(int p1)
 	{
-		if (!m_buyCounts.TryGetValue(_1, out var value))
+		if (!m_buyCounts.TryGetValue(p1, out var value))
 		{
 			return 1;
 		}
 		return Math.Max(1, value);
 	}
 
-	private ConfigDataTaiWuXiShuaiToolInfo GetToolConfig(int _1)
+	private ConfigDataTaiWuXiShuaiToolInfo GetToolConfig(int p1)
 	{
-		if (_1 < 0 || _1 >= m_toolConfigs.Count)
+		if (p1 < 0 || p1 >= m_toolConfigs.Count)
 		{
 			return null;
 		}
-		return m_toolConfigs.get_Item(_1);
+		return m_toolConfigs.get_Item(p1);
 	}
 
 	private void RefreshToolConfigs()
@@ -364,7 +364,7 @@ public sealed class TaiWuXiShuaiBuyUITask(string _1) : UITask(_1)
 		List<ConfigDataTaiWuXiShuaiToolInfo> toolConfigs = TaiWuXiShuaiViewDataUtility.GetToolConfigs();
 		if (m_selectedToolId > 0)
 		{
-			ConfigDataTaiWuXiShuaiToolInfo configDataTaiWuXiShuaiToolInfo = toolConfigs.Find((ConfigDataTaiWuXiShuaiToolInfo configDataTaiWuXiShuaiToolInfo2) => configDataTaiWuXiShuaiToolInfo2.ID == m_selectedToolId);
+			ConfigDataTaiWuXiShuaiToolInfo configDataTaiWuXiShuaiToolInfo = toolConfigs.Find((ConfigDataTaiWuXiShuaiToolInfo p1) => p1.ID == m_selectedToolId);
 			if (configDataTaiWuXiShuaiToolInfo != null)
 			{
 				m_toolConfigs.Add(configDataTaiWuXiShuaiToolInfo);

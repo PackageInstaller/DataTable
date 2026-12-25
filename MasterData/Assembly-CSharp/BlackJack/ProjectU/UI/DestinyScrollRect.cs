@@ -23,15 +23,15 @@ public class DestinyScrollRect : ScrollRect
 
 	private float preY;
 
-	public override void OnBeginDrag(PointerEventData _1)
+	public override void OnBeginDrag(PointerEventData p1)
 	{
 		if (Input.touchCount <= 1)
 		{
-			base.OnBeginDrag(_1);
+			base.OnBeginDrag(p1);
 		}
 	}
 
-	public override void OnDrag(PointerEventData _1)
+	public override void OnDrag(PointerEventData p1)
 	{
 		if (Input.touchCount > 1)
 		{
@@ -40,11 +40,11 @@ public class DestinyScrollRect : ScrollRect
 		else if (Input.touchCount == 1 && touchNum > 1)
 		{
 			touchNum = Input.touchCount;
-			base.OnBeginDrag(_1);
+			base.OnBeginDrag(p1);
 		}
 		else
 		{
-			base.OnDrag(_1);
+			base.OnDrag(p1);
 		}
 	}
 

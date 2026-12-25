@@ -1,10 +1,10 @@
 namespace BlackJack.ProjectU.UI;
 
-public struct PeakArenaBanPickData(bool _1, bool _1, int _1)
+public struct PeakArenaBanPickData(bool p1, bool p2, int p3)
 {
-	public bool isFirstHand = _1;
+	public bool isFirstHand = p1;
 
-	public bool isPickOperation = _1;
+	public bool isPickOperation = p2;
 
-	public int operateNum = _1;
+	public int operateNum = p3;
 }

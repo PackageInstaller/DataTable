@@ -11,11 +11,11 @@ public class ArenaSetDefensiveTeamReqNetTask : ArenaNetTask
 
 	private readonly List<ArenaPlayerCharActionInfo> m_defensiveHeroes;
 
-	public ArenaSetDefensiveTeamReqNetTask(int _1, List<ArenaPlayerCharActionInfo> _1, int _1)
+	public ArenaSetDefensiveTeamReqNetTask(int p1, List<ArenaPlayerCharActionInfo> p2, int p3)
 	{
-		m_arenaBattleId = _1;
-		m_defensiveHeroes = _1;
-		m_arenaBattleAssistId = _1;
+		m_arenaBattleId = p1;
+		m_defensiveHeroes = p2;
+		m_arenaBattleAssistId = p3;
 	}
 
 	protected override bool StartNetWorking()

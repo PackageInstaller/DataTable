@@ -116,16 +116,16 @@ public class SceneManager : ITickable
 		return m_instance;
 	}
 
-	public bool Initlize(int _1, int _1, int _1, int _1, Vector3 _1, bool _1 = false, bool _1 = false)
+	public bool Initlize(int p1, int p2, int p3, int p4, Vector3 p5, bool p6 = false, bool p7 = false)
 	{
 		Debug.Log("SceneManager.Initlize start");
-		m_designScreenWidth = _1;
-		m_designScreenHeight = _1;
-		m_trigerWidth2ShrinkScale = _1;
-		m_trigerHeight2ShrinkScale = _1;
-		m_layerOffset = _1;
-		m_useOrthographicForUILayer = _1;
-		m_enableLayerReserve = _1;
+		m_designScreenWidth = p1;
+		m_designScreenHeight = p2;
+		m_trigerWidth2ShrinkScale = p3;
+		m_trigerHeight2ShrinkScale = p4;
+		m_layerOffset = p5;
+		m_useOrthographicForUILayer = p7;
+		m_enableLayerReserve = p6;
 		if (!CreateSceneRoot())
 		{
 			Debug.LogError("SceneManager.Initlize CreateSceneRoot fail");
@@ -225,65 +225,65 @@ public class SceneManager : ITickable
 		return true;
 	}
 
-	public void CreateLayer(Type _1, string _1, string _1, Action<SceneLayerBase> _1, bool _1 = false)
+	public void CreateLayer(Type p1, string p2, string p3, Action<SceneLayerBase> p4, bool p5 = false)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p2))
 		{
 			throw new Exception("CreateLayer need a name");
 		}
 		if (!m_enableLayerReserve)
 		{
-			_1 = false;
+			p5 = false;
 		}
-		SceneLayerBase sceneLayerBase = FindLayerByName(_1);
+		SceneLayerBase sceneLayerBase = FindLayerByName(p2);
 		if (sceneLayerBase != null)
 		{
 			if (sceneLayerBase.IsReserve() && sceneLayerBase.State == SceneLayerBase.LayerState.Unused)
 			{
-				_1(sceneLayerBase);
+				p4(sceneLayerBase);
 				return;
 			}
-			Debug.LogError("CreateLayer oldLayer state error. LayerName:{0},LayerType:{1},respath:{2},IsReserve:{3},LayerState:{4}", _1, _1, _1, sceneLayerBase.IsReserve(), sceneLayerBase.State);
-			_1(null);
+			Debug.LogError("CreateLayer oldLayer state error. LayerName:{0},LayerType:{1},respath:{2},IsReserve:{3},LayerState:{4}", p2, p1, p3, sceneLayerBase.IsReserve(), sceneLayerBase.State);
+			p4(null);
 		}
 		else
 		{
-			if (m_layerDict.ContainsKey(_1))
+			if (m_layerDict.ContainsKey(p2))
 			{
-				throw new Exception($"CreateLayer name conflict {_1}");
+				throw new Exception($"CreateLayer name conflict {p2}");
 			}
-			if (_1 == typeof(UISceneLayer))
+			if (p1 == typeof(UISceneLayer))
 			{
-				CreateUILayer(_1, _1, _1, _1);
+				CreateUILayer(p2, p3, p4, p5);
 			}
-			else if (_1 == typeof(ThreeDSceneLayer))
+			else if (p1 == typeof(ThreeDSceneLayer))
 			{
-				Create3DLayer(_1, _1, _1, _1);
+				Create3DLayer(p2, p3, p4, p5);
 			}
-			else if (_1 == typeof(UnitySceneLayer))
+			else if (p1 == typeof(UnitySceneLayer))
 			{
-				CreateUnitySceneLayer(_1, _1, _1);
+				CreateUnitySceneLayer(p2, p3, p4);
 			}
 		}
 	}
 
-	private void CreateUILayer(string _1, string _1, Action<SceneLayerBase> _1, bool _1 = false)
+	private void CreateUILayer(string p1, string p2, Action<SceneLayerBase> p3, bool p4 = false)
 	{
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_uiLayerRootPrefab);
 		Util.RemoveCloneFromGameObjectName(gameObject);
-		gameObject.name = _1 + "_LayerRoot";
+		gameObject.name = p1 + "_LayerRoot";
 		UISceneLayer layer = gameObject.GetComponent<UISceneLayer>();
-		layer.SetName(_1);
-		layer.SetReserve(_1);
-		m_layerDict.Add(_1, layer);
-		if (_1 == null)
+		layer.SetName(p1);
+		layer.SetReserve(p4);
+		m_layerDict.Add(p1, layer);
+		if (p2 == null)
 		{
 			AddLayerToUnused(layer);
-			_1(layer);
+			p3(layer);
 			return;
 		}
 		AddLayerToLoading(layer);
-		IEnumerator enumerator = ResourceManager.Instance.LoadAsset(_1, (string text, GameObject gameObject2) =>
+		IEnumerator p5 = ResourceManager.Instance.LoadAsset(p2, (string text, GameObject gameObject2) =>
 		{
 			if (layer.State == SceneLayerBase.LayerState.WaitForFree)
 			{
@@ -292,27 +292,27 @@ public class SceneManager : ITickable
 			else
 			{
 				OnLayerLoadAssetComplete(layer, gameObject2);
-				_1((gameObject2 == null) ? null : layer);
+				p3((gameObject2 == null) ? null : layer);
 			}
 		});
-		m_corutineHelper.StartCorutine(enumerator);
+		m_corutineHelper.StartCorutine(p5);
 	}
 
-	private void Create3DLayer(string _1, string _1, Action<SceneLayerBase> _1, bool _1 = false)
+	private void Create3DLayer(string p1, string p2, Action<SceneLayerBase> p3, bool p4 = false)
 	{
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_3DLayerRootPrefab);
 		if (gameObject == null)
 		{
-			Debug.LogError($"CreateUILayer fail to clone m_3DLayerRootPrefab name={_1}");
+			Debug.LogError($"CreateUILayer fail to clone m_3DLayerRootPrefab name={p1}");
 		}
 		Util.RemoveCloneFromGameObjectName(gameObject);
-		gameObject.name = _1 + "_LayerRoot";
+		gameObject.name = p1 + "_LayerRoot";
 		ThreeDSceneLayer layer = gameObject.GetComponent<ThreeDSceneLayer>();
-		layer.SetName(_1);
-		layer.SetReserve(_1);
-		m_layerDict.Add(_1, layer);
+		layer.SetName(p1);
+		layer.SetReserve(p4);
+		m_layerDict.Add(p1, layer);
 		AddLayerToLoading(layer);
-		IEnumerator enumerator = ResourceManager.Instance.LoadAsset(_1, (string text, GameObject gameObject2) =>
+		IEnumerator p5 = ResourceManager.Instance.LoadAsset(p2, (string text, GameObject gameObject2) =>
 		{
 			if (layer.State == SceneLayerBase.LayerState.WaitForFree)
 			{
@@ -321,20 +321,20 @@ public class SceneManager : ITickable
 			else
 			{
 				OnLayerLoadAssetComplete(layer, gameObject2);
-				_1((gameObject2 == null) ? null : layer);
+				p3((gameObject2 == null) ? null : layer);
 			}
 		});
-		m_corutineHelper.StartCorutine(enumerator);
+		m_corutineHelper.StartCorutine(p5);
 	}
 
-	private void CreateUnitySceneLayer(string _1, string _1, Action<SceneLayerBase> _1)
+	private void CreateUnitySceneLayer(string p1, string p2, Action<SceneLayerBase> p3)
 	{
 		UnityEngine.SceneManagement.Scene? scene2;
-		IEnumerator enumerator = ResourceManager.Instance.LoadUnityScene(_1, (string text, UnityEngine.SceneManagement.Scene? scene) =>
+		IEnumerator p4 = ResourceManager.Instance.LoadUnityScene(p2, (string text, UnityEngine.SceneManagement.Scene? scene) =>
 		{
 			if (!scene.HasValue)
 			{
-				_1(null);
+				p3(null);
 			}
 			else
 			{
@@ -342,16 +342,16 @@ public class SceneManager : ITickable
 				GameObject[] rootGameObjects = scene2.Value.GetRootGameObjects();
 				if (rootGameObjects == null || rootGameObjects.Length == 0)
 				{
-					_1(null);
+					p3(null);
 				}
 				else
 				{
-					GameObject gameObject = new GameObject(_1);
+					GameObject gameObject = new GameObject(p1);
 					UnityEngine.Object.DontDestroyOnLoad(gameObject);
 					UnitySceneLayer unitySceneLayer = gameObject.AddComponent<UnitySceneLayer>();
-					unitySceneLayer.SetName(_1);
+					unitySceneLayer.SetName(p1);
 					unitySceneLayer.SetScene(scene2.Value);
-					m_layerDict.Add(_1, unitySceneLayer);
+					m_layerDict.Add(p1, unitySceneLayer);
 					unitySceneLayer.State = SceneLayerBase.LayerState.Unused;
 					m_unusedLayerList.Add(unitySceneLayer);
 					PushLayer(unitySceneLayer);
@@ -359,126 +359,126 @@ public class SceneManager : ITickable
 					{
 						UnityEngine.SceneManagement.SceneManager.SetActiveScene(unitySceneLayer.Scene);
 					}
-					_1(unitySceneLayer);
+					p3(unitySceneLayer);
 				}
 			}
 		});
-		m_corutineHelper.StartCorutine(enumerator);
+		m_corutineHelper.StartCorutine(p4);
 	}
 
-	public void FreeLayer(SceneLayerBase _1)
+	public void FreeLayer(SceneLayerBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.State == SceneLayerBase.LayerState.Loading)
+		if (p1.State == SceneLayerBase.LayerState.Loading)
 		{
-			_1.State = SceneLayerBase.LayerState.WaitForFree;
+			p1.State = SceneLayerBase.LayerState.WaitForFree;
 			return;
 		}
-		if (_1.State == SceneLayerBase.LayerState.InStack)
+		if (p1.State == SceneLayerBase.LayerState.InStack)
 		{
-			PopLayer(_1);
-			if (_1.IsReserve())
+			PopLayer(p1);
+			if (p1.IsReserve())
 			{
 				return;
 			}
 		}
-		m_layerDict.Remove(_1.LayerName);
-		m_unusedLayerList.Remove(_1);
-		m_loadingLayerList.Remove(_1);
-		if (_1.GetType() != typeof(UnitySceneLayer))
+		m_layerDict.Remove(p1.LayerName);
+		m_unusedLayerList.Remove(p1);
+		m_loadingLayerList.Remove(p1);
+		if (p1.GetType() != typeof(UnitySceneLayer))
 		{
-			UnityEngine.Object.Destroy(_1.gameObject);
+			UnityEngine.Object.Destroy(p1.gameObject);
 			return;
 		}
-		UnitySceneLayer obj = _1 as UnitySceneLayer;
+		UnitySceneLayer obj = p1 as UnitySceneLayer;
 		UnityEngine.Object.Destroy(obj.gameObject);
 		UnityEngine.SceneManagement.SceneManager.UnloadSceneAsync(obj.Scene);
 	}
 
-	public bool PushLayer(SceneLayerBase _1)
+	public bool PushLayer(SceneLayerBase p1)
 	{
-		if (_1.State != SceneLayerBase.LayerState.Unused)
+		if (p1.State != SceneLayerBase.LayerState.Unused)
 		{
-			Debug.LogError($"PushLayer in wrong state layer={_1.name} state={_1.State}");
+			Debug.LogError($"PushLayer in wrong state layer={p1.name} state={p1.State}");
 			return false;
 		}
-		m_unusedLayerList.Remove(_1);
-		m_layerStack.Add(_1);
-		_1.State = SceneLayerBase.LayerState.InStack;
-		if (_1.GetType() == typeof(UISceneLayer))
+		m_unusedLayerList.Remove(p1);
+		m_layerStack.Add(p1);
+		p1.State = SceneLayerBase.LayerState.InStack;
+		if (p1.GetType() == typeof(UISceneLayer))
 		{
-			_1.transform.SetParent(m_uiSceneGroup1RootCanvasGo.transform, worldPositionStays: false);
+			p1.transform.SetParent(m_uiSceneGroup1RootCanvasGo.transform, worldPositionStays: false);
 		}
-		else if (_1.GetType() == typeof(ThreeDSceneLayer))
+		else if (p1.GetType() == typeof(ThreeDSceneLayer))
 		{
-			_1.transform.SetParent(m_3DSceneRootGo.transform, worldPositionStays: false);
+			p1.transform.SetParent(m_3DSceneRootGo.transform, worldPositionStays: false);
 		}
 		else
 		{
-			_ = _1.GetType() == typeof(UnitySceneLayer);
+			_ = p1.GetType() == typeof(UnitySceneLayer);
 		}
-		if (_1.GetType() != typeof(UnitySceneLayer))
+		if (p1.GetType() != typeof(UnitySceneLayer))
 		{
-			_1.gameObject.SetActive(value: true);
+			p1.gameObject.SetActive(value: true);
 		}
 		m_stackDirty = true;
 		return true;
 	}
 
-	public void PopLayer(SceneLayerBase _1)
+	public void PopLayer(SceneLayerBase p1)
 	{
-		if (_1.State != SceneLayerBase.LayerState.InStack)
+		if (p1.State != SceneLayerBase.LayerState.InStack)
 		{
-			Debug.LogError($"PopLayer in wrong state layer={_1.name} state={_1.State}");
+			Debug.LogError($"PopLayer in wrong state layer={p1.name} state={p1.State}");
 			return;
 		}
-		if (_1.GetType() != typeof(UnitySceneLayer))
+		if (p1.GetType() != typeof(UnitySceneLayer))
 		{
-			_1.gameObject.SetActive(value: false);
+			p1.gameObject.SetActive(value: false);
 		}
-		m_layerStack.Remove(_1);
-		m_unusedLayerList.Add(_1);
-		if (_1.GetType() != typeof(UnitySceneLayer))
+		m_layerStack.Remove(p1);
+		m_unusedLayerList.Add(p1);
+		if (p1.GetType() != typeof(UnitySceneLayer))
 		{
-			_1.gameObject.transform.SetParent(m_unusedLayerRootCanvasGo.transform, worldPositionStays: false);
+			p1.gameObject.transform.SetParent(m_unusedLayerRootCanvasGo.transform, worldPositionStays: false);
 		}
-		_1.State = SceneLayerBase.LayerState.Unused;
+		p1.State = SceneLayerBase.LayerState.Unused;
 		m_stackDirty = true;
 	}
 
-	public void BringLayerToTop(UISceneLayer _1)
+	public void BringLayerToTop(UISceneLayer p1)
 	{
-		if (_1.State != SceneLayerBase.LayerState.Unused && _1.State != SceneLayerBase.LayerState.InStack)
+		if (p1.State != SceneLayerBase.LayerState.Unused && p1.State != SceneLayerBase.LayerState.InStack)
 		{
-			Debug.LogError($"PushLayer in wrong state layer={_1.name} state={_1.State}");
+			Debug.LogError($"PushLayer in wrong state layer={p1.name} state={p1.State}");
 			return;
 		}
-		switch (_1.State)
+		switch (p1.State)
 		{
 		case SceneLayerBase.LayerState.InStack:
-			m_layerStack.Remove(_1);
-			m_layerStack.Add(_1);
+			m_layerStack.Remove(p1);
+			m_layerStack.Add(p1);
 			m_stackDirty = true;
 			break;
 		case SceneLayerBase.LayerState.Unused:
-			PushLayer(_1);
+			PushLayer(p1);
 			break;
 		}
 	}
 
-	public void Enable3DLayerBlur(bool _1)
+	public void Enable3DLayerBlur(bool p1)
 	{
-		if (_1 != m_is3DLayerBlurActive)
+		if (p1 != m_is3DLayerBlurActive)
 		{
-			m_is3DLayerBlurActive = _1;
+			m_is3DLayerBlurActive = p1;
 			m_stackDirty = true;
 		}
 	}
 
-	public void SetLayerTransparentMask(List<string> _1, bool _1, float _1 = 0f)
+	public void SetLayerTransparentMask(List<string> p1, bool p2, float p3 = 0f)
 	{
 		Debug.LogWarning("[SceneManager]-隐藏当前栈内所有界面");
 		foreach (SceneLayerBase item in m_layerStack)
@@ -486,11 +486,11 @@ public class SceneManager : ITickable
 			UISceneLayer uISceneLayer = item as UISceneLayer;
 			if (uISceneLayer != null)
 			{
-				bool flag = _1.Contains(uISceneLayer.LayerName);
+				bool flag = p1.Contains(uISceneLayer.LayerName);
 				CanvasGroup layerCanvasGroup = uISceneLayer.LayerCanvasGroup;
-				if ((!flag & _1) || (flag && !_1))
+				if ((!flag & p2) || (flag && !p2))
 				{
-					layerCanvasGroup.alpha = _1;
+					layerCanvasGroup.alpha = p3;
 					layerCanvasGroup.interactable = false;
 					layerCanvasGroup.blocksRaycasts = false;
 				}
@@ -514,50 +514,50 @@ public class SceneManager : ITickable
 		}
 	}
 
-	private void AddLayerToLoading(SceneLayerBase _1)
+	private void AddLayerToLoading(SceneLayerBase p1)
 	{
-		if (!(_1.GetType() == typeof(UnitySceneLayer)))
+		if (!(p1.GetType() == typeof(UnitySceneLayer)))
 		{
-			_1.gameObject.transform.SetParent(m_loadingLayerRootGo.transform, worldPositionStays: false);
-			_1.gameObject.transform.localPosition = Vector3.zero;
-			_1.gameObject.transform.localScale = Vector3.one;
-			_1.gameObject.transform.localRotation = Quaternion.identity;
-			_1.gameObject.SetActive(value: false);
-			m_loadingLayerList.Add(_1);
-			_1.State = SceneLayerBase.LayerState.Loading;
+			p1.gameObject.transform.SetParent(m_loadingLayerRootGo.transform, worldPositionStays: false);
+			p1.gameObject.transform.localPosition = Vector3.zero;
+			p1.gameObject.transform.localScale = Vector3.one;
+			p1.gameObject.transform.localRotation = Quaternion.identity;
+			p1.gameObject.SetActive(value: false);
+			m_loadingLayerList.Add(p1);
+			p1.State = SceneLayerBase.LayerState.Loading;
 		}
 	}
 
-	private void AddLayerToUnused(SceneLayerBase _1)
+	private void AddLayerToUnused(SceneLayerBase p1)
 	{
-		if (!(_1.GetType() == typeof(UnitySceneLayer)))
+		if (!(p1.GetType() == typeof(UnitySceneLayer)))
 		{
-			m_loadingLayerList.Remove(_1);
-			m_layerStack.Remove(_1);
-			_1.gameObject.transform.SetParent(m_unusedLayerRootCanvasGo.transform, worldPositionStays: false);
-			_1.gameObject.transform.localPosition = Vector3.zero;
-			_1.gameObject.transform.localScale = Vector3.one;
-			_1.gameObject.transform.localRotation = Quaternion.identity;
-			_1.gameObject.SetActive(value: false);
-			m_unusedLayerList.Add(_1);
-			_1.State = SceneLayerBase.LayerState.Unused;
+			m_loadingLayerList.Remove(p1);
+			m_layerStack.Remove(p1);
+			p1.gameObject.transform.SetParent(m_unusedLayerRootCanvasGo.transform, worldPositionStays: false);
+			p1.gameObject.transform.localPosition = Vector3.zero;
+			p1.gameObject.transform.localScale = Vector3.one;
+			p1.gameObject.transform.localRotation = Quaternion.identity;
+			p1.gameObject.SetActive(value: false);
+			m_unusedLayerList.Add(p1);
+			p1.State = SceneLayerBase.LayerState.Unused;
 		}
 	}
 
-	private void OnLayerLoadAssetComplete(SceneLayerBase _1, GameObject _1)
+	private void OnLayerLoadAssetComplete(SceneLayerBase p1, GameObject p2)
 	{
-		if (!(_1.GetType() == typeof(UnitySceneLayer)))
+		if (!(p1.GetType() == typeof(UnitySceneLayer)))
 		{
-			if (_1 == null)
+			if (p2 == null)
 			{
-				Debug.LogError($"CreateUILayer LoadAsset fail name={_1.LayerName}");
-				FreeLayer(_1);
+				Debug.LogError($"CreateUILayer LoadAsset fail name={p1.LayerName}");
+				FreeLayer(p1);
 				return;
 			}
-			GameObject go = GameObjectInstanteUtil.Instantiate(_1);
+			GameObject go = GameObjectInstanteUtil.Instantiate(p2);
 			Util.RemoveCloneFromGameObjectName(go);
-			_1.AttachGameObject(go);
-			AddLayerToUnused(_1);
+			p1.AttachGameObject(go);
+			AddLayerToUnused(p1);
 		}
 	}
 
@@ -738,18 +738,18 @@ public class SceneManager : ITickable
 		}
 	}
 
-	private void SortLayerStack(List<SceneLayerBase> _1)
+	private void SortLayerStack(List<SceneLayerBase> p1)
 	{
-		for (int i = 1; i < _1.Count; i++)
+		for (int i = 1; i < p1.Count; i++)
 		{
 			int num = i;
-			SceneLayerBase sceneLayerBase = _1.get_Item(i);
-			while (num > 0 && sceneLayerBase.IsLowPriorityThan(_1.get_Item(num - 1)))
+			SceneLayerBase sceneLayerBase = p1.get_Item(i);
+			while (num > 0 && sceneLayerBase.IsLowPriorityThan(p1.get_Item(num - 1)))
 			{
-				_1.set_Item(num, _1.get_Item(num - 1));
+				p1.set_Item(num, p1.get_Item(num - 1));
 				num--;
 			}
-			_1.set_Item(num, sceneLayerBase);
+			p1.set_Item(num, sceneLayerBase);
 		}
 	}
 
@@ -764,11 +764,11 @@ public class SceneManager : ITickable
 		return m_defaultRenderSetting;
 	}
 
-	private void ApplyRenderSettingAsDefault(LayerRenderSettingDesc _1)
+	private void ApplyRenderSettingAsDefault(LayerRenderSettingDesc p1)
 	{
-		if (!(m_currRenderSetting == _1))
+		if (!(m_currRenderSetting == p1))
 		{
-			m_currRenderSetting = _1;
+			m_currRenderSetting = p1;
 			ApplyRenderSettingImp(m_currRenderSetting);
 		}
 	}
@@ -778,9 +778,9 @@ public class SceneManager : ITickable
 		ApplyRenderSettingImp(m_currRenderSetting);
 	}
 
-	public void ApplyOverlayRenderSetting(LayerRenderSettingDesc _1)
+	public void ApplyOverlayRenderSetting(LayerRenderSettingDesc p1)
 	{
-		ApplyRenderSettingImp(_1);
+		ApplyRenderSettingImp(p1);
 	}
 
 	public LayerRenderSettingDesc GetCurrRenderSetting()
@@ -788,60 +788,60 @@ public class SceneManager : ITickable
 		return m_currRenderSetting;
 	}
 
-	private void ApplyRenderSettingImp(LayerRenderSettingDesc _1)
+	private void ApplyRenderSettingImp(LayerRenderSettingDesc p1)
 	{
-		RenderSettings.ambientMode = _1.enviornmentLighting.AmbientSource;
-		if (_1.enviornmentLighting.AmbientSource == AmbientMode.Skybox)
+		RenderSettings.ambientMode = p1.enviornmentLighting.AmbientSource;
+		if (p1.enviornmentLighting.AmbientSource == AmbientMode.Skybox)
 		{
-			RenderSettings.skybox = _1.enviornmentLighting.SkyBox;
-			RenderSettings.ambientLight = _1.enviornmentLighting.AmbientColor;
+			RenderSettings.skybox = p1.enviornmentLighting.SkyBox;
+			RenderSettings.ambientLight = p1.enviornmentLighting.AmbientColor;
 		}
-		else if (_1.enviornmentLighting.AmbientSource == AmbientMode.Flat)
+		else if (p1.enviornmentLighting.AmbientSource == AmbientMode.Flat)
 		{
-			RenderSettings.skybox = _1.enviornmentLighting.SkyBox;
-			RenderSettings.ambientLight = _1.enviornmentLighting.AmbientColor;
+			RenderSettings.skybox = p1.enviornmentLighting.SkyBox;
+			RenderSettings.ambientLight = p1.enviornmentLighting.AmbientColor;
 		}
-		RenderSettings.ambientIntensity = _1.enviornmentLighting.AmbientIntensity;
-		RenderSettings.fog = _1.fog.EnableFog;
-		RenderSettings.fogMode = _1.fog.FogMode;
-		RenderSettings.fogColor = _1.fog.FogColor;
-		if (_1.fog.FogMode == FogMode.Linear)
+		RenderSettings.ambientIntensity = p1.enviornmentLighting.AmbientIntensity;
+		RenderSettings.fog = p1.fog.EnableFog;
+		RenderSettings.fogMode = p1.fog.FogMode;
+		RenderSettings.fogColor = p1.fog.FogColor;
+		if (p1.fog.FogMode == FogMode.Linear)
 		{
-			RenderSettings.fogStartDistance = _1.fog.FogStart;
-			RenderSettings.fogEndDistance = _1.fog.FogEnd;
+			RenderSettings.fogStartDistance = p1.fog.FogStart;
+			RenderSettings.fogEndDistance = p1.fog.FogEnd;
 		}
 		else
 		{
-			RenderSettings.fogDensity = _1.fog.FogDensity;
+			RenderSettings.fogDensity = p1.fog.FogDensity;
 		}
 		DynamicGI.UpdateEnvironment();
 	}
 
-	public GameObject GetRootCanvas(int _1 = 0)
+	public GameObject GetRootCanvas(int p1 = 0)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return m_uiSceneGroup1RootCanvasGo;
 		}
 		return m_uiSceneGroup2RootCanvasGo;
 	}
 
-	public SceneLayerBase FindLayerByName(string _1)
+	public SceneLayerBase FindLayerByName(string p1)
 	{
-		m_layerDict.TryGetValue(_1, out var value);
+		m_layerDict.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public SceneLayerBase FindUILayerUnderLayer(string _1, Func<SceneLayerBase, bool> _1)
+	public SceneLayerBase FindUILayerUnderLayer(string p1, Func<SceneLayerBase, bool> p2)
 	{
-		int num = m_layerStack.FindIndex((SceneLayerBase sceneLayerBase) => sceneLayerBase.LayerName == _1);
+		int num = m_layerStack.FindIndex((SceneLayerBase sceneLayerBase) => sceneLayerBase.LayerName == p1);
 		if (num == -1)
 		{
 			return null;
 		}
 		for (int num2 = num + 1; num2 < m_layerStack.Count; num2++)
 		{
-			if (m_layerStack.get_Item(num2) is UISceneLayer && (_1 == null || _1(m_layerStack.get_Item(num2))))
+			if (m_layerStack.get_Item(num2) is UISceneLayer && (p2 == null || p2(m_layerStack.get_Item(num2))))
 			{
 				return m_layerStack.get_Item(num2);
 			}
@@ -849,12 +849,12 @@ public class SceneManager : ITickable
 		return null;
 	}
 
-	public Camera GetLayerCameraFromSceneByPath(string _1)
+	public Camera GetLayerCameraFromSceneByPath(string p1)
 	{
-		string[] array = _1.Split('/');
+		string[] array = p1.Split('/');
 		if (array.Length == 0)
 		{
-			Debug.LogError("GetLayerCameraFromSceneByPath can't find Camera for " + _1);
+			Debug.LogError("GetLayerCameraFromSceneByPath can't find Camera for " + p1);
 			return null;
 		}
 		foreach (SceneLayerBase item in m_layerStack)
@@ -867,12 +867,12 @@ public class SceneManager : ITickable
 		return null;
 	}
 
-	public RectTransform GetRectTransformFromSceneByPath(string _1)
+	public RectTransform GetRectTransformFromSceneByPath(string p1)
 	{
-		string[] array = _1.Split('/');
+		string[] array = p1.Split('/');
 		if (array.Length == 0)
 		{
-			Debug.LogError("GetRectTransformFromSceneByPath can't find rectRect for " + _1);
+			Debug.LogError("GetRectTransformFromSceneByPath can't find rectRect for " + p1);
 			return null;
 		}
 		int num = 0;
@@ -904,26 +904,26 @@ public class SceneManager : ITickable
 				return rectTransform3;
 			}
 		}
-		Debug.LogError("GetRectTransformFromSceneByPath can't find rectRect for " + _1);
+		Debug.LogError("GetRectTransformFromSceneByPath can't find rectRect for " + p1);
 		return null;
 	}
 
-	public static string GetObjectPath(GameObject _1)
+	public static string GetObjectPath(GameObject p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return "";
 		}
-		if (_1.transform.parent == null)
+		if (p1.transform.parent == null)
 		{
-			return _1.name;
+			return p1.name;
 		}
-		return $"{GetObjectPath(_1.transform.parent.gameObject)}/{_1.name}";
+		return $"{GetObjectPath(p1.transform.parent.gameObject)}/{p1.name}";
 	}
 
-	public void EnableEventSystem(bool _1)
+	public void EnableEventSystem(bool p1)
 	{
-		m_eventSystem.enabled = _1;
+		m_eventSystem.enabled = p1;
 	}
 
 	public bool GetEventSystemActiveState()
@@ -936,19 +936,19 @@ public class SceneManager : ITickable
 		return m_eventSystem.enabled;
 	}
 
-	public void SetEventSystemDpi(int _1)
+	public void SetEventSystemDpi(int p1)
 	{
-		m_eventSystem.pixelDragThreshold = _1;
+		m_eventSystem.pixelDragThreshold = p1;
 	}
 
-	public void HideSceneRootObjects(UnitySceneLayer _1)
+	public void HideSceneRootObjects(UnitySceneLayer p1)
 	{
-		int hashCode = _1.Scene.GetHashCode();
+		int hashCode = p1.Scene.GetHashCode();
 		if (!m_sceneRootObjectsVisible.ContainsKey(hashCode))
 		{
 			m_sceneRootObjectsVisible.set_Item(hashCode, new Dictionary<int, bool>());
 		}
-		foreach (GameObject unitySceneRootObj in _1.UnitySceneRootObjs)
+		foreach (GameObject unitySceneRootObj in p1.UnitySceneRootObjs)
 		{
 			int hashCode2 = unitySceneRootObj.GetHashCode();
 			if (!m_sceneRootObjectsVisible.get_Item(hashCode).ContainsKey(hashCode2))
@@ -959,28 +959,28 @@ public class SceneManager : ITickable
 		}
 	}
 
-	public void ShowSceneRootObjects(UnitySceneLayer _1)
+	public void ShowSceneRootObjects(UnitySceneLayer p1)
 	{
-		bool flag = IsSceneLayerAnyRootActive(_1);
-		int hashCode = _1.Scene.GetHashCode();
-		if (UnityEngine.SceneManagement.SceneManager.GetActiveScene() != _1.Scene)
+		bool flag = IsSceneLayerAnyRootActive(p1);
+		int hashCode = p1.Scene.GetHashCode();
+		if (UnityEngine.SceneManagement.SceneManager.GetActiveScene() != p1.Scene)
 		{
-			UnityEngine.SceneManagement.SceneManager.SetActiveScene(_1.Scene);
+			UnityEngine.SceneManagement.SceneManager.SetActiveScene(p1.Scene);
 		}
 		if (!m_sceneRootObjectsVisible.ContainsKey(hashCode) || flag)
 		{
 			return;
 		}
-		foreach (GameObject unitySceneRootObj in _1.UnitySceneRootObjs)
+		foreach (GameObject unitySceneRootObj in p1.UnitySceneRootObjs)
 		{
 			int hashCode2 = unitySceneRootObj.GetHashCode();
 			unitySceneRootObj.SetActive(!m_sceneRootObjectsVisible.get_Item(hashCode).ContainsKey(hashCode2) || m_sceneRootObjectsVisible.get_Item(hashCode).get_Item(hashCode2));
 		}
 	}
 
-	private bool IsSceneLayerAnyRootActive(UnitySceneLayer _1)
+	private bool IsSceneLayerAnyRootActive(UnitySceneLayer p1)
 	{
-		foreach (GameObject unitySceneRootObj in _1.UnitySceneRootObjs)
+		foreach (GameObject unitySceneRootObj in p1.UnitySceneRootObjs)
 		{
 			if (unitySceneRootObj.activeSelf)
 			{

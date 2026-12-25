@@ -6,10 +6,10 @@ public class PoolObjReleaseProcessClip : ProcessClip
 {
 	public IClassPoolObj obj;
 
-	public static PoolObjReleaseProcessClip Create(IClassPoolObj _1)
+	public static PoolObjReleaseProcessClip Create(IClassPoolObj p1)
 	{
 		PoolObjReleaseProcessClip poolObjReleaseProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<PoolObjReleaseProcessClip>();
-		poolObjReleaseProcessClip.obj = _1;
+		poolObjReleaseProcessClip.obj = p1;
 		return poolObjReleaseProcessClip;
 	}
 

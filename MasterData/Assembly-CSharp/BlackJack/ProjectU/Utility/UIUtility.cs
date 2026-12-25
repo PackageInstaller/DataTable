@@ -40,123 +40,123 @@ public static class UIUtility
 
 	private static Vector3[] m_corners = new Vector3[4];
 
-	public static void SetLayerProperty(SceneLayerBase _1, int _1)
+	public static void SetLayerProperty(SceneLayerBase p1, int p2)
 	{
-		_1.SetLayerPriority(_1);
+		p1.SetLayerPriority(p2);
 	}
 
-	public static void SetUIStateOpen(CommonUIStateController _1, string _1, Action _1 = null, bool _1 = false, bool _1 = true)
+	public static void SetUIStateOpen(CommonUIStateController p1, string p2, Action p3 = null, bool p4 = false, bool p5 = true)
 	{
-		SetUIStateOpen(_1, _1, _1, null, _1);
+		SetUIStateOpen(p1, p2, p3, null, p5);
 	}
 
-	public static void SetUIStateClose(CommonUIStateController _1, string _1, Action _1 = null, bool _1 = false, bool _1 = true)
+	public static void SetUIStateClose(CommonUIStateController p1, string p2, Action p3 = null, bool p4 = false, bool p5 = true)
 	{
-		SetUIStateClose(_1, _1, _1, null, _1);
+		SetUIStateClose(p1, p2, p3, null, p5);
 	}
 
-	public static void SetUIStateOpen(CommonUIStateController _1, string _1, Action _1 = null, Action<bool> _1 = null, bool _1 = true)
+	public static void SetUIStateOpen(CommonUIStateController p1, string p2, Action p3 = null, Action<bool> p4 = null, bool p5 = true)
 	{
-		if (_1 == null || string.IsNullOrEmpty(_1))
+		if (p1 == null || string.IsNullOrEmpty(p2))
 		{
 			return;
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			_1(obj: false);
+			p4(obj: false);
 		}
-		_1.gameObject.SetActive(value: true);
-		_1.SetToUIStateExtra(_1, _1: false, _1, delegate
+		p1.gameObject.SetActive(value: true);
+		p1.SetToUIStateExtra(p2, p2: false, p5, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p4 != null)
 			{
-				_1(obj: true);
+				p4(obj: true);
 			}
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 		});
 	}
 
-	public static void SetUIStateClose(CommonUIStateController _1, string _1, Action _1 = null, Action<bool> _1 = null, bool _1 = true)
+	public static void SetUIStateClose(CommonUIStateController p1, string p2, Action p3 = null, Action<bool> p4 = null, bool p5 = true)
 	{
-		if (_1 == null || string.IsNullOrEmpty(_1) || !_1.gameObject.activeSelf)
+		if (p1 == null || string.IsNullOrEmpty(p2) || !p1.gameObject.activeSelf)
 		{
 			return;
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			_1(obj: false);
+			p4(obj: false);
 		}
-		_1.SetToUIStateExtra(_1, _1: false, _1, delegate
+		p1.SetToUIStateExtra(p2, p2: false, p5, (bool flag) =>
 		{
 			MonoBehaviour monoBehaviour = null;
-			if (_1 != null && _1.transform.parent != null)
+			if (p3 != null && p1.transform.parent != null)
 			{
-				monoBehaviour = _1.transform.parent.GetComponentInParent<MonoBehaviour>();
+				monoBehaviour = p1.transform.parent.GetComponentInParent<MonoBehaviour>();
 			}
 			if (monoBehaviour != null)
 			{
-				monoBehaviour.StartCoroutine(Co_UIStateCloseFinished(_1, _1, _1));
+				monoBehaviour.StartCoroutine(Co_UIStateCloseFinished(p1, p3, p4));
 			}
 			else
 			{
-				_1.gameObject.SetActive(value: false);
-				if (_1 != null)
+				p1.gameObject.SetActive(value: false);
+				if (p4 != null)
 				{
-					_1(obj: true);
+					p4(obj: true);
 				}
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
 			}
 		});
 	}
 
-	private static IEnumerator<object> Co_UIStateCloseFinished(CommonUIStateController _1, Action _1, Action<bool> _1)
+	private static IEnumerator<object> Co_UIStateCloseFinished(CommonUIStateController p1, Action p2, Action<bool> p3)
 	{
-		_1.gameObject.SetActive(value: false);
+		p1.gameObject.SetActive(value: false);
 		yield return null;
-		_1?.Invoke(obj: true);
-		_1?.Invoke();
+		p3?.Invoke(obj: true);
+		p2?.Invoke();
 	}
 
-	public static void SetUIStatePlay(CommonUIStateController _1, string _1, Action _1 = null, bool _1 = false, bool _1 = true)
+	public static void SetUIStatePlay(CommonUIStateController p1, string p2, Action p3 = null, bool p4 = false, bool p5 = true)
 	{
-		if (_1 == null || string.IsNullOrEmpty(_1) || !_1.gameObject.activeSelf)
+		if (p1 == null || string.IsNullOrEmpty(p2) || !p1.gameObject.activeSelf)
 		{
 			return;
 		}
-		if (_1)
+		if (p4)
 		{
 			LockUITask.ShowLockUI(LockUIType.GameLock);
 		}
-		_1.SetToUIStateExtra(_1, _1: false, _1, delegate
+		p1.SetToUIStateExtra(p2, p2: false, p5, (bool flag) =>
 		{
-			if (_1)
+			if (p4)
 			{
 				LockUITask.HideLockUI();
 			}
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 		});
 	}
 
-	public static void UpdateTargetGoPosByReferenceGo(GameObject _1, GameObject _1, RectTransform _1, Camera _1)
+	public static void UpdateTargetGoPosByReferenceGo(GameObject p1, GameObject p2, RectTransform p3, Camera p4)
 	{
-		if (_1 == null || _1 == null || _1 == null || _1 == null)
+		if (p1 == null || p2 == null || p3 == null || p4 == null)
 		{
 			Debug.LogError("UpdateTargetGoPosByReferenceGo :: null parameter passed in.");
 			return;
 		}
-		RectTransform rectTransform = _1.transform as RectTransform;
-		RectTransform rectTransform2 = _1.transform as RectTransform;
-		Vector3 vector = _1.WorldToScreenPoint(rectTransform.position);
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(_1, vector, _1, out var localPoint);
+		RectTransform rectTransform = p2.transform as RectTransform;
+		RectTransform rectTransform2 = p1.transform as RectTransform;
+		Vector3 vector = p4.WorldToScreenPoint(rectTransform.position);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(p3, vector, p4, out var localPoint);
 		rectTransform2.anchoredPosition = new Vector2(localPoint.x, rectTransform2.anchoredPosition.y);
 		LayoutRebuilder.ForceRebuildLayoutImmediate(rectTransform2);
 		float num = rectTransform.rect.width / 2f + rectTransform2.rect.width / 2f;
@@ -167,43 +167,43 @@ public static class UIUtility
 		rectTransform2.anchoredPosition += new Vector2(num, 0f);
 	}
 
-	public static Vector2 WorldToLocalPosition(Vector3 _1, Camera _1, RectTransform _1, Camera _1)
+	public static Vector2 WorldToLocalPosition(Vector3 p1, Camera p2, RectTransform p3, Camera p4)
 	{
-		return ScreenToLocalPosition(_1.WorldToScreenPoint(_1), _1, _1);
+		return ScreenToLocalPosition(p2.WorldToScreenPoint(p1), p3, p4);
 	}
 
-	public static Vector2 ScreenToLocalPosition(Vector2 _1, RectTransform _1, Camera _1)
+	public static Vector2 ScreenToLocalPosition(Vector2 p1, RectTransform p2, Camera p3)
 	{
 		Vector2 localPoint = Vector2.zero;
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(_1, _1, _1, out localPoint);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(p2, p1, p3, out localPoint);
 		return localPoint;
 	}
 
-	public static void SetGameObjectChildrenActive(GameObject _1, int _1)
+	public static void SetGameObjectChildrenActive(GameObject p1, int p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			int childCount = _1.transform.childCount;
+			int childCount = p1.transform.childCount;
 			for (int i = 0; i < childCount; i++)
 			{
-				_1.transform.GetChild(i).gameObject.SetActiveSafely(i < _1);
+				p1.transform.GetChild(i).gameObject.SetActiveSafely(i < p2);
 			}
 		}
 	}
 
-	public static void SetSpriteSafely(this Image _1, string _1)
+	public static void SetSpriteSafely(this Image p1, string p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.sprite = AssetUtility.GetAsset<Sprite>(_1);
+			p1.sprite = AssetUtility.GetAsset<Sprite>(p2);
 		}
 	}
 
-	public static void SetImageGray(GameObject _1)
+	public static void SetImageGray(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			Image[] componentsInChildren = _1.GetComponentsInChildren<Image>();
+			Image[] componentsInChildren = p1.GetComponentsInChildren<Image>();
 			Material asset = AssetUtility.GetAsset<Material>("Assets/GameProject/RuntimeAssets/UI/Material/GrayUIMaterial.mat");
 			Image[] array = componentsInChildren;
 			for (int i = 0; i < array.Length; i++)
@@ -213,11 +213,11 @@ public static class UIUtility
 		}
 	}
 
-	public static void SetImageDefault(GameObject _1)
+	public static void SetImageDefault(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			Image[] componentsInChildren = _1.GetComponentsInChildren<Image>();
+			Image[] componentsInChildren = p1.GetComponentsInChildren<Image>();
 			for (int i = 0; i < componentsInChildren.Length; i++)
 			{
 				componentsInChildren[i].material = null;
@@ -225,12 +225,12 @@ public static class UIUtility
 		}
 	}
 
-	public static void SetImageMat(GameObject _1, string _1)
+	public static void SetImageMat(GameObject p1, string p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			Image[] componentsInChildren = _1.GetComponentsInChildren<Image>();
-			Material asset = AssetUtility.GetAsset<Material>(_1);
+			Image[] componentsInChildren = p1.GetComponentsInChildren<Image>();
+			Material asset = AssetUtility.GetAsset<Material>(p2);
 			Image[] array = componentsInChildren;
 			for (int i = 0; i < array.Length; i++)
 			{
@@ -239,11 +239,11 @@ public static class UIUtility
 		}
 	}
 
-	public static void SetTextGray(GameObject _1)
+	public static void SetTextGray(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			Text[] componentsInChildren = _1.GetComponentsInChildren<Text>();
+			Text[] componentsInChildren = p1.GetComponentsInChildren<Text>();
 			Material asset = AssetUtility.GetAsset<Material>("Assets/GameProject/RuntimeAssets/UI/Material/GrayUIMaterial.mat");
 			Text[] array = componentsInChildren;
 			for (int i = 0; i < array.Length; i++)
@@ -253,11 +253,11 @@ public static class UIUtility
 		}
 	}
 
-	public static void SetWeakComp(GameObject _1)
+	public static void SetWeakComp(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			ColorWeaknessComp[] componentsInChildren = _1.GetComponentsInChildren<ColorWeaknessComp>(includeInactive: true);
+			ColorWeaknessComp[] componentsInChildren = p1.GetComponentsInChildren<ColorWeaknessComp>(includeInactive: true);
 			for (int i = 0; i < componentsInChildren.Length; i++)
 			{
 				componentsInChildren[i].ChangeSprite();
@@ -265,11 +265,11 @@ public static class UIUtility
 		}
 	}
 
-	public static void SetTextDefault(GameObject _1)
+	public static void SetTextDefault(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			Text[] componentsInChildren = _1.GetComponentsInChildren<Text>();
+			Text[] componentsInChildren = p1.GetComponentsInChildren<Text>();
 			for (int i = 0; i < componentsInChildren.Length; i++)
 			{
 				componentsInChildren[i].material = null;
@@ -277,25 +277,25 @@ public static class UIUtility
 		}
 	}
 
-	public static T FindChildComponent<T>(GameObject _1, string _1, bool _1 = true) where T : Component
+	public static T FindChildComponent<T>(GameObject p1, string p2, bool p3 = true) where T : Component
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		Transform transform = _1.transform.Find(_1);
+		Transform transform = p1.transform.Find(p2);
 		if (transform == null)
 		{
-			if (_1)
+			if (p3)
 			{
-				Debug.LogError("go name " + _1.name + "  find " + _1 + " not found.");
+				Debug.LogError("go name " + p1.name + "  find " + p2 + " not found.");
 			}
 			return null;
 		}
 		T component = transform.GetComponent<T>();
 		if (component == null)
 		{
-			if (_1)
+			if (p3)
 			{
 				Debug.LogError(typeof(T).Name + " componnent not found.");
 			}
@@ -304,110 +304,110 @@ public static class UIUtility
 		return component;
 	}
 
-	public static GameObject FindChildGameObject(GameObject _1, string _1, bool _1 = true)
+	public static GameObject FindChildGameObject(GameObject p1, string p2, bool p3 = true)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		Transform transform = _1.transform.Find(_1);
+		Transform transform = p1.transform.Find(p2);
 		if (transform == null)
 		{
-			if (_1)
+			if (p3)
 			{
-				Debug.LogError(_1 + " not found.");
+				Debug.LogError(p2 + " not found.");
 			}
 			return null;
 		}
 		return transform.gameObject;
 	}
 
-	public static string AddColorTag(string _1, Color _1)
+	public static string AddColorTag(string p1, Color p2)
 	{
-		return $"<color=#{ColorUtility.ToHtmlStringRGBA(_1)}>{_1}</color>";
+		return $"<color=#{ColorUtility.ToHtmlStringRGBA(p2)}>{p1}</color>";
 	}
 
-	public static string AddColorTag(string _1, Color32 _1)
+	public static string AddColorTag(string p1, Color32 p2)
 	{
-		Color color = _1;
-		return $"<color=#{ColorUtility.ToHtmlStringRGBA(color)}>{_1}</color>";
+		Color color = p2;
+		return $"<color=#{ColorUtility.ToHtmlStringRGBA(color)}>{p1}</color>";
 	}
 
-	public static string AddColorTag(string _1, string _1 = "#F43028")
+	public static string AddColorTag(string p1, string p2 = "#F43028")
 	{
-		return $"<color={_1}>{_1}</color>";
+		return $"<color={p2}>{p1}</color>";
 	}
 
-	public static string GetNumberStr(int _1, int _1, string _1 = "#F43028")
+	public static string GetNumberStr(int p1, int p2, string p3 = "#F43028")
 	{
-		if (_1 > _1)
+		if (p2 > p1)
 		{
-			return $"<color={_1}>{_1}</color>/{_1}";
+			return $"<color={p3}>{p1}</color>/{p2}";
 		}
-		return $"{_1}/{_1}";
+		return $"{p1}/{p2}";
 	}
 
-	public static void SetNumberTextColor(Text _1, int _1, int _1, string _1 = "#F43028")
+	public static void SetNumberTextColor(Text p1, int p2, int p3, string p4 = "#F43028")
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.Log("in SetNumberTextColor, txt is error !");
 			return;
 		}
-		string numberStr = GetNumberStr(_1, _1, _1);
-		_1.text = numberStr;
-		_1.supportRichText = true;
+		string numberStr = GetNumberStr(p2, p3, p4);
+		p1.text = numberStr;
+		p1.supportRichText = true;
 	}
 
-	public static void SetCurrecncyCost(Text _1, long _1, CurrencyType _1, Color32 _1, Color32 _1)
+	public static void SetCurrecncyCost(Text p1, long p2, CurrencyType p3, Color32 p4, Color32 p5)
 	{
-		if (!(_1 == null) && GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
+		if (!(p1 == null) && GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			if (_1 == Color.clear)
+			if (p4 == Color.clear)
 			{
-				_1 = Color.white;
+				p4 = Color.white;
 			}
-			if (_1 == Color.clear)
+			if (p5 == Color.clear)
 			{
-				_1 = ColorYellow;
+				p5 = ColorYellow;
 			}
-			projectUPlayerContext.GamePlayer._0024ajD(_1);
-			if (!GameStaticVar.gamePlayer._0024PjD(_1, _1))
+			projectUPlayerContext.GamePlayer._0024ckD(p3);
+			if (!GameStaticVar.gamePlayer._0024RkD(p3, p2))
 			{
-				_1.text = AddColorTag(_1.ToString(), _1);
+				p1.text = AddColorTag(p2.ToString(), p5);
 			}
 			else
 			{
-				_1.text = AddColorTag(_1.ToString(), _1);
+				p1.text = AddColorTag(p2.ToString(), p4);
 			}
 		}
 	}
 
-	public static bool IsCurrencyEnough(CurrencyType _1, long _1)
+	public static bool IsCurrencyEnough(CurrencyType p1, long p2)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext))
 		{
 			return true;
 		}
-		return projectUPlayerContext.GamePlayer._0024PjD(_1, _1);
+		return projectUPlayerContext.GamePlayer._0024RkD(p1, p2);
 	}
 
-	public static long GetCurrencyLeft(CurrencyType _1, long _1)
+	public static long GetCurrencyLeft(CurrencyType p1, long p2)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext))
 		{
 			return 0L;
 		}
-		return projectUPlayerContext.GamePlayer._0024ajD(_1) - _1;
+		return projectUPlayerContext.GamePlayer._0024ckD(p1) - p2;
 	}
 
-	public static string GetUIStateCurrentStateName(CommonUIStateController _1)
+	public static string GetUIStateCurrentStateName(CommonUIStateController p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		UIStateDesc currentUIState = _1.GetCurrentUIState();
+		UIStateDesc currentUIState = p1.GetCurrentUIState();
 		if (currentUIState != null)
 		{
 			return currentUIState.StateName;
@@ -415,13 +415,13 @@ public static class UIUtility
 		return string.Empty;
 	}
 
-	public static UITaskBase FindUITaskWithType(Type _1)
+	public static UITaskBase FindUITaskWithType(Type p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		return UIManager.Instance.FindUITaskWithName(_1.Name);
+		return UIManager.Instance.FindUITaskWithName(p1.Name);
 	}
 
 	public static T FindUITaskWithType<T>() where T : class
@@ -438,13 +438,13 @@ public static class UIUtility
 		return false;
 	}
 
-	public static bool CheckFunctionOpen(GameObject _1)
+	public static bool CheckFunctionOpen(GameObject p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return true;
 		}
-		FunctionOpenCompoment component = _1.GetComponent<FunctionOpenCompoment>();
+		FunctionOpenCompoment component = p1.GetComponent<FunctionOpenCompoment>();
 		if (component == null)
 		{
 			return true;
@@ -452,127 +452,127 @@ public static class UIUtility
 		return CheckFunctionOpen(component.functionType);
 	}
 
-	public static void SetNormalizeOfScrollIndex(ScrollRect _1, int _1, int _1)
+	public static void SetNormalizeOfScrollIndex(ScrollRect p1, int p2, int p3)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			int index = ((!_1.horizontal) ? 1 : 0);
-			LayoutRebuilder.ForceRebuildLayoutImmediate(_1.content);
-			Vector2 size = _1.content.rect.size;
-			Vector2 size2 = _1.viewport.rect.size;
-			Vector2 normalizedPosition = _1.normalizedPosition;
-			normalizedPosition.set_Item(index, Mathf.Clamp01((float)_1 / (float)_1 * size.get_Item(index) / (size.get_Item(index) - size2.get_Item(index))));
-			if (!_1.horizontal)
+			int index = ((!p1.horizontal) ? 1 : 0);
+			LayoutRebuilder.ForceRebuildLayoutImmediate(p1.content);
+			Vector2 size = p1.content.rect.size;
+			Vector2 size2 = p1.viewport.rect.size;
+			Vector2 normalizedPosition = p1.normalizedPosition;
+			normalizedPosition.set_Item(index, Mathf.Clamp01((float)p2 / (float)p3 * size.get_Item(index) / (size.get_Item(index) - size2.get_Item(index))));
+			if (!p1.horizontal)
 			{
 				normalizedPosition.set_Item(index, 1f - normalizedPosition.get_Item(index));
 			}
-			_1.normalizedPosition = normalizedPosition;
+			p1.normalizedPosition = normalizedPosition;
 		}
 	}
 
-	public static void RefreshItemCtrlByDropGroup(CommonItemIconUIController _1, int _1, bool _1, Action<CommonItemIconUIController, ItemInfo> _1 = null)
+	public static void RefreshItemCtrlByDropGroup(CommonItemIconUIController p1, int p2, bool p3, Action<CommonItemIconUIController, ItemInfo> p4 = null)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
 			m_tempItemInfoList.Clear();
-			AddItemInfoToListByDropGroup(_1, m_tempItemInfoList);
+			AddItemInfoToListByDropGroup(p2, m_tempItemInfoList);
 			if (m_tempItemInfoList.Count > 0)
 			{
 				ItemInfo itemInfo = m_tempItemInfoList.get_Item(0);
-				_1.SetItemInfo(itemInfo, _1 && itemInfo.Count > 0);
-				_1?.Invoke(_1, itemInfo);
+				p1.SetItemInfo(itemInfo, p3 && itemInfo.Count > 0);
+				p4?.Invoke(p1, itemInfo);
 			}
 			m_tempItemInfoList.Clear();
 		}
 	}
 
-	public static void RefreshItemCtrlListByDropGroup(List<CommonItemIconUIController> _1, int _1, bool _1 = false, Comparison<ItemInfo> _1 = null, int _1 = 0, Action<CommonItemIconUIController, ItemInfo> _1 = null)
+	public static void RefreshItemCtrlListByDropGroup(List<CommonItemIconUIController> p1, int p2, bool p3 = false, Comparison<ItemInfo> p4 = null, int p5 = 0, Action<CommonItemIconUIController, ItemInfo> p6 = null)
 	{
-		m_tempIntList.Add(_1);
-		RefreshItemCtrlListByDropGroupList(_1, m_tempIntList, _1, _1, _1, _1);
+		m_tempIntList.Add(p2);
+		RefreshItemCtrlListByDropGroupList(p1, m_tempIntList, p3, p4, p5, p6);
 		m_tempIntList.Clear();
 	}
 
-	public static void RefreshItemCtrlListByDropGroupList(List<CommonItemIconUIController> _1, List<int> _1, bool _1 = false, Comparison<ItemInfo> _1 = null, int _1 = 0, Action<CommonItemIconUIController, ItemInfo> _1 = null)
+	public static void RefreshItemCtrlListByDropGroupList(List<CommonItemIconUIController> p1, List<int> p2, bool p3 = false, Comparison<ItemInfo> p4 = null, int p5 = 0, Action<CommonItemIconUIController, ItemInfo> p6 = null)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p2.Count; i++)
 		{
-			AddItemInfoToListByDropGroup(_1.get_Item(i), m_tempItemInfoList);
+			AddItemInfoToListByDropGroup(p2.get_Item(i), m_tempItemInfoList);
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			m_tempItemInfoList.Sort(_1);
+			m_tempItemInfoList.Sort(p4);
 		}
 		else
 		{
 			m_tempItemInfoList.Sort(OnBagItemSort);
 		}
-		RefreshItemCtrlList(_1, m_tempItemInfoList, _1, _1, _1);
+		RefreshItemCtrlList(p1, m_tempItemInfoList, p3, p5, p6);
 		m_tempItemInfoList.Clear();
 	}
 
-	public static void RefreshItemCtrlList(List<CommonItemIconUIController> _1, List<ItemInfo> _1, bool _1 = false, int _1 = 0, Action<CommonItemIconUIController, ItemInfo> _1 = null)
+	public static void RefreshItemCtrlList(List<CommonItemIconUIController> p1, List<ItemInfo> p2, bool p3 = false, int p4 = 0, Action<CommonItemIconUIController, ItemInfo> p5 = null)
 	{
-		for (int i = _1; i < _1.Count; i++)
+		for (int i = p4; i < p1.Count; i++)
 		{
-			if (i < _1.Count)
+			if (i < p2.Count)
 			{
-				ItemInfo itemInfo = _1.get_Item(i);
-				CommonItemIconUIController commonItemIconUIController = _1.get_Item(i);
-				commonItemIconUIController.SetItemInfo(itemInfo, _1 && itemInfo.Count > 0);
-				commonItemIconUIController.SetActiveSafely(_1: true);
-				_1?.Invoke(commonItemIconUIController, itemInfo);
+				ItemInfo itemInfo = p2.get_Item(i);
+				CommonItemIconUIController commonItemIconUIController = p1.get_Item(i);
+				commonItemIconUIController.SetItemInfo(itemInfo, p3 && itemInfo.Count > 0);
+				commonItemIconUIController.SetActiveSafely(p2: true);
+				p5?.Invoke(commonItemIconUIController, itemInfo);
 			}
 			else
 			{
-				_1.get_Item(i).SetActiveSafely(_1: false);
+				p1.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	public static void RefreshItemPoolByDropGroup(GameObjectPool _1, int _1, bool _1 = false, Comparison<ItemInfo> _1 = null, bool _1 = true, Action<CommonItemIconUIController, ItemInfo> _1 = null)
+	public static void RefreshItemPoolByDropGroup(GameObjectPool p1, int p2, bool p3 = false, Comparison<ItemInfo> p4 = null, bool p5 = true, Action<CommonItemIconUIController, ItemInfo> p6 = null)
 	{
-		m_tempIntList.Add(_1);
-		RefreshItemPoolByDropGroupList(_1, m_tempIntList, _1, _1, _1, _1);
+		m_tempIntList.Add(p2);
+		RefreshItemPoolByDropGroupList(p1, m_tempIntList, p3, p4, p5, p6);
 		m_tempIntList.Clear();
 	}
 
-	public static void RefreshItemPoolByDropGroupList(GameObjectPool _1, List<int> _1, bool _1 = false, Comparison<ItemInfo> _1 = null, bool _1 = true, Action<CommonItemIconUIController, ItemInfo> _1 = null)
+	public static void RefreshItemPoolByDropGroupList(GameObjectPool p1, List<int> p2, bool p3 = false, Comparison<ItemInfo> p4 = null, bool p5 = true, Action<CommonItemIconUIController, ItemInfo> p6 = null)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p2.Count; i++)
 		{
-			AddItemInfoToListByDropGroup(_1.get_Item(i), m_tempItemInfoList);
+			AddItemInfoToListByDropGroup(p2.get_Item(i), m_tempItemInfoList);
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			m_tempItemInfoList.Sort(_1);
+			m_tempItemInfoList.Sort(p4);
 		}
 		else
 		{
 			m_tempItemInfoList.Sort(OnBagItemSort);
 		}
-		RefreshItemPool(_1, m_tempItemInfoList, _1, _1, _1);
+		RefreshItemPool(p1, m_tempItemInfoList, p3, p5, p6);
 		m_tempItemInfoList.Clear();
 	}
 
-	public static void RefreshItemPool(GameObjectPool _1, List<ItemInfo> _1, bool _1 = false, bool _1 = true, Action<CommonItemIconUIController, ItemInfo> _1 = null, GameObject _1 = null)
+	public static void RefreshItemPool(GameObjectPool p1, List<ItemInfo> p2, bool p3 = false, bool p4 = true, Action<CommonItemIconUIController, ItemInfo> p5 = null, GameObject p6 = null)
 	{
-		if (_1)
+		if (p4)
 		{
-			_1.ReleaseAll();
+			p1.ReleaseAll();
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p2.Count; i++)
 		{
-			ItemInfo itemInfo = _1.get_Item(i);
-			CommonItemIconUIController commonItemIconUIController = _1.FetchComponent<CommonItemIconUIController>(_1);
-			commonItemIconUIController.SetItemInfo(itemInfo, _1 && itemInfo.Count > 0);
-			_1?.Invoke(commonItemIconUIController, itemInfo);
+			ItemInfo itemInfo = p2.get_Item(i);
+			CommonItemIconUIController commonItemIconUIController = p1.FetchComponent<CommonItemIconUIController>(p6);
+			commonItemIconUIController.SetItemInfo(itemInfo, p3 && itemInfo.Count > 0);
+			p5?.Invoke(commonItemIconUIController, itemInfo);
 		}
 	}
 
-	public static void AddItemInfoToListByDropGroup(int _1, List<ItemInfo> _1)
+	public static void AddItemInfoToListByDropGroup(int p1, List<ItemInfo> p2)
 	{
-		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(_1);
+		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(p1);
 		if (configDataDropGroupInfo == null)
 		{
 			return;
@@ -584,7 +584,7 @@ public static class UIUtility
 				ConfigDataRandomDropRewardInfo configDataRandomDropRewardInfo = ConfigDataLoader.Instance.GetConfigDataRandomDropRewardInfo(randomDropId);
 				if (configDataRandomDropRewardInfo != null && configDataRandomDropRewardInfo.ShowItems != null)
 				{
-					AddRangeItemInfoToList(configDataRandomDropRewardInfo.ShowItems, _1);
+					AddRangeItemInfoToList(configDataRandomDropRewardInfo.ShowItems, p2);
 				}
 			}
 			{
@@ -593,7 +593,7 @@ public static class UIUtility
 					ConfigDataDropRewardInfo configDataDropRewardInfo = ConfigDataLoader.Instance.GetConfigDataDropRewardInfo(constantDropId);
 					if (configDataDropRewardInfo != null && configDataDropRewardInfo.DropRewards != null)
 					{
-						AddRangeItemInfoToList(configDataDropRewardInfo.DropRewards, _1);
+						AddRangeItemInfoToList(configDataDropRewardInfo.DropRewards, p2);
 					}
 				}
 				return;
@@ -601,56 +601,56 @@ public static class UIUtility
 		}
 		if (configDataDropGroupInfo.ShowItems != null)
 		{
-			AddRangeItemInfoToList(configDataDropGroupInfo.ShowItems, _1);
+			AddRangeItemInfoToList(configDataDropGroupInfo.ShowItems, p2);
 		}
 	}
 
-	public static int OnBagItemSort(ItemInfo _1, ItemInfo _1)
+	public static int OnBagItemSort(ItemInfo p1, ItemInfo p2)
 	{
-		return OnBagItemSort(_1.ItemId, _1.ItemType, _1.ItemId, _1.ItemType);
+		return OnBagItemSort(p1.ItemId, p1.ItemType, p2.ItemId, p2.ItemType);
 	}
 
-	public static int OnBagItemSort(BagItem _1, BagItem _1)
+	public static int OnBagItemSort(BagItem p1, BagItem p2)
 	{
-		return OnBagItemSort(_1.m_itemId, _1.m_type, _1.m_itemId, _1.m_type);
+		return OnBagItemSort(p1.m_itemId, p1.m_type, p2.m_itemId, p2.m_type);
 	}
 
-	public static int OnBagItemSort(int _1, ItemType _1, int _1, ItemType _1)
+	public static int OnBagItemSort(int p1, ItemType p2, int p3, ItemType p4)
 	{
 		int num = 0;
-		num = GetItemSortValue(_1, _1).CompareTo(GetItemSortValue(_1, _1));
+		num = GetItemSortValue(p3, p4).CompareTo(GetItemSortValue(p1, p2));
 		if (num == 0)
 		{
-			num = GetItemRarity(_1, _1).CompareTo(GetItemRarity(_1, _1));
+			num = GetItemRarity(p3, p4).CompareTo(GetItemRarity(p1, p2));
 			if (num == 0)
 			{
-				num = _1.CompareTo(_1);
+				num = p3.CompareTo(p1);
 			}
 		}
 		return num;
 	}
 
-	private static void AddRangeItemInfoToList(List<ItemInfo> _1, List<ItemInfo> _1)
+	private static void AddRangeItemInfoToList(List<ItemInfo> p1, List<ItemInfo> p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p1.Count; i++)
 			{
-				AddItemInfoToList(_1.get_Item(i), _1);
+				AddItemInfoToList(p1.get_Item(i), p2);
 			}
 		}
 	}
 
-	public static void AddBagItemList(IEnumerable<BagItem> _1, List<BagItem> _1)
+	public static void AddBagItemList(IEnumerable<BagItem> p1, List<BagItem> p2)
 	{
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
 			BagItem bagItem = null;
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p2.Count; i++)
 			{
-				if (_1.get_Item(i).m_itemId == item.m_itemId && _1.get_Item(i).m_type == item.m_type)
+				if (p2.get_Item(i).m_itemId == item.m_itemId && p2.get_Item(i).m_type == item.m_type)
 				{
-					bagItem = _1.get_Item(i);
+					bagItem = p2.get_Item(i);
 					break;
 				}
 			}
@@ -658,29 +658,29 @@ public static class UIUtility
 			{
 				if (m_tempBagItemList.Contains(bagItem))
 				{
-					_1.Remove(bagItem);
+					p2.Remove(bagItem);
 					bagItem = new BagItem(bagItem);
-					_1.Add(bagItem);
+					p2.Add(bagItem);
 				}
 				bagItem.m_count += item.m_count;
 			}
 			else
 			{
-				_1.Add(item);
+				p2.Add(item);
 				m_tempBagItemList.Add(item);
 			}
 		}
 		m_tempBagItemList.Clear();
 	}
 
-	private static void AddItemInfoToList(ItemInfo _1, List<ItemInfo> _1)
+	private static void AddItemInfoToList(ItemInfo p1, List<ItemInfo> p2)
 	{
 		ItemInfo itemInfo = null;
 		int index = -1;
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p2.Count; i++)
 		{
-			ItemInfo itemInfo2 = _1.get_Item(i);
-			if (itemInfo2.ItemId == _1.ItemId && itemInfo2.ItemType == _1.ItemType)
+			ItemInfo itemInfo2 = p2.get_Item(i);
+			if (itemInfo2.ItemId == p1.ItemId && itemInfo2.ItemType == p1.ItemType)
 			{
 				itemInfo = itemInfo2;
 				index = i;
@@ -689,40 +689,40 @@ public static class UIUtility
 		}
 		if (itemInfo == null)
 		{
-			_1.Add(_1);
+			p2.Add(p1);
 		}
-		else if (itemInfo.Count > 0 && _1.Count > 0)
+		else if (itemInfo.Count > 0 && p1.Count > 0)
 		{
 			ItemInfo itemInfo3 = new ItemInfo();
-			itemInfo3.ItemType = _1.ItemType;
-			itemInfo3.ItemId = _1.ItemId;
-			itemInfo3.Count = itemInfo.Count + _1.Count;
-			_1.set_Item(index, itemInfo3);
+			itemInfo3.ItemType = p1.ItemType;
+			itemInfo3.ItemId = p1.ItemId;
+			itemInfo3.Count = itemInfo.Count + p1.Count;
+			p2.set_Item(index, itemInfo3);
 		}
-		else if ((itemInfo.Count != -1 || _1.Count != -1) && itemInfo.Count != 0)
+		else if ((itemInfo.Count != -1 || p1.Count != -1) && itemInfo.Count != 0)
 		{
-			if (_1.Count == 0)
+			if (p1.Count == 0)
 			{
-				_1.set_Item(index, _1);
+				p2.set_Item(index, p1);
 				return;
 			}
 			ItemInfo itemInfo4 = new ItemInfo();
-			itemInfo4.ItemType = _1.ItemType;
-			itemInfo4.ItemId = _1.ItemId;
+			itemInfo4.ItemType = p1.ItemType;
+			itemInfo4.ItemId = p1.ItemId;
 			itemInfo4.Count = 0;
-			_1.set_Item(index, itemInfo4);
+			p2.set_Item(index, itemInfo4);
 		}
 	}
 
-	public static string GetChildGameObjectPath(GameObject _1, GameObject _1)
+	public static string GetChildGameObjectPath(GameObject p1, GameObject p2)
 	{
-		string text = _1.name;
-		Transform transform = _1.transform;
+		string text = p2.name;
+		Transform transform = p2.transform;
 		while (transform.parent != null)
 		{
 			text = transform.parent.gameObject.name + "/" + text;
 			transform = transform.parent;
-			if (transform == _1)
+			if (transform == p1)
 			{
 				break;
 			}
@@ -730,9 +730,9 @@ public static class UIUtility
 		return text;
 	}
 
-	public static bool CheckFunctionOpen(GameFunctionType _1, bool _1 = true)
+	public static bool CheckFunctionOpen(GameFunctionType p1, bool p2 = true)
 	{
-		if (_1 == GameFunctionType.GameFunctionType_Appoint)
+		if (p1 == GameFunctionType.GameFunctionType_Appoint)
 		{
 			return false;
 		}
@@ -742,48 +742,48 @@ public static class UIUtility
 		}
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			int _2 = 0;
-			bool flag = projectUPlayerContext.GamePlayer._0024bUD(_1, out _2);
-			if (!flag & _1)
+			int p3 = 0;
+			bool flag = projectUPlayerContext.GamePlayer._0024dVD(p1, out p3);
+			if (!flag & p2)
 			{
-				CommonUtility.ShoGameFunctionOpenMessage(_1);
+				CommonUtility.ShoGameFunctionOpenMessage(p1);
 			}
 			return flag;
 		}
 		return true;
 	}
 
-	public static bool CheckFunctionGMTClose(ClientFuncEntry _1, bool _1 = true)
+	public static bool CheckFunctionGMTClose(ClientFuncEntry p1, bool p2 = true)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return true;
 		}
-		bool flag = projectUPlayerContext.GamePlayer._0024nUd(_1);
-		if (_1 & flag)
+		bool flag = projectUPlayerContext.GamePlayer._0024pVd(p1);
+		if (p2 & flag)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TempBlockFunctionTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_TempBlockFunctionTip));
 		}
 		return flag;
 	}
 
-	public static bool CheckFunctionGMTClose(LockedGameFunction _1, int _1, bool _1 = true, string _1 = null)
+	public static bool CheckFunctionGMTClose(LockedGameFunction p1, int p2, bool p3 = true, string p4 = null)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return true;
 		}
-		bool flag = projectUPlayerContext.GamePlayer._0024pWd(_1, _1, _1);
-		if (_1 & flag)
+		bool flag = projectUPlayerContext.GamePlayer._0024rXd(p1, p2, p4);
+		if (p3 & flag)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TempBlockFunctionTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_TempBlockFunctionTip));
 		}
 		return flag;
 	}
 
-	public static bool CheckFunOtherCond(GameFunctionType _1, int _1 = 0)
+	public static bool CheckFunOtherCond(GameFunctionType p1, int p2 = 0)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case GameFunctionType.GameFunctionType_OperationalActivity:
 			return OperateActivityUIUtil.HasAnyActivity();
@@ -794,7 +794,7 @@ public static class UIUtility
 			{
 				return false;
 			}
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo2 = backFlowActivityBase2._0024QIe();
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo2 = backFlowActivityBase2._0024Fke();
 			if (configDataOperationalActivityInfo2 == null || configDataOperationalActivityInfo2.OperationalActivityParms.Count == 0)
 			{
 				return false;
@@ -808,7 +808,7 @@ public static class UIUtility
 			{
 				return false;
 			}
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = backFlowActivityBase._0024QIe();
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = backFlowActivityBase._0024Fke();
 			if (configDataOperationalActivityInfo == null || configDataOperationalActivityInfo.OperationalActivityParms.Count == 0)
 			{
 				return false;
@@ -816,7 +816,7 @@ public static class UIUtility
 			return configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P3 == 1;
 		}
 		case GameFunctionType.GameFunctionType_SevenActivity:
-			return !GameStaticVar.gamePlayer._0024qXD();
+			return !GameStaticVar.gamePlayer._0024sYD();
 		case GameFunctionType.GameFunctionType_NoviceLevelMission:
 			return FreshLevelActivityUITask.IsFreshLevelActivityOpen4Worldmap();
 		case GameFunctionType.GameFunctionType_Chasm:
@@ -827,27 +827,27 @@ public static class UIUtility
 			return BattlePassUtil.IsBattlePassOpen();
 		case GameFunctionType.GameFunctionType_BossChallengeBattle:
 		{
-			bool _2 = false;
-			DateTime _3 = DateTime.MaxValue;
-			XianJianChallengeUtils.GetBossChallegneOpen(ref _2, ref _3);
-			return _2;
+			bool p3 = false;
+			DateTime p4 = DateTime.MaxValue;
+			XianJianChallengeUtils.GetBossChallegneOpen(ref p3, ref p4);
+			return p3;
 		}
 		case GameFunctionType.GameFunctionType_CatDiceTable:
 			return RotaryTableUtils.CanEnterDice();
 		case GameFunctionType.GameFunctionType_BaoQingTian:
 			return BaoQTUtilty.IsActivityOpen();
 		case GameFunctionType.GameFunctionType_MidAutumn:
-			return MidAutumnActivityUtils.IsActivityOpen(_1: false);
+			return MidAutumnActivityUtils.IsActivityOpen(p1: false);
 		case GameFunctionType.GameFunctionType_BossChallengeExBattle:
-			return NewBossChallengeUtils.IsNewBossChallengeOpen(_1: false);
+			return NewBossChallengeUtils.IsNewBossChallengeOpen(p1: false);
 		case GameFunctionType.GameFunctionType_WebActivityJump:
-			return OperateActivityUIUtil.GetActivityInfo(_1) != null;
+			return OperateActivityUIUtil.GetActivityInfo(p2) != null;
 		case GameFunctionType.GameFunctionType_GreenSnake:
 			return !GreenSnakeUtils.IsActivityEnd();
 		case GameFunctionType.GameFunctionType_TianDiZhanJi:
 			return TianDiZhanJiUtils.IsActivityOpen();
 		case GameFunctionType.GameFunctionType_QuShuiLiuShang:
-			return QuShuiLiuShangUIHelper.IsActivityOpen(_1: false);
+			return QuShuiLiuShangUIHelper.IsActivityOpen(p1: false);
 		case GameFunctionType.GameFunctionType_DunHuang:
 			return DunHuangHelper.IsActivityOpen();
 		case GameFunctionType.GameFunctionType_FuYunZhaoLu:
@@ -862,9 +862,9 @@ public static class UIUtility
 		}
 	}
 
-	public static bool CanShowAchievement(BattleType _1, bool _1)
+	public static bool CanShowAchievement(BattleType p1, bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case BattleType.BattleType_Rift:
 		case BattleType.BattleType_UnrealSea:
@@ -879,7 +879,7 @@ public static class UIUtility
 			return true;
 		case BattleType.BattleType_GuildBattlePveMonster:
 		case BattleType.BattleType_GuildBattlePveHero:
-			return !_1;
+			return !p2;
 		case BattleType.BattleType_SouShenBoss:
 			return true;
 		case BattleType.BattleType_Crossword:
@@ -895,9 +895,9 @@ public static class UIUtility
 		}
 	}
 
-	public static string GetAskRaraImg(Rarity _1)
+	public static string GetAskRaraImg(Rarity p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			Rarity.Rarity_N => "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/N.png@N", 
 			Rarity.Rarity_R => "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/R.png@R", 
@@ -907,33 +907,33 @@ public static class UIUtility
 		};
 	}
 
-	public static void SetRareImg(Image _1, Rarity _1, int _1 = 0)
+	public static void SetRareImg(Image p1, Rarity p2, int p3 = 0)
 	{
 		CommonUIStateController commonUIStateController = null;
-		if (_1 > 0)
+		if (p3 > 0)
 		{
-			commonUIStateController = _1.GetComponent<CommonUIStateController>();
+			commonUIStateController = p1.GetComponent<CommonUIStateController>();
 			if (commonUIStateController != null)
 			{
 				commonUIStateController.SetToUIStateExtra("Normal");
 			}
 		}
-		string text;
-		switch (_1)
+		string p4;
+		switch (p2)
 		{
 		case Rarity.Rarity_N:
-			text = "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_N.png@Font_N";
+			p4 = "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_N.png@Font_N";
 			break;
 		case Rarity.Rarity_R:
-			text = "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_R.png@Font_R";
+			p4 = "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_R.png@Font_R";
 			break;
 		case Rarity.Rarity_SR:
-			text = "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_SR.png@Font_SR";
+			p4 = "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_SR.png@Font_SR";
 			break;
 		case Rarity.Rarity_SSR:
 		{
-			bool flag = CharacterUtil.IsURLCollectionChr(_1);
-			text = (flag ? "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_ULR.png@Font_ULR" : "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_SSR.png@Font_SSR");
+			bool flag = CharacterUtil.IsURLCollectionChr(p3);
+			p4 = (flag ? "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_ULR.png@Font_ULR" : "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_SSR.png@Font_SSR");
 			if (commonUIStateController != null)
 			{
 				commonUIStateController.SetToUIStateExtra(flag ? "ULR" : "Normal");
@@ -941,39 +941,39 @@ public static class UIUtility
 			break;
 		}
 		default:
-			text = "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_SR.png@Font_SR";
+			p4 = "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_SR.png@Font_SR";
 			break;
 		}
-		_1.sprite = AssetUtility.GetSprite(text);
+		p1.sprite = AssetUtility.GetSprite(p4);
 	}
 
-	public static void SetCharacterRareBg(Image _1, Rarity _1, int _1 = 0)
+	public static void SetCharacterRareBg(Image p1, Rarity p2, int p3 = 0)
 	{
-		_1.sprite = AssetUtility.GetSprite(_1 switch
+		p1.sprite = AssetUtility.GetSprite(p2 switch
 		{
 			Rarity.Rarity_N => "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroFrame_ABS/Frame_HeroN.png@Frame_HeroN", 
 			Rarity.Rarity_R => "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroFrame_ABS/Frame_HeroR.png@Frame_HeroR", 
 			Rarity.Rarity_SR => "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroFrame_ABS/Frame_HeroSR.png@Frame_HeroSR", 
-			Rarity.Rarity_SSR => CharacterUtil.IsURLCollectionChr(_1) ? "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroFrame_ABS/Frame_HeroULR.png@Frame_HeroULR" : "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroFrame_ABS/Frame_HeroSSR.png@Frame_HeroSSR", 
+			Rarity.Rarity_SSR => CharacterUtil.IsURLCollectionChr(p3) ? "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroFrame_ABS/Frame_HeroULR.png@Frame_HeroULR" : "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroFrame_ABS/Frame_HeroSSR.png@Frame_HeroSSR", 
 			_ => "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroFrame_ABS/Frame_HeroSR.png@Frame_HeroSR", 
 		});
 	}
 
-	public static string RarityName(Rarity _1)
+	public static string RarityName(Rarity p1)
 	{
-		return ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)_1).NameStrKey);
+		return ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)p1).NameStrKey);
 	}
 
-	public static string GetRarityStateName(Rarity _1, int _1 = 0)
+	public static string GetRarityStateName(Rarity p1, int p2 = 0)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case Rarity.Rarity_R:
 			return "R";
 		case Rarity.Rarity_SR:
 			return "SR";
 		case Rarity.Rarity_SSR:
-			if (!CharacterUtil.IsURLCollectionChr(_1))
+			if (!CharacterUtil.IsURLCollectionChr(p2))
 			{
 				return "SSR";
 			}
@@ -983,31 +983,31 @@ public static class UIUtility
 		}
 	}
 
-	public static ConfigDataCharacterShowInfo GetCharacterShowInfo(int _1, int _1)
+	public static ConfigDataCharacterShowInfo GetCharacterShowInfo(int p1, int p2)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1)?.GetCharacterShowInfo(_1);
+		return ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1)?.GetCharacterShowInfo(p2);
 	}
 
-	public static ConfigDataCharacterShowInfo GetCharacterShowInfoByHeadIcon(long _1, long _1 = 0L)
+	public static ConfigDataCharacterShowInfo GetCharacterShowInfoByHeadIcon(long p1, long p2 = 0L)
 	{
-		long num = ((_1 <= 0) ? _1 : _1);
-		int num2 = HeadIconTools.GetHeadPortrait(num);
-		int charSkin = HeadIconTools.GetCharSkin(num);
+		long p3 = ((p2 <= 0) ? p1 : p2);
+		int p4 = HeadIconTools.GetHeadPortrait(p3);
+		int charSkin = HeadIconTools.GetCharSkin(p3);
 		if (charSkin != 0)
 		{
 			return ConfigDataLoader.Instance.GetCharacterShowInfoByHeadSkinId(charSkin);
 		}
-		ConfigDataCustomizedHeadInfo configDataCustomizedHeadInfo = ConfigDataLoader.Instance.GetConfigDataCustomizedHeadInfo(num2);
+		ConfigDataCustomizedHeadInfo configDataCustomizedHeadInfo = ConfigDataLoader.Instance.GetConfigDataCustomizedHeadInfo(p4);
 		if (configDataCustomizedHeadInfo != null && configDataCustomizedHeadInfo.HeadType == HeadIconType.HeadIconType_Customized)
 		{
-			num2 = 100100000;
+			p4 = 100100000;
 		}
-		return GetCharacterShowInfo(num2, 0);
+		return GetCharacterShowInfo(p4, 0);
 	}
 
-	public static string GetPlayerHeadIconImageName(int _1, int _1 = 0)
+	public static string GetPlayerHeadIconImageName(int p1, int p2 = 0)
 	{
-		ConfigDataCharacterShowInfo characterShowInfo = GetCharacterShowInfo(_1, _1);
+		ConfigDataCharacterShowInfo characterShowInfo = GetCharacterShowInfo(p1, p2);
 		if (characterShowInfo != null)
 		{
 			return characterShowInfo.Head;
@@ -1015,9 +1015,9 @@ public static class UIUtility
 		return string.Empty;
 	}
 
-	public static string GetHeadIconNameByHeadIcon(long _1, long _1 = 0L)
+	public static string GetHeadIconNameByHeadIcon(long p1, long p2 = 0L)
 	{
-		ConfigDataCharacterShowInfo characterShowInfoByHeadIcon = GetCharacterShowInfoByHeadIcon(_1, _1);
+		ConfigDataCharacterShowInfo characterShowInfoByHeadIcon = GetCharacterShowInfoByHeadIcon(p1, p2);
 		if (characterShowInfoByHeadIcon == null)
 		{
 			return string.Empty;
@@ -1025,14 +1025,14 @@ public static class UIUtility
 		return characterShowInfoByHeadIcon.Head;
 	}
 
-	public static string GetPlayerSmallHeadIconImageName(int _1, int _1 = 0)
+	public static string GetPlayerSmallHeadIconImageName(int p1, int p2 = 0)
 	{
-		ConfigDataCustomizedHeadInfo configDataCustomizedHeadInfo = ConfigDataLoader.Instance.GetConfigDataCustomizedHeadInfo(_1);
+		ConfigDataCustomizedHeadInfo configDataCustomizedHeadInfo = ConfigDataLoader.Instance.GetConfigDataCustomizedHeadInfo(p1);
 		if (configDataCustomizedHeadInfo != null && configDataCustomizedHeadInfo.HeadType == HeadIconType.HeadIconType_Customized)
 		{
 			return configDataCustomizedHeadInfo.ResourcePath;
 		}
-		ConfigDataCharacterShowInfo characterShowInfo = GetCharacterShowInfo(_1, _1);
+		ConfigDataCharacterShowInfo characterShowInfo = GetCharacterShowInfo(p1, p2);
 		if (characterShowInfo == null)
 		{
 			return string.Empty;
@@ -1040,15 +1040,15 @@ public static class UIUtility
 		return characterShowInfo.CircleHead;
 	}
 
-	public static string GetHeadSmallIconNameByHeadIcon(long _1)
+	public static string GetHeadSmallIconNameByHeadIcon(long p1)
 	{
-		int headPortrait = HeadIconTools.GetHeadPortrait(_1);
+		int headPortrait = HeadIconTools.GetHeadPortrait(p1);
 		ConfigDataCustomizedHeadInfo configDataCustomizedHeadInfo = ConfigDataLoader.Instance.GetConfigDataCustomizedHeadInfo(headPortrait);
 		if (configDataCustomizedHeadInfo != null && configDataCustomizedHeadInfo.HeadType == HeadIconType.HeadIconType_Customized)
 		{
 			return configDataCustomizedHeadInfo.ResourcePath;
 		}
-		ConfigDataCharacterShowInfo characterShowInfoByHeadIcon = GetCharacterShowInfoByHeadIcon(_1, 0L);
+		ConfigDataCharacterShowInfo characterShowInfoByHeadIcon = GetCharacterShowInfoByHeadIcon(p1, 0L);
 		if (characterShowInfoByHeadIcon == null)
 		{
 			return string.Empty;
@@ -1056,9 +1056,9 @@ public static class UIUtility
 		return characterShowInfoByHeadIcon.CircleHead;
 	}
 
-	public static string GetPlayerHeadFrameName(int _1)
+	public static string GetPlayerHeadFrameName(int p1)
 	{
-		ConfigDataHeadFrameInfo configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(_1);
+		ConfigDataHeadFrameInfo configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(p1);
 		if (configDataHeadFrameInfo != null)
 		{
 			return configDataHeadFrameInfo.ResourcePath;
@@ -1066,10 +1066,10 @@ public static class UIUtility
 		return string.Empty;
 	}
 
-	public static string GetHeadRarityPathByHeadIcon(long _1)
+	public static string GetHeadRarityPathByHeadIcon(long p1)
 	{
-		int num = HeadIconTools.GetCharRarity(_1);
-		if (CharacterUtil.IsURLCollectionChr(HeadIconTools.GetHeadPortrait(_1)))
+		int num = HeadIconTools.GetCharRarity(p1);
+		if (CharacterUtil.IsURLCollectionChr(HeadIconTools.GetHeadPortrait(p1)))
 		{
 			num++;
 		}
@@ -1081,15 +1081,15 @@ public static class UIUtility
 		return configDataRarityInfo.HeroCircleBg;
 	}
 
-	public static string GetPlayerNameplate(int _1)
+	public static string GetPlayerNameplate(int p1)
 	{
-		ConfigDataNameplateInfo configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(_1);
+		ConfigDataNameplateInfo configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(p1);
 		if (configDataNameplateInfo != null)
 		{
 			return configDataNameplateInfo.ResourcePath;
 		}
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DefaultNameplate);
-		configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(num);
+		int p2 = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_DefaultNameplate);
+		configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(p2);
 		if (configDataNameplateInfo == null)
 		{
 			return string.Empty;
@@ -1097,39 +1097,39 @@ public static class UIUtility
 		return configDataNameplateInfo.ResourcePath;
 	}
 
-	public static string GetPlayerBadge(int _1)
+	public static string GetPlayerBadge(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataBadgeInfo(_1)?.ResourcePath;
+		return ConfigDataLoader.Instance.GetConfigDataBadgeInfo(p1)?.ResourcePath;
 	}
 
-	public static void SetCircleRarityImgByCharId(int _1, Rarity _1, Image _1)
+	public static void SetCircleRarityImgByCharId(int p1, Rarity p2, Image p3)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1) != null)
+		if (ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1) != null)
 		{
-			if (CharacterUtil.IsURLCollectionChr(_1))
+			if (CharacterUtil.IsURLCollectionChr(p1))
 			{
-				_1++;
+				p2++;
 			}
-			ConfigDataRarityInfo configDataRarityInfo = ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)_1);
+			ConfigDataRarityInfo configDataRarityInfo = ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)p2);
 			if (configDataRarityInfo != null)
 			{
-				_1.sprite = AssetUtility.GetSprite(configDataRarityInfo.HeroCircleBg);
+				p3.sprite = AssetUtility.GetSprite(configDataRarityInfo.HeroCircleBg);
 			}
 		}
 	}
 
-	public static void SetCircleRarityImg(int _1, Image _1)
+	public static void SetCircleRarityImg(int p1, Image p2)
 	{
-		ConfigDataRarityInfo configDataRarityInfo = ConfigDataLoader.Instance.GetConfigDataRarityInfo(_1);
+		ConfigDataRarityInfo configDataRarityInfo = ConfigDataLoader.Instance.GetConfigDataRarityInfo(p1);
 		if (configDataRarityInfo != null)
 		{
-			_1.sprite = AssetUtility.GetSprite(configDataRarityInfo.HeroCircleBg);
+			p2.sprite = AssetUtility.GetSprite(configDataRarityInfo.HeroCircleBg);
 		}
 	}
 
-	public static string GetSpinePathByHeadIcon(long _1, long _1)
+	public static string GetSpinePathByHeadIcon(long p1, long p2)
 	{
-		ConfigDataCharacterShowInfo characterShowInfoByHeadIcon = GetCharacterShowInfoByHeadIcon(_1, _1);
+		ConfigDataCharacterShowInfo characterShowInfoByHeadIcon = GetCharacterShowInfoByHeadIcon(p1, p2);
 		if (characterShowInfoByHeadIcon == null)
 		{
 			return string.Empty;
@@ -1137,93 +1137,93 @@ public static class UIUtility
 		return characterShowInfoByHeadIcon.Spine;
 	}
 
-	public static void SetPlayerHead(UserSummary _1, Image _1, Image _1, Transform _1, bool _1 = true)
+	public static void SetPlayerHead(UserSummary p1, Image p2, Image p3, Transform p4, bool p5 = true)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			if (_1 == null || _1.UserId == projectUPlayerContext.GamePlayer._0024ojD())
+			if (p1 == null || p1.UserId == projectUPlayerContext.GamePlayer._0024qkD())
 			{
-				bool flag = projectUPlayerContext.GamePlayer._0024KjD(PeakArenaFlag.HeadIcon);
-				SetPlayerHeadIcon(projectUPlayerContext.GamePlayer._0024wiD(), _1, _1, _1, _1: false, !flag);
+				bool flag = projectUPlayerContext.GamePlayer._0024MkD(PeakArenaFlag.HeadIcon);
+				SetPlayerHeadIcon(projectUPlayerContext.GamePlayer._0024yjD(), p2, p3, p4, p5: false, !flag);
 			}
 			else
 			{
-				bool flag2 = _1 && !_1.Online;
-				SetPlayerHeadIcon(_1, _1, _1, _1, flag2);
+				bool p6 = p5 && !p1.Online;
+				SetPlayerHeadIcon(p1, p2, p3, p4, p6);
 			}
 		}
 	}
 
-	public static void SetPlayerHeadIcon(UserSummary _1, Image _1, Image _1, Transform _1, bool _1 = false)
+	public static void SetPlayerHeadIcon(UserSummary p1, Image p2, Image p3, Transform p4, bool p5 = false)
 	{
-		SetPlayerHeadIcon(_1.HeadIcon, _1, _1, _1, _1, !_1._0024Tib(PeakArenaFlag.HeadIcon));
+		SetPlayerHeadIcon(p1.HeadIcon, p2, p3, p4, p5, !p1._0024ZIb(PeakArenaFlag.HeadIcon));
 	}
 
-	public static void SetSelfPlayerHeadIcon(long _1, Image _1, Image _1, Transform _1, bool _1 = false)
+	public static void SetSelfPlayerHeadIcon(long p1, Image p2, Image p3, Transform p4, bool p5 = false)
 	{
-		bool flag = !GameStaticVar.gamePlayer._0024KjD(PeakArenaFlag.HeadIcon);
-		SetPlayerHeadIcon(_1, _1, _1, _1, _1, flag);
+		bool p6 = !GameStaticVar.gamePlayer._0024MkD(PeakArenaFlag.HeadIcon);
+		SetPlayerHeadIcon(p1, p2, p3, p4, p5, p6);
 	}
 
-	public static void SetPlayerHeadIcon(long _1, Image _1, Image _1, Transform _1, bool _1 = false, bool _1 = false)
+	public static void SetPlayerHeadIcon(long p1, Image p2, Image p3, Transform p4, bool p5 = false, bool p6 = false)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		string headRarityPathByHeadIcon = GetHeadRarityPathByHeadIcon(_1);
-		if (_1 != null)
+		string headRarityPathByHeadIcon = GetHeadRarityPathByHeadIcon(p1);
+		if (p3 != null)
 		{
 			if (string.IsNullOrEmpty(headRarityPathByHeadIcon))
 			{
-				_1.enabled = false;
+				p3.enabled = false;
 			}
 			else
 			{
-				_1.enabled = true;
-				_1.sprite = AssetUtility.GetSprite(headRarityPathByHeadIcon);
+				p3.enabled = true;
+				p3.sprite = AssetUtility.GetSprite(headRarityPathByHeadIcon);
 			}
 		}
-		_1.sprite = AssetUtility.GetSprite(GetHeadSmallIconNameByHeadIcon(_1));
-		if (_1)
+		p2.sprite = AssetUtility.GetSprite(GetHeadSmallIconNameByHeadIcon(p1));
+		if (p5)
 		{
 			Material asset = AssetUtility.GetAsset<Material>("Assets/GameProject/RuntimeAssets/UI/Material/GrayUIMaterial.mat");
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1.material = asset;
+				p3.material = asset;
 			}
-			_1.material = asset;
+			p2.material = asset;
 		}
 		else
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1.material = null;
+				p3.material = null;
 			}
-			_1.material = null;
+			p2.material = null;
 		}
-		SetPlayerHeadFrame(_1, HeadIconTools.GetHeadFrame(_1), _1 ? "Grey" : "Normal", _1);
+		SetPlayerHeadFrame(p4, HeadIconTools.GetHeadFrame(p1), p5 ? "Grey" : "Normal", p6);
 	}
 
-	public static GameObject SetSelfPlayerHeadFrame(Transform _1, int _1, string _1 = "Normal")
+	public static GameObject SetSelfPlayerHeadFrame(Transform p1, int p2, string p3 = "Normal")
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		bool flag = !GameStaticVar.gamePlayer._0024KjD(PeakArenaFlag.HeadIcon);
-		return SetPlayerHeadFrame(_1, _1, _1, flag);
+		bool p4 = !GameStaticVar.gamePlayer._0024MkD(PeakArenaFlag.HeadIcon);
+		return SetPlayerHeadFrame(p1, p2, p3, p4);
 	}
 
-	public static GameObject SetPlayerHeadFrame(Transform _1, int _1, string _1 = "Normal", bool _1 = false)
+	public static GameObject SetPlayerHeadFrame(Transform p1, int p2, string p3 = "Normal", bool p4 = false)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		GameObjectUtility.DestroyChildren(_1.gameObject);
-		string playerHeadFrameName = GetPlayerHeadFrameName(_1);
-		ConfigDataHeadFrameInfo configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(_1);
+		GameObjectUtility.DestroyChildren(p1.gameObject);
+		string playerHeadFrameName = GetPlayerHeadFrameName(p2);
+		ConfigDataHeadFrameInfo configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(p2);
 		if (string.IsNullOrEmpty(playerHeadFrameName))
 		{
 			return null;
@@ -1233,30 +1233,30 @@ public static class UIUtility
 		{
 			return null;
 		}
-		GameObject gameObject = GameObjectUtility.CloneGameObject(asset, _1);
+		GameObject gameObject = GameObjectUtility.CloneGameObject(asset, p1);
 		CommonUIStateController componentInChildren = gameObject.GetComponentInChildren<CommonUIStateController>();
 		if (componentInChildren != null)
 		{
-			componentInChildren.SetToUIStateExtra(_1);
+			componentInChildren.SetToUIStateExtra(p3);
 		}
 		GameObject gameObject2 = GameObjectUtility.FindChildGameObject_R(gameObject, "SessionGroup");
 		GameObject gameObject3 = GameObjectUtility.FindChildGameObject_R(gameObject, "TitleGroup");
 		if (gameObject2 != null && gameObject3 != null && configDataHeadFrameInfo != null)
 		{
-			gameObject2.SetActiveSafely(_1);
-			gameObject3.SetActiveSafely(_1);
+			gameObject2.SetActiveSafely(p4);
+			gameObject3.SetActiveSafely(p4);
 		}
 		return gameObject;
 	}
 
-	public static GameObject SetPlayerNameplate(Transform _1, int _1)
+	public static GameObject SetPlayerNameplate(Transform p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		GameObjectUtility.DestroyChildren(_1.gameObject);
-		string playerNameplate = GetPlayerNameplate(_1);
+		GameObjectUtility.DestroyChildren(p1.gameObject);
+		string playerNameplate = GetPlayerNameplate(p2);
 		if (string.IsNullOrEmpty(playerNameplate))
 		{
 			return null;
@@ -1266,17 +1266,17 @@ public static class UIUtility
 		{
 			return null;
 		}
-		return GameObjectUtility.CloneGameObject(asset, _1);
+		return GameObjectUtility.CloneGameObject(asset, p1);
 	}
 
-	public static GameObject SetPlayerBadge(Transform _1, int _1)
+	public static GameObject SetPlayerBadge(Transform p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		GameObjectUtility.DestroyChildren(_1.gameObject);
-		string playerBadge = GetPlayerBadge(_1);
+		GameObjectUtility.DestroyChildren(p1.gameObject);
+		string playerBadge = GetPlayerBadge(p2);
 		if (string.IsNullOrEmpty(playerBadge))
 		{
 			return null;
@@ -1286,17 +1286,17 @@ public static class UIUtility
 		{
 			return null;
 		}
-		return GameObjectUtility.CloneGameObject(asset, _1);
+		return GameObjectUtility.CloneGameObject(asset, p1);
 	}
 
-	public static GameObject SetCharacterName(Transform _1, ConfigDataCharacterShowInfo _1)
+	public static GameObject SetCharacterName(Transform p1, ConfigDataCharacterShowInfo p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		GameObjectUtility.DestroyChildren(_1.gameObject);
-		string nameImgPrefab = _1.NameImgPrefab;
+		GameObjectUtility.DestroyChildren(p1.gameObject);
+		string nameImgPrefab = p2.NameImgPrefab;
 		if (string.IsNullOrEmpty(nameImgPrefab))
 		{
 			return null;
@@ -1307,13 +1307,13 @@ public static class UIUtility
 			return null;
 		}
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset);
-		gameObject.transform.SetParent(_1, worldPositionStays: false);
+		gameObject.transform.SetParent(p1, worldPositionStays: false);
 		return gameObject;
 	}
 
-	public static void SetCharacterPropImg(Image _1, PropertiesId _1)
+	public static void SetCharacterPropImg(Image p1, PropertiesId p2)
 	{
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p2);
 		if (configDataPropertiesInfo == null)
 		{
 			Debug.LogError("in  SetCharacterPropImg , get conf error !");
@@ -1322,41 +1322,41 @@ public static class UIUtility
 		string smallIconImage = configDataPropertiesInfo.SmallIconImage;
 		if (!string.IsNullOrEmpty(smallIconImage))
 		{
-			_1.sprite = AssetUtility.GetSprite(smallIconImage);
+			p1.sprite = AssetUtility.GetSprite(smallIconImage);
 		}
 	}
 
-	public static void SetRankImage(int _1, Image _1, Text _1)
+	public static void SetRankImage(int p1, Image p2, Text p3)
 	{
-		if (_1 <= 3)
+		if (p1 <= 3)
 		{
-			_1.SetActiveSafely(_1: true);
-			_1.SetActiveSafely(_1: false);
-			string text = "Assets/GameProject/RuntimeAssets/UI/UIImage/TopArenaImage_ABS/Font_JiJun.png@Font_JiJun";
-			switch (_1)
+			p2.SetActiveSafely(p2: true);
+			p3.SetActiveSafely(p2: false);
+			string p4 = "Assets/GameProject/RuntimeAssets/UI/UIImage/TopArenaImage_ABS/Font_JiJun.png@Font_JiJun";
+			switch (p1)
 			{
 			case 1:
-				text = "Assets/GameProject/RuntimeAssets/UI/UIImage/TopArenaImage_ABS/Font_GuanJun.png@Font_GuanJun";
+				p4 = "Assets/GameProject/RuntimeAssets/UI/UIImage/TopArenaImage_ABS/Font_GuanJun.png@Font_GuanJun";
 				break;
 			case 2:
-				text = "Assets/GameProject/RuntimeAssets/UI/UIImage/TopArenaImage_ABS/Font_YaJun.png@Font_YaJun";
+				p4 = "Assets/GameProject/RuntimeAssets/UI/UIImage/TopArenaImage_ABS/Font_YaJun.png@Font_YaJun";
 				break;
 			}
-			_1.sprite = AssetUtility.GetSprite(text);
-			_1.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOGrade), _1);
+			p2.sprite = AssetUtility.GetSprite(p4);
+			p3.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKOGrade), p1);
 		}
 		else
 		{
-			_1.SetActiveSafely(_1: false);
-			_1.SetActiveSafely(_1: true);
-			_1.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOGrade), _1);
+			p2.SetActiveSafely(p2: false);
+			p3.SetActiveSafely(p2: true);
+			p3.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKOGrade), p1);
 		}
 	}
 
-	public static string GetItemFrame(Rarity _1)
+	public static string GetItemFrame(Rarity p1)
 	{
 		string result = string.Empty;
-		switch (_1)
+		switch (p1)
 		{
 		case Rarity.Rarity_N:
 			result = "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/Pattern_SkillN.png@Pattern_SkillN";
@@ -1378,24 +1378,24 @@ public static class UIUtility
 	}
 
 	[Obsolete]
-	public static ItemUIInfo GetItemUIInfo(int _1, ItemType _1)
+	public static ItemUIInfo GetItemUIInfo(int p1, ItemType p2)
 	{
 		ItemUIInfo result = default;
-		if (_1 == ItemType.ItemType_Character)
+		if (p2 == ItemType.ItemType_Character)
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 			result.m_rare = (int)configDataCharacterInfo.Rarity;
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
 			result.m_icon = configDataCharacterShowInfo.CircleHead;
-			result.m_desc = ConfigDataUtils._0024MGb(configDataCharacterInfo.CharacterDescStrKey);
-			result.m_name = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+			result.m_desc = ConfigDataUtils._0024Shb(configDataCharacterInfo.CharacterDescStrKey);
+			result.m_name = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 			result.m_rareImgStr = GetItemFrame(configDataCharacterInfo.Rarity);
 			result.m_funType = ItemFunType.ItemFunType_None;
-			result.m_sort = (int)(10000 + _1);
+			result.m_sort = (int)(10000 + p2);
 		}
 		else
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 			if (configDataItemInfo == null)
 			{
 				result.m_name = "？？？";
@@ -1405,14 +1405,14 @@ public static class UIUtility
 				result.m_rare = (int)configDataItemInfo.Rarity;
 				result.m_icon = configDataItemInfo.ItemIcon;
 				result.m_specialTagIcon = configDataItemInfo.SpecialTagIcon;
-				result.m_desc = ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey);
-				result.m_name = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
+				result.m_desc = ConfigDataUtils._0024Shb(configDataItemInfo.ItemDescStrKey);
+				result.m_name = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
 				result.m_rareImgStr = GetItemFrame(configDataItemInfo.Rarity);
 				result.m_funType = configDataItemInfo.FunType;
 				result.m_sort = configDataItemInfo.RewardSortIndex;
-				if (_1 == ItemType.ItemType_Soul)
+				if (p2 == ItemType.ItemType_Soul)
 				{
-					ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(_1);
+					ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(p1);
 					if (configDataSoulStoneInfo != null)
 					{
 						result.m_soultype = configDataSoulStoneInfo.SoulType;
@@ -1427,14 +1427,14 @@ public static class UIUtility
 		return result;
 	}
 
-	public static Rarity GetItemRarity(int _1, ItemType _1)
+	public static Rarity GetItemRarity(int p1, ItemType p2)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
-		switch (_1)
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
+		switch (p2)
 		{
 		case ItemType.ItemType_Character:
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 			int num2 = (int)(configDataCharacterInfo2?.Rarity ?? Rarity.Rarity_None);
 			if (configDataCharacterInfo2 != null && CharacterUtil.IsURLCollectionChr(configDataCharacterInfo2.ID))
 			{
@@ -1445,7 +1445,7 @@ public static class UIUtility
 		case ItemType.ItemType_CharacterFragment:
 		{
 			int value = 0;
-			ConfigDataBagInfo.CharFragmentID2CharID.TryGetValue(_1, out value);
+			ConfigDataBagInfo.CharFragmentID2CharID.TryGetValue(p1, out value);
 			if (value == 0)
 			{
 				return configDataItemInfo?.Rarity ?? Rarity.Rarity_None;
@@ -1463,20 +1463,20 @@ public static class UIUtility
 		}
 	}
 
-	public static void SetItemRarityIcon(Image _1, int _1, ItemType _1 = ItemType.ItemType_Unknow)
+	public static void SetItemRarityIcon(Image p1, int p2, ItemType p3 = ItemType.ItemType_Unknow)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			Rarity itemRarity = GetItemRarity(_1, _1);
-			_1.sprite = AssetUtility.GetSprite(GetItemFrame(itemRarity));
+			Rarity itemRarity = GetItemRarity(p2, p3);
+			p1.sprite = AssetUtility.GetSprite(GetItemFrame(itemRarity));
 		}
 	}
 
-	public static string GetItemIcon(int _1, ItemType _1)
+	public static string GetItemIcon(int p1, ItemType p2)
 	{
-		if (_1 == ItemType.ItemType_Character)
+		if (p2 == ItemType.ItemType_Character)
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ((configDataCharacterInfo != null) ? ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId) : null);
 			if (configDataCharacterShowInfo == null)
 			{
@@ -1484,7 +1484,7 @@ public static class UIUtility
 			}
 			return configDataCharacterShowInfo.CircleHead;
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null)
 		{
 			return string.Empty;
@@ -1492,18 +1492,18 @@ public static class UIUtility
 		return configDataItemInfo.ItemIcon;
 	}
 
-	public static string GetItemName(int _1, ItemType _1)
+	public static string GetItemName(int p1, ItemType p2)
 	{
-		if (_1 == ItemType.ItemType_Character)
+		if (p2 == ItemType.ItemType_Character)
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 			if (configDataCharacterInfo == null)
 			{
 				return string.Empty;
 			}
 			return configDataCharacterInfo.Name;
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null)
 		{
 			return string.Empty;
@@ -1511,18 +1511,18 @@ public static class UIUtility
 		return configDataItemInfo.ItemName;
 	}
 
-	public static string GetItemDesc(int _1, ItemType _1)
+	public static string GetItemDesc(int p1, ItemType p2)
 	{
-		if (_1 == ItemType.ItemType_Character)
+		if (p2 == ItemType.ItemType_Character)
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 			if (configDataCharacterInfo == null)
 			{
 				return string.Empty;
 			}
 			return configDataCharacterInfo.CharacterDesc;
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null)
 		{
 			return string.Empty;
@@ -1530,73 +1530,73 @@ public static class UIUtility
 		return configDataItemInfo.ItemDesc;
 	}
 
-	public static int GetItemSortValue(int _1, ItemType _1)
+	public static int GetItemSortValue(int p1, ItemType p2)
 	{
-		if (_1 == ItemType.ItemType_Character)
+		if (p2 == ItemType.ItemType_Character)
 		{
-			return (int)(10000 + _1);
+			return (int)(10000 + p2);
 		}
-		return ConfigDataLoader.Instance.GetConfigDataItemInfo(_1)?.RewardSortIndex ?? 0;
+		return ConfigDataLoader.Instance.GetConfigDataItemInfo(p1)?.RewardSortIndex ?? 0;
 	}
 
-	public static ItemFunType GetItemFunType(int _1, ItemType _1)
+	public static ItemFunType GetItemFunType(int p1, ItemType p2)
 	{
-		if (_1 == ItemType.ItemType_Character)
+		if (p2 == ItemType.ItemType_Character)
 		{
 			return ItemFunType.ItemFunType_None;
 		}
-		return ConfigDataLoader.Instance.GetConfigDataItemInfo(_1)?.FunType ?? ItemFunType.ItemFunType_None;
+		return ConfigDataLoader.Instance.GetConfigDataItemInfo(p1)?.FunType ?? ItemFunType.ItemFunType_None;
 	}
 
-	public static void SetItemIcon(Image _1, int _1, ItemType _1 = ItemType.ItemType_Unknow)
+	public static void SetItemIcon(Image p1, int p2, ItemType p3 = ItemType.ItemType_Unknow)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		string text = null;
-		if (_1 == ItemType.ItemType_Character)
+		string p4 = null;
+		if (p3 == ItemType.ItemType_Character)
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-			text = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId).Head;
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2);
+			p4 = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId).Head;
 		}
 		else
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
 			if (configDataItemInfo != null)
 			{
-				text = configDataItemInfo.ItemIcon;
+				p4 = configDataItemInfo.ItemIcon;
 			}
 		}
-		_1.sprite = AssetUtility.GetSprite(text);
+		p1.sprite = AssetUtility.GetSprite(p4);
 	}
 
-	public static List<GetPathData> GetItemPathDataList(int _1, ItemType _1)
+	public static List<GetPathData> GetItemPathDataList(int p1, ItemType p2)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataItemInfo(_1)?.GetPathList;
+		return ConfigDataLoader.Instance.GetConfigDataItemInfo(p1)?.GetPathList;
 	}
 
-	public static void CollectItemsSprite(List<BagItem> _1, List<string> _1)
+	public static void CollectItemsSprite(List<BagItem> p1, List<string> p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
 			string itemIcon = GetItemIcon(item.m_itemId, item.m_type);
 			if (!string.IsNullOrEmpty(itemIcon))
 			{
-				_1.Add(itemIcon);
+				p2.Add(itemIcon);
 			}
 		}
 	}
 
-	public static BagType GetBagTypeByItemType(ItemType _1)
+	public static BagType GetBagTypeByItemType(ItemType p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataItemType2BagType> item in ConfigDataLoader.Instance.GetAllConfigDataItemType2BagType())
 		{
-			if (item.Value.ItemType == _1)
+			if (item.Value.ItemType == p1)
 			{
 				return item.Value.BagType;
 			}
@@ -1604,161 +1604,161 @@ public static class UIUtility
 		return BagType.BagType_Item;
 	}
 
-	public static void SetCurrencyImg(Image _1, CurrencyType _1)
+	public static void SetCurrencyImg(Image p1, CurrencyType p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataCurrencyInfo.Type2Data.get_Item(_1);
+			ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataCurrencyInfo.Type2Data.get_Item(p2);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataCurrencyInfo.ID);
 			if (configDataItemInfo != null && !string.IsNullOrEmpty(configDataItemInfo.ItemIcon))
 			{
-				_1.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
+				p1.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 			}
 		}
 	}
 
-	public static int GetInputFieldCharacterLimit(int _1)
+	public static int GetInputFieldCharacterLimit(int p1)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
 			if (Application.platform == RuntimePlatform.IPhonePlayer)
 			{
-				return _1 + 4;
+				return p1 + 4;
 			}
-			return _1;
+			return p1;
 		}
 		return 0;
 	}
 
-	public static string DateTimeToString(DateTime _1)
+	public static string DateTimeToString(DateTime p1)
 	{
-		return _1.ToString("yyyy/MM/dd");
+		return p1.ToString("yyyy/MM/dd");
 	}
 
-	public static string DateTimeToString2(DateTime _1)
+	public static string DateTimeToString2(DateTime p1)
 	{
-		return _1.ToString("yyyy:MM:dd");
+		return p1.ToString("yyyy:MM:dd");
 	}
 
-	public static string DateTimeHoursString(DateTime _1)
+	public static string DateTimeHoursString(DateTime p1)
 	{
-		return _1.ToString("HH:mm:ss");
+		return p1.ToString("HH:mm:ss");
 	}
 
-	public static string DateTimeMinuteString(DateTime _1)
+	public static string DateTimeMinuteString(DateTime p1)
 	{
-		return _1.ToString("yyyy/MM/dd HH:mm");
+		return p1.ToString("yyyy/MM/dd HH:mm");
 	}
 
-	public static string DateTimeToStringNoYear(DateTime _1)
+	public static string DateTimeToStringNoYear(DateTime p1)
 	{
-		return _1.ToString("MM/dd");
+		return p1.ToString("MM/dd");
 	}
 
-	public static void SetDailyRewardCount(Text _1, int _1, int _1)
+	public static void SetDailyRewardCount(Text p1, int p2, int p3)
 	{
-		if (_1 == 0)
+		if (p2 == 0)
 		{
-			_1.text = AddColorTag(_1.ToString(), new Color32(220, 10, 10, byte.MaxValue)) + "/" + _1;
+			p1.text = AddColorTag(p2.ToString(), new Color32(220, 10, 10, byte.MaxValue)) + "/" + p3;
 		}
 		else
 		{
-			_1.text = _1 + "/" + _1;
+			p1.text = p2 + "/" + p3;
 		}
 	}
 
-	public static void SetDailyChallengeCount(Text _1, int _1, int _1)
+	public static void SetDailyChallengeCount(Text p1, int p2, int p3)
 	{
-		string text = ((_1 <= 0) ? "∞" : _1.ToString());
-		if (_1 == 0)
+		string text = ((p3 <= 0) ? "∞" : p3.ToString());
+		if (p2 == 0)
 		{
-			_1.text = AddColorTag(_1.ToString(), new Color32(220, 10, 10, byte.MaxValue)) + "/" + text;
+			p1.text = AddColorTag(p2.ToString(), new Color32(220, 10, 10, byte.MaxValue)) + "/" + text;
 		}
 		else
 		{
-			_1.text = _1 + "/" + _1;
+			p1.text = p2 + "/" + p3;
 		}
 	}
 
-	public static string TimeSpanToString(TimeSpan _1, bool _1 = false, StringBuilder _1 = null)
+	public static string TimeSpanToString(TimeSpan p1, bool p2 = false, StringBuilder p3 = null)
 	{
-		string value = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-		string value2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
-		string value3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute);
-		string value4 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Second);
-		if (_1 == null)
+		string value = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+		string value2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Hour);
+		string value3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Minute);
+		string value4 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Second);
+		if (p3 == null)
 		{
-			_1 = new StringBuilder();
+			p3 = new StringBuilder();
 		}
-		if (_1.Days > 0)
+		if (p1.Days > 0)
 		{
-			_1.Append(_1.Days.ToString());
-			_1.Append(value);
-			_1.Append(_1.Hours.ToString());
-			_1.Append(value2);
+			p3.Append(p1.Days.ToString());
+			p3.Append(value);
+			p3.Append(p1.Hours.ToString());
+			p3.Append(value2);
 		}
-		else if (_1.Hours > 0)
+		else if (p1.Hours > 0)
 		{
-			_1.Append(_1.Hours.ToString());
-			_1.Append(value2);
-			_1.Append(_1.Minutes.ToString());
-			_1.Append(value3);
+			p3.Append(p1.Hours.ToString());
+			p3.Append(value2);
+			p3.Append(p1.Minutes.ToString());
+			p3.Append(value3);
 		}
 		else
 		{
-			if (_1.Minutes == 0 && _1.Seconds == 0)
+			if (p1.Minutes == 0 && p1.Seconds == 0)
 			{
-				_1.Append("0");
-				_1.Append(value3);
-				return _1.ToString();
+				p3.Append("0");
+				p3.Append(value3);
+				return p3.ToString();
 			}
-			if (_1.Minutes == 0)
+			if (p1.Minutes == 0)
 			{
-				if (_1)
+				if (p2)
 				{
-					_1.Append(_1.Seconds.ToString());
-					_1.Append(value4);
+					p3.Append(p1.Seconds.ToString());
+					p3.Append(value4);
 				}
 				else
 				{
-					_1.Append("1");
-					_1.Append(value3);
+					p3.Append("1");
+					p3.Append(value3);
 				}
 			}
 			else
 			{
-				_1.Append(_1.Minutes.ToString());
-				_1.Append(value3);
+				p3.Append(p1.Minutes.ToString());
+				p3.Append(value3);
 			}
 		}
-		return _1.ToString();
+		return p3.ToString();
 	}
 
-	public static string RefreshDayToString(DateTime _1, DateTime _1)
+	public static string RefreshDayToString(DateTime p1, DateTime p2)
 	{
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-		DateTime dateTime = new DateTime(_1.Year, _1.Month, _1.Day);
-		DateTime dateTime2 = new DateTime(_1.Year, _1.Month, _1.Day);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+		DateTime dateTime = new DateTime(p1.Year, p1.Month, p1.Day);
+		DateTime dateTime2 = new DateTime(p2.Year, p2.Month, p2.Day);
 		return (dateTime - dateTime2).Days + text;
 	}
 
-	public static string TimeSpanToString2(TimeSpan _1)
+	public static string TimeSpanToString2(TimeSpan p1)
 	{
-		string value = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-		string value2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
-		string value3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_LessThan);
+		string value = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+		string value2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Hour);
+		string value3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Common_LessThan);
 		StringBuilder stringBuilder = new StringBuilder();
-		if (_1.Days > 0)
+		if (p1.Days > 0)
 		{
-			stringBuilder.Append(_1.Days.ToString());
+			stringBuilder.Append(p1.Days.ToString());
 			stringBuilder.Append(value);
 		}
-		else if (_1.Hours > 0)
+		else if (p1.Hours > 0)
 		{
-			stringBuilder.Append(_1.Hours.ToString());
+			stringBuilder.Append(p1.Hours.ToString());
 			stringBuilder.Append(value2);
 		}
-		else if (_1.Minutes > 0 || _1.Seconds > 0)
+		else if (p1.Minutes > 0 || p1.Seconds > 0)
 		{
 			stringBuilder.Append(value3);
 			stringBuilder.Append("1");
@@ -1767,229 +1767,229 @@ public static class UIUtility
 		return stringBuilder.ToString();
 	}
 
-	public static string TimeSpanToString3(TimeSpan _1, string _1 = "")
+	public static string TimeSpanToString3(TimeSpan p1, string p2 = "")
 	{
-		string value = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-		string value2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
-		string value3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute);
-		string value4 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Second);
+		string value = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+		string value2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Hour);
+		string value3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Minute);
+		string value4 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Second);
 		StringBuilder stringBuilder = new StringBuilder();
-		if (_1.Days > 0)
+		if (p1.Days > 0)
 		{
-			stringBuilder.Append(_1.Days.ToString());
+			stringBuilder.Append(p1.Days.ToString());
 			stringBuilder.Append(value);
 		}
-		else if (_1.Hours > 0)
+		else if (p1.Hours > 0)
 		{
-			stringBuilder.Append(_1.Hours.ToString());
+			stringBuilder.Append(p1.Hours.ToString());
 			stringBuilder.Append(value2);
 		}
 		else
 		{
-			if (_1.Minutes <= 0 && _1.Seconds <= 0)
+			if (p1.Minutes <= 0 && p1.Seconds <= 0)
 			{
-				return _1;
+				return p2;
 			}
-			stringBuilder.Append(_1.Minutes);
+			stringBuilder.Append(p1.Minutes);
 			stringBuilder.Append(value3);
-			stringBuilder.Append(_1.Seconds);
+			stringBuilder.Append(p1.Seconds);
 			stringBuilder.Append(value4);
 		}
 		return stringBuilder.ToString();
 	}
 
-	public static string TimeSpanToString4(TimeSpan _1, string _1 = "", bool _1 = false)
+	public static string TimeSpanToString4(TimeSpan p1, string p2 = "", bool p3 = false)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		if (_1.Days > 0)
+		if (p1.Days > 0)
 		{
-			Append(stringBuilder, _1.Days, StringTableId.StringTableId_Time_Day, _1);
-			if (_1)
+			Append(stringBuilder, p1.Days, StringTableId.StringTableId_Time_Day, p3);
+			if (p3)
 			{
 				stringBuilder.Append("\n");
 			}
-			Append(stringBuilder, _1.Hours, StringTableId.StringTableId_Time_Hour, _1);
+			Append(stringBuilder, p1.Hours, StringTableId.StringTableId_Time_Hour, p3);
 		}
-		else if (_1.Hours > 0)
+		else if (p1.Hours > 0)
 		{
-			Append(stringBuilder, _1.Hours, StringTableId.StringTableId_Time_Hour, _1);
-			if (_1)
+			Append(stringBuilder, p1.Hours, StringTableId.StringTableId_Time_Hour, p3);
+			if (p3)
 			{
 				stringBuilder.Append("\n");
 			}
-			Append(stringBuilder, _1.Minutes, StringTableId.StringTableId_Time_Minute, _1);
+			Append(stringBuilder, p1.Minutes, StringTableId.StringTableId_Time_Minute, p3);
 		}
-		else if (_1.Minutes > 0)
+		else if (p1.Minutes > 0)
 		{
-			Append(stringBuilder, _1.Minutes, StringTableId.StringTableId_Time_Minute, _1);
-			if (_1)
+			Append(stringBuilder, p1.Minutes, StringTableId.StringTableId_Time_Minute, p3);
+			if (p3)
 			{
 				stringBuilder.Append("\n");
 			}
-			Append(stringBuilder, _1.Seconds, StringTableId.StringTableId_Time_Second, _1);
+			Append(stringBuilder, p1.Seconds, StringTableId.StringTableId_Time_Second, p3);
 		}
 		else
 		{
-			if (_1.Seconds <= 0)
+			if (p1.Seconds <= 0)
 			{
-				return _1;
+				return p2;
 			}
-			Append(stringBuilder, _1.Seconds, StringTableId.StringTableId_Time_Second, _1);
+			Append(stringBuilder, p1.Seconds, StringTableId.StringTableId_Time_Second, p3);
 		}
 		return stringBuilder.ToString();
 	}
 
-	public static string TimeSpanToString5(TimeSpan _1)
+	public static string TimeSpanToString5(TimeSpan p1)
 	{
-		int num = Mathf.CeilToInt((float)_1.TotalSeconds / 60f / 60f);
+		int num = Mathf.CeilToInt((float)p1.TotalSeconds / 60f / 60f);
 		if (num > 24)
 		{
-			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DaysAgo), num / 24);
+			return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_DaysAgo), num / 24);
 		}
-		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HoursAgo), num);
+		return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_HoursAgo), num);
 	}
 
-	public static string TimeSpanToString6(TimeSpan _1, string _1 = "", StringBuilder _1 = null)
+	public static string TimeSpanToString6(TimeSpan p1, string p2 = "", StringBuilder p3 = null)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
-			_1 = new StringBuilder();
+			p3 = new StringBuilder();
 		}
-		if (_1.Days > 0)
+		if (p1.Days > 0)
 		{
-			Append(_1, _1.Days, StringTableId.StringTableId_Time_Day, _1: false);
+			Append(p3, p1.Days, StringTableId.StringTableId_Time_Day, p4: false);
 		}
-		else if (_1.Hours > 0)
+		else if (p1.Hours > 0)
 		{
-			Append(_1, _1.Hours, StringTableId.StringTableId_Time_Hour, _1: false);
+			Append(p3, p1.Hours, StringTableId.StringTableId_Time_Hour, p4: false);
 		}
-		else if (_1.Minutes > 0)
+		else if (p1.Minutes > 0)
 		{
-			Append(_1, _1.Minutes, StringTableId.StringTableId_Time_Minute, _1: false);
+			Append(p3, p1.Minutes, StringTableId.StringTableId_Time_Minute, p4: false);
 		}
 		else
 		{
-			if (_1.Seconds <= 0)
+			if (p1.Seconds <= 0)
 			{
-				return _1;
+				return p2;
 			}
-			Append(_1, _1.Seconds, StringTableId.StringTableId_Time_Second, _1: false);
+			Append(p3, p1.Seconds, StringTableId.StringTableId_Time_Second, p4: false);
 		}
-		return _1.ToString();
+		return p3.ToString();
 	}
 
-	private static void Append(StringBuilder _1, int _1, StringTableId _1, bool _1)
+	private static void Append(StringBuilder p1, int p2, StringTableId p3, bool p4)
 	{
-		_1.Append(_1);
-		if (_1)
+		p1.Append(p2);
+		if (p4)
 		{
-			_1.Append("\n");
+			p1.Append("\n");
 		}
-		string text = ConfigDataUtils._0024nGb(_1);
-		if (_1)
+		string text = ConfigDataUtils._0024thb(p3);
+		if (p4)
 		{
 			for (int i = 0; i < text.Length; i++)
 			{
 				if (i != 0)
 				{
-					_1.Append("\n");
+					p1.Append("\n");
 				}
-				_1.Append(text.get_Chars(i));
+				p1.Append(text.get_Chars(i));
 			}
 		}
 		else
 		{
-			_1.Append(text);
+			p1.Append(text);
 		}
 	}
 
-	public static string TimeSpanToStringMS(TimeSpan _1, bool _1 = true)
+	public static string TimeSpanToStringMS(TimeSpan p1, bool p2 = true)
 	{
 		string format = "{0:d2}:{1:d2}";
-		if (_1)
+		if (p2)
 		{
-			return string.Format(format, Math.Max(0, _1.Minutes), Math.Max(0, _1.Seconds));
+			return string.Format(format, Math.Max(0, p1.Minutes), Math.Max(0, p1.Seconds));
 		}
-		return string.Format(format, _1.Minutes, _1.Seconds);
+		return string.Format(format, p1.Minutes, p1.Seconds);
 	}
 
-	public static string TimeSpanToStringHMS(TimeSpan _1, bool _1 = false)
+	public static string TimeSpanToStringHMS(TimeSpan p1, bool p2 = false)
 	{
 		string format = "{0:d2}:{1:d2}:{2:d2}";
-		if (_1)
+		if (p2)
 		{
-			return string.Format(format, Math.Max(0, (int)_1.TotalHours), Math.Max(0, _1.Minutes), Math.Max(0, _1.Seconds));
+			return string.Format(format, Math.Max(0, (int)p1.TotalHours), Math.Max(0, p1.Minutes), Math.Max(0, p1.Seconds));
 		}
-		return string.Format(format, (int)_1.TotalHours, _1.Minutes, _1.Seconds);
+		return string.Format(format, (int)p1.TotalHours, p1.Minutes, p1.Seconds);
 	}
 
-	public static string TimeSpanToStringHM(TimeSpan _1)
+	public static string TimeSpanToStringHM(TimeSpan p1)
 	{
-		return $"{(int)_1.TotalHours:d2}:{_1.Minutes:d2}";
+		return $"{(int)p1.TotalHours:d2}:{p1.Minutes:d2}";
 	}
 
-	public static string TimeSpanToStringDay(TimeSpan _1)
+	public static string TimeSpanToStringDay(TimeSpan p1)
 	{
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
 		string format = "{0}:{1}:{2}";
-		if (_1.Days > 0)
+		if (p1.Days > 0)
 		{
-			return _1.Days + text;
+			return p1.Days + text;
 		}
-		return string.Format(format, _1.Hours, _1.Minutes, _1.Seconds);
+		return string.Format(format, p1.Hours, p1.Minutes, p1.Seconds);
 	}
 
-	public static string TimeSpanToStringDay2(TimeSpan _1)
+	public static string TimeSpanToStringDay2(TimeSpan p1)
 	{
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
 		string format = "{0:d2}:{1:d2}:{2:d2}";
-		if (_1.Days > 0)
+		if (p1.Days > 0)
 		{
-			return _1.Days + text;
+			return p1.Days + text;
 		}
-		return string.Format(format, Mathf.Max(_1.Hours, 0), Mathf.Max(_1.Minutes, 0), Mathf.Max(_1.Seconds, 0));
+		return string.Format(format, Mathf.Max(p1.Hours, 0), Mathf.Max(p1.Minutes, 0), Mathf.Max(p1.Seconds, 0));
 	}
 
-	public static string TimeSpanToStringJustDay(TimeSpan _1, bool _1 = true)
+	public static string TimeSpanToStringJustDay(TimeSpan p1, bool p2 = true)
 	{
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-		return (_1 ? Math.Ceiling(_1.TotalDays) : Math.Floor(_1.TotalDays)) + text;
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+		return (p2 ? Math.Ceiling(p1.TotalDays) : Math.Floor(p1.TotalDays)) + text;
 	}
 
-	public static string TimeSpanToStringJustHour(TimeSpan _1, bool _1 = true)
+	public static string TimeSpanToStringJustHour(TimeSpan p1, bool p2 = true)
 	{
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
-		return (_1 ? Math.Ceiling(_1.TotalHours) : Math.Floor(_1.TotalHours)) + text;
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Hour);
+		return (p2 ? Math.Ceiling(p1.TotalHours) : Math.Floor(p1.TotalHours)) + text;
 	}
 
-	public static string TimeSpanToStringJustMinu(TimeSpan _1, bool _1 = true)
+	public static string TimeSpanToStringJustMinu(TimeSpan p1, bool p2 = true)
 	{
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute);
-		return (_1 ? Math.Ceiling(_1.TotalMinutes) : Math.Floor(_1.TotalMinutes)) + text;
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Minute);
+		return (p2 ? Math.Ceiling(p1.TotalMinutes) : Math.Floor(p1.TotalMinutes)) + text;
 	}
 
-	public static string TimeSpanToStringByMinu(TimeSpan _1)
+	public static string TimeSpanToStringByMinu(TimeSpan p1)
 	{
-		string value = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-		string value2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
-		string value3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute);
+		string value = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+		string value2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Hour);
+		string value3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Minute);
 		StringBuilder stringBuilder = new StringBuilder();
 		bool flag = false;
-		if (_1.Days > 0)
+		if (p1.Days > 0)
 		{
-			stringBuilder.Append(_1.Days.ToString());
+			stringBuilder.Append(p1.Days.ToString());
 			stringBuilder.Append(value);
 			flag = true;
 		}
-		if (_1.Hours > 0)
+		if (p1.Hours > 0)
 		{
-			stringBuilder.Append(_1.Hours.ToString());
+			stringBuilder.Append(p1.Hours.ToString());
 			stringBuilder.Append(value2);
 			flag = true;
 		}
-		if (_1.Minutes > 0)
+		if (p1.Minutes > 0)
 		{
-			stringBuilder.Append(_1.Minutes);
+			stringBuilder.Append(p1.Minutes);
 			stringBuilder.Append(value3);
 		}
 		else if (!flag)
@@ -2000,71 +2000,71 @@ public static class UIUtility
 		return stringBuilder.ToString();
 	}
 
-	public static string GetLimitText(string _1, int _1)
+	public static string GetLimitText(string p1, int p2)
 	{
-		if (_1.Length <= _1)
+		if (p1.Length <= p2)
 		{
-			return _1;
+			return p1;
 		}
-		return _1.Substring(0, _1) + "...";
+		return p1.Substring(0, p2) + "...";
 	}
 
-	public static void SetSkinedActor(this FlatActorWrap _1, int _1, EFlatActorRootType _1, EFlatActorType _1 = EFlatActorType.None)
+	public static void SetSkinedActor(this FlatActorWrap p1, int p2, EFlatActorRootType p3, EFlatActorType p4 = EFlatActorType.None)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p2);
 		if (staticActor == null)
 		{
 			return;
 		}
-		int num = staticActor._0024NIC();
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		int p5 = staticActor._0024JJC();
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2);
 		if (configDataCharacterInfo != null)
 		{
-			ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(num);
+			ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(p5);
 			if (characterShowInfo != null)
 			{
-				_1.SetActor(characterShowInfo.ID, _1, EFlatActorResourceType.CharacterShow, _1);
+				p1.SetActor(characterShowInfo.ID, p3, EFlatActorResourceType.CharacterShow, p4);
 			}
 		}
 	}
 
-	public static void SetSmallHeadIcon(Image _1, Image _1, int _1, bool _1 = true, int _1 = 0, int _1 = 0)
+	public static void SetSmallHeadIcon(Image p1, Image p2, int p3, bool p4 = true, int p5 = 0, int p6 = 0)
 	{
 		Sprite sprite = null;
 		Sprite sprite2 = null;
 		IStaticActor staticActor = null;
 		Rarity rarity = Rarity.Rarity_None;
-		if (_1)
+		if (p4)
 		{
-			staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+			staticActor = GameStaticVar.gamePlayer._0024snD(p3);
 		}
 		if (staticActor != null)
 		{
-			sprite = AssetUtility.GetSprite(GetPlayerSmallHeadIconImageName(_1, (_1 == 0) ? staticActor._0024NIC() : _1));
-			rarity = ((_1 == 0) ? staticActor._0024EFC() : CharacterHelper.GetRarity(_1, _1));
+			sprite = AssetUtility.GetSprite(GetPlayerSmallHeadIconImageName(p3, (p6 == 0) ? staticActor._0024JJC() : p6));
+			rarity = ((p5 == 0) ? staticActor._0024aGC() : CharacterHelper.GetRarity(p3, p5));
 		}
 		else
 		{
-			ConfigDataCustomizedHeadInfo configDataCustomizedHeadInfo = ConfigDataLoader.Instance.GetConfigDataCustomizedHeadInfo(_1);
-			ConfigDataCharacterInfo configDataCharacterInfo = ((configDataCustomizedHeadInfo == null) ? ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1) : null);
-			string text = ((configDataCustomizedHeadInfo != null) ? configDataCustomizedHeadInfo.ResourcePath : string.Empty);
+			ConfigDataCustomizedHeadInfo configDataCustomizedHeadInfo = ConfigDataLoader.Instance.GetConfigDataCustomizedHeadInfo(p3);
+			ConfigDataCharacterInfo configDataCharacterInfo = ((configDataCustomizedHeadInfo == null) ? ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p3) : null);
+			string p7 = ((configDataCustomizedHeadInfo != null) ? configDataCustomizedHeadInfo.ResourcePath : string.Empty);
 			rarity = configDataCustomizedHeadInfo?.Rarity ?? rarity;
 			if (configDataCharacterInfo != null)
 			{
-				ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(_1);
+				ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(p6);
 				if (characterShowInfo != null)
 				{
-					text = characterShowInfo.CircleHead;
+					p7 = characterShowInfo.CircleHead;
 				}
-				rarity = ((_1 == 0) ? configDataCharacterInfo.Rarity : CharacterHelper.GetRarity(_1, _1));
+				rarity = ((p5 == 0) ? configDataCharacterInfo.Rarity : CharacterHelper.GetRarity(p3, p5));
 			}
-			sprite = AssetUtility.GetSprite(text);
+			sprite = AssetUtility.GetSprite(p7);
 		}
-		if (CharacterUtil.IsURLCollectionChr(_1))
+		if (CharacterUtil.IsURLCollectionChr(p3))
 		{
 			rarity++;
 		}
@@ -2073,38 +2073,38 @@ public static class UIUtility
 		{
 			sprite2 = AssetUtility.GetSprite(configDataRarityInfo.HeroCircleBg);
 		}
-		if (_1 != null)
+		if (p1 != null)
 		{
 			if (sprite != null)
 			{
-				_1.enabled = true;
-				_1.sprite = sprite;
+				p1.enabled = true;
+				p1.sprite = sprite;
 			}
 			else
 			{
-				_1.enabled = false;
+				p1.enabled = false;
 			}
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
 			if (sprite2 != null)
 			{
-				_1.enabled = true;
-				_1.sprite = sprite2;
+				p2.enabled = true;
+				p2.sprite = sprite2;
 			}
 			else
 			{
-				_1.enabled = false;
+				p2.enabled = false;
 			}
 		}
 	}
 
-	public static void SetSmallHeadIconWithoutSkin(Image _1, Image _1, int _1)
+	public static void SetSmallHeadIconWithoutSkin(Image p1, Image p2, int p3)
 	{
 		Sprite sprite = null;
 		Sprite sprite2 = null;
-		Rarity rarity = Rarity.Rarity_None;
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		Rarity p4 = Rarity.Rarity_None;
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p3);
 		if (configDataCharacterInfo != null)
 		{
 			ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo();
@@ -2112,88 +2112,88 @@ public static class UIUtility
 			{
 				sprite = AssetUtility.GetSprite(characterShowInfo.CircleHead);
 			}
-			rarity = configDataCharacterInfo.Rarity;
+			p4 = configDataCharacterInfo.Rarity;
 		}
-		ConfigDataRarityInfo configDataRarityInfo = ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)rarity);
+		ConfigDataRarityInfo configDataRarityInfo = ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)p4);
 		if (configDataRarityInfo != null)
 		{
 			sprite2 = AssetUtility.GetSprite(configDataRarityInfo.HeroCircleBg);
 		}
-		if (_1 != null)
+		if (p1 != null)
 		{
 			if (sprite != null)
 			{
-				_1.enabled = true;
-				_1.sprite = sprite;
+				p1.enabled = true;
+				p1.sprite = sprite;
 			}
 			else
 			{
-				_1.enabled = false;
+				p1.enabled = false;
 			}
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
 			if (sprite2 != null)
 			{
-				_1.enabled = true;
-				_1.sprite = sprite2;
+				p2.enabled = true;
+				p2.sprite = sprite2;
 			}
 			else
 			{
-				_1.enabled = false;
+				p2.enabled = false;
 			}
 		}
 	}
 
-	public static void SetSmallHeadIconWithCharSimpleInfo(Image _1, Image _1, CharSimpleInfo _1)
+	public static void SetSmallHeadIconWithCharSimpleInfo(Image p1, Image p2, CharSimpleInfo p3)
 	{
 		Sprite sprite = null;
 		Sprite sprite2 = null;
 		Rarity rarity = Rarity.Rarity_None;
-		sprite = AssetUtility.GetSprite(GetPlayerSmallHeadIconImageName(_1.CharId, _1.SkinId));
-		rarity = _1._0024Bgb();
+		sprite = AssetUtility.GetSprite(GetPlayerSmallHeadIconImageName(p3.CharId, p3.SkinId));
+		rarity = p3._0024HGb();
 		ConfigDataRarityInfo configDataRarityInfo = ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)rarity);
 		if (configDataRarityInfo != null)
 		{
 			sprite2 = AssetUtility.GetSprite(configDataRarityInfo.HeroCircleBg);
 		}
-		if (_1 != null)
+		if (p1 != null)
 		{
 			if (sprite != null)
 			{
-				_1.enabled = true;
-				_1.sprite = sprite;
+				p1.enabled = true;
+				p1.sprite = sprite;
 			}
 			else
 			{
-				_1.enabled = false;
+				p1.enabled = false;
 			}
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
 			if (sprite2 != null)
 			{
-				_1.enabled = true;
-				_1.sprite = sprite2;
+				p2.enabled = true;
+				p2.sprite = sprite2;
 			}
 			else
 			{
-				_1.enabled = false;
+				p2.enabled = false;
 			}
 		}
 	}
 
-	public static void SetHeadIcon(Image _1, int _1)
+	public static void SetHeadIcon(Image p1, int p2)
 	{
 		Sprite sprite = null;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p2);
 		if (staticActor != null)
 		{
-			sprite = AssetUtility.GetSprite(GetPlayerSmallHeadIconImageName(_1, staticActor._0024NIC()));
+			sprite = AssetUtility.GetSprite(GetPlayerSmallHeadIconImageName(p2, staticActor._0024JJC()));
 		}
 		else
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2);
 			if (configDataCharacterInfo != null)
 			{
 				ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo();
@@ -2203,78 +2203,78 @@ public static class UIUtility
 				}
 			}
 		}
-		if (_1 != null)
+		if (p1 != null)
 		{
 			if (sprite != null)
 			{
-				_1.enabled = true;
-				_1.sprite = sprite;
+				p1.enabled = true;
+				p1.sprite = sprite;
 			}
 			else
 			{
-				_1.enabled = false;
+				p1.enabled = false;
 			}
 		}
 	}
 
-	public static Sprite GetHeadIconWithSkin(int _1, bool _1 = true)
+	public static Sprite GetHeadIconWithSkin(int p1, bool p2 = true)
 	{
 		Sprite result = null;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
 		if (staticActor != null)
 		{
-			result = AssetUtility.GetSprite(_1 ? GetPlayerSmallHeadIconImageName(_1, staticActor._0024NIC()) : GetPlayerHeadIconImageName(_1, staticActor._0024NIC()));
+			result = AssetUtility.GetSprite(p2 ? GetPlayerSmallHeadIconImageName(p1, staticActor._0024JJC()) : GetPlayerHeadIconImageName(p1, staticActor._0024JJC()));
 		}
 		else
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 			if (configDataCharacterInfo != null)
 			{
 				ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo();
 				if (characterShowInfo != null)
 				{
-					result = AssetUtility.GetSprite(_1 ? characterShowInfo.CircleHead : characterShowInfo.Head);
+					result = AssetUtility.GetSprite(p2 ? characterShowInfo.CircleHead : characterShowInfo.Head);
 				}
 			}
 		}
 		return result;
 	}
 
-	public static string GetChineseNumbers(int _1)
+	public static string GetChineseNumbers(int p1)
 	{
-		if (_1 <= 10)
+		if (p1 <= 10)
 		{
-			return GetSingleChineseNumber(_1);
+			return GetSingleChineseNumber(p1);
 		}
-		if (_1 < 20)
+		if (p1 < 20)
 		{
-			int num = _1 % 10;
-			return $"{GetChineseNumbers(10)}{GetChineseNumbers(num)}";
+			int p2 = p1 % 10;
+			return $"{GetChineseNumbers(10)}{GetChineseNumbers(p2)}";
 		}
-		if (_1 < 100)
+		if (p1 < 100)
 		{
-			int num2 = _1 % 10;
-			int num3 = _1 / 10;
-			if (num2 == 0)
+			int num = p1 % 10;
+			int p3 = p1 / 10;
+			if (num == 0)
 			{
-				return $"{GetChineseNumbers(num3)}{GetChineseNumbers(10)}";
+				return $"{GetChineseNumbers(p3)}{GetChineseNumbers(10)}";
 			}
-			return $"{GetChineseNumbers(num3)}{GetChineseNumbers(10)}{GetChineseNumbers(num2)}";
+			return $"{GetChineseNumbers(p3)}{GetChineseNumbers(10)}{GetChineseNumbers(num)}";
 		}
 		StringBuilder stringBuilder = new StringBuilder();
 		do
 		{
-			int num4 = ((_1 > 10) ? (_1 % 10) : _1);
-			_1 = ((_1 > 10) ? (_1 / 10) : 0);
-			stringBuilder.Insert(0, GetSingleChineseNumber(num4));
+			int p4 = ((p1 > 10) ? (p1 % 10) : p1);
+			p1 = ((p1 > 10) ? (p1 / 10) : 0);
+			stringBuilder.Insert(0, GetSingleChineseNumber(p4));
 		}
-		while (_1 > 0);
+		while (p1 > 0);
 		return stringBuilder.ToString();
 	}
 
-	public static string GetSingleChineseNumber(int _1)
+	public static string GetSingleChineseNumber(int p1)
 	{
-		ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(_1);
+		ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(p1);
 		if (configDataNumberInfo != null)
 		{
 			return configDataNumberInfo.Simplified;
@@ -2282,9 +2282,9 @@ public static class UIUtility
 		return "";
 	}
 
-	public static string GetComplexChineseNumber(int _1)
+	public static string GetComplexChineseNumber(int p1)
 	{
-		ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(_1);
+		ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(p1);
 		if (configDataNumberInfo != null)
 		{
 			return configDataNumberInfo.Complex;
@@ -2292,11 +2292,11 @@ public static class UIUtility
 		return "";
 	}
 
-	public static RewardItemWithTagUIController AttachRewardItemWithTagCtrl(Transform _1, bool _1, bool _1)
+	public static RewardItemWithTagUIController AttachRewardItemWithTagCtrl(Transform p1, bool p2, bool p3)
 	{
-		RewardItemWithTagUIController rewardItemWithTagUIController = AttachPrefabCtrl<RewardItemWithTagUIController>(ConstDefine.m_rewardItemWithTagResPath, _1, _1);
+		RewardItemWithTagUIController rewardItemWithTagUIController = AttachPrefabCtrl<RewardItemWithTagUIController>(ConstDefine.m_rewardItemWithTagResPath, p1, p3);
 		rewardItemWithTagUIController.Init();
-		if (_1)
+		if (p2)
 		{
 			rewardItemWithTagUIController.ItemCtrl.RegisterDefaultItemClick();
 		}
@@ -2307,40 +2307,40 @@ public static class UIUtility
 		return rewardItemWithTagUIController;
 	}
 
-	public static BagItem ConvertBagItemToRewardItem(BagItem _1, RewardItemWithTagUIController.ERewardState _1)
+	public static BagItem ConvertBagItemToRewardItem(BagItem p1, RewardItemWithTagUIController.ERewardState p2)
 	{
-		if (_1 is SoulItemInfo)
+		if (p1 is SoulItemInfo)
 		{
-			return new RewardSoulItemInfo(_1 as SoulItemInfo, _1);
+			return new RewardSoulItemInfo(p1 as SoulItemInfo, p2);
 		}
-		return new RewardItem(_1, _1);
+		return new RewardItem(p1, p2);
 	}
 
-	public static CommonItemIconUIController AttachCommonItemIconCtrl(Transform _1, bool _1, bool _1, Action<UIControllerBase> _1 = null)
+	public static CommonItemIconUIController AttachCommonItemIconCtrl(Transform p1, bool p2, bool p3, Action<UIControllerBase> p4 = null)
 	{
-		CommonItemIconUIController commonItemIconUIController = AttachPrefabCtrl<CommonItemIconUIController>(ConstDefine.m_bagItemResPath, _1, _1);
-		if (!_1)
+		CommonItemIconUIController commonItemIconUIController = AttachPrefabCtrl<CommonItemIconUIController>(ConstDefine.m_bagItemResPath, p1, p3);
+		if (!p2)
 		{
 			commonItemIconUIController.Init();
-			commonItemIconUIController.SetEnableItemClick(_1: false);
+			commonItemIconUIController.SetEnableItemClick(p1: false);
 		}
-		else if (_1 == null)
+		else if (p4 == null)
 		{
 			commonItemIconUIController.RegisterDefaultItemClick();
 		}
 		else
 		{
 			commonItemIconUIController.Init();
-			commonItemIconUIController.RegisterItemClickEvent(_1);
+			commonItemIconUIController.RegisterItemClickEvent(p4);
 		}
 		return commonItemIconUIController;
 	}
 
-	public static T AttachPrefabCtrl<T>(string _1, Transform _1, bool _1) where T : UIControllerBase
+	public static T AttachPrefabCtrl<T>(string p1, Transform p2, bool p3) where T : UIControllerBase
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(_1), _1);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(p1), p2);
 		T result = GameObjectUtility.AddControllerToGameObject<T>(gameObject);
-		if (_1)
+		if (p3)
 		{
 			RectTransform obj = gameObject.transform as RectTransform;
 			obj.localScale = Vector3.one;
@@ -2353,7 +2353,7 @@ public static class UIUtility
 		return result;
 	}
 
-	public static bool CheckUILayerIsTop(string _1)
+	public static bool CheckUILayerIsTop(string p1)
 	{
 		GameObject rootCanvas = SceneManager.Instance.GetRootCanvas();
 		if (rootCanvas == null)
@@ -2364,7 +2364,7 @@ public static class UIUtility
 		for (int i = 0; i < rootCanvas.transform.childCount; i++)
 		{
 			string name = rootCanvas.transform.GetChild(i).name;
-			if (name.StartsWith(_1))
+			if (name.StartsWith(p1))
 			{
 				num = i;
 			}
@@ -2376,7 +2376,7 @@ public static class UIUtility
 		return num >= 0;
 	}
 
-	public static string GetUILayerIsTop(string _1)
+	public static string GetUILayerIsTop(string p1)
 	{
 		GameObject rootCanvas = SceneManager.Instance.GetRootCanvas();
 		if (rootCanvas == null)
@@ -2387,7 +2387,7 @@ public static class UIUtility
 		for (int i = 0; i < rootCanvas.transform.childCount; i++)
 		{
 			string name = rootCanvas.transform.GetChild(i).name;
-			if (name.StartsWith(_1))
+			if (name.StartsWith(p1))
 			{
 				num = i;
 			}
@@ -2396,12 +2396,12 @@ public static class UIUtility
 				return name;
 			}
 		}
-		return _1;
+		return p1;
 	}
 
-	public static bool MarginAdjustHorizontal(RectTransform _1)
+	public static bool MarginAdjustHorizontal(RectTransform p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
@@ -2409,14 +2409,14 @@ public static class UIUtility
 		{
 			return false;
 		}
-		_1.offsetMin = new Vector2(Singleton<SDKProxy>.Instance.GetSafeAreaX(), _1.offsetMin.y);
-		_1.offsetMax = new Vector2(-Singleton<SDKProxy>.Instance.GetSafeAreaX(), _1.offsetMax.y);
+		p1.offsetMin = new Vector2(Singleton<SDKProxy>.Instance.GetSafeAreaX(), p1.offsetMin.y);
+		p1.offsetMax = new Vector2(-Singleton<SDKProxy>.Instance.GetSafeAreaX(), p1.offsetMax.y);
 		return true;
 	}
 
-	public static bool MarginReverseHorizontal(RectTransform _1)
+	public static bool MarginReverseHorizontal(RectTransform p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
@@ -2425,8 +2425,8 @@ public static class UIUtility
 			return false;
 		}
 		int safeAreaX = Singleton<SDKProxy>.Instance.GetSafeAreaX();
-		_1.offsetMin = new Vector2(_1.offsetMin.x - (float)safeAreaX, _1.offsetMin.y);
-		_1.offsetMax = new Vector2(_1.offsetMax.x + (float)safeAreaX, _1.offsetMax.y);
+		p1.offsetMin = new Vector2(p1.offsetMin.x - (float)safeAreaX, p1.offsetMin.y);
+		p1.offsetMax = new Vector2(p1.offsetMax.x + (float)safeAreaX, p1.offsetMax.y);
 		return true;
 	}
 
@@ -2438,49 +2438,49 @@ public static class UIUtility
 		return m_xOffset;
 	}
 
-	public static bool MarginAdjustHorizontal2(RectTransform _1)
+	public static bool MarginAdjustHorizontal2(RectTransform p1)
 	{
 		return true;
 	}
 
-	public static bool MarginAdjustHorizontal3(RectTransform _1)
+	public static bool MarginAdjustHorizontal3(RectTransform p1)
 	{
 		return true;
 	}
 
-	public static bool ReverseAdjustHorizontal2(RectTransform _1)
+	public static bool ReverseAdjustHorizontal2(RectTransform p1)
 	{
 		return true;
 	}
 
-	public static IEnumerator AddProgressBar(Image _1, float _1, float _1, int _1, float _1 = 0.15f, Action _1 = null, float _1 = 0.1f, Action _1 = null)
+	public static IEnumerator AddProgressBar(Image p1, float p2, float p3, int p4, float p5 = 0.15f, Action p6 = null, float p7 = 0.1f, Action p8 = null)
 	{
-		if ((_1 <= _1 || _1 <= 0.0001f) && _1 == 0)
+		if ((p3 <= p2 || p3 <= 0.0001f) && p4 == 0)
 		{
-			_1.fillAmount = _1;
+			p1.fillAmount = p3;
 			yield return null;
 		}
-		_1 += (float)_1 * _1;
-		float addValue = (_1 + (float)_1 - _1) / (_1 / Time.deltaTime);
-		float curPercent = _1;
+		p5 += (float)p4 * p7;
+		float addValue = (p3 + (float)p4 - p2) / (p5 / Time.deltaTime);
+		float curPercent = p2;
 		bool isChangeVaue = true;
-		if (_1 > 0)
+		if (p4 > 0)
 		{
 			while (isChangeVaue)
 			{
 				curPercent += addValue;
-				if (curPercent > 1f && _1 > 0)
+				if (curPercent > 1f && p4 > 0)
 				{
-					_1--;
+					p4--;
 					curPercent = 0f;
-					_1?.Invoke();
+					p6?.Invoke();
 				}
-				else if (_1 == 0 && curPercent >= _1)
+				else if (p4 == 0 && curPercent >= p3)
 				{
-					curPercent = _1;
+					curPercent = p3;
 					isChangeVaue = false;
 				}
-				_1.fillAmount = curPercent;
+				p1.fillAmount = curPercent;
 				yield return null;
 			}
 		}
@@ -2491,49 +2491,49 @@ public static class UIUtility
 				curPercent += addValue;
 				if ((double)Mathf.Abs(addValue) > 1E-07)
 				{
-					curPercent = _1;
+					curPercent = p3;
 					isChangeVaue = false;
 				}
 				else if (addValue > 0f)
 				{
-					if (curPercent >= _1)
+					if (curPercent >= p3)
 					{
-						curPercent = _1;
+						curPercent = p3;
 						isChangeVaue = false;
 					}
 				}
-				else if (addValue < 0f && curPercent < _1)
+				else if (addValue < 0f && curPercent < p3)
 				{
-					curPercent = _1;
+					curPercent = p3;
 					isChangeVaue = false;
 				}
-				_1.fillAmount = curPercent;
+				p1.fillAmount = curPercent;
 				yield return null;
 			}
 		}
-		_1.fillAmount = _1;
-		_1?.Invoke();
+		p1.fillAmount = p3;
+		p8?.Invoke();
 	}
 
-	public static void SetSortingOrder(GameObject _1, int _1)
+	public static void SetSortingOrder(GameObject p1, int p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			Renderer[] componentsInChildren = _1.GetComponentsInChildren<Renderer>(includeInactive: true);
+			Renderer[] componentsInChildren = p1.GetComponentsInChildren<Renderer>(includeInactive: true);
 			for (int i = 0; i < componentsInChildren.Length; i++)
 			{
-				componentsInChildren[i].sortingOrder = _1;
+				componentsInChildren[i].sortingOrder = p2;
 			}
 		}
 	}
 
-	public static void SetMatRenderQueue(GameObject _1, int _1)
+	public static void SetMatRenderQueue(GameObject p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (Renderer item in _1.GetComponentsInChildren<Renderer>(includeInactive: true).ToList())
+		foreach (Renderer item in p1.GetComponentsInChildren<Renderer>(includeInactive: true).ToList())
 		{
 			Material[] materials = item.materials;
 			if (materials != null && materials.Length != 0)
@@ -2541,63 +2541,63 @@ public static class UIUtility
 				Material[] array = materials;
 				for (int i = 0; i < array.Length; i++)
 				{
-					array[i].renderQueue = _1;
+					array[i].renderQueue = p2;
 				}
 			}
 		}
 	}
 
-	public static void SetObjRayCastFalse(GameObject _1, bool _1 = false)
+	public static void SetObjRayCastFalse(GameObject p1, bool p2 = false)
 	{
-		Graphic[] componentsInChildren = _1.GetComponentsInChildren<Graphic>(includeInactive: true);
+		Graphic[] componentsInChildren = p1.GetComponentsInChildren<Graphic>(includeInactive: true);
 		for (int i = 0; i < componentsInChildren.Length; i++)
 		{
-			componentsInChildren[i].raycastTarget = _1;
+			componentsInChildren[i].raycastTarget = p2;
 		}
-		Text[] componentsInChildren2 = _1.GetComponentsInChildren<Text>(includeInactive: true);
+		Text[] componentsInChildren2 = p1.GetComponentsInChildren<Text>(includeInactive: true);
 		for (int i = 0; i < componentsInChildren2.Length; i++)
 		{
-			componentsInChildren2[i].raycastTarget = _1;
+			componentsInChildren2[i].raycastTarget = p2;
 		}
 	}
 
-	public static void SetColliderEnable(GameObject _1, bool _1)
+	public static void SetColliderEnable(GameObject p1, bool p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			Collider[] componentsInChildren = _1.GetComponentsInChildren<Collider>(includeInactive: true);
+			Collider[] componentsInChildren = p1.GetComponentsInChildren<Collider>(includeInactive: true);
 			for (int i = 0; i < componentsInChildren.Length; i++)
 			{
-				componentsInChildren[i].enabled = _1;
+				componentsInChildren[i].enabled = p2;
 			}
 		}
 	}
 
-	public static void SetImageAndTextActive(GameObject _1, bool _1)
+	public static void SetImageAndTextActive(GameObject p1, bool p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			Graphic[] componentsInChildren = _1.GetComponentsInChildren<Graphic>(includeInactive: true);
+			Graphic[] componentsInChildren = p1.GetComponentsInChildren<Graphic>(includeInactive: true);
 			for (int i = 0; i < componentsInChildren.Length; i++)
 			{
-				componentsInChildren[i].enabled = _1;
+				componentsInChildren[i].enabled = p2;
 			}
-			Text[] componentsInChildren2 = _1.GetComponentsInChildren<Text>(includeInactive: true);
+			Text[] componentsInChildren2 = p1.GetComponentsInChildren<Text>(includeInactive: true);
 			for (int i = 0; i < componentsInChildren2.Length; i++)
 			{
-				componentsInChildren2[i].enabled = _1;
+				componentsInChildren2[i].enabled = p2;
 			}
 		}
 	}
 
-	public static void SetItemUIInfo(int _1, GameObject _1)
+	public static void SetItemUIInfo(int p1, GameObject p2)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
-		Text text = FindChildComponent<Text>(_1, "/Text", _1: false);
-		Image image = FindChildComponent<Image>(_1, "/CoinIcon", _1: false);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
+		Text text = FindChildComponent<Text>(p2, "/Text", p3: false);
+		Image image = FindChildComponent<Image>(p2, "/CoinIcon", p3: false);
 		if ((bool)text)
 		{
-			text.text = BagUtilty.GetItemNum(_1, configDataItemInfo.ItemType).ToString();
+			text.text = BagUtilty.GetItemNum(p1, configDataItemInfo.ItemType).ToString();
 		}
 		if ((bool)image)
 		{
@@ -2605,51 +2605,51 @@ public static class UIUtility
 		}
 	}
 
-	public static string ReplaceBreakingSpaceStr(string _1)
+	public static string ReplaceBreakingSpaceStr(string p1)
 	{
-		_1 = _1.Replace(" ", no_breaking_space);
-		return _1;
+		p1 = p1.Replace(" ", no_breaking_space);
+		return p1;
 	}
 
-	public static void AdjustActorPos(GameObject _1, GameObject _1, Camera _1)
+	public static void AdjustActorPos(GameObject p1, GameObject p2, Camera p3)
 	{
-		if (!(_1 == null))
+		if (!(p2 == null))
 		{
-			Camera componentInParent = _1.GetComponentInParent<Camera>();
+			Camera componentInParent = p1.GetComponentInParent<Camera>();
 			if (componentInParent == null)
 			{
 				Debug.LogError("in the AdjustActorPos , get camera error !");
 				return;
 			}
-			Vector3 position = componentInParent.WorldToScreenPoint(_1.transform.position);
-			Vector3 vector = _1.ScreenToWorldPoint(position);
-			_1.transform.position = new Vector3(vector.x, _1.transform.position.y, _1.transform.position.z);
+			Vector3 position = componentInParent.WorldToScreenPoint(p1.transform.position);
+			Vector3 vector = p3.ScreenToWorldPoint(position);
+			p2.transform.position = new Vector3(vector.x, p2.transform.position.y, p2.transform.position.z);
 		}
 	}
 
-	public static void UITaskLoadAllResCompleted(Type _1)
+	public static void UITaskLoadAllResCompleted(Type p1)
 	{
 		CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-		FindUITaskWithType(_1)?.ReturnFromRedirectPipLineOnLoadAllResCompleted();
+		FindUITaskWithType(p1)?.ReturnFromRedirectPipLineOnLoadAllResCompleted();
 	}
 
-	public static void ShowUITaskFade<T>(out Action _1, Action _1 = null, float _1 = 0f, float _1 = 0f) where T : UITask
+	public static void ShowUITaskFade<T>(out Action p1, Action p2 = null, float p3 = 0f, float p4 = 0f) where T : UITask
 	{
-		CommonUITask.Instance.ShowFade(_1: true);
-		_1 = () =>
+		CommonUITask.Instance.ShowFade(p1: true);
+		p1 = () =>
 		{
-			CommonUITask.Instance.ShowFade(_1: false);
-			if (_1 != null)
+			CommonUITask.Instance.ShowFade(p1: false);
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 			FindUITaskWithType(typeof(T))?.ReturnFromRedirectPipLineOnLoadAllResCompleted();
 		};
 	}
 
-	public static void StopUITask(string _1)
+	public static void StopUITask(string p1)
 	{
-		UIManager.Instance.FindUITaskWithName(_1)?.Stop();
+		UIManager.Instance.FindUITaskWithName(p1)?.Stop();
 	}
 
 	public static void RefreshUISound()
@@ -2666,46 +2666,46 @@ public static class UIUtility
 		}
 	}
 
-	public static void RefreshDropItems(int _1, List<CommonItemIconUIController> _1)
+	public static void RefreshDropItems(int p1, List<CommonItemIconUIController> p2)
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out var _2);
-		for (int i = 0; i < _1.Count; i++)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out var p3);
+		for (int i = 0; i < p2.Count; i++)
 		{
-			CommonItemIconUIController commonItemIconUIController = _1.get_Item(i);
-			if (i < _2.Count)
+			CommonItemIconUIController commonItemIconUIController = p2.get_Item(i);
+			if (i < p3.Count)
 			{
-				commonItemIconUIController.SetActiveSafely(_1: true);
-				commonItemIconUIController.SetItemInfo(_2.get_Item(i));
+				commonItemIconUIController.SetActiveSafely(p2: true);
+				commonItemIconUIController.SetItemInfo(p3.get_Item(i));
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}
 			else
 			{
-				commonItemIconUIController.SetActiveSafely(_1: false);
+				commonItemIconUIController.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	public static string GetString(this StringTableId _1)
+	public static string GetString(this StringTableId p1)
 	{
 		if (ConfigDataHelper.ConfigDataLoader != null)
 		{
-			ConfigDataStringTable configDataStringTable = ConfigDataHelper.ConfigDataLoader.GetConfigDataStringTable((int)_1);
+			ConfigDataStringTable configDataStringTable = ConfigDataHelper.ConfigDataLoader.GetConfigDataStringTable((int)p1);
 			if (configDataStringTable != null)
 			{
-				return ConfigDataUtils._0024MGb(configDataStringTable.ValueStrKey);
+				return ConfigDataUtils._0024Shb(configDataStringTable.ValueStrKey);
 			}
 		}
 		return "";
 	}
 
-	public static string GetString(this ConfigableConstId _1)
+	public static string GetString(this ConfigableConstId p1)
 	{
-		return ConfigDataUtils._0024oGb(_1);
+		return ConfigDataUtils._0024uhb(p1);
 	}
 
-	public static int GetInt(this ConfigableConstId _1)
+	public static int GetInt(this ConfigableConstId p1)
 	{
-		return ConfigDataUtils._0024OGb(_1);
+		return ConfigDataUtils._0024Uhb(p1);
 	}
 
 	public static string GetCurrencyType()
@@ -2713,99 +2713,99 @@ public static class UIUtility
 		return "¥";
 	}
 
-	public static void OnContentLinkTextClick(string _1, string _1, GameObject _1, bool _1 = true)
+	public static void OnContentLinkTextClick(string p1, string p2, GameObject p3, bool p4 = true)
 	{
-		if (_1.Equals("item"))
+		if (p1.Equals("item"))
 		{
-			if (int.TryParse(_1, out var result) && ConfigDataLoader.Instance.GetConfigDataItemInfo(result) != null)
+			if (int.TryParse(p2, out var result) && ConfigDataLoader.Instance.GetConfigDataItemInfo(result) != null)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(result);
-				CommonUITask.Instance.ShowItemDescView(configDataItemInfo.ItemType, configDataItemInfo.ID, _1);
+				CommonUITask.Instance.ShowItemDescView(configDataItemInfo.ItemType, configDataItemInfo.ID, p3);
 			}
 		}
-		else if (_1.Equals("JewelrySuitInfo"))
+		else if (p1.Equals("JewelrySuitInfo"))
 		{
-			if (int.TryParse(_1, out var result2) && ConfigDataLoader.Instance.GetConfigDataJewelrySuitInfo(result2) != null)
+			if (int.TryParse(p2, out var result2) && ConfigDataLoader.Instance.GetConfigDataJewelrySuitInfo(result2) != null)
 			{
 				EnchantmentTipUITask.StartUITask(result2);
 			}
 		}
-		else if (_1.Equals("skill"))
+		else if (p1.Equals("skill"))
 		{
-			int num = int.Parse(_1);
-			SkillTypeEnum skillTypeEnum = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(num) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
-			CommonSkillDescUITask.StartUITask(num, skillTypeEnum, _1, _1);
+			int p5 = int.Parse(p2);
+			SkillTypeEnum p6 = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(p5) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
+			CommonSkillDescUITask.StartUITask(p5, p6, p3, p4);
 		}
-		else if (_1.Equals("buff"))
+		else if (p1.Equals("buff"))
 		{
-			CommonSkillDescUITask.StartUITaskForSingleBuff(int.Parse(_1), _1, _1);
+			CommonSkillDescUITask.StartUITaskForSingleBuff(int.Parse(p2), p3, p4);
 		}
 	}
 
-	public static void GetScreenMinMax(RectTransform _1, Camera _1, out Vector2 _1, out Vector2 _1)
+	public static void GetScreenMinMax(RectTransform p1, Camera p2, out Vector2 p3, out Vector2 p4)
 	{
-		_1.GetWorldCorners(m_corners);
-		_1 = new Vector2(float.MaxValue, float.MaxValue);
-		_1 = new Vector2(float.MinValue, float.MinValue);
+		p1.GetWorldCorners(m_corners);
+		p3 = new Vector2(float.MaxValue, float.MaxValue);
+		p4 = new Vector2(float.MinValue, float.MinValue);
 		for (int i = 0; i < m_corners.Length; i++)
 		{
-			Vector2 lhs = RectTransformUtility.WorldToScreenPoint(_1, m_corners[i]);
-			_1 = Vector2.Min(lhs, _1);
-			_1 = Vector2.Max(lhs, _1);
+			Vector2 lhs = RectTransformUtility.WorldToScreenPoint(p2, m_corners[i]);
+			p3 = Vector2.Min(lhs, p3);
+			p4 = Vector2.Max(lhs, p4);
 		}
 	}
 
-	public static void RefreshTipPos(RectTransform _1, RectTransform _1, float _1, bool _1, bool _1, bool _1, float _1 = 0f)
+	public static void RefreshTipPos(RectTransform p1, RectTransform p2, float p3, bool p4, bool p5, bool p6, float p7 = 0f)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1.localPosition = Vector3.zero;
+			p1.localPosition = Vector3.zero;
 			return;
 		}
-		_1.pivot = new Vector2(0.5f, 0.5f);
-		LayoutRebuilder.ForceRebuildLayoutImmediate(_1);
-		Vector2 _2 = Vector2.zero;
-		Vector2 _3 = Vector2.zero;
-		Camera componentInParent = _1.GetComponentInParent<Camera>();
-		GetScreenMinMax(_1, componentInParent, out _2, out _3);
+		p1.pivot = new Vector2(0.5f, 0.5f);
+		LayoutRebuilder.ForceRebuildLayoutImmediate(p1);
+		Vector2 p8 = Vector2.zero;
+		Vector2 p9 = Vector2.zero;
+		Camera componentInParent = p2.GetComponentInParent<Camera>();
+		GetScreenMinMax(p2, componentInParent, out p8, out p9);
 		Vector2 localPoint = Vector2.zero;
 		Vector2 localPoint2 = Vector2.zero;
-		Camera componentInParent2 = _1.GetComponentInParent<Camera>();
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(_1.parent as RectTransform, _2, componentInParent2, out localPoint);
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(_1.parent as RectTransform, _3, componentInParent2, out localPoint2);
+		Camera componentInParent2 = p1.GetComponentInParent<Camera>();
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(p1.parent as RectTransform, p8, componentInParent2, out localPoint);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(p1.parent as RectTransform, p9, componentInParent2, out localPoint2);
 		Vector2 anchoredPosition = Vector3.zero;
-		Vector2 size = _1.rect.size;
+		Vector2 size = p1.rect.size;
 		Vector2 vector = size / 2f;
-		Vector2 size2 = (_1.parent as RectTransform).rect.size;
+		Vector2 size2 = (p1.parent as RectTransform).rect.size;
 		Vector2 vector2 = size2 / 2f;
-		vector2.x -= _1;
-		vector2.y -= _1;
-		if (_1)
+		vector2.x -= p7;
+		vector2.y -= p7;
+		if (p4)
 		{
-			if (_1)
+			if (p5)
 			{
-				if (localPoint2.y + _1 + size.y > vector2.y && localPoint.y - _1 - size.y > 0f - vector2.y)
+				if (localPoint2.y + p3 + size.y > vector2.y && localPoint.y - p3 - size.y > 0f - vector2.y)
 				{
-					_1 = false;
+					p5 = false;
 				}
 			}
-			else if (localPoint.y - _1 - size.y < 0f - vector2.y && localPoint2.y + _1 + size.y < vector2.y)
+			else if (localPoint.y - p3 - size.y < 0f - vector2.y && localPoint2.y + p3 + size.y < vector2.y)
 			{
-				_1 = true;
+				p5 = true;
 			}
-			if (_1)
+			if (p5)
 			{
-				anchoredPosition.y = Mathf.Min(localPoint2.y + _1 + vector.y, vector2.y - vector.y);
+				anchoredPosition.y = Mathf.Min(localPoint2.y + p3 + vector.y, vector2.y - vector.y);
 			}
 			else
 			{
-				anchoredPosition.y = Mathf.Max(localPoint.y - _1 - vector.y, 0f - vector2.y + vector.y);
+				anchoredPosition.y = Mathf.Max(localPoint.y - p3 - vector.y, 0f - vector2.y + vector.y);
 			}
-			if (_1)
+			if (p6)
 			{
 				anchoredPosition.x = Mathf.Max(localPoint2.x - vector.x, 0f - vector2.x + vector.x);
 			}
@@ -2816,54 +2816,54 @@ public static class UIUtility
 		}
 		else
 		{
-			if (_1)
+			if (p6)
 			{
-				if (localPoint2.x + _1 + size.x > vector2.x && localPoint.x - _1 - size.x > 0f - vector2.x)
+				if (localPoint2.x + p3 + size.x > vector2.x && localPoint.x - p3 - size.x > 0f - vector2.x)
 				{
-					_1 = false;
+					p6 = false;
 				}
 			}
-			else if (localPoint.x - _1 - size.x < 0f - vector2.x && localPoint2.x + _1 + size.x < vector2.x)
+			else if (localPoint.x - p3 - size.x < 0f - vector2.x && localPoint2.x + p3 + size.x < vector2.x)
 			{
-				_1 = true;
+				p6 = true;
 			}
-			if (_1)
+			if (p6)
 			{
-				anchoredPosition.x = Mathf.Min(localPoint2.x + _1 + vector.x, vector2.x - vector.x);
+				anchoredPosition.x = Mathf.Min(localPoint2.x + p3 + vector.x, vector2.x - vector.x);
 			}
 			else
 			{
-				anchoredPosition.x = Mathf.Max(localPoint.x - _1 - vector.x, 0f - vector2.x + vector.x);
+				anchoredPosition.x = Mathf.Max(localPoint.x - p3 - vector.x, 0f - vector2.x + vector.x);
 			}
-			if (_1 && localPoint2.y - _1 - size.y < 0f - vector2.y && localPoint.y + _1 + size.y < vector2.y)
+			if (p5 && localPoint2.y - p3 - size.y < 0f - vector2.y && localPoint.y + p3 + size.y < vector2.y)
 			{
-				_1 = false;
+				p5 = false;
 			}
-			else if (!_1 && localPoint.y + _1 + size.y > vector2.y && localPoint2.y - _1 - size.y > 0f - vector2.y)
+			else if (!p5 && localPoint.y + p3 + size.y > vector2.y && localPoint2.y - p3 - size.y > 0f - vector2.y)
 			{
-				_1 = true;
+				p5 = true;
 			}
-			if (_1)
+			if (p5)
 			{
-				anchoredPosition.y = Mathf.Max(localPoint2.y - _1 - vector.y, 0f - vector2.y + vector.y);
+				anchoredPosition.y = Mathf.Max(localPoint2.y - p3 - vector.y, 0f - vector2.y + vector.y);
 				anchoredPosition.y = Mathf.Min(anchoredPosition.y, vector2.y - vector.y);
 			}
 			else
 			{
-				anchoredPosition.y = Mathf.Min(localPoint.y + _1 + vector.y, vector2.y - vector.y);
+				anchoredPosition.y = Mathf.Min(localPoint.y + p3 + vector.y, vector2.y - vector.y);
 				anchoredPosition.y = Mathf.Max(anchoredPosition.y, 0f - vector2.y + vector.y);
 			}
 		}
-		Vector2 vector3 = (_1.anchorMin + _1.anchorMax) / 2f;
+		Vector2 vector3 = (p1.anchorMin + p1.anchorMax) / 2f;
 		anchoredPosition.x = (float)((double)anchoredPosition.x - ((double)vector3.x - 0.5) * (double)size2.x);
 		anchoredPosition.y = (float)((double)anchoredPosition.y - ((double)vector3.y - 0.5) * (double)size2.y);
-		_1.anchoredPosition = anchoredPosition;
+		p1.anchoredPosition = anchoredPosition;
 	}
 
-	public static string GetPath(this Transform _1)
+	public static string GetPath(this Transform p1)
 	{
-		string text = _1.name;
-		Transform parent = _1.parent;
+		string text = p1.name;
+		Transform parent = p1.parent;
 		while (parent != null)
 		{
 			text = $"{parent.name}/{text}";
@@ -2872,24 +2872,24 @@ public static class UIUtility
 		return text;
 	}
 
-	public static T CreateUIController<T>(string _1, Transform _1) where T : UIControllerBase
+	public static T CreateUIController<T>(string p1, Transform p2) where T : UIControllerBase
 	{
-		GameObject asset = AssetUtility.GetAsset<GameObject>(_1);
+		GameObject asset = AssetUtility.GetAsset<GameObject>(p1);
 		if (asset == null)
 		{
 			return null;
 		}
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, p2, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		return GameObjectUtility.AddControllerToGameObject<T>(gameObject);
 	}
 
-	public static void RefreshRedComp(GameObject _1)
+	public static void RefreshRedComp(GameObject p1)
 	{
-		foreach (RedPointComponent item in _1.GetComponentsInChildren<RedPointComponent>(includeInactive: true).ToList())
+		foreach (RedPointComponent item in p1.GetComponentsInChildren<RedPointComponent>(includeInactive: true).ToList())
 		{
-			item._0024Fpb();
+			item._0024nPb();
 		}
 	}
 
@@ -2898,14 +2898,14 @@ public static class UIUtility
 		return Input.mousePosition;
 	}
 
-	public static string GetOneToTenNumText(int _1)
+	public static string GetOneToTenNumText(int p1)
 	{
-		if (_1 > 10 || _1 < 1)
+		if (p1 > 10 || p1 < 1)
 		{
 			Debug.LogError("数字只能1-10");
 			return null;
 		}
-		return _1 switch
+		return p1 switch
 		{
 			1 => StringTableId.StringTableId_InnerPower2.GetString(), 
 			2 => StringTableId.StringTableId_InnerPower3.GetString(), 
@@ -2921,9 +2921,9 @@ public static class UIUtility
 		};
 	}
 
-	public static void SetCharMoveTypeInfo(int _1, float _1, Text _1, Text _1 = null, Image _1 = null)
+	public static void SetCharMoveTypeInfo(int p1, float p2, Text p3, Text p4 = null, Image p5 = null)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo == null)
 		{
 			return;
@@ -2931,24 +2931,24 @@ public static class UIUtility
 		ConfigDataActorMoveTypeInfo configDataActorMoveTypeInfo = ConfigDataLoader.Instance.GetConfigDataActorMoveTypeInfo((int)configDataCharacterInfo.MoveType);
 		if (configDataActorMoveTypeInfo != null)
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1.text = _1.ToString();
+				p3.text = p2.ToString();
 			}
-			if (_1 != null)
+			if (p4 != null)
 			{
-				_1.text = configDataActorMoveTypeInfo.Name;
+				p4.text = configDataActorMoveTypeInfo.Name;
 			}
-			if (_1 != null)
+			if (p5 != null)
 			{
-				_1.sprite = AssetUtility.GetSprite(configDataActorMoveTypeInfo.IconPath);
+				p5.sprite = AssetUtility.GetSprite(configDataActorMoveTypeInfo.IconPath);
 			}
 		}
 	}
 
-	public static string GetMoveTypeStr(int _1)
+	public static string GetMoveTypeStr(int p1)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo == null)
 		{
 			return string.Empty;
@@ -2956,9 +2956,9 @@ public static class UIUtility
 		return GetMoveTypeStr(configDataCharacterInfo.MoveType);
 	}
 
-	public static string GetMoveTypeStr(MoveType _1)
+	public static string GetMoveTypeStr(MoveType p1)
 	{
-		ConfigDataActorMoveTypeInfo configDataActorMoveTypeInfo = ConfigDataLoader.Instance.GetConfigDataActorMoveTypeInfo((int)_1);
+		ConfigDataActorMoveTypeInfo configDataActorMoveTypeInfo = ConfigDataLoader.Instance.GetConfigDataActorMoveTypeInfo((int)p1);
 		if (configDataActorMoveTypeInfo == null)
 		{
 			return string.Empty;
@@ -2966,27 +2966,27 @@ public static class UIUtility
 		return configDataActorMoveTypeInfo.Name;
 	}
 
-	public static Color HexToColor(uint _1)
+	public static Color HexToColor(uint p1)
 	{
-		return new Color((float)((_1 >> 16) & 0xFF) / 255f, (float)((_1 >> 8) & 0xFF) / 255f, (float)(_1 & 0xFF) / 255f);
+		return new Color((float)((p1 >> 16) & 0xFF) / 255f, (float)((p1 >> 8) & 0xFF) / 255f, (float)(p1 & 0xFF) / 255f);
 	}
 
-	public static void SetOutlinesColor(this Text _1, string _1)
+	public static void SetOutlinesColor(this Text p1, string p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p2))
 		{
 			return;
 		}
-		if (!_1.StartsWith("'#'"))
+		if (!p2.StartsWith("'#'"))
 		{
-			_1 = "#" + _1;
+			p2 = "#" + p2;
 		}
-		if (!ColorUtility.TryParseHtmlString(_1, out var color))
+		if (!ColorUtility.TryParseHtmlString(p2, out var color))
 		{
-			Debug.LogError("Parse color failed : " + _1);
+			Debug.LogError("Parse color failed : " + p2);
 			return;
 		}
-		Outline[] components = _1.GetComponents<Outline>();
+		Outline[] components = p1.GetComponents<Outline>();
 		if (components != null && components.Length != 0)
 		{
 			Outline[] array = components;
@@ -2997,12 +2997,12 @@ public static class UIUtility
 		}
 	}
 
-	public static CharSimpleInfo GetCharSimpleInfo(CharInstanceInfo _1)
+	public static CharSimpleInfo GetCharSimpleInfo(CharInstanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		return StaticActor.Builder._0024PoB(_1)?._0024nLD();
+		return StaticActor.Builder._0024yOB(p1)?._0024pMD();
 	}
 }

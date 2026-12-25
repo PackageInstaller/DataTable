@@ -90,7 +90,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermTypeInfo : IMessage<Confi
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSBSectHuanShouCrystalTermTypeInfo()
@@ -98,14 +98,14 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermTypeInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSBSectHuanShouCrystalTermTypeInfo(ConfigDataSBSectHuanShouCrystalTermTypeInfo _1)
+	public ConfigDataSBSectHuanShouCrystalTermTypeInfo(ConfigDataSBSectHuanShouCrystalTermTypeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TermGroup_ = _1.TermGroup_;
-		SpecificCrystalType_ = _1.SpecificCrystalType_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TermGroup_ = p1.TermGroup_;
+		SpecificCrystalType_ = p1.SpecificCrystalType_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,39 +115,39 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermTypeInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSBSectHuanShouCrystalTermTypeInfo);
+		return Equals(p1 as ConfigDataSBSectHuanShouCrystalTermTypeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSBSectHuanShouCrystalTermTypeInfo _1)
+	public bool Equals(ConfigDataSBSectHuanShouCrystalTermTypeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TermGroup != _1.TermGroup)
+		if (TermGroup != p1.TermGroup)
 		{
 			return false;
 		}
-		if (SpecificCrystalType != _1.SpecificCrystalType)
+		if (SpecificCrystalType != p1.SpecificCrystalType)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,31 +184,31 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermTypeInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TermGroup != SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Basic)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)TermGroup);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)TermGroup);
 		}
 		if (SpecificCrystalType != SBSectHuanShouCrystalType.SBSectHuanShouCrystalType_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)SpecificCrystalType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)SpecificCrystalType);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -240,52 +240,52 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermTypeInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSBSectHuanShouCrystalTermTypeInfo _1)
+	public void MergeFrom(ConfigDataSBSectHuanShouCrystalTermTypeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.TermGroup != SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Basic)
+			if (p1.TermGroup != SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Basic)
 			{
-				TermGroup = _1.TermGroup;
+				TermGroup = p1.TermGroup;
 			}
-			if (_1.SpecificCrystalType != SBSectHuanShouCrystalType.SBSectHuanShouCrystalType_None)
+			if (p1.SpecificCrystalType != SBSectHuanShouCrystalType.SBSectHuanShouCrystalType_None)
 			{
-				SpecificCrystalType = _1.SpecificCrystalType;
+				SpecificCrystalType = p1.SpecificCrystalType;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TermGroup_ = (SBSectHuanShouCrystalTermGroupType)_1.ReadEnum();
+				TermGroup_ = (SBSectHuanShouCrystalTermGroupType)p1.ReadEnum();
 				break;
 			case 32u:
-				SpecificCrystalType_ = (SBSectHuanShouCrystalType)_1.ReadEnum();
+				SpecificCrystalType_ = (SBSectHuanShouCrystalType)p1.ReadEnum();
 				break;
 			case 42u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

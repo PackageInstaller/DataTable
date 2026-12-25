@@ -34,28 +34,28 @@ public class FlopGameTreasureHandbookProgressSlotUIController : UIControllerBase
 		EventOnSlotClick = null;
 	}
 
-	public void Refresh(int _1, FlopGameTreasureHandbookTabData.ProgressSlotData _1)
+	public void Refresh(int p1, FlopGameTreasureHandbookTabData.ProgressSlotData p2)
 	{
-		m_index = _1;
-		if (_1 != null)
+		m_index = p1;
+		if (p2 != null)
 		{
-			m_numTxt.text = _1.key.ToString();
-			if (_1.rewardState == FlopGameRewardState.CanGet)
+			m_numTxt.text = p2.key.ToString();
+			if (p2.rewardState == FlopGameRewardState.CanGet)
 			{
-				m_rootStateCtrl.SetToUIStateExtra("CanOpen", true, false);
+				m_rootStateCtrl.SetToUIStateExtra("CanOpen", p2: true, p3: false);
 			}
-			else if (_1.rewardState == FlopGameRewardState.HasGot)
+			else if (p2.rewardState == FlopGameRewardState.HasGot)
 			{
-				m_rootStateCtrl.SetToUIStateExtra("Open", true, false);
+				m_rootStateCtrl.SetToUIStateExtra("Open", p2: true, p3: false);
 			}
 			else
 			{
-				m_rootStateCtrl.SetToUIStateExtra("Normal", true, false);
+				m_rootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
 			}
 		}
 	}
 
-	private void OnSlotBtnClick(UIControllerBase _1)
+	private void OnSlotBtnClick(UIControllerBase p1)
 	{
 		if (EventOnSlotClick != null)
 		{

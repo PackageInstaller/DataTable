@@ -170,7 +170,7 @@ public sealed class ConfigDataXiyouConstInfo : IMessage<ConfigDataXiyouConstInfo
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouConstInfo()
@@ -178,19 +178,19 @@ public sealed class ConfigDataXiyouConstInfo : IMessage<ConfigDataXiyouConstInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXiyouConstInfo(ConfigDataXiyouConstInfo _1)
+	public ConfigDataXiyouConstInfo(ConfigDataXiyouConstInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GameRecordMax_ = _1.GameRecordMax_;
-		GoldItemId_ = _1.GoldItemId_;
-		PackCoinItemId_ = _1.PackCoinItemId_;
-		GameConfID_ = _1.GameConfID_;
-		DefaultDifficultID_ = _1.DefaultDifficultID_;
-		VeteranCondition_ = _1.VeteranCondition_.Clone();
-		SelectCardId_ = _1.SelectCardId_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GameRecordMax_ = p1.GameRecordMax_;
+		GoldItemId_ = p1.GoldItemId_;
+		PackCoinItemId_ = p1.PackCoinItemId_;
+		GameConfID_ = p1.GameConfID_;
+		DefaultDifficultID_ = p1.DefaultDifficultID_;
+		VeteranCondition_ = p1.VeteranCondition_.Clone();
+		SelectCardId_ = p1.SelectCardId_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -200,59 +200,59 @@ public sealed class ConfigDataXiyouConstInfo : IMessage<ConfigDataXiyouConstInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXiyouConstInfo);
+		return Equals(p1 as ConfigDataXiyouConstInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXiyouConstInfo _1)
+	public bool Equals(ConfigDataXiyouConstInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GameRecordMax != _1.GameRecordMax)
+		if (GameRecordMax != p1.GameRecordMax)
 		{
 			return false;
 		}
-		if (GoldItemId != _1.GoldItemId)
+		if (GoldItemId != p1.GoldItemId)
 		{
 			return false;
 		}
-		if (PackCoinItemId != _1.PackCoinItemId)
+		if (PackCoinItemId != p1.PackCoinItemId)
 		{
 			return false;
 		}
-		if (GameConfID != _1.GameConfID)
+		if (GameConfID != p1.GameConfID)
 		{
 			return false;
 		}
-		if (DefaultDifficultID != _1.DefaultDifficultID)
+		if (DefaultDifficultID != p1.DefaultDifficultID)
 		{
 			return false;
 		}
-		if (!VeteranCondition_.Equals(_1.VeteranCondition_))
+		if (!VeteranCondition_.Equals(p1.VeteranCondition_))
 		{
 			return false;
 		}
-		if (SelectCardId != _1.SelectCardId)
+		if (SelectCardId != p1.SelectCardId)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -306,52 +306,52 @@ public sealed class ConfigDataXiyouConstInfo : IMessage<ConfigDataXiyouConstInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GameRecordMax != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GameRecordMax);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GameRecordMax);
 		}
 		if (GoldItemId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(GoldItemId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(GoldItemId);
 		}
 		if (PackCoinItemId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PackCoinItemId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PackCoinItemId);
 		}
 		if (GameConfID != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(GameConfID);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(GameConfID);
 		}
 		if (DefaultDifficultID != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(DefaultDifficultID);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(DefaultDifficultID);
 		}
-		VeteranCondition_.WriteTo(_1, _repeated_VeteranCondition_codec);
+		VeteranCondition_.WriteTo(p1, _repeated_VeteranCondition_codec);
 		if (SelectCardId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SelectCardId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SelectCardId);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -400,40 +400,40 @@ public sealed class ConfigDataXiyouConstInfo : IMessage<ConfigDataXiyouConstInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXiyouConstInfo _1)
+	public void MergeFrom(ConfigDataXiyouConstInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.GameRecordMax != 0)
+		if (p1.GameRecordMax != 0)
 		{
-			GameRecordMax = _1.GameRecordMax;
+			GameRecordMax = p1.GameRecordMax;
 		}
-		if (_1.GoldItemId != 0)
+		if (p1.GoldItemId != 0)
 		{
-			GoldItemId = _1.GoldItemId;
+			GoldItemId = p1.GoldItemId;
 		}
-		if (_1.PackCoinItemId != 0)
+		if (p1.PackCoinItemId != 0)
 		{
-			PackCoinItemId = _1.PackCoinItemId;
+			PackCoinItemId = p1.PackCoinItemId;
 		}
-		if (_1.GameConfID != 0)
+		if (p1.GameConfID != 0)
 		{
-			GameConfID = _1.GameConfID;
+			GameConfID = p1.GameConfID;
 		}
-		if (_1.DefaultDifficultID != 0)
+		if (p1.DefaultDifficultID != 0)
 		{
-			DefaultDifficultID = _1.DefaultDifficultID;
+			DefaultDifficultID = p1.DefaultDifficultID;
 		}
 		if (VeteranCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			VeteranCondition_ = CommonFields.TempConditionInfos;
-			VeteranCondition_.Add(_1.VeteranCondition_);
+			VeteranCondition_.Add(p1.VeteranCondition_);
 			if (VeteranCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -445,53 +445,53 @@ public sealed class ConfigDataXiyouConstInfo : IMessage<ConfigDataXiyouConstInfo
 		}
 		else
 		{
-			VeteranCondition_.Add(_1.VeteranCondition_);
+			VeteranCondition_.Add(p1.VeteranCondition_);
 		}
-		if (_1.SelectCardId != 0)
+		if (p1.SelectCardId != 0)
 		{
-			SelectCardId = _1.SelectCardId;
+			SelectCardId = p1.SelectCardId;
 		}
-		if (_1.DescriptionStrKey.Length != 0)
+		if (p1.DescriptionStrKey.Length != 0)
 		{
-			DescriptionStrKey = _1.DescriptionStrKey;
+			DescriptionStrKey = p1.DescriptionStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GameRecordMax = _1.ReadInt32();
+				GameRecordMax = p1.ReadInt32();
 				break;
 			case 32u:
-				GoldItemId = _1.ReadInt32();
+				GoldItemId = p1.ReadInt32();
 				break;
 			case 40u:
-				PackCoinItemId = _1.ReadInt32();
+				PackCoinItemId = p1.ReadInt32();
 				break;
 			case 48u:
-				GameConfID = _1.ReadInt32();
+				GameConfID = p1.ReadInt32();
 				break;
 			case 56u:
-				DefaultDifficultID = _1.ReadInt32();
+				DefaultDifficultID = p1.ReadInt32();
 				break;
 			case 66u:
 				if (VeteranCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					VeteranCondition_ = CommonFields.TempConditionInfos;
-					VeteranCondition_.AddEntriesFrom(_1, _repeated_VeteranCondition_codec);
+					VeteranCondition_.AddEntriesFrom(p1, _repeated_VeteranCondition_codec);
 					if (VeteranCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -503,14 +503,14 @@ public sealed class ConfigDataXiyouConstInfo : IMessage<ConfigDataXiyouConstInfo
 				}
 				else
 				{
-					VeteranCondition_.AddEntriesFrom(_1, _repeated_VeteranCondition_codec);
+					VeteranCondition_.AddEntriesFrom(p1, _repeated_VeteranCondition_codec);
 				}
 				break;
 			case 72u:
-				SelectCardId = _1.ReadInt32();
+				SelectCardId = p1.ReadInt32();
 				break;
 			case 82u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

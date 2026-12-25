@@ -26,8 +26,8 @@ public abstract class GamePlayerCompSixXuanXuBase : GamePlayerCompBase, IGamePla
 
 	protected IOperateLog m_operateLog;
 
-	protected GamePlayerCompSixXuanXuBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompSixXuanXuBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -36,20 +36,20 @@ public abstract class GamePlayerCompSixXuanXuBase : GamePlayerCompBase, IGamePla
 		return "SixXuanXu";
 	}
 
-	public override void _0024ZVd()
+	public override void _0024Bxd()
 	{
 		if (m_compOperationalActivityBase != null)
 		{
-			m_compOperationalActivityBase.EventOnOperationalActivityStarted -= (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+			m_compOperationalActivityBase.EventOnOperationalActivityStarted -= (ILBOperationalActivityBase p1) =>
 			{
-				if (iLBOperationalActivityBase != null)
+				if (p1 != null)
 				{
-					ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = _0024Oee(iLBOperationalActivityBase._0024pIe());
-					_0024qic(configDataSixXuanXuEntryInfo);
+					ConfigDataSixXuanXuEntryInfo p2 = _0024xfe(p1._0024eke());
+					_0024ejc(p2);
 				}
 			};
 		}
-		base._0024ZVd();
+		base._0024Bxd();
 	}
 
 	public override bool Init()
@@ -58,74 +58,74 @@ public abstract class GamePlayerCompSixXuanXuBase : GamePlayerCompBase, IGamePla
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024VQd();
-		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
-		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
-		m_compBattleBase._0024Ikd(this);
-		m_compOperationalActivityBase.EventOnOperationalActivityStarted += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		m_dcBase = _0024NrB()._0024XRd();
+		m_compOperationalActivityBase = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compFuncOpenBase = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compBattleBase = _0024NrB()._0024aQD<IGamePlayerCompBattleBase>("Battle");
+		m_compCharacterBase = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compPeakArenaBase = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		m_compEventPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
+		m_compBattleBase._0024Kld(this);
+		m_compOperationalActivityBase.EventOnOperationalActivityStarted += (ILBOperationalActivityBase p1) =>
 		{
-			if (iLBOperationalActivityBase != null)
+			if (p1 != null)
 			{
-				ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = _0024Oee(iLBOperationalActivityBase._0024pIe());
-				_0024qic(configDataSixXuanXuEntryInfo);
+				ConfigDataSixXuanXuEntryInfo p2 = _0024xfe(p1._0024eke());
+				_0024ejc(p2);
 			}
 		};
 		return true;
 	}
 
-	public bool _0024mee(int _1, out int _1)
+	public bool _0024Ufe(int p1, out int p2)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_SixXuanXu, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_SixXuanXu, out p2))
 		{
 			return false;
 		}
-		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(_1);
+		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(p1);
 		if (configDataSixXuanXuEntryInfo == null)
 		{
-			_1 = 16106;
+			p2 = 16106;
 			return false;
 		}
 		if (!configDataSixXuanXuEntryInfo.IsResident)
 		{
-			if (!m_compOperationalActivityBase._0024KAe(configDataSixXuanXuEntryInfo.ActivityId, out _1, ActivtyOpenLimitFlag.InOperation))
+			if (!m_compOperationalActivityBase._0024MBe(configDataSixXuanXuEntryInfo.ActivityId, out p2, ActivtyOpenLimitFlag.InOperation))
 			{
 				return false;
 			}
-			ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo2 = _0024Oee(configDataSixXuanXuEntryInfo.ActivityId);
-			if (configDataSixXuanXuEntryInfo2 == null || configDataSixXuanXuEntryInfo2.ID != _1)
+			ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo2 = _0024xfe(configDataSixXuanXuEntryInfo.ActivityId);
+			if (configDataSixXuanXuEntryInfo2 == null || configDataSixXuanXuEntryInfo2.ID != p1)
 			{
-				_1 = 16107;
+				p2 = 16107;
 				return false;
 			}
 		}
-		if (m_dcBase._0024whE(_1) == null)
+		if (m_dcBase._0024MIE(p1) == null)
 		{
-			_1 = 16108;
+			p2 = 16108;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024Mee(int _1, IEnumerable<int> _1, out int _1)
+	public bool _0024vfe(int p1, IEnumerable<int> p2, out int p3)
 	{
-		if (!_0024mee(_1, out _1))
+		if (!_0024Ufe(p1, out p3))
 		{
 			return false;
 		}
-		SixXuanXuEntryInfo sixXuanXuEntryInfo = m_dcBase._0024whE(_1);
-		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(_1);
-		List<int> list = ((_1 == null) ? new List<int>() : new List<int>(_1));
-		int num = _0024Nic(_1, configDataSixXuanXuEntryInfo);
+		SixXuanXuEntryInfo sixXuanXuEntryInfo = m_dcBase._0024MIE(p1);
+		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(p1);
+		List<int> list = ((p2 == null) ? new List<int>() : new List<int>(p2));
+		int num = _0024Bjc(p1, configDataSixXuanXuEntryInfo);
 		if (list.Count > num)
 		{
-			_1 = 16109;
+			p3 = 16109;
 			return false;
 		}
 		HashSet<int> hashSet = new HashSet<int>();
@@ -135,27 +135,27 @@ public abstract class GamePlayerCompSixXuanXuBase : GamePlayerCompBase, IGamePla
 			ConfigDataSixXuanXuTalismanInfo configDataSixXuanXuTalismanInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuTalismanInfo(item);
 			if (configDataSixXuanXuTalismanInfo == null)
 			{
-				_1 = 16110;
+				p3 = 16110;
 				return false;
 			}
 			if (configDataSixXuanXuTalismanInfo.IsDeriveTalisman)
 			{
-				_1 = 16112;
+				p3 = 16112;
 				return false;
 			}
 			if (configDataSixXuanXuTalismanInfo.GroupId != configDataSixXuanXuEntryInfo.TalismanGroupId)
 			{
-				_1 = 16111;
+				p3 = 16111;
 				return false;
 			}
 			if (!sixXuanXuEntryInfo.UnlockedTalismanIds.Contains(item))
 			{
-				_1 = 16112;
+				p3 = 16112;
 				return false;
 			}
 			if (!hashSet.Add(item))
 			{
-				_1 = 16113;
+				p3 = 16113;
 				return false;
 			}
 			if (configDataSixXuanXuTalismanInfo.DisableOthers)
@@ -165,114 +165,114 @@ public abstract class GamePlayerCompSixXuanXuBase : GamePlayerCompBase, IGamePla
 		}
 		if (flag && list.Count > 1)
 		{
-			_1 = 16114;
+			p3 = 16114;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024nee(int _1, int _1, out int _1)
+	public bool _0024Vfe(int p1, int p2, out int p3)
 	{
-		if (!_0024mee(_1, out _1))
+		if (!_0024Ufe(p1, out p3))
 		{
 			return false;
 		}
-		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(_1);
-		ConfigDataSixXuanXuLevelInfo configDataSixXuanXuLevelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(_1);
+		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(p1);
+		ConfigDataSixXuanXuLevelInfo configDataSixXuanXuLevelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(p2);
 		if (configDataSixXuanXuLevelInfo == null)
 		{
-			_1 = 16101;
+			p3 = 16101;
 			return false;
 		}
 		if (configDataSixXuanXuLevelInfo.LevelGroupId != configDataSixXuanXuEntryInfo.LevelGroupId)
 		{
-			_1 = 16104;
+			p3 = 16104;
 			return false;
 		}
 		if (!configDataSixXuanXuEntryInfo.IsResident && configDataSixXuanXuLevelInfo.UnlockDayAfterActiveStart > 0)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024wYD(configDataSixXuanXuEntryInfo.ActivityId, ActivtyOpenLimitFlag.InOperation);
+			ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024yZD(configDataSixXuanXuEntryInfo.ActivityId, ActivtyOpenLimitFlag.InOperation);
 			if (iLBOperationalActivityBase == null)
 			{
-				_1 = 16107;
+				p3 = 16107;
 				return false;
 			}
-			DateTime dateTime = iLBOperationalActivityBase._0024RIe().AddDays(configDataSixXuanXuLevelInfo.UnlockDayAfterActiveStart);
-			if (m_compBasicCtxBase._0024NTd() < dateTime)
+			DateTime dateTime = iLBOperationalActivityBase._0024Gke().AddDays(configDataSixXuanXuLevelInfo.UnlockDayAfterActiveStart);
+			if (m_compBasicCtxBase._0024PUd() < dateTime)
 			{
-				_1 = 16115;
+				p3 = 16115;
 				return false;
 			}
 		}
-		if (configDataSixXuanXuLevelInfo.PreLevelId > 0 && !m_dcBase._0024zhE(_1, configDataSixXuanXuLevelInfo.PreLevelId))
+		if (configDataSixXuanXuLevelInfo.PreLevelId > 0 && !m_dcBase._0024PIE(p1, configDataSixXuanXuLevelInfo.PreLevelId))
 		{
-			_1 = 16105;
+			p3 = 16105;
 			return false;
 		}
-		if (m_compPeakArenaBase != null && m_compPeakArenaBase._0024aae())
+		if (m_compPeakArenaBase != null && m_compPeakArenaBase._0024cbe())
 		{
-			_1 = 8946;
+			p3 = 8946;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024Nee(int _1, int _1, out int _1)
+	public bool _0024wfe(int p1, int p2, out int p3)
 	{
-		if (!_0024mee(_1, out _1))
+		if (!_0024Ufe(p1, out p3))
 		{
 			return false;
 		}
-		ConfigDataSixXuanXuLevelInfo configDataSixXuanXuLevelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(_1);
-		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(_1);
+		ConfigDataSixXuanXuLevelInfo configDataSixXuanXuLevelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(p2);
+		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(p1);
 		if (configDataSixXuanXuLevelInfo == null)
 		{
-			_1 = 16101;
+			p3 = 16101;
 			return false;
 		}
 		if (configDataSixXuanXuEntryInfo == null || configDataSixXuanXuLevelInfo.LevelGroupId != configDataSixXuanXuEntryInfo.LevelGroupId)
 		{
-			_1 = 16104;
+			p3 = 16104;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024oee(int _1, int _1, out int _1)
+	public bool _0024Wfe(int p1, int p2, out int p3)
 	{
-		if (!_0024mee(_1, out _1))
+		if (!_0024Ufe(p1, out p3))
 		{
 			return false;
 		}
-		ConfigDataSixXuanXuLevelInfo configDataSixXuanXuLevelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(_1);
+		ConfigDataSixXuanXuLevelInfo configDataSixXuanXuLevelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(p2);
 		if (configDataSixXuanXuLevelInfo == null)
 		{
-			_1 = 16101;
+			p3 = 16101;
 			return false;
 		}
-		if (!_0024Oic(configDataSixXuanXuLevelInfo))
+		if (!_0024Cjc(configDataSixXuanXuLevelInfo))
 		{
-			_1 = 16102;
+			p3 = 16102;
 			return false;
 		}
-		SixXuanXuLevelRecordInfo sixXuanXuLevelRecordInfo = m_dcBase._0024yhE(_1, _1);
+		SixXuanXuLevelRecordInfo sixXuanXuLevelRecordInfo = m_dcBase._0024OIE(p1, p2);
 		if (sixXuanXuLevelRecordInfo == null || sixXuanXuLevelRecordInfo.ChallengeRecord == null)
 		{
-			_1 = 16103;
+			p3 = 16103;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public ConfigDataSixXuanXuEntryInfo _0024Oee(int _1)
+	public ConfigDataSixXuanXuEntryInfo _0024xfe(int p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataSixXuanXuEntryInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSixXuanXuEntryInfo())
 		{
-			if (item.Value.ActivityId == _1)
+			if (item.Value.ActivityId == p1)
 			{
 				return item.Value;
 			}
@@ -280,106 +280,106 @@ public abstract class GamePlayerCompSixXuanXuBase : GamePlayerCompBase, IGamePla
 		return null;
 	}
 
-	public SixXuanXuEntryInfo _0024qee(int _1)
+	public SixXuanXuEntryInfo _0024Yfe(int p1)
 	{
-		return m_dcBase._0024whE(_1);
+		return m_dcBase._0024MIE(p1);
 	}
 
-	public void _0024Qee(int _1)
+	public void _0024zfe(int p1)
 	{
-		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(_1);
-		m_dcBase._0024HHE(_1);
-		_0024qic(configDataSixXuanXuEntryInfo);
+		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(p1);
+		m_dcBase._0024yIE(p1);
+		_0024ejc(configDataSixXuanXuEntryInfo);
 	}
 
-	public void _0024ree(int _1, int _1)
+	public void _0024Zfe(int p1, int p2)
 	{
-		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(_1);
+		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(p1);
 		if (configDataSixXuanXuEntryInfo != null)
 		{
-			_0024lic(_1, _1, configDataSixXuanXuEntryInfo.LevelGroupId, new HashSet<int>());
-			List<int> list = _0024nic(_1, configDataSixXuanXuEntryInfo);
+			_0024zIc(p1, p2, configDataSixXuanXuEntryInfo.LevelGroupId, new HashSet<int>());
+			List<int> list = _0024bjc(p1, configDataSixXuanXuEntryInfo);
 			if (list.Count > 0)
 			{
-				m_dcBase._0024BHE(_1, list);
+				m_dcBase._0024sIE(p1, list);
 			}
-			_0024sic(MissionCompleteCondType.MissionCompleteCondType_SixXuanXuBigLevelBattleAchievements, _1, _0024Ric(_1), _1);
+			_0024gjc(MissionCompleteCondType.MissionCompleteCondType_SixXuanXuBigLevelBattleAchievements, p1, _0024Fjc(p1), p2);
 		}
 	}
 
-	private void _0024lic(int _1, int _1, int _1, HashSet<int> _1)
+	private void _0024zIc(int p1, int p2, int p3, HashSet<int> p4)
 	{
-		if (_1 <= 0 || !_1.Add(_1))
+		if (p2 <= 0 || !p4.Add(p2))
 		{
 			return;
 		}
-		ConfigDataSixXuanXuLevelInfo configDataSixXuanXuLevelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(_1);
-		if (configDataSixXuanXuLevelInfo == null || configDataSixXuanXuLevelInfo.LevelGroupId != _1)
+		ConfigDataSixXuanXuLevelInfo configDataSixXuanXuLevelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(p2);
+		if (configDataSixXuanXuLevelInfo == null || configDataSixXuanXuLevelInfo.LevelGroupId != p3)
 		{
 			return;
 		}
-		if (configDataSixXuanXuLevelInfo.PreLevelId > 0 && !m_dcBase._0024zhE(_1, configDataSixXuanXuLevelInfo.PreLevelId))
+		if (configDataSixXuanXuLevelInfo.PreLevelId > 0 && !m_dcBase._0024PIE(p1, configDataSixXuanXuLevelInfo.PreLevelId))
 		{
-			_0024lic(_1, configDataSixXuanXuLevelInfo.PreLevelId, _1, _1);
+			_0024zIc(p1, configDataSixXuanXuLevelInfo.PreLevelId, p3, p4);
 			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataSixXuanXuLevelInfo.BattleSceneId);
 			if (configDataBattleSceneInfo != null)
 			{
 				foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 				{
-					m_compBattleBase._0024WJd(battleAchievementId);
+					m_compBattleBase._0024YKd(battleAchievementId);
 				}
 			}
 		}
-		m_dcBase._0024ZhE(_1, _1);
+		m_dcBase._0024qIE(p1, p2);
 	}
 
-	protected void _0024Lic(int _1, int _1)
+	protected void _0024ZIc(int p1, int p2)
 	{
-		ConfigDataSixXuanXuLevelInfo configDataSixXuanXuLevelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(_1);
+		ConfigDataSixXuanXuLevelInfo configDataSixXuanXuLevelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(p2);
 		if (configDataSixXuanXuLevelInfo != null)
 		{
-			List<int> list = new List<int> { _1, configDataSixXuanXuLevelInfo.BattleSceneId, _1 };
-			list.AddRange(m_dcBase._0024CHE(_1));
-			m_compBattleBase._0024JJd(BattleType.BattleType_SixXuanXu, list.ToArray());
-			m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_SixXuanXu, BattleControlType.BattleControlType_Mone, BattleResult.Start);
+			List<int> list = new List<int> { p2, configDataSixXuanXuLevelInfo.BattleSceneId, p1 };
+			list.AddRange(m_dcBase._0024tIE(p1));
+			m_compBattleBase._0024LKd(BattleType.BattleType_SixXuanXu, list.ToArray());
+			m_operateLog.OutputFightOperateLog(p2, BattleType.BattleType_SixXuanXu, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 		}
 	}
 
-	protected bool _0024mic(int _1, int _1)
+	protected bool _0024ajc(int p1, int p2)
 	{
-		if (m_compBattleBase._0024iJd() == BattleType.BattleType_SixXuanXu && m_compBattleBase._0024IJd(0) == _1)
+		if (m_compBattleBase._0024kKd() == BattleType.BattleType_SixXuanXu && m_compBattleBase._0024KKd(0) == p2)
 		{
-			return m_compBattleBase._0024IJd(2) == _1;
+			return m_compBattleBase._0024KKd(2) == p1;
 		}
 		return false;
 	}
 
-	protected void _0024Mic(BattleType _1, BattleRecord _1, BattleResultStatInfo _1, int _1 = 0, int _1 = 0)
+	protected void _0024Ajc(BattleType p1, BattleRecord p2, BattleResultStatInfo p3, int p4 = 0, int p5 = 0)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			BattleResultSixXuanXuExtraInfo battleResultSixXuanXuExtraInfo = ((_1 == null) ? null : new BattleResultSixXuanXuExtraInfo
+			BattleResultSixXuanXuExtraInfo p6 = ((p3 == null) ? null : new BattleResultSixXuanXuExtraInfo
 			{
-				EntryId = _1,
-				LevelId = _1,
-				MaxBattleRate = _1.m_sixXuanXuMaxBattleRate
+				EntryId = p4,
+				LevelId = p5,
+				MaxBattleRate = p3.m_sixXuanXuMaxBattleRate
 			});
-			m_compBattleBase._0024Ckd(_1, _1, _1?._0024MEb(), battleResultSixXuanXuExtraInfo);
+			m_compBattleBase._0024Eld(p1, p2, p3?._0024Sfb(), p6);
 		}
-		m_compBattleBase._0024pJd();
+		m_compBattleBase._0024rKd();
 	}
 
-	protected List<int> _0024nic(int _1, ConfigDataSixXuanXuEntryInfo _1)
+	protected List<int> _0024bjc(int p1, ConfigDataSixXuanXuEntryInfo p2)
 	{
 		List<int> list = new List<int>();
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return list;
 		}
 		foreach (KeyValuePair<int, ConfigDataSixXuanXuTalismanInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSixXuanXuTalismanInfo())
 		{
 			ConfigDataSixXuanXuTalismanInfo value = item.Value;
-			if (value != null && !value.IsDeriveTalisman && !ConfigDataLoader.Instance.IsSixXuanXuDeriveTalisman(value.ID) && value.GroupId == _1.TalismanGroupId && !m_dcBase._0024cHE(_1, value.ID) && _0024Pee(_1, value.UnlockConditions))
+			if (value != null && !value.IsDeriveTalisman && !ConfigDataLoader.Instance.IsSixXuanXuDeriveTalisman(value.ID) && value.GroupId == p2.TalismanGroupId && !m_dcBase._0024SIE(p1, value.ID) && _0024yfe(p1, value.UnlockConditions))
 			{
 				list.Add(value.ID);
 			}
@@ -387,17 +387,17 @@ public abstract class GamePlayerCompSixXuanXuBase : GamePlayerCompBase, IGamePla
 		return list;
 	}
 
-	protected int _0024Nic(int _1, ConfigDataSixXuanXuEntryInfo _1)
+	protected int _0024Bjc(int p1, ConfigDataSixXuanXuEntryInfo p2)
 	{
 		int num = 0;
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return num;
 		}
 		foreach (KeyValuePair<int, ConfigDataSixXuanXuTalismanSlotInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSixXuanXuTalismanSlotInfo())
 		{
 			ConfigDataSixXuanXuTalismanSlotInfo value = item.Value;
-			if (value.GroupId == _1.SlotGroupId && _0024Pee(_1, value.UnlockConditions))
+			if (value.GroupId == p2.SlotGroupId && _0024yfe(p1, value.UnlockConditions))
 			{
 				num += Math.Max(0, value.SlotNum);
 			}
@@ -405,18 +405,18 @@ public abstract class GamePlayerCompSixXuanXuBase : GamePlayerCompBase, IGamePla
 		return num;
 	}
 
-	protected List<ConfigDataSixXuanXuDamageRewardInfo> _0024oic(int _1, ConfigDataSixXuanXuEntryInfo _1, int _1)
+	protected List<ConfigDataSixXuanXuDamageRewardInfo> _0024cjc(int p1, ConfigDataSixXuanXuEntryInfo p2, int p3)
 	{
 		List<ConfigDataSixXuanXuDamageRewardInfo> list = new List<ConfigDataSixXuanXuDamageRewardInfo>();
-		if (_1 == null || _1.DamageRewardGroupId <= 0)
+		if (p2 == null || p2.DamageRewardGroupId <= 0)
 		{
 			return list;
 		}
-		SixXuanXuEntryInfo sixXuanXuEntryInfo = m_dcBase._0024whE(_1);
+		SixXuanXuEntryInfo sixXuanXuEntryInfo = m_dcBase._0024MIE(p1);
 		foreach (KeyValuePair<int, ConfigDataSixXuanXuDamageRewardInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSixXuanXuDamageRewardInfo())
 		{
 			ConfigDataSixXuanXuDamageRewardInfo value = item.Value;
-			if (value.GroupId == _1.DamageRewardGroupId && _1 >= value.NeedDamage && (sixXuanXuEntryInfo == null || !sixXuanXuEntryInfo.ClaimedDamageRewardStageIds.Contains(value.ID)))
+			if (value.GroupId == p2.DamageRewardGroupId && p3 >= value.NeedDamage && (sixXuanXuEntryInfo == null || !sixXuanXuEntryInfo.ClaimedDamageRewardStageIds.Contains(value.ID)))
 			{
 				list.Add(value);
 			}
@@ -424,50 +424,50 @@ public abstract class GamePlayerCompSixXuanXuBase : GamePlayerCompBase, IGamePla
 		return list.OrderBy((ConfigDataSixXuanXuDamageRewardInfo configDataSixXuanXuDamageRewardInfo) => configDataSixXuanXuDamageRewardInfo.StageIndex).ToList();
 	}
 
-	protected bool _0024Oic(ConfigDataSixXuanXuLevelInfo _1)
+	protected bool _0024Cjc(ConfigDataSixXuanXuLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LevelType != SixXuanXuLevelType.SixXuanXuLevelType_ChallengeSingle)
+			if (p1.LevelType != SixXuanXuLevelType.SixXuanXuLevelType_ChallengeSingle)
 			{
-				return _1.LevelType == SixXuanXuLevelType.SixXuanXuLevelType_ChallengeAOE;
+				return p1.LevelType == SixXuanXuLevelType.SixXuanXuLevelType_ChallengeAOE;
 			}
 			return true;
 		}
 		return false;
 	}
 
-	protected bool _0024pic(ConfigDataSixXuanXuLevelInfo _1)
+	protected bool _0024djc(ConfigDataSixXuanXuLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return _1.LevelType == SixXuanXuLevelType.SixXuanXuLevelType_Big;
+			return p1.LevelType == SixXuanXuLevelType.SixXuanXuLevelType_Big;
 		}
 		return false;
 	}
 
-	public bool _0024pee(int _1, SixXuanXuCondition _1)
+	public bool _0024Xfe(int p1, SixXuanXuCondition p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return true;
 		}
-		if (_1.Type == SixXuanXuUnlockType.SixXuanXuUnlockType_LevelCompleted)
+		if (p2.Type == SixXuanXuUnlockType.SixXuanXuUnlockType_LevelCompleted)
 		{
-			return m_dcBase._0024zhE(_1, _1.P1);
+			return m_dcBase._0024PIE(p1, p2.P1);
 		}
 		return false;
 	}
 
-	public bool _0024Pee(int _1, IEnumerable<SixXuanXuCondition> _1)
+	public bool _0024yfe(int p1, IEnumerable<SixXuanXuCondition> p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return true;
 		}
-		foreach (SixXuanXuCondition item in _1)
+		foreach (SixXuanXuCondition item in p2)
 		{
-			if (!_0024pee(_1, item))
+			if (!_0024Xfe(p1, item))
 			{
 				return false;
 			}
@@ -475,61 +475,61 @@ public abstract class GamePlayerCompSixXuanXuBase : GamePlayerCompBase, IGamePla
 		return true;
 	}
 
-	private void _0024Pic(ILBOperationalActivityBase _1)
+	private void _0024Djc(ILBOperationalActivityBase p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = _0024Oee(_1._0024pIe());
-			_0024qic(configDataSixXuanXuEntryInfo);
+			ConfigDataSixXuanXuEntryInfo p2 = _0024xfe(p1._0024eke());
+			_0024ejc(p2);
 		}
 	}
 
-	private bool _0024qic(ConfigDataSixXuanXuEntryInfo _1)
+	private bool _0024ejc(ConfigDataSixXuanXuEntryInfo p1)
 	{
-		if (_1 == null || m_dcBase._0024XhE(_1.ID))
+		if (p1 == null || m_dcBase._0024oIE(p1.ID))
 		{
 			return false;
 		}
-		if (!m_dcBase._0024WhE(_1.ID))
+		if (!m_dcBase._0024nIE(p1.ID))
 		{
 			return false;
 		}
-		_0024Qic(_1.ID, _1);
+		_0024Ejc(p1.ID, p1);
 		return true;
 	}
 
-	protected void _0024Qic(int _1, ConfigDataSixXuanXuEntryInfo _1)
+	protected void _0024Ejc(int p1, ConfigDataSixXuanXuEntryInfo p2)
 	{
-		List<int> list = _0024nic(_1, _1);
+		List<int> list = _0024bjc(p1, p2);
 		if (list.Count > 0)
 		{
-			m_dcBase._0024BHE(_1, list);
+			m_dcBase._0024sIE(p1, list);
 		}
 	}
 
-	protected void _0024ric(ConfigDataSixXuanXuLevelInfo _1, BattleResultStatInfo _1)
+	protected void _0024fjc(ConfigDataSixXuanXuLevelInfo p1, BattleResultStatInfo p2)
 	{
-		if (!_0024pic(_1) || _1 == null || _1.m_completedAchievementIds == null || _1.m_completedAchievementIds.Count == 0)
+		if (!_0024djc(p1) || p2 == null || p2.m_completedAchievementIds == null || p2.m_completedAchievementIds.Count == 0)
 		{
 			return;
 		}
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.BattleSceneId);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.BattleSceneId);
 		if (configDataBattleSceneInfo == null || configDataBattleSceneInfo.BattleAchievementIds == null || configDataBattleSceneInfo.BattleAchievementIds.Count == 0)
 		{
 			return;
 		}
-		foreach (int completedAchievementId in _1.m_completedAchievementIds)
+		foreach (int completedAchievementId in p2.m_completedAchievementIds)
 		{
-			if (configDataBattleSceneInfo.BattleAchievementIds.Contains(completedAchievementId) && !m_compBattleBase._0024wJd(completedAchievementId))
+			if (configDataBattleSceneInfo.BattleAchievementIds.Contains(completedAchievementId) && !m_compBattleBase._0024yKd(completedAchievementId))
 			{
-				m_compBattleBase._0024WJd(completedAchievementId);
+				m_compBattleBase._0024YKd(completedAchievementId);
 			}
 		}
 	}
 
-	protected int _0024Ric(int _1)
+	protected int _0024Fjc(int p1)
 	{
-		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(_1);
+		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(p1);
 		if (configDataSixXuanXuEntryInfo == null)
 		{
 			return 0;
@@ -538,7 +538,7 @@ public abstract class GamePlayerCompSixXuanXuBase : GamePlayerCompBase, IGamePla
 		foreach (KeyValuePair<int, ConfigDataSixXuanXuLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSixXuanXuLevelInfo())
 		{
 			ConfigDataSixXuanXuLevelInfo value = item.Value;
-			if (value == null || value.LevelGroupId != configDataSixXuanXuEntryInfo.LevelGroupId || !_0024pic(value))
+			if (value == null || value.LevelGroupId != configDataSixXuanXuEntryInfo.LevelGroupId || !_0024djc(value))
 			{
 				continue;
 			}
@@ -555,7 +555,7 @@ public abstract class GamePlayerCompSixXuanXuBase : GamePlayerCompBase, IGamePla
 		int num = 0;
 		foreach (int item2 in hashSet)
 		{
-			if (m_compBattleBase._0024wJd(item2))
+			if (m_compBattleBase._0024yKd(item2))
 			{
 				num++;
 			}
@@ -563,118 +563,118 @@ public abstract class GamePlayerCompSixXuanXuBase : GamePlayerCompBase, IGamePla
 		return num;
 	}
 
-	protected void _0024sic(MissionCompleteCondType _1, int _1, int _1, int _1)
+	protected void _0024gjc(MissionCompleteCondType p1, int p2, int p3, int p4)
 	{
 		if (m_compEventPipeBase != null)
 		{
-			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.SixXuanXuProgress, (int)_1, _1, _1, _1));
+			m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.SixXuanXuProgress, (int)p1, p2, p3, p4));
 		}
 	}
 
-	public IEnumerable<BattleType> _0024Pkd()
+	public IEnumerable<BattleType> _0024Rld()
 	{
 		yield return BattleType.BattleType_SixXuanXu;
 	}
 
-	public bool _0024qkd(BattleType _1, out int _1)
+	public bool _0024sld(BattleType p1, out int p2)
 	{
-		_1 = 4181;
+		p2 = 4181;
 		return false;
 	}
 
-	public IEnumerable<int> _0024Qkd(BattleType _1)
+	public IEnumerable<int> _0024Sld(BattleType p1)
 	{
-		int num = m_compBattleBase._0024IJd(0);
-		int num2 = m_compBattleBase._0024IJd(2);
+		int num = m_compBattleBase._0024KKd(0);
+		int p2 = m_compBattleBase._0024KKd(2);
 		ConfigDataSixXuanXuLevelInfo configDataSixXuanXuLevelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(num);
-		if (!_0024Oic(configDataSixXuanXuLevelInfo))
+		if (!_0024Cjc(configDataSixXuanXuLevelInfo))
 		{
 			yield break;
 		}
-		HashSet<int> hashSet = m_dcBase._0024GHE(num2, num);
+		HashSet<int> hashSet = m_dcBase._0024xIE(p2, num);
 		foreach (int item in hashSet)
 		{
 			yield return item;
 		}
 	}
 
-	public BattleBase _0024rkd(BattleType _1, IPropertiesCalculaterPool _1 = null)
+	public BattleBase _0024tld(BattleType p1, IPropertiesCalculaterPool p2 = null)
 	{
-		return new Battle4SixXuanXu(_1);
+		return new Battle4SixXuanXu(p2);
 	}
 
-	public void _0024Rkd(BattleType _1)
+	public void _0024Tld(BattleType p1)
 	{
 	}
 
-	public void _0024skd(BattleType _1, out int _1)
+	public void _0024uld(BattleType p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 	}
 
-	public BattleCamp _0024Skd(BattleType _1)
+	public BattleCamp _0024Uld(BattleType p1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	public bool _0024tkd(BattleType _1)
+	public bool _0024vld(BattleType p1)
 	{
 		return true;
 	}
 
-	public bool _0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	public bool _0024Vld(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p2 == null || p2.Count == 0)
 		{
-			_1 = 1086;
+			p3 = 1086;
 			return false;
 		}
-		int num = m_compBattleBase._0024IJd(0);
-		int num2 = m_compBattleBase._0024IJd(2);
+		int num = m_compBattleBase._0024KKd(0);
+		int p4 = m_compBattleBase._0024KKd(2);
 		ConfigDataSixXuanXuLevelInfo configDataSixXuanXuLevelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(num);
-		if (_0024Oic(configDataSixXuanXuLevelInfo))
+		if (_0024Cjc(configDataSixXuanXuLevelInfo))
 		{
-			HashSet<int> hashSet = m_dcBase._0024GHE(num2, num);
-			foreach (PlayerTeamBattleFormationInfo.Item item in _1)
+			HashSet<int> hashSet = m_dcBase._0024xIE(p4, num);
+			foreach (PlayerTeamBattleFormationInfo.Item item in p2)
 			{
 				if (item != null && item.m_charIntanceInfo != null && hashSet.Contains(item.m_charIntanceInfo.m_charId))
 				{
-					_1 = 1086;
+					p3 = 1086;
 					return false;
 				}
 			}
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024wjd(BattleType _1)
+	public bool _0024ykd(BattleType p1)
 	{
 		return false;
 	}
 
-	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	public bool _0024Ykd(BattleType p1, int p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void _0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	public void _0024wld(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
 	}
 
-	public void _0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	public void _0024Wld(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
 	}
 
-	public void _0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	public void _0024xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
 	}
 
-	public void _0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	public void _0024Xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
 	{
 	}
 
-	public IEnumerable<int> _0024wkd(BattleType _1)
+	public IEnumerable<int> _0024yld(BattleType p1)
 	{
 		yield break;
 	}

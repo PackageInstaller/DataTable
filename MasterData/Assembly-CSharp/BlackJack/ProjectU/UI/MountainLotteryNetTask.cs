@@ -38,10 +38,10 @@ public class MountainLotteryNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnMountainLottery(int _1, List<BagItem> _1)
+	private void OnMountainLottery(int p1, List<BagItem> p2)
 	{
-		m_result = _1;
-		m_rewardList = _1;
+		m_result = p1;
+		m_rewardList = p2;
 		OnTransactionComplete();
 	}
 }

@@ -16,26 +16,26 @@ public class CharacterInnerForceInfo
 	public int Point;
 
 	[CompilerGenerated]
-	private InnerForceRefinedInfo _0024NjA;
+	private InnerForceRefinedInfo _0024FJA;
 
 	public InnerForceRefinedInfo RefinedInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024NjA;
+			return _0024FJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NjA = value;
+			_0024FJA = value;
 		}
 	}
 
-	public static CharacterInnerForceInfo _0024Bjb(int _1)
+	public static CharacterInnerForceInfo _0024HJb(int p1)
 	{
 		CharacterInnerForceInfo characterInnerForceInfo = new CharacterInnerForceInfo();
-		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1);
+		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(p1);
 		if (configDataInnerForceCharacterInfo == null)
 		{
 			return characterInnerForceInfo;
@@ -46,7 +46,7 @@ public class CharacterInnerForceInfo
 		}
 		foreach (int arcaneSkill in configDataInnerForceCharacterInfo.ArcaneSkills)
 		{
-			ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(_1, arcaneSkill);
+			ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(p1, arcaneSkill);
 			if (configDataInnerForceArcaneSkillInfo.IsActive1)
 			{
 				characterInnerForceInfo.ActiveArcaneSkillIds.Add(configDataInnerForceArcaneSkillInfo.Skill1);
@@ -68,25 +68,25 @@ public class CharacterInnerForceInfo
 		return characterInnerForceInfo;
 	}
 
-	public static CharacterInnerForceInfo _0024cjb(CharInstanceInnerForceInfo _1)
+	public static CharacterInnerForceInfo _0024iJb(CharInstanceInnerForceInfo p1)
 	{
 		CharacterInnerForceInfo characterInnerForceInfo = new CharacterInnerForceInfo();
-		foreach (KeyValuePair<PropertiesId, int> totalProperty in _1.TotalProperties)
+		foreach (KeyValuePair<PropertiesId, int> totalProperty in p1.TotalProperties)
 		{
 			characterInnerForceInfo.TotalProperties.Add(totalProperty.Key, totalProperty.Value);
 		}
-		characterInnerForceInfo.ActiveArcaneSkillIds.AddRange(_1.ActiveArcaneSkillIds);
-		characterInnerForceInfo.PassiveArcaneSkillIds.AddRange(_1.PassiveArcaneSkillIds);
-		characterInnerForceInfo.Point = _1.Point;
+		characterInnerForceInfo.ActiveArcaneSkillIds.AddRange(p1.ActiveArcaneSkillIds);
+		characterInnerForceInfo.PassiveArcaneSkillIds.AddRange(p1.PassiveArcaneSkillIds);
+		characterInnerForceInfo.Point = p1.Point;
 		return characterInnerForceInfo;
 	}
 
-	public void _0024Cjb()
+	public void _0024IJb()
 	{
 		Point = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_InnerForcePointMax);
 	}
 
-	public CharacterInnerForceInfo _0024djb()
+	public CharacterInnerForceInfo _0024jJb()
 	{
 		CharacterInnerForceInfo characterInnerForceInfo = new CharacterInnerForceInfo();
 		foreach (KeyValuePair<PropertiesId, int> totalProperty in TotalProperties)
@@ -98,7 +98,7 @@ public class CharacterInnerForceInfo
 		characterInnerForceInfo.Point = Point;
 		if (RefinedInfo != null)
 		{
-			characterInnerForceInfo.RefinedInfo = RefinedInfo._0024Djb();
+			characterInnerForceInfo.RefinedInfo = RefinedInfo._0024JJb();
 		}
 		return characterInnerForceInfo;
 	}

@@ -19,7 +19,7 @@ public sealed class ConfigDataHomeTravelCharacterInfo : IMessage<ConfigDataHomeT
 
 	public const int TagsFieldNumber = 3;
 
-	private static readonly FieldCodec<HomeTravelCharacterTagType> _repeated_Tags_codec = FieldCodec.ForEnum(26u, (HomeTravelCharacterTagType result) => (int)result, (int result) => (HomeTravelCharacterTagType)result);
+	private static readonly FieldCodec<HomeTravelCharacterTagType> _repeated_Tags_codec = FieldCodec.ForEnum(26u, (HomeTravelCharacterTagType p1) => (int)p1, (int p1) => (HomeTravelCharacterTagType)p1);
 
 	private RepeatedField<HomeTravelCharacterTagType> Tags_ = CommonFields.DefaultHomeTravelCharacterTagTypes;
 
@@ -54,12 +54,12 @@ public sealed class ConfigDataHomeTravelCharacterInfo : IMessage<ConfigDataHomeT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeTravelCharacterInfo(ConfigDataHomeTravelCharacterInfo _1)
+	public ConfigDataHomeTravelCharacterInfo(ConfigDataHomeTravelCharacterInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Tags_ = _1.Tags_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Tags_ = p1.Tags_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ConfigDataHomeTravelCharacterInfo : IMessage<ConfigDataHomeT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeTravelCharacterInfo);
+		return Equals(p1 as ConfigDataHomeTravelCharacterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeTravelCharacterInfo _1)
+	public bool Equals(ConfigDataHomeTravelCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Tags_.Equals(_1.Tags_))
+		if (!Tags_.Equals(p1.Tags_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ConfigDataHomeTravelCharacterInfo : IMessage<ConfigDataHomeT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Tags_.WriteTo(_1, _repeated_Tags_codec);
+		Tags_.WriteTo(p1, _repeated_Tags_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,20 +150,20 @@ public sealed class ConfigDataHomeTravelCharacterInfo : IMessage<ConfigDataHomeT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeTravelCharacterInfo _1)
+	public void MergeFrom(ConfigDataHomeTravelCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Tags_ == CommonFields.DefaultHomeTravelCharacterTagTypes)
 		{
 			Tags_ = CommonFields.TempHomeTravelCharacterTagTypes;
-			Tags_.Add(_1.Tags_);
+			Tags_.Add(p1.Tags_);
 			if (Tags_.Count != 0)
 			{
 				CommonFields.TempHomeTravelCharacterTagTypes = new RepeatedField<HomeTravelCharacterTagType>();
@@ -175,31 +175,31 @@ public sealed class ConfigDataHomeTravelCharacterInfo : IMessage<ConfigDataHomeT
 		}
 		else
 		{
-			Tags_.Add(_1.Tags_);
+			Tags_.Add(p1.Tags_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (Tags_ == CommonFields.DefaultHomeTravelCharacterTagTypes)
 				{
 					Tags_ = CommonFields.TempHomeTravelCharacterTagTypes;
-					Tags_.AddEntriesFrom(_1, _repeated_Tags_codec);
+					Tags_.AddEntriesFrom(p1, _repeated_Tags_codec);
 					if (Tags_.Count != 0)
 					{
 						CommonFields.TempHomeTravelCharacterTagTypes = new RepeatedField<HomeTravelCharacterTagType>();
@@ -211,7 +211,7 @@ public sealed class ConfigDataHomeTravelCharacterInfo : IMessage<ConfigDataHomeT
 				}
 				else
 				{
-					Tags_.AddEntriesFrom(_1, _repeated_Tags_codec);
+					Tags_.AddEntriesFrom(p1, _repeated_Tags_codec);
 				}
 				break;
 			}

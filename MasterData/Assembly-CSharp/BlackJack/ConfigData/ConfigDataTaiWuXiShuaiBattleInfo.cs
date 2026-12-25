@@ -316,27 +316,27 @@ public sealed class ConfigDataTaiWuXiShuaiBattleInfo : IMessage<ConfigDataTaiWuX
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuXiShuaiBattleInfo(ConfigDataTaiWuXiShuaiBattleInfo _1)
+	public ConfigDataTaiWuXiShuaiBattleInfo(ConfigDataTaiWuXiShuaiBattleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Hp_ = _1.Hp_;
-		Sp_ = _1.Sp_;
-		Vigor_ = _1.Vigor_;
-		Strength_ = _1.Strength_;
-		Bite_ = _1.Bite_;
-		Deadliness_ = _1.Deadliness_;
-		Damage_ = _1.Damage_;
-		Cripple_ = _1.Cripple_;
-		Defense_ = _1.Defense_;
-		DamageReduce_ = _1.DamageReduce_;
-		Counter_ = _1.Counter_;
-		Durability_ = _1.Durability_;
-		MaxDurability_ = _1.MaxDurability_;
-		SkillType_ = _1.SkillType_;
-		SingPitch_ = _1.SingPitch_;
-		SingSize_ = _1.SingSize_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Hp_ = p1.Hp_;
+		Sp_ = p1.Sp_;
+		Vigor_ = p1.Vigor_;
+		Strength_ = p1.Strength_;
+		Bite_ = p1.Bite_;
+		Deadliness_ = p1.Deadliness_;
+		Damage_ = p1.Damage_;
+		Cripple_ = p1.Cripple_;
+		Defense_ = p1.Defense_;
+		DamageReduce_ = p1.DamageReduce_;
+		Counter_ = p1.Counter_;
+		Durability_ = p1.Durability_;
+		MaxDurability_ = p1.MaxDurability_;
+		SkillType_ = p1.SkillType_;
+		SingPitch_ = p1.SingPitch_;
+		SingSize_ = p1.SingSize_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -346,91 +346,91 @@ public sealed class ConfigDataTaiWuXiShuaiBattleInfo : IMessage<ConfigDataTaiWuX
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuXiShuaiBattleInfo);
+		return Equals(p1 as ConfigDataTaiWuXiShuaiBattleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuXiShuaiBattleInfo _1)
+	public bool Equals(ConfigDataTaiWuXiShuaiBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Hp != _1.Hp)
+		if (Hp != p1.Hp)
 		{
 			return false;
 		}
-		if (Sp != _1.Sp)
+		if (Sp != p1.Sp)
 		{
 			return false;
 		}
-		if (Vigor != _1.Vigor)
+		if (Vigor != p1.Vigor)
 		{
 			return false;
 		}
-		if (Strength != _1.Strength)
+		if (Strength != p1.Strength)
 		{
 			return false;
 		}
-		if (Bite != _1.Bite)
+		if (Bite != p1.Bite)
 		{
 			return false;
 		}
-		if (Deadliness != _1.Deadliness)
+		if (Deadliness != p1.Deadliness)
 		{
 			return false;
 		}
-		if (Damage != _1.Damage)
+		if (Damage != p1.Damage)
 		{
 			return false;
 		}
-		if (Cripple != _1.Cripple)
+		if (Cripple != p1.Cripple)
 		{
 			return false;
 		}
-		if (Defense != _1.Defense)
+		if (Defense != p1.Defense)
 		{
 			return false;
 		}
-		if (DamageReduce != _1.DamageReduce)
+		if (DamageReduce != p1.DamageReduce)
 		{
 			return false;
 		}
-		if (Counter != _1.Counter)
+		if (Counter != p1.Counter)
 		{
 			return false;
 		}
-		if (Durability != _1.Durability)
+		if (Durability != p1.Durability)
 		{
 			return false;
 		}
-		if (MaxDurability != _1.MaxDurability)
+		if (MaxDurability != p1.MaxDurability)
 		{
 			return false;
 		}
-		if (SkillType != _1.SkillType)
+		if (SkillType != p1.SkillType)
 		{
 			return false;
 		}
-		if (SingPitch != _1.SingPitch)
+		if (SingPitch != p1.SingPitch)
 		{
 			return false;
 		}
-		if (SingSize != _1.SingSize)
+		if (SingSize != p1.SingSize)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -519,96 +519,96 @@ public sealed class ConfigDataTaiWuXiShuaiBattleInfo : IMessage<ConfigDataTaiWuX
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Hp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Hp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Hp);
 		}
 		if (Sp != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Sp);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Sp);
 		}
 		if (Vigor != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Vigor);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Vigor);
 		}
 		if (Strength != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Strength);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Strength);
 		}
 		if (Bite != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Bite);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Bite);
 		}
 		if (Deadliness != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(Deadliness);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(Deadliness);
 		}
 		if (Damage != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(Damage);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(Damage);
 		}
 		if (Cripple != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Cripple);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Cripple);
 		}
 		if (Defense != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(Defense);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(Defense);
 		}
 		if (DamageReduce != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(DamageReduce);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(DamageReduce);
 		}
 		if (Counter != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(Counter);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(Counter);
 		}
 		if (Durability != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(Durability);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(Durability);
 		}
 		if (MaxDurability != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(MaxDurability);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(MaxDurability);
 		}
 		if (SkillType != TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_None)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteEnum((int)SkillType);
+			p1.WriteRawTag(128, 1);
+			p1.WriteEnum((int)SkillType);
 		}
 		if (SingPitch != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(SingPitch);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(SingPitch);
 		}
 		if (SingSize != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(SingSize);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(SingSize);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -692,143 +692,143 @@ public sealed class ConfigDataTaiWuXiShuaiBattleInfo : IMessage<ConfigDataTaiWuX
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuXiShuaiBattleInfo _1)
+	public void MergeFrom(ConfigDataTaiWuXiShuaiBattleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Hp != 0)
+			if (p1.Hp != 0)
 			{
-				Hp = _1.Hp;
+				Hp = p1.Hp;
 			}
-			if (_1.Sp != 0)
+			if (p1.Sp != 0)
 			{
-				Sp = _1.Sp;
+				Sp = p1.Sp;
 			}
-			if (_1.Vigor != 0)
+			if (p1.Vigor != 0)
 			{
-				Vigor = _1.Vigor;
+				Vigor = p1.Vigor;
 			}
-			if (_1.Strength != 0)
+			if (p1.Strength != 0)
 			{
-				Strength = _1.Strength;
+				Strength = p1.Strength;
 			}
-			if (_1.Bite != 0)
+			if (p1.Bite != 0)
 			{
-				Bite = _1.Bite;
+				Bite = p1.Bite;
 			}
-			if (_1.Deadliness != 0)
+			if (p1.Deadliness != 0)
 			{
-				Deadliness = _1.Deadliness;
+				Deadliness = p1.Deadliness;
 			}
-			if (_1.Damage != 0)
+			if (p1.Damage != 0)
 			{
-				Damage = _1.Damage;
+				Damage = p1.Damage;
 			}
-			if (_1.Cripple != 0)
+			if (p1.Cripple != 0)
 			{
-				Cripple = _1.Cripple;
+				Cripple = p1.Cripple;
 			}
-			if (_1.Defense != 0)
+			if (p1.Defense != 0)
 			{
-				Defense = _1.Defense;
+				Defense = p1.Defense;
 			}
-			if (_1.DamageReduce != 0)
+			if (p1.DamageReduce != 0)
 			{
-				DamageReduce = _1.DamageReduce;
+				DamageReduce = p1.DamageReduce;
 			}
-			if (_1.Counter != 0)
+			if (p1.Counter != 0)
 			{
-				Counter = _1.Counter;
+				Counter = p1.Counter;
 			}
-			if (_1.Durability != 0)
+			if (p1.Durability != 0)
 			{
-				Durability = _1.Durability;
+				Durability = p1.Durability;
 			}
-			if (_1.MaxDurability != 0)
+			if (p1.MaxDurability != 0)
 			{
-				MaxDurability = _1.MaxDurability;
+				MaxDurability = p1.MaxDurability;
 			}
-			if (_1.SkillType != TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_None)
+			if (p1.SkillType != TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_None)
 			{
-				SkillType = _1.SkillType;
+				SkillType = p1.SkillType;
 			}
-			if (_1.SingPitch != 0)
+			if (p1.SingPitch != 0)
 			{
-				SingPitch = _1.SingPitch;
+				SingPitch = p1.SingPitch;
 			}
-			if (_1.SingSize != 0)
+			if (p1.SingSize != 0)
 			{
-				SingSize = _1.SingSize;
+				SingSize = p1.SingSize;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Hp = _1.ReadInt32();
+				Hp = p1.ReadInt32();
 				break;
 			case 32u:
-				Sp = _1.ReadInt32();
+				Sp = p1.ReadInt32();
 				break;
 			case 40u:
-				Vigor = _1.ReadInt32();
+				Vigor = p1.ReadInt32();
 				break;
 			case 48u:
-				Strength = _1.ReadInt32();
+				Strength = p1.ReadInt32();
 				break;
 			case 56u:
-				Bite = _1.ReadInt32();
+				Bite = p1.ReadInt32();
 				break;
 			case 64u:
-				Deadliness = _1.ReadInt32();
+				Deadliness = p1.ReadInt32();
 				break;
 			case 72u:
-				Damage = _1.ReadInt32();
+				Damage = p1.ReadInt32();
 				break;
 			case 80u:
-				Cripple = _1.ReadInt32();
+				Cripple = p1.ReadInt32();
 				break;
 			case 88u:
-				Defense = _1.ReadInt32();
+				Defense = p1.ReadInt32();
 				break;
 			case 96u:
-				DamageReduce = _1.ReadInt32();
+				DamageReduce = p1.ReadInt32();
 				break;
 			case 104u:
-				Counter = _1.ReadInt32();
+				Counter = p1.ReadInt32();
 				break;
 			case 112u:
-				Durability = _1.ReadInt32();
+				Durability = p1.ReadInt32();
 				break;
 			case 120u:
-				MaxDurability = _1.ReadInt32();
+				MaxDurability = p1.ReadInt32();
 				break;
 			case 128u:
-				SkillType_ = (TaiWuXiShuaiBattleSkillType)_1.ReadEnum();
+				SkillType_ = (TaiWuXiShuaiBattleSkillType)p1.ReadEnum();
 				break;
 			case 136u:
-				SingPitch = _1.ReadInt32();
+				SingPitch = p1.ReadInt32();
 				break;
 			case 144u:
-				SingSize = _1.ReadInt32();
+				SingSize = p1.ReadInt32();
 				break;
 			}
 		}

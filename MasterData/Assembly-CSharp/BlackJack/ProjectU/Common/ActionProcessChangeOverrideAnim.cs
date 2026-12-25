@@ -10,8 +10,8 @@ public class ActionProcessChangeOverrideAnim : ActionProcess
 
 	public string m_overrideAnimClipName;
 
-	public ActionProcessChangeOverrideAnim(int _1)
-		: base(_1)
+	public ActionProcessChangeOverrideAnim(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ChangeOverrideAnim;
 	}

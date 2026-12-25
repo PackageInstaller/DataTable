@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GDTribulationTreasureListUITask(string _1) : UITask(_1)
+public class GDTribulationTreasureListUITask(string p1) : UITask(p1)
 {
 	private static string ParamKey_EntryId = "EntryId";
 
@@ -47,27 +47,27 @@ public class GDTribulationTreasureListUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(int _1, UIIntent _1, int _1, Action<bool> _1 = null)
+	public static void StartUITask(int p1, UIIntent p2, int p3, Action<bool> p4 = null)
 	{
-		if (GDTribulationMainUtil.IsFuncOpen(_1, _1: true))
+		if (GDTribulationMainUtil.IsFuncOpen(p1, p2: true))
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GDTribulationTreasureListUITask).Name);
-			uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
-			uIIntentReturnable.SetParam(ParamKey_CharId, _1);
-			UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(GDTribulationTreasureListUITask).Name);
+			uIIntentReturnable.SetParam(ParamKey_EntryId, p1);
+			uIIntentReturnable.SetParam(ParamKey_CharId, p3);
+			UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p4);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -111,16 +111,16 @@ public class GDTribulationTreasureListUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdatePanel(m_entryId, m_selectCharId, flag);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.GetCloseUIProcess(), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetCloseUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnSpGetPath(UIControllerBase _1)
+	private void OnSpGetPath(UIControllerBase p1)
 	{
 		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(m_entryId);
 		ConfigDataItemInfo configDataItemInfo = ((configDataGDTribulationEntryInfo != null) ? ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataGDTribulationEntryInfo.SPItemID) : null);
@@ -130,42 +130,42 @@ public class GDTribulationTreasureListUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnFunctionClick(UIControllerBase _1)
+	private void OnFunctionClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_GDTribulationTreasure);
 	}
 
-	private void OnTreasureUseClick(int _1)
+	private void OnTreasureUseClick(int p1)
 	{
-		if (!GDTribulationMainUtil.IsFuncOpen(m_entryId, _1: true))
+		if (!GDTribulationMainUtil.IsFuncOpen(m_entryId, p2: true))
 		{
 			return;
 		}
-		if (!GDTribulationSpUtil.IsTreasureUnlock(_1))
+		if (!GDTribulationSpUtil.IsTreasureUnlock(p1))
 		{
-			ConfigDataGDTribulationTreasureInfo configDataGDTribulationTreasureInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationTreasureInfo(_1);
+			ConfigDataGDTribulationTreasureInfo configDataGDTribulationTreasureInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationTreasureInfo(p1);
 			ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(configDataGDTribulationTreasureInfo.LimitAchievementIds.get_Item(0));
 			MessageBox.Show(string.Format(StringTableId.StringTableId_GDTSpTreasure2.GetString(), configDataBattleAchievementInfo.Name, GDTribulationMainUtil.GetLevelName(configDataGDTribulationTreasureInfo.LimitLevelId)), () =>
 			{
-				OnGotoAchievement(_1);
-			}, null, MessageBoxType.Normal, _1: true);
+				OnGotoAchievement(p1);
+			}, null, MessageBoxType.Normal, p5: true);
 			return;
 		}
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(m_entryId);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024zXd(m_entryId);
 		GDTribulationSPCharInfo spCharacterInfo = GDTribulationSpUtil.GetSpCharacterInfo(m_entryId, m_selectCharId);
-		int num = gDTribulationEntryInfo._0024Wib(_1);
+		int num = gDTribulationEntryInfo._0024Cjb(p1);
 		int num2 = spCharacterInfo?.TreasureIdEquiped ?? 0;
 		ConfigDataGDTribulationTreasureInfo configDataGDTribulationTreasureInfo2 = ((num2 == 0) ? null : ConfigDataLoader.Instance.GetConfigDataGDTribulationTreasureInfo(num2));
-		ConfigDataGDTribulationTreasureInfo configDataGDTribulationTreasureInfo3 = ConfigDataLoader.Instance.GetConfigDataGDTribulationTreasureInfo(_1);
-		bool isEquip = num2 != _1;
-		if (!GameStaticVar.gamePlayer._0024KUD(m_entryId, m_selectCharId, _1, isEquip, out var _2, out var _3))
+		ConfigDataGDTribulationTreasureInfo configDataGDTribulationTreasureInfo3 = ConfigDataLoader.Instance.GetConfigDataGDTribulationTreasureInfo(p1);
+		bool isEquip = num2 != p1;
+		if (!GameStaticVar.gamePlayer._0024MVD(m_entryId, m_selectCharId, p1, isEquip, out var p2, out var p3))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_3);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 			return;
 		}
 		Action action = () =>
 		{
-			GDTribulationSPCharEquipTreasureNetTask gDTribulationSPCharEquipTreasureNetTask = new GDTribulationSPCharEquipTreasureNetTask(m_entryId, m_selectCharId, _1, isEquip);
+			GDTribulationSPCharEquipTreasureNetTask gDTribulationSPCharEquipTreasureNetTask = new GDTribulationSPCharEquipTreasureNetTask(m_entryId, m_selectCharId, p1, isEquip);
 			gDTribulationSPCharEquipTreasureNetTask.EventOnStop += (Task task) =>
 			{
 				GDTribulationSPCharEquipTreasureNetTask gDTribulationSPCharEquipTreasureNetTask2 = task as GDTribulationSPCharEquipTreasureNetTask;
@@ -197,7 +197,7 @@ public class GDTribulationTreasureListUITask(string _1) : UITask(_1)
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
 				stringBuilder.AppendLine(string.Format(StringTableId.StringTableId_GDTSpTreasure4.GetString(), configDataCharacterInfo.Name));
 			}
-			if (_2 != null && _2.Count > 0)
+			if (p2 != null && p2.Count > 0)
 			{
 				stringBuilder.AppendLine(StringTableId.StringTableId_GDTSpTreasure1.GetString());
 			}
@@ -210,7 +210,7 @@ public class GDTribulationTreasureListUITask(string _1) : UITask(_1)
 			}
 			if (stringBuilder.Length > 0)
 			{
-				MessageBox.Show(stringBuilder.ToString(), action, null, MessageBoxType.Normal, _1: true);
+				MessageBox.Show(stringBuilder.ToString(), action, null, MessageBoxType.Normal, p5: true);
 			}
 			else
 			{
@@ -220,13 +220,13 @@ public class GDTribulationTreasureListUITask(string _1) : UITask(_1)
 		else
 		{
 			StringBuilder stringBuilder2 = new StringBuilder();
-			if (_2 != null && _2.Count > 0)
+			if (p2 != null && p2.Count > 0)
 			{
 				stringBuilder2.AppendLine(StringTableId.StringTableId_GDTSpTreasure5.GetString());
 			}
 			if (stringBuilder2.Length > 0)
 			{
-				MessageBox.Show(stringBuilder2.ToString(), action, null, MessageBoxType.Normal, _1: true);
+				MessageBox.Show(stringBuilder2.ToString(), action, null, MessageBoxType.Normal, p5: true);
 			}
 			else
 			{
@@ -235,9 +235,9 @@ public class GDTribulationTreasureListUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnGotoAchievement(int _1)
+	private void OnGotoAchievement(int p1)
 	{
-		ConfigDataGDTribulationTreasureInfo configDataGDTribulationTreasureInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationTreasureInfo(_1);
+		ConfigDataGDTribulationTreasureInfo configDataGDTribulationTreasureInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationTreasureInfo(p1);
 		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(m_entryId);
 		UITaskBase uITaskBase = null;
 		if (configDataGDTribulationEntryInfo.Type == 1)
@@ -249,13 +249,13 @@ public class GDTribulationTreasureListUITask(string _1) : UITask(_1)
 			uITaskBase = ((configDataGDTribulationEntryInfo.Type != 2) ? UIManager.Instance.FindUITaskWithName(typeof(GDTribulationMainUITask).Name) : UIManager.Instance.FindUITaskWithName(typeof(GDTribulationMainType3UITask).Name));
 		}
 		GDTribulationMainUtil.StartMainUITask((uITaskBase != null) ? (uITaskBase.CurrentIntent as UIIntentReturnable).PrevTaskIntent : null, m_entryId);
-		Singleton<EventManager>.Instance._0024VNb(EventID.GDTribulation_MoveToLevelAndCheckAchievement, configDataGDTribulationTreasureInfo.LimitLevelId);
+		Singleton<EventManager>.Instance._0024BOb(EventID.GDTribulation_MoveToLevelAndCheckAchievement, configDataGDTribulationTreasureInfo.LimitLevelId);
 		Pause();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_selectCharId = uIIntentCustom.GetStructParam<int>(ParamKey_CharId);
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);

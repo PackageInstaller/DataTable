@@ -95,15 +95,15 @@ public sealed class RiftUIController : UIControllerBase
 
 	public event Action<int> EventOnToggleChange;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataRiftChapterInfo _1)
+	public void UpdateView(ConfigDataRiftChapterInfo p1)
 	{
-		m_cuRiftChapterInfo = _1;
+		m_cuRiftChapterInfo = p1;
 		UpdateBookListView();
 		UpdateEnhanceView();
 		UpdateTitleGroup();
@@ -111,10 +111,10 @@ public sealed class RiftUIController : UIControllerBase
 		UpdateTianDiCollect();
 	}
 
-	public void UpdateChallengeActivity(ILBOperationalActivityBase _1)
+	public void UpdateChallengeActivity(ILBOperationalActivityBase p1)
 	{
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		ConfigDataAchievementActivityExtInfo configDataAchievementActivityExtInfo = ConfigDataLoader.Instance.GetConfigDataAchievementActivityExtInfo((_1 != null && _1._0024vIe(currServerTime)) ? _1._0024pIe() : 0);
+		ConfigDataAchievementActivityExtInfo configDataAchievementActivityExtInfo = ConfigDataLoader.Instance.GetConfigDataAchievementActivityExtInfo((p1 != null && p1._0024kke(currServerTime)) ? p1._0024eke() : 0);
 		int num = 0;
 		if (configDataAchievementActivityExtInfo != null)
 		{
@@ -125,9 +125,9 @@ public sealed class RiftUIController : UIControllerBase
 			}
 		}
 		m_challengeActivityButton.SetActiveSafely(num == m_cuRiftBookInfo.ID);
-		if (_1 != null && _1._0024vIe(currServerTime))
+		if (p1 != null && p1._0024kke(currServerTime))
 		{
-			m_challengeActivityTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NoviceSpeedTime), UIUtility.TimeSpanToString(_1._0024sIe() - currServerTime)));
+			m_challengeActivityTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_NoviceSpeedTime), UIUtility.TimeSpanToString(p1._0024hke() - currServerTime)));
 		}
 	}
 
@@ -144,14 +144,14 @@ public sealed class RiftUIController : UIControllerBase
 		{
 			if (num < list.Count)
 			{
-				child.SetActiveSafely(_1: true);
+				child.SetActiveSafely(p2: true);
 				RiftBookItemUIController riftBookItemUIController = GameObjectUtility.AddControllerToGameObject<RiftBookItemUIController>(child);
 				riftBookItemUIController.Init(list.get_Item(num), OnToggleChange);
 				m_bookItemList.Add(riftBookItemUIController);
 			}
 			else
 			{
-				child.SetActiveSafely(_1: false);
+				child.SetActiveSafely(p2: false);
 			}
 			num++;
 		}
@@ -195,15 +195,15 @@ public sealed class RiftUIController : UIControllerBase
 			{
 				continue;
 			}
-			RiftUIChapterItemController riftUIChapterItemController = m_chapterCtrlPool.Allocate(out var );
+			RiftUIChapterItemController riftUIChapterItemController = m_chapterCtrlPool.Allocate(out var p);
 			if (riftUIChapterItemController != null)
 			{
 				int iD = item.Value.ID;
-				int _2 = 0;
-				bool flag = m_playerContext.GamePlayer._0024PWD(iD, out _2);
-				RiftChapterBehavieInfo riftChapterBehavieInfo = m_playerContext.GamePlayer._0024RZd(iD);
-				riftUIChapterItemController.Initialize(item.Value, num, riftChapterBehavieInfo, flag);
-				if ()
+				int p2 = 0;
+				bool p3 = m_playerContext.GamePlayer._0024RXD(iD, out p2);
+				RiftChapterBehavieInfo p4 = m_playerContext.GamePlayer._0024TAD(iD);
+				riftUIChapterItemController.Initialize(item.Value, num, p4, p3);
+				if (p)
 				{
 					riftUIChapterItemController.EventOnChapterItemClick += OnChapterIconClick;
 					riftUIChapterItemController.EventOnChapterItemSelect += OnChapterIconSelect;
@@ -239,7 +239,7 @@ public sealed class RiftUIController : UIControllerBase
 		{
 			m_enhanceView.Initlize(m_curChapterItemCtrl.IndexCtrl);
 		}
-		m_enhanceViewItem.gameObject.SetActiveSafely(_1: false);
+		m_enhanceViewItem.gameObject.SetActiveSafely(p2: false);
 	}
 
 	private void UpdateCurBg()
@@ -251,8 +251,8 @@ public sealed class RiftUIController : UIControllerBase
 			{
 				UnityEngine.Object.Destroy(m_curSelectBg);
 			}
-			GameObject gameObject = AssetUtility.GetAsset(m_lastChapterBg) as GameObject;
-			m_curSelectBg = GameObjectInstanteUtil.Instantiate(gameObject);
+			GameObject p = AssetUtility.GetAsset(m_lastChapterBg) as GameObject;
+			m_curSelectBg = GameObjectInstanteUtil.Instantiate(p);
 			m_curSelectBg.transform.SetParent(m_bg.transform, worldPositionStays: false);
 		}
 		if (m_lastPVBookId != m_curChapterItemCtrl.ChapterConfInfo.RiftBookInfo.ID)
@@ -265,9 +265,9 @@ public sealed class RiftUIController : UIControllerBase
 		}
 	}
 
-	private void PlayEnterVideo(int _1)
+	private void PlayEnterVideo(int p1)
 	{
-		ConfigDataRiftBookInfo configDataRiftBookInfo = ConfigDataLoader.Instance.GetConfigDataRiftBookInfo(_1);
+		ConfigDataRiftBookInfo configDataRiftBookInfo = ConfigDataLoader.Instance.GetConfigDataRiftBookInfo(p1);
 		if (configDataRiftBookInfo == null)
 		{
 			return;
@@ -277,7 +277,7 @@ public sealed class RiftUIController : UIControllerBase
 		{
 			CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, () =>
 			{
-				RiftUtils.SetPVRedPoint(_1);
+				RiftUtils.SetPVRedPoint(p1);
 			});
 		}
 	}
@@ -289,54 +289,54 @@ public sealed class RiftUIController : UIControllerBase
 		if (m_curChapterItemCtrl.IsUnLock)
 		{
 			ConfigDataRiftChapterInfo chapterConfInfo = m_curChapterItemCtrl.ChapterConfInfo;
-			m_curChapterDescText.text = ConfigDataUtils._0024MGb(chapterConfInfo.DescStrKey);
+			m_curChapterDescText.text = ConfigDataUtils._0024Shb(chapterConfInfo.DescStrKey);
 			ConfigDataRiftChapterInfo riftChapterInfo = RiftUtils.GetRiftChapterInfo(RiftChapterDifficult.RiftChapterDifficult_Normal, chapterConfInfo);
-			RiftChapterBehavieInfo riftChapterBehavieInfo = m_playerContext.GamePlayer._0024RZd(riftChapterInfo?.ID ?? 0);
+			RiftChapterBehavieInfo p = m_playerContext.GamePlayer._0024TAD(riftChapterInfo?.ID ?? 0);
 			ConfigDataRiftChapterInfo riftChapterInfo2 = RiftUtils.GetRiftChapterInfo(RiftChapterDifficult.RiftChapterDifficult_Hard, chapterConfInfo);
-			RiftChapterBehavieInfo riftChapterBehavieInfo2 = m_playerContext.GamePlayer._0024RZd(riftChapterInfo2?.ID ?? 0);
+			RiftChapterBehavieInfo p2 = m_playerContext.GamePlayer._0024TAD(riftChapterInfo2?.ID ?? 0);
 			ConfigDataRiftChapterInfo riftChapterInfo3 = RiftUtils.GetRiftChapterInfo(RiftChapterDifficult.RiftChapterDifficult_Difficult, chapterConfInfo);
-			RiftChapterBehavieInfo riftChapterBehavieInfo3 = m_playerContext.GamePlayer._0024RZd(riftChapterInfo3?.ID ?? 0);
-			SetGroupInfo(m_normalGroup, riftChapterBehavieInfo, riftChapterInfo);
-			SetGroupInfo(m_hardGroup, riftChapterBehavieInfo2, riftChapterInfo2);
-			SetGroupInfo(m_difficultGroup, riftChapterBehavieInfo3, riftChapterInfo3);
+			RiftChapterBehavieInfo p3 = m_playerContext.GamePlayer._0024TAD(riftChapterInfo3?.ID ?? 0);
+			SetGroupInfo(m_normalGroup, p, riftChapterInfo);
+			SetGroupInfo(m_hardGroup, p2, riftChapterInfo2);
+			SetGroupInfo(m_difficultGroup, p3, riftChapterInfo3);
 		}
 	}
 
-	private void SetGroupInfo(GameObject _1, RiftChapterBehavieInfo _1, ConfigDataRiftChapterInfo _1)
+	private void SetGroupInfo(GameObject p1, RiftChapterBehavieInfo p2, ConfigDataRiftChapterInfo p3)
 	{
-		if (!(null == _1))
+		if (!(null == p1))
 		{
-			_1.SetActive(_1 != null && _1 != null);
-			if (_1 != null && _1 != null)
+			p1.SetActive(p2 != null && p3 != null);
+			if (p3 != null && p2 != null)
 			{
-				SetTitleValue(_1.transform.Find("Star").gameObject, (_1 == null) ? string.Empty : _1.m_gotStarCount.ToString(), GetChapterSCountMax(_1.ID).ToString());
-				SetTitleValue(_1.transform.Find("Ach").gameObject, (_1 == null) ? string.Empty : RiftUtils.GetBattleShowAchNum(_1.m_gainedAchievements).ToString(), GetChapterAchCountMax(_1.ID).ToString());
-				SetTitleValue(_1.transform.Find("Chest").gameObject, (_1 == null) ? string.Empty : _1.m_levelTreaurseIds.Count.ToString(), GetChapterBoxCountMax(_1.ID).ToString());
+				SetTitleValue(p1.transform.Find("Star").gameObject, (p2 == null) ? string.Empty : p2.m_gotStarCount.ToString(), GetChapterSCountMax(p3.ID).ToString());
+				SetTitleValue(p1.transform.Find("Ach").gameObject, (p2 == null) ? string.Empty : RiftUtils.GetBattleShowAchNum(p2.m_gainedAchievements).ToString(), GetChapterAchCountMax(p3.ID).ToString());
+				SetTitleValue(p1.transform.Find("Chest").gameObject, (p2 == null) ? string.Empty : p2.m_levelTreaurseIds.Count.ToString(), GetChapterBoxCountMax(p3.ID).ToString());
 			}
 		}
 	}
 
-	private void SetTitleValue(GameObject _1, string _1, string _1)
+	private void SetTitleValue(GameObject p1, string p2, string p3)
 	{
-		if (!(null == _1))
+		if (!(null == p1))
 		{
-			Text component = _1.transform.Find("ValueText").GetComponent<Text>();
+			Text component = p1.transform.Find("ValueText").GetComponent<Text>();
 			if ((bool)component)
 			{
-				component.text = _1;
+				component.text = p2;
 			}
-			Text component2 = _1.transform.Find("DenominatorText").GetComponent<Text>();
+			Text component2 = p1.transform.Find("DenominatorText").GetComponent<Text>();
 			if ((bool)component)
 			{
-				component2.text = _1;
+				component2.text = p3;
 			}
 		}
 	}
 
-	private int GetChapterSCountMax(int _1)
+	private int GetChapterSCountMax(int p1)
 	{
 		int num = 0;
-		foreach (ConfigDataRiftSectionInfo riftSectionInfo in ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(_1).RiftSectionInfos)
+		foreach (ConfigDataRiftSectionInfo riftSectionInfo in ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(p1).RiftSectionInfos)
 		{
 			if (riftSectionInfo.RiftLevelInfo != null && riftSectionInfo.SectionBehavieType == RiftSectionBehavieType.RiftSectionBehavieType_Scenario)
 			{
@@ -346,10 +346,10 @@ public sealed class RiftUIController : UIControllerBase
 		return num;
 	}
 
-	private int GetChapterAchCountMax(int _1)
+	private int GetChapterAchCountMax(int p1)
 	{
 		int num = 0;
-		foreach (ConfigDataRiftSectionInfo riftSectionInfo in ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(_1).RiftSectionInfos)
+		foreach (ConfigDataRiftSectionInfo riftSectionInfo in ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(p1).RiftSectionInfos)
 		{
 			if (riftSectionInfo.RiftLevelInfo != null)
 			{
@@ -364,10 +364,10 @@ public sealed class RiftUIController : UIControllerBase
 		return num;
 	}
 
-	private int GetChapterBoxCountMax(int _1)
+	private int GetChapterBoxCountMax(int p1)
 	{
 		int num = 0;
-		foreach (ConfigDataRiftSectionInfo riftSectionInfo in ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(_1).RiftSectionInfos)
+		foreach (ConfigDataRiftSectionInfo riftSectionInfo in ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(p1).RiftSectionInfos)
 		{
 			if (riftSectionInfo.RiftLevelInfo != null)
 			{
@@ -382,9 +382,9 @@ public sealed class RiftUIController : UIControllerBase
 		return num;
 	}
 
-	private void SetChapterItem(RiftUIChapterItemController _1)
+	private void SetChapterItem(RiftUIChapterItemController p1)
 	{
-		m_curChapterItemCtrl = _1;
+		m_curChapterItemCtrl = p1;
 		m_cuRiftChapterInfo = m_curChapterItemCtrl.ChapterConfInfo;
 		UpdateTitleGroup();
 		UpdateCurBg();
@@ -394,56 +394,56 @@ public sealed class RiftUIController : UIControllerBase
 		}
 	}
 
-	private void OnChapterIconClick(RiftUIChapterItemController _1)
+	private void OnChapterIconClick(RiftUIChapterItemController p1)
 	{
-		if (_1.IsInDrag())
+		if (p1.IsInDrag())
 		{
 			return;
 		}
-		if (_1 == m_curChapterItemCtrl)
+		if (p1 == m_curChapterItemCtrl)
 		{
 			if (EventOnSelectRiftChapter != null)
 			{
-				EventOnSelectRiftChapter(_1.ChapterConfInfo);
+				EventOnSelectRiftChapter(p1.ChapterConfInfo);
 			}
 		}
 		else
 		{
-			m_enhanceView.SetHorizontalTargetItemIndex(_1);
+			m_enhanceView.SetHorizontalTargetItemIndex(p1);
 		}
 	}
 
-	private void OnChapterIconSelect(RiftUIChapterItemController _1)
+	private void OnChapterIconSelect(RiftUIChapterItemController p1)
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_ShiZhiXi_ChapterChooseAnim");
-		SetChapterItem(_1);
+		SetChapterItem(p1);
 	}
 
-	private void SetIndexBook(int _1)
+	private void SetIndexBook(int p1)
 	{
-		m_cuRiftBookInfo = ConfigDataLoader.Instance.GetConfigDataRiftBookInfo(_1);
+		m_cuRiftBookInfo = ConfigDataLoader.Instance.GetConfigDataRiftBookInfo(p1);
 		UpdateEnhanceView();
 		UpdateTitleGroup();
 	}
 
-	private void OnToggleChange(int _1)
+	private void OnToggleChange(int p1)
 	{
-		m_cuRiftChapterInfo = RiftUtils.GetLatestChapterInfo(_1);
-		SetIndexBook(_1);
+		m_cuRiftChapterInfo = RiftUtils.GetLatestChapterInfo(p1);
+		SetIndexBook(p1);
 		if (EventOnToggleChange != null)
 		{
-			EventOnToggleChange(_1);
+			EventOnToggleChange(p1);
 		}
 	}
 
-	public void SetSelectBook(int _1)
+	public void SetSelectBook(int p1)
 	{
-		m_cuRiftChapterInfo = RiftUtils.GetLatestChapterInfo(_1);
-		SetIndexBook(_1);
+		m_cuRiftChapterInfo = RiftUtils.GetLatestChapterInfo(p1);
+		SetIndexBook(p1);
 		foreach (RiftBookItemUIController bookItem in m_bookItemList)
 		{
-			bookItem.SetOn(_1);
+			bookItem.SetOn(p1);
 		}
-		EventOnToggleChange?.Invoke(_1);
+		EventOnToggleChange?.Invoke(p1);
 	}
 }

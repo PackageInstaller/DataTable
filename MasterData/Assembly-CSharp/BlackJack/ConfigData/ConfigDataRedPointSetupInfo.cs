@@ -63,13 +63,13 @@ public sealed class ConfigDataRedPointSetupInfo : IMessage<ConfigDataRedPointSet
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRedPointSetupInfo(ConfigDataRedPointSetupInfo _1)
+	public ConfigDataRedPointSetupInfo(ConfigDataRedPointSetupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityRewardTypes_ = _1.ActivityRewardTypes_.Clone();
-		LightNotifyIds_ = _1.LightNotifyIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityRewardTypes_ = p1.ActivityRewardTypes_.Clone();
+		LightNotifyIds_ = p1.LightNotifyIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ConfigDataRedPointSetupInfo : IMessage<ConfigDataRedPointSet
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRedPointSetupInfo);
+		return Equals(p1 as ConfigDataRedPointSetupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRedPointSetupInfo _1)
+	public bool Equals(ConfigDataRedPointSetupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ActivityRewardTypes_.Equals(_1.ActivityRewardTypes_))
+		if (!ActivityRewardTypes_.Equals(p1.ActivityRewardTypes_))
 		{
 			return false;
 		}
-		if (!LightNotifyIds_.Equals(_1.LightNotifyIds_))
+		if (!LightNotifyIds_.Equals(p1.LightNotifyIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ConfigDataRedPointSetupInfo : IMessage<ConfigDataRedPointSet
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ActivityRewardTypes_.WriteTo(_1, _repeated_ActivityRewardTypes_codec);
-		LightNotifyIds_.WriteTo(_1, _repeated_LightNotifyIds_codec);
+		ActivityRewardTypes_.WriteTo(p1, _repeated_ActivityRewardTypes_codec);
+		LightNotifyIds_.WriteTo(p1, _repeated_LightNotifyIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,20 +167,20 @@ public sealed class ConfigDataRedPointSetupInfo : IMessage<ConfigDataRedPointSet
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRedPointSetupInfo _1)
+	public void MergeFrom(ConfigDataRedPointSetupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ActivityRewardTypes_ == CommonFields.DefaultInts)
 		{
 			ActivityRewardTypes_ = CommonFields.TempInts;
-			ActivityRewardTypes_.Add(_1.ActivityRewardTypes_);
+			ActivityRewardTypes_.Add(p1.ActivityRewardTypes_);
 			if (ActivityRewardTypes_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -192,12 +192,12 @@ public sealed class ConfigDataRedPointSetupInfo : IMessage<ConfigDataRedPointSet
 		}
 		else
 		{
-			ActivityRewardTypes_.Add(_1.ActivityRewardTypes_);
+			ActivityRewardTypes_.Add(p1.ActivityRewardTypes_);
 		}
 		if (LightNotifyIds_ == CommonFields.DefaultInts)
 		{
 			LightNotifyIds_ = CommonFields.TempInts;
-			LightNotifyIds_.Add(_1.LightNotifyIds_);
+			LightNotifyIds_.Add(p1.LightNotifyIds_);
 			if (LightNotifyIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -209,31 +209,31 @@ public sealed class ConfigDataRedPointSetupInfo : IMessage<ConfigDataRedPointSet
 		}
 		else
 		{
-			LightNotifyIds_.Add(_1.LightNotifyIds_);
+			LightNotifyIds_.Add(p1.LightNotifyIds_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (ActivityRewardTypes_ == CommonFields.DefaultInts)
 				{
 					ActivityRewardTypes_ = CommonFields.TempInts;
-					ActivityRewardTypes_.AddEntriesFrom(_1, _repeated_ActivityRewardTypes_codec);
+					ActivityRewardTypes_.AddEntriesFrom(p1, _repeated_ActivityRewardTypes_codec);
 					if (ActivityRewardTypes_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -245,7 +245,7 @@ public sealed class ConfigDataRedPointSetupInfo : IMessage<ConfigDataRedPointSet
 				}
 				else
 				{
-					ActivityRewardTypes_.AddEntriesFrom(_1, _repeated_ActivityRewardTypes_codec);
+					ActivityRewardTypes_.AddEntriesFrom(p1, _repeated_ActivityRewardTypes_codec);
 				}
 				break;
 			case 32u:
@@ -253,7 +253,7 @@ public sealed class ConfigDataRedPointSetupInfo : IMessage<ConfigDataRedPointSet
 				if (LightNotifyIds_ == CommonFields.DefaultInts)
 				{
 					LightNotifyIds_ = CommonFields.TempInts;
-					LightNotifyIds_.AddEntriesFrom(_1, _repeated_LightNotifyIds_codec);
+					LightNotifyIds_.AddEntriesFrom(p1, _repeated_LightNotifyIds_codec);
 					if (LightNotifyIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -265,7 +265,7 @@ public sealed class ConfigDataRedPointSetupInfo : IMessage<ConfigDataRedPointSet
 				}
 				else
 				{
-					LightNotifyIds_.AddEntriesFrom(_1, _repeated_LightNotifyIds_codec);
+					LightNotifyIds_.AddEntriesFrom(p1, _repeated_LightNotifyIds_codec);
 				}
 				break;
 			}

@@ -60,10 +60,10 @@ public class SelectAccessoriesPlanUIController : UIControllerBase
 
 	public event Action<JewelryPlanInfo> EventOnApplyPlan;
 
-	public void UpdateView(List<JewelryPlanInfo> _1)
+	public void UpdateView(List<JewelryPlanInfo> p1)
 	{
-		_1.Sort(new JewelryPlanSorter());
-		m_planList = _1;
+		p1.Sort(new JewelryPlanSorter());
+		m_planList = p1;
 		for (int i = 0; i < 3; i++)
 		{
 			JewelryPlanInfo planByIndex = GetPlanByIndex(i);
@@ -81,11 +81,11 @@ public class SelectAccessoriesPlanUIController : UIControllerBase
 		m_selectButtons = new Button[3] { m_selectButton1, m_selectButton2, m_selectButton3 };
 		m_selectStateCtrls = new CommonUIStateController[3] { m_selectStateCtrl1, m_selectStateCtrl2, m_selectStateCtrl3 };
 		m_planContentLists = new UIItemList<CommonItemIconUIController>[3];
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset);
+		GameObject p = GameObjectInstanteUtil.Instantiate(asset);
 		for (int i = 0; i < 3; i++)
 		{
 			m_planContentLists[i] = new UIItemList<CommonItemIconUIController>();
-			m_planContentLists[i].Create(m_planItemGroups[i], m_planItemGroups[i].transform, gameObject, 4);
+			m_planContentLists[i].Create(m_planItemGroups[i], m_planItemGroups[i].transform, p, 4);
 			int planIndex = i;
 			m_selectButtons[i].onClick.AddListener(() =>
 			{
@@ -123,59 +123,59 @@ public class SelectAccessoriesPlanUIController : UIControllerBase
 		}
 	}
 
-	private void OnSelectPlan(int _1)
+	private void OnSelectPlan(int p1)
 	{
-		m_planIndex = _1;
+		m_planIndex = p1;
 		for (int i = 0; i < m_selectStateCtrls.Length; i++)
 		{
-			m_selectStateCtrls[i].SetToUIStateExtra((i == _1) ? "Select" : "UnSelect");
+			m_selectStateCtrls[i].SetToUIStateExtra((i == p1) ? "Select" : "UnSelect");
 		}
 	}
 
-	private void RefreshPlanContent(int _1, JewelryPlanInfo _1)
+	private void RefreshPlanContent(int p1, JewelryPlanInfo p2)
 	{
-		m_planContentLists[_1].ClearItem();
-		if (_1 == null)
+		m_planContentLists[p1].ClearItem();
+		if (p2 == null)
 		{
-			SpawnEmptyItems(_1);
+			SpawnEmptyItems(p1);
 			return;
 		}
 		for (int i = 0; i < 4; i++)
 		{
-			CommonItemIconUIController commonItemIconUIController = m_planContentLists[_1].CreateItem();
+			CommonItemIconUIController commonItemIconUIController = m_planContentLists[p1].CreateItem();
 			commonItemIconUIController.RegisterDefaultItemClick();
-			int[] jewelryIds = _1.m_jewelryIds;
+			int[] jewelryIds = p2.m_jewelryIds;
 			if (jewelryIds[i] != 0)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(jewelryIds[i]);
 				commonItemIconUIController.SetItemInfo(configDataItemInfo);
-				commonItemIconUIController.SetEnableItemClick(_1: true);
+				commonItemIconUIController.SetEnableItemClick(p1: true);
 			}
 			else
 			{
 				commonItemIconUIController.SetNoItemInfo();
-				commonItemIconUIController.SetEnableItemClick(_1: false);
+				commonItemIconUIController.SetEnableItemClick(p1: false);
 			}
 		}
 	}
 
-	private void SpawnEmptyItems(int _1)
+	private void SpawnEmptyItems(int p1)
 	{
 		for (int i = 0; i < 4; i++)
 		{
-			CommonItemIconUIController commonItemIconUIController = m_planContentLists[_1].CreateItem();
+			CommonItemIconUIController commonItemIconUIController = m_planContentLists[p1].CreateItem();
 			commonItemIconUIController.RegisterDefaultItemClick();
 			commonItemIconUIController.SetNoItemInfo();
-			commonItemIconUIController.SetEnableItemClick(_1: false);
+			commonItemIconUIController.SetEnableItemClick(p1: false);
 		}
 	}
 
-	private void UpdateApplyButtonState(int _1, JewelryPlanInfo _1)
+	private void UpdateApplyButtonState(int p1, JewelryPlanInfo p2)
 	{
-		m_selectStateCtrls[_1].SetToUIStateExtra("UnSelect");
+		m_selectStateCtrls[p1].SetToUIStateExtra("UnSelect");
 	}
 
-	private JewelryPlanInfo GetPlanByIndex(int _1)
+	private JewelryPlanInfo GetPlanByIndex(int p1)
 	{
 		if (m_planList == null)
 		{
@@ -183,7 +183,7 @@ public class SelectAccessoriesPlanUIController : UIControllerBase
 		}
 		foreach (JewelryPlanInfo plan in m_planList)
 		{
-			if (plan.m_index == _1)
+			if (plan.m_index == p1)
 			{
 				return plan;
 			}

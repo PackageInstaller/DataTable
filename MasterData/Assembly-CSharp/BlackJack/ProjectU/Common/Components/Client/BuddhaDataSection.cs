@@ -6,18 +6,18 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class BuddhaDataSection : BuddhaDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		BuddhaDataSectionNtf buddhaDataSectionNtf = _1 as BuddhaDataSectionNtf;
-		_0024Kcb((ushort)buddhaDataSectionNtf.Version, (ushort)buddhaDataSectionNtf.Version);
+		BuddhaDataSectionNtf buddhaDataSectionNtf = p1 as BuddhaDataSectionNtf;
+		_0024PCb((ushort)buddhaDataSectionNtf.Version, (ushort)buddhaDataSectionNtf.Version);
 		foreach (ProBuddhaUnitInfo unitInfo in buddhaDataSectionNtf.UnitInfos)
 		{
-			m_buddhaId2Infos.set_Item(unitInfo.Id, PBTransformer._0024BXb(unitInfo));
+			m_buddhaId2Infos.set_Item(unitInfo.Id, PBTransformer._0024jyb(unitInfo));
 		}
 		foreach (ProBuddhaHighestInfo highestInfo in buddhaDataSectionNtf.HighestInfos)
 		{
-			m_buddhaHighestInfos.Add(PBTransformer._0024CXb(highestInfo));
+			m_buddhaHighestInfos.Add(PBTransformer._0024kyb(highestInfo));
 		}
 		m_isHighestInfosInit = buddhaDataSectionNtf.IsHighestInfosInit;
 	}

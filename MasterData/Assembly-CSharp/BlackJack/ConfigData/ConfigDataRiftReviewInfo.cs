@@ -137,7 +137,7 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRiftReviewInfo()
@@ -145,20 +145,20 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRiftReviewInfo(ConfigDataRiftReviewInfo _1)
+	public ConfigDataRiftReviewInfo(ConfigDataRiftReviewInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityId_ = _1.ActivityId_;
-		SectionIds_ = _1.SectionIds_.Clone();
-		HardSectionIds_ = _1.HardSectionIds_.Clone();
-		RealSectionIds_ = _1.RealSectionIds_.Clone();
-		YongHeroIds_ = _1.YongHeroIds_.Clone();
-		LimitHeroIds_ = _1.LimitHeroIds_.Clone();
-		YouChengHeroIds_ = _1.YouChengHeroIds_.Clone();
-		ShowReward_ = _1.ShowReward_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityId_ = p1.ActivityId_;
+		SectionIds_ = p1.SectionIds_.Clone();
+		HardSectionIds_ = p1.HardSectionIds_.Clone();
+		RealSectionIds_ = p1.RealSectionIds_.Clone();
+		YongHeroIds_ = p1.YongHeroIds_.Clone();
+		LimitHeroIds_ = p1.LimitHeroIds_.Clone();
+		YouChengHeroIds_ = p1.YouChengHeroIds_.Clone();
+		ShowReward_ = p1.ShowReward_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -168,63 +168,63 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRiftReviewInfo);
+		return Equals(p1 as ConfigDataRiftReviewInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRiftReviewInfo _1)
+	public bool Equals(ConfigDataRiftReviewInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (!SectionIds_.Equals(_1.SectionIds_))
+		if (!SectionIds_.Equals(p1.SectionIds_))
 		{
 			return false;
 		}
-		if (!HardSectionIds_.Equals(_1.HardSectionIds_))
+		if (!HardSectionIds_.Equals(p1.HardSectionIds_))
 		{
 			return false;
 		}
-		if (!RealSectionIds_.Equals(_1.RealSectionIds_))
+		if (!RealSectionIds_.Equals(p1.RealSectionIds_))
 		{
 			return false;
 		}
-		if (!YongHeroIds_.Equals(_1.YongHeroIds_))
+		if (!YongHeroIds_.Equals(p1.YongHeroIds_))
 		{
 			return false;
 		}
-		if (!LimitHeroIds_.Equals(_1.LimitHeroIds_))
+		if (!LimitHeroIds_.Equals(p1.LimitHeroIds_))
 		{
 			return false;
 		}
-		if (!YouChengHeroIds_.Equals(_1.YouChengHeroIds_))
+		if (!YouChengHeroIds_.Equals(p1.YouChengHeroIds_))
 		{
 			return false;
 		}
-		if (!ShowReward_.Equals(_1.ShowReward_))
+		if (!ShowReward_.Equals(p1.ShowReward_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,33 +264,33 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityId);
 		}
-		SectionIds_.WriteTo(_1, _repeated_SectionIds_codec);
-		HardSectionIds_.WriteTo(_1, _repeated_HardSectionIds_codec);
-		RealSectionIds_.WriteTo(_1, _repeated_RealSectionIds_codec);
-		YongHeroIds_.WriteTo(_1, _repeated_YongHeroIds_codec);
-		LimitHeroIds_.WriteTo(_1, _repeated_LimitHeroIds_codec);
-		YouChengHeroIds_.WriteTo(_1, _repeated_YouChengHeroIds_codec);
-		ShowReward_.WriteTo(_1, _repeated_ShowReward_codec);
+		SectionIds_.WriteTo(p1, _repeated_SectionIds_codec);
+		HardSectionIds_.WriteTo(p1, _repeated_HardSectionIds_codec);
+		RealSectionIds_.WriteTo(p1, _repeated_RealSectionIds_codec);
+		YongHeroIds_.WriteTo(p1, _repeated_YongHeroIds_codec);
+		LimitHeroIds_.WriteTo(p1, _repeated_LimitHeroIds_codec);
+		YouChengHeroIds_.WriteTo(p1, _repeated_YouChengHeroIds_codec);
+		ShowReward_.WriteTo(p1, _repeated_ShowReward_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -325,24 +325,24 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRiftReviewInfo _1)
+	public void MergeFrom(ConfigDataRiftReviewInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
 		if (SectionIds_ == CommonFields.DefaultInts)
 		{
 			SectionIds_ = CommonFields.TempInts;
-			SectionIds_.Add(_1.SectionIds_);
+			SectionIds_.Add(p1.SectionIds_);
 			if (SectionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -354,12 +354,12 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 		}
 		else
 		{
-			SectionIds_.Add(_1.SectionIds_);
+			SectionIds_.Add(p1.SectionIds_);
 		}
 		if (HardSectionIds_ == CommonFields.DefaultInts)
 		{
 			HardSectionIds_ = CommonFields.TempInts;
-			HardSectionIds_.Add(_1.HardSectionIds_);
+			HardSectionIds_.Add(p1.HardSectionIds_);
 			if (HardSectionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -371,12 +371,12 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 		}
 		else
 		{
-			HardSectionIds_.Add(_1.HardSectionIds_);
+			HardSectionIds_.Add(p1.HardSectionIds_);
 		}
 		if (RealSectionIds_ == CommonFields.DefaultInts)
 		{
 			RealSectionIds_ = CommonFields.TempInts;
-			RealSectionIds_.Add(_1.RealSectionIds_);
+			RealSectionIds_.Add(p1.RealSectionIds_);
 			if (RealSectionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -388,12 +388,12 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 		}
 		else
 		{
-			RealSectionIds_.Add(_1.RealSectionIds_);
+			RealSectionIds_.Add(p1.RealSectionIds_);
 		}
 		if (YongHeroIds_ == CommonFields.DefaultInts)
 		{
 			YongHeroIds_ = CommonFields.TempInts;
-			YongHeroIds_.Add(_1.YongHeroIds_);
+			YongHeroIds_.Add(p1.YongHeroIds_);
 			if (YongHeroIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -405,12 +405,12 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 		}
 		else
 		{
-			YongHeroIds_.Add(_1.YongHeroIds_);
+			YongHeroIds_.Add(p1.YongHeroIds_);
 		}
 		if (LimitHeroIds_ == CommonFields.DefaultInts)
 		{
 			LimitHeroIds_ = CommonFields.TempInts;
-			LimitHeroIds_.Add(_1.LimitHeroIds_);
+			LimitHeroIds_.Add(p1.LimitHeroIds_);
 			if (LimitHeroIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -422,12 +422,12 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 		}
 		else
 		{
-			LimitHeroIds_.Add(_1.LimitHeroIds_);
+			LimitHeroIds_.Add(p1.LimitHeroIds_);
 		}
 		if (YouChengHeroIds_ == CommonFields.DefaultInts)
 		{
 			YouChengHeroIds_ = CommonFields.TempInts;
-			YouChengHeroIds_.Add(_1.YouChengHeroIds_);
+			YouChengHeroIds_.Add(p1.YouChengHeroIds_);
 			if (YouChengHeroIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -439,12 +439,12 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 		}
 		else
 		{
-			YouChengHeroIds_.Add(_1.YouChengHeroIds_);
+			YouChengHeroIds_.Add(p1.YouChengHeroIds_);
 		}
 		if (ShowReward_ == CommonFields.DefaultRiftShowRewards)
 		{
 			ShowReward_ = CommonFields.TempRiftShowRewards;
-			ShowReward_.Add(_1.ShowReward_);
+			ShowReward_.Add(p1.ShowReward_);
 			if (ShowReward_.Count != 0)
 			{
 				CommonFields.TempRiftShowRewards = new RepeatedField<RiftShowReward>();
@@ -456,38 +456,38 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 		}
 		else
 		{
-			ShowReward_.Add(_1.ShowReward_);
+			ShowReward_.Add(p1.ShowReward_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (SectionIds_ == CommonFields.DefaultInts)
 				{
 					SectionIds_ = CommonFields.TempInts;
-					SectionIds_.AddEntriesFrom(_1, _repeated_SectionIds_codec);
+					SectionIds_.AddEntriesFrom(p1, _repeated_SectionIds_codec);
 					if (SectionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -499,7 +499,7 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 				}
 				else
 				{
-					SectionIds_.AddEntriesFrom(_1, _repeated_SectionIds_codec);
+					SectionIds_.AddEntriesFrom(p1, _repeated_SectionIds_codec);
 				}
 				break;
 			case 40u:
@@ -507,7 +507,7 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 				if (HardSectionIds_ == CommonFields.DefaultInts)
 				{
 					HardSectionIds_ = CommonFields.TempInts;
-					HardSectionIds_.AddEntriesFrom(_1, _repeated_HardSectionIds_codec);
+					HardSectionIds_.AddEntriesFrom(p1, _repeated_HardSectionIds_codec);
 					if (HardSectionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -519,7 +519,7 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 				}
 				else
 				{
-					HardSectionIds_.AddEntriesFrom(_1, _repeated_HardSectionIds_codec);
+					HardSectionIds_.AddEntriesFrom(p1, _repeated_HardSectionIds_codec);
 				}
 				break;
 			case 48u:
@@ -527,7 +527,7 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 				if (RealSectionIds_ == CommonFields.DefaultInts)
 				{
 					RealSectionIds_ = CommonFields.TempInts;
-					RealSectionIds_.AddEntriesFrom(_1, _repeated_RealSectionIds_codec);
+					RealSectionIds_.AddEntriesFrom(p1, _repeated_RealSectionIds_codec);
 					if (RealSectionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -539,7 +539,7 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 				}
 				else
 				{
-					RealSectionIds_.AddEntriesFrom(_1, _repeated_RealSectionIds_codec);
+					RealSectionIds_.AddEntriesFrom(p1, _repeated_RealSectionIds_codec);
 				}
 				break;
 			case 56u:
@@ -547,7 +547,7 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 				if (YongHeroIds_ == CommonFields.DefaultInts)
 				{
 					YongHeroIds_ = CommonFields.TempInts;
-					YongHeroIds_.AddEntriesFrom(_1, _repeated_YongHeroIds_codec);
+					YongHeroIds_.AddEntriesFrom(p1, _repeated_YongHeroIds_codec);
 					if (YongHeroIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -559,7 +559,7 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 				}
 				else
 				{
-					YongHeroIds_.AddEntriesFrom(_1, _repeated_YongHeroIds_codec);
+					YongHeroIds_.AddEntriesFrom(p1, _repeated_YongHeroIds_codec);
 				}
 				break;
 			case 64u:
@@ -567,7 +567,7 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 				if (LimitHeroIds_ == CommonFields.DefaultInts)
 				{
 					LimitHeroIds_ = CommonFields.TempInts;
-					LimitHeroIds_.AddEntriesFrom(_1, _repeated_LimitHeroIds_codec);
+					LimitHeroIds_.AddEntriesFrom(p1, _repeated_LimitHeroIds_codec);
 					if (LimitHeroIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -579,7 +579,7 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 				}
 				else
 				{
-					LimitHeroIds_.AddEntriesFrom(_1, _repeated_LimitHeroIds_codec);
+					LimitHeroIds_.AddEntriesFrom(p1, _repeated_LimitHeroIds_codec);
 				}
 				break;
 			case 72u:
@@ -587,7 +587,7 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 				if (YouChengHeroIds_ == CommonFields.DefaultInts)
 				{
 					YouChengHeroIds_ = CommonFields.TempInts;
-					YouChengHeroIds_.AddEntriesFrom(_1, _repeated_YouChengHeroIds_codec);
+					YouChengHeroIds_.AddEntriesFrom(p1, _repeated_YouChengHeroIds_codec);
 					if (YouChengHeroIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -599,14 +599,14 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 				}
 				else
 				{
-					YouChengHeroIds_.AddEntriesFrom(_1, _repeated_YouChengHeroIds_codec);
+					YouChengHeroIds_.AddEntriesFrom(p1, _repeated_YouChengHeroIds_codec);
 				}
 				break;
 			case 82u:
 				if (ShowReward_ == CommonFields.DefaultRiftShowRewards)
 				{
 					ShowReward_ = CommonFields.TempRiftShowRewards;
-					ShowReward_.AddEntriesFrom(_1, _repeated_ShowReward_codec);
+					ShowReward_.AddEntriesFrom(p1, _repeated_ShowReward_codec);
 					if (ShowReward_.Count != 0)
 					{
 						CommonFields.TempRiftShowRewards = new RepeatedField<RiftShowReward>();
@@ -618,11 +618,11 @@ public sealed class ConfigDataRiftReviewInfo : IMessage<ConfigDataRiftReviewInfo
 				}
 				else
 				{
-					ShowReward_.AddEntriesFrom(_1, _repeated_ShowReward_codec);
+					ShowReward_.AddEntriesFrom(p1, _repeated_ShowReward_codec);
 				}
 				break;
 			case 90u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

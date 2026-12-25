@@ -46,19 +46,19 @@ public class ActorSignCareerCtrl : UIControllerBase
 	[AutoBind("./ShenMoDown/AniState", AutoBindAttribute.InitState.Inactive, false)]
 	public CommonUIStateController m_shenmoDownAniState;
 
-	public static ActorSignCareerCtrl Get(Transform _1)
+	public static ActorSignCareerCtrl Get(Transform p1)
 	{
-		if (null == _1)
+		if (null == p1)
 		{
 			return null;
 		}
 		ActorSignCareerCtrl actorSignCareerCtrl = null;
-		if (_1.childCount > 0)
+		if (p1.childCount > 0)
 		{
-			actorSignCareerCtrl = _1.GetChild(0).GetComponent<ActorSignCareerCtrl>();
+			actorSignCareerCtrl = p1.GetChild(0).GetComponent<ActorSignCareerCtrl>();
 			if (null == actorSignCareerCtrl)
 			{
-				actorSignCareerCtrl = _1.GetComponentInChildren<ActorSignCareerCtrl>();
+				actorSignCareerCtrl = p1.GetComponentInChildren<ActorSignCareerCtrl>();
 			}
 		}
 		if (null != actorSignCareerCtrl)
@@ -70,7 +70,7 @@ public class ActorSignCareerCtrl : UIControllerBase
 		{
 			return null;
 		}
-		Transform transform = GameObjectUtility.CloneGameObject(asset, _1).transform;
+		Transform transform = GameObjectUtility.CloneGameObject(asset, p1).transform;
 		transform.localScale = Vector3.one;
 		RectTransform obj = transform as RectTransform;
 		obj.pivot = new Vector2(0.5f, 0.5f);
@@ -81,33 +81,33 @@ public class ActorSignCareerCtrl : UIControllerBase
 		return GameObjectUtility.AddControllerToGameObject<ActorSignCareerCtrl>(transform.gameObject);
 	}
 
-	public static void SetInfo(BattleActorInfo _1, Transform _1)
+	public static void SetInfo(BattleActorInfo p1, Transform p2)
 	{
-		ActorSignCareerCtrl actorSignCareerCtrl = Get(_1);
-		if (!(null == actorSignCareerCtrl) && _1 != null)
+		ActorSignCareerCtrl actorSignCareerCtrl = Get(p2);
+		if (!(null == actorSignCareerCtrl) && p1 != null)
 		{
-			actorSignCareerCtrl.UpdateInfo(_1.ActorSign, _1.CareerType, _1.BattleActor._0024MIC());
-			actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(_1.ActorSign, GodDemonUIUtil.GetAttackSlotAddSign(_1.BattleActor), GodDemonUIUtil.GetDefenseSlotAddSign(_1.BattleActor));
+			actorSignCareerCtrl.UpdateInfo(p1.ActorSign, p1.CareerType, p1.BattleActor._0024IJC());
+			actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(p1.ActorSign, GodDemonUIUtil.GetAttackSlotAddSign(p1.BattleActor), GodDemonUIUtil.GetDefenseSlotAddSign(p1.BattleActor));
 		}
 	}
 
-	public static void SetInfo(BattleActorChar _1, Transform _1)
+	public static void SetInfo(BattleActorChar p1, Transform p2)
 	{
-		ActorSignCareerCtrl actorSignCareerCtrl = Get(_1);
-		if (!(null == actorSignCareerCtrl) && _1 != null)
+		ActorSignCareerCtrl actorSignCareerCtrl = Get(p2);
+		if (!(null == actorSignCareerCtrl) && p1 != null)
 		{
-			actorSignCareerCtrl.UpdateInfo(_1._0024cFC(), _1._0024eFC(), _1._0024MIC());
-			actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(_1._0024cFC(), GodDemonUIUtil.GetAttackSlotAddSign(_1), GodDemonUIUtil.GetDefenseSlotAddSign(_1));
+			actorSignCareerCtrl.UpdateInfo(p1._0024XgC(), p1._0024ZgC(), p1._0024IJC());
+			actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(p1._0024XgC(), GodDemonUIUtil.GetAttackSlotAddSign(p1), GodDemonUIUtil.GetDefenseSlotAddSign(p1));
 		}
 	}
 
-	public static void SetInfo(int _1, Transform _1)
+	public static void SetInfo(int p1, Transform p2)
 	{
-		ActorSignCareerCtrl actorSignCareerCtrl = Get(_1);
+		ActorSignCareerCtrl actorSignCareerCtrl = Get(p2);
 		if (!(null == actorSignCareerCtrl))
 		{
-			actorSignCareerCtrl.UpdateInfo(_1);
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(_1);
+			actorSignCareerCtrl.UpdateInfo(p1);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(p1);
 			if (configDataCharacterInfo != null)
 			{
 				actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(configDataCharacterInfo.ActorSign, ActorSign.ActorSign_Unknow, ActorSign.ActorSign_Unknow);
@@ -115,103 +115,103 @@ public class ActorSignCareerCtrl : UIControllerBase
 		}
 	}
 
-	public static ActorSignCareerCtrl SetInfo(StaticActor _1, Transform _1)
+	public static ActorSignCareerCtrl SetInfo(StaticActor p1, Transform p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		ActorSignCareerCtrl actorSignCareerCtrl = Get(_1);
+		ActorSignCareerCtrl actorSignCareerCtrl = Get(p2);
 		if (null == actorSignCareerCtrl)
 		{
 			return null;
 		}
-		actorSignCareerCtrl.UpdateInfo(_1._0024MIC());
-		actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(_1._0024cFC(), GodDemonUIUtil.GetAttackSlotAddSign(_1), GodDemonUIUtil.GetDefenseSlotAddSign(_1));
+		actorSignCareerCtrl.UpdateInfo(p1._0024IJC());
+		actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(p1._0024XgC(), GodDemonUIUtil.GetAttackSlotAddSign(p1), GodDemonUIUtil.GetDefenseSlotAddSign(p1));
 		return actorSignCareerCtrl;
 	}
 
-	public static void SetInfo(CharInstanceInfo _1, Transform _1)
+	public static void SetInfo(CharInstanceInfo p1, Transform p2)
 	{
-		ActorSignCareerCtrl actorSignCareerCtrl = Get(_1);
+		ActorSignCareerCtrl actorSignCareerCtrl = Get(p2);
 		if (!(null == actorSignCareerCtrl))
 		{
-			actorSignCareerCtrl.UpdateInfo(_1.m_charId);
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(_1.m_charId);
+			actorSignCareerCtrl.UpdateInfo(p1.m_charId);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(p1.m_charId);
 			if (configDataCharacterInfo != null)
 			{
-				actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(configDataCharacterInfo.ActorSign, GodDemonUIUtil.GetAttackSlotAddSign(_1), GodDemonUIUtil.GetDefenseSlotAddSign(_1));
+				actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(configDataCharacterInfo.ActorSign, GodDemonUIUtil.GetAttackSlotAddSign(p1), GodDemonUIUtil.GetDefenseSlotAddSign(p1));
 			}
 		}
 	}
 
-	public static void SetInfo(CharSimpleInfo _1, Transform _1)
+	public static void SetInfo(CharSimpleInfo p1, Transform p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		ActorSignCareerCtrl actorSignCareerCtrl = Get(_1);
+		ActorSignCareerCtrl actorSignCareerCtrl = Get(p2);
 		if (!(null == actorSignCareerCtrl))
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(_1.CharId);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(p1.CharId);
 			if (configDataCharacterInfo != null)
 			{
-				actorSignCareerCtrl.UpdateInfo(_1.CharId);
-				actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(configDataCharacterInfo.ActorSign, GodDemonUIUtil.GetAttackSlotAddSign(_1), GodDemonUIUtil.GetDefenseSlotAddSign(_1));
+				actorSignCareerCtrl.UpdateInfo(p1.CharId);
+				actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(configDataCharacterInfo.ActorSign, GodDemonUIUtil.GetAttackSlotAddSign(p1), GodDemonUIUtil.GetDefenseSlotAddSign(p1));
 			}
 		}
 	}
 
-	public void SetDark(bool _1)
+	public void SetDark(bool p1)
 	{
-		m_darkState.SetToUIStateExtra(_1 ? "Dark" : "Normal");
-		m_llrEffect.SetActiveSafely(!_1 && CharacterUtil.IsURLCollectionChr(m_charId));
+		m_darkState.SetToUIStateExtra(p1 ? "Dark" : "Normal");
+		m_llrEffect.SetActiveSafely(!p1 && CharacterUtil.IsURLCollectionChr(m_charId));
 	}
 
-	private void UpdateInfo(ActorSign _1, CareerType _1, int _1 = 0, bool _1 = false)
+	private void UpdateInfo(ActorSign p1, CareerType p2, int p3 = 0, bool p4 = false)
 	{
-		m_signIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(_1, _1));
+		m_signIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(p1, p3));
 		if (m_weakComp != null)
 		{
 			m_weakComp.ChangeSprite();
 		}
-		m_careerIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetCareerPath(_1, _1));
-		m_llrEffect.SetActiveSafely(CharacterUtil.IsURLCollectionChr(_1));
-		m_godEffect.SetActiveSafely(_1 == ActorSign.ActorSign_God);
-		m_demonEffect.SetActiveSafely(_1 == ActorSign.ActorSign_Demon);
-		m_charId = _1;
+		m_careerIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetCareerPath(p2, p4));
+		m_llrEffect.SetActiveSafely(CharacterUtil.IsURLCollectionChr(p3));
+		m_godEffect.SetActiveSafely(p1 == ActorSign.ActorSign_God);
+		m_demonEffect.SetActiveSafely(p1 == ActorSign.ActorSign_Demon);
+		m_charId = p3;
 	}
 
-	private void UpdateInfo(int _1)
+	private void UpdateInfo(int p1)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo != null)
 		{
-			UpdateInfo(configDataCharacterInfo.ActorSign, configDataCharacterInfo.Career, _1);
+			UpdateInfo(configDataCharacterInfo.ActorSign, configDataCharacterInfo.Career, p1);
 		}
 	}
 
-	private void UpdateGodDemonSlotAddInfo(ActorSign _1, ActorSign _1, ActorSign _1)
+	private void UpdateGodDemonSlotAddInfo(ActorSign p1, ActorSign p2, ActorSign p3)
 	{
-		bool flag = GodDemonUIUtil.IsGodDemon(_1);
-		bool flag2 = flag && _1 != ActorSign.ActorSign_Unknow;
-		bool flag3 = flag && _1 != ActorSign.ActorSign_Unknow;
+		bool flag = GodDemonUIUtil.IsGodDemon(p1);
+		bool flag2 = flag && p2 != ActorSign.ActorSign_Unknow;
+		bool flag3 = flag && p3 != ActorSign.ActorSign_Unknow;
 		m_shenmoUp.SetActiveSafely(flag2);
 		if (flag2)
 		{
-			m_shenmoUp.SetToUIStateExtra(GetStateName(_1));
+			m_shenmoUp.SetToUIStateExtra(GetStateName(p2));
 		}
 		m_shenmoDown.SetActiveSafely(flag3);
 		if (flag3)
 		{
-			m_shenmoDown.SetToUIStateExtra(GetStateName(_1));
+			m_shenmoDown.SetToUIStateExtra(GetStateName(p3));
 		}
 	}
 
-	private string GetStateName(ActorSign _1)
+	private string GetStateName(ActorSign p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			ActorSign.ActorSign_Fire => "Yan", 
 			ActorSign.ActorSign_Dusk => "You", 

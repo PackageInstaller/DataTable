@@ -56,18 +56,18 @@ public class PlayerInfoHeadPortraitItemUIController : UIControllerBase
 		m_headButton.onClick.AddListener(OnSelectToggleValueChanged);
 	}
 
-	public void UpdateItemInfo(int _1, string _1, bool _1)
+	public void UpdateItemInfo(int p1, string p2, bool p3)
 	{
-		m_headPortraitId = _1;
-		m_headPortraitName = _1;
-		UIUtility.SetSmallHeadIcon(m_headPortraitImage, m_headBgImage, _1);
-		m_redMark.SetActiveSafely(PlayerInfoUtility.IsHeadPortratNew(_1));
-		m_isSelect = _1;
+		m_headPortraitId = p1;
+		m_headPortraitName = p2;
+		UIUtility.SetSmallHeadIcon(m_headPortraitImage, m_headBgImage, p1);
+		m_redMark.SetActiveSafely(PlayerInfoUtility.IsHeadPortratNew(p1));
+		m_isSelect = p3;
 		m_headUIState.SetToUIStateExtra(m_isSelect ? "Select" : "Normal");
-		m_headObj.SetActiveSafely(m_headPortraitId == m_playerContext.GamePlayer._0024WiD());
-		ConfigDataCharacterShowInfo characterShowInfoByHeadIcon = UIUtility.GetCharacterShowInfoByHeadIcon(m_playerContext.GamePlayer._0024wiD(), m_playerContext.GamePlayer._0024XiD());
-		bool flag = characterShowInfoByHeadIcon != null && characterShowInfoByHeadIcon.OwnerCharId == _1;
-		m_showObj.SetActiveSafely(flag);
+		m_headObj.SetActiveSafely(m_headPortraitId == m_playerContext.GamePlayer._0024YjD());
+		ConfigDataCharacterShowInfo characterShowInfoByHeadIcon = UIUtility.GetCharacterShowInfoByHeadIcon(m_playerContext.GamePlayer._0024yjD(), m_playerContext.GamePlayer._0024ZjD());
+		bool p4 = characterShowInfoByHeadIcon != null && characterShowInfoByHeadIcon.OwnerCharId == p1;
+		m_showObj.SetActiveSafely(p4);
 	}
 
 	public void Init()
@@ -79,20 +79,20 @@ public class PlayerInfoHeadPortraitItemUIController : UIControllerBase
 		}
 	}
 
-	public void RegisterItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemClick = _1;
+		m_scrollItemCtrl.EventOnUIItemClick = p1;
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemNeedFill = _1;
+		m_scrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_isSelect = _1;
-		m_selectImage.SetActiveSafely(_1);
+		m_isSelect = p1;
+		m_selectImage.SetActiveSafely(p1);
 	}
 
 	private void OnSelectToggleValueChanged()

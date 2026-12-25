@@ -11964,7 +11964,8 @@
     "FragmentItem_ID": 401140100,
     "BattlePowerRatio": 1026,
     "Skins": [
-      140101
+      140101,
+      140102
     ],
     "DefaultShowId": 140100,
     "RecommendSoul": [
@@ -14887,6 +14888,169 @@
     ],
     "AtlasPriority": 1000,
     "SearchKeyStrKey": "ST:270764"
+  },
+  {
+    "ID": 100203400,
+    "VersionTag": 75,
+    "InitStar": 3,
+    "EquipIds": [
+      322034,
+      332034,
+      342034,
+      352034
+    ],
+    "EquipSuitIds": [
+      30203401,
+      30203402,
+      30203403
+    ],
+    "WeaponId": 312034,
+    "DualDrop": 401012034,
+    "FragmentItem_ID": 401203400,
+    "BattlePowerRatio": 1010,
+    "Skins": [
+      203401
+    ],
+    "DefaultShowId": 203400,
+    "RecommendSoul": [
+      4331007,
+      4332007,
+      4333007,
+      4341007,
+      4342007,
+      4343007,
+      4351007,
+      4352007,
+      4353007,
+      4331028,
+      4332028,
+      4333028,
+      4341028,
+      4342028,
+      4343028,
+      4351028,
+      4352028,
+      4353028,
+      4331032,
+      4332032,
+      4333032,
+      4341032,
+      4342032,
+      4343032,
+      4351032,
+      4352032,
+      4353032,
+      4441007
+    ],
+    "CharacterPropertyQua": [
+      {
+        "PropertyId": 123,
+        "CharPropertyQuality": "CharPropertyQuality_B"
+      },
+      {
+        "PropertyId": 124,
+        "CharPropertyQuality": "CharPropertyQuality_A"
+      },
+      {
+        "PropertyId": 125,
+        "CharPropertyQuality": "CharPropertyQuality_D"
+      },
+      {
+        "PropertyId": 126,
+        "CharPropertyQuality": "CharPropertyQuality_A"
+      },
+      {
+        "PropertyId": 127,
+        "CharPropertyQuality": "CharPropertyQuality_D"
+      },
+      {
+        "PropertyId": 143,
+        "CharPropertyQuality": "CharPropertyQuality_D"
+      }
+    ],
+    "AtlasPriority": 1000
+  },
+  {
+    "ID": 100203600,
+    "VersionTag": 75,
+    "InitStar": 3,
+    "EquipIds": [
+      322036,
+      332036,
+      342036,
+      352036
+    ],
+    "EquipSuitIds": [
+      30203601,
+      30203602,
+      30203603
+    ],
+    "WeaponId": 312036,
+    "DualDrop": 401012036,
+    "FragmentItem_ID": 401203600,
+    "BattlePowerRatio": 1000,
+    "Skins": [
+      203601
+    ],
+    "DefaultShowId": 203600,
+    "RecommendSoul": [
+      4331011,
+      4332011,
+      4333011,
+      4341011,
+      4342011,
+      4343011,
+      4351011,
+      4352011,
+      4353011,
+      4331019,
+      4332019,
+      4333019,
+      4341019,
+      4342019,
+      4343019,
+      4351019,
+      4352019,
+      4353019,
+      4331031,
+      4332031,
+      4333031,
+      4341031,
+      4342031,
+      4343031,
+      4351031,
+      4352031,
+      4353031,
+      4452011,
+      4442011
+    ],
+    "CharacterPropertyQua": [
+      {
+        "PropertyId": 123,
+        "CharPropertyQuality": "CharPropertyQuality_A"
+      },
+      {
+        "PropertyId": 124,
+        "CharPropertyQuality": "CharPropertyQuality_A"
+      },
+      {
+        "PropertyId": 125,
+        "CharPropertyQuality": "CharPropertyQuality_D"
+      },
+      {
+        "PropertyId": 126,
+        "CharPropertyQuality": "CharPropertyQuality_C"
+      },
+      {
+        "PropertyId": 127,
+        "CharPropertyQuality": "CharPropertyQuality_D"
+      },
+      {
+        "PropertyId": 143,
+        "CharPropertyQuality": "CharPropertyQuality_D"
+      }
+    ],
+    "AtlasPriority": 1000
   },
   {
     "ID": 100250000,

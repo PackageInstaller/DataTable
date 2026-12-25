@@ -7,10 +7,10 @@ public class GuildSendInviteAcceptNetWork : NetWorkTaskBase
 {
 	private ulong m_targetGuildId;
 
-	public GuildSendInviteAcceptNetWork(ulong _1)
-		: base(10f, true, false)
+	public GuildSendInviteAcceptNetWork(ulong p1)
+		: base(10f, p2: true, p3: false)
 	{
-		m_targetGuildId = _1;
+		m_targetGuildId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -41,9 +41,9 @@ public class GuildSendInviteAcceptNetWork : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildInviteAcceptAck(int _1)
+	private void OnGuildInviteAcceptAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

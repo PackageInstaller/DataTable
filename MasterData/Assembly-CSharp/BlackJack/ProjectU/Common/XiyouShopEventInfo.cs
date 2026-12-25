@@ -4,36 +4,36 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public class XiyouShopEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.XiyouEventType_Shop)
+public class XiyouShopEventInfo(int p1) : XiyouEventInfo(p1, XiyouEventType.XiyouEventType_Shop)
 {
 	public class ShopItem
 	{
 		[CompilerGenerated]
-		private int _0024PWA;
+		private int _0024lxA;
 
 		[CompilerGenerated]
-		private int _0024qWA;
+		private int _0024LxA;
 
 		[CompilerGenerated]
-		private int _0024QWA;
+		private int _0024mxA;
 
 		[CompilerGenerated]
-		private int _0024rWA;
+		private int _0024MxA;
 
 		[CompilerGenerated]
-		private XiyouRelicInfo _0024RWA;
+		private XiyouRelicInfo _0024nxA;
 
 		public int Id
 		{
 			[CompilerGenerated]
 			get
 			{
-				return _0024PWA;
+				return _0024lxA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024PWA = value;
+				_0024lxA = value;
 			}
 		}
 
@@ -42,12 +42,12 @@ public class XiyouShopEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xiyo
 			[CompilerGenerated]
 			get
 			{
-				return _0024qWA;
+				return _0024LxA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024qWA = value;
+				_0024LxA = value;
 			}
 		}
 
@@ -56,12 +56,12 @@ public class XiyouShopEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xiyo
 			[CompilerGenerated]
 			get
 			{
-				return _0024QWA;
+				return _0024mxA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024QWA = value;
+				_0024mxA = value;
 			}
 		}
 
@@ -70,12 +70,12 @@ public class XiyouShopEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xiyo
 			[CompilerGenerated]
 			get
 			{
-				return _0024rWA;
+				return _0024MxA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024rWA = value;
+				_0024MxA = value;
 			}
 		}
 
@@ -84,12 +84,12 @@ public class XiyouShopEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xiyo
 			[CompilerGenerated]
 			get
 			{
-				return _0024RWA;
+				return _0024nxA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024RWA = value;
+				_0024nxA = value;
 			}
 		}
 	}

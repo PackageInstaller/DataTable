@@ -26,25 +26,25 @@ public class BuddhaLevelBtnUIController : MonoBehaviour
 		Init();
 	}
 
-	public void SetBtnInfo(Action<ConfigDataBuddhaAffixLevelInfo> _1, ConfigDataBuddhaAffixLevelInfo _1, Text _1)
+	public void SetBtnInfo(Action<ConfigDataBuddhaAffixLevelInfo> p1, ConfigDataBuddhaAffixLevelInfo p2, Text p3)
 	{
 		Init();
-		m_levelInfo = _1;
+		m_levelInfo = p2;
 		if (null != m_levelTxt)
 		{
-			m_levelTxt.text = ((_1 != null) ? string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip), _1.Level) : "0");
+			m_levelTxt.text = ((p2 != null) ? string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelTip), p2.Level) : "0");
 		}
-		m_levelBgTxt = _1;
+		m_levelBgTxt = p3;
 		if (null != m_levelBgTxt && null != m_levelTxt)
 		{
 			m_levelBgTxt.text = m_levelTxt.text;
 		}
-		EventOnLevelBtnClick = _1;
+		EventOnLevelBtnClick = p1;
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Select" : "Unselect", false, false);
+		m_stateCtrl.SetToUIStateExtra(p1 ? "Select" : "Unselect", p2: false, p3: false);
 	}
 
 	private void OnClick()

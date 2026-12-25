@@ -8,16 +8,16 @@ public class ActorBufActiveCondStandOnEnclosure : ActorBufActiveCondBase
 
 	private readonly int _0024Mh;
 
-	public ActorBufActiveCondStandOnEnclosure(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondStandOnEnclosure(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024mh = _1.CondParam1;
-		_0024Mh = _1.CondParam2;
+		_0024mh = p1.CondParam1;
+		_0024Mh = p1.CondParam2;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		BattleActorEnclosureBuf battleActorEnclosureBuf = _1._0024El()._0024Wdd();
+		BattleActorEnclosureBuf battleActorEnclosureBuf = p1._0024El()._0024Yed();
 		if (battleActorEnclosureBuf == null)
 		{
 			return false;
@@ -26,18 +26,18 @@ public class ActorBufActiveCondStandOnEnclosure : ActorBufActiveCondBase
 		{
 			return false;
 		}
-		BattleActorChar battleActorChar = _1._0024al();
+		BattleActorChar battleActorChar = p1._0024al();
 		if (_0024mh == 0)
 		{
 			return true;
 		}
 		if (_0024mh == 1)
 		{
-			return BattleTeamTypeRelationship._0024hyA(battleActorChar, battleActorEnclosureBuf);
+			return BattleTeamTypeRelationship._0024bYA(battleActorChar, battleActorEnclosureBuf);
 		}
 		if (_0024mh == 2)
 		{
-			return !BattleTeamTypeRelationship._0024hyA(battleActorChar, battleActorEnclosureBuf);
+			return !BattleTeamTypeRelationship._0024bYA(battleActorChar, battleActorEnclosureBuf);
 		}
 		if (_0024mh == 3)
 		{

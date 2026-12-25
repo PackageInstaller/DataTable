@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ChangePlayerNameTask(string _1) : UITask(typeof(ChangePlayerNameTask).Name)
+public sealed class ChangePlayerNameTask(string p1) : UITask(typeof(ChangePlayerNameTask).Name)
 {
 	private ChangePlayerNameUICtrl m_mainCtrl;
 
@@ -45,10 +45,10 @@ public sealed class ChangePlayerNameTask(string _1) : UITask(typeof(ChangePlayer
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ChangePlayerNameTask StartTask(Action _1)
+	public static ChangePlayerNameTask StartTask(Action p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ChangePlayerNameTask).Name);
-		uIIntentCustom.SetParam("actionOnEnd", _1);
+		uIIntentCustom.SetParam("actionOnEnd", p1);
 		if (!(UIManager.Instance.StartUITask(uIIntentCustom) is ChangePlayerNameTask result))
 		{
 			Debug.LogError("start ChangePlayerNameTask error! ");
@@ -57,11 +57,11 @@ public sealed class ChangePlayerNameTask(string _1) : UITask(typeof(ChangePlayer
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		UnityEngine.Random.InitState((int)(DateTime.Now.Ticks - new DateTime(1970, 1, 1).Ticks));
-		m_actionOnEnd = (_1 as UIIntentCustom).GetClassParam<Action>("actionOnEnd");
-		return base.OnStart(_1, _1);
+		m_actionOnEnd = (p1 as UIIntentCustom).GetClassParam<Action>("actionOnEnd");
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -117,12 +117,12 @@ public sealed class ChangePlayerNameTask(string _1) : UITask(typeof(ChangePlayer
 
 	private void RegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void UnregisterListener()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void OnReconnectPlayerInfoInitEnd()
@@ -133,7 +133,7 @@ public sealed class ChangePlayerNameTask(string _1) : UITask(typeof(ChangePlayer
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: true));
 		}
 	}
 
@@ -141,42 +141,42 @@ public sealed class ChangePlayerNameTask(string _1) : UITask(typeof(ChangePlayer
 	{
 	}
 
-	private void OnRandomNameCb(UIControllerBase _1)
+	private void OnRandomNameCb(UIControllerBase p1)
 	{
 		Singleton<SDKProxy>.Instance.Event(61);
 		RandNameHelper randNameHelper = new RandNameHelper();
 		AudioPlayUtility.PlaySoundIndependently("Play_ui_Generic_chouqian_click");
-		(_1 as ChangePlayerNameUICtrl).m_inputName.text = randNameHelper._0024sf();
+		(p1 as ChangePlayerNameUICtrl).m_inputName.text = randNameHelper._0024sf();
 	}
 
-	private void OnConfirmButtonCb(UIControllerBase _1)
+	private void OnConfirmButtonCb(UIControllerBase p1)
 	{
 		if (IsUIInputEnable)
 		{
-			string text = CommonUtility.FilterEmoji((_1 as ChangePlayerNameUICtrl).m_inputName.text);
-			text = CommonUtility.FilterUnvalidChar(text);
-			if (string.IsNullOrEmpty(text))
+			string p2 = CommonUtility.FilterEmoji((p1 as ChangePlayerNameUICtrl).m_inputName.text);
+			p2 = CommonUtility.FilterUnvalidChar(p2);
+			if (string.IsNullOrEmpty(p2))
 			{
 				CommonUtility.ShowErrorCodeStringInfo(-9);
 			}
-			else if (text.Length > 8)
+			else if (p2.Length > 8)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(-4);
 			}
-			else if (Singleton<SensitiveWordManager>.Instance._0024ldb("", text))
+			else if (Singleton<SensitiveWordManager>.Instance._0024QDb("", p2))
 			{
 				CommonUtility.ShowErrorCodeStringInfo(-7);
 			}
 			else
 			{
-				StartCreateCharacterReq(text);
+				StartCreateCharacterReq(p2);
 			}
 		}
 	}
 
-	public void StartCreateCharacterReq(string _1)
+	public void StartCreateCharacterReq(string p1)
 	{
-		ChangePlayerNameNetTask changePlayerNameNetTask = new ChangePlayerNameNetTask(_1, _1: true);
+		ChangePlayerNameNetTask changePlayerNameNetTask = new ChangePlayerNameNetTask(p1, p2: true);
 		changePlayerNameNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is ChangePlayerNameNetTask changePlayerNameNetTask2)
@@ -184,7 +184,7 @@ public sealed class ChangePlayerNameTask(string _1) : UITask(typeof(ChangePlayer
 				if (changePlayerNameNetTask2.Result != 0)
 				{
 					CommonUtility.ShowErrorCodeStringInfo(changePlayerNameNetTask2.Result);
-					if ((GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024tiD() == changePlayerNameNetTask2.m_playerNewName)
+					if ((GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024vjD() == changePlayerNameNetTask2.m_playerNewName)
 					{
 						Stop();
 						NotifyEnd();

@@ -52,58 +52,58 @@ public class StoreSweepUIController : UIControllerBase
 		m_sweepBtn.AddClickListener(OnSweepBtnClick);
 	}
 
-	public void ShowUI(ConfigDataStoreSweepInfo _1)
+	public void ShowUI(ConfigDataStoreSweepInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_mainState.SetToUIStateExtra("Show");
 			return;
 		}
-		m_sweepCfg = _1;
+		m_sweepCfg = p1;
 		bool flag = true;
-		if (_1.OpenCondition != null && _1.OpenCondition.Count > 0)
+		if (p1.OpenCondition != null && p1.OpenCondition.Count > 0)
 		{
-			flag = GameStaticVar.gamePlayer._0024aPD(_1.OpenCondition, out var _);
+			flag = GameStaticVar.gamePlayer._0024cQD(p1.OpenCondition, out var _);
 		}
 		m_sweepState.SetToUIStateExtra(flag ? "Sweep" : "NotTurneDon");
-		m_sweepEnergyCost.SetTextSafely(_1.UseEnergy);
-		m_sweepUnlockCond.SetActiveSafely(_1: false);
-		m_sweepUnlockCondDesc.SetActiveSafely(_1: false);
-		if (_1.UnlockTip != null)
+		m_sweepEnergyCost.SetTextSafely(p1.UseEnergy);
+		m_sweepUnlockCond.SetActiveSafely(p2: false);
+		m_sweepUnlockCondDesc.SetActiveSafely(p2: false);
+		if (p1.UnlockTip != null)
 		{
-			m_sweepUnlockCond.SetActiveSafely(_1: true);
-			m_sweepUnlockCond.SetTextSafely(_1.UnlockTip.Replace("\\n", "\n"));
+			m_sweepUnlockCond.SetActiveSafely(p2: true);
+			m_sweepUnlockCond.SetTextSafely(p1.UnlockTip.Replace("\\n", "\n"));
 		}
 		List<BagItem> list = new List<BagItem>();
-		CommonLogicUtil.GetDropItems(new List<int> { _1.DropId }, list);
+		CommonLogicUtil.GetDropItems(new List<int> { p1.DropId }, list);
 		m_itemCtrl = m_itemDummy.GetComponentInChildren<CommonItemIconUIController>();
 		if (list.Count > 0)
 		{
 			if (m_itemCtrl == null)
 			{
-				CommonItemIconUIController.CreateItemIcon(m_itemDummy.transform, list.FirstOrDefault(), true, true);
+				CommonItemIconUIController.CreateItemIcon(m_itemDummy.transform, list.FirstOrDefault(), p3: true, p4: true);
 			}
 			else
 			{
-				m_itemCtrl.SetActiveSafely(_1: true);
+				m_itemCtrl.SetActiveSafely(p2: true);
 				m_itemCtrl.SetItemInfo(list.get_Item(0));
 				m_itemCtrl.RegisterDefaultItemClick();
 			}
 		}
 		else if (m_itemCtrl != null)
 		{
-			m_itemCtrl.SetActiveSafely(_1: false);
+			m_itemCtrl.SetActiveSafely(p2: false);
 		}
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

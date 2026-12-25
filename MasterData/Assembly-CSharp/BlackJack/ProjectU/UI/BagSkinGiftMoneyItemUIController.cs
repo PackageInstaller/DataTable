@@ -41,32 +41,32 @@ public sealed class BagSkinGiftMoneyItemUIController : UIControllerBase
 
 	public event Action<BagSkinGiftMoneyItemUIController> EventOnWatchClick;
 
-	public void ShowView(BagItem _1)
+	public void ShowView(BagItem p1)
 	{
-		m_bagItem = _1;
+		m_bagItem = p1;
 		IsSkillEffectItem = false;
 		m_skillEffectConf = null;
-		m_watchButton.SetActiveSafely(_1: false);
+		m_watchButton.SetActiveSafely(p2: false);
 		IsSelect = false;
 		if ((bool)m_selectImage2)
 		{
-			m_selectImage2.SetActiveSafely(_1: false);
+			m_selectImage2.SetActiveSafely(p2: false);
 		}
 		ShowInternal();
 	}
 
-	public void ShowSkillEffectView(BagItem _1, ConfigDataCharacterSkillEffectInfo _1)
+	public void ShowSkillEffectView(BagItem p1, ConfigDataCharacterSkillEffectInfo p2)
 	{
-		m_bagItem = _1;
+		m_bagItem = p1;
 		IsSkillEffectItem = true;
-		m_skillEffectConf = _1;
+		m_skillEffectConf = p2;
 		IsSelect = false;
 		if ((bool)m_selectImage2)
 		{
-			m_selectImage2.SetActiveSafely(_1: false);
+			m_selectImage2.SetActiveSafely(p2: false);
 		}
 		ShowInternal();
-		m_watchButton.SetActiveSafely(_1: true);
+		m_watchButton.SetActiveSafely(p2: true);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -82,12 +82,12 @@ public sealed class BagSkinGiftMoneyItemUIController : UIControllerBase
 		UIUtility.SetItemIcon(m_image, m_bagItem.m_itemId, m_bagItem.m_type);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		IsSelect = _1;
+		IsSelect = p1;
 		if ((bool)m_selectImage2)
 		{
-			m_selectImage2.SetActiveSafely(_1);
+			m_selectImage2.SetActiveSafely(p1);
 		}
 	}
 

@@ -6,10 +6,10 @@ public class CustomizedCharEquipScrollReqNetTask : PeakArenaNetTaskBase<Customiz
 
 	public long scrollInstanceId { get; private set; }
 
-	public CustomizedCharEquipScrollReqNetTask(int _1, long _1)
+	public CustomizedCharEquipScrollReqNetTask(int p1, long p2)
 	{
-		charId = _1;
-		scrollInstanceId = _1;
+		charId = p1;
+		scrollInstanceId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,11 +29,11 @@ public class CustomizedCharEquipScrollReqNetTask : PeakArenaNetTaskBase<Customiz
 		m_playerContext.EventOnCustomizedCharEquipScrollAck -= OnReqCustomizedCharEquipScrollAck;
 	}
 
-	private void OnReqCustomizedCharEquipScrollAck(int _1, int _1, long _1)
+	private void OnReqCustomizedCharEquipScrollAck(int p1, int p2, long p3)
 	{
-		if (_1 == charId && _1 == scrollInstanceId)
+		if (p2 == charId && p3 == scrollInstanceId)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

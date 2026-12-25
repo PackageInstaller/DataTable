@@ -40,56 +40,56 @@ public class OPATRiftChallengeMissionItemUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemDummy, false, false);
+		m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemDummy, p2: false, p3: false);
 		m_clickBtn.onClick.AddListener(() =>
 		{
 			OnItemClick(this);
 		});
 	}
 
-	public void UpdateInfo(ILBOperationalActivityBase _1, EmbedMissionInfoForClient _1, ActivityParam _1)
+	public void UpdateInfo(ILBOperationalActivityBase p1, EmbedMissionInfoForClient p2, ActivityParam p3)
 	{
-		if (_1 == null || _1 == null || _1 == null)
+		if (p1 == null || p3 == null || p2 == null)
 		{
 			Debug.LogError("UpdateInfo: info or missionCnf or missionInfo is null");
 			return;
 		}
-		m_itemMissionCnf = _1;
-		m_missionInfo = _1;
-		int num = _1._0024QIe().OperationalActivityParms.IndexOf(_1);
-		if (num < 0 || num >= _1._0024QIe().Reward.Count)
+		m_itemMissionCnf = p3;
+		m_missionInfo = p2;
+		int num = p1._0024Fke().OperationalActivityParms.IndexOf(p3);
+		if (num < 0 || num >= p1._0024Fke().Reward.Count)
 		{
-			Debug.LogError("UpdateInfo: index out of range, index=" + num + ", count=" + _1._0024QIe().Reward.Count);
+			Debug.LogError("UpdateInfo: index out of range, index=" + num + ", count=" + p1._0024Fke().Reward.Count);
 			return;
 		}
-		int num2 = _1._0024QIe().Reward.get_Item(num);
-		CommonLogicUtil.ConvertDropIdToBagItemBase(num2, out var _2);
-		if (_2 == null || _2.Count < 1)
+		int p4 = p1._0024Fke().Reward.get_Item(num);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p4, out var p5);
+		if (p5 == null || p5.Count < 1)
 		{
-			Debug.LogError("UpdateInfo: bagItems is null or empty, dropId=" + num2);
+			Debug.LogError("UpdateInfo: bagItems is null or empty, dropId=" + p4);
 			return;
 		}
-		m_bagItem = _2.get_Item(0);
+		m_bagItem = p5.get_Item(0);
 		if (null != m_itemCtrl)
 		{
-			m_itemCtrl.SetItemInfo(m_bagItem, _1: false, CharacterDetailDataType.Normal);
+			m_itemCtrl.SetItemInfo(m_bagItem, p2: false);
 		}
 		m_rewardNumTxt.text = m_bagItem.m_count.ToString();
-		m_progressTxt.text = _1.MaxProgress.ToString();
+		m_progressTxt.text = p2.MaxProgress.ToString();
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
-		if (_1.Status == OperationalActivityMissionStatus.Completed)
+		string p6;
+		if (p2.Status == OperationalActivityMissionStatus.Completed)
 		{
-			text = "HighLight";
+			p6 = "HighLight";
 		}
 		else
 		{
-			text = ((_1.Status == OperationalActivityMissionStatus.GetReward) ? "Got" : "Normal");
+			p6 = ((p2.Status == OperationalActivityMissionStatus.GetReward) ? "Got" : "Normal");
 		}
-		stateCtrl.SetToUIStateExtra(text);
+		stateCtrl.SetToUIStateExtra(p6);
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
 		if (m_missionInfo.Status == OperationalActivityMissionStatus.Completed)
 		{

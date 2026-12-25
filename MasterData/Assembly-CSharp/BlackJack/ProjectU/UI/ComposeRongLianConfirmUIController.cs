@@ -51,16 +51,16 @@ public class ComposeRongLianConfirmUIController : UIControllerBase
 	[AutoBind("./Detail/UnderGroup/ItemGroup/ItemDummy", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_getItemDummy;
 
-	public void ShowView(Dictionary<BagItem, int> _1)
+	public void ShowView(Dictionary<BagItem, int> p1)
 	{
-		m_selectBagItems = _1;
+		m_selectBagItems = p1;
 		m_stateCtrl.SetToUIStateExtra("Show");
 		ShowList();
 	}
 
 	public void Hide()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -70,17 +70,17 @@ public class ComposeRongLianConfirmUIController : UIControllerBase
 		m_confirmButton.onClick.AddListener(OnConfirm);
 		m_selItemPools.Setup(m_itemDummy.gameObject, m_content);
 		m_pool.Setup(m_getItemDummy.gameObject, m_getItemGroup);
-		m_itemDummy.SetActiveSafely(_1: false);
-		m_getItemDummy.SetActiveSafely(_1: false);
+		m_itemDummy.SetActiveSafely(p2: false);
+		m_getItemDummy.SetActiveSafely(p2: false);
 	}
 
 	private void ShowList()
 	{
-		int  = 0;
+		int p = 0;
 		m_finalItems.Clear();
-		ComposeUtils.GetComposeItems(m_selectBagItems, m_finalItems, ref , ref );
+		ComposeUtils.GetComposeItems(m_selectBagItems, m_finalItems, ref p, ref p);
 		ShowReward();
-		m_countText.text = m_selectBagItems.Count + "/" + ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DeComposeMaxNum);
+		m_countText.text = m_selectBagItems.Count + "/" + ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_DeComposeMaxNum);
 	}
 
 	private void ShowReward()
@@ -88,14 +88,14 @@ public class ComposeRongLianConfirmUIController : UIControllerBase
 		m_pool.Deactive();
 		foreach (BagItem finalItem in m_finalItems)
 		{
-			bool  = false;
-			m_pool.Allocate(out ).SetItemInfo(finalItem);
+			bool p = false;
+			m_pool.Allocate(out p).SetItemInfo(finalItem);
 		}
 		m_selItemPools.Deactive();
 		foreach (KeyValuePair<BagItem, int> selectBagItem in m_selectBagItems)
 		{
-			bool _2 = false;
-			m_selItemPools.Allocate(out _2).SetItemInfo(selectBagItem.Key, _1: false);
+			bool p2 = false;
+			m_selItemPools.Allocate(out p2).SetItemInfo(selectBagItem.Key, p2: false);
 		}
 	}
 

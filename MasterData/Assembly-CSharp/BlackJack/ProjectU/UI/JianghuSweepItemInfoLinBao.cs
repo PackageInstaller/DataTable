@@ -14,9 +14,9 @@ public class JianghuSweepItemInfoLinBao : JianghuSweepItemInfo
 
 	public new virtual CliqueChallengeCliqueType CliqueType => CliqueChallengeCliqueType.CliqueChallengeCliqueType_Unknow;
 
-	public JianghuSweepItemInfoLinBao(int _1)
+	public JianghuSweepItemInfoLinBao(int p1)
 	{
-		m_id = _1;
+		m_id = p1;
 		ConfigDataCliqueChallengeLinBaoMatCollectInfo configDataCliqueChallengeLinBaoMatCollectInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLinBaoMatCollectInfo(m_id);
 		List<ItemInfo> list = new List<ItemInfo>();
 		UIUtility.AddItemInfoToListByDropGroup(configDataCliqueChallengeLinBaoMatCollectInfo.MatDropId, list);

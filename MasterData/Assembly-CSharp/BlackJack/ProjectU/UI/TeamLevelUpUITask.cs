@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class TeamLevelUpUITask(string _1) : UITask(typeof(TeamLevelUpUITask).Name)
+public sealed class TeamLevelUpUITask(string p1) : UITask(typeof(TeamLevelUpUITask).Name)
 {
 	private TeamLevelUpUIController m_mainCtrl;
 
@@ -37,8 +37,8 @@ public sealed class TeamLevelUpUITask(string _1) : UITask(typeof(TeamLevelUpUITa
 
 	public static TeamLevelUpUITask StartUITask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(TeamLevelUpUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is TeamLevelUpUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(TeamLevelUpUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is TeamLevelUpUITask result))
 		{
 			Debug.LogError("start TeamLevelUpUITask error! ");
 			return null;
@@ -46,9 +46,9 @@ public sealed class TeamLevelUpUITask(string _1) : UITask(typeof(TeamLevelUpUITa
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -61,9 +61,9 @@ public sealed class TeamLevelUpUITask(string _1) : UITask(typeof(TeamLevelUpUITa
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -119,9 +119,9 @@ public sealed class TeamLevelUpUITask(string _1) : UITask(typeof(TeamLevelUpUITa
 	{
 	}
 
-	private void OnQuitCb(UIControllerBase _1)
+	private void OnQuitCb(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

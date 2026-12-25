@@ -124,7 +124,7 @@ public sealed class ConfigDataCareerShowInfo : IMessage<ConfigDataCareerShowInfo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCareerShowInfo()
@@ -132,16 +132,16 @@ public sealed class ConfigDataCareerShowInfo : IMessage<ConfigDataCareerShowInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCareerShowInfo(ConfigDataCareerShowInfo _1)
+	public ConfigDataCareerShowInfo(ConfigDataCareerShowInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Career_ = _1.Career_;
-		CareerImg_ = _1.CareerImg_;
-		CareerSmallImg_ = _1.CareerSmallImg_;
-		IsMelee_ = _1.IsMelee_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Career_ = p1.Career_;
+		CareerImg_ = p1.CareerImg_;
+		CareerSmallImg_ = p1.CareerSmallImg_;
+		IsMelee_ = p1.IsMelee_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,47 +151,47 @@ public sealed class ConfigDataCareerShowInfo : IMessage<ConfigDataCareerShowInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCareerShowInfo);
+		return Equals(p1 as ConfigDataCareerShowInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCareerShowInfo _1)
+	public bool Equals(ConfigDataCareerShowInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Career != _1.Career)
+		if (Career != p1.Career)
 		{
 			return false;
 		}
-		if (CareerImg != _1.CareerImg)
+		if (CareerImg != p1.CareerImg)
 		{
 			return false;
 		}
-		if (CareerSmallImg != _1.CareerSmallImg)
+		if (CareerSmallImg != p1.CareerSmallImg)
 		{
 			return false;
 		}
-		if (IsMelee != _1.IsMelee)
+		if (IsMelee != p1.IsMelee)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -236,41 +236,41 @@ public sealed class ConfigDataCareerShowInfo : IMessage<ConfigDataCareerShowInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Career != CareerType.CareerType_Swordsman)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Career);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Career);
 		}
 		if (CareerImg.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(CareerImg);
+			p1.WriteRawTag(34);
+			p1.WriteString(CareerImg);
 		}
 		if (CareerSmallImg.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(CareerSmallImg);
+			p1.WriteRawTag(42);
+			p1.WriteString(CareerSmallImg);
 		}
 		if (IsMelee)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsMelee);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsMelee);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -310,66 +310,66 @@ public sealed class ConfigDataCareerShowInfo : IMessage<ConfigDataCareerShowInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCareerShowInfo _1)
+	public void MergeFrom(ConfigDataCareerShowInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Career != CareerType.CareerType_Swordsman)
+			if (p1.Career != CareerType.CareerType_Swordsman)
 			{
-				Career = _1.Career;
+				Career = p1.Career;
 			}
-			if (_1.CareerImg.Length != 0)
+			if (p1.CareerImg.Length != 0)
 			{
-				CareerImg = _1.CareerImg;
+				CareerImg = p1.CareerImg;
 			}
-			if (_1.CareerSmallImg.Length != 0)
+			if (p1.CareerSmallImg.Length != 0)
 			{
-				CareerSmallImg = _1.CareerSmallImg;
+				CareerSmallImg = p1.CareerSmallImg;
 			}
-			if (_1.IsMelee)
+			if (p1.IsMelee)
 			{
-				IsMelee = _1.IsMelee;
+				IsMelee = p1.IsMelee;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Career_ = (CareerType)_1.ReadEnum();
+				Career_ = (CareerType)p1.ReadEnum();
 				break;
 			case 34u:
-				CareerImg = string.Intern(_1.ReadString());
+				CareerImg = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				CareerSmallImg = string.Intern(_1.ReadString());
+				CareerSmallImg = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				IsMelee = _1.ReadBool();
+				IsMelee = p1.ReadBool();
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

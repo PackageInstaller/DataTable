@@ -6,55 +6,55 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerGDTribulation : IGamePlayerGDTribulationBase
 {
-	void _0024qWd(int _1, int _1, int _1, List<BagItem> _1);
+	void _0024sXd(int p1, int p2, int p3, List<BagItem> p4);
 
-	void _0024QWd(int _1, int _1, List<int> _1, List<BagItem> _1, BattleRecord _1, BattleResultStatInfo _1);
+	void _0024SXd(int p1, int p2, List<int> p3, List<BagItem> p4, BattleRecord p5, BattleResultStatInfo p6);
 
-	void _0024rWd(int _1, int _1, int _1);
+	void _0024tXd(int p1, int p2, int p3);
 
-	void _0024RWd(int _1, int _1, int _1, List<BagItem> _1);
+	void _0024TXd(int p1, int p2, int p3, List<BagItem> p4);
 
-	void _0024sWd(int _1, int _1, List<BagItem> _1);
+	void _0024uXd(int p1, int p2, List<BagItem> p3);
 
-	void _0024SWd(int _1, int _1);
+	void _0024UXd(int p1, int p2);
 
-	void _0024tWd(int _1, int _1, int _1);
+	void _0024vXd(int p1, int p2, int p3);
 
-	void _0024TWd(int _1, int _1);
+	void _0024VXd(int p1, int p2);
 
-	void _0024uWd(int _1, int _1);
+	void _0024wXd(int p1, int p2);
 
-	void _0024UWd(int _1, int _1, int _1, bool _1);
+	void _0024WXd(int p1, int p2, int p3, bool p4);
 
-	void _0024vWd(int _1, int _1, int _1, bool _1, List<int> _1);
+	void _0024xXd(int p1, int p2, int p3, bool p4, List<int> p5);
 
-	void _0024VWd(int _1, int _1, List<int> _1);
+	void _0024XXd(int p1, int p2, List<int> p3);
 
-	void _0024wWd(int _1, List<BagItem> _1);
+	void _0024yXd(int p1, List<BagItem> p2);
 
-	void _0024WWd(int _1, int _1);
+	void _0024YXd(int p1, int p2);
 
-	GDTribulationEntryInfo _0024xWd(int _1);
+	GDTribulationEntryInfo _0024zXd(int p1);
 
-	GDTribulationEntryInfo _0024XWd();
+	GDTribulationEntryInfo _0024ZXd();
 
-	GDTribulationEntryInfo _0024yWd(int _1);
+	GDTribulationEntryInfo _0024ayd(int p1);
 
-	GDTribulationLevelInfo _0024YWd(int _1, int _1);
+	GDTribulationLevelInfo _0024Ayd(int p1, int p2);
 
-	int _0024zWd();
+	int _0024byd();
 
-	int _0024ZWd();
+	int _0024Byd();
 
-	int _0024axd();
+	int _0024cyd();
 
-	bool _0024Axd(int _1, out int _1, out int _1, out Dictionary<int, int> _1);
+	bool _0024Cyd(int p1, out int p2, out int p3, out Dictionary<int, int> p4);
 
-	int _0024Cxd(GDTribulationEntryInfo _1, GDTribulationFabaoStrengthType _1);
+	int _0024Eyd(GDTribulationEntryInfo p1, GDTribulationFabaoStrengthType p2);
 
-	void _0024bxd(PlayerTeamBattleFormationInfo _1, ConfigDataBattleSceneInfo _1);
+	void _0024dyd(PlayerTeamBattleFormationInfo p1, ConfigDataBattleSceneInfo p2);
 
-	bool _0024Bxd(ConfigDataBattleSceneInfo _1, out int _1, out Grid2D _1);
+	bool _0024Dyd(ConfigDataBattleSceneInfo p1, out int p2, out Grid2D p3);
 
-	bool _0024cxd(int _1);
+	bool _0024eyd(int p1);
 }

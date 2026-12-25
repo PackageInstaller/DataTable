@@ -4,21 +4,21 @@ namespace BlackJack.ConfigData;
 
 public class ItemExchangeInfoEqualComparer : IEqualityComparer<ItemExchangeInfo>
 {
-	public bool Equals(ItemExchangeInfo _1, ItemExchangeInfo _1)
+	public bool Equals(ItemExchangeInfo p1, ItemExchangeInfo p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return false;
 		}
-		if (_1.ItemType == _1.ItemType)
+		if (p1.ItemType == p2.ItemType)
 		{
-			return _1.ItemId == _1.ItemId;
+			return p1.ItemId == p2.ItemId;
 		}
 		return false;
 	}
 
-	public int GetHashCode(ItemExchangeInfo _1)
+	public int GetHashCode(ItemExchangeInfo p1)
 	{
-		return $"{_1.ItemType}{_1.ItemId}".GetHashCode();
+		return $"{p1.ItemType}{p1.ItemId}".GetHashCode();
 	}
 }

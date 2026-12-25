@@ -20,7 +20,7 @@ public sealed class ConfigDataGDTribulationTreasureInfo : IMessage<ConfigDataGDT
 
 	public const int LimitCareersFieldNumber = 3;
 
-	private static readonly FieldCodec<CareerType> _repeated_LimitCareers_codec = FieldCodec.ForEnum(26u, (CareerType result) => (int)result, (int result) => (CareerType)result);
+	private static readonly FieldCodec<CareerType> _repeated_LimitCareers_codec = FieldCodec.ForEnum(26u, (CareerType p1) => (int)p1, (int p1) => (CareerType)p1);
 
 	private RepeatedField<CareerType> LimitCareers_ = CommonFields.DefaultCareerTypes;
 
@@ -181,7 +181,7 @@ public sealed class ConfigDataGDTribulationTreasureInfo : IMessage<ConfigDataGDT
 		}
 	}
 
-	public string TreasureName => ConfigDataUtils._0024MGb(TreasureNameStrKey);
+	public string TreasureName => ConfigDataUtils._0024Shb(TreasureNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TreasureDescStrKey
@@ -196,7 +196,7 @@ public sealed class ConfigDataGDTribulationTreasureInfo : IMessage<ConfigDataGDT
 		}
 	}
 
-	public string TreasureDesc => ConfigDataUtils._0024MGb(TreasureDescStrKey);
+	public string TreasureDesc => ConfigDataUtils._0024Shb(TreasureDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulationTreasureInfo()
@@ -204,21 +204,21 @@ public sealed class ConfigDataGDTribulationTreasureInfo : IMessage<ConfigDataGDT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGDTribulationTreasureInfo(ConfigDataGDTribulationTreasureInfo _1)
+	public ConfigDataGDTribulationTreasureInfo(ConfigDataGDTribulationTreasureInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LimitCareers_ = _1.LimitCareers_.Clone();
-		LimitAchievementIds_ = _1.LimitAchievementIds_.Clone();
-		LimitLevelId_ = _1.LimitLevelId_;
-		EquipNeedSp_ = _1.EquipNeedSp_;
-		EffectType_ = _1.EffectType_;
-		BuffId_ = _1.BuffId_;
-		Day_ = _1.Day_;
-		Icon_ = _1.Icon_;
-		TreasureNameStrKey_ = _1.TreasureNameStrKey_;
-		TreasureDescStrKey_ = _1.TreasureDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LimitCareers_ = p1.LimitCareers_.Clone();
+		LimitAchievementIds_ = p1.LimitAchievementIds_.Clone();
+		LimitLevelId_ = p1.LimitLevelId_;
+		EquipNeedSp_ = p1.EquipNeedSp_;
+		EffectType_ = p1.EffectType_;
+		BuffId_ = p1.BuffId_;
+		Day_ = p1.Day_;
+		Icon_ = p1.Icon_;
+		TreasureNameStrKey_ = p1.TreasureNameStrKey_;
+		TreasureDescStrKey_ = p1.TreasureDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -228,67 +228,67 @@ public sealed class ConfigDataGDTribulationTreasureInfo : IMessage<ConfigDataGDT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGDTribulationTreasureInfo);
+		return Equals(p1 as ConfigDataGDTribulationTreasureInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGDTribulationTreasureInfo _1)
+	public bool Equals(ConfigDataGDTribulationTreasureInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!LimitCareers_.Equals(_1.LimitCareers_))
+		if (!LimitCareers_.Equals(p1.LimitCareers_))
 		{
 			return false;
 		}
-		if (!LimitAchievementIds_.Equals(_1.LimitAchievementIds_))
+		if (!LimitAchievementIds_.Equals(p1.LimitAchievementIds_))
 		{
 			return false;
 		}
-		if (LimitLevelId != _1.LimitLevelId)
+		if (LimitLevelId != p1.LimitLevelId)
 		{
 			return false;
 		}
-		if (EquipNeedSp != _1.EquipNeedSp)
+		if (EquipNeedSp != p1.EquipNeedSp)
 		{
 			return false;
 		}
-		if (EffectType != _1.EffectType)
+		if (EffectType != p1.EffectType)
 		{
 			return false;
 		}
-		if (BuffId != _1.BuffId)
+		if (BuffId != p1.BuffId)
 		{
 			return false;
 		}
-		if (Day != _1.Day)
+		if (Day != p1.Day)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (TreasureNameStrKey != _1.TreasureNameStrKey)
+		if (TreasureNameStrKey != p1.TreasureNameStrKey)
 		{
 			return false;
 		}
-		if (TreasureDescStrKey != _1.TreasureDescStrKey)
+		if (TreasureDescStrKey != p1.TreasureDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -347,58 +347,58 @@ public sealed class ConfigDataGDTribulationTreasureInfo : IMessage<ConfigDataGDT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		LimitCareers_.WriteTo(_1, _repeated_LimitCareers_codec);
-		LimitAchievementIds_.WriteTo(_1, _repeated_LimitAchievementIds_codec);
+		LimitCareers_.WriteTo(p1, _repeated_LimitCareers_codec);
+		LimitAchievementIds_.WriteTo(p1, _repeated_LimitAchievementIds_codec);
 		if (LimitLevelId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(LimitLevelId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(LimitLevelId);
 		}
 		if (EquipNeedSp != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(EquipNeedSp);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(EquipNeedSp);
 		}
 		if (EffectType != GDTribulationTreasureEffectType.GDTribulationTreasureEffectType_Unknow)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteEnum((int)EffectType);
+			p1.WriteRawTag(56);
+			p1.WriteEnum((int)EffectType);
 		}
 		if (BuffId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BuffId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BuffId);
 		}
 		if (Day != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(Day);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(Day);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(82);
+			p1.WriteString(Icon);
 		}
 		if (TreasureNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(TreasureNameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(TreasureNameStrKey);
 		}
 		if (TreasureDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(TreasureDescStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(TreasureDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -452,20 +452,20 @@ public sealed class ConfigDataGDTribulationTreasureInfo : IMessage<ConfigDataGDT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGDTribulationTreasureInfo _1)
+	public void MergeFrom(ConfigDataGDTribulationTreasureInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (LimitCareers_ == CommonFields.DefaultCareerTypes)
 		{
 			LimitCareers_ = CommonFields.TempCareerTypes;
-			LimitCareers_.Add(_1.LimitCareers_);
+			LimitCareers_.Add(p1.LimitCareers_);
 			if (LimitCareers_.Count != 0)
 			{
 				CommonFields.TempCareerTypes = new RepeatedField<CareerType>();
@@ -477,12 +477,12 @@ public sealed class ConfigDataGDTribulationTreasureInfo : IMessage<ConfigDataGDT
 		}
 		else
 		{
-			LimitCareers_.Add(_1.LimitCareers_);
+			LimitCareers_.Add(p1.LimitCareers_);
 		}
 		if (LimitAchievementIds_ == CommonFields.DefaultInts)
 		{
 			LimitAchievementIds_ = CommonFields.TempInts;
-			LimitAchievementIds_.Add(_1.LimitAchievementIds_);
+			LimitAchievementIds_.Add(p1.LimitAchievementIds_);
 			if (LimitAchievementIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -494,63 +494,63 @@ public sealed class ConfigDataGDTribulationTreasureInfo : IMessage<ConfigDataGDT
 		}
 		else
 		{
-			LimitAchievementIds_.Add(_1.LimitAchievementIds_);
+			LimitAchievementIds_.Add(p1.LimitAchievementIds_);
 		}
-		if (_1.LimitLevelId != 0)
+		if (p1.LimitLevelId != 0)
 		{
-			LimitLevelId = _1.LimitLevelId;
+			LimitLevelId = p1.LimitLevelId;
 		}
-		if (_1.EquipNeedSp != 0)
+		if (p1.EquipNeedSp != 0)
 		{
-			EquipNeedSp = _1.EquipNeedSp;
+			EquipNeedSp = p1.EquipNeedSp;
 		}
-		if (_1.EffectType != GDTribulationTreasureEffectType.GDTribulationTreasureEffectType_Unknow)
+		if (p1.EffectType != GDTribulationTreasureEffectType.GDTribulationTreasureEffectType_Unknow)
 		{
-			EffectType = _1.EffectType;
+			EffectType = p1.EffectType;
 		}
-		if (_1.BuffId != 0)
+		if (p1.BuffId != 0)
 		{
-			BuffId = _1.BuffId;
+			BuffId = p1.BuffId;
 		}
-		if (_1.Day != 0)
+		if (p1.Day != 0)
 		{
-			Day = _1.Day;
+			Day = p1.Day;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.TreasureNameStrKey.Length != 0)
+		if (p1.TreasureNameStrKey.Length != 0)
 		{
-			TreasureNameStrKey = _1.TreasureNameStrKey;
+			TreasureNameStrKey = p1.TreasureNameStrKey;
 		}
-		if (_1.TreasureDescStrKey.Length != 0)
+		if (p1.TreasureDescStrKey.Length != 0)
 		{
-			TreasureDescStrKey = _1.TreasureDescStrKey;
+			TreasureDescStrKey = p1.TreasureDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (LimitCareers_ == CommonFields.DefaultCareerTypes)
 				{
 					LimitCareers_ = CommonFields.TempCareerTypes;
-					LimitCareers_.AddEntriesFrom(_1, _repeated_LimitCareers_codec);
+					LimitCareers_.AddEntriesFrom(p1, _repeated_LimitCareers_codec);
 					if (LimitCareers_.Count != 0)
 					{
 						CommonFields.TempCareerTypes = new RepeatedField<CareerType>();
@@ -562,7 +562,7 @@ public sealed class ConfigDataGDTribulationTreasureInfo : IMessage<ConfigDataGDT
 				}
 				else
 				{
-					LimitCareers_.AddEntriesFrom(_1, _repeated_LimitCareers_codec);
+					LimitCareers_.AddEntriesFrom(p1, _repeated_LimitCareers_codec);
 				}
 				break;
 			case 32u:
@@ -570,7 +570,7 @@ public sealed class ConfigDataGDTribulationTreasureInfo : IMessage<ConfigDataGDT
 				if (LimitAchievementIds_ == CommonFields.DefaultInts)
 				{
 					LimitAchievementIds_ = CommonFields.TempInts;
-					LimitAchievementIds_.AddEntriesFrom(_1, _repeated_LimitAchievementIds_codec);
+					LimitAchievementIds_.AddEntriesFrom(p1, _repeated_LimitAchievementIds_codec);
 					if (LimitAchievementIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -582,32 +582,32 @@ public sealed class ConfigDataGDTribulationTreasureInfo : IMessage<ConfigDataGDT
 				}
 				else
 				{
-					LimitAchievementIds_.AddEntriesFrom(_1, _repeated_LimitAchievementIds_codec);
+					LimitAchievementIds_.AddEntriesFrom(p1, _repeated_LimitAchievementIds_codec);
 				}
 				break;
 			case 40u:
-				LimitLevelId = _1.ReadInt32();
+				LimitLevelId = p1.ReadInt32();
 				break;
 			case 48u:
-				EquipNeedSp = _1.ReadInt32();
+				EquipNeedSp = p1.ReadInt32();
 				break;
 			case 56u:
-				EffectType_ = (GDTribulationTreasureEffectType)_1.ReadEnum();
+				EffectType_ = (GDTribulationTreasureEffectType)p1.ReadEnum();
 				break;
 			case 64u:
-				BuffId = _1.ReadInt32();
+				BuffId = p1.ReadInt32();
 				break;
 			case 72u:
-				Day = _1.ReadInt32();
+				Day = p1.ReadInt32();
 				break;
 			case 82u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				TreasureNameStrKey = string.Intern(_1.ReadString());
+				TreasureNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				TreasureDescStrKey = string.Intern(_1.ReadString());
+				TreasureDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

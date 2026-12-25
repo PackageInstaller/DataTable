@@ -19,10 +19,10 @@ public class SouShenSelectCardNetTask : NetWorkTaskBase<SouShenSelectCardNetTask
 
 	public int DecomposeItemNum { get; private set; }
 
-	public SouShenSelectCardNetTask(int _1, int _1 = 1)
+	public SouShenSelectCardNetTask(int p1, int p2 = 1)
 	{
-		m_cardPoolId = _1;
-		m_drawCount = _1;
+		m_cardPoolId = p1;
+		m_drawCount = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -42,14 +42,14 @@ public class SouShenSelectCardNetTask : NetWorkTaskBase<SouShenSelectCardNetTask
 		m_playerContext.EventOnSouShenSouShenSelectCardAck -= OnAck;
 	}
 
-	private void OnAck(int _1, SouShenCardPoolInfo _1, int _1, List<int> _1, List<int> _1, int _1)
+	private void OnAck(int p1, SouShenCardPoolInfo p2, int p3, List<int> p4, List<int> p5, int p6)
 	{
-		Result = _1;
-		PoolInfo = _1;
-		CardNum = _1;
-		CardIds = _1;
-		DecomposeCardIds = _1;
-		DecomposeItemNum = _1;
+		Result = p1;
+		PoolInfo = p2;
+		CardNum = p3;
+		CardIds = p4;
+		DecomposeCardIds = p5;
+		DecomposeItemNum = p6;
 		OnTransactionComplete();
 	}
 }

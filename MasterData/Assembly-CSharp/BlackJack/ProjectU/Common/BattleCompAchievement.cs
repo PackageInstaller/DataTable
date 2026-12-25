@@ -9,317 +9,317 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompAchievement : BattleCompBase, IBattleCompAchievement, IBattleCompBase, IBattleEventProcessor
 {
-	private IBattleCompActorContainer _0024PU;
+	private IBattleCompActorContainer _0024bv;
 
-	private IBattleCompFightBase _0024qU;
+	private IBattleCompFightBase _0024Bv;
 
-	private IBattleCompStat _0024QU;
+	private IBattleCompStat _0024cv;
 
-	private IBattleCompRecord _0024rU;
+	private IBattleCompRecord _0024Cv;
 
-	private List<BattleAchievement> _0024RU = new List<BattleAchievement>();
+	private List<BattleAchievement> _0024dv = new List<BattleAchievement>();
 
-	private List<int> _0024sU = new List<int>();
+	private List<int> _0024Dv = new List<int>();
 
-	private Func<BattleActorChar, bool> _0024SU = (BattleActorChar battleActorChar) =>
+	private Func<BattleActorChar, bool> _0024ev = (BattleActorChar battleActorChar) =>
 	{
 		if (battleActorChar == null)
 		{
 			return false;
 		}
-		return battleActorChar._0024ZfC() == BattleActorSourceType.Init || battleActorChar._0024ZfC() == BattleActorSourceType.Formation;
+		return battleActorChar._0024vgC() == BattleActorSourceType.Init || battleActorChar._0024vgC() == BattleActorSourceType.Formation;
 	};
 
-	private Func<BattleActorChar, bool> _0024tU = (BattleActorChar battleActorChar) => battleActorChar != null && battleActorChar._0024ZfC() == BattleActorSourceType.Formation;
+	private Func<BattleActorChar, bool> _0024Ev = (BattleActorChar battleActorChar) => battleActorChar != null && battleActorChar._0024vgC() == BattleActorSourceType.Formation;
 
-	public BattleCompAchievement(IBattleCompOwner _1, List<int> _1)
-		: base(_1)
+	public BattleCompAchievement(IBattleCompOwner p1, List<int> p2)
+		: base(p1)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			_0024sU.AddRange(_1);
+			_0024Dv.AddRange(p2);
 		}
 	}
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
-		_0024PU = m_owner._0024rCd();
-		_0024qU = m_owner._0024TCd();
-		_0024QU = m_owner._0024ZCd();
-		_0024rU = m_owner._0024vCd();
-		foreach (ConfigDataBattleAchievementInfo battleAchievementInfo in m_compBasicCtx._0024dDC().BattleAchievementInfos)
+		_0024bv = m_owner._0024tDd();
+		_0024Bv = m_owner._0024VDd();
+		_0024cv = m_owner._0024Bed();
+		_0024Cv = m_owner._0024xDd();
+		foreach (ConfigDataBattleAchievementInfo battleAchievementInfo in m_compBasicCtx._0024yeC().BattleAchievementInfos)
 		{
-			if (!_0024sU.Contains(battleAchievementInfo.ID))
+			if (!_0024Dv.Contains(battleAchievementInfo.ID))
 			{
 				BattleAchievement battleAchievement = new BattleAchievement();
 				battleAchievement.m_achievementId = battleAchievementInfo.ID;
 				battleAchievement.m_confInfo = battleAchievementInfo;
-				_0024RU.Add(battleAchievement);
+				_0024dv.Add(battleAchievement);
 			}
 		}
 		return true;
 	}
 
-	public virtual IEnumerable<int> _0024hcd()
+	public virtual IEnumerable<int> _0024idd()
 	{
-		foreach (BattleAchievement item in _0024RU)
+		foreach (BattleAchievement item in _0024dv)
 		{
-			if (item._0024EwA())
+			if (item._0024YwA())
 			{
 				yield return item.m_achievementId;
 			}
 		}
 	}
 
-	public List<int> _0024Hcd()
+	public List<int> _0024Idd()
 	{
-		return _0024sU;
+		return _0024Dv;
 	}
 
-	public bool _0024icd(int _1)
+	public bool _0024jdd(int p1)
 	{
-		return _0024sU.Contains(_1);
+		return _0024Dv.Contains(p1);
 	}
 
-	public int _0024Icd(IEnumerable<int> _1)
+	public int _0024Jdd(IEnumerable<int> p1)
 	{
-		return _1.Count((int num) => _0024icd(num));
+		return p1.Count((int p2) => _0024jdd(p2));
 	}
 
-	public virtual void _0024KUC(BattleEvent _1)
+	public virtual void _0024lVC(BattleEvent p1)
 	{
-		foreach (BattleAchievement item in _0024RU)
+		foreach (BattleAchievement item in _0024dv)
 		{
-			_0024XvA(item, _1);
-			if (_1._0024GYA() == BattleEventType.BattleEventType_OnWin && item._0024EwA() && !_0024rU._0024XAd().m_achievements.Contains(item.m_achievementId))
+			_0024RVA(item, p1);
+			if (p1._0024bzA() == BattleEventType.BattleEventType_OnWin && item._0024YwA() && !_0024Cv._0024YBd().m_achievements.Contains(item.m_achievementId))
 			{
-				_0024rU._0024XAd().m_achievements.Add(item.m_achievementId);
+				_0024Cv._0024YBd().m_achievements.Add(item.m_achievementId);
 			}
 		}
 	}
 
-	protected bool _0024XvA(BattleAchievement _1, BattleEvent _1)
+	protected bool _0024RVA(BattleAchievement p1, BattleEvent p2)
 	{
-		if (_1.m_isMatch || _1.m_isFail)
+		if (p1.m_isMatch || p1.m_isFail)
 		{
 			return false;
 		}
-		switch (_1._0024GYA())
+		switch (p2._0024bzA())
 		{
 		case BattleEventType.BattleEventType_OnBattleStart:
-			_0024cVA(_1);
-			_0024EVA(_1);
-			_0024fVA(_1);
-			_0024FVA(_1);
+			_0024wVA(p1);
+			_0024YVA(p1);
+			_0024zVA(p1);
+			_0024ZVA(p1);
 			break;
 		case BattleEventType.BattleEventType_OnActorDie:
 		{
-			BattleEventOnActorDie battleEventOnActorDie = _1 as BattleEventOnActorDie;
-			int num = battleEventOnActorDie.DeadActor._0024AFC();
-			_0024ZvA(_1, num);
-			_0024aVA(_1);
-			_0024AVA(_1);
-			_0024bVA(_1, num);
+			BattleEventOnActorDie battleEventOnActorDie = p2 as BattleEventOnActorDie;
+			int p3 = battleEventOnActorDie.DeadActor._0024wgC();
+			_0024TVA(p1, p3);
+			_0024uVA(p1);
+			_0024UVA(p1);
+			_0024vVA(p1, p3);
 			BattleActorChar attackActor = battleEventOnActorDie.AttackActor;
 			if (attackActor != null)
 			{
-				int num2 = attackActor._0024AFC();
-				_0024yvA(_1, num, num2);
-				_0024BVA(_1, num2);
-				_0024RVA(_1, attackActor, battleEventOnActorDie.DeadActor);
-				_0024sVA(_1, attackActor, battleEventOnActorDie.DeadActor);
+				int num = attackActor._0024wgC();
+				_0024sVA(p1, p3, num);
+				_0024VVA(p1, num);
+				_0024LwA(p1, attackActor, battleEventOnActorDie.DeadActor);
+				_0024mwA(p1, attackActor, battleEventOnActorDie.DeadActor);
 			}
 			break;
 		}
 		case BattleEventType.BattleEventType_OnActorMove:
 		{
-			BattleActorChar actor = (_1 as BattleEventOnActorMove).Actor;
-			_0024mVA(_1, actor);
-			_0024MVA(_1, actor);
-			_0024nVA(_1, actor);
-			_0024NVA(_1, actor);
+			BattleActorChar actor = (p2 as BattleEventOnActorMove).Actor;
+			_0024gwA(p1, actor);
+			_0024GwA(p1, actor);
+			_0024hwA(p1, actor);
+			_0024HwA(p1, actor);
 			break;
 		}
 		case BattleEventType.BattleEventType_OnActorOnHit:
 		{
-			DamageInfo damageInfo = (_1 as BattleEventOnActorOnHit).DamageInfo;
-			_0024hVA(_1, damageInfo);
-			_0024HVA(_1, damageInfo);
-			_0024jVA(_1, damageInfo);
-			_0024JVA(_1, damageInfo);
-			_0024kVA(_1, damageInfo);
-			_0024KVA(_1, damageInfo);
+			DamageInfo damageInfo = (p2 as BattleEventOnActorOnHit).DamageInfo;
+			_0024bwA(p1, damageInfo);
+			_0024BwA(p1, damageInfo);
+			_0024dwA(p1, damageInfo);
+			_0024DwA(p1, damageInfo);
+			_0024ewA(p1, damageInfo);
+			_0024EwA(p1, damageInfo);
 			break;
 		}
 		case BattleEventType.BattleEventType_OnWin:
-			_0024YvA(_1);
-			_0024zvA(_1);
-			_0024CVA(_1);
-			_0024dVA(_1);
-			_0024lVA(_1);
-			_0024DVA(_1);
-			_0024eVA(_1);
-			_0024gVA(_1);
-			_0024GVA(_1);
-			_0024PVA(_1);
-			_0024qVA(_1);
-			_0024QVA(_1);
-			_0024rVA(_1);
-			_0024SVA(_1);
+			_0024SVA(p1);
+			_0024tVA(p1);
+			_0024WVA(p1);
+			_0024xVA(p1);
+			_0024fwA(p1);
+			_0024XVA(p1);
+			_0024yVA(p1);
+			_0024awA(p1);
+			_0024AwA(p1);
+			_0024JwA(p1);
+			_0024kwA(p1);
+			_0024KwA(p1);
+			_0024lwA(p1);
+			_0024MwA(p1);
 			break;
 		case BattleEventType.BattleEventType_OnLose:
-			_0024uVA();
+			_0024owA();
 			break;
 		case BattleEventType.BattleEventType_ChooseDialogConfirm:
 		{
-			int chooseItemId = (_1 as BattleEventChooseDialogConfirm).ChooseItemId;
-			_0024oVA(_1, chooseItemId);
+			int chooseItemId = (p2 as BattleEventChooseDialogConfirm).ChooseItemId;
+			_0024iwA(p1, chooseItemId);
 			break;
 		}
 		case BattleEventType.BattleEventType_BufAttach:
 		{
-			BattleEventBufAttach obj = _1 as BattleEventBufAttach;
+			BattleEventBufAttach obj = p2 as BattleEventBufAttach;
 			int actorId = obj.ActorId;
 			int bufId = obj.BufId;
-			_0024LVA(_1, actorId, bufId);
-			_0024tVA(_1, actorId, bufId);
-			_0024TVA(_1, actorId, bufId);
+			_0024FwA(p1, actorId, bufId);
+			_0024nwA(p1, actorId, bufId);
+			_0024NwA(p1, actorId, bufId);
 			break;
 		}
 		case BattleEventType.BattleEventType_TriggerBeTriggered:
-			if (_1 is BattleEventTriggerBeTriggered battleEventTriggerBeTriggered)
+			if (p2 is BattleEventTriggerBeTriggered battleEventTriggerBeTriggered)
 			{
-				_0024OVA(_1, battleEventTriggerBeTriggered.TriggerId);
-				_0024pVA(_1, battleEventTriggerBeTriggered.TriggerId);
+				_0024IwA(p1, battleEventTriggerBeTriggered.TriggerId);
+				_0024jwA(p1, battleEventTriggerBeTriggered.TriggerId);
 			}
 			break;
 		case BattleEventType.BattleEventType_OnActorActionEnd:
-			_0024IVA(_1);
+			_0024CwA(p1);
 			break;
 		}
-		if (_1.m_isMatch)
+		if (p1.m_isMatch)
 		{
-			DebugUtility._0024qdb("UpdateAchievementOnEvent achievement id={0} match", _1.m_achievementId);
+			DebugUtility._0024VDb("UpdateAchievementOnEvent achievement id={0} match", p1.m_achievementId);
 		}
-		return _1.m_isMatch;
+		return p1.m_isMatch;
 	}
 
-	private void _0024yvA(BattleAchievement _1, int _1, int _1)
+	private void _0024sVA(BattleAchievement p1, int p2, int p3)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_ActorKillActor || _1 != achievementCondition.ConditionParam2.get_Item(0))
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_ActorKillActor || p3 != achievementCondition.ConditionParam2.get_Item(0))
 		{
 			return;
 		}
 		for (int i = 0; i < achievementCondition.ConditionParam1.Count; i++)
 		{
-			if (_1 == achievementCondition.ConditionParam1.get_Item(i))
+			if (p2 == achievementCondition.ConditionParam1.get_Item(i))
 			{
-				_1.m_isMatch = true;
+				p1.m_isMatch = true;
 				break;
 			}
 		}
 	}
 
-	private void _0024YvA(BattleAchievement _1)
+	private void _0024SVA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_WinBeforeTurn && _0024qU._0024izC() <= achievementCondition.ConditionParam1.get_Item(0))
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_WinBeforeTurn && _0024Bv._0024jad() <= achievementCondition.ConditionParam1.get_Item(0))
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024zvA(BattleAchievement _1)
+	private void _0024tVA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_DeadActorCountLessThan && _0024QU._0024qgd(BattleTeamType.TeamA, _0024tU) <= achievementCondition.ConditionParam1.get_Item(0))
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_DeadActorCountLessThan && _0024cv._0024shd(BattleTeamType.TeamA, _0024Ev) <= achievementCondition.ConditionParam1.get_Item(0))
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024ZvA(BattleAchievement _1, int _1)
+	private void _0024TVA(BattleAchievement p1, int p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_KillActorBeforeTurn)
 		{
-			if (_0024qU._0024izC() > achievementCondition.ConditionParam2.get_Item(0))
+			if (_0024Bv._0024jad() > achievementCondition.ConditionParam2.get_Item(0))
 			{
-				_1.m_isFail = true;
+				p1.m_isFail = true;
 			}
-			else if (_1 == achievementCondition.ConditionParam1.get_Item(0))
+			else if (p2 == achievementCondition.ConditionParam1.get_Item(0))
 			{
-				_1.m_isMatch = true;
+				p1.m_isMatch = true;
 			}
 		}
 	}
 
-	private void _0024aVA(BattleAchievement _1)
+	private void _0024uVA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_KillActorCountBeforeTurn)
 		{
 			return;
 		}
-		if (_0024qU._0024izC() > achievementCondition.ConditionParam2.get_Item(0))
+		if (_0024Bv._0024jad() > achievementCondition.ConditionParam2.get_Item(0))
 		{
-			_1.m_isFail = true;
+			p1.m_isFail = true;
 			return;
 		}
-		BattleTeamType battleTeamType = (BattleTeamType)achievementCondition.ConditionParam1.get_Item(0);
-		if (_0024QU._0024qgd(battleTeamType) >= achievementCondition.ConditionParam4.get_Item(0))
+		BattleTeamType p2 = (BattleTeamType)achievementCondition.ConditionParam1.get_Item(0);
+		if (_0024cv._0024shd(p2) >= achievementCondition.ConditionParam4.get_Item(0))
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024AVA(BattleAchievement _1)
+	private void _0024UVA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_KillActorCountByTeamIDBeforeTurn)
 		{
 			return;
 		}
-		if (_0024qU._0024izC() > achievementCondition.ConditionParam4.get_Item(0))
+		if (_0024Bv._0024jad() > achievementCondition.ConditionParam4.get_Item(0))
 		{
-			_1.m_isFail = true;
+			p1.m_isFail = true;
 			return;
 		}
 		int teamID = achievementCondition.ConditionParam1.get_Item(0);
-		if (_0024QU._0024sgd((BattleActorChar battleActorChar) => battleActorChar._0024FFC() == teamID) >= achievementCondition.ConditionParam2.get_Item(0))
+		if (_0024cv._0024uhd((BattleActorChar battleActorChar) => battleActorChar._0024bGC() == teamID) >= achievementCondition.ConditionParam2.get_Item(0))
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024bVA(BattleAchievement _1, int _1)
+	private void _0024vVA(BattleAchievement p1, int p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_ActorsDeadInATurn)
 		{
 			return;
 		}
-		if (_1._0024awA() == 0)
+		if (p1._0024uwA() == 0)
 		{
-			_1._0024BwA();
-			_1._0024AwA(_0024qU._0024izC());
+			p1._0024VwA();
+			p1._0024UwA(_0024Bv._0024jad());
 		}
-		if (_0024qU._0024izC() != _1._0024cwA(0))
+		if (_0024Bv._0024jad() != p1._0024wwA(0))
 		{
-			_1._0024BwA();
-			_1._0024AwA(_0024qU._0024izC());
+			p1._0024VwA();
+			p1._0024UwA(_0024Bv._0024jad());
 		}
-		_1._0024AwA(_1);
+		p1._0024UwA(p2);
 		RepeatedField<int> conditionParam = achievementCondition.ConditionParam1;
 		int num = 0;
-		for (int i = 1; i < _1._0024awA(); i++)
+		for (int i = 1; i < p1._0024uwA(); i++)
 		{
-			int num2 = _1._0024cwA(i);
+			int num2 = p1._0024wwA(i);
 			if (num2 != 0 && conditionParam.Contains(num2))
 			{
 				num++;
@@ -332,103 +332,103 @@ public class BattleCompAchievement : BattleCompBase, IBattleCompAchievement, IBa
 		}
 		if (num >= num3)
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024BVA(BattleAchievement _1, int _1)
+	private void _0024VVA(BattleAchievement p1, int p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_ActorKillCountBeforeTurn)
 		{
 			return;
 		}
-		if (_0024qU._0024izC() > achievementCondition.ConditionParam4.get_Item(0))
+		if (_0024Bv._0024jad() > achievementCondition.ConditionParam4.get_Item(0))
 		{
-			_1.m_isFail = true;
+			p1.m_isFail = true;
 			return;
 		}
-		if (achievementCondition.ConditionParam1.get_Item(0) == _1)
+		if (achievementCondition.ConditionParam1.get_Item(0) == p2)
 		{
-			_1._0024dwA(0);
+			p1._0024xwA(0);
 		}
-		if (_1._0024cwA(0) >= achievementCondition.ConditionParam2.get_Item(0))
+		if (p1._0024wwA(0) >= achievementCondition.ConditionParam2.get_Item(0))
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024cVA(BattleAchievement _1)
+	private void _0024wVA(BattleAchievement p1)
 	{
-		if (_1.m_confInfo.AchievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_FormationActorCountLessThan)
+		if (p1.m_confInfo.AchievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_FormationActorCountLessThan)
 		{
-			int num = m_owner._0024RCd()._0024sxC(BattleTeamType.TeamA);
-			int num2 = _1.m_confInfo.AchievementCondition.ConditionParam1.get_Item(0);
+			int num = m_owner._0024TDd()._0024SyC(BattleTeamType.TeamA);
+			int num2 = p1.m_confInfo.AchievementCondition.ConditionParam1.get_Item(0);
 			if (num <= num2)
 			{
-				_1.m_isMatch = true;
+				p1.m_isMatch = true;
 			}
 			else
 			{
-				_1.m_isFail = true;
+				p1.m_isFail = true;
 			}
 		}
 	}
 
-	private void _0024CVA(BattleAchievement _1)
+	private void _0024WVA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_ActorAlive)
 		{
 			return;
 		}
-		_1.m_isMatch = true;
+		p1.m_isMatch = true;
 		for (int i = 0; i < achievementCondition.ConditionParam1.Count; i++)
 		{
-			if (_0024QU._0024tgd(achievementCondition.ConditionParam1.get_Item(i)))
+			if (_0024cv._0024vhd(achievementCondition.ConditionParam1.get_Item(i)))
 			{
-				_1.m_isMatch = false;
+				p1.m_isMatch = false;
 				break;
 			}
 		}
 	}
 
-	private void _0024dVA(BattleAchievement _1)
+	private void _0024xVA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_ActorDead)
 		{
 			return;
 		}
-		_1.m_isMatch = true;
+		p1.m_isMatch = true;
 		for (int i = 0; i < achievementCondition.ConditionParam1.Count; i++)
 		{
-			if (!_0024QU._0024tgd(achievementCondition.ConditionParam1.get_Item(i)))
+			if (!_0024cv._0024vhd(achievementCondition.ConditionParam1.get_Item(i)))
 			{
-				_1.m_isMatch = false;
+				p1.m_isMatch = false;
 				break;
 			}
 		}
 	}
 
-	private void _0024DVA(BattleAchievement _1)
+	private void _0024XVA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_TeamActorAliveCount && achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_TeamActorAliveCountGreaterEqual)
 		{
 			return;
 		}
-		BattleTeamBase battleTeamBase = m_owner._0024rCd()._0024mUC(achievementCondition.ConditionParam1.get_Item(0));
+		BattleTeamBase battleTeamBase = m_owner._0024tDd()._0024MVC(achievementCondition.ConditionParam1.get_Item(0));
 		if (battleTeamBase == null)
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 			return;
 		}
 		bool flag = achievementCondition.ConditionParam4.Count > 0 && achievementCondition.ConditionParam4.get_Item(0) == 1;
 		int num = 0;
-		foreach (BattleActorBase item in battleTeamBase._0024JHA())
+		foreach (BattleActorBase item in battleTeamBase._0024yHA())
 		{
-			if ((flag || item._0024ZfC() != BattleActorSourceType.Summon) && !item._0024MFC())
+			if ((flag || item._0024vgC() != BattleActorSourceType.Summon) && !item._0024iGC())
 			{
 				num++;
 			}
@@ -437,24 +437,24 @@ public class BattleCompAchievement : BattleCompBase, IBattleCompAchievement, IBa
 		{
 			if (num <= achievementCondition.ConditionParam2.get_Item(0))
 			{
-				_1.m_isMatch = true;
+				p1.m_isMatch = true;
 			}
 		}
 		else if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_TeamActorAliveCountGreaterEqual && num >= achievementCondition.ConditionParam2.get_Item(0))
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024eVA(BattleAchievement _1)
+	private void _0024yVA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CampActorAliveCount)
 		{
 			return;
 		}
-		_1.m_isMatch = true;
-		IEnumerable<BattleTeamBase> enumerable = m_owner._0024rCd()._0024kUC((BattleTeamType)achievementCondition.ConditionParam1.get_Item(0));
+		p1.m_isMatch = true;
+		IEnumerable<BattleTeamBase> enumerable = m_owner._0024tDd()._0024KVC((BattleTeamType)achievementCondition.ConditionParam1.get_Item(0));
 		if (enumerable == null)
 		{
 			return;
@@ -467,14 +467,14 @@ public class BattleCompAchievement : BattleCompBase, IBattleCompAchievement, IBa
 				continue;
 			}
 			bool flag = achievementCondition.ConditionParam4.Count > 0 && achievementCondition.ConditionParam4.get_Item(0) == 1;
-			foreach (BattleActorBase item2 in item._0024JHA())
+			foreach (BattleActorBase item2 in item._0024yHA())
 			{
-				if ((flag || item2._0024ZfC() != BattleActorSourceType.Summon) && !item2._0024MFC())
+				if ((flag || item2._0024vgC() != BattleActorSourceType.Summon) && !item2._0024iGC())
 				{
 					num++;
 					if (num > achievementCondition.ConditionParam2.get_Item(0))
 					{
-						_1.m_isMatch = false;
+						p1.m_isMatch = false;
 						return;
 					}
 				}
@@ -482,129 +482,129 @@ public class BattleCompAchievement : BattleCompBase, IBattleCompAchievement, IBa
 		}
 	}
 
-	private void _0024EVA(BattleAchievement _1)
+	private void _0024YVA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_FormationActorsWithoutSign)
 		{
 			return;
 		}
-		foreach (BattleActorChar item in _0024PU._0024qUC())
+		foreach (BattleActorChar item in _0024bv._0024QVC())
 		{
-			if (item._0024ZfC() == BattleActorSourceType.Formation && item._0024gFC() == (BattleTeamType)achievementCondition.ConditionParam1.get_Item(0) && item._0024cFC() == (ActorSign)achievementCondition.ConditionParam2.get_Item(0))
+			if (item._0024vgC() == BattleActorSourceType.Formation && item._0024BGC() == (BattleTeamType)achievementCondition.ConditionParam1.get_Item(0) && item._0024XgC() == (ActorSign)achievementCondition.ConditionParam2.get_Item(0))
 			{
-				_1.m_isFail = true;
+				p1.m_isFail = true;
 			}
 		}
-		if (!_1.m_isFail)
+		if (!p1.m_isFail)
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024fVA(BattleAchievement _1)
+	private void _0024zVA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_FormationActorsWithoutCareer)
 		{
 			return;
 		}
-		foreach (BattleActorChar item in _0024PU._0024qUC())
+		foreach (BattleActorChar item in _0024bv._0024QVC())
 		{
-			if (item._0024ZfC() == BattleActorSourceType.Formation && item._0024gFC() == (BattleTeamType)achievementCondition.ConditionParam1.get_Item(0) && item._0024eFC() == (CareerType)achievementCondition.ConditionParam2.get_Item(0))
+			if (item._0024vgC() == BattleActorSourceType.Formation && item._0024BGC() == (BattleTeamType)achievementCondition.ConditionParam1.get_Item(0) && item._0024ZgC() == (CareerType)achievementCondition.ConditionParam2.get_Item(0))
 			{
-				_1.m_isFail = true;
+				p1.m_isFail = true;
 			}
 		}
-		if (!_1.m_isFail)
+		if (!p1.m_isFail)
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024FVA(BattleAchievement _1)
+	private void _0024ZVA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_TeamDamageGreaterThanWithFormationActorCount || achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_TeamBossDamageGreaterThanWithFormationActorCount)
 		{
-			int num = m_owner._0024RCd()._0024sxC(BattleTeamType.TeamA);
-			int num2 = achievementCondition.ConditionParam1.get_Item(0);
-			if (!PropertyCompare._0024mf(achievementCondition.ConditionParam2.get_Item(0), num, num2))
+			int p2 = m_owner._0024TDd()._0024SyC(BattleTeamType.TeamA);
+			int p3 = achievementCondition.ConditionParam1.get_Item(0);
+			if (!PropertyCompare._0024mf(achievementCondition.ConditionParam2.get_Item(0), p2, p3))
 			{
-				_1.m_isFail = true;
+				p1.m_isFail = true;
 			}
 		}
 	}
 
-	private void _0024gVA(BattleAchievement _1)
+	private void _0024awA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_ActorHpPercentGreaterThanWhenBattleEnd)
 		{
-			BattleActorBase battleActorBase = _0024PU._0024oUC(achievementCondition.ConditionParam1.get_Item(0));
+			BattleActorBase battleActorBase = _0024bv._0024OVC(achievementCondition.ConditionParam1.get_Item(0));
 			if (battleActorBase != null && battleActorBase.GetHpPercent() >= achievementCondition.ConditionParam2.get_Item(0))
 			{
-				_1.m_isMatch = true;
+				p1.m_isMatch = true;
 			}
 		}
 	}
 
-	private void _0024GVA(BattleAchievement _1)
+	private void _0024AwA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_ActorHpPercentLessThanWhenBattleEnd)
 		{
-			BattleActorBase battleActorBase = _0024PU._0024oUC(achievementCondition.ConditionParam1.get_Item(0));
+			BattleActorBase battleActorBase = _0024bv._0024OVC(achievementCondition.ConditionParam1.get_Item(0));
 			if (battleActorBase != null && battleActorBase.GetHpPercent() <= achievementCondition.ConditionParam2.get_Item(0))
 			{
-				_1.m_isMatch = true;
+				p1.m_isMatch = true;
 			}
 		}
 	}
 
-	private void _0024hVA(BattleAchievement _1, DamageInfo _1)
+	private void _0024bwA(BattleAchievement p1, DamageInfo p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_ActorHurtPercentStat)
 		{
 			return;
 		}
-		if (achievementCondition.ConditionParam4.get_Item(0) > 0 && _0024qU._0024izC() > achievementCondition.ConditionParam4.get_Item(0))
+		if (achievementCondition.ConditionParam4.get_Item(0) > 0 && _0024Bv._0024jad() > achievementCondition.ConditionParam4.get_Item(0))
 		{
-			_1.m_isFail = true;
+			p1.m_isFail = true;
 			return;
 		}
 		int num = achievementCondition.ConditionParam1.get_Item(0);
 		bool flag = true;
-		if (_1.m_srcActor != null)
+		if (p2.m_srcActor != null)
 		{
-			flag = !BattleTeamTypeRelationship._0024hyA(_1.m_srcActor, _1.m_destActor);
+			flag = !BattleTeamTypeRelationship._0024bYA(p2.m_srcActor, p2.m_destActor);
 		}
-		if ((num == _1.m_destActor._0024AFC()) & flag)
+		if ((num == p2.m_destActor._0024wgC()) & flag)
 		{
-			_1._0024dwA(0, _1.m_damage);
-			if (_1._0024cwA(0) * 100 / _1.m_destActor._0024zFC() >= achievementCondition.ConditionParam2.get_Item(0))
+			p1._0024xwA(0, p2.m_damage);
+			if (p1._0024wwA(0) * 100 / p2.m_destActor._0024UGC() >= achievementCondition.ConditionParam2.get_Item(0))
 			{
-				_1.m_isMatch = true;
+				p1.m_isMatch = true;
 			}
 		}
 	}
 
-	private void _0024HVA(BattleAchievement _1, DamageInfo _1)
+	private void _0024BwA(BattleAchievement p1, DamageInfo p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if ((achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CharacterSingleDamageGreaterThan && achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CharacterSingleBossDamageGreaterThan) || !(_1.m_srcActor is BattleActorChar battleActorChar))
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if ((achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CharacterSingleDamageGreaterThan && achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CharacterSingleBossDamageGreaterThan) || !(p2.m_srcActor is BattleActorChar battleActorChar))
 		{
 			return;
 		}
 		int num = achievementCondition.ConditionParam1.get_Item(0);
-		if (num != 0 && battleActorChar._0024MIC() != num)
+		if (num != 0 && battleActorChar._0024IJC() != num)
 		{
 			return;
 		}
 		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_CharacterSingleBossDamageGreaterThan)
 		{
-			BattleActorChar battleActorChar2 = _1.m_destActor as BattleActorChar;
+			BattleActorChar battleActorChar2 = p2.m_destActor as BattleActorChar;
 			if (battleActorChar2 == null)
 			{
 				return;
@@ -613,32 +613,32 @@ public class BattleCompAchievement : BattleCompBase, IBattleCompAchievement, IBa
 			{
 				battleActorChar2 = battleActorChar3;
 			}
-			if (!battleActorChar2._0024Hi() || battleActorChar2._0024UJC() == battleActorChar._0024UJC())
+			if (!battleActorChar2._0024Hi() || battleActorChar2._0024sKC() == battleActorChar._0024sKC())
 			{
 				return;
 			}
 		}
-		_0024iVA(_1, _1, out var _2);
-		if (((_2 >= 0) ? _1._0024cwA(_2) : _1.AllDamage) >= achievementCondition.ConditionParam2.get_Item(0))
+		_0024cwA(p1, p2, out var p3);
+		if (((p3 >= 0) ? p1._0024wwA(p3) : p2.AllDamage) >= achievementCondition.ConditionParam2.get_Item(0))
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024iVA(BattleAchievement _1, DamageInfo _1, out int _1)
+	private void _0024cwA(BattleAchievement p1, DamageInfo p2, out int p3)
 	{
-		_1 = -1;
-		if (_1.m_sourceInfo == null || _1.m_sourceInfo.m_srcType != DamageSourceType.Skill || _1.m_srcActor == null || _1.m_destActor == null)
+		p3 = -1;
+		if (p2.m_sourceInfo == null || p2.m_sourceInfo.m_srcType != DamageSourceType.Skill || p2.m_srcActor == null || p2.m_destActor == null)
 		{
 			return;
 		}
-		int num = _1.m_srcActor._0024AFC();
-		int num2 = _1.m_destActor._0024AFC();
+		int num = p2.m_srcActor._0024wgC();
+		int num2 = p2.m_destActor._0024wgC();
 		int num3 = -1;
 		for (int i = 0; i < 15; i += 3)
 		{
-			int num4 = _1._0024cwA(i);
-			int num5 = _1._0024cwA(i + 1);
+			int num4 = p1._0024wwA(i);
+			int num5 = p1._0024wwA(i + 1);
 			if (num4 == num && num5 == num2)
 			{
 				num3 = i;
@@ -649,66 +649,66 @@ public class BattleCompAchievement : BattleCompBase, IBattleCompAchievement, IBa
 		{
 			for (int j = 0; j < 15; j += 3)
 			{
-				if (_1._0024cwA(j) == 0)
+				if (p1._0024wwA(j) == 0)
 				{
 					num3 = j;
-					_1._0024CwA(num3, num);
-					_1._0024CwA(num3 + 1, num2);
+					p1._0024WwA(num3, num);
+					p1._0024WwA(num3 + 1, num2);
 					break;
 				}
 			}
 		}
 		if (num3 >= 0)
 		{
-			_1 = num3 + 2;
-			_1._0024dwA(_1, _1.AllDamage);
+			p3 = num3 + 2;
+			p1._0024xwA(p3, p2.AllDamage);
 		}
 	}
 
-	private void _0024IVA(BattleAchievement _1)
+	private void _0024CwA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_CharacterSingleDamageGreaterThan || achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_CharacterSingleBossDamageGreaterThan)
 		{
-			_1._0024BwA();
+			p1._0024VwA();
 		}
 	}
 
-	private void _0024jVA(BattleAchievement _1, DamageInfo _1)
+	private void _0024dwA(BattleAchievement p1, DamageInfo p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if ((achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CharacterTotalDamageGreaterThan && achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CharacterTotalBossDamageGreaterThan) || !(_1.m_srcActor is BattleActorChar battleActorChar))
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if ((achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CharacterTotalDamageGreaterThan && achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CharacterTotalBossDamageGreaterThan) || !(p2.m_srcActor is BattleActorChar battleActorChar))
 		{
 			return;
 		}
 		int num = achievementCondition.ConditionParam1.get_Item(0);
-		if (num == 0 || battleActorChar._0024MIC() == num)
+		if (num == 0 || battleActorChar._0024IJC() == num)
 		{
-			int _2;
+			int p3;
 			if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_CharacterTotalBossDamageGreaterThan)
 			{
-				_2 = _0024QU._0024eGd(battleActorChar);
+				p3 = _0024cv._0024gHd(battleActorChar);
 			}
 			else
 			{
-				_0024QU._0024dGd(battleActorChar, out _2, out var _);
+				_0024cv._0024fHd(battleActorChar, out p3, out var _);
 			}
-			if (_2 >= achievementCondition.ConditionParam2.get_Item(0))
+			if (p3 >= achievementCondition.ConditionParam2.get_Item(0))
 			{
-				_1.m_isMatch = true;
+				p1.m_isMatch = true;
 			}
 		}
 	}
 
-	private void _0024JVA(BattleAchievement _1, DamageInfo _1)
+	private void _0024DwA(BattleAchievement p1, DamageInfo p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if ((achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_SingleTurnTeamDamageGreaterThan && achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_SingleTurnTeamBossDamageGreaterThan) || !(_1.m_srcActor is BattleActorChar battleActorChar))
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if ((achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_SingleTurnTeamDamageGreaterThan && achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_SingleTurnTeamBossDamageGreaterThan) || !(p2.m_srcActor is BattleActorChar battleActorChar))
 		{
 			return;
 		}
 		int num = achievementCondition.ConditionParam1.get_Item(0);
-		if (num >= 0 && num != _0024qU._0024izC())
+		if (num >= 0 && num != _0024Bv._0024jad())
 		{
 			return;
 		}
@@ -717,63 +717,63 @@ public class BattleCompAchievement : BattleCompBase, IBattleCompAchievement, IBa
 		{
 			if (num < 0)
 			{
-				num = _0024qU._0024izC();
+				num = _0024Bv._0024jad();
 			}
-			num2 = _0024QU._0024EGd(battleActorChar._0024UJC(), num, num);
+			num2 = _0024cv._0024GHd(battleActorChar._0024sKC(), num, num);
 		}
 		else
 		{
-			num2 = _0024QU._0024DGd(battleActorChar._0024UJC(), num, num);
+			num2 = _0024cv._0024FHd(battleActorChar._0024sKC(), num, num);
 		}
 		if (num2 >= achievementCondition.ConditionParam2.get_Item(0))
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024kVA(BattleAchievement _1, DamageInfo _1)
+	private void _0024ewA(BattleAchievement p1, DamageInfo p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if ((achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_MultiTurnTeamDamageGreaterThan || achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_MultiTurnTeamBossDamageGreaterThan) && _1.m_srcActor is BattleActorChar battleActorChar)
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if ((achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_MultiTurnTeamDamageGreaterThan || achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_MultiTurnTeamBossDamageGreaterThan) && p2.m_srcActor is BattleActorChar battleActorChar)
 		{
-			int num = achievementCondition.ConditionParam1.get_Item(0);
-			int num2 = achievementCondition.ConditionParam2.get_Item(0);
-			if (((achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_MultiTurnTeamBossDamageGreaterThan) ? _0024QU._0024EGd(battleActorChar._0024UJC(), num, num2) : _0024QU._0024DGd(battleActorChar._0024UJC(), num, num2)) >= achievementCondition.ConditionParam4.get_Item(0))
+			int p3 = achievementCondition.ConditionParam1.get_Item(0);
+			int p4 = achievementCondition.ConditionParam2.get_Item(0);
+			if (((achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_MultiTurnTeamBossDamageGreaterThan) ? _0024cv._0024GHd(battleActorChar._0024sKC(), p3, p4) : _0024cv._0024FHd(battleActorChar._0024sKC(), p3, p4)) >= achievementCondition.ConditionParam4.get_Item(0))
 			{
-				_1.m_isMatch = true;
+				p1.m_isMatch = true;
 			}
 		}
 	}
 
-	private void _0024KVA(BattleAchievement _1, DamageInfo _1)
+	private void _0024EwA(BattleAchievement p1, DamageInfo p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if ((achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_TeamDamageGreaterThanWithFormationActorCount || achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_TeamBossDamageGreaterThanWithFormationActorCount) && _1.m_srcActor is BattleActorChar battleActorChar && battleActorChar._0024GFC() is BattleTeamPlayer battleTeamPlayer && ((achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_TeamBossDamageGreaterThanWithFormationActorCount) ? _0024QU._0024Wed(battleTeamPlayer._0024EIA()) : _0024QU._0024wed(battleTeamPlayer._0024EIA())) >= achievementCondition.ConditionParam4.get_Item(0))
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if ((achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_TeamDamageGreaterThanWithFormationActorCount || achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_TeamBossDamageGreaterThanWithFormationActorCount) && p2.m_srcActor is BattleActorChar battleActorChar && battleActorChar._0024cGC() is BattleTeamPlayer battleTeamPlayer && ((achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_TeamBossDamageGreaterThanWithFormationActorCount) ? _0024cv._0024Yfd(battleTeamPlayer._0024uIA()) : _0024cv._0024yfd(battleTeamPlayer._0024uIA())) >= achievementCondition.ConditionParam4.get_Item(0))
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024lVA(BattleAchievement _1)
+	private void _0024fwA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_ActorDontBeHurt && !_0024QU._0024Tgd(achievementCondition.ConditionParam1.get_Item(0)))
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_ActorDontBeHurt && !_0024cv._0024Vhd(achievementCondition.ConditionParam1.get_Item(0)))
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024LVA(BattleAchievement _1, int _1, int _1)
+	private void _0024FwA(BattleAchievement p1, int p2, int p3)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_ActorAttachBuf || achievementCondition.ConditionParam1.Count <= 0 || achievementCondition.ConditionParam2.Count <= 0 || achievementCondition.ConditionParam4.Count <= 0 || achievementCondition.ConditionParam1.get_Item(0) != _1)
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_ActorAttachBuf || achievementCondition.ConditionParam1.Count <= 0 || achievementCondition.ConditionParam2.Count <= 0 || achievementCondition.ConditionParam4.Count <= 0 || achievementCondition.ConditionParam1.get_Item(0) != p2)
 		{
 			return;
 		}
 		bool flag = false;
 		for (int i = 0; i < achievementCondition.ConditionParam2.Count; i++)
 		{
-			if (achievementCondition.ConditionParam2.get_Item(i) == _1)
+			if (achievementCondition.ConditionParam2.get_Item(i) == p3)
 			{
 				flag = true;
 				break;
@@ -783,254 +783,254 @@ public class BattleCompAchievement : BattleCompBase, IBattleCompAchievement, IBa
 		{
 			if (achievementCondition.ConditionParam4.get_Item(0) != 0)
 			{
-				_1.m_isMatch = true;
+				p1.m_isMatch = true;
 			}
 			else
 			{
-				_1.m_isFail = true;
+				p1.m_isFail = true;
 			}
 		}
 	}
 
-	private void _0024mVA(BattleAchievement _1, BattleActorChar _1)
+	private void _0024gwA(BattleAchievement p1, BattleActorChar p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_ActorReachZoneBeforeTurn)
 		{
 			return;
 		}
-		if (_0024qU._0024izC() > achievementCondition.ConditionParam2.get_Item(0))
+		if (_0024Bv._0024jad() > achievementCondition.ConditionParam2.get_Item(0))
 		{
-			_1.m_isFail = true;
+			p1.m_isFail = true;
 		}
-		else if (_1._0024AFC() == achievementCondition.ConditionParam1.get_Item(0))
+		else if (p2._0024wgC() == achievementCondition.ConditionParam1.get_Item(0))
 		{
-			Grid2D curLocation = _1._0024lFC();
+			Grid2D curLocation = p2._0024GGC();
 			if (achievementCondition.ConditionParam3.Exists((GridPosition gridPosition) => gridPosition.X == curLocation.m_x && gridPosition.Y == curLocation.m_y))
 			{
-				_1.m_isMatch = true;
+				p1.m_isMatch = true;
 			}
 		}
 	}
 
-	private void _0024MVA(BattleAchievement _1, BattleActorChar _1)
+	private void _0024GwA(BattleAchievement p1, BattleActorChar p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_TeamActorReachZoneBeforeTurn)
 		{
 			return;
 		}
-		if (_0024qU._0024izC() > achievementCondition.ConditionParam2.get_Item(0))
+		if (_0024Bv._0024jad() > achievementCondition.ConditionParam2.get_Item(0))
 		{
-			_1.m_isFail = true;
+			p1.m_isFail = true;
 		}
-		else if (_1._0024gFC() == (BattleTeamType)achievementCondition.ConditionParam1.get_Item(0))
+		else if (p2._0024BGC() == (BattleTeamType)achievementCondition.ConditionParam1.get_Item(0))
 		{
-			Grid2D curLocation = _1._0024lFC();
+			Grid2D curLocation = p2._0024GGC();
 			if (achievementCondition.ConditionParam3.Exists((GridPosition gridPosition) => gridPosition.X == curLocation.m_x && gridPosition.Y == curLocation.m_y))
 			{
-				_1.m_isMatch = true;
+				p1.m_isMatch = true;
 			}
 		}
 	}
 
-	private void _0024nVA(BattleAchievement _1, BattleActorChar _1)
+	private void _0024hwA(BattleAchievement p1, BattleActorChar p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_ActorDontReachZoneBeforeTurn)
 		{
 			return;
 		}
-		if (!_1.m_isFail && (_0024qU._0024izC() > achievementCondition.ConditionParam2.get_Item(0) || (m_owner._0024UCd()._0024lad() && _0024qU._0024izC() <= achievementCondition.ConditionParam2.get_Item(0))))
+		if (!p1.m_isFail && (_0024Bv._0024jad() > achievementCondition.ConditionParam2.get_Item(0) || (m_owner._0024WDd()._0024mbd() && _0024Bv._0024jad() <= achievementCondition.ConditionParam2.get_Item(0))))
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
-		else if (_1._0024AFC() == achievementCondition.ConditionParam1.get_Item(0) && _0024qU._0024izC() <= achievementCondition.ConditionParam2.get_Item(0))
+		else if (p2._0024wgC() == achievementCondition.ConditionParam1.get_Item(0) && _0024Bv._0024jad() <= achievementCondition.ConditionParam2.get_Item(0))
 		{
-			Grid2D curLocation = _1._0024lFC();
+			Grid2D curLocation = p2._0024GGC();
 			if (achievementCondition.ConditionParam3.Exists((GridPosition gridPosition) => gridPosition.X == curLocation.m_x && gridPosition.Y == curLocation.m_y))
 			{
-				_1.m_isFail = true;
+				p1.m_isFail = true;
 			}
 		}
 	}
 
-	private void _0024NVA(BattleAchievement _1, BattleActorChar _1)
+	private void _0024HwA(BattleAchievement p1, BattleActorChar p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_TeamActorDontReachZoneBeforeTurn)
 		{
 			return;
 		}
-		if (!_1.m_isFail && (_0024qU._0024izC() > achievementCondition.ConditionParam2.get_Item(0) || (m_owner._0024UCd()._0024lad() && _0024qU._0024izC() <= achievementCondition.ConditionParam2.get_Item(0))))
+		if (!p1.m_isFail && (_0024Bv._0024jad() > achievementCondition.ConditionParam2.get_Item(0) || (m_owner._0024WDd()._0024mbd() && _0024Bv._0024jad() <= achievementCondition.ConditionParam2.get_Item(0))))
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
-		else if (_1._0024gFC() == (BattleTeamType)achievementCondition.ConditionParam1.get_Item(0) && _0024qU._0024izC() <= achievementCondition.ConditionParam2.get_Item(0))
+		else if (p2._0024BGC() == (BattleTeamType)achievementCondition.ConditionParam1.get_Item(0) && _0024Bv._0024jad() <= achievementCondition.ConditionParam2.get_Item(0))
 		{
-			Grid2D curLocation = _1._0024lFC();
+			Grid2D curLocation = p2._0024GGC();
 			if (achievementCondition.ConditionParam3.Exists((GridPosition gridPosition) => gridPosition.X == curLocation.m_x && gridPosition.Y == curLocation.m_y))
 			{
-				_1.m_isFail = true;
+				p1.m_isFail = true;
 			}
 		}
 	}
 
-	private void _0024oVA(BattleAchievement _1, int _1)
+	private void _0024iwA(BattleAchievement p1, int p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_ChooseDialogConfirm && !_1.m_isFail && achievementCondition.ConditionParam1.get_Item(0) == _1)
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_ChooseDialogConfirm && !p1.m_isFail && achievementCondition.ConditionParam1.get_Item(0) == p2)
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024OVA(BattleAchievement _1, int _1)
+	private void _0024IwA(BattleAchievement p1, int p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_MultiTriggerTotalTriggerTimes || _1.m_isFail)
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_MultiTriggerTotalTriggerTimes || p1.m_isFail)
 		{
 			return;
 		}
-		if (_0024qU._0024izC() > achievementCondition.ConditionParam4.get_Item(0))
+		if (_0024Bv._0024jad() > achievementCondition.ConditionParam4.get_Item(0))
 		{
-			_1.m_isFail = true;
+			p1.m_isFail = true;
 			return;
 		}
-		if (achievementCondition.ConditionParam1.Contains(_1))
+		if (achievementCondition.ConditionParam1.Contains(p2))
 		{
-			_1._0024dwA(0);
+			p1._0024xwA(0);
 		}
-		if (_1._0024cwA(0) >= achievementCondition.ConditionParam2.get_Item(0))
+		if (p1._0024wwA(0) >= achievementCondition.ConditionParam2.get_Item(0))
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024pVA(BattleAchievement _1, int _1)
+	private void _0024jwA(BattleAchievement p1, int p2)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_MultiTriggerTotalTriggerTimesLessBeforeTurn && !_1.m_isFail && _0024qU._0024izC() <= achievementCondition.ConditionParam4.get_Item(0))
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_MultiTriggerTotalTriggerTimesLessBeforeTurn && !p1.m_isFail && _0024Bv._0024jad() <= achievementCondition.ConditionParam4.get_Item(0))
 		{
-			if (achievementCondition.ConditionParam1.Contains(_1))
+			if (achievementCondition.ConditionParam1.Contains(p2))
 			{
-				_1._0024dwA(0);
+				p1._0024xwA(0);
 			}
-			if (_1._0024cwA(0) >= achievementCondition.ConditionParam2.get_Item(0))
+			if (p1._0024wwA(0) >= achievementCondition.ConditionParam2.get_Item(0))
 			{
-				_1.m_isFail = true;
-				_1.m_isMatch = false;
+				p1.m_isFail = true;
+				p1.m_isMatch = false;
 			}
 		}
 	}
 
-	private void _0024PVA(BattleAchievement _1)
+	private void _0024JwA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CharFlagCountGreaterEqual || _1.m_isFail)
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CharFlagCountGreaterEqual || p1.m_isFail)
 		{
 			return;
 		}
-		if (achievementCondition.ConditionParam2.Count > 1 && _0024qU._0024izC() > achievementCondition.ConditionParam2.get_Item(1))
+		if (achievementCondition.ConditionParam2.Count > 1 && _0024Bv._0024jad() > achievementCondition.ConditionParam2.get_Item(1))
 		{
-			_1.m_isFail = true;
+			p1.m_isFail = true;
 			return;
 		}
 		int num = 0;
 		if (achievementCondition.ConditionParam4.Count == 0)
 		{
-			num += m_owner._0024ZCd()._0024Wgd(0, achievementCondition.ConditionParam1.get_Item(0));
+			num += m_owner._0024Bed()._0024Yhd(0, achievementCondition.ConditionParam1.get_Item(0));
 		}
 		else
 		{
 			for (int i = 0; i < achievementCondition.ConditionParam4.Count; i++)
 			{
-				num += m_owner._0024ZCd()._0024Wgd(achievementCondition.ConditionParam4.get_Item(i), achievementCondition.ConditionParam1.get_Item(0));
+				num += m_owner._0024Bed()._0024Yhd(achievementCondition.ConditionParam4.get_Item(i), achievementCondition.ConditionParam1.get_Item(0));
 			}
 		}
-		_1.m_isMatch = num >= achievementCondition.ConditionParam2.get_Item(0);
+		p1.m_isMatch = num >= achievementCondition.ConditionParam2.get_Item(0);
 	}
 
-	private void _0024qVA(BattleAchievement _1)
+	private void _0024kwA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CharFlagCountLessEqual || _1.m_isFail || (achievementCondition.ConditionParam2.Count > 1 && _0024qU._0024izC() > achievementCondition.ConditionParam2.get_Item(1)))
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CharFlagCountLessEqual || p1.m_isFail || (achievementCondition.ConditionParam2.Count > 1 && _0024Bv._0024jad() > achievementCondition.ConditionParam2.get_Item(1)))
 		{
 			return;
 		}
 		int num = 0;
 		if (achievementCondition.ConditionParam4.Count == 0)
 		{
-			num += m_owner._0024ZCd()._0024Wgd(0, achievementCondition.ConditionParam1.get_Item(0));
+			num += m_owner._0024Bed()._0024Yhd(0, achievementCondition.ConditionParam1.get_Item(0));
 		}
 		else
 		{
 			for (int i = 0; i < achievementCondition.ConditionParam4.Count; i++)
 			{
-				num += m_owner._0024ZCd()._0024Wgd(achievementCondition.ConditionParam4.get_Item(i), achievementCondition.ConditionParam1.get_Item(0));
+				num += m_owner._0024Bed()._0024Yhd(achievementCondition.ConditionParam4.get_Item(i), achievementCondition.ConditionParam1.get_Item(0));
 			}
 		}
 		if (num > achievementCondition.ConditionParam2.get_Item(0))
 		{
-			_1.m_isFail = true;
+			p1.m_isFail = true;
 		}
 	}
 
-	private void _0024QVA(BattleAchievement _1)
+	private void _0024KwA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_ActorFlagCountGreaterEqual || _1.m_isFail)
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_ActorFlagCountGreaterEqual || p1.m_isFail)
 		{
 			return;
 		}
-		if (achievementCondition.ConditionParam2.Count > 1 && _0024qU._0024izC() > achievementCondition.ConditionParam2.get_Item(1))
+		if (achievementCondition.ConditionParam2.Count > 1 && _0024Bv._0024jad() > achievementCondition.ConditionParam2.get_Item(1))
 		{
-			_1.m_isFail = true;
+			p1.m_isFail = true;
 			return;
 		}
 		int num = 0;
 		for (int i = 0; i < achievementCondition.ConditionParam4.Count; i++)
 		{
-			num += m_owner._0024ZCd()._0024Xgd(achievementCondition.ConditionParam4.get_Item(i), achievementCondition.ConditionParam1.get_Item(0));
+			num += m_owner._0024Bed()._0024Zhd(achievementCondition.ConditionParam4.get_Item(i), achievementCondition.ConditionParam1.get_Item(0));
 		}
-		_1.m_isMatch = num >= achievementCondition.ConditionParam2.get_Item(0);
+		p1.m_isMatch = num >= achievementCondition.ConditionParam2.get_Item(0);
 	}
 
-	private void _0024rVA(BattleAchievement _1)
+	private void _0024lwA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_ActorFlagCountLessEqual && !_1.m_isFail && (achievementCondition.ConditionParam2.Count <= 1 || _0024qU._0024izC() <= achievementCondition.ConditionParam2.get_Item(1)))
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_ActorFlagCountLessEqual && !p1.m_isFail && (achievementCondition.ConditionParam2.Count <= 1 || _0024Bv._0024jad() <= achievementCondition.ConditionParam2.get_Item(1)))
 		{
 			int num = 0;
 			for (int i = 0; i < achievementCondition.ConditionParam4.Count; i++)
 			{
-				num += m_owner._0024ZCd()._0024Xgd(achievementCondition.ConditionParam4.get_Item(i), achievementCondition.ConditionParam1.get_Item(0));
+				num += m_owner._0024Bed()._0024Zhd(achievementCondition.ConditionParam4.get_Item(i), achievementCondition.ConditionParam1.get_Item(0));
 			}
 			if (num > achievementCondition.ConditionParam2.get_Item(0))
 			{
-				_1.m_isFail = true;
+				p1.m_isFail = true;
 			}
 		}
 	}
 
-	private void _0024RVA(BattleAchievement _1, BattleActorChar _1, BattleActorChar _1)
+	private void _0024LwA(BattleAchievement p1, BattleActorChar p2, BattleActorChar p3)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_TeamKillCharacterCount || _1.m_isFail || !achievementCondition.ConditionParam1.Contains((int)_1._0024gFC()) || !achievementCondition.ConditionParam2.Contains(_1._0024MIC()))
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_TeamKillCharacterCount || p1.m_isFail || !achievementCondition.ConditionParam1.Contains((int)p2._0024BGC()) || !achievementCondition.ConditionParam2.Contains(p3._0024IJC()))
 		{
 			return;
 		}
 		for (int i = 0; i < achievementCondition.ConditionParam1.Count && i < achievementCondition.ConditionParam2.Count; i++)
 		{
-			if (achievementCondition.ConditionParam1.get_Item(i) == (int)_1._0024gFC() && achievementCondition.ConditionParam2.get_Item(i) == _1._0024MIC())
+			if (achievementCondition.ConditionParam1.get_Item(i) == (int)p2._0024BGC() && achievementCondition.ConditionParam2.get_Item(i) == p3._0024IJC())
 			{
-				_1._0024CwA(i, _1._0024cwA(i) + 1);
+				p1._0024WwA(i, p1._0024wwA(i) + 1);
 			}
 		}
 		bool flag = true;
 		for (int j = 0; j < achievementCondition.ConditionParam4.Count; j++)
 		{
-			if (_1._0024cwA(j) < achievementCondition.ConditionParam4.get_Item(j))
+			if (p1._0024wwA(j) < achievementCondition.ConditionParam4.get_Item(j))
 			{
 				flag = false;
 				break;
@@ -1038,27 +1038,27 @@ public class BattleCompAchievement : BattleCompBase, IBattleCompAchievement, IBa
 		}
 		if (flag)
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024sVA(BattleAchievement _1, BattleActorChar _1, BattleActorChar _1)
+	private void _0024mwA(BattleAchievement p1, BattleActorChar p2, BattleActorChar p3)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_TeamKillCharacterCountCalcMode2 && !_1.m_isFail && achievementCondition.ConditionParam1.Contains((int)_1._0024gFC()) && achievementCondition.ConditionParam2.Contains(_1._0024MIC()))
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if (achievementCondition.ConditionType == BattleAchievementConditionType.BattleAchievementConditionType_TeamKillCharacterCountCalcMode2 && !p1.m_isFail && achievementCondition.ConditionParam1.Contains((int)p2._0024BGC()) && achievementCondition.ConditionParam2.Contains(p3._0024IJC()))
 		{
-			_1._0024CwA(0, _1._0024cwA(0) + 1);
-			if (_1._0024cwA(0) >= achievementCondition.ConditionParam4.get_Item(0))
+			p1._0024WwA(0, p1._0024wwA(0) + 1);
+			if (p1._0024wwA(0) >= achievementCondition.ConditionParam4.get_Item(0))
 			{
-				_1.m_isMatch = true;
+				p1.m_isMatch = true;
 			}
 		}
 	}
 
-	private void _0024SVA(BattleAchievement _1)
+	private void _0024MwA(BattleAchievement p1)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
-		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CharacterAliveCount || _1.m_isFail)
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
+		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CharacterAliveCount || p1.m_isFail)
 		{
 			return;
 		}
@@ -1066,19 +1066,19 @@ public class BattleCompAchievement : BattleCompBase, IBattleCompAchievement, IBa
 		{
 			int num = 0;
 			int num2 = achievementCondition.ConditionParam1.get_Item(i);
-			foreach (BattleActorChar item in _0024PU._0024qUC())
+			foreach (BattleActorChar item in _0024bv._0024QVC())
 			{
-				if (item._0024MIC() == num2 && !item._0024MFC())
+				if (item._0024IJC() == num2 && !item._0024iGC())
 				{
 					num++;
 				}
 			}
-			_1._0024CwA(i, num);
+			p1._0024WwA(i, num);
 		}
 		bool flag = true;
 		for (int j = 0; j < achievementCondition.ConditionParam2.Count; j++)
 		{
-			if (_1._0024cwA(j) < achievementCondition.ConditionParam2.get_Item(j))
+			if (p1._0024wwA(j) < achievementCondition.ConditionParam2.get_Item(j))
 			{
 				flag = false;
 				break;
@@ -1086,65 +1086,65 @@ public class BattleCompAchievement : BattleCompBase, IBattleCompAchievement, IBa
 		}
 		if (flag)
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024tVA(BattleAchievement _1, int _1, int _1)
+	private void _0024nwA(BattleAchievement p1, int p2, int p3)
 	{
-		if (_1.m_isFail || _1.m_isMatch)
+		if (p1.m_isFail || p1.m_isMatch)
 		{
 			return;
 		}
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_TeamTypeAttachBuf || achievementCondition.ConditionParam1.Count <= 0 || achievementCondition.ConditionParam2.Count <= 0 || achievementCondition.ConditionParam4.Count <= 0)
 		{
 			return;
 		}
-		BattleActorBase battleActorBase = _0024PU._0024oUC(_1);
-		if (battleActorBase == null || battleActorBase._0024MFC() || !achievementCondition.ConditionParam1.Contains((int)battleActorBase._0024gFC()) || !achievementCondition.ConditionParam2.Contains(_1) || _1._0024bwA(_1))
+		BattleActorBase battleActorBase = _0024bv._0024OVC(p2);
+		if (battleActorBase == null || battleActorBase._0024iGC() || !achievementCondition.ConditionParam1.Contains((int)battleActorBase._0024BGC()) || !achievementCondition.ConditionParam2.Contains(p3) || p1._0024vwA(p2))
 		{
 			return;
 		}
-		_1._0024AwA(_1);
+		p1._0024UwA(p2);
 		int num = 0;
-		for (int i = 0; i < _1._0024awA(); i++)
+		for (int i = 0; i < p1._0024uwA(); i++)
 		{
-			if (_1._0024cwA(i) != 0)
+			if (p1._0024wwA(i) != 0)
 			{
 				num++;
 			}
 		}
 		if (num >= achievementCondition.ConditionParam4.get_Item(0))
 		{
-			_1.m_isMatch = true;
+			p1.m_isMatch = true;
 		}
 	}
 
-	private void _0024TVA(BattleAchievement _1, int _1, int _1)
+	private void _0024NwA(BattleAchievement p1, int p2, int p3)
 	{
-		ConfigDataBattleAchievementCondition achievementCondition = _1.m_confInfo.AchievementCondition;
+		ConfigDataBattleAchievementCondition achievementCondition = p1.m_confInfo.AchievementCondition;
 		if (achievementCondition.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_CampActorAttachBuf || achievementCondition.ConditionParam1.Count <= 0 || achievementCondition.ConditionParam2.Count <= 0 || achievementCondition.ConditionParam4.Count <= 0)
 		{
 			return;
 		}
-		BattleActorBase battleActorBase = _0024PU._0024oUC(_1);
-		if (battleActorBase != null && !battleActorBase._0024MFC() && achievementCondition.ConditionParam1.Contains((int)battleActorBase._0024gFC()) && achievementCondition.ConditionParam2.Contains(_1))
+		BattleActorBase battleActorBase = _0024bv._0024OVC(p2);
+		if (battleActorBase != null && !battleActorBase._0024iGC() && achievementCondition.ConditionParam1.Contains((int)battleActorBase._0024BGC()) && achievementCondition.ConditionParam2.Contains(p3))
 		{
 			if (achievementCondition.ConditionParam4.get_Item(0) == 1)
 			{
-				_1.m_isMatch = true;
+				p1.m_isMatch = true;
 			}
 			else if (achievementCondition.ConditionParam4.get_Item(0) == 0)
 			{
-				_1.m_isFail = true;
+				p1.m_isFail = true;
 			}
 		}
 	}
 
-	private void _0024uVA()
+	private void _0024owA()
 	{
-		foreach (BattleAchievement item in _0024RU)
+		foreach (BattleAchievement item in _0024dv)
 		{
 			item.m_isMatch = false;
 		}

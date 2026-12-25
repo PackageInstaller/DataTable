@@ -103,24 +103,24 @@ public class CastSkillProcessAdapter : AttackBaseProcessAdapter
 		SequenceProcessClip sequenceProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<SequenceProcessClip>();
 		if (skillAdapter == null)
 		{
-			sequenceProcessClip.Add(SetCombatStateProcessClip.Create(SceneActorMaterialHandle.Switch2CombatState.PositiveSwitch2CombatScene, m_attackProcess.m_owner._0024AFC()));
+			sequenceProcessClip.Add(SetCombatStateProcessClip.Create(SceneActorMaterialHandle.Switch2CombatState.PositiveSwitch2CombatScene, m_attackProcess.m_owner._0024wgC()));
 			List<int> list = new List<int>();
-			list.AddRange(m_attackProcess._0024LZA());
+			list.AddRange(m_attackProcess._0024qab());
 			sequenceProcessClip.Add(SetCombatStateProcessClip.Create(SceneActorMaterialHandle.Switch2CombatState.PassiveSwitch2CombatScene, list));
 		}
 		sequenceProcessClip.Add(AddCombatUIPerformProcessClip());
 		int num = 0;
 		if (m_attackProcess != null)
 		{
-			foreach (int item in m_attackProcess._0024LZA())
+			foreach (int item in m_attackProcess._0024qab())
 			{
-				if (BattleHelper._0024qUb(item))
+				if (BattleHelper._0024Xvb(item))
 				{
 					num++;
 				}
 			}
 		}
-		bool flag = m_attacker != null && !BattleHelper._0024qUb(m_attacker.ActorId);
+		bool flag = m_attacker != null && !BattleHelper._0024Xvb(m_attacker.ActorId);
 		if ((!isScenePerformance && !needShowAnimation) || (flag && num == 0))
 		{
 			sequenceProcessClip.Add(GetOtherProcessClip());
@@ -135,12 +135,12 @@ public class CastSkillProcessAdapter : AttackBaseProcessAdapter
 				cameraFocusPosProcessClip.lookAtTrans = m_attacker.transform;
 				sequenceProcessClip.Add(cameraFocusPosProcessClip);
 			}
-			int num2 = 0;
+			int p = 0;
 			if (m_attackProcess != null)
 			{
-				num2 = m_attackProcess._0024LZA().First();
+				p = m_attackProcess._0024qab().First();
 			}
-			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num2);
+			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p);
 			if (sceneActor != null)
 			{
 				CameraFocusPosProcessClip cameraFocusPosProcessClip2 = Singleton<ClassPoolManager>.Instance.Fetch<CameraFocusPosProcessClip>();
@@ -154,29 +154,29 @@ public class CastSkillProcessAdapter : AttackBaseProcessAdapter
 			cameraFocusPosProcessClip3.lookAtTrans = m_attacker.transform;
 			sequenceProcessClip.Add(cameraFocusPosProcessClip3);
 		}
-		Grid2D  = default;
-		if (m_attacker != null && m_attacker.canRotate && Singleton<BattlePredictManager>.Instance.CheckIsPredictSkill(m_attacker.ActorId, m_skillInfo.ID, ref ))
+		Grid2D p2 = default;
+		if (m_attacker != null && m_attacker.canRotate && Singleton<BattlePredictManager>.Instance.CheckIsPredictSkill(m_attacker.ActorId, m_skillInfo.ID, ref p2))
 		{
 			TurnDirProcessClip turnDirProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<TurnDirProcessClip>();
 			turnDirProcessClip.actorId = m_attacker.ActorId;
-			turnDirProcessClip.targetGrid = ;
+			turnDirProcessClip.targetGrid = p2;
 			turnDirProcessClip.isImmediate = true;
 			sequenceProcessClip.Add(turnDirProcessClip);
 		}
-		sequenceProcessClip.Add(m_dramaHandler.GetDramaTimelineProcessClip(out var _2));
+		sequenceProcessClip.Add(m_dramaHandler.GetDramaTimelineProcessClip(out var p3));
 		ParallelProcessClip parallelProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ParallelProcessClip>();
 		if (!HasParentOf(ProcessType.ProcessType_SkillHead))
 		{
 			parallelProcessClip.Add(DelayProcessClip.Create(BattlePipelineTimeSetting.Instance.m_timeOfSubSkillMinType));
 		}
 		parallelProcessClip.Add(sequenceProcessClip);
-		parallelProcessClip.Add(GetLastDramaFinishClip(_2));
+		parallelProcessClip.Add(GetLastDramaFinishClip(p3));
 		return parallelProcessClip;
 	}
 
 	protected virtual ProcessClip AddCombatUIPerformProcessClip()
 	{
-		return CombatUIPerformProcessClip.Create(m_attackProcess, _1: false);
+		return CombatUIPerformProcessClip.Create(m_attackProcess, p2: false);
 	}
 
 	protected override ConfigDataDramaBehavior GetDramaBehavior()
@@ -199,8 +199,8 @@ public class CastSkillProcessAdapter : AttackBaseProcessAdapter
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(originCastSkillId);
 			if (configDataSkillInfo != null && configDataCharacterShowInfo != null)
 			{
-				int num = BattleHelper._0024zub(configDataCharacterShowInfo, configDataSkillInfo, m_attackProcess.Type);
-				ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(num);
+				int p = BattleHelper._0024Gvb(configDataCharacterShowInfo, configDataSkillInfo, m_attackProcess.Type);
+				ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(p);
 				if (configDataDramaBehavior != null)
 				{
 					m_overrideCastShowId = configDataDramaBehavior.ExtraDramaBehaviorIds.GetValueSafely(0, 0);
@@ -226,8 +226,8 @@ public class CastSkillProcessAdapter : AttackBaseProcessAdapter
 		if (skillAdapter == null)
 		{
 			List<int> list = new List<int>();
-			list.Add(m_attackProcess.m_owner._0024AFC());
-			list.AddRange(m_attackProcess._0024LZA());
+			list.Add(m_attackProcess.m_owner._0024wgC());
+			list.AddRange(m_attackProcess._0024qab());
 			return SetCombatStateProcessClip.Create(SceneActorMaterialHandle.Switch2CombatState.Switch2BattleScene, list);
 		}
 		return base.GetEndProcessClip();
@@ -261,7 +261,7 @@ public class CastSkillProcessAdapter : AttackBaseProcessAdapter
 			{
 				continue;
 			}
-			int num = actionProcess.m_owner._0024AFC();
+			int num = actionProcess.m_owner._0024wgC();
 			if (num <= 0)
 			{
 				continue;
@@ -269,7 +269,7 @@ public class CastSkillProcessAdapter : AttackBaseProcessAdapter
 			int num2 = -1;
 			for (int j = 0; j < m_processList.Count && j < i; j++)
 			{
-				if (m_processList.get_Item(j).m_owner != null && m_processList.get_Item(j).m_owner._0024AFC() == num)
+				if (m_processList.get_Item(j).m_owner != null && m_processList.get_Item(j).m_owner._0024wgC() == num)
 				{
 					num2 = j;
 					break;
@@ -315,15 +315,15 @@ public class CastSkillProcessAdapter : AttackBaseProcessAdapter
 		return parallelProcessClip;
 	}
 
-	private bool IsTriggerProcessMissingInCurrentBlock(ActionProcess _1)
+	private bool IsTriggerProcessMissingInCurrentBlock(ActionProcess p1)
 	{
-		if (_1 == null || _1.m_trigerByProcessId == 0)
+		if (p1 == null || p1.m_trigerByProcessId == 0)
 		{
 			return false;
 		}
 		for (int i = 0; i < m_processList.Count; i++)
 		{
-			if (m_processList.get_Item(i).m_id == _1.m_trigerByProcessId)
+			if (m_processList.get_Item(i).m_id == p1.m_trigerByProcessId)
 			{
 				return false;
 			}

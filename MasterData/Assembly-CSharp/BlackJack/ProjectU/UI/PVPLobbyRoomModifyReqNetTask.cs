@@ -8,11 +8,11 @@ public class PVPLobbyRoomModifyReqNetTask : NetWorkTaskBase<PVPLobbyRoomModifyRe
 
 	private readonly PVPLobbyRoomInitInfo RoomInitInfo;
 
-	public PVPLobbyRoomModifyReqNetTask(int _1, PVPLobbyRoomInitInfo _1)
+	public PVPLobbyRoomModifyReqNetTask(int p1, PVPLobbyRoomInitInfo p2)
 	{
 		m_autoRetry = false;
-		RoomId = _1;
-		RoomInitInfo = _1;
+		RoomId = p1;
+		RoomInitInfo = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class PVPLobbyRoomModifyReqNetTask : NetWorkTaskBase<PVPLobbyRoomModifyRe
 		m_playerContext.EventOnPVPLobbyRoomModifyAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

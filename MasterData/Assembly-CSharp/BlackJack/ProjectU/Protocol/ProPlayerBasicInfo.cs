@@ -648,54 +648,54 @@ public sealed class ProPlayerBasicInfo : IMessage<ProPlayerBasicInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProPlayerBasicInfo(ProPlayerBasicInfo _1)
+	public ProPlayerBasicInfo(ProPlayerBasicInfo p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		PlayerName_ = _1.PlayerName_;
-		Gender_ = _1.Gender_;
-		PlayerLevel_ = _1.PlayerLevel_;
-		Exp_ = _1.Exp_;
-		HeadIcon_ = _1.HeadIcon_;
-		PlayerActionNextFlushTime_ = _1.PlayerActionNextFlushTime_;
-		GuideCompleteFlags_ = _1.GuideCompleteFlags_.Clone();
-		Energy_ = _1.Energy_;
-		Currencies_ = _1.Currencies_.Clone();
-		ArenaTicket_ = _1.ArenaTicket_;
-		UnlockedHeadFrameIds_ = _1.UnlockedHeadFrameIds_.Clone();
-		BuyEnergyTimesDaily_ = _1.BuyEnergyTimesDaily_;
-		EnergyFlushTime_ = _1.EnergyFlushTime_;
-		CreateTime_ = _1.CreateTime_;
-		HasGuideChangeName_ = _1.HasGuideChangeName_;
-		FuncOpenFlags_ = _1.FuncOpenFlags_.Clone();
-		UnlockedPetIds_ = _1.UnlockedPetIds_.Clone();
-		PetId_ = _1.PetId_;
-		RechargeRMBCount_ = _1.RechargeRMBCount_;
-		DailyGotLimitCurrencies_ = _1.DailyGotLimitCurrencies_.Clone();
-		ArenaBattleInvitationFlag_ = _1.ArenaBattleInvitationFlag_;
-		ServerCreateTime_ = _1.ServerCreateTime_;
-		NoviceSpeedInfo_ = ((_1.NoviceSpeedInfo_ != null) ? _1.NoviceSpeedInfo_.Clone() : null);
-		PeakArenaFlag_ = _1.PeakArenaFlag_.Clone();
-		UnlockedTitleIds_ = _1.UnlockedTitleIds_.Clone();
-		UnlockedBadgeAndDateTime_ = _1.UnlockedBadgeAndDateTime_.Clone();
-		UnlockTrophyRarityAndCount_ = _1.UnlockTrophyRarityAndCount_.Clone();
-		EquipBadgeIds_ = _1.EquipBadgeIds_.Clone();
-		EquipBadgeGainDateTimes_ = _1.EquipBadgeGainDateTimes_.Clone();
-		EquipTitleId_ = _1.EquipTitleId_;
-		RetrievalInfo_ = ((_1.RetrievalInfo_ != null) ? _1.RetrievalInfo_.Clone() : null);
-		TimeoutTitleIds_ = _1.TimeoutTitleIds_.Clone();
-		CharacterShowSwitchStates_ = _1.CharacterShowSwitchStates_.Clone();
-		WeeklyGotLimitCurrencies_ = _1.WeeklyGotLimitCurrencies_.Clone();
-		BanNameChangeEndTime_ = _1.BanNameChangeEndTime_;
-		UnlockedHeadIconIds_ = _1.UnlockedHeadIconIds_.Clone();
-		HeadBattleShow_ = _1.HeadBattleShow_;
-		VoucherNum_ = _1.VoucherNum_;
-		BoxEnergy_ = _1.BoxEnergy_;
-		BoxEnergyFlush_ = _1.BoxEnergyFlush_;
-		BoxEnergyInit_ = _1.BoxEnergyInit_;
-		LogoutTime_ = _1.LogoutTime_;
-		BackFlowTime_ = _1.BackFlowTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		PlayerName_ = p1.PlayerName_;
+		Gender_ = p1.Gender_;
+		PlayerLevel_ = p1.PlayerLevel_;
+		Exp_ = p1.Exp_;
+		HeadIcon_ = p1.HeadIcon_;
+		PlayerActionNextFlushTime_ = p1.PlayerActionNextFlushTime_;
+		GuideCompleteFlags_ = p1.GuideCompleteFlags_.Clone();
+		Energy_ = p1.Energy_;
+		Currencies_ = p1.Currencies_.Clone();
+		ArenaTicket_ = p1.ArenaTicket_;
+		UnlockedHeadFrameIds_ = p1.UnlockedHeadFrameIds_.Clone();
+		BuyEnergyTimesDaily_ = p1.BuyEnergyTimesDaily_;
+		EnergyFlushTime_ = p1.EnergyFlushTime_;
+		CreateTime_ = p1.CreateTime_;
+		HasGuideChangeName_ = p1.HasGuideChangeName_;
+		FuncOpenFlags_ = p1.FuncOpenFlags_.Clone();
+		UnlockedPetIds_ = p1.UnlockedPetIds_.Clone();
+		PetId_ = p1.PetId_;
+		RechargeRMBCount_ = p1.RechargeRMBCount_;
+		DailyGotLimitCurrencies_ = p1.DailyGotLimitCurrencies_.Clone();
+		ArenaBattleInvitationFlag_ = p1.ArenaBattleInvitationFlag_;
+		ServerCreateTime_ = p1.ServerCreateTime_;
+		NoviceSpeedInfo_ = ((p1.NoviceSpeedInfo_ != null) ? p1.NoviceSpeedInfo_.Clone() : null);
+		PeakArenaFlag_ = p1.PeakArenaFlag_.Clone();
+		UnlockedTitleIds_ = p1.UnlockedTitleIds_.Clone();
+		UnlockedBadgeAndDateTime_ = p1.UnlockedBadgeAndDateTime_.Clone();
+		UnlockTrophyRarityAndCount_ = p1.UnlockTrophyRarityAndCount_.Clone();
+		EquipBadgeIds_ = p1.EquipBadgeIds_.Clone();
+		EquipBadgeGainDateTimes_ = p1.EquipBadgeGainDateTimes_.Clone();
+		EquipTitleId_ = p1.EquipTitleId_;
+		RetrievalInfo_ = ((p1.RetrievalInfo_ != null) ? p1.RetrievalInfo_.Clone() : null);
+		TimeoutTitleIds_ = p1.TimeoutTitleIds_.Clone();
+		CharacterShowSwitchStates_ = p1.CharacterShowSwitchStates_.Clone();
+		WeeklyGotLimitCurrencies_ = p1.WeeklyGotLimitCurrencies_.Clone();
+		BanNameChangeEndTime_ = p1.BanNameChangeEndTime_;
+		UnlockedHeadIconIds_ = p1.UnlockedHeadIconIds_.Clone();
+		HeadBattleShow_ = p1.HeadBattleShow_;
+		VoucherNum_ = p1.VoucherNum_;
+		BoxEnergy_ = p1.BoxEnergy_;
+		BoxEnergyFlush_ = p1.BoxEnergyFlush_;
+		BoxEnergyInit_ = p1.BoxEnergyInit_;
+		LogoutTime_ = p1.LogoutTime_;
+		BackFlowTime_ = p1.BackFlowTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -705,199 +705,199 @@ public sealed class ProPlayerBasicInfo : IMessage<ProPlayerBasicInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPlayerBasicInfo);
+		return Equals(p1 as ProPlayerBasicInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPlayerBasicInfo _1)
+	public bool Equals(ProPlayerBasicInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (PlayerName != _1.PlayerName)
+		if (PlayerName != p1.PlayerName)
 		{
 			return false;
 		}
-		if (Gender != _1.Gender)
+		if (Gender != p1.Gender)
 		{
 			return false;
 		}
-		if (PlayerLevel != _1.PlayerLevel)
+		if (PlayerLevel != p1.PlayerLevel)
 		{
 			return false;
 		}
-		if (Exp != _1.Exp)
+		if (Exp != p1.Exp)
 		{
 			return false;
 		}
-		if (HeadIcon != _1.HeadIcon)
+		if (HeadIcon != p1.HeadIcon)
 		{
 			return false;
 		}
-		if (PlayerActionNextFlushTime != _1.PlayerActionNextFlushTime)
+		if (PlayerActionNextFlushTime != p1.PlayerActionNextFlushTime)
 		{
 			return false;
 		}
-		if (!GuideCompleteFlags_.Equals(_1.GuideCompleteFlags_))
+		if (!GuideCompleteFlags_.Equals(p1.GuideCompleteFlags_))
 		{
 			return false;
 		}
-		if (Energy != _1.Energy)
+		if (Energy != p1.Energy)
 		{
 			return false;
 		}
-		if (!Currencies_.Equals(_1.Currencies_))
+		if (!Currencies_.Equals(p1.Currencies_))
 		{
 			return false;
 		}
-		if (ArenaTicket != _1.ArenaTicket)
+		if (ArenaTicket != p1.ArenaTicket)
 		{
 			return false;
 		}
-		if (!UnlockedHeadFrameIds_.Equals(_1.UnlockedHeadFrameIds_))
+		if (!UnlockedHeadFrameIds_.Equals(p1.UnlockedHeadFrameIds_))
 		{
 			return false;
 		}
-		if (BuyEnergyTimesDaily != _1.BuyEnergyTimesDaily)
+		if (BuyEnergyTimesDaily != p1.BuyEnergyTimesDaily)
 		{
 			return false;
 		}
-		if (EnergyFlushTime != _1.EnergyFlushTime)
+		if (EnergyFlushTime != p1.EnergyFlushTime)
 		{
 			return false;
 		}
-		if (CreateTime != _1.CreateTime)
+		if (CreateTime != p1.CreateTime)
 		{
 			return false;
 		}
-		if (HasGuideChangeName != _1.HasGuideChangeName)
+		if (HasGuideChangeName != p1.HasGuideChangeName)
 		{
 			return false;
 		}
-		if (!FuncOpenFlags_.Equals(_1.FuncOpenFlags_))
+		if (!FuncOpenFlags_.Equals(p1.FuncOpenFlags_))
 		{
 			return false;
 		}
-		if (!UnlockedPetIds_.Equals(_1.UnlockedPetIds_))
+		if (!UnlockedPetIds_.Equals(p1.UnlockedPetIds_))
 		{
 			return false;
 		}
-		if (PetId != _1.PetId)
+		if (PetId != p1.PetId)
 		{
 			return false;
 		}
-		if (RechargeRMBCount != _1.RechargeRMBCount)
+		if (RechargeRMBCount != p1.RechargeRMBCount)
 		{
 			return false;
 		}
-		if (!DailyGotLimitCurrencies_.Equals(_1.DailyGotLimitCurrencies_))
+		if (!DailyGotLimitCurrencies_.Equals(p1.DailyGotLimitCurrencies_))
 		{
 			return false;
 		}
-		if (ArenaBattleInvitationFlag != _1.ArenaBattleInvitationFlag)
+		if (ArenaBattleInvitationFlag != p1.ArenaBattleInvitationFlag)
 		{
 			return false;
 		}
-		if (ServerCreateTime != _1.ServerCreateTime)
+		if (ServerCreateTime != p1.ServerCreateTime)
 		{
 			return false;
 		}
-		if (!object.Equals(NoviceSpeedInfo, _1.NoviceSpeedInfo))
+		if (!object.Equals(NoviceSpeedInfo, p1.NoviceSpeedInfo))
 		{
 			return false;
 		}
-		if (!PeakArenaFlag_.Equals(_1.PeakArenaFlag_))
+		if (!PeakArenaFlag_.Equals(p1.PeakArenaFlag_))
 		{
 			return false;
 		}
-		if (!UnlockedTitleIds_.Equals(_1.UnlockedTitleIds_))
+		if (!UnlockedTitleIds_.Equals(p1.UnlockedTitleIds_))
 		{
 			return false;
 		}
-		if (!UnlockedBadgeAndDateTime.Equals(_1.UnlockedBadgeAndDateTime))
+		if (!UnlockedBadgeAndDateTime.Equals(p1.UnlockedBadgeAndDateTime))
 		{
 			return false;
 		}
-		if (!UnlockTrophyRarityAndCount.Equals(_1.UnlockTrophyRarityAndCount))
+		if (!UnlockTrophyRarityAndCount.Equals(p1.UnlockTrophyRarityAndCount))
 		{
 			return false;
 		}
-		if (!EquipBadgeIds_.Equals(_1.EquipBadgeIds_))
+		if (!EquipBadgeIds_.Equals(p1.EquipBadgeIds_))
 		{
 			return false;
 		}
-		if (!EquipBadgeGainDateTimes_.Equals(_1.EquipBadgeGainDateTimes_))
+		if (!EquipBadgeGainDateTimes_.Equals(p1.EquipBadgeGainDateTimes_))
 		{
 			return false;
 		}
-		if (EquipTitleId != _1.EquipTitleId)
+		if (EquipTitleId != p1.EquipTitleId)
 		{
 			return false;
 		}
-		if (!object.Equals(RetrievalInfo, _1.RetrievalInfo))
+		if (!object.Equals(RetrievalInfo, p1.RetrievalInfo))
 		{
 			return false;
 		}
-		if (!TimeoutTitleIds_.Equals(_1.TimeoutTitleIds_))
+		if (!TimeoutTitleIds_.Equals(p1.TimeoutTitleIds_))
 		{
 			return false;
 		}
-		if (!CharacterShowSwitchStates_.Equals(_1.CharacterShowSwitchStates_))
+		if (!CharacterShowSwitchStates_.Equals(p1.CharacterShowSwitchStates_))
 		{
 			return false;
 		}
-		if (!WeeklyGotLimitCurrencies_.Equals(_1.WeeklyGotLimitCurrencies_))
+		if (!WeeklyGotLimitCurrencies_.Equals(p1.WeeklyGotLimitCurrencies_))
 		{
 			return false;
 		}
-		if (BanNameChangeEndTime != _1.BanNameChangeEndTime)
+		if (BanNameChangeEndTime != p1.BanNameChangeEndTime)
 		{
 			return false;
 		}
-		if (!UnlockedHeadIconIds_.Equals(_1.UnlockedHeadIconIds_))
+		if (!UnlockedHeadIconIds_.Equals(p1.UnlockedHeadIconIds_))
 		{
 			return false;
 		}
-		if (HeadBattleShow != _1.HeadBattleShow)
+		if (HeadBattleShow != p1.HeadBattleShow)
 		{
 			return false;
 		}
-		if (VoucherNum != _1.VoucherNum)
+		if (VoucherNum != p1.VoucherNum)
 		{
 			return false;
 		}
-		if (BoxEnergy != _1.BoxEnergy)
+		if (BoxEnergy != p1.BoxEnergy)
 		{
 			return false;
 		}
-		if (BoxEnergyFlush != _1.BoxEnergyFlush)
+		if (BoxEnergyFlush != p1.BoxEnergyFlush)
 		{
 			return false;
 		}
-		if (BoxEnergyInit != _1.BoxEnergyInit)
+		if (BoxEnergyInit != p1.BoxEnergyInit)
 		{
 			return false;
 		}
-		if (LogoutTime != _1.LogoutTime)
+		if (LogoutTime != p1.LogoutTime)
 		{
 			return false;
 		}
-		if (BackFlowTime != _1.BackFlowTime)
+		if (BackFlowTime != p1.BackFlowTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -1046,167 +1046,167 @@ public sealed class ProPlayerBasicInfo : IMessage<ProPlayerBasicInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (PlayerName.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(PlayerName);
+			p1.WriteRawTag(18);
+			p1.WriteString(PlayerName);
 		}
 		if (Gender != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Gender);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Gender);
 		}
 		if (PlayerLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PlayerLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PlayerLevel);
 		}
 		if (Exp != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Exp);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Exp);
 		}
 		if (HeadIcon != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(HeadIcon);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(HeadIcon);
 		}
 		if (PlayerActionNextFlushTime != 0L)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt64(PlayerActionNextFlushTime);
+			p1.WriteRawTag(56);
+			p1.WriteInt64(PlayerActionNextFlushTime);
 		}
-		GuideCompleteFlags_.WriteTo(_1, _repeated_GuideCompleteFlags_codec);
+		GuideCompleteFlags_.WriteTo(p1, _repeated_GuideCompleteFlags_codec);
 		if (Energy != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(Energy);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(Energy);
 		}
-		Currencies_.WriteTo(_1, _repeated_Currencies_codec);
+		Currencies_.WriteTo(p1, _repeated_Currencies_codec);
 		if (ArenaTicket != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(ArenaTicket);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(ArenaTicket);
 		}
-		UnlockedHeadFrameIds_.WriteTo(_1, _repeated_UnlockedHeadFrameIds_codec);
+		UnlockedHeadFrameIds_.WriteTo(p1, _repeated_UnlockedHeadFrameIds_codec);
 		if (BuyEnergyTimesDaily != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(BuyEnergyTimesDaily);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(BuyEnergyTimesDaily);
 		}
 		if (EnergyFlushTime != 0L)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt64(EnergyFlushTime);
+			p1.WriteRawTag(112);
+			p1.WriteInt64(EnergyFlushTime);
 		}
 		if (CreateTime != 0L)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt64(CreateTime);
+			p1.WriteRawTag(120);
+			p1.WriteInt64(CreateTime);
 		}
 		if (HasGuideChangeName)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteBool(HasGuideChangeName);
+			p1.WriteRawTag(128, 1);
+			p1.WriteBool(HasGuideChangeName);
 		}
-		FuncOpenFlags_.WriteTo(_1, _repeated_FuncOpenFlags_codec);
-		UnlockedPetIds_.WriteTo(_1, _repeated_UnlockedPetIds_codec);
+		FuncOpenFlags_.WriteTo(p1, _repeated_FuncOpenFlags_codec);
+		UnlockedPetIds_.WriteTo(p1, _repeated_UnlockedPetIds_codec);
 		if (PetId != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(PetId);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(PetId);
 		}
 		if (RechargeRMBCount != 0L)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt64(RechargeRMBCount);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt64(RechargeRMBCount);
 		}
-		DailyGotLimitCurrencies_.WriteTo(_1, _repeated_DailyGotLimitCurrencies_codec);
+		DailyGotLimitCurrencies_.WriteTo(p1, _repeated_DailyGotLimitCurrencies_codec);
 		if (ArenaBattleInvitationFlag)
 		{
-			_1.WriteRawTag(176, 1);
-			_1.WriteBool(ArenaBattleInvitationFlag);
+			p1.WriteRawTag(176, 1);
+			p1.WriteBool(ArenaBattleInvitationFlag);
 		}
 		if (ServerCreateTime != 0L)
 		{
-			_1.WriteRawTag(184, 1);
-			_1.WriteInt64(ServerCreateTime);
+			p1.WriteRawTag(184, 1);
+			p1.WriteInt64(ServerCreateTime);
 		}
 		if (NoviceSpeedInfo_ != null)
 		{
-			_1.WriteRawTag(194, 1);
-			_1.WriteMessage(NoviceSpeedInfo);
+			p1.WriteRawTag(194, 1);
+			p1.WriteMessage(NoviceSpeedInfo);
 		}
-		PeakArenaFlag_.WriteTo(_1, _repeated_PeakArenaFlag_codec);
-		UnlockedTitleIds_.WriteTo(_1, _repeated_UnlockedTitleIds_codec);
-		UnlockedBadgeAndDateTime_.WriteTo(_1, _map_UnlockedBadgeAndDateTime_codec);
-		UnlockTrophyRarityAndCount_.WriteTo(_1, _map_UnlockTrophyRarityAndCount_codec);
-		EquipBadgeIds_.WriteTo(_1, _repeated_EquipBadgeIds_codec);
-		EquipBadgeGainDateTimes_.WriteTo(_1, _repeated_EquipBadgeGainDateTimes_codec);
+		PeakArenaFlag_.WriteTo(p1, _repeated_PeakArenaFlag_codec);
+		UnlockedTitleIds_.WriteTo(p1, _repeated_UnlockedTitleIds_codec);
+		UnlockedBadgeAndDateTime_.WriteTo(p1, _map_UnlockedBadgeAndDateTime_codec);
+		UnlockTrophyRarityAndCount_.WriteTo(p1, _map_UnlockTrophyRarityAndCount_codec);
+		EquipBadgeIds_.WriteTo(p1, _repeated_EquipBadgeIds_codec);
+		EquipBadgeGainDateTimes_.WriteTo(p1, _repeated_EquipBadgeGainDateTimes_codec);
 		if (EquipTitleId != 0)
 		{
-			_1.WriteRawTag(248, 1);
-			_1.WriteInt32(EquipTitleId);
+			p1.WriteRawTag(248, 1);
+			p1.WriteInt32(EquipTitleId);
 		}
 		if (RetrievalInfo_ != null)
 		{
-			_1.WriteRawTag(130, 2);
-			_1.WriteMessage(RetrievalInfo);
+			p1.WriteRawTag(130, 2);
+			p1.WriteMessage(RetrievalInfo);
 		}
-		TimeoutTitleIds_.WriteTo(_1, _repeated_TimeoutTitleIds_codec);
-		CharacterShowSwitchStates_.WriteTo(_1, _repeated_CharacterShowSwitchStates_codec);
-		WeeklyGotLimitCurrencies_.WriteTo(_1, _repeated_WeeklyGotLimitCurrencies_codec);
+		TimeoutTitleIds_.WriteTo(p1, _repeated_TimeoutTitleIds_codec);
+		CharacterShowSwitchStates_.WriteTo(p1, _repeated_CharacterShowSwitchStates_codec);
+		WeeklyGotLimitCurrencies_.WriteTo(p1, _repeated_WeeklyGotLimitCurrencies_codec);
 		if (BanNameChangeEndTime != 0L)
 		{
-			_1.WriteRawTag(160, 2);
-			_1.WriteInt64(BanNameChangeEndTime);
+			p1.WriteRawTag(160, 2);
+			p1.WriteInt64(BanNameChangeEndTime);
 		}
-		UnlockedHeadIconIds_.WriteTo(_1, _repeated_UnlockedHeadIconIds_codec);
+		UnlockedHeadIconIds_.WriteTo(p1, _repeated_UnlockedHeadIconIds_codec);
 		if (HeadBattleShow != 0L)
 		{
-			_1.WriteRawTag(176, 2);
-			_1.WriteInt64(HeadBattleShow);
+			p1.WriteRawTag(176, 2);
+			p1.WriteInt64(HeadBattleShow);
 		}
 		if (VoucherNum != 0)
 		{
-			_1.WriteRawTag(184, 2);
-			_1.WriteInt32(VoucherNum);
+			p1.WriteRawTag(184, 2);
+			p1.WriteInt32(VoucherNum);
 		}
 		if (BoxEnergy != 0)
 		{
-			_1.WriteRawTag(192, 2);
-			_1.WriteInt32(BoxEnergy);
+			p1.WriteRawTag(192, 2);
+			p1.WriteInt32(BoxEnergy);
 		}
 		if (BoxEnergyFlush)
 		{
-			_1.WriteRawTag(200, 2);
-			_1.WriteBool(BoxEnergyFlush);
+			p1.WriteRawTag(200, 2);
+			p1.WriteBool(BoxEnergyFlush);
 		}
 		if (BoxEnergyInit)
 		{
-			_1.WriteRawTag(208, 2);
-			_1.WriteBool(BoxEnergyInit);
+			p1.WriteRawTag(208, 2);
+			p1.WriteBool(BoxEnergyInit);
 		}
 		if (LogoutTime != 0L)
 		{
-			_1.WriteRawTag(216, 2);
-			_1.WriteInt64(LogoutTime);
+			p1.WriteRawTag(216, 2);
+			p1.WriteInt64(LogoutTime);
 		}
 		if (BackFlowTime != 0L)
 		{
-			_1.WriteRawTag(224, 2);
-			_1.WriteInt64(BackFlowTime);
+			p1.WriteRawTag(224, 2);
+			p1.WriteInt64(BackFlowTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -1350,314 +1350,314 @@ public sealed class ProPlayerBasicInfo : IMessage<ProPlayerBasicInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPlayerBasicInfo _1)
+	public void MergeFrom(ProPlayerBasicInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.UserId.Length != 0)
+		if (p1.UserId.Length != 0)
 		{
-			UserId = _1.UserId;
+			UserId = p1.UserId;
 		}
-		if (_1.PlayerName.Length != 0)
+		if (p1.PlayerName.Length != 0)
 		{
-			PlayerName = _1.PlayerName;
+			PlayerName = p1.PlayerName;
 		}
-		if (_1.Gender != 0)
+		if (p1.Gender != 0)
 		{
-			Gender = _1.Gender;
+			Gender = p1.Gender;
 		}
-		if (_1.PlayerLevel != 0)
+		if (p1.PlayerLevel != 0)
 		{
-			PlayerLevel = _1.PlayerLevel;
+			PlayerLevel = p1.PlayerLevel;
 		}
-		if (_1.Exp != 0)
+		if (p1.Exp != 0)
 		{
-			Exp = _1.Exp;
+			Exp = p1.Exp;
 		}
-		if (_1.HeadIcon != 0L)
+		if (p1.HeadIcon != 0L)
 		{
-			HeadIcon = _1.HeadIcon;
+			HeadIcon = p1.HeadIcon;
 		}
-		if (_1.PlayerActionNextFlushTime != 0L)
+		if (p1.PlayerActionNextFlushTime != 0L)
 		{
-			PlayerActionNextFlushTime = _1.PlayerActionNextFlushTime;
+			PlayerActionNextFlushTime = p1.PlayerActionNextFlushTime;
 		}
-		GuideCompleteFlags_.Add(_1.GuideCompleteFlags_);
-		if (_1.Energy != 0)
+		GuideCompleteFlags_.Add(p1.GuideCompleteFlags_);
+		if (p1.Energy != 0)
 		{
-			Energy = _1.Energy;
+			Energy = p1.Energy;
 		}
-		Currencies_.Add(_1.Currencies_);
-		if (_1.ArenaTicket != 0)
+		Currencies_.Add(p1.Currencies_);
+		if (p1.ArenaTicket != 0)
 		{
-			ArenaTicket = _1.ArenaTicket;
+			ArenaTicket = p1.ArenaTicket;
 		}
-		UnlockedHeadFrameIds_.Add(_1.UnlockedHeadFrameIds_);
-		if (_1.BuyEnergyTimesDaily != 0)
+		UnlockedHeadFrameIds_.Add(p1.UnlockedHeadFrameIds_);
+		if (p1.BuyEnergyTimesDaily != 0)
 		{
-			BuyEnergyTimesDaily = _1.BuyEnergyTimesDaily;
+			BuyEnergyTimesDaily = p1.BuyEnergyTimesDaily;
 		}
-		if (_1.EnergyFlushTime != 0L)
+		if (p1.EnergyFlushTime != 0L)
 		{
-			EnergyFlushTime = _1.EnergyFlushTime;
+			EnergyFlushTime = p1.EnergyFlushTime;
 		}
-		if (_1.CreateTime != 0L)
+		if (p1.CreateTime != 0L)
 		{
-			CreateTime = _1.CreateTime;
+			CreateTime = p1.CreateTime;
 		}
-		if (_1.HasGuideChangeName)
+		if (p1.HasGuideChangeName)
 		{
-			HasGuideChangeName = _1.HasGuideChangeName;
+			HasGuideChangeName = p1.HasGuideChangeName;
 		}
-		FuncOpenFlags_.Add(_1.FuncOpenFlags_);
-		UnlockedPetIds_.Add(_1.UnlockedPetIds_);
-		if (_1.PetId != 0)
+		FuncOpenFlags_.Add(p1.FuncOpenFlags_);
+		UnlockedPetIds_.Add(p1.UnlockedPetIds_);
+		if (p1.PetId != 0)
 		{
-			PetId = _1.PetId;
+			PetId = p1.PetId;
 		}
-		if (_1.RechargeRMBCount != 0L)
+		if (p1.RechargeRMBCount != 0L)
 		{
-			RechargeRMBCount = _1.RechargeRMBCount;
+			RechargeRMBCount = p1.RechargeRMBCount;
 		}
-		DailyGotLimitCurrencies_.Add(_1.DailyGotLimitCurrencies_);
-		if (_1.ArenaBattleInvitationFlag)
+		DailyGotLimitCurrencies_.Add(p1.DailyGotLimitCurrencies_);
+		if (p1.ArenaBattleInvitationFlag)
 		{
-			ArenaBattleInvitationFlag = _1.ArenaBattleInvitationFlag;
+			ArenaBattleInvitationFlag = p1.ArenaBattleInvitationFlag;
 		}
-		if (_1.ServerCreateTime != 0L)
+		if (p1.ServerCreateTime != 0L)
 		{
-			ServerCreateTime = _1.ServerCreateTime;
+			ServerCreateTime = p1.ServerCreateTime;
 		}
-		if (_1.NoviceSpeedInfo_ != null)
+		if (p1.NoviceSpeedInfo_ != null)
 		{
 			if (NoviceSpeedInfo_ == null)
 			{
 				NoviceSpeedInfo_ = new ProNoviceSpeedInfo();
 			}
-			NoviceSpeedInfo.MergeFrom(_1.NoviceSpeedInfo);
+			NoviceSpeedInfo.MergeFrom(p1.NoviceSpeedInfo);
 		}
-		PeakArenaFlag_.Add(_1.PeakArenaFlag_);
-		UnlockedTitleIds_.Add(_1.UnlockedTitleIds_);
-		UnlockedBadgeAndDateTime_.Add(_1.UnlockedBadgeAndDateTime_);
-		UnlockTrophyRarityAndCount_.Add(_1.UnlockTrophyRarityAndCount_);
-		EquipBadgeIds_.Add(_1.EquipBadgeIds_);
-		EquipBadgeGainDateTimes_.Add(_1.EquipBadgeGainDateTimes_);
-		if (_1.EquipTitleId != 0)
+		PeakArenaFlag_.Add(p1.PeakArenaFlag_);
+		UnlockedTitleIds_.Add(p1.UnlockedTitleIds_);
+		UnlockedBadgeAndDateTime_.Add(p1.UnlockedBadgeAndDateTime_);
+		UnlockTrophyRarityAndCount_.Add(p1.UnlockTrophyRarityAndCount_);
+		EquipBadgeIds_.Add(p1.EquipBadgeIds_);
+		EquipBadgeGainDateTimes_.Add(p1.EquipBadgeGainDateTimes_);
+		if (p1.EquipTitleId != 0)
 		{
-			EquipTitleId = _1.EquipTitleId;
+			EquipTitleId = p1.EquipTitleId;
 		}
-		if (_1.RetrievalInfo_ != null)
+		if (p1.RetrievalInfo_ != null)
 		{
 			if (RetrievalInfo_ == null)
 			{
 				RetrievalInfo_ = new ProPlayerLostRewardRetrievalInfo();
 			}
-			RetrievalInfo.MergeFrom(_1.RetrievalInfo);
+			RetrievalInfo.MergeFrom(p1.RetrievalInfo);
 		}
-		TimeoutTitleIds_.Add(_1.TimeoutTitleIds_);
-		CharacterShowSwitchStates_.Add(_1.CharacterShowSwitchStates_);
-		WeeklyGotLimitCurrencies_.Add(_1.WeeklyGotLimitCurrencies_);
-		if (_1.BanNameChangeEndTime != 0L)
+		TimeoutTitleIds_.Add(p1.TimeoutTitleIds_);
+		CharacterShowSwitchStates_.Add(p1.CharacterShowSwitchStates_);
+		WeeklyGotLimitCurrencies_.Add(p1.WeeklyGotLimitCurrencies_);
+		if (p1.BanNameChangeEndTime != 0L)
 		{
-			BanNameChangeEndTime = _1.BanNameChangeEndTime;
+			BanNameChangeEndTime = p1.BanNameChangeEndTime;
 		}
-		UnlockedHeadIconIds_.Add(_1.UnlockedHeadIconIds_);
-		if (_1.HeadBattleShow != 0L)
+		UnlockedHeadIconIds_.Add(p1.UnlockedHeadIconIds_);
+		if (p1.HeadBattleShow != 0L)
 		{
-			HeadBattleShow = _1.HeadBattleShow;
+			HeadBattleShow = p1.HeadBattleShow;
 		}
-		if (_1.VoucherNum != 0)
+		if (p1.VoucherNum != 0)
 		{
-			VoucherNum = _1.VoucherNum;
+			VoucherNum = p1.VoucherNum;
 		}
-		if (_1.BoxEnergy != 0)
+		if (p1.BoxEnergy != 0)
 		{
-			BoxEnergy = _1.BoxEnergy;
+			BoxEnergy = p1.BoxEnergy;
 		}
-		if (_1.BoxEnergyFlush)
+		if (p1.BoxEnergyFlush)
 		{
-			BoxEnergyFlush = _1.BoxEnergyFlush;
+			BoxEnergyFlush = p1.BoxEnergyFlush;
 		}
-		if (_1.BoxEnergyInit)
+		if (p1.BoxEnergyInit)
 		{
-			BoxEnergyInit = _1.BoxEnergyInit;
+			BoxEnergyInit = p1.BoxEnergyInit;
 		}
-		if (_1.LogoutTime != 0L)
+		if (p1.LogoutTime != 0L)
 		{
-			LogoutTime = _1.LogoutTime;
+			LogoutTime = p1.LogoutTime;
 		}
-		if (_1.BackFlowTime != 0L)
+		if (p1.BackFlowTime != 0L)
 		{
-			BackFlowTime = _1.BackFlowTime;
+			BackFlowTime = p1.BackFlowTime;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 18u:
-				PlayerName = _1.ReadString();
+				PlayerName = p1.ReadString();
 				break;
 			case 24u:
-				Gender = _1.ReadInt32();
+				Gender = p1.ReadInt32();
 				break;
 			case 32u:
-				PlayerLevel = _1.ReadInt32();
+				PlayerLevel = p1.ReadInt32();
 				break;
 			case 40u:
-				Exp = _1.ReadInt32();
+				Exp = p1.ReadInt32();
 				break;
 			case 48u:
-				HeadIcon = _1.ReadInt64();
+				HeadIcon = p1.ReadInt64();
 				break;
 			case 56u:
-				PlayerActionNextFlushTime = _1.ReadInt64();
+				PlayerActionNextFlushTime = p1.ReadInt64();
 				break;
 			case 64u:
 			case 66u:
-				GuideCompleteFlags_.AddEntriesFrom(_1, _repeated_GuideCompleteFlags_codec);
+				GuideCompleteFlags_.AddEntriesFrom(p1, _repeated_GuideCompleteFlags_codec);
 				break;
 			case 72u:
-				Energy = _1.ReadInt32();
+				Energy = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
-				Currencies_.AddEntriesFrom(_1, _repeated_Currencies_codec);
+				Currencies_.AddEntriesFrom(p1, _repeated_Currencies_codec);
 				break;
 			case 88u:
-				ArenaTicket = _1.ReadInt32();
+				ArenaTicket = p1.ReadInt32();
 				break;
 			case 96u:
 			case 98u:
-				UnlockedHeadFrameIds_.AddEntriesFrom(_1, _repeated_UnlockedHeadFrameIds_codec);
+				UnlockedHeadFrameIds_.AddEntriesFrom(p1, _repeated_UnlockedHeadFrameIds_codec);
 				break;
 			case 104u:
-				BuyEnergyTimesDaily = _1.ReadInt32();
+				BuyEnergyTimesDaily = p1.ReadInt32();
 				break;
 			case 112u:
-				EnergyFlushTime = _1.ReadInt64();
+				EnergyFlushTime = p1.ReadInt64();
 				break;
 			case 120u:
-				CreateTime = _1.ReadInt64();
+				CreateTime = p1.ReadInt64();
 				break;
 			case 128u:
-				HasGuideChangeName = _1.ReadBool();
+				HasGuideChangeName = p1.ReadBool();
 				break;
 			case 136u:
 			case 138u:
-				FuncOpenFlags_.AddEntriesFrom(_1, _repeated_FuncOpenFlags_codec);
+				FuncOpenFlags_.AddEntriesFrom(p1, _repeated_FuncOpenFlags_codec);
 				break;
 			case 144u:
 			case 146u:
-				UnlockedPetIds_.AddEntriesFrom(_1, _repeated_UnlockedPetIds_codec);
+				UnlockedPetIds_.AddEntriesFrom(p1, _repeated_UnlockedPetIds_codec);
 				break;
 			case 152u:
-				PetId = _1.ReadInt32();
+				PetId = p1.ReadInt32();
 				break;
 			case 160u:
-				RechargeRMBCount = _1.ReadInt64();
+				RechargeRMBCount = p1.ReadInt64();
 				break;
 			case 168u:
 			case 170u:
-				DailyGotLimitCurrencies_.AddEntriesFrom(_1, _repeated_DailyGotLimitCurrencies_codec);
+				DailyGotLimitCurrencies_.AddEntriesFrom(p1, _repeated_DailyGotLimitCurrencies_codec);
 				break;
 			case 176u:
-				ArenaBattleInvitationFlag = _1.ReadBool();
+				ArenaBattleInvitationFlag = p1.ReadBool();
 				break;
 			case 184u:
-				ServerCreateTime = _1.ReadInt64();
+				ServerCreateTime = p1.ReadInt64();
 				break;
 			case 194u:
 				if (NoviceSpeedInfo_ == null)
 				{
 					NoviceSpeedInfo_ = new ProNoviceSpeedInfo();
 				}
-				_1.ReadMessage(NoviceSpeedInfo_);
+				p1.ReadMessage(NoviceSpeedInfo_);
 				break;
 			case 200u:
 			case 202u:
-				PeakArenaFlag_.AddEntriesFrom(_1, _repeated_PeakArenaFlag_codec);
+				PeakArenaFlag_.AddEntriesFrom(p1, _repeated_PeakArenaFlag_codec);
 				break;
 			case 208u:
 			case 210u:
-				UnlockedTitleIds_.AddEntriesFrom(_1, _repeated_UnlockedTitleIds_codec);
+				UnlockedTitleIds_.AddEntriesFrom(p1, _repeated_UnlockedTitleIds_codec);
 				break;
 			case 218u:
-				UnlockedBadgeAndDateTime_.AddEntriesFrom(_1, _map_UnlockedBadgeAndDateTime_codec);
+				UnlockedBadgeAndDateTime_.AddEntriesFrom(p1, _map_UnlockedBadgeAndDateTime_codec);
 				break;
 			case 226u:
-				UnlockTrophyRarityAndCount_.AddEntriesFrom(_1, _map_UnlockTrophyRarityAndCount_codec);
+				UnlockTrophyRarityAndCount_.AddEntriesFrom(p1, _map_UnlockTrophyRarityAndCount_codec);
 				break;
 			case 232u:
 			case 234u:
-				EquipBadgeIds_.AddEntriesFrom(_1, _repeated_EquipBadgeIds_codec);
+				EquipBadgeIds_.AddEntriesFrom(p1, _repeated_EquipBadgeIds_codec);
 				break;
 			case 240u:
 			case 242u:
-				EquipBadgeGainDateTimes_.AddEntriesFrom(_1, _repeated_EquipBadgeGainDateTimes_codec);
+				EquipBadgeGainDateTimes_.AddEntriesFrom(p1, _repeated_EquipBadgeGainDateTimes_codec);
 				break;
 			case 248u:
-				EquipTitleId = _1.ReadInt32();
+				EquipTitleId = p1.ReadInt32();
 				break;
 			case 258u:
 				if (RetrievalInfo_ == null)
 				{
 					RetrievalInfo_ = new ProPlayerLostRewardRetrievalInfo();
 				}
-				_1.ReadMessage(RetrievalInfo_);
+				p1.ReadMessage(RetrievalInfo_);
 				break;
 			case 264u:
 			case 266u:
-				TimeoutTitleIds_.AddEntriesFrom(_1, _repeated_TimeoutTitleIds_codec);
+				TimeoutTitleIds_.AddEntriesFrom(p1, _repeated_TimeoutTitleIds_codec);
 				break;
 			case 274u:
-				CharacterShowSwitchStates_.AddEntriesFrom(_1, _repeated_CharacterShowSwitchStates_codec);
+				CharacterShowSwitchStates_.AddEntriesFrom(p1, _repeated_CharacterShowSwitchStates_codec);
 				break;
 			case 280u:
 			case 282u:
-				WeeklyGotLimitCurrencies_.AddEntriesFrom(_1, _repeated_WeeklyGotLimitCurrencies_codec);
+				WeeklyGotLimitCurrencies_.AddEntriesFrom(p1, _repeated_WeeklyGotLimitCurrencies_codec);
 				break;
 			case 288u:
-				BanNameChangeEndTime = _1.ReadInt64();
+				BanNameChangeEndTime = p1.ReadInt64();
 				break;
 			case 296u:
 			case 298u:
-				UnlockedHeadIconIds_.AddEntriesFrom(_1, _repeated_UnlockedHeadIconIds_codec);
+				UnlockedHeadIconIds_.AddEntriesFrom(p1, _repeated_UnlockedHeadIconIds_codec);
 				break;
 			case 304u:
-				HeadBattleShow = _1.ReadInt64();
+				HeadBattleShow = p1.ReadInt64();
 				break;
 			case 312u:
-				VoucherNum = _1.ReadInt32();
+				VoucherNum = p1.ReadInt32();
 				break;
 			case 320u:
-				BoxEnergy = _1.ReadInt32();
+				BoxEnergy = p1.ReadInt32();
 				break;
 			case 328u:
-				BoxEnergyFlush = _1.ReadBool();
+				BoxEnergyFlush = p1.ReadBool();
 				break;
 			case 336u:
-				BoxEnergyInit = _1.ReadBool();
+				BoxEnergyInit = p1.ReadBool();
 				break;
 			case 344u:
-				LogoutTime = _1.ReadInt64();
+				LogoutTime = p1.ReadInt64();
 				break;
 			case 352u:
-				BackFlowTime = _1.ReadInt64();
+				BackFlowTime = p1.ReadInt64();
 				break;
 			}
 		}

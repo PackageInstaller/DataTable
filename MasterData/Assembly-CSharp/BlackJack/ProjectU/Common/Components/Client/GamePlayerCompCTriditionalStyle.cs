@@ -6,12 +6,12 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompCTriditionalStyle : GamePlayerCompCTriditionalStyleBase, IGamePlayerCompCTriditionalStyle, IGamePlayerCompCTriditionalStyleBase, IGamePlayerComp, IGamePlayerCTriditionalStyleBase, IGamePlayerCTriditionalStyle
 {
-	private ICTriditionalStyleDataContainer _0024sCb;
+	private ICTriditionalStyleDataContainer _0024Pdb;
 
-	private IGamePlayerCompBag _0024SCb;
+	private IGamePlayerCompBag _0024qdb;
 
-	public GamePlayerCompCTriditionalStyle(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompCTriditionalStyle(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -21,27 +21,27 @@ public sealed class GamePlayerCompCTriditionalStyle : GamePlayerCompCTriditional
 		{
 			return false;
 		}
-		_0024sCb = _0024fQB()._0024QQd() as ICTriditionalStyleDataContainer;
-		_0024SCb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
+		_0024Pdb = _0024NrB()._0024SRd() as ICTriditionalStyleDataContainer;
+		_0024qdb = _0024NrB()._0024aQD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public void _0024fud(int _1, int _1, int _1)
+	public void _0024hvd(int p1, int p2, int p3)
 	{
-		_0024rNB(_1, _1, _1);
+		_0024ZoB(p1, p2, p3);
 	}
 
-	public void _0024Fud(int _1, int _1, List<BagItem> _1, BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024Hvd(int p1, int p2, List<BagItem> p3, BattleRecord p4, BattleResultStatInfo p5)
 	{
-		if (_1 != null && _1.Count > 0)
+		if (p3 != null && p3.Count > 0)
 		{
-			_0024SCb._0024Ptd(_1, GameFunctionType.GameFunctionType_CTriditionalStyle);
+			_0024qdb._0024Rud(p3, GameFunctionType.GameFunctionType_CTriditionalStyle);
 		}
-		int num = 0;
-		if (_1.m_cTriditionalStyleStatisticsInfo != null)
+		int p6 = 0;
+		if (p5.m_cTriditionalStyleStatisticsInfo != null)
 		{
-			num = _1.m_cTriditionalStyleStatisticsInfo.TotalScore;
+			p6 = p5.m_cTriditionalStyleStatisticsInfo.TotalScore;
 		}
-		_0024sNB(_1, _1, _1.m_battleSceneId, num, _1, _1);
+		_0024AOB(p1, p2, p4.m_battleSceneId, p6, p4, p5);
 	}
 }

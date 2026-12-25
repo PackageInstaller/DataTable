@@ -95,14 +95,14 @@ public sealed class ProCharInstanceGodDemonSlotInfo : IMessage<ProCharInstanceGo
 	}
 
 	[DebuggerNonUserCode]
-	public ProCharInstanceGodDemonSlotInfo(ProCharInstanceGodDemonSlotInfo _1)
+	public ProCharInstanceGodDemonSlotInfo(ProCharInstanceGodDemonSlotInfo p1)
 		: this()
 	{
-		SlotId_ = _1.SlotId_;
-		JoinCharId_ = _1.JoinCharId_;
-		SlotRatioId_ = _1.SlotRatioId_;
-		DisplayOrder_ = _1.DisplayOrder_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SlotId_ = p1.SlotId_;
+		JoinCharId_ = p1.JoinCharId_;
+		SlotRatioId_ = p1.SlotRatioId_;
+		DisplayOrder_ = p1.DisplayOrder_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProCharInstanceGodDemonSlotInfo : IMessage<ProCharInstanceGo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCharInstanceGodDemonSlotInfo);
+		return Equals(p1 as ProCharInstanceGodDemonSlotInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCharInstanceGodDemonSlotInfo _1)
+	public bool Equals(ProCharInstanceGodDemonSlotInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SlotId != _1.SlotId)
+		if (SlotId != p1.SlotId)
 		{
 			return false;
 		}
-		if (JoinCharId != _1.JoinCharId)
+		if (JoinCharId != p1.JoinCharId)
 		{
 			return false;
 		}
-		if (SlotRatioId != _1.SlotRatioId)
+		if (SlotRatioId != p1.SlotRatioId)
 		{
 			return false;
 		}
-		if (DisplayOrder != _1.DisplayOrder)
+		if (DisplayOrder != p1.DisplayOrder)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProCharInstanceGodDemonSlotInfo : IMessage<ProCharInstanceGo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SlotId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SlotId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SlotId);
 		}
 		if (JoinCharId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(JoinCharId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(JoinCharId);
 		}
 		if (SlotRatioId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SlotRatioId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SlotRatioId);
 		}
 		if (DisplayOrder != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DisplayOrder);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DisplayOrder);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProCharInstanceGodDemonSlotInfo : IMessage<ProCharInstanceGo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCharInstanceGodDemonSlotInfo _1)
+	public void MergeFrom(ProCharInstanceGodDemonSlotInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SlotId != 0)
+			if (p1.SlotId != 0)
 			{
-				SlotId = _1.SlotId;
+				SlotId = p1.SlotId;
 			}
-			if (_1.JoinCharId != 0)
+			if (p1.JoinCharId != 0)
 			{
-				JoinCharId = _1.JoinCharId;
+				JoinCharId = p1.JoinCharId;
 			}
-			if (_1.SlotRatioId != 0)
+			if (p1.SlotRatioId != 0)
 			{
-				SlotRatioId = _1.SlotRatioId;
+				SlotRatioId = p1.SlotRatioId;
 			}
-			if (_1.DisplayOrder != 0)
+			if (p1.DisplayOrder != 0)
 			{
-				DisplayOrder = _1.DisplayOrder;
+				DisplayOrder = p1.DisplayOrder;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SlotId = _1.ReadInt32();
+				SlotId = p1.ReadInt32();
 				break;
 			case 16u:
-				JoinCharId = _1.ReadInt32();
+				JoinCharId = p1.ReadInt32();
 				break;
 			case 24u:
-				SlotRatioId = _1.ReadInt32();
+				SlotRatioId = p1.ReadInt32();
 				break;
 			case 32u:
-				DisplayOrder = _1.ReadInt32();
+				DisplayOrder = p1.ReadInt32();
 				break;
 			}
 		}

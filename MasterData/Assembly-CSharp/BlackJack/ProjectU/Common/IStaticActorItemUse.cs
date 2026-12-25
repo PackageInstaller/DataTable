@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorItemUse
 {
-	void _0024lmd(ConfigDataShenlinjindanInfo _1);
+	void _0024nnd(ConfigDataShenlinjindanInfo p1);
 
-	bool _0024Lmd(ConfigDataShenlinjindanInfo _1, out int _1);
+	bool _0024Nnd(ConfigDataShenlinjindanInfo p1, out int p2);
 
-	bool _0024mmd(ConfigDataShenlinjindanInfo _1);
+	bool _0024ond(ConfigDataShenlinjindanInfo p1);
 }

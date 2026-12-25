@@ -416,6 +416,40 @@
     "FlyObjetEffect": 202800003
   },
   {
+    "ID": 2034001,
+    "LaunchCoordinateX": 0.35,
+    "LaunchCoordinateY": 0.1,
+    "LaunchCoordinateZ": 1.1,
+    "TrajectoryType": "TrajectoryType_Bezier",
+    "TrajectoryParams": [
+      0,
+      50,
+      50
+    ],
+    "FlyObjetVelocity": -0.7,
+    "FlyObjetEffect": 203400016
+  },
+  {
+    "ID": 2034002,
+    "LaunchCoordinateX": 0.35,
+    "LaunchCoordinateY": 0.1,
+    "LaunchCoordinateZ": 1.1,
+    "TrajectoryType": "TrajectoryType_Bezier",
+    "TrajectoryParams": [
+      0,
+      50,
+      50
+    ],
+    "FlyObjetVelocity": -0.7,
+    "FlyObjetEffect": 203400017
+  },
+  {
+    "ID": 2034003,
+    "TrajectoryType": "TrajectoryType_Straight",
+    "FlyObjetVelocity": -0.3,
+    "FlyObjetEffect": 203400018
+  },
+  {
     "ID": 2100031,
     "TrajectoryType": "TrajectoryType_Straight",
     "FlyObjetVelocity": 12.0,

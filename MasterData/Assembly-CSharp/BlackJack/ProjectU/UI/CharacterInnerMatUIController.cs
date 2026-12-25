@@ -29,38 +29,38 @@ public class CharacterInnerMatUIController : MonoBehaviour
 		});
 	}
 
-	public void ShowView(int _1, ItemInfo _1, Action<CharacterInnerMatUIController> _1 = null)
+	public void ShowView(int p1, ItemInfo p2, Action<CharacterInnerMatUIController> p3 = null)
 	{
-		m_itemInfo = _1;
-		OnEventProp = _1;
-		if (_1 != null)
+		m_itemInfo = p2;
+		OnEventProp = p3;
+		if (p2 != null)
 		{
-			Image component = base.transform.Find("IconImage").GetComponent<Image>();
-			Text component2 = base.transform.Find("MoneyValueText").GetComponent<Text>();
-			Transform transform = base.transform.Find("ZhuanShu");
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
-			int _2 = 0;
-			bool flag = SpecificMaterialUtility.HaveCorrespondingExclusiveMaterial(_1, _1.ItemId, out _2, out var _);
-			transform.SetActiveSafely(flag);
+			Image component = transform.Find("IconImage").GetComponent<Image>();
+			Text component2 = transform.Find("MoneyValueText").GetComponent<Text>();
+			Transform p4 = transform.Find("ZhuanShu");
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2.ItemId);
+			int p5 = 0;
+			bool flag = SpecificMaterialUtility.HaveCorrespondingExclusiveMaterial(p1, p2.ItemId, out p5, out var _);
+			p4.SetActiveSafely(flag);
 			string format = "<color=#F39700FF>{0}</color>/{1}";
 			string text = "<color=#23ed7dFF>{0}</color>/{1}";
 			string text2 = "<color=#ffd553>{0}</color>/{1}";
 			ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-			IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(_1);
+			IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(p1);
 			int num = 0;
-			if (CharacterInnerUIUtil.InnerPointItemId == _1.ItemId)
+			if (CharacterInnerUIUtil.InnerPointItemId == p2.ItemId)
 			{
-				string arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNeedInnerPoinNumHint), _1.Count);
-				string text3 = ((staticActor != null && staticActor._0024YLd() >= _1.Count) ? $"<color=#23ed7dFF>{arg}</color>" : $"<color=#F39700FF>{arg}</color>");
+				string arg = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerNeedInnerPoinNumHint), p2.Count);
+				string text3 = ((staticActor != null && staticActor._0024And() >= p2.Count) ? $"<color=#23ed7dFF>{arg}</color>" : $"<color=#F39700FF>{arg}</color>");
 				component.sprite = AssetUtility.GetSprite(CharacterInnerUIUtil.selfPointPath);
 				component2.text = text3;
 			}
 			else
 			{
-				num = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024Qtd(_1.ItemId, _1.ItemType) : 0);
-				num += _2;
+				num = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024Sud(p2.ItemId, p2.ItemType) : 0);
+				num += p5;
 				component.sprite = ((configDataItemInfo != null) ? AssetUtility.GetSprite(configDataItemInfo.ItemIcon) : null);
-				string text4 = ((num >= _1.Count) ? string.Format(flag ? text2 : text, num, _1.Count) : string.Format(format, num, _1.Count));
+				string text4 = ((num >= p2.Count) ? string.Format(flag ? text2 : text, num, p2.Count) : string.Format(format, num, p2.Count));
 				component2.text = text4;
 			}
 		}

@@ -16,37 +16,37 @@ public interface ITeam
 
 	TeamStatus Status { get; set; }
 
-	bool _0024zHd(ITeamMember _1);
+	bool _0024bjd(ITeamMember p1);
 
-	bool _0024ZHd(string _1);
+	bool _0024Bjd(string p1);
 
-	bool _0024aid(string _1);
+	bool _0024cjd(string p1);
 
-	ITeamMember _0024Aid(string _1);
+	ITeamMember _0024Cjd(string p1);
 
-	ITeamMember _0024bid();
+	ITeamMember _0024djd();
 
-	IEnumerable<ITeamMember> _0024Bid();
+	IEnumerable<ITeamMember> _0024Djd();
 
-	int _0024cid();
+	int _0024ejd();
 
-	bool _0024Cid(List<TeamMemberPositionInfo> _1, out int _1);
+	bool _0024Ejd(List<TeamMemberPositionInfo> p1, out int p2);
 
-	List<TeamMemberPositionInfo> _0024did();
+	List<TeamMemberPositionInfo> _0024fjd();
 
-	bool _0024Did();
+	bool _0024Fjd();
 
-	bool _0024eid();
+	bool _0024gjd();
 
-	bool _0024Eid(JoinTeamInfo _1, bool _1);
+	bool _0024Gjd(JoinTeamInfo p1, bool p2);
 
-	void _0024fid(Action<ITeamMember> _1);
+	void _0024hjd(Action<ITeamMember> p1);
 
-	BattleType _0024Fid();
+	BattleType _0024Hjd();
 
-	int _0024gid();
+	int _0024ijd();
 
-	int _0024Gid();
+	int _0024Ijd();
 
-	void _0024hid(FormationPlayerInfo _1, List<PlayerTeamBattleFormationInfo.Item> _1, PlayerEnvironmentInfo _1, List<PlayerTeamBattleFormationInfo.ReInforceItem> _1);
+	void _0024jjd(FormationPlayerInfo p1, List<PlayerTeamBattleFormationInfo.Item> p2, PlayerEnvironmentInfo p3, List<PlayerTeamBattleFormationInfo.ReInforceItem> p4);
 }

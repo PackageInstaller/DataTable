@@ -97,15 +97,15 @@ public sealed class ClimbTowerDataSectionNtf : IMessage<ClimbTowerDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public ClimbTowerDataSectionNtf(ClimbTowerDataSectionNtf _1)
+	public ClimbTowerDataSectionNtf(ClimbTowerDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		GameInfos_ = _1.GameInfos_.Clone();
-		GlobalGameInfos_ = _1.GlobalGameInfos_.Clone();
-		ClimbTowerActivityId_ = _1.ClimbTowerActivityId_;
-		TalentInfo_ = ((_1.TalentInfo_ != null) ? _1.TalentInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		GameInfos_ = p1.GameInfos_.Clone();
+		GlobalGameInfos_ = p1.GlobalGameInfos_.Clone();
+		ClimbTowerActivityId_ = p1.ClimbTowerActivityId_;
+		TalentInfo_ = ((p1.TalentInfo_ != null) ? p1.TalentInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ClimbTowerDataSectionNtf : IMessage<ClimbTowerDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ClimbTowerDataSectionNtf);
+		return Equals(p1 as ClimbTowerDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ClimbTowerDataSectionNtf _1)
+	public bool Equals(ClimbTowerDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!GameInfos_.Equals(_1.GameInfos_))
+		if (!GameInfos_.Equals(p1.GameInfos_))
 		{
 			return false;
 		}
-		if (!GlobalGameInfos_.Equals(_1.GlobalGameInfos_))
+		if (!GlobalGameInfos_.Equals(p1.GlobalGameInfos_))
 		{
 			return false;
 		}
-		if (ClimbTowerActivityId != _1.ClimbTowerActivityId)
+		if (ClimbTowerActivityId != p1.ClimbTowerActivityId)
 		{
 			return false;
 		}
-		if (!object.Equals(TalentInfo, _1.TalentInfo))
+		if (!object.Equals(TalentInfo, p1.TalentInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ClimbTowerDataSectionNtf : IMessage<ClimbTowerDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		GameInfos_.WriteTo(_1, _repeated_GameInfos_codec);
-		GlobalGameInfos_.WriteTo(_1, _repeated_GlobalGameInfos_codec);
+		GameInfos_.WriteTo(p1, _repeated_GameInfos_codec);
+		GlobalGameInfos_.WriteTo(p1, _repeated_GlobalGameInfos_codec);
 		if (ClimbTowerActivityId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ClimbTowerActivityId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ClimbTowerActivityId);
 		}
 		if (TalentInfo_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(TalentInfo);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(TalentInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,62 +237,62 @@ public sealed class ClimbTowerDataSectionNtf : IMessage<ClimbTowerDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ClimbTowerDataSectionNtf _1)
+	public void MergeFrom(ClimbTowerDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		GameInfos_.Add(_1.GameInfos_);
-		GlobalGameInfos_.Add(_1.GlobalGameInfos_);
-		if (_1.ClimbTowerActivityId != 0)
+		GameInfos_.Add(p1.GameInfos_);
+		GlobalGameInfos_.Add(p1.GlobalGameInfos_);
+		if (p1.ClimbTowerActivityId != 0)
 		{
-			ClimbTowerActivityId = _1.ClimbTowerActivityId;
+			ClimbTowerActivityId = p1.ClimbTowerActivityId;
 		}
-		if (_1.TalentInfo_ != null)
+		if (p1.TalentInfo_ != null)
 		{
 			if (TalentInfo_ == null)
 			{
 				TalentInfo_ = new ProClimbTowerTalentInfo();
 			}
-			TalentInfo.MergeFrom(_1.TalentInfo);
+			TalentInfo.MergeFrom(p1.TalentInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 26u:
-				GameInfos_.AddEntriesFrom(_1, _repeated_GameInfos_codec);
+				GameInfos_.AddEntriesFrom(p1, _repeated_GameInfos_codec);
 				break;
 			case 34u:
-				GlobalGameInfos_.AddEntriesFrom(_1, _repeated_GlobalGameInfos_codec);
+				GlobalGameInfos_.AddEntriesFrom(p1, _repeated_GlobalGameInfos_codec);
 				break;
 			case 40u:
-				ClimbTowerActivityId = _1.ReadInt32();
+				ClimbTowerActivityId = p1.ReadInt32();
 				break;
 			case 50u:
 				if (TalentInfo_ == null)
 				{
 					TalentInfo_ = new ProClimbTowerTalentInfo();
 				}
-				_1.ReadMessage(TalentInfo_);
+				p1.ReadMessage(TalentInfo_);
 				break;
 			}
 		}

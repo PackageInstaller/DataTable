@@ -11,44 +11,44 @@ public class HeroSortCriteria
 
 	public static event Func<int, int> funcOnCalcActorConditionFitWeight;
 
-	public static int OnSortByStarLevel(int _1, int _1)
+	public static int OnSortByStarLevel(int p1, int p2)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		IStaticActor staticActor = gamePlayer._0024qmD(_1);
-		IStaticActor staticActor2 = gamePlayer._0024qmD(_1);
-		int num = staticActor2._0024BFC().CompareTo(staticActor._0024BFC());
+		IStaticActor staticActor = gamePlayer._0024snD(p1);
+		IStaticActor staticActor2 = gamePlayer._0024snD(p2);
+		int num = staticActor2._0024xgC().CompareTo(staticActor._0024xgC());
 		if (num == 0)
 		{
-			num = staticActor2._0024bFC().CompareTo(staticActor._0024bFC());
+			num = staticActor2._0024WgC().CompareTo(staticActor._0024WgC());
 		}
 		if (num == 0)
 		{
-			num = _1.CompareTo(_1);
+			num = p1.CompareTo(p2);
 		}
 		return num;
 	}
 
-	public static int OnSortByCondition(int _1, int _1)
+	public static int OnSortByCondition(int p1, int p2)
 	{
 		IStaticActor staticActor = null;
 		IStaticActor staticActor2 = null;
-		int value = funcOnCalcActorConditionFitCount(_1);
-		int num = funcOnCalcActorConditionFitCount(_1).CompareTo(value);
+		int value = funcOnCalcActorConditionFitCount(p1);
+		int num = funcOnCalcActorConditionFitCount(p2).CompareTo(value);
 		if (num == 0)
 		{
 			if (staticActor == null)
 			{
-				GameStaticVar.gamePlayer._0024qmD(_1);
+				GameStaticVar.gamePlayer._0024snD(p1);
 			}
 			if (staticActor2 == null)
 			{
-				GameStaticVar.gamePlayer._0024qmD(_1);
+				GameStaticVar.gamePlayer._0024snD(p2);
 			}
-			int value2 = funcOnCalcActorConditionFitWeight(_1);
-			num = funcOnCalcActorConditionFitWeight(_1).CompareTo(value2);
+			int value2 = funcOnCalcActorConditionFitWeight(p1);
+			num = funcOnCalcActorConditionFitWeight(p2).CompareTo(value2);
 			if (num == 0)
 			{
-				num = _1.CompareTo(_1);
+				num = p1.CompareTo(p2);
 			}
 		}
 		return num;

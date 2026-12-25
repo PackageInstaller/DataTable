@@ -11,9 +11,9 @@ public class GetGuildMissionGetRewardNetWork : NetWorkTaskBase
 
 	public List<BagItem> RewardBagItems { get; private set; }
 
-	public GetGuildMissionGetRewardNetWork(int _1)
+	public GetGuildMissionGetRewardNetWork(int p1)
 	{
-		m_missionId = _1;
+		m_missionId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,10 +44,10 @@ public class GetGuildMissionGetRewardNetWork : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildMissionGetRewardAck(int _1, List<BagItem> _1)
+	private void OnGuildMissionGetRewardAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		RewardBagItems = _1;
+		Result = p1;
+		RewardBagItems = p2;
 		OnTransactionComplete();
 	}
 }

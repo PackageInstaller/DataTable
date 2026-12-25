@@ -7,14 +7,14 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompGuildBattle : GamePlayerCompGuildBattleBase, IGamePlayerCompGuildBattle, IGamePlayerCompGuildBattleBase, IGamePlayerComp, IGamePlayerGuildBattleBase, IGamePlayerGuildBattle, ICustomizedProviderClientForBattle, ICustomizedProviderForBattle
 {
-	private IGamePlayerCompGuild _0024lDb;
+	private IGamePlayerCompGuild _0024Ieb;
 
-	private IGamePlayerCompBag _0024LDb;
+	private IGamePlayerCompBag _0024jeb;
 
-	private IGamePlayerBasicCtx _0024mDb;
+	private IGamePlayerBasicCtx _0024Jeb;
 
-	public GamePlayerCompGuildBattle(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompGuildBattle(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -24,166 +24,166 @@ public class GamePlayerCompGuildBattle : GamePlayerCompGuildBattleBase, IGamePla
 		{
 			return false;
 		}
-		_0024lDb = _0024fQB()._0024ypD<IGamePlayerCompGuild>("Guild");
-		_0024LDb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
-		_0024mDb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
+		_0024Ieb = _0024NrB()._0024aQD<IGamePlayerCompGuild>("Guild");
+		_0024jeb = _0024NrB()._0024aQD<IGamePlayerCompBag>("Bag");
+		_0024Jeb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtx>("BasicCtx");
 		return true;
 	}
 
-	public void _0024Nxd(int _1, GuildBattleAttackBattleInfo _1)
+	public void _0024Pyd(int p1, GuildBattleAttackBattleInfo p2)
 	{
-		_0024rAe(_1, _1);
+		_0024tBe(p1, p2);
 	}
 
-	public void _0024oxd(int _1, BattleRecord _1, bool _1)
+	public void _0024qyd(int p1, BattleRecord p2, bool p3)
 	{
-		_0024byB();
+		_0024MYB();
 	}
 
-	public void _0024Oxd(int _1, GuildBattleAttackBattleInfo _1)
+	public void _0024Qyd(int p1, GuildBattleAttackBattleInfo p2)
 	{
-		_0024sAe(_1, _1);
+		_0024uBe(p1, p2);
 	}
 
-	public void _0024pxd(ulong _1, int _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, int _1, out GuildBattleAttackFormationFinishInterfaceInfo _1)
+	public void _0024ryd(ulong p1, int p2, BattleRecord p3, bool p4, List<int> p5, List<BagItem> p6, int p7, out GuildBattleAttackFormationFinishInterfaceInfo p8)
 	{
-		_1 = new GuildBattleAttackFormationFinishInterfaceInfo();
-		_1.TeamIdx = _1;
-		_1.IsWin = _1;
-		_1.GainAchievements.AddRange(_1);
-		_1.AddSweepStorageCount = _1;
-		if (_1 != null)
+		p8 = new GuildBattleAttackFormationFinishInterfaceInfo();
+		p8.TeamIdx = p2;
+		p8.IsWin = p4;
+		p8.GainAchievements.AddRange(p5);
+		p8.AddSweepStorageCount = p7;
+		if (p6 != null)
 		{
-			_1.CompletedRewards.AddRange(_1);
+			p8.CompletedRewards.AddRange(p6);
 		}
-		if (_1 != null && _1.m_battleState > 4)
+		if (p3 != null && p3.m_battleState > 4)
 		{
-			_0024SAe(_1, _1, _1, _1);
-			if (_1 != null && _1.Count > 0)
+			_0024UBe(p1, p4, p5, p7);
+			if (p6 != null && p6.Count > 0)
 			{
-				_0024LDb._0024Ptd(_1);
+				_0024jeb._0024Rud(p6);
 			}
 			IGamePlayerCompBattle gamePlayerCompBattle = m_compBattleBase as IGamePlayerCompBattle;
-			BattleResultStatInfo battleResultStatInfo = gamePlayerCompBattle._0024OTd();
-			BattleType battleType = m_compBattleBase._0024iJd();
-			if (_1 && battleResultStatInfo != null)
+			BattleResultStatInfo battleResultStatInfo = gamePlayerCompBattle._0024QUd();
+			BattleType p9 = m_compBattleBase._0024kKd();
+			if (p4 && battleResultStatInfo != null)
 			{
-				gamePlayerCompBattle._0024Ckd(battleType, _1, battleResultStatInfo._0024MEb());
+				gamePlayerCompBattle._0024Eld(p9, p3, battleResultStatInfo._0024Sfb());
 			}
 		}
-		_0024byB();
+		_0024MYB();
 	}
 
-	public void _0024Pxd(int _1, GuildBattlePVEBattleInfo _1)
+	public void _0024Ryd(int p1, GuildBattlePVEBattleInfo p2)
 	{
-		_0024uAe(_1, _1);
+		_0024wBe(p1, p2);
 	}
 
-	public void _0024qxd(int _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, int _1, GuildBattlePVEFinishInterfaceInfo _1)
+	public void _0024syd(int p1, BattleRecord p2, bool p3, List<int> p4, List<BagItem> p5, int p6, GuildBattlePVEFinishInterfaceInfo p7)
 	{
-		if (_1 == null)
+		if (p7 == null)
 		{
 			return;
 		}
-		_1.TeamIdx = _1;
-		_1.IsWin = _1;
-		_1.GainAchievements.AddRange(_1);
-		_1.AddSweepStorageCount = _1;
-		if (_1 != null)
+		p7.TeamIdx = p1;
+		p7.IsWin = p3;
+		p7.GainAchievements.AddRange(p4);
+		p7.AddSweepStorageCount = p6;
+		if (p5 != null)
 		{
-			_1.CompletedRewards.AddRange(_1);
+			p7.CompletedRewards.AddRange(p5);
 		}
-		if (_1 != null && _1.m_battleState > 4)
+		if (p2 != null && p2.m_battleState > 4)
 		{
-			int num = _0024XAe(_1.CurLevelGroupId);
-			_0024UAe(_1, _1, num, _1);
-			if (_1 != null && _1.Count > 0)
+			int p8 = _0024ZBe(p7.CurLevelGroupId);
+			_0024WBe(p3, p6, p8, p4);
+			if (p5 != null && p5.Count > 0)
 			{
-				_0024LDb._0024Ptd(_1);
+				_0024jeb._0024Rud(p5);
 			}
 			IGamePlayerCompBattle gamePlayerCompBattle = m_compBattleBase as IGamePlayerCompBattle;
-			BattleResultStatInfo battleResultStatInfo = gamePlayerCompBattle._0024OTd();
-			BattleType battleType = m_compBattleBase._0024iJd();
-			if (_1 && battleResultStatInfo != null)
+			BattleResultStatInfo battleResultStatInfo = gamePlayerCompBattle._0024QUd();
+			BattleType p9 = m_compBattleBase._0024kKd();
+			if (p3 && battleResultStatInfo != null)
 			{
-				gamePlayerCompBattle._0024Ckd(battleType, _1, battleResultStatInfo._0024MEb());
+				gamePlayerCompBattle._0024Eld(p9, p2, battleResultStatInfo._0024Sfb());
 			}
 		}
-		_0024ByB();
+		_0024nYB();
 	}
 
-	public void _0024Qxd(List<BagItem> _1)
+	public void _0024Syd(List<BagItem> p1)
 	{
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
-			_0024LDb._0024Ptd(_1);
+			_0024jeb._0024Rud(p1);
 		}
 	}
 
-	public int _0024rxd()
+	public int _0024tyd()
 	{
-		return m_dcBase._0024laE();
+		return m_dcBase._0024aBE();
 	}
 
-	public bool _0024Rxd(int _1)
+	public bool _0024Tyd(int p1)
 	{
-		return m_dcBase._0024maE(_1);
+		return m_dcBase._0024bBE(p1);
 	}
 
-	public HashSet<int> _0024sxd(int _1)
+	public HashSet<int> _0024uyd(int p1)
 	{
-		return new HashSet<int>(m_dcBase._0024MaE(_1));
+		return new HashSet<int>(m_dcBase._0024BBE(p1));
 	}
 
-	public void _0024Sxd(int _1, List<BagItem> _1)
+	public void _0024Uyd(int p1, List<BagItem> p2)
 	{
-		_0024LDb._0024Ptd(_1);
-		int num = _0024XAe(_1);
-		ConfigDataGuildBattlePveLevelInfo configDataGuildBattlePveLevelInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelInfo(num);
+		_0024jeb._0024Rud(p2);
+		int p3 = _0024ZBe(p1);
+		ConfigDataGuildBattlePveLevelInfo configDataGuildBattlePveLevelInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelInfo(p3);
 		if (configDataGuildBattlePveLevelInfo != null)
 		{
-			m_dcBase._0024LaE(-configDataGuildBattlePveLevelInfo.SweepCoin);
+			m_dcBase._0024ABE(-configDataGuildBattlePveLevelInfo.SweepCoin);
 		}
-		_0024yAe();
+		_0024ace();
 	}
 
-	public override void _0024txd()
+	public override void _0024vyd()
 	{
-		base._0024txd();
-		int num = _0024xAe();
+		base._0024vyd();
+		int num = _0024zBe();
 		if (num != -1)
 		{
-			IGuild guild = _0024lDb._0024mxd();
+			IGuild guild = _0024Ieb._0024oyd();
 			if (guild != null)
 			{
-				guild.UseExpeditionTeam(num, null, _0024mDb._0024ojD());
-				_0024yAe();
+				guild.UseExpeditionTeam(num, null, _0024Jeb._0024qkD());
+				_0024ace();
 			}
 		}
-		switch (m_compBattleBase._0024iJd())
+		switch (m_compBattleBase._0024kKd())
 		{
 		case BattleType.BattleType_GuildBattleAttack:
-			_0024byB();
+			_0024MYB();
 			break;
 		case BattleType.BattleType_GuildBattlePveMonster:
 		case BattleType.BattleType_GuildBattlePveHero:
-			_0024ByB();
+			_0024nYB();
 			break;
 		}
 	}
 
-	public bool _0024QSd(BattleType _1, List<int> _1)
+	public bool _0024STd(BattleType p1, List<int> p2)
 	{
-		if (_1 == BattleType.BattleType_GuildBattleAttack || _1 == BattleType.BattleType_GuildBattlePveHero || _1 == BattleType.BattleType_GuildBattlePveMonster)
+		if (p1 == BattleType.BattleType_GuildBattleAttack || p1 == BattleType.BattleType_GuildBattlePveHero || p1 == BattleType.BattleType_GuildBattlePveMonster)
 		{
-			int num = m_compBattleBase._0024IJd(1);
-			IGuild guild = _0024lDb._0024mxd();
+			int p3 = m_compBattleBase._0024KKd(1);
+			IGuild guild = _0024Ieb._0024oyd();
 			if (guild != null)
 			{
-				GuildExpeditionTeamInfo expeditionTeam = guild.GetExpeditionTeam(num);
+				GuildExpeditionTeamInfo expeditionTeam = guild.GetExpeditionTeam(p3);
 				if (expeditionTeam != null)
 				{
-					_1.AddRange(expeditionTeam.CharIds);
+					p2.AddRange(expeditionTeam.CharIds);
 				}
 			}
 			return true;
@@ -191,16 +191,16 @@ public class GamePlayerCompGuildBattle : GamePlayerCompGuildBattleBase, IGamePla
 		return false;
 	}
 
-	public bool _0024rSd(BattleType _1)
+	public bool _0024tTd(BattleType p1)
 	{
 		return true;
 	}
 
-	public void _0024RSd(BattleType _1, bool _1, ref bool _1, List<int> _1)
+	public void _0024TTd(BattleType p1, bool p2, ref bool p3, List<int> p4)
 	{
 	}
 
-	public bool _0024sSd(BattleType _1, int _1)
+	public bool _0024uTd(BattleType p1, int p2)
 	{
 		return true;
 	}

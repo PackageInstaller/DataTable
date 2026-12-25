@@ -72,14 +72,14 @@ public sealed class ShareBookDataSectionNtf : IMessage<ShareBookDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public ShareBookDataSectionNtf(ShareBookDataSectionNtf _1)
+	public ShareBookDataSectionNtf(ShareBookDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		UnLockPictureAlbum_ = _1.UnLockPictureAlbum_.Clone();
-		SharedPictureAlbum_ = _1.SharedPictureAlbum_.Clone();
-		PictureAlbumInfos_ = _1.PictureAlbumInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		UnLockPictureAlbum_ = p1.UnLockPictureAlbum_.Clone();
+		SharedPictureAlbum_ = p1.SharedPictureAlbum_.Clone();
+		PictureAlbumInfos_ = p1.PictureAlbumInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -89,39 +89,39 @@ public sealed class ShareBookDataSectionNtf : IMessage<ShareBookDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ShareBookDataSectionNtf);
+		return Equals(p1 as ShareBookDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ShareBookDataSectionNtf _1)
+	public bool Equals(ShareBookDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!UnLockPictureAlbum_.Equals(_1.UnLockPictureAlbum_))
+		if (!UnLockPictureAlbum_.Equals(p1.UnLockPictureAlbum_))
 		{
 			return false;
 		}
-		if (!SharedPictureAlbum_.Equals(_1.SharedPictureAlbum_))
+		if (!SharedPictureAlbum_.Equals(p1.SharedPictureAlbum_))
 		{
 			return false;
 		}
-		if (!PictureAlbumInfos_.Equals(_1.PictureAlbumInfos_))
+		if (!PictureAlbumInfos_.Equals(p1.PictureAlbumInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -149,19 +149,19 @@ public sealed class ShareBookDataSectionNtf : IMessage<ShareBookDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
-		UnLockPictureAlbum_.WriteTo(_1, _repeated_UnLockPictureAlbum_codec);
-		SharedPictureAlbum_.WriteTo(_1, _repeated_SharedPictureAlbum_codec);
-		PictureAlbumInfos_.WriteTo(_1, _repeated_PictureAlbumInfos_codec);
+		UnLockPictureAlbum_.WriteTo(p1, _repeated_UnLockPictureAlbum_codec);
+		SharedPictureAlbum_.WriteTo(p1, _repeated_SharedPictureAlbum_codec);
+		PictureAlbumInfos_.WriteTo(p1, _repeated_PictureAlbumInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -184,45 +184,45 @@ public sealed class ShareBookDataSectionNtf : IMessage<ShareBookDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ShareBookDataSectionNtf _1)
+	public void MergeFrom(ShareBookDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			UnLockPictureAlbum_.Add(_1.UnLockPictureAlbum_);
-			SharedPictureAlbum_.Add(_1.SharedPictureAlbum_);
-			PictureAlbumInfos_.Add(_1.PictureAlbumInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			UnLockPictureAlbum_.Add(p1.UnLockPictureAlbum_);
+			SharedPictureAlbum_.Add(p1.SharedPictureAlbum_);
+			PictureAlbumInfos_.Add(p1.PictureAlbumInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				UnLockPictureAlbum_.AddEntriesFrom(_1, _repeated_UnLockPictureAlbum_codec);
+				UnLockPictureAlbum_.AddEntriesFrom(p1, _repeated_UnLockPictureAlbum_codec);
 				break;
 			case 24u:
 			case 26u:
-				SharedPictureAlbum_.AddEntriesFrom(_1, _repeated_SharedPictureAlbum_codec);
+				SharedPictureAlbum_.AddEntriesFrom(p1, _repeated_SharedPictureAlbum_codec);
 				break;
 			case 34u:
-				PictureAlbumInfos_.AddEntriesFrom(_1, _repeated_PictureAlbumInfos_codec);
+				PictureAlbumInfos_.AddEntriesFrom(p1, _repeated_PictureAlbumInfos_codec);
 				break;
 			}
 		}

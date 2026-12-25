@@ -9,9 +9,9 @@ public class TianDiZhanJiChallengeSweepNetTask : TianDiZhanJiNetTaskBase<TianDiZ
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public TianDiZhanJiChallengeSweepNetTask(int _1)
+	public TianDiZhanJiChallengeSweepNetTask(int p1)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -42,10 +42,10 @@ public class TianDiZhanJiChallengeSweepNetTask : TianDiZhanJiNetTaskBase<TianDiZ
 		return result;
 	}
 
-	private void OnTianDiZhanJiChallengeSweepStart(int _1, int _1, List<BagItem> _1)
+	private void OnTianDiZhanJiChallengeSweepStart(int p1, int p2, List<BagItem> p3)
 	{
-		m_result = _1;
-		Rewards = _1;
+		m_result = p1;
+		Rewards = p3;
 		OnTransactionComplete();
 	}
 }

@@ -51,26 +51,26 @@ public class FlopGameTalentTreeNodeView : UIControllerBase
 	[AutoBind("./RedPoint", AutoBindAttribute.InitState.Inactive, true)]
 	public GameObject m_redPoint;
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[FlopGameTalentTreeNodeView] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[FlopGameTalentTreeNodeView] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[FlopGameTalentTreeNodeView] {_1}");
+			Debug.Log($"[FlopGameTalentTreeNodeView] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[FlopGameTalentTreeNodeView] {_1}");
+		Debug.LogWarning($"[FlopGameTalentTreeNodeView] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[FlopGameTalentTreeNodeView] {_1}");
+		Debug.LogError($"[FlopGameTalentTreeNodeView] {p1}");
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -79,47 +79,47 @@ public class FlopGameTalentTreeNodeView : UIControllerBase
 		SetLevelText(string.Empty, string.Empty);
 	}
 
-	public void InitData(ConfigDataTearlessGateFacultyInfo _1)
+	public void InitData(ConfigDataTearlessGateFacultyInfo p1)
 	{
-		FacultyId = _1?.ID ?? 0;
-		FacultyCfg = _1;
+		FacultyId = p1?.ID ?? 0;
+		FacultyCfg = p1;
 		m_isPlayingActiveEffect = false;
 		m_onPlayingActiveEffectFinished = null;
 	}
 
-	public void SetNodeViewClickListener(Action<UIControllerBase> _1)
+	public void SetNodeViewClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btnMain", _1);
+		SetButtonClickListener("m_btnMain", p1);
 	}
 
-	public void Refresh(bool _1)
+	public void Refresh(bool p1)
 	{
-		int num = GameStaticVar.gamePlayer._0024Hce(FacultyId);
-		int num2 = GameStaticVar.gamePlayer._0024LdD(FacultyCfg);
+		int num = GameStaticVar.gamePlayer._0024Jde(FacultyId);
+		int num2 = GameStaticVar.gamePlayer._0024NeD(FacultyCfg);
 		ConfigDataTearlessGateFacultyLevelInfo levelCfg = FacultyCfg.GetLevelCfg(num);
 		ConfigDataTearlessGateFacultyLevelInfo levelCfg2 = FacultyCfg.GetLevelCfg(num + 1);
 		if (FacultyCfg.LevelConfs.IsNullOrEmpty())
 		{
 			LogError($"FacultyId '{FacultyId}' Not exist level configs!");
 		}
-		bool flag = GameStaticVar.gamePlayer._0024mdD(levelCfg2);
+		bool flag = GameStaticVar.gamePlayer._0024oeD(levelCfg2);
 		bool flag2 = (num > 0) | flag;
 		SetIcon(FacultyCfg.Icon);
 		SetLevelText(num.ToString(), num2.ToString());
 		SetLevelStyle(levelCfg, flag2);
-		SetState(_1, flag2);
+		SetState(p1, flag2);
 		SetBottomLineHighlight(flag2);
 		RefreshRedPoint();
 	}
 
-	public void SetLevelText(string _1, string _1)
+	public void SetLevelText(string p1, string p2)
 	{
-		m_txtLevel.SetTextSafely($"{_1}/{_1}");
+		m_txtLevel.SetTextSafely($"{p1}/{p2}");
 	}
 
-	public void SetIcon(string _1)
+	public void SetIcon(string p1)
 	{
-		Sprite sprite = AssetUtility.GetSprite(_1);
+		Sprite sprite = AssetUtility.GetSprite(p1);
 		m_imgIcon.SetSpriteSafely(sprite);
 		if (sprite != null)
 		{
@@ -128,20 +128,20 @@ public class FlopGameTalentTreeNodeView : UIControllerBase
 		}
 	}
 
-	public void SetState(bool _1, bool _1)
+	public void SetState(bool p1, bool p2)
 	{
 		string stateName;
-		if (_1)
+		if (p2)
 		{
-			stateName = (_1 ? "Selected" : "Unselected");
+			stateName = (p1 ? "Selected" : "Unselected");
 		}
 		else
 		{
-			stateName = (_1 ? "Selected&Lock" : "Lock");
+			stateName = (p1 ? "Selected&Lock" : "Lock");
 		}
 		if (m_isPlayingActiveEffect)
 		{
-			m_onPlayingActiveEffectFinished = delegate
+			m_onPlayingActiveEffectFinished = (bool flag) =>
 			{
 				m_stateCtrl.SetToUIStateExtra(stateName);
 			};
@@ -152,29 +152,29 @@ public class FlopGameTalentTreeNodeView : UIControllerBase
 		}
 	}
 
-	public void SetLevelStyle(ConfigDataTearlessGateFacultyLevelInfo _1, bool _1)
+	public void SetLevelStyle(ConfigDataTearlessGateFacultyLevelInfo p1, bool p2)
 	{
 		string text = "LowLevel";
-		if (_1 != null && !string.IsNullOrEmpty(_1.ItemStateName))
+		if (p1 != null && !string.IsNullOrEmpty(p1.ItemStateName))
 		{
-			text = _1.ItemStateName;
+			text = p1.ItemStateName;
 		}
 		m_levelStateCtrl.SetToUIStateExtra(text);
 		switch (text)
 		{
 		case "LowLevel":
-			m_lowLevelStateFrameStateCtrl.SetToUIStateExtra(_1 ? "Unlock" : "Lock", false, false);
+			m_lowLevelStateFrameStateCtrl.SetToUIStateExtra(p2 ? "Unlock" : "Lock", p2: false, p3: false);
 			break;
 		case "HighLevel":
-			m_highLevelStateFrameStateCtrl.SetToUIStateExtra(_1 ? "Unlock" : "Lock", false, false);
+			m_highLevelStateFrameStateCtrl.SetToUIStateExtra(p2 ? "Unlock" : "Lock", p2: false, p3: false);
 			break;
 		case "Special":
-			m_specialLevelStateFrameStateCtrl.SetToUIStateExtra(_1 ? "Unlock" : "Lock", false, false);
+			m_specialLevelStateFrameStateCtrl.SetToUIStateExtra(p2 ? "Unlock" : "Lock", p2: false, p3: false);
 			break;
 		}
 	}
 
-	public void SetBottomLineHighlight(bool _1)
+	public void SetBottomLineHighlight(bool p1)
 	{
 		if (!BottomLine)
 		{
@@ -183,11 +183,11 @@ public class FlopGameTalentTreeNodeView : UIControllerBase
 		Transform transform = BottomLine.Find("Image");
 		if ((bool)transform)
 		{
-			transform.SetActiveSafely(_1);
+			transform.SetActiveSafely(p1);
 			Image component = transform.GetComponent<Image>();
 			if ((bool)component && component.type == Image.Type.Filled)
 			{
-				component.fillAmount = (_1 ? 1f : 0f);
+				component.fillAmount = (p1 ? 1f : 0f);
 			}
 		}
 	}
@@ -195,12 +195,12 @@ public class FlopGameTalentTreeNodeView : UIControllerBase
 	public void PlayActiveEffect()
 	{
 		m_isPlayingActiveEffect = true;
-		m_stateCtrl.SetToUIStateExtra("Active", _1: false, _1: true, (bool obj) =>
+		m_stateCtrl.SetToUIStateExtra("Active", p2: false, p3: true, (bool p1) =>
 		{
 			m_isPlayingActiveEffect = false;
 			if (m_onPlayingActiveEffectFinished != null)
 			{
-				m_onPlayingActiveEffectFinished(obj);
+				m_onPlayingActiveEffectFinished(p1);
 				m_onPlayingActiveEffectFinished = null;
 			}
 		});
@@ -210,8 +210,8 @@ public class FlopGameTalentTreeNodeView : UIControllerBase
 	{
 		if ((bool)m_redPoint)
 		{
-			bool flag = FlopGameTalentTreeHelper.HasTalentTreeNodeRedPoint(FacultyCfg);
-			m_redPoint.SetActiveSafely(flag);
+			bool p = FlopGameTalentTreeHelper.HasTalentTreeNodeRedPoint(FacultyCfg);
+			m_redPoint.SetActiveSafely(p);
 		}
 	}
 }

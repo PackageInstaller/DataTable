@@ -55,13 +55,13 @@ public sealed class ProPeakArenaBattleTeam : IMessage<ProPeakArenaBattleTeam>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaBattleTeam(ProPeakArenaBattleTeam _1)
+	public ProPeakArenaBattleTeam(ProPeakArenaBattleTeam p1)
 		: this()
 	{
-		SelfCharIds_ = _1.SelfCharIds_.Clone();
-		SelfPreparedCharIds_ = _1.SelfPreparedCharIds_.Clone();
-		PublicBoxCharIds_ = _1.PublicBoxCharIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SelfCharIds_ = p1.SelfCharIds_.Clone();
+		SelfPreparedCharIds_ = p1.SelfPreparedCharIds_.Clone();
+		PublicBoxCharIds_ = p1.PublicBoxCharIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -71,35 +71,35 @@ public sealed class ProPeakArenaBattleTeam : IMessage<ProPeakArenaBattleTeam>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaBattleTeam);
+		return Equals(p1 as ProPeakArenaBattleTeam);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaBattleTeam _1)
+	public bool Equals(ProPeakArenaBattleTeam p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!SelfCharIds_.Equals(_1.SelfCharIds_))
+		if (!SelfCharIds_.Equals(p1.SelfCharIds_))
 		{
 			return false;
 		}
-		if (!SelfPreparedCharIds_.Equals(_1.SelfPreparedCharIds_))
+		if (!SelfPreparedCharIds_.Equals(p1.SelfPreparedCharIds_))
 		{
 			return false;
 		}
-		if (!PublicBoxCharIds_.Equals(_1.PublicBoxCharIds_))
+		if (!PublicBoxCharIds_.Equals(p1.PublicBoxCharIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,14 +123,14 @@ public sealed class ProPeakArenaBattleTeam : IMessage<ProPeakArenaBattleTeam>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		SelfCharIds_.WriteTo(_1, _repeated_SelfCharIds_codec);
-		SelfPreparedCharIds_.WriteTo(_1, _repeated_SelfPreparedCharIds_codec);
-		PublicBoxCharIds_.WriteTo(_1, _repeated_PublicBoxCharIds_codec);
+		SelfCharIds_.WriteTo(p1, _repeated_SelfCharIds_codec);
+		SelfPreparedCharIds_.WriteTo(p1, _repeated_SelfPreparedCharIds_codec);
+		PublicBoxCharIds_.WriteTo(p1, _repeated_PublicBoxCharIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -149,39 +149,39 @@ public sealed class ProPeakArenaBattleTeam : IMessage<ProPeakArenaBattleTeam>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaBattleTeam _1)
+	public void MergeFrom(ProPeakArenaBattleTeam p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			SelfCharIds_.Add(_1.SelfCharIds_);
-			SelfPreparedCharIds_.Add(_1.SelfPreparedCharIds_);
-			PublicBoxCharIds_.Add(_1.PublicBoxCharIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			SelfCharIds_.Add(p1.SelfCharIds_);
+			SelfPreparedCharIds_.Add(p1.SelfPreparedCharIds_);
+			PublicBoxCharIds_.Add(p1.PublicBoxCharIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
 			case 10u:
-				SelfCharIds_.AddEntriesFrom(_1, _repeated_SelfCharIds_codec);
+				SelfCharIds_.AddEntriesFrom(p1, _repeated_SelfCharIds_codec);
 				break;
 			case 16u:
 			case 18u:
-				SelfPreparedCharIds_.AddEntriesFrom(_1, _repeated_SelfPreparedCharIds_codec);
+				SelfPreparedCharIds_.AddEntriesFrom(p1, _repeated_SelfPreparedCharIds_codec);
 				break;
 			case 24u:
 			case 26u:
-				PublicBoxCharIds_.AddEntriesFrom(_1, _repeated_PublicBoxCharIds_codec);
+				PublicBoxCharIds_.AddEntriesFrom(p1, _repeated_PublicBoxCharIds_codec);
 				break;
 			}
 		}

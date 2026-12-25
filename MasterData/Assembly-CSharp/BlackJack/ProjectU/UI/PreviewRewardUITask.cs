@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class PreviewRewardUITask(string _1) : UITask(typeof(PreviewRewardUITask).Name)
+public sealed class PreviewRewardUITask(string p1) : UITask(typeof(PreviewRewardUITask).Name)
 {
 	private PreviewRewardUIController m_mainCtrl;
 
@@ -36,12 +36,12 @@ public sealed class PreviewRewardUITask(string _1) : UITask(typeof(PreviewReward
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PreviewRewardUITask StartUITask(UIIntent _1, List<BagItem> _1, bool _1 = false)
+	public static PreviewRewardUITask StartUITask(UIIntent p1, List<BagItem> p2, bool p3 = false)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(PreviewRewardUITask).Name);
-		uIIntentReturnable.SetParam("RewardItems", _1);
-		uIIntentReturnable.SetParam("expiredState", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is PreviewRewardUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(PreviewRewardUITask).Name);
+		uIIntentReturnable.SetParam("RewardItems", p2);
+		uIIntentReturnable.SetParam("expiredState", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is PreviewRewardUITask result))
 		{
 			Debug.LogError("start PreviewRewardUITask error! ");
 			return null;
@@ -49,9 +49,9 @@ public sealed class PreviewRewardUITask(string _1) : UITask(typeof(PreviewReward
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -64,9 +64,9 @@ public sealed class PreviewRewardUITask(string _1) : UITask(typeof(PreviewReward
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -141,9 +141,9 @@ public sealed class PreviewRewardUITask(string _1) : UITask(typeof(PreviewReward
 	{
 	}
 
-	private void OnQuitCb(UIControllerBase _1)
+	private void OnQuitCb(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

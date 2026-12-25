@@ -161,7 +161,7 @@ public class GuildHaveGuildUIController : UIControllerBase
 		m_achieveBtn.onClick.AddListener(OnAchievementBtnClick);
 		m_memoryBtn.onClick.AddListener(OnMemoryBtnClick);
 		m_changeAnnounceBtn.onClick.AddListener(OnSubmitAnnounce);
-		m_tempBlockBtn.SetActiveSafely(_1: false);
+		m_tempBlockBtn.SetActiveSafely(p2: false);
 		m_memberBtn.onClick.AddListener(OnShowMemeberListClick);
 		m_dynamicBtn.onClick.AddListener(OnShowDynamicListClick);
 		GameObjectUtility.AddControllerToGameObject<GuildMemberItemScrollUIController>(m_scrollPool.poolInfo[0].prefab);
@@ -169,58 +169,58 @@ public class GuildHaveGuildUIController : UIControllerBase
 		m_scrollPool.CreatePools();
 	}
 
-	public void PlayShowState(bool _1 = false)
+	public void PlayShowState(bool p1 = false)
 	{
 		if (m_stateCtrl != null && !m_stateCtrl.CheckCurrentUIStatePlaying("Show"))
 		{
-			m_stateCtrl.SetToUIStateExtra("Show", _1: false, _1);
+			m_stateCtrl.SetToUIStateExtra("Show", p2: false, p1);
 		}
 	}
 
 	public UIProcess CreateUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void Close()
 	{
 		Debug.Log("Guild GuildHaveGuildUIController Close");
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, false, true);
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: false);
 	}
 
-	public void ShowGuildInfo(IGuild _1, List<GuildMemberInfo> _1, bool _1 = true)
+	public void ShowGuildInfo(IGuild p1, List<GuildMemberInfo> p2, bool p3 = true)
 	{
 		Debug.Log("Guild GuildHaveGuildUIController ShowGuildInfo");
-		m_memberListInfo = _1;
-		m_curGuild = _1;
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, true, true);
+		m_memberListInfo = p2;
+		m_curGuild = p1;
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: true);
 		m_memberBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra("On");
 		m_dynamicBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra("Off");
-		GuildUIUtil.SetCanvasGroupState(m_dynamicPanel, false, true);
-		GuildUIUtil.SetCanvasGroupState(m_memberPanel, true, true);
-		m_speedUpBtn.SetActiveSafely(_1: false);
-		ShowInfo(_1);
-		ShowList(_1, _1);
+		GuildUIUtil.SetCanvasGroupState(m_dynamicPanel, p2: false);
+		GuildUIUtil.SetCanvasGroupState(m_memberPanel, p2: true);
+		m_speedUpBtn.SetActiveSafely(p2: false);
+		ShowInfo(p1);
+		ShowList(p2, p3);
 	}
 
 	public void ShowGuildDynamic()
 	{
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, true, true);
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: true);
 		m_memberBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra("Off");
 		m_dynamicBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra("On");
-		GuildUIUtil.SetCanvasGroupState(m_dynamicPanel, true, true);
-		GuildUIUtil.SetCanvasGroupState(m_memberPanel, false, true);
-		m_speedUpBtn.SetActiveSafely(_1: true);
+		GuildUIUtil.SetCanvasGroupState(m_dynamicPanel, p2: true);
+		GuildUIUtil.SetCanvasGroupState(m_memberPanel, p2: false);
+		m_speedUpBtn.SetActiveSafely(p2: true);
 	}
 
-	public void ShowInfo(IGuild _1)
+	public void ShowInfo(IGuild p1)
 	{
-		if (_1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
+		if (p1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			bool flag = _1._0024DBC().Summary != null && projectUPlayerContext.GamePlayer._0024ojD() == _1._0024DBC().Summary.UserId;
-			bool flag2 = GuildUIUtil.GetTitleByUserId(projectUPlayerContext.GamePlayer._0024ojD()) == GuildTitle.ViceChairman;
-			bool flag3 = projectUPlayerContext.GetCurrServerTime() < _1._0024jbC();
+			bool flag = p1._0024YcC().Summary != null && projectUPlayerContext.GamePlayer._0024qkD() == p1._0024YcC().Summary.UserId;
+			bool flag2 = GuildUIUtil.GetTitleByUserId(projectUPlayerContext.GamePlayer._0024qkD()) == GuildTitle.ViceChairman;
+			bool flag3 = projectUPlayerContext.GetCurrServerTime() < p1._0024ecC();
 			m_changeBtn.SetActiveSafely(flag & flag3);
 			m_changeAnnounceBtn.SetActiveSafely(flag);
 			m_changeAnnouceInput.interactable = flag;
@@ -229,23 +229,23 @@ public class GuildHaveGuildUIController : UIControllerBase
 			m_applyRedmark.SetActiveSafely(GuildUIRedPoint.HaveApplyListRedMark());
 			GuildBattleMainUIUtil.ShowGuildBattleGrade(m_guildBattleStarParent, m_guildBattleGradeIcon, null);
 			UpdateUnionBattleStage();
-			m_memberNum.text = GuildUIUtil.GetGuildMemberStr(_1._0024EcC().MemberCount);
-			m_combatNum.text = _1._0024EcC().Fight.ToString();
-			m_changeAnnouceInput.text = _1._0024EcC().Announcement;
-			m_nameTxt.text = _1._0024EcC().GuildName;
+			m_memberNum.text = GuildUIUtil.GetGuildMemberStr(p1._0024ZCC().MemberCount);
+			m_combatNum.text = p1._0024ZCC().Fight.ToString();
+			m_changeAnnouceInput.text = p1._0024ZCC().Announcement;
+			m_nameTxt.text = p1._0024ZCC().GuildName;
 		}
 	}
 
-	public void ShowList(List<GuildMemberInfo> _1, bool _1)
+	public void ShowList(List<GuildMemberInfo> p1, bool p2)
 	{
 		m_selectInfo = null;
-		int num = _1?.Count ?? 0;
+		int num = p1?.Count ?? 0;
 		m_scrollView.totalCount = num;
-		if (!_1 && num > 0)
+		if (!p2 && num > 0)
 		{
 			Vector2 normalizedPosition = m_scrollView.normalizedPosition;
-			int num2 = ((m_scrollView.StartItemIndex < num - 1) ? m_scrollView.StartItemIndex : 0);
-			m_scrollView.RefillCells(num2, _1: false);
+			int p3 = ((m_scrollView.StartItemIndex < num - 1) ? m_scrollView.StartItemIndex : 0);
+			m_scrollView.RefillCells(p3, p2: false);
 			m_scrollView.normalizedPosition = normalizedPosition;
 		}
 		else
@@ -254,9 +254,9 @@ public class GuildHaveGuildUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateSelectInfo(GuildMemberInfo _1)
+	private void UpdateSelectInfo(GuildMemberInfo p1)
 	{
-		m_selectInfo = _1;
+		m_selectInfo = p1;
 		RectTransform content = m_scrollView.content;
 		for (int i = 0; i < content.childCount; i++)
 		{
@@ -266,45 +266,45 @@ public class GuildHaveGuildUIController : UIControllerBase
 
 	private void UpdateUnionBattleStage()
 	{
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageNotApply);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleMainStageNotApply);
 		GuildBattleStage stage = GuildBattleMainUIUtil.GetStage();
 		if (GuildBattleMainUIUtil.isMatch())
 		{
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageMatch);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleMainStageMatch);
 		}
 		else if (GuildBattleMainUIUtil.isDeploy())
 		{
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageDeploy);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleMainStageDeploy);
 		}
 		else if (GuildBattleMainUIUtil.isDeployFinish())
 		{
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleBalance);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleBalance);
 		}
 		else if (GuildBattleMainUIUtil.isBattle())
 		{
 			switch (stage)
 			{
 			case GuildBattleStage.Battle_1:
-				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(1));
+				text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(1));
 				break;
 			case GuildBattleStage.Battle_2:
-				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(2));
+				text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(2));
 				break;
 			case GuildBattleStage.Battle_3:
-				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(3));
+				text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(3));
 				break;
 			case GuildBattleStage.Battle_4:
-				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(4));
+				text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(4));
 				break;
 			}
 		}
 		else if (GuildBattleMainUIUtil.isBattleFinish())
 		{
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleBalance);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleBalance);
 		}
 		else if (GuildBattleMainUIUtil.IsApply())
 		{
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageApply);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleMainStageApply);
 		}
 		m_unionBattlStage.text = text;
 	}
@@ -312,7 +312,7 @@ public class GuildHaveGuildUIController : UIControllerBase
 	private void OnSubmitAnnounce()
 	{
 		string text = m_changeAnnouceInput.text;
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildAnnounceMaxLength);
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_GuildAnnounceMaxLength);
 		int length = ((text.Length > num) ? num : text.Length);
 		text = text.Substring(0, length);
 		m_changeAnnouceInput.text = text;
@@ -386,25 +386,25 @@ public class GuildHaveGuildUIController : UIControllerBase
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		GuildMemberItemScrollUIController component = _1.GetComponent<GuildMemberItemScrollUIController>();
+		GuildMemberItemScrollUIController component = p2.GetComponent<GuildMemberItemScrollUIController>();
 		component.Init(component);
 		component.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnUIItemNeedFill));
 		component.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemClick, new Action<UIControllerBase>(OnUIItemClick));
 	}
 
-	private void OnUIItemNeedFill(UIControllerBase _1)
+	private void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		GuildMemberItemScrollUIController guildMemberItemScrollUIController = _1 as GuildMemberItemScrollUIController;
-		GuildMemberInfo guildMemberInfo = ((m_memberListInfo != null && m_memberListInfo.Count > guildMemberItemScrollUIController.ItemIndex) ? m_memberListInfo.get_Item(guildMemberItemScrollUIController.ItemIndex) : null);
-		guildMemberItemScrollUIController.UpdateInfo(guildMemberInfo);
+		GuildMemberItemScrollUIController guildMemberItemScrollUIController = p1 as GuildMemberItemScrollUIController;
+		GuildMemberInfo p2 = ((m_memberListInfo != null && m_memberListInfo.Count > guildMemberItemScrollUIController.ItemIndex) ? m_memberListInfo.get_Item(guildMemberItemScrollUIController.ItemIndex) : null);
+		guildMemberItemScrollUIController.UpdateInfo(p2);
 		guildMemberItemScrollUIController.UpdateSelect(m_selectInfo);
 	}
 
-	private void OnUIItemClick(UIControllerBase _1)
+	private void OnUIItemClick(UIControllerBase p1)
 	{
-		GuildMemberItemScrollUIController guildMemberItemScrollUIController = _1 as GuildMemberItemScrollUIController;
+		GuildMemberItemScrollUIController guildMemberItemScrollUIController = p1 as GuildMemberItemScrollUIController;
 		GuildMemberInfo guildMemberInfo = ((m_memberListInfo != null && m_memberListInfo.Count > guildMemberItemScrollUIController.ItemIndex) ? m_memberListInfo.get_Item(guildMemberItemScrollUIController.ItemIndex) : null);
 		UpdateSelectInfo(guildMemberInfo);
 		if (EventOnItemClick != null)

@@ -31,20 +31,20 @@ public class WorldMapMazeRecordUIController : UIControllerBase
 
 	public event Action EventOnClose;
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
 		m_panelState.SetToUIStateExtra("Show");
 		m_descObjectPool.Deactive();
-		ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(_1);
+		ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p1);
 		if (configDataWorldMapInfo == null)
 		{
 			Debug.LogError("in WorldMapMazeRecordUIController updateView, get confWorldmap error !");
 			return;
 		}
-		foreach (KeyValuePair<int, int> item in m_playerContext.GamePlayer._0024PDD(configDataWorldMapInfo.GroupId))
+		foreach (KeyValuePair<int, int> item in m_playerContext.GamePlayer._0024RED(configDataWorldMapInfo.GroupId))
 		{
-			bool _2 = false;
-			m_descObjectPool.Allocate(out _2).ShowView(item.Key, item.Value);
+			bool p2 = false;
+			m_descObjectPool.Allocate(out p2).ShowView(item.Key, item.Value);
 		}
 	}
 
@@ -53,12 +53,12 @@ public class WorldMapMazeRecordUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_bGButton.onClick.AddListener(OnCloseBtnCb);
 		m_descObjectPool.Setup(m_descText.gameObject, m_group);
-		m_descText.SetActiveSafely(_1: false);
+		m_descText.SetActiveSafely(p2: false);
 	}
 
 	private void OnCloseBtnCb()
 	{
-		m_panelState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			if (EventOnClose != null)
 			{

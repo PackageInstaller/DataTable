@@ -42,9 +42,9 @@ public class XiYouRogueEnterRefinerItemUIController : ScrollItemBaseUIController
 		m_refinerCtrl.Init(m_skillIconDummy, null, m_heroImage);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		RefinerId = _1;
+		RefinerId = p1;
 		ConfigDataSouShenMonsterRefinerNPCInfo configDataSouShenMonsterRefinerNPCInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerNPCInfo(RefinerId);
 		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ((configDataSouShenMonsterRefinerNPCInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(configDataSouShenMonsterRefinerNPCInfo.MonsterRefiner));
 		ConfigDataXiyouMonsterRefinerInfo configDataXiyouMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataXiyouMonsterRefinerInfo(RefinerId);
@@ -54,14 +54,14 @@ public class XiYouRogueEnterRefinerItemUIController : ScrollItemBaseUIController
 			m_refinerCtrl.UpdateView(monsterRefiner);
 			m_heroName.text = configDataSouShenMonsterRefinerInfo.Name;
 			m_unlockTipText.SetTextSafely(configDataXiyouMonsterRefinerInfo.UnlockDesc);
-			m_mainStateCtrl.SetToUIStateExtra(XiYouRogueEnterRelicsSelectUIController.IsRefinerUnlock(_1) ? "Common" : "Gray");
-			m_refinerCtrl.SetGreyState(!XiYouRogueEnterRelicsSelectUIController.IsRefinerUnlock(_1));
+			m_mainStateCtrl.SetToUIStateExtra(XiYouRogueEnterRelicsSelectUIController.IsRefinerUnlock(p1) ? "Common" : "Gray");
+			m_refinerCtrl.SetGreyState(!XiYouRogueEnterRelicsSelectUIController.IsRefinerUnlock(p1));
 		}
 	}
 
-	public void UpdateSelect(int _1)
+	public void UpdateSelect(int p1)
 	{
-		m_selectTrans.SetActiveSafely(_1 == RefinerId);
+		m_selectTrans.SetActiveSafely(p1 == RefinerId);
 	}
 
 	private void OnTipButtonClick()

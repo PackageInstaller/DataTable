@@ -20,7 +20,7 @@ public class TravelLocalSaveManager : Singleton<TravelLocalSaveManager>
 
 	private const string Key_RijndaelManaged = "02345679323456796234567992345679";
 
-	public static void Initialize(string _1)
+	public static void Initialize(string p1)
 	{
 		if (Singleton<TravelLocalSaveManager>.HasInstance)
 		{
@@ -42,7 +42,7 @@ public class TravelLocalSaveManager : Singleton<TravelLocalSaveManager>
 
 	public string GetRealPrefKey()
 	{
-		string arg = GameStaticVar.gamePlayer._0024ojD();
+		string arg = GameStaticVar.gamePlayer._0024qkD();
 		return $"Travel_{arg}";
 	}
 
@@ -51,7 +51,7 @@ public class TravelLocalSaveManager : Singleton<TravelLocalSaveManager>
 		return m_travelLocalData;
 	}
 
-	public string GetPrefValue(bool _1)
+	public string GetPrefValue(bool p1)
 	{
 		try
 		{
@@ -59,7 +59,7 @@ public class TravelLocalSaveManager : Singleton<TravelLocalSaveManager>
 			if (PlayerPrefs.HasKey(realPrefKey))
 			{
 				string text = PlayerPrefs.GetString(realPrefKey);
-				if (!string.IsNullOrEmpty(text) && _1)
+				if (!string.IsNullOrEmpty(text) && p1)
 				{
 					text = Decrypt_RijndaelManaged(text);
 				}
@@ -67,9 +67,9 @@ public class TravelLocalSaveManager : Singleton<TravelLocalSaveManager>
 			}
 			return string.Empty;
 		}
-		catch (Exception ex)
+		catch (Exception p2)
 		{
-			LogException(ex, "GetPrefValue failed: ");
+			LogException(p2, "GetPrefValue failed: ");
 			return string.Empty;
 		}
 	}
@@ -103,9 +103,9 @@ public class TravelLocalSaveManager : Singleton<TravelLocalSaveManager>
 				m_travelLocalData = new TravelLocalData();
 			}
 		}
-		catch (Exception ex)
+		catch (Exception p)
 		{
-			LogException(ex, "Load failed: ");
+			LogException(p, "Load failed: ");
 			m_travelLocalData = new TravelLocalData();
 		}
 		return this;
@@ -135,20 +135,20 @@ public class TravelLocalSaveManager : Singleton<TravelLocalSaveManager>
 		m_travelLocalData = new TravelLocalData();
 	}
 
-	public TravelSnapshot GetTravelSnapshot(int _1)
+	public TravelSnapshot GetTravelSnapshot(int p1)
 	{
 		TravelLocalData travelLocalData = GetTravelLocalData();
 		if (travelLocalData == null)
 		{
 			return null;
 		}
-		travelLocalData.TravelSnapshotDict.TryGetValue(_1, out var value);
+		travelLocalData.TravelSnapshotDict.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public void SaveTravelSnapshot(TravelSnapshot _1)
+	public void SaveTravelSnapshot(TravelSnapshot p1)
 	{
-		if (m_travelLocalData == null || _1 == null)
+		if (m_travelLocalData == null || p1 == null)
 		{
 			return;
 		}
@@ -157,10 +157,10 @@ public class TravelLocalSaveManager : Singleton<TravelLocalSaveManager>
 			m_travelLocalData.TravelSnapshotDict = new Dictionary<int, TravelSnapshot>();
 		}
 		List<int> list = ConfigDataLoader.Instance.GetAllConfigDataHomeTravelCityInfo().Keys.ToList();
-		if (list.Contains(_1.City))
+		if (list.Contains(p1.City))
 		{
-			Log("Update TravelSnapshot cityId " + _1.City);
-			m_travelLocalData.TravelSnapshotDict.set_Item(_1.City, _1);
+			Log("Update TravelSnapshot cityId " + p1.City);
+			m_travelLocalData.TravelSnapshotDict.set_Item(p1.City, p1);
 		}
 		int[] array = m_travelLocalData.TravelSnapshotDict.Keys.ToArray();
 		for (int i = 0; i < array.Length; i++)
@@ -175,68 +175,68 @@ public class TravelLocalSaveManager : Singleton<TravelLocalSaveManager>
 		Save();
 	}
 
-	public string Encrypt_RijndaelManaged(string _1)
+	public string Encrypt_RijndaelManaged(string p1)
 	{
-		return Encrypt_RijndaelManaged(_1, "02345679323456796234567992345679");
+		return Encrypt_RijndaelManaged(p1, "02345679323456796234567992345679");
 	}
 
-	public string Encrypt_RijndaelManaged(string _1, string _1)
+	public string Encrypt_RijndaelManaged(string p1, string p2)
 	{
-		byte[] bytes = Encoding.UTF8.GetBytes(_1);
+		byte[] bytes = Encoding.UTF8.GetBytes(p2);
 		ICryptoTransform cryptoTransform = new RijndaelManaged
 		{
 			Key = bytes,
 			Mode = CipherMode.ECB,
 			Padding = PaddingMode.PKCS7
 		}.CreateEncryptor();
-		byte[] bytes2 = Encoding.UTF8.GetBytes(_1);
+		byte[] bytes2 = Encoding.UTF8.GetBytes(p1);
 		byte[] array = cryptoTransform.TransformFinalBlock(bytes2, 0, bytes2.Length);
 		return Convert.ToBase64String(array, 0, array.Length);
 	}
 
-	public static string Decrypt_RijndaelManaged(string _1)
+	public static string Decrypt_RijndaelManaged(string p1)
 	{
-		return Decrypt_RijndaelManaged(_1, "02345679323456796234567992345679");
+		return Decrypt_RijndaelManaged(p1, "02345679323456796234567992345679");
 	}
 
-	public static string Decrypt_RijndaelManaged(string _1, string _1)
+	public static string Decrypt_RijndaelManaged(string p1, string p2)
 	{
-		byte[] bytes = Encoding.UTF8.GetBytes(_1);
+		byte[] bytes = Encoding.UTF8.GetBytes(p2);
 		ICryptoTransform cryptoTransform = new RijndaelManaged
 		{
 			Key = bytes,
 			Mode = CipherMode.ECB,
 			Padding = PaddingMode.PKCS7
 		}.CreateDecryptor();
-		byte[] array = Convert.FromBase64String(_1);
+		byte[] array = Convert.FromBase64String(p1);
 		byte[] bytes2 = cryptoTransform.TransformFinalBlock(array, 0, array.Length);
 		return Encoding.UTF8.GetString(bytes2);
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[TravelLocalSaveManager] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[TravelLocalSaveManager] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[TravelLocalSaveManager] {_1}");
+			Debug.Log($"[TravelLocalSaveManager] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[TravelLocalSaveManager] {_1}");
+		Debug.LogWarning($"[TravelLocalSaveManager] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[TravelLocalSaveManager] {_1}");
+		Debug.LogError($"[TravelLocalSaveManager] {p1}");
 	}
 
-	public static void LogException(Exception _1, string _1 = "")
+	public static void LogException(Exception p1, string p2 = "")
 	{
-		Debug.LogError($"[TravelLocalSaveManager] {_1}{_1.Message}");
+		Debug.LogError($"[TravelLocalSaveManager] {p2}{p1.Message}");
 	}
 }

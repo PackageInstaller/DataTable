@@ -7,9 +7,9 @@ public class PeakArenaAchieveTagSetReqNetTask : PeakArenaNetTaskBase<PeakArenaAc
 {
 	public List<int> TagIds { get; private set; }
 
-	public PeakArenaAchieveTagSetReqNetTask(List<int> _1)
+	public PeakArenaAchieveTagSetReqNetTask(List<int> p1)
 	{
-		TagIds = _1.Where((int num) => num > 0).ToList();
+		TagIds = p1.Where((int num) => num > 0).ToList();
 		while (TagIds.Count < 3)
 		{
 			TagIds.Add(0);
@@ -33,9 +33,9 @@ public class PeakArenaAchieveTagSetReqNetTask : PeakArenaNetTaskBase<PeakArenaAc
 		m_playerContext.EventOnPeakArenaAchieveTagSetAck -= PeakArenaAchieveTagSetAck;
 	}
 
-	private void PeakArenaAchieveTagSetAck(int _1)
+	private void PeakArenaAchieveTagSetAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

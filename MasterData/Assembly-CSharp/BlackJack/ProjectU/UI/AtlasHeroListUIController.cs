@@ -69,7 +69,7 @@ public class AtlasHeroListUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		GameObjectUtility.AddControllerToGameObject<AtlasHeroListItemUIController>(m_prefabItem);
-		m_prefabItem.SetActiveSafely(_1: false);
+		m_prefabItem.SetActiveSafely(p2: false);
 		m_prefabItem.SetParent(m_loopScroll.gameObject);
 		m_heroItemPool.GetPoolInfoByName(m_loopScroll.prefabPoolName).prefab = m_prefabItem;
 		m_heroItemPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
@@ -82,7 +82,7 @@ public class AtlasHeroListUIController : UIControllerBase
 		m_tempCharShowDict.Clear();
 	}
 
-	public void RefreshScroll(CharFiltrateInfo _1, int _1 = 0)
+	public void RefreshScroll(CharFiltrateInfo p1, int p2 = 0)
 	{
 		m_heroInfoList.Clear();
 		m_selectInfo = null;
@@ -97,13 +97,13 @@ public class AtlasHeroListUIController : UIControllerBase
 				continue;
 			}
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(item.ID);
-			if (configDataCharacterInfo.ID == _1)
+			if (configDataCharacterInfo.ID == p2)
 			{
 				m_selectInfo = configDataCharacterInfo;
 			}
-			if (_1.FiltrateChar(GenCharacterShowInfo(configDataCharacterInfo.ID)))
+			if (p1.FiltrateChar(GenCharacterShowInfo(configDataCharacterInfo.ID)))
 			{
-				if (gamePlayer._0024qmD(item.ID) != null)
+				if (gamePlayer._0024snD(item.ID) != null)
 				{
 					num++;
 				}
@@ -119,23 +119,23 @@ public class AtlasHeroListUIController : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra((SumNum > 0) ? "Normal" : "Empty");
 	}
 
-	private int HeroItemCompare(ConfigDataCharacterInfo _1, ConfigDataCharacterInfo _1)
+	private int HeroItemCompare(ConfigDataCharacterInfo p1, ConfigDataCharacterInfo p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return -1;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return 1;
 		}
-		ConfigDataCharacterAtlasInfo configDataCharacterAtlasInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAtlasInfo(_1.ID);
-		ConfigDataCharacterAtlasInfo configDataCharacterAtlasInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterAtlasInfo(_1.ID);
+		ConfigDataCharacterAtlasInfo configDataCharacterAtlasInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAtlasInfo(p1.ID);
+		ConfigDataCharacterAtlasInfo configDataCharacterAtlasInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterAtlasInfo(p2.ID);
 		if (configDataCharacterAtlasInfo.AtlasPriority != configDataCharacterAtlasInfo2.AtlasPriority)
 		{
 			return configDataCharacterAtlasInfo.AtlasPriority - configDataCharacterAtlasInfo2.AtlasPriority;
 		}
-		return _1.ID - _1.ID;
+		return p1.ID - p2.ID;
 	}
 
 	private void RefreshAllSelectState()
@@ -146,21 +146,21 @@ public class AtlasHeroListUIController : UIControllerBase
 		}
 	}
 
-	private CharacterShowInfo GenCharacterShowInfo(int _1)
+	private CharacterShowInfo GenCharacterShowInfo(int p1)
 	{
-		if (!m_tempCharShowDict.TryGetValue(_1, out var value))
+		if (!m_tempCharShowDict.TryGetValue(p1, out var value))
 		{
-			value = new CharacterShowInfo(StaticActor.Builder._0024NoB(_1, StaticActorSourceFromType.AtlasUI) as StaticActor, _1: true);
-			m_tempCharShowDict.set_Item(_1, value);
+			value = new CharacterShowInfo(StaticActor.Builder._0024wOB(p1, StaticActorSourceFromType.AtlasUI) as StaticActor, p2: true);
+			m_tempCharShowDict.set_Item(p1, value);
 		}
 		return value;
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (_1 == m_loopScroll.prefabPoolName)
+		if (p1 == m_loopScroll.prefabPoolName)
 		{
-			AtlasHeroListItemUIController component = _1.GetComponent<AtlasHeroListItemUIController>();
+			AtlasHeroListItemUIController component = p2.GetComponent<AtlasHeroListItemUIController>();
 			component.Init(component);
 			component.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnScrollItemNeedFill));
 			component.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemClick, new Action<UIControllerBase>(OnScrollItemClick));
@@ -168,9 +168,9 @@ public class AtlasHeroListUIController : UIControllerBase
 		}
 	}
 
-	private void OnScrollItemNeedFill(UIControllerBase _1)
+	private void OnScrollItemNeedFill(UIControllerBase p1)
 	{
-		AtlasHeroListItemUIController atlasHeroListItemUIController = _1 as AtlasHeroListItemUIController;
+		AtlasHeroListItemUIController atlasHeroListItemUIController = p1 as AtlasHeroListItemUIController;
 		if (!(atlasHeroListItemUIController == null))
 		{
 			int itemIndex = atlasHeroListItemUIController.ItemIndex;
@@ -183,9 +183,9 @@ public class AtlasHeroListUIController : UIControllerBase
 		}
 	}
 
-	private void OnScrollItemClick(UIControllerBase _1)
+	private void OnScrollItemClick(UIControllerBase p1)
 	{
-		AtlasHeroListItemUIController atlasHeroListItemUIController = _1 as AtlasHeroListItemUIController;
+		AtlasHeroListItemUIController atlasHeroListItemUIController = p1 as AtlasHeroListItemUIController;
 		if (!(atlasHeroListItemUIController == null) && !atlasHeroListItemUIController.HeroInfo.Equals(m_selectInfo))
 		{
 			m_selectInfo = atlasHeroListItemUIController.HeroInfo;

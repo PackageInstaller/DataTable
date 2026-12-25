@@ -9,9 +9,9 @@ namespace Tantawowa.TimelineEvents;
 [TrackBindingType(typeof(GameObject))]
 public class TimelineEventTrack : TrackAsset
 {
-	public override Playable CreateTrackMixer(PlayableGraph _1, GameObject _1, int _1)
+	public override Playable CreateTrackMixer(PlayableGraph p1, GameObject p2, int p3)
 	{
-		GameObject gameObject = _1.GetComponent<PlayableDirector>().GetGenericBinding(this) as GameObject;
+		GameObject gameObject = p2.GetComponent<PlayableDirector>().GetGenericBinding(this) as GameObject;
 		foreach (TimelineClip clip in GetClips())
 		{
 			TimelineEventClip timelineEventClip = clip.asset as TimelineEventClip;
@@ -20,6 +20,6 @@ public class TimelineEventTrack : TrackAsset
 				timelineEventClip.TrackTargetObject = gameObject;
 			}
 		}
-		return ScriptPlayable<TimelineEventMixerBehaviour>.Create(_1, _1);
+		return ScriptPlayable<TimelineEventMixerBehaviour>.Create(p1, p3);
 	}
 }

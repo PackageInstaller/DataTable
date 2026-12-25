@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class TianDiJourneyDataContainer : TianDiJourneyDataContainerBase, ITianDiJourneyDataContainer, ITianDiJourneyDataContainerBase
 {
-	private TianDiJourneyDataSection _0024ogb;
+	private TianDiJourneyDataSection _0024LGb;
 
-	public override void _0024ofD(TianDiJourneyDataSectionBase _1)
+	public override void _0024qgD(TianDiJourneyDataSectionBase p1)
 	{
-		base._0024ofD(_1);
-		_0024ogb = _1 as TianDiJourneyDataSection;
+		base._0024qgD(p1);
+		_0024LGb = p1 as TianDiJourneyDataSection;
 	}
 }

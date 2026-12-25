@@ -6,10 +6,10 @@ public class FaBaoForgeActiveNetTask : PeakArenaNetTaskBase<FaBaoForgeActiveNetT
 
 	public int m_slotId;
 
-	public FaBaoForgeActiveNetTask(int _1, int _1)
+	public FaBaoForgeActiveNetTask(int p1, int p2)
 	{
-		m_faBaoId = _1;
-		m_slotId = _1;
+		m_faBaoId = p1;
+		m_slotId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -24,9 +24,9 @@ public class FaBaoForgeActiveNetTask : PeakArenaNetTaskBase<FaBaoForgeActiveNetT
 		m_playerContext.EventOnFaBaoForgeActiveAck -= OnForgeAck;
 	}
 
-	protected void OnForgeAck(int _1, int _1, int _1)
+	protected void OnForgeAck(int p1, int p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

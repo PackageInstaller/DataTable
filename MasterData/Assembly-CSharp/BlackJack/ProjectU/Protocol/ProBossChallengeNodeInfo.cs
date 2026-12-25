@@ -71,13 +71,13 @@ public sealed class ProBossChallengeNodeInfo : IMessage<ProBossChallengeNodeInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProBossChallengeNodeInfo(ProBossChallengeNodeInfo _1)
+	public ProBossChallengeNodeInfo(ProBossChallengeNodeInfo p1)
 		: this()
 	{
-		NodeId_ = _1.NodeId_;
-		UsedCharIds_ = _1.UsedCharIds_.Clone();
-		NodeScore_ = _1.NodeScore_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		NodeId_ = p1.NodeId_;
+		UsedCharIds_ = p1.UsedCharIds_.Clone();
+		NodeScore_ = p1.NodeScore_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProBossChallengeNodeInfo : IMessage<ProBossChallengeNodeInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBossChallengeNodeInfo);
+		return Equals(p1 as ProBossChallengeNodeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBossChallengeNodeInfo _1)
+	public bool Equals(ProBossChallengeNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (NodeId != _1.NodeId)
+		if (NodeId != p1.NodeId)
 		{
 			return false;
 		}
-		if (!UsedCharIds_.Equals(_1.UsedCharIds_))
+		if (!UsedCharIds_.Equals(p1.UsedCharIds_))
 		{
 			return false;
 		}
-		if (NodeScore != _1.NodeScore)
+		if (NodeScore != p1.NodeScore)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProBossChallengeNodeInfo : IMessage<ProBossChallengeNodeInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (NodeId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(NodeId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(NodeId);
 		}
-		UsedCharIds_.WriteTo(_1, _repeated_UsedCharIds_codec);
+		UsedCharIds_.WriteTo(p1, _repeated_UsedCharIds_codec);
 		if (NodeScore != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(NodeScore);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(NodeScore);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class ProBossChallengeNodeInfo : IMessage<ProBossChallengeNodeInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBossChallengeNodeInfo _1)
+	public void MergeFrom(ProBossChallengeNodeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.NodeId != 0)
+			if (p1.NodeId != 0)
 			{
-				NodeId = _1.NodeId;
+				NodeId = p1.NodeId;
 			}
-			UsedCharIds_.Add(_1.UsedCharIds_);
-			if (_1.NodeScore != 0)
+			UsedCharIds_.Add(p1.UsedCharIds_);
+			if (p1.NodeScore != 0)
 			{
-				NodeScore = _1.NodeScore;
+				NodeScore = p1.NodeScore;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				NodeId = _1.ReadInt32();
+				NodeId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				UsedCharIds_.AddEntriesFrom(_1, _repeated_UsedCharIds_codec);
+				UsedCharIds_.AddEntriesFrom(p1, _repeated_UsedCharIds_codec);
 				break;
 			case 24u:
-				NodeScore = _1.ReadInt32();
+				NodeScore = p1.ReadInt32();
 				break;
 			}
 		}

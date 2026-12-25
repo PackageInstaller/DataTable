@@ -62,7 +62,7 @@ public class BotGameAssistSelectUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<BotGameAssistSelectItemUIController>(m_helperItem);
 		m_itemPool.Setup(m_helperItem, m_helperRoot.gameObject);
-		m_helperItem.SetActiveSafely(_1: false);
+		m_helperItem.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -72,31 +72,31 @@ public class BotGameAssistSelectUIController : UIControllerBase
 		m_userDic = null;
 	}
 
-	public void UpdateHelperSelectPanel(int _1, List<BotGameAssistCharInfo> _1, Dictionary<string, BotGameAssistUserInfo> _1, List<BotGameAidBattleInfo> _1, bool _1)
+	public void UpdateHelperSelectPanel(int p1, List<BotGameAssistCharInfo> p2, Dictionary<string, BotGameAssistUserInfo> p3, List<BotGameAidBattleInfo> p4, bool p5)
 	{
-		m_charList = _1;
-		m_userDic = _1;
-		if (_1)
+		m_charList = p2;
+		m_userDic = p3;
+		if (p5)
 		{
 			m_itemPool.Deactive();
 			foreach (BotGameAssistCharInfo charInfo in m_charList)
 			{
-				bool _2 = false;
-				BotGameAssistSelectItemUIController botGameAssistSelectItemUIController = m_itemPool.Allocate(out _2);
-				if (_2)
+				bool p6 = false;
+				BotGameAssistSelectItemUIController botGameAssistSelectItemUIController = m_itemPool.Allocate(out p6);
+				if (p6)
 				{
 					botGameAssistSelectItemUIController.Init();
 					botGameAssistSelectItemUIController.EventOnHelperSelect += OnHelperSelect;
 					botGameAssistSelectItemUIController.EventOnInspectBtnClick += OnActorDetailShow;
 				}
-				botGameAssistSelectItemUIController.UpdateHelperSelectItem(_1, charInfo, _1.get_Item(charInfo.UserId));
-				bool selectState = _1.Find((BotGameAidBattleInfo botGameAidBattleInfo) => botGameAidBattleInfo._0024bFb() == charInfo._0024Zfb() && botGameAidBattleInfo.UserId == charInfo.UserId) != null;
+				botGameAssistSelectItemUIController.UpdateHelperSelectItem(p1, charInfo, p3.get_Item(charInfo.UserId));
+				bool selectState = p4.Find((BotGameAidBattleInfo botGameAidBattleInfo) => botGameAidBattleInfo._0024hgb() == charInfo._0024Fgb() && botGameAidBattleInfo.UserId == charInfo.UserId) != null;
 				botGameAssistSelectItemUIController.SetSelectState(selectState);
 			}
 			m_scrollRect.ScrollToTop();
 			ILBOperationalActivityBase activityInfo = BotGameAssistUIUtil.GetActivityInfo();
-			m_activityTimeText.SetTextSafely((activityInfo == null || !activityInfo._0024vIe(GameStaticVar.playerContext.GetCurrServerTime())) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityEnded) : OperateActivityUIUtil.GetTimeEndStr(activityInfo));
-			m_confirmBtnStateCtrl.SetToUIStateExtra("close", true);
+			m_activityTimeText.SetTextSafely((activityInfo == null || !activityInfo._0024kke(GameStaticVar.playerContext.GetCurrServerTime())) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityEnded) : OperateActivityUIUtil.GetTimeEndStr(activityInfo));
+			m_confirmBtnStateCtrl.SetToUIStateExtra("close", p2: true);
 		}
 		else
 		{
@@ -104,32 +104,32 @@ public class BotGameAssistSelectUIController : UIControllerBase
 			{
 				if (ctrl.gameObject.activeSelf)
 				{
-					bool selectState2 = _1.Find((BotGameAidBattleInfo botGameAidBattleInfo) => botGameAidBattleInfo._0024bFb() == ctrl.CharId && botGameAidBattleInfo.UserId == ctrl.UserId) != null;
+					bool selectState2 = p4.Find((BotGameAidBattleInfo botGameAidBattleInfo) => botGameAidBattleInfo._0024hgb() == ctrl.CharId && botGameAidBattleInfo.UserId == ctrl.UserId) != null;
 					ctrl.SetSelectState(selectState2);
 				}
 			}
 		}
-		m_confirmBtnStateCtrl.SetToUIStateExtra((_1 != null && _1.Count >= 2) ? "show" : "close", false, false);
+		m_confirmBtnStateCtrl.SetToUIStateExtra((p4 != null && p4.Count >= 2) ? "show" : "close", p2: false, p3: false);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close"));
 	}
 
-	private void OnActorDetailShow(BotGameAssistCharInfo _1)
+	private void OnActorDetailShow(BotGameAssistCharInfo p1)
 	{
 		if (EventOnActorDetailShow != null)
 		{
-			EventOnActorDetailShow(_1);
+			EventOnActorDetailShow(p1);
 		}
 	}
 
-	private void OnHelperSelect(string _1, string _1, int _1)
+	private void OnHelperSelect(string p1, string p2, int p3)
 	{
 		if (EventOnHelperSelect != null)
 		{
-			EventOnHelperSelect(_1, _1, _1);
+			EventOnHelperSelect(p1, p2, p3);
 		}
 	}
 }

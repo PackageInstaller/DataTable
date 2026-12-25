@@ -12,19 +12,19 @@ public class ActionProcessFacilitieChangeVisibleClip : ActionProcessClip
 			End();
 			return;
 		}
-		int num = actionProcessFacilitieChangeVisible.m_owner._0024AFC();
+		int p = actionProcessFacilitieChangeVisible.m_owner._0024wgC();
 		if (!(actionProcessFacilitieChangeVisible.m_owner is BattleActorFacilitie battleActorFacilitie))
 		{
 			End();
 			return;
 		}
-		SceneActorBase sceneActorByType = BattleSceneActorManager.Instance.GetSceneActorByType(num, ActorType.Facilitie);
+		SceneActorBase sceneActorByType = BattleSceneActorManager.Instance.GetSceneActorByType(p, ActorType.Facilitie);
 		if (sceneActorByType == null)
 		{
 			End();
 			return;
 		}
-		((BattleSceneFacilitie)sceneActorByType).ShowOrHideActor(actionProcessFacilitieChangeVisible.IsVisible, _1: true);
+		((BattleSceneFacilitie)sceneActorByType).ShowOrHideActor(actionProcessFacilitieChangeVisible.IsVisible, p2: true);
 		if (actionProcessFacilitieChangeVisible.IsVisible && !string.IsNullOrEmpty(battleActorFacilitie.CurrentState.Config.Animation))
 		{
 			sceneActorByType.PlayAnimation(battleActorFacilitie.CurrentState.Config.Animation);

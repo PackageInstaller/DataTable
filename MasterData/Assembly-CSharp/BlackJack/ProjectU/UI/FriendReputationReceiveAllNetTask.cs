@@ -29,10 +29,10 @@ public class FriendReputationReceiveAllNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendFriendAllRecvReputationReq();
 	}
 
-	protected void OnFriendReputationReceiveAllAck(int _1, List<string> _1)
+	protected void OnFriendReputationReceiveAllAck(int p1, List<string> p2)
 	{
-		Result = _1;
-		RecvList = _1.ToArray();
+		Result = p1;
+		RecvList = p2.ToArray();
 		OnTransactionComplete();
 	}
 }

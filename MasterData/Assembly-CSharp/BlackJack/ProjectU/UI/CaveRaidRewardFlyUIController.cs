@@ -49,20 +49,20 @@ public class CaveRaidRewardFlyUIController : UIControllerBase
 		m_targetPosTrans = transform.Find("TargetPos") as RectTransform;
 	}
 
-	public void UpdateView(List<BagItem> _1)
+	public void UpdateView(List<BagItem> p1)
 	{
 		if (!m_isStart)
 		{
 			m_flyObjList.Clear();
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p1.Count; i++)
 			{
-				BagItem bagItem = _1.get_Item(i);
-				CommonItemIconUIController commonItemIconUIController = UIUtility.AttachCommonItemIconCtrl(transform, false, false);
-				commonItemIconUIController.SetItemInfo(bagItem);
-				commonItemIconUIController.SetActiveSafely(_1: false);
+				BagItem p2 = p1.get_Item(i);
+				CommonItemIconUIController commonItemIconUIController = UIUtility.AttachCommonItemIconCtrl(transform, p2: false, p3: false);
+				commonItemIconUIController.SetItemInfo(p2);
+				commonItemIconUIController.SetActiveSafely(p2: false);
 				FlyObj flyObj = new FlyObj();
 				flyObj.trans = commonItemIconUIController.transform as RectTransform;
-				flyObj.startTick = (_1.Count - i - 1) * m_config.intervalFrame;
+				flyObj.startTick = (p1.Count - i - 1) * m_config.intervalFrame;
 				flyObj.curTime = 0f;
 				flyObj.startPos = m_startPosTrans.localPosition;
 				flyObj.canvasGroup = commonItemIconUIController.gameObject.GetOrAddComponent<CanvasGroup>();
@@ -96,12 +96,12 @@ public class CaveRaidRewardFlyUIController : UIControllerBase
 				flyObj.canvasGroup.alpha = m_config.alphaCurve.Evaluate(time);
 				if (flyObj.curTime > m_config.showTime)
 				{
-					flyObj.trans.SetActiveSafely(_1: false);
+					flyObj.trans.SetActiveSafely(p2: false);
 					m_flyObjList.RemoveAt(num);
 				}
 				else
 				{
-					flyObj.trans.SetActiveSafely(_1: true);
+					flyObj.trans.SetActiveSafely(p2: true);
 				}
 			}
 		}

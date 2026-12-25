@@ -6,9 +6,9 @@ public class TeamChangeStayFlagNetTask : ProjectUNetWorkTansactionTask
 {
 	private bool m_value;
 
-	public TeamChangeStayFlagNetTask(bool _1)
+	public TeamChangeStayFlagNetTask(bool p1)
 	{
-		m_value = _1;
+		m_value = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,9 +39,9 @@ public class TeamChangeStayFlagNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnTeamChangeStayFlagAck(int _1)
+	private void OnTeamChangeStayFlagAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

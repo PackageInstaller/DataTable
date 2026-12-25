@@ -15,16 +15,16 @@ public class HallDrawCardItemController : HallSceneBaseItemController
 	[AutoBind("./SearchGod", AutoBindAttribute.InitState.NotInit, false)]
 	private Button m_searchGod;
 
-	public void ShowItem(HallCharSlotSetting _1)
+	public void ShowItem(HallCharSlotSetting p1)
 	{
-		m_slot = _1;
+		m_slot = p1;
 		ShowInternal();
 	}
 
 	protected override void ShowInternal()
 	{
-		m_text.text = GameStaticVar.gamePlayer._0024cEe().ToString();
-		m_searchGod.SetActiveSafely(HallUtils.IsDrawCardOpen(_1: false));
+		m_text.text = GameStaticVar.gamePlayer._0024KFe().ToString();
+		m_searchGod.SetActiveSafely(HallUtils.IsDrawCardOpen(p1: false));
 	}
 
 	protected override void OnBindFiledsCompleted()

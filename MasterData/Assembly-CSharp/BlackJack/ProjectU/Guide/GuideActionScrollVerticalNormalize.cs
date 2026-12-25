@@ -42,12 +42,12 @@ public class GuideActionScrollVerticalNormalize : GuideAction
 		}
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
-		base.OnTick(_1);
+		base.OnTick(p1);
 		if (m_isStart)
 		{
-			m_curTime += _1;
+			m_curTime += p1;
 			m_scroll.verticalNormalizedPosition = Mathf.Lerp(m_startValue, m_endValue, Mathf.Clamp01(m_curTime / m_lerpTime));
 			if (m_curTime > m_lerpTime)
 			{

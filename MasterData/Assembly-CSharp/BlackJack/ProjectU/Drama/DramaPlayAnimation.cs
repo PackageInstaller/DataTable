@@ -27,42 +27,42 @@ public class DramaPlayAnimation : DramaBase
 
 	private float m_duration;
 
-	public override bool TryGet(string _1, ref bool _1)
+	public override bool TryGet(string p1, ref bool p2)
 	{
-		if (_1 != null && _1 == "notifyAnimEnd")
+		if (p1 != null && p1 == "notifyAnimEnd")
 		{
-			_1 = m_notifyAnimEnd;
+			p2 = m_notifyAnimEnd;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override bool TryGet(string _1, ref float _1)
+	public override bool TryGet(string p1, ref float p2)
 	{
-		if (_1 != null && _1 == "speed")
+		if (p1 != null && p1 == "speed")
 		{
-			_1 = m_speed;
+			p2 = m_speed;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, bool _1)
+	public override void Set(string p1, bool p2)
 	{
-		if (_1 != null && _1 == "notifyAnimEnd")
+		if (p1 != null && p1 == "notifyAnimEnd")
 		{
-			m_notifyAnimEnd = _1;
+			m_notifyAnimEnd = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public override void Set(string _1, float _1)
+	public override void Set(string p1, float p2)
 	{
-		if (_1 != null && _1 == "speed")
+		if (p1 != null && p1 == "speed")
 		{
-			m_speed = _1;
+			m_speed = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -86,7 +86,7 @@ public class DramaPlayAnimation : DramaBase
 		actor.ResetAnimatorTrigger(actor.AnimCtrl.cutIdleImmTriggerName);
 		if (!string.IsNullOrEmpty(replaceName))
 		{
-			m_duration = actor.PlayDummyAnimation(replaceName, _1: true, 0f, blendIdleTrigger ? EDummyReturnType.Blend : EDummyReturnType.None);
+			m_duration = actor.PlayDummyAnimation(replaceName, p2: true, 0f, blendIdleTrigger ? EDummyReturnType.Blend : EDummyReturnType.None);
 			actor.SetDramaAnimationSpeed((m_speed <= float.Epsilon) ? 1f : m_speed, m_duration);
 			OnPlaySuccess();
 		}
@@ -102,7 +102,7 @@ public class DramaPlayAnimation : DramaBase
 		{
 			actor.SetAnimatorTrigger(actor.AnimCtrl.blendIdleTriggerName);
 		}
-		m_duration = actor.PlayAnimation(path, true);
+		m_duration = actor.PlayAnimation(path, p2: true);
 		actor.SetDramaAnimationSpeed((m_speed <= float.Epsilon) ? 1f : m_speed, m_duration);
 		OnPlaySuccess();
 	}
@@ -139,9 +139,9 @@ public class DramaPlayAnimation : DramaBase
 		Seq.Timeline.NotifyAnimEnd();
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
-		m_duration -= _1;
+		m_duration -= p1;
 		if (m_duration <= 0f)
 		{
 			mbCheckEnd = true;

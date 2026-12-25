@@ -19,7 +19,7 @@ public class BagDataSectionBase : DataSection
 
 	public HashSet<int> LockedFragmentIds = new HashSet<int>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Bag;
 	}
@@ -27,15 +27,15 @@ public class BagDataSectionBase : DataSection
 	public override void ClearInitedData()
 	{
 		m_instanceId2CacheIndex.Clear();
-		m_bagUpdateCache._0024Enb();
+		m_bagUpdateCache._0024KNb();
 		m_soulRemakeWaitSelectItems.Clear();
 		m_handbook.Clear();
 		LockedFragmentIds.Clear();
 	}
 
-	public void _0024Xuc(BagItem _1)
+	public void _0024Svc(BagItem p1)
 	{
-		int value = m_bagUpdateCache._0024Anb(_1);
-		m_instanceId2CacheIndex.Add(_1.InstanceId, value);
+		int value = m_bagUpdateCache._0024GNb(p1);
+		m_instanceId2CacheIndex.Add(p1.InstanceId, value);
 	}
 }

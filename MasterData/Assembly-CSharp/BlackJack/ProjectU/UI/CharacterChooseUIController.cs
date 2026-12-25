@@ -95,17 +95,17 @@ public class CharacterChooseUIController : UIControllerBase
 
 	public event Action<int> EventOnUpdateViewInListAndDetail;
 
-	public static CharacterChooseUIController CreateUIController(Transform _1)
+	public static CharacterChooseUIController CreateUIController(Transform p1)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/Fetters_ABS/HeroOverviewUIPrefab.prefab"), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/Fetters_ABS/HeroOverviewUIPrefab.prefab"), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		return GameObjectUtility.AddControllerToGameObject<CharacterChooseUIController>(gameObject);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -115,44 +115,44 @@ public class CharacterChooseUIController : UIControllerBase
 		m_sortBtn.AddClickListener(ShowSortGroupPanel);
 		m_orderBtn.AddClickListener(OnClickOrder);
 		m_returnSortBtn.AddClickListener(CloseSortTypesPanel);
-		SetToggleValueChangedListener("m_lvSortToggleEx", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_lvSortToggleEx", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, CharacterSortType.Lv);
+			OnSelectSortType(p2, CharacterSortType.Lv);
 		});
-		SetToggleValueChangedListener("m_starSortToggleEx", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_starSortToggleEx", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, CharacterSortType.StarLv);
+			OnSelectSortType(p2, CharacterSortType.StarLv);
 		});
-		SetToggleValueChangedListener("m_raritySortToggleEx", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_raritySortToggleEx", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, CharacterSortType.Rarity);
+			OnSelectSortType(p2, CharacterSortType.Rarity);
 		});
-		SetToggleValueChangedListener("m_powerSortToggleEx", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_powerSortToggleEx", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, CharacterSortType.Power);
+			OnSelectSortType(p2, CharacterSortType.Power);
 		});
-		SetToggleValueChangedListener("m_professionSortToggleEx", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_professionSortToggleEx", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, CharacterSortType.Professsion);
+			OnSelectSortType(p2, CharacterSortType.Professsion);
 		});
-		SetToggleValueChangedListener("m_propertySortToggleEx", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_propertySortToggleEx", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, CharacterSortType.Property);
+			OnSelectSortType(p2, CharacterSortType.Property);
 		});
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_characterItemResPath), m_heroItemRoot.transform);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(gameObject);
 		GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(gameObject);
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		m_easyObjectPool.GetPoolInfoByName("HeroItem").prefab = gameObject;
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("HeroItem" != _1))
+		if (!("HeroItem" != p1))
 		{
-			CharacterListItemUIController component = _1.GetComponent<CharacterListItemUIController>();
+			CharacterListItemUIController component = p2.GetComponent<CharacterListItemUIController>();
 			component.BindFields();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnRewardItemFill);
@@ -160,22 +160,22 @@ public class CharacterChooseUIController : UIControllerBase
 		}
 	}
 
-	public void InitStatus(CharacterChooseUIFilterType _1)
+	public void InitStatus(CharacterChooseUIFilterType p1)
 	{
-		m_sortUIState.SetActiveSafely(_1: false);
+		m_sortUIState.SetActiveSafely(p2: false);
 		if (LocalUserConfig.Instance.Data.m_characterSortType > 0)
 		{
 			m_characterSortType = (CharacterSortType)LocalUserConfig.Instance.Data.m_characterSortType;
 			m_isAscend = LocalUserConfig.Instance.Data.m_isAscend;
 		}
 		m_unLockedHeroList.Clear();
-		foreach (IStaticActor item2 in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024QmD())
+		foreach (IStaticActor item2 in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024SnD())
 		{
 			if (item2 is StaticActor staticActor)
 			{
-				int num = staticActor._0024MIC();
+				int num = staticActor._0024IJC();
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(num);
-				if (configDataCharacterInfo != null && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterLock, configDataCharacterInfo.ID, false) && (_1 != CharacterChooseUIFilterType.Artifact || ArtifactUtils.IsDivineUnlock(staticActor)) && (_1 != CharacterChooseUIFilterType.Destiny || (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterListStarLock, num) && CharacterUtil.CheckCharacterDestinyOpen(staticActor))))
+				if (configDataCharacterInfo != null && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterLock, configDataCharacterInfo.ID, p3: false) && (p1 != CharacterChooseUIFilterType.Artifact || ArtifactUtils.IsDivineUnlock(staticActor)) && (p1 != CharacterChooseUIFilterType.Destiny || (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterListStarLock, num) && CharacterUtil.CheckCharacterDestinyOpen(staticActor))))
 				{
 					CharacterShowInfo item = new CharacterShowInfo(staticActor);
 					m_unLockedHeroList.Add(item);
@@ -184,33 +184,33 @@ public class CharacterChooseUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(int _1 = 0)
+	public void UpdateView(int p1 = 0)
 	{
-		m_collectHeroHashSet = GameStaticVar.gamePlayer._0024MMD() as HashSet<int>;
+		m_collectHeroHashSet = GameStaticVar.gamePlayer._0024OND() as HashSet<int>;
 		m_unLockedHeroList.Sort(HeroListItemCompare);
 		m_collectHeroHashSet = null;
 		m_curHeroIndex = 0;
 		for (int i = 0; i < m_unLockedHeroList.Count; i++)
 		{
-			if (m_unLockedHeroList.get_Item(i).m_confInfo.ID == _1)
+			if (m_unLockedHeroList.get_Item(i).m_confInfo.ID == p1)
 			{
 				m_curHeroIndex = i;
 				break;
 			}
 		}
-		UpdateListGroup(_1: true);
+		UpdateListGroup(p1: true);
 		UpdateSortInfo();
 	}
 
-	public void UpdateListGroup(bool _1)
+	public void UpdateListGroup(bool p1)
 	{
 		m_scrollRect.totalCount = m_unLockedHeroList.Count;
-		m_scrollRect.RefillCells((!_1) ? m_scrollRect.StartItemIndex : 0, _1);
+		m_scrollRect.RefillCells((!p1) ? m_scrollRect.StartItemIndex : 0, p1);
 	}
 
-	private void OnRewardItemFill(UIControllerBase _1)
+	private void OnRewardItemFill(UIControllerBase p1)
 	{
-		CharacterListItemUIController characterListItemUIController = _1 as CharacterListItemUIController;
+		CharacterListItemUIController characterListItemUIController = p1 as CharacterListItemUIController;
 		if (!(characterListItemUIController == null))
 		{
 			int itemIndex = characterListItemUIController.ScrollItemCtrl.ItemIndex;
@@ -276,51 +276,51 @@ public class CharacterChooseUIController : UIControllerBase
 		LocalUserConfig.Instance.Save();
 	}
 
-	private int HeroListItemCompare(CharacterShowInfo _1, CharacterShowInfo _1)
+	private int HeroListItemCompare(CharacterShowInfo p1, CharacterShowInfo p2)
 	{
-		int num = ((m_collectHeroHashSet == null || !m_collectHeroHashSet.Contains(_1.m_confInfo.ID)) ? 1 : 0) - ((m_collectHeroHashSet == null || !m_collectHeroHashSet.Contains(_1.m_confInfo.ID)) ? 1 : 0);
+		int num = ((m_collectHeroHashSet == null || !m_collectHeroHashSet.Contains(p1.m_confInfo.ID)) ? 1 : 0) - ((m_collectHeroHashSet == null || !m_collectHeroHashSet.Contains(p2.m_confInfo.ID)) ? 1 : 0);
 		if (num != 0)
 		{
 			return num;
 		}
 		int num2 = 0;
-		int num3 = (_1.m_confInfo.InitStar - _1.m_confInfo.InitStar) * m_isAscend;
+		int num3 = (p2.m_confInfo.InitStar - p1.m_confInfo.InitStar) * m_isAscend;
 		int num4 = 0;
-		int num5 = CharacterUtil.GetProessionSort(_1.m_confInfo.Career) - CharacterUtil.GetProessionSort(_1.m_confInfo.Career);
+		int num5 = CharacterUtil.GetProessionSort(p2.m_confInfo.Career) - CharacterUtil.GetProessionSort(p1.m_confInfo.Career);
 		num5 *= m_isAscend;
-		int num6 = CharacterUtil.GetPropertySort(_1.m_confInfo.ActorSign) - CharacterUtil.GetPropertySort(_1.m_confInfo.ActorSign);
+		int num6 = CharacterUtil.GetPropertySort(p2.m_confInfo.ActorSign) - CharacterUtil.GetPropertySort(p1.m_confInfo.ActorSign);
 		num6 *= m_isAscend;
-		int num7 = (int)_1.m_confInfo.Rarity;
-		bool flag = CharacterUtil.IsURLCollectionChr(_1.m_confInfo.ID);
+		int num7 = (int)p1.m_confInfo.Rarity;
+		bool flag = CharacterUtil.IsURLCollectionChr(p1.m_confInfo.ID);
 		if (flag)
 		{
 			num7++;
 		}
-		int num8 = (int)_1.m_confInfo.Rarity;
-		bool flag2 = CharacterUtil.IsURLCollectionChr(_1.m_confInfo.ID);
+		int num8 = (int)p2.m_confInfo.Rarity;
+		bool flag2 = CharacterUtil.IsURLCollectionChr(p2.m_confInfo.ID);
 		if (flag2)
 		{
 			num8++;
 		}
 		int num9 = num8 - num7;
 		num9 *= m_isAscend;
-		int num10 = _1.m_confInfo.ID - _1.m_confInfo.ID;
+		int num10 = p1.m_confInfo.ID - p2.m_confInfo.ID;
 		num10 *= m_isAscend;
-		if (_1.m_info != null && _1.m_info != null)
+		if (p1.m_info != null && p2.m_info != null)
 		{
-			num2 = _1.m_info._0024bFC() - _1.m_info._0024bFC();
+			num2 = p2.m_info._0024WgC() - p1.m_info._0024WgC();
 			num2 *= m_isAscend;
-			num3 = _1.m_info._0024BFC() - _1.m_info._0024BFC();
+			num3 = p2.m_info._0024xgC() - p1.m_info._0024xgC();
 			num3 *= m_isAscend;
-			StaticActor info = _1.m_info;
-			StaticActor info2 = _1.m_info;
-			num4 = (info2._0024dJC() - info._0024dJC()) * m_isAscend;
-			num7 = (int)info._0024EFC();
+			StaticActor info = p1.m_info;
+			StaticActor info2 = p2.m_info;
+			num4 = (info2._0024AKC() - info._0024AKC()) * m_isAscend;
+			num7 = (int)info._0024aGC();
 			if (flag)
 			{
 				num7++;
 			}
-			num8 = (int)info2._0024EFC();
+			num8 = (int)info2._0024aGC();
 			if (flag2)
 			{
 				num8++;
@@ -483,14 +483,14 @@ public class CharacterChooseUIController : UIControllerBase
 		{
 			return num9;
 		}
-		return _1.m_confInfo.ID - _1.m_confInfo.ID;
+		return p1.m_confInfo.ID - p2.m_confInfo.ID;
 	}
 
-	private void HeroIconClick(CharacterListItemUIController _1)
+	private void HeroIconClick(CharacterListItemUIController p1)
 	{
-		CharacterShowInfo showInfo = _1.ShowInfo;
-		m_curHeroIndex = _1.IndexCtrl;
-		UpdateListGroup(_1: false);
+		CharacterShowInfo showInfo = p1.ShowInfo;
+		m_curHeroIndex = p1.IndexCtrl;
+		UpdateListGroup(p1: false);
 		if (EventOnUpdateViewInListAndDetail != null)
 		{
 			EventOnUpdateViewInListAndDetail(showInfo.m_confInfo.ID);
@@ -500,16 +500,16 @@ public class CharacterChooseUIController : UIControllerBase
 	private void ShowSortGroupPanel()
 	{
 		m_sortUIState.SetToUIStateExtra("Show");
-		m_returnSortBtn.SetActiveSafely(_1: true);
+		m_returnSortBtn.SetActiveSafely(p2: true);
 		UpdateSortToggle();
 	}
 
 	private void CloseSortTypesPanel()
 	{
-		m_sortUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_sortUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			m_returnSortBtn.SetActiveSafely(_1: false);
-			m_sortUIState.SetActiveSafely(_1: false);
+			m_returnSortBtn.SetActiveSafely(p2: false);
+			m_sortUIState.SetActiveSafely(p2: false);
 		});
 	}
 
@@ -520,11 +520,11 @@ public class CharacterChooseUIController : UIControllerBase
 		UpdateView(CurCharId);
 	}
 
-	private void OnSelectSortType(bool _1, CharacterSortType _1)
+	private void OnSelectSortType(bool p1, CharacterSortType p2)
 	{
-		if (_1 && m_characterSortType != _1)
+		if (p1 && m_characterSortType != p2)
 		{
-			m_characterSortType = _1;
+			m_characterSortType = p2;
 			SaveSortType();
 			CloseSortTypesPanel();
 			UpdateView(CurCharId);

@@ -40,28 +40,28 @@ public sealed class CharacterGrowSetUpUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CharacterGrowSetUpUITask StartTask(StaticActor _1, UIIntent _1, Action _1)
+	public static CharacterGrowSetUpUITask StartTask(StaticActor p1, UIIntent p2, Action p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CharacterGrowSetUpUITask).Name);
-		uIIntentReturnable.SetParam("StaticActor", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is CharacterGrowSetUpUITask characterGrowSetUpUITask))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(CharacterGrowSetUpUITask).Name);
+		uIIntentReturnable.SetParam("StaticActor", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is CharacterGrowSetUpUITask characterGrowSetUpUITask))
 		{
 			Debug.LogError("start CharacterGrowSetUpUITask error! ");
 			return null;
 		}
-		characterGrowSetUpUITask.EventOnClose = _1;
+		characterGrowSetUpUITask.EventOnClose = p3;
 		return characterGrowSetUpUITask;
 	}
 
-	public CharacterGrowSetUpUITask(string _1)
+	public CharacterGrowSetUpUITask(string p1)
 		: base(typeof(CharacterGrowSetUpUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -74,10 +74,10 @@ public sealed class CharacterGrowSetUpUITask : UITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -134,9 +134,9 @@ public sealed class CharacterGrowSetUpUITask : UITask
 	{
 	}
 
-	private void OnCloseCb(UIControllerBase _1)
+	private void OnCloseCb(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (EventOnClose != null)
@@ -146,28 +146,28 @@ public sealed class CharacterGrowSetUpUITask : UITask
 		});
 	}
 
-	private void OnCloseAllBtnCb(UIControllerBase _1)
+	private void OnCloseAllBtnCb(UIControllerBase p1)
 	{
 		CharacterUtil.ChangeCharRedPointAllBtnClose(!CharacterUtil.IsCharRedPointAllBtnClose());
 		CharacterUtil.UpdateRedPointOfAllChars();
 		m_mainCtrl.UpdateView(m_staticActor);
 	}
 
-	private void OnIgnoreBtnCb(UIControllerBase _1)
+	private void OnIgnoreBtnCb(UIControllerBase p1)
 	{
-		int num = m_staticActor._0024MIC();
-		bool flag = CharacterUtil.IsCharRedPointCloseByAllBtn(num);
-		CharacterUtil.ChangeCharacterRedPointAllBtnIgnoreId(num, flag);
+		int p2 = m_staticActor._0024IJC();
+		bool p3 = CharacterUtil.IsCharRedPointCloseByAllBtn(p2);
+		CharacterUtil.ChangeCharacterRedPointAllBtnIgnoreId(p2, p3);
 		CharacterUtil.UpdateShowRedPoint(m_staticActor);
 		m_mainCtrl.UpdateView(m_staticActor);
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_staticActor = uIIntentCustom.GetClassParam<StaticActor>("StaticActor");
 		}
-		m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_CharacterGrowSetUp);
+		m_playerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_CharacterGrowSetUp);
 	}
 }

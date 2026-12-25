@@ -215,23 +215,23 @@ public sealed class CharacterSingleDetailUIController : UIControllerBase
 
 	public event Action EventOnBackButtonClick;
 
-	public UIProcess CreateShowPanelState(bool _1 = true)
+	public UIProcess CreateShowPanelState(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "ShowWithReplace" : "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "ShowWithReplace" : "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateClosePanelState()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(CharSimpleInfo _1, Dictionary<CharacterShowSwitchType, bool> _1, bool _1)
+	public void UpdateView(CharSimpleInfo p1, Dictionary<CharacterShowSwitchType, bool> p2, bool p3)
 	{
-		m_charInfo = _1;
-		m_isShowChg = _1;
-		m_showState = _1;
+		m_charInfo = p1;
+		m_isShowChg = p3;
+		m_showState = p2;
 		m_scrollRect.normalizedPosition = Vector2.one;
 		UpdateInfo();
 		UpdateProp();
@@ -251,8 +251,8 @@ public sealed class CharacterSingleDetailUIController : UIControllerBase
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillDescResPath));
 		m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(gameObject);
 		gameObject.transform.SetParent(m_skillDescDummy.transform, worldPositionStays: false);
-		m_skillDescCtrl.SetNeedExcuteEvent(_1: false);
-		m_skillDescCtrl.SetActiveSafely(_1: false);
+		m_skillDescCtrl.SetNeedExcuteEvent(p1: false);
+		m_skillDescCtrl.SetActiveSafely(p2: false);
 		m_talentIcon.onClick.AddListener(OnShowTalent);
 		if (m_enchantingDescUICtrl == null)
 		{
@@ -260,7 +260,7 @@ public sealed class CharacterSingleDetailUIController : UIControllerBase
 			gameObject2.transform.SetParent(m_enchantingDescDummy.transform, worldPositionStays: false);
 			m_enchantingDescUICtrl = GameObjectUtility.AddControllerToGameObject<EnchantingDescUIController>(gameObject2);
 		}
-		m_enchantingDescDummy.SetActiveSafely(_1: false);
+		m_enchantingDescDummy.SetActiveSafely(p2: false);
 		Button[] array = new Button[4] { m_equipItem1, m_equipItem2, m_equipItem3, m_equipItem4 };
 		for (int i = 0; i < array.Length; i++)
 		{
@@ -283,15 +283,15 @@ public sealed class CharacterSingleDetailUIController : UIControllerBase
 		GameObject[] array2 = array;
 		for (int i = 0; i < array2.Length; i++)
 		{
-			array2[i].SetActiveSafely(_1: true);
+			array2[i].SetActiveSafely(p2: true);
 		}
-		m_closedPropertyPanel.SetActiveSafely(_1: false);
-		m_closedSkillPanel.SetActiveSafely(_1: false);
-		m_closedWeaponPanel.SetActiveSafely(_1: false);
-		m_closedEnchantment.SetActiveSafely(_1: false);
-		m_closedGodWeapon.SetActiveSafely(_1: false);
-		m_skilGroup.SetActiveSafely(_1: true);
-		m_soulGroup.SetActiveSafely(_1: true);
+		m_closedPropertyPanel.SetActiveSafely(p2: false);
+		m_closedSkillPanel.SetActiveSafely(p2: false);
+		m_closedWeaponPanel.SetActiveSafely(p2: false);
+		m_closedEnchantment.SetActiveSafely(p2: false);
+		m_closedGodWeapon.SetActiveSafely(p2: false);
+		m_skilGroup.SetActiveSafely(p2: true);
+		m_soulGroup.SetActiveSafely(p2: true);
 		if (m_showState == null)
 		{
 			return;
@@ -302,41 +302,41 @@ public sealed class CharacterSingleDetailUIController : UIControllerBase
 			array2 = array;
 			for (int i = 0; i < array2.Length; i++)
 			{
-				array2[i].SetActiveSafely(_1: false);
+				array2[i].SetActiveSafely(p2: false);
 			}
-			m_closedPropertyPanel.SetActiveSafely(_1: true);
+			m_closedPropertyPanel.SetActiveSafely(p2: true);
 		}
 		if (m_showState.TryGetValue(CharacterShowSwitchType.Skill, out value) && !value)
 		{
-			m_skilGroup.SetActiveSafely(_1: false);
-			m_closedSkillPanel.SetActiveSafely(_1: true);
+			m_skilGroup.SetActiveSafely(p2: false);
+			m_closedSkillPanel.SetActiveSafely(p2: true);
 		}
 		if (m_showState.TryGetValue(CharacterShowSwitchType.Soul, out value) && !value)
 		{
-			m_soulGroup.SetActiveSafely(_1: false);
-			m_closedWeaponPanel.SetActiveSafely(_1: true);
+			m_soulGroup.SetActiveSafely(p2: false);
+			m_closedWeaponPanel.SetActiveSafely(p2: true);
 		}
 		if (m_showState.TryGetValue(CharacterShowSwitchType.Jewelry, out value) && !value)
 		{
 			m_enchantment.SetToUIStateExtra("None");
-			m_closedEnchantment.SetActiveSafely(_1: true);
+			m_closedEnchantment.SetActiveSafely(p2: true);
 		}
 		if (m_showState.TryGetValue(CharacterShowSwitchType.StarCrystal, out value) && !value)
 		{
 			m_godWeapon.SetToUIStateExtra("None");
-			m_closedGodWeapon.SetActiveSafely(_1: true);
+			m_closedGodWeapon.SetActiveSafely(p2: true);
 		}
 	}
 
 	private void UpdateInfo()
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_charInfo.CharId);
-		Rarity rarity = m_charInfo._0024Bgb();
+		Rarity p = m_charInfo._0024HGb();
 		int star = m_charInfo.Star;
 		m_heroImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(m_charInfo.SkinId));
 		m_levelText.text = m_charInfo.CharLevel.ToString();
 		m_powerText.text = m_charInfo.BattlePower.ToString();
-		UIUtility.SetRareImg(m_qaulityImage, rarity, m_charInfo.CharId);
+		UIUtility.SetRareImg(m_qaulityImage, p, m_charInfo.CharId);
 		UIUtility.SetGameObjectChildrenActive(m_starGroup, star);
 		ActorSignCareerCtrl.SetInfo(m_charInfo, m_propertyDummy);
 		if (!string.IsNullOrEmpty(configDataCharacterInfo.GetCharacterNameImgPath()))
@@ -381,12 +381,12 @@ public sealed class CharacterSingleDetailUIController : UIControllerBase
 		m_enchantment.SetToUIStateExtra((num == 0) ? "None" : "Normal");
 	}
 
-	private void EquiptEchantingCb(CharacterEquipInfo _1)
+	private void EquiptEchantingCb(CharacterEquipInfo p1)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1.ScrollId) != null)
+		if (ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(p1.ScrollId) != null)
 		{
-			EnchantmentTipMode enchantmentTipMode = ((!Singleton<BattleManager>.HasInstance) ? EnchantmentTipMode.TipMode : EnchantmentTipMode.InBattleTipMode);
-			EnchantmentTipUITask.StartUITask(_1, enchantmentTipMode, m_enchantingDescDummy);
+			EnchantmentTipMode p2 = ((!Singleton<BattleManager>.HasInstance) ? EnchantmentTipMode.TipMode : EnchantmentTipMode.InBattleTipMode);
+			EnchantmentTipUITask.StartUITask(p1, p2, m_enchantingDescDummy);
 		}
 	}
 
@@ -440,16 +440,16 @@ public sealed class CharacterSingleDetailUIController : UIControllerBase
 		}
 	}
 
-	private CharacterSkillItemUIController CreateOrGetSkillItemCtrl(int _1)
+	private CharacterSkillItemUIController CreateOrGetSkillItemCtrl(int p1)
 	{
 		GameObject[] array = new GameObject[3] { m_skillIconDummy1, m_skillIconDummy2, m_skillIconDummy3 };
-		if (_1 >= array.Length)
+		if (p1 >= array.Length)
 		{
 			return null;
 		}
-		bool _2 = false;
-		CharacterSkillItemUIController characterSkillItemUIController = m_skillPool.Allocate(out _2, array[_1].gameObject);
-		if (_2)
+		bool p2 = false;
+		CharacterSkillItemUIController characterSkillItemUIController = m_skillPool.Allocate(out p2, array[p1].gameObject);
+		if (p2)
 		{
 			characterSkillItemUIController.EventOnSkillItemClick += OnSkillItemClick;
 		}
@@ -470,7 +470,7 @@ public sealed class CharacterSingleDetailUIController : UIControllerBase
 		GameObject[] array = new GameObject[3] { m_soulSlot1, m_soulSlot2, m_soulSlot3 };
 		for (int i = 0; i < soulItemInfos.Length; i++)
 		{
-			GameObject gameObject = array[i];
+			GameObject p = array[i];
 			CharacterSinlgeSoulItemUIController characterSinlgeSoulItemUIController = null;
 			if (i < m_soulIconLst.Count)
 			{
@@ -478,7 +478,7 @@ public sealed class CharacterSingleDetailUIController : UIControllerBase
 			}
 			else
 			{
-				characterSinlgeSoulItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterSinlgeSoulItemUIController>(gameObject);
+				characterSinlgeSoulItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterSinlgeSoulItemUIController>(p);
 				m_soulIconLst.Add(characterSinlgeSoulItemUIController);
 			}
 			characterSinlgeSoulItemUIController.OnEventShowOpenSlot = OnEventShowOpenSlot;
@@ -501,7 +501,7 @@ public sealed class CharacterSingleDetailUIController : UIControllerBase
 	private void UpdateGodWeapon()
 	{
 		m_godWeapon.SetToUIStateExtra((m_charInfo.DivineWeaponSimpleInfo != null && m_charInfo.DivineWeaponSimpleInfo.UnitIdsForUnlockStarCrystalSlot.Count > 0) ? "Normal" : "None");
-		m_artifactLvGroup.SetActiveSafely(_1: false);
+		m_artifactLvGroup.SetActiveSafely(p2: false);
 		if (m_charInfo.DivineWeaponSimpleInfo != null && m_charInfo.DivineWeaponSimpleInfo.SkillUnitId != 0)
 		{
 			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = ConfigDataLoader.Instance.GetConfigDataDivineWeaponEnhanceUnitInfo(m_charInfo.DivineWeaponSimpleInfo.SkillUnitId);
@@ -526,7 +526,7 @@ public sealed class CharacterSingleDetailUIController : UIControllerBase
 		List<int> unitIdsForUnlockStarCrystalSlot = m_charInfo.DivineWeaponSimpleInfo.UnitIdsForUnlockStarCrystalSlot;
 		foreach (CharacterSingleStarCryItemUIController item in m_starCryItemPool)
 		{
-			item.SetActiveSafely(_1: false);
+			item.SetActiveSafely(p2: false);
 		}
 		int num = 0;
 		foreach (KeyValuePair<int, int> item2 in starCrystalSlot)
@@ -561,17 +561,17 @@ public sealed class CharacterSingleDetailUIController : UIControllerBase
 		}
 	}
 
-	private void OnStaryCryitemCb(CharacterSingleStarCryItemUIController _1)
+	private void OnStaryCryitemCb(CharacterSingleStarCryItemUIController p1)
 	{
-		if (_1.UnitInfoId != 0 && _1.StarCryId != 0)
+		if (p1.UnitInfoId != 0 && p1.StarCryId != 0)
 		{
-			StarCrystalTipUITask.StartUITask(null, m_charInfo.CharId, _1.UnitInfoId, _1.StarCryId, ArtifactShowType.Other);
+			StarCrystalTipUITask.StartUITask(null, m_charInfo.CharId, p1.UnitInfoId, p1.StarCryId, ArtifactShowType.Other);
 		}
 	}
 
-	private void OnEventShowOpenSlot(WeaponInstanceInfo _1, int _1)
+	private void OnEventShowOpenSlot(WeaponInstanceInfo p1, int p2)
 	{
-		SoulStoneDesTask.StartTask(_1, _1, null, m_soulDescDummy, SoulStoneDesTask.ItemForgeMode.WeaponSoulModeNoOp);
+		SoulStoneDesTask.StartTask(p1, p2, null, m_soulDescDummy, SoulStoneDesTask.ItemForgeMode.WeaponSoulModeNoOp);
 	}
 
 	private void OnShowTalent()
@@ -585,11 +585,11 @@ public sealed class CharacterSingleDetailUIController : UIControllerBase
 		}
 	}
 
-	private void OnSkillItemClick(CharacterSkillItemUIController _1, IStaticActor _1)
+	private void OnSkillItemClick(CharacterSkillItemUIController p1, IStaticActor p2)
 	{
-		if (_1.SkillId > 0)
+		if (p1.SkillId > 0)
 		{
-			m_skillDescCtrl.ShowSkillDesc(_1.SkillId, _1.SkillType);
+			m_skillDescCtrl.ShowSkillDesc(p1.SkillId, p1.SkillType);
 			m_skillDescCtrl.AdjustPosition();
 		}
 	}

@@ -21,31 +21,31 @@ public class DelegateMissionConditionItemUIController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_text;
 
-	public void UpdateProgressView(DelegateAcceptCondInfo _1, IList<int> _1)
+	public void UpdateProgressView(DelegateAcceptCondInfo p1, IList<int> p2)
 	{
-		bool flag = DelegateUIUtility.CheckConditionReach(_1, _1);
+		bool flag = DelegateUIUtility.CheckConditionReach(p1, p2);
 		SetState(flag ? EState.Normal : EState.Grey);
-		m_text.text = DelegateUIUtility.GetConditionProgressStr(_1, _1);
+		m_text.text = DelegateUIUtility.GetConditionProgressStr(p1, p2);
 	}
 
-	public void UpdateTargetView(DelegateAcceptCondInfo _1)
+	public void UpdateTargetView(DelegateAcceptCondInfo p1)
 	{
 		SetState(EState.Grey);
-		m_text.text = DelegateUIUtility.GetConditionTargetStr(_1);
+		m_text.text = DelegateUIUtility.GetConditionTargetStr(p1);
 	}
 
-	public void SetState(EState _1)
+	public void SetState(EState p1)
 	{
-		string stateName = GetStateName(_1);
+		string stateName = GetStateName(p1);
 		if (!string.IsNullOrEmpty(stateName))
 		{
 			m_mainStateCtrl.SetToUIStateExtra(stateName);
 		}
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.None => "None", 
 			EState.Normal => "Normal", 

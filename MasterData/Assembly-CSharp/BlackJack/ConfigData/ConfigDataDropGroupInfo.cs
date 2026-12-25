@@ -72,14 +72,14 @@ public sealed class ConfigDataDropGroupInfo : IMessage<ConfigDataDropGroupInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDropGroupInfo(ConfigDataDropGroupInfo _1)
+	public ConfigDataDropGroupInfo(ConfigDataDropGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RandomDropIds_ = _1.RandomDropIds_.Clone();
-		ConstantDropIds_ = _1.ConstantDropIds_.Clone();
-		ShowItems_ = _1.ShowItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RandomDropIds_ = p1.RandomDropIds_.Clone();
+		ConstantDropIds_ = p1.ConstantDropIds_.Clone();
+		ShowItems_ = p1.ShowItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -89,39 +89,39 @@ public sealed class ConfigDataDropGroupInfo : IMessage<ConfigDataDropGroupInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDropGroupInfo);
+		return Equals(p1 as ConfigDataDropGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDropGroupInfo _1)
+	public bool Equals(ConfigDataDropGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!RandomDropIds_.Equals(_1.RandomDropIds_))
+		if (!RandomDropIds_.Equals(p1.RandomDropIds_))
 		{
 			return false;
 		}
-		if (!ConstantDropIds_.Equals(_1.ConstantDropIds_))
+		if (!ConstantDropIds_.Equals(p1.ConstantDropIds_))
 		{
 			return false;
 		}
-		if (!ShowItems_.Equals(_1.ShowItems_))
+		if (!ShowItems_.Equals(p1.ShowItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -149,19 +149,19 @@ public sealed class ConfigDataDropGroupInfo : IMessage<ConfigDataDropGroupInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		RandomDropIds_.WriteTo(_1, _repeated_RandomDropIds_codec);
-		ConstantDropIds_.WriteTo(_1, _repeated_ConstantDropIds_codec);
-		ShowItems_.WriteTo(_1, _repeated_ShowItems_codec);
+		RandomDropIds_.WriteTo(p1, _repeated_RandomDropIds_codec);
+		ConstantDropIds_.WriteTo(p1, _repeated_ConstantDropIds_codec);
+		ShowItems_.WriteTo(p1, _repeated_ShowItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -184,20 +184,20 @@ public sealed class ConfigDataDropGroupInfo : IMessage<ConfigDataDropGroupInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDropGroupInfo _1)
+	public void MergeFrom(ConfigDataDropGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (RandomDropIds_ == CommonFields.DefaultInts)
 		{
 			RandomDropIds_ = CommonFields.TempInts;
-			RandomDropIds_.Add(_1.RandomDropIds_);
+			RandomDropIds_.Add(p1.RandomDropIds_);
 			if (RandomDropIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -209,12 +209,12 @@ public sealed class ConfigDataDropGroupInfo : IMessage<ConfigDataDropGroupInfo>,
 		}
 		else
 		{
-			RandomDropIds_.Add(_1.RandomDropIds_);
+			RandomDropIds_.Add(p1.RandomDropIds_);
 		}
 		if (ConstantDropIds_ == CommonFields.DefaultInts)
 		{
 			ConstantDropIds_ = CommonFields.TempInts;
-			ConstantDropIds_.Add(_1.ConstantDropIds_);
+			ConstantDropIds_.Add(p1.ConstantDropIds_);
 			if (ConstantDropIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -226,12 +226,12 @@ public sealed class ConfigDataDropGroupInfo : IMessage<ConfigDataDropGroupInfo>,
 		}
 		else
 		{
-			ConstantDropIds_.Add(_1.ConstantDropIds_);
+			ConstantDropIds_.Add(p1.ConstantDropIds_);
 		}
 		if (ShowItems_ == CommonFields.DefaultItemInfos)
 		{
 			ShowItems_ = CommonFields.TempItemInfos;
-			ShowItems_.Add(_1.ShowItems_);
+			ShowItems_.Add(p1.ShowItems_);
 			if (ShowItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -243,31 +243,31 @@ public sealed class ConfigDataDropGroupInfo : IMessage<ConfigDataDropGroupInfo>,
 		}
 		else
 		{
-			ShowItems_.Add(_1.ShowItems_);
+			ShowItems_.Add(p1.ShowItems_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (RandomDropIds_ == CommonFields.DefaultInts)
 				{
 					RandomDropIds_ = CommonFields.TempInts;
-					RandomDropIds_.AddEntriesFrom(_1, _repeated_RandomDropIds_codec);
+					RandomDropIds_.AddEntriesFrom(p1, _repeated_RandomDropIds_codec);
 					if (RandomDropIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -279,7 +279,7 @@ public sealed class ConfigDataDropGroupInfo : IMessage<ConfigDataDropGroupInfo>,
 				}
 				else
 				{
-					RandomDropIds_.AddEntriesFrom(_1, _repeated_RandomDropIds_codec);
+					RandomDropIds_.AddEntriesFrom(p1, _repeated_RandomDropIds_codec);
 				}
 				break;
 			case 32u:
@@ -287,7 +287,7 @@ public sealed class ConfigDataDropGroupInfo : IMessage<ConfigDataDropGroupInfo>,
 				if (ConstantDropIds_ == CommonFields.DefaultInts)
 				{
 					ConstantDropIds_ = CommonFields.TempInts;
-					ConstantDropIds_.AddEntriesFrom(_1, _repeated_ConstantDropIds_codec);
+					ConstantDropIds_.AddEntriesFrom(p1, _repeated_ConstantDropIds_codec);
 					if (ConstantDropIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -299,14 +299,14 @@ public sealed class ConfigDataDropGroupInfo : IMessage<ConfigDataDropGroupInfo>,
 				}
 				else
 				{
-					ConstantDropIds_.AddEntriesFrom(_1, _repeated_ConstantDropIds_codec);
+					ConstantDropIds_.AddEntriesFrom(p1, _repeated_ConstantDropIds_codec);
 				}
 				break;
 			case 42u:
 				if (ShowItems_ == CommonFields.DefaultItemInfos)
 				{
 					ShowItems_ = CommonFields.TempItemInfos;
-					ShowItems_.AddEntriesFrom(_1, _repeated_ShowItems_codec);
+					ShowItems_.AddEntriesFrom(p1, _repeated_ShowItems_codec);
 					if (ShowItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -318,7 +318,7 @@ public sealed class ConfigDataDropGroupInfo : IMessage<ConfigDataDropGroupInfo>,
 				}
 				else
 				{
-					ShowItems_.AddEntriesFrom(_1, _repeated_ShowItems_codec);
+					ShowItems_.AddEntriesFrom(p1, _repeated_ShowItems_codec);
 				}
 				break;
 			}

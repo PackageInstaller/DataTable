@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
+public class GreenSnakeUITask(string p1) : UITask(typeof(GreenSnakeUITask).Name)
 {
 	private enum PipeLineStateMaskType
 	{
@@ -62,11 +62,11 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GreenSnakeUITask StartTask(UIIntent _1, int _1 = 0, Action _1 = null)
+	public static GreenSnakeUITask StartTask(UIIntent p1, int p2 = 0, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GreenSnakeUITask).Name);
-		uIIntentReturnable.SetParam("LevelId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is GreenSnakeUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(GreenSnakeUITask).Name);
+		uIIntentReturnable.SetParam("LevelId", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is GreenSnakeUITask result))
 		{
 			Debug.LogError("start GreenSnakeUITask error! ");
 			return null;
@@ -74,18 +74,18 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -114,20 +114,20 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 			m_currencyUICtrl.InitCurrencyInfo(ShowCurrencyType.Energy);
 			m_currencyUICtrl.m_belongTask = this;
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMapStepDialogBeforeStart, OnDialogShow);
-		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMapStepDialogAfterStart, OnDialogShow);
-		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMapStepDialogAfterEnd, OnDialogAfterEnd);
-		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMap_OnLoadStateEnd, OnLoadStateEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.WorldMapStepDialogBeforeStart, OnDialogShow);
+		Singleton<EventManager>.Instance._0024wob(EventID.WorldMapStepDialogAfterStart, OnDialogShow);
+		Singleton<EventManager>.Instance._0024wob(EventID.WorldMapStepDialogAfterEnd, OnDialogAfterEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.WorldMap_OnLoadStateEnd, OnLoadStateEnd);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
 		m_mainCtrl.EventOnClick -= OnEnterSection;
-		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMapStepDialogBeforeStart, OnDialogShow);
-		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMapStepDialogAfterStart, OnDialogShow);
-		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMapStepDialogAfterEnd, OnDialogAfterEnd);
-		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMap_OnLoadStateEnd, OnLoadStateEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.WorldMapStepDialogBeforeStart, OnDialogShow);
+		Singleton<EventManager>.Instance._0024Yob(EventID.WorldMapStepDialogAfterStart, OnDialogShow);
+		Singleton<EventManager>.Instance._0024Yob(EventID.WorldMapStepDialogAfterEnd, OnDialogAfterEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.WorldMap_OnLoadStateEnd, OnLoadStateEnd);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -143,7 +143,7 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		GreenSnakeUtils.UpdateRedPoint();
 		if (!GreenSnakeUtils.IsActivityOpen())
@@ -153,17 +153,17 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 		else if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.PageChange))
 		{
 			m_mainCtrl.m_isPlayPageAni = true;
-			m_mainCtrl.PlayChapterAni(m_preChapterId, 0, _1: false);
+			m_mainCtrl.PlayChapterAni(m_preChapterId, 0, p3: false);
 			m_preChapterId = 0;
 			LockUITask.ShowLockUI(LockUIType.GameLock);
-			SetViewActive(_1: false);
+			SetViewActive(p1: false);
 			Singleton<TimerManager>.Instance.Start(1.16f, () =>
 			{
 				m_mainCtrl.PlayPassAnimation();
 				Singleton<TimerManager>.Instance.Start(1.4f, () =>
 				{
-					m_mainCtrl.SetPassSpineActive(_1: false);
-					SetViewActive(_1: true);
+					m_mainCtrl.SetPassSpineActive(p1: false);
+					SetViewActive(p1: true);
 					m_mainCtrl.UpdatePageChg();
 				});
 			});
@@ -175,24 +175,24 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 		}
 	}
 
-	public void SetViewActive(bool _1)
+	public void SetViewActive(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_mainCtrl.m_magnify.SetToUIStateExtra("In", _1: false, _1: true, delegate
+			m_mainCtrl.m_magnify.SetToUIStateExtra("In", p2: false, p3: true, (bool flag) =>
 			{
 			});
 			m_mainCtrl.UpdateOnceAgainBtn();
 			return;
 		}
-		m_mainCtrl.m_magnify.SetToUIStateExtra("Out", _1: false, _1: true, delegate
+		m_mainCtrl.m_magnify.SetToUIStateExtra("Out", p2: false, p3: true, (bool flag) =>
 		{
-			m_mainCtrl.m_inButton.SetActiveSafely(_1: false);
+			m_mainCtrl.m_inButton.SetActiveSafely(p2: false);
 		});
-		m_mainCtrl.m_onceAgainButton.SetActiveSafely(_1: false);
+		m_mainCtrl.m_onceAgainButton.SetActiveSafely(p2: false);
 	}
 
-	private void OnBackClick(UIControllerBase _1)
+	private void OnBackClick(UIControllerBase p1)
 	{
 		if (m_mainCtrl.m_curItemCtrl != null)
 		{
@@ -202,7 +202,7 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 		ReturnPrevUITask();
 	}
 
-	private void OnPageChgCb(UIControllerBase _1)
+	private void OnPageChgCb(UIControllerBase p1)
 	{
 		if (m_mainCtrl.m_curChapterType == UnrealSeaNodeChapterType.UnrealSeaNodeChapterType_ShangTie)
 		{
@@ -223,17 +223,17 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 		}
 	}
 
-	private void OnWatchCb(UIControllerBase _1)
+	private void OnWatchCb(UIControllerBase p1)
 	{
 		m_mainCtrl.m_magnify.SetToUIStateExtra("Out");
 	}
 
-	private void OnInCb(UIControllerBase _1)
+	private void OnInCb(UIControllerBase p1)
 	{
-		SetViewActive(_1: true);
+		SetViewActive(p1: true);
 	}
 
-	private void OnEnterCb(UIControllerBase _1)
+	private void OnEnterCb(UIControllerBase p1)
 	{
 		if (!(m_mainCtrl.m_curItemCtrl == null))
 		{
@@ -241,9 +241,9 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_levelId = uIIntentCustom.GetStructParam<int>("LevelId");
 		}
@@ -257,20 +257,20 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 	}
 
-	private void OnEnterSection(ConfigDataUnrealSeaInfo _1)
+	private void OnEnterSection(ConfigDataUnrealSeaInfo p1)
 	{
-		if (_1.DialogSectionId != 0)
+		if (p1.DialogSectionId != 0)
 		{
-			DialogUITask.StartDialogUITask(ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(_1.DialogSectionId).DialogId, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(p1.DialogSectionId).DialogId, DialogCallType.Normal, (int num) =>
 			{
-				OnDlgEnd(_1.DialogSectionId);
+				OnDlgEnd(p1.DialogSectionId);
 			});
 			OnDialogShow();
 			return;
 		}
-		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.BattleSectionId);
+		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(p1.BattleSectionId);
 		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-		if (configDataUnrealSeaLevelInfo.Next != 0 && m_playerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID))
+		if (configDataUnrealSeaLevelInfo.Next != 0 && m_playerContext.GamePlayer._0024qae(configDataUnrealSeaLevelInfo.ID))
 		{
 			GreenSnakeEventListUITask.StartTask(configDataUnrealSeaBattleSectionInfo, OperationalActivityType.OperationalActivityType_GreenSnake);
 			return;
@@ -279,37 +279,37 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 		StartLevel(configDataUnrealSeaLevelInfo2);
 	}
 
-	public void OnDlgEnd(int _1)
+	public void OnDlgEnd(int p1)
 	{
-		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(m_activityInfo._0024pIe(), _1);
+		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(m_activityInfo._0024eke(), p1);
 		unRealSeaDialogueFinishNetTask.EventOnUnrealSeaDlgRecRewardAck = OnGetRwdAck;
 		unRealSeaDialogueFinishNetTask.Start();
 	}
 
-	private void OnGetRwdAck(int _1, int _1, List<BagItem> _1)
+	private void OnGetRwdAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		if (_1.Count > 0)
+		if (p3.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p3);
 		}
-		OnDlgActionFinish(_1);
+		OnDlgActionFinish(p2);
 	}
 
-	private void OnDlgActionFinish(int _1)
+	private void OnDlgActionFinish(int p1)
 	{
-		ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(_1);
+		ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(p1);
 		if (configDataUnrealSeaDialogSectionInfo != null && configDataUnrealSeaDialogSectionInfo.CutInVideoId != 0)
 		{
 			ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(configDataUnrealSeaDialogSectionInfo.CutInVideoId);
 			CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, null);
 		}
 		m_mainCtrl.ClearCharActor();
-		SetViewActive(_1: true);
+		SetViewActive(p1: true);
 		StartUpdatePipeLine();
 		HandleUIAudio();
 	}
@@ -317,13 +317,13 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 	private void OnDialogShow()
 	{
 		m_mainCtrl.PlayCharActor();
-		SetViewActive(_1: false);
+		SetViewActive(p1: false);
 	}
 
 	private void OnDialogAfterEnd()
 	{
 		m_mainCtrl.ClearCharActor();
-		SetViewActive(_1: true);
+		SetViewActive(p1: true);
 		HandleUIAudio();
 	}
 
@@ -335,72 +335,72 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 		}
 	}
 
-	public void StartLevel(ConfigDataUnrealSeaLevelInfo _1)
+	public void StartLevel(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, _1.BattleSceneId))
+		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, p1.BattleSceneId))
 		{
 			if (!GreenSnakeUtils.IsActivityOpen())
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
-			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZiD(_1.EnergySuccess))
+			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024BJD(p1.EnergySuccess))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
 			}
 			else
 			{
-				new UnRealSeaBattleReqNetTask(m_activityInfo._0024pIe(), _1).Start();
+				new UnRealSeaBattleReqNetTask(m_activityInfo._0024eke(), p1).Start();
 			}
 		}
 	}
 
-	public void OnSweep(ConfigDataUnrealSeaLevelInfo _1)
+	public void OnSweep(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		if (OperateActivityUIUtil.IsPastActivity(m_activityInfo._0024pIe()))
+		if (OperateActivityUIUtil.IsPastActivity(m_activityInfo._0024eke()))
 		{
 			return;
 		}
-		int _2;
+		int p2;
 		if (!GreenSnakeUtils.IsActivityOpen())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 		}
-		else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024vzD(m_activityInfo._0024pIe(), _1.ID, out _2))
+		else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024xae(m_activityInfo._0024eke(), p1.ID, out p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
-			if (_2 == 2005)
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
+			if (p2 == 2005)
 			{
 				BuyEnergyUITask.StartUITask();
 			}
 		}
 		else
 		{
-			UnRealSeaBattleSweepReqNetTask unRealSeaBattleSweepReqNetTask = new UnRealSeaBattleSweepReqNetTask(m_activityInfo._0024pIe(), _1);
+			UnRealSeaBattleSweepReqNetTask unRealSeaBattleSweepReqNetTask = new UnRealSeaBattleSweepReqNetTask(m_activityInfo._0024eke(), p1);
 			unRealSeaBattleSweepReqNetTask.EventOnUnrealSeaDlgRecRewardAck = OnRecSweepAck;
 			unRealSeaBattleSweepReqNetTask.Start();
 		}
 	}
 
-	public void OnRecSweepAck(int _1, int _1, List<BagItem> _1)
+	public void OnRecSweepAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p3);
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 		}
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 }

@@ -13,15 +13,15 @@ public static class PreviewLevelUIUtility
 {
 	private static readonly List<ItemInfo> tempRewardList = new List<ItemInfo>(8);
 
-	public static bool GetPreviewLevelRewardCount(int _1, out int _1, out int _1)
+	public static bool GetPreviewLevelRewardCount(int p1, out int p2, out int p3)
 	{
-		_1 = 0;
-		_1 = 0;
-		if (_1 == 0)
+		p2 = 0;
+		p3 = 0;
+		if (p1 == 0)
 		{
 			return false;
 		}
-		ConfigDataPreviewLevelGroupInfo configDataPreviewLevelGroupInfo = ConfigDataLoader.Instance.GetConfigDataPreviewLevelGroupInfo(_1);
+		ConfigDataPreviewLevelGroupInfo configDataPreviewLevelGroupInfo = ConfigDataLoader.Instance.GetConfigDataPreviewLevelGroupInfo(p1);
 		if (configDataPreviewLevelGroupInfo == null)
 		{
 			return false;
@@ -35,10 +35,10 @@ public static class PreviewLevelUIUtility
 			{
 				if (tempReward.ItemType == ItemType.ItemType_Currency && tempReward.ItemId == 2)
 				{
-					_1 += tempReward.Count;
-					if (GameStaticVar.gamePlayer._0024Mce(levelId))
+					p2 += tempReward.Count;
+					if (GameStaticVar.gamePlayer._0024Ode(levelId))
 					{
-						_1 += tempReward.Count;
+						p3 += tempReward.Count;
 					}
 				}
 			}
@@ -55,10 +55,10 @@ public static class PreviewLevelUIUtility
 				{
 					if (tempReward2.ItemType == ItemType.ItemType_Currency && tempReward2.ItemId == 2)
 					{
-						_1 += tempReward2.Count;
-						if (GameStaticVar.gamePlayer._0024wJd(battleAchievementInfo.ID))
+						p2 += tempReward2.Count;
+						if (GameStaticVar.gamePlayer._0024yKd(battleAchievementInfo.ID))
 						{
-							_1 += tempReward2.Count;
+							p3 += tempReward2.Count;
 						}
 					}
 				}
@@ -67,63 +67,63 @@ public static class PreviewLevelUIUtility
 		return true;
 	}
 
-	public static bool GetPreviewLevelAchievementCount(ConfigDataPreviewLevelInfo _1, out int _1, out int _1)
+	public static bool GetPreviewLevelAchievementCount(ConfigDataPreviewLevelInfo p1, out int p2, out int p3)
 	{
-		_1 = 0;
-		_1 = 0;
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.BattleSceneId);
+		p2 = 0;
+		p3 = 0;
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.BattleSceneId);
 		if (configDataBattleSceneInfo != null)
 		{
-			_1 = configDataBattleSceneInfo.BattleAchievementIds.Count;
-			_1 = 0;
+			p2 = configDataBattleSceneInfo.BattleAchievementIds.Count;
+			p3 = 0;
 			foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 			{
-				if (GameStaticVar.gamePlayer._0024wJd(battleAchievementId))
+				if (GameStaticVar.gamePlayer._0024yKd(battleAchievementId))
 				{
-					_1++;
+					p3++;
 				}
 			}
-			return _1 > 0;
+			return p2 > 0;
 		}
 		return false;
 	}
 
-	public static void GetCanPreviewCardGroup(List<UTuple<int, int>> _1)
+	public static void GetCanPreviewCardGroup(List<UTuple<int, int>> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		foreach (ILBOperationalActivityBase item2 in GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_SelectCard))
+		foreach (ILBOperationalActivityBase item2 in GameStaticVar.gamePlayer._0024VZD(OperationalActivityType.OperationalActivityType_SelectCard))
 		{
-			if (item2 == null || item2._0024QIe().OperationalActivityParms.IsNullOrEmpty())
+			if (item2 == null || item2._0024Fke().OperationalActivityParms.IsNullOrEmpty())
 			{
 				continue;
 			}
-			ActivityParam activityParam = item2._0024QIe().OperationalActivityParms.get_Item(0);
+			ActivityParam activityParam = item2._0024Fke().OperationalActivityParms.get_Item(0);
 			int groupId = activityParam.P2;
-			int p = activityParam.P1;
-			ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(p);
+			int p2 = activityParam.P1;
+			ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(p2);
 			if (configDataCardPoolInfo == null)
 			{
-				UnityEngine.Debug.LogWarning($"GetCanPreviewCardGroup: 卡池配置读取失败，跳过试玩活动。activityId={item2._0024QIe().ID}, cardPoolId={p}, groupId={groupId}");
+				UnityEngine.Debug.LogWarning($"GetCanPreviewCardGroup: 卡池配置读取失败，跳过试玩活动。activityId={item2._0024Fke().ID}, cardPoolId={p2}, groupId={groupId}");
 				continue;
 			}
 			int num = int.MaxValue;
 			int num2 = int.MaxValue;
 			if (configDataCardPoolInfo.SingleSelectTimesMax >= 0)
 			{
-				num = configDataCardPoolInfo.SingleSelectTimesMax - gamePlayer._0024ZZd(configDataCardPoolInfo.ID, _1: true);
+				num = configDataCardPoolInfo.SingleSelectTimesMax - gamePlayer._0024BbD(configDataCardPoolInfo.ID, p2: true);
 			}
 			if (configDataCardPoolInfo.TenSelectTimesMax >= 0)
 			{
-				num2 = configDataCardPoolInfo.TenSelectTimesMax - gamePlayer._0024ZZd(configDataCardPoolInfo.ID, _1: false);
+				num2 = configDataCardPoolInfo.TenSelectTimesMax - gamePlayer._0024BbD(configDataCardPoolInfo.ID, p2: false);
 			}
-			if ((num > 0 || num2 > 0) && gamePlayer._0024ZWD(configDataCardPoolInfo.ID) && GetPreviewLevelRewardCount(groupId, out var _, out var _) && _1.Find((UTuple<int, int> uTuple) => uTuple.Item2 == groupId) == null)
+			if ((num > 0 || num2 > 0) && gamePlayer._0024ByD(configDataCardPoolInfo.ID) && GetPreviewLevelRewardCount(groupId, out var _, out var _) && p1.Find((UTuple<int, int> uTuple) => uTuple.Item2 == groupId) == null)
 			{
-				UTuple<int, int> item = new UTuple<int, int>(p, groupId);
-				_1.Add(item);
+				UTuple<int, int> item = new UTuple<int, int>(p2, groupId);
+				p1.Add(item);
 			}
 		}
 	}

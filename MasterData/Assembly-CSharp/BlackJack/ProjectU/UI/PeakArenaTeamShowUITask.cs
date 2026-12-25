@@ -61,29 +61,29 @@ public class PeakArenaTeamShowUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PeakArenaTeamShowUITask StartTask(BattleResultDataCollection _1, Action _1 = null)
+	public static PeakArenaTeamShowUITask StartTask(BattleResultDataCollection p1, Action p2 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("PeakArenaTeamShowUITask");
-		uIIntentCustom.SetParam("Collection", _1);
-		uIIntentCustom.SetParam("actionOnEnd", _1);
-		return UIManager.Instance.StartUITask(uIIntentCustom, true) as PeakArenaTeamShowUITask;
+		uIIntentCustom.SetParam("Collection", p1);
+		uIIntentCustom.SetParam("actionOnEnd", p2);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as PeakArenaTeamShowUITask;
 	}
 
-	public PeakArenaTeamShowUITask(string _1)
+	public PeakArenaTeamShowUITask(string p1)
 		: base("PeakArenaTeamShowUITask")
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -107,12 +107,12 @@ public class PeakArenaTeamShowUITask : UITask
 			if (!m_isCameraTrackStarted)
 			{
 				m_isCameraTrackStarted = true;
-				m_mainCtrl.SetActiveSafely(_1: false);
+				m_mainCtrl.SetActiveSafely(p2: false);
 				m_sceneCtrl?.StartCameraTrack(() =>
 				{
-					m_mainCtrl.SetActiveSafely(_1: true);
+					m_mainCtrl.SetActiveSafely(p2: true);
 					m_isCameraTrackDone = true;
-					PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true, m_collection.isWin), _1: true, delegate
+					PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true, m_collection.isWin), p2: true, (UIProcess p1, bool p2) =>
 					{
 						m_mainCtrl.ShowEnd();
 					});
@@ -121,7 +121,7 @@ public class PeakArenaTeamShowUITask : UITask
 		}
 		else if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true, m_collection.isWin), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true, m_collection.isWin), p2: true, (UIProcess p1, bool p2) =>
 			{
 				m_mainCtrl.ShowEnd();
 			});
@@ -181,23 +181,23 @@ public class PeakArenaTeamShowUITask : UITask
 		base.ClearAllContextAndRes();
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_collection = _1.GetClassParam<BattleResultDataCollection>("Collection");
-			m_actionOnEnd = _1.GetClassParam<Action>("actionOnEnd");
+			m_collection = p1.GetClassParam<BattleResultDataCollection>("Collection");
+			m_actionOnEnd = p1.GetClassParam<Action>("actionOnEnd");
 		}
 	}
 
 	private void SortActors()
 	{
-		m_collection.peakArenaResultFeatureData.peakArenaTeamDisplayActors.Sort((PeakArenaTeamCharInfo peakArenaTeamCharInfo2, PeakArenaTeamCharInfo peakArenaTeamCharInfo) => GetTagPriority(peakArenaTeamCharInfo.SpecialTag).CompareTo(GetTagPriority(peakArenaTeamCharInfo2.SpecialTag)));
+		m_collection.peakArenaResultFeatureData.peakArenaTeamDisplayActors.Sort((PeakArenaTeamCharInfo p1, PeakArenaTeamCharInfo p2) => GetTagPriority(p2.SpecialTag).CompareTo(GetTagPriority(p1.SpecialTag)));
 	}
 
-	private int GetTagPriority(PeakArenaSpecialTag _1)
+	private int GetTagPriority(PeakArenaSpecialTag p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			PeakArenaSpecialTag.MVP => 4, 
 			PeakArenaSpecialTag.TopDamage => 3, 
@@ -220,7 +220,7 @@ public class PeakArenaTeamShowUITask : UITask
 		}
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
 		BattleResultDataCollection.PeakArenaResultFeatureData peakArenaResultFeatureData = m_collection.peakArenaResultFeatureData;
 		if (peakArenaResultFeatureData.isFinalPeakArenaBo3)
@@ -247,15 +247,15 @@ public class PeakArenaTeamShowUITask : UITask
 	private void SendBo3ReadyReq()
 	{
 		PeakArenaKOReadyReqNetTask peakArenaKOReadyReqNetTask = new PeakArenaKOReadyReqNetTask();
-		peakArenaKOReadyReqNetTask.EventOnStop += (Task task) =>
+		peakArenaKOReadyReqNetTask.EventOnStop += (Task p1) =>
 		{
-			PeakArenaKOReadyReqNetTask peakArenaKOReadyReqNetTask2 = task as PeakArenaKOReadyReqNetTask;
+			PeakArenaKOReadyReqNetTask peakArenaKOReadyReqNetTask2 = p1 as PeakArenaKOReadyReqNetTask;
 			if (peakArenaKOReadyReqNetTask2.Result == 0)
 			{
-				m_mainCtrl?.SetReturnButtonInteractable(_1: false);
-				m_collection.peakArenaResultFeatureData.peakArenaBo3ContinueStartTime = GameStaticVar.gamePlayer._0024NTd() + TimeSpan.FromSeconds(25.0);
-				int num = (int)(m_collection.peakArenaResultFeatureData.peakArenaBo3ContinueStartTime - GameStaticVar.gamePlayer._0024NTd()).TotalSeconds;
-				m_mainCtrl?.StartBo3CountDown(num);
+				m_mainCtrl?.SetReturnButtonInteractable(p1: false);
+				m_collection.peakArenaResultFeatureData.peakArenaBo3ContinueStartTime = GameStaticVar.gamePlayer._0024PUd() + TimeSpan.FromSeconds(25.0);
+				int p2 = (int)(m_collection.peakArenaResultFeatureData.peakArenaBo3ContinueStartTime - GameStaticVar.gamePlayer._0024PUd()).TotalSeconds;
+				m_mainCtrl?.StartBo3CountDown(p2);
 				m_isBo3CountingDown = true;
 			}
 			else
@@ -266,14 +266,14 @@ public class PeakArenaTeamShowUITask : UITask
 		peakArenaKOReadyReqNetTask.Start();
 	}
 
-	private void OnDetailClick(UIControllerBase _1)
+	private void OnDetailClick(UIControllerBase p1)
 	{
 		PeakArenaDetailDataUITask.StartTask(m_collection);
 	}
 
 	private void HandleReturn()
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false, m_collection.isWin), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false, m_collection.isWin), p2: true, (UIProcess p1, bool p2) =>
 		{
 			LoadingUITask.StartLoadingUITask(LoadingType.Normal, () =>
 			{

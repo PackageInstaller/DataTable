@@ -54,12 +54,12 @@ public sealed class SouShenGuildHallMonsterRefinerFreshNtf : IMessage<SouShenGui
 	}
 
 	[DebuggerNonUserCode]
-	public SouShenGuildHallMonsterRefinerFreshNtf(SouShenGuildHallMonsterRefinerFreshNtf _1)
+	public SouShenGuildHallMonsterRefinerFreshNtf(SouShenGuildHallMonsterRefinerFreshNtf p1)
 		: this()
 	{
-		Onlines_ = _1.Onlines_.Clone();
-		RefreshTime_ = _1.RefreshTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Onlines_ = p1.Onlines_.Clone();
+		RefreshTime_ = p1.RefreshTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class SouShenGuildHallMonsterRefinerFreshNtf : IMessage<SouShenGui
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SouShenGuildHallMonsterRefinerFreshNtf);
+		return Equals(p1 as SouShenGuildHallMonsterRefinerFreshNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SouShenGuildHallMonsterRefinerFreshNtf _1)
+	public bool Equals(SouShenGuildHallMonsterRefinerFreshNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!Onlines_.Equals(_1.Onlines_))
+		if (!Onlines_.Equals(p1.Onlines_))
 		{
 			return false;
 		}
-		if (RefreshTime != _1.RefreshTime)
+		if (RefreshTime != p1.RefreshTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class SouShenGuildHallMonsterRefinerFreshNtf : IMessage<SouShenGui
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		Onlines_.WriteTo(_1, _repeated_Onlines_codec);
+		Onlines_.WriteTo(p1, _repeated_Onlines_codec);
 		if (RefreshTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(RefreshTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(RefreshTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,36 +150,36 @@ public sealed class SouShenGuildHallMonsterRefinerFreshNtf : IMessage<SouShenGui
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SouShenGuildHallMonsterRefinerFreshNtf _1)
+	public void MergeFrom(SouShenGuildHallMonsterRefinerFreshNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Onlines_.Add(_1.Onlines_);
-			if (_1.RefreshTime != 0L)
+			Onlines_.Add(p1.Onlines_);
+			if (p1.RefreshTime != 0L)
 			{
-				RefreshTime = _1.RefreshTime;
+				RefreshTime = p1.RefreshTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
 			case 10u:
-				Onlines_.AddEntriesFrom(_1, _repeated_Onlines_codec);
+				Onlines_.AddEntriesFrom(p1, _repeated_Onlines_codec);
 				break;
 			case 16u:
-				RefreshTime = _1.ReadInt64();
+				RefreshTime = p1.ReadInt64();
 				break;
 			}
 		}

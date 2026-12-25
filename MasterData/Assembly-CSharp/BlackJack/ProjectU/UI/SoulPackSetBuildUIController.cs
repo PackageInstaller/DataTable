@@ -196,41 +196,41 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 
 	public UIProcess CreateShowPanelState()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateProp(SoulPlanInfo _1)
+	public void UpdateProp(SoulPlanInfo p1)
 	{
-		s_LastEditPlan = (m_origplanInfo = _1);
-		m_planInfo = _1._0024Imb();
-		PlanInstanceID = _1.m_instanceId;
+		s_LastEditPlan = (m_origplanInfo = p1);
+		m_planInfo = p1._0024OMb();
+		PlanInstanceID = p1.m_instanceId;
 		m_slotIndex = 0;
 	}
 
 	public void RefreshProp()
 	{
 		m_origplanInfo = (m_planInfo = null);
-		SoulPlanInfo soulPlanInfo = m_playerContext.GamePlayer._0024sae(PlanInstanceID);
+		SoulPlanInfo soulPlanInfo = m_playerContext.GamePlayer._0024ube(PlanInstanceID);
 		if (soulPlanInfo != null)
 		{
 			s_LastEditPlan = (m_origplanInfo = soulPlanInfo);
-			m_planInfo = soulPlanInfo._0024Imb();
+			m_planInfo = soulPlanInfo._0024OMb();
 		}
 	}
 
-	public void UpdateView(SoulPlanInfo _1, CharacterDetailDataType _1, EquipSeparatorType _1)
+	public void UpdateView(SoulPlanInfo p1, CharacterDetailDataType p2, EquipSeparatorType p3)
 	{
-		m_charType = _1;
-		m_equipType = _1;
-		if (_1 == null)
+		m_charType = p2;
+		m_equipType = p3;
+		if (p1 == null)
 		{
-			_1 = DefPlan;
-			_1.m_name = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetDefName);
-			_1.m_instanceId = 0;
-			Array.Clear(_1.m_soulInstanceIds, 0, _1.m_soulInstanceIds.Length);
+			p1 = DefPlan;
+			p1.m_name = ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulSetDefName);
+			p1.m_instanceId = 0;
+			Array.Clear(p1.m_soulInstanceIds, 0, p1.m_soulInstanceIds.Length);
 		}
-		UpdateProp(_1);
+		UpdateProp(p1);
 		if (m_planInfo == null)
 		{
 			Debug.LogError("Missing SoulPlan");
@@ -239,8 +239,8 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		m_sortAndFilterCtrl.OnReset();
 		m_filterCtrl.ClearSelections();
 		m_txtfilterBtn.text = m_originFilterText;
-		CloseHelperPanel(_1: true);
-		m_returnSortBtn.SetActiveSafely(_1: false);
+		CloseHelperPanel(p1: true);
+		m_returnSortBtn.SetActiveSafely(p2: false);
 		if (m_isAscend == -1)
 		{
 			m_uiSortOrderState.SetToUIStateExtra("Up");
@@ -249,7 +249,7 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		{
 			m_uiSortOrderState.SetToUIStateExtra("Down");
 		}
-		ShowSoullist(_1: true);
+		ShowSoullist(p1: true);
 		ShowInsertInfo();
 		ShowProp();
 	}
@@ -280,7 +280,7 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 
 	public void CleanCache()
 	{
-		m_returnSortBtn.SetActiveSafely(_1: false);
+		m_returnSortBtn.SetActiveSafely(p2: false);
 		m_isAscend = 1;
 		m_curListSoulItem = null;
 		m_planInfo = null;
@@ -314,10 +314,10 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		m_sortAndFilterCtrl = SoulFilterPanel_V2.CreateCtrl(gameObject.transform);
 		m_sortAndFilterCtrl.OnClose = OnFilterItemClose;
 		m_sortAndFilterCtrl.SetButtonClickListener("m_closeBtn", OnCloseSortItemfilter);
-		m_filterItemPanel.SetActiveSafely(_1: true);
-		m_filterItemPanel.SetActiveSafely(_1: false);
-		m_filterCtrl.SetActiveSafely(_1: false);
-		m_sortAndFilterCtrl.SetActiveSafely(_1: false);
+		m_filterItemPanel.SetActiveSafely(p2: true);
+		m_filterItemPanel.SetActiveSafely(p2: false);
+		m_filterCtrl.SetActiveSafely(p2: false);
+		m_sortAndFilterCtrl.SetActiveSafely(p2: false);
 		m_originFilterText = m_txtfilterBtn.text;
 		m_saveButton.AddClickListener(OnSave);
 		m_btnChangeName.AddClickListener(OnChangeName);
@@ -332,9 +332,9 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		m_itemTipCtrlList.Clear();
 	}
 
-	private void ShowSoullist(bool _1 = false)
+	private void ShowSoullist(bool p1 = false)
 	{
-		IEnumerable<SoulItemInfo> enumerable = m_playerContext.GamePlayer._0024Rtd<SoulItemInfo>(ItemType.ItemType_Soul);
+		IEnumerable<SoulItemInfo> enumerable = m_playerContext.GamePlayer._0024Tud<SoulItemInfo>(ItemType.ItemType_Soul);
 		m_iTotalSoulCount = enumerable.Count();
 		m_bagItems.Clear();
 		ClearSoulTip();
@@ -343,7 +343,7 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		listSouls.Clear();
 		for (int i = 0; i < m_planInfo.m_soulInstanceIds.Length; i++)
 		{
-			listSouls.Add(m_playerContext.GamePlayer._0024JhD<SoulItemInfo>(m_planInfo.m_soulInstanceIds[i]));
+			listSouls.Add(m_playerContext.GamePlayer._0024LiD<SoulItemInfo>(m_planInfo.m_soulInstanceIds[i]));
 		}
 		foreach (SoulItemInfo item in enumerable)
 		{
@@ -360,14 +360,14 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		m_nofilterbagItems.AddRange(listSouls);
 		if (m_bagItems.Count > 0)
 		{
-			m_emptyDescText.SetActiveSafely(_1: false);
-			m_bagItems.Sort((SoulItemInfo soulItemInfo2, SoulItemInfo soulItemInfo3) => SoulFilterPlanFilterUIUtil.SoulListItemCompare(soulItemInfo2, soulItemInfo3, SoulFilterPlanFilterUIUtil.GetSortType(m_sortAndFilterCtrl.FilterPlanData), m_isAscend, (SoulItemInfo soulItemInfo4, SoulItemInfo soulItemInfo5) => SoulFilterPlanFilterUIUtil.SoulTongCompareFunc(soulItemInfo4, soulItemInfo5, listSouls)));
+			m_emptyDescText.SetActiveSafely(p2: false);
+			m_bagItems.Sort((SoulItemInfo p2, SoulItemInfo p3) => SoulFilterPlanFilterUIUtil.SoulListItemCompare(p2, p3, SoulFilterPlanFilterUIUtil.GetSortType(m_sortAndFilterCtrl.FilterPlanData), m_isAscend, (SoulItemInfo p4, SoulItemInfo p5) => SoulFilterPlanFilterUIUtil.SoulTongCompareFunc(p4, p5, listSouls)));
 		}
 		else
 		{
-			m_emptyDescText.SetActiveSafely(_1: true);
+			m_emptyDescText.SetActiveSafely(p2: true);
 		}
-		m_iconTemplateGo.SetActiveSafely(_1: false);
+		m_iconTemplateGo.SetActiveSafely(p2: false);
 		if (!m_bagItems.Contains(m_curListSoulItem))
 		{
 			m_curListSoulItem = null;
@@ -376,7 +376,7 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		int count = m_bagItems.Count;
 		int totalCount = ((count > num) ? count : num);
 		m_loopScrollView.totalCount = totalCount;
-		if (_1)
+		if (p1)
 		{
 			m_loopScrollView.RefillCells();
 		}
@@ -395,8 +395,8 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		_ = GameManager.Instance.PlayerContext;
 		for (int i = 0; i < m_bagItems.Count; i++)
 		{
-			SoulItemInfo soulItemInfo = m_bagItems.get_Item(i);
-			if (SoulUIUtil.IsActiveSoulSuit(listSouls, soulItemInfo))
+			SoulItemInfo p = m_bagItems.get_Item(i);
+			if (SoulUIUtil.IsActiveSoulSuit(listSouls, p))
 			{
 				return true;
 			}
@@ -404,29 +404,29 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		return false;
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (_1 == "bagItem")
+		if (p1 == "bagItem")
 		{
-			CommonItemIconUIController component = _1.gameObject.GetComponent<CommonItemIconUIController>();
+			CommonItemIconUIController component = p2.gameObject.GetComponent<CommonItemIconUIController>();
 			component.Init();
 			component.RegisterItemClickEvent(OnBagItemClick);
 			component.RegisterItemNeedFillEvent(OnBagItemNeedFill);
 			m_itemCtrlList.Add(component);
 		}
-		else if (_1 == m_soulTipItemPool && _1.gameObject.GetComponent<SoulTipController>() == null)
+		else if (p1 == m_soulTipItemPool && p2.gameObject.GetComponent<SoulTipController>() == null)
 		{
-			GameObjectUtility.AddControllerToGameObject<SoulTipController>(_1);
+			GameObjectUtility.AddControllerToGameObject<SoulTipController>(p2);
 		}
 	}
 
-	public SoulTipController BindTipToObj(CommonItemIconUIController _1)
+	public SoulTipController BindTipToObj(CommonItemIconUIController p1)
 	{
-		Transform transform = _1.transform.Find("ItemDummy");
+		Transform transform = p1.transform.Find("ItemDummy");
 		if (transform == null)
 		{
 			SoulTipController component = m_listItemPool.GetObjectFromPool(m_soulTipItemPool).GetComponent<SoulTipController>();
-			component.transform.SetParent(_1.transform);
+			component.transform.SetParent(p1.transform);
 			component.transform.localScale = Vector3.one;
 			RectTransform obj = component.gameObject.transform as RectTransform;
 			obj.anchorMin = new Vector2(0.5f, 0.5f);
@@ -439,9 +439,9 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		return transform.GetComponent<SoulTipController>();
 	}
 
-	public SoulTipController GetTipFromObj(CommonItemIconUIController _1)
+	public SoulTipController GetTipFromObj(CommonItemIconUIController p1)
 	{
-		Transform transform = _1.transform.Find("ItemDummy");
+		Transform transform = p1.transform.Find("ItemDummy");
 		if (transform != null)
 		{
 			return transform.GetComponent<SoulTipController>();
@@ -449,14 +449,14 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		return null;
 	}
 
-	public bool CanWeaponInlaySoul(SoulItemInfo _1, int _1)
+	public bool CanWeaponInlaySoul(SoulItemInfo p1, int p2)
 	{
-		ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(_1.m_itemId);
+		ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(p1.m_itemId);
 		if (configDataSoulStoneInfo.SoulType != SoulStoneType.SoulStoneType_None)
 		{
 			for (int i = 0; i < listSouls.Count; i++)
 			{
-				if (i != _1)
+				if (i != p2)
 				{
 					SoulItemInfo soulItemInfo = listSouls.get_Item(i);
 					if (soulItemInfo != null && soulItemInfo.Config.SoulType == configDataSoulStoneInfo.SoulType)
@@ -469,9 +469,9 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		return true;
 	}
 
-	private void OnBagItemNeedFill(UIControllerBase _1)
+	private void OnBagItemNeedFill(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (commonItemIconUIController == null)
 		{
 			return;
@@ -479,15 +479,15 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		int itemIndex = commonItemIconUIController.ScrollItemCtrl.ItemIndex;
 		if (itemIndex < m_bagItems.Count)
 		{
-			commonItemIconUIController.SetItemInfo(m_bagItems.get_Item(itemIndex), _1: false, m_charType);
+			commonItemIconUIController.SetItemInfo(m_bagItems.get_Item(itemIndex), p2: false, m_charType);
 			commonItemIconUIController.ShowFrame(m_curListSoulItem == m_bagItems.get_Item(itemIndex));
 			if (!CanWeaponInlaySoul(m_bagItems.get_Item(itemIndex), m_slotIndex))
 			{
-				commonItemIconUIController.SetDark(_1: true);
+				commonItemIconUIController.SetDark(p1: true);
 			}
 			else
 			{
-				commonItemIconUIController.SetDark(_1: false);
+				commonItemIconUIController.SetDark(p1: false);
 			}
 			if (!m_itemCtrlList.Contains(commonItemIconUIController))
 			{
@@ -510,7 +510,7 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		else
 		{
 			commonItemIconUIController.SetNoItemInfo();
-			commonItemIconUIController.SetNoItemState(_1: true);
+			commonItemIconUIController.SetNoItemState(p1: true);
 			SoulTipController tipFromObj = GetTipFromObj(commonItemIconUIController);
 			if (tipFromObj != null)
 			{
@@ -534,11 +534,11 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 			{
 				if (!CanWeaponInlaySoul(itemCtrlList.get_Item(i).BagItem as SoulItemInfo, m_slotIndex))
 				{
-					itemCtrlList.get_Item(i).SetDark(_1: true);
+					itemCtrlList.get_Item(i).SetDark(p1: true);
 				}
 				else
 				{
-					itemCtrlList.get_Item(i).SetDark(_1: false);
+					itemCtrlList.get_Item(i).SetDark(p1: false);
 				}
 				SoulTipController tipFromObj = GetTipFromObj(itemCtrlList.get_Item(i));
 				if (tipFromObj != null)
@@ -550,9 +550,9 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		ShowInsertInfo();
 	}
 
-	private void OnBagItemClick(UIControllerBase _1)
+	private void OnBagItemClick(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (commonItemIconUIController == null || commonItemIconUIController.BagItem == null)
 		{
 			return;
@@ -566,9 +566,9 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		{
 			foreach (CommonItemIconUIController itemCtrl in m_itemCtrlList)
 			{
-				itemCtrl.ShowFrame(_1: false);
+				itemCtrl.ShowFrame(p1: false);
 			}
-			commonItemIconUIController.ShowFrame(_1: true);
+			commonItemIconUIController.ShowFrame(p1: true);
 			m_curListSoulItem = commonItemIconUIController.BagItem as SoulItemInfo;
 		}
 		SoulStoneDesTask soulStoneDesTask = SoulStoneDesTask.StartTaskPlanInsertCompare(m_planInfo, m_slotIndex, m_curListSoulItem, BelongTask.CurrentIntent, SoulStoneDesTask.ItemForgeMode.SoulPlanCompare, Pause, m_charType, m_equipType);
@@ -577,16 +577,16 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		soulStoneDesTask.OnDragStep = OnDesDrag;
 	}
 
-	public static int CompareBool(bool _1, bool _1)
+	public static int CompareBool(bool p1, bool p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			if (!_1)
+			if (!p2)
 			{
 				return -1;
 			}
 		}
-		else if (_1 && !_1)
+		else if (p2 && !p1)
 		{
 			return 1;
 		}
@@ -596,9 +596,9 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 	private void ShowInsertInfo()
 	{
 		GameObject[] array = new GameObject[3] { m_slot1Obj, m_slot2Obj, m_slot3Obj };
-		int  = 0;
+		int p = 0;
 		List<SoulItemInfo> list = SoulUIUtil.ConvertSoulPlanToItems(m_planInfo);
-		int soulSuitProp = SoulUIUtil.GetSoulSuitProp(list, null, ref );
+		int soulSuitProp = SoulUIUtil.GetSoulSuitProp(list, null, ref p);
 		int num = -1;
 		ConfigDataSoulSuitInfo configDataSoulSuitInfo = null;
 		if (soulSuitProp > 0)
@@ -611,7 +611,7 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		}
 		for (int i = 0; i < array.Length; i++)
 		{
-			GameObject gameObject = array[i];
+			GameObject p2 = array[i];
 			InsertSoulIconUIController insertSoulIconUIController = null;
 			if (i < m_soulIconLst.Count)
 			{
@@ -619,19 +619,18 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 			}
 			else
 			{
-				insertSoulIconUIController = GameObjectUtility.AddControllerToGameObject<InsertSoulIconUIController>(gameObject);
+				insertSoulIconUIController = GameObjectUtility.AddControllerToGameObject<InsertSoulIconUIController>(p2);
 				insertSoulIconUIController.OnEventShowOpenSlot += OnSoulItemCb;
 				m_soulIconLst.Add(insertSoulIconUIController);
 			}
-			Rarity rarity = ((list.get_Item(i) != null) ? ((list.get_Item(i).Config.SuitGroupId == num) ? configDataSoulSuitInfo.Rarity : Rarity.Rarity_None) : Rarity.Rarity_None);
-			insertSoulIconUIController.ShowInfo(list.get_Item(i), i, rarity);
+			insertSoulIconUIController.ShowInfo(p3: (list.get_Item(i) != null) ? ((list.get_Item(i).Config.SuitGroupId == num) ? configDataSoulSuitInfo.Rarity : Rarity.Rarity_None) : Rarity.Rarity_None, p1: list.get_Item(i), p2: i);
 			if (i == m_slotIndex)
 			{
-				insertSoulIconUIController.ShowFrame(_1: true);
+				insertSoulIconUIController.ShowFrame(p1: true);
 			}
 			else
 			{
-				insertSoulIconUIController.ShowFrame(_1: false);
+				insertSoulIconUIController.ShowFrame(p1: false);
 			}
 		}
 		UpdateSortInfo();
@@ -702,10 +701,10 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		}
 		MergerProperty();
 		List<KeyValuePair<PropertiesId, Fix64>> list2 = m_curPropMap.ToList();
-		list2.Sort((KeyValuePair<PropertiesId, Fix64> keyValuePair, KeyValuePair<PropertiesId, Fix64> keyValuePair2) =>
+		list2.Sort((KeyValuePair<PropertiesId, Fix64> p1, KeyValuePair<PropertiesId, Fix64> p2) =>
 		{
-			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)keyValuePair.Key);
-			ConfigDataPropertiesInfo configDataPropertiesInfo2 = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)keyValuePair2.Key);
+			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1.Key);
+			ConfigDataPropertiesInfo configDataPropertiesInfo2 = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p2.Key);
 			if (configDataPropertiesInfo != null && configDataPropertiesInfo2 != null)
 			{
 				int num = configDataPropertiesInfo.SortPriority - configDataPropertiesInfo2.SortPriority;
@@ -714,11 +713,11 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 					return num;
 				}
 			}
-			return keyValuePair.Key - keyValuePair2.Key;
+			return p1.Key - p2.Key;
 		});
 		foreach (KeyValuePair<PropertiesId, Fix64> item2 in list2)
 		{
-			m_PropItems.CreateItem().ShowProp(item2.Key, (int)(long)item2.Value, Fix64.One, true, true);
+			m_PropItems.CreateItem().ShowProp(item2.Key, (int)(long)item2.Value, Fix64.One, p4: true, p5: true);
 		}
 		m_curSuitCount = 0;
 		int soulSuitProp = SoulUIUtil.GetSoulSuitProp(list, null, ref m_curSuitCount);
@@ -728,10 +727,10 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 			ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(soulSuitProp);
 			if (configDataSoulSuitInfo != null)
 			{
-				string text = ConfigDataUtils._0024MGb(configDataSoulSuitInfo.NameStrKey);
+				string text = ConfigDataUtils._0024Shb(configDataSoulSuitInfo.NameStrKey);
 				m_nameText.text = text;
-				SoulUIUtil.ShowSuitText(m_suit2state, m_suit2Text, ConfigDataUtils._0024MGb(configDataSoulSuitInfo.TweDesStrKey), m_curSuitCount >= 2);
-				SoulUIUtil.ShowSuitText(m_suit4state, m_suit4Text, ConfigDataUtils._0024MGb(configDataSoulSuitInfo.ThreeDesStrKey), m_curSuitCount >= 3);
+				SoulUIUtil.ShowSuitText(m_suit2state, m_suit2Text, ConfigDataUtils._0024Shb(configDataSoulSuitInfo.TweDesStrKey), m_curSuitCount >= 2);
+				SoulUIUtil.ShowSuitText(m_suit4state, m_suit4Text, ConfigDataUtils._0024Shb(configDataSoulSuitInfo.ThreeDesStrKey), m_curSuitCount >= 3);
 			}
 		}
 		else
@@ -746,31 +745,31 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 
 	private SoulItemInfo GetCurSoulItem()
 	{
-		return m_playerContext.GamePlayer._0024JhD<SoulItemInfo>(m_planInfo.m_soulInstanceIds[m_slotIndex]);
+		return m_playerContext.GamePlayer._0024LiD<SoulItemInfo>(m_planInfo.m_soulInstanceIds[m_slotIndex]);
 	}
 
 	private void OnFilterBtnCb()
 	{
 		m_sortAndFilterCtrl.Show();
-		m_returnSortBtn.SetActiveSafely(_1: true);
+		m_returnSortBtn.SetActiveSafely(p2: true);
 	}
 
 	private void OnFilterSuitBtnCb()
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_Characteri_TongHun_Show");
 		m_filterCtrl.Show(null, m_nofilterbagItems);
-		m_returnSortBtn.SetActiveSafely(_1: true);
+		m_returnSortBtn.SetActiveSafely(p2: true);
 	}
 
 	private void OnSortBtnCb()
 	{
 		if (m_sortAndFilterCtrl.mbShow)
 		{
-			m_sortAndFilterCtrl.Close(_1: false);
+			m_sortAndFilterCtrl.Close(p1: false);
 			return;
 		}
 		m_sortAndFilterCtrl.Show();
-		m_returnSortBtn.SetActiveSafely(_1: true);
+		m_returnSortBtn.SetActiveSafely(p2: true);
 	}
 
 	private void OnSortBtnOrderCb()
@@ -784,26 +783,26 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		{
 			m_uiSortOrderState.SetToUIStateExtra("Down");
 		}
-		ShowSoullist(_1: true);
+		ShowSoullist(p1: true);
 		UpdateSortInfo();
 	}
 
-	private void OnCloseSortItemfilter(UIControllerBase _1)
+	private void OnCloseSortItemfilter(UIControllerBase p1)
 	{
 		CloseHelperPanel();
 	}
 
-	private void CloseHelperPanel(bool _1 = false)
+	private void CloseHelperPanel(bool p1 = false)
 	{
 		if (m_sortAndFilterCtrl.mbShow)
 		{
-			m_sortAndFilterCtrl.Close(_1);
+			m_sortAndFilterCtrl.Close(p1);
 		}
 		if (m_filterCtrl.mbShow)
 		{
-			m_filterCtrl.Close(_1);
+			m_filterCtrl.Close(p1);
 		}
-		m_returnSortBtn.SetActiveSafely(_1: false);
+		m_returnSortBtn.SetActiveSafely(p2: false);
 	}
 
 	public void OnDissolve()
@@ -822,12 +821,12 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		}
 	}
 
-	public void DoSave(Action _1)
+	public void DoSave(Action p1)
 	{
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024uae(m_planInfo, out _2))
+		int p2 = 0;
+		if (!m_playerContext.GamePlayer._0024wbe(m_planInfo, out p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		SoulStonePlanAddOrUpdateNetTask soulStonePlanAddOrUpdateNetTask = new SoulStonePlanAddOrUpdateNetTask(m_planInfo);
@@ -842,11 +841,11 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 				else
 				{
 					UpdateView(soulStonePlanAddOrUpdateNetTask2.m_plan, m_charType, m_equipType);
-					if (_1 != null)
+					if (p1 != null)
 					{
-						_1();
+						p1();
 					}
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip7), soulStonePlanAddOrUpdateNetTask2.m_plan.m_name));
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulSetTip7), soulStonePlanAddOrUpdateNetTask2.m_plan.m_name));
 				}
 			}
 		};
@@ -855,19 +854,19 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 
 	public void OnChangeName()
 	{
-		InputBoxUITask.StartTask(m_planInfo.m_name, (string text) =>
+		InputBoxUITask.StartTask(m_planInfo.m_name, (string p1) =>
 		{
-			if (text != null)
+			if (p1 != null)
 			{
-				m_planInfo.m_name = text;
+				m_planInfo.m_name = p1;
 				m_txtName.text = m_planInfo.m_name;
 			}
 		});
 	}
 
-	public void OnSoulItemCb(InsertSoulIconUIController _1)
+	public void OnSoulItemCb(InsertSoulIconUIController p1)
 	{
-		m_slotIndex = _1.SlotIndex;
+		m_slotIndex = p1.SlotIndex;
 		AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_JingHunSlot_Click");
 		UpdateItemCtrlsState();
 		ShowInsertInfo();
@@ -904,7 +903,7 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		}
 		if (flag)
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip6), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulSetTip6), () =>
 			{
 				DoSave(() =>
 				{
@@ -940,14 +939,14 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		}
 	}
 
-	public int CheckPlanValid(int _1, SoulItemInfo _1)
+	public int CheckPlanValid(int p1, SoulItemInfo p2)
 	{
 		for (int i = 0; i < m_planInfo.m_soulInstanceIds.Length; i++)
 		{
-			if (m_planInfo.m_soulInstanceIds[i] != 0L && i != _1)
+			if (m_planInfo.m_soulInstanceIds[i] != 0L && i != p1)
 			{
-				SoulItemInfo soulItemInfo = m_playerContext.GamePlayer._0024JhD<SoulItemInfo>(m_planInfo.m_soulInstanceIds[i]);
-				if (soulItemInfo != null && soulItemInfo.Config.SoulType == _1.Config.SoulType)
+				SoulItemInfo soulItemInfo = m_playerContext.GamePlayer._0024LiD<SoulItemInfo>(m_planInfo.m_soulInstanceIds[i]);
+				if (soulItemInfo != null && soulItemInfo.Config.SoulType == p2.Config.SoulType)
 				{
 					return 9005;
 				}
@@ -1004,66 +1003,66 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		UpdateCurrentView();
 	}
 
-	private void OnSoulDesClose(PointerEventData _1)
+	private void OnSoulDesClose(PointerEventData p1)
 	{
 		UpdateItemCtrlLockState();
-		if (_1 != null && _1.pointerCurrentRaycast.gameObject != null)
+		if (p1 != null && p1.pointerCurrentRaycast.gameObject != null)
 		{
-			StartCoroutine(DelayAutoClick(_1));
+			StartCoroutine(DelayAutoClick(p1));
 		}
 	}
 
-	private IEnumerator DelayAutoClick(PointerEventData _1)
+	private IEnumerator DelayAutoClick(PointerEventData p1)
 	{
 		yield return 1;
-		if (_1 == null || !(_1.pointerCurrentRaycast.gameObject != null))
+		if (p1 == null || !(p1.pointerCurrentRaycast.gameObject != null))
 		{
 			yield break;
 		}
 		mRCastResults.Clear();
-		EventSystem.current.RaycastAll(_1, mRCastResults);
+		EventSystem.current.RaycastAll(p1, mRCastResults);
 		for (int i = 0; i < mRCastResults.Count; i++)
 		{
 			if (mRCastResults.get_Item(i).gameObject != null)
 			{
-				AutoClickComponent.Click(mRCastResults.get_Item(i).gameObject, _1);
+				AutoClickComponent.Click(mRCastResults.get_Item(i).gameObject, p1);
 				break;
 			}
 		}
 	}
 
-	private void OnDesDrag(PointerEventData _1, int _1)
+	private void OnDesDrag(PointerEventData p1, int p2)
 	{
-		if (_1 == null || !(_1.pointerCurrentRaycast.gameObject != null))
+		if (p1 == null || !(p1.pointerCurrentRaycast.gameObject != null))
 		{
 			return;
 		}
 		mRCastResults.Clear();
 		if (EventSystem.current != null)
 		{
-			EventSystem.current.RaycastAll(_1, mRCastResults);
+			EventSystem.current.RaycastAll(p1, mRCastResults);
 			for (int i = 0; i < mRCastResults.Count; i++)
 			{
 				if (mRCastResults.get_Item(i).gameObject == m_loopScrollView.gameObject)
 				{
-					switch (_1)
+					switch (p2)
 					{
 					case -1:
-						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.beginDragHandler);
+						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.beginDragHandler);
 						break;
 					case 0:
-						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.dragHandler);
+						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.dragHandler);
 						break;
 					case 1:
-						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.endDragHandler);
+						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.endDragHandler);
 						break;
 					}
 				}
 			}
 		}
-		else if (_1 == 1)
+		else if (p2 == 1)
 		{
-			ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.endDragHandler);
+			ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.endDragHandler);
 		}
 	}
 
@@ -1081,34 +1080,34 @@ public sealed class SoulPackSetBuildUIController : UIControllerBase
 		}
 	}
 
-	private void OnFilterClose(bool _1)
+	private void OnFilterClose(bool p1)
 	{
 		m_txtfilterBtn.text = (m_filterCtrl.IsSelectionEmpty() ? m_originFilterText : m_filterCtrl.GetShowNameString());
-		m_returnSortBtn.SetActiveSafely(_1: false);
-		if (_1)
+		m_returnSortBtn.SetActiveSafely(p2: false);
+		if (p1)
 		{
-			ShowSoullist(_1: true);
+			ShowSoullist(p1: true);
 		}
 	}
 
-	private void OnFilterItemWatch(ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
+	private void OnFilterItemWatch(ConfigDataSoulSuitInfo p1, List<SoulItemInfo> p2)
 	{
 		if (EventOnWatchSoulGetApproach != null)
 		{
-			EventOnWatchSoulGetApproach(_1, _1);
+			EventOnWatchSoulGetApproach(p1, p2);
 		}
 	}
 
 	private void OnFilterItemClose()
 	{
-		m_returnSortBtn.SetActiveSafely(_1: false);
-		ShowSoullist(_1: true);
+		m_returnSortBtn.SetActiveSafely(p2: false);
+		ShowSoullist(p1: true);
 	}
 
 	private void OnSortSel()
 	{
 		CloseHelperPanel();
-		ShowSoullist(_1: true);
+		ShowSoullist(p1: true);
 		UpdateSortInfo();
 	}
 }

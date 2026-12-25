@@ -8,9 +8,9 @@ public class CelebrityStoryNextYearReqNetTask : NetWorkTaskBase<CelebrityStoryNe
 
 	public CelebrityStoryEventInfo DoEventInfo;
 
-	public CelebrityStoryNextYearReqNetTask(int _1)
+	public CelebrityStoryNextYearReqNetTask(int p1)
 	{
-		EntryId = _1;
+		EntryId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -30,10 +30,10 @@ public class CelebrityStoryNextYearReqNetTask : NetWorkTaskBase<CelebrityStoryNe
 		m_playerContext.EventOnCelebrityStoryNextYearAck -= OnAck;
 	}
 
-	private void OnAck(int _1, CelebrityStoryEventInfo _1)
+	private void OnAck(int p1, CelebrityStoryEventInfo p2)
 	{
-		Result = _1;
-		DoEventInfo = _1;
+		Result = p1;
+		DoEventInfo = p2;
 		OnTransactionComplete();
 	}
 }

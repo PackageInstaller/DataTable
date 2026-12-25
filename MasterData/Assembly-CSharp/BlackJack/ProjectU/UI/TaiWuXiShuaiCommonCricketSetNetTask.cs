@@ -10,10 +10,10 @@ public sealed class TaiWuXiShuaiCommonCricketSetNetTask : NetWorkTaskBase<TaiWuX
 
 	public List<long> CricketUids { get; private set; }
 
-	public TaiWuXiShuaiCommonCricketSetNetTask(int _1, IReadOnlyList<long> _1)
+	public TaiWuXiShuaiCommonCricketSetNetTask(int p1, IReadOnlyList<long> p2)
 	{
-		m_entryId = _1;
-		m_cricketUids = ((_1 == null) ? new List<long>() : new List<long>(_1));
+		m_entryId = p1;
+		m_cricketUids = ((p2 == null) ? new List<long>() : new List<long>(p2));
 	}
 
 	protected override bool StartNetWorking()
@@ -33,12 +33,12 @@ public sealed class TaiWuXiShuaiCommonCricketSetNetTask : NetWorkTaskBase<TaiWuX
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnAck(int _1, int _1, List<long> _1)
+	private void OnAck(int p1, int p2, List<long> p3)
 	{
-		if (_1 == m_entryId)
+		if (p2 == m_entryId)
 		{
-			Result = _1;
-			CricketUids = _1;
+			Result = p1;
+			CricketUids = p3;
 			OnTransactionComplete();
 		}
 	}

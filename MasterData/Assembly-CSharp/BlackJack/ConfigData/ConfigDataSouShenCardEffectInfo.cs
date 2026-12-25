@@ -83,7 +83,7 @@ public sealed class ConfigDataSouShenCardEffectInfo : IMessage<ConfigDataSouShen
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenCardEffectInfo()
@@ -91,14 +91,14 @@ public sealed class ConfigDataSouShenCardEffectInfo : IMessage<ConfigDataSouShen
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenCardEffectInfo(ConfigDataSouShenCardEffectInfo _1)
+	public ConfigDataSouShenCardEffectInfo(ConfigDataSouShenCardEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Effects_ = _1.Effects_.Clone();
-		BindTag_ = _1.BindTag_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Effects_ = p1.Effects_.Clone();
+		BindTag_ = p1.BindTag_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -108,39 +108,39 @@ public sealed class ConfigDataSouShenCardEffectInfo : IMessage<ConfigDataSouShen
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenCardEffectInfo);
+		return Equals(p1 as ConfigDataSouShenCardEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenCardEffectInfo _1)
+	public bool Equals(ConfigDataSouShenCardEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Effects_.Equals(_1.Effects_))
+		if (!Effects_.Equals(p1.Effects_))
 		{
 			return false;
 		}
-		if (BindTag != _1.BindTag)
+		if (BindTag != p1.BindTag)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -174,27 +174,27 @@ public sealed class ConfigDataSouShenCardEffectInfo : IMessage<ConfigDataSouShen
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Effects_.WriteTo(_1, _repeated_Effects_codec);
+		Effects_.WriteTo(p1, _repeated_Effects_codec);
 		if (BindTag != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BindTag);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BindTag);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -223,20 +223,20 @@ public sealed class ConfigDataSouShenCardEffectInfo : IMessage<ConfigDataSouShen
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenCardEffectInfo _1)
+	public void MergeFrom(ConfigDataSouShenCardEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Effects_ == CommonFields.DefaultInts)
 		{
 			Effects_ = CommonFields.TempInts;
-			Effects_.Add(_1.Effects_);
+			Effects_.Add(p1.Effects_);
 			if (Effects_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -248,39 +248,39 @@ public sealed class ConfigDataSouShenCardEffectInfo : IMessage<ConfigDataSouShen
 		}
 		else
 		{
-			Effects_.Add(_1.Effects_);
+			Effects_.Add(p1.Effects_);
 		}
-		if (_1.BindTag != 0)
+		if (p1.BindTag != 0)
 		{
-			BindTag = _1.BindTag;
+			BindTag = p1.BindTag;
 		}
-		if (_1.DescriptionStrKey.Length != 0)
+		if (p1.DescriptionStrKey.Length != 0)
 		{
-			DescriptionStrKey = _1.DescriptionStrKey;
+			DescriptionStrKey = p1.DescriptionStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (Effects_ == CommonFields.DefaultInts)
 				{
 					Effects_ = CommonFields.TempInts;
-					Effects_.AddEntriesFrom(_1, _repeated_Effects_codec);
+					Effects_.AddEntriesFrom(p1, _repeated_Effects_codec);
 					if (Effects_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -292,14 +292,14 @@ public sealed class ConfigDataSouShenCardEffectInfo : IMessage<ConfigDataSouShen
 				}
 				else
 				{
-					Effects_.AddEntriesFrom(_1, _repeated_Effects_codec);
+					Effects_.AddEntriesFrom(p1, _repeated_Effects_codec);
 				}
 				break;
 			case 32u:
-				BindTag = _1.ReadInt32();
+				BindTag = p1.ReadInt32();
 				break;
 			case 42u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

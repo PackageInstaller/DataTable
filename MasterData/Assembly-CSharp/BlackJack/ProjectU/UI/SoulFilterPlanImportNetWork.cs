@@ -11,9 +11,9 @@ internal class SoulFilterPlanImportNetWork : NetWorkTaskBase
 
 	public List<SoulFilterPlanInfo> ImportPlans { get; private set; }
 
-	public SoulFilterPlanImportNetWork(IEnumerable<SoulFilterPlanInfo> _1)
+	public SoulFilterPlanImportNetWork(IEnumerable<SoulFilterPlanInfo> p1)
 	{
-		m_plans = _1;
+		m_plans = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -44,10 +44,10 @@ internal class SoulFilterPlanImportNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1, List<SoulFilterPlanInfo> _1)
+	private void OnAck(int p1, List<SoulFilterPlanInfo> p2)
 	{
-		Result = _1;
-		ImportPlans = _1;
+		Result = p1;
+		ImportPlans = p2;
 		OnTransactionComplete();
 	}
 }

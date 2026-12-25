@@ -9,11 +9,11 @@ public class GuildBattleApplyReqNetTask : NetWorkTaskBase
 
 	public bool m_isApply { get; set; }
 
-	public GuildBattleApplyReqNetTask(bool _1, int _1)
-		: base(10f, true, false)
+	public GuildBattleApplyReqNetTask(bool p1, int p2)
+		: base(10f, p2: true, p3: false)
 	{
-		m_isApply = _1;
-		m_configId = _1;
+		m_isApply = p1;
+		m_configId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -40,10 +40,10 @@ public class GuildBattleApplyReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnGuildGuildBattleApplyAck(int _1, bool _1)
+	private void OnGuildGuildBattleApplyAck(int p1, bool p2)
 	{
-		Result = _1;
-		m_isApply = _1;
+		Result = p1;
+		m_isApply = p2;
 		OnTransactionComplete();
 	}
 }

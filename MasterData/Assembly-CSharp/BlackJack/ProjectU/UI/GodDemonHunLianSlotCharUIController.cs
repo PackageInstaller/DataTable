@@ -40,15 +40,15 @@ public class GodDemonHunLianSlotCharUIController : UIControllerBase
 		m_lockTxt.text = string.Empty;
 	}
 
-	public void UpdateView(StaticActor _1, int _1, StaticActor _1 = null, bool _1 = false)
+	public void UpdateView(StaticActor p1, int p2, StaticActor p3 = null, bool p4 = false)
 	{
-		m_slotId = _1;
-		m_isLock = _1;
-		string text = ((_1 || _1 == null) ? "Empty" : "Normal");
-		ConfigDataCharGodDemonLinkSlotInfo configDataCharGodDemonLinkSlotInfo = ConfigDataLoader.Instance.GetConfigDataCharGodDemonLinkSlotInfo(_1);
-		if (configDataCharGodDemonLinkSlotInfo != null && !_1 && _1 != null)
+		m_slotId = p2;
+		m_isLock = p4;
+		string text = ((p4 || p3 == null) ? "Empty" : "Normal");
+		ConfigDataCharGodDemonLinkSlotInfo configDataCharGodDemonLinkSlotInfo = ConfigDataLoader.Instance.GetConfigDataCharGodDemonLinkSlotInfo(p2);
+		if (configDataCharGodDemonLinkSlotInfo != null && !p4 && p1 != null)
 		{
-			m_isLock = !GodDemonUIUtil.IsSlotUnlock(_1, _1);
+			m_isLock = !GodDemonUIUtil.IsSlotUnlock(p1, p2);
 			text = (m_isLock ? "Locked" : text);
 			if (m_isLock && string.IsNullOrEmpty(m_lockTxt.text))
 			{
@@ -56,12 +56,12 @@ public class GodDemonHunLianSlotCharUIController : UIControllerBase
 			}
 		}
 		m_stateCtrl.SetToUIStateExtra(text);
-		if (_1 != null)
+		if (p3 != null)
 		{
-			m_propertyImage.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(_1._0024cFC()));
-			int num = _1?._0024NIC() ?? 0;
-			m_heroImg.sprite = AssetUtility.GetSprite(_1._0024Old().GetCharacterCircleHeadIconPath(num));
-			UIUtility.SetCircleRarityImgByCharId(_1._0024MIC(), _1._0024EFC(), m_qualityImg);
+			m_propertyImage.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(p3._0024XgC()));
+			int p5 = p3?._0024JJC() ?? 0;
+			m_heroImg.sprite = AssetUtility.GetSprite(p3._0024Qmd().GetCharacterCircleHeadIconPath(p5));
+			UIUtility.SetCircleRarityImgByCharId(p3._0024IJC(), p3._0024aGC(), m_qualityImg);
 		}
 	}
 

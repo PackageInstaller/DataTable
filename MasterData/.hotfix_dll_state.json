@@ -1,9 +1,17 @@
 {
  "source_file": "Assembly-CSharp.dll.bytes",
- "source_md5": "8CCA4956008C0CAC553F7948AF86A8EB",
- "source_size": 46321664,
- "rebuilt_size": 46325760,
+ "source_md5": "8129FECEDB89AF52B28696266F3AE805",
+ "source_size": 47127712,
+ "rebuilt_size": 47131808,
  "decompiled": true,
- "cs_files": 18603,
- "ref_dir": "/home/rikka/DataTable/dll"
+ "obfuz_enabled": true,
+ "obfuz_version": 1,
+ "obfuz_stage": "names",
+ "obfuz_names": 123,
+ "readable_size": 50827648,
+ "obfuz_names_file": "Assembly-CSharp.readable.names.json",
+ "obfuz_tree_files": 15,
+ "obfuz_tree_tokens": 402,
+ "cs_files": 18825,
+ "ref_dir": "dll"
 }

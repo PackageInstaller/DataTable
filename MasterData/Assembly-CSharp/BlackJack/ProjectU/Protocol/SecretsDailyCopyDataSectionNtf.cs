@@ -71,13 +71,13 @@ public sealed class SecretsDailyCopyDataSectionNtf : IMessage<SecretsDailyCopyDa
 	}
 
 	[DebuggerNonUserCode]
-	public SecretsDailyCopyDataSectionNtf(SecretsDailyCopyDataSectionNtf _1)
+	public SecretsDailyCopyDataSectionNtf(SecretsDailyCopyDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		DailySweepTimes_ = _1.DailySweepTimes_;
-		CopyInfos_ = _1.CopyInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		DailySweepTimes_ = p1.DailySweepTimes_;
+		CopyInfos_ = p1.CopyInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class SecretsDailyCopyDataSectionNtf : IMessage<SecretsDailyCopyDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SecretsDailyCopyDataSectionNtf);
+		return Equals(p1 as SecretsDailyCopyDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SecretsDailyCopyDataSectionNtf _1)
+	public bool Equals(SecretsDailyCopyDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (DailySweepTimes != _1.DailySweepTimes)
+		if (DailySweepTimes != p1.DailySweepTimes)
 		{
 			return false;
 		}
-		if (!CopyInfos_.Equals(_1.CopyInfos_))
+		if (!CopyInfos_.Equals(p1.CopyInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class SecretsDailyCopyDataSectionNtf : IMessage<SecretsDailyCopyDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (DailySweepTimes != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(DailySweepTimes);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(DailySweepTimes);
 		}
-		CopyInfos_.WriteTo(_1, _repeated_CopyInfos_codec);
+		CopyInfos_.WriteTo(p1, _repeated_CopyInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class SecretsDailyCopyDataSectionNtf : IMessage<SecretsDailyCopyDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SecretsDailyCopyDataSectionNtf _1)
+	public void MergeFrom(SecretsDailyCopyDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.DailySweepTimes != 0)
+			if (p1.DailySweepTimes != 0)
 			{
-				DailySweepTimes = _1.DailySweepTimes;
+				DailySweepTimes = p1.DailySweepTimes;
 			}
-			CopyInfos_.Add(_1.CopyInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CopyInfos_.Add(p1.CopyInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
-				DailySweepTimes = _1.ReadInt32();
+				DailySweepTimes = p1.ReadInt32();
 				break;
 			case 26u:
-				CopyInfos_.AddEntriesFrom(_1, _repeated_CopyInfos_codec);
+				CopyInfos_.AddEntriesFrom(p1, _repeated_CopyInfos_codec);
 				break;
 			}
 		}

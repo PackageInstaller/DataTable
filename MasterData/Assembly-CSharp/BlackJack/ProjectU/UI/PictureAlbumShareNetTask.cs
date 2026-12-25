@@ -7,9 +7,9 @@ public class PictureAlbumShareNetTask : NetWorkTaskBase
 {
 	private int m_id;
 
-	public PictureAlbumShareNetTask(int _1)
+	public PictureAlbumShareNetTask(int p1)
 	{
-		m_id = _1;
+		m_id = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -27,9 +27,9 @@ public class PictureAlbumShareNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnItemUserAck(int _1)
+	protected void OnItemUserAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

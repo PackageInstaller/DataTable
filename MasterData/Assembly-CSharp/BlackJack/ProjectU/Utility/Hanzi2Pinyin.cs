@@ -94,7 +94,7 @@ public class Hanzi2Pinyin
 		"Zou", "Zu", "Zuan", "Zui", "Zun", "Zuo"
 	};
 
-	public static string Convert(string _1)
+	public static string Convert(string p1)
 	{
 		try
 		{
@@ -102,7 +102,7 @@ public class Hanzi2Pinyin
 			StringBuilder stringBuilder = new StringBuilder();
 			byte[] array = new byte[2];
 			int num = 0;
-			char[] array2 = _1.ToCharArray();
+			char[] array2 = p1.ToCharArray();
 			for (int i = 0; i < array2.Length; i++)
 			{
 				if (regex.IsMatch(array2[i].ToString()))
@@ -138,7 +138,7 @@ public class Hanzi2Pinyin
 		catch (Exception ex)
 		{
 			Debug.LogError(ex);
-			return _1;
+			return p1;
 		}
 	}
 }

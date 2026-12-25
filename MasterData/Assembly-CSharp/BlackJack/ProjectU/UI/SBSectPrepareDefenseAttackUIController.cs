@@ -121,7 +121,7 @@ public class SBSectPrepareDefenseAttackUIController : UIControllerBase
 		m_giveUpBtn.AddClickListener(OnGiveUpBtnClick);
 		m_explainBtn.AddClickListener(OnExplainBtnClick);
 		m_simulationBtn.AddClickListener(OnSimulationClick);
-		m_simulationBtn.SetActiveSafely(_1: false);
+		m_simulationBtn.SetActiveSafely(p2: false);
 	}
 
 	private void InitMap()
@@ -129,7 +129,7 @@ public class SBSectPrepareDefenseAttackUIController : UIControllerBase
 		if (!(m_mapUICtrl != null))
 		{
 			ConfigDataSelfBuildSectSeasonInfo curSeasonConfig = SBSectHomeUIUtil.GetCurSeasonConfig();
-			m_mapUICtrl = UIUtility.AttachPrefabCtrl<SBSectMountainMapUIController>(curSeasonConfig.MapPath, m_mapDummy, _1: true);
+			m_mapUICtrl = UIUtility.AttachPrefabCtrl<SBSectMountainMapUIController>(curSeasonConfig.MapPath, m_mapDummy, p3: true);
 			m_mapUICtrl.ActionOnMountainGateClick = OnCityGateClick;
 		}
 	}
@@ -139,149 +139,149 @@ public class SBSectPrepareDefenseAttackUIController : UIControllerBase
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (!m_isDefenseMode && m_challengeInfo != null && m_challengeInfo.Status == SBSectChallengeStatus.Challenging && m_challengeInfo.StatusTimeoutTime > currServerTime)
 		{
-			string text = UIUtility.TimeSpanToStringHMS(m_challengeInfo.StatusTimeoutTime - currServerTime);
-			m_attackTimeOutText.SetTextSafely(text);
+			string p = UIUtility.TimeSpanToStringHMS(m_challengeInfo.StatusTimeoutTime - currServerTime);
+			m_attackTimeOutText.SetTextSafely(p);
 		}
 	}
 
-	public void ShowDefenseViewInfo(Dictionary<int, SBSectCityDefenceInfo> _1, int _1 = 1, bool _1 = false, Action _1 = null)
+	public void ShowDefenseViewInfo(Dictionary<int, SBSectCityDefenceInfo> p1, int p2 = 1, bool p3 = false, Action p4 = null)
 	{
 		m_isDefenseMode = true;
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("cityDefenseInfos == null");
 			return;
 		}
-		if (!_1.ContainsKey(_1))
+		if (!p1.ContainsKey(p2))
 		{
-			_1 = _1.FirstOrDefault().Key;
-			Debug.LogError("Reset defaultSelectCityId:" + _1);
+			p2 = p1.FirstOrDefault().Key;
+			Debug.LogError("Reset defaultSelectCityId:" + p2);
 		}
-		m_cityDefenseInfos = _1;
-		SelectCity = _1.get_Item(_1);
-		UpdateDefenseView(_1, _1);
-		m_mapUICtrl.UpdateMountainGateInfos4DefenseMode(_1, _1, _1);
-		m_attackProgressUICtrl.SetActiveSafely(_1: false);
-		bool flag = _1.ContainsKey(1) && _1.get_Item(1).Deployed;
-		m_simulationBtn.SetActiveSafely(flag);
-		m_modeSwitchState.SetToUIStateExtra("Arrangement", _1);
-		m_mainState.SetToUIStateExtra("Show", _1, _1: true, delegate
+		m_cityDefenseInfos = p1;
+		SelectCity = p1.get_Item(p2);
+		UpdateDefenseView(p1, p2);
+		m_mapUICtrl.UpdateMountainGateInfos4DefenseMode(p1, p2, p3);
+		m_attackProgressUICtrl.SetActiveSafely(p2: false);
+		bool p5 = p1.ContainsKey(1) && p1.get_Item(1).Deployed;
+		m_simulationBtn.SetActiveSafely(p5);
+		m_modeSwitchState.SetToUIStateExtra("Arrangement", p3);
+		m_mainState.SetToUIStateExtra("Show", p3, p3: true, (bool flag) =>
 		{
 			m_gateSwitchState.SetToUIStateExtra("Change");
-			if (_1 != null)
+			if (p4 != null)
 			{
-				_1();
+				p4();
 			}
 		});
 	}
 
-	public void ShowAttackViewUI(SBSectChallengeInfo _1, SBSectMatchUserSummary _1, int _1 = 1, bool _1 = false, Action _1 = null)
+	public void ShowAttackViewUI(SBSectChallengeInfo p1, SBSectMatchUserSummary p2, int p3 = 1, bool p4 = false, Action p5 = null)
 	{
 		m_isDefenseMode = false;
-		if (_1 == null || _1.CityChallengeInfos == null)
+		if (p1 == null || p1.CityChallengeInfos == null)
 		{
 			Debug.LogError("challengeInfo == null");
 			return;
 		}
-		if (!_1.DefenderInfo.CityDefenceInfos.ContainsKey(_1))
+		if (!p1.DefenderInfo.CityDefenceInfos.ContainsKey(p3))
 		{
-			Debug.LogWarning("Reset defaultSelectCityId:" + _1);
+			Debug.LogWarning("Reset defaultSelectCityId:" + p3);
 			return;
 		}
-		if (_1.CityChallengeInfos.ContainsKey(_1) && _1.CityChallengeInfos.get_Item(_1).Status == SBSectCityChallengeStatus.Win)
+		if (p1.CityChallengeInfos.ContainsKey(p3) && p1.CityChallengeInfos.get_Item(p3).Status == SBSectCityChallengeStatus.Win)
 		{
-			_1 = 1;
+			p3 = 1;
 		}
-		m_challengeInfo = _1;
-		m_mapUICtrl.UpdateMountainGateInfos4AttackMode(_1.DefenderInfo.CityDefenceInfos, _1.CityChallengeInfos, _1, _1, _1);
-		m_attackProgressUICtrl.SetActiveSafely(_1: true);
-		m_simulationBtn.SetActiveSafely(_1: false);
-		UpdateAttackView(_1, _1);
+		m_challengeInfo = p1;
+		m_mapUICtrl.UpdateMountainGateInfos4AttackMode(p1.DefenderInfo.CityDefenceInfos, p1.CityChallengeInfos, p3, p2, p4);
+		m_attackProgressUICtrl.SetActiveSafely(p2: true);
+		m_simulationBtn.SetActiveSafely(p2: false);
+		UpdateAttackView(p1, p3);
 		m_attackProgressUICtrl.UpdateProgress(m_challengeInfo);
-		SelectCity = _1.DefenderInfo.CityDefenceInfos.get_Item(_1);
-		m_modeSwitchState.SetToUIStateExtra("Discuss", _1);
-		m_mainState.SetToUIStateExtra("Show", _1, _1: true, delegate
+		SelectCity = p1.DefenderInfo.CityDefenceInfos.get_Item(p3);
+		m_modeSwitchState.SetToUIStateExtra("Discuss", p4);
+		m_mainState.SetToUIStateExtra("Show", p4, p3: true, (bool flag) =>
 		{
 			m_gateSwitchState.SetToUIStateExtra((SelectCity.Id == 1) ? "MainHallChange" : "Change");
-			if (_1 != null)
+			if (p5 != null)
 			{
-				_1();
+				p5();
 			}
 		});
 	}
 
-	public void UpdateDefenderUI(SBSectMatchUserSummary _1)
+	public void UpdateDefenderUI(SBSectMatchUserSummary p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_defenderUICtrl.SetActiveSafely(_1: false);
+			m_defenderUICtrl.SetActiveSafely(p2: false);
 			return;
 		}
-		m_defenderUICtrl.SetActiveSafely(_1: true);
-		m_defenderUICtrl.UpdateDefenderUI(_1, _1: true);
+		m_defenderUICtrl.SetActiveSafely(p2: true);
+		m_defenderUICtrl.UpdateDefenderUI(p1, p2: true);
 	}
 
-	public void CloseUI(bool _1 = false, Action _1 = null)
+	public void CloseUI(bool p1 = false, Action p2 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p1, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	private void OnCityGateClick(int _1)
+	private void OnCityGateClick(int p1)
 	{
 		if (ActionOnSwithSelectGate != null)
 		{
-			ActionOnSwithSelectGate(_1);
+			ActionOnSwithSelectGate(p1);
 		}
 	}
 
-	private void UpdateDefenseView(Dictionary<int, SBSectCityDefenceInfo> _1, int _1)
+	private void UpdateDefenseView(Dictionary<int, SBSectCityDefenceInfo> p1, int p2)
 	{
-		if (!_1.TryGetValue(_1, out var _))
+		if (!p1.TryGetValue(p2, out var _))
 		{
-			Debug.LogError("cityDefenseInfos not contain: " + _1);
+			Debug.LogError("cityDefenseInfos not contain: " + p2);
 			return;
 		}
-		ConfigDataSelfBuildSectCityInfo configDataSelfBuildSectCityInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectCityInfo(_1);
+		ConfigDataSelfBuildSectCityInfo configDataSelfBuildSectCityInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectCityInfo(p2);
 		m_gateName.SetTextSafely(configDataSelfBuildSectCityInfo.Name);
 		m_mainGateName.SetTextSafely(configDataSelfBuildSectCityInfo.Name);
-		m_enterAttackBtn.SetActiveSafely(_1: false);
-		m_enterDeployBtn.SetActiveSafely(_1: true);
-		m_copyBtn.SetActiveSafely(_1: true);
-		m_pasteBtn.SetActiveSafely(_1: true);
-		m_attackAchieveCtrl.SetActiveSafely(_1: false);
-		UpdateCommonInfo(_1, _1);
+		m_enterAttackBtn.SetActiveSafely(p2: false);
+		m_enterDeployBtn.SetActiveSafely(p2: true);
+		m_copyBtn.SetActiveSafely(p2: true);
+		m_pasteBtn.SetActiveSafely(p2: true);
+		m_attackAchieveCtrl.SetActiveSafely(p2: false);
+		UpdateCommonInfo(p1, p2);
 	}
 
-	private void UpdateAttackView(SBSectChallengeInfo _1, int _1)
+	private void UpdateAttackView(SBSectChallengeInfo p1, int p2)
 	{
-		if (!_1.DefenderInfo.CityDefenceInfos.TryGetValue(_1, out var value))
+		if (!p1.DefenderInfo.CityDefenceInfos.TryGetValue(p2, out var value))
 		{
-			Debug.LogError("challengeInfo.DefenderInfo.CityDefenceInfos not contain: " + _1);
+			Debug.LogError("challengeInfo.DefenderInfo.CityDefenceInfos not contain: " + p2);
 			return;
 		}
-		ConfigDataSelfBuildSectCityInfo configDataSelfBuildSectCityInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectCityInfo(_1);
+		ConfigDataSelfBuildSectCityInfo configDataSelfBuildSectCityInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectCityInfo(p2);
 		m_gateName.SetTextSafely(configDataSelfBuildSectCityInfo.Name);
 		m_mainGateName.SetTextSafely(configDataSelfBuildSectCityInfo.Name);
-		m_enterDeployBtn.SetActiveSafely(_1: false);
-		m_copyBtn.SetActiveSafely(_1: false);
-		m_pasteBtn.SetActiveSafely(_1: false);
-		m_enterAttackBtn.SetActiveSafely(_1: true);
-		if (_1 == 1)
+		m_enterDeployBtn.SetActiveSafely(p2: false);
+		m_copyBtn.SetActiveSafely(p2: false);
+		m_pasteBtn.SetActiveSafely(p2: false);
+		m_enterAttackBtn.SetActiveSafely(p2: true);
+		if (p2 == 1)
 		{
-			m_attackAchieveCtrl.SetActiveSafely(_1: true);
+			m_attackAchieveCtrl.SetActiveSafely(p2: true);
 			m_attackAchieveCtrl.UpdateExtraAchievement(value);
 		}
 		else
 		{
-			m_attackAchieveCtrl.SetActiveSafely(_1: false);
+			m_attackAchieveCtrl.SetActiveSafely(p2: false);
 		}
-		Dictionary<int, SBSectCityDefenceInfo> dictionary = new Dictionary<int, SBSectCityDefenceInfo>(_1.DefenderInfo.CityDefenceInfos);
+		Dictionary<int, SBSectCityDefenceInfo> dictionary = new Dictionary<int, SBSectCityDefenceInfo>(p1.DefenderInfo.CityDefenceInfos);
 		foreach (int key in dictionary.Keys)
 		{
 			if (m_challengeInfo.CityChallengeInfos.ContainsKey(key) && m_challengeInfo.CityChallengeInfos.get_Item(key).Status == SBSectCityChallengeStatus.Win)
@@ -290,17 +290,17 @@ public class SBSectPrepareDefenseAttackUIController : UIControllerBase
 			}
 			dictionary.get_Item(key).Deployed = true;
 		}
-		int num = ((_1.DefenderSummaryInfo == null) ? GameStaticVar.gamePlayer._0024uiD() : _1.DefenderSummaryInfo.Level);
-		foreach (KeyValuePair<int, SBSectCityDefenceInfo> cityDefenceInfo in _1.DefenderInfo.CityDefenceInfos)
+		int p3 = ((p1.DefenderSummaryInfo == null) ? GameStaticVar.gamePlayer._0024wjD() : p1.DefenderSummaryInfo.Level);
+		foreach (KeyValuePair<int, SBSectCityDefenceInfo> cityDefenceInfo in p1.DefenderInfo.CityDefenceInfos)
 		{
-			cityDefenceInfo.Value.TotalPower = _1.DefenderInfo._0024Tlb(cityDefenceInfo.Key, num);
+			cityDefenceInfo.Value.TotalPower = p1.DefenderInfo._0024ZLb(cityDefenceInfo.Key, p3);
 		}
-		UpdateCommonInfo(_1.DefenderInfo.CityDefenceInfos, _1);
+		UpdateCommonInfo(p1.DefenderInfo.CityDefenceInfos, p2);
 	}
 
-	private void UpdateCommonInfo(Dictionary<int, SBSectCityDefenceInfo> _1, int _1)
+	private void UpdateCommonInfo(Dictionary<int, SBSectCityDefenceInfo> p1, int p2)
 	{
-		m_sbSectAttackDefenseCommonInfoUICtrl.UpdateCommonInfo(m_isDefenseMode, _1, _1);
+		m_sbSectAttackDefenseCommonInfoUICtrl.UpdateCommonInfo(m_isDefenseMode, p1, p2);
 	}
 
 	private void OnEnterDeployBtnClick()
@@ -335,9 +335,9 @@ public class SBSectPrepareDefenseAttackUIController : UIControllerBase
 			return;
 		}
 		SBSectDefenseExportNetTask sBSectDefenseExportNetTask = new SBSectDefenseExportNetTask(SelectCity.Id);
-		sBSectDefenseExportNetTask.EventOnStop += (Task task) =>
+		sBSectDefenseExportNetTask.EventOnStop += (Task p1) =>
 		{
-			SBSectDefenseExportNetTask sBSectDefenseExportNetTask2 = task as SBSectDefenseExportNetTask;
+			SBSectDefenseExportNetTask sBSectDefenseExportNetTask2 = p1 as SBSectDefenseExportNetTask;
 			if (sBSectDefenseExportNetTask2 == null || sBSectDefenseExportNetTask2.Result != 0)
 			{
 				TipWindowUITask.ShowTipWindow(sBSectDefenseExportNetTask2?.Result ?? (-99), TipWindowUITask.TipType.Normal);
@@ -348,7 +348,7 @@ public class SBSectPrepareDefenseAttackUIController : UIControllerBase
 			}
 			else
 			{
-				SBSectDefenseArrayShareUITask.StartUITask(_1: true, SelectCity.Id, SelectCity.Level, sBSectDefenseExportNetTask2.StringKey);
+				SBSectDefenseArrayShareUITask.StartUITask(p1: true, SelectCity.Id, SelectCity.Level, sBSectDefenseExportNetTask2.StringKey);
 			}
 		};
 		sBSectDefenseExportNetTask.Start();
@@ -356,7 +356,7 @@ public class SBSectPrepareDefenseAttackUIController : UIControllerBase
 
 	private void OnPasteBtnClick()
 	{
-		SBSectDefenseArrayShareUITask.StartUITask(_1: false, SelectCity.Id, SelectCity.Level);
+		SBSectDefenseArrayShareUITask.StartUITask(p1: false, SelectCity.Id, SelectCity.Level);
 	}
 
 	private void OnGateStrategyBtnClick()

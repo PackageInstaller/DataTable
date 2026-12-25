@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class MomentOfAssistDelegateMission : GuildMomentInfo
 {
 	[CompilerGenerated]
-	private int _0024oHA;
+	private int _0024giA;
 
 	[CompilerGenerated]
-	private bool _0024OHA;
+	private bool _0024GiA;
 
 	public List<string> AssistMembers = new List<string>();
 
@@ -18,12 +18,12 @@ public class MomentOfAssistDelegateMission : GuildMomentInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024oHA;
+			return _0024giA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oHA = value;
+			_0024giA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class MomentOfAssistDelegateMission : GuildMomentInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OHA;
+			return _0024GiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OHA = value;
+			_0024GiA = value;
 		}
 	}
 }

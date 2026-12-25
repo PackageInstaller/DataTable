@@ -80,14 +80,14 @@ public sealed class ConfigDataGuildBattlePveLevelGroupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGuildBattlePveLevelGroupInfo(ConfigDataGuildBattlePveLevelGroupInfo _1)
+	public ConfigDataGuildBattlePveLevelGroupInfo(ConfigDataGuildBattlePveLevelGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LibraryID_ = _1.LibraryID_;
-		LevelList_ = _1.LevelList_.Clone();
-		PveHeroRandomList_ = _1.PveHeroRandomList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LibraryID_ = p1.LibraryID_;
+		LevelList_ = p1.LevelList_.Clone();
+		PveHeroRandomList_ = p1.PveHeroRandomList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class ConfigDataGuildBattlePveLevelGroupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGuildBattlePveLevelGroupInfo);
+		return Equals(p1 as ConfigDataGuildBattlePveLevelGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGuildBattlePveLevelGroupInfo _1)
+	public bool Equals(ConfigDataGuildBattlePveLevelGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (LibraryID != _1.LibraryID)
+		if (LibraryID != p1.LibraryID)
 		{
 			return false;
 		}
-		if (!LevelList_.Equals(_1.LevelList_))
+		if (!LevelList_.Equals(p1.LevelList_))
 		{
 			return false;
 		}
-		if (!PveHeroRandomList_.Equals(_1.PveHeroRandomList_))
+		if (!PveHeroRandomList_.Equals(p1.PveHeroRandomList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class ConfigDataGuildBattlePveLevelGroupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LibraryID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LibraryID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LibraryID);
 		}
-		LevelList_.WriteTo(_1, _repeated_LevelList_codec);
-		PveHeroRandomList_.WriteTo(_1, _repeated_PveHeroRandomList_codec);
+		LevelList_.WriteTo(p1, _repeated_LevelList_codec);
+		PveHeroRandomList_.WriteTo(p1, _repeated_PveHeroRandomList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,24 +202,24 @@ public sealed class ConfigDataGuildBattlePveLevelGroupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGuildBattlePveLevelGroupInfo _1)
+	public void MergeFrom(ConfigDataGuildBattlePveLevelGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.LibraryID != 0)
+		if (p1.LibraryID != 0)
 		{
-			LibraryID = _1.LibraryID;
+			LibraryID = p1.LibraryID;
 		}
 		if (LevelList_ == CommonFields.DefaultLevel2IDs)
 		{
 			LevelList_ = CommonFields.TempLevel2IDs;
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 			if (LevelList_.Count != 0)
 			{
 				CommonFields.TempLevel2IDs = new RepeatedField<Level2ID>();
@@ -231,12 +231,12 @@ public sealed class ConfigDataGuildBattlePveLevelGroupInfo : IMessage<ConfigData
 		}
 		else
 		{
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 		}
 		if (PveHeroRandomList_ == CommonFields.DefaultInts)
 		{
 			PveHeroRandomList_ = CommonFields.TempInts;
-			PveHeroRandomList_.Add(_1.PveHeroRandomList_);
+			PveHeroRandomList_.Add(p1.PveHeroRandomList_);
 			if (PveHeroRandomList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -248,33 +248,33 @@ public sealed class ConfigDataGuildBattlePveLevelGroupInfo : IMessage<ConfigData
 		}
 		else
 		{
-			PveHeroRandomList_.Add(_1.PveHeroRandomList_);
+			PveHeroRandomList_.Add(p1.PveHeroRandomList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				LibraryID = _1.ReadInt32();
+				LibraryID = p1.ReadInt32();
 				break;
 			case 34u:
 				if (LevelList_ == CommonFields.DefaultLevel2IDs)
 				{
 					LevelList_ = CommonFields.TempLevel2IDs;
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 					if (LevelList_.Count != 0)
 					{
 						CommonFields.TempLevel2IDs = new RepeatedField<Level2ID>();
@@ -286,7 +286,7 @@ public sealed class ConfigDataGuildBattlePveLevelGroupInfo : IMessage<ConfigData
 				}
 				else
 				{
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 				}
 				break;
 			case 40u:
@@ -294,7 +294,7 @@ public sealed class ConfigDataGuildBattlePveLevelGroupInfo : IMessage<ConfigData
 				if (PveHeroRandomList_ == CommonFields.DefaultInts)
 				{
 					PveHeroRandomList_ = CommonFields.TempInts;
-					PveHeroRandomList_.AddEntriesFrom(_1, _repeated_PveHeroRandomList_codec);
+					PveHeroRandomList_.AddEntriesFrom(p1, _repeated_PveHeroRandomList_codec);
 					if (PveHeroRandomList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -306,7 +306,7 @@ public sealed class ConfigDataGuildBattlePveLevelGroupInfo : IMessage<ConfigData
 				}
 				else
 				{
-					PveHeroRandomList_.AddEntriesFrom(_1, _repeated_PveHeroRandomList_codec);
+					PveHeroRandomList_.AddEntriesFrom(p1, _repeated_PveHeroRandomList_codec);
 				}
 				break;
 			}

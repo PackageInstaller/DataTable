@@ -190,7 +190,7 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitInfo : IMessage<ConfigDataD
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDivineWeaponEnhanceUnitInfo()
@@ -198,20 +198,20 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitInfo : IMessage<ConfigDataD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDivineWeaponEnhanceUnitInfo(ConfigDataDivineWeaponEnhanceUnitInfo _1)
+	public ConfigDataDivineWeaponEnhanceUnitInfo(ConfigDataDivineWeaponEnhanceUnitInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnitType_ = _1.UnitType_;
-		UnlockConditions_ = _1.UnlockConditions_.Clone();
-		SlotType_ = _1.SlotType_;
-		Index_ = _1.Index_;
-		SlotRecommend1_ = _1.SlotRecommend1_;
-		SlotRecommend2_ = _1.SlotRecommend2_;
-		SlotRecommend3_ = _1.SlotRecommend3_;
-		SlotRecommend4_ = _1.SlotRecommend4_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnitType_ = p1.UnitType_;
+		UnlockConditions_ = p1.UnlockConditions_.Clone();
+		SlotType_ = p1.SlotType_;
+		Index_ = p1.Index_;
+		SlotRecommend1_ = p1.SlotRecommend1_;
+		SlotRecommend2_ = p1.SlotRecommend2_;
+		SlotRecommend3_ = p1.SlotRecommend3_;
+		SlotRecommend4_ = p1.SlotRecommend4_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -221,63 +221,63 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitInfo : IMessage<ConfigDataD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDivineWeaponEnhanceUnitInfo);
+		return Equals(p1 as ConfigDataDivineWeaponEnhanceUnitInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDivineWeaponEnhanceUnitInfo _1)
+	public bool Equals(ConfigDataDivineWeaponEnhanceUnitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UnitType != _1.UnitType)
+		if (UnitType != p1.UnitType)
 		{
 			return false;
 		}
-		if (!UnlockConditions_.Equals(_1.UnlockConditions_))
+		if (!UnlockConditions_.Equals(p1.UnlockConditions_))
 		{
 			return false;
 		}
-		if (SlotType != _1.SlotType)
+		if (SlotType != p1.SlotType)
 		{
 			return false;
 		}
-		if (Index != _1.Index)
+		if (Index != p1.Index)
 		{
 			return false;
 		}
-		if (SlotRecommend1 != _1.SlotRecommend1)
+		if (SlotRecommend1 != p1.SlotRecommend1)
 		{
 			return false;
 		}
-		if (SlotRecommend2 != _1.SlotRecommend2)
+		if (SlotRecommend2 != p1.SlotRecommend2)
 		{
 			return false;
 		}
-		if (SlotRecommend3 != _1.SlotRecommend3)
+		if (SlotRecommend3 != p1.SlotRecommend3)
 		{
 			return false;
 		}
-		if (SlotRecommend4 != _1.SlotRecommend4)
+		if (SlotRecommend4 != p1.SlotRecommend4)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -335,57 +335,57 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitInfo : IMessage<ConfigDataD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UnitType != DivineWeaponEnhanceUnitType.DivineWeaponEnhanceUnitType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)UnitType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)UnitType);
 		}
-		UnlockConditions_.WriteTo(_1, _repeated_UnlockConditions_codec);
+		UnlockConditions_.WriteTo(p1, _repeated_UnlockConditions_codec);
 		if (SlotType != StarCrystalSlotType.StarCrystalSlotType_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)SlotType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)SlotType);
 		}
 		if (Index != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Index);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Index);
 		}
 		if (SlotRecommend1 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(SlotRecommend1);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(SlotRecommend1);
 		}
 		if (SlotRecommend2 != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SlotRecommend2);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SlotRecommend2);
 		}
 		if (SlotRecommend3 != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SlotRecommend3);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SlotRecommend3);
 		}
 		if (SlotRecommend4 != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(SlotRecommend4);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(SlotRecommend4);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -438,24 +438,24 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitInfo : IMessage<ConfigDataD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDivineWeaponEnhanceUnitInfo _1)
+	public void MergeFrom(ConfigDataDivineWeaponEnhanceUnitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.UnitType != DivineWeaponEnhanceUnitType.DivineWeaponEnhanceUnitType_Unknow)
+		if (p1.UnitType != DivineWeaponEnhanceUnitType.DivineWeaponEnhanceUnitType_Unknow)
 		{
-			UnitType = _1.UnitType;
+			UnitType = p1.UnitType;
 		}
 		if (UnlockConditions_ == CommonFields.DefaultDivineWeaponEnhanceUnitUnlockConds)
 		{
 			UnlockConditions_ = CommonFields.TempDivineWeaponEnhanceUnitUnlockConds;
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 			if (UnlockConditions_.Count != 0)
 			{
 				CommonFields.TempDivineWeaponEnhanceUnitUnlockConds = new RepeatedField<DivineWeaponEnhanceUnitUnlockCond>();
@@ -467,61 +467,61 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitInfo : IMessage<ConfigDataD
 		}
 		else
 		{
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 		}
-		if (_1.SlotType != StarCrystalSlotType.StarCrystalSlotType_None)
+		if (p1.SlotType != StarCrystalSlotType.StarCrystalSlotType_None)
 		{
-			SlotType = _1.SlotType;
+			SlotType = p1.SlotType;
 		}
-		if (_1.Index != 0)
+		if (p1.Index != 0)
 		{
-			Index = _1.Index;
+			Index = p1.Index;
 		}
-		if (_1.SlotRecommend1 != 0)
+		if (p1.SlotRecommend1 != 0)
 		{
-			SlotRecommend1 = _1.SlotRecommend1;
+			SlotRecommend1 = p1.SlotRecommend1;
 		}
-		if (_1.SlotRecommend2 != 0)
+		if (p1.SlotRecommend2 != 0)
 		{
-			SlotRecommend2 = _1.SlotRecommend2;
+			SlotRecommend2 = p1.SlotRecommend2;
 		}
-		if (_1.SlotRecommend3 != 0)
+		if (p1.SlotRecommend3 != 0)
 		{
-			SlotRecommend3 = _1.SlotRecommend3;
+			SlotRecommend3 = p1.SlotRecommend3;
 		}
-		if (_1.SlotRecommend4 != 0)
+		if (p1.SlotRecommend4 != 0)
 		{
-			SlotRecommend4 = _1.SlotRecommend4;
+			SlotRecommend4 = p1.SlotRecommend4;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UnitType_ = (DivineWeaponEnhanceUnitType)_1.ReadEnum();
+				UnitType_ = (DivineWeaponEnhanceUnitType)p1.ReadEnum();
 				break;
 			case 34u:
 				if (UnlockConditions_ == CommonFields.DefaultDivineWeaponEnhanceUnitUnlockConds)
 				{
 					UnlockConditions_ = CommonFields.TempDivineWeaponEnhanceUnitUnlockConds;
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 					if (UnlockConditions_.Count != 0)
 					{
 						CommonFields.TempDivineWeaponEnhanceUnitUnlockConds = new RepeatedField<DivineWeaponEnhanceUnitUnlockCond>();
@@ -533,29 +533,29 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitInfo : IMessage<ConfigDataD
 				}
 				else
 				{
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 				}
 				break;
 			case 40u:
-				SlotType_ = (StarCrystalSlotType)_1.ReadEnum();
+				SlotType_ = (StarCrystalSlotType)p1.ReadEnum();
 				break;
 			case 48u:
-				Index = _1.ReadInt32();
+				Index = p1.ReadInt32();
 				break;
 			case 56u:
-				SlotRecommend1 = _1.ReadInt32();
+				SlotRecommend1 = p1.ReadInt32();
 				break;
 			case 64u:
-				SlotRecommend2 = _1.ReadInt32();
+				SlotRecommend2 = p1.ReadInt32();
 				break;
 			case 72u:
-				SlotRecommend3 = _1.ReadInt32();
+				SlotRecommend3 = p1.ReadInt32();
 				break;
 			case 80u:
-				SlotRecommend4 = _1.ReadInt32();
+				SlotRecommend4 = p1.ReadInt32();
 				break;
 			case 90u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

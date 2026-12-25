@@ -156,41 +156,41 @@ public class CampCharacter
 
 	public ProjectUPlayerContext PlayerContext => GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 
-	public void SetParent(CharacterSlotSetting _1)
+	public void SetParent(CharacterSlotSetting p1)
 	{
-		m_chrParent = _1;
+		m_chrParent = p1;
 	}
 
-	protected virtual int GetReplaceCharID(ConfigDataCharacterInCamp _1)
+	protected virtual int GetReplaceCharID(ConfigDataCharacterInCamp p1)
 	{
 		CharacterSlotParamSetting component = m_chrParent.GetComponent<CharacterSlotParamSetting>();
-		if (component != null && _1 != null)
+		if (component != null && p1 != null)
 		{
-			return component.GetReplaceCharID(_1.CharacterID);
+			return component.GetReplaceCharID(p1.CharacterID);
 		}
 		return 0;
 	}
 
-	public virtual bool CreateCharacter(ConfigDataCharacterRefreshInCamp _1, ConfigDataCharacterInCamp _1, bool _1)
+	public virtual bool CreateCharacter(ConfigDataCharacterRefreshInCamp p1, ConfigDataCharacterInCamp p2, bool p3)
 	{
-		ConfRefresh = _1;
+		ConfRefresh = p1;
 		if (ChrObj != null)
 		{
-			if (Conf == _1)
+			if (Conf == p2)
 			{
 				return true;
 			}
 			Destroy();
 		}
-		Conf = _1;
+		Conf = p2;
 		m_PopDlgMsg.Clear();
 		m_RandomPopDlgMsg.Clear();
 		m_RandomPopDlgMsg.AddRange(Conf.DefRandomDialogueID);
-		int replaceCharID = GetReplaceCharID(_1);
-		mChrID = ((replaceCharID > 0) ? replaceCharID : _1.CharacterID);
-		m_isInDoorCamp = _1;
+		int replaceCharID = GetReplaceCharID(p2);
+		mChrID = ((replaceCharID > 0) ? replaceCharID : p2.CharacterID);
+		m_isInDoorCamp = p3;
 		mCurSkinID = PlayerContext.GetSkinId(mChrID);
-		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(CharacterID, mCurSkinID, m_chrParent.transform, _1: true, _1);
+		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(CharacterID, mCurSkinID, m_chrParent.transform, p4: true, p3);
 		ChrObj = transform.gameObject.GetOrAddComponent<NormalSceneActor>();
 		ChrObj.Initialize(mChrID, PlayerContext.GetWeaponGrade(mChrID), mCurSkinID);
 		transform.localPosition = Vector3.zero;
@@ -202,13 +202,13 @@ public class CampCharacter
 		return ChrObj != null;
 	}
 
-	public bool CreateCharacterByID(int _1, bool _1)
+	public bool CreateCharacterByID(int p1, bool p2)
 	{
-		int num = _1;
+		int num = p1;
 		CharacterSlotParamSetting component = m_chrParent.GetComponent<CharacterSlotParamSetting>();
 		if (component != null)
 		{
-			num = component.GetReplaceCharID(_1);
+			num = component.GetReplaceCharID(p1);
 		}
 		if (ChrObj != null)
 		{
@@ -218,10 +218,10 @@ public class CampCharacter
 			}
 			Destroy();
 		}
-		m_isInDoorCamp = _1;
+		m_isInDoorCamp = p2;
 		mChrID = num;
 		mCurSkinID = PlayerContext.GetSkinId(CharacterID);
-		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(CharacterID, mCurSkinID, m_chrParent.transform, _1: true, _1);
+		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(CharacterID, mCurSkinID, m_chrParent.transform, p4: true, p2);
 		ChrObj = transform.gameObject.GetOrAddComponent<NormalSceneActor>();
 		ChrObj.Initialize(mChrID, PlayerContext.GetWeaponGrade(mChrID), mCurSkinID);
 		transform.localPosition = Vector3.zero;
@@ -237,7 +237,7 @@ public class CampCharacter
 	{
 		DestroyChrObj();
 		mCurSkinID = PlayerContext.GetSkinId(CharacterID);
-		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(CharacterID, mCurSkinID, m_chrParent.transform, _1: true, m_isInDoorCamp);
+		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(CharacterID, mCurSkinID, m_chrParent.transform, p4: true, m_isInDoorCamp);
 		ChrObj = transform.gameObject.GetOrAddComponent<NormalSceneActor>();
 		ChrObj.Initialize(mChrID, PlayerContext.GetWeaponGrade(mChrID), mCurSkinID);
 		transform.localPosition = Vector3.zero;
@@ -251,7 +251,7 @@ public class CampCharacter
 			{
 				mCollider.enabled = true;
 			}
-			PlayAnimation(m_chrParent.StayAnimation, _1: false);
+			PlayAnimation(m_chrParent.StayAnimation, p2: false);
 		}
 	}
 
@@ -298,31 +298,31 @@ public class CampCharacter
 
 	private void SortDlgs()
 	{
-		m_PopDlgMsg.Sort((ConfigDataOperationInCamp configDataOperationInCamp2, ConfigDataOperationInCamp configDataOperationInCamp) =>
+		m_PopDlgMsg.Sort((ConfigDataOperationInCamp p1, ConfigDataOperationInCamp p2) =>
 		{
 			int num = 0;
 			int num2 = 0;
-			if ((int)configDataOperationInCamp.ShowType < DlgPriority.Length)
+			if ((int)p2.ShowType < DlgPriority.Length)
 			{
-				num = DlgPriority[(int)configDataOperationInCamp.ShowType];
+				num = DlgPriority[(int)p2.ShowType];
 			}
-			if ((int)configDataOperationInCamp2.ShowType < DlgPriority.Length)
+			if ((int)p1.ShowType < DlgPriority.Length)
 			{
-				num2 = DlgPriority[(int)configDataOperationInCamp2.ShowType];
+				num2 = DlgPriority[(int)p1.ShowType];
 			}
 			return num - num2;
 		});
-		m_availableOpes.Sort((ConfigDataOperationInCamp configDataOperationInCamp2, ConfigDataOperationInCamp configDataOperationInCamp) =>
+		m_availableOpes.Sort((ConfigDataOperationInCamp p1, ConfigDataOperationInCamp p2) =>
 		{
 			int num = 0;
 			int num2 = 0;
-			if ((int)configDataOperationInCamp.ShowType < DlgPriority.Length)
+			if ((int)p2.ShowType < DlgPriority.Length)
 			{
-				num = DlgPriority[(int)configDataOperationInCamp.ShowType];
+				num = DlgPriority[(int)p2.ShowType];
 			}
-			if ((int)configDataOperationInCamp2.ShowType < DlgPriority.Length)
+			if ((int)p1.ShowType < DlgPriority.Length)
 			{
-				num2 = DlgPriority[(int)configDataOperationInCamp2.ShowType];
+				num2 = DlgPriority[(int)p1.ShowType];
 			}
 			return num - num2;
 		});
@@ -354,7 +354,7 @@ public class CampCharacter
 				}
 				else
 				{
-					if (!PlayerContext.GamePlayer._0024WlD(Conf.ID, Conf.OperationIDs.get_Item(i), out var _))
+					if (!PlayerContext.GamePlayer._0024YmD(Conf.ID, Conf.OperationIDs.get_Item(i), out var _))
 					{
 						continue;
 					}
@@ -418,7 +418,7 @@ public class CampCharacter
 		return ChrObj.GetComponent<Animator>();
 	}
 
-	public float PlayAnimation(string _1, bool _1 = true)
+	public float PlayAnimation(string p1, bool p2 = true)
 	{
 		if (ChrObj == null)
 		{
@@ -430,65 +430,65 @@ public class CampCharacter
 		{
 			return 0f;
 		}
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			OnAnimationChange(DefaultAnimation);
 		}
 		else
 		{
-			OnAnimationChange(_1);
+			OnAnimationChange(p1);
 		}
-		if (_1)
+		if (p2)
 		{
-			if (string.IsNullOrEmpty(_1))
+			if (string.IsNullOrEmpty(p1))
 			{
 				animator.CrossFade(DefaultAnimation, 0.2f);
 			}
 			else
 			{
-				animator.CrossFade(_1, 0.2f);
+				animator.CrossFade(p1, 0.2f);
 			}
 			animator.Update(0f);
 			return animator.GetNextAnimatorStateInfo(0).length;
 		}
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			animator.Play(DefaultAnimation);
 		}
 		else
 		{
-			animator.Play(_1);
+			animator.Play(p1);
 		}
 		return animator.GetCurrentAnimatorStateInfo(0).length;
 	}
 
-	public void PlayMorphAnimation(string _1)
+	public void PlayMorphAnimation(string p1)
 	{
 		if (!(ChrObj == null))
 		{
 			ActorMorphAnimator componentInChildren = ChrObj.GetComponentInChildren<ActorMorphAnimator>();
 			if (!(componentInChildren == null))
 			{
-				componentInChildren.Play(_1, 0.2f);
+				componentInChildren.Play(p1, 0.2f);
 			}
 		}
 	}
 
-	public void SetAnimationStateParam(string _1)
+	public void SetAnimationStateParam(string p1)
 	{
 		if (!(ChrObj == null))
 		{
 			Animator component = ChrObj.GetComponent<Animator>();
 			if (!(component == null))
 			{
-				component.SetTrigger(_1);
+				component.SetTrigger(p1);
 			}
 		}
 	}
 
 	public virtual void OnInteraction()
 	{
-		if (!CampMapTask.Instance.CanInteractionWithScene(_1: true))
+		if (!CampMapTask.Instance.CanInteractionWithScene(p1: true))
 		{
 			return;
 		}
@@ -533,7 +533,7 @@ public class CampCharacter
 	{
 		if (m_hudUI != null && !m_chrParent.IsMoving)
 		{
-			m_hudUI.Show(_1: true);
+			m_hudUI.Show(p1: true);
 		}
 		if (mEffectObject != null)
 		{
@@ -542,25 +542,25 @@ public class CampCharacter
 		}
 	}
 
-	public void PlayEffect(ConfigDataCharacterEffectInfo _1, float _1)
+	public void PlayEffect(ConfigDataCharacterEffectInfo p1, float p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		StopEffect();
 		if (m_hudUI != null)
 		{
-			m_hudUI.Show(_1: false);
+			m_hudUI.Show(p1: false);
 		}
-		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(_1.ResPath);
+		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(p1.ResPath);
 		if (gameObject != null)
 		{
 			Transform transform = EZ_PoolManager.Spawn(gameObject.transform, Vector3.zero, Quaternion.identity);
 			Transform transform2 = null;
 			if (m_boneBinder != null)
 			{
-				transform2 = m_boneBinder._0024Jub(_1.CharacterSocketType);
+				transform2 = m_boneBinder._0024rUb(p1.CharacterSocketType);
 			}
 			if (transform2 == null)
 			{
@@ -570,18 +570,18 @@ public class CampCharacter
 			mEffectObject.SetParent(m_chrParent.gameObject);
 			transform.position = transform2.position;
 			transform.rotation = transform2.rotation;
-			mEffectElapseTime = _1;
+			mEffectElapseTime = p2;
 		}
 	}
 
-	public void OnSelectOpe(int _1)
+	public void OnSelectOpe(int p1)
 	{
-		if (_1 < 0 || m_availableOpes.Count <= _1)
+		if (p1 < 0 || m_availableOpes.Count <= p1)
 		{
 			return;
 		}
-		CampMapTask.Instance.LockInteraction(_1: true);
-		m_opeConf = m_availableOpes.get_Item(_1);
+		CampMapTask.Instance.LockInteraction(p1: true);
+		m_opeConf = m_availableOpes.get_Item(p1);
 		if (m_opeConf.ID == 10000014)
 		{
 			Singleton<SDKProxy>.Instance.Event(42);
@@ -608,15 +608,15 @@ public class CampCharacter
 		}
 	}
 
-	public virtual void OnDlgSelectRet(int _1)
+	public virtual void OnDlgSelectRet(int p1)
 	{
-		if (_1 >= 0)
+		if (p1 >= 0)
 		{
-			OnSelectOpe(_1);
+			OnSelectOpe(p1);
 		}
 	}
 
-	public virtual void StartOpeDialog(int _1)
+	public virtual void StartOpeDialog(int p1)
 	{
 		DialogUITask.StartDialogUITask(m_opeConf.DialogueID, DialogCallType.Normal, OnOperationEnd);
 	}
@@ -629,24 +629,24 @@ public class CampCharacter
 	{
 	}
 
-	public virtual void Show(bool _1)
+	public virtual void Show(bool p1)
 	{
 		if (ChrObj != null)
 		{
 			bool activeSelf = ChrObj.gameObject.activeSelf;
-			ChrObj.SetActiveSafely(_1);
-			if ((activeSelf != _1) & _1)
+			ChrObj.SetActiveSafely(p1);
+			if ((activeSelf != p1) & p1)
 			{
-				PlayAnimation(m_chrParent.StayAnimation, _1: false);
+				PlayAnimation(m_chrParent.StayAnimation, p2: false);
 			}
 			if (Hud != null)
 			{
-				Hud.SetActiveSafely(_1);
+				Hud.SetActiveSafely(p1);
 			}
 		}
 	}
 
-	public void PlayerTimelineAnimation(string _1)
+	public void PlayerTimelineAnimation(string p1)
 	{
 		if (!(ChrObj == null))
 		{
@@ -654,7 +654,7 @@ public class CampCharacter
 			Animator component = ChrObj.GetComponent<Animator>();
 			if (!(component == null))
 			{
-				component.CrossFade(_1, 0.2f);
+				component.CrossFade(p1, 0.2f);
 			}
 		}
 	}
@@ -667,14 +667,14 @@ public class CampCharacter
 		}
 	}
 
-	public void TriggerInteractAction(int _1 = 0)
+	public void TriggerInteractAction(int p1 = 0)
 	{
 		if (CurPlayingAction != null || Conf == null)
 		{
 			return;
 		}
 		ConfigDataInteractAction configDataInteractAction = null;
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			if (Conf.InteractAction.Count == 0)
 			{
@@ -697,7 +697,7 @@ public class CampCharacter
 		}
 		else
 		{
-			configDataInteractAction = ConfigDataLoader.Instance.GetConfigDataInteractAction(_1);
+			configDataInteractAction = ConfigDataLoader.Instance.GetConfigDataInteractAction(p1);
 		}
 		if (configDataInteractAction != null)
 		{
@@ -715,7 +715,7 @@ public class CampCharacter
 		}
 	}
 
-	public void OnAnimationChange(string _1)
+	public void OnAnimationChange(string p1)
 	{
 		ClearBinder();
 		if (m_chrParent == null || ChrObj.BoneBinder == null)
@@ -727,14 +727,14 @@ public class CampCharacter
 		{
 			return;
 		}
-		List<AnimationBinder> list = component.FindAnimationBinder(_1);
+		List<AnimationBinder> list = component.FindAnimationBinder(p1);
 		if (list == null)
 		{
 			return;
 		}
 		foreach (AnimationBinder item in list)
 		{
-			Transform transform = m_boneBinder._0024Jub(item.BindNode);
+			Transform transform = m_boneBinder._0024rUb(item.BindNode);
 			if (transform != null)
 			{
 				item.BindToTgt(transform);
@@ -772,7 +772,7 @@ public class CampCharacter
 		return Math.Max(num, CurPlayingAction.Time);
 	}
 
-	public virtual void Update(float _1)
+	public virtual void Update(float p1)
 	{
 		if (ChrObj != null && mCurSkinID != PlayerContext.GetSkinId(CharacterID))
 		{
@@ -780,7 +780,7 @@ public class CampCharacter
 		}
 		if (CurPlayingAction != null)
 		{
-			mCurPlayActionTime -= _1;
+			mCurPlayActionTime -= p1;
 			if (mCurPlayActionTime <= 0f)
 			{
 				CurPlayingAction = null;
@@ -789,7 +789,7 @@ public class CampCharacter
 		}
 		if (mEffectObject != null)
 		{
-			mEffectElapseTime -= _1;
+			mEffectElapseTime -= p1;
 			if (mEffectElapseTime <= 0f)
 			{
 				StopEffect();
@@ -797,7 +797,7 @@ public class CampCharacter
 		}
 	}
 
-	public virtual void LateUpdate(float _1)
+	public virtual void LateUpdate(float p1)
 	{
 	}
 
@@ -811,29 +811,29 @@ public class CampCharacter
 		}
 	}
 
-	protected virtual bool OnOperationSelectedEnd(int _1)
+	protected virtual bool OnOperationSelectedEnd(int p1)
 	{
 		if (CampMapTask.Instance != null)
 		{
-			CampMapTask.Instance.m_netTask.SendOpe(ConfRefresh.ID, Conf.ID, m_opeConf.ID, Math.Min(m_opeConf.FuncInfos.Count - 1, _1));
+			CampMapTask.Instance.m_netTask.SendOpe(ConfRefresh.ID, Conf.ID, m_opeConf.ID, Math.Min(m_opeConf.FuncInfos.Count - 1, p1));
 		}
 		return true;
 	}
 
-	protected void OnOperationEnd(int _1)
+	protected void OnOperationEnd(int p1)
 	{
 		if (CampMapTask.Instance != null)
 		{
-			CampMapTask.Instance.LockInteraction(_1: false);
-			if (_1 < 0)
+			CampMapTask.Instance.LockInteraction(p1: false);
+			if (p1 < 0)
 			{
-				_1 = 0;
+				p1 = 0;
 			}
-			Debug.Log("OnOperationEnd:" + _1);
+			Debug.Log("OnOperationEnd:" + p1);
 			bool flag = true;
 			if (m_opeConf != null && ConfRefresh != null)
 			{
-				flag = OnOperationSelectedEnd(_1);
+				flag = OnOperationSelectedEnd(p1);
 			}
 			if (flag)
 			{

@@ -11,8 +11,8 @@ public abstract class GamePlayerCompCommentBase : GamePlayerCompBase, IGamePlaye
 
 	protected ICommentDataContainerBase m_dcBase;
 
-	protected GamePlayerCompCommentBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompCommentBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -27,21 +27,21 @@ public abstract class GamePlayerCompCommentBase : GamePlayerCompBase, IGamePlaye
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024Jqd();
-		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_dcBase = _0024NrB()._0024Lrd();
+		m_compCharacterBase = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
 		return true;
 	}
 
-	public bool _0024UpD(int _1, out int _1)
+	public bool _0024WqD(int p1, out int p2)
 	{
-		_1 = 0;
-		if (m_compCharacterBase._0024qmD(_1) == null)
+		p2 = 0;
+		if (m_compCharacterBase._0024snD(p1) == null)
 		{
-			_1 = 3200;
+			p2 = 3200;
 			return false;
 		}
-		PlayerCharCommentEntry playerCharCommentEntry = m_dcBase._0024Rwe(_1);
+		PlayerCharCommentEntry playerCharCommentEntry = m_dcBase._0024GXe(p1);
 		if (playerCharCommentEntry == null)
 		{
 			return true;
@@ -49,47 +49,47 @@ public abstract class GamePlayerCompCommentBase : GamePlayerCompBase, IGamePlaye
 		int value = ConfigDataLoader.Instance.GetConfigDataConfigableConst(157).Value;
 		if (playerCharCommentEntry.CommentedInstanceIds.Count >= value)
 		{
-			_1 = 6301;
+			p2 = 6301;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024vpD(int _1, ulong _1, out int _1)
+	public bool _0024xqD(int p1, ulong p2, out int p3)
 	{
-		_1 = 0;
-		if (m_compCharacterBase._0024qmD(_1) == null)
+		p3 = 0;
+		if (m_compCharacterBase._0024snD(p1) == null)
 		{
-			_1 = 3200;
+			p3 = 3200;
 			return false;
 		}
-		PlayerCharCommentEntry playerCharCommentEntry = m_dcBase._0024Rwe(_1);
+		PlayerCharCommentEntry playerCharCommentEntry = m_dcBase._0024GXe(p1);
 		if (playerCharCommentEntry == null)
 		{
 			return true;
 		}
-		if (playerCharCommentEntry.CommentedInstanceIds.Contains(_1))
+		if (playerCharCommentEntry.CommentedInstanceIds.Contains(p2))
 		{
-			_1 = 6302;
+			p3 = 6302;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024VpD(int _1, out int _1)
+	public bool _0024XqD(int p1, out int p2)
 	{
-		_1 = 0;
-		if (m_compCharacterBase._0024qmD(_1) == null)
+		p2 = 0;
+		if (m_compCharacterBase._0024snD(p1) == null)
 		{
-			_1 = 3200;
+			p2 = 3200;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024wpD()
+	public bool _0024yqD()
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		return m_dcBase._0024rwe(dateTime);
+		DateTime p = m_compBasicCtxBase._0024PUd();
+		return m_dcBase._0024gXe(p);
 	}
 }

@@ -11,24 +11,24 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 public class GamePlayerCompRaffle : GamePlayerCompRaffleBase, IGamePlayerCompRaffle, IGamePlayerRaffle
 {
 	[CompilerGenerated]
-	private IGamePlayerCompBag _0024keb;
+	private IGamePlayerCompBag _0024HEb;
 
 	private IGamePlayerCompBag _0024a
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024keb;
+			return _0024HEb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024keb = value;
+			_0024HEb = value;
 		}
 	}
 
-	public GamePlayerCompRaffle(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompRaffle(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -38,15 +38,15 @@ public class GamePlayerCompRaffle : GamePlayerCompRaffleBase, IGamePlayerCompRaf
 		{
 			return false;
 		}
-		_0024a = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
+		_0024a = _0024NrB()._0024aQD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public void _0024izd(int _1, IDictionary<int, int> _1, IEnumerable<PrizeRecord> _1, int _1)
+	public void _0024kaD(int p1, IDictionary<int, int> p2, IEnumerable<PrizeRecord> p3, int p4)
 	{
-		IEnumerable<ItemInfo> drawWithCountNeedMaterials = ReadOnlyRaffle.GetReadOnlyPinBallSlotMachineById(_1).GetDrawWithCountNeedMaterials(_1.Values.Sum());
-		_0024a._0024PhD(drawWithCountNeedMaterials, GameFunctionType.GameFunctionType_PinBallMachine);
-		RaffleObj.OnDrawPinBallSlotMachineWithCountCompleted(_1, _1, _1, _1);
-		FireEventOnDrawPinBallMachineCompleted(_1, _1.Count());
+		IEnumerable<ItemInfo> drawWithCountNeedMaterials = ReadOnlyRaffle.GetReadOnlyPinBallSlotMachineById(p1).GetDrawWithCountNeedMaterials(p2.Values.Sum());
+		_0024a._0024RiD(drawWithCountNeedMaterials, GameFunctionType.GameFunctionType_PinBallMachine);
+		RaffleObj.OnDrawPinBallSlotMachineWithCountCompleted(p1, p2, p3, p4);
+		FireEventOnDrawPinBallMachineCompleted(p1, p3.Count());
 	}
 }

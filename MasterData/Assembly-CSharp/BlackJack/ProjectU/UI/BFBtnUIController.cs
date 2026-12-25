@@ -33,17 +33,17 @@ public class BFBtnUIController : MonoBehaviour
 		m_redMark = transform.Find("RedMark").gameObject;
 	}
 
-	public void UpdateInfo(ConfigDataBackFlowActivity _1)
+	public void UpdateInfo(ConfigDataBackFlowActivity p1)
 	{
-		ActivityInfo = _1;
-		m_redMark.SetActiveSafely(OperateBackFlowUtil.HaveRedPoint(_1));
-		m_titleTxt.text = ((_1 != null) ? ConfigDataUtils._0024MGb(_1.TitleStrKey) : "loc is null");
+		ActivityInfo = p1;
+		m_redMark.SetActiveSafely(OperateBackFlowUtil.HaveRedPoint(p1));
+		m_titleTxt.text = ((p1 != null) ? ConfigDataUtils._0024Shb(p1.TitleStrKey) : "loc is null");
 		m_titleTxt2.text = m_titleTxt.text;
 	}
 
-	public void UpdateSelect(ConfigDataBackFlowActivity _1)
+	public void UpdateSelect(ConfigDataBackFlowActivity p1)
 	{
-		bool flag = _1 == ActivityInfo;
+		bool flag = p1 == ActivityInfo;
 		m_stateCtrl.SetToUIStateExtra(flag ? "Secelected" : "Un");
 	}
 

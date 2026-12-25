@@ -17,9 +17,9 @@ public class BattleReportWallNetTask : NetWorkTaskBase
 
 	public DateTime WeeklyReportUpdateTime { get; set; }
 
-	public BattleReportWallNetTask(bool _1 = true)
+	public BattleReportWallNetTask(bool p1 = true)
 	{
-		m_isShowErrorTip = _1;
+		m_isShowErrorTip = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -50,12 +50,12 @@ public class BattleReportWallNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	private void OnGetBattleReportWallInfoAck(int _1, List<BattleReportWallDailyOneDayShowInfo> _1, BattleReportWallWeeklyShowInfo _1)
+	private void OnGetBattleReportWallInfoAck(int p1, List<BattleReportWallDailyOneDayShowInfo> p2, BattleReportWallWeeklyShowInfo p3)
 	{
-		WeeklyReportList = _1.Infos;
-		WeeklyReportUpdateTime = _1.LastRefreshSuccTime;
-		DailyReportList = _1;
-		Result = _1;
+		WeeklyReportList = p3.Infos;
+		WeeklyReportUpdateTime = p3.LastRefreshSuccTime;
+		DailyReportList = p2;
+		Result = p1;
 		if (Result != 0 && m_isShowErrorTip)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

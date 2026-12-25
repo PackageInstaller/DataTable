@@ -15,262 +15,262 @@ public class StaticActorCompStarCrystal : StaticActorCompBase, IStaticActorCompS
 	protected IStaticActorCompDivineWeapon m_actorCompDivineWeapon;
 
 	[CompilerGenerated]
-	private Action<int, int, int> _0024tzA;
+	private Action<int, int, int> _0024QZA;
 
 	public event Action<int, int, int> EventOnStarCrystalReplace
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action<int, int, int> action = _0024tzA;
+			Action<int, int, int> action = _0024QZA;
 			Action<int, int, int> action2;
 			do
 			{
 				action2 = action;
 				Action<int, int, int> value2 = (Action<int, int, int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024tzA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024QZA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int, int, int> action = _0024tzA;
+			Action<int, int, int> action = _0024QZA;
 			Action<int, int, int> action2;
 			do
 			{
 				action2 = action;
 				Action<int, int, int> value2 = (Action<int, int, int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024tzA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024QZA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	public StaticActorCompStarCrystal(IStaticActorCompOwner _1, IStaticActorStarCrystalDataContainer _1)
-		: base(_1)
+	public StaticActorCompStarCrystal(IStaticActorCompOwner p1, IStaticActorStarCrystalDataContainer p2)
+		: base(p1)
 	{
-		m_dc = _1;
+		m_dc = p2;
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		m_actorCompBasic = m_owner._0024SGd();
-		m_actorCompDivineWeapon = m_owner._0024tNd();
-		_0024mrb();
+		m_actorCompBasic = m_owner._0024UHd();
+		m_actorCompDivineWeapon = m_owner._0024vOd();
+		_0024TRb();
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024tmd(int _1, out int _1)
+	public bool _0024vnd(int p1, out int p2)
 	{
-		_1 = 0;
-		int num = m_owner._0024SGd()._0024MIC();
+		p2 = 0;
+		int num = m_owner._0024UHd()._0024IJC();
 		if (ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num) == null)
 		{
-			_1 = 3200;
+			p2 = 3200;
 			return false;
 		}
 		List<int> starCrystalSlotIdListByCharId = ConfigDataLoader.Instance.GetStarCrystalSlotIdListByCharId(num);
 		if (starCrystalSlotIdListByCharId == null || starCrystalSlotIdListByCharId.Count == 0)
 		{
-			_0024Xrb("CanStarCrystalReplace has not config. slotId：{0}, charId:{1}", _1, num);
-			_1 = 10400;
+			_0024fsb("CanStarCrystalReplace has not config. slotId：{0}, charId:{1}", p1, num);
+			p2 = 10400;
 			return false;
 		}
-		if (!starCrystalSlotIdListByCharId.Contains(_1))
+		if (!starCrystalSlotIdListByCharId.Contains(p1))
 		{
-			_0024Xrb("CanStarCrystalReplace wrong param . slotId：{0}, charId:{1}", _1, num);
-			_1 = -33;
+			_0024fsb("CanStarCrystalReplace wrong param . slotId：{0}, charId:{1}", p1, num);
+			p2 = -33;
 			return false;
 		}
-		if (m_dc._0024lnd(_1) == 0)
+		if (m_dc._0024nod(p1) == 0)
 		{
-			_0024Xrb("CanStarCrystalReplace slot has not randomResult . slotId：{0}, charId:{1}", _1, num);
-			_1 = int.MinValue;
+			_0024fsb("CanStarCrystalReplace slot has not randomResult . slotId：{0}, charId:{1}", p1, num);
+			p2 = int.MinValue;
 			return false;
 		}
-		if (m_actorCompDivineWeapon._0024bLd().TryGetValue(_1, out var value))
+		if (m_actorCompDivineWeapon._0024dMd().TryGetValue(p1, out var value))
 		{
 			if (!value)
 			{
-				_0024Xrb("CanStarCrystalReplace slot is lock(1) . slotId：{0}, charId:{1}", _1, num);
-				_1 = 10402;
+				_0024fsb("CanStarCrystalReplace slot is lock(1) . slotId：{0}, charId:{1}", p1, num);
+				p2 = 10402;
 				return false;
 			}
 			return true;
 		}
-		_0024Xrb("CanStarCrystalReplace slot is lock(2) . slotId：{0}, charId:{1}", _1, num);
-		_1 = 10402;
+		_0024fsb("CanStarCrystalReplace slot is lock(2) . slotId：{0}, charId:{1}", p1, num);
+		p2 = 10402;
 		return false;
 	}
 
-	public bool _0024Tmd(int _1, out int _1, out int _1)
+	public bool _0024Vnd(int p1, out int p2, out int p3)
 	{
-		_1 = m_dc._0024lnd(_1);
-		return _0024Ymd(_1, _1, out _1);
+		p2 = m_dc._0024nod(p1);
+		return _0024ANd(p1, p2, out p3);
 	}
 
-	public bool _0024Umd(int _1, out int _1)
+	public bool _0024Wnd(int p1, out int p2)
 	{
-		_1 = 0;
-		int num = m_owner._0024SGd()._0024MIC();
+		p2 = 0;
+		int num = m_owner._0024UHd()._0024IJC();
 		if (ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num) == null)
 		{
-			_1 = 3200;
+			p2 = 3200;
 			return false;
 		}
 		List<int> starCrystalSlotIdListByCharId = ConfigDataLoader.Instance.GetStarCrystalSlotIdListByCharId(num);
 		if (starCrystalSlotIdListByCharId == null || starCrystalSlotIdListByCharId.Count == 0)
 		{
-			_0024Xrb("StarCrystalDrop has not config. slotId：{0}, charId:{1}", _1, num);
-			_1 = 10400;
+			_0024fsb("StarCrystalDrop has not config. slotId：{0}, charId:{1}", p1, num);
+			p2 = 10400;
 			return false;
 		}
-		if (!starCrystalSlotIdListByCharId.Contains(_1))
+		if (!starCrystalSlotIdListByCharId.Contains(p1))
 		{
-			_0024Xrb("StarCrystalDrop wrong param . slotId：{0}, charId:{1}", _1, num);
-			_1 = -33;
+			_0024fsb("StarCrystalDrop wrong param . slotId：{0}, charId:{1}", p1, num);
+			p2 = -33;
 			return false;
 		}
-		if (m_dc._0024lnd(_1) == 0)
+		if (m_dc._0024nod(p1) == 0)
 		{
-			_0024Xrb("StarCrystalDrop slot has not randomResult . slotId：{0}, charId:{1}", _1, num);
-			_1 = int.MinValue;
+			_0024fsb("StarCrystalDrop slot has not randomResult . slotId：{0}, charId:{1}", p1, num);
+			p2 = int.MinValue;
 			return false;
 		}
-		if (m_actorCompDivineWeapon._0024bLd().TryGetValue(_1, out var value))
+		if (m_actorCompDivineWeapon._0024dMd().TryGetValue(p1, out var value))
 		{
 			if (!value)
 			{
-				_0024Xrb("StarCrystalDrop slot is lock(1) . slotId：{0}, charId:{1}", _1, num);
-				_1 = 10402;
+				_0024fsb("StarCrystalDrop slot is lock(1) . slotId：{0}, charId:{1}", p1, num);
+				p2 = 10402;
 				return false;
 			}
 			return true;
 		}
-		_0024Xrb("StarCrystalDrop slot is lock(2) . slotId：{0}, charId:{1}", _1, num);
-		_1 = 10402;
+		_0024fsb("StarCrystalDrop slot is lock(2) . slotId：{0}, charId:{1}", p1, num);
+		p2 = 10402;
 		return false;
 	}
 
-	public bool _0024vmd(int _1, out int _1, out int _1)
+	public bool _0024xnd(int p1, out int p2, out int p3)
 	{
-		_1 = 0;
-		_1 = m_dc._0024lnd(_1);
-		m_dc._0024Knd(_1, 0, out _1);
+		p3 = 0;
+		p2 = m_dc._0024nod(p1);
+		m_dc._0024Mod(p1, 0, out p3);
 		return true;
 	}
 
-	public bool _0024umd(int _1, int _1, out int _1)
+	public bool _0024wnd(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		int num = m_owner._0024SGd()._0024MIC();
+		p3 = 0;
+		int num = m_owner._0024UHd()._0024IJC();
 		if (ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num) == null)
 		{
-			_1 = 3200;
+			p3 = 3200;
 			return false;
 		}
 		List<int> starCrystalSlotIdListByCharId = ConfigDataLoader.Instance.GetStarCrystalSlotIdListByCharId(num);
 		if (starCrystalSlotIdListByCharId == null || starCrystalSlotIdListByCharId.Count == 0)
 		{
-			_0024Xrb("StarCrystalCondense has not config. slotId：{0}, charId:{1}", _1, num);
-			_1 = 10400;
+			_0024fsb("StarCrystalCondense has not config. slotId：{0}, charId:{1}", p1, num);
+			p3 = 10400;
 			return false;
 		}
-		if (!starCrystalSlotIdListByCharId.Contains(_1))
+		if (!starCrystalSlotIdListByCharId.Contains(p1))
 		{
-			_0024Xrb("CanStarCrystalCondense wrong param . slotId：{0}, charId:{1}", _1, num);
-			_1 = -33;
+			_0024fsb("CanStarCrystalCondense wrong param . slotId：{0}, charId:{1}", p1, num);
+			p3 = -33;
 			return false;
 		}
-		if (m_dc._0024lnd(_1) != 0)
+		if (m_dc._0024nod(p1) != 0)
 		{
-			_0024Xrb("CanStarCrystalCondense slot has randomResult , should drop. slotId：{0}, charId:{1}", _1, num);
-			_1 = 10401;
+			_0024fsb("CanStarCrystalCondense slot has randomResult , should drop. slotId：{0}, charId:{1}", p1, num);
+			p3 = 10401;
 			return false;
 		}
-		if (m_actorCompDivineWeapon._0024bLd().TryGetValue(_1, out var value))
+		if (m_actorCompDivineWeapon._0024dMd().TryGetValue(p1, out var value))
 		{
 			if (!value)
 			{
-				_0024Xrb("StarCrystalCondense slot is lock(1) . slotId：{0}, charId:{1}", _1, num);
-				_1 = 10402;
+				_0024fsb("StarCrystalCondense slot is lock(1) . slotId：{0}, charId:{1}", p1, num);
+				p3 = 10402;
 				return false;
 			}
 			return true;
 		}
-		_0024Xrb("StarCrystalCondense slot is lock(2) . slotId：{0}, charId:{1}", _1, num);
-		_1 = 10402;
+		_0024fsb("StarCrystalCondense slot is lock(2) . slotId：{0}, charId:{1}", p1, num);
+		p3 = 10402;
 		return false;
 	}
 
-	public CharacterStarCrystalInfo _0024Vmd()
+	public CharacterStarCrystalInfo _0024Xnd()
 	{
-		return m_dc._0024Nnd();
+		return m_dc._0024Pod();
 	}
 
-	public bool _0024wmd(int _1, int _1, out int _1)
+	public bool _0024ynd(int p1, int p2, out int p3)
 	{
-		m_dc._0024Knd(_1, _1, out _1);
+		m_dc._0024Mod(p1, p2, out p3);
 		return true;
 	}
 
-	public int _0024Wmd(int _1)
+	public int _0024Ynd(int p1)
 	{
-		return m_dc._0024lnd(_1);
+		return m_dc._0024nod(p1);
 	}
 
-	public bool _0024Zmd(int _1, CharacterStarCrystalCondenseLog _1, out int _1)
+	public bool _0024BNd(int p1, CharacterStarCrystalCondenseLog p2, out int p3)
 	{
-		m_dc._0024Lnd(_1, _1, out _1);
+		m_dc._0024Nod(p1, p2, out p3);
 		return true;
 	}
 
-	public CharacterStarCrystalCondenseLog _0024aMd(int _1)
+	public CharacterStarCrystalCondenseLog _0024cNd(int p1)
 	{
-		return m_dc._0024mnd(_1);
+		return m_dc._0024ood(p1);
 	}
 
-	public bool _0024Ymd(int _1, int _1, out int _1)
+	public bool _0024ANd(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		ICommonActorCompStarCrystal commonActorCompStarCrystal = m_owner._0024ofC();
-		int num = m_owner._0024SGd()._0024MIC();
-		m_dc._0024Jnd(_1, _1, out _1);
-		m_dc._0024Knd(_1, 0, out _1);
-		commonActorCompStarCrystal._0024fOC(_1, _1);
-		_0024Mrb(num, _1, _1);
+		p3 = 0;
+		ICommonActorCompStarCrystal commonActorCompStarCrystal = m_owner._0024JgC();
+		int p4 = m_owner._0024UHd()._0024IJC();
+		m_dc._0024Lod(p1, p2, out p3);
+		m_dc._0024Mod(p1, 0, out p3);
+		commonActorCompStarCrystal._0024DPC(p1, p2);
+		_0024uRb(p4, p1, p2);
 		return true;
 	}
 
-	public bool _0024xmd(int _1, int _1, out int _1)
+	public bool _0024znd(int p1, int p2, out int p3)
 	{
-		m_dc._0024Mnd(_1, _1, out _1);
+		m_dc._0024Ood(p1, p2, out p3);
 		return true;
 	}
 
-	public int _0024Xmd(int _1)
+	public int _0024Znd(int p1)
 	{
-		return m_dc._0024nnd(_1);
+		return m_dc._0024pod(p1);
 	}
 
-	public Dictionary<PropertiesId, int> _0024ymd()
+	public Dictionary<PropertiesId, int> _0024aNd()
 	{
 		Dictionary<PropertiesId, int> dictionary = new Dictionary<PropertiesId, int>(EqualityComparer.m_propertiesIdComparer);
-		foreach (KeyValuePair<int, int> item in m_dc._0024VRC())
+		foreach (KeyValuePair<int, int> item in m_dc._0024uSC())
 		{
 			_ = item.Key;
 			int value = item.Value;
@@ -298,40 +298,40 @@ public class StaticActorCompStarCrystal : StaticActorCompBase, IStaticActorCompS
 		return dictionary;
 	}
 
-	public void _0024zmd(int _1)
+	public void _0024bNd(int p1)
 	{
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.StarCrystalCondense, _1);
-		m_env._0024FNd(gameEventDefault);
+		GameEventDefault p2 = new GameEventDefault(GameEventIdDefine.StarCrystalCondense, p1);
+		m_env._0024HOd(p2);
 	}
 
-	protected void _0024mrb()
+	protected void _0024TRb()
 	{
-		ICommonActorCompStarCrystal commonActorCompStarCrystal = m_owner._0024ofC();
-		Dictionary<int, int> dictionary = commonActorCompStarCrystal._0024DOC();
+		ICommonActorCompStarCrystal commonActorCompStarCrystal = m_owner._0024JgC();
+		Dictionary<int, int> dictionary = commonActorCompStarCrystal._0024cPC();
 		if (dictionary != null && dictionary.Count != 0)
 		{
 			return;
 		}
-		foreach (int item in ConfigDataLoader.Instance.GetStarCrystalSlotIdListByCharId(m_actorCompBasic._0024MIC()))
+		foreach (int item in ConfigDataLoader.Instance.GetStarCrystalSlotIdListByCharId(m_actorCompBasic._0024IJC()))
 		{
-			commonActorCompStarCrystal._0024fOC(item, 0);
-			int  = 0;
-			m_dc._0024Jnd(item, 0, out );
-			m_dc._0024Knd(item, 0, out );
-			m_dc._0024Lnd(item, new CharacterStarCrystalCondenseLog(), out );
+			commonActorCompStarCrystal._0024DPC(item, 0);
+			int p = 0;
+			m_dc._0024Lod(item, 0, out p);
+			m_dc._0024Mod(item, 0, out p);
+			m_dc._0024Nod(item, new CharacterStarCrystalCondenseLog(), out p);
 		}
-		foreach (StarCrystalSlotType item2 in ConfigDataLoader.Instance.GetStarCrystalSlotTypeListByCharId(m_actorCompBasic._0024MIC()))
+		foreach (StarCrystalSlotType item2 in ConfigDataLoader.Instance.GetStarCrystalSlotTypeListByCharId(m_actorCompBasic._0024IJC()))
 		{
-			int _2 = 0;
-			m_dc._0024Mnd((int)item2, 0, out _2);
+			int p2 = 0;
+			m_dc._0024Ood((int)item2, 0, out p2);
 		}
 	}
 
-	private void _0024Mrb(int _1, int _1, int _1)
+	private void _0024uRb(int p1, int p2, int p3)
 	{
-		if (_0024tzA != null)
+		if (_0024QZA != null)
 		{
-			_0024tzA(_1, _1, _1);
+			_0024QZA(p1, p2, p3);
 		}
 	}
 }

@@ -131,17 +131,17 @@ public sealed class ConfigDataPinballSlotMachineInfo : IMessage<ConfigDataPinbal
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPinballSlotMachineInfo(ConfigDataPinballSlotMachineInfo _1)
+	public ConfigDataPinballSlotMachineInfo(ConfigDataPinballSlotMachineInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PrizePoolGroupId_ = _1.PrizePoolGroupId_;
-		StartPrizePoolId_ = _1.StartPrizePoolId_;
-		Materials_ = _1.Materials_.Clone();
-		SignalRaffleMaxCout_ = _1.SignalRaffleMaxCout_;
-		RecycleMaterials_ = _1.RecycleMaterials_.Clone();
-		IsContainUnlimitPool_ = _1.IsContainUnlimitPool_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PrizePoolGroupId_ = p1.PrizePoolGroupId_;
+		StartPrizePoolId_ = p1.StartPrizePoolId_;
+		Materials_ = p1.Materials_.Clone();
+		SignalRaffleMaxCout_ = p1.SignalRaffleMaxCout_;
+		RecycleMaterials_ = p1.RecycleMaterials_.Clone();
+		IsContainUnlimitPool_ = p1.IsContainUnlimitPool_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,51 +151,51 @@ public sealed class ConfigDataPinballSlotMachineInfo : IMessage<ConfigDataPinbal
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPinballSlotMachineInfo);
+		return Equals(p1 as ConfigDataPinballSlotMachineInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPinballSlotMachineInfo _1)
+	public bool Equals(ConfigDataPinballSlotMachineInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PrizePoolGroupId != _1.PrizePoolGroupId)
+		if (PrizePoolGroupId != p1.PrizePoolGroupId)
 		{
 			return false;
 		}
-		if (StartPrizePoolId != _1.StartPrizePoolId)
+		if (StartPrizePoolId != p1.StartPrizePoolId)
 		{
 			return false;
 		}
-		if (!Materials_.Equals(_1.Materials_))
+		if (!Materials_.Equals(p1.Materials_))
 		{
 			return false;
 		}
-		if (SignalRaffleMaxCout != _1.SignalRaffleMaxCout)
+		if (SignalRaffleMaxCout != p1.SignalRaffleMaxCout)
 		{
 			return false;
 		}
-		if (!RecycleMaterials_.Equals(_1.RecycleMaterials_))
+		if (!RecycleMaterials_.Equals(p1.RecycleMaterials_))
 		{
 			return false;
 		}
-		if (IsContainUnlimitPool != _1.IsContainUnlimitPool)
+		if (IsContainUnlimitPool != p1.IsContainUnlimitPool)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,38 +238,38 @@ public sealed class ConfigDataPinballSlotMachineInfo : IMessage<ConfigDataPinbal
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PrizePoolGroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PrizePoolGroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PrizePoolGroupId);
 		}
 		if (StartPrizePoolId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StartPrizePoolId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StartPrizePoolId);
 		}
-		Materials_.WriteTo(_1, _repeated_Materials_codec);
+		Materials_.WriteTo(p1, _repeated_Materials_codec);
 		if (SignalRaffleMaxCout != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SignalRaffleMaxCout);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SignalRaffleMaxCout);
 		}
-		RecycleMaterials_.WriteTo(_1, _repeated_RecycleMaterials_codec);
+		RecycleMaterials_.WriteTo(p1, _repeated_RecycleMaterials_codec);
 		if (IsContainUnlimitPool)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(IsContainUnlimitPool);
+			p1.WriteRawTag(64);
+			p1.WriteBool(IsContainUnlimitPool);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,28 +307,28 @@ public sealed class ConfigDataPinballSlotMachineInfo : IMessage<ConfigDataPinbal
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPinballSlotMachineInfo _1)
+	public void MergeFrom(ConfigDataPinballSlotMachineInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.PrizePoolGroupId != 0)
+		if (p1.PrizePoolGroupId != 0)
 		{
-			PrizePoolGroupId = _1.PrizePoolGroupId;
+			PrizePoolGroupId = p1.PrizePoolGroupId;
 		}
-		if (_1.StartPrizePoolId != 0)
+		if (p1.StartPrizePoolId != 0)
 		{
-			StartPrizePoolId = _1.StartPrizePoolId;
+			StartPrizePoolId = p1.StartPrizePoolId;
 		}
 		if (Materials_ == CommonFields.DefaultItemInfos)
 		{
 			Materials_ = CommonFields.TempItemInfos;
-			Materials_.Add(_1.Materials_);
+			Materials_.Add(p1.Materials_);
 			if (Materials_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -340,16 +340,16 @@ public sealed class ConfigDataPinballSlotMachineInfo : IMessage<ConfigDataPinbal
 		}
 		else
 		{
-			Materials_.Add(_1.Materials_);
+			Materials_.Add(p1.Materials_);
 		}
-		if (_1.SignalRaffleMaxCout != 0)
+		if (p1.SignalRaffleMaxCout != 0)
 		{
-			SignalRaffleMaxCout = _1.SignalRaffleMaxCout;
+			SignalRaffleMaxCout = p1.SignalRaffleMaxCout;
 		}
 		if (RecycleMaterials_ == CommonFields.DefaultRecycleInfos)
 		{
 			RecycleMaterials_ = CommonFields.TempRecycleInfos;
-			RecycleMaterials_.Add(_1.RecycleMaterials_);
+			RecycleMaterials_.Add(p1.RecycleMaterials_);
 			if (RecycleMaterials_.Count != 0)
 			{
 				CommonFields.TempRecycleInfos = new RepeatedField<RecycleInfo>();
@@ -361,40 +361,40 @@ public sealed class ConfigDataPinballSlotMachineInfo : IMessage<ConfigDataPinbal
 		}
 		else
 		{
-			RecycleMaterials_.Add(_1.RecycleMaterials_);
+			RecycleMaterials_.Add(p1.RecycleMaterials_);
 		}
-		if (_1.IsContainUnlimitPool)
+		if (p1.IsContainUnlimitPool)
 		{
-			IsContainUnlimitPool = _1.IsContainUnlimitPool;
+			IsContainUnlimitPool = p1.IsContainUnlimitPool;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PrizePoolGroupId = _1.ReadInt32();
+				PrizePoolGroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				StartPrizePoolId = _1.ReadInt32();
+				StartPrizePoolId = p1.ReadInt32();
 				break;
 			case 42u:
 				if (Materials_ == CommonFields.DefaultItemInfos)
 				{
 					Materials_ = CommonFields.TempItemInfos;
-					Materials_.AddEntriesFrom(_1, _repeated_Materials_codec);
+					Materials_.AddEntriesFrom(p1, _repeated_Materials_codec);
 					if (Materials_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -406,17 +406,17 @@ public sealed class ConfigDataPinballSlotMachineInfo : IMessage<ConfigDataPinbal
 				}
 				else
 				{
-					Materials_.AddEntriesFrom(_1, _repeated_Materials_codec);
+					Materials_.AddEntriesFrom(p1, _repeated_Materials_codec);
 				}
 				break;
 			case 48u:
-				SignalRaffleMaxCout = _1.ReadInt32();
+				SignalRaffleMaxCout = p1.ReadInt32();
 				break;
 			case 58u:
 				if (RecycleMaterials_ == CommonFields.DefaultRecycleInfos)
 				{
 					RecycleMaterials_ = CommonFields.TempRecycleInfos;
-					RecycleMaterials_.AddEntriesFrom(_1, _repeated_RecycleMaterials_codec);
+					RecycleMaterials_.AddEntriesFrom(p1, _repeated_RecycleMaterials_codec);
 					if (RecycleMaterials_.Count != 0)
 					{
 						CommonFields.TempRecycleInfos = new RepeatedField<RecycleInfo>();
@@ -428,11 +428,11 @@ public sealed class ConfigDataPinballSlotMachineInfo : IMessage<ConfigDataPinbal
 				}
 				else
 				{
-					RecycleMaterials_.AddEntriesFrom(_1, _repeated_RecycleMaterials_codec);
+					RecycleMaterials_.AddEntriesFrom(p1, _repeated_RecycleMaterials_codec);
 				}
 				break;
 			case 64u:
-				IsContainUnlimitPool = _1.ReadBool();
+				IsContainUnlimitPool = p1.ReadBool();
 				break;
 			}
 		}

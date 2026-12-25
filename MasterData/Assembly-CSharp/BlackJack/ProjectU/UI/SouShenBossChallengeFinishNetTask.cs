@@ -16,10 +16,10 @@ public class SouShenBossChallengeFinishNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public SouShenBossChallengeFinishNetTask(int _1, BattleRecord _1)
+	public SouShenBossChallengeFinishNetTask(int p1, BattleRecord p2)
 	{
-		m_levelId = _1;
-		m_record = _1;
+		m_levelId = p1;
+		m_record = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -39,9 +39,9 @@ public class SouShenBossChallengeFinishNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSouShenBattleFinishAck -= OnAck;
 	}
 
-	private void OnAck(int _1, SouShenBattleResultInfo _1)
+	private void OnAck(int p1, SouShenBattleResultInfo p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

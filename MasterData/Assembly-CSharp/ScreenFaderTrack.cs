@@ -8,13 +8,13 @@ using UnityEngine.UI;
 [TrackBindingType(typeof(Image))]
 public class ScreenFaderTrack : TrackAsset
 {
-	public override Playable CreateTrackMixer(PlayableGraph _1, GameObject _1, int _1)
+	public override Playable CreateTrackMixer(PlayableGraph p1, GameObject p2, int p3)
 	{
-		return ScriptPlayable<ScreenFaderMixerBehaviour>.Create(_1, _1);
+		return ScriptPlayable<ScreenFaderMixerBehaviour>.Create(p1, p3);
 	}
 
-	public override void GatherProperties(PlayableDirector _1, IPropertyCollector _1)
+	public override void GatherProperties(PlayableDirector p1, IPropertyCollector p2)
 	{
-		base.GatherProperties(_1, _1);
+		base.GatherProperties(p1, p2);
 	}
 }

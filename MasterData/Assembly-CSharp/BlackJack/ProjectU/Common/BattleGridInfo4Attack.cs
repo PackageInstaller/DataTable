@@ -14,33 +14,33 @@ public struct BattleGridInfo4Attack : IEquatable<BattleGridInfo4Attack>, IBattle
 
 	public int m_dir;
 
-	public bool Equals(BattleGridInfo4Attack _1)
+	public bool Equals(BattleGridInfo4Attack p1)
 	{
-		if (m_battleGrid != _1.m_battleGrid)
+		if (m_battleGrid != p1.m_battleGrid)
 		{
 			return false;
 		}
-		if (m_attackable != _1.m_attackable)
+		if (m_attackable != p1.m_attackable)
 		{
 			return false;
 		}
-		if (m_extraLogic != _1.m_extraLogic)
+		if (m_extraLogic != p1.m_extraLogic)
 		{
 			return false;
 		}
-		if (m_gridInfoType != _1.m_gridInfoType)
+		if (m_gridInfoType != p1.m_gridInfoType)
 		{
 			return false;
 		}
-		return m_dir == _1.m_dir;
+		return m_dir == p1.m_dir;
 	}
 
-	public void _0024qEd(BattleGrid _1)
+	public void _0024sFd(BattleGrid p1)
 	{
-		m_battleGrid = _1;
+		m_battleGrid = p1;
 	}
 
-	public BattleGrid _0024QEd()
+	public BattleGrid _0024SFd()
 	{
 		return m_battleGrid;
 	}

@@ -93,7 +93,7 @@ public sealed class ConfigDataWordsAuspiciousInfo : IMessage<ConfigDataWordsAusp
 		}
 	}
 
-	public string Word => ConfigDataUtils._0024MGb(WordStrKey);
+	public string Word => ConfigDataUtils._0024Shb(WordStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataWordsAuspiciousInfo()
@@ -101,14 +101,14 @@ public sealed class ConfigDataWordsAuspiciousInfo : IMessage<ConfigDataWordsAusp
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWordsAuspiciousInfo(ConfigDataWordsAuspiciousInfo _1)
+	public ConfigDataWordsAuspiciousInfo(ConfigDataWordsAuspiciousInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		IsFillable_ = _1.IsFillable_;
-		WordItem_ = _1.WordItem_;
-		WordStrKey_ = _1.WordStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		IsFillable_ = p1.IsFillable_;
+		WordItem_ = p1.WordItem_;
+		WordStrKey_ = p1.WordStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -118,39 +118,39 @@ public sealed class ConfigDataWordsAuspiciousInfo : IMessage<ConfigDataWordsAusp
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWordsAuspiciousInfo);
+		return Equals(p1 as ConfigDataWordsAuspiciousInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWordsAuspiciousInfo _1)
+	public bool Equals(ConfigDataWordsAuspiciousInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (IsFillable != _1.IsFillable)
+		if (IsFillable != p1.IsFillable)
 		{
 			return false;
 		}
-		if (WordItem != _1.WordItem)
+		if (WordItem != p1.WordItem)
 		{
 			return false;
 		}
-		if (WordStrKey != _1.WordStrKey)
+		if (WordStrKey != p1.WordStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -187,31 +187,31 @@ public sealed class ConfigDataWordsAuspiciousInfo : IMessage<ConfigDataWordsAusp
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (IsFillable)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsFillable);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsFillable);
 		}
 		if (WordItem != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(WordItem);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(WordItem);
 		}
 		if (WordStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(WordStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(WordStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -243,52 +243,52 @@ public sealed class ConfigDataWordsAuspiciousInfo : IMessage<ConfigDataWordsAusp
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWordsAuspiciousInfo _1)
+	public void MergeFrom(ConfigDataWordsAuspiciousInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.IsFillable)
+			if (p1.IsFillable)
 			{
-				IsFillable = _1.IsFillable;
+				IsFillable = p1.IsFillable;
 			}
-			if (_1.WordItem != 0)
+			if (p1.WordItem != 0)
 			{
-				WordItem = _1.WordItem;
+				WordItem = p1.WordItem;
 			}
-			if (_1.WordStrKey.Length != 0)
+			if (p1.WordStrKey.Length != 0)
 			{
-				WordStrKey = _1.WordStrKey;
+				WordStrKey = p1.WordStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				IsFillable = _1.ReadBool();
+				IsFillable = p1.ReadBool();
 				break;
 			case 32u:
-				WordItem = _1.ReadInt32();
+				WordItem = p1.ReadInt32();
 				break;
 			case 42u:
-				WordStrKey = string.Intern(_1.ReadString());
+				WordStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

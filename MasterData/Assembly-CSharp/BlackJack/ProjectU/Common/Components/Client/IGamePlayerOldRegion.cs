@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerOldRegion : IGamePlayerOldRegionBase
 {
-	IEnumerable<int> _0024oyd();
+	IEnumerable<int> _0024qzd();
 
-	int? _0024Oyd();
+	int? _0024Qzd();
 
-	void _0024pyd(bool _1, int _1, int _1, int _1, BattleRecord _1, BattleResultStatInfo _1);
+	void _0024rzd(bool p1, int p2, int p3, int p4, BattleRecord p5, BattleResultStatInfo p6);
 
-	void _0024qyd(int _1);
+	void _0024szd(int p1);
 
-	bool _0024Qyd(int _1, out int _1, out string _1);
+	bool _0024Szd(int p1, out int p2, out string p3);
 }

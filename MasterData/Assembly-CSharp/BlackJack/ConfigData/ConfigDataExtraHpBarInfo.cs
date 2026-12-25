@@ -186,20 +186,20 @@ public sealed class ConfigDataExtraHpBarInfo : IMessage<ConfigDataExtraHpBarInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataExtraHpBarInfo(ConfigDataExtraHpBarInfo _1)
+	public ConfigDataExtraHpBarInfo(ConfigDataExtraHpBarInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ExtraHpValue_ = _1.ExtraHpValue_;
-		SceneActionGroupIdWhenHpLost_ = _1.SceneActionGroupIdWhenHpLost_.Clone();
-		ExtraSkillShowCondition_ = _1.ExtraSkillShowCondition_;
-		ExtraSkillDisappearCondition_ = _1.ExtraSkillDisappearCondition_;
-		HpColor_ = _1.HpColor_;
-		HpTriggerItems_ = _1.HpTriggerItems_.Clone();
-		LoopEffect_ = _1.LoopEffect_;
-		HpBarEfx_ = _1.HpBarEfx_;
-		ExtraSkillId_ = _1.ExtraSkillId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ExtraHpValue_ = p1.ExtraHpValue_;
+		SceneActionGroupIdWhenHpLost_ = p1.SceneActionGroupIdWhenHpLost_.Clone();
+		ExtraSkillShowCondition_ = p1.ExtraSkillShowCondition_;
+		ExtraSkillDisappearCondition_ = p1.ExtraSkillDisappearCondition_;
+		HpColor_ = p1.HpColor_;
+		HpTriggerItems_ = p1.HpTriggerItems_.Clone();
+		LoopEffect_ = p1.LoopEffect_;
+		HpBarEfx_ = p1.HpBarEfx_;
+		ExtraSkillId_ = p1.ExtraSkillId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -209,63 +209,63 @@ public sealed class ConfigDataExtraHpBarInfo : IMessage<ConfigDataExtraHpBarInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataExtraHpBarInfo);
+		return Equals(p1 as ConfigDataExtraHpBarInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataExtraHpBarInfo _1)
+	public bool Equals(ConfigDataExtraHpBarInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ExtraHpValue != _1.ExtraHpValue)
+		if (ExtraHpValue != p1.ExtraHpValue)
 		{
 			return false;
 		}
-		if (!SceneActionGroupIdWhenHpLost_.Equals(_1.SceneActionGroupIdWhenHpLost_))
+		if (!SceneActionGroupIdWhenHpLost_.Equals(p1.SceneActionGroupIdWhenHpLost_))
 		{
 			return false;
 		}
-		if (ExtraSkillShowCondition != _1.ExtraSkillShowCondition)
+		if (ExtraSkillShowCondition != p1.ExtraSkillShowCondition)
 		{
 			return false;
 		}
-		if (ExtraSkillDisappearCondition != _1.ExtraSkillDisappearCondition)
+		if (ExtraSkillDisappearCondition != p1.ExtraSkillDisappearCondition)
 		{
 			return false;
 		}
-		if (HpColor != _1.HpColor)
+		if (HpColor != p1.HpColor)
 		{
 			return false;
 		}
-		if (!HpTriggerItems_.Equals(_1.HpTriggerItems_))
+		if (!HpTriggerItems_.Equals(p1.HpTriggerItems_))
 		{
 			return false;
 		}
-		if (LoopEffect != _1.LoopEffect)
+		if (LoopEffect != p1.LoopEffect)
 		{
 			return false;
 		}
-		if (HpBarEfx != _1.HpBarEfx)
+		if (HpBarEfx != p1.HpBarEfx)
 		{
 			return false;
 		}
-		if (ExtraSkillId != _1.ExtraSkillId)
+		if (ExtraSkillId != p1.ExtraSkillId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -320,53 +320,53 @@ public sealed class ConfigDataExtraHpBarInfo : IMessage<ConfigDataExtraHpBarInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ExtraHpValue != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ExtraHpValue);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ExtraHpValue);
 		}
-		SceneActionGroupIdWhenHpLost_.WriteTo(_1, _repeated_SceneActionGroupIdWhenHpLost_codec);
+		SceneActionGroupIdWhenHpLost_.WriteTo(p1, _repeated_SceneActionGroupIdWhenHpLost_codec);
 		if (ExtraSkillShowCondition != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ExtraSkillShowCondition);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ExtraSkillShowCondition);
 		}
 		if (ExtraSkillDisappearCondition != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ExtraSkillDisappearCondition);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ExtraSkillDisappearCondition);
 		}
 		if (HpColor.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(HpColor);
+			p1.WriteRawTag(58);
+			p1.WriteString(HpColor);
 		}
-		HpTriggerItems_.WriteTo(_1, _repeated_HpTriggerItems_codec);
+		HpTriggerItems_.WriteTo(p1, _repeated_HpTriggerItems_codec);
 		if (LoopEffect.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(LoopEffect);
+			p1.WriteRawTag(74);
+			p1.WriteString(LoopEffect);
 		}
 		if (HpBarEfx.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(HpBarEfx);
+			p1.WriteRawTag(82);
+			p1.WriteString(HpBarEfx);
 		}
 		if (ExtraSkillId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(ExtraSkillId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(ExtraSkillId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -416,24 +416,24 @@ public sealed class ConfigDataExtraHpBarInfo : IMessage<ConfigDataExtraHpBarInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataExtraHpBarInfo _1)
+	public void MergeFrom(ConfigDataExtraHpBarInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ExtraHpValue != 0)
+		if (p1.ExtraHpValue != 0)
 		{
-			ExtraHpValue = _1.ExtraHpValue;
+			ExtraHpValue = p1.ExtraHpValue;
 		}
 		if (SceneActionGroupIdWhenHpLost_ == CommonFields.DefaultInts)
 		{
 			SceneActionGroupIdWhenHpLost_ = CommonFields.TempInts;
-			SceneActionGroupIdWhenHpLost_.Add(_1.SceneActionGroupIdWhenHpLost_);
+			SceneActionGroupIdWhenHpLost_.Add(p1.SceneActionGroupIdWhenHpLost_);
 			if (SceneActionGroupIdWhenHpLost_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -445,24 +445,24 @@ public sealed class ConfigDataExtraHpBarInfo : IMessage<ConfigDataExtraHpBarInfo
 		}
 		else
 		{
-			SceneActionGroupIdWhenHpLost_.Add(_1.SceneActionGroupIdWhenHpLost_);
+			SceneActionGroupIdWhenHpLost_.Add(p1.SceneActionGroupIdWhenHpLost_);
 		}
-		if (_1.ExtraSkillShowCondition != 0)
+		if (p1.ExtraSkillShowCondition != 0)
 		{
-			ExtraSkillShowCondition = _1.ExtraSkillShowCondition;
+			ExtraSkillShowCondition = p1.ExtraSkillShowCondition;
 		}
-		if (_1.ExtraSkillDisappearCondition != 0)
+		if (p1.ExtraSkillDisappearCondition != 0)
 		{
-			ExtraSkillDisappearCondition = _1.ExtraSkillDisappearCondition;
+			ExtraSkillDisappearCondition = p1.ExtraSkillDisappearCondition;
 		}
-		if (_1.HpColor.Length != 0)
+		if (p1.HpColor.Length != 0)
 		{
-			HpColor = _1.HpColor;
+			HpColor = p1.HpColor;
 		}
 		if (HpTriggerItems_ == CommonFields.DefaultInts)
 		{
 			HpTriggerItems_ = CommonFields.TempInts;
-			HpTriggerItems_.Add(_1.HpTriggerItems_);
+			HpTriggerItems_.Add(p1.HpTriggerItems_);
 			if (HpTriggerItems_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -474,46 +474,46 @@ public sealed class ConfigDataExtraHpBarInfo : IMessage<ConfigDataExtraHpBarInfo
 		}
 		else
 		{
-			HpTriggerItems_.Add(_1.HpTriggerItems_);
+			HpTriggerItems_.Add(p1.HpTriggerItems_);
 		}
-		if (_1.LoopEffect.Length != 0)
+		if (p1.LoopEffect.Length != 0)
 		{
-			LoopEffect = _1.LoopEffect;
+			LoopEffect = p1.LoopEffect;
 		}
-		if (_1.HpBarEfx.Length != 0)
+		if (p1.HpBarEfx.Length != 0)
 		{
-			HpBarEfx = _1.HpBarEfx;
+			HpBarEfx = p1.HpBarEfx;
 		}
-		if (_1.ExtraSkillId != 0)
+		if (p1.ExtraSkillId != 0)
 		{
-			ExtraSkillId = _1.ExtraSkillId;
+			ExtraSkillId = p1.ExtraSkillId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ExtraHpValue = _1.ReadInt32();
+				ExtraHpValue = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (SceneActionGroupIdWhenHpLost_ == CommonFields.DefaultInts)
 				{
 					SceneActionGroupIdWhenHpLost_ = CommonFields.TempInts;
-					SceneActionGroupIdWhenHpLost_.AddEntriesFrom(_1, _repeated_SceneActionGroupIdWhenHpLost_codec);
+					SceneActionGroupIdWhenHpLost_.AddEntriesFrom(p1, _repeated_SceneActionGroupIdWhenHpLost_codec);
 					if (SceneActionGroupIdWhenHpLost_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -525,24 +525,24 @@ public sealed class ConfigDataExtraHpBarInfo : IMessage<ConfigDataExtraHpBarInfo
 				}
 				else
 				{
-					SceneActionGroupIdWhenHpLost_.AddEntriesFrom(_1, _repeated_SceneActionGroupIdWhenHpLost_codec);
+					SceneActionGroupIdWhenHpLost_.AddEntriesFrom(p1, _repeated_SceneActionGroupIdWhenHpLost_codec);
 				}
 				break;
 			case 40u:
-				ExtraSkillShowCondition = _1.ReadInt32();
+				ExtraSkillShowCondition = p1.ReadInt32();
 				break;
 			case 48u:
-				ExtraSkillDisappearCondition = _1.ReadInt32();
+				ExtraSkillDisappearCondition = p1.ReadInt32();
 				break;
 			case 58u:
-				HpColor = string.Intern(_1.ReadString());
+				HpColor = string.Intern(p1.ReadString());
 				break;
 			case 64u:
 			case 66u:
 				if (HpTriggerItems_ == CommonFields.DefaultInts)
 				{
 					HpTriggerItems_ = CommonFields.TempInts;
-					HpTriggerItems_.AddEntriesFrom(_1, _repeated_HpTriggerItems_codec);
+					HpTriggerItems_.AddEntriesFrom(p1, _repeated_HpTriggerItems_codec);
 					if (HpTriggerItems_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -554,17 +554,17 @@ public sealed class ConfigDataExtraHpBarInfo : IMessage<ConfigDataExtraHpBarInfo
 				}
 				else
 				{
-					HpTriggerItems_.AddEntriesFrom(_1, _repeated_HpTriggerItems_codec);
+					HpTriggerItems_.AddEntriesFrom(p1, _repeated_HpTriggerItems_codec);
 				}
 				break;
 			case 74u:
-				LoopEffect = string.Intern(_1.ReadString());
+				LoopEffect = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				HpBarEfx = string.Intern(_1.ReadString());
+				HpBarEfx = string.Intern(p1.ReadString());
 				break;
 			case 88u:
-				ExtraSkillId = _1.ReadInt32();
+				ExtraSkillId = p1.ReadInt32();
 				break;
 			}
 		}

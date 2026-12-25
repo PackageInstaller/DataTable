@@ -50,34 +50,34 @@ public class GDTribulationLevelDetailUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GDTribulationLevelDetailUITask StartUITask(UIIntent _1, int _1, int _1, Action<bool> _1 = null)
+	public static GDTribulationLevelDetailUITask StartUITask(UIIntent p1, int p2, int p3, Action<bool> p4 = null)
 	{
-		if (!GDTribulationMainUtil.IsFuncOpen(_1, _1: true))
+		if (!GDTribulationMainUtil.IsFuncOpen(p2, p2: true))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GDTribulationLevelDetailUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
-		uIIntentReturnable.SetParam(ParamKey_LevelId, _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as GDTribulationLevelDetailUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(GDTribulationLevelDetailUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_EntryId, p2);
+		uIIntentReturnable.SetParam(ParamKey_LevelId, p3);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p4) as GDTribulationLevelDetailUITask;
 	}
 
-	public GDTribulationLevelDetailUITask(string _1)
+	public GDTribulationLevelDetailUITask(string p1)
 		: base(typeof(GDTribulationLevelDetailUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -95,15 +95,15 @@ public class GDTribulationLevelDetailUITask : UITask
 		}
 		if (!(m_mainCtrl == null))
 		{
-			m_mainCtrl.SetButtonClickListener("m_closeButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_closeButton", (UIControllerBase p1) =>
 			{
 				OnCloseClick();
 			});
-			m_mainCtrl.SetButtonClickListener("m_battleButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_battleButton", (UIControllerBase p1) =>
 			{
 				OnBattleClick();
 			});
-			m_mainCtrl.SetButtonClickListener("m_achievementButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_achievementButton", (UIControllerBase p1) =>
 			{
 				OnAchievementClick();
 			});
@@ -118,7 +118,7 @@ public class GDTribulationLevelDetailUITask : UITask
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateShowPanelState(_1: true);
+			UIProcess uIProcess = m_mainCtrl.CreateShowPanelState(p1: true);
 			if (uIProcess != null)
 			{
 				PlayUIProcess(uIProcess);
@@ -129,20 +129,20 @@ public class GDTribulationLevelDetailUITask : UITask
 
 	private void RegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
+		Singleton<EventManager>.Instance._0024wob(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
 	}
 
 	private void UnRegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
+		Singleton<EventManager>.Instance._0024Yob(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_entryId = _1.GetStructParam<int>(ParamKey_EntryId);
-			m_levelId = _1.GetStructParam<int>(ParamKey_LevelId);
+			m_entryId = p1.GetStructParam<int>(ParamKey_EntryId);
+			m_levelId = p1.GetStructParam<int>(ParamKey_LevelId);
 			m_levelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(m_levelId);
 			if (m_levelInfo != null)
 			{
@@ -164,19 +164,19 @@ public class GDTribulationLevelDetailUITask : UITask
 	{
 		if (m_battleSceneInfo != null)
 		{
-			AchievementUITask.Show(m_battleSceneInfo, _1: true, BattleType.BattleType_GDTribulation);
+			AchievementUITask.Show(m_battleSceneInfo, p2: true, BattleType.BattleType_GDTribulation);
 		}
 	}
 
 	private void OnBattleClick()
 	{
-		if (m_levelInfo == null || m_levelInfo.NormalBattleInfo == null || !GDTribulationMainUtil.IsFuncOpen(m_entryId, _1: true))
+		if (m_levelInfo == null || m_levelInfo.NormalBattleInfo == null || !GDTribulationMainUtil.IsFuncOpen(m_entryId, p2: true))
 		{
 			return;
 		}
-		new GDBattleStartNetTask(m_entryId, m_levelInfo.ID).Send((GDBattleStartNetTask gDBattleStartNetTask) =>
+		new GDBattleStartNetTask(m_entryId, m_levelInfo.ID).Send((GDBattleStartNetTask p1) =>
 		{
-			if (gDBattleStartNetTask != null && gDBattleStartNetTask.Result == 0)
+			if (p1 != null && p1.Result == 0)
 			{
 				ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(m_levelInfo.NormalBattleInfo.DeforeDialogueId);
 				Singleton<HappeningManager>.Instance.StartHappening(BattleType.BattleType_GDTribulation, m_levelInfo.NormalBattleInfo.BattleSceneID, configDataDialogueInfo);
@@ -187,8 +187,8 @@ public class GDTribulationLevelDetailUITask : UITask
 
 	private void OnCloseClick()
 	{
-		UIProcess uIProcess = m_mainCtrl.CreateShowPanelState(_1: false);
-		PlayUIProcess(uIProcess, _1: true, delegate
+		UIProcess p = m_mainCtrl.CreateShowPanelState(p1: false);
+		PlayUIProcess(p, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();

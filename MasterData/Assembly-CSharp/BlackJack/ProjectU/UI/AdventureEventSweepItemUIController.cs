@@ -17,8 +17,8 @@ public class AdventureEventSweepItemUIController : AdventureEventItemUICtrl
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 }

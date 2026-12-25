@@ -95,14 +95,14 @@ public sealed class AcceptDelegateMissionAck : IMessage<AcceptDelegateMissionAck
 	}
 
 	[DebuggerNonUserCode]
-	public AcceptDelegateMissionAck(AcceptDelegateMissionAck _1)
+	public AcceptDelegateMissionAck(AcceptDelegateMissionAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Info_ = ((_1.Info_ != null) ? _1.Info_.Clone() : null);
-		AssistInfo_ = ((_1.AssistInfo_ != null) ? _1.AssistInfo_.Clone() : null);
-		PendingInfo_ = ((_1.PendingInfo_ != null) ? _1.PendingInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Info_ = ((p1.Info_ != null) ? p1.Info_.Clone() : null);
+		AssistInfo_ = ((p1.AssistInfo_ != null) ? p1.AssistInfo_.Clone() : null);
+		PendingInfo_ = ((p1.PendingInfo_ != null) ? p1.PendingInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class AcceptDelegateMissionAck : IMessage<AcceptDelegateMissionAck
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as AcceptDelegateMissionAck);
+		return Equals(p1 as AcceptDelegateMissionAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(AcceptDelegateMissionAck _1)
+	public bool Equals(AcceptDelegateMissionAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(Info, _1.Info))
+		if (!object.Equals(Info, p1.Info))
 		{
 			return false;
 		}
-		if (!object.Equals(AssistInfo, _1.AssistInfo))
+		if (!object.Equals(AssistInfo, p1.AssistInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(PendingInfo, _1.PendingInfo))
+		if (!object.Equals(PendingInfo, p1.PendingInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class AcceptDelegateMissionAck : IMessage<AcceptDelegateMissionAck
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (Info_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(Info);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(Info);
 		}
 		if (AssistInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(AssistInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(AssistInfo);
 		}
 		if (PendingInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(PendingInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(PendingInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,77 +237,77 @@ public sealed class AcceptDelegateMissionAck : IMessage<AcceptDelegateMissionAck
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(AcceptDelegateMissionAck _1)
+	public void MergeFrom(AcceptDelegateMissionAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.Info_ != null)
+		if (p1.Info_ != null)
 		{
 			if (Info_ == null)
 			{
 				Info_ = new ProProcessingDelegateMissionInfo();
 			}
-			Info.MergeFrom(_1.Info);
+			Info.MergeFrom(p1.Info);
 		}
-		if (_1.AssistInfo_ != null)
+		if (p1.AssistInfo_ != null)
 		{
 			if (AssistInfo_ == null)
 			{
 				AssistInfo_ = new ProWaitCooperateDelegateMissionInfo();
 			}
-			AssistInfo.MergeFrom(_1.AssistInfo);
+			AssistInfo.MergeFrom(p1.AssistInfo);
 		}
-		if (_1.PendingInfo_ != null)
+		if (p1.PendingInfo_ != null)
 		{
 			if (PendingInfo_ == null)
 			{
 				PendingInfo_ = new ProPendingDelegateMissionInfo();
 			}
-			PendingInfo.MergeFrom(_1.PendingInfo);
+			PendingInfo.MergeFrom(p1.PendingInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
 				if (Info_ == null)
 				{
 					Info_ = new ProProcessingDelegateMissionInfo();
 				}
-				_1.ReadMessage(Info_);
+				p1.ReadMessage(Info_);
 				break;
 			case 26u:
 				if (AssistInfo_ == null)
 				{
 					AssistInfo_ = new ProWaitCooperateDelegateMissionInfo();
 				}
-				_1.ReadMessage(AssistInfo_);
+				p1.ReadMessage(AssistInfo_);
 				break;
 			case 34u:
 				if (PendingInfo_ == null)
 				{
 					PendingInfo_ = new ProPendingDelegateMissionInfo();
 				}
-				_1.ReadMessage(PendingInfo_);
+				p1.ReadMessage(PendingInfo_);
 				break;
 			}
 		}

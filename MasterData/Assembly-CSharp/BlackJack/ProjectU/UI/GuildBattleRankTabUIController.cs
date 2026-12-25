@@ -46,32 +46,32 @@ public class GuildBattleRankTabUIController : UIControllerBase
 		m_preIsOn = m_toggle.isOn;
 	}
 
-	public void RefreshToggle(bool _1)
+	public void RefreshToggle(bool p1)
 	{
-		m_preIsOn = _1;
-		m_toggle.SetIsOn(_1);
-		m_toggle.isOn = _1;
+		m_preIsOn = p1;
+		m_toggle.SetIsOn(p1);
+		m_toggle.isOn = p1;
 	}
 
-	public void UpdateItem(string _1, int _1 = 0)
+	public void UpdateItem(string p1, int p2 = 0)
 	{
-		m_param = _1;
-		m_toggleNameText.text = _1;
-		m_toggleSelectedNameText.text = _1;
+		m_param = p2;
+		m_toggleNameText.text = p1;
+		m_toggleSelectedNameText.text = p1;
 		m_subItemRoot.SetActive(value: false);
 		m_subItemBg.SetActive(value: false);
 	}
 
-	private void OnToggleSelect(bool _1)
+	private void OnToggleSelect(bool p1)
 	{
-		if (m_preIsOn != _1)
+		if (m_preIsOn != p1)
 		{
-			m_preIsOn = _1;
-			m_toggle.SetIsOn(_1);
+			m_preIsOn = p1;
+			m_toggle.SetIsOn(p1);
 		}
-		if (!_1)
+		if (!p1)
 		{
-			m_group.SetActiveSafely(_1: false);
+			m_group.SetActiveSafely(p2: false);
 		}
 	}
 

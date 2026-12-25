@@ -112,15 +112,15 @@ public sealed class ProTianDiJourneyMilestoneItemInfo : IMessage<ProTianDiJourne
 	}
 
 	[DebuggerNonUserCode]
-	public ProTianDiJourneyMilestoneItemInfo(ProTianDiJourneyMilestoneItemInfo _1)
+	public ProTianDiJourneyMilestoneItemInfo(ProTianDiJourneyMilestoneItemInfo p1)
 		: this()
 	{
-		MilestoneItemType_ = _1.MilestoneItemType_;
-		ReachTime_ = _1.ReachTime_;
-		KeyId_ = _1.KeyId_;
-		ExtraInfo_ = _1.ExtraInfo_;
-		Value_ = _1.Value_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MilestoneItemType_ = p1.MilestoneItemType_;
+		ReachTime_ = p1.ReachTime_;
+		KeyId_ = p1.KeyId_;
+		ExtraInfo_ = p1.ExtraInfo_;
+		Value_ = p1.Value_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProTianDiJourneyMilestoneItemInfo : IMessage<ProTianDiJourne
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTianDiJourneyMilestoneItemInfo);
+		return Equals(p1 as ProTianDiJourneyMilestoneItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTianDiJourneyMilestoneItemInfo _1)
+	public bool Equals(ProTianDiJourneyMilestoneItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MilestoneItemType != _1.MilestoneItemType)
+		if (MilestoneItemType != p1.MilestoneItemType)
 		{
 			return false;
 		}
-		if (ReachTime != _1.ReachTime)
+		if (ReachTime != p1.ReachTime)
 		{
 			return false;
 		}
-		if (KeyId != _1.KeyId)
+		if (KeyId != p1.KeyId)
 		{
 			return false;
 		}
-		if (ExtraInfo != _1.ExtraInfo)
+		if (ExtraInfo != p1.ExtraInfo)
 		{
 			return false;
 		}
-		if (Value != _1.Value)
+		if (Value != p1.Value)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProTianDiJourneyMilestoneItemInfo : IMessage<ProTianDiJourne
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MilestoneItemType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MilestoneItemType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MilestoneItemType);
 		}
 		if (ReachTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(ReachTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(ReachTime);
 		}
 		if (KeyId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(KeyId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(KeyId);
 		}
 		if (ExtraInfo.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteBytes(ExtraInfo);
+			p1.WriteRawTag(34);
+			p1.WriteBytes(ExtraInfo);
 		}
 		if (Value != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Value);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Value);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ProTianDiJourneyMilestoneItemInfo : IMessage<ProTianDiJourne
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTianDiJourneyMilestoneItemInfo _1)
+	public void MergeFrom(ProTianDiJourneyMilestoneItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MilestoneItemType != 0)
+			if (p1.MilestoneItemType != 0)
 			{
-				MilestoneItemType = _1.MilestoneItemType;
+				MilestoneItemType = p1.MilestoneItemType;
 			}
-			if (_1.ReachTime != 0L)
+			if (p1.ReachTime != 0L)
 			{
-				ReachTime = _1.ReachTime;
+				ReachTime = p1.ReachTime;
 			}
-			if (_1.KeyId != 0)
+			if (p1.KeyId != 0)
 			{
-				KeyId = _1.KeyId;
+				KeyId = p1.KeyId;
 			}
-			if (_1.ExtraInfo.Length != 0)
+			if (p1.ExtraInfo.Length != 0)
 			{
-				ExtraInfo = _1.ExtraInfo;
+				ExtraInfo = p1.ExtraInfo;
 			}
-			if (_1.Value != 0)
+			if (p1.Value != 0)
 			{
-				Value = _1.Value;
+				Value = p1.Value;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MilestoneItemType = _1.ReadInt32();
+				MilestoneItemType = p1.ReadInt32();
 				break;
 			case 16u:
-				ReachTime = _1.ReadInt64();
+				ReachTime = p1.ReadInt64();
 				break;
 			case 24u:
-				KeyId = _1.ReadInt32();
+				KeyId = p1.ReadInt32();
 				break;
 			case 34u:
-				ExtraInfo = _1.ReadBytes();
+				ExtraInfo = p1.ReadBytes();
 				break;
 			case 40u:
-				Value = _1.ReadInt32();
+				Value = p1.ReadInt32();
 				break;
 			}
 		}

@@ -92,117 +92,117 @@ public class SixXuanXuLevelDetailUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateView(int _1, ConfigDataSixXuanXuLevelInfo _1, SixXuanXuLevelRecordInfo _1)
+	public void UpdateView(int p1, ConfigDataSixXuanXuLevelInfo p2, SixXuanXuLevelRecordInfo p3)
 	{
-		m_levelInfo = _1;
-		if (_1 != null)
+		m_levelInfo = p2;
+		if (p2 != null)
 		{
-			ConfigDataBattleSceneInfo battleSceneConfig = SixXuanXuUtil.GetBattleSceneConfig(_1);
-			m_titleText.SetTextSafely(SixXuanXuUtil.GetLevelName(_1));
+			ConfigDataBattleSceneInfo battleSceneConfig = SixXuanXuUtil.GetBattleSceneConfig(p2);
+			m_titleText.SetTextSafely(SixXuanXuUtil.GetLevelName(p2));
 			m_levelText.SetTextSafely((battleSceneConfig != null) ? battleSceneConfig.DefaultNpcLevel.ToString() : "");
-			m_winConditionText.SetTextSafely(SixXuanXuUtil.GetWinCondition(_1));
-			if (SixXuanXuUtil.IsChallengeLevel(_1))
+			m_winConditionText.SetTextSafely(SixXuanXuUtil.GetWinCondition(p2));
+			if (SixXuanXuUtil.IsChallengeLevel(p2))
 			{
-				UpdateChallengeView(_1?.ChallengeRecord);
+				UpdateChallengeView(p3?.ChallengeRecord);
 			}
 			else
 			{
-				UpdateMapView(_1, _1);
+				UpdateMapView(p2, p3);
 			}
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(StateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(StateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	private void AddHeroCtrl(GameObject _1)
+	private void AddHeroCtrl(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			SixXuanXuRankTeamDamageHeroUIController sixXuanXuRankTeamDamageHeroUIController = GameObjectUtility.AddControllerToGameObject<SixXuanXuRankTeamDamageHeroUIController>(_1);
+			SixXuanXuRankTeamDamageHeroUIController sixXuanXuRankTeamDamageHeroUIController = GameObjectUtility.AddControllerToGameObject<SixXuanXuRankTeamDamageHeroUIController>(p1);
 			sixXuanXuRankTeamDamageHeroUIController.EventOnHeroItemClick += OnHeroItemClick;
 			m_heroCtrls.Add(sixXuanXuRankTeamDamageHeroUIController);
 		}
 	}
 
-	private void AddRewardCtrl(GameObject _1)
+	private void AddRewardCtrl(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			SixXuanXuLevelDetailRewardItemUIController item = GameObjectUtility.AddControllerToGameObject<SixXuanXuLevelDetailRewardItemUIController>(_1);
+			SixXuanXuLevelDetailRewardItemUIController item = GameObjectUtility.AddControllerToGameObject<SixXuanXuLevelDetailRewardItemUIController>(p1);
 			m_rewardCtrls.Add(item);
 		}
 	}
 
-	private void UpdateChallengeView(SixXuanXuChallengeRecordInfo _1)
+	private void UpdateChallengeView(SixXuanXuChallengeRecordInfo p1)
 	{
 		m_fetterStateCtrl.SetToUIStateExtra("Boss");
-		int num = _1?.Damage ?? 0;
-		m_damageText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(num, false, false));
+		int p2 = p1?.Damage ?? 0;
+		m_damageText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(p2, p2: false, p3: false));
 		m_bossImage.SetSpriteSafely(AssetUtility.GetSprite(m_levelInfo.BossIcon));
-		SetResetButtonVisible(_1 != null);
-		UpdateHeroes(_1?.CharInfos);
+		SetResetButtonVisible(p1 != null);
+		UpdateHeroes(p1?.CharInfos);
 	}
 
-	private void UpdateMapView(ConfigDataSixXuanXuLevelInfo _1, SixXuanXuLevelRecordInfo _1)
+	private void UpdateMapView(ConfigDataSixXuanXuLevelInfo p1, SixXuanXuLevelRecordInfo p2)
 	{
 		m_fetterStateCtrl.SetToUIStateExtra("Map");
-		ConfigDataBattleSceneInfo battleSceneConfig = SixXuanXuUtil.GetBattleSceneConfig(_1);
+		ConfigDataBattleSceneInfo battleSceneConfig = SixXuanXuUtil.GetBattleSceneConfig(p1);
 		m_minMapImage.SetSpriteSafely(AssetUtility.GetSprite(battleSceneConfig?.MinMap));
-		m_lingMaiText.SetTextSafely((_1.MutationId <= 0) ? _1.MutationDes : ConfigDataLoader.Instance.GetConfigDataSixXuanXuMutationInfo(_1.MutationId)?.Desc);
-		bool flag = _1?.Completed ?? false;
-		if (SixXuanXuUtil.IsSmallLevel(_1))
+		m_lingMaiText.SetTextSafely((p1.MutationId <= 0) ? p1.MutationDes : ConfigDataLoader.Instance.GetConfigDataSixXuanXuMutationInfo(p1.MutationId)?.Desc);
+		bool p3 = p2?.Completed ?? false;
+		if (SixXuanXuUtil.IsSmallLevel(p1))
 		{
-			UpdateRewards(SixXuanXuUtil.GetFirstRewardItems(_1), null, flag);
+			UpdateRewards(SixXuanXuUtil.GetFirstRewardItems(p1), null, p3);
 		}
 		else
 		{
-			UpdateAchievementRewards(SixXuanXuUtil.GetAchievementRewardInfos(_1));
+			UpdateAchievementRewards(SixXuanXuUtil.GetAchievementRewardInfos(p1));
 		}
 	}
 
-	private void UpdateHeroes(IList<CharSimpleInfo> _1)
+	private void UpdateHeroes(IList<CharSimpleInfo> p1)
 	{
 		for (int i = 0; i < m_heroCtrls.Count; i++)
 		{
-			CharSimpleInfo charSimpleInfo = ((_1 != null && i < _1.Count) ? _1.get_Item(i) : null);
-			m_heroCtrls.get_Item(i).UpdateView(charSimpleInfo);
+			CharSimpleInfo p2 = ((p1 != null && i < p1.Count) ? p1.get_Item(i) : null);
+			m_heroCtrls.get_Item(i).UpdateView(p2);
 		}
 	}
 
-	private void UpdateRewards(IList<BagItem> _1, string _1, bool _1)
+	private void UpdateRewards(IList<BagItem> p1, string p2, bool p3)
 	{
 		for (int i = 0; i < m_rewardCtrls.Count; i++)
 		{
-			BagItem bagItem = ((_1 != null && i < _1.Count) ? _1.get_Item(i) : null);
-			m_rewardCtrls.get_Item(i).UpdateView(bagItem, _1, _1);
+			BagItem p4 = ((p1 != null && i < p1.Count) ? p1.get_Item(i) : null);
+			m_rewardCtrls.get_Item(i).UpdateView(p4, p2, p3);
 		}
 	}
 
-	private void UpdateAchievementRewards(IList<SixXuanXuAchievementRewardInfo> _1)
+	private void UpdateAchievementRewards(IList<SixXuanXuAchievementRewardInfo> p1)
 	{
 		for (int i = 0; i < m_rewardCtrls.Count; i++)
 		{
-			SixXuanXuAchievementRewardInfo sixXuanXuAchievementRewardInfo = ((_1 != null && i < _1.Count) ? _1.get_Item(i) : null);
+			SixXuanXuAchievementRewardInfo sixXuanXuAchievementRewardInfo = ((p1 != null && i < p1.Count) ? p1.get_Item(i) : null);
 			m_rewardCtrls.get_Item(i).UpdateView(sixXuanXuAchievementRewardInfo?.Reward, (sixXuanXuAchievementRewardInfo != null) ? sixXuanXuAchievementRewardInfo.Title : string.Empty, sixXuanXuAchievementRewardInfo?.IsComplete ?? false);
 		}
 	}
 
-	private void SetResetButtonVisible(bool _1)
+	private void SetResetButtonVisible(bool p1)
 	{
 		if (m_resetButton != null)
 		{
-			m_resetButton.gameObject.SetActiveSafely(_1);
+			m_resetButton.gameObject.SetActiveSafely(p1);
 		}
 	}
 
-	private void OnHeroItemClick(CharSimpleInfo _1)
+	private void OnHeroItemClick(CharSimpleInfo p1)
 	{
 		if (EventOnHeroItemClick != null)
 		{
-			EventOnHeroItemClick(_1);
+			EventOnHeroItemClick(p1);
 		}
 	}
 }

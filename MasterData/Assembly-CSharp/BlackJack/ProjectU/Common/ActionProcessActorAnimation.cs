@@ -16,8 +16,8 @@ public class ActionProcessActorAnimation : ActionProcess
 
 	public float m_rootMotionRatio;
 
-	public ActionProcessActorAnimation(int _1)
-		: base(_1)
+	public ActionProcessActorAnimation(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ActorAnimation;
 	}

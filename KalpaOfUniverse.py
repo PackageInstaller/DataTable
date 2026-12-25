@@ -1,16 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""《天地劫：幽城再临》（Kalpa of Universe）多模块命令行主入口。
-
-模块划分：
-  KalpaCommon.py     - 公共常量、UnityCN 密钥初始化与通用文件/JSON 工具
-  KalpaDecrypt.py    - UnityFS 完整性检测与 UnityCN 原地解密
-  KalpaCdph.py       - CodePhil (CDPH) 热更程序集解密、PE 重建与 ilspycmd 反编译
-  KalpaDownload.py   - 资产清单拉取、AssetBundle 同步与 HotUpdate 自动解密下载
-  KalpaSchema.py     - 热更 *Reflection.cs 原生 Protobuf 描述符加载与缓存
-  KalpaMasterData.py - ConfigData 反序列化与 MasterData/Tables JSON 导出
-  KalpaPainting.py   - HeroPainting 分件拼接与数据表名称还原
-"""
 from __future__ import annotations
 
 import argparse
@@ -122,7 +109,7 @@ def cmd_painting(args) -> int:
 def cmd_master(args) -> int:
     """数据表模式：
     1. 检查/更新 HotUpdate/Default/StandaloneWindows64/Assembly-CSharp.dll.bytes，解密重建为标准 .NET DLL，
-       并使用 ilspycmd -r <dll_dir> 反编译到 MasterData/Assembly-CSharp/；
+       生成 Obfuz 可读版本（参数名修复 + 方法名恢复），并使用 ilspycmd -r <dll_dir> 反编译到 MasterData/Assembly-CSharp/；
     2. 检查/下载 configdata_abs.b 并导出全部 JSON 配置表到 MasterData/Tables/。
     """
     try:
@@ -142,6 +129,7 @@ def cmd_master(args) -> int:
                 dll_ref_dir=dll_ref_dir,
                 force=bool(args.force),
                 decompile=not bool(getattr(args, "no_decompile", False)),
+                obfuz_deobf=not bool(getattr(args, "no_obfuz", False)),
             )
         except Exception as e:  # noqa: BLE001
             console.print(f"[yellow]⚠ 热更 Assembly-CSharp.dll.bytes 处理失败: {e}[/yellow]")
@@ -370,6 +358,11 @@ def main() -> int:
         "--no-decompile",
         action="store_true",
         help="仅解密重建 Assembly-CSharp.dll，不调用 ilspycmd 反编译",
+    )
+    p_master.add_argument(
+        "--no-obfuz",
+        action="store_true",
+        help="跳过 Obfuz 参数名修复/方法名恢复（直接反编译原始重建 DLL）",
     )
 
     p_status = sub.add_parser("status", help="查看本地 Assets/HotUpdate/MasterData 状态")

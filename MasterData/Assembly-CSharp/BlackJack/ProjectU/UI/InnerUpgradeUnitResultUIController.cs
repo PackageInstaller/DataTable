@@ -87,60 +87,60 @@ public class InnerUpgradeUnitResultUIController : MonoBehaviour
 		m_skillDescText.OnLinkClick.AddListener(OnContentLinkTextClick);
 	}
 
-	public void UpdateView(int _1, ConfigDataInnerPowerUnitInfo _1)
+	public void UpdateView(int p1, ConfigDataInnerPowerUnitInfo p2)
 	{
-		UpdateView(_1, null, _1);
+		UpdateView(p2, null, p1);
 	}
 
-	public void UpdateView(int _1, InnerPowerSkillInfo _1)
+	public void UpdateView(int p1, InnerPowerSkillInfo p2)
 	{
-		UpdateView(null, _1, _1);
+		UpdateView(null, p2, p1);
 	}
 
-	private void UpdateView(ConfigDataInnerPowerUnitInfo _1, InnerPowerSkillInfo _1, int _1)
+	private void UpdateView(ConfigDataInnerPowerUnitInfo p1, InnerPowerSkillInfo p2, int p3)
 	{
 		m_scroll.content.anchoredPosition = new Vector2(m_scroll.content.anchoredPosition.x, 0f);
 		string text = string.Empty;
-		InnerPowerUnitTypeWrap innerPowerUnitTypeWrap = ((_1 != null) ? InnerPowerUnitTypeWrap.DSKILL : CharacterInnerUIUtil.GetInnerTypeWrap(_1, _1));
+		InnerPowerUnitTypeWrap innerPowerUnitTypeWrap = ((p2 != null) ? InnerPowerUnitTypeWrap.DSKILL : CharacterInnerUIUtil.GetInnerTypeWrap(p3, p1));
 		switch (innerPowerUnitTypeWrap)
 		{
 		case InnerPowerUnitTypeWrap.Buff:
 			text = "AbilitySimple";
-			CharacterUtil.ShowPropertyGroup(m_propertyGroup, _1.Properties);
+			CharacterUtil.ShowPropertyGroup(m_propertyGroup, p1.Properties);
 			m_buffInfoTextParent.anchoredPosition = new Vector2(m_buffInfoTextParent.anchoredPosition.x, 0f);
-			CharacterInnerUIUtil.UpdateBuffTool(_1.BuffId, m_buffInfoDescText, m_buffNameText);
+			CharacterInnerUIUtil.UpdateBuffTool(p1.BuffId, m_buffInfoDescText, m_buffNameText);
 			break;
 		case InnerPowerUnitTypeWrap.BattleAssit:
 			text = "AbilitySimple";
-			CharacterUtil.ShowPropertyGroup(m_propertyGroup, _1.Properties);
+			CharacterUtil.ShowPropertyGroup(m_propertyGroup, p1.Properties);
 			m_buffInfoTextParent.anchoredPosition = new Vector2(m_buffInfoTextParent.anchoredPosition.x, 0f);
-			CharacterInnerUIUtil.UpdateBattleAssitTool(_1.BattleAssistId, m_buffInfoDescText, m_buffNameText);
-			UpdateAssistInfo(_1.BattleAssistId, _1);
+			CharacterInnerUIUtil.UpdateBattleAssitTool(p1.BattleAssistId, m_buffInfoDescText, m_buffNameText);
+			UpdateAssistInfo(p1.BattleAssistId, p3);
 			break;
 		case InnerPowerUnitTypeWrap.SSKILL:
 		{
 			text = "Ability";
-			CharacterUtil.ShowPropertyGroup(m_propertyGroup, _1.Properties);
-			InnerPowerSkillInfo innerSkill = CharacterInnerUIUtil.GetInnerSkill(_1, _1);
-			UpdateSkillTip(innerSkill.Id, innerSkill.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill, _1);
+			CharacterUtil.ShowPropertyGroup(m_propertyGroup, p1.Properties);
+			InnerPowerSkillInfo innerSkill = CharacterInnerUIUtil.GetInnerSkill(p3, p1);
+			UpdateSkillTip(innerSkill.Id, innerSkill.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill, p3);
 			break;
 		}
 		case InnerPowerUnitTypeWrap.DSKILL:
 			text = "Skill";
-			UpdateSkillTip(_1.Id, _1.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill, _1);
+			UpdateSkillTip(p2.Id, p2.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill, p3);
 			break;
 		case InnerPowerUnitTypeWrap.PropertyExt:
 		case InnerPowerUnitTypeWrap.WeaponLevel:
 		{
 			text = "AllAttributes";
-			CharacterUtil.ShowPropertyGroup(m_propertyGroup, _1.Properties);
-			string text2 = ((innerPowerUnitTypeWrap == InnerPowerUnitTypeWrap.PropertyExt) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerPropertyExt) : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VarstrInfo_3), _1.WeaponLevel));
+			CharacterUtil.ShowPropertyGroup(m_propertyGroup, p1.Properties);
+			string text2 = ((innerPowerUnitTypeWrap == InnerPowerUnitTypeWrap.PropertyExt) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerPropertyExt) : string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_VarstrInfo_3), p1.WeaponLevel));
 			m_passiveInfoText.text = text2;
 			break;
 		}
 		case InnerPowerUnitTypeWrap.Property:
 			text = "Attributes";
-			CharacterUtil.ShowPropertyGroup(m_propertyGroup, _1.Properties);
+			CharacterUtil.ShowPropertyGroup(m_propertyGroup, p1.Properties);
 			break;
 		}
 		if (!string.IsNullOrEmpty(text))
@@ -149,51 +149,51 @@ public class InnerUpgradeUnitResultUIController : MonoBehaviour
 		}
 	}
 
-	private void UpdateSkillTip(int _1, SkillTypeEnum _1, int _1)
+	private void UpdateSkillTip(int p1, SkillTypeEnum p2, int p3)
 	{
-		SkillUIInfo skillUIInfo = new SkillUIInfo(_1, _1);
-		Text text = (ShowFormatSkillDesc(skillUIInfo) ? null : m_skillDescText);
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, m_costGroup, m_skillNameText, text);
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, m_skillcdText, m_skillTypeText, m_skillRangeText, m_skillSelectRangeText);
-		string text2 = SkillUIInfo._0024atb(_1, _1);
-		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(_1);
-		m_skillIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(staticActor, text2));
+		SkillUIInfo p4 = new SkillUIInfo(p1, p2);
+		Text p5 = (ShowFormatSkillDesc(p4) ? null : m_skillDescText);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p4, m_costGroup, m_skillNameText, p5);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p4, m_skillcdText, m_skillTypeText, m_skillRangeText, m_skillSelectRangeText);
+		string p6 = SkillUIInfo._0024HTb(p1, p2);
+		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(p3);
+		m_skillIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(staticActor, p6));
 	}
 
-	private bool ShowFormatSkillDesc(SkillUIInfo _1)
+	private bool ShowFormatSkillDesc(SkillUIInfo p1)
 	{
-		m_formatSkillDescParent.SetActiveSafely(_1: false);
-		m_skillDescParent.SetActiveSafely(_1: false);
-		if (m_formatDescCtrl == null || _1 == null)
+		m_formatSkillDescParent.SetActiveSafely(p2: false);
+		m_skillDescParent.SetActiveSafely(p2: false);
+		if (m_formatDescCtrl == null || p1 == null)
 		{
-			m_skillDescParent.SetActiveSafely(_1: true);
+			m_skillDescParent.SetActiveSafely(p2: true);
 			return false;
 		}
-		if (!m_formatDescCtrl.ShowFormatDesc(_1.m_desc, _1.m_skillType))
+		if (!m_formatDescCtrl.ShowFormatDesc(p1.m_desc, p1.m_skillType))
 		{
-			m_skillDescParent.SetActiveSafely(_1: true);
+			m_skillDescParent.SetActiveSafely(p2: true);
 			return false;
 		}
-		m_formatSkillDescParent.SetActiveSafely(_1: true);
+		m_formatSkillDescParent.SetActiveSafely(p2: true);
 		return true;
 	}
 
-	private void UpdateAssistInfo(int _1, int _1)
+	private void UpdateAssistInfo(int p1, int p2)
 	{
 		m_assistCondPool.Deactive();
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p1);
 		if (!string.IsNullOrEmpty(configDataBattleAssistInfo.Icon))
 		{
 			m_assistIcon.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
 		}
-		bool _2 = false;
-		BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController = m_assistCondPool.Allocate(out _2);
-		battleAssistConditionBaseItemUIController.UpdateInfo(_1);
+		bool p3 = false;
+		BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController = m_assistCondPool.Allocate(out p3);
+		battleAssistConditionBaseItemUIController.UpdateInfo(p2);
 		Button btn = battleAssistConditionBaseItemUIController.gameObject.GetOrAddComponent<Button>();
 		btn.onClick.RemoveAllListeners();
 		btn.onClick.AddListener(() =>
 		{
-			CharacterAssistTipUITask.StartTask(btn.gameObject, _1, null);
+			CharacterAssistTipUITask.StartTask(btn.gameObject, p2, null);
 		});
 		ConfigDataBattleAssistActiveCondGroupInfo configDataBattleAssistActiveCondGroupInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondGroupInfo(configDataBattleAssistInfo.AssistActiveCondGroup);
 		if (configDataBattleAssistActiveCondGroupInfo == null)
@@ -205,7 +205,7 @@ public class InnerUpgradeUnitResultUIController : MonoBehaviour
 			ConfigDataBattleAssistActiveCondInfo activeCondInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondInfo(activeCond);
 			if (activeCondInfo != null)
 			{
-				battleAssistConditionBaseItemUIController = m_assistCondPool.Allocate(out _2);
+				battleAssistConditionBaseItemUIController = m_assistCondPool.Allocate(out p3);
 				battleAssistConditionBaseItemUIController.UpdateInfo(activeCondInfo);
 				Button orAddComponent = battleAssistConditionBaseItemUIController.gameObject.GetOrAddComponent<Button>();
 				orAddComponent.onClick.RemoveAllListeners();
@@ -217,17 +217,17 @@ public class InnerUpgradeUnitResultUIController : MonoBehaviour
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("skill"))
+		if (p1.Equals("skill"))
 		{
 			float width = transform.parent.parent.GetComponent<RectTransform>().rect.width;
-			CommonSkillSimpleDescUIController.ShowSkillDesc(_1, transform.parent.parent, new Vector2(0f - width, 0f));
+			CommonSkillSimpleDescUIController.ShowSkillDesc(p2, transform.parent.parent, new Vector2(0f - width, 0f));
 		}
-		else if (_1.Equals("buff"))
+		else if (p1.Equals("buff"))
 		{
 			float width2 = transform.parent.parent.GetComponent<RectTransform>().rect.width;
-			CommonSkillSimpleDescUIController.ShowBuffDesc(_1, transform.parent.parent, new Vector2(0f - width2, 0f));
+			CommonSkillSimpleDescUIController.ShowBuffDesc(p2, transform.parent.parent, new Vector2(0f - width2, 0f));
 		}
 	}
 }

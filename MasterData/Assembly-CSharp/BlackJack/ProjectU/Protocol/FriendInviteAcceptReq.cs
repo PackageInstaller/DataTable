@@ -37,11 +37,11 @@ public sealed class FriendInviteAcceptReq : IMessage<FriendInviteAcceptReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public FriendInviteAcceptReq(FriendInviteAcceptReq _1)
+	public FriendInviteAcceptReq(FriendInviteAcceptReq p1)
 		: this()
 	{
-		InviterUserIds_ = _1.InviterUserIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InviterUserIds_ = p1.InviterUserIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class FriendInviteAcceptReq : IMessage<FriendInviteAcceptReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FriendInviteAcceptReq);
+		return Equals(p1 as FriendInviteAcceptReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FriendInviteAcceptReq _1)
+	public bool Equals(FriendInviteAcceptReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!InviterUserIds_.Equals(_1.InviterUserIds_))
+		if (!InviterUserIds_.Equals(p1.InviterUserIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class FriendInviteAcceptReq : IMessage<FriendInviteAcceptReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		InviterUserIds_.WriteTo(_1, _repeated_InviterUserIds_codec);
+		InviterUserIds_.WriteTo(p1, _repeated_InviterUserIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class FriendInviteAcceptReq : IMessage<FriendInviteAcceptReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FriendInviteAcceptReq _1)
+	public void MergeFrom(FriendInviteAcceptReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			InviterUserIds_.Add(_1.InviterUserIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			InviterUserIds_.Add(p1.InviterUserIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 18)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				InviterUserIds_.AddEntriesFrom(_1, _repeated_InviterUserIds_codec);
+				InviterUserIds_.AddEntriesFrom(p1, _repeated_InviterUserIds_codec);
 			}
 		}
 	}

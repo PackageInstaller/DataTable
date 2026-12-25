@@ -29,18 +29,18 @@ public class InnerAwakenPropertyItemUIController : MonoBehaviour
 		m_iconBg = transform.Find("IconBg").GetComponent<Image>();
 	}
 
-	public void UpdateView(int _1, PropertiesId _1, int _1, int _1, bool _1)
+	public void UpdateView(int p1, PropertiesId p2, int p3, int p4, bool p5)
 	{
-		transform.SetActiveSafely(_1);
-		m_id = _1;
-		if (_1 && !(null == m_nameTxt))
+		transform.SetActiveSafely(p5);
+		m_id = p2;
+		if (p5 && !(null == m_nameTxt))
 		{
-			m_progress.fillAmount = (float)_1 / ((float)_1 * 1f);
-			m_valueTxt.text = ((_1 >= _1) ? string.Format("<color=#814031FF>{0}</color>", _1 + "/" + _1) : string.Format("<color=#7D693FFF>{0}</color>", _1 + "/" + _1));
-			ConfigDataInnerForceRefinedProperties configDataInnerForceRefinedProperties = ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedProperties((int)_1);
+			m_progress.fillAmount = (float)p4 / ((float)p3 * 1f);
+			m_valueTxt.text = ((p4 >= p3) ? string.Format("<color=#814031FF>{0}</color>", p4 + "/" + p3) : string.Format("<color=#7D693FFF>{0}</color>", p4 + "/" + p3));
+			ConfigDataInnerForceRefinedProperties configDataInnerForceRefinedProperties = ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedProperties((int)p2);
 			if (configDataInnerForceRefinedProperties != null)
 			{
-				m_nameTxt.text = ConfigDataUtils._0024MGb(configDataInnerForceRefinedProperties.NameStrKey);
+				m_nameTxt.text = ConfigDataUtils._0024Shb(configDataInnerForceRefinedProperties.NameStrKey);
 				m_icon.sprite = AssetUtility.GetSprite(configDataInnerForceRefinedProperties.Icon);
 				m_iconBg.sprite = AssetUtility.GetSprite(configDataInnerForceRefinedProperties.IconGrey);
 				m_icon.SetNativeSize();

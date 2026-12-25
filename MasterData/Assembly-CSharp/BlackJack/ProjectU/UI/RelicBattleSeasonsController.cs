@@ -42,33 +42,33 @@ public class RelicBattleSeasonsController : UIControllerBase
 		m_historyBtn.onClick.AddListener(() =>
 		{
 			bool flag = m_stateCtrl.CheckCurrentUIState("Down");
-			ShowOrHidePanel(!flag, _1: true);
+			ShowOrHidePanel(!flag, p2: true);
 		});
 		m_closeBtn.onClick.AddListener(() =>
 		{
-			ShowOrHidePanel(false, true);
+			ShowOrHidePanel(p1: false, p2: true);
 		});
 	}
 
-	public void ShowOrHidePanel(bool _1, bool _1)
+	public void ShowOrHidePanel(bool p1, bool p2)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Down" : "Up", _1);
+		m_stateCtrl.SetToUIStateExtra(p1 ? "Down" : "Up", p2);
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
-		int num = 0;
+		int p2 = 0;
 		bool flag = true;
 		int curEntryId = RelicBattleMainUtil.GetCurEntryId();
-		bool _2;
-		foreach (RelicBattleEntryInfo item in GameStaticVar.gamePlayer._0024EZd())
+		bool p3;
+		foreach (RelicBattleEntryInfo item in GameStaticVar.gamePlayer._0024GAD())
 		{
 			if (item.Id == curEntryId)
 			{
 				flag = false;
 			}
-			RelicBattleSeasonItemController relicBattleSeasonItemController = m_seasonPool.Refresh(num++, out _2);
-			if (_2)
+			RelicBattleSeasonItemController relicBattleSeasonItemController = m_seasonPool.Refresh(p2++, out p3);
+			if (p3)
 			{
 				relicBattleSeasonItemController.EventOnSelect = OnSeasonItemClick;
 			}
@@ -76,24 +76,24 @@ public class RelicBattleSeasonsController : UIControllerBase
 		}
 		if (flag)
 		{
-			RelicBattleSeasonItemController relicBattleSeasonItemController2 = m_seasonPool.Refresh(num++, out _2);
-			if (_2)
+			RelicBattleSeasonItemController relicBattleSeasonItemController2 = m_seasonPool.Refresh(p2++, out p3);
+			if (p3)
 			{
 				relicBattleSeasonItemController2.EventOnSelect = OnSeasonItemClick;
 			}
 			relicBattleSeasonItemController2.UpdatePanel(curEntryId);
 		}
-		m_seasonPool.DeactiveFrom(num);
-		m_selectSeasonTxt.text = RelicBattleRankUITask.GetSeasonStr(_1);
-		m_selectSeasonName.text = RelicBattleRankUITask.GetSeasonNameStr(_1);
+		m_seasonPool.DeactiveFrom(p2);
+		m_selectSeasonTxt.text = RelicBattleRankUITask.GetSeasonStr(p1);
+		m_selectSeasonName.text = RelicBattleRankUITask.GetSeasonNameStr(p1);
 	}
 
-	private void OnSeasonItemClick(int _1)
+	private void OnSeasonItemClick(int p1)
 	{
-		ShowOrHidePanel(false, false);
+		ShowOrHidePanel(p1: false, p2: false);
 		if (OnSelectSeasonEvent != null)
 		{
-			OnSelectSeasonEvent(_1);
+			OnSelectSeasonEvent(p1);
 		}
 	}
 }

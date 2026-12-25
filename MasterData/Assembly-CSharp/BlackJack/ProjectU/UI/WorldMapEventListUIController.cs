@@ -54,31 +54,31 @@ public sealed class WorldMapEventListUIController : UIControllerBase
 
 	public event Action<IPointEvent> EventOnSweepCb;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(IPointNode _1)
+	public void UpdateView(IPointNode p1)
 	{
-		PointNode = _1 as PointNode;
+		PointNode = p1 as PointNode;
 		m_sweepItemId = 0;
 		m_itemPool.Deactive();
-		foreach (IPointEvent item in _1._0024wME())
+		foreach (IPointEvent item in p1._0024NoE())
 		{
 			if (WorldMapUtil.CanEventStart(item))
 			{
-				bool _2 = false;
-				WorldMapEventItemUIController worldMapEventItemUIController = m_itemPool.Allocate(out _2);
+				bool p2 = false;
+				WorldMapEventItemUIController worldMapEventItemUIController = m_itemPool.Allocate(out p2);
 				worldMapEventItemUIController.ShowItem(item);
-				if (_2)
+				if (p2)
 				{
 					worldMapEventItemUIController.EventOnItem += OnItemCb;
 					worldMapEventItemUIController.EventOnBless += OnBlessCb;
 					worldMapEventItemUIController.EventOnSweepCb += OnEventSweepCb;
 				}
-				ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(item._0024LME().EventId);
+				ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(item._0024doE().EventId);
 				if (configDataWayPointEventLogicFuncInfo != null && configDataWayPointEventLogicFuncInfo.IsSweep && configDataWayPointEventLogicFuncInfo.ItemId != 0)
 				{
 					m_sweepItemId = configDataWayPointEventLogicFuncInfo.ItemId;
@@ -92,14 +92,14 @@ public sealed class WorldMapEventListUIController : UIControllerBase
 	{
 		if (m_sweepItemId != 0 && ConfigDataLoader.Instance.GetConfigDataItemInfo(m_sweepItemId) != null)
 		{
-			m_borderImage.SetActiveSafely(_1: true);
+			m_borderImage.SetActiveSafely(p2: true);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_sweepItemId);
 			m_sweepIconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			m_sweepTextNum.text = m_playerContext.GamePlayer._0024Qtd(m_sweepItemId, configDataItemInfo.ItemType).ToString();
+			m_sweepTextNum.text = m_playerContext.GamePlayer._0024Sud(m_sweepItemId, configDataItemInfo.ItemType).ToString();
 		}
 		else
 		{
-			m_borderImage.SetActiveSafely(_1: false);
+			m_borderImage.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -108,7 +108,7 @@ public sealed class WorldMapEventListUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_bGBlackImage.onClick.AddListener(OnBackCb);
 		m_itemPool.Setup(m_item1, m_itemGroup);
-		m_item1.SetActiveSafely(_1: false);
+		m_item1.SetActiveSafely(p2: false);
 		m_borderImage.onClick.AddListener(OnShowSweepItem);
 		m_borderImage.GetComponent<Image>().raycastTarget = true;
 	}
@@ -121,27 +121,27 @@ public sealed class WorldMapEventListUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemCb(IPointEvent _1)
+	private void OnItemCb(IPointEvent p1)
 	{
 		if (EventOnEnter != null)
 		{
-			EventOnEnter(_1);
+			EventOnEnter(p1);
 		}
 	}
 
-	private void OnBlessCb(GameObject _1, ConfigDataWayPointEventInfo _1)
+	private void OnBlessCb(GameObject p1, ConfigDataWayPointEventInfo p2)
 	{
 		if (EventOnBless != null)
 		{
-			EventOnBless(_1, _1);
+			EventOnBless(p1, p2);
 		}
 	}
 
-	private void OnEventSweepCb(IPointEvent _1)
+	private void OnEventSweepCb(IPointEvent p1)
 	{
 		if (EventOnSweepCb != null)
 		{
-			EventOnSweepCb(_1);
+			EventOnSweepCb(p1);
 		}
 	}
 

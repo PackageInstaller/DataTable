@@ -152,7 +152,7 @@ public sealed class ConfigDataTearlessGateFacultyLevelInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateFacultyLevelInfo()
@@ -160,19 +160,19 @@ public sealed class ConfigDataTearlessGateFacultyLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateFacultyLevelInfo(ConfigDataTearlessGateFacultyLevelInfo _1)
+	public ConfigDataTearlessGateFacultyLevelInfo(ConfigDataTearlessGateFacultyLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FacultyId_ = _1.FacultyId_;
-		Level_ = _1.Level_;
-		UnlockFacultyLevel_ = _1.UnlockFacultyLevel_;
-		UnlockConds_ = _1.UnlockConds_.Clone();
-		NeedItems_ = _1.NeedItems_.Clone();
-		EffectIds_ = _1.EffectIds_.Clone();
-		ItemStateName_ = _1.ItemStateName_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FacultyId_ = p1.FacultyId_;
+		Level_ = p1.Level_;
+		UnlockFacultyLevel_ = p1.UnlockFacultyLevel_;
+		UnlockConds_ = p1.UnlockConds_.Clone();
+		NeedItems_ = p1.NeedItems_.Clone();
+		EffectIds_ = p1.EffectIds_.Clone();
+		ItemStateName_ = p1.ItemStateName_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -182,59 +182,59 @@ public sealed class ConfigDataTearlessGateFacultyLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateFacultyLevelInfo);
+		return Equals(p1 as ConfigDataTearlessGateFacultyLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateFacultyLevelInfo _1)
+	public bool Equals(ConfigDataTearlessGateFacultyLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FacultyId != _1.FacultyId)
+		if (FacultyId != p1.FacultyId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (UnlockFacultyLevel != _1.UnlockFacultyLevel)
+		if (UnlockFacultyLevel != p1.UnlockFacultyLevel)
 		{
 			return false;
 		}
-		if (!UnlockConds_.Equals(_1.UnlockConds_))
+		if (!UnlockConds_.Equals(p1.UnlockConds_))
 		{
 			return false;
 		}
-		if (!NeedItems_.Equals(_1.NeedItems_))
+		if (!NeedItems_.Equals(p1.NeedItems_))
 		{
 			return false;
 		}
-		if (!EffectIds_.Equals(_1.EffectIds_))
+		if (!EffectIds_.Equals(p1.EffectIds_))
 		{
 			return false;
 		}
-		if (ItemStateName != _1.ItemStateName)
+		if (ItemStateName != p1.ItemStateName)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -282,44 +282,44 @@ public sealed class ConfigDataTearlessGateFacultyLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FacultyId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FacultyId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FacultyId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (UnlockFacultyLevel != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(UnlockFacultyLevel);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(UnlockFacultyLevel);
 		}
-		UnlockConds_.WriteTo(_1, _repeated_UnlockConds_codec);
-		NeedItems_.WriteTo(_1, _repeated_NeedItems_codec);
-		EffectIds_.WriteTo(_1, _repeated_EffectIds_codec);
+		UnlockConds_.WriteTo(p1, _repeated_UnlockConds_codec);
+		NeedItems_.WriteTo(p1, _repeated_NeedItems_codec);
+		EffectIds_.WriteTo(p1, _repeated_EffectIds_codec);
 		if (ItemStateName.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(ItemStateName);
+			p1.WriteRawTag(74);
+			p1.WriteString(ItemStateName);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -362,32 +362,32 @@ public sealed class ConfigDataTearlessGateFacultyLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateFacultyLevelInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateFacultyLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.FacultyId != 0)
+		if (p1.FacultyId != 0)
 		{
-			FacultyId = _1.FacultyId;
+			FacultyId = p1.FacultyId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.UnlockFacultyLevel != 0)
+		if (p1.UnlockFacultyLevel != 0)
 		{
-			UnlockFacultyLevel = _1.UnlockFacultyLevel;
+			UnlockFacultyLevel = p1.UnlockFacultyLevel;
 		}
 		if (UnlockConds_ == CommonFields.DefaultKeyValueInfos)
 		{
 			UnlockConds_ = CommonFields.TempKeyValueInfos;
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 			if (UnlockConds_.Count != 0)
 			{
 				CommonFields.TempKeyValueInfos = new RepeatedField<KeyValueInfo>();
@@ -399,12 +399,12 @@ public sealed class ConfigDataTearlessGateFacultyLevelInfo : IMessage<ConfigData
 		}
 		else
 		{
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 		}
 		if (NeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			NeedItems_ = CommonFields.TempItemInfos;
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 			if (NeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -416,12 +416,12 @@ public sealed class ConfigDataTearlessGateFacultyLevelInfo : IMessage<ConfigData
 		}
 		else
 		{
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 		}
 		if (EffectIds_ == CommonFields.DefaultInts)
 		{
 			EffectIds_ = CommonFields.TempInts;
-			EffectIds_.Add(_1.EffectIds_);
+			EffectIds_.Add(p1.EffectIds_);
 			if (EffectIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -433,47 +433,47 @@ public sealed class ConfigDataTearlessGateFacultyLevelInfo : IMessage<ConfigData
 		}
 		else
 		{
-			EffectIds_.Add(_1.EffectIds_);
+			EffectIds_.Add(p1.EffectIds_);
 		}
-		if (_1.ItemStateName.Length != 0)
+		if (p1.ItemStateName.Length != 0)
 		{
-			ItemStateName = _1.ItemStateName;
+			ItemStateName = p1.ItemStateName;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FacultyId = _1.ReadInt32();
+				FacultyId = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				UnlockFacultyLevel = _1.ReadInt32();
+				UnlockFacultyLevel = p1.ReadInt32();
 				break;
 			case 50u:
 				if (UnlockConds_ == CommonFields.DefaultKeyValueInfos)
 				{
 					UnlockConds_ = CommonFields.TempKeyValueInfos;
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 					if (UnlockConds_.Count != 0)
 					{
 						CommonFields.TempKeyValueInfos = new RepeatedField<KeyValueInfo>();
@@ -485,14 +485,14 @@ public sealed class ConfigDataTearlessGateFacultyLevelInfo : IMessage<ConfigData
 				}
 				else
 				{
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 				}
 				break;
 			case 58u:
 				if (NeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					NeedItems_ = CommonFields.TempItemInfos;
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 					if (NeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -504,7 +504,7 @@ public sealed class ConfigDataTearlessGateFacultyLevelInfo : IMessage<ConfigData
 				}
 				else
 				{
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 				}
 				break;
 			case 64u:
@@ -512,7 +512,7 @@ public sealed class ConfigDataTearlessGateFacultyLevelInfo : IMessage<ConfigData
 				if (EffectIds_ == CommonFields.DefaultInts)
 				{
 					EffectIds_ = CommonFields.TempInts;
-					EffectIds_.AddEntriesFrom(_1, _repeated_EffectIds_codec);
+					EffectIds_.AddEntriesFrom(p1, _repeated_EffectIds_codec);
 					if (EffectIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -524,14 +524,14 @@ public sealed class ConfigDataTearlessGateFacultyLevelInfo : IMessage<ConfigData
 				}
 				else
 				{
-					EffectIds_.AddEntriesFrom(_1, _repeated_EffectIds_codec);
+					EffectIds_.AddEntriesFrom(p1, _repeated_EffectIds_codec);
 				}
 				break;
 			case 74u:
-				ItemStateName = string.Intern(_1.ReadString());
+				ItemStateName = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -10,14 +10,14 @@ using Google.Protobuf.Collections;
 
 namespace BlackJack.ProjectU.Common.Components.Base;
 
-public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase(_1), IGamePlayerCompBagBase, IGamePlayerBagBase, IGamePlayerComp
+public class GamePlayerCompBagBase(IGamePlayerCompOwner p1) : GamePlayerCompBase(p1), IGamePlayerCompBagBase, IGamePlayerBagBase, IGamePlayerComp
 {
 	protected DateTime m_checkTitleLastTime = DateTime.MinValue;
 
 	public static int s_checkTitlePeriodSeconds = 60;
 
 	[CompilerGenerated]
-	private Action<int> _0024RHb;
+	private Action<int> _0024pib;
 
 	protected IBagDataContainerBase m_dcBase;
 
@@ -41,33 +41,33 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 
 	protected SuhunAutoPutHelper m_suhunAutoPutHelper = new SuhunAutoPutHelper();
 
-	private const int _0024sHb = 100;
+	private const int _0024Pib = 100;
 
 	public event Action<int> EventOnPlayerTitleTimeout
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action<int> action = _0024RHb;
+			Action<int> action = _0024pib;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024RHb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024pib, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int> action = _0024RHb;
+			Action<int> action = _0024pib;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024RHb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024pib, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -85,85 +85,85 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 			return false;
 		}
 		m_itemEventManager = new BagItemEventManager();
-		m_dcBase = _0024fQB()._0024wPd();
-		m_compCharacterBase = _0024fQB()._0024ypD<GamePlayerCompCharacterBase>("Character");
-		m_compPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compComposeBase = _0024fQB()._0024ypD<IGamePlayerCompComposeBase>("Compose");
-		m_compSummaryBase = _0024fQB()._0024ypD<IGamePlayerCompSummaryBase>("Summary");
-		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compSoulPlanBase = _0024fQB()._0024ypD<IGamePlayerCompSoulPlanBase>("SoulPlan");
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
+		m_dcBase = _0024NrB()._0024yQd();
+		m_compCharacterBase = _0024NrB()._0024aQD<GamePlayerCompCharacterBase>("Character");
+		m_compPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compComposeBase = _0024NrB()._0024aQD<IGamePlayerCompComposeBase>("Compose");
+		m_compSummaryBase = _0024NrB()._0024aQD<IGamePlayerCompSummaryBase>("Summary");
+		m_compFuncOpenBase = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compSoulPlanBase = _0024NrB()._0024aQD<IGamePlayerCompSoulPlanBase>("SoulPlan");
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		m_compCharacterBase = _0024fQB()._0024ypD<GamePlayerCompCharacterBase>("Character");
-		m_compBasicBase = _0024fQB()._0024ypD<GamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compCharacterBase = _0024NrB()._0024aQD<GamePlayerCompCharacterBase>("Character");
+		m_compBasicBase = _0024NrB()._0024aQD<GamePlayerCompBasicCtxBase>("BasicCtx");
 		return true;
 	}
 
-	public override bool _0024Kvd()
+	public override bool _0024Mwd()
 	{
-		if (!base._0024Kvd())
+		if (!base._0024Mwd())
 		{
 			return false;
 		}
-		_0024xLB();
-		_0024EmB();
+		_0024FMB();
+		_0024nMB();
 		return true;
 	}
 
-	public override void _0024DUd(uint _1)
+	public override void _0024FVd(uint p1)
 	{
-		base._0024DUd(_1);
-		if (m_compBasicBase._0024NTd() >= m_checkTitleLastTime.AddSeconds(s_checkTitlePeriodSeconds))
+		base._0024FVd(p1);
+		if (m_compBasicBase._0024PUd() >= m_checkTitleLastTime.AddSeconds(s_checkTitlePeriodSeconds))
 		{
-			_0024xLB();
-			_0024EmB();
-			m_checkTitleLastTime = m_compBasicBase._0024NTd();
+			_0024FMB();
+			_0024nMB();
+			m_checkTitleLastTime = m_compBasicBase._0024PUd();
 		}
 	}
 
-	public T _0024jhD<T>(ItemType _1, int _1) where T : BagItem
+	public T _0024liD<T>(ItemType p1, int p2) where T : BagItem
 	{
-		return m_dcBase._0024ite<T>(_1, _1);
+		return m_dcBase._0024xue<T>(p1, p2);
 	}
 
-	public T _0024JhD<T>(long _1) where T : BagItem
+	public T _0024LiD<T>(long p1) where T : BagItem
 	{
-		return m_dcBase._0024Ite<T>(_1);
+		return m_dcBase._0024Xue<T>(p1);
 	}
 
-	public IEnumerable<T> _0024khD<T>(ItemType _1) where T : BagItem
+	public IEnumerable<T> _0024miD<T>(ItemType p1) where T : BagItem
 	{
 		List<T> list = new List<T>();
-		foreach (T item in m_dcBase._0024Hte<T>(_1))
+		foreach (T item in m_dcBase._0024Wue<T>(p1))
 		{
 			list.Add(item);
 		}
 		return list;
 	}
 
-	public IEnumerable<T> _0024KhD<T>(ItemType _1, int _1) where T : BagItem
+	public IEnumerable<T> _0024MiD<T>(ItemType p1, int p2) where T : BagItem
 	{
 		List<T> list = new List<T>();
-		if (BagItemHelper._0024OLB(_1))
+		if (BagItemHelper._0024xmB(p1))
 		{
-			foreach (T item in m_dcBase._0024jte<T>())
+			foreach (T item in m_dcBase._0024yue<T>())
 			{
-				if (item.m_type == _1 && item.m_itemId == _1)
+				if (item.m_type == p1 && item.m_itemId == p2)
 				{
 					list.Add(item);
 				}
 			}
 			return list;
 		}
-		T val = _0024jhD<T>(_1, _1);
+		T val = _0024liD<T>(p1, p2);
 		if (val != null)
 		{
 			list.Add(val);
@@ -171,23 +171,23 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return list;
 	}
 
-	public IEnumerable<T> _0024lhD<T>() where T : BagItem
+	public IEnumerable<T> _0024niD<T>() where T : BagItem
 	{
 		List<T> list = new List<T>();
-		foreach (T item in m_dcBase._0024jte<T>())
+		foreach (T item in m_dcBase._0024yue<T>())
 		{
 			list.Add(item);
 		}
 		return list;
 	}
 
-	public IEnumerable<T> _0024LhD<T>(ItemFunType _1) where T : BagItem
+	public IEnumerable<T> _0024NiD<T>(ItemFunType p1) where T : BagItem
 	{
 		List<T> list = new List<T>();
-		foreach (T item in m_dcBase._0024jte<T>())
+		foreach (T item in m_dcBase._0024yue<T>())
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.m_itemId);
-			if (configDataItemInfo != null && configDataItemInfo.FunType == _1)
+			if (configDataItemInfo != null && configDataItemInfo.FunType == p1)
 			{
 				list.Add(item);
 			}
@@ -195,182 +195,182 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return list;
 	}
 
-	public void _0024mhD(ItemType _1, int _1, int _1, GameFunctionType _1, string _1 = null)
+	public void _0024oiD(ItemType p1, int p2, int p3, GameFunctionType p4, string p5 = null)
 	{
-		if (BagItemHelper._0024OLB(_1))
+		if (BagItemHelper._0024xmB(p1))
 		{
-			_0024HQB("实例化物品请使用AddItem(InstanceId)添加");
+			_0024qrB("实例化物品请使用AddItem(InstanceId)添加");
 			return;
 		}
-		_0024wLB(_1, _1, _1);
-		m_operateLog.OutputItemOperateLog(_1, _1, _1, _1, _1);
+		_0024EMB(p1, p2, p3);
+		m_operateLog.OutputItemOperateLog(p1, p2, p3, p4, p5);
 	}
 
-	public void _0024MhD(ItemType _1, int _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null)
+	public void _0024OiD(ItemType p1, int p2, int p3, GameFunctionType p4, string p5 = null, string p6 = null)
 	{
-		if (_0024vLB(_1))
+		if (_0024DMB(p1))
 		{
-			long num = BagItem._0024vDb(_1, _1);
-			_0024ohD(num, _1, _1, _1, _1);
+			long p7 = BagItem._0024AEb(p1, p2);
+			_0024qiD(p7, p3, p4, p5, p6);
 		}
-		else if (_1 == ItemType.ItemType_Currency)
+		else if (p1 == ItemType.ItemType_Currency)
 		{
-			m_compBasicBase._0024eID((CurrencyType)_1, -_1, _1, _1);
+			m_compBasicBase._0024gJD((CurrencyType)p2, -p3, p4, p5);
 		}
 	}
 
-	public void _0024nhD(long _1, GameFunctionType _1, string _1 = null)
+	public void _0024piD(long p1, GameFunctionType p2, string p3 = null)
 	{
-		BagItem bagItem = _0024JhD<BagItem>(_1);
+		BagItem bagItem = _0024LiD<BagItem>(p1);
 		if (bagItem != null)
 		{
-			_0024ohD(_1, bagItem.m_count, _1, _1);
+			_0024qiD(p1, bagItem.m_count, p2, p3);
 		}
 	}
 
-	public void _0024NhD(BagItem _1, GameFunctionType _1, string _1 = null, Dictionary<string, object> _1 = null)
+	public void _0024PiD(BagItem p1, GameFunctionType p2, string p3 = null, Dictionary<string, object> p4 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_0024WLB(_1);
-			string text = null;
-			if (_1 is InstanceBagItem instanceBagItem)
+			_0024fMB(p1);
+			string p5 = null;
+			if (p1 is InstanceBagItem instanceBagItem)
 			{
-				text = instanceBagItem._0024Dhd(_1);
+				p5 = instanceBagItem._0024Fid(p4);
 			}
-			m_operateLog.OutputItemOperateLog(_1.m_type, _1.m_itemId, _1.m_count, _1, _1, text);
+			m_operateLog.OutputItemOperateLog(p1.m_type, p1.m_itemId, p1.m_count, p2, p3, p5);
 		}
 	}
 
-	public void _0024ohD(long _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null)
+	public void _0024qiD(long p1, int p2, GameFunctionType p3, string p4 = null, string p5 = null)
 	{
-		BagItem bagItem = _0024JhD<BagItem>(_1);
+		BagItem bagItem = _0024LiD<BagItem>(p1);
 		if (bagItem == null)
 		{
 			return;
 		}
-		if (_0024XHD(_1))
+		if (_0024ZID(p1))
 		{
-			int num = _0024yHD(_1);
-			if (!m_compCharacterBase._0024lND(num, _1, out var _2))
+			int num = _0024ajD(p1);
+			if (!m_compCharacterBase._0024nOD(num, p1, out var p6))
 			{
-				_0024hQB("take down soul from character Result:{0} charId:{1} soulInstanceId:{2}", _2, num, _1);
+				_0024PrB("take down soul from character Result:{0} charId:{1} soulInstanceId:{2}", p6, num, p1);
 				return;
 			}
 		}
 		else
 		{
-			int num2 = _0024aHD(_1);
+			int num2 = _0024cID(p1);
 			if (num2 > 0)
 			{
-				InstanceBagItem instanceBagItem = _0024JhD<InstanceBagItem>(_1);
+				InstanceBagItem instanceBagItem = _0024LiD<InstanceBagItem>(p1);
 				if (instanceBagItem != null)
 				{
 					ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(instanceBagItem.m_itemId);
 					if (configDataEnchantmentScrollInfo != null)
 					{
-						if (!m_compCharacterBase._0024YMD(num2, configDataEnchantmentScrollInfo.Equip, out var _3))
+						if (!m_compCharacterBase._0024AoD(num2, configDataEnchantmentScrollInfo.Equip, out var p7))
 						{
-							_0024hQB("TakeDownJewelry scroll from character Result:{0} charId:{1} scrollInstanceId:{2}", _3, num2, _1);
+							_0024PrB("TakeDownJewelry scroll from character Result:{0} charId:{1} scrollInstanceId:{2}", p7, num2, p1);
 							return;
 						}
-						m_compCharacterBase._0024zMD(num2, configDataEnchantmentScrollInfo.Equip);
-						_0024gQB("TakeDownJewelry scroll from character charId:{0} scrollInstanceId:{1}", num2, _1);
+						m_compCharacterBase._0024boD(num2, configDataEnchantmentScrollInfo.Equip);
+						_0024OrB("TakeDownJewelry scroll from character charId:{0} scrollInstanceId:{1}", num2, p1);
 					}
 				}
 			}
 		}
-		m_dcBase._0024Kte(_1, _1);
+		m_dcBase._0024Zue(p1, p2);
 		ObjectGameEvent objectGameEvent = new ObjectGameEvent(GameEventIdDefine.ItemRemove, 3);
-		objectGameEvent._0024chb(0, bagItem.m_itemId);
-		objectGameEvent._0024chb(1, _1);
-		objectGameEvent._0024chb(2, _1);
-		m_compPipeBase._0024QsD(objectGameEvent);
+		objectGameEvent._0024iHb(0, bagItem.m_itemId);
+		objectGameEvent._0024iHb(1, p2);
+		objectGameEvent._0024iHb(2, p1);
+		m_compPipeBase._0024StD(objectGameEvent);
 		string text = null;
 		if (bagItem is InstanceBagItem)
 		{
-			text = (bagItem as InstanceBagItem)._0024Dhd();
+			text = (bagItem as InstanceBagItem)._0024Fid();
 		}
-		if (text == null && _1 != null)
+		if (text == null && p5 != null)
 		{
-			text = _1;
+			text = p5;
 		}
-		m_operateLog.OutputItemOperateLog(bagItem.m_type, bagItem.m_itemId, -_1, _1, _1, text);
-		m_operateLog.OutputWebActivityRemoveItem(bagItem.m_type, bagItem.m_itemId, Math.Abs(_1).ToString());
+		m_operateLog.OutputItemOperateLog(bagItem.m_type, bagItem.m_itemId, -p2, p3, p4, text);
+		m_operateLog.OutputWebActivityRemoveItem(bagItem.m_type, bagItem.m_itemId, Math.Abs(p2).ToString());
 	}
 
-	public void _0024OhD(ItemInfo _1, GameFunctionType _1, string _1 = null)
+	public void _0024QiD(ItemInfo p1, GameFunctionType p2, string p3 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_0024MhD(_1.ItemType, _1.ItemId, _1.Count, _1, _1);
-		}
-	}
-
-	public void _0024phD(BagItem _1, GameFunctionType _1, string _1 = null)
-	{
-		if (_1 != null)
-		{
-			_0024ohD(_1.InstanceId, _1.m_count, _1, _1);
+			_0024OiD(p1.ItemType, p1.ItemId, p1.Count, p2, p3);
 		}
 	}
 
-	public void _0024PhD(IEnumerable<ItemInfo> _1, GameFunctionType _1, string _1 = null)
+	public void _0024riD(BagItem p1, GameFunctionType p2, string p3 = null)
 	{
-		if (_1 == null)
+		if (p1 != null)
+		{
+			_0024qiD(p1.InstanceId, p1.m_count, p2, p3);
+		}
+	}
+
+	public void _0024RiD(IEnumerable<ItemInfo> p1, GameFunctionType p2, string p3 = null)
+	{
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (ItemInfo item in _1)
+		foreach (ItemInfo item in p1)
 		{
-			_0024MhD(item.ItemType, item.ItemId, item.Count, _1, _1);
+			_0024OiD(item.ItemType, item.ItemId, item.Count, p2, p3);
 		}
 	}
 
-	public void _0024PhD(IEnumerable<long> _1, GameFunctionType _1, string _1 = null)
+	public void _0024RiD(IEnumerable<long> p1, GameFunctionType p2, string p3 = null)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (long item in _1)
+		foreach (long item in p1)
 		{
-			_0024nhD(item, _1, _1);
+			_0024piD(item, p2, p3);
 		}
 	}
 
-	public void _0024qhD(ItemType _1, GameFunctionType _1, string _1 = null)
+	public void _0024siD(ItemType p1, GameFunctionType p2, string p3 = null)
 	{
-		foreach (BagItem item in m_dcBase._0024Hte<BagItem>(_1))
+		foreach (BagItem item in m_dcBase._0024Wue<BagItem>(p1))
 		{
-			_0024phD(item, _1, _1);
+			_0024riD(item, p2, p3);
 		}
 	}
 
-	public bool _0024QhD(BagType _1)
+	public bool _0024SiD(BagType p1)
 	{
-		return _0024tLB(_1) <= _0024SLB(_1).Count;
+		return _0024BMB(p1) <= _0024bMB(p1).Count;
 	}
 
-	public bool _0024rhD(BagType _1, int _1)
+	public bool _0024tiD(BagType p1, int p2)
 	{
-		int num = _0024tLB(_1);
-		long num2 = _0024SLB(_1).Count;
-		return num < num2 + _1;
+		int num = _0024BMB(p1);
+		long num2 = _0024bMB(p1).Count;
+		return num < num2 + p2;
 	}
 
-	public bool _0024RhD()
+	public bool _0024TiD()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_BagTotalCapacity);
-		return m_dcBase._0024qte() >= configDataConfigableConstInt;
+		return m_dcBase._0024fUe() >= configDataConfigableConstInt;
 	}
 
-	public List<BagItem> _0024SLB(BagType _1)
+	public List<BagItem> _0024bMB(BagType p1)
 	{
 		List<BagItem> list = new List<BagItem>();
-		foreach (BagItem item in m_dcBase._0024jte<BagItem>())
+		foreach (BagItem item in m_dcBase._0024yue<BagItem>())
 		{
-			if (BagItemHelper._0024oLB(item.m_type) == _1)
+			if (BagItemHelper._0024WmB(item.m_type) == p1)
 			{
 				list.Add(item);
 			}
@@ -378,60 +378,60 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return list;
 	}
 
-	public bool _0024shD(out int _1)
+	public bool _0024uiD(out int p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataBagInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBagInfo())
 		{
-			if (_0024QhD(item.Value.BagType))
+			if (_0024SiD(item.Value.BagType))
 			{
 				switch (item.Value.BagType)
 				{
 				case BagType.BagType_Soul:
-					_1 = 3015;
+					p1 = 3015;
 					break;
 				case BagType.BagType_EnchantmentScroll:
-					_1 = 3018;
+					p1 = 3018;
 					break;
 				case BagType.BagType_Item:
-					_1 = 3020;
+					p1 = 3020;
 					break;
 				case BagType.BagType_CharacterFragment:
-					_1 = 3021;
+					p1 = 3021;
 					break;
 				default:
-					_1 = 3001;
+					p1 = 3001;
 					break;
 				}
 				return true;
 			}
 		}
-		_1 = 0;
+		p1 = 0;
 		return false;
 	}
 
-	protected int _0024tLB(BagType _1)
+	protected int _0024BMB(BagType p1)
 	{
-		ConfigDataBagInfo bagInfoByType = ConfigDataLoader.Instance.GetBagInfoByType(_1);
+		ConfigDataBagInfo bagInfoByType = ConfigDataLoader.Instance.GetBagInfoByType(p1);
 		if (bagInfoByType == null)
 		{
 			return int.MaxValue;
 		}
-		if (_1 == BagType.BagType_Soul)
+		if (p1 == BagType.BagType_Soul)
 		{
-			return bagInfoByType.Capacity + m_dcBase._0024Wte();
+			return bagInfoByType.Capacity + m_dcBase._0024LUe();
 		}
 		return bagInfoByType.Capacity;
 	}
 
-	public bool _0024ShD(IEnumerable<ItemInfo> _1)
+	public bool _0024UiD(IEnumerable<ItemInfo> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return true;
 		}
-		foreach (ItemInfo item in BagItemHelper._0024pLB(_1))
+		foreach (ItemInfo item in BagItemHelper._0024XmB(p1))
 		{
-			if (!_0024thD(item))
+			if (!_0024viD(item))
 			{
 				return false;
 			}
@@ -439,36 +439,36 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return true;
 	}
 
-	public bool _0024thD(ItemInfo _1)
+	public bool _0024viD(ItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return true;
 		}
-		return _0024WhD(_1.ItemType, _1.ItemId, _1.Count);
+		return _0024YiD(p1.ItemType, p1.ItemId, p1.Count);
 	}
 
-	public T _0024ThD<T>(ItemType _1, int _1) where T : BagItem
+	public T _0024ViD<T>(ItemType p1, int p2) where T : BagItem
 	{
-		if (_0024vLB(_1))
+		if (_0024DMB(p1))
 		{
-			return m_dcBase._0024ite<T>(_1, _1);
+			return m_dcBase._0024xue<T>(p1, p2);
 		}
-		if (_1 == ItemType.ItemType_Currency)
+		if (p1 == ItemType.ItemType_Currency)
 		{
-			if (!Enum.IsDefined(typeof(CurrencyType), _1))
+			if (!Enum.IsDefined(typeof(CurrencyType), p2))
 			{
-				throw new IndexOutOfRangeException($"CurrencyType dont contain {_1}");
+				throw new IndexOutOfRangeException($"CurrencyType dont contain {p2}");
 			}
-			return _0024TLB((CurrencyType)_1) as T;
+			return _0024cMB((CurrencyType)p2) as T;
 		}
 		return null;
 	}
 
-	public IEnumerable<T> _0024uhD<T>() where T : BagItem
+	public IEnumerable<T> _0024wiD<T>() where T : BagItem
 	{
-		List<T> list = new List<T>(m_dcBase._0024jte<T>());
-		foreach (KeyValuePair<CurrencyType, long> item2 in m_compBasicBase._0024AjD())
+		List<T> list = new List<T>(m_dcBase._0024yue<T>());
+		foreach (KeyValuePair<CurrencyType, long> item2 in m_compBasicBase._0024CkD())
 		{
 			if (item2.Value != 0L && new BagItem(ItemType.ItemType_Currency, (int)item2.Key, (int)item2.Value) is T item)
 			{
@@ -478,83 +478,83 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return list;
 	}
 
-	protected BagItem _0024TLB(CurrencyType _1)
+	protected BagItem _0024cMB(CurrencyType p1)
 	{
-		long num = m_compBasicBase._0024ajD(_1);
+		long num = m_compBasicBase._0024ckD(p1);
 		if (num != 0L)
 		{
-			return new BagItem(ItemType.ItemType_Currency, (int)_1, (int)num);
+			return new BagItem(ItemType.ItemType_Currency, (int)p1, (int)num);
 		}
 		return null;
 	}
 
-	public void _0024UhD(long _1, int _1)
+	public void _0024WiD(long p1, int p2)
 	{
-		m_dcBase._0024nte(_1, _1);
+		m_dcBase._0024cUe(p1, p2);
 	}
 
-	public void _0024vhD(long _1)
+	public void _0024xiD(long p1)
 	{
-		m_dcBase._0024Nte(_1);
+		m_dcBase._0024CUe(p1);
 	}
 
-	public Dictionary<long, int> _0024VhD()
+	public Dictionary<long, int> _0024XiD()
 	{
-		return m_dcBase._0024ote();
+		return m_dcBase._0024dUe();
 	}
 
-	public int _0024whD(long _1)
+	public int _0024yiD(long p1)
 	{
-		Dictionary<long, int> dictionary = _0024VhD();
+		Dictionary<long, int> dictionary = _0024XiD();
 		if (dictionary == null)
 		{
 			return -1;
 		}
 		int value = -1;
-		if (dictionary.TryGetValue(_1, out value))
+		if (dictionary.TryGetValue(p1, out value))
 		{
 			return value;
 		}
 		return -1;
 	}
 
-	public bool _0024WhD(ItemType _1, int _1, int _1)
+	public bool _0024YiD(ItemType p1, int p2, int p3)
 	{
-		if (_0024vLB(_1))
+		if (_0024DMB(p1))
 		{
-			BagItem bagItem = _0024jhD<BagItem>(_1, _1);
+			BagItem bagItem = _0024liD<BagItem>(p1, p2);
 			if (bagItem != null)
 			{
-				return bagItem.m_count >= _1;
+				return bagItem.m_count >= p3;
 			}
 			return false;
 		}
-		if (_1 == ItemType.ItemType_Currency)
+		if (p1 == ItemType.ItemType_Currency)
 		{
-			return m_compBasicBase._0024PjD((CurrencyType)_1, _1);
+			return m_compBasicBase._0024RkD((CurrencyType)p2, p3);
 		}
 		return false;
 	}
 
-	public bool _0024xhD(long _1, Predicate<InstanceBagItem> _1 = null)
+	public bool _0024ziD(long p1, Predicate<InstanceBagItem> p2 = null)
 	{
-		InstanceBagItem instanceBagItem = _0024JhD<InstanceBagItem>(_1);
+		InstanceBagItem instanceBagItem = _0024LiD<InstanceBagItem>(p1);
 		if (instanceBagItem == null || instanceBagItem.m_count < 1)
 		{
 			return false;
 		}
-		if (_1 != null && !_1(instanceBagItem))
+		if (p2 != null && !p2(instanceBagItem))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024XhD(IEnumerable<long> _1, Predicate<InstanceBagItem> _1 = null)
+	public bool _0024ZiD(IEnumerable<long> p1, Predicate<InstanceBagItem> p2 = null)
 	{
-		foreach (long item in _1)
+		foreach (long item in p1)
 		{
-			if (!_0024xhD(item, _1))
+			if (!_0024ziD(item, p2))
 			{
 				return false;
 			}
@@ -562,221 +562,221 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return true;
 	}
 
-	public bool _0024yhD(List<int> _1, out List<BagItem> _1, out long _1, out int _1)
+	public bool _0024aID(List<int> p1, out List<BagItem> p2, out long p3, out int p4)
 	{
-		_1 = 0L;
-		if (_1.Count == 0)
+		p3 = 0L;
+		if (p1.Count == 0)
 		{
-			_1 = null;
-			_1 = 3016;
+			p2 = null;
+			p4 = 3016;
 			return false;
 		}
-		_1 = _1.Distinct().ToList();
-		_1 = new List<BagItem>(_1.Count);
-		foreach (int item in _1)
+		p1 = p1.Distinct().ToList();
+		p2 = new List<BagItem>(p1.Count);
+		foreach (int item in p1)
 		{
-			BagItem bagItem = _0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, item);
+			BagItem bagItem = _0024liD<BagItem>(ItemType.ItemType_CharacterFragment, item);
 			if (bagItem == null)
 			{
-				_1 = 3005;
+				p4 = 3005;
 				return false;
 			}
-			int num = ConfigDataBagInfo.CharFragmentID2CharID.get_Item(item);
-			IStaticActor staticActor = m_compCharacterBase._0024qmD(num);
+			int p5 = ConfigDataBagInfo.CharFragmentID2CharID.get_Item(item);
+			IStaticActor staticActor = m_compCharacterBase._0024snD(p5);
 			if (staticActor == null)
 			{
-				_1 = 3200;
+				p4 = 3200;
 				return false;
 			}
-			if (!staticActor._0024Fld())
+			if (!staticActor._0024Hmd())
 			{
-				_1 = 3017;
+				p4 = 3017;
 				return false;
 			}
-			if (m_dcBase._0024yte(item))
+			if (m_dcBase._0024nUe(item))
 			{
-				_1 = 3030;
+				p4 = 3030;
 				return false;
 			}
-			ConfigDataCharacterStarGrowInfo configDataCharacterStarGrowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(num);
-			_1 += bagItem.m_count * configDataCharacterStarGrowInfo.ClipExchange;
-			_1.Add(bagItem);
+			ConfigDataCharacterStarGrowInfo configDataCharacterStarGrowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(p5);
+			p3 += bagItem.m_count * configDataCharacterStarGrowInfo.ClipExchange;
+			p2.Add(bagItem);
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	public bool _0024YhD(int _1, bool _1, out int _1)
+	public bool _0024AID(int p1, bool p2, out int p3)
 	{
-		_1 = 0;
-		if (_1)
+		p3 = 0;
+		if (p2)
 		{
-			if (m_dcBase._0024yte(_1))
+			if (m_dcBase._0024nUe(p1))
 			{
-				_1 = 3030;
+				p3 = 3030;
 				return false;
 			}
-			BagItem bagItem = _0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, _1);
+			BagItem bagItem = _0024liD<BagItem>(ItemType.ItemType_CharacterFragment, p1);
 			if (bagItem == null || bagItem.m_count == 0)
 			{
-				_1 = 3005;
+				p3 = 3005;
 				return false;
 			}
 		}
-		else if (!m_dcBase._0024yte(_1))
+		else if (!m_dcBase._0024nUe(p1))
 		{
-			_1 = 3031;
+			p3 = 3031;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024zhD(int _1, int _1, out int _1)
+	public bool _0024bID(int p1, int p2, out int p3)
 	{
-		BagItem bagItem = _0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, _1);
+		BagItem bagItem = _0024liD<BagItem>(ItemType.ItemType_CharacterFragment, p1);
 		if (bagItem == null)
 		{
-			_1 = 3005;
+			p3 = 3005;
 			return false;
 		}
-		if (_1 <= 0)
+		if (p2 <= 0)
 		{
-			_1 = -33;
+			p3 = -33;
 			return false;
 		}
-		int num = ConfigDataBagInfo.CharFragmentID2CharID.get_Item(_1);
-		IStaticActor staticActor = m_compCharacterBase._0024qmD(num);
+		int p4 = ConfigDataBagInfo.CharFragmentID2CharID.get_Item(p1);
+		IStaticActor staticActor = m_compCharacterBase._0024snD(p4);
 		if (staticActor == null)
 		{
-			_1 = 3200;
+			p3 = 3200;
 			return false;
 		}
-		if (staticActor._0024EFC() < Rarity.Rarity_SSR)
+		if (staticActor._0024aGC() < Rarity.Rarity_SSR)
 		{
-			_1 = 3022;
+			p3 = 3022;
 			return false;
 		}
-		if (!staticActor._0024Fld())
+		if (!staticActor._0024Hmd())
 		{
-			_1 = 3017;
+			p3 = 3017;
 			return false;
 		}
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DustOfTimeCurrencyExchangeBatchCount);
-		if (bagItem.m_count < _1 * configDataConfigableConstInt)
+		if (bagItem.m_count < p2 * configDataConfigableConstInt)
 		{
-			_1 = 3002;
+			p3 = 3002;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public void _0024ZhD(BagType _1, GameFunctionType _1)
+	public void _0024BID(BagType p1, GameFunctionType p2)
 	{
-		foreach (BagItem item in _0024SLB(_1))
+		foreach (BagItem item in _0024bMB(p1))
 		{
-			_0024phD(item, _1);
+			_0024riD(item, p2);
 		}
 	}
 
-	public int _0024aHD(long _1)
+	public int _0024cID(long p1)
 	{
-		Dictionary<long, int> dictionary = m_dcBase._0024ote();
-		if (!dictionary.ContainsKey(_1))
+		Dictionary<long, int> dictionary = m_dcBase._0024dUe();
+		if (!dictionary.ContainsKey(p1))
 		{
 			return 0;
 		}
-		return dictionary.get_Item(_1);
+		return dictionary.get_Item(p1);
 	}
 
-	public void _0024AHD()
+	public void _0024CID()
 	{
-		m_dcBase._0024Mte();
+		m_dcBase._0024BUe();
 	}
 
-	public void _0024bHD()
+	public void _0024dID()
 	{
-		m_dcBase._0024Ote();
+		m_dcBase._0024DUe();
 	}
 
-	public void _0024BHD(Action<BagItem> _1, ItemType _1, int _1)
+	public void _0024DID(Action<BagItem> p1, ItemType p2, int p3)
 	{
-		m_itemEventManager._0024BLB(_1, _1, _1);
+		m_itemEventManager._0024kmB(p2, p1, p3);
 	}
 
-	public void _0024cHD(Action<BagItem> _1, ItemType _1, int _1)
+	public void _0024eID(Action<BagItem> p1, ItemType p2, int p3)
 	{
-		m_itemEventManager._0024cLB(_1, _1, _1);
+		m_itemEventManager._0024KmB(p2, p1, p3);
 	}
 
-	public void _0024CHD(BagItem _1)
+	public void _0024EID(BagItem p1)
 	{
-		m_dcBase._0024Pte(_1);
+		m_dcBase._0024EUe(p1);
 	}
 
-	public void _0024uLB(Action<int> _1)
+	public void _0024CMB(Action<int> p1)
 	{
-		EventOnPlayerTitleTimeout += _1;
+		EventOnPlayerTitleTimeout += p1;
 	}
 
-	public void _0024ULB(Action<int> _1)
+	public void _0024dMB(Action<int> p1)
 	{
-		EventOnPlayerTitleTimeout -= _1;
+		EventOnPlayerTitleTimeout -= p1;
 	}
 
-	public bool _0024dHD(long _1, bool _1, out int _1)
+	public bool _0024fID(long p1, bool p2, out int p3)
 	{
-		_1 = 0;
-		BagItem bagItem = m_dcBase._0024Ite<BagItem>(_1);
+		p3 = 0;
+		BagItem bagItem = m_dcBase._0024Xue<BagItem>(p1);
 		if (bagItem == null)
 		{
-			_1 = 3005;
+			p3 = 3005;
 			return false;
 		}
 		if (bagItem.m_type == ItemType.ItemType_Soul && ((SoulItemInfo)bagItem).PreDiscard)
 		{
-			_1 = 3719;
+			p3 = 3719;
 			return false;
 		}
-		if (bagItem.IsLocked == _1)
+		if (bagItem.IsLocked == p2)
 		{
-			_1 = (_1 ? 3713 : 3714);
+			p3 = (p2 ? 3713 : 3714);
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024DHD(IEnumerable<long> _1, bool _1, out HashSet<long> _1, out int _1)
+	public bool _0024FID(IEnumerable<long> p1, bool p2, out HashSet<long> p3, out int p4)
 	{
-		_1 = 0;
-		_1 = new HashSet<long>();
-		foreach (long item in _1)
+		p4 = 0;
+		p3 = new HashSet<long>();
+		foreach (long item in p1)
 		{
-			if (!_0024dHD(item, _1, out var _2))
+			if (!_0024fID(item, p2, out var p5))
 			{
-				if (_2 != 0 && 3714 != _2 && 3713 != _2)
+				if (p5 != 0 && 3714 != p5 && 3713 != p5)
 				{
-					_1 = _2;
+					p4 = p5;
 				}
 			}
 			else
 			{
-				_1.Add(item);
+				p3.Add(item);
 			}
 		}
-		return _1.Count > 0;
+		return p3.Count > 0;
 	}
 
-	public long _0024eHD(int _1)
+	public long _0024gID(int p1)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null)
 		{
 			return 0L;
 		}
-		if (_0024vLB(configDataItemInfo.ItemType))
+		if (_0024DMB(configDataItemInfo.ItemType))
 		{
-			BagItem bagItem = _0024jhD<BagItem>(configDataItemInfo.ItemType, _1);
+			BagItem bagItem = _0024liD<BagItem>(configDataItemInfo.ItemType, p1);
 			if (bagItem != null)
 			{
 				return bagItem.m_count;
@@ -785,46 +785,46 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		}
 		if (configDataItemInfo.ItemType == ItemType.ItemType_Currency)
 		{
-			return m_compBasicBase._0024ajD((CurrencyType)_1);
+			return m_compBasicBase._0024ckD((CurrencyType)p1);
 		}
 		return 0L;
 	}
 
-	public bool _0024EHD(IEnumerable<long> _1, bool _1)
+	public bool _0024GID(IEnumerable<long> p1, bool p2)
 	{
-		int _2 = 0;
-		if (_0024DHD(_1, _1, out var _, out _2))
+		int p3 = 0;
+		if (_0024FID(p1, p2, out var _, out p3))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public bool _0024fHD(IEnumerable<long> _1, bool _1, out int _1)
+	public bool _0024hID(IEnumerable<long> p1, bool p2, out int p3)
 	{
-		_1 = 0;
-		if (_0024DHD(_1, _1, out var _2, out _1))
+		p3 = 0;
+		if (_0024FID(p1, p2, out var p4, out p3))
 		{
-			if (3719 == _1)
+			if (3719 == p3)
 			{
-				_1 = (_1 ? 3723 : 3724);
+				p3 = (p2 ? 3723 : 3724);
 			}
-			foreach (long item in _2)
+			foreach (long item in p4)
 			{
-				m_dcBase._0024pte(item, _1);
-				_0024gQB("LockItem success, instanceId={0} isLock={1}", item, _1);
+				m_dcBase._0024eUe(item, p2);
+				_0024OrB("LockItem success, instanceId={0} isLock={1}", item, p2);
 			}
 		}
 		else
 		{
-			_0024gQB("LockItem failed set nothing, instanceIds={0} isLock={1} errCode={2}", _1, _1, _1);
+			_0024OrB("LockItem failed set nothing, instanceIds={0} isLock={1} errCode={2}", p1, p2, p3);
 		}
 		return true;
 	}
 
-	protected bool _0024vLB(ItemType _1)
+	protected bool _0024DMB(ItemType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case ItemType.ItemType_CharacterFragment:
 		case ItemType.ItemType_Item:
@@ -859,49 +859,49 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		case ItemType.ItemType_SkillEffect:
 			return false;
 		default:
-			_0024HQB("确实物品类型:{0}对是否存在于背包的判断", _1);
+			_0024qrB("确实物品类型:{0}对是否存在于背包的判断", p1);
 			return false;
 		}
 	}
 
-	protected bool _0024VLB(CurrencyType _1, GameFunctionType _1)
+	protected bool _0024eMB(CurrencyType p1, GameFunctionType p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case CurrencyType.CurrencyType_OldWorldCoin2:
-			if (_1 != GameFunctionType.GameFunctionType_FriendAssistance && _1 != GameFunctionType.GameFunctionType_FriendshipGiving)
+			if (p2 != GameFunctionType.GameFunctionType_FriendAssistance && p2 != GameFunctionType.GameFunctionType_FriendshipGiving)
 			{
-				return _1 != GameFunctionType.GameFunctionType_GuildAssistShared;
+				return p2 != GameFunctionType.GameFunctionType_GuildAssistShared;
 			}
 			return false;
 		case CurrencyType.CurrencyType_Reputation:
-			if (_1 != GameFunctionType.GameFunctionType_BackFlowActivity && _1 != GameFunctionType.GameFunctionType_BattlePassReward)
+			if (p2 != GameFunctionType.GameFunctionType_BackFlowActivity && p2 != GameFunctionType.GameFunctionType_BattlePassReward)
 			{
-				return _1 == GameFunctionType.GameFunctionType_LostRewardRetrieval;
+				return p2 == GameFunctionType.GameFunctionType_LostRewardRetrieval;
 			}
 			return true;
 		case CurrencyType.CurrencyType_SBSectReputation:
-			return _1 == GameFunctionType.GameFunctionType_SelfBuildSectSeasonMission;
+			return p2 == GameFunctionType.GameFunctionType_SelfBuildSectSeasonMission;
 		default:
 			return false;
 		}
 	}
 
-	public bool _0024FHD(ItemType _1, int _1, int _1)
+	public bool _0024HID(ItemType p1, int p2, int p3)
 	{
-		int _2 = 0;
-		int _3 = 0;
-		return _0024gHD(_1, _1, _1, out _2, out _3);
+		int p4 = 0;
+		int p5 = 0;
+		return _0024iID(p1, p2, p3, out p4, out p5);
 	}
 
-	public bool _0024gHD(ItemType _1, int _1, int _1, out int _1, out int _1)
+	public bool _0024iID(ItemType p1, int p2, int p3, out int p4, out int p5)
 	{
-		_1 = _0024GHD(_1, _1);
-		_1 = 0;
-		if (_1 > 0)
+		p4 = _0024IID(p1, p2);
+		p5 = 0;
+		if (p4 > 0)
 		{
-			_1 = _0024jhD<BagItem>(_1, _1)?.m_count ?? 0;
-			if (_1 + _1 > _1)
+			p5 = _0024liD<BagItem>(p1, p2)?.m_count ?? 0;
+			if (p3 + p5 > p4)
 			{
 				return true;
 			}
@@ -909,9 +909,9 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return false;
 	}
 
-	public int _0024GHD(ItemType _1, int _1)
+	public int _0024IID(ItemType p1, int p2)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
 		if (configDataItemInfo == null)
 		{
 			return 0;
@@ -920,212 +920,212 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		{
 			return 0;
 		}
-		if (_1 == ItemType.ItemType_Item || _1 == ItemType.ItemType_HomeMaterial)
+		if (p1 == ItemType.ItemType_Item || p1 == ItemType.ItemType_HomeMaterial)
 		{
-			return configDataItemInfo.BagMaxCount + _0024fQB()._0024XpD(RectificationFunctionType.AddBagItemCountLimit, _1);
+			return configDataItemInfo.BagMaxCount + _0024NrB()._0024ZqD(RectificationFunctionType.AddBagItemCountLimit, p2);
 		}
 		return 0;
 	}
 
-	public bool _0024hHD(int _1, out int _1)
+	public bool _0024jID(int p1, out int p2)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataItemInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataItemInfo(p1) == null)
 		{
-			_1 = 3005;
+			p2 = 3005;
 			return false;
 		}
-		if (!m_compBasicBase._0024qjD().Contains(_1))
+		if (!m_compBasicBase._0024skD().Contains(p1))
 		{
-			_1 = 3002;
+			p2 = 3002;
 			return false;
 		}
-		if (!ConfigDataLoader.Instance.GetConfigDataNameplateInfo(_1).IsTimeValid(m_compBasicBase._0024NTd()))
+		if (!ConfigDataLoader.Instance.GetConfigDataNameplateInfo(p1).IsTimeValid(m_compBasicBase._0024PUd()))
 		{
-			_1 = 12652;
+			p2 = 12652;
 			return false;
 		}
-		if (m_compBasicBase._0024SjD() == _1)
+		if (m_compBasicBase._0024UkD() == p1)
 		{
-			_1 = int.MinValue;
+			p2 = int.MinValue;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public void _0024HHD(int _1)
+	public void _0024JID(int p1)
 	{
-		m_compSummaryBase._0024MNe(_1);
-		m_compBasicBase._0024tjD(_1);
+		m_compSummaryBase._0024Bpe(p1);
+		m_compBasicBase._0024vkD(p1);
 	}
 
-	public bool _0024iHD(int _1, int _1, out int _1)
+	public bool _0024kID(int p1, int p2, out int p3)
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_BadgeEquipLimit);
-		if (_1 < 0 || _1 >= configDataConfigableConstInt)
+		if (p2 < 0 || p2 >= configDataConfigableConstInt)
 		{
-			_1 = int.MinValue;
+			p3 = int.MinValue;
 			return false;
 		}
-		if (_1 != 0 && ConfigDataLoader.Instance.GetConfigDataItemInfo(_1) == null)
+		if (p1 != 0 && ConfigDataLoader.Instance.GetConfigDataItemInfo(p1) == null)
 		{
-			_1 = 3005;
+			p3 = 3005;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public void _0024IHD(int _1, DateTime _1, int _1)
+	public void _0024KID(int p1, DateTime p2, int p3)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			m_compBasicBase._0024AJD(_1, _1, _1);
-			m_compPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.EquipBadge));
+			m_compBasicBase._0024CKD(p1, p2, p3);
+			m_compPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.EquipBadge));
 			return;
 		}
-		IList<KeyValuePair<int, DateTime>> list = m_compBasicBase._0024zjD();
-		int num = list.ToList().FindIndex((KeyValuePair<int, DateTime> keyValuePair2) => keyValuePair2.Key == _1);
-		if (list.get_Item(_1).Key != 0)
+		IList<KeyValuePair<int, DateTime>> list = m_compBasicBase._0024bKD();
+		int num = list.ToList().FindIndex((KeyValuePair<int, DateTime> keyValuePair2) => keyValuePair2.Key == p1);
+		if (list.get_Item(p3).Key != 0)
 		{
-			KeyValuePair<int, DateTime> keyValuePair = list.get_Item(_1);
-			m_compBasicBase._0024AJD(_1, _1, _1);
+			KeyValuePair<int, DateTime> keyValuePair = list.get_Item(p3);
+			m_compBasicBase._0024CKD(p1, p2, p3);
 			if (num != -1)
 			{
-				m_compBasicBase._0024AJD(keyValuePair.Key, keyValuePair.Value, num);
+				m_compBasicBase._0024CKD(keyValuePair.Key, keyValuePair.Value, num);
 			}
-			m_compPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.EquipBadge));
+			m_compPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.EquipBadge));
 		}
 		else
 		{
 			if (num != -1)
 			{
-				m_compBasicBase._0024AJD(0, DateTime.MinValue, num);
+				m_compBasicBase._0024CKD(0, DateTime.MinValue, num);
 			}
-			m_compBasicBase._0024AJD(_1, _1, _1);
-			m_compPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.EquipBadge));
+			m_compBasicBase._0024CKD(p1, p2, p3);
+			m_compPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.EquipBadge));
 		}
 	}
 
-	public int _0024jHD()
+	public int _0024lID()
 	{
-		return m_dcBase._0024Ute();
+		return m_dcBase._0024JUe();
 	}
 
-	public DateTime _0024JHD(int _1)
+	public DateTime _0024LID(int p1)
 	{
-		return m_dcBase._0024vte(_1);
+		return m_dcBase._0024kUe(p1);
 	}
 
-	public IEnumerable<KeyValuePair<int, DateTime>> _0024kHD()
+	public IEnumerable<KeyValuePair<int, DateTime>> _0024mID()
 	{
-		return m_dcBase._0024Vte();
+		return m_dcBase._0024KUe();
 	}
 
-	protected void _0024wLB(ItemType _1, int _1, int _1)
+	protected void _0024EMB(ItemType p1, int p2, int p3)
 	{
-		m_dcBase._0024Jte(_1, _1, _1);
-		if (_1 == ItemType.ItemType_EnchantmentScroll)
+		m_dcBase._0024Yue(p1, p2, p3);
+		if (p1 == ItemType.ItemType_EnchantmentScroll)
 		{
-			m_dcBase._0024wte(_1, m_compBasicBase._0024NTd());
+			m_dcBase._0024lUe(p2, m_compBasicBase._0024PUd());
 		}
 	}
 
-	protected void _0024WLB(BagItem _1)
+	protected void _0024fMB(BagItem p1)
 	{
-		m_dcBase._0024kte(_1);
-		if (_1.m_type == ItemType.ItemType_EnchantmentScroll)
+		m_dcBase._0024zue(p1);
+		if (p1.m_type == ItemType.ItemType_EnchantmentScroll)
 		{
-			m_dcBase._0024wte(_1.m_itemId, m_compBasicBase._0024NTd());
+			m_dcBase._0024lUe(p1.m_itemId, m_compBasicBase._0024PUd());
 		}
 	}
 
-	protected void _0024xLB()
+	protected void _0024FMB()
 	{
-		HashSet<int> hashSet = m_compBasicBase._0024ujD();
-		foreach (int item in m_compBasicBase._0024qjD())
+		HashSet<int> hashSet = m_compBasicBase._0024wkD();
+		foreach (int item in m_compBasicBase._0024skD())
 		{
 			if (hashSet == null || !hashSet.Contains(item))
 			{
 				ConfigDataNameplateInfo configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(item);
-				if (configDataNameplateInfo != null && !configDataNameplateInfo.IsTimeValid(m_compBasicBase._0024NTd()))
+				if (configDataNameplateInfo != null && !configDataNameplateInfo.IsTimeValid(m_compBasicBase._0024PUd()))
 				{
-					_0024KHD(item);
+					_0024MID(item);
 				}
 			}
 		}
 	}
 
-	protected virtual void _0024KHD(int _1)
+	protected virtual void _0024MID(int p1)
 	{
-		if (_1 == m_compBasicBase._0024SjD())
+		if (p1 == m_compBasicBase._0024UkD())
 		{
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DefaultNameplate);
-			_0024HHD(configDataConfigableConstInt);
+			_0024JID(configDataConfigableConstInt);
 		}
-		_0024gQB("OnTitleOutdate oldTitleId:{0}", _1);
-		if (_0024RHb != null)
+		_0024OrB("OnTitleOutdate oldTitleId:{0}", p1);
+		if (_0024pib != null)
 		{
-			_0024RHb(_1);
+			_0024pib(p1);
 		}
-		m_compBasicBase._0024TjD(_1);
+		m_compBasicBase._0024VkD(p1);
 	}
 
-	public bool _0024lHD(long _1, List<long> _1, List<BagItem> _1)
+	public bool _0024nID(long p1, List<long> p2, List<BagItem> p3)
 	{
-		SoulItemInfo soulItemInfo = _0024JhD<SoulItemInfo>(_1);
+		SoulItemInfo soulItemInfo = _0024LiD<SoulItemInfo>(p1);
 		if (soulItemInfo == null)
 		{
 			return true;
 		}
-		bool flag = _0024LHD(soulItemInfo, out var _2);
-		int num = _0024mHD(soulItemInfo, _2, !flag);
-		int num2 = _0024ZLB(_1) + _0024THD(_1);
+		bool flag = _0024NID(soulItemInfo, out var p4);
+		int num = _0024oID(soulItemInfo, p4, !flag);
+		int num2 = _0024iMB(p3) + _0024VID(p2);
 		return num < num2;
 	}
 
-	public int _0024XLB(SoulItemInfo _1)
+	public int _0024gMB(SoulItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 0;
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.m_itemId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.m_itemId);
 		ConfigDataSoulRarityInfo configDataSoulRarityInfo = ConfigDataSoulRarityInfo.Rarity2Info.get_Item(configDataItemInfo.Rarity);
-		return _0024mHD(_1, configDataSoulRarityInfo.LevelLimit);
+		return _0024oID(p1, configDataSoulRarityInfo.LevelLimit);
 	}
 
-	public bool _0024LHD(SoulItemInfo _1, out int _1)
+	public bool _0024NID(SoulItemInfo p1, out int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = 0;
+			p2 = 0;
 			return false;
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.m_itemId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.m_itemId);
 		ConfigDataSoulRarityInfo configDataSoulRarityInfo = ConfigDataSoulRarityInfo.Rarity2Info.get_Item(configDataItemInfo.Rarity);
-		int soulReachableLevel = ConfigDataLoader.Instance.GetSoulReachableLevel(m_compBasicBase._0024uiD());
-		_1 = Math.Min(soulReachableLevel, configDataSoulRarityInfo.LevelLimit);
-		return _1 == configDataSoulRarityInfo.LevelLimit;
+		int soulReachableLevel = ConfigDataLoader.Instance.GetSoulReachableLevel(m_compBasicBase._0024wjD());
+		p2 = Math.Min(soulReachableLevel, configDataSoulRarityInfo.LevelLimit);
+		return p2 == configDataSoulRarityInfo.LevelLimit;
 	}
 
-	public int _0024mHD(SoulItemInfo _1, int _1, bool _1 = false)
+	public int _0024oID(SoulItemInfo p1, int p2, bool p3 = false)
 	{
-		if (_1 == null || _1.Level >= _1)
+		if (p1 == null || p1.Level >= p2)
 		{
 			return 0;
 		}
-		int num = -_1.Exp;
-		int num2 = _1.Level;
+		int num = -p1.Exp;
+		int num2 = p1.Level;
 		ConfigDataSoulLevelInfo configDataSoulLevelInfo = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(num2);
 		while (configDataSoulLevelInfo != null)
 		{
 			num += configDataSoulLevelInfo.Exp;
 			num2++;
 			configDataSoulLevelInfo = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(num2);
-			if (num2 >= _1)
+			if (num2 >= p2)
 			{
-				if (_1 && configDataSoulLevelInfo != null)
+				if (p3 && configDataSoulLevelInfo != null)
 				{
 					num += configDataSoulLevelInfo.Exp;
 				}
@@ -1135,144 +1135,144 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return Math.Max(0, num);
 	}
 
-	public void _0024MHD(List<SoulRemakeWaitSelectItemInfo> _1)
+	public void _0024OID(List<SoulRemakeWaitSelectItemInfo> p1)
 	{
-		m_dcBase._0024rte(_1);
+		m_dcBase._0024gUe(p1);
 	}
 
-	public bool _0024nHD(long _1, out int _1)
+	public bool _0024pID(long p1, out int p2)
 	{
-		SoulItemInfo soulItem = _0024JhD<SoulItemInfo>(_1);
+		SoulItemInfo soulItem = _0024LiD<SoulItemInfo>(p1);
 		if (soulItem == null)
 		{
-			_1 = 3005;
+			p2 = 3005;
 			return false;
 		}
 		if (soulItem.Config == null)
 		{
-			_1 = 5213;
+			p2 = 5213;
 			return false;
 		}
 		if (soulItem.ItemConfig.Rarity != Rarity.Rarity_SSR)
 		{
-			_1 = 3718;
+			p2 = 3718;
 			return false;
 		}
 		if (soulItem.m_redefineLockPropertyId == -1)
 		{
-			_1 = 52223;
+			p2 = 52223;
 			return false;
 		}
 		RepeatedField<ItemInfo> materialList = ConfigDataLoader.Instance.GetAllConfigDataSoulRedefineInfo().FirstOrDefault().Value.MaterialList;
-		if (!_0024ShD(materialList))
+		if (!_0024UiD(materialList))
 		{
-			_1 = 3002;
+			p2 = 3002;
 			return false;
 		}
-		int num = _0024BiD(soulItem, soulItem.m_redefineLockPropertyId);
+		int num = _0024DjD(soulItem, soulItem.m_redefineLockPropertyId);
 		int value = soulItem.AdvanceProperties.Find((CommonPropertyInfo commonPropertyInfo) => commonPropertyInfo.Id == (PropertiesId)soulItem.m_redefineLockPropertyId).Value;
 		if (num <= value)
 		{
-			_1 = 5222;
+			p2 = 5222;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public int _0024NHD()
+	public int _0024PID()
 	{
-		return m_dcBase._0024tte();
+		return m_dcBase._0024iUe();
 	}
 
-	public void _0024oHD(int _1)
+	public void _0024qID(int p1)
 	{
-		m_dcBase._0024ute(_1);
-		_0024gQB("SetSoulRedefineLuckValue old luckValue ={0}, new luckValue = {1}", m_dcBase._0024tte(), _1);
+		m_dcBase._0024jUe(p1);
+		_0024OrB("SetSoulRedefineLuckValue old luckValue ={0}, new luckValue = {1}", m_dcBase._0024iUe(), p1);
 	}
 
-	public void _0024OHD(long _1, int _1)
+	public void _0024QID(long p1, int p2)
 	{
-		m_dcBase._0024Ste(_1, _1);
+		m_dcBase._0024HUe(p1, p2);
 	}
 
-	public void _0024pHD(long _1)
+	public void _0024rID(long p1)
 	{
-		m_dcBase._0024Tte(_1);
-		_0024AmB(_1);
+		m_dcBase._0024IUe(p1);
+		_0024jMB(p1);
 	}
 
-	public IEnumerable<SoulRemakeWaitSelectItemInfo> _0024PHD()
+	public IEnumerable<SoulRemakeWaitSelectItemInfo> _0024RID()
 	{
-		return m_dcBase._0024Rte();
+		return m_dcBase._0024GUe();
 	}
 
-	public void _0024qHD()
+	public void _0024sID()
 	{
-		m_dcBase._0024ste();
+		m_dcBase._0024hUe();
 	}
 
-	public bool _0024QHD(long _1, int _1, out int _1)
+	public bool _0024SID(long p1, int p2, out int p3)
 	{
-		SoulItemInfo soulItemInfo = _0024JhD<SoulItemInfo>(_1);
+		SoulItemInfo soulItemInfo = _0024LiD<SoulItemInfo>(p1);
 		if (soulItemInfo == null)
 		{
-			_1 = 3005;
+			p3 = 3005;
 			return false;
 		}
 		if (soulItemInfo.Config == null)
 		{
-			_1 = 5213;
+			p3 = 5213;
 			return false;
 		}
 		ConfigDataSoulLevelInfo configDataSoulLevelInfo = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(soulItemInfo.Level);
 		if (configDataSoulLevelInfo == null)
 		{
-			_1 = 5213;
+			p3 = 5213;
 			return false;
 		}
 		if (soulItemInfo.m_redefineLockPropertyId != -1)
 		{
-			_1 = 5220;
+			p3 = 5220;
 			return false;
 		}
 		int unlockCount = configDataSoulLevelInfo.UnlockCount;
 		bool flag = false;
 		for (int i = 0; i < unlockCount; i++)
 		{
-			if (soulItemInfo.AdvanceProperties.get_Item(i).Id == (PropertiesId)_1)
+			if (soulItemInfo.AdvanceProperties.get_Item(i).Id == (PropertiesId)p2)
 			{
 				flag = true;
 			}
 		}
 		if (!flag)
 		{
-			_1 = 5221;
+			p3 = 5221;
 			return false;
 		}
-		int num = _0024BiD(soulItemInfo, _1);
-		int value = soulItemInfo.AdvanceProperties.Find((CommonPropertyInfo commonPropertyInfo) => commonPropertyInfo.Id == (PropertiesId)_1).Value;
+		int num = _0024DjD(soulItemInfo, p2);
+		int value = soulItemInfo.AdvanceProperties.Find((CommonPropertyInfo commonPropertyInfo) => commonPropertyInfo.Id == (PropertiesId)p2).Value;
 		if (num <= value)
 		{
-			_1 = 5222;
+			p3 = 5222;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024rHD(long _1, out int _1)
+	public bool _0024tID(long p1, out int p2)
 	{
-		IEnumerable<SoulRemakeWaitSelectItemInfo> enumerable = m_dcBase._0024Rte();
+		IEnumerable<SoulRemakeWaitSelectItemInfo> enumerable = m_dcBase._0024GUe();
 		if (!enumerable.Any())
 		{
-			_1 = 5219;
+			p2 = 5219;
 			return false;
 		}
 		bool flag = false;
 		foreach (SoulRemakeWaitSelectItemInfo item in enumerable)
 		{
-			if (item.SoulItem.InstanceId == _1)
+			if (item.SoulItem.InstanceId == p1)
 			{
 				flag = true;
 				break;
@@ -1280,100 +1280,100 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		}
 		if (!flag)
 		{
-			_1 = 5219;
+			p2 = 5219;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024RHD(List<long> _1, int _1, out int _1)
+	public bool _0024TID(List<long> p1, int p2, out int p3)
 	{
-		if (_1.Count != 2)
+		if (p1.Count != 2)
 		{
-			_1 = -33;
+			p3 = -33;
 			return false;
 		}
-		if (_1.Distinct().Count() != _1.Count)
+		if (p1.Distinct().Count() != p1.Count)
 		{
-			_1 = 5211;
+			p3 = 5211;
 			return false;
 		}
-		SoulItemInfo soulItemInfo = _0024JhD<SoulItemInfo>(_1.get_Item(0));
-		SoulItemInfo soulItemInfo2 = _0024JhD<SoulItemInfo>(_1.get_Item(1));
+		SoulItemInfo soulItemInfo = _0024LiD<SoulItemInfo>(p1.get_Item(0));
+		SoulItemInfo soulItemInfo2 = _0024LiD<SoulItemInfo>(p1.get_Item(1));
 		if (soulItemInfo == null || soulItemInfo2 == null)
 		{
-			_1 = 5212;
+			p3 = 5212;
 			return false;
 		}
 		if (soulItemInfo2.Level != 1 || soulItemInfo.Level != 1)
 		{
-			_1 = 5209;
+			p3 = 5209;
 			return false;
 		}
 		if (soulItemInfo2.Config == null || soulItemInfo.Config == null)
 		{
-			_1 = 5214;
+			p3 = 5214;
 			return false;
 		}
 		if (soulItemInfo2.Config.BaseTemplateId != soulItemInfo.Config.BaseTemplateId)
 		{
-			_1 = 5208;
+			p3 = 5208;
 			return false;
 		}
 		if (soulItemInfo2.ItemConfig == null)
 		{
-			_1 = 5214;
+			p3 = 5214;
 			return false;
 		}
 		if (soulItemInfo2.ItemConfig.Rarity != Rarity.Rarity_SSR)
 		{
-			_1 = 3718;
+			p3 = 3718;
 			return false;
 		}
 		if (!ConfigDataSoulRarityInfo.Rarity2Info.TryGetValue(soulItemInfo2.ItemConfig.Rarity, out var _))
 		{
-			_1 = 5214;
+			p3 = 5214;
 			return false;
 		}
 		KeyValuePair<int, ConfigDataSoulRemakeMaterialInfo> keyValuePair = ConfigDataHelper.ConfigDataLoader.GetAllConfigDataSoulRemakeMaterialInfo().FirstOrDefault();
 		if (keyValuePair.Value == null)
 		{
-			_1 = 5214;
+			p3 = 5214;
 			return false;
 		}
-		if (!_0024ShD(keyValuePair.Value.MaterialList))
+		if (!_0024UiD(keyValuePair.Value.MaterialList))
 		{
-			_1 = 5216;
+			p3 = 5216;
 			return false;
 		}
-		if (_1 == -1)
+		if (p2 == -1)
 		{
-			_1 = 0;
+			p3 = 0;
 			return true;
 		}
-		PropertiesId lockId = (PropertiesId)_1;
+		PropertiesId lockId = (PropertiesId)p2;
 		bool flag = soulItemInfo.AdvanceProperties.Exists((CommonPropertyInfo commonPropertyInfo) => commonPropertyInfo.Id == lockId);
 		bool flag2 = soulItemInfo2.AdvanceProperties.Exists((CommonPropertyInfo commonPropertyInfo) => commonPropertyInfo.Id == lockId);
 		if (!flag || !flag2)
 		{
-			_1 = 5217;
+			p3 = 5217;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public int _0024sHD(List<long> _1)
+	public int _0024uID(List<long> p1)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return 0;
 		}
 		float num = 0f;
-		foreach (long item in _1)
+		foreach (long item in p1)
 		{
-			SoulItemInfo soulItemInfo = _0024JhD<SoulItemInfo>(item);
+			SoulItemInfo soulItemInfo = _0024LiD<SoulItemInfo>(item);
 			if (soulItemInfo != null)
 			{
 				int smeltExp = ConfigDataSoulRarityInfo.Rarity2Info.get_Item(soulItemInfo.ItemConfig.Rarity).SmeltExp;
@@ -1384,161 +1384,161 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return (int)num;
 	}
 
-	public int _0024SHD(List<BagItem> _1)
+	public int _0024UID(List<BagItem> p1)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return 0;
 		}
-		int num = _0024ZLB(_1);
+		int num = _0024iMB(p1);
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_SoulExp2HeavenDustRatio);
 		return (int)((float)num * ((float)configDataConfigableConstInt / 100f));
 	}
 
-	protected bool _0024yLB(long _1, List<long> _1, List<BagItem> _1, out int _1)
+	protected bool _0024GMB(long p1, List<long> p2, List<BagItem> p3, out int p4)
 	{
-		if (_1.Contains(_1))
+		if (p2.Contains(p1))
 		{
-			_1 = 3720;
+			p4 = 3720;
 			return false;
 		}
-		SoulItemInfo soulItemInfo = _0024JhD<SoulItemInfo>(_1);
+		SoulItemInfo soulItemInfo = _0024LiD<SoulItemInfo>(p1);
 		if (soulItemInfo == null)
 		{
-			_1 = 3708;
+			p4 = 3708;
 			return false;
 		}
 		ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(soulItemInfo.m_itemId);
 		if (configDataSoulStoneInfo == null)
 		{
-			_1 = 3101;
+			p4 = 3101;
 			return false;
 		}
-		List<BagItem> list = BagItemHelper._0024MLB(_1);
+		List<BagItem> list = BagItemHelper._0024vmB(p3);
 		ConfigDataSoulTypeInfo soulTypeInfo = ConfigDataLoader.Instance.GetSoulTypeInfo(configDataSoulStoneInfo.SoulType);
 		foreach (BagItem item in list)
 		{
 			if (item.m_type != ItemType.ItemType_Material)
 			{
-				_1 = 3007;
+				p4 = 3007;
 				return false;
 			}
 			if (soulTypeInfo != null && !soulTypeInfo.MaterialIds.Contains(item.m_itemId) && !configDataSoulStoneInfo.CommonMaterialIds.Contains(item.m_itemId))
 			{
-				_1 = 3007;
+				p4 = 3007;
 				return false;
 			}
 			if (item.IsLocked)
 			{
-				_1 = 3010;
+				p4 = 3010;
 				return false;
 			}
 			if (item.m_count < 0)
 			{
-				_1 = -33;
+				p4 = -33;
 				return false;
 			}
-			if (!_0024WhD(item.m_type, item.m_itemId, item.m_count))
+			if (!_0024YiD(item.m_type, item.m_itemId, item.m_count))
 			{
-				_1 = 3002;
+				p4 = 3002;
 				return false;
 			}
 		}
-		foreach (long item2 in _1)
+		foreach (long item2 in p2)
 		{
-			SoulItemInfo soulItemInfo2 = _0024JhD<SoulItemInfo>(item2);
+			SoulItemInfo soulItemInfo2 = _0024LiD<SoulItemInfo>(item2);
 			if (soulItemInfo2 == null)
 			{
-				_1 = 3708;
+				p4 = 3708;
 				return false;
 			}
 			if (ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(soulItemInfo2.m_itemId) == null)
 			{
-				_1 = 3711;
+				p4 = 3711;
 				return false;
 			}
 			if (soulItemInfo2.IsLocked)
 			{
-				_1 = 3010;
+				p4 = 3010;
 				return false;
 			}
-			if (_0024yHD(item2) > 0)
+			if (_0024ajD(item2) > 0)
 			{
-				_1 = 3715;
+				p4 = 3715;
 				return false;
 			}
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	protected bool _0024YLB(long _1, List<long> _1, List<BagItem> _1, out int _1)
+	protected bool _0024hMB(long p1, List<long> p2, List<BagItem> p3, out int p4)
 	{
-		SoulItemInfo soulItemInfo = _0024JhD<SoulItemInfo>(_1);
+		SoulItemInfo soulItemInfo = _0024LiD<SoulItemInfo>(p1);
 		if (soulItemInfo == null)
 		{
-			_1 = 3708;
+			p4 = 3708;
 			return false;
 		}
-		if (soulItemInfo._0024VDb())
+		if (soulItemInfo._0024bEb())
 		{
-			_1 = 3703;
+			p4 = 3703;
 			return false;
 		}
-		if (!_0024yLB(_1, _1, _1, out _1))
+		if (!_0024GMB(p1, p2, p3, out p4))
 		{
 			return false;
 		}
-		if (_0024ZLB(_1) + _0024THD(_1) < 0)
+		if (_0024iMB(p3) + _0024VID(p2) < 0)
 		{
-			_1 = -33;
+			p4 = -33;
 			return false;
 		}
-		int num = _0024sHD(_1);
-		num += _0024SHD(_1);
-		if (!m_compBasicBase._0024PjD(CurrencyType.CurrencyType_Gold, num))
+		int num = _0024uID(p2);
+		num += _0024UID(p3);
+		if (!m_compBasicBase._0024RkD(CurrencyType.CurrencyType_Gold, num))
 		{
-			_1 = 2008;
+			p4 = 2008;
 			return false;
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	public void _0024zLB(long _1, List<long> _1, List<BagItem> _1)
+	public void _0024HMB(long p1, List<long> p2, List<BagItem> p3)
 	{
-		SoulItemInfo soulItemInfo = _0024JhD<SoulItemInfo>(_1);
-		int val = _0024ZLB(_1) + _0024THD(_1);
-		bool flag = _0024LHD(soulItemInfo, out var _2);
-		int val2 = _0024mHD(soulItemInfo, _2, !flag);
+		SoulItemInfo p4 = _0024LiD<SoulItemInfo>(p1);
+		int val = _0024iMB(p3) + _0024VID(p2);
+		bool flag = _0024NID(p4, out var p5);
+		int val2 = _0024oID(p4, p5, !flag);
 		val = Math.Min(val, val2);
-		int num = _0024sHD(_1);
-		num += _0024SHD(_1);
-		soulItemInfo = _0024tHD(_1, val);
-		_0024PhD(_1, GameFunctionType.GameFunctionType_SoulStarUp);
-		foreach (BagItem item in _1)
+		int num = _0024uID(p2);
+		num += _0024UID(p3);
+		p4 = _0024vID(p1, val);
+		_0024RiD(p2, GameFunctionType.GameFunctionType_SoulStarUp);
+		foreach (BagItem item in p3)
 		{
-			_0024phD(item, GameFunctionType.GameFunctionType_SoulStarUp);
+			_0024riD(item, GameFunctionType.GameFunctionType_SoulStarUp);
 		}
-		m_compBasicBase._0024eID(CurrencyType.CurrencyType_Gold, -num, GameFunctionType.GameFunctionType_SoulStarUp, _1.ToString());
-		m_dcBase._0024Pte(soulItemInfo);
-		int num2 = _0024yHD(_1);
+		m_compBasicBase._0024gJD(CurrencyType.CurrencyType_Gold, -num, GameFunctionType.GameFunctionType_SoulStarUp, p1.ToString());
+		m_dcBase._0024EUe(p4);
+		int num2 = _0024ajD(p1);
 		ObjectGameEvent objectGameEvent = new ObjectGameEvent(GameEventIdDefine.SoulAddExp, 4);
-		objectGameEvent._0024chb(0, _1);
-		objectGameEvent._0024chb(1, soulItemInfo.Level);
-		objectGameEvent._0024chb(2, num2);
-		objectGameEvent._0024chb(3, soulItemInfo.m_itemId);
-		m_compPipeBase._0024QsD(objectGameEvent);
+		objectGameEvent._0024iHb(0, p1);
+		objectGameEvent._0024iHb(1, p4.Level);
+		objectGameEvent._0024iHb(2, num2);
+		objectGameEvent._0024iHb(3, p4.m_itemId);
+		m_compPipeBase._0024StD(objectGameEvent);
 	}
 
-	public SoulItemInfo _0024tHD(long _1, int _1)
+	public SoulItemInfo _0024vID(long p1, int p2)
 	{
-		SoulItemInfo soulItemInfo = m_dcBase._0024Ite<SoulItemInfo>(_1);
+		SoulItemInfo soulItemInfo = m_dcBase._0024Xue<SoulItemInfo>(p1);
 		int level = soulItemInfo.Level;
 		bool flag = false;
-		int num = _1 + soulItemInfo.Exp;
+		int num = p2 + soulItemInfo.Exp;
 		ConfigDataSoulLevelInfo configDataSoulLevelInfo = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(soulItemInfo.Level);
-		_0024LHD(soulItemInfo, out var _2);
+		_0024NID(soulItemInfo, out var p3);
 		int num2 = 1000;
 		while (num >= configDataSoulLevelInfo.Exp)
 		{
@@ -1548,7 +1548,7 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 				break;
 			}
 			ConfigDataSoulLevelInfo configDataSoulLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(soulItemInfo.Level + 1);
-			if (configDataSoulLevelInfo2 == null || soulItemInfo.Level >= _2)
+			if (configDataSoulLevelInfo2 == null || soulItemInfo.Level >= p3)
 			{
 				num = configDataSoulLevelInfo.Exp;
 				break;
@@ -1562,66 +1562,66 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		soulItemInfo.Exp = num;
 		if (flag)
 		{
-			_0024amB(soulItemInfo);
+			_0024IMB(soulItemInfo);
 		}
-		m_dcBase._0024Pte(soulItemInfo);
+		m_dcBase._0024EUe(soulItemInfo);
 		if (num2 < 0)
 		{
-			_0024HQB("SoulAddExp loop times overflow");
+			_0024qrB("SoulAddExp loop times overflow");
 		}
-		_0024gQB("after soul add exp! userId:{0} soul:{1}", m_compBasicBase._0024ojD(), soulItemInfo);
-		int num3 = 0;
-		int num4 = 0;
-		int num5 = _0024yHD(_1);
-		IStaticActor staticActor = m_compCharacterBase._0024qmD(num5);
+		_0024OrB("after soul add exp! userId:{0} soul:{1}", m_compBasicBase._0024qkD(), soulItemInfo);
+		int p4 = 0;
+		int p5 = 0;
+		int p6 = _0024ajD(p1);
+		IStaticActor staticActor = m_compCharacterBase._0024snD(p6);
 		if (staticActor != null)
 		{
-			num3 = staticActor._0024bFC();
-			num4 = staticActor._0024BFC();
+			p4 = staticActor._0024WgC();
+			p5 = staticActor._0024xgC();
 		}
-		m_operateLog.OutputCharSoulLevelUpLog(num5, num3, num4, soulItemInfo.m_itemId, _1, level, soulItemInfo.Level);
+		m_operateLog.OutputCharSoulLevelUpLog(p6, p4, p5, soulItemInfo.m_itemId, p1, level, soulItemInfo.Level);
 		return soulItemInfo;
 	}
 
-	public int _0024THD(List<long> _1)
+	public int _0024VID(List<long> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 0;
 		}
 		float num = 0f;
-		foreach (long item in _1)
+		foreach (long item in p1)
 		{
-			SoulItemInfo soulItemInfo = _0024JhD<SoulItemInfo>(item);
+			SoulItemInfo soulItemInfo = _0024LiD<SoulItemInfo>(item);
 			if (soulItemInfo != null)
 			{
-				num += (float)_0024uHD(soulItemInfo.m_itemId, soulItemInfo.Level, soulItemInfo.Exp);
+				num += (float)_0024wID(soulItemInfo.m_itemId, soulItemInfo.Level, soulItemInfo.Exp);
 			}
 		}
 		return (int)num;
 	}
 
-	public int _0024uHD(int _1, int _1, int _1)
+	public int _0024wID(int p1, int p2, int p3)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null)
 		{
 			return 0;
 		}
 		if (!ConfigDataSoulRarityInfo.Rarity2Info.ContainsKey(configDataItemInfo.Rarity))
 		{
-			_0024HQB("soul id:{0} rarity:{1}", _1, configDataItemInfo.Rarity);
+			_0024qrB("soul id:{0} rarity:{1}", p1, configDataItemInfo.Rarity);
 			return 0;
 		}
 		float num = ConfigDataSoulRarityInfo.Rarity2Info.get_Item(configDataItemInfo.Rarity).SmeltExp;
-		ConfigDataSoulLevelInfo configDataSoulLevelInfo = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(_1);
+		ConfigDataSoulLevelInfo configDataSoulLevelInfo = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(p2);
 		if (configDataSoulLevelInfo == null)
 		{
-			_0024HQB("soul id:{0} level:{1}");
+			_0024qrB("soul id:{0} level:{1}");
 			return (int)num;
 		}
-		num += (float)(_1 * configDataSoulLevelInfo.KeepRatio) / 100f;
-		for (int i = 0; i < _1; i++)
+		num += (float)(p3 * configDataSoulLevelInfo.KeepRatio) / 100f;
+		for (int i = 0; i < p2; i++)
 		{
 			configDataSoulLevelInfo = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(i);
 			if (configDataSoulLevelInfo != null)
@@ -1632,14 +1632,14 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return (int)num;
 	}
 
-	public int _0024ZLB(List<BagItem> _1)
+	public int _0024iMB(List<BagItem> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 0;
 		}
 		int num = 0;
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
 			if (item.m_type == ItemType.ItemType_Material)
 			{
@@ -1653,114 +1653,114 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return num;
 	}
 
-	public bool _0024UHD(List<long> _1, out int _1)
+	public bool _0024WID(List<long> p1, out int p2)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			SoulItemInfo soulItemInfo = m_dcBase._0024Ite<SoulItemInfo>(_1.get_Item(i));
+			SoulItemInfo soulItemInfo = m_dcBase._0024Xue<SoulItemInfo>(p1.get_Item(i));
 			if (soulItemInfo == null)
 			{
-				_1 = 3005;
+				p2 = 3005;
 				return false;
 			}
 			if (ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(soulItemInfo.m_itemId) == null)
 			{
-				_1 = 3101;
+				p2 = 3101;
 				return false;
 			}
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public virtual bool _0024vHD(List<long> _1, out int _1)
+	public virtual bool _0024xID(List<long> p1, out int p2)
 	{
-		if (!_0024UHD(_1, out _1))
+		if (!_0024WID(p1, out p2))
 		{
 			return false;
 		}
-		foreach (long item in _1)
+		foreach (long item in p1)
 		{
-			SoulItemInfo soulItemInfo = m_dcBase._0024Ite<SoulItemInfo>(item);
+			SoulItemInfo soulItemInfo = m_dcBase._0024Xue<SoulItemInfo>(item);
 			if (soulItemInfo == null)
 			{
-				_1 = 3005;
+				p2 = 3005;
 				return false;
 			}
-			_0024ohD(item, 1, GameFunctionType.GameFunctionType_SoulMeltDown);
+			_0024qiD(item, 1, GameFunctionType.GameFunctionType_SoulMeltDown);
 			ConfigDataLoader.Instance.GetConfigDataItemInfo(soulItemInfo.m_itemId);
-			if (!_0024VHD(soulItemInfo, out _1))
+			if (!_0024XID(soulItemInfo, out p2))
 			{
 				return false;
 			}
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	protected virtual bool _0024VHD(SoulItemInfo _1, out int _1)
+	protected virtual bool _0024XID(SoulItemInfo p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private void _0024amB(SoulItemInfo _1)
+	private void _0024IMB(SoulItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			int num = _0024yHD(_1.InstanceId);
+			int num = _0024ajD(p1.InstanceId);
 			if (num > 0)
 			{
-				m_compCharacterBase._0024qmD(num)?._0024PiC(_1);
+				m_compCharacterBase._0024snD(num)?._0024LjC(p1);
 			}
-			_0024gQB("Soul Level Up " + _1);
+			_0024OrB("Soul Level Up " + p1);
 		}
 	}
 
-	private void _0024AmB(long _1)
+	private void _0024jMB(long p1)
 	{
-		int num = _0024yHD(_1);
+		int num = _0024ajD(p1);
 		if (num > 0)
 		{
-			m_compCharacterBase._0024qmD(num)?._0024qiC();
+			m_compCharacterBase._0024snD(num)?._0024mjC();
 		}
-		_0024gQB("Soul Redefine Success Up " + _1);
+		_0024OrB("Soul Redefine Success Up " + p1);
 	}
 
-	public void _0024wHD(long _1, int _1)
+	public void _0024yID(long p1, int p2)
 	{
-		m_dcBase._0024lte(_1, _1);
+		m_dcBase._0024aUe(p1, p2);
 	}
 
-	public void _0024WHD(long _1)
+	public void _0024YID(long p1)
 	{
-		m_dcBase._0024Lte(_1);
+		m_dcBase._0024AUe(p1);
 	}
 
-	public List<SoulItemInfo> _0024xHD(int _1)
+	public List<SoulItemInfo> _0024zID(int p1)
 	{
 		List<SoulItemInfo> result = new List<SoulItemInfo>();
-		foreach (KeyValuePair<long, int> item in m_dcBase._0024mte())
+		foreach (KeyValuePair<long, int> item in m_dcBase._0024bUe())
 		{
-			if (item.Value == _1 && _0024JhD<SoulItemInfo>(item.Key) == null)
+			if (item.Value == p1 && _0024LiD<SoulItemInfo>(item.Key) == null)
 			{
-				_0024HQB("无法通过InstanceId：{0}找到soul", item.Key);
+				_0024qrB("无法通过InstanceId：{0}找到soul", item.Key);
 			}
 		}
 		return result;
 	}
 
-	public Dictionary<CharacterEquipType, InstanceBagItem> _0024bmB(int _1)
+	public Dictionary<CharacterEquipType, InstanceBagItem> _0024JMB(int p1)
 	{
 		Dictionary<CharacterEquipType, InstanceBagItem> dictionary = new Dictionary<CharacterEquipType, InstanceBagItem>(EqualityComparer.m_characterEquipTypeComparer);
-		foreach (KeyValuePair<long, int> item in m_dcBase._0024ote())
+		foreach (KeyValuePair<long, int> item in m_dcBase._0024dUe())
 		{
-			if (item.Value == _1)
+			if (item.Value == p1)
 			{
-				InstanceBagItem instanceBagItem = _0024JhD<InstanceBagItem>(item.Key);
+				InstanceBagItem instanceBagItem = _0024LiD<InstanceBagItem>(item.Key);
 				if (instanceBagItem == null)
 				{
-					_0024HQB("无法通过InstanceId：{0}找到soul", item.Key);
+					_0024qrB("无法通过InstanceId：{0}找到soul", item.Key);
 				}
 				else
 				{
@@ -1772,178 +1772,178 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return dictionary;
 	}
 
-	public bool _0024XHD(long _1)
+	public bool _0024ZID(long p1)
 	{
-		return m_dcBase._0024mte().ContainsKey(_1);
+		return m_dcBase._0024bUe().ContainsKey(p1);
 	}
 
-	public int _0024yHD(long _1)
+	public int _0024ajD(long p1)
 	{
-		Dictionary<long, int> dictionary = m_dcBase._0024mte();
-		if (dictionary.ContainsKey(_1))
+		Dictionary<long, int> dictionary = m_dcBase._0024bUe();
+		if (dictionary.ContainsKey(p1))
 		{
-			return dictionary.get_Item(_1);
+			return dictionary.get_Item(p1);
 		}
 		return 0;
 	}
 
-	public bool _0024YHD(Rarity _1, int _1, out int _1)
+	public bool _0024AjD(Rarity p1, int p2, out int p3)
 	{
-		if (!ConfigDataSoulRarityInfo.Rarity2Info.ContainsKey(_1))
+		if (!ConfigDataSoulRarityInfo.Rarity2Info.ContainsKey(p1))
 		{
-			_1 = 3101;
+			p3 = 3101;
 			return false;
 		}
-		ConfigDataSoulRarityInfo configDataSoulRarityInfo = ConfigDataSoulRarityInfo.Rarity2Info.get_Item(_1);
+		ConfigDataSoulRarityInfo configDataSoulRarityInfo = ConfigDataSoulRarityInfo.Rarity2Info.get_Item(p1);
 		if (configDataSoulRarityInfo.Result == 0)
 		{
-			_1 = 3716;
+			p3 = 3716;
 			return false;
 		}
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataSoulRarityInfo.SoulParticleId);
-		if (!_0024WhD(configDataItemInfo.ItemType, configDataSoulRarityInfo.SoulParticleId, configDataSoulRarityInfo.SoulParticleCount * _1))
+		if (!_0024YiD(configDataItemInfo.ItemType, configDataSoulRarityInfo.SoulParticleId, configDataSoulRarityInfo.SoulParticleCount * p2))
 		{
-			_1 = 3002;
+			p3 = 3002;
 			return false;
 		}
-		if (_0024rhD(BagType.BagType_Soul, _1))
+		if (_0024tiD(BagType.BagType_Soul, p2))
 		{
-			_1 = 3001;
+			p3 = 3001;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public void _0024zHD(Rarity _1, int _1)
+	public void _0024bjD(Rarity p1, int p2)
 	{
-		ConfigDataSoulRarityInfo configDataSoulRarityInfo = ConfigDataSoulRarityInfo.Rarity2Info.get_Item(_1);
+		ConfigDataSoulRarityInfo configDataSoulRarityInfo = ConfigDataSoulRarityInfo.Rarity2Info.get_Item(p1);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataSoulRarityInfo.SoulParticleId);
-		_0024MhD(configDataItemInfo.ItemType, configDataSoulRarityInfo.SoulParticleId, configDataSoulRarityInfo.SoulParticleCount * _1, GameFunctionType.GameFunctionType_SoulCompose);
-		m_compPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ComposeSoul, (int)_1));
+		_0024OiD(configDataItemInfo.ItemType, configDataSoulRarityInfo.SoulParticleId, configDataSoulRarityInfo.SoulParticleCount * p2, GameFunctionType.GameFunctionType_SoulCompose);
+		m_compPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.ComposeSoul, (int)p1));
 	}
 
-	public bool _0024ZHD(long _1, bool _1, out int _1)
+	public bool _0024BjD(long p1, bool p2, out int p3)
 	{
-		_1 = 0;
-		BagItem bagItem = _0024JhD<BagItem>(_1);
+		p3 = 0;
+		BagItem bagItem = _0024LiD<BagItem>(p1);
 		if (bagItem == null)
 		{
-			_1 = 3005;
+			p3 = 3005;
 			return false;
 		}
 		if (bagItem.m_type != ItemType.ItemType_Soul)
 		{
-			_1 = 3007;
+			p3 = 3007;
 			return false;
 		}
 		if (bagItem.IsLocked)
 		{
-			_1 = 3010;
+			p3 = 3010;
 			return false;
 		}
-		if (_0024XHD(_1))
+		if (_0024ZID(p1))
 		{
-			_1 = 3715;
+			p3 = 3715;
 			return false;
 		}
-		if (((SoulItemInfo)bagItem).PreDiscard == _1)
+		if (((SoulItemInfo)bagItem).PreDiscard == p2)
 		{
-			_1 = (_1 ? 3719 : 3725);
+			p3 = (p2 ? 3719 : 3725);
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024aiD(IEnumerable<long> _1, bool _1)
+	public bool _0024cjD(IEnumerable<long> p1, bool p2)
 	{
-		int _2 = 0;
-		if (_0024AiD(_1, _1, out var _, out _2))
+		int p3 = 0;
+		if (_0024CjD(p1, p2, out var _, out p3))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public bool _0024AiD(IEnumerable<long> _1, bool _1, out HashSet<long> _1, out int _1)
+	public bool _0024CjD(IEnumerable<long> p1, bool p2, out HashSet<long> p3, out int p4)
 	{
-		_1 = 0;
-		_1 = new HashSet<long>();
-		foreach (long item in _1)
+		p4 = 0;
+		p3 = new HashSet<long>();
+		foreach (long item in p1)
 		{
-			if (!_0024ZHD(item, _1, out var _2))
+			if (!_0024BjD(item, p2, out var p5))
 			{
-				if (_2 != 0 && 3725 != _2 && 3719 != _2)
+				if (p5 != 0 && 3725 != p5 && 3719 != p5)
 				{
-					_1 = _2;
+					p4 = p5;
 				}
 			}
 			else
 			{
-				_1.Add(item);
+				p3.Add(item);
 			}
 		}
-		return _1.Count > 0;
+		return p3.Count > 0;
 	}
 
-	public bool _0024biD(IEnumerable<long> _1, bool _1, out int _1)
+	public bool _0024djD(IEnumerable<long> p1, bool p2, out int p3)
 	{
-		_1 = 0;
-		if (_0024AiD(_1, _1, out var _2, out _1))
+		p3 = 0;
+		if (_0024CjD(p1, p2, out var p4, out p3))
 		{
-			if (3010 == _1 || 3715 == _1)
+			if (3010 == p3 || 3715 == p3)
 			{
-				_1 = (_1 ? 3721 : 3722);
+				p3 = (p2 ? 3721 : 3722);
 			}
-			foreach (long item in _2)
+			foreach (long item in p4)
 			{
-				m_dcBase._0024Qte(item, _1);
-				_0024gQB("SetItemPreDiscard success, instanceId={0} preDiscard={1}", item, _1);
+				m_dcBase._0024FUe(item, p2);
+				_0024OrB("SetItemPreDiscard success, instanceId={0} preDiscard={1}", item, p2);
 			}
 		}
 		else
 		{
-			_0024gQB("SetItemPreDiscard failed set nothing, instanceIds={0} preDiscard={1} errCode={2}", _1, _1, _1);
+			_0024OrB("SetItemPreDiscard failed set nothing, instanceIds={0} preDiscard={1} errCode={2}", p1, p2, p3);
 		}
 		return true;
 	}
 
-	protected void _0024BmB(List<long> _1, BagItem _1, int _1 = -1)
+	protected void _0024kMB(List<long> p1, BagItem p2, int p3 = -1)
 	{
 		List<SoulRemakeWaitSelectItemInfo> list = new List<SoulRemakeWaitSelectItemInfo>();
-		foreach (long item in _1)
+		foreach (long item in p1)
 		{
 			list.Add(new SoulRemakeWaitSelectItemInfo
 			{
-				SoulItem = (_0024JhD<SoulItemInfo>(item)._0024dhd() as SoulItemInfo),
+				SoulItem = (_0024LiD<SoulItemInfo>(item)._0024fid() as SoulItemInfo),
 				IsNew = false
 			});
 		}
 		list.Add(new SoulRemakeWaitSelectItemInfo
 		{
-			SoulItem = (_1 as SoulItemInfo),
+			SoulItem = (p2 as SoulItemInfo),
 			IsNew = true
 		});
 		KeyValuePair<int, ConfigDataSoulRemakeMaterialInfo> keyValuePair = ConfigDataHelper.ConfigDataLoader.GetAllConfigDataSoulRemakeMaterialInfo().FirstOrDefault();
-		_0024PhD(_1, GameFunctionType.GameFunctionType_SoulRemakeFunc);
-		_0024PhD(keyValuePair.Value.MaterialList, GameFunctionType.GameFunctionType_SoulRemakeFunc);
-		_0024MHD(list);
+		_0024RiD(p1, GameFunctionType.GameFunctionType_SoulRemakeFunc);
+		_0024RiD(keyValuePair.Value.MaterialList, GameFunctionType.GameFunctionType_SoulRemakeFunc);
+		_0024OID(list);
 	}
 
-	protected void _0024cmB(long _1)
+	protected void _0024KMB(long p1)
 	{
-		SoulItemInfo soulItem = _0024PHD().FirstOrDefault((SoulRemakeWaitSelectItemInfo soulRemakeWaitSelectItemInfo) => soulRemakeWaitSelectItemInfo.SoulItem.InstanceId == _1).SoulItem;
-		_0024NhD(soulItem, GameFunctionType.GameFunctionType_SoulRemakeFunc);
-		_0024qHD();
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.SoulRemake);
-		m_compPipeBase._0024QsD(gameEventDefault);
+		SoulItemInfo soulItem = _0024RID().FirstOrDefault((SoulRemakeWaitSelectItemInfo soulRemakeWaitSelectItemInfo) => soulRemakeWaitSelectItemInfo.SoulItem.InstanceId == p1).SoulItem;
+		_0024PiD(soulItem, GameFunctionType.GameFunctionType_SoulRemakeFunc);
+		_0024sID();
+		GameEventDefault p2 = new GameEventDefault(GameEventIdDefine.SoulRemake);
+		m_compPipeBase._0024StD(p2);
 	}
 
-	protected int _0024CmB(ConfigDataSoulStoneInfo _1, PropertiesId _1)
+	protected int _0024lMB(ConfigDataSoulStoneInfo p1, PropertiesId p2)
 	{
-		foreach (KeyValuePair<int, List<ConfigDataSoulRandomPropertyInfo>> item in _1.SubGroup2Info)
+		foreach (KeyValuePair<int, List<ConfigDataSoulRandomPropertyInfo>> item in p1.SubGroup2Info)
 		{
-			if (item.Value.Find((ConfigDataSoulRandomPropertyInfo configDataSoulRandomPropertyInfo) => configDataSoulRandomPropertyInfo.PropertyId == _1) != null)
+			if (item.Value.Find((ConfigDataSoulRandomPropertyInfo configDataSoulRandomPropertyInfo) => configDataSoulRandomPropertyInfo.PropertyId == p2) != null)
 			{
 				return item.Key;
 			}
@@ -1951,27 +1951,27 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return 0;
 	}
 
-	protected void _0024dmB(long _1, bool _1)
+	protected void _0024LMB(long p1, bool p2)
 	{
 		ConfigDataSoulRedefineInfo value = ConfigDataLoader.Instance.GetAllConfigDataSoulRedefineInfo().FirstOrDefault().Value;
-		if (_1)
+		if (p2)
 		{
-			_0024pHD(_1);
-			_0024oHD(0);
+			_0024rID(p1);
+			_0024qID(0);
 		}
 		else
 		{
-			_0024oHD(_0024NHD() + value.ChangeLuckValue);
+			_0024qID(_0024PID() + value.ChangeLuckValue);
 		}
-		_0024PhD(value.MaterialList, GameFunctionType.GameFunctionType_SoulPropRefine);
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.SoulRedefine);
-		m_compPipeBase._0024QsD(gameEventDefault);
+		_0024RiD(value.MaterialList, GameFunctionType.GameFunctionType_SoulPropRefine);
+		GameEventDefault p3 = new GameEventDefault(GameEventIdDefine.SoulRedefine);
+		m_compPipeBase._0024StD(p3);
 	}
 
-	public int _0024BiD(SoulItemInfo _1, int _1)
+	public int _0024DjD(SoulItemInfo p1, int p2)
 	{
-		ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(_1.Config.BaseTemplateId);
-		int key = _0024CmB(configDataSoulStoneInfo, (PropertiesId)_1);
+		ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(p1.Config.BaseTemplateId);
+		int key = _0024lMB(configDataSoulStoneInfo, (PropertiesId)p2);
 		int num = 0;
 		foreach (ConfigDataSoulRandomPropertyInfo item in configDataSoulStoneInfo.SubGroup2Info.get_Item(key))
 		{
@@ -1983,21 +1983,21 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return num;
 	}
 
-	public List<ItemInfo> _0024ciD(int _1, int _1, bool _1, out int _1)
+	public List<ItemInfo> _0024ejD(int p1, int p2, bool p3, out int p4)
 	{
-		_1 = 0;
-		ItemInfo itemInfo = _0024DmB(_1, _1);
+		p4 = 0;
+		ItemInfo itemInfo = _0024mMB(p1, p3);
 		if (itemInfo == null)
 		{
 			return null;
 		}
 		List<ItemInfo> list = new List<ItemInfo>();
 		int num = itemInfo.Count;
-		IEnumerable<ConfigDataSoulSuhunMaterialReplaceInfo> allMaterialReplaceInfos = ConfigDataSoulSuhunMaterialReplaceInfo.GetAllMaterialReplaceInfos(_1, itemInfo.ItemId);
+		IEnumerable<ConfigDataSoulSuhunMaterialReplaceInfo> allMaterialReplaceInfos = ConfigDataSoulSuhunMaterialReplaceInfo.GetAllMaterialReplaceInfos(p2, itemInfo.ItemId);
 		if (allMaterialReplaceInfos == null)
 		{
 			list.Add(itemInfo);
-			_1 = num;
+			p4 = num;
 			return list;
 		}
 		foreach (ConfigDataSoulSuhunMaterialReplaceInfo item2 in allMaterialReplaceInfos)
@@ -2007,7 +2007,7 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 			{
 				continue;
 			}
-			int num2 = (int)_0024eHD(item2.ID);
+			int num2 = (int)_0024gID(item2.ID);
 			if (num2 > 0)
 			{
 				ItemInfo item = new ItemInfo
@@ -2027,7 +2027,7 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		if (num > 0)
 		{
 			ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
-			int num3 = (int)_0024eHD(itemInfo.ItemId);
+			int num3 = (int)_0024gID(itemInfo.ItemId);
 			if (num3 > 0 && num3 >= num)
 			{
 				list.Add(new ItemInfo
@@ -2036,7 +2036,7 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 					ItemId = configDataItemInfo2.ID,
 					Count = num
 				});
-				_1 = num;
+				p4 = num;
 				return list;
 			}
 		}
@@ -2049,18 +2049,18 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return list;
 	}
 
-	private ItemInfo _0024DmB(int _1, bool _1)
+	private ItemInfo _0024mMB(int p1, bool p2)
 	{
-		if (!_1)
+		if (!p2)
 		{
-			ConfigDataSoulSuhunLockMaterialInfo configDataSoulSuhunLockMaterialInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuhunLockMaterialInfo(_1);
+			ConfigDataSoulSuhunLockMaterialInfo configDataSoulSuhunLockMaterialInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuhunLockMaterialInfo(p1);
 			if (configDataSoulSuhunLockMaterialInfo == null || configDataSoulSuhunLockMaterialInfo.Material.Count != 1)
 			{
 				return null;
 			}
 			return configDataSoulSuhunLockMaterialInfo.Material.get_Item(0);
 		}
-		ConfigDataSoulSuhunSlimModeInfo configDataSoulSuhunSlimModeInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuhunSlimModeInfo(_1);
+		ConfigDataSoulSuhunSlimModeInfo configDataSoulSuhunSlimModeInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuhunSlimModeInfo(p1);
 		if (configDataSoulSuhunSlimModeInfo == null || configDataSoulSuhunSlimModeInfo.Material.Count != 1)
 		{
 			return null;
@@ -2068,76 +2068,76 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return configDataSoulSuhunSlimModeInfo.Material.get_Item(0);
 	}
 
-	public bool _0024CiD(List<long> _1, List<int> _1, bool _1, out int _1, out List<ItemInfo> _1, out int _1)
+	public bool _0024EjD(List<long> p1, List<int> p2, bool p3, out int p4, out List<ItemInfo> p5, out int p6)
 	{
-		_1 = null;
-		_1 = 0;
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_Suhun, out _1))
+		p5 = null;
+		p6 = 0;
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_Suhun, out p4))
 		{
 			return false;
 		}
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
-			_1 = -33;
+			p4 = -33;
 			return false;
 		}
 		ConfigDataSoulSuhunConstInfo constInfo = ConfigDataSoulSuhunConstInfo.GetConstInfo();
 		if (constInfo == null)
 		{
-			_1 = -111;
+			p4 = -111;
 			return false;
 		}
-		int count = _1.Count;
+		int count = p1.Count;
 		if (count < constInfo.MinConsumeCount || count > constInfo.MaxConsumeCount)
 		{
-			_1 = 5224;
+			p4 = 5224;
 			return false;
 		}
-		if (_1.Distinct().Count() != count)
+		if (p1.Distinct().Count() != count)
 		{
-			_1 = 5225;
+			p4 = 5225;
 			return false;
 		}
 		if (!ConfigDataSoulRarityInfo.Rarity2Info.TryGetValue(Rarity.Rarity_SSR, out var value))
 		{
-			_1 = -111;
+			p4 = -111;
 			return false;
 		}
-		int count2 = _1.Count;
+		int count2 = p2.Count;
 		int num = 1;
-		if (_1)
+		if (p3)
 		{
 			num = constInfo.MinLockCountInSlimMode;
 		}
-		int num2 = Math.Min(_1 ? constInfo.MaxLockCountInSlimMode : constInfo.MaxLockCount, value.Count);
+		int num2 = Math.Min(p3 ? constInfo.MaxLockCountInSlimMode : constInfo.MaxLockCount, value.Count);
 		if (count2 < num || count2 > num2)
 		{
-			_1 = 5226;
+			p4 = 5226;
 			return false;
 		}
-		if (_1.Distinct().Count() != count2)
+		if (p2.Distinct().Count() != count2)
 		{
-			_1 = 5227;
+			p4 = 5227;
 			return false;
 		}
 		int num3 = -1;
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		foreach (long item in _1)
+		foreach (long item in p1)
 		{
-			SoulItemInfo soulItemInfo = _0024JhD<SoulItemInfo>(item);
+			SoulItemInfo soulItemInfo = _0024LiD<SoulItemInfo>(item);
 			if (soulItemInfo == null)
 			{
-				_1 = 5228;
+				p4 = 5228;
 				return false;
 			}
 			if (soulItemInfo.Level != 1)
 			{
-				_1 = 5230;
+				p4 = 5230;
 				return false;
 			}
 			if (soulItemInfo.Config == null || soulItemInfo.ItemConfig == null)
 			{
-				_1 = 5231;
+				p4 = 5231;
 				return false;
 			}
 			if (num3 == -1)
@@ -2146,12 +2146,12 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 			}
 			else if (soulItemInfo.Config.BaseTemplateId != num3)
 			{
-				_1 = 5232;
+				p4 = 5232;
 				return false;
 			}
 			if (soulItemInfo.ItemConfig.Rarity != Rarity.Rarity_SSR)
 			{
-				_1 = 5233;
+				p4 = 5233;
 				return false;
 			}
 			foreach (CommonPropertyInfo advanceProperty in soulItemInfo.AdvanceProperties)
@@ -2168,63 +2168,63 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 			}
 		}
 		ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(num3);
-		foreach (int item2 in _1)
+		foreach (int item2 in p2)
 		{
-			if (!dictionary.TryGetValue(item2, out var value2) || value2 < (_1 ? constInfo.CanLockPropertyCountInSlimMode : constInfo.CanLockPropertyCount))
+			if (!dictionary.TryGetValue(item2, out var value2) || value2 < (p3 ? constInfo.CanLockPropertyCountInSlimMode : constInfo.CanLockPropertyCount))
 			{
-				_1 = 5234;
+				p4 = 5234;
 				return false;
 			}
-			int num4 = _0024CmB(configDataSoulStoneInfo, (PropertiesId)item2);
+			int num4 = _0024lMB(configDataSoulStoneInfo, (PropertiesId)item2);
 			if (num4 == 0)
 			{
-				_1 = 5234;
-				_0024HQB("SoulCanSuhun propertyId={0} is error", item2);
+				p4 = 5234;
+				_0024qrB("SoulCanSuhun propertyId={0} is error", item2);
 				return false;
 			}
 			if (!configDataSoulStoneInfo.SubGroup2Info.ContainsKey(num4))
 			{
-				_1 = 5234;
-				_0024HQB("SoulCanSuhun propertyId={0} subGroupId={1}  is error", item2, num4);
+				p4 = 5234;
+				_0024qrB("SoulCanSuhun propertyId={0} subGroupId={1}  is error", item2, num4);
 				return false;
 			}
 		}
-		_1 = _0024ciD(count2, num3, _1, out _1);
-		if (_1 == null)
+		p5 = _0024ejD(count2, num3, p3, out p6);
+		if (p5 == null)
 		{
-			_1 = -111;
+			p4 = -111;
 			return false;
 		}
-		if (!_0024ShD(_1))
+		if (!_0024UiD(p5))
 		{
-			_1 = 5235;
+			p4 = 5235;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024emB(List<long> _1, List<ItemInfo> _1, BagItem _1, int _1, List<int> _1)
+	protected void _0024MMB(List<long> p1, List<ItemInfo> p2, BagItem p3, int p4, List<int> p5)
 	{
-		_0024PhD(_1, GameFunctionType.GameFunctionType_Suhun);
-		_0024PhD(_1, GameFunctionType.GameFunctionType_Suhun);
-		_1.IsLocked = true;
+		_0024RiD(p1, GameFunctionType.GameFunctionType_Suhun);
+		_0024RiD(p2, GameFunctionType.GameFunctionType_Suhun);
+		p3.IsLocked = true;
 		Dictionary<string, object> dictionary = new Dictionary<string, object>();
-		dictionary.set_Item("lockedpropertyids", (object)((_1 == null) ? new List<int>() : _1));
-		_0024NhD(_1, GameFunctionType.GameFunctionType_Suhun, null, dictionary);
-		m_compPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.Suhun, _1.m_itemId, _1));
+		dictionary.set_Item("lockedpropertyids", (object)((p5 == null) ? new List<int>() : p5));
+		_0024PiD(p3, GameFunctionType.GameFunctionType_Suhun, null, dictionary);
+		m_compPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.Suhun, p3.m_itemId, p4));
 	}
 
-	protected void _0024EmB()
+	protected void _0024nMB()
 	{
 		HashSet<int> hashSet = new HashSet<int>();
-		foreach (BagItem item in m_dcBase._0024jte<BagItem>())
+		foreach (BagItem item in m_dcBase._0024yue<BagItem>())
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataItemTimeLimitInfo(item.m_itemId) != null)
 			{
 				hashSet.Add(item.m_itemId);
 			}
 		}
-		foreach (KeyValuePair<CurrencyType, long> item2 in m_compBasicBase._0024AjD())
+		foreach (KeyValuePair<CurrencyType, long> item2 in m_compBasicBase._0024CkD())
 		{
 			if (item2.Value > 0 && ConfigDataLoader.Instance.GetConfigDataItemTimeLimitInfo((int)item2.Key) != null)
 			{
@@ -2239,43 +2239,43 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 				break;
 			}
 			ConfigDataItemTimeLimitInfo configDataItemTimeLimitInfo = ConfigDataLoader.Instance.GetConfigDataItemTimeLimitInfo(configDataItemInfo.ID);
-			if (configDataItemTimeLimitInfo != null && !(m_compBasicBase._0024NTd() < configDataItemTimeLimitInfo.OvertimeDateTime))
+			if (configDataItemTimeLimitInfo != null && !(m_compBasicBase._0024PUd() < configDataItemTimeLimitInfo.OvertimeDateTime))
 			{
-				_0024gQB("CheckTimeLimitItem trigger timeout itemId:{0}", configDataItemInfo.ID);
-				_0024fmB(item3);
+				_0024OrB("CheckTimeLimitItem trigger timeout itemId:{0}", configDataItemInfo.ID);
+				_0024NMB(item3);
 				BagItem bagItem = null;
-				bagItem = ((configDataItemInfo.ItemType != ItemType.ItemType_Currency) ? m_dcBase._0024ite<BagItem>(configDataItemInfo.ItemType, item3) : _0024TLB((CurrencyType)item3));
+				bagItem = ((configDataItemInfo.ItemType != ItemType.ItemType_Currency) ? m_dcBase._0024xue<BagItem>(configDataItemInfo.ItemType, item3) : _0024cMB((CurrencyType)item3));
 				if (bagItem != null && bagItem.m_count > 0)
 				{
 					int count = bagItem.m_count;
-					_0024diD(configDataItemInfo.ItemType, configDataItemInfo.ID, count);
-					_0024gQB("CompBagBase.CheckTimeLimitItem trigger timeout finish itemId:{0} count:{1}", configDataItemInfo.ID, count);
+					_0024fjD(configDataItemInfo.ItemType, configDataItemInfo.ID, count);
+					_0024OrB("CompBagBase.CheckTimeLimitItem trigger timeout finish itemId:{0} count:{1}", configDataItemInfo.ID, count);
 				}
 			}
 		}
 	}
 
-	protected void _0024fmB(int _1)
+	protected void _0024NMB(int p1)
 	{
-		_0024GmB(_1);
+		_0024pMB(p1);
 	}
 
-	protected virtual void _0024diD(ItemType _1, int _1, int _1)
+	protected virtual void _0024fjD(ItemType p1, int p2, int p3)
 	{
-		_0024MhD(_1, _1, _1, GameFunctionType.GameFunctionType_TimeLimitItem);
+		_0024OiD(p1, p2, p3, GameFunctionType.GameFunctionType_TimeLimitItem);
 	}
 
-	public int _0024DiD(int _1)
+	public int _0024FjD(int p1)
 	{
-		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 		if (configDataCharacterExclusiveMaterialInfo == null)
 		{
 			return 0;
 		}
-		return _0024FmB(configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId);
+		return _0024oMB(configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId);
 	}
 
-	public int _0024kTd()
+	public int _0024mUd()
 	{
 		foreach (KeyValuePair<int, ConfigDataExclusiveMaterialReplaceInfo> item in ConfigDataLoader.Instance.GetAllConfigDataExclusiveMaterialReplaceInfo())
 		{
@@ -2287,29 +2287,29 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return 0;
 	}
 
-	public void _0024eiD(int _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null)
+	public void _0024gjD(int p1, int p2, GameFunctionType p3, string p4 = null, string p5 = null)
 	{
-		if (_1 > 0)
+		if (p2 > 0)
 		{
-			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 			if (configDataCharacterExclusiveMaterialInfo != null)
 			{
-				_0024gmB(configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId, _1, _1, _1, _1);
+				_0024OMB(configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId, p2, p3, p4, p5);
 			}
 		}
 	}
 
-	public int _0024EiD(int _1)
+	public int _0024GjD(int p1)
 	{
-		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 		if (configDataCharacterExclusiveMaterialInfo == null)
 		{
 			return 0;
 		}
-		return _0024FmB(configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId);
+		return _0024oMB(configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId);
 	}
 
-	public int _0024fiD()
+	public int _0024hjD()
 	{
 		foreach (KeyValuePair<int, ConfigDataExclusiveMaterialReplaceInfo> item in ConfigDataLoader.Instance.GetAllConfigDataExclusiveMaterialReplaceInfo())
 		{
@@ -2321,29 +2321,29 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return 0;
 	}
 
-	public void _0024FiD(int _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null)
+	public void _0024HjD(int p1, int p2, GameFunctionType p3, string p4 = null, string p5 = null)
 	{
-		if (_1 > 0)
+		if (p2 > 0)
 		{
-			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 			if (configDataCharacterExclusiveMaterialInfo != null)
 			{
-				_0024gmB(configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId, _1, _1, _1, _1);
+				_0024OMB(configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId, p2, p3, p4, p5);
 			}
 		}
 	}
 
-	public int _0024KTd(int _1)
+	public int _0024MUd(int p1)
 	{
-		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 		if (configDataCharacterExclusiveMaterialInfo == null)
 		{
 			return 0;
 		}
-		return _0024FmB(configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId);
+		return _0024oMB(configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId);
 	}
 
-	public int _0024giD()
+	public int _0024ijD()
 	{
 		foreach (KeyValuePair<int, ConfigDataExclusiveMaterialReplaceInfo> item in ConfigDataLoader.Instance.GetAllConfigDataExclusiveMaterialReplaceInfo())
 		{
@@ -2355,29 +2355,29 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return 0;
 	}
 
-	public void _0024GiD(int _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null)
+	public void _0024IjD(int p1, int p2, GameFunctionType p3, string p4 = null, string p5 = null)
 	{
-		if (_1 > 0)
+		if (p2 > 0)
 		{
-			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 			if (configDataCharacterExclusiveMaterialInfo != null)
 			{
-				_0024gmB(configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId, _1, _1, _1, _1);
+				_0024OMB(configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId, p2, p3, p4, p5);
 			}
 		}
 	}
 
-	public int _0024hiD(int _1)
+	public int _0024jjD(int p1)
 	{
-		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 		if (configDataCharacterExclusiveMaterialInfo == null)
 		{
 			return 0;
 		}
-		return _0024FmB(configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId);
+		return _0024oMB(configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId);
 	}
 
-	public int _0024HiD()
+	public int _0024JjD()
 	{
 		foreach (KeyValuePair<int, ConfigDataExclusiveMaterialReplaceInfo> item in ConfigDataLoader.Instance.GetAllConfigDataExclusiveMaterialReplaceInfo())
 		{
@@ -2389,24 +2389,24 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return 0;
 	}
 
-	public void _0024iiD(int _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null)
+	public void _0024kjD(int p1, int p2, GameFunctionType p3, string p4 = null, string p5 = null)
 	{
-		if (_1 > 0)
+		if (p2 > 0)
 		{
-			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 			if (configDataCharacterExclusiveMaterialInfo != null)
 			{
-				_0024gmB(configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId, _1, _1, _1, _1);
+				_0024OMB(configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId, p2, p3, p4, p5);
 			}
 		}
 	}
 
-	private int _0024FmB(List<int> _1)
+	private int _0024oMB(List<int> p1)
 	{
 		int num = 0;
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			BagItem bagItem = _0024jhD<BagItem>(ItemType.ItemType_Material, item);
+			BagItem bagItem = _0024liD<BagItem>(ItemType.ItemType_Material, item);
 			if (bagItem != null)
 			{
 				num += bagItem.m_count;
@@ -2415,38 +2415,38 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return num;
 	}
 
-	private void _0024gmB(List<int> _1, int _1, GameFunctionType _1, string _1, string _1)
+	private void _0024OMB(List<int> p1, int p2, GameFunctionType p3, string p4, string p5)
 	{
-		int num = _1;
-		foreach (int item in _1)
+		int num = p2;
+		foreach (int item in p1)
 		{
-			BagItem bagItem = _0024jhD<BagItem>(ItemType.ItemType_Material, item);
+			BagItem bagItem = _0024liD<BagItem>(ItemType.ItemType_Material, item);
 			if (bagItem != null)
 			{
 				if (bagItem.m_count >= num)
 				{
-					_0024MhD(ItemType.ItemType_Material, item, num, _1, _1, _1);
+					_0024OiD(ItemType.ItemType_Material, item, num, p3, p4, p5);
 					continue;
 				}
-				_0024phD(bagItem, _1, _1);
+				_0024riD(bagItem, p3, p4);
 				num -= bagItem.m_count;
 			}
 		}
 	}
 
-	protected void _0024GmB(int _1)
+	protected void _0024pMB(int p1)
 	{
-		CharacterExclusiveMaterialRecycleInfo characterExclusiveMaterialRecycleInfo = ConfigDataLoader.Instance.GetCharacterExclusiveMaterialRecycleInfo(_1);
+		CharacterExclusiveMaterialRecycleInfo characterExclusiveMaterialRecycleInfo = ConfigDataLoader.Instance.GetCharacterExclusiveMaterialRecycleInfo(p1);
 		if (characterExclusiveMaterialRecycleInfo == null || characterExclusiveMaterialRecycleInfo.CharIdList.Count == 0)
 		{
 			return;
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null)
 		{
 			return;
 		}
-		BagItem bagItem = m_dcBase._0024ite<BagItem>(configDataItemInfo.ItemType, _1);
+		BagItem bagItem = m_dcBase._0024xue<BagItem>(configDataItemInfo.ItemType, p1);
 		if (bagItem == null || bagItem.m_count <= 0)
 		{
 			return;
@@ -2454,28 +2454,28 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		int num = 0;
 		foreach (int charId in characterExclusiveMaterialRecycleInfo.CharIdList)
 		{
-			if (m_compCharacterBase._0024oMD(charId, _1, _1: false, out var _2, out var _, out var _) && _2 > 0)
+			if (m_compCharacterBase._0024qND(charId, p1, p3: false, out var p2, out var _, out var _) && p2 > 0)
 			{
-				_0024gQB("PreHandleExclusiveMaterialItemOvertime start recycle id={0} count={1} charId={2}", _1, _2, charId);
-				num += _2;
-				m_compCharacterBase._0024OMD(charId, _1, _2);
+				_0024OrB("PreHandleExclusiveMaterialItemOvertime start recycle id={0} count={1} charId={2}", p1, p2, charId);
+				num += p2;
+				m_compCharacterBase._0024QND(charId, p1, p2);
 			}
 		}
-		_0024IiD(characterExclusiveMaterialRecycleInfo.RecycleMailId, _1, num, characterExclusiveMaterialRecycleInfo.RecycleItemId);
+		_0024KjD(characterExclusiveMaterialRecycleInfo.RecycleMailId, p1, num, characterExclusiveMaterialRecycleInfo.RecycleItemId);
 	}
 
-	protected virtual void _0024IiD(int _1, int _1, int _1, int _1)
+	protected virtual void _0024KjD(int p1, int p2, int p3, int p4)
 	{
 	}
 
-	public List<int> _0024jiD(int _1, StarCrystalSlotType _1)
+	public List<int> _0024ljD(int p1, StarCrystalSlotType p2)
 	{
-		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 		if (configDataCharacterExclusiveMaterialInfo == null)
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
 		}
-		switch (_1)
+		switch (p2)
 		{
 		case StarCrystalSlotType.StarCrystalSlotType_AttackPhysic:
 		case StarCrystalSlotType.StarCrystalSlotType_AttackMagic:
@@ -2491,10 +2491,10 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		}
 	}
 
-	public int _0024JiD(StarCrystalSlotType _1)
+	public int _0024LjD(StarCrystalSlotType p1)
 	{
 		KeyValuePair<int, ConfigDataExclusiveMaterialReplaceInfo> keyValuePair = ConfigDataLoader.Instance.GetAllConfigDataExclusiveMaterialReplaceInfo().FirstOrDefault();
-		switch (_1)
+		switch (p1)
 		{
 		case StarCrystalSlotType.StarCrystalSlotType_AttackPhysic:
 		case StarCrystalSlotType.StarCrystalSlotType_AttackMagic:
@@ -2510,60 +2510,60 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		}
 	}
 
-	public int _0024kiD()
+	public int _0024mjD()
 	{
 		return ConfigDataLoader.Instance.GetAllConfigDataExclusiveMaterialReplaceInfo().FirstOrDefault().Value.StarCrystalAttackSSR;
 	}
 
-	public int _0024KiD()
+	public int _0024MjD()
 	{
 		return ConfigDataLoader.Instance.GetAllConfigDataExclusiveMaterialReplaceInfo().FirstOrDefault().Value.StarCrystalDefendSSR;
 	}
 
-	public int _0024liD()
+	public int _0024njD()
 	{
 		return ConfigDataLoader.Instance.GetAllConfigDataExclusiveMaterialReplaceInfo().FirstOrDefault().Value.StarCrystalHpSSR;
 	}
 
-	public void _0024LiD(int _1, StarCrystalSlotType _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null)
+	public void _0024NjD(int p1, StarCrystalSlotType p2, int p3, GameFunctionType p4, string p5 = null, string p6 = null)
 	{
-		if (_1 > 0)
+		if (p3 > 0)
 		{
-			List<int> list = _0024jiD(_1, _1);
-			_0024gmB(list, _1, _1, _1, _1);
+			List<int> p7 = _0024ljD(p1, p2);
+			_0024OMB(p7, p3, p4, p5, p6);
 		}
 	}
 
-	public void _0024miD(out List<BagItem> _1, out List<ItemInfo> _1)
+	public void _0024ojD(out List<BagItem> p1, out List<ItemInfo> p2)
 	{
-		_1 = new List<BagItem>();
-		_1 = new List<ItemInfo>();
+		p1 = new List<BagItem>();
+		p2 = new List<ItemInfo>();
 		foreach (ConfigDataItemInfo allBox in ConfigDataTreasureBoxAutoDecomposeInfo.GetAllBoxs())
 		{
-			foreach (BagItem item in _0024KhD<BagItem>(allBox.ItemType, allBox.ID))
+			foreach (BagItem item in _0024MiD<BagItem>(allBox.ItemType, allBox.ID))
 			{
-				_1.Add(item._0024dhd());
+				p1.Add(item._0024fid());
 			}
 		}
-		foreach (BagItem item2 in _1)
+		foreach (BagItem item2 in p1)
 		{
 			ConfigDataTreasureBoxItemInfo configDataTreasureBoxItemInfo = ConfigDataLoader.Instance.GetConfigDataTreasureBoxItemInfo(item2.m_itemId);
 			if (configDataTreasureBoxItemInfo != null)
 			{
-				ItemInfo itemInfo = _0024hmB(configDataTreasureBoxItemInfo);
+				ItemInfo itemInfo = _0024PMB(configDataTreasureBoxItemInfo);
 				if (itemInfo != null)
 				{
 					ItemInfo itemInfo2 = itemInfo.Copy();
 					itemInfo2.Count *= item2.m_count;
-					_1.Add(itemInfo2);
+					p2.Add(itemInfo2);
 				}
 			}
 		}
 	}
 
-	protected ItemInfo _0024hmB(ConfigDataTreasureBoxItemInfo _1)
+	protected ItemInfo _0024PMB(ConfigDataTreasureBoxItemInfo p1)
 	{
-		foreach (ItemInfo item in _1.Items)
+		foreach (ItemInfo item in p1.Items)
 		{
 			if (ConfigDataTreasureBoxMaterialInfo.IsMaterial(item.ItemId))
 			{
@@ -2573,48 +2573,48 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return null;
 	}
 
-	public List<SoulItemInfo> _0024MiD(int _1, List<PropertiesId> _1, bool _1, bool _1 = false)
+	public List<SoulItemInfo> _0024OjD(int p1, List<PropertiesId> p2, bool p3, bool p4 = false)
 	{
-		ConfigDataSoulSuhunConstInfo configDataSoulSuhunConstInfo = _0024KmB();
-		int num = ((!_1) ? 1 : configDataSoulSuhunConstInfo.AutoPutPropertyMinCountInSlimMode);
-		int num2 = (_1 ? configDataSoulSuhunConstInfo.AutoPutPropertyMaxCountInSlimMode : configDataSoulSuhunConstInfo.AutoPutPropertyMaxCount);
-		if (_1 == null || _1.Count > num2 || _1.Count < num)
+		ConfigDataSoulSuhunConstInfo configDataSoulSuhunConstInfo = _0024tMB();
+		int num = ((!p4) ? 1 : configDataSoulSuhunConstInfo.AutoPutPropertyMinCountInSlimMode);
+		int num2 = (p4 ? configDataSoulSuhunConstInfo.AutoPutPropertyMaxCountInSlimMode : configDataSoulSuhunConstInfo.AutoPutPropertyMaxCount);
+		if (p2 == null || p2.Count > num2 || p2.Count < num)
 		{
 			return EnumerableEmptyRefs.EmptySoulItemInfoList;
 		}
-		ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(_1);
+		ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(p1);
 		if (configDataSoulStoneInfo == null)
 		{
 			return EnumerableEmptyRefs.EmptySoulItemInfoList;
 		}
-		foreach (PropertiesId item in _1)
+		foreach (PropertiesId item in p2)
 		{
-			int num3 = _0024CmB(configDataSoulStoneInfo, item);
+			int num3 = _0024lMB(configDataSoulStoneInfo, item);
 			if (num3 == 0)
 			{
-				_0024HQB("FilterSuhunAutoPutItems propertyId={0} is error", item);
+				_0024qrB("FilterSuhunAutoPutItems propertyId={0} is error", item);
 				return EnumerableEmptyRefs.EmptySoulItemInfoList;
 			}
 			if (!configDataSoulStoneInfo.SubGroup2Info.ContainsKey(num3))
 			{
-				_0024HQB("FilterSuhunAutoPutItems propertyId={0} subGroupId={1}  is error", item, num3);
+				_0024qrB("FilterSuhunAutoPutItems propertyId={0} subGroupId={1}  is error", item, num3);
 				return EnumerableEmptyRefs.EmptySoulItemInfoList;
 			}
 		}
 		List<SoulItemInfo> list = new List<SoulItemInfo>();
 		List<SoulItemInfo> list2 = new List<SoulItemInfo>();
 		int num4 = 0;
-		int count = _1.Count;
-		int num5 = count * (_1 ? configDataSoulSuhunConstInfo.CanLockPropertyCountInSlimMode : configDataSoulSuhunConstInfo.CanLockPropertyCount);
-		foreach (SoulItemInfo item2 in _0024khD<SoulItemInfo>(ItemType.ItemType_Soul))
+		int count = p2.Count;
+		int num5 = count * (p4 ? configDataSoulSuhunConstInfo.CanLockPropertyCountInSlimMode : configDataSoulSuhunConstInfo.CanLockPropertyCount);
+		foreach (SoulItemInfo item2 in _0024miD<SoulItemInfo>(ItemType.ItemType_Soul))
 		{
-			if (item2 == null || item2.Config == null || item2.Config.BaseTemplateId != configDataSoulStoneInfo.BaseTemplateId || item2.Level != 1 || item2.ItemConfig.Rarity != Rarity.Rarity_SSR || (!_1 && item2.IsLocked) || m_compSoulPlanBase._0024lNe(item2.InstanceId))
+			if (item2 == null || item2.Config == null || item2.Config.BaseTemplateId != configDataSoulStoneInfo.BaseTemplateId || item2.Level != 1 || item2.ItemConfig.Rarity != Rarity.Rarity_SSR || (!p3 && item2.IsLocked) || m_compSoulPlanBase._0024ape(item2.InstanceId))
 			{
 				continue;
 			}
 			int num6 = Enumerable.Count(item2.AdvanceProperties, (CommonPropertyInfo commonPropertyInfo) =>
 			{
-				foreach (PropertiesId item3 in _1)
+				foreach (PropertiesId item3 in p2)
 				{
 					if (item3 == commonPropertyInfo.Id)
 					{
@@ -2649,38 +2649,35 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 			list.AddRange(list2);
 			return list;
 		}
-		List<SoulItemInfo> list3 = _0024HmB(list, list2, _1, _1);
-		_0024lmB(_1, list3);
-		int num7 = (_1 ? configDataSoulSuhunConstInfo.CanLockPropertyCountInSlimMode : configDataSoulSuhunConstInfo.CanLockPropertyCount);
+		List<SoulItemInfo> p5 = _0024qMB(list, list2, p2, p4);
+		_0024TMB(p2, p5);
+		int p6 = (p4 ? configDataSoulSuhunConstInfo.CanLockPropertyCountInSlimMode : configDataSoulSuhunConstInfo.CanLockPropertyCount);
 		int maxConsumeCount = configDataSoulSuhunConstInfo.MaxConsumeCount;
-		m_suhunAutoPutHelper._0024RmB(list, list2, _1, num7);
-		List<SoulItemInfo> list4 = m_suhunAutoPutHelper._0024smB(maxConsumeCount);
-		_0024FQB("*****************\n\n\n");
-		_0024lmB(_1, list4);
-		return list4;
+		m_suhunAutoPutHelper._0024anB(list, list2, p2, p6);
+		List<SoulItemInfo> list3 = m_suhunAutoPutHelper._0024AnB(maxConsumeCount);
+		_0024orB("*****************\n\n\n");
+		_0024TMB(p2, list3);
+		return list3;
 	}
 
-	private List<SoulItemInfo> _0024HmB(List<SoulItemInfo> _1, List<SoulItemInfo> _1, List<PropertiesId> _1, bool _1)
+	private List<SoulItemInfo> _0024qMB(List<SoulItemInfo> p1, List<SoulItemInfo> p2, List<PropertiesId> p3, bool p4)
 	{
-		ConfigDataSoulSuhunConstInfo configDataSoulSuhunConstInfo = _0024KmB();
-		int singlePropertyNeedCount = (_1 ? configDataSoulSuhunConstInfo.CanLockPropertyCountInSlimMode : configDataSoulSuhunConstInfo.CanLockPropertyCount);
-		Dictionary<PropertiesId, int> dictionary = _1.ToDictionary((PropertiesId result) => result, delegate
-		{
-			return singlePropertyNeedCount;
-		});
+		ConfigDataSoulSuhunConstInfo configDataSoulSuhunConstInfo = _0024tMB();
+		int singlePropertyNeedCount = (p4 ? configDataSoulSuhunConstInfo.CanLockPropertyCountInSlimMode : configDataSoulSuhunConstInfo.CanLockPropertyCount);
+		Dictionary<PropertiesId, int> dictionary = p3.ToDictionary((PropertiesId result) => result, (PropertiesId propertiesId) => singlePropertyNeedCount);
 		List<SoulItemInfo> list = new List<SoulItemInfo>();
 		int num = configDataSoulSuhunConstInfo.MaxConsumeCount;
-		List<SoulItemInfo> list2 = new List<SoulItemInfo>(_1);
-		list2.AddRange(_1);
+		List<SoulItemInfo> list2 = new List<SoulItemInfo>(p1);
+		list2.AddRange(p2);
 		while (num > 0 && list2.Count > 0)
 		{
 			num--;
-			SoulItemInfo soulItemInfo = _0024imB(list2, dictionary, _1);
+			SoulItemInfo soulItemInfo = _0024QMB(list2, dictionary, p4);
 			if (soulItemInfo != null)
 			{
 				list.Add(soulItemInfo);
 				list2.Remove(soulItemInfo);
-				_0024kmB(soulItemInfo, dictionary);
+				_0024SMB(soulItemInfo, dictionary);
 				if (dictionary.Count == 0)
 				{
 					break;
@@ -2690,14 +2687,14 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return list;
 	}
 
-	private SoulItemInfo _0024imB(List<SoulItemInfo> _1, Dictionary<PropertiesId, int> _1, bool _1)
+	private SoulItemInfo _0024QMB(List<SoulItemInfo> p1, Dictionary<PropertiesId, int> p2, bool p3)
 	{
-		int num = _0024ImB(_1, _1);
+		int num = _0024rMB(p2, p3);
 		int num2 = -1;
 		SoulItemInfo result = null;
-		foreach (SoulItemInfo item in _1)
+		foreach (SoulItemInfo item in p1)
 		{
-			int num3 = _0024jmB(_1, item, _1);
+			int num3 = _0024RMB(p2, item, p3);
 			if (num3 != 0)
 			{
 				if (num3 == num)
@@ -2715,90 +2712,90 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 		return result;
 	}
 
-	private int _0024ImB(Dictionary<PropertiesId, int> _1, bool _1)
+	private int _0024rMB(Dictionary<PropertiesId, int> p1, bool p2)
 	{
-		ConfigDataSoulSuhunConstInfo configDataSoulSuhunConstInfo = _0024KmB();
-		int num = (_1 ? configDataSoulSuhunConstInfo.AutoPutPropertyMaxCountInSlimMode : configDataSoulSuhunConstInfo.AutoPutPropertyMaxCount);
-		bool flag = _1.Count > num / 2;
+		ConfigDataSoulSuhunConstInfo configDataSoulSuhunConstInfo = _0024tMB();
+		int num = (p2 ? configDataSoulSuhunConstInfo.AutoPutPropertyMaxCountInSlimMode : configDataSoulSuhunConstInfo.AutoPutPropertyMaxCount);
+		bool p3 = p1.Count > num / 2;
 		int num2 = 0;
-		foreach (KeyValuePair<PropertiesId, int> item in _1)
+		foreach (KeyValuePair<PropertiesId, int> item in p1)
 		{
-			num2 += _0024JmB(flag, item.Value, _1);
+			num2 += _0024sMB(p3, item.Value, p2);
 		}
 		return num2;
 	}
 
-	private int _0024jmB(Dictionary<PropertiesId, int> _1, SoulItemInfo _1, bool _1)
+	private int _0024RMB(Dictionary<PropertiesId, int> p1, SoulItemInfo p2, bool p3)
 	{
-		int count = _1.Count;
-		int num = Enumerable.Count(_1.AdvanceProperties, (CommonPropertyInfo commonPropertyInfo) => _1.ContainsKey(commonPropertyInfo.Id));
+		int count = p1.Count;
+		int num = Enumerable.Count(p2.AdvanceProperties, (CommonPropertyInfo commonPropertyInfo) => p1.ContainsKey(commonPropertyInfo.Id));
 		if (num <= 0)
 		{
 			return 0;
 		}
-		bool flag = num > count / 2;
+		bool p4 = num > count / 2;
 		int num2 = 0;
-		foreach (KeyValuePair<PropertiesId, int> item in _1)
+		foreach (KeyValuePair<PropertiesId, int> item in p1)
 		{
-			foreach (CommonPropertyInfo advanceProperty in _1.AdvanceProperties)
+			foreach (CommonPropertyInfo advanceProperty in p2.AdvanceProperties)
 			{
 				if (advanceProperty.Id == item.Key)
 				{
-					num2 += _0024JmB(flag, item.Value, _1);
+					num2 += _0024sMB(p4, item.Value, p3);
 				}
 			}
 		}
 		return num2;
 	}
 
-	private static int _0024JmB(bool _1, int _1, bool _1)
+	private static int _0024sMB(bool p1, int p2, bool p3)
 	{
-		ConfigDataSoulSuhunConstInfo configDataSoulSuhunConstInfo = _0024KmB();
-		int num = (_1 ? configDataSoulSuhunConstInfo.CanLockPropertyCountInSlimMode : configDataSoulSuhunConstInfo.CanLockPropertyCount);
-		if (_1)
+		ConfigDataSoulSuhunConstInfo configDataSoulSuhunConstInfo = _0024tMB();
+		int num = (p3 ? configDataSoulSuhunConstInfo.CanLockPropertyCountInSlimMode : configDataSoulSuhunConstInfo.CanLockPropertyCount);
+		if (p1)
 		{
-			return _1 + 100;
+			return p2 + 100;
 		}
-		return num - _1 + 100;
+		return num - p2 + 100;
 	}
 
-	private static void _0024kmB(SoulItemInfo _1, Dictionary<PropertiesId, int> _1)
+	private static void _0024SMB(SoulItemInfo p1, Dictionary<PropertiesId, int> p2)
 	{
-		foreach (CommonPropertyInfo advanceProperty in _1.AdvanceProperties)
+		foreach (CommonPropertyInfo advanceProperty in p1.AdvanceProperties)
 		{
-			if (_1.TryGetValue(advanceProperty.Id, out var value))
+			if (p2.TryGetValue(advanceProperty.Id, out var value))
 			{
-				_1.set_Item(advanceProperty.Id, value - 1);
+				p2.set_Item(advanceProperty.Id, value - 1);
 				if (value <= 1)
 				{
-					_1.Remove(advanceProperty.Id);
+					p2.Remove(advanceProperty.Id);
 				}
 			}
 		}
 	}
 
-	private static ConfigDataSoulSuhunConstInfo _0024KmB()
+	private static ConfigDataSoulSuhunConstInfo _0024tMB()
 	{
 		return ConfigDataSoulSuhunConstInfo.GetConstInfo();
 	}
 
-	private void _0024lmB(List<PropertiesId> _1, List<SoulItemInfo> _1)
+	private void _0024TMB(List<PropertiesId> p1, List<SoulItemInfo> p2)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
 		stringBuilder.Append("lockPropertiesIds:");
-		foreach (PropertiesId item in _1)
+		foreach (PropertiesId item in p1)
 		{
 			stringBuilder.Append($"{(int)item} ");
 		}
 		stringBuilder.AppendLine("");
-		foreach (SoulItemInfo item2 in _1)
+		foreach (SoulItemInfo item2 in p2)
 		{
 			int num = 0;
 			stringBuilder.Append($"Ins:{item2.InstanceId} Proper:");
 			foreach (CommonPropertyInfo advanceProperty in item2.AdvanceProperties)
 			{
 				stringBuilder.Append($"{(int)advanceProperty.Id} ");
-				if (_1.Contains(advanceProperty.Id))
+				if (p1.Contains(advanceProperty.Id))
 				{
 					num++;
 				}
@@ -2806,6 +2803,6 @@ public class GamePlayerCompBagBase(IGamePlayerCompOwner _1) : GamePlayerCompBase
 			stringBuilder.Append($"  M:{num} ");
 			stringBuilder.AppendLine();
 		}
-		_0024FQB(stringBuilder.ToString());
+		_0024orB(stringBuilder.ToString());
 	}
 }

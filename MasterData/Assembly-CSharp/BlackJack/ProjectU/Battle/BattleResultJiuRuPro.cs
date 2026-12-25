@@ -23,12 +23,12 @@ public class BattleResultJiuRuPro : BattleResultLocal
 	{
 		base.OnInit();
 		m_activityId = 0;
-		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024sce();
+		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024ude();
 		if (jiuRuProEntryInfo != null)
 		{
 			m_lastBattleHighLevel = jiuRuProEntryInfo.BattleHeighLevel;
 			m_affixIds = jiuRuProEntryInfo.SelectAffixIds;
-			m_levelId = GameStaticVar.gamePlayer._0024Sce();
+			m_levelId = GameStaticVar.gamePlayer._0024Ude();
 		}
 	}
 
@@ -50,15 +50,15 @@ public class BattleResultJiuRuPro : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		JiuRuProBattleStartNetTask jiuRuProBattleStartNetTask = _1 as JiuRuProBattleStartNetTask;
+		JiuRuProBattleStartNetTask jiuRuProBattleStartNetTask = p1 as JiuRuProBattleStartNetTask;
 		HandleRestartBattleNetTask(jiuRuProBattleStartNetTask.IsNetworkError, jiuRuProBattleStartNetTask.Result);
 	}
 
 	protected override void CollectBattleEndStepParam()
 	{
-		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024sce();
+		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024ude();
 		m_battleEndStepParamMap.Add("Level", m_levelId);
 		m_battleEndStepParamMap.Add("FromLastBattle", jiuRuProEntryInfo != null && m_lastBattleHighLevel != jiuRuProEntryInfo.BattleHeighLevel);
 	}

@@ -56,19 +56,19 @@ public static class PVPLobbyUtils
 		}
 	}
 
-	public static bool IsFuncOpen(bool _1 = true)
+	public static bool IsFuncOpen(bool p1 = true)
 	{
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_PVPLobby, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_PVPLobby, out var _))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_PVPLobby);
 			}
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024LCe())
+		if (!GameStaticVar.gamePlayer._0024uDe())
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(15601, TipWindowUITask.TipType.Normal);
 			}
@@ -77,24 +77,24 @@ public static class PVPLobbyUtils
 		return true;
 	}
 
-	public static void ModifyPlayerInfo(PVPLobbyBattleReport _1)
+	public static void ModifyPlayerInfo(PVPLobbyBattleReport p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		PVPLobbyPlayerSimpleInfo attackerInfo = _1.ReportInfo.AttackerInfo;
-		PVPLobbyPlayerSimpleInfo defenderInfo = _1.ReportInfo.DefenderInfo;
-		long headIcon = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallCharacterId) << 16;
-		bool flag = _1.BattleRecord._0024bEb(attackerInfo.UserId);
+		PVPLobbyPlayerSimpleInfo attackerInfo = p1.ReportInfo.AttackerInfo;
+		PVPLobbyPlayerSimpleInfo defenderInfo = p1.ReportInfo.DefenderInfo;
+		long headIcon = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleReportWallCharacterId) << 16;
+		bool flag = p1.BattleRecord._0024hfb(attackerInfo.UserId);
 		Dictionary<int, ConfigDataBattleReportWallPlayerName> allConfigDataBattleReportWallPlayerName = ConfigDataLoader.Instance.GetAllConfigDataBattleReportWallPlayerName();
-		string text = ((allConfigDataBattleReportWallPlayerName != null && allConfigDataBattleReportWallPlayerName.Count > 0) ? ConfigDataUtils._0024MGb(allConfigDataBattleReportWallPlayerName.get_Item(0).NameStrKey) : string.Empty);
-		string text2 = ((allConfigDataBattleReportWallPlayerName != null && allConfigDataBattleReportWallPlayerName.Count > 4) ? ConfigDataUtils._0024MGb(allConfigDataBattleReportWallPlayerName.get_Item(4).NameStrKey) : text);
+		string text = ((allConfigDataBattleReportWallPlayerName != null && allConfigDataBattleReportWallPlayerName.Count > 0) ? ConfigDataUtils._0024Shb(allConfigDataBattleReportWallPlayerName.get_Item(0).NameStrKey) : string.Empty);
+		string text2 = ((allConfigDataBattleReportWallPlayerName != null && allConfigDataBattleReportWallPlayerName.Count > 4) ? ConfigDataUtils._0024Shb(allConfigDataBattleReportWallPlayerName.get_Item(4).NameStrKey) : text);
 		attackerInfo.Name = (flag ? text : text2);
 		attackerInfo.HeadIcon = headIcon;
 		defenderInfo.Name = (flag ? text2 : text);
 		defenderInfo.HeadIcon = headIcon;
-		foreach (PlayerTeamBattleFormationInfo playerFormation in _1.BattleRecord.m_playerFormationList)
+		foreach (PlayerTeamBattleFormationInfo playerFormation in p1.BattleRecord.m_playerFormationList)
 		{
 			if (playerFormation.m_playerInfo.UserId == attackerInfo.UserId)
 			{

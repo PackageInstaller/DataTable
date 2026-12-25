@@ -44,11 +44,11 @@ public sealed class ReceiveCampGroupRewardReq : IMessage<ReceiveCampGroupRewardR
 	}
 
 	[DebuggerNonUserCode]
-	public ReceiveCampGroupRewardReq(ReceiveCampGroupRewardReq _1)
+	public ReceiveCampGroupRewardReq(ReceiveCampGroupRewardReq p1)
 		: this()
 	{
-		CampGroupId_ = _1.CampGroupId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CampGroupId_ = p1.CampGroupId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class ReceiveCampGroupRewardReq : IMessage<ReceiveCampGroupRewardR
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ReceiveCampGroupRewardReq);
+		return Equals(p1 as ReceiveCampGroupRewardReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ReceiveCampGroupRewardReq _1)
+	public bool Equals(ReceiveCampGroupRewardReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CampGroupId != _1.CampGroupId)
+		if (CampGroupId != p1.CampGroupId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class ReceiveCampGroupRewardReq : IMessage<ReceiveCampGroupRewardR
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CampGroupId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CampGroupId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CampGroupId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class ReceiveCampGroupRewardReq : IMessage<ReceiveCampGroupRewardR
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ReceiveCampGroupRewardReq _1)
+	public void MergeFrom(ReceiveCampGroupRewardReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CampGroupId != 0)
+			if (p1.CampGroupId != 0)
 			{
-				CampGroupId = _1.CampGroupId;
+				CampGroupId = p1.CampGroupId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				CampGroupId = _1.ReadInt32();
+				CampGroupId = p1.ReadInt32();
 			}
 		}
 	}

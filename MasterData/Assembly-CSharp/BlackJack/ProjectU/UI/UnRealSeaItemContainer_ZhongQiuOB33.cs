@@ -48,74 +48,74 @@ public class UnRealSeaItemContainer_ZhongQiuOB33 : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_DetailCtrl = GameObjectUtility.AddControllerToGameObject<UnRealSeaDetailUICtrl_ZhongQiuOB33>(m_DetailGroupObj);
-		m_DetailCtrl.SetActiveSafely(_1: false);
+		m_DetailCtrl.SetActiveSafely(p2: false);
 		m_BookCoverCtrl = GameObjectUtility.AddControllerToGameObject<UnRealSeaBookCoverUICtrl_ZhongQiuOB33>(m_BookCoverObj);
 		m_CollapseWidth = m_BookCoverCtrl.GetComponent<LayoutElement>().preferredWidth;
 		m_ExpandWidth = m_BookCoverCtrl.GetComponent<LayoutElement>().preferredWidth + m_DetailCtrl.GetComponent<LayoutElement>().preferredWidth;
 	}
 
-	public void SetRootControl(UnRealSeaUICtrl_ZhongQiuOB33 _1)
+	public void SetRootControl(UnRealSeaUICtrl_ZhongQiuOB33 p1)
 	{
-		m_RootCtrl = _1;
+		m_RootCtrl = p1;
 		if ((bool)m_DetailCtrl)
 		{
-			m_DetailCtrl.SetRootControl(_1);
+			m_DetailCtrl.SetRootControl(p1);
 		}
 	}
 
-	public void SetBookCoverOnSelectEvent(Action<ConfigDataUnrealSeaInfo> _1)
+	public void SetBookCoverOnSelectEvent(Action<ConfigDataUnrealSeaInfo> p1)
 	{
 		if ((bool)m_BookCoverCtrl)
 		{
-			m_BookCoverCtrl.OnSelect = _1;
+			m_BookCoverCtrl.OnSelect = p1;
 		}
 	}
 
-	public void ShowBookCover(ConfigDataUnrealSeaInfo _1, int _1, bool _1, bool _1, bool _1, bool _1)
+	public void ShowBookCover(ConfigDataUnrealSeaInfo p1, int p2, bool p3, bool p4, bool p5, bool p6)
 	{
 		if ((bool)m_BookCoverCtrl)
 		{
-			m_BookCoverCtrl.Show(_1, _1, _1, _1, _1, _1);
+			m_BookCoverCtrl.Show(p1, p2, p3, p4, p5, p6);
 		}
 	}
 
-	public void ShowDetail(ConfigDataUnrealSeaInfo _1, ConfigDataUnrealSeaSetting _1)
+	public void ShowDetail(ConfigDataUnrealSeaInfo p1, ConfigDataUnrealSeaSetting p2)
 	{
 		if ((bool)m_DetailCtrl)
 		{
-			m_DetailCtrl.Show(_1, _1);
+			m_DetailCtrl.Show(p1, p2);
 		}
 	}
 
-	public void SetExpand(bool _1)
+	public void SetExpand(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_StateCtrl.SetToUIStateExtra("Show", false, false);
+			m_StateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
 		}
 		else
 		{
-			m_StateCtrl.SetToUIStateExtra("Close", true, false);
+			m_StateCtrl.SetToUIStateExtra("Close", p2: true, p3: false);
 		}
 	}
 
-	public void PlayFadeInAnim(float _1)
+	public void PlayFadeInAnim(float p1)
 	{
 		if ((bool)m_BookCoverCtrl)
 		{
-			m_BookCoverCtrl.SetActiveSafely(_1: false);
+			m_BookCoverCtrl.SetActiveSafely(p2: false);
 			StopAllCoroutines();
-			StartCoroutine(DelayPlayFadeInAnim(_1));
+			StartCoroutine(DelayPlayFadeInAnim(p1));
 		}
 	}
 
-	private IEnumerator DelayPlayFadeInAnim(float _1)
+	private IEnumerator DelayPlayFadeInAnim(float p1)
 	{
-		if (_1 > 0f)
+		if (p1 > 0f)
 		{
-			yield return new WaitForSecondsRealtime(_1);
+			yield return new WaitForSecondsRealtime(p1);
 		}
-		m_BookCoverCtrl.SetActiveSafely(_1: true);
+		m_BookCoverCtrl.SetActiveSafely(p2: true);
 		m_BookCoverCtrl.PlayFadeInAnim();
 	}
 

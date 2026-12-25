@@ -13,9 +13,9 @@ public class RealTimePVPGetTopPlayersNetTask : NetWorkTaskBase
 
 	public int mCurrentRank;
 
-	public RealTimePVPGetTopPlayersNetTask(int _1)
+	public RealTimePVPGetTopPlayersNetTask(int p1)
 	{
-		m_battleType = _1;
+		m_battleType = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,14 +39,14 @@ public class RealTimePVPGetTopPlayersNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendPeakArenaRankingListReq(m_battleType);
 	}
 
-	protected void OnRealTimePVPGetTopPlayersAck(int _1, int _1, List<PeakArenaRankListUserSummary> _1)
+	protected void OnRealTimePVPGetTopPlayersAck(int p1, int p2, List<PeakArenaRankListUserSummary> p3)
 	{
-		Result = _1;
+		Result = p1;
 		mPlayerInfos.Clear();
-		mCurrentRank = _1;
-		if (_1 != null)
+		mCurrentRank = p2;
+		if (p3 != null)
 		{
-			mPlayerInfos.AddRange(_1);
+			mPlayerInfos.AddRange(p3);
 		}
 		OnTransactionComplete();
 	}

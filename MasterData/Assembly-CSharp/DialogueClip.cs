@@ -10,8 +10,8 @@ public class DialogueClip : PlayableAsset, ITimelineClipAsset
 
 	public ClipCaps clipCaps => ClipCaps.None;
 
-	public override Playable CreatePlayable(PlayableGraph _1, GameObject _1)
+	public override Playable CreatePlayable(PlayableGraph p1, GameObject p2)
 	{
-		return ScriptPlayable<DialogueBehaviour>.Create(_1, template);
+		return ScriptPlayable<DialogueBehaviour>.Create(p1, template);
 	}
 }

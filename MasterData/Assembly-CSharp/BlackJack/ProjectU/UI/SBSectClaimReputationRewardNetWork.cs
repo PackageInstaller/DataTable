@@ -37,10 +37,10 @@ internal class SBSectClaimReputationRewardNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1, List<BagItem> _1)
+	private void OnAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p2;
 		OnTransactionComplete();
 	}
 }

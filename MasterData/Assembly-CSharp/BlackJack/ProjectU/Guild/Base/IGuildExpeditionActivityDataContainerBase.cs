@@ -5,21 +5,21 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildExpeditionActivityDataContainerBase
 {
-	int _0024ocC();
+	int _0024jdC();
 
-	void _0024OcC(int _1);
+	void _0024JdC(int p1);
 
-	void _0024pcC(ulong _1, ExpeditionBossInfo _1);
+	void _0024kdC(ulong p1, ExpeditionBossInfo p2);
 
-	void _0024PcC(ulong _1, int _1);
+	void _0024KdC(ulong p1, int p2);
 
-	void _0024qcC(ulong _1, int _1, int _1, GuildExpeditionFightInfo _1 = null);
+	void _0024ldC(ulong p1, int p2, int p3, GuildExpeditionFightInfo p4 = null);
 
-	void _0024QcC(ulong _1, int _1, string _1);
+	void _0024LdC(ulong p1, int p2, string p3);
 
-	void _0024rcC(ulong _1, int _1, string _1);
+	void _0024mdC(ulong p1, int p2, string p3);
 
-	void _0024RcC(ulong _1, int _1, string _1);
+	void _0024MdC(ulong p1, int p2, string p3);
 
-	void _0024scC(ulong _1, int _1, DateTime _1);
+	void _0024ndC(ulong p1, int p2, DateTime p3);
 }

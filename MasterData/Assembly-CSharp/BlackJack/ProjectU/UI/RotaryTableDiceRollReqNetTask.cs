@@ -23,12 +23,12 @@ public class RotaryTableDiceRollReqNetTask : RotaryTableNetTaskBase<RotaryTableD
 
 	protected override bool IsAutoShowErrorCode => m_isAutoShowErrorCode;
 
-	public RotaryTableDiceRollReqNetTask(int _1, bool _1, bool _1 = true)
+	public RotaryTableDiceRollReqNetTask(int p1, bool p2, bool p3 = true)
 	{
-		m_isAutoShowErrorCode = _1;
+		m_isAutoShowErrorCode = p3;
 		m_autoRetry = false;
-		m_activityId = _1;
-		m_isTen = _1;
+		m_activityId = p1;
+		m_isTen = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -48,14 +48,14 @@ public class RotaryTableDiceRollReqNetTask : RotaryTableNetTaskBase<RotaryTableD
 		m_playerContext.EventOnReceiveDiceRollAck -= OnReceiveDiceRollAck;
 	}
 
-	private void OnReceiveDiceRollAck(int _1, bool _1, bool _1, int _1, int _1, List<BagItem> _1)
+	private void OnReceiveDiceRollAck(int p1, bool p2, bool p3, int p4, int p5, List<BagItem> p6)
 	{
-		Result = _1;
-		isTen = _1;
-		isLucky = _1;
-		stopSlot = _1;
-		rollNum = _1;
-		rewardItems = _1;
+		Result = p1;
+		isTen = p2;
+		isLucky = p3;
+		stopSlot = p4;
+		rollNum = p5;
+		rewardItems = p6;
 		OnTransactionComplete();
 	}
 }

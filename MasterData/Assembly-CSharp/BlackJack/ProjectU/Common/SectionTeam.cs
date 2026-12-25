@@ -8,30 +8,30 @@ namespace BlackJack.ProjectU.Common;
 public class SectionTeam : TeamBase, ISectionTeam, ITeam
 {
 	[CompilerGenerated]
-	private GameFunctionType _0024jtA;
+	private GameFunctionType _0024cTA;
 
 	[CompilerGenerated]
-	private int _0024JtA;
+	private int _0024CTA;
 
 	[CompilerGenerated]
-	private DateTime _0024ktA;
+	private DateTime _0024dTA;
 
 	[CompilerGenerated]
-	private TeamSetting _0024KtA;
+	private TeamSetting _0024DTA;
 
-	private string _0024ltA;
+	private string _0024eTA;
 
 	public GameFunctionType FunctionType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024jtA;
+			return _0024cTA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024jtA = value;
+			_0024cTA = value;
 		}
 	}
 
@@ -40,12 +40,12 @@ public class SectionTeam : TeamBase, ISectionTeam, ITeam
 		[CompilerGenerated]
 		get
 		{
-			return _0024JtA;
+			return _0024CTA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024JtA = value;
+			_0024CTA = value;
 		}
 	}
 
@@ -54,12 +54,12 @@ public class SectionTeam : TeamBase, ISectionTeam, ITeam
 		[CompilerGenerated]
 		get
 		{
-			return _0024ktA;
+			return _0024dTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ktA = value;
+			_0024dTA = value;
 		}
 	}
 
@@ -68,69 +68,69 @@ public class SectionTeam : TeamBase, ISectionTeam, ITeam
 		[CompilerGenerated]
 		get
 		{
-			return _0024KtA;
+			return _0024DTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KtA = value;
+			_0024DTA = value;
 		}
 	}
 
-	public SectionTeam(int _1, int _1, GameFunctionType _1, int _1)
-		: base(_1, _1)
+	public SectionTeam(int p1, int p2, GameFunctionType p3, int p4)
+		: base(p1, p2)
 	{
-		FunctionType = _1;
-		SectionId = _1;
+		FunctionType = p3;
+		SectionId = p4;
 		LeaderKickOutTime = DateTime.MinValue;
 	}
 
-	public override bool _0024zHd(ITeamMember _1)
+	public override bool _0024bjd(ITeamMember p1)
 	{
-		if (_0024Did())
+		if (_0024Fjd())
 		{
 			return false;
 		}
-		if (_1.Position < 0)
+		if (p1.Position < 0)
 		{
-			_1.Position = _0024wmb();
+			p1.Position = _0024cnb();
 		}
 		else
 		{
-			foreach (ISectionTeamMember item in _0024Bid())
+			foreach (ISectionTeamMember item in _0024Djd())
 			{
-				if (item.Position == _1.Position)
+				if (item.Position == p1.Position)
 				{
-					DebugUtility._0024rdb("SectionTeam::AddMember position duplicate, userId:{0} instanceId:{1} position:{2}", _1.UserId, InstanceId, _1.Position);
+					DebugUtility._0024WDb("SectionTeam::AddMember position duplicate, userId:{0} instanceId:{1} position:{2}", p1.UserId, InstanceId, p1.Position);
 					return false;
 				}
 			}
 		}
-		return base._0024zHd(_1);
+		return base._0024bjd(p1);
 	}
 
-	public override bool _0024ZHd(string _1)
+	public override bool _0024Bjd(string p1)
 	{
-		bool flag = base._0024ZHd(_1);
-		if (flag && _0024ltA == _1)
+		bool flag = base._0024Bjd(p1);
+		if (flag && _0024eTA == p1)
 		{
-			_0024ltA = string.Empty;
+			_0024eTA = string.Empty;
 		}
 		return flag;
 	}
 
-	public override bool _0024Eid(JoinTeamInfo _1, bool _1)
+	public override bool _0024Gjd(JoinTeamInfo p1, bool p2)
 	{
-		if (!base._0024Eid(_1, _1))
+		if (!base._0024Gjd(p1, p2))
 		{
 			return false;
 		}
-		if (_1)
+		if (p2)
 		{
 			return true;
 		}
 		TeamSetting setting = Setting;
-		if (_1.PlayerLevel < setting.JoinMinLevel || _1.PlayerLevel > setting.JoinMaxLevel)
+		if (p1.PlayerLevel < setting.JoinMinLevel || p1.PlayerLevel > setting.JoinMaxLevel)
 		{
 			return false;
 		}
@@ -139,11 +139,11 @@ public class SectionTeam : TeamBase, ISectionTeam, ITeam
 		case TeamAuthority.AllPublic:
 			return true;
 		case TeamAuthority.FriendAndGuild:
-			if (_1.FriendList != null && _1.FriendList.Contains(_0024ltA))
+			if (p1.FriendList != null && p1.FriendList.Contains(_0024eTA))
 			{
 				return true;
 			}
-			if (_1.GuildId != 0 && _1.GuildId == setting.GuildId)
+			if (p1.GuildId != 0 && p1.GuildId == setting.GuildId)
 			{
 				return true;
 			}
@@ -153,60 +153,60 @@ public class SectionTeam : TeamBase, ISectionTeam, ITeam
 		}
 	}
 
-	public override BattleType _0024Fid()
+	public override BattleType _0024Hjd()
 	{
-		return TeamHelper._0024smb(FunctionType);
+		return TeamHelper._0024yMb(FunctionType);
 	}
 
-	public override int _0024Gid()
+	public override int _0024Ijd()
 	{
-		return TeamHelper._0024Rmb(FunctionType, SectionId);
+		return TeamHelper._0024XMb(FunctionType, SectionId);
 	}
 
-	protected override void _0024Hid(int _1, out BattleCamp _1, out ControllerId _1)
+	protected override void _0024Jjd(int p1, out BattleCamp p2, out ControllerId p3)
 	{
-		_1 = BattleCamp.Attack;
-		int num = m_members.FindIndex((ITeamMember teamMember) => teamMember.Position == _1);
-		_1 = BattleTeamControllerHelper._0024Beb(_1, num);
+		p2 = BattleCamp.Attack;
+		int p4 = m_members.FindIndex((ITeamMember teamMember) => teamMember.Position == p1);
+		p3 = BattleTeamControllerHelper._0024hEb(p2, p4);
 	}
 
-	public ISectionTeamMember _0024iid(string _1)
+	public ISectionTeamMember _0024kjd(string p1)
 	{
-		return _0024Aid(_1) as ISectionTeamMember;
+		return _0024Cjd(p1) as ISectionTeamMember;
 	}
 
-	public new IEnumerable<ISectionTeamMember> _0024Bid()
+	public new IEnumerable<ISectionTeamMember> _0024Djd()
 	{
-		foreach (ITeamMember item in base._0024Bid())
+		foreach (ITeamMember item in base._0024Djd())
 		{
 			yield return item as ISectionTeamMember;
 		}
 	}
 
-	public bool _0024Iid(string _1)
+	public bool _0024Kjd(string p1)
 	{
-		return _0024ltA == _1;
+		return _0024eTA == p1;
 	}
 
-	public void _0024jid(string _1, bool _1)
+	public void _0024ljd(string p1, bool p2)
 	{
-		_0024ltA = _1;
-		if (_1)
+		_0024eTA = p1;
+		if (p2)
 		{
-			LeaderKickOutTime = DateTime.Now.AddSeconds(_0024Kid());
+			LeaderKickOutTime = DateTime.Now.AddSeconds(_0024Mjd());
 		}
 	}
 
-	public ISectionTeamMember _0024Jid()
+	public ISectionTeamMember _0024Ljd()
 	{
-		return _0024iid(_0024ltA);
+		return _0024kjd(_0024eTA);
 	}
 
-	public bool _0024kid()
+	public bool _0024mjd()
 	{
-		foreach (ISectionTeamMember item in _0024Bid())
+		foreach (ISectionTeamMember item in _0024Djd())
 		{
-			if (!(item.UserId == _0024ltA) && !item.IsReady)
+			if (!(item.UserId == _0024eTA) && !item.IsReady)
 			{
 				return false;
 			}
@@ -214,21 +214,21 @@ public class SectionTeam : TeamBase, ISectionTeam, ITeam
 		return true;
 	}
 
-	public int _0024Kid()
+	public int _0024Mjd()
 	{
-		ConfigableConstId configableConstId = ((Setting.Authority != TeamAuthority.NonPublic) ? ConfigableConstId.ConfigableConstId_TeamPublicLeaderKickOutTimeSeconds : ConfigableConstId.ConfigableConstId_TeamNonPublicLeaderKickOutTimeSeconds);
-		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
+		ConfigableConstId p = ((Setting.Authority != TeamAuthority.NonPublic) ? ConfigableConstId.ConfigableConstId_TeamPublicLeaderKickOutTimeSeconds : ConfigableConstId.ConfigableConstId_TeamNonPublicLeaderKickOutTimeSeconds);
+		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(p);
 	}
 
-	public void _0024lid(TeamAuthority _1)
+	public void _0024njd(TeamAuthority p1)
 	{
-		Setting.Authority = _1;
+		Setting.Authority = p1;
 	}
 
-	private int _0024wmb()
+	private int _0024cnb()
 	{
 		int num = 0;
-		foreach (ISectionTeamMember item in _0024Bid())
+		foreach (ISectionTeamMember item in _0024Djd())
 		{
 			if (num < item.Position)
 			{

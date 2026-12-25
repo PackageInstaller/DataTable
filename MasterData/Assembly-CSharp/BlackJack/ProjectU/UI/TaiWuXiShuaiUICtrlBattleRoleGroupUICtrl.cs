@@ -36,39 +36,39 @@ public sealed class TaiWuXiShuaiUICtrlBattleRoleGroupUICtrl : UIControllerBase
 		};
 	}
 
-	public void Initialize(bool _1, Action<int> _1)
+	public void Initialize(bool p1, Action<int> p2)
 	{
-		m_isSelf = _1;
+		m_isSelf = p1;
 		for (int i = 0; i < m_roles.Length; i++)
 		{
-			m_roles[i].Initialize(_1, i, _1);
+			m_roles[i].Initialize(p1, i, p2);
 		}
 	}
 
-	public void ShowPrepare(List<TaiWuXiShuaiCricketInfo> _1, int _1)
+	public void ShowPrepare(List<TaiWuXiShuaiCricketInfo> p1, int p2)
 	{
 		for (int i = 0; i < m_roles.Length; i++)
 		{
-			TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = ((_1 != null && i < _1.Count) ? _1.get_Item(i) : null);
-			bool flag = (m_isSelf ? (taiWuXiShuaiCricketInfo != null) : (taiWuXiShuaiCricketInfo != null && i == _1));
-			m_roles[i].ShowPrepare(taiWuXiShuaiCricketInfo, flag);
+			TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = ((p1 != null && i < p1.Count) ? p1.get_Item(i) : null);
+			bool p3 = (m_isSelf ? (taiWuXiShuaiCricketInfo != null) : (taiWuXiShuaiCricketInfo != null && i == p2));
+			m_roles[i].ShowPrepare(taiWuXiShuaiCricketInfo, p3);
 		}
 	}
 
-	public void ShowReplay(List<TaiWuXiShuaiBattleCricketSnapshot> _1, bool _1)
+	public void ShowReplay(List<TaiWuXiShuaiBattleCricketSnapshot> p1, bool p2)
 	{
 		for (int i = 0; i < m_roles.Length; i++)
 		{
-			TaiWuXiShuaiBattleCricketSnapshot taiWuXiShuaiBattleCricketSnapshot = ((_1 != null && i < _1.Count) ? _1.get_Item(i) : null);
-			m_roles[i].ShowReplay(taiWuXiShuaiBattleCricketSnapshot, _1);
+			TaiWuXiShuaiBattleCricketSnapshot p3 = ((p1 != null && i < p1.Count) ? p1.get_Item(i) : null);
+			m_roles[i].ShowReplay(p3, p2);
 		}
 	}
 
-	public void SetInteractable(bool _1)
+	public void SetInteractable(bool p1)
 	{
 		for (int i = 0; i < m_roles.Length; i++)
 		{
-			m_roles[i].SetInteractable(_1);
+			m_roles[i].SetInteractable(p1);
 		}
 	}
 

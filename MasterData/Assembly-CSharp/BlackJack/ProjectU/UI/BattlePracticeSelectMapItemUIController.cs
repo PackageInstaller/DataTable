@@ -51,31 +51,31 @@ public class BattlePracticeSelectMapItemUIController : UIControllerBase
 		EventOnItemClick = null;
 	}
 
-	public void RefreshView(PracticeMapUIData _1)
+	public void RefreshView(PracticeMapUIData p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_nameTxt.text = _1.name;
-			m_descTxt.text = _1.desc;
-			m_mapImg.sprite = AssetUtility.GetSprite(_1.minMap);
+			m_nameTxt.text = p1.name;
+			m_descTxt.text = p1.desc;
+			m_mapImg.sprite = AssetUtility.GetSprite(p1.minMap);
 		}
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectObj.SetActiveSafely(_1);
+		m_selectObj.SetActiveSafely(p1);
 	}
 
-	private void ScrollCellIndex(int _1)
+	private void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnItemUpdate != null)
 		{
 			EventOnItemUpdate(this);
 		}
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
 		if (EventOnItemClick != null)
 		{

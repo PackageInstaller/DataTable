@@ -12,11 +12,11 @@ public class CompleteCookingGameNetTask : NetWorkTaskBase
 
 	private IList<HomeCookingSeasoningType> m_seasonings;
 
-	public CompleteCookingGameNetTask(int _1, int _1, IList<HomeCookingSeasoningType> _1 = null)
+	public CompleteCookingGameNetTask(int p1, int p2, IList<HomeCookingSeasoningType> p3 = null)
 	{
-		m_foodId = _1;
-		m_knackCount = _1;
-		m_seasonings = _1;
+		m_foodId = p1;
+		m_knackCount = p2;
+		m_seasonings = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,12 +33,12 @@ public class CompleteCookingGameNetTask : NetWorkTaskBase
 
 	protected override bool StartNetWorking()
 	{
-		return m_playerContext.SendCompletedCookingReq(m_foodId, m_knackCount, m_seasonings.Select((HomeCookingSeasoningType result) => (int)result));
+		return m_playerContext.SendCompletedCookingReq(m_foodId, m_knackCount, m_seasonings.Select((HomeCookingSeasoningType p1) => (int)p1));
 	}
 
-	private void OnCookingCompleteAck(int _1)
+	private void OnCookingCompleteAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

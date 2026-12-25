@@ -5,41 +5,41 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorCompEnchantmentPropertiesProvider : ActorCompPropertiesProvider
 {
-	private readonly List<CharacterEquipEnchantmentPropertiesProvider> _0024Yk;
+	private readonly List<CharacterEquipEnchantmentPropertiesProvider> _0024zk;
 
-	public ActorCompEnchantmentPropertiesProvider(ICommonActorCompOwner _1, List<CharacterEquipInstanceInfo> _1)
-		: base(_1)
+	public ActorCompEnchantmentPropertiesProvider(ICommonActorCompOwner p1, List<CharacterEquipInstanceInfo> p2)
+		: base(p1)
 	{
-		_0024Yk = new List<CharacterEquipEnchantmentPropertiesProvider>();
-		foreach (CharacterEquipInstanceInfo item2 in _1)
+		_0024zk = new List<CharacterEquipEnchantmentPropertiesProvider>();
+		foreach (CharacterEquipInstanceInfo item2 in p2)
 		{
 			CharacterEquipEnchantmentPropertiesProvider item = new CharacterEquipEnchantmentPropertiesProvider(item2.m_equipType, item2.m_scrollInfo);
-			_0024Yk.Add(item);
+			_0024zk.Add(item);
 		}
 	}
 
-	public void _0024TV(int _1)
+	public void _0024vV(int p1)
 	{
-		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1);
+		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(p1);
 		if (configDataEnchantmentScrollInfo == null)
 		{
-			DebugUtility._0024rdb("找不到附魔卷轴 id:" + _1);
+			DebugUtility._0024WDb("找不到附魔卷轴 id:" + p1);
 			return;
 		}
-		foreach (CharacterEquipEnchantmentPropertiesProvider item in _0024Yk)
+		foreach (CharacterEquipEnchantmentPropertiesProvider item in _0024zk)
 		{
 			if (item.EquipType == configDataEnchantmentScrollInfo.Equip)
 			{
-				item._0024qAb(_1);
+				item._0024vbb(p1);
 				break;
 			}
 		}
 	}
 
-	public IEnumerable<int> _0024uV()
+	public IEnumerable<int> _0024VV()
 	{
 		List<int> list = null;
-		foreach (CharacterEquipEnchantmentPropertiesProvider item in _0024Yk)
+		foreach (CharacterEquipEnchantmentPropertiesProvider item in _0024zk)
 		{
 			if (item == null || item.ScrollId <= 0)
 			{

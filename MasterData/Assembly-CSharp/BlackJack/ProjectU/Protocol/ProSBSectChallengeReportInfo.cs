@@ -241,23 +241,23 @@ public sealed class ProSBSectChallengeReportInfo : IMessage<ProSBSectChallengeRe
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectChallengeReportInfo(ProSBSectChallengeReportInfo _1)
+	public ProSBSectChallengeReportInfo(ProSBSectChallengeReportInfo p1)
 		: this()
 	{
-		InstanceId_ = _1.InstanceId_;
-		AttackPlayer_ = ((_1.AttackPlayer_ != null) ? _1.AttackPlayer_.Clone() : null);
-		DefencePlayer_ = ((_1.DefencePlayer_ != null) ? _1.DefencePlayer_.Clone() : null);
-		IsRobot_ = _1.IsRobot_;
-		BeginTime_ = _1.BeginTime_;
-		EndTime_ = _1.EndTime_;
-		IsWin_ = _1.IsWin_;
-		ChangeForce_ = _1.ChangeForce_;
-		IsRevenged_ = _1.IsRevenged_;
-		FromRevengeId_ = _1.FromRevengeId_;
-		CityReports_ = _1.CityReports_.Clone();
-		SeasonId_ = _1.SeasonId_;
-		ChallengeId_ = _1.ChallengeId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceId_ = p1.InstanceId_;
+		AttackPlayer_ = ((p1.AttackPlayer_ != null) ? p1.AttackPlayer_.Clone() : null);
+		DefencePlayer_ = ((p1.DefencePlayer_ != null) ? p1.DefencePlayer_.Clone() : null);
+		IsRobot_ = p1.IsRobot_;
+		BeginTime_ = p1.BeginTime_;
+		EndTime_ = p1.EndTime_;
+		IsWin_ = p1.IsWin_;
+		ChangeForce_ = p1.ChangeForce_;
+		IsRevenged_ = p1.IsRevenged_;
+		FromRevengeId_ = p1.FromRevengeId_;
+		CityReports_ = p1.CityReports_.Clone();
+		SeasonId_ = p1.SeasonId_;
+		ChallengeId_ = p1.ChallengeId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -267,75 +267,75 @@ public sealed class ProSBSectChallengeReportInfo : IMessage<ProSBSectChallengeRe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectChallengeReportInfo);
+		return Equals(p1 as ProSBSectChallengeReportInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectChallengeReportInfo _1)
+	public bool Equals(ProSBSectChallengeReportInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (!object.Equals(AttackPlayer, _1.AttackPlayer))
+		if (!object.Equals(AttackPlayer, p1.AttackPlayer))
 		{
 			return false;
 		}
-		if (!object.Equals(DefencePlayer, _1.DefencePlayer))
+		if (!object.Equals(DefencePlayer, p1.DefencePlayer))
 		{
 			return false;
 		}
-		if (IsRobot != _1.IsRobot)
+		if (IsRobot != p1.IsRobot)
 		{
 			return false;
 		}
-		if (BeginTime != _1.BeginTime)
+		if (BeginTime != p1.BeginTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (ChangeForce != _1.ChangeForce)
+		if (ChangeForce != p1.ChangeForce)
 		{
 			return false;
 		}
-		if (IsRevenged != _1.IsRevenged)
+		if (IsRevenged != p1.IsRevenged)
 		{
 			return false;
 		}
-		if (FromRevengeId != _1.FromRevengeId)
+		if (FromRevengeId != p1.FromRevengeId)
 		{
 			return false;
 		}
-		if (!CityReports_.Equals(_1.CityReports_))
+		if (!CityReports_.Equals(p1.CityReports_))
 		{
 			return false;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (ChallengeId != _1.ChallengeId)
+		if (ChallengeId != p1.ChallengeId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -405,72 +405,72 @@ public sealed class ProSBSectChallengeReportInfo : IMessage<ProSBSectChallengeRe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(InstanceId);
 		}
 		if (AttackPlayer_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(AttackPlayer);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(AttackPlayer);
 		}
 		if (DefencePlayer_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(DefencePlayer);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(DefencePlayer);
 		}
 		if (IsRobot)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsRobot);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsRobot);
 		}
 		if (BeginTime != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt64(BeginTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt64(BeginTime);
 		}
 		if (EndTime != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(EndTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(EndTime);
 		}
 		if (IsWin)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsWin);
 		}
 		if (ChangeForce != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ChangeForce);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ChangeForce);
 		}
 		if (IsRevenged)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(IsRevenged);
+			p1.WriteRawTag(72);
+			p1.WriteBool(IsRevenged);
 		}
 		if (FromRevengeId != 0L)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteUInt64(FromRevengeId);
+			p1.WriteRawTag(80);
+			p1.WriteUInt64(FromRevengeId);
 		}
-		CityReports_.WriteTo(_1, _repeated_CityReports_codec);
+		CityReports_.WriteTo(p1, _repeated_CityReports_codec);
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(SeasonId);
 		}
 		if (ChallengeId != 0L)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteUInt64(ChallengeId);
+			p1.WriteRawTag(104);
+			p1.WriteUInt64(ChallengeId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -535,129 +535,129 @@ public sealed class ProSBSectChallengeReportInfo : IMessage<ProSBSectChallengeRe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectChallengeReportInfo _1)
+	public void MergeFrom(ProSBSectChallengeReportInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.InstanceId != 0L)
+		if (p1.InstanceId != 0L)
 		{
-			InstanceId = _1.InstanceId;
+			InstanceId = p1.InstanceId;
 		}
-		if (_1.AttackPlayer_ != null)
+		if (p1.AttackPlayer_ != null)
 		{
 			if (AttackPlayer_ == null)
 			{
 				AttackPlayer_ = new ProSBSectPlayerSimpleInfo();
 			}
-			AttackPlayer.MergeFrom(_1.AttackPlayer);
+			AttackPlayer.MergeFrom(p1.AttackPlayer);
 		}
-		if (_1.DefencePlayer_ != null)
+		if (p1.DefencePlayer_ != null)
 		{
 			if (DefencePlayer_ == null)
 			{
 				DefencePlayer_ = new ProSBSectPlayerSimpleInfo();
 			}
-			DefencePlayer.MergeFrom(_1.DefencePlayer);
+			DefencePlayer.MergeFrom(p1.DefencePlayer);
 		}
-		if (_1.IsRobot)
+		if (p1.IsRobot)
 		{
-			IsRobot = _1.IsRobot;
+			IsRobot = p1.IsRobot;
 		}
-		if (_1.BeginTime != 0L)
+		if (p1.BeginTime != 0L)
 		{
-			BeginTime = _1.BeginTime;
+			BeginTime = p1.BeginTime;
 		}
-		if (_1.EndTime != 0L)
+		if (p1.EndTime != 0L)
 		{
-			EndTime = _1.EndTime;
+			EndTime = p1.EndTime;
 		}
-		if (_1.IsWin)
+		if (p1.IsWin)
 		{
-			IsWin = _1.IsWin;
+			IsWin = p1.IsWin;
 		}
-		if (_1.ChangeForce != 0)
+		if (p1.ChangeForce != 0)
 		{
-			ChangeForce = _1.ChangeForce;
+			ChangeForce = p1.ChangeForce;
 		}
-		if (_1.IsRevenged)
+		if (p1.IsRevenged)
 		{
-			IsRevenged = _1.IsRevenged;
+			IsRevenged = p1.IsRevenged;
 		}
-		if (_1.FromRevengeId != 0L)
+		if (p1.FromRevengeId != 0L)
 		{
-			FromRevengeId = _1.FromRevengeId;
+			FromRevengeId = p1.FromRevengeId;
 		}
-		CityReports_.Add(_1.CityReports_);
-		if (_1.SeasonId != 0)
+		CityReports_.Add(p1.CityReports_);
+		if (p1.SeasonId != 0)
 		{
-			SeasonId = _1.SeasonId;
+			SeasonId = p1.SeasonId;
 		}
-		if (_1.ChallengeId != 0L)
+		if (p1.ChallengeId != 0L)
 		{
-			ChallengeId = _1.ChallengeId;
+			ChallengeId = p1.ChallengeId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			case 18u:
 				if (AttackPlayer_ == null)
 				{
 					AttackPlayer_ = new ProSBSectPlayerSimpleInfo();
 				}
-				_1.ReadMessage(AttackPlayer_);
+				p1.ReadMessage(AttackPlayer_);
 				break;
 			case 26u:
 				if (DefencePlayer_ == null)
 				{
 					DefencePlayer_ = new ProSBSectPlayerSimpleInfo();
 				}
-				_1.ReadMessage(DefencePlayer_);
+				p1.ReadMessage(DefencePlayer_);
 				break;
 			case 32u:
-				IsRobot = _1.ReadBool();
+				IsRobot = p1.ReadBool();
 				break;
 			case 40u:
-				BeginTime = _1.ReadInt64();
+				BeginTime = p1.ReadInt64();
 				break;
 			case 48u:
-				EndTime = _1.ReadInt64();
+				EndTime = p1.ReadInt64();
 				break;
 			case 56u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 64u:
-				ChangeForce = _1.ReadInt32();
+				ChangeForce = p1.ReadInt32();
 				break;
 			case 72u:
-				IsRevenged = _1.ReadBool();
+				IsRevenged = p1.ReadBool();
 				break;
 			case 80u:
-				FromRevengeId = _1.ReadUInt64();
+				FromRevengeId = p1.ReadUInt64();
 				break;
 			case 90u:
-				CityReports_.AddEntriesFrom(_1, _repeated_CityReports_codec);
+				CityReports_.AddEntriesFrom(p1, _repeated_CityReports_codec);
 				break;
 			case 96u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 104u:
-				ChallengeId = _1.ReadUInt64();
+				ChallengeId = p1.ReadUInt64();
 				break;
 			}
 		}

@@ -78,13 +78,13 @@ public sealed class ProFengShenTrainingExecInstructionInfo : IMessage<ProFengShe
 	}
 
 	[DebuggerNonUserCode]
-	public ProFengShenTrainingExecInstructionInfo(ProFengShenTrainingExecInstructionInfo _1)
+	public ProFengShenTrainingExecInstructionInfo(ProFengShenTrainingExecInstructionInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Index_ = _1.Index_;
-		IsTrainingEvent_ = _1.IsTrainingEvent_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Index_ = p1.Index_;
+		IsTrainingEvent_ = p1.IsTrainingEvent_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProFengShenTrainingExecInstructionInfo : IMessage<ProFengShe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFengShenTrainingExecInstructionInfo);
+		return Equals(p1 as ProFengShenTrainingExecInstructionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFengShenTrainingExecInstructionInfo _1)
+	public bool Equals(ProFengShenTrainingExecInstructionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (Index != _1.Index)
+		if (Index != p1.Index)
 		{
 			return false;
 		}
-		if (IsTrainingEvent != _1.IsTrainingEvent)
+		if (IsTrainingEvent != p1.IsTrainingEvent)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProFengShenTrainingExecInstructionInfo : IMessage<ProFengShe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (Index != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Index);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Index);
 		}
 		if (IsTrainingEvent)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsTrainingEvent);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsTrainingEvent);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProFengShenTrainingExecInstructionInfo : IMessage<ProFengShe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFengShenTrainingExecInstructionInfo _1)
+	public void MergeFrom(ProFengShenTrainingExecInstructionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.Index != 0)
+			if (p1.Index != 0)
 			{
-				Index = _1.Index;
+				Index = p1.Index;
 			}
-			if (_1.IsTrainingEvent)
+			if (p1.IsTrainingEvent)
 			{
-				IsTrainingEvent = _1.IsTrainingEvent;
+				IsTrainingEvent = p1.IsTrainingEvent;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				Index = _1.ReadInt32();
+				Index = p1.ReadInt32();
 				break;
 			case 24u:
-				IsTrainingEvent = _1.ReadBool();
+				IsTrainingEvent = p1.ReadBool();
 				break;
 			}
 		}

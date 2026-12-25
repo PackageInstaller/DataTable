@@ -8,11 +8,11 @@ public class GDBattleRecordResetNetTask : NetWorkTaskBase<GDBattleRecordResetNet
 
 	private int m_recordIndex;
 
-	public GDBattleRecordResetNetTask(int _1, int _1, int _1)
+	public GDBattleRecordResetNetTask(int p1, int p2, int p3)
 	{
-		m_entryId = _1;
-		m_levelId = _1;
-		m_recordIndex = _1;
+		m_entryId = p1;
+		m_levelId = p2;
+		m_recordIndex = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class GDBattleRecordResetNetTask : NetWorkTaskBase<GDBattleRecordResetNet
 		m_playerContext.EventOnGDTribulationBattleRecordResetAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -29,19 +29,19 @@ public interface IJsonWrapper : IList, ICollection, IEnumerable, IOrderedDiction
 
 	string GetString();
 
-	void SetBoolean(bool _1);
+	void SetBoolean(bool p1);
 
-	void SetDouble(double _1);
+	void SetDouble(double p1);
 
-	void SetInt(int _1);
+	void SetInt(int p1);
 
-	void SetJsonType(JsonType _1);
+	void SetJsonType(JsonType p1);
 
-	void SetLong(long _1);
+	void SetLong(long p1);
 
-	void SetString(string _1);
+	void SetString(string p1);
 
 	string ToJson();
 
-	void ToJson(JsonWriter _1);
+	void ToJson(JsonWriter p1);
 }

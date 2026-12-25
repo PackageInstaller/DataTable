@@ -78,13 +78,13 @@ public sealed class SwordCompetitionPointFinishReq : IMessage<SwordCompetitionPo
 	}
 
 	[DebuggerNonUserCode]
-	public SwordCompetitionPointFinishReq(SwordCompetitionPointFinishReq _1)
+	public SwordCompetitionPointFinishReq(SwordCompetitionPointFinishReq p1)
 		: this()
 	{
-		PointId_ = _1.PointId_;
-		Record_ = ((_1.Record_ != null) ? _1.Record_.Clone() : null);
-		StatisticsInfo_ = ((_1.StatisticsInfo_ != null) ? _1.StatisticsInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PointId_ = p1.PointId_;
+		Record_ = ((p1.Record_ != null) ? p1.Record_.Clone() : null);
+		StatisticsInfo_ = ((p1.StatisticsInfo_ != null) ? p1.StatisticsInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class SwordCompetitionPointFinishReq : IMessage<SwordCompetitionPo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SwordCompetitionPointFinishReq);
+		return Equals(p1 as SwordCompetitionPointFinishReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SwordCompetitionPointFinishReq _1)
+	public bool Equals(SwordCompetitionPointFinishReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PointId != _1.PointId)
+		if (PointId != p1.PointId)
 		{
 			return false;
 		}
-		if (!object.Equals(Record, _1.Record))
+		if (!object.Equals(Record, p1.Record))
 		{
 			return false;
 		}
-		if (!object.Equals(StatisticsInfo, _1.StatisticsInfo))
+		if (!object.Equals(StatisticsInfo, p1.StatisticsInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class SwordCompetitionPointFinishReq : IMessage<SwordCompetitionPo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PointId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PointId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PointId);
 		}
 		if (Record_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(Record);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(Record);
 		}
 		if (StatisticsInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(StatisticsInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(StatisticsInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,62 +202,62 @@ public sealed class SwordCompetitionPointFinishReq : IMessage<SwordCompetitionPo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SwordCompetitionPointFinishReq _1)
+	public void MergeFrom(SwordCompetitionPointFinishReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.PointId != 0)
+		if (p1.PointId != 0)
 		{
-			PointId = _1.PointId;
+			PointId = p1.PointId;
 		}
-		if (_1.Record_ != null)
+		if (p1.Record_ != null)
 		{
 			if (Record_ == null)
 			{
 				Record_ = new ProBattleRecord();
 			}
-			Record.MergeFrom(_1.Record);
+			Record.MergeFrom(p1.Record);
 		}
-		if (_1.StatisticsInfo_ != null)
+		if (p1.StatisticsInfo_ != null)
 		{
 			if (StatisticsInfo_ == null)
 			{
 				StatisticsInfo_ = new ProBattleStatisticsInfo();
 			}
-			StatisticsInfo.MergeFrom(_1.StatisticsInfo);
+			StatisticsInfo.MergeFrom(p1.StatisticsInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PointId = _1.ReadInt32();
+				PointId = p1.ReadInt32();
 				break;
 			case 18u:
 				if (Record_ == null)
 				{
 					Record_ = new ProBattleRecord();
 				}
-				_1.ReadMessage(Record_);
+				p1.ReadMessage(Record_);
 				break;
 			case 26u:
 				if (StatisticsInfo_ == null)
 				{
 					StatisticsInfo_ = new ProBattleStatisticsInfo();
 				}
-				_1.ReadMessage(StatisticsInfo_);
+				p1.ReadMessage(StatisticsInfo_);
 				break;
 			}
 		}

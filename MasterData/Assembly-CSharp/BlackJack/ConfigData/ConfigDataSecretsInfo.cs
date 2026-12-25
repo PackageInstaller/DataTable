@@ -185,7 +185,7 @@ public sealed class ConfigDataSecretsInfo : IMessage<ConfigDataSecretsInfo>, IMe
 		}
 	}
 
-	public string SecretsTopName => ConfigDataUtils._0024MGb(SecretsTopNameStrKey);
+	public string SecretsTopName => ConfigDataUtils._0024Shb(SecretsTopNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSecretsInfo()
@@ -193,20 +193,20 @@ public sealed class ConfigDataSecretsInfo : IMessage<ConfigDataSecretsInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSecretsInfo(ConfigDataSecretsInfo _1)
+	public ConfigDataSecretsInfo(ConfigDataSecretsInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TopType_ = _1.TopType_;
-		CopyType_ = _1.CopyType_;
-		Name_ = _1.Name_;
-		ActivityType_ = _1.ActivityType_;
-		ActivityId_ = _1.ActivityId_;
-		Desc_ = _1.Desc_;
-		OpenedBgPath_ = _1.OpenedBgPath_;
-		Params_ = _1.Params_.Clone();
-		SecretsTopNameStrKey_ = _1.SecretsTopNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TopType_ = p1.TopType_;
+		CopyType_ = p1.CopyType_;
+		Name_ = p1.Name_;
+		ActivityType_ = p1.ActivityType_;
+		ActivityId_ = p1.ActivityId_;
+		Desc_ = p1.Desc_;
+		OpenedBgPath_ = p1.OpenedBgPath_;
+		Params_ = p1.Params_.Clone();
+		SecretsTopNameStrKey_ = p1.SecretsTopNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -216,63 +216,63 @@ public sealed class ConfigDataSecretsInfo : IMessage<ConfigDataSecretsInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSecretsInfo);
+		return Equals(p1 as ConfigDataSecretsInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSecretsInfo _1)
+	public bool Equals(ConfigDataSecretsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TopType != _1.TopType)
+		if (TopType != p1.TopType)
 		{
 			return false;
 		}
-		if (CopyType != _1.CopyType)
+		if (CopyType != p1.CopyType)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (ActivityType != _1.ActivityType)
+		if (ActivityType != p1.ActivityType)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (Desc != _1.Desc)
+		if (Desc != p1.Desc)
 		{
 			return false;
 		}
-		if (OpenedBgPath != _1.OpenedBgPath)
+		if (OpenedBgPath != p1.OpenedBgPath)
 		{
 			return false;
 		}
-		if (!Params_.Equals(_1.Params_))
+		if (!Params_.Equals(p1.Params_))
 		{
 			return false;
 		}
-		if (SecretsTopNameStrKey != _1.SecretsTopNameStrKey)
+		if (SecretsTopNameStrKey != p1.SecretsTopNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -330,57 +330,57 @@ public sealed class ConfigDataSecretsInfo : IMessage<ConfigDataSecretsInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TopType != SecretsTopType.SecretsTopType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)TopType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)TopType);
 		}
 		if (CopyType != SecretsCopyType.SecretsCopyType_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)CopyType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)CopyType);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Name);
+			p1.WriteRawTag(42);
+			p1.WriteString(Name);
 		}
 		if (ActivityType != OperationalActivityType.OperationalActivityType_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)ActivityType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)ActivityType);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ActivityId);
 		}
 		if (Desc.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(Desc);
+			p1.WriteRawTag(66);
+			p1.WriteString(Desc);
 		}
 		if (OpenedBgPath.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(OpenedBgPath);
+			p1.WriteRawTag(74);
+			p1.WriteString(OpenedBgPath);
 		}
-		Params_.WriteTo(_1, _repeated_Params_codec);
+		Params_.WriteTo(p1, _repeated_Params_codec);
 		if (SecretsTopNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(SecretsTopNameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(SecretsTopNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -433,48 +433,48 @@ public sealed class ConfigDataSecretsInfo : IMessage<ConfigDataSecretsInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSecretsInfo _1)
+	public void MergeFrom(ConfigDataSecretsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.TopType != SecretsTopType.SecretsTopType_Unknow)
+		if (p1.TopType != SecretsTopType.SecretsTopType_Unknow)
 		{
-			TopType = _1.TopType;
+			TopType = p1.TopType;
 		}
-		if (_1.CopyType != SecretsCopyType.SecretsCopyType_None)
+		if (p1.CopyType != SecretsCopyType.SecretsCopyType_None)
 		{
-			CopyType = _1.CopyType;
+			CopyType = p1.CopyType;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
-		if (_1.ActivityType != OperationalActivityType.OperationalActivityType_None)
+		if (p1.ActivityType != OperationalActivityType.OperationalActivityType_None)
 		{
-			ActivityType = _1.ActivityType;
+			ActivityType = p1.ActivityType;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
-		if (_1.Desc.Length != 0)
+		if (p1.Desc.Length != 0)
 		{
-			Desc = _1.Desc;
+			Desc = p1.Desc;
 		}
-		if (_1.OpenedBgPath.Length != 0)
+		if (p1.OpenedBgPath.Length != 0)
 		{
-			OpenedBgPath = _1.OpenedBgPath;
+			OpenedBgPath = p1.OpenedBgPath;
 		}
 		if (Params_ == CommonFields.DefaultInts)
 		{
 			Params_ = CommonFields.TempInts;
-			Params_.Add(_1.Params_);
+			Params_.Add(p1.Params_);
 			if (Params_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -486,56 +486,56 @@ public sealed class ConfigDataSecretsInfo : IMessage<ConfigDataSecretsInfo>, IMe
 		}
 		else
 		{
-			Params_.Add(_1.Params_);
+			Params_.Add(p1.Params_);
 		}
-		if (_1.SecretsTopNameStrKey.Length != 0)
+		if (p1.SecretsTopNameStrKey.Length != 0)
 		{
-			SecretsTopNameStrKey = _1.SecretsTopNameStrKey;
+			SecretsTopNameStrKey = p1.SecretsTopNameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TopType_ = (SecretsTopType)_1.ReadEnum();
+				TopType_ = (SecretsTopType)p1.ReadEnum();
 				break;
 			case 32u:
-				CopyType_ = (SecretsCopyType)_1.ReadEnum();
+				CopyType_ = (SecretsCopyType)p1.ReadEnum();
 				break;
 			case 42u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				ActivityType_ = (OperationalActivityType)_1.ReadEnum();
+				ActivityType_ = (OperationalActivityType)p1.ReadEnum();
 				break;
 			case 56u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 66u:
-				Desc = string.Intern(_1.ReadString());
+				Desc = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				OpenedBgPath = string.Intern(_1.ReadString());
+				OpenedBgPath = string.Intern(p1.ReadString());
 				break;
 			case 80u:
 			case 82u:
 				if (Params_ == CommonFields.DefaultInts)
 				{
 					Params_ = CommonFields.TempInts;
-					Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+					Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 					if (Params_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -547,11 +547,11 @@ public sealed class ConfigDataSecretsInfo : IMessage<ConfigDataSecretsInfo>, IMe
 				}
 				else
 				{
-					Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+					Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 				}
 				break;
 			case 90u:
-				SecretsTopNameStrKey = string.Intern(_1.ReadString());
+				SecretsTopNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

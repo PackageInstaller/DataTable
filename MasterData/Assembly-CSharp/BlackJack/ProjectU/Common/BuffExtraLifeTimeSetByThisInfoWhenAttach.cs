@@ -4,8 +4,8 @@ public class BuffExtraLifeTimeSetByThisInfoWhenAttach
 {
 	public bool m_hasExtraLifeTime;
 
-	public BuffExtraLifeTimeSetByThisInfoWhenAttach(bool _1)
+	public BuffExtraLifeTimeSetByThisInfoWhenAttach(bool p1)
 	{
-		m_hasExtraLifeTime = _1;
+		m_hasExtraLifeTime = p1;
 	}
 }

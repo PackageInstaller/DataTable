@@ -78,31 +78,31 @@ public class JiuRuCompanionLevelDescUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<JiuRuTowerAffixTabUIController>(m_keyWordItemObj);
 		m_affixTabPool.Setup(m_keyWordItemObj, m_keyWordRoot);
-		m_keyWordItemObj.SetActiveSafely(_1: false);
+		m_keyWordItemObj.SetActiveSafely(p2: false);
 		m_affixInfoDescCtrl = GameObjectUtility.AddControllerToGameObject<JiuRuCompanionAffixInfoDescUIController>(m_affixDescPanelRoot);
-		m_affixDescPanelRoot.SetActiveSafely(_1: false);
+		m_affixDescPanelRoot.SetActiveSafely(p2: false);
 	}
 
-	public virtual UIProcess GetShowOrCloseUIProcess(bool _1)
+	public virtual UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
-		ConfigDataJiuruCompanionLevelInfo configDataJiuruCompanionLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionLevelInfo(_1);
+		ConfigDataJiuruCompanionLevelInfo configDataJiuruCompanionLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionLevelInfo(p1);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataJiuruCompanionLevelInfo.BattleSceneId);
 		m_titleText.text = configDataJiuruCompanionLevelInfo.Name;
-		m_victoryCondText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_victoryCondText.text = ConfigDataUtils._0024Shb(configDataBattleSceneInfo.AttackWinDescStrKey);
 		m_miniMapImage.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
 		m_npcLevelText.text = configDataBattleSceneInfo.DefaultNpcLevel.ToString();
 		List<int> visibleAffixIdList = JiuRuCompanionUtils.GetVisibleAffixIdList(configDataJiuruCompanionLevelInfo.AffixList);
 		m_affixTabPool.Deactive();
 		foreach (int item in visibleAffixIdList)
 		{
-			bool _2 = false;
-			JiuRuTowerAffixTabUIController jiuRuTowerAffixTabUIController = m_affixTabPool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			JiuRuTowerAffixTabUIController jiuRuTowerAffixTabUIController = m_affixTabPool.Allocate(out p2);
+			if (p2)
 			{
 				jiuRuTowerAffixTabUIController.InitItem();
 				jiuRuTowerAffixTabUIController.EventOnDescButtonClick += OnAffixTabDescButtonClick;
@@ -112,7 +112,7 @@ public class JiuRuCompanionLevelDescUIController : UIControllerBase
 		int count = configDataJiuruCompanionLevelInfo.CondBufList.Count;
 		if (count > 0)
 		{
-			m_buffRoot.SetActiveSafely(_1: true);
+			m_buffRoot.SetActiveSafely(p2: true);
 			m_buffStateCtrl.SetToUIStateExtra(count.ToString());
 			ConfigDataCondBufInfo configDataCondBufInfo = ConfigDataLoader.Instance.GetConfigDataCondBufInfo(configDataJiuruCompanionLevelInfo.CondBufList.Last());
 			m_buffDescText.SetTextSafely(configDataCondBufInfo.Desc);
@@ -120,44 +120,44 @@ public class JiuRuCompanionLevelDescUIController : UIControllerBase
 		}
 		else
 		{
-			m_buffRoot.SetActiveSafely(_1: false);
+			m_buffRoot.SetActiveSafely(p2: false);
 		}
-		m_energyRoot.SetActiveSafely(_1: false);
-		int _3 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024BCe(_1, out _3);
+		m_energyRoot.SetActiveSafely(p2: false);
+		int p3 = 0;
+		bool flag = GameStaticVar.gamePlayer._0024DDe(p1, out p3);
 		m_sweepButton.SetActiveSafely(flag);
 		m_battleButton.SetActiveSafely(!flag);
-		JiuruCompanionEnterInfo jiuruCompanionEnterInfo = GameStaticVar.gamePlayer._0024qXd((int)configDataJiuruCompanionLevelInfo.EnterType);
+		JiuruCompanionEnterInfo jiuruCompanionEnterInfo = GameStaticVar.gamePlayer._0024sYd((int)configDataJiuruCompanionLevelInfo.EnterType);
 		m_sweepTipText.SetActiveSafely(jiuruCompanionEnterInfo != null);
 		if (jiuruCompanionEnterInfo != null)
 		{
 			ConfigDataJiuruCompanionEnterInfo configDataJiuruCompanionEnterInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionEnterInfo(jiuruCompanionEnterInfo.EnterType);
 			ConfigDataJiuruCompanionGradeInfo configDataJiuruCompanionGradeInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionGradeInfo(jiuruCompanionEnterInfo.Grade);
-			m_sweepTipText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuCompanionSweepTip), configDataJiuruCompanionEnterInfo.Name, jiuruCompanionEnterInfo.DifficultyLevel, configDataJiuruCompanionGradeInfo.Name));
+			m_sweepTipText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_JiuRuCompanionSweepTip), configDataJiuruCompanionEnterInfo.Name, jiuruCompanionEnterInfo.DifficultyLevel, configDataJiuruCompanionGradeInfo.Name));
 		}
 	}
 
-	public void UpdateAffixDescPanel(List<int> _1)
+	public void UpdateAffixDescPanel(List<int> p1)
 	{
 		if (m_affixInfoDescCtrl != null)
 		{
-			m_affixInfoDescCtrl.UpdateCompanionPanel(JiuRuCompanionUtils.GetVisibleAffixIdList(_1));
+			m_affixInfoDescCtrl.UpdateCompanionPanel(JiuRuCompanionUtils.GetVisibleAffixIdList(p1));
 		}
 	}
 
-	public void ShowOrCloseAffixDescPanel(bool _1)
+	public void ShowOrCloseAffixDescPanel(bool p1)
 	{
 		if (m_affixInfoDescCtrl != null)
 		{
-			m_affixInfoDescCtrl.ShowOrClosePanel(_1);
+			m_affixInfoDescCtrl.ShowOrClosePanel(p1);
 		}
 	}
 
-	private void OnAffixTabDescButtonClick(int _1)
+	private void OnAffixTabDescButtonClick(int p1)
 	{
 		if (EventOnAffixTabDescButtonClick != null)
 		{
-			EventOnAffixTabDescButtonClick(_1);
+			EventOnAffixTabDescButtonClick(p1);
 		}
 	}
 }

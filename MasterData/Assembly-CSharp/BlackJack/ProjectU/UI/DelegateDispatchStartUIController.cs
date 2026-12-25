@@ -60,26 +60,26 @@ public class DelegateDispatchStartUIController : UIControllerBase
 		InitActorWrap(m_memberWrap3, m_memberImageActor3);
 	}
 
-	private void InitActorWrap(FlatActorWrap _1, FlatActor _1)
+	private void InitActorWrap(FlatActorWrap p1, FlatActor p2)
 	{
-		_1.Init(_1);
-		m_actorWrapList.Add(_1);
+		p1.Init(p2);
+		m_actorWrapList.Add(p1);
 	}
 
-	public void UpdateView(DistrictType _1, int _1, IList<int> _1)
+	public void UpdateView(DistrictType p1, int p2, IList<int> p3)
 	{
-		ConfigDataDistrictInfo configDataDistrictInfo = ConfigDataLoader.Instance.GetConfigDataDistrictInfo((int)_1);
+		ConfigDataDistrictInfo configDataDistrictInfo = ConfigDataLoader.Instance.GetConfigDataDistrictInfo((int)p1);
 		if (configDataDistrictInfo != null)
 		{
 			m_bgImage.sprite = AssetUtility.GetSprite(configDataDistrictInfo.BackgroundPath);
 		}
-		m_leaderWrap.SetSkinedActor(_1, EFlatActorRootType.DelegateDispatch);
+		m_leaderWrap.SetSkinedActor(p2, EFlatActorRootType.DelegateDispatch);
 		for (int i = 1; i < m_actorWrapList.Count; i++)
 		{
-			if (i - 1 < _1.Count)
+			if (i - 1 < p3.Count)
 			{
-				int num = _1.get_Item(i - 1);
-				m_actorWrapList.get_Item(i).SetSkinedActor(num, EFlatActorRootType.DelegateDispatch);
+				int p4 = p3.get_Item(i - 1);
+				m_actorWrapList.get_Item(i).SetSkinedActor(p4, EFlatActorRootType.DelegateDispatch);
 				Singleton<TimerManager>.Instance.Start(m_actorStartTime[i], () =>
 				{
 					AudioPlayUtility.PlaySoundIndependently("UI_ShanHeZhi_CharacterSlideIn");
@@ -90,7 +90,7 @@ public class DelegateDispatchStartUIController : UIControllerBase
 				m_actorWrapList.get_Item(i).SetEmpty();
 			}
 		}
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, OnShowEnd);
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, OnShowEnd);
 		AudioPlayUtility.PlaySoundIndependently("UI_ShanHeZhi_PaiQianBegin");
 	}
 
@@ -102,7 +102,7 @@ public class DelegateDispatchStartUIController : UIControllerBase
 		}
 	}
 
-	private void OnShowEnd(bool _1)
+	private void OnShowEnd(bool p1)
 	{
 		if (actionOnEnd != null)
 		{

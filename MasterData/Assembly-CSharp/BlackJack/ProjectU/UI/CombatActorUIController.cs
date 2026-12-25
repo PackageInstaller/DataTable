@@ -272,64 +272,64 @@ public class CombatActorUIController : UIControllerBase
 		m_attackerSkillId = 0;
 	}
 
-	public void UpdateActorBasicInfo(BattleActorInfo _1, BattleActorInfo _1, BattleActorInfo _1, CooperateStateType _1)
+	public void UpdateActorBasicInfo(BattleActorInfo p1, BattleActorInfo p2, BattleActorInfo p3, CooperateStateType p4)
 	{
-		m_selfActorInfo = _1;
-		m_opponentActorInfo = _1;
-		m_helperActorInfo = _1;
-		m_headIcon.sprite = Singleton<LoaderManager>.Instance.GetResource(_1.CharacterShowInfo.Head) as Sprite;
-		m_name.text = _1.Name;
-		m_levelText.text = _1.Level.ToString();
-		string text;
-		if (CharacterUtil.IsURLCollectionChr(_1.CharacterId))
+		m_selfActorInfo = p1;
+		m_opponentActorInfo = p2;
+		m_helperActorInfo = p3;
+		m_headIcon.sprite = Singleton<LoaderManager>.Instance.GetResource(p1.CharacterShowInfo.Head) as Sprite;
+		m_name.text = p1.Name;
+		m_levelText.text = p1.Level.ToString();
+		string p5;
+		if (CharacterUtil.IsURLCollectionChr(p1.CharacterId))
 		{
-			text = "DianCang";
+			p5 = "DianCang";
 		}
-		else if (TeamUtility.IsHostTeamActorId(_1.ActorId))
+		else if (TeamUtility.IsHostTeamActorId(p1.ActorId))
 		{
-			text = "We";
+			p5 = "We";
 		}
 		else
 		{
-			text = (TeamUtility.IsFriendTeamActorId(_1.ActorId) ? "Friend" : "Enemy");
+			p5 = (TeamUtility.IsFriendTeamActorId(p1.ActorId) ? "Friend" : "Enemy");
 		}
-		m_typeGroup.SetToUIStateExtra(text);
-		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-		m_bloodBar.value = (float)_1.Hp * 1f / (float)_1.MaxHp;
-		UpdateHpValue(m_bloodBarBack, m_bloodText, _1.Hp, _1.MaxHp);
+		m_typeGroup.SetToUIStateExtra(p5);
+		ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
+		m_bloodBar.value = (float)p1.Hp * 1f / (float)p1.MaxHp;
+		UpdateHpValue(m_bloodBarBack, m_bloodText, p1.Hp, p1.MaxHp);
 		UpdateExtraHpBar();
-		if (_1._0024Rtb())
+		if (p1._0024zTb())
 		{
 			m_shieldBar.value = ((m_selfActorInfo.MaxShield == 0) ? 0f : ((float)m_selfActorInfo.Shield * 1f / (float)m_selfActorInfo.MaxShield));
 			m_shieldBar1.fillAmount = ((m_selfActorInfo.MaxShield == 0) ? 0f : ((float)m_selfActorInfo.Shield * 1f / (float)m_selfActorInfo.MaxShield));
 			m_shieldBar2.fillAmount = ((m_selfActorInfo.MaxShield == 0) ? 0f : ((float)m_selfActorInfo.Shield * 1f / (float)m_selfActorInfo.MaxShield));
-			UpdateHpValueWithImage(m_shieldBarBack, m_shieldText, _1.Shield, _1.MaxShield);
-			BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, _1.Shield, m_selfActorInfo.ShieldLifeTime);
+			UpdateHpValueWithImage(m_shieldBarBack, m_shieldText, p1.Shield, p1.MaxShield);
+			BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, p1.Shield, m_selfActorInfo.ShieldLifeTime);
 		}
-		m_shieldBar.SetActiveSafely(_1._0024Rtb());
+		m_shieldBar.SetActiveSafely(p1._0024zTb());
 		m_shiBar.SetActiveSafely(m_selfActorInfo.CareerType == CareerType.CareerType_Rider);
 		UpdateRiderShi(m_shiBar, m_shiPreviewBar, m_selfActorInfo.RiderShi, ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(m_selfActorInfo.CharacterId), 0f, 0.2f);
 		m_holdActorUIState.SetToUIStateExtra("None");
-		if (_1 != null)
+		if (p3 != null)
 		{
-			m_helperHeadIcon.sprite = Singleton<LoaderManager>.Instance.GetResource(_1.CharacterShowInfo.Head) as Sprite;
-			m_helperName.text = _1.Name;
-			m_helperLevelText.text = _1.Level.ToString();
-			UpdateHpValue(m_helperBloodBar, m_helperBloodText, _1.Hp, _1.MaxHp);
-			if (_1._0024Rtb())
+			m_helperHeadIcon.sprite = Singleton<LoaderManager>.Instance.GetResource(p3.CharacterShowInfo.Head) as Sprite;
+			m_helperName.text = p3.Name;
+			m_helperLevelText.text = p3.Level.ToString();
+			UpdateHpValue(m_helperBloodBar, m_helperBloodText, p3.Hp, p3.MaxHp);
+			if (p3._0024zTb())
 			{
-				m_helperShieldBar.SetActiveSafely(_1: true);
-				UpdateHpValue(m_helperShieldBar, m_helperShieldText, _1.Shield, _1.MaxShield);
-				BattleUtility.UpdateShieldLifeTime(m_helperShieldLifeTimeRoot, m_helperShieldLifeTime, _1.Shield, _1.ShieldLifeTime);
+				m_helperShieldBar.SetActiveSafely(p2: true);
+				UpdateHpValue(m_helperShieldBar, m_helperShieldText, p3.Shield, p3.MaxShield);
+				BattleUtility.UpdateShieldLifeTime(m_helperShieldLifeTimeRoot, m_helperShieldLifeTime, p3.Shield, p3.ShieldLifeTime);
 			}
 			else
 			{
-				m_helperShieldBar.SetActiveSafely(_1: false);
+				m_helperShieldBar.SetActiveSafely(p2: false);
 			}
-			m_helperShiBar.SetActiveSafely(_1.CareerType == CareerType.CareerType_Rider);
-			UpdateRiderShi(m_helperShiBar, m_helperShiPreviewBar, _1.RiderShi, ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(_1.CharacterId));
-			ActorSignCareerCtrl.SetInfo(_1.CharacterId, m_propertyXieLiDummy);
-			switch (_1)
+			m_helperShiBar.SetActiveSafely(p3.CareerType == CareerType.CareerType_Rider);
+			UpdateRiderShi(m_helperShiBar, m_helperShiPreviewBar, p3.RiderShi, ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(p3.CharacterId));
+			ActorSignCareerCtrl.SetInfo(p3.CharacterId, m_propertyXieLiDummy);
+			switch (p4)
 			{
 			case CooperateStateType.Guard:
 				m_cooperateState.SetToUIStateExtra("Guard");
@@ -338,280 +338,280 @@ public class CombatActorUIController : UIControllerBase
 				m_cooperateState.SetToUIStateExtra("Attack");
 				break;
 			default:
-				m_cooperateState.SetActiveSafely(_1: false);
+				m_cooperateState.SetActiveSafely(p2: false);
 				break;
 			}
 			m_helperUIState.SetToUIStateExtra("Show");
 		}
 		else
 		{
-			m_helperUIState.SetToUIStateExtra("Close", true);
+			m_helperUIState.SetToUIStateExtra("Close", p2: true);
 		}
 		m_totalDamageValue = 0;
-		m_damageUIState.SetActiveSafely(_1: false);
+		m_damageUIState.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateActorSkillPropNumBeforeCastSkill(BattleActorInfo _1, BattleActorInfo _1, int _1, bool _1)
+	public void UpdateActorSkillPropNumBeforeCastSkill(BattleActorInfo p1, BattleActorInfo p2, int p3, bool p4)
 	{
-		m_bloodTipRoot.SetActiveSafely(_1: false);
-		m_shieldTipRoot.SetActiveSafely(_1: false);
-		m_attackStageRoot.SetActiveSafely(_1: false);
-		m_attackerSkillId = _1;
-		ActorSkillBase actorSkillBase = _1.BattleActor._0024thC(_1);
-		ActorSkillBase normalSkill = _1.NormalSkill;
-		if (_1.ActorId == m_selfActorInfo.ActorId)
+		m_bloodTipRoot.SetActiveSafely(p2: false);
+		m_shieldTipRoot.SetActiveSafely(p2: false);
+		m_attackStageRoot.SetActiveSafely(p2: false);
+		m_attackerSkillId = p3;
+		ActorSkillBase actorSkillBase = p1.BattleActor._0024piC(p3);
+		ActorSkillBase normalSkill = p2.NormalSkill;
+		if (p1.ActorId == m_selfActorInfo.ActorId)
 		{
-			if (_1.NormalSkillId != _1)
+			if (p1.NormalSkillId != p3)
 			{
-				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p3);
 				if (configDataSkillInfo != null)
 				{
 					m_skillIcon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataSkillInfo.Icon);
 				}
-				m_skillIcon.SetActiveSafely(_1: true);
+				m_skillIcon.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_skillIcon.SetActiveSafely(_1: false);
+				m_skillIcon.SetActiveSafely(p2: false);
 			}
-			if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Physic))
+			if (actorSkillBase._0024vCA(SkillGroup.SkillGroup_Physic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)actorSkillBase._0024kdA(), _1);
+				m_attackDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PhysicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)actorSkillBase._0024pdA(), p4);
 			}
-			else if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Magic))
+			else if (actorSkillBase._0024vCA(SkillGroup.SkillGroup_Magic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)actorSkillBase._0024LdA(), _1);
+				m_attackDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MagicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)actorSkillBase._0024QdA(), p4);
 			}
 			if (normalSkill != null)
 			{
-				if (normalSkill._0024qCA(SkillGroup.SkillGroup_Magic))
+				if (normalSkill._0024vCA(SkillGroup.SkillGroup_Magic))
 				{
-					m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicDefendDesc);
-					m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, _1._0024Ptb(), _1);
+					m_armorDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MagicDefendDesc);
+					m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, p1._0024xTb(), p4);
 				}
-				else if (normalSkill._0024qCA(SkillGroup.SkillGroup_Physic))
+				else if (normalSkill._0024vCA(SkillGroup.SkillGroup_Physic))
 				{
-					m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicDefendDesc);
-					m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, _1._0024ptb(), _1);
+					m_armorDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PhysicDefendDesc);
+					m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, p1._0024WTb(), p4);
 				}
 			}
-			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(actorSkillBase, _1.BattleActor));
+			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(actorSkillBase, p2.BattleActor));
 			return;
 		}
-		m_skillIcon.SetActiveSafely(_1: false);
-		if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Physic))
+		m_skillIcon.SetActiveSafely(p2: false);
+		if (actorSkillBase._0024vCA(SkillGroup.SkillGroup_Physic))
 		{
-			m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicDefendDesc);
-			m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, _1._0024ptb(), _1);
+			m_armorDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PhysicDefendDesc);
+			m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, p2._0024WTb(), p4);
 		}
-		else if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Magic))
+		else if (actorSkillBase._0024vCA(SkillGroup.SkillGroup_Magic))
 		{
-			m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicDefendDesc);
-			m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, _1._0024Ptb(), _1);
+			m_armorDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MagicDefendDesc);
+			m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, p2._0024xTb(), p4);
 		}
 		if (normalSkill != null)
 		{
-			if (normalSkill._0024qCA(SkillGroup.SkillGroup_Magic))
+			if (normalSkill._0024vCA(SkillGroup.SkillGroup_Magic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)normalSkill._0024LdA(), _1);
+				m_attackDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MagicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)normalSkill._0024QdA(), p4);
 			}
-			else if (normalSkill._0024qCA(SkillGroup.SkillGroup_Physic))
+			else if (normalSkill._0024vCA(SkillGroup.SkillGroup_Physic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)normalSkill._0024kdA(), _1);
+				m_attackDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PhysicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)normalSkill._0024pdA(), p4);
 			}
-			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(normalSkill, _1.BattleActor));
+			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(normalSkill, p1.BattleActor));
 		}
 		else
 		{
-			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(_1.BattleActor, _1.BattleActor));
+			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(p2.BattleActor, p1.BattleActor));
 		}
 	}
 
-	public void UpdateActorPropNumBySnapshot(BattleActorInfo _1, BattleActorInfo _1, int _1, bool _1)
+	public void UpdateActorPropNumBySnapshot(BattleActorInfo p1, BattleActorInfo p2, int p3, bool p4)
 	{
 		if (m_propSnapshot == null)
 		{
-			UpdateActorSkillPropNumBeforeCastSkill(_1, _1, _1, _1);
+			UpdateActorSkillPropNumBeforeCastSkill(p1, p2, p3, p4);
 		}
 		else
 		{
-			if (_1 == null || _1 == null)
+			if (p1 == null || p2 == null)
 			{
 				return;
 			}
-			m_bloodTipRoot.SetActiveSafely(_1: false);
-			m_shieldTipRoot.SetActiveSafely(_1: false);
-			m_attackStageRoot.SetActiveSafely(_1: false);
-			ActorSkillBase actorSkillBase = _1.BattleActor._0024DHC(_1);
-			ActorSkillBase normalSkill = _1.NormalSkill;
+			m_bloodTipRoot.SetActiveSafely(p2: false);
+			m_shieldTipRoot.SetActiveSafely(p2: false);
+			m_attackStageRoot.SetActiveSafely(p2: false);
+			ActorSkillBase actorSkillBase = p1.BattleActor._0024ZiC(p3);
+			ActorSkillBase normalSkill = p2.NormalSkill;
 			if (actorSkillBase == null || normalSkill == null)
 			{
 				return;
 			}
-			if (_1.ActorId == m_selfActorInfo.ActorId)
+			if (p1.ActorId == m_selfActorInfo.ActorId)
 			{
-				if (_1.NormalSkillId != _1)
+				if (p1.NormalSkillId != p3)
 				{
-					ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+					ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p3);
 					if (configDataSkillInfo != null && !string.IsNullOrEmpty(configDataSkillInfo.Icon))
 					{
 						m_skillIcon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataSkillInfo.Icon);
-						m_skillIcon.SetActiveSafely(_1: true);
+						m_skillIcon.SetActiveSafely(p2: true);
 					}
 					else
 					{
-						m_skillIcon.SetActiveSafely(_1: false);
+						m_skillIcon.SetActiveSafely(p2: false);
 					}
 				}
 				else
 				{
-					m_skillIcon.SetActiveSafely(_1: false);
+					m_skillIcon.SetActiveSafely(p2: false);
 				}
-				ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot = m_propSnapshot.m_actorPropSnapshots.Find((ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot3) => battleActorPropSnapshot3.m_actorId == _1.ActorId);
+				ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot = m_propSnapshot.m_actorPropSnapshots.Find((ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot3) => battleActorPropSnapshot3.m_actorId == p1.ActorId);
 				if (battleActorPropSnapshot == null)
 				{
-					Debug.LogError("找不到属性快照信息 " + _1.Name);
+					Debug.LogError("找不到属性快照信息 " + p1.Name);
 					return;
 				}
-				if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Physic))
+				if (actorSkillBase._0024vCA(SkillGroup.SkillGroup_Physic))
 				{
-					m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicAttackDesc);
-					m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)battleActorPropSnapshot._0024nZA(PropertiesId.PropertiesId_Attack_F), _1);
+					m_attackDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PhysicAttackDesc);
+					m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)battleActorPropSnapshot._0024Rab(PropertiesId.PropertiesId_Attack_F), p4);
 				}
-				else if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Magic))
+				else if (actorSkillBase._0024vCA(SkillGroup.SkillGroup_Magic))
 				{
-					m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicAttackDesc);
-					m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)battleActorPropSnapshot._0024nZA(PropertiesId.PropertiesId_Spirit_F), _1);
+					m_attackDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MagicAttackDesc);
+					m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)battleActorPropSnapshot._0024Rab(PropertiesId.PropertiesId_Spirit_F), p4);
 				}
-				if (normalSkill._0024qCA(SkillGroup.SkillGroup_Magic))
+				if (normalSkill._0024vCA(SkillGroup.SkillGroup_Magic))
 				{
-					m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicDefendDesc);
-					m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, (int)(long)battleActorPropSnapshot._0024nZA(PropertiesId.PropertiesId_MagicDefend_F), _1);
+					m_armorDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MagicDefendDesc);
+					m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, (int)(long)battleActorPropSnapshot._0024Rab(PropertiesId.PropertiesId_MagicDefend_F), p4);
 				}
-				else if (normalSkill._0024qCA(SkillGroup.SkillGroup_Physic))
+				else if (normalSkill._0024vCA(SkillGroup.SkillGroup_Physic))
 				{
-					m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicDefendDesc);
-					m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, (int)(long)battleActorPropSnapshot._0024nZA(PropertiesId.PropertiesId_PhysicDefend_F), _1);
+					m_armorDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PhysicDefendDesc);
+					m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, (int)(long)battleActorPropSnapshot._0024Rab(PropertiesId.PropertiesId_PhysicDefend_F), p4);
 				}
-				m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(actorSkillBase, _1.BattleActor));
+				m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(actorSkillBase, p2.BattleActor));
 				return;
 			}
-			ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot2 = m_propSnapshot.m_actorPropSnapshots.Find((ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot3) => battleActorPropSnapshot3.m_actorId == _1.ActorId);
+			ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot2 = m_propSnapshot.m_actorPropSnapshots.Find((ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot3) => battleActorPropSnapshot3.m_actorId == p2.ActorId);
 			if (battleActorPropSnapshot2 == null)
 			{
-				Debug.LogError("找不到属性快照信息 " + _1.Name);
+				Debug.LogError("找不到属性快照信息 " + p2.Name);
 				return;
 			}
-			m_skillIcon.SetActiveSafely(_1: false);
-			if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Physic))
+			m_skillIcon.SetActiveSafely(p2: false);
+			if (actorSkillBase._0024vCA(SkillGroup.SkillGroup_Physic))
 			{
-				m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicDefendDesc);
-				m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, (int)(long)battleActorPropSnapshot2._0024nZA(PropertiesId.PropertiesId_PhysicDefend_F), _1);
+				m_armorDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PhysicDefendDesc);
+				m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, (int)(long)battleActorPropSnapshot2._0024Rab(PropertiesId.PropertiesId_PhysicDefend_F), p4);
 			}
-			else if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Magic))
+			else if (actorSkillBase._0024vCA(SkillGroup.SkillGroup_Magic))
 			{
-				m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicDefendDesc);
-				m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, (int)(long)battleActorPropSnapshot2._0024nZA(PropertiesId.PropertiesId_MagicDefend_F), _1);
+				m_armorDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MagicDefendDesc);
+				m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, (int)(long)battleActorPropSnapshot2._0024Rab(PropertiesId.PropertiesId_MagicDefend_F), p4);
 			}
-			if (normalSkill._0024qCA(SkillGroup.SkillGroup_Magic))
+			if (normalSkill._0024vCA(SkillGroup.SkillGroup_Magic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)battleActorPropSnapshot2._0024nZA(PropertiesId.PropertiesId_Spirit_F), _1);
+				m_attackDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MagicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)battleActorPropSnapshot2._0024Rab(PropertiesId.PropertiesId_Spirit_F), p4);
 			}
-			else if (normalSkill._0024qCA(SkillGroup.SkillGroup_Physic))
+			else if (normalSkill._0024vCA(SkillGroup.SkillGroup_Physic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)battleActorPropSnapshot2._0024nZA(PropertiesId.PropertiesId_Attack_F), _1);
+				m_attackDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PhysicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)battleActorPropSnapshot2._0024Rab(PropertiesId.PropertiesId_Attack_F), p4);
 			}
-			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(normalSkill, _1.BattleActor));
+			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(normalSkill, p1.BattleActor));
 		}
 	}
 
-	public void UpdateActorSnapshotProp(ActionProcessBattleActorPropSnapshot _1)
+	public void UpdateActorSnapshotProp(ActionProcessBattleActorPropSnapshot p1)
 	{
-		m_propSnapshot = _1;
+		m_propSnapshot = p1;
 	}
 
 	public void UpdateActorBlood()
 	{
-		m_bloodTipRoot.SetActiveSafely(_1: false);
-		m_shieldTipRoot.SetActiveSafely(_1: false);
+		m_bloodTipRoot.SetActiveSafely(p2: false);
+		m_shieldTipRoot.SetActiveSafely(p2: false);
 		UpdateHpValue(m_bloodBar, m_bloodText, m_selfActorInfo.Hp, m_selfActorInfo.MaxHp, 0f, 0.2f);
 		UpdateHpValue(m_bloodBarBack, null, m_selfActorInfo.Hp, m_selfActorInfo.MaxHp, 0.2f, 0.2f);
-		if (m_selfActorInfo._0024Rtb())
+		if (m_selfActorInfo._0024zTb())
 		{
 			UpdateHpValue(m_shieldBar, m_shieldText, m_selfActorInfo.Shield, m_selfActorInfo.MaxShield, 0f, 0.2f);
 			UpdateHpValueWithImage(m_shieldBar1, m_shieldText, m_selfActorInfo.Shield, m_selfActorInfo.MaxShield, 0f, 0.2f);
 			UpdateHpValueWithImage(m_shieldBar2, m_shieldText, m_selfActorInfo.Shield, m_selfActorInfo.MaxShield, 0f, 0.2f);
 			UpdateHpValueWithImage(m_shieldBarBack, null, m_selfActorInfo.Shield, m_selfActorInfo.MaxShield, 0.2f, 0.2f);
 		}
-		m_shieldBar.SetActiveSafely(m_selfActorInfo._0024Rtb());
+		m_shieldBar.SetActiveSafely(m_selfActorInfo._0024zTb());
 		m_shiBar.SetActiveSafely(m_selfActorInfo.CareerType == CareerType.CareerType_Rider);
 		UpdateRiderShi(m_shiBar, m_shiPreviewBar, m_selfActorInfo.RiderShi, ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(m_selfActorInfo.CharacterId), 0f, 0.2f);
 		UpdateExtraHpBar();
 	}
 
-	public void PreviewDamage(int _1, int _1, int _1, bool _1, bool _1, bool _1, bool _1, bool _1, bool _1)
+	public void PreviewDamage(int p1, int p2, int p3, bool p4, bool p5, bool p6, bool p7, bool p8, bool p9)
 	{
-		m_bloodTipRoot.SetActiveSafely(_1: false);
-		m_shieldTipRoot.SetActiveSafely(_1: false);
-		if (_1 == m_selfActorInfo.ActorId)
+		m_bloodTipRoot.SetActiveSafely(p2: false);
+		m_shieldTipRoot.SetActiveSafely(p2: false);
+		if (p1 == m_selfActorInfo.ActorId)
 		{
-			if (_1 | _1 | _1)
+			if (p5 | p7 | p8)
 			{
 				bool flag = true;
-				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatBattleUIFireTip);
-				if (_1)
+				string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CombatBattleUIFireTip);
+				if (p5)
 				{
-					text += $"<color=#DC661FFF>{ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatBattleUIDoubleHitTip)}</color>";
+					text += $"<color=#DC661FFF>{ConfigDataUtils._0024thb(StringTableId.StringTableId_CombatBattleUIDoubleHitTip)}</color>";
 					flag = false;
 				}
-				if (_1)
+				if (p7)
 				{
-					text += string.Format("{0}<color=#DC661FFF>{1}</color>", flag ? string.Empty : "、", ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatBattleUIChasingStrikeTip));
+					text += string.Format("{0}<color=#DC661FFF>{1}</color>", flag ? string.Empty : "、", ConfigDataUtils._0024thb(StringTableId.StringTableId_CombatBattleUIChasingStrikeTip));
 					flag = false;
 				}
-				if (_1)
+				if (p8)
 				{
-					text += string.Format("{0}<color=#DC661FFF>{1}</color>", flag ? string.Empty : "、", ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatBattleUIDodgeTip));
+					text += string.Format("{0}<color=#DC661FFF>{1}</color>", flag ? string.Empty : "、", ConfigDataUtils._0024thb(StringTableId.StringTableId_CombatBattleUIDodgeTip));
 				}
 				m_attackStageText.text = text;
-				m_attackStageRoot.SetActiveSafely(_1: true);
+				m_attackStageRoot.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_attackStageRoot.SetActiveSafely(_1: false);
+				m_attackStageRoot.SetActiveSafely(p2: false);
 			}
 		}
-		else if (_1 | _1)
+		else if (p4 | p9)
 		{
-			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatBattleUIFireTip);
+			string text2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_CombatBattleUIFireTip);
 			bool flag2 = true;
-			if (_1)
+			if (p4)
 			{
-				text2 += $"<color=#DC661FFF>{ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatBattleUIAttackFastTip)}</color>";
+				text2 += $"<color=#DC661FFF>{ConfigDataUtils._0024thb(StringTableId.StringTableId_CombatBattleUIAttackFastTip)}</color>";
 				flag2 = false;
 			}
-			if (_1)
+			if (p9)
 			{
-				text2 += string.Format("{0}<color=#DC661FFF>{1}</color>", flag2 ? string.Empty : "、", ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatBattleUIDodgeTip));
+				text2 += string.Format("{0}<color=#DC661FFF>{1}</color>", flag2 ? string.Empty : "、", ConfigDataUtils._0024thb(StringTableId.StringTableId_CombatBattleUIDodgeTip));
 			}
 			m_attackStageText.text = text2;
-			m_attackStageRoot.SetActiveSafely(_1: true);
+			m_attackStageRoot.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_attackStageRoot.SetActiveSafely(_1: false);
+			m_attackStageRoot.SetActiveSafely(p2: false);
 		}
-		int num = ((_1 == m_selfActorInfo.ActorId) ? _1 : _1);
+		int num = ((p1 == m_selfActorInfo.ActorId) ? p3 : p2);
 		if (num > 0)
 		{
-			m_shieldBar.SetActiveSafely(m_selfActorInfo._0024Rtb());
-			if (m_selfActorInfo._0024Rtb())
+			m_shieldBar.SetActiveSafely(m_selfActorInfo._0024zTb());
+			if (m_selfActorInfo._0024zTb())
 			{
 				if (m_selfActorInfo.Shield > num)
 				{
@@ -624,7 +624,7 @@ public class CombatActorUIController : UIControllerBase
 					TweenHpValue(m_shieldBar, null, num2, m_selfActorInfo.MaxShield);
 					UpdateHpValueWithImage(m_shieldBar1, null, num2, m_selfActorInfo.MaxShield);
 					UpdateHpValueWithImage(m_shieldBar2, null, num2, m_selfActorInfo.MaxShield);
-					m_shieldTipRoot.SetActiveSafely(_1: true);
+					m_shieldTipRoot.SetActiveSafely(p2: true);
 				}
 				else
 				{
@@ -638,7 +638,7 @@ public class CombatActorUIController : UIControllerBase
 					UpdateHpValueWithImage(m_shieldBar1, null, 0, m_selfActorInfo.MaxShield);
 					UpdateHpValueWithImage(m_shieldBar2, null, 0, m_selfActorInfo.MaxShield);
 					TweenHpValue(m_bloodBar, null, num3, m_selfActorInfo.MaxHp);
-					m_bloodTipRoot.SetActiveSafely(_1: true);
+					m_bloodTipRoot.SetActiveSafely(p2: true);
 				}
 			}
 			else
@@ -650,23 +650,23 @@ public class CombatActorUIController : UIControllerBase
 				}
 				m_bloodTipText.text = num4.ToString();
 				TweenHpValue(m_bloodBar, null, num4, m_selfActorInfo.MaxHp);
-				m_bloodTipRoot.SetActiveSafely(_1: true);
+				m_bloodTipRoot.SetActiveSafely(p2: true);
 			}
 		}
-		if (_1 != m_selfActorInfo.ActorId)
+		if (p1 != m_selfActorInfo.ActorId)
 		{
-			PreviewRiderShi(m_selfActorInfo, m_shiBar, m_shiPreviewBar, num, _1, _1, _1);
+			PreviewRiderShi(m_selfActorInfo, m_shiBar, m_shiPreviewBar, num, p5, p7, p9);
 		}
 	}
 
-	public void ShowDamage(ActionProcessOnHit _1, BattleActorInfo _1, int _1, Action _1)
+	public void ShowDamage(ActionProcessOnHit p1, BattleActorInfo p2, int p3, Action p4)
 	{
-		m_attackStageRoot.SetActiveSafely(_1: false);
-		m_bloodTipRoot.SetActiveSafely(_1: false);
-		m_shieldTipRoot.SetActiveSafely(_1: false);
-		if ((_1.m_damageInfo.m_damageFlag & 2) != 0)
+		m_attackStageRoot.SetActiveSafely(p2: false);
+		m_bloodTipRoot.SetActiveSafely(p2: false);
+		m_shieldTipRoot.SetActiveSafely(p2: false);
+		if ((p1.m_damageInfo.m_damageFlag & 2) != 0)
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_owner._0024QFC());
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.m_owner._0024mGC());
 			if (configDataCharacterInfo != null)
 			{
 				ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
@@ -676,37 +676,37 @@ public class CombatActorUIController : UIControllerBase
 				}
 			}
 			AudioPlayUtility.PlaySoundIndependently("EFT_CombatUI_Dodge");
-			if (m_selfActorInfo != null && _1.m_owner._0024AFC() == m_selfActorInfo.ActorId)
+			if (m_selfActorInfo != null && p1.m_owner._0024wgC() == m_selfActorInfo.ActorId)
 			{
-				m_onceActorUIState.SetToUIStateExtra("Dodge", _1: false, _1: true, delegate
+				m_onceActorUIState.SetToUIStateExtra("Dodge", p2: false, p3: true, (bool flag) =>
 				{
-					if (_1 != null)
+					if (p4 != null)
 					{
-						_1();
+						p4();
 					}
 				});
 			}
-			else if (m_helperActorInfo != null && _1.m_owner._0024AFC() == m_helperActorInfo.ActorId)
+			else if (m_helperActorInfo != null && p1.m_owner._0024wgC() == m_helperActorInfo.ActorId)
 			{
-				if (_1 != null)
+				if (p4 != null)
 				{
-					_1();
+					p4();
 				}
 			}
-			else if (_1 != null)
+			else if (p4 != null)
 			{
-				_1();
+				p4();
 			}
 			return;
 		}
-		if (m_selfActorInfo != null && _1.m_owner._0024AFC() == m_selfActorInfo.ActorId)
+		if (m_selfActorInfo != null && p1.m_owner._0024wgC() == m_selfActorInfo.ActorId)
 		{
 			UpdateHpValue(m_bloodBar, null, m_selfActorInfo.Hp, m_selfActorInfo.MaxHp, m_delayShowBloodChangeTime1);
 			UpdateHpValue(m_bloodBarBack, m_bloodText, m_selfActorInfo.Hp, m_selfActorInfo.MaxHp, m_delayShowBloodChangeTime2);
-			UpdateExtraHpBar(_1);
-			if (m_selfActorInfo._0024Rtb())
+			UpdateExtraHpBar(p1);
+			if (m_selfActorInfo._0024zTb())
 			{
-				m_shieldBar.SetActiveSafely(_1: true);
+				m_shieldBar.SetActiveSafely(p2: true);
 				m_shieldBar.value = ((m_selfActorInfo.MaxShield == 0) ? 0f : ((float)m_selfActorInfo.Shield * 1f / (float)m_selfActorInfo.MaxShield));
 				m_shieldBar1.fillAmount = ((m_selfActorInfo.MaxShield == 0) ? 0f : ((float)m_selfActorInfo.Shield * 1f / (float)m_selfActorInfo.MaxShield));
 				m_shieldBar2.fillAmount = ((m_selfActorInfo.MaxShield == 0) ? 0f : ((float)m_selfActorInfo.Shield * 1f / (float)m_selfActorInfo.MaxShield));
@@ -714,27 +714,27 @@ public class CombatActorUIController : UIControllerBase
 			}
 			else
 			{
-				m_shieldBar.SetActiveSafely(_1: false);
+				m_shieldBar.SetActiveSafely(p2: false);
 			}
 		}
-		else if (m_helperActorInfo != null && _1.m_owner._0024AFC() == m_helperActorInfo.ActorId)
+		else if (m_helperActorInfo != null && p1.m_owner._0024wgC() == m_helperActorInfo.ActorId)
 		{
 			UpdateHpValue(m_helperBloodBar, m_helperBloodText, m_helperActorInfo.Hp, m_helperActorInfo.MaxHp, m_delayShowBloodChangeTime1);
-			if (m_helperActorInfo._0024Rtb())
+			if (m_helperActorInfo._0024zTb())
 			{
-				m_helperShieldBar.SetActiveSafely(_1: true);
+				m_helperShieldBar.SetActiveSafely(p2: true);
 				UpdateHpValue(m_helperShieldBar, m_helperShieldText, m_helperActorInfo.Shield, m_helperActorInfo.MaxShield, m_delayShowBloodChangeTime2);
 			}
 			else
 			{
-				m_helperShieldBar.SetActiveSafely(_1: false);
+				m_helperShieldBar.SetActiveSafely(p2: false);
 			}
 		}
-		if (_1.m_damageInfo != null && (_1.m_damageInfo.m_srcActor == null || (_1.m_damageInfo.m_srcActor != null && m_selfActorInfo != null && m_selfActorInfo.ActorId == _1.m_damageInfo.m_srcActor._0024AFC())))
+		if (p1.m_damageInfo != null && (p1.m_damageInfo.m_srcActor == null || (p1.m_damageInfo.m_srcActor != null && m_selfActorInfo != null && m_selfActorInfo.ActorId == p1.m_damageInfo.m_srcActor._0024wgC())))
 		{
-			if (_1 != null)
+			if (p4 != null)
 			{
-				_1();
+				p4();
 			}
 			return;
 		}
@@ -744,49 +744,49 @@ public class CombatActorUIController : UIControllerBase
 			if (!string.IsNullOrEmpty(text))
 			{
 				string[] array = text.Split('|');
-				if (_1.m_damageInfo != null && _1.m_damageInfo.m_destActor != null && _1.m_damageInfo.m_destActor._0024AFC() == int.Parse(array[0]))
+				if (p1.m_damageInfo != null && p1.m_damageInfo.m_destActor != null && p1.m_damageInfo.m_destActor._0024wgC() == int.Parse(array[0]))
 				{
-					_1.m_damageInfo.m_showDamage = int.Parse(array[1]);
+					p1.m_damageInfo.m_showDamage = int.Parse(array[1]);
 					if (int.Parse(array[2]) > 0)
 					{
-						_1.m_damageInfo.m_damageFlag = 1;
+						p1.m_damageInfo.m_damageFlag = 1;
 					}
 				}
 				PlayerPrefs.SetString(text, string.Empty);
 				PlayerPrefs.Save();
 			}
 		}
-		m_totalDamageValue += _1.m_damageInfo.m_showDamage;
+		m_totalDamageValue += p1.m_damageInfo.m_showDamage;
 		m_damageText.text = m_totalDamageValue.ToString();
 		m_damageText1.SetTextSafely(m_totalDamageValue);
-		m_damageUIState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_damageUIState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p4 != null)
 			{
-				_1();
+				p4();
 			}
 		});
-		SetDamageTxtStateName(_1.m_damageInfo);
-		if ((_1.m_damageInfo.m_damageFlag & 1) != 0)
+		SetDamageTxtStateName(p1.m_damageInfo);
+		if ((p1.m_damageInfo.m_damageFlag & 1) != 0)
 		{
 			m_criticalState.SetToUIStateExtra("Show");
 		}
 		else
 		{
-			m_criticalState.SetActiveSafely(_1: false);
+			m_criticalState.SetActiveSafely(p2: false);
 		}
 		int num = 0;
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p3);
 		if (configDataSkillInfo != null)
 		{
 			num = configDataSkillInfo.QuickFightAttkEffect;
 		}
-		if (num == 0 && _1 != null && _1.CharacterShowInfo != null)
+		if (num == 0 && p2 != null && p2.CharacterShowInfo != null)
 		{
-			num = _1.CharacterShowInfo.QuickFightAttkEffect;
+			num = p2.CharacterShowInfo.QuickFightAttkEffect;
 		}
 		DeSpawnDamageEffect();
-		m_damageEffect = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+		m_damageEffect = Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 		{
 			EfxId = num,
 			Offset = Vector3.zero,
@@ -799,39 +799,39 @@ public class CombatActorUIController : UIControllerBase
 		}
 	}
 
-	public void ShowRiderShiChange(ActionProcessRiderShiChange _1, Action _1)
+	public void ShowRiderShiChange(ActionProcessRiderShiChange p1, Action p2)
 	{
-		if (m_selfActorInfo != null && _1.m_actorId == m_selfActorInfo.ActorId)
+		if (m_selfActorInfo != null && p1.m_actorId == m_selfActorInfo.ActorId)
 		{
 			UpdateRiderShi(m_shiBar, m_shiPreviewBar, m_selfActorInfo.RiderShi, ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(m_selfActorInfo.CharacterId), m_delayShowBloodChangeTime1);
 		}
-		else if (m_helperActorInfo != null && _1.m_actorId == m_helperActorInfo.ActorId)
+		else if (m_helperActorInfo != null && p1.m_actorId == m_helperActorInfo.ActorId)
 		{
 			UpdateRiderShi(m_helperShiBar, m_helperShiPreviewBar, m_helperActorInfo.RiderShi, ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(m_helperActorInfo.CharacterId), m_delayShowBloodChangeTime1);
 		}
-		_1?.Invoke();
+		p2?.Invoke();
 	}
 
-	public void CooperateGuardAnnounce(BattleActorInfo _1)
+	public void CooperateGuardAnnounce(BattleActorInfo p1)
 	{
-		m_helperActorInfo = _1;
+		m_helperActorInfo = p1;
 		m_helperUIState.SetToUIStateExtra("Close");
 		UpdateActorBasicInfo(m_helperActorInfo, m_opponentActorInfo, null, CooperateStateType.None);
 		UpdateGuardActorDetailInfo(m_opponentActorInfo, m_selfActorInfo, m_attackerSkillId);
 	}
 
-	private void SetDamageTxtStateName(DamageInfo _1)
+	private void SetDamageTxtStateName(DamageInfo p1)
 	{
 		m_damageText.fontSize = m_defaultFontSize;
-		_ = _1.m_damageFlag;
+		_ = p1.m_damageFlag;
 		if (BattleStaticVar.battleType != BattleType.BattleType_CTriditionalStyle)
 		{
-			m_damageTextState.SetToUIStateExtra("1Crit", true);
+			m_damageTextState.SetToUIStateExtra("1Crit", p2: true);
 			return;
 		}
 		if (m_damageSteps == null)
 		{
-			string[] array = ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_DamageHurtValue).Split('|');
+			string[] array = ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_DamageHurtValue).Split('|');
 			m_damageSteps = new List<int>();
 			string[] array2 = array;
 			foreach (string s in array2)
@@ -844,12 +844,12 @@ public class CombatActorUIController : UIControllerBase
 			m_fontMultiples = new List<float>(5) { 1.1f, 1.3f, 1.5f, 1.7f, 2f };
 		}
 		string arg = string.Empty;
-		if ((_1.m_damageFlag & 1) != 0)
+		if ((p1.m_damageFlag & 1) != 0)
 		{
 			arg = "Crit";
 		}
 		int count = m_damageSteps.Count;
-		int num = Math.Abs(_1.m_showDamage);
+		int num = Math.Abs(p1.m_showDamage);
 		int j;
 		for (j = 0; j < count && j < 4 && num >= m_damageSteps.get_Item(j); j++)
 		{
@@ -857,215 +857,215 @@ public class CombatActorUIController : UIControllerBase
 		int fontSize = (int)((float)m_defaultFontSize * m_fontMultiples.get_Item(j));
 		m_damageText.fontSize = fontSize;
 		m_damageText1.fontSize = fontSize;
-		string text = $"{j + 1}{arg}";
-		m_damageTextState.SetToUIStateExtra(text, true);
+		string p2 = $"{j + 1}{arg}";
+		m_damageTextState.SetToUIStateExtra(p2, p2: true);
 	}
 
-	private void UpdateGuardActorDetailInfo(BattleActorInfo _1, BattleActorInfo _1, int _1)
+	private void UpdateGuardActorDetailInfo(BattleActorInfo p1, BattleActorInfo p2, int p3)
 	{
-		m_bloodTipRoot.SetActiveSafely(_1: false);
-		m_shieldTipRoot.SetActiveSafely(_1: false);
-		m_attackStageRoot.SetActiveSafely(_1: false);
-		m_attackerSkillId = _1;
-		if (_1 == null || _1 == null)
+		m_bloodTipRoot.SetActiveSafely(p2: false);
+		m_shieldTipRoot.SetActiveSafely(p2: false);
+		m_attackStageRoot.SetActiveSafely(p2: false);
+		m_attackerSkillId = p3;
+		if (p1 == null || p2 == null)
 		{
 			return;
 		}
-		ActorSkillBase actorSkillBase = _1._0024PTb(_1);
+		ActorSkillBase actorSkillBase = p1._0024xub(p3);
 		if (actorSkillBase == null)
 		{
-			actorSkillBase = _1._0024qTb(_1);
+			actorSkillBase = p1._0024Xub(p3);
 		}
 		if (actorSkillBase == null)
 		{
 			return;
 		}
-		ActorSkillBase normalSkill = _1.NormalSkill;
-		if (_1.ActorId == m_selfActorInfo.ActorId)
+		ActorSkillBase normalSkill = p2.NormalSkill;
+		if (p1.ActorId == m_selfActorInfo.ActorId)
 		{
-			if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Physic))
+			if (actorSkillBase._0024vCA(SkillGroup.SkillGroup_Physic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)actorSkillBase._0024kdA());
+				m_attackDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PhysicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)actorSkillBase._0024pdA());
 			}
-			else if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Magic))
+			else if (actorSkillBase._0024vCA(SkillGroup.SkillGroup_Magic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)actorSkillBase._0024LdA());
+				m_attackDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MagicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)actorSkillBase._0024QdA());
 			}
 			if (normalSkill != null)
 			{
-				if (normalSkill._0024qCA(SkillGroup.SkillGroup_Magic))
+				if (normalSkill._0024vCA(SkillGroup.SkillGroup_Magic))
 				{
-					m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicDefendDesc);
-					m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, _1._0024Ptb());
+					m_armorDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MagicDefendDesc);
+					m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, p1._0024xTb());
 				}
-				else if (normalSkill._0024qCA(SkillGroup.SkillGroup_Physic))
+				else if (normalSkill._0024vCA(SkillGroup.SkillGroup_Physic))
 				{
-					m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicDefendDesc);
-					m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, _1._0024ptb());
+					m_armorDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PhysicDefendDesc);
+					m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, p1._0024WTb());
 				}
 			}
-			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(actorSkillBase, _1.BattleActor));
+			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(actorSkillBase, p2.BattleActor));
 			return;
 		}
-		m_skillIcon.SetActiveSafely(_1: false);
-		if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Physic))
+		m_skillIcon.SetActiveSafely(p2: false);
+		if (actorSkillBase._0024vCA(SkillGroup.SkillGroup_Physic))
 		{
-			m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicDefendDesc);
-			m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, _1.PhysicDefendValue);
+			m_armorDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PhysicDefendDesc);
+			m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, p2.PhysicDefendValue);
 		}
-		else if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Magic))
+		else if (actorSkillBase._0024vCA(SkillGroup.SkillGroup_Magic))
 		{
-			m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicDefendDesc);
-			m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, _1.MagicDefendValue);
+			m_armorDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MagicDefendDesc);
+			m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, p2.MagicDefendValue);
 		}
 		if (normalSkill != null)
 		{
-			if (normalSkill._0024qCA(SkillGroup.SkillGroup_Magic))
+			if (normalSkill._0024vCA(SkillGroup.SkillGroup_Magic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, _1.MagicAttackValue);
+				m_attackDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_MagicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, p2.MagicAttackValue);
 			}
-			else if (normalSkill._0024qCA(SkillGroup.SkillGroup_Physic))
+			else if (normalSkill._0024vCA(SkillGroup.SkillGroup_Physic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, _1.PhysicAttackValue);
+				m_attackDesc.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PhysicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, p2.PhysicAttackValue);
 			}
-			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(normalSkill, _1.BattleActor));
+			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(normalSkill, p1.BattleActor));
 		}
 	}
 
-	public void CooperateAnnounce(ActionProcessCooperateProcess _1, CooperateType _1, Action _1)
+	public void CooperateAnnounce(ActionProcessCooperateProcess p1, CooperateType p2, Action p3)
 	{
-		if (m_helperActorInfo == null || _1.m_owner._0024AFC() != m_helperActorInfo.ActorId)
+		if (m_helperActorInfo == null || p1.m_owner._0024wgC() != m_helperActorInfo.ActorId)
 		{
 			return;
 		}
-		int skillId = _1.m_skillId;
+		int skillId = p1.m_skillId;
 		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(skillId);
 		if (configDataSkillInfo != null)
 		{
 			m_helperSkillAnnounceIcon.sprite = Singleton<LoaderManager>.Instance.GetResource(configDataSkillInfo.Icon) as Sprite;
-			m_helperSkillAnnounceText.text = ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey);
+			m_helperSkillAnnounceText.text = ConfigDataUtils._0024Shb(configDataSkillInfo.NameStrKey);
 		}
-		else if (_1 != null)
+		else if (p3 != null)
 		{
-			_1();
+			p3();
 		}
-		switch (_1)
+		switch (p2)
 		{
 		case CooperateType.CooperateType_ChangeSign:
-			m_helperUIState.SetToUIStateExtra("Show", true);
-			m_helperSkillAnnounceUIState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+			m_helperUIState.SetToUIStateExtra("Show", p2: true);
+			m_helperSkillAnnounceUIState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 			{
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
 			});
 			break;
 		case CooperateType.CooperateType_AddBuff:
-			m_helperUIState.SetToUIStateExtra("Show", true);
-			m_helperSkillAnnounceUIState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+			m_helperUIState.SetToUIStateExtra("Show", p2: true);
+			m_helperSkillAnnounceUIState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 			{
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
 			});
 			break;
 		case CooperateType.CooperateType_Debuff:
-			m_helperUIState.SetToUIStateExtra("Show", true);
-			m_helperSkillAnnounceUIState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+			m_helperUIState.SetToUIStateExtra("Show", p2: true);
+			m_helperSkillAnnounceUIState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 			{
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
 			});
 			break;
 		default:
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 			break;
 		}
 	}
 
-	public void TriggerBuffAnnounce(int _1)
+	public void TriggerBuffAnnounce(int p1)
 	{
-		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1);
+		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p1);
 		if (configDataActorBufInfo != null && !string.IsNullOrEmpty(configDataActorBufInfo.Icon))
 		{
-			m_damageUIState.SetActiveSafely(_1: false);
+			m_damageUIState.SetActiveSafely(p2: false);
 			switch (configDataActorBufInfo.TriggerBehaviorType)
 			{
 			case TriggerBehaviorType.TriggerBehaviorType_Skill:
 				m_skillAnnounceIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataActorBufInfo.Icon);
 				m_skillTypeUIState.SetToUIStateExtra("Skill");
 				m_skillAnnounceUIState.SetToUIStateExtra("Show");
-				m_skillAnnounceText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
+				m_skillAnnounceText.text = ConfigDataUtils._0024Shb(configDataActorBufInfo.NameDescStrKey);
 				break;
 			case TriggerBehaviorType.TriggerBehaviorType_Talent:
 				m_skillAnnounceTalentIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataActorBufInfo.Icon);
 				m_skillTypeUIState.SetToUIStateExtra("Gift");
 				m_skillAnnounceUIState.SetToUIStateExtra("Show");
-				m_skillAnnounceText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
+				m_skillAnnounceText.text = ConfigDataUtils._0024Shb(configDataActorBufInfo.NameDescStrKey);
 				break;
 			case TriggerBehaviorType.TriggerBehaviorType_Soul:
 				m_skillAnnounceSoulIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataActorBufInfo.Icon);
 				m_skillTypeUIState.SetToUIStateExtra("Soul");
 				m_skillAnnounceUIState.SetToUIStateExtra("Show");
-				m_skillAnnounceText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
+				m_skillAnnounceText.text = ConfigDataUtils._0024Shb(configDataActorBufInfo.NameDescStrKey);
 				break;
 			case TriggerBehaviorType.TriggerBehaviorType_Trinket:
 				m_skillAnnounceIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataActorBufInfo.Icon);
 				m_skillTypeUIState.SetToUIStateExtra("Equip");
 				m_skillAnnounceUIState.SetToUIStateExtra("Show");
-				m_skillAnnounceText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
+				m_skillAnnounceText.text = ConfigDataUtils._0024Shb(configDataActorBufInfo.NameDescStrKey);
 				break;
 			}
 		}
 	}
 
-	public void TriggerSkillAnnounce(int _1, BattleActorBase _1)
+	public void TriggerSkillAnnounce(int p1, BattleActorBase p2)
 	{
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
 		if (configDataSkillInfo != null)
 		{
 			m_skillAnnounceUIState.SetToUIStateExtra("Show");
-			m_skillAnnounceIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(_1, configDataSkillInfo.Icon));
-			m_skillAnnounceText.text = ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey);
+			m_skillAnnounceIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(p2, configDataSkillInfo.Icon));
+			m_skillAnnounceText.text = ConfigDataUtils._0024Shb(configDataSkillInfo.NameStrKey);
 		}
 	}
 
-	public bool CheckSelfOrHelpActor(int _1)
+	public bool CheckSelfOrHelpActor(int p1)
 	{
-		if (m_selfActorInfo == null || _1 != m_selfActorInfo.ActorId)
+		if (m_selfActorInfo == null || p1 != m_selfActorInfo.ActorId)
 		{
 			if (m_helperActorInfo != null)
 			{
-				return _1 == m_helperActorInfo.ActorId;
+				return p1 == m_helperActorInfo.ActorId;
 			}
 			return false;
 		}
 		return true;
 	}
 
-	public bool CheckSelfActor(int _1)
+	public bool CheckSelfActor(int p1)
 	{
 		if (m_selfActorInfo != null)
 		{
-			return _1 == m_selfActorInfo.ActorId;
+			return p1 == m_selfActorInfo.ActorId;
 		}
 		return false;
 	}
 
-	public void AttachBuff(int _1)
+	public void AttachBuff(int p1)
 	{
-		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1);
+		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p1);
 		if (CheckBufState(configDataActorBufInfo, FightLogicFlag.FightLogicFlag_Stun))
 		{
 			m_holdActorUIState.SetToUIStateExtra("Stun");
@@ -1079,184 +1079,184 @@ public class CombatActorUIController : UIControllerBase
 	public void HideHelperActorUI()
 	{
 		m_helperActorInfo = null;
-		m_helperUIState.SetToUIStateExtra("Close", true, false);
+		m_helperUIState.SetToUIStateExtra("Close", p2: true, p3: false);
 	}
 
-	private void PreviewRiderShi(BattleActorInfo _1, Slider _1, Slider _1, int _1, bool _1, bool _1, bool _1)
+	private void PreviewRiderShi(BattleActorInfo p1, Slider p2, Slider p3, int p4, bool p5, bool p6, bool p7)
 	{
-		if (_1.CareerType != CareerType.CareerType_Rider)
+		if (p1.CareerType != CareerType.CareerType_Rider)
 		{
 			return;
 		}
-		List<ConfigDataActorBufInfo> list = _1._0024fTb(FightLogicFlag.FightLogicFlag_ImmuneRemoveShiOnHit);
-		if (((_1 <= 0) | _1) || (list != null && list.Count > 0))
+		List<ConfigDataActorBufInfo> list = p1._0024Mub(FightLogicFlag.FightLogicFlag_ImmuneRemoveShiOnHit);
+		if (((p4 <= 0) | p7) || (list != null && list.Count > 0))
 		{
-			_1.SetActiveSafely(_1: false);
+			p3.SetActiveSafely(p2: false);
 			return;
 		}
 		int num = 1;
-		if (_1)
+		if (p5)
 		{
 			num++;
 		}
-		if (_1)
+		if (p6)
 		{
 			num++;
 		}
-		_1.SetActiveSafely(_1: true);
-		_1.value = _1.value;
-		float endValue = (float)Mathf.Max(0, _1.RiderShi - num) * 1f / (float)ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(_1.CharacterId);
-		_1.DOValue(endValue, 0.2f).SetEase(Ease.OutBounce);
+		p3.SetActiveSafely(p2: true);
+		p3.value = p2.value;
+		float endValue = (float)Mathf.Max(0, p1.RiderShi - num) * 1f / (float)ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(p1.CharacterId);
+		p2.DOValue(endValue, 0.2f).SetEase(Ease.OutBounce);
 	}
 
-	private void UpdateRiderShi(Slider _1, Slider _1, int _1, int _1, float _1 = 0f, float _1 = 0f)
+	private void UpdateRiderShi(Slider p1, Slider p2, int p3, int p4, float p5 = 0f, float p6 = 0f)
 	{
-		if (!_1.gameObject.activeSelf)
+		if (!p1.gameObject.activeSelf)
 		{
 			return;
 		}
-		_1.SetActiveSafely(_1: false);
-		if (_1 > 0f)
+		p2.SetActiveSafely(p2: false);
+		if (p5 > 0f)
 		{
-			Singleton<TimerManager>.Instance.Start(_1, () =>
+			Singleton<TimerManager>.Instance.Start(p5, () =>
 			{
-				DOTween.Kill(_1);
-				if (_1 > 0f)
+				DOTween.Kill(p1);
+				if (p6 > 0f)
 				{
-					_1.DOValue((_1 == 0) ? 0f : ((float)_1 * 1f / (float)_1), _1).SetEase(Ease.OutSine);
+					p1.DOValue((p4 == 0) ? 0f : ((float)p3 * 1f / (float)p4), p6).SetEase(Ease.OutSine);
 				}
 				else
 				{
-					_1.value = (float)_1 * 1f / (float)_1;
+					p1.value = (float)p3 * 1f / (float)p4;
 				}
 			});
 		}
 		else
 		{
-			DOTween.Kill(_1);
-			if (_1 > 0f)
+			DOTween.Kill(p1);
+			if (p6 > 0f)
 			{
-				_1.DOValue((_1 == 0) ? 0f : ((float)_1 * 1f / (float)_1), _1).SetEase(Ease.OutSine);
+				p1.DOValue((p4 == 0) ? 0f : ((float)p3 * 1f / (float)p4), p6).SetEase(Ease.OutSine);
 			}
 			else
 			{
-				_1.value = (float)_1 * 1f / (float)_1;
+				p1.value = (float)p3 * 1f / (float)p4;
 			}
 		}
 	}
 
-	private void UpdateHpValue(Slider _1, Text _1, int _1, int _1, float _1 = 0f, float _1 = 0f)
+	private void UpdateHpValue(Slider p1, Text p2, int p3, int p4, float p5 = 0f, float p6 = 0f)
 	{
-		if (_1 > 0f)
+		if (p5 > 0f)
 		{
-			Singleton<TimerManager>.Instance.Start(_1, () =>
+			Singleton<TimerManager>.Instance.Start(p5, () =>
 			{
-				if (_1 > 0f)
+				if (p6 > 0f)
 				{
-					_1.DOValue((_1 == 0) ? 0f : ((float)_1 * 1f / (float)_1), _1).SetEase(Ease.OutSine);
+					p1.DOValue((p4 == 0) ? 0f : ((float)p3 * 1f / (float)p4), p6).SetEase(Ease.OutSine);
 				}
 				else
 				{
-					_1.value = ((_1 == 0) ? 0f : ((float)_1 * 1f / (float)_1));
+					p1.value = ((p4 == 0) ? 0f : ((float)p3 * 1f / (float)p4));
 				}
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1.text = $"{_1}";
+					p2.text = $"{p3}";
 				}
 			});
 		}
 		else
 		{
-			if (_1 > 0f)
+			if (p6 > 0f)
 			{
-				_1.DOValue((_1 == 0) ? 0f : ((float)_1 * 1f / (float)_1), _1).SetEase(Ease.OutSine);
+				p1.DOValue((p4 == 0) ? 0f : ((float)p3 * 1f / (float)p4), p6).SetEase(Ease.OutSine);
 			}
 			else
 			{
-				_1.value = ((_1 == 0) ? 0f : ((float)_1 * 1f / (float)_1));
+				p1.value = ((p4 == 0) ? 0f : ((float)p3 * 1f / (float)p4));
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1.text = $"{_1}";
+				p2.text = $"{p3}";
 			}
 		}
 	}
 
-	private void UpdateHpValueWithImage(Image _1, Text _1, int _1, int _1, float _1 = 0f, float _1 = 0f)
+	private void UpdateHpValueWithImage(Image p1, Text p2, int p3, int p4, float p5 = 0f, float p6 = 0f)
 	{
-		if (_1 > 0f)
+		if (p5 > 0f)
 		{
-			Singleton<TimerManager>.Instance.Start(_1, () =>
+			Singleton<TimerManager>.Instance.Start(p5, () =>
 			{
-				if (_1 > 0f)
+				if (p6 > 0f)
 				{
-					_1.DOFillAmount((_1 == 0) ? 0f : ((float)_1 * 1f / (float)_1), _1).SetEase(Ease.OutSine);
+					p1.DOFillAmount((p4 == 0) ? 0f : ((float)p3 * 1f / (float)p4), p6).SetEase(Ease.OutSine);
 				}
 				else
 				{
-					_1.fillAmount = ((_1 == 0) ? 0f : ((float)_1 * 1f / (float)_1));
+					p1.fillAmount = ((p4 == 0) ? 0f : ((float)p3 * 1f / (float)p4));
 				}
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1.text = $"{_1}";
+					p2.text = $"{p3}";
 				}
 			});
 		}
 		else
 		{
-			if (_1 > 0f)
+			if (p6 > 0f)
 			{
-				_1.DOFillAmount((_1 == 0) ? 0f : ((float)_1 * 1f / (float)_1), _1).SetEase(Ease.OutSine);
+				p1.DOFillAmount((p4 == 0) ? 0f : ((float)p3 * 1f / (float)p4), p6).SetEase(Ease.OutSine);
 			}
 			else
 			{
-				_1.fillAmount = ((_1 == 0) ? 0f : ((float)_1 * 1f / (float)_1));
+				p1.fillAmount = ((p4 == 0) ? 0f : ((float)p3 * 1f / (float)p4));
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1.text = $"{_1}";
+				p2.text = $"{p3}";
 			}
 		}
 	}
 
-	private void TweenHpValue(Slider _1, Text _1, int _1, int _1)
+	private void TweenHpValue(Slider p1, Text p2, int p3, int p4)
 	{
-		_1.DOValue((float)_1 * 1f / (float)_1, 0.2f).SetEase(Ease.OutBounce);
-		if (_1 != null)
+		p1.DOValue((float)p3 * 1f / (float)p4, 0.2f).SetEase(Ease.OutBounce);
+		if (p2 != null)
 		{
-			_1.text = $"{_1}";
+			p2.text = $"{p3}";
 		}
 	}
 
-	private string GetPropertyFormatString(ref int _1, int _1, bool _1 = false)
+	private string GetPropertyFormatString(ref int p1, int p2, bool p3 = false)
 	{
 		string result;
-		if (_1 == _1 || !_1)
+		if (p2 == p1 || !p3)
 		{
-			result = _1.ToString();
+			result = p2.ToString();
 		}
 		else
 		{
 			string text = "<color=#ff0000>{0}</color>";
 			string text2 = "<color=#00ff00>{0}</color>";
-			result = string.Format((_1 > _1) ? text2 : text, _1);
+			result = string.Format((p2 > p1) ? text2 : text, p2);
 		}
-		_1 = _1;
+		p1 = p2;
 		return result;
 	}
 
-	private string PropertyCompareFunc(ActorSkillBase _1, BattleActorChar _1)
+	private string PropertyCompareFunc(ActorSkillBase p1, BattleActorChar p2)
 	{
-		ActorSign? actorSign = null;
+		ActorSign? p3 = null;
 		if (m_propSnapshot != null && m_propSnapshot.m_actorPropSnapshots != null)
 		{
-			ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot = m_propSnapshot.m_actorPropSnapshots.Find((ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot2) => battleActorPropSnapshot2.m_actorId == _1._0024AFC());
+			ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot = m_propSnapshot.m_actorPropSnapshots.Find((ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot2) => battleActorPropSnapshot2.m_actorId == p2._0024wgC());
 			if (battleActorPropSnapshot != null)
 			{
-				actorSign = battleActorPropSnapshot.m_actorSign;
+				p3 = battleActorPropSnapshot.m_actorSign;
 			}
 		}
-		int num = BattleHelper._0024fUb(_1, _1, actorSign);
+		int num = BattleHelper._0024Mvb(p1, p2, p3);
 		if (num > 0)
 		{
 			return "Advantage";
@@ -1268,9 +1268,9 @@ public class CombatActorUIController : UIControllerBase
 		return "None";
 	}
 
-	private string PropertyCompareFunc(BattleActorChar _1, BattleActorChar _1)
+	private string PropertyCompareFunc(BattleActorChar p1, BattleActorChar p2)
 	{
-		int num = BattleHelper._0024EUb(_1._0024cFC(), _1._0024cFC());
+		int num = BattleHelper._0024mvb(p1._0024XgC(), p2._0024XgC());
 		if (num > 0)
 		{
 			return "Advantage";
@@ -1282,21 +1282,21 @@ public class CombatActorUIController : UIControllerBase
 		return "None";
 	}
 
-	private bool CheckBufState(ConfigDataActorBufInfo _1, FightLogicFlag _1)
+	private bool CheckBufState(ConfigDataActorBufInfo p1, FightLogicFlag p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1.HasFightLogicFlag(_1))
+		if (p1.HasFightLogicFlag(p2))
 		{
 			return true;
 		}
-		if (_1.FuncType == BufFuncType.BufFuncType_Pack)
+		if (p1.FuncType == BufFuncType.BufFuncType_Pack)
 		{
-			foreach (int funcParam in _1.FuncParams)
+			foreach (int funcParam in p1.FuncParams)
 			{
-				if (CheckBufState(ConfigDataLoader.Instance.GetConfigDataActorBufInfo(funcParam), _1))
+				if (CheckBufState(ConfigDataLoader.Instance.GetConfigDataActorBufInfo(funcParam), p2))
 				{
 					return true;
 				}
@@ -1309,12 +1309,12 @@ public class CombatActorUIController : UIControllerBase
 	{
 		if (m_damageEffect != null)
 		{
-			Singleton<ParticleManager>.Instance._0024COb(m_damageEffect);
+			Singleton<ParticleManager>.Instance._0024Ipb(m_damageEffect);
 			m_damageEffect = null;
 		}
 	}
 
-	private void UpdateExtraHpBar(ActionProcessOnHit _1 = null)
+	private void UpdateExtraHpBar(ActionProcessOnHit p1 = null)
 	{
 		bool flag = false;
 		if (m_HpBarMgr == null)
@@ -1329,26 +1329,26 @@ public class CombatActorUIController : UIControllerBase
 		if (flag)
 		{
 			int extraHpBarCurIndex = m_selfActorInfo.ExtraHpBarCurIndex;
-			int num = -1;
-			if (_1 != null && _1.m_damageInfo != null)
+			int p2 = -1;
+			if (p1 != null && p1.m_damageInfo != null)
 			{
-				DamageInfo damageInfo = _1.m_damageInfo;
+				DamageInfo damageInfo = p1.m_damageInfo;
 				extraHpBarCurIndex = damageInfo.m_extraHpBarCurIndex;
 				if (m_selfActorInfo.Hp - damageInfo.m_damage <= 0)
 				{
-					num = damageInfo.m_extraHpBarCurIndex;
+					p2 = damageInfo.m_extraHpBarCurIndex;
 				}
 			}
-			m_HpBarMgr.UpdateBloodInfo(m_selfActorInfo, num, extraHpBarCurIndex);
+			m_HpBarMgr.UpdateBloodInfo(m_selfActorInfo, p2, extraHpBarCurIndex);
 		}
 		else
 		{
-			uint num2 = Convert.ToUInt32("65E2A2", 16);
-			m_bloodFill.color = UIUtility.HexToColor(num2);
-			num2 = Convert.ToUInt32("892A2A", 16);
-			m_backColor.from = UIUtility.HexToColor(num2);
-			num2 = Convert.ToUInt32("FFB5B5", 16);
-			m_backColor.to = UIUtility.HexToColor(num2);
+			uint p3 = Convert.ToUInt32("65E2A2", 16);
+			m_bloodFill.color = UIUtility.HexToColor(p3);
+			p3 = Convert.ToUInt32("892A2A", 16);
+			m_backColor.from = UIUtility.HexToColor(p3);
+			p3 = Convert.ToUInt32("FFB5B5", 16);
+			m_backColor.to = UIUtility.HexToColor(p3);
 		}
 		m_bloodItemParent.SetActiveSafely(flag);
 		m_nextBloodFill.SetActiveSafely(flag);

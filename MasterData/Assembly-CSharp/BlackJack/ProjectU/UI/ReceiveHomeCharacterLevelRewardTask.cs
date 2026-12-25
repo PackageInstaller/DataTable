@@ -11,9 +11,9 @@ public sealed class ReceiveHomeCharacterLevelRewardTask : NetWorkTaskBase
 
 	public List<BagItem> m_items = new List<BagItem>();
 
-	public ReceiveHomeCharacterLevelRewardTask(int _1)
+	public ReceiveHomeCharacterLevelRewardTask(int p1)
 	{
-		m_charId = _1;
+		m_charId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,10 +40,10 @@ public sealed class ReceiveHomeCharacterLevelRewardTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendReceiveHomeCharacterLevelRewardReq(m_charId);
 	}
 
-	private void OnGiveHomeCharacterGiftAck(int _1, int _1, List<BagItem> _1)
+	private void OnGiveHomeCharacterGiftAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		m_items = _1;
+		Result = p1;
+		m_items = p3;
 		OnTransactionComplete();
 	}
 }

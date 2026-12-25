@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class MentorVolumeUITask(string _1) : UITask(typeof(MentorVolumeUITask).Name)
+public sealed class MentorVolumeUITask(string p1) : UITask(typeof(MentorVolumeUITask).Name)
 {
 	private int m_mentorId;
 
@@ -43,67 +43,67 @@ public sealed class MentorVolumeUITask(string _1) : UITask(typeof(MentorVolumeUI
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static MentorVolumeUITask StartUITask(UIIntent _1, int _1 = -1, Action<bool> _1 = null)
+	public static MentorVolumeUITask StartUITask(UIIntent p1, int p2 = -1, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(MentorVolumeUITask).Name);
-		uIIntentReturnable.SetParam("mentorId", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: false, _1: false, null, _1) as MentorVolumeUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(MentorVolumeUITask).Name);
+		uIIntentReturnable.SetParam("mentorId", p2);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: false, p3: false, null, p3) as MentorVolumeUITask;
 	}
 
 	public static void UpdateRedPoint()
 	{
-		List<SouShenFengYaoLuInfo> source = (from souShenFengYaoLuInfo in GameStaticVar.gamePlayer._0024gEe()
+		List<SouShenFengYaoLuInfo> source = (from souShenFengYaoLuInfo in GameStaticVar.gamePlayer._0024OFe()
 			where souShenFengYaoLuInfo.UnlockInGallery
 			select souShenFengYaoLuInfo).ToList();
 		m_newItemsIds.Clear();
 		IEnumerable<int> enumerable = from souShenFengYaoLuInfo in source
 			where souShenFengYaoLuInfo.UnlockInGallery
 			select souShenFengYaoLuInfo.ID;
-		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_SouShenMentorVolume, 1, out var );
-		m_newItemsIds.set_Item(1, ( != null) ? enumerable.Except() : enumerable);
+		GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_SouShenMentorVolume, 1, out var p);
+		m_newItemsIds.set_Item(1, (p != null) ? enumerable.Except(p) : enumerable);
 		IEnumerable<int> enumerable2 = from souShenFengYaoLuInfo in source
 			where souShenFengYaoLuInfo.UnlockHeadImg
 			select souShenFengYaoLuInfo.ID;
-		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_SouShenMentorVolume, 2, out );
-		m_newItemsIds.set_Item(2, ( != null) ? enumerable2.Except() : enumerable2);
+		GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_SouShenMentorVolume, 2, out p);
+		m_newItemsIds.set_Item(2, (p != null) ? enumerable2.Except(p) : enumerable2);
 		IEnumerable<int> enumerable3 = from souShenFengYaoLuInfo in source
 			where souShenFengYaoLuInfo.UnlockName
 			select souShenFengYaoLuInfo.ID;
-		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_SouShenMentorVolume, 3, out );
-		m_newItemsIds.set_Item(3, ( != null) ? enumerable3.Except() : enumerable3);
+		GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_SouShenMentorVolume, 3, out p);
+		m_newItemsIds.set_Item(3, (p != null) ? enumerable3.Except(p) : enumerable3);
 		IEnumerable<int> enumerable4 = from souShenFengYaoLuInfo in source
 			where souShenFengYaoLuInfo.UnlockAppearPlace
 			select souShenFengYaoLuInfo.ID;
-		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_SouShenMentorVolume, 4, out );
-		m_newItemsIds.set_Item(4, ( != null) ? enumerable4.Except() : enumerable4);
+		GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_SouShenMentorVolume, 4, out p);
+		m_newItemsIds.set_Item(4, (p != null) ? enumerable4.Except(p) : enumerable4);
 		IEnumerable<int> enumerable5 = from souShenFengYaoLuInfo in source
 			where souShenFengYaoLuInfo.UnlockAppearTime
 			select souShenFengYaoLuInfo.ID;
-		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_SouShenMentorVolume, 5, out );
-		m_newItemsIds.set_Item(5, ( != null) ? enumerable5.Except() : enumerable5);
+		GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_SouShenMentorVolume, 5, out p);
+		m_newItemsIds.set_Item(5, (p != null) ? enumerable5.Except(p) : enumerable5);
 		List<int> list = m_newItemsIds.SelectMany((KeyValuePair<int, IEnumerable<int>> keyValuePair) => keyValuePair.Value).Distinct().ToList();
 		foreach (int item in source.Select((SouShenFengYaoLuInfo souShenFengYaoLuInfo) => souShenFengYaoLuInfo.ID).Except(list))
 		{
-			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_MENTORVOLUME_ITEM, 0, item);
+			Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_MENTORVOLUME_ITEM, 0, item);
 		}
 		foreach (int item2 in list)
 		{
-			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_MENTORVOLUME_ITEM, 1, item2);
+			Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_MENTORVOLUME_ITEM, 1, item2);
 		}
 	}
 
-	private void ExtractParam(UIIntent _1)
+	private void ExtractParam(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom)
+		if (p1 is UIIntentCustom)
 		{
-			m_mentorId = ((UIIntentCustom)_1).GetStructParam<int>("mentorId");
+			m_mentorId = ((UIIntentCustom)p1).GetStructParam<int>("mentorId");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnStart(_1, _1);
+		ExtractParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -116,10 +116,10 @@ public sealed class MentorVolumeUITask(string _1) : UITask(typeof(MentorVolumeUI
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnResume(_1, _1);
+		ExtractParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -129,12 +129,12 @@ public sealed class MentorVolumeUITask(string _1) : UITask(typeof(MentorVolumeUI
 
 	protected override void UpdateDataCache()
 	{
-		IEnumerable<SouShenFengYaoLuInfo> enumerable = GameStaticVar.gamePlayer._0024gEe();
+		IEnumerable<SouShenFengYaoLuInfo> enumerable = GameStaticVar.gamePlayer._0024OFe();
 		if (enumerable == null)
 		{
 			enumerable = new List<SouShenFengYaoLuInfo>(0);
 		}
-		m_allMentorItems = enumerable.Where((SouShenFengYaoLuInfo souShenFengYaoLuInfo) => souShenFengYaoLuInfo.UnlockInGallery).ToList();
+		m_allMentorItems = enumerable.Where((SouShenFengYaoLuInfo p1) => p1.UnlockInGallery).ToList();
 		UpdateRedPoint();
 	}
 

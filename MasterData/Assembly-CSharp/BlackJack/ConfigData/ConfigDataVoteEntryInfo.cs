@@ -173,9 +173,9 @@ public sealed class ConfigDataVoteEntryInfo : IMessage<ConfigDataVoteEntryInfo>,
 		}
 	}
 
-	public bool IsValidOrWillValid(DateTime _1)
+	public bool IsValidOrWillValid(DateTime p1)
 	{
-		return _1 < EndTimeDT;
+		return p1 < EndTimeDT;
 	}
 
 	[DebuggerNonUserCode]
@@ -184,19 +184,19 @@ public sealed class ConfigDataVoteEntryInfo : IMessage<ConfigDataVoteEntryInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataVoteEntryInfo(ConfigDataVoteEntryInfo _1)
+	public ConfigDataVoteEntryInfo(ConfigDataVoteEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		StartTime_ = _1.StartTime_;
-		VoteEndTime_ = _1.VoteEndTime_;
-		EndTime_ = _1.EndTime_;
-		VoteItemId_ = _1.VoteItemId_;
-		InitVoteNum_ = _1.InitVoteNum_;
-		VoteLevel_ = _1.VoteLevel_;
-		VoteItemIds_ = _1.VoteItemIds_.Clone();
-		Description_ = _1.Description_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		StartTime_ = p1.StartTime_;
+		VoteEndTime_ = p1.VoteEndTime_;
+		EndTime_ = p1.EndTime_;
+		VoteItemId_ = p1.VoteItemId_;
+		InitVoteNum_ = p1.InitVoteNum_;
+		VoteLevel_ = p1.VoteLevel_;
+		VoteItemIds_ = p1.VoteItemIds_.Clone();
+		Description_ = p1.Description_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -206,59 +206,59 @@ public sealed class ConfigDataVoteEntryInfo : IMessage<ConfigDataVoteEntryInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataVoteEntryInfo);
+		return Equals(p1 as ConfigDataVoteEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataVoteEntryInfo _1)
+	public bool Equals(ConfigDataVoteEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (VoteEndTime != _1.VoteEndTime)
+		if (VoteEndTime != p1.VoteEndTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		if (VoteItemId != _1.VoteItemId)
+		if (VoteItemId != p1.VoteItemId)
 		{
 			return false;
 		}
-		if (InitVoteNum != _1.InitVoteNum)
+		if (InitVoteNum != p1.InitVoteNum)
 		{
 			return false;
 		}
-		if (VoteLevel != _1.VoteLevel)
+		if (VoteLevel != p1.VoteLevel)
 		{
 			return false;
 		}
-		if (!VoteItemIds_.Equals(_1.VoteItemIds_))
+		if (!VoteItemIds_.Equals(p1.VoteItemIds_))
 		{
 			return false;
 		}
-		if (Description != _1.Description)
+		if (Description != p1.Description)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -312,52 +312,52 @@ public sealed class ConfigDataVoteEntryInfo : IMessage<ConfigDataVoteEntryInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (StartTime.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(StartTime);
+			p1.WriteRawTag(26);
+			p1.WriteString(StartTime);
 		}
 		if (VoteEndTime.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(VoteEndTime);
+			p1.WriteRawTag(34);
+			p1.WriteString(VoteEndTime);
 		}
 		if (EndTime.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(EndTime);
+			p1.WriteRawTag(42);
+			p1.WriteString(EndTime);
 		}
 		if (VoteItemId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(VoteItemId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(VoteItemId);
 		}
 		if (InitVoteNum != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(InitVoteNum);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(InitVoteNum);
 		}
 		if (VoteLevel != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(VoteLevel);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(VoteLevel);
 		}
-		VoteItemIds_.WriteTo(_1, _repeated_VoteItemIds_codec);
+		VoteItemIds_.WriteTo(p1, _repeated_VoteItemIds_codec);
 		if (Description != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Description);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Description);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -406,44 +406,44 @@ public sealed class ConfigDataVoteEntryInfo : IMessage<ConfigDataVoteEntryInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataVoteEntryInfo _1)
+	public void MergeFrom(ConfigDataVoteEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.StartTime.Length != 0)
+		if (p1.StartTime.Length != 0)
 		{
-			StartTime = _1.StartTime;
+			StartTime = p1.StartTime;
 		}
-		if (_1.VoteEndTime.Length != 0)
+		if (p1.VoteEndTime.Length != 0)
 		{
-			VoteEndTime = _1.VoteEndTime;
+			VoteEndTime = p1.VoteEndTime;
 		}
-		if (_1.EndTime.Length != 0)
+		if (p1.EndTime.Length != 0)
 		{
-			EndTime = _1.EndTime;
+			EndTime = p1.EndTime;
 		}
-		if (_1.VoteItemId != 0)
+		if (p1.VoteItemId != 0)
 		{
-			VoteItemId = _1.VoteItemId;
+			VoteItemId = p1.VoteItemId;
 		}
-		if (_1.InitVoteNum != 0)
+		if (p1.InitVoteNum != 0)
 		{
-			InitVoteNum = _1.InitVoteNum;
+			InitVoteNum = p1.InitVoteNum;
 		}
-		if (_1.VoteLevel != 0)
+		if (p1.VoteLevel != 0)
 		{
-			VoteLevel = _1.VoteLevel;
+			VoteLevel = p1.VoteLevel;
 		}
 		if (VoteItemIds_ == CommonFields.DefaultInts)
 		{
 			VoteItemIds_ = CommonFields.TempInts;
-			VoteItemIds_.Add(_1.VoteItemIds_);
+			VoteItemIds_.Add(p1.VoteItemIds_);
 			if (VoteItemIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -455,53 +455,53 @@ public sealed class ConfigDataVoteEntryInfo : IMessage<ConfigDataVoteEntryInfo>,
 		}
 		else
 		{
-			VoteItemIds_.Add(_1.VoteItemIds_);
+			VoteItemIds_.Add(p1.VoteItemIds_);
 		}
-		if (_1.Description != 0)
+		if (p1.Description != 0)
 		{
-			Description = _1.Description;
+			Description = p1.Description;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				StartTime = string.Intern(_1.ReadString());
+				StartTime = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				VoteEndTime = string.Intern(_1.ReadString());
+				VoteEndTime = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				EndTime = string.Intern(_1.ReadString());
+				EndTime = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				VoteItemId = _1.ReadInt32();
+				VoteItemId = p1.ReadInt32();
 				break;
 			case 56u:
-				InitVoteNum = _1.ReadInt32();
+				InitVoteNum = p1.ReadInt32();
 				break;
 			case 64u:
-				VoteLevel = _1.ReadInt32();
+				VoteLevel = p1.ReadInt32();
 				break;
 			case 72u:
 			case 74u:
 				if (VoteItemIds_ == CommonFields.DefaultInts)
 				{
 					VoteItemIds_ = CommonFields.TempInts;
-					VoteItemIds_.AddEntriesFrom(_1, _repeated_VoteItemIds_codec);
+					VoteItemIds_.AddEntriesFrom(p1, _repeated_VoteItemIds_codec);
 					if (VoteItemIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -513,11 +513,11 @@ public sealed class ConfigDataVoteEntryInfo : IMessage<ConfigDataVoteEntryInfo>,
 				}
 				else
 				{
-					VoteItemIds_.AddEntriesFrom(_1, _repeated_VoteItemIds_codec);
+					VoteItemIds_.AddEntriesFrom(p1, _repeated_VoteItemIds_codec);
 				}
 				break;
 			case 80u:
-				Description = _1.ReadInt32();
+				Description = p1.ReadInt32();
 				break;
 			}
 		}

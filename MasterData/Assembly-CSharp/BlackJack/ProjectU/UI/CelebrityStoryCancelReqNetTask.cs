@@ -4,9 +4,9 @@ public class CelebrityStoryCancelReqNetTask : NetWorkTaskBase<CelebrityStoryCanc
 {
 	private readonly int EntryId;
 
-	public CelebrityStoryCancelReqNetTask(int _1)
+	public CelebrityStoryCancelReqNetTask(int p1)
 	{
-		EntryId = _1;
+		EntryId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -26,9 +26,9 @@ public class CelebrityStoryCancelReqNetTask : NetWorkTaskBase<CelebrityStoryCanc
 		m_playerContext.EventOnCelebrityStoryCancelAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -54,12 +54,12 @@ public sealed class ProNoviceSpeedInfo : IMessage<ProNoviceSpeedInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProNoviceSpeedInfo(ProNoviceSpeedInfo _1)
+	public ProNoviceSpeedInfo(ProNoviceSpeedInfo p1)
 		: this()
 	{
-		CurrBuffInfo_ = ((_1.CurrBuffInfo_ != null) ? _1.CurrBuffInfo_.Clone() : null);
-		HistoryBuffIds_ = _1.HistoryBuffIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CurrBuffInfo_ = ((p1.CurrBuffInfo_ != null) ? p1.CurrBuffInfo_.Clone() : null);
+		HistoryBuffIds_ = p1.HistoryBuffIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProNoviceSpeedInfo : IMessage<ProNoviceSpeedInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProNoviceSpeedInfo);
+		return Equals(p1 as ProNoviceSpeedInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProNoviceSpeedInfo _1)
+	public bool Equals(ProNoviceSpeedInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(CurrBuffInfo, _1.CurrBuffInfo))
+		if (!object.Equals(CurrBuffInfo, p1.CurrBuffInfo))
 		{
 			return false;
 		}
-		if (!HistoryBuffIds_.Equals(_1.HistoryBuffIds_))
+		if (!HistoryBuffIds_.Equals(p1.HistoryBuffIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProNoviceSpeedInfo : IMessage<ProNoviceSpeedInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CurrBuffInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(CurrBuffInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(CurrBuffInfo);
 		}
-		HistoryBuffIds_.WriteTo(_1, _repeated_HistoryBuffIds_codec);
+		HistoryBuffIds_.WriteTo(p1, _repeated_HistoryBuffIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,45 +150,45 @@ public sealed class ProNoviceSpeedInfo : IMessage<ProNoviceSpeedInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProNoviceSpeedInfo _1)
+	public void MergeFrom(ProNoviceSpeedInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.CurrBuffInfo_ != null)
+		if (p1.CurrBuffInfo_ != null)
 		{
 			if (CurrBuffInfo_ == null)
 			{
 				CurrBuffInfo_ = new ProNoviceSpeedBuffInfo();
 			}
-			CurrBuffInfo.MergeFrom(_1.CurrBuffInfo);
+			CurrBuffInfo.MergeFrom(p1.CurrBuffInfo);
 		}
-		HistoryBuffIds_.Add(_1.HistoryBuffIds_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		HistoryBuffIds_.Add(p1.HistoryBuffIds_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (CurrBuffInfo_ == null)
 				{
 					CurrBuffInfo_ = new ProNoviceSpeedBuffInfo();
 				}
-				_1.ReadMessage(CurrBuffInfo_);
+				p1.ReadMessage(CurrBuffInfo_);
 				break;
 			case 16u:
 			case 18u:
-				HistoryBuffIds_.AddEntriesFrom(_1, _repeated_HistoryBuffIds_codec);
+				HistoryBuffIds_.AddEntriesFrom(p1, _repeated_HistoryBuffIds_codec);
 				break;
 			}
 		}

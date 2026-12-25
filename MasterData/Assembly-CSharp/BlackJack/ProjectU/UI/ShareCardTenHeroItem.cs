@@ -28,17 +28,17 @@ public class ShareCardTenHeroItem : UIControllerBase
 		m_nossrCtrl = GameObjectUtility.AddControllerToGameObject<ShareCardTenHeroShowItem>(m_nossrRoot);
 	}
 
-	public void Show(ConfigDataCharacterInfo _1)
+	public void Show(ConfigDataCharacterInfo p1)
 	{
-		if (_1.Rarity == Rarity.Rarity_SSR)
+		if (p1.Rarity == Rarity.Rarity_SSR)
 		{
 			m_state.SetToUIStateExtra("SSR");
-			m_ssrCtrl.Show(_1);
+			m_ssrCtrl.Show(p1);
 		}
 		else
 		{
 			m_state.SetToUIStateExtra("Other");
-			m_nossrCtrl.Show(_1);
+			m_nossrCtrl.Show(p1);
 		}
 	}
 }

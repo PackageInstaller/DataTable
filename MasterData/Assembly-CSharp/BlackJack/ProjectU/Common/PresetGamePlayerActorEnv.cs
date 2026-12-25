@@ -7,106 +7,106 @@ namespace BlackJack.ProjectU.Common;
 
 public class PresetGamePlayerActorEnv : IGamePlayerActorEnv
 {
-	private static readonly string _0024iZA = "PresetGamePlayerActorEnv";
+	private static readonly string _0024Fab = "PresetGamePlayerActorEnv";
 
-	public void _0024ENd(IGameEventPipeListener _1)
+	public void _0024GOd(IGameEventPipeListener p1)
 	{
 	}
 
-	public void _0024fNd(IGameEventPipeListener _1)
+	public void _0024hOd(IGameEventPipeListener p1)
 	{
 	}
 
-	public void _0024FNd(GameEvent _1)
+	public void _0024HOd(GameEvent p1)
 	{
 	}
 
-	public int _0024gNd()
+	public int _0024iOd()
 	{
 		return ConfigDataPlayerLevelInfo.GetPlayerLevelMax();
 	}
 
-	public long _0024GNd(int _1, CharStatisticalDataType _1)
+	public long _0024IOd(int p1, CharStatisticalDataType p2)
 	{
 		return 0L;
 	}
 
-	public long _0024hNd(int _1, CharStatisticalDataType _1, int _1)
+	public long _0024jOd(int p1, CharStatisticalDataType p2, int p3)
 	{
 		return 0L;
 	}
 
-	public long _0024HNd(StatisticalDataType _1)
+	public long _0024JOd(StatisticalDataType p1)
 	{
 		return 0L;
 	}
 
-	public long _0024iNd(StatisticalDataType _1, int _1)
+	public long _0024kOd(StatisticalDataType p1, int p2)
 	{
 		return 0L;
 	}
 
-	public void _0024INd(StatisticalDataType _1, long _1)
+	public void _0024KOd(StatisticalDataType p1, long p2)
 	{
 	}
 
-	public void _0024jNd(StatisticalDataType _1, int _1, long _1)
+	public void _0024lOd(StatisticalDataType p1, int p2, long p3)
 	{
 	}
 
-	public void _0024JNd(int _1, CharStatisticalDataType _1, long _1)
+	public void _0024LOd(int p1, CharStatisticalDataType p2, long p3)
 	{
 	}
 
-	public void _0024kNd(int _1, CharStatisticalDataType _1, int _1, long _1)
+	public void _0024mOd(int p1, CharStatisticalDataType p2, int p3, long p4)
 	{
 	}
 
-	public void _0024KNd(int _1)
+	public void _0024MOd(int p1)
 	{
 	}
 
-	public List<int> _0024BRb(int _1)
+	public List<int> _0024jsb(int p1)
 	{
 		return new List<int>(0);
 	}
 
-	public bool _0024cRb(int _1)
+	public bool _0024Jsb(int p1)
 	{
 		return false;
 	}
 
-	public void _0024lNd(Action<int> _1)
+	public void _0024nOd(Action<int> p1)
 	{
 	}
 
-	public IOperateLog _0024LNd()
+	public IOperateLog _0024NOd()
 	{
 		return null;
 	}
 
-	public string _0024mNd()
+	public string _0024oOd()
 	{
 		return string.Empty;
 	}
 
-	public bool _0024MNd(int _1, int _1)
+	public bool _0024OOd(int p1, int p2)
 	{
 		return false;
 	}
 
-	public void _0024nNd(string _1, params object[] _1)
+	public void _0024pOd(string p1, params object[] p2)
 	{
-		DebugUtility._0024qdb("{0}:{1}", _0024iZA, string.Format(_1, _1));
+		DebugUtility._0024VDb("{0}:{1}", _0024Fab, string.Format(p1, p2));
 	}
 
-	public void _0024NNd(string _1, params object[] _1)
+	public void _0024POd(string p1, params object[] p2)
 	{
-		DebugUtility._0024Qdb("{0}:{1}", _0024iZA, string.Format(_1, _1));
+		DebugUtility._0024wDb("{0}:{1}", _0024Fab, string.Format(p1, p2));
 	}
 
-	public void _0024oNd(string _1, params object[] _1)
+	public void _0024qOd(string p1, params object[] p2)
 	{
-		DebugUtility._0024rdb("{0}:{1}", _0024iZA, string.Format(_1, _1));
+		DebugUtility._0024WDb("{0}:{1}", _0024Fab, string.Format(p1, p2));
 	}
 }

@@ -160,13 +160,13 @@ public sealed class ConfigDataGDTribulationChallengeBattleInfo : IMessage<Config
 		}
 	}
 
-	public string SceneDesc => ConfigDataUtils._0024MGb(SceneDescStrKey);
+	public string SceneDesc => ConfigDataUtils._0024Shb(SceneDescStrKey);
 
-	public LimitTreasureInfo GetLimitTreasure(int _1)
+	public LimitTreasureInfo GetLimitTreasure(int p1)
 	{
 		foreach (LimitTreasureInfo item in LimitTreasureInfo)
 		{
-			if (item.TId == _1)
+			if (item.TId == p1)
 			{
 				return item;
 			}
@@ -174,13 +174,13 @@ public sealed class ConfigDataGDTribulationChallengeBattleInfo : IMessage<Config
 		return null;
 	}
 
-	public GDChallengeLevelInfo GetLevelInfoOfDiff(int _1)
+	public GDChallengeLevelInfo GetLevelInfoOfDiff(int p1)
 	{
-		if (_1 < 1 || _1 > BattleSceneIDS.Count)
+		if (p1 < 1 || p1 > BattleSceneIDS.Count)
 		{
 			return null;
 		}
-		return BattleSceneIDS.get_Item(_1 - 1);
+		return BattleSceneIDS.get_Item(p1 - 1);
 	}
 
 	[DebuggerNonUserCode]
@@ -189,19 +189,19 @@ public sealed class ConfigDataGDTribulationChallengeBattleInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGDTribulationChallengeBattleInfo(ConfigDataGDTribulationChallengeBattleInfo _1)
+	public ConfigDataGDTribulationChallengeBattleInfo(ConfigDataGDTribulationChallengeBattleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BattleSceneIDS_ = _1.BattleSceneIDS_.Clone();
-		LimitTreasureInfo_ = _1.LimitTreasureInfo_.Clone();
-		MapDescResPath_ = _1.MapDescResPath_;
-		CricleResPath_ = _1.CricleResPath_;
-		BattleRecordNum_ = _1.BattleRecordNum_;
-		DeforeDialogueId_ = _1.DeforeDialogueId_;
-		AfterDialogueId_ = _1.AfterDialogueId_;
-		SceneDescStrKey_ = _1.SceneDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BattleSceneIDS_ = p1.BattleSceneIDS_.Clone();
+		LimitTreasureInfo_ = p1.LimitTreasureInfo_.Clone();
+		MapDescResPath_ = p1.MapDescResPath_;
+		CricleResPath_ = p1.CricleResPath_;
+		BattleRecordNum_ = p1.BattleRecordNum_;
+		DeforeDialogueId_ = p1.DeforeDialogueId_;
+		AfterDialogueId_ = p1.AfterDialogueId_;
+		SceneDescStrKey_ = p1.SceneDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -211,59 +211,59 @@ public sealed class ConfigDataGDTribulationChallengeBattleInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGDTribulationChallengeBattleInfo);
+		return Equals(p1 as ConfigDataGDTribulationChallengeBattleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGDTribulationChallengeBattleInfo _1)
+	public bool Equals(ConfigDataGDTribulationChallengeBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!BattleSceneIDS_.Equals(_1.BattleSceneIDS_))
+		if (!BattleSceneIDS_.Equals(p1.BattleSceneIDS_))
 		{
 			return false;
 		}
-		if (!LimitTreasureInfo_.Equals(_1.LimitTreasureInfo_))
+		if (!LimitTreasureInfo_.Equals(p1.LimitTreasureInfo_))
 		{
 			return false;
 		}
-		if (MapDescResPath != _1.MapDescResPath)
+		if (MapDescResPath != p1.MapDescResPath)
 		{
 			return false;
 		}
-		if (CricleResPath != _1.CricleResPath)
+		if (CricleResPath != p1.CricleResPath)
 		{
 			return false;
 		}
-		if (BattleRecordNum != _1.BattleRecordNum)
+		if (BattleRecordNum != p1.BattleRecordNum)
 		{
 			return false;
 		}
-		if (DeforeDialogueId != _1.DeforeDialogueId)
+		if (DeforeDialogueId != p1.DeforeDialogueId)
 		{
 			return false;
 		}
-		if (AfterDialogueId != _1.AfterDialogueId)
+		if (AfterDialogueId != p1.AfterDialogueId)
 		{
 			return false;
 		}
-		if (SceneDescStrKey != _1.SceneDescStrKey)
+		if (SceneDescStrKey != p1.SceneDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -314,48 +314,48 @@ public sealed class ConfigDataGDTribulationChallengeBattleInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		BattleSceneIDS_.WriteTo(_1, _repeated_BattleSceneIDS_codec);
-		LimitTreasureInfo_.WriteTo(_1, _repeated_LimitTreasureInfo_codec);
+		BattleSceneIDS_.WriteTo(p1, _repeated_BattleSceneIDS_codec);
+		LimitTreasureInfo_.WriteTo(p1, _repeated_LimitTreasureInfo_codec);
 		if (MapDescResPath.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(MapDescResPath);
+			p1.WriteRawTag(42);
+			p1.WriteString(MapDescResPath);
 		}
 		if (CricleResPath.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(CricleResPath);
+			p1.WriteRawTag(50);
+			p1.WriteString(CricleResPath);
 		}
 		if (BattleRecordNum != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(BattleRecordNum);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(BattleRecordNum);
 		}
 		if (DeforeDialogueId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(DeforeDialogueId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(DeforeDialogueId);
 		}
 		if (AfterDialogueId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(AfterDialogueId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(AfterDialogueId);
 		}
 		if (SceneDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(SceneDescStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(SceneDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -401,20 +401,20 @@ public sealed class ConfigDataGDTribulationChallengeBattleInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGDTribulationChallengeBattleInfo _1)
+	public void MergeFrom(ConfigDataGDTribulationChallengeBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (BattleSceneIDS_ == CommonFields.DefaultGDChallengeLevelInfos)
 		{
 			BattleSceneIDS_ = CommonFields.TempGDChallengeLevelInfos;
-			BattleSceneIDS_.Add(_1.BattleSceneIDS_);
+			BattleSceneIDS_.Add(p1.BattleSceneIDS_);
 			if (BattleSceneIDS_.Count != 0)
 			{
 				CommonFields.TempGDChallengeLevelInfos = new RepeatedField<GDChallengeLevelInfo>();
@@ -426,12 +426,12 @@ public sealed class ConfigDataGDTribulationChallengeBattleInfo : IMessage<Config
 		}
 		else
 		{
-			BattleSceneIDS_.Add(_1.BattleSceneIDS_);
+			BattleSceneIDS_.Add(p1.BattleSceneIDS_);
 		}
 		if (LimitTreasureInfo_ == CommonFields.DefaultLimitTreasureInfos)
 		{
 			LimitTreasureInfo_ = CommonFields.TempLimitTreasureInfos;
-			LimitTreasureInfo_.Add(_1.LimitTreasureInfo_);
+			LimitTreasureInfo_.Add(p1.LimitTreasureInfo_);
 			if (LimitTreasureInfo_.Count != 0)
 			{
 				CommonFields.TempLimitTreasureInfos = new RepeatedField<LimitTreasureInfo>();
@@ -443,54 +443,54 @@ public sealed class ConfigDataGDTribulationChallengeBattleInfo : IMessage<Config
 		}
 		else
 		{
-			LimitTreasureInfo_.Add(_1.LimitTreasureInfo_);
+			LimitTreasureInfo_.Add(p1.LimitTreasureInfo_);
 		}
-		if (_1.MapDescResPath.Length != 0)
+		if (p1.MapDescResPath.Length != 0)
 		{
-			MapDescResPath = _1.MapDescResPath;
+			MapDescResPath = p1.MapDescResPath;
 		}
-		if (_1.CricleResPath.Length != 0)
+		if (p1.CricleResPath.Length != 0)
 		{
-			CricleResPath = _1.CricleResPath;
+			CricleResPath = p1.CricleResPath;
 		}
-		if (_1.BattleRecordNum != 0)
+		if (p1.BattleRecordNum != 0)
 		{
-			BattleRecordNum = _1.BattleRecordNum;
+			BattleRecordNum = p1.BattleRecordNum;
 		}
-		if (_1.DeforeDialogueId != 0)
+		if (p1.DeforeDialogueId != 0)
 		{
-			DeforeDialogueId = _1.DeforeDialogueId;
+			DeforeDialogueId = p1.DeforeDialogueId;
 		}
-		if (_1.AfterDialogueId != 0)
+		if (p1.AfterDialogueId != 0)
 		{
-			AfterDialogueId = _1.AfterDialogueId;
+			AfterDialogueId = p1.AfterDialogueId;
 		}
-		if (_1.SceneDescStrKey.Length != 0)
+		if (p1.SceneDescStrKey.Length != 0)
 		{
-			SceneDescStrKey = _1.SceneDescStrKey;
+			SceneDescStrKey = p1.SceneDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (BattleSceneIDS_ == CommonFields.DefaultGDChallengeLevelInfos)
 				{
 					BattleSceneIDS_ = CommonFields.TempGDChallengeLevelInfos;
-					BattleSceneIDS_.AddEntriesFrom(_1, _repeated_BattleSceneIDS_codec);
+					BattleSceneIDS_.AddEntriesFrom(p1, _repeated_BattleSceneIDS_codec);
 					if (BattleSceneIDS_.Count != 0)
 					{
 						CommonFields.TempGDChallengeLevelInfos = new RepeatedField<GDChallengeLevelInfo>();
@@ -502,14 +502,14 @@ public sealed class ConfigDataGDTribulationChallengeBattleInfo : IMessage<Config
 				}
 				else
 				{
-					BattleSceneIDS_.AddEntriesFrom(_1, _repeated_BattleSceneIDS_codec);
+					BattleSceneIDS_.AddEntriesFrom(p1, _repeated_BattleSceneIDS_codec);
 				}
 				break;
 			case 34u:
 				if (LimitTreasureInfo_ == CommonFields.DefaultLimitTreasureInfos)
 				{
 					LimitTreasureInfo_ = CommonFields.TempLimitTreasureInfos;
-					LimitTreasureInfo_.AddEntriesFrom(_1, _repeated_LimitTreasureInfo_codec);
+					LimitTreasureInfo_.AddEntriesFrom(p1, _repeated_LimitTreasureInfo_codec);
 					if (LimitTreasureInfo_.Count != 0)
 					{
 						CommonFields.TempLimitTreasureInfos = new RepeatedField<LimitTreasureInfo>();
@@ -521,26 +521,26 @@ public sealed class ConfigDataGDTribulationChallengeBattleInfo : IMessage<Config
 				}
 				else
 				{
-					LimitTreasureInfo_.AddEntriesFrom(_1, _repeated_LimitTreasureInfo_codec);
+					LimitTreasureInfo_.AddEntriesFrom(p1, _repeated_LimitTreasureInfo_codec);
 				}
 				break;
 			case 42u:
-				MapDescResPath = string.Intern(_1.ReadString());
+				MapDescResPath = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				CricleResPath = string.Intern(_1.ReadString());
+				CricleResPath = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				BattleRecordNum = _1.ReadInt32();
+				BattleRecordNum = p1.ReadInt32();
 				break;
 			case 64u:
-				DeforeDialogueId = _1.ReadInt32();
+				DeforeDialogueId = p1.ReadInt32();
 				break;
 			case 72u:
-				AfterDialogueId = _1.ReadInt32();
+				AfterDialogueId = p1.ReadInt32();
 				break;
 			case 82u:
-				SceneDescStrKey = string.Intern(_1.ReadString());
+				SceneDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -15,20 +15,20 @@ public class GateEffectItemUICtrl : UIControllerBase
 	[AutoBind("./Text03", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_effectText;
 
-	public void SetInfo(bool _1, int _1, string _1, bool _1 = false)
+	public void SetInfo(bool p1, int p2, string p3, bool p4 = false)
 	{
-		m_levelText.SetTextSafely(_1);
-		m_effectText.SetTextSafely(_1);
+		m_levelText.SetTextSafely(p2);
+		m_effectText.SetTextSafely(p3);
 		CommonUIStateController lockState = m_lockState;
-		string text;
-		if (_1)
+		string p5;
+		if (p4)
 		{
-			text = "Select";
+			p5 = "Select";
 		}
 		else
 		{
-			text = (_1 ? "Gray" : "Normal");
+			p5 = (p1 ? "Gray" : "Normal");
 		}
-		lockState.SetToUIStateExtra(text);
+		lockState.SetToUIStateExtra(p5);
 	}
 }

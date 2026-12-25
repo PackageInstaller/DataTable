@@ -38,43 +38,43 @@ public class ArenaCurrencyUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_addCrystal.SetActiveSafely(_1: true);
-		m_addTicket.SetActiveSafely(_1: true);
-		SetButtonClickListener("m_honorBtn", delegate
+		m_addCrystal.SetActiveSafely(p2: true);
+		m_addTicket.SetActiveSafely(p2: true);
+		SetButtonClickListener("m_honorBtn", (UIControllerBase p1) =>
 		{
 			OnGetPath(ItemType.ItemType_Currency, 34);
 		});
-		SetButtonClickListener("m_crystalBtn", delegate
+		SetButtonClickListener("m_crystalBtn", (UIControllerBase p1) =>
 		{
 			OnGetPath(ItemType.ItemType_Currency, 2);
 		});
-		SetButtonClickListener("m_ticketBtn", delegate
+		SetButtonClickListener("m_ticketBtn", (UIControllerBase p1) =>
 		{
 			OnGetPath(ItemType.ItemType_Item, ArenaHelper.m_arenaTicketItemId);
 		});
 	}
 
-	public void UpdateArenaTicket(int _1)
+	public void UpdateArenaTicket(int p1)
 	{
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaGivenTicketMaxNums);
-		m_ticket.text = $"{_1}/{num}";
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ArenaGivenTicketMaxNums);
+		m_ticket.text = $"{p1}/{num}";
 	}
 
-	public void UpdateHonor(long _1)
+	public void UpdateHonor(long p1)
 	{
-		m_honor.text = _1.ToString();
+		m_honor.text = p1.ToString();
 	}
 
-	public void UpdateCrystal(long _1)
+	public void UpdateCrystal(long p1)
 	{
-		m_crystal.text = _1.ToString();
+		m_crystal.text = p1.ToString();
 	}
 
-	private void OnGetPath(ItemType _1, int _1)
+	private void OnGetPath(ItemType p1, int p2)
 	{
 		if (EventOnGetPath != null)
 		{
-			EventOnGetPath(_1, _1);
+			EventOnGetPath(p1, p2);
 		}
 	}
 }

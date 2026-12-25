@@ -146,23 +146,23 @@ public class TestSpineCtrl : MonoBehaviour
 		}
 	}
 
-	private void SetSpineActive(SkeletonGraphic _1)
+	private void SetSpineActive(SkeletonGraphic p1)
 	{
-		if (_1 != curGraphic)
+		if (p1 != curGraphic)
 		{
-			m_bodyAnimName = _1.startingAnimation;
+			m_bodyAnimName = p1.startingAnimation;
 			m_eyeAnimName = null;
 			m_mouthAnimName = null;
 		}
-		m_curGraphic = _1;
-		_1.gameObject.SetActive(value: true);
-		if (!m_initedGraphicList.Contains(_1))
+		m_curGraphic = p1;
+		p1.gameObject.SetActive(value: true);
+		if (!m_initedGraphicList.Contains(p1))
 		{
-			_1.Initialize(overwrite: false);
-			_1.transform.localPosition = Vector3.zero;
-			m_initedGraphicList.Add(_1);
+			p1.Initialize(overwrite: false);
+			p1.transform.localPosition = Vector3.zero;
+			m_initedGraphicList.Add(p1);
 		}
-		List<Spine.Animation> list = new List<Spine.Animation>(_1.SkeletonData.Animations.ToArray());
+		List<Spine.Animation> list = new List<Spine.Animation>(p1.SkeletonData.Animations.ToArray());
 		list.Sort((Spine.Animation animation, Spine.Animation animation2) => (animation != null && animation2 != null) ? string.Compare(animation.Name, animation2.Name, StringComparison.Ordinal) : 0);
 		for (int num = m_btnPrefab.transform.parent.childCount - 1; num >= 0; num--)
 		{
@@ -200,7 +200,7 @@ public class TestSpineCtrl : MonoBehaviour
 					num3 = 0;
 					m_bodyAnimName = animName;
 				}
-				_1.AnimationState.SetAnimation(num3, animName, num3 != 1);
+				p1.AnimationState.SetAnimation(num3, animName, num3 != 1);
 				ResetBtnsState();
 			});
 		}

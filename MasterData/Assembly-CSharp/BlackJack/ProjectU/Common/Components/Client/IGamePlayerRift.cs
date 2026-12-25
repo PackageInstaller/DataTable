@@ -6,17 +6,17 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerRift : IGamePlayerRiftBase
 {
-	void _0024pZd(int _1);
+	void _0024rAD(int p1);
 
-	void _0024PZd(int _1, int _1, bool _1, List<int> _1, List<int> _1, BattleRecord _1, int _1, bool _1);
+	void _0024RAD(int p1, int p2, bool p3, List<int> p4, List<int> p5, BattleRecord p6, int p7, bool p8);
 
-	void _0024qZd(int _1, int _1);
+	void _0024sAD(int p1, int p2);
 
-	void _0024QZd(int _1, int _1);
+	void _0024SAD(int p1, int p2);
 
-	IEnumerable<RiftChapterInfo> _0024rZd(int _1);
+	IEnumerable<RiftChapterInfo> _0024tAD(int p1);
 
-	RiftChapterBehavieInfo _0024RZd(int _1);
+	RiftChapterBehavieInfo _0024TAD(int p1);
 
-	bool _0024sZd();
+	bool _0024uAD();
 }

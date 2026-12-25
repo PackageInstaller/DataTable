@@ -10,17 +10,17 @@ public class SweepInstanceJiangHu : SweepInstanceBase
 
 	private readonly JianghuSweepItemInfo m_sweepItemInfo;
 
-	public SweepInstanceJiangHu(int _1, ItemGetApproachData _1)
-		: base(_1)
+	public SweepInstanceJiangHu(int p1, ItemGetApproachData p2)
+		: base(p2)
 	{
-		m_itemId = _1;
+		m_itemId = p1;
 		List<JianghuSweepItemInfo> sweepItemInfoList = JianghuPracticeUtil.GetSweepItemInfoList(m_itemId);
 		m_sweepItemInfo = sweepItemInfoList.get_Item(0);
 	}
 
-	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
+	protected override void SendSingleSweepNetTask(BattleResultDataCollection p1, Action<int> p2)
 	{
-		JianghuPracticeUtil.SweepJiangHu(m_sweepItemInfo, _1: false, _1, _1);
+		JianghuPracticeUtil.SweepJiangHu(m_sweepItemInfo, p2: false, p1, p2);
 	}
 
 	public override bool ShowBatchSweep()
@@ -28,8 +28,8 @@ public class SweepInstanceJiangHu : SweepInstanceBase
 		return true;
 	}
 
-	public override int GetTotalEnergyNeeded(int _1)
+	public override int GetTotalEnergyNeeded(int p1)
 	{
-		return m_sweepItemInfo.Energy * _1;
+		return m_sweepItemInfo.Energy * p1;
 	}
 }

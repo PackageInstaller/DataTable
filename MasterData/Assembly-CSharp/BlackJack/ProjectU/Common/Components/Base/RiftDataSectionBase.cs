@@ -21,12 +21,12 @@ public class RiftDataSectionBase : DataSection
 
 	public int m_lastTotalAchievementCountRank;
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Rift;
 	}
 
-	public void _0024tVc()
+	public void _0024oWc()
 	{
 		foreach (UpdateCache<RiftBattleLevelInfo> cache in m_battleLevelCache.Caches)
 		{
@@ -36,6 +36,6 @@ public class RiftDataSectionBase : DataSection
 				cache.Dirty = true;
 			}
 		}
-		_0024uGd();
+		_0024wHd();
 	}
 }

@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BattleCharacterPopupUITask(string _1) : UITask(typeof(BattleCharacterPopupUITask).Name)
+public class BattleCharacterPopupUITask(string p1) : UITask(typeof(BattleCharacterPopupUITask).Name)
 {
 	private BattleCharacterPopupUIController m_mainCtrl;
 
@@ -42,12 +42,12 @@ public class BattleCharacterPopupUITask(string _1) : UITask(typeof(BattleCharact
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(int _1, Action _1)
+	public static void StartUITask(int p1, Action p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BattleCharacterPopupUITask).Name);
-		uIIntentCustom.SetParam("ParamKeyPopupId", _1);
-		uIIntentCustom.SetParam("ParamKeyOnEndAction", _1);
-		UIManager.Instance.StartUITask(uIIntentCustom, true);
+		uIIntentCustom.SetParam("ParamKeyPopupId", p1);
+		uIIntentCustom.SetParam("ParamKeyOnEndAction", p2);
+		UIManager.Instance.StartUITask(uIIntentCustom, p2: true);
 	}
 
 	protected override void InitAllUIControllers()
@@ -67,21 +67,21 @@ public class BattleCharacterPopupUITask(string _1) : UITask(typeof(BattleCharact
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_popupId);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnStart(_1, _1);
+		InitFromIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnResume(_1, _1);
+		InitFromIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -90,9 +90,9 @@ public class BattleCharacterPopupUITask(string _1) : UITask(typeof(BattleCharact
 		InvokeOnEndAction();
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			InvokeOnEndAction();
 			m_popupId = uIIntentCustom.GetStructParam<int>("ParamKeyPopupId");
@@ -110,9 +110,9 @@ public class BattleCharacterPopupUITask(string _1) : UITask(typeof(BattleCharact
 		}
 	}
 
-	private void OnClickClose(UIControllerBase _1)
+	private void OnClickClose(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});

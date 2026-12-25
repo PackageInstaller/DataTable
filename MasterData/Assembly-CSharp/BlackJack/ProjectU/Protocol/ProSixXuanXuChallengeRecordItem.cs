@@ -61,12 +61,12 @@ public sealed class ProSixXuanXuChallengeRecordItem : IMessage<ProSixXuanXuChall
 	}
 
 	[DebuggerNonUserCode]
-	public ProSixXuanXuChallengeRecordItem(ProSixXuanXuChallengeRecordItem _1)
+	public ProSixXuanXuChallengeRecordItem(ProSixXuanXuChallengeRecordItem p1)
 		: this()
 	{
-		LevelId_ = _1.LevelId_;
-		Record_ = ((_1.Record_ != null) ? _1.Record_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LevelId_ = p1.LevelId_;
+		Record_ = ((p1.Record_ != null) ? p1.Record_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProSixXuanXuChallengeRecordItem : IMessage<ProSixXuanXuChall
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSixXuanXuChallengeRecordItem);
+		return Equals(p1 as ProSixXuanXuChallengeRecordItem);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSixXuanXuChallengeRecordItem _1)
+	public bool Equals(ProSixXuanXuChallengeRecordItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (!object.Equals(Record, _1.Record))
+		if (!object.Equals(Record, p1.Record))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProSixXuanXuChallengeRecordItem : IMessage<ProSixXuanXuChall
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LevelId);
 		}
 		if (Record_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(Record);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(Record);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class ProSixXuanXuChallengeRecordItem : IMessage<ProSixXuanXuChall
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSixXuanXuChallengeRecordItem _1)
+	public void MergeFrom(ProSixXuanXuChallengeRecordItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.LevelId != 0)
+		if (p1.LevelId != 0)
 		{
-			LevelId = _1.LevelId;
+			LevelId = p1.LevelId;
 		}
-		if (_1.Record_ != null)
+		if (p1.Record_ != null)
 		{
 			if (Record_ == null)
 			{
 				Record_ = new ProSixXuanXuChallengeRecordInfo();
 			}
-			Record.MergeFrom(_1.Record);
+			Record.MergeFrom(p1.Record);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 18u:
 				if (Record_ == null)
 				{
 					Record_ = new ProSixXuanXuChallengeRecordInfo();
 				}
-				_1.ReadMessage(Record_);
+				p1.ReadMessage(Record_);
 				break;
 			}
 		}

@@ -146,17 +146,17 @@ public sealed class ConfigDataFaBaoPropertyVal : IMessage<ConfigDataFaBaoPropert
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFaBaoPropertyVal(ConfigDataFaBaoPropertyVal _1)
+	public ConfigDataFaBaoPropertyVal(ConfigDataFaBaoPropertyVal p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		HpMaxValue_ = _1.HpMaxValue_;
-		AttackValue_ = _1.AttackValue_;
-		SpiritValue_ = _1.SpiritValue_;
-		PhysicDefendValue_ = _1.PhysicDefendValue_;
-		MagicDefendValue_ = _1.MagicDefendValue_;
-		CriticalRateValue_ = _1.CriticalRateValue_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		HpMaxValue_ = p1.HpMaxValue_;
+		AttackValue_ = p1.AttackValue_;
+		SpiritValue_ = p1.SpiritValue_;
+		PhysicDefendValue_ = p1.PhysicDefendValue_;
+		MagicDefendValue_ = p1.MagicDefendValue_;
+		CriticalRateValue_ = p1.CriticalRateValue_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ConfigDataFaBaoPropertyVal : IMessage<ConfigDataFaBaoPropert
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFaBaoPropertyVal);
+		return Equals(p1 as ConfigDataFaBaoPropertyVal);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFaBaoPropertyVal _1)
+	public bool Equals(ConfigDataFaBaoPropertyVal p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (HpMaxValue != _1.HpMaxValue)
+		if (HpMaxValue != p1.HpMaxValue)
 		{
 			return false;
 		}
-		if (AttackValue != _1.AttackValue)
+		if (AttackValue != p1.AttackValue)
 		{
 			return false;
 		}
-		if (SpiritValue != _1.SpiritValue)
+		if (SpiritValue != p1.SpiritValue)
 		{
 			return false;
 		}
-		if (PhysicDefendValue != _1.PhysicDefendValue)
+		if (PhysicDefendValue != p1.PhysicDefendValue)
 		{
 			return false;
 		}
-		if (MagicDefendValue != _1.MagicDefendValue)
+		if (MagicDefendValue != p1.MagicDefendValue)
 		{
 			return false;
 		}
-		if (CriticalRateValue != _1.CriticalRateValue)
+		if (CriticalRateValue != p1.CriticalRateValue)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ConfigDataFaBaoPropertyVal : IMessage<ConfigDataFaBaoPropert
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (HpMaxValue != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(HpMaxValue);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(HpMaxValue);
 		}
 		if (AttackValue != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(AttackValue);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(AttackValue);
 		}
 		if (SpiritValue != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SpiritValue);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SpiritValue);
 		}
 		if (PhysicDefendValue != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(PhysicDefendValue);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(PhysicDefendValue);
 		}
 		if (MagicDefendValue != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(MagicDefendValue);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MagicDefendValue);
 		}
 		if (CriticalRateValue != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CriticalRateValue);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CriticalRateValue);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,73 +342,73 @@ public sealed class ConfigDataFaBaoPropertyVal : IMessage<ConfigDataFaBaoPropert
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFaBaoPropertyVal _1)
+	public void MergeFrom(ConfigDataFaBaoPropertyVal p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.HpMaxValue != 0)
+			if (p1.HpMaxValue != 0)
 			{
-				HpMaxValue = _1.HpMaxValue;
+				HpMaxValue = p1.HpMaxValue;
 			}
-			if (_1.AttackValue != 0)
+			if (p1.AttackValue != 0)
 			{
-				AttackValue = _1.AttackValue;
+				AttackValue = p1.AttackValue;
 			}
-			if (_1.SpiritValue != 0)
+			if (p1.SpiritValue != 0)
 			{
-				SpiritValue = _1.SpiritValue;
+				SpiritValue = p1.SpiritValue;
 			}
-			if (_1.PhysicDefendValue != 0)
+			if (p1.PhysicDefendValue != 0)
 			{
-				PhysicDefendValue = _1.PhysicDefendValue;
+				PhysicDefendValue = p1.PhysicDefendValue;
 			}
-			if (_1.MagicDefendValue != 0)
+			if (p1.MagicDefendValue != 0)
 			{
-				MagicDefendValue = _1.MagicDefendValue;
+				MagicDefendValue = p1.MagicDefendValue;
 			}
-			if (_1.CriticalRateValue != 0)
+			if (p1.CriticalRateValue != 0)
 			{
-				CriticalRateValue = _1.CriticalRateValue;
+				CriticalRateValue = p1.CriticalRateValue;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				HpMaxValue = _1.ReadInt32();
+				HpMaxValue = p1.ReadInt32();
 				break;
 			case 32u:
-				AttackValue = _1.ReadInt32();
+				AttackValue = p1.ReadInt32();
 				break;
 			case 40u:
-				SpiritValue = _1.ReadInt32();
+				SpiritValue = p1.ReadInt32();
 				break;
 			case 48u:
-				PhysicDefendValue = _1.ReadInt32();
+				PhysicDefendValue = p1.ReadInt32();
 				break;
 			case 56u:
-				MagicDefendValue = _1.ReadInt32();
+				MagicDefendValue = p1.ReadInt32();
 				break;
 			case 64u:
-				CriticalRateValue = _1.ReadInt32();
+				CriticalRateValue = p1.ReadInt32();
 				break;
 			}
 		}

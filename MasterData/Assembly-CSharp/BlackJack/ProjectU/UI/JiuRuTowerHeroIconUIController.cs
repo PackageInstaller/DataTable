@@ -14,20 +14,20 @@ public class JiuRuTowerHeroIconUIController : UIControllerBase
 	[AutoBind("./IconImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_heroIconImage;
 
-	public virtual void UpdateHeroIcon(int _1, bool _1 = true)
+	public virtual void UpdateHeroIcon(int p1, bool p2 = true)
 	{
-		if (_1)
+		if (p2)
 		{
-			UIUtility.SetSmallHeadIcon(m_heroIconImage, m_bgIcon, _1);
+			UIUtility.SetSmallHeadIcon(m_heroIconImage, m_bgIcon, p1);
 		}
 		else
 		{
-			UIUtility.SetSmallHeadIconWithoutSkin(m_heroIconImage, m_bgIcon, _1);
+			UIUtility.SetSmallHeadIconWithoutSkin(m_heroIconImage, m_bgIcon, p1);
 		}
 	}
 
-	public virtual void UpdateHeroIcon(CharSimpleInfo _1)
+	public virtual void UpdateHeroIcon(CharSimpleInfo p1)
 	{
-		UIUtility.SetSmallHeadIconWithCharSimpleInfo(m_heroIconImage, m_bgIcon, _1);
+		UIUtility.SetSmallHeadIconWithCharSimpleInfo(m_heroIconImage, m_bgIcon, p1);
 	}
 }

@@ -15,21 +15,21 @@ public class GuideObjectBinder : MonoBehaviour
 
 	private void Awake()
 	{
-		Singleton<EventManager>.Instance._0024wNb(EventID.GuideObjectRegister, m_name, this);
+		Singleton<EventManager>.Instance._0024cOb(EventID.GuideObjectRegister, m_name, this);
 	}
 
 	private void OnDestroy()
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.GuideObjectUnregister, m_name);
+		Singleton<EventManager>.Instance._0024BOb(EventID.GuideObjectUnregister, m_name);
 	}
 
 	private void OnEnable()
 	{
-		Singleton<EventManager>.Instance._0024wNb(EventID.GuideObjectActiveChanged, m_name, _1: true);
+		Singleton<EventManager>.Instance._0024cOb(EventID.GuideObjectActiveChanged, m_name, p3: true);
 	}
 
 	private void OnDisable()
 	{
-		Singleton<EventManager>.Instance._0024wNb(EventID.GuideObjectActiveChanged, m_name, _1: false);
+		Singleton<EventManager>.Instance._0024cOb(EventID.GuideObjectActiveChanged, m_name, p3: false);
 	}
 }

@@ -53,31 +53,31 @@ public class HomeBubbleController : UIControllerBase
 
 	public event Action<HomeDecBubbleUIItemController> OnSceneActorClick;
 
-	public void ShowView(HomeMainUITask _1)
+	public void ShowView(HomeMainUITask p1)
 	{
-		belongTask = _1;
+		belongTask = p1;
 		ShowBubble();
 		ShowGiftBubble();
 		ShowUpgradeTip();
 	}
 
-	public void Tick(float _1, Camera _1)
+	public void Tick(float p1, Camera p2)
 	{
 		foreach (HomeBuildingBubbleItemUIController item in m_pool.GetList())
 		{
-			item.Tick(_1, _1);
+			item.Tick(p1, p2);
 		}
 		foreach (HomeBubbleTipItemUIController item2 in m_tipPool)
 		{
-			item2.Tick(_1, _1);
+			item2.Tick(p1, p2);
 		}
 		foreach (HomeDecBubbleUIItemController item3 in m_giftPool.GetList())
 		{
-			item3.Tick(_1, _1);
+			item3.Tick(p1, p2);
 		}
 		foreach (HomeBuildingUpgradeItemUIController item4 in m_upgradeTipPool)
 		{
-			item4.Tick(_1, _1);
+			item4.Tick(p1, p2);
 		}
 	}
 
@@ -100,15 +100,15 @@ public class HomeBubbleController : UIControllerBase
 		m_pool.Deactive();
 		foreach (HomeBubbleTipItemUIController item in m_tipPool)
 		{
-			item.SetActiveSafely(_1: false);
+			item.SetActiveSafely(p2: false);
 		}
 		int num = 0;
 		foreach (HomeBuildingType item2 in list)
 		{
 			if (HomeUtility.GetHomeBubbleByType(item2).m_status != HomeBubbleStatus.None)
 			{
-				bool  = false;
-				HomeBuildingBubbleItemUIController homeBuildingBubbleItemUIController = m_pool.Allocate(out );
+				bool p = false;
+				HomeBuildingBubbleItemUIController homeBuildingBubbleItemUIController = m_pool.Allocate(out p);
 				BuildingSlotSetting slotSettingByType = belongTask.HomeSceneController.GetSlotSettingByType(item2);
 				homeBuildingBubbleItemUIController.ShowView(item2, slotSettingByType.gameObject);
 				BuildingSlotSetting buildingSlot = belongTask.GetBuildingSlot(item2);
@@ -123,7 +123,7 @@ public class HomeBubbleController : UIControllerBase
 			{
 				continue;
 			}
-			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024ZAe<HomeBuilding>(value.ID);
+			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024Bce<HomeBuilding>(value.ID);
 			if (homeBuilding == null)
 			{
 				continue;
@@ -131,8 +131,8 @@ public class HomeBubbleController : UIControllerBase
 			ConfigDataHomeBuildingLevelInfo levelConfInfo = homeBuilding.GetConfig().GetLevelConfInfo(homeBuilding.GetLevel());
 			if (levelConfInfo != null)
 			{
-				int _2 = 0;
-				if (homeBuilding.GetLevel() == 0 && GameStaticVar.gamePlayer._0024aPD(levelConfInfo.Conditions, out _2))
+				int p2 = 0;
+				if (homeBuilding.GetLevel() == 0 && GameStaticVar.gamePlayer._0024cQD(levelConfInfo.Conditions, out p2))
 				{
 					BuildingSlotSetting buildingSlot2 = belongTask.GetBuildingSlot(value.BuildingType);
 					GetBubbleTipCtrl(num).ShowView(value.BuildingType, buildingSlot2.gameObject, belongTask);
@@ -145,13 +145,13 @@ public class HomeBubbleController : UIControllerBase
 	private void ShowGiftBubble()
 	{
 		m_giftPool.Deactive();
-		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in GameStaticVar.gamePlayer._0024dbe().ToDictionary((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Key, (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Value))
+		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in GameStaticVar.gamePlayer._0024fce().ToDictionary((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Key, (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Value))
 		{
 			if (item.Value.HasGift)
 			{
-				bool  = false;
-				HomeDecBubbleUIItemController homeDecBubbleUIItemController = m_giftPool.Allocate(out );
-				if ()
+				bool p = false;
+				HomeDecBubbleUIItemController homeDecBubbleUIItemController = m_giftPool.Allocate(out p);
+				if (p)
 				{
 					homeDecBubbleUIItemController.OnActionClick += CtrlOnOnActionClick;
 				}
@@ -169,43 +169,41 @@ public class HomeBubbleController : UIControllerBase
 	{
 		foreach (HomeBuildingUpgradeItemUIController item in m_upgradeTipPool)
 		{
-			item.SetActiveSafely(_1: false);
+			item.SetActiveSafely(p2: false);
 		}
 		Dictionary<int, ConfigDataHomeBuildingInfo> allConfigDataHomeBuildingInfo = ConfigDataLoader.Instance.GetAllConfigDataHomeBuildingInfo();
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataHomeBuildingInfo> item2 in allConfigDataHomeBuildingInfo)
 		{
 			ConfigDataHomeBuildingInfo value = item2.Value;
-			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024ZAe<HomeBuilding>(value.ID);
+			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024Bce<HomeBuilding>(value.ID);
 			if (homeBuilding != null && HomeUtility.CanFirstUpgrade(homeBuilding))
 			{
-				HomeBuildingUpgradeItemUIController upgradeTipCtrl = GetUpgradeTipCtrl(num);
-				BuildingSlotSetting buildingSlot = belongTask.GetBuildingSlot(value.BuildingType);
-				upgradeTipCtrl.ShowView(value.BuildingType, buildingSlot.gameObject, belongTask);
+				GetUpgradeTipCtrl(num).ShowView(p2: belongTask.GetBuildingSlot(value.BuildingType).gameObject, p1: value.BuildingType, p3: belongTask);
 				num++;
 			}
 		}
 	}
 
-	private void CtrlOnOnActionClick(HomeDecBubbleUIItemController _1)
+	private void CtrlOnOnActionClick(HomeDecBubbleUIItemController p1)
 	{
 		if (OnSceneActorClick != null)
 		{
-			OnSceneActorClick(_1);
+			OnSceneActorClick(p1);
 		}
 	}
 
-	private HomeBubbleTipItemUIController GetBubbleTipCtrl(int _1)
+	private HomeBubbleTipItemUIController GetBubbleTipCtrl(int p1)
 	{
 		HomeBubbleTipItemUIController homeBubbleTipItemUIController = null;
-		if (_1 < m_tipPool.Count)
+		if (p1 < m_tipPool.Count)
 		{
-			homeBubbleTipItemUIController = m_tipPool.get_Item(_1);
-			homeBubbleTipItemUIController.SetActiveSafely(_1: true);
+			homeBubbleTipItemUIController = m_tipPool.get_Item(p1);
+			homeBubbleTipItemUIController.SetActiveSafely(p2: true);
 			return homeBubbleTipItemUIController;
 		}
 		homeBubbleTipItemUIController = CreateBubbleTipCtrl();
-		homeBubbleTipItemUIController.SetActiveSafely(_1: true);
+		homeBubbleTipItemUIController.SetActiveSafely(p2: true);
 		m_tipPool.Add(homeBubbleTipItemUIController);
 		return homeBubbleTipItemUIController;
 	}
@@ -218,17 +216,17 @@ public class HomeBubbleController : UIControllerBase
 		return result;
 	}
 
-	private HomeBuildingUpgradeItemUIController GetUpgradeTipCtrl(int _1)
+	private HomeBuildingUpgradeItemUIController GetUpgradeTipCtrl(int p1)
 	{
 		HomeBuildingUpgradeItemUIController homeBuildingUpgradeItemUIController = null;
-		if (_1 < m_upgradeTipPool.Count)
+		if (p1 < m_upgradeTipPool.Count)
 		{
-			homeBuildingUpgradeItemUIController = m_upgradeTipPool.get_Item(_1);
-			homeBuildingUpgradeItemUIController.SetActiveSafely(_1: true);
+			homeBuildingUpgradeItemUIController = m_upgradeTipPool.get_Item(p1);
+			homeBuildingUpgradeItemUIController.SetActiveSafely(p2: true);
 			return homeBuildingUpgradeItemUIController;
 		}
 		homeBuildingUpgradeItemUIController = CreateUpgradeTipCtrl();
-		homeBuildingUpgradeItemUIController.SetActiveSafely(_1: true);
+		homeBuildingUpgradeItemUIController.SetActiveSafely(p2: true);
 		m_upgradeTipPool.Add(homeBuildingUpgradeItemUIController);
 		return homeBuildingUpgradeItemUIController;
 	}

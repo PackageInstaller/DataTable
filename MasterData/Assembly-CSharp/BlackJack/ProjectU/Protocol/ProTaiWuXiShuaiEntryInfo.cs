@@ -176,22 +176,22 @@ public sealed class ProTaiWuXiShuaiEntryInfo : IMessage<ProTaiWuXiShuaiEntryInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProTaiWuXiShuaiEntryInfo(ProTaiWuXiShuaiEntryInfo _1)
+	public ProTaiWuXiShuaiEntryInfo(ProTaiWuXiShuaiEntryInfo p1)
 		: this()
 	{
-		EntryId_ = _1.EntryId_;
-		CricketLuck_ = _1.CricketLuck_;
-		CricketUidSeed_ = _1.CricketUidSeed_;
-		CatchNodeStates_ = _1.CatchNodeStates_.Clone();
-		CricketInfos_ = _1.CricketInfos_.Clone();
-		HandbookInfos_ = _1.HandbookInfos_.Clone();
-		HandbookRewardOfNum_ = _1.HandbookRewardOfNum_;
-		PassedMasterNodeIds_ = _1.PassedMasterNodeIds_.Clone();
-		ReceivedTreasureNodeIds_ = _1.ReceivedTreasureNodeIds_.Clone();
-		ToolInfos_ = _1.ToolInfos_.Clone();
-		CurCaptureSeason_ = ((_1.CurCaptureSeason_ != null) ? _1.CurCaptureSeason_.Clone() : null);
-		CommonCricketUids_ = _1.CommonCricketUids_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EntryId_ = p1.EntryId_;
+		CricketLuck_ = p1.CricketLuck_;
+		CricketUidSeed_ = p1.CricketUidSeed_;
+		CatchNodeStates_ = p1.CatchNodeStates_.Clone();
+		CricketInfos_ = p1.CricketInfos_.Clone();
+		HandbookInfos_ = p1.HandbookInfos_.Clone();
+		HandbookRewardOfNum_ = p1.HandbookRewardOfNum_;
+		PassedMasterNodeIds_ = p1.PassedMasterNodeIds_.Clone();
+		ReceivedTreasureNodeIds_ = p1.ReceivedTreasureNodeIds_.Clone();
+		ToolInfos_ = p1.ToolInfos_.Clone();
+		CurCaptureSeason_ = ((p1.CurCaptureSeason_ != null) ? p1.CurCaptureSeason_.Clone() : null);
+		CommonCricketUids_ = p1.CommonCricketUids_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,71 +201,71 @@ public sealed class ProTaiWuXiShuaiEntryInfo : IMessage<ProTaiWuXiShuaiEntryInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTaiWuXiShuaiEntryInfo);
+		return Equals(p1 as ProTaiWuXiShuaiEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTaiWuXiShuaiEntryInfo _1)
+	public bool Equals(ProTaiWuXiShuaiEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (CricketLuck != _1.CricketLuck)
+		if (CricketLuck != p1.CricketLuck)
 		{
 			return false;
 		}
-		if (CricketUidSeed != _1.CricketUidSeed)
+		if (CricketUidSeed != p1.CricketUidSeed)
 		{
 			return false;
 		}
-		if (!CatchNodeStates_.Equals(_1.CatchNodeStates_))
+		if (!CatchNodeStates_.Equals(p1.CatchNodeStates_))
 		{
 			return false;
 		}
-		if (!CricketInfos_.Equals(_1.CricketInfos_))
+		if (!CricketInfos_.Equals(p1.CricketInfos_))
 		{
 			return false;
 		}
-		if (!HandbookInfos_.Equals(_1.HandbookInfos_))
+		if (!HandbookInfos_.Equals(p1.HandbookInfos_))
 		{
 			return false;
 		}
-		if (HandbookRewardOfNum != _1.HandbookRewardOfNum)
+		if (HandbookRewardOfNum != p1.HandbookRewardOfNum)
 		{
 			return false;
 		}
-		if (!PassedMasterNodeIds_.Equals(_1.PassedMasterNodeIds_))
+		if (!PassedMasterNodeIds_.Equals(p1.PassedMasterNodeIds_))
 		{
 			return false;
 		}
-		if (!ReceivedTreasureNodeIds_.Equals(_1.ReceivedTreasureNodeIds_))
+		if (!ReceivedTreasureNodeIds_.Equals(p1.ReceivedTreasureNodeIds_))
 		{
 			return false;
 		}
-		if (!ToolInfos_.Equals(_1.ToolInfos_))
+		if (!ToolInfos_.Equals(p1.ToolInfos_))
 		{
 			return false;
 		}
-		if (!object.Equals(CurCaptureSeason, _1.CurCaptureSeason))
+		if (!object.Equals(CurCaptureSeason, p1.CurCaptureSeason))
 		{
 			return false;
 		}
-		if (!CommonCricketUids_.Equals(_1.CommonCricketUids_))
+		if (!CommonCricketUids_.Equals(p1.CommonCricketUids_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -313,43 +313,43 @@ public sealed class ProTaiWuXiShuaiEntryInfo : IMessage<ProTaiWuXiShuaiEntryInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EntryId);
 		}
 		if (CricketLuck != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CricketLuck);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CricketLuck);
 		}
 		if (CricketUidSeed != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(CricketUidSeed);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(CricketUidSeed);
 		}
-		CatchNodeStates_.WriteTo(_1, _repeated_CatchNodeStates_codec);
-		CricketInfos_.WriteTo(_1, _repeated_CricketInfos_codec);
-		HandbookInfos_.WriteTo(_1, _repeated_HandbookInfos_codec);
+		CatchNodeStates_.WriteTo(p1, _repeated_CatchNodeStates_codec);
+		CricketInfos_.WriteTo(p1, _repeated_CricketInfos_codec);
+		HandbookInfos_.WriteTo(p1, _repeated_HandbookInfos_codec);
 		if (HandbookRewardOfNum != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(HandbookRewardOfNum);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(HandbookRewardOfNum);
 		}
-		PassedMasterNodeIds_.WriteTo(_1, _repeated_PassedMasterNodeIds_codec);
-		ReceivedTreasureNodeIds_.WriteTo(_1, _repeated_ReceivedTreasureNodeIds_codec);
-		ToolInfos_.WriteTo(_1, _repeated_ToolInfos_codec);
+		PassedMasterNodeIds_.WriteTo(p1, _repeated_PassedMasterNodeIds_codec);
+		ReceivedTreasureNodeIds_.WriteTo(p1, _repeated_ReceivedTreasureNodeIds_codec);
+		ToolInfos_.WriteTo(p1, _repeated_ToolInfos_codec);
 		if (CurCaptureSeason_ != null)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteMessage(CurCaptureSeason);
+			p1.WriteRawTag(90);
+			p1.WriteMessage(CurCaptureSeason);
 		}
-		CommonCricketUids_.WriteTo(_1, _repeated_CommonCricketUids_codec);
+		CommonCricketUids_.WriteTo(p1, _repeated_CommonCricketUids_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -392,98 +392,98 @@ public sealed class ProTaiWuXiShuaiEntryInfo : IMessage<ProTaiWuXiShuaiEntryInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTaiWuXiShuaiEntryInfo _1)
+	public void MergeFrom(ProTaiWuXiShuaiEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.EntryId != 0)
+		if (p1.EntryId != 0)
 		{
-			EntryId = _1.EntryId;
+			EntryId = p1.EntryId;
 		}
-		if (_1.CricketLuck != 0)
+		if (p1.CricketLuck != 0)
 		{
-			CricketLuck = _1.CricketLuck;
+			CricketLuck = p1.CricketLuck;
 		}
-		if (_1.CricketUidSeed != 0L)
+		if (p1.CricketUidSeed != 0L)
 		{
-			CricketUidSeed = _1.CricketUidSeed;
+			CricketUidSeed = p1.CricketUidSeed;
 		}
-		CatchNodeStates_.Add(_1.CatchNodeStates_);
-		CricketInfos_.Add(_1.CricketInfos_);
-		HandbookInfos_.Add(_1.HandbookInfos_);
-		if (_1.HandbookRewardOfNum != 0)
+		CatchNodeStates_.Add(p1.CatchNodeStates_);
+		CricketInfos_.Add(p1.CricketInfos_);
+		HandbookInfos_.Add(p1.HandbookInfos_);
+		if (p1.HandbookRewardOfNum != 0)
 		{
-			HandbookRewardOfNum = _1.HandbookRewardOfNum;
+			HandbookRewardOfNum = p1.HandbookRewardOfNum;
 		}
-		PassedMasterNodeIds_.Add(_1.PassedMasterNodeIds_);
-		ReceivedTreasureNodeIds_.Add(_1.ReceivedTreasureNodeIds_);
-		ToolInfos_.Add(_1.ToolInfos_);
-		if (_1.CurCaptureSeason_ != null)
+		PassedMasterNodeIds_.Add(p1.PassedMasterNodeIds_);
+		ReceivedTreasureNodeIds_.Add(p1.ReceivedTreasureNodeIds_);
+		ToolInfos_.Add(p1.ToolInfos_);
+		if (p1.CurCaptureSeason_ != null)
 		{
 			if (CurCaptureSeason_ == null)
 			{
 				CurCaptureSeason_ = new ProTaiWuXiShuaiCaptureSessionInfo();
 			}
-			CurCaptureSeason.MergeFrom(_1.CurCaptureSeason);
+			CurCaptureSeason.MergeFrom(p1.CurCaptureSeason);
 		}
-		CommonCricketUids_.Add(_1.CommonCricketUids_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		CommonCricketUids_.Add(p1.CommonCricketUids_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 16u:
-				CricketLuck = _1.ReadInt32();
+				CricketLuck = p1.ReadInt32();
 				break;
 			case 24u:
-				CricketUidSeed = _1.ReadInt64();
+				CricketUidSeed = p1.ReadInt64();
 				break;
 			case 34u:
-				CatchNodeStates_.AddEntriesFrom(_1, _repeated_CatchNodeStates_codec);
+				CatchNodeStates_.AddEntriesFrom(p1, _repeated_CatchNodeStates_codec);
 				break;
 			case 42u:
-				CricketInfos_.AddEntriesFrom(_1, _repeated_CricketInfos_codec);
+				CricketInfos_.AddEntriesFrom(p1, _repeated_CricketInfos_codec);
 				break;
 			case 50u:
-				HandbookInfos_.AddEntriesFrom(_1, _repeated_HandbookInfos_codec);
+				HandbookInfos_.AddEntriesFrom(p1, _repeated_HandbookInfos_codec);
 				break;
 			case 56u:
-				HandbookRewardOfNum = _1.ReadInt32();
+				HandbookRewardOfNum = p1.ReadInt32();
 				break;
 			case 66u:
-				PassedMasterNodeIds_.AddEntriesFrom(_1, _repeated_PassedMasterNodeIds_codec);
+				PassedMasterNodeIds_.AddEntriesFrom(p1, _repeated_PassedMasterNodeIds_codec);
 				break;
 			case 72u:
 			case 74u:
-				ReceivedTreasureNodeIds_.AddEntriesFrom(_1, _repeated_ReceivedTreasureNodeIds_codec);
+				ReceivedTreasureNodeIds_.AddEntriesFrom(p1, _repeated_ReceivedTreasureNodeIds_codec);
 				break;
 			case 82u:
-				ToolInfos_.AddEntriesFrom(_1, _repeated_ToolInfos_codec);
+				ToolInfos_.AddEntriesFrom(p1, _repeated_ToolInfos_codec);
 				break;
 			case 90u:
 				if (CurCaptureSeason_ == null)
 				{
 					CurCaptureSeason_ = new ProTaiWuXiShuaiCaptureSessionInfo();
 				}
-				_1.ReadMessage(CurCaptureSeason_);
+				p1.ReadMessage(CurCaptureSeason_);
 				break;
 			case 96u:
 			case 98u:
-				CommonCricketUids_.AddEntriesFrom(_1, _repeated_CommonCricketUids_codec);
+				CommonCricketUids_.AddEntriesFrom(p1, _repeated_CommonCricketUids_codec);
 				break;
 			}
 		}

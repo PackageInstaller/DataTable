@@ -14,11 +14,11 @@ public class GuildStartExpeditNetWork : NetWorkTaskBase
 
 	public int BossId => m_bossId;
 
-	public GuildStartExpeditNetWork(ulong _1, int _1, List<int> _1)
+	public GuildStartExpeditNetWork(ulong p1, int p2, List<int> p3)
 	{
-		m_activityInstanceId = _1;
-		m_bossId = _1;
-		m_characters = _1;
+		m_activityInstanceId = p1;
+		m_bossId = p2;
+		m_characters = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -49,9 +49,9 @@ public class GuildStartExpeditNetWork : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildExpeditionAck(int _1)
+	private void OnGuildExpeditionAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

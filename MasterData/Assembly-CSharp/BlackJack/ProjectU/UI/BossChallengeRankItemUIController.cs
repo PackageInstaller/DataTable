@@ -32,116 +32,116 @@ public class BossChallengeRankItemUIController : RankingListItemController
 		m_squadDetailButton.OnClick.AddListener(OnSquadDetailButtonClick);
 	}
 
-	public override void ShowSelfInfo(RankingListType _1, RankingListInfo _1)
+	public override void ShowSelfInfo(RankingListType p1, RankingListInfo p2)
 	{
-		m_userInfo = GameStaticVar.gamePlayer._0024gyD();
+		m_userInfo = GameStaticVar.gamePlayer._0024izD();
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
 		ShowCGTween();
-		UIUtility.SetPlayerHead(RankingListUIUtil.GetBottomSummaryInfo(_1), CharImage, RarityImage, FrameImage, _1: false);
-		LevelText.text = projectUPlayerContext.GamePlayer._0024uiD().ToString();
+		UIUtility.SetPlayerHead(RankingListUIUtil.GetBottomSummaryInfo(p1), CharImage, RarityImage, FrameImage, p5: false);
+		LevelText.text = projectUPlayerContext.GamePlayer._0024wjD().ToString();
 		NameTextState.SetToUIStateExtra("Self");
-		NameTextSelf.text = RankingListUIUtil.GetBottomName(_1);
-		RankingListUIUtil.SetBottomNameplate(_1, m_nameTagDummy);
+		NameTextSelf.text = RankingListUIUtil.GetBottomName(p1);
+		RankingListUIUtil.SetBottomNameplate(p1, m_nameTagDummy);
 		SwitchState.SetToUIStateExtra("Self");
-		bool flag = RankingListUIUtil.IsMeInRank(_1);
-		string text = ((!flag) ? "selfnothing" : "NumSelf");
+		bool flag = RankingListUIUtil.IsMeInRank(p2);
+		string p3 = ((!flag) ? "selfnothing" : "NumSelf");
 		if (flag)
 		{
-			if (_1.CurrRank == 1)
+			if (p2.CurrRank == 1)
 			{
-				text = "one";
+				p3 = "one";
 			}
-			if (_1.CurrRank == 2)
+			if (p2.CurrRank == 2)
 			{
-				text = "two";
+				p3 = "two";
 			}
-			if (_1.CurrRank == 3)
+			if (p2.CurrRank == 3)
 			{
-				text = "three";
+				p3 = "three";
 			}
 		}
-		NumState.SetToUIStateExtra(text);
-		NumSelfText.text = ((!flag) ? string.Empty : _1.CurrRank.ToString());
-		int num = (flag ? SwitchScoreToDifficulty(_1.Score) : 0);
-		int num2 = (flag ? SwitchScoreToRoundCount(_1.Score) : 0);
-		m_difficultyText.text = GetDifficultyStr(_1, num, flag);
-		m_roundText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziEndTurn), flag ? num2.ToString() : "-");
+		NumState.SetToUIStateExtra(p3);
+		NumSelfText.text = ((!flag) ? string.Empty : p2.CurrRank.ToString());
+		int p4 = (flag ? SwitchScoreToDifficulty(p2.Score) : 0);
+		int num = (flag ? SwitchScoreToRoundCount(p2.Score) : 0);
+		m_difficultyText.text = GetDifficultyStr(p1, p4, flag);
+		m_roundText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziEndTurn), flag ? num.ToString() : "-");
 	}
 
-	public override void ShowSelfInfo(RankingListType _1, int _1, int _1)
+	public override void ShowSelfInfo(RankingListType p1, int p2, int p3)
 	{
-		m_userInfo = GameStaticVar.gamePlayer._0024gyD();
+		m_userInfo = GameStaticVar.gamePlayer._0024izD();
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
 		ShowCGTween();
-		UIUtility.SetPlayerHead(RankingListUIUtil.GetBottomSummaryInfo(_1), CharImage, RarityImage, FrameImage, _1: false);
-		LevelText.text = projectUPlayerContext.GamePlayer._0024uiD().ToString();
+		UIUtility.SetPlayerHead(RankingListUIUtil.GetBottomSummaryInfo(p1), CharImage, RarityImage, FrameImage, p5: false);
+		LevelText.text = projectUPlayerContext.GamePlayer._0024wjD().ToString();
 		NameTextState.SetToUIStateExtra("Self");
-		NameTextSelf.text = RankingListUIUtil.GetBottomName(_1);
-		RankingListUIUtil.SetBottomNameplate(_1, m_nameTagDummy);
+		NameTextSelf.text = RankingListUIUtil.GetBottomName(p1);
+		RankingListUIUtil.SetBottomNameplate(p1, m_nameTagDummy);
 		SwitchState.SetToUIStateExtra("Self");
-		bool flag = _1 > 0;
-		string text = ((!flag) ? "selfnothing" : "NumSelf");
+		bool flag = p2 > 0;
+		string p4 = ((!flag) ? "selfnothing" : "NumSelf");
 		if (flag)
 		{
-			if (_1 == 1)
+			if (p2 == 1)
 			{
-				text = "one";
+				p4 = "one";
 			}
-			if (_1 == 2)
+			if (p2 == 2)
 			{
-				text = "two";
+				p4 = "two";
 			}
-			if (_1 == 3)
+			if (p2 == 3)
 			{
-				text = "three";
+				p4 = "three";
 			}
 		}
-		NumState.SetToUIStateExtra(text);
-		NumSelfText.text = ((!flag) ? string.Empty : _1.ToString());
-		int num = (flag ? SwitchScoreToDifficulty(_1) : 0);
-		int num2 = (flag ? SwitchScoreToRoundCount(_1) : 0);
-		m_difficultyText.text = GetDifficultyStr(_1, num, flag);
-		m_roundText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziEndTurn), flag ? num2.ToString() : "-");
+		NumState.SetToUIStateExtra(p4);
+		NumSelfText.text = ((!flag) ? string.Empty : p2.ToString());
+		int p5 = (flag ? SwitchScoreToDifficulty(p3) : 0);
+		int num = (flag ? SwitchScoreToRoundCount(p3) : 0);
+		m_difficultyText.text = GetDifficultyStr(p1, p5, flag);
+		m_roundText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziEndTurn), flag ? num.ToString() : "-");
 	}
 
-	protected override void ShowPlayerInfoImp(UserSummary _1, RankingListType _1, int _1, string _1)
+	protected override void ShowPlayerInfoImp(UserSummary p1, RankingListType p2, int p3, string p4)
 	{
-		m_userInfo = _1;
+		m_userInfo = p1;
 		ShowCGTween();
 		SwitchState.SetToUIStateExtra((ItemIndex % 2 == 0) ? "White" : "Empty");
-		string text;
+		string p5;
 		if (ItemIndex != 0)
 		{
 			if (ItemIndex == 1)
 			{
-				text = "two";
+				p5 = "two";
 			}
 			else
 			{
-				text = ((ItemIndex == 2) ? "three" : "Num");
+				p5 = ((ItemIndex == 2) ? "three" : "Num");
 			}
 		}
 		else
 		{
-			text = "one";
+			p5 = "one";
 		}
-		NumState.SetToUIStateExtra(text);
+		NumState.SetToUIStateExtra(p5);
 		NumText.text = (ItemIndex + 1).ToString();
-		UIUtility.SetPlayerHead(_1, CharImage, RarityImage, FrameImage, _1: false);
-		LevelText.text = _1.Level.ToString();
+		UIUtility.SetPlayerHead(p1, CharImage, RarityImage, FrameImage, p5: false);
+		LevelText.text = p1.Level.ToString();
 		NameTextState.SetToUIStateExtra("Normal");
-		NameText.text = _1;
-		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.EquipTitleId);
-		int num = SwitchScoreToDifficulty(_1);
-		int num2 = SwitchScoreToRoundCount(_1);
-		m_difficultyText.text = GetDifficultyStr(_1, num);
-		m_roundText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziEndTurn), num2.ToString());
+		NameText.text = p4;
+		UIUtility.SetPlayerNameplate(m_nameTagDummy, p1.EquipTitleId);
+		int p6 = SwitchScoreToDifficulty(p3);
+		int num = SwitchScoreToRoundCount(p3);
+		m_difficultyText.text = GetDifficultyStr(p2, p6);
+		m_roundText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziEndTurn), num.ToString());
 	}
 
 	private void OnSquadDetailButtonClick()
@@ -152,30 +152,30 @@ public class BossChallengeRankItemUIController : RankingListItemController
 		}
 	}
 
-	private int SwitchScoreToDifficulty(int _1)
+	private int SwitchScoreToDifficulty(int p1)
 	{
-		if (m_scoreInfo == null || m_scoreInfo.Score != _1)
+		if (m_scoreInfo == null || m_scoreInfo.Score != p1)
 		{
-			m_scoreInfo = BossChallengeExResultScoreInfo._0024kfb(_1);
+			m_scoreInfo = BossChallengeExResultScoreInfo._0024qFb(p1);
 		}
 		return m_scoreInfo.Difficulty;
 	}
 
-	private int SwitchScoreToRoundCount(int _1)
+	private int SwitchScoreToRoundCount(int p1)
 	{
-		if (m_scoreInfo == null || m_scoreInfo.Score != _1)
+		if (m_scoreInfo == null || m_scoreInfo.Score != p1)
 		{
-			m_scoreInfo = BossChallengeExResultScoreInfo._0024kfb(_1);
+			m_scoreInfo = BossChallengeExResultScoreInfo._0024qFb(p1);
 		}
 		return m_scoreInfo.RoundCount;
 	}
 
-	private string GetDifficultyStr(RankingListType _1, int _1, bool _1 = true)
+	private string GetDifficultyStr(RankingListType p1, int p2, bool p3 = true)
 	{
-		if (_1 == RankingListType.RankingListType_BossChallengeExTotalScore)
+		if (p1 == RankingListType.RankingListType_BossChallengeExTotalScore)
 		{
-			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordDifficulty), _1 ? _1.ToString() : "-");
+			return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanSwordDifficulty), p3 ? p2.ToString() : "-");
 		}
-		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoRankTip1), _1);
+		return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_FaBaoRankTip1), p2);
 	}
 }

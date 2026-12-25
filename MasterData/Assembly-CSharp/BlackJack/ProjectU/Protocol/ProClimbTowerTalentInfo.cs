@@ -71,13 +71,13 @@ public sealed class ProClimbTowerTalentInfo : IMessage<ProClimbTowerTalentInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProClimbTowerTalentInfo(ProClimbTowerTalentInfo _1)
+	public ProClimbTowerTalentInfo(ProClimbTowerTalentInfo p1)
 		: this()
 	{
-		TalentPoints_ = _1.TalentPoints_;
-		UsedTalentPoints_ = _1.UsedTalentPoints_;
-		UnlockedIds_ = _1.UnlockedIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TalentPoints_ = p1.TalentPoints_;
+		UsedTalentPoints_ = p1.UsedTalentPoints_;
+		UnlockedIds_ = p1.UnlockedIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProClimbTowerTalentInfo : IMessage<ProClimbTowerTalentInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProClimbTowerTalentInfo);
+		return Equals(p1 as ProClimbTowerTalentInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProClimbTowerTalentInfo _1)
+	public bool Equals(ProClimbTowerTalentInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TalentPoints != _1.TalentPoints)
+		if (TalentPoints != p1.TalentPoints)
 		{
 			return false;
 		}
-		if (UsedTalentPoints != _1.UsedTalentPoints)
+		if (UsedTalentPoints != p1.UsedTalentPoints)
 		{
 			return false;
 		}
-		if (!UnlockedIds_.Equals(_1.UnlockedIds_))
+		if (!UnlockedIds_.Equals(p1.UnlockedIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProClimbTowerTalentInfo : IMessage<ProClimbTowerTalentInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TalentPoints != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TalentPoints);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TalentPoints);
 		}
 		if (UsedTalentPoints != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(UsedTalentPoints);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(UsedTalentPoints);
 		}
-		UnlockedIds_.WriteTo(_1, _repeated_UnlockedIds_codec);
+		UnlockedIds_.WriteTo(p1, _repeated_UnlockedIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class ProClimbTowerTalentInfo : IMessage<ProClimbTowerTalentInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProClimbTowerTalentInfo _1)
+	public void MergeFrom(ProClimbTowerTalentInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TalentPoints != 0)
+			if (p1.TalentPoints != 0)
 			{
-				TalentPoints = _1.TalentPoints;
+				TalentPoints = p1.TalentPoints;
 			}
-			if (_1.UsedTalentPoints != 0)
+			if (p1.UsedTalentPoints != 0)
 			{
-				UsedTalentPoints = _1.UsedTalentPoints;
+				UsedTalentPoints = p1.UsedTalentPoints;
 			}
-			UnlockedIds_.Add(_1.UnlockedIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			UnlockedIds_.Add(p1.UnlockedIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TalentPoints = _1.ReadInt32();
+				TalentPoints = p1.ReadInt32();
 				break;
 			case 16u:
-				UsedTalentPoints = _1.ReadInt32();
+				UsedTalentPoints = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				UnlockedIds_.AddEntriesFrom(_1, _repeated_UnlockedIds_codec);
+				UnlockedIds_.AddEntriesFrom(p1, _repeated_UnlockedIds_codec);
 				break;
 			}
 		}

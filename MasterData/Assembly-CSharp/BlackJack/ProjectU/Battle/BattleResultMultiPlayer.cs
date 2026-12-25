@@ -31,23 +31,23 @@ public class BattleResultMultiPlayer : BattleResultBase
 		return true;
 	}
 
-	public void SetResult(object _1, BattleResultDataCollection _1)
+	public void SetResult(object p1, BattleResultDataCollection p2)
 	{
-		m_collection = _1;
-		OnSetResult(_1);
+		m_collection = p2;
+		OnSetResult(p1);
 		m_isReceiveResult = true;
-		if (_1 is GameSessionEndRewardInfo gameSessionEndRewardInfo)
+		if (p1 is GameSessionEndRewardInfo gameSessionEndRewardInfo)
 		{
 			m_battleStatisticsInfo = gameSessionEndRewardInfo.StatisticsInfo;
 		}
 		TryStartHandleResult();
 	}
 
-	protected virtual void OnSetResult(object _1)
+	protected virtual void OnSetResult(object p1)
 	{
-		if (_1 is GameSessionEndRewardInfo gameSessionEndRewardInfo)
+		if (p1 is GameSessionEndRewardInfo p2)
 		{
-			m_collection.CollectFromGameSessionAfterReceive(gameSessionEndRewardInfo);
+			m_collection.CollectFromGameSessionAfterReceive(p2);
 		}
 	}
 
@@ -63,10 +63,10 @@ public class BattleResultMultiPlayer : BattleResultBase
 		{
 			GameStaticVar.playerContext.m_replay = null;
 			GameStaticVar.playerContext.SetGameSessionOperateProxy(null);
-			GameStaticVar.gamePlayer._0024sTd(m_record, m_battleStatisticsInfo);
+			GameStaticVar.gamePlayer._0024uUd(m_record, m_battleStatisticsInfo);
 			CommonUtility.SetReconnectBattleId(0);
-			BattleResultStatInfo battleResultStatInfo = BattleStaticVar.mainBattle._0024gCd();
-			GameStaticVar.gamePlayer._0024PTd(battleResultStatInfo);
+			BattleResultStatInfo p = BattleStaticVar.mainBattle._0024iDd();
+			GameStaticVar.gamePlayer._0024RUd(p);
 			OnStartHandleResult();
 		}
 		else

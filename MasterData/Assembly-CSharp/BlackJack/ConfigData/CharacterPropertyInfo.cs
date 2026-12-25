@@ -61,12 +61,12 @@ public sealed class CharacterPropertyInfo : IMessage<CharacterPropertyInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public CharacterPropertyInfo(CharacterPropertyInfo _1)
+	public CharacterPropertyInfo(CharacterPropertyInfo p1)
 		: this()
 	{
-		PropertyId_ = _1.PropertyId_;
-		CharPropertyQuality_ = _1.CharPropertyQuality_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PropertyId_ = p1.PropertyId_;
+		CharPropertyQuality_ = p1.CharPropertyQuality_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class CharacterPropertyInfo : IMessage<CharacterPropertyInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CharacterPropertyInfo);
+		return Equals(p1 as CharacterPropertyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CharacterPropertyInfo _1)
+	public bool Equals(CharacterPropertyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PropertyId != _1.PropertyId)
+		if (PropertyId != p1.PropertyId)
 		{
 			return false;
 		}
-		if (CharPropertyQuality != _1.CharPropertyQuality)
+		if (CharPropertyQuality != p1.CharPropertyQuality)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class CharacterPropertyInfo : IMessage<CharacterPropertyInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PropertyId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PropertyId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PropertyId);
 		}
 		if (CharPropertyQuality != CharPropertyQuality.CharPropertyQuality_Unknow)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteEnum((int)CharPropertyQuality);
+			p1.WriteRawTag(16);
+			p1.WriteEnum((int)CharPropertyQuality);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class CharacterPropertyInfo : IMessage<CharacterPropertyInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CharacterPropertyInfo _1)
+	public void MergeFrom(CharacterPropertyInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PropertyId != 0)
+			if (p1.PropertyId != 0)
 			{
-				PropertyId = _1.PropertyId;
+				PropertyId = p1.PropertyId;
 			}
-			if (_1.CharPropertyQuality != CharPropertyQuality.CharPropertyQuality_Unknow)
+			if (p1.CharPropertyQuality != CharPropertyQuality.CharPropertyQuality_Unknow)
 			{
-				CharPropertyQuality = _1.CharPropertyQuality;
+				CharPropertyQuality = p1.CharPropertyQuality;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PropertyId = _1.ReadInt32();
+				PropertyId = p1.ReadInt32();
 				break;
 			case 16u:
-				CharPropertyQuality_ = (CharPropertyQuality)_1.ReadEnum();
+				CharPropertyQuality_ = (CharPropertyQuality)p1.ReadEnum();
 				break;
 			}
 		}

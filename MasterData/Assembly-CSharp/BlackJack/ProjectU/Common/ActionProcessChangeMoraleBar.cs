@@ -8,8 +8,8 @@ public class ActionProcessChangeMoraleBar : ActionProcess
 
 	public int m_value;
 
-	public ActionProcessChangeMoraleBar(int _1)
-		: base(_1)
+	public ActionProcessChangeMoraleBar(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ChangeMoraleBar;
 	}

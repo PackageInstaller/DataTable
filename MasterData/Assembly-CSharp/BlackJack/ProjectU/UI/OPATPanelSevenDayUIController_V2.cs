@@ -24,15 +24,15 @@ public class OPATPanelSevenDayUIController_V2 : OPATPanelBaseUIController
 
 	private ButtonEx m_charDescButton;
 
-	public static bool HasRedPoint(ILBOperationalActivityBase _1)
+	public static bool HasRedPoint(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null || !_1._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (p1 == null || !p1._0024kke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			return false;
 		}
-		foreach (ActivityParam operationalActivityParm in _1._0024QIe().OperationalActivityParms)
+		foreach (ActivityParam operationalActivityParm in p1._0024Fke().OperationalActivityParms)
 		{
-			if (OperateActivityUIUtil.CanMissionGetReward(_1, operationalActivityParm))
+			if (OperateActivityUIUtil.CanMissionGetReward(p1, operationalActivityParm))
 			{
 				return true;
 			}
@@ -40,28 +40,28 @@ public class OPATPanelSevenDayUIController_V2 : OPATPanelBaseUIController
 		return false;
 	}
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		m_info = _1;
-		base.UpdateInfo(_1);
-		if (_1 == null)
+		m_info = p1;
+		base.UpdateInfo(p1);
+		if (p1 == null)
 		{
 			return;
 		}
-		RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
+		RepeatedField<ActivityParam> operationalActivityParms = p1._0024Fke().OperationalActivityParms;
 		for (int i = 0; i < operationalActivityParms.Count; i++)
 		{
 			if (m_itemList.Count > i)
 			{
-				m_itemList.get_Item(i).UpdateItem(i, m_info, operationalActivityParms.get_Item(i), _1._0024QIe().Reward.GetValueSafely(i, 0));
+				m_itemList.get_Item(i).UpdateItem(i, m_info, operationalActivityParms.get_Item(i), p1._0024Fke().Reward.GetValueSafely(i, 0));
 			}
 		}
-		string arg = _1._0024RIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-		string arg2 = _1._0024sIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-		m_timeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime), arg, arg2));
-		List<EmbedMissionInfoForClient> list = (m_info as ILBMissionOperationalActivityBase)._0024NIe();
-		string text = $"<color=#FB8A36>{list.get_Item(list.Count - 1).Progress}</color><color=#FFFEB9>/{list.get_Item(list.Count - 1).MaxProgress}</color>";
-		m_signTimeText.SetTextSafely(text);
+		string arg = p1._0024Gke().ToString(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+		string arg2 = p1._0024hke().ToString(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+		m_timeText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityTime), arg, arg2));
+		List<EmbedMissionInfoForClient> list = (m_info as ILBMissionOperationalActivityBase)._0024Cke();
+		string p2 = $"<color=#FB8A36>{list.get_Item(list.Count - 1).Progress}</color><color=#FFFEB9>/{list.get_Item(list.Count - 1).MaxProgress}</color>";
+		m_signTimeText.SetTextSafely(p2);
 	}
 
 	public override void CloseInfo()
@@ -87,20 +87,20 @@ public class OPATPanelSevenDayUIController_V2 : OPATPanelBaseUIController
 		m_charDescButton.onClick.AddListener(OnCharDescButtonClick);
 	}
 
-	private void OnItemIconClick(int _1, GameObject _1)
+	private void OnItemIconClick(int p1, GameObject p2)
 	{
-		if (!OperateActivityUIUtil.CanMissionGetReward(m_info, m_info._0024QIe().OperationalActivityParms.GetValueSafely(_1)))
+		if (!OperateActivityUIUtil.CanMissionGetReward(m_info, m_info._0024Fke().OperationalActivityParms.GetValueSafely(p1)))
 		{
-			int valueSafely = m_info._0024QIe().Reward.GetValueSafely(_1, 0);
+			int valueSafely = m_info._0024Fke().Reward.GetValueSafely(p1, 0);
 			List<ItemInfo> list = new List<ItemInfo>();
 			UIUtility.AddItemInfoToListByDropGroup(valueSafely, list);
 			if (list.Count > 0)
 			{
-				CommonUITask.Instance.ShowItemDescView(list.get_Item(0).ItemType, list.get_Item(0).ItemId, _1);
+				CommonUITask.Instance.ShowItemDescView(list.get_Item(0).ItemType, list.get_Item(0).ItemId, p2);
 			}
 			return;
 		}
-		if (GameStaticVar.gamePlayer._0024RhD())
+		if (GameStaticVar.gamePlayer._0024TiD())
 		{
 			TipWindowUITask.ShowTipWindow(3001, TipWindowUITask.TipType.Normal);
 			return;
@@ -119,10 +119,10 @@ public class OPATPanelSevenDayUIController_V2 : OPATPanelBaseUIController
 					ShowRewardUITask.StartUITask(operationalActivityGainRewardBatchNetTask2.RewardItems);
 				}
 			}
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(m_info._0024pIe());
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(m_info._0024eke());
 			if (iLBOperationalActivityBase != null)
 			{
-				OperateActivityUITask.UpdateTask(iLBOperationalActivityBase._0024PIe());
+				OperateActivityUITask.UpdateTask(iLBOperationalActivityBase._0024Eke());
 				UpdateInfo(iLBOperationalActivityBase);
 			}
 			else
@@ -135,7 +135,7 @@ public class OPATPanelSevenDayUIController_V2 : OPATPanelBaseUIController
 
 	private void OnCharDescButtonClick()
 	{
-		ConfigDataOperationalActivityExtension configDataOperationalActivityExtension = ConfigDataLoader.Instance.GetConfigDataOperationalActivityExtension(m_info._0024pIe());
+		ConfigDataOperationalActivityExtension configDataOperationalActivityExtension = ConfigDataLoader.Instance.GetConfigDataOperationalActivityExtension(m_info._0024eke());
 		if (configDataOperationalActivityExtension == null)
 		{
 			return;

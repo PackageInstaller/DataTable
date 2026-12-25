@@ -10,17 +10,17 @@ public class BattleGridDangerRange : BattleGridPrefab
 
 	public override Vector3 Offset => new Vector3(0f, 0.0001f, 0f);
 
-	public BattleGridDangerRange(GameObject _1)
-		: base(_1)
+	public BattleGridDangerRange(GameObject p1)
+		: base(p1)
 	{
-		_1.transform.rotation = Quaternion.identity;
-		_1.transform.localScale = Vector3.one;
+		p1.transform.rotation = Quaternion.identity;
+		p1.transform.localScale = Vector3.one;
 	}
 
-	public void InitRendererComponent(Mesh _1)
+	public void InitRendererComponent(Mesh p1)
 	{
 		m_decalMeshFilter = m_gameObject.GetOrAddComponent<MeshFilter>();
-		m_decalMeshFilter.sharedMesh = _1;
+		m_decalMeshFilter.sharedMesh = p1;
 		UpdateVertexColor(new Color(0f, 0f, 0f, 0f));
 		m_decalMeshRenderer = m_gameObject.GetOrAddComponent<MeshRenderer>();
 		m_decalMeshRenderer.lightProbeUsage = LightProbeUsage.Off;
@@ -29,46 +29,46 @@ public class BattleGridDangerRange : BattleGridPrefab
 		m_decalMeshRenderer.shadowCastingMode = ShadowCastingMode.Off;
 	}
 
-	public void UpdateGridMaterial(ref Color _1, ref Material _1)
+	public void UpdateGridMaterial(ref Color p1, ref Material p2)
 	{
-		m_decalMeshRenderer.material = _1;
-		UpdateVertexColor(_1);
+		m_decalMeshRenderer.material = p2;
+		UpdateVertexColor(p1);
 	}
 
-	public DangerRangeGridType CalculateGridTypeAndRotation(BattleGrid _1, BattleGrid _1, BattleGrid _1, BattleGrid _1, BattleGrid _1, BattleGrid _1, BattleGrid _1, BattleGrid _1)
+	public DangerRangeGridType CalculateGridTypeAndRotation(BattleGrid p1, BattleGrid p2, BattleGrid p3, BattleGrid p4, BattleGrid p5, BattleGrid p6, BattleGrid p7, BattleGrid p8)
 	{
 		DangerRangeGridType result = DangerRangeGridType.Edge0Corner0;
 		int num = 0;
-		if (_1 == null)
+		if (p1 == null)
 		{
 			num++;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			num++;
 		}
-		if (_1 == null)
+		if (p3 == null)
 		{
 			num++;
 		}
-		if (_1 == null)
+		if (p4 == null)
 		{
 			num++;
 		}
 		int num2 = 0;
-		if (_1 == null)
+		if (p5 == null)
 		{
 			num2++;
 		}
-		if (_1 == null)
+		if (p6 == null)
 		{
 			num2++;
 		}
-		if (_1 == null)
+		if (p7 == null)
 		{
 			num2++;
 		}
-		if (_1 == null)
+		if (p8 == null)
 		{
 			num2++;
 		}
@@ -83,63 +83,63 @@ public class BattleGridDangerRange : BattleGridPrefab
 				break;
 			case 3:
 				result = DangerRangeGridType.Edge0Corner3;
-				if (_1 != null)
+				if (p5 != null)
 				{
 					m_rotate = 180f;
 				}
-				else if (_1 != null)
+				else if (p6 != null)
 				{
 					m_rotate = 90f;
 				}
-				else if (_1 != null)
+				else if (p7 != null)
 				{
 					m_rotate = 270f;
 				}
-				else if (_1 != null)
+				else if (p8 != null)
 				{
 					m_rotate = 0f;
 				}
 				break;
 			case 2:
-				if ((_1 == null && _1 == null) || (_1 == null && _1 == null))
+				if ((p5 == null && p8 == null) || (p6 == null && p7 == null))
 				{
 					result = DangerRangeGridType.Edge0Corner2Opposite;
-					m_rotate = ((_1 == null) ? 90 : 0);
+					m_rotate = ((p5 == null) ? 90 : 0);
 					break;
 				}
 				result = DangerRangeGridType.Edge0Corner2Neighbor;
-				if (_1 == null && _1 == null)
+				if (p5 == null && p6 == null)
 				{
 					m_rotate = 0f;
 				}
-				else if (_1 == null && _1 == null)
+				else if (p5 == null && p7 == null)
 				{
 					m_rotate = 90f;
 				}
-				else if (_1 == null && _1 == null)
+				else if (p8 == null && p6 == null)
 				{
 					m_rotate = 270f;
 				}
-				else if (_1 == null && _1 == null)
+				else if (p8 == null && p7 == null)
 				{
 					m_rotate = 180f;
 				}
 				break;
 			case 1:
 				result = DangerRangeGridType.Edge0Corner1;
-				if (_1 == null)
+				if (p5 == null)
 				{
 					m_rotate = 270f;
 				}
-				else if (_1 == null)
+				else if (p6 == null)
 				{
 					m_rotate = 180f;
 				}
-				else if (_1 == null)
+				else if (p7 == null)
 				{
 					m_rotate = 0f;
 				}
-				else if (_1 == null)
+				else if (p8 == null)
 				{
 					m_rotate = 90f;
 				}
@@ -152,113 +152,113 @@ public class BattleGridDangerRange : BattleGridPrefab
 			break;
 		case 1:
 			result = DangerRangeGridType.Edge1Corner0;
-			if (_1 == null)
+			if (p1 == null)
 			{
 				m_rotate = 90f;
-				if (_1 == null && _1 == null)
+				if (p7 == null && p8 == null)
 				{
 					result = DangerRangeGridType.Edge1Corner2;
 				}
-				else if (_1 == null)
+				else if (p7 == null)
 				{
 					result = DangerRangeGridType.Edge1Corner1Left;
 				}
-				else if (_1 == null)
+				else if (p8 == null)
 				{
 					result = DangerRangeGridType.Edge1Corner1Right;
 				}
 			}
-			else if (_1 == null)
+			else if (p2 == null)
 			{
 				m_rotate = 270f;
-				if (_1 == null && _1 == null)
+				if (p5 == null && p6 == null)
 				{
 					result = DangerRangeGridType.Edge1Corner2;
 				}
-				else if (_1 == null)
+				else if (p5 == null)
 				{
 					result = DangerRangeGridType.Edge1Corner1Right;
 				}
-				else if (_1 == null)
+				else if (p6 == null)
 				{
 					result = DangerRangeGridType.Edge1Corner1Left;
 				}
 			}
-			else if (_1 == null)
+			else if (p3 == null)
 			{
 				m_rotate = 0f;
-				if (_1 == null && _1 == null)
+				if (p5 == null && p7 == null)
 				{
 					result = DangerRangeGridType.Edge1Corner2;
 				}
-				else if (_1 == null)
+				else if (p5 == null)
 				{
 					result = DangerRangeGridType.Edge1Corner1Left;
 				}
-				else if (_1 == null)
+				else if (p7 == null)
 				{
 					result = DangerRangeGridType.Edge1Corner1Right;
 				}
 			}
-			else if (_1 == null)
+			else if (p4 == null)
 			{
 				m_rotate = 180f;
-				if (_1 == null && _1 == null)
+				if (p6 == null && p8 == null)
 				{
 					result = DangerRangeGridType.Edge1Corner2;
 				}
-				else if (_1 == null)
+				else if (p6 == null)
 				{
 					result = DangerRangeGridType.Edge1Corner1Right;
 				}
-				else if (_1 == null)
+				else if (p8 == null)
 				{
 					result = DangerRangeGridType.Edge1Corner1Left;
 				}
 			}
 			break;
 		case 2:
-			if ((_1 == null && _1 == null) || (_1 == null && _1 == null))
+			if ((p1 == null && p2 == null) || (p3 == null && p4 == null))
 			{
 				result = DangerRangeGridType.Edge2OppositeCorner0;
-				m_rotate = ((_1 == null) ? 90 : 0);
+				m_rotate = ((p1 == null) ? 90 : 0);
 			}
-			else if (_1 == null && _1 == null)
+			else if (p1 == null && p3 == null)
 			{
 				m_rotate = 90f;
-				result = ((_1 == null) ? DangerRangeGridType.Edge2NeighborCorner1 : DangerRangeGridType.Edge2NeighborCorner0);
+				result = ((p7 == null) ? DangerRangeGridType.Edge2NeighborCorner1 : DangerRangeGridType.Edge2NeighborCorner0);
 			}
-			else if (_1 == null && _1 == null)
+			else if (p1 == null && p4 == null)
 			{
 				m_rotate = 180f;
-				result = ((_1 == null) ? DangerRangeGridType.Edge2NeighborCorner1 : DangerRangeGridType.Edge2NeighborCorner0);
+				result = ((p8 == null) ? DangerRangeGridType.Edge2NeighborCorner1 : DangerRangeGridType.Edge2NeighborCorner0);
 			}
-			else if (_1 == null && _1 == null)
+			else if (p2 == null && p3 == null)
 			{
 				m_rotate = 0f;
-				result = ((_1 == null) ? DangerRangeGridType.Edge2NeighborCorner1 : DangerRangeGridType.Edge2NeighborCorner0);
+				result = ((p5 == null) ? DangerRangeGridType.Edge2NeighborCorner1 : DangerRangeGridType.Edge2NeighborCorner0);
 			}
-			else if (_1 == null && _1 == null)
+			else if (p2 == null && p4 == null)
 			{
 				m_rotate = 270f;
-				result = ((_1 == null) ? DangerRangeGridType.Edge2NeighborCorner1 : DangerRangeGridType.Edge2NeighborCorner0);
+				result = ((p6 == null) ? DangerRangeGridType.Edge2NeighborCorner1 : DangerRangeGridType.Edge2NeighborCorner0);
 			}
 			break;
 		case 3:
 			result = DangerRangeGridType.Edge3Corner0;
-			if (_1 != null)
+			if (p1 != null)
 			{
 				m_rotate = 0f;
 			}
-			else if (_1 != null)
+			else if (p2 != null)
 			{
 				m_rotate = 180f;
 			}
-			else if (_1 != null)
+			else if (p3 != null)
 			{
 				m_rotate = 270f;
 			}
-			else if (_1 != null)
+			else if (p4 != null)
 			{
 				m_rotate = 90f;
 			}
@@ -271,9 +271,9 @@ public class BattleGridDangerRange : BattleGridPrefab
 		return result;
 	}
 
-	protected override void UpdateVertexColor(Color _1)
+	protected override void UpdateVertexColor(Color p1)
 	{
-		_1.b = m_rotate;
-		base.UpdateVertexColor(_1);
+		p1.b = m_rotate;
+		base.UpdateVertexColor(p1);
 	}
 }

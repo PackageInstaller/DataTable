@@ -151,6 +151,10 @@
     "FormType": "SkillFormType_GuardForm"
   },
   {
+    "ID": 100,
+    "FormType": "SkillFormType_TargetDirFullLine"
+  },
+  {
     "ID": 101,
     "FormType": "SkillFormType_Rhombus1to1"
   },
@@ -317,5 +321,33 @@
   {
     "ID": 168,
     "FormType": "SkillFormType_Diagonal9"
+  },
+  {
+    "ID": 169,
+    "FormType": "SkillFormType_Line1by5Include"
+  },
+  {
+    "ID": 170,
+    "FormType": "SkillFormType_Line2by5Include"
+  },
+  {
+    "ID": 171,
+    "FormType": "SkillFormType_Line3by5Include"
+  },
+  {
+    "ID": 172,
+    "FormType": "SkillFormType_Line4by5Include"
+  },
+  {
+    "ID": 173,
+    "FormType": "SkillFormType_Line5by5Include"
+  },
+  {
+    "ID": 174,
+    "FormType": "SkillFormType_Line6by5Include"
+  },
+  {
+    "ID": 175,
+    "FormType": "SkillFormType_Line7by5Include"
   }
 ]

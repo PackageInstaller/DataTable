@@ -9,15 +9,15 @@ public class ActorBufActiveCondInGarrisonAttackRange : ActorBufActiveCondWithAct
 
 	protected readonly List<BattleGrid> m_checkGrids = new List<BattleGrid>();
 
-	public ActorBufActiveCondInGarrisonAttackRange(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondInGarrisonAttackRange(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		m_bufFindType = _1.CondParam1;
+		m_bufFindType = p1.CondParam1;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
@@ -26,24 +26,24 @@ public class ActorBufActiveCondInGarrisonAttackRange : ActorBufActiveCondWithAct
 		{
 			return false;
 		}
-		BattleGrid battleGrid = activeSkill._0024yeA();
+		BattleGrid battleGrid = activeSkill._0024CEA();
 		if (battleGrid == null)
 		{
 			return false;
 		}
-		BattleActorChar battleActorChar = ((m_bufFindType == 2) ? _1._0024bl() : _1._0024al());
+		BattleActorChar battleActorChar = ((m_bufFindType == 2) ? p1._0024bl() : p1._0024al());
 		if (battleActorChar == null)
 		{
 			return false;
 		}
 		m_checkGrids.Clear();
-		foreach (BattleActorBase item in activeSkill._0024XeA())
+		foreach (BattleActorBase item in activeSkill._0024cEA())
 		{
-			if (!(item is BattleActorChar battleActorChar2) || battleActorChar2._0024MFC() || battleActorChar2._0024ojC())
+			if (!(item is BattleActorChar battleActorChar2) || battleActorChar2._0024iGC() || battleActorChar2._0024kkC())
 			{
 				continue;
 			}
-			BattleGrid battleGrid2 = item._0024SFC();
+			BattleGrid battleGrid2 = item._0024oGC();
 			if (battleGrid2 != null)
 			{
 				m_checkGrids.Add(battleGrid2);
@@ -57,7 +57,7 @@ public class ActorBufActiveCondInGarrisonAttackRange : ActorBufActiveCondWithAct
 		{
 			m_checkGrids.Add(battleGrid);
 		}
-		foreach (ActorBufDamageByFixedLocationAfterOtherCastSkill item2 in battleActorChar._0024sgC<ActorBufDamageByFixedLocationAfterOtherCastSkill>(BufFuncType.BufFuncType_DamageByFixedLocationAfterOtherCastSkill))
+		foreach (ActorBufDamageByFixedLocationAfterOtherCastSkill item2 in battleActorChar._0024ohC<ActorBufDamageByFixedLocationAfterOtherCastSkill>(BufFuncType.BufFuncType_DamageByFixedLocationAfterOtherCastSkill))
 		{
 			if (item2._0024WM(m_checkGrids))
 			{

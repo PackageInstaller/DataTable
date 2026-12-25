@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class UnRealSeaUITask_ZhongQiuOB33(string _1) : UITask(typeof(UnRealSeaUITask_ZhongQiuOB33).Name)
+public class UnRealSeaUITask_ZhongQiuOB33(string p1) : UITask(typeof(UnRealSeaUITask_ZhongQiuOB33).Name)
 {
 	private LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -45,14 +45,14 @@ public class UnRealSeaUITask_ZhongQiuOB33(string _1) : UITask(typeof(UnRealSeaUI
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static UnRealSeaUITask_ZhongQiuOB33 StartUITask(UIIntent _1, int _1, int _1 = 0, Action _1 = null)
+	public static UnRealSeaUITask_ZhongQiuOB33 StartUITask(UIIntent p1, int p2, int p3 = 0, Action p4 = null)
 	{
 		string name = typeof(UnRealSeaUITask_ZhongQiuOB33).Name;
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, name);
-		uIIntentReturnable.SetParam("ActivityID", _1);
-		uIIntentReturnable.SetParam("SeaInfoID", _1);
-		UnRealSeaUITask_ZhongQiuOB33 obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as UnRealSeaUITask_ZhongQiuOB33;
-		Log($"StartUITask: {_1}, {_1}");
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, name);
+		uIIntentReturnable.SetParam("ActivityID", p2);
+		uIIntentReturnable.SetParam("SeaInfoID", p3);
+		UnRealSeaUITask_ZhongQiuOB33 obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) as UnRealSeaUITask_ZhongQiuOB33;
+		Log($"StartUITask: {p2}, {p3}");
 		if (obj == null)
 		{
 			LogError("StartUITask failed!");
@@ -60,25 +60,25 @@ public class UnRealSeaUITask_ZhongQiuOB33(string _1) : UITask(typeof(UnRealSeaUI
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	private void HandleUIAudio()
@@ -88,21 +88,21 @@ public class UnRealSeaUITask_ZhongQiuOB33(string _1) : UITask(typeof(UnRealSeaUI
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_HuanShenPiano");
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		int num = 1;
-		if (_1 is UIIntentReturnable uIIntentReturnable)
+		int p2 = 1;
+		if (p1 is UIIntentReturnable uIIntentReturnable)
 		{
-			if (uIIntentReturnable.TryGetParam("ActivityID", out var _2))
+			if (uIIntentReturnable.TryGetParam("ActivityID", out var p3))
 			{
-				num = (int)_2;
+				p2 = (int)p3;
 			}
 			PrevIntent = uIIntentReturnable.PrevTaskIntent;
 		}
-		m_SettingCfg = MidAutumnActivityUtils.GetSettingConfig(num);
+		m_SettingCfg = MidAutumnActivityUtils.GetSettingConfig(p2);
 		if (m_SettingCfg == null)
 		{
-			LogError("Not find ConfigDataUnrealSeaSetting! activityID " + num);
+			LogError("Not find ConfigDataUnrealSeaSetting! activityID " + p2);
 		}
 	}
 
@@ -213,16 +213,16 @@ public class UnRealSeaUITask_ZhongQiuOB33(string _1) : UITask(typeof(UnRealSeaUI
 		base.PostUpdateView();
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Quit();
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 	}
 
-	private void OnEventUnrealSeaBattleSweepAck(int _1, int _1, List<BagItem> _1)
+	private void OnEventUnrealSeaBattleSweepAck(int p1, int p2, List<BagItem> p3)
 	{
 		if ((bool)m_uiCtrl)
 		{
@@ -237,8 +237,8 @@ public class UnRealSeaUITask_ZhongQiuOB33(string _1) : UITask(typeof(UnRealSeaUI
 
 	public void Quit()
 	{
-		UIProcess uIProcess = m_uiCtrl.CreateUIProcess(_1: false);
-		PlayUIProcess(uIProcess, _1: true, delegate
+		UIProcess p = m_uiCtrl.CreateUIProcess(p1: false);
+		PlayUIProcess(p, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			ReturnPrevUITask();
@@ -250,9 +250,9 @@ public class UnRealSeaUITask_ZhongQiuOB33(string _1) : UITask(typeof(UnRealSeaUI
 		if (m_SettingCfg != null)
 		{
 			int activityID = m_SettingCfg.ActivityID;
-			if (!m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSea, activityID))
+			if (!m_playerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_UnrealSea, activityID))
 			{
-				m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSea, activityID);
+				m_playerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_UnrealSea, activityID);
 				return true;
 			}
 		}
@@ -262,43 +262,43 @@ public class UnRealSeaUITask_ZhongQiuOB33(string _1) : UITask(typeof(UnRealSeaUI
 	public void ShowUI()
 	{
 		UIIntentCustom uIIntentCustom = m_currIntent as UIIntentCustom;
-		if (uIIntentCustom.TryGetParam("SeaInfoID", out var ))
+		if (uIIntentCustom.TryGetParam("SeaInfoID", out var p))
 		{
 			uIIntentCustom.RemoveParam("SeaInfoID");
-			m_uiCtrl.Show((int));
+			m_uiCtrl.Show((int)p);
 		}
 		else
 		{
 			m_uiCtrl.Show();
 		}
-		int dayOfYear = UnnaturalTimeCalculator._0024vMb(m_playerContext.GetCurrServerTime()).DayOfYear;
-		if (!m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
+		int dayOfYear = UnnaturalTimeCalculator._0024bNb(m_playerContext.GetCurrServerTime()).DayOfYear;
+		if (!m_playerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
 		{
-			m_playerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
-			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
+			m_playerContext.GamePlayer._0024yaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
+			m_playerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
 		}
-		PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: true));
+		PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: true));
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[UnRealSeaUITask_ZhongQiuOB33] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[UnRealSeaUITask_ZhongQiuOB33] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[UnRealSeaUITask_ZhongQiuOB33] {_1}");
+			Debug.Log($"[UnRealSeaUITask_ZhongQiuOB33] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[UnRealSeaUITask_ZhongQiuOB33] {_1}");
+		Debug.LogWarning($"[UnRealSeaUITask_ZhongQiuOB33] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[UnRealSeaUITask_ZhongQiuOB33] {_1}");
+		Debug.LogError($"[UnRealSeaUITask_ZhongQiuOB33] {p1}");
 	}
 }

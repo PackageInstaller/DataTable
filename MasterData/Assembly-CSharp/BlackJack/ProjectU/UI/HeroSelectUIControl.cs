@@ -52,26 +52,26 @@ public class HeroSelectUIControl : UIControllerBase
 
 	private ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public UIProcess CreateShowUIProcess(bool _1)
+	public UIProcess CreateShowUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void Show(List<int> _1, int _1 = -1)
+	public void Show(List<int> p1, int p2 = -1)
 	{
 		m_HeroList.Clear();
-		foreach (IStaticActor item2 in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024QmD())
+		foreach (IStaticActor item2 in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024SnD())
 		{
-			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item2._0024MIC()) != null)
+			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item2._0024IJC()) != null)
 			{
 				CharacterShowInfo item = new CharacterShowInfo(item2 as StaticActor);
 				m_HeroList.Add(item);
 			}
 		}
 		m_characterSortType = CharacterSortType.Lv;
-		m_curChrIds = _1;
-		m_maxSel = ((_1 > 0) ? _1 : _1.Count);
+		m_curChrIds = p1;
+		m_maxSel = ((p2 > 0) ? p2 : p1.Count);
 		UpdateView();
 	}
 
@@ -81,58 +81,58 @@ public class HeroSelectUIControl : UIControllerBase
 		UpdateListGroup();
 	}
 
-	public void UpdateListGroup(bool _1 = true)
+	public void UpdateListGroup(bool p1 = true)
 	{
 		m_scrollRect.totalCount = m_HeroList.Count;
-		m_scrollRect.RefillCells((!_1) ? m_scrollRect.StartItemIndex : 0, _1);
+		m_scrollRect.RefillCells((!p1) ? m_scrollRect.StartItemIndex : 0, p1);
 	}
 
-	public static int CompareBool(bool _1, bool _1)
+	public static int CompareBool(bool p1, bool p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			if (!_1)
+			if (!p2)
 			{
 				return -1;
 			}
 		}
-		else if (_1 && !_1)
+		else if (p2 && !p1)
 		{
 			return 1;
 		}
 		return 0;
 	}
 
-	private int HeroListItemCompare(CharacterShowInfo _1, CharacterShowInfo _1)
+	private int HeroListItemCompare(CharacterShowInfo p1, CharacterShowInfo p2)
 	{
-		int num = CompareBool(m_curChrIds.Contains(_1.m_info._0024MIC()), m_curChrIds.Contains(_1.m_info._0024MIC()));
+		int num = CompareBool(m_curChrIds.Contains(p1.m_info._0024IJC()), m_curChrIds.Contains(p2.m_info._0024IJC()));
 		if (num != 0)
 		{
 			return num;
 		}
 		int num2 = 0;
-		int num3 = (_1.m_confInfo.InitStar - _1.m_confInfo.InitStar) * m_isAscend;
+		int num3 = (p2.m_confInfo.InitStar - p1.m_confInfo.InitStar) * m_isAscend;
 		int num4 = 0;
-		int num5 = _1.m_confInfo.Rarity - _1.m_confInfo.Rarity;
+		int num5 = p2.m_confInfo.Rarity - p1.m_confInfo.Rarity;
 		num5 *= m_isAscend;
-		int num6 = _1.m_confInfo.ID - _1.m_confInfo.ID;
+		int num6 = p1.m_confInfo.ID - p2.m_confInfo.ID;
 		num6 *= m_isAscend;
-		if (_1.m_info != null && _1.m_info != null)
+		if (p1.m_info != null && p2.m_info != null)
 		{
-			num2 = _1.m_info._0024bFC() - _1.m_info._0024bFC();
+			num2 = p2.m_info._0024WgC() - p1.m_info._0024WgC();
 			num2 *= m_isAscend;
-			num3 = _1.m_info._0024BFC() - _1.m_info._0024BFC();
+			num3 = p2.m_info._0024xgC() - p1.m_info._0024xgC();
 			num3 *= m_isAscend;
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(_1.m_info._0024MIC());
-			IStaticActor staticActor2 = m_playerContext.GamePlayer._0024qmD(_1.m_info._0024MIC());
-			num4 = (staticActor2._0024dJC() - staticActor._0024dJC()) * m_isAscend;
-			int num7 = (int)staticActor._0024EFC();
-			int num8 = (int)staticActor2._0024EFC();
-			if (CharacterUtil.IsURLCollectionChr(staticActor._0024MIC()))
+			IStaticActor staticActor = m_playerContext.GamePlayer._0024snD(p1.m_info._0024IJC());
+			IStaticActor staticActor2 = m_playerContext.GamePlayer._0024snD(p2.m_info._0024IJC());
+			num4 = (staticActor2._0024AKC() - staticActor._0024AKC()) * m_isAscend;
+			int num7 = (int)staticActor._0024aGC();
+			int num8 = (int)staticActor2._0024aGC();
+			if (CharacterUtil.IsURLCollectionChr(staticActor._0024IJC()))
 			{
 				num7++;
 			}
-			if (CharacterUtil.IsURLCollectionChr(staticActor2._0024MIC()))
+			if (CharacterUtil.IsURLCollectionChr(staticActor2._0024IJC()))
 			{
 				num8++;
 			}
@@ -242,7 +242,7 @@ public class HeroSelectUIControl : UIControllerBase
 		{
 			return num5;
 		}
-		return _1.m_confInfo.ID - _1.m_confInfo.ID;
+		return p1.m_confInfo.ID - p2.m_confInfo.ID;
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -251,18 +251,18 @@ public class HeroSelectUIControl : UIControllerBase
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_characterItemResPath), m_heroItemRoot.transform);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(gameObject);
 		GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(gameObject);
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		m_easyObjectPool.GetPoolInfoByName("HeroItem").prefab = gameObject;
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
 		m_btnConfirm.AddClickListener(OnConfirm);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("HeroItem" != _1))
+		if (!("HeroItem" != p1))
 		{
-			CharacterListItemUIController component = _1.GetComponent<CharacterListItemUIController>();
+			CharacterListItemUIController component = p2.GetComponent<CharacterListItemUIController>();
 			component.BindFields();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnRewardItemFill);
@@ -270,22 +270,22 @@ public class HeroSelectUIControl : UIControllerBase
 		}
 	}
 
-	private void OnRewardItemFill(UIControllerBase _1)
+	private void OnRewardItemFill(UIControllerBase p1)
 	{
-		CharacterListItemUIController characterListItemUIController = _1 as CharacterListItemUIController;
+		CharacterListItemUIController characterListItemUIController = p1 as CharacterListItemUIController;
 		if (!(characterListItemUIController == null))
 		{
 			int itemIndex = characterListItemUIController.ScrollItemCtrl.ItemIndex;
 			characterListItemUIController.Initialize(m_HeroList.get_Item(itemIndex), itemIndex);
-			int selectIndex = m_curChrIds.IndexOf(characterListItemUIController.ShowInfo.m_info._0024MIC());
+			int selectIndex = m_curChrIds.IndexOf(characterListItemUIController.ShowInfo.m_info._0024IJC());
 			characterListItemUIController.SetSelectIndex(selectIndex);
-			characterListItemUIController.SetCollectionActive(_1: false);
+			characterListItemUIController.SetCollectionActive(p1: false);
 		}
 	}
 
-	public void OnSelectChar(int _1)
+	public void OnSelectChar(int p1)
 	{
-		int num = m_curChrIds.IndexOf(_1);
+		int num = m_curChrIds.IndexOf(p1);
 		if (num >= 0)
 		{
 			m_curChrIds.set_Item(num, 0);
@@ -294,18 +294,18 @@ public class HeroSelectUIControl : UIControllerBase
 		num = m_curChrIds.IndexOf(0);
 		if (num >= 0)
 		{
-			m_curChrIds.set_Item(num, _1);
+			m_curChrIds.set_Item(num, p1);
 		}
 		else if (m_curChrIds.Count < m_maxSel)
 		{
-			m_curChrIds.Add(_1);
+			m_curChrIds.Add(p1);
 		}
 	}
 
-	private void HeroIconClick(CharacterListItemUIController _1)
+	private void HeroIconClick(CharacterListItemUIController p1)
 	{
-		OnSelectChar(_1.ShowInfo.m_confInfo.ID);
-		UpdateListGroup(_1: false);
+		OnSelectChar(p1.ShowInfo.m_confInfo.ID);
+		UpdateListGroup(p1: false);
 	}
 
 	public void OnConfirm()

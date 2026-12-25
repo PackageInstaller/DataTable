@@ -39,15 +39,15 @@ public class CTriditionalStyleStorySceneController : MonoBehaviour
 
 	public event Action EventOnBgClick;
 
-	public void SetSceneLayer(UnitySceneLayer _1, int _1)
+	public void SetSceneLayer(UnitySceneLayer p1, int p2)
 	{
-		m_settingId = _1;
-		m_sceneLayer = _1;
+		m_settingId = p2;
+		m_sceneLayer = p1;
 		Dictionary<string, int> dictionary = new Dictionary<string, int>();
 		Dictionary<string, int> dictionary2 = new Dictionary<string, int>();
 		Dictionary<string, int> dictionary3 = new Dictionary<string, int>();
 		Dictionary<string, List<int>> dictionary4 = new Dictionary<string, List<int>>();
-		ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
+		ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p2);
 		foreach (ConfigDataUnrealSeaCTriditionalStyleMapPointInfo value in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaCTriditionalStyleMapPointInfo().Values)
 		{
 			if (value.DummyName != string.Empty && !dictionary.ContainsKey(value.DummyName))
@@ -76,7 +76,7 @@ public class CTriditionalStyleStorySceneController : MonoBehaviour
 		HashSet<string> hashSet = new HashSet<string>();
 		foreach (ConfigDataUnrealSeaCTriditionalStyleMapFxInfo value2 in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaCTriditionalStyleMapFxInfo().Values)
 		{
-			if (value2.SettingId == _1 && !hashSet.Contains(value2.Name))
+			if (value2.SettingId == p2 && !hashSet.Contains(value2.Name))
 			{
 				hashSet.Add(value2.Name);
 			}
@@ -127,7 +127,7 @@ public class CTriditionalStyleStorySceneController : MonoBehaviour
 							}
 						}
 					}
-					child2.SetActiveSafely(_1: false);
+					child2.SetActiveSafely(p2: false);
 				}
 			}
 			if (!(unitySceneRootObj.transform.name == "FX"))
@@ -148,7 +148,7 @@ public class CTriditionalStyleStorySceneController : MonoBehaviour
 				{
 					m_sceneFxDic.Add(child3.transform.name, child3);
 				}
-				child3.SetActiveSafely(_1: false);
+				child3.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -204,11 +204,11 @@ public class CTriditionalStyleStorySceneController : MonoBehaviour
 		}
 	}
 
-	private void HandleHover(int _1)
+	private void HandleHover(int p1)
 	{
 		foreach (int key in m_hoverFxDic.Keys)
 		{
-			m_hoverFxDic.get_Item(key).SetActiveSafely(_1 == key);
+			m_hoverFxDic.get_Item(key).SetActiveSafely(p1 == key);
 		}
 	}
 
@@ -221,7 +221,7 @@ public class CTriditionalStyleStorySceneController : MonoBehaviour
 			{
 				continue;
 			}
-			int  = 0;
+			int p = 0;
 			if (m_sceneFxDic.ContainsKey(value.Name))
 			{
 				GameObject key = m_sceneFxDic.get_Item(value.Name);
@@ -229,7 +229,7 @@ public class CTriditionalStyleStorySceneController : MonoBehaviour
 				{
 					dictionary.set_Item(key, false);
 				}
-				dictionary.get_Item(key) |= GameStaticVar.gamePlayer._0024aPD(value.ShowCond, out ) && (value.HideCond == null || value.HideCond.Count == 0 || !GameStaticVar.gamePlayer._0024aPD(value.HideCond, out ));
+				dictionary.get_Item(key) |= GameStaticVar.gamePlayer._0024cQD(value.ShowCond, out p) && (value.HideCond == null || value.HideCond.Count == 0 || !GameStaticVar.gamePlayer._0024cQD(value.HideCond, out p));
 			}
 		}
 		foreach (GameObject key2 in dictionary.Keys)
@@ -238,17 +238,17 @@ public class CTriditionalStyleStorySceneController : MonoBehaviour
 		}
 	}
 
-	public void SwitchScene(int _1)
+	public void SwitchScene(int p1)
 	{
 		StopAllCoroutines();
 		int selectMapPointId = m_selectMapPointId;
-		m_selectMapPointId = _1;
-		ConfigDataUnrealSeaCTriditionalStyleLevelUIComplement configDataUnrealSeaCTriditionalStyleLevelUIComplement = ConfigDataLoader.Instance.GetConfigDataUnrealSeaCTriditionalStyleLevelUIComplement(_1);
+		m_selectMapPointId = p1;
+		ConfigDataUnrealSeaCTriditionalStyleLevelUIComplement configDataUnrealSeaCTriditionalStyleLevelUIComplement = ConfigDataLoader.Instance.GetConfigDataUnrealSeaCTriditionalStyleLevelUIComplement(p1);
 		if (configDataUnrealSeaCTriditionalStyleLevelUIComplement != null)
 		{
 			ConfigDataLoader.Instance.GetConfigDataUnrealSeaCTriditionalStyleMapPointInfo(configDataUnrealSeaCTriditionalStyleLevelUIComplement.MapPointId);
 		}
-		if (_1 != 0)
+		if (p1 != 0)
 		{
 			HandleHover(0);
 		}
@@ -256,7 +256,7 @@ public class CTriditionalStyleStorySceneController : MonoBehaviour
 		{
 			if (m_selectFxDic.ContainsKey(value.ID))
 			{
-				m_selectFxDic.get_Item(value.ID).SetActiveSafely(value.ID == _1);
+				m_selectFxDic.get_Item(value.ID).SetActiveSafely(value.ID == p1);
 			}
 		}
 		if (selectMapPointId != 0 && m_selectMapPointId != 0)
@@ -288,18 +288,18 @@ public class CTriditionalStyleStorySceneController : MonoBehaviour
 		return component.m_CustomBlends.m_CustomBlends[0].m_Blend.m_Time;
 	}
 
-	private IEnumerator SetCameraActiveAfterTime(float _1, int _1)
+	private IEnumerator SetCameraActiveAfterTime(float p1, int p2)
 	{
 		float time = 0f;
-		while (_1 > time)
+		while (p1 > time)
 		{
 			time += Time.deltaTime;
 			yield return null;
 		}
-		SetCameraActive(_1);
+		SetCameraActive(p2);
 	}
 
-	private void SetCameraActive(int _1)
+	private void SetCameraActive(int p1)
 	{
 		Dictionary<GameObject, bool> dictionary = new Dictionary<GameObject, bool>();
 		foreach (KeyValuePair<int, GameObject> item in m_cameraObjDic)
@@ -308,13 +308,13 @@ public class CTriditionalStyleStorySceneController : MonoBehaviour
 			{
 				dictionary.set_Item(item.Value, false);
 			}
-			dictionary.get_Item(item.Value) |= item.Key == _1;
+			dictionary.get_Item(item.Value) |= item.Key == p1;
 		}
 		foreach (GameObject key in dictionary.Keys)
 		{
 			key.SetActiveSafely(dictionary.get_Item(key));
 		}
-		m_mainCameraRoot.SetActiveSafely(_1 == 0);
+		m_mainCameraRoot.SetActiveSafely(p1 == 0);
 	}
 
 	public Dictionary<int, GameObject> GetLevelRootDic()
@@ -327,11 +327,11 @@ public class CTriditionalStyleStorySceneController : MonoBehaviour
 		return dictionary;
 	}
 
-	public GameObject GetCharacterRoot(int _1)
+	public GameObject GetCharacterRoot(int p1)
 	{
 		foreach (CTriditionalStyleStorySceneLevelItemController levelItem in m_levelItemList)
 		{
-			if (levelItem.MapPointId == _1)
+			if (levelItem.MapPointId == p1)
 			{
 				return levelItem.CharacterRoot;
 			}

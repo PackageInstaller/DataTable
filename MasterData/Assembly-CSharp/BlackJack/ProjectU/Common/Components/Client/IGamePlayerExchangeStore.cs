@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerExchangeStore : IGamePlayerExchangeStoreBase
 {
-	bool _0024XVd(int _1, int _1, int _1, out int _1);
+	bool _0024ZWd(int p1, int p2, int p3, out int p4);
 
-	bool _0024yVd(int _1, Dictionary<int, int> _1, out int _1);
+	bool _0024axd(int p1, Dictionary<int, int> p2, out int p3);
 
-	ExchangeStore _0024YVd(int _1);
+	ExchangeStore _0024Axd(int p1);
 
-	void _0024zVd(int _1);
+	void _0024bxd(int p1);
 }

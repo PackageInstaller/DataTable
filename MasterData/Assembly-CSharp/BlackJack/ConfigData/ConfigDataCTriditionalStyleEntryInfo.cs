@@ -148,24 +148,24 @@ public sealed class ConfigDataCTriditionalStyleEntryInfo : IMessage<ConfigDataCT
 		}
 	}
 
-	public string SubTitleName => ConfigDataUtils._0024MGb(SubTitleNameStrKey);
+	public string SubTitleName => ConfigDataUtils._0024Shb(SubTitleNameStrKey);
 
 	public bool IsExtMode()
 	{
 		return ExtInfo != null;
 	}
 
-	public static void RegistEntryInfo(ConfigDataCTriditionalStyleEntryInfo _1)
+	public static void RegistEntryInfo(ConfigDataCTriditionalStyleEntryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			s_activityId2EntryInfos.set_Item(_1.ActivityID, _1);
+			s_activityId2EntryInfos.set_Item(p1.ActivityID, p1);
 		}
 	}
 
-	public static ConfigDataCTriditionalStyleEntryInfo GetEntryConfigByActivityId(int _1)
+	public static ConfigDataCTriditionalStyleEntryInfo GetEntryConfigByActivityId(int p1)
 	{
-		if (s_activityId2EntryInfos.TryGetValue(_1, out var value))
+		if (s_activityId2EntryInfos.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
@@ -178,17 +178,17 @@ public sealed class ConfigDataCTriditionalStyleEntryInfo : IMessage<ConfigDataCT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCTriditionalStyleEntryInfo(ConfigDataCTriditionalStyleEntryInfo _1)
+	public ConfigDataCTriditionalStyleEntryInfo(ConfigDataCTriditionalStyleEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityID_ = _1.ActivityID_;
-		LevelIds_ = _1.LevelIds_.Clone();
-		MissionIds_ = _1.MissionIds_.Clone();
-		LevelUpBufCount_ = _1.LevelUpBufCount_;
-		ExpCharCountCoef_ = _1.ExpCharCountCoef_.Clone();
-		SubTitleNameStrKey_ = _1.SubTitleNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityID_ = p1.ActivityID_;
+		LevelIds_ = p1.LevelIds_.Clone();
+		MissionIds_ = p1.MissionIds_.Clone();
+		LevelUpBufCount_ = p1.LevelUpBufCount_;
+		ExpCharCountCoef_ = p1.ExpCharCountCoef_.Clone();
+		SubTitleNameStrKey_ = p1.SubTitleNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -198,51 +198,51 @@ public sealed class ConfigDataCTriditionalStyleEntryInfo : IMessage<ConfigDataCT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCTriditionalStyleEntryInfo);
+		return Equals(p1 as ConfigDataCTriditionalStyleEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCTriditionalStyleEntryInfo _1)
+	public bool Equals(ConfigDataCTriditionalStyleEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityID != _1.ActivityID)
+		if (ActivityID != p1.ActivityID)
 		{
 			return false;
 		}
-		if (!LevelIds_.Equals(_1.LevelIds_))
+		if (!LevelIds_.Equals(p1.LevelIds_))
 		{
 			return false;
 		}
-		if (!MissionIds_.Equals(_1.MissionIds_))
+		if (!MissionIds_.Equals(p1.MissionIds_))
 		{
 			return false;
 		}
-		if (LevelUpBufCount != _1.LevelUpBufCount)
+		if (LevelUpBufCount != p1.LevelUpBufCount)
 		{
 			return false;
 		}
-		if (!ExpCharCountCoef_.Equals(_1.ExpCharCountCoef_))
+		if (!ExpCharCountCoef_.Equals(p1.ExpCharCountCoef_))
 		{
 			return false;
 		}
-		if (SubTitleNameStrKey != _1.SubTitleNameStrKey)
+		if (SubTitleNameStrKey != p1.SubTitleNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -282,34 +282,34 @@ public sealed class ConfigDataCTriditionalStyleEntryInfo : IMessage<ConfigDataCT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityID);
 		}
-		LevelIds_.WriteTo(_1, _repeated_LevelIds_codec);
-		MissionIds_.WriteTo(_1, _repeated_MissionIds_codec);
+		LevelIds_.WriteTo(p1, _repeated_LevelIds_codec);
+		MissionIds_.WriteTo(p1, _repeated_MissionIds_codec);
 		if (LevelUpBufCount != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(LevelUpBufCount);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(LevelUpBufCount);
 		}
-		ExpCharCountCoef_.WriteTo(_1, _repeated_ExpCharCountCoef_codec);
+		ExpCharCountCoef_.WriteTo(p1, _repeated_ExpCharCountCoef_codec);
 		if (SubTitleNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(SubTitleNameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(SubTitleNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -344,24 +344,24 @@ public sealed class ConfigDataCTriditionalStyleEntryInfo : IMessage<ConfigDataCT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCTriditionalStyleEntryInfo _1)
+	public void MergeFrom(ConfigDataCTriditionalStyleEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityID != 0)
+		if (p1.ActivityID != 0)
 		{
-			ActivityID = _1.ActivityID;
+			ActivityID = p1.ActivityID;
 		}
 		if (LevelIds_ == CommonFields.DefaultInts)
 		{
 			LevelIds_ = CommonFields.TempInts;
-			LevelIds_.Add(_1.LevelIds_);
+			LevelIds_.Add(p1.LevelIds_);
 			if (LevelIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -373,12 +373,12 @@ public sealed class ConfigDataCTriditionalStyleEntryInfo : IMessage<ConfigDataCT
 		}
 		else
 		{
-			LevelIds_.Add(_1.LevelIds_);
+			LevelIds_.Add(p1.LevelIds_);
 		}
 		if (MissionIds_ == CommonFields.DefaultInts)
 		{
 			MissionIds_ = CommonFields.TempInts;
-			MissionIds_.Add(_1.MissionIds_);
+			MissionIds_.Add(p1.MissionIds_);
 			if (MissionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -390,16 +390,16 @@ public sealed class ConfigDataCTriditionalStyleEntryInfo : IMessage<ConfigDataCT
 		}
 		else
 		{
-			MissionIds_.Add(_1.MissionIds_);
+			MissionIds_.Add(p1.MissionIds_);
 		}
-		if (_1.LevelUpBufCount != 0)
+		if (p1.LevelUpBufCount != 0)
 		{
-			LevelUpBufCount = _1.LevelUpBufCount;
+			LevelUpBufCount = p1.LevelUpBufCount;
 		}
 		if (ExpCharCountCoef_ == CommonFields.DefaultInts)
 		{
 			ExpCharCountCoef_ = CommonFields.TempInts;
-			ExpCharCountCoef_.Add(_1.ExpCharCountCoef_);
+			ExpCharCountCoef_.Add(p1.ExpCharCountCoef_);
 			if (ExpCharCountCoef_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -411,38 +411,38 @@ public sealed class ConfigDataCTriditionalStyleEntryInfo : IMessage<ConfigDataCT
 		}
 		else
 		{
-			ExpCharCountCoef_.Add(_1.ExpCharCountCoef_);
+			ExpCharCountCoef_.Add(p1.ExpCharCountCoef_);
 		}
-		if (_1.SubTitleNameStrKey.Length != 0)
+		if (p1.SubTitleNameStrKey.Length != 0)
 		{
-			SubTitleNameStrKey = _1.SubTitleNameStrKey;
+			SubTitleNameStrKey = p1.SubTitleNameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityID = _1.ReadInt32();
+				ActivityID = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (LevelIds_ == CommonFields.DefaultInts)
 				{
 					LevelIds_ = CommonFields.TempInts;
-					LevelIds_.AddEntriesFrom(_1, _repeated_LevelIds_codec);
+					LevelIds_.AddEntriesFrom(p1, _repeated_LevelIds_codec);
 					if (LevelIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -454,7 +454,7 @@ public sealed class ConfigDataCTriditionalStyleEntryInfo : IMessage<ConfigDataCT
 				}
 				else
 				{
-					LevelIds_.AddEntriesFrom(_1, _repeated_LevelIds_codec);
+					LevelIds_.AddEntriesFrom(p1, _repeated_LevelIds_codec);
 				}
 				break;
 			case 40u:
@@ -462,7 +462,7 @@ public sealed class ConfigDataCTriditionalStyleEntryInfo : IMessage<ConfigDataCT
 				if (MissionIds_ == CommonFields.DefaultInts)
 				{
 					MissionIds_ = CommonFields.TempInts;
-					MissionIds_.AddEntriesFrom(_1, _repeated_MissionIds_codec);
+					MissionIds_.AddEntriesFrom(p1, _repeated_MissionIds_codec);
 					if (MissionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -474,18 +474,18 @@ public sealed class ConfigDataCTriditionalStyleEntryInfo : IMessage<ConfigDataCT
 				}
 				else
 				{
-					MissionIds_.AddEntriesFrom(_1, _repeated_MissionIds_codec);
+					MissionIds_.AddEntriesFrom(p1, _repeated_MissionIds_codec);
 				}
 				break;
 			case 48u:
-				LevelUpBufCount = _1.ReadInt32();
+				LevelUpBufCount = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (ExpCharCountCoef_ == CommonFields.DefaultInts)
 				{
 					ExpCharCountCoef_ = CommonFields.TempInts;
-					ExpCharCountCoef_.AddEntriesFrom(_1, _repeated_ExpCharCountCoef_codec);
+					ExpCharCountCoef_.AddEntriesFrom(p1, _repeated_ExpCharCountCoef_codec);
 					if (ExpCharCountCoef_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -497,11 +497,11 @@ public sealed class ConfigDataCTriditionalStyleEntryInfo : IMessage<ConfigDataCT
 				}
 				else
 				{
-					ExpCharCountCoef_.AddEntriesFrom(_1, _repeated_ExpCharCountCoef_codec);
+					ExpCharCountCoef_.AddEntriesFrom(p1, _repeated_ExpCharCountCoef_codec);
 				}
 				break;
 			case 66u:
-				SubTitleNameStrKey = string.Intern(_1.ReadString());
+				SubTitleNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

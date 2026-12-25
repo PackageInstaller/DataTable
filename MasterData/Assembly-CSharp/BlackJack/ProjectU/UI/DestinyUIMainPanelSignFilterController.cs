@@ -113,24 +113,24 @@ public class DestinyUIMainPanelSignFilterController : UIControllerBase
 		m_demonState.SetToUIStateExtra("Normal");
 	}
 
-	public void ChangeStateToSign(ActorSign _1, bool _1)
+	public void ChangeStateToSign(ActorSign p1, bool p2)
 	{
-		m_allState.SetToUIStateExtra((_1 == ActorSign.ActorSign_Unknow) ? "Select" : "Normal", _1);
-		m_fireState.SetToUIStateExtra((_1 == ActorSign.ActorSign_Fire) ? "Select" : "Normal", _1);
-		m_iceState.SetToUIStateExtra((_1 == ActorSign.ActorSign_Ice) ? "Select" : "Normal", _1);
-		m_electricState.SetToUIStateExtra((_1 == ActorSign.ActorSign_Electricity) ? "Select" : "Normal", _1);
-		m_lightState.SetToUIStateExtra((_1 == ActorSign.ActorSign_Light) ? "Select" : "Normal", _1);
-		m_darkState.SetToUIStateExtra((_1 == ActorSign.ActorSign_Dusk) ? "Select" : "Normal", _1);
-		m_shadowState.SetToUIStateExtra((_1 == ActorSign.ActorSign_Shadow) ? "Select" : "Normal", _1);
-		m_godState.SetToUIStateExtra((_1 == ActorSign.ActorSign_God) ? "Select" : "Normal", _1);
-		m_demonState.SetToUIStateExtra((_1 == ActorSign.ActorSign_Demon) ? "Select" : "Normal", _1);
+		m_allState.SetToUIStateExtra((p1 == ActorSign.ActorSign_Unknow) ? "Select" : "Normal", p2);
+		m_fireState.SetToUIStateExtra((p1 == ActorSign.ActorSign_Fire) ? "Select" : "Normal", p2);
+		m_iceState.SetToUIStateExtra((p1 == ActorSign.ActorSign_Ice) ? "Select" : "Normal", p2);
+		m_electricState.SetToUIStateExtra((p1 == ActorSign.ActorSign_Electricity) ? "Select" : "Normal", p2);
+		m_lightState.SetToUIStateExtra((p1 == ActorSign.ActorSign_Light) ? "Select" : "Normal", p2);
+		m_darkState.SetToUIStateExtra((p1 == ActorSign.ActorSign_Dusk) ? "Select" : "Normal", p2);
+		m_shadowState.SetToUIStateExtra((p1 == ActorSign.ActorSign_Shadow) ? "Select" : "Normal", p2);
+		m_godState.SetToUIStateExtra((p1 == ActorSign.ActorSign_God) ? "Select" : "Normal", p2);
+		m_demonState.SetToUIStateExtra((p1 == ActorSign.ActorSign_Demon) ? "Select" : "Normal", p2);
 	}
 
-	private void OnSignBtnClick(ActorSign _1)
+	private void OnSignBtnClick(ActorSign p1)
 	{
 		if (OnSignClickCallBack != null)
 		{
-			OnSignClickCallBack(_1);
+			OnSignClickCallBack(p1);
 		}
 	}
 }

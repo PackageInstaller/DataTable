@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class FestivalMissionUITask(string _1) : UITask(typeof(FestivalMissionUITask).Name)
+public sealed class FestivalMissionUITask(string p1) : UITask(typeof(FestivalMissionUITask).Name)
 {
 	private List<int> m_acceptMissionId = new List<int>();
 
@@ -46,12 +46,12 @@ public sealed class FestivalMissionUITask(string _1) : UITask(typeof(FestivalMis
 
 	public static FestivalMissionUITask StartUITask()
 	{
-		if (!FestivalSpUtils.CheckFestivalFunOpen(GameFunctionType.GameFunctionType_SpringFestivalMission, _1: true))
+		if (!FestivalSpUtils.CheckFestivalFunOpen(GameFunctionType.GameFunctionType_SpringFestivalMission, p2: true))
 		{
 			return null;
 		}
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(FestivalMissionUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is FestivalMissionUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(FestivalMissionUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is FestivalMissionUITask result))
 		{
 			Debug.LogError("start FestivalMissionUITask error! ");
 			return null;
@@ -59,10 +59,10 @@ public sealed class FestivalMissionUITask(string _1) : UITask(typeof(FestivalMis
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -75,10 +75,10 @@ public sealed class FestivalMissionUITask(string _1) : UITask(typeof(FestivalMis
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -131,54 +131,54 @@ public sealed class FestivalMissionUITask(string _1) : UITask(typeof(FestivalMis
 		m_mainCtrl.EventOnGetReward -= CtrlOnEventOnGetReward;
 	}
 
-	private void CtrlOnEventOnGetReward(int _1)
+	private void CtrlOnEventOnGetReward(int p1)
 	{
 		m_recordMissionId = 0;
-		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MissionLock, _1, false))
+		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MissionLock, p1, p3: false))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_GMTMissionLockTip);
 			return;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024mxD(_1);
-		if (GameStaticVar.gamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
+		ILBGamePlayerProcessingMissionBase p2 = m_playerContext.GamePlayer._0024oyD(p1);
+		if (GameStaticVar.gamePlayer._0024pYD(p2))
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
 			{
-				MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = new MissionCompletedConfirmReqNetTask(_1);
+				MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = new MissionCompletedConfirmReqNetTask(p1);
 				missionCompletedConfirmReqNetTask2.EventOnStop += OnMissionCompletedConfirmAck;
 				missionCompletedConfirmReqNetTask2.Start();
-				m_recordMissionId = _1;
+				m_recordMissionId = p1;
 			}, null);
 		}
 		else
 		{
-			MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(_1);
+			MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(p1);
 			missionCompletedConfirmReqNetTask.EventOnStop += OnMissionCompletedConfirmAck;
 			missionCompletedConfirmReqNetTask.Start();
-			m_recordMissionId = _1;
+			m_recordMissionId = p1;
 		}
 	}
 
-	private void OnCloseCb(UIControllerBase _1)
+	private void OnCloseCb(UIControllerBase p1)
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.SpringFestival_RedPointUpdate);
+		Singleton<EventManager>.Instance._0024bOb(EventID.SpringFestival_RedPointUpdate);
 		m_recordMissionId = 0;
 		Stop();
 	}
 
-	private void OnBoxBtnCb(UIControllerBase _1)
+	private void OnBoxBtnCb(UIControllerBase p1)
 	{
-		if (!(GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestival) is ILBSpringFestivalOperationalBase iLBSpringFestivalOperationalBase))
+		if (!(GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_SpringFestival) is ILBSpringFestivalOperationalBase iLBSpringFestivalOperationalBase))
 		{
 			return;
 		}
-		iLBSpringFestivalOperationalBase._0024Sje();
-		ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(iLBSpringFestivalOperationalBase._0024rje());
+		iLBSpringFestivalOperationalBase._0024HKe();
+		ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(iLBSpringFestivalOperationalBase._0024gKe());
 		if (!FestivalUtility.CanReceiveBoxReward() && configDataSpringFestivalInfo != null)
 		{
-			List<BagItem> _2 = new List<BagItem>();
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataSpringFestivalInfo.PrayerRewards, out _2);
-			PreviewRewardUITask.StartUITask(m_currIntent, _2);
+			List<BagItem> p2 = new List<BagItem>();
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataSpringFestivalInfo.PrayerRewards, out p2);
+			PreviewRewardUITask.StartUITask(m_currIntent, p2);
 			return;
 		}
 		SpringFestivalPrayerNetTask springFestivalPrayerNetTask = new SpringFestivalPrayerNetTask();
@@ -219,9 +219,9 @@ public sealed class FestivalMissionUITask(string _1) : UITask(typeof(FestivalMis
 			Debug.LogError("in UpdateView, get info error !!!");
 			return;
 		}
-		List<int> list = (m_playerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestival) as ILBSpringFestivalOperationalBase)._0024Tje();
-		List<ILBGamePlayerProcessingMissionBase> list2 = m_playerContext.GamePlayer._0024lxD(MissionType.MissionType_SpringFestivalPrayer).ToList();
-		m_acceptMissionId = ((festivalInfo._0024vje() != null) ? festivalInfo._0024vje().ToList() : new List<int>());
+		List<int> list = (m_playerContext.GamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_SpringFestival) as ILBSpringFestivalOperationalBase)._0024IKe();
+		List<ILBGamePlayerProcessingMissionBase> list2 = m_playerContext.GamePlayer._0024nyD(MissionType.MissionType_SpringFestivalPrayer).ToList();
+		m_acceptMissionId = ((festivalInfo._0024kKe() != null) ? festivalInfo._0024kKe().ToList() : new List<int>());
 		if (list.Count > 0)
 		{
 			list.Sort(SortItems);
@@ -235,27 +235,27 @@ public sealed class FestivalMissionUITask(string _1) : UITask(typeof(FestivalMis
 		FestivalUtility.SpringFestivalMissionCount2Local();
 	}
 
-	private int SortItems(int _1, int _1)
+	private int SortItems(int p1, int p2)
 	{
-		if (_1 == m_recordMissionId)
+		if (p1 == m_recordMissionId)
 		{
 			return 1;
 		}
-		if (_1 == m_recordMissionId)
+		if (p2 == m_recordMissionId)
 		{
 			return -1;
 		}
-		int num = m_acceptMissionId.FindIndex((int num3) => num3 == _1);
-		int num2 = m_acceptMissionId.FindIndex((int num3) => num3 == _1);
+		int num = m_acceptMissionId.FindIndex((int num3) => num3 == p1);
+		int num2 = m_acceptMissionId.FindIndex((int num3) => num3 == p2);
 		return num - num2;
 	}
 
-	private int SortGonMission(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
+	private int SortGonMission(ILBGamePlayerProcessingMissionBase p1, ILBGamePlayerProcessingMissionBase p2)
 	{
-		int num = (_1._0024tHe() ? 1 : 0);
-		int num2 = (_1._0024tHe() ? 1 : 0);
-		int num3 = m_acceptMissionId.FindIndex((int num5) => num5 == _1._0024SHe());
-		int num4 = m_acceptMissionId.FindIndex((int num5) => num5 == _1._0024SHe());
+		int num = (p1._0024ije() ? 1 : 0);
+		int num2 = (p2._0024ije() ? 1 : 0);
+		int num3 = m_acceptMissionId.FindIndex((int num5) => num5 == p1._0024Hje());
+		int num4 = m_acceptMissionId.FindIndex((int num5) => num5 == p2._0024Hje());
 		if (num2 - num != 0)
 		{
 			return num2 - num;
@@ -264,20 +264,20 @@ public sealed class FestivalMissionUITask(string _1) : UITask(typeof(FestivalMis
 		{
 			return num3 - num4;
 		}
-		return _1._0024SHe() - _1._0024SHe();
+		return p1._0024Hje() - p2._0024Hje();
 	}
 
 	protected override void PostUpdateView()
 	{
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
 	}
 
-	private void OnMissionCompletedConfirmAck(Task _1)
+	private void OnMissionCompletedConfirmAck(Task p1)
 	{
-		if (!(_1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
+		if (!(p1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
 		{
 			Debug.LogError("MissionCompletedConfirmReqNetTask == null");
 		}
@@ -300,15 +300,15 @@ public sealed class FestivalMissionUITask(string _1) : UITask(typeof(FestivalMis
 					list.Add(UIUtility.ConvertBagItemToRewardItem(reward, RewardItemWithTagUIController.ERewardState.None));
 				}
 			}
-			else if (GameStaticVar.gamePlayer._0024nXD(missionCompletedConfirmReqNetTask.MissionInfo))
+			else if (GameStaticVar.gamePlayer._0024pYD(missionCompletedConfirmReqNetTask.MissionInfo))
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024SXD(missionCompletedConfirmReqNetTask.MissionInfo._0024SHe()), out var _2);
-				foreach (BagItem item in _2)
+				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024UYD(missionCompletedConfirmReqNetTask.MissionInfo._0024Hje()), out var p2);
+				foreach (BagItem item in p2)
 				{
 					list.Add(UIUtility.ConvertBagItemToRewardItem(item, RewardItemWithTagUIController.ERewardState.None));
 				}
 			}
-			if (GameStaticVar.gamePlayer._0024jjD())
+			if (GameStaticVar.gamePlayer._0024lkD())
 			{
 				foreach (BagItem noviceSpeedReward in missionCompletedConfirmReqNetTask.NoviceSpeedRewards)
 				{

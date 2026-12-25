@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using BlackJack.BJFramework.Runtime;
 using BlackJack.BJFramework.Runtime.PlayerContext;
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ProjectU.Common;
 using BlackJack.ProjectU.Guild.Client;
@@ -64,11 +65,11 @@ public class TeamInviteListUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static TeamInviteListUITask StartTask(bool _1)
+	public static TeamInviteListUITask StartTask(bool p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(TeamInviteListUITask).Name);
-		uIIntentCustom.SetParam("needReset", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is TeamInviteListUITask result))
+		uIIntentCustom.SetParam("needReset", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is TeamInviteListUITask result))
 		{
 			Debug.LogError("start TeamInviteListUITask error! ");
 			return null;
@@ -76,27 +77,27 @@ public class TeamInviteListUITask : UITask
 		return result;
 	}
 
-	public TeamInviteListUITask(string _1)
-		: base(_1)
+	public TeamInviteListUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_needReset = _1.GetStructParam<bool>("needReset");
+		m_needReset = p1.GetStructParam<bool>("needReset");
 	}
 
 	protected override void InitAllUIControllers()
@@ -177,37 +178,37 @@ public class TeamInviteListUITask : UITask
 		Pause();
 	}
 
-	private void OnInviteBtnClicked(TeamInviteListItemUIController _1)
+	private void OnInviteBtnClicked(TeamInviteListItemUIController p1)
 	{
 		List<string> list = new List<string>();
-		list.Add(_1.context.playerId);
+		list.Add(p1.context.playerId);
 		new TeamInviteNetTask(list).Start(() =>
 		{
-			string playerId = _1.context.playerId;
+			string playerId = p1.context.playerId;
 			if (!m_invitedList.Contains(playerId))
 			{
 				m_invitedList.Add(playerId);
 			}
-			_1.SetIncitedState(_1: true);
+			p1.SetIncitedState(p1: true);
 		});
 	}
 
-	private void OnTabItemChanged(ETeamInviteType _1)
+	private void OnTabItemChanged(ETeamInviteType p1)
 	{
-		m_curInviteType = _1;
-		InviteCache cache = GetInviteCache(_1);
+		m_curInviteType = p1;
+		InviteCache cache = GetInviteCache(p1);
 		if (cache.timeLeft < 0f)
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case ETeamInviteType.Friend:
 			{
 				GetFriendSocialRelationNetTask netTask2 = new GetFriendSocialRelationNetTask(FriendSocialRelationFlag.Friend);
-				netTask2.EventOnStop += delegate
+				netTask2.EventOnStop += (Task task) =>
 				{
 					if (netTask2.Result == 0)
 					{
-						List<UserSummary> collection = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024zwd();
+						List<UserSummary> collection = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024bXd();
 						cache.list.Clear();
 						cache.ResetTime();
 						cache.list.AddRange(collection);
@@ -225,16 +226,16 @@ public class TeamInviteListUITask : UITask
 			case ETeamInviteType.Guild:
 			{
 				GuildGetGuildInfoNetTask netTask = new GuildGetGuildInfoNetTask(GuildDataSectionId.MembersDS);
-				netTask.EventOnStop += delegate
+				netTask.EventOnStop += (Task task) =>
 				{
 					if (netTask.Result == 0)
 					{
-						IGuild guild = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024mxd();
+						IGuild guild = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024oyd();
 						cache.list.Clear();
 						cache.ResetTime();
 						if (guild != null)
 						{
-							foreach (GuildMemberInfo item in guild._0024BBC())
+							foreach (GuildMemberInfo item in guild._0024WcC())
 							{
 								cache.list.Add(item.Summary);
 							}
@@ -259,23 +260,23 @@ public class TeamInviteListUITask : UITask
 		}
 	}
 
-	private void OnTeamInvitationRefused(int _1, string _1)
+	private void OnTeamInvitationRefused(int p1, string p2)
 	{
-		m_invitedList.Remove(_1);
+		m_invitedList.Remove(p2);
 		m_mainCtrl.UpdateView(m_contextList, m_invitedList);
 	}
 
-	private void CollectFrinedList(List<UserSummary> _1)
+	private void CollectFrinedList(List<UserSummary> p1)
 	{
 		m_contextList.Clear();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			UserSummary userSummary = _1.get_Item(i);
-			if (!(userSummary.UserId == GameStaticVar.gamePlayer._0024ojD()))
+			UserSummary userSummary = p1.get_Item(i);
+			if (!(userSummary.UserId == GameStaticVar.gamePlayer._0024qkD()))
 			{
 				TeamFriendContext item = new TeamFriendContext
 				{
@@ -286,9 +287,9 @@ public class TeamInviteListUITask : UITask
 					headIconId = userSummary.HeadIcon,
 					isOnLine = userSummary.Online,
 					logoutTime = userSummary.LogoutTime,
-					seasonId = userSummary._0024tib(),
+					seasonId = userSummary._0024zIb(),
 					rank = userSummary.PeakArenaPlayOffRank,
-					isHeadFrameSet = userSummary._0024Tib(PeakArenaFlag.HeadIcon)
+					isHeadFrameSet = userSummary._0024ZIb(PeakArenaFlag.HeadIcon)
 				};
 				m_contextList.Add(item);
 			}
@@ -296,28 +297,28 @@ public class TeamInviteListUITask : UITask
 		m_contextList.Sort(OnContextSort);
 	}
 
-	private InviteCache GetInviteCache(ETeamInviteType _1)
+	private InviteCache GetInviteCache(ETeamInviteType p1)
 	{
 		foreach (InviteCache cache in m_cacheList)
 		{
-			if (cache.type == _1)
+			if (cache.type == p1)
 			{
 				return cache;
 			}
 		}
 		InviteCache inviteCache = new InviteCache();
-		inviteCache.type = _1;
+		inviteCache.type = p1;
 		inviteCache.timeLeft = -1f;
 		m_cacheList.Add(inviteCache);
 		return inviteCache;
 	}
 
-	private int OnContextSort(TeamFriendContext _1, TeamFriendContext _1)
+	private int OnContextSort(TeamFriendContext p1, TeamFriendContext p2)
 	{
-		int num = _1.isOnLine.CompareTo(_1.isOnLine);
+		int num = p2.isOnLine.CompareTo(p1.isOnLine);
 		if (num == 0)
 		{
-			num = _1.playerId.CompareTo(_1.playerId);
+			num = p1.playerId.CompareTo(p2.playerId);
 		}
 		return num;
 	}

@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class BagGiftUITask(string _1) : UITask(typeof(BagGiftUITask).Name)
+public sealed class BagGiftUITask(string p1) : UITask(typeof(BagGiftUITask).Name)
 {
 	public enum ItemUseType
 	{
@@ -66,29 +66,29 @@ public sealed class BagGiftUITask(string _1) : UITask(typeof(BagGiftUITask).Name
 
 	private event Action m_onPause;
 
-	public static BagGiftUITask StartUITask(BagItem _1, Action<BagItem, BagItem, int> _1 = null, ItemUseType _1 = ItemUseType.Bag, FixedStoreItem _1 = null, int _1 = 0, int _1 = 1, int _1 = 0, Action _1 = null, Action<bool> _1 = null)
+	public static BagGiftUITask StartUITask(BagItem p1, Action<BagItem, BagItem, int> p2 = null, ItemUseType p3 = ItemUseType.Bag, FixedStoreItem p4 = null, int p5 = 0, int p6 = 1, int p7 = 0, Action p8 = null, Action<bool> p9 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BagGiftUITask).Name);
-		uIIntentCustom.SetParam("BagItem", _1);
-		uIIntentCustom.SetParam("ItemUseType", _1);
-		uIIntentCustom.SetParam("fixStoreItem", _1);
-		uIIntentCustom.SetParam("storeId", _1);
-		uIIntentCustom.SetParam("BagBoxCount", _1);
-		uIIntentCustom.SetParam("SelectItemId", _1);
-		uIIntentCustom.SetParam("ActionOnPause", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, _1: true, _1: false, null, _1) is BagGiftUITask bagGiftUITask))
+		uIIntentCustom.SetParam("BagItem", p1);
+		uIIntentCustom.SetParam("ItemUseType", p3);
+		uIIntentCustom.SetParam("fixStoreItem", p4);
+		uIIntentCustom.SetParam("storeId", p5);
+		uIIntentCustom.SetParam("BagBoxCount", p6);
+		uIIntentCustom.SetParam("SelectItemId", p7);
+		uIIntentCustom.SetParam("ActionOnPause", p8);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true, p3: false, null, p9) is BagGiftUITask bagGiftUITask))
 		{
 			Debug.LogError("start BagGiftUITask error! ");
 			return null;
 		}
-		bagGiftUITask.m_onSelectAction = _1;
+		bagGiftUITask.m_onSelectAction = p2;
 		return bagGiftUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -107,10 +107,10 @@ public sealed class BagGiftUITask(string _1) : UITask(typeof(BagGiftUITask).Name
 		}
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -199,24 +199,24 @@ public sealed class BagGiftUITask(string _1) : UITask(typeof(BagGiftUITask).Name
 		Pause();
 	}
 
-	private void BagGiftUIController_OnItemClick(BagItem _1)
+	private void BagGiftUIController_OnItemClick(BagItem p1)
 	{
-		int index = m_bagItems.IndexOf(_1);
-		int num = _1?.m_itemId ?? 0;
+		int index = m_bagItems.IndexOf(p1);
+		int num = p1?.m_itemId ?? 0;
 		if (m_onSelectAction != null)
 		{
 			Debug.Log($"BagGiftUITask OnItemClick Select itemId:{num} index:{index}, boxItemId:{m_item.m_itemId}");
-			m_onSelectAction(m_item, _1, index);
+			m_onSelectAction(m_item, p1, index);
 		}
 		else if (m_userType == ItemUseType.Store && m_item.ItemConfig.FunType == ItemFunType.ItemFunType_SelfSelectedBox && m_fixStoreItem != null)
 		{
-			Debug.Log($"BagGiftUITask OnItemClick Store itemId:{num} index:{index}, boxItemId:{m_item.m_itemId}, storeItemId:{m_fixStoreItem._0024mHb()}");
-			DateTime dateTime = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024NTd() : DateTime.Now);
+			Debug.Log($"BagGiftUITask OnItemClick Store itemId:{num} index:{index}, boxItemId:{m_item.m_itemId}, storeItemId:{m_fixStoreItem._0024sib()}");
+			DateTime p2 = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024PUd() : DateTime.Now);
 			List<int> list = new List<int>();
-			list.Add(m_fixStoreItem._0024mHb());
-			list.Add(m_fixStoreItem._0024NHb(dateTime));
-			list.Add((int)m_fixStoreItem._0024nHb());
-			BagUseDescUITask.StartUITask(_1, m_item, ItemUseType.Store, () =>
+			list.Add(m_fixStoreItem._0024sib());
+			list.Add(m_fixStoreItem._0024Tib(p2));
+			list.Add((int)m_fixStoreItem._0024tib());
+			BagUseDescUITask.StartUITask(p1, m_item, ItemUseType.Store, () =>
 			{
 				OnBuyTreasureItem(index);
 			}, list);
@@ -226,37 +226,37 @@ public sealed class BagGiftUITask(string _1) : UITask(typeof(BagGiftUITask).Name
 			m_funcParams.Clear();
 			m_funcParams.Add(index);
 			Debug.Log($"BagGiftUITask OnItemClick Use itemId:{num} index:{index}, boxItemId:{m_item.m_itemId}, useType:{m_userType}, count:{m_bagBoxCount}");
-			BagUseDescUITask.StartUITask(_1, m_item, m_userType, null, m_funcParams, m_bagBoxCount);
+			BagUseDescUITask.StartUITask(p1, m_item, m_userType, null, m_funcParams, m_bagBoxCount);
 		}
 	}
 
-	private void OnBuyTreasureItem(int _1)
+	private void OnBuyTreasureItem(int p1)
 	{
-		if (m_bagItems.Count > _1)
+		if (m_bagItems.Count > p1)
 		{
-			m_bagItems.get_Item(_1);
+			m_bagItems.get_Item(p1);
 		}
 		if (m_onBuyAction != null)
 		{
-			m_onBuyAction(_1, m_fixStoreItem, m_storeId);
+			m_onBuyAction(p1, m_fixStoreItem, m_storeId);
 		}
 		Pause();
 		UIManager.Instance.PauseUITask(typeof(BagUseDescUITask).Name);
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		m_item = _1.GetClassParam<BagItem>("BagItem");
-		m_userType = _1.GetStructParam<ItemUseType>("ItemUseType");
-		m_fixStoreItem = _1.GetClassParam<FixedStoreItem>("fixStoreItem");
-		m_storeId = _1.GetStructParam<int>("storeId");
-		m_bagBoxCount = _1.GetStructParam<int>("BagBoxCount");
-		m_selectItemId = _1.GetStructParam<int>("SelectItemId");
-		m_onPause = _1.GetClassParam<Action>("ActionOnPause");
+		m_item = p1.GetClassParam<BagItem>("BagItem");
+		m_userType = p1.GetStructParam<ItemUseType>("ItemUseType");
+		m_fixStoreItem = p1.GetClassParam<FixedStoreItem>("fixStoreItem");
+		m_storeId = p1.GetStructParam<int>("storeId");
+		m_bagBoxCount = p1.GetStructParam<int>("BagBoxCount");
+		m_selectItemId = p1.GetStructParam<int>("SelectItemId");
+		m_onPause = p1.GetClassParam<Action>("ActionOnPause");
 		if (m_userType == ItemUseType.Store)
 		{
 			if (m_item.ItemConfig.FunType == ItemFunType.ItemFunType_SelfSelectedBox && m_item.ItemConfig.FunParams.Count > 0)

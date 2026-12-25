@@ -72,15 +72,15 @@ public class ActorMoveProcessClipNew : ProcessClip
 		}
 		else
 		{
-			battleSceneActor.SetAnimatorParam("Move", _1: true);
+			battleSceneActor.SetAnimatorParam("Move", p2: true);
 			battleSceneActor.SetClipOverrideName("Move", EIdleOverridePriority.Move, isWalk ? "Walk" : "Move");
-			battleSceneActor.PlayAnimation("Move", _1: false, 0.2f);
+			battleSceneActor.PlayAnimation("Move", p2: false, 0.2f);
 		}
 	}
 
-	protected override void OnUpdate(float _1)
+	protected override void OnUpdate(float p1)
 	{
-		m_iter.Tick(_1);
+		m_iter.Tick(p1);
 	}
 
 	protected override void OnEndClip()

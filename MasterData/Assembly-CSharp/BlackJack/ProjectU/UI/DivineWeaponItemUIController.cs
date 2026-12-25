@@ -36,24 +36,24 @@ public class DivineWeaponItemUIController : MonoBehaviour
 		m_tipBtn.onClick.AddListener(OnTipBtnClick);
 	}
 
-	public void UpdateInfo(int _1, int _1)
+	public void UpdateInfo(int p1, int p2)
 	{
-		m_charId = _1;
-		m_unitInfo = ConfigDataLoader.Instance.GetConfigDataDivineWeaponEnhanceUnitInfo(_1);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		m_charId = p1;
+		m_unitInfo = ConfigDataLoader.Instance.GetConfigDataDivineWeaponEnhanceUnitInfo(p2);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo != null && m_unitInfo != null && m_unitInfo.UnitLevelInfos.Count >= 1)
 		{
 			ConfigDataDivineWeaponEnhanceUnitLevelInfo configDataDivineWeaponEnhanceUnitLevelInfo = m_unitInfo.UnitLevelInfos.get_Item(0);
-			UIUtility.SetSmallHeadIcon(m_heroImage, m_heroBgImage, _1);
-			m_heroNameTxt.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
-			m_skillNameTxt.text = ConfigDataUtils._0024MGb(configDataDivineWeaponEnhanceUnitLevelInfo.NameStrKey);
+			UIUtility.SetSmallHeadIcon(m_heroImage, m_heroBgImage, p1);
+			m_heroNameTxt.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
+			m_skillNameTxt.text = ConfigDataUtils._0024Shb(configDataDivineWeaponEnhanceUnitLevelInfo.NameStrKey);
 			m_divineImage.sprite = AssetUtility.GetSprite(configDataDivineWeaponEnhanceUnitLevelInfo.Icon);
 		}
 	}
 
 	private void OnTipBtnClick()
 	{
-		if (GameStaticVar.gamePlayer._0024qmD(m_charId) != null)
+		if (GameStaticVar.gamePlayer._0024snD(m_charId) != null)
 		{
 			ArtifactSkillUITask.StartUITask(null, m_charId, m_unitInfo);
 		}

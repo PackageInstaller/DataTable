@@ -24,7 +24,7 @@ public class AudioManager4CRI : IAudioManager, ITickable
 		return null;
 	}
 
-	public void SetCRIProvider(CRIProvider _1)
+	public void SetCRIProvider(CRIProvider p1)
 	{
 	}
 
@@ -43,47 +43,47 @@ public class AudioManager4CRI : IAudioManager, ITickable
 		throw new NotImplementedException();
 	}
 
-	public IEnumerator Start(Action<bool> _1, params object[] _1)
+	public IEnumerator Start(Action<bool> p1, params object[] p2)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void SetVolumeToZero(bool _1, bool _1, bool _1, bool _1)
+	public void SetVolumeToZero(bool p1, bool p2, bool p3, bool p4)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void SetMuteState(bool _1, bool _1, bool _1, bool _1)
+	public void SetMuteState(bool p1, bool p2, bool p3, bool p4)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void SetVolume(AudioType _1, float _1)
+	public void SetVolume(AudioType p1, float p2)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void PlayBackGroundMusic(string _1, bool _1 = true)
+	public void PlayBackGroundMusic(string p1, bool p2 = true)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void PlaySpeech(string _1, float _1 = 1f, Action _1 = null)
+	public void PlaySpeech(string p1, float p2 = 1f, Action p3 = null)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void PlayPlayerVoice(AudioClip _1, float _1 = 1f)
+	public void PlayPlayerVoice(AudioClip p1, float p2 = 1f)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void PlaySound(string _1, object _1, PlaySoundOption _1, bool _1 = false, float _1 = 1f)
+	public void PlaySound(string p1, object p2, PlaySoundOption p3, bool p4 = false, float p5 = 1f)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void StopAudio(AudioType _1, string _1 = null)
+	public void StopAudio(AudioType p1, string p2 = null)
 	{
 		throw new NotImplementedException();
 	}
@@ -93,12 +93,12 @@ public class AudioManager4CRI : IAudioManager, ITickable
 		throw new NotImplementedException();
 	}
 
-	public bool IsAudioPlaying(AudioType _1, string _1 = null)
+	public bool IsAudioPlaying(AudioType p1, string p2 = null)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void SetSoundParameter(string _1, float _1, GameObject _1 = null)
+	public void SetSoundParameter(string p1, float p2, GameObject p3 = null)
 	{
 		throw new NotImplementedException();
 	}
@@ -108,12 +108,12 @@ public class AudioManager4CRI : IAudioManager, ITickable
 		throw new NotImplementedException();
 	}
 
-	public void SetLocalization(string _1)
+	public void SetLocalization(string p1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void EnableAudioPlugin(bool _1)
+	public void EnableAudioPlugin(bool p1)
 	{
 		throw new NotImplementedException();
 	}

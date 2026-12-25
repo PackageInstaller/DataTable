@@ -11,18 +11,18 @@ public class DramaTimelineActor : DramaTimeline
 		return new DramaTimelineActor(MonoSingleton<DramaManager>.Instance.GetValidID());
 	}
 
-	protected DramaTimelineActor(ulong _1)
-		: base(_1)
+	protected DramaTimelineActor(ulong p1)
+		: base(p1)
 	{
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		float num = 1f;
 		if (sceneActor != null)
 		{
 			num = ((sceneActor.AnimSpeed <= float.Epsilon) ? 1f : sceneActor.AnimSpeed);
 		}
-		base.OnTick(_1 * num);
+		base.OnTick(p1 * num);
 	}
 }

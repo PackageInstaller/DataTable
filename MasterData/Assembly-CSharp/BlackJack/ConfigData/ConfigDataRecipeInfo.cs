@@ -134,7 +134,7 @@ public sealed class ConfigDataRecipeInfo : IMessage<ConfigDataRecipeInfo>, IMess
 		}
 	}
 
-	public string RecipeDesc => ConfigDataUtils._0024MGb(ItemDescStrKey);
+	public string RecipeDesc => ConfigDataUtils._0024Shb(ItemDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRecipeInfo()
@@ -142,17 +142,17 @@ public sealed class ConfigDataRecipeInfo : IMessage<ConfigDataRecipeInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRecipeInfo(ConfigDataRecipeInfo _1)
+	public ConfigDataRecipeInfo(ConfigDataRecipeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ComposeDrop_ = _1.ComposeDrop_;
-		IsComsumed_ = _1.IsComsumed_;
-		NeedItems_ = _1.NeedItems_.Clone();
-		NeedCurrencyType_ = _1.NeedCurrencyType_;
-		NeedCurrencyCount_ = _1.NeedCurrencyCount_;
-		ItemDescStrKey_ = _1.ItemDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ComposeDrop_ = p1.ComposeDrop_;
+		IsComsumed_ = p1.IsComsumed_;
+		NeedItems_ = p1.NeedItems_.Clone();
+		NeedCurrencyType_ = p1.NeedCurrencyType_;
+		NeedCurrencyCount_ = p1.NeedCurrencyCount_;
+		ItemDescStrKey_ = p1.ItemDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -162,51 +162,51 @@ public sealed class ConfigDataRecipeInfo : IMessage<ConfigDataRecipeInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRecipeInfo);
+		return Equals(p1 as ConfigDataRecipeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRecipeInfo _1)
+	public bool Equals(ConfigDataRecipeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ComposeDrop != _1.ComposeDrop)
+		if (ComposeDrop != p1.ComposeDrop)
 		{
 			return false;
 		}
-		if (IsComsumed != _1.IsComsumed)
+		if (IsComsumed != p1.IsComsumed)
 		{
 			return false;
 		}
-		if (!NeedItems_.Equals(_1.NeedItems_))
+		if (!NeedItems_.Equals(p1.NeedItems_))
 		{
 			return false;
 		}
-		if (NeedCurrencyType != _1.NeedCurrencyType)
+		if (NeedCurrencyType != p1.NeedCurrencyType)
 		{
 			return false;
 		}
-		if (NeedCurrencyCount != _1.NeedCurrencyCount)
+		if (NeedCurrencyCount != p1.NeedCurrencyCount)
 		{
 			return false;
 		}
-		if (ItemDescStrKey != _1.ItemDescStrKey)
+		if (ItemDescStrKey != p1.ItemDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -252,42 +252,42 @@ public sealed class ConfigDataRecipeInfo : IMessage<ConfigDataRecipeInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ComposeDrop != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ComposeDrop);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ComposeDrop);
 		}
 		if (IsComsumed)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsComsumed);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsComsumed);
 		}
-		NeedItems_.WriteTo(_1, _repeated_NeedItems_codec);
+		NeedItems_.WriteTo(p1, _repeated_NeedItems_codec);
 		if (NeedCurrencyType != CurrencyType.CurrencyType_Unknow)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)NeedCurrencyType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)NeedCurrencyType);
 		}
 		if (NeedCurrencyCount != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(NeedCurrencyCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(NeedCurrencyCount);
 		}
 		if (ItemDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(ItemDescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(ItemDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -328,28 +328,28 @@ public sealed class ConfigDataRecipeInfo : IMessage<ConfigDataRecipeInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRecipeInfo _1)
+	public void MergeFrom(ConfigDataRecipeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ComposeDrop != 0)
+		if (p1.ComposeDrop != 0)
 		{
-			ComposeDrop = _1.ComposeDrop;
+			ComposeDrop = p1.ComposeDrop;
 		}
-		if (_1.IsComsumed)
+		if (p1.IsComsumed)
 		{
-			IsComsumed = _1.IsComsumed;
+			IsComsumed = p1.IsComsumed;
 		}
 		if (NeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			NeedItems_ = CommonFields.TempItemInfos;
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 			if (NeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -361,48 +361,48 @@ public sealed class ConfigDataRecipeInfo : IMessage<ConfigDataRecipeInfo>, IMess
 		}
 		else
 		{
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 		}
-		if (_1.NeedCurrencyType != CurrencyType.CurrencyType_Unknow)
+		if (p1.NeedCurrencyType != CurrencyType.CurrencyType_Unknow)
 		{
-			NeedCurrencyType = _1.NeedCurrencyType;
+			NeedCurrencyType = p1.NeedCurrencyType;
 		}
-		if (_1.NeedCurrencyCount != 0)
+		if (p1.NeedCurrencyCount != 0)
 		{
-			NeedCurrencyCount = _1.NeedCurrencyCount;
+			NeedCurrencyCount = p1.NeedCurrencyCount;
 		}
-		if (_1.ItemDescStrKey.Length != 0)
+		if (p1.ItemDescStrKey.Length != 0)
 		{
-			ItemDescStrKey = _1.ItemDescStrKey;
+			ItemDescStrKey = p1.ItemDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ComposeDrop = _1.ReadInt32();
+				ComposeDrop = p1.ReadInt32();
 				break;
 			case 32u:
-				IsComsumed = _1.ReadBool();
+				IsComsumed = p1.ReadBool();
 				break;
 			case 42u:
 				if (NeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					NeedItems_ = CommonFields.TempItemInfos;
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 					if (NeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -414,17 +414,17 @@ public sealed class ConfigDataRecipeInfo : IMessage<ConfigDataRecipeInfo>, IMess
 				}
 				else
 				{
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 				}
 				break;
 			case 48u:
-				NeedCurrencyType_ = (CurrencyType)_1.ReadEnum();
+				NeedCurrencyType_ = (CurrencyType)p1.ReadEnum();
 				break;
 			case 56u:
-				NeedCurrencyCount = _1.ReadInt32();
+				NeedCurrencyCount = p1.ReadInt32();
 				break;
 			case 66u:
-				ItemDescStrKey = string.Intern(_1.ReadString());
+				ItemDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

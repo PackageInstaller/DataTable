@@ -49,34 +49,34 @@ public class BagBoxInfoUICtrl : UIControllerBase
 		m_itemPool.Init(m_itemPrefab, OnItemInit);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataItemInfo _1)
+	public void UpdateView(ConfigDataItemInfo p1)
 	{
 		if (m_itemCtrl == null)
 		{
-			m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_dummy.transform, false, false);
+			m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_dummy.transform, p2: false, p3: false);
 		}
-		m_titleText.text = _1.ItemName;
-		m_infoText.text = _1.ItemDesc;
-		m_numText.text = GameStaticVar.gamePlayer._0024Qtd(_1.ID, _1.ItemType).ToString();
-		m_itemCtrl.SetItemInfo(_1);
-		m_itemPool.ReleaseAll(_1: true);
-		if (_1.BoxInfo > 0)
+		m_titleText.text = p1.ItemName;
+		m_infoText.text = p1.ItemDesc;
+		m_numText.text = GameStaticVar.gamePlayer._0024Sud(p1.ID, p1.ItemType).ToString();
+		m_itemCtrl.SetItemInfo(p1);
+		m_itemPool.ReleaseAll(p1: true);
+		if (p1.BoxInfo > 0)
 		{
 			m_itemInfos.Clear();
-			switch (_1.FunType)
+			switch (p1.FunType)
 			{
 			case ItemFunType.ItemFunType_TreasureBox:
-				UIUtility.AddItemInfoToListByDropGroup(_1.FunParams.GetValueSafely(0, 0), m_itemInfos);
+				UIUtility.AddItemInfoToListByDropGroup(p1.FunParams.GetValueSafely(0, 0), m_itemInfos);
 				break;
 			case ItemFunType.ItemFunType_SelfTreasureBox:
 			{
-				ConfigDataTreasureBoxItemInfo configDataTreasureBoxItemInfo = ConfigDataLoader.Instance.GetConfigDataTreasureBoxItemInfo(_1.FunParams.GetValueSafely(0, 0));
+				ConfigDataTreasureBoxItemInfo configDataTreasureBoxItemInfo = ConfigDataLoader.Instance.GetConfigDataTreasureBoxItemInfo(p1.FunParams.GetValueSafely(0, 0));
 				if (configDataTreasureBoxItemInfo != null)
 				{
 					m_itemInfos.AddRange(configDataTreasureBoxItemInfo.Items);
@@ -92,9 +92,9 @@ public class BagBoxInfoUICtrl : UIControllerBase
 		m_contentRoot.ScrollToTop();
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		BagBoxInfoItemCtrl bagBoxInfoItemCtrl = GameObjectUtility.AddControllerToGameObject<BagBoxInfoItemCtrl>(_1.obj);
-		_1.AddComponent(bagBoxInfoItemCtrl);
+		BagBoxInfoItemCtrl p2 = GameObjectUtility.AddControllerToGameObject<BagBoxInfoItemCtrl>(p1.obj);
+		p1.AddComponent(p2);
 	}
 }

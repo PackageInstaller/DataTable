@@ -50,61 +50,61 @@ public class FreshLevelActivityMissionItemUIController : UIControllerBase
 		m_getBtn.OnClick.AddListener(OnBtnClick);
 	}
 
-	public void UpdateView(int _1, int _1, Action<int> _1)
+	public void UpdateView(int p1, int p2, Action<int> p3)
 	{
-		m_level = _1;
-		m_eventOnClick = _1;
-		m_curMission = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
+		m_level = p2;
+		m_eventOnClick = p3;
+		m_curMission = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p1);
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || m_curMission == null)
 		{
 			return;
 		}
-		bool flag = projectUPlayerContext.GamePlayer._0024mxD(_1)?._0024tHe() ?? false;
-		bool flag2 = projectUPlayerContext.GamePlayer._0024rxD(_1);
+		bool flag = projectUPlayerContext.GamePlayer._0024oyD(p1)?._0024ije() ?? false;
+		bool flag2 = projectUPlayerContext.GamePlayer._0024tyD(p1);
 		bool flag3 = m_curMission.GoToFunction != GameFunctionType.GameFunctionType_None && m_curMission.GoToFunction != GameFunctionType.GameFunctionType_None;
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p4;
 		if (flag2)
 		{
-			text = "Got";
+			p4 = "Got";
 		}
 		else
 		{
-			text = ((flag || !flag3) ? "Get" : "GoTo");
+			p4 = ((flag || !flag3) ? "Get" : "GoTo");
 		}
-		stateCtrl.SetToUIStateExtra(text);
+		stateCtrl.SetToUIStateExtra(p4);
 		if (flag || !flag3)
 		{
-			m_getBtn.GetComponent<UIGraphicGrayComponent>().SetGrayState(!flag || projectUPlayerContext.GamePlayer._0024uiD() < _1);
+			m_getBtn.GetComponent<UIGraphicGrayComponent>().SetGrayState(!flag || projectUPlayerContext.GamePlayer._0024wjD() < p2);
 		}
 		else if (!flag2)
 		{
-			m_gotoBtn.GetComponent<UIGraphicGrayComponent>().SetGrayState(projectUPlayerContext.GamePlayer._0024uiD() < _1);
+			m_gotoBtn.GetComponent<UIGraphicGrayComponent>().SetGrayState(projectUPlayerContext.GamePlayer._0024wjD() < p2);
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(_1);
-		int num = m_curMission._0024tjb(0);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024oyD(p1);
+		int num = m_curMission._0024zJb(0);
 		Text txtValue = m_txtValue1;
-		string text2;
+		string text;
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			text2 = iLBGamePlayerProcessingMissionBase._0024THe().ToString();
+			text = iLBGamePlayerProcessingMissionBase._0024Ije().ToString();
 		}
 		else
 		{
-			text2 = ((flag2 | flag) ? num.ToString() : "0");
+			text = ((flag2 | flag) ? num.ToString() : "0");
 		}
-		txtValue.text = text2;
+		txtValue.text = text;
 		m_txtValue2.text = num.ToString();
-		int num2 = projectUPlayerContext.GamePlayer._0024SXD(_1);
+		int num2 = projectUPlayerContext.GamePlayer._0024UYD(p1);
 		num2 = ((num2 != 0) ? num2 : ((m_curMission != null) ? m_curMission.DropReward : 0));
 		if (m_curMission != null)
 		{
-			string text3 = ConfigDataUtils._0024MGb(m_curMission.DescStrKey);
-			if (string.IsNullOrEmpty(text3))
+			string text2 = ConfigDataUtils._0024Shb(m_curMission.DescStrKey);
+			if (string.IsNullOrEmpty(text2))
 			{
-				text3 = ConfigDataUtils._0024MGb(m_curMission.DescStrKey);
+				text2 = ConfigDataUtils._0024Shb(m_curMission.DescStrKey);
 			}
-			m_txtName.text = text3;
+			m_txtName.text = text2;
 		}
 		FreshLevelActivityUIController.UpdateItemIcon(m_itemDummy.transform, num2, m_temBagItems);
 		m_itemDummy.SetActiveSafely(num2 > 0);
@@ -112,7 +112,7 @@ public class FreshLevelActivityMissionItemUIController : UIControllerBase
 
 	private void OnBtnClick()
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && m_curMission != null && projectUPlayerContext.GamePlayer._0024uiD() >= m_level && m_eventOnClick != null)
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && m_curMission != null && projectUPlayerContext.GamePlayer._0024wjD() >= m_level && m_eventOnClick != null)
 		{
 			m_eventOnClick(m_curMission.ID);
 		}

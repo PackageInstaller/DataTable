@@ -14,16 +14,16 @@ public class AtlasHeroLocationItemUIController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_locationName;
 
-	public void Refresh(int _1)
+	public void Refresh(int p1)
 	{
-		ConfigDataCharacterLocationData configDataCharacterLocationData = ConfigDataLoader.Instance.GetConfigDataCharacterLocationData(_1);
-		m_locationName.text = ConfigDataUtils._0024MGb(configDataCharacterLocationData.NameStrKey);
+		ConfigDataCharacterLocationData configDataCharacterLocationData = ConfigDataLoader.Instance.GetConfigDataCharacterLocationData(p1);
+		m_locationName.text = ConfigDataUtils._0024Shb(configDataCharacterLocationData.NameStrKey);
 		m_stateCtrl.SetToUIStateExtra(GetLocationStateName(configDataCharacterLocationData.Type));
 	}
 
-	public string GetLocationStateName(int _1)
+	public string GetLocationStateName(int p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			1 => "Red", 
 			2 => "Purple", 

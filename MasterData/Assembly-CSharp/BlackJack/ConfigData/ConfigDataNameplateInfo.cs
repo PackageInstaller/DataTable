@@ -189,7 +189,7 @@ public sealed class ConfigDataNameplateInfo : IMessage<ConfigDataNameplateInfo>,
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -204,7 +204,7 @@ public sealed class ConfigDataNameplateInfo : IMessage<ConfigDataNameplateInfo>,
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string SourceStrKey
@@ -219,19 +219,19 @@ public sealed class ConfigDataNameplateInfo : IMessage<ConfigDataNameplateInfo>,
 		}
 	}
 
-	public string Source => ConfigDataUtils._0024MGb(SourceStrKey);
+	public string Source => ConfigDataUtils._0024Shb(SourceStrKey);
 
-	public bool IsTimeValid(DateTime _1)
+	public bool IsTimeValid(DateTime p1)
 	{
-		if (EndDateTime != DateTime.MinValue && _1 > EndDateTime)
+		if (EndDateTime != DateTime.MinValue && p1 > EndDateTime)
 		{
 			return false;
 		}
-		if (StartDateTime != DateTime.MinValue && _1 < StartDateTime)
+		if (StartDateTime != DateTime.MinValue && p1 < StartDateTime)
 		{
 			return false;
 		}
-		if (BindingSeasonInfo != null && (_1 < BindingSeasonInfo.StartDate || _1 > BindingSeasonInfo.FinishDate))
+		if (BindingSeasonInfo != null && (p1 < BindingSeasonInfo.StartDate || p1 > BindingSeasonInfo.FinishDate))
 		{
 			return false;
 		}
@@ -244,21 +244,21 @@ public sealed class ConfigDataNameplateInfo : IMessage<ConfigDataNameplateInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataNameplateInfo(ConfigDataNameplateInfo _1)
+	public ConfigDataNameplateInfo(ConfigDataNameplateInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SortID_ = _1.SortID_;
-		ResourcePath_ = _1.ResourcePath_;
-		IsHide_ = _1.IsHide_;
-		SeasonId_ = _1.SeasonId_;
-		StartTime_ = _1.StartTime_;
-		EndTime_ = _1.EndTime_;
-		TimeoutMailId_ = _1.TimeoutMailId_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		SourceStrKey_ = _1.SourceStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SortID_ = p1.SortID_;
+		ResourcePath_ = p1.ResourcePath_;
+		IsHide_ = p1.IsHide_;
+		SeasonId_ = p1.SeasonId_;
+		StartTime_ = p1.StartTime_;
+		EndTime_ = p1.EndTime_;
+		TimeoutMailId_ = p1.TimeoutMailId_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		SourceStrKey_ = p1.SourceStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -268,67 +268,67 @@ public sealed class ConfigDataNameplateInfo : IMessage<ConfigDataNameplateInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataNameplateInfo);
+		return Equals(p1 as ConfigDataNameplateInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataNameplateInfo _1)
+	public bool Equals(ConfigDataNameplateInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SortID != _1.SortID)
+		if (SortID != p1.SortID)
 		{
 			return false;
 		}
-		if (ResourcePath != _1.ResourcePath)
+		if (ResourcePath != p1.ResourcePath)
 		{
 			return false;
 		}
-		if (IsHide != _1.IsHide)
+		if (IsHide != p1.IsHide)
 		{
 			return false;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		if (TimeoutMailId != _1.TimeoutMailId)
+		if (TimeoutMailId != p1.TimeoutMailId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (SourceStrKey != _1.SourceStrKey)
+		if (SourceStrKey != p1.SourceStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -393,66 +393,66 @@ public sealed class ConfigDataNameplateInfo : IMessage<ConfigDataNameplateInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SortID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SortID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SortID);
 		}
 		if (ResourcePath.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(ResourcePath);
+			p1.WriteRawTag(34);
+			p1.WriteString(ResourcePath);
 		}
 		if (IsHide)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsHide);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsHide);
 		}
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SeasonId);
 		}
 		if (StartTime.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(StartTime);
+			p1.WriteRawTag(58);
+			p1.WriteString(StartTime);
 		}
 		if (EndTime.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(EndTime);
+			p1.WriteRawTag(66);
+			p1.WriteString(EndTime);
 		}
 		if (TimeoutMailId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(TimeoutMailId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(TimeoutMailId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(DescStrKey);
 		}
 		if (SourceStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(SourceStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(SourceStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -512,101 +512,101 @@ public sealed class ConfigDataNameplateInfo : IMessage<ConfigDataNameplateInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataNameplateInfo _1)
+	public void MergeFrom(ConfigDataNameplateInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.SortID != 0)
+			if (p1.SortID != 0)
 			{
-				SortID = _1.SortID;
+				SortID = p1.SortID;
 			}
-			if (_1.ResourcePath.Length != 0)
+			if (p1.ResourcePath.Length != 0)
 			{
-				ResourcePath = _1.ResourcePath;
+				ResourcePath = p1.ResourcePath;
 			}
-			if (_1.IsHide)
+			if (p1.IsHide)
 			{
-				IsHide = _1.IsHide;
+				IsHide = p1.IsHide;
 			}
-			if (_1.SeasonId != 0)
+			if (p1.SeasonId != 0)
 			{
-				SeasonId = _1.SeasonId;
+				SeasonId = p1.SeasonId;
 			}
-			if (_1.StartTime.Length != 0)
+			if (p1.StartTime.Length != 0)
 			{
-				StartTime = _1.StartTime;
+				StartTime = p1.StartTime;
 			}
-			if (_1.EndTime.Length != 0)
+			if (p1.EndTime.Length != 0)
 			{
-				EndTime = _1.EndTime;
+				EndTime = p1.EndTime;
 			}
-			if (_1.TimeoutMailId != 0)
+			if (p1.TimeoutMailId != 0)
 			{
-				TimeoutMailId = _1.TimeoutMailId;
+				TimeoutMailId = p1.TimeoutMailId;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			if (_1.SourceStrKey.Length != 0)
+			if (p1.SourceStrKey.Length != 0)
 			{
-				SourceStrKey = _1.SourceStrKey;
+				SourceStrKey = p1.SourceStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SortID = _1.ReadInt32();
+				SortID = p1.ReadInt32();
 				break;
 			case 34u:
-				ResourcePath = string.Intern(_1.ReadString());
+				ResourcePath = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				IsHide = _1.ReadBool();
+				IsHide = p1.ReadBool();
 				break;
 			case 48u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 58u:
-				StartTime = string.Intern(_1.ReadString());
+				StartTime = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				EndTime = string.Intern(_1.ReadString());
+				EndTime = string.Intern(p1.ReadString());
 				break;
 			case 72u:
-				TimeoutMailId = _1.ReadInt32();
+				TimeoutMailId = p1.ReadInt32();
 				break;
 			case 82u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				SourceStrKey = string.Intern(_1.ReadString());
+				SourceStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -10,19 +10,19 @@ namespace ProjectU.LogicComp.DS.Client;
 
 public class RaffleDataSection : RaffleDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		if (!(_1 is RaffleDataSectionNtf raffleDataSectionNtf))
+		if (!(p1 is RaffleDataSectionNtf raffleDataSectionNtf))
 		{
-			DebugUtility._0024rdb("Raffle DataSection InitFromPB failed");
+			DebugUtility._0024WDb("Raffle DataSection InitFromPB failed");
 			return;
 		}
-		_0024Kcb((ushort)raffleDataSectionNtf.Version, (ushort)raffleDataSectionNtf.Version);
+		_0024PCb((ushort)raffleDataSectionNtf.Version, (ushort)raffleDataSectionNtf.Version);
 		List<PinBallSlotMachine> machines = new List<PinBallSlotMachine>();
-		raffleDataSectionNtf.Raffle.PinBallMachines.ForEach((ProPinBallMachine proPinBallMachine) =>
+		raffleDataSectionNtf.Raffle.PinBallMachines.ForEach((ProPinBallMachine p2) =>
 		{
-			machines.Add(PBTransformer._0024sdB(proPinBallMachine));
+			machines.Add(PBTransformer._0024ZDB(p2));
 		});
 		RaffleData = new Raffle(machines);
 	}

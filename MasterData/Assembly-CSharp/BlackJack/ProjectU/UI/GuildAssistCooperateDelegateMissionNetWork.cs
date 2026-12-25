@@ -15,11 +15,11 @@ public class GuildAssistCooperateDelegateMissionNetWork : NetWorkTaskBase
 
 	public List<BagItem> m_rewards { get; private set; }
 
-	public GuildAssistCooperateDelegateMissionNetWork(ulong _1, int _1, int _1)
+	public GuildAssistCooperateDelegateMissionNetWork(ulong p1, int p2, int p3)
 	{
-		m_seq = _1;
-		m_delegateMissionId = _1;
-		m_assistCharId = _1;
+		m_seq = p1;
+		m_delegateMissionId = p2;
+		m_assistCharId = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -50,10 +50,10 @@ public class GuildAssistCooperateDelegateMissionNetWork : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildAssistCooperateDelegateMissionAck(int _1, List<BagItem> _1)
+	private void OnGuildAssistCooperateDelegateMissionAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_rewards = _1;
+		Result = p1;
+		m_rewards = p2;
 		OnTransactionComplete();
 	}
 }

@@ -5,129 +5,129 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IOperationalActivityDataContainerBase
 {
-	OperationalActivityInfoBase _0024idE(ulong _1);
+	OperationalActivityInfoBase _0024YeE(ulong p1);
 
-	T _0024idE<T>(ulong _1) where T : OperationalActivityInfoBase;
+	T _0024YeE<T>(ulong p1) where T : OperationalActivityInfoBase;
 
-	bool _0024IdE(OperationalActivityInfoBase _1);
+	bool _0024zeE(OperationalActivityInfoBase p1);
 
-	bool _0024jdE(ulong _1);
+	bool _0024ZeE(ulong p1);
 
-	List<OperationalActivityInfoBase> _0024JdE();
+	List<OperationalActivityInfoBase> _0024aEE();
 
-	void _0024kdE(ulong _1, DateTime _1);
+	void _0024AEE(ulong p1, DateTime p2);
 
-	void _0024KdE(ulong _1, DateTime _1);
+	void _0024bEE(ulong p1, DateTime p2);
 
-	void _0024ldE(ulong _1, DateTime _1);
+	void _0024BEE(ulong p1, DateTime p2);
 
-	void _0024LdE(ulong _1, DateTime _1);
+	void _0024cEE(ulong p1, DateTime p2);
 
-	bool _0024mdE(ulong _1, ulong _1);
+	bool _0024CEE(ulong p1, ulong p2);
 
-	void _0024MdE(ulong _1, OperationalActivityEventTriggerStatus _1);
+	void _0024dEE(ulong p1, OperationalActivityEventTriggerStatus p2);
 
-	void _0024ndE(ulong _1, int _1, int _1);
+	void _0024DEE(ulong p1, int p2, int p3);
 
-	void _0024NdE(ulong _1, int _1, OperationalActivityMissionStatus _1);
+	void _0024eEE(ulong p1, int p2, OperationalActivityMissionStatus p3);
 
-	void _0024odE(ulong _1);
+	void _0024EEE(ulong p1);
 
-	void _0024OdE(ulong _1, int _1);
+	void _0024fEE(ulong p1, int p2);
 
-	void _0024pdE(ulong _1, RechargeBenefitLinkInfo _1);
+	void _0024FEE(ulong p1, RechargeBenefitLinkInfo p2);
 
-	void _0024PdE(ulong _1);
+	void _0024gEE(ulong p1);
 
-	void _0024qdE(ulong _1);
+	void _0024GEE(ulong p1);
 
-	void _0024QdE(bool _1);
+	void _0024hEE(bool p1);
 
-	bool _0024rdE();
+	bool _0024HEE();
 
-	void _0024RdE(ulong _1, BackFlowActivityInfo _1);
+	void _0024iEE(ulong p1, BackFlowActivityInfo p2);
 
-	void _0024sdE(ulong _1, DateTime _1);
+	void _0024IEE(ulong p1, DateTime p2);
 
-	void _0024SdE(ulong _1, int _1, bool _1);
+	void _0024jEE(ulong p1, int p2, bool p3);
 
-	void _0024tdE(ulong _1, int _1);
+	void _0024JEE(ulong p1, int p2);
 
-	void _0024TdE(int _1);
+	void _0024kEE(int p1);
 
-	void _0024udE(ulong _1, bool _1);
+	void _0024KEE(ulong p1, bool p2);
 
-	IEnumerable<int> _0024UdE();
+	IEnumerable<int> _0024lEE();
 
-	void _0024vdE(ulong _1, int _1, int _1);
+	void _0024LEE(ulong p1, int p2, int p3);
 
-	void _0024VdE(ulong _1, int _1);
+	void _0024mEE(ulong p1, int p2);
 
-	void _0024wdE(ulong _1, int _1);
+	void _0024MEE(ulong p1, int p2);
 
-	void _0024WdE(ulong _1, bool _1);
+	void _0024nEE(ulong p1, bool p2);
 
-	void _0024xdE(ulong _1, int _1, int _1);
+	void _0024NEE(ulong p1, int p2, int p3);
 
-	void _0024XdE(ulong _1, int _1, int _1);
+	void _0024oEE(ulong p1, int p2, int p3);
 
-	void _0024ydE(ulong _1, int _1);
+	void _0024OEE(ulong p1, int p2);
 
-	void _0024YdE(ulong _1, int _1);
+	void _0024pEE(ulong p1, int p2);
 
-	void _0024zdE(ulong _1, int _1);
+	void _0024PEE(ulong p1, int p2);
 
-	void _0024ZdE(ulong _1, int _1);
+	void _0024qEE(ulong p1, int p2);
 
-	void _0024aDE(ulong _1, int _1);
+	void _0024QEE(ulong p1, int p2);
 
-	void _0024ADE(ulong _1, Dictionary<int, int> _1);
+	void _0024rEE(ulong p1, Dictionary<int, int> p2);
 
-	void _0024bDE(ulong _1, int _1);
+	void _0024REE(ulong p1, int p2);
 
-	void _0024BDE(ulong _1, int _1);
+	void _0024sEE(ulong p1, int p2);
 
-	void _0024cDE(ulong _1, int _1, int _1);
+	void _0024SEE(ulong p1, int p2, int p3);
 
-	void _0024CDE(ulong _1, int _1);
+	void _0024tEE(ulong p1, int p2);
 
-	void _0024dDE(ulong _1, int _1);
+	void _0024TEE(ulong p1, int p2);
 
-	void _0024DDE(ulong _1, int _1);
+	void _0024uEE(ulong p1, int p2);
 
-	void _0024eDE(ulong _1);
+	void _0024UEE(ulong p1);
 
-	void _0024EDE(ulong _1, DateTime _1);
+	void _0024vEE(ulong p1, DateTime p2);
 
-	void _0024fDE(ulong _1);
+	void _0024VEE(ulong p1);
 
-	void _0024FDE(int _1);
+	void _0024wEE(int p1);
 
-	void _0024gDE(int _1, bool _1);
+	void _0024WEE(int p1, bool p2);
 
-	bool _0024GDE(int _1);
+	bool _0024xEE(int p1);
 
-	void _0024hDE(ulong _1, int _1, bool _1, DateTime _1);
+	void _0024XEE(ulong p1, int p2, bool p3, DateTime p4);
 
-	void _0024HDE(ulong _1, int _1, int _1, DateTime _1);
+	void _0024yEE(ulong p1, int p2, int p3, DateTime p4);
 
-	void _0024iDE(ulong _1, int _1, int _1);
+	void _0024YEE(ulong p1, int p2, int p3);
 
-	void _0024IDE(ulong _1, int _1);
+	void _0024zEE(ulong p1, int p2);
 
-	void _0024jDE(ulong _1, int _1, int _1);
+	void _0024ZEE(ulong p1, int p2, int p3);
 
-	void _0024JDE(ulong _1, int _1, DateTime _1);
+	void _0024afE(ulong p1, int p2, DateTime p3);
 
-	void _0024kDE(ulong _1, int _1, bool _1);
+	void _0024AfE(ulong p1, int p2, bool p3);
 
-	void _0024KDE(ulong _1, int _1, bool _1, int _1);
+	void _0024bfE(ulong p1, int p2, bool p3, int p4);
 
-	void _0024lDE(ulong _1);
+	void _0024BfE(ulong p1);
 
-	void _0024LDE(ulong _1, int _1);
+	void _0024cfE(ulong p1, int p2);
 
-	void _0024mDE(ulong _1);
+	void _0024CfE(ulong p1);
 
-	void _0024MDE(ulong _1);
+	void _0024dfE(ulong p1);
 }

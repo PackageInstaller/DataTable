@@ -11,9 +11,9 @@ public class FriendInviteAcceptNetTask : NetWorkTaskBase
 
 	public UserSummary FailedUser { get; private set; }
 
-	public FriendInviteAcceptNetTask(List<string> _1)
+	public FriendInviteAcceptNetTask(List<string> p1)
 	{
-		m_userIDList = new List<string>(_1);
+		m_userIDList = new List<string>(p1);
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,10 +40,10 @@ public class FriendInviteAcceptNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendFriendAcceptReq(m_userIDList);
 	}
 
-	protected void OnFriendInviteAcceptAck(int _1, UserSummary _1)
+	protected void OnFriendInviteAcceptAck(int p1, UserSummary p2)
 	{
-		Result = _1;
-		FailedUser = _1;
+		Result = p1;
+		FailedUser = p2;
 		OnTransactionComplete();
 	}
 }

@@ -72,14 +72,14 @@ public sealed class ProUserSocialRelationInfo : IMessage<ProUserSocialRelationIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProUserSocialRelationInfo(ProUserSocialRelationInfo _1)
+	public ProUserSocialRelationInfo(ProUserSocialRelationInfo p1)
 		: this()
 	{
-		Flag_ = _1.Flag_;
-		Friends_ = _1.Friends_.Clone();
-		Blacklist_ = _1.Blacklist_.Clone();
-		Invited_ = _1.Invited_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Flag_ = p1.Flag_;
+		Friends_ = p1.Friends_.Clone();
+		Blacklist_ = p1.Blacklist_.Clone();
+		Invited_ = p1.Invited_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -89,39 +89,39 @@ public sealed class ProUserSocialRelationInfo : IMessage<ProUserSocialRelationIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProUserSocialRelationInfo);
+		return Equals(p1 as ProUserSocialRelationInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProUserSocialRelationInfo _1)
+	public bool Equals(ProUserSocialRelationInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Flag != _1.Flag)
+		if (Flag != p1.Flag)
 		{
 			return false;
 		}
-		if (!Friends_.Equals(_1.Friends_))
+		if (!Friends_.Equals(p1.Friends_))
 		{
 			return false;
 		}
-		if (!Blacklist_.Equals(_1.Blacklist_))
+		if (!Blacklist_.Equals(p1.Blacklist_))
 		{
 			return false;
 		}
-		if (!Invited_.Equals(_1.Invited_))
+		if (!Invited_.Equals(p1.Invited_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -149,19 +149,19 @@ public sealed class ProUserSocialRelationInfo : IMessage<ProUserSocialRelationIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Flag != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Flag);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Flag);
 		}
-		Friends_.WriteTo(_1, _repeated_Friends_codec);
-		Blacklist_.WriteTo(_1, _repeated_Blacklist_codec);
-		Invited_.WriteTo(_1, _repeated_Invited_codec);
+		Friends_.WriteTo(p1, _repeated_Friends_codec);
+		Blacklist_.WriteTo(p1, _repeated_Blacklist_codec);
+		Invited_.WriteTo(p1, _repeated_Invited_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -184,43 +184,43 @@ public sealed class ProUserSocialRelationInfo : IMessage<ProUserSocialRelationIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProUserSocialRelationInfo _1)
+	public void MergeFrom(ProUserSocialRelationInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Flag != 0)
+			if (p1.Flag != 0)
 			{
-				Flag = _1.Flag;
+				Flag = p1.Flag;
 			}
-			Friends_.Add(_1.Friends_);
-			Blacklist_.Add(_1.Blacklist_);
-			Invited_.Add(_1.Invited_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Friends_.Add(p1.Friends_);
+			Blacklist_.Add(p1.Blacklist_);
+			Invited_.Add(p1.Invited_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Flag = _1.ReadInt32();
+				Flag = p1.ReadInt32();
 				break;
 			case 18u:
-				Friends_.AddEntriesFrom(_1, _repeated_Friends_codec);
+				Friends_.AddEntriesFrom(p1, _repeated_Friends_codec);
 				break;
 			case 26u:
-				Blacklist_.AddEntriesFrom(_1, _repeated_Blacklist_codec);
+				Blacklist_.AddEntriesFrom(p1, _repeated_Blacklist_codec);
 				break;
 			case 34u:
-				Invited_.AddEntriesFrom(_1, _repeated_Invited_codec);
+				Invited_.AddEntriesFrom(p1, _repeated_Invited_codec);
 				break;
 			}
 		}

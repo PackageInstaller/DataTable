@@ -74,30 +74,30 @@ public class ComposeRecipeItemUIController : UIControllerBase
 
 	private ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public void ShowView(BagItem _1, ComposeDisplayType _1, bool _1 = true)
+	public void ShowView(BagItem p1, ComposeDisplayType p2, bool p3 = true)
 	{
-		BagItem = _1;
-		if (_1 == null)
+		BagItem = p1;
+		if (p1 == null)
 		{
 			Debug.LogError("in ShowView, get RecipeItem Error");
 			return;
 		}
-		DisPlayType = _1;
-		IsInBag = _1;
-		m_nameText.text = UIUtility.GetItemName(_1.m_itemId, _1.m_type);
-		m_levelText.SetActiveSafely(_1: true);
+		DisPlayType = p2;
+		IsInBag = p3;
+		m_nameText.text = UIUtility.GetItemName(p1.m_itemId, p1.m_type);
+		m_levelText.SetActiveSafely(p2: true);
 		if (DisPlayType != ComposeDisplayType.Soul)
 		{
 			if (DisPlayType == ComposeDisplayType.Enchant || DisPlayType == ComposeDisplayType.Special)
 			{
-				m_levelText.text = UIUtility.GetItemDesc(_1.m_itemId, _1.m_type);
-				BagItem recipeItemByItemId = ComposeUtils.GetRecipeItemByItemId(_1.m_itemId);
+				m_levelText.text = UIUtility.GetItemDesc(p1.m_itemId, p1.m_type);
+				BagItem recipeItemByItemId = ComposeUtils.GetRecipeItemByItemId(p1.m_itemId);
 				ConfigDataRecipeInfo configDataRecipeInfo = ConfigDataLoader.Instance.GetConfigDataRecipeInfo(BagItem.m_itemId);
-				int num = _1.m_count;
+				int num = p1.m_count;
 				if (DisPlayType == ComposeDisplayType.Enchant && configDataRecipeInfo != null)
 				{
-					m_levelText.text = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataRecipeInfo(BagItem.m_itemId).ItemDescStrKey);
-					m_itemCtrl.SetItemInfo(_1);
+					m_levelText.text = ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataRecipeInfo(BagItem.m_itemId).ItemDescStrKey);
+					m_itemCtrl.SetItemInfo(p1);
 					if (!configDataRecipeInfo.IsComsumed)
 					{
 						num = 0;
@@ -105,35 +105,35 @@ public class ComposeRecipeItemUIController : UIControllerBase
 				}
 				else
 				{
-					num = m_playerContext.GamePlayer._0024Qtd(recipeItemByItemId.m_itemId, recipeItemByItemId.m_type);
+					num = m_playerContext.GamePlayer._0024Sud(recipeItemByItemId.m_itemId, recipeItemByItemId.m_type);
 					m_itemCtrl.SetItemInfo(recipeItemByItemId);
 				}
-				if (_1)
+				if (p3)
 				{
 					m_itemCtrl.SetItemCountStr(num.ToString(), num > 0);
 				}
 				else
 				{
-					Rarity itemRarity = UIUtility.GetItemRarity(_1.m_itemId, _1.m_type);
+					Rarity itemRarity = UIUtility.GetItemRarity(p1.m_itemId, p1.m_type);
 					string askRaraIconImg = ComposeUtils.GetAskRaraIconImg(itemRarity);
 					m_itemCtrl.SetItemInfo(askRaraIconImg, itemRarity, num, num > 0);
 				}
 			}
 			else
 			{
-				m_levelText.text = UIUtility.GetItemDesc(_1.m_itemId, _1.m_type);
-				m_itemCtrl.SetItemInfo(_1, _1);
+				m_levelText.text = UIUtility.GetItemDesc(p1.m_itemId, p1.m_type);
+				m_itemCtrl.SetItemInfo(p1, p3);
 			}
 		}
-		SetBgSatate(UIUtility.GetItemRarity(_1.m_itemId, _1.m_type));
+		SetBgSatate(UIUtility.GetItemRarity(p1.m_itemId, p1.m_type));
 		UpdateProp();
 		UpdateRedPointMark();
-		SetSelect(_1: false);
+		SetSelect(p1: false);
 	}
 
-	private void SetBgSatate(Rarity _1)
+	private void SetBgSatate(Rarity p1)
 	{
-		m_bgImages.SetToUIStateExtra(_1 switch
+		m_bgImages.SetToUIStateExtra(p1 switch
 		{
 			Rarity.Rarity_N => "N", 
 			Rarity.Rarity_R => "R", 
@@ -145,70 +145,70 @@ public class ComposeRecipeItemUIController : UIControllerBase
 
 	private void UpdateRedPointMark()
 	{
-		m_redMarkGroup.SetActiveSafely(_1: false);
-		m_soulRedMark.SetActiveSafely(_1: false);
-		m_enhanctReceiptRedMark.SetActiveSafely(_1: false);
-		m_specialReceiptRedMark.SetActiveSafely(_1: false);
-		m_weapontRedMark.SetActiveSafely(_1: false);
-		m_enhanctReceiptNewRedMark.SetActiveSafely(_1: false);
+		m_redMarkGroup.SetActiveSafely(p2: false);
+		m_soulRedMark.SetActiveSafely(p2: false);
+		m_enhanctReceiptRedMark.SetActiveSafely(p2: false);
+		m_specialReceiptRedMark.SetActiveSafely(p2: false);
+		m_weapontRedMark.SetActiveSafely(p2: false);
+		m_enhanctReceiptNewRedMark.SetActiveSafely(p2: false);
 		if (DisPlayType == ComposeDisplayType.Soul)
 		{
-			m_redMarkGroup.SetActiveSafely(_1: true);
-			m_soulRedMark.SetActiveSafely(_1: true);
+			m_redMarkGroup.SetActiveSafely(p2: true);
+			m_soulRedMark.SetActiveSafely(p2: true);
 			RefreshRedmark(m_soulRedMark);
 		}
 		else if (DisPlayType == ComposeDisplayType.Enchant)
 		{
-			m_redMarkGroup.SetActiveSafely(_1: true);
+			m_redMarkGroup.SetActiveSafely(p2: true);
 			if (!ComposeUtils.IsInComposeEnhanctReceiptIds(BagItem))
 			{
-				m_enhanctReceiptNewRedMark.SetActiveSafely(_1: true);
+				m_enhanctReceiptNewRedMark.SetActiveSafely(p2: true);
 				RefreshRedmark(m_enhanctReceiptNewRedMark);
 			}
 			else
 			{
-				m_enhanctReceiptRedMark.SetActiveSafely(_1: true);
+				m_enhanctReceiptRedMark.SetActiveSafely(p2: true);
 				RefreshRedmark(m_enhanctReceiptRedMark);
 			}
 		}
 		else if (DisPlayType == ComposeDisplayType.Special)
 		{
-			m_redMarkGroup.SetActiveSafely(_1: true);
-			m_specialReceiptRedMark.SetActiveSafely(_1: true);
+			m_redMarkGroup.SetActiveSafely(p2: true);
+			m_specialReceiptRedMark.SetActiveSafely(p2: true);
 			RefreshRedmark(m_specialReceiptRedMark);
 		}
 		else if (DisPlayType == ComposeDisplayType.Weapon)
 		{
-			m_redMarkGroup.SetActiveSafely(_1: true);
-			m_weapontRedMark.SetActiveSafely(_1: true);
+			m_redMarkGroup.SetActiveSafely(p2: true);
+			m_weapontRedMark.SetActiveSafely(p2: true);
 			RefreshRedmark(m_weapontRedMark);
 		}
 	}
 
-	private void RefreshRedmark(GameObject _1)
+	private void RefreshRedmark(GameObject p1)
 	{
-		RedPointComponent componentInChildren = _1.GetComponentInChildren<RedPointComponent>(includeInactive: true);
+		RedPointComponent componentInChildren = p1.GetComponentInChildren<RedPointComponent>(includeInactive: true);
 		if ((bool)componentInChildren)
 		{
-			componentInChildren._0024Gpb(0, BagItem.m_itemId.ToString());
-			componentInChildren._0024Fpb();
+			componentInChildren._0024oPb(0, BagItem.m_itemId.ToString());
+			componentInChildren._0024nPb();
 		}
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selImage.SetActiveSafely(_1);
+		m_selImage.SetActiveSafely(p1);
 	}
 
 	private void UpdateProp()
 	{
-		m_propertyGroup.SetActiveSafely(_1: false);
+		m_propertyGroup.SetActiveSafely(p2: false);
 		List<CommonPropertyInfo> showPropList = GetShowPropList();
 		if (showPropList == null)
 		{
 			return;
 		}
-		m_propertyGroup.SetActiveSafely(_1: true);
+		m_propertyGroup.SetActiveSafely(p2: true);
 		m_proPool.Deactive();
 		foreach (CommonPropertyInfo item in showPropList)
 		{
@@ -250,26 +250,26 @@ public class ComposeRecipeItemUIController : UIControllerBase
 		m_proPool.Setup(m_propertyItem, m_propertyGroup);
 	}
 
-	public void RegisterItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemClick = _1;
+		m_scrollItemCtrl.EventOnUIItemClick = p1;
 	}
 
-	public void RegisterBagItemCtrlClick(Action<UIControllerBase> _1)
+	public void RegisterBagItemCtrlClick(Action<UIControllerBase> p1)
 	{
 		m_itemCtrl.Init();
-		m_itemCtrl.RegisterItemClickEvent(_1);
+		m_itemCtrl.RegisterItemClickEvent(p1);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemNeedFill = _1;
+		m_scrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_propertyItem.SetActiveSafely(_1: false);
+		m_propertyItem.SetActiveSafely(p2: false);
 	}
 
 	public int ItemIndex()

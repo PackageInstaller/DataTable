@@ -8,32 +8,32 @@ namespace BlackJack.ProjectU.Common;
 public class AppointCompleteInfo
 {
 	[CompilerGenerated]
-	private int _0024Oy;
+	private int _0024fY;
 
 	[CompilerGenerated]
-	private GameFunctionType _0024py;
+	private GameFunctionType _0024FY;
 
 	public List<BagItem> Rewards = new List<BagItem>();
 
 	public DateTime NextStartTime = DateTime.MinValue;
 
 	[CompilerGenerated]
-	private int _0024Py;
+	private int _0024gY;
 
 	[CompilerGenerated]
-	private int _0024qy;
+	private int _0024GY;
 
 	public int AppointInfoId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Oy;
+			return _0024fY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Oy = value;
+			_0024fY = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class AppointCompleteInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024py;
+			return _0024FY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024py = value;
+			_0024FY = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class AppointCompleteInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Py;
+			return _0024gY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Py = value;
+			_0024gY = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class AppointCompleteInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qy;
+			return _0024GY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qy = value;
+			_0024GY = value;
 		}
 	}
 }

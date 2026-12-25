@@ -6,80 +6,80 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufStealGroundBySelf : ActorBufTriggerable
 {
-	protected ActorBufStealGroundBySelf(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufStealGroundBySelf(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		ConfigDataBufRangeToForm configDataBufRangeToForm = ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(_0024xs());
+		ConfigDataBufRangeToForm configDataBufRangeToForm = ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(_0024ys());
 		if (configDataBufRangeToForm == null)
 		{
 			return;
 		}
-		List<BattleActorGroundBuf>  = new List<BattleActorGroundBuf>();
+		List<BattleActorGroundBuf> p = new List<BattleActorGroundBuf>();
 		if (configDataBufRangeToForm.FormType == SkillFormType.SkillFormType_All)
 		{
-			foreach (BattleActorChar item in _0024El()._0024QUC())
+			foreach (BattleActorChar item in _0024El()._0024rVC())
 			{
-				_0024Ws(item, ref );
+				_0024Xs(item, ref p);
 			}
 		}
 		else
 		{
-			BattleGrid battleGrid = m_owner._0024SFC();
-			ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024by(_0024El(), battleGrid, configDataBufRangeToForm.FormType);
+			BattleGrid p2 = m_owner._0024oGC();
+			ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024Dy(_0024El(), p2, configDataBufRangeToForm.FormType);
 			foreach (BattleGrid item2 in listUsePool)
 			{
 				if (item2 != null)
 				{
-					BattleActorGroundBuf battleActorGroundBuf = item2._0024OH();
-					_0024Ws(battleActorGroundBuf, ref );
+					BattleActorGroundBuf p3 = item2._0024OH();
+					_0024Xs(p3, ref p);
 				}
 			}
 			listUsePool._0024if();
 		}
-		BattleTeamBase battleTeamBase = m_owner._0024GFC();
-		foreach (BattleActorGroundBuf item3 in )
+		BattleTeamBase battleTeamBase = m_owner._0024cGC();
+		foreach (BattleActorGroundBuf item3 in p)
 		{
-			if (item3._0024GFC() != battleTeamBase)
+			if (item3._0024cGC() != battleTeamBase)
 			{
 				item3._0024ii(battleTeamBase);
-				item3._0024dcA(m_owner._0024AFC());
-				item3._0024JAb(item3);
+				item3._0024icA(m_owner._0024wgC());
+				item3._0024Obb(item3);
 			}
 		}
 	}
 
-	protected void _0024Ws(BattleActorBase _1, ref List<BattleActorGroundBuf> _1)
+	protected void _0024Xs(BattleActorBase p1, ref List<BattleActorGroundBuf> p2)
 	{
-		if (!(_1 is BattleActorGroundBuf battleActorGroundBuf))
+		if (!(p1 is BattleActorGroundBuf battleActorGroundBuf))
 		{
 			return;
 		}
-		int num = _0024ys();
+		int num = _0024zs();
 		if (battleActorGroundBuf.Config.Priority <= num)
 		{
-			int num2 = _0024Xs();
-			if ((num2 < 0 || battleActorGroundBuf.Config.ID == num2) && !_1.Contains(battleActorGroundBuf))
+			int num2 = _0024Ys();
+			if ((num2 < 0 || battleActorGroundBuf.Config.ID == num2) && !p2.Contains(battleActorGroundBuf))
 			{
-				_1.Add(battleActorGroundBuf);
+				p2.Add(battleActorGroundBuf);
 			}
 		}
 	}
 
-	protected int _0024xs()
+	protected int _0024ys()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024Xs()
+	protected int _0024Ys()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected int _0024ys()
+	protected int _0024zs()
 	{
 		if (m_confInfo.FuncParams.Count > 2)
 		{

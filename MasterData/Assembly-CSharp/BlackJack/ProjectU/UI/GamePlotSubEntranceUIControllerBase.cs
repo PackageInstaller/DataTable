@@ -23,12 +23,12 @@ internal class GamePlotSubEntranceUIControllerBase : UIControllerBase
 	{
 		get
 		{
-			int  = 0;
-			int _2 = 0;
-			GameStaticVar.gamePlayer._0024WcD(CatalogInfoId, out , out _2);
-			if ( != 0)
+			int p = 0;
+			int p2 = 0;
+			GameStaticVar.gamePlayer._0024YdD(CatalogInfoId, out p, out p2);
+			if (p != 0)
 			{
-				return (float)_2 / (float);
+				return (float)p2 / (float)p;
 			}
 			return 0f;
 		}
@@ -45,19 +45,19 @@ internal class GamePlotSubEntranceUIControllerBase : UIControllerBase
 		});
 	}
 
-	public virtual void FillEntryInfo(int _1)
+	public virtual void FillEntryInfo(int p1)
 	{
-		m_catalogInfo = ConfigDataLoader.Instance.GetConfigDataStorySumCatalogInfo(_1);
+		m_catalogInfo = ConfigDataLoader.Instance.GetConfigDataStorySumCatalogInfo(p1);
 		if (m_catalogInfo != null)
 		{
-			CatalogInfoId = (m_catalogInfo.ItemIds.Any() ? m_catalogInfo.ItemIds.get_Item(0) : _1);
+			CatalogInfoId = (m_catalogInfo.ItemIds.Any() ? m_catalogInfo.ItemIds.get_Item(0) : p1);
 			UpdateProgress();
 		}
 	}
 
-	public virtual void SetActive(bool _1)
+	public virtual void SetActive(bool p1)
 	{
-		gameObject.SetActive(_1);
+		gameObject.SetActive(p1);
 	}
 
 	public virtual void UpdateProgress()

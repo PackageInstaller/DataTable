@@ -27,11 +27,11 @@ public class BotGameAssistGetGetCharsNetTask : NetWorkTaskBase<BotGameAssistGetG
 		return GameStaticVar.playerContext.SendBotGameAssistGetCharsReq();
 	}
 
-	protected void OnNetWorkAck(int _1, List<BotGameAssistCharInfo> _1, List<BotGameAssistUserInfo> _1)
+	protected void OnNetWorkAck(int p1, List<BotGameAssistCharInfo> p2, List<BotGameAssistUserInfo> p3)
 	{
-		Result = _1;
-		CharList = _1;
-		UserList = _1;
+		Result = p1;
+		CharList = p2;
+		UserList = p3;
 		OnTransactionComplete();
 	}
 }

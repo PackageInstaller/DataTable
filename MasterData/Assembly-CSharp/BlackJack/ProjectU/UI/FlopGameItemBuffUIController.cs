@@ -25,24 +25,24 @@ public class FlopGameItemBuffUIController : UIControllerBase
 
 	public ConfigDataTearlessGateItemInfo ConfGateItemInfo { get; private set; }
 
-	public void ShowView(BagItem _1)
+	public void ShowView(BagItem p1)
 	{
-		m_item = _1;
+		m_item = p1;
 		ConfGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(m_item.m_itemId);
 		m_panelState.SetToUIStateExtra("Show");
-		FlopGameUtils.GetItemBuff(_1.m_itemId, m_bufConfLst);
+		FlopGameUtils.GetItemBuff(p1.m_itemId, m_bufConfLst);
 		ShowInternal();
 	}
 
 	public void HideView()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemObj.SetActiveSafely(_1: false);
+		m_itemObj.SetActiveSafely(p2: false);
 		m_poolIns.Setup(m_itemObj.gameObject, gameObject);
 	}
 
@@ -52,27 +52,27 @@ public class FlopGameItemBuffUIController : UIControllerBase
 		m_poolIns.Deactive();
 		foreach (ConfigDataTearlessGateBufInfo item in m_bufConfLst)
 		{
-			bool  = false;
-			GameObject gameObject = m_poolIns.Allocate(out );
-			UpdateBufItem(gameObject, item);
+			bool p = false;
+			GameObject p2 = m_poolIns.Allocate(out p);
+			UpdateBufItem(p2, item);
 		}
 	}
 
-	private void UpdateBufItem(GameObject _1, ConfigDataTearlessGateBufInfo _1)
+	private void UpdateBufItem(GameObject p1, ConfigDataTearlessGateBufInfo p2)
 	{
-		Text text = UIUtility.FindChildComponent<Text>(_1, "Text");
-		Image image = UIUtility.FindChildComponent<Image>(_1, "Buff/ImageIcon");
-		Image image2 = UIUtility.FindChildComponent<Image>(_1, "Buff/ImageBG");
+		Text text = UIUtility.FindChildComponent<Text>(p1, "Text");
+		Image image = UIUtility.FindChildComponent<Image>(p1, "Buff/ImageIcon");
+		Image image2 = UIUtility.FindChildComponent<Image>(p1, "Buff/ImageBG");
 		if (text == null || image == null || image2 == null)
 		{
 			Debug.LogError("in UpdateBufItem, desText error !!!");
 			return;
 		}
-		text.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
-		image.sprite = AssetUtility.GetSprite(_1.Icon);
-		if (!string.IsNullOrEmpty(_1.IconBg))
+		text.text = ConfigDataUtils._0024Shb(p2.DescStrKey);
+		image.sprite = AssetUtility.GetSprite(p2.Icon);
+		if (!string.IsNullOrEmpty(p2.IconBg))
 		{
-			image2.sprite = AssetUtility.GetSprite(_1.IconBg);
+			image2.sprite = AssetUtility.GetSprite(p2.IconBg);
 		}
 	}
 }

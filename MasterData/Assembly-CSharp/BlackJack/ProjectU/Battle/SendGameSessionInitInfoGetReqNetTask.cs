@@ -4,9 +4,9 @@ public class SendGameSessionInitInfoGetReqNetTask : BattleNetTaskBase
 {
 	private readonly ulong m_gameSessionId;
 
-	public SendGameSessionInitInfoGetReqNetTask(ulong _1)
+	public SendGameSessionInitInfoGetReqNetTask(ulong p1)
 	{
-		m_gameSessionId = _1;
+		m_gameSessionId = p1;
 		m_autoRetry = false;
 	}
 

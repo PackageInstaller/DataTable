@@ -88,14 +88,14 @@ public sealed class ClimbTowerStartTowerGameAck : IMessage<ClimbTowerStartTowerG
 	}
 
 	[DebuggerNonUserCode]
-	public ClimbTowerStartTowerGameAck(ClimbTowerStartTowerGameAck _1)
+	public ClimbTowerStartTowerGameAck(ClimbTowerStartTowerGameAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		TowerId_ = _1.TowerId_;
-		FormationCharIds_ = _1.FormationCharIds_.Clone();
-		GameInfo_ = ((_1.GameInfo_ != null) ? _1.GameInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		TowerId_ = p1.TowerId_;
+		FormationCharIds_ = p1.FormationCharIds_.Clone();
+		GameInfo_ = ((p1.GameInfo_ != null) ? p1.GameInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ClimbTowerStartTowerGameAck : IMessage<ClimbTowerStartTowerG
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ClimbTowerStartTowerGameAck);
+		return Equals(p1 as ClimbTowerStartTowerGameAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ClimbTowerStartTowerGameAck _1)
+	public bool Equals(ClimbTowerStartTowerGameAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (TowerId != _1.TowerId)
+		if (TowerId != p1.TowerId)
 		{
 			return false;
 		}
-		if (!FormationCharIds_.Equals(_1.FormationCharIds_))
+		if (!FormationCharIds_.Equals(p1.FormationCharIds_))
 		{
 			return false;
 		}
-		if (!object.Equals(GameInfo, _1.GameInfo))
+		if (!object.Equals(GameInfo, p1.GameInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ClimbTowerStartTowerGameAck : IMessage<ClimbTowerStartTowerG
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (TowerId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TowerId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TowerId);
 		}
-		FormationCharIds_.WriteTo(_1, _repeated_FormationCharIds_codec);
+		FormationCharIds_.WriteTo(p1, _repeated_FormationCharIds_codec);
 		if (GameInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(GameInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(GameInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,59 +220,59 @@ public sealed class ClimbTowerStartTowerGameAck : IMessage<ClimbTowerStartTowerG
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ClimbTowerStartTowerGameAck _1)
+	public void MergeFrom(ClimbTowerStartTowerGameAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.TowerId != 0)
+		if (p1.TowerId != 0)
 		{
-			TowerId = _1.TowerId;
+			TowerId = p1.TowerId;
 		}
-		FormationCharIds_.Add(_1.FormationCharIds_);
-		if (_1.GameInfo_ != null)
+		FormationCharIds_.Add(p1.FormationCharIds_);
+		if (p1.GameInfo_ != null)
 		{
 			if (GameInfo_ == null)
 			{
 				GameInfo_ = new ProClimbTowerSingleGameInfo();
 			}
-			GameInfo.MergeFrom(_1.GameInfo);
+			GameInfo.MergeFrom(p1.GameInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				TowerId = _1.ReadInt32();
+				TowerId = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				FormationCharIds_.AddEntriesFrom(_1, _repeated_FormationCharIds_codec);
+				FormationCharIds_.AddEntriesFrom(p1, _repeated_FormationCharIds_codec);
 				break;
 			case 34u:
 				if (GameInfo_ == null)
 				{
 					GameInfo_ = new ProClimbTowerSingleGameInfo();
 				}
-				_1.ReadMessage(GameInfo_);
+				p1.ReadMessage(GameInfo_);
 				break;
 			}
 		}

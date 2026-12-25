@@ -97,15 +97,15 @@ public sealed class ConfigDataMazeInfo : IMessage<ConfigDataMazeInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMazeInfo(ConfigDataMazeInfo _1)
+	public ConfigDataMazeInfo(ConfigDataMazeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		WorldGroupID_ = _1.WorldGroupID_;
-		MirrortemId_ = _1.MirrortemId_;
-		RollEventList_ = _1.RollEventList_.Clone();
-		StoneEventList_ = _1.StoneEventList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		WorldGroupID_ = p1.WorldGroupID_;
+		MirrortemId_ = p1.MirrortemId_;
+		RollEventList_ = p1.RollEventList_.Clone();
+		StoneEventList_ = p1.StoneEventList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ConfigDataMazeInfo : IMessage<ConfigDataMazeInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMazeInfo);
+		return Equals(p1 as ConfigDataMazeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMazeInfo _1)
+	public bool Equals(ConfigDataMazeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (WorldGroupID != _1.WorldGroupID)
+		if (WorldGroupID != p1.WorldGroupID)
 		{
 			return false;
 		}
-		if (MirrortemId != _1.MirrortemId)
+		if (MirrortemId != p1.MirrortemId)
 		{
 			return false;
 		}
-		if (!RollEventList_.Equals(_1.RollEventList_))
+		if (!RollEventList_.Equals(p1.RollEventList_))
 		{
 			return false;
 		}
-		if (!StoneEventList_.Equals(_1.StoneEventList_))
+		if (!StoneEventList_.Equals(p1.StoneEventList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ConfigDataMazeInfo : IMessage<ConfigDataMazeInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (WorldGroupID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(WorldGroupID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(WorldGroupID);
 		}
 		if (MirrortemId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MirrortemId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MirrortemId);
 		}
-		RollEventList_.WriteTo(_1, _repeated_RollEventList_codec);
-		StoneEventList_.WriteTo(_1, _repeated_StoneEventList_codec);
+		RollEventList_.WriteTo(p1, _repeated_RollEventList_codec);
+		StoneEventList_.WriteTo(p1, _repeated_StoneEventList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,28 +237,28 @@ public sealed class ConfigDataMazeInfo : IMessage<ConfigDataMazeInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMazeInfo _1)
+	public void MergeFrom(ConfigDataMazeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.WorldGroupID != 0)
+		if (p1.WorldGroupID != 0)
 		{
-			WorldGroupID = _1.WorldGroupID;
+			WorldGroupID = p1.WorldGroupID;
 		}
-		if (_1.MirrortemId != 0)
+		if (p1.MirrortemId != 0)
 		{
-			MirrortemId = _1.MirrortemId;
+			MirrortemId = p1.MirrortemId;
 		}
 		if (RollEventList_ == CommonFields.DefaultInts)
 		{
 			RollEventList_ = CommonFields.TempInts;
-			RollEventList_.Add(_1.RollEventList_);
+			RollEventList_.Add(p1.RollEventList_);
 			if (RollEventList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -270,12 +270,12 @@ public sealed class ConfigDataMazeInfo : IMessage<ConfigDataMazeInfo>, IMessage,
 		}
 		else
 		{
-			RollEventList_.Add(_1.RollEventList_);
+			RollEventList_.Add(p1.RollEventList_);
 		}
 		if (StoneEventList_ == CommonFields.DefaultInts)
 		{
 			StoneEventList_ = CommonFields.TempInts;
-			StoneEventList_.Add(_1.StoneEventList_);
+			StoneEventList_.Add(p1.StoneEventList_);
 			if (StoneEventList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -287,37 +287,37 @@ public sealed class ConfigDataMazeInfo : IMessage<ConfigDataMazeInfo>, IMessage,
 		}
 		else
 		{
-			StoneEventList_.Add(_1.StoneEventList_);
+			StoneEventList_.Add(p1.StoneEventList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				WorldGroupID = _1.ReadInt32();
+				WorldGroupID = p1.ReadInt32();
 				break;
 			case 32u:
-				MirrortemId = _1.ReadInt32();
+				MirrortemId = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (RollEventList_ == CommonFields.DefaultInts)
 				{
 					RollEventList_ = CommonFields.TempInts;
-					RollEventList_.AddEntriesFrom(_1, _repeated_RollEventList_codec);
+					RollEventList_.AddEntriesFrom(p1, _repeated_RollEventList_codec);
 					if (RollEventList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -329,7 +329,7 @@ public sealed class ConfigDataMazeInfo : IMessage<ConfigDataMazeInfo>, IMessage,
 				}
 				else
 				{
-					RollEventList_.AddEntriesFrom(_1, _repeated_RollEventList_codec);
+					RollEventList_.AddEntriesFrom(p1, _repeated_RollEventList_codec);
 				}
 				break;
 			case 48u:
@@ -337,7 +337,7 @@ public sealed class ConfigDataMazeInfo : IMessage<ConfigDataMazeInfo>, IMessage,
 				if (StoneEventList_ == CommonFields.DefaultInts)
 				{
 					StoneEventList_ = CommonFields.TempInts;
-					StoneEventList_.AddEntriesFrom(_1, _repeated_StoneEventList_codec);
+					StoneEventList_.AddEntriesFrom(p1, _repeated_StoneEventList_codec);
 					if (StoneEventList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -349,7 +349,7 @@ public sealed class ConfigDataMazeInfo : IMessage<ConfigDataMazeInfo>, IMessage,
 				}
 				else
 				{
-					StoneEventList_.AddEntriesFrom(_1, _repeated_StoneEventList_codec);
+					StoneEventList_.AddEntriesFrom(p1, _repeated_StoneEventList_codec);
 				}
 				break;
 			}

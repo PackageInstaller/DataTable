@@ -14,8 +14,8 @@ public class HotSpringFavorabilityRewardUI : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_btn;
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
-		m_charId = _1;
+		m_charId = p1;
 	}
 }

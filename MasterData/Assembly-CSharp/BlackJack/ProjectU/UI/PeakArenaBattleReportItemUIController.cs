@@ -43,9 +43,9 @@ public class PeakArenaBattleReportItemUIController : UIControllerBase
 		itemCtrl4.EventOnTeamInfoBtnClick = (Action)Delegate.Combine(itemCtrl4.EventOnTeamInfoBtnClick, new Action(OnTeamInfoBtnClick));
 	}
 
-	public void RefreshUI(PeakArenaBattleReportItemData _1)
+	public void RefreshUI(PeakArenaBattleReportItemData p1)
 	{
-		m_data = _1;
+		m_data = p1;
 		if (m_data != null && m_data.reportInfo != null)
 		{
 			m_itemCtrl.RefreshUI(m_data.reportInfo.InstanceId, m_data.reportInfo.AttackerInfo, m_data.reportInfo.DefenderInfo, m_data.reportInfo.CreateTime, m_data.reportInfo.WinUserId);
@@ -53,9 +53,9 @@ public class PeakArenaBattleReportItemUIController : UIControllerBase
 		}
 	}
 
-	private void ScrollCellIndex(int _1)
+	private void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnUIItemUpdate != null)
 		{
 			EventOnUIItemUpdate(this);

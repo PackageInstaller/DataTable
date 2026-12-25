@@ -10,8 +10,8 @@ public class AudioPlayClip : PlayableAsset, ITimelineClipAsset
 
 	public ClipCaps clipCaps => ClipCaps.None;
 
-	public override Playable CreatePlayable(PlayableGraph _1, GameObject _1)
+	public override Playable CreatePlayable(PlayableGraph p1, GameObject p2)
 	{
-		return ScriptPlayable<AudioPlayBehaviour>.Create(_1, m_audio);
+		return ScriptPlayable<AudioPlayBehaviour>.Create(p1, m_audio);
 	}
 }

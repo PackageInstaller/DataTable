@@ -16,10 +16,10 @@ public class SouShenCardGroupCostPreviewController : UIControllerBase
 
 	private List<int> m_tmpLst = new List<int>(10);
 
-	public void Init(Transform _1, Transform _1)
+	public void Init(Transform p1, Transform p2)
 	{
-		m_cardBarParent = _1;
-		m_costBarParent = _1;
+		m_cardBarParent = p1;
+		m_costBarParent = p2;
 		for (int i = 0; i < m_cardBarParent.childCount; i++)
 		{
 			m_cardBarParent.GetChild(i).Find("Slider").GetComponent<Slider>()
@@ -32,22 +32,22 @@ public class SouShenCardGroupCostPreviewController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(SouShenCardGroupInfo _1)
+	public void UpdateView(SouShenCardGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		m_tmpLst.Clear();
-		m_tmpLst.Add(_1.CharacterCards.Count);
+		m_tmpLst.Add(p1.CharacterCards.Count);
 		int num = 0;
-		foreach (KeyValuePair<int, int> monsterCardId in _1.MonsterCardIds)
+		foreach (KeyValuePair<int, int> monsterCardId in p1.MonsterCardIds)
 		{
 			num += monsterCardId.Value;
 		}
 		m_tmpLst.Add(num);
 		num = 0;
-		foreach (KeyValuePair<int, int> spellCardId in _1.SpellCardIds)
+		foreach (KeyValuePair<int, int> spellCardId in p1.SpellCardIds)
 		{
 			num += spellCardId.Value;
 		}
@@ -67,21 +67,21 @@ public class SouShenCardGroupCostPreviewController : UIControllerBase
 		{
 			m_tmpLst.Add(0);
 		}
-		foreach (KeyValuePair<int, SouShenCardGroupCharacterInfo> characterCard in _1.CharacterCards)
+		foreach (KeyValuePair<int, SouShenCardGroupCharacterInfo> characterCard in p1.CharacterCards)
 		{
-			num3 = SouShenCardGroupEditUtil.GetCardCost(characterCard.Key, ENSouShenCardGroupCardType.Character, _1);
+			num3 = SouShenCardGroupEditUtil.GetCardCost(characterCard.Key, ENSouShenCardGroupCardType.Character, p1);
 			num3 = Mathf.Clamp(num3, 1, childCount);
 			m_tmpLst.get_Item(num3)++;
 		}
-		foreach (KeyValuePair<int, int> monsterCardId2 in _1.MonsterCardIds)
+		foreach (KeyValuePair<int, int> monsterCardId2 in p1.MonsterCardIds)
 		{
-			num3 = SouShenCardGroupEditUtil.GetCardCost(monsterCardId2.Key, ENSouShenCardGroupCardType.Monster, _1);
+			num3 = SouShenCardGroupEditUtil.GetCardCost(monsterCardId2.Key, ENSouShenCardGroupCardType.Monster, p1);
 			num3 = Mathf.Clamp(num3, 1, childCount);
 			m_tmpLst.get_Item(num3) += monsterCardId2.Value;
 		}
-		foreach (KeyValuePair<int, int> spellCardId2 in _1.SpellCardIds)
+		foreach (KeyValuePair<int, int> spellCardId2 in p1.SpellCardIds)
 		{
-			num3 = SouShenCardGroupEditUtil.GetCardCost(spellCardId2.Key, ENSouShenCardGroupCardType.Spell, _1);
+			num3 = SouShenCardGroupEditUtil.GetCardCost(spellCardId2.Key, ENSouShenCardGroupCardType.Spell, p1);
 			num3 = Mathf.Clamp(num3, 1, childCount);
 			m_tmpLst.get_Item(num3) += spellCardId2.Value;
 		}
@@ -95,13 +95,13 @@ public class SouShenCardGroupCostPreviewController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(Dictionary<int, int> _1, Dictionary<int, int> _1)
+	public void UpdateView(Dictionary<int, int> p1, Dictionary<int, int> p2)
 	{
 		m_tmpLst.Clear();
 		int num = 0;
 		int num2 = 0;
 		int num3 = 0;
-		foreach (KeyValuePair<int, int> item in _1)
+		foreach (KeyValuePair<int, int> item in p1)
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(item.Key) != null)
 			{
@@ -133,10 +133,10 @@ public class SouShenCardGroupCostPreviewController : UIControllerBase
 			m_tmpLst.Add(0);
 		}
 		int childCount = m_costBarParent.childCount;
-		foreach (KeyValuePair<int, int> item2 in _1)
+		foreach (KeyValuePair<int, int> item2 in p1)
 		{
-			int index = Mathf.Clamp(_1.get_Item(item2.Key), 1, childCount);
-			m_tmpLst.get_Item(index) += _1.get_Item(item2.Key);
+			int index = Mathf.Clamp(p2.get_Item(item2.Key), 1, childCount);
+			m_tmpLst.get_Item(index) += p1.get_Item(item2.Key);
 		}
 		num4 = m_tmpLst.Max();
 		for (int k = 0; k < m_costBarParent.childCount; k++)

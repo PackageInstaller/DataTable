@@ -265,24 +265,24 @@ public sealed class ConfigDataSpringFestivalInfo : IMessage<ConfigDataSpringFest
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSpringFestivalInfo(ConfigDataSpringFestivalInfo _1)
+	public ConfigDataSpringFestivalInfo(ConfigDataSpringFestivalInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UITaskName_ = _1.UITaskName_;
-		PrayerRewards_ = _1.PrayerRewards_;
-		DecorateBoxNeedFestiveValue_ = _1.DecorateBoxNeedFestiveValue_;
-		DecorateBox_ = _1.DecorateBox_;
-		PlayLionDanceCount_ = _1.PlayLionDanceCount_;
-		PlayMakeMoneyCount_ = _1.PlayMakeMoneyCount_;
-		WordsAuspiciousReceiveWordLimit_ = _1.WordsAuspiciousReceiveWordLimit_;
-		WordsAuspiciousGiveWordLimit_ = _1.WordsAuspiciousGiveWordLimit_;
-		WordsAuspiciousHasWord4GiveLimit_ = _1.WordsAuspiciousHasWord4GiveLimit_;
-		WordsAuspiciousConfirmWordDrop_ = _1.WordsAuspiciousConfirmWordDrop_;
-		WordsAuspiciousGiveWordDrop_ = _1.WordsAuspiciousGiveWordDrop_;
-		WordsAuspiciousSystemGiveWordCount_ = _1.WordsAuspiciousSystemGiveWordCount_;
-		WordsAuspiciousShowPet_ = _1.WordsAuspiciousShowPet_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UITaskName_ = p1.UITaskName_;
+		PrayerRewards_ = p1.PrayerRewards_;
+		DecorateBoxNeedFestiveValue_ = p1.DecorateBoxNeedFestiveValue_;
+		DecorateBox_ = p1.DecorateBox_;
+		PlayLionDanceCount_ = p1.PlayLionDanceCount_;
+		PlayMakeMoneyCount_ = p1.PlayMakeMoneyCount_;
+		WordsAuspiciousReceiveWordLimit_ = p1.WordsAuspiciousReceiveWordLimit_;
+		WordsAuspiciousGiveWordLimit_ = p1.WordsAuspiciousGiveWordLimit_;
+		WordsAuspiciousHasWord4GiveLimit_ = p1.WordsAuspiciousHasWord4GiveLimit_;
+		WordsAuspiciousConfirmWordDrop_ = p1.WordsAuspiciousConfirmWordDrop_;
+		WordsAuspiciousGiveWordDrop_ = p1.WordsAuspiciousGiveWordDrop_;
+		WordsAuspiciousSystemGiveWordCount_ = p1.WordsAuspiciousSystemGiveWordCount_;
+		WordsAuspiciousShowPet_ = p1.WordsAuspiciousShowPet_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -292,79 +292,79 @@ public sealed class ConfigDataSpringFestivalInfo : IMessage<ConfigDataSpringFest
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSpringFestivalInfo);
+		return Equals(p1 as ConfigDataSpringFestivalInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSpringFestivalInfo _1)
+	public bool Equals(ConfigDataSpringFestivalInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UITaskName != _1.UITaskName)
+		if (UITaskName != p1.UITaskName)
 		{
 			return false;
 		}
-		if (PrayerRewards != _1.PrayerRewards)
+		if (PrayerRewards != p1.PrayerRewards)
 		{
 			return false;
 		}
-		if (DecorateBoxNeedFestiveValue != _1.DecorateBoxNeedFestiveValue)
+		if (DecorateBoxNeedFestiveValue != p1.DecorateBoxNeedFestiveValue)
 		{
 			return false;
 		}
-		if (DecorateBox != _1.DecorateBox)
+		if (DecorateBox != p1.DecorateBox)
 		{
 			return false;
 		}
-		if (PlayLionDanceCount != _1.PlayLionDanceCount)
+		if (PlayLionDanceCount != p1.PlayLionDanceCount)
 		{
 			return false;
 		}
-		if (PlayMakeMoneyCount != _1.PlayMakeMoneyCount)
+		if (PlayMakeMoneyCount != p1.PlayMakeMoneyCount)
 		{
 			return false;
 		}
-		if (WordsAuspiciousReceiveWordLimit != _1.WordsAuspiciousReceiveWordLimit)
+		if (WordsAuspiciousReceiveWordLimit != p1.WordsAuspiciousReceiveWordLimit)
 		{
 			return false;
 		}
-		if (WordsAuspiciousGiveWordLimit != _1.WordsAuspiciousGiveWordLimit)
+		if (WordsAuspiciousGiveWordLimit != p1.WordsAuspiciousGiveWordLimit)
 		{
 			return false;
 		}
-		if (WordsAuspiciousHasWord4GiveLimit != _1.WordsAuspiciousHasWord4GiveLimit)
+		if (WordsAuspiciousHasWord4GiveLimit != p1.WordsAuspiciousHasWord4GiveLimit)
 		{
 			return false;
 		}
-		if (WordsAuspiciousConfirmWordDrop != _1.WordsAuspiciousConfirmWordDrop)
+		if (WordsAuspiciousConfirmWordDrop != p1.WordsAuspiciousConfirmWordDrop)
 		{
 			return false;
 		}
-		if (WordsAuspiciousGiveWordDrop != _1.WordsAuspiciousGiveWordDrop)
+		if (WordsAuspiciousGiveWordDrop != p1.WordsAuspiciousGiveWordDrop)
 		{
 			return false;
 		}
-		if (WordsAuspiciousSystemGiveWordCount != _1.WordsAuspiciousSystemGiveWordCount)
+		if (WordsAuspiciousSystemGiveWordCount != p1.WordsAuspiciousSystemGiveWordCount)
 		{
 			return false;
 		}
-		if (WordsAuspiciousShowPet != _1.WordsAuspiciousShowPet)
+		if (WordsAuspiciousShowPet != p1.WordsAuspiciousShowPet)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -441,81 +441,81 @@ public sealed class ConfigDataSpringFestivalInfo : IMessage<ConfigDataSpringFest
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UITaskName.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(UITaskName);
+			p1.WriteRawTag(26);
+			p1.WriteString(UITaskName);
 		}
 		if (PrayerRewards != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PrayerRewards);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PrayerRewards);
 		}
 		if (DecorateBoxNeedFestiveValue != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DecorateBoxNeedFestiveValue);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DecorateBoxNeedFestiveValue);
 		}
 		if (DecorateBox != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DecorateBox);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DecorateBox);
 		}
 		if (PlayLionDanceCount != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(PlayLionDanceCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(PlayLionDanceCount);
 		}
 		if (PlayMakeMoneyCount != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(PlayMakeMoneyCount);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(PlayMakeMoneyCount);
 		}
 		if (WordsAuspiciousReceiveWordLimit != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(WordsAuspiciousReceiveWordLimit);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(WordsAuspiciousReceiveWordLimit);
 		}
 		if (WordsAuspiciousGiveWordLimit != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(WordsAuspiciousGiveWordLimit);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(WordsAuspiciousGiveWordLimit);
 		}
 		if (WordsAuspiciousHasWord4GiveLimit != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(WordsAuspiciousHasWord4GiveLimit);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(WordsAuspiciousHasWord4GiveLimit);
 		}
 		if (WordsAuspiciousConfirmWordDrop != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(WordsAuspiciousConfirmWordDrop);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(WordsAuspiciousConfirmWordDrop);
 		}
 		if (WordsAuspiciousGiveWordDrop != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(WordsAuspiciousGiveWordDrop);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(WordsAuspiciousGiveWordDrop);
 		}
 		if (WordsAuspiciousSystemGiveWordCount != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(WordsAuspiciousSystemGiveWordCount);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(WordsAuspiciousSystemGiveWordCount);
 		}
 		if (WordsAuspiciousShowPet != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(WordsAuspiciousShowPet);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(WordsAuspiciousShowPet);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -587,122 +587,122 @@ public sealed class ConfigDataSpringFestivalInfo : IMessage<ConfigDataSpringFest
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSpringFestivalInfo _1)
+	public void MergeFrom(ConfigDataSpringFestivalInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.UITaskName.Length != 0)
+			if (p1.UITaskName.Length != 0)
 			{
-				UITaskName = _1.UITaskName;
+				UITaskName = p1.UITaskName;
 			}
-			if (_1.PrayerRewards != 0)
+			if (p1.PrayerRewards != 0)
 			{
-				PrayerRewards = _1.PrayerRewards;
+				PrayerRewards = p1.PrayerRewards;
 			}
-			if (_1.DecorateBoxNeedFestiveValue != 0)
+			if (p1.DecorateBoxNeedFestiveValue != 0)
 			{
-				DecorateBoxNeedFestiveValue = _1.DecorateBoxNeedFestiveValue;
+				DecorateBoxNeedFestiveValue = p1.DecorateBoxNeedFestiveValue;
 			}
-			if (_1.DecorateBox != 0)
+			if (p1.DecorateBox != 0)
 			{
-				DecorateBox = _1.DecorateBox;
+				DecorateBox = p1.DecorateBox;
 			}
-			if (_1.PlayLionDanceCount != 0)
+			if (p1.PlayLionDanceCount != 0)
 			{
-				PlayLionDanceCount = _1.PlayLionDanceCount;
+				PlayLionDanceCount = p1.PlayLionDanceCount;
 			}
-			if (_1.PlayMakeMoneyCount != 0)
+			if (p1.PlayMakeMoneyCount != 0)
 			{
-				PlayMakeMoneyCount = _1.PlayMakeMoneyCount;
+				PlayMakeMoneyCount = p1.PlayMakeMoneyCount;
 			}
-			if (_1.WordsAuspiciousReceiveWordLimit != 0)
+			if (p1.WordsAuspiciousReceiveWordLimit != 0)
 			{
-				WordsAuspiciousReceiveWordLimit = _1.WordsAuspiciousReceiveWordLimit;
+				WordsAuspiciousReceiveWordLimit = p1.WordsAuspiciousReceiveWordLimit;
 			}
-			if (_1.WordsAuspiciousGiveWordLimit != 0)
+			if (p1.WordsAuspiciousGiveWordLimit != 0)
 			{
-				WordsAuspiciousGiveWordLimit = _1.WordsAuspiciousGiveWordLimit;
+				WordsAuspiciousGiveWordLimit = p1.WordsAuspiciousGiveWordLimit;
 			}
-			if (_1.WordsAuspiciousHasWord4GiveLimit != 0)
+			if (p1.WordsAuspiciousHasWord4GiveLimit != 0)
 			{
-				WordsAuspiciousHasWord4GiveLimit = _1.WordsAuspiciousHasWord4GiveLimit;
+				WordsAuspiciousHasWord4GiveLimit = p1.WordsAuspiciousHasWord4GiveLimit;
 			}
-			if (_1.WordsAuspiciousConfirmWordDrop != 0)
+			if (p1.WordsAuspiciousConfirmWordDrop != 0)
 			{
-				WordsAuspiciousConfirmWordDrop = _1.WordsAuspiciousConfirmWordDrop;
+				WordsAuspiciousConfirmWordDrop = p1.WordsAuspiciousConfirmWordDrop;
 			}
-			if (_1.WordsAuspiciousGiveWordDrop != 0)
+			if (p1.WordsAuspiciousGiveWordDrop != 0)
 			{
-				WordsAuspiciousGiveWordDrop = _1.WordsAuspiciousGiveWordDrop;
+				WordsAuspiciousGiveWordDrop = p1.WordsAuspiciousGiveWordDrop;
 			}
-			if (_1.WordsAuspiciousSystemGiveWordCount != 0)
+			if (p1.WordsAuspiciousSystemGiveWordCount != 0)
 			{
-				WordsAuspiciousSystemGiveWordCount = _1.WordsAuspiciousSystemGiveWordCount;
+				WordsAuspiciousSystemGiveWordCount = p1.WordsAuspiciousSystemGiveWordCount;
 			}
-			if (_1.WordsAuspiciousShowPet != 0)
+			if (p1.WordsAuspiciousShowPet != 0)
 			{
-				WordsAuspiciousShowPet = _1.WordsAuspiciousShowPet;
+				WordsAuspiciousShowPet = p1.WordsAuspiciousShowPet;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				UITaskName = string.Intern(_1.ReadString());
+				UITaskName = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				PrayerRewards = _1.ReadInt32();
+				PrayerRewards = p1.ReadInt32();
 				break;
 			case 40u:
-				DecorateBoxNeedFestiveValue = _1.ReadInt32();
+				DecorateBoxNeedFestiveValue = p1.ReadInt32();
 				break;
 			case 48u:
-				DecorateBox = _1.ReadInt32();
+				DecorateBox = p1.ReadInt32();
 				break;
 			case 56u:
-				PlayLionDanceCount = _1.ReadInt32();
+				PlayLionDanceCount = p1.ReadInt32();
 				break;
 			case 64u:
-				PlayMakeMoneyCount = _1.ReadInt32();
+				PlayMakeMoneyCount = p1.ReadInt32();
 				break;
 			case 72u:
-				WordsAuspiciousReceiveWordLimit = _1.ReadInt32();
+				WordsAuspiciousReceiveWordLimit = p1.ReadInt32();
 				break;
 			case 80u:
-				WordsAuspiciousGiveWordLimit = _1.ReadInt32();
+				WordsAuspiciousGiveWordLimit = p1.ReadInt32();
 				break;
 			case 88u:
-				WordsAuspiciousHasWord4GiveLimit = _1.ReadInt32();
+				WordsAuspiciousHasWord4GiveLimit = p1.ReadInt32();
 				break;
 			case 96u:
-				WordsAuspiciousConfirmWordDrop = _1.ReadInt32();
+				WordsAuspiciousConfirmWordDrop = p1.ReadInt32();
 				break;
 			case 104u:
-				WordsAuspiciousGiveWordDrop = _1.ReadInt32();
+				WordsAuspiciousGiveWordDrop = p1.ReadInt32();
 				break;
 			case 112u:
-				WordsAuspiciousSystemGiveWordCount = _1.ReadInt32();
+				WordsAuspiciousSystemGiveWordCount = p1.ReadInt32();
 				break;
 			case 120u:
-				WordsAuspiciousShowPet = _1.ReadInt32();
+				WordsAuspiciousShowPet = p1.ReadInt32();
 				break;
 			}
 		}

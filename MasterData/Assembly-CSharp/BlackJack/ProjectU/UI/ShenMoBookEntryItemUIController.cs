@@ -37,19 +37,19 @@ public class ShenMoBookEntryItemUIController : RollScrollItem
 		m_btn.AddClickListener(OnItemClick);
 	}
 
-	public void Init(ConfigDataTianDiCollectGodDemonStoryInfo _1)
+	public void Init(ConfigDataTianDiCollectGodDemonStoryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_sectionName.SetTextSafely(_1.SectionName);
-			m_chapterName.SetTextSafely(_1.ChapterName);
-			m_chapterName2.SetTextSafely(_1.ChapterName);
-			m_unrealSettingInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1.ID);
-			bool flag = GameStaticVar.gamePlayer._0024vzd(GameFunctionType.GameFunctionType_TianDiCollect, m_unrealSettingInfo.ID);
-			m_rdComp._0024hpb(0, m_unrealSettingInfo.ID);
-			m_rdComp._0024Fpb();
-			string text = Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_TianDiJi_ShenMoBook_Chapter, m_unrealSettingInfo.ID);
-			Singleton<RedPointSystem>.Instance._0024ppb(text, (!flag) ? 1 : 0);
+			m_sectionName.SetTextSafely(p1.SectionName);
+			m_chapterName.SetTextSafely(p1.ChapterName);
+			m_chapterName2.SetTextSafely(p1.ChapterName);
+			m_unrealSettingInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p1.ID);
+			bool flag = GameStaticVar.gamePlayer._0024xaD(GameFunctionType.GameFunctionType_TianDiCollect, m_unrealSettingInfo.ID);
+			m_rdComp._0024OPb(0, m_unrealSettingInfo.ID);
+			m_rdComp._0024nPb();
+			string p2 = Singleton<RedPointSystem>.Instance._0024ZPb(RedPointSystem.E_UIList.E_MAIN_TianDiJi_ShenMoBook_Chapter, m_unrealSettingInfo.ID);
+			Singleton<RedPointSystem>.Instance._0024WPb(p2, (!flag) ? 1 : 0);
 		}
 	}
 
@@ -58,8 +58,8 @@ public class ShenMoBookEntryItemUIController : RollScrollItem
 		ActionOnItemClick?.Invoke(m_unrealSettingInfo.ID);
 	}
 
-	public override void SetSelectState(bool _1)
+	public override void SetSelectState(bool p1)
 	{
-		m_itemState.SetToUIStateExtra(_1 ? "Light" : "Normal");
+		m_itemState.SetToUIStateExtra(p1 ? "Light" : "Normal");
 	}
 }

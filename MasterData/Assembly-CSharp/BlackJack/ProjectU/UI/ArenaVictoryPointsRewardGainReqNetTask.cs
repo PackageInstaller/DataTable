@@ -9,9 +9,9 @@ public class ArenaVictoryPointsRewardGainReqNetTask : ArenaNetTask
 
 	public List<BagItem> BagRewards { get; protected set; }
 
-	public ArenaVictoryPointsRewardGainReqNetTask(int _1)
+	public ArenaVictoryPointsRewardGainReqNetTask(int p1)
 	{
-		m_rewardIndex = _1;
+		m_rewardIndex = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class ArenaVictoryPointsRewardGainReqNetTask : ArenaNetTask
 		m_playerContext.EventOnArenaVictoryPointsRewardGainAck -= OnArenaVictoryPointsRewardGain;
 	}
 
-	protected void OnArenaVictoryPointsRewardGain(int _1, List<BagItem> _1)
+	protected void OnArenaVictoryPointsRewardGain(int p1, List<BagItem> p2)
 	{
-		BagRewards = _1;
-		OnMessageAck(_1);
+		BagRewards = p2;
+		OnMessageAck(p1);
 	}
 }

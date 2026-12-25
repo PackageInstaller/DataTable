@@ -37,31 +37,31 @@ public class GuildBattleTeamSelectItemUIController : UIControllerBase
 		SetButtonClickListener("m_button", OnSelectButtonClick);
 	}
 
-	public void UpdateItem(int _1, int _1, GuildExpeditionTeamInfo _1, int _1)
+	public void UpdateItem(int p1, int p2, GuildExpeditionTeamInfo p3, int p4)
 	{
-		m_teamInfo = _1;
-		m_index = _1;
-		bool flag = _1 == _1;
-		m_isLock = _1 >= _1;
+		m_teamInfo = p3;
+		m_index = p2;
+		bool flag = p1 == p2;
+		m_isLock = p2 >= p4;
 		m_isCoolDown = m_teamInfo != null && m_teamInfo.ColdState;
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p5;
 		if (m_isLock)
 		{
-			text = "Lock";
+			p5 = "Lock";
 		}
 		else if (m_isCoolDown)
 		{
-			text = "CoolDown";
+			p5 = "CoolDown";
 		}
 		else
 		{
-			text = (flag ? "Select" : "Unselect");
+			p5 = (flag ? "Select" : "Unselect");
 		}
-		stateCtrl.SetToUIStateExtra(text);
+		stateCtrl.SetToUIStateExtra(p5);
 	}
 
-	private void OnSelectButtonClick(UIControllerBase _1)
+	private void OnSelectButtonClick(UIControllerBase p1)
 	{
 		if (!m_isLock && EventOnClick != null)
 		{

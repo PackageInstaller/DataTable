@@ -30,27 +30,27 @@ public class CommandLineModuleSDK : CommandLineModule
 		CommandLineCore.Print(stringBuilder.ToString());
 	}
 
-	private void SDKInit(string[] _1)
+	private void SDKInit(string[] p1)
 	{
 		PDSDK.Instance.Init();
 	}
 
-	private void SDKLogin(string[] _1)
+	private void SDKLogin(string[] p1)
 	{
 		PDSDK.Instance.Login("TIANDIJIE");
 	}
 
-	private void SDKLogout(string[] _1)
+	private void SDKLogout(string[] p1)
 	{
 		PDSDK.Instance.Logout("TIANDIJIE");
 	}
 
-	private void SDKState(string[] _1)
+	private void SDKState(string[] p1)
 	{
 		CommandLineCore.Print("SDKProxy State: " + Singleton<SDKProxy>.Instance.meState);
 	}
 
-	private void SDKPushToken(string[] _1)
+	private void SDKPushToken(string[] p1)
 	{
 		string text = Singleton<SDKProxy>.Instance.SDKPushToken();
 		int num = Singleton<SDKProxy>.Instance.SDKDeviceType();
@@ -58,32 +58,32 @@ public class CommandLineModuleSDK : CommandLineModule
 		Debug.Log("SDK Push Token: " + text + " DeviceType: " + num);
 	}
 
-	private void SDKEcid(string[] _1)
+	private void SDKEcid(string[] p1)
 	{
 		string ecid = Singleton<SDKProxy>.Instance.GetEcid();
 		CommandLineCore.Print("SDKProxy ECID: " + ecid);
 	}
 
-	private void SDKOperator(string[] _1)
+	private void SDKOperator(string[] p1)
 	{
 		string operatorData = Singleton<SDKProxy>.Instance.GetOperatorData();
 		CommandLineCore.Print("SDKProxy Operator: " + operatorData);
 	}
 
-	private void SDKGVoice(string[] _1)
+	private void SDKGVoice(string[] p1)
 	{
 		MonoSingleton<GVoiceProxy>.CreateInstance();
 		CommandLineCore.Print("SDKProxy GVoice!");
 	}
 
-	private void SDKLogoutCB(string[] _1)
+	private void SDKLogoutCB(string[] p1)
 	{
-		Singleton<SDKProxy>.Instance.PDSK_OnLogoutCB(_1: true);
+		Singleton<SDKProxy>.Instance.PDSK_OnLogoutCB(p1: true);
 	}
 
-	private void OpenEntryGUI(string[] _1)
+	private void OpenEntryGUI(string[] p1)
 	{
-		int num = int.Parse(_1[2]);
+		int num = int.Parse(p1[2]);
 		PlayerPrefs.SetInt("openEntryGUI", (num == 1) ? 1 : 0);
 		PlayerPrefs.Save();
 	}

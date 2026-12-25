@@ -54,12 +54,12 @@ public sealed class ProGDTribulationBossBattleCompletedInfo : IMessage<ProGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public ProGDTribulationBossBattleCompletedInfo(ProGDTribulationBossBattleCompletedInfo _1)
+	public ProGDTribulationBossBattleCompletedInfo(ProGDTribulationBossBattleCompletedInfo p1)
 		: this()
 	{
-		LevelRecordInfos_ = _1.LevelRecordInfos_.Clone();
-		UserId_ = _1.UserId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LevelRecordInfos_ = p1.LevelRecordInfos_.Clone();
+		UserId_ = p1.UserId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProGDTribulationBossBattleCompletedInfo : IMessage<ProGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGDTribulationBossBattleCompletedInfo);
+		return Equals(p1 as ProGDTribulationBossBattleCompletedInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGDTribulationBossBattleCompletedInfo _1)
+	public bool Equals(ProGDTribulationBossBattleCompletedInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!LevelRecordInfos_.Equals(_1.LevelRecordInfos_))
+		if (!LevelRecordInfos_.Equals(p1.LevelRecordInfos_))
 		{
 			return false;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProGDTribulationBossBattleCompletedInfo : IMessage<ProGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		LevelRecordInfos_.WriteTo(_1, _repeated_LevelRecordInfos_codec);
+		LevelRecordInfos_.WriteTo(p1, _repeated_LevelRecordInfos_codec);
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(18);
+			p1.WriteString(UserId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProGDTribulationBossBattleCompletedInfo : IMessage<ProGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGDTribulationBossBattleCompletedInfo _1)
+	public void MergeFrom(ProGDTribulationBossBattleCompletedInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			LevelRecordInfos_.Add(_1.LevelRecordInfos_);
-			if (_1.UserId.Length != 0)
+			LevelRecordInfos_.Add(p1.LevelRecordInfos_);
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				LevelRecordInfos_.AddEntriesFrom(_1, _repeated_LevelRecordInfos_codec);
+				LevelRecordInfos_.AddEntriesFrom(p1, _repeated_LevelRecordInfos_codec);
 				break;
 			case 18u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			}
 		}

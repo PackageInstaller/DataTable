@@ -18,7 +18,7 @@ public sealed class PropertiesHelper
 	{
 	}
 
-	public void Init(List<ConfigDataPropertiesInfo> _1)
+	public void Init(List<ConfigDataPropertiesInfo> p1)
 	{
 		if (PropertiesInfos != null)
 		{
@@ -27,7 +27,7 @@ public sealed class PropertiesHelper
 		PropertiesCount = 0;
 		GroupCount = 0;
 		Dictionary<int, List<ConfigDataPropertiesInfo>> dictionary = new Dictionary<int, List<ConfigDataPropertiesInfo>>();
-		foreach (ConfigDataPropertiesInfo item in _1)
+		foreach (ConfigDataPropertiesInfo item in p1)
 		{
 			item.PropertiesId = (PropertiesId)item.ID;
 			if (PropertiesCount <= item.ID)
@@ -47,7 +47,7 @@ public sealed class PropertiesHelper
 		}
 		PropertiesInfos = new ConfigDataPropertiesInfo[PropertiesCount];
 		PropertiesListForGroups = new ConfigDataPropertiesInfo[GroupCount][];
-		foreach (ConfigDataPropertiesInfo item2 in _1)
+		foreach (ConfigDataPropertiesInfo item2 in p1)
 		{
 			PropertiesInfos[item2.ID] = item2;
 		}
@@ -71,22 +71,22 @@ public sealed class PropertiesHelper
 		PropertiesListForGroups = null;
 	}
 
-	public ConfigDataPropertiesInfo GetPropertiesInfoById(PropertiesId _1)
+	public ConfigDataPropertiesInfo GetPropertiesInfoById(PropertiesId p1)
 	{
-		if ((int)_1 < PropertiesInfos.Length)
+		if ((int)p1 < PropertiesInfos.Length)
 		{
-			return PropertiesInfos[(int)_1];
+			return PropertiesInfos[(int)p1];
 		}
 		return null;
 	}
 
-	public int GetPropertiesGroupMaskById(PropertiesId _1)
+	public int GetPropertiesGroupMaskById(PropertiesId p1)
 	{
-		return 1 << PropertiesInfos[(int)_1].Group;
+		return 1 << PropertiesInfos[(int)p1].Group;
 	}
 
-	public int GetPropertiesGroupIdById(PropertiesId _1)
+	public int GetPropertiesGroupIdById(PropertiesId p1)
 	{
-		return PropertiesInfos[(int)_1].Group;
+		return PropertiesInfos[(int)p1].Group;
 	}
 }

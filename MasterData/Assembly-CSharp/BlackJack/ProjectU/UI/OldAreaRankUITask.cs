@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class OldAreaRankUITask(string _1) : RankingListUITask(typeof(OldAreaRankUITask).Name)
+public class OldAreaRankUITask(string p1) : RankingListUITask(typeof(OldAreaRankUITask).Name)
 {
 	private RankingListUIType[] m_teamToggles = new RankingListUIType[1] { RankingListUIType.OldRegionTeam };
 
@@ -40,11 +40,11 @@ public class OldAreaRankUITask(string _1) : RankingListUITask(typeof(OldAreaRank
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public new static OldAreaRankUITask StartTask(RankingListType _1 = RankingListType.RankingListType_OldRegionSingleTotal, UIIntent _1 = null, Action _1 = null)
+	public new static OldAreaRankUITask StartTask(RankingListType p1 = RankingListType.RankingListType_OldRegionSingleTotal, UIIntent p2 = null, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(OldAreaRankUITask).Name);
-		uIIntentReturnable.SetParam(RankingListUITask.s_rankingList, _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as OldAreaRankUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(OldAreaRankUITask).Name);
+		uIIntentReturnable.SetParam(RankingListUITask.s_rankingList, p1);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) as OldAreaRankUITask;
 	}
 
 	protected override void InitCtrllers()
@@ -90,23 +90,23 @@ public class OldAreaRankUITask(string _1) : RankingListUITask(typeof(OldAreaRank
 		}
 		if (m_currPipeLineCtx.IsNeedUpdate(1))
 		{
-			ShowOldAreaConent(structParam, m_rankingParam, _1: false);
+			ShowOldAreaConent(structParam, m_rankingParam, p3: false);
 		}
 		if (m_currPipeLineCtx.IsNeedUpdate(3))
 		{
-			ShowOldAreaConent(structParam, m_rankingParam, _1: true);
+			ShowOldAreaConent(structParam, m_rankingParam, p3: true);
 		}
 	}
 
-	protected void UpdateRankingList(RankingListType _1, int _1)
+	protected void UpdateRankingList(RankingListType p1, int p2)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024Ykb(_1, _1);
-		rankingListInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024Lzd(text) : null);
+		string p3 = RankingListHelper._0024Elb(p1, p2);
+		rankingListInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024NaD(p3) : null);
 		if (rankingListInfo == null)
 		{
-			RankingListNetTask rankingListNetTask = new RankingListNetTask((_1 == RankingListType.RankingListType_OldRegionSingleTotal || _1 == RankingListType.RankingListType_OldRegionTeamTotal) ? RankingListType.RankingListType_OldRegionCopy : _1, _1);
+			RankingListNetTask rankingListNetTask = new RankingListNetTask((p1 == RankingListType.RankingListType_OldRegionSingleTotal || p1 == RankingListType.RankingListType_OldRegionTeamTotal) ? RankingListType.RankingListType_OldRegionCopy : p1, p2);
 			rankingListNetTask.EventOnStop += (Task task) =>
 			{
 				RankingListNetTask rankingListNetTask2 = task as RankingListNetTask;
@@ -125,49 +125,49 @@ public class OldAreaRankUITask(string _1) : RankingListUITask(typeof(OldAreaRank
 		}
 		else
 		{
-			ShowOldAreaConent(_1, _1, _1: false);
+			ShowOldAreaConent(p1, p2, p3: false);
 		}
 	}
 
-	protected void ShowOldAreaConent(RankingListType _1, int _1, bool _1)
+	protected void ShowOldAreaConent(RankingListType p1, int p2, bool p3)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024Ykb(_1, _1);
-		rankingListInfo = ((!_1 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024Lzd(text) : null);
-		m_rankCtrller.ShowRankingList(rankingListInfo, _1);
+		string p4 = RankingListHelper._0024Elb(p1, p2);
+		rankingListInfo = ((!p3 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024NaD(p4) : null);
+		m_rankCtrller.ShowRankingList(rankingListInfo, p1);
 	}
 
-	private void CreateOldRegionTeamSmallItems(int _1, OldAreaToggleBigItemController _1)
+	private void CreateOldRegionTeamSmallItems(int p1, OldAreaToggleBigItemController p2)
 	{
-		if (!(null == _1))
+		if (!(null == p2))
 		{
 			ConfigDataOldRegionCopyInfo oldRegionInfoByType = OldRegionUtils.GetOldRegionInfoByType(OldRegionCopyType.OldRegionCopyType_Team);
-			OldAreaToggleChildItemController oldAreaToggleChildItemController = _1.CreateOrGetToggleItem<OldAreaToggleChildItemController>(_1);
+			OldAreaToggleChildItemController oldAreaToggleChildItemController = p2.CreateOrGetToggleItem<OldAreaToggleChildItemController>(p1);
 			m_rankingParam = oldRegionInfoByType?.ID ?? 0;
 			oldAreaToggleChildItemController.InitRankingListType(RankingListType.RankingListType_OldRegionTeamTotal, m_rankingParam, OnSelectRankingList);
 		}
 	}
 
-	private void CreateOldRegionSingleSmallItems(int _1, OldAreaToggleBigItemController _1)
+	private void CreateOldRegionSingleSmallItems(int p1, OldAreaToggleBigItemController p2)
 	{
 		ConfigDataOldRegionCopyInfo oldRegionInfoByType = OldRegionUtils.GetOldRegionInfoByType(OldRegionCopyType.OldRegionCopyType_Single);
 		int num = oldRegionInfoByType?.LevelList.Count ?? 0;
-		OldAreaToggleChildItemController oldAreaToggleChildItemController = _1.CreateOrGetToggleItem<OldAreaToggleChildItemController>(0);
+		OldAreaToggleChildItemController oldAreaToggleChildItemController = p2.CreateOrGetToggleItem<OldAreaToggleChildItemController>(0);
 		m_rankingParam = oldRegionInfoByType?.ID ?? 0;
 		oldAreaToggleChildItemController.InitRankingListType(RankingListType.RankingListType_OldRegionSingleTotal, m_rankingParam, OnSelectRankingList);
 		for (int i = 0; i < num; i++)
 		{
-			_1.CreateOrGetToggleItem<OldAreaToggleChildItemController>(i + 1).InitRankingListType(RankingListType.RankingListType_OldRegionLevel, oldRegionInfoByType.LevelList.get_Item(i), OnSelectRankingList);
+			p2.CreateOrGetToggleItem<OldAreaToggleChildItemController>(i + 1).InitRankingListType(RankingListType.RankingListType_OldRegionLevel, oldRegionInfoByType.LevelList.get_Item(i), OnSelectRankingList);
 		}
 	}
 
-	protected void OnEventOldRegionPlayerItemClickCb(int _1)
+	protected void OnEventOldRegionPlayerItemClickCb(int p1)
 	{
-		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(m_rankingListType, _1, m_rankingParam);
+		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(m_rankingListType, p1, m_rankingParam);
 		if (playerSummaryInfo == null)
 		{
-			Debug.LogWarning($"RankingList {m_rankingListType} PlayerClick userSummary Error index={_1}, param={m_rankingParam}");
+			Debug.LogWarning($"RankingList {m_rankingListType} PlayerClick userSummary Error index={p1}, param={m_rankingParam}");
 		}
 		else
 		{

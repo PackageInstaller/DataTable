@@ -49,29 +49,29 @@ public class FlowerPoolUItemIController : UIControllerBase
 
 	public event Action<FlowerPoolUItemIController> EventOnClick;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowItem(ConfigDataFlowerPoolNodeInfo _1)
+	public void ShowItem(ConfigDataFlowerPoolNodeInfo p1)
 	{
-		NodeInfoConf = _1;
-		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
+		NodeInfoConf = p1;
+		m_homeBuilding = GameStaticVar.gamePlayer._0024bce<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
 		List<int> list = m_homeBuilding.GetAllUnlockedNodeIds().ToList();
 		int processingUnlockNode = m_homeBuilding.ProcessingUnlockNode;
-		int _2;
-		if (list.Contains(_1.ID))
+		int p2;
+		if (list.Contains(p1.ID))
 		{
 			m_panelState.SetToUIStateExtra("Blossomed");
 		}
-		else if (_1.ID == processingUnlockNode)
+		else if (p1.ID == processingUnlockNode)
 		{
 			m_panelState.SetToUIStateExtra("Blossoming");
 			ShowTick();
 		}
-		else if (GameStaticVar.gamePlayer._0024aPD(NodeInfoConf.ConditionInfos, out _2))
+		else if (GameStaticVar.gamePlayer._0024cQD(NodeInfoConf.ConditionInfos, out p2))
 		{
 			m_panelState.SetToUIStateExtra("CanBlossomy");
 		}
@@ -83,14 +83,14 @@ public class FlowerPoolUItemIController : UIControllerBase
 		{
 			m_iconImage.sprite = AssetUtility.GetSprite(NodeInfoConf.Icon);
 		}
-		int num = _1.ID % 4 + 1;
+		int num = p1.ID % 4 + 1;
 		m_rotUICtrl.SetToUIStateExtra(num.ToString());
 		UpdateRedPoint();
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectedState.SetToUIStateExtra(_1 ? "Selected" : "Normal");
+		m_selectedState.SetToUIStateExtra(p1 ? "Selected" : "Normal");
 	}
 
 	public void SetSelectIng()
@@ -105,7 +105,7 @@ public class FlowerPoolUItemIController : UIControllerBase
 			TimeSpan timeSpan = m_homeBuilding.ProcessingUnlockNodeEndTime - GameStaticVar.playerContext.GetCurrServerTime();
 			timeSpan = ((timeSpan > TimeSpan.Zero) ? timeSpan : TimeSpan.Zero);
 			m_timeText.text = UIUtility.TimeSpanToStringDay2(timeSpan);
-			m_imageSlider.SetActiveSafely(_1: true);
+			m_imageSlider.SetActiveSafely(p2: true);
 			float num = (float)timeSpan.TotalSeconds / (float)NodeInfoConf.NeedTime;
 			m_imageSlider.fillAmount = 1f - num;
 		}
@@ -127,7 +127,7 @@ public class FlowerPoolUItemIController : UIControllerBase
 
 	private void UpdateRedPoint()
 	{
-		m_redCmp._0024Gpb(0, NodeInfoConf.ID.ToString());
-		m_redCmp._0024Fpb();
+		m_redCmp._0024oPb(0, NodeInfoConf.ID.ToString());
+		m_redCmp._0024nPb();
 	}
 }

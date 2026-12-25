@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class ChasmUITask(string _1) : UITask(typeof(ChasmUITask).Name)
+public class ChasmUITask(string p1) : UITask(typeof(ChasmUITask).Name)
 {
 	private ChasmUIController m_mainCtrl;
 
@@ -50,8 +50,8 @@ public class ChasmUITask(string _1) : UITask(typeof(ChasmUITask).Name)
 		{
 			if (null == m_commitCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/OldAreaPrefab_ABS/ListenToMissionPrefab.prefab"), MainLayer.LayerPrefabRoot.transform.parent);
-				m_commitCtrl = GameObjectUtility.AddControllerToGameObject<ChasmCommitUIController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/OldAreaPrefab_ABS/ListenToMissionPrefab.prefab"), MainLayer.LayerPrefabRoot.transform.parent);
+				m_commitCtrl = GameObjectUtility.AddControllerToGameObject<ChasmCommitUIController>(p);
 				m_commitCtrl.EventOnConfirmBtnClick += OnSubmitToServerBtnClick;
 			}
 			return m_commitCtrl;
@@ -64,8 +64,8 @@ public class ChasmUITask(string _1) : UITask(typeof(ChasmUITask).Name)
 		{
 			if (null == m_bossMissionCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/OldAreaPrefab_ABS/ListenToMissionRankPrefab.prefab"), MainLayer.LayerPrefabRoot.transform.parent);
-				m_bossMissionCtrl = GameObjectUtility.AddControllerToGameObject<ChasmBossMissionUIController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/OldAreaPrefab_ABS/ListenToMissionRankPrefab.prefab"), MainLayer.LayerPrefabRoot.transform.parent);
+				m_bossMissionCtrl = GameObjectUtility.AddControllerToGameObject<ChasmBossMissionUIController>(p);
 				m_bossMissionCtrl.EventOnGetRewardBtnClick += OnGetBosssNodeRewardBtnClick;
 				m_bossMissionCtrl.EventOnBossGotoBtnClick += OnBossGotoBtnClick;
 				m_bossMissionCtrl.EventOnClose += OnRefreshFromSubPanel;
@@ -80,8 +80,8 @@ public class ChasmUITask(string _1) : UITask(typeof(ChasmUITask).Name)
 		{
 			if (null == m_informatinoCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/OldAreaPrefab_ABS/ListenToIntelligencePrefab.prefab"), MainLayer.LayerPrefabRoot.transform.parent);
-				m_informatinoCtrl = GameObjectUtility.AddControllerToGameObject<ChasmIntelligenceUIController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/OldAreaPrefab_ABS/ListenToIntelligencePrefab.prefab"), MainLayer.LayerPrefabRoot.transform.parent);
+				m_informatinoCtrl = GameObjectUtility.AddControllerToGameObject<ChasmIntelligenceUIController>(p);
 				m_informatinoCtrl.EventOnInformationNodeBtnClick += OnGetInformationNodeRewardBtnClick;
 				m_informatinoCtrl.EventOnClose += OnRefreshFromSubPanel;
 			}
@@ -95,8 +95,8 @@ public class ChasmUITask(string _1) : UITask(typeof(ChasmUITask).Name)
 		{
 			if (null == m_mapCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/OldAreaPrefab_ABS/ListenToMapPrefab.prefab"), MainLayer.LayerPrefabRoot.transform.parent);
-				m_mapCtrl = GameObjectUtility.AddControllerToGameObject<ChasmMapUIController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/OldAreaPrefab_ABS/ListenToMapPrefab.prefab"), MainLayer.LayerPrefabRoot.transform.parent);
+				m_mapCtrl = GameObjectUtility.AddControllerToGameObject<ChasmMapUIController>(p);
 			}
 			return m_mapCtrl;
 		}
@@ -106,10 +106,10 @@ public class ChasmUITask(string _1) : UITask(typeof(ChasmUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlDescArray;
 
-	public static void StartTask(UIIntent _1, Action _1 = null)
+	public static void StartTask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ChasmUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1);
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(ChasmUITask).Name);
+		UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -123,40 +123,40 @@ public class ChasmUITask(string _1) : UITask(typeof(ChasmUITask).Name)
 		m_mainCtrl.EventOnMapBtnClick += OnMapBtnClick;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_currPipeLineCtx = GetPipeLineCtx();
-		InitPipeline(_1);
-		return base.OnStart(_1, _1);
+		InitPipeline(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeline(_1);
-		return base.OnResume(_1, _1);
+		InitPipeline(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void UpdateView()
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowEffect(), _1: true, OnUIPrcoessEnd);
+			PlayUIProcess(m_mainCtrl.CreateShowEffect(), p2: true, OnUIPrcoessEnd);
 		}
 		m_mainCtrl.UpdateView();
 	}
 
-	private void OnUIPrcoessEnd(UIProcess _1, bool _1)
+	private void OnUIPrcoessEnd(UIProcess p1, bool p2)
 	{
 	}
 
-	private void CheckDialogNodes(bool _1)
+	private void CheckDialogNodes(bool p1)
 	{
 		IGlobalEventOfChasm chasm = ChasmUIUtil.GetChasm();
 		if (chasm == null)
 		{
 			return;
 		}
-		ConfigDataChasmClientInfo configDataChasmClientInfo = ConfigDataLoader.Instance.GetConfigDataChasmClientInfo(chasm._0024eHd());
+		ConfigDataChasmClientInfo configDataChasmClientInfo = ConfigDataLoader.Instance.GetConfigDataChasmClientInfo(chasm._0024gId());
 		if (configDataChasmClientInfo == null)
 		{
 			return;
@@ -165,34 +165,34 @@ public class ChasmUITask(string _1) : UITask(typeof(ChasmUITask).Name)
 		for (int i = 0; i < configDataChasmClientInfo.DialogNodes.Count; i++)
 		{
 			IChasmNodeBase nodeInfo = ChasmUIUtil.GetNodeInfo(configDataChasmClientInfo.DialogNodes.get_Item(i));
-			if (nodeInfo == null || !nodeInfo._0024Shd() || !ChasmUIUtil.NeedPlayDialogEffect(nodeInfo._0024shd()))
+			if (nodeInfo == null || !nodeInfo._0024Uid() || !ChasmUIUtil.NeedPlayDialogEffect(nodeInfo._0024uid()))
 			{
 				continue;
 			}
-			num = ((nodeInfo._0024rhd().NodeParam != null && nodeInfo._0024rhd().NodeParam.Count > 0) ? nodeInfo._0024rhd().NodeParam.get_Item(0) : 0);
+			num = ((nodeInfo._0024tid().NodeParam != null && nodeInfo._0024tid().NodeParam.Count > 0) ? nodeInfo._0024tid().NodeParam.get_Item(0) : 0);
 			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(DialogUITask).Name);
 			if (num != 0 && (uITaskBase == null || uITaskBase.State != TaskState.Running))
 			{
-				ChasmUIUtil.SetDialogEffectRedPoint(nodeInfo._0024shd());
-				DialogUITask.StartDialogUITask(num, DialogCallType.Normal, delegate
+				ChasmUIUtil.SetDialogEffectRedPoint(nodeInfo._0024uid());
+				DialogUITask.StartDialogUITask(num, DialogCallType.Normal, (int num2) =>
 				{
-					CheckDialogNodes(_1: true);
+					CheckDialogNodes(p1: true);
 				});
 				break;
 			}
 		}
 	}
 
-	private void InitPipeline(UIIntent _1)
+	private void InitPipeline(UIIntent p1)
 	{
 		ChasmUIUtil.UpdateGlobalChasmInfo(OnGetGlobalChasmInfoBack);
 	}
 
-	private void OnGetGlobalChasmInfoBack(bool _1)
+	private void OnGetGlobalChasmInfoBack(bool p1)
 	{
 		if (State == TaskState.Running)
 		{
-			if (!_1)
+			if (!p1)
 			{
 				OnCloseBtnClick(null);
 			}
@@ -203,7 +203,7 @@ public class ChasmUITask(string _1) : UITask(typeof(ChasmUITask).Name)
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Pause();
 		ReturnPrevUITask();
@@ -228,30 +228,30 @@ public class ChasmUITask(string _1) : UITask(typeof(ChasmUITask).Name)
 		{
 			return;
 		}
-		int  = 7801;
+		int p = 7801;
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(projectUPlayerContext.GamePlayer._0024wud()._0024BHd().ItemId);
-			int num = ((configDataItemInfo != null) ? projectUPlayerContext.GamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType) : 0);
-			projectUPlayerContext.GamePlayer._0024VND(projectUPlayerContext.GamePlayer._0024wud()._0024eHd(), num, out , out var _2);
-			if ( != 0)
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(projectUPlayerContext.GamePlayer._0024yvd()._0024DId().ItemId);
+			int p2 = ((configDataItemInfo != null) ? projectUPlayerContext.GamePlayer._0024Sud(configDataItemInfo.ID, configDataItemInfo.ItemType) : 0);
+			projectUPlayerContext.GamePlayer._0024XOD(projectUPlayerContext.GamePlayer._0024yvd()._0024gId(), p2, out p, out var p3);
+			if (p != 0)
 			{
-				CommonUtility.ShowErrorCodeStringInfo();
+				CommonUtility.ShowErrorCodeStringInfo(p);
 				return;
 			}
-			SubmitChasmItemNetwork submitChasmItemNetwork = new SubmitChasmItemNetwork(projectUPlayerContext.GamePlayer._0024wud()._0024eHd(), _2);
+			SubmitChasmItemNetwork submitChasmItemNetwork = new SubmitChasmItemNetwork(projectUPlayerContext.GamePlayer._0024yvd()._0024gId(), p3);
 			submitChasmItemNetwork.EventOnStop += OnSubmitBack;
 			submitChasmItemNetwork.Start();
 		}
 		else
 		{
-			CommonUtility.ShowErrorCodeStringInfo();
+			CommonUtility.ShowErrorCodeStringInfo(p);
 		}
 	}
 
-	private void OnSubmitBack(Task _1)
+	private void OnSubmitBack(Task p1)
 	{
-		if (_1 is SubmitChasmItemNetwork submitChasmItemNetwork)
+		if (p1 is SubmitChasmItemNetwork submitChasmItemNetwork)
 		{
 			if (submitChasmItemNetwork.Result != 0)
 			{
@@ -267,84 +267,84 @@ public class ChasmUITask(string _1) : UITask(typeof(ChasmUITask).Name)
 		}
 	}
 
-	private void OnInformationNodeBtnClick(ConfigDataChasmNodeInfo _1)
+	private void OnInformationNodeBtnClick(ConfigDataChasmNodeInfo p1)
 	{
-		IChasmNodeBase chasmNodeBase = ((_1 != null) ? ChasmUIUtil.GetNodeInfo(_1.ID) : null);
+		IChasmNodeBase chasmNodeBase = ((p1 != null) ? ChasmUIUtil.GetNodeInfo(p1.ID) : null);
 		if (chasmNodeBase != null)
 		{
-			if (!chasmNodeBase._0024Shd())
+			if (!chasmNodeBase._0024Uid())
 			{
-				TipWindowUITask.ShowTipWindow(ChasmUIUtil.GetChasmNodeUnlockHint(_1));
+				TipWindowUITask.ShowTipWindow(ChasmUIUtil.GetChasmNodeUnlockHint(p1));
 				return;
 			}
-			Debug.Log("ChasmUITask show information ConfigId = " + _1.ID);
-			informationCtrl.Show(_1);
+			Debug.Log("ChasmUITask show information ConfigId = " + p1.ID);
+			informationCtrl.Show(p1);
 		}
 	}
 
-	private void OnBossInfoNodeBtnClick(ConfigDataChasmNodeInfo _1)
+	private void OnBossInfoNodeBtnClick(ConfigDataChasmNodeInfo p1)
 	{
-		IChasmNodeBase chasmNodeBase = ((_1 != null) ? ChasmUIUtil.GetNodeInfo(_1.ID) : null);
+		IChasmNodeBase chasmNodeBase = ((p1 != null) ? ChasmUIUtil.GetNodeInfo(p1.ID) : null);
 		if (chasmNodeBase != null)
 		{
-			if (!chasmNodeBase._0024Shd())
+			if (!chasmNodeBase._0024Uid())
 			{
-				TipWindowUITask.ShowTipWindow(ChasmUIUtil.GetChasmNodeUnlockHint(_1));
+				TipWindowUITask.ShowTipWindow(ChasmUIUtil.GetChasmNodeUnlockHint(p1));
 			}
 			else if (!ChasmUIUtil.IsOldRegionOpen())
 			{
 				DateTime dateTime = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) ? projectUPlayerContext.GetCurrServerTime() : DateTime.Now);
 				DateTime dateTime2 = ChasmUIUtil.OldRegionOpenTime();
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock3), UIUtility.TimeSpanToString3(dateTime2 - dateTime, "00:00:00")));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmBossUnlock3), UIUtility.TimeSpanToString3(dateTime2 - dateTime, "00:00:00")));
 			}
 			else
 			{
-				Debug.Log("ChasmUITask show bossMission ConfigId = " + _1.ID);
-				bossMissionCtrl.Show(_1);
+				Debug.Log("ChasmUITask show bossMission ConfigId = " + p1.ID);
+				bossMissionCtrl.Show(p1);
 			}
 		}
 	}
 
-	private void OnGetInformationNodeRewardBtnClick(ConfigDataChasmNodeInfo _1)
+	private void OnGetInformationNodeRewardBtnClick(ConfigDataChasmNodeInfo p1)
 	{
-		OnGetNodeRewardBtnClick(_1, ENChasmNodeType.Information);
+		OnGetNodeRewardBtnClick(p1, ENChasmNodeType.Information);
 	}
 
-	private void OnGetBosssNodeRewardBtnClick(ConfigDataChasmNodeInfo _1)
+	private void OnGetBosssNodeRewardBtnClick(ConfigDataChasmNodeInfo p1)
 	{
-		OnGetNodeRewardBtnClick(_1, ENChasmNodeType.Boss);
+		OnGetNodeRewardBtnClick(p1, ENChasmNodeType.Boss);
 	}
 
-	private void OnBossGotoBtnClick(ConfigDataChasmNodeInfo _1)
+	private void OnBossGotoBtnClick(ConfigDataChasmNodeInfo p1)
 	{
-		Debug.Log("ChasmUITask show OldRegion ConfigId = " + (_1?.ID ?? 0));
-		bool flag = ((_1 == null || _1.NodeParam.Count < 1) ? true : false);
-		if (!((!flag) ? (!OldRegionUtils.CanOldRegionLevelIn(_1.NodeParam.get_Item(0), _1: true)) : flag))
+		Debug.Log("ChasmUITask show OldRegion ConfigId = " + (p1?.ID ?? 0));
+		bool flag = ((p1 == null || p1.NodeParam.Count < 1) ? true : false);
+		if (!((!flag) ? (!OldRegionUtils.CanOldRegionLevelIn(p1.NodeParam.get_Item(0), p2: true)) : flag))
 		{
-			OldRegionSingleUITask.StartUITask(m_currIntent, _1.NodeParam.get_Item(0));
+			OldRegionSingleUITask.StartUITask(m_currIntent, p1.NodeParam.get_Item(0));
 		}
 	}
 
-	private void OnGetNodeRewardBtnClick(ConfigDataChasmNodeInfo _1, ENChasmNodeType _1)
+	private void OnGetNodeRewardBtnClick(ConfigDataChasmNodeInfo p1, ENChasmNodeType p2)
 	{
 		if (!ChasmUIUtil.CanOpen())
 		{
 			return;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IChasmNodeBase chasmNodeBase = ((_1 != null) ? ChasmUIUtil.GetNodeInfo(_1.ID) : null);
-		if (_1 == null || chasmNodeBase == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
+		IChasmNodeBase chasmNodeBase = ((p1 != null) ? ChasmUIUtil.GetNodeInfo(p1.ID) : null);
+		if (p1 == null || chasmNodeBase == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
 		{
 			return;
 		}
-		int _2 = 0;
-		projectUPlayerContext.GamePlayer._0024UND(projectUPlayerContext.GamePlayer._0024wud()._0024eHd(), chasmNodeBase._0024shd(), out _2);
-		if (_2 != 0)
+		int p3 = 0;
+		projectUPlayerContext.GamePlayer._0024WOD(projectUPlayerContext.GamePlayer._0024yvd()._0024gId(), chasmNodeBase._0024uid(), out p3);
+		if (p3 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 			return;
 		}
-		GetChasmNodeRewardReqNetwork getChasmNodeRewardReqNetwork = new GetChasmNodeRewardReqNetwork(projectUPlayerContext.GamePlayer._0024wud()._0024eHd(), chasmNodeBase._0024shd());
+		GetChasmNodeRewardReqNetwork getChasmNodeRewardReqNetwork = new GetChasmNodeRewardReqNetwork(projectUPlayerContext.GamePlayer._0024yvd()._0024gId(), chasmNodeBase._0024uid());
 		getChasmNodeRewardReqNetwork.EventOnStop += (Task task) =>
 		{
 			if (task is GetChasmNodeRewardReqNetwork getChasmNodeRewardReqNetwork2)
@@ -356,13 +356,13 @@ public class ChasmUITask(string _1) : UITask(typeof(ChasmUITask).Name)
 				else
 				{
 					ShowRewardUITask.StartUITask(getChasmNodeRewardReqNetwork2.RewardItems);
-					if (_1 == ENChasmNodeType.Information)
+					if (p2 == ENChasmNodeType.Information)
 					{
-						informationCtrl.Show(informationCtrl.m_nodeConfig, _1: false);
+						informationCtrl.Show(informationCtrl.m_nodeConfig, p2: false);
 					}
-					else if (_1 == ENChasmNodeType.Boss)
+					else if (p2 == ENChasmNodeType.Boss)
 					{
-						bossMissionCtrl.Show(bossMissionCtrl.m_nodeConfig, _1: false);
+						bossMissionCtrl.Show(bossMissionCtrl.m_nodeConfig, p2: false);
 					}
 				}
 			}

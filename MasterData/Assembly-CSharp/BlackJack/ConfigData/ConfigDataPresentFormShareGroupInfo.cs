@@ -66,7 +66,7 @@ public sealed class ConfigDataPresentFormShareGroupInfo : IMessage<ConfigDataPre
 		}
 	}
 
-	public string AdditionDesc => ConfigDataUtils._0024MGb(AdditionDescStrKey);
+	public string AdditionDesc => ConfigDataUtils._0024Shb(AdditionDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPresentFormShareGroupInfo()
@@ -74,13 +74,13 @@ public sealed class ConfigDataPresentFormShareGroupInfo : IMessage<ConfigDataPre
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPresentFormShareGroupInfo(ConfigDataPresentFormShareGroupInfo _1)
+	public ConfigDataPresentFormShareGroupInfo(ConfigDataPresentFormShareGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CardPoolIds_ = _1.CardPoolIds_.Clone();
-		AdditionDescStrKey_ = _1.AdditionDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CardPoolIds_ = p1.CardPoolIds_.Clone();
+		AdditionDescStrKey_ = p1.AdditionDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -90,35 +90,35 @@ public sealed class ConfigDataPresentFormShareGroupInfo : IMessage<ConfigDataPre
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPresentFormShareGroupInfo);
+		return Equals(p1 as ConfigDataPresentFormShareGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPresentFormShareGroupInfo _1)
+	public bool Equals(ConfigDataPresentFormShareGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!CardPoolIds_.Equals(_1.CardPoolIds_))
+		if (!CardPoolIds_.Equals(p1.CardPoolIds_))
 		{
 			return false;
 		}
-		if (AdditionDescStrKey != _1.AdditionDescStrKey)
+		if (AdditionDescStrKey != p1.AdditionDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,22 +148,22 @@ public sealed class ConfigDataPresentFormShareGroupInfo : IMessage<ConfigDataPre
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		CardPoolIds_.WriteTo(_1, _repeated_CardPoolIds_codec);
+		CardPoolIds_.WriteTo(p1, _repeated_CardPoolIds_codec);
 		if (AdditionDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(AdditionDescStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(AdditionDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -188,20 +188,20 @@ public sealed class ConfigDataPresentFormShareGroupInfo : IMessage<ConfigDataPre
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPresentFormShareGroupInfo _1)
+	public void MergeFrom(ConfigDataPresentFormShareGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (CardPoolIds_ == CommonFields.DefaultInts)
 		{
 			CardPoolIds_ = CommonFields.TempInts;
-			CardPoolIds_.Add(_1.CardPoolIds_);
+			CardPoolIds_.Add(p1.CardPoolIds_);
 			if (CardPoolIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -213,35 +213,35 @@ public sealed class ConfigDataPresentFormShareGroupInfo : IMessage<ConfigDataPre
 		}
 		else
 		{
-			CardPoolIds_.Add(_1.CardPoolIds_);
+			CardPoolIds_.Add(p1.CardPoolIds_);
 		}
-		if (_1.AdditionDescStrKey.Length != 0)
+		if (p1.AdditionDescStrKey.Length != 0)
 		{
-			AdditionDescStrKey = _1.AdditionDescStrKey;
+			AdditionDescStrKey = p1.AdditionDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (CardPoolIds_ == CommonFields.DefaultInts)
 				{
 					CardPoolIds_ = CommonFields.TempInts;
-					CardPoolIds_.AddEntriesFrom(_1, _repeated_CardPoolIds_codec);
+					CardPoolIds_.AddEntriesFrom(p1, _repeated_CardPoolIds_codec);
 					if (CardPoolIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -253,11 +253,11 @@ public sealed class ConfigDataPresentFormShareGroupInfo : IMessage<ConfigDataPre
 				}
 				else
 				{
-					CardPoolIds_.AddEntriesFrom(_1, _repeated_CardPoolIds_codec);
+					CardPoolIds_.AddEntriesFrom(p1, _repeated_CardPoolIds_codec);
 				}
 				break;
 			case 34u:
-				AdditionDescStrKey = string.Intern(_1.ReadString());
+				AdditionDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

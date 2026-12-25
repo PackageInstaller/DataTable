@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HuanShouChgNameUITask(string _1) : UITask(typeof(HuanShouChgNameUITask).Name)
+public class HuanShouChgNameUITask(string p1) : UITask(typeof(HuanShouChgNameUITask).Name)
 {
 	private HuanShouChgNameUIController m_mainCtrl;
 
@@ -41,32 +41,32 @@ public class HuanShouChgNameUITask(string _1) : UITask(typeof(HuanShouChgNameUIT
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HuanShouChgNameUITask StartUITask(UIIntent _1, SBSectHuanShouPrefabInstance _1)
+	public static HuanShouChgNameUITask StartUITask(UIIntent p1, SBSectHuanShouPrefabInstance p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HuanShouChgNameUITask).Name);
-		uIIntentReturnable.SetParam("SBSectHuanShouPrefabInstance", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(HuanShouChgNameUITask).Name);
+		uIIntentReturnable.SetParam("SBSectHuanShouPrefabInstance", p2);
 		uIIntentReturnable.SetParam("SBSectHuanShouCrystalPlanInfo", null);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as HuanShouChgNameUITask;
 	}
 
-	public static HuanShouChgNameUITask StartUITask(UIIntent _1, SBSectHuanShouCrystalPlanInfo _1)
+	public static HuanShouChgNameUITask StartUITask(UIIntent p1, SBSectHuanShouCrystalPlanInfo p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HuanShouChgNameUITask).Name);
-		uIIntentReturnable.SetParam("SBSectHuanShouCrystalPlanInfo", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(HuanShouChgNameUITask).Name);
+		uIIntentReturnable.SetParam("SBSectHuanShouCrystalPlanInfo", p2);
 		uIIntentReturnable.SetParam("SBSectHuanShouPrefabInstance", null);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as HuanShouChgNameUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -101,17 +101,17 @@ public class HuanShouChgNameUITask(string _1) : UITask(typeof(HuanShouChgNameUIT
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel();
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		Stop();
 	}
 
-	private void OnSureBtnCb(UIControllerBase _1)
+	private void OnSureBtnCb(UIControllerBase p1)
 	{
 		string text = m_mainCtrl.m_changeNameInputField.text;
 		text = CommonUtility.FilterEmoji(text);
@@ -126,21 +126,21 @@ public class HuanShouChgNameUITask(string _1) : UITask(typeof(HuanShouChgNameUIT
 		}
 	}
 
-	private void ChgName(string _1)
+	private void ChgName(string p1)
 	{
-		if (!HuanShouUtils.CheckPlayerNameValid(_1, out var _2))
+		if (!HuanShouUtils.CheckPlayerNameValid(p1, out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
-		SectHuanShouPrefabChangeNameNetTask sectHuanShouPrefabChangeNameNetTask = new SectHuanShouPrefabChangeNameNetTask(m_huanShouPrefabIns._0024yhc(), _1);
+		SectHuanShouPrefabChangeNameNetTask sectHuanShouPrefabChangeNameNetTask = new SectHuanShouPrefabChangeNameNetTask(m_huanShouPrefabIns._0024mic(), p1);
 		sectHuanShouPrefabChangeNameNetTask.EventOnStop += (Task task) =>
 		{
 			SectHuanShouPrefabChangeNameNetTask sectHuanShouPrefabChangeNameNetTask2 = task as SectHuanShouPrefabChangeNameNetTask;
 			if (sectHuanShouPrefabChangeNameNetTask2.Result == 0)
 			{
 				Stop();
-				Singleton<EventManager>.Instance._0024vNb(EventID.HuanShou_ChgName);
+				Singleton<EventManager>.Instance._0024bOb(EventID.HuanShou_ChgName);
 			}
 			else
 			{
@@ -150,21 +150,21 @@ public class HuanShouChgNameUITask(string _1) : UITask(typeof(HuanShouChgNameUIT
 		sectHuanShouPrefabChangeNameNetTask.Start();
 	}
 
-	private void ChgPlateName(string _1)
+	private void ChgPlateName(string p1)
 	{
-		if (!HuanShouUtils.CheckPlayerNameValid(_1, out var _2))
+		if (!HuanShouUtils.CheckPlayerNameValid(p1, out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
-		HuanShouCrystalPlanChangeName huanShouCrystalPlanChangeName = new HuanShouCrystalPlanChangeName(m_huanShouPlate.PlanIdx, _1);
+		HuanShouCrystalPlanChangeName huanShouCrystalPlanChangeName = new HuanShouCrystalPlanChangeName(m_huanShouPlate.PlanIdx, p1);
 		huanShouCrystalPlanChangeName.EventOnStop += (Task task) =>
 		{
 			HuanShouCrystalPlanChangeName huanShouCrystalPlanChangeName2 = task as HuanShouCrystalPlanChangeName;
 			if (huanShouCrystalPlanChangeName2.Result == 0)
 			{
 				Stop();
-				Singleton<EventManager>.Instance._0024vNb(EventID.HuanShou_ChgPlate);
+				Singleton<EventManager>.Instance._0024bOb(EventID.HuanShou_ChgPlate);
 			}
 			else
 			{
@@ -174,9 +174,9 @@ public class HuanShouChgNameUITask(string _1) : UITask(typeof(HuanShouChgNameUIT
 		huanShouCrystalPlanChangeName.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_huanShouPrefabIns = uIIntentCustom.GetClassParam<SBSectHuanShouPrefabInstance>("SBSectHuanShouPrefabInstance");
 			m_huanShouPlate = uIIntentCustom.GetClassParam<SBSectHuanShouCrystalPlanInfo>("SBSectHuanShouCrystalPlanInfo");

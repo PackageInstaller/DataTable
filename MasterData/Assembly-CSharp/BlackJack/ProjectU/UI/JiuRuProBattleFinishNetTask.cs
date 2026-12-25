@@ -10,11 +10,11 @@ public class JiuRuProBattleFinishNetTask : NetWorkTaskBase<JiuRuProBattleFinishN
 
 	private readonly BattleRecord m_battleRecord;
 
-	public JiuRuProBattleFinishNetTask(int _1, int _1, BattleRecord _1)
+	public JiuRuProBattleFinishNetTask(int p1, int p2, BattleRecord p3)
 	{
-		m_activityId = _1;
-		m_level = _1;
-		m_battleRecord = _1;
+		m_activityId = p1;
+		m_level = p2;
+		m_battleRecord = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -34,9 +34,9 @@ public class JiuRuProBattleFinishNetTask : NetWorkTaskBase<JiuRuProBattleFinishN
 		m_playerContext.EventOnJiuRuProBattleFinishAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

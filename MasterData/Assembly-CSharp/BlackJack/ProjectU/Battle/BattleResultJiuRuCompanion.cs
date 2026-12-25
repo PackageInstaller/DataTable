@@ -15,7 +15,7 @@ public class BattleResultJiuRuCompanion : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(0);
 		ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(m_levelId);
 	}
 
@@ -37,9 +37,9 @@ public class BattleResultJiuRuCompanion : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		JiuRuTowerCompanionStartBattleNetTask jiuRuTowerCompanionStartBattleNetTask = _1 as JiuRuTowerCompanionStartBattleNetTask;
+		JiuRuTowerCompanionStartBattleNetTask jiuRuTowerCompanionStartBattleNetTask = p1 as JiuRuTowerCompanionStartBattleNetTask;
 		HandleRestartBattleNetTask(jiuRuTowerCompanionStartBattleNetTask.IsNetworkError, jiuRuTowerCompanionStartBattleNetTask.Result);
 	}
 

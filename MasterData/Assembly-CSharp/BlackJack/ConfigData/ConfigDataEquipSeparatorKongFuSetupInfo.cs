@@ -272,7 +272,7 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	public bool HasStarCrystals()
 	{
@@ -292,27 +292,27 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataEquipSeparatorKongFuSetupInfo(ConfigDataEquipSeparatorKongFuSetupInfo _1)
+	public ConfigDataEquipSeparatorKongFuSetupInfo(ConfigDataEquipSeparatorKongFuSetupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupId_ = _1.GroupId_;
-		Level_ = _1.Level_;
-		InnerLevel_ = _1.InnerLevel_.Clone();
-		InnerForcePoint_ = _1.InnerForcePoint_;
-		WeaponLevel_ = _1.WeaponLevel_;
-		WeaponGradeLevel_ = _1.WeaponGradeLevel_;
-		EquipSectionLevel_ = _1.EquipSectionLevel_;
-		SStargazingLevel_ = _1.SStargazingLevel_.Clone();
-		BStargazingLevel_ = _1.BStargazingLevel_.Clone();
-		CurBigStar_ = _1.CurBigStar_;
-		DivineWeaponLevel_ = _1.DivineWeaponLevel_;
-		DivineWeapon_ = _1.DivineWeapon_.Clone();
-		StarCrystal_ = _1.StarCrystal_.Clone();
-		InnerForceRefined_ = _1.InnerForceRefined_;
-		InnerArcaneSkills_ = _1.InnerArcaneSkills_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupId_ = p1.GroupId_;
+		Level_ = p1.Level_;
+		InnerLevel_ = p1.InnerLevel_.Clone();
+		InnerForcePoint_ = p1.InnerForcePoint_;
+		WeaponLevel_ = p1.WeaponLevel_;
+		WeaponGradeLevel_ = p1.WeaponGradeLevel_;
+		EquipSectionLevel_ = p1.EquipSectionLevel_;
+		SStargazingLevel_ = p1.SStargazingLevel_.Clone();
+		BStargazingLevel_ = p1.BStargazingLevel_.Clone();
+		CurBigStar_ = p1.CurBigStar_;
+		DivineWeaponLevel_ = p1.DivineWeaponLevel_;
+		DivineWeapon_ = p1.DivineWeapon_.Clone();
+		StarCrystal_ = p1.StarCrystal_.Clone();
+		InnerForceRefined_ = p1.InnerForceRefined_;
+		InnerArcaneSkills_ = p1.InnerArcaneSkills_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -322,91 +322,91 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataEquipSeparatorKongFuSetupInfo);
+		return Equals(p1 as ConfigDataEquipSeparatorKongFuSetupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataEquipSeparatorKongFuSetupInfo _1)
+	public bool Equals(ConfigDataEquipSeparatorKongFuSetupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (!InnerLevel_.Equals(_1.InnerLevel_))
+		if (!InnerLevel_.Equals(p1.InnerLevel_))
 		{
 			return false;
 		}
-		if (InnerForcePoint != _1.InnerForcePoint)
+		if (InnerForcePoint != p1.InnerForcePoint)
 		{
 			return false;
 		}
-		if (WeaponLevel != _1.WeaponLevel)
+		if (WeaponLevel != p1.WeaponLevel)
 		{
 			return false;
 		}
-		if (WeaponGradeLevel != _1.WeaponGradeLevel)
+		if (WeaponGradeLevel != p1.WeaponGradeLevel)
 		{
 			return false;
 		}
-		if (EquipSectionLevel != _1.EquipSectionLevel)
+		if (EquipSectionLevel != p1.EquipSectionLevel)
 		{
 			return false;
 		}
-		if (!SStargazingLevel_.Equals(_1.SStargazingLevel_))
+		if (!SStargazingLevel_.Equals(p1.SStargazingLevel_))
 		{
 			return false;
 		}
-		if (!BStargazingLevel_.Equals(_1.BStargazingLevel_))
+		if (!BStargazingLevel_.Equals(p1.BStargazingLevel_))
 		{
 			return false;
 		}
-		if (CurBigStar != _1.CurBigStar)
+		if (CurBigStar != p1.CurBigStar)
 		{
 			return false;
 		}
-		if (DivineWeaponLevel != _1.DivineWeaponLevel)
+		if (DivineWeaponLevel != p1.DivineWeaponLevel)
 		{
 			return false;
 		}
-		if (!DivineWeapon_.Equals(_1.DivineWeapon_))
+		if (!DivineWeapon_.Equals(p1.DivineWeapon_))
 		{
 			return false;
 		}
-		if (!StarCrystal_.Equals(_1.StarCrystal_))
+		if (!StarCrystal_.Equals(p1.StarCrystal_))
 		{
 			return false;
 		}
-		if (InnerForceRefined != _1.InnerForceRefined)
+		if (InnerForceRefined != p1.InnerForceRefined)
 		{
 			return false;
 		}
-		if (InnerArcaneSkills != _1.InnerArcaneSkills)
+		if (InnerArcaneSkills != p1.InnerArcaneSkills)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -480,76 +480,76 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
-		InnerLevel_.WriteTo(_1, _repeated_InnerLevel_codec);
+		InnerLevel_.WriteTo(p1, _repeated_InnerLevel_codec);
 		if (InnerForcePoint != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(InnerForcePoint);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(InnerForcePoint);
 		}
 		if (WeaponLevel != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(WeaponLevel);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(WeaponLevel);
 		}
 		if (WeaponGradeLevel != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(WeaponGradeLevel);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(WeaponGradeLevel);
 		}
 		if (EquipSectionLevel != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(EquipSectionLevel);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(EquipSectionLevel);
 		}
-		SStargazingLevel_.WriteTo(_1, _repeated_SStargazingLevel_codec);
-		BStargazingLevel_.WriteTo(_1, _repeated_BStargazingLevel_codec);
+		SStargazingLevel_.WriteTo(p1, _repeated_SStargazingLevel_codec);
+		BStargazingLevel_.WriteTo(p1, _repeated_BStargazingLevel_codec);
 		if (CurBigStar != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(CurBigStar);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(CurBigStar);
 		}
 		if (DivineWeaponLevel != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(DivineWeaponLevel);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(DivineWeaponLevel);
 		}
-		DivineWeapon_.WriteTo(_1, _repeated_DivineWeapon_codec);
-		StarCrystal_.WriteTo(_1, _repeated_StarCrystal_codec);
+		DivineWeapon_.WriteTo(p1, _repeated_DivineWeapon_codec);
+		StarCrystal_.WriteTo(p1, _repeated_StarCrystal_codec);
 		if (InnerForceRefined != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(InnerForceRefined);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(InnerForceRefined);
 		}
 		if (InnerArcaneSkills != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(InnerArcaneSkills);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(InnerArcaneSkills);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -618,28 +618,28 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataEquipSeparatorKongFuSetupInfo _1)
+	public void MergeFrom(ConfigDataEquipSeparatorKongFuSetupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
 		if (InnerLevel_ == CommonFields.DefaultInts)
 		{
 			InnerLevel_ = CommonFields.TempInts;
-			InnerLevel_.Add(_1.InnerLevel_);
+			InnerLevel_.Add(p1.InnerLevel_);
 			if (InnerLevel_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -651,28 +651,28 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			InnerLevel_.Add(_1.InnerLevel_);
+			InnerLevel_.Add(p1.InnerLevel_);
 		}
-		if (_1.InnerForcePoint != 0)
+		if (p1.InnerForcePoint != 0)
 		{
-			InnerForcePoint = _1.InnerForcePoint;
+			InnerForcePoint = p1.InnerForcePoint;
 		}
-		if (_1.WeaponLevel != 0)
+		if (p1.WeaponLevel != 0)
 		{
-			WeaponLevel = _1.WeaponLevel;
+			WeaponLevel = p1.WeaponLevel;
 		}
-		if (_1.WeaponGradeLevel != 0)
+		if (p1.WeaponGradeLevel != 0)
 		{
-			WeaponGradeLevel = _1.WeaponGradeLevel;
+			WeaponGradeLevel = p1.WeaponGradeLevel;
 		}
-		if (_1.EquipSectionLevel != 0)
+		if (p1.EquipSectionLevel != 0)
 		{
-			EquipSectionLevel = _1.EquipSectionLevel;
+			EquipSectionLevel = p1.EquipSectionLevel;
 		}
 		if (SStargazingLevel_ == CommonFields.DefaultInts)
 		{
 			SStargazingLevel_ = CommonFields.TempInts;
-			SStargazingLevel_.Add(_1.SStargazingLevel_);
+			SStargazingLevel_.Add(p1.SStargazingLevel_);
 			if (SStargazingLevel_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -684,12 +684,12 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			SStargazingLevel_.Add(_1.SStargazingLevel_);
+			SStargazingLevel_.Add(p1.SStargazingLevel_);
 		}
 		if (BStargazingLevel_ == CommonFields.DefaultInts)
 		{
 			BStargazingLevel_ = CommonFields.TempInts;
-			BStargazingLevel_.Add(_1.BStargazingLevel_);
+			BStargazingLevel_.Add(p1.BStargazingLevel_);
 			if (BStargazingLevel_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -701,20 +701,20 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			BStargazingLevel_.Add(_1.BStargazingLevel_);
+			BStargazingLevel_.Add(p1.BStargazingLevel_);
 		}
-		if (_1.CurBigStar != 0)
+		if (p1.CurBigStar != 0)
 		{
-			CurBigStar = _1.CurBigStar;
+			CurBigStar = p1.CurBigStar;
 		}
-		if (_1.DivineWeaponLevel != 0)
+		if (p1.DivineWeaponLevel != 0)
 		{
-			DivineWeaponLevel = _1.DivineWeaponLevel;
+			DivineWeaponLevel = p1.DivineWeaponLevel;
 		}
 		if (DivineWeapon_ == CommonFields.DefaultDivineWeaponProcessInfos)
 		{
 			DivineWeapon_ = CommonFields.TempDivineWeaponProcessInfos;
-			DivineWeapon_.Add(_1.DivineWeapon_);
+			DivineWeapon_.Add(p1.DivineWeapon_);
 			if (DivineWeapon_.Count != 0)
 			{
 				CommonFields.TempDivineWeaponProcessInfos = new RepeatedField<DivineWeaponProcessInfo>();
@@ -726,12 +726,12 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			DivineWeapon_.Add(_1.DivineWeapon_);
+			DivineWeapon_.Add(p1.DivineWeapon_);
 		}
 		if (StarCrystal_ == CommonFields.DefaultInts)
 		{
 			StarCrystal_ = CommonFields.TempInts;
-			StarCrystal_.Add(_1.StarCrystal_);
+			StarCrystal_.Add(p1.StarCrystal_);
 			if (StarCrystal_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -743,49 +743,49 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			StarCrystal_.Add(_1.StarCrystal_);
+			StarCrystal_.Add(p1.StarCrystal_);
 		}
-		if (_1.InnerForceRefined != 0)
+		if (p1.InnerForceRefined != 0)
 		{
-			InnerForceRefined = _1.InnerForceRefined;
+			InnerForceRefined = p1.InnerForceRefined;
 		}
-		if (_1.InnerArcaneSkills != 0)
+		if (p1.InnerArcaneSkills != 0)
 		{
-			InnerArcaneSkills = _1.InnerArcaneSkills;
+			InnerArcaneSkills = p1.InnerArcaneSkills;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (InnerLevel_ == CommonFields.DefaultInts)
 				{
 					InnerLevel_ = CommonFields.TempInts;
-					InnerLevel_.AddEntriesFrom(_1, _repeated_InnerLevel_codec);
+					InnerLevel_.AddEntriesFrom(p1, _repeated_InnerLevel_codec);
 					if (InnerLevel_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -797,27 +797,27 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					InnerLevel_.AddEntriesFrom(_1, _repeated_InnerLevel_codec);
+					InnerLevel_.AddEntriesFrom(p1, _repeated_InnerLevel_codec);
 				}
 				break;
 			case 48u:
-				InnerForcePoint = _1.ReadInt32();
+				InnerForcePoint = p1.ReadInt32();
 				break;
 			case 56u:
-				WeaponLevel = _1.ReadInt32();
+				WeaponLevel = p1.ReadInt32();
 				break;
 			case 64u:
-				WeaponGradeLevel = _1.ReadInt32();
+				WeaponGradeLevel = p1.ReadInt32();
 				break;
 			case 72u:
-				EquipSectionLevel = _1.ReadInt32();
+				EquipSectionLevel = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
 				if (SStargazingLevel_ == CommonFields.DefaultInts)
 				{
 					SStargazingLevel_ = CommonFields.TempInts;
-					SStargazingLevel_.AddEntriesFrom(_1, _repeated_SStargazingLevel_codec);
+					SStargazingLevel_.AddEntriesFrom(p1, _repeated_SStargazingLevel_codec);
 					if (SStargazingLevel_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -829,7 +829,7 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					SStargazingLevel_.AddEntriesFrom(_1, _repeated_SStargazingLevel_codec);
+					SStargazingLevel_.AddEntriesFrom(p1, _repeated_SStargazingLevel_codec);
 				}
 				break;
 			case 88u:
@@ -837,7 +837,7 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 				if (BStargazingLevel_ == CommonFields.DefaultInts)
 				{
 					BStargazingLevel_ = CommonFields.TempInts;
-					BStargazingLevel_.AddEntriesFrom(_1, _repeated_BStargazingLevel_codec);
+					BStargazingLevel_.AddEntriesFrom(p1, _repeated_BStargazingLevel_codec);
 					if (BStargazingLevel_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -849,20 +849,20 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					BStargazingLevel_.AddEntriesFrom(_1, _repeated_BStargazingLevel_codec);
+					BStargazingLevel_.AddEntriesFrom(p1, _repeated_BStargazingLevel_codec);
 				}
 				break;
 			case 96u:
-				CurBigStar = _1.ReadInt32();
+				CurBigStar = p1.ReadInt32();
 				break;
 			case 104u:
-				DivineWeaponLevel = _1.ReadInt32();
+				DivineWeaponLevel = p1.ReadInt32();
 				break;
 			case 114u:
 				if (DivineWeapon_ == CommonFields.DefaultDivineWeaponProcessInfos)
 				{
 					DivineWeapon_ = CommonFields.TempDivineWeaponProcessInfos;
-					DivineWeapon_.AddEntriesFrom(_1, _repeated_DivineWeapon_codec);
+					DivineWeapon_.AddEntriesFrom(p1, _repeated_DivineWeapon_codec);
 					if (DivineWeapon_.Count != 0)
 					{
 						CommonFields.TempDivineWeaponProcessInfos = new RepeatedField<DivineWeaponProcessInfo>();
@@ -874,7 +874,7 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					DivineWeapon_.AddEntriesFrom(_1, _repeated_DivineWeapon_codec);
+					DivineWeapon_.AddEntriesFrom(p1, _repeated_DivineWeapon_codec);
 				}
 				break;
 			case 120u:
@@ -882,7 +882,7 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 				if (StarCrystal_ == CommonFields.DefaultInts)
 				{
 					StarCrystal_ = CommonFields.TempInts;
-					StarCrystal_.AddEntriesFrom(_1, _repeated_StarCrystal_codec);
+					StarCrystal_.AddEntriesFrom(p1, _repeated_StarCrystal_codec);
 					if (StarCrystal_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -894,17 +894,17 @@ public sealed class ConfigDataEquipSeparatorKongFuSetupInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					StarCrystal_.AddEntriesFrom(_1, _repeated_StarCrystal_codec);
+					StarCrystal_.AddEntriesFrom(p1, _repeated_StarCrystal_codec);
 				}
 				break;
 			case 128u:
-				InnerForceRefined = _1.ReadInt32();
+				InnerForceRefined = p1.ReadInt32();
 				break;
 			case 136u:
-				InnerArcaneSkills = _1.ReadInt32();
+				InnerArcaneSkills = p1.ReadInt32();
 				break;
 			case 146u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

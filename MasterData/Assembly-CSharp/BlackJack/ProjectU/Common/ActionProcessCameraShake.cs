@@ -10,8 +10,8 @@ public class ActionProcessCameraShake : ActionProcess
 
 	public int m_frequency;
 
-	public ActionProcessCameraShake(int _1)
-		: base(_1)
+	public ActionProcessCameraShake(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_CameraShake;
 	}

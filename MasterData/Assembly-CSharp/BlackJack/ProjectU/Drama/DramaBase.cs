@@ -103,10 +103,10 @@ public class DramaBase
 
 	public string Tag { get; set; }
 
-	public static DramaBase CreateDrama(E_DramaType _1)
+	public static DramaBase CreateDrama(E_DramaType p1)
 	{
 		DramaBase dramaBase = null;
-		return _1 switch
+		return p1 switch
 		{
 			E_DramaType.E_TimeDelay => (DramaBase)new DramaDelayTime(), 
 			E_DramaType.E_TimeScale => new DramaScaleTime(), 
@@ -169,11 +169,11 @@ public class DramaBase
 		BattleObjectPool.BattleObjectPoolHandle battleObjectPoolHandle = Singleton<BattleObjectPool>.Instance.FetchWithHandle<List<T>>();
 		try
 		{
-			List<T>  = battleObjectPoolHandle.m_data as List<T>;
-			Seq.Timeline.FindDramas(ref );
+			List<T> p = battleObjectPoolHandle.m_data as List<T>;
+			Seq.Timeline.FindDramas(ref p);
 			float num = miStartFrame;
 			T val = null;
-			foreach (T item in )
+			foreach (T item in p)
 			{
 				if (!(item.miStartFrame <= num) && (val == null || !(val.miStartFrame < item.miStartFrame)) && (val == null || val.Seq != item.Seq))
 				{
@@ -188,7 +188,7 @@ public class DramaBase
 		}
 	}
 
-	public void Play(E_PlayMode _1 = E_PlayMode.E_ONCE, int _1 = 0)
+	public void Play(E_PlayMode p1 = E_PlayMode.E_ONCE, int p2 = 0)
 	{
 		if (meState != E_State.E_STATE_INIT)
 		{
@@ -199,10 +199,10 @@ public class DramaBase
 			meState = E_State.E_STATE_END;
 			return;
 		}
-		mePlayMode = _1;
+		mePlayMode = p1;
 		if (mePlayMode == E_PlayMode.E_LOOPCOUNT)
 		{
-			miLoopCount = _1;
+			miLoopCount = p2;
 			miCurrentLoopCount = 0;
 		}
 		OnStart();
@@ -220,49 +220,49 @@ public class DramaBase
 		mbCheckEnd = false;
 	}
 
-	public virtual bool TryGet(string _1, ref bool _1)
+	public virtual bool TryGet(string p1, ref bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "mute":
-			_1 = isMute;
+			p2 = isMute;
 			return true;
 		case "loop":
-			_1 = mbKeepLoop;
+			p2 = mbKeepLoop;
 			return true;
 		default:
 			return false;
 		}
 	}
 
-	public virtual bool TryGet(string _1, ref int _1)
+	public virtual bool TryGet(string p1, ref int p2)
 	{
 		return false;
 	}
 
-	public virtual bool TryGet(string _1, ref float _1)
+	public virtual bool TryGet(string p1, ref float p2)
 	{
 		return false;
 	}
 
-	public virtual void Set(string _1, bool _1)
+	public virtual void Set(string p1, bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "mute":
-			isMute = _1;
+			isMute = p2;
 			break;
 		case "loop":
-			mbKeepLoop = _1;
+			mbKeepLoop = p2;
 			break;
 		}
 	}
 
-	public virtual void Set(string _1, int _1)
+	public virtual void Set(string p1, int p2)
 	{
 	}
 
-	public virtual void Set(string _1, float _1)
+	public virtual void Set(string p1, float p2)
 	{
 	}
 
@@ -271,7 +271,7 @@ public class DramaBase
 		return true;
 	}
 
-	public virtual void Tick(float _1)
+	public virtual void Tick(float p1)
 	{
 		switch (meState)
 		{
@@ -280,7 +280,7 @@ public class DramaBase
 			meState = E_State.E_STATE_PLAYING;
 			break;
 		case E_State.E_STATE_PLAYING:
-			OnTick(_1);
+			OnTick(p1);
 			if (!IsEnd())
 			{
 				break;
@@ -316,7 +316,7 @@ public class DramaBase
 		}
 	}
 
-	protected virtual void OnTick(float _1)
+	protected virtual void OnTick(float p1)
 	{
 	}
 
@@ -329,50 +329,50 @@ public class DramaBase
 	{
 	}
 
-	public void SetPlayCounts(int _1)
+	public void SetPlayCounts(int p1)
 	{
-		miLoopCount = _1;
+		miLoopCount = p1;
 	}
 
-	public virtual bool SetDataFromActionProcess(ActionProcess _1)
+	public virtual bool SetDataFromActionProcess(ActionProcess p1)
 	{
 		return true;
 	}
 
-	public static int SortByStartFrame(DramaBase _1, DramaBase _1)
+	public static int SortByStartFrame(DramaBase p1, DramaBase p2)
 	{
-		return _1.miStartFrame.CompareTo(_1.miStartFrame);
+		return p1.miStartFrame.CompareTo(p2.miStartFrame);
 	}
 
-	public bool TryGet<T>(string _1, ref T _1)
+	public bool TryGet<T>(string p1, ref T p2)
 	{
-		if (mDramaCtx.TryGetValue(_1, out var value))
+		if (mDramaCtx.TryGetValue(p1, out var value))
 		{
-			_1 = (T)value;
+			p2 = (T)value;
 			return true;
 		}
 		if (typeof(T).IsEnum)
 		{
-			int _2 = 0;
-			bool flag = TryGet(_1, ref _2);
+			int p3 = 0;
+			bool flag = TryGet(p1, ref p3);
 			if (flag)
 			{
-				_1 = (T)Enum.ToObject(typeof(T), _2);
+				p2 = (T)Enum.ToObject(typeof(T), p3);
 			}
 			return flag;
 		}
 		return false;
 	}
 
-	public void Set<T>(string _1, T _1)
+	public void Set<T>(string p1, T p2)
 	{
-		if (mDramaCtx.ContainsKey(_1))
+		if (mDramaCtx.ContainsKey(p1))
 		{
-			mDramaCtx.set_Item(_1, (object)_1);
+			mDramaCtx.set_Item(p1, (object)p2);
 		}
 		else
 		{
-			mDramaCtx.Add(_1, _1);
+			mDramaCtx.Add(p1, p2);
 		}
 	}
 

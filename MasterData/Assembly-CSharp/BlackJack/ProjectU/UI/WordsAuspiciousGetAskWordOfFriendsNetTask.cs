@@ -24,10 +24,10 @@ public class WordsAuspiciousGetAskWordOfFriendsNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnWordsAuspiciousGetAskWordOfFriends(int _1, List<AskWordInfo> _1)
+	protected void OnWordsAuspiciousGetAskWordOfFriends(int p1, List<AskWordInfo> p2)
 	{
-		Result = _1;
-		m_wordList = _1;
+		Result = p1;
+		m_wordList = p2;
 		OnTransactionComplete();
 	}
 

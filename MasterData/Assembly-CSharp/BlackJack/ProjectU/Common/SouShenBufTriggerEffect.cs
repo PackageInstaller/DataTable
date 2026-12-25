@@ -2,13 +2,13 @@ namespace BlackJack.ProjectU.Common;
 
 public class SouShenBufTriggerEffect : SouShenBufBase
 {
-	public SouShenBufTriggerEffect(int _1, ISouShenBufEnv _1)
-		: base(_1, _1)
+	public SouShenBufTriggerEffect(int p1, ISouShenBufEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected override void _0024VvC(BattleEvent _1)
+	protected override void _0024wwC(BattleEvent p1)
 	{
-		m_env._0024kWC(m_conf.P5, m_owner as BattleSouShenCard);
+		m_env._0024KXC(m_conf.P5, m_owner as BattleSouShenCard);
 	}
 }

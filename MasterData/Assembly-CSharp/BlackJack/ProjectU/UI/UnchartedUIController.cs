@@ -85,17 +85,17 @@ public class UnchartedUIController : UIControllerBase
 		m_entrustBtn.onClick.AddListener(OnEntrustBtnClicked);
 		List<int> pastActivityUnlockItemIdList = OperateActivityUIUtil.GetPastActivityUnlockItemIdList();
 		m_currencyCtrl = GameObjectUtility.AddControllerToGameObject<CommonCurrencyItemsUIController>(m_currencyStateCtrl.gameObject);
-		m_currencyCtrl.Init(Mathf.Max(1, pastActivityUnlockItemIdList.Count), pastActivityUnlockItemIdList, _1: true);
+		m_currencyCtrl.Init(Mathf.Max(1, pastActivityUnlockItemIdList.Count), pastActivityUnlockItemIdList, p3: true);
 		m_currencyCtrl.RegisterItemClick(OnPastActivityCurrencyItemClick);
 		m_currencyStateCtrl.SetToUIStateExtra("Hide");
 	}
 
-	private void InitTabCtrl(GameObject _1, SecretsTopType _1)
+	private void InitTabCtrl(GameObject p1, SecretsTopType p2)
 	{
-		UnchartedTabUIController unchartedTabUIController = GameObjectUtility.AddControllerToGameObject<UnchartedTabUIController>(_1);
-		unchartedTabUIController.SetState(false, true);
+		UnchartedTabUIController unchartedTabUIController = GameObjectUtility.AddControllerToGameObject<UnchartedTabUIController>(p1);
+		unchartedTabUIController.SetState(p1: false, p2: true);
 		unchartedTabUIController.actionOnSelect = OnTabItemSelected;
-		m_tabCtrlMap.Add((int)_1, unchartedTabUIController);
+		m_tabCtrlMap.Add((int)p2, unchartedTabUIController);
 	}
 
 	private void OnReturnBtnClicked()
@@ -130,37 +130,37 @@ public class UnchartedUIController : UIControllerBase
 		}
 	}
 
-	private void OnTabItemSelected(UnchartedTabUIController _1)
+	private void OnTabItemSelected(UnchartedTabUIController p1)
 	{
 		foreach (KeyValuePair<int, UnchartedTabUIController> item in m_tabCtrlMap)
 		{
-			if (item.Value == _1)
+			if (item.Value == p1)
 			{
-				Select((SecretsTopType)item.Key, false, false);
+				Select((SecretsTopType)item.Key, p2: false, p3: false);
 				break;
 			}
 		}
 	}
 
-	private void OnPastActivityCurrencyItemClick(int _1, ItemType _1)
+	private void OnPastActivityCurrencyItemClick(int p1, ItemType p2)
 	{
 		if (actionOnPastActivityCurrencyItemClick != null)
 		{
-			actionOnPastActivityCurrencyItemClick(_1, _1);
+			actionOnPastActivityCurrencyItemClick(p1, p2);
 		}
 	}
 
-	private void SetTabState(SecretsTopType _1, bool _1)
+	private void SetTabState(SecretsTopType p1, bool p2)
 	{
-		if (m_tabCtrlMap.TryGetValue((int)_1, out var value))
+		if (m_tabCtrlMap.TryGetValue((int)p1, out var value))
 		{
-			value.SetState(_1);
+			value.SetState(p2);
 		}
-		if (_1 == SecretsTopType.SecretsTopType_Past)
+		if (p1 == SecretsTopType.SecretsTopType_Past)
 		{
-			if (_1)
+			if (p2)
 			{
-				m_currencyCtrl.RefreshItems(OperateActivityUIUtil.GetPastActivityUnlockItemIdList(), true, false);
+				m_currencyCtrl.RefreshItems(OperateActivityUIUtil.GetPastActivityUnlockItemIdList(), p2: true, p3: false);
 				m_currencyStateCtrl.SetToUIStateExtra("Show");
 			}
 			else
@@ -170,21 +170,21 @@ public class UnchartedUIController : UIControllerBase
 		}
 	}
 
-	public void Select(SecretsTopType _1, bool _1, bool _1)
+	public void Select(SecretsTopType p1, bool p2, bool p3)
 	{
-		if (_1 || m_curSelectedType != _1)
+		if (p2 || m_curSelectedType != p1)
 		{
-			SetTabState(m_curSelectedType, _1: false);
-			m_curSelectedType = _1;
-			SetTabState(m_curSelectedType, _1: true);
+			SetTabState(m_curSelectedType, p2: false);
+			m_curSelectedType = p1;
+			SetTabState(m_curSelectedType, p2: true);
 			if (actionOnTabSelected != null)
 			{
-				actionOnTabSelected(m_curSelectedType, _1);
+				actionOnTabSelected(m_curSelectedType, p3);
 			}
 		}
 	}
 
-	public void RefreshTabs(bool _1)
+	public void RefreshTabs(bool p1)
 	{
 		bool flag = false;
 		int num = 0;
@@ -193,18 +193,18 @@ public class UnchartedUIController : UIControllerBase
 			if (funcOnCheckTopActive((SecretsTopType)item.Key))
 			{
 				num++;
-				item.Value.SetActiveSafely(_1: true);
+				item.Value.SetActiveSafely(p2: true);
 				continue;
 			}
 			if (item.Key == (int)m_curSelectedType)
 			{
 				flag = true;
 			}
-			item.Value.SetActiveSafely(_1: false);
+			item.Value.SetActiveSafely(p2: false);
 		}
 		if (flag)
 		{
-			Select(SecretsTopType.SecretsTopType_Daily, _1: false, _1);
+			Select(SecretsTopType.SecretsTopType_Daily, p2: false, p1);
 		}
 		m_toggleGroupRoot.SetActiveSafely(num > 1);
 		bool oldWorldClassicOpen = OldWorldClassicUtil.OldWorldClassicOpen;
@@ -217,8 +217,8 @@ public class UnchartedUIController : UIControllerBase
 		m_entrustBtnRedMark.SetActiveSafely(UnchartedUIUtility.NeedShowEntrustRedMark());
 		foreach (KeyValuePair<int, UnchartedTabUIController> item in m_tabCtrlMap)
 		{
-			bool flag = funcOnCheckTopRedMark != null && funcOnCheckTopRedMark((SecretsTopType)item.Key);
-			item.Value.UpdateRedMark(flag);
+			bool p = funcOnCheckTopRedMark != null && funcOnCheckTopRedMark((SecretsTopType)item.Key);
+			item.Value.UpdateRedMark(p);
 		}
 	}
 

@@ -146,17 +146,17 @@ public sealed class ProCharCommentEntry : IMessage<ProCharCommentEntry>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ProCharCommentEntry(ProCharCommentEntry _1)
+	public ProCharCommentEntry(ProCharCommentEntry p1)
 		: this()
 	{
-		InstanceId_ = _1.InstanceId_;
-		Content_ = _1.Content_;
-		UserId_ = _1.UserId_;
-		Name_ = _1.Name_;
-		Level_ = _1.Level_;
-		LikeNums_ = _1.LikeNums_;
-		CommentTime_ = _1.CommentTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceId_ = p1.InstanceId_;
+		Content_ = p1.Content_;
+		UserId_ = p1.UserId_;
+		Name_ = p1.Name_;
+		Level_ = p1.Level_;
+		LikeNums_ = p1.LikeNums_;
+		CommentTime_ = p1.CommentTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ProCharCommentEntry : IMessage<ProCharCommentEntry>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCharCommentEntry);
+		return Equals(p1 as ProCharCommentEntry);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCharCommentEntry _1)
+	public bool Equals(ProCharCommentEntry p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (Content != _1.Content)
+		if (Content != p1.Content)
 		{
 			return false;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (LikeNums != _1.LikeNums)
+		if (LikeNums != p1.LikeNums)
 		{
 			return false;
 		}
-		if (CommentTime != _1.CommentTime)
+		if (CommentTime != p1.CommentTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ProCharCommentEntry : IMessage<ProCharCommentEntry>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(InstanceId);
 		}
 		if (Content.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(Content);
+			p1.WriteRawTag(18);
+			p1.WriteString(Content);
 		}
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(26);
+			p1.WriteString(UserId);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Name);
+			p1.WriteRawTag(34);
+			p1.WriteString(Name);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Level);
 		}
 		if (LikeNums != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(LikeNums);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(LikeNums);
 		}
 		if (CommentTime != 0L)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt64(CommentTime);
+			p1.WriteRawTag(56);
+			p1.WriteInt64(CommentTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,73 +342,73 @@ public sealed class ProCharCommentEntry : IMessage<ProCharCommentEntry>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCharCommentEntry _1)
+	public void MergeFrom(ProCharCommentEntry p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.InstanceId != 0L)
+			if (p1.InstanceId != 0L)
 			{
-				InstanceId = _1.InstanceId;
+				InstanceId = p1.InstanceId;
 			}
-			if (_1.Content.Length != 0)
+			if (p1.Content.Length != 0)
 			{
-				Content = _1.Content;
+				Content = p1.Content;
 			}
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.LikeNums != 0)
+			if (p1.LikeNums != 0)
 			{
-				LikeNums = _1.LikeNums;
+				LikeNums = p1.LikeNums;
 			}
-			if (_1.CommentTime != 0L)
+			if (p1.CommentTime != 0L)
 			{
-				CommentTime = _1.CommentTime;
+				CommentTime = p1.CommentTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			case 18u:
-				Content = _1.ReadString();
+				Content = p1.ReadString();
 				break;
 			case 26u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 34u:
-				Name = _1.ReadString();
+				Name = p1.ReadString();
 				break;
 			case 40u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 48u:
-				LikeNums = _1.ReadInt32();
+				LikeNums = p1.ReadInt32();
 				break;
 			case 56u:
-				CommentTime = _1.ReadInt64();
+				CommentTime = p1.ReadInt64();
 				break;
 			}
 		}

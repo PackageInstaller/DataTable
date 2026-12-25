@@ -32,15 +32,15 @@ public class EightDiagramRewardListUITask : UITask
 		}
 	};
 
-	public EightDiagramRewardListUITask(string _1)
+	public EightDiagramRewardListUITask(string p1)
 		: base("EightDiagramRewardListUITask")
 	{
 	}
 
-	public static EightDiagramRewardListUITask StartUITask(UIIntent _1 = null, Action _1 = null, Action<bool> _1 = null)
+	public static EightDiagramRewardListUITask StartUITask(UIIntent p1 = null, Action p2 = null, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "EightDiagramRewardListUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is EightDiagramRewardListUITask result))
+		UIIntentReturnable p4 = new UIIntentReturnable(p1, "EightDiagramRewardListUITask");
+		if (!(UIManager.Instance.StartUITask(p4, p2: true) is EightDiagramRewardListUITask result))
 		{
 			Debug.LogError("start EightDiagramRewardListUITask failure");
 			return null;
@@ -48,10 +48,10 @@ public class EightDiagramRewardListUITask : UITask
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -60,11 +60,11 @@ public class EightDiagramRewardListUITask : UITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -101,9 +101,9 @@ public class EightDiagramRewardListUITask : UITask
 		m_mainUICtrl.UpdateView();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterEvent()
@@ -124,9 +124,9 @@ public class EightDiagramRewardListUITask : UITask
 		}
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BattleFaBaoEquipUITask(string _1) : UITask(_1)
+public class BattleFaBaoEquipUITask(string p1) : UITask(p1)
 {
 	private BattleFaBaoEquipUIController m_mainCtrl;
 
@@ -39,8 +39,8 @@ public class BattleFaBaoEquipUITask(string _1) : UITask(_1)
 
 	public static BattleFaBaoEquipUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BattleFaBaoEquipUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is BattleFaBaoEquipUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(BattleFaBaoEquipUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is BattleFaBaoEquipUITask result))
 		{
 			Debug.LogError("start BattleFaBaoEquipUITask error! ");
 			return null;
@@ -50,7 +50,7 @@ public class BattleFaBaoEquipUITask(string _1) : UITask(_1)
 
 	public static void StopUITask()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(BattleFaBaoEquipUITask).Name, _1: false) is BattleFaBaoEquipUITask battleFaBaoEquipUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(BattleFaBaoEquipUITask).Name, p2: false) is BattleFaBaoEquipUITask battleFaBaoEquipUITask)
 		{
 			if (!battleFaBaoEquipUITask.m_isOpeningUI)
 			{
@@ -103,61 +103,61 @@ public class BattleFaBaoEquipUITask(string _1) : UITask(_1)
 		m_mainCtrl.ShowAndUpdateInfo();
 	}
 
-	private void FaBaoCarrySlotEquipSuccess(int _1, int _1, bool _1)
+	private void FaBaoCarrySlotEquipSuccess(int p1, int p2, bool p3)
 	{
 		m_mainCtrl.UpdateInfo();
-		if (_1)
+		if (p3)
 		{
-			if (!m_playerContext.RemoveFaBaoActorInFormation(BattleStaticVar.hostTeamControllerId, _1, out var _2))
+			if (!m_playerContext.RemoveFaBaoActorInFormation(BattleStaticVar.hostTeamControllerId, p1, out var p4))
 			{
-				Debug.Log("RemoveFaBaoActorInFormation failed errorCode: " + _2);
-				TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+				Debug.Log("RemoveFaBaoActorInFormation failed errorCode: " + p4);
+				TipWindowUITask.ShowTipWindow(p4, TipWindowUITask.TipType.Normal);
 			}
 			return;
 		}
-		IFaBaoActor faBaoActor = m_playerContext.GamePlayer._0024WsD(_1);
-		if (faBaoActor != null && !m_playerContext.SetFaBaoActorInFormation(BattleStaticVar.hostTeamControllerId, faBaoActor._0024Zpd(), _1, out var _3))
+		IFaBaoActor faBaoActor = m_playerContext.GamePlayer._0024YtD(p1);
+		if (faBaoActor != null && !m_playerContext.SetFaBaoActorInFormation(BattleStaticVar.hostTeamControllerId, faBaoActor._0024BQd(), p2, out var p5))
 		{
-			Debug.Log("SetFaBaoActorInFormation failed errorCode: " + _3);
-			TipWindowUITask.ShowTipWindow(_3, TipWindowUITask.TipType.Normal);
+			Debug.Log("SetFaBaoActorInFormation failed errorCode: " + p5);
+			TipWindowUITask.ShowTipWindow(p5, TipWindowUITask.TipType.Normal);
 		}
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		m_mainCtrl.HidePanel(StopUITask);
 	}
 
-	private void OnExplainButtonClick(UIControllerBase _1)
+	private void OnExplainButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_FaBaoEquipPanel);
 	}
 
-	private void EventOnEquipFaBaoButtonClick(IFaBaoActor _1)
+	private void EventOnEquipFaBaoButtonClick(IFaBaoActor p1)
 	{
 		if (!BattleFaBaoHelper.IsHaveEmptyFaBaoSlot())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_FaBaoInstallFull);
 			return;
 		}
-		int num = _1._0024RNC();
+		int p2 = p1._0024qOC();
 		int bestSlotId4FaBao = BattleFaBaoHelper.GetBestSlotId4FaBao();
-		SendFaBaoCarrySlotEquipReq(num, bestSlotId4FaBao, _1: false);
+		SendFaBaoCarrySlotEquipReq(p2, bestSlotId4FaBao, p3: false);
 	}
 
-	private void EventOnUnloadFaBaoButtonClick(IFaBaoActor _1)
+	private void EventOnUnloadFaBaoButtonClick(IFaBaoActor p1)
 	{
-		if (BattleFaBaoHelper.IsFaBaoEquipped(_1))
+		if (BattleFaBaoHelper.IsFaBaoEquipped(p1))
 		{
-			int num = _1._0024RNC();
-			int faBaoEquipSlotId = BattleFaBaoHelper.GetFaBaoEquipSlotId(_1);
-			SendFaBaoCarrySlotEquipReq(num, faBaoEquipSlotId, _1: true);
+			int p2 = p1._0024qOC();
+			int faBaoEquipSlotId = BattleFaBaoHelper.GetFaBaoEquipSlotId(p1);
+			SendFaBaoCarrySlotEquipReq(p2, faBaoEquipSlotId, p3: true);
 		}
 	}
 
-	private void SendFaBaoCarrySlotEquipReq(int _1, int _1, bool _1)
+	private void SendFaBaoCarrySlotEquipReq(int p1, int p2, bool p3)
 	{
-		FaBaoCarrySlotEquipNetTask faBaoCarrySlotEquipNetTask = new FaBaoCarrySlotEquipNetTask(_1, _1, _1);
+		FaBaoCarrySlotEquipNetTask faBaoCarrySlotEquipNetTask = new FaBaoCarrySlotEquipNetTask(p1, p2, p3);
 		faBaoCarrySlotEquipNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is FaBaoCarrySlotEquipNetTask faBaoCarrySlotEquipNetTask2))

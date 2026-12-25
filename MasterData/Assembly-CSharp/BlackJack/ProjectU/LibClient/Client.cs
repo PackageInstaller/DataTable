@@ -41,16 +41,16 @@ public class Client : IClient
 
 	private List<string> m_logList = new List<string>();
 
-	public Client(IClientEventHandler _1, Func<Stream, Type, int, object> _1 = null)
+	public Client(IClientEventHandler p1, Func<Stream, Type, int, object> p2 = null)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new Exception("Client::Client, called failed, handler is null");
 		}
-		m_clientEventHandler = _1;
+		m_clientEventHandler = p1;
 		m_protoProvider = new LibClientProtoProvider();
-		m_messageDeserializeAction = _1;
-		m_connect = new Connection(m_protoProvider, _1);
+		m_messageDeserializeAction = p2;
+		m_connect = new Connection(m_protoProvider, p2);
 		RegConnectionLogEvent(LogString);
 	}
 
@@ -60,67 +60,67 @@ public class Client : IClient
 		m_csm.SetStateWithoutCheck(0);
 	}
 
-	public void BlockProcessMsg(bool _1)
+	public void BlockProcessMsg(bool p1)
 	{
-		m_isBlockProcessMsg = _1;
+		m_isBlockProcessMsg = p1;
 	}
 
-	public bool LoginByAuthToken(string _1, int _1, string _1, string _1, string _1, string _1 = "", int _1 = 0, int _1 = 0, string _1 = "")
+	public bool LoginByAuthToken(string p1, int p2, string p3, string p4, string p5, string p6 = "", int p7 = 0, int p8 = 0, string p9 = "")
 	{
 		if (m_connect.State != ConnectionState.None && m_connect.State != ConnectionState.Closed)
 		{
 			return false;
 		}
-		if (m_csm.SetStateCheck(1, 1, _1: true) == -1)
+		if (m_csm.SetStateCheck(1, 1, p3: true) == -1)
 		{
 			return false;
 		}
-		if (!m_connect.Initialize(_1, _1, _1))
+		if (!m_connect.Initialize(p1, p2, p9))
 		{
 			return false;
 		}
-		m_authToken = _1;
-		m_clientVersion = _1;
-		m_clientDeviceId = _1;
-		m_localization = _1;
-		m_loginChannelId = _1;
-		m_bornChannelId = _1;
-		m_connectedAddress = _1;
+		m_authToken = p3;
+		m_clientVersion = p4;
+		m_clientDeviceId = p5;
+		m_localization = p6;
+		m_loginChannelId = p7;
+		m_bornChannelId = p8;
+		m_connectedAddress = p1;
 		m_csm.SetStateCheck(1);
 		return true;
 	}
 
-	public bool LoginBySessionToken(string _1, string _1, string _1, int _1, int _1, string _1)
+	public bool LoginBySessionToken(string p1, string p2, string p3, int p4, int p5, string p6)
 	{
 		if (m_connect.State != ConnectionState.None && m_connect.State != ConnectionState.Closed)
 		{
 			Close();
 			m_connect = new Connection(m_protoProvider, m_messageDeserializeAction);
 		}
-		if (m_csm.SetStateCheck(8, 4, _1: true) == -1)
+		if (m_csm.SetStateCheck(8, 4, p3: true) == -1)
 		{
-			UnityEngine.Debug.LogErrorFormat("Client::LoginBySessionToken SetStateCheck failed, {0}", _1);
+			UnityEngine.Debug.LogErrorFormat("Client::LoginBySessionToken SetStateCheck failed, {0}", p1);
 			return false;
 		}
-		SessionToken sessionObject = SessionToken.GetSessionObject(_1);
-		if (_1 == null)
+		SessionToken sessionObject = SessionToken.GetSessionObject(p1);
+		if (p1 == null)
 		{
 			UnityEngine.Debug.LogError("Client::LoginBySessionToken GetSessionObject failed, sessionToken is null");
 			return false;
 		}
 		if (!m_connect.Initialize(sessionObject.ServerAddress, sessionObject.ServerPort, sessionObject.ServerDomain))
 		{
-			UnityEngine.Debug.LogErrorFormat("Client::LoginBySessionToken call _connect.Initialize failed, {0}", _1);
+			UnityEngine.Debug.LogErrorFormat("Client::LoginBySessionToken call _connect.Initialize failed, {0}", p1);
 			return false;
 		}
-		m_sessionToken = _1;
-		m_clientVersion = _1;
-		m_localization = _1;
-		m_loginChannelId = _1;
-		m_bornChannelId = _1;
-		m_ecId = _1;
+		m_sessionToken = p1;
+		m_clientVersion = p2;
+		m_localization = p3;
+		m_loginChannelId = p4;
+		m_bornChannelId = p5;
+		m_ecId = p6;
 		m_connectedAddress = sessionObject.ServerAddress;
-		UnityEngine.Debug.LogFormat("Client::LoginBySessionToken sessionToken = {0} loginChannelId = {1} bornChannelId = {2} connectIp = {3} connectPort = {4} serverDomain = {5}", _1, _1, _1, sessionObject.ServerAddress, sessionObject.ServerPort, sessionObject.ServerDomain);
+		UnityEngine.Debug.LogFormat("Client::LoginBySessionToken sessionToken = {0} loginChannelId = {1} bornChannelId = {2} connectIp = {3} connectPort = {4} serverDomain = {5}", p1, p4, p5, sessionObject.ServerAddress, sessionObject.ServerPort, sessionObject.ServerDomain);
 		m_csm.SetStateCheck(8);
 		return true;
 	}
@@ -145,7 +145,7 @@ public class Client : IClient
 		m_csm.SetStateWithoutCheck(100);
 	}
 
-	public bool SendMessage(object _1)
+	public bool SendMessage(object p1)
 	{
 		if (m_csm.State != 6)
 		{
@@ -157,7 +157,7 @@ public class Client : IClient
 			m_clientEventHandler.OnError(9004, "Client::SendMessage state not equal to established");
 			return false;
 		}
-		m_connect.SendMessage(_1);
+		m_connect.SendMessage(p1);
 		return true;
 	}
 
@@ -197,15 +197,15 @@ public class Client : IClient
 		switch (m_csm.State)
 		{
 		case 1:
-			ProcessMessages((int num, object obj) =>
+			ProcessMessages((int p1, object p2) =>
 			{
-				switch (num)
+				switch (p1)
 				{
 				case 9001:
 				{
 					m_csm.SetStateCheck(2);
 					m_clientEventHandler.OnConnected();
-					LoginByAuthTokenReq loginByAuthTokenReq = new LoginByAuthTokenReq
+					LoginByAuthTokenReq p3 = new LoginByAuthTokenReq
 					{
 						AuthToken = m_authToken,
 						ClientVersion = m_clientVersion,
@@ -213,7 +213,7 @@ public class Client : IClient
 						CurrChannelId = m_loginChannelId,
 						BornChannelId = m_bornChannelId
 					};
-					m_connect.SendMessage(loginByAuthTokenReq);
+					m_connect.SendMessage(p3);
 					return true;
 				}
 				case 9002:
@@ -227,13 +227,13 @@ public class Client : IClient
 			});
 			break;
 		case 2:
-			ProcessMessages((int num, object obj) =>
+			ProcessMessages((int p1, object p2) =>
 			{
-				switch (num)
+				switch (p1)
 				{
 				case 1:
 				{
-					LoginByAuthTokenAck loginByAuthTokenAck = (LoginByAuthTokenAck)obj;
+					LoginByAuthTokenAck loginByAuthTokenAck = (LoginByAuthTokenAck)p2;
 					if (loginByAuthTokenAck.Result != 0)
 					{
 						m_csm.SetStateCheck(7);
@@ -261,7 +261,7 @@ public class Client : IClient
 			});
 			break;
 		case 3:
-			ProcessMessages((int num, object obj) => (uint)(num - 9001) > 4u);
+			ProcessMessages((int p1, object p2) => (uint)(p1 - 9001) > 4u);
 			break;
 		}
 	}
@@ -271,15 +271,15 @@ public class Client : IClient
 		switch (m_csm.State)
 		{
 		case 4:
-			ProcessMessages((int num, object obj) =>
+			ProcessMessages((int p1, object p2) =>
 			{
-				switch (num)
+				switch (p1)
 				{
 				case 9001:
 				{
 					m_csm.SetStateCheck(2);
 					m_clientEventHandler.OnConnected();
-					LoginBySessionTokenReq loginBySessionTokenReq = new LoginBySessionTokenReq
+					LoginBySessionTokenReq p3 = new LoginBySessionTokenReq
 					{
 						SessionToken = m_sessionToken,
 						ClientVersion = m_clientVersion,
@@ -287,7 +287,7 @@ public class Client : IClient
 						BornChannelId = m_bornChannelId,
 						ECID = m_ecId
 					};
-					m_connect.SendMessage(loginBySessionTokenReq);
+					m_connect.SendMessage(p3);
 					return true;
 				}
 				case 9002:
@@ -301,13 +301,13 @@ public class Client : IClient
 			});
 			break;
 		case 5:
-			ProcessMessages((int num, object obj) =>
+			ProcessMessages((int p1, object p2) =>
 			{
-				switch (num)
+				switch (p1)
 				{
 				case 3:
 				{
-					LoginBySessionTokenAck loginBySessionTokenAck = (LoginBySessionTokenAck)obj;
+					LoginBySessionTokenAck loginBySessionTokenAck = (LoginBySessionTokenAck)p2;
 					if (loginBySessionTokenAck.Result != 0)
 					{
 						m_csm.SetStateCheck(10);
@@ -348,12 +348,12 @@ public class Client : IClient
 		ProcessMessages();
 	}
 
-	private void DebugWarning(string _1, string _1, string _1)
+	private void DebugWarning(string p1, string p2, string p3)
 	{
-		Debug.WriteLine($"Client::{_1.ToString()}, {_1.GetType().ToString()} {_1.ToString()}");
+		Debug.WriteLine($"Client::{p1.ToString()}, {p2.GetType().ToString()} {p3.ToString()}");
 	}
 
-	private void ProcessMessages(MessageProc _1 = null)
+	private void ProcessMessages(MessageProc p1 = null)
 	{
 		while (!m_isBlockProcessMsg)
 		{
@@ -377,7 +377,7 @@ public class Client : IClient
 			}
 			int key = messagePair.Key;
 			int state = m_csm.State;
-			if (_1 != null && _1(key, messagePair.Value))
+			if (p1 != null && p1(key, messagePair.Value))
 			{
 				if (state != m_csm.State)
 				{
@@ -437,14 +437,14 @@ public class Client : IClient
 		return m_connect.GetEndpoint();
 	}
 
-	public void RegConnectionLogEvent(Action<string> _1)
+	public void RegConnectionLogEvent(Action<string> p1)
 	{
-		m_connect.EventOnLogPrint += _1;
+		m_connect.EventOnLogPrint += p1;
 	}
 
-	private void LogString(string _1)
+	private void LogString(string p1)
 	{
-		m_logList.Add(_1);
+		m_logList.Add(p1);
 	}
 
 	public string GetIp()

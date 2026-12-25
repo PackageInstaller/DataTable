@@ -30,19 +30,19 @@ public static class FlopGameUtils
 		return ConfigDataLoader.Instance.GetAllTearlessGateGameInfo().FirstOrDefault().ID;
 	}
 
-	public static void StartEventNetTask(TearlessGateGridInfo _1, int _1, Action<Grid2D, TearlessGateGridType, int, List<TearlessGateResultInfo>, int> _1)
+	public static void StartEventNetTask(TearlessGateGridInfo p1, int p2, Action<Grid2D, TearlessGateGridType, int, List<TearlessGateResultInfo>, int> p3)
 	{
-		int evId = _1.EventId;
-		TearlessGateGridType gridType = _1.GridType;
-		TearlessGateCompleteEventNetTask tearlessGateCompleteEventNetTask = new TearlessGateCompleteEventNetTask(_1.Pos, _1.EventId, _1);
+		int evId = p1.EventId;
+		TearlessGateGridType gridType = p1.GridType;
+		TearlessGateCompleteEventNetTask tearlessGateCompleteEventNetTask = new TearlessGateCompleteEventNetTask(p1.Pos, p1.EventId, p2);
 		tearlessGateCompleteEventNetTask.EventOnStop += (Task task) =>
 		{
 			TearlessGateCompleteEventNetTask tearlessGateCompleteEventNetTask2 = task as TearlessGateCompleteEventNetTask;
 			if (tearlessGateCompleteEventNetTask2.Result == 0)
 			{
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1(tearlessGateCompleteEventNetTask2.m_pos, gridType, tearlessGateCompleteEventNetTask2.m_eventId, tearlessGateCompleteEventNetTask2.m_resultInfos, _1);
+					p3(tearlessGateCompleteEventNetTask2.m_pos, gridType, tearlessGateCompleteEventNetTask2.m_eventId, tearlessGateCompleteEventNetTask2.m_resultInfos, p2);
 				}
 			}
 			else
@@ -53,30 +53,30 @@ public static class FlopGameUtils
 		tearlessGateCompleteEventNetTask.Start();
 	}
 
-	public static int GetSignRestraint(BagItem _1, ActorSign _1)
+	public static int GetSignRestraint(BagItem p1, ActorSign p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 0;
 		}
-		return GetSignRestraint(ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1.m_itemId)?.Sign ?? ActorSign.ActorSign_None, _1);
+		return GetSignRestraint(ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1.m_itemId)?.Sign ?? ActorSign.ActorSign_None, p2);
 	}
 
-	public static int GetSignRestraint(ActorSign _1, ActorSign _1)
+	public static int GetSignRestraint(ActorSign p1, ActorSign p2)
 	{
-		_1 = ((_1 != ActorSign.ActorSign_Unknow) ? _1 : ActorSign.ActorSign_None);
-		return ActorSignMultHelper.GetActorSignRestraint(_1, _1);
+		p1 = ((p1 != ActorSign.ActorSign_Unknow) ? p1 : ActorSign.ActorSign_None);
+		return ActorSignMultHelper.GetActorSignRestraint(p1, p2);
 	}
 
-	public static void ShowEventCode(int _1, int _1)
+	public static void ShowEventCode(int p1, int p2)
 	{
-		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1);
+		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1);
 		string text = ((configDataTearlessGateEventInfo != null) ? configDataTearlessGateEventInfo.CondTip : string.Empty);
 		if (string.IsNullOrEmpty(text))
 		{
-			if (_1 != 0)
+			if (p2 != 0)
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_1);
+				CommonUtility.ShowErrorCodeStringInfo(p2);
 			}
 		}
 		else
@@ -85,9 +85,9 @@ public static class FlopGameUtils
 		}
 	}
 
-	public static void ResetTween(GameObject _1)
+	public static void ResetTween(GameObject p1)
 	{
-		TweenCGAlpha component = _1.GetComponent<TweenCGAlpha>();
+		TweenCGAlpha component = p1.GetComponent<TweenCGAlpha>();
 		if ((bool)component)
 		{
 			component.ResetToBeginning();
@@ -95,32 +95,32 @@ public static class FlopGameUtils
 		}
 	}
 
-	public static bool CanCreateActor(TearlessGateGridInfo _1)
+	public static bool CanCreateActor(TearlessGateGridInfo p1)
 	{
-		if (_1.EventId <= 0 || _1.GridState == TearlessGateGridState.Init || _1.GridState == TearlessGateGridState.Complete)
+		if (p1.EventId <= 0 || p1.GridState == TearlessGateGridState.Init || p1.GridState == TearlessGateGridState.Complete)
 		{
 			return false;
 		}
-		if (_1.GridType == TearlessGateGridType.Destination)
+		if (p1.GridType == TearlessGateGridType.Destination)
 		{
 			return false;
 		}
-		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1.EventId);
+		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1.EventId);
 		if (configDataTearlessGateEventInfo == null)
 		{
-			Debug.LogError("in ShowActors,  Info conf is null, eventId is" + _1.EventId);
+			Debug.LogError("in ShowActors,  Info conf is null, eventId is" + p1.EventId);
 			return false;
 		}
-		if (string.IsNullOrEmpty(configDataTearlessGateEventInfo.EventIcon) && _1.GridType != TearlessGateGridType.Battle)
+		if (string.IsNullOrEmpty(configDataTearlessGateEventInfo.EventIcon) && p1.GridType != TearlessGateGridType.Battle)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static string GetRandomIconBg(Grid2D _1)
+	public static string GetRandomIconBg(Grid2D p1)
 	{
-		switch (_1._0024yEb() % 4)
+		switch (p1._0024eFb() % 4)
 		{
 		case 0:
 			return "Assets/GameProject/RuntimeAssets/UI/UIImage/DoorWithoutTears_ABS/Wulei_06.png@Wulei_06";
@@ -132,117 +132,117 @@ public static class FlopGameUtils
 		}
 	}
 
-	public static string GetRandomIconBg2(Grid2D _1)
+	public static string GetRandomIconBg2(Grid2D p1)
 	{
-		if (_1._0024yEb() % 2 == 1)
+		if (p1._0024eFb() % 2 == 1)
 		{
 			return "Assets/GameProject/RuntimeAssets/UI/UIImage/DoorWithoutTears_ABS/Luanshi_01.png@Luanshi_01";
 		}
 		return "Assets/GameProject/RuntimeAssets/UI/UIImage/DoorWithoutTears_ABS/Luanshi_02.png@Luanshi_02";
 	}
 
-	public static bool CheckFlopOpen(bool _1)
+	public static bool CheckFlopOpen(bool p1)
 	{
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_TearlessGate, _1))
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_TearlessGate, p1))
 		{
-			return !UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_TearlessGate, _1);
+			return !UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_TearlessGate, p1);
 		}
 		return false;
 	}
 
-	public static bool CanStart(int _1, List<int> _1)
+	public static bool CanStart(int p1, List<int> p2)
 	{
-		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024pCD();
+		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024rDD();
 		if (tearlessGateGameInfo == null)
 		{
-			GameStaticVar.gamePlayer._0024ace(_1, new List<int>(), out var _);
+			GameStaticVar.gamePlayer._0024cde(p1, new List<int>(), out var _);
 			return false;
 		}
-		return tearlessGateGameInfo.GameConfId == _1;
+		return tearlessGateGameInfo.GameConfId == p1;
 	}
 
-	public static void GetItemBuff(int _1, List<ConfigDataTearlessGateBufInfo> _1)
+	public static void GetItemBuff(int p1, List<ConfigDataTearlessGateBufInfo> p2)
 	{
-		_1.Clear();
-		foreach (int showEffectBuf in ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1).ShowEffectBufs)
+		p2.Clear();
+		foreach (int showEffectBuf in ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1).ShowEffectBufs)
 		{
-			if (GameStaticVar.gamePlayer._0024ddD(showEffectBuf) != null)
+			if (GameStaticVar.gamePlayer._0024feD(showEffectBuf) != null)
 			{
 				ConfigDataTearlessGateBufInfo configDataTearlessGateBufInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateBufInfo(showEffectBuf);
-				_1.Add(configDataTearlessGateBufInfo);
+				p2.Add(configDataTearlessGateBufInfo);
 			}
 		}
 	}
 
-	public static string GetArtifactDesc(int _1)
+	public static string GetArtifactDesc(int p1)
 	{
 		string empty = string.Empty;
-		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1);
+		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1);
 		if (configDataTearlessGateItemInfo == null)
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 			if (configDataItemInfo == null)
 			{
 				return string.Empty;
 			}
-			return ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey);
+			return ConfigDataUtils._0024Shb(configDataItemInfo.ItemDescStrKey);
 		}
-		empty = ConfigDataUtils._0024MGb(configDataTearlessGateItemInfo.DescStrKey);
+		empty = ConfigDataUtils._0024Shb(configDataTearlessGateItemInfo.DescStrKey);
 		if (empty.Contains("#damage1#"))
 		{
-			empty = empty.Replace("#damage1#", GameStaticVar.gamePlayer._0024xCD(_1).ToString());
+			empty = empty.Replace("#damage1#", GameStaticVar.gamePlayer._0024zDD(p1).ToString());
 		}
 		if (empty.Contains("#damage2#"))
 		{
-			empty = empty.Replace("#damage2#", GameStaticVar.gamePlayer._0024xCD(_1, 1).ToString());
+			empty = empty.Replace("#damage2#", GameStaticVar.gamePlayer._0024zDD(p1, 1).ToString());
 		}
 		if (empty.Contains("#count#"))
 		{
-			empty = empty.Replace("#count#", GameStaticVar.gamePlayer._0024XCD(_1).ToString());
+			empty = empty.Replace("#count#", GameStaticVar.gamePlayer._0024ZDD(p1).ToString());
 		}
 		return empty;
 	}
 
-	public static string GetFaBaoDesc(int _1)
+	public static string GetFaBaoDesc(int p1)
 	{
 		string empty = string.Empty;
-		int num = GameStaticVar.gamePlayer._0024kce(_1);
-		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(num);
+		int p2 = GameStaticVar.gamePlayer._0024mde(p1);
+		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p2);
 		if (configDataTearlessGateItemInfo == null)
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
 			if (configDataItemInfo == null)
 			{
 				return string.Empty;
 			}
-			return ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey);
+			return ConfigDataUtils._0024Shb(configDataItemInfo.ItemDescStrKey);
 		}
-		empty = ConfigDataUtils._0024MGb(configDataTearlessGateItemInfo.DescStrKey);
+		empty = ConfigDataUtils._0024Shb(configDataTearlessGateItemInfo.DescStrKey);
 		if (empty.Contains("#damage1#"))
 		{
-			empty = empty.Replace("#damage1#", GameStaticVar.gamePlayer._0024yCD(_1).ToString());
+			empty = empty.Replace("#damage1#", GameStaticVar.gamePlayer._0024aeD(p1).ToString());
 		}
 		if (empty.Contains("#damage2#"))
 		{
-			empty = empty.Replace("#damage2#", GameStaticVar.gamePlayer._0024yCD(_1, 1).ToString());
+			empty = empty.Replace("#damage2#", GameStaticVar.gamePlayer._0024aeD(p1, 1).ToString());
 		}
 		if (empty.Contains("#count#"))
 		{
-			empty = empty.Replace("#count#", GameStaticVar.gamePlayer._0024YCD(_1).ToString());
+			empty = empty.Replace("#count#", GameStaticVar.gamePlayer._0024AeD(p1).ToString());
 		}
 		return empty;
 	}
 
-	public static ConfigDataTearlessGateDamageInfo GetDamageConf(int _1)
+	public static ConfigDataTearlessGateDamageInfo GetDamageConf(int p1)
 	{
-		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1);
+		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1);
 		if (configDataTearlessGateItemInfo == null || configDataTearlessGateItemInfo.Effects.Count == 0)
 		{
 			Debug.LogError("in OnItemClick, OnItemClick OnItemClick~~~ ");
 			return null;
 		}
-		int num = configDataTearlessGateItemInfo.Effects.get_Item(0);
-		ConfigDataTearlessGateEffectInfo configDataTearlessGateEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEffectInfo(num);
+		int p2 = configDataTearlessGateItemInfo.Effects.get_Item(0);
+		ConfigDataTearlessGateEffectInfo configDataTearlessGateEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEffectInfo(p2);
 		if (configDataTearlessGateEffectInfo.EffectType != TearlessGateItemEffectType.TearlessGateItemEffectType_Damage)
 		{
 			Debug.LogWarning("in OnItemClick, EffectType!= TearlessGateItemEffectType.TearlessGateItemEffectType_Damage ");
@@ -251,20 +251,20 @@ public static class FlopGameUtils
 		return ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(configDataTearlessGateEffectInfo.P1);
 	}
 
-	public static bool CanStartEvent(TearlessGateGridInfo _1, int _1, bool _1)
+	public static bool CanStartEvent(TearlessGateGridInfo p1, int p2, bool p3)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024Bce(_1.Pos, _1.EventId, _1, out var _2);
-		if (_1 && !flag)
+		bool flag = GameStaticVar.gamePlayer._0024Dde(p1.Pos, p1.EventId, p2, out var p4);
+		if (p3 && !flag)
 		{
-			ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1.EventId);
-			if (configDataTearlessGateEventInfo != null && configDataTearlessGateEventInfo.EventType == TearlessGateEventType.TearlessGateEventType_Choose && GetChooseEventConf(_1.EventId, _1) != null)
+			ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1.EventId);
+			if (configDataTearlessGateEventInfo != null && configDataTearlessGateEventInfo.EventType == TearlessGateEventType.TearlessGateEventType_Choose && GetChooseEventConf(p1.EventId, p2) != null)
 			{
-				configDataTearlessGateEventInfo = GetChooseEventConf(_1.EventId, _1);
+				configDataTearlessGateEventInfo = GetChooseEventConf(p1.EventId, p2);
 			}
 			string text = ((configDataTearlessGateEventInfo != null) ? configDataTearlessGateEventInfo.CondTip : string.Empty);
 			if (string.IsNullOrEmpty(text))
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p4);
 			}
 			else
 			{
@@ -276,7 +276,7 @@ public static class FlopGameUtils
 
 	public static int GetFatigueCost()
 	{
-		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024pCD();
+		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024rDD();
 		int fatigueCostRuleGroup = ConfigDataLoader.Instance.GetConfigDataTearlessGateGameInfo(tearlessGateGameInfo.GameConfId).FatigueCostRuleGroup;
 		int num = int.MaxValue;
 		foreach (KeyValuePair<int, ConfigDataTearlessGateFatigueCostRuleInfo> item in ConfigDataLoader.Instance.GetAllConfigDataTearlessGateFatigueCostRuleInfo())
@@ -289,9 +289,9 @@ public static class FlopGameUtils
 		return num;
 	}
 
-	public static ConfigDataTearlessGateEventInfo GetChooseEventConf(int _1, int _1)
+	public static ConfigDataTearlessGateEventInfo GetChooseEventConf(int p1, int p2)
 	{
-		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1);
+		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1);
 		if (configDataTearlessGateEventInfo == null)
 		{
 			return null;
@@ -301,8 +301,8 @@ public static class FlopGameUtils
 		{
 			return null;
 		}
-		int num = configDataTearlessGateChooseEventInfo.ChooseEffectList.get_Item(_1);
-		ConfigDataTearlessGateChooseEventEffectInfo configDataTearlessGateChooseEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventEffectInfo(num);
+		int p3 = configDataTearlessGateChooseEventInfo.ChooseEffectList.get_Item(p2);
+		ConfigDataTearlessGateChooseEventEffectInfo configDataTearlessGateChooseEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventEffectInfo(p3);
 		if (configDataTearlessGateChooseEventEffectInfo == null)
 		{
 			return null;
@@ -310,11 +310,11 @@ public static class FlopGameUtils
 		return ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(configDataTearlessGateChooseEventEffectInfo.P1);
 	}
 
-	public static bool HasGateFishCoin(List<BagItem> _1)
+	public static bool HasGateFishCoin(List<BagItem> p1)
 	{
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
-			if (item.m_itemId == ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_TearlessGateFishCoin))
+			if (item.m_itemId == ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_TearlessGateFishCoin))
 			{
 				return true;
 			}
@@ -322,30 +322,30 @@ public static class FlopGameUtils
 		return false;
 	}
 
-	public static ConfigDataTearlessGateDamageInfo GetGateDamageInfo(int _1)
+	public static ConfigDataTearlessGateDamageInfo GetGateDamageInfo(int p1)
 	{
-		int num = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1).Effects.get_Item(0);
-		ConfigDataTearlessGateEffectInfo configDataTearlessGateEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEffectInfo(num);
+		int p2 = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1).Effects.get_Item(0);
+		ConfigDataTearlessGateEffectInfo configDataTearlessGateEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEffectInfo(p2);
 		return ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(configDataTearlessGateEffectInfo.P1);
 	}
 
 	public static int GetUnlockFlopGameVersion()
 	{
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_TearlessGate2, _1: false))
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_TearlessGate2, p2: false))
 		{
 			return 2;
 		}
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_TearlessGate, _1: false))
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_TearlessGate, p2: false))
 		{
 			return 1;
 		}
 		return 0;
 	}
 
-	public static void GetFaBaoBuff(int _1, List<ConfigDataActorBufInfo> _1)
+	public static void GetFaBaoBuff(int p1, List<ConfigDataActorBufInfo> p2)
 	{
-		_1.Clear();
-		foreach (int missionId in ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyInfo(_1).MissionIds)
+		p2.Clear();
+		foreach (int missionId in ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyInfo(p1).MissionIds)
 		{
 			ConfigDataTearlessGateFaBaoFacultyMissionEffectInfo configDataTearlessGateFaBaoFacultyMissionEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyMissionEffectInfo(missionId);
 			ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyEffectInfo(configDataTearlessGateFaBaoFacultyMissionEffectInfo.EffectId);
@@ -354,18 +354,18 @@ public static class FlopGameUtils
 				ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(configDataTearlessGateFacultyEffectInfo.P1);
 				if (configDataActorBufInfo != null)
 				{
-					_1.Add(configDataActorBufInfo);
+					p2.Add(configDataActorBufInfo);
 				}
 			}
 		}
 	}
 
-	public static bool HasMonster(TearlessGateGridInfo _1, ConfigDataTearlessGateItemInfo _1)
+	public static bool HasMonster(TearlessGateGridInfo p1, ConfigDataTearlessGateItemInfo p2)
 	{
-		ConfigDataTearlessGateDamageInfo gateDamageInfo = GetGateDamageInfo(_1.ID);
-		foreach (Grid2D item in GameStaticVar.gamePlayer._0024FdD(gateDamageInfo.DamageFormType, _1.Pos))
+		ConfigDataTearlessGateDamageInfo gateDamageInfo = GetGateDamageInfo(p2.ID);
+		foreach (Grid2D item in GameStaticVar.gamePlayer._0024HeD(gateDamageInfo.DamageFormType, p1.Pos))
 		{
-			if (!CanCreateActor(GameStaticVar.gamePlayer._0024ZBe(item)))
+			if (!CanCreateActor(GameStaticVar.gamePlayer._0024Bde(item)))
 			{
 				return true;
 			}
@@ -375,13 +375,13 @@ public static class FlopGameUtils
 
 	public static void UpdateRedPoint()
 	{
-		if (CheckFlopOpen(_1: false))
+		if (CheckFlopOpen(p1: false))
 		{
 			UpdateWeeklyRedPoint();
 			UpdateCollectionRedPoint();
 			UpdateHandbookRedPoint();
 			UpdateMissionEntryRedPoint();
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_JIANGHU_FLOPGAME, Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_FlopGame));
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_JIANGHU_FLOPGAME, Singleton<RedPointSystem>.Instance._0024XPb(RedPointSystem.E_UIList.E_MAIN_FlopGame));
 		}
 	}
 
@@ -391,12 +391,12 @@ public static class FlopGameUtils
 
 	public static void UpdateCollectionRedPoint()
 	{
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_FlopGame_Collection, IsCollectionShowRedPoint() ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_FlopGame_Collection, IsCollectionShowRedPoint() ? 1 : 0);
 	}
 
 	public static void UpdateHandbookRedPoint()
 	{
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_FlopGame_TreasureHandbook, IsHandbookShowRedPoint() ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_FlopGame_TreasureHandbook, IsHandbookShowRedPoint() ? 1 : 0);
 	}
 
 	public static void UpdateMissionEntryRedPoint()
@@ -404,22 +404,22 @@ public static class FlopGameUtils
 		FlopGameMissionUIHelper.UpdateMissionEntryRedPoint();
 	}
 
-	public static ConfigDataTearlessGateEffectInfo GetFlopItemEffectInfo(int _1)
+	public static ConfigDataTearlessGateEffectInfo GetFlopItemEffectInfo(int p1)
 	{
-		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1);
+		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1);
 		if (configDataTearlessGateItemInfo == null)
 		{
 			return null;
 		}
-		int num = configDataTearlessGateItemInfo.Effects.get_Item(0);
-		return ConfigDataLoader.Instance.GetConfigDataTearlessGateEffectInfo(num);
+		int p2 = configDataTearlessGateItemInfo.Effects.get_Item(0);
+		return ConfigDataLoader.Instance.GetConfigDataTearlessGateEffectInfo(p2);
 	}
 
-	public static FlopGameCollectionData GetCollectionData(int _1, int _1)
+	public static FlopGameCollectionData GetCollectionData(int p1, int p2)
 	{
 		FlopGameCollectionData flopGameCollectionData = new FlopGameCollectionData();
-		flopGameCollectionData.activityId = _1;
-		flopGameCollectionData.version = _1;
+		flopGameCollectionData.activityId = p1;
+		flopGameCollectionData.version = p2;
 		flopGameCollectionData.tabs = new List<FlopGameCollectionTabData>();
 		List<FlopGameCollectionTabData> tabs = flopGameCollectionData.tabs;
 		ConfigDataTearlessGateCollectionBasicInfo configDataTearlessGateCollectionBasicInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateCollectionBasicInfo(1);
@@ -428,7 +428,7 @@ public static class FlopGameUtils
 			for (int i = 0; i < configDataTearlessGateCollectionBasicInfo.GroupList.Count; i++)
 			{
 				int num = configDataTearlessGateCollectionBasicInfo.GroupList.get_Item(i);
-				if (num / 100 > _1)
+				if (num / 100 > p2)
 				{
 					continue;
 				}
@@ -478,13 +478,13 @@ public static class FlopGameUtils
 		return flopGameCollectionData;
 	}
 
-	public static void UpdateCollectionData(FlopGameCollectionData _1)
+	public static void UpdateCollectionData(FlopGameCollectionData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		List<FlopGameCollectionTabData> tabs = _1.tabs;
+		List<FlopGameCollectionTabData> tabs = p1.tabs;
 		for (int i = 0; i < tabs.Count; i++)
 		{
 			for (int j = 0; j < tabs.get_Item(i).series.Count; j++)
@@ -500,22 +500,22 @@ public static class FlopGameUtils
 		}
 	}
 
-	public static FlopGameRewardState GetCollectionRelatedMissionState(int _1)
+	public static FlopGameRewardState GetCollectionRelatedMissionState(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return FlopGameRewardState.CanNotGet;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(_1);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024oyD(p1);
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			if (iLBGamePlayerProcessingMissionBase._0024tHe())
+			if (iLBGamePlayerProcessingMissionBase._0024ije())
 			{
 				return FlopGameRewardState.CanGet;
 			}
 			return FlopGameRewardState.CanNotGet;
 		}
-		if (GameStaticVar.gamePlayer._0024rxD(_1))
+		if (GameStaticVar.gamePlayer._0024tyD(p1))
 		{
 			return FlopGameRewardState.HasGot;
 		}
@@ -524,7 +524,7 @@ public static class FlopGameUtils
 
 	public static bool IsCollectionShowRedPoint()
 	{
-		if (!CheckFlopOpen(_1: false))
+		if (!CheckFlopOpen(p1: false))
 		{
 			return false;
 		}
@@ -548,8 +548,8 @@ public static class FlopGameUtils
 			}
 			for (int j = 0; j < configDataTearlessGateCollectionGroup.SeriesList.Count; j++)
 			{
-				int num2 = configDataTearlessGateCollectionGroup.SeriesList.get_Item(j);
-				ConfigDataTearlessGateCollectionSeries configDataTearlessGateCollectionSeries = ConfigDataLoader.Instance.GetConfigDataTearlessGateCollectionSeries(num2);
+				int p = configDataTearlessGateCollectionGroup.SeriesList.get_Item(j);
+				ConfigDataTearlessGateCollectionSeries configDataTearlessGateCollectionSeries = ConfigDataLoader.Instance.GetConfigDataTearlessGateCollectionSeries(p);
 				if (configDataTearlessGateCollectionSeries == null)
 				{
 					continue;
@@ -560,8 +560,8 @@ public static class FlopGameUtils
 				}
 				for (int k = 0; k < configDataTearlessGateCollectionSeries.ItemList.Count; k++)
 				{
-					int num3 = configDataTearlessGateCollectionSeries.ItemList.get_Item(k);
-					ConfigDataTearlessGateCollectionItem configDataTearlessGateCollectionItem = ConfigDataLoader.Instance.GetConfigDataTearlessGateCollectionItem(num3);
+					int p2 = configDataTearlessGateCollectionSeries.ItemList.get_Item(k);
+					ConfigDataTearlessGateCollectionItem configDataTearlessGateCollectionItem = ConfigDataLoader.Instance.GetConfigDataTearlessGateCollectionItem(p2);
 					if (configDataTearlessGateCollectionItem != null && GetCollectionRelatedMissionState(configDataTearlessGateCollectionItem.GetCondition) == FlopGameRewardState.CanGet)
 					{
 						return true;
@@ -572,16 +572,16 @@ public static class FlopGameUtils
 		return false;
 	}
 
-	public static FlopGameTreasureHandbookData GetHandbookData(int _1, int _1)
+	public static FlopGameTreasureHandbookData GetHandbookData(int p1, int p2)
 	{
 		FlopGameTreasureHandbookData flopGameTreasureHandbookData = new FlopGameTreasureHandbookData();
-		flopGameTreasureHandbookData.activityId = _1;
-		flopGameTreasureHandbookData.version = _1;
+		flopGameTreasureHandbookData.activityId = p1;
+		flopGameTreasureHandbookData.version = p2;
 		flopGameTreasureHandbookData.tabs = new List<FlopGameTreasureHandbookTabData>();
 		List<FlopGameTreasureHandbookTabData> tabs = flopGameTreasureHandbookData.tabs;
 		foreach (KeyValuePair<int, ConfigDataTearlessGateHandbookChapterInfo> item in ConfigDataLoader.Instance.GetAllConfigDataTearlessGateHandbookChapterInfo())
 		{
-			if (item.Key % 10 > _1)
+			if (item.Key % 10 > p2)
 			{
 				continue;
 			}
@@ -635,13 +635,13 @@ public static class FlopGameUtils
 		return flopGameTreasureHandbookData;
 	}
 
-	public static void UpdateHandbookData(FlopGameTreasureHandbookData _1)
+	public static void UpdateHandbookData(FlopGameTreasureHandbookData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		List<FlopGameTreasureHandbookTabData> tabs = _1.tabs;
+		List<FlopGameTreasureHandbookTabData> tabs = p1.tabs;
 		for (int i = 0; i < tabs.Count; i++)
 		{
 			List<FlopGameTreasureHandbookTabData.ProgressSlotData> slots = tabs.get_Item(i).slots;
@@ -657,12 +657,12 @@ public static class FlopGameUtils
 				for (int l = 0; l < items.Count; l++)
 				{
 					FlopGameTreasureHandbookItemData flopGameTreasureHandbookItemData = items.get_Item(l);
-					if (GameStaticVar.gamePlayer._0024bdD(flopGameTreasureHandbookItemData.id))
+					if (GameStaticVar.gamePlayer._0024deD(flopGameTreasureHandbookItemData.id))
 					{
 						flopGameTreasureHandbookItemData.rewardState = FlopGameRewardState.HasGot;
 						num++;
 					}
-					else if (GameStaticVar.gamePlayer._0024AdD(flopGameTreasureHandbookItemData.id))
+					else if (GameStaticVar.gamePlayer._0024CeD(flopGameTreasureHandbookItemData.id))
 					{
 						flopGameTreasureHandbookItemData.rewardState = FlopGameRewardState.CanGet;
 						num++;
@@ -672,7 +672,7 @@ public static class FlopGameUtils
 						flopGameTreasureHandbookItemData.rewardState = FlopGameRewardState.CanNotGet;
 					}
 				}
-				if (GameStaticVar.gamePlayer._0024BdD(series.get_Item(k).id))
+				if (GameStaticVar.gamePlayer._0024DeD(series.get_Item(k).id))
 				{
 					series.get_Item(k).rewardState = FlopGameRewardState.HasGot;
 				}
@@ -688,18 +688,18 @@ public static class FlopGameUtils
 		}
 	}
 
-	public static int GetHandbookChapterProgress(int _1)
+	public static int GetHandbookChapterProgress(int p1)
 	{
-		return GameStaticVar.gamePlayer._0024cdD(_1);
+		return GameStaticVar.gamePlayer._0024eeD(p1);
 	}
 
-	public static FlopGameRewardState GetHandbookChapterProgressBoxRewardState(int _1, int _1)
+	public static FlopGameRewardState GetHandbookChapterProgressBoxRewardState(int p1, int p2)
 	{
-		if (GameStaticVar.gamePlayer._0024CdD(_1, _1))
+		if (GameStaticVar.gamePlayer._0024EeD(p1, p2))
 		{
 			return FlopGameRewardState.HasGot;
 		}
-		if (GetHandbookChapterProgress(_1) < _1)
+		if (GetHandbookChapterProgress(p1) < p2)
 		{
 			return FlopGameRewardState.CanNotGet;
 		}
@@ -708,7 +708,7 @@ public static class FlopGameUtils
 
 	public static bool IsHandbookShowRedPoint()
 	{
-		if (!CheckFlopOpen(_1: false))
+		if (!CheckFlopOpen(p1: false))
 		{
 			return false;
 		}
@@ -735,18 +735,18 @@ public static class FlopGameUtils
 				int num = 0;
 				for (int j = 0; j < item2.Value.ItemIds.Count; j++)
 				{
-					int num2 = item2.Value.ItemIds.get_Item(j);
-					if (GameStaticVar.gamePlayer._0024bdD(num2))
+					int p = item2.Value.ItemIds.get_Item(j);
+					if (GameStaticVar.gamePlayer._0024deD(p))
 					{
 						num++;
 					}
-					else if (GameStaticVar.gamePlayer._0024AdD(num2))
+					else if (GameStaticVar.gamePlayer._0024CeD(p))
 					{
 						num++;
 						return true;
 					}
 				}
-				if (num >= item2.Value.ItemIds.Count && !GameStaticVar.gamePlayer._0024BdD(item2.Key))
+				if (num >= item2.Value.ItemIds.Count && !GameStaticVar.gamePlayer._0024DeD(item2.Key))
 				{
 					return true;
 				}

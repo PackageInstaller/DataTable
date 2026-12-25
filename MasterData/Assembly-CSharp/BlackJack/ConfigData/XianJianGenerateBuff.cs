@@ -24,7 +24,7 @@ public sealed class XianJianGenerateBuff : IMessage<XianJianGenerateBuff>, IMess
 	public static MessageParser<XianJianGenerateBuff> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(236);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(241);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class XianJianGenerateBuff : IMessage<XianJianGenerateBuff>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public XianJianGenerateBuff(XianJianGenerateBuff _1)
+	public XianJianGenerateBuff(XianJianGenerateBuff p1)
 		: this()
 	{
-		BuffID_ = _1.BuffID_;
-		Weight_ = _1.Weight_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BuffID_ = p1.BuffID_;
+		Weight_ = p1.Weight_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class XianJianGenerateBuff : IMessage<XianJianGenerateBuff>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as XianJianGenerateBuff);
+		return Equals(p1 as XianJianGenerateBuff);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(XianJianGenerateBuff _1)
+	public bool Equals(XianJianGenerateBuff p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (BuffID != _1.BuffID)
+		if (BuffID != p1.BuffID)
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class XianJianGenerateBuff : IMessage<XianJianGenerateBuff>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BuffID != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(BuffID);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(BuffID);
 		}
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Weight);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class XianJianGenerateBuff : IMessage<XianJianGenerateBuff>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(XianJianGenerateBuff _1)
+	public void MergeFrom(XianJianGenerateBuff p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.BuffID != 0)
+			if (p1.BuffID != 0)
 			{
-				BuffID = _1.BuffID;
+				BuffID = p1.BuffID;
 			}
-			if (_1.Weight != 0)
+			if (p1.Weight != 0)
 			{
-				Weight = _1.Weight;
+				Weight = p1.Weight;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				BuffID = _1.ReadInt32();
+				BuffID = p1.ReadInt32();
 				break;
 			case 16u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			}
 		}

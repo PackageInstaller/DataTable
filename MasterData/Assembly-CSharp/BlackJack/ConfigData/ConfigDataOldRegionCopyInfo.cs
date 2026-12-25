@@ -224,7 +224,7 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameDescStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescDescStrKey
@@ -239,7 +239,7 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescDescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string LockDesStrKey
@@ -254,7 +254,7 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 		}
 	}
 
-	public string LockDes => ConfigDataUtils._0024MGb(LockDesStrKey);
+	public string LockDes => ConfigDataUtils._0024Shb(LockDesStrKey);
 
 	[DebuggerNonUserCode]
 	public string OpenTimeDescStrKey
@@ -269,13 +269,13 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 		}
 	}
 
-	public string OpenTimeDesc => ConfigDataUtils._0024MGb(OpenTimeDescStrKey);
+	public string OpenTimeDesc => ConfigDataUtils._0024Shb(OpenTimeDescStrKey);
 
-	public bool IsInOpenTimeRange(DateTime _1)
+	public bool IsInOpenTimeRange(DateTime p1)
 	{
-		if (StartTime <= _1)
+		if (StartTime <= p1)
 		{
-			return _1 < EndTime;
+			return p1 < EndTime;
 		}
 		return false;
 	}
@@ -286,25 +286,25 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataOldRegionCopyInfo(ConfigDataOldRegionCopyInfo _1)
+	public ConfigDataOldRegionCopyInfo(ConfigDataOldRegionCopyInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CopyType_ = _1.CopyType_;
-		TypeParam_ = _1.TypeParam_;
-		OpenedBgPath_ = _1.OpenedBgPath_;
-		IsOpen_ = _1.IsOpen_;
-		OpenTime_ = _1.OpenTime_.Clone();
-		OpenCondition_ = _1.OpenCondition_.Clone();
-		TeamCount_ = _1.TeamCount_;
-		LevelList_ = _1.LevelList_.Clone();
-		Level_ = _1.Level_;
-		PreviewDropId_ = _1.PreviewDropId_;
-		NameDescStrKey_ = _1.NameDescStrKey_;
-		DescDescStrKey_ = _1.DescDescStrKey_;
-		LockDesStrKey_ = _1.LockDesStrKey_;
-		OpenTimeDescStrKey_ = _1.OpenTimeDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CopyType_ = p1.CopyType_;
+		TypeParam_ = p1.TypeParam_;
+		OpenedBgPath_ = p1.OpenedBgPath_;
+		IsOpen_ = p1.IsOpen_;
+		OpenTime_ = p1.OpenTime_.Clone();
+		OpenCondition_ = p1.OpenCondition_.Clone();
+		TeamCount_ = p1.TeamCount_;
+		LevelList_ = p1.LevelList_.Clone();
+		Level_ = p1.Level_;
+		PreviewDropId_ = p1.PreviewDropId_;
+		NameDescStrKey_ = p1.NameDescStrKey_;
+		DescDescStrKey_ = p1.DescDescStrKey_;
+		LockDesStrKey_ = p1.LockDesStrKey_;
+		OpenTimeDescStrKey_ = p1.OpenTimeDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -314,83 +314,83 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataOldRegionCopyInfo);
+		return Equals(p1 as ConfigDataOldRegionCopyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataOldRegionCopyInfo _1)
+	public bool Equals(ConfigDataOldRegionCopyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CopyType != _1.CopyType)
+		if (CopyType != p1.CopyType)
 		{
 			return false;
 		}
-		if (TypeParam != _1.TypeParam)
+		if (TypeParam != p1.TypeParam)
 		{
 			return false;
 		}
-		if (OpenedBgPath != _1.OpenedBgPath)
+		if (OpenedBgPath != p1.OpenedBgPath)
 		{
 			return false;
 		}
-		if (IsOpen != _1.IsOpen)
+		if (IsOpen != p1.IsOpen)
 		{
 			return false;
 		}
-		if (!OpenTime_.Equals(_1.OpenTime_))
+		if (!OpenTime_.Equals(p1.OpenTime_))
 		{
 			return false;
 		}
-		if (!OpenCondition_.Equals(_1.OpenCondition_))
+		if (!OpenCondition_.Equals(p1.OpenCondition_))
 		{
 			return false;
 		}
-		if (TeamCount != _1.TeamCount)
+		if (TeamCount != p1.TeamCount)
 		{
 			return false;
 		}
-		if (!LevelList_.Equals(_1.LevelList_))
+		if (!LevelList_.Equals(p1.LevelList_))
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (PreviewDropId != _1.PreviewDropId)
+		if (PreviewDropId != p1.PreviewDropId)
 		{
 			return false;
 		}
-		if (NameDescStrKey != _1.NameDescStrKey)
+		if (NameDescStrKey != p1.NameDescStrKey)
 		{
 			return false;
 		}
-		if (DescDescStrKey != _1.DescDescStrKey)
+		if (DescDescStrKey != p1.DescDescStrKey)
 		{
 			return false;
 		}
-		if (LockDesStrKey != _1.LockDesStrKey)
+		if (LockDesStrKey != p1.LockDesStrKey)
 		{
 			return false;
 		}
-		if (OpenTimeDescStrKey != _1.OpenTimeDescStrKey)
+		if (OpenTimeDescStrKey != p1.OpenTimeDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -462,74 +462,74 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CopyType != OldRegionCopyType.OldRegionCopyType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)CopyType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)CopyType);
 		}
 		if (TypeParam != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TypeParam);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TypeParam);
 		}
 		if (OpenedBgPath.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(OpenedBgPath);
+			p1.WriteRawTag(42);
+			p1.WriteString(OpenedBgPath);
 		}
 		if (IsOpen)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsOpen);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsOpen);
 		}
-		OpenTime_.WriteTo(_1, _repeated_OpenTime_codec);
-		OpenCondition_.WriteTo(_1, _repeated_OpenCondition_codec);
+		OpenTime_.WriteTo(p1, _repeated_OpenTime_codec);
+		OpenCondition_.WriteTo(p1, _repeated_OpenCondition_codec);
 		if (TeamCount != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(TeamCount);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(TeamCount);
 		}
-		LevelList_.WriteTo(_1, _repeated_LevelList_codec);
+		LevelList_.WriteTo(p1, _repeated_LevelList_codec);
 		if (Level != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(Level);
 		}
 		if (PreviewDropId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(PreviewDropId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(PreviewDropId);
 		}
 		if (NameDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameDescStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameDescStrKey);
 		}
 		if (DescDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(DescDescStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(DescDescStrKey);
 		}
 		if (LockDesStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(LockDesStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(LockDesStrKey);
 		}
 		if (OpenTimeDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(OpenTimeDescStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(OpenTimeDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -596,36 +596,36 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataOldRegionCopyInfo _1)
+	public void MergeFrom(ConfigDataOldRegionCopyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CopyType != OldRegionCopyType.OldRegionCopyType_None)
+		if (p1.CopyType != OldRegionCopyType.OldRegionCopyType_None)
 		{
-			CopyType = _1.CopyType;
+			CopyType = p1.CopyType;
 		}
-		if (_1.TypeParam != 0)
+		if (p1.TypeParam != 0)
 		{
-			TypeParam = _1.TypeParam;
+			TypeParam = p1.TypeParam;
 		}
-		if (_1.OpenedBgPath.Length != 0)
+		if (p1.OpenedBgPath.Length != 0)
 		{
-			OpenedBgPath = _1.OpenedBgPath;
+			OpenedBgPath = p1.OpenedBgPath;
 		}
-		if (_1.IsOpen)
+		if (p1.IsOpen)
 		{
-			IsOpen = _1.IsOpen;
+			IsOpen = p1.IsOpen;
 		}
 		if (OpenTime_ == CommonFields.DefaultStrings)
 		{
 			OpenTime_ = CommonFields.TempStrings;
-			OpenTime_.Add(_1.OpenTime_);
+			OpenTime_.Add(p1.OpenTime_);
 			if (OpenTime_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -637,12 +637,12 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 		}
 		else
 		{
-			OpenTime_.Add(_1.OpenTime_);
+			OpenTime_.Add(p1.OpenTime_);
 		}
 		if (OpenCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			OpenCondition_ = CommonFields.TempConditionInfos;
-			OpenCondition_.Add(_1.OpenCondition_);
+			OpenCondition_.Add(p1.OpenCondition_);
 			if (OpenCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -654,16 +654,16 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 		}
 		else
 		{
-			OpenCondition_.Add(_1.OpenCondition_);
+			OpenCondition_.Add(p1.OpenCondition_);
 		}
-		if (_1.TeamCount != 0)
+		if (p1.TeamCount != 0)
 		{
-			TeamCount = _1.TeamCount;
+			TeamCount = p1.TeamCount;
 		}
 		if (LevelList_ == CommonFields.DefaultInts)
 		{
 			LevelList_ = CommonFields.TempInts;
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 			if (LevelList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -675,66 +675,66 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 		}
 		else
 		{
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.PreviewDropId != 0)
+		if (p1.PreviewDropId != 0)
 		{
-			PreviewDropId = _1.PreviewDropId;
+			PreviewDropId = p1.PreviewDropId;
 		}
-		if (_1.NameDescStrKey.Length != 0)
+		if (p1.NameDescStrKey.Length != 0)
 		{
-			NameDescStrKey = _1.NameDescStrKey;
+			NameDescStrKey = p1.NameDescStrKey;
 		}
-		if (_1.DescDescStrKey.Length != 0)
+		if (p1.DescDescStrKey.Length != 0)
 		{
-			DescDescStrKey = _1.DescDescStrKey;
+			DescDescStrKey = p1.DescDescStrKey;
 		}
-		if (_1.LockDesStrKey.Length != 0)
+		if (p1.LockDesStrKey.Length != 0)
 		{
-			LockDesStrKey = _1.LockDesStrKey;
+			LockDesStrKey = p1.LockDesStrKey;
 		}
-		if (_1.OpenTimeDescStrKey.Length != 0)
+		if (p1.OpenTimeDescStrKey.Length != 0)
 		{
-			OpenTimeDescStrKey = _1.OpenTimeDescStrKey;
+			OpenTimeDescStrKey = p1.OpenTimeDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CopyType_ = (OldRegionCopyType)_1.ReadEnum();
+				CopyType_ = (OldRegionCopyType)p1.ReadEnum();
 				break;
 			case 32u:
-				TypeParam = _1.ReadInt32();
+				TypeParam = p1.ReadInt32();
 				break;
 			case 42u:
-				OpenedBgPath = string.Intern(_1.ReadString());
+				OpenedBgPath = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				IsOpen = _1.ReadBool();
+				IsOpen = p1.ReadBool();
 				break;
 			case 58u:
 				if (OpenTime_ == CommonFields.DefaultStrings)
 				{
 					OpenTime_ = CommonFields.TempStrings;
-					OpenTime_.AddEntriesFrom(_1, _repeated_OpenTime_codec);
+					OpenTime_.AddEntriesFrom(p1, _repeated_OpenTime_codec);
 					if (OpenTime_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -746,14 +746,14 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 				}
 				else
 				{
-					OpenTime_.AddEntriesFrom(_1, _repeated_OpenTime_codec);
+					OpenTime_.AddEntriesFrom(p1, _repeated_OpenTime_codec);
 				}
 				break;
 			case 66u:
 				if (OpenCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					OpenCondition_ = CommonFields.TempConditionInfos;
-					OpenCondition_.AddEntriesFrom(_1, _repeated_OpenCondition_codec);
+					OpenCondition_.AddEntriesFrom(p1, _repeated_OpenCondition_codec);
 					if (OpenCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -765,18 +765,18 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 				}
 				else
 				{
-					OpenCondition_.AddEntriesFrom(_1, _repeated_OpenCondition_codec);
+					OpenCondition_.AddEntriesFrom(p1, _repeated_OpenCondition_codec);
 				}
 				break;
 			case 72u:
-				TeamCount = _1.ReadInt32();
+				TeamCount = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
 				if (LevelList_ == CommonFields.DefaultInts)
 				{
 					LevelList_ = CommonFields.TempInts;
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 					if (LevelList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -788,26 +788,26 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 				}
 				else
 				{
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 				}
 				break;
 			case 88u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 96u:
-				PreviewDropId = _1.ReadInt32();
+				PreviewDropId = p1.ReadInt32();
 				break;
 			case 106u:
-				NameDescStrKey = string.Intern(_1.ReadString());
+				NameDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				DescDescStrKey = string.Intern(_1.ReadString());
+				DescDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				LockDesStrKey = string.Intern(_1.ReadString());
+				LockDesStrKey = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				OpenTimeDescStrKey = string.Intern(_1.ReadString());
+				OpenTimeDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

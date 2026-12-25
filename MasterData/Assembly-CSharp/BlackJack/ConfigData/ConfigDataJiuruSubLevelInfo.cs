@@ -147,7 +147,7 @@ public sealed class ConfigDataJiuruSubLevelInfo : IMessage<ConfigDataJiuruSubLev
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -162,7 +162,7 @@ public sealed class ConfigDataJiuruSubLevelInfo : IMessage<ConfigDataJiuruSubLev
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataJiuruSubLevelInfo()
@@ -170,19 +170,19 @@ public sealed class ConfigDataJiuruSubLevelInfo : IMessage<ConfigDataJiuruSubLev
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataJiuruSubLevelInfo(ConfigDataJiuruSubLevelInfo _1)
+	public ConfigDataJiuruSubLevelInfo(ConfigDataJiuruSubLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		Type_ = _1.Type_;
-		AffixIdList_ = _1.AffixIdList_.Clone();
-		RecommendHeroIdList_ = _1.RecommendHeroIdList_.Clone();
-		TeamCapacity_ = _1.TeamCapacity_;
-		TeamMaxCount_ = _1.TeamMaxCount_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		Type_ = p1.Type_;
+		AffixIdList_ = p1.AffixIdList_.Clone();
+		RecommendHeroIdList_ = p1.RecommendHeroIdList_.Clone();
+		TeamCapacity_ = p1.TeamCapacity_;
+		TeamMaxCount_ = p1.TeamMaxCount_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -192,59 +192,59 @@ public sealed class ConfigDataJiuruSubLevelInfo : IMessage<ConfigDataJiuruSubLev
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataJiuruSubLevelInfo);
+		return Equals(p1 as ConfigDataJiuruSubLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataJiuruSubLevelInfo _1)
+	public bool Equals(ConfigDataJiuruSubLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (!AffixIdList_.Equals(_1.AffixIdList_))
+		if (!AffixIdList_.Equals(p1.AffixIdList_))
 		{
 			return false;
 		}
-		if (!RecommendHeroIdList_.Equals(_1.RecommendHeroIdList_))
+		if (!RecommendHeroIdList_.Equals(p1.RecommendHeroIdList_))
 		{
 			return false;
 		}
-		if (TeamCapacity != _1.TeamCapacity)
+		if (TeamCapacity != p1.TeamCapacity)
 		{
 			return false;
 		}
-		if (TeamMaxCount != _1.TeamMaxCount)
+		if (TeamMaxCount != p1.TeamMaxCount)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -295,48 +295,48 @@ public sealed class ConfigDataJiuruSubLevelInfo : IMessage<ConfigDataJiuruSubLev
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (Type != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Type);
 		}
-		AffixIdList_.WriteTo(_1, _repeated_AffixIdList_codec);
-		RecommendHeroIdList_.WriteTo(_1, _repeated_RecommendHeroIdList_codec);
+		AffixIdList_.WriteTo(p1, _repeated_AffixIdList_codec);
+		RecommendHeroIdList_.WriteTo(p1, _repeated_RecommendHeroIdList_codec);
 		if (TeamCapacity != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(TeamCapacity);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(TeamCapacity);
 		}
 		if (TeamMaxCount != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(TeamMaxCount);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(TeamMaxCount);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -382,28 +382,28 @@ public sealed class ConfigDataJiuruSubLevelInfo : IMessage<ConfigDataJiuruSubLev
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataJiuruSubLevelInfo _1)
+	public void MergeFrom(ConfigDataJiuruSubLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.Type != ActorSign.ActorSign_Unknow)
+		if (p1.Type != ActorSign.ActorSign_Unknow)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
 		if (AffixIdList_ == CommonFields.DefaultInts)
 		{
 			AffixIdList_ = CommonFields.TempInts;
-			AffixIdList_.Add(_1.AffixIdList_);
+			AffixIdList_.Add(p1.AffixIdList_);
 			if (AffixIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -415,12 +415,12 @@ public sealed class ConfigDataJiuruSubLevelInfo : IMessage<ConfigDataJiuruSubLev
 		}
 		else
 		{
-			AffixIdList_.Add(_1.AffixIdList_);
+			AffixIdList_.Add(p1.AffixIdList_);
 		}
 		if (RecommendHeroIdList_ == CommonFields.DefaultInts)
 		{
 			RecommendHeroIdList_ = CommonFields.TempInts;
-			RecommendHeroIdList_.Add(_1.RecommendHeroIdList_);
+			RecommendHeroIdList_.Add(p1.RecommendHeroIdList_);
 			if (RecommendHeroIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -432,53 +432,53 @@ public sealed class ConfigDataJiuruSubLevelInfo : IMessage<ConfigDataJiuruSubLev
 		}
 		else
 		{
-			RecommendHeroIdList_.Add(_1.RecommendHeroIdList_);
+			RecommendHeroIdList_.Add(p1.RecommendHeroIdList_);
 		}
-		if (_1.TeamCapacity != 0)
+		if (p1.TeamCapacity != 0)
 		{
-			TeamCapacity = _1.TeamCapacity;
+			TeamCapacity = p1.TeamCapacity;
 		}
-		if (_1.TeamMaxCount != 0)
+		if (p1.TeamMaxCount != 0)
 		{
-			TeamMaxCount = _1.TeamMaxCount;
+			TeamMaxCount = p1.TeamMaxCount;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 32u:
-				Type_ = (ActorSign)_1.ReadEnum();
+				Type_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 40u:
 			case 42u:
 				if (AffixIdList_ == CommonFields.DefaultInts)
 				{
 					AffixIdList_ = CommonFields.TempInts;
-					AffixIdList_.AddEntriesFrom(_1, _repeated_AffixIdList_codec);
+					AffixIdList_.AddEntriesFrom(p1, _repeated_AffixIdList_codec);
 					if (AffixIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -490,7 +490,7 @@ public sealed class ConfigDataJiuruSubLevelInfo : IMessage<ConfigDataJiuruSubLev
 				}
 				else
 				{
-					AffixIdList_.AddEntriesFrom(_1, _repeated_AffixIdList_codec);
+					AffixIdList_.AddEntriesFrom(p1, _repeated_AffixIdList_codec);
 				}
 				break;
 			case 48u:
@@ -498,7 +498,7 @@ public sealed class ConfigDataJiuruSubLevelInfo : IMessage<ConfigDataJiuruSubLev
 				if (RecommendHeroIdList_ == CommonFields.DefaultInts)
 				{
 					RecommendHeroIdList_ = CommonFields.TempInts;
-					RecommendHeroIdList_.AddEntriesFrom(_1, _repeated_RecommendHeroIdList_codec);
+					RecommendHeroIdList_.AddEntriesFrom(p1, _repeated_RecommendHeroIdList_codec);
 					if (RecommendHeroIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -510,20 +510,20 @@ public sealed class ConfigDataJiuruSubLevelInfo : IMessage<ConfigDataJiuruSubLev
 				}
 				else
 				{
-					RecommendHeroIdList_.AddEntriesFrom(_1, _repeated_RecommendHeroIdList_codec);
+					RecommendHeroIdList_.AddEntriesFrom(p1, _repeated_RecommendHeroIdList_codec);
 				}
 				break;
 			case 56u:
-				TeamCapacity = _1.ReadInt32();
+				TeamCapacity = p1.ReadInt32();
 				break;
 			case 64u:
-				TeamMaxCount = _1.ReadInt32();
+				TeamMaxCount = p1.ReadInt32();
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

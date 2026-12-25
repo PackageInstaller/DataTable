@@ -69,16 +69,16 @@ public class BotGameMyBonusUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(BotGameGSEntryInfo _1, BotGamePreviewBotItemInfo _1, UserSummary _1)
+	public void UpdateView(BotGameGSEntryInfo p1, BotGamePreviewBotItemInfo p2, UserSummary p3)
 	{
-		DateTime dateTime = _1._0024ufb();
-		if (GameStaticVar.gamePlayer._0024NTd() > dateTime)
+		DateTime dateTime = p1._0024agb();
+		if (GameStaticVar.gamePlayer._0024PUd() > dateTime)
 		{
 			m_timeStateCtrl.SetToUIStateExtra("HuiGu");
 		}
@@ -86,25 +86,25 @@ public class BotGameMyBonusUIController : UIControllerBase
 		{
 			m_timeStateCtrl.SetToUIStateExtra("BiSai");
 		}
-		m_bonusNumText.SetTextSafely(_1.BeBotPoints);
-		m_charNameText.SetTextSafely(_1.Name);
-		UIUtility.SetPlayerHead(_1, m_charImg, m_rarityImage, m_frameImage, _1: false);
-		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.EquipTitleId);
-		m_charLevelText.SetTextSafely(_1.Level);
-		m_maxDmgText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(_1.Score));
-		UpdateRank(_1.Rank);
-		m_bonusText.SetTextSafely(_1.GetBotBonus);
+		m_bonusNumText.SetTextSafely(p2.BeBotPoints);
+		m_charNameText.SetTextSafely(p3.Name);
+		UIUtility.SetPlayerHead(p3, m_charImg, m_rarityImage, m_frameImage, p5: false);
+		UIUtility.SetPlayerNameplate(m_nameTagDummy, p3.EquipTitleId);
+		m_charLevelText.SetTextSafely(p3.Level);
+		m_maxDmgText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(p2.Score));
+		UpdateRank(p2.Rank);
+		m_bonusText.SetTextSafely(p2.GetBotBonus);
 	}
 
 	public void HideLRButton()
 	{
-		m_leftButton.SetActiveSafely(_1: false);
-		m_rightButton.SetActiveSafely(_1: false);
+		m_leftButton.SetActiveSafely(p2: false);
+		m_rightButton.SetActiveSafely(p2: false);
 	}
 
-	private void UpdateRank(int _1)
+	private void UpdateRank(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 1:
 			m_rankState.SetToUIStateExtra("one");
@@ -116,12 +116,12 @@ public class BotGameMyBonusUIController : UIControllerBase
 			m_rankState.SetToUIStateExtra("three");
 			return;
 		}
-		if (_1 <= 0 || _1 == int.MaxValue)
+		if (p1 <= 0 || p1 == int.MaxValue)
 		{
 			m_rankState.SetToUIStateExtra("selfnothing");
 			return;
 		}
 		m_rankState.SetToUIStateExtra("Num");
-		m_rankNum.SetTextSafely(_1);
+		m_rankNum.SetTextSafely(p1);
 	}
 }

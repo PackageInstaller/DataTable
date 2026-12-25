@@ -41,27 +41,27 @@ public class CampMusicUIItemController : UIControllerBase
 
 	public event Action<CampMusicUIItemController> EventOnClick;
 
-	public void ShowView(ConfigDataCampMusicInfo _1, bool _1, bool _1, bool _1)
+	public void ShowView(ConfigDataCampMusicInfo p1, bool p2, bool p3, bool p4)
 	{
-		m_config = _1;
-		m_isLock = !_1;
-		m_isInUse = _1;
-		ShowInternal(_1);
+		m_config = p1;
+		m_isLock = !p2;
+		m_isInUse = p4;
+		ShowInternal(p3);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
 		if (!m_isLock)
 		{
-			m_selectImage.SetActiveSafely(_1);
-			m_stateController.SetToUIStateExtra(_1 ? "Play" : "Normal");
+			m_selectImage.SetActiveSafely(p1);
+			m_stateController.SetToUIStateExtra(p1 ? "Play" : "Normal");
 		}
 	}
 
-	public void SetInUse(bool _1)
+	public void SetInUse(bool p1)
 	{
-		m_isInUse = _1;
-		m_inuseGroup.SetActiveSafely(_1);
+		m_isInUse = p1;
+		m_inuseGroup.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -70,16 +70,16 @@ public class CampMusicUIItemController : UIControllerBase
 		m_button.onClick.AddListener(OnClickCb);
 	}
 
-	private void ShowInternal(bool _1)
+	private void ShowInternal(bool p1)
 	{
 		m_nameText.text = m_config.GetLocName();
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 		m_inuseGroup.SetActiveSafely(m_isInUse);
 		if (m_isLock)
 		{
 			m_stateController.SetToUIStateExtra("Lock");
 		}
-		else if (_1)
+		else if (p1)
 		{
 			m_stateController.SetToUIStateExtra("Play");
 		}

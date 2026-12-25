@@ -112,15 +112,15 @@ public sealed class ConfigDataDiceTableRewardInfo : IMessage<ConfigDataDiceTable
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDiceTableRewardInfo(ConfigDataDiceTableRewardInfo _1)
+	public ConfigDataDiceTableRewardInfo(ConfigDataDiceTableRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Reward_ = _1.Reward_;
-		IsLuckyItem_ = _1.IsLuckyItem_;
-		OperationID_ = _1.OperationID_;
-		SlotIndex_ = _1.SlotIndex_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Reward_ = p1.Reward_;
+		IsLuckyItem_ = p1.IsLuckyItem_;
+		OperationID_ = p1.OperationID_;
+		SlotIndex_ = p1.SlotIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataDiceTableRewardInfo : IMessage<ConfigDataDiceTable
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDiceTableRewardInfo);
+		return Equals(p1 as ConfigDataDiceTableRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDiceTableRewardInfo _1)
+	public bool Equals(ConfigDataDiceTableRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (IsLuckyItem != _1.IsLuckyItem)
+		if (IsLuckyItem != p1.IsLuckyItem)
 		{
 			return false;
 		}
-		if (OperationID != _1.OperationID)
+		if (OperationID != p1.OperationID)
 		{
 			return false;
 		}
-		if (SlotIndex != _1.SlotIndex)
+		if (SlotIndex != p1.SlotIndex)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataDiceTableRewardInfo : IMessage<ConfigDataDiceTable
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Reward);
 		}
 		if (IsLuckyItem != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(IsLuckyItem);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(IsLuckyItem);
 		}
 		if (OperationID != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(OperationID);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(OperationID);
 		}
 		if (SlotIndex != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SlotIndex);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SlotIndex);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataDiceTableRewardInfo : IMessage<ConfigDataDiceTable
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDiceTableRewardInfo _1)
+	public void MergeFrom(ConfigDataDiceTableRewardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Reward != 0)
+			if (p1.Reward != 0)
 			{
-				Reward = _1.Reward;
+				Reward = p1.Reward;
 			}
-			if (_1.IsLuckyItem != 0)
+			if (p1.IsLuckyItem != 0)
 			{
-				IsLuckyItem = _1.IsLuckyItem;
+				IsLuckyItem = p1.IsLuckyItem;
 			}
-			if (_1.OperationID != 0)
+			if (p1.OperationID != 0)
 			{
-				OperationID = _1.OperationID;
+				OperationID = p1.OperationID;
 			}
-			if (_1.SlotIndex != 0)
+			if (p1.SlotIndex != 0)
 			{
-				SlotIndex = _1.SlotIndex;
+				SlotIndex = p1.SlotIndex;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 32u:
-				IsLuckyItem = _1.ReadInt32();
+				IsLuckyItem = p1.ReadInt32();
 				break;
 			case 40u:
-				OperationID = _1.ReadInt32();
+				OperationID = p1.ReadInt32();
 				break;
 			case 48u:
-				SlotIndex = _1.ReadInt32();
+				SlotIndex = p1.ReadInt32();
 				break;
 			}
 		}

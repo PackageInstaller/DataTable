@@ -19,49 +19,49 @@ public class DramaSceneOverlay : DramaBase
 
 	private static int miShaderHash = 0;
 
-	public override bool TryGet(string _1, ref float _1)
+	public override bool TryGet(string p1, ref float p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "duration":
-			_1 = mfFadeDurationTime;
+			p2 = mfFadeDurationTime;
 			return true;
 		case "start":
-			_1 = mfFadeStartTime;
+			p2 = mfFadeStartTime;
 			return true;
 		default:
-			return base.TryGet(_1, ref _1);
+			return base.TryGet(p1, ref p2);
 		}
 	}
 
-	public override void Set(string _1, float _1)
+	public override void Set(string p1, float p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "duration":
-			mfFadeDurationTime = _1;
+			mfFadeDurationTime = p2;
 			break;
 		case "start":
-			mfFadeStartTime = _1;
+			mfFadeStartTime = p2;
 			break;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
 	{
 		bool result = false;
-		Vector3  = new Vector3(0.5f, 0.5f, 0.5f);
-		if (TryGet("color", ref ))
+		Vector3 p = new Vector3(0.5f, 0.5f, 0.5f);
+		if (TryGet("color", ref p))
 		{
-			mDestColor = new Color(.x, .y, .z);
+			mDestColor = new Color(p.x, p.y, p.z);
 			result = true;
 		}
 		base.ParseData();
 		return result;
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		SetColorGlobalReverse();
 	}
@@ -95,12 +95,12 @@ public class DramaSceneOverlay : DramaBase
 			mSequence.Kill();
 		}
 		mSequence = DOTween.Sequence();
-		mSequence.Append(DOTween.To(() => mCurrentColor, (Color color) =>
+		mSequence.Append(DOTween.To(() => mCurrentColor, (Color p1) =>
 		{
-			mCurrentColor = color;
-		}, mDestColor, mfFadeStartTime).SetEase(Ease.OutCubic)).AppendInterval(mfFadeDurationTime).Append(DOTween.To(() => mCurrentColor, (Color color) =>
+			mCurrentColor = p1;
+		}, mDestColor, mfFadeStartTime).SetEase(Ease.OutCubic)).AppendInterval(mfFadeDurationTime).Append(DOTween.To(() => mCurrentColor, (Color p1) =>
 		{
-			mCurrentColor = color;
+			mCurrentColor = p1;
 		}, Color.white, mfFadeStartTime).SetUpdate(isIndependentUpdate: true).SetEase(Ease.InCubic))
 			.OnComplete(OnSequenceEnd);
 	}

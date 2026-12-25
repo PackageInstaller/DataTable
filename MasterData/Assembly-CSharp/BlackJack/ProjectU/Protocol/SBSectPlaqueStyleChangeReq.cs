@@ -44,11 +44,11 @@ public sealed class SBSectPlaqueStyleChangeReq : IMessage<SBSectPlaqueStyleChang
 	}
 
 	[DebuggerNonUserCode]
-	public SBSectPlaqueStyleChangeReq(SBSectPlaqueStyleChangeReq _1)
+	public SBSectPlaqueStyleChangeReq(SBSectPlaqueStyleChangeReq p1)
 		: this()
 	{
-		PlaqueStyleId_ = _1.PlaqueStyleId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PlaqueStyleId_ = p1.PlaqueStyleId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class SBSectPlaqueStyleChangeReq : IMessage<SBSectPlaqueStyleChang
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SBSectPlaqueStyleChangeReq);
+		return Equals(p1 as SBSectPlaqueStyleChangeReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SBSectPlaqueStyleChangeReq _1)
+	public bool Equals(SBSectPlaqueStyleChangeReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PlaqueStyleId != _1.PlaqueStyleId)
+		if (PlaqueStyleId != p1.PlaqueStyleId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class SBSectPlaqueStyleChangeReq : IMessage<SBSectPlaqueStyleChang
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PlaqueStyleId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PlaqueStyleId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PlaqueStyleId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class SBSectPlaqueStyleChangeReq : IMessage<SBSectPlaqueStyleChang
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SBSectPlaqueStyleChangeReq _1)
+	public void MergeFrom(SBSectPlaqueStyleChangeReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PlaqueStyleId != 0)
+			if (p1.PlaqueStyleId != 0)
 			{
-				PlaqueStyleId = _1.PlaqueStyleId;
+				PlaqueStyleId = p1.PlaqueStyleId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				PlaqueStyleId = _1.ReadInt32();
+				PlaqueStyleId = p1.ReadInt32();
 			}
 		}
 	}

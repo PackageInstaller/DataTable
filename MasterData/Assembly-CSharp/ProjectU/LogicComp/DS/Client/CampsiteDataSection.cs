@@ -7,11 +7,11 @@ namespace ProjectU.LogicComp.DS.Client;
 
 public class CampsiteDataSection : CampsiteDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		CampDataSectionNtf campDataSectionNtf = _1 as CampDataSectionNtf;
-		_0024Lcb((ushort)campDataSectionNtf.Version);
+		CampDataSectionNtf campDataSectionNtf = p1 as CampDataSectionNtf;
+		_0024QCb((ushort)campDataSectionNtf.Version);
 		m_playerExp = campDataSectionNtf.PlayerExp;
 		m_playerLevel = campDataSectionNtf.PlayerLevel;
 		m_rewardReceivedCampGroup.AddRange(campDataSectionNtf.RewardReceivedCampGroup);

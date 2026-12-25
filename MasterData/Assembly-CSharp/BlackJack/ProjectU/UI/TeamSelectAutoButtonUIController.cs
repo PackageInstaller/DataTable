@@ -38,15 +38,15 @@ public class TeamSelectAutoButtonUIController : UIControllerBase
 		}
 	}
 
-	public void SetState(EState _1)
+	public void SetState(EState p1)
 	{
-		m_curState = _1;
-		m_mainStateCtrl.SetToUIStateExtra(GetStateName(_1));
+		m_curState = p1;
+		m_mainStateCtrl.SetToUIStateExtra(GetStateName(p1));
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.Normal => "Normal", 
 			EState.Disable => "Grey", 

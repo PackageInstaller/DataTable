@@ -19,11 +19,11 @@ public sealed class CharacterEquipEnchanteNetTask : NetWorkTaskBase
 
 	public List<CommonPropertyInfo> Properties => null;
 
-	public CharacterEquipEnchanteNetTask(int _1, long _1, bool _1 = true)
+	public CharacterEquipEnchanteNetTask(int p1, long p2, bool p3 = true)
 	{
-		m_charId = _1;
-		m_scrollInstanceId = _1;
-		m_isRecycle = _1;
+		m_charId = p1;
+		m_scrollInstanceId = p2;
+		m_isRecycle = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,11 +44,11 @@ public sealed class CharacterEquipEnchanteNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCharacterEquipEnhanceAck(int _1, int _1, long _1, bool _1)
+	private void OnCharacterEquipEnhanceAck(int p1, int p2, long p3, bool p4)
 	{
-		Result = _1;
-		m_charId = _1;
-		m_scrollInstanceId = _1;
+		Result = p1;
+		m_charId = p2;
+		m_scrollInstanceId = p3;
 		Stop();
 	}
 

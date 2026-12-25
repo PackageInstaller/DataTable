@@ -27,13 +27,13 @@ public class CaveRaidRewardPreviewUIController : UIControllerBase
 		m_pool.Init(OnItemInit);
 	}
 
-	public void UpdateView(CaveRaidInfo _1)
+	public void UpdateView(CaveRaidInfo p1)
 	{
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 		m_pool.ReleaseAll();
-		for (int i = 0; i < _1.chapterList.Count; i++)
+		for (int i = 0; i < p1.chapterList.Count; i++)
 		{
-			CaveRaidChapterInfo caveRaidChapterInfo = _1.chapterList.get_Item(i);
+			CaveRaidChapterInfo caveRaidChapterInfo = p1.chapterList.get_Item(i);
 			if (caveRaidChapterInfo.config != null)
 			{
 				m_pool.FetchComponent<CaveRaidRewardPreviewItemUIController>().UpdateView(i, caveRaidChapterInfo);
@@ -43,15 +43,15 @@ public class CaveRaidRewardPreviewUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		CaveRaidRewardPreviewItemUIController caveRaidRewardPreviewItemUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidRewardPreviewItemUIController>(_1.obj);
-		_1.AddComponent(caveRaidRewardPreviewItemUIController);
+		CaveRaidRewardPreviewItemUIController p2 = GameObjectUtility.AddControllerToGameObject<CaveRaidRewardPreviewItemUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
 	private void OnCloseBtnClicked()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			if (actionOnCloseEnd != null)
 			{

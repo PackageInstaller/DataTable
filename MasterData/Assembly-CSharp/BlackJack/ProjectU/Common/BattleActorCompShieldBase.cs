@@ -5,23 +5,23 @@ using ProjectU.LogicBase.Common;
 
 namespace BlackJack.ProjectU.Common;
 
-public class BattleActorCompShieldBase(IBattleActorCompOwner _1) : BattleActorCompBase(_1), IBattleActorCompShield, IBattleActorComp, ICommonActorComp, IBattleActorShield, IBufProvider, ILogicEventListener
+public class BattleActorCompShieldBase(IBattleActorCompOwner p1) : BattleActorCompBase(p1), IBattleActorCompShield, IBattleActorComp, ICommonActorComp, IBattleActorShield, IBufProvider, ILogicEventListener
 {
 	protected ICommonActorCompShield m_compShieldCommon;
 
-	private IBattleActorCompBufContainer _0024yN;
+	private IBattleActorCompBufContainer _0024Do;
 
 	protected ConfigDataBattleActorShieldInfo m_shieldConfInfo;
 
-	private int[] _0024YN;
+	private int[] _0024eo;
 
-	private int _0024zN;
+	private int _0024Eo;
 
-	private int[] _0024ZN;
+	private int[] _0024fo;
 
-	private int _0024ao;
+	private int _0024Fo;
 
-	private int _0024Ao;
+	private int _0024go;
 
 	protected int m_curHp;
 
@@ -29,109 +29,109 @@ public class BattleActorCompShieldBase(IBattleActorCompOwner _1) : BattleActorCo
 
 	protected int m_oldHpMax;
 
-	private LogicEventCategory _0024bo = LogicEventCategory.LogicEventCategory_Battle;
+	private LogicEventCategory _0024Go = LogicEventCategory.LogicEventCategory_Battle;
 
-	private int _0024Bo = -1;
+	private int _0024ho = -1;
 
 	protected bool m_hasExtraLifeTime;
 
 	protected bool m_delayShieldBroken;
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		m_compShieldCommon = m_owner._0024OfC();
-		_0024yN = m_owner._0024TsC();
-		m_shieldConfInfo = m_compShieldCommon._0024yoC();
+		m_compShieldCommon = m_owner._0024kgC();
+		_0024Do = m_owner._0024stC();
+		m_shieldConfInfo = m_compShieldCommon._0024WpC();
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		m_owner._0024QsC()._0024rFC(this);
-		_0024yN._0024CNC(this);
-		if (m_compShieldCommon._0024xoC())
+		m_owner._0024ptC()._0024MGC(this);
+		_0024Do._0024bOC(this);
+		if (m_compShieldCommon._0024VpC())
 		{
-			_0024YN = m_shieldConfInfo.AttachBufIdOnRestore.ToArray();
-			_0024ZN = m_shieldConfInfo.AttachBufIdOnBroken.ToArray();
-			_0024zN = m_shieldConfInfo.DisperseBufCategorySetId;
-			_0024ao = ((m_shieldConfInfo.RestoreInterval == -1) ? int.MaxValue : m_shieldConfInfo.RestoreInterval);
+			_0024eo = m_shieldConfInfo.AttachBufIdOnRestore.ToArray();
+			_0024fo = m_shieldConfInfo.AttachBufIdOnBroken.ToArray();
+			_0024Eo = m_shieldConfInfo.DisperseBufCategorySetId;
+			_0024Fo = ((m_shieldConfInfo.RestoreInterval == -1) ? int.MaxValue : m_shieldConfInfo.RestoreInterval);
 		}
-		_0024aBA(_1: false);
-		m_oldHpMax = _0024zjC();
+		_0024eBA(p1: false);
+		m_oldHpMax = _0024xkC();
 		return true;
 	}
 
-	public bool _0024VjC()
+	public bool _0024TkC()
 	{
-		return m_compShieldCommon._0024xoC();
+		return m_compShieldCommon._0024VpC();
 	}
 
-	public bool _0024wjC()
+	public bool _0024ukC()
 	{
 		return m_curHp == 0;
 	}
 
-	public bool _0024WjC()
+	public bool _0024UkC()
 	{
-		if (!_0024wjC())
+		if (!_0024ukC())
 		{
 			return false;
 		}
-		return _0024Ao > m_env._0024izC();
+		return _0024go > m_env._0024jad();
 	}
 
-	public int _0024xjC()
+	public int _0024vkC()
 	{
-		if (_0024WjC())
+		if (_0024UkC())
 		{
-			return _0024Ao - m_env._0024izC();
+			return _0024go - m_env._0024jad();
 		}
 		return 0;
 	}
 
-	public int _0024XjC()
+	public int _0024VkC()
 	{
 		return m_curHp;
 	}
 
-	public int _0024yjC()
+	public int _0024wkC()
 	{
 		return m_initHp;
 	}
 
-	public void _0024YjC(int _1)
+	public void _0024WkC(int p1)
 	{
-		if (m_curHp != _1 && _0024Bo != 0)
+		if (m_curHp != p1 && _0024ho != 0)
 		{
-			m_curHp = _1;
-			_0024YbA();
+			m_curHp = p1;
+			_0024CBA();
 			if (m_curHp == 0)
 			{
-				_0024CBA(false);
+				_0024GBA(p1: false);
 			}
 			else
 			{
-				_0024DBA();
+				_0024HBA();
 			}
 		}
 	}
 
-	public virtual int _0024zjC()
+	public virtual int _0024xkC()
 	{
 		return 0;
 	}
 
-	public void _0024ZjC()
+	public void _0024XkC()
 	{
-		int num = _0024zjC();
+		int num = _0024xkC();
 		if (num != m_oldHpMax)
 		{
 			if (num > m_oldHpMax && m_curHp != 0)
@@ -145,68 +145,68 @@ public class BattleActorCompShieldBase(IBattleActorCompOwner _1) : BattleActorCo
 				m_curHp = num;
 			}
 			m_oldHpMax = num;
-			_0024DBA();
+			_0024HBA();
 		}
 	}
 
-	public virtual int _0024aJC(HealInfo _1)
+	public virtual int _0024ykC(HealInfo p1)
 	{
 		return 0;
 	}
 
-	protected void _0024YbA()
+	protected void _0024CBA()
 	{
-		int num = _0024zjC();
+		int num = _0024xkC();
 		if (m_curHp > num)
 		{
 			m_curHp = num;
 		}
 	}
 
-	public virtual void _0024rrC(DamageInfo _1)
+	public virtual void _0024PsC(DamageInfo p1)
 	{
 	}
 
-	public virtual void _0024RrC(DamageInfo _1)
+	public virtual void _0024qsC(DamageInfo p1)
 	{
 	}
 
-	public virtual void _0024srC(bool _1, int _1)
+	public virtual void _0024QsC(bool p1, int p2)
 	{
 	}
 
-	protected void _0024zbA(DamageInfo _1, int _1)
+	protected void _0024dBA(DamageInfo p1, int p2)
 	{
-		if (_1 > m_curHp)
+		if (p2 > m_curHp)
 		{
-			_1.m_shieldDamage = m_curHp;
-			_1.m_damage = _1 - m_curHp;
+			p1.m_shieldDamage = m_curHp;
+			p1.m_damage = p2 - m_curHp;
 		}
 		else
 		{
-			_1.m_shieldDamage = _1;
-			_1.m_damage = 0;
+			p1.m_shieldDamage = p2;
+			p1.m_damage = 0;
 		}
-		m_curHp -= _1.m_shieldDamage;
+		m_curHp -= p1.m_shieldDamage;
 		if (m_curHp < 0)
 		{
 			m_curHp = 0;
 		}
-		if (_0024wjC())
+		if (_0024ukC())
 		{
 			m_delayShieldBroken = true;
 		}
 	}
 
-	private void _0024ZbA()
+	private void _0024DBA()
 	{
-		if (m_shieldConfInfo.RestoreInterval != -1 && _0024wjC() && m_env._0024izC() >= _0024Ao)
+		if (m_shieldConfInfo.RestoreInterval != -1 && _0024ukC() && m_env._0024jad() >= _0024go)
 		{
-			_0024ABA();
+			_0024EBA();
 		}
 	}
 
-	private void _0024aBA(bool _1 = true)
+	private void _0024eBA(bool p1 = true)
 	{
 		if (m_shieldConfInfo.HpWhenBattleBegin == 0)
 		{
@@ -214,221 +214,221 @@ public class BattleActorCompShieldBase(IBattleActorCompOwner _1) : BattleActorCo
 		}
 		else if (m_shieldConfInfo.HpWhenBattleBegin == 1)
 		{
-			m_curHp = _0024zjC();
+			m_curHp = _0024xkC();
 		}
-		if (_1)
+		if (p1)
 		{
-			_0024DBA();
+			_0024HBA();
 		}
 		m_initHp = m_curHp;
 	}
 
-	private void _0024ABA()
+	private void _0024EBA()
 	{
-		m_curHp = _0024zjC();
+		m_curHp = _0024xkC();
 		BattleActorChar battleActorChar = m_owner as BattleActorChar;
-		battleActorChar._0024Cab();
-		battleActorChar._0024uZA(battleActorChar);
-		battleActorChar._0024Cab();
-		for (int i = 0; i < _0024YN.Length; i++)
+		battleActorChar._0024hAb();
+		battleActorChar._0024Yab(battleActorChar);
+		battleActorChar._0024hAb();
+		for (int i = 0; i < _0024eo.Length; i++)
 		{
-			_0024yN._0024EGC(_0024YN[i], 1, -1, BufSrcType.ShieldApply, m_owner as BattleActorChar, null, null, null);
+			_0024Do._0024AHC(_0024eo[i], 1, -1, BufSrcType.ShieldApply, m_owner as BattleActorChar, null, null, null);
 		}
-		for (int j = 0; j < _0024ZN.Length; j++)
+		for (int j = 0; j < _0024fo.Length; j++)
 		{
-			_0024yN._0024FGC(_0024ZN[j]);
+			_0024Do._0024BHC(_0024fo[j]);
 		}
-		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024zN);
+		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024Eo);
 		if (configDataBufCategorySetInfo != null)
 		{
-			_0024yN._0024hGC(configDataBufCategorySetInfo.Categories, -1, _1: false, null, _1: false);
+			_0024Do._0024dHC(configDataBufCategorySetInfo.Categories, -1, p3: false);
 		}
-		_0024Ao = int.MaxValue;
+		_0024go = int.MaxValue;
 	}
 
-	public int _0024AJC()
+	public int _0024YkC()
 	{
-		return _0024Bo;
+		return _0024ho;
 	}
 
-	protected void _0024bBA()
+	protected void _0024fBA()
 	{
-		if (m_env._0024iDd() == m_owner)
+		if (m_env._0024kEd() == m_owner)
 		{
 			m_hasExtraLifeTime = true;
 		}
 	}
 
-	public void _0024bJC(int _1)
+	public void _0024zkC(int p1)
 	{
-		_0024bBA();
-		if (_0024Bo != _1 && _0024Bo >= -1)
+		_0024fBA();
+		if (_0024ho != p1 && _0024ho >= -1)
 		{
-			_0024Bo = _1;
-			if (_0024Bo == 0 && m_curHp > 0)
+			_0024ho = p1;
+			if (_0024ho == 0 && m_curHp > 0)
 			{
 				m_curHp = 0;
-				_0024CBA(false);
+				_0024GBA(p1: false);
 			}
 		}
 	}
 
-	public void _0024BJC(int _1)
+	public void _0024ZkC(int p1)
 	{
-		_0024bBA();
-		if (_0024Bo == -1 || _0024Bo < 0)
+		_0024fBA();
+		if (_0024ho == -1 || _0024ho < 0)
 		{
 			return;
 		}
-		if (_1 >= 0)
+		if (p1 >= 0)
 		{
-			_0024Bo += _1;
+			_0024ho += p1;
 			return;
 		}
-		int num = -_1;
+		int num = -p1;
 		for (int i = 0; i < num; i++)
 		{
-			_0024BBA();
+			_0024FBA();
 		}
-		if (!_0024wjC())
+		if (!_0024ukC())
 		{
-			_0024eBA();
+			_0024iBA();
 		}
 	}
 
-	public void _0024cJC()
+	public void _0024aKC()
 	{
 		if (m_curHp > 0)
 		{
-			int num = -m_curHp;
+			int p = -m_curHp;
 			m_curHp = 0;
-			_0024CBA(_1: false, num);
+			_0024GBA(p1: false, p);
 		}
 	}
 
-	public void _0024CJC()
+	public void _0024ZGC()
 	{
 		if (m_delayShieldBroken)
 		{
-			_0024CBA(false);
+			_0024GBA(p1: false);
 		}
 	}
 
-	public void _0024BBA(bool _1 = false)
+	public void _0024FBA(bool p1 = false)
 	{
-		if (_1)
+		if (p1)
 		{
-			_0024CJC();
+			_0024ZGC();
 		}
-		if (_0024Bo > 0)
+		if (_0024ho > 0)
 		{
-			if (_1 && m_hasExtraLifeTime)
+			if (p1 && m_hasExtraLifeTime)
 			{
 				m_hasExtraLifeTime = false;
 			}
 			else
 			{
-				_0024Bo--;
+				_0024ho--;
 			}
-			if (_0024cBA() && m_curHp > 0)
+			if (_0024gBA() && m_curHp > 0)
 			{
 				m_curHp = 0;
-				_0024CBA(_1);
+				_0024GBA(p1);
 			}
 		}
 	}
 
-	public bool _0024cBA()
+	public bool _0024gBA()
 	{
-		return _0024Bo == 0;
+		return _0024ho == 0;
 	}
 
-	public BufSrcType _0024KnC()
+	public BufSrcType _0024joC()
 	{
 		return BufSrcType.ShieldApply;
 	}
 
-	public IEnumerable<int> _0024lnC()
+	public IEnumerable<int> _0024JoC()
 	{
-		return _0024YN;
+		return _0024eo;
 	}
 
-	private LogicEventCategory _0024SrC()
+	private LogicEventCategory _0024rsC()
 	{
-		return _0024bo;
+		return _0024Go;
 	}
 
-	LogicEventCategory ILogicEventListener._0024wOC()
+	LogicEventCategory ILogicEventListener._0024UPC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $SrC
-		return this._0024SrC();
+		//ILSpy generated this explicit interface implementation from .override directive in $rsC
+		return this._0024rsC();
 	}
 
-	private void _0024trC(LogicEvent _1)
+	private void _0024RsC(LogicEvent p1)
 	{
-		if (_1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_CampStart)
+		if (p1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_CampStart)
 		{
-			_0024ZbA();
+			_0024DBA();
 		}
-		else if (_1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_BattleStart)
+		else if (p1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_BattleStart)
 		{
-			_0024aBA();
+			_0024eBA();
 		}
-		else if (_1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_PostActionExec && !m_compBasicCtx._0024IFC())
+		else if (p1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_PostActionExec && !m_compBasicCtx._0024eGC())
 		{
-			_0024BBA(_1: true);
-			if (!_0024wjC())
+			_0024FBA(p1: true);
+			if (!_0024ukC())
 			{
-				_0024eBA();
+				_0024iBA();
 			}
 		}
 	}
 
-	void ILogicEventListener._0024WOC(LogicEvent _1)
+	void ILogicEventListener._0024vPC(LogicEvent p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $trC
-		this._0024trC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $RsC
+		this._0024RsC(p1);
 	}
 
-	protected void _0024CBA(bool _1, int _1 = 0)
+	protected void _0024GBA(bool p1, int p2 = 0)
 	{
-		DebugUtility._0024qdb("[Battle][Shield] char:{0} shield broken, hpChange:{1}", m_compBasicCtx._0024AFC(), _1);
+		DebugUtility._0024VDb("[Battle][Shield] char:{0} shield broken, hpChange:{1}", m_compBasicCtx._0024wgC(), p2);
 		if (!m_delayShieldBroken)
 		{
 			BattleActorChar battleActorChar = m_owner as BattleActorChar;
-			battleActorChar._0024Cab();
-			battleActorChar._0024UZA(battleActorChar, _1 ? 1 : 0, _1);
-			battleActorChar._0024Cab();
+			battleActorChar._0024hAb();
+			battleActorChar._0024zab(battleActorChar, p1 ? 1 : 0, p2);
+			battleActorChar._0024hAb();
 		}
 		m_delayShieldBroken = false;
-		for (int i = 0; i < _0024YN.Length; i++)
+		for (int i = 0; i < _0024eo.Length; i++)
 		{
-			_0024yN._0024FGC(_0024YN[i]);
+			_0024Do._0024BHC(_0024eo[i]);
 		}
-		for (int j = 0; j < _0024ZN.Length; j++)
+		for (int j = 0; j < _0024fo.Length; j++)
 		{
-			_0024yN._0024EGC(_0024ZN[j], 1, -1, BufSrcType.ShieldApply, m_owner as BattleActorChar, null, null, null);
+			_0024Do._0024AHC(_0024fo[j], 1, -1, BufSrcType.ShieldApply, m_owner as BattleActorChar, null, null, null);
 		}
-		_0024Ao = m_env._0024izC() + _0024ao;
-		_0024dBA();
+		_0024go = m_env._0024jad() + _0024Fo;
+		_0024hBA();
 	}
 
-	private void _0024dBA()
+	private void _0024hBA()
 	{
-		_0024yN._0024tgC(BufFuncType.BufFuncType_AttachBuf4SelfOnShieldBreak, _1: true);
+		_0024Do._0024phC(BufFuncType.BufFuncType_AttachBuf4SelfOnShieldBreak, p2: true);
 	}
 
-	protected void _0024DBA()
+	protected void _0024HBA()
 	{
 		BattleActorChar battleActorChar = m_owner as BattleActorChar;
-		battleActorChar._0024Qab(battleActorChar, battleActorChar._0024zFC(), battleActorChar.GetCurrHp());
+		battleActorChar._0024vAb(battleActorChar, battleActorChar._0024UGC(), battleActorChar.GetCurrHp());
 	}
 
-	protected void _0024eBA()
+	protected void _0024iBA()
 	{
 		BattleActorChar battleActorChar = m_owner as BattleActorChar;
-		battleActorChar._0024Cab();
-		battleActorChar._0024vZA(battleActorChar);
-		battleActorChar._0024Cab();
+		battleActorChar._0024hAb();
+		battleActorChar._0024Zab(battleActorChar);
+		battleActorChar._0024hAb();
 	}
 }

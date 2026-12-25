@@ -39,28 +39,28 @@ public class HuanShouPropertyGroupUIController : UIControllerBase
 	[AutoBind("./HuiXinGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_criticalGroup;
 
-	public static HuanShouPropertyGroupUIController Create(GameObject _1)
+	public static HuanShouPropertyGroupUIController Create(GameObject p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<HuanShouPropertyGroupUIController>(_1);
+		return GameObjectUtility.AddControllerToGameObject<HuanShouPropertyGroupUIController>(p1);
 	}
 
-	public void Refresh(ISBSectHuanShouCrystalInstance _1)
+	public void Refresh(ISBSectHuanShouCrystalInstance p1)
 	{
 		for (int i = 0; i < m_propItemCtrls.Length; i++)
 		{
 			m_propItemCtrls[i].SetActiveSafely(i < m_propertyArr.Length);
 			if (i < m_propertyArr.Length)
 			{
-				m_propItemCtrls[i].Refresh(m_propertyArr[i], _1);
+				m_propItemCtrls[i].Refresh(m_propertyArr[i], p1);
 			}
 		}
 	}
 
-	public HuanShouPropertyItemUIController GetPropCtrl(PropertiesId _1)
+	public HuanShouPropertyItemUIController GetPropCtrl(PropertiesId p1)
 	{
 		for (int i = 0; i < m_propertyArr.Length; i++)
 		{
-			if (m_propertyArr[i] == _1)
+			if (m_propertyArr[i] == p1)
 			{
 				if (i >= m_propItemCtrls.Length)
 				{

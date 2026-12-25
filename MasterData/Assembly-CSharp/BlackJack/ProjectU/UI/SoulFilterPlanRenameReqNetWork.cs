@@ -9,10 +9,10 @@ internal class SoulFilterPlanRenameReqNetWork : NetWorkTaskBase
 
 	private string m_name;
 
-	public SoulFilterPlanRenameReqNetWork(int _1, string _1)
+	public SoulFilterPlanRenameReqNetWork(int p1, string p2)
 	{
-		m_index = _1;
-		m_name = _1;
+		m_index = p1;
+		m_name = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -43,9 +43,9 @@ internal class SoulFilterPlanRenameReqNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -47,23 +47,23 @@ public class PeakArenaRewardUIController : UIControllerBase
 
 	public UIProcess CreateShowUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateCloseUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void UpdateContent()
 	{
-		PeakArenaPlayerInfo peakArenaPlayerInfo = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024AFD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024CGD();
 		if (m_RwdItemList.m_ItemList.Count == 0)
 		{
 			List<KeyValuePair<int, ConfigDataPeakArenaDanInfo>> list = ConfigDataLoader.Instance.GetAllConfigDataPeakArenaDanInfo().ToList();
-			list.Sort((KeyValuePair<int, ConfigDataPeakArenaDanInfo> keyValuePair2, KeyValuePair<int, ConfigDataPeakArenaDanInfo> keyValuePair3) => -(keyValuePair2.Key - keyValuePair3.Key));
+			list.Sort((KeyValuePair<int, ConfigDataPeakArenaDanInfo> p1, KeyValuePair<int, ConfigDataPeakArenaDanInfo> p2) => -(p1.Key - p2.Key));
 			for (int num = 0; num < list.Count; num++)
 			{
 				KeyValuePair<int, ConfigDataPeakArenaDanInfo> keyValuePair = list.get_Item(num);
@@ -90,7 +90,7 @@ public class PeakArenaRewardUIController : UIControllerBase
 
 	private void UpdateTipText()
 	{
-		m_tipText.SetActiveSafely(_1: true);
+		m_tipText.SetActiveSafely(p2: true);
 		int peakArenaCurrentSeasonId = PeakArenaDataUtils.GetPeakArenaCurrentSeasonId();
 		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(peakArenaCurrentSeasonId);
 		if (configDataPeakArenaSeasonInfo == null || configDataPeakArenaSeasonInfo.LadderFinishDate <= PeakArenaDataUtils.GetCurrServerTime())

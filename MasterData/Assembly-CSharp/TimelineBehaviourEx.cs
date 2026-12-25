@@ -6,9 +6,9 @@ public class TimelineBehaviourEx : PlayableBehaviour
 {
 	protected TimelineClipEx m_clip;
 
-	public void Init(TimelineClipEx _1)
+	public void Init(TimelineClipEx p1)
 	{
-		m_clip = _1;
+		m_clip = p1;
 		OnInit();
 	}
 

@@ -46,61 +46,61 @@ public class CharacterLifeItemController : MonoBehaviour
 		m_button.onClick.AddListener(OnItemClick);
 	}
 
-	public void UpdateView(CharacterShowInfo _1, ConfigDataCharacterLifeData _1)
+	public void UpdateView(CharacterShowInfo p1, ConfigDataCharacterLifeData p2)
 	{
-		if (_1 != null && _1 != null)
+		if (p2 != null && p1 != null)
 		{
-			lifeData = _1;
-			bool flag = CharacterLifeRedMarkUtil.HaveReaded(_1);
-			UpdateInfo(ConfigDataUtils._0024MGb(_1.TitleStrKey), ConfigDataUtils._0024MGb(_1.SmallTitleStrKey), flag, _1.UnlockValue);
+			lifeData = p2;
+			bool p3 = CharacterLifeRedMarkUtil.HaveReaded(p2);
+			UpdateInfo(ConfigDataUtils._0024Shb(p2.TitleStrKey), ConfigDataUtils._0024Shb(p2.SmallTitleStrKey), p3, p2.UnlockValue);
 		}
 	}
 
-	public void UpdateView(CharacterShowInfo _1, ConfigDataCharacterPerformanceInfo _1, int _1)
+	public void UpdateView(CharacterShowInfo p1, ConfigDataCharacterPerformanceInfo p2, int p3)
 	{
-		if (_1 != null && _1 != null)
+		if (p2 != null && p1 != null)
 		{
-			voiceData = _1;
-			bool flag = CharacterLifeRedMarkUtil.HaveReaded(_1);
-			string text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-			UpdateInfo(text, string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLifeVoiceItem), UIUtility.GetChineseNumbers(_1 + 1)), flag, voiceData.UnlockValue);
+			voiceData = p2;
+			bool p4 = CharacterLifeRedMarkUtil.HaveReaded(p2);
+			string p5 = ConfigDataUtils._0024Shb(p2.NameStrKey);
+			UpdateInfo(p5, string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterLifeVoiceItem), UIUtility.GetChineseNumbers(p3 + 1)), p4, voiceData.UnlockValue);
 		}
 	}
 
-	private void UpdateInfo(string _1, string _1, bool _1, List<ConditionInfo> _1)
+	private void UpdateInfo(string p1, string p2, bool p3, List<ConditionInfo> p4)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext))
 		{
 			return;
 		}
-		isUnlock = projectUPlayerContext.GamePlayer._0024aPD(_1, out var _);
+		isUnlock = projectUPlayerContext.GamePlayer._0024cQD(p4, out var _);
 		m_descStateCtrl.SetToUIStateExtra(isUnlock ? "Normal" : "Lock");
 		if (!isUnlock)
 		{
-			foreach (ConditionInfo item in _1)
+			foreach (ConditionInfo item in p4)
 			{
-				int _3 = 0;
-				if (!projectUPlayerContext.GamePlayer._0024ZpD(item, out _3))
+				int p6 = 0;
+				if (!projectUPlayerContext.GamePlayer._0024BQD(item, out p6))
 				{
 					string text = ((voiceData != null) ? voiceData.UnlockDesc : string.Empty);
 					if (item.CondType != ConditionType.ConditionType_UnrealSeaAnniseraryActionCompleted)
 					{
-						text = ConditionDescribe.GetStringFromCondition(item, _3);
+						text = ConditionDescribe.GetStringFromCondition(item, p6);
 					}
 					m_lockText.text = text;
 					break;
 				}
 			}
 		}
-		bool flag = isUnlock && !_1;
-		m_redMark.SetActiveSafely(flag);
-		m_nameText.text = _1;
-		m_numberText.text = _1;
+		bool p7 = isUnlock && !p3;
+		m_redMark.SetActiveSafely(p7);
+		m_nameText.text = p1;
+		m_numberText.text = p2;
 	}
 
 	private void OnItemClick()
 	{
-		m_redMark.SetActiveSafely(_1: false);
+		m_redMark.SetActiveSafely(p2: false);
 		if (lifeData != null && EventOnTextItemClick != null)
 		{
 			EventOnTextItemClick(lifeData);

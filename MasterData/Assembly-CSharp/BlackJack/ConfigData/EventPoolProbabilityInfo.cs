@@ -61,12 +61,12 @@ public sealed class EventPoolProbabilityInfo : IMessage<EventPoolProbabilityInfo
 	}
 
 	[DebuggerNonUserCode]
-	public EventPoolProbabilityInfo(EventPoolProbabilityInfo _1)
+	public EventPoolProbabilityInfo(EventPoolProbabilityInfo p1)
 		: this()
 	{
-		PoolType_ = _1.PoolType_;
-		Probability_ = _1.Probability_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PoolType_ = p1.PoolType_;
+		Probability_ = p1.Probability_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class EventPoolProbabilityInfo : IMessage<EventPoolProbabilityInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as EventPoolProbabilityInfo);
+		return Equals(p1 as EventPoolProbabilityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(EventPoolProbabilityInfo _1)
+	public bool Equals(EventPoolProbabilityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PoolType != _1.PoolType)
+		if (PoolType != p1.PoolType)
 		{
 			return false;
 		}
-		if (Probability != _1.Probability)
+		if (Probability != p1.Probability)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class EventPoolProbabilityInfo : IMessage<EventPoolProbabilityInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PoolType != HomeTravelEventPoolType.HomeTravelEventPoolType_None)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)PoolType);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)PoolType);
 		}
 		if (Probability != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Probability);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Probability);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class EventPoolProbabilityInfo : IMessage<EventPoolProbabilityInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(EventPoolProbabilityInfo _1)
+	public void MergeFrom(EventPoolProbabilityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PoolType != HomeTravelEventPoolType.HomeTravelEventPoolType_None)
+			if (p1.PoolType != HomeTravelEventPoolType.HomeTravelEventPoolType_None)
 			{
-				PoolType = _1.PoolType;
+				PoolType = p1.PoolType;
 			}
-			if (_1.Probability != 0)
+			if (p1.Probability != 0)
 			{
-				Probability = _1.Probability;
+				Probability = p1.Probability;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PoolType_ = (HomeTravelEventPoolType)_1.ReadEnum();
+				PoolType_ = (HomeTravelEventPoolType)p1.ReadEnum();
 				break;
 			case 16u:
-				Probability = _1.ReadInt32();
+				Probability = p1.ReadInt32();
 				break;
 			}
 		}

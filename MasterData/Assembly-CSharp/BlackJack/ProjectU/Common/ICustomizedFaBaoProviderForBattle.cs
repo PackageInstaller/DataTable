@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICustomizedFaBaoProviderForBattle
 {
-	IEnumerable<BattleType> _0024aKd();
+	IEnumerable<BattleType> _0024cLd();
 
-	bool _0024AKd(BattleType _1);
+	bool _0024CLd(BattleType p1);
 
-	void _0024bKd(BattleType _1, PlayerTeamBattleFormationInfo _1);
+	void _0024dLd(BattleType p1, PlayerTeamBattleFormationInfo p2);
 
-	bool _0024BKd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1);
+	bool _0024DLd(BattleType p1, PlayerTeamBattleFormationInfo p2, out int p3);
 }

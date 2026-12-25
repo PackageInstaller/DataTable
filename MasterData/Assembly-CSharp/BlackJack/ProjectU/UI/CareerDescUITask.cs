@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CareerDescUITask(string _1) : UITask(typeof(CareerDescUITask).Name)
+public class CareerDescUITask(string p1) : UITask(typeof(CareerDescUITask).Name)
 {
 	private static string ParamKey_CareerType = "CareerType";
 
@@ -51,13 +51,13 @@ public class CareerDescUITask(string _1) : UITask(typeof(CareerDescUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CareerDescUITask StartUITask(CareerType _1, Vector2 _1, GameObject _1, Action _1)
+	public static CareerDescUITask StartUITask(CareerType p1, Vector2 p2, GameObject p3, Action p4)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CareerDescUITask).Name);
-		uIIntentCustom.SetParam(ParamKey_CareerType, _1);
-		uIIntentCustom.SetParam(ParamKey_Pivot, _1);
-		uIIntentCustom.SetParam(ParamKey_PosObj, _1);
-		uIIntentCustom.SetParam(ParamKey_ActionOnClose, _1);
+		uIIntentCustom.SetParam(ParamKey_CareerType, p1);
+		uIIntentCustom.SetParam(ParamKey_Pivot, p2);
+		uIIntentCustom.SetParam(ParamKey_PosObj, p3);
+		uIIntentCustom.SetParam(ParamKey_ActionOnClose, p4);
 		CareerDescUITask obj = UIManager.Instance.StartUITask(uIIntentCustom) as CareerDescUITask;
 		if (obj == null)
 		{
@@ -66,22 +66,22 @@ public class CareerDescUITask(string _1) : UITask(typeof(CareerDescUITask).Name)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -121,14 +121,14 @@ public class CareerDescUITask(string _1) : UITask(typeof(CareerDescUITask).Name)
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.UpdatePanel(m_careerType, m_pivot, m_posObj);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CareerDescUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (m_actionOnClose != null)
@@ -139,9 +139,9 @@ public class CareerDescUITask(string _1) : UITask(typeof(CareerDescUITask).Name)
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_careerType = uIIntentCustom.GetStructParam<CareerType>(ParamKey_CareerType);
 			m_actionOnClose = uIIntentCustom.GetClassParam<Action>(ParamKey_ActionOnClose);

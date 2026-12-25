@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class WaitPVPReplyUITask(string _1) : UITask(typeof(WaitPVPReplyUITask).Name)
+public class WaitPVPReplyUITask(string p1) : UITask(typeof(WaitPVPReplyUITask).Name)
 {
 	private WaitPVPReplyUIController m_mainCtrl;
 
@@ -47,25 +47,25 @@ public class WaitPVPReplyUITask(string _1) : UITask(typeof(WaitPVPReplyUITask).N
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartTaskWithNet(UserSummary _1, ArenaBattleMode _1, BattleType _1 = BattleType.BattleType_ArenaBattle, int _1 = 0)
+	public static void StartTaskWithNet(UserSummary p1, ArenaBattleMode p2, BattleType p3 = BattleType.BattleType_ArenaBattle, int p4 = 0)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		BattlePracticeSelectMapUITask.StartTask(_1, (int num) =>
+		BattlePracticeSelectMapUITask.StartTask(p3, (int num) =>
 		{
-			BattlePracticeInviteNetTask battlePracticeInviteNetTask = new BattlePracticeInviteNetTask(_1.UserId, (int)_1, (int)_1, _1, num);
+			BattlePracticeInviteNetTask battlePracticeInviteNetTask = new BattlePracticeInviteNetTask(p1.UserId, (int)p2, (int)p3, p4, num);
 			battlePracticeInviteNetTask.EventOnStop += (Task task) =>
 			{
 				BattlePracticeInviteNetTask battlePracticeInviteNetTask2 = task as BattlePracticeInviteNetTask;
 				if (battlePracticeInviteNetTask2.Result == 0)
 				{
 					UIIntentCustom uIIntentCustom = new UIIntentCustom("WaitPVPReplyUITask");
-					uIIntentCustom.SetParam("UserSummary", _1);
+					uIIntentCustom.SetParam("UserSummary", p1);
 					uIIntentCustom.SetParam("OverdueTime", battlePracticeInviteNetTask2.OverdueTime);
-					uIIntentCustom.SetParam("BattleType", _1);
-					uIIntentCustom.SetParam("BattleMode", _1);
+					uIIntentCustom.SetParam("BattleType", p3);
+					uIIntentCustom.SetParam("BattleMode", p4);
 					uIIntentCustom.SetParam("BattleSceneId", num);
 					if (!(UIManager.Instance.StartUITask(uIIntentCustom) is WaitPVPReplyUITask))
 					{
@@ -81,17 +81,17 @@ public class WaitPVPReplyUITask(string _1) : UITask(typeof(WaitPVPReplyUITask).N
 		}, null);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_isInTaskPool = false;
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1 = null)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2 = null)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -157,29 +157,29 @@ public class WaitPVPReplyUITask(string _1) : UITask(typeof(WaitPVPReplyUITask).N
 	private void OnBattlePracticeDeclinedNtf()
 	{
 		Debug.Log("[WaitPVPReplyUITask]收到通知，对方拒绝了邀请");
-		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PvpTip1));
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_PvpTip1));
 		ClosePanel();
 	}
 
 	private void OnArenaBattleTimeoutNtf()
 	{
 		Debug.Log("[WaitPVPReplyUITask]收到通知，邀请已超时");
-		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PvpTip1));
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_PvpTip1));
 		ClosePanel();
 	}
 
-	private void OnGameSessionEnterNtf(ulong _1, int _1)
+	private void OnGameSessionEnterNtf(ulong p1, int p2)
 	{
 		Debug.Log("[WaitPVPReplyUITask]收到通知，对方接受邀请");
 		ClosePanel();
 	}
 
-	private void OnArenaBattleCancelNtf(int _1, string _1)
+	private void OnArenaBattleCancelNtf(int p1, string p2)
 	{
 		Debug.Log("[WaitPVPReplyUITask]收到通知，邀请已取消");
-		if (State == TaskState.Running && _1 != 0 && (string.IsNullOrEmpty(_1) || _1 == GameStaticVar.gamePlayer._0024ojD()))
+		if (State == TaskState.Running && p1 != 0 && (string.IsNullOrEmpty(p2) || p2 == GameStaticVar.gamePlayer._0024qkD()))
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 			ClosePanel();
 		}
 	}
@@ -187,9 +187,9 @@ public class WaitPVPReplyUITask(string _1) : UITask(typeof(WaitPVPReplyUITask).N
 	private void WaitPVPReplayUIController_OnCancel()
 	{
 		BattlePracticeCancelNetTask battlePracticeCancelNetTask = new BattlePracticeCancelNetTask();
-		battlePracticeCancelNetTask.EventOnStop += (Task task) =>
+		battlePracticeCancelNetTask.EventOnStop += (Task p1) =>
 		{
-			BattlePracticeCancelNetTask battlePracticeCancelNetTask2 = task as BattlePracticeCancelNetTask;
+			BattlePracticeCancelNetTask battlePracticeCancelNetTask2 = p1 as BattlePracticeCancelNetTask;
 			if (battlePracticeCancelNetTask2.Result != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(battlePracticeCancelNetTask2.Result);
@@ -204,9 +204,9 @@ public class WaitPVPReplyUITask(string _1) : UITask(typeof(WaitPVPReplyUITask).N
 		Pause();
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_userSummary = uIIntentCustom.GetClassParam<UserSummary>("UserSummary");
 			m_overdueTime = uIIntentCustom.GetStructParam<int>("OverdueTime");

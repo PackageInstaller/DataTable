@@ -77,61 +77,61 @@ public class TravelLogUIController : UIControllerBase
 		m_imgHeroHead.sprite = null;
 		m_imgResIcon.sprite = null;
 		m_txtResAmount.text = string.Empty;
-		SetTimerActive(_1: false);
+		SetTimerActive(p1: false);
 		TravelLogCard item = GameObjectUtility.AddControllerToGameObject<TravelLogCard>(m_prefabCard);
 		m_cards.Clear();
 		m_cards.Add(item);
 		HideAllCards();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SetTravelTimeText(double _1)
+	public void SetTravelTimeText(double p1)
 	{
-		if (_1 > 0.0)
+		if (p1 > 0.0)
 		{
-			SetTimerActive(_1: true);
-			m_txtTimer.SetTextSafely(TravelUIUtility.GetFormatTravelTime(_1));
-			m_txtTimerEnd.SetActiveSafely(_1: false);
+			SetTimerActive(p1: true);
+			m_txtTimer.SetTextSafely(TravelUIUtility.GetFormatTravelTime(p1));
+			m_txtTimerEnd.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			SetTimerActive(_1: false);
+			SetTimerActive(p1: false);
 			m_txtTimer.SetTextSafely(string.Empty);
-			m_txtTimerEnd.SetActiveSafely(_1: true);
+			m_txtTimerEnd.SetActiveSafely(p2: true);
 		}
 	}
 
-	public void AnimSlider(float _1, float _1)
+	public void AnimSlider(float p1, float p2)
 	{
 		if (m_doAnimSlider != null)
 		{
 			StopCoroutine(m_doAnimSlider);
 		}
-		m_doAnimSlider = DoAnimSlider(_1, _1);
+		m_doAnimSlider = DoAnimSlider(p1, p2);
 		StartCoroutine(m_doAnimSlider);
 	}
 
-	private IEnumerator DoAnimSlider(float _1, float _1)
+	private IEnumerator DoAnimSlider(float p1, float p2)
 	{
-		float p = 0f;
-		float remainTime = _1 - _1;
-		float num = _1;
+		float p3 = 0f;
+		float remainTime = p1 - p2;
+		float num = p2;
 		m_slider.minValue = 0f;
-		m_slider.maxValue = _1;
+		m_slider.maxValue = p1;
 		m_slider.value = num;
-		SetTravelTimeText(_1 - num);
+		SetTravelTimeText(p1 - num);
 		SetSliderRunnerState(remainTime > 0f);
-		while (p < 1f)
+		while (p3 < 1f)
 		{
-			p += Time.unscaledDeltaTime / remainTime;
-			num = Mathf.Lerp(_1, _1, p);
+			p3 += Time.unscaledDeltaTime / remainTime;
+			num = Mathf.Lerp(p2, p1, p3);
 			m_slider.value = num;
-			SetTravelTimeText(_1 - num);
+			SetTravelTimeText(p1 - num);
 			yield return null;
 		}
 		SetSliderAsEndStyle();
@@ -141,30 +141,30 @@ public class TravelLogUIController : UIControllerBase
 	{
 		m_slider.value = m_slider.maxValue;
 		SetTravelTimeText(0.0);
-		SetSliderRunnerState(_1: false);
+		SetSliderRunnerState(p1: false);
 	}
 
-	private void SetTimerActive(bool _1)
+	private void SetTimerActive(bool p1)
 	{
-		m_txtTimer.gameObject.SetActive(_1);
-		m_iconTimer.gameObject.SetActive(_1);
+		m_txtTimer.gameObject.SetActive(p1);
+		m_iconTimer.gameObject.SetActive(p1);
 	}
 
-	private void SetSliderRunnerState(bool _1)
+	private void SetSliderRunnerState(bool p1)
 	{
-		m_sliderRunner.SetToUIStateExtra(_1 ? "Run" : "Idle");
+		m_sliderRunner.SetToUIStateExtra(p1 ? "Run" : "Idle");
 	}
 
-	public void SetBottomGroupActive(bool _1)
+	public void SetBottomGroupActive(bool p1)
 	{
-		m_btnWithdraw.SetActiveSafely(_1);
-		m_resRoot.SetActiveSafely(_1);
+		m_btnWithdraw.SetActiveSafely(p1);
+		m_resRoot.SetActiveSafely(p1);
 	}
 
 	public TravelLogCard CreateLogCard()
 	{
 		TravelLogCard travelLogCard = GameObjectUtility.AddControllerToGameObject<TravelLogCard>(GameObjectInstanteUtil.Instantiate(m_prefabCard, m_layout.transform));
-		travelLogCard.Initlize("TravelLogCard", _1: true);
+		travelLogCard.Initlize("TravelLogCard", p2: true);
 		m_cards.Add(travelLogCard);
 		return travelLogCard;
 	}
@@ -173,7 +173,7 @@ public class TravelLogUIController : UIControllerBase
 	{
 		foreach (TravelLogCard card in m_cards)
 		{
-			card.SetActive(_1: false);
+			card.SetActive(p1: false);
 		}
 	}
 }

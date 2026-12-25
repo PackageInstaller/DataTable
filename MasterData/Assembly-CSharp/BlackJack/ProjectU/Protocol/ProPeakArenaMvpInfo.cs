@@ -267,25 +267,25 @@ public sealed class ProPeakArenaMvpInfo : IMessage<ProPeakArenaMvpInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaMvpInfo(ProPeakArenaMvpInfo _1)
+	public ProPeakArenaMvpInfo(ProPeakArenaMvpInfo p1)
 		: this()
 	{
-		MvpCharId_ = _1.MvpCharId_;
-		MvpSkinId_ = _1.MvpSkinId_;
-		MvpType_ = _1.MvpType_;
-		MvpScore_ = _1.MvpScore_;
-		DamageRatio_ = _1.DamageRatio_;
-		DefendRatio_ = _1.DefendRatio_;
-		KillNum_ = _1.KillNum_;
-		KilledCharIds_ = _1.KilledCharIds_.Clone();
-		UserId_ = _1.UserId_;
-		Star_ = _1.Star_;
-		UserName_ = _1.UserName_;
-		HeadIcon_ = _1.HeadIcon_;
-		Level_ = _1.Level_;
-		Nameplate_ = _1.Nameplate_;
-		AchievementIds_ = _1.AchievementIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MvpCharId_ = p1.MvpCharId_;
+		MvpSkinId_ = p1.MvpSkinId_;
+		MvpType_ = p1.MvpType_;
+		MvpScore_ = p1.MvpScore_;
+		DamageRatio_ = p1.DamageRatio_;
+		DefendRatio_ = p1.DefendRatio_;
+		KillNum_ = p1.KillNum_;
+		KilledCharIds_ = p1.KilledCharIds_.Clone();
+		UserId_ = p1.UserId_;
+		Star_ = p1.Star_;
+		UserName_ = p1.UserName_;
+		HeadIcon_ = p1.HeadIcon_;
+		Level_ = p1.Level_;
+		Nameplate_ = p1.Nameplate_;
+		AchievementIds_ = p1.AchievementIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -295,83 +295,83 @@ public sealed class ProPeakArenaMvpInfo : IMessage<ProPeakArenaMvpInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaMvpInfo);
+		return Equals(p1 as ProPeakArenaMvpInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaMvpInfo _1)
+	public bool Equals(ProPeakArenaMvpInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MvpCharId != _1.MvpCharId)
+		if (MvpCharId != p1.MvpCharId)
 		{
 			return false;
 		}
-		if (MvpSkinId != _1.MvpSkinId)
+		if (MvpSkinId != p1.MvpSkinId)
 		{
 			return false;
 		}
-		if (MvpType != _1.MvpType)
+		if (MvpType != p1.MvpType)
 		{
 			return false;
 		}
-		if (MvpScore != _1.MvpScore)
+		if (MvpScore != p1.MvpScore)
 		{
 			return false;
 		}
-		if (DamageRatio != _1.DamageRatio)
+		if (DamageRatio != p1.DamageRatio)
 		{
 			return false;
 		}
-		if (DefendRatio != _1.DefendRatio)
+		if (DefendRatio != p1.DefendRatio)
 		{
 			return false;
 		}
-		if (KillNum != _1.KillNum)
+		if (KillNum != p1.KillNum)
 		{
 			return false;
 		}
-		if (!KilledCharIds_.Equals(_1.KilledCharIds_))
+		if (!KilledCharIds_.Equals(p1.KilledCharIds_))
 		{
 			return false;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (Star != _1.Star)
+		if (Star != p1.Star)
 		{
 			return false;
 		}
-		if (UserName != _1.UserName)
+		if (UserName != p1.UserName)
 		{
 			return false;
 		}
-		if (HeadIcon != _1.HeadIcon)
+		if (HeadIcon != p1.HeadIcon)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Nameplate != _1.Nameplate)
+		if (Nameplate != p1.Nameplate)
 		{
 			return false;
 		}
-		if (!AchievementIds_.Equals(_1.AchievementIds_))
+		if (!AchievementIds_.Equals(p1.AchievementIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -446,78 +446,78 @@ public sealed class ProPeakArenaMvpInfo : IMessage<ProPeakArenaMvpInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MvpCharId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MvpCharId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MvpCharId);
 		}
 		if (MvpSkinId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(MvpSkinId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(MvpSkinId);
 		}
 		if (MvpType != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MvpType);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MvpType);
 		}
 		if (MvpScore != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MvpScore);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MvpScore);
 		}
 		if (DamageRatio != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DamageRatio);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DamageRatio);
 		}
 		if (DefendRatio != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DefendRatio);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DefendRatio);
 		}
 		if (KillNum != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(KillNum);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(KillNum);
 		}
-		KilledCharIds_.WriteTo(_1, _repeated_KilledCharIds_codec);
+		KilledCharIds_.WriteTo(p1, _repeated_KilledCharIds_codec);
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(74);
+			p1.WriteString(UserId);
 		}
 		if (Star != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Star);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Star);
 		}
 		if (UserName.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(UserName);
+			p1.WriteRawTag(90);
+			p1.WriteString(UserName);
 		}
 		if (HeadIcon != 0L)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt64(HeadIcon);
+			p1.WriteRawTag(96);
+			p1.WriteInt64(HeadIcon);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(Level);
 		}
 		if (Nameplate != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(Nameplate);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(Nameplate);
 		}
-		AchievementIds_.WriteTo(_1, _repeated_AchievementIds_codec);
+		AchievementIds_.WriteTo(p1, _repeated_AchievementIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -587,125 +587,125 @@ public sealed class ProPeakArenaMvpInfo : IMessage<ProPeakArenaMvpInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaMvpInfo _1)
+	public void MergeFrom(ProPeakArenaMvpInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MvpCharId != 0)
+			if (p1.MvpCharId != 0)
 			{
-				MvpCharId = _1.MvpCharId;
+				MvpCharId = p1.MvpCharId;
 			}
-			if (_1.MvpSkinId != 0)
+			if (p1.MvpSkinId != 0)
 			{
-				MvpSkinId = _1.MvpSkinId;
+				MvpSkinId = p1.MvpSkinId;
 			}
-			if (_1.MvpType != 0)
+			if (p1.MvpType != 0)
 			{
-				MvpType = _1.MvpType;
+				MvpType = p1.MvpType;
 			}
-			if (_1.MvpScore != 0)
+			if (p1.MvpScore != 0)
 			{
-				MvpScore = _1.MvpScore;
+				MvpScore = p1.MvpScore;
 			}
-			if (_1.DamageRatio != 0)
+			if (p1.DamageRatio != 0)
 			{
-				DamageRatio = _1.DamageRatio;
+				DamageRatio = p1.DamageRatio;
 			}
-			if (_1.DefendRatio != 0)
+			if (p1.DefendRatio != 0)
 			{
-				DefendRatio = _1.DefendRatio;
+				DefendRatio = p1.DefendRatio;
 			}
-			if (_1.KillNum != 0)
+			if (p1.KillNum != 0)
 			{
-				KillNum = _1.KillNum;
+				KillNum = p1.KillNum;
 			}
-			KilledCharIds_.Add(_1.KilledCharIds_);
-			if (_1.UserId.Length != 0)
+			KilledCharIds_.Add(p1.KilledCharIds_);
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.Star != 0)
+			if (p1.Star != 0)
 			{
-				Star = _1.Star;
+				Star = p1.Star;
 			}
-			if (_1.UserName.Length != 0)
+			if (p1.UserName.Length != 0)
 			{
-				UserName = _1.UserName;
+				UserName = p1.UserName;
 			}
-			if (_1.HeadIcon != 0L)
+			if (p1.HeadIcon != 0L)
 			{
-				HeadIcon = _1.HeadIcon;
+				HeadIcon = p1.HeadIcon;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.Nameplate != 0)
+			if (p1.Nameplate != 0)
 			{
-				Nameplate = _1.Nameplate;
+				Nameplate = p1.Nameplate;
 			}
-			AchievementIds_.Add(_1.AchievementIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			AchievementIds_.Add(p1.AchievementIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MvpCharId = _1.ReadInt32();
+				MvpCharId = p1.ReadInt32();
 				break;
 			case 16u:
-				MvpSkinId = _1.ReadInt32();
+				MvpSkinId = p1.ReadInt32();
 				break;
 			case 24u:
-				MvpType = _1.ReadInt32();
+				MvpType = p1.ReadInt32();
 				break;
 			case 32u:
-				MvpScore = _1.ReadInt32();
+				MvpScore = p1.ReadInt32();
 				break;
 			case 40u:
-				DamageRatio = _1.ReadInt32();
+				DamageRatio = p1.ReadInt32();
 				break;
 			case 48u:
-				DefendRatio = _1.ReadInt32();
+				DefendRatio = p1.ReadInt32();
 				break;
 			case 56u:
-				KillNum = _1.ReadInt32();
+				KillNum = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
-				KilledCharIds_.AddEntriesFrom(_1, _repeated_KilledCharIds_codec);
+				KilledCharIds_.AddEntriesFrom(p1, _repeated_KilledCharIds_codec);
 				break;
 			case 74u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 80u:
-				Star = _1.ReadInt32();
+				Star = p1.ReadInt32();
 				break;
 			case 90u:
-				UserName = _1.ReadString();
+				UserName = p1.ReadString();
 				break;
 			case 96u:
-				HeadIcon = _1.ReadInt64();
+				HeadIcon = p1.ReadInt64();
 				break;
 			case 104u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 112u:
-				Nameplate = _1.ReadInt32();
+				Nameplate = p1.ReadInt32();
 				break;
 			case 120u:
 			case 122u:
-				AchievementIds_.AddEntriesFrom(_1, _repeated_AchievementIds_codec);
+				AchievementIds_.AddEntriesFrom(p1, _repeated_AchievementIds_codec);
 				break;
 			}
 		}

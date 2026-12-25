@@ -5,42 +5,42 @@ namespace BlackJack.ProjectU.Common;
 
 public class CommonActorCompFetterGroup : ActorCompPropertiesProvider, ICommonActorCompFetterGroup, ICommonActorFetterGroup, ICommonActorComp
 {
-	private CharacterFetterGroupPropertiesProvider _0024mJ = new CharacterFetterGroupPropertiesProvider();
+	private CharacterFetterGroupPropertiesProvider _0024MJ = new CharacterFetterGroupPropertiesProvider();
 
-	private ICommonActorFetterGroupDataContainer _0024MJ;
+	private ICommonActorFetterGroupDataContainer _0024nJ;
 
-	private Action _0024nJ;
+	private Action _0024NJ;
 
-	public CommonActorCompFetterGroup(ICommonActorCompOwner _1, ICommonActorFetterGroupDataContainer _1)
-		: base(_1)
+	public CommonActorCompFetterGroup(ICommonActorCompOwner p1, ICommonActorFetterGroupDataContainer p2)
+		: base(p1)
 	{
-		_0024MJ = _1;
+		_0024nJ = p2;
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		_0024mJ._0024UAb(_0024MJ._0024kRC());
-		_0024pV(_0024mJ);
-		m_owner._0024QGd()._0024VoC(this);
-		m_owner._0024hfC()._0024VoC(this);
+		_0024MJ._0024Zbb(_0024nJ._0024ISC());
+		_0024QV(_0024MJ);
+		m_owner._0024SHd()._0024upC(this);
+		m_owner._0024CgC()._0024upC(this);
 		return true;
 	}
 
-	public void _0024FoC(int _1, FettersConditionType _1, int _1)
+	public void _0024epC(int p1, FettersConditionType p2, int p3)
 	{
-		_0024mJ._0024vAb(_1, _1, _1);
-		if (_0024nJ != null)
+		_0024MJ._0024aBb(p1, p2, p3);
+		if (_0024NJ != null)
 		{
-			_0024nJ();
+			_0024NJ();
 		}
 	}
 
-	public void _0024goC(Action _1)
+	public void _0024EpC(Action p1)
 	{
-		_0024nJ = (Action)Delegate.Combine(_0024nJ, _1);
+		_0024NJ = (Action)Delegate.Combine(_0024NJ, p1);
 	}
 }

@@ -129,16 +129,16 @@ public sealed class ConfigDataSixXuanXuDamageRewardInfo : IMessage<ConfigDataSix
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSixXuanXuDamageRewardInfo(ConfigDataSixXuanXuDamageRewardInfo _1)
+	public ConfigDataSixXuanXuDamageRewardInfo(ConfigDataSixXuanXuDamageRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupId_ = _1.GroupId_;
-		StageIndex_ = _1.StageIndex_;
-		NeedDamage_ = _1.NeedDamage_;
-		Reward_ = _1.Reward_;
-		DamageEvaluate_ = _1.DamageEvaluate_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupId_ = p1.GroupId_;
+		StageIndex_ = p1.StageIndex_;
+		NeedDamage_ = p1.NeedDamage_;
+		Reward_ = p1.Reward_;
+		DamageEvaluate_ = p1.DamageEvaluate_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ConfigDataSixXuanXuDamageRewardInfo : IMessage<ConfigDataSix
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSixXuanXuDamageRewardInfo);
+		return Equals(p1 as ConfigDataSixXuanXuDamageRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSixXuanXuDamageRewardInfo _1)
+	public bool Equals(ConfigDataSixXuanXuDamageRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (StageIndex != _1.StageIndex)
+		if (StageIndex != p1.StageIndex)
 		{
 			return false;
 		}
-		if (NeedDamage != _1.NeedDamage)
+		if (NeedDamage != p1.NeedDamage)
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (DamageEvaluate != _1.DamageEvaluate)
+		if (DamageEvaluate != p1.DamageEvaluate)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ConfigDataSixXuanXuDamageRewardInfo : IMessage<ConfigDataSix
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupId);
 		}
 		if (StageIndex != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StageIndex);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StageIndex);
 		}
 		if (NeedDamage != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(NeedDamage);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(NeedDamage);
 		}
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Reward);
 		}
 		if (DamageEvaluate.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(DamageEvaluate);
+			p1.WriteRawTag(58);
+			p1.WriteString(DamageEvaluate);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ConfigDataSixXuanXuDamageRewardInfo : IMessage<ConfigDataSix
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSixXuanXuDamageRewardInfo _1)
+	public void MergeFrom(ConfigDataSixXuanXuDamageRewardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.GroupId != 0)
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			if (_1.StageIndex != 0)
+			if (p1.StageIndex != 0)
 			{
-				StageIndex = _1.StageIndex;
+				StageIndex = p1.StageIndex;
 			}
-			if (_1.NeedDamage != 0)
+			if (p1.NeedDamage != 0)
 			{
-				NeedDamage = _1.NeedDamage;
+				NeedDamage = p1.NeedDamage;
 			}
-			if (_1.Reward != 0)
+			if (p1.Reward != 0)
 			{
-				Reward = _1.Reward;
+				Reward = p1.Reward;
 			}
-			if (_1.DamageEvaluate.Length != 0)
+			if (p1.DamageEvaluate.Length != 0)
 			{
-				DamageEvaluate = _1.DamageEvaluate;
+				DamageEvaluate = p1.DamageEvaluate;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				StageIndex = _1.ReadInt32();
+				StageIndex = p1.ReadInt32();
 				break;
 			case 40u:
-				NeedDamage = _1.ReadInt32();
+				NeedDamage = p1.ReadInt32();
 				break;
 			case 48u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 58u:
-				DamageEvaluate = string.Intern(_1.ReadString());
+				DamageEvaluate = string.Intern(p1.ReadString());
 				break;
 			}
 		}

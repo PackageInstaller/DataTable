@@ -48,26 +48,26 @@ public class SkinItemTagUIController : UIControllerBase
 		m_tagBtn.AddClickListener(OnTagBtnClick);
 	}
 
-	public void UpdateTag(int _1, bool _1, string _1)
+	public void UpdateTag(int p1, bool p2, string p3)
 	{
-		m_selectState.SetToUIStateExtra(_1 ? "Select" : "Unselect");
-		m_selectCount.SetTextSafely(_1);
-		m_selectGroup.SetActive(_1 > 0);
-		m_tagName.SetTextSafely(_1);
-		m_grayTagName.SetTextSafely(_1);
-		IsSelect = _1;
+		m_selectState.SetToUIStateExtra(p2 ? "Select" : "Unselect");
+		m_selectCount.SetTextSafely(p1);
+		m_selectGroup.SetActive(p1 > 0);
+		m_tagName.SetTextSafely(p3);
+		m_grayTagName.SetTextSafely(p3);
+		IsSelect = p2;
 	}
 
-	public void UpdateSelectCount(int _1)
+	public void UpdateSelectCount(int p1)
 	{
-		m_selectCount.SetTextSafely(_1);
-		m_selectGroup.SetActive(_1 > 0);
+		m_selectCount.SetTextSafely(p1);
+		m_selectGroup.SetActive(p1 > 0);
 	}
 
-	public void UpdateSelectState(bool _1)
+	public void UpdateSelectState(bool p1)
 	{
-		m_selectState.SetToUIStateExtra(_1 ? "Select" : "Unselect");
-		IsSelect = _1;
+		m_selectState.SetToUIStateExtra(p1 ? "Select" : "Unselect");
+		IsSelect = p1;
 	}
 
 	private void OnTagBtnClick()

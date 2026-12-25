@@ -175,13 +175,13 @@ public class BattlePlayerUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		m_timingFlag = false;
 		m_chatText.Init(m_chatGroupExpression, m_emojiImageItem);
-		m_firstOrAfter.SetActiveSafely(_1: false);
-		m_totalDamageRootUIState.SetActiveSafely(_1: false);
-		m_emotionGroup.SetActiveSafely(_1: false);
-		Singleton<EventManager>.Instance._0024rNb<string, int>(EventID.OnPeakArenaExpressionChatAck, EventOnPeakArenaExpressionAck);
+		m_firstOrAfter.SetActiveSafely(p2: false);
+		m_totalDamageRootUIState.SetActiveSafely(p2: false);
+		m_emotionGroup.SetActiveSafely(p2: false);
+		Singleton<EventManager>.Instance._0024xob<string, int>(EventID.OnPeakArenaExpressionChatAck, EventOnPeakArenaExpressionAck);
 		if (m_playerContext != null)
 		{
 			m_playerContext.EventOnPeakArenaExpressionNtf += EventOnPeakArenaExpressionNtf;
@@ -196,7 +196,7 @@ public class BattlePlayerUIController : UIControllerBase
 	public override void Clear()
 	{
 		base.Clear();
-		Singleton<EventManager>.Instance._0024TNb<string, int>(EventID.OnPeakArenaExpressionChatAck, EventOnPeakArenaExpressionAck);
+		Singleton<EventManager>.Instance._0024Zob<string, int>(EventID.OnPeakArenaExpressionChatAck, EventOnPeakArenaExpressionAck);
 		if (m_playerContext != null)
 		{
 			m_playerContext.EventOnPeakArenaExpressionNtf -= EventOnPeakArenaExpressionNtf;
@@ -216,7 +216,7 @@ public class BattlePlayerUIController : UIControllerBase
 			m_shieldUIShowTime -= Time.deltaTime;
 			if (m_shieldUIShowTime < 0f)
 			{
-				ShowOrHideEmotionShieldUI(_1: false);
+				ShowOrHideEmotionShieldUI(p1: false);
 			}
 			CheckClick();
 		}
@@ -224,11 +224,11 @@ public class BattlePlayerUIController : UIControllerBase
 
 	public void PlayerBattleTimeBegin()
 	{
-		m_timeRoot.SetActiveSafely(_1: false);
+		m_timeRoot.SetActiveSafely(p2: false);
 		if (BattleStaticVar.isTeamUpMode)
 		{
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-			m_battleInputTime = (int)mainBattle._0024SXA() / 1000;
+			m_battleInputTime = (int)mainBattle._0024MyA() / 1000;
 			m_timeText.text = m_battleInputTime.ToString();
 			m_tempParam = 0f;
 			m_timingFlag = true;
@@ -236,267 +236,267 @@ public class BattlePlayerUIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePlayerInfoState(string _1, long _1, long _1, string _1, int _1, int _1, ControllerId _1)
+	public void UpdatePlayerInfoState(string p1, long p2, long p3, string p4, int p5, int p6, ControllerId p7)
 	{
-		m_userId = _1;
-		CurrentControllerId = _1;
-		m_userLevel = _1;
-		m_headImage.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(UIUtility.GetHeadIconNameByHeadIcon(_1, _1));
-		m_nameText.text = _1;
-		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1);
-		m_levelText.text = _1.ToString();
+		m_userId = p1;
+		CurrentControllerId = p7;
+		m_userLevel = p5;
+		m_headImage.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(UIUtility.GetHeadIconNameByHeadIcon(p2, p3));
+		m_nameText.text = p4;
+		UIUtility.SetPlayerNameplate(m_nameTagDummy, p6);
+		m_levelText.text = p5.ToString();
 		UpdateEmotionShieldInfo();
 		UpdatePlayerReinforceInfo();
 	}
 
-	public void OnInOutStateChange(bool _1, bool _1 = false)
+	public void OnInOutStateChange(bool p1, bool p2 = false)
 	{
 		m_timingFlag = false;
 		m_isNeedBoardCastTimeOutEvent = false;
 		m_tempParam = 0f;
-		m_timeRoot.SetActiveSafely(_1: false);
-		m_mainUIState.SetToUIStateExtra(_1 ? "In" : "Out", _1, false);
+		m_timeRoot.SetActiveSafely(p2: false);
+		m_mainUIState.SetToUIStateExtra(p1 ? "In" : "Out", p2, p3: false);
 		CommonUIStateController battleState = m_battleState;
-		string text;
-		if (_1)
+		string p3;
+		if (p1)
 		{
-			text = "None";
+			p3 = "None";
 		}
 		else
 		{
-			text = (BattleStaticVar.isInPrepareState ? "Formation" : "Battle");
+			p3 = (BattleStaticVar.isInPrepareState ? "Formation" : "Battle");
 		}
-		battleState.SetToUIStateExtra(text);
+		battleState.SetToUIStateExtra(p3);
 	}
 
-	public void OnOnlineStateChange(bool _1)
+	public void OnOnlineStateChange(bool p1)
 	{
-		m_isOnline = _1;
+		m_isOnline = p1;
 		UpdateOnlineUIState();
 	}
 
-	public void OnTrusteeshipStateChange(bool _1)
+	public void OnTrusteeshipStateChange(bool p1)
 	{
-		m_isTrusteeship = _1;
+		m_isTrusteeship = p1;
 		UpdateOnlineUIState();
 	}
 
-	public void OnAliveHeroStateChange(int _1, int _1)
+	public void OnAliveHeroStateChange(int p1, int p2)
 	{
-		if (_1 <= 3)
+		if (p2 <= 3)
 		{
 			m_heroGroup.SetToUIStateExtra("3Hero");
 			CommonUIStateController point = m_point1;
-			string text;
-			if (_1 < 3)
+			string p3;
+			if (p2 < 3)
 			{
-				text = "Lock";
+				p3 = "Lock";
 			}
 			else
 			{
-				text = ((_1 < 3) ? "Die" : "Alive");
+				p3 = ((p1 < 3) ? "Die" : "Alive");
 			}
-			point.SetToUIStateExtra(text);
+			point.SetToUIStateExtra(p3);
 			CommonUIStateController point2 = m_point2;
-			string text2;
-			if (_1 < 2)
+			string p4;
+			if (p2 < 2)
 			{
-				text2 = "Lock";
+				p4 = "Lock";
 			}
 			else
 			{
-				text2 = ((_1 < 2) ? "Die" : "Alive");
+				p4 = ((p1 < 2) ? "Die" : "Alive");
 			}
-			point2.SetToUIStateExtra(text2);
+			point2.SetToUIStateExtra(p4);
 			CommonUIStateController point3 = m_point3;
-			string text3;
-			if (_1 < 1)
+			string p5;
+			if (p2 < 1)
 			{
-				text3 = "Lock";
+				p5 = "Lock";
 			}
 			else
 			{
-				text3 = ((_1 < 1) ? "Die" : "Alive");
+				p5 = ((p1 < 1) ? "Die" : "Alive");
 			}
-			point3.SetToUIStateExtra(text3);
+			point3.SetToUIStateExtra(p5);
 			return;
 		}
-		if (_1 <= 5)
+		if (p2 <= 5)
 		{
 			m_heroGroup.SetToUIStateExtra("5Hero");
 			CommonUIStateController point4 = m_point1;
-			string text4;
-			if (_1 < 5)
+			string p6;
+			if (p2 < 5)
 			{
-				text4 = "Lock";
+				p6 = "Lock";
 			}
 			else
 			{
-				text4 = ((_1 < 5) ? "Die" : "Alive");
+				p6 = ((p1 < 5) ? "Die" : "Alive");
 			}
-			point4.SetToUIStateExtra(text4);
+			point4.SetToUIStateExtra(p6);
 			CommonUIStateController point5 = m_point2;
-			string text5;
-			if (_1 < 4)
+			string p7;
+			if (p2 < 4)
 			{
-				text5 = "Lock";
+				p7 = "Lock";
 			}
 			else
 			{
-				text5 = ((_1 < 4) ? "Die" : "Alive");
+				p7 = ((p1 < 4) ? "Die" : "Alive");
 			}
-			point5.SetToUIStateExtra(text5);
+			point5.SetToUIStateExtra(p7);
 			CommonUIStateController point6 = m_point3;
-			string text6;
-			if (_1 < 3)
+			string p8;
+			if (p2 < 3)
 			{
-				text6 = "Lock";
+				p8 = "Lock";
 			}
 			else
 			{
-				text6 = ((_1 < 3) ? "Die" : "Alive");
+				p8 = ((p1 < 3) ? "Die" : "Alive");
 			}
-			point6.SetToUIStateExtra(text6);
+			point6.SetToUIStateExtra(p8);
 			CommonUIStateController point7 = m_point4;
-			string text7;
-			if (_1 < 2)
+			string p9;
+			if (p2 < 2)
 			{
-				text7 = "Lock";
+				p9 = "Lock";
 			}
 			else
 			{
-				text7 = ((_1 < 2) ? "Die" : "Alive");
+				p9 = ((p1 < 2) ? "Die" : "Alive");
 			}
-			point7.SetToUIStateExtra(text7);
+			point7.SetToUIStateExtra(p9);
 			CommonUIStateController point8 = m_point5;
-			string text8;
-			if (_1 < 1)
+			string p10;
+			if (p2 < 1)
 			{
-				text8 = "Lock";
+				p10 = "Lock";
 			}
 			else
 			{
-				text8 = ((_1 < 1) ? "Die" : "Alive");
+				p10 = ((p1 < 1) ? "Die" : "Alive");
 			}
-			point8.SetToUIStateExtra(text8);
+			point8.SetToUIStateExtra(p10);
 			return;
 		}
 		m_heroGroup.SetToUIStateExtra("7Hero");
 		CommonUIStateController point9 = m_point1;
-		string text9;
-		if (_1 < 7)
+		string p11;
+		if (p2 < 7)
 		{
-			text9 = "Lock";
+			p11 = "Lock";
 		}
 		else
 		{
-			text9 = ((_1 < 5) ? "Die" : "Alive");
+			p11 = ((p1 < 5) ? "Die" : "Alive");
 		}
-		point9.SetToUIStateExtra(text9);
+		point9.SetToUIStateExtra(p11);
 		CommonUIStateController point10 = m_point2;
-		string text10;
-		if (_1 < 6)
+		string p12;
+		if (p2 < 6)
 		{
-			text10 = "Lock";
+			p12 = "Lock";
 		}
 		else
 		{
-			text10 = ((_1 < 4) ? "Die" : "Alive");
+			p12 = ((p1 < 4) ? "Die" : "Alive");
 		}
-		point10.SetToUIStateExtra(text10);
+		point10.SetToUIStateExtra(p12);
 		CommonUIStateController point11 = m_point3;
-		string text11;
-		if (_1 < 5)
+		string p13;
+		if (p2 < 5)
 		{
-			text11 = "Lock";
+			p13 = "Lock";
 		}
 		else
 		{
-			text11 = ((_1 < 3) ? "Die" : "Alive");
+			p13 = ((p1 < 3) ? "Die" : "Alive");
 		}
-		point11.SetToUIStateExtra(text11);
+		point11.SetToUIStateExtra(p13);
 		CommonUIStateController point12 = m_point4;
-		string text12;
-		if (_1 < 4)
+		string p14;
+		if (p2 < 4)
 		{
-			text12 = "Lock";
+			p14 = "Lock";
 		}
 		else
 		{
-			text12 = ((_1 < 2) ? "Die" : "Alive");
+			p14 = ((p1 < 2) ? "Die" : "Alive");
 		}
-		point12.SetToUIStateExtra(text12);
+		point12.SetToUIStateExtra(p14);
 		CommonUIStateController point13 = m_point5;
-		string text13;
-		if (_1 < 3)
+		string p15;
+		if (p2 < 3)
 		{
-			text13 = "Lock";
+			p15 = "Lock";
 		}
 		else
 		{
-			text13 = ((_1 < 1) ? "Die" : "Alive");
+			p15 = ((p1 < 1) ? "Die" : "Alive");
 		}
-		point13.SetToUIStateExtra(text13);
+		point13.SetToUIStateExtra(p15);
 		CommonUIStateController point14 = m_point6;
-		string text14;
-		if (_1 < 2)
+		string p16;
+		if (p2 < 2)
 		{
-			text14 = "Lock";
+			p16 = "Lock";
 		}
 		else
 		{
-			text14 = ((_1 < 5) ? "Die" : "Alive");
+			p16 = ((p1 < 5) ? "Die" : "Alive");
 		}
-		point14.SetToUIStateExtra(text14);
+		point14.SetToUIStateExtra(p16);
 		CommonUIStateController point15 = m_point7;
-		string text15;
-		if (_1 < 1)
+		string p17;
+		if (p2 < 1)
 		{
-			text15 = "Lock";
+			p17 = "Lock";
 		}
 		else
 		{
-			text15 = ((_1 < 4) ? "Die" : "Alive");
+			p17 = ((p1 < 4) ? "Die" : "Alive");
 		}
-		point15.SetToUIStateExtra(text15);
+		point15.SetToUIStateExtra(p17);
 	}
 
-	public void SetFormationReadyState(bool _1)
+	public void SetFormationReadyState(bool p1)
 	{
-		m_readyRoot.SetActive(_1);
+		m_readyRoot.SetActive(p1);
 	}
 
 	public void OnUpdateCardBattleInfo()
 	{
-		m_souShenRoot.SetActiveSafely(_1: true);
-		m_souShenManaNum.text = BattleStaticVar.mainBattle._0024dVC(CurrentControllerId).ToString();
-		m_souShenCardNum.text = BattleStaticVar.mainBattle._0024aVC(CurrentControllerId).Count.ToString();
+		m_souShenRoot.SetActiveSafely(p2: true);
+		m_souShenManaNum.text = BattleStaticVar.mainBattle._0024DWC(CurrentControllerId).ToString();
+		m_souShenCardNum.text = BattleStaticVar.mainBattle._0024AWC(CurrentControllerId).Count.ToString();
 	}
 
-	public void OnTeamChannelMessageNtf(ChatChannelType _1, ChatInfo _1)
+	public void OnTeamChannelMessageNtf(ChatChannelType p1, ChatInfo p2)
 	{
-		if (_1 == ChatChannelType.Team && _1.m_playerInfo.UserId == m_userId)
+		if (p1 == ChatChannelType.Team && p2.m_playerInfo.UserId == m_userId)
 		{
-			if (_1.m_contentType == ChatContentType.Text)
+			if (p2.m_contentType == ChatContentType.Text)
 			{
-				m_chatText.SetContent(((ChatContentText)_1).m_text);
+				m_chatText.SetContent(((ChatContentText)p2).m_text);
 			}
-			else if (_1.m_contentType == ChatContentType.VoiceFile)
+			else if (p2.m_contentType == ChatContentType.VoiceFile)
 			{
-				m_chatText.SetContent(((ChatContentVoiceFile)_1).m_text);
+				m_chatText.SetContent(((ChatContentVoiceFile)p2).m_text);
 			}
 			else
 			{
 				m_chatText.SetContent("");
 			}
-			m_chatGroupUIState.SetToUIStateExtra((_1.m_playerInfo.UserId == m_playerContext.GamePlayer._0024ojD()) ? "Me" : "Other");
+			m_chatGroupUIState.SetToUIStateExtra((p2.m_playerInfo.UserId == m_playerContext.GamePlayer._0024qkD()) ? "Me" : "Other");
 		}
 	}
 
-	public void SetPlayerSerialNumber(ControllerId _1)
+	public void SetPlayerSerialNumber(ControllerId p1)
 	{
-		m_firstOrAfter.SetActiveSafely(_1: false);
-		switch (_1)
+		m_firstOrAfter.SetActiveSafely(p2: false);
+		switch (p1)
 		{
 		case ControllerId.ControllerId_AttackPlayer0:
 			m_numState.SetToUIStateExtra("1");
@@ -510,65 +510,65 @@ public class BattlePlayerUIController : UIControllerBase
 		}
 	}
 
-	public void SetPlayerActorOrder(ControllerId _1)
+	public void SetPlayerActorOrder(ControllerId p1)
 	{
-		m_numState.SetActiveSafely(_1: false);
-		BattleCamp battleCamp = Singleton<BattleManager>.Instance.mainBattle._0024wXA();
-		BattleCamp battleCamp2 = ControllerIdHelper._0024deb(_1);
+		m_numState.SetActiveSafely(p2: false);
+		BattleCamp battleCamp = Singleton<BattleManager>.Instance.mainBattle._0024qyA();
+		BattleCamp battleCamp2 = ControllerIdHelper._0024IEb(p1);
 		m_firstOrAfter.SetToUIStateExtra((battleCamp == battleCamp2) ? "First" : "After");
 	}
 
 	public void OnUpdatePlayerTotalDamage()
 	{
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaShowDamageTurn);
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PeakArenaShowDamageTurn);
 		if (BattleStaticVar.curTurnNum >= num)
 		{
 			if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 			{
-				IBattleCompStat battleCompStat = Singleton<BattleManager>.Instance.mainBattle._0024ZCd();
+				IBattleCompStat battleCompStat = Singleton<BattleManager>.Instance.mainBattle._0024Bed();
 				if (battleCompStat != null)
 				{
-					m_textNum.text = battleCompStat._0024wed(m_userId).ToString();
-					m_totalDamageRootUIState.SetActiveSafely(_1: true);
-					m_totalDamageRootUIState.SetToUIStateExtra("Show", false, false);
-					m_harmState.SetToUIStateExtra("Yellow", false, false);
+					m_textNum.text = battleCompStat._0024yfd(m_userId).ToString();
+					m_totalDamageRootUIState.SetActiveSafely(p2: true);
+					m_totalDamageRootUIState.SetToUIStateExtra("Show", p2: false, p3: false);
+					m_harmState.SetToUIStateExtra("Yellow", p2: false, p3: false);
 				}
 			}
 		}
 		else
 		{
-			m_totalDamageRootUIState.SetActiveSafely(_1: false);
+			m_totalDamageRootUIState.SetActiveSafely(p2: false);
 		}
 	}
 
 	public void UpdatePlayerReinforceInfo()
 	{
-		if (!ReinforceHelper._0024kvb() || !ReinforceHelper._0024lvb(m_userLevel))
+		if (!ReinforceHelper._0024RVb() || !ReinforceHelper._0024SVb(m_userLevel))
 		{
-			m_reinforceGroup.SetActiveSafely(_1: false);
+			m_reinforceGroup.SetActiveSafely(p2: false);
 			return;
 		}
-		m_reinforceGroup.SetActiveSafely(_1: true);
-		List<PlayerTeamBattleFormationInfo.ReInforceItem> list = BattleStaticVar.mainBattle._0024OuC(CurrentControllerId);
+		m_reinforceGroup.SetActiveSafely(p2: true);
+		List<PlayerTeamBattleFormationInfo.ReInforceItem> list = BattleStaticVar.mainBattle._0024pvC(CurrentControllerId);
 		for (int i = 0; i < m_reinforceCtrls.Length; i++)
 		{
 			BattlePlayerReinforceInfoCtrl battlePlayerReinforceInfoCtrl = m_reinforceCtrls[i];
 			if (!(battlePlayerReinforceInfoCtrl == null))
 			{
-				PlayerTeamBattleFormationInfo.ReInforceItem reInforceItem = ((i < list.Count) ? list.get_Item(i) : null);
-				battlePlayerReinforceInfoCtrl.InitInfo(reInforceItem);
+				PlayerTeamBattleFormationInfo.ReInforceItem p = ((i < list.Count) ? list.get_Item(i) : null);
+				battlePlayerReinforceInfoCtrl.InitInfo(p);
 				battlePlayerReinforceInfoCtrl.UpdateInfo(CurrentControllerId);
 			}
 		}
 	}
 
-	private void EventOnBattleCommandNtf(IEnumerable<IBattleCommand> _1)
+	private void EventOnBattleCommandNtf(IEnumerable<IBattleCommand> p1)
 	{
-		foreach (IBattleCommand item in _1)
+		foreach (IBattleCommand item in p1)
 		{
-			if (CurrentControllerId == item._0024OHd())
+			if (CurrentControllerId == item._0024QId())
 			{
-				BattleCommandType battleCommandType = item._0024pHd();
+				BattleCommandType battleCommandType = item._0024rId();
 				if ((uint)(battleCommandType - 6) <= 1u)
 				{
 					ActorActionEnd();
@@ -581,7 +581,7 @@ public class BattlePlayerUIController : UIControllerBase
 	{
 		m_timingFlag = false;
 		m_isNeedBoardCastTimeOutEvent = false;
-		m_timeRoot.SetActiveSafely(_1: false);
+		m_timeRoot.SetActiveSafely(p2: false);
 		m_tempParam = 0f;
 	}
 
@@ -601,35 +601,35 @@ public class BattlePlayerUIController : UIControllerBase
 		}
 	}
 
-	private void TickPlayerTimeText(float _1)
+	private void TickPlayerTimeText(float p1)
 	{
-		m_tempParam += _1;
+		m_tempParam += p1;
 		if (!(m_tempParam > 1f))
 		{
 			return;
 		}
 		m_tempParam--;
 		m_battleInputTime--;
-		m_timeRoot.SetActiveSafely(_1: true);
+		m_timeRoot.SetActiveSafely(p2: true);
 		m_timeText.text = m_battleInputTime.ToString();
 		if (m_battleInputTime <= 0)
 		{
-			m_timeRoot.SetActiveSafely(_1: false);
+			m_timeRoot.SetActiveSafely(p2: false);
 			m_timingFlag = false;
 			m_battleInputTime = 0;
 			if (m_isNeedBoardCastTimeOutEvent)
 			{
 				m_isNeedBoardCastTimeOutEvent = false;
-				Singleton<EventManager>.Instance._0024VNb(EventID.BattleActorOperatingTimeOut, CurrentControllerId);
+				Singleton<EventManager>.Instance._0024BOb(EventID.BattleActorOperatingTimeOut, CurrentControllerId);
 			}
 		}
 	}
 
-	private void EventOnPeakArenaExpressionAck(string _1, int _1)
+	private void EventOnPeakArenaExpressionAck(string p1, int p2)
 	{
-		if (m_userId == _1)
+		if (m_userId == p1)
 		{
-			ConfigDataBigExpressionInfo configDataBigExpressionInfo = ConfigDataLoader.Instance.GetConfigDataBigExpressionInfo(_1);
+			ConfigDataBigExpressionInfo configDataBigExpressionInfo = ConfigDataLoader.Instance.GetConfigDataBigExpressionInfo(p2);
 			if (configDataBigExpressionInfo != null)
 			{
 				m_emotionIcon.sprite = AssetUtility.GetSprite(configDataBigExpressionInfo.IconPath);
@@ -638,11 +638,11 @@ public class BattlePlayerUIController : UIControllerBase
 		}
 	}
 
-	private void EventOnPeakArenaExpressionNtf(string _1, string _1, int _1)
+	private void EventOnPeakArenaExpressionNtf(string p1, string p2, int p3)
 	{
-		if (!BattleStaticVar.ForbidEmoji && m_userId == _1)
+		if (!BattleStaticVar.ForbidEmoji && m_userId == p1)
 		{
-			ConfigDataBigExpressionInfo configDataBigExpressionInfo = ConfigDataLoader.Instance.GetConfigDataBigExpressionInfo(_1);
+			ConfigDataBigExpressionInfo configDataBigExpressionInfo = ConfigDataLoader.Instance.GetConfigDataBigExpressionInfo(p3);
 			if (configDataBigExpressionInfo != null)
 			{
 				m_emotionIcon.sprite = AssetUtility.GetSprite(configDataBigExpressionInfo.IconPath);
@@ -653,7 +653,7 @@ public class BattlePlayerUIController : UIControllerBase
 
 	private void UpdateEmotionShieldInfo()
 	{
-		if (m_userId == GameStaticVar.gamePlayer._0024ojD())
+		if (m_userId == GameStaticVar.gamePlayer._0024qkD())
 		{
 			m_emotionShieldState.SetToUIStateExtra("None");
 		}
@@ -665,17 +665,17 @@ public class BattlePlayerUIController : UIControllerBase
 
 	private void OnEmotionShieldBtnClick()
 	{
-		if (BattleStaticVar.isOnlineBattle && BattleStaticVar.battleType != BattleType.BattleType_PeakArenaLobby && !(m_userId == GameStaticVar.gamePlayer._0024ojD()) && !(m_shieldUIShowTime >= 0f))
+		if (BattleStaticVar.isOnlineBattle && BattleStaticVar.battleType != BattleType.BattleType_PeakArenaLobby && !(m_userId == GameStaticVar.gamePlayer._0024qkD()) && !(m_shieldUIShowTime >= 0f))
 		{
-			ShowOrHideEmotionShieldUI(_1: true);
+			ShowOrHideEmotionShieldUI(p1: true);
 		}
 	}
 
-	private void ShowOrHideEmotionShieldUI(bool _1)
+	private void ShowOrHideEmotionShieldUI(bool p1)
 	{
-		m_shieldCancelUIState.SetToUIStateExtra(_1 ? "Show" : "Close");
+		m_shieldCancelUIState.SetToUIStateExtra(p1 ? "Show" : "Close");
 		m_shieldUIShowTime = -1f;
-		if (_1)
+		if (p1)
 		{
 			m_shieldCancelState.SetToUIStateExtra(BattleStaticVar.ForbidEmoji ? "Cancel" : "Shield");
 			m_shieldUIShowTime = 5f;
@@ -722,20 +722,20 @@ public class BattlePlayerUIController : UIControllerBase
 		}
 		if (!flag)
 		{
-			ShowOrHideEmotionShieldUI(_1: false);
+			ShowOrHideEmotionShieldUI(p1: false);
 		}
 	}
 
 	private void InitPlayerReinforceInfo()
 	{
-		if (ReinforceHelper._0024kvb())
+		if (ReinforceHelper._0024RVb())
 		{
 			m_reinforceCtrls = new BattlePlayerReinforceInfoCtrl[ConstDefine.ReinforceHeroNum];
 			GameObject[] array = new GameObject[3] { m_reinforceTra0, m_reinforceTra1, m_reinforceTra2 };
 			for (int i = 0; i < ConstDefine.ReinforceHeroNum; i++)
 			{
-				GameObject gameObject = GameObjectUtility.CloneGameObject(m_reinforceItem, array[i].transform);
-				m_reinforceCtrls[i] = gameObject.AddPrefabController<BattlePlayerReinforceInfoCtrl>();
+				GameObject p = GameObjectUtility.CloneGameObject(m_reinforceItem, array[i].transform);
+				m_reinforceCtrls[i] = p.AddPrefabController<BattlePlayerReinforceInfoCtrl>();
 				m_reinforceCtrls[i].InitInfo(null);
 			}
 		}

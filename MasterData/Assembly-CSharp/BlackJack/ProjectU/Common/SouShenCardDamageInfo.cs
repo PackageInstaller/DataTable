@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenCardDamageInfo
 {
 	[CompilerGenerated]
-	private int _0024YZ;
+	private int _0024QaA;
 
 	[CompilerGenerated]
-	private int _0024zZ;
+	private int _0024raA;
 
 	public int Turn
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024YZ;
+			return _0024QaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YZ = value;
+			_0024QaA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class SouShenCardDamageInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zZ;
+			return _0024raA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zZ = value;
+			_0024raA = value;
 		}
 	}
 }

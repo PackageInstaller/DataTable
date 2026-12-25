@@ -19,7 +19,7 @@ public sealed class ConfigDataSkillGroupSet : IMessage<ConfigDataSkillGroupSet>,
 
 	public const int SkillGroupListFieldNumber = 3;
 
-	private static readonly FieldCodec<SkillGroup> _repeated_SkillGroupList_codec = FieldCodec.ForEnum(26u, (SkillGroup result) => (int)result, (int result) => (SkillGroup)result);
+	private static readonly FieldCodec<SkillGroup> _repeated_SkillGroupList_codec = FieldCodec.ForEnum(26u, (SkillGroup p1) => (int)p1, (int p1) => (SkillGroup)p1);
 
 	private RepeatedField<SkillGroup> SkillGroupList_ = CommonFields.DefaultSkillGroups;
 
@@ -54,12 +54,12 @@ public sealed class ConfigDataSkillGroupSet : IMessage<ConfigDataSkillGroupSet>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSkillGroupSet(ConfigDataSkillGroupSet _1)
+	public ConfigDataSkillGroupSet(ConfigDataSkillGroupSet p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SkillGroupList_ = _1.SkillGroupList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SkillGroupList_ = p1.SkillGroupList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ConfigDataSkillGroupSet : IMessage<ConfigDataSkillGroupSet>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSkillGroupSet);
+		return Equals(p1 as ConfigDataSkillGroupSet);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSkillGroupSet _1)
+	public bool Equals(ConfigDataSkillGroupSet p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!SkillGroupList_.Equals(_1.SkillGroupList_))
+		if (!SkillGroupList_.Equals(p1.SkillGroupList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ConfigDataSkillGroupSet : IMessage<ConfigDataSkillGroupSet>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		SkillGroupList_.WriteTo(_1, _repeated_SkillGroupList_codec);
+		SkillGroupList_.WriteTo(p1, _repeated_SkillGroupList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,20 +150,20 @@ public sealed class ConfigDataSkillGroupSet : IMessage<ConfigDataSkillGroupSet>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSkillGroupSet _1)
+	public void MergeFrom(ConfigDataSkillGroupSet p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (SkillGroupList_ == CommonFields.DefaultSkillGroups)
 		{
 			SkillGroupList_ = CommonFields.TempSkillGroups;
-			SkillGroupList_.Add(_1.SkillGroupList_);
+			SkillGroupList_.Add(p1.SkillGroupList_);
 			if (SkillGroupList_.Count != 0)
 			{
 				CommonFields.TempSkillGroups = new RepeatedField<SkillGroup>();
@@ -175,31 +175,31 @@ public sealed class ConfigDataSkillGroupSet : IMessage<ConfigDataSkillGroupSet>,
 		}
 		else
 		{
-			SkillGroupList_.Add(_1.SkillGroupList_);
+			SkillGroupList_.Add(p1.SkillGroupList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (SkillGroupList_ == CommonFields.DefaultSkillGroups)
 				{
 					SkillGroupList_ = CommonFields.TempSkillGroups;
-					SkillGroupList_.AddEntriesFrom(_1, _repeated_SkillGroupList_codec);
+					SkillGroupList_.AddEntriesFrom(p1, _repeated_SkillGroupList_codec);
 					if (SkillGroupList_.Count != 0)
 					{
 						CommonFields.TempSkillGroups = new RepeatedField<SkillGroup>();
@@ -211,7 +211,7 @@ public sealed class ConfigDataSkillGroupSet : IMessage<ConfigDataSkillGroupSet>,
 				}
 				else
 				{
-					SkillGroupList_.AddEntriesFrom(_1, _repeated_SkillGroupList_codec);
+					SkillGroupList_.AddEntriesFrom(p1, _repeated_SkillGroupList_codec);
 				}
 				break;
 			}

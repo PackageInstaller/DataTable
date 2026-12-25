@@ -100,9 +100,9 @@ public class SkillDescUIController : UIControllerBase
 
 	public event Action EventOnSkillDescCloseBtnClick;
 
-	public static SkillDescUIController Create(Transform _1)
+	public static SkillDescUIController Create(Transform p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<SkillDescUIController>(UnityEngine.Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SkillDescListUIPrefab.prefab"), _1));
+		return GameObjectUtility.AddControllerToGameObject<SkillDescUIController>(UnityEngine.Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SkillDescListUIPrefab.prefab"), p1));
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -120,16 +120,16 @@ public class SkillDescUIController : UIControllerBase
 		m_divineWeaponSkillDescUIController = GameObjectUtility.AddControllerToGameObject<DivineWeaponSkillDescUIController>(m_divineWeaponSkill);
 		m_divineWeaponSkillDescUIController.EventOnLinkTextClick += OnSkillLinkTextClickCallBack;
 		m_skillDetailUIController = GameObjectUtility.AddControllerToGameObject<BattleSkillDescItemUIController>(m_skillDetailInfo.gameObject);
-		m_skillDetailUIController.m_skillDesc.SetContentAutoData(new LinkClickAutoShowData(true));
+		m_skillDetailUIController.m_skillDesc.SetContentAutoData(new LinkClickAutoShowData(p1: true));
 		m_buffDetailUIController = GameObjectUtility.AddControllerToGameObject<BuffDescItemUIController>(m_buffDescStateCtrl.gameObject);
 		SetButtonClickListener("m_quit", OnClickQuitButton);
 		SetButtonClickListener("m_skillDescCloseBtn", OnClickCloseSkillDetailInfoButton);
-		m_skillDescPanel.SetActiveSafely(_1: false);
-		m_divineWeaponSkillDescPanelStateCtrl.SetActiveSafely(_1: false);
+		m_skillDescPanel.SetActiveSafely(p2: false);
+		m_divineWeaponSkillDescPanelStateCtrl.SetActiveSafely(p2: false);
 		m_skillDescOrganDescItemUI = GameObjectUtility.AddControllerToGameObject<SkillDescOrganDescItemUIController>(m_organDescItem);
 		m_skillDescOrganDescItemUI.EventOnLinkTextClick += OnSkillLinkTextClickCallBack;
-		m_organDescItem.SetActiveSafely(_1: false);
-		m_talentSkillDescItem.SetActiveSafely(_1: false);
+		m_organDescItem.SetActiveSafely(p2: false);
+		m_talentSkillDescItem.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -153,115 +153,115 @@ public class SkillDescUIController : UIControllerBase
 		}
 	}
 
-	public void SkillDescUpdateAndShow(BattleActorInfo _1, bool _1, bool _1)
+	public void SkillDescUpdateAndShow(BattleActorInfo p1, bool p2, bool p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		m_actorInfo = _1;
-		m_isGiant = _1.CharacterInfo.IsGiantism;
-		m_isListPosRight = _1;
+		m_actorInfo = p1;
+		m_isGiant = p1.CharacterInfo.IsGiantism;
+		m_isListPosRight = p2;
 		m_isDivineWeaponSkill = false;
 		List<int> list = new List<int>();
-		foreach (SkillWrap positiveSkill in _1.PositiveSkills)
+		foreach (SkillWrap positiveSkill in p1.PositiveSkills)
 		{
 			list.Add(positiveSkill.SkillId);
 		}
 		List<int> list2 = new List<int>();
-		foreach (SkillWrap passiveSkill in _1.PassiveSkills)
+		foreach (SkillWrap passiveSkill in p1.PassiveSkills)
 		{
 			list2.Add(passiveSkill.SkillId);
 		}
-		int num = 0;
-		ActorPassiveSkill actorPassiveSkill = _1.BattleActor._0024fIC();
+		int p4 = 0;
+		ActorPassiveSkill actorPassiveSkill = p1.BattleActor._0024bJC();
 		if (actorPassiveSkill != null)
 		{
-			num = actorPassiveSkill._0024YsC();
+			p4 = actorPassiveSkill._0024xtC();
 		}
-		UpdateTalentSkillInfo(_1.TalentPassiveSkillId, num);
-		UpdateSkillInfo(list, list2, _1, m_isGiant, _1);
-		gameObject.SetActiveSafely(_1: true);
-		m_positionUIState.SetToUIStateExtra(_1 ? "Right" : "Left");
+		UpdateTalentSkillInfo(p1.TalentPassiveSkillId, p4);
+		UpdateSkillInfo(list, list2, p1, m_isGiant, p3);
+		gameObject.SetActiveSafely(p2: true);
+		m_positionUIState.SetToUIStateExtra(p2 ? "Right" : "Left");
 		m_skillDescPanelStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void SkillDescUpdateAndShow(StaticActor _1, bool _1, bool _1)
+	public void SkillDescUpdateAndShow(StaticActor p1, bool p2, bool p3)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			m_actorInfo = null;
-			m_isGiant = _1._0024Old().IsGiantism;
-			m_isListPosRight = _1;
+			m_isGiant = p1._0024Qmd().IsGiantism;
+			m_isListPosRight = p2;
 			m_isDivineWeaponSkill = false;
-			UpdateTalentSkillInfo(_1._0024YoC(), 0);
-			IEnumerable<int> enumerable = _1._0024khC();
-			IEnumerable<int> enumerable2 = _1._0024NhC();
-			UpdateSkillInfo(enumerable, enumerable2, null, m_isGiant, _1);
-			gameObject.SetActiveSafely(_1: true);
-			m_positionUIState.SetToUIStateExtra(_1 ? "Right" : "Left");
+			UpdateTalentSkillInfo(p1._0024xpC(), 0);
+			IEnumerable<int> p4 = p1._0024giC();
+			IEnumerable<int> p5 = p1._0024JiC();
+			UpdateSkillInfo(p4, p5, null, m_isGiant, p3);
+			gameObject.SetActiveSafely(p2: true);
+			m_positionUIState.SetToUIStateExtra(p2 ? "Right" : "Left");
 			m_skillDescPanelStateCtrl.SetToUIStateExtra("Show");
 		}
 	}
 
-	public void SkillDescUpdateAndShow(ConfigDataCharacterInfo _1, bool _1, bool _1)
+	public void SkillDescUpdateAndShow(ConfigDataCharacterInfo p1, bool p2, bool p3)
 	{
 		m_actorInfo = null;
-		m_isGiant = _1.IsGiantism;
-		m_isListPosRight = _1;
+		m_isGiant = p1.IsGiantism;
+		m_isListPosRight = p2;
 		m_isDivineWeaponSkill = false;
-		UpdateTalentSkillInfo((_1.StarSkillIdList.Count > 0) ? _1.StarSkillIdList.get_Item(0) : 0, 0);
-		UpdateSkillInfo(_1.InitSkillIdList, _1.InitPassiveSkillIdList, null, m_isGiant, _1);
-		gameObject.SetActiveSafely(_1: true);
-		m_positionUIState.SetToUIStateExtra(_1 ? "Right" : "Left");
+		UpdateTalentSkillInfo((p1.StarSkillIdList.Count > 0) ? p1.StarSkillIdList.get_Item(0) : 0, 0);
+		UpdateSkillInfo(p1.InitSkillIdList, p1.InitPassiveSkillIdList, null, m_isGiant, p3);
+		gameObject.SetActiveSafely(p2: true);
+		m_positionUIState.SetToUIStateExtra(p2 ? "Right" : "Left");
 		m_skillDescPanelStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void DivineWeaponSkillDescShow(BattleActorInfo _1)
+	public void DivineWeaponSkillDescShow(BattleActorInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_actorInfo = _1;
+			m_actorInfo = p1;
 			m_isListPosRight = true;
 			m_isDivineWeaponSkill = true;
-			int skillUnitId = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterBaseInfo(_1.CharacterId).Weapon.DivineWeaponInfo.SkillUnitId;
-			int num = _1.BattleActor._0024mI().m_divineWeaponUnitInfo._0024yFb();
+			int skillUnitId = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterBaseInfo(p1.CharacterId).Weapon.DivineWeaponInfo.SkillUnitId;
+			int p2 = p1.BattleActor._0024mI().m_divineWeaponUnitInfo._0024eGb();
 			if (m_divineWeaponSkillDescUIController != null)
 			{
-				m_divineWeaponSkillDescUIController.UpdateDivineWeaponSkillInfo(skillUnitId, num);
+				m_divineWeaponSkillDescUIController.UpdateDivineWeaponSkillInfo(skillUnitId, p2);
 			}
 		}
 	}
 
-	public void SouShenMonsterEffectDescShow(ConfigDataSouShenMonsterCardInfo _1)
+	public void SouShenMonsterEffectDescShow(ConfigDataSouShenMonsterCardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			m_actorInfo = null;
 			m_isListPosRight = true;
 			m_isDivineWeaponSkill = true;
 			if (m_divineWeaponSkillDescUIController != null)
 			{
-				m_divineWeaponSkillDescUIController.UpdateSouShenMonsterEffect(_1);
+				m_divineWeaponSkillDescUIController.UpdateSouShenMonsterEffect(p1);
 			}
 		}
 	}
 
-	public void ShowOrganSkillDesc(ConfigDataSelfBuildSectOrganLevelInfo _1, bool _1, bool _1)
+	public void ShowOrganSkillDesc(ConfigDataSelfBuildSectOrganLevelInfo p1, bool p2, bool p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError($"organLevelInfo 为空");
 			return;
 		}
 		m_actorInfo = null;
-		gameObject.SetActiveSafely(_1: true);
-		m_skillDescOrganDescItemUI.SetActiveSafely(_1: true);
-		m_skillDescOrganDescItemUI.RefreshUI(_1);
-		m_isListPosRight = _1;
+		gameObject.SetActiveSafely(p2: true);
+		m_skillDescOrganDescItemUI.SetActiveSafely(p2: true);
+		m_skillDescOrganDescItemUI.RefreshUI(p1);
+		m_isListPosRight = p3;
 		m_positiveSkillList.Clear();
 		m_passiveSkillList.Clear();
-		foreach (int skillId in _1.SkillIdList)
+		foreach (int skillId in p1.SkillIdList)
 		{
 			if (SBSectMechanismUIUtil.GetSkillType(skillId) == SkillTypeEnum.PositiveSkill)
 			{
@@ -272,28 +272,28 @@ public class SkillDescUIController : UIControllerBase
 				m_passiveSkillList.Add(skillId);
 			}
 		}
-		UpdateSkillInfo(m_positiveSkillList, m_passiveSkillList, null, false, false);
-		m_positionUIState.SetToUIStateExtra(_1 ? "Right" : "Left");
+		UpdateSkillInfo(m_positiveSkillList, m_passiveSkillList, null, p4: false, p5: false);
+		m_positionUIState.SetToUIStateExtra(p3 ? "Right" : "Left");
 		m_skillDescPanelStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void ShowBeastPreviewSkillDesc(SBSectHuanShouPrefabInstance _1, bool _1)
+	public void ShowBeastPreviewSkillDesc(SBSectHuanShouPrefabInstance p1, bool p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("huanShouPrefabInstance==null");
 			return;
 		}
 		m_actorInfo = null;
-		m_isListPosRight = _1;
+		m_isListPosRight = p2;
 		try
 		{
-			ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(_1._0024qme());
+			ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(p1._0024fNe());
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataSBSectHuanShouBaseInfo.CharId);
 			UpdateTalentSkillInfo(configDataCharacterInfo.StarSkillIdList.FirstOrDefault(), 0);
-			UpdateSkillInfo(configDataCharacterInfo.InitSkillIdList, configDataCharacterInfo.InitPassiveSkillIdList, null, m_isGiant, _1: false);
-			gameObject.SetActiveSafely(_1: true);
-			m_positionUIState.SetToUIStateExtra(_1 ? "Right" : "Left");
+			UpdateSkillInfo(configDataCharacterInfo.InitSkillIdList, configDataCharacterInfo.InitPassiveSkillIdList, null, m_isGiant, p5: false);
+			gameObject.SetActiveSafely(p2: true);
+			m_positionUIState.SetToUIStateExtra(p2 ? "Right" : "Left");
 			m_skillDescPanelStateCtrl.SetToUIStateExtra("Show");
 		}
 		catch (Exception ex)
@@ -302,30 +302,30 @@ public class SkillDescUIController : UIControllerBase
 		}
 	}
 
-	public void ShowSouShenCardSkillDesc(BattleCardInstanceInfo _1, bool _1)
+	public void ShowSouShenCardSkillDesc(BattleCardInstanceInfo p1, bool p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("battleCardInstanceInfo==null");
 			return;
 		}
 		m_actorInfo = null;
-		m_isListPosRight = _1;
-		if (BattleStaticVar.mainBattle._0024BVC(_1.ControllerId, _1.CardInstanceId) is BattleActorChar battleActorChar)
+		m_isListPosRight = p2;
+		if (BattleStaticVar.mainBattle._0024cWC(p1.ControllerId, p1.CardInstanceId) is BattleActorChar battleActorChar)
 		{
 			int? num = battleActorChar._0024hi();
 			m_positiveSkillList.Clear();
 			m_passiveSkillList.Clear();
-			foreach (ActorSkillBase item in battleActorChar._0024fhC())
+			foreach (ActorSkillBase item in battleActorChar._0024biC())
 			{
-				if (item._0024LSC())
+				if (item._0024kTC())
 				{
 					continue;
 				}
-				int num2 = item._0024XsC();
-				if (ConfigDataLoader.Instance.IsHomologySkill(num2))
+				int p3 = item._0024wtC();
+				if (ConfigDataLoader.Instance.IsHomologySkill(p3))
 				{
-					int homologySkillParentIdByChildId = ConfigDataLoader.Instance.GetHomologySkillParentIdByChildId(num2);
+					int homologySkillParentIdByChildId = ConfigDataLoader.Instance.GetHomologySkillParentIdByChildId(p3);
 					if (!m_positiveSkillList.Contains(homologySkillParentIdByChildId))
 					{
 						m_positiveSkillList.Add(homologySkillParentIdByChildId);
@@ -333,76 +333,76 @@ public class SkillDescUIController : UIControllerBase
 				}
 				else
 				{
-					m_positiveSkillList.Add(item._0024XsC());
+					m_positiveSkillList.Add(item._0024wtC());
 				}
 			}
-			foreach (ActorPassiveSkill item2 in battleActorChar._0024THC())
+			foreach (ActorPassiveSkill item2 in battleActorChar._0024PIC())
 			{
-				m_passiveSkillList.Add(item2._0024XsC());
+				m_passiveSkillList.Add(item2._0024wtC());
 			}
 			UpdateTalentSkillInfo(num.GetValueOrDefault(), 0);
-			UpdateSkillInfo(m_positiveSkillList, m_passiveSkillList, null, false, false);
+			UpdateSkillInfo(m_positiveSkillList, m_passiveSkillList, null, p4: false, p5: false);
 		}
 		else
 		{
 			IStaticActor staticActor = null;
-			staticActor = ((_1.CardType != SouShenCardType.SouShenCardType_Character) ? GameStaticVar.gamePlayer._0024HbD(_1.CardConfigId) : GameStaticVar.gamePlayer._0024hbD(_1.CardConfigId));
+			staticActor = ((p1.CardType != SouShenCardType.SouShenCardType_Character) ? GameStaticVar.gamePlayer._0024JcD(p1.CardConfigId) : GameStaticVar.gamePlayer._0024jcD(p1.CardConfigId));
 			if (staticActor != null)
 			{
-				int? num3 = staticActor._0024YoC();
+				int? num2 = staticActor._0024xpC();
 				m_positiveSkillList.Clear();
 				m_passiveSkillList.Clear();
-				ConfigDataCharacterInfo characterInfoConfig = _1.CharacterInfoConfig;
+				ConfigDataCharacterInfo characterInfoConfig = p1.CharacterInfoConfig;
 				m_positiveSkillList.AddRange(characterInfoConfig.InitSkillIdList);
 				m_passiveSkillList.AddRange(characterInfoConfig.InitPassiveSkillIdList);
-				UpdateTalentSkillInfo(num3.GetValueOrDefault(), 0);
-				UpdateSkillInfo(m_positiveSkillList, m_passiveSkillList, null, false, false);
+				UpdateTalentSkillInfo(num2.GetValueOrDefault(), 0);
+				UpdateSkillInfo(m_positiveSkillList, m_passiveSkillList, null, p4: false, p5: false);
 			}
 		}
-		gameObject.SetActiveSafely(_1: true);
-		m_positionUIState.SetToUIStateExtra(_1 ? "Right" : "Left");
+		gameObject.SetActiveSafely(p2: true);
+		m_positionUIState.SetToUIStateExtra(p2 ? "Right" : "Left");
 		m_skillDescPanelStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void ShowWithDrawSnapShotActorSkillDes(WithDrawSnapShotActorData _1, bool _1)
+	public void ShowWithDrawSnapShotActorSkillDes(WithDrawSnapShotActorData p1, bool p2)
 	{
 		m_actorInfo = null;
-		m_isListPosRight = _1;
-		UpdateTalentSkillInfo(_1.TalentId, _1.TalentCD);
-		UpdateSkillInfoForWithDrawSnapShot(_1);
-		gameObject.SetActiveSafely(_1: true);
-		m_positionUIState.SetToUIStateExtra(_1 ? "Right" : "Left");
+		m_isListPosRight = p2;
+		UpdateTalentSkillInfo(p1.TalentId, p1.TalentCD);
+		UpdateSkillInfoForWithDrawSnapShot(p1);
+		gameObject.SetActiveSafely(p2: true);
+		m_positionUIState.SetToUIStateExtra(p2 ? "Right" : "Left");
 		m_skillDescPanelStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	private void UpdateSkillInfoForWithDrawSnapShot(WithDrawSnapShotActorData _1)
+	private void UpdateSkillInfoForWithDrawSnapShot(WithDrawSnapShotActorData p1)
 	{
 		int num = 0;
-		for (int i = 0; i < _1.PositiveSkillIdList.Count; i++)
+		for (int i = 0; i < p1.PositiveSkillIdList.Count; i++)
 		{
-			int num2 = _1.PositiveSkillIdList.get_Item(i);
-			int num3 = _1.PositiveSkillCDList.get_Item(i);
+			int p2 = p1.PositiveSkillIdList.get_Item(i);
+			int p3 = p1.PositiveSkillCDList.get_Item(i);
 			if (num >= m_skillItems.Count)
 			{
 				break;
 			}
-			if (ConfigDataLoader.Instance.GetConfigDataSkillInfo(num2) != null)
+			if (ConfigDataLoader.Instance.GetConfigDataSkillInfo(p2) != null)
 			{
-				m_skillItems.get_Item(num).UpdatePositiveSkillInfoWithId(num2, num3, m_isGiant, _1: false, null);
+				m_skillItems.get_Item(num).UpdatePositiveSkillInfoWithId(p2, p3, m_isGiant, p4: false, null);
 				num++;
 			}
 		}
-		for (int j = 0; j < _1.PassiveSkillIdList.Count; j++)
+		for (int j = 0; j < p1.PassiveSkillIdList.Count; j++)
 		{
-			int num4 = _1.PassiveSkillIdList.get_Item(j);
-			int num5 = _1.PassiveSkillCDList.get_Item(j);
+			int p4 = p1.PassiveSkillIdList.get_Item(j);
+			int p5 = p1.PassiveSkillCDList.get_Item(j);
 			if (num >= m_skillItems.Count)
 			{
 				break;
 			}
-			if (ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(num4) != null)
+			if (ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p4) != null)
 			{
-				m_skillItems.get_Item(num).UpdatePassiveSkillInfoWithId(num4, num5, m_isGiant, _1: false, null);
+				m_skillItems.get_Item(num).UpdatePassiveSkillInfoWithId(p4, p5, m_isGiant, p4: false, null);
 				num++;
 			}
 		}
@@ -412,11 +412,11 @@ public class SkillDescUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateTalentSkillInfo(int _1, int _1)
+	private void UpdateTalentSkillInfo(int p1, int p2)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			m_talentSkillDescUICtrl.UpdatePassiveSkillInfo(_1, _1);
+			m_talentSkillDescUICtrl.UpdatePassiveSkillInfo(p1, p2);
 		}
 		else
 		{
@@ -424,10 +424,10 @@ public class SkillDescUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateSkillInfo(IEnumerable<int> _1, IEnumerable<int> _1, BattleActorInfo _1, bool _1, bool _1)
+	private void UpdateSkillInfo(IEnumerable<int> p1, IEnumerable<int> p2, BattleActorInfo p3, bool p4, bool p5)
 	{
 		int num = 0;
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			if (num >= m_skillItems.Count)
 			{
@@ -437,26 +437,26 @@ public class SkillDescUIController : UIControllerBase
 			{
 				continue;
 			}
-			if (_1 != null)
+			if (p3 != null)
 			{
-				ActorSkillBase actorSkillBase = _1._0024PTb(item);
-				int num2 = _1._0024rTb(item);
+				ActorSkillBase actorSkillBase = p3._0024xub(item);
+				int p6 = p3._0024Yub(item);
 				if (actorSkillBase != null)
 				{
-					m_skillItems.get_Item(num).UpdatePositiveSkillInfo(actorSkillBase, num2, _1, _1, _1);
+					m_skillItems.get_Item(num).UpdatePositiveSkillInfo(actorSkillBase, p6, p4, p5, p3);
 				}
 				else
 				{
-					m_skillItems.get_Item(num).UpdatePositiveSkillInfoWithId(item, num2, _1, _1, _1);
+					m_skillItems.get_Item(num).UpdatePositiveSkillInfoWithId(item, p6, p4, p5, p3);
 				}
 			}
 			else
 			{
-				m_skillItems.get_Item(num).UpdatePositiveSkillInfoWithId(item, 0, _1, _1, null);
+				m_skillItems.get_Item(num).UpdatePositiveSkillInfoWithId(item, 0, p4, p5, null);
 			}
 			num++;
 		}
-		foreach (int item2 in _1)
+		foreach (int item2 in p2)
 		{
 			if (num >= m_skillItems.Count)
 			{
@@ -466,21 +466,21 @@ public class SkillDescUIController : UIControllerBase
 			{
 				continue;
 			}
-			if (_1 != null)
+			if (p3 != null)
 			{
-				ActorPassiveSkill actorPassiveSkill = _1._0024RTb(item2);
+				ActorPassiveSkill actorPassiveSkill = p3._0024zub(item2);
 				if (actorPassiveSkill != null)
 				{
-					m_skillItems.get_Item(num).UpdatePassiveSkillInfo(actorPassiveSkill, actorPassiveSkill._0024YsC(), _1, _1, _1);
+					m_skillItems.get_Item(num).UpdatePassiveSkillInfo(actorPassiveSkill, actorPassiveSkill._0024xtC(), p4, p5, p3);
 				}
 				else
 				{
-					m_skillItems.get_Item(num).UpdatePassiveSkillInfoWithId(item2, 0, _1, _1, _1);
+					m_skillItems.get_Item(num).UpdatePassiveSkillInfoWithId(item2, 0, p4, p5, p3);
 				}
 			}
 			else
 			{
-				m_skillItems.get_Item(num).UpdatePassiveSkillInfoWithId(item2, 0, _1, _1, null);
+				m_skillItems.get_Item(num).UpdatePassiveSkillInfoWithId(item2, 0, p4, p5, null);
 			}
 			num++;
 		}
@@ -490,11 +490,11 @@ public class SkillDescUIController : UIControllerBase
 		}
 	}
 
-	private void OnClickQuitButton(UIControllerBase _1)
+	private void OnClickQuitButton(UIControllerBase p1)
 	{
-		m_skillDescPanelStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_skillDescPanelStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			m_skillDescPanel.SetActiveSafely(_1: false);
+			m_skillDescPanel.SetActiveSafely(p2: false);
 			if (EventOnSkillDescCloseBtnClick != null)
 			{
 				EventOnSkillDescCloseBtnClick();
@@ -502,33 +502,33 @@ public class SkillDescUIController : UIControllerBase
 		});
 	}
 
-	private void OnClickCloseSkillDetailInfoButton(UIControllerBase _1)
+	private void OnClickCloseSkillDetailInfoButton(UIControllerBase p1)
 	{
-		m_skillDescStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_skillDescStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			m_skillDescStateCtrl.SetActiveSafely(_1: false);
+			m_skillDescStateCtrl.SetActiveSafely(p2: false);
 		});
 	}
 
-	private void OnSkillLinkTextClickCallBack(string _1, int _1)
+	private void OnSkillLinkTextClickCallBack(string p1, int p2)
 	{
-		if (_1.Equals("skill"))
+		if (p1.Equals("skill"))
 		{
 			if (m_skillDetailUIController != null)
 			{
-				SkillTypeEnum skillTypeEnum = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
+				SkillTypeEnum skillTypeEnum = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(p2) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
 				ISkill skill = null;
 				if (m_actorInfo != null)
 				{
-					skill = ((skillTypeEnum != SkillTypeEnum.PositiveSkill) ? ((ISkill)m_actorInfo._0024RTb(_1)) : ((ISkill)m_actorInfo._0024PTb(_1)));
+					skill = ((skillTypeEnum != SkillTypeEnum.PositiveSkill) ? ((ISkill)m_actorInfo._0024zub(p2)) : ((ISkill)m_actorInfo._0024xub(p2)));
 				}
 				if (skill != null)
 				{
-					m_skillDetailUIController.UpdateSkillInfo(skillTypeEnum, _1, skill, m_isGiant);
+					m_skillDetailUIController.UpdateSkillInfo(skillTypeEnum, p2, skill, m_isGiant);
 				}
 				else
 				{
-					m_skillDetailUIController.UpdateSkillInfoWithId(_1, skillTypeEnum, m_isGiant);
+					m_skillDetailUIController.UpdateSkillInfoWithId(p2, skillTypeEnum, m_isGiant);
 				}
 				if (m_isDivineWeaponSkill)
 				{
@@ -540,9 +540,9 @@ public class SkillDescUIController : UIControllerBase
 				}
 			}
 		}
-		else if (_1.Equals("buff") && m_buffDetailUIController != null)
+		else if (p1.Equals("buff") && m_buffDetailUIController != null)
 		{
-			m_buffDetailUIController.UpdateAndShow(_1);
+			m_buffDetailUIController.UpdateAndShow(p2);
 			if (m_isDivineWeaponSkill)
 			{
 				m_buffDescPosStateCtrl.SetToUIStateExtra("Down");

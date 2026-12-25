@@ -27,13 +27,13 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 
 	public const int LimitedCareersFieldNumber = 3;
 
-	private static readonly FieldCodec<CareerType> _repeated_LimitedCareers_codec = FieldCodec.ForEnum(26u, (CareerType result) => (int)result, (int result) => (CareerType)result);
+	private static readonly FieldCodec<CareerType> _repeated_LimitedCareers_codec = FieldCodec.ForEnum(26u, (CareerType p1) => (int)p1, (int p1) => (CareerType)p1);
 
 	private RepeatedField<CareerType> LimitedCareers_ = CommonFields.DefaultCareerTypes;
 
 	public const int LimitedSignsFieldNumber = 4;
 
-	private static readonly FieldCodec<ActorSign> _repeated_LimitedSigns_codec = FieldCodec.ForEnum(34u, (ActorSign result) => (int)result, (int result) => (ActorSign)result);
+	private static readonly FieldCodec<ActorSign> _repeated_LimitedSigns_codec = FieldCodec.ForEnum(34u, (ActorSign p1) => (int)p1, (int p1) => (ActorSign)p1);
 
 	private RepeatedField<ActorSign> LimitedSigns_ = CommonFields.DefaultActorSigns;
 
@@ -287,7 +287,7 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ChallengeDescStrKey
@@ -302,7 +302,7 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 		}
 	}
 
-	public string ChallengeDesc => ConfigDataUtils._0024MGb(ChallengeDescStrKey);
+	public string ChallengeDesc => ConfigDataUtils._0024Shb(ChallengeDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string LevelDifficultyDescStrKey
@@ -317,21 +317,21 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 		}
 	}
 
-	public string LevelDifficultyDesc => ConfigDataUtils._0024MGb(LevelDifficultyDescStrKey);
+	public string LevelDifficultyDesc => ConfigDataUtils._0024Shb(LevelDifficultyDescStrKey);
 
-	public ConfigDataJiuRuProLevelInfo GetLevelInfo(int _1)
+	public ConfigDataJiuRuProLevelInfo GetLevelInfo(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return null;
 		}
-		if (_1 <= NormalLevelMax)
+		if (p1 <= NormalLevelMax)
 		{
-			return NormalLevelList.FindLast((ConfigDataJiuRuProLevelInfo configDataJiuRuProLevelInfo) => configDataJiuRuProLevelInfo.LevelNum == _1);
+			return NormalLevelList.FindLast((ConfigDataJiuRuProLevelInfo configDataJiuRuProLevelInfo) => configDataJiuRuProLevelInfo.LevelNum == p1);
 		}
-		if (_1 <= InfinityLevelMax)
+		if (p1 <= InfinityLevelMax)
 		{
-			return InfinityLevelLs.FindLast((ConfigDataJiuRuProLevelInfo configDataJiuRuProLevelInfo) => configDataJiuRuProLevelInfo.LevelNum == _1);
+			return InfinityLevelLs.FindLast((ConfigDataJiuRuProLevelInfo configDataJiuRuProLevelInfo) => configDataJiuRuProLevelInfo.LevelNum == p1);
 		}
 		if (InfinityLevelLs.Count == 0)
 		{
@@ -340,9 +340,9 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 		return InfinityLevelLs.get_Item(InfinityLevelLs.Count - 1);
 	}
 
-	public bool IsVirtualLevel(int _1)
+	public bool IsVirtualLevel(int p1)
 	{
-		return _1 > InfinityLevelMax;
+		return p1 > InfinityLevelMax;
 	}
 
 	[DebuggerNonUserCode]
@@ -351,29 +351,29 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataJiuRuProEntryInfo(ConfigDataJiuRuProEntryInfo _1)
+	public ConfigDataJiuRuProEntryInfo(ConfigDataJiuRuProEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LimitedCareers_ = _1.LimitedCareers_.Clone();
-		LimitedSigns_ = _1.LimitedSigns_.Clone();
-		GlobalRuleId_ = _1.GlobalRuleId_;
-		NormalGroupId_ = _1.NormalGroupId_;
-		InfinityGroupId_ = _1.InfinityGroupId_;
-		BattleSceneGroupId_ = _1.BattleSceneGroupId_;
-		AffixGroupId_ = _1.AffixGroupId_;
-		JumpRoundInfos_ = _1.JumpRoundInfos_.Clone();
-		JumpDiedInfos_ = _1.JumpDiedInfos_.Clone();
-		JumpRoundHardInfos_ = _1.JumpRoundHardInfos_.Clone();
-		JumpDiedHardInfos_ = _1.JumpDiedHardInfos_.Clone();
-		RankRewardGroupId_ = _1.RankRewardGroupId_;
-		ESType_ = _1.ESType_;
-		BgMaxLevelCount_ = _1.BgMaxLevelCount_;
-		LevelDifficultyDescParam_ = _1.LevelDifficultyDescParam_;
-		NameStrKey_ = _1.NameStrKey_;
-		ChallengeDescStrKey_ = _1.ChallengeDescStrKey_;
-		LevelDifficultyDescStrKey_ = _1.LevelDifficultyDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LimitedCareers_ = p1.LimitedCareers_.Clone();
+		LimitedSigns_ = p1.LimitedSigns_.Clone();
+		GlobalRuleId_ = p1.GlobalRuleId_;
+		NormalGroupId_ = p1.NormalGroupId_;
+		InfinityGroupId_ = p1.InfinityGroupId_;
+		BattleSceneGroupId_ = p1.BattleSceneGroupId_;
+		AffixGroupId_ = p1.AffixGroupId_;
+		JumpRoundInfos_ = p1.JumpRoundInfos_.Clone();
+		JumpDiedInfos_ = p1.JumpDiedInfos_.Clone();
+		JumpRoundHardInfos_ = p1.JumpRoundHardInfos_.Clone();
+		JumpDiedHardInfos_ = p1.JumpDiedHardInfos_.Clone();
+		RankRewardGroupId_ = p1.RankRewardGroupId_;
+		ESType_ = p1.ESType_;
+		BgMaxLevelCount_ = p1.BgMaxLevelCount_;
+		LevelDifficultyDescParam_ = p1.LevelDifficultyDescParam_;
+		NameStrKey_ = p1.NameStrKey_;
+		ChallengeDescStrKey_ = p1.ChallengeDescStrKey_;
+		LevelDifficultyDescStrKey_ = p1.LevelDifficultyDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -383,99 +383,99 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataJiuRuProEntryInfo);
+		return Equals(p1 as ConfigDataJiuRuProEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataJiuRuProEntryInfo _1)
+	public bool Equals(ConfigDataJiuRuProEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!LimitedCareers_.Equals(_1.LimitedCareers_))
+		if (!LimitedCareers_.Equals(p1.LimitedCareers_))
 		{
 			return false;
 		}
-		if (!LimitedSigns_.Equals(_1.LimitedSigns_))
+		if (!LimitedSigns_.Equals(p1.LimitedSigns_))
 		{
 			return false;
 		}
-		if (GlobalRuleId != _1.GlobalRuleId)
+		if (GlobalRuleId != p1.GlobalRuleId)
 		{
 			return false;
 		}
-		if (NormalGroupId != _1.NormalGroupId)
+		if (NormalGroupId != p1.NormalGroupId)
 		{
 			return false;
 		}
-		if (InfinityGroupId != _1.InfinityGroupId)
+		if (InfinityGroupId != p1.InfinityGroupId)
 		{
 			return false;
 		}
-		if (BattleSceneGroupId != _1.BattleSceneGroupId)
+		if (BattleSceneGroupId != p1.BattleSceneGroupId)
 		{
 			return false;
 		}
-		if (AffixGroupId != _1.AffixGroupId)
+		if (AffixGroupId != p1.AffixGroupId)
 		{
 			return false;
 		}
-		if (!JumpRoundInfos_.Equals(_1.JumpRoundInfos_))
+		if (!JumpRoundInfos_.Equals(p1.JumpRoundInfos_))
 		{
 			return false;
 		}
-		if (!JumpDiedInfos_.Equals(_1.JumpDiedInfos_))
+		if (!JumpDiedInfos_.Equals(p1.JumpDiedInfos_))
 		{
 			return false;
 		}
-		if (!JumpRoundHardInfos_.Equals(_1.JumpRoundHardInfos_))
+		if (!JumpRoundHardInfos_.Equals(p1.JumpRoundHardInfos_))
 		{
 			return false;
 		}
-		if (!JumpDiedHardInfos_.Equals(_1.JumpDiedHardInfos_))
+		if (!JumpDiedHardInfos_.Equals(p1.JumpDiedHardInfos_))
 		{
 			return false;
 		}
-		if (RankRewardGroupId != _1.RankRewardGroupId)
+		if (RankRewardGroupId != p1.RankRewardGroupId)
 		{
 			return false;
 		}
-		if (ESType != _1.ESType)
+		if (ESType != p1.ESType)
 		{
 			return false;
 		}
-		if (BgMaxLevelCount != _1.BgMaxLevelCount)
+		if (BgMaxLevelCount != p1.BgMaxLevelCount)
 		{
 			return false;
 		}
-		if (LevelDifficultyDescParam != _1.LevelDifficultyDescParam)
+		if (LevelDifficultyDescParam != p1.LevelDifficultyDescParam)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (ChallengeDescStrKey != _1.ChallengeDescStrKey)
+		if (ChallengeDescStrKey != p1.ChallengeDescStrKey)
 		{
 			return false;
 		}
-		if (LevelDifficultyDescStrKey != _1.LevelDifficultyDescStrKey)
+		if (LevelDifficultyDescStrKey != p1.LevelDifficultyDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -554,82 +554,82 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		LimitedCareers_.WriteTo(_1, _repeated_LimitedCareers_codec);
-		LimitedSigns_.WriteTo(_1, _repeated_LimitedSigns_codec);
+		LimitedCareers_.WriteTo(p1, _repeated_LimitedCareers_codec);
+		LimitedSigns_.WriteTo(p1, _repeated_LimitedSigns_codec);
 		if (GlobalRuleId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GlobalRuleId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GlobalRuleId);
 		}
 		if (NormalGroupId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(NormalGroupId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(NormalGroupId);
 		}
 		if (InfinityGroupId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(InfinityGroupId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(InfinityGroupId);
 		}
 		if (BattleSceneGroupId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BattleSceneGroupId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BattleSceneGroupId);
 		}
 		if (AffixGroupId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(AffixGroupId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(AffixGroupId);
 		}
-		JumpRoundInfos_.WriteTo(_1, _repeated_JumpRoundInfos_codec);
-		JumpDiedInfos_.WriteTo(_1, _repeated_JumpDiedInfos_codec);
-		JumpRoundHardInfos_.WriteTo(_1, _repeated_JumpRoundHardInfos_codec);
-		JumpDiedHardInfos_.WriteTo(_1, _repeated_JumpDiedHardInfos_codec);
+		JumpRoundInfos_.WriteTo(p1, _repeated_JumpRoundInfos_codec);
+		JumpDiedInfos_.WriteTo(p1, _repeated_JumpDiedInfos_codec);
+		JumpRoundHardInfos_.WriteTo(p1, _repeated_JumpRoundHardInfos_codec);
+		JumpDiedHardInfos_.WriteTo(p1, _repeated_JumpDiedHardInfos_codec);
 		if (RankRewardGroupId != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(RankRewardGroupId);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(RankRewardGroupId);
 		}
 		if (ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteEnum((int)ESType);
+			p1.WriteRawTag(120);
+			p1.WriteEnum((int)ESType);
 		}
 		if (BgMaxLevelCount != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(BgMaxLevelCount);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(BgMaxLevelCount);
 		}
 		if (LevelDifficultyDescParam != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(LevelDifficultyDescParam);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(LevelDifficultyDescParam);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (ChallengeDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(ChallengeDescStrKey);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(ChallengeDescStrKey);
 		}
 		if (LevelDifficultyDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(162, 1);
-			_1.WriteString(LevelDifficultyDescStrKey);
+			p1.WriteRawTag(162, 1);
+			p1.WriteString(LevelDifficultyDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -703,20 +703,20 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataJiuRuProEntryInfo _1)
+	public void MergeFrom(ConfigDataJiuRuProEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (LimitedCareers_ == CommonFields.DefaultCareerTypes)
 		{
 			LimitedCareers_ = CommonFields.TempCareerTypes;
-			LimitedCareers_.Add(_1.LimitedCareers_);
+			LimitedCareers_.Add(p1.LimitedCareers_);
 			if (LimitedCareers_.Count != 0)
 			{
 				CommonFields.TempCareerTypes = new RepeatedField<CareerType>();
@@ -728,12 +728,12 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 		}
 		else
 		{
-			LimitedCareers_.Add(_1.LimitedCareers_);
+			LimitedCareers_.Add(p1.LimitedCareers_);
 		}
 		if (LimitedSigns_ == CommonFields.DefaultActorSigns)
 		{
 			LimitedSigns_ = CommonFields.TempActorSigns;
-			LimitedSigns_.Add(_1.LimitedSigns_);
+			LimitedSigns_.Add(p1.LimitedSigns_);
 			if (LimitedSigns_.Count != 0)
 			{
 				CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -745,32 +745,32 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 		}
 		else
 		{
-			LimitedSigns_.Add(_1.LimitedSigns_);
+			LimitedSigns_.Add(p1.LimitedSigns_);
 		}
-		if (_1.GlobalRuleId != 0)
+		if (p1.GlobalRuleId != 0)
 		{
-			GlobalRuleId = _1.GlobalRuleId;
+			GlobalRuleId = p1.GlobalRuleId;
 		}
-		if (_1.NormalGroupId != 0)
+		if (p1.NormalGroupId != 0)
 		{
-			NormalGroupId = _1.NormalGroupId;
+			NormalGroupId = p1.NormalGroupId;
 		}
-		if (_1.InfinityGroupId != 0)
+		if (p1.InfinityGroupId != 0)
 		{
-			InfinityGroupId = _1.InfinityGroupId;
+			InfinityGroupId = p1.InfinityGroupId;
 		}
-		if (_1.BattleSceneGroupId != 0)
+		if (p1.BattleSceneGroupId != 0)
 		{
-			BattleSceneGroupId = _1.BattleSceneGroupId;
+			BattleSceneGroupId = p1.BattleSceneGroupId;
 		}
-		if (_1.AffixGroupId != 0)
+		if (p1.AffixGroupId != 0)
 		{
-			AffixGroupId = _1.AffixGroupId;
+			AffixGroupId = p1.AffixGroupId;
 		}
 		if (JumpRoundInfos_ == CommonFields.DefaultJRProJumpRoundInfos)
 		{
 			JumpRoundInfos_ = CommonFields.TempJRProJumpRoundInfos;
-			JumpRoundInfos_.Add(_1.JumpRoundInfos_);
+			JumpRoundInfos_.Add(p1.JumpRoundInfos_);
 			if (JumpRoundInfos_.Count != 0)
 			{
 				CommonFields.TempJRProJumpRoundInfos = new RepeatedField<JRProJumpRoundInfo>();
@@ -782,12 +782,12 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 		}
 		else
 		{
-			JumpRoundInfos_.Add(_1.JumpRoundInfos_);
+			JumpRoundInfos_.Add(p1.JumpRoundInfos_);
 		}
 		if (JumpDiedInfos_ == CommonFields.DefaultJRProJumpDiedInfos)
 		{
 			JumpDiedInfos_ = CommonFields.TempJRProJumpDiedInfos;
-			JumpDiedInfos_.Add(_1.JumpDiedInfos_);
+			JumpDiedInfos_.Add(p1.JumpDiedInfos_);
 			if (JumpDiedInfos_.Count != 0)
 			{
 				CommonFields.TempJRProJumpDiedInfos = new RepeatedField<JRProJumpDiedInfo>();
@@ -799,12 +799,12 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 		}
 		else
 		{
-			JumpDiedInfos_.Add(_1.JumpDiedInfos_);
+			JumpDiedInfos_.Add(p1.JumpDiedInfos_);
 		}
 		if (JumpRoundHardInfos_ == CommonFields.DefaultJRProJumpRoundInfos)
 		{
 			JumpRoundHardInfos_ = CommonFields.TempJRProJumpRoundInfos;
-			JumpRoundHardInfos_.Add(_1.JumpRoundHardInfos_);
+			JumpRoundHardInfos_.Add(p1.JumpRoundHardInfos_);
 			if (JumpRoundHardInfos_.Count != 0)
 			{
 				CommonFields.TempJRProJumpRoundInfos = new RepeatedField<JRProJumpRoundInfo>();
@@ -816,12 +816,12 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 		}
 		else
 		{
-			JumpRoundHardInfos_.Add(_1.JumpRoundHardInfos_);
+			JumpRoundHardInfos_.Add(p1.JumpRoundHardInfos_);
 		}
 		if (JumpDiedHardInfos_ == CommonFields.DefaultJRProJumpDiedInfos)
 		{
 			JumpDiedHardInfos_ = CommonFields.TempJRProJumpDiedInfos;
-			JumpDiedHardInfos_.Add(_1.JumpDiedHardInfos_);
+			JumpDiedHardInfos_.Add(p1.JumpDiedHardInfos_);
 			if (JumpDiedHardInfos_.Count != 0)
 			{
 				CommonFields.TempJRProJumpDiedInfos = new RepeatedField<JRProJumpDiedInfo>();
@@ -833,59 +833,59 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 		}
 		else
 		{
-			JumpDiedHardInfos_.Add(_1.JumpDiedHardInfos_);
+			JumpDiedHardInfos_.Add(p1.JumpDiedHardInfos_);
 		}
-		if (_1.RankRewardGroupId != 0)
+		if (p1.RankRewardGroupId != 0)
 		{
-			RankRewardGroupId = _1.RankRewardGroupId;
+			RankRewardGroupId = p1.RankRewardGroupId;
 		}
-		if (_1.ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
+		if (p1.ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			ESType = _1.ESType;
+			ESType = p1.ESType;
 		}
-		if (_1.BgMaxLevelCount != 0)
+		if (p1.BgMaxLevelCount != 0)
 		{
-			BgMaxLevelCount = _1.BgMaxLevelCount;
+			BgMaxLevelCount = p1.BgMaxLevelCount;
 		}
-		if (_1.LevelDifficultyDescParam != 0)
+		if (p1.LevelDifficultyDescParam != 0)
 		{
-			LevelDifficultyDescParam = _1.LevelDifficultyDescParam;
+			LevelDifficultyDescParam = p1.LevelDifficultyDescParam;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.ChallengeDescStrKey.Length != 0)
+		if (p1.ChallengeDescStrKey.Length != 0)
 		{
-			ChallengeDescStrKey = _1.ChallengeDescStrKey;
+			ChallengeDescStrKey = p1.ChallengeDescStrKey;
 		}
-		if (_1.LevelDifficultyDescStrKey.Length != 0)
+		if (p1.LevelDifficultyDescStrKey.Length != 0)
 		{
-			LevelDifficultyDescStrKey = _1.LevelDifficultyDescStrKey;
+			LevelDifficultyDescStrKey = p1.LevelDifficultyDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (LimitedCareers_ == CommonFields.DefaultCareerTypes)
 				{
 					LimitedCareers_ = CommonFields.TempCareerTypes;
-					LimitedCareers_.AddEntriesFrom(_1, _repeated_LimitedCareers_codec);
+					LimitedCareers_.AddEntriesFrom(p1, _repeated_LimitedCareers_codec);
 					if (LimitedCareers_.Count != 0)
 					{
 						CommonFields.TempCareerTypes = new RepeatedField<CareerType>();
@@ -897,7 +897,7 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 				}
 				else
 				{
-					LimitedCareers_.AddEntriesFrom(_1, _repeated_LimitedCareers_codec);
+					LimitedCareers_.AddEntriesFrom(p1, _repeated_LimitedCareers_codec);
 				}
 				break;
 			case 32u:
@@ -905,7 +905,7 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 				if (LimitedSigns_ == CommonFields.DefaultActorSigns)
 				{
 					LimitedSigns_ = CommonFields.TempActorSigns;
-					LimitedSigns_.AddEntriesFrom(_1, _repeated_LimitedSigns_codec);
+					LimitedSigns_.AddEntriesFrom(p1, _repeated_LimitedSigns_codec);
 					if (LimitedSigns_.Count != 0)
 					{
 						CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -917,29 +917,29 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 				}
 				else
 				{
-					LimitedSigns_.AddEntriesFrom(_1, _repeated_LimitedSigns_codec);
+					LimitedSigns_.AddEntriesFrom(p1, _repeated_LimitedSigns_codec);
 				}
 				break;
 			case 40u:
-				GlobalRuleId = _1.ReadInt32();
+				GlobalRuleId = p1.ReadInt32();
 				break;
 			case 48u:
-				NormalGroupId = _1.ReadInt32();
+				NormalGroupId = p1.ReadInt32();
 				break;
 			case 56u:
-				InfinityGroupId = _1.ReadInt32();
+				InfinityGroupId = p1.ReadInt32();
 				break;
 			case 64u:
-				BattleSceneGroupId = _1.ReadInt32();
+				BattleSceneGroupId = p1.ReadInt32();
 				break;
 			case 72u:
-				AffixGroupId = _1.ReadInt32();
+				AffixGroupId = p1.ReadInt32();
 				break;
 			case 82u:
 				if (JumpRoundInfos_ == CommonFields.DefaultJRProJumpRoundInfos)
 				{
 					JumpRoundInfos_ = CommonFields.TempJRProJumpRoundInfos;
-					JumpRoundInfos_.AddEntriesFrom(_1, _repeated_JumpRoundInfos_codec);
+					JumpRoundInfos_.AddEntriesFrom(p1, _repeated_JumpRoundInfos_codec);
 					if (JumpRoundInfos_.Count != 0)
 					{
 						CommonFields.TempJRProJumpRoundInfos = new RepeatedField<JRProJumpRoundInfo>();
@@ -951,14 +951,14 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 				}
 				else
 				{
-					JumpRoundInfos_.AddEntriesFrom(_1, _repeated_JumpRoundInfos_codec);
+					JumpRoundInfos_.AddEntriesFrom(p1, _repeated_JumpRoundInfos_codec);
 				}
 				break;
 			case 90u:
 				if (JumpDiedInfos_ == CommonFields.DefaultJRProJumpDiedInfos)
 				{
 					JumpDiedInfos_ = CommonFields.TempJRProJumpDiedInfos;
-					JumpDiedInfos_.AddEntriesFrom(_1, _repeated_JumpDiedInfos_codec);
+					JumpDiedInfos_.AddEntriesFrom(p1, _repeated_JumpDiedInfos_codec);
 					if (JumpDiedInfos_.Count != 0)
 					{
 						CommonFields.TempJRProJumpDiedInfos = new RepeatedField<JRProJumpDiedInfo>();
@@ -970,14 +970,14 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 				}
 				else
 				{
-					JumpDiedInfos_.AddEntriesFrom(_1, _repeated_JumpDiedInfos_codec);
+					JumpDiedInfos_.AddEntriesFrom(p1, _repeated_JumpDiedInfos_codec);
 				}
 				break;
 			case 98u:
 				if (JumpRoundHardInfos_ == CommonFields.DefaultJRProJumpRoundInfos)
 				{
 					JumpRoundHardInfos_ = CommonFields.TempJRProJumpRoundInfos;
-					JumpRoundHardInfos_.AddEntriesFrom(_1, _repeated_JumpRoundHardInfos_codec);
+					JumpRoundHardInfos_.AddEntriesFrom(p1, _repeated_JumpRoundHardInfos_codec);
 					if (JumpRoundHardInfos_.Count != 0)
 					{
 						CommonFields.TempJRProJumpRoundInfos = new RepeatedField<JRProJumpRoundInfo>();
@@ -989,14 +989,14 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 				}
 				else
 				{
-					JumpRoundHardInfos_.AddEntriesFrom(_1, _repeated_JumpRoundHardInfos_codec);
+					JumpRoundHardInfos_.AddEntriesFrom(p1, _repeated_JumpRoundHardInfos_codec);
 				}
 				break;
 			case 106u:
 				if (JumpDiedHardInfos_ == CommonFields.DefaultJRProJumpDiedInfos)
 				{
 					JumpDiedHardInfos_ = CommonFields.TempJRProJumpDiedInfos;
-					JumpDiedHardInfos_.AddEntriesFrom(_1, _repeated_JumpDiedHardInfos_codec);
+					JumpDiedHardInfos_.AddEntriesFrom(p1, _repeated_JumpDiedHardInfos_codec);
 					if (JumpDiedHardInfos_.Count != 0)
 					{
 						CommonFields.TempJRProJumpDiedInfos = new RepeatedField<JRProJumpDiedInfo>();
@@ -1008,29 +1008,29 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 				}
 				else
 				{
-					JumpDiedHardInfos_.AddEntriesFrom(_1, _repeated_JumpDiedHardInfos_codec);
+					JumpDiedHardInfos_.AddEntriesFrom(p1, _repeated_JumpDiedHardInfos_codec);
 				}
 				break;
 			case 112u:
-				RankRewardGroupId = _1.ReadInt32();
+				RankRewardGroupId = p1.ReadInt32();
 				break;
 			case 120u:
-				ESType_ = (EquipSeparatorType)_1.ReadEnum();
+				ESType_ = (EquipSeparatorType)p1.ReadEnum();
 				break;
 			case 128u:
-				BgMaxLevelCount = _1.ReadInt32();
+				BgMaxLevelCount = p1.ReadInt32();
 				break;
 			case 136u:
-				LevelDifficultyDescParam = _1.ReadInt32();
+				LevelDifficultyDescParam = p1.ReadInt32();
 				break;
 			case 146u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 154u:
-				ChallengeDescStrKey = string.Intern(_1.ReadString());
+				ChallengeDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 162u:
-				LevelDifficultyDescStrKey = string.Intern(_1.ReadString());
+				LevelDifficultyDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

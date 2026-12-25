@@ -61,12 +61,12 @@ public class RiftUIChapterItemController : EnhanceItem
 		SetButtonClickListener("m_itemButton", OnChapterItemClick);
 	}
 
-	public void Initialize(ConfigDataRiftChapterInfo _1, int _1, RiftChapterBehavieInfo _1, bool _1)
+	public void Initialize(ConfigDataRiftChapterInfo p1, int p2, RiftChapterBehavieInfo p3, bool p4)
 	{
-		m_chapterConf = _1;
-		m_index = _1;
-		m_behavieInfo = _1;
-		m_isUnLock = _1;
+		m_chapterConf = p1;
+		m_index = p2;
+		m_behavieInfo = p3;
+		m_isUnLock = p4;
 		m_isCenter = false;
 		UpdateInfo();
 	}
@@ -77,8 +77,8 @@ public class RiftUIChapterItemController : EnhanceItem
 		{
 			m_chapterImg.sprite = AssetUtility.GetSprite(m_chapterConf.Image);
 		}
-		m_nameText.text = ConfigDataUtils._0024MGb(m_chapterConf.NameStrKey);
-		m_chapterText.text = ConfigDataUtils._0024MGb(m_chapterConf.ChapterIndexStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(m_chapterConf.NameStrKey);
+		m_chapterText.text = ConfigDataUtils._0024Shb(m_chapterConf.ChapterIndexStrKey);
 		m_uiStateController.SetToUIStateExtra(m_isCenter ? "Select" : "Unselect");
 		m_lockImg.gameObject.SetActiveSafely(!m_isUnLock);
 		bool flag = NewEventHintUIUtil.HaveUncompleteHideSection(m_chapterConf);
@@ -90,11 +90,11 @@ public class RiftUIChapterItemController : EnhanceItem
 		{
 			m_secretState.SetToUIStateExtra(m_isCenter ? "Selected" : "UnSelected");
 		}
-		m_lockImg.SetActiveSafely(_1: false);
+		m_lockImg.SetActiveSafely(p2: false);
 		if (!m_isUnLock)
 		{
 			UIUtility.SetImageGray(gameObject);
-			m_lockImg.SetActiveSafely(_1: true);
+			m_lockImg.SetActiveSafely(p2: true);
 			UIUtility.SetImageDefault(m_lockImg.gameObject);
 		}
 		else
@@ -103,7 +103,7 @@ public class RiftUIChapterItemController : EnhanceItem
 		}
 	}
 
-	private void OnChapterItemClick(UIControllerBase _1)
+	private void OnChapterItemClick(UIControllerBase p1)
 	{
 		if (EventOnChapterItemClick != null)
 		{
@@ -111,13 +111,13 @@ public class RiftUIChapterItemController : EnhanceItem
 		}
 	}
 
-	public override void SetSelectState(bool _1)
+	public override void SetSelectState(bool p1)
 	{
-		if (_1 != m_isCenter)
+		if (p1 != m_isCenter)
 		{
-			m_isCenter = _1;
+			m_isCenter = p1;
 			UpdateInfo();
-			if (_1 && EventOnChapterItemSelect != null)
+			if (p1 && EventOnChapterItemSelect != null)
 			{
 				EventOnChapterItemSelect(this);
 			}

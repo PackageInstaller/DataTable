@@ -14,26 +14,26 @@ internal class OPATCharacterSkinReClaimUIController : OPATPanelBaseUIController
 {
 	private OPATCharacterSkinReClaimUIController_AutoBind m_autoBindCtrl;
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
+		base.UpdateInfo(p1);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
+		if (p1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
 		{
 			return;
 		}
-		int _2 = 0;
-		ItemType _3 = ItemType.ItemType_Item;
-		if (GetItemId(ref _2, ref _3))
+		int p2 = 0;
+		ItemType p3 = ItemType.ItemType_Item;
+		if (GetItemId(ref p2, ref p3))
 		{
-			bool flag = GameStaticVar.gamePlayer._0024Zae(_1._0024PIe(), out var _);
+			bool flag = GameStaticVar.gamePlayer._0024BBe(p1._0024Eke(), out var _);
 			m_autoBindCtrl.m_goBtn.SetActiveSafely(flag);
 			m_autoBindCtrl.m_goBtnState.SetToUIStateExtra(flag ? "Normal" : "Gray");
-			m_autoBindCtrl.m_timeText.SetTextSafely(OperateActivityUIUtil.GetTimeStr(_1));
+			m_autoBindCtrl.m_timeText.SetTextSafely(OperateActivityUIUtil.GetTimeStr(p1));
 			if (null != m_autoBindCtrl.m_rewardItemBtn)
 			{
-				Transform transform = m_autoBindCtrl.m_rewardItemBtn.transform.Find("ItemDummy");
-				SetItem(transform, (null != m_autoBindCtrl.m_dynamicObj) ? m_autoBindCtrl.m_dynamicObj.Find("ItemNameText") : null);
+				Transform p5 = m_autoBindCtrl.m_rewardItemBtn.transform.Find("ItemDummy");
+				SetItem(p5, (null != m_autoBindCtrl.m_dynamicObj) ? m_autoBindCtrl.m_dynamicObj.Find("ItemNameText") : null);
 			}
 		}
 	}
@@ -53,52 +53,52 @@ internal class OPATCharacterSkinReClaimUIController : OPATPanelBaseUIController
 		}
 		else if (m_onPanelItemClickCb != null)
 		{
-			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0));
+			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024Fke().OperationalActivityParms.get_Item(0));
 		}
 	}
 
-	private void SetItem(Transform _1, Transform _1)
+	private void SetItem(Transform p1, Transform p2)
 	{
-		int _2 = 0;
-		ItemType _3 = ItemType.ItemType_Item;
-		if (!GetItemId(ref _2, ref _3))
+		int p3 = 0;
+		ItemType p4 = ItemType.ItemType_Item;
+		if (!GetItemId(ref p3, ref p4))
 		{
 			return;
 		}
-		if (null != _1 && _1.childCount < 1)
+		if (null != p1 && p1.childCount < 1)
 		{
-			BagItem bagItem = new BagItem(_3, _2, 1);
+			BagItem p5 = new BagItem(p4, p3, 1);
 			GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath));
 			PrefabControllerCreater.CreateAllControllers(gameObject);
-			gameObject.transform.SetParent(_1, worldPositionStays: false);
+			gameObject.transform.SetParent(p1, worldPositionStays: false);
 			CommonItemIconUIController commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
-			commonItemIconUIController.SetActiveSafely(_1: true);
-			commonItemIconUIController.SetItemInfo(bagItem, _1: false, CharacterDetailDataType.Normal);
+			commonItemIconUIController.SetActiveSafely(p2: true);
+			commonItemIconUIController.SetItemInfo(p5, p2: false);
 			commonItemIconUIController.RegisterDefaultItemClick();
 			if (m_autoBindCtrl.m_rewardItemBtn != null)
 			{
 				m_autoBindCtrl.m_rewardItemBtn.interactable = false;
 			}
 		}
-		if (null != _1 && _1.GetComponent<Text>() != null)
+		if (null != p2 && p2.GetComponent<Text>() != null)
 		{
-			_1.GetComponent<Text>().text = UIUtility.GetItemName(_2, _3);
+			p2.GetComponent<Text>().text = UIUtility.GetItemName(p3, p4);
 		}
 	}
 
-	private bool GetItemId(ref int _1, ref ItemType _1)
+	private bool GetItemId(ref int p1, ref ItemType p2)
 	{
-		if (ActivityInfo == null || ActivityInfo._0024QIe() == null)
+		if (ActivityInfo == null || ActivityInfo._0024Fke() == null)
 		{
 			return false;
 		}
-		_1 = ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0).P1;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		p1 = ActivityInfo._0024Fke().OperationalActivityParms.get_Item(0).P1;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null)
 		{
 			return false;
 		}
-		_1 = configDataItemInfo.ItemType;
+		p2 = configDataItemInfo.ItemType;
 		return true;
 	}
 }

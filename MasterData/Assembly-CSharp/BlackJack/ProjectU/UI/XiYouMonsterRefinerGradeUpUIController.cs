@@ -54,9 +54,9 @@ public class XiYouMonsterRefinerGradeUpUIController : UIControllerBase
 
 	public int CurrentSelectedId => m_currentSelectedId;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -72,27 +72,27 @@ public class XiYouMonsterRefinerGradeUpUIController : UIControllerBase
 		m_gradeUpItemPool.Setup(m_gradeUpItemTemplate, m_gradeUpItemTemplate.transform.parent.gameObject);
 		if (m_skillDesc != null)
 		{
-			m_skillDesc.OnLinkClick.AddListener((string text, string text2) =>
+			m_skillDesc.OnLinkClick.AddListener((string p1, string p2) =>
 			{
-				OnContentLinkTextClick(m_skillDesc, text, text2);
+				OnContentLinkTextClick(m_skillDesc, p1, p2);
 			});
 			m_skillDesc.NeedPassClickEvent = true;
 		}
 	}
 
-	public void UpdateView(XiyouChooseEventInfo _1)
+	public void UpdateView(XiyouChooseEventInfo p1)
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
 		if (xiyouGameInfo == null || xiyouGameInfo.CardGroupInfo == null)
 		{
 			return;
 		}
 		ConfigDataXiyouMonsterRefinerInfo configDataXiyouMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataXiyouMonsterRefinerInfo(xiyouGameInfo.MonsterRefinerId);
-		if (configDataXiyouMonsterRefinerInfo == null || _1 == null || _1.EventType != XiyouEventType.XiyouEventType_Choose)
+		if (configDataXiyouMonsterRefinerInfo == null || p1 == null || p1.EventType != XiyouEventType.XiyouEventType_Choose)
 		{
 			return;
 		}
-		ConfigDataXiyouChooseEventInfo configDataXiyouChooseEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEventInfo(_1.EventId);
+		ConfigDataXiyouChooseEventInfo configDataXiyouChooseEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEventInfo(p1.EventId);
 		if (configDataXiyouChooseEventInfo == null)
 		{
 			return;
@@ -118,25 +118,25 @@ public class XiYouMonsterRefinerGradeUpUIController : UIControllerBase
 			{
 				continue;
 			}
-			XiYouMonsterRefinerGradeUpItemUIController ctrl = m_gradeUpItemPool.Allocate(out var _2);
+			XiYouMonsterRefinerGradeUpItemUIController ctrl = m_gradeUpItemPool.Allocate(out var p2);
 			ctrl.UpdateView(configDataXiyouChooseEffectInfo, configDataSouShenMonsterRefinerInfo);
-			ctrl.SetSelected(m_currentSelectedId == num, _1: true);
-			if (!_2)
+			ctrl.SetSelected(m_currentSelectedId == num, p2: true);
+			if (!p2)
 			{
 				continue;
 			}
 			ctrl.SetButtonClickListener("m_button", OnClickGradeUpItem);
 			if (ctrl.m_skillDesc != null)
 			{
-				ctrl.m_skillDesc.OnLinkClick.AddListener((string text, string text2) =>
+				ctrl.m_skillDesc.OnLinkClick.AddListener((string p3, string p4) =>
 				{
-					OnContentLinkTextClick(ctrl.m_skillDesc, text, text2);
+					OnContentLinkTextClick(ctrl.m_skillDesc, p3, p4);
 				});
 				ctrl.m_skillDesc.NeedPassClickEvent = true;
 			}
 		}
 		UpdateChooseCount();
-		UpdateRefinerSkillInfo(xiyouGameInfo.CardGroupInfo._0024QLb());
+		UpdateRefinerSkillInfo(xiyouGameInfo.CardGroupInfo._0024Wmb());
 	}
 
 	private void UpdateChooseCount()
@@ -144,9 +144,9 @@ public class XiYouMonsterRefinerGradeUpUIController : UIControllerBase
 		m_chooseCountText.text = ((m_curSelectedChooseCtrl != null) ? "1/1" : "0/1");
 	}
 
-	private void UpdateRefinerSkillInfo(int _1)
+	private void UpdateRefinerSkillInfo(int p1)
 	{
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1);
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(p1);
 		if (configDataSouShenMonsterRefinerInfo != null)
 		{
 			bool flag = !configDataSouShenMonsterRefinerInfo.SpellEffects.IsNullOrEmpty();
@@ -158,43 +158,43 @@ public class XiYouMonsterRefinerGradeUpUIController : UIControllerBase
 		}
 	}
 
-	private void OnClickGradeUpItem(UIControllerBase _1)
+	private void OnClickGradeUpItem(UIControllerBase p1)
 	{
-		XiYouMonsterRefinerGradeUpItemUIController xiYouMonsterRefinerGradeUpItemUIController = _1 as XiYouMonsterRefinerGradeUpItemUIController;
+		XiYouMonsterRefinerGradeUpItemUIController xiYouMonsterRefinerGradeUpItemUIController = p1 as XiYouMonsterRefinerGradeUpItemUIController;
 		if (!(xiYouMonsterRefinerGradeUpItemUIController == null) && xiYouMonsterRefinerGradeUpItemUIController.EffectInfo != null)
 		{
 			if (m_curSelectedChooseCtrl != null)
 			{
-				m_curSelectedChooseCtrl.SetSelected(false, false);
+				m_curSelectedChooseCtrl.SetSelected(p1: false, p2: false);
 			}
 			m_curSelectedChooseCtrl = xiYouMonsterRefinerGradeUpItemUIController;
-			m_curSelectedChooseCtrl.SetSelected(true, false);
+			m_curSelectedChooseCtrl.SetSelected(p1: true, p2: false);
 			m_currentSelectedId = m_curSelectedChooseCtrl.EffectInfo.ID;
 			UpdateChooseCount();
 		}
 	}
 
-	private void OnContentLinkTextClick(Text _1, string _1, string _1)
+	private void OnContentLinkTextClick(Text p1, string p2, string p3)
 	{
 		if (null == m_rootLayer)
 		{
 			m_rootLayer = transform.GetComponentInParent<UISceneLayer>();
 		}
-		RectTransform component = _1.GetComponent<RectTransform>();
+		RectTransform component = p1.GetComponent<RectTransform>();
 		Vector3 vector = m_rootLayer.transform.worldToLocalMatrix.MultiplyPoint3x4(component.position);
-		Vector2 vector2 = ((vector.x < 0f) ? new Vector2(vector.x + 450f, 0f) : new Vector2(vector.x - 450f, 0f));
-		if (_1.Equals("skill"))
+		Vector2 p4 = ((vector.x < 0f) ? new Vector2(vector.x + 450f, 0f) : new Vector2(vector.x - 450f, 0f));
+		if (p2.Equals("skill"))
 		{
-			CommonSkillSimpleDescUIController.ShowSkillDesc(_1, m_rootLayer.transform, vector2);
+			CommonSkillSimpleDescUIController.ShowSkillDesc(p3, m_rootLayer.transform, p4);
 		}
-		else if (_1.Equals("buff"))
+		else if (p2.Equals("buff"))
 		{
-			CommonSkillSimpleDescUIController.ShowBuffDesc(_1, m_rootLayer.transform, vector2);
+			CommonSkillSimpleDescUIController.ShowBuffDesc(p3, m_rootLayer.transform, p4);
 		}
-		else if (_1.Equals("soushenCard"))
+		else if (p2.Equals("soushenCard"))
 		{
-			int num = int.Parse(_1);
-			SouShenCardDetailUITask.StartUITask(null, 0, num, false, false, true);
+			int p5 = int.Parse(p3);
+			SouShenCardDetailUITask.StartUITask(null, 0, p5, p4: false, p5: false, p6: true);
 		}
 	}
 }

@@ -74,9 +74,9 @@ public class LostRewardRetrievalUIController : UIControllerBase
 
 	public event Action EventOnNeedClose;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -88,7 +88,7 @@ public class LostRewardRetrievalUIController : UIControllerBase
 
 	public void UpdateView()
 	{
-		m_retrievalInfo = GameStaticVar.gamePlayer._0024aJD();
+		m_retrievalInfo = GameStaticVar.gamePlayer._0024cKD();
 		if (m_retrievalInfo != null)
 		{
 			if (m_tickTimeCoroutine != null)
@@ -104,7 +104,7 @@ public class LostRewardRetrievalUIController : UIControllerBase
 			}
 			m_itemPool.Deactive();
 			m_rewardList.Clear();
-			IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024Fyd(_1: false);
+			IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024Hzd(p1: false);
 			if (enumerable != null)
 			{
 				CommonLogicUtil.CovertDropIdsToBagItem(enumerable, m_rewardList);
@@ -112,11 +112,11 @@ public class LostRewardRetrievalUIController : UIControllerBase
 			int num = Math.Max(m_rewardList.Count, 6);
 			for (int i = 0; i < num; i++)
 			{
-				BagItem bagItem = ((i < m_rewardList.Count) ? m_rewardList.get_Item(i) : null);
-				m_itemPool.Allocate(out var _, m_freeRewardContainer).SetItemData(bagItem, m_retrievalInfo.CommonRetrieval);
+				BagItem p = ((i < m_rewardList.Count) ? m_rewardList.get_Item(i) : null);
+				m_itemPool.Allocate(out var _, m_freeRewardContainer).SetItemData(p, m_retrievalInfo.CommonRetrieval);
 			}
 			m_rewardList.Clear();
-			IEnumerable<int> enumerable2 = GameStaticVar.gamePlayer._0024Fyd(_1: true);
+			IEnumerable<int> enumerable2 = GameStaticVar.gamePlayer._0024Hzd(p1: true);
 			if (enumerable2 != null)
 			{
 				CommonLogicUtil.CovertDropIdsToBagItem(enumerable2, m_rewardList);
@@ -124,11 +124,11 @@ public class LostRewardRetrievalUIController : UIControllerBase
 			num = Math.Max(m_rewardList.Count, 6);
 			for (int j = 0; j < num; j++)
 			{
-				BagItem bagItem2 = ((j < m_rewardList.Count) ? m_rewardList.get_Item(j) : null);
-				m_itemPool.Allocate(out var _, m_payRewardContainer).SetItemData(bagItem2, m_retrievalInfo.PaidRetrieval);
+				BagItem p3 = ((j < m_rewardList.Count) ? m_rewardList.get_Item(j) : null);
+				m_itemPool.Allocate(out var _, m_payRewardContainer).SetItemData(p3, m_retrievalInfo.PaidRetrieval);
 			}
-			m_freeButtonStateCtrl.SetToUIStateExtra(m_retrievalInfo.CommonRetrieval ? "Gray" : "Normal", false, false);
-			m_payButtonStateCtrl.SetToUIStateExtra(m_retrievalInfo.PaidRetrieval ? "Gray" : "Normal", false, false);
+			m_freeButtonStateCtrl.SetToUIStateExtra(m_retrievalInfo.CommonRetrieval ? "Gray" : "Normal", p2: false, p3: false);
+			m_payButtonStateCtrl.SetToUIStateExtra(m_retrievalInfo.PaidRetrieval ? "Gray" : "Normal", p2: false, p3: false);
 			ConfigDataLostRewardRetrievalInfo configDataLostRewardRetrievalInfo = ConfigDataLoader.Instance.GetConfigDataLostRewardRetrievalInfo(m_retrievalInfo.LostDayCount);
 			if (configDataLostRewardRetrievalInfo != null)
 			{

@@ -11,7 +11,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class AppointInfoTask(string _1) : UITask(typeof(AppointInfoTask).Name)
+public class AppointInfoTask(string p1) : UITask(typeof(AppointInfoTask).Name)
 {
 	private AppointInfoUIController m_mainCtrl;
 
@@ -50,22 +50,22 @@ public class AppointInfoTask(string _1) : UITask(typeof(AppointInfoTask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, AppointUnitInfo _1, Action _1 = null)
+	public static void StartUITask(UIIntent p1, AppointUnitInfo p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(AppointInfoTask).Name);
-		uIIntentReturnable.SetParam("AppointUnitInfo", _1);
-		_ = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is AppointInfoTask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(AppointInfoTask).Name);
+		uIIntentReturnable.SetParam("AppointUnitInfo", p2);
+		_ = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is AppointInfoTask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -76,7 +76,7 @@ public class AppointInfoTask(string _1) : UITask(typeof(AppointInfoTask).Name)
 			m_mainCtrl.EventGoToAction = null;
 			m_mainCtrl.EventGoChgAction = null;
 		}
-		m_playerContext.GamePlayer._0024Lod(PlayerContext_OnEnergyChange);
+		m_playerContext.GamePlayer._0024Npd(PlayerContext_OnEnergyChange);
 		base.OnStop();
 	}
 
@@ -95,10 +95,10 @@ public class AppointInfoTask(string _1) : UITask(typeof(AppointInfoTask).Name)
 			m_mainCtrl.EventGoToAction = EventGoToAction;
 			m_mainCtrl.EventGoChgAction = EventGoChgAction;
 		}
-		m_playerContext.GamePlayer._0024lod(PlayerContext_OnEnergyChange);
+		m_playerContext.GamePlayer._0024npd(PlayerContext_OnEnergyChange);
 	}
 
-	private void PlayerContext_OnEnergyChange(int _1, int _1)
+	private void PlayerContext_OnEnergyChange(int p1, int p2)
 	{
 		if (State == TaskState.Running)
 		{
@@ -106,18 +106,18 @@ public class AppointInfoTask(string _1) : UITask(typeof(AppointInfoTask).Name)
 		}
 	}
 
-	private void EventGoChgAction(AppointUnitInfo _1)
+	private void EventGoChgAction(AppointUnitInfo p1)
 	{
-		m_appointInfo = _1;
+		m_appointInfo = p1;
 	}
 
-	private void EventGoToAction(AppointUnitInfo _1)
+	private void EventGoToAction(AppointUnitInfo p1)
 	{
-		switch (_1.m_config.FunctionType)
+		switch (p1.m_config.FunctionType)
 		{
 		case GameFunctionType.GameFunctionType_Rift:
 		{
-			ConfigDataRiftSectionInfo confRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1.m_unlockInfos.get_Item(0).m_sectionId);
+			ConfigDataRiftSectionInfo confRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(p1.m_unlockInfos.get_Item(0).m_sectionId);
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
 				CommonUITask.Instance.HideFadeOutLoadingFadeIn();
@@ -155,15 +155,15 @@ public class AppointInfoTask(string _1) : UITask(typeof(AppointInfoTask).Name)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel(m_appointInfo, m_infos, m_chrIds);
 		m_chrIds = null;
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			m_mainCtrl.CleanCache();
 			Stop();
@@ -171,20 +171,20 @@ public class AppointInfoTask(string _1) : UITask(typeof(AppointInfoTask).Name)
 		ReturnPrevUITask();
 	}
 
-	private void OnAppointCb(UIControllerBase _1)
+	private void OnAppointCb(UIControllerBase p1)
 	{
 		List<int> chrIds = new List<int>();
 		foreach (StaticActor selActor in m_mainCtrl.m_selActors)
 		{
-			chrIds.Add(selActor._0024MIC());
+			chrIds.Add(selActor._0024IJC());
 		}
 		AppointUnitInfo curAppointInfo = m_mainCtrl.m_curAppointInfo;
 		Action action = () =>
 		{
-			int _2 = 0;
-			if (!GameStaticVar.gamePlayer._0024RgD(curAppointInfo.m_config.ID, m_mainCtrl.m_round, chrIds, out _2))
+			int p2 = 0;
+			if (!GameStaticVar.gamePlayer._0024ThD(curAppointInfo.m_config.ID, m_mainCtrl.m_round, chrIds, out p2))
 			{
-				WorldMapUtil.HanleEnterLevelError(_2);
+				WorldMapUtil.HanleEnterLevelError(p2);
 			}
 			else
 			{
@@ -198,7 +198,7 @@ public class AppointInfoTask(string _1) : UITask(typeof(AppointInfoTask).Name)
 				return;
 			}
 			new UIIntentReturnable((CurrentIntent is UIIntentReturnable) ? (CurrentIntent as UIIntentReturnable).PrevTaskIntent : null, typeof(AppointCancelUITask).Name);
-			if (BagUtilty.CheckShowNearFullTip(CurrentIntent, _1: false, action))
+			if (BagUtilty.CheckShowNearFullTip(CurrentIntent, p2: false, action))
 			{
 				return;
 			}
@@ -206,13 +206,13 @@ public class AppointInfoTask(string _1) : UITask(typeof(AppointInfoTask).Name)
 		action();
 	}
 
-	private void OnSortCb(UIControllerBase _1)
+	private void OnSortCb(UIControllerBase p1)
 	{
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (!(_1 is UIIntentCustom uIIntentCustom))
+		if (!(p1 is UIIntentCustom uIIntentCustom))
 		{
 			return;
 		}
@@ -242,15 +242,15 @@ public class AppointInfoTask(string _1) : UITask(typeof(AppointInfoTask).Name)
 		}
 	}
 
-	private void StartAppoint(int _1, int _1, int _1, List<int> _1)
+	private void StartAppoint(int p1, int p2, int p3, List<int> p4)
 	{
-		AppointStartNetTask appointStartNetTask = new AppointStartNetTask(_1, _1, _1, _1);
+		AppointStartNetTask appointStartNetTask = new AppointStartNetTask(p1, p2, p3, p4);
 		appointStartNetTask.EventOnStop += (Task task) =>
 		{
 			AppointStartNetTask appointStartNetTask2 = task as AppointStartNetTask;
 			if (appointStartNetTask2.Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024vNb(EventID.Appoint_StateChg);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Appoint_StateChg);
 				UIIntent uIIntent = ((m_currIntent is UIIntentReturnable) ? (m_currIntent as UIIntentReturnable).PrevTaskIntent : null);
 				if (uIIntent.TargetTaskName == typeof(AppointMainUITask).Name)
 				{
@@ -261,8 +261,8 @@ public class AppointInfoTask(string _1) : UITask(typeof(AppointInfoTask).Name)
 					uIIntent = WorldMapUITask.Instance.CurrentIntent;
 				}
 				AppointCancelUITask.StartUITask(uIIntent);
-				LocalUserConfig.Instance.AddAppointLevel(m_appointInfo.m_config.AppointType, _1);
-				AppointUtils.SetAppointIds(ConfigDataLoader.Instance.GetConfigDataAppointInfo(_1).ID, _1);
+				LocalUserConfig.Instance.AddAppointLevel(m_appointInfo.m_config.AppointType, p1);
+				AppointUtils.SetAppointIds(ConfigDataLoader.Instance.GetConfigDataAppointInfo(p1).ID, p4);
 				Stop();
 			}
 			else

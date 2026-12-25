@@ -125,7 +125,7 @@ public sealed class ConfigDataHomeTravelNoteInfo : IMessage<ConfigDataHomeTravel
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameLoc);
+	public string Name => ConfigDataUtils._0024Shb(NameLoc);
 
 	[DebuggerNonUserCode]
 	public string DescTitleLoc
@@ -140,7 +140,7 @@ public sealed class ConfigDataHomeTravelNoteInfo : IMessage<ConfigDataHomeTravel
 		}
 	}
 
-	public string DescTitle => ConfigDataUtils._0024MGb(DescTitleLoc);
+	public string DescTitle => ConfigDataUtils._0024Shb(DescTitleLoc);
 
 	[DebuggerNonUserCode]
 	public string DescContentLoc
@@ -155,7 +155,7 @@ public sealed class ConfigDataHomeTravelNoteInfo : IMessage<ConfigDataHomeTravel
 		}
 	}
 
-	public string DescContent => ConfigDataUtils._0024MGb(DescContentLoc);
+	public string DescContent => ConfigDataUtils._0024Shb(DescContentLoc);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeTravelNoteInfo()
@@ -163,18 +163,18 @@ public sealed class ConfigDataHomeTravelNoteInfo : IMessage<ConfigDataHomeTravel
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeTravelNoteInfo(ConfigDataHomeTravelNoteInfo _1)
+	public ConfigDataHomeTravelNoteInfo(ConfigDataHomeTravelNoteInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Achievements_ = _1.Achievements_.Clone();
-		Reward_ = _1.Reward_;
-		BookImg_ = _1.BookImg_;
-		DescImg_ = _1.DescImg_;
-		NameLoc_ = _1.NameLoc_;
-		DescTitleLoc_ = _1.DescTitleLoc_;
-		DescContentLoc_ = _1.DescContentLoc_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Achievements_ = p1.Achievements_.Clone();
+		Reward_ = p1.Reward_;
+		BookImg_ = p1.BookImg_;
+		DescImg_ = p1.DescImg_;
+		NameLoc_ = p1.NameLoc_;
+		DescTitleLoc_ = p1.DescTitleLoc_;
+		DescContentLoc_ = p1.DescContentLoc_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ConfigDataHomeTravelNoteInfo : IMessage<ConfigDataHomeTravel
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeTravelNoteInfo);
+		return Equals(p1 as ConfigDataHomeTravelNoteInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeTravelNoteInfo _1)
+	public bool Equals(ConfigDataHomeTravelNoteInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Achievements_.Equals(_1.Achievements_))
+		if (!Achievements_.Equals(p1.Achievements_))
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (BookImg != _1.BookImg)
+		if (BookImg != p1.BookImg)
 		{
 			return false;
 		}
-		if (DescImg != _1.DescImg)
+		if (DescImg != p1.DescImg)
 		{
 			return false;
 		}
-		if (NameLoc != _1.NameLoc)
+		if (NameLoc != p1.NameLoc)
 		{
 			return false;
 		}
-		if (DescTitleLoc != _1.DescTitleLoc)
+		if (DescTitleLoc != p1.DescTitleLoc)
 		{
 			return false;
 		}
-		if (DescContentLoc != _1.DescContentLoc)
+		if (DescContentLoc != p1.DescContentLoc)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -282,47 +282,47 @@ public sealed class ConfigDataHomeTravelNoteInfo : IMessage<ConfigDataHomeTravel
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Achievements_.WriteTo(_1, _repeated_Achievements_codec);
+		Achievements_.WriteTo(p1, _repeated_Achievements_codec);
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Reward);
 		}
 		if (BookImg.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(BookImg);
+			p1.WriteRawTag(42);
+			p1.WriteString(BookImg);
 		}
 		if (DescImg.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(DescImg);
+			p1.WriteRawTag(50);
+			p1.WriteString(DescImg);
 		}
 		if (NameLoc.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameLoc);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameLoc);
 		}
 		if (DescTitleLoc.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DescTitleLoc);
+			p1.WriteRawTag(66);
+			p1.WriteString(DescTitleLoc);
 		}
 		if (DescContentLoc.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(DescContentLoc);
+			p1.WriteRawTag(74);
+			p1.WriteString(DescContentLoc);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -367,20 +367,20 @@ public sealed class ConfigDataHomeTravelNoteInfo : IMessage<ConfigDataHomeTravel
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeTravelNoteInfo _1)
+	public void MergeFrom(ConfigDataHomeTravelNoteInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Achievements_ == CommonFields.DefaultInts)
 		{
 			Achievements_ = CommonFields.TempInts;
-			Achievements_.Add(_1.Achievements_);
+			Achievements_.Add(p1.Achievements_);
 			if (Achievements_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -392,55 +392,55 @@ public sealed class ConfigDataHomeTravelNoteInfo : IMessage<ConfigDataHomeTravel
 		}
 		else
 		{
-			Achievements_.Add(_1.Achievements_);
+			Achievements_.Add(p1.Achievements_);
 		}
-		if (_1.Reward != 0)
+		if (p1.Reward != 0)
 		{
-			Reward = _1.Reward;
+			Reward = p1.Reward;
 		}
-		if (_1.BookImg.Length != 0)
+		if (p1.BookImg.Length != 0)
 		{
-			BookImg = _1.BookImg;
+			BookImg = p1.BookImg;
 		}
-		if (_1.DescImg.Length != 0)
+		if (p1.DescImg.Length != 0)
 		{
-			DescImg = _1.DescImg;
+			DescImg = p1.DescImg;
 		}
-		if (_1.NameLoc.Length != 0)
+		if (p1.NameLoc.Length != 0)
 		{
-			NameLoc = _1.NameLoc;
+			NameLoc = p1.NameLoc;
 		}
-		if (_1.DescTitleLoc.Length != 0)
+		if (p1.DescTitleLoc.Length != 0)
 		{
-			DescTitleLoc = _1.DescTitleLoc;
+			DescTitleLoc = p1.DescTitleLoc;
 		}
-		if (_1.DescContentLoc.Length != 0)
+		if (p1.DescContentLoc.Length != 0)
 		{
-			DescContentLoc = _1.DescContentLoc;
+			DescContentLoc = p1.DescContentLoc;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (Achievements_ == CommonFields.DefaultInts)
 				{
 					Achievements_ = CommonFields.TempInts;
-					Achievements_.AddEntriesFrom(_1, _repeated_Achievements_codec);
+					Achievements_.AddEntriesFrom(p1, _repeated_Achievements_codec);
 					if (Achievements_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -452,26 +452,26 @@ public sealed class ConfigDataHomeTravelNoteInfo : IMessage<ConfigDataHomeTravel
 				}
 				else
 				{
-					Achievements_.AddEntriesFrom(_1, _repeated_Achievements_codec);
+					Achievements_.AddEntriesFrom(p1, _repeated_Achievements_codec);
 				}
 				break;
 			case 32u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 42u:
-				BookImg = string.Intern(_1.ReadString());
+				BookImg = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				DescImg = string.Intern(_1.ReadString());
+				DescImg = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				NameLoc = string.Intern(_1.ReadString());
+				NameLoc = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				DescTitleLoc = string.Intern(_1.ReadString());
+				DescTitleLoc = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				DescContentLoc = string.Intern(_1.ReadString());
+				DescContentLoc = string.Intern(p1.ReadString());
 				break;
 			}
 		}

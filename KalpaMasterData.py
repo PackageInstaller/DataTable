@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""《天地劫：幽城再临》ConfigData 提取、Protobuf 反序列化与 MasterData JSON 导出模块。"""
 from __future__ import annotations
 
 import json

@@ -19,11 +19,11 @@ public class HomeTravelCharacterInfo
 
 	public int DailyReceivedGiftCount { get; set; }
 
-	public static HomeTravelCharacterInfo CreateDefault(int _1)
+	public static HomeTravelCharacterInfo CreateDefault(int p1)
 	{
 		return new HomeTravelCharacterInfo
 		{
-			CharacterId = _1,
+			CharacterId = p1,
 			Level = 1
 		};
 	}

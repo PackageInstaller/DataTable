@@ -83,10 +83,10 @@ public class RollScrollView : MonoBehaviour, IRollScrollView
 		}
 	}
 
-	public void Initlize(int _1)
+	public void Initlize(int p1)
 	{
 		m_isInit = true;
-		m_startCenterIndex = _1;
+		m_startCenterIndex = p1;
 		m_canChangeItem = true;
 		int count = m_listRollItems.Count;
 		if (count <= 0)
@@ -106,7 +106,7 @@ public class RollScrollView : MonoBehaviour, IRollScrollView
 			{
 				m_listRollItems.get_Item(num2).CurveOffSetIndex = num2;
 				m_listRollItems.get_Item(num2).CenterOffSet = m_dFactor * (float)(m_centerIndex - num);
-				m_listRollItems.get_Item(num2).SetSelectState(_1: false);
+				m_listRollItems.get_Item(num2).SetSelectState(p1: false);
 				DragRollScrollView component = m_listRollItems.get_Item(num2).gameObject.GetComponent<DragRollScrollView>();
 				if ((bool)component)
 				{
@@ -161,52 +161,52 @@ public class RollScrollView : MonoBehaviour, IRollScrollView
 		}
 	}
 
-	private void LerpTweenToTarget(float _1, float _1, bool _1 = false)
+	private void LerpTweenToTarget(float p1, float p2, bool p3 = false)
 	{
-		if (!_1)
+		if (!p3)
 		{
 			SortEnhanceItem();
-			m_originVerticalValue = _1;
-			UpdateEnhanceScrollView(_1);
+			m_originVerticalValue = p2;
+			UpdateEnhanceScrollView(p2);
 			m_canChangeItem = true;
 			OnTweenOver();
 		}
 		else
 		{
-			m_originVerticalValue = _1;
-			m_curVerticalValue = _1;
+			m_originVerticalValue = p1;
+			m_curVerticalValue = p2;
 			m_currentDurtion = 0f;
 		}
-		m_enbaleLerpTween = _1;
+		m_enbaleLerpTween = p3;
 	}
 
-	public void UpdateEnhanceScrollView(float _1)
+	public void UpdateEnhanceScrollView(float p1)
 	{
 		for (int i = 0; i < m_listRollItems.Count; i++)
 		{
 			RollScrollItem rollScrollItem = m_listRollItems.get_Item(i);
-			float yPosValue = GetYPosValue(_1, rollScrollItem.CenterOffSet);
-			float scaleValue = GetScaleValue(_1, rollScrollItem.CenterOffSet);
-			float num = m_depthCurve.Evaluate(_1 + rollScrollItem.CenterOffSet);
-			float num2 = m_xFixPositionValue + GetXPosition(_1, rollScrollItem.CenterOffSet);
-			rollScrollItem.UpdateScollItem(num2, yPosValue, num, m_depthFactor, m_listRollItems.Count, scaleValue);
+			float yPosValue = GetYPosValue(p1, rollScrollItem.CenterOffSet);
+			float scaleValue = GetScaleValue(p1, rollScrollItem.CenterOffSet);
+			float p2 = m_depthCurve.Evaluate(p1 + rollScrollItem.CenterOffSet);
+			float p3 = m_xFixPositionValue + GetXPosition(p1, rollScrollItem.CenterOffSet);
+			rollScrollItem.UpdateScollItem(p3, yPosValue, p2, m_depthFactor, m_listRollItems.Count, scaleValue);
 		}
 		Canvas.ForceUpdateCanvases();
 	}
 
-	private float GetScaleValue(float _1, float _1)
+	private float GetScaleValue(float p1, float p2)
 	{
-		return m_scaleCurve.Evaluate(_1 + _1);
+		return m_scaleCurve.Evaluate(p1 + p2);
 	}
 
-	private float GetYPosValue(float _1, float _1)
+	private float GetYPosValue(float p1, float p2)
 	{
-		return 0f - (m_positionYCurve.Evaluate(_1 + _1) * m_totlalHeight - m_totlalHeight / 2f);
+		return 0f - (m_positionYCurve.Evaluate(p1 + p2) * m_totlalHeight - m_totlalHeight / 2f);
 	}
 
-	private float GetXPosition(float _1, float _1)
+	private float GetXPosition(float p1, float p2)
 	{
-		return m_positionXCurve.Evaluate(_1 + _1) * m_xPositionFiexedItemValue;
+		return m_positionXCurve.Evaluate(p1 + p2) * m_xPositionFiexedItemValue;
 	}
 
 	private void TweenViewToTarget()
@@ -217,8 +217,8 @@ public class RollScrollView : MonoBehaviour, IRollScrollView
 			m_currentDurtion = m_lerpDurtion;
 		}
 		float t = Mathf.Sqrt(m_currentDurtion / m_lerpDurtion);
-		float num = Mathf.Lerp(m_originVerticalValue, m_curVerticalValue, t);
-		UpdateEnhanceScrollView(num);
+		float p = Mathf.Lerp(m_originVerticalValue, m_curVerticalValue, t);
+		UpdateEnhanceScrollView(p);
 		if (m_currentDurtion >= m_lerpDurtion)
 		{
 			m_canChangeItem = true;
@@ -234,18 +234,18 @@ public class RollScrollView : MonoBehaviour, IRollScrollView
 			RollScrollItem rollScrollItem = m_listRollItems.get_Item(i);
 			if (rollScrollItem != m_curCenterItem)
 			{
-				rollScrollItem.SetSelectState(_1: false);
+				rollScrollItem.SetSelectState(p1: false);
 			}
 		}
 		if (m_curCenterItem != null)
 		{
-			m_curCenterItem.SetSelectState(_1: true);
+			m_curCenterItem.SetSelectState(p1: true);
 		}
 	}
 
-	public static int SortPosition(RollScrollItem _1, RollScrollItem _1)
+	public static int SortPosition(RollScrollItem p1, RollScrollItem p2)
 	{
-		return _1.transform.localPosition.y.CompareTo(_1.transform.localPosition.y);
+		return p1.transform.localPosition.y.CompareTo(p2.transform.localPosition.y);
 	}
 
 	private void SortEnhanceItem()
@@ -257,17 +257,17 @@ public class RollScrollView : MonoBehaviour, IRollScrollView
 		}
 	}
 
-	private int GetMoveCurveFactorCount(RollScrollItem _1, RollScrollItem _1)
+	private int GetMoveCurveFactorCount(RollScrollItem p1, RollScrollItem p2)
 	{
 		SortEnhanceItem();
-		return Mathf.Abs(Mathf.Abs(_1.CurveOffSetIndex) - Mathf.Abs(_1.CurveOffSetIndex));
+		return Mathf.Abs(Mathf.Abs(p2.CurveOffSetIndex) - Mathf.Abs(p1.CurveOffSetIndex));
 	}
 
-	public RollScrollItem GetItemByRealIndex(int _1)
+	public RollScrollItem GetItemByRealIndex(int p1)
 	{
 		for (int i = 0; i < m_listRollItems.Count; i++)
 		{
-			if (i == _1)
+			if (i == p1)
 			{
 				return m_listRollItems.get_Item(i);
 			}
@@ -275,24 +275,24 @@ public class RollScrollView : MonoBehaviour, IRollScrollView
 		return null;
 	}
 
-	public void SetTargetItemIndex(RollScrollItem _1)
+	public void SetTargetItemIndex(RollScrollItem p1)
 	{
-		if (m_canChangeItem && !(m_curCenterItem == _1))
+		if (m_canChangeItem && !(m_curCenterItem == p1))
 		{
 			m_canChangeItem = false;
 			RollScrollItem curCenterItem = m_curCenterItem;
-			m_curCenterItem = _1;
+			m_curCenterItem = p1;
 			float num = 0f - (m_positionYCurve.Evaluate(0.5f) * m_totlalHeight - m_totlalHeight / 2f);
 			bool flag = false;
-			if (_1.transform.localPosition.y > num)
+			if (p1.transform.localPosition.y > num)
 			{
 				flag = true;
 			}
 			float num2 = 0f;
-			int moveCurveFactorCount = GetMoveCurveFactorCount(curCenterItem, _1);
+			int moveCurveFactorCount = GetMoveCurveFactorCount(curCenterItem, p1);
 			num2 = ((!flag) ? ((0f - m_dFactor) * (float)moveCurveFactorCount) : (m_dFactor * (float)moveCurveFactorCount));
 			float curVerticalValue = m_curVerticalValue;
-			LerpTweenToTarget(curVerticalValue, m_curVerticalValue + num2, _1: true);
+			LerpTweenToTarget(curVerticalValue, m_curVerticalValue + num2, p3: true);
 		}
 	}
 
@@ -319,11 +319,11 @@ public class RollScrollView : MonoBehaviour, IRollScrollView
 	{
 	}
 
-	public void OnDragScrollViewMove(Vector2 _1)
+	public void OnDragScrollViewMove(Vector2 p1)
 	{
-		if (Mathf.Abs(_1.y) > 0f)
+		if (Mathf.Abs(p1.y) > 0f)
 		{
-			m_curVerticalValue -= _1.y * m_factor;
+			m_curVerticalValue -= p1.y * m_factor;
 			if (m_curVerticalValue > m_maxVerticalValue + m_intervalVerticalValue)
 			{
 				m_curVerticalValue = m_maxVerticalValue + m_intervalVerticalValue;
@@ -364,7 +364,7 @@ public class RollScrollView : MonoBehaviour, IRollScrollView
 				index = m_listRollItems.Count - 1;
 			}
 			m_curCenterItem = m_listRollItems.get_Item(index);
-			LerpTweenToTarget(m_originVerticalValue, num3, _1: true);
+			LerpTweenToTarget(m_originVerticalValue, num3, p3: true);
 			m_canChangeItem = false;
 		}
 	}

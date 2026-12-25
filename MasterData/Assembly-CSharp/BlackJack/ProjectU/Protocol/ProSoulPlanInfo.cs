@@ -88,14 +88,14 @@ public sealed class ProSoulPlanInfo : IMessage<ProSoulPlanInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public ProSoulPlanInfo(ProSoulPlanInfo _1)
+	public ProSoulPlanInfo(ProSoulPlanInfo p1)
 		: this()
 	{
-		InstanceId_ = _1.InstanceId_;
-		Name_ = _1.Name_;
-		SoulInstanceIds_ = _1.SoulInstanceIds_.Clone();
-		IsTop_ = _1.IsTop_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceId_ = p1.InstanceId_;
+		Name_ = p1.Name_;
+		SoulInstanceIds_ = p1.SoulInstanceIds_.Clone();
+		IsTop_ = p1.IsTop_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProSoulPlanInfo : IMessage<ProSoulPlanInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSoulPlanInfo);
+		return Equals(p1 as ProSoulPlanInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSoulPlanInfo _1)
+	public bool Equals(ProSoulPlanInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (!SoulInstanceIds_.Equals(_1.SoulInstanceIds_))
+		if (!SoulInstanceIds_.Equals(p1.SoulInstanceIds_))
 		{
 			return false;
 		}
-		if (IsTop != _1.IsTop)
+		if (IsTop != p1.IsTop)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProSoulPlanInfo : IMessage<ProSoulPlanInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InstanceId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(InstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(InstanceId);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(Name);
+			p1.WriteRawTag(18);
+			p1.WriteString(Name);
 		}
-		SoulInstanceIds_.WriteTo(_1, _repeated_SoulInstanceIds_codec);
+		SoulInstanceIds_.WriteTo(p1, _repeated_SoulInstanceIds_codec);
 		if (IsTop)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsTop);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsTop);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,50 +220,50 @@ public sealed class ProSoulPlanInfo : IMessage<ProSoulPlanInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSoulPlanInfo _1)
+	public void MergeFrom(ProSoulPlanInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.InstanceId != 0)
+			if (p1.InstanceId != 0)
 			{
-				InstanceId = _1.InstanceId;
+				InstanceId = p1.InstanceId;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			SoulInstanceIds_.Add(_1.SoulInstanceIds_);
-			if (_1.IsTop)
+			SoulInstanceIds_.Add(p1.SoulInstanceIds_);
+			if (p1.IsTop)
 			{
-				IsTop = _1.IsTop;
+				IsTop = p1.IsTop;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				InstanceId = _1.ReadInt32();
+				InstanceId = p1.ReadInt32();
 				break;
 			case 18u:
-				Name = _1.ReadString();
+				Name = p1.ReadString();
 				break;
 			case 24u:
 			case 26u:
-				SoulInstanceIds_.AddEntriesFrom(_1, _repeated_SoulInstanceIds_codec);
+				SoulInstanceIds_.AddEntriesFrom(p1, _repeated_SoulInstanceIds_codec);
 				break;
 			case 32u:
-				IsTop = _1.ReadBool();
+				IsTop = p1.ReadBool();
 				break;
 			}
 		}

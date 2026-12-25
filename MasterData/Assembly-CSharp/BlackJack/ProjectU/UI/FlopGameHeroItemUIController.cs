@@ -37,19 +37,19 @@ public class FlopGameHeroItemUIController : UIControllerBase
 
 	public event Action<FlopGameHeroItemUIController> EventOnHeroItemClick;
 
-	public void ShowView(CharacterShowInfo _1, int _1)
+	public void ShowView(CharacterShowInfo p1, int p2)
 	{
-		m_chr = _1;
-		m_index = _1;
-		m_itemCtrl.Initialize(_1, _1, CharacterListItemUIController.CharacterListItemType.CharacterChg);
+		m_chr = p1;
+		m_index = p2;
+		m_itemCtrl.Initialize(p1, p2, CharacterListItemUIController.CharacterListItemType.CharacterChg);
 		m_panelState.SetToUIStateExtra("Normal");
-		bool flag = GameStaticVar.gamePlayer._0024pCD().DeadCharIds.Contains(m_chr.m_info._0024MIC());
-		m_cannotEngaged.SetActiveSafely(flag);
+		bool p3 = GameStaticVar.gamePlayer._0024rDD().DeadCharIds.Contains(m_chr.m_info._0024IJC());
+		m_cannotEngaged.SetActiveSafely(p3);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_itemCtrl.SetSelect(_1);
+		m_itemCtrl.SetSelect(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -61,7 +61,7 @@ public class FlopGameHeroItemUIController : UIControllerBase
 		m_itemCtrl.EventOnHeroItemClick = OnClick;
 	}
 
-	private void OnClick(CharacterListItemUIController _1)
+	private void OnClick(CharacterListItemUIController p1)
 	{
 		if (EventOnHeroItemClick != null)
 		{

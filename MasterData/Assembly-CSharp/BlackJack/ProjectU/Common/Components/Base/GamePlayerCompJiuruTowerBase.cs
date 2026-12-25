@@ -27,56 +27,56 @@ public class GamePlayerCompJiuruTowerBase : GamePlayerCompBase, IGamePlayerCompJ
 
 	protected IOperateLog m_operateLog;
 
-	public GamePlayerCompJiuruTowerBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompJiuruTowerBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override void _0024ZVd()
+	public override void _0024Bxd()
 	{
-		base._0024ZVd();
+		base._0024Bxd();
 		if (m_compResourceBase == null)
 		{
 			return;
 		}
 		m_compBasicCtxBase.EventOnDailyRefresh -= () =>
 		{
-			if (m_compFuncOpenBase._0024BUD(GameFunctionType.GameFunctionType_JiuruTower))
+			if (m_compFuncOpenBase._0024DVD(GameFunctionType.GameFunctionType_JiuruTower))
 			{
-				if (m_dc._0024aBE(JiuruTowerType.JiuruTowerType_Main) < _0024HAe(JiuruTowerType.JiuruTowerType_Main))
+				if (m_dc._0024pCE(JiuruTowerType.JiuruTowerType_Main) < _0024JBe(JiuruTowerType.JiuruTowerType_Main))
 				{
-					m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Main, _0024HAe(JiuruTowerType.JiuruTowerType_Main));
+					m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Main, _0024JBe(JiuruTowerType.JiuruTowerType_Main));
 				}
-				if (m_dc._0024aBE(JiuruTowerType.JiuruTowerType_Fire) < _0024HAe(JiuruTowerType.JiuruTowerType_Fire))
+				if (m_dc._0024pCE(JiuruTowerType.JiuruTowerType_Fire) < _0024JBe(JiuruTowerType.JiuruTowerType_Fire))
 				{
-					m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Fire, _0024HAe(JiuruTowerType.JiuruTowerType_Fire));
+					m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Fire, _0024JBe(JiuruTowerType.JiuruTowerType_Fire));
 				}
 			}
 		};
-		m_compResourceBase.MonthCardValidEvent -= (int num2, bool flag) =>
+		m_compResourceBase.MonthCardValidEvent -= (int p1, bool p2) =>
 		{
-			if (!flag)
+			if (!p2)
 			{
-				int num = m_compResourceBase._0024MKe(MonthCardEffectType.MonthCardEffectType_JiuruTowerMainTowerSweepTimes, num2);
+				int num = m_compResourceBase._0024Bme(MonthCardEffectType.MonthCardEffectType_JiuruTowerMainTowerSweepTimes, p1);
 				if (num != 0)
 				{
-					m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Main, m_dc._0024aBE(JiuruTowerType.JiuruTowerType_Main) + num);
+					m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Main, m_dc._0024pCE(JiuruTowerType.JiuruTowerType_Main) + num);
 				}
-				num = m_compResourceBase._0024MKe(MonthCardEffectType.MonthCardEffectType_JiuruTowerPropertyTowerSweepTimes, num2);
+				num = m_compResourceBase._0024Bme(MonthCardEffectType.MonthCardEffectType_JiuruTowerPropertyTowerSweepTimes, p1);
 				if (num != 0)
 				{
-					m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Fire, m_dc._0024aBE(JiuruTowerType.JiuruTowerType_Fire) + num);
+					m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Fire, m_dc._0024pCE(JiuruTowerType.JiuruTowerType_Fire) + num);
 				}
 			}
 		};
-		m_compFuncOpenBase.EventGameFuncOpen -= (GameFunctionType gameFunctionType) =>
+		m_compFuncOpenBase.EventGameFuncOpen -= (GameFunctionType p1) =>
 		{
-			if (gameFunctionType == GameFunctionType.GameFunctionType_JiuruTower)
+			if (p1 == GameFunctionType.GameFunctionType_JiuruTower)
 			{
-				m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Main, _0024HAe(JiuruTowerType.JiuruTowerType_Main));
-				m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Fire, _0024HAe(JiuruTowerType.JiuruTowerType_Fire));
-				m_dc._0024ZbE(JiuruTowerType.JiuruTowerType_Main, int.MinValue);
-				m_dc._0024ZbE(JiuruTowerType.JiuruTowerType_Fire, int.MinValue);
+				m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Main, _0024JBe(JiuruTowerType.JiuruTowerType_Main));
+				m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Fire, _0024JBe(JiuruTowerType.JiuruTowerType_Fire));
+				m_dc._0024OCE(JiuruTowerType.JiuruTowerType_Main, int.MinValue);
+				m_dc._0024OCE(JiuruTowerType.JiuruTowerType_Fire, int.MinValue);
 			}
 		};
 	}
@@ -87,64 +87,64 @@ public class GamePlayerCompJiuruTowerBase : GamePlayerCompBase, IGamePlayerCompJ
 		{
 			return false;
 		}
-		IGamePlayerCompOwner gamePlayerCompOwner = _0024fQB();
-		m_dc = gamePlayerCompOwner._0024wqd();
-		m_compBasicCtxBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compBattleBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompBattleBase>("Battle");
-		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		m_compDataStatisticsBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompDataStatisticsBase>("DataStatistics");
-		m_compBagBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompBagBase>("Bag");
-		m_compResourceBase = _0024fQB()._0024ypD<IGamePlayerCompResourceBase>("Resource");
-		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compBackFlowBase = _0024fQB()._0024ypD<IGamePlayerCompBackFlowBase>("BackFlow");
-		m_operateLog = gamePlayerCompOwner._0024zpD().GetOperateLog();
+		IGamePlayerCompOwner gamePlayerCompOwner = _0024NrB();
+		m_dc = gamePlayerCompOwner._0024yrd();
+		m_compBasicCtxBase = gamePlayerCompOwner._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compBattleBase = gamePlayerCompOwner._0024aQD<IGamePlayerCompBattleBase>("Battle");
+		m_compCharacterBase = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		m_compDataStatisticsBase = gamePlayerCompOwner._0024aQD<IGamePlayerCompDataStatisticsBase>("DataStatistics");
+		m_compBagBase = gamePlayerCompOwner._0024aQD<IGamePlayerCompBagBase>("Bag");
+		m_compResourceBase = _0024NrB()._0024aQD<IGamePlayerCompResourceBase>("Resource");
+		m_compFuncOpenBase = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compBackFlowBase = _0024NrB()._0024aQD<IGamePlayerCompBackFlowBase>("BackFlow");
+		m_operateLog = gamePlayerCompOwner._0024bQD().GetOperateLog();
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024Ikd(this);
+		m_compBattleBase._0024Kld(this);
 		m_compBasicCtxBase.EventOnDailyRefresh += () =>
 		{
-			if (m_compFuncOpenBase._0024BUD(GameFunctionType.GameFunctionType_JiuruTower))
+			if (m_compFuncOpenBase._0024DVD(GameFunctionType.GameFunctionType_JiuruTower))
 			{
-				if (m_dc._0024aBE(JiuruTowerType.JiuruTowerType_Main) < _0024HAe(JiuruTowerType.JiuruTowerType_Main))
+				if (m_dc._0024pCE(JiuruTowerType.JiuruTowerType_Main) < _0024JBe(JiuruTowerType.JiuruTowerType_Main))
 				{
-					m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Main, _0024HAe(JiuruTowerType.JiuruTowerType_Main));
+					m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Main, _0024JBe(JiuruTowerType.JiuruTowerType_Main));
 				}
-				if (m_dc._0024aBE(JiuruTowerType.JiuruTowerType_Fire) < _0024HAe(JiuruTowerType.JiuruTowerType_Fire))
+				if (m_dc._0024pCE(JiuruTowerType.JiuruTowerType_Fire) < _0024JBe(JiuruTowerType.JiuruTowerType_Fire))
 				{
-					m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Fire, _0024HAe(JiuruTowerType.JiuruTowerType_Fire));
+					m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Fire, _0024JBe(JiuruTowerType.JiuruTowerType_Fire));
 				}
 			}
 		};
-		m_compFuncOpenBase.EventGameFuncOpen += (GameFunctionType gameFunctionType) =>
+		m_compFuncOpenBase.EventGameFuncOpen += (GameFunctionType p1) =>
 		{
-			if (gameFunctionType == GameFunctionType.GameFunctionType_JiuruTower)
+			if (p1 == GameFunctionType.GameFunctionType_JiuruTower)
 			{
-				m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Main, _0024HAe(JiuruTowerType.JiuruTowerType_Main));
-				m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Fire, _0024HAe(JiuruTowerType.JiuruTowerType_Fire));
-				m_dc._0024ZbE(JiuruTowerType.JiuruTowerType_Main, int.MinValue);
-				m_dc._0024ZbE(JiuruTowerType.JiuruTowerType_Fire, int.MinValue);
+				m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Main, _0024JBe(JiuruTowerType.JiuruTowerType_Main));
+				m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Fire, _0024JBe(JiuruTowerType.JiuruTowerType_Fire));
+				m_dc._0024OCE(JiuruTowerType.JiuruTowerType_Main, int.MinValue);
+				m_dc._0024OCE(JiuruTowerType.JiuruTowerType_Fire, int.MinValue);
 			}
 		};
-		m_compResourceBase.MonthCardValidEvent += (int num2, bool flag) =>
+		m_compResourceBase.MonthCardValidEvent += (int p1, bool p2) =>
 		{
-			if (!flag)
+			if (!p2)
 			{
-				int num = m_compResourceBase._0024MKe(MonthCardEffectType.MonthCardEffectType_JiuruTowerMainTowerSweepTimes, num2);
+				int num = m_compResourceBase._0024Bme(MonthCardEffectType.MonthCardEffectType_JiuruTowerMainTowerSweepTimes, p1);
 				if (num != 0)
 				{
-					m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Main, m_dc._0024aBE(JiuruTowerType.JiuruTowerType_Main) + num);
+					m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Main, m_dc._0024pCE(JiuruTowerType.JiuruTowerType_Main) + num);
 				}
-				num = m_compResourceBase._0024MKe(MonthCardEffectType.MonthCardEffectType_JiuruTowerPropertyTowerSweepTimes, num2);
+				num = m_compResourceBase._0024Bme(MonthCardEffectType.MonthCardEffectType_JiuruTowerPropertyTowerSweepTimes, p1);
 				if (num != 0)
 				{
-					m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Fire, m_dc._0024aBE(JiuruTowerType.JiuruTowerType_Fire) + num);
+					m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Fire, m_dc._0024pCE(JiuruTowerType.JiuruTowerType_Fire) + num);
 				}
 			}
 		};
@@ -156,107 +156,107 @@ public class GamePlayerCompJiuruTowerBase : GamePlayerCompBase, IGamePlayerCompJ
 		return "JiuruTower";
 	}
 
-	private IEnumerable<int> _0024UYB(int _1)
+	private IEnumerable<int> _0024gZB(int p1)
 	{
-		return m_dc._0024EBE(_1);
+		return m_dc._0024TCE(p1);
 	}
 
-	public bool _0024dAe()
+	public bool _0024fBe()
 	{
-		return m_dc._0024BBE(JiuruTowerType.JiuruTowerType_Main) == 0;
+		return m_dc._0024QCE(JiuruTowerType.JiuruTowerType_Main) == 0;
 	}
 
-	public bool _0024DAe(JiuruTowerType _1)
+	public bool _0024FBe(JiuruTowerType p1)
 	{
 		return true;
 	}
 
-	public bool _0024eAe(JiuruTowerType _1, int _1, int _1, out int _1)
+	public bool _0024gBe(JiuruTowerType p1, int p2, int p3, out int p4)
 	{
-		if (!_0024vYB(_1, _1, out _1))
+		if (!_0024GZB(p1, p2, out p4))
 		{
 			return false;
 		}
-		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(_1);
-		if (_1 == 0)
+		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(p2);
+		if (p3 == 0)
 		{
 			if (configDataJiuruTowerLevelInfo.SubLevelList.Count > 0)
 			{
-				_1 = 10040;
+				p4 = 10040;
 				return false;
 			}
 		}
-		else if (!configDataJiuruTowerLevelInfo.SubLevelList.Contains(_1))
+		else if (!configDataJiuruTowerLevelInfo.SubLevelList.Contains(p3))
 		{
-			_1 = 10040;
+			p4 = 10040;
 			return false;
 		}
-		if (!_0024FAe(_1))
+		if (!_0024HBe(p2))
 		{
-			_1 = 10043;
+			p4 = 10043;
 			return false;
 		}
-		int num = m_dc._0024BBE(_1);
-		if (configDataJiuruTowerLevelInfo.Level == num + 1 && !m_compBasicCtxBase._0024ZiD(configDataJiuruTowerLevelInfo.EnergyCost))
+		int num = m_dc._0024QCE(p1);
+		if (configDataJiuruTowerLevelInfo.Level == num + 1 && !m_compBasicCtxBase._0024BJD(configDataJiuruTowerLevelInfo.EnergyCost))
 		{
-			_1 = 2005;
+			p4 = 2005;
 			return false;
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024cbe())
 		{
-			_1 = 8946;
-			return false;
-		}
-		return true;
-	}
-
-	public bool _0024EAe(int _1, out int _1)
-	{
-		_1 = 0;
-		if (!m_dc._0024fBE().TryGetValue(_1, out var _))
-		{
-			_1 = 10046;
+			p4 = 8946;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024fAe(JiuruTowerType _1, int _1, out int _1)
+	public bool _0024GBe(int p1, out int p2)
 	{
-		_1 = 0;
-		int num = m_dc._0024BBE(_1);
+		p2 = 0;
+		if (!m_dc._0024uCE().TryGetValue(p1, out var _))
+		{
+			p2 = 10046;
+			return false;
+		}
+		return true;
+	}
+
+	public bool _0024hBe(JiuruTowerType p1, int p2, out int p3)
+	{
+		p3 = 0;
+		int num = m_dc._0024QCE(p1);
 		if (num <= 0)
 		{
-			_1 = 10040;
+			p3 = 10040;
 			return false;
 		}
-		ConfigDataJiuruTowerLevelInfo jiuruTowerLevelInfo = ConfigDataLoader.Instance.GetJiuruTowerLevelInfo(_1, num);
+		ConfigDataJiuruTowerLevelInfo jiuruTowerLevelInfo = ConfigDataLoader.Instance.GetJiuruTowerLevelInfo(p1, num);
 		if (jiuruTowerLevelInfo == null)
 		{
-			_1 = 10040;
+			p3 = 10040;
 			return false;
 		}
-		if (_1 < 0 || jiuruTowerLevelInfo.SweepDropList.Count <= _1)
+		if (p2 < 0 || jiuruTowerLevelInfo.SweepDropList.Count <= p2)
 		{
-			_1 = 10040;
+			p3 = 10040;
 			return false;
 		}
-		if (!_0024vYB(_1, jiuruTowerLevelInfo.ID, out _1))
+		if (!_0024GZB(p1, jiuruTowerLevelInfo.ID, out p3))
 		{
 			return false;
 		}
-		if (!m_compBasicCtxBase._0024ZiD(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_JiuruTowerSweepEnergyCost)))
+		if (!m_compBasicCtxBase._0024BJD(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_JiuruTowerSweepEnergyCost)))
 		{
-			_1 = 2005;
+			p3 = 2005;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024FAe(int _1)
+	public bool _0024HBe(int p1)
 	{
-		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(_1);
+		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(p1);
 		if (configDataJiuruTowerLevelInfo == null)
 		{
 			return false;
@@ -264,200 +264,200 @@ public class GamePlayerCompJiuruTowerBase : GamePlayerCompBase, IGamePlayerCompJ
 		return configDataJiuruTowerLevelInfo.UnlockType switch
 		{
 			JiuruTowerUnlockType.JiuruTowerUnlockType_None => true, 
-			JiuruTowerUnlockType.JiuruTowerUnlockType_MainTowerPass => m_dc._0024BBE(JiuruTowerType.JiuruTowerType_Main) >= configDataJiuruTowerLevelInfo.UnlockParam, 
-			JiuruTowerUnlockType.JiuruTowerUnlockType_PropertyTowerTotalPass => m_dc._0024cBE() >= configDataJiuruTowerLevelInfo.UnlockParam, 
+			JiuruTowerUnlockType.JiuruTowerUnlockType_MainTowerPass => m_dc._0024QCE(JiuruTowerType.JiuruTowerType_Main) >= configDataJiuruTowerLevelInfo.UnlockParam, 
+			JiuruTowerUnlockType.JiuruTowerUnlockType_PropertyTowerTotalPass => m_dc._0024rCE() >= configDataJiuruTowerLevelInfo.UnlockParam, 
 			_ => false, 
 		};
 	}
 
-	public int _0024gAe(JiuruTowerType _1)
+	public int _0024iBe(JiuruTowerType p1)
 	{
-		return m_dc._0024BBE(_1);
+		return m_dc._0024QCE(p1);
 	}
 
-	public int _0024GAe(JiuruTowerType _1)
+	public int _0024IBe(JiuruTowerType p1)
 	{
-		return m_dc._0024aBE(_1);
+		return m_dc._0024pCE(p1);
 	}
 
-	public Dictionary<int, JiuruTowerFormationInfo> _0024hAe()
+	public Dictionary<int, JiuruTowerFormationInfo> _0024jBe()
 	{
-		return m_dc._0024fBE();
+		return m_dc._0024uCE();
 	}
 
-	public int _0024HAe(JiuruTowerType _1)
+	public int _0024JBe(JiuruTowerType p1)
 	{
-		if (_1 == JiuruTowerType.JiuruTowerType_Main)
+		if (p1 == JiuruTowerType.JiuruTowerType_Main)
 		{
-			return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_JiuruTowerMainTowerDailyTimes) + m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_JiuruTowerMainTowerSweepTimes);
+			return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_JiuruTowerMainTowerDailyTimes) + m_compResourceBase._0024dAe(MonthCardEffectType.MonthCardEffectType_JiuruTowerMainTowerSweepTimes);
 		}
-		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_JiuruTowerPropertyTowerDailyTimes) + m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_JiuruTowerPropertyTowerSweepTimes);
+		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_JiuruTowerPropertyTowerDailyTimes) + m_compResourceBase._0024dAe(MonthCardEffectType.MonthCardEffectType_JiuruTowerPropertyTowerSweepTimes);
 	}
 
-	public int _0024iAe()
+	public int _0024kBe()
 	{
-		return m_dc._0024FBE();
+		return m_dc._0024UCE();
 	}
 
-	public void _0024WGe(JiuruTowerType _1, int _1)
+	public void _0024hie(JiuruTowerType p1, int p2)
 	{
-		m_dc._0024ABE(_1, m_dc._0024aBE(_1) + _1);
+		m_dc._0024PCE(p1, m_dc._0024pCE(p1) + p2);
 	}
 
-	protected bool _0024vYB(JiuruTowerType _1, int _1, out int _1)
+	protected bool _0024GZB(JiuruTowerType p1, int p2, out int p3)
 	{
-		_1 = 0;
-		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(_1);
-		if (configDataJiuruTowerLevelInfo == null || configDataJiuruTowerLevelInfo.TowerType != _1)
+		p3 = 0;
+		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(p2);
+		if (configDataJiuruTowerLevelInfo == null || configDataJiuruTowerLevelInfo.TowerType != p1)
 		{
-			_1 = 10040;
+			p3 = 10040;
 			return false;
 		}
-		if (!_0024DAe(_1))
+		if (!_0024FBe(p1))
 		{
-			_1 = 10041;
+			p3 = 10041;
 			return false;
 		}
-		if (m_compBagBase._0024RhD())
+		if (m_compBagBase._0024TiD())
 		{
-			_1 = 3001;
+			p3 = 3001;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024VYB(JiuruTowerType _1, int _1, int _1)
+	protected void _0024hZB(JiuruTowerType p1, int p2, int p3)
 	{
-		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(_1);
-		if (_1 == 0 && m_dc._0024fBE().Count != 0)
+		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(p2);
+		if (p3 == 0 && m_dc._0024uCE().Count != 0)
 		{
-			int num = m_dc._0024BBE(JiuruTowerType.JiuruTowerType_Main);
-			ConfigDataJiuruTowerLevelInfo jiuruTowerLevelInfo = ConfigDataLoader.Instance.GetJiuruTowerLevelInfo(JiuruTowerType.JiuruTowerType_Main, num);
-			if (jiuruTowerLevelInfo != null && jiuruTowerLevelInfo.SubLevelList.Count == m_dc._0024fBE().Count)
+			int p4 = m_dc._0024QCE(JiuruTowerType.JiuruTowerType_Main);
+			ConfigDataJiuruTowerLevelInfo jiuruTowerLevelInfo = ConfigDataLoader.Instance.GetJiuruTowerLevelInfo(JiuruTowerType.JiuruTowerType_Main, p4);
+			if (jiuruTowerLevelInfo != null && jiuruTowerLevelInfo.SubLevelList.Count == m_dc._0024uCE().Count)
 			{
-				m_dc._0024bBE();
+				m_dc._0024qCE();
 			}
 		}
-		int num2 = configDataJiuruTowerLevelInfo.BattleSceneId;
-		if (_1 > 0)
+		int num = configDataJiuruTowerLevelInfo.BattleSceneId;
+		if (p3 > 0)
 		{
-			num2 = ConfigDataLoader.Instance.GetConfigDataJiuruSubLevelInfo(_1)?.BattleSceneId ?? (-1);
+			num = ConfigDataLoader.Instance.GetConfigDataJiuruSubLevelInfo(p3)?.BattleSceneId ?? (-1);
 		}
-		m_compBattleBase._0024JJd(BattleType.BattleType_JiuruTower, (int)_1, _1, _1, num2);
-		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_JiuruTower, BattleControlType.BattleControlType_Mone, BattleResult.Start);
+		m_compBattleBase._0024LKd(BattleType.BattleType_JiuruTower, (int)p1, p2, p3, num);
+		m_operateLog.OutputFightOperateLog(p2, BattleType.BattleType_JiuruTower, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 	}
 
-	protected void _0024wYB(JiuruTowerType _1, int _1, int _1, bool _1, List<int> _1, List<int> _1)
+	protected void _0024HZB(JiuruTowerType p1, int p2, int p3, bool p4, List<int> p5, List<int> p6)
 	{
-		if (_1)
+		if (p4)
 		{
-			ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(_1);
-			int num = m_dc._0024BBE(_1);
+			ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(p2);
+			int num = m_dc._0024QCE(p1);
 			if (configDataJiuruTowerLevelInfo.Level == num + 1)
 			{
-				string text = ((_1 == 0) ? _1.ToString() : (_1 + "-" + _1));
-				m_compBasicCtxBase._0024BjD(-configDataJiuruTowerLevelInfo.EnergyCost, GameFunctionType.GameFunctionType_JiuruTower, _1: true, text);
-				m_compBasicCtxBase._0024bjD(configDataJiuruTowerLevelInfo.PlayerExp, GameFunctionType.GameFunctionType_JiuruTower, text);
-				if (_1 != null && _1.Count > 0)
+				string text = ((p3 == 0) ? p2.ToString() : (p2 + "-" + p3));
+				m_compBasicCtxBase._0024DkD(-configDataJiuruTowerLevelInfo.EnergyCost, GameFunctionType.GameFunctionType_JiuruTower, p3: true, text);
+				m_compBasicCtxBase._0024dkD(configDataJiuruTowerLevelInfo.PlayerExp, GameFunctionType.GameFunctionType_JiuruTower, text);
+				if (p5 != null && p5.Count > 0)
 				{
-					foreach (int item in _1)
+					foreach (int item in p5)
 					{
-						m_compCharacterBase._0024smD(item, configDataJiuruTowerLevelInfo.CharExp, GameFunctionType.GameFunctionType_JiuruTower);
+						m_compCharacterBase._0024unD(item, configDataJiuruTowerLevelInfo.CharExp, GameFunctionType.GameFunctionType_JiuruTower);
 					}
 				}
-				bool flag = m_dc._0024eBE(_1);
-				if (_1 > 0)
+				bool flag = m_dc._0024tCE(p3);
+				if (p3 > 0)
 				{
-					m_dc._0024dBE(_1, _1);
+					m_dc._0024sCE(p3, p5);
 				}
-				if ((_1 == 0) | flag)
+				if ((p3 == 0) | flag)
 				{
-					if (_1 != null)
+					if (p6 != null)
 					{
-						foreach (int item2 in _1)
+						foreach (int item2 in p6)
 						{
-							m_compBattleBase._0024WJd(item2);
+							m_compBattleBase._0024YKd(item2);
 						}
 					}
-					m_dc._0024CBE(_1);
+					m_dc._0024RCE(p1);
 				}
-				_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new GameEventDefault(GameEventIdDefine.JiuruTowerVictory, (int)_1, _1, _1));
+				_0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe")._0024StD(new GameEventDefault(GameEventIdDefine.JiuruTowerVictory, (int)p1, p2, p3));
 			}
 		}
-		m_operateLog.OutputWebActivityPveBattleInfo(WebActivityEventId.WebActivityEventId_FinishJiuruTower, _1);
-		m_compBattleBase._0024pJd();
+		m_operateLog.OutputWebActivityPveBattleInfo(WebActivityEventId.WebActivityEventId_FinishJiuruTower, p4);
+		m_compBattleBase._0024rKd();
 	}
 
-	protected void _0024WYB(int _1)
+	protected void _0024iZB(int p1)
 	{
-		m_dc._0024DBE(_1);
+		m_dc._0024SCE(p1);
 	}
 
-	protected void _0024xYB(JiuruTowerType _1, int _1)
+	protected void _0024IZB(JiuruTowerType p1, int p2)
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_JiuruTowerSweepEnergyCost);
-		m_compBasicCtxBase._0024BjD(-configDataConfigableConstInt, GameFunctionType.GameFunctionType_JiuruTowerSweep);
+		m_compBasicCtxBase._0024DkD(-configDataConfigableConstInt, GameFunctionType.GameFunctionType_JiuruTowerSweep);
 		int configDataConfigableConstInt2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_JiuruTowerSweepPlayerExp);
-		m_compBasicCtxBase._0024bjD(configDataConfigableConstInt2, GameFunctionType.GameFunctionType_JiuruTowerSweep);
-		_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new EnumableGameEvent(GameEventIdDefine.JiuruTowerSweepFinished, (int)_1, _1));
-		m_dc._0024ABE(_1, m_dc._0024aBE(_1) - 1);
-		m_operateLog.OutputWebActivityPveBattleInfo(WebActivityEventId.WebActivityEventId_FinishJiuruTower, true);
+		m_compBasicCtxBase._0024dkD(configDataConfigableConstInt2, GameFunctionType.GameFunctionType_JiuruTowerSweep);
+		_0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe")._0024StD(new EnumableGameEvent(GameEventIdDefine.JiuruTowerSweepFinished, (int)p1, p2));
+		m_dc._0024PCE(p1, m_dc._0024pCE(p1) - 1);
+		m_operateLog.OutputWebActivityPveBattleInfo(WebActivityEventId.WebActivityEventId_FinishJiuruTower, p2: true);
 	}
 
-	protected virtual void _0024xGe()
+	protected virtual void _0024Hie()
 	{
-		if (m_compFuncOpenBase._0024BUD(GameFunctionType.GameFunctionType_JiuruTower))
+		if (m_compFuncOpenBase._0024DVD(GameFunctionType.GameFunctionType_JiuruTower))
 		{
-			if (m_dc._0024aBE(JiuruTowerType.JiuruTowerType_Main) < _0024HAe(JiuruTowerType.JiuruTowerType_Main))
+			if (m_dc._0024pCE(JiuruTowerType.JiuruTowerType_Main) < _0024JBe(JiuruTowerType.JiuruTowerType_Main))
 			{
-				m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Main, _0024HAe(JiuruTowerType.JiuruTowerType_Main));
+				m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Main, _0024JBe(JiuruTowerType.JiuruTowerType_Main));
 			}
-			if (m_dc._0024aBE(JiuruTowerType.JiuruTowerType_Fire) < _0024HAe(JiuruTowerType.JiuruTowerType_Fire))
+			if (m_dc._0024pCE(JiuruTowerType.JiuruTowerType_Fire) < _0024JBe(JiuruTowerType.JiuruTowerType_Fire))
 			{
-				m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Fire, _0024HAe(JiuruTowerType.JiuruTowerType_Fire));
+				m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Fire, _0024JBe(JiuruTowerType.JiuruTowerType_Fire));
 			}
 		}
 	}
 
-	protected void _0024XYB(GameFunctionType _1)
+	protected void _0024jZB(GameFunctionType p1)
 	{
-		if (_1 == GameFunctionType.GameFunctionType_JiuruTower)
+		if (p1 == GameFunctionType.GameFunctionType_JiuruTower)
 		{
-			m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Main, _0024HAe(JiuruTowerType.JiuruTowerType_Main));
-			m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Fire, _0024HAe(JiuruTowerType.JiuruTowerType_Fire));
-			m_dc._0024ZbE(JiuruTowerType.JiuruTowerType_Main, int.MinValue);
-			m_dc._0024ZbE(JiuruTowerType.JiuruTowerType_Fire, int.MinValue);
+			m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Main, _0024JBe(JiuruTowerType.JiuruTowerType_Main));
+			m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Fire, _0024JBe(JiuruTowerType.JiuruTowerType_Fire));
+			m_dc._0024OCE(JiuruTowerType.JiuruTowerType_Main, int.MinValue);
+			m_dc._0024OCE(JiuruTowerType.JiuruTowerType_Fire, int.MinValue);
 		}
 	}
 
-	protected void _0024yYB(int _1, bool _1)
+	protected void _0024JZB(int p1, bool p2)
 	{
-		if (!_1)
+		if (!p2)
 		{
-			int num = m_compResourceBase._0024MKe(MonthCardEffectType.MonthCardEffectType_JiuruTowerMainTowerSweepTimes, _1);
+			int num = m_compResourceBase._0024Bme(MonthCardEffectType.MonthCardEffectType_JiuruTowerMainTowerSweepTimes, p1);
 			if (num != 0)
 			{
-				m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Main, m_dc._0024aBE(JiuruTowerType.JiuruTowerType_Main) + num);
+				m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Main, m_dc._0024pCE(JiuruTowerType.JiuruTowerType_Main) + num);
 			}
-			num = m_compResourceBase._0024MKe(MonthCardEffectType.MonthCardEffectType_JiuruTowerPropertyTowerSweepTimes, _1);
+			num = m_compResourceBase._0024Bme(MonthCardEffectType.MonthCardEffectType_JiuruTowerPropertyTowerSweepTimes, p1);
 			if (num != 0)
 			{
-				m_dc._0024ABE(JiuruTowerType.JiuruTowerType_Fire, m_dc._0024aBE(JiuruTowerType.JiuruTowerType_Fire) + num);
+				m_dc._0024PCE(JiuruTowerType.JiuruTowerType_Fire, m_dc._0024pCE(JiuruTowerType.JiuruTowerType_Fire) + num);
 			}
 		}
 	}
 
-	public bool _0024XGe(JiuruTowerType _1, int _1, int _1)
+	public bool _0024iie(JiuruTowerType p1, int p2, int p3)
 	{
-		if (m_compBattleBase._0024iJd() != BattleType.BattleType_JiuruTower)
+		if (m_compBattleBase._0024kKd() != BattleType.BattleType_JiuruTower)
 		{
 			return false;
 		}
-		if (m_compBattleBase._0024IJd(0) != (int)_1)
+		if (m_compBattleBase._0024KKd(0) != (int)p1)
 		{
 			return false;
 		}
-		int num = m_compBattleBase._0024IJd(1);
+		int num = m_compBattleBase._0024KKd(1);
 		if (num <= 0)
 		{
 			return false;
@@ -467,182 +467,182 @@ public class GamePlayerCompJiuruTowerBase : GamePlayerCompBase, IGamePlayerCompJ
 		{
 			return false;
 		}
-		if (configDataJiuruTowerLevelInfo.Level < _1 || configDataJiuruTowerLevelInfo.Level > _1)
+		if (configDataJiuruTowerLevelInfo.Level < p2 || configDataJiuruTowerLevelInfo.Level > p3)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private IEnumerable<BattleType> _0024yGe()
+	private IEnumerable<BattleType> _0024Iie()
 	{
 		return new List<BattleType> { BattleType.BattleType_JiuruTower };
 	}
 
-	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Pkd()
+	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Rld()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $yGe
-		return this._0024yGe();
+		//ILSpy generated this explicit interface implementation from .override directive in $Iie
+		return this._0024Iie();
 	}
 
-	private bool _0024YGe(BattleType _1, out int _1)
+	private bool _0024jie(BattleType p1, out int p2)
 	{
-		if (_1 == BattleType.BattleType_JiuruTower)
+		if (p1 == BattleType.BattleType_JiuruTower)
 		{
-			_1 = 0;
+			p2 = 0;
 			return true;
 		}
-		_1 = 4181;
+		p2 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024sld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $YGe
-		return this._0024YGe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $jie
+		return this._0024jie(p1, out p2);
 	}
 
-	private IEnumerable<int> _0024zGe(BattleType _1)
+	private IEnumerable<int> _0024Jie(BattleType p1)
 	{
-		JiuruTowerType jiuruTowerType = (JiuruTowerType)m_compBattleBase._0024IJd(0);
-		int num = m_compBattleBase._0024IJd(1);
-		int num2 = m_compBattleBase._0024IJd(2);
-		if (jiuruTowerType != JiuruTowerType.JiuruTowerType_Main || num2 == 0)
+		JiuruTowerType jiuruTowerType = (JiuruTowerType)m_compBattleBase._0024KKd(0);
+		int p2 = m_compBattleBase._0024KKd(1);
+		int num = m_compBattleBase._0024KKd(2);
+		if (jiuruTowerType != JiuruTowerType.JiuruTowerType_Main || num == 0)
 		{
 			return null;
 		}
-		int num3 = m_dc._0024BBE(jiuruTowerType);
-		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(num);
+		int num2 = m_dc._0024QCE(jiuruTowerType);
+		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(p2);
 		if (configDataJiuruTowerLevelInfo == null)
 		{
 			return null;
 		}
-		if (configDataJiuruTowerLevelInfo.Level != num3 + 1)
+		if (configDataJiuruTowerLevelInfo.Level != num2 + 1)
 		{
 			return null;
 		}
-		return _0024UYB(num2);
+		return _0024gZB(num);
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Sld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $zGe
-		return this._0024zGe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Jie
+		return this._0024Jie(p1);
 	}
 
-	private BattleBase _0024ZGe(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024kie(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		return new Battle4SinglePlayer(_1);
+		return new Battle4SinglePlayer(p2);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024tld(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ZGe
-		return this._0024ZGe(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $kie
+		return this._0024kie(p1, p2);
 	}
 
-	private void _0024ahe(BattleType _1)
+	private void _0024Kie(BattleType p1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Tld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ahe
-		this._0024ahe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Kie
+		this._0024Kie(p1);
 	}
 
-	private void _0024Ahe(BattleType _1, out int _1)
+	private void _0024lie(BattleType p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024uld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Ahe
-		this._0024Ahe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $lie
+		this._0024lie(p1, out p2);
 	}
 
-	private BattleCamp _0024bhe(BattleType _1)
+	private BattleCamp _0024Lie(BattleType p1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Uld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $bhe
-		return this._0024bhe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Lie
+		return this._0024Lie(p1);
 	}
 
-	private bool _0024Bhe(BattleType _1)
+	private bool _0024mie(BattleType p1)
 	{
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
+	bool ICustomizedProviderForBattle._0024vld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Bhe
-		return this._0024Bhe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $mie
+		return this._0024mie(p1);
 	}
 
-	private bool _0024che(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	private bool _0024Mie(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	bool ICustomizedProviderForBattle._0024Vld(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $che
-		return this._0024che(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Mie
+		return this._0024Mie(p1, p2, out p3);
 	}
 
-	public bool _0024wjd(BattleType _1)
+	public bool _0024ykd(BattleType p1)
 	{
 		return false;
 	}
 
-	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	public bool _0024Ykd(BattleType p1, int p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024Che(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	private void _0024nie(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024wld(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Che
-		this._0024Che(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $nie
+		this._0024nie(p1, ref p2, ref p3, ref p4, ref p5);
 	}
 
-	private void _0024dhe(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
-	{
-	}
-
-	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $dhe
-		this._0024dhe(_1, ref _1, ref _1, _1);
-	}
-
-	private void _0024Dhe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	private void _0024Nie(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	void ICustomizedProviderForBattle._0024Wld(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Dhe
-		this._0024Dhe(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Nie
+		this._0024Nie(p1, ref p2, ref p3, p4);
 	}
 
-	private void _0024ehe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024oie(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
-		int num = m_compBattleBase._0024IJd(1);
-		int num2 = m_compBattleBase._0024IJd(2);
+	}
+
+	void ICustomizedProviderForBattle._0024xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $oie
+		this._0024oie(p1, p2, ref p3, ref p4);
+	}
+
+	private void _0024Oie(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
+	{
+		int p5 = m_compBattleBase._0024KKd(1);
+		int num = m_compBattleBase._0024KKd(2);
 		List<int> list = new List<int>();
-		if (num2 == 0)
+		if (num == 0)
 		{
-			ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(num);
+			ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(p5);
 			if (configDataJiuruTowerLevelInfo != null)
 			{
 				list.AddRange(configDataJiuruTowerLevelInfo.AffixIdList);
@@ -650,7 +650,7 @@ public class GamePlayerCompJiuruTowerBase : GamePlayerCompBase, IGamePlayerCompJ
 		}
 		else
 		{
-			ConfigDataJiuruSubLevelInfo configDataJiuruSubLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruSubLevelInfo(num2);
+			ConfigDataJiuruSubLevelInfo configDataJiuruSubLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruSubLevelInfo(num);
 			if (configDataJiuruSubLevelInfo != null)
 			{
 				list.AddRange(configDataJiuruSubLevelInfo.AffixIdList);
@@ -665,48 +665,48 @@ public class GamePlayerCompJiuruTowerBase : GamePlayerCompBase, IGamePlayerCompJ
 				{
 					if (configDataJiuruAffixInfo.EffectTarget == JiuruAffixEffectTarget.JiuruAffixEffectTarget_Both)
 					{
-						_1.AddRange(configDataJiuruAffixInfo.ParamList);
-						_1.AddRange(configDataJiuruAffixInfo.ParamList);
+						p3.AddRange(configDataJiuruAffixInfo.ParamList);
+						p4.AddRange(configDataJiuruAffixInfo.ParamList);
 					}
 					else if (configDataJiuruAffixInfo.EffectTarget == JiuruAffixEffectTarget.JiuruAffixEffectTarget_Side)
 					{
-						_1.AddRange(configDataJiuruAffixInfo.ParamList);
+						p3.AddRange(configDataJiuruAffixInfo.ParamList);
 					}
 					else if (configDataJiuruAffixInfo.EffectTarget == JiuruAffixEffectTarget.JiuruAffixEffectTarget_Enemy)
 					{
-						_1.AddRange(configDataJiuruAffixInfo.ParamList);
+						p4.AddRange(configDataJiuruAffixInfo.ParamList);
 					}
 				}
 			}
 		}
-		List<int> list2 = m_compBackFlowBase._0024IhD(BackFlowBlessFunType.BackFlowBlessFunType_JiuruTower);
+		List<int> list2 = m_compBackFlowBase._0024KiD(BackFlowBlessFunType.BackFlowBlessFunType_JiuruTower);
 		if (list2 != null && list2.Count > 0)
 		{
-			_0024gQB("GetBattleCustomizedAssists - backflow.bless:{0} supported", list2);
-			_1.AddRange(list2);
+			_0024OrB("GetBattleCustomizedAssists - backflow.bless:{0} supported", list2);
+			p3.AddRange(list2);
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024Xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ehe
-		this._0024ehe(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Oie
+		this._0024Oie(p1, p2, ref p3, ref p4);
 	}
 
-	private IEnumerable<int> _0024Ehe(BattleType _1)
+	private IEnumerable<int> _0024pie(BattleType p1)
 	{
-		int[] array = m_compBattleBase._0024jJd();
+		int[] array = m_compBattleBase._0024lKd();
 		if (array.Length < 3)
 		{
 			return EnumerableEmptyRefs.EmptyInts;
 		}
-		int num = array[1];
-		int num2 = array[2];
+		int p2 = array[1];
+		int num = array[2];
 		List<int> list = new List<int>();
 		List<int> list2 = new List<int>();
-		if (num2 == 0)
+		if (num == 0)
 		{
-			ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(num);
+			ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(p2);
 			if (configDataJiuruTowerLevelInfo != null)
 			{
 				list2.AddRange(configDataJiuruTowerLevelInfo.AffixIdList);
@@ -714,7 +714,7 @@ public class GamePlayerCompJiuruTowerBase : GamePlayerCompBase, IGamePlayerCompJ
 		}
 		else
 		{
-			ConfigDataJiuruSubLevelInfo configDataJiuruSubLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruSubLevelInfo(num2);
+			ConfigDataJiuruSubLevelInfo configDataJiuruSubLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruSubLevelInfo(num);
 			if (configDataJiuruSubLevelInfo != null)
 			{
 				list2.AddRange(configDataJiuruSubLevelInfo.AffixIdList);
@@ -734,9 +734,9 @@ public class GamePlayerCompJiuruTowerBase : GamePlayerCompBase, IGamePlayerCompJ
 		return list;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024yld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Ehe
-		return this._0024Ehe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $pie
+		return this._0024pie(p1);
 	}
 }

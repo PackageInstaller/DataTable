@@ -61,12 +61,12 @@ public sealed class BotGameGetSeasonAck : IMessage<BotGameGetSeasonAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public BotGameGetSeasonAck(BotGameGetSeasonAck _1)
+	public BotGameGetSeasonAck(BotGameGetSeasonAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		SeasonInfo_ = ((_1.SeasonInfo_ != null) ? _1.SeasonInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		SeasonInfo_ = ((p1.SeasonInfo_ != null) ? p1.SeasonInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class BotGameGetSeasonAck : IMessage<BotGameGetSeasonAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BotGameGetSeasonAck);
+		return Equals(p1 as BotGameGetSeasonAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BotGameGetSeasonAck _1)
+	public bool Equals(BotGameGetSeasonAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(SeasonInfo, _1.SeasonInfo))
+		if (!object.Equals(SeasonInfo, p1.SeasonInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class BotGameGetSeasonAck : IMessage<BotGameGetSeasonAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (SeasonInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(SeasonInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(SeasonInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class BotGameGetSeasonAck : IMessage<BotGameGetSeasonAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BotGameGetSeasonAck _1)
+	public void MergeFrom(BotGameGetSeasonAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.SeasonInfo_ != null)
+		if (p1.SeasonInfo_ != null)
 		{
 			if (SeasonInfo_ == null)
 			{
 				SeasonInfo_ = new ProBotGameSeasonRedisInfo();
 			}
-			SeasonInfo.MergeFrom(_1.SeasonInfo);
+			SeasonInfo.MergeFrom(p1.SeasonInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
 				if (SeasonInfo_ == null)
 				{
 					SeasonInfo_ = new ProBotGameSeasonRedisInfo();
 				}
-				_1.ReadMessage(SeasonInfo_);
+				p1.ReadMessage(SeasonInfo_);
 				break;
 			}
 		}

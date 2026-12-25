@@ -18,22 +18,22 @@ public abstract class HallCharActorBase : HomeActorBase, IPointerClickHandler, I
 
 	public HallCharSlotSetting HallCharSlotSetting { get; protected set; }
 
-	protected void Init(HallCharSlotSetting _1)
+	protected void Init(HallCharSlotSetting p1)
 	{
-		HallCharSlotSetting = _1;
+		HallCharSlotSetting = p1;
 		HallCharSlotSetting.Init(this);
 		m_chrObj = gameObject.GetComponent<NormalSceneActor>();
 		OnInit();
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		PointClick();
 	}
 
 	public virtual void PointClick()
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.Hall_MonsterCharClick, HallCharSlotSetting);
+		Singleton<EventManager>.Instance._0024BOb(EventID.Hall_MonsterCharClick, HallCharSlotSetting);
 	}
 
 	public override void Stop()

@@ -60,22 +60,22 @@ public class RecIconController : UIControllerBase
 		m_itemBtn.AddClickListener(OnItemClick);
 	}
 
-	public void ShowHeroIcon(int _1, int _1)
+	public void ShowHeroIcon(int p1, int p2)
 	{
 		m_iconState.SetToUIStateExtra("Hero");
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
 		if (staticActor == null)
 		{
-			Debug.Log("actor is null: " + _1);
+			Debug.Log("actor is null: " + p1);
 			m_itemQualityImg.sprite = null;
 			m_heroHeadImg.sprite = null;
 			return;
 		}
-		UIUtility.SetSmallHeadIcon(m_heroHeadImg, m_heroQualityImage, _1);
-		ConfigDataBackFlowRecommendItemInfo configDataBackFlowRecommendItemInfo = ConfigDataLoader.Instance.GetConfigDataBackFlowRecommendItemInfo(_1);
+		UIUtility.SetSmallHeadIcon(m_heroHeadImg, m_heroQualityImage, p1);
+		ConfigDataBackFlowRecommendItemInfo configDataBackFlowRecommendItemInfo = ConfigDataLoader.Instance.GetConfigDataBackFlowRecommendItemInfo(p2);
 		if (configDataBackFlowRecommendItemInfo == null)
 		{
-			m_iconTagState.SetActiveSafely(_1: false);
+			m_iconTagState.SetActiveSafely(p2: false);
 			return;
 		}
 		m_bigStarTotalLevelLimit = 59;
@@ -87,13 +87,13 @@ public class RecIconController : UIControllerBase
 		UpdateHeroRecTag(configDataBackFlowRecommendItemInfo, staticActor);
 	}
 
-	public void ShowItemIcon(int _1)
+	public void ShowItemIcon(int p1)
 	{
 		m_iconState.SetToUIStateExtra("Item");
-		m_itemCfg = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		m_itemCfg = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (m_itemCfg == null)
 		{
-			Debug.Log("itemConfig is null: " + _1);
+			Debug.Log("itemConfig is null: " + p1);
 			m_itemQualityImg.sprite = null;
 			m_itemIconImg.sprite = null;
 		}
@@ -109,66 +109,66 @@ public class RecIconController : UIControllerBase
 		CommonItemIconUIController.ShowDefaultItemClickDesc(m_itemCfg.ItemType, m_itemCfg.ID, gameObject);
 	}
 
-	private void UpdateHeroRecTag(ConfigDataBackFlowRecommendItemInfo _1, IStaticActor _1)
+	private void UpdateHeroRecTag(ConfigDataBackFlowRecommendItemInfo p1, IStaticActor p2)
 	{
 		string text = null;
 		string text2 = null;
-		m_iconTagState.SetActiveSafely(_1: false);
-		foreach (BackFlowRecommendTag item in _1.RecommonTag)
+		m_iconTagState.SetActiveSafely(p2: false);
+		foreach (BackFlowRecommendTag item in p1.RecommonTag)
 		{
 			switch (item)
 			{
 			case BackFlowRecommendTag.BackFlowRecommendTag_StargazingStarActive:
-				if (CanStargazingStarActive(_1))
+				if (CanStargazingStarActive(p2))
 				{
 					text = "Gray";
 					text2 = StringTableId.StringTableId_RecommendActorActive.GetString();
 				}
 				break;
 			case BackFlowRecommendTag.BackFlowRecommendTag_StargazingStarEnhance:
-				if (CanStargazingStarEnhance(_1))
+				if (CanStargazingStarEnhance(p2))
 				{
 					text = "Normal";
 					text2 = StringTableId.StringTableId_RecommendActorEnhance.GetString();
 				}
 				break;
 			case BackFlowRecommendTag.BackFlowRecommendTag_InnerForceImprove:
-				if (CanInnerForceImprove(_1))
+				if (CanInnerForceImprove(p2))
 				{
 					text = "Normal";
 					text2 = StringTableId.StringTableId_RecommendActorInnerForce.GetString();
 				}
 				break;
 			case BackFlowRecommendTag.BackFlowRecommendTag_ArcaneSkillUnlock:
-				if (CanArcaneSkillUnlock(_1))
+				if (CanArcaneSkillUnlock(p2))
 				{
 					text = "Gray";
 					text2 = StringTableId.StringTableId_RecommendActorUnlock.GetString();
 				}
 				break;
 			case BackFlowRecommendTag.BackFlowRecommendTag_ArcaneSkillUpgrade:
-				if (CanArcaneSkillUpgrade(_1))
+				if (CanArcaneSkillUpgrade(p2))
 				{
 					text = "Normal";
 					text2 = StringTableId.StringTableId_RecommendActorUpgrade.GetString();
 				}
 				break;
 			case BackFlowRecommendTag.BackFlowRecommendTag_WeaponDivineFirstLevelUp:
-				if (CanWeaponDivineFirstLevelUp(_1))
+				if (CanWeaponDivineFirstLevelUp(p2))
 				{
 					text = "Normal";
 					text2 = StringTableId.StringTableId_RecommendActorWeaponDivine.GetString();
 				}
 				break;
 			case BackFlowRecommendTag.BackFlowRecommendTag_WeaponDivineLevelUp:
-				if (CanWeaponDivineLevelUp(_1))
+				if (CanWeaponDivineLevelUp(p2))
 				{
 					text = "Gray";
 					text2 = StringTableId.StringTableId_RecommendActorUpgrade.GetString();
 				}
 				break;
 			case BackFlowRecommendTag.BackFlowRecommendTag_CommonImprove:
-				if (CanCommonImprove(_1))
+				if (CanCommonImprove(p2))
 				{
 					text = "Normal";
 					text2 = StringTableId.StringTableId_RecommendActorEnhance.GetString();
@@ -177,7 +177,7 @@ public class RecIconController : UIControllerBase
 			}
 			if (text2 != null && text != null)
 			{
-				m_iconTagState.SetActiveSafely(_1: true);
+				m_iconTagState.SetActiveSafely(p2: true);
 				TagString = text2;
 				m_iconTagState.SetToUIStateExtra(text);
 				break;
@@ -185,56 +185,56 @@ public class RecIconController : UIControllerBase
 		}
 	}
 
-	private bool CanWeaponDivineFirstLevelUp(IStaticActor _1)
+	private bool CanWeaponDivineFirstLevelUp(IStaticActor p1)
 	{
-		return _1._0024coC() == 0;
+		return p1._0024ApC() == 0;
 	}
 
-	private bool CanWeaponDivineLevelUp(IStaticActor _1)
+	private bool CanWeaponDivineLevelUp(IStaticActor p1)
 	{
-		if (CanWeaponDivineFirstLevelUp(_1))
+		if (CanWeaponDivineFirstLevelUp(p1))
 		{
 			return false;
 		}
-		if (_1 is StaticActor)
+		if (p1 is StaticActor)
 		{
-			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = ((CommonActorCompDivineWeapon)((StaticActor)_1)._0024gfC())._0024Ov();
-			return _1._0024coC() < configDataDivineWeaponEnhanceUnitInfo.UnitLevelInfos.Count;
+			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = ((CommonActorCompDivineWeapon)((StaticActor)p1)._0024BgC())._0024qv();
+			return p1._0024ApC() < configDataDivineWeaponEnhanceUnitInfo.UnitLevelInfos.Count;
 		}
 		return false;
 	}
 
-	private bool CanInnerForceImprove(IStaticActor _1)
+	private bool CanInnerForceImprove(IStaticActor p1)
 	{
 		return true;
 	}
 
-	private bool CanArcaneSkillUpgrade(IStaticActor _1)
+	private bool CanArcaneSkillUpgrade(IStaticActor p1)
 	{
-		return _1._0024ShC();
+		return p1._0024OiC();
 	}
 
-	private bool CanArcaneSkillUnlock(IStaticActor _1)
+	private bool CanArcaneSkillUnlock(IStaticActor p1)
 	{
-		return !_1._0024ShC();
+		return !p1._0024OiC();
 	}
 
-	private bool CanStargazingStarEnhance(IStaticActor _1)
+	private bool CanStargazingStarEnhance(IStaticActor p1)
 	{
-		return _1._0024GNC() <= m_bigStarTotalLevelLimit;
+		return p1._0024fOC() <= m_bigStarTotalLevelLimit;
 	}
 
-	private bool CanStargazingStarActive(IStaticActor _1)
+	private bool CanStargazingStarActive(IStaticActor p1)
 	{
-		ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(_1._0024MIC());
+		ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(p1._0024IJC());
 		if (configDataCharacterStargazingInfo == null)
 		{
-			Debug.LogError("CharacterStargazingInfo not found:" + _1._0024MIC());
+			Debug.LogError("CharacterStargazingInfo not found:" + p1._0024IJC());
 			return false;
 		}
 		foreach (int item in configDataCharacterStargazingInfo.StarStepKey)
 		{
-			CharacterStargazingStepInfo characterStargazingStepInfo = _1._0024fNC(item);
+			CharacterStargazingStepInfo characterStargazingStepInfo = p1._0024DOC(item);
 			if (characterStargazingStepInfo == null || characterStargazingStepInfo.Level < 0)
 			{
 				return true;
@@ -243,7 +243,7 @@ public class RecIconController : UIControllerBase
 		return false;
 	}
 
-	private bool CanCommonImprove(IStaticActor _1)
+	private bool CanCommonImprove(IStaticActor p1)
 	{
 		return true;
 	}

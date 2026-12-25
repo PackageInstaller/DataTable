@@ -17,11 +17,11 @@ internal class SecurityParser : MiniXmlParser, MiniXmlParser.IXmlHandler
 		stack = new Stack();
 	}
 
-	public void LoadXml(string _1)
+	public void LoadXml(string p1)
 	{
 		root = null;
 		stack.Clear();
-		Parse(new StringReader(_1), this);
+		Parse(new StringReader(p1), this);
 	}
 
 	public SecurityElement ToXml()
@@ -29,21 +29,21 @@ internal class SecurityParser : MiniXmlParser, MiniXmlParser.IXmlHandler
 		return root;
 	}
 
-	public void OnStartParsing(MiniXmlParser _1)
+	public void OnStartParsing(MiniXmlParser p1)
 	{
 	}
 
-	public void OnProcess(string _1, string _1)
+	public void OnProcess(string p1, string p2)
 	{
 	}
 
-	public void OnIgnorableSpaces(string _1)
+	public void OnIgnorableSpaces(string p1)
 	{
 	}
 
-	public void OnStart(string _1, IAttributeList _1)
+	public void OnStart(string p1, IAttributeList p2)
 	{
-		SecurityElement securityElement = new SecurityElement(_1);
+		SecurityElement securityElement = new SecurityElement(p1);
 		if (root == null)
 		{
 			root = securityElement;
@@ -55,26 +55,26 @@ internal class SecurityParser : MiniXmlParser, MiniXmlParser.IXmlHandler
 		}
 		stack.Push(securityElement);
 		current = securityElement;
-		int attrLength = _1.AttrLength;
+		int attrLength = p2.AttrLength;
 		for (int i = 0; i < attrLength; i++)
 		{
-			string name = SecurityElement.Escape(_1.GetAttrName(i));
-			string value = SecurityElement.Escape(_1.GetAttrValue(i));
+			string name = SecurityElement.Escape(p2.GetAttrName(i));
+			string value = SecurityElement.Escape(p2.GetAttrValue(i));
 			current.AddAttribute(name, value);
 		}
 	}
 
-	public void OnEnd(string _1)
+	public void OnEnd(string p1)
 	{
 		current = (SecurityElement)stack.Pop();
 	}
 
-	public void OnChars(string _1)
+	public void OnChars(string p1)
 	{
-		current.Text = _1;
+		current.Text = p1;
 	}
 
-	public void OnEndParsing(MiniXmlParser _1)
+	public void OnEndParsing(MiniXmlParser p1)
 	{
 	}
 }

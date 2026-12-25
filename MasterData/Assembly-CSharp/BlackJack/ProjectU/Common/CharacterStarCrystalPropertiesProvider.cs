@@ -5,20 +5,20 @@ namespace BlackJack.ProjectU.Common;
 
 public class CharacterStarCrystalPropertiesProvider : CommonPropertiesProvider
 {
-	private int _0024GW;
+	private int _0024xW;
 
-	private readonly Dictionary<int, int> _0024hW;
+	private readonly Dictionary<int, int> _0024XW;
 
-	public CharacterStarCrystalPropertiesProvider(int _1, Dictionary<int, int> _1)
+	public CharacterStarCrystalPropertiesProvider(int p1, Dictionary<int, int> p2)
 	{
-		_0024GW = _1;
-		_0024hW = _1;
+		_0024xW = p1;
+		_0024XW = p2;
 	}
 
-	public void _0024cbb()
+	public void _0024hBb()
 	{
-		_0024rbb();
-		foreach (KeyValuePair<int, int> item in _0024hW)
+		_0024wBb();
+		foreach (KeyValuePair<int, int> item in _0024XW)
 		{
 			int key = item.Key;
 			int value = item.Value;
@@ -31,7 +31,7 @@ public class CharacterStarCrystalPropertiesProvider : CommonPropertiesProvider
 			{
 				foreach (CommonPropertyInfo properties in configDataStarCrystalInfo.PropertiesList)
 				{
-					_0024Pbb(new CommonPropertyInfo
+					_0024UBb(new CommonPropertyInfo
 					{
 						Id = properties.Id,
 						Value = properties.Value
@@ -40,23 +40,23 @@ public class CharacterStarCrystalPropertiesProvider : CommonPropertiesProvider
 			}
 			else
 			{
-				DebugUtility._0024rdb("CharacterStarCrystalPropertiesProvider::CalcProperties StarCrystal Error, CharId={0} slotId={1} starCrystalId={2}", _0024GW, key, value);
+				DebugUtility._0024WDb("CharacterStarCrystalPropertiesProvider::CalcProperties StarCrystal Error, CharId={0} slotId={1} starCrystalId={2}", _0024xW, key, value);
 			}
 		}
-		_0024pbb();
+		_0024uBb();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
 	}
 
-	public void _0024Cbb()
+	public void _0024HBb()
 	{
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
-		_0024cbb();
+		_0024hBb();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);

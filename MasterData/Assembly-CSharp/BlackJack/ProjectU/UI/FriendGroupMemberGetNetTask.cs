@@ -7,9 +7,9 @@ public class FriendGroupMemberGetNetTask : NetWorkTaskBase
 {
 	private string m_chatGroupID;
 
-	public FriendGroupMemberGetNetTask(string _1)
+	public FriendGroupMemberGetNetTask(string p1)
 	{
-		m_chatGroupID = _1;
+		m_chatGroupID = p1;
 	}
 
 	protected override void RegisterNetworkEvent()

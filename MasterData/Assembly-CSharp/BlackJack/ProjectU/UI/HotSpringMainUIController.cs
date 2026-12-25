@@ -59,24 +59,24 @@ public class HotSpringMainUIController : UIControllerBase
 
 	protected override void OnBindFiledsCompleted()
 	{
-		m_scoreTipUICtrl.SetActiveSafely(_1: false);
+		m_scoreTipUICtrl.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void UpdateView()
 	{
 		int startLevelId = HotSpringGameUtil.HardestLevelIdCanPlay();
-		int num = ConfigDataLoader.Instance.GetAllConfigDataHotSpringLevelInfo().Values.ToList().FindIndex((ConfigDataHotSpringLevelInfo configDataHotSpringLevelInfo) => configDataHotSpringLevelInfo.ID == startLevelId) + 1;
+		int num = ConfigDataLoader.Instance.GetAllConfigDataHotSpringLevelInfo().Values.ToList().FindIndex((ConfigDataHotSpringLevelInfo p1) => p1.ID == startLevelId) + 1;
 		if (num <= 0)
 		{
 			num = 1;
 		}
-		m_levelUIStateCtrl.SetToUIStateExtra(num.ToString(), true);
+		m_levelUIStateCtrl.SetToUIStateExtra(num.ToString(), p2: true);
 		UpdateLevelName();
 	}
 
@@ -88,13 +88,13 @@ public class HotSpringMainUIController : UIControllerBase
 		{
 			return;
 		}
-		if (!gamePlayer._0024IXd())
+		if (!gamePlayer._0024KYd())
 		{
 			HotSpringGetBroadcastInfoNetwork hotSpringGetBroadcastInfoNetwork = new HotSpringGetBroadcastInfoNetwork();
 			hotSpringGetBroadcastInfoNetwork.Start();
-			hotSpringGetBroadcastInfoNetwork.EventOnStop += (Task task) =>
+			hotSpringGetBroadcastInfoNetwork.EventOnStop += (Task p1) =>
 			{
-				if (task is HotSpringGetBroadcastInfoNetwork { Result: 0 })
+				if (p1 is HotSpringGetBroadcastInfoNetwork { Result: 0 })
 				{
 					InvokeRepeating("ShowBroadcastScore", 0f, 5f);
 				}
@@ -114,18 +114,18 @@ public class HotSpringMainUIController : UIControllerBase
 	private void ShowBroadcastScore()
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		if (!gamePlayer._0024IXd())
+		if (!gamePlayer._0024KYd())
 		{
-			m_scoreTipUICtrl.SetToUIStateExtra("Close", true, false);
+			m_scoreTipUICtrl.SetToUIStateExtra("Close", p2: true, p3: false);
 			return;
 		}
-		HotSpringBroadcastInfo hotSpringBroadcastInfo = gamePlayer._0024jXd();
+		HotSpringBroadcastInfo hotSpringBroadcastInfo = gamePlayer._0024lYd();
 		int score = hotSpringBroadcastInfo.Score;
-		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024tce();
+		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024vde();
 		if (configDataHotSpringGameInfo != null && score >= configDataHotSpringGameInfo.ShowMinScore && score <= configDataHotSpringGameInfo.ShowMaxScore)
 		{
 			m_playerNameText.text = hotSpringBroadcastInfo.Name;
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HotSpringBroadcastTipFormat);
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_HotSpringBroadcastTipFormat);
 			m_playerScoreText.text = string.Format(format, m_level4Text.text, score.ToString());
 			m_scoreTipUICtrl.SetToUIStateExtra("Show");
 		}
@@ -137,7 +137,7 @@ public class HotSpringMainUIController : UIControllerBase
 		List<ConfigDataHotSpringLevelInfo> list = ConfigDataLoader.Instance.GetAllConfigDataHotSpringLevelInfo().Values.ToList();
 		for (int i = 0; i < list.Count; i++)
 		{
-			array[i].text = ConfigDataUtils._0024MGb(list.get_Item(i).NameStrKey);
+			array[i].text = ConfigDataUtils._0024Shb(list.get_Item(i).NameStrKey);
 		}
 	}
 }

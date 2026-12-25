@@ -33,23 +33,23 @@ public class SeasonDataAchievementTagGroupUIController : UIControllerBase
 		m_removeBtn.AddClickListener(OnRemoveBtnClick);
 	}
 
-	public void UpdateInfo(int _1, bool _1)
+	public void UpdateInfo(int p1, bool p2)
 	{
-		TagId = _1;
-		IsSettingMode = _1;
-		if (_1 <= 0)
+		TagId = p1;
+		IsSettingMode = p2;
+		if (p1 <= 0)
 		{
 			m_tagState.SetToUIStateExtra("Empty");
 			return;
 		}
-		ConfigDataPeakArenaAchieveTagInfo configDataPeakArenaAchieveTagInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaAchieveTagInfo(_1);
+		ConfigDataPeakArenaAchieveTagInfo configDataPeakArenaAchieveTagInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaAchieveTagInfo(p1);
 		if (!string.IsNullOrEmpty(configDataPeakArenaAchieveTagInfo.TagImage))
 		{
 			m_tagImg.SetSpriteSafely(AssetUtility.GetSprite(configDataPeakArenaAchieveTagInfo.TagImage));
 		}
 		m_tagText.SetTextSafely(configDataPeakArenaAchieveTagInfo.TagContent);
 		m_tagText.SetOutlinesColor(configDataPeakArenaAchieveTagInfo.OutlineColor);
-		m_tagState.SetToUIStateExtra(_1 ? "Refuse" : "Common");
+		m_tagState.SetToUIStateExtra(p2 ? "Refuse" : "Common");
 	}
 
 	private void OnRemoveBtnClick()

@@ -33,32 +33,32 @@ public struct TeamPlayerContext
 
 	public int nameplateId;
 
-	public void Adapt(ISectionTeam _1, ISectionTeamMember _1)
+	public void Adapt(ISectionTeam p1, ISectionTeamMember p2)
 	{
-		UserSummary sumamry = _1.Summary.Sumamry;
+		UserSummary sumamry = p2.Summary.Sumamry;
 		playerName = sumamry.Name;
-		userId = _1.UserId;
+		userId = p2.UserId;
 		level = sumamry.Level;
 		headIconId = sumamry.HeadIcon;
-		isReady = _1.IsReady;
+		isReady = p2.IsReady;
 		isEmpty = false;
-		isHost = _1.UserId == GameStaticVar.gamePlayer._0024ojD();
+		isHost = p2.UserId == GameStaticVar.gamePlayer._0024qkD();
 		secretBuffId = 0;
 		secretType = SecretsCopyType.SecretsCopyType_None;
 		groupItemInfo = null;
 		isLeader = false;
-		nameplateId = _1.Summary.Sumamry.EquipTitleId;
-		seasonId = sumamry._0024tib();
-		isHeadFrameSet = sumamry._0024Tib(PeakArenaFlag.HeadIcon);
-		if (_1 == null)
+		nameplateId = p2.Summary.Sumamry.EquipTitleId;
+		seasonId = sumamry._0024zIb();
+		isHeadFrameSet = sumamry._0024ZIb(PeakArenaFlag.HeadIcon);
+		if (p1 == null)
 		{
 			return;
 		}
-		isLeader = _1._0024Iid(_1.UserId);
-		secretType = UnchartedUIUtility.AdaptSecretsCopyType(_1.FunctionType);
-		if (_1.Summary.HaveSecretsBuff)
+		isLeader = p1._0024Kjd(p2.UserId);
+		secretType = UnchartedUIUtility.AdaptSecretsCopyType(p1.FunctionType);
+		if (p2.Summary.HaveSecretsBuff)
 		{
-			groupItemInfo = Singleton<UnchartedManager>.Instance.GetGroupItem(_1.FunctionType, _1.SectionId) as UnchartedDailyGroupItemInfo;
+			groupItemInfo = Singleton<UnchartedManager>.Instance.GetGroupItem(p1.FunctionType, p1.SectionId) as UnchartedDailyGroupItemInfo;
 			if (groupItemInfo != null)
 			{
 				secretBuffId = groupItemInfo.raidBuffId;

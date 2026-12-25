@@ -41,18 +41,18 @@ public class TeamSelectLevelGroupTabUIController : UIControllerBase
 		m_toggleGroup.actionOnSelectionChanged = OnSelectionChanged;
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		TeamSelectLevelGroupTabItemUIController teamSelectLevelGroupTabItemUIController = GameObjectUtility.AddControllerToGameObject<TeamSelectLevelGroupTabItemUIController>(_1.obj);
-		_1.AddComponent(teamSelectLevelGroupTabItemUIController);
+		TeamSelectLevelGroupTabItemUIController p2 = GameObjectUtility.AddControllerToGameObject<TeamSelectLevelGroupTabItemUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
-	private void OnSelectionChanged(int _1)
+	private void OnSelectionChanged(int p1)
 	{
 		m_selectedGroupInfo = null;
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			m_selectedGroupInfo = m_groupInfoList.GetValueSafely(_1 - 1);
+			m_selectedGroupInfo = m_groupInfoList.GetValueSafely(p1 - 1);
 		}
 		if (actionOnSelectGroup != null)
 		{
@@ -60,13 +60,13 @@ public class TeamSelectLevelGroupTabUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(UnchartedGroupInfo _1)
+	public void UpdateView(UnchartedGroupInfo p1)
 	{
 		CollectGroupInfo();
 		m_itemPool.ReleaseAll();
 		m_groupCtrlList.Clear();
 		TeamSelectLevelGroupTabItemUIController teamSelectLevelGroupTabItemUIController = m_itemPool.FetchComponent<TeamSelectLevelGroupTabItemUIController>();
-		teamSelectLevelGroupTabItemUIController.UpdateView(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_All));
+		teamSelectLevelGroupTabItemUIController.UpdateView(ConfigDataUtils._0024thb(StringTableId.StringTableId_Character_All));
 		m_groupCtrlList.Add(teamSelectLevelGroupTabItemUIController);
 		for (int i = 0; i < m_groupInfoList.Count; i++)
 		{
@@ -77,20 +77,20 @@ public class TeamSelectLevelGroupTabUIController : UIControllerBase
 			m_groupCtrlList.Add(teamSelectLevelGroupTabItemUIController);
 		}
 		m_toggleGroup.UpdateToggleList(m_groupCtrlList);
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_toggleGroup.Select(1 + m_groupInfoList.IndexOf(_1), _1: true);
+			m_toggleGroup.Select(1 + m_groupInfoList.IndexOf(p1), p2: true);
 		}
 		else
 		{
-			m_toggleGroup.Select(0, _1: true);
+			m_toggleGroup.Select(0, p2: true);
 		}
 	}
 
 	public void FocusSelected()
 	{
-		int num = ((m_selectedGroupInfo != null) ? (1 + m_groupInfoList.IndexOf(m_selectedGroupInfo)) : 0);
-		UIUtility.SetNormalizeOfScrollIndex(m_scrollRect, num, 1 + m_groupInfoList.Count);
+		int p = ((m_selectedGroupInfo != null) ? (1 + m_groupInfoList.IndexOf(m_selectedGroupInfo)) : 0);
+		UIUtility.SetNormalizeOfScrollIndex(m_scrollRect, p, 1 + m_groupInfoList.Count);
 	}
 
 	private void CollectGroupInfo()

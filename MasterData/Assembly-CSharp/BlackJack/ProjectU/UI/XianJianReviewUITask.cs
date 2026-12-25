@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class XianJianReviewUITask(string _1) : UITask(typeof(XianJianReviewUITask).Name)
+public sealed class XianJianReviewUITask(string p1) : UITask(typeof(XianJianReviewUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -36,8 +36,8 @@ public sealed class XianJianReviewUITask(string _1) : UITask(typeof(XianJianRevi
 
 	public static XianJianReviewUITask StartUITask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(XianJianReviewUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is XianJianReviewUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(XianJianReviewUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is XianJianReviewUITask result))
 		{
 			Debug.LogError("start XianJianReviewUITask error! ");
 			return null;
@@ -45,9 +45,9 @@ public sealed class XianJianReviewUITask(string _1) : UITask(typeof(XianJianRevi
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -60,9 +60,9 @@ public sealed class XianJianReviewUITask(string _1) : UITask(typeof(XianJianRevi
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -120,7 +120,7 @@ public sealed class XianJianReviewUITask(string _1) : UITask(typeof(XianJianRevi
 	{
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		m_mainCtrl.CleanCache();
 		Pause();

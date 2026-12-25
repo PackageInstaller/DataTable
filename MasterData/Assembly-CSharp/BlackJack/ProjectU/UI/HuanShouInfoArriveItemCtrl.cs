@@ -9,8 +9,8 @@ public class HuanShouInfoArriveItemCtrl : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_text;
 
-	public void ShowItem(string _1)
+	public void ShowItem(string p1)
 	{
-		m_text.text = _1;
+		m_text.text = p1;
 	}
 }

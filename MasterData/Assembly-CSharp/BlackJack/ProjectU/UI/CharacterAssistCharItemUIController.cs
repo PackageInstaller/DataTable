@@ -35,18 +35,18 @@ public class CharacterAssistCharItemUIController : UIControllerBase
 
 	public event Action<CharacterAssistCharItemUIController> EventOnItemClick;
 
-	public void ShowItem(ConfigDataBattleAssistInfo _1, bool _1)
+	public void ShowItem(ConfigDataBattleAssistInfo p1, bool p2)
 	{
-		ConfAssist = _1;
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.EyeCharacter);
+		ConfAssist = p1;
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.EyeCharacter);
 		ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
 		UIUtility.SetSmallHeadIcon(m_image, m_charBg, configDataCharacterInfo.ID);
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Gray");
+		m_stateCtrl.SetToUIStateExtra(p2 ? "Normal" : "Gray");
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectedImage.SetActiveSafely(_1);
+		m_selectedImage.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()

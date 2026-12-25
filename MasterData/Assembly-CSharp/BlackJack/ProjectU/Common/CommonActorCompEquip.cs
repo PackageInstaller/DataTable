@@ -6,127 +6,127 @@ namespace BlackJack.ProjectU.Common;
 
 public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, ICommonActorComp, ICommonActorEquip, IBufProvider
 {
-	private ActorCompEquipPropertiesProvider _0024zj;
+	private ActorCompEquipPropertiesProvider _0024Zj;
 
-	private ICommonActorEquipDataContainer _0024Zj;
+	private ICommonActorEquipDataContainer _0024aJ;
 
-	private Action _0024aJ;
+	private Action _0024AJ;
 
-	private Action<CharacterEquipType, int> _0024AJ;
+	private Action<CharacterEquipType, int> _0024bJ;
 
-	private Action<CharacterEquipType> _0024bJ;
+	private Action<CharacterEquipType> _0024BJ;
 
-	private ICommonActorCompBasic _0024BJ;
+	private ICommonActorCompBasic _0024cJ;
 
-	public CommonActorCompEquip(ICommonActorCompOwner _1, ICommonActorEquipDataContainer _1)
-		: base(_1)
+	public CommonActorCompEquip(ICommonActorCompOwner p1, ICommonActorEquipDataContainer p2)
+		: base(p1)
 	{
-		_0024Zj = _1;
+		_0024aJ = p2;
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		int num = m_owner._0024SGd()._0024MIC();
-		List<CharacterEquipInstanceInfo> list = _0024Zj._0024HRC();
-		_0024zj = new ActorCompEquipPropertiesProvider(m_owner, num, list);
-		_0024BJ = m_owner._0024SGd();
+		int p = m_owner._0024UHd()._0024IJC();
+		List<CharacterEquipInstanceInfo> p2 = _0024aJ._0024gSC();
+		_0024Zj = new ActorCompEquipPropertiesProvider(m_owner, p, p2);
+		_0024cJ = m_owner._0024UHd();
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		m_owner._0024rGd()._0024CNC(this);
-		m_owner._0024QGd()._0024VoC(_0024zj);
-		m_owner._0024hfC()._0024VoC(_0024zj);
+		m_owner._0024tHd()._0024bOC(this);
+		m_owner._0024SHd()._0024upC(_0024Zj);
+		m_owner._0024CgC()._0024upC(_0024Zj);
 		return true;
 	}
 
-	public IEnumerable<CharacterEquipInstanceInfo> _0024PnC()
+	public IEnumerable<CharacterEquipInstanceInfo> _0024ooC()
 	{
-		return _0024Zj._0024HRC();
+		return _0024aJ._0024gSC();
 	}
 
-	public void _0024qnC(CharacterEquipType _1)
+	public void _0024OoC(CharacterEquipType p1)
 	{
-		_0024Zj._0024ERC(_1);
-		int num = _0024Zj._0024fRC(_1);
-		_0024zj._0024RV(_1, num);
-		if (_0024aJ != null)
-		{
-			_0024aJ();
-		}
-	}
-
-	public void _0024QnC(CharacterEquipType _1, InstanceBagItem _1)
-	{
-		_0024Zj._0024IRC(_1, _1);
-	}
-
-	public void _0024rnC(CharacterEquipType _1)
-	{
-		_0024Zj._0024jRC(_1);
-	}
-
-	public bool _0024RnC(InstanceBagItem _1, out int _1)
-	{
-		if (_1 == null)
-		{
-			_1 = 3101;
-			return false;
-		}
-		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1.m_itemId);
-		if (configDataEnchantmentScrollInfo == null)
-		{
-			_1 = 3101;
-			return false;
-		}
-		CareerType item = _0024BJ._0024eFC();
-		if (!configDataEnchantmentScrollInfo.Careers.Contains(item))
-		{
-			_1 = 3222;
-			return false;
-		}
-		_1 = 0;
-		return true;
-	}
-
-	public void _0024snC(CharacterEquipType _1, int _1)
-	{
+		_0024aJ._0024dSC(p1);
+		int p2 = _0024aJ._0024DSC(p1);
+		_0024Zj._0024tV(p1, p2);
 		if (_0024AJ != null)
 		{
-			_0024AJ(_1, _1);
+			_0024AJ();
 		}
 	}
 
-	public void _0024tnC(CharacterEquipType _1)
+	public void _0024poC(CharacterEquipType p1, InstanceBagItem p2)
+	{
+		_0024aJ._0024hSC(p1, p2);
+	}
+
+	public void _0024PoC(CharacterEquipType p1)
+	{
+		_0024aJ._0024HSC(p1);
+	}
+
+	public bool _0024qoC(InstanceBagItem p1, out int p2)
+	{
+		if (p1 == null)
+		{
+			p2 = 3101;
+			return false;
+		}
+		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(p1.m_itemId);
+		if (configDataEnchantmentScrollInfo == null)
+		{
+			p2 = 3101;
+			return false;
+		}
+		CareerType item = _0024cJ._0024ZgC();
+		if (!configDataEnchantmentScrollInfo.Careers.Contains(item))
+		{
+			p2 = 3222;
+			return false;
+		}
+		p2 = 0;
+		return true;
+	}
+
+	public void _0024QoC(CharacterEquipType p1, int p2)
 	{
 		if (_0024bJ != null)
 		{
-			_0024bJ(_1);
+			_0024bJ(p1, p2);
 		}
 	}
 
-	public bool _0024SnC(CharacterEquipType _1, InstanceBagItem _1)
+	public void _0024RoC(CharacterEquipType p1)
 	{
-		return _0024Zj._0024JRC(_1, _1);
+		if (_0024BJ != null)
+		{
+			_0024BJ(p1);
+		}
 	}
 
-	public int _0024TnC()
+	public bool _0024roC(CharacterEquipType p1, InstanceBagItem p2)
+	{
+		return _0024aJ._0024iSC(p1, p2);
+	}
+
+	public int _0024soC()
 	{
 		int num = 0;
-		foreach (ConfigDataCharacterEquipSuitInfo item in _0024zj._0024sV())
+		foreach (ConfigDataCharacterEquipSuitInfo item in _0024Zj._0024TV())
 		{
 			num += item.BattlePower;
 		}
-		foreach (CharacterEquipInstanceInfo item2 in _0024Zj._0024HRC())
+		foreach (CharacterEquipInstanceInfo item2 in _0024aJ._0024gSC())
 		{
 			if (item2 != null && item2.m_scrollInfo != null)
 			{
@@ -140,46 +140,46 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 		return num;
 	}
 
-	public Dictionary<CharacterEquipType, InstanceBagItem> _0024unC()
+	public Dictionary<CharacterEquipType, InstanceBagItem> _0024SoC()
 	{
-		return _0024Zj._0024iRC();
+		return _0024aJ._0024GSC();
 	}
 
-	public InstanceBagItem _0024UnC(CharacterEquipType _1)
+	public InstanceBagItem _0024toC(CharacterEquipType p1)
 	{
-		return _0024Zj._0024gRC(_1);
+		return _0024aJ._0024ESC(p1);
 	}
 
-	public void _0024vnC(CharacterEquipType _1, InstanceBagItem _1)
+	public void _0024ToC(CharacterEquipType p1, InstanceBagItem p2)
 	{
-		_0024Zj._0024GRC(_1, _1);
+		_0024aJ._0024fSC(p1, p2);
 	}
 
-	public void _0024VnC(Action _1)
+	public void _0024uoC(Action p1)
 	{
-		_0024aJ = (Action)Delegate.Combine(_0024aJ, _1);
+		_0024AJ = (Action)Delegate.Combine(_0024AJ, p1);
 	}
 
-	public void _0024wnC(Action<CharacterEquipType, int> _1)
+	public void _0024UoC(Action<CharacterEquipType, int> p1)
 	{
-		_0024AJ = (Action<CharacterEquipType, int>)Delegate.Combine(_0024AJ, _1);
+		_0024bJ = (Action<CharacterEquipType, int>)Delegate.Combine(_0024bJ, p1);
 	}
 
-	public void _0024WnC(Action<CharacterEquipType> _1)
+	public void _0024voC(Action<CharacterEquipType> p1)
 	{
-		_0024bJ = (Action<CharacterEquipType>)Delegate.Combine(_0024bJ, _1);
+		_0024BJ = (Action<CharacterEquipType>)Delegate.Combine(_0024BJ, p1);
 	}
 
-	public BufSrcType _0024KnC()
+	public BufSrcType _0024joC()
 	{
 		return BufSrcType.Equip;
 	}
 
-	public IEnumerable<int> _0024lnC()
+	public IEnumerable<int> _0024JoC()
 	{
 		List<int> list = new List<int>();
-		list.AddRange(_0024zj._0024tV());
-		foreach (CharacterEquipInstanceInfo item in _0024Zj._0024HRC())
+		list.AddRange(_0024Zj._0024UV());
+		foreach (CharacterEquipInstanceInfo item in _0024aJ._0024gSC())
 		{
 			if (item.m_scrollInfo != null)
 			{
@@ -190,7 +190,7 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 				}
 			}
 		}
-		List<int> list2 = _0024Dv();
+		List<int> list2 = _0024fv();
 		if (list2.Count > 0)
 		{
 			list.AddRange(list2);
@@ -198,16 +198,16 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 		return list;
 	}
 
-	public int _0024pnC(CharacterEquipType _1)
+	public int _0024NoC(CharacterEquipType p1)
 	{
-		return _0024Zj._0024fRC(_1);
+		return _0024aJ._0024DSC(p1);
 	}
 
-	private List<int> _0024Dv()
+	private List<int> _0024fv()
 	{
 		List<int> list = new List<int>();
 		List<int> list2 = new List<int>();
-		foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item in _0024Zj._0024iRC())
+		foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item in _0024aJ._0024GSC())
 		{
 			if (item.Value != null)
 			{
@@ -215,7 +215,7 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 			}
 		}
 		List<int> list3 = new List<int>();
-		foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item2 in _0024Zj._0024iRC())
+		foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item2 in _0024aJ._0024GSC())
 		{
 			InstanceBagItem value = item2.Value;
 			if (value == null)
@@ -227,10 +227,10 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 			{
 				continue;
 			}
-			bool  = false;
-			if (configDataJewelrySuitInfo.CheckSuitActive(list2, out ))
+			bool p = false;
+			if (configDataJewelrySuitInfo.CheckSuitActive(list2, out p))
 			{
-				if ()
+				if (p)
 				{
 					list.AddRange(configDataJewelrySuitInfo.EffectBuffId2);
 				}
@@ -244,9 +244,9 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 		return list;
 	}
 
-	public override void _0024LnC()
+	public override void _0024koC()
 	{
-		base._0024LnC();
-		_0024zj._0024LnC();
+		base._0024koC();
+		_0024Zj._0024koC();
 	}
 }

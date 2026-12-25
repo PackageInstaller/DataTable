@@ -26,20 +26,20 @@ public class SixXuanXuLevelDetailRewardItemUIController : UIControllerBase
 		m_itemIconCtrl.RegisterDefaultItemClick();
 	}
 
-	public void UpdateView(BagItem _1, string _1, bool _1)
+	public void UpdateView(BagItem p1, string p2, bool p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
-		m_titleObj.SetActiveSafely(!string.IsNullOrEmpty(_1));
-		m_itemIconCtrl.SetItemInfo(_1);
-		if (_1)
+		gameObject.SetActiveSafely(p2: true);
+		m_titleObj.SetActiveSafely(!string.IsNullOrEmpty(p2));
+		m_itemIconCtrl.SetItemInfo(p1);
+		if (p3)
 		{
 			m_itemIconCtrl.ShowCompleteState();
 		}
-		m_titleText.SetTextSafely(_1);
+		m_titleText.SetTextSafely(p2);
 	}
 }

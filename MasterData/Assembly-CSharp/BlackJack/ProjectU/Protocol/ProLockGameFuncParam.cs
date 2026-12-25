@@ -54,12 +54,12 @@ public sealed class ProLockGameFuncParam : IMessage<ProLockGameFuncParam>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProLockGameFuncParam(ProLockGameFuncParam _1)
+	public ProLockGameFuncParam(ProLockGameFuncParam p1)
 		: this()
 	{
-		P1_ = _1.P1_;
-		P2_ = _1.P2_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		P1_ = p1.P1_;
+		P2_ = p1.P2_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProLockGameFuncParam : IMessage<ProLockGameFuncParam>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProLockGameFuncParam);
+		return Equals(p1 as ProLockGameFuncParam);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProLockGameFuncParam _1)
+	public bool Equals(ProLockGameFuncParam p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (!P2_.Equals(_1.P2_))
+		if (!P2_.Equals(p1.P2_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProLockGameFuncParam : IMessage<ProLockGameFuncParam>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(P1);
 		}
-		P2_.WriteTo(_1, _repeated_P2_codec);
+		P2_.WriteTo(p1, _repeated_P2_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProLockGameFuncParam : IMessage<ProLockGameFuncParam>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProLockGameFuncParam _1)
+	public void MergeFrom(ProLockGameFuncParam p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.P1 != 0)
+			if (p1.P1 != 0)
 			{
-				P1 = _1.P1;
+				P1 = p1.P1;
 			}
-			P2_.Add(_1.P2_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			P2_.Add(p1.P2_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 18u:
-				P2_.AddEntriesFrom(_1, _repeated_P2_codec);
+				P2_.AddEntriesFrom(p1, _repeated_P2_codec);
 				break;
 			}
 		}

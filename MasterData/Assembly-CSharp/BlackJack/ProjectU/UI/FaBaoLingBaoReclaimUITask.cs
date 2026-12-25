@@ -43,12 +43,12 @@ public class FaBaoLingBaoReclaimUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FaBaoLingBaoReclaimUITask StartTask(List<BagItem> _1, List<BagItem> _1, Action _1 = null)
+	public static FaBaoLingBaoReclaimUITask StartTask(List<BagItem> p1, List<BagItem> p2, Action p3 = null)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, typeof(FaBaoLingBaoReclaimUITask).Name);
-		uIIntentReturnable.SetParam("FromItems", _1);
-		uIIntentReturnable.SetParam("ToItems", _1);
-		FaBaoLingBaoReclaimUITask faBaoLingBaoReclaimUITask = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as FaBaoLingBaoReclaimUITask;
+		uIIntentReturnable.SetParam("FromItems", p1);
+		uIIntentReturnable.SetParam("ToItems", p2);
+		FaBaoLingBaoReclaimUITask faBaoLingBaoReclaimUITask = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) as FaBaoLingBaoReclaimUITask;
 		if (faBaoLingBaoReclaimUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(FaBaoLingBaoReclaimUITask).Name);
@@ -56,34 +56,34 @@ public class FaBaoLingBaoReclaimUITask : UITask
 		return faBaoLingBaoReclaimUITask;
 	}
 
-	public FaBaoLingBaoReclaimUITask(string _1)
-		: base(_1)
+	public FaBaoLingBaoReclaimUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_changeFromItems = uIIntentCustom.GetClassParam<List<BagItem>>("FromItems");
 			m_changeToItems = uIIntentCustom.GetClassParam<List<BagItem>>("ToItems");
@@ -160,14 +160,14 @@ public class FaBaoLingBaoReclaimUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
 		}
 		m_mainCtrl.RefreshView(m_changeFromItems);
 	}
 
-	private void OnConfirmBtnClick(UIControllerBase _1)
+	private void OnConfirmBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

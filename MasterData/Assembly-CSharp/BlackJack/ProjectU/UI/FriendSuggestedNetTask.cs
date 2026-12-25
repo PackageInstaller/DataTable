@@ -29,9 +29,9 @@ public class FriendSuggestedNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendSuggestedUserReq();
 	}
 
-	protected void OnFriendSuggestedAck(int _1)
+	protected void OnFriendSuggestedAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

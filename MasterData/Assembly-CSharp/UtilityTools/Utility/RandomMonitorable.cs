@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 namespace UtilityTools.Utility;
 
-public sealed class RandomMonitorable(int _1) : Random(_1)
+public sealed class RandomMonitorable(int p1) : Random(p1)
 {
 	private sealed class RandomMonitor : IRandomMonitor, IDisposable
 	{
@@ -11,9 +11,9 @@ public sealed class RandomMonitorable(int _1) : Random(_1)
 
 		private Action<RandomMonitor> EventOnMonitorDestroy;
 
-		public RandomMonitor(Action<RandomMonitor> _1)
+		public RandomMonitor(Action<RandomMonitor> p1)
 		{
-			EventOnMonitorDestroy = _1;
+			EventOnMonitorDestroy = p1;
 		}
 
 		public void SetTrigger()
@@ -49,22 +49,22 @@ public sealed class RandomMonitorable(int _1) : Random(_1)
 		return base.Next();
 	}
 
-	public override int Next(int _1, int _1)
+	public override int Next(int p1, int p2)
 	{
-		if (_1 != _1 && _1 != _1 - 1)
+		if (p1 != p2 && p1 != p2 - 1)
 		{
 			SetMonitorsTrigger();
 		}
-		return base.Next(_1, _1);
+		return base.Next(p1, p2);
 	}
 
-	public override int Next(int _1)
+	public override int Next(int p1)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
 			SetMonitorsTrigger();
 		}
-		return base.Next(_1);
+		return base.Next(p1);
 	}
 
 	public override double NextDouble()
@@ -73,10 +73,10 @@ public sealed class RandomMonitorable(int _1) : Random(_1)
 		return base.NextDouble();
 	}
 
-	public override void NextBytes(byte[] _1)
+	public override void NextBytes(byte[] p1)
 	{
 		SetMonitorsTrigger();
-		base.NextBytes(_1);
+		base.NextBytes(p1);
 	}
 
 	public IRandomMonitor NewMonitor()
@@ -86,9 +86,9 @@ public sealed class RandomMonitorable(int _1) : Random(_1)
 		return randomMonitor;
 	}
 
-	private void OnMonitorDestroy(RandomMonitor _1)
+	private void OnMonitorDestroy(RandomMonitor p1)
 	{
-		m_monitors.Remove(_1);
+		m_monitors.Remove(p1);
 	}
 
 	private void SetMonitorsTrigger()

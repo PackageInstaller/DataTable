@@ -26,36 +26,36 @@ public class BFPanelMissionThreeUIController : BFPanelBaseUIController
 		m_group3.gameObject.AddComponent<BFPanelMissionThreeItemController>();
 	}
 
-	public override void UpdateInfo(ConfigDataBackFlowActivity _1)
+	public override void UpdateInfo(ConfigDataBackFlowActivity p1)
 	{
-		base.UpdateInfo(_1);
-		if (_1 != null)
+		base.UpdateInfo(p1);
+		if (p1 != null)
 		{
 			m_timeTxt.text = OperateBackFlowUtil.GetTimeStr();
-			int num = Mathf.Min(_1.OperationalActivityParms.Count, 3);
+			int num = Mathf.Min(p1.OperationalActivityParms.Count, 3);
 			m_group1.SetActiveSafely(num > 0);
 			m_group1.SetActiveSafely(num > 1);
 			m_group1.SetActiveSafely(num > 2);
 			if (num > 0)
 			{
-				m_group1.GetComponent<BFPanelMissionThreeItemController>().UpdateInfo(_1.OperationalActivityParms.get_Item(0).P1, OnMissionBtnClick);
+				m_group1.GetComponent<BFPanelMissionThreeItemController>().UpdateInfo(p1.OperationalActivityParms.get_Item(0).P1, OnMissionBtnClick);
 			}
 			if (num > 1)
 			{
-				m_group2.GetComponent<BFPanelMissionThreeItemController>().UpdateInfo(_1.OperationalActivityParms.get_Item(1).P1, OnMissionBtnClick);
+				m_group2.GetComponent<BFPanelMissionThreeItemController>().UpdateInfo(p1.OperationalActivityParms.get_Item(1).P1, OnMissionBtnClick);
 			}
 			if (num > 2)
 			{
-				m_group3.GetComponent<BFPanelMissionThreeItemController>().UpdateInfo(_1.OperationalActivityParms.get_Item(2).P1, OnMissionBtnClick);
+				m_group3.GetComponent<BFPanelMissionThreeItemController>().UpdateInfo(p1.OperationalActivityParms.get_Item(2).P1, OnMissionBtnClick);
 			}
 		}
 	}
 
-	private void OnMissionBtnClick(int _1)
+	private void OnMissionBtnClick(int p1)
 	{
 		if (m_onTaskMissionClick != null)
 		{
-			m_onTaskMissionClick(ActivityInfo, _1);
+			m_onTaskMissionClick(ActivityInfo, p1);
 		}
 	}
 }

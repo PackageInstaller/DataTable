@@ -15,10 +15,10 @@ public class WordsAuspiciousGiveWordNetTask : NetWorkTaskBase
 
 	public List<BagItem> m_rewardItems = new List<BagItem>();
 
-	public WordsAuspiciousGiveWordNetTask(string _1, int _1)
+	public WordsAuspiciousGiveWordNetTask(string p1, int p2)
 	{
-		m_friendUserId = _1;
-		m_wordId = _1;
+		m_friendUserId = p1;
+		m_wordId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,13 +36,13 @@ public class WordsAuspiciousGiveWordNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnWordsAuspiciousGiveWordAck(int _1, string _1, int _1, int _1, List<BagItem> _1)
+	protected void OnWordsAuspiciousGiveWordAck(int p1, string p2, int p3, int p4, List<BagItem> p5)
 	{
-		Result = _1;
-		m_friendUserId = _1;
-		m_wordId = _1;
-		m_gainId = _1;
-		m_rewardItems = _1;
+		Result = p1;
+		m_friendUserId = p2;
+		m_wordId = p3;
+		m_gainId = p4;
+		m_rewardItems = p5;
 		OnTransactionComplete();
 	}
 

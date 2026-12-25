@@ -60,38 +60,38 @@ public class XuanYuanEventTreasureStoreUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_itemPool = new GameObjectPool<XuanYuanEventTreasureStoreItemUIController>();
 		m_itemPool.Setup(m_item, m_itemParent);
-		m_item.SetActiveSafely(_1: false);
+		m_item.SetActiveSafely(p2: false);
 		if (m_scrollRect != null)
 		{
-			m_scrollRect.onValueChanged.AddListener(delegate
+			m_scrollRect.onValueChanged.AddListener((Vector2 p1) =>
 			{
-				EnableWheel(_1: true, m_scrollRect.velocity.y);
+				EnableWheel(p1: true, m_scrollRect.velocity.y);
 				m_fgrigTimeScroll = 0.2f;
 			});
 		}
-		EnableWheel(false);
+		EnableWheel(p1: false);
 		UIUtility.SetItemIcon(m_currency14Icon, 14, ItemType.ItemType_Currency);
 		m_currency14TipBtn.OnClick.AddListener(OnCurrencyTipBtnClick);
 	}
 
-	public void UpdateItems(int _1, int _1, List<int> _1)
+	public void UpdateItems(int p1, int p2, List<int> p3)
 	{
-		m_towerId = _1;
-		m_eventId = _1;
+		m_towerId = p1;
+		m_eventId = p2;
 		m_itemPool.Deactive();
 		m_itemParent.GetComponent<RectTransform>().anchoredPosition = Vector2.zero;
-		int num = _1?.Count ?? 0;
-		bool _2 = false;
+		int num = p3?.Count ?? 0;
+		bool p4 = false;
 		for (int i = 0; i < num; i++)
 		{
-			XuanYuanEventTreasureStoreItemUIController xuanYuanEventTreasureStoreItemUIController = m_itemPool.Allocate(out _2);
-			if (_2)
+			XuanYuanEventTreasureStoreItemUIController xuanYuanEventTreasureStoreItemUIController = m_itemPool.Allocate(out p4);
+			if (p4)
 			{
 				xuanYuanEventTreasureStoreItemUIController.SetButtonClickListener("m_itemBtn", OnItemClick);
 			}
-			xuanYuanEventTreasureStoreItemUIController.UpdateItem(_1, _1, _1.get_Item(i));
+			xuanYuanEventTreasureStoreItemUIController.UpdateItem(p1, p2, p3.get_Item(i));
 		}
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(m_towerId) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024GpD(m_towerId) : null);
 		if (climbTowerGame != null)
 		{
 			m_currency14Value.text = climbTowerGame.GetGameCurrencyCount(CurrencyType.CurrencyType_ClimbTowerCoin).ToString();
@@ -100,22 +100,22 @@ public class XuanYuanEventTreasureStoreUIController : UIControllerBase
 
 	public UIProcess CreateUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
-		XuanYuanEventTreasureStoreItemUIController xuanYuanEventTreasureStoreItemUIController = _1 as XuanYuanEventTreasureStoreItemUIController;
+		XuanYuanEventTreasureStoreItemUIController xuanYuanEventTreasureStoreItemUIController = p1 as XuanYuanEventTreasureStoreItemUIController;
 		if (!XuanYuanSwordTowerEvents.IsTreasureSeldout(xuanYuanEventTreasureStoreItemUIController.m_towerId, xuanYuanEventTreasureStoreItemUIController.m_eventId, xuanYuanEventTreasureStoreItemUIController.m_treasureId))
 		{
 			GetExchangeCtroller().Show(m_towerId, m_eventId, xuanYuanEventTreasureStoreItemUIController.m_treasureId);
 		}
 	}
 
-	private void OnItemBuyClick(UIControllerBase _1)
+	private void OnItemBuyClick(UIControllerBase p1)
 	{
-		XuanYuanEventTreasureExchangeUICtroller xuanYuanEventTreasureExchangeUICtroller = _1 as XuanYuanEventTreasureExchangeUICtroller;
+		XuanYuanEventTreasureExchangeUICtroller xuanYuanEventTreasureExchangeUICtroller = p1 as XuanYuanEventTreasureExchangeUICtroller;
 		xuanYuanEventTreasureExchangeUICtroller.m_stateCtrl.SetToUIStateExtra("Close");
 		if (EventOnBuyTreasure != null)
 		{
@@ -128,9 +128,9 @@ public class XuanYuanEventTreasureStoreUIController : UIControllerBase
 		CommonItemIconUIController.ShowDefaultItemClickDesc(ItemType.ItemType_Currency, 14, m_currency14TipBtn.gameObject);
 	}
 
-	private void OnItemBuyCloseBtnClick(UIControllerBase _1)
+	private void OnItemBuyCloseBtnClick(UIControllerBase p1)
 	{
-		(_1 as XuanYuanEventTreasureExchangeUICtroller).m_stateCtrl.SetToUIStateExtra("Close");
+		(p1 as XuanYuanEventTreasureExchangeUICtroller).m_stateCtrl.SetToUIStateExtra("Close");
 	}
 
 	private XuanYuanEventTreasureExchangeUICtroller GetExchangeCtroller()
@@ -158,18 +158,18 @@ public class XuanYuanEventTreasureStoreUIController : UIControllerBase
 			m_fgrigTimeScroll -= Time.deltaTime;
 			if (m_fgrigTimeScroll < 0f)
 			{
-				EnableWheel(false);
+				EnableWheel(p1: false);
 			}
 		}
 	}
 
-	private void EnableWheel(bool _1, float _1 = 0f)
+	private void EnableWheel(bool p1, float p2 = 0f)
 	{
 		if (m_tweenAnimator == null)
 		{
 			return;
 		}
-		if (!_1)
+		if (!p1)
 		{
 			m_tweenAnimator.StopPlayback();
 			m_tweenAnimator.enabled = false;
@@ -180,7 +180,7 @@ public class XuanYuanEventTreasureStoreUIController : UIControllerBase
 		}
 		m_tweenAnimator.enabled = true;
 		m_tweenAnimator.StartPlayback();
-		float num = Mathf.Clamp(_1 / 800f, -3f, 3f);
+		float num = Mathf.Clamp(p2 / 800f, -3f, 3f);
 		m_tweenAnimator.speed = num;
 		if ((double)Mathf.Abs(num) < 0.1)
 		{

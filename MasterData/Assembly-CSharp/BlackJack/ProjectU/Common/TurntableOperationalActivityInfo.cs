@@ -8,19 +8,19 @@ public class TurntableOperationalActivityInfo : OperationalActivityInfoBase
 	public List<int> RewardIds = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024alA;
+	private int _0024tlA;
 
 	public int AccLotteryTimes
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024alA;
+			return _0024tlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024alA = value;
+			_0024tlA = value;
 		}
 	}
 }

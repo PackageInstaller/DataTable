@@ -43,25 +43,25 @@ public class FillColorShareItemUI : UIControllerBase
 		m_btn = GetComponent<ButtonEx>();
 	}
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
-		m_bigMuralIndex = _1;
+		m_bigMuralIndex = p1;
 		List<int> muralInfoIdsByActivity = DunHuangHelper.GetMuralInfoIdsByActivity(DunHuangHelper.GetDunHuangActivityId());
-		m_bigMuralId = muralInfoIdsByActivity.get_Item(_1 - 1);
+		m_bigMuralId = muralInfoIdsByActivity.get_Item(p1 - 1);
 		SetShareState();
 		switch (m_shareState)
 		{
 		case ShareState.Locked:
-			m_mainUIState.SetToUIStateExtra("Unknown", true);
+			m_mainUIState.SetToUIStateExtra("Unknown", p2: true);
 			m_text.text = StringTableId.StringTableId_DunHuangShareStr1.GetString();
 			break;
 		case ShareState.NoFillColor:
-			m_mainUIState.SetToUIStateExtra("Unknown", true);
+			m_mainUIState.SetToUIStateExtra("Unknown", p2: true);
 			m_text.text = StringTableId.StringTableId_DunHuangShareStr2.GetString();
 			break;
 		case ShareState.CanShare:
-			GetBGUI().ShowBigMural(m_bigMuralId, _1: true);
-			m_mainUIState.SetToUIStateExtra("Normal", true);
+			GetBGUI().ShowBigMural(m_bigMuralId, p2: true);
+			m_mainUIState.SetToUIStateExtra("Normal", p2: true);
 			break;
 		}
 	}
@@ -88,8 +88,8 @@ public class FillColorShareItemUI : UIControllerBase
 		{
 			return m_bguiController;
 		}
-		GameObject gameObject = Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/DunHuangPrefab_ABS/DunHuangBGUIPrefab.prefab"), m_sharePictureDummy);
-		m_bguiController = GameObjectUtility.AddControllerToGameObject<FillColorBGUIController>(gameObject);
+		GameObject p = Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/DunHuangPrefab_ABS/DunHuangBGUIPrefab.prefab"), m_sharePictureDummy);
+		m_bguiController = GameObjectUtility.AddControllerToGameObject<FillColorBGUIController>(p);
 		m_bguiController.Init(FillColorWallPaintingUIController.MuralMode.Share);
 		return m_bguiController;
 	}

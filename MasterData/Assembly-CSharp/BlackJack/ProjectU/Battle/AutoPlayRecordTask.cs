@@ -11,21 +11,21 @@ public class AutoPlayRecordTask : Task
 
 	private bool m_skipPerform;
 
-	public AutoPlayRecordTask(string _1, bool _1)
+	public AutoPlayRecordTask(string p1, bool p2)
 	{
-		m_path = _1;
-		m_skipPerform = _1;
+		m_path = p1;
+		m_skipPerform = p2;
 	}
 
-	protected override bool OnStart(object _1, Action<bool> _1)
+	protected override bool OnStart(object p1, Action<bool> p2)
 	{
 		StartPlayRecord(m_path);
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	private void StartPlayRecord(string _1)
+	private void StartPlayRecord(string p1)
 	{
-		BattleLocal battleLocal = BattleLocalManager.Instance.LoadFromLocal(_1);
+		BattleLocal battleLocal = BattleLocalManager.Instance.LoadFromLocal(p1);
 		if (battleLocal == null)
 		{
 			Stop();
@@ -45,12 +45,12 @@ public class AutoPlayRecordTask : Task
 		Singleton<BattleManager>.Instance.StartBattle(battleReplayContext, m_skipPerform);
 	}
 
-	private void InitPeakArenaReportForOnLinePvp(BattleLocal _1, BattleReplayContext _1)
+	private void InitPeakArenaReportForOnLinePvp(BattleLocal p1, BattleReplayContext p2)
 	{
-		if (_1.m_battleType == BattleType.BattleType_PeakArena || _1.m_battleType == BattleType.BattleType_FastMatchingArena)
+		if (p1.m_battleType == BattleType.BattleType_PeakArena || p1.m_battleType == BattleType.BattleType_FastMatchingArena)
 		{
-			PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = _1.m_battleRecord.m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo3) => playerTeamBattleFormationInfo3.m_battleCamp == BattleCamp.Attack);
-			PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2 = _1.m_battleRecord.m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo3) => playerTeamBattleFormationInfo3.m_battleCamp == BattleCamp.Defend);
+			PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = p1.m_battleRecord.m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo3) => playerTeamBattleFormationInfo3.m_battleCamp == BattleCamp.Attack);
+			PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2 = p1.m_battleRecord.m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo3) => playerTeamBattleFormationInfo3.m_battleCamp == BattleCamp.Defend);
 			PeakArenaBattleReportInfo reportInfo = new PeakArenaBattleReportInfo
 			{
 				AttackerInfo = new PeakArenaPlayerSimpleInfo
@@ -75,13 +75,13 @@ public class AutoPlayRecordTask : Task
 			PeakArenaBattleReport peakArenaReport = new PeakArenaBattleReport
 			{
 				ReportInfo = reportInfo,
-				BattleRecord = _1.battleRecord
+				BattleRecord = p2.battleRecord
 			};
-			_1.peakArenaReport = peakArenaReport;
+			p2.peakArenaReport = peakArenaReport;
 		}
 	}
 
-	private void OnBattleEnd(BattleReplayContext _1)
+	private void OnBattleEnd(BattleReplayContext p1)
 	{
 		Stop();
 	}

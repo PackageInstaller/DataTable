@@ -6,23 +6,23 @@ public class ActorBufActiveCondBufOwnerSkillGroup : ActorBufActiveCondBase
 {
 	private readonly SkillGroup _0024Xg;
 
-	public ActorBufActiveCondBufOwnerSkillGroup(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondBufOwnerSkillGroup(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024Xg = (SkillGroup)_1.CondParam1;
+		_0024Xg = (SkillGroup)p1.CondParam1;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		BattleActorChar battleActorChar = _1._0024al();
+		BattleActorChar battleActorChar = p1._0024al();
 		if (battleActorChar == null)
 		{
 			return false;
 		}
-		if (!battleActorChar._0024FgC())
+		if (!battleActorChar._0024BhC())
 		{
 			return false;
 		}
-		return battleActorChar._0024GgC()?._0024qCA(_0024Xg) ?? false;
+		return battleActorChar._0024ChC()?._0024vCA(_0024Xg) ?? false;
 	}
 }

@@ -17,15 +17,15 @@ public class ULRCollectUtils
 {
 	public static int m_showBoxId;
 
-	public static ULRBoxInfo GetBoxInfoById(int _1)
+	public static ULRBoxInfo GetBoxInfoById(int p1)
 	{
-		return GameStaticVar.gamePlayer._0024DDD().FirstOrDefault((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == _1);
+		return GameStaticVar.gamePlayer._0024FED().FirstOrDefault((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == p1);
 	}
 
 	public static ULRBoxInfo GetBoxInfoDefault()
 	{
 		int boxId = LocalUserConfig.Instance.Data.m_ulrDefaultId;
-		List<ULRBoxInfo> list = GameStaticVar.gamePlayer._0024DDD().ToList();
+		List<ULRBoxInfo> list = GameStaticVar.gamePlayer._0024FED().ToList();
 		if (list.Count == 0)
 		{
 			return null;
@@ -34,7 +34,7 @@ public class ULRCollectUtils
 		{
 			return list.GetValueSafely(0);
 		}
-		ULRBoxInfo uLRBoxInfo = list.FirstOrDefault((ULRBoxInfo uLRBoxInfo2) => uLRBoxInfo2.BoxId == boxId);
+		ULRBoxInfo uLRBoxInfo = list.FirstOrDefault((ULRBoxInfo p1) => p1.BoxId == boxId);
 		if (uLRBoxInfo == null)
 		{
 			return list.GetValueSafely(0);
@@ -44,62 +44,62 @@ public class ULRCollectUtils
 
 	public static void RegisterEvent()
 	{
-		GameStaticVar.gamePlayer._0024Bpd(OnBoxUpgradeEvent);
+		GameStaticVar.gamePlayer._0024Dqd(OnBoxUpgradeEvent);
 	}
 
 	public static void UnRegisterEvent()
 	{
-		GameStaticVar.gamePlayer._0024cpd(OnBoxUpgradeEvent);
+		GameStaticVar.gamePlayer._0024eqd(OnBoxUpgradeEvent);
 	}
 
-	public static void OnBoxUpgradeEvent(int _1, bool _1)
+	public static void OnBoxUpgradeEvent(int p1, bool p2)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(_1).ShowUnlockTip != 0)
+		if (ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(p1).ShowUnlockTip != 0)
 		{
 			if (!CanShowTip())
 			{
-				m_showBoxId = _1;
+				m_showBoxId = p1;
 				return;
 			}
-			ShowUnLockTask(_1);
+			ShowUnLockTask(p1);
 			m_showBoxId = 0;
 		}
 	}
 
-	private static void ShowUnLockTask(int _1, Action _1 = null)
+	private static void ShowUnLockTask(int p1, Action p2 = null)
 	{
-		ULRBoxInfo uLRBoxInfo = GameStaticVar.gamePlayer._0024DDD().FirstOrDefault((ULRBoxInfo uLRBoxInfo2) => uLRBoxInfo2.BoxId == _1);
+		ULRBoxInfo uLRBoxInfo = GameStaticVar.gamePlayer._0024FED().FirstOrDefault((ULRBoxInfo uLRBoxInfo2) => uLRBoxInfo2.BoxId == p1);
 		if (uLRBoxInfo == null)
 		{
-			_1?.Invoke();
+			p2?.Invoke();
 		}
 		else
 		{
-			ULRCollectUnLockUITask.StartUITask(uLRBoxInfo, null, null, _1);
+			ULRCollectUnLockUITask.StartUITask(uLRBoxInfo, null, null, p2);
 		}
 	}
 
-	public static void ShowUnLockTask(Action _1 = null)
+	public static void ShowUnLockTask(Action p1 = null)
 	{
 		if (m_showBoxId == 0)
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		}
 		else if (!CanShowTip())
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		}
 		else if (WorldMapUtil.CurrentStateIsCamp || WorldMapUtil.IsCurMapWorldMap())
 		{
 			Singleton<TimerManager>.Instance.Start(0.2f, () =>
 			{
-				ShowUnLockTask(m_showBoxId, _1);
+				ShowUnLockTask(m_showBoxId, p1);
 				m_showBoxId = 0;
 			});
 		}
@@ -114,43 +114,43 @@ public class ULRCollectUtils
 		return false;
 	}
 
-	public static string GetAssetByType(ULRBoxPosIndex _1, ConfigDataULRBoxOtherInfo _1)
+	public static string GetAssetByType(ULRBoxPosIndex p1, ConfigDataULRBoxOtherInfo p2)
 	{
 		string result = string.Empty;
-		switch (_1)
+		switch (p1)
 		{
 		case ULRBoxPosIndex.ULRBoxPosIndex_Box:
-			result = _1.BoxAsset;
+			result = p2.BoxAsset;
 			break;
 		case ULRBoxPosIndex.ULRBoxPosIndex_HeroDisplay:
-			result = _1.HeroDisplayAsset;
+			result = p2.HeroDisplayAsset;
 			break;
 		case ULRBoxPosIndex.ULRBoxPosIndex_Sound:
-			result = _1.CdAsset;
+			result = p2.CdAsset;
 			break;
 		case ULRBoxPosIndex.ULRBoxPosIndex_Clay:
-			result = _1.ULRClayAsset;
+			result = p2.ULRClayAsset;
 			break;
 		case ULRBoxPosIndex.ULRBoxPosIndex_HangSet:
-			result = _1.SetOfSetupAsset;
+			result = p2.SetOfSetupAsset;
 			break;
 		case ULRBoxPosIndex.ULRBoxPosIndex_HangPicture:
-			result = _1.HangPaintAsset;
+			result = p2.HangPaintAsset;
 			break;
 		case ULRBoxPosIndex.ULRBoxPosIndex_HeadPorite:
-			result = _1.ULRBadgeAset;
+			result = p2.ULRBadgeAset;
 			break;
 		case ULRBoxPosIndex.ULRBoxPosIndex_EntryBox:
-			result = _1.EntryBoxAsset;
+			result = p2.EntryBoxAsset;
 			break;
 		}
 		return result;
 	}
 
-	public static string GetNameByType(ULRBoxPosIndex _1, ConfigDataULRBoxOtherInfo _1, int _1)
+	public static string GetNameByType(ULRBoxPosIndex p1, ConfigDataULRBoxOtherInfo p2, int p3)
 	{
 		string result = string.Empty;
-		switch (_1)
+		switch (p1)
 		{
 		case ULRBoxPosIndex.ULRBoxPosIndex_Box:
 			result = StringTableId.StringTableId_ULRBoxName.GetString();
@@ -178,7 +178,7 @@ public class ULRCollectUtils
 			break;
 		case ULRBoxPosIndex.ULRBoxPosIndex_HeroCard:
 		{
-			ConfigDataULRBoxCardInfo configDataULRBoxCardInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCardInfo(_1);
+			ConfigDataULRBoxCardInfo configDataULRBoxCardInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCardInfo(p3);
 			if (configDataULRBoxCardInfo != null)
 			{
 				result = configDataULRBoxCardInfo.Name;
@@ -191,48 +191,48 @@ public class ULRCollectUtils
 
 	public static void UpdateRedPoint()
 	{
-		foreach (ULRBoxInfo item in GameStaticVar.gamePlayer._0024DDD())
+		foreach (ULRBoxInfo item in GameStaticVar.gamePlayer._0024FED())
 		{
-			int num = PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024ojD() + "URLBoxLv" + item.BoxId);
+			int num = PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024qkD() + "URLBoxLv" + item.BoxId);
 			Debug.LogWarning("boxInfo id is " + item.BoxId + "  ret is " + num);
-			string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_ULR_Card_ID), item.BoxId);
-			Singleton<RedPointSystem>.Instance._0024ppb(text, (num == 0) ? 1 : 0);
+			string p = string.Format(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_ULR_Card_ID), item.BoxId);
+			Singleton<RedPointSystem>.Instance._0024WPb(p, (num == 0) ? 1 : 0);
 		}
 	}
 
-	public static bool IsFrameUnlock(ULRBoxInfo _1)
+	public static bool IsFrameUnlock(ULRBoxInfo p1)
 	{
-		int unlockHeadFrame = _1._0024uMb().UnlockHeadFrame;
+		int unlockHeadFrame = p1._0024aNb().UnlockHeadFrame;
 		if (unlockHeadFrame == 0)
 		{
-			int num = _1.BoxConf.OtherIds.get_Item((!_1.ULRVersion) ? 1 : 0);
-			unlockHeadFrame = ConfigDataLoader.Instance.GetConfigDataULRBoxOtherInfo(num).UnlockHeadFrame;
+			int p2 = p1.BoxConf.OtherIds.get_Item((!p1.ULRVersion) ? 1 : 0);
+			unlockHeadFrame = ConfigDataLoader.Instance.GetConfigDataULRBoxOtherInfo(p2).UnlockHeadFrame;
 			if (unlockHeadFrame == 0)
 			{
 				return false;
 			}
 		}
-		return GameStaticVar.gamePlayer._0024cJD().Contains(unlockHeadFrame);
+		return GameStaticVar.gamePlayer._0024eKD().Contains(unlockHeadFrame);
 	}
 
 	public static void RecordBox()
 	{
-		foreach (ULRBoxInfo item in GameStaticVar.gamePlayer._0024DDD())
+		foreach (ULRBoxInfo item in GameStaticVar.gamePlayer._0024FED())
 		{
-			PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024ojD() + "URLBoxLv" + item.BoxId, 1);
+			PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024qkD() + "URLBoxLv" + item.BoxId, 1);
 		}
 		PlayerPrefs.Save();
 	}
 
-	public static void RecordBox(int _1)
+	public static void RecordBox(int p1)
 	{
-		PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024ojD() + "URLBoxLv" + _1, 1);
+		PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024qkD() + "URLBoxLv" + p1, 1);
 		PlayerPrefs.Save();
 	}
 
-	public static bool IsBoxRed(int _1)
+	public static bool IsBoxRed(int p1)
 	{
-		string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_ULR_Card_ID), _1);
-		return Singleton<RedPointSystem>.Instance._0024Ppb(text) > 0;
+		string p2 = string.Format(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_ULR_Card_ID), p1);
+		return Singleton<RedPointSystem>.Instance._0024xPb(p2) > 0;
 	}
 }

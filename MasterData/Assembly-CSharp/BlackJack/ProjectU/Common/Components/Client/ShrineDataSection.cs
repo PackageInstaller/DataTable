@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class ShrineDataSection : ShrineDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
-		ShrineDataSectionNtf shrineDataSectionNtf = _1 as ShrineDataSectionNtf;
-		_0024Kcb((ushort)shrineDataSectionNtf.Version, (ushort)shrineDataSectionNtf.Version);
+		ShrineDataSectionNtf shrineDataSectionNtf = p1 as ShrineDataSectionNtf;
+		_0024PCb((ushort)shrineDataSectionNtf.Version, (ushort)shrineDataSectionNtf.Version);
 		ClearInitedData();
 		m_lastTributePeriod = shrineDataSectionNtf.LastTributePeriod;
 		m_startTime = new DateTime(shrineDataSectionNtf.StartDateTime);

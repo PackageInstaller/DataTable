@@ -81,15 +81,15 @@ public sealed class PeakArenaBoxSelectReq : IMessage<PeakArenaBoxSelectReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public PeakArenaBoxSelectReq(PeakArenaBoxSelectReq _1)
+	public PeakArenaBoxSelectReq(PeakArenaBoxSelectReq p1)
 		: this()
 	{
-		SelectedSelfCharInfos_ = _1.SelectedSelfCharInfos_.Clone();
-		SelectedPublicCharInfos_ = _1.SelectedPublicCharInfos_.Clone();
-		SelectedPreparedCharInfos_ = _1.SelectedPreparedCharInfos_.Clone();
-		BattleType_ = _1.BattleType_;
-		SelectedReInforceIds_ = _1.SelectedReInforceIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SelectedSelfCharInfos_ = p1.SelectedSelfCharInfos_.Clone();
+		SelectedPublicCharInfos_ = p1.SelectedPublicCharInfos_.Clone();
+		SelectedPreparedCharInfos_ = p1.SelectedPreparedCharInfos_.Clone();
+		BattleType_ = p1.BattleType_;
+		SelectedReInforceIds_ = p1.SelectedReInforceIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -99,43 +99,43 @@ public sealed class PeakArenaBoxSelectReq : IMessage<PeakArenaBoxSelectReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PeakArenaBoxSelectReq);
+		return Equals(p1 as PeakArenaBoxSelectReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PeakArenaBoxSelectReq _1)
+	public bool Equals(PeakArenaBoxSelectReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!SelectedSelfCharInfos_.Equals(_1.SelectedSelfCharInfos_))
+		if (!SelectedSelfCharInfos_.Equals(p1.SelectedSelfCharInfos_))
 		{
 			return false;
 		}
-		if (!SelectedPublicCharInfos_.Equals(_1.SelectedPublicCharInfos_))
+		if (!SelectedPublicCharInfos_.Equals(p1.SelectedPublicCharInfos_))
 		{
 			return false;
 		}
-		if (!SelectedPreparedCharInfos_.Equals(_1.SelectedPreparedCharInfos_))
+		if (!SelectedPreparedCharInfos_.Equals(p1.SelectedPreparedCharInfos_))
 		{
 			return false;
 		}
-		if (BattleType != _1.BattleType)
+		if (BattleType != p1.BattleType)
 		{
 			return false;
 		}
-		if (!SelectedReInforceIds_.Equals(_1.SelectedReInforceIds_))
+		if (!SelectedReInforceIds_.Equals(p1.SelectedReInforceIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,20 +164,20 @@ public sealed class PeakArenaBoxSelectReq : IMessage<PeakArenaBoxSelectReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		SelectedSelfCharInfos_.WriteTo(_1, _repeated_SelectedSelfCharInfos_codec);
-		SelectedPublicCharInfos_.WriteTo(_1, _repeated_SelectedPublicCharInfos_codec);
-		SelectedPreparedCharInfos_.WriteTo(_1, _repeated_SelectedPreparedCharInfos_codec);
+		SelectedSelfCharInfos_.WriteTo(p1, _repeated_SelectedSelfCharInfos_codec);
+		SelectedPublicCharInfos_.WriteTo(p1, _repeated_SelectedPublicCharInfos_codec);
+		SelectedPreparedCharInfos_.WriteTo(p1, _repeated_SelectedPreparedCharInfos_codec);
 		if (BattleType != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BattleType);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BattleType);
 		}
-		SelectedReInforceIds_.WriteTo(_1, _repeated_SelectedReInforceIds_codec);
+		SelectedReInforceIds_.WriteTo(p1, _repeated_SelectedReInforceIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -201,51 +201,51 @@ public sealed class PeakArenaBoxSelectReq : IMessage<PeakArenaBoxSelectReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PeakArenaBoxSelectReq _1)
+	public void MergeFrom(PeakArenaBoxSelectReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			SelectedSelfCharInfos_.Add(_1.SelectedSelfCharInfos_);
-			SelectedPublicCharInfos_.Add(_1.SelectedPublicCharInfos_);
-			SelectedPreparedCharInfos_.Add(_1.SelectedPreparedCharInfos_);
-			if (_1.BattleType != 0)
+			SelectedSelfCharInfos_.Add(p1.SelectedSelfCharInfos_);
+			SelectedPublicCharInfos_.Add(p1.SelectedPublicCharInfos_);
+			SelectedPreparedCharInfos_.Add(p1.SelectedPreparedCharInfos_);
+			if (p1.BattleType != 0)
 			{
-				BattleType = _1.BattleType;
+				BattleType = p1.BattleType;
 			}
-			SelectedReInforceIds_.Add(_1.SelectedReInforceIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			SelectedReInforceIds_.Add(p1.SelectedReInforceIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
 			case 10u:
-				SelectedSelfCharInfos_.AddEntriesFrom(_1, _repeated_SelectedSelfCharInfos_codec);
+				SelectedSelfCharInfos_.AddEntriesFrom(p1, _repeated_SelectedSelfCharInfos_codec);
 				break;
 			case 16u:
 			case 18u:
-				SelectedPublicCharInfos_.AddEntriesFrom(_1, _repeated_SelectedPublicCharInfos_codec);
+				SelectedPublicCharInfos_.AddEntriesFrom(p1, _repeated_SelectedPublicCharInfos_codec);
 				break;
 			case 24u:
 			case 26u:
-				SelectedPreparedCharInfos_.AddEntriesFrom(_1, _repeated_SelectedPreparedCharInfos_codec);
+				SelectedPreparedCharInfos_.AddEntriesFrom(p1, _repeated_SelectedPreparedCharInfos_codec);
 				break;
 			case 32u:
-				BattleType = _1.ReadInt32();
+				BattleType = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
-				SelectedReInforceIds_.AddEntriesFrom(_1, _repeated_SelectedReInforceIds_codec);
+				SelectedReInforceIds_.AddEntriesFrom(p1, _repeated_SelectedReInforceIds_codec);
 				break;
 			}
 		}

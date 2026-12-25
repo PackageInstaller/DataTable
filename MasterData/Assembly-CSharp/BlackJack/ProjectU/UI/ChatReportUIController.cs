@@ -52,7 +52,7 @@ public sealed class ChatReportUIController : UIControllerBase
 		{
 			m_reportInfoList.Add(item.Value);
 		}
-		m_reportInfoList.Sort((ConfigDataReportItemInfo configDataReportItemInfo, ConfigDataReportItemInfo configDataReportItemInfo2) => configDataReportItemInfo.SortWeight - configDataReportItemInfo2.SortWeight);
+		m_reportInfoList.Sort((ConfigDataReportItemInfo p1, ConfigDataReportItemInfo p2) => p1.SortWeight - p2.SortWeight);
 	}
 
 	public override void Clear()
@@ -65,7 +65,7 @@ public sealed class ChatReportUIController : UIControllerBase
 	public void UpdateInfo()
 	{
 		m_inputField.text = string.Empty;
-		m_characterLimit = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ComplaintReasonTextMaxCount);
+		m_characterLimit = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ComplaintReasonTextMaxCount);
 		m_inputField.characterLimit = m_characterLimit;
 		for (int i = 0; i < m_reportInfoList.Count; i++)
 		{
@@ -78,27 +78,27 @@ public sealed class ChatReportUIController : UIControllerBase
 		}
 	}
 
-	public void ShowOrHidePanel(bool _1)
+	public void ShowOrHidePanel(bool p1)
 	{
-		m_commonUIState.SetToUIStateExtra(_1 ? "Show" : "Close");
+		m_commonUIState.SetToUIStateExtra(p1 ? "Show" : "Close");
 	}
 
-	public void GetComplaintReason(out int _1, out string _1)
+	public void GetComplaintReason(out int p1, out string p2)
 	{
-		_1 = -1;
-		_1 = m_inputField.text;
+		p1 = -1;
+		p2 = m_inputField.text;
 		foreach (ReportItemUIController reportItem in m_reportItems)
 		{
 			if (reportItem.ToggleIsOn)
 			{
-				_1 = reportItem.ItemId;
+				p1 = reportItem.ItemId;
 				break;
 			}
 		}
 	}
 
-	private void EventOnInputFieldValueChanged(string _1)
+	private void EventOnInputFieldValueChanged(string p1)
 	{
-		m_countText.text = $"{_1.Length}/{m_characterLimit}";
+		m_countText.text = $"{p1.Length}/{m_characterLimit}";
 	}
 }

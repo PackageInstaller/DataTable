@@ -9,9 +9,9 @@ public sealed class HomeBuildingUpgradeCancelNetTask : NetWorkTaskBase
 {
 	private int m_buildingId;
 
-	public HomeBuildingUpgradeCancelNetTask(int _1)
+	public HomeBuildingUpgradeCancelNetTask(int p1)
 	{
-		m_buildingId = _1;
+		m_buildingId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -38,9 +38,9 @@ public sealed class HomeBuildingUpgradeCancelNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendHomeBuildingUpgradeCancelReq(m_buildingId);
 	}
 
-	private void OnHomeBuildingUpgradeCancelAck(int _1, int _1, List<BagItem> _1)
+	private void OnHomeBuildingUpgradeCancelAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

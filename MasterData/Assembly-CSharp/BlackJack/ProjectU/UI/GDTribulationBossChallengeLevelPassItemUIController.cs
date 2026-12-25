@@ -39,34 +39,34 @@ public class GDTribulationBossChallengeLevelPassItemUIController : UIControllerB
 
 	public event Action<int, int> EventOnResetButtonClick;
 
-	public void Init(GameObject _1)
+	public void Init(GameObject p1)
 	{
 		m_resetButton.onClick.RemoveListener(OnResetButtonClick);
 		m_resetButton.onClick.AddListener(OnResetButtonClick);
-		GameObjectUtility.AddControllerToGameObject<GDTribulationBossChallengeHeroItemUIController>(_1);
-		m_heroItemPool.Setup(_1, m_heroRoot);
-		_1.SetActiveSafely(_1: false);
+		GameObjectUtility.AddControllerToGameObject<GDTribulationBossChallengeHeroItemUIController>(p1);
+		m_heroItemPool.Setup(p1, m_heroRoot);
+		p1.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdateItem(int _1, int _1, int _1, GDTribulationBattleRecordInfo _1)
+	public void UpdateItem(int p1, int p2, int p3, GDTribulationBattleRecordInfo p4)
 	{
-		m_entryId = _1;
-		m_levelId = _1;
-		m_index = _1;
+		m_entryId = p1;
+		m_levelId = p2;
+		m_index = p3;
 		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(m_entryId);
-		m_difficultyStateCtrl.SetToUIStateExtra((_1.Difficulty == 1) ? "Normal" : "Hard");
-		m_scoreText.SetTextSafely(_1.Score);
-		m_turnText.SetTextSafely($"{_1.TurnCount}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}");
+		m_difficultyStateCtrl.SetToUIStateExtra((p4.Difficulty == 1) ? "Normal" : "Hard");
+		m_scoreText.SetTextSafely(p4.Score);
+		m_turnText.SetTextSafely($"{p4.TurnCount}{ConfigDataUtils._0024thb(StringTableId.StringTableId_TurnTip)}");
 		m_heroItemPool.Deactive();
-		foreach (CharSimpleInfo charInfo in _1.CharInfos)
+		foreach (CharSimpleInfo charInfo in p4.CharInfos)
 		{
-			bool _2 = false;
-			m_heroItemPool.Allocate(out _2).UpdateItem(charInfo.CharId, configDataGDTribulationEntryInfo.SPCharSetupCfg.SPCharIds.Contains(charInfo.CharId));
+			bool p5 = false;
+			m_heroItemPool.Allocate(out p5).UpdateItem(charInfo.CharId, configDataGDTribulationEntryInfo.SPCharSetupCfg.SPCharIds.Contains(charInfo.CharId));
 		}
 	}
 

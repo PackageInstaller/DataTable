@@ -123,17 +123,17 @@ public sealed class ConfigDataCharacterInCamp : IMessage<ConfigDataCharacterInCa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterInCamp(ConfigDataCharacterInCamp _1)
+	public ConfigDataCharacterInCamp(ConfigDataCharacterInCamp p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		CharacterID_ = _1.CharacterID_;
-		OperationIDs_ = _1.OperationIDs_.Clone();
-		DefRandomDialogueID_ = _1.DefRandomDialogueID_.Clone();
-		InteractAction_ = _1.InteractAction_.Clone();
-		DialogueQuitTitle_ = _1.DialogueQuitTitle_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		CharacterID_ = p1.CharacterID_;
+		OperationIDs_ = p1.OperationIDs_.Clone();
+		DefRandomDialogueID_ = p1.DefRandomDialogueID_.Clone();
+		InteractAction_ = p1.InteractAction_.Clone();
+		DialogueQuitTitle_ = p1.DialogueQuitTitle_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -143,51 +143,51 @@ public sealed class ConfigDataCharacterInCamp : IMessage<ConfigDataCharacterInCa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterInCamp);
+		return Equals(p1 as ConfigDataCharacterInCamp);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterInCamp _1)
+	public bool Equals(ConfigDataCharacterInCamp p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (CharacterID != _1.CharacterID)
+		if (CharacterID != p1.CharacterID)
 		{
 			return false;
 		}
-		if (!OperationIDs_.Equals(_1.OperationIDs_))
+		if (!OperationIDs_.Equals(p1.OperationIDs_))
 		{
 			return false;
 		}
-		if (!DefRandomDialogueID_.Equals(_1.DefRandomDialogueID_))
+		if (!DefRandomDialogueID_.Equals(p1.DefRandomDialogueID_))
 		{
 			return false;
 		}
-		if (!InteractAction_.Equals(_1.InteractAction_))
+		if (!InteractAction_.Equals(p1.InteractAction_))
 		{
 			return false;
 		}
-		if (DialogueQuitTitle != _1.DialogueQuitTitle)
+		if (DialogueQuitTitle != p1.DialogueQuitTitle)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -227,34 +227,34 @@ public sealed class ConfigDataCharacterInCamp : IMessage<ConfigDataCharacterInCa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (CharacterID != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CharacterID);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CharacterID);
 		}
-		OperationIDs_.WriteTo(_1, _repeated_OperationIDs_codec);
-		DefRandomDialogueID_.WriteTo(_1, _repeated_DefRandomDialogueID_codec);
-		InteractAction_.WriteTo(_1, _repeated_InteractAction_codec);
+		OperationIDs_.WriteTo(p1, _repeated_OperationIDs_codec);
+		DefRandomDialogueID_.WriteTo(p1, _repeated_DefRandomDialogueID_codec);
+		InteractAction_.WriteTo(p1, _repeated_InteractAction_codec);
 		if (DialogueQuitTitle.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DialogueQuitTitle);
+			p1.WriteRawTag(66);
+			p1.WriteString(DialogueQuitTitle);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -289,28 +289,28 @@ public sealed class ConfigDataCharacterInCamp : IMessage<ConfigDataCharacterInCa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterInCamp _1)
+	public void MergeFrom(ConfigDataCharacterInCamp p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.CharacterID != 0)
+		if (p1.CharacterID != 0)
 		{
-			CharacterID = _1.CharacterID;
+			CharacterID = p1.CharacterID;
 		}
 		if (OperationIDs_ == CommonFields.DefaultInts)
 		{
 			OperationIDs_ = CommonFields.TempInts;
-			OperationIDs_.Add(_1.OperationIDs_);
+			OperationIDs_.Add(p1.OperationIDs_);
 			if (OperationIDs_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -322,12 +322,12 @@ public sealed class ConfigDataCharacterInCamp : IMessage<ConfigDataCharacterInCa
 		}
 		else
 		{
-			OperationIDs_.Add(_1.OperationIDs_);
+			OperationIDs_.Add(p1.OperationIDs_);
 		}
 		if (DefRandomDialogueID_ == CommonFields.DefaultInts)
 		{
 			DefRandomDialogueID_ = CommonFields.TempInts;
-			DefRandomDialogueID_.Add(_1.DefRandomDialogueID_);
+			DefRandomDialogueID_.Add(p1.DefRandomDialogueID_);
 			if (DefRandomDialogueID_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -339,12 +339,12 @@ public sealed class ConfigDataCharacterInCamp : IMessage<ConfigDataCharacterInCa
 		}
 		else
 		{
-			DefRandomDialogueID_.Add(_1.DefRandomDialogueID_);
+			DefRandomDialogueID_.Add(p1.DefRandomDialogueID_);
 		}
 		if (InteractAction_ == CommonFields.DefaultInts)
 		{
 			InteractAction_ = CommonFields.TempInts;
-			InteractAction_.Add(_1.InteractAction_);
+			InteractAction_.Add(p1.InteractAction_);
 			if (InteractAction_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -356,41 +356,41 @@ public sealed class ConfigDataCharacterInCamp : IMessage<ConfigDataCharacterInCa
 		}
 		else
 		{
-			InteractAction_.Add(_1.InteractAction_);
+			InteractAction_.Add(p1.InteractAction_);
 		}
-		if (_1.DialogueQuitTitle.Length != 0)
+		if (p1.DialogueQuitTitle.Length != 0)
 		{
-			DialogueQuitTitle = _1.DialogueQuitTitle;
+			DialogueQuitTitle = p1.DialogueQuitTitle;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				CharacterID = _1.ReadInt32();
+				CharacterID = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (OperationIDs_ == CommonFields.DefaultInts)
 				{
 					OperationIDs_ = CommonFields.TempInts;
-					OperationIDs_.AddEntriesFrom(_1, _repeated_OperationIDs_codec);
+					OperationIDs_.AddEntriesFrom(p1, _repeated_OperationIDs_codec);
 					if (OperationIDs_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -402,7 +402,7 @@ public sealed class ConfigDataCharacterInCamp : IMessage<ConfigDataCharacterInCa
 				}
 				else
 				{
-					OperationIDs_.AddEntriesFrom(_1, _repeated_OperationIDs_codec);
+					OperationIDs_.AddEntriesFrom(p1, _repeated_OperationIDs_codec);
 				}
 				break;
 			case 48u:
@@ -410,7 +410,7 @@ public sealed class ConfigDataCharacterInCamp : IMessage<ConfigDataCharacterInCa
 				if (DefRandomDialogueID_ == CommonFields.DefaultInts)
 				{
 					DefRandomDialogueID_ = CommonFields.TempInts;
-					DefRandomDialogueID_.AddEntriesFrom(_1, _repeated_DefRandomDialogueID_codec);
+					DefRandomDialogueID_.AddEntriesFrom(p1, _repeated_DefRandomDialogueID_codec);
 					if (DefRandomDialogueID_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -422,7 +422,7 @@ public sealed class ConfigDataCharacterInCamp : IMessage<ConfigDataCharacterInCa
 				}
 				else
 				{
-					DefRandomDialogueID_.AddEntriesFrom(_1, _repeated_DefRandomDialogueID_codec);
+					DefRandomDialogueID_.AddEntriesFrom(p1, _repeated_DefRandomDialogueID_codec);
 				}
 				break;
 			case 56u:
@@ -430,7 +430,7 @@ public sealed class ConfigDataCharacterInCamp : IMessage<ConfigDataCharacterInCa
 				if (InteractAction_ == CommonFields.DefaultInts)
 				{
 					InteractAction_ = CommonFields.TempInts;
-					InteractAction_.AddEntriesFrom(_1, _repeated_InteractAction_codec);
+					InteractAction_.AddEntriesFrom(p1, _repeated_InteractAction_codec);
 					if (InteractAction_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -442,11 +442,11 @@ public sealed class ConfigDataCharacterInCamp : IMessage<ConfigDataCharacterInCa
 				}
 				else
 				{
-					InteractAction_.AddEntriesFrom(_1, _repeated_InteractAction_codec);
+					InteractAction_.AddEntriesFrom(p1, _repeated_InteractAction_codec);
 				}
 				break;
 			case 66u:
-				DialogueQuitTitle = string.Intern(_1.ReadString());
+				DialogueQuitTitle = string.Intern(p1.ReadString());
 				break;
 			}
 		}

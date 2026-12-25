@@ -7,36 +7,36 @@ namespace BlackJack.ProjectU.UI;
 
 public class SoulAbyssUtility
 {
-	public static string GetFormatDamageNum(long _1)
+	public static string GetFormatDamageNum(long p1)
 	{
-		if (_1 < 10000)
+		if (p1 < 10000)
 		{
-			return $"{_1:0.#}";
+			return $"{p1:0.#}";
 		}
-		if (_1 < 100000000)
+		if (p1 < 100000000)
 		{
-			double num = Math.Floor((float)_1 / 1000f) / 10.0;
+			double num = Math.Floor((float)p1 / 1000f) / 10.0;
 			string arg = $"{num:0.#}";
 			return string.Format(StringTableId.StringTableId_SoulAbyssDamageUnit.GetString(), arg);
 		}
-		double num2 = Math.Floor((float)_1 / 10000000f) / 10.0;
+		double num2 = Math.Floor((float)p1 / 10000000f) / 10.0;
 		string arg2 = $"{num2:0.#}";
 		return string.Format(StringTableId.StringTableId_SoulAbyssDamageUnit2.GetString(), arg2);
 	}
 
-	public static string FormatDamage(long _1)
+	public static string FormatDamage(long p1)
 	{
-		if (_1 < 10000)
+		if (p1 < 10000)
 		{
-			return $"{_1:0.#}";
+			return $"{p1:0.#}";
 		}
-		if (_1 < 100000000)
+		if (p1 < 100000000)
 		{
-			decimal num = (decimal)_1 / 10000m;
+			decimal num = (decimal)p1 / 10000m;
 			string arg = $"{Math.Truncate(num * 10m) / 10m:0.#}";
 			return string.Format(StringTableId.StringTableId_SoulAbyssDamageUnit.GetString(), arg);
 		}
-		decimal num2 = (decimal)_1 / 100000000m;
+		decimal num2 = (decimal)p1 / 100000000m;
 		string arg2 = $"{Math.Truncate(num2 * 10m) / 10m:0.#}";
 		return string.Format(StringTableId.StringTableId_SoulAbyssDamageUnit.GetString(), arg2);
 	}
@@ -48,9 +48,9 @@ public class SoulAbyssUtility
 			return false;
 		}
 		int curRankIndex = ConfigDataAbysslChallengeInfo.Default.CurRankIndex;
-		if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_AbysslChallenge, 1010, out var ))
+		if (GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_AbysslChallenge, 1010, out var p))
 		{
-			return  != curRankIndex;
+			return p != curRankIndex;
 		}
 		return true;
 	}
@@ -60,8 +60,8 @@ public class SoulAbyssUtility
 		if (GameStaticVar.gamePlayer != null)
 		{
 			int curRankIndex = ConfigDataAbysslChallengeInfo.Default.CurRankIndex;
-			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_AbysslChallenge, 1010);
-			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_AbysslChallenge, 1010, curRankIndex);
+			GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_AbysslChallenge, 1010);
+			GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_AbysslChallenge, 1010, curRankIndex);
 		}
 	}
 }

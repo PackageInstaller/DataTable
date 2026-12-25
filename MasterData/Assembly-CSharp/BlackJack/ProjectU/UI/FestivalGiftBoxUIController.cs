@@ -67,49 +67,49 @@ public class FestivalGiftBoxUIController : UIControllerBase
 		});
 	}
 
-	public void UpdateView(ConfigDataGiftStoreItemInfo _1, E_Discount_Pos _1, E_Discount_Color _1, ILBOperationalActivityBase _1)
+	public void UpdateView(ConfigDataGiftStoreItemInfo p1, E_Discount_Pos p2, E_Discount_Color p3, ILBOperationalActivityBase p4)
 	{
-		m_giftCfg = _1;
-		m_discountText.text = _1.Discount.ToString();
-		m_titleText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		m_giftImage.sprite = AssetUtility.GetSprite(_1.BigAdvertisingImage);
-		int num = GameStaticVar.gamePlayer._0024lzD(_1.ID)?.BoughtNum ?? 0;
-		int count = _1.Count;
+		m_giftCfg = p1;
+		m_discountText.text = p1.Discount.ToString();
+		m_titleText.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		m_giftImage.sprite = AssetUtility.GetSprite(p1.BigAdvertisingImage);
+		int num = GameStaticVar.gamePlayer._0024nae(p1.ID)?.BoughtNum ?? 0;
+		int count = p1.Count;
 		m_remainBuyTimeText.text = $"（{num}/{count}）";
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_BuyLimit);
 		m_buyLimitText.text = string.Format(format, count);
-		string text = ((num >= count) ? "SoldOut" : "Normal");
-		m_state.SetToUIStateExtra(text);
-		UpdatePrice(_1);
-		DateTime dateTime = ((_1.ShowEndDateTime == DateTime.MaxValue) ? _1._0024sIe() : _1.ShowEndDateTime);
-		string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-		double num2 = Math.Ceiling((dateTime - GameStaticVar.gamePlayer._0024NTd()).TotalDays);
-		m_remainDayText.text = num2 + text2;
+		string p5 = ((num >= count) ? "SoldOut" : "Normal");
+		m_state.SetToUIStateExtra(p5);
+		UpdatePrice(p1);
+		DateTime dateTime = ((p1.ShowEndDateTime == DateTime.MaxValue) ? p4._0024hke() : p1.ShowEndDateTime);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+		double num2 = Math.Ceiling((dateTime - GameStaticVar.gamePlayer._0024PUd()).TotalDays);
+		m_remainDayText.text = num2 + text;
 	}
 
-	private void UpdatePrice(ConfigDataGiftStoreItemInfo _1)
+	private void UpdatePrice(ConfigDataGiftStoreItemInfo p1)
 	{
-		m_priceBeforeDiscount.SetActiveSafely(_1: true);
-		m_priceLineImage.SetActiveSafely(_1: true);
-		m_discountGroup.SetActiveSafely(_1: true);
-		m_priceAfterDiscount.text = _1.Price.ToString("0.##");
+		m_priceBeforeDiscount.SetActiveSafely(p2: true);
+		m_priceLineImage.SetActiveSafely(p2: true);
+		m_discountGroup.SetActiveSafely(p2: true);
+		m_priceAfterDiscount.text = p1.Price.ToString("0.##");
 		double num;
-		if (_1.Discount == 0.0)
+		if (p1.Discount == 0.0)
 		{
-			num = _1.Price;
-			m_priceBeforeDiscount.SetActiveSafely(_1: false);
-			m_priceLineImage.SetActiveSafely(_1: false);
-			m_discountGroup.SetActiveSafely(_1: false);
+			num = p1.Price;
+			m_priceBeforeDiscount.SetActiveSafely(p2: false);
+			m_priceLineImage.SetActiveSafely(p2: false);
+			m_discountGroup.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			double num2 = _1.Discount / 10.0;
-			num = Mathf.CeilToInt((float)(_1.Price / num2));
+			double num2 = p1.Discount / 10.0;
+			num = Mathf.CeilToInt((float)(p1.Price / num2));
 		}
 		m_priceBeforeDiscount.text = num.ToString();
 	}
 
-	private void UpdateDiscountState(bool _1)
+	private void UpdateDiscountState(bool p1)
 	{
 	}
 }

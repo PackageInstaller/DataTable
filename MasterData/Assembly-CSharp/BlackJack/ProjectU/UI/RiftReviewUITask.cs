@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class RiftReviewUITask(string _1) : UITask(typeof(RiftReviewUITask).Name)
+public class RiftReviewUITask(string p1) : UITask(typeof(RiftReviewUITask).Name)
 {
 	private RiftReviewUIController m_mainCtrl;
 
@@ -43,23 +43,23 @@ public class RiftReviewUITask(string _1) : UITask(typeof(RiftReviewUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static RiftReviewUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static RiftReviewUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(RiftReviewUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as RiftReviewUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(RiftReviewUITask).Name);
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) as RiftReviewUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -95,16 +95,16 @@ public class RiftReviewUITask(string _1) : UITask(typeof(RiftReviewUITask).Name)
 		}
 	}
 
-	private void OnShowIndexCurrency(int _1)
+	private void OnShowIndexCurrency(int p1)
 	{
-		RiftShowReward valueSafely = m_confRiftInfo.ShowReward.GetValueSafely(_1);
+		RiftShowReward valueSafely = m_confRiftInfo.ShowReward.GetValueSafely(p1);
 		if (valueSafely != null)
 		{
 			ItemGetApproachUITask.StartFromCurrency(ConfigDataLoader.Instance.GetConfigDataItemInfo(valueSafely.ItemId).ItemType, valueSafely.ItemId, m_currIntent);
 		}
 	}
 
-	private void OnExchangeCb(UIControllerBase _1)
+	private void OnExchangeCb(UIControllerBase p1)
 	{
 		if (RiftReviewUtils.IsActivityOpen())
 		{
@@ -112,7 +112,7 @@ public class RiftReviewUITask(string _1) : UITask(typeof(RiftReviewUITask).Name)
 		}
 	}
 
-	private void OnEquip(UIControllerBase _1)
+	private void OnEquip(UIControllerBase p1)
 	{
 		if (!RiftReviewUtils.IsActivityOpen())
 		{
@@ -149,9 +149,9 @@ public class RiftReviewUITask(string _1) : UITask(typeof(RiftReviewUITask).Name)
 		RiftReviewUtils.SetRiftDifficult((int)m_difficult);
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask((bool flag2) =>
 			{
@@ -163,21 +163,21 @@ public class RiftReviewUITask(string _1) : UITask(typeof(RiftReviewUITask).Name)
 		});
 	}
 
-	private void OnEnterSection(ConfigDataRiftReviewSectionInfo _1)
+	private void OnEnterSection(ConfigDataRiftReviewSectionInfo p1)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024nce(_1.ID, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024pde(p1.ID, out p2))
 		{
-			WorldMapUtil.HanleEnterLevelError(_2);
+			WorldMapUtil.HanleEnterLevelError(p2);
 			return;
 		}
-		RifReviewSectionStartNetTask rifReviewSectionStartNetTask = new RifReviewSectionStartNetTask(_1.ID);
+		RifReviewSectionStartNetTask rifReviewSectionStartNetTask = new RifReviewSectionStartNetTask(p1.ID);
 		rifReviewSectionStartNetTask.EventOnStop += (Task task) =>
 		{
 			RifReviewSectionStartNetTask rifReviewSectionStartNetTask2 = task as RifReviewSectionStartNetTask;
 			if (rifReviewSectionStartNetTask2.Result == 0)
 			{
-				ConfigDataRiftReviewSectionInfo configDataRiftReviewSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftReviewSectionInfo(_1.ID);
+				ConfigDataRiftReviewSectionInfo configDataRiftReviewSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftReviewSectionInfo(p1.ID);
 				ConfigDataRiftReviewLevelInfo configDataRiftReviewLevelInfo = ConfigDataLoader.Instance.GetConfigDataRiftReviewLevelInfo(configDataRiftReviewSectionInfo.RiftLevelId);
 				ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(configDataRiftReviewSectionInfo.DialogBeforeId);
 				Singleton<HappeningManager>.Instance.StartBattleHappening(BattleType.BattleType_RiftReview, configDataRiftReviewLevelInfo.BattleSceneId, configDataDialogueInfo);
@@ -190,7 +190,7 @@ public class RiftReviewUITask(string _1) : UITask(typeof(RiftReviewUITask).Name)
 		rifReviewSectionStartNetTask.Start();
 	}
 
-	private void OnClickHero(int _1)
+	private void OnClickHero(int p1)
 	{
 		if (RiftReviewUtils.IsActivityOpen())
 		{
@@ -198,7 +198,7 @@ public class RiftReviewUITask(string _1) : UITask(typeof(RiftReviewUITask).Name)
 		}
 	}
 
-	private void OnHardCb(UIControllerBase _1)
+	private void OnHardCb(UIControllerBase p1)
 	{
 		if (RiftReviewUtils.IsActivityOpen())
 		{
@@ -208,28 +208,28 @@ public class RiftReviewUITask(string _1) : UITask(typeof(RiftReviewUITask).Name)
 
 	private void ShowHard()
 	{
-		string value = PlayerPrefs.GetString(GameStaticVar.gamePlayer._0024ojD() + "RiftChapterDifficult");
+		string value = PlayerPrefs.GetString(GameStaticVar.gamePlayer._0024qkD() + "RiftChapterDifficult");
 		RiftChapterDifficult difficult = m_difficult;
 		if (string.IsNullOrEmpty(value))
 		{
 			ConfigDataRiftReviewDifficultyInfo difficultConf = RiftReviewUtils.GetDifficultConf(RiftChapterDifficult.RiftChapterDifficult_Difficult);
-			difficult = ((GameStaticVar.gamePlayer._0024uiD() < difficultConf.RecommendLevel) ? RiftChapterDifficult.RiftChapterDifficult_Hard : RiftChapterDifficult.RiftChapterDifficult_Difficult);
-			PlayerPrefs.SetString(GameStaticVar.gamePlayer._0024ojD() + "RiftChapterDifficult", "1");
+			difficult = ((GameStaticVar.gamePlayer._0024wjD() < difficultConf.RecommendLevel) ? RiftChapterDifficult.RiftChapterDifficult_Hard : RiftChapterDifficult.RiftChapterDifficult_Difficult);
+			PlayerPrefs.SetString(GameStaticVar.gamePlayer._0024qkD() + "RiftChapterDifficult", "1");
 			PlayerPrefs.Save();
 			RiftReviewDifficultySelectionUITask.StartUITask(m_difficult, difficult, OnDifficultyChange);
 		}
 	}
 
-	private void OnDifficultyChange(RiftChapterDifficult _1)
+	private void OnDifficultyChange(RiftChapterDifficult p1)
 	{
-		m_difficult = _1;
+		m_difficult = p1;
 		m_mainCtrl.m_curChapterItemCtrl = null;
 		StartUpdatePipeLine();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 		int riftDifficult = RiftReviewUtils.GetRiftDifficult();
 		m_difficult = ((riftDifficult <= 0) ? RiftChapterDifficult.RiftChapterDifficult_Hard : ((RiftChapterDifficult)riftDifficult));
 	}

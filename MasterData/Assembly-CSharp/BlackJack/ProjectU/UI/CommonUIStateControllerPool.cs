@@ -15,18 +15,18 @@ public class CommonUIStateControllerPool
 
 	private Action<CommonUIStateController> m_actionReset;
 
-	public CommonUIStateControllerPool(CommonUIStateController _1, Transform _1, Action<CommonUIStateController> _1, int _1 = 8)
+	public CommonUIStateControllerPool(CommonUIStateController p1, Transform p2, Action<CommonUIStateController> p3, int p4 = 8)
 	{
-		m_prefab = _1;
-		m_root = _1;
-		m_actionReset = _1;
-		m_objList = new List<CommonUIStateControllerPoolObj>(_1);
-		m_objList.Add(new CommonUIStateControllerPoolObj(_1, _1));
+		m_prefab = p1;
+		m_root = p2;
+		m_actionReset = p3;
+		m_objList = new List<CommonUIStateControllerPoolObj>(p4);
+		m_objList.Add(new CommonUIStateControllerPoolObj(p1, p3));
 	}
 
 	public CommonUIStateControllerPoolObj Pop()
 	{
-		CommonUIStateControllerPoolObj commonUIStateControllerPoolObj = m_objList.Find((CommonUIStateControllerPoolObj commonUIStateControllerPoolObj2) => commonUIStateControllerPoolObj2.IsFree);
+		CommonUIStateControllerPoolObj commonUIStateControllerPoolObj = m_objList.Find((CommonUIStateControllerPoolObj p1) => p1.IsFree);
 		if (commonUIStateControllerPoolObj == null)
 		{
 			CommonUIStateController commonUIStateController = UnityEngine.Object.Instantiate(m_prefab, m_root);
@@ -41,9 +41,9 @@ public class CommonUIStateControllerPool
 	{
 		if (m_objList != null)
 		{
-			m_objList.ForEach((CommonUIStateControllerPoolObj commonUIStateControllerPoolObj) =>
+			m_objList.ForEach((CommonUIStateControllerPoolObj p1) =>
 			{
-				commonUIStateControllerPoolObj.Reset();
+				p1.Reset();
 			});
 		}
 	}

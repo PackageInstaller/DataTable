@@ -8,95 +8,95 @@ public class GuildMembersDataContainerBase : IGuildMembersDataContainerBase
 {
 	protected GuildMembersDataSectionBase m_dsBase;
 
-	public virtual void _0024JdC(GuildMembersDataSectionBase _1)
+	public virtual void _0024EeC(GuildMembersDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public void _0024adC(GuildMemberInfo _1)
+	public void _0024vDC(GuildMemberInfo p1)
 	{
-		m_dsBase.m_members.Add(_1);
-		m_dsBase._0024uGd();
+		m_dsBase.m_members.Add(p1);
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024AdC(string _1)
+	public void _0024VDC(string p1)
 	{
-		m_dsBase.m_members.Remove((GuildMemberInfo guildMemberInfo) => guildMemberInfo.UserId == _1);
-		m_dsBase._0024uGd();
+		m_dsBase.m_members.Remove((GuildMemberInfo guildMemberInfo) => guildMemberInfo.UserId == p1);
+		m_dsBase._0024wHd();
 	}
 
-	public List<GuildMemberInfo> _0024bdC()
+	public List<GuildMemberInfo> _0024wDC()
 	{
 		return m_dsBase.m_members;
 	}
 
-	public GuildMemberInfo _0024BdC(string _1)
+	public GuildMemberInfo _0024WDC(string p1)
 	{
-		return m_dsBase.m_members.Find((GuildMemberInfo guildMemberInfo) => guildMemberInfo.UserId == _1);
+		return m_dsBase.m_members.Find((GuildMemberInfo guildMemberInfo) => guildMemberInfo.UserId == p1);
 	}
 
-	public List<string> _0024cdC()
+	public List<string> _0024xDC()
 	{
 		return m_dsBase.m_applyUsers;
 	}
 
-	public void _0024CdC(string _1)
+	public void _0024XDC(string p1)
 	{
-		m_dsBase.m_applyUsers.Add(_1);
-		m_dsBase._0024uGd();
+		m_dsBase.m_applyUsers.Add(p1);
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024ddC(string _1)
+	public void _0024yDC(string p1)
 	{
-		if (m_dsBase.m_applyUsers.Remove(_1))
+		if (m_dsBase.m_applyUsers.Remove(p1))
 		{
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024DdC()
+	public void _0024YDC()
 	{
 		if (m_dsBase.m_applyUsers.Count > 0)
 		{
 			m_dsBase.m_applyUsers.Clear();
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024edC(string _1, int _1)
+	public void _0024zDC(string p1, int p2)
 	{
-		GuildMemberInfo guildMemberInfo = _0024BdC(_1);
+		GuildMemberInfo guildMemberInfo = _0024WDC(p1);
 		if (guildMemberInfo != null)
 		{
-			guildMemberInfo.EnergyConsume = _1;
-			m_dsBase._0024uGd();
+			guildMemberInfo.EnergyConsume = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024EdC(string _1, GuildTitle _1)
+	public void _0024ZDC(string p1, GuildTitle p2)
 	{
-		GuildMemberInfo guildMemberInfo = _0024BdC(_1);
+		GuildMemberInfo guildMemberInfo = _0024WDC(p1);
 		if (guildMemberInfo != null)
 		{
-			guildMemberInfo.Title = _1;
-			m_dsBase._0024uGd();
+			guildMemberInfo.Title = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024fdC(string _1, UserSummary _1)
+	public void _0024aeC(string p1, UserSummary p2)
 	{
-		GuildMemberInfo guildMemberInfo = _0024BdC(_1);
+		GuildMemberInfo guildMemberInfo = _0024WDC(p1);
 		if (guildMemberInfo != null)
 		{
-			guildMemberInfo.Summary = _1;
-			m_dsBase._0024ADC();
+			guildMemberInfo.Summary = p2;
+			m_dsBase._0024VeC();
 		}
 	}
 
-	public void _0024FdC(string _1, bool _1)
+	public void _0024AeC(string p1, bool p2)
 	{
-		GuildMemberInfo guildMemberInfo = _0024BdC(_1);
-		if (_1)
+		GuildMemberInfo guildMemberInfo = _0024WDC(p1);
+		if (p2)
 		{
 			guildMemberInfo.WeekDonationItem++;
 		}
@@ -104,43 +104,43 @@ public class GuildMembersDataContainerBase : IGuildMembersDataContainerBase
 		{
 			guildMemberInfo.WeekDonationCrystal++;
 		}
-		m_dsBase._0024uGd(_1: false);
+		m_dsBase._0024wHd(p1: false);
 	}
 
-	public void _0024gdC(string _1, int _1)
+	public void _0024beC(string p1, int p2)
 	{
-		GuildMemberInfo guildMemberInfo = _0024BdC(_1);
+		GuildMemberInfo guildMemberInfo = _0024WDC(p1);
 		if (guildMemberInfo != null)
 		{
-			guildMemberInfo.GuildBattleWeekScore += _1;
-			guildMemberInfo.GuildBattleSeasonScore += _1;
-			m_dsBase._0024uGd();
+			guildMemberInfo.GuildBattleWeekScore += p2;
+			guildMemberInfo.GuildBattleSeasonScore += p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024GdC(string _1)
+	public void _0024BeC(string p1)
 	{
-		GuildMemberInfo guildMemberInfo = _0024BdC(_1);
+		GuildMemberInfo guildMemberInfo = _0024WDC(p1);
 		if (guildMemberInfo != null)
 		{
 			guildMemberInfo.IsUrgeAttack = true;
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024hdC()
+	public void _0024ceC()
 	{
-		foreach (GuildMemberInfo item in _0024bdC())
+		foreach (GuildMemberInfo item in _0024wDC())
 		{
 			if (item != null)
 			{
 				item.IsUrgeAttack = true;
 			}
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024HdC()
+	public void _0024CeC()
 	{
 		foreach (GuildMemberInfo member in m_dsBase.m_members)
 		{
@@ -150,10 +150,10 @@ public class GuildMembersDataContainerBase : IGuildMembersDataContainerBase
 				member.GuildBattleWeekScore = 0;
 			}
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024idC()
+	public void _0024deC()
 	{
 		foreach (GuildMemberInfo member in m_dsBase.m_members)
 		{
@@ -164,10 +164,10 @@ public class GuildMembersDataContainerBase : IGuildMembersDataContainerBase
 				member.IsUrgeAttack = false;
 			}
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024IdC()
+	public void _0024DeC()
 	{
 		foreach (GuildMemberInfo member in m_dsBase.m_members)
 		{
@@ -180,17 +180,17 @@ public class GuildMembersDataContainerBase : IGuildMembersDataContainerBase
 				member.IsUrgeAttack = false;
 			}
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024jdC(string _1)
+	public void _0024eeC(string p1)
 	{
-		GuildMemberInfo guildMemberInfo = _0024BdC(_1);
+		GuildMemberInfo guildMemberInfo = _0024WDC(p1);
 		if (guildMemberInfo != null)
 		{
 			guildMemberInfo.GuildBattleStageBattleTimes++;
 			guildMemberInfo.GuildBattleSeasonBattleTimes++;
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 }

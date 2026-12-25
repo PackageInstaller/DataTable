@@ -25,18 +25,18 @@ public class GuildFetterDetailUIController : UIControllerBase
 		[AutoBind("./ScrollRect/ViewPort/Desc/Text", AutoBindAttribute.InitState.NotInit, false)]
 		protected Text m_desc;
 
-		public void UpdateView(ConfigDataGuildBattleFetterInfo _1, int _1)
+		public void UpdateView(ConfigDataGuildBattleFetterInfo p1, int p2)
 		{
-			m_title.text = _1.Title;
-			m_level.text = _1.UnlockActorCount.ToString();
-			m_desc.text = _1.Description;
-			m_mainUIState.SetToUIStateExtra((_1 < _1.UnlockActorCount) ? "Gray" : "Normal");
-			gameObject.SetActiveSafely(_1: true);
+			m_title.text = p1.Title;
+			m_level.text = p1.UnlockActorCount.ToString();
+			m_desc.text = p1.Description;
+			m_mainUIState.SetToUIStateExtra((p2 < p1.UnlockActorCount) ? "Gray" : "Normal");
+			gameObject.SetActiveSafely(p2: true);
 		}
 
 		public void Hide()
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -63,11 +63,11 @@ public class GuildFetterDetailUIController : UIControllerBase
 	[AutoBind("./Root/ListGroup/SkillDescItem", AutoBindAttribute.InitState.Inactive, false)]
 	protected GameObject m_skillDescItemPrefab;
 
-	public void UpdateFetterDescInfo(int _1, int _1)
+	public void UpdateFetterDescInfo(int p1, int p2)
 	{
 		m_mainUIState.SetToUIStateExtra("ShowNormal");
-		m_levelText.text = _1.ToString();
-		ConfigDataGuildFetterInfo configDataGuildFetterInfo = ConfigDataLoader.Instance.GetConfigDataGuildFetterInfo(_1);
+		m_levelText.text = p2.ToString();
+		ConfigDataGuildFetterInfo configDataGuildFetterInfo = ConfigDataLoader.Instance.GetConfigDataGuildFetterInfo(p1);
 		if (configDataGuildFetterInfo != null)
 		{
 			m_nameText.text = configDataGuildFetterInfo.FetterName;
@@ -80,7 +80,7 @@ public class GuildFetterDetailUIController : UIControllerBase
 		List<ConfigDataGuildBattleFetterInfo> list = new List<ConfigDataGuildBattleFetterInfo>();
 		foreach (KeyValuePair<int, ConfigDataGuildBattleFetterInfo> item2 in ConfigDataLoader.Instance.GetAllConfigDataGuildBattleFetterInfo())
 		{
-			if (item2.Value.FetterAttrType == (GuildBattleFetterAttrType)_1)
+			if (item2.Value.FetterAttrType == (GuildBattleFetterAttrType)p1)
 			{
 				list.Add(item2.Value);
 			}
@@ -92,7 +92,7 @@ public class GuildFetterDetailUIController : UIControllerBase
 				FetterDescItemUIController item = GameObjectUtility.AddControllerToGameObject<FetterDescItemUIController>(GameObjectInstanteUtil.Instantiate(m_skillDescItemPrefab, m_listGroup));
 				m_fetterDescCtrlList.Add(item);
 			}
-			m_fetterDescCtrlList.get_Item(num).UpdateView(list.get_Item(num), _1);
+			m_fetterDescCtrlList.get_Item(num).UpdateView(list.get_Item(num), p2);
 		}
 	}
 }

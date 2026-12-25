@@ -5,34 +5,34 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateFinishStatInfo
 {
 	[CompilerGenerated]
-	private int _0024HTA;
+	private int _0024AuA;
 
 	[CompilerGenerated]
-	private int _0024iTA;
+	private int _0024buA;
 
 	[CompilerGenerated]
-	private int _0024ITA;
+	private int _0024BuA;
 
 	[CompilerGenerated]
-	private int _0024jTA;
+	private int _0024cuA;
 
 	[CompilerGenerated]
-	private int _0024JTA;
+	private int _0024CuA;
 
 	[CompilerGenerated]
-	private int _0024kTA;
+	private int _0024duA;
 
 	public int TotalScore
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024HTA;
+			return _0024AuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HTA = value;
+			_0024AuA = value;
 		}
 	}
 
@@ -41,12 +41,12 @@ public class TearlessGateFinishStatInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024iTA;
+			return _0024buA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iTA = value;
+			_0024buA = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class TearlessGateFinishStatInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ITA;
+			return _0024BuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ITA = value;
+			_0024BuA = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class TearlessGateFinishStatInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jTA;
+			return _0024cuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jTA = value;
+			_0024cuA = value;
 		}
 	}
 
@@ -83,12 +83,12 @@ public class TearlessGateFinishStatInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JTA;
+			return _0024CuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JTA = value;
+			_0024CuA = value;
 		}
 	}
 
@@ -97,12 +97,12 @@ public class TearlessGateFinishStatInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kTA;
+			return _0024duA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kTA = value;
+			_0024duA = value;
 		}
 	}
 }

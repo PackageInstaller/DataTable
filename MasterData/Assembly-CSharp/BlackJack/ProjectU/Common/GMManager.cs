@@ -12,30 +12,30 @@ public class GMManager : MonoBehaviour
 
 	public GameObject mDebugConsolePrefab;
 
-	private Stats _0024gXA;
+	private Stats _0024ByA;
 
-	private GameObject _0024GXA;
+	private GameObject _0024cyA;
 
-	private CommonUIController _0024hXA;
+	private CommonUIController _0024CyA;
 
 	public bool mbFirstIn = true;
 
-	private static GMManager _0024HXA;
+	private static GMManager _0024dyA;
 
-	private bool _0024iXA;
+	private bool _0024DyA;
 
-	private GameObject _0024IXA;
+	private GameObject _0024eyA;
 
-	public static GMManager Instance => _0024HXA;
+	public static GMManager Instance => _0024dyA;
 
-	public bool IsOpen => _0024iXA;
+	public bool IsOpen => _0024DyA;
 
 	private void Awake()
 	{
-		_0024HXA = this;
+		_0024dyA = this;
 	}
 
-	public bool _0024dob()
+	public bool _0024jOb()
 	{
 		string serverSettingInfoValue = Singleton<ServerSettingManager>.Instance.GetServerSettingInfoValue(Singleton<ServerSettingManager>.Instance.GMMenuKey);
 		if (string.IsNullOrEmpty(serverSettingInfoValue))
@@ -49,96 +49,96 @@ public class GMManager : MonoBehaviour
 		return false;
 	}
 
-	public void _0024Dob()
+	public void _0024JOb()
 	{
 		if (mbFirstIn)
 		{
-			if (_0024dob())
+			if (_0024jOb())
 			{
-				_0024Eob();
-				_0024fob();
-				_0024Fob();
-				_0024gob();
+				_0024KOb();
+				_0024lOb();
+				_0024LOb();
+				_0024mOb();
 			}
 			mbFirstIn = false;
 		}
 	}
 
-	public void _0024eob()
+	public void _0024kOb()
 	{
-		if (_0024dob())
+		if (_0024jOb())
 		{
-			_0024iXA = !_0024iXA;
-			_0024Eob(_0024iXA);
-			_0024fob(_0024iXA);
-			_0024Fob(_0024iXA);
-			_0024gob(_0024iXA);
-			_0024hob(_0024iXA);
+			_0024DyA = !_0024DyA;
+			_0024KOb(_0024DyA);
+			_0024lOb(_0024DyA);
+			_0024LOb(_0024DyA);
+			_0024mOb(_0024DyA);
+			_0024nOb(_0024DyA);
 		}
 	}
 
-	public void _0024Eob(bool _1 = true)
+	public void _0024KOb(bool p1 = true)
 	{
-		if (_1)
+		if (p1)
 		{
-			if (_0024gXA == null)
+			if (_0024ByA == null)
 			{
-				_0024gXA = gameObject.GetOrAddComponent<Stats>();
+				_0024ByA = gameObject.GetOrAddComponent<Stats>();
 			}
-			_0024gXA.enabled = true;
+			_0024ByA.enabled = true;
 		}
-		else if (_0024gXA != null)
+		else if (_0024ByA != null)
 		{
-			_0024gXA.enabled = false;
-		}
-	}
-
-	public void _0024fob(bool _1 = true)
-	{
-		if (_0024Gob() != null)
-		{
-			_0024hXA.OpenDebugGUI(_1);
+			_0024ByA.enabled = false;
 		}
 	}
 
-	public void _0024Fob(bool _1 = true)
+	public void _0024lOb(bool p1 = true)
 	{
-		if (_1)
+		if (_0024MOb() != null)
 		{
-			if (_0024GXA == null && mCommandLinePrefab != null)
+			_0024CyA.OpenDebugGUI(p1);
+		}
+	}
+
+	public void _0024LOb(bool p1 = true)
+	{
+		if (p1)
+		{
+			if (_0024cyA == null && mCommandLinePrefab != null)
 			{
-				_0024GXA = Object.Instantiate(mCommandLinePrefab);
-				Object.DontDestroyOnLoad(_0024GXA);
+				_0024cyA = Object.Instantiate(mCommandLinePrefab);
+				Object.DontDestroyOnLoad(_0024cyA);
 			}
 		}
-		else if (_0024GXA != null)
+		else if (_0024cyA != null)
 		{
-			Object.Destroy(_0024GXA);
-			_0024GXA = null;
+			Object.Destroy(_0024cyA);
+			_0024cyA = null;
 		}
 	}
 
-	public void _0024gob(bool _1 = true)
+	public void _0024mOb(bool p1 = true)
 	{
 	}
 
-	private CommonUIController _0024Gob()
+	private CommonUIController _0024MOb()
 	{
-		if (_0024hXA == null && CommonUITask.Instance != null)
+		if (_0024CyA == null && CommonUITask.Instance != null)
 		{
-			_0024hXA = CommonUITask.Instance.m_mainCtrl;
+			_0024CyA = CommonUITask.Instance.m_mainCtrl;
 		}
-		return _0024hXA;
+		return _0024CyA;
 	}
 
-	public void _0024hob(bool _1 = true)
+	public void _0024nOb(bool p1 = true)
 	{
-		if (_1)
+		if (p1)
 		{
-			if (mDebugConsolePrefab != null && _0024IXA == null)
+			if (mDebugConsolePrefab != null && _0024eyA == null)
 			{
-				_0024IXA = Object.Instantiate(mDebugConsolePrefab);
-				Object.DontDestroyOnLoad(_0024IXA);
+				_0024eyA = Object.Instantiate(mDebugConsolePrefab);
+				Object.DontDestroyOnLoad(_0024eyA);
 			}
 			DebugCommandCustomExtension.GMReqMethod = (params string[] array) =>
 			{
@@ -152,7 +152,7 @@ public class GMManager : MonoBehaviour
 					{
 						array[0] = array[0].Substring(1).Trim();
 					}
-					if (!(_0024GXA != null) || !_0024iob(array))
+					if (!(_0024cyA != null) || !_0024oOb(array))
 					{
 						CommandLineModuleNet.GMCmd.SendGMCmdReq(string.Join(" ", array.Select((string text) => text.ToString()).ToArray()), null);
 					}
@@ -165,44 +165,44 @@ public class GMManager : MonoBehaviour
 		}
 		else
 		{
-			Object.DestroyImmediate(_0024IXA);
-			_0024IXA = null;
+			Object.DestroyImmediate(_0024eyA);
+			_0024eyA = null;
 		}
 	}
 
-	private void _0024Hob(params string[] _1)
+	private void _0024NOb(params string[] p1)
 	{
-		if (_1.Length == 0)
+		if (p1.Length == 0)
 		{
 			return;
 		}
-		if (_1[0].Trim().Equals("+"))
+		if (p1[0].Trim().Equals("+"))
 		{
-			_1 = _1.Skip(1).ToArray();
+			p1 = p1.Skip(1).ToArray();
 		}
-		else if (_1[0].Trim().StartsWith("+"))
+		else if (p1[0].Trim().StartsWith("+"))
 		{
-			_1[0] = _1[0].Substring(1).Trim();
+			p1[0] = p1[0].Substring(1).Trim();
 		}
-		if (!(_0024GXA != null) || !_0024iob(_1))
+		if (!(_0024cyA != null) || !_0024oOb(p1))
 		{
-			CommandLineModuleNet.GMCmd.SendGMCmdReq(string.Join(" ", _1.Select((string text) => text.ToString()).ToArray()), null);
+			CommandLineModuleNet.GMCmd.SendGMCmdReq(string.Join(" ", p1.Select((string text) => text.ToString()).ToArray()), null);
 		}
 	}
 
-	private bool _0024iob(string[] _1)
+	private bool _0024oOb(string[] p1)
 	{
-		if (_1.Length == 0)
+		if (p1.Length == 0)
 		{
 			return false;
 		}
 		CommandLineModuleNet commandLineModuleNet = null;
-		CommandLineModule[] componentsInChildren = _0024GXA.GetComponent<CommandLineCore>().transform.Find("CLIU-Modules").GetComponentsInChildren<CommandLineModule>();
+		CommandLineModule[] componentsInChildren = _0024cyA.GetComponent<CommandLineCore>().transform.Find("CLIU-Modules").GetComponentsInChildren<CommandLineModule>();
 		foreach (CommandLineModule commandLineModule in componentsInChildren)
 		{
-			if (commandLineModule.commands.ContainsKey(_1[0]))
+			if (commandLineModule.commands.ContainsKey(p1[0]))
 			{
-				commandLineModule.commands.get_Item(_1[0])(_1.Skip(1).ToArray());
+				commandLineModule.commands.get_Item(p1[0])(p1.Skip(1).ToArray());
 				return true;
 			}
 			if (commandLineModule is CommandLineModuleNet)
@@ -212,7 +212,7 @@ public class GMManager : MonoBehaviour
 		}
 		if (commandLineModuleNet != null)
 		{
-			commandLineModuleNet.C_Handle(_1);
+			commandLineModuleNet.C_Handle(p1);
 			return true;
 		}
 		return false;

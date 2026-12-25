@@ -41,20 +41,20 @@ public class FaBaoSlotLittleIconUIController : UIControllerBase
 		}
 	}
 
-	public static FaBaoSlotLittleIconUIController CreateItemIcon(Transform _1)
+	public static FaBaoSlotLittleIconUIController CreateItemIcon(Transform p1)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_faBaoSoulSlotLittleIconPrefab), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_faBaoSoulSlotLittleIconPrefab), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		return GameObjectUtility.AddControllerToGameObject<FaBaoSlotLittleIconUIController>(gameObject);
 	}
 
-	public void ShowItem(int _1, FaBaoActor _1)
+	public void ShowItem(int p1, FaBaoActor p2)
 	{
-		m_slotId = _1;
-		m_faBaoActor = _1;
-		m_slotConf = ConfigDataLoader.Instance.GetConfigDataFaBaoSoulSlotInfo(_1);
-		m_slotInfo = _1._0024wNC(_1, out m_soulType);
+		m_slotId = p1;
+		m_faBaoActor = p2;
+		m_slotConf = ConfigDataLoader.Instance.GetConfigDataFaBaoSoulSlotInfo(p1);
+		m_slotInfo = p2._0024UOC(p1, out m_soulType);
 		ShowInternal();
 	}
 
@@ -67,15 +67,15 @@ public class FaBaoSlotLittleIconUIController : UIControllerBase
 	{
 		if (!IsUnlock)
 		{
-			int  = 0;
-			bool flag = GameStaticVar.gamePlayer._0024hSD(m_faBaoActor, m_slotConf.GetPointLevelInfo(m_slotInfo.PointLevel + 1).PreCondInfoList, out );
-			m_panelState.SetToUIStateExtra(flag ? "Gray" : "Lock", true);
+			int p = 0;
+			bool flag = GameStaticVar.gamePlayer._0024jTD(m_faBaoActor, m_slotConf.GetPointLevelInfo(m_slotInfo.PointLevel + 1).PreCondInfoList, out p);
+			m_panelState.SetToUIStateExtra(flag ? "Gray" : "Lock", p2: true);
 			if (!string.IsNullOrEmpty(m_slotConf.SlotIcon))
 			{
 				m_imageIcon.sprite = AssetUtility.GetSprite(m_slotConf.SlotIcon);
 			}
 			m_text.text = "0/" + m_slotConf.PointExtInfos.Count;
-			m_imageIcon.SetActiveSafely(_1: true);
+			m_imageIcon.SetActiveSafely(p2: true);
 		}
 		else
 		{

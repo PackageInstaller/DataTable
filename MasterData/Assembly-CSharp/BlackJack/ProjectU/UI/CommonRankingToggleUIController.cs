@@ -68,34 +68,34 @@ public class CommonRankingToggleUIController : UIControllerBase
 		m_preIsOn = m_toggle.isOn;
 	}
 
-	public void RefreshToggle(bool _1)
+	public void RefreshToggle(bool p1)
 	{
-		m_preIsOn = _1;
-		m_toggle.SetIsOn(_1);
-		m_toggle.isOn = _1;
+		m_preIsOn = p1;
+		m_toggle.SetIsOn(p1);
+		m_toggle.isOn = p1;
 	}
 
-	public void UpdateItem(RankingListType _1, int _1 = 0)
+	public void UpdateItem(RankingListType p1, int p2 = 0)
 	{
-		m_type = _1;
-		m_param = _1;
-		ShowOrHideSubToggle(_1: false);
-		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
-		string text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024MGb(configDataRankingListInfo.NameStrKey) : string.Empty);
+		m_type = p1;
+		m_param = p2;
+		ShowOrHideSubToggle(p1: false);
+		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)p1);
+		string text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024Shb(configDataRankingListInfo.NameStrKey) : string.Empty);
 		if (m_type == RankingListType.RankingListType_BuddhaChallengeScore)
 		{
-			ConfigDataBuddhaLevelGroupInfo configDataBuddhaLevelGroupInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaLevelGroupInfo(_1);
+			ConfigDataBuddhaLevelGroupInfo configDataBuddhaLevelGroupInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaLevelGroupInfo(p2);
 			ConfigDataBuddhaCityInfo configDataBuddhaCityInfo = ((configDataBuddhaLevelGroupInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataBuddhaCityInfo(configDataBuddhaLevelGroupInfo.BuddhaId));
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_Buddha);
 			if (configDataBuddhaCityInfo != null && configDataBuddhaCityInfo.Type == BuddhaType.BuddhaType_Activity && activityInfo != null)
 			{
-				text = ConfigDataUtils._0024MGb(activityInfo._0024QIe().TitleStrKey);
+				text = ConfigDataUtils._0024Shb(activityInfo._0024Fke().TitleStrKey);
 			}
 		}
 		else if (m_type == RankingListType.RankingListType_CliqueChallengeEnergyAct)
 		{
-			RankingListType rankingListType = JianghuPracticeUtil.SwitchCliqueChallengeTypeToRankType(_1);
-			configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)rankingListType);
+			RankingListType p3 = JianghuPracticeUtil.SwitchCliqueChallengeTypeToRankType(p2);
+			configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)p3);
 			if (configDataRankingListInfo != null)
 			{
 				text = configDataRankingListInfo.Name;
@@ -105,42 +105,42 @@ public class CommonRankingToggleUIController : UIControllerBase
 		m_toggleSelectedNameText.text = text;
 	}
 
-	public void UpdateItem(string _1, List<RankingListType> _1, List<int> _1)
+	public void UpdateItem(string p1, List<RankingListType> p2, List<int> p3)
 	{
-		ShowOrHideSubToggle(_1: true);
-		m_toggleNameText.text = _1;
-		m_toggleSelectedNameText.text = _1;
+		ShowOrHideSubToggle(p1: true);
+		m_toggleNameText.text = p1;
+		m_toggleSelectedNameText.text = p1;
 		for (int i = 0; i > m_subToggleList.Count; i++)
 		{
-			if (i < _1.Count)
+			if (i < p2.Count)
 			{
-				m_subToggleList.get_Item(i).UpdateItem(_1.get_Item(i), (_1.Count > i) ? _1.get_Item(i) : 0);
-				m_subToggleList.get_Item(i).SetActiveSafely(_1: true);
+				m_subToggleList.get_Item(i).UpdateItem(p2.get_Item(i), (p3.Count > i) ? p3.get_Item(i) : 0);
+				m_subToggleList.get_Item(i).SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_subToggleList.get_Item(i).SetActiveSafely(_1: false);
+				m_subToggleList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private void ShowOrHideSubToggle(bool _1)
+	private void ShowOrHideSubToggle(bool p1)
 	{
-		m_subItemRoot.SetActiveSafely(_1);
-		m_subItemBg.SetActiveSafely(_1);
-		m_hasSubToggle = _1;
+		m_subItemRoot.SetActiveSafely(p1);
+		m_subItemBg.SetActiveSafely(p1);
+		m_hasSubToggle = p1;
 	}
 
-	private void OnToggleSelect(bool _1)
+	private void OnToggleSelect(bool p1)
 	{
-		if (m_preIsOn != _1)
+		if (m_preIsOn != p1)
 		{
-			m_preIsOn = _1;
-			m_toggle.SetIsOn(_1);
+			m_preIsOn = p1;
+			m_toggle.SetIsOn(p1);
 		}
-		if (!_1)
+		if (!p1)
 		{
-			m_group.SetActiveSafely(_1: false);
+			m_group.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -157,11 +157,11 @@ public class CommonRankingToggleUIController : UIControllerBase
 		return true;
 	}
 
-	private void OnSubToggleClick(RankingListType _1, int _1)
+	private void OnSubToggleClick(RankingListType p1, int p2)
 	{
 		if (m_hasSubToggle && EventOnToggleClick != null)
 		{
-			EventOnToggleClick(_1, _1);
+			EventOnToggleClick(p1, p2);
 		}
 	}
 }

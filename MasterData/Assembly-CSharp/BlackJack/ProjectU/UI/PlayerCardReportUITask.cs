@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class PlayerCardReportUITask(string _1) : UITask(typeof(PlayerCardReportUITask).Name)
+public class PlayerCardReportUITask(string p1) : UITask(typeof(PlayerCardReportUITask).Name)
 {
 	private Dictionary<CharacterShowSwitchType, bool> m_tmpDic = new Dictionary<CharacterShowSwitchType, bool>();
 
@@ -42,11 +42,11 @@ public class PlayerCardReportUITask(string _1) : UITask(typeof(PlayerCardReportU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PlayerCardReportUITask StartUITask(UIIntent _1, BusinessCard _1)
+	public static PlayerCardReportUITask StartUITask(UIIntent p1, BusinessCard p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(PlayerCardReportUITask).Name);
-		uIIntentReturnable.SetParam("BusinessCard", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is PlayerCardReportUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(PlayerCardReportUITask).Name);
+		uIIntentReturnable.SetParam("BusinessCard", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is PlayerCardReportUITask result))
 		{
 			Debug.LogError("start PlayerCardReportUITask error! ");
 			return null;
@@ -54,10 +54,10 @@ public class PlayerCardReportUITask(string _1) : UITask(typeof(PlayerCardReportU
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -70,10 +70,10 @@ public class PlayerCardReportUITask(string _1) : UITask(typeof(PlayerCardReportU
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -135,9 +135,9 @@ public class PlayerCardReportUITask(string _1) : UITask(typeof(PlayerCardReportU
 		base.ClearAllContextAndRes();
 	}
 
-	private void OnShowHistoryCb(UIControllerBase _1)
+	private void OnShowHistoryCb(UIControllerBase p1)
 	{
-		bool flag = m_arenaInfos.Summary._0024Tib(PeakArenaFlag.HistoryRecord);
+		bool flag = m_arenaInfos.Summary._0024ZIb(PeakArenaFlag.HistoryRecord);
 		string userId = m_arenaInfos.Summary.UserId;
 		if (flag)
 		{
@@ -161,22 +161,22 @@ public class PlayerCardReportUITask(string _1) : UITask(typeof(PlayerCardReportU
 		{
 			PlayUIProcess(m_mainCtrl.CreateUIProcess());
 		}
-		m_mainCtrl.ShowHeroToggle(_1: true);
-		m_mainCtrl.ShowZhuLuToggle(_1: true);
+		m_mainCtrl.ShowHeroToggle(p1: true);
+		m_mainCtrl.ShowZhuLuToggle(p1: true);
 		m_mainCtrl.SetData(m_arenaInfos);
-		if (!m_arenaInfos.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024ojD()))
+		if (!m_arenaInfos.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024qkD()))
 		{
-			m_mainCtrl.ShowHeroToggle(_1: false);
+			m_mainCtrl.ShowHeroToggle(p1: false);
 			m_mainCtrl.SwitchAndUpdateReportUI();
 		}
-		else if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_PeakArena, _1: false))
+		else if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_PeakArena, p2: false))
 		{
-			m_mainCtrl.ShowZhuLuToggle(_1: false);
+			m_mainCtrl.ShowZhuLuToggle(p1: false);
 			m_mainCtrl.SwitchAndUpdateCharSettingUI();
 		}
 		else if (m_arenaInfos.CardInfo.PeakArenaInfos.Count == 0)
 		{
-			m_mainCtrl.ShowZhuLuToggle(_1: false);
+			m_mainCtrl.ShowZhuLuToggle(p1: false);
 			m_mainCtrl.SwitchAndUpdateCharSettingUI();
 		}
 		else
@@ -189,46 +189,46 @@ public class PlayerCardReportUITask(string _1) : UITask(typeof(PlayerCardReportU
 	{
 	}
 
-	private void OnCloseCb(UIControllerBase _1)
+	private void OnCloseCb(UIControllerBase p1)
 	{
 		Stop();
 	}
 
-	private void OnZhuLuToggleClick(UIControllerBase _1)
+	private void OnZhuLuToggleClick(UIControllerBase p1)
 	{
 		m_mainCtrl.SwitchAndUpdateReportUI();
 	}
 
-	private void OnHeroToggleClick(UIControllerBase _1)
+	private void OnHeroToggleClick(UIControllerBase p1)
 	{
 		m_mainCtrl.SwitchAndUpdateCharSettingUI();
 	}
 
-	private void OnHeroSettingClick(PlayerCardHeroSettingItemUI _1, bool _1)
+	private void OnHeroSettingClick(PlayerCardHeroSettingItemUI p1, bool p2)
 	{
-		_1.SetIsShow(_1);
+		p1.SetIsShow(p2);
 		if (IsNeedUpdateCharSetting())
 		{
 			StartUpdateCharSettingNetTask(null);
 		}
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_arenaInfos = _1.GetClassParam<BusinessCard>("BusinessCard");
+			m_arenaInfos = p1.GetClassParam<BusinessCard>("BusinessCard");
 		}
 	}
 
-	private void PlayerInfoUIController_OnSelectedPeakArenaIndexSet(PlayerCardReportItem2UIController _1, bool _1)
+	private void PlayerInfoUIController_OnSelectedPeakArenaIndexSet(PlayerCardReportItem2UIController p1, bool p2)
 	{
-		int num = _1.m_index;
-		if (_1)
+		int p3 = p1.m_index;
+		if (p2)
 		{
-			num = -1;
+			p3 = -1;
 		}
-		SelectedPeakArenaIndexSetNetTask selectedPeakArenaIndexSetNetTask = new SelectedPeakArenaIndexSetNetTask(num);
+		SelectedPeakArenaIndexSetNetTask selectedPeakArenaIndexSetNetTask = new SelectedPeakArenaIndexSetNetTask(p3);
 		selectedPeakArenaIndexSetNetTask.EventOnStop += (Task task) =>
 		{
 			SelectedPeakArenaIndexSetNetTask selectedPeakArenaIndexSetNetTask2 = task as SelectedPeakArenaIndexSetNetTask;
@@ -244,17 +244,17 @@ public class PlayerCardReportUITask(string _1) : UITask(typeof(PlayerCardReportU
 		selectedPeakArenaIndexSetNetTask.Start();
 	}
 
-	public void StartBusinessCardNetTask(string _1)
+	public void StartBusinessCardNetTask(string p1)
 	{
-		BusinessCardGetNetTask businessCardGetNetTask = new BusinessCardGetNetTask(_1);
+		BusinessCardGetNetTask businessCardGetNetTask = new BusinessCardGetNetTask(p1);
 		businessCardGetNetTask.EventOnStop += (Task task) =>
 		{
 			BusinessCardGetNetTask businessCardGetNetTask2 = task as BusinessCardGetNetTask;
 			if (businessCardGetNetTask2.Result == 0)
 			{
-				BusinessCard businessCard = (m_arenaInfos = businessCardGetNetTask2.BusinessCard);
+				BusinessCard p2 = (m_arenaInfos = businessCardGetNetTask2.BusinessCard);
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024VNb(EventID.BusinessCard_InfoChg, businessCard);
+				Singleton<EventManager>.Instance._0024BOb(EventID.BusinessCard_InfoChg, p2);
 			}
 			else
 			{
@@ -266,13 +266,13 @@ public class PlayerCardReportUITask(string _1) : UITask(typeof(PlayerCardReportU
 
 	private bool IsNeedUpdateCharSetting()
 	{
-		if (!m_arenaInfos.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024ojD()))
+		if (!m_arenaInfos.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024qkD()))
 		{
 			return false;
 		}
 		foreach (PlayerCardHeroSettingItemUI charSettingItemUI in m_mainCtrl.m_charSettingItemUIList)
 		{
-			if (GameStaticVar.gamePlayer._0024yjD(charSettingItemUI.m_characterShowSwitchType) != charSettingItemUI.m_isShow)
+			if (GameStaticVar.gamePlayer._0024aKD(charSettingItemUI.m_characterShowSwitchType) != charSettingItemUI.m_isShow)
 			{
 				return true;
 			}
@@ -280,7 +280,7 @@ public class PlayerCardReportUITask(string _1) : UITask(typeof(PlayerCardReportU
 		return false;
 	}
 
-	private void StartUpdateCharSettingNetTask(Action<bool> _1)
+	private void StartUpdateCharSettingNetTask(Action<bool> p1)
 	{
 		m_tmpDic.Clear();
 		foreach (PlayerCardHeroSettingItemUI charSettingItemUI in m_mainCtrl.m_charSettingItemUIList)
@@ -292,22 +292,22 @@ public class PlayerCardReportUITask(string _1) : UITask(typeof(PlayerCardReportU
 		{
 			if (!(task is UpdatePlayerCharacterShowStateNetTask updatePlayerCharacterShowStateNetTask2))
 			{
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1(obj: false);
+					p1(obj: false);
 				}
 			}
 			else if (updatePlayerCharacterShowStateNetTask2.Result != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(updatePlayerCharacterShowStateNetTask2.Result);
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1(obj: false);
+					p1(obj: false);
 				}
 			}
-			else if (_1 != null)
+			else if (p1 != null)
 			{
-				_1(obj: true);
+				p1(obj: true);
 			}
 		};
 		updatePlayerCharacterShowStateNetTask.Start();

@@ -7,37 +7,37 @@ namespace BlackJack.ProjectU.Common;
 public class AbysslChallengeNewGlobalInfo : CacheObject
 {
 	[CompilerGenerated]
-	private bool _0024TX;
+	private bool _0024ky;
 
 	[CompilerGenerated]
-	private int _0024uX;
+	private int _0024Ky;
 
 	[CompilerGenerated]
-	private int _0024UX;
+	private int _0024ly;
 
 	[CompilerGenerated]
-	private DateTime _0024vX;
+	private DateTime _0024Ly;
 
 	[CompilerGenerated]
-	private int _0024VX;
+	private int _0024my;
 
 	[CompilerGenerated]
-	private AbyssChallengeRoundGlobalInfo _0024wX;
+	private AbyssChallengeRoundGlobalInfo _0024My;
 
 	[CompilerGenerated]
-	private List<AbyssChallengeRoundGlobalInfo> _0024WX;
+	private List<AbyssChallengeRoundGlobalInfo> _0024ny;
 
 	public bool IsLoopReset
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024TX;
+			return _0024ky;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TX = value;
+			_0024ky = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class AbysslChallengeNewGlobalInfo : CacheObject
 		[CompilerGenerated]
 		get
 		{
-			return _0024uX;
+			return _0024Ky;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uX = value;
+			_0024Ky = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class AbysslChallengeNewGlobalInfo : CacheObject
 		[CompilerGenerated]
 		get
 		{
-			return _0024UX;
+			return _0024ly;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UX = value;
+			_0024ly = value;
 		}
 	}
 
@@ -74,12 +74,12 @@ public class AbysslChallengeNewGlobalInfo : CacheObject
 		[CompilerGenerated]
 		get
 		{
-			return _0024vX;
+			return _0024Ly;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vX = value;
+			_0024Ly = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class AbysslChallengeNewGlobalInfo : CacheObject
 		[CompilerGenerated]
 		get
 		{
-			return _0024VX;
+			return _0024my;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VX = value;
+			_0024my = value;
 		}
 	}
 
@@ -102,12 +102,12 @@ public class AbysslChallengeNewGlobalInfo : CacheObject
 		[CompilerGenerated]
 		get
 		{
-			return _0024wX;
+			return _0024My;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wX = value;
+			_0024My = value;
 		}
 	}
 
@@ -116,12 +116,12 @@ public class AbysslChallengeNewGlobalInfo : CacheObject
 		[CompilerGenerated]
 		get
 		{
-			return _0024WX;
+			return _0024ny;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WX = value;
+			_0024ny = value;
 		}
 	}
 
@@ -130,7 +130,7 @@ public class AbysslChallengeNewGlobalInfo : CacheObject
 		RoundHistory = new List<AbyssChallengeRoundGlobalInfo>();
 	}
 
-	public int _0024Zdb()
+	public int _0024feb()
 	{
 		int roundSeedId = RoundSeedId + 1;
 		RoundSeedId = roundSeedId;
@@ -138,7 +138,7 @@ public class AbysslChallengeNewGlobalInfo : CacheObject
 		return RoundSeedId;
 	}
 
-	public int _0024aDb()
+	public int _0024Feb()
 	{
 		int rankTypeP = RankTypeP1 + 1;
 		RankTypeP1 = rankTypeP;

@@ -13,17 +13,17 @@ public class FlopGameGridDoorItemUIController : FlopGameGridItemUIBaseController
 	{
 		Pos = m_gridInfo.Pos;
 		_ = m_gridInfo.GridState;
-		if (!GameStaticVar.gamePlayer._0024Bce(m_gridInfo.Pos, m_gridInfo.EventId, 0, out var _))
+		if (!GameStaticVar.gamePlayer._0024Dde(m_gridInfo.Pos, m_gridInfo.EventId, 0, out var _))
 		{
-			m_panelState.SetToUIStateExtra("Lock", true);
+			m_panelState.SetToUIStateExtra("Lock", p2: true);
 		}
 		else
 		{
-			m_panelState.SetToUIStateExtra("Normal", true);
+			m_panelState.SetToUIStateExtra("Normal", p2: true);
 		}
 	}
 
-	public override void ShowOpenAni(Action _1)
+	public override void ShowOpenAni(Action p1)
 	{
 	}
 }

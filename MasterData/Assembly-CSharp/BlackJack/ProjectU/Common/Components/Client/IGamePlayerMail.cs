@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerMail : IGamePlayerMailBase
 {
-	void _0024tXd(List<Mail> _1);
+	void _0024vYd(List<Mail> p1);
 
-	void _0024TXd();
+	void _0024VYd();
 
-	bool _0024uXd(out int _1);
+	bool _0024wYd(out int p1);
 
-	void _0024UXd(List<ulong> _1);
+	void _0024WYd(List<ulong> p1);
 }

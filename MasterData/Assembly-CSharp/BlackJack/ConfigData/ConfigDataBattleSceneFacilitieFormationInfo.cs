@@ -81,15 +81,15 @@ public sealed class ConfigDataBattleSceneFacilitieFormationInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleSceneFacilitieFormationInfo(ConfigDataBattleSceneFacilitieFormationInfo _1)
+	public ConfigDataBattleSceneFacilitieFormationInfo(ConfigDataBattleSceneFacilitieFormationInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		AttackFacilitieList_ = _1.AttackFacilitieList_.Clone();
-		DefendFacilitieList_ = _1.DefendFacilitieList_.Clone();
-		AttackAreaForFacilitie_ = _1.AttackAreaForFacilitie_.Clone();
-		DefendAreaForFacilitie_ = _1.DefendAreaForFacilitie_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		AttackFacilitieList_ = p1.AttackFacilitieList_.Clone();
+		DefendFacilitieList_ = p1.DefendFacilitieList_.Clone();
+		AttackAreaForFacilitie_ = p1.AttackAreaForFacilitie_.Clone();
+		DefendAreaForFacilitie_ = p1.DefendAreaForFacilitie_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -99,43 +99,43 @@ public sealed class ConfigDataBattleSceneFacilitieFormationInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleSceneFacilitieFormationInfo);
+		return Equals(p1 as ConfigDataBattleSceneFacilitieFormationInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleSceneFacilitieFormationInfo _1)
+	public bool Equals(ConfigDataBattleSceneFacilitieFormationInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!AttackFacilitieList_.Equals(_1.AttackFacilitieList_))
+		if (!AttackFacilitieList_.Equals(p1.AttackFacilitieList_))
 		{
 			return false;
 		}
-		if (!DefendFacilitieList_.Equals(_1.DefendFacilitieList_))
+		if (!DefendFacilitieList_.Equals(p1.DefendFacilitieList_))
 		{
 			return false;
 		}
-		if (!AttackAreaForFacilitie_.Equals(_1.AttackAreaForFacilitie_))
+		if (!AttackAreaForFacilitie_.Equals(p1.AttackAreaForFacilitie_))
 		{
 			return false;
 		}
-		if (!DefendAreaForFacilitie_.Equals(_1.DefendAreaForFacilitie_))
+		if (!DefendAreaForFacilitie_.Equals(p1.DefendAreaForFacilitie_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,20 +164,20 @@ public sealed class ConfigDataBattleSceneFacilitieFormationInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		AttackFacilitieList_.WriteTo(_1, _repeated_AttackFacilitieList_codec);
-		DefendFacilitieList_.WriteTo(_1, _repeated_DefendFacilitieList_codec);
-		AttackAreaForFacilitie_.WriteTo(_1, _repeated_AttackAreaForFacilitie_codec);
-		DefendAreaForFacilitie_.WriteTo(_1, _repeated_DefendAreaForFacilitie_codec);
+		AttackFacilitieList_.WriteTo(p1, _repeated_AttackFacilitieList_codec);
+		DefendFacilitieList_.WriteTo(p1, _repeated_DefendFacilitieList_codec);
+		AttackAreaForFacilitie_.WriteTo(p1, _repeated_AttackAreaForFacilitie_codec);
+		DefendAreaForFacilitie_.WriteTo(p1, _repeated_DefendAreaForFacilitie_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -201,20 +201,20 @@ public sealed class ConfigDataBattleSceneFacilitieFormationInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleSceneFacilitieFormationInfo _1)
+	public void MergeFrom(ConfigDataBattleSceneFacilitieFormationInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (AttackFacilitieList_ == CommonFields.DefaultInts)
 		{
 			AttackFacilitieList_ = CommonFields.TempInts;
-			AttackFacilitieList_.Add(_1.AttackFacilitieList_);
+			AttackFacilitieList_.Add(p1.AttackFacilitieList_);
 			if (AttackFacilitieList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -226,12 +226,12 @@ public sealed class ConfigDataBattleSceneFacilitieFormationInfo : IMessage<Confi
 		}
 		else
 		{
-			AttackFacilitieList_.Add(_1.AttackFacilitieList_);
+			AttackFacilitieList_.Add(p1.AttackFacilitieList_);
 		}
 		if (DefendFacilitieList_ == CommonFields.DefaultInts)
 		{
 			DefendFacilitieList_ = CommonFields.TempInts;
-			DefendFacilitieList_.Add(_1.DefendFacilitieList_);
+			DefendFacilitieList_.Add(p1.DefendFacilitieList_);
 			if (DefendFacilitieList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -243,12 +243,12 @@ public sealed class ConfigDataBattleSceneFacilitieFormationInfo : IMessage<Confi
 		}
 		else
 		{
-			DefendFacilitieList_.Add(_1.DefendFacilitieList_);
+			DefendFacilitieList_.Add(p1.DefendFacilitieList_);
 		}
 		if (AttackAreaForFacilitie_ == CommonFields.DefaultGridPositions)
 		{
 			AttackAreaForFacilitie_ = CommonFields.TempGridPositions;
-			AttackAreaForFacilitie_.Add(_1.AttackAreaForFacilitie_);
+			AttackAreaForFacilitie_.Add(p1.AttackAreaForFacilitie_);
 			if (AttackAreaForFacilitie_.Count != 0)
 			{
 				CommonFields.TempGridPositions = new RepeatedField<GridPosition>();
@@ -260,12 +260,12 @@ public sealed class ConfigDataBattleSceneFacilitieFormationInfo : IMessage<Confi
 		}
 		else
 		{
-			AttackAreaForFacilitie_.Add(_1.AttackAreaForFacilitie_);
+			AttackAreaForFacilitie_.Add(p1.AttackAreaForFacilitie_);
 		}
 		if (DefendAreaForFacilitie_ == CommonFields.DefaultGridPositions)
 		{
 			DefendAreaForFacilitie_ = CommonFields.TempGridPositions;
-			DefendAreaForFacilitie_.Add(_1.DefendAreaForFacilitie_);
+			DefendAreaForFacilitie_.Add(p1.DefendAreaForFacilitie_);
 			if (DefendAreaForFacilitie_.Count != 0)
 			{
 				CommonFields.TempGridPositions = new RepeatedField<GridPosition>();
@@ -277,31 +277,31 @@ public sealed class ConfigDataBattleSceneFacilitieFormationInfo : IMessage<Confi
 		}
 		else
 		{
-			DefendAreaForFacilitie_.Add(_1.DefendAreaForFacilitie_);
+			DefendAreaForFacilitie_.Add(p1.DefendAreaForFacilitie_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (AttackFacilitieList_ == CommonFields.DefaultInts)
 				{
 					AttackFacilitieList_ = CommonFields.TempInts;
-					AttackFacilitieList_.AddEntriesFrom(_1, _repeated_AttackFacilitieList_codec);
+					AttackFacilitieList_.AddEntriesFrom(p1, _repeated_AttackFacilitieList_codec);
 					if (AttackFacilitieList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -313,7 +313,7 @@ public sealed class ConfigDataBattleSceneFacilitieFormationInfo : IMessage<Confi
 				}
 				else
 				{
-					AttackFacilitieList_.AddEntriesFrom(_1, _repeated_AttackFacilitieList_codec);
+					AttackFacilitieList_.AddEntriesFrom(p1, _repeated_AttackFacilitieList_codec);
 				}
 				break;
 			case 32u:
@@ -321,7 +321,7 @@ public sealed class ConfigDataBattleSceneFacilitieFormationInfo : IMessage<Confi
 				if (DefendFacilitieList_ == CommonFields.DefaultInts)
 				{
 					DefendFacilitieList_ = CommonFields.TempInts;
-					DefendFacilitieList_.AddEntriesFrom(_1, _repeated_DefendFacilitieList_codec);
+					DefendFacilitieList_.AddEntriesFrom(p1, _repeated_DefendFacilitieList_codec);
 					if (DefendFacilitieList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -333,14 +333,14 @@ public sealed class ConfigDataBattleSceneFacilitieFormationInfo : IMessage<Confi
 				}
 				else
 				{
-					DefendFacilitieList_.AddEntriesFrom(_1, _repeated_DefendFacilitieList_codec);
+					DefendFacilitieList_.AddEntriesFrom(p1, _repeated_DefendFacilitieList_codec);
 				}
 				break;
 			case 42u:
 				if (AttackAreaForFacilitie_ == CommonFields.DefaultGridPositions)
 				{
 					AttackAreaForFacilitie_ = CommonFields.TempGridPositions;
-					AttackAreaForFacilitie_.AddEntriesFrom(_1, _repeated_AttackAreaForFacilitie_codec);
+					AttackAreaForFacilitie_.AddEntriesFrom(p1, _repeated_AttackAreaForFacilitie_codec);
 					if (AttackAreaForFacilitie_.Count != 0)
 					{
 						CommonFields.TempGridPositions = new RepeatedField<GridPosition>();
@@ -352,14 +352,14 @@ public sealed class ConfigDataBattleSceneFacilitieFormationInfo : IMessage<Confi
 				}
 				else
 				{
-					AttackAreaForFacilitie_.AddEntriesFrom(_1, _repeated_AttackAreaForFacilitie_codec);
+					AttackAreaForFacilitie_.AddEntriesFrom(p1, _repeated_AttackAreaForFacilitie_codec);
 				}
 				break;
 			case 50u:
 				if (DefendAreaForFacilitie_ == CommonFields.DefaultGridPositions)
 				{
 					DefendAreaForFacilitie_ = CommonFields.TempGridPositions;
-					DefendAreaForFacilitie_.AddEntriesFrom(_1, _repeated_DefendAreaForFacilitie_codec);
+					DefendAreaForFacilitie_.AddEntriesFrom(p1, _repeated_DefendAreaForFacilitie_codec);
 					if (DefendAreaForFacilitie_.Count != 0)
 					{
 						CommonFields.TempGridPositions = new RepeatedField<GridPosition>();
@@ -371,7 +371,7 @@ public sealed class ConfigDataBattleSceneFacilitieFormationInfo : IMessage<Confi
 				}
 				else
 				{
-					DefendAreaForFacilitie_.AddEntriesFrom(_1, _repeated_DefendAreaForFacilitie_codec);
+					DefendAreaForFacilitie_.AddEntriesFrom(p1, _repeated_DefendAreaForFacilitie_codec);
 				}
 				break;
 			}

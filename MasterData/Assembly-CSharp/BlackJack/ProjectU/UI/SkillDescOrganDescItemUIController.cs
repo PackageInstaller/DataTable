@@ -19,12 +19,12 @@ public class SkillDescOrganDescItemUIController : SKillDescItemBase
 		m_text.OnLinkClick.AddListener(EventOnClickLinkText);
 	}
 
-	public void RefreshUI(ConfigDataSelfBuildSectOrganLevelInfo _1)
+	public void RefreshUI(ConfigDataSelfBuildSectOrganLevelInfo p1)
 	{
-		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1.Feature);
+		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1.Feature);
 		if (configDataPassiveSkillInfo == null)
 		{
-			Debug.LogError($"featureInfo==null FeatureId:{_1.Feature}");
+			Debug.LogError($"featureInfo==null FeatureId:{p1.Feature}");
 		}
 		else
 		{

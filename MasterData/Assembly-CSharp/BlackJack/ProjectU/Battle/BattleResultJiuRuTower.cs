@@ -21,11 +21,11 @@ public class BattleResultJiuRuTower : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_towerType = (JiuruTowerType)GameStaticVar.gamePlayer._0024IJd(0);
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(1);
-		m_subLevelId = GameStaticVar.gamePlayer._0024IJd(2);
+		m_towerType = (JiuruTowerType)GameStaticVar.gamePlayer._0024KKd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(1);
+		m_subLevelId = GameStaticVar.gamePlayer._0024KKd(2);
 		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(m_levelId);
-		m_attackLastLevel = configDataJiuruTowerLevelInfo.Level > GameStaticVar.gamePlayer._0024gAe(m_towerType);
+		m_attackLastLevel = configDataJiuruTowerLevelInfo.Level > GameStaticVar.gamePlayer._0024iBe(m_towerType);
 	}
 
 	protected override bool IsLevelCompleted()
@@ -54,9 +54,9 @@ public class BattleResultJiuRuTower : BattleResultLocal
 		return false;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		JiuRuTowerStartBattleNetTask jiuRuTowerStartBattleNetTask = _1 as JiuRuTowerStartBattleNetTask;
+		JiuRuTowerStartBattleNetTask jiuRuTowerStartBattleNetTask = p1 as JiuRuTowerStartBattleNetTask;
 		HandleRestartBattleNetTask(jiuRuTowerStartBattleNetTask.IsNetworkError, jiuRuTowerStartBattleNetTask.Result);
 	}
 

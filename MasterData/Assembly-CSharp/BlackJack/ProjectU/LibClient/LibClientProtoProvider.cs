@@ -3879,6 +3879,62 @@ public class LibClientProtoProvider : IProtoProvider
 
 	public const int MsgId_CharacterStarCrystalReforgeReq = 2993;
 
+	public const int MsgId_MajorBattleFieldRunStartReq = 2994;
+
+	public const int MsgId_MajorBattleFieldRunStartAck = 2995;
+
+	public const int MsgId_MajorBattleFieldTeamDeployReq = 2996;
+
+	public const int MsgId_MajorBattleFieldTeamDeployAck = 2997;
+
+	public const int MsgId_MajorBattleFieldTeamMoveReq = 2998;
+
+	public const int MsgId_MajorBattleFieldTeamMoveAck = 2999;
+
+	public const int MsgId_MajorBattleFieldBattleStartReq = 3000;
+
+	public const int MsgId_MajorBattleFieldBattleStartAck = 3001;
+
+	public const int MsgId_MajorBattleFieldBattleFinishReq = 3002;
+
+	public const int MsgId_MajorBattleFieldBattleFinishAck = 3003;
+
+	public const int MsgId_MajorBattleFieldDayEndReq = 3004;
+
+	public const int MsgId_MajorBattleFieldDayEndAck = 3005;
+
+	public const int MsgId_MajorBattleFieldDifficultyChangeReq = 3006;
+
+	public const int MsgId_MajorBattleFieldDifficultyChangeAck = 3007;
+
+	public const int MsgId_MajorBattleFieldRunResetReq = 3008;
+
+	public const int MsgId_MajorBattleFieldRunResetAck = 3009;
+
+	public const int MsgId_MajorBattleFieldAnecdoteRewardClaimReq = 3010;
+
+	public const int MsgId_MajorBattleFieldAnecdoteRewardClaimAck = 3011;
+
+	public const int MsgId_MajorBattleFieldPerformanceRewardClaimReq = 3012;
+
+	public const int MsgId_MajorBattleFieldPerformanceRewardClaimAck = 3013;
+
+	public const int MsgId_MajorBattleFieldDataSectionNtf = 3014;
+
+	public const int MsgId_MajorBattleFieldTeamReturnAck = 3015;
+
+	public const int MsgId_MajorBattleFieldTeamReturnReq = 3016;
+
+	public const int MsgId_BotGameGetPopularityWinnersAck = 3019;
+
+	public const int MsgId_BotGameGetPopularityWinnersReq = 3020;
+
+	public const int MsgId_EquipSeparatorReInforceSaveAck = 3021;
+
+	public const int MsgId_EquipSeparatorReInforceSaveReq = 3022;
+
+	public const int MsgId_HiddenCharacterSkinsChangeNtf = 3023;
+
 	private Dictionary<int, Type> _idDic;
 
 	private Dictionary<Type, int> _typeDic;
@@ -7757,20 +7813,76 @@ public class LibClientProtoProvider : IProtoProvider
 		_typeDic.set_Item(typeof(CharacterStarCrystalReforgeAck), 2992);
 		_idDic.set_Item(2993, typeof(CharacterStarCrystalReforgeReq));
 		_typeDic.set_Item(typeof(CharacterStarCrystalReforgeReq), 2993);
+		_idDic.set_Item(2994, typeof(MajorBattleFieldRunStartReq));
+		_typeDic.set_Item(typeof(MajorBattleFieldRunStartReq), 2994);
+		_idDic.set_Item(2995, typeof(MajorBattleFieldRunStartAck));
+		_typeDic.set_Item(typeof(MajorBattleFieldRunStartAck), 2995);
+		_idDic.set_Item(2996, typeof(MajorBattleFieldTeamDeployReq));
+		_typeDic.set_Item(typeof(MajorBattleFieldTeamDeployReq), 2996);
+		_idDic.set_Item(2997, typeof(MajorBattleFieldTeamDeployAck));
+		_typeDic.set_Item(typeof(MajorBattleFieldTeamDeployAck), 2997);
+		_idDic.set_Item(2998, typeof(MajorBattleFieldTeamMoveReq));
+		_typeDic.set_Item(typeof(MajorBattleFieldTeamMoveReq), 2998);
+		_idDic.set_Item(2999, typeof(MajorBattleFieldTeamMoveAck));
+		_typeDic.set_Item(typeof(MajorBattleFieldTeamMoveAck), 2999);
+		_idDic.set_Item(3000, typeof(MajorBattleFieldBattleStartReq));
+		_typeDic.set_Item(typeof(MajorBattleFieldBattleStartReq), 3000);
+		_idDic.set_Item(3001, typeof(MajorBattleFieldBattleStartAck));
+		_typeDic.set_Item(typeof(MajorBattleFieldBattleStartAck), 3001);
+		_idDic.set_Item(3002, typeof(MajorBattleFieldBattleFinishReq));
+		_typeDic.set_Item(typeof(MajorBattleFieldBattleFinishReq), 3002);
+		_idDic.set_Item(3003, typeof(MajorBattleFieldBattleFinishAck));
+		_typeDic.set_Item(typeof(MajorBattleFieldBattleFinishAck), 3003);
+		_idDic.set_Item(3004, typeof(MajorBattleFieldDayEndReq));
+		_typeDic.set_Item(typeof(MajorBattleFieldDayEndReq), 3004);
+		_idDic.set_Item(3005, typeof(MajorBattleFieldDayEndAck));
+		_typeDic.set_Item(typeof(MajorBattleFieldDayEndAck), 3005);
+		_idDic.set_Item(3006, typeof(MajorBattleFieldDifficultyChangeReq));
+		_typeDic.set_Item(typeof(MajorBattleFieldDifficultyChangeReq), 3006);
+		_idDic.set_Item(3007, typeof(MajorBattleFieldDifficultyChangeAck));
+		_typeDic.set_Item(typeof(MajorBattleFieldDifficultyChangeAck), 3007);
+		_idDic.set_Item(3008, typeof(MajorBattleFieldRunResetReq));
+		_typeDic.set_Item(typeof(MajorBattleFieldRunResetReq), 3008);
+		_idDic.set_Item(3009, typeof(MajorBattleFieldRunResetAck));
+		_typeDic.set_Item(typeof(MajorBattleFieldRunResetAck), 3009);
+		_idDic.set_Item(3010, typeof(MajorBattleFieldAnecdoteRewardClaimReq));
+		_typeDic.set_Item(typeof(MajorBattleFieldAnecdoteRewardClaimReq), 3010);
+		_idDic.set_Item(3011, typeof(MajorBattleFieldAnecdoteRewardClaimAck));
+		_typeDic.set_Item(typeof(MajorBattleFieldAnecdoteRewardClaimAck), 3011);
+		_idDic.set_Item(3012, typeof(MajorBattleFieldPerformanceRewardClaimReq));
+		_typeDic.set_Item(typeof(MajorBattleFieldPerformanceRewardClaimReq), 3012);
+		_idDic.set_Item(3013, typeof(MajorBattleFieldPerformanceRewardClaimAck));
+		_typeDic.set_Item(typeof(MajorBattleFieldPerformanceRewardClaimAck), 3013);
+		_idDic.set_Item(3014, typeof(MajorBattleFieldDataSectionNtf));
+		_typeDic.set_Item(typeof(MajorBattleFieldDataSectionNtf), 3014);
+		_idDic.set_Item(3015, typeof(MajorBattleFieldTeamReturnAck));
+		_typeDic.set_Item(typeof(MajorBattleFieldTeamReturnAck), 3015);
+		_idDic.set_Item(3016, typeof(MajorBattleFieldTeamReturnReq));
+		_typeDic.set_Item(typeof(MajorBattleFieldTeamReturnReq), 3016);
+		_idDic.set_Item(3019, typeof(BotGameGetPopularityWinnersAck));
+		_typeDic.set_Item(typeof(BotGameGetPopularityWinnersAck), 3019);
+		_idDic.set_Item(3020, typeof(BotGameGetPopularityWinnersReq));
+		_typeDic.set_Item(typeof(BotGameGetPopularityWinnersReq), 3020);
+		_idDic.set_Item(3021, typeof(EquipSeparatorReInforceSaveAck));
+		_typeDic.set_Item(typeof(EquipSeparatorReInforceSaveAck), 3021);
+		_idDic.set_Item(3022, typeof(EquipSeparatorReInforceSaveReq));
+		_typeDic.set_Item(typeof(EquipSeparatorReInforceSaveReq), 3022);
+		_idDic.set_Item(3023, typeof(HiddenCharacterSkinsChangeNtf));
+		_typeDic.set_Item(typeof(HiddenCharacterSkinsChangeNtf), 3023);
 	}
 
-	public Type GetTypeById(int _1)
+	public Type GetTypeById(int p1)
 	{
-		if (_idDic.TryGetValue(_1, out var value))
+		if (_idDic.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
 		return null;
 	}
 
-	public int GetIdByType(Type _1)
+	public int GetIdByType(Type p1)
 	{
-		if (_typeDic.TryGetValue(_1, out var value))
+		if (_typeDic.TryGetValue(p1, out var value))
 		{
 			return value;
 		}

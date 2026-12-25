@@ -31,9 +31,9 @@ public class YunShanPuzzleUIController : UIControllerBase
 
 	public event Action<bool> EventOnChooseOption;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -43,9 +43,9 @@ public class YunShanPuzzleUIController : UIControllerBase
 		m_optionItemPool.Setup(m_optionItemTemplate, m_optionItemTemplate.transform.parent.gameObject);
 	}
 
-	public void UpdateView(ConfigDataYunShanPuzzleInfo _1)
+	public void UpdateView(ConfigDataYunShanPuzzleInfo p1)
 	{
-		m_puzzleInfo = _1;
+		m_puzzleInfo = p1;
 		m_actorWrap.SetActor(m_puzzleInfo.CharId, EFlatActorRootType.YunShanPuzzle, EFlatActorResourceType.Picture);
 		m_titleText.text = m_puzzleInfo.PuzzleWords;
 		m_optionItemPool.Deactive();
@@ -54,8 +54,8 @@ public class YunShanPuzzleUIController : UIControllerBase
 			ConfigDataYunShanPuzzleOptionInfo configDataYunShanPuzzleOptionInfo = ConfigDataLoader.Instance.GetConfigDataYunShanPuzzleOptionInfo(option);
 			if (configDataYunShanPuzzleOptionInfo != null)
 			{
-				YunShanPuzzleItemUIController yunShanPuzzleItemUIController = m_optionItemPool.Allocate(out var _2);
-				if (_2)
+				YunShanPuzzleItemUIController yunShanPuzzleItemUIController = m_optionItemPool.Allocate(out var p2);
+				if (p2)
 				{
 					yunShanPuzzleItemUIController.SetButtonClickListener("m_button", OnClickOption);
 				}
@@ -64,9 +64,9 @@ public class YunShanPuzzleUIController : UIControllerBase
 		}
 	}
 
-	private void OnClickOption(UIControllerBase _1)
+	private void OnClickOption(UIControllerBase p1)
 	{
-		YunShanPuzzleItemUIController yunShanPuzzleItemUIController = _1 as YunShanPuzzleItemUIController;
+		YunShanPuzzleItemUIController yunShanPuzzleItemUIController = p1 as YunShanPuzzleItemUIController;
 		if (!(yunShanPuzzleItemUIController == null) && yunShanPuzzleItemUIController.Config != null && EventOnChooseOption != null)
 		{
 			EventOnChooseOption(yunShanPuzzleItemUIController.Config.ID == m_puzzleInfo.SuccessOptionId);

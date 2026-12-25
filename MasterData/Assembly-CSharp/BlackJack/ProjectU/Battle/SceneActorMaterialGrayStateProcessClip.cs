@@ -10,11 +10,11 @@ public class SceneActorMaterialGrayStateProcessClip : ProcessClip
 
 	public bool isGray;
 
-	public static SceneActorMaterialGrayStateProcessClip Create(List<int> _1, bool _1)
+	public static SceneActorMaterialGrayStateProcessClip Create(List<int> p1, bool p2)
 	{
 		SceneActorMaterialGrayStateProcessClip sceneActorMaterialGrayStateProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<SceneActorMaterialGrayStateProcessClip>();
-		sceneActorMaterialGrayStateProcessClip.exceptSet = _1;
-		sceneActorMaterialGrayStateProcessClip.isGray = _1;
+		sceneActorMaterialGrayStateProcessClip.exceptSet = p1;
+		sceneActorMaterialGrayStateProcessClip.isGray = p2;
 		return sceneActorMaterialGrayStateProcessClip;
 	}
 

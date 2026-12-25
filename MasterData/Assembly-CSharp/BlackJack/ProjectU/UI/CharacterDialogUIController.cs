@@ -59,17 +59,17 @@ public sealed class CharacterDialogUIController : UIControllerBase
 
 	public bool CanPlay => m_canPlay;
 
-	public void InitDialog(int _1, DialogShowState _1, FlatActorWrap _1, bool _1 = false)
+	public void InitDialog(int p1, DialogShowState p2, FlatActorWrap p3, bool p4 = false)
 	{
-		m_showState = _1;
-		m_charShowId = _1;
-		m_flatActorWrap = _1;
-		UpdatePerformatceInfo(_1, _1, _1);
+		m_showState = p2;
+		m_charShowId = p1;
+		m_flatActorWrap = p3;
+		UpdatePerformatceInfo(p1, p2, p4);
 		AudioPlayUtility.StopAudio(BlackJack.BJFramework.Runtime.AudioType.NpcSpeech);
 		m_currentVoicePlayingID = 0u;
 		StopAllCoroutines();
 		m_canPlay = true;
-		m_wordGo.SetActiveSafely(_1: false);
+		m_wordGo.SetActiveSafely(p2: false);
 	}
 
 	public void StopPerformace()
@@ -77,7 +77,7 @@ public sealed class CharacterDialogUIController : UIControllerBase
 		StopAllCoroutines();
 		AudioPlayUtility.StopAudio(BlackJack.BJFramework.Runtime.AudioType.NpcSpeech);
 		m_canPlay = true;
-		m_wordGo.SetActiveSafely(_1: false);
+		m_wordGo.SetActiveSafely(p2: false);
 	}
 
 	private void OnDisable()
@@ -85,7 +85,7 @@ public sealed class CharacterDialogUIController : UIControllerBase
 		StopPerformace();
 	}
 
-	public float PlayOneRandomPerformance(bool _1 = true)
+	public float PlayOneRandomPerformance(bool p1 = true)
 	{
 		if (m_flatActorWrap == null)
 		{
@@ -115,9 +115,9 @@ public sealed class CharacterDialogUIController : UIControllerBase
 				}
 			}
 			while (!CanPlayRandomHeroPerformancesIndex(num));
-			ShowState(true);
-			gameObject.SetActiveSafely(_1: true);
-			SetBgAndTextActive(_1);
+			ShowState(p1: true);
+			gameObject.SetActiveSafely(p2: true);
+			SetBgAndTextActive(p1);
 			PlayAnimation(num);
 			PlayVoice(num);
 			float num3 = ShowWord(num);
@@ -129,69 +129,69 @@ public sealed class CharacterDialogUIController : UIControllerBase
 		return 0f;
 	}
 
-	public float PlayOnePerformance(ConfigDataCharacterPerformanceInfo _1)
+	public float PlayOnePerformance(ConfigDataCharacterPerformanceInfo p1)
 	{
-		if (m_flatActorWrap == null || _1 == null)
+		if (m_flatActorWrap == null || p1 == null)
 		{
 			Debug.LogError("PlayOneRandomPerformance m_spineGraphic is null.");
 			return 0f;
 		}
-		ShowState(true);
-		gameObject.SetActiveSafely(_1: true);
-		PlayAnimation(_1.Animation);
-		PlayVoice(_1.Voice);
-		float num = ShowWord(_1.WordStrKey);
+		ShowState(p1: true);
+		gameObject.SetActiveSafely(p2: true);
+		PlayAnimation(p1.Animation);
+		PlayVoice(p1.Voice);
+		float num = ShowWord(p1.WordStrKey);
 		StopAllCoroutines();
 		StartCoroutine(CloseWordPanel(num));
 		return num;
 	}
 
-	public void SetBgAndTextActive(bool _1)
+	public void SetBgAndTextActive(bool p1)
 	{
-		m_text.SetActiveSafely(_1);
-		m_arrImage.SetActiveSafely(_1);
-		m_bgImage.SetActiveSafely(_1);
+		m_text.SetActiveSafely(p1);
+		m_arrImage.SetActiveSafely(p1);
+		m_bgImage.SetActiveSafely(p1);
 	}
 
-	private void ShowState(bool _1, Action _1 = null)
+	private void ShowState(bool p1, Action p2 = null)
 	{
-		string text = "Show";
-		if (!_1)
+		string p3 = "Show";
+		if (!p1)
 		{
-			text = "Close";
+			p3 = "Close";
 		}
 		if (m_showState == DialogShowState.All)
 		{
 			if (IsRight)
 			{
-				text = "ShowRight";
-				if (!_1)
+				p3 = "ShowRight";
+				if (!p1)
 				{
-					text = "CloseRight";
+					p3 = "CloseRight";
 				}
 			}
 			else
 			{
-				text = "ShowLeft";
-				if (!_1)
+				p3 = "ShowLeft";
+				if (!p1)
 				{
-					text = "CloseLeft";
+					p3 = "CloseLeft";
 				}
 			}
 		}
-		m_wordGo.SetToUIStateExtra(text, _1: false, _1: true, delegate
+		m_wordGo.SetToUIStateExtra(p3, p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	private IEnumerator CloseWordPanel(float _1)
+	private IEnumerator CloseWordPanel(float p1)
 	{
 		m_curTime = 0f;
-		while (m_curTime <= _1)
+		while (m_curTime <= p1)
 		{
 			if (!m_wordGo.gameObject.activeSelf)
 			{
@@ -208,10 +208,10 @@ public sealed class CharacterDialogUIController : UIControllerBase
 			CheckCanPlay();
 			yield return null;
 		}
-		ShowState(_1: false, () =>
+		ShowState(p1: false, () =>
 		{
 			m_canPlay = true;
-			m_wordGo.SetActiveSafely(_1: false);
+			m_wordGo.SetActiveSafely(p2: false);
 		});
 	}
 
@@ -223,19 +223,19 @@ public sealed class CharacterDialogUIController : UIControllerBase
 		}
 	}
 
-	private bool CanPlayRandomHeroPerformancesIndex(int _1)
+	private bool CanPlayRandomHeroPerformancesIndex(int p1)
 	{
 		return true;
 	}
 
-	private void UpdatePerformatceInfo(int _1, DialogShowState _1, bool _1 = true)
+	private void UpdatePerformatceInfo(int p1, DialogShowState p2, bool p3 = true)
 	{
 		m_characterPerformanceInfoList.Clear();
-		if (!_1)
+		if (!p3)
 		{
 			return;
 		}
-		int performanceId = GetPerformanceId(_1, _1);
+		int performanceId = GetPerformanceId(p1, p2);
 		ConfigDataPerformanceInfo configDataPerformanceInfo = ConfigDataLoader.Instance.GetConfigDataPerformanceInfo(performanceId);
 		if (configDataPerformanceInfo == null || configDataPerformanceInfo.CharacterPerformances_ID.Count == 0)
 		{
@@ -251,27 +251,27 @@ public sealed class CharacterDialogUIController : UIControllerBase
 		}
 	}
 
-	private int GetPerformanceId(int _1, DialogShowState _1)
+	private int GetPerformanceId(int p1, DialogShowState p2)
 	{
 		int result = 0;
-		switch (_1)
+		switch (p2)
 		{
 		case DialogShowState.All:
 		case DialogShowState.List:
 		case DialogShowState.Break:
 		case DialogShowState.OverView:
 		{
-			if (_1 == 0)
+			if (p1 == 0)
 			{
 				return 0;
 			}
-			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(_1);
+			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(p1);
 			if (configDataCharacterShowInfo == null)
 			{
 				Debug.LogError("In UpdatePerformatceInfo , Character info is null !");
 				return 0;
 			}
-			switch (_1)
+			switch (p2)
 			{
 			case DialogShowState.All:
 			case DialogShowState.OverView:
@@ -287,13 +287,13 @@ public sealed class CharacterDialogUIController : UIControllerBase
 		case DialogShowState.HomeDailyNormal:
 		case DialogShowState.HomeDailyDislike:
 		{
-			ConfigDataHomeCharacterGiveGiftInfo configDataHomeCharacterGiveGiftInfo = ConfigDataLoader.Instance.GetConfigDataHomeCharacterGiveGiftInfo(_1);
+			ConfigDataHomeCharacterGiveGiftInfo configDataHomeCharacterGiveGiftInfo = ConfigDataLoader.Instance.GetConfigDataHomeCharacterGiveGiftInfo(p1);
 			if (configDataHomeCharacterGiveGiftInfo == null)
 			{
 				Debug.LogError("In UpdatePerformatceInfo , HomeCharacterGiveGiftInfo is null !");
 				return 0;
 			}
-			switch (_1)
+			switch (p2)
 			{
 			case DialogShowState.HomeDailyLike:
 				result = configDataHomeCharacterGiveGiftInfo.EnjoyPerformance;
@@ -315,47 +315,47 @@ public sealed class CharacterDialogUIController : UIControllerBase
 	{
 	}
 
-	public float PlayAnimation(int _1)
+	public float PlayAnimation(int p1)
 	{
-		if (_1 < 0 || m_characterPerformanceInfoList.Count <= _1)
+		if (p1 < 0 || m_characterPerformanceInfoList.Count <= p1)
 		{
-			Debug.LogError($"PlayAnimation invlaid idx: {_1}");
+			Debug.LogError($"PlayAnimation invlaid idx: {p1}");
 			return 0f;
 		}
-		if (m_flatActorWrap != null && !string.IsNullOrEmpty(m_characterPerformanceInfoList.get_Item(_1).Animation))
+		if (m_flatActorWrap != null && !string.IsNullOrEmpty(m_characterPerformanceInfoList.get_Item(p1).Animation))
 		{
-			PlayAnimation(m_characterPerformanceInfoList.get_Item(_1).Animation);
+			PlayAnimation(m_characterPerformanceInfoList.get_Item(p1).Animation);
 		}
 		return 0f;
 	}
 
-	public void PlayAnimation(string _1)
+	public void PlayAnimation(string p1)
 	{
 		if (m_flatActorWrap != null)
 		{
-			m_flatActorWrap.Play(_1, 0.2f);
+			m_flatActorWrap.Play(p1, 0.2f);
 		}
 	}
 
-	public void PlayVoice(int _1)
+	public void PlayVoice(int p1)
 	{
-		if (_1 < 0 || m_characterPerformanceInfoList.Count <= _1)
+		if (p1 < 0 || m_characterPerformanceInfoList.Count <= p1)
 		{
-			Debug.LogError($"PlayVoice invalid idx: {_1}");
+			Debug.LogError($"PlayVoice invalid idx: {p1}");
 		}
 		else
 		{
-			PlayVoice(m_characterPerformanceInfoList.get_Item(_1).Voice);
+			PlayVoice(m_characterPerformanceInfoList.get_Item(p1).Voice);
 		}
 	}
 
-	public void PlayVoice(string _1)
+	public void PlayVoice(string p1)
 	{
 		AudioPlayUtility.StopAudio(BlackJack.BJFramework.Runtime.AudioType.NpcSpeech);
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
 			uint voicePlayingID = 0u;
-			voicePlayingID = AudioPlayUtility.PlaySpeechSound(_1, () =>
+			voicePlayingID = AudioPlayUtility.PlaySpeechSound(p1, () =>
 			{
 				OnVoiceEnd(voicePlayingID);
 			});
@@ -363,27 +363,27 @@ public sealed class CharacterDialogUIController : UIControllerBase
 		}
 	}
 
-	private void OnVoiceEnd(uint _1)
+	private void OnVoiceEnd(uint p1)
 	{
-		if (_1 == m_currentVoicePlayingID)
+		if (p1 == m_currentVoicePlayingID)
 		{
 			m_currentVoicePlayingID = 0u;
 		}
 	}
 
-	private float ShowWord(int _1)
+	private float ShowWord(int p1)
 	{
-		if (_1 < 0 || m_characterPerformanceInfoList.Count <= _1)
+		if (p1 < 0 || m_characterPerformanceInfoList.Count <= p1)
 		{
-			Debug.LogError($"ShowWords invlaid idx: {_1}");
+			Debug.LogError($"ShowWords invlaid idx: {p1}");
 			return 0f;
 		}
-		return ShowWord(m_characterPerformanceInfoList.get_Item(_1).WordStrKey);
+		return ShowWord(m_characterPerformanceInfoList.get_Item(p1).WordStrKey);
 	}
 
-	private float ShowWord(string _1)
+	private float ShowWord(string p1)
 	{
-		string text = ConfigDataUtils._0024MGb(_1);
+		string text = ConfigDataUtils._0024Shb(p1);
 		m_text.text = text;
 		return Math.Max(4f, (float)m_text.text.Length * 0.2f);
 	}

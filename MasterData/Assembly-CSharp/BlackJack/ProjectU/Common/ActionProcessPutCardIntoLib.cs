@@ -9,8 +9,8 @@ public class ActionProcessPutCardIntoLib : ActionProcess
 
 	public List<BattleSouShenCard> m_cards = new List<BattleSouShenCard>();
 
-	public ActionProcessPutCardIntoLib(int _1)
-		: base(_1)
+	public ActionProcessPutCardIntoLib(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_PutCardIntoLib;
 	}

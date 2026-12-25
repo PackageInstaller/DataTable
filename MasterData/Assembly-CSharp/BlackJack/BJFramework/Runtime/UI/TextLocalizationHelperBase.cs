@@ -9,15 +9,15 @@ public abstract class TextLocalizationHelperBase : MonoBehaviour
 	public string m_textLocalizationKey;
 
 	[Conditional("DEBUG_LOC")]
-	public static void LogToFilter(string _1, string _1, bool _1 = true)
+	public static void LogToFilter(string p1, string p2, bool p3 = true)
 	{
-		if (_1)
+		if (p3)
 		{
-			UnityEngine.Debug.LogFormat("#{0}# {1}", _1, _1);
+			UnityEngine.Debug.LogFormat("#{0}# {1}", p2, p1);
 		}
 		else
 		{
-			ConsoleProDebug.LogToFilter(_1, _1);
+			ConsoleProDebug.LogToFilter(p1, p2);
 		}
 	}
 }

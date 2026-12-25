@@ -25,11 +25,11 @@ internal class SoulAbyssAffixItemController : UIControllerBase
 		m_affixBtn.AddClickListener(OnAffixBtnClick);
 	}
 
-	public void FillItem(int _1)
+	public void FillItem(int p1)
 	{
-		m_affixId = _1;
-		ConfigDataAffixInfo configDataAffixInfo = ConfigDataLoader.Instance.GetConfigDataAffixInfo(_1);
-		m_affixName.SetTextSafely(ConfigDataUtils._0024MGb(configDataAffixInfo.NameStrKey));
+		m_affixId = p1;
+		ConfigDataAffixInfo configDataAffixInfo = ConfigDataLoader.Instance.GetConfigDataAffixInfo(p1);
+		m_affixName.SetTextSafely(ConfigDataUtils._0024Shb(configDataAffixInfo.NameStrKey));
 	}
 
 	private void OnAffixBtnClick()

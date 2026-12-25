@@ -97,43 +97,43 @@ public class YiJianLuBookAchievementCard : UIControllerBase
 		}
 	}
 
-	public void Inflate(ILBGamePlayerProcessingMissionBase _1)
+	public void Inflate(ILBGamePlayerProcessingMissionBase p1)
 	{
-		MissionBO = _1;
-		MissionConfig = _1._0024RHe();
-		MissionConfigId = _1._0024RHe().ID;
+		MissionBO = p1;
+		MissionConfig = p1._0024Gje();
+		MissionConfigId = p1._0024Gje().ID;
 		InflateCommon();
 	}
 
-	public void Inflate(ConfigDataMissionInfo _1)
+	public void Inflate(ConfigDataMissionInfo p1)
 	{
 		MissionBO = null;
-		MissionConfig = _1;
-		MissionConfigId = _1.ID;
+		MissionConfig = p1;
+		MissionConfigId = p1.ID;
 		InflateCommon();
 	}
 
 	private void InflateCommon()
 	{
-		SetTitle(ConfigDataUtils._0024MGb(MissionConfig.TitleStrKey));
-		SetDescription(ConfigDataUtils._0024MGb(MissionConfig.DescStrKey));
-		int num = MissionConfig._0024tjb(0);
-		int num2 = ((MissionBO != null) ? MissionBO._0024THe() : num);
+		SetTitle(ConfigDataUtils._0024Shb(MissionConfig.TitleStrKey));
+		SetDescription(ConfigDataUtils._0024Shb(MissionConfig.DescStrKey));
+		int num = MissionConfig._0024zJb(0);
+		int num2 = ((MissionBO != null) ? MissionBO._0024Ije() : num);
 		SetProgressBar(1f * (float)num2 / (float)num);
 		SetNumber(num2, num);
 		GetRewardState getRewardButtonState = GetRewardState.AlreadyGot;
 		if (MissionBO != null)
 		{
-			getRewardButtonState = (MissionBO._0024tHe() ? GetRewardState.EnableGet : GetRewardState.DisableGet);
+			getRewardButtonState = (MissionBO._0024ije() ? GetRewardState.EnableGet : GetRewardState.DisableGet);
 		}
 		SetGetRewardButtonState(getRewardButtonState);
-		FillRewardItems(GameStaticVar.gamePlayer._0024SXD(MissionConfigId));
+		FillRewardItems(GameStaticVar.gamePlayer._0024UYD(MissionConfigId));
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
-		if (!_1)
+		gameObject.SetActiveSafely(p1);
+		if (!p1)
 		{
 			MissionBO = null;
 			MissionConfig = null;
@@ -142,67 +142,67 @@ public class YiJianLuBookAchievementCard : UIControllerBase
 		}
 	}
 
-	public void SetTitle(string _1)
+	public void SetTitle(string p1)
 	{
-		m_txtTitle.SetTextSafely(_1);
+		m_txtTitle.SetTextSafely(p1);
 	}
 
-	public void SetDescription(string _1)
+	public void SetDescription(string p1)
 	{
-		m_txtDesc.SetTextSafely(_1);
+		m_txtDesc.SetTextSafely(p1);
 	}
 
-	public void SetProgressBar(float _1)
+	public void SetProgressBar(float p1)
 	{
-		m_imgProcessBar.SetFillAmountSafely(Mathf.Clamp01(_1));
+		m_imgProcessBar.SetFillAmountSafely(Mathf.Clamp01(p1));
 	}
 
-	public void SetNumber(int _1, int _1)
+	public void SetNumber(int p1, int p2)
 	{
 		m_txtProgressNumber.supportRichText = true;
-		m_txtProgressNumber.SetTextSafely($"<size=40><color=#F19149FF>{_1}</color></size>/{_1}");
+		m_txtProgressNumber.SetTextSafely($"<size=40><color=#F19149FF>{p1}</color></size>/{p2}");
 	}
 
-	public void SetGetRewardButtonClickListener(Action<UIControllerBase> _1)
+	public void SetGetRewardButtonClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btnGetReward", _1);
+		SetButtonClickListener("m_btnGetReward", p1);
 	}
 
-	public void SetGetRewardButtonState(GetRewardState _1)
+	public void SetGetRewardButtonState(GetRewardState p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case GetRewardState.DisableGet:
 			m_btnGetRewardStateCtrl.SetToUIStateExtra("Grey");
-			m_btnGetRewardStateCtrl.SetActiveSafely(_1: true);
-			m_alreadyGotReward.SetActiveSafely(_1: false);
+			m_btnGetRewardStateCtrl.SetActiveSafely(p2: true);
+			m_alreadyGotReward.SetActiveSafely(p2: false);
 			break;
 		case GetRewardState.EnableGet:
 			m_btnGetRewardStateCtrl.SetToUIStateExtra("Normal");
-			m_btnGetRewardStateCtrl.SetActiveSafely(_1: true);
-			m_alreadyGotReward.SetActiveSafely(_1: false);
+			m_btnGetRewardStateCtrl.SetActiveSafely(p2: true);
+			m_alreadyGotReward.SetActiveSafely(p2: false);
 			break;
 		case GetRewardState.AlreadyGot:
 			m_btnGetRewardStateCtrl.SetToUIStateExtra("Grey");
-			m_btnGetRewardStateCtrl.SetActiveSafely(_1: false);
-			m_alreadyGotReward.SetActiveSafely(_1: true);
+			m_btnGetRewardStateCtrl.SetActiveSafely(p2: false);
+			m_alreadyGotReward.SetActiveSafely(p2: true);
 			break;
 		}
 	}
 
-	public void FillRewardItems(int _1)
+	public void FillRewardItems(int p1)
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out var _2);
-		int num = _2?.Count ?? 0;
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out var p2);
+		int num = p2?.Count ?? 0;
 		for (int i = 0; i < num && i < m_rewardItemDummyPoints.Count; i++)
 		{
-			BagItem bagItem = _2.get_Item(i);
+			BagItem bagItem = p2.get_Item(i);
 			bool flag = !m_rewardItems.IsIndexValid(i);
 			RectTransform rectTransform = m_rewardItemDummyPoints.get_Item(i);
 			CommonItemIconUIController commonItemIconUIController;
 			if (flag)
 			{
-				commonItemIconUIController = CommonItemIconUIController.CreateItemIcon(rectTransform, bagItem, true, true);
+				commonItemIconUIController = CommonItemIconUIController.CreateItemIcon(rectTransform, bagItem, p3: true, p4: true);
 				m_rewardItems.Add(commonItemIconUIController);
 			}
 			else

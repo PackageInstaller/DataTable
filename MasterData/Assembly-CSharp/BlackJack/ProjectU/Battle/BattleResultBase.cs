@@ -38,7 +38,7 @@ public abstract class BattleResultBase
 		{
 			if (m_needShowBattleResult)
 			{
-				if (!BattleHelper._0024MUb())
+				if (!BattleHelper._0024uvb())
 				{
 					if (m_record.m_isGiveUp)
 					{
@@ -95,12 +95,12 @@ public abstract class BattleResultBase
 		OnInit();
 	}
 
-	public void StartResult(BattleRecord _1, BattleResultDataCollection _1, bool _1)
+	public void StartResult(BattleRecord p1, BattleResultDataCollection p2, bool p3)
 	{
-		m_record = _1;
+		m_record = p1;
 		m_hasHandledResult = false;
-		m_collection = _1;
-		m_needShowBattleResult = _1;
+		m_collection = p2;
+		m_needShowBattleResult = p3;
 		m_collection.isWinBefore = IsLevelCompleted();
 		m_collection.needShowRetry = canRetry;
 		m_collection.CollectFromRecord(m_record);
@@ -178,7 +178,7 @@ public abstract class BattleResultBase
 			});
 			return;
 		}
-		if (m_collection.GetIntParam("uploadLog", out var ) &&  == -110)
+		if (m_collection.GetIntParam("uploadLog", out var p) && p == -110)
 		{
 			BattleLocalManager.Instance.DelFromLocal();
 			GameManager.Instance.StartCorutine(GameManager.Instance.UploadClientLogFile(null));
@@ -186,7 +186,7 @@ public abstract class BattleResultBase
 			return;
 		}
 		OnFinalized();
-		Singleton<EventManager>.Instance._0024VNb(EventID.BattleMessage_BattleEnded, m_collection);
+		Singleton<EventManager>.Instance._0024BOb(EventID.BattleMessage_BattleEnded, m_collection);
 		bool needShowBattleResultWin = m_collection.needShowBattleResultWin;
 		if (needShowResult)
 		{
@@ -271,12 +271,12 @@ public abstract class BattleResultBase
 		}
 		Singleton<HappeningManager>.Instance.RecordBattleEndStep(BattleStaticVar.battleType, m_battleEndStepParamMap, isWin);
 		BattleStaticVar.CultivationCharId = 0;
-		LoadingType loadingType = LoadingType.Normal;
+		LoadingType p = LoadingType.Normal;
 		if (Singleton<HappeningManager>.Instance.TopAction is WorldMapStepActionPlayVideo || IsNeedShowPeakArenaResult || IsNeedShowBotGameResult)
 		{
-			loadingType = LoadingType.Black;
+			p = LoadingType.Black;
 		}
-		LoadingUITask.StartLoadingUITask(loadingType, OnLoadingEndAction);
+		LoadingUITask.StartLoadingUITask(p, OnLoadingEndAction);
 	}
 
 	protected virtual bool IsLevelCompleted()

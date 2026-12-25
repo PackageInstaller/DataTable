@@ -8,24 +8,24 @@ namespace BlackJack.ProjectU.UI;
 
 public class FengShenYanYiPlotUtil
 {
-	public static bool IsActivityOpen(bool _1 = false)
+	public static bool IsActivityOpen(bool p1 = false)
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FengShen, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FengShen, p1))
 		{
 			return false;
 		}
 		ILBOperationalActivityBase activityInfo = GetActivityInfo();
 		if (activityInfo == null)
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
 			return false;
 		}
-		if (!activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (!activityInfo._0024ike(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
@@ -45,7 +45,7 @@ public class FengShenYanYiPlotUtil
 		{
 			return null;
 		}
-		int num = GetActivityInfo()._0024pIe();
+		int num = GetActivityInfo()._0024eke();
 		foreach (KeyValuePair<int, ConfigDataUnrealSeaSetting> item in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaSetting())
 		{
 			if (item.Value.ActivityID == num)
@@ -71,9 +71,9 @@ public class FengShenYanYiPlotUtil
 		return list;
 	}
 
-	public static ConfigDataUnrealSeaLevelInfo GetUnrealSeaLevelInfo(int _1)
+	public static ConfigDataUnrealSeaLevelInfo GetUnrealSeaLevelInfo(int p1)
 	{
-		int battleSectionId = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1).BattleSectionId;
+		int battleSectionId = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p1).BattleSectionId;
 		if (battleSectionId != 0)
 		{
 			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(battleSectionId);
@@ -98,7 +98,7 @@ public class FengShenYanYiPlotUtil
 		for (int i = 0; i < allUnrealSeaLevelInfos.Count; i++)
 		{
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = allUnrealSeaLevelInfos.get_Item(i);
-			if (!GameStaticVar.gamePlayer._0024PzD(GetActivityInfo()._0024pIe(), configDataUnrealSeaLevelInfo.ID, out var _))
+			if (!GameStaticVar.gamePlayer._0024Rae(GetActivityInfo()._0024eke(), configDataUnrealSeaLevelInfo.ID, out var _))
 			{
 				return allUnrealSeaLevelInfos.get_Item(i - 1).ID;
 			}
@@ -106,19 +106,19 @@ public class FengShenYanYiPlotUtil
 		return allUnrealSeaLevelInfos.get_Item(allUnrealSeaLevelInfos.Count - 1).ID;
 	}
 
-	public static int GetLevelNumByID(int _1)
+	public static int GetLevelNumByID(int p1)
 	{
-		return GetAllUnrealSeaLevelInfos().FindIndex((ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo) => configDataUnrealSeaLevelInfo.ID == _1) + 1;
+		return GetAllUnrealSeaLevelInfos().FindIndex((ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo) => configDataUnrealSeaLevelInfo.ID == p1) + 1;
 	}
 
-	public static void SetUnlockedSectionVisited(int _1)
+	public static void SetUnlockedSectionVisited(int p1)
 	{
-		Singleton<FengShenYanYiPlotLocalDataManager>.Instance.SetUnlockedSectionVisited(_1);
+		Singleton<FengShenYanYiPlotLocalDataManager>.Instance.SetUnlockedSectionVisited(p1);
 	}
 
-	public static bool IsUnlockedSectionVisited(int _1)
+	public static bool IsUnlockedSectionVisited(int p1)
 	{
-		return Singleton<FengShenYanYiPlotLocalDataManager>.Instance.IsUnlockedSectionVisited(_1);
+		return Singleton<FengShenYanYiPlotLocalDataManager>.Instance.IsUnlockedSectionVisited(p1);
 	}
 
 	public static bool IsFirstEnterActivity()
@@ -131,7 +131,7 @@ public class FengShenYanYiPlotUtil
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = allUnrealSeaInfos.get_Item(0);
 		ConfigDataUnrealSeaLevelInfo unrealSeaLevelInfo = GetUnrealSeaLevelInfo(configDataUnrealSeaInfo.ID);
 		bool flag = IsUnlockedSectionVisited(configDataUnrealSeaInfo.ID);
-		bool flag2 = GameStaticVar.gamePlayer._0024ozD(unrealSeaLevelInfo.ID);
+		bool flag2 = GameStaticVar.gamePlayer._0024qae(unrealSeaLevelInfo.ID);
 		if (!flag)
 		{
 			return !flag2;

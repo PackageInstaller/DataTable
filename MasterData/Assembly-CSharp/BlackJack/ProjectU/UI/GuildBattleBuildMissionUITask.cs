@@ -3,7 +3,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildBattleBuildMissionUITask(string _1) : UITask(typeof(GuildBattleBuildMissionUITask).Name)
+public class GuildBattleBuildMissionUITask(string p1) : UITask(typeof(GuildBattleBuildMissionUITask).Name)
 {
 	private GuildBattleBuildMissionUIController m_mainCtrl;
 
@@ -34,8 +34,8 @@ public class GuildBattleBuildMissionUITask(string _1) : UITask(typeof(GuildBattl
 
 	public static void StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(GuildBattleBuildMissionUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentCustom);
+		UIIntentCustom p = new UIIntentCustom(typeof(GuildBattleBuildMissionUITask).Name);
+		UIManager.Instance.StartUITask(p);
 	}
 
 	protected override void UpdateView()
@@ -50,7 +50,7 @@ public class GuildBattleBuildMissionUITask(string _1) : UITask(typeof(GuildBattl
 		m_mainCtrl.SetButtonClickListener("m_closeBtn", OnCloseBtnClick);
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Pause();
 	}

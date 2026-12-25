@@ -14,14 +14,14 @@ public class BattleStateMachine
 
 	public class PauseTypeComparer : IEqualityComparer<PauseType>
 	{
-		public bool Equals(PauseType _1, PauseType _1)
+		public bool Equals(PauseType p1, PauseType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(PauseType _1)
+		public int GetHashCode(PauseType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
@@ -50,19 +50,19 @@ public class BattleStateMachine
 		m_stateMap.Clear();
 	}
 
-	public void Pause(PauseType _1)
+	public void Pause(PauseType p1)
 	{
-		if (!m_pauseSet.Contains(_1))
+		if (!m_pauseSet.Contains(p1))
 		{
-			m_pauseSet.Add(_1);
+			m_pauseSet.Add(p1);
 		}
 	}
 
-	public void Resume(PauseType _1)
+	public void Resume(PauseType p1)
 	{
-		if (m_pauseSet.Contains(_1))
+		if (m_pauseSet.Contains(p1))
 		{
-			m_pauseSet.Remove(_1);
+			m_pauseSet.Remove(p1);
 		}
 		if (m_curCmd == null)
 		{
@@ -70,7 +70,7 @@ public class BattleStateMachine
 		}
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (IsPaused)
 		{
@@ -78,7 +78,7 @@ public class BattleStateMachine
 		}
 		if (m_curState != null)
 		{
-			m_curState.Tick(_1);
+			m_curState.Tick(p1);
 		}
 		if (!m_isCurCmdBlocked)
 		{
@@ -105,43 +105,43 @@ public class BattleStateMachine
 		}
 	}
 
-	public void AddBattleState(BattleStateBase _1)
+	public void AddBattleState(BattleStateBase p1)
 	{
-		_1.Init(this);
-		if (!m_stateMap.ContainsKey((int)_1.battleStateType))
+		p1.Init(this);
+		if (!m_stateMap.ContainsKey((int)p1.battleStateType))
 		{
-			m_stateMap.Add((int)_1.battleStateType, _1);
+			m_stateMap.Add((int)p1.battleStateType, p1);
 		}
 	}
 
-	public void EnterState(EBattleStateType _1, Action<BattleStateBase> _1, params object[] _1)
+	public void EnterState(EBattleStateType p1, Action<BattleStateBase> p2, params object[] p3)
 	{
-		InputCmd(_1, EBattleStateCommandType.Enter, _1, _1);
+		InputCmd(p1, EBattleStateCommandType.Enter, p2, p3);
 	}
 
-	public void ExitState(EBattleStateType _1, Action<BattleStateBase> _1, params object[] _1)
+	public void ExitState(EBattleStateType p1, Action<BattleStateBase> p2, params object[] p3)
 	{
-		InputCmd(_1, EBattleStateCommandType.Exit, _1, _1);
+		InputCmd(p1, EBattleStateCommandType.Exit, p2, p3);
 	}
 
-	public void Reset(Action _1)
+	public void Reset(Action p1)
 	{
 		m_pauseSet.Clear();
 		m_cmdList.Clear();
 		if (m_curState != null)
 		{
-			ExitState(m_curState.battleStateType, delegate
+			ExitState(m_curState.battleStateType, (BattleStateBase battleStateBase) =>
 			{
-				HandleReset(_1);
+				HandleReset(p1);
 			});
 		}
 		else
 		{
-			HandleReset(_1);
+			HandleReset(p1);
 		}
 	}
 
-	private void HandleReset(Action _1)
+	private void HandleReset(Action p1)
 	{
 		foreach (KeyValuePair<int, BattleStateBase> item in m_stateMap)
 		{
@@ -150,17 +150,17 @@ public class BattleStateMachine
 		m_curState = null;
 		m_cmdList.Clear();
 		m_curCmd = null;
-		_1?.Invoke();
+		p1?.Invoke();
 	}
 
-	private void InputCmd(EBattleStateType _1, EBattleStateCommandType _1, Action<BattleStateBase> _1, params object[] _1)
+	private void InputCmd(EBattleStateType p1, EBattleStateCommandType p2, Action<BattleStateBase> p3, params object[] p4)
 	{
-		Debug.Log($"[BattleStateMachine]InputCmd: {_1} {_1}");
+		Debug.Log($"[BattleStateMachine]InputCmd: {p2} {p1}");
 		BattleStateCommand battleStateCommand = new BattleStateCommand();
-		battleStateCommand.stateType = _1;
-		battleStateCommand.cmdType = _1;
-		battleStateCommand.prms = _1;
-		battleStateCommand.actionOnEnd = _1;
+		battleStateCommand.stateType = p1;
+		battleStateCommand.cmdType = p2;
+		battleStateCommand.prms = p4;
+		battleStateCommand.actionOnEnd = p3;
 		m_cmdList.Add(battleStateCommand);
 		if (m_curCmd == null && !IsPaused)
 		{
@@ -168,9 +168,9 @@ public class BattleStateMachine
 		}
 	}
 
-	public BattleStateBase GetState(EBattleStateType _1)
+	public BattleStateBase GetState(EBattleStateType p1)
 	{
-		if (m_stateMap.TryGetValue((int)_1, out var value))
+		if (m_stateMap.TryGetValue((int)p1, out var value))
 		{
 			return value;
 		}
@@ -196,29 +196,29 @@ public class BattleStateMachine
 		}
 	}
 
-	private void EnterStateInternal(BattleStateCommand _1)
+	private void EnterStateInternal(BattleStateCommand p1)
 	{
-		Debug.Log("[BattleStateMachine]EnterStateInternal:" + _1.stateType);
+		Debug.Log("[BattleStateMachine]EnterStateInternal:" + p1.stateType);
 		if (m_curState != null)
 		{
 			Debug.LogError("当前状态有执行的状态，不能执行新状态");
 			m_curCmd = null;
 			return;
 		}
-		(m_curState = GetState(_1.stateType)).Enter(_1.prms, (BattleStateBase obj) =>
+		(m_curState = GetState(p1.stateType)).Enter(p1.prms, (BattleStateBase obj) =>
 		{
-			if (_1.actionOnEnd != null)
+			if (p1.actionOnEnd != null)
 			{
-				_1.actionOnEnd(obj);
+				p1.actionOnEnd(obj);
 			}
 			HandleNextCommand();
 		});
 	}
 
-	private void ExitStateInternal(BattleStateCommand _1)
+	private void ExitStateInternal(BattleStateCommand p1)
 	{
-		Debug.Log("[BattleStateMachine]ExitStateInternal:" + _1.stateType);
-		if (GetState(_1.stateType) != m_curState)
+		Debug.Log("[BattleStateMachine]ExitStateInternal:" + p1.stateType);
+		if (GetState(p1.stateType) != m_curState)
 		{
 			Debug.LogError("要退出的状态不是当前状态");
 			m_curCmd = null;
@@ -230,12 +230,12 @@ public class BattleStateMachine
 			Debug.Log("当前状态忙，不能退出，加入等待队列");
 			return;
 		}
-		m_curState.Exit(_1.prms, (BattleStateBase obj) =>
+		m_curState.Exit(p1.prms, (BattleStateBase obj) =>
 		{
 			m_curState = null;
-			if (_1.actionOnEnd != null)
+			if (p1.actionOnEnd != null)
 			{
-				_1.actionOnEnd(obj);
+				p1.actionOnEnd(obj);
 			}
 			HandleNextCommand();
 		});

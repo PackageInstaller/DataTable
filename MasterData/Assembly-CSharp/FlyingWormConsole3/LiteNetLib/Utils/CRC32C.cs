@@ -25,21 +25,21 @@ public static class CRC32C
 		}
 	}
 
-	public static uint Compute(byte[] _1, int _1, int _1)
+	public static uint Compute(byte[] p1, int p2, int p3)
 	{
 		uint num = uint.MaxValue;
-		while (_1 >= 16)
+		while (p3 >= 16)
 		{
-			uint num2 = Table[768 + _1[_1 + 12]] ^ Table[512 + _1[_1 + 13]] ^ Table[256 + _1[_1 + 14]] ^ Table[_1[_1 + 15]];
-			uint num3 = Table[1792 + _1[_1 + 8]] ^ Table[1536 + _1[_1 + 9]] ^ Table[1280 + _1[_1 + 10]] ^ Table[1024 + _1[_1 + 11]];
-			uint num4 = Table[2816 + _1[_1 + 4]] ^ Table[2560 + _1[_1 + 5]] ^ Table[2304 + _1[_1 + 6]] ^ Table[2048 + _1[_1 + 7]];
-			num = Table[3840 + ((byte)num ^ _1[_1])] ^ Table[3584 + ((byte)(num >> 8) ^ _1[_1 + 1])] ^ Table[3328 + ((byte)(num >> 16) ^ _1[_1 + 2])] ^ Table[3072 + ((num >> 24) ^ _1[_1 + 3])] ^ num4 ^ num3 ^ num2;
-			_1 += 16;
-			_1 -= 16;
+			uint num2 = Table[768 + p1[p2 + 12]] ^ Table[512 + p1[p2 + 13]] ^ Table[256 + p1[p2 + 14]] ^ Table[p1[p2 + 15]];
+			uint num3 = Table[1792 + p1[p2 + 8]] ^ Table[1536 + p1[p2 + 9]] ^ Table[1280 + p1[p2 + 10]] ^ Table[1024 + p1[p2 + 11]];
+			uint num4 = Table[2816 + p1[p2 + 4]] ^ Table[2560 + p1[p2 + 5]] ^ Table[2304 + p1[p2 + 6]] ^ Table[2048 + p1[p2 + 7]];
+			num = Table[3840 + ((byte)num ^ p1[p2])] ^ Table[3584 + ((byte)(num >> 8) ^ p1[p2 + 1])] ^ Table[3328 + ((byte)(num >> 16) ^ p1[p2 + 2])] ^ Table[3072 + ((num >> 24) ^ p1[p2 + 3])] ^ num4 ^ num3 ^ num2;
+			p2 += 16;
+			p3 -= 16;
 		}
-		while (--_1 >= 0)
+		while (--p3 >= 0)
 		{
-			num = Table[(byte)(num ^ _1[_1++])] ^ (num >> 8);
+			num = Table[(byte)(num ^ p1[p2++])] ^ (num >> 8);
 		}
 		return num ^ 0xFFFFFFFFu;
 	}

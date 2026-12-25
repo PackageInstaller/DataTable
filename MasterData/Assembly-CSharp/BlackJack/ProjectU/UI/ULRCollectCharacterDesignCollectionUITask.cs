@@ -35,16 +35,16 @@ public class ULRCollectCharacterDesignCollectionUITask : UITask
 		}
 	};
 
-	public ULRCollectCharacterDesignCollectionUITask(string _1)
+	public ULRCollectCharacterDesignCollectionUITask(string p1)
 		: base("ULRCollectCharacterDesignCollectionUITask")
 	{
 	}
 
-	public static ULRCollectCharacterDesignCollectionUITask StartUITask(int _1, UIIntent _1 = null)
+	public static ULRCollectCharacterDesignCollectionUITask StartUITask(int p1, UIIntent p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "ULRCollectCharacterDesignCollectionUITask");
-		uIIntentReturnable.SetParam("BoxID", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is ULRCollectCharacterDesignCollectionUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, "ULRCollectCharacterDesignCollectionUITask");
+		uIIntentReturnable.SetParam("BoxID", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is ULRCollectCharacterDesignCollectionUITask result))
 		{
 			Debug.LogError("start ULRCollectCharacterDesignCollectionUITask failure");
 			return null;
@@ -52,16 +52,16 @@ public class ULRCollectCharacterDesignCollectionUITask : UITask
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -83,17 +83,17 @@ public class ULRCollectCharacterDesignCollectionUITask : UITask
 		m_mainUICtrl.UpdateView(m_boxID);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_boxID = uIIntentCustom.GetStructParam<int>("BoxID");
 		}
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_currIntent is UIIntentReturnable { PrevTaskIntent: not null })
 			{

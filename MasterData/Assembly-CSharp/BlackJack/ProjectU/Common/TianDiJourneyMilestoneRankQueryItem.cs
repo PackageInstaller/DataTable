@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneyMilestoneRankQueryItem
 {
 	[CompilerGenerated]
-	private int _0024yuA;
+	private int _0024rUA;
 
 	[CompilerGenerated]
-	private int _0024YuA;
+	private int _0024RUA;
 
 	[CompilerGenerated]
-	private int _0024zuA;
+	private int _0024sUA;
 
 	public int RankingListType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024yuA;
+			return _0024rUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yuA = value;
+			_0024rUA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class TianDiJourneyMilestoneRankQueryItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024YuA;
+			return _0024RUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YuA = value;
+			_0024RUA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class TianDiJourneyMilestoneRankQueryItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024zuA;
+			return _0024sUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zuA = value;
+			_0024sUA = value;
 		}
 	}
 }

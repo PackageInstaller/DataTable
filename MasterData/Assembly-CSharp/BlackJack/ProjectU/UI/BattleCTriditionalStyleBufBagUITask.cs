@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Battle;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BattleCTriditionalStyleBufBagUITask(string _1) : UITask(typeof(BattleCTriditionalStyleBufBagUITask).Name)
+public class BattleCTriditionalStyleBufBagUITask(string p1) : UITask(typeof(BattleCTriditionalStyleBufBagUITask).Name)
 {
 	private List<int> m_bufIds = new List<int>();
 
@@ -38,20 +38,20 @@ public class BattleCTriditionalStyleBufBagUITask(string _1) : UITask(typeof(Batt
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartTask(UIIntent _1)
+	public static void StartTask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BattleCTriditionalStyleBufBagUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentReturnable);
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(BattleCTriditionalStyleBufBagUITask).Name);
+		UIManager.Instance.StartUITask(p2);
 	}
 
-	public static int GetRelateBufId(List<int> _1, int _1)
+	public static int GetRelateBufId(List<int> p1, int p2)
 	{
 		return 0;
 	}
 
-	public static string GetBufStateName(int _1)
+	public static string GetBufStateName(int p1)
 	{
-		ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(_1);
+		ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(p1);
 		if (configDataCTriditionalStyleBufInfo == null)
 		{
 			return "Mi";
@@ -71,24 +71,24 @@ public class BattleCTriditionalStyleBufBagUITask(string _1) : UITask(typeof(Batt
 		return "Mi";
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		if (!BattleStaticVar.isOnlineBattle)
 		{
 			Singleton<BattleManager>.Instance.PauseProcess(ProcessHandlerState.EPauseId.BattleMenu);
 		}
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		if (!BattleStaticVar.isOnlineBattle)
 		{
 			Singleton<BattleManager>.Instance.PauseProcess(ProcessHandlerState.EPauseId.BattleMenu);
 		}
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -137,7 +137,7 @@ public class BattleCTriditionalStyleBufBagUITask(string _1) : UITask(typeof(Batt
 	protected override void UpdateDataCache()
 	{
 		m_bufIds.Clear();
-		List<ConfigDataCTriditionalStyleBufInfo> list = Singleton<BattleManager>.Instance.mainBattle._0024HEd();
+		List<ConfigDataCTriditionalStyleBufInfo> list = Singleton<BattleManager>.Instance.mainBattle._0024JFd();
 		if (list != null && list.Count > 0)
 		{
 			foreach (ConfigDataCTriditionalStyleBufInfo item in list)
@@ -145,10 +145,10 @@ public class BattleCTriditionalStyleBufBagUITask(string _1) : UITask(typeof(Batt
 				m_bufIds.Add(item.ID);
 			}
 		}
-		m_bufIds.Sort((int num, int num2) =>
+		m_bufIds.Sort((int p1, int p2) =>
 		{
-			ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(num);
-			ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo2 = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(num2);
+			ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(p1);
+			ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo2 = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(p2);
 			if (configDataCTriditionalStyleBufInfo == null || configDataCTriditionalStyleBufInfo2 == null)
 			{
 				return 0;
@@ -172,9 +172,9 @@ public class BattleCTriditionalStyleBufBagUITask(string _1) : UITask(typeof(Batt
 		m_mainCtrl.UpdatePanel(m_bufIds);
 	}
 
-	private void OnBackBtnClick(UIControllerBase _1)
+	private void OnBackBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -187,13 +187,13 @@ public class BattleCTriditionalStyleBufBagUITask(string _1) : UITask(typeof(Batt
 		});
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		CTriditionalStyleUtil.StartBufExplainUITask();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

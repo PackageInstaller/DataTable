@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common;
 
 public static class BattleInitFormationInfosVerifier
 {
-	public static bool _0024onA(List<PlayerTeamBattleFormationInfo> _1)
+	public static bool _0024eNA(List<PlayerTeamBattleFormationInfo> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			DebugUtility._0024rdb("BattleInitFormationInfosVerifier::Verify fail m_playerInitFormations = null");
+			DebugUtility._0024WDb("BattleInitFormationInfosVerifier::Verify fail m_playerInitFormations = null");
 			return false;
 		}
-		if (_1.Exists((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo) => playerTeamBattleFormationInfo == null))
+		if (p1.Exists((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo) => playerTeamBattleFormationInfo == null))
 		{
-			DebugUtility._0024rdb("BattleInitFormationInfosVerifier::Verify fail formation exist null");
+			DebugUtility._0024WDb("BattleInitFormationInfosVerifier::Verify fail formation exist null");
 			return false;
 		}
-		int num = Enumerable.Count(_1, (PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo) => playerTeamBattleFormationInfo?.IsRealPlayer ?? false);
-		int num2 = (from playerTeamBattleFormationInfo in _1.FindAll((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo) => playerTeamBattleFormationInfo?.IsRealPlayer ?? false)
+		int num = Enumerable.Count(p1, (PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo) => playerTeamBattleFormationInfo?.IsRealPlayer ?? false);
+		int num2 = (from playerTeamBattleFormationInfo in p1.FindAll((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo) => playerTeamBattleFormationInfo?.IsRealPlayer ?? false)
 			select playerTeamBattleFormationInfo.m_playerCtxKey).Distinct().Count();
 		if (num2 != num)
 		{
-			DebugUtility._0024rdb("BattleInitFormationInfosVerifier::Verify fail formationInfo.playerFormationCountDistinct:{0} realPlayerCount:{1}", num2, num);
+			DebugUtility._0024WDb("BattleInitFormationInfosVerifier::Verify fail formationInfo.playerFormationCountDistinct:{0} realPlayerCount:{1}", num2, num);
 			return false;
 		}
-		foreach (PlayerTeamBattleFormationInfo item in _1)
+		foreach (PlayerTeamBattleFormationInfo item in p1)
 		{
-			if (ControllerIdHelper._0024deb(item.m_controllerId) != item.m_battleCamp)
+			if (ControllerIdHelper._0024IEb(item.m_controllerId) != item.m_battleCamp)
 			{
-				DebugUtility._0024rdb("BattleInitFormationInfosVerifier::Verify fail formationInfo.m_controllerId:{0} battleCamp:{1}", item.m_controllerId, item.m_battleCamp);
+				DebugUtility._0024WDb("BattleInitFormationInfosVerifier::Verify fail formationInfo.m_controllerId:{0} battleCamp:{1}", item.m_controllerId, item.m_battleCamp);
 				return false;
 			}
 		}

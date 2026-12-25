@@ -33,18 +33,18 @@ public class GuideActionClickCampSlotActor : GuideActionClickBase
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024qNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024wob(EventID.GuideCenterBtnClicked, OnBtnClicked);
 	}
 
 	protected override void UnRegisterListener()
 	{
 		base.UnRegisterListener();
-		Singleton<EventManager>.Instance._0024SNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024Yob(EventID.GuideCenterBtnClicked, OnBtnClicked);
 	}
 
 	private void OnBtnClicked()
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.GuideTouchMaskHide);
+		Singleton<EventManager>.Instance._0024bOb(EventID.GuideTouchMaskHide);
 		End();
 		if (CampMapTask.Instance != null)
 		{
@@ -52,7 +52,7 @@ public class GuideActionClickCampSlotActor : GuideActionClickBase
 		}
 	}
 
-	protected override void OnTickAction(float _1)
+	protected override void OnTickAction(float p1)
 	{
 		string param = GetParam<string>(0);
 		if (!m_typeMap.TryGetValue(param, out var value) || CampMapTask.Instance == null)
@@ -66,7 +66,7 @@ public class GuideActionClickCampSlotActor : GuideActionClickBase
 			if (m_campActor != null && !(m_campActor.GetShowCharObj == null) && CampMapTask.Instance.CanInteractionWithScene())
 			{
 				HandleCommonParamsFrom(1);
-				Singleton<EventManager>.Instance._0024VNb(EventID.GuideTouchMaskShowByBounds, m_campActor.GetShowCharObj.GetComponentInChildren<Collider>().bounds);
+				Singleton<EventManager>.Instance._0024BOb(EventID.GuideTouchMaskShowByBounds, m_campActor.GetShowCharObj.GetComponentInChildren<Collider>().bounds);
 			}
 		}
 	}

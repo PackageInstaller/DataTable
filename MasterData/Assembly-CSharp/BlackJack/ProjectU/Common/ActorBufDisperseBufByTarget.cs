@@ -4,12 +4,12 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufDisperseBufByTarget : ActorBufDisperseBuf4Targets
 {
-	protected ActorBufDisperseBufByTarget(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufDisperseBufByTarget(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorByTarget(this, _0024io(), _0024Io(), _0024jo());
 	}
@@ -29,12 +29,12 @@ public abstract class ActorBufDisperseBufByTarget : ActorBufDisperseBuf4Targets
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024KlC()
+	protected override int _0024imC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024llC()
+	protected override int _0024ImC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}

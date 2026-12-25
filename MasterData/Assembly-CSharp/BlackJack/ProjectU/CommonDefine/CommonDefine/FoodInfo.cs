@@ -42,7 +42,7 @@ public sealed class FoodInfo
 		return Conf.NeedSeasoningSequqnce.SequenceEqual(CorrectSelectSeasonings);
 	}
 
-	public bool TryUpdateCorrectSelectSeasonings(IList<HomeCookingSeasoningType> _1)
+	public bool TryUpdateCorrectSelectSeasonings(IList<HomeCookingSeasoningType> p1)
 	{
 		if (IsFoodSeasoningsAllCorrectSelect())
 		{
@@ -50,11 +50,11 @@ public sealed class FoodInfo
 		}
 		RepeatedField<HomeCookingSeasoningType> needSeasoningSequqnce = Conf.NeedSeasoningSequqnce;
 		bool result = false;
-		for (int i = 0; i < Enumerable.Count(_1); i++)
+		for (int i = 0; i < Enumerable.Count(p1); i++)
 		{
-			if (_1.get_Item(i) == needSeasoningSequqnce.get_Item(i))
+			if (p1.get_Item(i) == needSeasoningSequqnce.get_Item(i))
 			{
-				CorrectSelectSeasonings.set_Item(i, _1.get_Item(i));
+				CorrectSelectSeasonings.set_Item(i, p1.get_Item(i));
 				result = true;
 			}
 		}

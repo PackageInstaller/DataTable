@@ -100,7 +100,7 @@ public sealed class ConfigDataHotSpringRoleInfo : IMessage<ConfigDataHotSpringRo
 		}
 	}
 
-	public string Word => ConfigDataUtils._0024MGb(WordStrKey);
+	public string Word => ConfigDataUtils._0024Shb(WordStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHotSpringRoleInfo()
@@ -108,15 +108,15 @@ public sealed class ConfigDataHotSpringRoleInfo : IMessage<ConfigDataHotSpringRo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHotSpringRoleInfo(ConfigDataHotSpringRoleInfo _1)
+	public ConfigDataHotSpringRoleInfo(ConfigDataHotSpringRoleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ConflictId_ = _1.ConflictId_;
-		FeelingRewards_ = _1.FeelingRewards_.Clone();
-		RoleShowInfoID_ = _1.RoleShowInfoID_;
-		WordStrKey_ = _1.WordStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ConflictId_ = p1.ConflictId_;
+		FeelingRewards_ = p1.FeelingRewards_.Clone();
+		RoleShowInfoID_ = p1.RoleShowInfoID_;
+		WordStrKey_ = p1.WordStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -126,43 +126,43 @@ public sealed class ConfigDataHotSpringRoleInfo : IMessage<ConfigDataHotSpringRo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHotSpringRoleInfo);
+		return Equals(p1 as ConfigDataHotSpringRoleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHotSpringRoleInfo _1)
+	public bool Equals(ConfigDataHotSpringRoleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ConflictId != _1.ConflictId)
+		if (ConflictId != p1.ConflictId)
 		{
 			return false;
 		}
-		if (!FeelingRewards_.Equals(_1.FeelingRewards_))
+		if (!FeelingRewards_.Equals(p1.FeelingRewards_))
 		{
 			return false;
 		}
-		if (RoleShowInfoID != _1.RoleShowInfoID)
+		if (RoleShowInfoID != p1.RoleShowInfoID)
 		{
 			return false;
 		}
-		if (WordStrKey != _1.WordStrKey)
+		if (WordStrKey != p1.WordStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -200,32 +200,32 @@ public sealed class ConfigDataHotSpringRoleInfo : IMessage<ConfigDataHotSpringRo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ConflictId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ConflictId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ConflictId);
 		}
-		FeelingRewards_.WriteTo(_1, _repeated_FeelingRewards_codec);
+		FeelingRewards_.WriteTo(p1, _repeated_FeelingRewards_codec);
 		if (RoleShowInfoID != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(RoleShowInfoID);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(RoleShowInfoID);
 		}
 		if (WordStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(WordStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(WordStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -258,24 +258,24 @@ public sealed class ConfigDataHotSpringRoleInfo : IMessage<ConfigDataHotSpringRo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHotSpringRoleInfo _1)
+	public void MergeFrom(ConfigDataHotSpringRoleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ConflictId != 0)
+		if (p1.ConflictId != 0)
 		{
-			ConflictId = _1.ConflictId;
+			ConflictId = p1.ConflictId;
 		}
 		if (FeelingRewards_ == CommonFields.DefaultIntPairs)
 		{
 			FeelingRewards_ = CommonFields.TempIntPairs;
-			FeelingRewards_.Add(_1.FeelingRewards_);
+			FeelingRewards_.Add(p1.FeelingRewards_);
 			if (FeelingRewards_.Count != 0)
 			{
 				CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -287,41 +287,41 @@ public sealed class ConfigDataHotSpringRoleInfo : IMessage<ConfigDataHotSpringRo
 		}
 		else
 		{
-			FeelingRewards_.Add(_1.FeelingRewards_);
+			FeelingRewards_.Add(p1.FeelingRewards_);
 		}
-		if (_1.RoleShowInfoID != 0)
+		if (p1.RoleShowInfoID != 0)
 		{
-			RoleShowInfoID = _1.RoleShowInfoID;
+			RoleShowInfoID = p1.RoleShowInfoID;
 		}
-		if (_1.WordStrKey.Length != 0)
+		if (p1.WordStrKey.Length != 0)
 		{
-			WordStrKey = _1.WordStrKey;
+			WordStrKey = p1.WordStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ConflictId = _1.ReadInt32();
+				ConflictId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (FeelingRewards_ == CommonFields.DefaultIntPairs)
 				{
 					FeelingRewards_ = CommonFields.TempIntPairs;
-					FeelingRewards_.AddEntriesFrom(_1, _repeated_FeelingRewards_codec);
+					FeelingRewards_.AddEntriesFrom(p1, _repeated_FeelingRewards_codec);
 					if (FeelingRewards_.Count != 0)
 					{
 						CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -333,14 +333,14 @@ public sealed class ConfigDataHotSpringRoleInfo : IMessage<ConfigDataHotSpringRo
 				}
 				else
 				{
-					FeelingRewards_.AddEntriesFrom(_1, _repeated_FeelingRewards_codec);
+					FeelingRewards_.AddEntriesFrom(p1, _repeated_FeelingRewards_codec);
 				}
 				break;
 			case 40u:
-				RoleShowInfoID = _1.ReadInt32();
+				RoleShowInfoID = p1.ReadInt32();
 				break;
 			case 50u:
-				WordStrKey = string.Intern(_1.ReadString());
+				WordStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

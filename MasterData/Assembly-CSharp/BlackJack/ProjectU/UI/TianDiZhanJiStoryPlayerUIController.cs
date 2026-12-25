@@ -46,26 +46,26 @@ public class TianDiZhanJiStoryPlayerUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void ChangeActor(string _1, RectTransform _1)
+	public void ChangeActor(string p1, RectTransform p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryPlayerUIController ChangeActor Error. actorName is null");
 			return;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryPlayerUIController ChangeActor Error. parent is null");
 			return;
 		}
-		m_actorRoot = _1;
-		if (m_currActor == null || m_currActor.name != _1)
+		m_actorRoot = p2;
+		if (m_currActor == null || m_currActor.name != p1)
 		{
 			if (m_currActor != null)
 			{
 				m_currActor.transform.SetParent(m_goCacheRoot);
 			}
-			m_currActor = LoadActor(_1);
+			m_currActor = LoadActor(p1);
 		}
 		if (m_currActor != null && m_currActor.transform.parent != m_actorRoot)
 		{
@@ -76,12 +76,12 @@ public class TianDiZhanJiStoryPlayerUIController : UIControllerBase
 		}
 	}
 
-	public void SetPos(Vector2 _1, int _1)
+	public void SetPos(Vector2 p1, int p2)
 	{
 		if (!(m_currActor == null))
 		{
-			m_currActor.transform.localPosition = _1;
-			m_currActor.transform.SetLocalScaleX(-_1);
+			m_currActor.transform.localPosition = p1;
+			m_currActor.transform.SetLocalScaleX(-p2);
 		}
 	}
 
@@ -107,31 +107,31 @@ public class TianDiZhanJiStoryPlayerUIController : UIControllerBase
 		return 1;
 	}
 
-	public void PlayAnim(string _1, bool _1 = true, Action _1 = null)
+	public void PlayAnim(string p1, bool p2 = true, Action p3 = null)
 	{
-		m_currActor.Play(_1, 0.2f, _1, _1);
+		m_currActor.Play(p1, 0.2f, p2, p3);
 	}
 
-	private SpineActor LoadActor(string _1)
+	private SpineActor LoadActor(string p1)
 	{
 		SpineActor value = null;
-		if (m_actorCache.TryGetValue(_1, out value))
+		if (m_actorCache.TryGetValue(p1, out value))
 		{
 			return value;
 		}
-		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(_1);
+		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(p1);
 		if (gameObject == null)
 		{
-			Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryPlayerUIController LoadActor failed. actorName={0}", _1);
+			Debug.LogErrorFormat("[TianDiZhanJi]TianDiZhanJiStoryPlayerUIController LoadActor failed. actorName={0}", p1);
 			return null;
 		}
 		GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(gameObject, m_goCacheRoot);
 		gameObject2.transform.localPosition = Vector3.zero;
 		gameObject2.transform.localRotation = Quaternion.identity;
-		gameObject2.name = _1;
+		gameObject2.name = p1;
 		value = gameObject2.GetComponent<SpineActor>();
 		value.Init();
-		m_actorCache.set_Item(_1, value);
+		m_actorCache.set_Item(p1, value);
 		return value;
 	}
 }

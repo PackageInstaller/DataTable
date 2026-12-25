@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.UI;
 
 internal static class TaiWuUIExitUtility
 {
-	public static bool WillReturnToTaiWuXiShuai(UIIntent _1)
+	public static bool WillReturnToTaiWuXiShuai(UIIntent p1)
 	{
-		UIIntent uIIntent = ((!(_1 is UIIntentReturnable uIIntentReturnable)) ? null : uIIntentReturnable.PrevTaskIntent);
+		UIIntent uIIntent = ((!(p1 is UIIntentReturnable uIIntentReturnable)) ? null : uIIntentReturnable.PrevTaskIntent);
 		if (uIIntent != null)
 		{
 			return ProjectUUITaskRegister.IsUITaskInSubUIGroup(uIIntent.TargetTaskName, ProjectUUITaskRegister.SubUIGroup.TaiWuXiShuai);
@@ -15,20 +15,20 @@ internal static class TaiWuUIExitUtility
 		return false;
 	}
 
-	public static void StopTaiWuXiShuaiSubUIGroup(string _1 = null)
+	public static void StopTaiWuXiShuaiSubUIGroup(string p1 = null)
 	{
-		ProjectUUITaskRegister.StopUITaskBySubUIGroup(ProjectUUITaskRegister.SubUIGroup.TaiWuXiShuai, _1);
+		ProjectUUITaskRegister.StopUITaskBySubUIGroup(ProjectUUITaskRegister.SubUIGroup.TaiWuXiShuai, p1);
 	}
 
-	public static void StopTaiWuUnrealSeaSubUIGroup(string _1 = null)
+	public static void StopTaiWuUnrealSeaSubUIGroup(string p1 = null)
 	{
-		ProjectUUITaskRegister.StopUITaskBySubUIGroup(ProjectUUITaskRegister.SubUIGroup.TaiWuUnrealSea, _1);
+		ProjectUUITaskRegister.StopUITaskBySubUIGroup(ProjectUUITaskRegister.SubUIGroup.TaiWuUnrealSea, p1);
 	}
 
-	public static void StopAllTaiWuSubUIGroups(string _1 = null)
+	public static void StopAllTaiWuSubUIGroups(string p1 = null)
 	{
-		StopTaiWuUnrealSeaSubUIGroup(_1);
-		StopTaiWuXiShuaiSubUIGroup(_1);
+		StopTaiWuUnrealSeaSubUIGroup(p1);
+		StopTaiWuXiShuaiSubUIGroup(p1);
 	}
 
 	public static void CleanTaiWuCricketSpinePool()

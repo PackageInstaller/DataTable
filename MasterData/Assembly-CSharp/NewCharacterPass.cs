@@ -30,69 +30,69 @@ public class NewCharacterPass : MonoBehaviour
 
 		public List<int> m_passIndices;
 
-		public SubMeshRenderInfo(Renderer _1, float _1, int _1, int _1, Material _1, List<int> _1)
+		public SubMeshRenderInfo(Renderer p1, float p2, int p3, int p4, Material p5, List<int> p6)
 		{
-			m_renderer = _1;
-			m_distanceToCamera = _1;
-			m_originalOrder = _1;
-			m_subMeshIndex = _1;
-			m_mtl = _1;
+			m_renderer = p1;
+			m_distanceToCamera = p2;
+			m_originalOrder = p3;
+			m_subMeshIndex = p4;
+			m_mtl = p5;
 			m_renderQueue = m_mtl.renderQueue;
-			m_passIndices = _1;
+			m_passIndices = p6;
 		}
 	}
 
 	private class TransparentSubMeshRenderInfo : SubMeshRenderInfo, IComparable<TransparentSubMeshRenderInfo>
 	{
-		public TransparentSubMeshRenderInfo(Renderer _1, float _1, int _1, int _1, Material _1, List<int> _1)
-			: base(_1, _1, _1, _1, _1, _1)
+		public TransparentSubMeshRenderInfo(Renderer p1, float p2, int p3, int p4, Material p5, List<int> p6)
+			: base(p1, p2, p3, p4, p5, p6)
 		{
 		}
 
-		public int CompareTo(TransparentSubMeshRenderInfo _1)
+		public int CompareTo(TransparentSubMeshRenderInfo p1)
 		{
-			int num = m_renderQueue.CompareTo(_1.m_renderQueue);
+			int num = m_renderQueue.CompareTo(p1.m_renderQueue);
 			if (num != 0)
 			{
 				return num;
 			}
-			num = _1.m_distanceToCamera.CompareTo(m_distanceToCamera);
+			num = p1.m_distanceToCamera.CompareTo(m_distanceToCamera);
 			if (num != 0)
 			{
 				return num;
 			}
-			if (m_originalOrder == _1.m_originalOrder)
+			if (m_originalOrder == p1.m_originalOrder)
 			{
-				num = m_subMeshIndex.CompareTo(_1.m_subMeshIndex);
+				num = m_subMeshIndex.CompareTo(p1.m_subMeshIndex);
 				if (num != 0)
 				{
 					return num;
 				}
 			}
-			return m_originalOrder.CompareTo(_1.m_originalOrder);
+			return m_originalOrder.CompareTo(p1.m_originalOrder);
 		}
 	}
 
 	private class OpaqueSubMeshRenderInfo : SubMeshRenderInfo, IComparable<OpaqueSubMeshRenderInfo>
 	{
-		public OpaqueSubMeshRenderInfo(Renderer _1, float _1, int _1, int _1, Material _1, List<int> _1)
-			: base(_1, _1, _1, _1, _1, _1)
+		public OpaqueSubMeshRenderInfo(Renderer p1, float p2, int p3, int p4, Material p5, List<int> p6)
+			: base(p1, p2, p3, p4, p5, p6)
 		{
 		}
 
-		public int CompareTo(OpaqueSubMeshRenderInfo _1)
+		public int CompareTo(OpaqueSubMeshRenderInfo p1)
 		{
-			int num = m_renderQueue.CompareTo(_1.m_renderQueue);
+			int num = m_renderQueue.CompareTo(p1.m_renderQueue);
 			if (num != 0)
 			{
 				return num;
 			}
-			num = m_distanceToCamera.CompareTo(_1.m_distanceToCamera);
+			num = m_distanceToCamera.CompareTo(p1.m_distanceToCamera);
 			if (num != 0)
 			{
 				return num;
 			}
-			return m_originalOrder.CompareTo(_1.m_originalOrder);
+			return m_originalOrder.CompareTo(p1.m_originalOrder);
 		}
 	}
 
@@ -350,11 +350,11 @@ public class NewCharacterPass : MonoBehaviour
 		m_brightenEffectMtl = new Material(m_brightenEffectShader);
 	}
 
-	public void UpdateRTs(bool _1 = false)
+	public void UpdateRTs(bool p1 = false)
 	{
 		int width = UScreen.Width;
 		int height = UScreen.Height;
-		if (_1 || m_screenHeight != height || m_screenWidth != width)
+		if (p1 || m_screenHeight != height || m_screenWidth != width)
 		{
 			CreateRTs();
 		}
@@ -456,7 +456,7 @@ public class NewCharacterPass : MonoBehaviour
 			m_postOutlineActive = m_needPostOutline && m_postOutlineEnable;
 			m_brightenEffectActive = m_needBrightenEfect & m_brightenEffectEnable;
 			UpdatePostOutlineFeature();
-			UpdateRTs(_1: true);
+			UpdateRTs(p1: true);
 			if (m_enableDebugMode && !m_postOutlineMtl.IsKeywordEnabled(Keywords.m_debug))
 			{
 				m_postOutlineMtl.EnableKeyword(Keywords.m_debug);
@@ -473,7 +473,7 @@ public class NewCharacterPass : MonoBehaviour
 		ReleaseRTs();
 	}
 
-	public void ClearRenderTarget(CommandBuffer _1)
+	public void ClearRenderTarget(CommandBuffer p1)
 	{
 		if (m_postOutlineActive)
 		{
@@ -481,11 +481,11 @@ public class NewCharacterPass : MonoBehaviour
 			{
 				m_characterPostOutlineRTI = new RenderTargetIdentifier[3] { m_cameraColorBuffer, m_postOutlineData1RT, m_postOutlineData2RT };
 			}
-			_1.SetRenderTarget(m_characterPostOutlineRTI, m_cameraDepthBuffer);
+			p1.SetRenderTarget(m_characterPostOutlineRTI, m_cameraDepthBuffer);
 		}
 	}
 
-	public void DrawOpaqueCharacter(CommandBuffer _1)
+	public void DrawOpaqueCharacter(CommandBuffer p1)
 	{
 		if (m_cachedCharacterOpaqueParams == null || m_cachedCharacterOpaqueParams.Count == 0 || m_cachedCharacterOpaqueOutlineParams == null || m_cachedCharacterOpaqueOutlineParams.Count == 0 || m_cameraColorBuffer == null || m_cameraDepthBuffer == null)
 		{
@@ -507,11 +507,11 @@ public class NewCharacterPass : MonoBehaviour
 		m_cachedCharacterOpaqueOutlineParams.Sort();
 		if (m_postOutlineActive)
 		{
-			_1.SetRenderTarget(m_characterPostOutlineRTI, m_cameraDepthBuffer);
+			p1.SetRenderTarget(m_characterPostOutlineRTI, m_cameraDepthBuffer);
 		}
 		else
 		{
-			_1.SetRenderTarget(m_cameraColorBuffer, RenderBufferLoadAction.Load, RenderBufferStoreAction.Store, m_cameraDepthBuffer, RenderBufferLoadAction.Load, RenderBufferStoreAction.Store);
+			p1.SetRenderTarget(m_cameraColorBuffer, RenderBufferLoadAction.Load, RenderBufferStoreAction.Store, m_cameraDepthBuffer, RenderBufferLoadAction.Load, RenderBufferStoreAction.Store);
 		}
 		foreach (OpaqueSubMeshRenderInfo cachedCharacterOpaqueParam in m_cachedCharacterOpaqueParams)
 		{
@@ -521,12 +521,12 @@ public class NewCharacterPass : MonoBehaviour
 			}
 			foreach (int passIndex in cachedCharacterOpaqueParam.m_passIndices)
 			{
-				_1.DrawRenderer(cachedCharacterOpaqueParam.m_renderer, cachedCharacterOpaqueParam.m_mtl, cachedCharacterOpaqueParam.m_subMeshIndex, passIndex);
+				p1.DrawRenderer(cachedCharacterOpaqueParam.m_renderer, cachedCharacterOpaqueParam.m_mtl, cachedCharacterOpaqueParam.m_subMeshIndex, passIndex);
 			}
 		}
 		if (m_postOutlineActive)
 		{
-			_1.SetRenderTarget(m_cameraColorBuffer, RenderBufferLoadAction.Load, RenderBufferStoreAction.Store, m_cameraDepthBuffer, RenderBufferLoadAction.Load, RenderBufferStoreAction.Store);
+			p1.SetRenderTarget(m_cameraColorBuffer, RenderBufferLoadAction.Load, RenderBufferStoreAction.Store, m_cameraDepthBuffer, RenderBufferLoadAction.Load, RenderBufferStoreAction.Store);
 		}
 		if (!m_chacterOutlineActive)
 		{
@@ -540,17 +540,17 @@ public class NewCharacterPass : MonoBehaviour
 			}
 			foreach (int passIndex2 in cachedCharacterOpaqueOutlineParam.m_passIndices)
 			{
-				_1.DrawRenderer(cachedCharacterOpaqueOutlineParam.m_renderer, cachedCharacterOpaqueOutlineParam.m_mtl, cachedCharacterOpaqueOutlineParam.m_subMeshIndex, passIndex2);
+				p1.DrawRenderer(cachedCharacterOpaqueOutlineParam.m_renderer, cachedCharacterOpaqueOutlineParam.m_mtl, cachedCharacterOpaqueOutlineParam.m_subMeshIndex, passIndex2);
 			}
 		}
 	}
 
-	public void DrawPostprocessOutline(CommandBuffer _1)
+	public void DrawPostprocessOutline(CommandBuffer p1)
 	{
 		if (m_cachedCharacterOpaqueParams != null && m_cachedCharacterOpaqueParams.Count != 0 && m_postOutlineActive && !(m_camera == null))
 		{
-			_1.SetGlobalTexture(m_postOutlineData1RTHash, m_postOutlineData1RT);
-			_1.SetGlobalTexture(m_postOutlineData2RTHash, m_postOutlineData2RT);
+			p1.SetGlobalTexture(m_postOutlineData1RTHash, m_postOutlineData1RT);
+			p1.SetGlobalTexture(m_postOutlineData2RTHash, m_postOutlineData2RT);
 			float outlineThickness = m_outlineThickness;
 			float threshold = m_threshold;
 			float y = Mathf.Tan(m_camera.fieldOfView * 0.5f * ((float)Math.PI / 180f));
@@ -563,58 +563,58 @@ public class NewCharacterPass : MonoBehaviour
 			m_postOutlineMtl.SetVector(ConstantBuffer.m_params2, new Vector4(maxDistance, 0f, 0f, 0f));
 			Matrix4x4 inverse = (GL.GetGPUProjectionMatrix(m_camera.projectionMatrix, renderIntoTexture: true) * m_camera.worldToCameraMatrix).inverse;
 			m_postOutlineMtl.SetMatrix(ConstantBuffer.m_invCameraVPParams, inverse);
-			_1.SetRenderTarget(m_cameraColorBuffer, RenderBufferLoadAction.Load, RenderBufferStoreAction.Store, m_cameraDepthBuffer, RenderBufferLoadAction.Load, RenderBufferStoreAction.Store);
-			_1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_postOutlineMtl, 0, 0, null);
+			p1.SetRenderTarget(m_cameraColorBuffer, RenderBufferLoadAction.Load, RenderBufferStoreAction.Store, m_cameraDepthBuffer, RenderBufferLoadAction.Load, RenderBufferStoreAction.Store);
+			p1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_postOutlineMtl, 0, 0, null);
 		}
 	}
 
-	public void DrawBrightenEffect(CommandBuffer _1)
+	public void DrawBrightenEffect(CommandBuffer p1)
 	{
 		if (m_brightenEffectActive)
 		{
-			_1.SetRenderTarget(m_characterMaskPrefilterRT, RenderBufferLoadAction.DontCare, RenderBufferStoreAction.Store, m_cameraDepthBuffer, RenderBufferLoadAction.Load, RenderBufferStoreAction.Store);
-			_1.ClearRenderTarget(clearDepth: false, clearColor: true, Color.black);
-			_1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_brightenEffectMtl, 0, 0, null);
-			_1.SetGlobalTexture(ConstantBuffer.s_sourceTex, m_cameraColorBuffer);
-			_1.SetRenderTarget(m_brightenEffectRT, RenderBufferLoadAction.DontCare, RenderBufferStoreAction.Store);
-			_1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_brightenEffectMtl, 0, 4, null);
+			p1.SetRenderTarget(m_characterMaskPrefilterRT, RenderBufferLoadAction.DontCare, RenderBufferStoreAction.Store, m_cameraDepthBuffer, RenderBufferLoadAction.Load, RenderBufferStoreAction.Store);
+			p1.ClearRenderTarget(clearDepth: false, clearColor: true, Color.black);
+			p1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_brightenEffectMtl, 0, 0, null);
+			p1.SetGlobalTexture(ConstantBuffer.s_sourceTex, m_cameraColorBuffer);
+			p1.SetRenderTarget(m_brightenEffectRT, RenderBufferLoadAction.DontCare, RenderBufferStoreAction.Store);
+			p1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_brightenEffectMtl, 0, 4, null);
 			if (m_brightenQualityMode != BrightenQualityMode.High)
 			{
-				_1.SetRenderTarget(m_prefilterAndBluredRT, RenderBufferLoadAction.DontCare, RenderBufferStoreAction.Store);
-				_1.SetGlobalTexture(ConstantBuffer.s_sourceTex, m_cameraColorBuffer);
-				_1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_brightenEffectMtl, 0, 1, null);
+				p1.SetRenderTarget(m_prefilterAndBluredRT, RenderBufferLoadAction.DontCare, RenderBufferStoreAction.Store);
+				p1.SetGlobalTexture(ConstantBuffer.s_sourceTex, m_cameraColorBuffer);
+				p1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_brightenEffectMtl, 0, 1, null);
 			}
 			float num = m_blurSize * 20f;
 			float y = num * m_widthReciprocal;
 			float z = num * m_heightReciprocal;
-			_1.SetRenderTarget(m_bluredHorizonRT, RenderBufferLoadAction.DontCare, RenderBufferStoreAction.Store);
-			_1.SetGlobalVector(ConstantBuffer.s_blurParam1, new Vector4(0f, y, 0f, 5f));
+			p1.SetRenderTarget(m_bluredHorizonRT, RenderBufferLoadAction.DontCare, RenderBufferStoreAction.Store);
+			p1.SetGlobalVector(ConstantBuffer.s_blurParam1, new Vector4(0f, y, 0f, 5f));
 			if (m_brightenQualityMode != BrightenQualityMode.High)
 			{
-				_1.SetGlobalTexture(ConstantBuffer.s_sourceTex, m_prefilterAndBluredRT);
-				_1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_brightenEffectMtl, 0, 3, null);
+				p1.SetGlobalTexture(ConstantBuffer.s_sourceTex, m_prefilterAndBluredRT);
+				p1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_brightenEffectMtl, 0, 3, null);
 			}
 			else
 			{
-				_1.SetGlobalTexture(ConstantBuffer.s_sourceTex, m_brightenEffectRT);
-				_1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_brightenEffectMtl, 0, 3, null);
+				p1.SetGlobalTexture(ConstantBuffer.s_sourceTex, m_brightenEffectRT);
+				p1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_brightenEffectMtl, 0, 3, null);
 			}
-			_1.SetRenderTarget(m_prefilterAndBluredRT, RenderBufferLoadAction.DontCare, RenderBufferStoreAction.Store);
-			_1.SetGlobalVector(ConstantBuffer.s_blurParam1, new Vector4(0f, 0f, z, 5f));
-			_1.SetGlobalTexture(ConstantBuffer.s_sourceTex, m_bluredHorizonRT);
-			_1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_brightenEffectMtl, 0, 3, null);
-			_1.SetGlobalTexture(ConstantBuffer.s_characterMaskTex, m_characterMaskPrefilterRT);
-			_1.SetRenderTarget(m_cameraColorBuffer, RenderBufferLoadAction.DontCare, RenderBufferStoreAction.Store);
-			_1.SetGlobalTexture(ConstantBuffer.s_originalTex, m_brightenEffectRT);
-			_1.SetGlobalTexture(ConstantBuffer.s_bluredTex, m_prefilterAndBluredRT);
-			_1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_brightenEffectMtl, 0, 2, null);
+			p1.SetRenderTarget(m_prefilterAndBluredRT, RenderBufferLoadAction.DontCare, RenderBufferStoreAction.Store);
+			p1.SetGlobalVector(ConstantBuffer.s_blurParam1, new Vector4(0f, 0f, z, 5f));
+			p1.SetGlobalTexture(ConstantBuffer.s_sourceTex, m_bluredHorizonRT);
+			p1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_brightenEffectMtl, 0, 3, null);
+			p1.SetGlobalTexture(ConstantBuffer.s_characterMaskTex, m_characterMaskPrefilterRT);
+			p1.SetRenderTarget(m_cameraColorBuffer, RenderBufferLoadAction.DontCare, RenderBufferStoreAction.Store);
+			p1.SetGlobalTexture(ConstantBuffer.s_originalTex, m_brightenEffectRT);
+			p1.SetGlobalTexture(ConstantBuffer.s_bluredTex, m_prefilterAndBluredRT);
+			p1.DrawMesh(FullscreenTriangle, Matrix4x4.identity, m_brightenEffectMtl, 0, 2, null);
 		}
 	}
 
-	public void SetMainCameraColorAndDepthBuffer(RenderTexture _1, RenderTexture _1)
+	public void SetMainCameraColorAndDepthBuffer(RenderTexture p1, RenderTexture p2)
 	{
-		m_cameraColorBuffer = _1;
-		m_cameraDepthBuffer = _1;
+		m_cameraColorBuffer = p1;
+		m_cameraDepthBuffer = p2;
 	}
 
 	private void UpdatePostOutlineFeature()
@@ -695,7 +695,7 @@ public class NewCharacterPass : MonoBehaviour
 		ChangeShaderLOD(m_chacterOutlineActive);
 	}
 
-	private void ChangeShaderLOD(bool _1)
+	private void ChangeShaderLOD(bool p1)
 	{
 		if (m_cachedCharacterTransparentShaders == null)
 		{
@@ -703,32 +703,32 @@ public class NewCharacterPass : MonoBehaviour
 		}
 		foreach (Shader cachedCharacterTransparentShader in m_cachedCharacterTransparentShaders)
 		{
-			cachedCharacterTransparentShader.maximumLOD = (_1 ? 300 : 200);
+			cachedCharacterTransparentShader.maximumLOD = (p1 ? 300 : 200);
 		}
 	}
 
-	private UnityEngine.Object GetObject(string _1)
+	private UnityEngine.Object GetObject(string p1)
 	{
 		if (ResourceManager.Instance != null)
 		{
-			return ResourceManager.Instance.LoadAssetSync<UnityEngine.Object>(_1);
+			return ResourceManager.Instance.LoadAssetSync<UnityEngine.Object>(p1);
 		}
 		return null;
 	}
 
-	public void Init(Camera _1)
+	public void Init(Camera p1)
 	{
-		m_camera = _1;
+		m_camera = p1;
 		InitMaterial();
 		InitParams();
 	}
 
-	public void SetCharacterInfos(List<Renderer> _1)
+	public void SetCharacterInfos(List<Renderer> p1)
 	{
 		m_characterInfos.Clear();
-		if (_1 != null && _1.Count != 0)
+		if (p1 != null && p1.Count != 0)
 		{
-			m_characterInfos.AddRange(_1);
+			m_characterInfos.AddRange(p1);
 			CacheCharacterDrawParams();
 		}
 	}

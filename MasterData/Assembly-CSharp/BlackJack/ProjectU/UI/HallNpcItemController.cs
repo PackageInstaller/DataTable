@@ -18,10 +18,10 @@ public class HallNpcItemController : HallSceneBaseItemController
 	[AutoBind("./Qipao", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_qipao;
 
-	public void ShowItem(HallCharSlotSetting _1, SouShenMissionNPCInfo _1)
+	public void ShowItem(HallCharSlotSetting p1, SouShenMissionNPCInfo p2)
 	{
-		m_slot = _1;
-		m_npcInfo = _1;
+		m_slot = p1;
+		m_npcInfo = p2;
 		ShowInternal();
 	}
 

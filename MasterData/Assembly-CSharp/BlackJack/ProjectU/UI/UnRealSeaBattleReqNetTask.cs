@@ -12,10 +12,10 @@ public class UnRealSeaBattleReqNetTask : NetWorkTaskBase
 
 	private ConfigDataUnrealSeaLevelInfo mCfgBattlesec;
 
-	public UnRealSeaBattleReqNetTask(int _1, ConfigDataUnrealSeaLevelInfo _1)
+	public UnRealSeaBattleReqNetTask(int p1, ConfigDataUnrealSeaLevelInfo p2)
 	{
-		m_activityId = _1;
-		mCfgBattlesec = _1;
+		m_activityId = p1;
+		mCfgBattlesec = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,17 +33,17 @@ public class UnRealSeaBattleReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnUnrealSeaBattleStartAck(int _1, int _1, int _1)
+	private void OnUnrealSeaBattleStartAck(int p1, int p2, int p3)
 	{
-		m_result = _1;
+		m_result = p1;
 		Stop();
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			Singleton<HappeningManager>.Instance.StartUnRealSeaBattleHappening(mCfgBattlesec);
 		}
 		else
 		{
-			CommonUtility.ShowErroCodesStringInfoAndSpecial(_1);
+			CommonUtility.ShowErroCodesStringInfoAndSpecial(p1);
 		}
 	}
 

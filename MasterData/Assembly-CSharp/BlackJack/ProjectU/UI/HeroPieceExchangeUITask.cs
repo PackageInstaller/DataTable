@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class HeroPieceExchangeUITask(string _1) : UITask(_1)
+public sealed class HeroPieceExchangeUITask(string p1) : UITask(p1)
 {
 	private bool m_recycleMode;
 
@@ -57,33 +57,33 @@ public sealed class HeroPieceExchangeUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HeroPieceExchangeUITask StartUITask(bool _1 = false, Action _1 = null, UIIntent _1 = null)
+	public static HeroPieceExchangeUITask StartUITask(bool p1 = false, Action p2 = null, UIIntent p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "HeroPieceExchangeUITask");
-		uIIntentReturnable.SetParam("recycleMode", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: false, _1: false, _1) as HeroPieceExchangeUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, "HeroPieceExchangeUITask");
+		uIIntentReturnable.SetParam("recycleMode", p1);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: false, p3: false, p2) as HeroPieceExchangeUITask;
 	}
 
-	private void ExtractParam(UIIntentCustom _1)
+	private void ExtractParam(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_recycleMode = _1.GetStructParam<bool>("recycleMode");
+			m_recycleMode = p1.GetStructParam<bool>("recycleMode");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1 as UIIntentCustom);
+		ExtractParam(p1 as UIIntentCustom);
 		RegisterEvent();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1 as UIIntentCustom);
+		ExtractParam(p1 as UIIntentCustom);
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -169,14 +169,14 @@ public sealed class HeroPieceExchangeUITask(string _1) : UITask(_1)
 	{
 		if (m_recycleMode)
 		{
-			ShowOrHideLayer(_1: false, m_layerArray[0]);
-			ShowOrHideLayer(_1: true, m_layerArray[1]);
+			ShowOrHideLayer(p1: false, m_layerArray[0]);
+			ShowOrHideLayer(p1: true, m_layerArray[1]);
 			m_recycleCtrl.ShowUI();
 		}
 		else
 		{
-			ShowOrHideLayer(_1: false, m_layerArray[1]);
-			ShowOrHideLayer(_1: true, m_layerArray[0]);
+			ShowOrHideLayer(p1: false, m_layerArray[1]);
+			ShowOrHideLayer(p1: true, m_layerArray[0]);
 			m_mainCtrl.ShowUI();
 		}
 	}
@@ -189,22 +189,22 @@ public sealed class HeroPieceExchangeUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		m_mainCtrl.CloseUI(Stop);
 	}
 
-	private void OnRecycleCloseButtonClick(UIControllerBase _1)
+	private void OnRecycleCloseButtonClick(UIControllerBase p1)
 	{
 		m_recycleCtrl.CloseUI(Stop);
 	}
 
-	private void OnShowRecycleExplain(UIControllerBase _1)
+	private void OnShowRecycleExplain(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_DustOfTimeShop);
 	}
 
-	private void OnShowExplain(UIControllerBase _1)
+	private void OnShowExplain(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_RecycleCharacterFragments);
 	}
@@ -217,15 +217,15 @@ public sealed class HeroPieceExchangeUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnItemLongClick(HeroPieceItemUICtrl _1)
+	private void OnItemLongClick(HeroPieceItemUICtrl p1)
 	{
-		int pieceId = _1.miPieceID;
-		bool newLockState = !_1.mIsLocked;
+		int pieceId = p1.miPieceID;
+		bool newLockState = !p1.mIsLocked;
 		new HeroPieceLockNetTask(pieceId, newLockState).Send((HeroPieceLockNetTask heroPieceLockNetTask) =>
 		{
 			if (heroPieceLockNetTask.Result == 0)
 			{
-				m_mainCtrl.UpdatePieceLockState(pieceId, newLockState, _1);
+				m_mainCtrl.UpdatePieceLockState(pieceId, newLockState, p1);
 			}
 		});
 	}

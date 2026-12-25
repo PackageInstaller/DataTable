@@ -8,7 +8,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CommonSkillDescUITask(string _1) : UITask(typeof(CommonSkillDescUITask).Name)
+public sealed class CommonSkillDescUITask(string p1) : UITask(typeof(CommonSkillDescUITask).Name)
 {
 	private static string ParamKey_SkillId = "SkillId";
 
@@ -63,15 +63,15 @@ public sealed class CommonSkillDescUITask(string _1) : UITask(typeof(CommonSkill
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CommonSkillDescUITask StartUITask(int _1, SkillTypeEnum _1, GameObject _1 = null, bool _1 = true)
+	public static CommonSkillDescUITask StartUITask(int p1, SkillTypeEnum p2, GameObject p3 = null, bool p4 = true)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CommonSkillDescUITask).Name);
 		uIIntentCustom.SetParam(ParamKey_ModeName, "Skill");
-		uIIntentCustom.SetParam(ParamKey_SkillId, _1);
-		uIIntentCustom.SetParam(ParamKey_SkillType, _1);
-		uIIntentCustom.SetParam(ParamKey_Parent, _1);
-		uIIntentCustom.SetParam(ParamKey_PassPointEvent, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is CommonSkillDescUITask result))
+		uIIntentCustom.SetParam(ParamKey_SkillId, p1);
+		uIIntentCustom.SetParam(ParamKey_SkillType, p2);
+		uIIntentCustom.SetParam(ParamKey_Parent, p3);
+		uIIntentCustom.SetParam(ParamKey_PassPointEvent, p4);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is CommonSkillDescUITask result))
 		{
 			Debug.LogError("start CommonSkillDescUITask error! ");
 			return null;
@@ -79,14 +79,14 @@ public sealed class CommonSkillDescUITask(string _1) : UITask(typeof(CommonSkill
 		return result;
 	}
 
-	public static CommonSkillDescUITask StartUITaskForSingleBuff(int _1, GameObject _1 = null, bool _1 = true)
+	public static CommonSkillDescUITask StartUITaskForSingleBuff(int p1, GameObject p2 = null, bool p3 = true)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CommonSkillDescUITask).Name);
 		uIIntentCustom.SetParam(ParamKey_ModeName, "SingleBuff");
-		uIIntentCustom.SetParam(ParamKey_BuffId, _1);
-		uIIntentCustom.SetParam(ParamKey_Parent, _1);
-		uIIntentCustom.SetParam(ParamKey_PassPointEvent, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is CommonSkillDescUITask result))
+		uIIntentCustom.SetParam(ParamKey_BuffId, p1);
+		uIIntentCustom.SetParam(ParamKey_Parent, p2);
+		uIIntentCustom.SetParam(ParamKey_PassPointEvent, p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is CommonSkillDescUITask result))
 		{
 			Debug.LogError("start CommonSkillDescUITask error! ");
 			return null;
@@ -94,10 +94,10 @@ public sealed class CommonSkillDescUITask(string _1) : UITask(typeof(CommonSkill
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -110,10 +110,10 @@ public sealed class CommonSkillDescUITask(string _1) : UITask(typeof(CommonSkill
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -158,7 +158,7 @@ public sealed class CommonSkillDescUITask(string _1) : UITask(typeof(CommonSkill
 
 	private void MainCtrlOnEventOnClose()
 	{
-		m_mainCtrl.ShowOrHidePanel(_1: false, Pause);
+		m_mainCtrl.ShowOrHidePanel(p1: false, Pause);
 	}
 
 	protected override void UpdateView()
@@ -179,9 +179,9 @@ public sealed class CommonSkillDescUITask(string _1) : UITask(typeof(CommonSkill
 		base.PostUpdateView();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_currMode = uIIntentCustom.GetClassParam<string>(ParamKey_ModeName);
 			m_skillId = uIIntentCustom.GetStructParam<int>(ParamKey_SkillId);

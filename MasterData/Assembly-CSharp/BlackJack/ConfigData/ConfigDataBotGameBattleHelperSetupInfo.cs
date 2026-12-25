@@ -125,13 +125,13 @@ public sealed class ConfigDataBotGameBattleHelperSetupInfo : IMessage<ConfigData
 		}
 	}
 
-	public int GetNextAidLogIndex(int _1)
+	public int GetNextAidLogIndex(int p1)
 	{
-		if (_1 == AidLogMax - 1)
+		if (p1 == AidLogMax - 1)
 		{
 			return 0;
 		}
-		return _1 + 1;
+		return p1 + 1;
 	}
 
 	[DebuggerNonUserCode]
@@ -140,16 +140,16 @@ public sealed class ConfigDataBotGameBattleHelperSetupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBotGameBattleHelperSetupInfo(ConfigDataBotGameBattleHelperSetupInfo _1)
+	public ConfigDataBotGameBattleHelperSetupInfo(ConfigDataBotGameBattleHelperSetupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EntryId_ = _1.EntryId_;
-		RankHelpNum_ = _1.RankHelpNum_;
-		SelectCharNum_ = _1.SelectCharNum_;
-		AssistNum_ = _1.AssistNum_;
-		AidLogMax_ = _1.AidLogMax_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EntryId_ = p1.EntryId_;
+		RankHelpNum_ = p1.RankHelpNum_;
+		SelectCharNum_ = p1.SelectCharNum_;
+		AssistNum_ = p1.AssistNum_;
+		AidLogMax_ = p1.AidLogMax_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -159,47 +159,47 @@ public sealed class ConfigDataBotGameBattleHelperSetupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBotGameBattleHelperSetupInfo);
+		return Equals(p1 as ConfigDataBotGameBattleHelperSetupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBotGameBattleHelperSetupInfo _1)
+	public bool Equals(ConfigDataBotGameBattleHelperSetupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (RankHelpNum != _1.RankHelpNum)
+		if (RankHelpNum != p1.RankHelpNum)
 		{
 			return false;
 		}
-		if (SelectCharNum != _1.SelectCharNum)
+		if (SelectCharNum != p1.SelectCharNum)
 		{
 			return false;
 		}
-		if (AssistNum != _1.AssistNum)
+		if (AssistNum != p1.AssistNum)
 		{
 			return false;
 		}
-		if (AidLogMax != _1.AidLogMax)
+		if (AidLogMax != p1.AidLogMax)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -244,41 +244,41 @@ public sealed class ConfigDataBotGameBattleHelperSetupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EntryId);
 		}
 		if (RankHelpNum != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RankHelpNum);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RankHelpNum);
 		}
 		if (SelectCharNum != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SelectCharNum);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SelectCharNum);
 		}
 		if (AssistNum != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(AssistNum);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(AssistNum);
 		}
 		if (AidLogMax != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(AidLogMax);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(AidLogMax);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -318,66 +318,66 @@ public sealed class ConfigDataBotGameBattleHelperSetupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBotGameBattleHelperSetupInfo _1)
+	public void MergeFrom(ConfigDataBotGameBattleHelperSetupInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.RankHelpNum != 0)
+			if (p1.RankHelpNum != 0)
 			{
-				RankHelpNum = _1.RankHelpNum;
+				RankHelpNum = p1.RankHelpNum;
 			}
-			if (_1.SelectCharNum != 0)
+			if (p1.SelectCharNum != 0)
 			{
-				SelectCharNum = _1.SelectCharNum;
+				SelectCharNum = p1.SelectCharNum;
 			}
-			if (_1.AssistNum != 0)
+			if (p1.AssistNum != 0)
 			{
-				AssistNum = _1.AssistNum;
+				AssistNum = p1.AssistNum;
 			}
-			if (_1.AidLogMax != 0)
+			if (p1.AidLogMax != 0)
 			{
-				AidLogMax = _1.AidLogMax;
+				AidLogMax = p1.AidLogMax;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 32u:
-				RankHelpNum = _1.ReadInt32();
+				RankHelpNum = p1.ReadInt32();
 				break;
 			case 40u:
-				SelectCharNum = _1.ReadInt32();
+				SelectCharNum = p1.ReadInt32();
 				break;
 			case 48u:
-				AssistNum = _1.ReadInt32();
+				AssistNum = p1.ReadInt32();
 				break;
 			case 56u:
-				AidLogMax = _1.ReadInt32();
+				AidLogMax = p1.ReadInt32();
 				break;
 			}
 		}

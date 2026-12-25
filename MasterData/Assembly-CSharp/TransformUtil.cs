@@ -3,24 +3,24 @@ using UnityEngine;
 
 public static class TransformUtil
 {
-	public static Transform FindFirstChild(this Transform _1, string _1)
+	public static Transform FindFirstChild(this Transform p1, string p2)
 	{
-		Transform transform = _1.Find(_1);
+		Transform transform = p1.Find(p2);
 		if (transform != null)
 		{
 			return transform;
 		}
 		List<Transform> list = new List<Transform>();
 		int i = 0;
-		for (int childCount = _1.childCount; i < childCount; i++)
+		for (int childCount = p1.childCount; i < childCount; i++)
 		{
-			list.Add(_1.GetChild(i));
+			list.Add(p1.GetChild(i));
 		}
 		while (list.Count > 0)
 		{
 			transform = list.get_Item(0);
 			list.RemoveAt(0);
-			if (transform.name == _1)
+			if (transform.name == p2)
 			{
 				return transform;
 			}
@@ -33,19 +33,19 @@ public static class TransformUtil
 		return null;
 	}
 
-	public static List<Transform> FindAllChilds(this Transform _1, string _1)
+	public static List<Transform> FindAllChilds(this Transform p1, string p2)
 	{
 		List<Transform> list = new List<Transform>();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return list;
 		}
-		List<Transform> list2 = new List<Transform> { _1 };
+		List<Transform> list2 = new List<Transform> { p1 };
 		while (list2.Count > 0)
 		{
 			Transform transform = list2.get_Item(0);
 			list2.RemoveAt(0);
-			if (transform.name == _1)
+			if (transform.name == p2)
 			{
 				list.Add(transform);
 			}
@@ -58,10 +58,10 @@ public static class TransformUtil
 		return list;
 	}
 
-	public static List<Transform> FindAllChilds(this Transform _1)
+	public static List<Transform> FindAllChilds(this Transform p1)
 	{
 		List<Transform> list = new List<Transform>();
-		List<Transform> list2 = new List<Transform> { _1 };
+		List<Transform> list2 = new List<Transform> { p1 };
 		while (list2.Count > 0)
 		{
 			Transform transform = list2.get_Item(0);
@@ -76,10 +76,10 @@ public static class TransformUtil
 		return list;
 	}
 
-	public static List<T> FindAllComponents<T>(this Transform _1) where T : Component
+	public static List<T> FindAllComponents<T>(this Transform p1) where T : Component
 	{
 		List<T> list = new List<T>();
-		List<Transform> list2 = new List<Transform> { _1 };
+		List<Transform> list2 = new List<Transform> { p1 };
 		while (list2.Count > 0)
 		{
 			Transform transform = list2.get_Item(0);
@@ -98,52 +98,52 @@ public static class TransformUtil
 		return list;
 	}
 
-	public static void SetChildrenVisible(this Transform _1, bool _1)
+	public static void SetChildrenVisible(this Transform p1, bool p2)
 	{
 		int i = 0;
-		for (int childCount = _1.childCount; i < childCount; i++)
+		for (int childCount = p1.childCount; i < childCount; i++)
 		{
-			_1.GetChild(i).gameObject.SetActive(_1);
+			p1.GetChild(i).gameObject.SetActive(p2);
 		}
 	}
 
-	public static void SetChildExclusiveVisible(this Transform _1, string _1, bool _1 = false)
+	public static void SetChildExclusiveVisible(this Transform p1, string p2, bool p3 = false)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("[TransformUtil][SetChildExclusiveVisible]null parent");
 			return;
 		}
 		bool flag = false;
 		int i = 0;
-		for (int childCount = _1.childCount; i < childCount; i++)
+		for (int childCount = p1.childCount; i < childCount; i++)
 		{
-			if (_1.GetChild(i).name == _1 && (_1 || !flag))
+			if (p1.GetChild(i).name == p2 && (p3 || !flag))
 			{
 				flag = true;
-				_1.GetChild(i).gameObject.SetActive(value: true);
+				p1.GetChild(i).gameObject.SetActive(value: true);
 			}
 			else
 			{
-				_1.GetChild(i).gameObject.SetActive(value: false);
+				p1.GetChild(i).gameObject.SetActive(value: false);
 			}
 		}
 		if (!flag)
 		{
-			Debug.LogError("SetChildExclusiveVisible " + _1.name + " 找不到子节点 " + _1);
+			Debug.LogError("SetChildExclusiveVisible " + p1.name + " 找不到子节点 " + p2);
 		}
 	}
 
-	public static bool IsChild(this Transform _1, Transform _1, bool _1 = false)
+	public static bool IsChild(this Transform p1, Transform p2, bool p3 = false)
 	{
-		if (_1 && _1 == _1)
+		if (p3 && p1 == p2)
 		{
 			return true;
 		}
-		Transform parent = _1.parent;
+		Transform parent = p1.parent;
 		while (parent != null)
 		{
-			if (parent == _1)
+			if (parent == p2)
 			{
 				return true;
 			}
@@ -152,87 +152,87 @@ public static class TransformUtil
 		return false;
 	}
 
-	public static void SetChildExclusiveVisibleInTurn(this Transform _1)
+	public static void SetChildExclusiveVisibleInTurn(this Transform p1)
 	{
-		if (_1.childCount == 0)
+		if (p1.childCount == 0)
 		{
 			return;
 		}
 		int num = -1;
 		int i = 0;
-		for (int childCount = _1.childCount; i < childCount; i++)
+		for (int childCount = p1.childCount; i < childCount; i++)
 		{
-			if (_1.GetChild(i).gameObject.activeInHierarchy)
+			if (p1.GetChild(i).gameObject.activeInHierarchy)
 			{
 				num = i;
 				break;
 			}
 		}
-		num = (num + 1) % _1.childCount;
+		num = (num + 1) % p1.childCount;
 		int j = 0;
-		for (int childCount2 = _1.childCount; j < childCount2; j++)
+		for (int childCount2 = p1.childCount; j < childCount2; j++)
 		{
-			_1.GetChild(j).gameObject.SetActive(j == num);
+			p1.GetChild(j).gameObject.SetActive(j == num);
 		}
 	}
 
-	public static void SetLayerRecursively(this Transform _1, int _1)
+	public static void SetLayerRecursively(this Transform p1, int p2)
 	{
-		List<Transform> list = _1.FindAllChilds();
+		List<Transform> list = p1.FindAllChilds();
 		int i = 0;
 		for (int count = list.Count; i < count; i++)
 		{
-			list.get_Item(i).gameObject.layer = _1;
+			list.get_Item(i).gameObject.layer = p2;
 		}
 	}
 
-	public static Transform FindTransformUpwards(this Transform _1, string _1)
+	public static Transform FindTransformUpwards(this Transform p1, string p2)
 	{
-		Transform transform = _1;
-		while (_1 != null)
+		Transform transform = p1;
+		while (p1 != null)
 		{
-			if (_1.name == _1)
+			if (p1.name == p2)
 			{
-				return _1;
+				return p1;
 			}
-			_1 = _1.parent;
+			p1 = p1.parent;
 		}
-		Debug.LogErrorFormat("FindTransformUpwards fail from {0} to {1}", transform.name, _1);
+		Debug.LogErrorFormat("FindTransformUpwards fail from {0} to {1}", transform.name, p2);
 		return null;
 	}
 
-	public static string GetPathUpwards(this Transform _1, Transform _1 = null)
+	public static string GetPathUpwards(this Transform p1, Transform p2 = null)
 	{
-		if (_1 == _1)
+		if (p1 == p2)
 		{
 			return "";
 		}
-		Transform transform = _1;
-		string text = _1.name;
-		_1 = _1.parent;
-		while (_1 != null && _1 != _1)
+		Transform transform = p1;
+		string text = p1.name;
+		p1 = p1.parent;
+		while (p1 != null && p1 != p2)
 		{
-			text = _1.name + "/" + text;
-			_1 = _1.parent;
+			text = p1.name + "/" + text;
+			p1 = p1.parent;
 		}
-		if (_1 != null || _1 == null)
+		if (p1 != null || p2 == null)
 		{
 			return text;
 		}
-		Debug.LogError("GetPathUpwards fail from " + transform.name + " to " + _1.name);
+		Debug.LogError("GetPathUpwards fail from " + transform.name + " to " + p2.name);
 		return "";
 	}
 
-	public static T FindComponentUpwards<T>(this Transform _1) where T : Component
+	public static T FindComponentUpwards<T>(this Transform p1) where T : Component
 	{
-		while (_1 != null)
+		while (p1 != null)
 		{
-			T component = _1.GetComponent<T>();
+			T component = p1.GetComponent<T>();
 			if ((bool)component)
 			{
 				return component;
 			}
-			_1 = _1.parent;
+			p1 = p1.parent;
 		}
 		return null;
 	}

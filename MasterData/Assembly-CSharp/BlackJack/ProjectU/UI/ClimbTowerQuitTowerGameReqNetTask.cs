@@ -7,10 +7,10 @@ public class ClimbTowerQuitTowerGameReqNetTask : NetWorkTaskBase
 {
 	public int m_towerId { get; private set; }
 
-	public ClimbTowerQuitTowerGameReqNetTask(int _1)
-		: base(10f, true, false)
+	public ClimbTowerQuitTowerGameReqNetTask(int p1)
+		: base(10f, p2: true, p3: false)
 	{
-		m_towerId = _1;
+		m_towerId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -41,9 +41,9 @@ public class ClimbTowerQuitTowerGameReqNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnClimbTowerQuitTowerGameAck(int _1)
+	private void OnClimbTowerQuitTowerGameAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

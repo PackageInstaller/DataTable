@@ -17,7 +17,7 @@ public class BattleResultCloudGallery : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(0);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -39,9 +39,9 @@ public class BattleResultCloudGallery : BattleResultLocal
 		m_battleEndStepParamMap.Add("LevelId", m_levelId);
 	}
 
-	protected virtual void OnNetTaskEnd(Task _1)
+	protected virtual void OnNetTaskEnd(Task p1)
 	{
-		CloudGalleryBattleStartReqNetTask cloudGalleryBattleStartReqNetTask = _1 as CloudGalleryBattleStartReqNetTask;
+		CloudGalleryBattleStartReqNetTask cloudGalleryBattleStartReqNetTask = p1 as CloudGalleryBattleStartReqNetTask;
 		HandleRestartBattleNetTask(cloudGalleryBattleStartReqNetTask.IsNetworkError, cloudGalleryBattleStartReqNetTask.Result);
 	}
 }

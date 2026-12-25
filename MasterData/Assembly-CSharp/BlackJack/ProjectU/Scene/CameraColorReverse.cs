@@ -22,10 +22,10 @@ public class CameraColorReverse : MonoBehaviour
 		}
 	}
 
-	public void StartScreenColorReverse(float _1, bool _1)
+	public void StartScreenColorReverse(float p1, bool p2)
 	{
-		m_isGray = _1;
-		m_duration = _1;
+		m_isGray = p2;
+		m_duration = p1;
 		enabled = true;
 		PostProcessVolume componentInChildren = GetComponentInChildren<PostProcessVolume>();
 		if (componentInChildren == null)
@@ -40,7 +40,7 @@ public class CameraColorReverse : MonoBehaviour
 		}
 		m_screenColorReverseVolume.enabled.value = true;
 		m_screenColorReverseVolume.IsGray.overrideState = true;
-		m_screenColorReverseVolume.IsGray.value = _1;
+		m_screenColorReverseVolume.IsGray.value = p2;
 	}
 
 	public void End()

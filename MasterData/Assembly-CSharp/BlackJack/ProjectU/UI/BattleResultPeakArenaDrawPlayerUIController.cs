@@ -32,17 +32,17 @@ public class BattleResultPeakArenaDrawPlayerUIController : UIControllerBase
 
 	private bool m_isWaiting;
 
-	public void UpdateView(PeakArenaDrawPlayerInfo _1, LerpNumText _1, CommonUIStateController _1)
+	public void UpdateView(PeakArenaDrawPlayerInfo p1, LerpNumText p2, CommonUIStateController p3)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_playerInfo = _1;
-			m_winOrLose.SetToUIStateExtra(_1.isWin ? "Win" : "Lose");
-			_1.SetToUIStateExtra(_1.isWin ? "Red" : "Yellow");
-			m_nameText.text = _1.name;
-			m_levelText.text = _1.level.ToString();
-			m_charImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(_1.headIcon, _1.battleShowIcon));
-			m_damageText = _1;
+			m_playerInfo = p1;
+			m_winOrLose.SetToUIStateExtra(p1.isWin ? "Win" : "Lose");
+			p3.SetToUIStateExtra(p1.isWin ? "Red" : "Yellow");
+			m_nameText.text = p1.name;
+			m_levelText.text = p1.level.ToString();
+			m_charImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(p1.headIcon, p1.battleShowIcon));
+			m_damageText = p2;
 			m_damageText.Ready(0);
 			TweenScale component = m_damageText.GetComponent<TweenScale>();
 			if (component != null)

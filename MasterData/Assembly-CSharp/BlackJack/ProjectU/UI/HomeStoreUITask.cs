@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class HomeStoreUITask(string _1) : UITask(_1)
+public sealed class HomeStoreUITask(string p1) : UITask(p1)
 {
 	public StoreId m_curStoreId;
 
@@ -51,51 +51,51 @@ public sealed class HomeStoreUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		GameDoPay.PDSDKRequestGoodsEX();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_StoreBGM));
-		InitParam(_1);
+		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_StoreBGM));
+		InitParam(p1);
 		RegisterEvent();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		GameDoPay.PDSDKRequestGoodsEX();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_StoreBGM));
-		InitParam(_1);
+		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_StoreBGM));
+		InitParam(p1);
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		if (m_currIntent != _1)
+		if (m_currIntent != p1)
 		{
 			UIIntentReturnable uIIntentReturnable = m_currIntent as UIIntentReturnable;
-			if (_1 is UIIntentReturnable uIIntentReturnable2 && uIIntentReturnable != null && uIIntentReturnable2.PrevTaskIntent == null)
+			if (p1 is UIIntentReturnable uIIntentReturnable2 && uIIntentReturnable != null && uIIntentReturnable2.PrevTaskIntent == null)
 			{
 				uIIntentReturnable2.PrevTaskIntent = uIIntentReturnable.PrevTaskIntent;
 			}
 		}
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_StoreBGM));
-		InitParam(_1);
-		return base.OnNewIntent(_1, _1);
+		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_StoreBGM));
+		InitParam(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void InitParam(UIIntent _1)
+	private void InitParam(UIIntent p1)
 	{
-		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
-		if (uIIntentCustom.TryGetParam(s_InitStoreType, out var _2))
+		UIIntentCustom uIIntentCustom = p1 as UIIntentCustom;
+		if (uIIntentCustom.TryGetParam(s_InitStoreType, out var p2))
 		{
-			m_curStoreId = (StoreId)_2;
+			m_curStoreId = (StoreId)p2;
 			uIIntentCustom.RemoveParam(s_InitStoreType);
 		}
 		if (m_curStoreId == StoreId.StoreId_None)
@@ -103,9 +103,9 @@ public sealed class HomeStoreUITask(string _1) : UITask(_1)
 			m_curStoreId = StoreId.StoreId_Crystal;
 		}
 		m_curGoodsId = 0;
-		if ((_1 as UIIntentCustom).TryGetParam(s_InitStoreGoods, out _2))
+		if ((p1 as UIIntentCustom).TryGetParam(s_InitStoreGoods, out p2))
 		{
-			m_curGoodsId = (int)_2;
+			m_curGoodsId = (int)p2;
 			uIIntentCustom.RemoveParam(s_InitStoreGoods);
 		}
 	}
@@ -130,16 +130,16 @@ public sealed class HomeStoreUITask(string _1) : UITask(_1)
 			{
 				continue;
 			}
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD((int)storeId);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024fvD((int)storeId);
 			if (fixedStore == null)
 			{
 				continue;
 			}
-			foreach (FixedStoreItem item in fixedStore._0024kib())
+			foreach (FixedStoreItem item in fixedStore._0024qIb())
 			{
-				if (item != null && item._0024MHb() != null)
+				if (item != null && item._0024Sib() != null)
 				{
-					ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item._0024MHb().ItemId);
+					ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item._0024Sib().ItemId);
 					if (configDataItemInfo != null)
 					{
 						list.Add(configDataItemInfo.ItemIcon);
@@ -215,9 +215,9 @@ public sealed class HomeStoreUITask(string _1) : UITask(_1)
 		m_upgradebtnCtrl = HomeUpgradeBtnUIController.CreateItemIcon(m_mainCtrl.m_CommonUpgradeDummy.transform, m_currIntent, HomeBuildingType.HomeBuildingType_Store, null);
 	}
 
-	public static void StopMiscUITask(string _1)
+	public static void StopMiscUITask(string p1)
 	{
-		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(_1, _1: false);
+		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(p1, p2: false);
 		if (uITaskBase != null && uITaskBase.State == TaskState.Running)
 		{
 			uITaskBase.Stop();
@@ -230,18 +230,18 @@ public sealed class HomeStoreUITask(string _1) : UITask(_1)
 		StopMiscUITask(typeof(StoreItemBuyUITask).Name);
 		StopMiscUITask(typeof(BagGiftUITask).Name);
 		m_mainCtrl.ShowStore(m_curStoreId, m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine);
-		PlayUIProcessSafe(m_mainCtrl.CreateShowUIProcess(), _1: true, delegate
+		PlayUIProcessSafe(m_mainCtrl.CreateShowUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 		{
 			m_mainCtrl.OnShowEnd(m_curGoodsId);
 		});
 		m_upgradebtnCtrl.SetInfo(m_currIntent, HomeBuildingType.HomeBuildingType_Store);
 	}
 
-	public void PlayUIProcessSafe(UIProcess _1, bool _1 = true, Action<UIProcess, bool> _1 = null)
+	public void PlayUIProcessSafe(UIProcess p1, bool p2 = true, Action<UIProcess, bool> p3 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlayUIProcess(_1, _1, _1);
+			PlayUIProcess(p1, p2, p3);
 		}
 	}
 
@@ -253,45 +253,45 @@ public sealed class HomeStoreUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnPathCb(ItemType _1, int _1)
+	private void OnPathCb(ItemType p1, int p2)
 	{
-		ItemGetApproachUITask.StartFromCurrency(_1, _1, m_currIntent);
+		ItemGetApproachUITask.StartFromCurrency(p1, p2, m_currIntent);
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		Pause();
 		ReturnPrevUITask();
 	}
 
-	public static void StartUITask(StoreId _1, Action _1 = null, UIIntent _1 = null)
+	public static void StartUITask(StoreId p1, Action p2 = null, UIIntent p3 = null)
 	{
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_Shop))
 		{
-			_1?.Invoke();
+			p2?.Invoke();
 			return;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HomeStoreUITask).Name);
-		uIIntentReturnable.SetParam(s_InitStoreType, _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(HomeStoreUITask).Name);
+		uIIntentReturnable.SetParam(s_InitStoreType, p1);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p2);
 	}
 
-	public static void StartUITask(StoreId _1, int _1, Action _1 = null, UIIntent _1 = null)
+	public static void StartUITask(StoreId p1, int p2, Action p3 = null, UIIntent p4 = null)
 	{
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_Shop))
 		{
-			_1?.Invoke();
+			p3?.Invoke();
 			return;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HomeStoreUITask).Name);
-		uIIntentReturnable.SetParam(s_InitStoreType, _1);
-		uIIntentReturnable.SetParam(s_InitStoreGoods, _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p4, typeof(HomeStoreUITask).Name);
+		uIIntentReturnable.SetParam(s_InitStoreType, p1);
+		uIIntentReturnable.SetParam(s_InitStoreGoods, p2);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3);
 	}
 
-	public void SetStoreId(StoreId _1)
+	public void SetStoreId(StoreId p1)
 	{
-		m_curStoreId = _1;
+		m_curStoreId = p1;
 		(m_currIntent as UIIntentCustom).SetParam(s_InitStoreType, m_curStoreId);
 	}
 }

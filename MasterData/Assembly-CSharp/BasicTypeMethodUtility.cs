@@ -3,9 +3,9 @@ using System.Collections.Generic;
 
 public static class BasicTypeMethodUtility
 {
-	private delegate bool TryParseDelegate<T>(string _1, out T _1);
+	private delegate bool TryParseDelegate<T>(string p1, out T p2);
 
-	private delegate T BinocularOperationDelegate<T>(T _1, T _1);
+	private delegate T BinocularOperationDelegate<T>(T p1, T p2);
 
 	private class MethodHolder
 	{
@@ -31,37 +31,37 @@ public static class BasicTypeMethodUtility
 		m_methodHolderMap = new Dictionary<Type, MethodHolder>();
 		MethodHolder<byte> value = new MethodHolder<byte>
 		{
-			Add = (byte b, byte b2) => (byte)(b + b2),
-			Minus = (byte b, byte b2) => (byte)(b - b2),
-			Multiply = (byte b, byte b2) => (byte)(b * b2),
-			Devide = (byte b, byte b2) => (byte)(b / b2),
+			Add = (byte p1, byte p2) => (byte)(p1 + p2),
+			Minus = (byte p1, byte p2) => (byte)(p1 - p2),
+			Multiply = (byte p1, byte p2) => (byte)(p1 * p2),
+			Devide = (byte p1, byte p2) => (byte)(p1 / p2),
 			TryParse = byte.TryParse
 		};
 		m_methodHolderMap.Add(typeof(byte), value);
 		MethodHolder<short> value2 = new MethodHolder<short>
 		{
-			Add = (short num, short num2) => (short)(num + num2),
-			Minus = (short num, short num2) => (short)(num - num2),
-			Multiply = (short num, short num2) => (short)(num * num2),
-			Devide = (short num, short num2) => (short)(num / num2),
+			Add = (short p1, short p2) => (short)(p1 + p2),
+			Minus = (short p1, short p2) => (short)(p1 - p2),
+			Multiply = (short p1, short p2) => (short)(p1 * p2),
+			Devide = (short p1, short p2) => (short)(p1 / p2),
 			TryParse = short.TryParse
 		};
 		m_methodHolderMap.Add(typeof(short), value2);
 		MethodHolder<int> value3 = new MethodHolder<int>
 		{
-			Add = (int num, int num2) => num + num2,
-			Minus = (int num, int num2) => num - num2,
-			Multiply = (int num, int num2) => num * num2,
-			Devide = (int num, int num2) => num / num2,
+			Add = (int p1, int p2) => p1 + p2,
+			Minus = (int p1, int p2) => p1 - p2,
+			Multiply = (int p1, int p2) => p1 * p2,
+			Devide = (int p1, int p2) => p1 / p2,
 			TryParse = int.TryParse
 		};
 		m_methodHolderMap.Add(typeof(int), value3);
 		MethodHolder<float> value4 = new MethodHolder<float>
 		{
-			Add = (float num, float num2) => num + num2,
-			Minus = (float num, float num2) => num - num2,
-			Multiply = (float num, float num2) => num * num2,
-			Devide = (float num, float num2) => num / num2,
+			Add = (float p1, float p2) => p1 + p2,
+			Minus = (float p1, float p2) => p1 - p2,
+			Multiply = (float p1, float p2) => p1 * p2,
+			Devide = (float p1, float p2) => p1 / p2,
 			TryParse = float.TryParse
 		};
 		m_methodHolderMap.Add(typeof(float), value4);
@@ -72,67 +72,67 @@ public static class BasicTypeMethodUtility
 		m_methodHolderMap.Add(typeof(bool), value5);
 		MethodHolder<string> value6 = new MethodHolder<string>
 		{
-			TryParse = delegate(string text, out string reference)
+			TryParse = delegate(string p1, out string p2)
 			{
-				reference = text;
+				p2 = p1;
 				return true;
 			}
 		};
 		m_methodHolderMap.Add(typeof(string), value6);
 	}
 
-	public static T Add<T>(T _1, T _1)
+	public static T Add<T>(T p1, T p2)
 	{
 		Type typeFromHandle = typeof(T);
 		if (m_methodHolderMap.TryGetValue(typeFromHandle, out var value) && value is MethodHolder<T> { Add: not null } methodHolder)
 		{
-			return methodHolder.Add(_1, _1);
+			return methodHolder.Add(p1, p2);
 		}
 		Debug.LogError("Not Match Add Method");
 		return default;
 	}
 
-	public static T Minus<T>(T _1, T _1)
+	public static T Minus<T>(T p1, T p2)
 	{
 		Type typeFromHandle = typeof(T);
 		if (m_methodHolderMap.TryGetValue(typeFromHandle, out var value) && value is MethodHolder<T> { Minus: not null } methodHolder)
 		{
-			return methodHolder.Minus(_1, _1);
+			return methodHolder.Minus(p1, p2);
 		}
 		Debug.LogError("Not Match Minus Method");
 		return default;
 	}
 
-	public static T Multiply<T>(T _1, T _1)
+	public static T Multiply<T>(T p1, T p2)
 	{
 		Type typeFromHandle = typeof(T);
 		if (m_methodHolderMap.TryGetValue(typeFromHandle, out var value) && value is MethodHolder<T> { Multiply: not null } methodHolder)
 		{
-			return methodHolder.Multiply(_1, _1);
+			return methodHolder.Multiply(p1, p2);
 		}
 		Debug.LogError("Not Match Multiply Method");
 		return default;
 	}
 
-	public static T Devide<T>(T _1, T _1)
+	public static T Devide<T>(T p1, T p2)
 	{
 		Type typeFromHandle = typeof(T);
 		if (m_methodHolderMap.TryGetValue(typeFromHandle, out var value) && value is MethodHolder<T> { Devide: not null } methodHolder)
 		{
-			return methodHolder.Devide(_1, _1);
+			return methodHolder.Devide(p1, p2);
 		}
 		Debug.LogError("Not Match Devide Method");
 		return default;
 	}
 
-	public static bool TryParse<T>(string _1, out T _1)
+	public static bool TryParse<T>(string p1, out T p2)
 	{
 		Type typeFromHandle = typeof(T);
 		if (m_methodHolderMap.TryGetValue(typeFromHandle, out var value) && value is MethodHolder<T> { TryParse: not null } methodHolder)
 		{
-			return methodHolder.TryParse(_1, out _1);
+			return methodHolder.TryParse(p1, out p2);
 		}
-		_1 = default;
+		p2 = default;
 		return false;
 	}
 }

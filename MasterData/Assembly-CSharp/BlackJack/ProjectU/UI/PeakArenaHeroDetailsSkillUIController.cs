@@ -46,23 +46,23 @@ public class PeakArenaHeroDetailsSkillUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_slotBtn.onClick.RemoveAllListeners();
 		m_slotBtn.onClick.AddListener(OnSlotBtnClick);
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillItemResPath), m_skillIconDummy.transform);
-		m_skillCtrl = GameObjectUtility.AddControllerToGameObject<CharacterSkillItemUIController>(gameObject);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillItemResPath), m_skillIconDummy.transform);
+		m_skillCtrl = GameObjectUtility.AddControllerToGameObject<CharacterSkillItemUIController>(p);
 		m_skillCtrl.EventOnSkillItemClick += OnSkillClick;
 	}
 
-	public void RefreshView(int _1, SkillTypeEnum _1)
+	public void RefreshView(int p1, SkillTypeEnum p2)
 	{
-		m_skillCtrl.ShowSkillItemInfo(_1, _1);
-		if (_1 <= 0)
+		m_skillCtrl.ShowSkillItemInfo(p1, p2);
+		if (p1 <= 0)
 		{
-			m_rootStateCtrl.SetToUIStateExtra("Empty", true, false);
-			m_skillIconDummy.SetActiveSafely(_1: false);
+			m_rootStateCtrl.SetToUIStateExtra("Empty", p2: true, p3: false);
+			m_skillIconDummy.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_rootStateCtrl.SetToUIStateExtra("Skill", true, false);
-			m_skillIconDummy.SetActiveSafely(_1: true);
+			m_rootStateCtrl.SetToUIStateExtra("Skill", p2: true, p3: false);
+			m_skillIconDummy.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -70,11 +70,11 @@ public class PeakArenaHeroDetailsSkillUIController : UIControllerBase
 	{
 	}
 
-	private void OnSkillClick(CharacterSkillItemUIController _1, IStaticActor _1)
+	private void OnSkillClick(CharacterSkillItemUIController p1, IStaticActor p2)
 	{
 		if (EventOnSkillClick != null)
 		{
-			EventOnSkillClick(_1.SkillId, _1.SkillType);
+			EventOnSkillClick(p1.SkillId, p1.SkillType);
 		}
 	}
 }

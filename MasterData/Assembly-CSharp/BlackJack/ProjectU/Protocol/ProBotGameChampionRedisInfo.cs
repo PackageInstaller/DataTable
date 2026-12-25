@@ -182,20 +182,20 @@ public sealed class ProBotGameChampionRedisInfo : IMessage<ProBotGameChampionRed
 	}
 
 	[DebuggerNonUserCode]
-	public ProBotGameChampionRedisInfo(ProBotGameChampionRedisInfo _1)
+	public ProBotGameChampionRedisInfo(ProBotGameChampionRedisInfo p1)
 		: this()
 	{
-		EntryId_ = _1.EntryId_;
-		Level_ = _1.Level_;
-		HeadIcon_ = _1.HeadIcon_;
-		Score_ = _1.Score_;
-		UserId_ = _1.UserId_;
-		Name_ = _1.Name_;
-		EquipTitleId_ = _1.EquipTitleId_;
-		FormationPosInfos_ = _1.FormationPosInfos_.Clone();
-		JoinModeInfos_ = _1.JoinModeInfos_.Clone();
-		BattleDisplayInfo_ = ((_1.BattleDisplayInfo_ != null) ? _1.BattleDisplayInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EntryId_ = p1.EntryId_;
+		Level_ = p1.Level_;
+		HeadIcon_ = p1.HeadIcon_;
+		Score_ = p1.Score_;
+		UserId_ = p1.UserId_;
+		Name_ = p1.Name_;
+		EquipTitleId_ = p1.EquipTitleId_;
+		FormationPosInfos_ = p1.FormationPosInfos_.Clone();
+		JoinModeInfos_ = p1.JoinModeInfos_.Clone();
+		BattleDisplayInfo_ = ((p1.BattleDisplayInfo_ != null) ? p1.BattleDisplayInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -205,63 +205,63 @@ public sealed class ProBotGameChampionRedisInfo : IMessage<ProBotGameChampionRed
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBotGameChampionRedisInfo);
+		return Equals(p1 as ProBotGameChampionRedisInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBotGameChampionRedisInfo _1)
+	public bool Equals(ProBotGameChampionRedisInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (HeadIcon != _1.HeadIcon)
+		if (HeadIcon != p1.HeadIcon)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (EquipTitleId != _1.EquipTitleId)
+		if (EquipTitleId != p1.EquipTitleId)
 		{
 			return false;
 		}
-		if (!FormationPosInfos_.Equals(_1.FormationPosInfos_))
+		if (!FormationPosInfos_.Equals(p1.FormationPosInfos_))
 		{
 			return false;
 		}
-		if (!JoinModeInfos_.Equals(_1.JoinModeInfos_))
+		if (!JoinModeInfos_.Equals(p1.JoinModeInfos_))
 		{
 			return false;
 		}
-		if (!object.Equals(BattleDisplayInfo, _1.BattleDisplayInfo))
+		if (!object.Equals(BattleDisplayInfo, p1.BattleDisplayInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -316,53 +316,53 @@ public sealed class ProBotGameChampionRedisInfo : IMessage<ProBotGameChampionRed
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EntryId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Level);
 		}
 		if (HeadIcon != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(HeadIcon);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(HeadIcon);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Score);
 		}
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(42);
+			p1.WriteString(UserId);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Name);
+			p1.WriteRawTag(50);
+			p1.WriteString(Name);
 		}
 		if (EquipTitleId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(EquipTitleId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(EquipTitleId);
 		}
-		FormationPosInfos_.WriteTo(_1, _repeated_FormationPosInfos_codec);
-		JoinModeInfos_.WriteTo(_1, _repeated_JoinModeInfos_codec);
+		FormationPosInfos_.WriteTo(p1, _repeated_FormationPosInfos_codec);
+		JoinModeInfos_.WriteTo(p1, _repeated_JoinModeInfos_codec);
 		if (BattleDisplayInfo_ != null)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteMessage(BattleDisplayInfo);
+			p1.WriteRawTag(82);
+			p1.WriteMessage(BattleDisplayInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,97 +412,97 @@ public sealed class ProBotGameChampionRedisInfo : IMessage<ProBotGameChampionRed
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBotGameChampionRedisInfo _1)
+	public void MergeFrom(ProBotGameChampionRedisInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.EntryId != 0)
+		if (p1.EntryId != 0)
 		{
-			EntryId = _1.EntryId;
+			EntryId = p1.EntryId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.HeadIcon != 0L)
+		if (p1.HeadIcon != 0L)
 		{
-			HeadIcon = _1.HeadIcon;
+			HeadIcon = p1.HeadIcon;
 		}
-		if (_1.Score != 0)
+		if (p1.Score != 0)
 		{
-			Score = _1.Score;
+			Score = p1.Score;
 		}
-		if (_1.UserId.Length != 0)
+		if (p1.UserId.Length != 0)
 		{
-			UserId = _1.UserId;
+			UserId = p1.UserId;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
-		if (_1.EquipTitleId != 0)
+		if (p1.EquipTitleId != 0)
 		{
-			EquipTitleId = _1.EquipTitleId;
+			EquipTitleId = p1.EquipTitleId;
 		}
-		FormationPosInfos_.Add(_1.FormationPosInfos_);
-		JoinModeInfos_.Add(_1.JoinModeInfos_);
-		if (_1.BattleDisplayInfo_ != null)
+		FormationPosInfos_.Add(p1.FormationPosInfos_);
+		JoinModeInfos_.Add(p1.JoinModeInfos_);
+		if (p1.BattleDisplayInfo_ != null)
 		{
 			if (BattleDisplayInfo_ == null)
 			{
 				BattleDisplayInfo_ = new ProBotGameBattleDisplayInfo();
 			}
-			BattleDisplayInfo.MergeFrom(_1.BattleDisplayInfo);
+			BattleDisplayInfo.MergeFrom(p1.BattleDisplayInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 16u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 24u:
-				HeadIcon = _1.ReadInt64();
+				HeadIcon = p1.ReadInt64();
 				break;
 			case 32u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 42u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 50u:
-				Name = _1.ReadString();
+				Name = p1.ReadString();
 				break;
 			case 56u:
-				EquipTitleId = _1.ReadInt32();
+				EquipTitleId = p1.ReadInt32();
 				break;
 			case 66u:
-				FormationPosInfos_.AddEntriesFrom(_1, _repeated_FormationPosInfos_codec);
+				FormationPosInfos_.AddEntriesFrom(p1, _repeated_FormationPosInfos_codec);
 				break;
 			case 74u:
-				JoinModeInfos_.AddEntriesFrom(_1, _repeated_JoinModeInfos_codec);
+				JoinModeInfos_.AddEntriesFrom(p1, _repeated_JoinModeInfos_codec);
 				break;
 			case 82u:
 				if (BattleDisplayInfo_ == null)
 				{
 					BattleDisplayInfo_ = new ProBotGameBattleDisplayInfo();
 				}
-				_1.ReadMessage(BattleDisplayInfo_);
+				p1.ReadMessage(BattleDisplayInfo_);
 				break;
 			}
 		}

@@ -9,10 +9,10 @@ public class BotGameAssistRemoveCharNetTask : NetWorkTaskBase<BotGameAssistRemov
 
 	private int m_charId;
 
-	public BotGameAssistRemoveCharNetTask(int _1, string _1)
+	public BotGameAssistRemoveCharNetTask(int p1, string p2)
 	{
-		m_userId = _1;
-		m_charId = _1;
+		m_userId = p2;
+		m_charId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public class BotGameAssistRemoveCharNetTask : NetWorkTaskBase<BotGameAssistRemov
 		return GameStaticVar.playerContext.SendBotGameAssistRemoveCharReq(new List<string> { $"{m_userId}_{m_charId}" });
 	}
 
-	protected void OnNetWorkAck(int _1)
+	protected void OnNetWorkAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

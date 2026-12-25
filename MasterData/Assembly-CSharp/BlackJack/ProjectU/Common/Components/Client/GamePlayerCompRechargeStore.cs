@@ -5,16 +5,16 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompRechargeStore : GamePlayerCompRechargeStoreBase, IGamePlayerCompRechargeStore, IGamePlayerCompRechargeStoreBase, IGamePlayerComp, IGamePlayerRechargeStoreBase, IGamePlayerRechargeStore
 {
-	private IRechargeStoreDataContainer _0024Neb;
+	private IRechargeStoreDataContainer _0024lEb;
 
-	private IGamePlayerCompBasicCtx _0024oeb;
+	private IGamePlayerCompBasicCtx _0024LEb;
 
-	private IGamePlayerCompGiftStore _0024Oeb;
+	private IGamePlayerCompGiftStore _0024mEb;
 
-	private IGamePlayerCompBag _0024peb;
+	private IGamePlayerCompBag _0024MEb;
 
-	public GamePlayerCompRechargeStore(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompRechargeStore(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -24,28 +24,28 @@ public class GamePlayerCompRechargeStore : GamePlayerCompRechargeStoreBase, IGam
 		{
 			return false;
 		}
-		_0024Neb = _0024fQB()._0024Oqd() as IRechargeStoreDataContainer;
-		_0024oeb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
-		_0024Oeb = _0024fQB()._0024ypD<IGamePlayerCompGiftStore>("GiftStore");
-		_0024peb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
+		_0024lEb = _0024NrB()._0024Qrd() as IRechargeStoreDataContainer;
+		_0024LEb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtx>("BasicCtx");
+		_0024mEb = _0024NrB()._0024aQD<IGamePlayerCompGiftStore>("GiftStore");
+		_0024MEb = _0024NrB()._0024aQD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public void _0024mzd(int _1, int _1, string _1)
+	public void _0024oaD(int p1, int p2, string p3)
 	{
-		_0024oeb._0024gID(_1);
-		_0024Neb._0024KEE(_1);
-		_0024Oeb._0024Lxd(_1);
+		_0024LEb._0024iJD(p2);
+		_0024lEb._0024bgE(p1);
+		_0024mEb._0024Nyd(p3);
 	}
 
-	public void _0024Mzd(string _1)
+	public void _0024OaD(string p1)
 	{
 		int value = 0;
-		ConfigDataZiLongVoucher.ZiLongVoucherId2ItemId.TryGetValue(_1, out value);
+		ConfigDataZiLongVoucher.ZiLongVoucherId2ItemId.TryGetValue(p1, out value);
 	}
 
-	public void _0024nzd(int _1)
+	public void _0024paD(int p1)
 	{
-		_0024oeb._0024IJD(_1);
+		_0024LEb._0024KKD(p1);
 	}
 }

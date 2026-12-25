@@ -6,64 +6,64 @@ namespace BlackJack.ProjectU.Common;
 
 public class ExchangeStore
 {
-	private readonly int _0024MEA;
+	private readonly int _0024EfA;
 
-	private readonly List<ExchangeStoreItem> _0024nEA = new List<ExchangeStoreItem>();
+	private readonly List<ExchangeStoreItem> _0024ffA = new List<ExchangeStoreItem>();
 
-	private readonly ConfigDataStoreInfo _0024NEA;
+	private readonly ConfigDataStoreInfo _0024FfA;
 
-	public ConfigDataStoreInfo Conf => _0024NEA;
+	public ConfigDataStoreInfo Conf => _0024FfA;
 
-	public ExchangeStore(int _1)
+	public ExchangeStore(int p1)
 	{
-		_0024MEA = _1;
-		_0024NEA = ConfigDataLoader.Instance.GetConfigDataStoreInfo(_1);
+		_0024EfA = p1;
+		_0024FfA = ConfigDataLoader.Instance.GetConfigDataStoreInfo(p1);
 	}
 
-	public void _0024uhb(ExchangeStoreItem _1)
+	public void _0024aib(ExchangeStoreItem p1)
 	{
-		_0024nEA.Add(_1);
+		_0024ffA.Add(p1);
 	}
 
-	public ExchangeStore(int _1, IEnumerable<ExchangeStoreItem> _1, out bool _1)
+	public ExchangeStore(int p1, IEnumerable<ExchangeStoreItem> p2, out bool p3)
 	{
-		_0024MEA = _1;
-		_0024NEA = ConfigDataLoader.Instance.GetConfigDataStoreInfo(_1);
-		_1 = false;
-		IEnumerable<ConfigDataExchangeStoreItemInfo> allExchangeStoreItemConfs = ConfigDataExchangeStoreHelper.GetConfigDataStoreItemInfos(_1);
-		if (_1.All((ExchangeStoreItem exchangeStoreItem2) => allExchangeStoreItemConfs.Any((ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo) => configDataExchangeStoreItemInfo.ID == exchangeStoreItem2._0024hhb())))
+		_0024EfA = p1;
+		_0024FfA = ConfigDataLoader.Instance.GetConfigDataStoreInfo(p1);
+		p3 = false;
+		IEnumerable<ConfigDataExchangeStoreItemInfo> allExchangeStoreItemConfs = ConfigDataExchangeStoreHelper.GetConfigDataStoreItemInfos(p1);
+		if (p2.All((ExchangeStoreItem exchangeStoreItem2) => allExchangeStoreItemConfs.Any((ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo) => configDataExchangeStoreItemInfo.ID == exchangeStoreItem2._0024nHb())))
 		{
-			_1 = true;
+			p3 = true;
 		}
 		foreach (ConfigDataExchangeStoreItemInfo exchangeStoreItemConf in allExchangeStoreItemConfs)
 		{
-			if (exchangeStoreItemConf.StoreInstanceID == _1)
+			if (exchangeStoreItemConf.StoreInstanceID == p1)
 			{
-				ExchangeStoreItem exchangeStoreItem = _1.FirstOrDefault((ExchangeStoreItem exchangeStoreItem2) => exchangeStoreItem2._0024hhb() == exchangeStoreItemConf.ID);
+				ExchangeStoreItem exchangeStoreItem = p2.FirstOrDefault((ExchangeStoreItem exchangeStoreItem2) => exchangeStoreItem2._0024nHb() == exchangeStoreItemConf.ID);
 				if (exchangeStoreItem != null)
 				{
-					_0024nEA.Add(exchangeStoreItem);
+					_0024ffA.Add(exchangeStoreItem);
 					continue;
 				}
 				exchangeStoreItem = new ExchangeStoreItem(exchangeStoreItemConf.ID, 0);
-				_0024nEA.Add(exchangeStoreItem);
-				_1 = true;
+				_0024ffA.Add(exchangeStoreItem);
+				p3 = true;
 			}
 		}
 	}
 
-	public int _0024Uhb()
+	public int _0024Aib()
 	{
-		return _0024MEA;
+		return _0024EfA;
 	}
 
-	public IEnumerable<ExchangeStoreItem> _0024vhb()
+	public IEnumerable<ExchangeStoreItem> _0024bib()
 	{
-		return _0024nEA;
+		return _0024ffA;
 	}
 
-	public ExchangeStoreItem _0024Vhb(int _1)
+	public ExchangeStoreItem _0024Bib(int p1)
 	{
-		return _0024nEA.Find((ExchangeStoreItem exchangeStoreItem) => exchangeStoreItem._0024hhb() == _1);
+		return _0024ffA.Find((ExchangeStoreItem exchangeStoreItem) => exchangeStoreItem._0024nHb() == p1);
 	}
 }

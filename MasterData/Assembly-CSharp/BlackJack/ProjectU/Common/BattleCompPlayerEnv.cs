@@ -9,47 +9,47 @@ public class BattleCompPlayerEnv : BattleCompBase, IBattleCompPlayerEnv, IBattle
 
 	protected BattleCompFormationSetupBase m_compFormationSetup;
 
-	public BattleCompPlayerEnv(IBattleCompOwner _1, List<PlayerEnvironmentInfo> _1)
-		: base(_1)
+	public BattleCompPlayerEnv(IBattleCompOwner p1, List<PlayerEnvironmentInfo> p2)
+		: base(p1)
 	{
-		m_playerEnvironmentInfos = _1;
+		m_playerEnvironmentInfos = p2;
 	}
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
-		m_compFormationSetup = m_owner._0024RCd() as BattleCompFormationSetupBase;
+		m_compFormationSetup = m_owner._0024TDd() as BattleCompFormationSetupBase;
 		return true;
 	}
 
-	public override bool _0024iUC()
+	public override bool _0024IVC()
 	{
-		if (!base._0024iUC())
+		if (!base._0024IVC())
 		{
 			return false;
 		}
-		BattleRecord battleRecord = m_owner._0024vCd()._0024XAd();
+		BattleRecord battleRecord = m_owner._0024xDd()._0024YBd();
 		battleRecord.m_playerEnvironmentInfos.Clear();
 		foreach (PlayerEnvironmentInfo playerEnvironmentInfo in m_playerEnvironmentInfos)
 		{
-			battleRecord.m_playerEnvironmentInfos.Add(playerEnvironmentInfo._0024neb());
+			battleRecord.m_playerEnvironmentInfos.Add(playerEnvironmentInfo._0024SEb());
 		}
 		return true;
 	}
 
-	public virtual IEnumerable<IBufProvider> _0024RFd(BattleActorChar _1)
+	public virtual IEnumerable<IBufProvider> _0024TGd(BattleActorChar p1)
 	{
-		if (_1._0024kIC())
+		if (p1._0024gJC())
 		{
 			return EnumerableEmptyRefs.EmptyBufProvidersList;
 		}
-		string text = m_compFormationSetup._0024BXC(_1._0024UJC());
+		string text = m_compFormationSetup._0024cYC(p1._0024sKC());
 		if (!string.IsNullOrEmpty(text))
 		{
-			List<PlayerEnvironmentInfo.BuffInfo> list = _0024vzA(text);
+			List<PlayerEnvironmentInfo.BuffInfo> list = _0024ZZA(text);
 			if (list == null || list.Count == 0)
 			{
 				return EnumerableEmptyRefs.EmptyBufProvidersList;
@@ -74,9 +74,9 @@ public class BattleCompPlayerEnv : BattleCompBase, IBattleCompPlayerEnv, IBattle
 		return EnumerableEmptyRefs.EmptyBufProvidersList;
 	}
 
-	public IEnumerable<int> _0024sFd(string _1)
+	public IEnumerable<int> _0024uGd(string p1)
 	{
-		PlayerEnvironmentInfo playerEnvironmentInfo = m_playerEnvironmentInfos.Find((PlayerEnvironmentInfo playerEnvironmentInfo2) => playerEnvironmentInfo2.UserId == _1);
+		PlayerEnvironmentInfo playerEnvironmentInfo = m_playerEnvironmentInfos.Find((PlayerEnvironmentInfo playerEnvironmentInfo2) => playerEnvironmentInfo2.UserId == p1);
 		if (playerEnvironmentInfo == null)
 		{
 			return Enumerable.Empty<int>();
@@ -84,9 +84,9 @@ public class BattleCompPlayerEnv : BattleCompBase, IBattleCompPlayerEnv, IBattle
 		return playerEnvironmentInfo.HXSkins;
 	}
 
-	public Dictionary<PlayerEnvExtType, int> _0024SFd(string _1)
+	public Dictionary<PlayerEnvExtType, int> _0024UGd(string p1)
 	{
-		PlayerEnvironmentInfo playerEnvironmentInfo = m_playerEnvironmentInfos.Find((PlayerEnvironmentInfo playerEnvironmentInfo2) => playerEnvironmentInfo2.UserId == _1);
+		PlayerEnvironmentInfo playerEnvironmentInfo = m_playerEnvironmentInfos.Find((PlayerEnvironmentInfo playerEnvironmentInfo2) => playerEnvironmentInfo2.UserId == p1);
 		if (playerEnvironmentInfo == null)
 		{
 			return new Dictionary<PlayerEnvExtType, int>();
@@ -94,40 +94,40 @@ public class BattleCompPlayerEnv : BattleCompBase, IBattleCompPlayerEnv, IBattle
 		return playerEnvironmentInfo.ExtParams;
 	}
 
-	private List<PlayerEnvironmentInfo.BuffInfo> _0024vzA(string _1)
+	private List<PlayerEnvironmentInfo.BuffInfo> _0024ZZA(string p1)
 	{
-		return m_playerEnvironmentInfos.Find((PlayerEnvironmentInfo playerEnvironmentInfo) => playerEnvironmentInfo.UserId == _1)?.EnvBuffs;
+		return m_playerEnvironmentInfos.Find((PlayerEnvironmentInfo playerEnvironmentInfo) => playerEnvironmentInfo.UserId == p1)?.EnvBuffs;
 	}
 
-	public IEnumerable<int> _0024yed(string _1, BufSrcType _1)
+	public IEnumerable<int> _0024aFd(string p1, BufSrcType p2)
 	{
-		List<PlayerEnvironmentInfo.BuffInfo> list = _0024vzA(_1);
+		List<PlayerEnvironmentInfo.BuffInfo> list = _0024ZZA(p1);
 		if (list == null)
 		{
 			yield break;
 		}
 		foreach (PlayerEnvironmentInfo.BuffInfo item in list)
 		{
-			if (item.SrcType == _1)
+			if (item.SrcType == p2)
 			{
 				yield return item.BuffId;
 			}
 		}
 	}
 
-	public virtual bool _0024tFd(ControllerId _1, BattleActorBase _1)
+	public virtual bool _0024vGd(ControllerId p1, BattleActorBase p2)
 	{
 		return false;
 	}
 
-	public int _0024TFd(string _1, PlayerEnvExtType _1)
+	public int _0024VGd(string p1, PlayerEnvExtType p2)
 	{
 		int value = 0;
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			foreach (PlayerEnvironmentInfo playerEnvironmentInfo in m_playerEnvironmentInfos)
 			{
-				if (playerEnvironmentInfo.ExtParams.TryGetValue(_1, out value))
+				if (playerEnvironmentInfo.ExtParams.TryGetValue(p2, out value))
 				{
 					return value;
 				}
@@ -135,12 +135,12 @@ public class BattleCompPlayerEnv : BattleCompBase, IBattleCompPlayerEnv, IBattle
 		}
 		else
 		{
-			m_playerEnvironmentInfos.Find((PlayerEnvironmentInfo playerEnvironmentInfo) => playerEnvironmentInfo.UserId == _1)?.ExtParams.TryGetValue(_1, out value);
+			m_playerEnvironmentInfos.Find((PlayerEnvironmentInfo playerEnvironmentInfo) => playerEnvironmentInfo.UserId == p1)?.ExtParams.TryGetValue(p2, out value);
 		}
 		return value;
 	}
 
-	public virtual IEnumerable<int> _0024uFd(ControllerId _1)
+	public virtual IEnumerable<int> _0024wGd(ControllerId p1)
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}

@@ -10,9 +10,9 @@ public class JiuRuTowerResetSubLevelFormationNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public JiuRuTowerResetSubLevelFormationNetTask(int _1)
+	public JiuRuTowerResetSubLevelFormationNetTask(int p1)
 	{
-		m_subLevelId = _1;
+		m_subLevelId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class JiuRuTowerResetSubLevelFormationNetTask : NetWorkTaskBase
 		m_playerContext.EventOnJiuruTowerResetSubLevelFormationAck -= OnResetSubLevelFormationAck;
 	}
 
-	private void OnResetSubLevelFormationAck(int _1, int _1)
+	private void OnResetSubLevelFormationAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

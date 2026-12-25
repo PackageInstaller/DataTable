@@ -56,64 +56,64 @@ public class PeakArenaPlusBPHeroUIController : UIControllerBase
 		SetButtonLongPressEndListener("m_selectBtn", OnLongClicked);
 	}
 
-	public void UpdateHeroInfo(PeakArenaHeroUIData _1, bool _1)
+	public void UpdateHeroInfo(PeakArenaHeroUIData p1, bool p2)
 	{
-		m_canSelect = _1;
-		HeroUIData = _1;
+		m_canSelect = p2;
+		HeroUIData = p1;
 		SetHeroInfo(HeroUIData.heroData.charInfo);
-		UpdateHeroState(_1);
+		UpdateHeroState(p1);
 		SetSpareTagActive(HeroUIData.heroData.isSpare);
 		SetBattleAssistActive();
-		m_myHero.SetActiveSafely(_1.heroData.MyOrEnemy <= 0);
-		m_enemyHero.SetActiveSafely(_1.heroData.MyOrEnemy >= 0);
+		m_myHero.SetActiveSafely(p1.heroData.MyOrEnemy <= 0);
+		m_enemyHero.SetActiveSafely(p1.heroData.MyOrEnemy >= 0);
 	}
 
-	public void UpdateHeroState(PeakArenaHeroUIData _1)
+	public void UpdateHeroState(PeakArenaHeroUIData p1)
 	{
-		if (_1.isUIShowBanned)
+		if (p1.isUIShowBanned)
 		{
-			m_mainState.SetToUIStateExtra("Banned", true, false);
+			m_mainState.SetToUIStateExtra("Banned", p2: true, p3: false);
 		}
-		else if (_1.isUIShowPicked)
+		else if (p1.isUIShowPicked)
 		{
-			m_mainState.SetToUIStateExtra("OnBoard", true, false);
+			m_mainState.SetToUIStateExtra("OnBoard", p2: true, p3: false);
 		}
-		else if (_1.isUIShowPickSelect)
+		else if (p1.isUIShowPickSelect)
 		{
-			m_mainState.SetToUIStateExtra("Selected", false, false);
+			m_mainState.SetToUIStateExtra("Selected", p2: false, p3: false);
 		}
-		else if (_1.isUIShowBanSelect)
+		else if (p1.isUIShowBanSelect)
 		{
-			m_mainState.SetToUIStateExtra("RedBanned", false, false);
+			m_mainState.SetToUIStateExtra("RedBanned", p2: false, p3: false);
 		}
-		else if (_1.heroData.MyOrEnemy == 2)
+		else if (p1.heroData.MyOrEnemy == 2)
 		{
-			m_mainState.SetToUIStateExtra("HaventGot", true, false);
+			m_mainState.SetToUIStateExtra("HaventGot", p2: true, p3: false);
 		}
 		else
 		{
-			m_mainState.SetToUIStateExtra("Normal", true, false);
+			m_mainState.SetToUIStateExtra("Normal", p2: true, p3: false);
 		}
 	}
 
-	private void SetHeroInfo(CharInstanceInfo _1)
+	private void SetHeroInfo(CharInstanceInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_charId);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.m_charId);
 			if (configDataCharacterInfo != null)
 			{
-				SetRarity(configDataCharacterInfo.GetRarity(_1.m_star), _1.m_charId);
+				SetRarity(configDataCharacterInfo.GetRarity(p1.m_star), p1.m_charId);
 				m_heroImg.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(configDataCharacterInfo.CharacterShowId));
-				m_levelTxt.text = _1.m_level.ToString();
+				m_levelTxt.text = p1.m_level.ToString();
 			}
-			ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy.transform);
+			ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy.transform);
 		}
 	}
 
-	private void SetSpareTagActive(bool _1)
+	private void SetSpareTagActive(bool p1)
 	{
-		m_spareTag.SetActiveSafely(_1);
+		m_spareTag.SetActiveSafely(p1);
 	}
 
 	private void SetBattleAssistActive()
@@ -124,35 +124,35 @@ public class PeakArenaPlusBPHeroUIController : UIControllerBase
 		}
 		if (HeroUIData == null || HeroUIData.heroData == null || HeroUIData.heroData.battleAssistId == 0)
 		{
-			m_battleAssistImage.SetActiveSafely(_1: false);
+			m_battleAssistImage.SetActiveSafely(p2: false);
 			return;
 		}
 		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(HeroUIData.heroData.battleAssistId);
 		if (configDataBattleAssistInfo != null)
 		{
 			m_battleAssistImage.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
-			m_battleAssistImage.SetActiveSafely(_1: true);
+			m_battleAssistImage.SetActiveSafely(p2: true);
 		}
 	}
 
-	private void SetRarity(Rarity _1, int _1)
+	private void SetRarity(Rarity p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case Rarity.Rarity_N:
-			m_qualityStateCtrl.SetToUIStateExtra("N", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("N", p2: true, p3: false);
 			break;
 		case Rarity.Rarity_R:
-			m_qualityStateCtrl.SetToUIStateExtra("R", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("R", p2: true, p3: false);
 			break;
 		case Rarity.Rarity_SR:
-			m_qualityStateCtrl.SetToUIStateExtra("SR", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("SR", p2: true, p3: false);
 			break;
 		case Rarity.Rarity_SSR:
-			m_qualityStateCtrl.SetToUIStateExtra(CharacterUtil.IsURLCollectionChr(_1) ? "LLR" : "SSR", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra(CharacterUtil.IsURLCollectionChr(p2) ? "LLR" : "SSR", p2: true, p3: false);
 			break;
 		default:
-			m_qualityStateCtrl.SetToUIStateExtra("N", true, false);
+			m_qualityStateCtrl.SetToUIStateExtra("N", p2: true, p3: false);
 			break;
 		}
 	}
@@ -165,7 +165,7 @@ public class PeakArenaPlusBPHeroUIController : UIControllerBase
 		}
 	}
 
-	private void OnLongClicked(UIControllerBase _1)
+	private void OnLongClicked(UIControllerBase p1)
 	{
 		if (ActionOnHeroLongClicked != null)
 		{

@@ -2,27 +2,27 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorCompOwner : ICommonActorCompOwner
 {
-	IBattleActorEnv _0024qsC();
+	IBattleActorEnv _0024OtC();
 
-	IBattleActorCompEventPipe _0024QsC();
+	IBattleActorCompEventPipe _0024ptC();
 
-	IBattleActorCompBasicCtx _0024rsC();
+	IBattleActorCompBasicCtx _0024PtC();
 
-	IBattleActorCompPropertiesCalc _0024RsC();
+	IBattleActorCompPropertiesCalc _0024qtC();
 
-	IBattleActorCompGridCtx _0024ssC();
+	IBattleActorCompGridCtx _0024QtC();
 
-	IBattleActorCompPathFind _0024SsC();
+	IBattleActorCompPathFind _0024rtC();
 
-	IBattleActorCompFightCtx _0024tsC();
+	IBattleActorCompFightCtx _0024RtC();
 
-	IBattleActorCompBufContainer _0024TsC();
+	IBattleActorCompBufContainer _0024stC();
 
-	IBattleActorCompSkillEnv _0024usC();
+	IBattleActorCompSkillEnv _0024StC();
 
-	IBattleActorCompSkill _0024UsC();
+	IBattleActorCompSkill _0024ttC();
 
-	IBattleActorCompAI _0024vsC();
+	IBattleActorCompAI _0024TtC();
 
-	IBattleActorCompEventDispatcher _0024VsC();
+	IBattleActorCompEventDispatcher _0024utC();
 }

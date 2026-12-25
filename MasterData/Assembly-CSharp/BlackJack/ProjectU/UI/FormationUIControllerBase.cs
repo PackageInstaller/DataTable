@@ -93,16 +93,16 @@ public class FormationUIControllerBase : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("FilterPanel"), m_componentTransform);
-		HeroFilterUICtrl = GameObjectUtility.AddControllerToGameObject<HeroFilterUIController>(gameObject);
+		GameObject p = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("FilterPanel"), m_componentTransform);
+		HeroFilterUICtrl = GameObjectUtility.AddControllerToGameObject<HeroFilterUIController>(p);
 		if (HeroFilterUICtrl != null)
 		{
 			HeroFilterUICtrl.EventOnFilterPanelClose += EventOnFilterChange;
 		}
-		GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("BattleAssistUIPrefab"), m_marginTransform);
-		AssistUICtrl = GameObjectUtility.AddControllerToGameObject<BattleAssistUIController>(gameObject2);
-		GameObject gameObject3 = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("BattleAssistDetailUIPrefab"), m_componentTransform);
-		AssistDetailUICtrl = GameObjectUtility.AddControllerToGameObject<BattleAssistDetailInfoUIController>(gameObject3);
+		GameObject p2 = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("BattleAssistUIPrefab"), m_marginTransform);
+		AssistUICtrl = GameObjectUtility.AddControllerToGameObject<BattleAssistUIController>(p2);
+		GameObject p3 = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("BattleAssistDetailUIPrefab"), m_componentTransform);
+		AssistDetailUICtrl = GameObjectUtility.AddControllerToGameObject<BattleAssistDetailInfoUIController>(p3);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_heroItemPrefab);
 		if (m_objectPool != null)
 		{
@@ -112,8 +112,8 @@ public class FormationUIControllerBase : UIControllerBase
 		FacilityUIController = GameObjectUtility.AddControllerToGameObject<FacilityUIController>(m_facilityRoot);
 		if (m_dragHeroItem == null && m_dragingRoot != null)
 		{
-			GameObject gameObject4 = GameObjectInstanteUtil.Instantiate(m_heroItemPrefab, m_dragingRoot.transform);
-			m_dragHeroItem = GameObjectUtility.AddControllerToGameObject<HeroItemController>(gameObject4);
+			GameObject p4 = GameObjectInstanteUtil.Instantiate(m_heroItemPrefab, m_dragingRoot.transform);
+			m_dragHeroItem = GameObjectUtility.AddControllerToGameObject<HeroItemController>(p4);
 			m_dragHeroItem.DisableUpdate();
 			m_dragHeroItem.gameObject.SetActive(value: false);
 		}
@@ -146,7 +146,7 @@ public class FormationUIControllerBase : UIControllerBase
 		}
 		if (m_validFormationActorWraps != null && m_validFormationActorWraps.Count > 0)
 		{
-			Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_validFormationActorWraps, _1: true);
+			Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_validFormationActorWraps, p2: true);
 			m_validFormationActorWraps.Clear();
 		}
 		if (FacilityUIController != null)
@@ -155,55 +155,55 @@ public class FormationUIControllerBase : UIControllerBase
 		}
 	}
 
-	public void UpdateContentInfo(List<FormationStaticActor> _1, List<FormationStaticActor> _1, bool _1 = false)
+	public void UpdateContentInfo(List<FormationStaticActor> p1, List<FormationStaticActor> p2, bool p3 = false)
 	{
-		m_staticActors = _1;
-		m_formationedActors = _1;
+		m_staticActors = p1;
+		m_formationedActors = p2;
 		IEnumerable<int> formationIgnoreCharIds = GameStaticVar.playerContext.GetFormationIgnoreCharIds();
 		m_formationIgnoreIds.Clear();
 		if (formationIgnoreCharIds != null)
 		{
 			m_formationIgnoreIds.AddRange(formationIgnoreCharIds);
 		}
-		UpdateFormationCharList(_1);
+		UpdateFormationCharList(p3);
 	}
 
-	public void UpdateFormationActorCount(int _1, int _1)
+	public void UpdateFormationActorCount(int p1, int p2)
 	{
-		m_formationNum.SetTextSafely($"{_1}/{_1}");
+		m_formationNum.SetTextSafely($"{p1}/{p2}");
 	}
 
-	public void UpdateFormationActorTotalPower(int _1, bool _1 = false)
+	public void UpdateFormationActorTotalPower(int p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			if (m_currentBattlePower > _1)
+			if (m_currentBattlePower > p1)
 			{
-				Debug.LogError("[Warning] 战力下降" + (m_currentBattlePower - _1));
+				Debug.LogError("[Warning] 战力下降" + (m_currentBattlePower - p1));
 			}
-			else if (_1 > m_currentBattlePower)
+			else if (p1 > m_currentBattlePower)
 			{
-				Debug.LogError("[Warning] 战力上升" + (_1 - m_currentBattlePower));
+				Debug.LogError("[Warning] 战力上升" + (p1 - m_currentBattlePower));
 			}
 			else
 			{
 				Debug.LogError("[Warning] 战力保持不变");
 			}
 		}
-		m_currentBattlePower = _1;
+		m_currentBattlePower = p1;
 		m_combatPower.SetTextSafely(m_currentBattlePower.ToString());
 	}
 
-	public virtual void UpdateFormationWinCondition(string _1)
+	public virtual void UpdateFormationWinCondition(string p1)
 	{
 	}
 
-	public GameObject GetHeroItemObject(int _1)
+	public GameObject GetHeroItemObject(int p1)
 	{
 		foreach (GameObject item in m_loopHorizontalScrollRect.GetActiveGameObjectListInContext())
 		{
 			HeroItemController component = item.GetComponent<HeroItemController>();
-			if (component != null && component.CharacterId == _1)
+			if (component != null && component.CharacterId == p1)
 			{
 				return item;
 			}
@@ -216,9 +216,9 @@ public class FormationUIControllerBase : UIControllerBase
 		HeroFilterUICtrl.UpdatePanelInfo(m_filterRarity, m_filterCareer, m_filterProperty);
 	}
 
-	public void SetDragImagePos(Vector2 _1)
+	public void SetDragImagePos(Vector2 p1)
 	{
-		m_dragHeroItem.SetRectPosition(_1);
+		m_dragHeroItem.SetRectPosition(p1);
 	}
 
 	public void ReleaseDragImage()
@@ -229,77 +229,77 @@ public class FormationUIControllerBase : UIControllerBase
 		}
 	}
 
-	public void UpdateDragImageInfo(StaticActor _1, string _1, int _1 = 0, int _1 = 0)
+	public void UpdateDragImageInfo(StaticActor p1, string p2, int p3 = 0, int p4 = 0)
 	{
 		ActorSign actorSign = ActorSign.ActorSign_None;
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024ied();
 			if (configDataBattleSceneInfo != null)
 			{
 				actorSign = JiuRuFetterFormationUIController.GetActorSign(configDataBattleSceneInfo.CondBufList);
 			}
 		}
-		m_dragHeroItem.Initialize(_1, _1: false, _1._0024cFC() == actorSign, _1, _1, _1);
-		m_dragHeroItem.SetActiveSafely(_1: true);
+		m_dragHeroItem.Initialize(p1, p2: false, p1._0024XgC() == actorSign, p2, p3, p4);
+		m_dragHeroItem.SetActiveSafely(p2: true);
 	}
 
-	public virtual void EnableOrDisableButton(bool _1)
+	public virtual void EnableOrDisableButton(bool p1)
 	{
-		m_sortButton.interactable = _1;
+		m_sortButton.interactable = p1;
 	}
 
-	public void SetDragFlagState(bool _1)
+	public void SetDragFlagState(bool p1)
 	{
-		m_draging = _1;
+		m_draging = p1;
 	}
 
 	public void HideAffixInfoUI()
 	{
 		if (m_affixInBattleUIController != null)
 		{
-			m_affixInBattleUIController.ShowUI(false, false);
+			m_affixInBattleUIController.ShowUI(p1: false, p2: false);
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		HeroItemController heroItemController = GameObjectUtility.AddControllerToGameObject<HeroItemController>(_1);
+		HeroItemController heroItemController = GameObjectUtility.AddControllerToGameObject<HeroItemController>(p2);
 		heroItemController.GetFormationListFunc = () => m_formationedActors;
 		heroItemController.RegisterItemNeedFillEvent(OnHeroItemNeedFill);
 		heroItemController.InitDragEvent(OnHeroItemDragBegin, OnHeroItemDraging, OnHeroItemDragEnd, OnHeroItemClick);
 	}
 
-	private void OnHeroItemNeedFill(UIControllerBase _1)
+	private void OnHeroItemNeedFill(UIControllerBase p1)
 	{
-		HeroItemController heroItemController = _1 as HeroItemController;
+		HeroItemController heroItemController = p1 as HeroItemController;
 		if (!(heroItemController == null))
 		{
-			HeroItemController.FormationType formationType = (m_isReinforceFormation ? HeroItemController.FormationType.Reinforce : HeroItemController.FormationType.Normal);
+			HeroItemController.FormationType p2 = (m_isReinforceFormation ? HeroItemController.FormationType.Reinforce : HeroItemController.FormationType.Normal);
 			int itemIndex = heroItemController.ScrollItemCtrl.ItemIndex;
 			if (itemIndex < m_validFormationActorWraps.Count)
 			{
-				heroItemController.Initialize(m_validFormationActorWraps.get_Item(itemIndex), formationType);
+				heroItemController.Initialize(m_validFormationActorWraps.get_Item(itemIndex), p2);
 			}
 		}
 	}
 
-	protected virtual bool CheckIsLockedFormationCharId(int _1)
+	protected virtual bool CheckIsLockedFormationCharId(int p1)
 	{
 		if (m_formationIgnoreIds != null)
 		{
-			return m_formationIgnoreIds.Contains(_1);
+			return m_formationIgnoreIds.Contains(p1);
 		}
 		return false;
 	}
 
-	protected void UpdateFormationCharList(bool _1)
+	protected void UpdateFormationCharList(bool p1)
 	{
 		m_validFormationActorWraps.Clear();
 		ActorSign actorSign = ActorSign.ActorSign_None;
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024ied();
 			if (configDataBattleSceneInfo != null)
 			{
 				actorSign = JiuRuFetterFormationUIController.GetActorSign(configDataBattleSceneInfo.CondBufList);
@@ -309,42 +309,42 @@ public class FormationUIControllerBase : UIControllerBase
 		{
 			if (CheckCharacterValid(staticActor))
 			{
-				bool flag = false;
-				bool flag3;
+				bool p2 = false;
+				bool p3;
 				if (m_isReinforceFormation)
 				{
-					bool flag2 = staticActor.m_staticActor._0024ehC().Any();
-					flag3 = !flag2;
-					flag = flag2;
+					bool flag = staticActor.m_staticActor._0024aiC().Any();
+					p3 = !flag;
+					p2 = flag;
 				}
 				else
 				{
-					flag3 = CheckIsLockedFormationCharId(staticActor.CharacterId);
+					p3 = CheckIsLockedFormationCharId(staticActor.CharacterId);
 				}
-				staticActor.SetState(FormationStaticActor.State.LearnedReinforceState, flag);
-				staticActor.SetState(FormationStaticActor.State.LockState, flag3);
-				bool flag4 = actorSign == staticActor.ActorSign;
-				staticActor.SetState(FormationStaticActor.State.FetterBuffActiveState, flag4);
+				staticActor.SetState(FormationStaticActor.State.LearnedReinforceState, p2);
+				staticActor.SetState(FormationStaticActor.State.LockState, p3);
+				bool p4 = actorSign == staticActor.ActorSign;
+				staticActor.SetState(FormationStaticActor.State.FetterBuffActiveState, p4);
 				m_validFormationActorWraps.Add(staticActor);
 			}
 		}
 		UpdateBattleExtraFormationInfo(m_validFormationActorWraps);
 		m_loopHorizontalScrollRect.totalCount = m_validFormationActorWraps.Count;
-		m_loopHorizontalScrollRect.RefillCells((!_1) ? m_loopHorizontalScrollRect.StartItemIndex : 0, _1);
+		m_loopHorizontalScrollRect.RefillCells((!p1) ? m_loopHorizontalScrollRect.StartItemIndex : 0, p1);
 	}
 
-	protected virtual bool CheckCharacterValid(FormationStaticActor _1)
+	protected virtual bool CheckCharacterValid(FormationStaticActor p1)
 	{
-		int characterId = _1.CharacterId;
-		if (!m_isReinforceFormation && m_formationedActors.Exists((FormationStaticActor formationStaticActor) => formationStaticActor.IsSameActor(_1)))
+		int characterId = p1.CharacterId;
+		if (!m_isReinforceFormation && m_formationedActors.Exists((FormationStaticActor formationStaticActor) => formationStaticActor.IsSameActor(p1)))
 		{
 			return false;
 		}
-		if (m_isReinforceFormation && ReinforceHelper._0024nvb(_1.CharacterId))
+		if (m_isReinforceFormation && ReinforceHelper._0024UVb(p1.CharacterId))
 		{
 			return false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterLock, characterId, false))
+		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterLock, characterId, p3: false))
 		{
 			return false;
 		}
@@ -353,13 +353,13 @@ public class FormationUIControllerBase : UIControllerBase
 		{
 			return false;
 		}
-		if (!PropertyCheck(configDataCharacterInfo.ActorSign) || !CheckCareer(configDataCharacterInfo.Career) || !CheckRarity(_1.m_staticActor._0024EFC(), _1.CharacterId))
+		if (!PropertyCheck(configDataCharacterInfo.ActorSign) || !CheckCareer(configDataCharacterInfo.Career) || !CheckRarity(p1.m_staticActor._0024aGC(), p1.CharacterId))
 		{
 			return false;
 		}
 		if (m_isSupportYongBing)
 		{
-			bool flag = SourceIsFromYongBing(_1.m_staticActor._0024oLD());
+			bool flag = SourceIsFromYongBing(p1.m_staticActor._0024qMD());
 			if (m_isReinforceFormation & flag)
 			{
 				return false;
@@ -377,217 +377,217 @@ public class FormationUIControllerBase : UIControllerBase
 		return true;
 	}
 
-	private bool SourceIsFromYongBing(StaticActorSourceFromType _1)
+	private bool SourceIsFromYongBing(StaticActorSourceFromType p1)
 	{
-		if (_1 != StaticActorSourceFromType.Mercenary)
+		if (p1 != StaticActorSourceFromType.Mercenary)
 		{
-			return _1 == StaticActorSourceFromType.PeakArenaPublicBox;
+			return p1 == StaticActorSourceFromType.PeakArenaPublicBox;
 		}
 		return true;
 	}
 
-	private void UpdateBattleExtraFormationInfo(List<FormationStaticActor> _1)
+	private void UpdateBattleExtraFormationInfo(List<FormationStaticActor> p1)
 	{
 		if (BattleStaticVar.battleType == BattleType.BattleType_MoziBoss)
 		{
-			int num = GameStaticVar.gamePlayer._0024IJd(0);
-			ConfigDataMoziBossInfo configDataMoziBossInfo = ConfigDataLoader.Instance.GetConfigDataMoziBossInfo(num);
+			int p2 = GameStaticVar.gamePlayer._0024KKd(0);
+			ConfigDataMoziBossInfo configDataMoziBossInfo = ConfigDataLoader.Instance.GetConfigDataMoziBossInfo(p2);
 			if (configDataMoziBossInfo == null)
 			{
 				return;
 			}
 			List<int> recommendHeroIDList = MoziRoadUtils.GetRecommendHeroIDList(configDataMoziBossInfo.ContentId);
 			{
-				foreach (FormationStaticActor item in _1)
+				foreach (FormationStaticActor item in p1)
 				{
-					bool flag = recommendHeroIDList.Contains(item.CharacterId);
-					item.SetState(FormationStaticActor.State.IsUpState, flag);
+					bool p3 = recommendHeroIDList.Contains(item.CharacterId);
+					item.SetState(FormationStaticActor.State.IsUpState, p3);
 				}
 				return;
 			}
 		}
 		if (BattleStaticVar.battleType == BattleType.BattleType_AbyssReappear)
 		{
-			UpdateAbyssReappearFormationInfo(_1);
+			UpdateAbyssReappearFormationInfo(p1);
 		}
 		else
 		{
-			if (!ReinforceHelper._0024Kvb())
+			if (!ReinforceHelper._0024sVb())
 			{
 				return;
 			}
-			foreach (FormationStaticActor item2 in _1)
+			foreach (FormationStaticActor item2 in p1)
 			{
-				item2.SetState(FormationStaticActor.State.FormationState, _1: false);
-				item2.SetState(FormationStaticActor.State.ReinforceState, _1: false);
+				item2.SetState(FormationStaticActor.State.FormationState, p2: false);
+				item2.SetState(FormationStaticActor.State.ReinforceState, p2: false);
 				if (m_isReinforceFormation)
 				{
 					if (BattleActorInfoManager.Instance.GetActor(BattleStaticVar.hostTeamControllerId, item2.CharacterId, CharInstanceSourceFrom.SourceFrom_None) != null)
 					{
-						item2.SetState(FormationStaticActor.State.FormationState, _1: true);
+						item2.SetState(FormationStaticActor.State.FormationState, p2: true);
 					}
 				}
-				else if (ReinforceHelper._0024nvb(item2.CharacterId))
+				else if (ReinforceHelper._0024UVb(item2.CharacterId))
 				{
-					item2.SetState(FormationStaticActor.State.ReinforceState, _1: true);
+					item2.SetState(FormationStaticActor.State.ReinforceState, p2: true);
 				}
 			}
 		}
 	}
 
-	private void UpdateAbyssReappearFormationInfo(List<FormationStaticActor> _1)
+	private void UpdateAbyssReappearFormationInfo(List<FormationStaticActor> p1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_AbyssReappear).FirstOrDefault();
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024XIe())
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VZD(OperationalActivityType.OperationalActivityType_AbyssReappear).FirstOrDefault();
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024Mke())
 		{
 			Debug.LogError("没有开启的妄执之渊活动");
 			return;
 		}
 		ConfigDataAbyssReappearContent value = null;
-		if (!ConfigDataAbyssReappearContent.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024pIe(), out value))
+		if (!ConfigDataAbyssReappearContent.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024eke(), out value))
 		{
 			Debug.LogError("找不到妄执之渊活动配置");
 			return;
 		}
-		foreach (FormationStaticActor item in _1)
+		foreach (FormationStaticActor item in p1)
 		{
-			item.SetState(FormationStaticActor.State.IsUpState, _1: false);
+			item.SetState(FormationStaticActor.State.IsUpState, p2: false);
 			foreach (int upCharacterInfoId in value.UpCharacterInfoIdList)
 			{
 				ConfigDataAbyssReappearUpCharacterInfo configDataAbyssReappearUpCharacterInfo = ConfigDataLoader.Instance.GetConfigDataAbyssReappearUpCharacterInfo(upCharacterInfoId);
 				if (configDataAbyssReappearUpCharacterInfo != null && configDataAbyssReappearUpCharacterInfo.CharId == item.CharacterId)
 				{
-					item.SetState(FormationStaticActor.State.IsUpState, _1: true);
+					item.SetState(FormationStaticActor.State.IsUpState, p2: true);
 					break;
 				}
 			}
 		}
 	}
 
-	protected void OnHeroItemDragBegin(int _1, string _1)
+	protected void OnHeroItemDragBegin(int p1, string p2)
 	{
 		if (m_draging)
 		{
 			return;
 		}
 		m_draging = true;
-		FormationStaticActor formationStaticActor = m_staticActors.Find((FormationStaticActor formationStaticActor2) => formationStaticActor2.CharacterId == _1);
+		FormationStaticActor formationStaticActor = m_staticActors.Find((FormationStaticActor formationStaticActor2) => formationStaticActor2.CharacterId == p1);
 		if (formationStaticActor != null)
 		{
-			UpdateDragImageInfo(formationStaticActor.m_staticActor, _1);
+			UpdateDragImageInfo(formationStaticActor.m_staticActor, p2);
 			if (EventOnDragBeginInFormation != null)
 			{
-				EventOnDragBeginInFormation(_1, _1);
+				EventOnDragBeginInFormation(p1, p2);
 			}
 		}
 	}
 
-	protected void OnHeroItemDraging(Vector2 _1)
+	protected void OnHeroItemDraging(Vector2 p1)
 	{
 		if (EventOnDragingInFormation != null)
 		{
-			EventOnDragingInFormation(_1);
+			EventOnDragingInFormation(p1);
 		}
 	}
 
-	protected void OnHeroItemDragEnd(Vector2 _1)
+	protected void OnHeroItemDragEnd(Vector2 p1)
 	{
 		if (m_draging)
 		{
 			ReleaseDragImage();
 			if (EventOnDragEndInFormation != null)
 			{
-				EventOnDragEndInFormation(_1);
+				EventOnDragEndInFormation(p1);
 			}
 			m_draging = false;
 		}
 	}
 
-	protected void OnHeroItemClick(int _1, string _1)
+	protected void OnHeroItemClick(int p1, string p2)
 	{
 		if (!m_draging)
 		{
 			ReleaseDragImage();
 			if (EventOnClick != null)
 			{
-				EventOnClick(_1, _1);
+				EventOnClick(p1, p2);
 			}
 		}
 	}
 
-	private void EventOnFilterChange(FilterRarity _1, FilterCareer _1, FilterProperty _1)
+	private void EventOnFilterChange(FilterRarity p1, FilterCareer p2, FilterProperty p3)
 	{
-		m_filterRarity = _1;
-		m_filterCareer = _1;
-		m_filterProperty = _1;
-		UpdateFormationCharList(_1: true);
+		m_filterRarity = p1;
+		m_filterCareer = p2;
+		m_filterProperty = p3;
+		UpdateFormationCharList(p1: true);
 	}
 
-	protected bool PropertyCheck(ActorSign _1)
+	protected bool PropertyCheck(ActorSign p1)
 	{
 		return m_filterProperty switch
 		{
 			FilterProperty.All => true, 
-			FilterProperty.Electricty => _1 == ActorSign.ActorSign_Electricity, 
-			FilterProperty.Fire => _1 == ActorSign.ActorSign_Fire, 
-			FilterProperty.Ice => _1 == ActorSign.ActorSign_Ice, 
-			FilterProperty.Light => _1 == ActorSign.ActorSign_Light, 
-			FilterProperty.Shadow => _1 == ActorSign.ActorSign_Shadow, 
-			FilterProperty.Dust => _1 == ActorSign.ActorSign_Dusk, 
-			FilterProperty.None => _1 == ActorSign.ActorSign_None, 
-			FilterProperty.God => _1 == ActorSign.ActorSign_God, 
-			FilterProperty.Demon => _1 == ActorSign.ActorSign_Demon, 
+			FilterProperty.Electricty => p1 == ActorSign.ActorSign_Electricity, 
+			FilterProperty.Fire => p1 == ActorSign.ActorSign_Fire, 
+			FilterProperty.Ice => p1 == ActorSign.ActorSign_Ice, 
+			FilterProperty.Light => p1 == ActorSign.ActorSign_Light, 
+			FilterProperty.Shadow => p1 == ActorSign.ActorSign_Shadow, 
+			FilterProperty.Dust => p1 == ActorSign.ActorSign_Dusk, 
+			FilterProperty.None => p1 == ActorSign.ActorSign_None, 
+			FilterProperty.God => p1 == ActorSign.ActorSign_God, 
+			FilterProperty.Demon => p1 == ActorSign.ActorSign_Demon, 
 			_ => true, 
 		};
 	}
 
-	protected bool CheckRarity(Rarity _1, int _1)
+	protected bool CheckRarity(Rarity p1, int p2)
 	{
 		switch (m_filterRarity)
 		{
 		case FilterRarity.All:
 			return true;
 		case FilterRarity.ULP:
-			if (_1 == Rarity.Rarity_SSR)
+			if (p1 == Rarity.Rarity_SSR)
 			{
-				return CharacterUtil.IsURLCollectionChr(_1);
+				return CharacterUtil.IsURLCollectionChr(p2);
 			}
 			return false;
 		case FilterRarity.SSR:
-			if (_1 == Rarity.Rarity_SSR)
+			if (p1 == Rarity.Rarity_SSR)
 			{
-				return !CharacterUtil.IsURLCollectionChr(_1);
+				return !CharacterUtil.IsURLCollectionChr(p2);
 			}
 			return false;
 		case FilterRarity.SR:
-			return _1 == Rarity.Rarity_SR;
+			return p1 == Rarity.Rarity_SR;
 		case FilterRarity.R:
-			return _1 == Rarity.Rarity_R;
+			return p1 == Rarity.Rarity_R;
 		case FilterRarity.N:
-			return _1 == Rarity.Rarity_N;
+			return p1 == Rarity.Rarity_N;
 		default:
 			return true;
 		}
 	}
 
-	protected bool CheckCareer(CareerType _1)
+	protected bool CheckCareer(CareerType p1)
 	{
 		return m_filterCareer switch
 		{
 			FilterCareer.All => true, 
-			FilterCareer.ShenYin => _1 == CareerType.CareerType_Assassin, 
-			FilterCareer.TieWei => _1 == CareerType.CareerType_Guard, 
-			FilterCareer.XiaKe => _1 == CareerType.CareerType_Swordsman, 
-			FilterCareer.YiShi => _1 == CareerType.CareerType_Physician, 
-			FilterCareer.YuShi => _1 == CareerType.CareerType_Rogue, 
-			FilterCareer.ZhouShi => _1 == CareerType.CareerType_Warlock, 
-			FilterCareer.DouJiang => _1 == CareerType.CareerType_Melee, 
-			FilterCareer.Rider => _1 == CareerType.CareerType_Rider, 
+			FilterCareer.ShenYin => p1 == CareerType.CareerType_Assassin, 
+			FilterCareer.TieWei => p1 == CareerType.CareerType_Guard, 
+			FilterCareer.XiaKe => p1 == CareerType.CareerType_Swordsman, 
+			FilterCareer.YiShi => p1 == CareerType.CareerType_Physician, 
+			FilterCareer.YuShi => p1 == CareerType.CareerType_Rogue, 
+			FilterCareer.ZhouShi => p1 == CareerType.CareerType_Warlock, 
+			FilterCareer.DouJiang => p1 == CareerType.CareerType_Melee, 
+			FilterCareer.Rider => p1 == CareerType.CareerType_Rider, 
 			_ => true, 
 		};
 	}
 
-	public void InitAffixUI(Action _1 = null)
+	public void InitAffixUI(Action p1 = null)
 	{
 		if (!BuddhaAffixInBattleUIController.IsNeedShowUI())
 		{
@@ -596,7 +596,7 @@ public class FormationUIControllerBase : UIControllerBase
 		if (m_affixInBattleUIController != null)
 		{
 			m_affixInBattleUIController.InitByCurrentBattle();
-			m_affixInBattleUIController.ShowUI(false, true);
+			m_affixInBattleUIController.ShowUI(p1: false, p2: true);
 			return;
 		}
 		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SealUIPrefab.prefab");
@@ -604,17 +604,17 @@ public class FormationUIControllerBase : UIControllerBase
 		{
 			return;
 		}
-		GameObject gameObject2 = UnityEngine.Object.Instantiate(gameObject, m_marginTransform);
-		m_affixInBattleUIController = GameObjectUtility.AddControllerToGameObject<BuddhaAffixInBattleUIController>(gameObject2);
+		GameObject p2 = UnityEngine.Object.Instantiate(gameObject, m_marginTransform);
+		m_affixInBattleUIController = GameObjectUtility.AddControllerToGameObject<BuddhaAffixInBattleUIController>(p2);
 		m_affixInBattleUIController.InitByCurrentBattle();
 		m_affixInBattleUIController.m_sealButton.OnClick.AddListener(() =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
-		m_affixInBattleUIController.ShowUI(false, true);
+		m_affixInBattleUIController.ShowUI(p1: false, p2: true);
 	}
 
 	public int GetYongBingSelectState()
@@ -623,6 +623,6 @@ public class FormationUIControllerBase : UIControllerBase
 		{
 			return 0;
 		}
-		return PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024ojD() + "battleFormationYongBing", 1);
+		return PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024qkD() + "battleFormationYongBing", 1);
 	}
 }

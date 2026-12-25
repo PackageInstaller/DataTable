@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.UI;
 
 public static class KillEffectHelper
 {
-	public static bool IsStoreOpen(this ConfigDataCharacterKillEffectInfo _1)
+	public static bool IsStoreOpen(this ConfigDataCharacterKillEffectInfo p1)
 	{
-		foreach (GiftInfo sellInGiftInfo in _1.SellInGiftInfos)
+		foreach (GiftInfo sellInGiftInfo in p1.SellInGiftInfos)
 		{
-			if (WindowJump.IsStoreOpen(sellInGiftInfo.GiftStoreId, _1: false, sellInGiftInfo.GiftItemId))
+			if (WindowJump.IsStoreOpen(sellInGiftInfo.GiftStoreId, p2: false, sellInGiftInfo.GiftItemId))
 			{
 				return true;
 			}
@@ -16,11 +16,11 @@ public static class KillEffectHelper
 		return false;
 	}
 
-	public static GiftInfo FirstJumpStoreInfo(this ConfigDataCharacterKillEffectInfo _1)
+	public static GiftInfo FirstJumpStoreInfo(this ConfigDataCharacterKillEffectInfo p1)
 	{
-		foreach (GiftInfo sellInGiftInfo in _1.SellInGiftInfos)
+		foreach (GiftInfo sellInGiftInfo in p1.SellInGiftInfos)
 		{
-			if (WindowJump.IsStoreOpen(sellInGiftInfo.GiftStoreId, _1: false, sellInGiftInfo.GiftItemId))
+			if (WindowJump.IsStoreOpen(sellInGiftInfo.GiftStoreId, p2: false, sellInGiftInfo.GiftItemId))
 			{
 				return sellInGiftInfo;
 			}

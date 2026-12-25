@@ -40,16 +40,16 @@ public sealed class ComposeSoulUIControllerSlot : UIControllerBase
 		m_slotBtn.onClick.AddListener(OnClick);
 	}
 
-	public bool ShowItem(int _1, ItemType _1, int _1)
+	public bool ShowItem(int p1, ItemType p2, int p3)
 	{
 		bool result = true;
-		m_itemNeedCount = _1;
-		m_itemID = _1;
-		m_itemtp = _1;
-		int num = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Qtd(_1, _1);
+		m_itemNeedCount = p3;
+		m_itemID = p1;
+		m_itemtp = p2;
+		int num = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Sud(p1, p2);
 		if (m_state != null)
 		{
-			if (num < _1)
+			if (num < p3)
 			{
 				m_state.SetToUIStateExtra("CanGet");
 			}
@@ -58,20 +58,20 @@ public sealed class ComposeSoulUIControllerSlot : UIControllerBase
 				m_state.SetToUIStateExtra("Get");
 			}
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		Image grayimgIcon = m_grayimgIcon;
 		Sprite sprite = (m_imgIcon.sprite = AssetUtility.GetAsset<Sprite>(configDataItemInfo.ItemIcon));
 		grayimgIcon.sprite = sprite;
 		if (m_txtNum != null)
 		{
-			if (num < _1)
+			if (num < p3)
 			{
-				m_txtNum.text = $"<color=#FF4545FF>{num}</color>/{_1}";
+				m_txtNum.text = $"<color=#FF4545FF>{num}</color>/{p3}";
 				result = false;
 			}
 			else
 			{
-				m_txtNum.text = $"{num}/{_1}";
+				m_txtNum.text = $"{num}/{p3}";
 			}
 		}
 		return result;

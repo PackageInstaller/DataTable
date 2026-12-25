@@ -10,17 +10,17 @@ namespace BlackJack.ProjectU.UI;
 
 public static class GuildUIUtilExpedit
 {
-	public static bool IsExpeditBigBoss(int _1)
+	public static bool IsExpeditBigBoss(int p1)
 	{
 		ConfigDataGuildBossGroupInfo currentGroupInfo = GetCurrentGroupInfo();
 		if (currentGroupInfo == null)
 		{
 			return false;
 		}
-		return currentGroupInfo.BossList.get_Item(currentGroupInfo.BossList.Count - 1) == _1;
+		return currentGroupInfo.BossList.get_Item(currentGroupInfo.BossList.Count - 1) == p1;
 	}
 
-	public static int GetExpeditBossIndex(int _1)
+	public static int GetExpeditBossIndex(int p1)
 	{
 		ConfigDataGuildBossGroupInfo currentGroupInfo = GetCurrentGroupInfo();
 		if (currentGroupInfo == null)
@@ -29,7 +29,7 @@ public static class GuildUIUtilExpedit
 		}
 		for (int i = 0; i < currentGroupInfo.BossList.Count; i++)
 		{
-			if (currentGroupInfo.BossList.get_Item(i) == _1)
+			if (currentGroupInfo.BossList.get_Item(i) == p1)
 			{
 				return i;
 			}
@@ -39,29 +39,29 @@ public static class GuildUIUtilExpedit
 
 	public static ConfigDataGuildBossGroupInfo GetCurrentGroupInfo()
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null)
 		{
 			return null;
 		}
-		int num = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC()?._0024BAC() ?? (-1);
-		return ConfigDataLoader.Instance.GetConfigDataGuildBossGroupInfo(num);
+		int p = projectUPlayerContext.GamePlayer._0024oyd()._0024mBC()?._0024WbC() ?? (-1);
+		return ConfigDataLoader.Instance.GetConfigDataGuildBossGroupInfo(p);
 	}
 
-	public static GuildExpeditBossState GetExpeditBossState(int _1)
+	public static GuildExpeditBossState GetExpeditBossState(int p1)
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null)
 		{
 			return GuildExpeditBossState.unlock;
 		}
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC();
-		ConfigDataGuildExpeditionInfo configDataGuildExpeditionInfo = iLBGuildExpeditionActivityBase?._0024DAC();
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024oyd()._0024mBC();
+		ConfigDataGuildExpeditionInfo configDataGuildExpeditionInfo = iLBGuildExpeditionActivityBase?._0024YbC();
 		if (iLBGuildExpeditionActivityBase == null || configDataGuildExpeditionInfo == null)
 		{
 			return GuildExpeditBossState.unlock;
 		}
-		int num = iLBGuildExpeditionActivityBase._0024BAC();
-		ConfigDataGuildBossGroupInfo configDataGuildBossGroupInfo = ConfigDataLoader.Instance.GetConfigDataGuildBossGroupInfo(num);
-		List<ILBExpeditionBossBase> list = iLBGuildExpeditionActivityBase._0024aAC();
+		int p2 = iLBGuildExpeditionActivityBase._0024WbC();
+		ConfigDataGuildBossGroupInfo configDataGuildBossGroupInfo = ConfigDataLoader.Instance.GetConfigDataGuildBossGroupInfo(p2);
+		List<ILBExpeditionBossBase> list = iLBGuildExpeditionActivityBase._0024vbC();
 		DateTime dateTime = DateTime.MinValue;
 		int item = 0;
 		GuildExpeditBossState guildExpeditBossState = GuildExpeditBossState.unlock;
@@ -70,72 +70,72 @@ public static class GuildUIUtilExpedit
 		{
 			ILBExpeditionBossBase iLBExpeditionBossBase = list.get_Item(i);
 			GuildExpeditBossState expeditBossState = GetExpeditBossState(iLBExpeditionBossBase);
-			if (iLBExpeditionBossBase._0024SaC() == _1)
+			if (iLBExpeditionBossBase._0024NbC() == p1)
 			{
 				guildExpeditBossState2 = expeditBossState;
 				break;
 			}
-			if (iLBExpeditionBossBase._0024vaC() > dateTime)
+			if (iLBExpeditionBossBase._0024qbC() > dateTime)
 			{
-				item = iLBExpeditionBossBase._0024SaC();
-				dateTime = iLBExpeditionBossBase._0024vaC();
+				item = iLBExpeditionBossBase._0024NbC();
+				dateTime = iLBExpeditionBossBase._0024qbC();
 				guildExpeditBossState = expeditBossState;
 			}
 		}
-		int num2 = configDataGuildBossGroupInfo.BossList.IndexOf(item);
-		int num3 = configDataGuildBossGroupInfo.BossList.IndexOf(_1);
-		if ((((guildExpeditBossState == GuildExpeditBossState.fighted || guildExpeditBossState == GuildExpeditBossState.rewarding || guildExpeditBossState == GuildExpeditBossState.rewarded || guildExpeditBossState == GuildExpeditBossState.lastRewarding) && num2 + 1 == num3) || num3 == 0) && guildExpeditBossState2 == GuildExpeditBossState.unlock)
+		int num = configDataGuildBossGroupInfo.BossList.IndexOf(item);
+		int num2 = configDataGuildBossGroupInfo.BossList.IndexOf(p1);
+		if ((((guildExpeditBossState == GuildExpeditBossState.fighted || guildExpeditBossState == GuildExpeditBossState.rewarding || guildExpeditBossState == GuildExpeditBossState.rewarded || guildExpeditBossState == GuildExpeditBossState.lastRewarding) && num + 1 == num2) || num2 == 0) && guildExpeditBossState2 == GuildExpeditBossState.unlock)
 		{
 			return GuildExpeditBossState.nextFight;
 		}
 		return guildExpeditBossState2;
 	}
 
-	public static GuildExpeditBossState GetExpeditBossState(ILBExpeditionBossBase _1)
+	public static GuildExpeditBossState GetExpeditBossState(ILBExpeditionBossBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return GuildExpeditBossState.unlock;
 		}
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null)
 		{
 			return GuildExpeditBossState.unlock;
 		}
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC();
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024oyd()._0024mBC();
 		if (iLBGuildExpeditionActivityBase == null)
 		{
 			return GuildExpeditBossState.unlock;
 		}
-		if (_1._0024WaC(projectUPlayerContext.GetCurrServerTime()))
+		if (p1._0024RbC(projectUPlayerContext.GetCurrServerTime()))
 		{
 			return GuildExpeditBossState.waitFight;
 		}
-		if (_1._0024VaC() <= projectUPlayerContext.GetCurrServerTime() && projectUPlayerContext.GetCurrServerTime() < _1._0024waC())
+		if (p1._0024QbC() <= projectUPlayerContext.GetCurrServerTime() && projectUPlayerContext.GetCurrServerTime() < p1._0024rbC())
 		{
 			return GuildExpeditBossState.fighting;
 		}
-		int _2 = 0;
-		if (!IsTodayProcessBoss(_1._0024SaC()))
+		int p2 = 0;
+		if (!IsTodayProcessBoss(p1._0024NbC()))
 		{
-			if (!projectUPlayerContext.GamePlayer._0024mxd()._0024OAC(projectUPlayerContext.GamePlayer._0024ojD(), iLBGuildExpeditionActivityBase._0024KAC(), _1._0024SaC(), out _2))
+			if (!projectUPlayerContext.GamePlayer._0024oyd()._0024JBC(projectUPlayerContext.GamePlayer._0024qkD(), iLBGuildExpeditionActivityBase._0024FBC(), p1._0024NbC(), out p2))
 			{
 				return GuildExpeditBossState.fighted;
 			}
 			return GuildExpeditBossState.lastRewarding;
 		}
-		if (_1._0024waC() < projectUPlayerContext.GetCurrServerTime())
+		if (p1._0024rbC() < projectUPlayerContext.GetCurrServerTime())
 		{
-			if (_1._0024xaC(projectUPlayerContext.GamePlayer._0024ojD()))
+			if (p1._0024sbC(projectUPlayerContext.GamePlayer._0024qkD()))
 			{
-				if (!_1._0024TaC())
+				if (!p1._0024ObC())
 				{
 					return GuildExpeditBossState.nextFight;
 				}
 				return GuildExpeditBossState.rewarded;
 			}
-			if (!projectUPlayerContext.GamePlayer._0024mxd()._0024OAC(projectUPlayerContext.GamePlayer._0024ojD(), iLBGuildExpeditionActivityBase._0024KAC(), _1._0024SaC(), out _2))
+			if (!projectUPlayerContext.GamePlayer._0024oyd()._0024JBC(projectUPlayerContext.GamePlayer._0024qkD(), iLBGuildExpeditionActivityBase._0024FBC(), p1._0024NbC(), out p2))
 			{
-				if (!_1._0024TaC())
+				if (!p1._0024ObC())
 				{
 					return GuildExpeditBossState.nextFight;
 				}
@@ -146,33 +146,33 @@ public static class GuildUIUtilExpedit
 		return GuildExpeditBossState.unlock;
 	}
 
-	public static bool IsTodayProcessBoss(int _1)
+	public static bool IsTodayProcessBoss(int p1)
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null)
 		{
 			return false;
 		}
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC();
-		ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase?._0024AAC(_1);
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024oyd()._0024mBC();
+		ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase?._0024VbC(p1);
 		if (iLBGuildExpeditionActivityBase == null || iLBExpeditionBossBase == null)
 		{
 			return false;
 		}
-		if (projectUPlayerContext.GetCurrServerTime().DayOfYear > iLBExpeditionBossBase._0024vaC().DayOfYear + 1)
+		if (projectUPlayerContext.GetCurrServerTime().DayOfYear > iLBExpeditionBossBase._0024qbC().DayOfYear + 1)
 		{
 			return false;
 		}
-		if (projectUPlayerContext.GetCurrServerTime().DayOfYear > iLBExpeditionBossBase._0024vaC().DayOfYear && projectUPlayerContext.GetCurrServerTime() > iLBGuildExpeditionActivityBase._0024eAC(projectUPlayerContext.GetCurrServerTime()))
+		if (projectUPlayerContext.GetCurrServerTime().DayOfYear > iLBExpeditionBossBase._0024qbC().DayOfYear && projectUPlayerContext.GetCurrServerTime() > iLBGuildExpeditionActivityBase._0024zbC(projectUPlayerContext.GetCurrServerTime()))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static string GetState(int _1)
+	public static string GetState(int p1)
 	{
-		GuildExpeditBossState expeditBossState = GetExpeditBossState(_1);
-		bool flag = IsExpeditBigBoss(_1);
+		GuildExpeditBossState expeditBossState = GetExpeditBossState(p1);
+		bool flag = IsExpeditBigBoss(p1);
 		switch (expeditBossState)
 		{
 		case GuildExpeditBossState.waitFight:
@@ -210,9 +210,9 @@ public static class GuildUIUtilExpedit
 		}
 	}
 
-	public static float GetScale(int _1)
+	public static float GetScale(int p1)
 	{
-		GuildExpeditBossState expeditBossState = GetExpeditBossState(_1);
+		GuildExpeditBossState expeditBossState = GetExpeditBossState(p1);
 		if ((uint)(expeditBossState - 1) <= 2u)
 		{
 			return 1.25f;
@@ -220,18 +220,18 @@ public static class GuildUIUtilExpedit
 		return 1f;
 	}
 
-	public static bool HaveFightLatestBoss(string _1)
+	public static bool HaveFightLatestBoss(string p1)
 	{
-		return ((((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && projectUPlayerContext.GamePlayer._0024mxd() != null) ? projectUPlayerContext.GamePlayer._0024mxd() : null)?._0024rAC())?._0024bAC())?._0024XaC(_1) ?? false;
+		return ((((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && projectUPlayerContext.GamePlayer._0024oyd() != null) ? projectUPlayerContext.GamePlayer._0024oyd() : null)?._0024mBC())?._0024wbC())?._0024SbC(p1) ?? false;
 	}
 
-	public static int GetFightLatestBossValue(string _1)
+	public static int GetFightLatestBossValue(string p1)
 	{
-		ILBExpeditionBossBase iLBExpeditionBossBase = (((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && projectUPlayerContext.GamePlayer._0024mxd() != null) ? projectUPlayerContext.GamePlayer._0024mxd() : null)?._0024rAC())?._0024bAC();
+		ILBExpeditionBossBase iLBExpeditionBossBase = (((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && projectUPlayerContext.GamePlayer._0024oyd() != null) ? projectUPlayerContext.GamePlayer._0024oyd() : null)?._0024mBC())?._0024wbC();
 		if (iLBExpeditionBossBase == null)
 		{
 			return 0;
 		}
-		return iLBExpeditionBossBase._0024yaC().Find((GuildExpeditionFightInfo guildExpeditionFightInfo) => guildExpeditionFightInfo.UserId == _1)?.Fight ?? 0;
+		return iLBExpeditionBossBase._0024tbC().Find((GuildExpeditionFightInfo guildExpeditionFightInfo) => guildExpeditionFightInfo.UserId == p1)?.Fight ?? 0;
 	}
 }

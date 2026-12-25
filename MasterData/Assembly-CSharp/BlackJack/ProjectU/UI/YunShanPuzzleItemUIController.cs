@@ -15,9 +15,9 @@ public class YunShanPuzzleItemUIController : UIControllerBase
 
 	public ConfigDataYunShanPuzzleOptionInfo Config { get; set; }
 
-	public void UpdateView(ConfigDataYunShanPuzzleOptionInfo _1)
+	public void UpdateView(ConfigDataYunShanPuzzleOptionInfo p1)
 	{
-		Config = _1;
-		m_text.text = _1.Words;
+		Config = p1;
+		m_text.text = p1.Words;
 	}
 }

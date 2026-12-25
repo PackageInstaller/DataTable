@@ -13,10 +13,10 @@ public class DreamSealBattleNetTask : BattleFinishedNetTask
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public DreamSealBattleNetTask(int _1, BattleRecord _1)
+	public DreamSealBattleNetTask(int p1, BattleRecord p2)
 	{
-		m_record = _1;
-		m_levelID = _1;
+		m_record = p2;
+		m_levelID = p1;
 		m_autoRetry = true;
 	}
 
@@ -48,10 +48,10 @@ public class DreamSealBattleNetTask : BattleFinishedNetTask
 		return false;
 	}
 
-	private void OnBattleFinishAck(int _1, int _1, bool _1, List<BagItem> _1)
+	private void OnBattleFinishAck(int p1, int p2, bool p3, List<BagItem> p4)
 	{
-		m_result = _1;
-		Rewards = _1;
+		m_result = p1;
+		Rewards = p4;
 		Stop();
 	}
 }

@@ -69,17 +69,17 @@ public sealed class ImmediateGradeListUIController : UIControllerBase
 	[AutoBind("./DetailGroup/Left/ScrollView/Viewport/SelectButtonGroup/MoButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ToggleStateBtnUIController m_moButton;
 
-	public UIProcess CreateUIState(bool _1 = true)
+	public UIProcess CreateUIState(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowInfo(List<StaticActor> _1, BagItem _1)
+	public void ShowInfo(List<StaticActor> p1, BagItem p2)
 	{
-		m_actors = _1;
+		m_actors = p1;
 		m_showInfos.Clear();
-		ConfigDataShenlinjindanInfo configDataShenlinjindanInfo = ((_1 == null) ? null : ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(_1.m_itemId));
+		ConfigDataShenlinjindanInfo configDataShenlinjindanInfo = ((p2 == null) ? null : ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(p2.m_itemId));
 		bool flag = configDataShenlinjindanInfo != null && configDataShenlinjindanInfo.GetSpecificActorSign() > 0;
 		m_actorSign = (flag ? ((ActorSign)configDataShenlinjindanInfo.GetSpecificActorSign()) : m_actorSign);
 		foreach (StaticActor actor in m_actors)
@@ -117,8 +117,8 @@ public sealed class ImmediateGradeListUIController : UIControllerBase
 		m_toggleList.Add(m_moButton);
 		foreach (ToggleStateBtnUIController toggle in m_toggleList)
 		{
-			toggle._0024vSb();
-			m_toggleGroup._0024USb(toggle);
+			toggle._0024CTb();
+			m_toggleGroup._0024cTb(toggle);
 		}
 		GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_characterItemResPath);
 		m_pool.Setup(asset, m_content);
@@ -128,42 +128,42 @@ public sealed class ImmediateGradeListUIController : UIControllerBase
 	{
 		if (m_actorSign == ActorSign.ActorSign_Fire)
 		{
-			m_toggleGroup._0024tSb(m_fireButton, true, false);
+			m_toggleGroup._0024ATb(m_fireButton, p2: true, p3: false);
 		}
 		else if (m_actorSign == ActorSign.ActorSign_Ice)
 		{
-			m_toggleGroup._0024tSb(m_iceButton, true, false);
+			m_toggleGroup._0024ATb(m_iceButton, p2: true, p3: false);
 		}
 		else if (m_actorSign == ActorSign.ActorSign_Electricity)
 		{
-			m_toggleGroup._0024tSb(m_electrictyButton, true, false);
+			m_toggleGroup._0024ATb(m_electrictyButton, p2: true, p3: false);
 		}
 		else if (m_actorSign == ActorSign.ActorSign_Light)
 		{
-			m_toggleGroup._0024tSb(m_lightButton, true, false);
+			m_toggleGroup._0024ATb(m_lightButton, p2: true, p3: false);
 		}
 		else if (m_actorSign == ActorSign.ActorSign_Shadow)
 		{
-			m_toggleGroup._0024tSb(m_shadowButton, true, false);
+			m_toggleGroup._0024ATb(m_shadowButton, p2: true, p3: false);
 		}
 		else if (m_actorSign == ActorSign.ActorSign_Dusk)
 		{
-			m_toggleGroup._0024tSb(m_unseenButton, true, false);
+			m_toggleGroup._0024ATb(m_unseenButton, p2: true, p3: false);
 		}
 		else if (m_actorSign == ActorSign.ActorSign_God)
 		{
-			m_toggleGroup._0024tSb(m_shenButton, true, false);
+			m_toggleGroup._0024ATb(m_shenButton, p2: true, p3: false);
 		}
 		else if (m_actorSign == ActorSign.ActorSign_Demon)
 		{
-			m_toggleGroup._0024tSb(m_moButton, true, false);
+			m_toggleGroup._0024ATb(m_moButton, p2: true, p3: false);
 		}
 	}
 
-	private void UpdateActorToggleVisible(int _1)
+	private void UpdateActorToggleVisible(int p1)
 	{
-		bool flag = _1 > 0 && Enum.IsDefined(typeof(ActorSign), _1);
-		ActorSign actorSign = (flag ? ((ActorSign)_1) : ActorSign.ActorSign_None);
+		bool flag = p1 > 0 && Enum.IsDefined(typeof(ActorSign), p1);
+		ActorSign actorSign = (flag ? ((ActorSign)p1) : ActorSign.ActorSign_None);
 		m_fireButton.SetActiveSafely(!flag || actorSign == ActorSign.ActorSign_Fire);
 		m_iceButton.SetActiveSafely(!flag || actorSign == ActorSign.ActorSign_Ice);
 		m_electrictyButton.SetActiveSafely(!flag || actorSign == ActorSign.ActorSign_Electricity);
@@ -174,38 +174,38 @@ public sealed class ImmediateGradeListUIController : UIControllerBase
 		m_moButton.SetActiveSafely(!flag || actorSign == ActorSign.ActorSign_Demon);
 	}
 
-	private void ActionOnModeChanged(ToggleStateBtnUIController _1)
+	private void ActionOnModeChanged(ToggleStateBtnUIController p1)
 	{
 		ActorSign actorSign = ActorSign.ActorSign_Unknow;
-		if (_1 == m_fireButton)
+		if (p1 == m_fireButton)
 		{
 			actorSign = ActorSign.ActorSign_Fire;
 		}
-		else if (_1 == m_iceButton)
+		else if (p1 == m_iceButton)
 		{
 			actorSign = ActorSign.ActorSign_Ice;
 		}
-		else if (_1 == m_electrictyButton)
+		else if (p1 == m_electrictyButton)
 		{
 			actorSign = ActorSign.ActorSign_Electricity;
 		}
-		else if (_1 == m_lightButton)
+		else if (p1 == m_lightButton)
 		{
 			actorSign = ActorSign.ActorSign_Light;
 		}
-		else if (_1 == m_shadowButton)
+		else if (p1 == m_shadowButton)
 		{
 			actorSign = ActorSign.ActorSign_Shadow;
 		}
-		else if (_1 == m_unseenButton)
+		else if (p1 == m_unseenButton)
 		{
 			actorSign = ActorSign.ActorSign_Dusk;
 		}
-		else if (_1 == m_shenButton)
+		else if (p1 == m_shenButton)
 		{
 			actorSign = ActorSign.ActorSign_God;
 		}
-		else if (_1 == m_moButton)
+		else if (p1 == m_moButton)
 		{
 			actorSign = ActorSign.ActorSign_Demon;
 		}
@@ -215,7 +215,7 @@ public sealed class ImmediateGradeListUIController : UIControllerBase
 			m_actorSign = actorSign;
 			if (m_curCtrl != null)
 			{
-				m_curCtrl.SetSelect(_1: false);
+				m_curCtrl.SetSelect(p1: false);
 			}
 			m_curCtrl = null;
 			ShowList();
@@ -224,16 +224,16 @@ public sealed class ImmediateGradeListUIController : UIControllerBase
 
 	private void ShowList()
 	{
-		List<CharacterShowInfo> list = m_showInfos.FindAll((CharacterShowInfo characterShowInfo) => characterShowInfo.m_info._0024cFC() == m_actorSign);
+		List<CharacterShowInfo> list = m_showInfos.FindAll((CharacterShowInfo characterShowInfo) => characterShowInfo.m_info._0024XgC() == m_actorSign);
 		list.Sort(HeroSortItem);
 		m_pool.Deactive();
 		int num = 0;
 		foreach (CharacterShowInfo item in list)
 		{
-			CharacterListItemUIController characterListItemUIController = m_pool.Allocate(out var );
+			CharacterListItemUIController characterListItemUIController = m_pool.Allocate(out var p);
 			characterListItemUIController.Initialize(item, num, CharacterListItemUIController.CharacterListItemType.ImmediateGrade);
-			characterListItemUIController.SetSelect(_1: false);
-			if ()
+			characterListItemUIController.SetSelect(p1: false);
+			if (p)
 			{
 				characterListItemUIController.EventOnHeroItemClick = (Action<CharacterListItemUIController>)Delegate.Combine(characterListItemUIController.EventOnHeroItemClick, new Action<CharacterListItemUIController>(OnHeroClickCb));
 			}
@@ -241,21 +241,21 @@ public sealed class ImmediateGradeListUIController : UIControllerBase
 		}
 		if (m_curCtrl != null)
 		{
-			m_curCtrl.SetSelectIndex(_1: true);
+			m_curCtrl.SetSelectIndex(p1: true);
 		}
 		m_useButton.SetActiveSafely(list.Count > 0);
 	}
 
-	private void OnHeroClickCb(CharacterListItemUIController _1)
+	private void OnHeroClickCb(CharacterListItemUIController p1)
 	{
-		if (!_1.Equals(m_curCtrl))
+		if (!p1.Equals(m_curCtrl))
 		{
 			if (m_curCtrl != null)
 			{
-				m_curCtrl.SetSelectIndex(_1: false);
+				m_curCtrl.SetSelectIndex(p1: false);
 			}
-			m_curCtrl = _1;
-			m_curCtrl.SetSelectIndex(_1: true);
+			m_curCtrl = p1;
+			m_curCtrl.SetSelectIndex(p1: true);
 		}
 	}
 
@@ -264,14 +264,14 @@ public sealed class ImmediateGradeListUIController : UIControllerBase
 		m_scrollRect.normalizedPosition = Vector2.one;
 	}
 
-	private static int HeroSortItem(CharacterShowInfo _1, CharacterShowInfo _1)
+	private static int HeroSortItem(CharacterShowInfo p1, CharacterShowInfo p2)
 	{
-		int num = _1.m_info._0024bFC() - _1.m_info._0024bFC();
-		int num2 = _1.m_info._0024BFC() - _1.m_info._0024BFC();
-		int num3 = _1.m_info._0024dJC() - _1.m_info._0024dJC();
-		int num4 = CharacterUtil.GetProessionSort(_1.m_info._0024Old().Career) - CharacterUtil.GetProessionSort(_1.m_info._0024Old().Career);
-		int num5 = _1.m_info._0024EFC() - _1.m_info._0024EFC();
-		int num6 = _1.m_info._0024Old().ID - _1.m_info._0024Old().ID;
+		int num = p2.m_info._0024WgC() - p1.m_info._0024WgC();
+		int num2 = p2.m_info._0024xgC() - p1.m_info._0024xgC();
+		int num3 = p2.m_info._0024AKC() - p1.m_info._0024AKC();
+		int num4 = CharacterUtil.GetProessionSort(p2.m_info._0024Qmd().Career) - CharacterUtil.GetProessionSort(p1.m_info._0024Qmd().Career);
+		int num5 = p2.m_info._0024aGC() - p1.m_info._0024aGC();
+		int num6 = p1.m_info._0024Qmd().ID - p2.m_info._0024Qmd().ID;
 		if (num2 != 0)
 		{
 			return num2;
@@ -296,6 +296,6 @@ public sealed class ImmediateGradeListUIController : UIControllerBase
 		{
 			return num6;
 		}
-		return _1.m_info._0024Old().ID - _1.m_info._0024Old().ID;
+		return p1.m_info._0024Qmd().ID - p2.m_info._0024Qmd().ID;
 	}
 }

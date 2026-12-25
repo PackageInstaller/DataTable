@@ -16,18 +16,18 @@ public class CTimerManager : Singleton<CTimerManager>
 		m_activesTemp = new ArrayList();
 	}
 
-	public CTimer Allocate(CTimer.CCallback _1, float _1 = 0f, float _1 = 0f)
+	public CTimer Allocate(CTimer.CCallback p1, float p2 = 0f, float p3 = 0f)
 	{
 		CTimer cTimer = ObjectPool<CTimer>.Get();
 		m_actives.Add(cTimer);
-		cTimer.Initialize(_1, _1, _1);
+		cTimer.Initialize(p1, p2, p3);
 		return cTimer;
 	}
 
-	public void Free(CTimer _1)
+	public void Free(CTimer p1)
 	{
-		m_actives.Remove(_1);
-		ObjectPool<CTimer>.Release(_1);
+		m_actives.Remove(p1);
+		ObjectPool<CTimer>.Release(p1);
 	}
 
 	public void Update()

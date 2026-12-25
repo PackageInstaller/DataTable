@@ -457,39 +457,39 @@ public sealed class ProCharInstanceInfo : IMessage<ProCharInstanceInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ProCharInstanceInfo(ProCharInstanceInfo _1)
+	public ProCharInstanceInfo(ProCharInstanceInfo p1)
 		: this()
 	{
-		CharId_ = _1.CharId_;
-		Level_ = _1.Level_;
-		Star_ = _1.Star_;
-		HpPercent_ = _1.HpPercent_;
-		BtName_ = _1.BtName_;
-		BattlePower_ = _1.BattlePower_;
-		SkillIds_ = _1.SkillIds_.Clone();
-		PassiveSkillIds_ = _1.PassiveSkillIds_.Clone();
-		Equips_ = _1.Equips_.Clone();
-		Weapon_ = ((_1.Weapon_ != null) ? _1.Weapon_.Clone() : null);
-		StargazingInfos_ = _1.StargazingInfos_.Clone();
-		InnerPowerMain_ = _1.InnerPowerMain_;
-		InnerPowerSupport1_ = _1.InnerPowerSupport1_;
-		InnerPowerSupport2_ = _1.InnerPowerSupport2_;
-		CurrentSkinId_ = _1.CurrentSkinId_;
-		FetterInfos_ = _1.FetterInfos_.Clone();
-		StarCrystalInfo_ = ((_1.StarCrystalInfo_ != null) ? _1.StarCrystalInfo_.Clone() : null);
-		DivineWeaponUnitInfos_ = _1.DivineWeaponUnitInfos_.Clone();
-		BigStarStepInfos_ = _1.BigStarStepInfos_.Clone();
-		SelectBigStarStepId_ = _1.SelectBigStarStepId_;
-		InnerForceInfo_ = ((_1.InnerForceInfo_ != null) ? _1.InnerForceInfo_.Clone() : null);
-		IsBasicInfo_ = _1.IsBasicInfo_;
-		HpValue_ = _1.HpValue_;
-		CurrentKillEffectId_ = _1.CurrentKillEffectId_;
-		GodDemonInfo_ = ((_1.GodDemonInfo_ != null) ? _1.GodDemonInfo_.Clone() : null);
-		SourceFrom_ = _1.SourceFrom_;
-		PVPBloodTitleId_ = _1.PVPBloodTitleId_;
-		ReInforceIds_ = _1.ReInforceIds_.Clone();
-		CurrentSkillEffectId_ = _1.CurrentSkillEffectId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharId_ = p1.CharId_;
+		Level_ = p1.Level_;
+		Star_ = p1.Star_;
+		HpPercent_ = p1.HpPercent_;
+		BtName_ = p1.BtName_;
+		BattlePower_ = p1.BattlePower_;
+		SkillIds_ = p1.SkillIds_.Clone();
+		PassiveSkillIds_ = p1.PassiveSkillIds_.Clone();
+		Equips_ = p1.Equips_.Clone();
+		Weapon_ = ((p1.Weapon_ != null) ? p1.Weapon_.Clone() : null);
+		StargazingInfos_ = p1.StargazingInfos_.Clone();
+		InnerPowerMain_ = p1.InnerPowerMain_;
+		InnerPowerSupport1_ = p1.InnerPowerSupport1_;
+		InnerPowerSupport2_ = p1.InnerPowerSupport2_;
+		CurrentSkinId_ = p1.CurrentSkinId_;
+		FetterInfos_ = p1.FetterInfos_.Clone();
+		StarCrystalInfo_ = ((p1.StarCrystalInfo_ != null) ? p1.StarCrystalInfo_.Clone() : null);
+		DivineWeaponUnitInfos_ = p1.DivineWeaponUnitInfos_.Clone();
+		BigStarStepInfos_ = p1.BigStarStepInfos_.Clone();
+		SelectBigStarStepId_ = p1.SelectBigStarStepId_;
+		InnerForceInfo_ = ((p1.InnerForceInfo_ != null) ? p1.InnerForceInfo_.Clone() : null);
+		IsBasicInfo_ = p1.IsBasicInfo_;
+		HpValue_ = p1.HpValue_;
+		CurrentKillEffectId_ = p1.CurrentKillEffectId_;
+		GodDemonInfo_ = ((p1.GodDemonInfo_ != null) ? p1.GodDemonInfo_.Clone() : null);
+		SourceFrom_ = p1.SourceFrom_;
+		PVPBloodTitleId_ = p1.PVPBloodTitleId_;
+		ReInforceIds_ = p1.ReInforceIds_.Clone();
+		CurrentSkillEffectId_ = p1.CurrentSkillEffectId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -499,139 +499,139 @@ public sealed class ProCharInstanceInfo : IMessage<ProCharInstanceInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCharInstanceInfo);
+		return Equals(p1 as ProCharInstanceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCharInstanceInfo _1)
+	public bool Equals(ProCharInstanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Star != _1.Star)
+		if (Star != p1.Star)
 		{
 			return false;
 		}
-		if (HpPercent != _1.HpPercent)
+		if (HpPercent != p1.HpPercent)
 		{
 			return false;
 		}
-		if (BtName != _1.BtName)
+		if (BtName != p1.BtName)
 		{
 			return false;
 		}
-		if (BattlePower != _1.BattlePower)
+		if (BattlePower != p1.BattlePower)
 		{
 			return false;
 		}
-		if (!SkillIds_.Equals(_1.SkillIds_))
+		if (!SkillIds_.Equals(p1.SkillIds_))
 		{
 			return false;
 		}
-		if (!PassiveSkillIds_.Equals(_1.PassiveSkillIds_))
+		if (!PassiveSkillIds_.Equals(p1.PassiveSkillIds_))
 		{
 			return false;
 		}
-		if (!Equips_.Equals(_1.Equips_))
+		if (!Equips_.Equals(p1.Equips_))
 		{
 			return false;
 		}
-		if (!object.Equals(Weapon, _1.Weapon))
+		if (!object.Equals(Weapon, p1.Weapon))
 		{
 			return false;
 		}
-		if (!StargazingInfos_.Equals(_1.StargazingInfos_))
+		if (!StargazingInfos_.Equals(p1.StargazingInfos_))
 		{
 			return false;
 		}
-		if (InnerPowerMain != _1.InnerPowerMain)
+		if (InnerPowerMain != p1.InnerPowerMain)
 		{
 			return false;
 		}
-		if (InnerPowerSupport1 != _1.InnerPowerSupport1)
+		if (InnerPowerSupport1 != p1.InnerPowerSupport1)
 		{
 			return false;
 		}
-		if (InnerPowerSupport2 != _1.InnerPowerSupport2)
+		if (InnerPowerSupport2 != p1.InnerPowerSupport2)
 		{
 			return false;
 		}
-		if (CurrentSkinId != _1.CurrentSkinId)
+		if (CurrentSkinId != p1.CurrentSkinId)
 		{
 			return false;
 		}
-		if (!FetterInfos_.Equals(_1.FetterInfos_))
+		if (!FetterInfos_.Equals(p1.FetterInfos_))
 		{
 			return false;
 		}
-		if (!object.Equals(StarCrystalInfo, _1.StarCrystalInfo))
+		if (!object.Equals(StarCrystalInfo, p1.StarCrystalInfo))
 		{
 			return false;
 		}
-		if (!DivineWeaponUnitInfos_.Equals(_1.DivineWeaponUnitInfos_))
+		if (!DivineWeaponUnitInfos_.Equals(p1.DivineWeaponUnitInfos_))
 		{
 			return false;
 		}
-		if (!BigStarStepInfos_.Equals(_1.BigStarStepInfos_))
+		if (!BigStarStepInfos_.Equals(p1.BigStarStepInfos_))
 		{
 			return false;
 		}
-		if (SelectBigStarStepId != _1.SelectBigStarStepId)
+		if (SelectBigStarStepId != p1.SelectBigStarStepId)
 		{
 			return false;
 		}
-		if (!object.Equals(InnerForceInfo, _1.InnerForceInfo))
+		if (!object.Equals(InnerForceInfo, p1.InnerForceInfo))
 		{
 			return false;
 		}
-		if (IsBasicInfo != _1.IsBasicInfo)
+		if (IsBasicInfo != p1.IsBasicInfo)
 		{
 			return false;
 		}
-		if (HpValue != _1.HpValue)
+		if (HpValue != p1.HpValue)
 		{
 			return false;
 		}
-		if (CurrentKillEffectId != _1.CurrentKillEffectId)
+		if (CurrentKillEffectId != p1.CurrentKillEffectId)
 		{
 			return false;
 		}
-		if (!object.Equals(GodDemonInfo, _1.GodDemonInfo))
+		if (!object.Equals(GodDemonInfo, p1.GodDemonInfo))
 		{
 			return false;
 		}
-		if (SourceFrom != _1.SourceFrom)
+		if (SourceFrom != p1.SourceFrom)
 		{
 			return false;
 		}
-		if (PVPBloodTitleId != _1.PVPBloodTitleId)
+		if (PVPBloodTitleId != p1.PVPBloodTitleId)
 		{
 			return false;
 		}
-		if (!ReInforceIds_.Equals(_1.ReInforceIds_))
+		if (!ReInforceIds_.Equals(p1.ReInforceIds_))
 		{
 			return false;
 		}
-		if (CurrentSkillEffectId != _1.CurrentSkillEffectId)
+		if (CurrentSkillEffectId != p1.CurrentSkillEffectId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -744,124 +744,124 @@ public sealed class ProCharInstanceInfo : IMessage<ProCharInstanceInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Level);
 		}
 		if (Star != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Star);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Star);
 		}
 		if (HpPercent != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(HpPercent);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(HpPercent);
 		}
 		if (BtName.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(BtName);
+			p1.WriteRawTag(42);
+			p1.WriteString(BtName);
 		}
 		if (BattlePower != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BattlePower);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BattlePower);
 		}
-		SkillIds_.WriteTo(_1, _repeated_SkillIds_codec);
-		PassiveSkillIds_.WriteTo(_1, _repeated_PassiveSkillIds_codec);
-		Equips_.WriteTo(_1, _repeated_Equips_codec);
+		SkillIds_.WriteTo(p1, _repeated_SkillIds_codec);
+		PassiveSkillIds_.WriteTo(p1, _repeated_PassiveSkillIds_codec);
+		Equips_.WriteTo(p1, _repeated_Equips_codec);
 		if (Weapon_ != null)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteMessage(Weapon);
+			p1.WriteRawTag(82);
+			p1.WriteMessage(Weapon);
 		}
-		StargazingInfos_.WriteTo(_1, _repeated_StargazingInfos_codec);
+		StargazingInfos_.WriteTo(p1, _repeated_StargazingInfos_codec);
 		if (InnerPowerMain != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(InnerPowerMain);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(InnerPowerMain);
 		}
 		if (InnerPowerSupport1 != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(InnerPowerSupport1);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(InnerPowerSupport1);
 		}
 		if (InnerPowerSupport2 != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(InnerPowerSupport2);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(InnerPowerSupport2);
 		}
 		if (CurrentSkinId != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(CurrentSkinId);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(CurrentSkinId);
 		}
-		FetterInfos_.WriteTo(_1, _repeated_FetterInfos_codec);
+		FetterInfos_.WriteTo(p1, _repeated_FetterInfos_codec);
 		if (StarCrystalInfo_ != null)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteMessage(StarCrystalInfo);
+			p1.WriteRawTag(138, 1);
+			p1.WriteMessage(StarCrystalInfo);
 		}
-		DivineWeaponUnitInfos_.WriteTo(_1, _repeated_DivineWeaponUnitInfos_codec);
-		BigStarStepInfos_.WriteTo(_1, _repeated_BigStarStepInfos_codec);
+		DivineWeaponUnitInfos_.WriteTo(p1, _repeated_DivineWeaponUnitInfos_codec);
+		BigStarStepInfos_.WriteTo(p1, _repeated_BigStarStepInfos_codec);
 		if (SelectBigStarStepId != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(SelectBigStarStepId);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(SelectBigStarStepId);
 		}
 		if (InnerForceInfo_ != null)
 		{
-			_1.WriteRawTag(170, 1);
-			_1.WriteMessage(InnerForceInfo);
+			p1.WriteRawTag(170, 1);
+			p1.WriteMessage(InnerForceInfo);
 		}
 		if (IsBasicInfo)
 		{
-			_1.WriteRawTag(176, 1);
-			_1.WriteBool(IsBasicInfo);
+			p1.WriteRawTag(176, 1);
+			p1.WriteBool(IsBasicInfo);
 		}
 		if (HpValue != 0)
 		{
-			_1.WriteRawTag(184, 1);
-			_1.WriteInt32(HpValue);
+			p1.WriteRawTag(184, 1);
+			p1.WriteInt32(HpValue);
 		}
 		if (CurrentKillEffectId != 0)
 		{
-			_1.WriteRawTag(192, 1);
-			_1.WriteInt32(CurrentKillEffectId);
+			p1.WriteRawTag(192, 1);
+			p1.WriteInt32(CurrentKillEffectId);
 		}
 		if (GodDemonInfo_ != null)
 		{
-			_1.WriteRawTag(202, 1);
-			_1.WriteMessage(GodDemonInfo);
+			p1.WriteRawTag(202, 1);
+			p1.WriteMessage(GodDemonInfo);
 		}
 		if (SourceFrom != 0)
 		{
-			_1.WriteRawTag(208, 1);
-			_1.WriteInt32(SourceFrom);
+			p1.WriteRawTag(208, 1);
+			p1.WriteInt32(SourceFrom);
 		}
 		if (PVPBloodTitleId != 0)
 		{
-			_1.WriteRawTag(216, 1);
-			_1.WriteInt32(PVPBloodTitleId);
+			p1.WriteRawTag(216, 1);
+			p1.WriteInt32(PVPBloodTitleId);
 		}
-		ReInforceIds_.WriteTo(_1, _repeated_ReInforceIds_codec);
+		ReInforceIds_.WriteTo(p1, _repeated_ReInforceIds_codec);
 		if (CurrentSkillEffectId != 0)
 		{
-			_1.WriteRawTag(232, 1);
-			_1.WriteInt32(CurrentSkillEffectId);
+			p1.WriteRawTag(232, 1);
+			p1.WriteInt32(CurrentSkillEffectId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -969,239 +969,239 @@ public sealed class ProCharInstanceInfo : IMessage<ProCharInstanceInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCharInstanceInfo _1)
+	public void MergeFrom(ProCharInstanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.Star != 0)
+		if (p1.Star != 0)
 		{
-			Star = _1.Star;
+			Star = p1.Star;
 		}
-		if (_1.HpPercent != 0)
+		if (p1.HpPercent != 0)
 		{
-			HpPercent = _1.HpPercent;
+			HpPercent = p1.HpPercent;
 		}
-		if (_1.BtName.Length != 0)
+		if (p1.BtName.Length != 0)
 		{
-			BtName = _1.BtName;
+			BtName = p1.BtName;
 		}
-		if (_1.BattlePower != 0)
+		if (p1.BattlePower != 0)
 		{
-			BattlePower = _1.BattlePower;
+			BattlePower = p1.BattlePower;
 		}
-		SkillIds_.Add(_1.SkillIds_);
-		PassiveSkillIds_.Add(_1.PassiveSkillIds_);
-		Equips_.Add(_1.Equips_);
-		if (_1.Weapon_ != null)
+		SkillIds_.Add(p1.SkillIds_);
+		PassiveSkillIds_.Add(p1.PassiveSkillIds_);
+		Equips_.Add(p1.Equips_);
+		if (p1.Weapon_ != null)
 		{
 			if (Weapon_ == null)
 			{
 				Weapon_ = new ProWeaponInstanceInfo();
 			}
-			Weapon.MergeFrom(_1.Weapon);
+			Weapon.MergeFrom(p1.Weapon);
 		}
-		StargazingInfos_.Add(_1.StargazingInfos_);
-		if (_1.InnerPowerMain != 0)
+		StargazingInfos_.Add(p1.StargazingInfos_);
+		if (p1.InnerPowerMain != 0)
 		{
-			InnerPowerMain = _1.InnerPowerMain;
+			InnerPowerMain = p1.InnerPowerMain;
 		}
-		if (_1.InnerPowerSupport1 != 0)
+		if (p1.InnerPowerSupport1 != 0)
 		{
-			InnerPowerSupport1 = _1.InnerPowerSupport1;
+			InnerPowerSupport1 = p1.InnerPowerSupport1;
 		}
-		if (_1.InnerPowerSupport2 != 0)
+		if (p1.InnerPowerSupport2 != 0)
 		{
-			InnerPowerSupport2 = _1.InnerPowerSupport2;
+			InnerPowerSupport2 = p1.InnerPowerSupport2;
 		}
-		if (_1.CurrentSkinId != 0)
+		if (p1.CurrentSkinId != 0)
 		{
-			CurrentSkinId = _1.CurrentSkinId;
+			CurrentSkinId = p1.CurrentSkinId;
 		}
-		FetterInfos_.Add(_1.FetterInfos_);
-		if (_1.StarCrystalInfo_ != null)
+		FetterInfos_.Add(p1.FetterInfos_);
+		if (p1.StarCrystalInfo_ != null)
 		{
 			if (StarCrystalInfo_ == null)
 			{
 				StarCrystalInfo_ = new ProCharInstanceStarCrystalInfo();
 			}
-			StarCrystalInfo.MergeFrom(_1.StarCrystalInfo);
+			StarCrystalInfo.MergeFrom(p1.StarCrystalInfo);
 		}
-		DivineWeaponUnitInfos_.Add(_1.DivineWeaponUnitInfos_);
-		BigStarStepInfos_.Add(_1.BigStarStepInfos_);
-		if (_1.SelectBigStarStepId != 0)
+		DivineWeaponUnitInfos_.Add(p1.DivineWeaponUnitInfos_);
+		BigStarStepInfos_.Add(p1.BigStarStepInfos_);
+		if (p1.SelectBigStarStepId != 0)
 		{
-			SelectBigStarStepId = _1.SelectBigStarStepId;
+			SelectBigStarStepId = p1.SelectBigStarStepId;
 		}
-		if (_1.InnerForceInfo_ != null)
+		if (p1.InnerForceInfo_ != null)
 		{
 			if (InnerForceInfo_ == null)
 			{
 				InnerForceInfo_ = new ProCharacterInnerForceInstanceInfo();
 			}
-			InnerForceInfo.MergeFrom(_1.InnerForceInfo);
+			InnerForceInfo.MergeFrom(p1.InnerForceInfo);
 		}
-		if (_1.IsBasicInfo)
+		if (p1.IsBasicInfo)
 		{
-			IsBasicInfo = _1.IsBasicInfo;
+			IsBasicInfo = p1.IsBasicInfo;
 		}
-		if (_1.HpValue != 0)
+		if (p1.HpValue != 0)
 		{
-			HpValue = _1.HpValue;
+			HpValue = p1.HpValue;
 		}
-		if (_1.CurrentKillEffectId != 0)
+		if (p1.CurrentKillEffectId != 0)
 		{
-			CurrentKillEffectId = _1.CurrentKillEffectId;
+			CurrentKillEffectId = p1.CurrentKillEffectId;
 		}
-		if (_1.GodDemonInfo_ != null)
+		if (p1.GodDemonInfo_ != null)
 		{
 			if (GodDemonInfo_ == null)
 			{
 				GodDemonInfo_ = new ProCharInstanceGodDemonRefInfo();
 			}
-			GodDemonInfo.MergeFrom(_1.GodDemonInfo);
+			GodDemonInfo.MergeFrom(p1.GodDemonInfo);
 		}
-		if (_1.SourceFrom != 0)
+		if (p1.SourceFrom != 0)
 		{
-			SourceFrom = _1.SourceFrom;
+			SourceFrom = p1.SourceFrom;
 		}
-		if (_1.PVPBloodTitleId != 0)
+		if (p1.PVPBloodTitleId != 0)
 		{
-			PVPBloodTitleId = _1.PVPBloodTitleId;
+			PVPBloodTitleId = p1.PVPBloodTitleId;
 		}
-		ReInforceIds_.Add(_1.ReInforceIds_);
-		if (_1.CurrentSkillEffectId != 0)
+		ReInforceIds_.Add(p1.ReInforceIds_);
+		if (p1.CurrentSkillEffectId != 0)
 		{
-			CurrentSkillEffectId = _1.CurrentSkillEffectId;
+			CurrentSkillEffectId = p1.CurrentSkillEffectId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 16u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 24u:
-				Star = _1.ReadInt32();
+				Star = p1.ReadInt32();
 				break;
 			case 32u:
-				HpPercent = _1.ReadInt32();
+				HpPercent = p1.ReadInt32();
 				break;
 			case 42u:
-				BtName = _1.ReadString();
+				BtName = p1.ReadString();
 				break;
 			case 48u:
-				BattlePower = _1.ReadInt32();
+				BattlePower = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
-				SkillIds_.AddEntriesFrom(_1, _repeated_SkillIds_codec);
+				SkillIds_.AddEntriesFrom(p1, _repeated_SkillIds_codec);
 				break;
 			case 64u:
 			case 66u:
-				PassiveSkillIds_.AddEntriesFrom(_1, _repeated_PassiveSkillIds_codec);
+				PassiveSkillIds_.AddEntriesFrom(p1, _repeated_PassiveSkillIds_codec);
 				break;
 			case 74u:
-				Equips_.AddEntriesFrom(_1, _repeated_Equips_codec);
+				Equips_.AddEntriesFrom(p1, _repeated_Equips_codec);
 				break;
 			case 82u:
 				if (Weapon_ == null)
 				{
 					Weapon_ = new ProWeaponInstanceInfo();
 				}
-				_1.ReadMessage(Weapon_);
+				p1.ReadMessage(Weapon_);
 				break;
 			case 90u:
-				StargazingInfos_.AddEntriesFrom(_1, _repeated_StargazingInfos_codec);
+				StargazingInfos_.AddEntriesFrom(p1, _repeated_StargazingInfos_codec);
 				break;
 			case 96u:
-				InnerPowerMain = _1.ReadInt32();
+				InnerPowerMain = p1.ReadInt32();
 				break;
 			case 104u:
-				InnerPowerSupport1 = _1.ReadInt32();
+				InnerPowerSupport1 = p1.ReadInt32();
 				break;
 			case 112u:
-				InnerPowerSupport2 = _1.ReadInt32();
+				InnerPowerSupport2 = p1.ReadInt32();
 				break;
 			case 120u:
-				CurrentSkinId = _1.ReadInt32();
+				CurrentSkinId = p1.ReadInt32();
 				break;
 			case 130u:
-				FetterInfos_.AddEntriesFrom(_1, _repeated_FetterInfos_codec);
+				FetterInfos_.AddEntriesFrom(p1, _repeated_FetterInfos_codec);
 				break;
 			case 138u:
 				if (StarCrystalInfo_ == null)
 				{
 					StarCrystalInfo_ = new ProCharInstanceStarCrystalInfo();
 				}
-				_1.ReadMessage(StarCrystalInfo_);
+				p1.ReadMessage(StarCrystalInfo_);
 				break;
 			case 146u:
-				DivineWeaponUnitInfos_.AddEntriesFrom(_1, _repeated_DivineWeaponUnitInfos_codec);
+				DivineWeaponUnitInfos_.AddEntriesFrom(p1, _repeated_DivineWeaponUnitInfos_codec);
 				break;
 			case 154u:
-				BigStarStepInfos_.AddEntriesFrom(_1, _repeated_BigStarStepInfos_codec);
+				BigStarStepInfos_.AddEntriesFrom(p1, _repeated_BigStarStepInfos_codec);
 				break;
 			case 160u:
-				SelectBigStarStepId = _1.ReadInt32();
+				SelectBigStarStepId = p1.ReadInt32();
 				break;
 			case 170u:
 				if (InnerForceInfo_ == null)
 				{
 					InnerForceInfo_ = new ProCharacterInnerForceInstanceInfo();
 				}
-				_1.ReadMessage(InnerForceInfo_);
+				p1.ReadMessage(InnerForceInfo_);
 				break;
 			case 176u:
-				IsBasicInfo = _1.ReadBool();
+				IsBasicInfo = p1.ReadBool();
 				break;
 			case 184u:
-				HpValue = _1.ReadInt32();
+				HpValue = p1.ReadInt32();
 				break;
 			case 192u:
-				CurrentKillEffectId = _1.ReadInt32();
+				CurrentKillEffectId = p1.ReadInt32();
 				break;
 			case 202u:
 				if (GodDemonInfo_ == null)
 				{
 					GodDemonInfo_ = new ProCharInstanceGodDemonRefInfo();
 				}
-				_1.ReadMessage(GodDemonInfo_);
+				p1.ReadMessage(GodDemonInfo_);
 				break;
 			case 208u:
-				SourceFrom = _1.ReadInt32();
+				SourceFrom = p1.ReadInt32();
 				break;
 			case 216u:
-				PVPBloodTitleId = _1.ReadInt32();
+				PVPBloodTitleId = p1.ReadInt32();
 				break;
 			case 224u:
 			case 226u:
-				ReInforceIds_.AddEntriesFrom(_1, _repeated_ReInforceIds_codec);
+				ReInforceIds_.AddEntriesFrom(p1, _repeated_ReInforceIds_codec);
 				break;
 			case 232u:
-				CurrentSkillEffectId = _1.ReadInt32();
+				CurrentSkillEffectId = p1.ReadInt32();
 				break;
 			}
 		}

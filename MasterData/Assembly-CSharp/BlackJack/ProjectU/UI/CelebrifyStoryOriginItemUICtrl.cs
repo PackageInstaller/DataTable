@@ -42,35 +42,35 @@ public class CelebrifyStoryOriginItemUICtrl : UIControllerBase
 		m_selectBtn.onClick.AddListener(OnOriginBtnClick);
 	}
 
-	public void UpdateItem(int _1, bool _1)
+	public void UpdateItem(int p1, bool p2)
 	{
-		m_Id = _1;
-		ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryOriginInfo(_1);
+		m_Id = p1;
+		ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryOriginInfo(p1);
 		if (configDataCelebrifyStoryOriginInfo == null)
 		{
-			Debug.LogError("CelebrifyStoryOriginInfo not exist ID:", _1);
+			Debug.LogError("CelebrifyStoryOriginInfo not exist ID:", p1);
 			return;
 		}
 		m_titleText.SetTextSafely(configDataCelebrifyStoryOriginInfo.OriginName);
 		m_descText.SetTextSafely(configDataCelebrifyStoryOriginInfo.OriginDesc);
-		Rarity rarity = ((configDataCelebrifyStoryOriginInfo.Rarity > Rarity.Rarity_R) ? configDataCelebrifyStoryOriginInfo.Rarity : Rarity.Rarity_R);
-		m_rarityStateCtrl.SetToUIStateExtra(UIUtility.GetRarityStateName(rarity));
-		SetSelectState(_1);
+		Rarity p3 = ((configDataCelebrifyStoryOriginInfo.Rarity > Rarity.Rarity_R) ? configDataCelebrifyStoryOriginInfo.Rarity : Rarity.Rarity_R);
+		m_rarityStateCtrl.SetToUIStateExtra(UIUtility.GetRarityStateName(p3));
+		SetSelectState(p2);
 		SetLockState(m_lockState);
 	}
 
-	public void SetSelectState(bool _1)
+	public void SetSelectState(bool p1)
 	{
-		if (m_selectState != _1)
+		if (m_selectState != p1)
 		{
-			m_selectState = _1;
+			m_selectState = p1;
 			m_stateCtrl.SetToUIStateExtra(m_selectState ? "Select" : "Normal");
 		}
 	}
 
-	public void SetLockState(bool _1)
+	public void SetLockState(bool p1)
 	{
-		m_lockState = _1;
+		m_lockState = p1;
 		if (m_lockState)
 		{
 			m_stateCtrl.SetToUIStateExtra(m_selectState ? "Select" : "Normal");

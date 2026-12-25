@@ -50,37 +50,37 @@ public class SixXuanXuTalismanTipsUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SixXuanXuTalismanTipsUITask StartUITask(int _1, GameObject _1, SixXuanXuTalismanTipsShowSide _1, bool _1 = false, Action<bool> _1 = null)
+	public static SixXuanXuTalismanTipsUITask StartUITask(int p1, GameObject p2, SixXuanXuTalismanTipsShowSide p3, bool p4 = false, Action<bool> p5 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SixXuanXuTalismanTipsUITask).Name);
-		uIIntentCustom.SetParam("TalismanId", _1);
-		uIIntentCustom.SetParam("Anchor", _1);
-		uIIntentCustom.SetParam("ShowSide", (int)_1);
-		uIIntentCustom.SetParam("IsFromDeriveTalismanEntry", _1);
-		return UIManager.Instance.StartUITask(uIIntentCustom, _1: false, _1: false, null, _1) as SixXuanXuTalismanTipsUITask;
+		uIIntentCustom.SetParam("TalismanId", p1);
+		uIIntentCustom.SetParam("Anchor", p2);
+		uIIntentCustom.SetParam("ShowSide", (int)p3);
+		uIIntentCustom.SetParam("IsFromDeriveTalismanEntry", p4);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: false, p3: false, null, p5) as SixXuanXuTalismanTipsUITask;
 	}
 
-	public SixXuanXuTalismanTipsUITask(string _1)
-		: base(_1)
+	public SixXuanXuTalismanTipsUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnNewIntent(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -115,14 +115,14 @@ public class SixXuanXuTalismanTipsUITask : UITask
 			m_mainCtrl.UpdatePosition(m_anchor, m_showSide);
 			if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 			{
-				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			}
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_talismanId = uIIntentCustom.GetStructParam<int>("TalismanId");
 			m_anchor = uIIntentCustom.GetClassParam<GameObject>("Anchor");
@@ -131,14 +131,14 @@ public class SixXuanXuTalismanTipsUITask : UITask
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		if (m_mainCtrl == null)
 		{
 			Stop();
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

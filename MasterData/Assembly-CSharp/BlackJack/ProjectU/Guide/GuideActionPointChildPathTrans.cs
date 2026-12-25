@@ -23,7 +23,7 @@ public class GuideActionPointChildPathTrans : GuideAction
 		TryShowPointMask();
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		TryShowPointMask();
 	}
@@ -60,7 +60,7 @@ public class GuideActionPointChildPathTrans : GuideAction
 		if (!(rectTransform == null))
 		{
 			ShowCommonParamsFrom(3);
-			Singleton<EventManager>.Instance._0024VNb(EventID.GuideTouchMaskShowByRect, rectTransform);
+			Singleton<EventManager>.Instance._0024BOb(EventID.GuideTouchMaskShowByRect, rectTransform);
 			m_isPointMaskShowing = true;
 			float param3 = GetParam<float>(6);
 			if (param3 <= 0f)
@@ -68,20 +68,20 @@ public class GuideActionPointChildPathTrans : GuideAction
 				End();
 				return;
 			}
-			UIManager.Instance.GlobalUIInputEnable("GuideActionPointChildPathTrans", _1: false);
+			UIManager.Instance.GlobalUIInputEnable("GuideActionPointChildPathTrans", p2: false);
 			m_isInputLocked = true;
 			StartTimer(param3, End);
 		}
 	}
 
-	private int GetActiveChildRealIndex(Transform _1, int _1)
+	private int GetActiveChildRealIndex(Transform p1, int p2)
 	{
 		int num = 0;
-		for (int i = 0; i < _1.childCount; i++)
+		for (int i = 0; i < p1.childCount; i++)
 		{
-			if (_1.GetChild(i).gameObject.activeSelf)
+			if (p1.GetChild(i).gameObject.activeSelf)
 			{
-				if (num == _1)
+				if (num == p2)
 				{
 					return i;
 				}
@@ -91,13 +91,13 @@ public class GuideActionPointChildPathTrans : GuideAction
 		return -1;
 	}
 
-	private void ShowCommonParamsFrom(int _1)
+	private void ShowCommonParamsFrom(int p1)
 	{
-		int param = GetParam<int>(_1);
-		int param2 = GetParam<int>(_1 + 1);
-		int param3 = GetParam<int>(_1 + 2);
-		Singleton<EventManager>.Instance._0024VNb(EventID.GuideHintShowNextClick, param);
-		Singleton<EventManager>.Instance._0024WNb(EventID.GuideTipShowNextClick, param2, param3, 0);
+		int param = GetParam<int>(p1);
+		int param2 = GetParam<int>(p1 + 1);
+		int param3 = GetParam<int>(p1 + 2);
+		Singleton<EventManager>.Instance._0024BOb(EventID.GuideHintShowNextClick, param);
+		Singleton<EventManager>.Instance._0024COb(EventID.GuideTipShowNextClick, param2, param3, 0);
 	}
 
 	protected override void OnEnd()
@@ -116,7 +116,7 @@ public class GuideActionPointChildPathTrans : GuideAction
 	{
 		if (m_isPointMaskShowing)
 		{
-			Singleton<EventManager>.Instance._0024vNb(EventID.GuideTouchMaskHide);
+			Singleton<EventManager>.Instance._0024bOb(EventID.GuideTouchMaskHide);
 			m_isPointMaskShowing = false;
 		}
 		if (m_isInputLocked)

@@ -39,11 +39,11 @@ public class ArrestWarrantUITask : UnchartedDailyUITask
 
 	protected override SecretsCopyType secretsType => SecretsCopyType.SecretsCopyType_ArrestWarrant;
 
-	public static ArrestWarrantUITask StartTask(UIIntent _1, ItemGetApproachData _1 = null)
+	public static ArrestWarrantUITask StartTask(UIIntent p1, ItemGetApproachData p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ArrestWarrantUITask).Name);
-		UnchartedDailyUITask.SetApproachData(uIIntentReturnable, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is ArrestWarrantUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(ArrestWarrantUITask).Name);
+		UnchartedDailyUITask.SetApproachData(p3, p2);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true) is ArrestWarrantUITask result))
 		{
 			Debug.LogError("start ArrestWarrantUITask error! ");
 			return null;
@@ -51,8 +51,8 @@ public class ArrestWarrantUITask : UnchartedDailyUITask
 		return result;
 	}
 
-	public ArrestWarrantUITask(string _1)
-		: base(_1)
+	public ArrestWarrantUITask(string p1)
+		: base(p1)
 	{
 	}
 
@@ -90,9 +90,9 @@ public class ArrestWarrantUITask : UnchartedDailyUITask
 		m_mainCtrl.UpdateView(GetCurGroupInfo());
 	}
 
-	protected override void OnSweepBtnClicked(UnchartedDailyGroupItemInfo _1)
+	protected override void OnSweepBtnClicked(UnchartedDailyGroupItemInfo p1)
 	{
-		ArrestWarrantSweepUITask.StartTask(_1 as ArrestWarrantInfo);
+		ArrestWarrantSweepUITask.StartTask(p1 as ArrestWarrantInfo);
 	}
 
 	protected override UnchartedGroupInfo GetCurGroupInfo()

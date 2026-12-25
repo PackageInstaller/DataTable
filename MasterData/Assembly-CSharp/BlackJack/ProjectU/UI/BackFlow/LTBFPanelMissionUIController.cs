@@ -54,23 +54,23 @@ public class LTBFPanelMissionUIController : LTBFPanelBaseUIController
 	{
 		base.OnBindFiledsCompleted();
 		m_missionItemPool.Setup(m_missionItemProto, m_missionItemRoot);
-		m_missionItemProto.SetActiveSafely(_1: false);
+		m_missionItemProto.SetActiveSafely(p2: false);
 		m_missionDayTogglePool.Setup(m_missionDayToggleProto, m_missionDayToggleRoot);
-		m_missionDayToggleProto.SetActiveSafely(_1: false);
+		m_missionDayToggleProto.SetActiveSafely(p2: false);
 		m_missionScoreCtrl = GameObjectUtility.AddControllerToGameObject<LTBFMissionScoreUICtrl>(m_missionScoreRoot);
-		m_missionScoreCtrl.ActionOnMissionScoreItemClick = (int arg) =>
+		m_missionScoreCtrl.ActionOnMissionScoreItemClick = (int p1) =>
 		{
 			if (ActionOnMissionScoreClick != null)
 			{
-				ActionOnMissionScoreClick(BackFlowInfo, arg);
+				ActionOnMissionScoreClick(BackFlowInfo, p1);
 			}
 		};
 	}
 
-	public static void UpdateRedPoint(ConfigDataBackFlowActivity _1, bool _1 = false)
+	public static void UpdateRedPoint(ConfigDataBackFlowActivity p1, bool p2 = false)
 	{
 		Dictionary<int, bool> dictionary = new Dictionary<int, bool>();
-		foreach (ActivityParam operationalActivityParm in _1.OperationalActivityParms)
+		foreach (ActivityParam operationalActivityParm in p1.OperationalActivityParms)
 		{
 			if (!dictionary.TryGetValue(operationalActivityParm.P2, out var value))
 			{
@@ -84,30 +84,30 @@ public class LTBFPanelMissionUIController : LTBFPanelBaseUIController
 		int missionDay = OperateBackFlowUtil.GetMissionDay();
 		foreach (KeyValuePair<int, bool> item in dictionary)
 		{
-			int num = ((missionDay >= item.Key && item.Value) ? 1 : 0);
-			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, num, _1.ID, item.Key);
+			int p3 = ((missionDay >= item.Key && item.Value) ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, p3, p1.ID, item.Key);
 		}
-		Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 0, _1.ID, "ScorePointReward");
-		ConfigDataBackFlowMissionRewardInfo rewardInfo = OperateBackFlowUtil.GetRewardInfo(_1.BackFlowID);
+		Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 0, p1.ID, "ScorePointReward");
+		ConfigDataBackFlowMissionRewardInfo rewardInfo = OperateBackFlowUtil.GetRewardInfo(p1.BackFlowID);
 		if (rewardInfo == null)
 		{
-			Debug.LogError("rewardInfo is null: " + _1.BackFlowID);
+			Debug.LogError("rewardInfo is null: " + p1.BackFlowID);
 			return;
 		}
 		foreach (int backFlowPoint in rewardInfo.BackFlowPoints)
 		{
 			if (OperateBackFlowUtil.CanGetScoreReward(backFlowPoint))
 			{
-				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 1, _1.ID, "ScorePointReward");
+				Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 1, p1.ID, "ScorePointReward");
 				break;
 			}
 		}
 	}
 
-	public override void UpdatePanel(ConfigDataBackFlowActivity _1, bool _1)
+	public override void UpdatePanel(ConfigDataBackFlowActivity p1, bool p2)
 	{
-		base.UpdatePanel(_1, _1);
-		int[] array = (from result in _1.OperationalActivityParms.Select((ActivityParam activityParam) => activityParam.P2).Distinct()
+		base.UpdatePanel(p1, p2);
+		int[] array = (from result in p1.OperationalActivityParms.Select((ActivityParam activityParam) => activityParam.P2).Distinct()
 			orderby result
 			select result).ToArray();
 		if (m_showingDayToggles == null || m_showingDayToggles.Length != array.Count())
@@ -117,9 +117,9 @@ public class LTBFPanelMissionUIController : LTBFPanelBaseUIController
 			for (int num = 0; num < array.Length; num++)
 			{
 				LTBFMissionDayToggleCtrl lTBFMissionDayToggleCtrl = m_missionDayTogglePool.Allocate();
-				lTBFMissionDayToggleCtrl.InitInfo(_1, array[num]);
+				lTBFMissionDayToggleCtrl.InitInfo(p1, array[num]);
 				lTBFMissionDayToggleCtrl.ActionOnDayBtnClick = OnMissionDayChange;
-				lTBFMissionDayToggleCtrl.UpdateInfo(_1: false);
+				lTBFMissionDayToggleCtrl.UpdateInfo(p1: false);
 				m_showingDayToggles[num] = lTBFMissionDayToggleCtrl;
 			}
 			LTBFMissionDayToggleCtrl lTBFMissionDayToggleCtrl2 = m_showingDayToggles.LastOrDefault((LTBFMissionDayToggleCtrl lTBFMissionDayToggleCtrl3) => lTBFMissionDayToggleCtrl3.IsUnlock);
@@ -130,16 +130,16 @@ public class LTBFPanelMissionUIController : LTBFPanelBaseUIController
 		UpdateScoreProgress();
 	}
 
-	private void OnMissionDayChange(int _1)
+	private void OnMissionDayChange(int p1)
 	{
-		if (OperateBackFlowUtil.GetMissionDay() >= _1)
+		if (OperateBackFlowUtil.GetMissionDay() >= p1)
 		{
 			LTBFMissionDayToggleCtrl[] showingDayToggles = m_showingDayToggles;
 			foreach (LTBFMissionDayToggleCtrl obj in showingDayToggles)
 			{
-				obj.UpdateInfo(obj.Day == _1);
+				obj.UpdateInfo(obj.Day == p1);
 			}
-			m_selectedDay = _1;
+			m_selectedDay = p1;
 			UpdateMissions();
 		}
 	}
@@ -148,12 +148,12 @@ public class LTBFPanelMissionUIController : LTBFPanelBaseUIController
 	{
 		UpdateRedPoint(BackFlowInfo);
 		m_missionItemPool.Deactive();
-		List<int> list = (from activityParam in BackFlowInfo.OperationalActivityParms
+		List<int> p = (from activityParam in BackFlowInfo.OperationalActivityParms
 			where activityParam.P2 == m_selectedDay
 			select activityParam.P1).ToList();
-		list = OperateBackFlowUtil.SortMissions(list);
+		p = OperateBackFlowUtil.SortMissions(p);
 		int num = 0;
-		foreach (int item in list)
+		foreach (int item in p)
 		{
 			LTBFMissionItemCtrl lTBFMissionItemCtrl = m_missionItemPool.Allocate();
 			lTBFMissionItemCtrl.UpdateInfo(item);
@@ -170,7 +170,7 @@ public class LTBFPanelMissionUIController : LTBFPanelBaseUIController
 			}
 		}
 		m_currentProgress.SetTextSafely(num);
-		m_totalProgress.SetTextSafely(list.Count);
+		m_totalProgress.SetTextSafely(p.Count);
 	}
 
 	private void UpdateScoreProgress()

@@ -167,11 +167,11 @@ public sealed class ConfigDataSelfBuildSectCityInfo : IMessage<ConfigDataSelfBui
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
-	public void AddDefendFormationGrid(List<ConfActorPose> _1)
+	public void AddDefendFormationGrid(List<ConfActorPose> p1)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return;
 		}
@@ -179,29 +179,29 @@ public sealed class ConfigDataSelfBuildSectCityInfo : IMessage<ConfigDataSelfBui
 		{
 			m_defendFormationGrids = new HashSet<int>();
 		}
-		foreach (ConfActorPose item in _1)
+		foreach (ConfActorPose item in p1)
 		{
 			m_defendFormationGrids.Add(item.Convert2Int());
 		}
 	}
 
-	public bool HasDefendFormationGrid(int _1)
+	public bool HasDefendFormationGrid(int p1)
 	{
 		ConfigDataLoader.Instance.GetConfigDataSelfBuildSectCityInfo(ID);
 		if (m_defendFormationGrids == null)
 		{
 			return false;
 		}
-		return m_defendFormationGrids.Contains(_1);
+		return m_defendFormationGrids.Contains(p1);
 	}
 
-	public static void AddInitUnlockCity(int _1)
+	public static void AddInitUnlockCity(int p1)
 	{
 		if (m_initUnlockCityIds == null)
 		{
 			m_initUnlockCityIds = new HashSet<int>();
 		}
-		m_initUnlockCityIds.Add(_1);
+		m_initUnlockCityIds.Add(p1);
 	}
 
 	public static IEnumerable<int> GetInitUnlockCity()
@@ -229,18 +229,18 @@ public sealed class ConfigDataSelfBuildSectCityInfo : IMessage<ConfigDataSelfBui
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectCityInfo(ConfigDataSelfBuildSectCityInfo _1)
+	public ConfigDataSelfBuildSectCityInfo(ConfigDataSelfBuildSectCityInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		InitUnlock_ = _1.InitUnlock_;
-		Morale_ = _1.Morale_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		WinRewardId_ = _1.WinRewardId_;
-		FailRewardId_ = _1.FailRewardId_;
-		MaxLevel_ = _1.MaxLevel_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		InitUnlock_ = p1.InitUnlock_;
+		Morale_ = p1.Morale_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		WinRewardId_ = p1.WinRewardId_;
+		FailRewardId_ = p1.FailRewardId_;
+		MaxLevel_ = p1.MaxLevel_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -250,55 +250,55 @@ public sealed class ConfigDataSelfBuildSectCityInfo : IMessage<ConfigDataSelfBui
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectCityInfo);
+		return Equals(p1 as ConfigDataSelfBuildSectCityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectCityInfo _1)
+	public bool Equals(ConfigDataSelfBuildSectCityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (InitUnlock != _1.InitUnlock)
+		if (InitUnlock != p1.InitUnlock)
 		{
 			return false;
 		}
-		if (Morale != _1.Morale)
+		if (Morale != p1.Morale)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (WinRewardId != _1.WinRewardId)
+		if (WinRewardId != p1.WinRewardId)
 		{
 			return false;
 		}
-		if (FailRewardId != _1.FailRewardId)
+		if (FailRewardId != p1.FailRewardId)
 		{
 			return false;
 		}
-		if (MaxLevel != _1.MaxLevel)
+		if (MaxLevel != p1.MaxLevel)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -351,51 +351,51 @@ public sealed class ConfigDataSelfBuildSectCityInfo : IMessage<ConfigDataSelfBui
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (InitUnlock)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(InitUnlock);
+			p1.WriteRawTag(24);
+			p1.WriteBool(InitUnlock);
 		}
 		if (Morale != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Morale);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Morale);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (WinRewardId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(WinRewardId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(WinRewardId);
 		}
 		if (FailRewardId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(FailRewardId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(FailRewardId);
 		}
 		if (MaxLevel != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(MaxLevel);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(MaxLevel);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -443,80 +443,80 @@ public sealed class ConfigDataSelfBuildSectCityInfo : IMessage<ConfigDataSelfBui
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectCityInfo _1)
+	public void MergeFrom(ConfigDataSelfBuildSectCityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.InitUnlock)
+			if (p1.InitUnlock)
 			{
-				InitUnlock = _1.InitUnlock;
+				InitUnlock = p1.InitUnlock;
 			}
-			if (_1.Morale != 0)
+			if (p1.Morale != 0)
 			{
-				Morale = _1.Morale;
+				Morale = p1.Morale;
 			}
-			if (_1.BattleSceneId != 0)
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			if (_1.WinRewardId != 0)
+			if (p1.WinRewardId != 0)
 			{
-				WinRewardId = _1.WinRewardId;
+				WinRewardId = p1.WinRewardId;
 			}
-			if (_1.FailRewardId != 0)
+			if (p1.FailRewardId != 0)
 			{
-				FailRewardId = _1.FailRewardId;
+				FailRewardId = p1.FailRewardId;
 			}
-			if (_1.MaxLevel != 0)
+			if (p1.MaxLevel != 0)
 			{
-				MaxLevel = _1.MaxLevel;
+				MaxLevel = p1.MaxLevel;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				InitUnlock = _1.ReadBool();
+				InitUnlock = p1.ReadBool();
 				break;
 			case 32u:
-				Morale = _1.ReadInt32();
+				Morale = p1.ReadInt32();
 				break;
 			case 40u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 48u:
-				WinRewardId = _1.ReadInt32();
+				WinRewardId = p1.ReadInt32();
 				break;
 			case 56u:
-				FailRewardId = _1.ReadInt32();
+				FailRewardId = p1.ReadInt32();
 				break;
 			case 64u:
-				MaxLevel = _1.ReadInt32();
+				MaxLevel = p1.ReadInt32();
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

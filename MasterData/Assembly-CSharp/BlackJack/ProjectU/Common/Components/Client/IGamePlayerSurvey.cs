@@ -4,13 +4,13 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerSurvey : IGamePlayerSurveyBase
 {
-	void _0024ycD(int _1);
+	void _0024aDD(int p1);
 
-	void _0024YcD(Survey _1);
+	void _0024ADD(Survey p1);
 
-	void _0024zcD(Survey _1);
+	void _0024bDD(Survey p1);
 
-	void _0024ZcD(int _1, bool _1);
+	void _0024BDD(int p1, bool p2);
 
-	Survey _0024aCD();
+	Survey _0024cDD();
 }

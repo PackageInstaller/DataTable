@@ -78,13 +78,13 @@ public sealed class ProTeamMember : IMessage<ProTeamMember>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public ProTeamMember(ProTeamMember _1)
+	public ProTeamMember(ProTeamMember p1)
 		: this()
 	{
-		Summary_ = ((_1.Summary_ != null) ? _1.Summary_.Clone() : null);
-		Position_ = _1.Position_;
-		IsReady_ = _1.IsReady_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Summary_ = ((p1.Summary_ != null) ? p1.Summary_.Clone() : null);
+		Position_ = p1.Position_;
+		IsReady_ = p1.IsReady_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProTeamMember : IMessage<ProTeamMember>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTeamMember);
+		return Equals(p1 as ProTeamMember);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTeamMember _1)
+	public bool Equals(ProTeamMember p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(Summary, _1.Summary))
+		if (!object.Equals(Summary, p1.Summary))
 		{
 			return false;
 		}
-		if (Position != _1.Position)
+		if (Position != p1.Position)
 		{
 			return false;
 		}
-		if (IsReady != _1.IsReady)
+		if (IsReady != p1.IsReady)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProTeamMember : IMessage<ProTeamMember>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Summary_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(Summary);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(Summary);
 		}
 		if (Position != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Position);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Position);
 		}
 		if (IsReady)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsReady);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsReady);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class ProTeamMember : IMessage<ProTeamMember>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTeamMember _1)
+	public void MergeFrom(ProTeamMember p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Summary_ != null)
+		if (p1.Summary_ != null)
 		{
 			if (Summary_ == null)
 			{
 				Summary_ = new ProTeamSummary();
 			}
-			Summary.MergeFrom(_1.Summary);
+			Summary.MergeFrom(p1.Summary);
 		}
-		if (_1.Position != 0)
+		if (p1.Position != 0)
 		{
-			Position = _1.Position;
+			Position = p1.Position;
 		}
-		if (_1.IsReady)
+		if (p1.IsReady)
 		{
-			IsReady = _1.IsReady;
+			IsReady = p1.IsReady;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (Summary_ == null)
 				{
 					Summary_ = new ProTeamSummary();
 				}
-				_1.ReadMessage(Summary_);
+				p1.ReadMessage(Summary_);
 				break;
 			case 24u:
-				Position = _1.ReadInt32();
+				Position = p1.ReadInt32();
 				break;
 			case 32u:
-				IsReady = _1.ReadBool();
+				IsReady = p1.ReadBool();
 				break;
 			}
 		}

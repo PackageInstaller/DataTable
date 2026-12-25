@@ -29,8 +29,8 @@ public abstract class GamePlayerCompRaffleBase : GamePlayerCompBase, IGamePlayer
 
 	public event Action<int, int> EventOnDrawPinBallMachineCompleted;
 
-	protected GamePlayerCompRaffleBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompRaffleBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -45,41 +45,41 @@ public abstract class GamePlayerCompRaffleBase : GamePlayerCompBase, IGamePlayer
 		{
 			return false;
 		}
-		IRaffleDataContainerBase raffleDataContainerBase = _0024fQB()._0024AQd();
+		IRaffleDataContainerBase raffleDataContainerBase = _0024NrB()._0024CRd();
 		ReadOnlyRaffle = raffleDataContainerBase.GetReadOnlyRaffle();
 		RaffleObj = raffleDataContainerBase.GetRaffle();
-		m_random = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx")._0024WID();
-		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
-		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compMailBase = _0024fQB()._0024ypD<IGamePlayerCompMailBase>("Mail");
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_random = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx")._0024YJD();
+		m_compBagBase = _0024NrB()._0024aQD<IGamePlayerCompBagBase>("Bag");
+		m_compOperationalActivityBase = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compMailBase = _0024NrB()._0024aQD<IGamePlayerCompMailBase>("Mail");
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compEventPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
 		m_compOperationalActivityBase.EventOnAddNewOperationActivity += OnAddNewPinBallMachineActivity;
 		m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity += OnRemovePinBallMachineActivity;
 		return true;
 	}
 
-	private void OnAddNewPinBallMachineActivity(ILBOperationalActivityBase _1)
+	private void OnAddNewPinBallMachineActivity(ILBOperationalActivityBase p1)
 	{
-		if (_1._0024qIe() != OperationalActivityType.OperationalActivityType_PinBallMachine)
+		if (p1._0024fke() != OperationalActivityType.OperationalActivityType_PinBallMachine)
 		{
 			return;
 		}
 		List<int> machineIds = new List<int>();
-		_1._0024QIe().OperationalActivityParms.ForEach((ActivityParam activityParam) =>
+		p1._0024Fke().OperationalActivityParms.ForEach((ActivityParam activityParam) =>
 		{
 			machineIds.Add(activityParam.P1);
 		});
 		foreach (int item in machineIds)
 		{
-			RaffleObj.AddPinBallSlotMachine(item, _1._0024pIe());
+			RaffleObj.AddPinBallSlotMachine(item, p1._0024eke());
 		}
 	}
 
-	private void OnRemovePinBallMachineActivity(ILBOperationalActivityBase _1)
+	private void OnRemovePinBallMachineActivity(ILBOperationalActivityBase p1)
 	{
 		List<int> list = new List<int>();
-		IEnumerable<IReadOnlyPinBallSlotMachine> readOnlyPinBallSlotMachineByActivityId = ReadOnlyRaffle.GetReadOnlyPinBallSlotMachineByActivityId(_1._0024pIe());
+		IEnumerable<IReadOnlyPinBallSlotMachine> readOnlyPinBallSlotMachineByActivityId = ReadOnlyRaffle.GetReadOnlyPinBallSlotMachineByActivityId(p1._0024eke());
 		if (readOnlyPinBallSlotMachineByActivityId == null)
 		{
 			return;
@@ -92,17 +92,17 @@ public abstract class GamePlayerCompRaffleBase : GamePlayerCompBase, IGamePlayer
 		AutomaticItemRecovery(list);
 	}
 
-	protected void FireEventOnDrawPinBallMachineCompleted(int _1, int _1)
+	protected void FireEventOnDrawPinBallMachineCompleted(int p1, int p2)
 	{
 		if (EventOnDrawPinBallMachineCompleted != null)
 		{
-			EventOnDrawPinBallMachineCompleted(_1, _1);
+			EventOnDrawPinBallMachineCompleted(p1, p2);
 		}
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.DrawPinBallMachine, _1);
-		m_compEventPipeBase._0024QsD(gameEventDefault);
+		GameEventDefault p3 = new GameEventDefault(GameEventIdDefine.DrawPinBallMachine, p2);
+		m_compEventPipeBase._0024StD(p3);
 	}
 
-	protected virtual void AutomaticItemRecovery(IEnumerable<int> _1)
+	protected virtual void AutomaticItemRecovery(IEnumerable<int> p1)
 	{
 	}
 
@@ -116,72 +116,72 @@ public abstract class GamePlayerCompRaffleBase : GamePlayerCompBase, IGamePlayer
 		return RaffleObj;
 	}
 
-	public IReadOnlyPinBallSlotMachine GetReadOnlyPinBallSlotMachineById(int _1)
+	public IReadOnlyPinBallSlotMachine GetReadOnlyPinBallSlotMachineById(int p1)
 	{
-		return ReadOnlyRaffle.GetReadOnlyPinBallSlotMachineById(_1);
+		return ReadOnlyRaffle.GetReadOnlyPinBallSlotMachineById(p1);
 	}
 
-	public bool CanDrawFromPinBallSlotMachine(int _1, int _1, int _1, out int _1)
+	public bool CanDrawFromPinBallSlotMachine(int p1, int p2, int p3, out int p4)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataPinballSlotMachineInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataPinballSlotMachineInfo(p1) == null)
 		{
-			_1 = 11300;
+			p4 = 11300;
 			return false;
 		}
-		if (!ReadOnlyRaffle.IsPinBallMachineExist(_1))
+		if (!ReadOnlyRaffle.IsPinBallMachineExist(p1))
 		{
-			_1 = 11301;
+			p4 = 11301;
 			return false;
 		}
-		IReadOnlyPinBallSlotMachine readOnlyPinBallSlotMachineById = ReadOnlyRaffle.GetReadOnlyPinBallSlotMachineById(_1);
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(readOnlyPinBallSlotMachineById.GetAffiliatedActivityId());
+		IReadOnlyPinBallSlotMachine readOnlyPinBallSlotMachineById = ReadOnlyRaffle.GetReadOnlyPinBallSlotMachineById(p1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024XZD(readOnlyPinBallSlotMachineById.GetAffiliatedActivityId());
 		if (iLBOperationalActivityBase == null)
 		{
-			_1 = 6906;
+			p4 = 6906;
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		if (!iLBOperationalActivityBase._0024VIe(dateTime))
+		DateTime p5 = m_compBasicCtxBase._0024PUd();
+		if (!iLBOperationalActivityBase._0024Kke(p5))
 		{
-			_1 = 6915;
+			p4 = 6915;
 			return false;
 		}
-		if (iLBOperationalActivityBase._0024xIe())
+		if (iLBOperationalActivityBase._0024mke())
 		{
-			_1 = 6928;
+			p4 = 6928;
 			return false;
 		}
-		if (!readOnlyPinBallSlotMachineById.IsPrizePoolUnlocked(_1))
+		if (!readOnlyPinBallSlotMachineById.IsPrizePoolUnlocked(p3))
 		{
-			_1 = 11306;
+			p4 = 11306;
 			return false;
 		}
-		if (!readOnlyPinBallSlotMachineById.IsPrizePoolOpen(dateTime, iLBOperationalActivityBase._0024RIe(), _1))
+		if (!readOnlyPinBallSlotMachineById.IsPrizePoolOpen(p5, iLBOperationalActivityBase._0024Gke(), p3))
 		{
-			_1 = 11302;
+			p4 = 11302;
 			return false;
 		}
-		int signalRaffleMaxCout = ConfigDataLoader.Instance.GetConfigDataPinballSlotMachineInfo(_1).SignalRaffleMaxCout;
-		if (_1 <= 0 || _1 % signalRaffleMaxCout != 0)
+		int signalRaffleMaxCout = ConfigDataLoader.Instance.GetConfigDataPinballSlotMachineInfo(p1).SignalRaffleMaxCout;
+		if (p2 <= 0 || p2 % signalRaffleMaxCout != 0)
 		{
-			_1 = 11304;
+			p4 = 11304;
 			return false;
 		}
-		if (!readOnlyPinBallSlotMachineById.CanDrawPinBallWithCountInPrizePool(_1, _1))
+		if (!readOnlyPinBallSlotMachineById.CanDrawPinBallWithCountInPrizePool(p2, p3))
 		{
-			_1 = 11305;
+			p4 = 11305;
 			return false;
 		}
-		if (!m_compBagBase._0024ShD(readOnlyPinBallSlotMachineById.GetDrawWithCountNeedMaterials(_1)))
+		if (!m_compBagBase._0024UiD(readOnlyPinBallSlotMachineById.GetDrawWithCountNeedMaterials(p2)))
 		{
-			_1 = 3002;
+			p4 = 3002;
 			return false;
 		}
-		if (m_compBagBase._0024shD(out _1))
+		if (m_compBagBase._0024uiD(out p4))
 		{
 			return false;
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 }

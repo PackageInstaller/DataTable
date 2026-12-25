@@ -5,5 +5,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerCompOldRegion : IGamePlayerCompOldRegionBase, IGamePlayerComp, IGamePlayerOldRegionBase, IGamePlayerOldRegion
 {
-	void _0024Pyd(int _1, bool _1, List<int> _1);
+	void _0024Rzd(int p1, bool p2, List<int> p3);
 }

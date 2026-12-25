@@ -179,18 +179,18 @@ public class JiuRuProUIController : UIControllerBase
 		}
 		GameObjectUtility.AddControllerToGameObject<JiuRuProAffixChooseItemUIController>(m_affixItemObj);
 		m_chooseAffixPool.Setup(m_affixItemObj, m_affixItemRoot);
-		m_affixItemObj.SetActiveSafely(_1: false);
+		m_affixItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<JiuRuProAffixTagItemUIController>(m_enemyAffixItemObj);
 		m_enemyAffixPool.Setup(m_enemyAffixItemObj, m_enemyAffixItemRoot);
-		m_enemyAffixItemObj.SetActiveSafely(_1: false);
-		m_affixUnlockText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuProAffixCountUnlockTip));
+		m_enemyAffixItemObj.SetActiveSafely(p2: false);
+		m_affixUnlockText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_JiuRuProAffixCountUnlockTip));
 	}
 
-	public void InitPanel(bool _1)
+	public void InitPanel(bool p1)
 	{
-		GameObject gameObject = (_1 ? m_layerObjChallenge : m_layerObj);
-		RectTransform rectTransform = (_1 ? m_bgImageChallenge : m_bgImage);
-		gameObject.SetActiveSafely(_1: false);
+		GameObject gameObject = (p1 ? m_layerObjChallenge : m_layerObj);
+		RectTransform rectTransform = (p1 ? m_bgImageChallenge : m_bgImage);
+		gameObject.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(gameObject);
 		GameObjectUtility.AddControllerToGameObject<JiuRuProLayerController>(gameObject);
 		m_easyObjectPool.GetPoolInfoByName("JiuRuTowerLayerItem").prefab = gameObject;
@@ -203,103 +203,103 @@ public class JiuRuProUIController : UIControllerBase
 		m_bgLength = rectTransform.rect.height - m_scrollRect.viewport.GetComponent<RectTransform>().rect.height;
 		rectTransform.anchorMax = Vector2.one;
 		rectTransform.anchorMin = Vector2.zero;
-		m_layerObjChallenge.SetActiveSafely(_1: false);
-		m_layerObj.SetActiveSafely(_1: false);
-		m_bgImageChallenge.SetActiveSafely(_1: false);
-		m_bgImage.SetActiveSafely(_1: false);
-		rectTransform.SetActiveSafely(_1: true);
+		m_layerObjChallenge.SetActiveSafely(p2: false);
+		m_layerObj.SetActiveSafely(p2: false);
+		m_bgImageChallenge.SetActiveSafely(p2: false);
+		m_bgImage.SetActiveSafely(p2: false);
+		rectTransform.SetActiveSafely(p2: true);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("JiuRuTowerLayerItem" != _1))
+		if (!("JiuRuTowerLayerItem" != p1))
 		{
-			JiuRuProLayerController component = _1.GetComponent<JiuRuProLayerController>();
+			JiuRuProLayerController component = p2.GetComponent<JiuRuProLayerController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnItemFill);
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(JiuRuProEntryInfo _1, int _1, int _1, bool _1, int _1)
+	public void UpdatePanel(JiuRuProEntryInfo p1, int p2, int p3, bool p4, int p5)
 	{
 		m_selectLevel = 0;
-		m_entryInfo = _1;
-		m_curLevel = _1;
-		m_isLockCurLevel = _1;
-		m_levelCount = _1;
-		ConfigDataJiuRuProLevelInfo levelInfo = m_entryInfo.Config.GetLevelInfo(_1);
-		ConfigDataJiuRuProLevelInfo levelInfo2 = m_entryInfo.Config.GetLevelInfo(_1);
+		m_entryInfo = p1;
+		m_curLevel = p2;
+		m_isLockCurLevel = p4;
+		m_levelCount = p3;
+		ConfigDataJiuRuProLevelInfo levelInfo = m_entryInfo.Config.GetLevelInfo(p2);
+		ConfigDataJiuRuProLevelInfo levelInfo2 = m_entryInfo.Config.GetLevelInfo(p5);
 		int num;
-		if (_1)
+		if (p4)
 		{
-			num = ((levelInfo2 != null) ? (_1 - 1) : (_1 - 1));
+			num = ((levelInfo2 != null) ? (p5 - 1) : (p2 - 1));
 		}
 		else
 		{
-			num = _1 - 1;
+			num = p2 - 1;
 		}
 		m_scrollRect.ClearCells();
 		Vector2 anchoredPosition = m_scrollRect.content.anchoredPosition;
 		anchoredPosition.y = 0.01f;
 		m_scrollRect.content.anchoredPosition = anchoredPosition;
-		m_scrollRect.totalCount = _1;
+		m_scrollRect.totalCount = p3;
 		m_scrollRect.RefillCells(num);
 		StopAllCoroutines();
 		StartCoroutine(InitLayerPos(num + 1));
 		UpdateEquipSeparator();
-		m_rankButton.SetActiveSafely(levelInfo.GroupId == _1.Config.InfinityGroupId);
+		m_rankButton.SetActiveSafely(levelInfo.GroupId == p1.Config.InfinityGroupId);
 	}
 
-	private IEnumerator InitLayerPos(int _1)
+	private IEnumerator InitLayerPos(int p1)
 	{
 		yield return null;
-		ShowLayerMoveAni(_1, _1: true);
+		ShowLayerMoveAni(p1, p2: true);
 	}
 
-	public void UpdateLevelInfo(JiuRuProEntryInfo _1, int _1, ConfigDataJiuRuProLevelInfo _1, int _1, List<int> _1)
+	public void UpdateLevelInfo(JiuRuProEntryInfo p1, int p2, ConfigDataJiuRuProLevelInfo p3, int p4, List<int> p5)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
 			return;
 		}
-		m_selectLevel = _1;
-		m_levelName.SetTextSafely(_1.Config.Name);
-		m_challengeText.SetTextSafely(GetActorSignLimitTip(_1));
-		m_difficultyText.SetTextSafely(_1.BattleHeighLevel);
-		m_roundText.SetTextSafely(_1.BattleHeighLevelRound);
+		m_selectLevel = p2;
+		m_levelName.SetTextSafely(p1.Config.Name);
+		m_challengeText.SetTextSafely(GetActorSignLimitTip(p1));
+		m_difficultyText.SetTextSafely(p1.BattleHeighLevel);
+		m_roundText.SetTextSafely(p1.BattleHeighLevelRound);
 		m_chooseAffixPool.Deactive();
-		ConfigDataJiuRuProAffixGroupInfo configDataJiuRuProAffixGroupInfo = ConfigDataLoader.Instance.GetConfigDataJiuRuProAffixGroupInfo(_1.Config.AffixGroupId);
+		ConfigDataJiuRuProAffixGroupInfo configDataJiuRuProAffixGroupInfo = ConfigDataLoader.Instance.GetConfigDataJiuRuProAffixGroupInfo(p1.Config.AffixGroupId);
 		if (configDataJiuRuProAffixGroupInfo != null)
 		{
 			int num = 0;
 			foreach (int affixId in configDataJiuRuProAffixGroupInfo.AffixIds)
 			{
-				bool _2 = false;
-				JiuRuProAffixChooseItemUIController jiuRuProAffixChooseItemUIController = m_chooseAffixPool.Allocate(out _2);
-				if (_2)
+				bool p6 = false;
+				JiuRuProAffixChooseItemUIController jiuRuProAffixChooseItemUIController = m_chooseAffixPool.Allocate(out p6);
+				if (p6)
 				{
 					jiuRuProAffixChooseItemUIController.Init();
 					jiuRuProAffixChooseItemUIController.EventOnButtonClick += OnChooseAffixItemClick;
 				}
-				jiuRuProAffixChooseItemUIController.UpdateItem(affixId, num++, affixId == _1, _1.Contains(affixId));
+				jiuRuProAffixChooseItemUIController.UpdateItem(affixId, num++, affixId == p4, p5.Contains(affixId));
 			}
 		}
-		ConfigDataJiuRuProAffixInfo configDataJiuRuProAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuRuProAffixInfo(_1);
+		ConfigDataJiuRuProAffixInfo configDataJiuRuProAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuRuProAffixInfo(p4);
 		if (configDataJiuRuProAffixInfo != null)
 		{
 			m_affixNameText.SetTextSafely(configDataJiuRuProAffixInfo.Name);
 			m_affixDescText.SetTextSafely(configDataJiuRuProAffixInfo.Desc);
-			m_affixActiveButtonStateCtrl.SetToUIStateExtra((!_1.Contains(_1)) ? "Normal" : "Cancel");
-			m_affixActiveStateCtrl.SetToUIStateExtra((!_1.Contains(_1)) ? "Normal" : "Select");
+			m_affixActiveButtonStateCtrl.SetToUIStateExtra((!p5.Contains(p4)) ? "Normal" : "Cancel");
+			m_affixActiveStateCtrl.SetToUIStateExtra((!p5.Contains(p4)) ? "Normal" : "Select");
 		}
-		m_affixChooseCountText.SetTextSafely(_1.Count.ToString());
-		m_affixTotalCountText.SetTextSafely(_1.AffixNum);
-		ConfigDataJiuRuProAffixGroupInfo configDataJiuRuProAffixGroupInfo2 = ConfigDataLoader.Instance.GetConfigDataJiuRuProAffixGroupInfo(_1.LevelRuleId);
+		m_affixChooseCountText.SetTextSafely(p5.Count.ToString());
+		m_affixTotalCountText.SetTextSafely(p3.AffixNum);
+		ConfigDataJiuRuProAffixGroupInfo configDataJiuRuProAffixGroupInfo2 = ConfigDataLoader.Instance.GetConfigDataJiuRuProAffixGroupInfo(p3.LevelRuleId);
 		m_enemyAffixPool.Deactive();
 		if (configDataJiuRuProAffixGroupInfo2 != null)
 		{
@@ -307,9 +307,9 @@ public class JiuRuProUIController : UIControllerBase
 			{
 				if (ConfigDataLoader.Instance.GetConfigDataJiuRuProAffixInfo(affixId2) != null)
 				{
-					bool _3 = false;
-					JiuRuProAffixTagItemUIController jiuRuProAffixTagItemUIController = m_enemyAffixPool.Allocate(out _3);
-					if (_3)
+					bool p7 = false;
+					JiuRuProAffixTagItemUIController jiuRuProAffixTagItemUIController = m_enemyAffixPool.Allocate(out p7);
+					if (p7)
 					{
 						jiuRuProAffixTagItemUIController.Init();
 					}
@@ -317,7 +317,7 @@ public class JiuRuProUIController : UIControllerBase
 				}
 			}
 		}
-		m_difficultyDescText.SetTextSafely(GetLevelDifficultyDesc(_1, _1));
+		m_difficultyDescText.SetTextSafely(GetLevelDifficultyDesc(p1, p2));
 		m_selectLevelCoolCounter = 0.1f;
 		foreach (GameObject item in new List<GameObject>(m_scrollContent.gameObject.GetChildren()))
 		{
@@ -327,7 +327,7 @@ public class JiuRuProUIController : UIControllerBase
 				component.SetSelect(m_selectLevel);
 			}
 		}
-		m_fightButtonStateCtrl.SetToUIStateExtra((_1.GroupId == m_entryInfo.Config.InfinityGroupId) ? "Challenge" : "Daliy");
+		m_fightButtonStateCtrl.SetToUIStateExtra((p3.GroupId == m_entryInfo.Config.InfinityGroupId) ? "Challenge" : "Daliy");
 	}
 
 	public void ShowCurLayerUnlock()
@@ -342,11 +342,11 @@ public class JiuRuProUIController : UIControllerBase
 			}
 			if (flag)
 			{
-				Action action = () =>
+				Action p = () =>
 				{
 					OnLayerUnlockAniEnd();
 				};
-				jiuRuProLayerController.ShowUnlockAni(action);
+				jiuRuProLayerController.ShowUnlockAni(p);
 				flag = false;
 			}
 			else
@@ -366,14 +366,14 @@ public class JiuRuProUIController : UIControllerBase
 		return m_frontBgObj;
 	}
 
-	private string GetActorSignLimitTip(JiuRuProEntryInfo _1)
+	private string GetActorSignLimitTip(JiuRuProEntryInfo p1)
 	{
-		return _1.Config.ChallengeDesc;
+		return p1.Config.ChallengeDesc;
 	}
 
-	private string GetLevelDifficultyDesc(JiuRuProEntryInfo _1, int _1)
+	private string GetLevelDifficultyDesc(JiuRuProEntryInfo p1, int p2)
 	{
-		return string.Format(_1.Config.LevelDifficultyDesc, _1 * _1.Config.LevelDifficultyDescParam);
+		return string.Format(p1.Config.LevelDifficultyDesc, p2 * p1.Config.LevelDifficultyDescParam);
 	}
 
 	private void UpdateEquipSeparator()
@@ -382,9 +382,9 @@ public class JiuRuProUIController : UIControllerBase
 		m_chuanGongObj.SetActiveSafely(configDataEquipSeparatorTypeInfo != null && configDataEquipSeparatorTypeInfo.CharKongFu > 0);
 	}
 
-	private void OnItemFill(UIControllerBase _1)
+	private void OnItemFill(UIControllerBase p1)
 	{
-		JiuRuProLayerController jiuRuProLayerController = _1 as JiuRuProLayerController;
+		JiuRuProLayerController jiuRuProLayerController = p1 as JiuRuProLayerController;
 		if (!(jiuRuProLayerController == null))
 		{
 			int index = jiuRuProLayerController.GetIndex();
@@ -434,7 +434,7 @@ public class JiuRuProUIController : UIControllerBase
 		}
 	}
 
-	private void OnScrollViewChanged(Vector2 _1)
+	private void OnScrollViewChanged(Vector2 p1)
 	{
 		List<GameObject> list = new List<GameObject>(m_scrollContent.gameObject.GetChildren());
 		if (list.Any())
@@ -457,11 +457,11 @@ public class JiuRuProUIController : UIControllerBase
 		}
 	}
 
-	private void OnChooseAffixItemClick(int _1, int _1)
+	private void OnChooseAffixItemClick(int p1, int p2)
 	{
 		if (EventOnChooseAffixItemClick != null)
 		{
-			EventOnChooseAffixItemClick(_1, _1);
+			EventOnChooseAffixItemClick(p1, p2);
 		}
 	}
 
@@ -480,7 +480,7 @@ public class JiuRuProUIController : UIControllerBase
 		}
 	}
 
-	public void ShowLayerMoveAni(int _1, bool _1 = false)
+	public void ShowLayerMoveAni(int p1, bool p2 = false)
 	{
 		if (m_layerParamComp == null)
 		{
@@ -492,12 +492,12 @@ public class JiuRuProUIController : UIControllerBase
 			return;
 		}
 		JiuRuProLayerController component = source.Last().GetComponent<JiuRuProLayerController>();
-		float num = Mathf.Max(0f, (float)_1 * m_itemHeight + GetContentButtomLength() - m_scrollRect.viewport.rect.height / 2f - 0.5f * m_itemHeight);
+		float num = Mathf.Max(0f, (float)p1 * m_itemHeight + GetContentButtomLength() - m_scrollRect.viewport.rect.height / 2f - 0.5f * m_itemHeight);
 		m_layerTotalProcess = num - Mathf.Abs(m_scrollContent.anchoredPosition.y) - (float)(component.Level - 1) * m_itemHeight;
 		if (!(Mathf.Abs(m_layerTotalProcess) < 1f))
 		{
 			m_scrollRect.StopMovement();
-			if (!_1)
+			if (!p2)
 			{
 				m_lastProcess = 0f;
 				m_curProcess = 0f;

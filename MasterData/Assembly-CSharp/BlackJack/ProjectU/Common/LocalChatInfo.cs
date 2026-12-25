@@ -21,63 +21,63 @@ public class LocalChatInfo
 
 	public int m_duration;
 
-	public static LocalChatInfo _0024jGb(ChatInfo _1)
+	public static LocalChatInfo _0024phb(ChatInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
 		LocalChatInfo localChatInfo = new LocalChatInfo
 		{
-			m_srcType = _1.m_srcType,
-			m_contentType = _1.m_contentType,
-			m_playerInfo = LocalUserSummary._0024iGb(_1.m_playerInfo),
-			m_sendTime = _1.m_sendTime,
-			m_isRead = _1.m_isRead
+			m_srcType = p1.m_srcType,
+			m_contentType = p1.m_contentType,
+			m_playerInfo = LocalUserSummary._0024ohb(p1.m_playerInfo),
+			m_sendTime = p1.m_sendTime,
+			m_isRead = p1.m_isRead
 		};
-		if (_1.m_contentType == ChatContentType.Text)
+		if (p1.m_contentType == ChatContentType.Text)
 		{
-			localChatInfo.m_text = ((ChatContentText)_1).m_text;
+			localChatInfo.m_text = ((ChatContentText)p1).m_text;
 		}
-		else if (_1.m_contentType == ChatContentType.VoiceFile)
+		else if (p1.m_contentType == ChatContentType.VoiceFile)
 		{
-			localChatInfo.m_text = ((ChatContentVoiceFile)_1).m_text;
-			localChatInfo.m_fileUrl = ((ChatContentVoiceFile)_1).m_fileUrl;
-			localChatInfo.m_duration = ((ChatContentVoiceFile)_1).m_duration;
+			localChatInfo.m_text = ((ChatContentVoiceFile)p1).m_text;
+			localChatInfo.m_fileUrl = ((ChatContentVoiceFile)p1).m_fileUrl;
+			localChatInfo.m_duration = ((ChatContentVoiceFile)p1).m_duration;
 		}
 		return localChatInfo;
 	}
 
-	public static ChatInfo _0024JGb(LocalChatInfo _1)
+	public static ChatInfo _0024Phb(LocalChatInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		if (_1.m_contentType == ChatContentType.Text)
+		if (p1.m_contentType == ChatContentType.Text)
 		{
 			return new ChatContentText
 			{
-				m_srcType = _1.m_srcType,
-				m_contentType = _1.m_contentType,
-				m_playerInfo = LocalUserSummary._0024IGb(_1.m_playerInfo),
-				m_sendTime = _1.m_sendTime,
-				m_isRead = _1.m_isRead,
-				m_text = (string.IsNullOrEmpty(_1.m_text) ? "" : _1.m_text)
+				m_srcType = p1.m_srcType,
+				m_contentType = p1.m_contentType,
+				m_playerInfo = LocalUserSummary._0024Ohb(p1.m_playerInfo),
+				m_sendTime = p1.m_sendTime,
+				m_isRead = p1.m_isRead,
+				m_text = (string.IsNullOrEmpty(p1.m_text) ? "" : p1.m_text)
 			};
 		}
-		if (_1.m_contentType == ChatContentType.VoiceFile)
+		if (p1.m_contentType == ChatContentType.VoiceFile)
 		{
 			return new ChatContentVoiceFile
 			{
-				m_srcType = _1.m_srcType,
-				m_contentType = _1.m_contentType,
-				m_playerInfo = LocalUserSummary._0024IGb(_1.m_playerInfo),
-				m_sendTime = _1.m_sendTime,
-				m_isRead = _1.m_isRead,
-				m_text = (string.IsNullOrEmpty(_1.m_text) ? "" : _1.m_text),
-				m_fileUrl = _1.m_fileUrl,
-				m_duration = _1.m_duration
+				m_srcType = p1.m_srcType,
+				m_contentType = p1.m_contentType,
+				m_playerInfo = LocalUserSummary._0024Ohb(p1.m_playerInfo),
+				m_sendTime = p1.m_sendTime,
+				m_isRead = p1.m_isRead,
+				m_text = (string.IsNullOrEmpty(p1.m_text) ? "" : p1.m_text),
+				m_fileUrl = p1.m_fileUrl,
+				m_duration = p1.m_duration
 			};
 		}
 		return null;

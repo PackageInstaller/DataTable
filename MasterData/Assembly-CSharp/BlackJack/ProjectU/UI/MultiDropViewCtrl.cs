@@ -16,15 +16,15 @@ public class MultiDropViewCtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public MultiDropViewCtrl SetActive(bool _1)
+	public MultiDropViewCtrl SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 		return this;
 	}
 
-	public MultiDropViewCtrl SetNumText(int _1)
+	public MultiDropViewCtrl SetNumText(int p1)
 	{
-		string chineseNumbers = UIUtility.GetChineseNumbers(_1);
+		string chineseNumbers = UIUtility.GetChineseNumbers(p1);
 		m_txtNum.GetComponent<Text>().SetTextSafely(chineseNumbers);
 		return this;
 	}

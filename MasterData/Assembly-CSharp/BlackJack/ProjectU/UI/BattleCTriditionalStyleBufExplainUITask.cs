@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Common.Components.Base;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BattleCTriditionalStyleBufExplainUITask(string _1) : UITask("BattleCTriditionalStyleBufExplainUITask")
+public class BattleCTriditionalStyleBufExplainUITask(string p1) : UITask("BattleCTriditionalStyleBufExplainUITask")
 {
 	private BattleCTriditionalStyleBufExplainUIController m_mainCtrl;
 
@@ -40,8 +40,8 @@ public class BattleCTriditionalStyleBufExplainUITask(string _1) : UITask("Battle
 
 	public static BattleCTriditionalStyleBufExplainUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom("BattleCTriditionalStyleBufExplainUITask");
-		return UIManager.Instance.StartUITask(uIIntentCustom) as BattleCTriditionalStyleBufExplainUITask;
+		UIIntentCustom p = new UIIntentCustom("BattleCTriditionalStyleBufExplainUITask");
+		return UIManager.Instance.StartUITask(p) as BattleCTriditionalStyleBufExplainUITask;
 	}
 
 	protected override void InitAllUIControllers()
@@ -68,16 +68,16 @@ public class BattleCTriditionalStyleBufExplainUITask(string _1) : UITask("Battle
 	protected override void UpdateDataCache()
 	{
 		m_bufIds.Clear();
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CTriditionalStyle);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_CTriditionalStyle);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024ike(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			Debug.LogError("BattleCTriditionalStyleBufExplainUITask: UpdateDataCache: activityInfo is null or not in operation");
 			return;
 		}
-		ConfigDataCTriditionalStyleEntryInfo entryConfigByActivityId = ConfigDataCTriditionalStyleEntryInfo.GetEntryConfigByActivityId(iLBOperationalActivityBase._0024pIe());
+		ConfigDataCTriditionalStyleEntryInfo entryConfigByActivityId = ConfigDataCTriditionalStyleEntryInfo.GetEntryConfigByActivityId(iLBOperationalActivityBase._0024eke());
 		if (entryConfigByActivityId == null)
 		{
-			Debug.LogError("BattleCTriditionalStyleBufExplainUITask: UpdateDataCache: entryCnf is null for activityId=" + iLBOperationalActivityBase._0024pIe());
+			Debug.LogError("BattleCTriditionalStyleBufExplainUITask: UpdateDataCache: entryCnf is null for activityId=" + iLBOperationalActivityBase._0024eke());
 			return;
 		}
 		foreach (int levelId in entryConfigByActivityId.LevelIds)
@@ -115,9 +115,9 @@ public class BattleCTriditionalStyleBufExplainUITask(string _1) : UITask("Battle
 		m_mainCtrl?.UpdatePanel(m_bufIds);
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

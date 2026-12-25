@@ -7,25 +7,25 @@ namespace BlackJack.ProjectU.Common;
 public class ChatContentArenaSharedReport : ChatInfo
 {
 	[CompilerGenerated]
-	private string _0024tdA;
+	private string _0024lDA;
 
 	[CompilerGenerated]
-	private ulong _0024TdA;
+	private ulong _0024LDA;
 
 	[CompilerGenerated]
-	private BattleRecordType _0024udA;
+	private BattleRecordType _0024mDA;
 
 	public string TargetName
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024tdA;
+			return _0024lDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tdA = value;
+			_0024lDA = value;
 		}
 	}
 
@@ -34,12 +34,12 @@ public class ChatContentArenaSharedReport : ChatInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TdA;
+			return _0024LDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TdA = value;
+			_0024LDA = value;
 		}
 	}
 
@@ -48,12 +48,12 @@ public class ChatContentArenaSharedReport : ChatInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024udA;
+			return _0024mDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024udA = value;
+			_0024mDA = value;
 		}
 	}
 }

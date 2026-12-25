@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Battle;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CharacterEvaluateTipUITask(string _1) : UITask(typeof(CharacterEvaluateTipUITask).Name)
+public sealed class CharacterEvaluateTipUITask(string p1) : UITask(typeof(CharacterEvaluateTipUITask).Name)
 {
 	private CharacterEvaluateTipUIController m_mainCtrl;
 
@@ -37,12 +37,12 @@ public sealed class CharacterEvaluateTipUITask(string _1) : UITask(typeof(Charac
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CharacterEvaluateTipUITask StartTask(UIIntent _1, int _1, Action _1 = null)
+	public static CharacterEvaluateTipUITask StartTask(UIIntent p1, int p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CharacterEvaluateTipUITask).Name);
-		uIIntentReturnable.SetParam("CharId", _1);
-		uIIntentReturnable.SetParam("cultivationAction", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is CharacterEvaluateTipUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CharacterEvaluateTipUITask).Name);
+		uIIntentReturnable.SetParam("CharId", p2);
+		uIIntentReturnable.SetParam("cultivationAction", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is CharacterEvaluateTipUITask result))
 		{
 			Debug.LogError("start CharacterEvaluateTipUITask error! ");
 			return null;
@@ -50,10 +50,10 @@ public sealed class CharacterEvaluateTipUITask(string _1) : UITask(typeof(Charac
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalysisParams(_1);
-		return base.OnStart(_1, _1);
+		AnalysisParams(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -66,15 +66,15 @@ public sealed class CharacterEvaluateTipUITask(string _1) : UITask(typeof(Charac
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalysisParams(_1);
-		return base.OnResume(_1, _1);
+		AnalysisParams(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalysisParams(UIIntent _1)
+	private void AnalysisParams(UIIntent p1)
 	{
-		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
+		UIIntentCustom uIIntentCustom = p1 as UIIntentCustom;
 		m_cultivationClickAction = uIIntentCustom.GetClassParam<Action>("cultivationAction");
 		uIIntentCustom.RemoveParam("cultivationAction");
 	}
@@ -154,7 +154,7 @@ public sealed class CharacterEvaluateTipUITask(string _1) : UITask(typeof(Charac
 			int structParam = uIIntentCustom.GetStructParam<int>("CharId");
 			if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 			{
-				PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: true));
+				PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: true));
 			}
 			m_mainCtrl.UpdateView(structParam);
 			m_mainCtrl.m_goGrowupBtn.SetActiveSafely(m_cultivationClickAction != null);

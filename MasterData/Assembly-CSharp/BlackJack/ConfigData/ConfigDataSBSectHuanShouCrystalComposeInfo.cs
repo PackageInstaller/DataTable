@@ -88,14 +88,14 @@ public sealed class ConfigDataSBSectHuanShouCrystalComposeInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSBSectHuanShouCrystalComposeInfo(ConfigDataSBSectHuanShouCrystalComposeInfo _1)
+	public ConfigDataSBSectHuanShouCrystalComposeInfo(ConfigDataSBSectHuanShouCrystalComposeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RewardDropId_ = _1.RewardDropId_;
-		RewardItems_ = _1.RewardItems_.Clone();
-		FragmentCount_ = _1.FragmentCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RewardDropId_ = p1.RewardDropId_;
+		RewardItems_ = p1.RewardItems_.Clone();
+		FragmentCount_ = p1.FragmentCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataSBSectHuanShouCrystalComposeInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSBSectHuanShouCrystalComposeInfo);
+		return Equals(p1 as ConfigDataSBSectHuanShouCrystalComposeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSBSectHuanShouCrystalComposeInfo _1)
+	public bool Equals(ConfigDataSBSectHuanShouCrystalComposeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (RewardDropId != _1.RewardDropId)
+		if (RewardDropId != p1.RewardDropId)
 		{
 			return false;
 		}
-		if (!RewardItems_.Equals(_1.RewardItems_))
+		if (!RewardItems_.Equals(p1.RewardItems_))
 		{
 			return false;
 		}
-		if (FragmentCount != _1.FragmentCount)
+		if (FragmentCount != p1.FragmentCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataSBSectHuanShouCrystalComposeInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (RewardDropId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RewardDropId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RewardDropId);
 		}
-		RewardItems_.WriteTo(_1, _repeated_RewardItems_codec);
+		RewardItems_.WriteTo(p1, _repeated_RewardItems_codec);
 		if (FragmentCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FragmentCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FragmentCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,24 +220,24 @@ public sealed class ConfigDataSBSectHuanShouCrystalComposeInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSBSectHuanShouCrystalComposeInfo _1)
+	public void MergeFrom(ConfigDataSBSectHuanShouCrystalComposeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.RewardDropId != 0)
+		if (p1.RewardDropId != 0)
 		{
-			RewardDropId = _1.RewardDropId;
+			RewardDropId = p1.RewardDropId;
 		}
 		if (RewardItems_ == CommonFields.DefaultItemInfos)
 		{
 			RewardItems_ = CommonFields.TempItemInfos;
-			RewardItems_.Add(_1.RewardItems_);
+			RewardItems_.Add(p1.RewardItems_);
 			if (RewardItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -249,37 +249,37 @@ public sealed class ConfigDataSBSectHuanShouCrystalComposeInfo : IMessage<Config
 		}
 		else
 		{
-			RewardItems_.Add(_1.RewardItems_);
+			RewardItems_.Add(p1.RewardItems_);
 		}
-		if (_1.FragmentCount != 0)
+		if (p1.FragmentCount != 0)
 		{
-			FragmentCount = _1.FragmentCount;
+			FragmentCount = p1.FragmentCount;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				RewardDropId = _1.ReadInt32();
+				RewardDropId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (RewardItems_ == CommonFields.DefaultItemInfos)
 				{
 					RewardItems_ = CommonFields.TempItemInfos;
-					RewardItems_.AddEntriesFrom(_1, _repeated_RewardItems_codec);
+					RewardItems_.AddEntriesFrom(p1, _repeated_RewardItems_codec);
 					if (RewardItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -291,11 +291,11 @@ public sealed class ConfigDataSBSectHuanShouCrystalComposeInfo : IMessage<Config
 				}
 				else
 				{
-					RewardItems_.AddEntriesFrom(_1, _repeated_RewardItems_codec);
+					RewardItems_.AddEntriesFrom(p1, _repeated_RewardItems_codec);
 				}
 				break;
 			case 40u:
-				FragmentCount = _1.ReadInt32();
+				FragmentCount = p1.ReadInt32();
 				break;
 			}
 		}

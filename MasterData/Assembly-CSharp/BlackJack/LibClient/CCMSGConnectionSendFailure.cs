@@ -60,12 +60,12 @@ public sealed class CCMSGConnectionSendFailure : IMessage<CCMSGConnectionSendFai
 	}
 
 	[DebuggerNonUserCode]
-	public CCMSGConnectionSendFailure(CCMSGConnectionSendFailure _1)
+	public CCMSGConnectionSendFailure(CCMSGConnectionSendFailure p1)
 		: this()
 	{
-		MessageId_ = _1.MessageId_;
-		ExceptionInfo_ = _1.ExceptionInfo_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MessageId_ = p1.MessageId_;
+		ExceptionInfo_ = p1.ExceptionInfo_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -75,31 +75,31 @@ public sealed class CCMSGConnectionSendFailure : IMessage<CCMSGConnectionSendFai
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CCMSGConnectionSendFailure);
+		return Equals(p1 as CCMSGConnectionSendFailure);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CCMSGConnectionSendFailure _1)
+	public bool Equals(CCMSGConnectionSendFailure p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MessageId != _1.MessageId)
+		if (MessageId != p1.MessageId)
 		{
 			return false;
 		}
-		if (ExceptionInfo != _1.ExceptionInfo)
+		if (ExceptionInfo != p1.ExceptionInfo)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -128,21 +128,21 @@ public sealed class CCMSGConnectionSendFailure : IMessage<CCMSGConnectionSendFai
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MessageId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MessageId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MessageId);
 		}
 		if (ExceptionInfo.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(ExceptionInfo);
+			p1.WriteRawTag(18);
+			p1.WriteString(ExceptionInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -166,38 +166,38 @@ public sealed class CCMSGConnectionSendFailure : IMessage<CCMSGConnectionSendFai
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CCMSGConnectionSendFailure _1)
+	public void MergeFrom(CCMSGConnectionSendFailure p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MessageId != 0)
+			if (p1.MessageId != 0)
 			{
-				MessageId = _1.MessageId;
+				MessageId = p1.MessageId;
 			}
-			if (_1.ExceptionInfo.Length != 0)
+			if (p1.ExceptionInfo.Length != 0)
 			{
-				ExceptionInfo = _1.ExceptionInfo;
+				ExceptionInfo = p1.ExceptionInfo;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MessageId = _1.ReadInt32();
+				MessageId = p1.ReadInt32();
 				break;
 			case 18u:
-				ExceptionInfo = _1.ReadString();
+				ExceptionInfo = p1.ReadString();
 				break;
 			}
 		}

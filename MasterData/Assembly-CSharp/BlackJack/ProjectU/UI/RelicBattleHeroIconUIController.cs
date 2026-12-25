@@ -30,15 +30,15 @@ public class RelicBattleHeroIconUIController : UIControllerBase
 	[AutoBind("./LingQi", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_relicTag;
 
-	public void UpdateItem(int _1, bool _1, bool _1)
+	public void UpdateItem(int p1, bool p2, bool p3)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		Rarity rarity = configDataCharacterInfo.Rarity;
 		m_headIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(configDataCharacterInfo.CharacterShowId));
-		UIUtility.SetCircleRarityImgByCharId(_1, rarity, m_headBgIcon);
-		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-		m_yongBing.SetActiveSafely(_1);
-		m_relicTag.SetActiveSafely(_1);
-		m_levelRoot.SetActiveSafely(_1: false);
+		UIUtility.SetCircleRarityImgByCharId(p1, rarity, m_headBgIcon);
+		ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
+		m_yongBing.SetActiveSafely(p2);
+		m_relicTag.SetActiveSafely(p3);
+		m_levelRoot.SetActiveSafely(p2: false);
 	}
 }

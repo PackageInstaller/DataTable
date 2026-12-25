@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class RiftUITask(string _1) : UITask(typeof(RiftUITask).Name)
+public class RiftUITask(string p1) : UITask(typeof(RiftUITask).Name)
 {
 	private enum PipeLineStateMaskType
 	{
@@ -52,10 +52,10 @@ public class RiftUITask(string _1) : UITask(typeof(RiftUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static RiftUITask StartTask(UIIntent _1, Action _1 = null)
+	public static RiftUITask StartTask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(RiftUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is RiftUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(RiftUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is RiftUITask result))
 		{
 			Debug.LogError("start RiftUITask error! ");
 			return null;
@@ -63,12 +63,12 @@ public class RiftUITask(string _1) : UITask(typeof(RiftUITask).Name)
 		return result;
 	}
 
-	public static RiftUITask StartTask(UIIntent _1, int _1, Action _1 = null)
+	public static RiftUITask StartTask(UIIntent p1, int p2, Action p3 = null)
 	{
-		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(_1);
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(RiftUITask).Name);
+		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(p2);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(RiftUITask).Name);
 		uIIntentReturnable.SetParam("ConfigDataRiftChapterInfo", configDataRiftChapterInfo);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is RiftUITask result))
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is RiftUITask result))
 		{
 			Debug.LogError("start RiftUITask error! ");
 			return null;
@@ -76,11 +76,11 @@ public class RiftUITask(string _1) : UITask(typeof(RiftUITask).Name)
 		return result;
 	}
 
-	public static RiftUITask StartTaskWithBookId(UIIntent _1, int _1, Action _1 = null)
+	public static RiftUITask StartTaskWithBookId(UIIntent p1, int p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(RiftUITask).Name);
-		uIIntentReturnable.SetParam("bookId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is RiftUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(RiftUITask).Name);
+		uIIntentReturnable.SetParam("bookId", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is RiftUITask result))
 		{
 			Debug.LogError("start RiftUITask error! ");
 			return null;
@@ -88,13 +88,13 @@ public class RiftUITask(string _1) : UITask(typeof(RiftUITask).Name)
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1);
+		InitDataFromIntent(p1);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_ShiZhiXi_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -117,26 +117,26 @@ public class RiftUITask(string _1) : UITask(typeof(RiftUITask).Name)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1);
+		InitDataFromIntent(p1);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_ShiZhiXi_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_ShiZhiXi_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void InitDataFromIntent(UIIntent _1)
+	private void InitDataFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentReturnable uIIntentReturnable)
+		if (p1 is UIIntentReturnable uIIntentReturnable)
 		{
 			m_clickRiftChapterInfo = uIIntentReturnable.GetClassParam<ConfigDataRiftChapterInfo>("ConfigDataRiftChapterInfo");
 			m_initBookId = uIIntentReturnable.GetStructParam<int>("bookId");
@@ -166,7 +166,7 @@ public class RiftUITask(string _1) : UITask(typeof(RiftUITask).Name)
 
 	protected override void UpdateDataCache()
 	{
-		m_challengeActivity = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_RiftChallenge);
+		m_challengeActivity = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_RiftChallenge);
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -235,7 +235,7 @@ public class RiftUITask(string _1) : UITask(typeof(RiftUITask).Name)
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(), _1: true, UIProcessEnd);
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(), p2: true, UIProcessEnd);
 		}
 		m_mainCtrl.UpdateView(m_clickRiftChapterInfo);
 	}
@@ -263,12 +263,12 @@ public class RiftUITask(string _1) : UITask(typeof(RiftUITask).Name)
 		}
 	}
 
-	private void OnToggleChange(int _1)
+	private void OnToggleChange(int p1)
 	{
 		m_tickCounter = -0.1f;
 	}
 
-	private void OnChallengeActivityButtonClick(UIControllerBase _1)
+	private void OnChallengeActivityButtonClick(UIControllerBase p1)
 	{
 		if (m_challengeActivity != null)
 		{
@@ -280,7 +280,7 @@ public class RiftUITask(string _1) : UITask(typeof(RiftUITask).Name)
 		}
 	}
 
-	private void OnQuitCb(UIControllerBase _1)
+	private void OnQuitCb(UIControllerBase p1)
 	{
 		CommonUtility.FireWorldMapEnterEnd(m_currIntent);
 		m_clickRiftChapterInfo = null;
@@ -288,23 +288,23 @@ public class RiftUITask(string _1) : UITask(typeof(RiftUITask).Name)
 		ReturnPrevUITask();
 	}
 
-	private void OnExplainBtnCb(UIControllerBase _1)
+	private void OnExplainBtnCb(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Rift);
 	}
 
-	private void RiftLevelUIController_OnSelectRiftChapter(ConfigDataRiftChapterInfo _1)
+	private void RiftLevelUIController_OnSelectRiftChapter(ConfigDataRiftChapterInfo p1)
 	{
-		m_clickRiftChapterInfo = _1;
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024PWD(_1.ID, out _2))
+		m_clickRiftChapterInfo = p1;
+		int p2 = 0;
+		if (!m_playerContext.GamePlayer._0024RXD(p1.ID, out p2))
 		{
-			UnLockHintUITask.StartByRiftChapter(_1.ID);
+			UnLockHintUITask.StartByRiftChapter(p1.ID);
 			return;
 		}
-		ConfigDataRiftChapterInfo riftChapterInfo = RiftUtils.GetRiftChapterInfo(RiftChapterDifficult.RiftChapterDifficult_Normal, _1);
-		ConfigDataRiftChapterInfo riftChapterInfo2 = RiftUtils.GetRiftChapterInfo(RiftChapterDifficult.RiftChapterDifficult_Difficult, _1);
-		ConfigDataRiftChapterInfo riftChapterInfo3 = RiftUtils.GetRiftChapterInfo(RiftChapterDifficult.RiftChapterDifficult_Hard, _1);
+		ConfigDataRiftChapterInfo riftChapterInfo = RiftUtils.GetRiftChapterInfo(RiftChapterDifficult.RiftChapterDifficult_Normal, p1);
+		ConfigDataRiftChapterInfo riftChapterInfo2 = RiftUtils.GetRiftChapterInfo(RiftChapterDifficult.RiftChapterDifficult_Difficult, p1);
+		ConfigDataRiftChapterInfo riftChapterInfo3 = RiftUtils.GetRiftChapterInfo(RiftChapterDifficult.RiftChapterDifficult_Hard, p1);
 		ConfigDataRiftChapterInfo lastSelectChapter = RiftUtils.GetLastSelectChapter();
 		if (lastSelectChapter != null && (lastSelectChapter == riftChapterInfo || lastSelectChapter == riftChapterInfo3 || lastSelectChapter == riftChapterInfo2))
 		{
@@ -326,25 +326,25 @@ public class RiftUITask(string _1) : UITask(typeof(RiftUITask).Name)
 		}
 	}
 
-	private void RiftUIController_OnChgSectionInfo(ConfigDataRiftChapterInfo _1)
+	private void RiftUIController_OnChgSectionInfo(ConfigDataRiftChapterInfo p1)
 	{
-		m_clickRiftChapterInfo = _1;
+		m_clickRiftChapterInfo = p1;
 	}
 
-	private void UIProcessEnd(UIProcess _1, bool _1)
+	private void UIProcessEnd(UIProcess p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
 			NewEventHintUIUtil.ShowRiftNewEvent(m_clickRiftChapterInfo);
 		}
 	}
 
-	private void OnQuickCb(UIControllerBase _1)
+	private void OnQuickCb(UIControllerBase p1)
 	{
 		QuickEnterUITask.SetBelongUITask(this);
 	}
 
-	private void OnTianDiCollectButtonClick(UIControllerBase _1)
+	private void OnTianDiCollectButtonClick(UIControllerBase p1)
 	{
 		TianDiJiUITask.StartUITask(m_currIntent);
 	}

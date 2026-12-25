@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class PVPLobbyMainUITask(string _1) : UITask(typeof(PVPLobbyMainUITask).Name)
+public class PVPLobbyMainUITask(string p1) : UITask(typeof(PVPLobbyMainUITask).Name)
 {
 	private PVPLobbyMainUICtrl m_mainCtrl;
 
@@ -53,11 +53,11 @@ public class PVPLobbyMainUITask(string _1) : UITask(typeof(PVPLobbyMainUITask).N
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PVPLobbyMainUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static PVPLobbyMainUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
 		EquipSeparatorWrapper.SendEnterEquipSeparator(PVPLobbyBuildTeamUtils.ESType());
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(PVPLobbyMainUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is PVPLobbyMainUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(PVPLobbyMainUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is PVPLobbyMainUITask result))
 		{
 			Debug.LogError("start PVPLobbyMainUITask error! ");
 			return null;
@@ -67,22 +67,22 @@ public class PVPLobbyMainUITask(string _1) : UITask(typeof(PVPLobbyMainUITask).N
 
 	public static void StopUITask()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(PVPLobbyMainUITask).Name, _1: false) is PVPLobbyMainUITask pVPLobbyMainUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(PVPLobbyMainUITask).Name, p2: false) is PVPLobbyMainUITask pVPLobbyMainUITask)
 		{
 			pVPLobbyMainUITask.Stop();
 		}
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 		m_lastAutoRefeashTime = DateTime.Now;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -107,16 +107,16 @@ public class PVPLobbyMainUITask(string _1) : UITask(typeof(PVPLobbyMainUITask).N
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnTick()
 	{
 		base.OnTick();
-		if (!PVPLobbyUtils.IsFuncOpen(_1: false) || DateTime.Now - m_lastAutoRefeashTime < TimeSpan.FromSeconds(PVPLobbyUtils.m_roomAutoRefreshTime))
+		if (!PVPLobbyUtils.IsFuncOpen(p1: false) || DateTime.Now - m_lastAutoRefeashTime < TimeSpan.FromSeconds(PVPLobbyUtils.m_roomAutoRefreshTime))
 		{
 			return;
 		}
@@ -141,15 +141,15 @@ public class PVPLobbyMainUITask(string _1) : UITask(typeof(PVPLobbyMainUITask).N
 
 	protected override void UpdateDataCache()
 	{
-		new PVPLobbyRoomQueryReqNetTask(m_refreshRoomIdList, PVPLobbyUtils.AllRoomModeTypes).Send((PVPLobbyRoomQueryReqNetTask pVPLobbyRoomQueryReqNetTask) =>
+		new PVPLobbyRoomQueryReqNetTask(m_refreshRoomIdList, PVPLobbyUtils.AllRoomModeTypes).Send((PVPLobbyRoomQueryReqNetTask p1) =>
 		{
-			if (pVPLobbyRoomQueryReqNetTask.Result != 0)
+			if (p1.Result != 0)
 			{
-				CommonUtility.ShowErrorCodeStringInfo(pVPLobbyRoomQueryReqNetTask.Result);
+				CommonUtility.ShowErrorCodeStringInfo(p1.Result);
 			}
 			else
 			{
-				m_roomInfoList = pVPLobbyRoomQueryReqNetTask.RoomInfoList;
+				m_roomInfoList = p1.RoomInfoList;
 				m_refreshRoomIdList.Clear();
 				Debug.Log("PVPLobbyMainUITask PVPLobbyRoomQueryReqNetTask Success");
 				UpdateView();
@@ -199,7 +199,7 @@ public class PVPLobbyMainUITask(string _1) : UITask(typeof(PVPLobbyMainUITask).N
 		}
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: true));
 		}
 		FilteRoomInfo();
 		m_mainCtrl.UpdateView(m_curShowRoomList, m_roomFilteSet);
@@ -211,7 +211,7 @@ public class PVPLobbyMainUITask(string _1) : UITask(typeof(PVPLobbyMainUITask).N
 
 	private void OnQuitBtnClick()
 	{
-		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 			ReturnPrevUITask();
@@ -240,15 +240,15 @@ public class PVPLobbyMainUITask(string _1) : UITask(typeof(PVPLobbyMainUITask).N
 		PVPLobbyRoomSettingsUITask.StartUITask(CurrentIntent);
 	}
 
-	private void OnFilteRoomBtnClick(RoomFilteType _1, bool _1)
+	private void OnFilteRoomBtnClick(RoomFilteType p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			m_roomFilteSet.Add(_1);
+			m_roomFilteSet.Add(p1);
 		}
-		else if (m_roomFilteSet.Contains(_1) && m_roomFilteSet.Count > 1)
+		else if (m_roomFilteSet.Contains(p1) && m_roomFilteSet.Count > 1)
 		{
-			m_roomFilteSet.Remove(_1);
+			m_roomFilteSet.Remove(p1);
 		}
 		UpdateView();
 	}
@@ -268,7 +268,7 @@ public class PVPLobbyMainUITask(string _1) : UITask(typeof(PVPLobbyMainUITask).N
 		}
 	}
 
-	private void OnJoinRoomBtnClick(int _1)
+	private void OnJoinRoomBtnClick(int p1)
 	{
 		if (!PVPLobbyUtils.IsFuncOpen())
 		{
@@ -277,14 +277,14 @@ public class PVPLobbyMainUITask(string _1) : UITask(typeof(PVPLobbyMainUITask).N
 		PVPLobbyRoomBaseInfo pVPLobbyRoomBaseInfo = null;
 		foreach (PVPLobbyRoomBaseInfo roomInfo in m_roomInfoList)
 		{
-			if (roomInfo.RoomId == _1)
+			if (roomInfo.RoomId == p1)
 			{
 				pVPLobbyRoomBaseInfo = roomInfo;
 			}
 		}
 		if (pVPLobbyRoomBaseInfo == null)
 		{
-			Debug.LogError("PVPLobbyMainUITask Join Room Error Id:" + _1);
+			Debug.LogError("PVPLobbyMainUITask Join Room Error Id:" + p1);
 			return;
 		}
 		if (pVPLobbyRoomBaseInfo.InitInfo.RoomType == PVPLobbyRoomType.Private)
@@ -292,7 +292,7 @@ public class PVPLobbyMainUITask(string _1) : UITask(typeof(PVPLobbyMainUITask).N
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PVPLobbyJoinPrivateRoomTip);
 			return;
 		}
-		new PVPLobbyRoomJoinReqNetTask(_1, pVPLobbyRoomBaseInfo._0024Okb()).Send((PVPLobbyRoomJoinReqNetTask pVPLobbyRoomJoinReqNetTask) =>
+		new PVPLobbyRoomJoinReqNetTask(p1, pVPLobbyRoomBaseInfo._0024UKb()).Send((PVPLobbyRoomJoinReqNetTask pVPLobbyRoomJoinReqNetTask) =>
 		{
 			if (pVPLobbyRoomJoinReqNetTask.Result != 0)
 			{
@@ -332,13 +332,13 @@ public class PVPLobbyMainUITask(string _1) : UITask(typeof(PVPLobbyMainUITask).N
 		m_curShowRoomList.Clear();
 		foreach (PVPLobbyRoomBaseInfo roomInfo in m_roomInfoList)
 		{
-			if (!roomInfo._0024nkb())
+			if (!roomInfo._0024tKb())
 			{
-				if (m_roomFilteSet.Contains(RoomFilteType.ZhuLu) && (roomInfo._0024Okb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPNormal || roomInfo._0024Okb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPBanPic))
+				if (m_roomFilteSet.Contains(RoomFilteType.ZhuLu) && (roomInfo._0024UKb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPNormal || roomInfo._0024UKb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPBanPic))
 				{
 					m_curShowRoomList.Add(roomInfo);
 				}
-				else if (m_roomFilteSet.Contains(RoomFilteType.QunXiong) && roomInfo._0024Okb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus)
+				else if (m_roomFilteSet.Contains(RoomFilteType.QunXiong) && roomInfo._0024UKb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus)
 				{
 					m_curShowRoomList.Add(roomInfo);
 				}

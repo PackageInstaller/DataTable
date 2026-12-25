@@ -115,7 +115,7 @@ public class CampCharacterShrine : CampCharacter
 			m_virtualCamera.LookAt = ChrObj.transform.Find("lookatroot");
 		}
 		m_ShrineHud = null;
-		RefreshState(_1: true);
+		RefreshState(p1: true);
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
 			projectUPlayerContext.EventOnTributeAck += OnRecvTribute;
@@ -139,12 +139,12 @@ public class CampCharacterShrine : CampCharacter
 				transform2.SetLayerRecursively(configDataShrineShowInfo.Layer);
 			}
 		}
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.CampShrine_Preview, OnShrineShowChange);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.CampShrine_Preview, OnShrineShowChange);
 	}
 
-	protected override int GetReplaceCharID(ConfigDataCharacterInCamp _1)
+	protected override int GetReplaceCharID(ConfigDataCharacterInCamp p1)
 	{
-		int num = ((m_curShrineShowId >= 0) ? m_curShrineShowId : GameStaticVar.gamePlayer._0024qYD());
+		int num = ((m_curShrineShowId >= 0) ? m_curShrineShowId : GameStaticVar.gamePlayer._0024sZD());
 		if (num > 0)
 		{
 			ConfigDataShrineShowInfo configDataShrineShowInfo = ConfigDataLoader.Instance.GetConfigDataShrineShowInfo(num);
@@ -154,34 +154,34 @@ public class CampCharacterShrine : CampCharacter
 				return configDataShrineShowInfo.CharacterID;
 			}
 		}
-		return base.GetReplaceCharID(_1);
+		return base.GetReplaceCharID(p1);
 	}
 
-	private void OnRecvTribute(int _1)
+	private void OnRecvTribute(int p1)
 	{
 		m_fRefreshTimer = 5f;
 	}
 
-	private void OnRecvAccReward(int _1, List<BagItem> _1)
+	private void OnRecvAccReward(int p1, List<BagItem> p2)
 	{
 		m_fRefreshTimer = 5f;
 	}
 
-	private void OnRecvDailyReward(int _1, List<BagItem> _1, List<BagItem> _1)
+	private void OnRecvDailyReward(int p1, List<BagItem> p2, List<BagItem> p3)
 	{
 		m_fRefreshTimer = 5f;
 	}
 
-	private void OnRecvLastReward(int _1, List<BagItem> _1, List<BagItem> _1)
+	private void OnRecvLastReward(int p1, List<BagItem> p2, List<BagItem> p3)
 	{
 		m_fRefreshTimer = 5f;
 	}
 
-	private void OnShrineShowChange(int _1)
+	private void OnShrineShowChange(int p1)
 	{
-		if (m_curShrineShowId != _1)
+		if (m_curShrineShowId != p1)
 		{
-			m_curShrineShowId = _1;
+			m_curShrineShowId = p1;
 			ConfigDataCharacterInCamp conf = Conf;
 			Conf = null;
 			if (m_virtualCamera != null)
@@ -214,18 +214,18 @@ public class CampCharacterShrine : CampCharacter
 			projectUPlayerContext.EventOnDailyReward -= OnRecvDailyReward;
 			projectUPlayerContext.EventOnLastReward -= OnRecvLastReward;
 		}
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.CampShrine_Preview, OnShrineShowChange);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.CampShrine_Preview, OnShrineShowChange);
 	}
 
 	public override void RefreshDialogue()
 	{
 		base.RefreshDialogue();
-		RefreshState(_1: true);
+		RefreshState(p1: true);
 	}
 
 	public override void OnInteraction()
 	{
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_Shrine) || !CampMapTask.Instance.CanInteractionWithScene(_1: true))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_Shrine) || !CampMapTask.Instance.CanInteractionWithScene(p1: true))
 		{
 			return;
 		}
@@ -234,7 +234,7 @@ public class CampCharacterShrine : CampCharacter
 			base.OnInteraction();
 			return;
 		}
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Shrine, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Shrine, p2: false))
 		{
 			base.OnInteraction();
 			return;
@@ -249,7 +249,7 @@ public class CampCharacterShrine : CampCharacter
 	public void OpenShrineUI()
 	{
 		bUIOpen = true;
-		m_RwdObjRoot.SetActiveSafely(_1: false);
+		m_RwdObjRoot.SetActiveSafely(p2: false);
 		CampShrineUITask.StartUITask(null, () =>
 		{
 			if (m_virtualCamera != null)
@@ -257,113 +257,113 @@ public class CampCharacterShrine : CampCharacter
 				m_virtualCamera.enabled = false;
 			}
 			bUIOpen = false;
-			RefreshState(_1: true);
+			RefreshState(p1: true);
 		});
 	}
 
 	public void OnReadyDemand()
 	{
-		PlayAnimation("Ready", _1: false);
-		m_RaffleObjRoot.SetActiveSafely(_1: false);
+		PlayAnimation("Ready", p2: false);
+		m_RaffleObjRoot.SetActiveSafely(p2: false);
 	}
 
-	public float OnReadyDemandAck(int _1)
+	public float OnReadyDemandAck(int p1)
 	{
-		if (_1 == 1)
+		if (p1 == 1)
 		{
-			m_ReadyObjRoot.SetActiveSafely(_1: true);
+			m_ReadyObjRoot.SetActiveSafely(p2: true);
 			return 0f;
 		}
-		m_ReadyObjRoot.SetActiveSafely(_1: false);
+		m_ReadyObjRoot.SetActiveSafely(p2: false);
 		return PlayAnimation("Ready_Back");
 	}
 
 	public void OnReadyDemandAckEnd()
 	{
-		m_ReadyObjRoot.SetActiveSafely(_1: false);
-		m_RaffleObjRoot.SetActiveSafely(_1: true);
+		m_ReadyObjRoot.SetActiveSafely(p2: false);
+		m_RaffleObjRoot.SetActiveSafely(p2: true);
 	}
 
-	public float OnGetRwd(bool _1)
+	public float OnGetRwd(bool p1)
 	{
-		m_RaffleObjRoot.SetActiveSafely(_1: false);
+		m_RaffleObjRoot.SetActiveSafely(p2: false);
 		float num = 0f;
-		if (_1)
+		if (p1)
 		{
 			num = PlayAnimation("Raffles2");
-			m_Raffle2ObjRoot.SetActiveSafely(_1: true);
+			m_Raffle2ObjRoot.SetActiveSafely(p2: true);
 		}
 		else
 		{
 			num = PlayAnimation("Raffles1");
-			m_Raffle1ObjRoot.SetActiveSafely(_1: true);
+			m_Raffle1ObjRoot.SetActiveSafely(p2: true);
 		}
 		return num;
 	}
 
-	public void OnGetRwdShowEnd(bool _1)
+	public void OnGetRwdShowEnd(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_BonusSSRObjRoot.SetActiveSafely(_1: true);
+			m_BonusSSRObjRoot.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_BonusSRObjRoot.SetActiveSafely(_1: true);
+			m_BonusSRObjRoot.SetActiveSafely(p2: true);
 		}
 	}
 
-	public void OnGetRwdEnd(bool _1)
+	public void OnGetRwdEnd(bool p1)
 	{
 		PlayAnimation("End");
-		if (_1)
+		if (p1)
 		{
-			m_BonusSSRObjRoot.SetActiveSafely(_1: false);
+			m_BonusSSRObjRoot.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_BonusSRObjRoot.SetActiveSafely(_1: false);
+			m_BonusSRObjRoot.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void ToState(ShrineState _1)
+	public void ToState(ShrineState p1)
 	{
-		m_curState = _1;
-		m_IdleObjRoot.SetActiveSafely(_1: false);
-		m_RwdObjRoot.SetActiveSafely(_1: false);
-		m_RaffleObjRoot.SetActiveSafely(_1: false);
-		m_Raffle1ObjRoot.SetActiveSafely(_1: false);
-		m_Raffle2ObjRoot.SetActiveSafely(_1: false);
-		m_ReadyObjRoot.SetActiveSafely(_1: false);
-		m_BonusSRObjRoot.SetActiveSafely(_1: false);
-		m_BonusSSRObjRoot.SetActiveSafely(_1: false);
-		int num = 0;
+		m_curState = p1;
+		m_IdleObjRoot.SetActiveSafely(p2: false);
+		m_RwdObjRoot.SetActiveSafely(p2: false);
+		m_RaffleObjRoot.SetActiveSafely(p2: false);
+		m_Raffle1ObjRoot.SetActiveSafely(p2: false);
+		m_Raffle2ObjRoot.SetActiveSafely(p2: false);
+		m_ReadyObjRoot.SetActiveSafely(p2: false);
+		m_BonusSRObjRoot.SetActiveSafely(p2: false);
+		m_BonusSSRObjRoot.SetActiveSafely(p2: false);
+		int p2 = 0;
 		if (m_curState == ShrineState.Work)
 		{
 			PlayAnimation(null);
-			m_RaffleObjRoot.SetActiveSafely(_1: true);
-			m_IdleObjRoot.SetActiveSafely(_1: true);
+			m_RaffleObjRoot.SetActiveSafely(p2: true);
+			m_IdleObjRoot.SetActiveSafely(p2: true);
 		}
 		else if (m_curState == ShrineState.Concealment)
 		{
-			num = 1;
+			p2 = 1;
 			PlayAnimation(null);
 		}
 		else if (m_curState == ShrineState.Demand)
 		{
 			PlayAnimation(null);
-			m_IdleObjRoot.SetActiveSafely(_1: true);
+			m_IdleObjRoot.SetActiveSafely(p2: true);
 		}
 		else if (m_curState == ShrineState.DailyReward)
 		{
 			PlayAnimation(null);
-			m_RaffleObjRoot.SetActiveSafely(_1: true);
-			m_RwdObjRoot.SetActiveSafely(_1: true);
-			m_IdleObjRoot.SetActiveSafely(_1: true);
+			m_RaffleObjRoot.SetActiveSafely(p2: true);
+			m_RwdObjRoot.SetActiveSafely(p2: true);
+			m_IdleObjRoot.SetActiveSafely(p2: true);
 		}
 		else if (m_curState == ShrineState.None)
 		{
-			num = 1;
+			p2 = 1;
 			PlayAnimation(null);
 		}
 		if (ChrObj != null)
@@ -371,13 +371,13 @@ public class CampCharacterShrine : CampCharacter
 			CampCharMaterial component = ChrObj.GetComponent<CampCharMaterial>();
 			if (component != null)
 			{
-				component.SwitchMat(num);
+				component.SwitchMat(p2);
 			}
 		}
 		if (m_hudUI != null)
 		{
 			m_hudUI.UpdateDialogHud();
-			m_hudUI.StartShow(_1: false);
+			m_hudUI.StartShow(p1: false);
 			if (m_curState == ShrineState.Work && m_ShrineHud == null && m_hudUI.m_CurShowHudObj != null)
 			{
 				m_ShrineHud = GameObjectUtility.AddControllerToGameObject<CampShrineHud>(m_hudUI.m_CurShowHudObj);
@@ -391,7 +391,7 @@ public class CampCharacterShrine : CampCharacter
 
 	public static ShrineState GetCurState()
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Shrine, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Shrine, p2: false))
 		{
 			return ShrineState.None;
 		}
@@ -399,18 +399,18 @@ public class CampCharacterShrine : CampCharacter
 		{
 			return ShrineState.None;
 		}
-		return GameStaticVar.gamePlayer._0024RAD();
+		return GameStaticVar.gamePlayer._0024TBD();
 	}
 
-	public override void Update(float _1)
+	public override void Update(float p1)
 	{
-		base.Update(_1);
+		base.Update(p1);
 		if (!bUIOpen)
 		{
-			m_fRefreshTimer += _1;
+			m_fRefreshTimer += p1;
 			if (m_fRefreshTimer > 5f)
 			{
-				RefreshState(_1: false);
+				RefreshState(p1: false);
 				m_fRefreshTimer = 0f;
 			}
 		}
@@ -429,15 +429,15 @@ public class CampCharacterShrine : CampCharacter
 	{
 		if (m_ShrineHud != null)
 		{
-			float pg = (float)PlayerContext.GamePlayer._0024LYD() / (float)PlayerContext.GamePlayer._0024uAD();
+			float pg = (float)PlayerContext.GamePlayer._0024NZD() / (float)PlayerContext.GamePlayer._0024wBD();
 			m_ShrineHud.SetPg(pg);
 		}
 	}
 
-	public void RefreshState(bool _1)
+	public void RefreshState(bool p1)
 	{
 		ShrineState curState = GetCurState();
-		if (_1 || curState != m_curState)
+		if (p1 || curState != m_curState)
 		{
 			ToState(curState);
 		}

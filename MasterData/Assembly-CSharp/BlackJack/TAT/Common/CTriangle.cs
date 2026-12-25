@@ -8,24 +8,24 @@ public class CTriangle
 {
 	public int[] m_indices;
 
-	public CTriangle(int[] _1 = null)
+	public CTriangle(int[] p1 = null)
 	{
-		m_indices = ((_1 == null) ? new int[3] : _1);
+		m_indices = ((p1 == null) ? new int[3] : p1);
 	}
 
-	public Vector3 Position(int _1, Vector3[] _1)
+	public Vector3 Position(int p1, Vector3[] p2)
 	{
-		return _1[m_indices[_1]];
+		return p2[m_indices[p1]];
 	}
 
-	public bool IsAdj(CTriangle _1, Vector3[] _1)
+	public bool IsAdj(CTriangle p1, Vector3[] p2)
 	{
 		int num = 0;
 		for (int i = 0; i < 3; i++)
 		{
 			for (int j = 0; j < 3; j++)
 			{
-				if (Position(i, _1) == _1.Position(j, _1))
+				if (Position(i, p2) == p1.Position(j, p2))
 				{
 					num++;
 				}

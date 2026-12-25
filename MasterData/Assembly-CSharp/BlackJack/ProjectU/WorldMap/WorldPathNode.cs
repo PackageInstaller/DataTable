@@ -9,37 +9,37 @@ public class WorldPathNode
 
 	public WayPointInfo m_wayPointInfo;
 
-	public bool IsSameState(WorldPathNode _1)
+	public bool IsSameState(WorldPathNode p1)
 	{
-		return m_wayPointInfo == _1.m_wayPointInfo;
+		return m_wayPointInfo == p1.m_wayPointInfo;
 	}
 
-	public float GetGoalHeuristic(WorldPathfinder _1)
+	public float GetGoalHeuristic(WorldPathfinder p1)
 	{
-		return Vector3.Distance(_1.GoalNode.m_position, m_position);
+		return Vector3.Distance(p1.GoalNode.m_position, m_position);
 	}
 
-	public float GetCost(WorldPathfinder _1, WorldPathNode _1)
+	public float GetCost(WorldPathfinder p1, WorldPathNode p2)
 	{
-		return Vector3.Distance(m_position, _1.m_position);
+		return Vector3.Distance(m_position, p2.m_position);
 	}
 
-	public void GetSuccessors(WorldPathfinder _1, WorldPathNode _1)
+	public void GetSuccessors(WorldPathfinder p1, WorldPathNode p2)
 	{
 		foreach (int allLinkedPoint in m_wayPointInfo.Config.AllLinkedPoints)
 		{
-			AddSuccessor(_1, allLinkedPoint, _1);
+			AddSuccessor(p1, allLinkedPoint, p2);
 		}
 	}
 
-	private void AddSuccessor(WorldPathfinder _1, int _1, WorldPathNode _1)
+	private void AddSuccessor(WorldPathfinder p1, int p2, WorldPathNode p3)
 	{
-		if (_1.GetWaypoint(_1, out var _2, out var _3) && (_1 == null || _2 != _1.m_wayPointInfo) && ((_1.HasGoalNode() && _2 == _1.GoalNode.m_wayPointInfo) || _1.CanMoveToWaypoint(_1)))
+		if (p1.GetWaypoint(p2, out var p4, out var p5) && (p3 == null || p4 != p3.m_wayPointInfo) && ((p1.HasGoalNode() && p4 == p1.GoalNode.m_wayPointInfo) || p1.CanMoveToWaypoint(p2)))
 		{
-			WorldPathNode worldPathNode = _1.AllocatePathNode();
-			worldPathNode.m_wayPointInfo = _2;
-			worldPathNode.m_position = _3;
-			_1.AddSuccessor(worldPathNode);
+			WorldPathNode worldPathNode = p1.AllocatePathNode();
+			worldPathNode.m_wayPointInfo = p4;
+			worldPathNode.m_position = p5;
+			p1.AddSuccessor(worldPathNode);
 		}
 	}
 }

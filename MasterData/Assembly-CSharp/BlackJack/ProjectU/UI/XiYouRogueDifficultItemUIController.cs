@@ -37,37 +37,37 @@ public class XiYouRogueDifficultItemUIController : UIControllerBase
 		m_button.OnClick.AddListener(OnClick);
 	}
 
-	public void UpdatePanelInfo(ConfigDataXiyouDifficultyEffectInfo _1, bool _1)
+	public void UpdatePanelInfo(ConfigDataXiyouDifficultyEffectInfo p1, bool p2)
 	{
-		m_button.interactable = _1;
-		DifficultConfId = _1?.ID ?? 0;
-		if (_1 != null)
+		m_button.interactable = p2;
+		DifficultConfId = p1?.ID ?? 0;
+		if (p1 != null)
 		{
-			m_difficultTxt.text = _1.Name;
-			m_descTxt.text = _1.Desc;
-			m_unlockTxt.text = _1.UnlcokDesc;
+			m_difficultTxt.text = p1.Name;
+			m_descTxt.text = p1.Desc;
+			m_unlockTxt.text = p1.UnlcokDesc;
 			int redpointMaxDifficult = XiYouRogueEnterUIUtil.GetRedpointMaxDifficult();
-			m_new.SetActiveSafely(_1.ID > redpointMaxDifficult && _1.ID <= XiYouRogueEnterUIUtil.MaxUnlockDifficultID);
+			m_new.SetActiveSafely(p1.ID > redpointMaxDifficult && p1.ID <= XiYouRogueEnterUIUtil.MaxUnlockDifficultID);
 		}
 	}
 
-	public void UpdateSelectState(int _1)
+	public void UpdateSelectState(int p1)
 	{
-		string text;
+		string p2;
 		if (DifficultConfId > XiYouRogueEnterUIUtil.MaxUnlockDifficultID)
 		{
-			text = "Gray";
+			p2 = "Gray";
 		}
 		else
 		{
-			text = ((_1 == DifficultConfId) ? "Selected" : "Normal");
+			p2 = ((p1 == DifficultConfId) ? "Selected" : "Normal");
 		}
-		m_mainStateCtrl.SetToUIStateExtra(text);
+		m_mainStateCtrl.SetToUIStateExtra(p2);
 	}
 
 	private void OnClick()
 	{
-		m_new.SetActiveSafely(_1: false);
+		m_new.SetActiveSafely(p2: false);
 		if (OnSelectEventCallBack != null)
 		{
 			OnSelectEventCallBack(DifficultConfId);

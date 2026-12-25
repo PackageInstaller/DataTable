@@ -45,48 +45,48 @@ public class ChasmBossMissionUIController : UIControllerBase
 		m_closeBtn.onClick.AddListener(OnCloseBtnClick);
 	}
 
-	public void Show(ConfigDataChasmNodeInfo _1, bool _1 = true)
+	public void Show(ConfigDataChasmNodeInfo p1, bool p2 = true)
 	{
-		m_nodeConfig = _1;
-		m_stateCtrl.SetToUIStateExtra("Show", false, false);
-		if (_1)
+		m_nodeConfig = p1;
+		m_stateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
+		if (p2)
 		{
 			m_scroll.verticalNormalizedPosition = 1f;
 		}
-		int num = _1?.NodeParam.Count ?? 0;
+		int num = p1?.NodeParam.Count ?? 0;
 		int num2 = 0;
 		int num3 = 0;
 		int num4 = 0;
-		int _2 = 0;
+		int p3 = 0;
 		int num5 = 0;
 		List<string> list = new List<string>(4);
 		for (int i = 0; i < num; i++)
 		{
-			ConfigDataChasmNodeInfo configDataChasmNodeInfo = ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(_1.NodeParam.get_Item(i));
+			ConfigDataChasmNodeInfo configDataChasmNodeInfo = ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(p1.NodeParam.get_Item(i));
 			if (configDataChasmNodeInfo == null)
 			{
 				continue;
 			}
 			if (configDataChasmNodeInfo.NodeType == ChasmNodeType.ChasmNodeType_BossReward)
 			{
-				((ChasmBossPanelItemUIInterface)GetSubItemByConfig<ChasmBossMissionItemUIController>(num3++, configDataChasmNodeInfo.NodeType)).UpdateNode(ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(_1.NodeParam.get_Item(i)), (Action<ConfigDataChasmNodeInfo>)OnGotoBtnClick);
+				((ChasmBossPanelItemUIInterface)GetSubItemByConfig<ChasmBossMissionItemUIController>(num3++, configDataChasmNodeInfo.NodeType)).UpdateNode(ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(p1.NodeParam.get_Item(i)), (Action<ConfigDataChasmNodeInfo>)OnGotoBtnClick);
 			}
 			else if (configDataChasmNodeInfo.NodeType == ChasmNodeType.ChasmNodeType_Reward)
 			{
-				((ChasmBossPanelItemUIInterface)GetSubItemByConfig<ChasmIntelligenceItemUIController>(num3++, configDataChasmNodeInfo.NodeType)).UpdateNode(ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(_1.NodeParam.get_Item(i)), (Action<ConfigDataChasmNodeInfo>)OnRewardBtnClick);
+				((ChasmBossPanelItemUIInterface)GetSubItemByConfig<ChasmIntelligenceItemUIController>(num3++, configDataChasmNodeInfo.NodeType)).UpdateNode(ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(p1.NodeParam.get_Item(i)), (Action<ConfigDataChasmNodeInfo>)OnRewardBtnClick);
 			}
-			if (ChasmUIUtil.GetNodeInfo(_1.NodeParam.get_Item(i)) is ChasmNodeOfBossBase chasmNodeOfBossBase)
+			if (ChasmUIUtil.GetNodeInfo(p1.NodeParam.get_Item(i)) is ChasmNodeOfBossBase chasmNodeOfBossBase)
 			{
 				num4++;
-				if (!string.IsNullOrEmpty(chasmNodeOfBossBase._0024Whd()))
+				if (!string.IsNullOrEmpty(chasmNodeOfBossBase._0024Yid()))
 				{
 					num2++;
-					list.Add(chasmNodeOfBossBase._0024Whd());
+					list.Add(chasmNodeOfBossBase._0024Yid());
 				}
 				if (configDataChasmNodeInfo.DropId != 0)
 				{
-					bool flag = ChasmUIUtil.CanNodeGetReward(configDataChasmNodeInfo.ID, out _2);
-					GetSubItemByConfig<ChasmBossRewardItemUIController>(num3++, ChasmNodeType.ChasmNodeType_Reward).UpdateBossRewardNode(configDataChasmNodeInfo, OnRewardBtnClick, num2 >= num4, flag);
+					bool p4 = ChasmUIUtil.CanNodeGetReward(configDataChasmNodeInfo.ID, out p3);
+					GetSubItemByConfig<ChasmBossRewardItemUIController>(num3++, ChasmNodeType.ChasmNodeType_Reward).UpdateBossRewardNode(configDataChasmNodeInfo, OnRewardBtnClick, num2 >= num4, p4);
 					num5++;
 				}
 			}
@@ -96,9 +96,9 @@ public class ChasmBossMissionUIController : UIControllerBase
 		GuildNetworkUtil.GetUserSummaryList(list, OnGetUserSummaryBack);
 	}
 
-	private void OnGetUserSummaryBack(bool _1, List<UserSummary> _1)
+	private void OnGetUserSummaryBack(bool p1, List<UserSummary> p2)
 	{
-		if (_1 == null || _1.Count < 1)
+		if (p2 == null || p2.Count < 1)
 		{
 			return;
 		}
@@ -112,7 +112,7 @@ public class ChasmBossMissionUIController : UIControllerBase
 			ChasmNodeOfBossBase bossInfo = ChasmUIUtil.GetNodeInfo(component.m_nodeConfig.ID) as ChasmNodeOfBossBase;
 			if (bossInfo != null)
 			{
-				UserSummary userSummary = _1.Find((UserSummary userSummary2) => userSummary2.UserId == bossInfo._0024Whd());
+				UserSummary userSummary = p2.Find((UserSummary userSummary2) => userSummary2.UserId == bossInfo._0024Yid());
 				if (userSummary != null)
 				{
 					component.UpdateNodeBossName(userSummary.Name);
@@ -121,35 +121,35 @@ public class ChasmBossMissionUIController : UIControllerBase
 		}
 	}
 
-	private T GetSubItemByConfig<T>(int _1, ChasmNodeType _1) where T : Component, ChasmBossPanelItemUIInterface
+	private T GetSubItemByConfig<T>(int p1, ChasmNodeType p2) where T : Component, ChasmBossPanelItemUIInterface
 	{
-		for (int i = _1; i < m_itemParent.transform.childCount; i++)
+		for (int i = p1; i < m_itemParent.transform.childCount; i++)
 		{
 			T component = m_itemParent.transform.GetChild(i).GetComponent<T>();
 			if (null != component)
 			{
-				component.transform.SetSiblingIndex(_1);
+				component.transform.SetSiblingIndex(p1);
 				return component;
 			}
 		}
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate((_1 == ChasmNodeType.ChasmNodeType_BossReward) ? m_item : m_rewardItem, m_itemParent.transform, _1: false);
-		gameObject.transform.SetSiblingIndex(_1);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate((p2 == ChasmNodeType.ChasmNodeType_BossReward) ? m_item : m_rewardItem, m_itemParent.transform, p3: false);
+		gameObject.transform.SetSiblingIndex(p1);
 		return gameObject.GetOrAddComponent<T>();
 	}
 
-	private void OnRewardBtnClick(ConfigDataChasmNodeInfo _1)
+	private void OnRewardBtnClick(ConfigDataChasmNodeInfo p1)
 	{
 		if (EventOnGetRewardBtnClick != null)
 		{
-			EventOnGetRewardBtnClick(_1);
+			EventOnGetRewardBtnClick(p1);
 		}
 	}
 
-	private void OnGotoBtnClick(ConfigDataChasmNodeInfo _1)
+	private void OnGotoBtnClick(ConfigDataChasmNodeInfo p1)
 	{
 		if (EventOnBossGotoBtnClick != null)
 		{
-			EventOnBossGotoBtnClick(_1);
+			EventOnBossGotoBtnClick(p1);
 		}
 	}
 

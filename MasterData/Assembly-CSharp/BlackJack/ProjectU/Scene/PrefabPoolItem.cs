@@ -31,19 +31,19 @@ public class PrefabPoolItem : MonoBehaviour
 
 	public CharResType CharResType => m_charResType;
 
-	public void Init(string _1, Transform _1, Transform _1, CharResType _1)
+	public void Init(string p1, Transform p2, Transform p3, CharResType p4)
 	{
-		m_resPath = _1;
-		m_poolRoot = _1;
-		m_poolPrefab = _1;
-		m_charResType = _1;
+		m_resPath = p1;
+		m_poolRoot = p2;
+		m_poolPrefab = p3;
+		m_charResType = p4;
 		m_bundleName = ResourceManager.Instance.GetBundleNameByAssetPath(m_resPath);
 	}
 
-	public void UpdatePool(string _1, Transform _1)
+	public void UpdatePool(string p1, Transform p2)
 	{
-		m_resPath = _1;
-		m_poolPrefab = _1;
+		m_resPath = p1;
+		m_poolPrefab = p2;
 		m_bundleName = ResourceManager.Instance.GetBundleNameByAssetPath(m_resPath);
 	}
 
@@ -69,7 +69,7 @@ public class PrefabPoolItem : MonoBehaviour
 
 	public bool IsUnusedPoolItem()
 	{
-		m_spawnedList.RemoveAll((Transform transform) => transform == null);
+		m_spawnedList.RemoveAll((Transform p1) => p1 == null);
 		if (m_spawnedList.Count == 0)
 		{
 			return true;
@@ -77,7 +77,7 @@ public class PrefabPoolItem : MonoBehaviour
 		return false;
 	}
 
-	public Transform Spawn(Transform _1)
+	public Transform Spawn(Transform p1)
 	{
 		m_despawnedList.RemoveAll((Transform transform3) => transform3 == null);
 		if (m_despawnedList.Count == 0)
@@ -92,24 +92,24 @@ public class PrefabPoolItem : MonoBehaviour
 			transform2.gameObject.SetActive(value: true);
 			m_despawnedList.Remove(transform2);
 			m_spawnedList.Add(transform2);
-			transform2.SetParent(_1);
+			transform2.SetParent(p1);
 			transform2.localPosition = Vector3.zero;
 			transform2.localRotation = Quaternion.identity;
 		}
 		return transform2;
 	}
 
-	public void Despawn(Transform _1)
+	public void Despawn(Transform p1)
 	{
-		if (m_spawnedList.Remove(_1))
+		if (m_spawnedList.Remove(p1))
 		{
-			m_despawnedList.Add(_1);
-			_1.gameObject.SetActive(value: false);
-			_1.SetParent(m_poolRoot, worldPositionStays: false);
+			m_despawnedList.Add(p1);
+			p1.gameObject.SetActive(value: false);
+			p1.SetParent(m_poolRoot, worldPositionStays: false);
 		}
 		else
 		{
-			UnityEngine.Object.Destroy(_1.gameObject);
+			UnityEngine.Object.Destroy(p1.gameObject);
 		}
 	}
 

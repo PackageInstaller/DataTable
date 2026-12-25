@@ -44,11 +44,11 @@ public sealed class ProCharacterSkinReClaimActivityInfo : IMessage<ProCharacterS
 	}
 
 	[DebuggerNonUserCode]
-	public ProCharacterSkinReClaimActivityInfo(ProCharacterSkinReClaimActivityInfo _1)
+	public ProCharacterSkinReClaimActivityInfo(ProCharacterSkinReClaimActivityInfo p1)
 		: this()
 	{
-		Claimed_ = _1.Claimed_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Claimed_ = p1.Claimed_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class ProCharacterSkinReClaimActivityInfo : IMessage<ProCharacterS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCharacterSkinReClaimActivityInfo);
+		return Equals(p1 as ProCharacterSkinReClaimActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCharacterSkinReClaimActivityInfo _1)
+	public bool Equals(ProCharacterSkinReClaimActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Claimed != _1.Claimed)
+		if (Claimed != p1.Claimed)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class ProCharacterSkinReClaimActivityInfo : IMessage<ProCharacterS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Claimed)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteBool(Claimed);
+			p1.WriteRawTag(8);
+			p1.WriteBool(Claimed);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class ProCharacterSkinReClaimActivityInfo : IMessage<ProCharacterS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCharacterSkinReClaimActivityInfo _1)
+	public void MergeFrom(ProCharacterSkinReClaimActivityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Claimed)
+			if (p1.Claimed)
 			{
-				Claimed = _1.Claimed;
+				Claimed = p1.Claimed;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				Claimed = _1.ReadBool();
+				Claimed = p1.ReadBool();
 			}
 		}
 	}

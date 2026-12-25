@@ -77,7 +77,7 @@ public sealed class ConfigDataTianDiCollectGodDemonStoryInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string SectionName => ConfigDataUtils._0024MGb(SectionNameKey);
+	public string SectionName => ConfigDataUtils._0024Shb(SectionNameKey);
 
 	[DebuggerNonUserCode]
 	public string ChapterNameKey
@@ -92,7 +92,7 @@ public sealed class ConfigDataTianDiCollectGodDemonStoryInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string ChapterName => ConfigDataUtils._0024MGb(ChapterNameKey);
+	public string ChapterName => ConfigDataUtils._0024Shb(ChapterNameKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTianDiCollectGodDemonStoryInfo()
@@ -100,14 +100,14 @@ public sealed class ConfigDataTianDiCollectGodDemonStoryInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTianDiCollectGodDemonStoryInfo(ConfigDataTianDiCollectGodDemonStoryInfo _1)
+	public ConfigDataTianDiCollectGodDemonStoryInfo(ConfigDataTianDiCollectGodDemonStoryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SectionIcon_ = _1.SectionIcon_;
-		SectionNameKey_ = _1.SectionNameKey_;
-		ChapterNameKey_ = _1.ChapterNameKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SectionIcon_ = p1.SectionIcon_;
+		SectionNameKey_ = p1.SectionNameKey_;
+		ChapterNameKey_ = p1.ChapterNameKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -117,39 +117,39 @@ public sealed class ConfigDataTianDiCollectGodDemonStoryInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTianDiCollectGodDemonStoryInfo);
+		return Equals(p1 as ConfigDataTianDiCollectGodDemonStoryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTianDiCollectGodDemonStoryInfo _1)
+	public bool Equals(ConfigDataTianDiCollectGodDemonStoryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SectionIcon != _1.SectionIcon)
+		if (SectionIcon != p1.SectionIcon)
 		{
 			return false;
 		}
-		if (SectionNameKey != _1.SectionNameKey)
+		if (SectionNameKey != p1.SectionNameKey)
 		{
 			return false;
 		}
-		if (ChapterNameKey != _1.ChapterNameKey)
+		if (ChapterNameKey != p1.ChapterNameKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,31 +186,31 @@ public sealed class ConfigDataTianDiCollectGodDemonStoryInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SectionIcon.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(SectionIcon);
+			p1.WriteRawTag(26);
+			p1.WriteString(SectionIcon);
 		}
 		if (SectionNameKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(SectionNameKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(SectionNameKey);
 		}
 		if (ChapterNameKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(ChapterNameKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(ChapterNameKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -242,52 +242,52 @@ public sealed class ConfigDataTianDiCollectGodDemonStoryInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTianDiCollectGodDemonStoryInfo _1)
+	public void MergeFrom(ConfigDataTianDiCollectGodDemonStoryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.SectionIcon.Length != 0)
+			if (p1.SectionIcon.Length != 0)
 			{
-				SectionIcon = _1.SectionIcon;
+				SectionIcon = p1.SectionIcon;
 			}
-			if (_1.SectionNameKey.Length != 0)
+			if (p1.SectionNameKey.Length != 0)
 			{
-				SectionNameKey = _1.SectionNameKey;
+				SectionNameKey = p1.SectionNameKey;
 			}
-			if (_1.ChapterNameKey.Length != 0)
+			if (p1.ChapterNameKey.Length != 0)
 			{
-				ChapterNameKey = _1.ChapterNameKey;
+				ChapterNameKey = p1.ChapterNameKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				SectionIcon = string.Intern(_1.ReadString());
+				SectionIcon = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				SectionNameKey = string.Intern(_1.ReadString());
+				SectionNameKey = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				ChapterNameKey = string.Intern(_1.ReadString());
+				ChapterNameKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

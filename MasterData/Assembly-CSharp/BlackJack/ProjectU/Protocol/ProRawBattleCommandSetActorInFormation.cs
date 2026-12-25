@@ -78,13 +78,13 @@ public sealed class ProRawBattleCommandSetActorInFormation : IMessage<ProRawBatt
 	}
 
 	[DebuggerNonUserCode]
-	public ProRawBattleCommandSetActorInFormation(ProRawBattleCommandSetActorInFormation _1)
+	public ProRawBattleCommandSetActorInFormation(ProRawBattleCommandSetActorInFormation p1)
 		: this()
 	{
-		ControllerId_ = _1.ControllerId_;
-		CharInstanceInfo_ = ((_1.CharInstanceInfo_ != null) ? _1.CharInstanceInfo_.Clone() : null);
-		Location_ = ((_1.Location_ != null) ? _1.Location_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ControllerId_ = p1.ControllerId_;
+		CharInstanceInfo_ = ((p1.CharInstanceInfo_ != null) ? p1.CharInstanceInfo_.Clone() : null);
+		Location_ = ((p1.Location_ != null) ? p1.Location_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProRawBattleCommandSetActorInFormation : IMessage<ProRawBatt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRawBattleCommandSetActorInFormation);
+		return Equals(p1 as ProRawBattleCommandSetActorInFormation);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRawBattleCommandSetActorInFormation _1)
+	public bool Equals(ProRawBattleCommandSetActorInFormation p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ControllerId != _1.ControllerId)
+		if (ControllerId != p1.ControllerId)
 		{
 			return false;
 		}
-		if (!object.Equals(CharInstanceInfo, _1.CharInstanceInfo))
+		if (!object.Equals(CharInstanceInfo, p1.CharInstanceInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(Location, _1.Location))
+		if (!object.Equals(Location, p1.Location))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProRawBattleCommandSetActorInFormation : IMessage<ProRawBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ControllerId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ControllerId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ControllerId);
 		}
 		if (CharInstanceInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(CharInstanceInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(CharInstanceInfo);
 		}
 		if (Location_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(Location);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(Location);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,62 +202,62 @@ public sealed class ProRawBattleCommandSetActorInFormation : IMessage<ProRawBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRawBattleCommandSetActorInFormation _1)
+	public void MergeFrom(ProRawBattleCommandSetActorInFormation p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ControllerId != 0)
+		if (p1.ControllerId != 0)
 		{
-			ControllerId = _1.ControllerId;
+			ControllerId = p1.ControllerId;
 		}
-		if (_1.CharInstanceInfo_ != null)
+		if (p1.CharInstanceInfo_ != null)
 		{
 			if (CharInstanceInfo_ == null)
 			{
 				CharInstanceInfo_ = new ProCharInstanceInfo();
 			}
-			CharInstanceInfo.MergeFrom(_1.CharInstanceInfo);
+			CharInstanceInfo.MergeFrom(p1.CharInstanceInfo);
 		}
-		if (_1.Location_ != null)
+		if (p1.Location_ != null)
 		{
 			if (Location_ == null)
 			{
 				Location_ = new ProGrid2D();
 			}
-			Location.MergeFrom(_1.Location);
+			Location.MergeFrom(p1.Location);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ControllerId = _1.ReadInt32();
+				ControllerId = p1.ReadInt32();
 				break;
 			case 18u:
 				if (CharInstanceInfo_ == null)
 				{
 					CharInstanceInfo_ = new ProCharInstanceInfo();
 				}
-				_1.ReadMessage(CharInstanceInfo_);
+				p1.ReadMessage(CharInstanceInfo_);
 				break;
 			case 26u:
 				if (Location_ == null)
 				{
 					Location_ = new ProGrid2D();
 				}
-				_1.ReadMessage(Location_);
+				p1.ReadMessage(Location_);
 				break;
 			}
 		}

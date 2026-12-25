@@ -7,9 +7,9 @@ public sealed class SoulStonePlanRemoveNetTask : NetWorkTaskBase
 {
 	public int m_instanceId;
 
-	public SoulStonePlanRemoveNetTask(int _1)
+	public SoulStonePlanRemoveNetTask(int p1)
 	{
-		m_instanceId = _1;
+		m_instanceId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -30,9 +30,9 @@ public sealed class SoulStonePlanRemoveNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnSoulPlanRemove(int _1)
+	private void OnSoulPlanRemove(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

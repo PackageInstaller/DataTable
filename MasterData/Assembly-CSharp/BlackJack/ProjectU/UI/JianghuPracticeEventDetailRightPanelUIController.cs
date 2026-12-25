@@ -51,44 +51,44 @@ public class JianghuPracticeEventDetailRightPanelUIController : UIControllerBase
 		m_additionalBuff = GameObjectUtility.AddControllerToGameObject<JianghuPracticeEventAdditionalBuffUICtrl>(m_additionalBuffItem);
 	}
 
-	public void UpdateView(ConfigDataCliqueChallengeEventInfo _1)
+	public void UpdateView(ConfigDataCliqueChallengeEventInfo p1)
 	{
-		m_eventCfg = _1;
+		m_eventCfg = p1;
 		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(m_eventCfg.BattleAssistId);
-		m_eventDescText.text = ConfigDataUtils._0024MGb(m_eventCfg.DescStrKey);
-		m_effectDescText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
-		m_titleText.text = ConfigDataUtils._0024MGb(m_eventCfg.NameStrKey);
+		m_eventDescText.text = ConfigDataUtils._0024Shb(m_eventCfg.DescStrKey);
+		m_effectDescText.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.AssistDescStrKey);
+		m_titleText.text = ConfigDataUtils._0024Shb(m_eventCfg.NameStrKey);
 		SwitchEventState(m_eventCfg.CliqueEventType);
-		m_detailCondCtrl.UpdateView(_1);
-		m_additionalBuff.UpdateView(_1, null);
-		m_completedTag.SetActiveSafely(_1: false);
+		m_detailCondCtrl.UpdateView(p1);
+		m_additionalBuff.UpdateView(p1, null);
+		m_completedTag.SetActiveSafely(p2: false);
 	}
 
-	public void SwitchCondStatus(List<int> _1)
+	public void SwitchCondStatus(List<int> p1)
 	{
-		m_detailCondCtrl.SwitchCondItemStatus(_1);
-		m_additionalBuff.UpdateView(m_eventCfg, _1);
-		bool flag = Singleton<JianghuPracticeDataModel>.Instance.CanEventComplete(m_eventCfg.ID, _1, out var _);
-		m_completedTag.SetActiveSafely(flag);
+		m_detailCondCtrl.SwitchCondItemStatus(p1);
+		m_additionalBuff.UpdateView(m_eventCfg, p1);
+		bool p2 = Singleton<JianghuPracticeDataModel>.Instance.CanEventComplete(m_eventCfg.ID, p1, out var _);
+		m_completedTag.SetActiveSafely(p2);
 	}
 
-	private void SwitchEventState(CliqueChallengeEventType _1)
+	private void SwitchEventState(CliqueChallengeEventType p1)
 	{
-		m_debuffTitle.SetActiveSafely(_1: false);
-		m_buffAndSpecialTitle.SetActiveSafely(_1: false);
-		switch (_1)
+		m_debuffTitle.SetActiveSafely(p2: false);
+		m_buffAndSpecialTitle.SetActiveSafely(p2: false);
+		switch (p1)
 		{
 		case CliqueChallengeEventType.CliqueChallengeEventType_Buff:
 			m_switchState.SetToUIStateExtra("Buff");
-			m_buffAndSpecialTitle.SetActiveSafely(_1: true);
+			m_buffAndSpecialTitle.SetActiveSafely(p2: true);
 			break;
 		case CliqueChallengeEventType.CliqueChallengeEventType_Debuff:
 			m_switchState.SetToUIStateExtra("DeBuff");
-			m_debuffTitle.SetActiveSafely(_1: true);
+			m_debuffTitle.SetActiveSafely(p2: true);
 			break;
 		case CliqueChallengeEventType.CliqueChallengeEventType_Special:
 			m_switchState.SetToUIStateExtra("SPBuff");
-			m_buffAndSpecialTitle.SetActiveSafely(_1: true);
+			m_buffAndSpecialTitle.SetActiveSafely(p2: true);
 			break;
 		}
 	}

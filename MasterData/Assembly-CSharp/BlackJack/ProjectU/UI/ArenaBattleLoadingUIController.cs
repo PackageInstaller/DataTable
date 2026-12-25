@@ -53,13 +53,13 @@ public class ArenaBattleLoadingUIController : LoadingUIController
 		m_rightCharWrap.ClearCachedRes();
 	}
 
-	public override void ShowLoadingUI(Action<bool> _1, object _1 = null, object _1 = null)
+	public override void ShowLoadingUI(Action<bool> p1, object p2 = null, object p3 = null)
 	{
-		PlayerSimpleInfo playerSimpleInfo = _1 as PlayerSimpleInfo;
-		PlayerSimpleInfo playerSimpleInfo2 = _1 as PlayerSimpleInfo;
+		PlayerSimpleInfo playerSimpleInfo = p2 as PlayerSimpleInfo;
+		PlayerSimpleInfo playerSimpleInfo2 = p3 as PlayerSimpleInfo;
 		if (playerSimpleInfo == null || playerSimpleInfo2 == null)
 		{
-			m_uiStateController.SetToUIStateExtra("Show", _1: false, _1: false, _1);
+			m_uiStateController.SetToUIStateExtra("Show", p2: false, p3: false, p1);
 			return;
 		}
 		ConfigDataCharacterShowInfo characterShowInfoByHeadIcon = UIUtility.GetCharacterShowInfoByHeadIcon(playerSimpleInfo.HeadIcon, playerSimpleInfo.BattleShowIcon);
@@ -78,16 +78,16 @@ public class ArenaBattleLoadingUIController : LoadingUIController
 		m_rightPlayerLevelText.text = playerSimpleInfo2.Level.ToString();
 		m_rightPlayerNameText.text = playerSimpleInfo2.Name;
 		UIUtility.SetPlayerNameplate(m_rightPlayerNameTagDummy, playerSimpleInfo2.EquipTitle);
-		m_uiStateController.SetToUIStateExtra("Show", _1: false, _1: false, _1);
+		m_uiStateController.SetToUIStateExtra("Show", p2: false, p3: false, p1);
 	}
 
-	public override void HideLoadingUI(Action<bool> _1)
+	public override void HideLoadingUI(Action<bool> p1)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024kJd() % 2 == 0;
+		bool flag = GameStaticVar.gamePlayer._0024mKd() % 2 == 0;
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.isReportReplay && Singleton<BattleManager>.Instance.replayContext != null && Singleton<BattleManager>.Instance.replayContext.battleRecord != null)
 		{
 			flag = Singleton<BattleManager>.Instance.replayContext.battleRecord.m_randomSeed % 2 == 0;
 		}
-		m_uiStateController.SetToUIStateExtra(flag ? "LeftClose" : "RightClose", _1: false, _1: false, _1);
+		m_uiStateController.SetToUIStateExtra(flag ? "LeftClose" : "RightClose", p2: false, p3: false, p1);
 	}
 }

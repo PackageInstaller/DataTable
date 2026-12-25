@@ -20,7 +20,7 @@ public sealed class ActivityItemExchangeItemUIController : UIControllerBase
 		Changed
 	}
 
-	public delegate bool CustomCanBuyCheck(ExchangeStoreItem _1, int _1, out string _1);
+	public delegate bool CustomCanBuyCheck(ExchangeStoreItem p1, int p2, out string p3);
 
 	public StoreId m_storeId;
 
@@ -63,14 +63,14 @@ public sealed class ActivityItemExchangeItemUIController : UIControllerBase
 
 	public event Action<ActivityItemExchangeItemUIController> EventOnExchange;
 
-	public void ShowItem(ExchangeStoreItem _1, StoreId _1, CustomCanBuyCheck _1 = null)
+	public void ShowItem(ExchangeStoreItem p1, StoreId p2, CustomCanBuyCheck p3 = null)
 	{
-		ExchangeStoreItem = _1;
-		ConfExchangeItemInfo = _1._0024Hhb();
-		m_storeId = _1;
+		ExchangeStoreItem = p1;
+		ConfExchangeItemInfo = p1._0024NHb();
+		m_storeId = p2;
 		ShowItems();
-		ShowBtnState(_1);
-		StrangeMazeUtil.AddExchangeItemNew(_1, _1);
+		ShowBtnState(p3);
+		StrangeMazeUtil.AddExchangeItemNew(p2, p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -84,13 +84,13 @@ public sealed class ActivityItemExchangeItemUIController : UIControllerBase
 			m_items.Add(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(asset, m_itemDummy2)));
 			m_items.Add(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(asset, m_itemDummy3)));
 			m_items.Add(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(asset, m_itemDummy4)));
-			m_items.ForEach((CommonItemIconUIController commonItemIconUIController) =>
+			m_items.ForEach((CommonItemIconUIController p1) =>
 			{
-				commonItemIconUIController.RegisterDefaultItemClick();
+				p1.RegisterDefaultItemClick();
 			});
-			m_items.ForEach((CommonItemIconUIController commonItemIconUIController) =>
+			m_items.ForEach((CommonItemIconUIController p1) =>
 			{
-				commonItemIconUIController.SetActiveSafely(_1: false);
+				p1.SetActiveSafely(p2: false);
 			});
 		}
 		m_exchangeButton.onClick.AddListener(OnExchangeBtnCb);
@@ -105,58 +105,58 @@ public sealed class ActivityItemExchangeItemUIController : UIControllerBase
 			if (i < ConfExchangeItemInfo.NeedItems.Count)
 			{
 				commonItemIconUIController.SetItemInfo(ConfExchangeItemInfo.NeedItems.get_Item(i));
-				commonItemIconUIController.SetActiveSafely(_1: true);
+				commonItemIconUIController.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				commonItemIconUIController.SetActiveSafely(_1: false);
+				commonItemIconUIController.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private void ShowBtnState(CustomCanBuyCheck _1 = null)
+	private void ShowBtnState(CustomCanBuyCheck p1 = null)
 	{
-		m_customCanBuyCheck = _1;
-		m_notice.SetActiveSafely(_1: false);
+		m_customCanBuyCheck = p1;
+		m_notice.SetActiveSafely(p2: false);
 		int playerBuyMinLevel = ConfExchangeItemInfo.PlayerBuyMinLevel;
-		int num = GameStaticVar.gamePlayer._0024uiD();
-		if (ExchangeStoreItem._0024ohb() != StoreItemUnlockType.StoreItemUnlockType_None || num < playerBuyMinLevel)
+		int num = GameStaticVar.gamePlayer._0024wjD();
+		if (ExchangeStoreItem._0024uHb() != StoreItemUnlockType.StoreItemUnlockType_None || num < playerBuyMinLevel)
 		{
-			m_rightGroup.SetActiveSafely(_1: false);
+			m_rightGroup.SetActiveSafely(p2: false);
 			ShowLockState();
 			return;
 		}
-		if (ExchangeStoreItem._0024Lhb())
+		if (ExchangeStoreItem._0024RHb())
 		{
 			m_rightGroup.SetToUIStateExtra("Exchanged");
 			return;
 		}
-		int _2 = 0;
-		ExchangeStoreItem _3 = ExchangeStoreItem;
-		bool flag = GameStaticVar.gamePlayer._0024SsD((int)m_storeId, ExchangeStoreItem._0024hhb(), 1, out _3, out _2);
-		if (_1 != null)
+		int p2 = 0;
+		ExchangeStoreItem p3 = ExchangeStoreItem;
+		bool flag = GameStaticVar.gamePlayer._0024UtD((int)m_storeId, ExchangeStoreItem._0024nHb(), 1, out p3, out p2);
+		if (p1 != null)
 		{
-			flag &= _1(ExchangeStoreItem, 1, out var _);
+			flag &= p1(ExchangeStoreItem, 1, out var _);
 		}
 		m_rightGroup.SetToUIStateExtra(flag ? "Normal" : "Disable");
-		m_amountText.text = ExchangeStoreItem._0024jhb() + "/" + ExchangeStoreItem._0024Jhb();
+		m_amountText.text = ExchangeStoreItem._0024pHb() + "/" + ExchangeStoreItem._0024PHb();
 	}
 
 	private void ShowLockState()
 	{
-		m_notice.SetActiveSafely(_1: true);
+		m_notice.SetActiveSafely(p2: true);
 		int playerBuyMinLevel = ConfExchangeItemInfo.PlayerBuyMinLevel;
-		int num = GameStaticVar.gamePlayer._0024uiD();
+		int num = GameStaticVar.gamePlayer._0024wjD();
 		string empty = string.Empty;
-		empty = ((num >= playerBuyMinLevel) ? ConfExchangeItemInfo.StoreItemTip : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ExchangeStoreTip1), playerBuyMinLevel));
+		empty = ((num >= playerBuyMinLevel) ? ConfExchangeItemInfo.StoreItemTip : string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ExchangeStoreTip1), playerBuyMinLevel));
 		m_noticeText.text = empty;
 	}
 
 	private void OnExchangeBtnCb()
 	{
-		if (m_customCanBuyCheck != null && !m_customCanBuyCheck(ExchangeStoreItem, 1, out var ))
+		if (m_customCanBuyCheck != null && !m_customCanBuyCheck(ExchangeStoreItem, 1, out var p))
 		{
-			TipWindowUITask.ShowTipWindow();
+			TipWindowUITask.ShowTipWindow(p);
 		}
 		else if (EventOnExchange != null)
 		{

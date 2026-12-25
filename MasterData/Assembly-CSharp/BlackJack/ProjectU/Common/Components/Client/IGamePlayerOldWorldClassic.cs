@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerOldWorldClassic : IGamePlayerOldWorldClassicBase
 {
-	void _0024ryd(GameFunctionType _1);
+	void _0024tzd(GameFunctionType p1);
 
-	void _0024Ryd();
+	void _0024Tzd();
 }

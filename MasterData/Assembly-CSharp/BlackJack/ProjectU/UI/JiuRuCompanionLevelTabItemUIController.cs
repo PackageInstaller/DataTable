@@ -20,17 +20,17 @@ public class JiuRuCompanionLevelTabItemUIController : UIControllerBase
 
 	public event Action<int> EventOnButtonClick;
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		m_level = _1;
+		m_level = p1;
 		EventOnButtonClick = null;
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void RefreshItem(int _1)
+	public void RefreshItem(int p1)
 	{
-		m_selectStateCtrl.SetToUIStateExtra((_1 == m_level) ? "Select" : "Normal");
+		m_selectStateCtrl.SetToUIStateExtra((p1 == m_level) ? "Select" : "Normal");
 	}
 
 	private void OnButtonClick()

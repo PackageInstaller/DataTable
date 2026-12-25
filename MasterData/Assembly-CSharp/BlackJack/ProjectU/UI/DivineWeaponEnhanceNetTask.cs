@@ -12,11 +12,11 @@ public class DivineWeaponEnhanceNetTask : NetWorkTaskBase
 
 	private DivineWeaponEnhanceGroupType m_groupType;
 
-	public DivineWeaponEnhanceNetTask(int _1, DivineWeaponEnhanceGroupType _1, int _1)
+	public DivineWeaponEnhanceNetTask(int p1, DivineWeaponEnhanceGroupType p2, int p3)
 	{
-		m_charId = _1;
-		m_groupType = _1;
-		m_index = _1;
+		m_charId = p1;
+		m_groupType = p2;
+		m_index = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,12 +34,12 @@ public class DivineWeaponEnhanceNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnDivineWeaponEnhance(int _1, int _1, DivineWeaponEnhanceGroupType _1, int _1)
+	protected void OnDivineWeaponEnhance(int p1, int p2, DivineWeaponEnhanceGroupType p3, int p4)
 	{
-		Result = _1;
-		m_charId = _1;
-		m_groupType = _1;
-		m_index = _1;
+		Result = p1;
+		m_charId = p2;
+		m_groupType = p3;
+		m_index = p4;
 		OnTransactionComplete();
 	}
 

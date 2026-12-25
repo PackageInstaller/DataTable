@@ -38,34 +38,34 @@ public class BagBoxInfoUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BagBoxInfoUITask StartTask(ConfigDataItemInfo _1)
+	public static BagBoxInfoUITask StartTask(ConfigDataItemInfo p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BagBoxInfoUITask).Name);
-		uIIntentCustom.SetParam("p0", _1);
+		uIIntentCustom.SetParam("p0", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as BagBoxInfoUITask;
 	}
 
-	public BagBoxInfoUITask(string _1)
+	public BagBoxInfoUITask(string p1)
 		: base(typeof(BagBoxInfoUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnNewIntent(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -81,17 +81,17 @@ public class BagBoxInfoUITask : UITask
 	protected override void UpdateView()
 	{
 		m_mainCtrl.UpdateView(m_config);
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_config = _1.GetClassParam<ConfigDataItemInfo>("p0");
+		m_config = p1.GetClassParam<ConfigDataItemInfo>("p0");
 	}
 
-	private void Close(UIControllerBase _1)
+	private void Close(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

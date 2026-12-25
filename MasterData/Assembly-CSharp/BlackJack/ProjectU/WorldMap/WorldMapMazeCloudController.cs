@@ -5,15 +5,15 @@ namespace BlackJack.ProjectU.WorldMap;
 
 public class WorldMapMazeCloudController : WorldMapCloudController
 {
-	public static WorldMapMazeCloudController CreateMazeCloud(WorldMapCloudDes _1)
+	public static WorldMapMazeCloudController CreateMazeCloud(WorldMapCloudDes p1)
 	{
-		WorldMapMazeCloudController component = _1.GetComponent<WorldMapMazeCloudController>();
+		WorldMapMazeCloudController component = p1.GetComponent<WorldMapMazeCloudController>();
 		if (component != null)
 		{
 			return component;
 		}
-		component = GameObjectUtility.AddControllerToGameObject<WorldMapMazeCloudController>(_1.gameObject);
-		component.Initialize(_1);
+		component = GameObjectUtility.AddControllerToGameObject<WorldMapMazeCloudController>(p1.gameObject);
+		component.Initialize(p1);
 		return component;
 	}
 

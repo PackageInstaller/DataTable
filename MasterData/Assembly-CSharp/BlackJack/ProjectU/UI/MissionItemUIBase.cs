@@ -70,22 +70,22 @@ public class MissionItemUIBase : UIControllerBase
 
 	public void Init()
 	{
-		ScrollItemCtrl = base.gameObject.GetComponent<ScrollItemBaseUIController>();
+		ScrollItemCtrl = gameObject.GetComponent<ScrollItemBaseUIController>();
 		ScrollItemCtrl.Init(this);
 		if (m_items.Count == 0)
 		{
 			GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_rewardItemWithTagResPath);
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, m_itemDummyParent1);
-			m_items.Add(GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(gameObject));
+			GameObject p = GameObjectInstanteUtil.Instantiate(asset, m_itemDummyParent1);
+			m_items.Add(GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(p));
 			if (null != m_itemDummyParent2)
 			{
-				gameObject = GameObjectInstanteUtil.Instantiate(asset, m_itemDummyParent2);
-				m_items.Add(GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(gameObject));
+				p = GameObjectInstanteUtil.Instantiate(asset, m_itemDummyParent2);
+				m_items.Add(GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(p));
 			}
 			if (null != m_itemDummyParent3)
 			{
-				gameObject = GameObjectInstanteUtil.Instantiate(asset, m_itemDummyParent3);
-				m_items.Add(GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(gameObject));
+				p = GameObjectInstanteUtil.Instantiate(asset, m_itemDummyParent3);
+				m_items.Add(GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(p));
 			}
 			m_items.ForEach((RewardItemWithTagUIController rewardItemWithTagUIController) =>
 			{
@@ -95,30 +95,30 @@ public class MissionItemUIBase : UIControllerBase
 		}
 	}
 
-	public void UpdateView(ILBGamePlayerProcessingMissionBase _1)
+	public void UpdateView(ILBGamePlayerProcessingMissionBase p1)
 	{
-		m_mission = _1;
-		m_missionConfigId = m_mission._0024SHe();
-		m_missionInfo = m_mission._0024RHe();
+		m_mission = p1;
+		m_missionConfigId = m_mission._0024Hje();
+		m_missionInfo = m_mission._0024Gje();
 		UpdateInfo();
 	}
 
-	public void UpdateView(ConfigDataMissionInfo _1)
+	public void UpdateView(ConfigDataMissionInfo p1)
 	{
-		m_missionInfo = _1;
+		m_missionInfo = p1;
 		m_mission = null;
 		m_missionConfigId = m_missionInfo.ID;
 		UpdateInfo();
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
-	public void RegisterItemGetRewardEvent(Action<int> _1)
+	public void RegisterItemGetRewardEvent(Action<int> p1)
 	{
-		OnGetMissionReward = _1;
+		OnGetMissionReward = p1;
 		m_getRewardButton.onClick.RemoveListener(OnGetRewardsButtonClick);
 		m_getRewardButton.onClick.AddListener(OnGetRewardsButtonClick);
 	}
@@ -127,66 +127,66 @@ public class MissionItemUIBase : UIControllerBase
 	{
 		if (null != m_titleText)
 		{
-			m_titleText.text = ConfigDataUtils._0024MGb(m_missionInfo.TitleStrKey);
+			m_titleText.text = ConfigDataUtils._0024Shb(m_missionInfo.TitleStrKey);
 		}
-		m_descText.text = ConfigDataUtils._0024MGb(m_missionInfo.DescStrKey);
-		int num = -1;
-		int num2 = -1;
+		m_descText.text = ConfigDataUtils._0024Shb(m_missionInfo.DescStrKey);
+		int p = -1;
+		int p2 = -1;
 		if (GameStaticVar.gamePlayer != null)
 		{
-			num = GameStaticVar.gamePlayer._0024SXD(m_missionConfigId);
-			if (GameStaticVar.gamePlayer._0024jjD())
+			p = GameStaticVar.gamePlayer._0024UYD(m_missionConfigId);
+			if (GameStaticVar.gamePlayer._0024lkD())
 			{
-				num2 = m_missionInfo.NoviceSpeedReward;
+				p2 = m_missionInfo.NoviceSpeedReward;
 			}
 		}
-		FillDropItemInfo(num, num2);
-		float num3 = (float)m_missionInfo._0024tjb(0) * 1f;
-		float num4 = ((m_mission != null) ? ((float)m_mission._0024THe() * 1f) : num3);
-		bool flag = m_mission != null && m_mission._0024tHe();
-		FillProgressInfo(num4, num3, flag, m_mission == null);
+		FillDropItemInfo(p, p2);
+		float num = (float)m_missionInfo._0024zJb(0) * 1f;
+		float p3 = ((m_mission != null) ? ((float)m_mission._0024Ije() * 1f) : num);
+		bool p4 = m_mission != null && m_mission._0024ije();
+		FillProgressInfo(p3, num, p4, m_mission == null);
 	}
 
-	protected virtual void FillProgressInfo(float _1, float _1, bool _1, bool _1)
+	protected virtual void FillProgressInfo(float p1, float p2, bool p3, bool p4)
 	{
-		m_progessBar.fillAmount = _1 * 1f / _1;
-		m_valueText.text = $"<size=40><color=#F19149FF>{_1}</color></size>/{_1}";
-		if (_1)
+		m_progessBar.fillAmount = p1 * 1f / p2;
+		m_valueText.text = $"<size=40><color=#F19149FF>{p1}</color></size>/{p2}";
+		if (p4)
 		{
-			m_getRewardButtonUIState.SetActiveSafely(_1: false);
-			m_completedUIState.SetActiveSafely(_1: true);
+			m_getRewardButtonUIState.SetActiveSafely(p2: false);
+			m_completedUIState.SetActiveSafely(p2: true);
 			m_completedUIState.SetToUIStateExtra(UnityEngine.Random.Range(1, 3).ToString());
 			m_getRewardButton.interactable = false;
 		}
 		else
 		{
-			m_getRewardButtonUIState.SetActiveSafely(_1: true);
-			m_getRewardButtonUIState.SetToUIStateExtra(_1 ? "Normal" : "Grey");
-			m_completedUIState.SetActiveSafely(_1: false);
-			m_getRewardButton.interactable = _1;
+			m_getRewardButtonUIState.SetActiveSafely(p2: true);
+			m_getRewardButtonUIState.SetToUIStateExtra(p3 ? "Normal" : "Grey");
+			m_completedUIState.SetActiveSafely(p2: false);
+			m_getRewardButton.interactable = p3;
 		}
 	}
 
-	protected virtual void FillDropItemInfo(int _1, int _1 = -1)
+	protected virtual void FillDropItemInfo(int p1, int p2 = -1)
 	{
 		int i = 0;
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out var _2);
-		foreach (BagItem item in _2)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out var p3);
+		foreach (BagItem item in p3)
 		{
 			if (m_items.Count > i)
 			{
-				m_items.get_Item(i).SetActiveSafely(_1: true);
+				m_items.get_Item(i).SetActiveSafely(p2: true);
 				m_items.get_Item(i).SetItemInfo(item);
 				m_items.get_Item(i).SetRewardState(RewardItemWithTagUIController.ERewardState.None);
 				i++;
 			}
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out _2);
-		foreach (BagItem item2 in _2)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p2, out p3);
+		foreach (BagItem item2 in p3)
 		{
 			if (m_items.Count > i)
 			{
-				m_items.get_Item(i).SetActiveSafely(_1: true);
+				m_items.get_Item(i).SetActiveSafely(p2: true);
 				m_items.get_Item(i).SetItemInfo(item2);
 				m_items.get_Item(i).SetRewardState(RewardItemWithTagUIController.ERewardState.ExtraReward);
 				i++;
@@ -194,7 +194,7 @@ public class MissionItemUIBase : UIControllerBase
 		}
 		for (; i < m_items.Count; i++)
 		{
-			m_items.get_Item(i).SetActiveSafely(_1: false);
+			m_items.get_Item(i).SetActiveSafely(p2: false);
 			m_items.get_Item(i).SetRewardState(RewardItemWithTagUIController.ERewardState.None);
 		}
 	}

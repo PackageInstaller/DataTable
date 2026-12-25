@@ -273,7 +273,7 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -288,7 +288,7 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 		}
 	}
 
-	public string SectionDesc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string SectionDesc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string TipStrKey
@@ -303,7 +303,7 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 		}
 	}
 
-	public string TipStr => ConfigDataUtils._0024MGb(TipStrKey);
+	public string TipStr => ConfigDataUtils._0024Shb(TipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRiftReviewSectionInfo()
@@ -311,28 +311,28 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRiftReviewSectionInfo(ConfigDataRiftReviewSectionInfo _1)
+	public ConfigDataRiftReviewSectionInfo(ConfigDataRiftReviewSectionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Difficulty_ = _1.Difficulty_;
-		RiftLevelId_ = _1.RiftLevelId_;
-		DialogBeforeId_ = _1.DialogBeforeId_;
-		DialogAfterId_ = _1.DialogAfterId_;
-		AchievementCompleteDialogAfterId_ = _1.AchievementCompleteDialogAfterId_;
-		CutInVideoId_ = _1.CutInVideoId_;
-		PreSectionId_ = _1.PreSectionId_;
-		UnlockConditions_ = _1.UnlockConditions_.Clone();
-		GroupSectionIds_ = _1.GroupSectionIds_.Clone();
-		AutoCompleteAchievement_ = _1.AutoCompleteAchievement_.Clone();
-		Image_ = _1.Image_;
-		MapBg_ = _1.MapBg_;
-		OpenDay_ = _1.OpenDay_;
-		MaxReward_ = _1.MaxReward_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		TipStrKey_ = _1.TipStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Difficulty_ = p1.Difficulty_;
+		RiftLevelId_ = p1.RiftLevelId_;
+		DialogBeforeId_ = p1.DialogBeforeId_;
+		DialogAfterId_ = p1.DialogAfterId_;
+		AchievementCompleteDialogAfterId_ = p1.AchievementCompleteDialogAfterId_;
+		CutInVideoId_ = p1.CutInVideoId_;
+		PreSectionId_ = p1.PreSectionId_;
+		UnlockConditions_ = p1.UnlockConditions_.Clone();
+		GroupSectionIds_ = p1.GroupSectionIds_.Clone();
+		AutoCompleteAchievement_ = p1.AutoCompleteAchievement_.Clone();
+		Image_ = p1.Image_;
+		MapBg_ = p1.MapBg_;
+		OpenDay_ = p1.OpenDay_;
+		MaxReward_ = p1.MaxReward_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		TipStrKey_ = p1.TipStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -342,95 +342,95 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRiftReviewSectionInfo);
+		return Equals(p1 as ConfigDataRiftReviewSectionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRiftReviewSectionInfo _1)
+	public bool Equals(ConfigDataRiftReviewSectionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Difficulty != _1.Difficulty)
+		if (Difficulty != p1.Difficulty)
 		{
 			return false;
 		}
-		if (RiftLevelId != _1.RiftLevelId)
+		if (RiftLevelId != p1.RiftLevelId)
 		{
 			return false;
 		}
-		if (DialogBeforeId != _1.DialogBeforeId)
+		if (DialogBeforeId != p1.DialogBeforeId)
 		{
 			return false;
 		}
-		if (DialogAfterId != _1.DialogAfterId)
+		if (DialogAfterId != p1.DialogAfterId)
 		{
 			return false;
 		}
-		if (AchievementCompleteDialogAfterId != _1.AchievementCompleteDialogAfterId)
+		if (AchievementCompleteDialogAfterId != p1.AchievementCompleteDialogAfterId)
 		{
 			return false;
 		}
-		if (CutInVideoId != _1.CutInVideoId)
+		if (CutInVideoId != p1.CutInVideoId)
 		{
 			return false;
 		}
-		if (PreSectionId != _1.PreSectionId)
+		if (PreSectionId != p1.PreSectionId)
 		{
 			return false;
 		}
-		if (!UnlockConditions_.Equals(_1.UnlockConditions_))
+		if (!UnlockConditions_.Equals(p1.UnlockConditions_))
 		{
 			return false;
 		}
-		if (!GroupSectionIds_.Equals(_1.GroupSectionIds_))
+		if (!GroupSectionIds_.Equals(p1.GroupSectionIds_))
 		{
 			return false;
 		}
-		if (!AutoCompleteAchievement_.Equals(_1.AutoCompleteAchievement_))
+		if (!AutoCompleteAchievement_.Equals(p1.AutoCompleteAchievement_))
 		{
 			return false;
 		}
-		if (Image != _1.Image)
+		if (Image != p1.Image)
 		{
 			return false;
 		}
-		if (MapBg != _1.MapBg)
+		if (MapBg != p1.MapBg)
 		{
 			return false;
 		}
-		if (OpenDay != _1.OpenDay)
+		if (OpenDay != p1.OpenDay)
 		{
 			return false;
 		}
-		if (!MaxReward_.Equals(_1.MaxReward_))
+		if (!MaxReward_.Equals(p1.MaxReward_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (TipStrKey != _1.TipStrKey)
+		if (TipStrKey != p1.TipStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -511,85 +511,85 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Difficulty != RiftChapterDifficult.RiftChapterDifficult_Normal)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Difficulty);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Difficulty);
 		}
 		if (RiftLevelId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RiftLevelId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RiftLevelId);
 		}
 		if (DialogBeforeId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DialogBeforeId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DialogBeforeId);
 		}
 		if (DialogAfterId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DialogAfterId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DialogAfterId);
 		}
 		if (AchievementCompleteDialogAfterId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(AchievementCompleteDialogAfterId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(AchievementCompleteDialogAfterId);
 		}
 		if (CutInVideoId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CutInVideoId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CutInVideoId);
 		}
 		if (PreSectionId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(PreSectionId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(PreSectionId);
 		}
-		UnlockConditions_.WriteTo(_1, _repeated_UnlockConditions_codec);
-		GroupSectionIds_.WriteTo(_1, _repeated_GroupSectionIds_codec);
-		AutoCompleteAchievement_.WriteTo(_1, _repeated_AutoCompleteAchievement_codec);
+		UnlockConditions_.WriteTo(p1, _repeated_UnlockConditions_codec);
+		GroupSectionIds_.WriteTo(p1, _repeated_GroupSectionIds_codec);
+		AutoCompleteAchievement_.WriteTo(p1, _repeated_AutoCompleteAchievement_codec);
 		if (Image.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(Image);
+			p1.WriteRawTag(106);
+			p1.WriteString(Image);
 		}
 		if (MapBg.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(MapBg);
+			p1.WriteRawTag(114);
+			p1.WriteString(MapBg);
 		}
 		if (OpenDay != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(OpenDay);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(OpenDay);
 		}
-		MaxReward_.WriteTo(_1, _repeated_MaxReward_codec);
+		MaxReward_.WriteTo(p1, _repeated_MaxReward_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(DescStrKey);
 		}
 		if (TipStrKey.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(TipStrKey);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(TipStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -665,48 +665,48 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRiftReviewSectionInfo _1)
+	public void MergeFrom(ConfigDataRiftReviewSectionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Difficulty != RiftChapterDifficult.RiftChapterDifficult_Normal)
+		if (p1.Difficulty != RiftChapterDifficult.RiftChapterDifficult_Normal)
 		{
-			Difficulty = _1.Difficulty;
+			Difficulty = p1.Difficulty;
 		}
-		if (_1.RiftLevelId != 0)
+		if (p1.RiftLevelId != 0)
 		{
-			RiftLevelId = _1.RiftLevelId;
+			RiftLevelId = p1.RiftLevelId;
 		}
-		if (_1.DialogBeforeId != 0)
+		if (p1.DialogBeforeId != 0)
 		{
-			DialogBeforeId = _1.DialogBeforeId;
+			DialogBeforeId = p1.DialogBeforeId;
 		}
-		if (_1.DialogAfterId != 0)
+		if (p1.DialogAfterId != 0)
 		{
-			DialogAfterId = _1.DialogAfterId;
+			DialogAfterId = p1.DialogAfterId;
 		}
-		if (_1.AchievementCompleteDialogAfterId != 0)
+		if (p1.AchievementCompleteDialogAfterId != 0)
 		{
-			AchievementCompleteDialogAfterId = _1.AchievementCompleteDialogAfterId;
+			AchievementCompleteDialogAfterId = p1.AchievementCompleteDialogAfterId;
 		}
-		if (_1.CutInVideoId != 0)
+		if (p1.CutInVideoId != 0)
 		{
-			CutInVideoId = _1.CutInVideoId;
+			CutInVideoId = p1.CutInVideoId;
 		}
-		if (_1.PreSectionId != 0)
+		if (p1.PreSectionId != 0)
 		{
-			PreSectionId = _1.PreSectionId;
+			PreSectionId = p1.PreSectionId;
 		}
 		if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockConditions_ = CommonFields.TempConditionInfos;
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 			if (UnlockConditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -718,12 +718,12 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 		}
 		else
 		{
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 		}
 		if (GroupSectionIds_ == CommonFields.DefaultInts)
 		{
 			GroupSectionIds_ = CommonFields.TempInts;
-			GroupSectionIds_.Add(_1.GroupSectionIds_);
+			GroupSectionIds_.Add(p1.GroupSectionIds_);
 			if (GroupSectionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -735,12 +735,12 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 		}
 		else
 		{
-			GroupSectionIds_.Add(_1.GroupSectionIds_);
+			GroupSectionIds_.Add(p1.GroupSectionIds_);
 		}
 		if (AutoCompleteAchievement_ == CommonFields.DefaultAchievementInfos)
 		{
 			AutoCompleteAchievement_ = CommonFields.TempAchievementInfos;
-			AutoCompleteAchievement_.Add(_1.AutoCompleteAchievement_);
+			AutoCompleteAchievement_.Add(p1.AutoCompleteAchievement_);
 			if (AutoCompleteAchievement_.Count != 0)
 			{
 				CommonFields.TempAchievementInfos = new RepeatedField<AchievementInfo>();
@@ -752,24 +752,24 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 		}
 		else
 		{
-			AutoCompleteAchievement_.Add(_1.AutoCompleteAchievement_);
+			AutoCompleteAchievement_.Add(p1.AutoCompleteAchievement_);
 		}
-		if (_1.Image.Length != 0)
+		if (p1.Image.Length != 0)
 		{
-			Image = _1.Image;
+			Image = p1.Image;
 		}
-		if (_1.MapBg.Length != 0)
+		if (p1.MapBg.Length != 0)
 		{
-			MapBg = _1.MapBg;
+			MapBg = p1.MapBg;
 		}
-		if (_1.OpenDay != 0)
+		if (p1.OpenDay != 0)
 		{
-			OpenDay = _1.OpenDay;
+			OpenDay = p1.OpenDay;
 		}
 		if (MaxReward_ == CommonFields.DefaultRiftShowRewards)
 		{
 			MaxReward_ = CommonFields.TempRiftShowRewards;
-			MaxReward_.Add(_1.MaxReward_);
+			MaxReward_.Add(p1.MaxReward_);
 			if (MaxReward_.Count != 0)
 			{
 				CommonFields.TempRiftShowRewards = new RepeatedField<RiftShowReward>();
@@ -781,63 +781,63 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 		}
 		else
 		{
-			MaxReward_.Add(_1.MaxReward_);
+			MaxReward_.Add(p1.MaxReward_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.TipStrKey.Length != 0)
+		if (p1.TipStrKey.Length != 0)
 		{
-			TipStrKey = _1.TipStrKey;
+			TipStrKey = p1.TipStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Difficulty_ = (RiftChapterDifficult)_1.ReadEnum();
+				Difficulty_ = (RiftChapterDifficult)p1.ReadEnum();
 				break;
 			case 32u:
-				RiftLevelId = _1.ReadInt32();
+				RiftLevelId = p1.ReadInt32();
 				break;
 			case 40u:
-				DialogBeforeId = _1.ReadInt32();
+				DialogBeforeId = p1.ReadInt32();
 				break;
 			case 48u:
-				DialogAfterId = _1.ReadInt32();
+				DialogAfterId = p1.ReadInt32();
 				break;
 			case 56u:
-				AchievementCompleteDialogAfterId = _1.ReadInt32();
+				AchievementCompleteDialogAfterId = p1.ReadInt32();
 				break;
 			case 64u:
-				CutInVideoId = _1.ReadInt32();
+				CutInVideoId = p1.ReadInt32();
 				break;
 			case 72u:
-				PreSectionId = _1.ReadInt32();
+				PreSectionId = p1.ReadInt32();
 				break;
 			case 82u:
 				if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockConditions_ = CommonFields.TempConditionInfos;
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 					if (UnlockConditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -849,7 +849,7 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 				}
 				else
 				{
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 				}
 				break;
 			case 88u:
@@ -857,7 +857,7 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 				if (GroupSectionIds_ == CommonFields.DefaultInts)
 				{
 					GroupSectionIds_ = CommonFields.TempInts;
-					GroupSectionIds_.AddEntriesFrom(_1, _repeated_GroupSectionIds_codec);
+					GroupSectionIds_.AddEntriesFrom(p1, _repeated_GroupSectionIds_codec);
 					if (GroupSectionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -869,14 +869,14 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 				}
 				else
 				{
-					GroupSectionIds_.AddEntriesFrom(_1, _repeated_GroupSectionIds_codec);
+					GroupSectionIds_.AddEntriesFrom(p1, _repeated_GroupSectionIds_codec);
 				}
 				break;
 			case 98u:
 				if (AutoCompleteAchievement_ == CommonFields.DefaultAchievementInfos)
 				{
 					AutoCompleteAchievement_ = CommonFields.TempAchievementInfos;
-					AutoCompleteAchievement_.AddEntriesFrom(_1, _repeated_AutoCompleteAchievement_codec);
+					AutoCompleteAchievement_.AddEntriesFrom(p1, _repeated_AutoCompleteAchievement_codec);
 					if (AutoCompleteAchievement_.Count != 0)
 					{
 						CommonFields.TempAchievementInfos = new RepeatedField<AchievementInfo>();
@@ -888,23 +888,23 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 				}
 				else
 				{
-					AutoCompleteAchievement_.AddEntriesFrom(_1, _repeated_AutoCompleteAchievement_codec);
+					AutoCompleteAchievement_.AddEntriesFrom(p1, _repeated_AutoCompleteAchievement_codec);
 				}
 				break;
 			case 106u:
-				Image = string.Intern(_1.ReadString());
+				Image = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				MapBg = string.Intern(_1.ReadString());
+				MapBg = string.Intern(p1.ReadString());
 				break;
 			case 120u:
-				OpenDay = _1.ReadInt32();
+				OpenDay = p1.ReadInt32();
 				break;
 			case 130u:
 				if (MaxReward_ == CommonFields.DefaultRiftShowRewards)
 				{
 					MaxReward_ = CommonFields.TempRiftShowRewards;
-					MaxReward_.AddEntriesFrom(_1, _repeated_MaxReward_codec);
+					MaxReward_.AddEntriesFrom(p1, _repeated_MaxReward_codec);
 					if (MaxReward_.Count != 0)
 					{
 						CommonFields.TempRiftShowRewards = new RepeatedField<RiftShowReward>();
@@ -916,17 +916,17 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 				}
 				else
 				{
-					MaxReward_.AddEntriesFrom(_1, _repeated_MaxReward_codec);
+					MaxReward_.AddEntriesFrom(p1, _repeated_MaxReward_codec);
 				}
 				break;
 			case 138u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 146u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 154u:
-				TipStrKey = string.Intern(_1.ReadString());
+				TipStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

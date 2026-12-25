@@ -11,10 +11,10 @@ public abstract class GuildCompLogBase : GuildCompBase, IGuildCompLogBase, IGuil
 
 	protected IGuildCompBasicBase m_compBasicBase;
 
-	protected GuildCompLogBase(IGuildCompOwner _1, IGuildLogDataContainerBase _1)
-		: base(_1)
+	protected GuildCompLogBase(IGuildCompOwner p1, IGuildLogDataContainerBase p2)
+		: base(p1)
 	{
-		m_dcBase = _1;
+		m_dcBase = p2;
 	}
 
 	public override bool PostInit()
@@ -23,13 +23,13 @@ public abstract class GuildCompLogBase : GuildCompBase, IGuildCompLogBase, IGuil
 		{
 			return false;
 		}
-		m_compEventPipeBase = _0024eG()._0024JcC();
-		m_compBasicBase = _0024eG()._0024hcC();
+		m_compEventPipeBase = _0024eG()._0024EdC();
+		m_compBasicBase = _0024eG()._0024cdC();
 		return true;
 	}
 
-	public IEnumerable<GuildLogInfo> _0024bBC()
+	public IEnumerable<GuildLogInfo> _0024wcC()
 	{
-		return m_dcBase._0024ZCC();
+		return m_dcBase._0024UDC();
 	}
 }

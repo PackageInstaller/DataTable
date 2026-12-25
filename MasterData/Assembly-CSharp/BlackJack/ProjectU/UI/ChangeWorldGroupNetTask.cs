@@ -8,9 +8,9 @@ public class ChangeWorldGroupNetTask : ProjectUNetWorkTansactionTask
 
 	public int GroupId => m_groupId;
 
-	public ChangeWorldGroupNetTask(int _1)
+	public ChangeWorldGroupNetTask(int p1)
 	{
-		m_groupId = _1;
+		m_groupId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -41,10 +41,10 @@ public class ChangeWorldGroupNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnChangeWorldGroup(int _1, int _1, int _1)
+	private void OnChangeWorldGroup(int p1, int p2, int p3)
 	{
-		m_result = _1;
-		m_groupId = _1;
+		m_result = p1;
+		m_groupId = p2;
 		OnTransactionComplete();
 	}
 }

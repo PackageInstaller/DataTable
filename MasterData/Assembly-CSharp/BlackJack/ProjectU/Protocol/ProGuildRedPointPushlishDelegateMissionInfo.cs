@@ -61,12 +61,12 @@ public sealed class ProGuildRedPointPushlishDelegateMissionInfo : IMessage<ProGu
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildRedPointPushlishDelegateMissionInfo(ProGuildRedPointPushlishDelegateMissionInfo _1)
+	public ProGuildRedPointPushlishDelegateMissionInfo(ProGuildRedPointPushlishDelegateMissionInfo p1)
 		: this()
 	{
-		PushlishUserId_ = _1.PushlishUserId_;
-		DelegateMissionId_ = _1.DelegateMissionId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PushlishUserId_ = p1.PushlishUserId_;
+		DelegateMissionId_ = p1.DelegateMissionId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProGuildRedPointPushlishDelegateMissionInfo : IMessage<ProGu
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildRedPointPushlishDelegateMissionInfo);
+		return Equals(p1 as ProGuildRedPointPushlishDelegateMissionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildRedPointPushlishDelegateMissionInfo _1)
+	public bool Equals(ProGuildRedPointPushlishDelegateMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PushlishUserId != _1.PushlishUserId)
+		if (PushlishUserId != p1.PushlishUserId)
 		{
 			return false;
 		}
-		if (DelegateMissionId != _1.DelegateMissionId)
+		if (DelegateMissionId != p1.DelegateMissionId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProGuildRedPointPushlishDelegateMissionInfo : IMessage<ProGu
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PushlishUserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(PushlishUserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(PushlishUserId);
 		}
 		if (DelegateMissionId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(DelegateMissionId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(DelegateMissionId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProGuildRedPointPushlishDelegateMissionInfo : IMessage<ProGu
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildRedPointPushlishDelegateMissionInfo _1)
+	public void MergeFrom(ProGuildRedPointPushlishDelegateMissionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PushlishUserId.Length != 0)
+			if (p1.PushlishUserId.Length != 0)
 			{
-				PushlishUserId = _1.PushlishUserId;
+				PushlishUserId = p1.PushlishUserId;
 			}
-			if (_1.DelegateMissionId != 0)
+			if (p1.DelegateMissionId != 0)
 			{
-				DelegateMissionId = _1.DelegateMissionId;
+				DelegateMissionId = p1.DelegateMissionId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				PushlishUserId = _1.ReadString();
+				PushlishUserId = p1.ReadString();
 				break;
 			case 16u:
-				DelegateMissionId = _1.ReadInt32();
+				DelegateMissionId = p1.ReadInt32();
 				break;
 			}
 		}

@@ -8,22 +8,22 @@ public class GuildExpeditionActivityInfo : GuildActivityInfo
 	public List<ExpeditionBossInfo> ExpedtionInfos = new List<ExpeditionBossInfo>();
 
 	[CompilerGenerated]
-	private int _0024GiA;
+	private int _0024YiA;
 
 	[CompilerGenerated]
-	private int _0024hiA;
+	private int _0024ziA;
 
 	public int BossGroupId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024GiA;
+			return _0024YiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GiA = value;
+			_0024YiA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class GuildExpeditionActivityInfo : GuildActivityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hiA;
+			return _0024ziA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hiA = value;
+			_0024ziA = value;
 		}
 	}
 }

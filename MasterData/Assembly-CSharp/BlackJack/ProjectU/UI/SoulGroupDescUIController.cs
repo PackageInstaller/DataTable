@@ -45,14 +45,14 @@ public class SoulGroupDescUIController : UIControllerBase
 		m_initRect = m_rootRect.rect;
 	}
 
-	public void UpdateView(int _1, RectTransform _1)
+	public void UpdateView(int p1, RectTransform p2)
 	{
-		ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(_1);
+		ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(p1);
 		m_nameText.text = configDataSoulSuitInfo.Name;
 		m_descText1.text = configDataSoulSuitInfo.TwoDes;
 		m_descText2.text = configDataSoulSuitInfo.ThreeDes;
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataSoulSuitInfo.Icon);
-		RefreshPos(_1);
+		RefreshPos(p2);
 	}
 
 	public void PlayShow()
@@ -60,13 +60,13 @@ public class SoulGroupDescUIController : UIControllerBase
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -79,10 +79,10 @@ public class SoulGroupDescUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshPos(RectTransform _1)
+	private void RefreshPos(RectTransform p1)
 	{
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-		Vector3 worldPoint = _1.parent.TransformPoint(_1.localPosition + new Vector3(_1.rect.width / 2f, (0f - _1.rect.height) / 2f, 0f));
+		Vector3 worldPoint = p1.parent.TransformPoint(p1.localPosition + new Vector3(p1.rect.width / 2f, (0f - p1.rect.height) / 2f, 0f));
 		Vector2 screenPoint = RectTransformUtility.WorldToScreenPoint(uiSceneGroup1Camera, worldPoint);
 		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_rootRect.parent as RectTransform, screenPoint, uiSceneGroup1Camera, out var localPoint);
 		Vector3 localPosition = default;

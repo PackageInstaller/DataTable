@@ -8,10 +8,10 @@ public class PVPLobbyGetBattleRecordReqNetTask : NetWorkTaskBase<PVPLobbyGetBatt
 
 	public PVPLobbyBattleReport BattleReport { get; private set; }
 
-	public PVPLobbyGetBattleRecordReqNetTask(ulong _1)
+	public PVPLobbyGetBattleRecordReqNetTask(ulong p1)
 	{
 		m_autoRetry = false;
-		m_instanceId = _1;
+		m_instanceId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,10 +31,10 @@ public class PVPLobbyGetBattleRecordReqNetTask : NetWorkTaskBase<PVPLobbyGetBatt
 		m_playerContext.EventOnPVPLobbyGetBattleRecordAck -= OnAck;
 	}
 
-	private void OnAck(int _1, ulong _1, PVPLobbyBattleReport _1)
+	private void OnAck(int p1, ulong p2, PVPLobbyBattleReport p3)
 	{
-		Result = _1;
-		BattleReport = _1;
+		Result = p1;
+		BattleReport = p3;
 		OnTransactionComplete();
 	}
 }

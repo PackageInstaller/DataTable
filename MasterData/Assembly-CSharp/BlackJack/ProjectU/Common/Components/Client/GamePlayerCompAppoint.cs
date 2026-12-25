@@ -7,12 +7,12 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompAppoint : GamePlayerCompAppointBase, IGamePlayerCompAppoint, IGamePlayerCompAppointBase, IGamePlayerComp, IGamePlayerAppointBase, IGamePlayerAppoint
 {
-	private IAppointDataContainer _0024Wcb;
+	private IAppointDataContainer _0024uCb;
 
-	private IGamePlayerCompBag _0024xcb;
+	private IGamePlayerCompBag _0024UCb;
 
-	public GamePlayerCompAppoint(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompAppoint(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -22,74 +22,74 @@ public sealed class GamePlayerCompAppoint : GamePlayerCompAppointBase, IGamePlay
 		{
 			return false;
 		}
-		_0024Wcb = _0024fQB()._0024iQd() as IAppointDataContainer;
-		_0024xcb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
+		_0024uCb = _0024NrB()._0024kRd() as IAppointDataContainer;
+		_0024UCb = _0024NrB()._0024aQD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public void _0024WSd(int _1, int _1, List<int> _1, DateTime _1, int _1)
+	public void _0024YTd(int p1, int p2, List<int> p3, DateTime p4, int p5)
 	{
-		_0024DlB(_1, _1, _1, _1, _1);
+		_0024mLB(p1, p2, p3, p4, p5);
 	}
 
-	public void _0024xSd()
+	public void _0024zTd()
 	{
-		_0024elB();
+		_0024MLB();
 	}
 
-	public void _0024XSd(GameFunctionType _1, bool _1)
+	public void _0024ZTd(GameFunctionType p1, bool p2)
 	{
-		_0024ElB(_1, _1);
+		_0024nLB(p1, p2);
 	}
 
-	public void _0024ySd(GameFunctionType _1)
+	public void _0024aud(GameFunctionType p1)
 	{
-		_0024flB(_1);
+		_0024NLB(p1);
 	}
 
-	public void _0024YSd(int _1)
+	public void _0024Aud(int p1)
 	{
-		_0024FlB(_1);
+		_0024oLB(p1);
 	}
 
-	public void _0024zSd(int _1)
+	public void _0024bud(int p1)
 	{
-		_0024ClB(_1);
+		_0024lLB(p1);
 	}
 
-	public void _0024ZSd()
+	public void _0024Bud()
 	{
-		_0024glB();
+		_0024OLB();
 	}
 
-	public void _0024atd(AppointCompleteInfo _1)
+	public void _0024cud(AppointCompleteInfo p1)
 	{
-		_0024xcb._0024Ptd(_1.Rewards);
-		_0024HlB(_1);
+		_0024UCb._0024Rud(p1.Rewards);
+		_0024qLB(p1);
 	}
 
-	public AppointInfo _0024Atd()
+	public AppointInfo _0024Cud()
 	{
-		return _0024Wcb._0024Ise();
+		return _0024uCb._0024Xte();
 	}
 
-	public int _0024btd()
+	public int _0024dud()
 	{
-		return _0024Wcb._0024Jse();
+		return _0024uCb._0024Yte();
 	}
 
-	public int _0024Btd()
+	public int _0024Dud()
 	{
-		return _0024Wcb._0024Kse();
+		return _0024uCb._0024Zte();
 	}
 
-	public List<GameFunctionType> _0024ctd()
+	public List<GameFunctionType> _0024eud()
 	{
-		return _0024Wcb._0024Lse();
+		return _0024uCb._0024ATe();
 	}
 
-	public GameFunctionType _0024Ctd()
+	public GameFunctionType _0024Eud()
 	{
-		return _0024Wcb._0024Mse();
+		return _0024uCb._0024BTe();
 	}
 }

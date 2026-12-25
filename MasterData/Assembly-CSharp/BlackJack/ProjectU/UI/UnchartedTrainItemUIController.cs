@@ -76,14 +76,14 @@ public class UnchartedTrainItemUIController : UIControllerBase
 		}
 	}
 
-	public virtual void UpdateView(ConfigDataSecretsInfo _1)
+	public virtual void UpdateView(ConfigDataSecretsInfo p1)
 	{
-		m_info = _1;
+		m_info = p1;
 		m_isUnlocked = false;
 		m_highLightStateCtrl.SetToUIStateExtra("Hide");
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CopyType == SecretsCopyType.SecretsCopyType_AbyssChallengeNewHard)
+			if (p1.CopyType == SecretsCopyType.SecretsCopyType_AbyssChallengeNewHard)
 			{
 				m_isUnlocked = SoulAbyssNewHardUtil.IsFuncOpen();
 				m_bottomText.SetTextSafely(SoulAbyssNewHardUtil.GetDropSoulPreviewStr());
@@ -93,10 +93,10 @@ public class UnchartedTrainItemUIController : UIControllerBase
 			}
 			else
 			{
-				m_isUnlocked = GameStaticVar.gamePlayer._0024bUD(UnchartedUIUtility.AdaptGameFunctionType(_1.CopyType), out m_errorCode);
+				m_isUnlocked = GameStaticVar.gamePlayer._0024dVD(UnchartedUIUtility.AdaptGameFunctionType(p1.CopyType), out m_errorCode);
 			}
 		}
-		m_greyStateCtrl.SetToUIStateExtra(m_isUnlocked ? "Normal" : "Grey", true);
+		m_greyStateCtrl.SetToUIStateExtra(m_isUnlocked ? "Normal" : "Grey", p2: true);
 		UpdateRewardCountText();
 	}
 
@@ -129,7 +129,7 @@ public class UnchartedTrainItemUIController : UIControllerBase
 			default:
 				if (UnchartedUIUtility.AdaptGameFunctionType(m_info.CopyType) == GameFunctionType.GameFunctionType_AbysslChallenge)
 				{
-					return SoulAbyssUITask.IsSoulAbyssLevelsOpen(-1, _1: false);
+					return SoulAbyssUITask.IsSoulAbyssLevelsOpen(-1, p2: false);
 				}
 				return true;
 			}
@@ -137,28 +137,28 @@ public class UnchartedTrainItemUIController : UIControllerBase
 		return false;
 	}
 
-	public bool NeedShow(SecretsTopType _1)
+	public bool NeedShow(SecretsTopType p1)
 	{
-		if (CheckTopType(_1))
+		if (CheckTopType(p1))
 		{
 			return CheckActive();
 		}
 		return false;
 	}
 
-	public virtual bool CheckTopType(SecretsTopType _1)
+	public virtual bool CheckTopType(SecretsTopType p1)
 	{
-		if (m_info != null && _1 == m_info.TopType)
+		if (m_info != null && p1 == m_info.TopType)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public void PlayShow(float _1)
+	public void PlayShow(float p1)
 	{
 		m_curTime = 0f;
-		m_delayTime = _1;
+		m_delayTime = p1;
 		m_canvasGroup.alpha = 0f;
 		m_isShowPlaying = true;
 	}
@@ -184,12 +184,12 @@ public class UnchartedTrainItemUIController : UIControllerBase
 				break;
 			case SecretsCopyType.SecretsCopyType_AbyssChallengeNewHard:
 			{
-				AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
+				AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024EhD();
 				text = Math.Max((abyssChallengeRoundInfo != null) ? (ConfigDataAbysslChallengeExtInfo.Default.NewHardSweepNum - abyssChallengeRoundInfo.WeekSweepTimes) : 0, 0).ToString();
 				break;
 			}
 			default:
-				text = Math.Max(GameStaticVar.gamePlayer._0024ZXD(m_info.CopyType), 0).ToString();
+				text = Math.Max(GameStaticVar.gamePlayer._0024BzD(m_info.CopyType), 0).ToString();
 				break;
 			}
 		}
@@ -201,7 +201,7 @@ public class UnchartedTrainItemUIController : UIControllerBase
 
 	public virtual void UpdateRedMark()
 	{
-		m_redMark.SetActiveSafely(_1: false);
+		m_redMark.SetActiveSafely(p2: false);
 	}
 
 	public virtual void UpdateMultiDropMark()
@@ -224,7 +224,7 @@ public class UnchartedTrainItemUIController : UIControllerBase
 			}
 			if (gameFunctionType == GameFunctionType.GameFunctionType_AbysslChallengeNewHard)
 			{
-				SoulAbyssNewHardUtil.IsFuncOpen(_1: true);
+				SoulAbyssNewHardUtil.IsFuncOpen(p1: true);
 			}
 			else
 			{

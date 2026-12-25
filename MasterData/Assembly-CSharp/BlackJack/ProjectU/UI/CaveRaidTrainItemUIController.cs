@@ -10,29 +10,29 @@ public class CaveRaidTrainItemUIController : UnchartedTrainItemUIController
 	[AutoBind("./ExploreState", AutoBindAttribute.InitState.NotInit, false)]
 	private CommonUIStateController m_exploreState;
 
-	public override void UpdateView(ConfigDataSecretsInfo _1)
+	public override void UpdateView(ConfigDataSecretsInfo p1)
 	{
-		base.UpdateView(_1);
+		base.UpdateView(p1);
 		UpdateState();
 	}
 
 	public void UpdateState()
 	{
-		MountainSeasonState mountainSeasonState = GameStaticVar.gamePlayer._0024Myd();
-		string text = string.Empty;
+		MountainSeasonState mountainSeasonState = GameStaticVar.gamePlayer._0024Ozd();
+		string p = string.Empty;
 		switch (mountainSeasonState)
 		{
 		case MountainSeasonState.NotStart:
-			text = "Count";
+			p = "Count";
 			break;
 		case MountainSeasonState.Working:
-			text = "Exploring";
+			p = "Exploring";
 			break;
 		case MountainSeasonState.Completed:
-			text = "Complete";
+			p = "Complete";
 			break;
 		}
-		m_exploreState.SetToUIStateExtra(text);
+		m_exploreState.SetToUIStateExtra(p);
 	}
 
 	public override void UpdateDaily()

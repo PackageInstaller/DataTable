@@ -45,16 +45,16 @@ public class DamageToMonsterRefinerProcessClip : ActionProcessClip
 		}
 	}
 
-	private void PlayActorEffect(ActionProcessDamageToMonsterRefiner _1)
+	private void PlayActorEffect(ActionProcessDamageToMonsterRefiner p1)
 	{
-		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024eUC(_1.m_controllerId);
+		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024EVC(p1.m_controllerId);
 		m_effectInstanceId = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 		{
-			EfxId = _1.m_effectId,
-			ActorId = battleActorSouShenMonsterRefiner._0024AFC(),
+			EfxId = p1.m_effectId,
+			ActorId = battleActorSouShenMonsterRefiner._0024wgC(),
 			Offset = Vector3.zero
 		});
-		Singleton<TimerManager>.Instance.Start(_1.m_effectDuration, OnActorEffectEnd);
+		Singleton<TimerManager>.Instance.Start(p1.m_effectDuration, OnActorEffectEnd);
 	}
 
 	private void OnActorEffectEnd()
@@ -69,7 +69,7 @@ public class DamageToMonsterRefinerProcessClip : ActionProcessClip
 
 	private void PlayHandUIEffect()
 	{
-		Singleton<EventManager>.Instance._0024VNb<Action>(EventID.SouShenBattleDamageToRefiner, OnHandUIEffectEnd);
+		Singleton<EventManager>.Instance._0024BOb<Action>(EventID.SouShenBattleDamageToRefiner, OnHandUIEffectEnd);
 	}
 
 	private void OnHandUIEffectEnd()

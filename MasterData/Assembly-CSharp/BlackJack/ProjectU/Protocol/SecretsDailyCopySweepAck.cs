@@ -123,17 +123,17 @@ public sealed class SecretsDailyCopySweepAck : IMessage<SecretsDailyCopySweepAck
 	}
 
 	[DebuggerNonUserCode]
-	public SecretsDailyCopySweepAck(SecretsDailyCopySweepAck _1)
+	public SecretsDailyCopySweepAck(SecretsDailyCopySweepAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CopyType_ = _1.CopyType_;
-		SectionId_ = _1.SectionId_;
-		CompletedRewards_ = _1.CompletedRewards_.Clone();
-		DailyRewards_ = _1.DailyRewards_.Clone();
-		UseSweepItem_ = _1.UseSweepItem_;
-		NoviceSpeedRewards_ = _1.NoviceSpeedRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CopyType_ = p1.CopyType_;
+		SectionId_ = p1.SectionId_;
+		CompletedRewards_ = p1.CompletedRewards_.Clone();
+		DailyRewards_ = p1.DailyRewards_.Clone();
+		UseSweepItem_ = p1.UseSweepItem_;
+		NoviceSpeedRewards_ = p1.NoviceSpeedRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -143,51 +143,51 @@ public sealed class SecretsDailyCopySweepAck : IMessage<SecretsDailyCopySweepAck
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SecretsDailyCopySweepAck);
+		return Equals(p1 as SecretsDailyCopySweepAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SecretsDailyCopySweepAck _1)
+	public bool Equals(SecretsDailyCopySweepAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CopyType != _1.CopyType)
+		if (CopyType != p1.CopyType)
 		{
 			return false;
 		}
-		if (SectionId != _1.SectionId)
+		if (SectionId != p1.SectionId)
 		{
 			return false;
 		}
-		if (!CompletedRewards_.Equals(_1.CompletedRewards_))
+		if (!CompletedRewards_.Equals(p1.CompletedRewards_))
 		{
 			return false;
 		}
-		if (!DailyRewards_.Equals(_1.DailyRewards_))
+		if (!DailyRewards_.Equals(p1.DailyRewards_))
 		{
 			return false;
 		}
-		if (UseSweepItem != _1.UseSweepItem)
+		if (UseSweepItem != p1.UseSweepItem)
 		{
 			return false;
 		}
-		if (!NoviceSpeedRewards_.Equals(_1.NoviceSpeedRewards_))
+		if (!NoviceSpeedRewards_.Equals(p1.NoviceSpeedRewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -227,34 +227,34 @@ public sealed class SecretsDailyCopySweepAck : IMessage<SecretsDailyCopySweepAck
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CopyType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CopyType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CopyType);
 		}
 		if (SectionId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SectionId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SectionId);
 		}
-		CompletedRewards_.WriteTo(_1, _repeated_CompletedRewards_codec);
-		DailyRewards_.WriteTo(_1, _repeated_DailyRewards_codec);
+		CompletedRewards_.WriteTo(p1, _repeated_CompletedRewards_codec);
+		DailyRewards_.WriteTo(p1, _repeated_DailyRewards_codec);
 		if (UseSweepItem)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(UseSweepItem);
+			p1.WriteRawTag(48);
+			p1.WriteBool(UseSweepItem);
 		}
-		NoviceSpeedRewards_.WriteTo(_1, _repeated_NoviceSpeedRewards_codec);
+		NoviceSpeedRewards_.WriteTo(p1, _repeated_NoviceSpeedRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -289,64 +289,64 @@ public sealed class SecretsDailyCopySweepAck : IMessage<SecretsDailyCopySweepAck
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SecretsDailyCopySweepAck _1)
+	public void MergeFrom(SecretsDailyCopySweepAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.CopyType != 0)
+			if (p1.CopyType != 0)
 			{
-				CopyType = _1.CopyType;
+				CopyType = p1.CopyType;
 			}
-			if (_1.SectionId != 0)
+			if (p1.SectionId != 0)
 			{
-				SectionId = _1.SectionId;
+				SectionId = p1.SectionId;
 			}
-			CompletedRewards_.Add(_1.CompletedRewards_);
-			DailyRewards_.Add(_1.DailyRewards_);
-			if (_1.UseSweepItem)
+			CompletedRewards_.Add(p1.CompletedRewards_);
+			DailyRewards_.Add(p1.DailyRewards_);
+			if (p1.UseSweepItem)
 			{
-				UseSweepItem = _1.UseSweepItem;
+				UseSweepItem = p1.UseSweepItem;
 			}
-			NoviceSpeedRewards_.Add(_1.NoviceSpeedRewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			NoviceSpeedRewards_.Add(p1.NoviceSpeedRewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CopyType = _1.ReadInt32();
+				CopyType = p1.ReadInt32();
 				break;
 			case 24u:
-				SectionId = _1.ReadInt32();
+				SectionId = p1.ReadInt32();
 				break;
 			case 34u:
-				CompletedRewards_.AddEntriesFrom(_1, _repeated_CompletedRewards_codec);
+				CompletedRewards_.AddEntriesFrom(p1, _repeated_CompletedRewards_codec);
 				break;
 			case 42u:
-				DailyRewards_.AddEntriesFrom(_1, _repeated_DailyRewards_codec);
+				DailyRewards_.AddEntriesFrom(p1, _repeated_DailyRewards_codec);
 				break;
 			case 48u:
-				UseSweepItem = _1.ReadBool();
+				UseSweepItem = p1.ReadBool();
 				break;
 			case 58u:
-				NoviceSpeedRewards_.AddEntriesFrom(_1, _repeated_NoviceSpeedRewards_codec);
+				NoviceSpeedRewards_.AddEntriesFrom(p1, _repeated_NoviceSpeedRewards_codec);
 				break;
 			}
 		}

@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BotGameFormationShowUITask(string _1) : UITask(typeof(BotGameFormationShowUITask).Name)
+public class BotGameFormationShowUITask(string p1) : UITask(typeof(BotGameFormationShowUITask).Name)
 {
 	private static string ParamKey_UserSummary = "UserSummary";
 
@@ -59,12 +59,12 @@ public class BotGameFormationShowUITask(string _1) : UITask(typeof(BotGameFormat
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BotGameFormationShowUITask StartUITask(UIIntent _1, UserSummary _1, BotGameDisplayInfo _1, Action _1 = null)
+	public static BotGameFormationShowUITask StartUITask(UIIntent p1, UserSummary p2, BotGameDisplayInfo p3, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BotGameFormationShowUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_UserSummary, _1);
-		uIIntentReturnable.SetParam(ParamKey_DisplayInfo, _1);
-		BotGameFormationShowUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as BotGameFormationShowUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(BotGameFormationShowUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_UserSummary, p2);
+		uIIntentReturnable.SetParam(ParamKey_DisplayInfo, p3);
+		BotGameFormationShowUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) as BotGameFormationShowUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start BotGameFormationShowUITask failed.");
@@ -72,24 +72,24 @@ public class BotGameFormationShowUITask(string _1) : UITask(typeof(BotGameFormat
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(null);
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(null);
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -120,7 +120,7 @@ public class BotGameFormationShowUITask(string _1) : UITask(typeof(BotGameFormat
 		UnitySceneLayer unitySceneLayer = m_layerArray[1] as UnitySceneLayer;
 		if (!(unitySceneLayer == null))
 		{
-			GameObject gameObject = unitySceneLayer.UnitySceneRootObjs.Find((GameObject gameObject2) => gameObject2.name == "CampConfig");
+			GameObject gameObject = unitySceneLayer.UnitySceneRootObjs.Find((GameObject p1) => p1.name == "CampConfig");
 			if (!(gameObject == null))
 			{
 				m_sceneCtrl = GameObjectUtility.AddControllerToGameObject<BotGameFormationSceneController>(gameObject);
@@ -158,18 +158,18 @@ public class BotGameFormationShowUITask(string _1) : UITask(typeof(BotGameFormat
 		m_mainCtrl.UpdatePanel(m_userSummary, m_displayInfo, m_joinModeIdList, m_botCount);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_sceneCtrl.UpdateCharacters(m_displayInfo.FormationPosInfos);
+			m_sceneCtrl.UpdateCharacters(m_displayInfo.FormationPosInfos, m_displayInfo.HiddenCharIds);
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameFormationShowUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
@@ -183,26 +183,26 @@ public class BotGameFormationShowUITask(string _1) : UITask(typeof(BotGameFormat
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameFormationShowUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_BotGameShowFormation);
 	}
 
-	private void OnBotButtonClick(UIControllerBase _1)
+	private void OnBotButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameFormationShowUITask.OnDescButtonClick");
 		BotGameBotUITask.StartUITask(m_userSummary);
 	}
 
-	private void OnBotNetAck(int _1)
+	private void OnBotNetAck(int p1)
 	{
 		StartUpdatePipeLine();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_userSummary = uIIntentCustom.GetClassParam<UserSummary>(ParamKey_UserSummary);
 			m_displayInfo = uIIntentCustom.GetClassParam<BotGameDisplayInfo>(ParamKey_DisplayInfo);

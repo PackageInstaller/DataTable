@@ -107,17 +107,17 @@ public sealed class ConfigDataTalismanEffectInfo : IMessage<ConfigDataTalismanEf
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTalismanEffectInfo(ConfigDataTalismanEffectInfo _1)
+	public ConfigDataTalismanEffectInfo(ConfigDataTalismanEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TalismanEffectConditionList_ = _1.TalismanEffectConditionList_.Clone();
-		BattleAssistId_ = _1.BattleAssistId_;
-		BattleEffectList_ = _1.BattleEffectList_.Clone();
-		BattleEffectCoef_ = _1.BattleEffectCoef_.Clone();
-		BattleEffectConditionList_ = _1.BattleEffectConditionList_.Clone();
-		TriggerTiming_ = _1.TriggerTiming_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TalismanEffectConditionList_ = p1.TalismanEffectConditionList_.Clone();
+		BattleAssistId_ = p1.BattleAssistId_;
+		BattleEffectList_ = p1.BattleEffectList_.Clone();
+		BattleEffectCoef_ = p1.BattleEffectCoef_.Clone();
+		BattleEffectConditionList_ = p1.BattleEffectConditionList_.Clone();
+		TriggerTiming_ = p1.TriggerTiming_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -127,51 +127,51 @@ public sealed class ConfigDataTalismanEffectInfo : IMessage<ConfigDataTalismanEf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTalismanEffectInfo);
+		return Equals(p1 as ConfigDataTalismanEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTalismanEffectInfo _1)
+	public bool Equals(ConfigDataTalismanEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!TalismanEffectConditionList_.Equals(_1.TalismanEffectConditionList_))
+		if (!TalismanEffectConditionList_.Equals(p1.TalismanEffectConditionList_))
 		{
 			return false;
 		}
-		if (BattleAssistId != _1.BattleAssistId)
+		if (BattleAssistId != p1.BattleAssistId)
 		{
 			return false;
 		}
-		if (!BattleEffectList_.Equals(_1.BattleEffectList_))
+		if (!BattleEffectList_.Equals(p1.BattleEffectList_))
 		{
 			return false;
 		}
-		if (!BattleEffectCoef_.Equals(_1.BattleEffectCoef_))
+		if (!BattleEffectCoef_.Equals(p1.BattleEffectCoef_))
 		{
 			return false;
 		}
-		if (!BattleEffectConditionList_.Equals(_1.BattleEffectConditionList_))
+		if (!BattleEffectConditionList_.Equals(p1.BattleEffectConditionList_))
 		{
 			return false;
 		}
-		if (!TriggerTiming_.Equals(_1.TriggerTiming_))
+		if (!TriggerTiming_.Equals(p1.TriggerTiming_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -205,26 +205,26 @@ public sealed class ConfigDataTalismanEffectInfo : IMessage<ConfigDataTalismanEf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		TalismanEffectConditionList_.WriteTo(_1, _repeated_TalismanEffectConditionList_codec);
+		TalismanEffectConditionList_.WriteTo(p1, _repeated_TalismanEffectConditionList_codec);
 		if (BattleAssistId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BattleAssistId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BattleAssistId);
 		}
-		BattleEffectList_.WriteTo(_1, _repeated_BattleEffectList_codec);
-		BattleEffectCoef_.WriteTo(_1, _repeated_BattleEffectCoef_codec);
-		BattleEffectConditionList_.WriteTo(_1, _repeated_BattleEffectConditionList_codec);
-		TriggerTiming_.WriteTo(_1, _repeated_TriggerTiming_codec);
+		BattleEffectList_.WriteTo(p1, _repeated_BattleEffectList_codec);
+		BattleEffectCoef_.WriteTo(p1, _repeated_BattleEffectCoef_codec);
+		BattleEffectConditionList_.WriteTo(p1, _repeated_BattleEffectConditionList_codec);
+		TriggerTiming_.WriteTo(p1, _repeated_TriggerTiming_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -253,20 +253,20 @@ public sealed class ConfigDataTalismanEffectInfo : IMessage<ConfigDataTalismanEf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTalismanEffectInfo _1)
+	public void MergeFrom(ConfigDataTalismanEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (TalismanEffectConditionList_ == CommonFields.DefaultTalismanEffectConds)
 		{
 			TalismanEffectConditionList_ = CommonFields.TempTalismanEffectConds;
-			TalismanEffectConditionList_.Add(_1.TalismanEffectConditionList_);
+			TalismanEffectConditionList_.Add(p1.TalismanEffectConditionList_);
 			if (TalismanEffectConditionList_.Count != 0)
 			{
 				CommonFields.TempTalismanEffectConds = new RepeatedField<TalismanEffectCond>();
@@ -278,16 +278,16 @@ public sealed class ConfigDataTalismanEffectInfo : IMessage<ConfigDataTalismanEf
 		}
 		else
 		{
-			TalismanEffectConditionList_.Add(_1.TalismanEffectConditionList_);
+			TalismanEffectConditionList_.Add(p1.TalismanEffectConditionList_);
 		}
-		if (_1.BattleAssistId != 0)
+		if (p1.BattleAssistId != 0)
 		{
-			BattleAssistId = _1.BattleAssistId;
+			BattleAssistId = p1.BattleAssistId;
 		}
 		if (BattleEffectList_ == CommonFields.DefaultBattleEffects)
 		{
 			BattleEffectList_ = CommonFields.TempBattleEffects;
-			BattleEffectList_.Add(_1.BattleEffectList_);
+			BattleEffectList_.Add(p1.BattleEffectList_);
 			if (BattleEffectList_.Count != 0)
 			{
 				CommonFields.TempBattleEffects = new RepeatedField<BattleEffect>();
@@ -299,12 +299,12 @@ public sealed class ConfigDataTalismanEffectInfo : IMessage<ConfigDataTalismanEf
 		}
 		else
 		{
-			BattleEffectList_.Add(_1.BattleEffectList_);
+			BattleEffectList_.Add(p1.BattleEffectList_);
 		}
 		if (BattleEffectCoef_ == CommonFields.DefaultBattleEffectCoefs)
 		{
 			BattleEffectCoef_ = CommonFields.TempBattleEffectCoefs;
-			BattleEffectCoef_.Add(_1.BattleEffectCoef_);
+			BattleEffectCoef_.Add(p1.BattleEffectCoef_);
 			if (BattleEffectCoef_.Count != 0)
 			{
 				CommonFields.TempBattleEffectCoefs = new RepeatedField<BattleEffectCoef>();
@@ -316,12 +316,12 @@ public sealed class ConfigDataTalismanEffectInfo : IMessage<ConfigDataTalismanEf
 		}
 		else
 		{
-			BattleEffectCoef_.Add(_1.BattleEffectCoef_);
+			BattleEffectCoef_.Add(p1.BattleEffectCoef_);
 		}
 		if (BattleEffectConditionList_ == CommonFields.DefaultBattleEffectConds)
 		{
 			BattleEffectConditionList_ = CommonFields.TempBattleEffectConds;
-			BattleEffectConditionList_.Add(_1.BattleEffectConditionList_);
+			BattleEffectConditionList_.Add(p1.BattleEffectConditionList_);
 			if (BattleEffectConditionList_.Count != 0)
 			{
 				CommonFields.TempBattleEffectConds = new RepeatedField<BattleEffectCond>();
@@ -333,12 +333,12 @@ public sealed class ConfigDataTalismanEffectInfo : IMessage<ConfigDataTalismanEf
 		}
 		else
 		{
-			BattleEffectConditionList_.Add(_1.BattleEffectConditionList_);
+			BattleEffectConditionList_.Add(p1.BattleEffectConditionList_);
 		}
 		if (TriggerTiming_ == CommonFields.DefaultTalismanTriggerTimes)
 		{
 			TriggerTiming_ = CommonFields.TempTalismanTriggerTimes;
-			TriggerTiming_.Add(_1.TriggerTiming_);
+			TriggerTiming_.Add(p1.TriggerTiming_);
 			if (TriggerTiming_.Count != 0)
 			{
 				CommonFields.TempTalismanTriggerTimes = new RepeatedField<TalismanTriggerTime>();
@@ -350,30 +350,30 @@ public sealed class ConfigDataTalismanEffectInfo : IMessage<ConfigDataTalismanEf
 		}
 		else
 		{
-			TriggerTiming_.Add(_1.TriggerTiming_);
+			TriggerTiming_.Add(p1.TriggerTiming_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (TalismanEffectConditionList_ == CommonFields.DefaultTalismanEffectConds)
 				{
 					TalismanEffectConditionList_ = CommonFields.TempTalismanEffectConds;
-					TalismanEffectConditionList_.AddEntriesFrom(_1, _repeated_TalismanEffectConditionList_codec);
+					TalismanEffectConditionList_.AddEntriesFrom(p1, _repeated_TalismanEffectConditionList_codec);
 					if (TalismanEffectConditionList_.Count != 0)
 					{
 						CommonFields.TempTalismanEffectConds = new RepeatedField<TalismanEffectCond>();
@@ -385,17 +385,17 @@ public sealed class ConfigDataTalismanEffectInfo : IMessage<ConfigDataTalismanEf
 				}
 				else
 				{
-					TalismanEffectConditionList_.AddEntriesFrom(_1, _repeated_TalismanEffectConditionList_codec);
+					TalismanEffectConditionList_.AddEntriesFrom(p1, _repeated_TalismanEffectConditionList_codec);
 				}
 				break;
 			case 32u:
-				BattleAssistId = _1.ReadInt32();
+				BattleAssistId = p1.ReadInt32();
 				break;
 			case 42u:
 				if (BattleEffectList_ == CommonFields.DefaultBattleEffects)
 				{
 					BattleEffectList_ = CommonFields.TempBattleEffects;
-					BattleEffectList_.AddEntriesFrom(_1, _repeated_BattleEffectList_codec);
+					BattleEffectList_.AddEntriesFrom(p1, _repeated_BattleEffectList_codec);
 					if (BattleEffectList_.Count != 0)
 					{
 						CommonFields.TempBattleEffects = new RepeatedField<BattleEffect>();
@@ -407,14 +407,14 @@ public sealed class ConfigDataTalismanEffectInfo : IMessage<ConfigDataTalismanEf
 				}
 				else
 				{
-					BattleEffectList_.AddEntriesFrom(_1, _repeated_BattleEffectList_codec);
+					BattleEffectList_.AddEntriesFrom(p1, _repeated_BattleEffectList_codec);
 				}
 				break;
 			case 50u:
 				if (BattleEffectCoef_ == CommonFields.DefaultBattleEffectCoefs)
 				{
 					BattleEffectCoef_ = CommonFields.TempBattleEffectCoefs;
-					BattleEffectCoef_.AddEntriesFrom(_1, _repeated_BattleEffectCoef_codec);
+					BattleEffectCoef_.AddEntriesFrom(p1, _repeated_BattleEffectCoef_codec);
 					if (BattleEffectCoef_.Count != 0)
 					{
 						CommonFields.TempBattleEffectCoefs = new RepeatedField<BattleEffectCoef>();
@@ -426,14 +426,14 @@ public sealed class ConfigDataTalismanEffectInfo : IMessage<ConfigDataTalismanEf
 				}
 				else
 				{
-					BattleEffectCoef_.AddEntriesFrom(_1, _repeated_BattleEffectCoef_codec);
+					BattleEffectCoef_.AddEntriesFrom(p1, _repeated_BattleEffectCoef_codec);
 				}
 				break;
 			case 58u:
 				if (BattleEffectConditionList_ == CommonFields.DefaultBattleEffectConds)
 				{
 					BattleEffectConditionList_ = CommonFields.TempBattleEffectConds;
-					BattleEffectConditionList_.AddEntriesFrom(_1, _repeated_BattleEffectConditionList_codec);
+					BattleEffectConditionList_.AddEntriesFrom(p1, _repeated_BattleEffectConditionList_codec);
 					if (BattleEffectConditionList_.Count != 0)
 					{
 						CommonFields.TempBattleEffectConds = new RepeatedField<BattleEffectCond>();
@@ -445,14 +445,14 @@ public sealed class ConfigDataTalismanEffectInfo : IMessage<ConfigDataTalismanEf
 				}
 				else
 				{
-					BattleEffectConditionList_.AddEntriesFrom(_1, _repeated_BattleEffectConditionList_codec);
+					BattleEffectConditionList_.AddEntriesFrom(p1, _repeated_BattleEffectConditionList_codec);
 				}
 				break;
 			case 66u:
 				if (TriggerTiming_ == CommonFields.DefaultTalismanTriggerTimes)
 				{
 					TriggerTiming_ = CommonFields.TempTalismanTriggerTimes;
-					TriggerTiming_.AddEntriesFrom(_1, _repeated_TriggerTiming_codec);
+					TriggerTiming_.AddEntriesFrom(p1, _repeated_TriggerTiming_codec);
 					if (TriggerTiming_.Count != 0)
 					{
 						CommonFields.TempTalismanTriggerTimes = new RepeatedField<TalismanTriggerTime>();
@@ -464,7 +464,7 @@ public sealed class ConfigDataTalismanEffectInfo : IMessage<ConfigDataTalismanEf
 				}
 				else
 				{
-					TriggerTiming_.AddEntriesFrom(_1, _repeated_TriggerTiming_codec);
+					TriggerTiming_.AddEntriesFrom(p1, _repeated_TriggerTiming_codec);
 				}
 				break;
 			}

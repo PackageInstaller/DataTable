@@ -4,50 +4,50 @@ public abstract class TearlessGateBufTriggerable : TearlessGateBufBase, ITearles
 {
 	protected bool m_isLock;
 
-	protected TearlessGateBufTriggerable(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	protected TearlessGateBufTriggerable(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public bool _0024Ppe()
+	public bool _0024EQe()
 	{
-		if (!_0024XMc())
+		if (!_0024LNc())
 		{
 			return false;
 		}
-		_0024yMc();
-		_0024cpe();
-		_0024AMc();
-		_0024YMc();
+		_0024mNc();
+		_0024rqe();
+		_0024Onc();
+		_0024MNc();
 		return true;
 	}
 
-	public bool _0024XMc()
+	public bool _0024LNc()
 	{
-		if (_0024zMc())
+		if (_0024nNc())
 		{
 			return false;
 		}
-		if (!_0024epe())
+		if (!_0024tqe())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected abstract void _0024cpe();
+	protected abstract void _0024rqe();
 
-	protected void _0024yMc()
+	protected void _0024mNc()
 	{
 		m_isLock = true;
 	}
 
-	protected void _0024YMc()
+	protected void _0024MNc()
 	{
 		m_isLock = false;
 	}
 
-	protected bool _0024zMc()
+	protected bool _0024nNc()
 	{
 		return m_isLock;
 	}

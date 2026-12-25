@@ -36,17 +36,17 @@ public class LoginVideoSelectUICtrl : UIControllerBase
 		m_topicCtrl2 = m_topic2.AddPrefabController<LoginVideoToggleBtnCtrl>();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int[] _1, int _1)
+	public void UpdateView(int[] p1, int p2)
 	{
-		m_topicCtrl.UpdateView(0, _1.GetValueSafely(0, 0), _1 == 0);
+		m_topicCtrl.UpdateView(0, p1.GetValueSafely(0, 0), p2 == 0);
 		m_topicCtrl.ActionOnToggleClick = ActionOnToggleClick;
-		m_topicCtrl2.UpdateView(1, _1.GetValueSafely(1, 0), _1 == 1);
+		m_topicCtrl2.UpdateView(1, p1.GetValueSafely(1, 0), p2 == 1);
 		m_topicCtrl2.ActionOnToggleClick = ActionOnToggleClick;
 	}
 }

@@ -45,13 +45,13 @@ public class BattleBuffItemUIController : UIControllerBase
 		m_buffLine = m_inventory.GetComponent<CommonUIStateController>(4);
 	}
 
-	public void SetInfo(Buf _1)
+	public void SetInfo(Buf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1.BufId);
+		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p1.BufId);
 		if (configDataActorBufInfo == null)
 		{
 			return;
@@ -93,21 +93,21 @@ public class BattleBuffItemUIController : UIControllerBase
 		}
 		bool flag = configDataActorBufInfo.OtherBuffFlag || (!configDataActorBufInfo.OtherBuffFlag && configDataActorBufInfo.CanBeDispersed && (configDataActorBufInfo.Categories.ContainsForBufCategory(BufCategory.BufCategory_Enhance) || configDataActorBufInfo.Categories.ContainsForBufCategory(BufCategory.BufCategory_Weak)));
 		m_buffLine.SetActiveSafely(!flag);
-		SetLeft(_1.LifeTime);
-		m_buffNum.text = ((_1.Level <= 1) ? "" : _1.Level.ToString());
+		SetLeft(p1.LifeTime);
+		m_buffNum.text = ((p1.Level <= 1) ? "" : p1.Level.ToString());
 	}
 
-	public void UpdateBuffUIState(bool _1)
+	public void UpdateBuffUIState(bool p1)
 	{
 		CommonUIStateController component = GetComponent<CommonUIStateController>();
 		if (component != null)
 		{
-			component.SetToUIStateExtra(_1 ? "Normal" : "Gray", false, false);
+			component.SetToUIStateExtra(p1 ? "Normal" : "Gray", p2: false, p3: false);
 		}
 	}
 
-	private void SetLeft(int _1)
+	private void SetLeft(int p1)
 	{
-		m_leftText.text = (BattleUtility.IsBuffLifeTimeInfinite(m_maxLeft) ? string.Empty : _1.ToString());
+		m_leftText.text = (BattleUtility.IsBuffLifeTimeInfinite(m_maxLeft) ? string.Empty : p1.ToString());
 	}
 }

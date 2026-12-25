@@ -47,14 +47,14 @@ public class Task : ITickable
 		m_taskManager = TaskManager.Instance;
 	}
 
-	public Task(string _1)
+	public Task(string p1)
 	{
-		Name = _1;
+		Name = p1;
 		State = TaskState.Init;
 		m_taskManager = TaskManager.Instance;
 	}
 
-	public bool Start(object _1 = null, Action<bool> _1 = null)
+	public bool Start(object p1 = null, Action<bool> p2 = null)
 	{
 		if (State != TaskState.Init)
 		{
@@ -66,7 +66,7 @@ public class Task : ITickable
 			return false;
 		}
 		State = TaskState.Running;
-		if (!OnStart(_1, _1))
+		if (!OnStart(p1, p2))
 		{
 			Stop();
 			return false;
@@ -107,14 +107,14 @@ public class Task : ITickable
 		}
 	}
 
-	public bool Resume(object _1 = null, Action<bool> _1 = null)
+	public bool Resume(object p1 = null, Action<bool> p2 = null)
 	{
 		if (State != TaskState.Paused)
 		{
 			return false;
 		}
 		State = TaskState.Running;
-		if (!OnResume(_1, _1))
+		if (!OnResume(p1, p2))
 		{
 			State = TaskState.Paused;
 			return false;
@@ -164,7 +164,7 @@ public class Task : ITickable
 		}
 	}
 
-	protected void ExecAfterTicks(Action _1, ulong _1 = 1uL)
+	protected void ExecAfterTicks(Action p1, ulong p2 = 1uL)
 	{
 		if (m_delayExecList == null)
 		{
@@ -172,8 +172,8 @@ public class Task : ITickable
 		}
 		DelayExecItem delayExecItem = new DelayExecItem
 		{
-			m_execTargetTick = m_currTickCount + _1,
-			m_action = _1
+			m_execTargetTick = m_currTickCount + p2,
+			m_action = p1
 		};
 		if (m_delayExecList.Count == 0 || m_delayExecList.Last.Value.m_execTargetTick <= delayExecItem.m_execTargetTick)
 		{
@@ -191,7 +191,7 @@ public class Task : ITickable
 		}
 	}
 
-	protected virtual bool OnStart(object _1, Action<bool> _1)
+	protected virtual bool OnStart(object p1, Action<bool> p2)
 	{
 		return true;
 	}
@@ -200,7 +200,7 @@ public class Task : ITickable
 	{
 	}
 
-	protected virtual bool OnResume(object _1 = null, Action<bool> _1 = null)
+	protected virtual bool OnResume(object p1 = null, Action<bool> p2 = null)
 	{
 		return true;
 	}

@@ -129,16 +129,16 @@ public sealed class ProChatContentVoice : IMessage<ProChatContentVoice>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ProChatContentVoice(ProChatContentVoice _1)
+	public ProChatContentVoice(ProChatContentVoice p1)
 		: this()
 	{
-		InstanceId_ = _1.InstanceId_;
-		Voice_ = _1.Voice_;
-		VoiceLenth_ = _1.VoiceLenth_;
-		AudioFrequency_ = _1.AudioFrequency_;
-		AudioSampleLength_ = _1.AudioSampleLength_;
-		IsOverdued_ = _1.IsOverdued_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceId_ = p1.InstanceId_;
+		Voice_ = p1.Voice_;
+		VoiceLenth_ = p1.VoiceLenth_;
+		AudioFrequency_ = p1.AudioFrequency_;
+		AudioSampleLength_ = p1.AudioSampleLength_;
+		IsOverdued_ = p1.IsOverdued_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ProChatContentVoice : IMessage<ProChatContentVoice>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProChatContentVoice);
+		return Equals(p1 as ProChatContentVoice);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProChatContentVoice _1)
+	public bool Equals(ProChatContentVoice p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (Voice != _1.Voice)
+		if (Voice != p1.Voice)
 		{
 			return false;
 		}
-		if (VoiceLenth != _1.VoiceLenth)
+		if (VoiceLenth != p1.VoiceLenth)
 		{
 			return false;
 		}
-		if (AudioFrequency != _1.AudioFrequency)
+		if (AudioFrequency != p1.AudioFrequency)
 		{
 			return false;
 		}
-		if (AudioSampleLength != _1.AudioSampleLength)
+		if (AudioSampleLength != p1.AudioSampleLength)
 		{
 			return false;
 		}
-		if (IsOverdued != _1.IsOverdued)
+		if (IsOverdued != p1.IsOverdued)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ProChatContentVoice : IMessage<ProChatContentVoice>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(InstanceId);
 		}
 		if (Voice.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteBytes(Voice);
+			p1.WriteRawTag(18);
+			p1.WriteBytes(Voice);
 		}
 		if (VoiceLenth != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VoiceLenth);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VoiceLenth);
 		}
 		if (AudioFrequency != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(AudioFrequency);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(AudioFrequency);
 		}
 		if (AudioSampleLength != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(AudioSampleLength);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(AudioSampleLength);
 		}
 		if (IsOverdued)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsOverdued);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsOverdued);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ProChatContentVoice : IMessage<ProChatContentVoice>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProChatContentVoice _1)
+	public void MergeFrom(ProChatContentVoice p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.InstanceId != 0L)
+			if (p1.InstanceId != 0L)
 			{
-				InstanceId = _1.InstanceId;
+				InstanceId = p1.InstanceId;
 			}
-			if (_1.Voice.Length != 0)
+			if (p1.Voice.Length != 0)
 			{
-				Voice = _1.Voice;
+				Voice = p1.Voice;
 			}
-			if (_1.VoiceLenth != 0)
+			if (p1.VoiceLenth != 0)
 			{
-				VoiceLenth = _1.VoiceLenth;
+				VoiceLenth = p1.VoiceLenth;
 			}
-			if (_1.AudioFrequency != 0)
+			if (p1.AudioFrequency != 0)
 			{
-				AudioFrequency = _1.AudioFrequency;
+				AudioFrequency = p1.AudioFrequency;
 			}
-			if (_1.AudioSampleLength != 0)
+			if (p1.AudioSampleLength != 0)
 			{
-				AudioSampleLength = _1.AudioSampleLength;
+				AudioSampleLength = p1.AudioSampleLength;
 			}
-			if (_1.IsOverdued)
+			if (p1.IsOverdued)
 			{
-				IsOverdued = _1.IsOverdued;
+				IsOverdued = p1.IsOverdued;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			case 18u:
-				Voice = _1.ReadBytes();
+				Voice = p1.ReadBytes();
 				break;
 			case 24u:
-				VoiceLenth = _1.ReadInt32();
+				VoiceLenth = p1.ReadInt32();
 				break;
 			case 32u:
-				AudioFrequency = _1.ReadInt32();
+				AudioFrequency = p1.ReadInt32();
 				break;
 			case 40u:
-				AudioSampleLength = _1.ReadInt32();
+				AudioSampleLength = p1.ReadInt32();
 				break;
 			case 48u:
-				IsOverdued = _1.ReadBool();
+				IsOverdued = p1.ReadBool();
 				break;
 			}
 		}

@@ -80,27 +80,27 @@ public class XiYouRogueStoreItemBuyUIController : UIControllerBase
 		m_itemDescTxt.OnLinkClick.AddListener(OnContentLinkTextClick);
 	}
 
-	public void Show(XiyouShopEventInfo.ShopItem _1)
+	public void Show(XiyouShopEventInfo.ShopItem p1)
 	{
 		m_stateCtrl.SetToUIStateExtra("Show");
 		m_leftCtrl.SetToUIStateExtra("Item");
 		m_rightCtrl.SetToUIStateExtra("ItemDesc");
 		m_itemCtrl.SetToUIStateExtra("Limit");
-		m_hideGroup1.SetActiveSafely(_1: false);
-		m_hideGroup2.SetActiveSafely(_1: false);
-		m_shopItem = _1;
-		string text = string.Empty;
-		string text2 = string.Empty;
-		string text3 = string.Empty;
-		ConfigDataXiyouShopItemInfo configDataXiyouShopItemInfo = ConfigDataLoader.Instance.GetConfigDataXiyouShopItemInfo(_1.Id);
+		m_hideGroup1.SetActiveSafely(p2: false);
+		m_hideGroup2.SetActiveSafely(p2: false);
+		m_shopItem = p1;
+		string p2 = string.Empty;
+		string p3 = string.Empty;
+		string p4 = string.Empty;
+		ConfigDataXiyouShopItemInfo configDataXiyouShopItemInfo = ConfigDataLoader.Instance.GetConfigDataXiyouShopItemInfo(p1.Id);
 		if (configDataXiyouShopItemInfo.Type == XiyouShopItemType.XiyouShopItemType_CardPack)
 		{
 			ConfigDataXiyouCardPackInfo configDataXiyouCardPackInfo = ConfigDataLoader.Instance.GetConfigDataXiyouCardPackInfo(configDataXiyouShopItemInfo.P1);
 			if (configDataXiyouCardPackInfo != null)
 			{
-				text = configDataXiyouCardPackInfo.IconRes;
-				text2 = configDataXiyouCardPackInfo.Name;
-				text3 = configDataXiyouCardPackInfo.Desc;
+				p2 = configDataXiyouCardPackInfo.IconRes;
+				p3 = configDataXiyouCardPackInfo.Name;
+				p4 = configDataXiyouCardPackInfo.Desc;
 			}
 		}
 		else if (configDataXiyouShopItemInfo.Type == XiyouShopItemType.XiyouShopItemType_Relic)
@@ -111,32 +111,32 @@ public class XiYouRogueStoreItemBuyUIController : UIControllerBase
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataXiyouRelicsInfo.ItemId);
 				if (configDataItemInfo != null)
 				{
-					text = configDataItemInfo.ItemIcon;
-					text2 = configDataItemInfo.ItemName;
-					text3 = configDataItemInfo.ItemDesc;
+					p2 = configDataItemInfo.ItemIcon;
+					p3 = configDataItemInfo.ItemName;
+					p4 = configDataItemInfo.ItemDesc;
 				}
 			}
 		}
 		Text moneyTxt = m_moneyTxt;
-		string text4 = (m_moneyGreyTxt.text = _1.Price.ToString());
-		moneyTxt.text = text4;
-		m_itemDescTxt.SetTextSafely(text3);
-		m_itemName.SetTextSafely(text2);
+		string text = (m_moneyGreyTxt.text = p1.Price.ToString());
+		moneyTxt.text = text;
+		m_itemDescTxt.SetTextSafely(p4);
+		m_itemName.SetTextSafely(p3);
 		m_itemCount.SetTextSafely("1");
-		m_itemIcon.SetSpriteSafely(AssetUtility.GetSprite(text));
-		m_limitBuyTitle.SetTextSafely(string.Format(StringTableId.StringTableId_Store_BuyLimit.GetString(), _1.BuyTimesMax));
-		m_limitBuyValue.SetTextSafely($"({_1.BuyTimes}/1)");
+		m_itemIcon.SetSpriteSafely(AssetUtility.GetSprite(p2));
+		m_limitBuyTitle.SetTextSafely(string.Format(StringTableId.StringTableId_Store_BuyLimit.GetString(), p1.BuyTimesMax));
+		m_limitBuyValue.SetTextSafely($"({p1.BuyTimes}/1)");
 		ConfigDataXiyouConstInfo value = ConfigDataLoader.Instance.GetAllConfigDataXiyouConstInfo().LastOrDefault().Value;
 		UIUtility.SetItemIcon(m_currencyIcon, value.GoldItemId);
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_stateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_stateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -157,18 +157,18 @@ public class XiYouRogueStoreItemBuyUIController : UIControllerBase
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("soushenCard"))
+		if (p1.Equals("soushenCard"))
 		{
-			if (int.TryParse(_1, out var result) && ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(result) != null)
+			if (int.TryParse(p2, out var result) && ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(result) != null)
 			{
 				SouShenCardDetailUITask.StartUITask(null, 0, result);
 			}
 		}
-		else if (_1.Equals("buff"))
+		else if (p1.Equals("buff"))
 		{
-			CommonSkillSimpleDescUIController.ShowBuffDesc(_1, transform);
+			CommonSkillSimpleDescUIController.ShowBuffDesc(p2, transform);
 		}
 	}
 }

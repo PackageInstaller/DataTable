@@ -24,7 +24,7 @@ public sealed class PoolUnlockInfo : IMessage<PoolUnlockInfo>, IMessage, IEquata
 	public static MessageParser<PoolUnlockInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(165);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(168);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class PoolUnlockInfo : IMessage<PoolUnlockInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public PoolUnlockInfo(PoolUnlockInfo _1)
+	public PoolUnlockInfo(PoolUnlockInfo p1)
 		: this()
 	{
-		PoolId_ = _1.PoolId_;
-		TrackNum_ = _1.TrackNum_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PoolId_ = p1.PoolId_;
+		TrackNum_ = p1.TrackNum_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class PoolUnlockInfo : IMessage<PoolUnlockInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PoolUnlockInfo);
+		return Equals(p1 as PoolUnlockInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PoolUnlockInfo _1)
+	public bool Equals(PoolUnlockInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PoolId != _1.PoolId)
+		if (PoolId != p1.PoolId)
 		{
 			return false;
 		}
-		if (TrackNum != _1.TrackNum)
+		if (TrackNum != p1.TrackNum)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class PoolUnlockInfo : IMessage<PoolUnlockInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PoolId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PoolId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PoolId);
 		}
 		if (TrackNum != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TrackNum);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TrackNum);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class PoolUnlockInfo : IMessage<PoolUnlockInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PoolUnlockInfo _1)
+	public void MergeFrom(PoolUnlockInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PoolId != 0)
+			if (p1.PoolId != 0)
 			{
-				PoolId = _1.PoolId;
+				PoolId = p1.PoolId;
 			}
-			if (_1.TrackNum != 0)
+			if (p1.TrackNum != 0)
 			{
-				TrackNum = _1.TrackNum;
+				TrackNum = p1.TrackNum;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PoolId = _1.ReadInt32();
+				PoolId = p1.ReadInt32();
 				break;
 			case 16u:
-				TrackNum = _1.ReadInt32();
+				TrackNum = p1.ReadInt32();
 				break;
 			}
 		}

@@ -41,38 +41,38 @@ public class BattleTalismanUICtrl : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_clickBtn.OnClick.AddListener(OnBtnClick);
-		int count = BattleStaticVar.mainBattle._0024NYC().Count;
+		int count = BattleStaticVar.mainBattle._0024OZC().Count;
 		int childCount = m_itemContent.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
-			GameObject gameObject = m_itemContent.GetChild(i).gameObject;
-			GameObject gameObject2 = m_noticeFxState.transform.GetChild(i).gameObject;
+			GameObject p = m_itemContent.GetChild(i).gameObject;
+			GameObject p2 = m_noticeFxState.transform.GetChild(i).gameObject;
 			m_backFxStateCtrl.transform.GetChild(i).SetActiveSafely(i < count);
 			if (i >= count)
 			{
-				gameObject2.SetActiveSafely(_1: false);
-				gameObject.SetActiveSafely(_1: false);
+				p2.SetActiveSafely(p2: false);
+				p.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				gameObject2.SetActiveSafely(_1: true);
-				gameObject.SetActiveSafely(_1: true);
-				m_talismanItemCtrls.Add(GameObjectUtility.AddControllerToGameObject<BattleTalismanItemUICtrl>(gameObject));
+				p2.SetActiveSafely(p2: true);
+				p.SetActiveSafely(p2: true);
+				m_talismanItemCtrls.Add(GameObjectUtility.AddControllerToGameObject<BattleTalismanItemUICtrl>(p));
 			}
 		}
-		Singleton<EventManager>.Instance._0024QNb<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
+		Singleton<EventManager>.Instance._0024Wob<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
 	}
 
 	public override void Clear()
 	{
 		base.Clear();
-		Singleton<EventManager>.Instance._0024tNb<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
+		Singleton<EventManager>.Instance._0024zob<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
 		BattleBase mainBattle = BattleStaticVar.mainBattle;
-		List<int> list = mainBattle._0024NYC();
+		List<int> list = mainBattle._0024OZC();
 		bool flag = !list.IsNullOrEmpty();
 		gameObject.SetActiveSafely(flag);
 		if (flag)
@@ -81,62 +81,62 @@ public class BattleTalismanUICtrl : UIControllerBase
 			{
 				ConfigDataSixXuanXuTalismanInfo configDataSixXuanXuTalismanInfo = ((i < list.Count) ? ConfigDataLoader.Instance.GetConfigDataSixXuanXuTalismanInfo(list.get_Item(i)) : null);
 				BattleTalismanItemUICtrl battleTalismanItemUICtrl = m_talismanItemCtrls.get_Item(i);
-				bool _2 = false;
-				int num = ((configDataSixXuanXuTalismanInfo != null) ? mainBattle._0024rYC(configDataSixXuanXuTalismanInfo.ID, out _2) : 0);
-				battleTalismanItemUICtrl.UpdateView(configDataSixXuanXuTalismanInfo, num, _2);
+				bool p2 = false;
+				int p3 = ((configDataSixXuanXuTalismanInfo != null) ? mainBattle._0024sZC(configDataSixXuanXuTalismanInfo.ID, out p2) : 0);
+				battleTalismanItemUICtrl.UpdateView(configDataSixXuanXuTalismanInfo, p3, p2);
 			}
 		}
 	}
 
-	public void ShowNoticeBaseValue(bool _1, BattleActorChar _1, bool _1)
+	public void ShowNoticeBaseValue(bool p1, BattleActorChar p2, bool p3)
 	{
-		if (_1)
+		if (p1)
 		{
 			BattleBase mainBattle = BattleStaticVar.mainBattle;
-			if (!_1)
+			if (!p3)
 			{
-				m_curRateValue = (float)mainBattle._0024KYC(_1) / 10000f;
+				m_curRateValue = (float)mainBattle._0024LZC(p2) / 10000f;
 			}
 			m_noticeValueText.SetTextSafely($"X{m_curRateValue:F1}");
-			m_noticeState.SetToUIStateExtra("Show", false, false);
+			m_noticeState.SetToUIStateExtra("Show", p2: false, p3: false);
 		}
 		else
 		{
-			m_noticeState.SetToUIStateExtra("Close", true, false);
+			m_noticeState.SetToUIStateExtra("Close", p2: true, p3: false);
 		}
-		m_noticeFxState.SetToUIStateExtra("0", true, false);
-		m_backFxStateCtrl.SetToUIStateExtra("0", true, false);
+		m_noticeFxState.SetToUIStateExtra("0", p2: true, p3: false);
+		m_backFxStateCtrl.SetToUIStateExtra("0", p2: true, p3: false);
 	}
 
-	public void ShowNotice(SixXuanXuTalismanRateInfo _1, Action<bool> _1)
+	public void ShowNotice(SixXuanXuTalismanRateInfo p1, Action<bool> p2)
 	{
-		int num = BattleStaticVar.mainBattle._0024NYC().IndexOf(_1.m_talismanId);
-		m_talismanItemCtrls.GetValueSafely(num)?.ShowNotice(_1.m_modifyDamageRate, _1);
+		int num = BattleStaticVar.mainBattle._0024OZC().IndexOf(p1.m_talismanId);
+		m_talismanItemCtrls.GetValueSafely(num)?.ShowNotice(p1.m_modifyDamageRate, p2);
 		m_noticeFxState.SetToUIStateExtra((num + 1).ToString());
-		SetNoticeFinalDamageRate(_1.m_finalDamageRate);
-		if (_1.m_modifyDamageRate > 0)
+		SetNoticeFinalDamageRate(p1.m_finalDamageRate);
+		if (p1.m_modifyDamageRate > 0)
 		{
-			string text = "1";
-			if (_1.m_finalDamageRate >= 15000 && _1.m_finalDamageRate < 18000)
+			string p3 = "1";
+			if (p1.m_finalDamageRate >= 15000 && p1.m_finalDamageRate < 18000)
 			{
-				text = "2";
+				p3 = "2";
 			}
-			else if (_1.m_finalDamageRate >= 19000)
+			else if (p1.m_finalDamageRate >= 19000)
 			{
-				text = "3";
+				p3 = "3";
 			}
-			m_noticeState.SetToUIStateExtra(text);
+			m_noticeState.SetToUIStateExtra(p3);
 		}
 	}
 
-	public void UpdateTaskCount(int _1, int _1, bool _1, bool _1, Action<bool> _1)
+	public void UpdateTaskCount(int p1, int p2, bool p3, bool p4, Action<bool> p5)
 	{
 		int num = -1;
 		BattleTalismanItemUICtrl battleTalismanItemUICtrl = null;
 		foreach (BattleTalismanItemUICtrl talismanItemCtrl in m_talismanItemCtrls)
 		{
 			num++;
-			if (talismanItemCtrl.ConfigId == _1)
+			if (talismanItemCtrl.ConfigId == p1)
 			{
 				battleTalismanItemUICtrl = talismanItemCtrl;
 				break;
@@ -144,51 +144,51 @@ public class BattleTalismanUICtrl : UIControllerBase
 		}
 		if (battleTalismanItemUICtrl == null)
 		{
-			_1?.Invoke(obj: true);
+			p5?.Invoke(obj: true);
 			return;
 		}
-		battleTalismanItemUICtrl.UpdateTaskCount(_1);
-		if (_1)
+		battleTalismanItemUICtrl.UpdateTaskCount(p2);
+		if (p3)
 		{
 			battleTalismanItemUICtrl.ShowDerivedTalisman();
-			m_backFxStateCtrl.SetToUIStateExtra((num + 1).ToString(), _1, _1: true, _1);
+			m_backFxStateCtrl.SetToUIStateExtra((num + 1).ToString(), p4, p3: true, p5);
 		}
 		else
 		{
-			_1?.Invoke(obj: true);
+			p5?.Invoke(obj: true);
 		}
 	}
 
 	public void ResetTaskState()
 	{
-		m_backFxStateCtrl.SetToUIStateExtra("0", true);
+		m_backFxStateCtrl.SetToUIStateExtra("0", p2: true);
 		foreach (BattleTalismanItemUICtrl talismanItemCtrl in m_talismanItemCtrls)
 		{
 			talismanItemCtrl.ResetTaskState();
 		}
 	}
 
-	private void SetNoticeFinalDamageRate(int _1)
+	private void SetNoticeFinalDamageRate(int p1)
 	{
-		m_curRateValue = (float)_1 / 10000f;
+		m_curRateValue = (float)p1 / 10000f;
 		m_noticeValueText.SetTextSafely($"X{m_curRateValue:F1}");
 	}
 
-	private void OnActorFocus(BattleActorInfo _1)
+	private void OnActorFocus(BattleActorInfo p1)
 	{
 		if (m_talismanItemCtrls.IsNullOrEmpty())
 		{
 			return;
 		}
-		if (_1 == null)
+		foreach (BattleTalismanItemUICtrl talismanItemCtrl in m_talismanItemCtrls)
 		{
-			foreach (BattleTalismanItemUICtrl talismanItemCtrl in m_talismanItemCtrls)
-			{
-				talismanItemCtrl.ShowPredictHighLight(_1: false);
-			}
+			talismanItemCtrl.ShowPredictHighLight(p1: false);
+		}
+		if (p1 == null)
+		{
 			return;
 		}
-		BattleActorChar battleActor = _1.BattleActor;
+		BattleActorChar battleActor = p1.BattleActor;
 		if (battleActor == null)
 		{
 			return;
@@ -198,25 +198,25 @@ public class BattleTalismanUICtrl : UIControllerBase
 		{
 			m_talismanIds = new List<int>();
 		}
-		ActorSkillBase actorSkillBase = null;
-		BattleGrid battleGrid = null;
-		BattleGrid battleGrid2 = null;
+		ActorSkillBase p2 = null;
+		BattleGrid p3 = null;
+		BattleGrid p4 = null;
 		if (Singleton<BattleModeHandler>.Instance != null)
 		{
-			actorSkillBase = Singleton<BattleModeHandler>.Instance.CastSkillInfo;
-			battleGrid = mainBattle._0024YwA(Singleton<BattleModeHandler>.Instance.SkillTarget);
-			battleGrid2 = mainBattle._0024YwA(Singleton<BattleModeHandler>.Instance.TargetGrid);
+			p2 = Singleton<BattleModeHandler>.Instance.CastSkillInfo;
+			p3 = mainBattle._0024SWA(Singleton<BattleModeHandler>.Instance.SkillTarget);
+			p4 = mainBattle._0024SWA(Singleton<BattleModeHandler>.Instance.TargetGrid);
 		}
-		mainBattle._0024mYC(battleActor, actorSkillBase, battleGrid, battleGrid2, out m_talismanIds);
+		mainBattle._0024nZC(battleActor, p2, p3, p4, out m_talismanIds);
 		foreach (int configId in m_talismanIds)
 		{
-			m_talismanItemCtrls.Find((BattleTalismanItemUICtrl battleTalismanItemUICtrl) => battleTalismanItemUICtrl.IsThisTalisman(configId))?.ShowPredictHighLight(_1: true);
+			m_talismanItemCtrls.Find((BattleTalismanItemUICtrl battleTalismanItemUICtrl) => battleTalismanItemUICtrl.IsThisTalisman(configId))?.ShowPredictHighLight(p1: true);
 		}
 	}
 
 	private void OnBtnClick()
 	{
-		List<int> list = BattleStaticVar.mainBattle._0024NYC();
-		SixXuanXuTalismanPopUpUITask.ShowCarryTalismanList(null, list);
+		List<int> p = BattleStaticVar.mainBattle._0024OZC();
+		SixXuanXuTalismanPopUpUITask.ShowCarryTalismanList(null, p);
 	}
 }

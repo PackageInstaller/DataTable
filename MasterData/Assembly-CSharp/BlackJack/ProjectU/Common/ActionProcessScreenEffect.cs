@@ -8,8 +8,8 @@ public class ActionProcessScreenEffect : ActionProcess
 
 	public bool m_isLoop;
 
-	public ActionProcessScreenEffect(int _1)
-		: base(_1)
+	public ActionProcessScreenEffect(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ScreenEffect;
 	}

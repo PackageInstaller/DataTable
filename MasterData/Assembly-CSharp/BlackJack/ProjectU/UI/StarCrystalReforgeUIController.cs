@@ -62,51 +62,51 @@ public sealed class StarCrystalReforgeUIController : UIControllerBase
 		m_items.Create(m_scrollRect.gameObject, m_scrollRect.content, m_itemTemplate, 12);
 	}
 
-	public void ShowCandidates(List<int> _1, int _1)
+	public void ShowCandidates(List<int> p1, int p2)
 	{
 		m_items.ClearItem();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			StarCrystalReforgeItemUIController starCrystalReforgeItemUIController = m_items.CreateItem();
 			starCrystalReforgeItemUIController.EventOnClick = OnSelect;
-			starCrystalReforgeItemUIController.SetData(item, item == _1);
+			starCrystalReforgeItemUIController.SetData(item, item == p2);
 		}
 		m_scrollRect.horizontalNormalizedPosition = 0f;
 	}
 
-	public void UpdateSelection(int _1)
+	public void UpdateSelection(int p1)
 	{
 		foreach (StarCrystalReforgeItemUIController item in m_items.m_ItemList)
 		{
-			item.SetSelected(item.CrystalId == _1);
+			item.SetSelected(item.CrystalId == p1);
 		}
 	}
 
-	public void ShowSlot(string _1)
+	public void ShowSlot(string p1)
 	{
 		Image originalSlot = m_originalSlot;
-		Sprite sprite = (m_newSlot.sprite = AssetUtility.GetSprite(_1));
+		Sprite sprite = (m_newSlot.sprite = AssetUtility.GetSprite(p1));
 		originalSlot.sprite = sprite;
 	}
 
-	public void UpdateCost(int _1, int _1, bool _1, string _1)
+	public void UpdateCost(int p1, int p2, bool p3, string p4)
 	{
-		m_costIcon.sprite = (string.IsNullOrEmpty(_1) ? null : AssetUtility.GetSprite(_1));
-		m_quantityText.text = $"{((_1 < _1) ? UIUtility.AddColorTag(_1.ToString(), Color.red) : _1.ToString())}/{_1}";
+		m_costIcon.sprite = (string.IsNullOrEmpty(p4) ? null : AssetUtility.GetSprite(p4));
+		m_quantityText.text = $"{((p1 < p2) ? UIUtility.AddColorTag(p1.ToString(), Color.red) : p1.ToString())}/{p2}";
 		m_confirmButton.interactable = true;
-		m_buttonState.SetToUIStateExtra(_1 ? "Normal" : "Grey");
+		m_buttonState.SetToUIStateExtra(p3 ? "Normal" : "Grey");
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	private void OnSelect(int _1)
+	private void OnSelect(int p1)
 	{
 		if (EventOnSelect != null)
 		{
-			EventOnSelect(_1);
+			EventOnSelect(p1);
 		}
 	}
 

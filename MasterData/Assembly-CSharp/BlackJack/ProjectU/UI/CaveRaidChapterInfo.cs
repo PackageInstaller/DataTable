@@ -15,11 +15,11 @@ public class CaveRaidChapterInfo
 
 	public int id => config.ID;
 
-	public void Init(ConfigDataMountainChapterInfo _1, int _1)
+	public void Init(ConfigDataMountainChapterInfo p1, int p2)
 	{
-		config = _1;
-		index = _1;
-		foreach (ConfigMountainNodeInfo node in _1.Nodes)
+		config = p1;
+		index = p2;
+		foreach (ConfigMountainNodeInfo node in p1.Nodes)
 		{
 			CaveRaidNodeInfo caveRaidNodeInfo = null;
 			switch (node.NodeType)

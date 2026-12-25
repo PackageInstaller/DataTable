@@ -11,9 +11,9 @@ public class MissionNetTask : NetWorkTaskBase
 		m_playerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 	}
 
-	protected virtual void OnMessageAck(int _1)
+	protected virtual void OnMessageAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

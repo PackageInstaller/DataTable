@@ -32,16 +32,16 @@ public class GDTribulationMapPlayerUIController : UIControllerBase
 
 	private event Action EventOnPlayEnd;
 
-	public void Init(GDTribulationMapUIController _1)
+	public void Init(GDTribulationMapUIController p1)
 	{
-		m_ownerCtrl = _1;
+		m_ownerCtrl = p1;
 		m_spine.Initialize(overwrite: false);
 		m_spine.AnimationState.SetAnimation(0, "idle", loop: true);
 	}
 
-	public void SetPosition(Vector3 _1)
+	public void SetPosition(Vector3 p1)
 	{
-		gameObject.transform.localPosition = _1;
+		gameObject.transform.localPosition = p1;
 	}
 
 	public void StopMove()
@@ -52,13 +52,13 @@ public class GDTribulationMapPlayerUIController : UIControllerBase
 		m_spine.AnimationState.SetAnimation(0, "idle", loop: true);
 	}
 
-	public void PlayMove(List<Vector3> _1, Action _1 = null)
+	public void PlayMove(List<Vector3> p1, Action p2 = null)
 	{
 		if (m_isMoving)
 		{
 			m_pathPosList.Clear();
 			{
-				foreach (Vector3 item in _1)
+				foreach (Vector3 item in p1)
 				{
 					m_pathPosList.Enqueue(item);
 				}
@@ -66,19 +66,19 @@ public class GDTribulationMapPlayerUIController : UIControllerBase
 			}
 		}
 		StopCoroutine(PlayMoveCoroutine());
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
-			_1?.Invoke();
+			p2?.Invoke();
 			return;
 		}
-		if (_1.Count == 1)
+		if (p1.Count == 1)
 		{
-			SetPosition(_1.get_Item(0));
-			_1?.Invoke();
+			SetPosition(p1.get_Item(0));
+			p2?.Invoke();
 		}
-		EventOnPlayEnd += _1;
+		EventOnPlayEnd += p2;
 		m_pathPosList.Clear();
-		foreach (Vector3 item2 in _1)
+		foreach (Vector3 item2 in p1)
 		{
 			m_pathPosList.Enqueue(item2);
 		}
@@ -161,12 +161,12 @@ public class GDTribulationMapPlayerUIController : UIControllerBase
 		}
 	}
 
-	private void PlayTeleportEffect(Vector3 _1)
+	private void PlayTeleportEffect(Vector3 p1)
 	{
-		m_teleportStateCtrl.SetToUIStateExtra("Disappear", _1: false, _1: true, delegate
+		m_teleportStateCtrl.SetToUIStateExtra("Disappear", p2: false, p3: true, (bool flag) =>
 		{
-			SetPosition(_1);
-			m_teleportStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+			SetPosition(p1);
+			m_teleportStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag2) =>
 			{
 				m_isWaitTeleport = false;
 			});

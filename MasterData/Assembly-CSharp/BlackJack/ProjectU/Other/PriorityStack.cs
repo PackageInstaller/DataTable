@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Other;
 
 public class PriorityStack<T>
 {
-	public delegate void DelegateOnTopChanged(PriorityStack<T> _1);
+	public delegate void DelegateOnTopChanged(PriorityStack<T> p1);
 
 	private static readonly List<int> m_tempIntList = new List<int>();
 
@@ -29,14 +29,14 @@ public class PriorityStack<T>
 
 	public bool isEmpty => m_cachedInfoMap.Count == 0;
 
-	public void Init(int _1, T _1, DelegateOnTopChanged _1)
+	public void Init(int p1, T p2, DelegateOnTopChanged p3)
 	{
 		if (!m_isInitialized)
 		{
 			m_isInitialized = true;
-			m_defaultPriority = _1;
-			m_actionOnTopChanged = _1;
-			AddItem(_1, _1);
+			m_defaultPriority = p1;
+			m_actionOnTopChanged = p3;
+			AddItem(p1, p2);
 		}
 	}
 
@@ -48,51 +48,51 @@ public class PriorityStack<T>
 		m_defaultPriority = 0;
 	}
 
-	public bool IsTop(int _1)
+	public bool IsTop(int p1)
 	{
-		return _1 >= m_topPriority;
+		return p1 >= m_topPriority;
 	}
 
-	public void AddItem(int _1, T _1)
+	public void AddItem(int p1, T p2)
 	{
 		if (!m_isInitialized)
 		{
 			return;
 		}
-		if (_1 < m_defaultPriority)
+		if (p1 < m_defaultPriority)
 		{
 			UnityEngine.Debug.LogError("Cannot Add Priority Less Than Default");
 			return;
 		}
-		m_cachedInfoMap.set_Item(_1, _1);
-		if (IsTop(_1))
+		m_cachedInfoMap.set_Item(p1, p2);
+		if (IsTop(p1))
 		{
-			ChangeTop(_1);
+			ChangeTop(p1);
 		}
 	}
 
-	public void Remove(int _1)
+	public void Remove(int p1)
 	{
 		if (!m_isInitialized)
 		{
 			return;
 		}
-		if (_1 == m_defaultPriority)
+		if (p1 == m_defaultPriority)
 		{
 			UnityEngine.Debug.LogError("Cannot Remove Default Priority");
 		}
-		else if (m_cachedInfoMap.ContainsKey(_1))
+		else if (m_cachedInfoMap.ContainsKey(p1))
 		{
-			T val = topValue;
-			m_cachedInfoMap.Remove(_1);
-			if (IsTop(_1))
+			T p2 = topValue;
+			m_cachedInfoMap.Remove(p1);
+			if (IsTop(p1))
 			{
-				RefreshTop(val);
+				RefreshTop(p2);
 			}
 		}
 	}
 
-	public void RemoveAll(params int[] _1)
+	public void RemoveAll(params int[] p1)
 	{
 		if (!m_isInitialized)
 		{
@@ -104,7 +104,7 @@ public class PriorityStack<T>
 			bool flag2 = item.Key != m_defaultPriority;
 			if (flag2)
 			{
-				foreach (int num in _1)
+				foreach (int num in p1)
 				{
 					if (item.Key == num)
 					{
@@ -122,7 +122,7 @@ public class PriorityStack<T>
 				m_tempIntList.Add(item.Key);
 			}
 		}
-		T val = topValue;
+		T p2 = topValue;
 		for (int j = 0; j < m_tempIntList.Count; j++)
 		{
 			m_cachedInfoMap.Remove(m_tempIntList.get_Item(j));
@@ -130,11 +130,11 @@ public class PriorityStack<T>
 		m_tempIntList.Clear();
 		if (flag)
 		{
-			RefreshTop(val);
+			RefreshTop(p2);
 		}
 	}
 
-	private void RefreshTop(T _1)
+	private void RefreshTop(T p1)
 	{
 		int num = int.MinValue;
 		foreach (KeyValuePair<int, T> item in m_cachedInfoMap)
@@ -147,9 +147,9 @@ public class PriorityStack<T>
 		ChangeTop(num);
 	}
 
-	private void ChangeTop(int _1)
+	private void ChangeTop(int p1)
 	{
-		m_topPriority = _1;
+		m_topPriority = p1;
 		if (m_actionOnTopChanged != null)
 		{
 			m_actionOnTopChanged(this);

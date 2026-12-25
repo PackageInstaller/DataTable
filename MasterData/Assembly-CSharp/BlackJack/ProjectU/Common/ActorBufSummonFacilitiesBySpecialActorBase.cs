@@ -10,27 +10,27 @@ public abstract class ActorBufSummonFacilitiesBySpecialActorBase : ActorBufSummo
 
 	protected List<BattleGrid> m_centerGridList;
 
-	protected ActorBufSummonFacilitiesBySpecialActorBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufSummonFacilitiesBySpecialActorBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySpecialActor(this, _0024qt(), 0);
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySpecialActor(this, _0024Rt(), 0);
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024plC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
 		return true;
 	}
 
-	private List<BattleGrid> _0024nt()
+	private List<BattleGrid> _0024Ot()
 	{
 		if (m_centerGridList != null)
 		{
@@ -48,24 +48,24 @@ public abstract class ActorBufSummonFacilitiesBySpecialActorBase : ActorBufSummo
 		return m_centerGridList;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		if (_0024Zt() == 2)
+		if (_0024bT() == 2)
 		{
-			_0024ut();
+			_0024Vt();
 		}
-		if (_0024nt().Any())
+		if (_0024Ot().Any())
 		{
-			m_owner._0024Cab();
-			m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupStart);
-			_0024Nt();
-			m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupEnd);
-			m_owner._0024Cab();
-			((IBattleActorCompOwner)m_owner)._0024qsC()._0024ked();
+			m_owner._0024hAb();
+			m_owner._0024tAb(m_owner, ProcessType.ProcessType_SummonGroupStart);
+			_0024pt();
+			m_owner._0024tAb(m_owner, ProcessType.ProcessType_SummonGroupEnd);
+			m_owner._0024hAb();
+			((IBattleActorCompOwner)m_owner)._0024OtC()._0024mfd();
 		}
 	}
 
-	protected override bool _0024HMC()
+	protected override bool _0024FNC()
 	{
 		if (m_confInfo.FuncParams.Count > 6)
 		{
@@ -74,7 +74,7 @@ public abstract class ActorBufSummonFacilitiesBySpecialActorBase : ActorBufSummo
 		return false;
 	}
 
-	protected override int _0024iMC()
+	protected override int _0024gNC()
 	{
 		if (m_confInfo.FuncParams.Count > 7)
 		{
@@ -83,7 +83,7 @@ public abstract class ActorBufSummonFacilitiesBySpecialActorBase : ActorBufSummo
 		return 0;
 	}
 
-	protected override bool _0024IMC()
+	protected override bool _0024GNC()
 	{
 		if (m_confInfo.FuncParams.Count > 8)
 		{
@@ -92,7 +92,7 @@ public abstract class ActorBufSummonFacilitiesBySpecialActorBase : ActorBufSummo
 		return false;
 	}
 
-	protected override bool _0024jMC()
+	protected override bool _0024hNC()
 	{
 		if (m_confInfo.FuncParams.Count > 9)
 		{
@@ -101,22 +101,22 @@ public abstract class ActorBufSummonFacilitiesBySpecialActorBase : ActorBufSummo
 		return false;
 	}
 
-	private int _0024Nt()
+	private int _0024pt()
 	{
 		int num = 0;
-		int num2 = _0024lMC();
+		int num2 = _0024JNC();
 		if (num2 > 0)
 		{
-			int num3 = _0024ot(num2);
+			int num3 = _0024Pt(num2);
 			num += num3;
 		}
 		return num;
 	}
 
-	private int _0024ot(int _1)
+	private int _0024Pt(int p1)
 	{
-		List<BattleGrid> list = _0024pt();
-		if (_0024jMC())
+		List<BattleGrid> list = _0024Qt();
+		if (_0024hNC())
 		{
 			List<BattleGrid> list2 = new List<BattleGrid>();
 			List<BattleGrid> list3 = new List<BattleGrid>();
@@ -131,22 +131,22 @@ public abstract class ActorBufSummonFacilitiesBySpecialActorBase : ActorBufSummo
 					list2.Add(item);
 				}
 			}
-			int num = _0024Ot(_1, list2);
-			if (num >= _1)
+			int num = _0024qt(p1, list2);
+			if (num >= p1)
 			{
 				return num;
 			}
-			return num + _0024Ot(_1, list3);
+			return num + _0024qt(p1, list3);
 		}
-		return _0024Ot(_1, list);
+		return _0024qt(p1, list);
 	}
 
-	private int _0024Ot(int _1, List<BattleGrid> _1)
+	private int _0024qt(int p1, List<BattleGrid> p2)
 	{
 		int num = 0;
-		for (int i = 1; i <= _1; i++)
+		for (int i = 1; i <= p1; i++)
 		{
-			if (!_0024kMC(_1))
+			if (!_0024iNC(p2))
 			{
 				break;
 			}
@@ -155,9 +155,9 @@ public abstract class ActorBufSummonFacilitiesBySpecialActorBase : ActorBufSummo
 		return num;
 	}
 
-	private List<BattleGrid> _0024pt()
+	private List<BattleGrid> _0024Qt()
 	{
-		List<BattleGrid> list = _0024nt();
+		List<BattleGrid> list = _0024Ot();
 		if (!list.Any())
 		{
 			return list;
@@ -165,13 +165,13 @@ public abstract class ActorBufSummonFacilitiesBySpecialActorBase : ActorBufSummo
 		List<BattleGrid> list2 = new List<BattleGrid>();
 		foreach (BattleGrid item in list)
 		{
-			bool flag = false;
+			bool p = false;
 			BattleActorChar battleActorChar = item._0024JH();
 			if (battleActorChar != null && battleActorChar._0024LI())
 			{
-				flag = true;
+				p = true;
 			}
-			foreach (BattleGrid item2 in SkillFormHelper._0024ay(_0024El(), item, null, _0024Pt(), flag))
+			foreach (BattleGrid item2 in SkillFormHelper._0024Cy(_0024El(), item, null, _0024rt(), p))
 			{
 				if (!list2.Contains(item2))
 				{
@@ -182,12 +182,12 @@ public abstract class ActorBufSummonFacilitiesBySpecialActorBase : ActorBufSummo
 		return list2;
 	}
 
-	protected int _0024Pt()
+	protected int _0024rt()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	protected int _0024qt()
+	protected int _0024Rt()
 	{
 		return m_confInfo.FuncParams.get_Item(5);
 	}

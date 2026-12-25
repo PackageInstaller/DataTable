@@ -18,12 +18,12 @@ public class PropGrowthUIController : UIControllerBase
 	[AutoBind("./AddValueText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_addValueText;
 
-	public void UpdatePropGrowthInfo(SoulStonePackGrowthUIController.PropGrowth _1)
+	public void UpdatePropGrowthInfo(SoulStonePackGrowthUIController.PropGrowth p1)
 	{
-		CommonPropertyInfo propInfo = _1.m_propInfo;
+		CommonPropertyInfo propInfo = p1.m_propInfo;
 		UIUtility.SetCharacterPropImg(m_iconImage, propInfo.Id);
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPropertiesInfo((int)propInfo.Id);
-		m_labelText.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-		m_addValueText.text = "+" + CharacterUtil.GetPropertyValueById((int)propInfo.Id, (int)(long)_1.m_growCoefficient);
+		m_labelText.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+		m_addValueText.text = "+" + CharacterUtil.GetPropertyValueById((int)propInfo.Id, (int)(long)p1.m_growCoefficient);
 	}
 }

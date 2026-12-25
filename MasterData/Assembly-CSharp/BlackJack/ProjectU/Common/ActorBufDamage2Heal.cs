@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufDamage2Heal : ActorBufBase
 {
-	public ActorBufDamage2Heal(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufDamage2Heal(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
@@ -24,21 +24,21 @@ public class ActorBufDamage2Heal : ActorBufBase
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	public bool _0024nM(DamageInfo _1)
+	public bool _0024nM(DamageInfo p1)
 	{
-		if (_0024zkC())
+		if (_0024WlC())
 		{
-			if (_1 == null)
+			if (p1 == null)
 			{
 				return _0024LM() == SkillDamageType.SkillDamageType_Absolute;
 			}
-			if (_0024LM() == _1.SkillDamageType)
+			if (_0024LM() == p1.SkillDamageType)
 			{
-				if (_1.m_sourceInfo == null || _1.m_sourceInfo.m_srcType != DamageSourceType.Buff)
+				if (p1.m_sourceInfo == null || p1.m_sourceInfo.m_srcType != DamageSourceType.Buff)
 				{
 					return false;
 				}
-				ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1.m_sourceInfo.m_srcParam1);
+				ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p1.m_sourceInfo.m_srcParam1);
 				if (configDataActorBufInfo == null)
 				{
 					return false;

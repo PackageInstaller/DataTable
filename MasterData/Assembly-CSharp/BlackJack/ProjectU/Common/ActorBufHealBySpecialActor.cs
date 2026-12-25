@@ -4,12 +4,12 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufHealBySpecialActor : ActorBufHeal4Targets
 {
-	public ActorBufHealBySpecialActor(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufHealBySpecialActor(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySpecialActor(this, _0024mp(), _0024Kp(), _0024lp(), _0024Lp());
 	}
@@ -29,42 +29,42 @@ public class ActorBufHealBySpecialActor : ActorBufHeal4Targets
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	public override bool _0024ykC()
+	public override bool _0024VlC()
 	{
 		return m_confInfo.FuncParams.get_Item(3) == 1;
 	}
 
-	protected override int _0024ELC()
+	protected override int _0024cMC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	protected override int _0024fLC()
+	protected override int _0024CMC()
 	{
 		return m_confInfo.FuncParams.get_Item(5);
 	}
 
-	protected override int _0024FLC()
+	protected override int _0024dMC()
 	{
 		return m_confInfo.FuncParams.get_Item(6);
 	}
 
-	protected override int _0024gLC()
+	protected override int _0024DMC()
 	{
 		return m_confInfo.FuncParams.get_Item(7);
 	}
 
-	protected override int _0024GLC()
+	protected override int _0024eMC()
 	{
 		return m_confInfo.FuncParams.get_Item(8);
 	}
 
-	protected override int _0024hLC()
+	protected override int _0024EMC()
 	{
 		return m_confInfo.FuncParams.get_Item(9);
 	}
 
-	protected override int _0024HLC()
+	protected override int _0024fMC()
 	{
 		return m_confInfo.FuncParams.get_Item(10);
 	}

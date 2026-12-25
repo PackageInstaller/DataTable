@@ -65,26 +65,26 @@ public class HuanShouSignGroupUIController : UIControllerBase
 	[AutoBind("./Shadow/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_darkValueTxt;
 
-	public static HuanShouSignGroupUIController Create(GameObject _1)
+	public static HuanShouSignGroupUIController Create(GameObject p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<HuanShouSignGroupUIController>(_1);
+		return GameObjectUtility.AddControllerToGameObject<HuanShouSignGroupUIController>(p1);
 	}
 
-	public void Refresh(long _1)
+	public void Refresh(long p1)
 	{
-		Refresh(GameStaticVar.gamePlayer._0024Pde(_1));
+		Refresh(GameStaticVar.gamePlayer._0024yee(p1));
 	}
 
-	public void Refresh(ISBSectHuanShouCrystalInstance _1)
+	public void Refresh(ISBSectHuanShouCrystalInstance p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_fireValueTxt.text = _1._0024Ome(ActorSign.ActorSign_Fire).ToString();
-			m_electricValueTxt.text = _1._0024Ome(ActorSign.ActorSign_Electricity).ToString();
-			m_iceValueTxt.text = _1._0024Ome(ActorSign.ActorSign_Ice).ToString();
-			m_lightValueTxt.text = _1._0024Ome(ActorSign.ActorSign_Light).ToString();
-			m_shadowValueTxt.text = _1._0024Ome(ActorSign.ActorSign_Shadow).ToString();
-			m_darkValueTxt.text = _1._0024Ome(ActorSign.ActorSign_Dusk).ToString();
+			m_fireValueTxt.text = p1._0024DNe(ActorSign.ActorSign_Fire).ToString();
+			m_electricValueTxt.text = p1._0024DNe(ActorSign.ActorSign_Electricity).ToString();
+			m_iceValueTxt.text = p1._0024DNe(ActorSign.ActorSign_Ice).ToString();
+			m_lightValueTxt.text = p1._0024DNe(ActorSign.ActorSign_Light).ToString();
+			m_shadowValueTxt.text = p1._0024DNe(ActorSign.ActorSign_Shadow).ToString();
+			m_darkValueTxt.text = p1._0024DNe(ActorSign.ActorSign_Dusk).ToString();
 		}
 		else
 		{
@@ -97,27 +97,27 @@ public class HuanShouSignGroupUIController : UIControllerBase
 		}
 	}
 
-	public void Refresh(ActorSign _1, int _1)
+	public void Refresh(ActorSign p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case ActorSign.ActorSign_Fire:
-			m_fireValueTxt.text = _1.ToString();
+			m_fireValueTxt.text = p2.ToString();
 			break;
 		case ActorSign.ActorSign_Electricity:
-			m_electricValueTxt.text = _1.ToString();
+			m_electricValueTxt.text = p2.ToString();
 			break;
 		case ActorSign.ActorSign_Ice:
-			m_iceValueTxt.text = _1.ToString();
+			m_iceValueTxt.text = p2.ToString();
 			break;
 		case ActorSign.ActorSign_Light:
-			m_lightValueTxt.text = _1.ToString();
+			m_lightValueTxt.text = p2.ToString();
 			break;
 		case ActorSign.ActorSign_Shadow:
-			m_shadowValueTxt.text = _1.ToString();
+			m_shadowValueTxt.text = p2.ToString();
 			break;
 		case ActorSign.ActorSign_Dusk:
-			m_darkValueTxt.text = _1.ToString();
+			m_darkValueTxt.text = p2.ToString();
 			break;
 		}
 	}

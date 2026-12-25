@@ -129,16 +129,16 @@ public sealed class ProTaiWuXiShuaiCaptureGridInfo : IMessage<ProTaiWuXiShuaiCap
 	}
 
 	[DebuggerNonUserCode]
-	public ProTaiWuXiShuaiCaptureGridInfo(ProTaiWuXiShuaiCaptureGridInfo _1)
+	public ProTaiWuXiShuaiCaptureGridInfo(ProTaiWuXiShuaiCaptureGridInfo p1)
 		: this()
 	{
-		GridIndex_ = _1.GridIndex_;
-		CatchPointId_ = _1.CatchPointId_;
-		IsKingGrid_ = _1.IsKingGrid_;
-		CricketInfo_ = ((_1.CricketInfo_ != null) ? _1.CricketInfo_.Clone() : null);
-		ColorRevealed_ = _1.ColorRevealed_;
-		BestRevealed_ = _1.BestRevealed_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GridIndex_ = p1.GridIndex_;
+		CatchPointId_ = p1.CatchPointId_;
+		IsKingGrid_ = p1.IsKingGrid_;
+		CricketInfo_ = ((p1.CricketInfo_ != null) ? p1.CricketInfo_.Clone() : null);
+		ColorRevealed_ = p1.ColorRevealed_;
+		BestRevealed_ = p1.BestRevealed_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ProTaiWuXiShuaiCaptureGridInfo : IMessage<ProTaiWuXiShuaiCap
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTaiWuXiShuaiCaptureGridInfo);
+		return Equals(p1 as ProTaiWuXiShuaiCaptureGridInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTaiWuXiShuaiCaptureGridInfo _1)
+	public bool Equals(ProTaiWuXiShuaiCaptureGridInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GridIndex != _1.GridIndex)
+		if (GridIndex != p1.GridIndex)
 		{
 			return false;
 		}
-		if (CatchPointId != _1.CatchPointId)
+		if (CatchPointId != p1.CatchPointId)
 		{
 			return false;
 		}
-		if (IsKingGrid != _1.IsKingGrid)
+		if (IsKingGrid != p1.IsKingGrid)
 		{
 			return false;
 		}
-		if (!object.Equals(CricketInfo, _1.CricketInfo))
+		if (!object.Equals(CricketInfo, p1.CricketInfo))
 		{
 			return false;
 		}
-		if (ColorRevealed != _1.ColorRevealed)
+		if (ColorRevealed != p1.ColorRevealed)
 		{
 			return false;
 		}
-		if (BestRevealed != _1.BestRevealed)
+		if (BestRevealed != p1.BestRevealed)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ProTaiWuXiShuaiCaptureGridInfo : IMessage<ProTaiWuXiShuaiCap
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GridIndex != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GridIndex);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GridIndex);
 		}
 		if (CatchPointId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CatchPointId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CatchPointId);
 		}
 		if (IsKingGrid)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsKingGrid);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsKingGrid);
 		}
 		if (CricketInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(CricketInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(CricketInfo);
 		}
 		if (ColorRevealed)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(ColorRevealed);
+			p1.WriteRawTag(40);
+			p1.WriteBool(ColorRevealed);
 		}
 		if (BestRevealed)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(BestRevealed);
+			p1.WriteRawTag(48);
+			p1.WriteBool(BestRevealed);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,75 +307,75 @@ public sealed class ProTaiWuXiShuaiCaptureGridInfo : IMessage<ProTaiWuXiShuaiCap
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTaiWuXiShuaiCaptureGridInfo _1)
+	public void MergeFrom(ProTaiWuXiShuaiCaptureGridInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.GridIndex != 0)
+		if (p1.GridIndex != 0)
 		{
-			GridIndex = _1.GridIndex;
+			GridIndex = p1.GridIndex;
 		}
-		if (_1.CatchPointId != 0)
+		if (p1.CatchPointId != 0)
 		{
-			CatchPointId = _1.CatchPointId;
+			CatchPointId = p1.CatchPointId;
 		}
-		if (_1.IsKingGrid)
+		if (p1.IsKingGrid)
 		{
-			IsKingGrid = _1.IsKingGrid;
+			IsKingGrid = p1.IsKingGrid;
 		}
-		if (_1.CricketInfo_ != null)
+		if (p1.CricketInfo_ != null)
 		{
 			if (CricketInfo_ == null)
 			{
 				CricketInfo_ = new ProTaiWuXiShuaiCricketInfo();
 			}
-			CricketInfo.MergeFrom(_1.CricketInfo);
+			CricketInfo.MergeFrom(p1.CricketInfo);
 		}
-		if (_1.ColorRevealed)
+		if (p1.ColorRevealed)
 		{
-			ColorRevealed = _1.ColorRevealed;
+			ColorRevealed = p1.ColorRevealed;
 		}
-		if (_1.BestRevealed)
+		if (p1.BestRevealed)
 		{
-			BestRevealed = _1.BestRevealed;
+			BestRevealed = p1.BestRevealed;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GridIndex = _1.ReadInt32();
+				GridIndex = p1.ReadInt32();
 				break;
 			case 16u:
-				CatchPointId = _1.ReadInt32();
+				CatchPointId = p1.ReadInt32();
 				break;
 			case 24u:
-				IsKingGrid = _1.ReadBool();
+				IsKingGrid = p1.ReadBool();
 				break;
 			case 34u:
 				if (CricketInfo_ == null)
 				{
 					CricketInfo_ = new ProTaiWuXiShuaiCricketInfo();
 				}
-				_1.ReadMessage(CricketInfo_);
+				p1.ReadMessage(CricketInfo_);
 				break;
 			case 40u:
-				ColorRevealed = _1.ReadBool();
+				ColorRevealed = p1.ReadBool();
 				break;
 			case 48u:
-				BestRevealed = _1.ReadBool();
+				BestRevealed = p1.ReadBool();
 				break;
 			}
 		}

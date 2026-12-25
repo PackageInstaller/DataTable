@@ -61,12 +61,12 @@ public sealed class TeamMemberReadyStatusNtf : IMessage<TeamMemberReadyStatusNtf
 	}
 
 	[DebuggerNonUserCode]
-	public TeamMemberReadyStatusNtf(TeamMemberReadyStatusNtf _1)
+	public TeamMemberReadyStatusNtf(TeamMemberReadyStatusNtf p1)
 		: this()
 	{
-		TargetUserId_ = _1.TargetUserId_;
-		ReadyStatus_ = _1.ReadyStatus_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TargetUserId_ = p1.TargetUserId_;
+		ReadyStatus_ = p1.ReadyStatus_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class TeamMemberReadyStatusNtf : IMessage<TeamMemberReadyStatusNtf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TeamMemberReadyStatusNtf);
+		return Equals(p1 as TeamMemberReadyStatusNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TeamMemberReadyStatusNtf _1)
+	public bool Equals(TeamMemberReadyStatusNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TargetUserId != _1.TargetUserId)
+		if (TargetUserId != p1.TargetUserId)
 		{
 			return false;
 		}
-		if (ReadyStatus != _1.ReadyStatus)
+		if (ReadyStatus != p1.ReadyStatus)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class TeamMemberReadyStatusNtf : IMessage<TeamMemberReadyStatusNtf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TargetUserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(TargetUserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(TargetUserId);
 		}
 		if (ReadyStatus)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(ReadyStatus);
+			p1.WriteRawTag(16);
+			p1.WriteBool(ReadyStatus);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class TeamMemberReadyStatusNtf : IMessage<TeamMemberReadyStatusNtf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TeamMemberReadyStatusNtf _1)
+	public void MergeFrom(TeamMemberReadyStatusNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TargetUserId.Length != 0)
+			if (p1.TargetUserId.Length != 0)
 			{
-				TargetUserId = _1.TargetUserId;
+				TargetUserId = p1.TargetUserId;
 			}
-			if (_1.ReadyStatus)
+			if (p1.ReadyStatus)
 			{
-				ReadyStatus = _1.ReadyStatus;
+				ReadyStatus = p1.ReadyStatus;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				TargetUserId = _1.ReadString();
+				TargetUserId = p1.ReadString();
 				break;
 			case 16u:
-				ReadyStatus = _1.ReadBool();
+				ReadyStatus = p1.ReadBool();
 				break;
 			}
 		}

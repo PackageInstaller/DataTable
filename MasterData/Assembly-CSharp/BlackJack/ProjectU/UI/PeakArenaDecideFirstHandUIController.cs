@@ -44,15 +44,15 @@ public class PeakArenaDecideFirstHandUIController : UIControllerBase
 		Debug.Log("在这里处理选择先后手超时");
 		if (IsMeAction())
 		{
-			OnDecideFirstHand(_1: true);
+			OnDecideFirstHand(p1: true);
 		}
 	}
 
-	public UIPlayingEffectInfo GetUIPlayInfo(bool _1)
+	public UIPlayingEffectInfo GetUIPlayInfo(bool p1)
 	{
-		if (_1 && IsShow())
+		if (p1 && IsShow())
 		{
-			return new UIPlayingEffectInfo(m_rootStateCtrl, "Show", false, true);
+			return new UIPlayingEffectInfo(m_rootStateCtrl, "Show", p3: false, p4: true);
 		}
 		return null;
 	}
@@ -67,7 +67,7 @@ public class PeakArenaDecideFirstHandUIController : UIControllerBase
 			RefreshBtn();
 			RefreshTip();
 			RefreshMap();
-			m_rootStateCtrl.SetToUIStateExtra("Show", false, false);
+			m_rootStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
 		}
 		Debug.Log($"[PeakArenaDecideFirstHandUIController]RefreshView,isShow={flag}");
 	}
@@ -76,39 +76,39 @@ public class PeakArenaDecideFirstHandUIController : UIControllerBase
 	{
 		if (IsMeAction())
 		{
-			m_firstBtnStateCtrl.SetToUIStateExtra(m_chooseFirstHand ? "Selected" : "Unselected", false, false);
-			m_secondBtnStateCtrl.SetToUIStateExtra(m_chooseFirstHand ? "Unselected" : "Selected", false, false);
+			m_firstBtnStateCtrl.SetToUIStateExtra(m_chooseFirstHand ? "Selected" : "Unselected", p2: false, p3: false);
+			m_secondBtnStateCtrl.SetToUIStateExtra(m_chooseFirstHand ? "Unselected" : "Selected", p2: false, p3: false);
 		}
 		else
 		{
-			m_firstBtnStateCtrl.SetToUIStateExtra("Close", true, false);
-			m_secondBtnStateCtrl.SetToUIStateExtra("Close", true, false);
+			m_firstBtnStateCtrl.SetToUIStateExtra("Close", p2: true, p3: false);
+			m_secondBtnStateCtrl.SetToUIStateExtra("Close", p2: true, p3: false);
 		}
 	}
 
 	private void RefreshTip()
 	{
-		m_tipRoot.SetActiveSafely(_1: false);
+		m_tipRoot.SetActiveSafely(p2: false);
 	}
 
 	private void RefreshMap()
 	{
-		m_mapRoot.SetActiveSafely(_1: false);
+		m_mapRoot.SetActiveSafely(p2: false);
 	}
 
-	private void OnFirstBtnClick(UIControllerBase _1)
+	private void OnFirstBtnClick(UIControllerBase p1)
 	{
 		m_chooseFirstHand = true;
 		RefreshBtn();
 	}
 
-	private void OnSecondBtnClick(UIControllerBase _1)
+	private void OnSecondBtnClick(UIControllerBase p1)
 	{
 		m_chooseFirstHand = false;
 		RefreshBtn();
 	}
 
-	public void OnOkBtnClick(UIControllerBase _1)
+	public void OnOkBtnClick(UIControllerBase p1)
 	{
 		Debug.Log($"[PeakArenaDecideFirstHandUIController]OnOkBtnClick,IsMeAction={IsMeAction()}");
 		if (IsMeAction())
@@ -145,14 +145,14 @@ public class PeakArenaDecideFirstHandUIController : UIControllerBase
 		return true;
 	}
 
-	private void OnDecideFirstHand(bool _1)
+	private void OnDecideFirstHand(bool p1)
 	{
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		if (currentProcess.myRole == PeakArenaRoleType.Audience || currentProcess.isActionDone)
 		{
 			return;
 		}
-		Debug.Log($"[PeakArenaDecideFirstHandUIController]OnDecideFirstHand,isChooseFirstHand={_1}");
+		Debug.Log($"[PeakArenaDecideFirstHandUIController]OnDecideFirstHand,isChooseFirstHand={p1}");
 		if (currentProcess.currentStage != PeakArenaStage.DecideFirstHand)
 		{
 			return;
@@ -161,14 +161,14 @@ public class PeakArenaDecideFirstHandUIController : UIControllerBase
 		{
 			if (EventOnDecideFirstHand != null)
 			{
-				EventOnDecideFirstHand(PeakArenaPlayerType.Blue, _1);
+				EventOnDecideFirstHand(PeakArenaPlayerType.Blue, p1);
 			}
 		}
 		else if (currentProcess.myRole == PeakArenaRoleType.Red && currentProcess.whoDecideFirstHand == PeakArenaPlayerType.Red)
 		{
 			if (EventOnDecideFirstHand != null)
 			{
-				EventOnDecideFirstHand(PeakArenaPlayerType.Red, _1);
+				EventOnDecideFirstHand(PeakArenaPlayerType.Red, p1);
 			}
 		}
 		else

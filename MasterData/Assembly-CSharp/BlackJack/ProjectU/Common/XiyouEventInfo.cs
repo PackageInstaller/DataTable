@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class XiyouEventInfo
 {
 	[CompilerGenerated]
-	private int _0024nWA;
+	private int _0024IxA;
 
 	[CompilerGenerated]
-	private XiyouEventType _0024NWA;
+	private XiyouEventType _0024jxA;
 
 	public int EventId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024nWA;
+			return _0024IxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nWA = value;
+			_0024IxA = value;
 		}
 	}
 
@@ -30,18 +30,18 @@ public class XiyouEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NWA;
+			return _0024jxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NWA = value;
+			_0024jxA = value;
 		}
 	}
 
-	public XiyouEventInfo(int _1, XiyouEventType _1)
+	public XiyouEventInfo(int p1, XiyouEventType p2)
 	{
-		EventId = _1;
-		EventType = _1;
+		EventId = p1;
+		EventType = p2;
 	}
 }

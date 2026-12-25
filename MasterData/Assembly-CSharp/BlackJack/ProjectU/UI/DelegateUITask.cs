@@ -62,10 +62,10 @@ public class DelegateUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static DelegateUITask StartTask(UIIntent _1, Action _1)
+	public static DelegateUITask StartTask(UIIntent p1, Action p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(DelegateUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is DelegateUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(DelegateUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is DelegateUITask result))
 		{
 			Debug.LogError("start DelegateUITask error! ");
 			return null;
@@ -73,8 +73,8 @@ public class DelegateUITask : UITask
 		return result;
 	}
 
-	public DelegateUITask(string _1)
-		: base(_1)
+	public DelegateUITask(string p1)
+		: base(p1)
 	{
 		foreach (DistrictType value2 in Enum.GetValues(typeof(DistrictType)))
 		{
@@ -111,7 +111,7 @@ public class DelegateUITask : UITask
 			m_mainCtrl.actionOnHandleReceiveBtnClick = OnHandleReceiveBtnClick;
 			m_mainCtrl.actionOnExplainBtnClicked = OnExplainBtnClicked;
 			m_mainCtrl.actionOnReputationBtnClicked = OnReputationBtnClicked;
-			m_mainCtrl.SetButtonClickListener("m_mainButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_mainButton", (UIControllerBase p1) =>
 			{
 				QuickEnterUITask.SetBelongUITask(this);
 			});
@@ -138,63 +138,63 @@ public class DelegateUITask : UITask
 		_ = m_rewardCtrl != null;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
 		ProjectUPlayerContext obj = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		obj.GamePlayer._0024sod(OnDelegateMissionSlotUpdate);
-		obj.GamePlayer._0024rod(OnAddNewUnlockDelegateMission);
-		obj.GamePlayer._0024nod(OnEventDistrictOpenChange);
-		obj.GamePlayer._0024ood(OnEventDistrictOpenChange);
+		obj.GamePlayer._0024upd(OnDelegateMissionSlotUpdate);
+		obj.GamePlayer._0024tpd(OnAddNewUnlockDelegateMission);
+		obj.GamePlayer._0024ppd(OnEventDistrictOpenChange);
+		obj.GamePlayer._0024qpd(OnEventDistrictOpenChange);
 		obj.EventOnProcessingDelegateMissionCompleted += OnProcessingDelegateMissionCompleted;
 		obj.EventOnProcessingDelegateMissionEndTimeUpdate += OnProcessingDelegateMissionEndTimeUpdate;
 		obj.EventOnCooperateDelegateMissionAssistedNtf += OnCooperateDelegateMissionAssisted;
 		obj.EventOnSharedDelegateMissionAssistedNtf += OnSharedDelegateMissionAssisted;
 		obj.EventOnDailyRefreshNtf += OnDailyRefreshNtf;
 		obj.EventOnUpPendingDelegateMissionIndexAck += OnUpPendingDelegateMissionIndex;
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.LocalRedPointUpdate, OnLocalRedPointUpdate);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Delegate_CancelComplete, OnCancelComplete);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.LocalRedPointUpdate, OnLocalRedPointUpdate);
+		Singleton<EventManager>.Instance._0024wob(EventID.Delegate_CancelComplete, OnCancelComplete);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
 		base.UnregisterPlayerContextEvents();
 		ProjectUPlayerContext obj = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		obj.GamePlayer._0024Sod(OnDelegateMissionSlotUpdate);
-		obj.GamePlayer._0024Rod(OnAddNewUnlockDelegateMission);
-		obj.GamePlayer._0024Nod(OnEventDistrictOpenChange);
-		obj.GamePlayer._0024Ood(OnEventDistrictOpenChange);
+		obj.GamePlayer._0024Upd(OnDelegateMissionSlotUpdate);
+		obj.GamePlayer._0024Tpd(OnAddNewUnlockDelegateMission);
+		obj.GamePlayer._0024Ppd(OnEventDistrictOpenChange);
+		obj.GamePlayer._0024Qpd(OnEventDistrictOpenChange);
 		obj.EventOnProcessingDelegateMissionCompleted -= OnProcessingDelegateMissionCompleted;
 		obj.EventOnProcessingDelegateMissionEndTimeUpdate -= OnProcessingDelegateMissionEndTimeUpdate;
 		obj.EventOnCooperateDelegateMissionAssistedNtf -= OnCooperateDelegateMissionAssisted;
 		obj.EventOnSharedDelegateMissionAssistedNtf -= OnSharedDelegateMissionAssisted;
 		obj.EventOnUpPendingDelegateMissionIndexAck -= OnUpPendingDelegateMissionIndex;
 		obj.EventOnDailyRefreshNtf -= OnDailyRefreshNtf;
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.LocalRedPointUpdate, OnLocalRedPointUpdate);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Delegate_CancelComplete, OnCancelComplete);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.LocalRedPointUpdate, OnLocalRedPointUpdate);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Delegate_CancelComplete, OnCancelComplete);
 	}
 
-	private void OnLocalRedPointUpdate(int _1)
+	private void OnLocalRedPointUpdate(int p1)
 	{
-		if (_1 == 91)
+		if (p1 == 91)
 		{
 			m_mainCtrl.RefreshRedPointState();
 		}
@@ -205,32 +205,32 @@ public class DelegateUITask : UITask
 		StartUpdatePipeLine();
 	}
 
-	private void OnAddNewUnlockDelegateMission(int _1)
+	private void OnAddNewUnlockDelegateMission(int p1)
 	{
 		StartUpdatePipeLine();
 	}
 
-	private void OnProcessingDelegateMissionCompleted(int _1)
+	private void OnProcessingDelegateMissionCompleted(int p1)
 	{
 		StartUpdatePipeLine();
 	}
 
-	private void OnProcessingDelegateMissionEndTimeUpdate(int _1)
+	private void OnProcessingDelegateMissionEndTimeUpdate(int p1)
 	{
 		StartUpdatePipeLine();
 	}
 
-	private void OnCooperateDelegateMissionAssisted(int _1)
+	private void OnCooperateDelegateMissionAssisted(int p1)
 	{
 		StartUpdatePipeLine();
 	}
 
-	private void OnSharedDelegateMissionAssisted(int _1)
+	private void OnSharedDelegateMissionAssisted(int p1)
 	{
 		StartUpdatePipeLine();
 	}
 
-	private void OnUpPendingDelegateMissionIndex(int _1)
+	private void OnUpPendingDelegateMissionIndex(int p1)
 	{
 		StartUpdatePipeLine();
 	}
@@ -240,7 +240,7 @@ public class DelegateUITask : UITask
 		StartUpdatePipeLine();
 	}
 
-	private void OnEventDistrictOpenChange(DistrictType _1)
+	private void OnEventDistrictOpenChange(DistrictType p1)
 	{
 		StartUpdatePipeLine();
 	}
@@ -253,28 +253,28 @@ public class DelegateUITask : UITask
 		ReturnPrevUITask();
 	}
 
-	private void OnHandleMapItemClick(DelegateDistrictInfo _1)
+	private void OnHandleMapItemClick(DelegateDistrictInfo p1)
 	{
-		if (_1 != null && !_1.isLocked)
+		if (p1 != null && !p1.isLocked)
 		{
 			Pause();
-			DelegateDispatchUITask.StartTask(m_currIntent, _1);
+			DelegateDispatchUITask.StartTask(m_currIntent, p1);
 		}
 	}
 
-	private void OnHandleBackBtnClick(ILBProcessingDelegateMissionBase _1)
+	private void OnHandleBackBtnClick(ILBProcessingDelegateMissionBase p1)
 	{
 		DelegateDispatchDetailUITask.StartTask();
 	}
 
-	private void OnHandleReceiveBtnClick(ILBProcessingDelegateMissionBase _1)
+	private void OnHandleReceiveBtnClick(ILBProcessingDelegateMissionBase p1)
 	{
-		HandleReceive(_1, null, _1: true);
+		HandleReceive(p1, null, p3: true);
 	}
 
 	private void OnStashBtnClicked()
 	{
-		HandleReceiveQueue(_1: true);
+		HandleReceiveQueue(p1: true);
 	}
 
 	private void OnReputationBtnClicked()
@@ -292,7 +292,7 @@ public class DelegateUITask : UITask
 		StartUpdatePipeLine();
 	}
 
-	private void OnQuickButtonClick(UIControllerBase _1)
+	private void OnQuickButtonClick(UIControllerBase p1)
 	{
 		DelegateSoulScrollQuickUseUITask.StartUITask(m_currIntent);
 	}
@@ -301,8 +301,8 @@ public class DelegateUITask : UITask
 	{
 		UpdateDelegateMissionList();
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		m_mainCtrl.UpdateSlots(projectUPlayerContext.GamePlayer._0024UPD(), m_dispatchingMissionList, m_currPipeLineCtx.m_isInitPipeLine);
-		m_mainCtrl.UpdateDistricts(m_districtInfoMap, m_dispatchingMissionList.Select((ILBProcessingDelegateMissionBase iLBProcessingDelegateMissionBase) => ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(iLBProcessingDelegateMissionBase._0024uqD())));
+		m_mainCtrl.UpdateSlots(projectUPlayerContext.GamePlayer._0024WQD(), m_dispatchingMissionList, m_currPipeLineCtx.m_isInitPipeLine);
+		m_mainCtrl.UpdateDistricts(m_districtInfoMap, m_dispatchingMissionList.Select((ILBProcessingDelegateMissionBase p1) => ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1._0024wrD())));
 		m_mainCtrl.UpdateProgress();
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
@@ -315,11 +315,11 @@ public class DelegateUITask : UITask
 	{
 		List<int> list = new List<int>();
 		m_dispatchingMissionList.Clear();
-		foreach (ILBProcessingDelegateMissionBase item in (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024wPD())
+		foreach (ILBProcessingDelegateMissionBase item in (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024yQD())
 		{
-			if (!list.Contains(item._0024uqD()))
+			if (!list.Contains(item._0024wrD()))
 			{
-				list.Add(item._0024uqD());
+				list.Add(item._0024wrD());
 				m_dispatchingMissionList.Add(item);
 			}
 			else
@@ -333,12 +333,12 @@ public class DelegateUITask : UITask
 		}
 	}
 
-	private void HandleReceiveQueue(bool _1)
+	private void HandleReceiveQueue(bool p1)
 	{
 		ILBProcessingDelegateMissionBase iLBProcessingDelegateMissionBase = null;
-		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024wPD())
+		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024yQD())
 		{
-			if (ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(item._0024uqD()).Type != DelegateType.DelegateType_Assist && item._0024XqD())
+			if (ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(item._0024wrD()).Type != DelegateType.DelegateType_Assist && item._0024ZrD())
 			{
 				iLBProcessingDelegateMissionBase = item;
 				break;
@@ -348,67 +348,67 @@ public class DelegateUITask : UITask
 		{
 			HandleReceive(iLBProcessingDelegateMissionBase, () =>
 			{
-				HandleReceiveQueue(_1: false);
-			}, _1);
+				HandleReceiveQueue(p1: false);
+			}, p1);
 		}
 	}
 
-	private void HandleReceive(ILBProcessingDelegateMissionBase _1, Action _1, bool _1)
+	private void HandleReceive(ILBProcessingDelegateMissionBase p1, Action p2, bool p3)
 	{
 		ProjectUPlayerContext playerCtx = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
 		List<BattleResultDataCollection.ActorResultInfo> actorList = new List<BattleResultDataCollection.ActorResultInfo>();
-		foreach (int item2 in _1._0024vqD())
+		foreach (int item2 in p1._0024xrD())
 		{
-			IStaticActor staticActor = playerCtx.GamePlayer._0024qmD(item2);
+			IStaticActor staticActor = playerCtx.GamePlayer._0024snD(item2);
 			if (staticActor != null)
 			{
 				BattleResultDataCollection.ActorResultInfo item = new BattleResultDataCollection.ActorResultInfo
 				{
-					id = staticActor._0024MIC(),
-					preExp = staticActor._0024Dld(),
-					preLevel = staticActor._0024bFC()
+					id = staticActor._0024IJC(),
+					preExp = staticActor._0024Fmd(),
+					preLevel = staticActor._0024WgC()
 				};
 				actorList.Add(item);
 			}
 		}
-		long preGold = playerCtx.GamePlayer._0024ajD(CurrencyType.CurrencyType_Gold);
+		long preGold = playerCtx.GamePlayer._0024ckD(CurrencyType.CurrencyType_Gold);
 		DelegateDistrictInfo districtInfo = null;
-		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1._0024uqD());
+		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1._0024wrD());
 		m_districtInfoMap.TryGetValue((int)configDataDelegateMissionInfo.District, out districtInfo);
-		PrestigeLevel prePrestigeLevel = playerCtx.GamePlayer._0024IxD((DistrictType)districtInfo.configInfo.ID);
-		int prePrestigeValue = playerCtx.GamePlayer._0024ixD(configDataDelegateMissionInfo.District);
-		int missionConfigId = _1._0024uqD();
+		PrestigeLevel prePrestigeLevel = playerCtx.GamePlayer._0024KyD((DistrictType)districtInfo.configInfo.ID);
+		int prePrestigeValue = playerCtx.GamePlayer._0024kyD(configDataDelegateMissionInfo.District);
+		int missionConfigId = p1._0024wrD();
 		DelegateCompleteMissionNetTask task = new DelegateCompleteMissionNetTask(missionConfigId);
 		task.Start(() =>
 		{
-			long num = playerCtx.GamePlayer._0024ajD(CurrencyType.CurrencyType_Gold) - preGold;
-			PrestigeLevel curPrestigeLevel = playerCtx.GamePlayer._0024IxD((DistrictType)districtInfo.configInfo.ID);
+			long p4 = playerCtx.GamePlayer._0024ckD(CurrencyType.CurrencyType_Gold) - preGold;
+			PrestigeLevel curPrestigeLevel = playerCtx.GamePlayer._0024KyD((DistrictType)districtInfo.configInfo.ID);
 			districtInfo.RefreshState();
-			int num2 = Mathf.Max(0, districtInfo.prestigeValue - prePrestigeValue);
+			int p5 = Mathf.Max(0, districtInfo.prestigeValue - prePrestigeValue);
 			if (curPrestigeLevel != prePrestigeLevel)
 			{
-				m_rewardCtrl.Show(missionConfigId, num, num2, districtInfo, task.rewardList, task.bonusRewardList, actorList, () =>
+				m_rewardCtrl.Show(missionConfigId, p4, p5, districtInfo, task.rewardList, task.bonusRewardList, actorList, () =>
 				{
 					PrestigeLevelUpUITask.StartTask(districtInfo.configInfo, prePrestigeLevel, curPrestigeLevel, () =>
 					{
 						StartUpdatePipeLine();
-						if (_1 != null)
+						if (p2 != null)
 						{
-							_1();
+							p2();
 						}
 					});
-				}, _1);
+				}, p3);
 			}
 			else
 			{
-				m_rewardCtrl.Show(missionConfigId, num, num2, districtInfo, task.rewardList, task.bonusRewardList, actorList, () =>
+				m_rewardCtrl.Show(missionConfigId, p4, p5, districtInfo, task.rewardList, task.bonusRewardList, actorList, () =>
 				{
 					StartUpdatePipeLine();
-					if (_1 != null)
+					if (p2 != null)
 					{
-						_1();
+						p2();
 					}
-				}, _1);
+				}, p3);
 			}
 			StartUpdatePipeLine();
 		});

@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class LevelEnterUITask(string _1) : UITask(typeof(LevelEnterUITask).Name)
+public sealed class LevelEnterUITask(string p1) : UITask(typeof(LevelEnterUITask).Name)
 {
 	private LevelEnterUIController m_mainCtrl;
 
@@ -39,22 +39,22 @@ public sealed class LevelEnterUITask(string _1) : UITask(typeof(LevelEnterUITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static LevelEnterUITask StartTask(EnterLevelInfo _1, Action<EnterLevelInfo> _1)
+	public static LevelEnterUITask StartTask(EnterLevelInfo p1, Action<EnterLevelInfo> p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("LevelEnterUITask");
-		uIIntentCustom.SetParam("EnterLevelInfo", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is LevelEnterUITask levelEnterUITask))
+		uIIntentCustom.SetParam("EnterLevelInfo", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is LevelEnterUITask levelEnterUITask))
 		{
 			Debug.LogError("start LevelEnterUITask error! ");
 			return null;
 		}
-		levelEnterUITask.EnterBattleCb = _1;
+		levelEnterUITask.EnterBattleCb = p2;
 		return levelEnterUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -67,9 +67,9 @@ public sealed class LevelEnterUITask(string _1) : UITask(typeof(LevelEnterUITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -133,7 +133,7 @@ public sealed class LevelEnterUITask(string _1) : UITask(typeof(LevelEnterUITask
 	{
 	}
 
-	private void OnBattleButtonClick(UIControllerBase _1)
+	private void OnBattleButtonClick(UIControllerBase p1)
 	{
 		if (EnterBattleCb != null)
 		{
@@ -143,7 +143,7 @@ public sealed class LevelEnterUITask(string _1) : UITask(typeof(LevelEnterUITask
 		Stop();
 	}
 
-	private void OnQuitButtonClick(UIControllerBase _1)
+	private void OnQuitButtonClick(UIControllerBase p1)
 	{
 		Stop();
 	}

@@ -146,7 +146,7 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -161,25 +161,25 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 		}
 	}
 
-	public string BannedDesc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string BannedDesc => ConfigDataUtils._0024Shb(DescStrKey);
 
-	public void AddLevelInfo(ConfigDataWuDaoCupLevelInfo _1)
+	public void AddLevelInfo(ConfigDataWuDaoCupLevelInfo p1)
 	{
 		if (m_levelsByKey == null)
 		{
 			m_levelsByKey = new Dictionary<long, ConfigDataWuDaoCupLevelInfo>();
 		}
-		long key = MakeLevelKey(_1.Difficulty, _1.Prosperity);
-		m_levelsByKey.set_Item(key, _1);
+		long key = MakeLevelKey(p1.Difficulty, p1.Prosperity);
+		m_levelsByKey.set_Item(key, p1);
 	}
 
-	public ConfigDataWuDaoCupLevelInfo GetLevelInfo(int _1, int _1)
+	public ConfigDataWuDaoCupLevelInfo GetLevelInfo(int p1, int p2)
 	{
 		if (m_levelsByKey == null)
 		{
 			return null;
 		}
-		m_levelsByKey.TryGetValue(MakeLevelKey(_1, _1), out var value);
+		m_levelsByKey.TryGetValue(MakeLevelKey(p1, p2), out var value);
 		return value;
 	}
 
@@ -195,9 +195,9 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 		}
 	}
 
-	private static long MakeLevelKey(int _1, int _1)
+	private static long MakeLevelKey(int p1, int p2)
 	{
-		return (long)_1 * 100000L + _1;
+		return (long)p1 * 100000L + p2;
 	}
 
 	public static void ClearConfigDataCacheForGM()
@@ -211,19 +211,19 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWuDaoCupSectInfo(ConfigDataWuDaoCupSectInfo _1)
+	public ConfigDataWuDaoCupSectInfo(ConfigDataWuDaoCupSectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BannedCareers_ = _1.BannedCareers_.Clone();
-		CareerActorMax_ = _1.CareerActorMax_;
-		IsChallenge_ = _1.IsChallenge_;
-		PreSectIds_ = _1.PreSectIds_.Clone();
-		ChampionBuffIds_ = _1.ChampionBuffIds_.Clone();
-		Icon_ = _1.Icon_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BannedCareers_ = p1.BannedCareers_.Clone();
+		CareerActorMax_ = p1.CareerActorMax_;
+		IsChallenge_ = p1.IsChallenge_;
+		PreSectIds_ = p1.PreSectIds_.Clone();
+		ChampionBuffIds_ = p1.ChampionBuffIds_.Clone();
+		Icon_ = p1.Icon_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,59 +233,59 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWuDaoCupSectInfo);
+		return Equals(p1 as ConfigDataWuDaoCupSectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWuDaoCupSectInfo _1)
+	public bool Equals(ConfigDataWuDaoCupSectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!BannedCareers_.Equals(_1.BannedCareers_))
+		if (!BannedCareers_.Equals(p1.BannedCareers_))
 		{
 			return false;
 		}
-		if (CareerActorMax != _1.CareerActorMax)
+		if (CareerActorMax != p1.CareerActorMax)
 		{
 			return false;
 		}
-		if (IsChallenge != _1.IsChallenge)
+		if (IsChallenge != p1.IsChallenge)
 		{
 			return false;
 		}
-		if (!PreSectIds_.Equals(_1.PreSectIds_))
+		if (!PreSectIds_.Equals(p1.PreSectIds_))
 		{
 			return false;
 		}
-		if (!ChampionBuffIds_.Equals(_1.ChampionBuffIds_))
+		if (!ChampionBuffIds_.Equals(p1.ChampionBuffIds_))
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -333,44 +333,44 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		BannedCareers_.WriteTo(_1, _repeated_BannedCareers_codec);
+		BannedCareers_.WriteTo(p1, _repeated_BannedCareers_codec);
 		if (CareerActorMax != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CareerActorMax);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CareerActorMax);
 		}
 		if (IsChallenge)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsChallenge);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsChallenge);
 		}
-		PreSectIds_.WriteTo(_1, _repeated_PreSectIds_codec);
-		ChampionBuffIds_.WriteTo(_1, _repeated_ChampionBuffIds_codec);
+		PreSectIds_.WriteTo(p1, _repeated_PreSectIds_codec);
+		ChampionBuffIds_.WriteTo(p1, _repeated_ChampionBuffIds_codec);
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(66);
+			p1.WriteString(Icon);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -413,20 +413,20 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWuDaoCupSectInfo _1)
+	public void MergeFrom(ConfigDataWuDaoCupSectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (BannedCareers_ == CommonFields.DefaultInts)
 		{
 			BannedCareers_ = CommonFields.TempInts;
-			BannedCareers_.Add(_1.BannedCareers_);
+			BannedCareers_.Add(p1.BannedCareers_);
 			if (BannedCareers_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -438,20 +438,20 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 		}
 		else
 		{
-			BannedCareers_.Add(_1.BannedCareers_);
+			BannedCareers_.Add(p1.BannedCareers_);
 		}
-		if (_1.CareerActorMax != 0)
+		if (p1.CareerActorMax != 0)
 		{
-			CareerActorMax = _1.CareerActorMax;
+			CareerActorMax = p1.CareerActorMax;
 		}
-		if (_1.IsChallenge)
+		if (p1.IsChallenge)
 		{
-			IsChallenge = _1.IsChallenge;
+			IsChallenge = p1.IsChallenge;
 		}
 		if (PreSectIds_ == CommonFields.DefaultInts)
 		{
 			PreSectIds_ = CommonFields.TempInts;
-			PreSectIds_.Add(_1.PreSectIds_);
+			PreSectIds_.Add(p1.PreSectIds_);
 			if (PreSectIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -463,12 +463,12 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 		}
 		else
 		{
-			PreSectIds_.Add(_1.PreSectIds_);
+			PreSectIds_.Add(p1.PreSectIds_);
 		}
 		if (ChampionBuffIds_ == CommonFields.DefaultInts)
 		{
 			ChampionBuffIds_ = CommonFields.TempInts;
-			ChampionBuffIds_.Add(_1.ChampionBuffIds_);
+			ChampionBuffIds_.Add(p1.ChampionBuffIds_);
 			if (ChampionBuffIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -480,43 +480,43 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 		}
 		else
 		{
-			ChampionBuffIds_.Add(_1.ChampionBuffIds_);
+			ChampionBuffIds_.Add(p1.ChampionBuffIds_);
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (BannedCareers_ == CommonFields.DefaultInts)
 				{
 					BannedCareers_ = CommonFields.TempInts;
-					BannedCareers_.AddEntriesFrom(_1, _repeated_BannedCareers_codec);
+					BannedCareers_.AddEntriesFrom(p1, _repeated_BannedCareers_codec);
 					if (BannedCareers_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -528,21 +528,21 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 				}
 				else
 				{
-					BannedCareers_.AddEntriesFrom(_1, _repeated_BannedCareers_codec);
+					BannedCareers_.AddEntriesFrom(p1, _repeated_BannedCareers_codec);
 				}
 				break;
 			case 32u:
-				CareerActorMax = _1.ReadInt32();
+				CareerActorMax = p1.ReadInt32();
 				break;
 			case 40u:
-				IsChallenge = _1.ReadBool();
+				IsChallenge = p1.ReadBool();
 				break;
 			case 48u:
 			case 50u:
 				if (PreSectIds_ == CommonFields.DefaultInts)
 				{
 					PreSectIds_ = CommonFields.TempInts;
-					PreSectIds_.AddEntriesFrom(_1, _repeated_PreSectIds_codec);
+					PreSectIds_.AddEntriesFrom(p1, _repeated_PreSectIds_codec);
 					if (PreSectIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -554,7 +554,7 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 				}
 				else
 				{
-					PreSectIds_.AddEntriesFrom(_1, _repeated_PreSectIds_codec);
+					PreSectIds_.AddEntriesFrom(p1, _repeated_PreSectIds_codec);
 				}
 				break;
 			case 56u:
@@ -562,7 +562,7 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 				if (ChampionBuffIds_ == CommonFields.DefaultInts)
 				{
 					ChampionBuffIds_ = CommonFields.TempInts;
-					ChampionBuffIds_.AddEntriesFrom(_1, _repeated_ChampionBuffIds_codec);
+					ChampionBuffIds_.AddEntriesFrom(p1, _repeated_ChampionBuffIds_codec);
 					if (ChampionBuffIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -574,17 +574,17 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 				}
 				else
 				{
-					ChampionBuffIds_.AddEntriesFrom(_1, _repeated_ChampionBuffIds_codec);
+					ChampionBuffIds_.AddEntriesFrom(p1, _repeated_ChampionBuffIds_codec);
 				}
 				break;
 			case 66u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

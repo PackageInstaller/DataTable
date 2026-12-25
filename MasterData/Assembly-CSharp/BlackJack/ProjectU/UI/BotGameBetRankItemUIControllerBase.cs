@@ -51,33 +51,33 @@ public class BotGameBetRankItemUIControllerBase : UIControllerBase
 
 	public virtual void Init()
 	{
-		m_scrollCtrl.Init(this, _1: false);
+		m_scrollCtrl.Init(this, p2: false);
 		m_heroButton.onClick.RemoveListener(OnPlayerStrongCharClickCb);
 		m_heroButton.onClick.AddListener(OnPlayerStrongCharClickCb);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollCtrl = m_scrollCtrl;
-		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, _1);
+		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, p1);
 	}
 
-	protected void UpdateBaseInfo(int _1, RankingListPlayerInfo _1)
+	protected void UpdateBaseInfo(int p1, RankingListPlayerInfo p2)
 	{
-		m_playerInfo = _1;
-		UIUtility.SetPlayerHead(m_playerInfo.UserSummary, m_charImage, m_rarityImage, m_frameImage, _1: false);
+		m_playerInfo = p2;
+		UIUtility.SetPlayerHead(m_playerInfo.UserSummary, m_charImage, m_rarityImage, m_frameImage, p5: false);
 		m_levelText.text = m_playerInfo.UserSummary.Level.ToString();
 		m_nameText.text = m_playerInfo.UserSummary.Name;
 		UIUtility.SetPlayerNameplate(m_nameTagDummy, m_playerInfo.UserSummary.EquipTitleId);
-		m_stateCtrl.SetToUIStateExtra((_1 % 2 == 0) ? "White" : "Empty");
-		m_numStateCtrl.SetToUIStateExtra(_1 switch
+		m_stateCtrl.SetToUIStateExtra((p1 % 2 == 0) ? "White" : "Empty");
+		m_numStateCtrl.SetToUIStateExtra(p1 switch
 		{
 			2 => "three", 
 			1 => "two", 
 			0 => "one", 
 			_ => "Num", 
 		});
-		m_numText.SetTextSafely(_1 + 1);
+		m_numText.SetTextSafely(p1 + 1);
 	}
 
 	protected void OnPlayerStrongCharClickCb()

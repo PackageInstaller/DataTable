@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class ActivityOperationInCampInfo
 {
 	[CompilerGenerated]
-	private int _0024Gy;
+	private int _0024xy;
 
 	[CompilerGenerated]
-	private sbyte _0024hy;
+	private sbyte _0024Xy;
 
 	[CompilerGenerated]
-	private int _0024Hy;
+	private int _0024yy;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Gy;
+			return _0024xy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Gy = value;
+			_0024xy = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class ActivityOperationInCampInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hy;
+			return _0024Xy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hy = value;
+			_0024Xy = value;
 		}
 	}
 
@@ -46,17 +46,17 @@ public class ActivityOperationInCampInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Hy;
+			return _0024yy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Hy = value;
+			_0024yy = value;
 		}
 	}
 
-	public ActivityOperationInCampInfo(int _1)
+	public ActivityOperationInCampInfo(int p1)
 	{
-		Id = _1;
+		Id = p1;
 	}
 }

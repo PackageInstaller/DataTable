@@ -23,11 +23,11 @@ public class TianDiJourneyItemGDTribulationChallenge : TianDiJourneyUIDetailItem
 	[AutoBind("./Tag/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_seasonIndexText;
 
-	public override void UpdateView(TianDiJourneyMilestoneItem _1)
+	public override void UpdateView(TianDiJourneyMilestoneItem p1)
 	{
-		UpdateTimeText(_1, m_timeTxt);
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1.KeyId);
-		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(_1.Value);
+		UpdateTimeText(p1, m_timeTxt);
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1.KeyId);
+		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(p1.Value);
 		m_bgImage.sprite = AssetUtility.GetSprite(configDataGDTribulationEntryInfo.TianDiJourneyIcon1);
 		m_desText.text = ((configDataGDTribulationLevelInfo != null) ? configDataGDTribulationLevelInfo.TDJourneyName : string.Empty);
 		m_seasonIndexText.text = ((configDataGDTribulationEntryInfo != null) ? configDataGDTribulationEntryInfo.ID.ToString() : string.Empty);

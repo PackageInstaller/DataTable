@@ -61,12 +61,12 @@ public sealed class CharacterExclusiveMaterialExchangeReq : IMessage<CharacterEx
 	}
 
 	[DebuggerNonUserCode]
-	public CharacterExclusiveMaterialExchangeReq(CharacterExclusiveMaterialExchangeReq _1)
+	public CharacterExclusiveMaterialExchangeReq(CharacterExclusiveMaterialExchangeReq p1)
 		: this()
 	{
-		CharacterId_ = _1.CharacterId_;
-		ExclusiveMaterialId_ = _1.ExclusiveMaterialId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharacterId_ = p1.CharacterId_;
+		ExclusiveMaterialId_ = p1.ExclusiveMaterialId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class CharacterExclusiveMaterialExchangeReq : IMessage<CharacterEx
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CharacterExclusiveMaterialExchangeReq);
+		return Equals(p1 as CharacterExclusiveMaterialExchangeReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CharacterExclusiveMaterialExchangeReq _1)
+	public bool Equals(CharacterExclusiveMaterialExchangeReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (ExclusiveMaterialId != _1.ExclusiveMaterialId)
+		if (ExclusiveMaterialId != p1.ExclusiveMaterialId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class CharacterExclusiveMaterialExchangeReq : IMessage<CharacterEx
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharacterId);
 		}
 		if (ExclusiveMaterialId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ExclusiveMaterialId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ExclusiveMaterialId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class CharacterExclusiveMaterialExchangeReq : IMessage<CharacterEx
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CharacterExclusiveMaterialExchangeReq _1)
+	public void MergeFrom(CharacterExclusiveMaterialExchangeReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharacterId != 0)
+			if (p1.CharacterId != 0)
 			{
-				CharacterId = _1.CharacterId;
+				CharacterId = p1.CharacterId;
 			}
-			if (_1.ExclusiveMaterialId != 0)
+			if (p1.ExclusiveMaterialId != 0)
 			{
-				ExclusiveMaterialId = _1.ExclusiveMaterialId;
+				ExclusiveMaterialId = p1.ExclusiveMaterialId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 16u:
-				ExclusiveMaterialId = _1.ReadInt32();
+				ExclusiveMaterialId = p1.ReadInt32();
 				break;
 			}
 		}

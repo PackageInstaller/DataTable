@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITask).Name)
+public sealed class SoulArrangeUITask(string p1) : UITask(typeof(SoulArrangeUITask).Name)
 {
 	public enum PipeLineStateMaskType
 	{
@@ -56,13 +56,13 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SoulArrangeUITask StartTask(UIIntent _1, bool _1 = false, bool _1 = true, Action<bool> _1 = null)
+	public static SoulArrangeUITask StartTask(UIIntent p1, bool p2 = false, bool p3 = true, Action<bool> p4 = null)
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_ZhuhunWin_Open");
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SoulArrangeUITask).Name);
-		uIIntentReturnable.SetParam("CharLst", _1);
-		uIIntentReturnable.SetParam("OpenDissolve", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) is SoulArrangeUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SoulArrangeUITask).Name);
+		uIIntentReturnable.SetParam("CharLst", p3);
+		uIIntentReturnable.SetParam("OpenDissolve", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p4) is SoulArrangeUITask result))
 		{
 			Debug.LogError("start SoulArrangeUITask error! ");
 			return null;
@@ -70,12 +70,12 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
+		ExtractParam(p1);
 		RegisterEvent();
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -90,26 +90,26 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
+		ExtractParam(p1);
 		RegisterEvent();
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void ExtractParam(UIIntent _1)
+	private void ExtractParam(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom)
+		if (p1 is UIIntentCustom)
 		{
-			m_openDissolve = ((UIIntentCustom)_1).GetStructParam<bool>("OpenDissolve");
-			((UIIntentCustom)_1).RemoveParam("OpenDissolve");
+			m_openDissolve = ((UIIntentCustom)p1).GetStructParam<bool>("OpenDissolve");
+			((UIIntentCustom)p1).RemoveParam("OpenDissolve");
 		}
 	}
 
@@ -117,7 +117,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnPlayerInfoInitEnd += PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
 		PlayerContext.EventOnSetItemPreDiscardAck += PlayerContext_OnSetItemPreDiscardAck;
 		PlayerContext.EventOnLockItemAck += PlayerContext_OnSetItemLockAck;
 		PlayerContext.EventOnSoulLabelAck += PlayerContext_OnSoulLabelAck;
@@ -126,7 +126,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 	public void UnRegisterEvent()
 	{
 		PlayerContext.EventOnSetItemPreDiscardAck -= PlayerContext_OnSetItemPreDiscardAck;
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnLockItemAck -= PlayerContext_OnSetItemLockAck;
 		PlayerContext.EventOnSoulLabelAck -= PlayerContext_OnSoulLabelAck;
@@ -157,7 +157,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		foreach (BagItem item in m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Soul))
+		foreach (BagItem item in m_playerContext.GamePlayer._0024Tud<BagItem>(ItemType.ItemType_Soul))
 		{
 			CollectSprite(list, UIUtility.GetItemIcon(item.m_itemId, item.m_type));
 		}
@@ -229,7 +229,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 			}
 			else
 			{
-				m_mainCtrl.UpdateView(false);
+				m_mainCtrl.UpdateView(p1: false);
 			}
 		}
 	}
@@ -244,7 +244,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 		}
 	}
 
-	private void PlayerContext_OnSetItemPreDiscardAck(int _1, IEnumerable<long> _1, bool _1)
+	private void PlayerContext_OnSetItemPreDiscardAck(int p1, IEnumerable<long> p2, bool p3)
 	{
 		if (m_mainCtrl != null)
 		{
@@ -253,7 +253,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 		}
 	}
 
-	private void PlayerContext_OnSetItemLockAck(int _1, IEnumerable<long> _1)
+	private void PlayerContext_OnSetItemLockAck(int p1, IEnumerable<long> p2)
 	{
 		if (m_mainCtrl != null)
 		{
@@ -261,7 +261,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 		}
 	}
 
-	private void PlayerContext_OnSoulLabelAck(int _1, int _1, IEnumerable<long> _1)
+	private void PlayerContext_OnSoulLabelAck(int p1, int p2, IEnumerable<long> p3)
 	{
 		if (m_mainCtrl != null)
 		{
@@ -276,19 +276,19 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 		ReturnPrevUITask();
 	}
 
-	private void SoulArrangeCtrl_OnExplain(UIControllerBase _1)
+	private void SoulArrangeCtrl_OnExplain(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SoulArrage);
 	}
 
-	private void soulArrangeCtrlImportPlan(string _1)
+	private void soulArrangeCtrlImportPlan(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(9025);
 			return;
 		}
-		SoulFilterPlanGetExportInfoNetWork soulFilterPlanGetExportInfoNetWork = new SoulFilterPlanGetExportInfoNetWork(_1);
+		SoulFilterPlanGetExportInfoNetWork soulFilterPlanGetExportInfoNetWork = new SoulFilterPlanGetExportInfoNetWork(p1);
 		soulFilterPlanGetExportInfoNetWork.EventOnStop += (Task task) =>
 		{
 			SoulFilterPlanGetExportInfoNetWork soulFilterPlanGetExportInfoNetWork2 = task as SoulFilterPlanGetExportInfoNetWork;
@@ -304,25 +304,25 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 		soulFilterPlanGetExportInfoNetWork.Start();
 	}
 
-	private void SoulArrangeCtrl_OnPlanRecommand(UIControllerBase _1)
+	private void SoulArrangeCtrl_OnPlanRecommand(UIControllerBase p1)
 	{
 	}
 
-	private void SoulArrangeCtrl_OnPlanManage(UIControllerBase _1)
+	private void SoulArrangeCtrl_OnPlanManage(UIControllerBase p1)
 	{
-		int num = ((m_mainCtrl.SelectFilterPlansIdx.Count > 0) ? m_mainCtrl.SelectFilterPlansIdx.get_Item(m_mainCtrl.SelectFilterPlansIdx.Count - 1) : 0);
-		SoulFilterPlanManageUITask.StartUITask(m_currIntent, ENSoulFilterPlanManageUITaskView.plans, null, num);
+		int p2 = ((m_mainCtrl.SelectFilterPlansIdx.Count > 0) ? m_mainCtrl.SelectFilterPlansIdx.get_Item(m_mainCtrl.SelectFilterPlansIdx.Count - 1) : 0);
+		SoulFilterPlanManageUITask.StartUITask(m_currIntent, ENSoulFilterPlanManageUITaskView.plans, null, p2);
 	}
 
-	private void SoulArrangeCtrlSavePlan(SoulFilterPlanUIData _1)
+	private void SoulArrangeCtrlSavePlan(SoulFilterPlanUIData p1)
 	{
 		if (!SoulFilterPlanFilterUIUtil.IsSoulFilterPlanFull(1))
 		{
-			SoulFilterPlanManageUITask.StartUITask(m_currIntent, ENSoulFilterPlanManageUITaskView.savePlan, _1);
+			SoulFilterPlanManageUITask.StartUITask(m_currIntent, ENSoulFilterPlanManageUITaskView.savePlan, p1);
 		}
 	}
 
-	private void OnDissolve(UIControllerBase _1)
+	private void OnDissolve(UIControllerBase p1)
 	{
 		if (!UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SoulDecompose))
 		{
@@ -330,7 +330,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 		}
 	}
 
-	private void OnMerge(UIControllerBase _1)
+	private void OnMerge(UIControllerBase p1)
 	{
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SoulMerge) || !UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulRemakeFunc))
 		{
@@ -345,7 +345,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 		});
 	}
 
-	private void OnRefine(UIControllerBase _1)
+	private void OnRefine(UIControllerBase p1)
 	{
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SoulPropRefine) || !UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulPropRefine))
 		{
@@ -360,7 +360,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 		});
 	}
 
-	private void OnStore(UIControllerBase _1)
+	private void OnStore(UIControllerBase p1)
 	{
 		StoreUITask.StartUITask(StoreId.StoreId_SoulStone, () =>
 		{
@@ -369,7 +369,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 		}, CurrentIntent);
 	}
 
-	private void SoulArrangeCtrl_OnLock(bool _1)
+	private void SoulArrangeCtrl_OnLock(bool p1)
 	{
 		List<long> selIds = m_mainCtrl.GetSelIds;
 		if (selIds == null || selIds.Count == 0)
@@ -377,27 +377,27 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulArrangeTip1);
 			return;
 		}
-		if (!m_playerContext.GamePlayer._0024EHD(selIds, _1))
+		if (!m_playerContext.GamePlayer._0024GID(selIds, p1))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulArrangeTip7);
 			return;
 		}
-		MessageBox.Show(_1 ? StringTableId.StringTableId_SoulArrangeTip13 : StringTableId.StringTableId_SoulArrangeTip14, () =>
+		MessageBox.Show(p1 ? StringTableId.StringTableId_SoulArrangeTip13 : StringTableId.StringTableId_SoulArrangeTip14, () =>
 		{
-			StartLockNetTask(selIds, _1);
+			StartLockNetTask(selIds, p1);
 		}, null);
 	}
 
-	private void StartLockNetTask(List<long> _1, bool _1)
+	private void StartLockNetTask(List<long> p1, bool p2)
 	{
-		ItemLockNetTask itemLockNetTask = new ItemLockNetTask(_1, _1);
+		ItemLockNetTask itemLockNetTask = new ItemLockNetTask(p1, p2);
 		itemLockNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is ItemLockNetTask { IsNetworkError: false } itemLockNetTask2)
 			{
 				if (itemLockNetTask2.Result == 0)
 				{
-					BagUtilty.ShowLockTip(ItemType.ItemType_Soul, _1);
+					BagUtilty.ShowLockTip(ItemType.ItemType_Soul, p2);
 					m_mainCtrl.CancelAllItem();
 					StartUpdatePipeLine();
 				}
@@ -415,7 +415,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 		itemLockNetTask.Start();
 	}
 
-	private void SoulArrangeCtrl_OnDiscard(bool _1)
+	private void SoulArrangeCtrl_OnDiscard(bool p1)
 	{
 		List<long> selIds = m_mainCtrl.GetSelIds;
 		if (selIds == null || selIds.Count == 0)
@@ -423,27 +423,27 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulArrangeTip1);
 			return;
 		}
-		if (!m_playerContext.GamePlayer._0024aiD(selIds, _1))
+		if (!m_playerContext.GamePlayer._0024cjD(selIds, p1))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulArrangeTip6);
 			return;
 		}
-		MessageBox.Show(_1 ? StringTableId.StringTableId_SoulArrangeTip11 : StringTableId.StringTableId_SoulArrangeTip12, () =>
+		MessageBox.Show(p1 ? StringTableId.StringTableId_SoulArrangeTip11 : StringTableId.StringTableId_SoulArrangeTip12, () =>
 		{
-			StartDiscardNetTask(selIds, _1);
+			StartDiscardNetTask(selIds, p1);
 		}, null);
 	}
 
-	private void StartDiscardNetTask(List<long> _1, bool _1)
+	private void StartDiscardNetTask(List<long> p1, bool p2)
 	{
-		ItemDiscardNetTask itemDiscardNetTask = new ItemDiscardNetTask(_1, _1);
+		ItemDiscardNetTask itemDiscardNetTask = new ItemDiscardNetTask(p1, p2);
 		itemDiscardNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is ItemDiscardNetTask { IsNetworkError: false } itemDiscardNetTask2)
 			{
 				if (itemDiscardNetTask2.Result == 0)
 				{
-					TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip2));
+					TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024thb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024thb(StringTableId.StringTableId_BagDisCardTip2));
 					m_mainCtrl.CancelAllItem();
 					StartUpdatePipeLine();
 				}
@@ -461,7 +461,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 		itemDiscardNetTask.Start();
 	}
 
-	private void SoulArrangeCtrl_OnLabel(int _1)
+	private void SoulArrangeCtrl_OnLabel(int p1)
 	{
 		List<long> getSelIds = m_mainCtrl.GetSelIds;
 		if (getSelIds == null || getSelIds.Count == 0)
@@ -469,14 +469,14 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulArrangeTip1);
 			return;
 		}
-		ItemLabelNetTask itemLabelNetTask = new ItemLabelNetTask(getSelIds, _1);
+		ItemLabelNetTask itemLabelNetTask = new ItemLabelNetTask(getSelIds, p1);
 		itemLabelNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is ItemLabelNetTask { IsNetworkError: false } itemLabelNetTask2)
 			{
 				if (itemLabelNetTask2.Result == 0)
 				{
-					TipWindowUITask.ShowTipWindow((_1 != 0) ? StringTableId.StringTableId_SoulArrangeTip5 : StringTableId.StringTableId_SoulArrangeTip15);
+					TipWindowUITask.ShowTipWindow((p1 != 0) ? StringTableId.StringTableId_SoulArrangeTip5 : StringTableId.StringTableId_SoulArrangeTip15);
 					m_mainCtrl.CancelAllItem();
 					StartUpdatePipeLine();
 				}
@@ -502,9 +502,9 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 		}
 	}
 
-	private void OnWatchSoulGetApproach(ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
+	private void OnWatchSoulGetApproach(ConfigDataSoulSuitInfo p1, List<SoulItemInfo> p2)
 	{
-		TongHunGetApproachUITask.StartUITask(_1, CurrentIntent, _1);
+		TongHunGetApproachUITask.StartUITask(p1, CurrentIntent, p2);
 	}
 
 	private void HandleUIAudio()
@@ -514,13 +514,13 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Character_0");
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 }

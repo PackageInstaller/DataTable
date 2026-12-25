@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CharacterSinlgeDetailUITask(string _1) : UITask(typeof(CharacterSinlgeDetailUITask).Name)
+public sealed class CharacterSinlgeDetailUITask(string p1) : UITask(typeof(CharacterSinlgeDetailUITask).Name)
 {
 	private CharacterSingleDetailUIController m_mainCtrl;
 
@@ -49,15 +49,15 @@ public sealed class CharacterSinlgeDetailUITask(string _1) : UITask(typeof(Chara
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void ShowCharacterSingleDetailInfo(string _1, int _1, bool _1 = false, Action _1 = null)
+	public static void ShowCharacterSingleDetailInfo(string p1, int p2, bool p3 = false, Action p4 = null)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 == projectUPlayerContext.GamePlayer._0024ojD() && projectUPlayerContext.GamePlayer._0024qmD(_1) != null)
+		if (p1 == projectUPlayerContext.GamePlayer._0024qkD() && projectUPlayerContext.GamePlayer._0024snD(p2) != null)
 		{
-			StartUITask(projectUPlayerContext.GamePlayer._0024qmD(_1)._0024nLD(), null, _1, _1);
+			StartUITask(projectUPlayerContext.GamePlayer._0024snD(p2)._0024pMD(), null, p3, p4);
 			return;
 		}
-		GetCharSimpleInfoNetTask netTask = new GetCharSimpleInfoNetTask(_1, _1);
+		GetCharSimpleInfoNetTask netTask = new GetCharSimpleInfoNetTask(p1, p2);
 		netTask.EventOnStop += (Task task) =>
 		{
 			GetCharSimpleInfoNetTask getCharSimpleInfoNetTask = task as GetCharSimpleInfoNetTask;
@@ -69,7 +69,7 @@ public sealed class CharacterSinlgeDetailUITask(string _1) : UITask(typeof(Chara
 				}
 				else
 				{
-					StartUITask(getCharSimpleInfoNetTask.CharSimpleInfo, getCharSimpleInfoNetTask.ShowState, false);
+					StartUITask(getCharSimpleInfoNetTask.CharSimpleInfo, getCharSimpleInfoNetTask.ShowState, p3: false);
 				}
 			}
 			else
@@ -80,25 +80,25 @@ public sealed class CharacterSinlgeDetailUITask(string _1) : UITask(typeof(Chara
 		netTask.Start();
 	}
 
-	public static CharacterSinlgeDetailUITask StartUITask(CharSimpleInfo _1, Dictionary<CharacterShowSwitchType, bool> _1, bool _1, Action _1 = null)
+	public static CharacterSinlgeDetailUITask StartUITask(CharSimpleInfo p1, Dictionary<CharacterShowSwitchType, bool> p2, bool p3, Action p4 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CharacterSinlgeDetailUITask).Name);
-		uIIntentCustom.SetParam("CharSimpleInfo", _1);
-		uIIntentCustom.SetParam("IsShowRepalce", _1);
-		uIIntentCustom.SetParam("ShowState", _1);
+		uIIntentCustom.SetParam("CharSimpleInfo", p1);
+		uIIntentCustom.SetParam("IsShowRepalce", p3);
+		uIIntentCustom.SetParam("ShowState", p2);
 		if (!(UIManager.Instance.StartUITask(uIIntentCustom) is CharacterSinlgeDetailUITask characterSinlgeDetailUITask))
 		{
 			Debug.LogError("start HeroSelectUITask error! ");
 			return null;
 		}
-		characterSinlgeDetailUITask.OnReplace = _1;
+		characterSinlgeDetailUITask.OnReplace = p4;
 		return characterSinlgeDetailUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -111,10 +111,10 @@ public sealed class CharacterSinlgeDetailUITask(string _1) : UITask(typeof(Chara
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -204,17 +204,17 @@ public sealed class CharacterSinlgeDetailUITask(string _1) : UITask(typeof(Chara
 
 	private void SingleDetailUIControlle_OnBack()
 	{
-		PlayUIProcess(m_mainCtrl.CreateClosePanelState(), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateClosePanelState(), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 		});
 	}
 
-	private void SingleDetailUIController_OnUnitSkill(CharSimpleInfo _1)
+	private void SingleDetailUIController_OnUnitSkill(CharSimpleInfo p1)
 	{
 	}
 
-	private void OnReplaceBtnCb(UIControllerBase _1)
+	private void OnReplaceBtnCb(UIControllerBase p1)
 	{
 		if (m_isShowReplace)
 		{
@@ -226,9 +226,9 @@ public sealed class CharacterSinlgeDetailUITask(string _1) : UITask(typeof(Chara
 		}
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_charInfo = uIIntentCustom.GetClassParam<CharSimpleInfo>("CharSimpleInfo");
 			m_isShowReplace = uIIntentCustom.GetStructParam<bool>("IsShowRepalce");

@@ -39,32 +39,32 @@ public class TravelDispatchFoodTinyCard : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
-		if (!_1)
+		gameObject.SetActiveSafely(p1);
+		if (!p1)
 		{
 			m_slot = -1;
 			SetState(State.None);
 		}
 	}
 
-	public void SetCardClickListener(Action<UIControllerBase> _1)
+	public void SetCardClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btnCard", _1);
+		SetButtonClickListener("m_btnCard", p1);
 	}
 
-	public void SetState(State _1)
+	public void SetState(State p1)
 	{
-		m_state = _1;
-		if (_1 != State.None)
+		m_state = p1;
+		if (p1 != State.None)
 		{
-			m_stateCtrl.SetToUIStateExtra(_1.ToString());
+			m_stateCtrl.SetToUIStateExtra(p1.ToString());
 		}
 	}
 
-	public void SetFoodInfo(ConfigDataItemInfo _1)
+	public void SetFoodInfo(ConfigDataItemInfo p1)
 	{
-		m_foodIcon.sprite = ((_1 == null) ? null : AssetUtility.GetSprite(_1.ItemIcon));
+		m_foodIcon.sprite = ((p1 == null) ? null : AssetUtility.GetSprite(p1.ItemIcon));
 	}
 }

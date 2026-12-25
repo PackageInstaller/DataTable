@@ -13,11 +13,11 @@ public sealed class CharacterBatchExpNetTask : NetWorkTaskBase
 
 	public int CharId => m_charId;
 
-	public CharacterBatchExpNetTask(int _1, List<BagItem> _1)
+	public CharacterBatchExpNetTask(int p1, List<BagItem> p2)
 	{
-		m_charId = _1;
+		m_charId = p1;
 		m_items.Clear();
-		m_items.AddRange(_1);
+		m_items.AddRange(p2);
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -38,11 +38,11 @@ public sealed class CharacterBatchExpNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCharacterBatchEatExp(int _1, int _1, List<BagItem> _1)
+	private void OnCharacterBatchEatExp(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		m_charId = _1;
-		m_items = _1;
+		Result = p1;
+		m_charId = p2;
+		m_items = p3;
 		Stop();
 	}
 

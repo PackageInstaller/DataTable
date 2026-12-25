@@ -2,15 +2,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompBase
 {
-	bool _0024BDC();
+	bool _0024WeC();
 
-	void _0024jUC();
+	void _0024JVC();
 
-	bool _0024iUC();
+	bool _0024IVC();
 
-	void _0024cDC();
+	void _0024xeC();
 
-	void _0024CDC(uint _1);
+	void _0024XeC(uint p1);
 
-	void _0024FvC();
+	void _0024gwC();
 }

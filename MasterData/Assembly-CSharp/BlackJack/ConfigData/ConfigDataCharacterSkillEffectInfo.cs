@@ -145,7 +145,7 @@ public sealed class ConfigDataCharacterSkillEffectInfo : IMessage<ConfigDataChar
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnLockDesTextStrKey
@@ -160,7 +160,7 @@ public sealed class ConfigDataCharacterSkillEffectInfo : IMessage<ConfigDataChar
 		}
 	}
 
-	public string UnLockDesText => ConfigDataUtils._0024MGb(UnLockDesTextStrKey);
+	public string UnLockDesText => ConfigDataUtils._0024Shb(UnLockDesTextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterSkillEffectInfo()
@@ -168,18 +168,18 @@ public sealed class ConfigDataCharacterSkillEffectInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterSkillEffectInfo(ConfigDataCharacterSkillEffectInfo _1)
+	public ConfigDataCharacterSkillEffectInfo(ConfigDataCharacterSkillEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharId_ = _1.CharId_;
-		Suffix_ = _1.Suffix_;
-		Icon_ = _1.Icon_;
-		Drama_ = _1.Drama_;
-		CooperateCharId_ = _1.CooperateCharId_;
-		NameStrKey_ = _1.NameStrKey_;
-		UnLockDesTextStrKey_ = _1.UnLockDesTextStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharId_ = p1.CharId_;
+		Suffix_ = p1.Suffix_;
+		Icon_ = p1.Icon_;
+		Drama_ = p1.Drama_;
+		CooperateCharId_ = p1.CooperateCharId_;
+		NameStrKey_ = p1.NameStrKey_;
+		UnLockDesTextStrKey_ = p1.UnLockDesTextStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -189,55 +189,55 @@ public sealed class ConfigDataCharacterSkillEffectInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterSkillEffectInfo);
+		return Equals(p1 as ConfigDataCharacterSkillEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterSkillEffectInfo _1)
+	public bool Equals(ConfigDataCharacterSkillEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (Suffix != _1.Suffix)
+		if (Suffix != p1.Suffix)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (Drama != _1.Drama)
+		if (Drama != p1.Drama)
 		{
 			return false;
 		}
-		if (CooperateCharId != _1.CooperateCharId)
+		if (CooperateCharId != p1.CooperateCharId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (UnLockDesTextStrKey != _1.UnLockDesTextStrKey)
+		if (UnLockDesTextStrKey != p1.UnLockDesTextStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -290,51 +290,51 @@ public sealed class ConfigDataCharacterSkillEffectInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharId);
 		}
 		if (Suffix.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Suffix);
+			p1.WriteRawTag(34);
+			p1.WriteString(Suffix);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(42);
+			p1.WriteString(Icon);
 		}
 		if (Drama.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Drama);
+			p1.WriteRawTag(50);
+			p1.WriteString(Drama);
 		}
 		if (CooperateCharId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CooperateCharId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CooperateCharId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(NameStrKey);
 		}
 		if (UnLockDesTextStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(UnLockDesTextStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(UnLockDesTextStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -382,80 +382,80 @@ public sealed class ConfigDataCharacterSkillEffectInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterSkillEffectInfo _1)
+	public void MergeFrom(ConfigDataCharacterSkillEffectInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.Suffix.Length != 0)
+			if (p1.Suffix.Length != 0)
 			{
-				Suffix = _1.Suffix;
+				Suffix = p1.Suffix;
 			}
-			if (_1.Icon.Length != 0)
+			if (p1.Icon.Length != 0)
 			{
-				Icon = _1.Icon;
+				Icon = p1.Icon;
 			}
-			if (_1.Drama.Length != 0)
+			if (p1.Drama.Length != 0)
 			{
-				Drama = _1.Drama;
+				Drama = p1.Drama;
 			}
-			if (_1.CooperateCharId != 0)
+			if (p1.CooperateCharId != 0)
 			{
-				CooperateCharId = _1.CooperateCharId;
+				CooperateCharId = p1.CooperateCharId;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.UnLockDesTextStrKey.Length != 0)
+			if (p1.UnLockDesTextStrKey.Length != 0)
 			{
-				UnLockDesTextStrKey = _1.UnLockDesTextStrKey;
+				UnLockDesTextStrKey = p1.UnLockDesTextStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 34u:
-				Suffix = string.Intern(_1.ReadString());
+				Suffix = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				Drama = string.Intern(_1.ReadString());
+				Drama = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				CooperateCharId = _1.ReadInt32();
+				CooperateCharId = p1.ReadInt32();
 				break;
 			case 66u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				UnLockDesTextStrKey = string.Intern(_1.ReadString());
+				UnLockDesTextStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

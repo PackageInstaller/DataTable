@@ -42,37 +42,37 @@ public class UnrealSeaBossChallengeButtonUIController : UIControllerBase
 		EventOnBossChallengeButtonClick = null;
 	}
 
-	public void UpdateButton(int _1)
+	public void UpdateButton(int p1)
 	{
-		m_bossChallengeEntryId = _1;
+		m_bossChallengeEntryId = p1;
 		m_timeCounter = 1f;
 		m_openTime = null;
-		ConfigDataBossChallengeEntryInfo configDataBossChallengeEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeEntryInfo(_1);
+		ConfigDataBossChallengeEntryInfo configDataBossChallengeEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeEntryInfo(p1);
 		if (configDataBossChallengeEntryInfo == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
-		bool flag = XianJianChallengeUtils.GetEntryId() == _1;
+		gameObject.SetActiveSafely(p2: true);
+		bool flag = XianJianChallengeUtils.GetEntryId() == p1;
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		DateTime dateTime = DateTime.Parse(configDataBossChallengeEntryInfo.StartTimeStr);
 		m_openTime = dateTime;
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p2;
 		if (flag)
 		{
-			text = "Normal";
+			p2 = "Normal";
 		}
 		else
 		{
-			text = ((currServerTime < dateTime) ? "Lock" : "Pass");
+			p2 = ((currServerTime < dateTime) ? "Lock" : "Pass");
 		}
-		stateCtrl.SetToUIStateExtra(text);
+		stateCtrl.SetToUIStateExtra(p2);
 		SetTimeText();
 		int dayOfYear = currServerTime.DayOfYear;
-		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BossChallengeBattle, 0, out var _2);
-		m_redPointObj.SetActiveSafely(flag && _2 != dayOfYear);
+		GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_BossChallengeBattle, 0, out var p3);
+		m_redPointObj.SetActiveSafely(flag && p3 != dayOfYear);
 	}
 
 	private void SetTimeText()
@@ -89,35 +89,35 @@ public class UnrealSeaBossChallengeButtonUIController : UIControllerBase
 				if (timeSpan.Days > 0)
 				{
 					stringBuilder.Append(timeSpan.Days.ToString());
-					stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day));
+					stringBuilder.Append(ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day));
 				}
 				else if (timeSpan.Hours > 0)
 				{
 					stringBuilder.Append(timeSpan.Hours.ToString());
-					stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour2));
+					stringBuilder.Append(ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Hour2));
 				}
 				else if (timeSpan.Minutes > 0)
 				{
 					stringBuilder.Append(timeSpan.Minutes.ToString());
-					stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute));
+					stringBuilder.Append(ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Minute));
 				}
 				else
 				{
 					stringBuilder.Append("1");
-					stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute));
+					stringBuilder.Append(ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Minute));
 				}
-				stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmTimeUnlock), string.Empty);
+				stringBuilder.AppendFormat(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmTimeUnlock), string.Empty);
 				m_unlockText.text = stringBuilder.ToString();
-				m_unlockText.SetActiveSafely(_1: true);
+				m_unlockText.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_unlockText.SetActiveSafely(_1: false);
+				m_unlockText.SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
-			m_unlockText.SetActiveSafely(_1: false);
+			m_unlockText.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -144,7 +144,7 @@ public class UnrealSeaBossChallengeButtonUIController : UIControllerBase
 		}
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (EventOnBossChallengeButtonClick != null)
 		{

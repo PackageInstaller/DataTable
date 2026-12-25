@@ -24,33 +24,33 @@ public class TravelHomeBuilding : HomeBuilding, ITravelHomeBuilding, IHomeBuildi
 	{
 	}
 
-	public TravelHomeBuilding(int _1, int _1, DateTime _1)
-		: base(_1, _1, _1)
+	public TravelHomeBuilding(int p1, int p2, DateTime p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public override void InitFromConfig(HomeBuildingType _1, params object[] _1)
+	public override void InitFromConfig(HomeBuildingType p1, params object[] p2)
 	{
-		base.InitFromConfig(_1);
-		List<int> list = null;
-		if (_1.Length == 1)
+		base.InitFromConfig(p1);
+		List<int> p3 = null;
+		if (p2.Length == 1)
 		{
-			list = _1[0] as List<int>;
+			p3 = p2[0] as List<int>;
 		}
-		InitAdditionData(list);
+		InitAdditionData(p3);
 	}
 
-	public void InitAdditionData(List<int> _1)
+	public void InitAdditionData(List<int> p1)
 	{
 		bool flag = false;
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
-			foreach (int item3 in _1)
+			foreach (int item3 in p1)
 			{
 				if (GetCharacterInfo(item3) == null)
 				{
-					HomeTravelCharacterInfo homeTravelCharacterInfo = HomeTravelCharacterInfo.CreateDefault(item3);
-					AddCharacter(homeTravelCharacterInfo);
+					HomeTravelCharacterInfo p2 = HomeTravelCharacterInfo.CreateDefault(item3);
+					AddCharacter(p2);
 					flag = true;
 				}
 			}
@@ -87,9 +87,9 @@ public class TravelHomeBuilding : HomeBuilding, ITravelHomeBuilding, IHomeBuildi
 		}
 	}
 
-	public HomeTravelInfo GetTravelInfo(int _1)
+	public HomeTravelInfo GetTravelInfo(int p1)
 	{
-		return m_delegates.Find((HomeTravelInfo homeTravelInfo) => homeTravelInfo.CityId == _1);
+		return m_delegates.Find((HomeTravelInfo homeTravelInfo) => homeTravelInfo.CityId == p1);
 	}
 
 	public IEnumerable<HomeTravelInfo> GetTravelInfos()
@@ -97,12 +97,12 @@ public class TravelHomeBuilding : HomeBuilding, ITravelHomeBuilding, IHomeBuildi
 		return m_delegates;
 	}
 
-	public bool IsCharacterInTravel(int _1)
+	public bool IsCharacterInTravel(int p1)
 	{
-		GetCharacterInfo(_1);
+		GetCharacterInfo(p1);
 		foreach (HomeTravelInfo @delegate in m_delegates)
 		{
-			if (@delegate.CharacterIds.Contains(_1))
+			if (@delegate.CharacterIds.Contains(p1))
 			{
 				return true;
 			}
@@ -110,22 +110,22 @@ public class TravelHomeBuilding : HomeBuilding, ITravelHomeBuilding, IHomeBuildi
 		return false;
 	}
 
-	public void AddTravelInfo(HomeTravelInfo _1)
+	public void AddTravelInfo(HomeTravelInfo p1)
 	{
-		m_delegates.Add(_1);
+		m_delegates.Add(p1);
 		m_travelCount++;
 		SetDirty();
 	}
 
-	public void RemoveTravelInfo(HomeTravelInfo _1)
+	public void RemoveTravelInfo(HomeTravelInfo p1)
 	{
-		m_delegates.Remove(_1);
+		m_delegates.Remove(p1);
 		SetDirty();
 	}
 
-	public bool IsCharacterLevelMax(int _1)
+	public bool IsCharacterLevelMax(int p1)
 	{
-		HomeTravelCharacterInfo characterInfo = GetCharacterInfo(_1);
+		HomeTravelCharacterInfo characterInfo = GetCharacterInfo(p1);
 		if (characterInfo.Level >= GetCharacterLevelLimit())
 		{
 			return true;
@@ -133,39 +133,39 @@ public class TravelHomeBuilding : HomeBuilding, ITravelHomeBuilding, IHomeBuildi
 		return (ConfigDataLoader.Instance.GetConfigDataHomeTravelCharacterLevelInfo(characterInfo.Level)?.NextLevelNeedExp ?? 0) == 0;
 	}
 
-	public void AddCityExp(int _1, int _1)
+	public void AddCityExp(int p1, int p2)
 	{
-		HomeTravelCityInfo cityInfo = GetCityInfo(_1);
-		_1 += cityInfo.Exp;
+		HomeTravelCityInfo cityInfo = GetCityInfo(p1);
+		p2 += cityInfo.Exp;
 		cityInfo.Exp = 0;
-		while (!IsCityLevelMax(_1))
+		while (!IsCityLevelMax(p1))
 		{
-			ConfigDataHomeTravelCityLevelInfo homeTravelCityLevelConf = ConfigDataLoader.Instance.GetHomeTravelCityLevelConf(_1, cityInfo.Level);
+			ConfigDataHomeTravelCityLevelInfo homeTravelCityLevelConf = ConfigDataLoader.Instance.GetHomeTravelCityLevelConf(p1, cityInfo.Level);
 			if (homeTravelCityLevelConf == null)
 			{
 				break;
 			}
-			if (_1 >= homeTravelCityLevelConf.NextLevelNeedExp)
+			if (p2 >= homeTravelCityLevelConf.NextLevelNeedExp)
 			{
 				int level = cityInfo.Level + 1;
 				cityInfo.Level = level;
-				_1 -= homeTravelCityLevelConf.NextLevelNeedExp;
+				p2 -= homeTravelCityLevelConf.NextLevelNeedExp;
 				continue;
 			}
-			cityInfo.Exp = _1;
+			cityInfo.Exp = p2;
 			break;
 		}
 		SetDirty();
 	}
 
-	public HomeTravelNoteInfo GetNote(int _1)
+	public HomeTravelNoteInfo GetNote(int p1)
 	{
-		return m_notes.Find((HomeTravelNoteInfo homeTravelNoteInfo) => homeTravelNoteInfo.NoteId == _1);
+		return m_notes.Find((HomeTravelNoteInfo homeTravelNoteInfo) => homeTravelNoteInfo.NoteId == p1);
 	}
 
-	public void ReceiveNoteReward(int _1)
+	public void ReceiveNoteReward(int p1)
 	{
-		GetNote(_1).IsReceiveReward = true;
+		GetNote(p1).IsReceiveReward = true;
 		SetDirty();
 	}
 
@@ -184,11 +184,11 @@ public class TravelHomeBuilding : HomeBuilding, ITravelHomeBuilding, IHomeBuildi
 		return m_notes;
 	}
 
-	public void AddCharacter(HomeTravelCharacterInfo _1)
+	public void AddCharacter(HomeTravelCharacterInfo p1)
 	{
-		if (GetCharacterInfo(_1.CharacterId) == null)
+		if (GetCharacterInfo(p1.CharacterId) == null)
 		{
-			m_characters.Add(_1);
+			m_characters.Add(p1);
 			SetDirty();
 		}
 	}
@@ -207,16 +207,16 @@ public class TravelHomeBuilding : HomeBuilding, ITravelHomeBuilding, IHomeBuildi
 		return Math.Min(num, configDataConfigableConstInt);
 	}
 
-	public void CompleteAchievement(int _1, int _1, int _1, DateTime _1)
+	public void CompleteAchievement(int p1, int p2, int p3, DateTime p4)
 	{
 		bool flag = false;
-		HomeTravelNoteAchievementInfo homeTravelNoteAchievementInfo = GetAchievementInfo(_1);
+		HomeTravelNoteAchievementInfo homeTravelNoteAchievementInfo = GetAchievementInfo(p2);
 		if (homeTravelNoteAchievementInfo == null)
 		{
 			flag = true;
 			homeTravelNoteAchievementInfo = new HomeTravelNoteAchievementInfo
 			{
-				AchievementId = _1
+				AchievementId = p2
 			};
 			m_achievements.Add(homeTravelNoteAchievementInfo);
 		}
@@ -226,23 +226,23 @@ public class TravelHomeBuilding : HomeBuilding, ITravelHomeBuilding, IHomeBuildi
 		}
 		if (flag)
 		{
-			homeTravelNoteAchievementInfo.CharacterId = _1;
-			homeTravelNoteAchievementInfo.CompleteTime = _1;
+			homeTravelNoteAchievementInfo.CharacterId = p3;
+			homeTravelNoteAchievementInfo.CompleteTime = p4;
 			homeTravelNoteAchievementInfo.IsComplete = true;
 		}
-		HomeTravelInfo travelInfo = GetTravelInfo(_1);
-		if (travelInfo != null && !travelInfo.CompleteAchievementIds.ContainsKey(_1))
+		HomeTravelInfo travelInfo = GetTravelInfo(p1);
+		if (travelInfo != null && !travelInfo.CompleteAchievementIds.ContainsKey(p2))
 		{
-			travelInfo.CompleteAchievementIds.Add(_1, flag);
+			travelInfo.CompleteAchievementIds.Add(p2, flag);
 		}
 		SetDirty();
 	}
 
-	public void ReceiveAchievementReward(int _1)
+	public void ReceiveAchievementReward(int p1)
 	{
 		foreach (HomeTravelNoteAchievementInfo achievement in m_achievements)
 		{
-			if (achievement.AchievementId == _1)
+			if (achievement.AchievementId == p1)
 			{
 				achievement.IsReceiveReward = true;
 				SetDirty();
@@ -251,9 +251,9 @@ public class TravelHomeBuilding : HomeBuilding, ITravelHomeBuilding, IHomeBuildi
 		}
 	}
 
-	public HomeTravelNoteAchievementInfo GetAchievementInfo(int _1)
+	public HomeTravelNoteAchievementInfo GetAchievementInfo(int p1)
 	{
-		return m_achievements.Find((HomeTravelNoteAchievementInfo homeTravelNoteAchievementInfo) => homeTravelNoteAchievementInfo.AchievementId == _1);
+		return m_achievements.Find((HomeTravelNoteAchievementInfo homeTravelNoteAchievementInfo) => homeTravelNoteAchievementInfo.AchievementId == p1);
 	}
 
 	public IEnumerable<HomeTravelNoteAchievementInfo> GetAchievementInfos()
@@ -261,10 +261,10 @@ public class TravelHomeBuilding : HomeBuilding, ITravelHomeBuilding, IHomeBuildi
 		return m_achievements;
 	}
 
-	public List<HomeTravelNoteAchievementInfo> GetAchievementInfosByNoteId(int _1)
+	public List<HomeTravelNoteAchievementInfo> GetAchievementInfosByNoteId(int p1)
 	{
 		List<HomeTravelNoteAchievementInfo> list = new List<HomeTravelNoteAchievementInfo>();
-		ConfigDataHomeTravelNoteInfo configDataHomeTravelNoteInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelNoteInfo(_1);
+		ConfigDataHomeTravelNoteInfo configDataHomeTravelNoteInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelNoteInfo(p1);
 		if (configDataHomeTravelNoteInfo == null)
 		{
 			return list;
@@ -280,14 +280,14 @@ public class TravelHomeBuilding : HomeBuilding, ITravelHomeBuilding, IHomeBuildi
 		return list;
 	}
 
-	public void AddTravelHistoryInfo(HomeTravelHistoryInfo _1)
+	public void AddTravelHistoryInfo(HomeTravelHistoryInfo p1)
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_HomeTravelHistoryCountLimit);
 		if (m_travelHistorys.Count >= configDataConfigableConstInt)
 		{
 			m_travelHistorys.RemoveRange(0, m_travelHistorys.Count - configDataConfigableConstInt + 1);
 		}
-		m_travelHistorys.Add(_1);
+		m_travelHistorys.Add(p1);
 		SetDirty();
 	}
 
@@ -296,12 +296,12 @@ public class TravelHomeBuilding : HomeBuilding, ITravelHomeBuilding, IHomeBuildi
 		return m_travelHistorys;
 	}
 
-	public void SetEventTextComplete(int _1, int _1)
+	public void SetEventTextComplete(int p1, int p2)
 	{
-		HomeTravelInfo travelInfo = GetTravelInfo(_1);
+		HomeTravelInfo travelInfo = GetTravelInfo(p1);
 		if (travelInfo != null)
 		{
-			HomeTravelEventTextProcess homeTravelEventTextProcess = travelInfo.EventTextProcesses.Find((HomeTravelEventTextProcess homeTravelEventTextProcess2) => homeTravelEventTextProcess2.TextId == _1);
+			HomeTravelEventTextProcess homeTravelEventTextProcess = travelInfo.EventTextProcesses.Find((HomeTravelEventTextProcess homeTravelEventTextProcess2) => homeTravelEventTextProcess2.TextId == p2);
 			if (homeTravelEventTextProcess != null)
 			{
 				homeTravelEventTextProcess.IsCompleted = true;
@@ -325,38 +325,38 @@ public class TravelHomeBuilding : HomeBuilding, ITravelHomeBuilding, IHomeBuildi
 		return m_travelCount;
 	}
 
-	public void AddCharactersExp(int _1, int _1)
+	public void AddCharactersExp(int p1, int p2)
 	{
-		HomeTravelCharacterInfo characterInfo = GetCharacterInfo(_1);
-		if (characterInfo == null || IsCharacterLevelMax(_1))
+		HomeTravelCharacterInfo characterInfo = GetCharacterInfo(p1);
+		if (characterInfo == null || IsCharacterLevelMax(p1))
 		{
 			return;
 		}
-		_1 += characterInfo.Exp;
+		p2 += characterInfo.Exp;
 		characterInfo.Exp = 0;
-		while (!IsCharacterLevelMax(_1))
+		while (!IsCharacterLevelMax(p1))
 		{
 			ConfigDataHomeTravelCharacterLevelInfo configDataHomeTravelCharacterLevelInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelCharacterLevelInfo(characterInfo.Level);
 			if (configDataHomeTravelCharacterLevelInfo == null)
 			{
 				break;
 			}
-			if (_1 >= configDataHomeTravelCharacterLevelInfo.NextLevelNeedExp)
+			if (p2 >= configDataHomeTravelCharacterLevelInfo.NextLevelNeedExp)
 			{
 				int level = characterInfo.Level + 1;
 				characterInfo.Level = level;
-				_1 -= configDataHomeTravelCharacterLevelInfo.NextLevelNeedExp;
+				p2 -= configDataHomeTravelCharacterLevelInfo.NextLevelNeedExp;
 				continue;
 			}
-			characterInfo.Exp = _1;
+			characterInfo.Exp = p2;
 			break;
 		}
 		SetDirty();
 	}
 
-	public HomeTravelCharacterInfo GetCharacterInfo(int _1)
+	public HomeTravelCharacterInfo GetCharacterInfo(int p1)
 	{
-		return m_characters.Find((HomeTravelCharacterInfo homeTravelCharacterInfo) => homeTravelCharacterInfo.CharacterId == _1);
+		return m_characters.Find((HomeTravelCharacterInfo homeTravelCharacterInfo) => homeTravelCharacterInfo.CharacterId == p1);
 	}
 
 	public int GetNumInDelegate()
@@ -364,70 +364,70 @@ public class TravelHomeBuilding : HomeBuilding, ITravelHomeBuilding, IHomeBuildi
 		return m_delegates.Count;
 	}
 
-	public bool IsCityLevelMax(int _1)
+	public bool IsCityLevelMax(int p1)
 	{
-		HomeTravelCityInfo cityInfo = GetCityInfo(_1);
-		return (ConfigDataLoader.Instance.GetHomeTravelCityLevelConf(_1, cityInfo.Level)?.NextLevelNeedExp ?? 0) == 0;
+		HomeTravelCityInfo cityInfo = GetCityInfo(p1);
+		return (ConfigDataLoader.Instance.GetHomeTravelCityLevelConf(p1, cityInfo.Level)?.NextLevelNeedExp ?? 0) == 0;
 	}
 
-	public HomeTravelCityInfo GetCityInfo(int _1)
+	public HomeTravelCityInfo GetCityInfo(int p1)
 	{
-		return m_citys.Find((HomeTravelCityInfo homeTravelCityInfo) => homeTravelCityInfo.CityId == _1);
+		return m_citys.Find((HomeTravelCityInfo homeTravelCityInfo) => homeTravelCityInfo.CityId == p1);
 	}
 
-	public void UpdateCharacterDailyMission(int _1, int _1)
+	public void UpdateCharacterDailyMission(int p1, int p2)
 	{
-		HomeTravelCharacterInfo characterInfo = GetCharacterInfo(_1);
+		HomeTravelCharacterInfo characterInfo = GetCharacterInfo(p1);
 		if (characterInfo != null)
 		{
-			characterInfo.DailyMission = _1;
+			characterInfo.DailyMission = p2;
 			SetDirty();
 		}
 	}
 
-	public void GiveGift(int _1, int _1, int _1)
+	public void GiveGift(int p1, int p2, int p3)
 	{
-		HomeTravelCharacterInfo characterInfo = GetCharacterInfo(_1);
+		HomeTravelCharacterInfo characterInfo = GetCharacterInfo(p1);
 		if (characterInfo != null)
 		{
-			if (characterInfo.ReceivedGiftStatisticalInfo.TryGetValue(_1, out var value))
+			if (characterInfo.ReceivedGiftStatisticalInfo.TryGetValue(p2, out var value))
 			{
-				characterInfo.ReceivedGiftStatisticalInfo.set_Item(_1, value + _1);
+				characterInfo.ReceivedGiftStatisticalInfo.set_Item(p2, value + p3);
 			}
 			else
 			{
-				characterInfo.ReceivedGiftStatisticalInfo.Add(_1, _1);
+				characterInfo.ReceivedGiftStatisticalInfo.Add(p2, p3);
 			}
-			characterInfo.DailyReceivedGiftCount += _1;
+			characterInfo.DailyReceivedGiftCount += p3;
 			SetDirty();
 		}
 	}
 
-	public void ReceiveCharacterLevelReward(int _1, int _1)
+	public void ReceiveCharacterLevelReward(int p1, int p2)
 	{
-		HomeTravelCharacterInfo characterInfo = GetCharacterInfo(_1);
+		HomeTravelCharacterInfo characterInfo = GetCharacterInfo(p1);
 		if (characterInfo != null)
 		{
-			characterInfo.ReceivedLevelRewards.Add(_1);
+			characterInfo.ReceivedLevelRewards.Add(p2);
 			SetDirty();
 		}
 	}
 
-	public void UpdateCharacterDailyReceivedGiftCount(int _1, int _1)
+	public void UpdateCharacterDailyReceivedGiftCount(int p1, int p2)
 	{
-		HomeTravelCharacterInfo characterInfo = GetCharacterInfo(_1);
+		HomeTravelCharacterInfo characterInfo = GetCharacterInfo(p1);
 		if (characterInfo != null)
 		{
-			characterInfo.DailyReceivedGiftCount = _1;
+			characterInfo.DailyReceivedGiftCount = p2;
 			SetDirty();
 		}
 	}
 
-	protected bool IsTravelAchievementComplete(int _1)
+	protected bool IsTravelAchievementComplete(int p1)
 	{
 		foreach (HomeTravelNoteAchievementInfo achievement in m_achievements)
 		{
-			if (achievement.AchievementId == _1)
+			if (achievement.AchievementId == p1)
 			{
 				return achievement.IsComplete;
 			}
@@ -435,42 +435,42 @@ public class TravelHomeBuilding : HomeBuilding, ITravelHomeBuilding, IHomeBuildi
 		return false;
 	}
 
-	public void GmSetCharacterLevel(int _1, int _1)
+	public void GmSetCharacterLevel(int p1, int p2)
 	{
-		HomeTravelCharacterInfo characterInfo = GetCharacterInfo(_1);
+		HomeTravelCharacterInfo characterInfo = GetCharacterInfo(p1);
 		if (characterInfo != null)
 		{
-			_1 = Math.Max(0, _1);
-			_1 = Math.Min(GetCharacterLevelLimit(), _1);
-			characterInfo.Level = _1;
+			p2 = Math.Max(0, p2);
+			p2 = Math.Min(GetCharacterLevelLimit(), p2);
+			characterInfo.Level = p2;
 			SetDirty();
 		}
 	}
 
-	public void GmSetCityLevel(int _1, int _1)
+	public void GmSetCityLevel(int p1, int p2)
 	{
-		HomeTravelCityInfo cityInfo = GetCityInfo(_1);
+		HomeTravelCityInfo cityInfo = GetCityInfo(p1);
 		if (cityInfo == null)
 		{
 			return;
 		}
-		_1 = Math.Max(0, _1);
+		p2 = Math.Max(0, p2);
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataHomeTravelCityLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataHomeTravelCityLevelInfo())
 		{
-			if (item.Value.CityId == _1 && num < item.Value.Level)
+			if (item.Value.CityId == p1 && num < item.Value.Level)
 			{
 				num = item.Value.Level;
 			}
 		}
-		_1 = Math.Min(num, _1);
-		cityInfo.Level = _1;
+		p2 = Math.Min(num, p2);
+		cityInfo.Level = p2;
 		SetDirty();
 	}
 
-	public void GmSetTravelStartTime(int _1, DateTime _1)
+	public void GmSetTravelStartTime(int p1, DateTime p2)
 	{
-		GetTravelInfo(_1).StartTime = _1;
+		GetTravelInfo(p1).StartTime = p2;
 		SetDirty();
 	}
 }

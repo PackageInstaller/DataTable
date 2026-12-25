@@ -33,11 +33,11 @@ public class BattleResultPeakArenaStarGroupUIController : UIControllerBase
 		}
 	}
 
-	public void Ready(int _1, int _1)
+	public void Ready(int p1, int p2)
 	{
-		m_curStarCount = _1;
-		m_slotCount = _1;
-		ShowStar(_1, _1);
+		m_curStarCount = p1;
+		m_slotCount = p2;
+		ShowStar(p1, p2);
 	}
 
 	public void LevelUp()
@@ -64,11 +64,11 @@ public class BattleResultPeakArenaStarGroupUIController : UIControllerBase
 		}
 	}
 
-	private void ShowStar(int _1, int _1)
+	private void ShowStar(int p1, int p2)
 	{
 		for (int i = 0; i < m_starList.Count; i++)
 		{
-			m_starList.get_Item(i).SetShowState(i < _1, i < _1);
+			m_starList.get_Item(i).SetShowState(i < p2, i < p1);
 		}
 	}
 

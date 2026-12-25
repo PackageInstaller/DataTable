@@ -11,11 +11,11 @@ public class FaBaoCarrySlotEquipNetTask : NetWorkTaskBase
 
 	public bool m_isRemove;
 
-	public FaBaoCarrySlotEquipNetTask(int _1, int _1, bool _1)
+	public FaBaoCarrySlotEquipNetTask(int p1, int p2, bool p3)
 	{
-		m_faBaoId = _1;
-		m_slotId = _1;
-		m_isRemove = _1;
+		m_faBaoId = p1;
+		m_slotId = p2;
+		m_isRemove = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -46,9 +46,9 @@ public class FaBaoCarrySlotEquipNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnChatMessageAck(int _1, int _1, int _1)
+	protected void OnChatMessageAck(int p1, int p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

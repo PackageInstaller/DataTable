@@ -134,7 +134,7 @@ public sealed class ConfigDataFaBaoCarryInfo : IMessage<ConfigDataFaBaoCarryInfo
 		}
 	}
 
-	public string UnLockTipStr => ConfigDataUtils._0024MGb(UnLockTipStrKey);
+	public string UnLockTipStr => ConfigDataUtils._0024Shb(UnLockTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFaBaoCarryInfo()
@@ -142,17 +142,17 @@ public sealed class ConfigDataFaBaoCarryInfo : IMessage<ConfigDataFaBaoCarryInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFaBaoCarryInfo(ConfigDataFaBaoCarryInfo _1)
+	public ConfigDataFaBaoCarryInfo(ConfigDataFaBaoCarryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CarryId_ = _1.CarryId_;
-		SlotId_ = _1.SlotId_;
-		SlotConditions_ = _1.SlotConditions_;
-		SlotRatio_ = _1.SlotRatio_;
-		UnlockCondInfoList_ = _1.UnlockCondInfoList_.Clone();
-		UnLockTipStrKey_ = _1.UnLockTipStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CarryId_ = p1.CarryId_;
+		SlotId_ = p1.SlotId_;
+		SlotConditions_ = p1.SlotConditions_;
+		SlotRatio_ = p1.SlotRatio_;
+		UnlockCondInfoList_ = p1.UnlockCondInfoList_.Clone();
+		UnLockTipStrKey_ = p1.UnLockTipStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -162,51 +162,51 @@ public sealed class ConfigDataFaBaoCarryInfo : IMessage<ConfigDataFaBaoCarryInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFaBaoCarryInfo);
+		return Equals(p1 as ConfigDataFaBaoCarryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFaBaoCarryInfo _1)
+	public bool Equals(ConfigDataFaBaoCarryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CarryId != _1.CarryId)
+		if (CarryId != p1.CarryId)
 		{
 			return false;
 		}
-		if (SlotId != _1.SlotId)
+		if (SlotId != p1.SlotId)
 		{
 			return false;
 		}
-		if (SlotConditions != _1.SlotConditions)
+		if (SlotConditions != p1.SlotConditions)
 		{
 			return false;
 		}
-		if (SlotRatio != _1.SlotRatio)
+		if (SlotRatio != p1.SlotRatio)
 		{
 			return false;
 		}
-		if (!UnlockCondInfoList_.Equals(_1.UnlockCondInfoList_))
+		if (!UnlockCondInfoList_.Equals(p1.UnlockCondInfoList_))
 		{
 			return false;
 		}
-		if (UnLockTipStrKey != _1.UnLockTipStrKey)
+		if (UnLockTipStrKey != p1.UnLockTipStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -252,42 +252,42 @@ public sealed class ConfigDataFaBaoCarryInfo : IMessage<ConfigDataFaBaoCarryInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CarryId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CarryId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CarryId);
 		}
 		if (SlotId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SlotId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SlotId);
 		}
 		if (SlotConditions != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SlotConditions);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SlotConditions);
 		}
 		if (SlotRatio != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SlotRatio);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SlotRatio);
 		}
-		UnlockCondInfoList_.WriteTo(_1, _repeated_UnlockCondInfoList_codec);
+		UnlockCondInfoList_.WriteTo(p1, _repeated_UnlockCondInfoList_codec);
 		if (UnLockTipStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(UnLockTipStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(UnLockTipStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -328,36 +328,36 @@ public sealed class ConfigDataFaBaoCarryInfo : IMessage<ConfigDataFaBaoCarryInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFaBaoCarryInfo _1)
+	public void MergeFrom(ConfigDataFaBaoCarryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CarryId != 0)
+		if (p1.CarryId != 0)
 		{
-			CarryId = _1.CarryId;
+			CarryId = p1.CarryId;
 		}
-		if (_1.SlotId != 0)
+		if (p1.SlotId != 0)
 		{
-			SlotId = _1.SlotId;
+			SlotId = p1.SlotId;
 		}
-		if (_1.SlotConditions != 0)
+		if (p1.SlotConditions != 0)
 		{
-			SlotConditions = _1.SlotConditions;
+			SlotConditions = p1.SlotConditions;
 		}
-		if (_1.SlotRatio != 0)
+		if (p1.SlotRatio != 0)
 		{
-			SlotRatio = _1.SlotRatio;
+			SlotRatio = p1.SlotRatio;
 		}
 		if (UnlockCondInfoList_ == CommonFields.DefaultFaBaoCondInfos)
 		{
 			UnlockCondInfoList_ = CommonFields.TempFaBaoCondInfos;
-			UnlockCondInfoList_.Add(_1.UnlockCondInfoList_);
+			UnlockCondInfoList_.Add(p1.UnlockCondInfoList_);
 			if (UnlockCondInfoList_.Count != 0)
 			{
 				CommonFields.TempFaBaoCondInfos = new RepeatedField<FaBaoCondInfo>();
@@ -369,46 +369,46 @@ public sealed class ConfigDataFaBaoCarryInfo : IMessage<ConfigDataFaBaoCarryInfo
 		}
 		else
 		{
-			UnlockCondInfoList_.Add(_1.UnlockCondInfoList_);
+			UnlockCondInfoList_.Add(p1.UnlockCondInfoList_);
 		}
-		if (_1.UnLockTipStrKey.Length != 0)
+		if (p1.UnLockTipStrKey.Length != 0)
 		{
-			UnLockTipStrKey = _1.UnLockTipStrKey;
+			UnLockTipStrKey = p1.UnLockTipStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CarryId = _1.ReadInt32();
+				CarryId = p1.ReadInt32();
 				break;
 			case 32u:
-				SlotId = _1.ReadInt32();
+				SlotId = p1.ReadInt32();
 				break;
 			case 40u:
-				SlotConditions = _1.ReadInt32();
+				SlotConditions = p1.ReadInt32();
 				break;
 			case 48u:
-				SlotRatio = _1.ReadInt32();
+				SlotRatio = p1.ReadInt32();
 				break;
 			case 58u:
 				if (UnlockCondInfoList_ == CommonFields.DefaultFaBaoCondInfos)
 				{
 					UnlockCondInfoList_ = CommonFields.TempFaBaoCondInfos;
-					UnlockCondInfoList_.AddEntriesFrom(_1, _repeated_UnlockCondInfoList_codec);
+					UnlockCondInfoList_.AddEntriesFrom(p1, _repeated_UnlockCondInfoList_codec);
 					if (UnlockCondInfoList_.Count != 0)
 					{
 						CommonFields.TempFaBaoCondInfos = new RepeatedField<FaBaoCondInfo>();
@@ -420,11 +420,11 @@ public sealed class ConfigDataFaBaoCarryInfo : IMessage<ConfigDataFaBaoCarryInfo
 				}
 				else
 				{
-					UnlockCondInfoList_.AddEntriesFrom(_1, _repeated_UnlockCondInfoList_codec);
+					UnlockCondInfoList_.AddEntriesFrom(p1, _repeated_UnlockCondInfoList_codec);
 				}
 				break;
 			case 66u:
-				UnLockTipStrKey = string.Intern(_1.ReadString());
+				UnLockTipStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

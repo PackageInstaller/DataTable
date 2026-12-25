@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class AbyssReappearBattleResult
 {
 	[CompilerGenerated]
-	private int _0024FX;
+	private int _0024wX;
 
 	[CompilerGenerated]
-	private bool _0024gX;
+	private bool _0024WX;
 
 	[CompilerGenerated]
-	private BattleResultStatInfo _0024GX;
+	private BattleResultStatInfo _0024xX;
 
 	[CompilerGenerated]
-	private List<CharSimpleInfo> _0024hX;
+	private List<CharSimpleInfo> _0024XX;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024FX;
+			return _0024wX;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FX = value;
+			_0024wX = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class AbyssReappearBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024gX;
+			return _0024WX;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gX = value;
+			_0024WX = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class AbyssReappearBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024GX;
+			return _0024xX;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GX = value;
+			_0024xX = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class AbyssReappearBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024hX;
+			return _0024XX;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hX = value;
+			_0024XX = value;
 		}
 	}
 }

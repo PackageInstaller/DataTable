@@ -92,12 +92,12 @@ public class CharacterMotionsSettingWithClipName : ScriptableObject
 
 	public List<string> m_clipsPathList;
 
-	public static string _0024ctb(string _1)
+	public static string _0024JTb(string p1)
 	{
-		return _1.Replace(".asset", "config.asset");
+		return p1.Replace(".asset", "config.asset");
 	}
 
-	public CharacterMotionsSetting _0024Ctb()
+	public CharacterMotionsSetting _0024kTb()
 	{
 		CharacterMotionsSetting characterMotionsSetting = ScriptableObject.CreateInstance<CharacterMotionsSetting>();
 		characterMotionsSetting.m_chasingAttackAfterHitTime = m_chasingAttackAfterHitTime;
@@ -107,27 +107,27 @@ public class CharacterMotionsSettingWithClipName : ScriptableObject
 		{
 			characterMotionsSetting.m_motions.Add(motion);
 		}
-		characterMotionsSetting.m_onHitActs = _0024dtb(m_onHitActs);
-		characterMotionsSetting.m_restrainActs = _0024dtb(m_restrainActs);
-		characterMotionsSetting.m_restrainStrikeActs = _0024dtb(m_restrainStrikeActs);
+		characterMotionsSetting.m_onHitActs = _0024KTb(m_onHitActs);
+		characterMotionsSetting.m_restrainActs = _0024KTb(m_restrainActs);
+		characterMotionsSetting.m_restrainStrikeActs = _0024KTb(m_restrainStrikeActs);
 		characterMotionsSetting.m_restrainActualDistance = m_restrainActualDistance;
-		characterMotionsSetting.m_defenseActs = _0024dtb(m_defenseActs);
-		characterMotionsSetting.m_defenseStrikeActs = _0024dtb(m_defenseStrikeActs);
+		characterMotionsSetting.m_defenseActs = _0024KTb(m_defenseActs);
+		characterMotionsSetting.m_defenseStrikeActs = _0024KTb(m_defenseStrikeActs);
 		characterMotionsSetting.m_defenseActualDistance = m_defenseActualDistance;
-		characterMotionsSetting.m_dodgeActs = _0024dtb(m_dodgeActs);
-		characterMotionsSetting.m_dodgeStrikeActs = _0024dtb(m_dodgeStrikeActs);
-		characterMotionsSetting.m_dodgeSceneActs = _0024dtb(m_dodgeSceneActs);
+		characterMotionsSetting.m_dodgeActs = _0024KTb(m_dodgeActs);
+		characterMotionsSetting.m_dodgeStrikeActs = _0024KTb(m_dodgeStrikeActs);
+		characterMotionsSetting.m_dodgeSceneActs = _0024KTb(m_dodgeSceneActs);
 		characterMotionsSetting.m_dodgeActualDistance = m_dodgeActualDistance;
-		characterMotionsSetting.m_combatDeadActs = _0024dtb(m_combatDeadActs);
-		characterMotionsSetting.m_sceneDeadActs = _0024dtb(m_sceneDeadActs);
-		characterMotionsSetting.m_deadIdleActs = _0024dtb(m_deadIdleActs);
+		characterMotionsSetting.m_combatDeadActs = _0024KTb(m_combatDeadActs);
+		characterMotionsSetting.m_sceneDeadActs = _0024KTb(m_sceneDeadActs);
+		characterMotionsSetting.m_deadIdleActs = _0024KTb(m_deadIdleActs);
 		characterMotionsSetting.m_deadActualDistance = m_deadActualDistance;
-		characterMotionsSetting.m_dragActs = _0024dtb(m_dragActs);
-		characterMotionsSetting.m_airActs = _0024dtb(m_airActs);
-		characterMotionsSetting.m_airLoopActs = _0024dtb(m_airLoopActs);
-		characterMotionsSetting.m_airDownActs = _0024dtb(m_airDownActs);
-		characterMotionsSetting.m_airGetUpActs = _0024dtb(m_airGetUpActs);
-		characterMotionsSetting.m_airStrikeActs = _0024dtb(m_airStrikeActs);
+		characterMotionsSetting.m_dragActs = _0024KTb(m_dragActs);
+		characterMotionsSetting.m_airActs = _0024KTb(m_airActs);
+		characterMotionsSetting.m_airLoopActs = _0024KTb(m_airLoopActs);
+		characterMotionsSetting.m_airDownActs = _0024KTb(m_airDownActs);
+		characterMotionsSetting.m_airGetUpActs = _0024KTb(m_airGetUpActs);
+		characterMotionsSetting.m_airStrikeActs = _0024KTb(m_airStrikeActs);
 		characterMotionsSetting.m_airActualDistance = m_airActualDistance;
 		characterMotionsSetting.m_airActualHeight = m_airActualHeight;
 		characterMotionsSetting.m_animationClips = new List<AnimationClip>();
@@ -143,10 +143,10 @@ public class CharacterMotionsSettingWithClipName : ScriptableObject
 		return characterMotionsSetting;
 	}
 
-	private List<MotionParams> _0024dtb(List<string> _1)
+	private List<MotionParams> _0024KTb(List<string> p1)
 	{
 		List<MotionParams> list = new List<MotionParams>();
-		foreach (string item2 in _1)
+		foreach (string item2 in p1)
 		{
 			MotionParams item = new MotionParams
 			{
@@ -157,50 +157,50 @@ public class CharacterMotionsSettingWithClipName : ScriptableObject
 		return list;
 	}
 
-	private List<string> _0024Dtb(List<MotionParams> _1)
+	private List<string> _0024lTb(List<MotionParams> p1)
 	{
 		List<string> list = new List<string>();
-		foreach (MotionParams item in _1)
+		foreach (MotionParams item in p1)
 		{
 			list.Add(item.m_anmationClip.name);
 		}
 		return list;
 	}
 
-	public CharacterMotionsSettingWithClipName _0024etb(CharacterMotionsSetting _1)
+	public CharacterMotionsSettingWithClipName _0024LTb(CharacterMotionsSetting p1)
 	{
-		m_chasingAttackAfterHitTime = _1.m_chasingAttackAfterHitTime;
-		m_doubleAttackAfterHitTime = _1.m_doubleAttackAfterHitTime;
+		m_chasingAttackAfterHitTime = p1.m_chasingAttackAfterHitTime;
+		m_doubleAttackAfterHitTime = p1.m_doubleAttackAfterHitTime;
 		m_motions = new List<CharacterMotion>();
-		foreach (CharacterMotion motion in _1.m_motions)
+		foreach (CharacterMotion motion in p1.m_motions)
 		{
 			m_motions.Add(motion);
 		}
-		m_onHitActs = _0024Dtb(_1.m_onHitActs);
-		m_restrainActs = _0024Dtb(_1.m_restrainActs);
-		m_restrainStrikeActs = _0024Dtb(_1.m_restrainStrikeActs);
-		m_restrainActualDistance = _1.m_restrainActualDistance;
-		m_defenseActs = _0024Dtb(_1.m_defenseActs);
-		m_defenseStrikeActs = _0024Dtb(_1.m_defenseStrikeActs);
-		m_defenseActualDistance = _1.m_defenseActualDistance;
-		m_dodgeActs = _0024Dtb(_1.m_dodgeActs);
-		m_dodgeStrikeActs = _0024Dtb(_1.m_dodgeStrikeActs);
-		m_dodgeSceneActs = _0024Dtb(_1.m_dodgeSceneActs);
-		m_dodgeActualDistance = _1.m_dodgeActualDistance;
-		m_combatDeadActs = _0024Dtb(_1.m_combatDeadActs);
-		m_sceneDeadActs = _0024Dtb(_1.m_sceneDeadActs);
-		m_deadIdleActs = _0024Dtb(_1.m_deadIdleActs);
-		m_deadActualDistance = _1.m_deadActualDistance;
-		m_dragActs = _0024Dtb(_1.m_dragActs);
-		m_airActs = _0024Dtb(_1.m_airActs);
-		m_airLoopActs = _0024Dtb(_1.m_airLoopActs);
-		m_airDownActs = _0024Dtb(_1.m_airDownActs);
-		m_airGetUpActs = _0024Dtb(_1.m_airGetUpActs);
-		m_airStrikeActs = _0024Dtb(_1.m_airStrikeActs);
-		m_airActualDistance = _1.m_airActualDistance;
-		m_airActualHeight = _1.m_airActualHeight;
+		m_onHitActs = _0024lTb(p1.m_onHitActs);
+		m_restrainActs = _0024lTb(p1.m_restrainActs);
+		m_restrainStrikeActs = _0024lTb(p1.m_restrainStrikeActs);
+		m_restrainActualDistance = p1.m_restrainActualDistance;
+		m_defenseActs = _0024lTb(p1.m_defenseActs);
+		m_defenseStrikeActs = _0024lTb(p1.m_defenseStrikeActs);
+		m_defenseActualDistance = p1.m_defenseActualDistance;
+		m_dodgeActs = _0024lTb(p1.m_dodgeActs);
+		m_dodgeStrikeActs = _0024lTb(p1.m_dodgeStrikeActs);
+		m_dodgeSceneActs = _0024lTb(p1.m_dodgeSceneActs);
+		m_dodgeActualDistance = p1.m_dodgeActualDistance;
+		m_combatDeadActs = _0024lTb(p1.m_combatDeadActs);
+		m_sceneDeadActs = _0024lTb(p1.m_sceneDeadActs);
+		m_deadIdleActs = _0024lTb(p1.m_deadIdleActs);
+		m_deadActualDistance = p1.m_deadActualDistance;
+		m_dragActs = _0024lTb(p1.m_dragActs);
+		m_airActs = _0024lTb(p1.m_airActs);
+		m_airLoopActs = _0024lTb(p1.m_airLoopActs);
+		m_airDownActs = _0024lTb(p1.m_airDownActs);
+		m_airGetUpActs = _0024lTb(p1.m_airGetUpActs);
+		m_airStrikeActs = _0024lTb(p1.m_airStrikeActs);
+		m_airActualDistance = p1.m_airActualDistance;
+		m_airActualHeight = p1.m_airActualHeight;
 		m_animationClips = new List<string>();
-		foreach (AnimationClip animationClip in _1.m_animationClips)
+		foreach (AnimationClip animationClip in p1.m_animationClips)
 		{
 			m_animationClips.Add(animationClip.name);
 		}

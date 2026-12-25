@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class ULRCollectCharacterUITask(string _1) : UITask(typeof(ULRCollectCharacterUITask).Name)
+public class ULRCollectCharacterUITask(string p1) : UITask(typeof(ULRCollectCharacterUITask).Name)
 {
 	private static string ParamKey_BoxId = "BoxId";
 
@@ -65,26 +65,26 @@ public class ULRCollectCharacterUITask(string _1) : UITask(typeof(ULRCollectChar
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool IsOpen(int _1, bool _1 = false)
+	public static bool IsOpen(int p1, bool p2 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_ULRCollectCharacter, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_ULRCollectCharacter, out var _))
 		{
-			if (_1)
+			if (p2)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ULRCollectCharacter);
 			}
 			result = false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_ULRCharacter, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_ULRCharacter, p2))
 		{
 			result = false;
 		}
-		ConfigDataULRBoxInfo configDataULRBoxInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(_1);
+		ConfigDataULRBoxInfo configDataULRBoxInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(p1);
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (configDataULRBoxInfo.BoxStory.BeginTime > currServerTime)
 		{
-			if (_1)
+			if (p2)
 			{
 				TipWindowUITask.ShowTipWindow(7321, TipWindowUITask.TipType.Normal);
 			}
@@ -93,16 +93,16 @@ public class ULRCollectCharacterUITask(string _1) : UITask(typeof(ULRCollectChar
 		return result;
 	}
 
-	public static ULRCollectCharacterUITask StartUITask(UIIntent _1, int _1, int _1 = 0)
+	public static ULRCollectCharacterUITask StartUITask(UIIntent p1, int p2, int p3 = 0)
 	{
-		if (!IsOpen(_1, _1: true))
+		if (!IsOpen(p2, p2: true))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ULRCollectCharacterUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_BoxId, _1);
-		uIIntentReturnable.SetParam(ParamKey_LevelIdFormBattle, _1);
-		ULRCollectCharacterUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as ULRCollectCharacterUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(ULRCollectCharacterUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_BoxId, p2);
+		uIIntentReturnable.SetParam(ParamKey_LevelIdFormBattle, p3);
+		ULRCollectCharacterUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as ULRCollectCharacterUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start ULRCollectCharacterUITask failed.");
@@ -110,22 +110,22 @@ public class ULRCollectCharacterUITask(string _1) : UITask(typeof(ULRCollectChar
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -182,45 +182,45 @@ public class ULRCollectCharacterUITask(string _1) : UITask(typeof(ULRCollectChar
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.InitPanel(LevelIdFormBattle);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("ULRCollectCharacterUITask.OnBackButtonClick");
 		ReturnPrevUITask();
 		Pause();
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("ULRCollectCharacterUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_ULRCollectCharacter);
 	}
 
-	private void OnPageTurnButtonClick(UIControllerBase _1)
+	private void OnPageTurnButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("ULRCollectCharacterUITask.OnPageTurnButtonClick");
 		PlayUIProcess(m_mainCtrl.GetPageTurnUIProcess());
 	}
 
-	private void OnFightButtonClick(bool _1, int _1, int _1, int _1)
+	private void OnFightButtonClick(bool p1, int p2, int p3, int p4)
 	{
 		Debug.Log("ULRCollectCharacterUITask.OnFightButtonClick");
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024qzD(m_activityId, _1, out _2))
+		int p5 = 0;
+		if (!GameStaticVar.gamePlayer._0024sae(m_activityId, p2, out p5))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p5, TipWindowUITask.TipType.Normal);
 		}
-		else if (_1)
+		else if (p1)
 		{
-			ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(_1);
+			ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(p3);
 			if (configDataUnrealSeaDialogSectionInfo != null)
 			{
-				DialogUITask.StartDialogUITask(configDataUnrealSeaDialogSectionInfo.DialogId, DialogCallType.Normal, delegate
+				DialogUITask.StartDialogUITask(configDataUnrealSeaDialogSectionInfo.DialogId, DialogCallType.Normal, (int num) =>
 				{
-					UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(m_activityId, _1);
+					UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(m_activityId, p3);
 					unRealSeaDialogueFinishNetTask.EventOnUnrealSeaDlgRecRewardAck = OnGetRwdAck;
 					unRealSeaDialogueFinishNetTask.Start();
 				});
@@ -228,21 +228,21 @@ public class ULRCollectCharacterUITask(string _1) : UITask(typeof(ULRCollectChar
 		}
 		else
 		{
-			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
+			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p4);
 			new UnRealSeaBattleReqNetTask(m_activityId, configDataUnrealSeaLevelInfo).Start();
 		}
 	}
 
-	public void OnGetRwdAck(int _1, int _1, List<BagItem> _1)
+	public void OnGetRwdAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		ConfigDataCutInVideo configDataCutInVideo = null;
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_unrealSeaId);
-		if (configDataUnrealSeaSetting.EndID == _1 && configDataUnrealSeaSetting.VideoEnd > 0)
+		if (configDataUnrealSeaSetting.EndID == p2 && configDataUnrealSeaSetting.VideoEnd > 0)
 		{
 			configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(configDataUnrealSeaSetting.VideoEnd);
 		}
@@ -250,22 +250,22 @@ public class ULRCollectCharacterUITask(string _1) : UITask(typeof(ULRCollectChar
 		{
 			CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, () =>
 			{
-				if (_1.Count > 0)
+				if (p3.Count > 0)
 				{
-					ShowRewardUITask.StartUITask(_1);
+					ShowRewardUITask.StartUITask(p3);
 				}
 			});
 		}
-		else if (_1.Count > 0)
+		else if (p3.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p3);
 		}
 		StartUpdatePipeLine();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_boxId = uIIntentCustom.GetStructParam<int>(ParamKey_BoxId);
 		}

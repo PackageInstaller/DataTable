@@ -56,9 +56,9 @@ public abstract class PlayerContextBase : ITickable, IPlayerContextNetworkEventH
 		return GameManager.Instance.PlayerContext;
 	}
 
-	public virtual void InitWithNetworkClient(IPlayerContextNetworkClient _1)
+	public virtual void InitWithNetworkClient(IPlayerContextNetworkClient p1)
 	{
-		m_networkClient = _1;
+		m_networkClient = p1;
 		m_networkClient.RegConnectionLogEvent(Debug.Log);
 		m_fsm.SetStateWithoutCheck(1);
 	}
@@ -68,10 +68,10 @@ public abstract class PlayerContextBase : ITickable, IPlayerContextNetworkEventH
 		return m_inited;
 	}
 
-	public void BlockNetworkClient(bool _1)
+	public void BlockNetworkClient(bool p1)
 	{
-		m_isBlockNetwork = _1;
-		m_networkClient.BlockProcessMsg(_1);
+		m_isBlockNetwork = p1;
+		m_networkClient.BlockProcessMsg(p1);
 	}
 
 	public bool IsBlockNetworkClient()
@@ -84,13 +84,13 @@ public abstract class PlayerContextBase : ITickable, IPlayerContextNetworkEventH
 		m_inited = true;
 	}
 
-	public abstract bool IsDataCacheDirtyByPlayerInfoInitAck(object _1, out bool _1);
+	public abstract bool IsDataCacheDirtyByPlayerInfoInitAck(object p1, out bool p2);
 
-	public abstract bool IsPlayerInfoInitAck4CheckOnly(object _1);
+	public abstract bool IsPlayerInfoInitAck4CheckOnly(object p1);
 
-	protected void SyncServerTime(DateTime _1)
+	protected void SyncServerTime(DateTime p1)
 	{
-		m_serverTimeSynced = _1;
+		m_serverTimeSynced = p1;
 		m_localTimeAtServerTimeSynced = DateTime.Now;
 	}
 
@@ -113,9 +113,9 @@ public abstract class PlayerContextBase : ITickable, IPlayerContextNetworkEventH
 		return m_networkClient.Disconnect();
 	}
 
-	public virtual bool StartGameAuthLogin(string _1, int _1, string _1, string _1, int _1, int _1, string _1)
+	public virtual bool StartGameAuthLogin(string p1, int p2, string p3, string p4, int p5, int p6, string p7)
 	{
-		Debug.Log($"PlayerContextBase.StartGameAuthLogin serverAddress={_1} serverDomain={_1} port={_1} token={_1}");
+		Debug.Log($"PlayerContextBase.StartGameAuthLogin serverAddress={p1} serverDomain={p7} port={p2} token={p3}");
 		if (m_networkClient == null)
 		{
 			Debug.LogError("PlayerContextBase.StartGameAuthLogin m_networkClient is null");
@@ -128,10 +128,10 @@ public abstract class PlayerContextBase : ITickable, IPlayerContextNetworkEventH
 		}
 		m_deviceId = GetDeviceId();
 		m_clientVersion = GetClientVersion();
-		m_localization = _1;
-		m_loginChannelId = _1;
-		m_bornChannelId = _1;
-		if (!m_networkClient.LoginByAuthToken(_1, _1, _1, m_clientVersion, m_deviceId, _1, _1, _1, _1))
+		m_localization = p4;
+		m_loginChannelId = p5;
+		m_bornChannelId = p6;
+		if (!m_networkClient.LoginByAuthToken(p1, p2, p3, m_clientVersion, m_deviceId, p4, p5, p6, p7))
 		{
 			Debug.LogError("PlayerContextBase.StartGameAuthLogin m_networkClient.LoginByAuthToken fail");
 			return false;
@@ -139,11 +139,11 @@ public abstract class PlayerContextBase : ITickable, IPlayerContextNetworkEventH
 		return true;
 	}
 
-	public void SetSessionToken(string _1, int _1, int _1)
+	public void SetSessionToken(string p1, int p2, int p3)
 	{
-		m_sessionToken = _1;
-		m_loginChannelId = _1;
-		m_bornChannelId = _1;
+		m_sessionToken = p1;
+		m_loginChannelId = p2;
+		m_bornChannelId = p3;
 	}
 
 	public virtual string GetSessionToken()
@@ -151,9 +151,9 @@ public abstract class PlayerContextBase : ITickable, IPlayerContextNetworkEventH
 		return m_sessionToken;
 	}
 
-	public void SetECID(string _1)
+	public void SetECID(string p1)
 	{
-		m_ecId = _1;
+		m_ecId = p1;
 	}
 
 	public virtual bool StartGameSessionLogin()
@@ -182,7 +182,7 @@ public abstract class PlayerContextBase : ITickable, IPlayerContextNetworkEventH
 		throw new NotImplementedException();
 	}
 
-	public virtual bool SendPlayerInfoReqOnReloginBySession(bool _1)
+	public virtual bool SendPlayerInfoReqOnReloginBySession(bool p1)
 	{
 		throw new NotImplementedException();
 	}
@@ -195,12 +195,12 @@ public abstract class PlayerContextBase : ITickable, IPlayerContextNetworkEventH
 	public virtual bool CheckForSessionLogin()
 	{
 		Debug.Log($"PlayerContenxtBase::CheckForSessionLogin before state: {m_fsm.StateEnumValue}");
-		return m_fsm.SetStateCheck(PlayerContextStateMachine.EventCode.OnSessionLoginStart, PlayerContextStateMachine.StateCode.Invalid, _1: true) != PlayerContextStateMachine.StateCode.Invalid;
+		return m_fsm.SetStateCheck(PlayerContextStateMachine.EventCode.OnSessionLoginStart, PlayerContextStateMachine.StateCode.Invalid, p3: true) != PlayerContextStateMachine.StateCode.Invalid;
 	}
 
-	public static string CreateFakeAuthToken(string _1, string _1)
+	public static string CreateFakeAuthToken(string p1, string p2)
 	{
-		return $"1|{_1}|{_1}|{_1}|Self|8888|0|0";
+		return $"1|{p1}|{p1}|{p2}|Self|8888|0|0";
 	}
 
 	protected virtual string GetDeviceId()
@@ -242,12 +242,12 @@ public abstract class PlayerContextBase : ITickable, IPlayerContextNetworkEventH
 		}
 	}
 
-	public virtual void OnGameServerError(int _1, string _1 = null)
+	public virtual void OnGameServerError(int p1, string p2 = null)
 	{
-		Debug.LogError($"PlayerContextBase OnGameServerError {_1}");
-		if (_1 != null)
+		Debug.LogError($"PlayerContextBase OnGameServerError {p1}");
+		if (p2 != null)
 		{
-			Debug.LogError($"PlayerContextBase OnGameServerError Msg={_1}");
+			Debug.LogError($"PlayerContextBase OnGameServerError Msg={p2}");
 		}
 		m_fsm.SetStateCheck(PlayerContextStateMachine.EventCode.OnDisconnected);
 		if (EventOnGameServerNetworkError != null)
@@ -256,16 +256,16 @@ public abstract class PlayerContextBase : ITickable, IPlayerContextNetworkEventH
 		}
 	}
 
-	public virtual void OnLoginByAuthTokenAck(int _1, bool _1, string _1)
+	public virtual void OnLoginByAuthTokenAck(int p1, bool p2, string p3)
 	{
-		Debug.Log($"PlayerContextBase OnLoginByAuthTokenAck result={_1} sessionToken={_1}");
-		if (_1 != 0)
+		Debug.Log($"PlayerContextBase OnLoginByAuthTokenAck result={p1} sessionToken={p3}");
+		if (p1 != 0)
 		{
 			m_fsm.SetStateCheck(6);
 		}
 		else
 		{
-			if (_1)
+			if (p2)
 			{
 				m_fsm.SetStateCheck(5);
 			}
@@ -273,18 +273,18 @@ public abstract class PlayerContextBase : ITickable, IPlayerContextNetworkEventH
 			{
 				m_fsm.SetStateCheck(4);
 			}
-			m_sessionToken = _1;
+			m_sessionToken = p3;
 		}
 		if (EventOnLoginByAuthTokenAck != null)
 		{
-			EventOnLoginByAuthTokenAck(_1, m_sessionToken, _1);
+			EventOnLoginByAuthTokenAck(p1, m_sessionToken, p2);
 		}
 	}
 
-	public virtual void OnLoginBySessionTokenAck(int _1)
+	public virtual void OnLoginBySessionTokenAck(int p1)
 	{
-		Debug.Log($"PlayerContextBase OnLoginBySessionTokenAck result={_1}");
-		if (_1 != 0)
+		Debug.Log($"PlayerContextBase OnLoginBySessionTokenAck result={p1}");
+		if (p1 != 0)
 		{
 			m_fsm.SetStateCheck(PlayerContextStateMachine.EventCode.OnSessionLoginAckFail);
 		}
@@ -294,21 +294,21 @@ public abstract class PlayerContextBase : ITickable, IPlayerContextNetworkEventH
 		}
 		if (EventOnLoginBySessionTokenAck != null)
 		{
-			EventOnLoginBySessionTokenAck(_1);
+			EventOnLoginBySessionTokenAck(p1);
 		}
 	}
 
-	public virtual void OnGameServerMessage(object _1, int _1)
+	public virtual void OnGameServerMessage(object p1, int p2)
 	{
 		if (false)
 		{
-			OnGameServerMessageExtend(_1, _1);
+			OnGameServerMessageExtend(p1, p2);
 		}
 	}
 
-	protected virtual void OnGameServerMessageExtend(object _1, int _1)
+	protected virtual void OnGameServerMessageExtend(object p1, int p2)
 	{
-		Debug.LogError($"OnGameServerMessageExtend msgid={_1}");
+		Debug.LogError($"OnGameServerMessageExtend msgid={p2}");
 	}
 
 	public virtual void Tick()

@@ -103,189 +103,189 @@ public class HeroFilterUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		SetButtonClickListener("m_confirmButton", ConfirmButtonClick);
 		SetButtonClickListener("m_closeButton", CloseButtonClick);
-		SetToggleValueChangedListener("m_rarityAll", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_rarityAll", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnRarityToggleClick(FilterRarity.All);
 			}
 		});
-		SetToggleValueChangedListener("m_rarityULP", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_rarityULP", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnRarityToggleClick(FilterRarity.ULP);
 			}
 		});
-		SetToggleValueChangedListener("m_raritySSR", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_raritySSR", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnRarityToggleClick(FilterRarity.SSR);
 			}
 		});
-		SetToggleValueChangedListener("m_raritySR", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_raritySR", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnRarityToggleClick(FilterRarity.SR);
 			}
 		});
-		SetToggleValueChangedListener("m_rarityR", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_rarityR", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnRarityToggleClick(FilterRarity.R);
 			}
 		});
-		SetToggleValueChangedListener("m_rarityN", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_rarityN", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnRarityToggleClick(FilterRarity.N);
 			}
 		});
-		SetToggleValueChangedListener("m_jobAll", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_jobAll", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnJobToggleClick(FilterCareer.All);
 			}
 		});
-		SetToggleValueChangedListener("m_jobTieWei", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_jobTieWei", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnJobToggleClick(FilterCareer.TieWei);
 			}
 		});
-		SetToggleValueChangedListener("m_jobZhouShi", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_jobZhouShi", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnJobToggleClick(FilterCareer.ZhouShi);
 			}
 		});
-		SetToggleValueChangedListener("m_jobYiShi", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_jobYiShi", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnJobToggleClick(FilterCareer.YiShi);
 			}
 		});
-		SetToggleValueChangedListener("m_jobYuShi", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_jobYuShi", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnJobToggleClick(FilterCareer.YuShi);
 			}
 		});
-		SetToggleValueChangedListener("m_jobShenYin", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_jobShenYin", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnJobToggleClick(FilterCareer.ShenYin);
 			}
 		});
-		SetToggleValueChangedListener("m_jobXiaKe", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_jobXiaKe", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnJobToggleClick(FilterCareer.XiaKe);
 			}
 		});
-		SetToggleValueChangedListener("m_jobDouJiang", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_jobDouJiang", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnJobToggleClick(FilterCareer.DouJiang);
 			}
 		});
-		SetToggleValueChangedListener("m_rider", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_rider", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnJobToggleClick(FilterCareer.Rider);
 			}
 		});
-		SetToggleValueChangedListener("m_propertyAll", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_propertyAll", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnPropertyToggleClick(FilterProperty.All);
 			}
 		});
-		SetToggleValueChangedListener("m_propertyFire", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_propertyFire", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnPropertyToggleClick(FilterProperty.Fire);
 			}
 		});
-		SetToggleValueChangedListener("m_propertyIce", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_propertyIce", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnPropertyToggleClick(FilterProperty.Ice);
 			}
 		});
-		SetToggleValueChangedListener("m_propertyElectricty", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_propertyElectricty", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnPropertyToggleClick(FilterProperty.Electricty);
 			}
 		});
-		SetToggleValueChangedListener("m_propertyLight", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_propertyLight", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnPropertyToggleClick(FilterProperty.Light);
 			}
 		});
-		SetToggleValueChangedListener("m_propertyShadow", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_propertyShadow", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnPropertyToggleClick(FilterProperty.Shadow);
 			}
 		});
-		SetToggleValueChangedListener("m_propertyDust", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_propertyDust", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnPropertyToggleClick(FilterProperty.Dust);
 			}
 		});
-		SetToggleValueChangedListener("m_propertyNone", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_propertyNone", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnPropertyToggleClick(FilterProperty.None);
 			}
 		});
-		SetToggleValueChangedListener("m_propertyGod", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_propertyGod", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnPropertyToggleClick(FilterProperty.God);
 			}
 		});
-		SetToggleValueChangedListener("m_propertyDemon", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_propertyDemon", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				OnPropertyToggleClick(FilterProperty.Demon);
 			}
 		});
-		m_mainUIState.SetToUIStateExtra("Close", true);
+		m_mainUIState.SetToUIStateExtra("Close", p2: true);
 	}
 
-	public void UpdatePanelInfo(FilterRarity _1, FilterCareer _1, FilterProperty _1)
+	public void UpdatePanelInfo(FilterRarity p1, FilterCareer p2, FilterProperty p3)
 	{
 		transform.SetAsLastSibling();
 		m_mainUIState.SetToUIStateExtra("Show");
-		switch (_1)
+		switch (p1)
 		{
 		case FilterRarity.All:
 			m_rarityAll.isOn = true;
@@ -306,7 +306,7 @@ public class HeroFilterUIController : UIControllerBase
 			m_rarityN.isOn = true;
 			break;
 		}
-		switch (_1)
+		switch (p2)
 		{
 		case FilterCareer.All:
 			m_jobAll.isOn = true;
@@ -336,7 +336,7 @@ public class HeroFilterUIController : UIControllerBase
 			m_rider.isOn = true;
 			break;
 		}
-		switch (_1)
+		switch (p3)
 		{
 		case FilterProperty.All:
 			m_propertyAll.isOn = true;
@@ -371,32 +371,32 @@ public class HeroFilterUIController : UIControllerBase
 		}
 	}
 
-	private void ConfirmButtonClick(UIControllerBase _1)
+	private void ConfirmButtonClick(UIControllerBase p1)
 	{
-		m_mainUIState.SetToUIStateExtra("Close", false, false);
+		m_mainUIState.SetToUIStateExtra("Close", p2: false, p3: false);
 		if (EventOnFilterPanelClose != null)
 		{
 			EventOnFilterPanelClose(FilterRarity, FilterCareer, FilterProperty);
 		}
 	}
 
-	private void CloseButtonClick(UIControllerBase _1)
+	private void CloseButtonClick(UIControllerBase p1)
 	{
-		m_mainUIState.SetToUIStateExtra("Close", false, false);
+		m_mainUIState.SetToUIStateExtra("Close", p2: false, p3: false);
 	}
 
-	private void OnRarityToggleClick(FilterRarity _1)
+	private void OnRarityToggleClick(FilterRarity p1)
 	{
-		FilterRarity = _1;
+		FilterRarity = p1;
 	}
 
-	private void OnJobToggleClick(FilterCareer _1)
+	private void OnJobToggleClick(FilterCareer p1)
 	{
-		FilterCareer = _1;
+		FilterCareer = p1;
 	}
 
-	private void OnPropertyToggleClick(FilterProperty _1)
+	private void OnPropertyToggleClick(FilterProperty p1)
 	{
-		FilterProperty = _1;
+		FilterProperty = p1;
 	}
 }

@@ -236,26 +236,26 @@ public sealed class CliqueChallengeDataSectionNtf : IMessage<CliqueChallengeData
 	}
 
 	[DebuggerNonUserCode]
-	public CliqueChallengeDataSectionNtf(CliqueChallengeDataSectionNtf _1)
+	public CliqueChallengeDataSectionNtf(CliqueChallengeDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		AlreadyPassNormalLevelInfos_ = _1.AlreadyPassNormalLevelInfos_.Clone();
-		AlreadyPassChallengeLevelInfos_ = _1.AlreadyPassChallengeLevelInfos_.Clone();
-		LevelId2Events_ = _1.LevelId2Events_.Clone();
-		TodayUsedSweepTimes_ = _1.TodayUsedSweepTimes_;
-		TodayUsedCollectTimes_ = _1.TodayUsedCollectTimes_;
-		CliqueChallengeHighestScore_ = _1.CliqueChallengeHighestScore_.Clone();
-		EntryInfos_ = _1.EntryInfos_.Clone();
-		CurWeekEventEditTimes_ = _1.CurWeekEventEditTimes_;
-		AccumulateSweepTimes_ = _1.AccumulateSweepTimes_;
-		AccumulateCollectTimes_ = _1.AccumulateCollectTimes_;
-		LeftSweepTimes_ = _1.LeftSweepTimes_;
-		LeftCollectTimes_ = _1.LeftCollectTimes_;
-		SparringMatchInfos_ = _1.SparringMatchInfos_.Clone();
-		SMatchChallengeInfos_ = _1.SMatchChallengeInfos_.Clone();
-		CollectLimitOpens_ = _1.CollectLimitOpens_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		AlreadyPassNormalLevelInfos_ = p1.AlreadyPassNormalLevelInfos_.Clone();
+		AlreadyPassChallengeLevelInfos_ = p1.AlreadyPassChallengeLevelInfos_.Clone();
+		LevelId2Events_ = p1.LevelId2Events_.Clone();
+		TodayUsedSweepTimes_ = p1.TodayUsedSweepTimes_;
+		TodayUsedCollectTimes_ = p1.TodayUsedCollectTimes_;
+		CliqueChallengeHighestScore_ = p1.CliqueChallengeHighestScore_.Clone();
+		EntryInfos_ = p1.EntryInfos_.Clone();
+		CurWeekEventEditTimes_ = p1.CurWeekEventEditTimes_;
+		AccumulateSweepTimes_ = p1.AccumulateSweepTimes_;
+		AccumulateCollectTimes_ = p1.AccumulateCollectTimes_;
+		LeftSweepTimes_ = p1.LeftSweepTimes_;
+		LeftCollectTimes_ = p1.LeftCollectTimes_;
+		SparringMatchInfos_ = p1.SparringMatchInfos_.Clone();
+		SMatchChallengeInfos_ = p1.SMatchChallengeInfos_.Clone();
+		CollectLimitOpens_ = p1.CollectLimitOpens_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -265,87 +265,87 @@ public sealed class CliqueChallengeDataSectionNtf : IMessage<CliqueChallengeData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CliqueChallengeDataSectionNtf);
+		return Equals(p1 as CliqueChallengeDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CliqueChallengeDataSectionNtf _1)
+	public bool Equals(CliqueChallengeDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!AlreadyPassNormalLevelInfos.Equals(_1.AlreadyPassNormalLevelInfos))
+		if (!AlreadyPassNormalLevelInfos.Equals(p1.AlreadyPassNormalLevelInfos))
 		{
 			return false;
 		}
-		if (!AlreadyPassChallengeLevelInfos.Equals(_1.AlreadyPassChallengeLevelInfos))
+		if (!AlreadyPassChallengeLevelInfos.Equals(p1.AlreadyPassChallengeLevelInfos))
 		{
 			return false;
 		}
-		if (!LevelId2Events.Equals(_1.LevelId2Events))
+		if (!LevelId2Events.Equals(p1.LevelId2Events))
 		{
 			return false;
 		}
-		if (TodayUsedSweepTimes != _1.TodayUsedSweepTimes)
+		if (TodayUsedSweepTimes != p1.TodayUsedSweepTimes)
 		{
 			return false;
 		}
-		if (TodayUsedCollectTimes != _1.TodayUsedCollectTimes)
+		if (TodayUsedCollectTimes != p1.TodayUsedCollectTimes)
 		{
 			return false;
 		}
-		if (!CliqueChallengeHighestScore.Equals(_1.CliqueChallengeHighestScore))
+		if (!CliqueChallengeHighestScore.Equals(p1.CliqueChallengeHighestScore))
 		{
 			return false;
 		}
-		if (!EntryInfos.Equals(_1.EntryInfos))
+		if (!EntryInfos.Equals(p1.EntryInfos))
 		{
 			return false;
 		}
-		if (CurWeekEventEditTimes != _1.CurWeekEventEditTimes)
+		if (CurWeekEventEditTimes != p1.CurWeekEventEditTimes)
 		{
 			return false;
 		}
-		if (AccumulateSweepTimes != _1.AccumulateSweepTimes)
+		if (AccumulateSweepTimes != p1.AccumulateSweepTimes)
 		{
 			return false;
 		}
-		if (AccumulateCollectTimes != _1.AccumulateCollectTimes)
+		if (AccumulateCollectTimes != p1.AccumulateCollectTimes)
 		{
 			return false;
 		}
-		if (LeftSweepTimes != _1.LeftSweepTimes)
+		if (LeftSweepTimes != p1.LeftSweepTimes)
 		{
 			return false;
 		}
-		if (LeftCollectTimes != _1.LeftCollectTimes)
+		if (LeftCollectTimes != p1.LeftCollectTimes)
 		{
 			return false;
 		}
-		if (!SparringMatchInfos.Equals(_1.SparringMatchInfos))
+		if (!SparringMatchInfos.Equals(p1.SparringMatchInfos))
 		{
 			return false;
 		}
-		if (!SMatchChallengeInfos.Equals(_1.SMatchChallengeInfos))
+		if (!SMatchChallengeInfos.Equals(p1.SMatchChallengeInfos))
 		{
 			return false;
 		}
-		if (!CollectLimitOpens.Equals(_1.CollectLimitOpens))
+		if (!CollectLimitOpens.Equals(p1.CollectLimitOpens))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -406,59 +406,59 @@ public sealed class CliqueChallengeDataSectionNtf : IMessage<CliqueChallengeData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		AlreadyPassNormalLevelInfos_.WriteTo(_1, _map_AlreadyPassNormalLevelInfos_codec);
-		AlreadyPassChallengeLevelInfos_.WriteTo(_1, _map_AlreadyPassChallengeLevelInfos_codec);
-		LevelId2Events_.WriteTo(_1, _map_LevelId2Events_codec);
+		AlreadyPassNormalLevelInfos_.WriteTo(p1, _map_AlreadyPassNormalLevelInfos_codec);
+		AlreadyPassChallengeLevelInfos_.WriteTo(p1, _map_AlreadyPassChallengeLevelInfos_codec);
+		LevelId2Events_.WriteTo(p1, _map_LevelId2Events_codec);
 		if (TodayUsedSweepTimes != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(TodayUsedSweepTimes);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(TodayUsedSweepTimes);
 		}
 		if (TodayUsedCollectTimes != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TodayUsedCollectTimes);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TodayUsedCollectTimes);
 		}
-		CliqueChallengeHighestScore_.WriteTo(_1, _map_CliqueChallengeHighestScore_codec);
-		EntryInfos_.WriteTo(_1, _map_EntryInfos_codec);
+		CliqueChallengeHighestScore_.WriteTo(p1, _map_CliqueChallengeHighestScore_codec);
+		EntryInfos_.WriteTo(p1, _map_EntryInfos_codec);
 		if (CurWeekEventEditTimes != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(CurWeekEventEditTimes);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(CurWeekEventEditTimes);
 		}
 		if (AccumulateSweepTimes != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(AccumulateSweepTimes);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(AccumulateSweepTimes);
 		}
 		if (AccumulateCollectTimes != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(AccumulateCollectTimes);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(AccumulateCollectTimes);
 		}
 		if (LeftSweepTimes != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(LeftSweepTimes);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(LeftSweepTimes);
 		}
 		if (LeftCollectTimes != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(LeftCollectTimes);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(LeftCollectTimes);
 		}
-		SparringMatchInfos_.WriteTo(_1, _map_SparringMatchInfos_codec);
-		SMatchChallengeInfos_.WriteTo(_1, _map_SMatchChallengeInfos_codec);
-		CollectLimitOpens_.WriteTo(_1, _map_CollectLimitOpens_codec);
+		SparringMatchInfos_.WriteTo(p1, _map_SparringMatchInfos_codec);
+		SMatchChallengeInfos_.WriteTo(p1, _map_SMatchChallengeInfos_codec);
+		CollectLimitOpens_.WriteTo(p1, _map_CollectLimitOpens_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -514,112 +514,112 @@ public sealed class CliqueChallengeDataSectionNtf : IMessage<CliqueChallengeData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CliqueChallengeDataSectionNtf _1)
+	public void MergeFrom(CliqueChallengeDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			AlreadyPassNormalLevelInfos_.Add(_1.AlreadyPassNormalLevelInfos_);
-			AlreadyPassChallengeLevelInfos_.Add(_1.AlreadyPassChallengeLevelInfos_);
-			LevelId2Events_.Add(_1.LevelId2Events_);
-			if (_1.TodayUsedSweepTimes != 0)
+			AlreadyPassNormalLevelInfos_.Add(p1.AlreadyPassNormalLevelInfos_);
+			AlreadyPassChallengeLevelInfos_.Add(p1.AlreadyPassChallengeLevelInfos_);
+			LevelId2Events_.Add(p1.LevelId2Events_);
+			if (p1.TodayUsedSweepTimes != 0)
 			{
-				TodayUsedSweepTimes = _1.TodayUsedSweepTimes;
+				TodayUsedSweepTimes = p1.TodayUsedSweepTimes;
 			}
-			if (_1.TodayUsedCollectTimes != 0)
+			if (p1.TodayUsedCollectTimes != 0)
 			{
-				TodayUsedCollectTimes = _1.TodayUsedCollectTimes;
+				TodayUsedCollectTimes = p1.TodayUsedCollectTimes;
 			}
-			CliqueChallengeHighestScore_.Add(_1.CliqueChallengeHighestScore_);
-			EntryInfos_.Add(_1.EntryInfos_);
-			if (_1.CurWeekEventEditTimes != 0)
+			CliqueChallengeHighestScore_.Add(p1.CliqueChallengeHighestScore_);
+			EntryInfos_.Add(p1.EntryInfos_);
+			if (p1.CurWeekEventEditTimes != 0)
 			{
-				CurWeekEventEditTimes = _1.CurWeekEventEditTimes;
+				CurWeekEventEditTimes = p1.CurWeekEventEditTimes;
 			}
-			if (_1.AccumulateSweepTimes != 0)
+			if (p1.AccumulateSweepTimes != 0)
 			{
-				AccumulateSweepTimes = _1.AccumulateSweepTimes;
+				AccumulateSweepTimes = p1.AccumulateSweepTimes;
 			}
-			if (_1.AccumulateCollectTimes != 0)
+			if (p1.AccumulateCollectTimes != 0)
 			{
-				AccumulateCollectTimes = _1.AccumulateCollectTimes;
+				AccumulateCollectTimes = p1.AccumulateCollectTimes;
 			}
-			if (_1.LeftSweepTimes != 0)
+			if (p1.LeftSweepTimes != 0)
 			{
-				LeftSweepTimes = _1.LeftSweepTimes;
+				LeftSweepTimes = p1.LeftSweepTimes;
 			}
-			if (_1.LeftCollectTimes != 0)
+			if (p1.LeftCollectTimes != 0)
 			{
-				LeftCollectTimes = _1.LeftCollectTimes;
+				LeftCollectTimes = p1.LeftCollectTimes;
 			}
-			SparringMatchInfos_.Add(_1.SparringMatchInfos_);
-			SMatchChallengeInfos_.Add(_1.SMatchChallengeInfos_);
-			CollectLimitOpens_.Add(_1.CollectLimitOpens_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			SparringMatchInfos_.Add(p1.SparringMatchInfos_);
+			SMatchChallengeInfos_.Add(p1.SMatchChallengeInfos_);
+			CollectLimitOpens_.Add(p1.CollectLimitOpens_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				AlreadyPassNormalLevelInfos_.AddEntriesFrom(_1, _map_AlreadyPassNormalLevelInfos_codec);
+				AlreadyPassNormalLevelInfos_.AddEntriesFrom(p1, _map_AlreadyPassNormalLevelInfos_codec);
 				break;
 			case 26u:
-				AlreadyPassChallengeLevelInfos_.AddEntriesFrom(_1, _map_AlreadyPassChallengeLevelInfos_codec);
+				AlreadyPassChallengeLevelInfos_.AddEntriesFrom(p1, _map_AlreadyPassChallengeLevelInfos_codec);
 				break;
 			case 34u:
-				LevelId2Events_.AddEntriesFrom(_1, _map_LevelId2Events_codec);
+				LevelId2Events_.AddEntriesFrom(p1, _map_LevelId2Events_codec);
 				break;
 			case 40u:
-				TodayUsedSweepTimes = _1.ReadInt32();
+				TodayUsedSweepTimes = p1.ReadInt32();
 				break;
 			case 48u:
-				TodayUsedCollectTimes = _1.ReadInt32();
+				TodayUsedCollectTimes = p1.ReadInt32();
 				break;
 			case 58u:
-				CliqueChallengeHighestScore_.AddEntriesFrom(_1, _map_CliqueChallengeHighestScore_codec);
+				CliqueChallengeHighestScore_.AddEntriesFrom(p1, _map_CliqueChallengeHighestScore_codec);
 				break;
 			case 66u:
-				EntryInfos_.AddEntriesFrom(_1, _map_EntryInfos_codec);
+				EntryInfos_.AddEntriesFrom(p1, _map_EntryInfos_codec);
 				break;
 			case 72u:
-				CurWeekEventEditTimes = _1.ReadInt32();
+				CurWeekEventEditTimes = p1.ReadInt32();
 				break;
 			case 80u:
-				AccumulateSweepTimes = _1.ReadInt32();
+				AccumulateSweepTimes = p1.ReadInt32();
 				break;
 			case 88u:
-				AccumulateCollectTimes = _1.ReadInt32();
+				AccumulateCollectTimes = p1.ReadInt32();
 				break;
 			case 96u:
-				LeftSweepTimes = _1.ReadInt32();
+				LeftSweepTimes = p1.ReadInt32();
 				break;
 			case 104u:
-				LeftCollectTimes = _1.ReadInt32();
+				LeftCollectTimes = p1.ReadInt32();
 				break;
 			case 114u:
-				SparringMatchInfos_.AddEntriesFrom(_1, _map_SparringMatchInfos_codec);
+				SparringMatchInfos_.AddEntriesFrom(p1, _map_SparringMatchInfos_codec);
 				break;
 			case 122u:
-				SMatchChallengeInfos_.AddEntriesFrom(_1, _map_SMatchChallengeInfos_codec);
+				SMatchChallengeInfos_.AddEntriesFrom(p1, _map_SMatchChallengeInfos_codec);
 				break;
 			case 130u:
-				CollectLimitOpens_.AddEntriesFrom(_1, _map_CollectLimitOpens_codec);
+				CollectLimitOpens_.AddEntriesFrom(p1, _map_CollectLimitOpens_codec);
 				break;
 			}
 		}

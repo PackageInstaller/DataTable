@@ -140,39 +140,39 @@ public class CinamachineCameraSettingData : ScriptableObject
 	{
 		get
 		{
-			string text = "Assets/GameProject/RuntimeAssets/Resources_ABS/CinamachineCameraSetting.asset";
+			string p = "Assets/GameProject/RuntimeAssets/Resources_ABS/CinamachineCameraSetting.asset";
 			if (!m_instance)
 			{
-				m_instance = ResourceManager.Instance.LoadAssetSync<CinamachineCameraSettingData>(text);
+				m_instance = ResourceManager.Instance.LoadAssetSync<CinamachineCameraSettingData>(p);
 			}
 			return m_instance;
 		}
 	}
 
-	public static void LoadFromJson(string _1)
+	public static void LoadFromJson(string p1)
 	{
 		if (!m_instance)
 		{
 			UnityEngine.Object.DestroyImmediate(m_instance);
 		}
 		m_instance = ScriptableObject.CreateInstance<CinamachineCameraSettingData>();
-		JsonUtility.FromJsonOverwrite(File.ReadAllText(_1), m_instance);
+		JsonUtility.FromJsonOverwrite(File.ReadAllText(p1), m_instance);
 		m_instance.hideFlags = HideFlags.HideAndDontSave;
 	}
 
-	public void SaveToJson(string _1)
+	public void SaveToJson(string p1)
 	{
-		UnityEngine.Debug.LogFormat("Saving game settings to {0}", _1);
-		File.WriteAllText(_1, JsonUtility.ToJson(this, prettyPrint: true));
+		UnityEngine.Debug.LogFormat("Saving game settings to {0}", p1);
+		File.WriteAllText(p1, JsonUtility.ToJson(this, prettyPrint: true));
 	}
 
-	public static void InitializeFromDefault(CinamachineCameraSettingData _1)
+	public static void InitializeFromDefault(CinamachineCameraSettingData p1)
 	{
 		if ((bool)m_instance)
 		{
 			UnityEngine.Object.DestroyImmediate(m_instance);
 		}
-		m_instance = GameObjectInstanteUtil.Instantiate(_1);
+		m_instance = GameObjectInstanteUtil.Instantiate(p1);
 		m_instance.hideFlags = HideFlags.HideAndDontSave;
 	}
 }

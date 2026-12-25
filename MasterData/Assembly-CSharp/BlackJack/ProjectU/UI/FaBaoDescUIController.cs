@@ -44,21 +44,21 @@ public class FaBaoDescUIController : UIControllerBase
 	[AutoBind("./MagicPanel/PanelGroup/Detail/TopDetail/NewImprove", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_newImprove;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdatePanel()
 	{
-		int carryId = GameStaticVar.gamePlayer._0024gwd();
+		int carryId = GameStaticVar.gamePlayer._0024ixd();
 		ConfigDataFaBaoCarry configDataFaBaoCarry = ConfigDataLoader.Instance.GetConfigDataFaBaoCarry(carryId);
-		m_itemCtrl.ShowItem(configDataFaBaoCarry, 0, 0, _1: true);
-		m_curIndex = m_confLst.FindIndex((ConfigDataFaBaoCarry configDataFaBaoCarry2) => configDataFaBaoCarry2.CarryId == carryId);
+		m_itemCtrl.ShowItem(configDataFaBaoCarry, 0, 0, p4: true);
+		m_curIndex = m_confLst.FindIndex((ConfigDataFaBaoCarry p1) => p1.CarryId == carryId);
 		m_nextIndex = m_curIndex + 1;
 		if (m_curIndex >= m_confLst.Count - 1)
 		{
-			m_nextItemCtrl.SetActiveSafely(_1: false);
+			m_nextItemCtrl.SetActiveSafely(p2: false);
 		}
 		UpdateNextCtrl();
 		m_newImprove.SetActiveSafely(FaBaoUtility.GetFabaoNewCarryId() != carryId && FaBaoUtility.GetFabaoNewCarryId() != 0);

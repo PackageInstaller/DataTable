@@ -39,9 +39,9 @@ public class PlayerCardFromation3DController : UIControllerBase
 
 	public PlayerBusinessCardInfo CardInfo { get; set; }
 
-	public void UpdateChracters(PlayerBusinessCardInfo _1)
+	public void UpdateChracters(PlayerBusinessCardInfo p1)
 	{
-		CardInfo = _1;
+		CardInfo = p1;
 		for (int i = 0; i < 5; i++)
 		{
 			CharSimplestInfo simpleInfoByIndex = GetSimpleInfoByIndex(i);
@@ -102,26 +102,26 @@ public class PlayerCardFromation3DController : UIControllerBase
 		}
 	}
 
-	private CharSimplestInfo GetSimpleInfoByIndex(int _1)
+	private CharSimplestInfo GetSimpleInfoByIndex(int p1)
 	{
 		CharSimplestInfo value = null;
-		if (CardInfo.DisplayCharacterDic.TryGetValue((BusinessCardDisPlayCharacterSite)_1, out value) && value.CharId != 0)
+		if (CardInfo.DisplayCharacterDic.TryGetValue((BusinessCardDisPlayCharacterSite)p1, out value) && value.CharId != 0)
 		{
 			return value;
 		}
 		return null;
 	}
 
-	private NormalSceneActor AddActor(int _1, int _1, int _1, Transform _1)
+	private NormalSceneActor AddActor(int p1, int p2, int p3, Transform p4)
 	{
-		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(_1, _1, _1, _1: false);
+		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(p1, p2, p4, p4: false);
 		NormalSceneActor orAddComponent = transform.gameObject.GetOrAddComponent<NormalSceneActor>();
-		orAddComponent.Initialize(_1, _1, _1);
+		orAddComponent.Initialize(p1, p3, p2);
 		transform.localPosition = Vector3.zero;
 		transform.localRotation = Quaternion.Euler(Vector3.zero);
-		UIUtility.SetColliderEnable(orAddComponent.gameObject, _1: false);
+		UIUtility.SetColliderEnable(orAddComponent.gameObject, p2: false);
 		orAddComponent.gameObject.SetLayer(LayerMask.NameToLayer("3DUI"));
-		m_newCharacterManager.AddActor(_1, orAddComponent);
+		m_newCharacterManager.AddActor(p1, orAddComponent);
 		return orAddComponent;
 	}
 }

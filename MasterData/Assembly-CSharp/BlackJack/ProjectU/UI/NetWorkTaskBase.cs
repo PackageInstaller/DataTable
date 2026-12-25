@@ -28,30 +28,30 @@ public class NetWorkTaskBase : NetWorkTransactionTask
 
 	public bool IsReloginSuccess { get; protected set; }
 
-	public NetWorkTaskBase(float _1 = 10f, bool _1 = true, bool _1 = true)
-		: base(_1, _1, _1)
+	public NetWorkTaskBase(float p1 = 10f, bool p2 = true, bool p3 = true)
+		: base(p1, p2, p3)
 	{
 		Result = -99;
 		IsReloginSuccess = false;
 		m_playerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 	}
 
-	public void SetBlockUI(bool _1)
+	public void SetBlockUI(bool p1)
 	{
-		m_blockedUI = _1;
+		m_blockedUI = p1;
 	}
 
-	public void SetAutoRetry(bool _1)
+	public void SetAutoRetry(bool p1)
 	{
-		m_autoRetry = _1;
+		m_autoRetry = p1;
 	}
 
-	public void SetDisableInput(bool _1)
+	public void SetDisableInput(bool p1)
 	{
-		m_isDisableInput = _1;
+		m_isDisableInput = p1;
 	}
 
-	protected override bool OnStart(object _1, Action<bool> _1)
+	protected override bool OnStart(object p1, Action<bool> p2)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext))
 		{
@@ -62,7 +62,7 @@ public class NetWorkTaskBase : NetWorkTransactionTask
 		{
 			LockUITask.ShowLockUI();
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -97,14 +97,14 @@ public class NetWorkTaskBase<T> : NetWorkTaskBase where T : NetWorkTaskBase<T>
 
 	protected virtual bool IsAutoShowErrorCode => true;
 
-	public void Send(Action<T> _1)
+	public void Send(Action<T> p1)
 	{
-		m_actionOnEnd = _1;
+		m_actionOnEnd = p1;
 		EventOnStop += StopCallback;
 		Start();
 	}
 
-	private void StopCallback(Task _1)
+	private void StopCallback(Task p1)
 	{
 		if (IsNetworkError)
 		{

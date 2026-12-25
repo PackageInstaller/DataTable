@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SoulPropRefineUITask(string _1) : UITask(typeof(SoulPropRefineUITask).Name)
+public sealed class SoulPropRefineUITask(string p1) : UITask(typeof(SoulPropRefineUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -43,12 +43,12 @@ public sealed class SoulPropRefineUITask(string _1) : UITask(typeof(SoulPropRefi
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SoulPropRefineUITask StartTask(long _1, UIIntent _1, Action<bool> _1 = null)
+	public static SoulPropRefineUITask StartTask(long p1, UIIntent p2, Action<bool> p3 = null)
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_ZhuhunWin_Open");
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SoulPropRefineUITask).Name);
-		uIIntentReturnable.SetParam(ParamSoulID, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) is SoulPropRefineUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(SoulPropRefineUITask).Name);
+		uIIntentReturnable.SetParam(ParamSoulID, p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) is SoulPropRefineUITask result))
 		{
 			Debug.LogError("start SoulPropRefineUITask error! ");
 			return null;
@@ -56,11 +56,11 @@ public sealed class SoulPropRefineUITask(string _1) : UITask(typeof(SoulPropRefi
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterEvent();
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -75,30 +75,30 @@ public sealed class SoulPropRefineUITask(string _1) : UITask(typeof(SoulPropRefi
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterEvent();
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	public void RegisterEvent()
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnPlayerInfoInitEnd += PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	public void UnRegisterEvent()
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void PlayerContext_OnPlayerInfoInitEnd()
@@ -134,7 +134,7 @@ public sealed class SoulPropRefineUITask(string _1) : UITask(typeof(SoulPropRefi
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		foreach (BagItem item in m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Soul))
+		foreach (BagItem item in m_playerContext.GamePlayer._0024Tud<BagItem>(ItemType.ItemType_Soul))
 		{
 			CollectSprite(list, UIUtility.GetItemIcon(item.m_itemId, item.m_type));
 		}
@@ -194,7 +194,7 @@ public sealed class SoulPropRefineUITask(string _1) : UITask(typeof(SoulPropRefi
 		StoreUITask.StopMiscUITask(typeof(SoulStoneDesTask).Name);
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(), p2: true, (UIProcess p1, bool p2) =>
 			{
 				Singleton<FunctionOpenManager>.Instance.RefreshUI(m_mainCtrl.gameObject.name);
 			});
@@ -223,28 +223,28 @@ public sealed class SoulPropRefineUITask(string _1) : UITask(typeof(SoulPropRefi
 		ReturnPrevUITask();
 	}
 
-	private void SoulPropRefineUIController_OnExplain(UIControllerBase _1)
+	private void SoulPropRefineUIController_OnExplain(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SoulPropRefine);
 	}
 
-	private void SoulPropRefine_PropSel(long _1, int _1)
+	private void SoulPropRefine_PropSel(long p1, int p2)
 	{
 		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulPropRefine))
 		{
-			string arg = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataPropertiesInfo(_1).NameStrKey);
-			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropRefineWarning1), arg), () =>
+			string arg = ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataPropertiesInfo(p2).NameStrKey);
+			MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulPropRefineWarning1), arg), () =>
 			{
-				PropSelReq(_1, _1);
+				PropSelReq(p1, p2);
 			}, () =>
 			{
 			});
 		}
 	}
 
-	public void PropSelReq(long _1, int _1)
+	public void PropSelReq(long p1, int p2)
 	{
-		SoulStoneRefineLockPropNetTask soulStoneRefineLockPropNetTask = new SoulStoneRefineLockPropNetTask(_1, _1);
+		SoulStoneRefineLockPropNetTask soulStoneRefineLockPropNetTask = new SoulStoneRefineLockPropNetTask(p1, p2);
 		soulStoneRefineLockPropNetTask.EventOnStop += (Task task) =>
 		{
 			SoulStoneRefineLockPropNetTask soulStoneRefineLockPropNetTask2 = task as SoulStoneRefineLockPropNetTask;
@@ -263,13 +263,13 @@ public sealed class SoulPropRefineUITask(string _1) : UITask(typeof(SoulPropRefi
 		soulStoneRefineLockPropNetTask.Start();
 	}
 
-	private void SoulPropRefine_PropRefine(long _1)
+	private void SoulPropRefine_PropRefine(long p1)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulPropRefine))
 		{
 			return;
 		}
-		SoulStoneRefinePropNetTask soulStoneRefinePropNetTask = new SoulStoneRefinePropNetTask(_1);
+		SoulStoneRefinePropNetTask soulStoneRefinePropNetTask = new SoulStoneRefinePropNetTask(p1);
 		soulStoneRefinePropNetTask.EventOnStop += (Task task) =>
 		{
 			SoulStoneRefinePropNetTask soulStoneRefinePropNetTask2 = task as SoulStoneRefinePropNetTask;
@@ -285,8 +285,8 @@ public sealed class SoulPropRefineUITask(string _1) : UITask(typeof(SoulPropRefi
 		soulStoneRefinePropNetTask.Start();
 	}
 
-	private void OnWatchSoulGetApproach(ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
+	private void OnWatchSoulGetApproach(ConfigDataSoulSuitInfo p1, List<SoulItemInfo> p2)
 	{
-		TongHunGetApproachUITask.StartUITask(_1, CurrentIntent, _1);
+		TongHunGetApproachUITask.StartUITask(p1, CurrentIntent, p2);
 	}
 }

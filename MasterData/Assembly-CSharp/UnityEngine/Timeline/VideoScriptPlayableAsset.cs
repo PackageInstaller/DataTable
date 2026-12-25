@@ -29,11 +29,11 @@ public class VideoScriptPlayableAsset : PlayableAsset
 	[NotKeyable]
 	public double clipInTime;
 
-	public override Playable CreatePlayable(PlayableGraph _1, GameObject _1)
+	public override Playable CreatePlayable(PlayableGraph p1, GameObject p2)
 	{
-		ScriptPlayable<VideoPlayableBehaviour> scriptPlayable = ScriptPlayable<VideoPlayableBehaviour>.Create(_1);
+		ScriptPlayable<VideoPlayableBehaviour> scriptPlayable = ScriptPlayable<VideoPlayableBehaviour>.Create(p1);
 		VideoPlayableBehaviour behaviour = scriptPlayable.GetBehaviour();
-		behaviour.videoPlayer = videoPlayer.Resolve(_1.GetResolver());
+		behaviour.videoPlayer = videoPlayer.Resolve(p1.GetResolver());
 		behaviour.videoClip = videoClip;
 		behaviour.mute = mute;
 		behaviour.loop = loop;

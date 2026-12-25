@@ -6,15 +6,15 @@ namespace BlackJack.ProjectU.Common;
 public sealed class EnchantmentScrollSelectActivityInfo : OperationalActivityInfoBase
 {
 	[CompilerGenerated]
-	private int _0024nlA;
+	private int _0024gLA;
 
 	[CompilerGenerated]
-	private int _0024NlA;
+	private int _0024GLA;
 
 	public List<int> SelectTimesRewardIndexes = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024olA;
+	private int _0024hLA;
 
 	public List<int> SelectSsrIds = new List<int>();
 
@@ -23,12 +23,12 @@ public sealed class EnchantmentScrollSelectActivityInfo : OperationalActivityInf
 		[CompilerGenerated]
 		get
 		{
-			return _0024nlA;
+			return _0024gLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nlA = value;
+			_0024gLA = value;
 		}
 	}
 
@@ -37,12 +37,12 @@ public sealed class EnchantmentScrollSelectActivityInfo : OperationalActivityInf
 		[CompilerGenerated]
 		get
 		{
-			return _0024NlA;
+			return _0024GLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NlA = value;
+			_0024GLA = value;
 		}
 	}
 
@@ -51,12 +51,12 @@ public sealed class EnchantmentScrollSelectActivityInfo : OperationalActivityInf
 		[CompilerGenerated]
 		get
 		{
-			return _0024olA;
+			return _0024hLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024olA = value;
+			_0024hLA = value;
 		}
 	}
 }

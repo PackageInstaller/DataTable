@@ -88,7 +88,7 @@ public class FengShenLearnSkillDetailUIController : UIControllerBase
 			if (m_skillDetailUIController == null)
 			{
 				m_skillDetailUIController = BattleSkillDescItemUIController.Create(m_iconParentTrans.parent.transform);
-				m_skillDetailUIController.SetActiveSafely(_1: false);
+				m_skillDetailUIController.SetActiveSafely(p2: false);
 			}
 			return m_skillDetailUIController;
 		}
@@ -101,45 +101,44 @@ public class FengShenLearnSkillDetailUIController : UIControllerBase
 			if (m_buffDetailUIController == null)
 			{
 				m_buffDetailUIController = BuffDescItemUIController.Create(m_iconParentTrans.parent.transform);
-				m_buffDetailUIController.SetActiveSafely(_1: false);
+				m_buffDetailUIController.SetActiveSafely(p2: false);
 			}
 			return m_buffDetailUIController;
 		}
 	}
 
-	public void Init(GameObject _1)
+	public void Init(GameObject p1)
 	{
-		if (!(null == _1))
+		if (!(null == p1))
 		{
-			GameObject gameObject = GameObjectUtility.CreateObject(_1, m_iconParentTrans);
-			m_itemCtrl = GameObjectUtility.AddControllerToGameObject<FengShenLearnSkillItemUIController>(gameObject);
+			GameObject p2 = GameObjectUtility.CreateObject(p1, m_iconParentTrans);
+			m_itemCtrl = GameObjectUtility.AddControllerToGameObject<FengShenLearnSkillItemUIController>(p2);
 			m_itemCtrl.UpdateItemSelectState(-1);
 			m_descText.OnLinkClick.AddListener(OnClickLinkText);
 		}
 	}
 
-	public void UpdateDetail(int _1, int _1)
+	public void UpdateDetail(int p1, int p2)
 	{
-		ConfigDataFengShenPracticeNodeInfo configDataFengShenPracticeNodeInfo = ConfigDataLoader.Instance.GetConfigDataFengShenPracticeNodeInfo(_1);
+		ConfigDataFengShenPracticeNodeInfo configDataFengShenPracticeNodeInfo = ConfigDataLoader.Instance.GetConfigDataFengShenPracticeNodeInfo(p1);
 		if (configDataFengShenPracticeNodeInfo != null)
 		{
-			m_itemCtrl.UpdateSidePanelItem(_1, _1);
-			if (FengShenGameUtil.IsLearnedPracticeNode(_1))
+			m_itemCtrl.UpdateSidePanelItem(p1, p2);
+			if (FengShenGameUtil.IsLearnedPracticeNode(p1))
 			{
-				m_taskBtnCtrl.SetActiveSafely(_1: false);
+				m_taskBtnCtrl.SetActiveSafely(p2: false);
 			}
 			else
 			{
 				int localTargetPracticeNodeId = FengShenGameUtil.GetLocalTargetPracticeNodeId();
-				m_taskBtnCtrl.SetToUIStateExtra((localTargetPracticeNodeId == _1) ? "UnLock" : "Lock");
+				m_taskBtnCtrl.SetToUIStateExtra((localTargetPracticeNodeId == p1) ? "UnLock" : "Lock");
 			}
-			string contentText = ConfigDataUtils._0024MGb(configDataFengShenPracticeNodeInfo.DescStrKey);
+			string contentText = ConfigDataUtils._0024Shb(configDataFengShenPracticeNodeInfo.DescStrKey);
 			m_descText.SetContentText(contentText);
 			if (configDataFengShenPracticeNodeInfo.UnlockFaBaoId != 0)
 			{
 				ConfigDataSkillInfo skillInfoByFaBaoId = FengShenGameUtil.GetSkillInfoByFaBaoId(configDataFengShenPracticeNodeInfo.UnlockFaBaoId);
-				SkillTypeEnum skillType = SBSectMechanismUIUtil.GetSkillType(skillInfoByFaBaoId.ID);
-				SkillUIInfo skillUIInfo = new SkillUIInfo(skillInfoByFaBaoId.ID, skillType);
+				SkillUIInfo skillUIInfo = new SkillUIInfo(p2: SBSectMechanismUIUtil.GetSkillType(skillInfoByFaBaoId.ID), p1: skillInfoByFaBaoId.ID);
 				m_typeText.text = skillUIInfo.m_typeValue;
 				m_cdText.text = skillUIInfo.m_cdValue;
 				m_selectRangeText.text = skillUIInfo.m_selectRangleValue;
@@ -147,7 +146,7 @@ public class FengShenLearnSkillDetailUIController : UIControllerBase
 			}
 			else
 			{
-				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenPassiveSkillTip);
+				string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_FengShenPassiveSkillTip);
 				m_typeText.text = text;
 				string text2 = "-";
 				m_cdText.text = text2;
@@ -157,51 +156,51 @@ public class FengShenLearnSkillDetailUIController : UIControllerBase
 			switch (configDataFengShenPracticeNodeInfo.NeedTrainingProperty.Count)
 			{
 			case 0:
-				m_understandDesc1.SetActiveSafely(_1: false);
-				m_understandDesc2.SetActiveSafely(_1: false);
-				m_understandDesc3.SetActiveSafely(_1: false);
-				m_understandDesc4.SetActiveSafely(_1: false);
+				m_understandDesc1.SetActiveSafely(p2: false);
+				m_understandDesc2.SetActiveSafely(p2: false);
+				m_understandDesc3.SetActiveSafely(p2: false);
+				m_understandDesc4.SetActiveSafely(p2: false);
 				break;
 			case 1:
 			{
-				FengShenTrainingProperty fengShenTrainingProperty10 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(0);
-				SetNeedTrainingProperty(fengShenTrainingProperty10, m_understandDesc1, m_understandValueText1);
-				m_understandDesc2.SetActiveSafely(_1: false);
-				m_understandDesc3.SetActiveSafely(_1: false);
-				m_understandDesc4.SetActiveSafely(_1: false);
+				FengShenTrainingProperty p12 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(0);
+				SetNeedTrainingProperty(p12, m_understandDesc1, m_understandValueText1);
+				m_understandDesc2.SetActiveSafely(p2: false);
+				m_understandDesc3.SetActiveSafely(p2: false);
+				m_understandDesc4.SetActiveSafely(p2: false);
 				break;
 			}
 			case 2:
 			{
-				FengShenTrainingProperty fengShenTrainingProperty8 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(0);
-				FengShenTrainingProperty fengShenTrainingProperty9 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(1);
-				SetNeedTrainingProperty(fengShenTrainingProperty8, m_understandDesc1, m_understandValueText1);
-				SetNeedTrainingProperty(fengShenTrainingProperty9, m_understandDesc2, m_understandValueText2);
-				m_understandDesc3.SetActiveSafely(_1: false);
-				m_understandDesc4.SetActiveSafely(_1: false);
+				FengShenTrainingProperty p10 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(0);
+				FengShenTrainingProperty p11 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(1);
+				SetNeedTrainingProperty(p10, m_understandDesc1, m_understandValueText1);
+				SetNeedTrainingProperty(p11, m_understandDesc2, m_understandValueText2);
+				m_understandDesc3.SetActiveSafely(p2: false);
+				m_understandDesc4.SetActiveSafely(p2: false);
 				break;
 			}
 			case 3:
 			{
-				FengShenTrainingProperty fengShenTrainingProperty5 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(0);
-				FengShenTrainingProperty fengShenTrainingProperty6 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(1);
-				FengShenTrainingProperty fengShenTrainingProperty7 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(2);
-				SetNeedTrainingProperty(fengShenTrainingProperty5, m_understandDesc1, m_understandValueText1);
-				SetNeedTrainingProperty(fengShenTrainingProperty6, m_understandDesc2, m_understandValueText2);
-				SetNeedTrainingProperty(fengShenTrainingProperty7, m_understandDesc3, m_understandValueText3);
-				m_understandDesc4.SetActiveSafely(_1: false);
+				FengShenTrainingProperty p7 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(0);
+				FengShenTrainingProperty p8 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(1);
+				FengShenTrainingProperty p9 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(2);
+				SetNeedTrainingProperty(p7, m_understandDesc1, m_understandValueText1);
+				SetNeedTrainingProperty(p8, m_understandDesc2, m_understandValueText2);
+				SetNeedTrainingProperty(p9, m_understandDesc3, m_understandValueText3);
+				m_understandDesc4.SetActiveSafely(p2: false);
 				break;
 			}
 			case 4:
 			{
-				FengShenTrainingProperty fengShenTrainingProperty = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(0);
-				FengShenTrainingProperty fengShenTrainingProperty2 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(1);
-				FengShenTrainingProperty fengShenTrainingProperty3 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(2);
-				FengShenTrainingProperty fengShenTrainingProperty4 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(3);
-				SetNeedTrainingProperty(fengShenTrainingProperty, m_understandDesc1, m_understandValueText1);
-				SetNeedTrainingProperty(fengShenTrainingProperty2, m_understandDesc2, m_understandValueText2);
-				SetNeedTrainingProperty(fengShenTrainingProperty3, m_understandDesc3, m_understandValueText3);
-				SetNeedTrainingProperty(fengShenTrainingProperty4, m_understandDesc4, m_understandValueText4);
+				FengShenTrainingProperty p3 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(0);
+				FengShenTrainingProperty p4 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(1);
+				FengShenTrainingProperty p5 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(2);
+				FengShenTrainingProperty p6 = configDataFengShenPracticeNodeInfo.NeedTrainingProperty.get_Item(3);
+				SetNeedTrainingProperty(p3, m_understandDesc1, m_understandValueText1);
+				SetNeedTrainingProperty(p4, m_understandDesc2, m_understandValueText2);
+				SetNeedTrainingProperty(p5, m_understandDesc3, m_understandValueText3);
+				SetNeedTrainingProperty(p6, m_understandDesc4, m_understandValueText4);
 				break;
 			}
 			default:
@@ -209,31 +208,31 @@ public class FengShenLearnSkillDetailUIController : UIControllerBase
 				break;
 			}
 			m_teamExpValueText.text = "+" + configDataFengShenPracticeNodeInfo.AddTeamExp;
-			if (FengShenGameUtil.CanPracticeTargetNode(_1))
+			if (FengShenGameUtil.CanPracticeTargetNode(p1))
 			{
-				m_confirmCtrl.SetToUIStateExtra("Normal", true);
+				m_confirmCtrl.SetToUIStateExtra("Normal", p2: true);
 			}
-			else if (FengShenGameUtil.IsLearnedPracticeNode(_1))
+			else if (FengShenGameUtil.IsLearnedPracticeNode(p1))
 			{
-				m_confirmCtrl.SetToUIStateExtra("UnLock", true);
+				m_confirmCtrl.SetToUIStateExtra("UnLock", p2: true);
 			}
 			else
 			{
-				m_confirmCtrl.SetToUIStateExtra("Gray", true);
+				m_confirmCtrl.SetToUIStateExtra("Gray", p2: true);
 			}
 		}
 	}
 
-	private void SetNeedTrainingProperty(FengShenTrainingProperty _1, CommonUIStateController _1, Text _1)
+	private void SetNeedTrainingProperty(FengShenTrainingProperty p1, CommonUIStateController p2, Text p3)
 	{
-		_1.SetActiveSafely(_1: true);
-		_1.SetToUIStateExtra(GetPropertyUIStateNameByType(_1.Type));
-		_1.text = UIUtility.GetNumberStr(FengShenGameUtil.GetPropertyValueByType(_1.Type), _1.Value);
+		p2.SetActiveSafely(p2: true);
+		p2.SetToUIStateExtra(GetPropertyUIStateNameByType(p1.Type));
+		p3.text = UIUtility.GetNumberStr(FengShenGameUtil.GetPropertyValueByType(p1.Type), p1.Value);
 	}
 
-	private string GetPropertyUIStateNameByType(FengShenTrainingPropertyType _1)
+	private string GetPropertyUIStateNameByType(FengShenTrainingPropertyType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			FengShenTrainingPropertyType.FengShenTrainingPropertyType_Command => "Wuli", 
 			FengShenTrainingPropertyType.FengShenTrainingPropertyType_Intellect => "Minjie", 
@@ -243,15 +242,15 @@ public class FengShenLearnSkillDetailUIController : UIControllerBase
 		};
 	}
 
-	private void OnClickLinkText(string _1, string _1)
+	private void OnClickLinkText(string p1, string p2)
 	{
-		if (int.TryParse(_1, out var result))
+		if (int.TryParse(p2, out var result))
 		{
-			if (_1 == "skill")
+			if (p1 == "skill")
 			{
-				SkillDetailUIController.UpdateSkillInfoWithId(result, SkillTypeEnum.PositiveSkill, _1: false);
+				SkillDetailUIController.UpdateSkillInfoWithId(result, SkillTypeEnum.PositiveSkill, p3: false);
 			}
-			else if (_1 == "buff")
+			else if (p1 == "buff")
 			{
 				BuffDetailUIController.UpdateAndShow(result);
 			}

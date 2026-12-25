@@ -8,11 +8,11 @@ public class CampCharMaterial : MonoBehaviour
 
 	public Renderer mRenderer;
 
-	public void SwitchMat(int _1)
+	public void SwitchMat(int p1)
 	{
-		if (Mats != null && !(mRenderer == null) && _1 >= 0 && _1 < Mats.Length)
+		if (Mats != null && !(mRenderer == null) && p1 >= 0 && p1 < Mats.Length)
 		{
-			mRenderer.material = Mats[_1];
+			mRenderer.material = Mats[p1];
 		}
 	}
 }

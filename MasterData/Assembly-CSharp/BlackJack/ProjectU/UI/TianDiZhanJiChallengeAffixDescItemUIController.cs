@@ -22,12 +22,12 @@ public class TianDiZhanJiChallengeAffixDescItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void RefreshView(int _1)
+	public void RefreshView(int p1)
 	{
-		ConfigDataAffixInfo configDataAffixInfo = ConfigDataLoader.Instance.GetConfigDataAffixInfo(_1);
-		int num = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiAffixScoreInfo(_1).ScoreMulti / 100;
+		ConfigDataAffixInfo configDataAffixInfo = ConfigDataLoader.Instance.GetConfigDataAffixInfo(p1);
+		int num = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiAffixScoreInfo(p1).ScoreMulti / 100;
 		m_scoreText.text = $"+{num}%";
-		m_descText.text = ConfigDataUtils._0024MGb(configDataAffixInfo.DescStrKey);
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataAffixInfo.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataAffixInfo.DescStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataAffixInfo.NameStrKey);
 	}
 }

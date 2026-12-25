@@ -2640,9 +2640,9 @@
     "HeadSignState": "Special",
     "SmallIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/Hero1095_Skin01_Card.png@Hero1095_Skin01_Card",
     "PutInIdentityTag": 109501,
-    "NameStrKey": "ST:272544",
+    "NameStrKey": "ST:272598",
     "SourceStrKey": "ST:75863",
-    "DescStrKey": "ST:272545",
+    "DescStrKey": "ST:272599",
     "HeadSignNameStrKey": "ST:60819",
     "StoreLabelNameStrKey": "ST:60819"
   },
@@ -2667,9 +2667,9 @@
     "SmallIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/Hero1095_Skin01_Card.png@Hero1095_Skin01_Card",
     "MissionId": 22110528,
     "PutInIdentityTag": 109501,
-    "NameStrKey": "ST:272544",
+    "NameStrKey": "ST:272598",
     "SourceStrKey": "ST:75863",
-    "DescStrKey": "ST:272545",
+    "DescStrKey": "ST:272599",
     "HeadSignNameStrKey": "ST:60819",
     "StoreLabelNameStrKey": "ST:60819"
   },
@@ -4032,7 +4032,7 @@
     "SmallIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/Hero1156_Skin02_Card.png@Hero1156_Skin02_Card",
     "NameStrKey": "ST:270753",
     "SourceStrKey": "ST:160328",
-    "DescStrKey": "ST:273787",
+    "DescStrKey": "ST:273783",
     "HeadSignNameStrKey": "ST:198676"
   },
   {
@@ -4898,6 +4898,20 @@
     "StoreLabelNameStrKey": "ST:60819"
   },
   {
+    "ID": 140102,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/Hero1401_Skin02_Card.png@Hero1401_Skin02_Card",
+    "OpenGMT": "2027/1/6 10:00:00",
+    "HeadResPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/HeroSkinItemHead_4.prefab",
+    "HeadSignResPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/BoardGroupPrefab_2.prefab",
+    "SmallIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/Hero1401_Skin02_Card.png@Hero1401_Skin02_Card",
+    "SubTabIndex": 2,
+    "NameStrKey": "ST:274202",
+    "SourceStrKey": "ST:160328",
+    "DescStrKey": "ST:274205",
+    "HeadSignNameStrKey": "ST:198676",
+    "StoreLabelNameStrKey": "ST:218220"
+  },
+  {
     "ID": 140200,
     "IsForceShow": true,
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/PVPSkinImage/Hero1402_Card.png@Hero1402_Card",
@@ -5751,9 +5765,9 @@
     "SmallIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/Hero2027_Skin02_Card.png@Hero2027_Skin02_Card",
     "PutInIdentityTag": 202702,
     "SubTabIndex": 1,
-    "NameStrKey": "ST:273293",
+    "NameStrKey": "ST:273169",
     "SourceStrKey": "ST:65864",
-    "DescStrKey": "ST:273972",
+    "DescStrKey": "ST:275800",
     "HeadSignNameStrKey": "ST:125665",
     "StoreLabelNameStrKey": "ST:125665"
   },
@@ -5778,9 +5792,9 @@
     "SmallIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/Hero2027_Skin03_Card.png@Hero2027_Skin03_Card",
     "MissionId": 22110527,
     "PutInIdentityTag": 202702,
-    "NameStrKey": "ST:273293",
-    "SourceStrKey": "ST:273325",
-    "DescStrKey": "ST:273972",
+    "NameStrKey": "ST:273169",
+    "SourceStrKey": "ST:273257",
+    "DescStrKey": "ST:275800",
     "HeadSignNameStrKey": "ST:125665",
     "StoreLabelNameStrKey": "ST:125665"
   },
@@ -5896,6 +5910,52 @@
     "NameStrKey": "ST:269158",
     "SourceStrKey": "ST:75863",
     "DescStrKey": "ST:269160",
+    "HeadSignNameStrKey": "ST:60819",
+    "StoreLabelNameStrKey": "ST:60819"
+  },
+  {
+    "ID": 203400,
+    "IsForceShow": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/PVPSkinImage/Hero2034_Card.png@Hero2034_Card",
+    "HeadResPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/HeroSkinItemHead_9.prefab",
+    "SmallIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/PVPSkinImage/Hero2034_Card@Hero2034_Card",
+    "NameStrKey": "ST:65863",
+    "SourceStrKey": "ST:65863"
+  },
+  {
+    "ID": 203401,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/Hero2034_Skin01_Card.png@Hero2034_Skin01_Card",
+    "OpenGMT": "2026/12/16 1:00:00",
+    "HeadResPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/HeroSkinItemHead_3.prefab",
+    "HeadSignResPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/BoardGroupPrefab_1.prefab",
+    "HeadSignState": "Special",
+    "SmallIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/Hero2034_Skin01_Card.png@Hero2034_Skin01_Card",
+    "NameStrKey": "ST:274204",
+    "SourceStrKey": "ST:75863",
+    "DescStrKey": "ST:274207",
+    "HeadSignNameStrKey": "ST:60819",
+    "StoreLabelNameStrKey": "ST:60819"
+  },
+  {
+    "ID": 203600,
+    "IsForceShow": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/PVPSkinImage/Hero2036_Card.png@Hero2036_Card",
+    "HeadResPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/HeroSkinItemHead_9.prefab",
+    "SmallIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/PVPSkinImage/Hero2036_Card@Hero2036_Card",
+    "NameStrKey": "ST:65863",
+    "SourceStrKey": "ST:65863"
+  },
+  {
+    "ID": 203601,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/Hero2036_Skin01_Card.png@Hero2036_Skin01_Card",
+    "OpenGMT": "2026/12/16 1:00:00",
+    "HeadResPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/HeroSkinItemHead_3.prefab",
+    "HeadSignResPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/BoardGroupPrefab_1.prefab",
+    "HeadSignState": "Special",
+    "SmallIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroSkin01_ABS/Hero2036_Skin01_Card.png@Hero2036_Skin01_Card",
+    "NameStrKey": "ST:274203",
+    "SourceStrKey": "ST:75863",
+    "DescStrKey": "ST:274206",
     "HeadSignNameStrKey": "ST:60819",
     "StoreLabelNameStrKey": "ST:60819"
   },
@@ -6165,7 +6225,7 @@
     "SourceStrKey": "ST:65864",
     "HeadSignNameStrKey": "ST:125665",
     "StoreLabelNameStrKey": "ST:125665",
-    "PeakLabelDescStrKey": "ST:273973"
+    "PeakLabelDescStrKey": "ST:275801"
   },
   {
     "ID": 250903,
@@ -6193,7 +6253,7 @@
     "SourceStrKey": "ST:266133",
     "HeadSignNameStrKey": "ST:125665",
     "StoreLabelNameStrKey": "ST:125665",
-    "PeakLabelDescStrKey": "ST:273973"
+    "PeakLabelDescStrKey": "ST:275801"
   },
   {
     "ID": 251000,

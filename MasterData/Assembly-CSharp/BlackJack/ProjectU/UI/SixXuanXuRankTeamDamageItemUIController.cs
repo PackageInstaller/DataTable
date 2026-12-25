@@ -68,28 +68,28 @@ public class SixXuanXuRankTeamDamageItemUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateView(ConfigDataSixXuanXuLevelInfo _1, SixXuanXuChallengeRecordInfo _1)
+	public void UpdateView(ConfigDataSixXuanXuLevelInfo p1, SixXuanXuChallengeRecordInfo p2)
 	{
-		m_nameText.SetTextSafely(GetLevelTitle(_1));
-		m_damageText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1?.Damage ?? 0));
-		List<CharSimpleInfo> list = _1?.CharInfos;
+		m_nameText.SetTextSafely(GetLevelTitle(p1));
+		m_damageText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(p2?.Damage ?? 0));
+		List<CharSimpleInfo> list = p2?.CharInfos;
 		for (int i = 0; i < m_heroCtrls.Count; i++)
 		{
-			CharSimpleInfo charSimpleInfo = ((list != null && i < list.Count) ? list.get_Item(i) : null);
-			m_heroCtrls.get_Item(i).UpdateView(charSimpleInfo);
+			CharSimpleInfo p3 = ((list != null && i < list.Count) ? list.get_Item(i) : null);
+			m_heroCtrls.get_Item(i).UpdateView(p3);
 		}
 	}
 
-	private string GetLevelTitle(ConfigDataSixXuanXuLevelInfo _1)
+	private string GetLevelTitle(ConfigDataSixXuanXuLevelInfo p1)
 	{
-		return SixXuanXuUtil.GetLevelName(_1);
+		return SixXuanXuUtil.GetLevelName(p1);
 	}
 
-	private void OnHeroItemClick(CharSimpleInfo _1)
+	private void OnHeroItemClick(CharSimpleInfo p1)
 	{
 		if (EventOnHeroItemClick != null)
 		{
-			EventOnHeroItemClick(_1);
+			EventOnHeroItemClick(p1);
 		}
 	}
 }

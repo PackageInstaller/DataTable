@@ -156,30 +156,30 @@ public class MiniFishMainUIController : UIControllerBase
 	[AutoBind("./DetailPanel/DownItems/FishingRod/ShowState", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_showState;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void ShowView(ConfigDataFishLevelInfo _1, ConfigDataFishMapInfo _1)
+	public void ShowView(ConfigDataFishLevelInfo p1, ConfigDataFishMapInfo p2)
 	{
-		m_levelConf = _1;
-		m_mapInfoConf = _1;
+		m_levelConf = p1;
+		m_mapInfoConf = p2;
 		ShowFishList();
 		ShowScore();
 	}
 
-	public void ShowFishFly(Transform _1, ConfigDataFishInfo _1, Action _1)
+	public void ShowFishFly(Transform p1, ConfigDataFishInfo p2, Action p3)
 	{
-		bool _2 = false;
-		FishGameFlyItemCtrl ctrl = m_fishFlyPool.Allocate(out _2);
-		ctrl.Show(_1, _1, () =>
+		bool p4 = false;
+		FishGameFlyItemCtrl ctrl = m_fishFlyPool.Allocate(out p4);
+		ctrl.Show(p1, p2, () =>
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
-			ctrl.SetActiveSafely(_1: false);
+			ctrl.SetActiveSafely(p2: false);
 		});
 	}
 
@@ -193,17 +193,17 @@ public class MiniFishMainUIController : UIControllerBase
 		m_roundGroup.SetToUIStateExtra("Round");
 	}
 
-	public void ShowFishRod(Vector3 _1)
+	public void ShowFishRod(Vector3 p1)
 	{
-		m_showState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_showState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			m_showState.SetToUIStateExtra("Close", true);
+			m_showState.SetToUIStateExtra("Close", p2: true);
 		});
-		if (_1.x <= 240f)
+		if (p1.x <= 240f)
 		{
 			m_fishingRod.SetToUIStateExtra("CurvedLeft");
 		}
-		else if (_1.x > 700f)
+		else if (p1.x > 700f)
 		{
 			m_fishingRod.SetToUIStateExtra("CurvedRight");
 		}
@@ -217,9 +217,9 @@ public class MiniFishMainUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_fishList.Setup(m_itemFish.gameObject, m_fishGroup);
-		m_itemFish.SetActiveSafely(_1: false);
-		m_prefab.SetActiveSafely(_1: false);
-		m_reward.SetActiveSafely(_1: false);
+		m_itemFish.SetActiveSafely(p2: false);
+		m_prefab.SetActiveSafely(p2: false);
+		m_reward.SetActiveSafely(p2: false);
 		AddGridCtrl(m_5x4, 5, 4);
 		AddGridCtrl(m_6x4, 6, 4);
 		AddGridCtrl(m_7x4, 7, 4);
@@ -231,17 +231,17 @@ public class MiniFishMainUIController : UIControllerBase
 		m_stateCtrls.Add(m_itemType2_02);
 		m_catAnimator.enabled = false;
 		m_fishFlyPool.Setup(m_fishFly.gameObject, m_fishFlyDummy);
-		m_fishFly.SetActiveSafely(_1: false);
+		m_fishFly.SetActiveSafely(p2: false);
 	}
 
-	private void AddGridCtrl(GameObject _1, int _1, int _1)
+	private void AddGridCtrl(GameObject p1, int p2, int p3)
 	{
-		MiniFishGridUICtrl miniFishGridUICtrl = GameObjectUtility.AddControllerToGameObject<MiniFishGridUICtrl>(_1);
-		miniFishGridUICtrl.Init(_1, _1, m_gridItem, m_item.gameObject);
+		MiniFishGridUICtrl miniFishGridUICtrl = GameObjectUtility.AddControllerToGameObject<MiniFishGridUICtrl>(p1);
+		miniFishGridUICtrl.Init(p2, p3, m_gridItem, m_item.gameObject);
 		m_grid.Add(miniFishGridUICtrl);
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		m_textNun.text = ((int)Singleton<FishGameContext>.Instance.GetLeftTime()).ToString();
 		m_textNun.color = ((Singleton<FishGameContext>.Instance.GetLeftTime() < 30f) ? Color.red : Color.white);
@@ -263,23 +263,23 @@ public class MiniFishMainUIController : UIControllerBase
 			{
 				return;
 			}
-			m_roundGroup.SetActiveSafely(_1: false);
+			m_roundGroup.SetActiveSafely(p2: false);
 			foreach (MiniFishGridUICtrl item in m_grid)
 			{
-				item.Tick(_1);
+				item.Tick(p1);
 			}
 		}
 	}
 
 	public void ShowState()
 	{
-		m_switchState.SetToUIStateExtra((Singleton<FishGameContext>.Instance.GetFishStatus == FishStatus.Normal) ? "Fish" : "Reward", false, false);
-		m_showState.SetToUIStateExtra("Close", true);
+		m_switchState.SetToUIStateExtra((Singleton<FishGameContext>.Instance.GetFishStatus == FishStatus.Normal) ? "Fish" : "Reward", p2: false, p3: false);
+		m_showState.SetToUIStateExtra("Close", p2: true);
 		if (Singleton<FishGameContext>.Instance.GetFishStatus == FishStatus.Normal)
 		{
 			foreach (CommonUIStateController stateCtrl in m_stateCtrls)
 			{
-				stateCtrl.SetActiveSafely(_1: false);
+				stateCtrl.SetActiveSafely(p2: false);
 			}
 			return;
 		}
@@ -305,19 +305,19 @@ public class MiniFishMainUIController : UIControllerBase
 		m_aimScoreText.text = Singleton<FishGameContext>.Instance.FishLevelConf.AimScore.ToString();
 		m_reach.SetActiveSafely(Singleton<FishGameContext>.Instance.m_score >= Singleton<FishGameContext>.Instance.FishLevelConf.AimScore);
 		FishStatus getFishStatus = Singleton<FishGameContext>.Instance.GetFishStatus;
-		m_reward.SetActiveSafely(_1: false);
+		m_reward.SetActiveSafely(p2: false);
 		if (getFishStatus == FishStatus.FishPower)
 		{
-			m_reward.SetActiveSafely(_1: true);
+			m_reward.SetActiveSafely(p2: true);
 			float num = ((float)Singleton<FishGameContext>.Instance.FishLevelConf.FishScoreTime - Singleton<FishGameContext>.Instance.m_fishValTime) / (float)Singleton<FishGameContext>.Instance.FishLevelConf.FishScoreTime;
 			m_fishValNum.text = Singleton<FishGameContext>.Instance.m_fishValScore.ToString();
 			m_imageFilled.fillAmount = num;
 			AniPercent(m_item1Ani, num);
 		}
-		m_catAnimator.SetActiveSafely(_1: false);
+		m_catAnimator.SetActiveSafely(p2: false);
 		if (Singleton<FishGameContext>.Instance.FishLevelConf.FishScore > 0)
 		{
-			m_catAnimator.SetActiveSafely(_1: true);
+			m_catAnimator.SetActiveSafely(p2: true);
 			float num2 = Singleton<FishGameContext>.Instance.FishLevelConf.FishScore;
 			float num3 = (float)Singleton<FishGameContext>.Instance.m_fishValScore / num2;
 			m_imageFishFill.fillAmount = ((num3 < 1f) ? num3 : 1f);
@@ -325,12 +325,12 @@ public class MiniFishMainUIController : UIControllerBase
 		}
 	}
 
-	private void AniPercent(Animator _1, float _1)
+	private void AniPercent(Animator p1, float p2)
 	{
-		AnimatorClipInfo[] currentAnimatorClipInfo = _1.GetCurrentAnimatorClipInfo(0);
+		AnimatorClipInfo[] currentAnimatorClipInfo = p1.GetCurrentAnimatorClipInfo(0);
 		if (currentAnimatorClipInfo != null && currentAnimatorClipInfo.Length != 0 && currentAnimatorClipInfo[0].clip != null)
 		{
-			currentAnimatorClipInfo[0].clip.SampleAnimation(_1.gameObject, _1);
+			currentAnimatorClipInfo[0].clip.SampleAnimation(p1.gameObject, p2);
 		}
 		else
 		{
@@ -372,18 +372,18 @@ public class MiniFishMainUIController : UIControllerBase
 		}
 		foreach (KeyValuePair<ConfigDataFishInfo, int> item2 in dictionary)
 		{
-			bool  = false;
-			m_fishList.Allocate(out ).ShowView(item2.Key, item2.Value);
+			bool p = false;
+			m_fishList.Allocate(out p).ShowView(item2.Key, item2.Value);
 		}
 	}
 
-	public void ShowGetFishAni(ConfigDataFishInfo _1)
+	public void ShowGetFishAni(ConfigDataFishInfo p1)
 	{
 		List<MiniFishItemUICtrl> list = m_fishList.GetList();
 		MiniFishItemUICtrl miniFishItemUICtrl = null;
 		foreach (MiniFishItemUICtrl item in list)
 		{
-			if (item.gameObject.activeSelf && item.m_fishInfo.Equals(_1))
+			if (item.gameObject.activeSelf && item.m_fishInfo.Equals(p1))
 			{
 				miniFishItemUICtrl = item;
 			}

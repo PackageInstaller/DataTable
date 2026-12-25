@@ -12,133 +12,133 @@ public static class ListExtensions
 
 		private readonly bool reverse;
 
-		public ComparisonComparer(Func<T, T, int> _1, bool _1 = false)
+		public ComparisonComparer(Func<T, T, int> p1, bool p2 = false)
 		{
-			if (_1 == null)
+			if (p1 == null)
 			{
 				throw new ArgumentNullException("comparison");
 			}
-			comparison = _1.Invoke;
-			reverse = _1;
+			comparison = p1.Invoke;
+			reverse = p2;
 		}
 
-		public int Compare(T _1, T _1)
+		public int Compare(T p1, T p2)
 		{
 			if (!reverse)
 			{
-				return comparison(_1, _1);
+				return comparison(p1, p2);
 			}
-			return comparison(_1, _1);
+			return comparison(p2, p1);
 		}
 	}
 
-	public static void Remove<T>(this List<T> _1, Predicate<T> _1)
+	public static void Remove<T>(this List<T> p1, Predicate<T> p2)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (_1(_1.get_Item(i)))
+			if (p2(p1.get_Item(i)))
 			{
-				_1.RemoveAt(i);
+				p1.RemoveAt(i);
 				break;
 			}
 		}
 	}
 
-	public static int InsertInOrder<T>(this List<T> _1, T _1, bool _1 = true, bool _1 = false)
+	public static int InsertInOrder<T>(this List<T> p1, T p2, bool p3 = true, bool p4 = false)
 	{
-		int num = _1.BinarySearch(_1, (T x, T y) => Comparer<T>.Default.Compare(x, y), _1);
+		int num = p1.BinarySearch(p2, (T x, T y) => Comparer<T>.Default.Compare(x, y), p4);
 		if (num < 0)
 		{
 			num = ~num;
-			_1.Insert(num, _1);
+			p1.Insert(num, p2);
 		}
-		else if (!_1)
+		else if (!p3)
 		{
-			_1.Insert(num, _1);
+			p1.Insert(num, p2);
 		}
 		return num;
 	}
 
-	public static int InsertInOrder<T>(this List<T> _1, T _1, Func<T, T, int> _1, bool _1 = true)
+	public static int InsertInOrder<T>(this List<T> p1, T p2, Func<T, T, int> p3, bool p4 = true)
 	{
-		int num = _1.BinarySearch(_1, _1);
+		int num = p1.BinarySearch(p2, p3);
 		if (num < 0)
 		{
 			num = ~num;
-			_1.Insert(num, _1);
+			p1.Insert(num, p2);
 		}
-		else if (!_1)
+		else if (!p4)
 		{
-			_1.Insert(num, _1);
+			p1.Insert(num, p2);
 		}
 		return num;
 	}
 
-	public static int BinarySearch<T>(this List<T> _1, T _1, Func<T, T, int> _1 = null, bool _1 = false)
+	public static int BinarySearch<T>(this List<T> p1, T p2, Func<T, T, int> p3 = null, bool p4 = false)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
-			return _1.BinarySearch(_1, (T x, T y) => Comparer<T>.Default.Compare(x, y), _1);
+			return p1.BinarySearch(p2, (T x, T y) => Comparer<T>.Default.Compare(x, y), p4);
 		}
-		return _1.BinarySearch(_1, new ComparisonComparer<T>(_1, _1));
+		return p1.BinarySearch(p2, new ComparisonComparer<T>(p3, p4));
 	}
 
-	public static void AddUnique<T>(this List<T> _1, T _1)
+	public static void AddUnique<T>(this List<T> p1, T p2)
 	{
-		int num = _1.BinarySearch(_1);
+		int num = p1.BinarySearch(p2);
 		if (num < 0)
 		{
-			_1.Insert(~num, _1);
+			p1.Insert(~num, p2);
 		}
 	}
 
-	public static void AddRangeUnique<T>(this List<T> _1, List<T> _1)
+	public static void AddRangeUnique<T>(this List<T> p1, List<T> p2)
 	{
-		foreach (T item in _1)
+		foreach (T item in p2)
 		{
-			_1.AddUnique(item);
+			p1.AddUnique(item);
 		}
 	}
 
-	public static string ToVisualString(List<int> _1, char _1 = ',')
+	public static string ToVisualString(List<int> p1, char p2 = ',')
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			stringBuilder.Append(item);
-			stringBuilder.Append(_1);
+			stringBuilder.Append(p2);
 		}
 		return stringBuilder.ToString();
 	}
 
-	public static bool Replace<T>(this List<T> _1, T _1, T _1)
+	public static bool Replace<T>(this List<T> p1, T p2, T p3)
 	{
-		int num = _1.IndexOf(_1);
+		int num = p1.IndexOf(p2);
 		if (num < 0)
 		{
 			return false;
 		}
-		_1.set_Item(num, _1);
+		p1.set_Item(num, p3);
 		return true;
 	}
 
-	public static void FitToSize<T>(this List<T> _1, int _1, T _1)
+	public static void FitToSize<T>(this List<T> p1, int p2, T p3)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			while (_1.Count < _1)
+			while (p1.Count < p2)
 			{
-				_1.Add(_1);
+				p1.Add(p3);
 			}
 		}
 	}
 
-	public static List<T> ListExcept<T>(this List<T> _1, List<T> _1)
+	public static List<T> ListExcept<T>(this List<T> p1, List<T> p2)
 	{
 		bool flag = false;
-		foreach (T item in _1)
+		foreach (T item in p1)
 		{
-			if (_1.Contains(item))
+			if (p2.Contains(item))
 			{
 				flag = true;
 				break;
@@ -146,12 +146,12 @@ public static class ListExtensions
 		}
 		if (!flag)
 		{
-			return _1;
+			return p1;
 		}
 		List<T> list = new List<T>();
-		foreach (T item2 in _1)
+		foreach (T item2 in p1)
 		{
-			if (!_1.Contains(item2))
+			if (!p2.Contains(item2))
 			{
 				list.Add(item2);
 			}

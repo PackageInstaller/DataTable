@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateDamageInfo
 {
 	[CompilerGenerated]
-	private int _0024ATA;
+	private int _0024TTA;
 
 	[CompilerGenerated]
-	private int _0024bTA;
+	private int _0024uTA;
 
 	[CompilerGenerated]
-	private Grid2D _0024BTA;
+	private Grid2D _0024UTA;
 
 	[CompilerGenerated]
-	private int _0024cTA;
+	private int _0024vTA;
 
 	public int Damage
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ATA;
+			return _0024TTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ATA = value;
+			_0024TTA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class TearlessGateDamageInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bTA;
+			return _0024uTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bTA = value;
+			_0024uTA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class TearlessGateDamageInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BTA;
+			return _0024UTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BTA = value;
+			_0024UTA = value;
 		}
 	}
 
@@ -63,22 +63,22 @@ public class TearlessGateDamageInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cTA;
+			return _0024vTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cTA = value;
+			_0024vTA = value;
 		}
 	}
 
-	public void _0024ymb(TearlessGateDamageResultFlag _1)
+	public void _0024enb(TearlessGateDamageResultFlag p1)
 	{
-		DamageFlag |= (int)_1;
+		DamageFlag |= (int)p1;
 	}
 
-	public bool _0024Ymb(TearlessGateDamageResultFlag _1)
+	public bool _0024Enb(TearlessGateDamageResultFlag p1)
 	{
-		return TearlessGateHelper._0024lMb(DamageFlag, _1);
+		return TearlessGateHelper._0024rnb(DamageFlag, p1);
 	}
 }

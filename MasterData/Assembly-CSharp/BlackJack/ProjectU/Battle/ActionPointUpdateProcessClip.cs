@@ -16,8 +16,8 @@ public class ActionPointUpdateProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		int num = actionProcessActionPointUpdate.m_owner._0024AFC();
-		Singleton<EventManager>.Instance._0024VNb(EventID.UpdateSceneActorBloodValue, num);
+		int p = actionProcessActionPointUpdate.m_owner._0024wgC();
+		Singleton<EventManager>.Instance._0024BOb(EventID.UpdateSceneActorBloodValue, p);
 		End();
 	}
 }

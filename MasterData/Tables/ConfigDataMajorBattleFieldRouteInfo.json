@@ -1,0 +1,412 @@
+[
+  {
+    "ID": 1001000401,
+    "MapId": 1001,
+    "FromGridId": 10010004,
+    "ToGridId": 10010005,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001000501,
+    "MapId": 1001,
+    "FromGridId": 10010005,
+    "ToGridId": 10010007,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001010101,
+    "MapId": 1001,
+    "FromGridId": 10010101,
+    "ToGridId": 10010102,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001010202,
+    "MapId": 1001,
+    "FromGridId": 10010102,
+    "ToGridId": 10010103,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both"
+  },
+  {
+    "ID": 1001010301,
+    "MapId": 1001,
+    "FromGridId": 10010103,
+    "ToGridId": 10010104,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001010401,
+    "MapId": 1001,
+    "FromGridId": 10010104,
+    "ToGridId": 10010105,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001010501,
+    "MapId": 1001,
+    "FromGridId": 10010105,
+    "ToGridId": 10010005,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001010502,
+    "MapId": 1001,
+    "FromGridId": 10010105,
+    "ToGridId": 10010205,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001020101,
+    "MapId": 1001,
+    "FromGridId": 10010201,
+    "ToGridId": 10010101,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001020102,
+    "MapId": 1001,
+    "FromGridId": 10010201,
+    "ToGridId": 10010301,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001020701,
+    "MapId": 1001,
+    "FromGridId": 10010207,
+    "ToGridId": 10010205,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_FromTo",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001030001,
+    "MapId": 1001,
+    "FromGridId": 10010300,
+    "ToGridId": 10010301,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001030101,
+    "MapId": 1001,
+    "FromGridId": 10010301,
+    "ToGridId": 10010302,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001030301,
+    "MapId": 1001,
+    "FromGridId": 10010303,
+    "ToGridId": 10010103,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_FromTo"
+  },
+  {
+    "ID": 1001030701,
+    "MapId": 1001,
+    "FromGridId": 10010307,
+    "ToGridId": 10010207,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001030702,
+    "MapId": 1001,
+    "FromGridId": 10010307,
+    "ToGridId": 10010308,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040001,
+    "MapId": 1001,
+    "FromGridId": 10010400,
+    "ToGridId": 10010300,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040002,
+    "MapId": 1001,
+    "FromGridId": 10010400,
+    "ToGridId": 10010401,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040003,
+    "MapId": 1001,
+    "FromGridId": 10010400,
+    "ToGridId": 10010500,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040101,
+    "MapId": 1001,
+    "FromGridId": 10010401,
+    "ToGridId": 10010301,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040103,
+    "MapId": 1001,
+    "FromGridId": 10010401,
+    "ToGridId": 10010501,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040201,
+    "MapId": 1001,
+    "FromGridId": 10010402,
+    "ToGridId": 10010302,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both"
+  },
+  {
+    "ID": 1001040202,
+    "MapId": 1001,
+    "FromGridId": 10010402,
+    "ToGridId": 10010403,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040203,
+    "MapId": 1001,
+    "FromGridId": 10010402,
+    "ToGridId": 10010502,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both"
+  },
+  {
+    "ID": 1001040301,
+    "MapId": 1001,
+    "FromGridId": 10010403,
+    "ToGridId": 10010404,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_ToFrom",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040302,
+    "MapId": 1001,
+    "FromGridId": 10010403,
+    "ToGridId": 10010303,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040401,
+    "MapId": 1001,
+    "FromGridId": 10010404,
+    "ToGridId": 10010405,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040402,
+    "MapId": 1001,
+    "FromGridId": 10010404,
+    "ToGridId": 10010504,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040501,
+    "MapId": 1001,
+    "FromGridId": 10010405,
+    "ToGridId": 10010406,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040502,
+    "MapId": 1001,
+    "FromGridId": 10010405,
+    "ToGridId": 10010505,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040601,
+    "MapId": 1001,
+    "FromGridId": 10010406,
+    "ToGridId": 10010407,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040701,
+    "MapId": 1001,
+    "FromGridId": 10010407,
+    "ToGridId": 10010408,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_ToFrom",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040702,
+    "MapId": 1001,
+    "FromGridId": 10010407,
+    "ToGridId": 10010307,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001040801,
+    "MapId": 1001,
+    "FromGridId": 10010408,
+    "ToGridId": 10010308,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001050001,
+    "MapId": 1001,
+    "FromGridId": 10010500,
+    "ToGridId": 10010501,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001050101,
+    "MapId": 1001,
+    "FromGridId": 10010501,
+    "ToGridId": 10010601,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001050102,
+    "MapId": 1001,
+    "FromGridId": 10010501,
+    "ToGridId": 10010502,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001050301,
+    "MapId": 1001,
+    "FromGridId": 10010503,
+    "ToGridId": 10010504,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001050401,
+    "MapId": 1001,
+    "FromGridId": 10010504,
+    "ToGridId": 10010704,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_FromTo"
+  },
+  {
+    "ID": 1001050402,
+    "MapId": 1001,
+    "FromGridId": 10010504,
+    "ToGridId": 10010505,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both"
+  },
+  {
+    "ID": 1001050601,
+    "MapId": 1001,
+    "FromGridId": 10010506,
+    "ToGridId": 10010507,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001050602,
+    "MapId": 1001,
+    "FromGridId": 10010506,
+    "ToGridId": 10010406,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_FromTo",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001050701,
+    "MapId": 1001,
+    "FromGridId": 10010507,
+    "ToGridId": 10010508,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001050801,
+    "MapId": 1001,
+    "FromGridId": 10010508,
+    "ToGridId": 10010608,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001060101,
+    "MapId": 1001,
+    "FromGridId": 10010601,
+    "ToGridId": 10010701,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001060801,
+    "MapId": 1001,
+    "FromGridId": 10010608,
+    "ToGridId": 10010708,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001070101,
+    "MapId": 1001,
+    "FromGridId": 10010701,
+    "ToGridId": 10010703,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_ToFrom",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001070102,
+    "MapId": 1001,
+    "FromGridId": 10010701,
+    "ToGridId": 10010700,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001070301,
+    "MapId": 1001,
+    "FromGridId": 10010703,
+    "ToGridId": 10010704,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001070401,
+    "MapId": 1001,
+    "FromGridId": 10010704,
+    "ToGridId": 10010705,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001070501,
+    "MapId": 1001,
+    "FromGridId": 10010705,
+    "ToGridId": 10010706,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_Both",
+    "InitialExists": true
+  },
+  {
+    "ID": 1001070801,
+    "MapId": 1001,
+    "FromGridId": 10010708,
+    "ToGridId": 10010706,
+    "Direction": "MajorBattleFieldRouteConnectivityConfig_ToFrom",
+    "InitialExists": true
+  }
+]

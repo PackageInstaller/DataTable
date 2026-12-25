@@ -7,7 +7,7 @@ using BlackJack.UtilityTools;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class PeakArenaBuildTeamConfirmGodDemonTipUITask(string _1) : UITask(typeof(PeakArenaBuildTeamConfirmGodDemonTipUITask).Name)
+public sealed class PeakArenaBuildTeamConfirmGodDemonTipUITask(string p1) : UITask(typeof(PeakArenaBuildTeamConfirmGodDemonTipUITask).Name)
 {
 	public Action<bool> ActionOnConfirm;
 
@@ -40,25 +40,25 @@ public sealed class PeakArenaBuildTeamConfirmGodDemonTipUITask(string _1) : UITa
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PeakArenaBuildTeamConfirmGodDemonTipUITask StartUITask(Dictionary<int, UTuple<List<int>, List<int>>> _1)
+	public static PeakArenaBuildTeamConfirmGodDemonTipUITask StartUITask(Dictionary<int, UTuple<List<int>, List<int>>> p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(PeakArenaBuildTeamConfirmGodDemonTipUITask).Name);
-		uIIntentCustom.SetParam("godDemonLinkChars", _1);
+		uIIntentCustom.SetParam("godDemonLinkChars", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as PeakArenaBuildTeamConfirmGodDemonTipUITask;
 	}
 
-	private void ExtractParam(UIIntent _1)
+	private void ExtractParam(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom)
+		if (p1 is UIIntentCustom)
 		{
-			m_godDemonLinkChars = ((UIIntentCustom)_1).GetClassParam<Dictionary<int, UTuple<List<int>, List<int>>>>("godDemonLinkChars");
+			m_godDemonLinkChars = ((UIIntentCustom)p1).GetClassParam<Dictionary<int, UTuple<List<int>, List<int>>>>("godDemonLinkChars");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnStart(_1, _1);
+		ExtractParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -71,10 +71,10 @@ public sealed class PeakArenaBuildTeamConfirmGodDemonTipUITask(string _1) : UITa
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnResume(_1, _1);
+		ExtractParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -127,11 +127,11 @@ public sealed class PeakArenaBuildTeamConfirmGodDemonTipUITask(string _1) : UITa
 		base.PostUpdateView();
 	}
 
-	private void OnConfirmOrCancelClick(bool _1)
+	private void OnConfirmOrCancelClick(bool p1)
 	{
 		if (ActionOnConfirm != null)
 		{
-			ActionOnConfirm(_1);
+			ActionOnConfirm(p1);
 		}
 		m_peakArenaBuildTeamConfirmGodDemonTipUICtrl.CloseUI(Stop);
 	}

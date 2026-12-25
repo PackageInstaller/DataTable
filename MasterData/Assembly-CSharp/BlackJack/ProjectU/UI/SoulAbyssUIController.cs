@@ -181,12 +181,12 @@ internal class SoulAbyssUIController : UnchartedDailyUIController
 		m_affixDescCtrl = GameObjectUtility.AddControllerToGameObject<AffixDescController>(m_affixDescPanelGo);
 		m_soulItems.Create(m_rewardSoulRoot, m_rewardSoulRoot.transform, m_rewardSoulItemProto, 4);
 		m_affixItems.Create(m_affixItemRoot, m_affixItemRoot.transform, m_affixItemProto, 2);
-		ButtonEx[] array = (from buttonEx2 in m_togglesRoot.GetComponentsInChildren<ButtonEx>()
-			where buttonEx2.name.StartsWith("Day")
-			select buttonEx2).ToArray();
-		int[] array2 = (from keyValuePair in ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeLevelInfo()
-			where keyValuePair.Value.ChallengeType == AbysslChallengeType.AbysslChallengeType_Normal
-			select keyValuePair.Key).ToArray();
+		ButtonEx[] array = (from p1 in m_togglesRoot.GetComponentsInChildren<ButtonEx>()
+			where p1.name.StartsWith("Day")
+			select p1).ToArray();
+		int[] array2 = (from p1 in ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeLevelInfo()
+			where p1.Value.ChallengeType == AbysslChallengeType.AbysslChallengeType_Normal
+			select p1.Key).ToArray();
 		m_normalLevelBtns = new Dictionary<int, ButtonEx>();
 		m_normalLevelBtnSelectStates = new Dictionary<int, CommonUIStateController>();
 		m_normalLevelBtnUnlockStates = new Dictionary<int, CommonUIStateController>();
@@ -196,11 +196,11 @@ internal class SoulAbyssUIController : UnchartedDailyUIController
 			ButtonEx buttonEx = array[num];
 			if (num >= array2.Length)
 			{
-				buttonEx.SetActiveSafely(_1: false);
+				buttonEx.SetActiveSafely(p2: false);
 				continue;
 			}
 			int levelId = array2[num];
-			buttonEx.SetActiveSafely(_1: true);
+			buttonEx.SetActiveSafely(p2: true);
 			m_normalLevelBtns.Add(levelId, buttonEx);
 			buttonEx.AddClickListener(() =>
 			{
@@ -224,7 +224,7 @@ internal class SoulAbyssUIController : UnchartedDailyUIController
 		m_sweepPanelCtrl.ActionOnItemImgClick = OnTicketItemClick;
 	}
 
-	protected override UnchartedDailyTrainItemUIController AddItemComponent(GameObject _1)
+	protected override UnchartedDailyTrainItemUIController AddItemComponent(GameObject p1)
 	{
 		return null;
 	}
@@ -243,24 +243,24 @@ internal class SoulAbyssUIController : UnchartedDailyUIController
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void UpdateView(SoulAbyssGroupInfo _1)
+	public void UpdateView(SoulAbyssGroupInfo p1)
 	{
 		Singleton<UnchartedManager>.Instance.UpdateState(GameFunctionType.GameFunctionType_AbysslChallenge);
 		RefreshLevelUnlockState();
-		RefreshSelectLevel(_1);
-		RefreshStartTimeTip(_1);
-		RefreshMonsterInfo(_1);
-		RefreshDamageAchievementList(_1);
+		RefreshSelectLevel(p1);
+		RefreshStartTimeTip(p1);
+		RefreshMonsterInfo(p1);
+		RefreshDamageAchievementList(p1);
 		RefreshResourceGroup();
-		RefreshSoulList(_1);
-		RefreshSweepBtnState(_1);
-		RefreshEquipSeparatorBtnState(_1.LevelConfig);
+		RefreshSoulList(p1);
+		RefreshSweepBtnState(p1);
+		RefreshEquipSeparatorBtnState(p1.LevelConfig);
 	}
 
-	public void ShowSweepAddPanel(int _1, ItemType _1, int _1)
+	public void ShowSweepAddPanel(int p1, ItemType p2, int p3)
 	{
-		m_sweepPanelGo.SetActiveSafely(_1: true);
-		m_sweepPanelCtrl.Show(_1, _1, _1);
+		m_sweepPanelGo.SetActiveSafely(p2: true);
+		m_sweepPanelCtrl.Show(p1, p2, p3);
 	}
 
 	public void CloseSweepAddPanel()
@@ -269,15 +269,15 @@ internal class SoulAbyssUIController : UnchartedDailyUIController
 		m_sweepPanelCtrl.OnClose();
 	}
 
-	private void RefreshSelectLevel(SoulAbyssGroupInfo _1)
+	private void RefreshSelectLevel(SoulAbyssGroupInfo p1)
 	{
 		foreach (KeyValuePair<int, CommonUIStateController> normalLevelBtnSelectState in m_normalLevelBtnSelectStates)
 		{
 			normalLevelBtnSelectState.Value.SetToUIStateExtra("Unselected");
 		}
-		if (_1.AbyssChangeLevel._0024yLE() == AbysslChallengeType.AbysslChallengeType_Normal && m_normalLevelBtnSelectStates.ContainsKey(_1.LevelId))
+		if (p1.AbyssChangeLevel._0024PnE() == AbysslChallengeType.AbysslChallengeType_Normal && m_normalLevelBtnSelectStates.ContainsKey(p1.LevelId))
 		{
-			m_normalLevelBtnSelectStates.get_Item(_1.LevelId).SetToUIStateExtra("Selected");
+			m_normalLevelBtnSelectStates.get_Item(p1.LevelId).SetToUIStateExtra("Selected");
 		}
 	}
 
@@ -285,179 +285,179 @@ internal class SoulAbyssUIController : UnchartedDailyUIController
 	{
 		foreach (KeyValuePair<int, CommonUIStateController> normalLevelBtnUnlockState in m_normalLevelBtnUnlockStates)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024RFD<IAbysslChallengeLevel>(normalLevelBtnUnlockState.Key)?._0024JmE() ?? false;
+			bool flag = GameStaticVar.gamePlayer._0024TGD<IAbysslChallengeLevel>(normalLevelBtnUnlockState.Key)?._0024bNE() ?? false;
 			normalLevelBtnUnlockState.Value.SetToUIStateExtra(flag ? "Normal" : "Gray");
 		}
-		m_hardLevelBtn.SetActiveSafely(_1: false);
+		m_hardLevelBtn.SetActiveSafely(p2: false);
 	}
 
-	private void RefreshStartTimeTip(SoulAbyssGroupInfo _1)
+	private void RefreshStartTimeTip(SoulAbyssGroupInfo p1)
 	{
-		foreach (IAbysslChallengeLevel item in from abysslChallengeLevel in GameStaticVar.gamePlayer._0024sFD<IAbysslChallengeLevel>()
-			where abysslChallengeLevel._0024yLE() == AbysslChallengeType.AbysslChallengeType_Normal
+		foreach (IAbysslChallengeLevel item in from abysslChallengeLevel in GameStaticVar.gamePlayer._0024uGD<IAbysslChallengeLevel>()
+			where abysslChallengeLevel._0024PnE() == AbysslChallengeType.AbysslChallengeType_Normal
 			select abysslChallengeLevel)
 		{
-			int key = item._0024YLE();
+			int key = item._0024qnE();
 			if (m_startTipTexts.ContainsKey(key))
 			{
 				SetTipTextState(item);
 			}
 		}
-		m_hardLevelStartTimeTip.SetActiveSafely(_1: false);
+		m_hardLevelStartTimeTip.SetActiveSafely(p2: false);
 	}
 
-	private void SetTipTextState(IAbysslChallengeLevel _1)
+	private void SetTipTextState(IAbysslChallengeLevel p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssLevelStartTimeTip);
-		int key = _1._0024YLE();
-		TimeSpan timeSpan = _1._0024kmE() - GameStaticVar.playerContext.GetCurrServerTime();
-		if (_1._0024yLE() == AbysslChallengeType.AbysslChallengeType_Normal)
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulAbyssLevelStartTimeTip);
+		int key = p1._0024qnE();
+		TimeSpan timeSpan = p1._0024BNE() - GameStaticVar.playerContext.GetCurrServerTime();
+		if (p1._0024PnE() == AbysslChallengeType.AbysslChallengeType_Normal)
 		{
 			if (m_startTipTexts.ContainsKey(key))
 			{
-				m_startTipTexts.get_Item(key).SetActiveSafely(_1: false);
-				if (!_1._0024JmE())
+				m_startTipTexts.get_Item(key).SetActiveSafely(p2: false);
+				if (!p1._0024bNE())
 				{
-					m_startTipTexts.get_Item(key).SetActiveSafely(_1: true);
-					string text = string.Format(format, Mathf.CeilToInt((float)timeSpan.TotalDays));
-					m_startTipTexts.get_Item(key).SetTextSafely(text);
+					m_startTipTexts.get_Item(key).SetActiveSafely(p2: true);
+					string p2 = string.Format(format, Mathf.CeilToInt((float)timeSpan.TotalDays));
+					m_startTipTexts.get_Item(key).SetTextSafely(p2);
 				}
 			}
 		}
 		else
 		{
-			m_hardLevelStartTimeTip.SetActiveSafely(_1: false);
-			if (!_1._0024JmE())
+			m_hardLevelStartTimeTip.SetActiveSafely(p2: false);
+			if (!p1._0024bNE())
 			{
-				m_hardLevelStartTimeTip.SetActiveSafely(_1: true);
-				string text2 = string.Format(format, Mathf.CeilToInt((float)timeSpan.TotalDays));
-				m_hardLevelStartTimeTip.SetTextSafely(text2);
+				m_hardLevelStartTimeTip.SetActiveSafely(p2: true);
+				string p3 = string.Format(format, Mathf.CeilToInt((float)timeSpan.TotalDays));
+				m_hardLevelStartTimeTip.SetTextSafely(p3);
 			}
 		}
 	}
 
-	private void RefreshMonsterInfo(SoulAbyssGroupInfo _1)
+	private void RefreshMonsterInfo(SoulAbyssGroupInfo p1)
 	{
-		if (m_monsterPropertyMapping.TryGetValue((int)_1.LevelConfig.MonsterSignActor.GetValueSafely(0, ActorSign.ActorSign_Unknow), out var value))
+		if (m_monsterPropertyMapping.TryGetValue((int)p1.LevelConfig.MonsterSignActor.GetValueSafely(0, ActorSign.ActorSign_Unknow), out var value))
 		{
 			m_monsterTypeState.SetToUIStateExtra(value);
 		}
-		m_monsterName.SetTextSafely(_1.LevelConfig.Name);
-		m_monsterLevel.SetTextSafely(_1.LevelConfig.MonsterLevel);
-		m_actorWrap.SetActor(_1.LevelConfig.SpineCharId, EFlatActorRootType.SoulAbyss);
+		m_monsterName.SetTextSafely(p1.LevelConfig.Name);
+		m_monsterLevel.SetTextSafely(p1.LevelConfig.MonsterLevel);
+		m_actorWrap.SetActor(p1.LevelConfig.SpineCharId, EFlatActorRootType.SoulAbyss);
 		if (m_challengeRemainTimer != null)
 		{
 			StopCoroutine(m_challengeRemainTimer);
 		}
 		m_affixItems.ClearItem();
-		if (_1.AbyssChangeLevel._0024yLE() == AbysslChallengeType.AbysslChallengeType_Normal)
+		if (p1.AbyssChangeLevel._0024PnE() == AbysslChallengeType.AbysslChallengeType_Normal)
 		{
-			m_bossProperty.SetActiveSafely(_1: false);
-			m_remainChallengeTimeGroup.SetActiveSafely(_1: false);
+			m_bossProperty.SetActiveSafely(p2: false);
+			m_remainChallengeTimeGroup.SetActiveSafely(p2: false);
 			return;
 		}
-		m_bossProperty.SetActiveSafely(_1: true);
-		m_remainChallengeTimeGroup.SetActiveSafely(_1: true);
-		foreach (int item in _1.AbyssChangeLevel._0024ImE())
+		m_bossProperty.SetActiveSafely(p2: true);
+		m_remainChallengeTimeGroup.SetActiveSafely(p2: true);
+		foreach (int item in p1.AbyssChangeLevel._0024aNE())
 		{
 			SoulAbyssAffixItemController itemCtrl = m_affixItems.CreateItem();
 			itemCtrl.FillItem(item);
-			itemCtrl.ActionOnAffixBtnClick = (int num) =>
+			itemCtrl.ActionOnAffixBtnClick = (int p2) =>
 			{
-				m_affixDescCtrl.Show(num, itemCtrl.transform);
+				m_affixDescCtrl.Show(p2, itemCtrl.transform);
 			};
 		}
-		m_challengeRemainTimer = StartCoroutine(ChallengeRemainTimer(_1));
+		m_challengeRemainTimer = StartCoroutine(ChallengeRemainTimer(p1));
 	}
 
-	private IEnumerator ChallengeRemainTimer(SoulAbyssGroupInfo _1)
+	private IEnumerator ChallengeRemainTimer(SoulAbyssGroupInfo p1)
 	{
 		while (isActiveAndEnabled)
 		{
-			TimeSpan timeSpan = _1.AbyssChangeLevel._0024KmE() - GameStaticVar.playerContext.GetCurrServerTime();
-			m_remainChallengeTime.SetTextSafely(UIUtility.TimeSpanToString(timeSpan));
+			TimeSpan p2 = p1.AbyssChangeLevel._0024cNE() - GameStaticVar.playerContext.GetCurrServerTime();
+			m_remainChallengeTime.SetTextSafely(UIUtility.TimeSpanToString(p2));
 			yield return new WaitSeconds(1f);
 		}
 		m_remainChallengeTime = null;
 	}
 
-	private void RefreshDamageAchievementList(SoulAbyssGroupInfo _1)
+	private void RefreshDamageAchievementList(SoulAbyssGroupInfo p1)
 	{
-		m_damageAchievementCtrl.FillItems(_1);
+		m_damageAchievementCtrl.FillItems(p1);
 	}
 
-	private void RefreshSoulList(SoulAbyssGroupInfo _1)
+	private void RefreshSoulList(SoulAbyssGroupInfo p1)
 	{
 		m_soulItems.ClearItem();
-		if (_1.AbyssChangeLevel._0024yLE() == AbysslChallengeType.AbysslChallengeType_Hard)
+		if (p1.AbyssChangeLevel._0024PnE() == AbysslChallengeType.AbysslChallengeType_Hard)
 		{
-			m_rewardGroupGo.SetActiveSafely(_1: false);
+			m_rewardGroupGo.SetActiveSafely(p2: false);
 			return;
 		}
-		m_rewardGroupGo.SetActiveSafely(_1: true);
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.LevelConfig.DropSoulGroupID, out var _2);
-		foreach (BagItem item in _2)
+		m_rewardGroupGo.SetActiveSafely(p2: true);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1.LevelConfig.DropSoulGroupID, out var p2);
+		foreach (BagItem item in p2)
 		{
 			m_soulItems.CreateItem().FillItem(item);
 		}
 		m_rewardSoulScroll.horizontalNormalizedPosition = 0f;
 	}
 
-	private void RefreshSweepBtnState(SoulAbyssGroupInfo _1)
+	private void RefreshSweepBtnState(SoulAbyssGroupInfo p1)
 	{
-		if (_1.AbyssChangeLevel._0024yLE() == AbysslChallengeType.AbysslChallengeType_Hard)
+		if (p1.AbyssChangeLevel._0024PnE() == AbysslChallengeType.AbysslChallengeType_Hard)
 		{
-			m_sweepBtn.SetActiveSafely(_1: false);
+			m_sweepBtn.SetActiveSafely(p2: false);
 			return;
 		}
-		m_sweepBtn.SetActiveSafely(_1: true);
-		m_sweepEnergyText.SetTextSafely(_1.LevelConfig.SweepEnergy);
+		m_sweepBtn.SetActiveSafely(p2: true);
+		m_sweepEnergyText.SetTextSafely(p1.LevelConfig.SweepEnergy);
 	}
 
-	private void OnNormalChallengeBtnClick(int _1)
+	private void OnNormalChallengeBtnClick(int p1)
 	{
-		if (!m_normalLevelBtns.ContainsKey(_1))
+		if (!m_normalLevelBtns.ContainsKey(p1))
 		{
-			Debug.LogError("Level id not in m_normalLevelBtns: " + _1);
+			Debug.LogError("Level id not in m_normalLevelBtns: " + p1);
 			return;
 		}
-		IAbysslChallengeLevel abysslChallengeLevel = GameStaticVar.gamePlayer._0024RFD<IAbysslChallengeLevel>(_1);
-		if (abysslChallengeLevel == null || !abysslChallengeLevel._0024JmE())
+		IAbysslChallengeLevel abysslChallengeLevel = GameStaticVar.gamePlayer._0024TGD<IAbysslChallengeLevel>(p1);
+		if (abysslChallengeLevel == null || !abysslChallengeLevel._0024bNE())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_NotOpenTime);
 			return;
 		}
-		RefreshEquipSeparatorBtnState(abysslChallengeLevel._0024HmE());
+		RefreshEquipSeparatorBtnState(abysslChallengeLevel._0024znE());
 		if (ActionOnLevelChange != null)
 		{
-			ActionOnLevelChange(abysslChallengeLevel._0024YLE());
+			ActionOnLevelChange(abysslChallengeLevel._0024qnE());
 		}
 	}
 
 	private void OnHardChallengeBtnClick()
 	{
-		IAbysslChallengeLevel abysslChallengeLevel = (from abysslChallengeLevel2 in GameStaticVar.gamePlayer._0024sFD<IAbysslChallengeLevel>()
-			where abysslChallengeLevel2._0024yLE() == AbysslChallengeType.AbysslChallengeType_Hard
-			select abysslChallengeLevel2).FirstOrDefault((IAbysslChallengeLevel abysslChallengeLevel2) => abysslChallengeLevel2._0024JmE());
+		IAbysslChallengeLevel abysslChallengeLevel = (from p1 in GameStaticVar.gamePlayer._0024uGD<IAbysslChallengeLevel>()
+			where p1._0024PnE() == AbysslChallengeType.AbysslChallengeType_Hard
+			select p1).FirstOrDefault((IAbysslChallengeLevel p1) => p1._0024bNE());
 		if (abysslChallengeLevel == null)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_NotOpenTime);
 			return;
 		}
-		RefreshEquipSeparatorBtnState(abysslChallengeLevel._0024HmE());
+		RefreshEquipSeparatorBtnState(abysslChallengeLevel._0024znE());
 		if (ActionOnLevelChange != null)
 		{
-			ActionOnLevelChange(abysslChallengeLevel._0024YLE());
+			ActionOnLevelChange(abysslChallengeLevel._0024qnE());
 		}
 	}
 
-	private void RefreshEquipSeparatorBtnState(ConfigDataAbysslChallengeLevelInfo _1)
+	private void RefreshEquipSeparatorBtnState(ConfigDataAbysslChallengeLevelInfo p1)
 	{
-		if (_1 != null && !(null == m_equipSeparatorStateCtrl) && m_monsterPropertyMapping.TryGetValue((int)_1.MonsterSignActor.GetValueSafely(0, ActorSign.ActorSign_Unknow), out var value))
+		if (p1 != null && !(null == m_equipSeparatorStateCtrl) && m_monsterPropertyMapping.TryGetValue((int)p1.MonsterSignActor.GetValueSafely(0, ActorSign.ActorSign_Unknow), out var value))
 		{
 			m_equipSeparatorStateCtrl.SetToUIStateExtra(value);
 		}
@@ -495,11 +495,11 @@ internal class SoulAbyssUIController : UnchartedDailyUIController
 		}
 	}
 
-	private void OnExchangeSweepTicket(int _1)
+	private void OnExchangeSweepTicket(int p1)
 	{
 		if (ActionOnExchangeSweepTicket != null)
 		{
-			ActionOnExchangeSweepTicket(_1);
+			ActionOnExchangeSweepTicket(p1);
 		}
 	}
 

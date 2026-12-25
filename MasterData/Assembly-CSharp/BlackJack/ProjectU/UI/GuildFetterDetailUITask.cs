@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildFetterDetailUITask(string _1) : UITask(_1)
+public class GuildFetterDetailUITask(string p1) : UITask(p1)
 {
 	private int m_fetterId;
 
@@ -38,41 +38,41 @@ public class GuildFetterDetailUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(int _1, int _1)
+	public static void StartUITask(int p1, int p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(GuildFetterDetailUITask).Name);
-		uIIntentCustom.SetParam("FetterId", _1);
-		uIIntentCustom.SetParam("CurrentActorCount", _1);
-		UIManager.Instance.StartUITask(uIIntentCustom, true);
+		uIIntentCustom.SetParam("FetterId", p1);
+		uIIntentCustom.SetParam("CurrentActorCount", p2);
+		UIManager.Instance.StartUITask(uIIntentCustom, p2: true);
 	}
 
 	public static void StopUITask()
 	{
-		UIManager.Instance.FindUITaskWithName(typeof(GuildFetterDetailUITask).Name, _1: false)?.Stop();
+		UIManager.Instance.FindUITaskWithName(typeof(GuildFetterDetailUITask).Name, p2: false)?.Stop();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnNewIntent(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_fetterId = _1.GetStructParam<int>("FetterId");
-		m_currentActorCount = _1.GetStructParam<int>("CurrentActorCount");
+		m_fetterId = p1.GetStructParam<int>("FetterId");
+		m_currentActorCount = p1.GetStructParam<int>("CurrentActorCount");
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -96,7 +96,7 @@ public class GuildFetterDetailUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdateFetterDescInfo(m_fetterId, m_currentActorCount);
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		Stop();
 	}

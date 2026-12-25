@@ -26,11 +26,11 @@ public class ULRCollectMainItemUICtrl : ActivityEntrySceneItemBaseController
 
 	public bool IsUnlock { get; private set; }
 
-	public void ShowItem(ULRCollectSlotSetting _1, ULRBoxInfo _1, bool _1 = true)
+	public void ShowItem(ULRCollectSlotSetting p1, ULRBoxInfo p2, bool p3 = true)
 	{
-		m_slot = _1;
-		m_boxInfo = _1;
-		IsUnlock = _1;
+		m_slot = p1;
+		m_boxInfo = p2;
+		IsUnlock = p3;
 		ShowInternal();
 	}
 
@@ -42,14 +42,14 @@ public class ULRCollectMainItemUICtrl : ActivityEntrySceneItemBaseController
 
 	protected void OnClick()
 	{
-		Singleton<EventManager>.Instance._0024wNb(EventID.ULR_Type_Click, m_slot.m_type, m_slot.P1);
+		Singleton<EventManager>.Instance._0024cOb(EventID.ULR_Type_Click, m_slot.m_type, m_slot.P1);
 	}
 
 	private void ShowInternal()
 	{
-		m_text.text = ULRCollectUtils.GetNameByType(m_slot.m_type, m_boxInfo._0024uMb(), m_slot.P1);
+		m_text.text = ULRCollectUtils.GetNameByType(m_slot.m_type, m_boxInfo._0024aNb(), m_slot.P1);
 		m_ctrl.SetToUIStateExtra(IsUnlock ? "Normal" : "Lock");
-		m_redMark.SetActiveSafely(_1: false);
+		m_redMark.SetActiveSafely(p2: false);
 		if (m_slot.m_type == ULRBoxPosIndex.ULRBoxPosIndex_EntryBox)
 		{
 			m_redMark.SetActiveSafely(ULRCollectUtils.IsBoxRed(m_boxInfo.BoxConf.ID));

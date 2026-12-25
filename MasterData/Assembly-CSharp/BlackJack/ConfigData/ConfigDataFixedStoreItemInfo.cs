@@ -604,7 +604,7 @@ public sealed class ConfigDataFixedStoreItemInfo : IMessage<ConfigDataFixedStore
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFixedStoreItemInfo()
@@ -612,45 +612,45 @@ public sealed class ConfigDataFixedStoreItemInfo : IMessage<ConfigDataFixedStore
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFixedStoreItemInfo(ConfigDataFixedStoreItemInfo _1)
+	public ConfigDataFixedStoreItemInfo(ConfigDataFixedStoreItemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		StoreID_ = _1.StoreID_;
-		ItemType_ = _1.ItemType_;
-		ItemId_ = _1.ItemId_;
-		Count_ = _1.Count_;
-		ShowStartTimeStr_ = _1.ShowStartTimeStr_;
-		ShowEndTimeStr_ = _1.ShowEndTimeStr_;
-		NewStateEndTimeStr_ = _1.NewStateEndTimeStr_;
-		StoreItemRefreshType_ = _1.StoreItemRefreshType_;
-		StoreItemResetParam_ = _1.StoreItemResetParam_;
-		SellNumMax_ = _1.SellNumMax_;
-		BatchSellMax_ = _1.BatchSellMax_;
-		FirstReward_ = _1.FirstReward_.Clone();
-		CurrencyType_ = _1.CurrencyType_;
-		FirstPrice_ = _1.FirstPrice_;
-		DiscountPrice_ = _1.DiscountPrice_;
-		NormalPrice_ = _1.NormalPrice_;
-		IncrementalPrices_ = _1.IncrementalPrices_.Clone();
-		DiscountStartTimeStr_ = _1.DiscountStartTimeStr_;
-		DiscountEndTimeStr_ = _1.DiscountEndTimeStr_;
-		NeedItems_ = _1.NeedItems_.Clone();
-		StoreItemLabelType_ = _1.StoreItemLabelType_;
-		IsFirstOnSale_ = _1.IsFirstOnSale_;
-		UISort_ = _1.UISort_;
-		PlayerBuyMinLevel_ = _1.PlayerBuyMinLevel_;
-		StoreItemShowType_ = _1.StoreItemShowType_;
-		StoreItemShowParam1_ = _1.StoreItemShowParam1_;
-		StoreItemShowParam2_ = _1.StoreItemShowParam2_;
-		StoreItemUnlockType_ = _1.StoreItemUnlockType_;
-		StoreItemUnlockParam1_ = _1.StoreItemUnlockParam1_;
-		StoreItemUnlockParam2_ = _1.StoreItemUnlockParam2_;
-		SoldOutShow_ = _1.SoldOutShow_;
-		RedMark_ = _1.RedMark_;
-		CanExceedLimit_ = _1.CanExceedLimit_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		StoreID_ = p1.StoreID_;
+		ItemType_ = p1.ItemType_;
+		ItemId_ = p1.ItemId_;
+		Count_ = p1.Count_;
+		ShowStartTimeStr_ = p1.ShowStartTimeStr_;
+		ShowEndTimeStr_ = p1.ShowEndTimeStr_;
+		NewStateEndTimeStr_ = p1.NewStateEndTimeStr_;
+		StoreItemRefreshType_ = p1.StoreItemRefreshType_;
+		StoreItemResetParam_ = p1.StoreItemResetParam_;
+		SellNumMax_ = p1.SellNumMax_;
+		BatchSellMax_ = p1.BatchSellMax_;
+		FirstReward_ = p1.FirstReward_.Clone();
+		CurrencyType_ = p1.CurrencyType_;
+		FirstPrice_ = p1.FirstPrice_;
+		DiscountPrice_ = p1.DiscountPrice_;
+		NormalPrice_ = p1.NormalPrice_;
+		IncrementalPrices_ = p1.IncrementalPrices_.Clone();
+		DiscountStartTimeStr_ = p1.DiscountStartTimeStr_;
+		DiscountEndTimeStr_ = p1.DiscountEndTimeStr_;
+		NeedItems_ = p1.NeedItems_.Clone();
+		StoreItemLabelType_ = p1.StoreItemLabelType_;
+		IsFirstOnSale_ = p1.IsFirstOnSale_;
+		UISort_ = p1.UISort_;
+		PlayerBuyMinLevel_ = p1.PlayerBuyMinLevel_;
+		StoreItemShowType_ = p1.StoreItemShowType_;
+		StoreItemShowParam1_ = p1.StoreItemShowParam1_;
+		StoreItemShowParam2_ = p1.StoreItemShowParam2_;
+		StoreItemUnlockType_ = p1.StoreItemUnlockType_;
+		StoreItemUnlockParam1_ = p1.StoreItemUnlockParam1_;
+		StoreItemUnlockParam2_ = p1.StoreItemUnlockParam2_;
+		SoldOutShow_ = p1.SoldOutShow_;
+		RedMark_ = p1.RedMark_;
+		CanExceedLimit_ = p1.CanExceedLimit_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -660,163 +660,163 @@ public sealed class ConfigDataFixedStoreItemInfo : IMessage<ConfigDataFixedStore
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFixedStoreItemInfo);
+		return Equals(p1 as ConfigDataFixedStoreItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFixedStoreItemInfo _1)
+	public bool Equals(ConfigDataFixedStoreItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (StoreID != _1.StoreID)
+		if (StoreID != p1.StoreID)
 		{
 			return false;
 		}
-		if (ItemType != _1.ItemType)
+		if (ItemType != p1.ItemType)
 		{
 			return false;
 		}
-		if (ItemId != _1.ItemId)
+		if (ItemId != p1.ItemId)
 		{
 			return false;
 		}
-		if (Count != _1.Count)
+		if (Count != p1.Count)
 		{
 			return false;
 		}
-		if (ShowStartTimeStr != _1.ShowStartTimeStr)
+		if (ShowStartTimeStr != p1.ShowStartTimeStr)
 		{
 			return false;
 		}
-		if (ShowEndTimeStr != _1.ShowEndTimeStr)
+		if (ShowEndTimeStr != p1.ShowEndTimeStr)
 		{
 			return false;
 		}
-		if (NewStateEndTimeStr != _1.NewStateEndTimeStr)
+		if (NewStateEndTimeStr != p1.NewStateEndTimeStr)
 		{
 			return false;
 		}
-		if (StoreItemRefreshType != _1.StoreItemRefreshType)
+		if (StoreItemRefreshType != p1.StoreItemRefreshType)
 		{
 			return false;
 		}
-		if (StoreItemResetParam != _1.StoreItemResetParam)
+		if (StoreItemResetParam != p1.StoreItemResetParam)
 		{
 			return false;
 		}
-		if (SellNumMax != _1.SellNumMax)
+		if (SellNumMax != p1.SellNumMax)
 		{
 			return false;
 		}
-		if (BatchSellMax != _1.BatchSellMax)
+		if (BatchSellMax != p1.BatchSellMax)
 		{
 			return false;
 		}
-		if (!FirstReward_.Equals(_1.FirstReward_))
+		if (!FirstReward_.Equals(p1.FirstReward_))
 		{
 			return false;
 		}
-		if (CurrencyType != _1.CurrencyType)
+		if (CurrencyType != p1.CurrencyType)
 		{
 			return false;
 		}
-		if (FirstPrice != _1.FirstPrice)
+		if (FirstPrice != p1.FirstPrice)
 		{
 			return false;
 		}
-		if (DiscountPrice != _1.DiscountPrice)
+		if (DiscountPrice != p1.DiscountPrice)
 		{
 			return false;
 		}
-		if (NormalPrice != _1.NormalPrice)
+		if (NormalPrice != p1.NormalPrice)
 		{
 			return false;
 		}
-		if (!IncrementalPrices_.Equals(_1.IncrementalPrices_))
+		if (!IncrementalPrices_.Equals(p1.IncrementalPrices_))
 		{
 			return false;
 		}
-		if (DiscountStartTimeStr != _1.DiscountStartTimeStr)
+		if (DiscountStartTimeStr != p1.DiscountStartTimeStr)
 		{
 			return false;
 		}
-		if (DiscountEndTimeStr != _1.DiscountEndTimeStr)
+		if (DiscountEndTimeStr != p1.DiscountEndTimeStr)
 		{
 			return false;
 		}
-		if (!NeedItems_.Equals(_1.NeedItems_))
+		if (!NeedItems_.Equals(p1.NeedItems_))
 		{
 			return false;
 		}
-		if (StoreItemLabelType != _1.StoreItemLabelType)
+		if (StoreItemLabelType != p1.StoreItemLabelType)
 		{
 			return false;
 		}
-		if (IsFirstOnSale != _1.IsFirstOnSale)
+		if (IsFirstOnSale != p1.IsFirstOnSale)
 		{
 			return false;
 		}
-		if (UISort != _1.UISort)
+		if (UISort != p1.UISort)
 		{
 			return false;
 		}
-		if (PlayerBuyMinLevel != _1.PlayerBuyMinLevel)
+		if (PlayerBuyMinLevel != p1.PlayerBuyMinLevel)
 		{
 			return false;
 		}
-		if (StoreItemShowType != _1.StoreItemShowType)
+		if (StoreItemShowType != p1.StoreItemShowType)
 		{
 			return false;
 		}
-		if (StoreItemShowParam1 != _1.StoreItemShowParam1)
+		if (StoreItemShowParam1 != p1.StoreItemShowParam1)
 		{
 			return false;
 		}
-		if (StoreItemShowParam2 != _1.StoreItemShowParam2)
+		if (StoreItemShowParam2 != p1.StoreItemShowParam2)
 		{
 			return false;
 		}
-		if (StoreItemUnlockType != _1.StoreItemUnlockType)
+		if (StoreItemUnlockType != p1.StoreItemUnlockType)
 		{
 			return false;
 		}
-		if (StoreItemUnlockParam1 != _1.StoreItemUnlockParam1)
+		if (StoreItemUnlockParam1 != p1.StoreItemUnlockParam1)
 		{
 			return false;
 		}
-		if (StoreItemUnlockParam2 != _1.StoreItemUnlockParam2)
+		if (StoreItemUnlockParam2 != p1.StoreItemUnlockParam2)
 		{
 			return false;
 		}
-		if (SoldOutShow != _1.SoldOutShow)
+		if (SoldOutShow != p1.SoldOutShow)
 		{
 			return false;
 		}
-		if (RedMark != _1.RedMark)
+		if (RedMark != p1.RedMark)
 		{
 			return false;
 		}
-		if (CanExceedLimit != _1.CanExceedLimit)
+		if (CanExceedLimit != p1.CanExceedLimit)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -968,174 +968,174 @@ public sealed class ConfigDataFixedStoreItemInfo : IMessage<ConfigDataFixedStore
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (StoreID != StoreId.StoreId_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)StoreID);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)StoreID);
 		}
 		if (ItemType != ItemType.ItemType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)ItemType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)ItemType);
 		}
 		if (ItemId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ItemId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ItemId);
 		}
 		if (Count != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Count);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Count);
 		}
 		if (ShowStartTimeStr.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(ShowStartTimeStr);
+			p1.WriteRawTag(58);
+			p1.WriteString(ShowStartTimeStr);
 		}
 		if (ShowEndTimeStr.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(ShowEndTimeStr);
+			p1.WriteRawTag(66);
+			p1.WriteString(ShowEndTimeStr);
 		}
 		if (NewStateEndTimeStr.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NewStateEndTimeStr);
+			p1.WriteRawTag(74);
+			p1.WriteString(NewStateEndTimeStr);
 		}
 		if (StoreItemRefreshType != StoreItemRefreshType.StoreItemRefreshType_Unknow)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteEnum((int)StoreItemRefreshType);
+			p1.WriteRawTag(80);
+			p1.WriteEnum((int)StoreItemRefreshType);
 		}
 		if (StoreItemResetParam != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(StoreItemResetParam);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(StoreItemResetParam);
 		}
 		if (SellNumMax != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(SellNumMax);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(SellNumMax);
 		}
 		if (BatchSellMax != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(BatchSellMax);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(BatchSellMax);
 		}
-		FirstReward_.WriteTo(_1, _repeated_FirstReward_codec);
+		FirstReward_.WriteTo(p1, _repeated_FirstReward_codec);
 		if (CurrencyType != CurrencyType.CurrencyType_Unknow)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteEnum((int)CurrencyType);
+			p1.WriteRawTag(120);
+			p1.WriteEnum((int)CurrencyType);
 		}
 		if (FirstPrice != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(FirstPrice);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(FirstPrice);
 		}
 		if (DiscountPrice != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(DiscountPrice);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(DiscountPrice);
 		}
 		if (NormalPrice != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(NormalPrice);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(NormalPrice);
 		}
-		IncrementalPrices_.WriteTo(_1, _repeated_IncrementalPrices_codec);
+		IncrementalPrices_.WriteTo(p1, _repeated_IncrementalPrices_codec);
 		if (DiscountStartTimeStr.Length != 0)
 		{
-			_1.WriteRawTag(162, 1);
-			_1.WriteString(DiscountStartTimeStr);
+			p1.WriteRawTag(162, 1);
+			p1.WriteString(DiscountStartTimeStr);
 		}
 		if (DiscountEndTimeStr.Length != 0)
 		{
-			_1.WriteRawTag(170, 1);
-			_1.WriteString(DiscountEndTimeStr);
+			p1.WriteRawTag(170, 1);
+			p1.WriteString(DiscountEndTimeStr);
 		}
-		NeedItems_.WriteTo(_1, _repeated_NeedItems_codec);
+		NeedItems_.WriteTo(p1, _repeated_NeedItems_codec);
 		if (StoreItemLabelType != StoreItemLabelType.StoreItemLabelType_None)
 		{
-			_1.WriteRawTag(184, 1);
-			_1.WriteEnum((int)StoreItemLabelType);
+			p1.WriteRawTag(184, 1);
+			p1.WriteEnum((int)StoreItemLabelType);
 		}
 		if (IsFirstOnSale)
 		{
-			_1.WriteRawTag(192, 1);
-			_1.WriteBool(IsFirstOnSale);
+			p1.WriteRawTag(192, 1);
+			p1.WriteBool(IsFirstOnSale);
 		}
 		if (UISort != 0)
 		{
-			_1.WriteRawTag(200, 1);
-			_1.WriteInt32(UISort);
+			p1.WriteRawTag(200, 1);
+			p1.WriteInt32(UISort);
 		}
 		if (PlayerBuyMinLevel != 0)
 		{
-			_1.WriteRawTag(208, 1);
-			_1.WriteInt32(PlayerBuyMinLevel);
+			p1.WriteRawTag(208, 1);
+			p1.WriteInt32(PlayerBuyMinLevel);
 		}
 		if (StoreItemShowType != StoreItemShowType.StoreItemShowType_None)
 		{
-			_1.WriteRawTag(216, 1);
-			_1.WriteEnum((int)StoreItemShowType);
+			p1.WriteRawTag(216, 1);
+			p1.WriteEnum((int)StoreItemShowType);
 		}
 		if (StoreItemShowParam1 != 0)
 		{
-			_1.WriteRawTag(224, 1);
-			_1.WriteInt32(StoreItemShowParam1);
+			p1.WriteRawTag(224, 1);
+			p1.WriteInt32(StoreItemShowParam1);
 		}
 		if (StoreItemShowParam2 != 0)
 		{
-			_1.WriteRawTag(232, 1);
-			_1.WriteInt32(StoreItemShowParam2);
+			p1.WriteRawTag(232, 1);
+			p1.WriteInt32(StoreItemShowParam2);
 		}
 		if (StoreItemUnlockType != StoreItemUnlockType.StoreItemUnlockType_None)
 		{
-			_1.WriteRawTag(240, 1);
-			_1.WriteEnum((int)StoreItemUnlockType);
+			p1.WriteRawTag(240, 1);
+			p1.WriteEnum((int)StoreItemUnlockType);
 		}
 		if (StoreItemUnlockParam1 != 0)
 		{
-			_1.WriteRawTag(248, 1);
-			_1.WriteInt32(StoreItemUnlockParam1);
+			p1.WriteRawTag(248, 1);
+			p1.WriteInt32(StoreItemUnlockParam1);
 		}
 		if (StoreItemUnlockParam2 != 0)
 		{
-			_1.WriteRawTag(128, 2);
-			_1.WriteInt32(StoreItemUnlockParam2);
+			p1.WriteRawTag(128, 2);
+			p1.WriteInt32(StoreItemUnlockParam2);
 		}
 		if (SoldOutShow)
 		{
-			_1.WriteRawTag(136, 2);
-			_1.WriteBool(SoldOutShow);
+			p1.WriteRawTag(136, 2);
+			p1.WriteBool(SoldOutShow);
 		}
 		if (RedMark != StoreRedMarkType.StoreRedMarkType_None)
 		{
-			_1.WriteRawTag(144, 2);
-			_1.WriteEnum((int)RedMark);
+			p1.WriteRawTag(144, 2);
+			p1.WriteEnum((int)RedMark);
 		}
 		if (CanExceedLimit)
 		{
-			_1.WriteRawTag(152, 2);
-			_1.WriteBool(CanExceedLimit);
+			p1.WriteRawTag(152, 2);
+			p1.WriteBool(CanExceedLimit);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(162, 2);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(162, 2);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -1282,64 +1282,64 @@ public sealed class ConfigDataFixedStoreItemInfo : IMessage<ConfigDataFixedStore
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFixedStoreItemInfo _1)
+	public void MergeFrom(ConfigDataFixedStoreItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.StoreID != StoreId.StoreId_None)
+		if (p1.StoreID != StoreId.StoreId_None)
 		{
-			StoreID = _1.StoreID;
+			StoreID = p1.StoreID;
 		}
-		if (_1.ItemType != ItemType.ItemType_Unknow)
+		if (p1.ItemType != ItemType.ItemType_Unknow)
 		{
-			ItemType = _1.ItemType;
+			ItemType = p1.ItemType;
 		}
-		if (_1.ItemId != 0)
+		if (p1.ItemId != 0)
 		{
-			ItemId = _1.ItemId;
+			ItemId = p1.ItemId;
 		}
-		if (_1.Count != 0)
+		if (p1.Count != 0)
 		{
-			Count = _1.Count;
+			Count = p1.Count;
 		}
-		if (_1.ShowStartTimeStr.Length != 0)
+		if (p1.ShowStartTimeStr.Length != 0)
 		{
-			ShowStartTimeStr = _1.ShowStartTimeStr;
+			ShowStartTimeStr = p1.ShowStartTimeStr;
 		}
-		if (_1.ShowEndTimeStr.Length != 0)
+		if (p1.ShowEndTimeStr.Length != 0)
 		{
-			ShowEndTimeStr = _1.ShowEndTimeStr;
+			ShowEndTimeStr = p1.ShowEndTimeStr;
 		}
-		if (_1.NewStateEndTimeStr.Length != 0)
+		if (p1.NewStateEndTimeStr.Length != 0)
 		{
-			NewStateEndTimeStr = _1.NewStateEndTimeStr;
+			NewStateEndTimeStr = p1.NewStateEndTimeStr;
 		}
-		if (_1.StoreItemRefreshType != StoreItemRefreshType.StoreItemRefreshType_Unknow)
+		if (p1.StoreItemRefreshType != StoreItemRefreshType.StoreItemRefreshType_Unknow)
 		{
-			StoreItemRefreshType = _1.StoreItemRefreshType;
+			StoreItemRefreshType = p1.StoreItemRefreshType;
 		}
-		if (_1.StoreItemResetParam != 0)
+		if (p1.StoreItemResetParam != 0)
 		{
-			StoreItemResetParam = _1.StoreItemResetParam;
+			StoreItemResetParam = p1.StoreItemResetParam;
 		}
-		if (_1.SellNumMax != 0)
+		if (p1.SellNumMax != 0)
 		{
-			SellNumMax = _1.SellNumMax;
+			SellNumMax = p1.SellNumMax;
 		}
-		if (_1.BatchSellMax != 0)
+		if (p1.BatchSellMax != 0)
 		{
-			BatchSellMax = _1.BatchSellMax;
+			BatchSellMax = p1.BatchSellMax;
 		}
 		if (FirstReward_ == CommonFields.DefaultItemInfos)
 		{
 			FirstReward_ = CommonFields.TempItemInfos;
-			FirstReward_.Add(_1.FirstReward_);
+			FirstReward_.Add(p1.FirstReward_);
 			if (FirstReward_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -1351,28 +1351,28 @@ public sealed class ConfigDataFixedStoreItemInfo : IMessage<ConfigDataFixedStore
 		}
 		else
 		{
-			FirstReward_.Add(_1.FirstReward_);
+			FirstReward_.Add(p1.FirstReward_);
 		}
-		if (_1.CurrencyType != CurrencyType.CurrencyType_Unknow)
+		if (p1.CurrencyType != CurrencyType.CurrencyType_Unknow)
 		{
-			CurrencyType = _1.CurrencyType;
+			CurrencyType = p1.CurrencyType;
 		}
-		if (_1.FirstPrice != 0)
+		if (p1.FirstPrice != 0)
 		{
-			FirstPrice = _1.FirstPrice;
+			FirstPrice = p1.FirstPrice;
 		}
-		if (_1.DiscountPrice != 0)
+		if (p1.DiscountPrice != 0)
 		{
-			DiscountPrice = _1.DiscountPrice;
+			DiscountPrice = p1.DiscountPrice;
 		}
-		if (_1.NormalPrice != 0)
+		if (p1.NormalPrice != 0)
 		{
-			NormalPrice = _1.NormalPrice;
+			NormalPrice = p1.NormalPrice;
 		}
 		if (IncrementalPrices_ == CommonFields.DefaultInts)
 		{
 			IncrementalPrices_ = CommonFields.TempInts;
-			IncrementalPrices_.Add(_1.IncrementalPrices_);
+			IncrementalPrices_.Add(p1.IncrementalPrices_);
 			if (IncrementalPrices_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1384,20 +1384,20 @@ public sealed class ConfigDataFixedStoreItemInfo : IMessage<ConfigDataFixedStore
 		}
 		else
 		{
-			IncrementalPrices_.Add(_1.IncrementalPrices_);
+			IncrementalPrices_.Add(p1.IncrementalPrices_);
 		}
-		if (_1.DiscountStartTimeStr.Length != 0)
+		if (p1.DiscountStartTimeStr.Length != 0)
 		{
-			DiscountStartTimeStr = _1.DiscountStartTimeStr;
+			DiscountStartTimeStr = p1.DiscountStartTimeStr;
 		}
-		if (_1.DiscountEndTimeStr.Length != 0)
+		if (p1.DiscountEndTimeStr.Length != 0)
 		{
-			DiscountEndTimeStr = _1.DiscountEndTimeStr;
+			DiscountEndTimeStr = p1.DiscountEndTimeStr;
 		}
 		if (NeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			NeedItems_ = CommonFields.TempItemInfos;
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 			if (NeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -1409,119 +1409,119 @@ public sealed class ConfigDataFixedStoreItemInfo : IMessage<ConfigDataFixedStore
 		}
 		else
 		{
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 		}
-		if (_1.StoreItemLabelType != StoreItemLabelType.StoreItemLabelType_None)
+		if (p1.StoreItemLabelType != StoreItemLabelType.StoreItemLabelType_None)
 		{
-			StoreItemLabelType = _1.StoreItemLabelType;
+			StoreItemLabelType = p1.StoreItemLabelType;
 		}
-		if (_1.IsFirstOnSale)
+		if (p1.IsFirstOnSale)
 		{
-			IsFirstOnSale = _1.IsFirstOnSale;
+			IsFirstOnSale = p1.IsFirstOnSale;
 		}
-		if (_1.UISort != 0)
+		if (p1.UISort != 0)
 		{
-			UISort = _1.UISort;
+			UISort = p1.UISort;
 		}
-		if (_1.PlayerBuyMinLevel != 0)
+		if (p1.PlayerBuyMinLevel != 0)
 		{
-			PlayerBuyMinLevel = _1.PlayerBuyMinLevel;
+			PlayerBuyMinLevel = p1.PlayerBuyMinLevel;
 		}
-		if (_1.StoreItemShowType != StoreItemShowType.StoreItemShowType_None)
+		if (p1.StoreItemShowType != StoreItemShowType.StoreItemShowType_None)
 		{
-			StoreItemShowType = _1.StoreItemShowType;
+			StoreItemShowType = p1.StoreItemShowType;
 		}
-		if (_1.StoreItemShowParam1 != 0)
+		if (p1.StoreItemShowParam1 != 0)
 		{
-			StoreItemShowParam1 = _1.StoreItemShowParam1;
+			StoreItemShowParam1 = p1.StoreItemShowParam1;
 		}
-		if (_1.StoreItemShowParam2 != 0)
+		if (p1.StoreItemShowParam2 != 0)
 		{
-			StoreItemShowParam2 = _1.StoreItemShowParam2;
+			StoreItemShowParam2 = p1.StoreItemShowParam2;
 		}
-		if (_1.StoreItemUnlockType != StoreItemUnlockType.StoreItemUnlockType_None)
+		if (p1.StoreItemUnlockType != StoreItemUnlockType.StoreItemUnlockType_None)
 		{
-			StoreItemUnlockType = _1.StoreItemUnlockType;
+			StoreItemUnlockType = p1.StoreItemUnlockType;
 		}
-		if (_1.StoreItemUnlockParam1 != 0)
+		if (p1.StoreItemUnlockParam1 != 0)
 		{
-			StoreItemUnlockParam1 = _1.StoreItemUnlockParam1;
+			StoreItemUnlockParam1 = p1.StoreItemUnlockParam1;
 		}
-		if (_1.StoreItemUnlockParam2 != 0)
+		if (p1.StoreItemUnlockParam2 != 0)
 		{
-			StoreItemUnlockParam2 = _1.StoreItemUnlockParam2;
+			StoreItemUnlockParam2 = p1.StoreItemUnlockParam2;
 		}
-		if (_1.SoldOutShow)
+		if (p1.SoldOutShow)
 		{
-			SoldOutShow = _1.SoldOutShow;
+			SoldOutShow = p1.SoldOutShow;
 		}
-		if (_1.RedMark != StoreRedMarkType.StoreRedMarkType_None)
+		if (p1.RedMark != StoreRedMarkType.StoreRedMarkType_None)
 		{
-			RedMark = _1.RedMark;
+			RedMark = p1.RedMark;
 		}
-		if (_1.CanExceedLimit)
+		if (p1.CanExceedLimit)
 		{
-			CanExceedLimit = _1.CanExceedLimit;
+			CanExceedLimit = p1.CanExceedLimit;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				StoreID_ = (StoreId)_1.ReadEnum();
+				StoreID_ = (StoreId)p1.ReadEnum();
 				break;
 			case 32u:
-				ItemType_ = (ItemType)_1.ReadEnum();
+				ItemType_ = (ItemType)p1.ReadEnum();
 				break;
 			case 40u:
-				ItemId = _1.ReadInt32();
+				ItemId = p1.ReadInt32();
 				break;
 			case 48u:
-				Count = _1.ReadInt32();
+				Count = p1.ReadInt32();
 				break;
 			case 58u:
-				ShowStartTimeStr = string.Intern(_1.ReadString());
+				ShowStartTimeStr = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				ShowEndTimeStr = string.Intern(_1.ReadString());
+				ShowEndTimeStr = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				NewStateEndTimeStr = string.Intern(_1.ReadString());
+				NewStateEndTimeStr = string.Intern(p1.ReadString());
 				break;
 			case 80u:
-				StoreItemRefreshType_ = (StoreItemRefreshType)_1.ReadEnum();
+				StoreItemRefreshType_ = (StoreItemRefreshType)p1.ReadEnum();
 				break;
 			case 88u:
-				StoreItemResetParam = _1.ReadInt32();
+				StoreItemResetParam = p1.ReadInt32();
 				break;
 			case 96u:
-				SellNumMax = _1.ReadInt32();
+				SellNumMax = p1.ReadInt32();
 				break;
 			case 104u:
-				BatchSellMax = _1.ReadInt32();
+				BatchSellMax = p1.ReadInt32();
 				break;
 			case 114u:
 				if (FirstReward_ == CommonFields.DefaultItemInfos)
 				{
 					FirstReward_ = CommonFields.TempItemInfos;
-					FirstReward_.AddEntriesFrom(_1, _repeated_FirstReward_codec);
+					FirstReward_.AddEntriesFrom(p1, _repeated_FirstReward_codec);
 					if (FirstReward_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -1533,27 +1533,27 @@ public sealed class ConfigDataFixedStoreItemInfo : IMessage<ConfigDataFixedStore
 				}
 				else
 				{
-					FirstReward_.AddEntriesFrom(_1, _repeated_FirstReward_codec);
+					FirstReward_.AddEntriesFrom(p1, _repeated_FirstReward_codec);
 				}
 				break;
 			case 120u:
-				CurrencyType_ = (CurrencyType)_1.ReadEnum();
+				CurrencyType_ = (CurrencyType)p1.ReadEnum();
 				break;
 			case 128u:
-				FirstPrice = _1.ReadInt32();
+				FirstPrice = p1.ReadInt32();
 				break;
 			case 136u:
-				DiscountPrice = _1.ReadInt32();
+				DiscountPrice = p1.ReadInt32();
 				break;
 			case 144u:
-				NormalPrice = _1.ReadInt32();
+				NormalPrice = p1.ReadInt32();
 				break;
 			case 152u:
 			case 154u:
 				if (IncrementalPrices_ == CommonFields.DefaultInts)
 				{
 					IncrementalPrices_ = CommonFields.TempInts;
-					IncrementalPrices_.AddEntriesFrom(_1, _repeated_IncrementalPrices_codec);
+					IncrementalPrices_.AddEntriesFrom(p1, _repeated_IncrementalPrices_codec);
 					if (IncrementalPrices_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1565,20 +1565,20 @@ public sealed class ConfigDataFixedStoreItemInfo : IMessage<ConfigDataFixedStore
 				}
 				else
 				{
-					IncrementalPrices_.AddEntriesFrom(_1, _repeated_IncrementalPrices_codec);
+					IncrementalPrices_.AddEntriesFrom(p1, _repeated_IncrementalPrices_codec);
 				}
 				break;
 			case 162u:
-				DiscountStartTimeStr = string.Intern(_1.ReadString());
+				DiscountStartTimeStr = string.Intern(p1.ReadString());
 				break;
 			case 170u:
-				DiscountEndTimeStr = string.Intern(_1.ReadString());
+				DiscountEndTimeStr = string.Intern(p1.ReadString());
 				break;
 			case 178u:
 				if (NeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					NeedItems_ = CommonFields.TempItemInfos;
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 					if (NeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -1590,50 +1590,50 @@ public sealed class ConfigDataFixedStoreItemInfo : IMessage<ConfigDataFixedStore
 				}
 				else
 				{
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 				}
 				break;
 			case 184u:
-				StoreItemLabelType_ = (StoreItemLabelType)_1.ReadEnum();
+				StoreItemLabelType_ = (StoreItemLabelType)p1.ReadEnum();
 				break;
 			case 192u:
-				IsFirstOnSale = _1.ReadBool();
+				IsFirstOnSale = p1.ReadBool();
 				break;
 			case 200u:
-				UISort = _1.ReadInt32();
+				UISort = p1.ReadInt32();
 				break;
 			case 208u:
-				PlayerBuyMinLevel = _1.ReadInt32();
+				PlayerBuyMinLevel = p1.ReadInt32();
 				break;
 			case 216u:
-				StoreItemShowType_ = (StoreItemShowType)_1.ReadEnum();
+				StoreItemShowType_ = (StoreItemShowType)p1.ReadEnum();
 				break;
 			case 224u:
-				StoreItemShowParam1 = _1.ReadInt32();
+				StoreItemShowParam1 = p1.ReadInt32();
 				break;
 			case 232u:
-				StoreItemShowParam2 = _1.ReadInt32();
+				StoreItemShowParam2 = p1.ReadInt32();
 				break;
 			case 240u:
-				StoreItemUnlockType_ = (StoreItemUnlockType)_1.ReadEnum();
+				StoreItemUnlockType_ = (StoreItemUnlockType)p1.ReadEnum();
 				break;
 			case 248u:
-				StoreItemUnlockParam1 = _1.ReadInt32();
+				StoreItemUnlockParam1 = p1.ReadInt32();
 				break;
 			case 256u:
-				StoreItemUnlockParam2 = _1.ReadInt32();
+				StoreItemUnlockParam2 = p1.ReadInt32();
 				break;
 			case 264u:
-				SoldOutShow = _1.ReadBool();
+				SoldOutShow = p1.ReadBool();
 				break;
 			case 272u:
-				RedMark_ = (StoreRedMarkType)_1.ReadEnum();
+				RedMark_ = (StoreRedMarkType)p1.ReadEnum();
 				break;
 			case 280u:
-				CanExceedLimit = _1.ReadBool();
+				CanExceedLimit = p1.ReadBool();
 				break;
 			case 290u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

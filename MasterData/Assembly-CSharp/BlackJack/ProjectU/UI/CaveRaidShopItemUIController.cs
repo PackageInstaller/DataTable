@@ -51,32 +51,32 @@ public class CaveRaidShopItemUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_btn.onClick.AddListener(OnBtnClicked);
-		m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemDummy.transform, false, false);
+		m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemDummy.transform, p2: false, p3: false);
 	}
 
-	public void UpdateView(ItemInfoWithWeight _1, int _1)
+	public void UpdateView(ItemInfoWithWeight p1, int p2)
 	{
-		m_index = _1;
-		m_config = _1;
-		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(_1.Id);
-		m_nameText.text = BagItemHelper._0024lLB(_1.Type, _1.Id);
-		m_itemCtrl.SetItemInfo(_1.Type, _1.Id, _1.Count.ToString());
+		m_index = p2;
+		m_config = p1;
+		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(p1.Id);
+		m_nameText.text = BagItemHelper._0024TmB(p1.Type, p1.Id);
+		m_itemCtrl.SetItemInfo(p1.Type, p1.Id, p1.Count.ToString());
 		if (configDataMountainItemInfo != null && configDataMountainItemInfo.Price.Count > 0)
 		{
-			m_currencyRoot.SetActiveSafely(_1: true);
+			m_currencyRoot.SetActiveSafely(p2: true);
 			ItemInfo itemInfo = configDataMountainItemInfo.Price.get_Item(0);
 			UIUtility.SetItemIcon(m_currencyIconImage, itemInfo.ItemId, itemInfo.ItemType);
-			m_currencyCountText.text = (_1.Count * itemInfo.Count).ToString();
+			m_currencyCountText.text = (p1.Count * itemInfo.Count).ToString();
 		}
 		else
 		{
-			m_currencyRoot.SetActiveSafely(_1: false);
+			m_currencyRoot.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void SetState(EState _1, bool _1 = false, bool _1 = true, Action<bool> _1 = null)
+	public void SetState(EState p1, bool p2 = false, bool p3 = true, Action<bool> p4 = null)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(GetStateName(_1), _1, _1, _1);
+		m_mainStateCtrl.SetToUIStateExtra(GetStateName(p1), p2, p3, p4);
 	}
 
 	private void OnBtnClicked()
@@ -87,9 +87,9 @@ public class CaveRaidShopItemUIController : UIControllerBase
 		}
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.Normal => "Normal", 
 			EState.Locked => "PrestigeLocked", 

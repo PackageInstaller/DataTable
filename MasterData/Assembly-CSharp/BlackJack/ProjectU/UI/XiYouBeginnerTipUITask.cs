@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XiYouBeginnerTipUITask(string _1) : UITask(typeof(XiYouBeginnerTipUITask).Name)
+public class XiYouBeginnerTipUITask(string p1) : UITask(typeof(XiYouBeginnerTipUITask).Name)
 {
 	private static string ParamKey_ActionOnJump = "ActionOnJump";
 
@@ -39,10 +39,10 @@ public class XiYouBeginnerTipUITask(string _1) : UITask(typeof(XiYouBeginnerTipU
 
 	private event Action EventOnJump;
 
-	public static XiYouBeginnerTipUITask StartUITask(UIIntent _1, Action _1)
+	public static XiYouBeginnerTipUITask StartUITask(UIIntent p1, Action p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouBeginnerTipUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_ActionOnJump, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(XiYouBeginnerTipUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_ActionOnJump, p2);
 		XiYouBeginnerTipUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable) as XiYouBeginnerTipUITask;
 		if (obj == null)
 		{
@@ -51,22 +51,22 @@ public class XiYouBeginnerTipUITask(string _1) : UITask(typeof(XiYouBeginnerTipU
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -111,19 +111,19 @@ public class XiYouBeginnerTipUITask(string _1) : UITask(typeof(XiYouBeginnerTipU
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
 	protected override void PostUpdateView()
 	{
-		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_Xiyou, 100, 1);
+		GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_Xiyou, 100, 1);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XiYouRoguXiYouBeginnerTipUITaskeUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			XiYouRogueEnterUITask.StartRogue((m_currIntent is UIIntentReturnable uIIntentReturnable) ? uIIntentReturnable.PrevTaskIntent : null, (bool flag2) =>
 			{
@@ -136,24 +136,24 @@ public class XiYouBeginnerTipUITask(string _1) : UITask(typeof(XiYouBeginnerTipU
 		});
 	}
 
-	private void OnGoToSouShenButtonClick(UIControllerBase _1)
+	private void OnGoToSouShenButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XiYouRoguXiYouBeginnerTipUITaskeUITask.OnGoToSouShenButtonClick");
-		if (!SouShenUIUtility.IsSouShenOpen(_1: true))
+		if (!SouShenUIUtility.IsSouShenOpen(p1: true))
 		{
 			Pause();
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			SouShenUIUtility.EnterSouShenMap((m_currIntent is UIIntentReturnable uIIntentReturnable) ? uIIntentReturnable.PrevTaskIntent : null, EventOnJump);
 			Pause();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			EventOnJump = uIIntentCustom.GetClassParam<Action>(ParamKey_ActionOnJump);
 		}

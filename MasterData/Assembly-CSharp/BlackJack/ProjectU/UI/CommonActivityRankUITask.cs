@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CommonActivityRankUITask(string _1) : UITask(_1)
+public class CommonActivityRankUITask(string p1) : UITask(p1)
 {
 	private CommonActivityRankUIController m_mainCtrl;
 
@@ -63,22 +63,22 @@ public class CommonActivityRankUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, RankingListType _1, int _1 = 0, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, RankingListType p2, int p3 = 0, Action<bool> p4 = null, Action<bool> p5 = null)
 	{
-		StartUITask(_1, new List<RankingListType> { _1 }, new List<int> { _1 }, _1, _1);
+		StartUITask(p1, new List<RankingListType> { p2 }, new List<int> { p3 }, p4, p5);
 	}
 
-	public static void StartUITask(UIIntent _1, List<RankingListType> _1, List<int> _1 = null, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, List<RankingListType> p2, List<int> p3 = null, Action<bool> p4 = null, Action<bool> p5 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		uIIntentReturnable.SetParam(ParamKey_RankingListType, _1);
-		uIIntentReturnable.SetParam(ParamKey_RankingParam, _1);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
+		uIIntentReturnable.SetParam(ParamKey_RankingListType, p2);
+		uIIntentReturnable.SetParam(ParamKey_RankingParam, p3);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p4, p3: true, p5);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			List<RankingListType> classParam = uIIntentCustom.GetClassParam<List<RankingListType>>(ParamKey_RankingListType);
 			List<int> classParam2 = uIIntentCustom.GetClassParam<List<int>>(ParamKey_RankingParam);
@@ -87,18 +87,18 @@ public class CommonActivityRankUITask(string _1) : UITask(_1)
 			{
 				rankingListType = classParam.GetValueSafely(0, RankingListType.RankingListType_None);
 			}
-			int num = ((classParam2 != null && classParam2.Count >= classParam.IndexOf(rankingListType)) ? classParam2.get_Item(classParam.IndexOf(rankingListType)) : 0);
-			if (_1 != null)
+			int p3 = ((classParam2 != null && classParam2.Count >= classParam.IndexOf(rankingListType)) ? classParam2.get_Item(classParam.IndexOf(rankingListType)) : 0);
+			if (p2 != null)
 			{
-				SendRankingListReq(rankingListType, num, _1);
+				SendRankingListReq(rankingListType, p3, p2);
 			}
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -117,10 +117,10 @@ public class CommonActivityRankUITask(string _1) : UITask(_1)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -146,7 +146,7 @@ public class CommonActivityRankUITask(string _1) : UITask(_1)
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		CollectHeadIconRes(PlayerContext.GamePlayer._0024wiD(), list);
+		CollectHeadIconRes(PlayerContext.GamePlayer._0024yjD(), list);
 		if (m_rankingListInfo != null && m_rankingListInfo.PlayerList != null)
 		{
 			foreach (RankingListPlayerInfo player in m_rankingListInfo.PlayerList)
@@ -165,8 +165,8 @@ public class CommonActivityRankUITask(string _1) : UITask(_1)
 	protected override void UpdateDataCache()
 	{
 		_ = GameManager.Instance.PlayerContext;
-		string text = RankingListHelper._0024Ykb(m_rankingListType, m_rankingParam);
-		m_rankingListInfo = PlayerContext.GamePlayer._0024Lzd(text);
+		string p = RankingListHelper._0024Elb(m_rankingListType, m_rankingParam);
+		m_rankingListInfo = PlayerContext.GamePlayer._0024NaD(p);
 	}
 
 	protected override void UpdateView()
@@ -178,13 +178,13 @@ public class CommonActivityRankUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdateRankingList(m_rankingListType, m_rankingListInfo);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -194,11 +194,11 @@ public class CommonActivityRankUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnRankingListItemClick(int _1)
+	private void OnRankingListItemClick(int p1)
 	{
 		Debug.Log("CommonActivityRanUITask.OnRankingListItemClick");
-		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(m_rankingListType, _1, m_rankingParam);
-		if (playerSummaryInfo != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && playerSummaryInfo != null && !(playerSummaryInfo.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
+		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(m_rankingListType, p1, m_rankingParam);
+		if (playerSummaryInfo != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && playerSummaryInfo != null && !(playerSummaryInfo.UserId == projectUPlayerContext.GamePlayer._0024qkD()))
 		{
 			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(playerSummaryInfo, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)
@@ -209,16 +209,16 @@ public class CommonActivityRankUITask(string _1) : UITask(_1)
 		}
 	}
 
-	protected virtual void OnTabToggleClick(RankingListType _1, int _1)
+	protected virtual void OnTabToggleClick(RankingListType p1, int p2)
 	{
 		Debug.Log("CommonActivityRanUITask.OnTabToggleClick");
-		if (m_rankingListType == _1 && _1 == m_rankingParam)
+		if (m_rankingListType == p1 && p2 == m_rankingParam)
 		{
 			return;
 		}
-		m_rankingListType = _1;
-		m_rankingParam = _1;
-		SendRankingListReq(_1, _1, (bool flag) =>
+		m_rankingListType = p1;
+		m_rankingParam = p2;
+		SendRankingListReq(p1, p2, (bool flag) =>
 		{
 			if (flag)
 			{
@@ -231,30 +231,30 @@ public class CommonActivityRankUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
-		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, p2.UserId);
 	}
 
-	private void CollectHeadIconRes(long _1, List<string> _1)
+	private void CollectHeadIconRes(long p1, List<string> p2)
 	{
-		_1.Add(UIUtility.GetHeadSmallIconNameByHeadIcon(_1));
-		_1.Add(UIUtility.GetHeadRarityPathByHeadIcon(_1));
-		_1.Add(UIUtility.GetPlayerHeadFrameName(HeadIconTools.GetHeadFrame(_1)));
+		p2.Add(UIUtility.GetHeadSmallIconNameByHeadIcon(p1));
+		p2.Add(UIUtility.GetHeadRarityPathByHeadIcon(p1));
+		p2.Add(UIUtility.GetPlayerHeadFrameName(HeadIconTools.GetHeadFrame(p1)));
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_rankingListTypeList = uIIntentCustom.GetClassParam<List<RankingListType>>(ParamKey_RankingListType);
 			m_paramList = uIIntentCustom.GetClassParam<List<int>>(ParamKey_RankingParam);
@@ -278,37 +278,37 @@ public class CommonActivityRankUITask(string _1) : UITask(_1)
 		}
 	}
 
-	public static void SendRankingListReq(RankingListType _1, int _1, Action<bool> _1 = null, bool _1 = true, bool _1 = false)
+	public static void SendRankingListReq(RankingListType p1, int p2, Action<bool> p3 = null, bool p4 = true, bool p5 = false)
 	{
 		bool result = true;
-		if (!_1)
+		if (!p5)
 		{
-			string text = RankingListHelper._0024Ykb(_1, _1);
-			if (GameStaticVar.gamePlayer._0024Lzd(text) != null)
+			string p6 = RankingListHelper._0024Elb(p1, p2);
+			if (GameStaticVar.gamePlayer._0024NaD(p6) != null)
 			{
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1(result);
+					p3(result);
 				}
 				return;
 			}
 		}
-		RankingListNetTask rankingListNetTask = new RankingListNetTask(_1, _1);
+		RankingListNetTask rankingListNetTask = new RankingListNetTask(p1, p2);
 		rankingListNetTask.EventOnStop += (Task task) =>
 		{
 			RankingListNetTask rankingListNetTask2 = task as RankingListNetTask;
 			if (rankingListNetTask2.Result != 0)
 			{
 				result = false;
-				if (_1)
+				if (p4)
 				{
 					TipWindowUITask.ShowTipWindow(rankingListNetTask2.Result, TipWindowUITask.TipType.Normal);
 				}
 				Debug.LogError("CommonActivityRankUITask.SendRankingListReq fail");
 			}
-			if (_1 != null && rankingListNetTask2.RankingListType == _1 && rankingListNetTask2.P1 == _1)
+			if (p3 != null && rankingListNetTask2.RankingListType == p1 && rankingListNetTask2.P1 == p2)
 			{
-				_1(result);
+				p3(result);
 			}
 		};
 		rankingListNetTask.Start();

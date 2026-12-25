@@ -32,19 +32,19 @@ public class ULRCollectSoundUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public UIProcess GetModeSwitchUIProcess(bool _1)
+	public UIProcess GetModeSwitchUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_modeStateCtrl, _1 ? "SelectDisc" : "CDLibrary", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_modeStateCtrl, p1 ? "SelectDisc" : "CDLibrary", p3: false, p4: true));
 	}
 
-	public void OnPlayVoice(int _1)
+	public void OnPlayVoice(int p1)
 	{
-		ConfigDataULRBoxInfo configDataULRBoxInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(_1);
+		ConfigDataULRBoxInfo configDataULRBoxInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(p1);
 		m_cdImage.sprite = AssetUtility.GetSprite(configDataULRBoxInfo.DiscResPath);
 	}
 
@@ -54,11 +54,11 @@ public class ULRCollectSoundUIController : UIControllerBase
 		m_cdTweenRoot.Play();
 	}
 
-	public void OnTick(bool _1)
+	public void OnTick(bool p1)
 	{
-		if (m_cdTweenRoot.enabled != _1)
+		if (m_cdTweenRoot.enabled != p1)
 		{
-			m_cdTweenRoot.enabled = _1;
+			m_cdTweenRoot.enabled = p1;
 		}
 	}
 }

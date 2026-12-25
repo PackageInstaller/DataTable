@@ -16,13 +16,13 @@ public class UIInputFieldFilter : MonoBehaviour
 		GetComponent<InputField>().onValidateInput = ValidateInput;
 	}
 
-	protected char ValidateInput(string _1, int _1, char _1)
+	protected char ValidateInput(string p1, int p2, char p3)
 	{
-		if (char.GetUnicodeCategory(_1) == UnicodeCategory.Surrogate)
+		if (char.GetUnicodeCategory(p3) == UnicodeCategory.Surrogate)
 		{
 			return '\0';
 		}
-		string input = $"{_1}";
+		string input = $"{p3}";
 		foreach (string item in m_emojPatten)
 		{
 			if (Regex.IsMatch(input, item))
@@ -30,6 +30,6 @@ public class UIInputFieldFilter : MonoBehaviour
 				return '\0';
 			}
 		}
-		return _1;
+		return p3;
 	}
 }

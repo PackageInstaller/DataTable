@@ -8,10 +8,10 @@ public class CArrayShaderParameter
 
 	private int m_id;
 
-	public CArrayShaderParameter(string _1, int _1)
+	public CArrayShaderParameter(string p1, int p2)
 	{
-		m_value = new Vector4[_1];
-		m_id = Shader.PropertyToID(_1);
+		m_value = new Vector4[p2];
+		m_id = Shader.PropertyToID(p1);
 	}
 
 	public void UpdateShaderParameter()

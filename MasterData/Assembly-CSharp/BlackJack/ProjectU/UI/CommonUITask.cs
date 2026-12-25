@@ -26,7 +26,7 @@ using UnityEngine.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
+public class CommonUITask(string p1) : UITask(typeof(CommonUITask).Name)
 {
 	private enum PipeLineStateMaskType
 	{
@@ -205,8 +205,8 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 
 	public static CommonUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom("CommonUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom) is CommonUITask result))
+		UIIntentCustom p = new UIIntentCustom("CommonUITask");
+		if (!(UIManager.Instance.StartUITask(p) is CommonUITask result))
 		{
 			Debug.LogError("start CommonUITask error! ");
 			return null;
@@ -234,7 +234,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		CleanCacheSwitchUser();
 		if (GameManager.Instance != null)
 		{
-			GameManager.Instance.Return2Login(_1: true);
+			GameManager.Instance.Return2Login(p1: true);
 		}
 	}
 
@@ -246,7 +246,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		FaBaoUtility.m_newLinBaoIds.Clear();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_instance = this;
 		AudioPlayUtility.ClearMusicStack();
@@ -258,7 +258,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		m_stateMachine.Init(this);
 		PlayerSettingUITask.StopUITask();
 		PDSDK.Instance.m_eventOnMemoryWarning += OnMemoryWarning;
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -281,9 +281,9 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnTick()
@@ -303,7 +303,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 					m_teamInviteList.RemoveAt(num);
 					if (num == 0)
 					{
-						m_teamInviteCtrl.SetActiveSafely(_1: false);
+						m_teamInviteCtrl.SetActiveSafely(p2: false);
 						HandleCurTeamInvite();
 					}
 				}
@@ -330,7 +330,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 
 	protected override void UpdateDataCache()
 	{
-		m_prevBagSoulCount = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count();
+		m_prevBagSoulCount = GameStaticVar.gamePlayer._0024niD<SoulItemInfo>().Count();
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -368,19 +368,19 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 			m_videoCtrl = m_uiCtrlArray[4] as VideoCtrl;
 			m_videoCtrl.AutoFitScreenRatio = true;
 			m_charactervalueCtrl = m_uiCtrlArray[5] as CharacterValueAddUIController;
-			m_charactervalueCtrl.SetActiveSafely(_1: true);
-			m_charactervalueCtrl.SetActiveSafely(_1: false);
+			m_charactervalueCtrl.SetActiveSafely(p2: true);
+			m_charactervalueCtrl.SetActiveSafely(p2: false);
 			m_reputationGetCtrl = m_uiCtrlArray[6] as ReputationGetUIController;
-			m_reputationGetCtrl.SetActiveSafely(_1: false);
+			m_reputationGetCtrl.SetActiveSafely(p2: false);
 			if (m_uiCtrlArray.Length >= 7)
 			{
 				m_pvpInviteCtrl = m_uiCtrlArray[7] as PVPInviteUIController;
-				m_pvpInviteCtrl.SetActiveSafely(_1: false);
+				m_pvpInviteCtrl.SetActiveSafely(p2: false);
 			}
 			if (m_uiCtrlArray.Length >= 8)
 			{
 				m_koTipCtrl = m_uiCtrlArray[8] as ArenaKOTipUIController;
-				m_koTipCtrl.SetActiveSafely(_1: false);
+				m_koTipCtrl.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -393,7 +393,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 		if (GMManager.Instance.IsOpen && !m_mainCtrl.IsOpenDebugGUI)
 		{
-			m_mainCtrl.OpenDebugGUI(_1: true);
+			m_mainCtrl.OpenDebugGUI(p1: true);
 		}
 		m_mainCtrl.HideFadeOutLoadingFadeIn();
 	}
@@ -410,33 +410,33 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 	private void StartFriendNet()
 	{
 		GetFriendSocialRelationNetTask getFriendSocialRelationNetTask = new GetFriendSocialRelationNetTask(FriendSocialRelationFlag.Invited);
-		getFriendSocialRelationNetTask.EventOnStop += (Task task) =>
+		getFriendSocialRelationNetTask.EventOnStop += (Task p1) =>
 		{
-			_ = (task as GetFriendSocialRelationNetTask).Result;
+			_ = (p1 as GetFriendSocialRelationNetTask).Result;
 		};
 		getFriendSocialRelationNetTask.Start();
 	}
 
-	public void PlayerContext_OnNewMarqueeNtf(Marquee _1)
+	public void PlayerContext_OnNewMarqueeNtf(Marquee p1)
 	{
-		m_mainCtrl.ShowMarquee(_1.Content);
+		m_mainCtrl.ShowMarquee(p1.Content);
 	}
 
-	private void OnChatInWorldChannelMessageNtf(ChatChannelType _1, ChatInfo _1)
+	private void OnChatInWorldChannelMessageNtf(ChatChannelType p1, ChatInfo p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case ChatChannelType.Wisper:
-			OnChatChannelMessageNtf(_1, ChatChannelType.Wisper);
+			OnChatChannelMessageNtf(p2, ChatChannelType.Wisper);
 			break;
 		case ChatChannelType.Guild:
-			OnChatChannelMessageNtf(_1, ChatChannelType.Guild);
+			OnChatChannelMessageNtf(p2, ChatChannelType.Guild);
 			break;
 		case ChatChannelType.World:
-			OnChatChannelMessageNtf(_1, ChatChannelType.World);
+			OnChatChannelMessageNtf(p2, ChatChannelType.World);
 			break;
 		case ChatChannelType.System:
-			ShowListChatNotice(_1);
+			ShowListChatNotice(p2);
 			break;
 		case ChatChannelType.Team:
 		case ChatChannelType.Danmaku:
@@ -444,25 +444,25 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 	}
 
-	private void OnChatChannelMessageNtf(ChatInfo _1, ChatChannelType _1)
+	private void OnChatChannelMessageNtf(ChatInfo p1, ChatChannelType p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			UIUtility.FindUITaskWithType<WorldMapUITask>()?.ShowChatContent(_1, _1);
-			Singleton<EventManager>.Instance._0024wNb(EventID.ChatChannelMessage, _1, _1);
+			UIUtility.FindUITaskWithType<WorldMapUITask>()?.ShowChatContent(p1, p2);
+			Singleton<EventManager>.Instance._0024cOb(EventID.ChatChannelMessage, p1, p2);
 		}
 	}
 
-	public void ShowListChatNotice(ChatInfo _1)
+	public void ShowListChatNotice(ChatInfo p1)
 	{
-		if (ProjectUPlayerContext.IsNeedShowOnMarquee(_1))
+		if (ProjectUPlayerContext.IsNeedShowOnMarquee(p1))
 		{
-			if (_1 is ChatContentText chatContentText)
+			if (p1 is ChatContentText chatContentText)
 			{
 				m_mainCtrl.ShowMarquee(chatContentText.m_text);
 			}
 		}
-		else if (CheckSysChatSys() && _1 is ChatContentText chatContentText2)
+		else if (CheckSysChatSys() && p1 is ChatContentText chatContentText2)
 		{
 			m_mainCtrl.ShowChatNotice(chatContentText2.m_text);
 		}
@@ -489,62 +489,62 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		return false;
 	}
 
-	private void OnUITaskStartOrResume(string _1)
+	private void OnUITaskStartOrResume(string p1)
 	{
 		if (!CheckSysChatSys())
 		{
 			m_mainCtrl.ClearChatNotice();
 		}
-		TryDisableFullBagBannerTip(_1, _1: true);
+		TryDisableFullBagBannerTip(p1, p2: true);
 	}
 
-	private void OnUITaskStopOrPause(string _1)
+	private void OnUITaskStopOrPause(string p1)
 	{
-		TryDisableFullBagBannerTip(_1, _1: false);
+		TryDisableFullBagBannerTip(p1, p2: false);
 	}
 
-	private void TryDisableFullBagBannerTip(string _1, bool _1)
+	private void TryDisableFullBagBannerTip(string p1, bool p2)
 	{
-		if (m_disableFullBagBannerTipTaskNames.Contains(_1))
+		if (m_disableFullBagBannerTipTaskNames.Contains(p1))
 		{
-			if (_1)
+			if (p2)
 			{
-				m_disableFullBagBannerTipQueue.Add(_1);
+				m_disableFullBagBannerTipQueue.Add(p1);
 			}
-			else if (m_disableFullBagBannerTipQueue.Contains(_1))
+			else if (m_disableFullBagBannerTipQueue.Contains(p1))
 			{
-				m_disableFullBagBannerTipQueue.Remove(_1);
+				m_disableFullBagBannerTipQueue.Remove(p1);
 			}
 			else
 			{
-				UnityEngine.Debug.LogError(_1 + " not in m_disableFullBagBannerTipQueue!");
+				UnityEngine.Debug.LogError(p1 + " not in m_disableFullBagBannerTipQueue!");
 			}
 		}
 	}
 
-	public void ShowMarquee(string _1, bool _1 = false)
+	public void ShowMarquee(string p1, bool p2 = false)
 	{
-		m_mainCtrl.ShowMarquee(_1, _1);
+		m_mainCtrl.ShowMarquee(p1, p2);
 	}
 
-	public void ShowChatNotice(string _1)
+	public void ShowChatNotice(string p1)
 	{
-		m_mainCtrl.ShowChatNotice(_1);
+		m_mainCtrl.ShowChatNotice(p1);
 	}
 
-	public void ShowItemDescView(ItemType _1, int _1, GameObject _1, int _1 = 0)
+	public void ShowItemDescView(ItemType p1, int p2, GameObject p3, int p4 = 0)
 	{
 		if ((bool)m_itemDescCtrl)
 		{
-			m_itemDescCtrl.ShowDescInfo(_1, _1, _1, _1);
+			m_itemDescCtrl.ShowDescInfo(p1, p2, p3, p4);
 		}
 	}
 
-	public void ShowSpecialDescInfo(string _1, string _1, string _1, int _1, GameObject _1, int _1 = 0, string _1 = null, string _1 = null)
+	public void ShowSpecialDescInfo(string p1, string p2, string p3, int p4, GameObject p5, int p6 = 0, string p7 = null, string p8 = null)
 	{
 		if ((bool)m_itemDescCtrl)
 		{
-			m_itemDescCtrl.ShowSpecialDescInfo(_1, _1, _1, _1, _1, _1, _1, _1);
+			m_itemDescCtrl.ShowSpecialDescInfo(p1, p2, p3, p4, p5, p6, p7, p8);
 		}
 	}
 
@@ -564,19 +564,19 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 	}
 
-	public void SetItemDescUseBtn(bool _1, ItemDescUIController.EUseBtnState _1, Action _1 = null)
+	public void SetItemDescUseBtn(bool p1, ItemDescUIController.EUseBtnState p2, Action p3 = null)
 	{
 		if (m_itemDescCtrl != null)
 		{
-			m_itemDescCtrl.SetUseBtn(_1, _1, _1);
+			m_itemDescCtrl.SetUseBtn(p1, p2, p3);
 		}
 	}
 
-	public void ShowReturnBgImage(bool _1)
+	public void ShowReturnBgImage(bool p1)
 	{
 		if (m_itemDescCtrl != null)
 		{
-			m_itemDescCtrl.ShowReturnBgImage(_1);
+			m_itemDescCtrl.ShowReturnBgImage(p1);
 		}
 	}
 
@@ -588,51 +588,51 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 	}
 
-	public void ShowCampExpGet(int _1)
+	public void ShowCampExpGet(int p1)
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_YueLiIncrease");
 		if (m_campexpgetCtrl != null)
 		{
-			m_campexpgetCtrl.Show(_1);
+			m_campexpgetCtrl.Show(p1);
 		}
 	}
 
-	public void ShowReputationGet(int _1)
+	public void ShowReputationGet(int p1)
 	{
 		if (m_reputationGetCtrl != null)
 		{
-			m_reputationGetCtrl.Show(_1);
+			m_reputationGetCtrl.Show(p1);
 		}
 	}
 
-	public void SetMainCtrlActive(bool _1)
+	public void SetMainCtrlActive(bool p1)
 	{
 		if ((bool)m_mainCtrl)
 		{
-			m_mainCtrl.SetActiveSafely(_1);
+			m_mainCtrl.SetActiveSafely(p1);
 		}
 	}
 
-	public void ShowCharacterInnerPower(ConfigDataCharacterInfo _1, int _1)
+	public void ShowCharacterInnerPower(ConfigDataCharacterInfo p1, int p2)
 	{
 		if ((bool)m_charactervalueCtrl)
 		{
-			m_charactervalueCtrl.ShowInnerPower(_1, _1);
+			m_charactervalueCtrl.ShowInnerPower(p1, p2);
 		}
 	}
 
-	public void LockTeamInvite(ETeamInviteLockType _1)
+	public void LockTeamInvite(ETeamInviteLockType p1)
 	{
-		if (!m_teamInviteLockList.Contains((int)_1))
+		if (!m_teamInviteLockList.Contains((int)p1))
 		{
-			m_teamInviteLockList.Add((int)_1);
+			m_teamInviteLockList.Add((int)p1);
 		}
-		m_teamInviteCtrl.SetActiveSafely(_1: false);
+		m_teamInviteCtrl.SetActiveSafely(p2: false);
 	}
 
-	public void UnLockTeamInvite(ETeamInviteLockType _1)
+	public void UnLockTeamInvite(ETeamInviteLockType p1)
 	{
-		m_teamInviteLockList.Remove((int)_1);
+		m_teamInviteLockList.Remove((int)p1);
 		HandleCurTeamInvite();
 	}
 
@@ -649,9 +649,9 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 	}
 
-	public void EnableScreenRecordFunction(bool _1)
+	public void EnableScreenRecordFunction(bool p1)
 	{
-		m_mainCtrl.EnableScreenRecordFunction(_1);
+		m_mainCtrl.EnableScreenRecordFunction(p1);
 	}
 
 	public void EnterBattleState()
@@ -659,18 +659,18 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		m_stateMachine.EnterBattleState();
 	}
 
-	public void SetWorldMapLoadStateLoading(bool _1)
+	public void SetWorldMapLoadStateLoading(bool p1)
 	{
-		m_stateMachine.SetWorldMapLoadStateLoading(_1);
+		m_stateMachine.SetWorldMapLoadStateLoading(p1);
 	}
 
-	public void StartShowFadeOutLoadingFadeIn(Action _1, FadeStyle _1 = FadeStyle.Black, float _1 = -1f, float _1 = -1f)
+	public void StartShowFadeOutLoadingFadeIn(Action p1, FadeStyle p2 = FadeStyle.Black, float p3 = -1f, float p4 = -1f)
 	{
 		if (m_mainCtrl.IsFading())
 		{
-			_1 = 0f;
+			p3 = 0f;
 		}
-		m_corutineHelper.StartCorutine(m_mainCtrl.ShowFadeOutLoadingFadeIn(_1, _1, _1, _1));
+		m_corutineHelper.StartCorutine(m_mainCtrl.ShowFadeOutLoadingFadeIn(p1, p2, p3, p4));
 	}
 
 	public void HideFadeOutLoadingFadeIn()
@@ -678,11 +678,11 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		m_mainCtrl.HideFadeOutLoadingFadeIn();
 	}
 
-	public void ShowFade(bool _1)
+	public void ShowFade(bool p1)
 	{
 		if ((bool)m_mainCtrl)
 		{
-			m_mainCtrl.ShowFade(_1);
+			m_mainCtrl.ShowFade(p1);
 		}
 	}
 
@@ -704,18 +704,18 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		return true;
 	}
 
-	public void WaitCommonVisibleGate(Action _1)
+	public void WaitCommonVisibleGate(Action p1)
 	{
-		m_corutineHelper.StartCorutine(WaitCommonVisibleGateCoroutine(_1));
+		m_corutineHelper.StartCorutine(WaitCommonVisibleGateCoroutine(p1));
 	}
 
-	private IEnumerator WaitCommonVisibleGateCoroutine(Action _1)
+	private IEnumerator WaitCommonVisibleGateCoroutine(Action p1)
 	{
 		while (IsCommonVisibleGateBlocked())
 		{
 			yield return null;
 		}
-		_1?.Invoke();
+		p1?.Invoke();
 	}
 
 	private bool IsLoadingUITaskActive()
@@ -731,17 +731,17 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		return false;
 	}
 
-	public void WaitFadingOver(Action _1)
+	public void WaitFadingOver(Action p1)
 	{
-		m_corutineHelper.StartCorutine(m_mainCtrl.WaitFadingOver(_1));
+		m_corutineHelper.StartCorutine(m_mainCtrl.WaitFadingOver(p1));
 	}
 
-	private void EventOnOpenDialog(int _1)
+	private void EventOnOpenDialog(int p1)
 	{
-		Debug.Log("[Timeline] Event On Open Dialog： " + _1);
-		DialogUITask.StartDialogUITask(_1, DialogCallType.Guide, delegate
+		Debug.Log("[Timeline] Event On Open Dialog： " + p1);
+		DialogUITask.StartDialogUITask(p1, DialogCallType.Guide, (int num) =>
 		{
-			Singleton<EventManager>.Instance._0024vNb(EventID.Timeline_Dialog_Resume);
+			Singleton<EventManager>.Instance._0024bOb(EventID.Timeline_Dialog_Resume);
 		});
 	}
 
@@ -750,21 +750,21 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		DialogUITask.PauseUITask();
 	}
 
-	private void EventOnBattleEnded(BattleResultDataCollection _1)
+	private void EventOnBattleEnded(BattleResultDataCollection p1)
 	{
-		_ = _1?.isWin;
+		_ = p1?.isWin;
 	}
 
 	protected void RegisterEvent()
 	{
 		if (PlayerContext != null && PlayerContext.GamePlayer != null)
 		{
-			PlayerContext.GamePlayer._0024hod(OnPlayerLevelUp);
+			PlayerContext.GamePlayer._0024jpd(OnPlayerLevelUp);
 			PlayerContext.EventOnNewMarqueeNtf += PlayerContext_OnNewMarqueeNtf;
 			m_playerContext.EventOnReceiveChatMsg += OnChatInWorldChannelMessageNtf;
 			m_playerContext.EventOnServerDisconnectNtf += OnServerDisconnectNtf;
 			m_playerContext.EventOnTeamInviteNtf += OnTeamInvite;
-			PlayerContext.GamePlayer._0024cOd(OnGameFuncOpen);
+			PlayerContext.GamePlayer._0024ePd(OnGameFuncOpen);
 			PlayerContext.EventOnGameSessionEnterNtf += OnGameSessionEnter;
 			PlayerContext.EventOnArenaBattleInvitedNtf += OnPVPInvite;
 			PlayerContext.EventOnArenaBattleTimeoutNtf += OnArenaBattleTimeoutNtf;
@@ -775,21 +775,21 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 			PlayerContext.EventOnPVPLobbyGameStart += OnPVPLobbyGameStartNtf;
 			PlayerContext.EventOnAddNewOperationalActivityNtf += OnAddNewOperationalActivityNtf;
 			PlayerContext.EventOnSBSectChallengeEndNtf += OnSBSectChallengeEndNtf;
-			PlayerContext.GamePlayer._0024kOd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
-			PlayerContext.GamePlayer._0024kOd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024mPd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024mPd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
 			PlayerContext.EventOnPlayerInfoInitEnd += OnPlayerInfoInitEnd;
-			m_playerContext.GamePlayer._0024lod(PlayerContext_OnEnergyChange);
+			m_playerContext.GamePlayer._0024npd(PlayerContext_OnEnergyChange);
 		}
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.Timeline_Dialog_Open, EventOnOpenDialog);
-		Singleton<EventManager>.Instance._0024QNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.SDK_NOTIFY_REDPOINT_SUCCESS, NotifyRedPointSuccess);
-		Singleton<EventManager>.Instance._0024QNb<bool>(EventID.SDK_WEBFAQ_CB, OnSdkWebView);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnInitOrResumeUpdateView, OnUITaskStartOrResume);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.SDK_WEBACTION_SUCCESS, OnWebActionCB);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.SDK_WEBACTION_FAIL, OnWebActionCB);
-		Singleton<EventManager>.Instance._0024qNb(EventID.StopOutOfBattleUITaskBeforeEntryBattle, BeforeStopOutOfBattleUITask);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.Timeline_Dialog_Open, EventOnOpenDialog);
+		Singleton<EventManager>.Instance._0024Wob<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.SDK_NOTIFY_REDPOINT_SUCCESS, NotifyRedPointSuccess);
+		Singleton<EventManager>.Instance._0024Wob<bool>(EventID.SDK_WEBFAQ_CB, OnSdkWebView);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnInitOrResumeUpdateView, OnUITaskStartOrResume);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.SDK_WEBACTION_SUCCESS, OnWebActionCB);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.SDK_WEBACTION_FAIL, OnWebActionCB);
+		Singleton<EventManager>.Instance._0024wob(EventID.StopOutOfBattleUITaskBeforeEntryBattle, BeforeStopOutOfBattleUITask);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		ULRCollectUtils.RegisterEvent();
 	}
 
@@ -797,13 +797,13 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 	{
 		if (PlayerContext != null && PlayerContext.GamePlayer != null)
 		{
-			m_playerContext.GamePlayer._0024Lod(PlayerContext_OnEnergyChange);
-			PlayerContext.GamePlayer._0024Hod(OnPlayerLevelUp);
+			m_playerContext.GamePlayer._0024Npd(PlayerContext_OnEnergyChange);
+			PlayerContext.GamePlayer._0024Jpd(OnPlayerLevelUp);
 			PlayerContext.EventOnNewMarqueeNtf -= PlayerContext_OnNewMarqueeNtf;
 			m_playerContext.EventOnReceiveChatMsg -= OnChatInWorldChannelMessageNtf;
 			m_playerContext.EventOnServerDisconnectNtf -= OnServerDisconnectNtf;
 			m_playerContext.EventOnTeamInviteNtf -= OnTeamInvite;
-			PlayerContext.GamePlayer._0024COd(OnGameFuncOpen);
+			PlayerContext.GamePlayer._0024EPd(OnGameFuncOpen);
 			PlayerContext.EventOnGameSessionEnterNtf -= OnGameSessionEnter;
 			PlayerContext.EventOnArenaBattleInvitedNtf -= OnPVPInvite;
 			PlayerContext.EventOnArenaBattleTimeoutNtf -= OnArenaBattleTimeoutNtf;
@@ -814,19 +814,19 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 			PlayerContext.EventOnAddNewOperationalActivityNtf -= OnAddNewOperationalActivityNtf;
 			PlayerContext.EventOnSBSectChallengeEndNtf -= OnSBSectChallengeEndNtf;
 			PlayerContext.EventOnPlayerInfoInitEnd -= OnPlayerInfoInitEnd;
-			PlayerContext.GamePlayer._0024KOd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
-			PlayerContext.GamePlayer._0024KOd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024MPd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024MPd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
 		}
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024SNb(EventID.StopOutOfBattleUITaskBeforeEntryBattle, BeforeStopOutOfBattleUITask);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.Timeline_Dialog_Open, EventOnOpenDialog);
-		Singleton<EventManager>.Instance._0024tNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.SDK_NOTIFY_REDPOINT_SUCCESS, NotifyRedPointSuccess);
-		Singleton<EventManager>.Instance._0024tNb<bool>(EventID.SDK_WEBFAQ_CB, OnSdkWebView);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnInitOrResumeUpdateView, OnUITaskStartOrResume);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.SDK_WEBACTION_SUCCESS, OnWebActionCB);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.SDK_WEBACTION_FAIL, OnWebActionCB);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024Yob(EventID.StopOutOfBattleUITaskBeforeEntryBattle, BeforeStopOutOfBattleUITask);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.Timeline_Dialog_Open, EventOnOpenDialog);
+		Singleton<EventManager>.Instance._0024zob<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.SDK_NOTIFY_REDPOINT_SUCCESS, NotifyRedPointSuccess);
+		Singleton<EventManager>.Instance._0024zob<bool>(EventID.SDK_WEBFAQ_CB, OnSdkWebView);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnInitOrResumeUpdateView, OnUITaskStartOrResume);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.SDK_WEBACTION_SUCCESS, OnWebActionCB);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.SDK_WEBACTION_FAIL, OnWebActionCB);
 		ULRCollectUtils.UnRegisterEvent();
 	}
 
@@ -835,27 +835,27 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		ProjectUPlayerContext playerContext = PlayerContext;
 		if (playerContext != null && playerContext.GamePlayer != null)
 		{
-			PlayerContext.GamePlayer._0024KOd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
-			PlayerContext.GamePlayer._0024KOd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
-			PlayerContext.GamePlayer._0024kOd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
-			PlayerContext.GamePlayer._0024kOd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024MPd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024MPd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024mPd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024mPd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
 		}
 	}
 
-	private void OnSoulItemFullWaring(BagItem _1)
+	private void OnSoulItemFullWaring(BagItem p1)
 	{
 		if (m_disableFullBagBannerTipQueue.Count == 0)
 		{
-			BagUtilty.TryShowBagSoulFullWarning(null, _1: true);
+			BagUtilty.TryShowBagSoulFullWarning(null, p2: true);
 		}
 	}
 
-	private void OnGameFuncOpen(GameFunctionType _1)
+	private void OnGameFuncOpen(GameFunctionType p1)
 	{
 		Singleton<FunctionOpenManager>.Instance.RefreshAllUI();
 	}
 
-	private void OnPlayerLevelUp(int _1)
+	private void OnPlayerLevelUp(int p1)
 	{
 		if (Singleton<SDKProxy>.Instance.IsInit)
 		{
@@ -870,61 +870,61 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(JianghuPracticeSweepUITask.TaskName);
 			if (uITaskBase == null || uITaskBase.State != TaskState.Running)
 			{
-				HandlePlayerLevelUp(_1, null);
+				HandlePlayerLevelUp(p1, null);
 			}
 		}
 	}
 
-	private void PlayerContext_OnEnergyChange(int _1, int _1)
+	private void PlayerContext_OnEnergyChange(int p1, int p2)
 	{
 	}
 
-	public void HandlePlayerLevelUp(int _1, Action _1)
+	public void HandlePlayerLevelUp(int p1, Action p2)
 	{
-		int num = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024viD();
-		m_mainCtrl.ShowLevelUp(_1);
-		Debug.Log($"当前等级{_1}，当前经验{num}");
-		Singleton<EventManager>.Instance._0024vNb(EventID.Player_OnLevelUp);
+		int num = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024xjD();
+		m_mainCtrl.ShowLevelUp(p2);
+		Debug.Log($"当前等级{p1}，当前经验{num}");
+		Singleton<EventManager>.Instance._0024bOb(EventID.Player_OnLevelUp);
 	}
 
-	private void PreLoadAsset(List<string> _1)
+	private void PreLoadAsset(List<string> p1)
 	{
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_N.png@Font_N");
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_R.png@Font_R");
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_SR.png@Font_SR");
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_SSR.png@Font_SSR");
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/HeroFrame_ABS/Frame_HeroR.png@Frame_HeroR");
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/HeroFrame_ABS/Frame_HeroSR.png@Frame_HeroSR");
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/HeroFrame_ABS/Frame_HeroSSR.png@Frame_HeroSSR");
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/Material/GrayUIMaterial.mat");
-		_1.Add("Assets/GameProject/RuntimeAssets/Materials_ABS/UIMaterial/UIGrayFliter.mat");
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/Pattern_SkillN.png@Pattern_SkillN");
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/Pattern_SkillR.png@Pattern_SkillR");
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/Pattern_SkillSR.png@Pattern_SkillSR");
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/Pattern_SkillSSR.png@Pattern_SkillSSR");
-		_1.Add(ConstDefine.m_bagItemResPath);
-		_1.Add(ConstDefine.m_teamLevelUpUIResPath);
-		_1.Add(ConstDefine.m_rewardItemWithTagResPath);
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/N.png@N");
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/R.png@R");
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/SR.png@SR");
-		_1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/SSR.png@SSR");
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_N.png@Font_N");
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_R.png@Font_R");
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_SR.png@Font_SR");
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_SSR.png@Font_SSR");
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/HeroFrame_ABS/Frame_HeroR.png@Frame_HeroR");
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/HeroFrame_ABS/Frame_HeroSR.png@Frame_HeroSR");
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/HeroFrame_ABS/Frame_HeroSSR.png@Frame_HeroSSR");
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/Material/GrayUIMaterial.mat");
+		p1.Add("Assets/GameProject/RuntimeAssets/Materials_ABS/UIMaterial/UIGrayFliter.mat");
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/Pattern_SkillN.png@Pattern_SkillN");
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/Pattern_SkillR.png@Pattern_SkillR");
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/Pattern_SkillSR.png@Pattern_SkillSR");
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/Pattern_SkillSSR.png@Pattern_SkillSSR");
+		p1.Add(ConstDefine.m_bagItemResPath);
+		p1.Add(ConstDefine.m_teamLevelUpUIResPath);
+		p1.Add(ConstDefine.m_rewardItemWithTagResPath);
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/N.png@N");
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/R.png@R");
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/SR.png@SR");
+		p1.Add("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Frame/SSR.png@SSR");
 		foreach (KeyValuePair<int, ConfigDataCurrencyInfo> item in ConfigDataLoader.Instance.GetAllConfigDataCurrencyInfo())
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.Key);
-			_1.Add(configDataItemInfo.ItemIcon);
+			p1.Add(configDataItemInfo.ItemIcon);
 		}
 	}
 
-	private void OnWebActionCB(string _1)
+	private void OnWebActionCB(string p1)
 	{
-		if (_1 == "userInfo")
+		if (p1 == "userInfo")
 		{
 			WebInfoUIUtil.AskUserInfo();
 		}
 	}
 
-	private void OnSdkWebView(bool _1)
+	private void OnSdkWebView(bool p1)
 	{
 		AskUserCenter();
 	}
@@ -953,10 +953,10 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 	}
 
-	public void NotifyRedPointSuccess(string _1)
+	public void NotifyRedPointSuccess(string p1)
 	{
-		JsonData jsonData = JsonMapper.ToObject(_1);
-		int num = 0;
+		JsonData jsonData = JsonMapper.ToObject(p1);
+		int p2 = 0;
 		JsonData jsonData2 = jsonData["redInfo"];
 		if (((IDictionary)jsonData2).Contains((object)"root_usercenter"))
 		{
@@ -965,8 +965,8 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 			{
 				m_askStatus = (int)jsonData3["status"];
 			}
-			double num2 = double.Parse(jsonData["polling"].ToString());
-			m_askPollingTime = (((float)num2 > 0f) ? ((float)num2) : 60f);
+			double num = double.Parse(jsonData["polling"].ToString());
+			m_askPollingTime = (((float)num > 0f) ? ((float)num) : 60f);
 			m_askPollingLeftTime = m_askPollingTime;
 			UpdateAskState();
 		}
@@ -975,11 +975,11 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 			JsonData jsonData4 = jsonData2["root_info"];
 			if (((IDictionary)jsonData4).Contains((object)"status"))
 			{
-				num = (int)jsonData4["status"];
+				p2 = (int)jsonData4["status"];
 			}
-			double num3 = double.Parse(jsonData["polling"].ToString());
-			num3 = ((num3 > 0.0) ? num3 : 60.0);
-			WebInfoUIUtil.UpdateUserInfoRed((float)num3, num);
+			double num2 = double.Parse(jsonData["polling"].ToString());
+			num2 = ((num2 > 0.0) ? num2 : 60.0);
+			WebInfoUIUtil.UpdateUserInfoRed((float)num2, p2);
 		}
 	}
 
@@ -991,9 +991,9 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 	}
 
-	private void OnServerDisconnectNtf(int _1)
+	private void OnServerDisconnectNtf(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case -2:
 			Debug.LogError("[Login] ShutdownContextReasonSameAccountLogin");
@@ -1011,18 +1011,18 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 	}
 
-	private void OnTeamInvite(TeamInviteInfo _1)
+	private void OnTeamInvite(TeamInviteInfo p1)
 	{
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_TeamQuitVoteCD);
-		_1.TimeOut = GameStaticVar.playerContext.GetCurrServerTime().AddSeconds(num);
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_TeamQuitVoteCD);
+		p1.TimeOut = GameStaticVar.playerContext.GetCurrServerTime().AddSeconds(num);
 		for (int i = 0; i < m_teamInviteList.Count; i++)
 		{
-			if (m_teamInviteList.get_Item(i).Inviter.UserId == _1.Inviter.UserId)
+			if (m_teamInviteList.get_Item(i).Inviter.UserId == p1.Inviter.UserId)
 			{
 				return;
 			}
 		}
-		m_teamInviteList.Add(_1);
+		m_teamInviteList.Add(p1);
 		HandleCurTeamInvite();
 	}
 
@@ -1034,9 +1034,9 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 		else if (m_teamInviteList.Count != 0)
 		{
-			TeamInviteInfo teamInviteInfo = m_teamInviteList.get_Item(0);
-			m_teamInviteCtrl.SetActiveSafely(_1: true);
-			m_teamInviteCtrl.UpdateView(teamInviteInfo);
+			TeamInviteInfo p = m_teamInviteList.get_Item(0);
+			m_teamInviteCtrl.SetActiveSafely(p2: true);
+			m_teamInviteCtrl.UpdateView(p);
 		}
 	}
 
@@ -1062,9 +1062,9 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 	}
 
-	private void TeamInviteDialogUIController_OnConfirmBtnClicked(TeamInviteInfo _1)
+	private void TeamInviteDialogUIController_OnConfirmBtnClicked(TeamInviteInfo p1)
 	{
-		TeamInvitationAcceptNetTask netTask = new TeamInvitationAcceptNetTask(_1.TeamInstanceId, _1.Inviter.UserId, _1.GameFunctionType, _1.SectionId);
+		TeamInvitationAcceptNetTask netTask = new TeamInvitationAcceptNetTask(p1.TeamInstanceId, p1.Inviter.UserId, p1.GameFunctionType, p1.SectionId);
 		netTask.Start(() =>
 		{
 			if (netTask.Result == 0 || netTask.Result == 6002)
@@ -1073,14 +1073,14 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 				{
 					m_teamInviteList.RemoveAt(0);
 				}
-				m_teamInviteCtrl.SetActiveSafely(_1: false);
-				ISectionTeam sectionTeam = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024jCD();
+				m_teamInviteCtrl.SetActiveSafely(p2: false);
+				ISectionTeam sectionTeam = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024lDD();
 				if (sectionTeam != null)
 				{
 					TeamReadyUITask.StartTask(null, sectionTeam);
 				}
 				DialogUITask.PauseUITask();
-				Singleton<EventManager>.Instance._0024vNb(EventID.TeamCamp_Enter);
+				Singleton<EventManager>.Instance._0024bOb(EventID.TeamCamp_Enter);
 			}
 			else
 			{
@@ -1089,23 +1089,23 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		});
 	}
 
-	private void TeamInviteDialogUIController_OnCancelBtnClicked(TeamInviteInfo _1)
+	private void TeamInviteDialogUIController_OnCancelBtnClicked(TeamInviteInfo p1)
 	{
-		(PlayerContextBase.GetInstance() as ProjectUPlayerContext).SendTeamInvitationRefusedReq(_1.TeamInstanceId, _1.Inviter.UserId);
+		(PlayerContextBase.GetInstance() as ProjectUPlayerContext).SendTeamInvitationRefusedReq(p1.TeamInstanceId, p1.Inviter.UserId);
 		if (m_teamInviteList.Count > 0)
 		{
 			m_teamInviteList.RemoveAt(0);
 		}
-		m_teamInviteCtrl.SetActiveSafely(_1: false);
+		m_teamInviteCtrl.SetActiveSafely(p2: false);
 		HandleCurTeamInvite();
 	}
 
-	public void OnPVPInvite(int _1, string _1, string _1, int _1, int _1, int _1, int _1, int _1)
+	public void OnPVPInvite(int p1, string p2, string p3, int p4, int p5, int p6, int p7, int p8)
 	{
 		if (m_pvpInviteCtrl != null)
 		{
-			PVPInviteInfo pVPInviteInfo = new PVPInviteInfo(_1, _1, _1, _1, _1, _1, _1, _1);
-			m_pvpInviteCtrl.ShowInvite(pVPInviteInfo);
+			PVPInviteInfo p9 = new PVPInviteInfo(p1, p2, p3, p4, p5, p6, p7, p8);
+			m_pvpInviteCtrl.ShowInvite(p9);
 		}
 	}
 
@@ -1121,49 +1121,49 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 	}
 
-	private void OnEventArenaBattleCancelNtf(int _1, string _1)
+	private void OnEventArenaBattleCancelNtf(int p1, string p2)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			Debug.Log($"[OnEventArenaBattleCancelNtf]ErrorCode{_1}:{ConfigDataUtils._0024NGb(_1)}");
+			Debug.Log($"[OnEventArenaBattleCancelNtf]ErrorCode{p1}:{ConfigDataUtils._0024Thb(p1)}");
 		}
 	}
 
-	public void OnPeakArenaMatchResAckNtf(int _1, int _1, ulong _1)
+	public void OnPeakArenaMatchResAckNtf(int p1, int p2, ulong p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 		}
 		else
 		{
-			OnGameSessionEnter(_1, _1);
+			OnGameSessionEnter(p3, p2);
 		}
 	}
 
-	public void OnSouShenMatchResAckNtf(int _1, int _1, ulong _1)
+	public void OnSouShenMatchResAckNtf(int p1, int p2, ulong p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 		}
 		else
 		{
-			OnGameSessionEnter(_1, _1);
+			OnGameSessionEnter(p3, p2);
 		}
 	}
 
-	private void OnGameSessionEnter(ulong _1, int _1)
+	private void OnGameSessionEnter(ulong p1, int p2)
 	{
-		if (_1 == 17 || _1 == 22 || _1 == 60 || _1 == 75 || _1 == 23 || _1 == 49 || _1 == 70)
+		if (p2 == 17 || p2 == 22 || p2 == 60 || p2 == 75 || p2 == 23 || p2 == 49 || p2 == 70)
 		{
-			StarGameSessionInfo(_1);
+			StarGameSessionInfo(p1);
 		}
 	}
 
-	private void StarGameSessionInfo(ulong _1)
+	private void StarGameSessionInfo(ulong p1)
 	{
-		SendGameSessionInitInfoGetReqNetTask sendGameSessionInitInfoGetReqNetTask = new SendGameSessionInitInfoGetReqNetTask(_1);
+		SendGameSessionInitInfoGetReqNetTask sendGameSessionInitInfoGetReqNetTask = new SendGameSessionInitInfoGetReqNetTask(p1);
 		sendGameSessionInitInfoGetReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is SendGameSessionInitInfoGetReqNetTask sendGameSessionInitInfoGetReqNetTask2))
@@ -1190,78 +1190,78 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		sendGameSessionInitInfoGetReqNetTask.Start();
 	}
 
-	private void OnPeakArenaPlayOffStartNtf(ulong _1, int _1, int _1)
+	private void OnPeakArenaPlayOffStartNtf(ulong p1, int p2, int p3)
 	{
-		SendGameSessionInitInfoGetReqNetTask sendGameSessionInitInfoGetReqNetTask = new SendGameSessionInitInfoGetReqNetTask(_1);
+		SendGameSessionInitInfoGetReqNetTask sendGameSessionInitInfoGetReqNetTask = new SendGameSessionInitInfoGetReqNetTask(p1);
 		sendGameSessionInitInfoGetReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is SendGameSessionInitInfoGetReqNetTask sendGameSessionInitInfoGetReqNetTask2))
 			{
 				Debug.LogError("SendGameSessionInitInfoGetReqNetTask == null");
-				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
+				Singleton<EventManager>.Instance._0024cOb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
 			}
 			else if (sendGameSessionInitInfoGetReqNetTask2.IsNetworkError)
 			{
 				Debug.LogError("SendGameSessionInitInfoGetReqNetTask.IsNetworkError");
-				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
+				Singleton<EventManager>.Instance._0024cOb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
 			}
 			else if (sendGameSessionInitInfoGetReqNetTask2.Result == 0)
 			{
 				EnterPvpBattle();
-				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, 0, string.Empty);
+				Singleton<EventManager>.Instance._0024cOb(EventID.PeakArena_OnEnterBattleMsgResult, 0, string.Empty);
 			}
 			else
 			{
 				CommonUtility.ShowErrorCodeStringInfo(sendGameSessionInitInfoGetReqNetTask2.Result);
-				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, sendGameSessionInitInfoGetReqNetTask2.Result, "requestGameSessionInfoFail");
+				Singleton<EventManager>.Instance._0024cOb(EventID.PeakArena_OnEnterBattleMsgResult, sendGameSessionInitInfoGetReqNetTask2.Result, "requestGameSessionInfoFail");
 			}
 		};
 		sendGameSessionInitInfoGetReqNetTask.Start();
 	}
 
-	private void OnPVPLobbyGameStartNtf(ulong _1)
+	private void OnPVPLobbyGameStartNtf(ulong p1)
 	{
-		SendGameSessionInitInfoGetReqNetTask sendGameSessionInitInfoGetReqNetTask = new SendGameSessionInitInfoGetReqNetTask(_1);
+		SendGameSessionInitInfoGetReqNetTask sendGameSessionInitInfoGetReqNetTask = new SendGameSessionInitInfoGetReqNetTask(p1);
 		sendGameSessionInitInfoGetReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is SendGameSessionInitInfoGetReqNetTask sendGameSessionInitInfoGetReqNetTask2))
 			{
 				Debug.LogError("SendGameSessionInitInfoGetReqNetTask == null");
-				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
+				Singleton<EventManager>.Instance._0024cOb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
 			}
 			else if (sendGameSessionInitInfoGetReqNetTask2.IsNetworkError)
 			{
 				Debug.LogError("SendGameSessionInitInfoGetReqNetTask.IsNetworkError");
-				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
+				Singleton<EventManager>.Instance._0024cOb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
 			}
 			else if (sendGameSessionInitInfoGetReqNetTask2.Result == 0)
 			{
 				EnterPvpBattle();
-				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, 0, string.Empty);
+				Singleton<EventManager>.Instance._0024cOb(EventID.PeakArena_OnEnterBattleMsgResult, 0, string.Empty);
 			}
 			else
 			{
 				CommonUtility.ShowErrorCodeStringInfo(sendGameSessionInitInfoGetReqNetTask2.Result);
-				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, sendGameSessionInitInfoGetReqNetTask2.Result, "requestGameSessionInfoFail");
+				Singleton<EventManager>.Instance._0024cOb(EventID.PeakArena_OnEnterBattleMsgResult, sendGameSessionInitInfoGetReqNetTask2.Result, "requestGameSessionInfoFail");
 			}
 		};
 		sendGameSessionInitInfoGetReqNetTask.Start();
 	}
 
-	public void OnAddNewOperationalActivityNtf(ILBOperationalActivityBase _1)
+	public void OnAddNewOperationalActivityNtf(ILBOperationalActivityBase p1)
 	{
-		if (_1._0024qIe() != OperationalActivityType.OperationalActivityType_XianJian)
+		if (p1._0024fke() != OperationalActivityType.OperationalActivityType_XianJian)
 		{
 			return;
 		}
-		RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
+		RepeatedField<ActivityParam> operationalActivityParms = p1._0024Fke().OperationalActivityParms;
 		if (operationalActivityParms.Count >= 1)
 		{
-			int p = operationalActivityParms.get_Item(0).P3;
-			ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p);
+			int p2 = operationalActivityParms.get_Item(0).P3;
+			ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p2);
 			if (configDataWorldMapInfo != null)
 			{
-				m_playerContext.GamePlayer._0024BWD(p, configDataWorldMapInfo);
+				m_playerContext.GamePlayer._0024DXD(p2, configDataWorldMapInfo);
 			}
 		}
 	}
@@ -1269,18 +1269,18 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 	protected override void OnReconnectInitEnd()
 	{
 		bool hasInstance = Singleton<BattleManager>.HasInstance;
-		if (m_playerContext.GamePlayer._0024UJd() && !hasInstance)
+		if (m_playerContext.GamePlayer._0024WKd() && !hasInstance)
 		{
-			ulong num = m_playerContext.GamePlayer._0024TJd();
-			Debug.Log("CheckPVPReconnect StarGameSessionInfo GameSessionId:" + num);
-			StarGameSessionInfo(num);
+			ulong p = m_playerContext.GamePlayer._0024VKd();
+			Debug.Log("CheckPVPReconnect StarGameSessionInfo GameSessionId:" + p);
+			StarGameSessionInfo(p);
 		}
 	}
 
-	private void OnSBSectChallengeEndNtf(bool _1, bool _1, int _1, ulong _1)
+	private void OnSBSectChallengeEndNtf(bool p1, bool p2, int p3, ulong p4)
 	{
-		Singleton<SBSectAttackResultLocalDataManager>.Instance.Save(_1, _1, _1, _1);
-		Singleton<EventManager>.Instance._0024vNb(EventID.SBSect_ChallengeEnd);
+		Singleton<SBSectAttackResultLocalDataManager>.Instance.Save(p4, p1, p2, p3);
+		Singleton<EventManager>.Instance._0024bOb(EventID.SBSect_ChallengeEnd);
 	}
 
 	public void EnterWorldMap()
@@ -1288,30 +1288,30 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		EnterWorldMap(0);
 	}
 
-	public void EnterWorldMap(int _1, int _1 = 0, bool _1 = true, Action _1 = null)
+	public void EnterWorldMap(int p1, int p2 = 0, bool p3 = true, Action p4 = null)
 	{
 		WorldMapType type = WorldMapUtil.GetCurMapInfo().Type;
-		if (_1 == 0 && !WorldMapUtil.IsWorldMapByType(type) && WorldMapUtil.GetCurMapInfo().Type != WorldMapType.WorldMapType_Maze && WorldMapUtil.GetCurMapInfo().Type != WorldMapType.WorldMapType_Maze2)
+		if (p2 == 0 && !WorldMapUtil.IsWorldMapByType(type) && WorldMapUtil.GetCurMapInfo().Type != WorldMapType.WorldMapType_Maze && WorldMapUtil.GetCurMapInfo().Type != WorldMapType.WorldMapType_Maze2)
 		{
-			_1 = WorldMapUtil.GetCurMapInfo().ReturnWorldMapId;
+			p2 = WorldMapUtil.GetCurMapInfo().ReturnWorldMapId;
 		}
-		if (_1 == 0)
+		if (p2 == 0)
 		{
 			EnterMapType = EnterMapType.World;
-			m_stateMachine.EnterWorldMap(_1, _1, _1, _1);
+			m_stateMachine.EnterWorldMap(p1, p2, p3, p4);
 			return;
 		}
-		Singleton<HappeningManager>.Instance.ChangeWorldMap(_1, WorldMapPipeType.MapChange, delegate
+		Singleton<HappeningManager>.Instance.ChangeWorldMap(p2, WorldMapPipeType.MapChange, (WorldMapPipeType worldMapPipeType) =>
 		{
 			EnterMapType = EnterMapType.World;
-			m_stateMachine.EnterWorldMap(_1, _1, _1, _1);
+			m_stateMachine.EnterWorldMap(p1, p2, p3, p4);
 		});
 	}
 
-	public void EnterCamp(Func<bool> _1 = null)
+	public void EnterCamp(Func<bool> p1 = null)
 	{
 		EnterMapType = EnterMapType.Camp;
-		m_stateMachine.EnterCamp(_1);
+		m_stateMachine.EnterCamp(p1);
 	}
 
 	private void EnterPvpBattle()
@@ -1330,29 +1330,29 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		});
 	}
 
-	public void EnterMLScene(int _1, UIIntent _1 = null)
+	public void EnterMLScene(int p1, UIIntent p2 = null)
 	{
 		EnterMapType = EnterMapType.MLSceneMap;
-		m_stateMachine.EnterMLSceneMap(_1, _1);
+		m_stateMachine.EnterMLSceneMap(p1, p2);
 	}
 
-	public bool FirstEnterXianJianCamp(Func<bool> _1 = null)
+	public bool FirstEnterXianJianCamp(Func<bool> p1 = null)
 	{
-		int num = 16;
-		ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(num);
+		int p2 = 16;
+		ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p2);
 		if (configDataWorldMapInfo == null)
 		{
 			Debug.LogError("in OnShowCampActivity, conf Error !");
 			return false;
 		}
-		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(configDataWorldMapInfo.StartWayPoint);
+		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024eXD(configDataWorldMapInfo.StartWayPoint);
 		int firstXianJianEventId = WorldMapUtil.GetFirstXianJianEventId();
 		bool flag = false;
-		if (!m_playerContext.GamePlayer._0024dWD(firstXianJianEventId) && wayPointInfo != null)
+		if (!m_playerContext.GamePlayer._0024fXD(firstXianJianEventId) && wayPointInfo != null)
 		{
 			flag = true;
-			OperationalActivityType operationalActivityType = configDataWorldMapInfo.Type._0024jnb();
-			if (operationalActivityType != OperationalActivityType.OperationalActivityType_None && m_playerContext.GamePlayer is GamePlayerBase gamePlayerBase && !gamePlayerBase._0024BZD(operationalActivityType))
+			OperationalActivityType operationalActivityType = configDataWorldMapInfo.Type._0024pNb();
+			if (operationalActivityType != OperationalActivityType.OperationalActivityType_None && m_playerContext.GamePlayer is GamePlayerBase gamePlayerBase && !gamePlayerBase._0024DAe(operationalActivityType))
 			{
 				flag = false;
 			}
@@ -1368,12 +1368,12 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		return true;
 	}
 
-	public bool EnterActivityCamp(int _1 = 0, Func<bool> _1 = null, UIIntent _1 = null)
+	public bool EnterActivityCamp(int p1 = 0, Func<bool> p2 = null, UIIntent p3 = null)
 	{
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = null;
 		foreach (KeyValuePair<int, ConfigDataUnrealSeaSetting> item in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaSetting())
 		{
-			if (item.Value.ActivityID == _1)
+			if (item.Value.ActivityID == p1)
 			{
 				configDataUnrealSeaSetting = item.Value;
 				break;
@@ -1388,7 +1388,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 				if (configDataUnrealSeaBattleSectionInfo != null)
 				{
 					ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-					if (configDataUnrealSeaLevelInfo != null && !PlayerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID) && !OperateActivityUIUtil.IsActivityRunning(OperateActivityUIUtil.GetActivityInfo(_1)))
+					if (configDataUnrealSeaLevelInfo != null && !PlayerContext.GamePlayer._0024qae(configDataUnrealSeaLevelInfo.ID) && !OperateActivityUIUtil.IsActivityRunning(OperateActivityUIUtil.GetActivityInfo(p1)))
 					{
 						TipWindowUITask.ShowTipWindow(7311, TipWindowUITask.TipType.Normal);
 						return false;
@@ -1397,25 +1397,25 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 			}
 		}
 		EnterMapType = EnterMapType.ActivityCamp;
-		m_stateMachine.EnterActivityCampMap(_1, _1, _1);
+		m_stateMachine.EnterActivityCampMap(p1, p2, p3);
 		return true;
 	}
 
-	public IEnumerator OnReleaseAssetWhenEnterCamp(Action _1 = null)
+	public IEnumerator OnReleaseAssetWhenEnterCamp(Action p1 = null)
 	{
 		MonoSingleton<CharacterPrefabPoolManager>.Instance.CleanUnusedPool();
 		yield return null;
 		yield return ResourceManager.Instance.UnloadUnusedAssetDirectWithoutBundle();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1();
-			_1 = null;
+			p1();
+			p1 = null;
 		}
 	}
 
 	protected override void OnMemoryWarning()
 	{
-		if (!DeviceInfoRatingHelper._0024mNb() || Singleton<BattleManager>.HasInstance)
+		if (!DeviceInfoRatingHelper._0024sob() || Singleton<BattleManager>.HasInstance)
 		{
 			return;
 		}
@@ -1423,7 +1423,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		if (!(realtimeSinceStartup - m_lastLowMemoryUnloadTime < 180f))
 		{
 			m_lastLowMemoryUnloadTime = realtimeSinceStartup;
-			MonoSingleton<UITaskPoolManager>.Instance._0024eqb();
+			MonoSingleton<UITaskPoolManager>.Instance._0024LQb();
 			if (Singleton<EZ_PoolManager>.HasInstance)
 			{
 				Singleton<EZ_PoolManager>.Instance.ClearUnusedPool();
@@ -1447,9 +1447,9 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		m_corutineHelper.StartCorutine(ReleaseUnUsedAsset);
 	}
 
-	public void StartUnLoadUnUseAssetWithoutBundle(Action _1)
+	public void StartUnLoadUnUseAssetWithoutBundle(Action p1)
 	{
-		m_corutineHelper.StartCorutine(OnReleaseAssetWhenEnterCamp(_1));
+		m_corutineHelper.StartCorutine(OnReleaseAssetWhenEnterCamp(p1));
 	}
 
 	private IEnumerator ReleaseUnUsedAsset()
@@ -1461,40 +1461,40 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		ResourceManager.Instance.CleanUnusedAssetsCache();
 	}
 
-	public void EnterXianJianMap(bool _1 = true, Action _1 = null)
+	public void EnterXianJianMap(bool p1 = true, Action p2 = null)
 	{
 		EnterMapType = EnterMapType.XianJianMap;
-		m_stateMachine.EnterXianJianMap(_1, _1);
+		m_stateMachine.EnterXianJianMap(p1, p2);
 	}
 
-	public void EnterBaoQTMap(bool _1 = true, Action _1 = null)
+	public void EnterBaoQTMap(bool p1 = true, Action p2 = null)
 	{
 		EnterMapType = EnterMapType.BaoQingTian;
-		m_stateMachine.EnterBaoQingTianMap(_1, _1);
+		m_stateMachine.EnterBaoQingTianMap(p1, p2);
 	}
 
-	public void EnterBaoQT(UIIntent _1)
+	public void EnterBaoQT(UIIntent p1)
 	{
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BaoQingTianFirstWayPointId);
-		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(num);
-		int firstWayPointEvent = WorldMapUtil.GetHappeningEventIdOnWayPoint(num);
-		if (firstWayPointEvent != 0 && wayPointInfo != null && !m_playerContext.GamePlayer._0024dWD(firstWayPointEvent))
+		int p2 = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BaoQingTianFirstWayPointId);
+		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024eXD(p2);
+		int firstWayPointEvent = WorldMapUtil.GetHappeningEventIdOnWayPoint(p2);
+		if (firstWayPointEvent != 0 && wayPointInfo != null && !m_playerContext.GamePlayer._0024fXD(firstWayPointEvent))
 		{
-			EnterBaoQTMap(_1: true, () =>
+			EnterBaoQTMap(p1: true, () =>
 			{
 				Singleton<HappeningManager>.Instance.StartWaypointEvent(firstWayPointEvent, wayPointInfo, null);
 			});
 		}
 		else
 		{
-			BaoQTBookUITask.StartUITask(_1);
+			BaoQTBookUITask.StartUITask(p1);
 		}
 	}
 
-	public void EnterMidAutomn(int _1, int _1 = 1, Action _1 = null)
+	public void EnterMidAutomn(int p1, int p2 = 1, Action p3 = null)
 	{
 		EnterMapType = EnterMapType.MidAutumn;
-		m_stateMachine.EnterMidAutumnMap(_1, _1, _1);
+		m_stateMachine.EnterMidAutumnMap(p1, p2, p3);
 	}
 
 	public void EnterStrangeMaze2()
@@ -1509,10 +1509,10 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 	}
 
-	public void EnterMazeMap(bool _1 = true, Action _1 = null)
+	public void EnterMazeMap(bool p1 = true, Action p2 = null)
 	{
 		EnterMapType = EnterMapType.NewStrangeMaze;
-		m_stateMachine.EnterStrangeMazeMap(_1, _1);
+		m_stateMachine.EnterStrangeMazeMap(p1, p2);
 	}
 
 	public void StartFirstWayPointEvent()
@@ -1520,21 +1520,21 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		StartWayPointScenario(WorldMapUtil.GetFirstWayPointEventId(), 20100100, WorldMapUtil.GetFirstWayPointId());
 	}
 
-	public void StartWayPointScenario(int _1, int _1, int _1)
+	public void StartWayPointScenario(int p1, int p2, int p3)
 	{
-		WayPointEventInfo wayPointEventInfo = new WayPointEventInfo(_1, null);
+		WayPointEventInfo wayPointEventInfo = new WayPointEventInfo(p1, null);
 		Happening happening = Singleton<HappeningManager>.Instance.Happening;
 		happening.Clear();
-		WayPointInfo wayPointInfo = PlayerContext.GamePlayer._0024cWD(_1);
-		happening.InitWayPointInfo(BattleType.BattleType_WayPointEvent, wayPointEventInfo, wayPointInfo, null, wayPointEventInfo.m_battleSceneId);
+		WayPointInfo p4 = PlayerContext.GamePlayer._0024eXD(p3);
+		happening.InitWayPointInfo(BattleType.BattleType_WayPointEvent, wayPointEventInfo, p4, null, wayPointEventInfo.m_battleSceneId);
 		happening.SetBattleAfter(BattleType.BattleType_WayPointEvent, wayPointEventInfo.m_battleSceneId, wayPointEventInfo.m_dialogInfoAfter, wayPointEventInfo.m_videoAfter);
-		WayPointEventStartNetTask wayPointEventStartNetTask = new WayPointEventStartNetTask(_1, _1);
+		WayPointEventStartNetTask wayPointEventStartNetTask = new WayPointEventStartNetTask(p3, p1);
 		wayPointEventStartNetTask.EventOnStop += (Task task) =>
 		{
 			WayPointEventStartNetTask wayPointEventStartNetTask2 = task as WayPointEventStartNetTask;
 			if (wayPointEventStartNetTask2 != null && wayPointEventStartNetTask2.Result == 0)
 			{
-				Singleton<BattleManager>.Instance.StartBattle(_1);
+				Singleton<BattleManager>.Instance.StartBattle(p2);
 			}
 			else
 			{
@@ -1552,14 +1552,14 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 		UnityEngine.Debug.Log("BeforeStopOutOfBattleUITask Entry");
 		ActivityIntegrationEntryUITask.ActivityEntryUIIntentWhoStartBattle = null;
-		int num = MonoSingleton<UITaskPoolManager>.Instance.RunningAndPausedTaskLst.FindLastIndex((string text) =>
+		int num = MonoSingleton<UITaskPoolManager>.Instance.RunningAndPausedTaskLst.FindLastIndex((string p1) =>
 		{
-			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(text);
+			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(p1);
 			if (!(uITaskBase.CurrentIntent is UIIntentReturnable))
 			{
 				return false;
 			}
-			string text2 = uITaskBase.CurrentIntent.TargetTaskName;
+			string text = uITaskBase.CurrentIntent.TargetTaskName;
 			UIIntent prevTaskIntent = ((UIIntentReturnable)uITaskBase.CurrentIntent).PrevTaskIntent;
 			while (prevTaskIntent is UIIntentReturnable && prevTaskIntent.TargetTaskName != typeof(WorldMapUITask).Name)
 			{
@@ -1567,10 +1567,10 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 				{
 					return false;
 				}
-				text2 = text2 + "/" + prevTaskIntent.TargetTaskName;
+				text = text + "/" + prevTaskIntent.TargetTaskName;
 				if (prevTaskIntent.TargetTaskName == typeof(ActivityIntegrationEntryUITask).Name)
 				{
-					Debug.Log("BeforeStopOutOfBattleUITask Exit: " + text2);
+					Debug.Log("BeforeStopOutOfBattleUITask Exit: " + text);
 					return true;
 				}
 				prevTaskIntent = ((UIIntentReturnable)prevTaskIntent).PrevTaskIntent;
@@ -1601,9 +1601,9 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 	}
 
-	public void BattleReturn(EReturnTarget _1)
+	public void BattleReturn(EReturnTarget p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case EReturnTarget.Camp:
 			EnterCamp();
@@ -1622,7 +1622,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 			break;
 		case EReturnTarget.SpringFestival:
 			Singleton<BattleManager>.DestroyInstance();
-			if (CampCharacterActivityEntry.IsSpringFestivalActivityOpen(_1: true))
+			if (CampCharacterActivityEntry.IsSpringFestivalActivityOpen(p1: true))
 			{
 				CampCharacterActivityEntry.EnterActivity(null);
 			}
@@ -1637,21 +1637,21 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 	}
 
-	public void AlignCommonSkillDescCtrl(RectTransform _1)
+	public void AlignCommonSkillDescCtrl(RectTransform p1)
 	{
 		if (!(null == m_commonSkillDescCtrl))
 		{
 			RectTransform component = m_commonSkillDescCtrl.m_detail.GetComponent<RectTransform>();
 			LayoutRebuilder.ForceRebuildLayoutImmediate(component);
-			component.anchoredPosition = new Vector2(GetAnchorPosx(_1, component), component.anchoredPosition.y);
+			component.anchoredPosition = new Vector2(GetAnchorPosx(p1, component), component.anchoredPosition.y);
 		}
 	}
 
-	public void AlignCommonSkillDescCtrl(Vector2 _1)
+	public void AlignCommonSkillDescCtrl(Vector2 p1)
 	{
 		if (!(null == m_commonSkillDescCtrl))
 		{
-			m_commonSkillDescCtrl.m_detail.GetComponent<RectTransform>().anchoredPosition = _1;
+			m_commonSkillDescCtrl.m_detail.GetComponent<RectTransform>().anchoredPosition = p1;
 		}
 	}
 
@@ -1666,54 +1666,54 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		return m_commonSkillDescCtrl;
 	}
 
-	public BattleSkillDescItemUIController GetBattleSkillDescCtrl(RectTransform _1)
+	public BattleSkillDescItemUIController GetBattleSkillDescCtrl(RectTransform p1)
 	{
 		if (null == m_autoBattleSkillDescCtrl)
 		{
 			m_autoBattleSkillDescCtrl = BattleSkillDescItemUIController.Create(m_mainCtrl.transform);
 		}
 		RectTransform component = m_autoBattleSkillDescCtrl.GetComponent<RectTransform>();
-		component.anchoredPosition = new Vector2(GetAnchorPosx(_1, component), component.anchoredPosition.y);
+		component.anchoredPosition = new Vector2(GetAnchorPosx(p1, component), component.anchoredPosition.y);
 		return m_autoBattleSkillDescCtrl;
 	}
 
-	public BattleSkillDescItemUIController GetBattleSkillDescCtrl(Vector2 _1)
+	public BattleSkillDescItemUIController GetBattleSkillDescCtrl(Vector2 p1)
 	{
 		if (null == m_autoBattleSkillDescCtrl)
 		{
 			m_autoBattleSkillDescCtrl = BattleSkillDescItemUIController.Create(m_mainCtrl.transform);
 		}
-		m_autoBattleSkillDescCtrl.GetComponent<RectTransform>().anchoredPosition = _1;
+		m_autoBattleSkillDescCtrl.GetComponent<RectTransform>().anchoredPosition = p1;
 		return m_autoBattleSkillDescCtrl;
 	}
 
-	public BuffDescItemUIController GetBattleBufDescCtrl(RectTransform _1)
+	public BuffDescItemUIController GetBattleBufDescCtrl(RectTransform p1)
 	{
 		if (null == m_autoBattleBufDescCtrl)
 		{
 			m_autoBattleBufDescCtrl = BuffDescItemUIController.Create(m_mainCtrl.transform);
 		}
 		RectTransform bufMainRoot = m_autoBattleBufDescCtrl.m_bufMainRoot;
-		bufMainRoot.anchoredPosition = new Vector2(GetAnchorPosx(_1, bufMainRoot), bufMainRoot.anchoredPosition.y);
+		bufMainRoot.anchoredPosition = new Vector2(GetAnchorPosx(p1, bufMainRoot), bufMainRoot.anchoredPosition.y);
 		return m_autoBattleBufDescCtrl;
 	}
 
-	public BuffDescItemUIController GetBattleBufDescCtrl(Vector2 _1)
+	public BuffDescItemUIController GetBattleBufDescCtrl(Vector2 p1)
 	{
 		if (null == m_autoBattleBufDescCtrl)
 		{
 			m_autoBattleBufDescCtrl = BuffDescItemUIController.Create(m_mainCtrl.transform);
 		}
-		m_autoBattleBufDescCtrl.m_bufMainRoot.anchoredPosition = _1;
+		m_autoBattleBufDescCtrl.m_bufMainRoot.anchoredPosition = p1;
 		return m_autoBattleBufDescCtrl;
 	}
 
-	private float GetAnchorPosx(RectTransform _1, RectTransform _1)
+	private float GetAnchorPosx(RectTransform p1, RectTransform p2)
 	{
 		Vector3 vector = new Vector3(float.MaxValue, float.MaxValue, float.MaxValue);
 		Vector3 vector2 = new Vector3(float.MinValue, float.MinValue, float.MinValue);
 		Matrix4x4 worldToLocalMatrix = m_mainCtrl.transform.worldToLocalMatrix;
-		_1.GetWorldCorners(m_corners);
+		p1.GetWorldCorners(m_corners);
 		for (int i = 0; i < 4; i++)
 		{
 			Vector3 lhs = worldToLocalMatrix.MultiplyPoint3x4(m_corners[i]);
@@ -1722,8 +1722,8 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 		Bounds bounds = new Bounds(vector, Vector3.zero);
 		bounds.Encapsulate(vector2);
-		float num = bounds.center.x - bounds.size.x / 2f - (1f - _1.pivot.x) * _1.rect.width;
-		float num2 = bounds.center.x + bounds.size.x / 2f + _1.pivot.x * _1.rect.width;
+		float num = bounds.center.x - bounds.size.x / 2f - (1f - p2.pivot.x) * p2.rect.width;
+		float num2 = bounds.center.x + bounds.size.x / 2f + p2.pivot.x * p2.rect.width;
 		if (!(Mathf.Abs(num) < Mathf.Abs(num2)))
 		{
 			return num2;
@@ -1731,20 +1731,20 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		return num;
 	}
 
-	public static Vector2 GetAlignAnchorPos(RectTransform _1, Vector3 _1, bool _1 = false, bool _1 = false)
+	public static Vector2 GetAlignAnchorPos(RectTransform p1, Vector3 p2, bool p3 = false, bool p4 = false)
 	{
-		if (null == _1 || null == _1.parent || Instance == null)
+		if (null == p1 || null == p1.parent || Instance == null)
 		{
 			return Vector2.zero;
 		}
-		Vector3 vector = _1.parent.worldToLocalMatrix.MultiplyPoint3x4(_1);
-		Vector2 anchoredPosition = _1.anchoredPosition;
+		Vector3 vector = p1.parent.worldToLocalMatrix.MultiplyPoint3x4(p2);
+		Vector2 anchoredPosition = p1.anchoredPosition;
 		Vector2 vector2 = anchoredPosition;
-		if (_1)
+		if (p3)
 		{
 			vector2.x = vector.x;
 		}
-		else if (_1)
+		else if (p4)
 		{
 			vector2.y = vector.y;
 		}
@@ -1752,12 +1752,12 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		{
 			vector2 = vector;
 		}
-		_1.anchoredPosition = vector2;
+		p1.anchoredPosition = vector2;
 		Vector3 vector3 = new Vector3(float.MaxValue, float.MaxValue, float.MaxValue);
 		Vector3 vector4 = new Vector3(float.MinValue, float.MinValue, float.MinValue);
 		Matrix4x4 worldToLocalMatrix = Instance.m_mainCtrl.transform.worldToLocalMatrix;
 		Vector3[] array = new Vector3[4];
-		_1.GetWorldCorners(array);
+		p1.GetWorldCorners(array);
 		for (int i = 0; i < 4; i++)
 		{
 			Vector3 lhs = worldToLocalMatrix.MultiplyPoint3x4(array[i]);
@@ -1788,19 +1788,19 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		}
 		vector2.x += num;
 		vector2.y += num2;
-		_1.anchoredPosition = anchoredPosition;
+		p1.anchoredPosition = anchoredPosition;
 		return vector2;
 	}
 
-	public void OnSoulItemChangeCb_AutoMark(BagItem _1)
+	public void OnSoulItemChangeCb_AutoMark(BagItem p1)
 	{
-		SoulItemInfo soulItemInfo = _1 as SoulItemInfo;
+		SoulItemInfo soulItemInfo = p1 as SoulItemInfo;
 		Debug.LogWarning("soulfilterplan auto enter.ID=" + ((soulItemInfo == null) ? "null" : soulItemInfo.InstanceId.ToString()) + " IsLocked=" + (soulItemInfo?.IsLocked ?? false) + " PreDiscard=" + (soulItemInfo?.PreDiscard ?? false));
-		if (soulItemInfo == null || soulItemInfo.IsLocked || soulItemInfo.PreDiscard || _1.m_count <= 0 || _1.ItemConfig == null)
+		if (soulItemInfo == null || soulItemInfo.IsLocked || soulItemInfo.PreDiscard || p1.m_count <= 0 || p1.ItemConfig == null)
 		{
 			return;
 		}
-		IEnumerable<SoulFilterPlanInfo> enumerable = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024tcD() : null);
+		IEnumerable<SoulFilterPlanInfo> enumerable = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024vdD() : null);
 		if (enumerable == null || enumerable.Count() < 1)
 		{
 			return;
@@ -1861,11 +1861,11 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		bool flag2 = m_markIds.Count > 0;
 		if (flag)
 		{
-			Debug.LogWarning("soulfilterplan auto batch.Action=Discard InstanceIds=[" + string.Join(",", m_discardIds.Select((long num) => num.ToString()).ToArray()) + "]");
-			ItemDiscardNetTask itemDiscardNetTask = new ItemDiscardNetTask(m_discardIds, _1: true);
-			itemDiscardNetTask.EventOnStop += (Task task) =>
+			Debug.LogWarning("soulfilterplan auto batch.Action=Discard InstanceIds=[" + string.Join(",", m_discardIds.Select((long p1) => p1.ToString()).ToArray()) + "]");
+			ItemDiscardNetTask itemDiscardNetTask = new ItemDiscardNetTask(m_discardIds, p2: true);
+			itemDiscardNetTask.EventOnStop += (Task p1) =>
 			{
-				if (task is ItemDiscardNetTask { Result: 0 })
+				if (p1 is ItemDiscardNetTask { Result: 0 })
 				{
 					TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulFilterPlanTip6, TipWindowUITask.TipType.Loop);
 				}
@@ -1877,11 +1877,11 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		{
 			return;
 		}
-		Debug.LogWarning("soulfilterplan auto batch.Action=Lock InstanceIds=[" + string.Join(",", m_markIds.Select((long num) => num.ToString()).ToArray()) + "]");
-		ItemLockNetTask itemLockNetTask = new ItemLockNetTask(m_markIds, _1: true);
-		itemLockNetTask.EventOnStop += (Task task) =>
+		Debug.LogWarning("soulfilterplan auto batch.Action=Lock InstanceIds=[" + string.Join(",", m_markIds.Select((long p1) => p1.ToString()).ToArray()) + "]");
+		ItemLockNetTask itemLockNetTask = new ItemLockNetTask(m_markIds, p2: true);
+		itemLockNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is ItemLockNetTask { Result: 0 })
+			if (p1 is ItemLockNetTask { Result: 0 })
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulFilterPlanTip7, TipWindowUITask.TipType.Loop);
 			}

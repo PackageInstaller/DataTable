@@ -1231,13 +1231,13 @@
     "ID": 152,
     "GameFunctionType": "GameFunctionType_BotGameShowFormation",
     "Name1StrKey": "ST:244500",
-    "Desc1StrKey": "ST:245264"
+    "Desc1StrKey": "ST:276526"
   },
   {
     "ID": 153,
     "GameFunctionType": "GameFunctionType_BotGame_BattleStage",
     "Name1StrKey": "ST:245259",
-    "Desc1StrKey": "ST:245265"
+    "Desc1StrKey": "ST:276477"
   },
   {
     "ID": 154,
@@ -1380,5 +1380,17 @@
     "Desc1StrKey": "ST:270660",
     "Name2StrKey": "ST:268692",
     "Desc2StrKey": "ST:268693"
+  },
+  {
+    "ID": 175,
+    "GameFunctionType": "GameFunctionType_MajorBattleField",
+    "Name1StrKey": "ST:105785",
+    "Desc1StrKey": "ST:276152"
+  },
+  {
+    "ID": 176,
+    "GameFunctionType": "GameFunctionType_UnrealSeaSanGuo",
+    "Name1StrKey": "ST:105785",
+    "Desc1StrKey": "ST:262285"
   }
 ]

@@ -23,7 +23,7 @@ public abstract class OPATPanelBaseUIController : MonoBehaviour
 			{
 				return null;
 			}
-			return projectUPlayerContext.GamePlayer._0024vYD(ActivityInstanceId);
+			return projectUPlayerContext.GamePlayer._0024xZD(ActivityInstanceId);
 		}
 	}
 
@@ -32,12 +32,12 @@ public abstract class OPATPanelBaseUIController : MonoBehaviour
 		OnInit();
 	}
 
-	public virtual void OpenInfo(ILBOperationalActivityBase _1)
+	public virtual void OpenInfo(ILBOperationalActivityBase p1)
 	{
-		ActivityInstanceId = _1?._0024PIe() ?? 0;
+		ActivityInstanceId = p1?._0024Eke() ?? 0;
 		m_canvasGroup.alpha = 1f;
 		m_canvasGroup.blocksRaycasts = true;
-		UpdateInfo(_1);
+		UpdateInfo(p1);
 	}
 
 	public virtual void CloseInfo()
@@ -46,9 +46,9 @@ public abstract class OPATPanelBaseUIController : MonoBehaviour
 		m_canvasGroup.blocksRaycasts = false;
 	}
 
-	public virtual void UpdateInfo(ILBOperationalActivityBase _1)
+	public virtual void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		if ((_1?._0024PIe() ?? 0) != ActivityInstanceId)
+		if ((p1?._0024Eke() ?? 0) != ActivityInstanceId)
 		{
 			Debug.LogWarning("Update Wrong Info???");
 		}

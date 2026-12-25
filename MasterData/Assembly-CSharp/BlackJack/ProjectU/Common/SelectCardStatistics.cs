@@ -6,160 +6,160 @@ namespace BlackJack.ProjectU.Common;
 
 public class SelectCardStatistics
 {
-	private bool _0024hpA = true;
+	private bool _0024aPA = true;
 
-	private SelectedCardUnit _0024HpA;
+	private SelectedCardUnit _0024APA;
 
-	private SelectedPoolStatistics _0024ipA;
+	private SelectedPoolStatistics _0024bPA;
 
-	private List<SelectedCardUnit> _0024IpA = new List<SelectedCardUnit>(100);
+	private List<SelectedCardUnit> _0024BPA = new List<SelectedCardUnit>(100);
 
-	private Dictionary<int, SelectedPoolStatistics> _0024jpA = new Dictionary<int, SelectedPoolStatistics>();
+	private Dictionary<int, SelectedPoolStatistics> _0024cPA = new Dictionary<int, SelectedPoolStatistics>();
 
-	private Queue<SelectedCardUnit> _0024JpA = new Queue<SelectedCardUnit>(100);
+	private Queue<SelectedCardUnit> _0024CPA = new Queue<SelectedCardUnit>(100);
 
-	private const int _0024kpA = 100;
+	private const int _0024dPA = 100;
 
 	public SelectCardStatistics()
 	{
 		for (int i = 0; i < 100; i++)
 		{
-			_0024JpA.Enqueue(new SelectedCardUnit());
+			_0024CPA.Enqueue(new SelectedCardUnit());
 		}
 	}
 
-	public void _0024zKb(int _1)
+	public void _0024fLb(int p1)
 	{
-		if (_0024hpA)
+		if (_0024aPA)
 		{
-			_0024HpA = _0024dlb();
-			_0024HpA.m_cardPoolId = _1;
-			if (!_0024jpA.ContainsKey(_1))
+			_0024APA = _0024jLb();
+			_0024APA.m_cardPoolId = p1;
+			if (!_0024cPA.ContainsKey(p1))
 			{
-				_0024jpA.set_Item(_1, new SelectedPoolStatistics(_1));
+				_0024cPA.set_Item(p1, new SelectedPoolStatistics(p1));
 			}
-			_0024ipA = _0024jpA.get_Item(_1);
+			_0024bPA = _0024cPA.get_Item(p1);
 		}
 	}
 
-	public void _0024ZKb(int _1)
+	public void _0024FLb(int p1)
 	{
-		if (_0024hpA)
+		if (_0024aPA)
 		{
-			_0024HpA.m_times = _1;
+			_0024APA.m_times = p1;
 		}
 	}
 
-	public void _0024alb(bool _1)
+	public void _0024gLb(bool p1)
 	{
-		if (_0024hpA)
+		if (_0024aPA)
 		{
-			_0024HpA.m_isSingle = _1;
+			_0024APA.m_isSingle = p1;
 		}
 	}
 
-	public void _0024Alb(bool _1)
+	public void _0024GLb(bool p1)
 	{
-		if (_0024hpA)
+		if (_0024aPA)
 		{
-			_0024HpA.m_isTenGuarantee = _1;
-			if (_1)
+			_0024APA.m_isTenGuarantee = p1;
+			if (p1)
 			{
-				_0024HpA.m_groupId2Rates = new Dictionary<int, int>();
-			}
-		}
-	}
-
-	public void _0024blb(int _1, Dictionary<int, int> _1)
-	{
-		if (_0024hpA)
-		{
-			_0024HpA.m_selectedGroupId = _1;
-			_0024HpA.m_groupId2Rates = new Dictionary<int, int>(_1);
-			if (!_0024ipA.m_groupId2Times.ContainsKey(_1))
-			{
-				_0024ipA.m_groupId2Times.set_Item(_1, 1);
-			}
-			else
-			{
-				_0024ipA.m_groupId2Times.get_Item(_1)++;
+				_0024APA.m_groupId2Rates = new Dictionary<int, int>();
 			}
 		}
 	}
 
-	public void _0024Blb(int _1, Dictionary<int, int> _1)
+	public void _0024hLb(int p1, Dictionary<int, int> p2)
 	{
-		if (_0024hpA)
+		if (_0024aPA)
 		{
-			_0024HpA.m_selectedCardItemsId = _1;
-			_0024HpA.m_cardItemsId2Rates = new Dictionary<int, int>(_1);
-			if (!_0024ipA.m_cardItemsId2Times.ContainsKey(_1))
+			_0024APA.m_selectedGroupId = p1;
+			_0024APA.m_groupId2Rates = new Dictionary<int, int>(p2);
+			if (!_0024bPA.m_groupId2Times.ContainsKey(p1))
 			{
-				_0024ipA.m_cardItemsId2Times.set_Item(_1, 1);
+				_0024bPA.m_groupId2Times.set_Item(p1, 1);
 			}
 			else
 			{
-				_0024ipA.m_cardItemsId2Times.get_Item(_1)++;
+				_0024bPA.m_groupId2Times.get_Item(p1)++;
 			}
 		}
 	}
 
-	public void _0024clb()
+	public void _0024HLb(int p1, Dictionary<int, int> p2)
 	{
-		if (_0024hpA && _0024HpA != null)
+		if (_0024aPA)
 		{
-			if (_0024IpA.Count >= 100)
+			_0024APA.m_selectedCardItemsId = p1;
+			_0024APA.m_cardItemsId2Rates = new Dictionary<int, int>(p2);
+			if (!_0024bPA.m_cardItemsId2Times.ContainsKey(p1))
 			{
-				_0024IpA.get_Item(0)._0024YKb();
-				_0024JpA.Enqueue(_0024IpA.get_Item(0));
-				_0024IpA.RemoveAt(0);
+				_0024bPA.m_cardItemsId2Times.set_Item(p1, 1);
 			}
-			_0024ipA.m_times++;
-			_0024IpA.Add(_0024HpA);
-			_0024HpA = null;
+			else
+			{
+				_0024bPA.m_cardItemsId2Times.get_Item(p1)++;
+			}
 		}
 	}
 
-	public void _0024Clb(bool _1)
+	public void _0024iLb()
 	{
-		_0024hpA = _1;
-	}
-
-	private SelectedCardUnit _0024dlb()
-	{
-		if (_0024JpA.Count > 0)
+		if (_0024aPA && _0024APA != null)
 		{
-			return _0024JpA.Dequeue();
+			if (_0024BPA.Count >= 100)
+			{
+				_0024BPA.get_Item(0)._0024ELb();
+				_0024CPA.Enqueue(_0024BPA.get_Item(0));
+				_0024BPA.RemoveAt(0);
+			}
+			_0024bPA.m_times++;
+			_0024BPA.Add(_0024APA);
+			_0024APA = null;
 		}
-		SelectedCardUnit selectedCardUnit = _0024IpA.get_Item(0);
-		selectedCardUnit._0024YKb();
-		_0024IpA.RemoveAt(0);
+	}
+
+	public void _0024ILb(bool p1)
+	{
+		_0024aPA = p1;
+	}
+
+	private SelectedCardUnit _0024jLb()
+	{
+		if (_0024CPA.Count > 0)
+		{
+			return _0024CPA.Dequeue();
+		}
+		SelectedCardUnit selectedCardUnit = _0024BPA.get_Item(0);
+		selectedCardUnit._0024ELb();
+		_0024BPA.RemoveAt(0);
 		return selectedCardUnit;
 	}
 
-	public List<SelectedCardUnit> _0024Dlb(int _1, int _1)
+	public List<SelectedCardUnit> _0024JLb(int p1, int p2)
 	{
-		if (_0024IpA.Count > _1)
+		if (_0024BPA.Count > p1)
 		{
-			int count = Math.Min(_0024IpA.Count, _1 + _1);
-			return _0024IpA.GetRange(_1, count);
+			int count = Math.Min(_0024BPA.Count, p1 + p2);
+			return _0024BPA.GetRange(p1, count);
 		}
 		return null;
 	}
 
-	public Dictionary<int, SelectedPoolStatistics> _0024elb()
+	public Dictionary<int, SelectedPoolStatistics> _0024kLb()
 	{
-		return _0024jpA;
+		return _0024cPA;
 	}
 
 	public override string ToString()
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		foreach (KeyValuePair<int, SelectedPoolStatistics> item in _0024jpA)
+		foreach (KeyValuePair<int, SelectedPoolStatistics> item in _0024cPA)
 		{
 			stringBuilder.AppendLine(item.Value.ToString());
 		}
-		foreach (SelectedCardUnit item2 in _0024IpA)
+		foreach (SelectedCardUnit item2 in _0024BPA)
 		{
 			stringBuilder.AppendLine(item2.ToString());
 		}

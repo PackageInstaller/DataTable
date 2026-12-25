@@ -37,25 +37,25 @@ public class ChasmBossMissionItemUIController : MonoBehaviour, ChasmBossPanelIte
 		m_gotoBtn.onClick.AddListener(OnGotoBtnClick);
 	}
 
-	public void UpdateNode(ConfigDataChasmNodeInfo _1, Action<ConfigDataChasmNodeInfo> _1)
+	public void UpdateNode(ConfigDataChasmNodeInfo p1, Action<ConfigDataChasmNodeInfo> p2)
 	{
-		m_eventOnGotoBtnClick = _1;
-		m_nodeConfig = _1;
-		IChasmNodeBase nodeInfo = ChasmUIUtil.GetNodeInfo(_1?.ID ?? 0);
+		m_eventOnGotoBtnClick = p2;
+		m_nodeConfig = p1;
+		IChasmNodeBase nodeInfo = ChasmUIUtil.GetNodeInfo(p1?.ID ?? 0);
 		ChasmNodeOfBossBase chasmNodeOfBossBase = nodeInfo as ChasmNodeOfBossBase;
-		m_stateCtrl.SetToUIStateExtra((chasmNodeOfBossBase != null && !string.IsNullOrEmpty(chasmNodeOfBossBase._0024Whd())) ? "Collected" : "NotCollect");
-		if (_1 != null && nodeInfo != null && chasmNodeOfBossBase != null)
+		m_stateCtrl.SetToUIStateExtra((chasmNodeOfBossBase != null && !string.IsNullOrEmpty(chasmNodeOfBossBase._0024Yid())) ? "Collected" : "NotCollect");
+		if (p1 != null && nodeInfo != null && chasmNodeOfBossBase != null)
 		{
-			m_bossImage.sprite = AssetUtility.GetSprite(_1.BossIcon);
+			m_bossImage.sprite = AssetUtility.GetSprite(p1.BossIcon);
 			Text grayBossNameText = m_grayBossNameText;
-			string text = (m_bossNameTxt.text = ConfigDataUtils._0024MGb(_1.BossNameStrKey));
+			string text = (m_bossNameTxt.text = ConfigDataUtils._0024Shb(p1.BossNameStrKey));
 			grayBossNameText.text = text;
 		}
 	}
 
-	public void UpdateNodeBossName(string _1)
+	public void UpdateNodeBossName(string p1)
 	{
-		m_playerNameTxt.text = _1;
+		m_playerNameTxt.text = p1;
 	}
 
 	private void OnGotoBtnClick()

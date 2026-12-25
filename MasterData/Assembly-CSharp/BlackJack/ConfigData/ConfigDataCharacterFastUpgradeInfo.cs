@@ -207,17 +207,17 @@ public sealed class ConfigDataCharacterFastUpgradeInfo : IMessage<ConfigDataChar
 	[DebuggerNonUserCode]
 	public RepeatedField<DivineWeaponProcessInfo> DivineWeapon => DivineWeapon_;
 
-	public static int GetMaxCharTargetLevel(int _1, int _1)
+	public static int GetMaxCharTargetLevel(int p1, int p2)
 	{
-		List<ConfigDataCharacterFastUpgradeInfo> levelByLevelGroup = GetLevelByLevelGroup(_1);
+		List<ConfigDataCharacterFastUpgradeInfo> levelByLevelGroup = GetLevelByLevelGroup(p2);
 		if (levelByLevelGroup == null || levelByLevelGroup.Count == 0)
 		{
 			return 0;
 		}
 		int num = levelByLevelGroup.get_Item(levelByLevelGroup.Count - 1).ID;
-		if (_1 + 1 < num)
+		if (p1 + 1 < num)
 		{
-			num = _1 + 1;
+			num = p1 + 1;
 		}
 		return num;
 	}
@@ -227,24 +227,24 @@ public sealed class ConfigDataCharacterFastUpgradeInfo : IMessage<ConfigDataChar
 		return s_maxLevelGroup;
 	}
 
-	public static void RegistConf(ConfigDataCharacterFastUpgradeInfo _1)
+	public static void RegistConf(ConfigDataCharacterFastUpgradeInfo p1)
 	{
-		if (!s_levelGroupInfo.TryGetValue(_1.LevelGroup, out var value))
+		if (!s_levelGroupInfo.TryGetValue(p1.LevelGroup, out var value))
 		{
 			value = new List<ConfigDataCharacterFastUpgradeInfo>();
-			s_levelGroupInfo.set_Item(_1.LevelGroup, value);
-			if (s_maxLevelGroup < _1.LevelGroup)
+			s_levelGroupInfo.set_Item(p1.LevelGroup, value);
+			if (s_maxLevelGroup < p1.LevelGroup)
 			{
-				s_maxLevelGroup = _1.LevelGroup;
+				s_maxLevelGroup = p1.LevelGroup;
 			}
 		}
-		value.Add(_1);
+		value.Add(p1);
 		value.Sort((ConfigDataCharacterFastUpgradeInfo configDataCharacterFastUpgradeInfo, ConfigDataCharacterFastUpgradeInfo configDataCharacterFastUpgradeInfo2) => configDataCharacterFastUpgradeInfo.ID - configDataCharacterFastUpgradeInfo2.ID);
 	}
 
-	public static List<ConfigDataCharacterFastUpgradeInfo> GetLevelByLevelGroup(int _1)
+	public static List<ConfigDataCharacterFastUpgradeInfo> GetLevelByLevelGroup(int p1)
 	{
-		if (!s_levelGroupInfo.TryGetValue(_1, out var value))
+		if (!s_levelGroupInfo.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
@@ -257,22 +257,22 @@ public sealed class ConfigDataCharacterFastUpgradeInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterFastUpgradeInfo(ConfigDataCharacterFastUpgradeInfo _1)
+	public ConfigDataCharacterFastUpgradeInfo(ConfigDataCharacterFastUpgradeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LevelGroup_ = _1.LevelGroup_;
-		MainInnerLevel_ = _1.MainInnerLevel_;
-		InnerForceRefined_ = _1.InnerForceRefined_;
-		WeaponLevel_ = _1.WeaponLevel_;
-		WeaponGradeLevel_ = _1.WeaponGradeLevel_;
-		EquipSectionLevel_ = _1.EquipSectionLevel_;
-		SStargazingLevel_ = _1.SStargazingLevel_.Clone();
-		BStargazingLevel_ = _1.BStargazingLevel_.Clone();
-		CurBigStar_ = _1.CurBigStar_;
-		DivineWeaponLevel_ = _1.DivineWeaponLevel_;
-		DivineWeapon_ = _1.DivineWeapon_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LevelGroup_ = p1.LevelGroup_;
+		MainInnerLevel_ = p1.MainInnerLevel_;
+		InnerForceRefined_ = p1.InnerForceRefined_;
+		WeaponLevel_ = p1.WeaponLevel_;
+		WeaponGradeLevel_ = p1.WeaponGradeLevel_;
+		EquipSectionLevel_ = p1.EquipSectionLevel_;
+		SStargazingLevel_ = p1.SStargazingLevel_.Clone();
+		BStargazingLevel_ = p1.BStargazingLevel_.Clone();
+		CurBigStar_ = p1.CurBigStar_;
+		DivineWeaponLevel_ = p1.DivineWeaponLevel_;
+		DivineWeapon_ = p1.DivineWeapon_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -282,71 +282,71 @@ public sealed class ConfigDataCharacterFastUpgradeInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterFastUpgradeInfo);
+		return Equals(p1 as ConfigDataCharacterFastUpgradeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterFastUpgradeInfo _1)
+	public bool Equals(ConfigDataCharacterFastUpgradeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (LevelGroup != _1.LevelGroup)
+		if (LevelGroup != p1.LevelGroup)
 		{
 			return false;
 		}
-		if (MainInnerLevel != _1.MainInnerLevel)
+		if (MainInnerLevel != p1.MainInnerLevel)
 		{
 			return false;
 		}
-		if (InnerForceRefined != _1.InnerForceRefined)
+		if (InnerForceRefined != p1.InnerForceRefined)
 		{
 			return false;
 		}
-		if (WeaponLevel != _1.WeaponLevel)
+		if (WeaponLevel != p1.WeaponLevel)
 		{
 			return false;
 		}
-		if (WeaponGradeLevel != _1.WeaponGradeLevel)
+		if (WeaponGradeLevel != p1.WeaponGradeLevel)
 		{
 			return false;
 		}
-		if (EquipSectionLevel != _1.EquipSectionLevel)
+		if (EquipSectionLevel != p1.EquipSectionLevel)
 		{
 			return false;
 		}
-		if (!SStargazingLevel_.Equals(_1.SStargazingLevel_))
+		if (!SStargazingLevel_.Equals(p1.SStargazingLevel_))
 		{
 			return false;
 		}
-		if (!BStargazingLevel_.Equals(_1.BStargazingLevel_))
+		if (!BStargazingLevel_.Equals(p1.BStargazingLevel_))
 		{
 			return false;
 		}
-		if (CurBigStar != _1.CurBigStar)
+		if (CurBigStar != p1.CurBigStar)
 		{
 			return false;
 		}
-		if (DivineWeaponLevel != _1.DivineWeaponLevel)
+		if (DivineWeaponLevel != p1.DivineWeaponLevel)
 		{
 			return false;
 		}
-		if (!DivineWeapon_.Equals(_1.DivineWeapon_))
+		if (!DivineWeapon_.Equals(p1.DivineWeapon_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -406,59 +406,59 @@ public sealed class ConfigDataCharacterFastUpgradeInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LevelGroup != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LevelGroup);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LevelGroup);
 		}
 		if (MainInnerLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MainInnerLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MainInnerLevel);
 		}
 		if (InnerForceRefined != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(InnerForceRefined);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(InnerForceRefined);
 		}
 		if (WeaponLevel != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(WeaponLevel);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(WeaponLevel);
 		}
 		if (WeaponGradeLevel != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(WeaponGradeLevel);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(WeaponGradeLevel);
 		}
 		if (EquipSectionLevel != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(EquipSectionLevel);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(EquipSectionLevel);
 		}
-		SStargazingLevel_.WriteTo(_1, _repeated_SStargazingLevel_codec);
-		BStargazingLevel_.WriteTo(_1, _repeated_BStargazingLevel_codec);
+		SStargazingLevel_.WriteTo(p1, _repeated_SStargazingLevel_codec);
+		BStargazingLevel_.WriteTo(p1, _repeated_BStargazingLevel_codec);
 		if (CurBigStar != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(CurBigStar);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(CurBigStar);
 		}
 		if (DivineWeaponLevel != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(DivineWeaponLevel);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(DivineWeaponLevel);
 		}
-		DivineWeapon_.WriteTo(_1, _repeated_DivineWeapon_codec);
+		DivineWeapon_.WriteTo(p1, _repeated_DivineWeapon_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -513,44 +513,44 @@ public sealed class ConfigDataCharacterFastUpgradeInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterFastUpgradeInfo _1)
+	public void MergeFrom(ConfigDataCharacterFastUpgradeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.LevelGroup != 0)
+		if (p1.LevelGroup != 0)
 		{
-			LevelGroup = _1.LevelGroup;
+			LevelGroup = p1.LevelGroup;
 		}
-		if (_1.MainInnerLevel != 0)
+		if (p1.MainInnerLevel != 0)
 		{
-			MainInnerLevel = _1.MainInnerLevel;
+			MainInnerLevel = p1.MainInnerLevel;
 		}
-		if (_1.InnerForceRefined != 0)
+		if (p1.InnerForceRefined != 0)
 		{
-			InnerForceRefined = _1.InnerForceRefined;
+			InnerForceRefined = p1.InnerForceRefined;
 		}
-		if (_1.WeaponLevel != 0)
+		if (p1.WeaponLevel != 0)
 		{
-			WeaponLevel = _1.WeaponLevel;
+			WeaponLevel = p1.WeaponLevel;
 		}
-		if (_1.WeaponGradeLevel != 0)
+		if (p1.WeaponGradeLevel != 0)
 		{
-			WeaponGradeLevel = _1.WeaponGradeLevel;
+			WeaponGradeLevel = p1.WeaponGradeLevel;
 		}
-		if (_1.EquipSectionLevel != 0)
+		if (p1.EquipSectionLevel != 0)
 		{
-			EquipSectionLevel = _1.EquipSectionLevel;
+			EquipSectionLevel = p1.EquipSectionLevel;
 		}
 		if (SStargazingLevel_ == CommonFields.DefaultInts)
 		{
 			SStargazingLevel_ = CommonFields.TempInts;
-			SStargazingLevel_.Add(_1.SStargazingLevel_);
+			SStargazingLevel_.Add(p1.SStargazingLevel_);
 			if (SStargazingLevel_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -562,12 +562,12 @@ public sealed class ConfigDataCharacterFastUpgradeInfo : IMessage<ConfigDataChar
 		}
 		else
 		{
-			SStargazingLevel_.Add(_1.SStargazingLevel_);
+			SStargazingLevel_.Add(p1.SStargazingLevel_);
 		}
 		if (BStargazingLevel_ == CommonFields.DefaultInts)
 		{
 			BStargazingLevel_ = CommonFields.TempInts;
-			BStargazingLevel_.Add(_1.BStargazingLevel_);
+			BStargazingLevel_.Add(p1.BStargazingLevel_);
 			if (BStargazingLevel_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -579,20 +579,20 @@ public sealed class ConfigDataCharacterFastUpgradeInfo : IMessage<ConfigDataChar
 		}
 		else
 		{
-			BStargazingLevel_.Add(_1.BStargazingLevel_);
+			BStargazingLevel_.Add(p1.BStargazingLevel_);
 		}
-		if (_1.CurBigStar != 0)
+		if (p1.CurBigStar != 0)
 		{
-			CurBigStar = _1.CurBigStar;
+			CurBigStar = p1.CurBigStar;
 		}
-		if (_1.DivineWeaponLevel != 0)
+		if (p1.DivineWeaponLevel != 0)
 		{
-			DivineWeaponLevel = _1.DivineWeaponLevel;
+			DivineWeaponLevel = p1.DivineWeaponLevel;
 		}
 		if (DivineWeapon_ == CommonFields.DefaultDivineWeaponProcessInfos)
 		{
 			DivineWeapon_ = CommonFields.TempDivineWeaponProcessInfos;
-			DivineWeapon_.Add(_1.DivineWeapon_);
+			DivineWeapon_.Add(p1.DivineWeapon_);
 			if (DivineWeapon_.Count != 0)
 			{
 				CommonFields.TempDivineWeaponProcessInfos = new RepeatedField<DivineWeaponProcessInfo>();
@@ -604,49 +604,49 @@ public sealed class ConfigDataCharacterFastUpgradeInfo : IMessage<ConfigDataChar
 		}
 		else
 		{
-			DivineWeapon_.Add(_1.DivineWeapon_);
+			DivineWeapon_.Add(p1.DivineWeapon_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelGroup = _1.ReadInt32();
+				LevelGroup = p1.ReadInt32();
 				break;
 			case 32u:
-				MainInnerLevel = _1.ReadInt32();
+				MainInnerLevel = p1.ReadInt32();
 				break;
 			case 40u:
-				InnerForceRefined = _1.ReadInt32();
+				InnerForceRefined = p1.ReadInt32();
 				break;
 			case 48u:
-				WeaponLevel = _1.ReadInt32();
+				WeaponLevel = p1.ReadInt32();
 				break;
 			case 56u:
-				WeaponGradeLevel = _1.ReadInt32();
+				WeaponGradeLevel = p1.ReadInt32();
 				break;
 			case 64u:
-				EquipSectionLevel = _1.ReadInt32();
+				EquipSectionLevel = p1.ReadInt32();
 				break;
 			case 72u:
 			case 74u:
 				if (SStargazingLevel_ == CommonFields.DefaultInts)
 				{
 					SStargazingLevel_ = CommonFields.TempInts;
-					SStargazingLevel_.AddEntriesFrom(_1, _repeated_SStargazingLevel_codec);
+					SStargazingLevel_.AddEntriesFrom(p1, _repeated_SStargazingLevel_codec);
 					if (SStargazingLevel_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -658,7 +658,7 @@ public sealed class ConfigDataCharacterFastUpgradeInfo : IMessage<ConfigDataChar
 				}
 				else
 				{
-					SStargazingLevel_.AddEntriesFrom(_1, _repeated_SStargazingLevel_codec);
+					SStargazingLevel_.AddEntriesFrom(p1, _repeated_SStargazingLevel_codec);
 				}
 				break;
 			case 80u:
@@ -666,7 +666,7 @@ public sealed class ConfigDataCharacterFastUpgradeInfo : IMessage<ConfigDataChar
 				if (BStargazingLevel_ == CommonFields.DefaultInts)
 				{
 					BStargazingLevel_ = CommonFields.TempInts;
-					BStargazingLevel_.AddEntriesFrom(_1, _repeated_BStargazingLevel_codec);
+					BStargazingLevel_.AddEntriesFrom(p1, _repeated_BStargazingLevel_codec);
 					if (BStargazingLevel_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -678,20 +678,20 @@ public sealed class ConfigDataCharacterFastUpgradeInfo : IMessage<ConfigDataChar
 				}
 				else
 				{
-					BStargazingLevel_.AddEntriesFrom(_1, _repeated_BStargazingLevel_codec);
+					BStargazingLevel_.AddEntriesFrom(p1, _repeated_BStargazingLevel_codec);
 				}
 				break;
 			case 88u:
-				CurBigStar = _1.ReadInt32();
+				CurBigStar = p1.ReadInt32();
 				break;
 			case 96u:
-				DivineWeaponLevel = _1.ReadInt32();
+				DivineWeaponLevel = p1.ReadInt32();
 				break;
 			case 106u:
 				if (DivineWeapon_ == CommonFields.DefaultDivineWeaponProcessInfos)
 				{
 					DivineWeapon_ = CommonFields.TempDivineWeaponProcessInfos;
-					DivineWeapon_.AddEntriesFrom(_1, _repeated_DivineWeapon_codec);
+					DivineWeapon_.AddEntriesFrom(p1, _repeated_DivineWeapon_codec);
 					if (DivineWeapon_.Count != 0)
 					{
 						CommonFields.TempDivineWeaponProcessInfos = new RepeatedField<DivineWeaponProcessInfo>();
@@ -703,7 +703,7 @@ public sealed class ConfigDataCharacterFastUpgradeInfo : IMessage<ConfigDataChar
 				}
 				else
 				{
-					DivineWeapon_.AddEntriesFrom(_1, _repeated_DivineWeapon_codec);
+					DivineWeapon_.AddEntriesFrom(p1, _repeated_DivineWeapon_codec);
 				}
 				break;
 			}

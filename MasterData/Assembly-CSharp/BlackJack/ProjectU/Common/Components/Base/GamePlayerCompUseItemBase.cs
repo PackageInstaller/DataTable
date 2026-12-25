@@ -10,31 +10,31 @@ public abstract class GamePlayerCompUseItemBase : GamePlayerCompBase, IGamePlaye
 {
 	protected IGamePlayerCompBagBase m_compBagBase;
 
-	private IGamePlayerCompBasicCtxBase _0024IQb;
+	private IGamePlayerCompBasicCtxBase _0024frb;
 
-	private IGamePlayerCompCharacterBase _0024jQb;
+	private IGamePlayerCompCharacterBase _0024Frb;
 
-	private IGamePlayerCompCampsiteBase _0024JQb;
+	private IGamePlayerCompCampsiteBase _0024grb;
 
-	private IGamePlayerCompArenaBase _0024kQb;
+	private IGamePlayerCompArenaBase _0024Grb;
 
-	private IGamePlayerCompMountainBase _0024KQb;
+	private IGamePlayerCompMountainBase _0024hrb;
 
-	private IGamePlayerCompDelegateMissionBase _0024lQb;
+	private IGamePlayerCompDelegateMissionBase _0024Hrb;
 
-	private IGamePlayerCompBuddhaBase _0024LQb;
+	private IGamePlayerCompBuddhaBase _0024irb;
 
-	private IGamePlayerCompBattlePassBase _0024mQb;
+	private IGamePlayerCompBattlePassBase _0024Irb;
 
-	private IGamePlayerCompActivityCampBase _0024MQb;
+	private IGamePlayerCompActivityCampBase _0024jrb;
 
-	private IGamePlayerCompJiuruTowerBase _0024nQb;
+	private IGamePlayerCompJiuruTowerBase _0024Jrb;
 
-	private IGamePlayerCompOperationalActivityBase _0024NQb;
+	private IGamePlayerCompOperationalActivityBase _0024krb;
 
-	private IGamePlayerCompConditionBase _0024oQb;
+	private IGamePlayerCompConditionBase _0024Krb;
 
-	private IGamePlayerCompSecretsDailyCopyBase _0024OQb;
+	private IGamePlayerCompSecretsDailyCopyBase _0024lrb;
 
 	protected IGamePlayerCompHomeBase m_compHomeBase;
 
@@ -48,8 +48,8 @@ public abstract class GamePlayerCompUseItemBase : GamePlayerCompBase, IGamePlaye
 
 	protected IOperateLog m_operateLog;
 
-	protected GamePlayerCompUseItemBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompUseItemBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -64,191 +64,191 @@ public abstract class GamePlayerCompUseItemBase : GamePlayerCompBase, IGamePlaye
 		{
 			return false;
 		}
-		m_compBagBase = _0024fQB()._0024ypD<GamePlayerCompBagBase>("Bag");
-		_0024IQb = _0024fQB()._0024ypD<GamePlayerCompBasicCtxBase>("BasicCtx");
-		_0024jQb = _0024fQB()._0024ypD<GamePlayerCompCharacterBase>("Character");
-		_0024JQb = _0024fQB()._0024ypD<GamePlayerCompCampsiteBase>("Campsite");
-		_0024kQb = _0024fQB()._0024ypD<GamePlayerCompArenaBase>("Arena");
-		_0024KQb = _0024fQB()._0024ypD<GamePlayerCompMountainBase>("Mountain");
-		_0024lQb = _0024fQB()._0024ypD<IGamePlayerCompDelegateMissionBase>("DelegateMission");
-		_0024LQb = _0024fQB()._0024ypD<IGamePlayerCompBuddhaBase>("Buddha");
-		_0024MQb = _0024fQB()._0024ypD<IGamePlayerCompActivityCampBase>("ActivityCamp");
-		_0024mQb = _0024fQB()._0024ypD<IGamePlayerCompBattlePassBase>("BattlePass");
-		_0024nQb = _0024fQB()._0024ypD<IGamePlayerCompJiuruTowerBase>("JiuruTower");
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
-		_0024NQb = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		_0024oQb = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
-		_0024OQb = _0024fQB()._0024ypD<IGamePlayerCompSecretsDailyCopyBase>("SecretsDailyCopy");
-		m_compHomeBase = _0024fQB()._0024ypD<IGamePlayerCompHomeBase>("Home");
-		m_compAbysslChallengeBase = _0024fQB()._0024ypD<IGamePlayerCompAbysslChallengeBase>("AbysslChallenge");
-		m_compCliqueChallengeBase = _0024fQB()._0024ypD<IGamePlayerCompCliqueChallengeBase>("CliqueChallenge");
-		m_compYunShanBase = _0024fQB()._0024ypD<IGamePlayerCompYunShanBase>("YunShan");
-		m_compSelfBuildSectBase = _0024fQB()._0024ypD<IGamePlayerCompSelfBuildSectBase>("SelfBuildSect");
+		m_compBagBase = _0024NrB()._0024aQD<GamePlayerCompBagBase>("Bag");
+		_0024frb = _0024NrB()._0024aQD<GamePlayerCompBasicCtxBase>("BasicCtx");
+		_0024Frb = _0024NrB()._0024aQD<GamePlayerCompCharacterBase>("Character");
+		_0024grb = _0024NrB()._0024aQD<GamePlayerCompCampsiteBase>("Campsite");
+		_0024Grb = _0024NrB()._0024aQD<GamePlayerCompArenaBase>("Arena");
+		_0024hrb = _0024NrB()._0024aQD<GamePlayerCompMountainBase>("Mountain");
+		_0024Hrb = _0024NrB()._0024aQD<IGamePlayerCompDelegateMissionBase>("DelegateMission");
+		_0024irb = _0024NrB()._0024aQD<IGamePlayerCompBuddhaBase>("Buddha");
+		_0024jrb = _0024NrB()._0024aQD<IGamePlayerCompActivityCampBase>("ActivityCamp");
+		_0024Irb = _0024NrB()._0024aQD<IGamePlayerCompBattlePassBase>("BattlePass");
+		_0024Jrb = _0024NrB()._0024aQD<IGamePlayerCompJiuruTowerBase>("JiuruTower");
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
+		_0024krb = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		_0024Krb = _0024NrB()._0024aQD<IGamePlayerCompConditionBase>("Condition");
+		_0024lrb = _0024NrB()._0024aQD<IGamePlayerCompSecretsDailyCopyBase>("SecretsDailyCopy");
+		m_compHomeBase = _0024NrB()._0024aQD<IGamePlayerCompHomeBase>("Home");
+		m_compAbysslChallengeBase = _0024NrB()._0024aQD<IGamePlayerCompAbysslChallengeBase>("AbysslChallenge");
+		m_compCliqueChallengeBase = _0024NrB()._0024aQD<IGamePlayerCompCliqueChallengeBase>("CliqueChallenge");
+		m_compYunShanBase = _0024NrB()._0024aQD<IGamePlayerCompYunShanBase>("YunShan");
+		m_compSelfBuildSectBase = _0024NrB()._0024aQD<IGamePlayerCompSelfBuildSectBase>("SelfBuildSect");
 		return true;
 	}
 
-	public bool _0024dFD(int _1, int _1, out int _1)
+	public bool _0024fGD(int p1, int p2, out int p3)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null)
 		{
-			_1 = 3101;
+			p3 = 3101;
 			return false;
 		}
-		return _0024Xpc(configDataItemInfo.ItemType, _1, 0L, _1, configDataItemInfo.FunParams, out _1, _1: false);
+		return _0024Rqc(configDataItemInfo.ItemType, p1, 0L, p2, configDataItemInfo.FunParams, out p3, p7: false);
 	}
 
-	protected bool _0024Xpc(ItemType _1, int _1, long _1, int _1, List<int> _1, out int _1, bool _1)
+	protected bool _0024Rqc(ItemType p1, int p2, long p3, int p4, List<int> p5, out int p6, bool p7)
 	{
-		if (!_0024ypc(_1, _1, _1, _1, _1, out _1))
+		if (!_0024sqc(p1, p2, p3, p4, p7, out p6))
 		{
 			return false;
 		}
-		if (!_0024uPe(_1, _1, _1, _1, out _1))
+		if (!_0024jre(p1, p2, p4, p5, out p6))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private bool _0024ypc(ItemType _1, int _1, long _1, int _1, bool _1, out int _1)
+	private bool _0024sqc(ItemType p1, int p2, long p3, int p4, bool p5, out int p6)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
 		if (configDataItemInfo == null)
 		{
-			_0024HQB("使用的物品找不到 type:{0} id:{1} ", _1, _1);
-			_1 = 3101;
+			_0024qrB("使用的物品找不到 type:{0} id:{1} ", p1, p2);
+			p6 = 3101;
 			return false;
 		}
-		if (configDataItemInfo.ItemType != _1)
+		if (configDataItemInfo.ItemType != p1)
 		{
-			_1 = 3007;
+			p6 = 3007;
 			return false;
 		}
-		if (!_1)
+		if (!p5)
 		{
-			InstanceBagItem instanceBagItem = m_compBagBase._0024JhD<InstanceBagItem>(_1);
+			InstanceBagItem instanceBagItem = m_compBagBase._0024LiD<InstanceBagItem>(p3);
 			if (instanceBagItem == null)
 			{
-				BagItem bagItem = m_compBagBase._0024jhD<BagItem>(_1, _1);
+				BagItem bagItem = m_compBagBase._0024liD<BagItem>(p1, p2);
 				if (bagItem == null)
 				{
-					_1 = 3002;
+					p6 = 3002;
 					return false;
 				}
-				if (bagItem.m_count < _1)
+				if (bagItem.m_count < p4)
 				{
-					_1 = 3002;
+					p6 = 3002;
 					return false;
 				}
 				if (bagItem.IsLocked)
 				{
-					_1 = 3010;
+					p6 = 3010;
 					return false;
 				}
 			}
 			else
 			{
-				if (instanceBagItem.m_type != _1 || instanceBagItem.m_itemId != _1)
+				if (instanceBagItem.m_type != p1 || instanceBagItem.m_itemId != p2)
 				{
-					_1 = 3007;
+					p6 = 3007;
 					return false;
 				}
-				if (instanceBagItem.m_count < _1)
+				if (instanceBagItem.m_count < p4)
 				{
-					_1 = 3002;
+					p6 = 3002;
 					return false;
 				}
-				if (!m_compBagBase._0024xhD(_1))
+				if (!m_compBagBase._0024ziD(p3))
 				{
-					_1 = 3002;
+					p6 = 3002;
 					return false;
 				}
 			}
 		}
-		if (!_0024oQb._0024aPD(configDataItemInfo.UseCondition, out _1))
+		if (!_0024Krb._0024cQD(configDataItemInfo.UseCondition, out p6))
 		{
 			return false;
 		}
-		_1 = 0;
+		p6 = 0;
 		return true;
 	}
 
-	protected virtual bool _0024uPe(ItemType _1, int _1, int _1, List<int> _1, out int _1)
+	protected virtual bool _0024jre(ItemType p1, int p2, int p3, List<int> p4, out int p5)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
-		switch (_1)
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
+		switch (p1)
 		{
 		case ItemType.ItemType_MountainArtifact:
 		{
-			ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(_1);
+			ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(p2);
 			if (configDataMountainItemInfo.Type == MountainItemType.MountainItemType_Resurgence)
 			{
-				int num = ((_1 != null && _1.Count > 0) ? _1.get_Item(0) : 0);
-				return _0024KQb._0024Jie(out _1, num);
+				int p6 = ((p4 != null && p4.Count > 0) ? p4.get_Item(0) : 0);
+				return _0024hrb._0024Yje(out p5, p6);
 			}
-			_0024HQB("FunType:{0} NotImplement", configDataMountainItemInfo.Type);
-			_1 = 3101;
+			_0024qrB("FunType:{0} NotImplement", configDataMountainItemInfo.Type);
+			p5 = 3101;
 			return false;
 		}
 		case ItemType.ItemType_Shenlinjindan:
-			return _0024bPc(_1, _1, _1, out _1);
+			return _0024vqc(p2, p3, p4, out p5);
 		default:
 			switch (configDataItemInfo.FunType)
 			{
 			case ItemFunType.ItemFunType_AddCharacterExp:
-				return _0024cPc(_1, configDataItemInfo, _1, out _1);
+				return _0024wqc(p3, configDataItemInfo, p4, out p5);
 			case ItemFunType.ItemFunType_AddEnergy:
-				return _0024dPc(_1, configDataItemInfo, out _1);
+				return _0024xqc(p3, configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_AddPlayerExp:
-				return _0024ePc(_1, configDataItemInfo, out _1);
+				return _0024yqc(p3, configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_AddCampPlayerExp:
-				return _0024fPc(_1, configDataItemInfo, out _1);
+				return _0024zqc(p3, configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_AddArenaTicket:
-				return _0024gPc(_1, configDataItemInfo, out _1);
+				return _0024aQc(p3, configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_AddArenaExp:
-				return _0024hPc(configDataItemInfo, out _1);
+				return _0024bQc(configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_AddPet:
-				return _0024IPc(configDataItemInfo, out _1);
+				return _0024CQc(configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_AddFrame:
-				return _0024JPc(_1, configDataItemInfo, out _1);
+				return _0024DQc(p3, configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_DecDelegateMissionTime:
-				return _0024KPc(_1, configDataItemInfo, out _1);
+				return _0024EQc(p4, configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_TriggerDialog:
-				return _0024LPc(configDataItemInfo, out _1);
+				return _0024FQc(configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_AddBuddhaAffixPoint:
-				return _0024MPc(configDataItemInfo, out _1);
+				return _0024GQc(configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_AddBattlePassExp:
-				return _0024NPc(configDataItemInfo, out _1);
+				return _0024HQc(configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_BPWeekTaskAddExp:
-				return _0024oPc(configDataItemInfo, out _1);
+				return _0024iQc(configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_AddJiuruTowerLeftTimes:
-				return _0024PPc(configDataItemInfo, out _1);
+				return _0024JQc(configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_AddFestiveVale:
-				return _0024Ypc(configDataItemInfo, out _1);
+				return _0024Sqc(configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_AddGuildConveneContribution:
-				return _0024rPc(configDataItemInfo, out _1);
+				return _0024lQc(configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_AddSecretsDailyRewardTimes:
-				return _0024sPc(configDataItemInfo, out _1);
+				return _0024mQc(configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_AddAbysslChallengeSweepNum:
-				return _0024SPc(_1, configDataItemInfo, out _1);
+				return _0024MQc(p3, configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_AddTitle:
-				return _0024TPc(configDataItemInfo.ID, out _1);
+				return _0024NQc(configDataItemInfo.ID, out p5);
 			case ItemFunType.ItemFunType_AddBadge:
-				return _0024uPc(configDataItemInfo.ID, out _1);
+				return _0024oQc(configDataItemInfo.ID, out p5);
 			case ItemFunType.ItemFunType_AddCliqueChallengeSweep:
-				return _0024xPc(configDataItemInfo, _1, out _1);
+				return _0024rQc(configDataItemInfo, p3, out p5);
 			case ItemFunType.ItemFunType_AddCliqueChallengeCollectTimes:
-				return _0024XPc(configDataItemInfo, _1, out _1);
+				return _0024RQc(configDataItemInfo, p3, out p5);
 			case ItemFunType.ItemFunType_AddPrize:
-				_1 = 0;
+				p5 = 0;
 				return true;
 			case ItemFunType.ItemFunType_UnlockDelegateMission:
-				return _0024wPc(_1, configDataItemInfo, out _1);
+				return _0024qQc(p3, configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_AddYunShanGuard:
-				return _0024ZPc(configDataItemInfo, out _1);
+				return _0024TQc(configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_UnlockHeadIcon:
-				return _0024Aqc(configDataItemInfo, out _1);
+				return _0024UQc(configDataItemInfo, out p5);
 			case ItemFunType.ItemFunType_UnlockHomeMusicGameSong:
 			case ItemFunType.ItemFunType_UnlockHomeBGMSong:
 			case ItemFunType.ItemFunType_UnlockHomeCookingRecipes:
@@ -256,170 +256,170 @@ public abstract class GamePlayerCompUseItemBase : GamePlayerCompBase, IGamePlaye
 			case ItemFunType.ItemFunType_UnlockCamp:
 			case ItemFunType.ItemFunType_GenerateHuanShouCrystal:
 			case ItemFunType.ItemFunType_UnlockKillEffectSkin:
-				_1 = 0;
+				p5 = 0;
 				return true;
 			default:
-				_0024HQB("FunType:{0} NotImplement", configDataItemInfo.FunType);
-				_1 = 3101;
+				_0024qrB("FunType:{0} NotImplement", configDataItemInfo.FunType);
+				p5 = 3101;
 				return false;
 			}
 		}
 	}
 
-	private bool _0024Ypc(ConfigDataItemInfo _1, out int _1)
+	private bool _0024Sqc(ConfigDataItemInfo p1, out int p2)
 	{
-		if (_1.FunParams == null || _1.FunParams.Count < 1)
+		if (p1.FunParams == null || p1.FunParams.Count < 1)
 		{
-			_1 = 3004;
+			p2 = 3004;
 			return false;
 		}
-		if (_1.FunType != ItemFunType.ItemFunType_AddFestiveVale)
+		if (p1.FunType != ItemFunType.ItemFunType_AddFestiveVale)
 		{
-			_1 = 3007;
+			p2 = 3007;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	protected virtual bool _0024IDD(ItemType _1, int _1, long _1, int _1, List<int> _1, List<BagItem> _1, out int _1, GameFunctionType _1, string _1)
+	protected virtual bool _0024KED(ItemType p1, int p2, long p3, int p4, List<int> p5, List<BagItem> p6, out int p7, GameFunctionType p8, string p9)
 	{
-		_1 = 0;
-		switch (_1)
+		p7 = 0;
+		switch (p1)
 		{
 		case ItemType.ItemType_MountainArtifact:
 		{
-			ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(_1);
+			ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(p2);
 			if (configDataMountainItemInfo.Type == MountainItemType.MountainItemType_Resurgence)
 			{
-				int num = ((_1 != null && _1.Count > 0) ? _1.get_Item(0) : 0);
-				_0024iPc(num);
+				int p10 = ((p5 != null && p5.Count > 0) ? p5.get_Item(0) : 0);
+				_0024cQc(p10);
 				return true;
 			}
-			_0024HQB("FunType:{0} NotImplement", configDataMountainItemInfo.Type);
-			_1 = 6412;
+			_0024qrB("FunType:{0} NotImplement", configDataMountainItemInfo.Type);
+			p7 = 6412;
 			return false;
 		}
 		case ItemType.ItemType_Shenlinjindan:
-			return _0024BPc(_1, _1, out _1);
+			return _0024Vqc(p2, p5, out p7);
 		default:
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
 			if (configDataItemInfo == null)
 			{
-				_0024HQB("使用的物品找不到 type:{0} id:{1} ", _1, _1);
-				_1 = 3005;
+				_0024qrB("使用的物品找不到 type:{0} id:{1} ", p1, p2);
+				p7 = 3005;
 				return false;
 			}
 			switch (configDataItemInfo.FunType)
 			{
 			case ItemFunType.ItemFunType_AddCharacterExp:
-				_0024CPc(_1, configDataItemInfo, _1);
+				_0024Wqc(p4, configDataItemInfo, p5);
 				break;
 			case ItemFunType.ItemFunType_AddEnergy:
-				_0024DPc(_1, configDataItemInfo);
+				_0024Xqc(p4, configDataItemInfo);
 				break;
 			case ItemFunType.ItemFunType_AddPlayerExp:
-				_0024EPc(_1, configDataItemInfo, _1);
+				_0024Yqc(p4, configDataItemInfo, p9);
 				break;
 			case ItemFunType.ItemFunType_AddCampPlayerExp:
-				_0024FPc(_1, configDataItemInfo, _1, _1);
+				_0024Zqc(p4, configDataItemInfo, p8, p9);
 				break;
 			case ItemFunType.ItemFunType_AddArenaTicket:
-				_0024GPc(_1, configDataItemInfo, _1);
+				_0024AQc(p4, configDataItemInfo, p8);
 				break;
 			case ItemFunType.ItemFunType_AddArenaExp:
-				_0024HPc(_1, configDataItemInfo);
+				_0024BQc(p4, configDataItemInfo);
 				break;
 			case ItemFunType.ItemFunType_AddPet:
-				_0024jPc(configDataItemInfo);
+				_0024dQc(configDataItemInfo);
 				break;
 			case ItemFunType.ItemFunType_AddFrame:
-				_0024kPc(configDataItemInfo);
+				_0024eQc(configDataItemInfo);
 				break;
 			case ItemFunType.ItemFunType_DecDelegateMissionTime:
-				_0024lPc(_1, configDataItemInfo);
+				_0024fQc(p5, configDataItemInfo);
 				break;
 			case ItemFunType.ItemFunType_TriggerDialog:
-				_0024mPc(configDataItemInfo);
+				_0024gQc(configDataItemInfo);
 				break;
 			case ItemFunType.ItemFunType_AddBuddhaAffixPoint:
-				_0024nPc(_1, configDataItemInfo);
+				_0024hQc(p4, configDataItemInfo);
 				break;
 			case ItemFunType.ItemFunType_AddBattlePassExp:
-				_0024OPc(_1, configDataItemInfo);
+				_0024IQc(p4, configDataItemInfo);
 				break;
 			case ItemFunType.ItemFunType_BPWeekTaskAddExp:
-				_0024pPc(_1, configDataItemInfo);
+				_0024jQc(p4, configDataItemInfo);
 				break;
 			case ItemFunType.ItemFunType_AddJiuruTowerLeftTimes:
-				_0024qPc(_1, configDataItemInfo);
+				_0024kQc(p4, configDataItemInfo);
 				break;
 			case ItemFunType.ItemFunType_AddFestiveVale:
-				_0024QPc(_1, configDataItemInfo);
+				_0024KQc(p4, configDataItemInfo);
 				break;
 			case ItemFunType.ItemFunType_AddGuildConveneContribution:
-				_0024RPc(_1, configDataItemInfo);
+				_0024LQc(p4, configDataItemInfo);
 				break;
 			case ItemFunType.ItemFunType_AddSecretsDailyRewardTimes:
-				_0024tPc(_1, configDataItemInfo);
+				_0024nQc(p4, configDataItemInfo);
 				break;
 			case ItemFunType.ItemFunType_UnlockHomeMusicGameSong:
-				configDataItemInfo.FunParams.ForEach((int num2) =>
+				configDataItemInfo.FunParams.ForEach((int p11) =>
 				{
-					m_compHomeBase._0024hge(num2);
+					m_compHomeBase._0024Rhe(p11);
 				});
 				break;
 			case ItemFunType.ItemFunType_UnlockHomeBGMSong:
-				configDataItemInfo.FunParams.ForEach((int num2) =>
+				configDataItemInfo.FunParams.ForEach((int p11) =>
 				{
-					m_compHomeBase._0024Hge(num2);
+					m_compHomeBase._0024she(p11);
 				});
 				break;
 			case ItemFunType.ItemFunType_UnlockHomeCookingRecipes:
-				configDataItemInfo.FunParams.ForEach((int num2) =>
+				configDataItemInfo.FunParams.ForEach((int p11) =>
 				{
-					m_compHomeBase._0024Ige(num2);
+					m_compHomeBase._0024the(p11);
 				});
 				break;
 			case ItemFunType.ItemFunType_AddAbysslChallengeSweepNum:
-				m_compAbysslChallengeBase._0024TFD(_1);
+				m_compAbysslChallengeBase._0024VGD(p4);
 				break;
 			case ItemFunType.ItemFunType_AddTitle:
-				_0024UPc(configDataItemInfo.ID);
+				_0024OQc(configDataItemInfo.ID);
 				break;
 			case ItemFunType.ItemFunType_AddBadge:
-				_0024vPc(configDataItemInfo.ID);
+				_0024pQc(configDataItemInfo.ID);
 				break;
 			case ItemFunType.ItemFunType_AddPrize:
-				_0024VPc(configDataItemInfo.Rarity, _1);
+				_0024PQc(configDataItemInfo.Rarity, p4);
 				break;
 			case ItemFunType.ItemFunType_UnlockDelegateMission:
-				_0024WPc(configDataItemInfo);
+				_0024QQc(configDataItemInfo);
 				break;
 			case ItemFunType.ItemFunType_AddCliqueChallengeSweep:
-				_0024yPc(configDataItemInfo, _1);
+				_0024sQc(configDataItemInfo, p4);
 				break;
 			case ItemFunType.ItemFunType_AddCliqueChallengeCollectTimes:
-				_0024YPc(configDataItemInfo, _1);
+				_0024SQc(configDataItemInfo, p4);
 				break;
 			case ItemFunType.ItemFunType_AddYunShanGuard:
-				_0024aqc(configDataItemInfo, _1);
+				_0024uQc(configDataItemInfo, p4);
 				break;
 			case ItemFunType.ItemFunType_UnlockHeadIcon:
-				_0024bqc(configDataItemInfo, _1);
+				_0024vQc(configDataItemInfo, p4);
 				break;
 			case ItemFunType.ItemFunType_SBSectHomePlaqueUnlock:
-				if (_1 != null && _1.Count == 2)
+				if (p5 != null && p5.Count == 2)
 				{
-					_0024Bqc(_1.get_Item(0), _1.get_Item(1));
+					_0024VQc(p5.get_Item(0), p5.get_Item(1));
 				}
 				break;
 			case ItemFunType.ItemFunType_UnlockCamp:
-				_0024zPc(configDataItemInfo);
+				_0024tQc(configDataItemInfo);
 				break;
 			default:
-				_0024HQB("FunType:{0} NotImplement", configDataItemInfo.FunType);
+				_0024qrB("FunType:{0} NotImplement", configDataItemInfo.FunType);
 				break;
 			}
 			return true;
@@ -427,571 +427,571 @@ public abstract class GamePlayerCompUseItemBase : GamePlayerCompBase, IGamePlaye
 		}
 	}
 
-	protected void _0024APc(ItemType _1, int _1, int _1, long _1, string _1)
+	protected void _0024Uqc(ItemType p1, int p2, int p3, long p4, string p5)
 	{
-		if (m_compBagBase._0024JhD<InstanceBagItem>(_1) != null)
+		if (m_compBagBase._0024LiD<InstanceBagItem>(p4) != null)
 		{
-			m_compBagBase._0024ohD(_1, _1, GameFunctionType.GameFunctionType_UseItem, _1);
+			m_compBagBase._0024qiD(p4, p3, GameFunctionType.GameFunctionType_UseItem, p5);
 		}
 		else
 		{
-			m_compBagBase._0024MhD(_1, _1, _1, GameFunctionType.GameFunctionType_UseItem, _1);
+			m_compBagBase._0024OiD(p1, p2, p3, GameFunctionType.GameFunctionType_UseItem, p5);
 		}
 	}
 
-	private bool _0024bPc(int _1, int _1, List<int> _1, out int _1)
+	private bool _0024vqc(int p1, int p2, List<int> p3, out int p4)
 	{
-		_1 = 0;
-		if (ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(_1) == null)
+		p4 = 0;
+		if (ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(p1) == null)
 		{
-			_1 = 3022;
+			p4 = 3022;
 			return false;
 		}
-		if (_1 != 1)
+		if (p2 != 1)
 		{
-			_1 = 3023;
+			p4 = 3023;
 			return false;
 		}
-		if (_1 == null || _1.Count != 1)
+		if (p3 == null || p3.Count != 1)
 		{
-			_1 = 3004;
+			p4 = 3004;
 			return false;
 		}
-		return _0024jQb._0024aMD(_1.get_Item(0), _1, out _1);
+		return _0024Frb._0024cND(p3.get_Item(0), p1, out p4);
 	}
 
-	private bool _0024BPc(int _1, List<int> _1, out int _1)
+	private bool _0024Vqc(int p1, List<int> p2, out int p3)
 	{
-		ConfigDataShenlinjindanInfo configDataShenlinjindanInfo = ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(_1);
-		int num = _1.get_Item(0);
-		return _0024jQb._0024AMD(num, configDataShenlinjindanInfo, out _1);
+		ConfigDataShenlinjindanInfo configDataShenlinjindanInfo = ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(p1);
+		int p4 = p2.get_Item(0);
+		return _0024Frb._0024CND(p4, configDataShenlinjindanInfo, out p3);
 	}
 
-	private bool _0024cPc(int _1, ConfigDataItemInfo _1, List<int> _1, out int _1)
+	private bool _0024wqc(int p1, ConfigDataItemInfo p2, List<int> p3, out int p4)
 	{
-		if (_1 == null || _1.Count < 1)
+		if (p3 == null || p3.Count < 1)
 		{
-			_1 = 3004;
+			p4 = 3004;
 			return false;
 		}
-		if (_1.FunType != ItemFunType.ItemFunType_AddCharacterExp)
+		if (p2.FunType != ItemFunType.ItemFunType_AddCharacterExp)
 		{
-			_1 = 3004;
+			p4 = 3004;
 			return false;
 		}
-		int num = _1.get_Item(0);
-		if (_0024jQb._0024qmD(num) == null)
+		int p5 = p3.get_Item(0);
+		if (_0024Frb._0024snD(p5) == null)
 		{
-			_1 = 3200;
+			p4 = 3200;
 			return false;
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	private void _0024CPc(int _1, ConfigDataItemInfo _1, List<int> _1)
+	private void _0024Wqc(int p1, ConfigDataItemInfo p2, List<int> p3)
 	{
-		if (_1.FunParams.Count > 0)
+		if (p2.FunParams.Count > 0)
 		{
-			IStaticActor staticActor = _0024jQb._0024qmD(_1.get_Item(0));
-			int num = _1.FunParams.get_Item(0) * _1;
-			staticActor._0024dld(num, GameFunctionType.GameFunctionType_UseItem);
-			_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new GameEventDefault(GameEventIdDefine.CharacterUseAddExpItem, _1.get_Item(0), num));
+			IStaticActor staticActor = _0024Frb._0024snD(p3.get_Item(0));
+			int num = p2.FunParams.get_Item(0) * p1;
+			staticActor._0024fmd(num, GameFunctionType.GameFunctionType_UseItem);
+			_0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe")._0024StD(new GameEventDefault(GameEventIdDefine.CharacterUseAddExpItem, p3.get_Item(0), num));
 		}
 	}
 
-	private bool _0024dPc(int _1, ConfigDataItemInfo _1, out int _1)
+	private bool _0024xqc(int p1, ConfigDataItemInfo p2, out int p3)
 	{
-		if (_1.FunParams.Count < 1)
+		if (p2.FunParams.Count < 1)
 		{
-			_1 = 3004;
+			p3 = 3004;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	private void _0024DPc(int _1, ConfigDataItemInfo _1)
+	private void _0024Xqc(int p1, ConfigDataItemInfo p2)
 	{
-		_0024IQb._0024BjD(_1.FunParams.get_Item(0) * _1, GameFunctionType.GameFunctionType_UseItem, true);
+		_0024frb._0024DkD(p2.FunParams.get_Item(0) * p1, GameFunctionType.GameFunctionType_UseItem, p3: true);
 	}
 
-	private bool _0024ePc(int _1, ConfigDataItemInfo _1, out int _1)
+	private bool _0024yqc(int p1, ConfigDataItemInfo p2, out int p3)
 	{
-		if (_1.FunParams.Count < 1)
+		if (p2.FunParams.Count < 1)
 		{
-			_1 = 3004;
+			p3 = 3004;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	private void _0024EPc(int _1, ConfigDataItemInfo _1, string _1)
+	private void _0024Yqc(int p1, ConfigDataItemInfo p2, string p3)
 	{
-		_0024IQb._0024bjD(_1 * _1.FunParams.get_Item(0), GameFunctionType.GameFunctionType_UseItem, _1);
+		_0024frb._0024dkD(p1 * p2.FunParams.get_Item(0), GameFunctionType.GameFunctionType_UseItem, p3);
 	}
 
-	private bool _0024fPc(int _1, ConfigDataItemInfo _1, out int _1)
+	private bool _0024zqc(int p1, ConfigDataItemInfo p2, out int p3)
 	{
-		if (_1.FunParams.Count < 2)
+		if (p2.FunParams.Count < 2)
 		{
-			_1 = 3004;
+			p3 = 3004;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	private void _0024FPc(int _1, ConfigDataItemInfo _1, GameFunctionType _1, string _1)
+	private void _0024Zqc(int p1, ConfigDataItemInfo p2, GameFunctionType p3, string p4)
 	{
-		if (_1.FunParams.get_Item(1) == 0)
+		if (p2.FunParams.get_Item(1) == 0)
 		{
-			_0024JQb._0024ELD(_1 * _1.FunParams.get_Item(0), _1, _1);
+			_0024grb._0024GMD(p1 * p2.FunParams.get_Item(0), p3, p4);
 			return;
 		}
-		int num = _1 * _1.FunParams.get_Item(0);
-		int num2 = _1.FunParams.get_Item(1);
-		_0024MQb._0024QgD(num2, num, _1, _1);
+		int p5 = p1 * p2.FunParams.get_Item(0);
+		int p6 = p2.FunParams.get_Item(1);
+		_0024jrb._0024ShD(p6, p5, p3, p4);
 	}
 
-	private bool _0024gPc(int _1, ConfigDataItemInfo _1, out int _1)
+	private bool _0024aQc(int p1, ConfigDataItemInfo p2, out int p3)
 	{
-		if (_1.FunParams.Count < 1)
+		if (p2.FunParams.Count < 1)
 		{
-			_1 = 3004;
+			p3 = 3004;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	private void _0024GPc(int _1, ConfigDataItemInfo _1, GameFunctionType _1)
+	private void _0024AQc(int p1, ConfigDataItemInfo p2, GameFunctionType p3)
 	{
-		_0024kQb._0024pGD(_1 * _1.FunParams.get_Item(0), _1);
+		_0024Grb._0024rHD(p1 * p2.FunParams.get_Item(0), p3);
 	}
 
-	private bool _0024hPc(ConfigDataItemInfo _1, out int _1)
+	private bool _0024bQc(ConfigDataItemInfo p1, out int p2)
 	{
-		if (_1.FunParams.Count < 1)
+		if (p1.FunParams.Count < 1)
 		{
-			_1 = 3004;
+			p2 = 3004;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private void _0024HPc(int _1, ConfigDataItemInfo _1)
+	private void _0024BQc(int p1, ConfigDataItemInfo p2)
 	{
-		_0024kQb._0024WGD(_1 * _1.FunParams.get_Item(0));
+		_0024Grb._0024YHD(p1 * p2.FunParams.get_Item(0));
 	}
 
-	private void _0024iPc(int _1)
+	private void _0024cQc(int p1)
 	{
-		_0024KQb._0024kie(_1);
+		_0024hrb._0024zje(p1);
 	}
 
-	private bool _0024IPc(ConfigDataItemInfo _1, out int _1)
+	private bool _0024CQc(ConfigDataItemInfo p1, out int p2)
 	{
-		if (_1.FunParams.Count < 1)
+		if (p1.FunParams.Count < 1)
 		{
-			_1 = 3004;
+			p2 = 3004;
 			return false;
 		}
-		ConfigDataPetInfo configDataPetInfo = ConfigDataLoader.Instance.GetConfigDataPetInfo(_1.FunParams.get_Item(0));
+		ConfigDataPetInfo configDataPetInfo = ConfigDataLoader.Instance.GetConfigDataPetInfo(p1.FunParams.get_Item(0));
 		if (configDataPetInfo == null)
 		{
-			_1 = 3101;
+			p2 = 3101;
 			return false;
 		}
 		int iD = configDataPetInfo.ID;
-		return _0024IQb._0024lID(iD, out _1);
+		return _0024frb._0024nJD(iD, out p2);
 	}
 
-	private void _0024jPc(ConfigDataItemInfo _1)
+	private void _0024dQc(ConfigDataItemInfo p1)
 	{
-		ConfigDataPetInfo configDataPetInfo = ConfigDataLoader.Instance.GetConfigDataPetInfo(_1.FunParams.get_Item(0));
-		_0024IQb._0024LID(configDataPetInfo.ID, out var _);
+		ConfigDataPetInfo configDataPetInfo = ConfigDataLoader.Instance.GetConfigDataPetInfo(p1.FunParams.get_Item(0));
+		_0024frb._0024NJD(configDataPetInfo.ID, out var _);
 	}
 
-	private bool _0024JPc(int _1, ConfigDataItemInfo _1, out int _1)
+	private bool _0024DQc(int p1, ConfigDataItemInfo p2, out int p3)
 	{
-		if (_1.FunParams.Count < 1)
+		if (p2.FunParams.Count < 1)
 		{
-			_1 = 3004;
+			p3 = 3004;
 			return false;
 		}
-		int num = _1.FunParams.get_Item(0);
-		if (ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(num) == null)
+		int p4 = p2.FunParams.get_Item(0);
+		if (ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(p4) == null)
 		{
-			_1 = 3101;
+			p3 = 3101;
 			return false;
 		}
-		if (_1 != 1)
+		if (p1 != 1)
 		{
-			_1 = -107;
+			p3 = -107;
 			return false;
 		}
-		return _0024IQb._0024KID(num, out _1);
+		return _0024frb._0024MJD(p4, out p3);
 	}
 
-	private void _0024kPc(ConfigDataItemInfo _1)
+	private void _0024eQc(ConfigDataItemInfo p1)
 	{
-		ConfigDataHeadFrameInfo configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(_1.FunParams.get_Item(0));
-		_0024IQb._0024kID(configDataHeadFrameInfo.ID, out var _);
+		ConfigDataHeadFrameInfo configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(p1.FunParams.get_Item(0));
+		_0024frb._0024mJD(configDataHeadFrameInfo.ID, out var _);
 	}
 
-	private bool _0024KPc(List<int> _1, ConfigDataItemInfo _1, out int _1)
+	private bool _0024EQc(List<int> p1, ConfigDataItemInfo p2, out int p3)
 	{
-		_1 = 0;
-		if (_1.Count < 1)
+		p3 = 0;
+		if (p1.Count < 1)
 		{
-			_1 = 3004;
+			p3 = 3004;
 			return false;
 		}
-		if (_1.FunParams.Count < 1)
+		if (p2.FunParams.Count < 1)
 		{
-			_1 = 3004;
+			p3 = 3004;
 			return false;
 		}
-		int num = _1.get_Item(0);
-		if (!_0024lQb._0024MqD(num, out _1))
+		int p4 = p1.get_Item(0);
+		if (!_0024Hrb._0024OrD(p4, out p3))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private void _0024lPc(List<int> _1, ConfigDataItemInfo _1)
+	private void _0024fQc(List<int> p1, ConfigDataItemInfo p2)
 	{
-		int num = _1.get_Item(0);
-		int num2 = _1.FunParams.get_Item(0);
-		_0024lQb._0024qqD(num, num2, out var _);
+		int p3 = p1.get_Item(0);
+		int p4 = p2.FunParams.get_Item(0);
+		_0024Hrb._0024srD(p3, p4, out var _);
 	}
 
-	private bool _0024LPc(ConfigDataItemInfo _1, out int _1)
+	private bool _0024FQc(ConfigDataItemInfo p1, out int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = 3101;
+			p2 = 3101;
 			return false;
 		}
-		if (_1.FunParams.Count < 2)
+		if (p1.FunParams.Count < 2)
 		{
-			_1 = 3004;
+			p2 = 3004;
 			return false;
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(_1.FunParams.get_Item(0)) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(p1.FunParams.get_Item(0)) == null)
 		{
-			_1 = 5412;
+			p2 = 5412;
 			return false;
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataOperationInCamp(_1.FunParams.get_Item(1)) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataOperationInCamp(p1.FunParams.get_Item(1)) == null)
 		{
-			_1 = 5413;
+			p2 = 5413;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private void _0024mPc(ConfigDataItemInfo _1)
+	private void _0024gQc(ConfigDataItemInfo p1)
 	{
-		int num = _1.FunParams.get_Item(0);
-		int num2 = _1.FunParams.get_Item(1);
-		_0024JQb._0024HLD(num, num2, 0, _1: false);
+		int p2 = p1.FunParams.get_Item(0);
+		int p3 = p1.FunParams.get_Item(1);
+		_0024grb._0024JMD(p2, p3, 0, p4: false);
 	}
 
-	private bool _0024MPc(ConfigDataItemInfo _1, out int _1)
+	private bool _0024GQc(ConfigDataItemInfo p1, out int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = 3101;
+			p2 = 3101;
 			return false;
 		}
-		if (_1.FunParams.Count < 1)
+		if (p1.FunParams.Count < 1)
 		{
-			_1 = 3004;
+			p2 = 3004;
 			return false;
 		}
-		DateTime dateTime = _0024IQb._0024NTd();
-		ILBOperationalActivityBase iLBOperationalActivityBase = _0024LQb._0024sKD(_1.FunParams.get_Item(0));
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(dateTime))
+		DateTime p3 = _0024frb._0024PUd();
+		ILBOperationalActivityBase iLBOperationalActivityBase = _0024irb._0024uLD(p1.FunParams.get_Item(0));
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024ike(p3))
 		{
-			_1 = 8001;
+			p2 = 8001;
 			return false;
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataBuddhaCityInfo(_1.FunParams.get_Item(0)) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataBuddhaCityInfo(p1.FunParams.get_Item(0)) == null)
 		{
-			_1 = 8014;
+			p2 = 8014;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private void _0024nPc(int _1, ConfigDataItemInfo _1)
+	private void _0024hQc(int p1, ConfigDataItemInfo p2)
 	{
-		_0024LQb._0024mKD(_1.FunParams.get_Item(0), _1);
+		_0024irb._0024oLD(p2.FunParams.get_Item(0), p1);
 	}
 
-	private bool _0024NPc(ConfigDataItemInfo _1, out int _1)
+	private bool _0024HQc(ConfigDataItemInfo p1, out int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = 3101;
+			p2 = 3101;
 			return false;
 		}
-		if (_1.FunParams.Count < 1)
+		if (p1.FunParams.Count < 1)
 		{
-			_1 = 3004;
+			p2 = 3004;
 			return false;
 		}
-		if (_0024mQb._0024NJD() <= 0)
+		if (_0024Irb._0024PKD() <= 0)
 		{
-			_1 = 9406;
+			p2 = 9406;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private bool _0024oPc(ConfigDataItemInfo _1, out int _1)
+	private bool _0024iQc(ConfigDataItemInfo p1, out int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = 3101;
+			p2 = 3101;
 			return false;
 		}
-		if (_1.FunParams.Count < 1)
+		if (p1.FunParams.Count < 1)
 		{
-			_1 = 3004;
+			p2 = 3004;
 			return false;
 		}
-		if (_0024mQb._0024NJD() <= 0)
+		if (_0024Irb._0024PKD() <= 0)
 		{
-			_1 = 9406;
+			p2 = 9406;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private void _0024OPc(int _1, ConfigDataItemInfo _1)
+	private void _0024IQc(int p1, ConfigDataItemInfo p2)
 	{
-		int num = _1.FunParams.get_Item(0) * _1;
-		_0024mQb._0024sJD(num);
+		int p3 = p2.FunParams.get_Item(0) * p1;
+		_0024Irb._0024uKD(p3);
 	}
 
-	private void _0024pPc(int _1, ConfigDataItemInfo _1)
+	private void _0024jQc(int p1, ConfigDataItemInfo p2)
 	{
-		int num = _1.FunParams.get_Item(0) * _1;
-		_0024mQb._0024sJD(num, _1: false);
+		int p3 = p2.FunParams.get_Item(0) * p1;
+		_0024Irb._0024uKD(p3, p2: false);
 	}
 
-	private bool _0024PPc(ConfigDataItemInfo _1, out int _1)
+	private bool _0024JQc(ConfigDataItemInfo p1, out int p2)
 	{
-		if (_1.FunParams.Count < 2)
+		if (p1.FunParams.Count < 2)
 		{
-			_1 = 3004;
+			p2 = 3004;
 			return false;
 		}
-		if (!Enum.IsDefined(typeof(JiuruTowerType), _1.FunParams.get_Item(0)))
+		if (!Enum.IsDefined(typeof(JiuruTowerType), p1.FunParams.get_Item(0)))
 		{
-			_1 = 3004;
+			p2 = 3004;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private void _0024qPc(int _1, ConfigDataItemInfo _1)
+	private void _0024kQc(int p1, ConfigDataItemInfo p2)
 	{
-		_0024nQb._0024WGe((JiuruTowerType)_1.FunParams.get_Item(0), _1.FunParams.get_Item(1) * _1);
+		_0024Jrb._0024hie((JiuruTowerType)p2.FunParams.get_Item(0), p2.FunParams.get_Item(1) * p1);
 	}
 
-	private void _0024QPc(int _1, ConfigDataItemInfo _1)
+	private void _0024KQc(int p1, ConfigDataItemInfo p2)
 	{
-		int num = _1.FunParams.get_Item(0) * _1;
-		_0024NQb._0024pJe(num);
+		int p3 = p2.FunParams.get_Item(0) * p1;
+		_0024krb._0024ele(p3);
 	}
 
-	private bool _0024rPc(ConfigDataItemInfo _1, out int _1)
+	private bool _0024lQc(ConfigDataItemInfo p1, out int p2)
 	{
-		if (_1.FunType != ItemFunType.ItemFunType_AddGuildConveneContribution)
+		if (p1.FunType != ItemFunType.ItemFunType_AddGuildConveneContribution)
 		{
-			_1 = 3004;
+			p2 = 3004;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private void _0024RPc(int _1, ConfigDataItemInfo _1)
+	private void _0024LQc(int p1, ConfigDataItemInfo p2)
 	{
-		int num = _1.FunParams.get_Item(0) * _1;
-		_0024NQb._0024qJe(num);
+		int p3 = p2.FunParams.get_Item(0) * p1;
+		_0024krb._0024fle(p3);
 	}
 
-	private bool _0024sPc(ConfigDataItemInfo _1, out int _1)
+	private bool _0024mQc(ConfigDataItemInfo p1, out int p2)
 	{
-		if (_1.FunType != ItemFunType.ItemFunType_AddSecretsDailyRewardTimes)
+		if (p1.FunType != ItemFunType.ItemFunType_AddSecretsDailyRewardTimes)
 		{
-			_1 = 3004;
+			p2 = 3004;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private bool _0024SPc(int _1, ConfigDataItemInfo _1, out int _1)
+	private bool _0024MQc(int p1, ConfigDataItemInfo p2, out int p3)
 	{
-		if (_1.FunParams.Count < 1 || _1.FunParams.get_Item(0) <= 0)
+		if (p2.FunParams.Count < 1 || p2.FunParams.get_Item(0) <= 0)
 		{
-			_1 = 3004;
+			p3 = 3004;
 			return false;
 		}
-		return m_compAbysslChallengeBase._0024WFD(_1 * _1.FunParams.get_Item(0), out _1);
+		return m_compAbysslChallengeBase._0024YGD(p1 * p2.FunParams.get_Item(0), out p3);
 	}
 
-	private void _0024tPc(int _1, ConfigDataItemInfo _1)
+	private void _0024nQc(int p1, ConfigDataItemInfo p2)
 	{
-		int num = _1.FunParams.get_Item(1) * _1;
-		_0024OQb._0024Fle((SecretsCopyType)_1.FunParams.get_Item(0), num);
+		int p3 = p2.FunParams.get_Item(1) * p1;
+		_0024lrb._0024Ume((SecretsCopyType)p2.FunParams.get_Item(0), p3);
 	}
 
-	private bool _0024TPc(int _1, out int _1)
+	private bool _0024NQc(int p1, out int p2)
 	{
-		if (_0024IQb._0024qjD().Contains(_1))
+		if (_0024frb._0024skD().Contains(p1))
 		{
-			_1 = 12650;
+			p2 = 12650;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private bool _0024uPc(int _1, out int _1)
+	private bool _0024oQc(int p1, out int p2)
 	{
-		if (_0024IQb._0024QjD().Keys.Contains(_1))
+		if (_0024frb._0024SkD().Keys.Contains(p1))
 		{
-			_1 = 12651;
+			p2 = 12651;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private void _0024UPc(int _1)
+	private void _0024OQc(int p1)
 	{
-		_0024IQb._0024rjD(_1);
+		_0024frb._0024tkD(p1);
 	}
 
-	private void _0024vPc(int _1)
+	private void _0024pQc(int p1)
 	{
-		_0024IQb._0024RjD(_1, _0024IQb._0024NTd());
+		_0024frb._0024TkD(p1, _0024frb._0024PUd());
 	}
 
-	private void _0024VPc(Rarity _1, int _1)
+	private void _0024PQc(Rarity p1, int p2)
 	{
-		_0024IQb._0024sjD(_1, _1);
+		_0024frb._0024ukD(p1, p2);
 	}
 
-	private bool _0024wPc(int _1, ConfigDataItemInfo _1, out int _1)
+	private bool _0024qQc(int p1, ConfigDataItemInfo p2, out int p3)
 	{
-		if (_1 > 1)
+		if (p1 > 1)
 		{
-			_1 = 3023;
+			p3 = 3023;
 			return false;
 		}
-		if (_1.FunParams.Count != 1)
+		if (p2.FunParams.Count != 1)
 		{
-			_1 = 3004;
+			p3 = 3004;
 			return false;
 		}
-		return _0024lQb._0024pqD(_1.FunParams.get_Item(0), out _1);
+		return _0024Hrb._0024rrD(p2.FunParams.get_Item(0), out p3);
 	}
 
-	private void _0024WPc(ConfigDataItemInfo _1)
+	private void _0024QQc(ConfigDataItemInfo p1)
 	{
-		_0024lQb._0024PqD(_1.FunParams.get_Item(0));
+		_0024Hrb._0024RrD(p1.FunParams.get_Item(0));
 	}
 
-	private bool _0024xPc(ConfigDataItemInfo _1, int _1, out int _1)
+	private bool _0024rQc(ConfigDataItemInfo p1, int p2, out int p3)
 	{
-		if (_1.FunParams.Count < 1)
+		if (p1.FunParams.Count < 1)
 		{
-			_1 = 3004;
+			p3 = 3004;
 			return false;
 		}
-		return m_compCliqueChallengeBase._0024XOD(_1.FunParams.First() * _1, out _1);
+		return m_compCliqueChallengeBase._0024ZPD(p1.FunParams.First() * p2, out p3);
 	}
 
-	private bool _0024XPc(ConfigDataItemInfo _1, int _1, out int _1)
+	private bool _0024RQc(ConfigDataItemInfo p1, int p2, out int p3)
 	{
-		if (_1.FunParams.Count < 1)
+		if (p1.FunParams.Count < 1)
 		{
-			_1 = 3004;
+			p3 = 3004;
 			return false;
 		}
-		return m_compCliqueChallengeBase._0024YOD(_1.FunParams.First() * _1, out _1);
+		return m_compCliqueChallengeBase._0024AqD(p1.FunParams.First() * p2, out p3);
 	}
 
-	private void _0024yPc(ConfigDataItemInfo _1, int _1)
+	private void _0024sQc(ConfigDataItemInfo p1, int p2)
 	{
-		m_compCliqueChallengeBase._0024yOD(_1.FunParams.First() * _1);
+		m_compCliqueChallengeBase._0024aqD(p1.FunParams.First() * p2);
 	}
 
-	private void _0024YPc(ConfigDataItemInfo _1, int _1)
+	private void _0024SQc(ConfigDataItemInfo p1, int p2)
 	{
-		m_compCliqueChallengeBase._0024zOD(_1.FunParams.First() * _1);
+		m_compCliqueChallengeBase._0024bqD(p1.FunParams.First() * p2);
 	}
 
-	private void _0024zPc(ConfigDataItemInfo _1)
+	private void _0024tQc(ConfigDataItemInfo p1)
 	{
-		_0024JQb._0024zlD(_1.FunParams.First());
+		_0024grb._0024bMD(p1.FunParams.First());
 	}
 
-	private bool _0024ZPc(ConfigDataItemInfo _1, out int _1)
+	private bool _0024TQc(ConfigDataItemInfo p1, out int p2)
 	{
-		if (_1.FunParams.Count != 1)
+		if (p1.FunParams.Count != 1)
 		{
-			_1 = 3004;
+			p2 = 3004;
 			return false;
 		}
-		return m_compYunShanBase._0024qre(_1.FunParams.get_Item(0), _1.ID, out _1);
+		return m_compYunShanBase._0024fSe(p1.FunParams.get_Item(0), p1.ID, out p2);
 	}
 
-	private void _0024aqc(ConfigDataItemInfo _1, int _1)
+	private void _0024uQc(ConfigDataItemInfo p1, int p2)
 	{
-		m_compYunShanBase._0024Qre(_1.FunParams.get_Item(0), _1.ID, _1);
+		m_compYunShanBase._0024FSe(p1.FunParams.get_Item(0), p1.ID, p2);
 	}
 
-	private bool _0024Aqc(ConfigDataItemInfo _1, out int _1)
+	private bool _0024UQc(ConfigDataItemInfo p1, out int p2)
 	{
-		if (_1.FunParams.Count != 1)
+		if (p1.FunParams.Count != 1)
 		{
-			_1 = 3004;
+			p2 = 3004;
 			return false;
 		}
-		return _0024IQb._0024WjD(_1.FunParams.get_Item(0), out _1);
+		return _0024frb._0024YkD(p1.FunParams.get_Item(0), out p2);
 	}
 
-	private void _0024bqc(ConfigDataItemInfo _1, int _1)
+	private void _0024vQc(ConfigDataItemInfo p1, int p2)
 	{
-		_0024IQb._0024xjD(_1.FunParams.get_Item(0), _1);
+		_0024frb._0024zkD(p1.FunParams.get_Item(0), p2);
 	}
 
-	private void _0024Bqc(int _1, int _1)
+	private void _0024VQc(int p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 1:
-			m_compSelfBuildSectBase._0024Qle(_1);
+			m_compSelfBuildSectBase._0024FMe(p2);
 			break;
 		case 2:
-			m_compSelfBuildSectBase._0024rle(_1);
+			m_compSelfBuildSectBase._0024gMe(p2);
 			break;
 		}
 	}

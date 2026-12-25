@@ -6,9 +6,9 @@ public class CloudGalleryBattleResetReqNetTask : NetWorkTaskBase<CloudGalleryBat
 {
 	public int m_entryId;
 
-	public CloudGalleryBattleResetReqNetTask(int _1)
+	public CloudGalleryBattleResetReqNetTask(int p1)
 	{
-		m_entryId = _1;
+		m_entryId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -29,9 +29,9 @@ public class CloudGalleryBattleResetReqNetTask : NetWorkTaskBase<CloudGalleryBat
 		return GameStaticVar.playerContext.SendCloudGalleryBattleResetReq(m_entryId);
 	}
 
-	protected void OnNetWorkAck(int _1, int _1)
+	protected void OnNetWorkAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

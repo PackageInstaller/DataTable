@@ -5,17 +5,17 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class SelfBuildSectDataContainer : SelfBuildSectDataContainerBase, ISelfBuildSectDataContainer, ISelfBuildSectDataContainerBase
 {
-	private SelfBuildSectDataSection _0024Ggb;
+	private SelfBuildSectDataSection _0024eGb;
 
-	public override void _0024YED(SelfBuildSectDataSectionBase _1)
+	public override void _0024AgD(SelfBuildSectDataSectionBase p1)
 	{
-		base._0024YED(_1);
-		_0024Ggb = _1 as SelfBuildSectDataSection;
+		base._0024AgD(p1);
+		_0024eGb = p1 as SelfBuildSectDataSection;
 	}
 
-	public IEnumerable<SBSectCityInfo> _0024XED()
+	public IEnumerable<SBSectCityInfo> _0024ZFD()
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024UFE();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024lhE();
 		if (sBSectSeasonInfo == null)
 		{
 			yield break;
@@ -26,8 +26,8 @@ public sealed class SelfBuildSectDataContainer : SelfBuildSectDataContainerBase,
 		}
 	}
 
-	public bool _0024yED()
+	public bool _0024agD()
 	{
-		return _0024Ggb.IsServerInited;
+		return _0024eGb.IsServerInited;
 	}
 }

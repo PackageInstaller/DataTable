@@ -112,15 +112,15 @@ public sealed class CStoryEffectInfo : IMessage<CStoryEffectInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public CStoryEffectInfo(CStoryEffectInfo _1)
+	public CStoryEffectInfo(CStoryEffectInfo p1)
 		: this()
 	{
-		Etype_ = _1.Etype_;
-		P1_ = _1.P1_;
-		P2_ = _1.P2_;
-		P3_ = _1.P3_;
-		P4_ = _1.P4_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Etype_ = p1.Etype_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		P3_ = p1.P3_;
+		P4_ = p1.P4_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class CStoryEffectInfo : IMessage<CStoryEffectInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CStoryEffectInfo);
+		return Equals(p1 as CStoryEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CStoryEffectInfo _1)
+	public bool Equals(CStoryEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Etype != _1.Etype)
+		if (Etype != p1.Etype)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (P2 != _1.P2)
+		if (P2 != p1.P2)
 		{
 			return false;
 		}
-		if (P3 != _1.P3)
+		if (P3 != p1.P3)
 		{
 			return false;
 		}
-		if (P4 != _1.P4)
+		if (P4 != p1.P4)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class CStoryEffectInfo : IMessage<CStoryEffectInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Etype != CelebrifyStoryEffectType.CelebrifyStoryEffectType_Unknow)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)Etype);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)Etype);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(P1);
 		}
 		if (P2 != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(P2);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(P2);
 		}
 		if (P3 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(P3);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(P3);
 		}
 		if (P4 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(P4);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(P4);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class CStoryEffectInfo : IMessage<CStoryEffectInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CStoryEffectInfo _1)
+	public void MergeFrom(CStoryEffectInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Etype != CelebrifyStoryEffectType.CelebrifyStoryEffectType_Unknow)
+			if (p1.Etype != CelebrifyStoryEffectType.CelebrifyStoryEffectType_Unknow)
 			{
-				Etype = _1.Etype;
+				Etype = p1.Etype;
 			}
-			if (_1.P1 != 0)
+			if (p1.P1 != 0)
 			{
-				P1 = _1.P1;
+				P1 = p1.P1;
 			}
-			if (_1.P2 != 0)
+			if (p1.P2 != 0)
 			{
-				P2 = _1.P2;
+				P2 = p1.P2;
 			}
-			if (_1.P3 != 0)
+			if (p1.P3 != 0)
 			{
-				P3 = _1.P3;
+				P3 = p1.P3;
 			}
-			if (_1.P4 != 0)
+			if (p1.P4 != 0)
 			{
-				P4 = _1.P4;
+				P4 = p1.P4;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Etype_ = (CelebrifyStoryEffectType)_1.ReadEnum();
+				Etype_ = (CelebrifyStoryEffectType)p1.ReadEnum();
 				break;
 			case 16u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 24u:
-				P2 = _1.ReadInt32();
+				P2 = p1.ReadInt32();
 				break;
 			case 32u:
-				P3 = _1.ReadInt32();
+				P3 = p1.ReadInt32();
 				break;
 			case 40u:
-				P4 = _1.ReadInt32();
+				P4 = p1.ReadInt32();
 				break;
 			}
 		}

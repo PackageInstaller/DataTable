@@ -2,10 +2,10 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompRechargeStoreBase : GamePlayerCompBase, IGamePlayerCompRechargeStoreBase, IGamePlayerComp, IGamePlayerRechargeStoreBase
 {
-	private IRechargeStoreDataContainerBase _0024bob;
+	private IRechargeStoreDataContainerBase _0024Yob;
 
-	protected GamePlayerCompRechargeStoreBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompRechargeStoreBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -15,7 +15,7 @@ public abstract class GamePlayerCompRechargeStoreBase : GamePlayerCompBase, IGam
 		{
 			return false;
 		}
-		_0024bob = _0024fQB()._0024Oqd();
+		_0024Yob = _0024NrB()._0024Qrd();
 		return true;
 	}
 
@@ -24,13 +24,13 @@ public abstract class GamePlayerCompRechargeStoreBase : GamePlayerCompBase, IGam
 		return "RechargeStore";
 	}
 
-	public bool _0024kzD(int _1)
+	public bool _0024mae(int p1)
 	{
-		return _0024bob._0024lEE(_1);
+		return _0024Yob._0024BgE(p1);
 	}
 
-	public void _0024KzD()
+	public void _0024Mae()
 	{
-		_0024bob._0024LEE();
+		_0024Yob._0024cgE();
 	}
 }

@@ -79,12 +79,12 @@ public class SouShenMapEventController : YunShanMapEventControllerBase, IPointer
 
 	public event Action<GameObject, bool> EventOnLoadActorChange;
 
-	public static SouShenMapEventController CreateEventController(SouShenMapEventDesc _1, SouShenMapSceneController _1, int _1)
+	public static SouShenMapEventController CreateEventController(SouShenMapEventDesc p1, SouShenMapSceneController p2, int p3)
 	{
-		SouShenMapEventController souShenMapEventController = _1.gameObject.AddComponent<SouShenMapEventController>();
-		souShenMapEventController.Init(_1);
-		souShenMapEventController.m_container = _1;
-		souShenMapEventController.SubIndex = _1;
+		SouShenMapEventController souShenMapEventController = p1.gameObject.AddComponent<SouShenMapEventController>();
+		souShenMapEventController.Init(p1);
+		souShenMapEventController.m_container = p2;
+		souShenMapEventController.SubIndex = p3;
 		return souShenMapEventController;
 	}
 
@@ -124,8 +124,8 @@ public class SouShenMapEventController : YunShanMapEventControllerBase, IPointer
 		}
 		if (desc.m_countDownDummy.childCount == 0)
 		{
-			string text2 = "Assets/GameProject/RuntimeAssets/Scenes/YunShanSeries/Common_ABS/Prefabs/Bubbles_CountingDown.prefab";
-			m_countDownObject = SouShenUIUtility.InstantiateByPath(text2, desc.m_countDownDummy);
+			string p = "Assets/GameProject/RuntimeAssets/Scenes/YunShanSeries/Common_ABS/Prefabs/Bubbles_CountingDown.prefab";
+			m_countDownObject = SouShenUIUtility.InstantiateByPath(p, desc.m_countDownDummy);
 		}
 		else
 		{
@@ -140,7 +140,7 @@ public class SouShenMapEventController : YunShanMapEventControllerBase, IPointer
 				desc.SpriteRendererArray = new List<SpriteRenderer>(componentsInChildren.Length);
 			}
 			desc.SpriteRendererArray.AddRange(componentsInChildren);
-			m_countDownObject.SetActiveSafely(_1: false);
+			m_countDownObject.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -233,12 +233,12 @@ public class SouShenMapEventController : YunShanMapEventControllerBase, IPointer
 		}
 	}
 
-	protected override void SetActorAlpha(float _1)
+	protected override void SetActorAlpha(float p1)
 	{
 		LoadActor();
 		if (m_matsContainer != null)
 		{
-			m_matsContainer.SetActorAlpha(_1);
+			m_matsContainer.SetActorAlpha(p1);
 		}
 		if (m_spriteRendererList != null)
 		{
@@ -248,7 +248,7 @@ public class SouShenMapEventController : YunShanMapEventControllerBase, IPointer
 				if (!(spriteRenderer == null))
 				{
 					Color color = spriteRenderer.color;
-					color.a = _1;
+					color.a = p1;
 					spriteRenderer.color = color;
 				}
 			}
@@ -256,10 +256,10 @@ public class SouShenMapEventController : YunShanMapEventControllerBase, IPointer
 		if (m_countDownText != null)
 		{
 			Color color2 = m_countDownText.color;
-			color2.a = _1;
+			color2.a = p1;
 			m_countDownText.color = color2;
 		}
-		base.SetActorAlpha(_1);
+		base.SetActorAlpha(p1);
 	}
 
 	protected override void OnTick()
@@ -280,19 +280,19 @@ public class SouShenMapEventController : YunShanMapEventControllerBase, IPointer
 		}
 		else
 		{
-			if (!HaveCountDown || !GameStaticVar.gamePlayer._0024fbD(EventId, out var ))
+			if (!HaveCountDown || !GameStaticVar.gamePlayer._0024hcD(EventId, out var p))
 			{
 				return;
 			}
-			DateTime dateTime = .AddMinutes(m_countDownTime).AddSeconds(1.0);
+			DateTime dateTime = p.AddMinutes(m_countDownTime).AddSeconds(1.0);
 			if (dateTime > currServerTime)
 			{
-				m_countDownObject.SetActiveSafely(_1: true);
+				m_countDownObject.SetActiveSafely(p2: true);
 				m_countDownText.text = UIUtility.TimeSpanToStringHMS(dateTime - currServerTime);
 				return;
 			}
 			m_countDownTime = 0;
-			m_countDownObject.SetActiveSafely(_1: false);
+			m_countDownObject.SetActiveSafely(p2: false);
 			if (m_container != null && m_config.IsFinishAfterFixedTime)
 			{
 				m_container.FinishEvent(this);
@@ -300,9 +300,9 @@ public class SouShenMapEventController : YunShanMapEventControllerBase, IPointer
 		}
 	}
 
-	protected override void OnCheckForDistance(float _1)
+	protected override void OnCheckForDistance(float p1)
 	{
-		if (_1 > m_actorShowRange * 2f && m_actorLoaded)
+		if (p1 > m_actorShowRange * 2f && m_actorLoaded)
 		{
 			UnloadActor();
 		}
@@ -318,17 +318,17 @@ public class SouShenMapEventController : YunShanMapEventControllerBase, IPointer
 		{
 			if (unlockCondition.Type == SouShenExploreEventUnlockType.SouShenExploreEventUnlockType_FixedTime)
 			{
-				if (!GameStaticVar.gamePlayer._0024fbD(EventId, out var _))
+				if (!GameStaticVar.gamePlayer._0024hcD(EventId, out var _))
 				{
 					return false;
 				}
 			}
-			else if (!GameStaticVar.gamePlayer._0024EbD(m_config.ID, unlockCondition))
+			else if (!GameStaticVar.gamePlayer._0024GcD(m_config.ID, unlockCondition))
 			{
 				return false;
 			}
 		}
-		if (SubIndex > 0 && Singleton<SouShenLocalDataManager>.Instance.GetRandomValueByEventId(m_config.ID, out var _2, out var _3) && SubIndex - 1 != _3 % _2)
+		if (SubIndex > 0 && Singleton<SouShenLocalDataManager>.Instance.GetRandomValueByEventId(m_config.ID, out var p2, out var p3) && SubIndex - 1 != p3 % p2)
 		{
 			return false;
 		}
@@ -349,7 +349,7 @@ public class SouShenMapEventController : YunShanMapEventControllerBase, IPointer
 		return false;
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if (IsRunning)
 		{
@@ -371,7 +371,7 @@ public class SouShenMapEventController : YunShanMapEventControllerBase, IPointer
 			}
 			else if (m_container != null)
 			{
-				m_container.HandleEvent(this, _1: false);
+				m_container.HandleEvent(this, p2: false);
 			}
 		}
 	}

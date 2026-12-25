@@ -9,88 +9,88 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompTreasureBox : BattleCompBase, IBattleCompTreasureBox, IBattleCompBase, IBattleEventProcessor
 {
-	private List<ActionProcess> _0024Cx = new List<ActionProcess>();
+	private List<ActionProcess> _0024tx = new List<ActionProcess>();
 
-	private List<int> _0024dx = new List<int>();
+	private List<int> _0024Tx = new List<int>();
 
-	private List<BattleTreasureBox> _0024Dx = new List<BattleTreasureBox>();
+	private List<BattleTreasureBox> _0024ux = new List<BattleTreasureBox>();
 
 	[CompilerGenerated]
-	private Action<BattleActorChar> _0024ex;
+	private Action<BattleActorChar> _0024Ux;
 
 	public event Action<BattleActorChar> EventOnGainTreasureBoxes
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action<BattleActorChar> action = _0024ex;
+			Action<BattleActorChar> action = _0024Ux;
 			Action<BattleActorChar> action2;
 			do
 			{
 				action2 = action;
 				Action<BattleActorChar> value2 = (Action<BattleActorChar>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024ex, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Ux, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<BattleActorChar> action = _0024ex;
+			Action<BattleActorChar> action = _0024Ux;
 			Action<BattleActorChar> action2;
 			do
 			{
 				action2 = action;
 				Action<BattleActorChar> value2 = (Action<BattleActorChar>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024ex, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Ux, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	public BattleCompTreasureBox(IBattleCompOwner _1, IEnumerable<int> _1)
-		: base(_1)
+	public BattleCompTreasureBox(IBattleCompOwner p1, IEnumerable<int> p2)
+		: base(p1)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			_0024dx.AddRange(_1);
+			_0024Tx.AddRange(p2);
 		}
 	}
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
-		foreach (ConfigDataBattleTreasureBoxInfo battleTreasureBoxInfo in m_compBasicCtx._0024dDC().BattleTreasureBoxInfos)
+		foreach (ConfigDataBattleTreasureBoxInfo battleTreasureBoxInfo in m_compBasicCtx._0024yeC().BattleTreasureBoxInfos)
 		{
-			if (!_0024dx.Contains(battleTreasureBoxInfo.ID))
+			if (!_0024Tx.Contains(battleTreasureBoxInfo.ID))
 			{
 				BattleTreasureBox battleTreasureBox = new BattleTreasureBox();
 				battleTreasureBox.m_treasureBoxId = battleTreasureBoxInfo.ID;
 				battleTreasureBox.m_confTreasureBoxInfo = battleTreasureBoxInfo;
-				_0024Dx.Add(battleTreasureBox);
+				_0024ux.Add(battleTreasureBox);
 			}
 		}
 		return true;
 	}
 
-	public IEnumerable<int> _0024MGd()
+	public IEnumerable<int> _0024OHd()
 	{
-		return _0024Dx.Select((BattleTreasureBox battleTreasureBox) => battleTreasureBox.m_treasureBoxId);
+		return _0024ux.Select((BattleTreasureBox p1) => p1.m_treasureBoxId);
 	}
 
-	public IEnumerable<int> _0024nGd()
+	public IEnumerable<int> _0024pHd()
 	{
-		return from battleTreasureBox in _0024Dx.FindAll((BattleTreasureBox battleTreasureBox) => battleTreasureBox.m_isGained)
-			select battleTreasureBox.m_treasureBoxId;
+		return from p1 in _0024ux.FindAll((BattleTreasureBox p1) => p1.m_isGained)
+			select p1.m_treasureBoxId;
 	}
 
-	public IEnumerable<int> _0024NGd()
+	public IEnumerable<int> _0024PHd()
 	{
 		List<int> list = null;
-		foreach (BattleTreasureBox item in _0024Dx)
+		foreach (BattleTreasureBox item in _0024ux)
 		{
 			if (!item.m_isGained)
 			{
@@ -108,60 +108,60 @@ public class BattleCompTreasureBox : BattleCompBase, IBattleCompTreasureBox, IBa
 		return list;
 	}
 
-	public void _0024KUC(BattleEvent _1)
+	public void _0024lVC(BattleEvent p1)
 	{
-		if (_1._0024GYA() == BattleEventType.BattleEventType_OnActorActionExec)
+		if (p1._0024bzA() == BattleEventType.BattleEventType_OnActorActionExec)
 		{
-			_0024XBb();
+			_0024CCb();
 		}
-		else if (_1._0024GYA() == BattleEventType.BattleEventType_OnLose)
+		else if (p1._0024bzA() == BattleEventType.BattleEventType_OnLose)
 		{
-			_0024YBb();
+			_0024DCb();
 		}
 	}
 
-	private void _0024XBb()
+	private void _0024CCb()
 	{
-		foreach (BattleTreasureBox item in _0024Dx)
+		foreach (BattleTreasureBox item in _0024ux)
 		{
 			if (item.m_isGained)
 			{
 				continue;
 			}
-			BattleActorChar battleActorChar = m_owner._0024rCd()._0024uUC(new Grid2D(item.m_confTreasureBoxInfo.PositionX, item.m_confTreasureBoxInfo.PositionY));
-			if (battleActorChar == null || battleActorChar._0024MFC() || battleActorChar._0024gFC() != BattleTeamType.TeamA)
+			BattleActorChar battleActorChar = m_owner._0024tDd()._0024UVC(new Grid2D(item.m_confTreasureBoxInfo.PositionX, item.m_confTreasureBoxInfo.PositionY));
+			if (battleActorChar == null || battleActorChar._0024iGC() || battleActorChar._0024BGC() != BattleTeamType.TeamA)
 			{
 				continue;
 			}
 			item.m_isGained = true;
-			_0024yBb(battleActorChar, item.m_confTreasureBoxInfo);
-			BattleRecord battleRecord = m_owner._0024vCd()._0024XAd();
+			_0024dCb(battleActorChar, item.m_confTreasureBoxInfo);
+			BattleRecord battleRecord = m_owner._0024xDd()._0024YBd();
 			if (!battleRecord.m_treasureBoxIds.Contains(item.m_treasureBoxId))
 			{
 				battleRecord.m_treasureBoxIds.Add(item.m_treasureBoxId);
-				if (_0024ex != null)
+				if (_0024Ux != null)
 				{
-					_0024ex(battleActorChar);
+					_0024Ux(battleActorChar);
 				}
 			}
 		}
 	}
 
-	private void _0024yBb(BattleActorChar _1, ConfigDataBattleTreasureBoxInfo _1)
+	private void _0024dCb(BattleActorChar p1, ConfigDataBattleTreasureBoxInfo p2)
 	{
-		_0024Cx.Add(ProcessFactory._0024qZA(ProcessType.ProcessType_BlockBar));
-		ActionProcessBattleTreasureBoxGained actionProcessBattleTreasureBoxGained = ProcessFactory._0024QZA<ActionProcessBattleTreasureBoxGained>(ProcessType.ProcessType_BattleTreasureBoxGained);
-		actionProcessBattleTreasureBoxGained.m_battleTreasureBoxInfo = _1;
-		actionProcessBattleTreasureBoxGained.m_actor = _1;
-		_0024Cx.Add(actionProcessBattleTreasureBoxGained);
-		_0024Cx.Add(ProcessFactory._0024qZA(ProcessType.ProcessType_BlockBar));
-		m_owner._0024qCd()._0024wDC(_0024Cx);
-		_0024Cx.Clear();
+		_0024tx.Add(ProcessFactory._0024Uab(ProcessType.ProcessType_BlockBar));
+		ActionProcessBattleTreasureBoxGained actionProcessBattleTreasureBoxGained = ProcessFactory._0024vab<ActionProcessBattleTreasureBoxGained>(ProcessType.ProcessType_BattleTreasureBoxGained);
+		actionProcessBattleTreasureBoxGained.m_battleTreasureBoxInfo = p2;
+		actionProcessBattleTreasureBoxGained.m_actor = p1;
+		_0024tx.Add(actionProcessBattleTreasureBoxGained);
+		_0024tx.Add(ProcessFactory._0024Uab(ProcessType.ProcessType_BlockBar));
+		m_owner._0024sDd()._0024rEC(_0024tx);
+		_0024tx.Clear();
 	}
 
-	private void _0024YBb()
+	private void _0024DCb()
 	{
-		foreach (BattleTreasureBox item in _0024Dx)
+		foreach (BattleTreasureBox item in _0024ux)
 		{
 			item.m_isGained = false;
 		}

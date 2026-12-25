@@ -190,20 +190,20 @@ public sealed class ProFightCmd : IMessage<ProFightCmd>, IMessage, IEquatable<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public ProFightCmd(ProFightCmd _1)
+	public ProFightCmd(ProFightCmd p1)
 		: this()
 	{
-		ActorId_ = _1.ActorId_;
-		MoveLocation_ = ((_1.MoveLocation_ != null) ? _1.MoveLocation_.Clone() : null);
-		CmdType_ = _1.CmdType_;
-		Param1_ = _1.Param1_;
-		Param2_ = _1.Param2_;
-		Param3_ = _1.Param3_;
-		ExtraInfo_ = ((_1.ExtraInfo_ != null) ? _1.ExtraInfo_.Clone() : null);
-		Param4_ = _1.Param4_;
-		StrParam_ = _1.StrParam_;
-		ParamList_ = _1.ParamList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ActorId_ = p1.ActorId_;
+		MoveLocation_ = ((p1.MoveLocation_ != null) ? p1.MoveLocation_.Clone() : null);
+		CmdType_ = p1.CmdType_;
+		Param1_ = p1.Param1_;
+		Param2_ = p1.Param2_;
+		Param3_ = p1.Param3_;
+		ExtraInfo_ = ((p1.ExtraInfo_ != null) ? p1.ExtraInfo_.Clone() : null);
+		Param4_ = p1.Param4_;
+		StrParam_ = p1.StrParam_;
+		ParamList_ = p1.ParamList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -213,63 +213,63 @@ public sealed class ProFightCmd : IMessage<ProFightCmd>, IMessage, IEquatable<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFightCmd);
+		return Equals(p1 as ProFightCmd);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFightCmd _1)
+	public bool Equals(ProFightCmd p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ActorId != _1.ActorId)
+		if (ActorId != p1.ActorId)
 		{
 			return false;
 		}
-		if (!object.Equals(MoveLocation, _1.MoveLocation))
+		if (!object.Equals(MoveLocation, p1.MoveLocation))
 		{
 			return false;
 		}
-		if (CmdType != _1.CmdType)
+		if (CmdType != p1.CmdType)
 		{
 			return false;
 		}
-		if (Param1 != _1.Param1)
+		if (Param1 != p1.Param1)
 		{
 			return false;
 		}
-		if (Param2 != _1.Param2)
+		if (Param2 != p1.Param2)
 		{
 			return false;
 		}
-		if (Param3 != _1.Param3)
+		if (Param3 != p1.Param3)
 		{
 			return false;
 		}
-		if (!object.Equals(ExtraInfo, _1.ExtraInfo))
+		if (!object.Equals(ExtraInfo, p1.ExtraInfo))
 		{
 			return false;
 		}
-		if (Param4 != _1.Param4)
+		if (Param4 != p1.Param4)
 		{
 			return false;
 		}
-		if (StrParam != _1.StrParam)
+		if (StrParam != p1.StrParam)
 		{
 			return false;
 		}
-		if (!ParamList_.Equals(_1.ParamList_))
+		if (!ParamList_.Equals(p1.ParamList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -327,57 +327,57 @@ public sealed class ProFightCmd : IMessage<ProFightCmd>, IMessage, IEquatable<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ActorId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ActorId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ActorId);
 		}
 		if (MoveLocation_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(MoveLocation);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(MoveLocation);
 		}
 		if (CmdType != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CmdType);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CmdType);
 		}
 		if (Param1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Param1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Param1);
 		}
 		if (Param2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Param2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Param2);
 		}
 		if (Param3 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Param3);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Param3);
 		}
 		if (ExtraInfo_ != null)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteMessage(ExtraInfo);
+			p1.WriteRawTag(58);
+			p1.WriteMessage(ExtraInfo);
 		}
 		if (Param4 != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(Param4);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(Param4);
 		}
 		if (StrParam.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(StrParam);
+			p1.WriteRawTag(74);
+			p1.WriteString(StrParam);
 		}
-		ParamList_.WriteTo(_1, _repeated_ParamList_codec);
+		ParamList_.WriteTo(p1, _repeated_ParamList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -430,109 +430,109 @@ public sealed class ProFightCmd : IMessage<ProFightCmd>, IMessage, IEquatable<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFightCmd _1)
+	public void MergeFrom(ProFightCmd p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ActorId != 0)
+		if (p1.ActorId != 0)
 		{
-			ActorId = _1.ActorId;
+			ActorId = p1.ActorId;
 		}
-		if (_1.MoveLocation_ != null)
+		if (p1.MoveLocation_ != null)
 		{
 			if (MoveLocation_ == null)
 			{
 				MoveLocation_ = new ProGrid2D();
 			}
-			MoveLocation.MergeFrom(_1.MoveLocation);
+			MoveLocation.MergeFrom(p1.MoveLocation);
 		}
-		if (_1.CmdType != 0)
+		if (p1.CmdType != 0)
 		{
-			CmdType = _1.CmdType;
+			CmdType = p1.CmdType;
 		}
-		if (_1.Param1 != 0)
+		if (p1.Param1 != 0)
 		{
-			Param1 = _1.Param1;
+			Param1 = p1.Param1;
 		}
-		if (_1.Param2 != 0)
+		if (p1.Param2 != 0)
 		{
-			Param2 = _1.Param2;
+			Param2 = p1.Param2;
 		}
-		if (_1.Param3 != 0)
+		if (p1.Param3 != 0)
 		{
-			Param3 = _1.Param3;
+			Param3 = p1.Param3;
 		}
-		if (_1.ExtraInfo_ != null)
+		if (p1.ExtraInfo_ != null)
 		{
 			if (ExtraInfo_ == null)
 			{
 				ExtraInfo_ = new ProFightCmdExtraInfo();
 			}
-			ExtraInfo.MergeFrom(_1.ExtraInfo);
+			ExtraInfo.MergeFrom(p1.ExtraInfo);
 		}
-		if (_1.Param4 != 0)
+		if (p1.Param4 != 0)
 		{
-			Param4 = _1.Param4;
+			Param4 = p1.Param4;
 		}
-		if (_1.StrParam.Length != 0)
+		if (p1.StrParam.Length != 0)
 		{
-			StrParam = _1.StrParam;
+			StrParam = p1.StrParam;
 		}
-		ParamList_.Add(_1.ParamList_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		ParamList_.Add(p1.ParamList_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ActorId = _1.ReadInt32();
+				ActorId = p1.ReadInt32();
 				break;
 			case 18u:
 				if (MoveLocation_ == null)
 				{
 					MoveLocation_ = new ProGrid2D();
 				}
-				_1.ReadMessage(MoveLocation_);
+				p1.ReadMessage(MoveLocation_);
 				break;
 			case 24u:
-				CmdType = _1.ReadInt32();
+				CmdType = p1.ReadInt32();
 				break;
 			case 32u:
-				Param1 = _1.ReadInt32();
+				Param1 = p1.ReadInt32();
 				break;
 			case 40u:
-				Param2 = _1.ReadInt32();
+				Param2 = p1.ReadInt32();
 				break;
 			case 48u:
-				Param3 = _1.ReadInt32();
+				Param3 = p1.ReadInt32();
 				break;
 			case 58u:
 				if (ExtraInfo_ == null)
 				{
 					ExtraInfo_ = new ProFightCmdExtraInfo();
 				}
-				_1.ReadMessage(ExtraInfo_);
+				p1.ReadMessage(ExtraInfo_);
 				break;
 			case 64u:
-				Param4 = _1.ReadInt32();
+				Param4 = p1.ReadInt32();
 				break;
 			case 74u:
-				StrParam = _1.ReadString();
+				StrParam = p1.ReadString();
 				break;
 			case 80u:
 			case 82u:
-				ParamList_.AddEntriesFrom(_1, _repeated_ParamList_codec);
+				ParamList_.AddEntriesFrom(p1, _repeated_ParamList_codec);
 				break;
 			}
 		}

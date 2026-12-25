@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompEightDiagramBase : GamePlayerCompBase, IGamePlayerCompEightDiagramBase, IGamePlayerComp, IGamePlayerEightDiagramBase, ICustomizedProviderForBattle
 {
-	private IEightDiagramDataContainerBase _0024hJb;
+	private IEightDiagramDataContainerBase _0024Ekb;
 
 	protected IGamePlayerCompBasicCtxBase m_compBasicBase;
 
@@ -16,12 +16,12 @@ public abstract class GamePlayerCompEightDiagramBase : GamePlayerCompBase, IGame
 
 	protected IGamePlayerCompFuncOpenBase m_compFuncOpenBase;
 
-	private IGamePlayerCompBattleBase _0024HJb;
+	private IGamePlayerCompBattleBase _0024fkb;
 
-	private IOperateLog _0024iJb;
+	private IOperateLog _0024Fkb;
 
-	protected GamePlayerCompEightDiagramBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompEightDiagramBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -30,18 +30,18 @@ public abstract class GamePlayerCompEightDiagramBase : GamePlayerCompBase, IGame
 		return "EightDiagram";
 	}
 
-	public override void _0024ZVd()
+	public override void _0024Bxd()
 	{
-		base._0024ZVd();
+		base._0024Bxd();
 		if (m_compActivityBase == null)
 		{
 			return;
 		}
-		m_compActivityBase.EventOnRuntimeRemoveOperationActivity -= (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		m_compActivityBase.EventOnRuntimeRemoveOperationActivity -= (ILBOperationalActivityBase p1) =>
 		{
-			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_EightDiagram)
+			if (p1._0024fke() == OperationalActivityType.OperationalActivityType_EightDiagram)
 			{
-				_0024hJb._0024eXe();
+				_0024Ekb._0024tYe();
 			}
 		};
 	}
@@ -52,195 +52,195 @@ public abstract class GamePlayerCompEightDiagramBase : GamePlayerCompBase, IGame
 		{
 			return false;
 		}
-		_0024hJb = _0024fQB()._0024mQd();
-		m_compBasicBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		m_compActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		_0024HJb = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
-		_0024iJb = _0024fQB()._0024zpD().GetOperateLog();
-		m_compActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		_0024Ekb = _0024NrB()._0024oRd();
+		m_compBasicBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compCharacterBase = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		m_compActivityBase = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compFuncOpenBase = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		_0024fkb = _0024NrB()._0024aQD<IGamePlayerCompBattleBase>("Battle");
+		_0024Fkb = _0024NrB()._0024bQD().GetOperateLog();
+		m_compActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase p1) =>
 		{
-			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_EightDiagram)
+			if (p1._0024fke() == OperationalActivityType.OperationalActivityType_EightDiagram)
 			{
-				_0024hJb._0024eXe();
+				_0024Ekb._0024tYe();
 			}
 		};
-		_0024HJb._0024Ikd(this);
+		_0024fkb._0024Kld(this);
 		return true;
 	}
 
-	public bool _0024pQD(int _1, bool _1, out int _1)
+	public bool _0024rRD(int p1, bool p2, out int p3)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_EightDiagram, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_EightDiagram, out p3))
 		{
 			return false;
 		}
-		ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(_1);
+		ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(p1);
 		if (configDataEightDiagramLevelInfo == null)
 		{
-			_1 = 14801;
+			p3 = 14801;
 			return false;
 		}
 		ConfigDataEightDiagramEntryInfo entryInfo = configDataEightDiagramLevelInfo.GetEntryInfo();
 		if (entryInfo == null)
 		{
-			_1 = 14800;
+			p3 = 14800;
 			return false;
 		}
-		if (!m_compActivityBase._0024KAe(entryInfo.ActivityId, out _1, ActivtyOpenLimitFlag.InOperation))
+		if (!m_compActivityBase._0024MBe(entryInfo.ActivityId, out p3, ActivtyOpenLimitFlag.InOperation))
 		{
 			return false;
 		}
-		if (_1 && !_0024hJb._0024hXe(_1, _1) && configDataEightDiagramLevelInfo.CostEnergy > 0 && !m_compBasicBase._0024ZiD(configDataEightDiagramLevelInfo.CostEnergy))
+		if (p2 && !_0024Ekb._0024wYe(p1, p2) && configDataEightDiagramLevelInfo.CostEnergy > 0 && !m_compBasicBase._0024BJD(configDataEightDiagramLevelInfo.CostEnergy))
 		{
-			_1 = 2005;
+			p3 = 2005;
 			return false;
 		}
 		if (configDataEightDiagramLevelInfo.Boss)
 		{
 			foreach (int level in entryInfo.LevelList)
 			{
-				if (level != _1 && !_0024hJb._0024fXe(level))
+				if (level != p1 && !_0024Ekb._0024uYe(level))
 				{
-					_1 = 14806;
+					p3 = 14806;
 					return false;
 				}
 			}
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024cbe())
 		{
-			_1 = 8946;
+			p3 = 8946;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024PQD(int _1, out int _1)
+	public bool _0024RRD(int p1, out int p2)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_EightDiagram, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_EightDiagram, out p2))
 		{
 			return false;
 		}
-		ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(_1);
+		ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(p1);
 		if (configDataEightDiagramLevelInfo == null)
 		{
-			_1 = 14801;
+			p2 = 14801;
 			return false;
 		}
 		ConfigDataEightDiagramEntryInfo entryInfo = configDataEightDiagramLevelInfo.GetEntryInfo();
 		if (entryInfo == null)
 		{
-			_1 = 14800;
+			p2 = 14800;
 			return false;
 		}
-		if (!m_compActivityBase._0024KAe(entryInfo.ActivityId, out _1, ActivtyOpenLimitFlag.InOperation))
+		if (!m_compActivityBase._0024MBe(entryInfo.ActivityId, out p2, ActivtyOpenLimitFlag.InOperation))
 		{
 			return false;
 		}
-		if (!_0024hJb._0024fXe(_1))
+		if (!_0024Ekb._0024uYe(p1))
 		{
-			_1 = 14802;
+			p2 = 14802;
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024qQD()
+	public void _0024sRD()
 	{
-		_0024hJb._0024eXe();
+		_0024Ekb._0024tYe();
 	}
 
-	private void _0024NRB(ILBOperationalActivityBase _1)
+	private void _0024wsB(ILBOperationalActivityBase p1)
 	{
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_EightDiagram)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_EightDiagram)
 		{
-			_0024hJb._0024eXe();
+			_0024Ekb._0024tYe();
 		}
 	}
 
-	protected void _0024oRB(int _1, bool _1)
+	protected void _0024WsB(int p1, bool p2)
 	{
-		ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(_1);
+		ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(p1);
 		ConfigDataEightDiagramEntryInfo entryInfo = configDataEightDiagramLevelInfo.GetEntryInfo();
-		int num = (_1 ? configDataEightDiagramLevelInfo.HardSceneId : configDataEightDiagramLevelInfo.NormalSceneId);
-		_0024HJb._0024JJd(BattleType.BattleType_EightDiagram, _1, entryInfo.ID, _1 ? 1 : 0, num);
-		_0024iJb.OutputFightOperateLog(_1, BattleType.BattleType_EightDiagram, BattleControlType.BattleControlType_Mone, BattleResult.Start);
+		int num = (p2 ? configDataEightDiagramLevelInfo.HardSceneId : configDataEightDiagramLevelInfo.NormalSceneId);
+		_0024fkb._0024LKd(BattleType.BattleType_EightDiagram, p1, entryInfo.ID, p2 ? 1 : 0, num);
+		_0024Fkb.OutputFightOperateLog(p1, BattleType.BattleType_EightDiagram, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 	}
 
-	protected void _0024ORB(int _1, bool _1, bool _1, List<int> _1, BattleRecord _1, BattleStatisticsInfo _1)
+	protected void _0024xsB(int p1, bool p2, bool p3, List<int> p4, BattleRecord p5, BattleStatisticsInfo p6)
 	{
-		if (_1)
+		if (p3)
 		{
-			ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(_1);
+			ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(p1);
 			ConfigDataEightDiagramEntryInfo entryInfo = configDataEightDiagramLevelInfo.GetEntryInfo();
-			if (_1 && !_0024hJb._0024hXe(_1, _1))
+			if (p2 && !_0024Ekb._0024wYe(p1, p2))
 			{
 				if (configDataEightDiagramLevelInfo.CostEnergy > 0)
 				{
-					m_compBasicBase._0024BjD(-configDataEightDiagramLevelInfo.CostEnergy, GameFunctionType.GameFunctionType_EightDiagram, _1: false, _1.ToString());
+					m_compBasicBase._0024DkD(-configDataEightDiagramLevelInfo.CostEnergy, GameFunctionType.GameFunctionType_EightDiagram, p3: false, p1.ToString());
 				}
 				if (configDataEightDiagramLevelInfo.PlayerExp > 0)
 				{
-					m_compBasicBase._0024bjD(configDataEightDiagramLevelInfo.PlayerExp, GameFunctionType.GameFunctionType_EightDiagram, _1.ToString());
+					m_compBasicBase._0024dkD(configDataEightDiagramLevelInfo.PlayerExp, GameFunctionType.GameFunctionType_EightDiagram, p1.ToString());
 				}
-				if (_1 != null && configDataEightDiagramLevelInfo.CharacterExp > 0)
+				if (p4 != null && configDataEightDiagramLevelInfo.CharacterExp > 0)
 				{
-					foreach (int item in _1)
+					foreach (int item in p4)
 					{
-						m_compCharacterBase._0024smD(item, configDataEightDiagramLevelInfo.CharacterExp, GameFunctionType.GameFunctionType_EightDiagram);
+						m_compCharacterBase._0024unD(item, configDataEightDiagramLevelInfo.CharacterExp, GameFunctionType.GameFunctionType_EightDiagram);
 					}
 				}
 			}
-			int num = 0;
+			int p7 = 0;
 			if (!configDataEightDiagramLevelInfo.Boss)
 			{
-				foreach (int item2 in _1.m_attackCampBattleAssist)
+				foreach (int item2 in p5.m_attackCampBattleAssist)
 				{
 					if (entryInfo.AssistList.Contains(item2))
 					{
-						num = item2;
+						p7 = item2;
 						break;
 					}
 				}
 			}
-			_0024hJb._0024EXe(_1, num, _1);
+			_0024Ekb._0024TYe(p1, p7, p2);
 		}
-		_0024HJb._0024pJd();
-		if (_1)
+		_0024fkb._0024rKd();
+		if (p3)
 		{
-			_0024HJb._0024Ckd(BattleType.BattleType_EightDiagram, _1, _1);
+			_0024fkb._0024Eld(BattleType.BattleType_EightDiagram, p5, p6);
 		}
-		_0024iJb.OutputFightOperateLog(_1, BattleType.BattleType_EightDiagram, _1.m_controlTypes.get_Item(0), _1 ? BattleResult.Win : BattleResult.Fail, _1, _1);
+		_0024Fkb.OutputFightOperateLog(p1, BattleType.BattleType_EightDiagram, p5.m_controlTypes.get_Item(0), p3 ? BattleResult.Win : BattleResult.Fail, p5, p6);
 	}
 
-	protected void _0024pRB(int _1)
+	protected void _0024XsB(int p1)
 	{
-		_0024hJb._0024GXe(_1);
+		_0024Ekb._0024VYe(p1);
 	}
 
-	public IEnumerable<BattleType> _0024Pkd()
+	public IEnumerable<BattleType> _0024Rld()
 	{
 		yield return BattleType.BattleType_EightDiagram;
 	}
 
-	public bool _0024qkd(BattleType _1, out int _1)
+	public bool _0024sld(BattleType p1, out int p2)
 	{
-		_1 = 4181;
+		p2 = 4181;
 		return false;
 	}
 
-	public IEnumerable<int> _0024Qkd(BattleType _1)
+	public IEnumerable<int> _0024Sld(BattleType p1)
 	{
-		int num = _0024HJb._0024IJd(0);
-		ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(num);
+		int p2 = _0024fkb._0024KKd(0);
+		ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(p2);
 		if (configDataEightDiagramLevelInfo != null && configDataEightDiagramLevelInfo.Boss)
 		{
 			return null;
 		}
 		List<int> list = new List<int>();
-		foreach (int item in _0024hJb._0024gXe(num))
+		foreach (int item in _0024Ekb._0024vYe(p2))
 		{
 			if (item != 0)
 			{
@@ -254,106 +254,106 @@ public abstract class GamePlayerCompEightDiagramBase : GamePlayerCompBase, IGame
 		return list;
 	}
 
-	public BattleBase _0024rkd(BattleType _1, IPropertiesCalculaterPool _1 = null)
+	public BattleBase _0024tld(BattleType p1, IPropertiesCalculaterPool p2 = null)
 	{
-		return new Battle4SinglePlayer(_1);
+		return new Battle4SinglePlayer(p2);
 	}
 
-	public void _0024Rkd(BattleType _1)
+	public void _0024Tld(BattleType p1)
 	{
 	}
 
-	public void _0024skd(BattleType _1, out int _1)
+	public void _0024uld(BattleType p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 	}
 
-	public BattleCamp _0024Skd(BattleType _1)
+	public BattleCamp _0024Uld(BattleType p1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	public bool _0024tkd(BattleType _1)
+	public bool _0024vld(BattleType p1)
 	{
 		return true;
 	}
 
-	public bool _0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	public bool _0024Vld(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
-		int num = _0024HJb._0024IJd(0);
-		ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(num);
+		int p4 = _0024fkb._0024KKd(0);
+		ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(p4);
 		if (configDataEightDiagramLevelInfo == null)
 		{
-			_1 = -111;
+			p3 = -111;
 			return false;
 		}
 		if (!configDataEightDiagramLevelInfo.Boss)
 		{
-			_1 = 0;
+			p3 = 0;
 			return true;
 		}
-		foreach (int item in _0024hJb._0024gXe(num))
+		foreach (int item in _0024Ekb._0024vYe(p4))
 		{
 			if (item != 0)
 			{
 				ConfigDataBattleAssistInfo confAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(item);
-				if (confAssistInfo != null && confAssistInfo.EyeCharacter != 0 && !_1.Exists((PlayerTeamBattleFormationInfo.Item item) => item.m_charIntanceInfo != null && item.m_charIntanceInfo.m_charId == confAssistInfo.EyeCharacter))
+				if (confAssistInfo != null && confAssistInfo.EyeCharacter != 0 && !p2.Exists((PlayerTeamBattleFormationInfo.Item item) => item.m_charIntanceInfo != null && item.m_charIntanceInfo.m_charId == confAssistInfo.EyeCharacter))
 				{
-					_1 = 14803;
+					p3 = 14803;
 					return false;
 				}
 			}
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024wjd(BattleType _1)
+	public bool _0024ykd(BattleType p1)
 	{
 		return true;
 	}
 
-	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	public bool _0024Ykd(BattleType p1, int p2, out int p3)
 	{
-		int num = _0024HJb._0024IJd(0);
-		int num2 = _0024HJb._0024IJd(1);
-		ConfigDataEightDiagramEntryInfo configDataEightDiagramEntryInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramEntryInfo(num2);
+		int p4 = _0024fkb._0024KKd(0);
+		int p5 = _0024fkb._0024KKd(1);
+		ConfigDataEightDiagramEntryInfo configDataEightDiagramEntryInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramEntryInfo(p5);
 		if (configDataEightDiagramEntryInfo == null)
 		{
-			_1 = -111;
+			p3 = -111;
 			return false;
 		}
-		if (!configDataEightDiagramEntryInfo.AssistList.Contains(_1))
+		if (!configDataEightDiagramEntryInfo.AssistList.Contains(p2))
 		{
-			_1 = 14804;
+			p3 = 14804;
 			return false;
 		}
-		if (_0024hJb._0024FXe(_1, num))
+		if (_0024Ekb._0024UYe(p2, p4))
 		{
-			_1 = 14805;
+			p3 = 14805;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public void _0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	public void _0024wld(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
 	}
 
-	public void _0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	public void _0024Wld(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
 	}
 
-	public void _0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	public void _0024xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
 	}
 
-	public void _0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	public void _0024Xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
 	{
-		int num = _0024HJb._0024IJd(0);
-		bool flag = _0024HJb._0024IJd(2) == 1;
-		foreach (int item in _0024hJb._0024gXe(num))
+		int p5 = _0024fkb._0024KKd(0);
+		bool flag = _0024fkb._0024KKd(2) == 1;
+		foreach (int item in _0024Ekb._0024vYe(p5))
 		{
 			ConfigDataEightDiagramAssistInfo configDataEightDiagramAssistInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramAssistInfo(item);
 			if (configDataEightDiagramAssistInfo == null)
@@ -368,14 +368,14 @@ public abstract class GamePlayerCompEightDiagramBase : GamePlayerCompBase, IGame
 					switch (configDataEightDiagramAssistBufInfo.EffectTarget)
 					{
 					case AffixEffectTarget.AffixEffectTarget_Side:
-						_1.AddRange(configDataEightDiagramAssistBufInfo.ParamList);
+						p3.AddRange(configDataEightDiagramAssistBufInfo.ParamList);
 						break;
 					case AffixEffectTarget.AffixEffectTarget_Enemy:
-						_1.AddRange(configDataEightDiagramAssistBufInfo.ParamList);
+						p4.AddRange(configDataEightDiagramAssistBufInfo.ParamList);
 						break;
 					case AffixEffectTarget.AffixEffectTarget_Both:
-						_1.AddRange(configDataEightDiagramAssistBufInfo.ParamList);
-						_1.AddRange(configDataEightDiagramAssistBufInfo.ParamList);
+						p3.AddRange(configDataEightDiagramAssistBufInfo.ParamList);
+						p4.AddRange(configDataEightDiagramAssistBufInfo.ParamList);
 						break;
 					}
 				}
@@ -383,12 +383,12 @@ public abstract class GamePlayerCompEightDiagramBase : GamePlayerCompBase, IGame
 		}
 	}
 
-	public IEnumerable<int> _0024wkd(BattleType _1)
+	public IEnumerable<int> _0024yld(BattleType p1)
 	{
-		int num = _0024HJb._0024IJd(0);
-		bool flag = _0024HJb._0024IJd(2) == 1;
+		int p2 = _0024fkb._0024KKd(0);
+		bool flag = _0024fkb._0024KKd(2) == 1;
 		List<int> list = new List<int>();
-		foreach (int item in _0024hJb._0024gXe(num))
+		foreach (int item in _0024Ekb._0024vYe(p2))
 		{
 			ConfigDataEightDiagramAssistInfo configDataEightDiagramAssistInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramAssistInfo(item);
 			if (configDataEightDiagramAssistInfo == null)

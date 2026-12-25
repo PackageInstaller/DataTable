@@ -16,74 +16,74 @@ public class XuanYuanSwordTowerClimbTimeline : MonoBehaviour
 
 	private XuanYuanTowerTimelineParallelProcess m_timeline = new XuanYuanTowerTimelineParallelProcess();
 
-	public void InitCmps(XuanYuanSwordTowerUIController _1, XuanYuanSwordTower3DController _1, XuanYuanSwordTowerContext _1)
+	public void InitCmps(XuanYuanSwordTowerUIController p1, XuanYuanSwordTower3DController p2, XuanYuanSwordTowerContext p3)
 	{
-		m_uiCtrl = _1;
-		m_context = _1;
-		m_3dCtrl = _1;
+		m_uiCtrl = p1;
+		m_context = p3;
+		m_3dCtrl = p2;
 		m_leftHeroStep = new XuanYuanSwordTowerHeroClimb();
 		m_leftHeroStep.InitGameObjects(m_uiCtrl.m_towerStepParent, m_uiCtrl.m_towerStepItem, m_uiCtrl.m_littlePeople);
 	}
 
-	public void InitSteps(int _1)
+	public void InitSteps(int p1)
 	{
-		if (m_leftHeroStep.m_totalSteps != _1)
+		if (m_leftHeroStep.m_totalSteps != p1)
 		{
 			StopCurrentTimeline();
-			m_leftHeroStep.InitSteps(_1);
+			m_leftHeroStep.InitSteps(p1);
 		}
 	}
 
-	public void SetCurStep(int _1, bool _1 = false, Action _1 = null)
+	public void SetCurStep(int p1, bool p2 = false, Action p3 = null)
 	{
 		StopCurrentTimeline();
 		_ = m_leftHeroStep.m_heroStep;
 		Vector3 heroPos = m_leftHeroStep.m_heroPos;
-		Vector3 vector = m_leftHeroStep.Step2HeroLocal(_1);
-		_1 = _1 || Mathf.Approximately(vector.y, heroPos.y) || vector.y < heroPos.y;
-		float num = (_1 ? 0f : ((vector.y - heroPos.y) / m_context.m_climbSpeed));
-		AddVector3Process(ENXuanYuanSwordTowerClimbType.Climb, heroPos, vector, num);
+		Vector3 p4 = m_leftHeroStep.Step2HeroLocal(p1);
+		p2 = p2 || Mathf.Approximately(p4.y, heroPos.y) || p4.y < heroPos.y;
+		float p5 = (p2 ? 0f : ((p4.y - heroPos.y) / m_context.m_climbSpeed));
+		AddVector3Process(ENXuanYuanSwordTowerClimbType.Climb, heroPos, p4, p5);
 		float verticalNormalizedPosition = m_uiCtrl.m_bgScroll.verticalNormalizedPosition;
-		float bgScrollNormalPos = XuanYuanSwordTowerEvents.GetBgScrollNormalPos(_1, m_context.m_curAreaTotalSteps);
-		float num2 = (_1 ? 0f : m_context.m_bgscrollTime);
+		float bgScrollNormalPos = XuanYuanSwordTowerEvents.GetBgScrollNormalPos(p1, m_context.m_curAreaTotalSteps);
+		float p6 = (p2 ? 0f : m_context.m_bgscrollTime);
 		verticalNormalizedPosition = ((bgScrollNormalPos - m_context.m_bgscrollDistance > 0f) ? (bgScrollNormalPos - m_context.m_bgscrollDistance) : 0f);
-		AddFloatProcess(ENXuanYuanSwordTowerClimbType.BackgroundMove, verticalNormalizedPosition, bgScrollNormalPos, num2);
-		Vector3 vector2 = m_3dCtrl.m_3dHeroInitWorldPos;
-		Vector3 vector3 = new Vector3(vector2.x, vector2.y - m_context.m_runDistance, vector2.z);
-		if (!_1)
+		AddFloatProcess(ENXuanYuanSwordTowerClimbType.BackgroundMove, verticalNormalizedPosition, bgScrollNormalPos, p6);
+		Vector3 p7 = m_3dCtrl.m_3dHeroInitWorldPos;
+		Vector3 p8 = new Vector3(p7.x, p7.y - m_context.m_runDistance, p7.z);
+		if (!p2)
 		{
 			m_3dCtrl.m_3dHero.transform.position = Vector3.zero;
 		}
-		float num3 = (_1 ? 0f : m_context.m_runDistanceTime);
-		AddVector3Process(ENXuanYuanSwordTowerClimbType.ThreeDMove, vector3, vector2, num3);
-		m_timeline.m_onEnd = _1;
+		float p9 = (p2 ? 0f : m_context.m_runDistanceTime);
+		AddVector3Process(ENXuanYuanSwordTowerClimbType.ThreeDMove, p8, p7, p9);
+		m_timeline.m_onEnd = p3;
 	}
 
-	public void SelectWayPoint(int _1, Action _1)
+	public void SelectWayPoint(int p1, Action p2)
 	{
 		StopCurrentTimeline();
-		m_timeline.m_onEnd = _1;
+		m_timeline.m_onEnd = p2;
 		AddBaseProcess(ENXuanYuanSwordTowerClimbType.ThreeDRun, m_context.m_runTime);
 	}
 
-	private void AddBaseProcess(ENXuanYuanSwordTowerClimbType _1, float _1)
+	private void AddBaseProcess(ENXuanYuanSwordTowerClimbType p1, float p2)
 	{
-		XuanYuanTowerTimelineProcessInfoBase xuanYuanTowerTimelineProcessInfoBase = new XuanYuanTowerTimelineProcessInfoBase(_1);
-		xuanYuanTowerTimelineProcessInfoBase.m_param = _1;
+		XuanYuanTowerTimelineProcessInfoBase xuanYuanTowerTimelineProcessInfoBase = new XuanYuanTowerTimelineProcessInfoBase(p2);
+		xuanYuanTowerTimelineProcessInfoBase.m_param = p1;
 		m_timeline.AddChild(xuanYuanTowerTimelineProcessInfoBase);
 	}
 
-	private void AddFloatProcess(ENXuanYuanSwordTowerClimbType _1, float _1, float _1, float _1)
+	private void AddFloatProcess(ENXuanYuanSwordTowerClimbType p1, float p2, float p3, float p4)
 	{
-		XuanYuanTowerTimelineProcessInfoFloat xuanYuanTowerTimelineProcessInfoFloat = new XuanYuanTowerTimelineProcessInfoFloat(_1, _1, _1);
-		xuanYuanTowerTimelineProcessInfoFloat.m_param = _1;
+		XuanYuanTowerTimelineProcessInfoFloat xuanYuanTowerTimelineProcessInfoFloat = new XuanYuanTowerTimelineProcessInfoFloat(p2, p3, p4);
+		xuanYuanTowerTimelineProcessInfoFloat.m_param = p1;
 		m_timeline.AddChild(xuanYuanTowerTimelineProcessInfoFloat);
 	}
 
-	private void AddVector3Process(ENXuanYuanSwordTowerClimbType _1, Vector3 _1, Vector3 _1, float _1)
+	private void AddVector3Process(ENXuanYuanSwordTowerClimbType p1, Vector3 p2, Vector3 p3, float p4)
 	{
-		XuanYuanTowerTimelineProcessInfoVector3 xuanYuanTowerTimelineProcessInfoVector = new XuanYuanTowerTimelineProcessInfoVector3(_1, _1, _1);
-		xuanYuanTowerTimelineProcessInfoVector.m_param = _1;
+		XuanYuanTowerTimelineProcessInfoVector3 xuanYuanTowerTimelineProcessInfoVector = new XuanYuanTowerTimelineProcessInfoVector3(p2, p3, p4);
+		xuanYuanTowerTimelineProcessInfoVector.m_param = p1;
 		m_timeline.AddChild(xuanYuanTowerTimelineProcessInfoVector);
 	}
 
@@ -104,21 +104,21 @@ public class XuanYuanSwordTowerClimbTimeline : MonoBehaviour
 		onEnd?.Invoke();
 	}
 
-	private void UpdateProcess(float _1, XuanYuanTowerTimelineProcessInfoBase _1)
+	private void UpdateProcess(float p1, XuanYuanTowerTimelineProcessInfoBase p2)
 	{
-		switch (_1.m_param)
+		switch (p2.m_param)
 		{
 		case ENXuanYuanSwordTowerClimbType.BackgroundMove:
 		{
-			XuanYuanTowerTimelineProcessInfoFloat xuanYuanTowerTimelineProcessInfoFloat = _1 as XuanYuanTowerTimelineProcessInfoFloat;
-			m_uiCtrl.m_bgScroll.verticalNormalizedPosition = Mathf.Lerp(xuanYuanTowerTimelineProcessInfoFloat.m_start, xuanYuanTowerTimelineProcessInfoFloat.m_end, _1);
+			XuanYuanTowerTimelineProcessInfoFloat xuanYuanTowerTimelineProcessInfoFloat = p2 as XuanYuanTowerTimelineProcessInfoFloat;
+			m_uiCtrl.m_bgScroll.verticalNormalizedPosition = Mathf.Lerp(xuanYuanTowerTimelineProcessInfoFloat.m_start, xuanYuanTowerTimelineProcessInfoFloat.m_end, p1);
 			break;
 		}
 		case ENXuanYuanSwordTowerClimbType.Climb:
 		{
-			XuanYuanTowerTimelineProcessInfoVector3 xuanYuanTowerTimelineProcessInfoVector = _1 as XuanYuanTowerTimelineProcessInfoVector3;
-			m_leftHeroStep.UpdateHeroClimb(Vector3.Lerp(xuanYuanTowerTimelineProcessInfoVector.m_start, xuanYuanTowerTimelineProcessInfoVector.m_end, _1));
-			if ((double)_1 >= 1.0)
+			XuanYuanTowerTimelineProcessInfoVector3 xuanYuanTowerTimelineProcessInfoVector = p2 as XuanYuanTowerTimelineProcessInfoVector3;
+			m_leftHeroStep.UpdateHeroClimb(Vector3.Lerp(xuanYuanTowerTimelineProcessInfoVector.m_start, xuanYuanTowerTimelineProcessInfoVector.m_end, p1));
+			if ((double)p1 >= 1.0)
 			{
 				m_leftHeroStep.Idle();
 			}
@@ -131,9 +131,9 @@ public class XuanYuanSwordTowerClimbTimeline : MonoBehaviour
 		}
 		case ENXuanYuanSwordTowerClimbType.ThreeDMove:
 		{
-			XuanYuanTowerTimelineProcessInfoVector3 xuanYuanTowerTimelineProcessInfoVector = _1 as XuanYuanTowerTimelineProcessInfoVector3;
-			m_3dCtrl.SetPosition(Vector3.Lerp(xuanYuanTowerTimelineProcessInfoVector.m_start, xuanYuanTowerTimelineProcessInfoVector.m_end, _1));
-			if ((double)_1 >= 1.0)
+			XuanYuanTowerTimelineProcessInfoVector3 xuanYuanTowerTimelineProcessInfoVector = p2 as XuanYuanTowerTimelineProcessInfoVector3;
+			m_3dCtrl.SetPosition(Vector3.Lerp(xuanYuanTowerTimelineProcessInfoVector.m_start, xuanYuanTowerTimelineProcessInfoVector.m_end, p1));
+			if ((double)p1 >= 1.0)
 			{
 				m_3dCtrl.Idle();
 			}
@@ -144,7 +144,7 @@ public class XuanYuanSwordTowerClimbTimeline : MonoBehaviour
 			break;
 		}
 		case ENXuanYuanSwordTowerClimbType.ThreeDRun:
-			if ((double)_1 >= 1.0)
+			if ((double)p1 >= 1.0)
 			{
 				m_3dCtrl.Idle();
 			}

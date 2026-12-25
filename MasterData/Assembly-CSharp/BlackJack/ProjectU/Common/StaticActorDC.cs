@@ -5,50 +5,50 @@ namespace BlackJack.ProjectU.Common;
 
 public class StaticActorDC : IActorSkillDataContainer
 {
-	private CharInstanceInfo _0024iy;
+	private CharInstanceInfo _0024Yy;
 
-	public StaticActorDC(CharInstanceInfo _1)
+	public StaticActorDC(CharInstanceInfo p1)
 	{
-		_0024iy = _1;
+		_0024Yy = p1;
 	}
 
-	public int _0024ZGd()
+	public int _0024Bid()
 	{
 		throw new NotImplementedException();
 	}
 
-	public int _0024ahd()
+	public int _0024cid()
 	{
 		throw new NotImplementedException();
 	}
 
-	public IEnumerable<int> _0024Ahd()
+	public IEnumerable<int> _0024Cid()
 	{
 		throw new NotImplementedException();
 	}
 
-	public IEnumerable<int> _0024chd()
+	public IEnumerable<int> _0024eid()
 	{
-		return _0024iy.m_selectedPassiveSkillIds;
+		return _0024Yy.m_selectedPassiveSkillIds;
 	}
 
-	public void _0024bhd(int _1)
+	public void _0024did(int p1)
 	{
-		_0024iy.m_selectedSkillIds.Add(_1);
+		_0024Yy.m_selectedSkillIds.Add(p1);
 	}
 
-	public void _0024Bhd(int _1)
+	public void _0024Did(int p1)
 	{
-		_0024iy.m_selectedSkillIds.Remove(_1);
+		_0024Yy.m_selectedSkillIds.Remove(p1);
 	}
 
-	public void _0024cDb(int _1)
+	public void _0024Heb(int p1)
 	{
-		_0024iy.m_selectedPassiveSkillIds.Add(_1);
+		_0024Yy.m_selectedPassiveSkillIds.Add(p1);
 	}
 
-	public void _0024CDb(int _1)
+	public void _0024ieb(int p1)
 	{
-		_0024iy.m_selectedPassiveSkillIds.Remove(_1);
+		_0024Yy.m_selectedPassiveSkillIds.Remove(p1);
 	}
 }

@@ -180,19 +180,19 @@ public sealed class ProOperationalActivityBasInfo : IMessage<ProOperationalActiv
 	}
 
 	[DebuggerNonUserCode]
-	public ProOperationalActivityBasInfo(ProOperationalActivityBasInfo _1)
+	public ProOperationalActivityBasInfo(ProOperationalActivityBasInfo p1)
 		: this()
 	{
-		OperationShowTime_ = _1.OperationShowTime_;
-		OperationStartTime_ = _1.OperationStartTime_;
-		OperationEndTime_ = _1.OperationEndTime_;
-		GainRewardEndTime_ = _1.GainRewardEndTime_;
-		InstanceId_ = _1.InstanceId_;
-		ActivityId_ = _1.ActivityId_;
-		IsGMTLock_ = _1.IsGMTLock_;
-		IsOpen_ = _1.IsOpen_;
-		TriggerStatus_ = _1.TriggerStatus_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		OperationShowTime_ = p1.OperationShowTime_;
+		OperationStartTime_ = p1.OperationStartTime_;
+		OperationEndTime_ = p1.OperationEndTime_;
+		GainRewardEndTime_ = p1.GainRewardEndTime_;
+		InstanceId_ = p1.InstanceId_;
+		ActivityId_ = p1.ActivityId_;
+		IsGMTLock_ = p1.IsGMTLock_;
+		IsOpen_ = p1.IsOpen_;
+		TriggerStatus_ = p1.TriggerStatus_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,59 +202,59 @@ public sealed class ProOperationalActivityBasInfo : IMessage<ProOperationalActiv
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProOperationalActivityBasInfo);
+		return Equals(p1 as ProOperationalActivityBasInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProOperationalActivityBasInfo _1)
+	public bool Equals(ProOperationalActivityBasInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (OperationShowTime != _1.OperationShowTime)
+		if (OperationShowTime != p1.OperationShowTime)
 		{
 			return false;
 		}
-		if (OperationStartTime != _1.OperationStartTime)
+		if (OperationStartTime != p1.OperationStartTime)
 		{
 			return false;
 		}
-		if (OperationEndTime != _1.OperationEndTime)
+		if (OperationEndTime != p1.OperationEndTime)
 		{
 			return false;
 		}
-		if (GainRewardEndTime != _1.GainRewardEndTime)
+		if (GainRewardEndTime != p1.GainRewardEndTime)
 		{
 			return false;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (IsGMTLock != _1.IsGMTLock)
+		if (IsGMTLock != p1.IsGMTLock)
 		{
 			return false;
 		}
-		if (IsOpen != _1.IsOpen)
+		if (IsOpen != p1.IsOpen)
 		{
 			return false;
 		}
-		if (TriggerStatus != _1.TriggerStatus)
+		if (TriggerStatus != p1.TriggerStatus)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -311,56 +311,56 @@ public sealed class ProOperationalActivityBasInfo : IMessage<ProOperationalActiv
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (OperationShowTime != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt64(OperationShowTime);
+			p1.WriteRawTag(8);
+			p1.WriteInt64(OperationShowTime);
 		}
 		if (OperationStartTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(OperationStartTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(OperationStartTime);
 		}
 		if (OperationEndTime != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(OperationEndTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(OperationEndTime);
 		}
 		if (GainRewardEndTime != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(GainRewardEndTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(GainRewardEndTime);
 		}
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(40);
+			p1.WriteUInt64(InstanceId);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ActivityId);
 		}
 		if (IsGMTLock)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsGMTLock);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsGMTLock);
 		}
 		if (IsOpen)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(IsOpen);
+			p1.WriteRawTag(64);
+			p1.WriteBool(IsOpen);
 		}
 		if (TriggerStatus != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(TriggerStatus);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(TriggerStatus);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,87 +412,87 @@ public sealed class ProOperationalActivityBasInfo : IMessage<ProOperationalActiv
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProOperationalActivityBasInfo _1)
+	public void MergeFrom(ProOperationalActivityBasInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.OperationShowTime != 0L)
+			if (p1.OperationShowTime != 0L)
 			{
-				OperationShowTime = _1.OperationShowTime;
+				OperationShowTime = p1.OperationShowTime;
 			}
-			if (_1.OperationStartTime != 0L)
+			if (p1.OperationStartTime != 0L)
 			{
-				OperationStartTime = _1.OperationStartTime;
+				OperationStartTime = p1.OperationStartTime;
 			}
-			if (_1.OperationEndTime != 0L)
+			if (p1.OperationEndTime != 0L)
 			{
-				OperationEndTime = _1.OperationEndTime;
+				OperationEndTime = p1.OperationEndTime;
 			}
-			if (_1.GainRewardEndTime != 0L)
+			if (p1.GainRewardEndTime != 0L)
 			{
-				GainRewardEndTime = _1.GainRewardEndTime;
+				GainRewardEndTime = p1.GainRewardEndTime;
 			}
-			if (_1.InstanceId != 0L)
+			if (p1.InstanceId != 0L)
 			{
-				InstanceId = _1.InstanceId;
+				InstanceId = p1.InstanceId;
 			}
-			if (_1.ActivityId != 0)
+			if (p1.ActivityId != 0)
 			{
-				ActivityId = _1.ActivityId;
+				ActivityId = p1.ActivityId;
 			}
-			if (_1.IsGMTLock)
+			if (p1.IsGMTLock)
 			{
-				IsGMTLock = _1.IsGMTLock;
+				IsGMTLock = p1.IsGMTLock;
 			}
-			if (_1.IsOpen)
+			if (p1.IsOpen)
 			{
-				IsOpen = _1.IsOpen;
+				IsOpen = p1.IsOpen;
 			}
-			if (_1.TriggerStatus != 0)
+			if (p1.TriggerStatus != 0)
 			{
-				TriggerStatus = _1.TriggerStatus;
+				TriggerStatus = p1.TriggerStatus;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				OperationShowTime = _1.ReadInt64();
+				OperationShowTime = p1.ReadInt64();
 				break;
 			case 16u:
-				OperationStartTime = _1.ReadInt64();
+				OperationStartTime = p1.ReadInt64();
 				break;
 			case 24u:
-				OperationEndTime = _1.ReadInt64();
+				OperationEndTime = p1.ReadInt64();
 				break;
 			case 32u:
-				GainRewardEndTime = _1.ReadInt64();
+				GainRewardEndTime = p1.ReadInt64();
 				break;
 			case 40u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			case 48u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 56u:
-				IsGMTLock = _1.ReadBool();
+				IsGMTLock = p1.ReadBool();
 				break;
 			case 64u:
-				IsOpen = _1.ReadBool();
+				IsOpen = p1.ReadBool();
 				break;
 			case 72u:
-				TriggerStatus = _1.ReadInt32();
+				TriggerStatus = p1.ReadInt32();
 				break;
 			}
 		}

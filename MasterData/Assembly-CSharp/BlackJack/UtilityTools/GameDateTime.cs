@@ -57,14 +57,14 @@ public static class GameDateTime
 
 	public static DateTime BeginOfYesterday => BeginOfToday.AddDays(-1.0);
 
-	public static long IsSameDay(DateTime _1, DateTime _1)
+	public static long IsSameDay(DateTime p1, DateTime p2)
 	{
 		if (Offset.Ticks == 0L)
 		{
-			return (_1.Date.Ticks - _1.Date.Ticks) / TicksPerDay;
+			return (p1.Date.Ticks - p2.Date.Ticks) / TicksPerDay;
 		}
-		DateTime dateTime = _1.Add(-Offset);
-		DateTime dateTime2 = _1.Add(-Offset);
+		DateTime dateTime = p1.Add(-Offset);
+		DateTime dateTime2 = p2.Add(-Offset);
 		if (dateTime.Date == dateTime2.Date)
 		{
 			return 0L;

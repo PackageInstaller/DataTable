@@ -7,26 +7,26 @@ public class FormationActor
 {
 	public StaticActor m_staticActor;
 
-	public int CharId => m_staticActor._0024MIC();
+	public int CharId => m_staticActor._0024IJC();
 
-	public int Level => m_staticActor._0024bFC();
+	public int Level => m_staticActor._0024WgC();
 
-	public int Compare(FormationActor _1)
+	public int Compare(FormationActor p1)
 	{
 		if (Singleton<GuideManager>.Instance.isGuiding)
 		{
 			bool flag = Singleton<GuideManager>.Instance.NeedSortActorId(CharId);
-			bool flag2 = Singleton<GuideManager>.Instance.NeedSortActorId(_1.CharId);
+			bool flag2 = Singleton<GuideManager>.Instance.NeedSortActorId(p1.CharId);
 			if (flag != flag2)
 			{
 				return flag2.CompareTo(flag);
 			}
 		}
-		if (Level > _1.Level)
+		if (Level > p1.Level)
 		{
 			return -1;
 		}
-		if (Level < _1.Level)
+		if (Level < p1.Level)
 		{
 			return 1;
 		}

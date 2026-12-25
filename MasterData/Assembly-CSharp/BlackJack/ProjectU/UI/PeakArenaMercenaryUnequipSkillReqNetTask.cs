@@ -8,11 +8,11 @@ public class PeakArenaMercenaryUnequipSkillReqNetTask : PeakArenaNetTaskBase<Pea
 
 	public bool isActiveSkill { get; private set; }
 
-	public PeakArenaMercenaryUnequipSkillReqNetTask(int _1, int _1, bool _1)
+	public PeakArenaMercenaryUnequipSkillReqNetTask(int p1, int p2, bool p3)
 	{
-		charId = _1;
-		skillId = _1;
-		isActiveSkill = _1;
+		charId = p1;
+		skillId = p2;
+		isActiveSkill = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class PeakArenaMercenaryUnequipSkillReqNetTask : PeakArenaNetTaskBase<Pea
 		m_playerContext.EventOnPeakArenaUnequipPublicBoxSkill -= OnReqMercenaryUnequipSkillAck;
 	}
 
-	private void OnReqMercenaryUnequipSkillAck(int _1, int _1, int _1, bool _1)
+	private void OnReqMercenaryUnequipSkillAck(int p1, int p2, int p3, bool p4)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

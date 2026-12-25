@@ -10,17 +10,17 @@ public class GuideTriggerXianJianCampEventFinished : GuideTrigger
 
 	protected override void RegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.Camp_XianJianEventEnd, OnCampEventEnd);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.Camp_XianJianEventEnd, OnCampEventEnd);
 	}
 
 	protected override void UnregisterListener()
 	{
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.Camp_XianJianEventEnd, OnCampEventEnd);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.Camp_XianJianEventEnd, OnCampEventEnd);
 	}
 
-	private void OnCampEventEnd(int _1)
+	private void OnCampEventEnd(int p1)
 	{
-		m_eventId = _1;
+		m_eventId = p1;
 		TryTrigger();
 	}
 

@@ -32,40 +32,40 @@ public class OneKeyCompletionMultiItemCtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Show(int _1, ItemType _1, int _1, int _1)
+	public void Show(int p1, ItemType p2, int p3, int p4)
 	{
-		NeedItemId = _1;
-		NeedItemType = _1;
-		NeedItemCount = _1;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		NeedItemId = p1;
+		NeedItemType = p2;
+		NeedItemCount = p3;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo != null)
 		{
 			m_iconImage.preserveAspect = true;
 			m_iconImage.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
 		}
-		if (_1 < _1)
+		if (p4 < p3)
 		{
 			m_amountText.supportRichText = true;
-			m_amountText.SetTextSafely(string.Format("<color={0}>{1}</color>/{2}", "#F43028", _1, _1));
+			m_amountText.SetTextSafely(string.Format("<color={0}>{1}</color>/{2}", "#F43028", p4, p3));
 		}
 		else
 		{
 			m_amountText.supportRichText = true;
-			m_amountText.SetTextSafely($"{_1}/{_1}");
+			m_amountText.SetTextSafely($"{p4}/{p3}");
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 	}
 
-	public void SetBtnItemClickListener(Action<OneKeyCompletionMultiItemCtrl> _1)
+	public void SetBtnItemClickListener(Action<OneKeyCompletionMultiItemCtrl> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			SetButtonClickListener("m_btnItem", null);
 			return;
 		}
 		SetButtonClickListener("m_btnItem", (UIControllerBase uIControllerBase) =>
 		{
-			_1(uIControllerBase as OneKeyCompletionMultiItemCtrl);
+			p1(uIControllerBase as OneKeyCompletionMultiItemCtrl);
 		});
 	}
 }

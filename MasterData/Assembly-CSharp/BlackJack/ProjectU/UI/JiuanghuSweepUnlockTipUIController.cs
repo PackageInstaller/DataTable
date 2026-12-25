@@ -24,29 +24,29 @@ public class JiuanghuSweepUnlockTipUIController : UIControllerBase
 
 	public int NextUnlockLevel { get; private set; }
 
-	public void UpdateItem(int _1, int _1, int _1, int _1)
+	public void UpdateItem(int p1, int p2, int p3, int p4)
 	{
-		ItemId = _1;
-		ItemCount = _1;
-		NextUnlockLevel = _1;
-		bool flag = _1 > 0;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ItemId = p2;
+		ItemCount = p3;
+		NextUnlockLevel = p4;
+		bool flag = p3 > 0;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
 		m_image.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_stateCtrl.SetToUIStateExtra((_1 > 0) ? "Normal" : "Gray");
+		m_stateCtrl.SetToUIStateExtra((p3 > 0) ? "Normal" : "Gray");
 		if (flag)
 		{
-			if (_1 == -1)
+			if (p4 == -1)
 			{
-				m_text.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_JianghuSweepMaxEfficiencyTip);
+				m_text.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_JianghuSweepMaxEfficiencyTip);
 			}
 			else
 			{
-				m_text.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JianghuSweepIncreaseTip), JianghuPracticeUtil.GetStoryName(_1), _1);
+				m_text.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_JianghuSweepIncreaseTip), JianghuPracticeUtil.GetStoryName(p1), p4);
 			}
 		}
 		else
 		{
-			m_text.text = JianghuPracticeUtil.GetSweepItemUnlockTip(_1, _1);
+			m_text.text = JianghuPracticeUtil.GetSweepItemUnlockTip(p1, p4);
 		}
 	}
 }

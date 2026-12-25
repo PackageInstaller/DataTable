@@ -49,24 +49,24 @@ public class InnerUpgradeUnitInfoOneKeyUIController : MonoBehaviour, IInnerUpgra
 		m_materialCtrl.EventOnNeedMaterialClick += OnNeedMaterialClickCb;
 	}
 
-	public void UpdateView(int _1, ConfigDataInnerPowerUnitInfo _1, bool _1 = true, int _1 = 0)
+	public void UpdateView(int p1, ConfigDataInnerPowerUnitInfo p2, bool p3 = true, int p4 = 0)
 	{
-		m_charId = _1;
-		m_innerInfo = _1;
+		m_charId = p1;
+		m_innerInfo = p2;
 		m_oneKeyCompViewCtrl.Hide();
-		if (_1)
+		if (p3)
 		{
 			m_stateCtrl.SetToUIStateExtra("Show");
 		}
-		InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(_1, _1);
-		int _2 = 0;
-		ConfigDataInnerPowerUnitInfo firstUnactivedUnit = CharacterInnerUIUtil.GetFirstUnactivedUnit(_1, innerPowerBranch);
+		InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(p1, p2);
+		int p5 = 0;
+		ConfigDataInnerPowerUnitInfo firstUnactivedUnit = CharacterInnerUIUtil.GetFirstUnactivedUnit(p1, innerPowerBranch);
 		m_needItems.Clear();
-		GetNeedItemInfos(_1, _1, m_needItems, out _2);
-		m_innerCtrl1.UpdateView(_1, firstUnactivedUnit, innerPowerBranch);
-		m_innerCtrl2.UpdateView(_1, _1);
-		m_materialCtrl.UpdateViewByOneKey(_1, _1, m_needItems, _2, m_oneKeyCompViewCtrl);
-		m_resultCtrl.UpdateView(_1, _1);
+		GetNeedItemInfos(p1, p2, m_needItems, out p5);
+		m_innerCtrl1.UpdateView(p1, firstUnactivedUnit, innerPowerBranch);
+		m_innerCtrl2.UpdateView(p1, p2);
+		m_materialCtrl.UpdateViewByOneKey(p1, p2, m_needItems, p5, m_oneKeyCompViewCtrl);
+		m_resultCtrl.UpdateView(p1, p2);
 	}
 
 	public void Close()
@@ -77,23 +77,23 @@ public class InnerUpgradeUnitInfoOneKeyUIController : MonoBehaviour, IInnerUpgra
 		}
 	}
 
-	public static void GetNeedItemInfos(int _1, ConfigDataInnerPowerUnitInfo _1, List<ItemInfo> _1, out int _1)
+	public static void GetNeedItemInfos(int p1, ConfigDataInnerPowerUnitInfo p2, List<ItemInfo> p3, out int p4)
 	{
-		_1 = 0;
-		InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(_1, _1);
-		ConfigDataInnerPowerUnitInfo firstUnactivedUnit = CharacterInnerUIUtil.GetFirstUnactivedUnit(_1, innerPowerBranch);
+		p4 = 0;
+		InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(p1, p2);
+		ConfigDataInnerPowerUnitInfo firstUnactivedUnit = CharacterInnerUIUtil.GetFirstUnactivedUnit(p1, innerPowerBranch);
 		Dictionary<int, Dictionary<int, ConfigDataInnerPowerLearnNeedItemInfo>> charId2Infos = ConfigDataInnerPowerLearnNeedItemInfo.CharId2Infos;
-		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_1);
-		if (configDataInnerPowerInfo == null || configDataInnerPowerInfo.Branch2Units == null || !configDataInnerPowerInfo.Branch2Units.ContainsKey(innerPowerBranch) || firstUnactivedUnit == null || _1 == null)
+		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(p1);
+		if (configDataInnerPowerInfo == null || configDataInnerPowerInfo.Branch2Units == null || !configDataInnerPowerInfo.Branch2Units.ContainsKey(innerPowerBranch) || firstUnactivedUnit == null || p2 == null)
 		{
 			return;
 		}
-		Dictionary<int, ConfigDataInnerPowerLearnNeedItemInfo> dictionary = charId2Infos.get_Item(_1);
+		Dictionary<int, ConfigDataInnerPowerLearnNeedItemInfo> dictionary = charId2Infos.get_Item(p1);
 		List<ConfigDataInnerPowerUnitInfo> list = configDataInnerPowerInfo.Branch2Units.get_Item(innerPowerBranch);
 		for (int i = 0; i < list.Count; i++)
 		{
 			ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = list.get_Item(i);
-			if (configDataInnerPowerUnitInfo.NeedCharLevel >= firstUnactivedUnit.NeedCharLevel && configDataInnerPowerUnitInfo.NeedCharLevel <= _1.NeedCharLevel)
+			if (configDataInnerPowerUnitInfo.NeedCharLevel >= firstUnactivedUnit.NeedCharLevel && configDataInnerPowerUnitInfo.NeedCharLevel <= p2.NeedCharLevel)
 			{
 				RepeatedField<ItemInfo> collection = CommonFields.DefaultItemInfos;
 				switch (innerPowerBranch)
@@ -108,36 +108,36 @@ public class InnerUpgradeUnitInfoOneKeyUIController : MonoBehaviour, IInnerUpgra
 					collection = dictionary.get_Item(configDataInnerPowerUnitInfo.NeedCharLevel).Support2NeedItems;
 					break;
 				}
-				_1 += configDataInnerPowerUnitInfo.CostPointCount;
-				_1.AddRange(collection);
+				p4 += configDataInnerPowerUnitInfo.CostPointCount;
+				p3.AddRange(collection);
 			}
 		}
-		List<ItemInfo> collection2 = BagItemHelper._0024pLB(_1);
-		_1.Clear();
-		_1.AddRange(collection2);
+		List<ItemInfo> collection2 = BagItemHelper._0024XmB(p3);
+		p3.Clear();
+		p3.AddRange(collection2);
 	}
 
-	private void OnNeedMaterialClickCb(CharacterInnerMatUIController _1)
+	private void OnNeedMaterialClickCb(CharacterInnerMatUIController p1)
 	{
 		if (EventOnNeedMaterialClick != null)
 		{
-			EventOnNeedMaterialClick(_1.ItemInfo);
+			EventOnNeedMaterialClick(p1.ItemInfo);
 		}
 	}
 
-	private void OnConfirmBtnClickCb(ConfigDataInnerPowerUnitInfo _1)
+	private void OnConfirmBtnClickCb(ConfigDataInnerPowerUnitInfo p1)
 	{
 		if (EventOnConfirmBtnClick != null)
 		{
-			EventOnConfirmBtnClick(_1);
+			EventOnConfirmBtnClick(p1);
 		}
 	}
 
-	private void OnOnekeyCompButtonClick(OneKeyCompletionView _1, int _1)
+	private void OnOnekeyCompButtonClick(OneKeyCompletionView p1, int p2)
 	{
-		if (_1 == 0)
+		if (p2 == 0)
 		{
-			UpdateView(m_charId, m_innerInfo, false);
+			UpdateView(m_charId, m_innerInfo, p3: false);
 		}
 	}
 }

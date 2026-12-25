@@ -11,13 +11,13 @@ public abstract class CaveRaidProcesserNode : CaveRaidProcesser
 
 	public ConfigDataMountainModelInfo sceneObjConfig;
 
-	public virtual void SetNodeInfo(CaveRaidNodeInfo _1)
+	public virtual void SetNodeInfo(CaveRaidNodeInfo p1)
 	{
 	}
 
-	protected void AddSceneObj(int _1, float _1)
+	protected void AddSceneObj(int p1, float p2)
 	{
-		sceneObjConfig = ConfigDataLoader.Instance.GetConfigDataMountainModelInfo(_1);
-		sceneObj = sceneTask.CreateSceneObj(sceneObjConfig, _1);
+		sceneObjConfig = ConfigDataLoader.Instance.GetConfigDataMountainModelInfo(p1);
+		sceneObj = sceneTask.CreateSceneObj(sceneObjConfig, p2);
 	}
 }

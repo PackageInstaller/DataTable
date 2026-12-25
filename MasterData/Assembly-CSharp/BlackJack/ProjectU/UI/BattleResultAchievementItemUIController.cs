@@ -15,19 +15,19 @@ public class BattleResultAchievementItemUIController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	protected Text m_descText;
 
-	public void SetState(bool _1, bool _1)
+	public void SetState(bool p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			m_stateCtrl.SetToUIStateExtra(_1 ? "Complete" : "Unfinished", true, false);
+			m_stateCtrl.SetToUIStateExtra(p1 ? "Complete" : "Unfinished", p2: true, p3: false);
 		}
 		else
 		{
-			m_stateCtrl.SetToUIStateExtra(_1 ? "Complete" : "Unfinished", _1: false, _1: false, OnStateChangeEnd);
+			m_stateCtrl.SetToUIStateExtra(p1 ? "Complete" : "Unfinished", p2: false, p3: false, OnStateChangeEnd);
 		}
 	}
 
-	private void OnStateChangeEnd(bool _1)
+	private void OnStateChangeEnd(bool p1)
 	{
 		if (actionOnAnimEnd != null)
 		{
@@ -35,8 +35,8 @@ public class BattleResultAchievementItemUIController : UIControllerBase
 		}
 	}
 
-	public void SetDescText(string _1)
+	public void SetDescText(string p1)
 	{
-		m_descText.text = _1;
+		m_descText.text = p1;
 	}
 }

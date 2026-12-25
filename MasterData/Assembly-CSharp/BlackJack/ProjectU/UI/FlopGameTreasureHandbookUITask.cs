@@ -48,12 +48,12 @@ public class FlopGameTreasureHandbookUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FlopGameTreasureHandbookUITask StartTask(UIIntent _1, int _1 = 0, int _1 = 0, Action _1 = null)
+	public static FlopGameTreasureHandbookUITask StartTask(UIIntent p1, int p2 = 0, int p3 = 0, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FlopGameTreasureHandbookUITask).Name);
-		uIIntentReturnable.SetParam("ActivityID", _1);
-		uIIntentReturnable.SetParam("Tab", _1);
-		FlopGameTreasureHandbookUITask flopGameTreasureHandbookUITask = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as FlopGameTreasureHandbookUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FlopGameTreasureHandbookUITask).Name);
+		uIIntentReturnable.SetParam("ActivityID", p2);
+		uIIntentReturnable.SetParam("Tab", p3);
+		FlopGameTreasureHandbookUITask flopGameTreasureHandbookUITask = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) as FlopGameTreasureHandbookUITask;
 		if (flopGameTreasureHandbookUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(FlopGameTreasureHandbookUITask).Name);
@@ -61,34 +61,34 @@ public class FlopGameTreasureHandbookUITask : UITask
 		return flopGameTreasureHandbookUITask;
 	}
 
-	public FlopGameTreasureHandbookUITask(string _1)
-		: base(_1)
+	public FlopGameTreasureHandbookUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_activityID = uIIntentCustom.GetStructParam<int>("ActivityID");
 			m_initTab = uIIntentCustom.GetStructParam<int>("Tab");
@@ -184,43 +184,43 @@ public class FlopGameTreasureHandbookUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
 			m_mainCtrl.RefreshView(m_handbookData, m_initTab);
 		}
 		else
 		{
-			m_mainCtrl.RefreshView(m_handbookData, m_mainCtrl.currTab, m_mainCtrl.currItemId, _1: false);
+			m_mainCtrl.RefreshView(m_handbookData, m_mainCtrl.currTab, m_mainCtrl.currItemId, p4: false);
 		}
 		FlopGameUtils.UpdateHandbookRedPoint();
 	}
 
-	private void OnReturnBtnClick(UIControllerBase _1)
+	private void OnReturnBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnEventReadBtnClick(FlopGameTreasureHandbookItemData _1)
+	private void OnEventReadBtnClick(FlopGameTreasureHandbookItemData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.rewardState == FlopGameRewardState.HasGot)
+		if (p1.rewardState == FlopGameRewardState.HasGot)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_RewardHasGot);
 		}
 		else
 		{
-			if (_1.rewardState != FlopGameRewardState.CanGet)
+			if (p1.rewardState != FlopGameRewardState.CanGet)
 			{
 				return;
 			}
-			Debug.Log($"[FlopGameTreasureHandbookUITask]领取单品奖励：{_1.id}");
-			new TearlessGateHandbookGetItemRewardReqNetTask(_1.id).Send((TearlessGateHandbookGetItemRewardReqNetTask tearlessGateHandbookGetItemRewardReqNetTask) =>
+			Debug.Log($"[FlopGameTreasureHandbookUITask]领取单品奖励：{p1.id}");
+			new TearlessGateHandbookGetItemRewardReqNetTask(p1.id).Send((TearlessGateHandbookGetItemRewardReqNetTask tearlessGateHandbookGetItemRewardReqNetTask) =>
 			{
 				if (tearlessGateHandbookGetItemRewardReqNetTask.Result == 0)
 				{
@@ -232,20 +232,20 @@ public class FlopGameTreasureHandbookUITask : UITask
 		}
 	}
 
-	private void OnEventSeriesBoxClick(FlopGameTreasureHandbookSeriesData _1)
+	private void OnEventSeriesBoxClick(FlopGameTreasureHandbookSeriesData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.rewardState == FlopGameRewardState.HasGot)
+		if (p1.rewardState == FlopGameRewardState.HasGot)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_RewardHasGot);
 		}
-		else if (_1.rewardState == FlopGameRewardState.CanGet)
+		else if (p1.rewardState == FlopGameRewardState.CanGet)
 		{
-			Debug.Log($"[FlopGameTreasureHandbookUITask]领取系列奖励：{_1.id}");
-			new TearlessGateHandbookGetSeriesRewardReqNetTask(_1.id).Send((TearlessGateHandbookGetSeriesRewardReqNetTask tearlessGateHandbookGetSeriesRewardReqNetTask) =>
+			Debug.Log($"[FlopGameTreasureHandbookUITask]领取系列奖励：{p1.id}");
+			new TearlessGateHandbookGetSeriesRewardReqNetTask(p1.id).Send((TearlessGateHandbookGetSeriesRewardReqNetTask tearlessGateHandbookGetSeriesRewardReqNetTask) =>
 			{
 				if (tearlessGateHandbookGetSeriesRewardReqNetTask.Result == 0)
 				{
@@ -255,19 +255,19 @@ public class FlopGameTreasureHandbookUITask : UITask
 				}
 			});
 		}
-		else if (_1.seriesCfg != null)
+		else if (p1.seriesCfg != null)
 		{
-			OnEventPreviewRewards(_1.seriesCfg.Reward);
+			OnEventPreviewRewards(p1.seriesCfg.Reward);
 		}
 	}
 
-	private void OnEventTabProgressBoxClick(FlopGameTreasureHandbookTabData _1, int _1)
+	private void OnEventTabProgressBoxClick(FlopGameTreasureHandbookTabData p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		FlopGameTreasureHandbookTabData.ProgressSlotData slotData = _1.GetSlotData(_1);
+		FlopGameTreasureHandbookTabData.ProgressSlotData slotData = p1.GetSlotData(p2);
 		if (slotData == null)
 		{
 			return;
@@ -279,7 +279,7 @@ public class FlopGameTreasureHandbookUITask : UITask
 		else if (slotData.rewardState == FlopGameRewardState.CanGet)
 		{
 			Debug.Log($"[FlopGameTreasureHandbookUITask]领取进度条奖励：{slotData.key}");
-			new TearlessGateHandbookGetChapterProgressRewardReqNetTask(_1.id, slotData.key).Send((TearlessGateHandbookGetChapterProgressRewardReqNetTask tearlessGateHandbookGetChapterProgressRewardReqNetTask) =>
+			new TearlessGateHandbookGetChapterProgressRewardReqNetTask(p1.id, slotData.key).Send((TearlessGateHandbookGetChapterProgressRewardReqNetTask tearlessGateHandbookGetChapterProgressRewardReqNetTask) =>
 			{
 				if (tearlessGateHandbookGetChapterProgressRewardReqNetTask.Result == 0)
 				{
@@ -295,10 +295,10 @@ public class FlopGameTreasureHandbookUITask : UITask
 		}
 	}
 
-	private void OnEventPreviewRewards(int _1)
+	private void OnEventPreviewRewards(int p1)
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out var _2);
-		PreviewRewardUITask.StartUITask(null, _2);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out var p2);
+		PreviewRewardUITask.StartUITask(null, p2);
 	}
 
 	private void UpdateData()

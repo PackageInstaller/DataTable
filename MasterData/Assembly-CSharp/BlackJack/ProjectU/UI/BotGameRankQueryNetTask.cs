@@ -18,10 +18,10 @@ public class BotGameRankQueryNetTask : NetWorkTaskBase<BotGameRankQueryNetTask>
 
 	public Dictionary<string, int> UserScores { get; private set; }
 
-	public BotGameRankQueryNetTask(int _1, List<string> _1)
+	public BotGameRankQueryNetTask(int p1, List<string> p2)
 	{
-		m_entryId = _1;
-		m_userIdList = _1;
+		m_entryId = p1;
+		m_userIdList = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -41,11 +41,11 @@ public class BotGameRankQueryNetTask : NetWorkTaskBase<BotGameRankQueryNetTask>
 		m_playerContext.EventOnBotGameRankQueryAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, Dictionary<string, int> _1, Dictionary<string, int> _1)
+	private void OnNetAck(int p1, Dictionary<string, int> p2, Dictionary<string, int> p3)
 	{
-		Result = _1;
-		UserRanks = _1;
-		UserScores = _1;
+		Result = p1;
+		UserRanks = p2;
+		UserScores = p3;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

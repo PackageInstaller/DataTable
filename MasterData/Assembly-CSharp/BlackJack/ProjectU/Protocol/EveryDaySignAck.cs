@@ -129,16 +129,16 @@ public sealed class EveryDaySignAck : IMessage<EveryDaySignAck>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public EveryDaySignAck(EveryDaySignAck _1)
+	public EveryDaySignAck(EveryDaySignAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		SignedYear_ = _1.SignedYear_;
-		SignedMonth_ = _1.SignedMonth_;
-		SignedDay_ = _1.SignedDay_;
-		SignedDays_ = _1.SignedDays_;
-		SignedReward_ = ((_1.SignedReward_ != null) ? _1.SignedReward_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		SignedYear_ = p1.SignedYear_;
+		SignedMonth_ = p1.SignedMonth_;
+		SignedDay_ = p1.SignedDay_;
+		SignedDays_ = p1.SignedDays_;
+		SignedReward_ = ((p1.SignedReward_ != null) ? p1.SignedReward_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class EveryDaySignAck : IMessage<EveryDaySignAck>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as EveryDaySignAck);
+		return Equals(p1 as EveryDaySignAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(EveryDaySignAck _1)
+	public bool Equals(EveryDaySignAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (SignedYear != _1.SignedYear)
+		if (SignedYear != p1.SignedYear)
 		{
 			return false;
 		}
-		if (SignedMonth != _1.SignedMonth)
+		if (SignedMonth != p1.SignedMonth)
 		{
 			return false;
 		}
-		if (SignedDay != _1.SignedDay)
+		if (SignedDay != p1.SignedDay)
 		{
 			return false;
 		}
-		if (SignedDays != _1.SignedDays)
+		if (SignedDays != p1.SignedDays)
 		{
 			return false;
 		}
-		if (!object.Equals(SignedReward, _1.SignedReward))
+		if (!object.Equals(SignedReward, p1.SignedReward))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class EveryDaySignAck : IMessage<EveryDaySignAck>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (SignedYear != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SignedYear);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SignedYear);
 		}
 		if (SignedMonth != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SignedMonth);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SignedMonth);
 		}
 		if (SignedDay != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SignedDay);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SignedDay);
 		}
 		if (SignedDays != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SignedDays);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SignedDays);
 		}
 		if (SignedReward_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(SignedReward);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(SignedReward);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,75 +307,75 @@ public sealed class EveryDaySignAck : IMessage<EveryDaySignAck>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(EveryDaySignAck _1)
+	public void MergeFrom(EveryDaySignAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.SignedYear != 0)
+		if (p1.SignedYear != 0)
 		{
-			SignedYear = _1.SignedYear;
+			SignedYear = p1.SignedYear;
 		}
-		if (_1.SignedMonth != 0)
+		if (p1.SignedMonth != 0)
 		{
-			SignedMonth = _1.SignedMonth;
+			SignedMonth = p1.SignedMonth;
 		}
-		if (_1.SignedDay != 0)
+		if (p1.SignedDay != 0)
 		{
-			SignedDay = _1.SignedDay;
+			SignedDay = p1.SignedDay;
 		}
-		if (_1.SignedDays != 0)
+		if (p1.SignedDays != 0)
 		{
-			SignedDays = _1.SignedDays;
+			SignedDays = p1.SignedDays;
 		}
-		if (_1.SignedReward_ != null)
+		if (p1.SignedReward_ != null)
 		{
 			if (SignedReward_ == null)
 			{
 				SignedReward_ = new ProBagItemInfo();
 			}
-			SignedReward.MergeFrom(_1.SignedReward);
+			SignedReward.MergeFrom(p1.SignedReward);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				SignedYear = _1.ReadInt32();
+				SignedYear = p1.ReadInt32();
 				break;
 			case 24u:
-				SignedMonth = _1.ReadInt32();
+				SignedMonth = p1.ReadInt32();
 				break;
 			case 32u:
-				SignedDay = _1.ReadInt32();
+				SignedDay = p1.ReadInt32();
 				break;
 			case 40u:
-				SignedDays = _1.ReadInt32();
+				SignedDays = p1.ReadInt32();
 				break;
 			case 50u:
 				if (SignedReward_ == null)
 				{
 					SignedReward_ = new ProBagItemInfo();
 				}
-				_1.ReadMessage(SignedReward_);
+				p1.ReadMessage(SignedReward_);
 				break;
 			}
 		}

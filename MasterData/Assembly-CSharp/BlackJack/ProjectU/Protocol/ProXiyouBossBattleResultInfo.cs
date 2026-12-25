@@ -106,16 +106,16 @@ public sealed class ProXiyouBossBattleResultInfo : IMessage<ProXiyouBossBattleRe
 	}
 
 	[DebuggerNonUserCode]
-	public ProXiyouBossBattleResultInfo(ProXiyouBossBattleResultInfo _1)
+	public ProXiyouBossBattleResultInfo(ProXiyouBossBattleResultInfo p1)
 		: this()
 	{
-		GameRecordId_ = _1.GameRecordId_;
-		IsWin_ = _1.IsWin_;
-		Rewards_ = _1.Rewards_.Clone();
-		BattleDamage_ = _1.BattleDamage_;
-		DamageRewardId_ = _1.DamageRewardId_.Clone();
-		AchievementIds_ = _1.AchievementIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GameRecordId_ = p1.GameRecordId_;
+		IsWin_ = p1.IsWin_;
+		Rewards_ = p1.Rewards_.Clone();
+		BattleDamage_ = p1.BattleDamage_;
+		DamageRewardId_ = p1.DamageRewardId_.Clone();
+		AchievementIds_ = p1.AchievementIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,47 +125,47 @@ public sealed class ProXiyouBossBattleResultInfo : IMessage<ProXiyouBossBattleRe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProXiyouBossBattleResultInfo);
+		return Equals(p1 as ProXiyouBossBattleResultInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProXiyouBossBattleResultInfo _1)
+	public bool Equals(ProXiyouBossBattleResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GameRecordId != _1.GameRecordId)
+		if (GameRecordId != p1.GameRecordId)
 		{
 			return false;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		if (BattleDamage != _1.BattleDamage)
+		if (BattleDamage != p1.BattleDamage)
 		{
 			return false;
 		}
-		if (!DamageRewardId_.Equals(_1.DamageRewardId_))
+		if (!DamageRewardId_.Equals(p1.DamageRewardId_))
 		{
 			return false;
 		}
-		if (!AchievementIds_.Equals(_1.AchievementIds_))
+		if (!AchievementIds_.Equals(p1.AchievementIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,29 +201,29 @@ public sealed class ProXiyouBossBattleResultInfo : IMessage<ProXiyouBossBattleRe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GameRecordId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GameRecordId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GameRecordId);
 		}
 		if (IsWin)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsWin);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (BattleDamage != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BattleDamage);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BattleDamage);
 		}
-		DamageRewardId_.WriteTo(_1, _repeated_DamageRewardId_codec);
-		AchievementIds_.WriteTo(_1, _repeated_AchievementIds_codec);
+		DamageRewardId_.WriteTo(p1, _repeated_DamageRewardId_codec);
+		AchievementIds_.WriteTo(p1, _repeated_AchievementIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -254,59 +254,59 @@ public sealed class ProXiyouBossBattleResultInfo : IMessage<ProXiyouBossBattleRe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProXiyouBossBattleResultInfo _1)
+	public void MergeFrom(ProXiyouBossBattleResultInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GameRecordId != 0)
+			if (p1.GameRecordId != 0)
 			{
-				GameRecordId = _1.GameRecordId;
+				GameRecordId = p1.GameRecordId;
 			}
-			if (_1.IsWin)
+			if (p1.IsWin)
 			{
-				IsWin = _1.IsWin;
+				IsWin = p1.IsWin;
 			}
-			Rewards_.Add(_1.Rewards_);
-			if (_1.BattleDamage != 0)
+			Rewards_.Add(p1.Rewards_);
+			if (p1.BattleDamage != 0)
 			{
-				BattleDamage = _1.BattleDamage;
+				BattleDamage = p1.BattleDamage;
 			}
-			DamageRewardId_.Add(_1.DamageRewardId_);
-			AchievementIds_.Add(_1.AchievementIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			DamageRewardId_.Add(p1.DamageRewardId_);
+			AchievementIds_.Add(p1.AchievementIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GameRecordId = _1.ReadInt32();
+				GameRecordId = p1.ReadInt32();
 				break;
 			case 16u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 26u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			case 32u:
-				BattleDamage = _1.ReadInt32();
+				BattleDamage = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
-				DamageRewardId_.AddEntriesFrom(_1, _repeated_DamageRewardId_codec);
+				DamageRewardId_.AddEntriesFrom(p1, _repeated_DamageRewardId_codec);
 				break;
 			case 48u:
 			case 50u:
-				AchievementIds_.AddEntriesFrom(_1, _repeated_AchievementIds_codec);
+				AchievementIds_.AddEntriesFrom(p1, _repeated_AchievementIds_codec);
 				break;
 			}
 		}

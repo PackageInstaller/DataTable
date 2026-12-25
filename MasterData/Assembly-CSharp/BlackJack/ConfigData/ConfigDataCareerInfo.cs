@@ -128,7 +128,7 @@ public sealed class ConfigDataCareerInfo : IMessage<ConfigDataCareerInfo>, IMess
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescribleStrKey
@@ -143,7 +143,7 @@ public sealed class ConfigDataCareerInfo : IMessage<ConfigDataCareerInfo>, IMess
 		}
 	}
 
-	public string Describle => ConfigDataUtils._0024MGb(DescribleStrKey);
+	public string Describle => ConfigDataUtils._0024Shb(DescribleStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCareerInfo()
@@ -151,17 +151,17 @@ public sealed class ConfigDataCareerInfo : IMessage<ConfigDataCareerInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCareerInfo(ConfigDataCareerInfo _1)
+	public ConfigDataCareerInfo(ConfigDataCareerInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NormalIconPath_ = _1.NormalIconPath_;
-		BattleIconPath_ = _1.BattleIconPath_;
-		RectIconPath_ = _1.RectIconPath_;
-		ShowDescInBattle_ = _1.ShowDescInBattle_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescribleStrKey_ = _1.DescribleStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NormalIconPath_ = p1.NormalIconPath_;
+		BattleIconPath_ = p1.BattleIconPath_;
+		RectIconPath_ = p1.RectIconPath_;
+		ShowDescInBattle_ = p1.ShowDescInBattle_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescribleStrKey_ = p1.DescribleStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,51 +171,51 @@ public sealed class ConfigDataCareerInfo : IMessage<ConfigDataCareerInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCareerInfo);
+		return Equals(p1 as ConfigDataCareerInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCareerInfo _1)
+	public bool Equals(ConfigDataCareerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NormalIconPath != _1.NormalIconPath)
+		if (NormalIconPath != p1.NormalIconPath)
 		{
 			return false;
 		}
-		if (BattleIconPath != _1.BattleIconPath)
+		if (BattleIconPath != p1.BattleIconPath)
 		{
 			return false;
 		}
-		if (RectIconPath != _1.RectIconPath)
+		if (RectIconPath != p1.RectIconPath)
 		{
 			return false;
 		}
-		if (ShowDescInBattle != _1.ShowDescInBattle)
+		if (ShowDescInBattle != p1.ShowDescInBattle)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescribleStrKey != _1.DescribleStrKey)
+		if (DescribleStrKey != p1.DescribleStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,46 +264,46 @@ public sealed class ConfigDataCareerInfo : IMessage<ConfigDataCareerInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NormalIconPath.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(NormalIconPath);
+			p1.WriteRawTag(26);
+			p1.WriteString(NormalIconPath);
 		}
 		if (BattleIconPath.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(BattleIconPath);
+			p1.WriteRawTag(34);
+			p1.WriteString(BattleIconPath);
 		}
 		if (RectIconPath.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(RectIconPath);
+			p1.WriteRawTag(42);
+			p1.WriteString(RectIconPath);
 		}
 		if (ShowDescInBattle)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(ShowDescInBattle);
+			p1.WriteRawTag(48);
+			p1.WriteBool(ShowDescInBattle);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescribleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DescribleStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(DescribleStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -347,73 +347,73 @@ public sealed class ConfigDataCareerInfo : IMessage<ConfigDataCareerInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCareerInfo _1)
+	public void MergeFrom(ConfigDataCareerInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.NormalIconPath.Length != 0)
+			if (p1.NormalIconPath.Length != 0)
 			{
-				NormalIconPath = _1.NormalIconPath;
+				NormalIconPath = p1.NormalIconPath;
 			}
-			if (_1.BattleIconPath.Length != 0)
+			if (p1.BattleIconPath.Length != 0)
 			{
-				BattleIconPath = _1.BattleIconPath;
+				BattleIconPath = p1.BattleIconPath;
 			}
-			if (_1.RectIconPath.Length != 0)
+			if (p1.RectIconPath.Length != 0)
 			{
-				RectIconPath = _1.RectIconPath;
+				RectIconPath = p1.RectIconPath;
 			}
-			if (_1.ShowDescInBattle)
+			if (p1.ShowDescInBattle)
 			{
-				ShowDescInBattle = _1.ShowDescInBattle;
+				ShowDescInBattle = p1.ShowDescInBattle;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.DescribleStrKey.Length != 0)
+			if (p1.DescribleStrKey.Length != 0)
 			{
-				DescribleStrKey = _1.DescribleStrKey;
+				DescribleStrKey = p1.DescribleStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				NormalIconPath = string.Intern(_1.ReadString());
+				NormalIconPath = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				BattleIconPath = string.Intern(_1.ReadString());
+				BattleIconPath = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				RectIconPath = string.Intern(_1.ReadString());
+				RectIconPath = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				ShowDescInBattle = _1.ReadBool();
+				ShowDescInBattle = p1.ReadBool();
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				DescribleStrKey = string.Intern(_1.ReadString());
+				DescribleStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

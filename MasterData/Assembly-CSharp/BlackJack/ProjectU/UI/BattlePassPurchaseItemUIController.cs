@@ -65,7 +65,7 @@ public class BattlePassPurchaseItemUIController : UIControllerBase
 		if (null != m_descItem)
 		{
 			GameObjectUtility.AddControllerToGameObject<BattlePassRewardPreviewItemUIController>(m_descItem);
-			m_descItem.SetActiveSafely(_1: false);
+			m_descItem.SetActiveSafely(p2: false);
 			m_objectPool.Setup(m_descItem, m_content);
 		}
 	}
@@ -80,27 +80,27 @@ public class BattlePassPurchaseItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItem(int _1, ConfigDataBattlePassActivationShowInfo _1, bool _1, int _1)
+	public void UpdateItem(int p1, ConfigDataBattlePassActivationShowInfo p2, bool p3, int p4)
 	{
-		m_giftId = _1;
-		m_battlePassId = _1;
-		m_giftShowInfo = _1;
-		m_isAdvanceActivation = _1;
-		ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1);
+		m_giftId = p1;
+		m_battlePassId = p4;
+		m_giftShowInfo = p2;
+		m_isAdvanceActivation = p3;
+		ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p1);
 		GiftConfig = configDataGiftStoreItemInfo;
 		if (m_spine != null)
 		{
 			UnityEngine.Object.Destroy(m_spine);
 			m_spine = null;
 		}
-		GameObject asset = AssetUtility.GetAsset<GameObject>(_1.Icon);
+		GameObject asset = AssetUtility.GetAsset<GameObject>(p2.Icon);
 		if (asset != null)
 		{
 			m_spine = UnityEngine.Object.Instantiate(asset, m_iconRoot);
 			m_spine.transform.localPosition = Vector3.zero;
 			m_spine.transform.localScale = Vector3.one;
 		}
-		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(p2.NameStrKey);
 		UpdateBoughtGroup();
 		UpdateShowItems();
 	}
@@ -111,15 +111,15 @@ public class BattlePassPurchaseItemUIController : UIControllerBase
 		{
 			string realMoneySymbol = BattlePassUtil.GetRealMoneySymbol(m_giftId);
 			double showPrice = BattlePassUtil.GetShowPrice(m_giftId);
-			m_gottenGroup.SetActiveSafely(_1: false);
-			m_purchaseButton.SetActiveSafely(_1: true);
+			m_gottenGroup.SetActiveSafely(p2: false);
+			m_purchaseButton.SetActiveSafely(p2: true);
 			m_purchaseButtonStateCtrl.SetToUIStateExtra("Cash");
 			m_valueText.text = string.Format("{0}{1}", realMoneySymbol, showPrice.ToString("0.##"));
 		}
 		else
 		{
-			m_gottenGroup.SetActiveSafely(_1: true);
-			m_purchaseButton.SetActiveSafely(_1: false);
+			m_gottenGroup.SetActiveSafely(p2: true);
+			m_purchaseButton.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -130,9 +130,9 @@ public class BattlePassPurchaseItemUIController : UIControllerBase
 		m_objectPool.Deactive();
 		for (int i = 0; i < list.Count; i++)
 		{
-			bool  = false;
-			BattlePassRewardPreviewItemUIController battlePassRewardPreviewItemUIController = m_objectPool.Allocate(out );
-			if ()
+			bool p = false;
+			BattlePassRewardPreviewItemUIController battlePassRewardPreviewItemUIController = m_objectPool.Allocate(out p);
+			if (p)
 			{
 				battlePassRewardPreviewItemUIController.Init();
 			}
@@ -148,16 +148,16 @@ public class BattlePassPurchaseItemUIController : UIControllerBase
 		}
 	}
 
-	public void RegisterPurchaseButtonClickEvent(Action<UIControllerBase> _1)
+	public void RegisterPurchaseButtonClickEvent(Action<UIControllerBase> p1)
 	{
-		EventOnBattlePassItemPurchaseButtonClick += _1;
+		EventOnBattlePassItemPurchaseButtonClick += p1;
 	}
 
-	protected void OnBattlePassItemPurchaseButtonClick(UIControllerBase _1)
+	protected void OnBattlePassItemPurchaseButtonClick(UIControllerBase p1)
 	{
 		if (EventOnBattlePassItemPurchaseButtonClick != null)
 		{
-			EventOnBattlePassItemPurchaseButtonClick(_1);
+			EventOnBattlePassItemPurchaseButtonClick(p1);
 		}
 	}
 }

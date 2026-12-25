@@ -66,30 +66,30 @@ public class TravelWayPointView : UIControllerBase
 		SetTextName(m_cityInfo.GetLocName());
 	}
 
-	public void SetClickListener(Action<UIControllerBase> _1)
+	public void SetClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btn", _1);
+		SetButtonClickListener("m_btn", p1);
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
-		if (_1)
+		gameObject.SetActiveSafely(p1);
+		if (p1)
 		{
 			m_locationCtrl.SetToUIStateExtra(m_viewSetting.m_posType.ToString());
 		}
 	}
 
-	public void SetTextName(string _1)
+	public void SetTextName(string p1)
 	{
-		m_txtCityName.SetTextSafely(_1);
+		m_txtCityName.SetTextSafely(p1);
 	}
 
-	public void SetTextLevel(int _1)
+	public void SetTextLevel(int p1)
 	{
-		if (_1 >= 0)
+		if (p1 >= 0)
 		{
-			m_txtLevel.text = UIUtility.GetComplexChineseNumber(_1);
+			m_txtLevel.text = UIUtility.GetComplexChineseNumber(p1);
 		}
 		else
 		{
@@ -97,13 +97,13 @@ public class TravelWayPointView : UIControllerBase
 		}
 	}
 
-	public void SetStyle(Style _1)
+	public void SetStyle(Style p1)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1.ToString());
+		m_stateCtrl.SetToUIStateExtra(p1.ToString());
 	}
 
-	public void SetRedPointActive(bool _1)
+	public void SetRedPointActive(bool p1)
 	{
-		m_redMark.SetActive(_1);
+		m_redMark.SetActive(p1);
 	}
 }

@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CelebrifyStoryEndingsCollectionUITask(string _1) : UITask(typeof(CelebrifyStoryEndingsCollectionUITask).Name)
+public class CelebrifyStoryEndingsCollectionUITask(string p1) : UITask(typeof(CelebrifyStoryEndingsCollectionUITask).Name)
 {
 	private CelebrifyStoryEndingsCollectionUICtrl m_mainCtrl;
 
@@ -37,10 +37,10 @@ public class CelebrifyStoryEndingsCollectionUITask(string _1) : UITask(typeof(Ce
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CelebrifyStoryEndingsCollectionUITask StartUITask(UIIntent _1)
+	public static CelebrifyStoryEndingsCollectionUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CelebrifyStoryEndingsCollectionUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable) is CelebrifyStoryEndingsCollectionUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(CelebrifyStoryEndingsCollectionUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p2) is CelebrifyStoryEndingsCollectionUITask result))
 		{
 			Debug.LogError("start CelebrifyStoryEndingsCollectionUITask error! ");
 			return null;
@@ -50,22 +50,22 @@ public class CelebrifyStoryEndingsCollectionUITask(string _1) : UITask(typeof(Ce
 
 	public static void StopUITask()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(CelebrifyStoryEndingsCollectionUITask).Name, _1: false) is CelebrifyStoryEndingsCollectionUITask celebrifyStoryEndingsCollectionUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(CelebrifyStoryEndingsCollectionUITask).Name, p2: false) is CelebrifyStoryEndingsCollectionUITask celebrifyStoryEndingsCollectionUITask)
 		{
 			celebrifyStoryEndingsCollectionUITask.Stop();
 		}
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
-		m_entryInfo = GameStaticVar.gamePlayer._0024lLD();
+		_ = p1 is UIIntentCustom;
+		m_entryInfo = GameStaticVar.gamePlayer._0024nMD();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -82,10 +82,10 @@ public class CelebrifyStoryEndingsCollectionUITask(string _1) : UITask(typeof(Ce
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnTick()
@@ -136,7 +136,7 @@ public class CelebrifyStoryEndingsCollectionUITask(string _1) : UITask(typeof(Ce
 		}
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView((m_entryInfo != null) ? m_entryInfo.EndingTimes : null);
 	}
@@ -147,7 +147,7 @@ public class CelebrifyStoryEndingsCollectionUITask(string _1) : UITask(typeof(Ce
 
 	private void OnQuitBtnClick()
 	{
-		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 			ReturnPrevUITask();

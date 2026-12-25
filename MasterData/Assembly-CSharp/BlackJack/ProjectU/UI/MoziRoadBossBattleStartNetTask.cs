@@ -4,9 +4,9 @@ public class MoziRoadBossBattleStartNetTask : MoziRoadNetTaskBase<MoziRoadBossBa
 {
 	private int m_bossBattleId;
 
-	public MoziRoadBossBattleStartNetTask(int _1)
+	public MoziRoadBossBattleStartNetTask(int p1)
 	{
-		m_bossBattleId = _1;
+		m_bossBattleId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -26,9 +26,9 @@ public class MoziRoadBossBattleStartNetTask : MoziRoadNetTaskBase<MoziRoadBossBa
 		m_playerContext.EventOnMotseBossBattleStart -= OnBossBattleStartAck;
 	}
 
-	private void OnBossBattleStartAck(int _1, int _1)
+	private void OnBossBattleStartAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

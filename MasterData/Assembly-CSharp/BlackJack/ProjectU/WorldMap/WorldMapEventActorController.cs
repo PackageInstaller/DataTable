@@ -33,10 +33,10 @@ public class WorldMapEventActorController : PrefabControllerBase, IPointerClickH
 
 	public ConfigDataWayPointEventLogicFuncInfo EventLogicFuncInfo => m_logicEventInfo;
 
-	public static WorldMapEventActorController CreateEventActor(WorldMapWayPointBaseController _1, Vector3 _1, ConfigDataWayPointEventInfo _1, RandomEvent _1 = null)
+	public static WorldMapEventActorController CreateEventActor(WorldMapWayPointBaseController p1, Vector3 p2, ConfigDataWayPointEventInfo p3, RandomEvent p4 = null)
 	{
 		WorldMapEventActorController worldMapEventActorController = null;
-		string tipIcon = _1.TipIcon;
+		string tipIcon = p3.TipIcon;
 		if (string.IsNullOrEmpty(tipIcon))
 		{
 			Debug.Log("in CreateEventActor, model is null !");
@@ -46,24 +46,24 @@ public class WorldMapEventActorController : PrefabControllerBase, IPointerClickH
 		if ((bool)resource)
 		{
 			worldMapEventActorController = GameObjectUtility.AddControllerToGameObject<WorldMapEventActorController>(GameObjectInstanteUtil.Instantiate(resource));
-			worldMapEventActorController.transform.SetParent(_1.transform, worldPositionStays: true);
+			worldMapEventActorController.transform.SetParent(p1.transform, worldPositionStays: true);
 			worldMapEventActorController.transform.localScale = Vector3.one;
-			worldMapEventActorController.transform.position = _1 + new Vector3(0f, _1.TipIconY, 0f);
-			worldMapEventActorController.Initialize(_1, _1, _1);
+			worldMapEventActorController.transform.position = p2 + new Vector3(0f, p3.TipIconY, 0f);
+			worldMapEventActorController.Initialize(p3, p1, p4);
 		}
 		else
 		{
-			Debug.LogError("in CreateEventActor error , no asset, eventId  is  ", _1.ID);
+			Debug.LogError("in CreateEventActor error , no asset, eventId  is  ", p3.ID);
 		}
 		return worldMapEventActorController;
 	}
 
-	public void Initialize(ConfigDataWayPointEventInfo _1, WorldMapWayPointBaseController _1, RandomEvent _1)
+	public void Initialize(ConfigDataWayPointEventInfo p1, WorldMapWayPointBaseController p2, RandomEvent p3)
 	{
-		m_eventConfInfo = _1;
-		m_wayPointConfInfo = _1.WayPointConfig;
-		m_randEvtInfo = _1;
-		m_logicEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(_1.ID);
+		m_eventConfInfo = p1;
+		m_wayPointConfInfo = p2.WayPointConfig;
+		m_randEvtInfo = p3;
+		m_logicEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(p1.ID);
 		m_uiState = gameObject.GetComponent<CommonUIStateController>();
 		m_animator = GetComponent<Animator>();
 		gameObject.AddComponent<WorldMapBiliboard>();
@@ -71,12 +71,12 @@ public class WorldMapEventActorController : PrefabControllerBase, IPointerClickH
 		SetIdleAnim();
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			WayPointInfo wayPointInfo = projectUPlayerContext.GamePlayer._0024cWD(m_wayPointConfInfo.ID);
-			Singleton<EventManager>.Instance._0024VNb(EventID.WolrdMap_OnRoadPointClick, wayPointInfo);
+			WayPointInfo p2 = projectUPlayerContext.GamePlayer._0024eXD(m_wayPointConfInfo.ID);
+			Singleton<EventManager>.Instance._0024BOb(EventID.WolrdMap_OnRoadPointClick, p2);
 		}
 	}
 

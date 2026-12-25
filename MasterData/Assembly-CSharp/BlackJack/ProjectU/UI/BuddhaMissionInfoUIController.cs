@@ -49,32 +49,32 @@ public class BuddhaMissionInfoUIController : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<BuddhaMonsterPropertyItemUIController>(m_monsterPropertyItem);
 		m_leaderPropertyPool.Setup(m_monsterLeaderPropertyItem, m_monsterLeaderPropertyRoot);
 		m_monsterPropertyPool.Setup(m_monsterPropertyItem, m_monsterPropertyRoot);
-		m_monsterPropertyItem.SetActiveSafely(_1: false);
-		m_monsterLeaderPropertyItem.SetActiveSafely(_1: false);
+		m_monsterPropertyItem.SetActiveSafely(p2: false);
+		m_monsterLeaderPropertyItem.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdateMissionInfo(int _1, List<CharActorList> _1, List<CharActorList> _1)
+	public void UpdateMissionInfo(int p1, List<CharActorList> p2, List<CharActorList> p3)
 	{
 		m_monsterPropertyPool.Deactive();
 		m_leaderPropertyPool.Deactive();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p2.Count; i++)
 		{
-			m_leaderPropertyPool.Allocate(out var _).UpdateMonsterProperty(_1.get_Item(i));
+			m_leaderPropertyPool.Allocate(out var _).UpdateMonsterProperty(p2.get_Item(i));
 		}
-		m_monsterLeaderPropertyRoot.SetActiveSafely(_1.Count > 0);
-		for (int j = 0; j < _1.Count; j++)
+		m_monsterLeaderPropertyRoot.SetActiveSafely(p2.Count > 0);
+		for (int j = 0; j < p3.Count; j++)
 		{
-			m_monsterPropertyPool.Allocate(out var _).UpdateMonsterProperty(_1.get_Item(j));
+			m_monsterPropertyPool.Allocate(out var _).UpdateMonsterProperty(p3.get_Item(j));
 		}
-		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
+		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(p1);
 		ConfigDataBuddhaLevelGroupInfo configDataBuddhaLevelGroupInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaLevelGroupInfo(configDataBuddhaAffixLevelInfo.Group);
-		m_titleText.text = ConfigDataUtils._0024MGb(configDataBuddhaLevelGroupInfo.NameStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataBuddhaLevelGroupInfo.StrategyStrKey);
+		m_titleText.text = ConfigDataUtils._0024Shb(configDataBuddhaLevelGroupInfo.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataBuddhaLevelGroupInfo.StrategyStrKey);
 		m_chapterImage.sprite = AssetUtility.GetSprite(configDataBuddhaLevelGroupInfo.MiniMap);
 	}
 }

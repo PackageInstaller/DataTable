@@ -20,21 +20,21 @@ public sealed class HomeBuildingLevelUpItemUIController : UIControllerBase
 	[AutoBind("./HomeCommonUpgradeDummy", AutoBindAttribute.InitState.NotInit, false)]
 	private GameObject m_homeCommonUpgradeDummy;
 
-	public void ShowItem(int _1, ConfigDataHomeBuildingInfo _1)
+	public void ShowItem(int p1, ConfigDataHomeBuildingInfo p2)
 	{
-		m_ctrl.ShowLevel(_1);
-		m_emptyGroup.SetActiveSafely(_1: false);
-		if (_1 == 0)
+		m_ctrl.ShowLevel(p1);
+		m_emptyGroup.SetActiveSafely(p2: false);
+		if (p1 == 0)
 		{
-			m_ctrl.SetActiveSafely(_1: false);
-			m_levelIcon.SetActiveSafely(_1: false);
-			m_emptyGroup.SetActiveSafely(_1: true);
+			m_ctrl.SetActiveSafely(p2: false);
+			m_levelIcon.SetActiveSafely(p2: false);
+			m_emptyGroup.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_ctrl.SetActiveSafely(_1: true);
-			m_levelIcon.SetActiveSafely(_1: true);
-			m_levelIcon.sprite = AssetUtility.GetSprite(_1.GetLevelConfInfo(_1).BuildingIconPath);
+			m_ctrl.SetActiveSafely(p2: true);
+			m_levelIcon.SetActiveSafely(p2: true);
+			m_levelIcon.sprite = AssetUtility.GetSprite(p2.GetLevelConfInfo(p1).BuildingIconPath);
 		}
 	}
 

@@ -44,29 +44,29 @@ public class CrosswordLevelDetailUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<CrosswordLevelDetailAchieveItemUIController>(m_achievementItemObj);
 		m_achieveItemPool.Setup(m_achievementItemObj, m_achievementItemRoot);
-		m_achievementItemObj.SetActiveSafely(_1: false);
+		m_achievementItemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, int _1)
+	public void UpdatePanel(int p1, int p2)
 	{
-		m_bookStateCtrl.SetToUIStateExtra($"Book{_1 + 1}");
-		ConfigDataCrosswordLevelInfo configDataCrosswordLevelInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordLevelInfo(_1);
+		m_bookStateCtrl.SetToUIStateExtra($"Book{p2 + 1}");
+		ConfigDataCrosswordLevelInfo configDataCrosswordLevelInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordLevelInfo(p1);
 		ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataCrosswordLevelInfo.SceneId);
-		bool flag = !GameStaticVar.gamePlayer._0024Jvd(_1);
+		bool flag = !GameStaticVar.gamePlayer._0024Lwd(p1);
 		m_energyRoot.SetActiveSafely(flag && configDataCrosswordLevelInfo.FirstEnergySuccess > 0);
 		m_energyCountText.SetTextSafely(configDataCrosswordLevelInfo.FirstEnergySuccess);
 		m_achieveItemPool.Deactive();
 		foreach (CrosswordUnlockInfo unlockWord in configDataCrosswordLevelInfo.UnlockWordList)
 		{
-			bool _2 = false;
-			CrosswordLevelDetailAchieveItemUIController crosswordLevelDetailAchieveItemUIController = m_achieveItemPool.Allocate(out _2);
+			bool p3 = false;
+			CrosswordLevelDetailAchieveItemUIController crosswordLevelDetailAchieveItemUIController = m_achieveItemPool.Allocate(out p3);
 			crosswordLevelDetailAchieveItemUIController.Init();
-			crosswordLevelDetailAchieveItemUIController.UpdateItem(_1, unlockWord);
+			crosswordLevelDetailAchieveItemUIController.UpdateItem(p1, unlockWord);
 		}
 	}
 }

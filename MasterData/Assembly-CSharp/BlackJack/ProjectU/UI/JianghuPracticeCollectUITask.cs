@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPracticeCollectUITask).Name)
+public class JianghuPracticeCollectUITask(string p1) : UITask(typeof(JianghuPracticeCollectUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -71,16 +71,16 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static UITaskBase StartUITask(UIIntent _1, List<int> _1, int _1 = 0)
+	public static UITaskBase StartUITask(UIIntent p1, List<int> p2, int p3 = 0)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p2 == null || p2.Count == 0)
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		uIIntentReturnable.SetParam("StoryList", _1);
-		uIIntentReturnable.SetParam("InitSelectedItemId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is JianghuPracticeCollectUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
+		uIIntentReturnable.SetParam("StoryList", p2);
+		uIIntentReturnable.SetParam("InitSelectedItemId", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is JianghuPracticeCollectUITask result))
 		{
 			Debug.LogError("start JianghuPracticeCollectUITask error! ");
 			return null;
@@ -88,22 +88,22 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		m_playerContext.GamePlayer._0024hod(OnTeamLevelUp);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		m_playerContext.GamePlayer._0024jpd(OnTeamLevelUp);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
 	{
-		m_playerContext.GamePlayer._0024Hod(OnTeamLevelUp);
+		m_playerContext.GamePlayer._0024Jpd(OnTeamLevelUp);
 		if (m_mainCtrl != null)
 		{
 			m_mainCtrl.SetButtonClickListener("m_backButton", null);
@@ -192,8 +192,8 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 		m_sweepItemInfoList.Sort(OnSweepItemSort);
 		foreach (ConfigDataCliqueChallengeLinBaoMatCollectInfo value in ConfigDataLoader.Instance.GetAllConfigDataCliqueChallengeLinBaoMatCollectInfo().Values)
 		{
-			int  = 0;
-			if (GameStaticVar.gamePlayer._0024aPD(value.Conditions, out ))
+			int p = 0;
+			if (GameStaticVar.gamePlayer._0024cQD(value.Conditions, out p))
 			{
 				m_sweepItemInfoList.Add(new JianghuSweepItemInfoLinBao(value.ID));
 			}
@@ -208,14 +208,14 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 		}
 	}
 
-	private int OnSweepItemSort(JianghuSweepItemInfo _1, JianghuSweepItemInfo _1)
+	private int OnSweepItemSort(JianghuSweepItemInfo p1, JianghuSweepItemInfo p2)
 	{
-		int num = _1.StoryList.get_Item(0) - _1.StoryList.get_Item(0);
+		int num = p1.StoryList.get_Item(0) - p2.StoryList.get_Item(0);
 		if (num != 0)
 		{
 			return num;
 		}
-		return _1.SweepGroupIndex - _1.SweepGroupIndex;
+		return p1.SweepGroupIndex - p2.SweepGroupIndex;
 	}
 
 	protected override void UpdateView()
@@ -224,14 +224,14 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 		{
 			UpdatePanel();
 		}
-		int num = ((m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume) ? m_initSelectedItemId : 0);
+		int p = ((m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume) ? m_initSelectedItemId : 0);
 		JianghuSweepItemInfo jianghuSweepItemInfo = ((m_selectedItemIndex >= 0) ? m_sweepItemInfoList.get_Item(m_selectedItemIndex) : null);
-		CliqueChallengeCliqueType cliqueChallengeCliqueType = jianghuSweepItemInfo?.CliqueType ?? CliqueChallengeCliqueType.CliqueChallengeCliqueType_Unknow;
-		int num2 = jianghuSweepItemInfo?.Energy ?? 0;
-		m_mainCtrl.UpdatePanel(cliqueChallengeCliqueType, num2, m_isShowExtraReward, num);
+		CliqueChallengeCliqueType p2 = jianghuSweepItemInfo?.CliqueType ?? CliqueChallengeCliqueType.CliqueChallengeCliqueType_Unknow;
+		int p3 = jianghuSweepItemInfo?.Energy ?? 0;
+		m_mainCtrl.UpdatePanel(p2, p3, m_isShowExtraReward, p);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
@@ -256,10 +256,10 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 		}
 	}
 
-	private void OnCenterItemClick(UIControllerBase _1)
+	private void OnCenterItemClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeCollectUITask.OnCenterItemClick");
-		JianghuSweepRewardItemUIController jianghuSweepRewardItemUIController = _1 as JianghuSweepRewardItemUIController;
+		JianghuSweepRewardItemUIController jianghuSweepRewardItemUIController = p1 as JianghuSweepRewardItemUIController;
 		if (!(jianghuSweepRewardItemUIController == null))
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(jianghuSweepRewardItemUIController.ItemId);
@@ -267,11 +267,11 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 		}
 	}
 
-	private void OnExRewardButtonClick(UIControllerBase _1)
+	private void OnExRewardButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeCollectUITask.OnExRewardButtonClick");
 		List<ItemInfo> list = new List<ItemInfo>();
-		UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CliqueAccumulateCollectRewardShowDropId), list);
+		UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CliqueAccumulateCollectRewardShowDropId), list);
 		ItemInfo itemInfo = ((list.Count > 0) ? list.get_Item(0) : null);
 		if (itemInfo != null)
 		{
@@ -279,20 +279,20 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		if (m_isNeedShowTeamLevelUp)
 		{
-			CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024uiD(), null);
+			CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024wjD(), null);
 		}
 		ReturnPrevUITask();
 		Pause();
 	}
 
-	private void OnRewardItemClick(UIControllerBase _1)
+	private void OnRewardItemClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeCollectUITask.OnRewardItemClick");
-		JianghuSweepRewardItemUIController jianghuSweepRewardItemUIController = _1 as JianghuSweepRewardItemUIController;
+		JianghuSweepRewardItemUIController jianghuSweepRewardItemUIController = p1 as JianghuSweepRewardItemUIController;
 		if (!(jianghuSweepRewardItemUIController == null))
 		{
 			JianghuSweepItemInfo jianghuSweepItemInfo = m_sweepItemInfoList.get_Item(jianghuSweepRewardItemUIController.Index);
@@ -303,14 +303,14 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 			else if (jianghuSweepRewardItemUIController.Index != m_selectedItemIndex)
 			{
 				m_mainCtrl.UpdateCenterSweepItem(jianghuSweepRewardItemUIController.Index, jianghuSweepRewardItemUIController.ItemId, jianghuSweepRewardItemUIController.ItemCount, jianghuSweepItemInfo.IsRare);
-				PlayUIProcess(m_mainCtrl.GetRewardItemShowOrHideUIProcess(jianghuSweepItemInfo.IsRare), false);
+				PlayUIProcess(m_mainCtrl.GetRewardItemShowOrHideUIProcess(jianghuSweepItemInfo.IsRare), p2: false);
 				m_selectedItemIndex = jianghuSweepRewardItemUIController.Index;
 				StartUpdatePipeLine();
 			}
 		}
 	}
 
-	private void OnSweepButtonClick(UIControllerBase _1)
+	private void OnSweepButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeCollectUITask.OnSweepButtonClick");
 		JianghuSweepItemInfo sweepItem = ((m_selectedItemIndex >= 0) ? m_sweepItemInfoList.get_Item(m_selectedItemIndex) : null);
@@ -334,7 +334,7 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 				{
 					if (m_isNeedShowTeamLevelUp)
 					{
-						CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024uiD(), null);
+						CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024wjD(), null);
 					}
 					m_isNeedShowTeamLevelUp = false;
 					m_isSweeping = false;
@@ -342,17 +342,17 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 				}
 				else
 				{
-					PlayUIProcess(m_mainCtrl.GetSweepResultUIProcess(sweepItem.IsRare, _1: false), _1: true, delegate
+					PlayUIProcess(m_mainCtrl.GetSweepResultUIProcess(sweepItem.IsRare, p2: false), p2: true, (UIProcess uIProcess, bool flag) =>
 					{
 						if (JianghuPracticeUtil.GetAccumulateCollectTimes() != sweepTimes)
 						{
 							m_mainCtrl.UpdateExRewardProcess(sweepTimes + 1, m_isShowExtraReward);
 						}
-						ShowRewardUITask.StartUITask(sweepTask.RewardList, _1: false, () =>
+						ShowRewardUITask.StartUITask(sweepTask.RewardList, p2: false, () =>
 						{
 							if (m_isNeedShowTeamLevelUp)
 							{
-								CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024uiD(), null);
+								CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024wjD(), null);
 							}
 							m_isNeedShowTeamLevelUp = false;
 							m_isSweeping = false;
@@ -377,7 +377,7 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 			{
 				if (m_isNeedShowTeamLevelUp)
 				{
-					CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024uiD(), null);
+					CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024wjD(), null);
 				}
 				m_isNeedShowTeamLevelUp = false;
 				m_isSweeping = false;
@@ -385,14 +385,14 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 			}
 			else
 			{
-				PlayUIProcess(m_mainCtrl.GetSweepResultUIProcess(sweepItem.IsRare, sweepTask.IsBigSuccess), _1: true, delegate
+				PlayUIProcess(m_mainCtrl.GetSweepResultUIProcess(sweepItem.IsRare, sweepTask.IsBigSuccess), p2: true, (UIProcess uIProcess, bool flag) =>
 				{
 					m_mainCtrl.UpdateExRewardProcess(sweepTimes + 1, m_isShowExtraReward);
-					ShowRewardUITask.StartUITask(sweepTask.RewardList, _1: false, () =>
+					ShowRewardUITask.StartUITask(sweepTask.RewardList, p2: false, () =>
 					{
 						if (m_isNeedShowTeamLevelUp)
 						{
-							CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024uiD(), null);
+							CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024wjD(), null);
 						}
 						m_isNeedShowTeamLevelUp = false;
 						m_isSweeping = false;
@@ -405,7 +405,7 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 		jianghuCollectNetTask.Start();
 	}
 
-	private void OnAddTimeButtonClick(UIControllerBase _1)
+	private void OnAddTimeButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeCollectUITask.OnAddTimeButtonClick");
 		JianghuAddSweepTimeUITask.StartUITask(m_currIntent, ItemFunType.ItemFunType_AddCliqueChallengeCollectTimes, () =>
@@ -414,21 +414,21 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 		});
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
-	private void OnTeamLevelUp(int _1)
+	private void OnTeamLevelUp(int p1)
 	{
 		if (!m_isSweeping)
 		{
-			CommonUITask.Instance.HandlePlayerLevelUp(_1, null);
+			CommonUITask.Instance.HandlePlayerLevelUp(p1, null);
 		}
 		else
 		{
@@ -436,9 +436,9 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_storyIdList = uIIntentCustom.GetClassParam<List<int>>("StoryList");
 			m_initSelectedItemId = uIIntentCustom.GetStructParam<int>("InitSelectedItemId");

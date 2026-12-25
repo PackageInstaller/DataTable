@@ -25,62 +25,63 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 
 	protected IBattleActorCompSkill4Char m_compSkill4Char;
 
-	private IBattleActorCompGridCtx _0024BN;
+	private IBattleActorCompGridCtx _0024hN;
 
-	private AIAgent _0024cN;
+	private AIAgent _0024HN;
 
 	protected string m_initBtName;
 
 	protected string m_currentBtName;
 
-	private TeamMemberAIType _0024CN;
+	private TeamMemberAIType _0024iN;
 
 	protected FightCmd m_genAIFightCmd;
 
-	private bool _0024dN;
-
-	private bool _0024DN;
-
-	private BattleGrid _0024eN;
-
-	private BattleActorChar _0024EN;
-
-	private BattleActorChar _0024fN;
-
-	private bool _0024FN;
-
-	private bool _0024gN;
-
-	private readonly List<BattleGrid> _0024GN = new List<BattleGrid>();
-
-	private BattleTeamType _0024hN;
-
-	private int _0024HN;
-
-	private int _0024iN;
-
 	private bool _0024IN;
 
-	private int _0024jN;
+	private bool _0024jN;
 
-	private int _0024JN;
+	private BattleGrid _0024JN;
 
-	private bool _0024kN;
+	private BattleActorChar _0024kN;
 
-	private List<BattleActorChar> _0024KN = new List<BattleActorChar>();
+	private BattleActorChar _0024KN;
 
-	private int _0024lN;
+	private bool _0024lN;
 
-	private readonly List<ActorSkillBase> _0024LN = new List<ActorSkillBase>();
+	private bool _0024LN;
 
-	private readonly List<ActorSkillBase> _0024mN = new List<ActorSkillBase>();
+	private readonly List<BattleGrid> _0024mN = new List<BattleGrid>();
+
+	private BattleTeamType _0024MN;
+
+	private int _0024nN;
+
+	private int _0024NN;
+
+	private bool _0024oN;
+
+	private int _0024ON;
+
+	private int _0024pN;
+
+	private bool _0024PN;
+
+	private List<BattleActorChar> _0024qN = new List<BattleActorChar>();
+
+	private int _0024QN;
+
+	private readonly List<ActorSkillBase> _0024rN = new List<ActorSkillBase>();
+
+	private readonly List<ActorSkillBase> _0024RN = new List<ActorSkillBase>();
 
 	protected Dictionary<long, SkillCastPreview> m_skillCastPreviews = new Dictionary<long, SkillCastPreview>();
 
-	private static List<SkillCastPreview> _0024MN = new List<SkillCastPreview>();
+	private static List<SkillCastPreview> _0024sN = new List<SkillCastPreview>();
 
-	private static HashSet<SkillGroup> _0024nN = new HashSet<SkillGroup>
+	private static HashSet<SkillGroup> _0024SN = new HashSet<SkillGroup>
 	{
+		SkillGroup.SkillGroup_HealAndConvertSummon,
 		SkillGroup.SkillGroup_AOEAttack,
 		SkillGroup.SkillGroup_AOEDisperseBuff,
 		SkillGroup.SkillGroup_AOEDisperseDebuff,
@@ -112,451 +113,451 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		SkillGroup.SkillGroup_Teleport
 	};
 
-	private static List<SkillFuncType> _0024NN = new List<SkillFuncType> { SkillFuncType.SkillFuncType_PurchaseItem };
+	private static List<SkillFuncType> _0024tN = new List<SkillFuncType> { SkillFuncType.SkillFuncType_PurchaseItem };
 
 	protected List<BattleGrid> m_stayableGrids = new List<BattleGrid>();
 
 	protected List<BattleGrid> m_maxCostStayableGrids = new List<BattleGrid>();
 
-	private bool _0024oN;
+	private bool _0024TN;
 
 	protected Dictionary<BattleGrid, int> m_stayableGrid2Costs = new Dictionary<BattleGrid, int>();
 
 	protected List<BattleGrid> m_stayableGridsIngoreCost = new List<BattleGrid>();
 
-	private bool _0024ON;
+	private bool _0024uN;
 
 	protected Dictionary<BattleGrid, int> m_stayableGrid2CostsIngoreCost = new Dictionary<BattleGrid, int>();
 
-	private bool _0024pN;
+	private bool _0024UN;
 
-	private readonly List<ActorSkillBase> _0024PN = new List<ActorSkillBase>();
+	private readonly List<ActorSkillBase> _0024vN = new List<ActorSkillBase>();
 
-	private SkillPredictInfo _0024qN;
+	private SkillPredictInfo _0024VN;
 
-	private int _0024QN;
+	private int _0024wN;
 
-	private bool _0024rN;
+	private bool _0024WN;
 
-	private bool _0024RN;
+	private bool _0024xN;
 
-	private bool _0024sN;
+	private bool _0024XN;
 
-	private PredictSkillAIAgent _0024SN;
+	private PredictSkillAIAgent _0024yN;
 
 	public static string PredictBTNameSuffix = "PS";
 
-	private readonly HashSet<int> _0024tN = new HashSet<int>();
+	private readonly HashSet<int> _0024YN = new HashSet<int>();
 
-	private int _0024TN;
+	private int _0024zN;
 
-	public BattleActorCompAI(IBattleActorCompOwner _1, string _1)
-		: base(_1)
+	public BattleActorCompAI(IBattleActorCompOwner p1, string p2)
+		: base(p1)
 	{
-		m_initBtName = _1;
+		m_initBtName = p2;
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		m_compBasicCommon = m_owner._0024SGd();
-		m_compPathFind = m_owner._0024SsC();
-		m_compSkill4Char = m_owner._0024UsC() as IBattleActorCompSkill4Char;
-		_0024BN = m_owner._0024ssC();
+		m_compBasicCommon = m_owner._0024UHd();
+		m_compPathFind = m_owner._0024rtC();
+		m_compSkill4Char = m_owner._0024ttC() as IBattleActorCompSkill4Char;
+		_0024hN = m_owner._0024QtC();
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		m_owner._0024QsC()._0024rFC(this);
-		_0024lrC();
-		string text = $"{m_compBasicCommon._0024MIC()}_{m_compBasicCtx._0024AFC()}";
-		_0024cN = new AIAgent(text, this);
+		m_owner._0024ptC()._0024MGC(this);
+		_0024JsC();
+		string p = $"{m_compBasicCommon._0024IJC()}_{m_compBasicCtx._0024wgC()}";
+		_0024HN = new AIAgent(p, this);
 		m_currentBtName = m_initBtName;
-		_0024cN.btsetcurrent(m_currentBtName);
-		_0024cZ();
+		_0024HN.btsetcurrent(m_currentBtName);
+		_0024gZ();
 		return true;
 	}
 
-	private void _0024cZ()
+	private void _0024gZ()
 	{
-		_0024pN = m_compSkill4Char._0024fhC().Any((ActorSkillBase actorSkillBase) => actorSkillBase._0024JCA());
-		if (_0024pN)
+		_0024UN = m_compSkill4Char._0024biC().Any((ActorSkillBase actorSkillBase) => actorSkillBase._0024OCA());
+		if (_0024UN)
 		{
-			string text = $"{m_compBasicCommon._0024MIC()}_{m_compBasicCtx._0024AFC()}";
-			_0024SN = new PredictSkillAIAgent(text, this);
-			_0024SN.btsetcurrent(m_initBtName + PredictBTNameSuffix);
+			string p = $"{m_compBasicCommon._0024IJC()}_{m_compBasicCtx._0024wgC()}";
+			_0024yN = new PredictSkillAIAgent(p, this);
+			_0024yN.btsetcurrent(m_initBtName + PredictBTNameSuffix);
 		}
 	}
 
-	protected virtual void _0024lrC()
+	protected virtual void _0024JsC()
 	{
 		if (string.IsNullOrEmpty(m_initBtName))
 		{
-			m_initBtName = BtName.BtName_Default._0024BYA();
+			m_initBtName = BtName.BtName_Default._0024VYA();
 		}
 	}
 
-	public virtual void _0024YHC()
+	public virtual void _0024UIC()
 	{
 		try
 		{
-			(m_compMoveable as BattleActorCompMoveable)._0024AW();
-			_0024LrC();
-			_0024JaA();
-			if (!_0024LaA())
+			(m_compMoveable as BattleActorCompMoveable)._0024cW();
+			_0024ksC();
+			_0024NaA();
+			if (!_0024PaA())
 			{
-				_0024mrC();
+				_0024KsC();
 			}
 			if (m_genAIFightCmd == null)
 			{
-				DebugUtility._0024rdb($"AI Exception Cant gen valid fight cmd, actorId:{m_compBasicCtx._0024AFC()}, charId:{m_compBasicCommon._0024MIC()}");
+				DebugUtility._0024WDb($"AI Exception Cant gen valid fight cmd, actorId:{m_compBasicCtx._0024wgC()}, charId:{m_compBasicCommon._0024IJC()}");
 				throw new Exception("AI Exception Cant gen valid fight cmd");
 			}
-			m_env._0024UDd(m_compBasicCtx._0024FFC(), m_genAIFightCmd);
+			m_env._0024WEd(m_compBasicCtx._0024bGC(), m_genAIFightCmd);
 		}
 		catch (Exception ex)
 		{
-			DebugUtility._0024rdb($"AI Exception Cant gen valid fight cmd, actorId:{m_compBasicCtx._0024AFC()}, charId:{m_compBasicCommon._0024MIC()} ex:{ex}");
+			DebugUtility._0024WDb($"AI Exception Cant gen valid fight cmd, actorId:{m_compBasicCtx._0024wgC()}, charId:{m_compBasicCommon._0024IJC()} ex:{ex}");
 			throw new Exception("AI Exception " + ex);
 		}
 		finally
 		{
 			foreach (KeyValuePair<long, SkillCastPreview> skillCastPreview in m_skillCastPreviews)
 			{
-				m_env._0024nfd(skillCastPreview.Value);
+				m_env._0024pgd(skillCastPreview.Value);
 			}
 		}
 	}
 
-	public FightCmd _0024zHC()
+	public FightCmd _0024vIC()
 	{
 		try
 		{
-			(m_compMoveable as BattleActorCompMoveable)._0024AW();
-			_0024LrC();
-			_0024JaA();
-			if (!_0024LaA())
+			(m_compMoveable as BattleActorCompMoveable)._0024cW();
+			_0024ksC();
+			_0024NaA();
+			if (!_0024PaA())
 			{
-				_0024mrC();
+				_0024KsC();
 			}
 			if (m_genAIFightCmd == null)
 			{
-				DebugUtility._0024rdb($"AI Exception Cant gen valid fight cmd, actorId:{m_compBasicCtx._0024AFC()}, charId:{m_compBasicCommon._0024MIC()}");
+				DebugUtility._0024WDb($"AI Exception Cant gen valid fight cmd, actorId:{m_compBasicCtx._0024wgC()}, charId:{m_compBasicCommon._0024IJC()}");
 				throw new Exception("AI Exception Cant gen valid fight cmd");
 			}
 		}
 		catch (Exception ex)
 		{
-			DebugUtility._0024rdb($"AI Exception Cant gen valid fight cmd, actorId:{m_compBasicCtx._0024AFC()}, charId:{m_compBasicCommon._0024MIC()} ex:{ex}");
+			DebugUtility._0024WDb($"AI Exception Cant gen valid fight cmd, actorId:{m_compBasicCtx._0024wgC()}, charId:{m_compBasicCommon._0024IJC()} ex:{ex}");
 			throw new Exception("AI Exception " + ex);
 		}
 		finally
 		{
 			foreach (KeyValuePair<long, SkillCastPreview> skillCastPreview in m_skillCastPreviews)
 			{
-				m_env._0024nfd(skillCastPreview.Value);
+				m_env._0024pgd(skillCastPreview.Value);
 			}
 		}
 		return m_genAIFightCmd;
 	}
 
-	public void _0024ZHC(BtName _1)
+	public void _0024VIC(BtName p1)
 	{
-		string text = ((_1 == BtName.BtName_Null) ? m_initBtName : _1._0024BYA());
+		string text = ((p1 == BtName.BtName_Null) ? m_initBtName : p1._0024VYA());
 		if (!text.Equals(m_currentBtName))
 		{
-			_0024cN.btsetcurrent(text);
+			_0024HN.btsetcurrent(text);
 			m_currentBtName = text;
 		}
 	}
 
-	public bool _0024ciC(GridPosition _1, int _1, int _1)
+	public bool _0024yIC(GridPosition p1, int p2, int p3)
 	{
-		return _0024CZ(_1.X, _1.Y, _1, _1);
+		return _0024GZ(p1.X, p1.Y, p2, p3);
 	}
 
-	public bool _0024biC(int _1, int _1, int _1, int _1)
+	public bool _0024xIC(int p1, int p2, int p3, int p4)
 	{
-		return _0024CZ(_1, _1, _1, _1);
+		return _0024GZ(p1, p2, p3, p4);
 	}
 
-	private bool _0024CZ(int _1, int _1, int _1, int _1)
+	private bool _0024GZ(int p1, int p2, int p3, int p4)
 	{
-		BattleGrid battleGrid = m_owner._0024qsC()._0024jzc(_1, _1);
+		BattleGrid battleGrid = m_owner._0024OtC()._0024eaC(p1, p2);
 		if (battleGrid == null)
 		{
 			return false;
 		}
-		if (_1 < 0 || _1 >= 7)
+		if (p3 < 0 || p3 >= 7)
 		{
 			return false;
 		}
-		_0024MrC();
-		_0024CN = TeamMemberAIType.TeamMemberAIType_Guard;
-		_0024eN = battleGrid;
-		_0024hN = (BattleTeamType)_1;
-		_0024HN = _1;
+		_0024lsC();
+		_0024iN = TeamMemberAIType.TeamMemberAIType_Guard;
+		_0024JN = battleGrid;
+		_0024MN = (BattleTeamType)p3;
+		_0024nN = p4;
 		return true;
 	}
 
-	public void _0024AiC()
+	public void _0024WIC()
 	{
-		_0024MrC();
-		_0024CN = TeamMemberAIType.TeamMemberAIType_Default;
+		_0024lsC();
+		_0024iN = TeamMemberAIType.TeamMemberAIType_Default;
 	}
 
-	public bool _0024BiC(int _1, int _1)
+	public bool _0024XIC(int p1, int p2)
 	{
-		if (_1 < 0 || _1 >= 7)
+		if (p1 < 0 || p1 >= 7)
 		{
 			return false;
 		}
-		_0024MrC();
-		_0024CN = TeamMemberAIType.TeamMemberAIType_Turret;
-		_0024hN = (BattleTeamType)_1;
-		_0024HN = _1;
+		_0024lsC();
+		_0024iN = TeamMemberAIType.TeamMemberAIType_Turret;
+		_0024MN = (BattleTeamType)p1;
+		_0024nN = p2;
 		return true;
 	}
 
-	public bool _0024CiC(int _1, bool _1, bool _1, int _1, int _1)
+	public bool _0024YIC(int p1, bool p2, bool p3, int p4, int p5)
 	{
-		return _0024dZ(_1, _1, _1, _1, _1, TeamMemberAIType.TeamMemberAIType_Harted);
+		return _0024hZ(p1, p2, p3, p4, p5, TeamMemberAIType.TeamMemberAIType_Harted);
 	}
 
-	public bool _0024diC(int _1, bool _1, bool _1, int _1, int _1)
+	public bool _0024zIC(int p1, bool p2, bool p3, int p4, int p5)
 	{
-		return _0024dZ(_1, _1, _1, _1, _1, TeamMemberAIType.TeamMemberAIType_Harted2);
+		return _0024hZ(p1, p2, p3, p4, p5, TeamMemberAIType.TeamMemberAIType_Harted2);
 	}
 
-	private bool _0024dZ(int _1, bool _1, bool _1, int _1, int _1, TeamMemberAIType _1)
+	private bool _0024hZ(int p1, bool p2, bool p3, int p4, int p5, TeamMemberAIType p6)
 	{
-		if (!(m_env._0024Tdd(_1) is BattleActorChar battleActorChar) || battleActorChar._0024MFC() || battleActorChar._0024ojC())
+		if (!(m_env._0024Ved(p1) is BattleActorChar battleActorChar) || battleActorChar._0024iGC() || battleActorChar._0024kkC())
 		{
 			return false;
 		}
-		if (_1 < 0 || _1 >= 7)
+		if (p4 < 0 || p4 >= 7)
 		{
 			return false;
 		}
-		_0024MrC();
-		_0024CN = _1;
-		_0024EN = battleActorChar;
-		_0024dN = _1;
-		_0024gN = _1;
-		_0024hN = (BattleTeamType)_1;
-		_0024HN = _1;
+		_0024lsC();
+		_0024iN = p6;
+		_0024kN = battleActorChar;
+		_0024IN = p2;
+		_0024LN = p3;
+		_0024MN = (BattleTeamType)p4;
+		_0024nN = p5;
 		return true;
 	}
 
-	public bool _0024DiC(int _1, bool _1, bool _1, int _1, int _1)
+	public bool _0024ZIC(int p1, bool p2, bool p3, int p4, int p5)
 	{
-		if (!(m_env._0024Tdd(_1) is BattleActorChar battleActorChar) || battleActorChar._0024MFC() || battleActorChar._0024ojC())
+		if (!(m_env._0024Ved(p1) is BattleActorChar battleActorChar) || battleActorChar._0024iGC() || battleActorChar._0024kkC())
 		{
 			return false;
 		}
-		if (_1 < 0 || _1 >= 7)
+		if (p4 < 0 || p4 >= 7)
 		{
 			return false;
 		}
-		_0024MrC();
-		_0024CN = TeamMemberAIType.TeamMemberAIType_Follow;
-		_0024fN = battleActorChar;
-		_0024FN = _1;
-		_0024gN = _1;
-		_0024hN = (BattleTeamType)_1;
-		_0024HN = _1;
+		_0024lsC();
+		_0024iN = TeamMemberAIType.TeamMemberAIType_Follow;
+		_0024KN = battleActorChar;
+		_0024lN = p2;
+		_0024LN = p3;
+		_0024MN = (BattleTeamType)p4;
+		_0024nN = p5;
 		return true;
 	}
 
-	public bool _0024eiC(int _1, bool _1, bool _1, int _1, int _1)
+	public bool _0024ajC(int p1, bool p2, bool p3, int p4, int p5)
 	{
-		IEnumerable<BattleGrid> enumerable = m_env._0024Idd(_1);
+		IEnumerable<BattleGrid> enumerable = m_env._0024Ked(p1);
 		if (!enumerable.Any())
 		{
 			return false;
 		}
-		if (_1 < 0 || _1 >= 7)
+		if (p4 < 0 || p4 >= 7)
 		{
 			return false;
 		}
-		_0024MrC();
-		_0024CN = TeamMemberAIType.TeamMemberAIType_Transfer;
-		_0024dN = _1;
-		_0024gN = _1;
-		_0024GN.AddRange(enumerable);
-		_0024hN = (BattleTeamType)_1;
-		_0024HN = _1;
+		_0024lsC();
+		_0024iN = TeamMemberAIType.TeamMemberAIType_Transfer;
+		_0024IN = p2;
+		_0024LN = p3;
+		_0024mN.AddRange(enumerable);
+		_0024MN = (BattleTeamType)p4;
+		_0024nN = p5;
 		return true;
 	}
 
-	public bool _0024EiC(int _1, int _1)
+	public bool _0024AjC(int p1, int p2)
 	{
-		if (_1 < 0 || _1 >= 7)
+		if (p1 < 0 || p1 >= 7)
 		{
 			return false;
 		}
-		_0024MrC();
-		_0024CN = TeamMemberAIType.TeamMemberAIType_Dependent;
-		_0024hN = (BattleTeamType)_1;
-		_0024HN = _1;
+		_0024lsC();
+		_0024iN = TeamMemberAIType.TeamMemberAIType_Dependent;
+		_0024MN = (BattleTeamType)p1;
+		_0024nN = p2;
 		return true;
 	}
 
-	public void _0024fiC(int _1, bool _1, int _1)
+	public void _0024bjC(int p1, bool p2, int p3)
 	{
-		_0024MrC();
-		_0024CN = TeamMemberAIType.TeamMemberAIType_Escape;
-		_0024iN = _1;
-		_0024IN = _1;
-		_0024jN = _1;
+		_0024lsC();
+		_0024iN = TeamMemberAIType.TeamMemberAIType_Escape;
+		_0024NN = p1;
+		_0024oN = p2;
+		_0024ON = p3;
 	}
 
-	public void _0024FiC(int _1, bool _1, bool _1, bool _1)
+	public void _0024BjC(int p1, bool p2, bool p3, bool p4)
 	{
-		_0024MrC();
-		_0024CN = TeamMemberAIType.TeamMemberAIType_PursueAttack;
-		_0024JN = _1;
-		_0024kN = _1;
-		_0024gN = _1;
-		_0024DN = _1;
+		_0024lsC();
+		_0024iN = TeamMemberAIType.TeamMemberAIType_PursueAttack;
+		_0024pN = p1;
+		_0024PN = p2;
+		_0024LN = p3;
+		_0024jN = p4;
 	}
 
-	protected virtual void _0024LrC()
+	protected virtual void _0024ksC()
 	{
 		m_genAIFightCmd = null;
-		_0024iZ();
-		_0024IZ();
-		_0024hZ();
-		_0024HZ();
+		_0024mZ();
+		_0024MZ();
+		_0024lZ();
+		_0024LZ();
 	}
 
-	public void _0024mrC()
+	public void _0024KsC()
 	{
-		int num = m_env._0024Ged();
-		DebugUtility._0024qdb("GenAIFightCmd start actorId={0} lastResult={1}", m_compBasicCtx._0024AFC(), num);
-		if (!_0024DZ())
+		int num = m_env._0024Ifd();
+		DebugUtility._0024VDb("GenAIFightCmd start actorId={0} lastResult={1}", m_compBasicCtx._0024wgC(), num);
+		if (!_0024HZ())
 		{
-			_0024cN.ResetState();
-			for (EBTStatus eBTStatus = EBTStatus.BT_RUNNING; eBTStatus == EBTStatus.BT_RUNNING; eBTStatus = _0024cN.btexec())
+			_0024HN.ResetState();
+			for (EBTStatus eBTStatus = EBTStatus.BT_RUNNING; eBTStatus == EBTStatus.BT_RUNNING; eBTStatus = _0024HN.btexec())
 			{
 				Workspace.Instance._0024mE();
 			}
 		}
-		int num2 = m_env._0024Ged();
-		DebugUtility._0024qdb("GenAIFightCmd end actorId={0} lastResult={1} cmd={2}", m_compBasicCtx._0024AFC(), num2, (m_genAIFightCmd != null) ? m_genAIFightCmd.ToString() : " ");
+		int num2 = m_env._0024Ifd();
+		DebugUtility._0024VDb("GenAIFightCmd end actorId={0} lastResult={1} cmd={2}", m_compBasicCtx._0024wgC(), num2, (m_genAIFightCmd != null) ? m_genAIFightCmd.ToString() : " ");
 		if (num != num2)
 		{
-			DebugUtility._0024rdb("GenAIFightCmdError use rand error. actor id:{0} ", m_compBasicCtx._0024AFC());
+			DebugUtility._0024WDb("GenAIFightCmdError use rand error. actor id:{0} ", m_compBasicCtx._0024wgC());
 		}
 	}
 
-	protected bool _0024DZ()
+	protected bool _0024HZ()
 	{
-		if (!(m_owner is BattleActorChar battleActorChar) || battleActorChar._0024kIC())
+		if (!(m_owner is BattleActorChar battleActorChar) || battleActorChar._0024gJC())
 		{
 			return false;
 		}
-		ActorSkillNormalAttackBase actorSkillNormalAttackBase = battleActorChar._0024QIC();
-		if (actorSkillNormalAttackBase == null || !_0024LN.Contains(actorSkillNormalAttackBase))
+		ActorSkillNormalAttackBase actorSkillNormalAttackBase = battleActorChar._0024MJC();
+		if (actorSkillNormalAttackBase == null || !_0024rN.Contains(actorSkillNormalAttackBase))
 		{
 			return false;
 		}
-		foreach (ActorBufBase item in battleActorChar._0024RgC(BufFuncType.BufFuncType_AIMovementLimitToSourceActor))
+		foreach (ActorBufBase item in battleActorChar._0024NhC(BufFuncType.BufFuncType_AIMovementLimitToSourceActor))
 		{
 			BattleActorChar srcActor = item._0024bl();
-			if (srcActor == null || srcActor._0024MFC() || srcActor._0024ojC())
+			if (srcActor == null || srcActor._0024iGC() || srcActor._0024kkC())
 			{
 				continue;
 			}
-			if (!BattleTeamTypeRelationship._0024hyA(battleActorChar, srcActor))
+			if (!BattleTeamTypeRelationship._0024bYA(battleActorChar, srcActor))
 			{
-				BattleGrid battleGrid = battleActorChar._0024SFC();
-				if (actorSkillNormalAttackBase._0024jtC(battleGrid).FindIndex((BattleGridInfo4Select battleGridInfo4Select) => battleGridInfo4Select.m_selectable && Grid2D._0024bfb(battleGridInfo4Select._0024QEd()._0024DH(), srcActor._0024lFC())) >= 0)
+				BattleGrid battleGrid = battleActorChar._0024oGC();
+				if (actorSkillNormalAttackBase._0024juC(battleGrid).FindIndex((BattleGridInfo4Select p1) => p1.m_selectable && Grid2D._0024hFb(p1._0024SFd()._0024DH(), srcActor._0024GGC())) >= 0)
 				{
-					m_genAIFightCmd = FightCmdGenerator._0024HHb(m_compBasicCtx._0024AFC(), battleGrid._0024DH(), actorSkillNormalAttackBase._0024XsC(), srcActor._0024lFC(), Grid2D.Null);
+					m_genAIFightCmd = FightCmdGenerator._0024Nib(m_compBasicCtx._0024wgC(), battleGrid._0024DH(), actorSkillNormalAttackBase._0024wtC(), srcActor._0024GGC(), Grid2D.Null);
 					return true;
 				}
 			}
-			BattleGrid battleGrid2 = _0024eZc(srcActor);
-			if (!BattleTeamTypeRelationship._0024hyA(battleActorChar, srcActor))
+			BattleGrid battleGrid2 = Move2DestActor(srcActor);
+			if (!BattleTeamTypeRelationship._0024bYA(battleActorChar, srcActor))
 			{
-				if (_0024eZ(actorSkillNormalAttackBase, srcActor, battleGrid2))
+				if (_0024iZ(actorSkillNormalAttackBase, srcActor, battleGrid2))
 				{
 					return true;
 				}
 				foreach (BattleGrid stayableGrid in m_stayableGrids)
 				{
-					if (stayableGrid != battleGrid2 && _0024eZ(actorSkillNormalAttackBase, srcActor, stayableGrid))
+					if (stayableGrid != battleGrid2 && _0024iZ(actorSkillNormalAttackBase, srcActor, stayableGrid))
 					{
 						return true;
 					}
 				}
 			}
-			m_genAIFightCmd = FightCmdGenerator._0024iHb(m_compBasicCtx._0024AFC(), battleGrid2._0024DH());
+			m_genAIFightCmd = FightCmdGenerator._0024oib(m_compBasicCtx._0024wgC(), battleGrid2._0024DH());
 			return true;
 		}
 		return false;
 	}
 
-	private bool _0024eZ(ActorSkillNormalAttackBase _1, BattleActorChar _1, BattleGrid _1)
+	private bool _0024iZ(ActorSkillNormalAttackBase p1, BattleActorChar p2, BattleGrid p3)
 	{
-		List<BattleGridInfo4Select> list = _1._0024jtC(_1);
-		int num = list.FindIndex((BattleGridInfo4Select battleGridInfo4Select) => battleGridInfo4Select.m_selectable && _1._0024WI(battleGridInfo4Select._0024QEd()));
+		List<BattleGridInfo4Select> list = p1._0024juC(p3);
+		int num = list.FindIndex((BattleGridInfo4Select battleGridInfo4Select) => battleGridInfo4Select.m_selectable && p2._0024WI(battleGridInfo4Select._0024SFd()));
 		if (num >= 0)
 		{
-			Grid2D grid2D = list.get_Item(num).m_battleGrid._0024DH();
-			m_genAIFightCmd = FightCmdGenerator._0024HHb(m_compBasicCtx._0024AFC(), _1._0024DH(), _1._0024XsC(), grid2D, Grid2D.Null);
+			Grid2D p4 = list.get_Item(num).m_battleGrid._0024DH();
+			m_genAIFightCmd = FightCmdGenerator._0024Nib(m_compBasicCtx._0024wgC(), p3._0024DH(), p1._0024wtC(), p4, Grid2D.Null);
 			return true;
 		}
 		return false;
 	}
 
-	public BattleGrid _0024tzc()
+	public BattleGrid GetGuardGrid()
 	{
-		return _0024eN;
+		return _0024JN;
 	}
 
-	public List<BattleActorChar> _0024pzc()
+	public List<BattleActorChar> GetTeamHatredActors()
 	{
-		return m_compBasicCtx._0024GFC()._0024fiA();
+		return m_compBasicCtx._0024cGC()._0024uiA();
 	}
 
-	public BattleTeamType _0024qzc()
+	public BattleTeamType GetDependentBattleTeamTypeByTeam()
 	{
-		return m_compBasicCtx._0024GFC()._0024THA();
+		return m_compBasicCtx._0024cGC()._0024iiA();
 	}
 
-	public BattleTeamType _0024Qzc()
+	public BattleTeamType GetDependentBufBattleTeamTypeByTeam()
 	{
-		return m_compBasicCtx._0024GFC()._0024UHA();
+		return m_compBasicCtx._0024cGC()._0024jiA();
 	}
 
-	public int _0024rzc()
+	public int GetDependentBufIdByTeam()
 	{
-		return m_compBasicCtx._0024GFC()._0024vHA();
+		return m_compBasicCtx._0024cGC()._0024JiA();
 	}
 
-	public bool _0024Rzc()
+	public bool HasDependentBufByTeam()
 	{
-		int num = _0024rzc();
+		int num = GetDependentBufIdByTeam();
 		if (num < 0)
 		{
 			return false;
 		}
-		BattleTeamType battleTeamType = _0024Qzc();
+		BattleTeamType battleTeamType = GetDependentBufBattleTeamTypeByTeam();
 		if (battleTeamType == BattleTeamType.Invalid)
 		{
-			foreach (BattleActorChar item in m_env._0024PUC())
+			foreach (BattleActorChar item in m_env._0024qVC())
 			{
-				if (item._0024mgC(num) != null)
+				if (item._0024ihC(num) != null)
 				{
 					return true;
 				}
@@ -564,11 +565,11 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		}
 		else
 		{
-			foreach (BattleTeamBase item2 in m_env._0024kUC(battleTeamType))
+			foreach (BattleTeamBase item2 in m_env._0024KVC(battleTeamType))
 			{
-				foreach (BattleActorBase item3 in item2._0024JHA())
+				foreach (BattleActorBase item3 in item2._0024yHA())
 				{
-					if (item3._0024mgC(num) != null)
+					if (item3._0024ihC(num) != null)
 					{
 						return true;
 					}
@@ -578,16 +579,16 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return false;
 	}
 
-	public BattleActorChar _0024szc()
+	public BattleActorChar GetDependentBufByTeamActor()
 	{
-		int num = _0024rzc();
+		int num = GetDependentBufIdByTeam();
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		BattleTeamType battleTeamType = _0024Qzc();
+		BattleTeamType battleTeamType = GetDependentBufBattleTeamTypeByTeam();
 		if (battleTeamType == BattleTeamType.Invalid)
 		{
-			foreach (BattleActorChar item in m_env._0024PUC())
+			foreach (BattleActorChar item in m_env._0024qVC())
 			{
-				if (num < 0 || item._0024mgC(num) != null)
+				if (num < 0 || item._0024ihC(num) != null)
 				{
 					list.Add(item);
 				}
@@ -595,11 +596,11 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		}
 		else
 		{
-			foreach (BattleTeamBase item2 in m_env._0024kUC(battleTeamType))
+			foreach (BattleTeamBase item2 in m_env._0024KVC(battleTeamType))
 			{
-				foreach (BattleActorBase item3 in item2._0024JHA())
+				foreach (BattleActorBase item3 in item2._0024yHA())
 				{
-					if (num < 0 || item3._0024mgC(num) != null)
+					if (num < 0 || item3._0024ihC(num) != null)
 					{
 						list.Add((BattleActorChar)item3);
 					}
@@ -610,137 +611,137 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		{
 			return null;
 		}
-		return _0024XZ(list);
+		return _0024BaA(list);
 	}
 
-	public bool _0024Szc()
+	public bool _0024NaC()
 	{
 		return false;
 	}
 
-	public BattleGrid _0024bZc(BattleGrid _1)
+	public BattleGrid Move2DestGrid(BattleGrid p1)
 	{
-		BattleGrid battleGrid = _0024Vzc();
-		if (_1 == null)
+		BattleGrid battleGrid = GetCurrGrid();
+		if (p1 == null)
 		{
-			DebugUtility._0024qdb("Move2DestGrid grid param is null");
+			DebugUtility._0024VDb("Move2DestGrid grid param is null");
 			return battleGrid;
 		}
-		if (battleGrid == _1)
+		if (battleGrid == p1)
 		{
 			return battleGrid;
 		}
-		return _0024MZ(_1._0024DH());
+		return _0024QZ(p1._0024DH());
 	}
 
-	public BattleGrid _0024cZc()
+	public BattleGrid Move2FriendlyActor()
 	{
-		List<BattleActorChar> list = _0024zZ();
+		List<BattleActorChar> list = _0024daA();
 		if (!list.Any())
 		{
-			DebugUtility._0024qdb("Move2FriendlyActor cant found any friendly actor");
-			return _0024Vzc();
+			DebugUtility._0024VDb("Move2FriendlyActor cant found any friendly actor");
+			return GetCurrGrid();
 		}
-		return _0024nZ(list);
+		return _0024rZ(list);
 	}
 
-	public int _0024Tzc()
+	public int GetEscapeHealthPercent()
 	{
-		return _0024jN;
+		return _0024ON;
 	}
 
-	public bool _0024uzc()
+	public bool IsExtraMove()
 	{
-		return m_owner._0024rsC()._0024IFC();
+		return m_owner._0024PtC()._0024eGC();
 	}
 
-	public bool _0024Uzc()
+	public bool IsAttackInEscape()
 	{
-		return _0024IN;
+		return _0024oN;
 	}
 
-	private bool _0024EZ()
+	private bool _0024IZ()
 	{
 		if (!(m_owner is BattleActorChar battleActorChar))
 		{
 			return false;
 		}
-		BattleTeamBase battleTeamBase = battleActorChar._0024GFC();
-		if (battleTeamBase != null && battleTeamBase._0024lHA())
+		BattleTeamBase battleTeamBase = battleActorChar._0024cGC();
+		if (battleTeamBase != null && battleTeamBase._0024ZHA())
 		{
 			return false;
 		}
-		ControllerId controllerId = battleActorChar._0024UJC();
-		SBSectHuanShouBattleInstanceInfo sBSectHuanShouBattleInstanceInfo = m_env._0024CyC(controllerId);
+		ControllerId p = battleActorChar._0024sKC();
+		SBSectHuanShouBattleInstanceInfo sBSectHuanShouBattleInstanceInfo = m_env._0024dzC(p);
 		if (sBSectHuanShouBattleInstanceInfo == null)
 		{
 			return false;
 		}
 		int huanShouId = sBSectHuanShouBattleInstanceInfo.HuanShouId;
-		if (!m_env._0024kzC(controllerId, huanShouId, out var _))
+		if (!m_env._0024lad(p, huanShouId, out var _))
 		{
 			return false;
 		}
-		IEnumerable<BattleGrid> enumerable = m_env._0024lzC(controllerId, huanShouId);
-		IEnumerable<BattleGrid> enumerable2 = _0024IaA(enumerable);
-		if (enumerable2 != null && enumerable2.Any())
+		IEnumerable<BattleGrid> p3 = m_env._0024mad(p, huanShouId);
+		IEnumerable<BattleGrid> enumerable = _0024MaA(p3);
+		if (enumerable != null && enumerable.Any())
 		{
-			m_genAIFightCmd = FightCmdGenerator._0024JHb(m_compBasicCtx._0024FFC(), huanShouId, enumerable2.First()._0024DH());
+			m_genAIFightCmd = FightCmdGenerator._0024Pib(m_compBasicCtx._0024bGC(), huanShouId, enumerable.First()._0024DH());
 			return true;
 		}
 		return false;
 	}
 
-	public void _0024vzc(BattleGrid _1)
+	public void GenerateWaitCmd(BattleGrid p1)
 	{
-		if (!_0024EZ())
+		if (!_0024IZ())
 		{
-			if (_1 == null)
+			if (p1 == null)
 			{
-				DebugUtility._0024qdb("GenerateWaitCmd grid param is null");
-				_1 = _0024Vzc();
+				DebugUtility._0024VDb("GenerateWaitCmd grid param is null");
+				p1 = GetCurrGrid();
 			}
 			if (m_genAIFightCmd != null)
 			{
-				DebugUtility._0024rdb("GenerateWaitCmd Is Already Generate Fight Command");
+				DebugUtility._0024WDb("GenerateWaitCmd Is Already Generate Fight Command");
 			}
 			else
 			{
-				m_genAIFightCmd = FightCmdGenerator._0024iHb(m_compBasicCtx._0024AFC(), _1._0024DH());
+				m_genAIFightCmd = FightCmdGenerator._0024oib(m_compBasicCtx._0024wgC(), p1._0024DH());
 			}
 		}
 	}
 
-	public BattleGrid _0024Vzc()
+	public BattleGrid GetCurrGrid()
 	{
-		return _0024BN._0024SFC();
+		return _0024hN._0024oGC();
 	}
 
-	public BattleActorChar _0024wzc()
+	public BattleActorChar GetRushActor()
 	{
-		if (_0024EN == null || _0024EN._0024MFC() || _0024EN._0024ojC())
+		if (_0024kN == null || _0024kN._0024iGC() || _0024kN._0024kkC())
 		{
 			return null;
 		}
-		return _0024EN;
+		return _0024kN;
 	}
 
-	public bool _0024Wzc()
+	public bool IsFreedomFireWhenRush()
 	{
-		return _0024gN;
+		return _0024LN;
 	}
 
-	public bool _0024xzc()
+	public bool IsEnterAlterRange()
 	{
-		if (_0024iN == -1)
+		if (_0024NN == -1)
 		{
 			return true;
 		}
-		BattleTeamType battleTeamType = m_compBasicCtx._0024gFC();
-		BattleGrid battleGrid = _0024Vzc();
-		foreach (BattleActorChar item in m_env._0024qUC())
+		BattleTeamType p = m_compBasicCtx._0024BGC();
+		BattleGrid p2 = GetCurrGrid();
+		foreach (BattleActorChar item in m_env._0024QVC())
 		{
-			if (item._0024wI() && !BattleTeamTypeRelationship._0024GyA(item) && !BattleTeamTypeRelationship._0024HyA(item._0024GFC()._0024hHA(), battleTeamType) && battleGrid._0024Cf(item._0024SFC()) <= _0024iN)
+			if (item._0024wI() && !BattleTeamTypeRelationship._0024AYA(item) && !BattleTeamTypeRelationship._0024BYA(item._0024cGC()._0024VHA(), p) && p2._0024Cf(item._0024oGC()) <= _0024NN)
 			{
 				return true;
 			}
@@ -748,97 +749,97 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return false;
 	}
 
-	public bool _0024yzc()
+	public bool IsFollowFirst()
 	{
-		return _0024FN;
+		return _0024lN;
 	}
 
-	public bool _0024Yzc()
+	public bool IsAttackFirst()
 	{
-		return _0024DN;
+		return _0024jN;
 	}
 
-	public bool _0024zzc()
+	public bool IsFreedomFireWhenFollow()
 	{
-		return _0024gN;
+		return _0024LN;
 	}
 
-	public BattleGrid _0024dZc(List<BattleGrid> _1)
+	public BattleGrid Move2DestZone(List<BattleGrid> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("Move2DestZone zoneGrids param is null or empty");
-			return _0024Vzc();
+			DebugUtility._0024VDb("Move2DestZone zoneGrids param is null or empty");
+			return GetCurrGrid();
 		}
-		if (_0024GN.Contains(_0024BN._0024SFC()))
+		if (_0024mN.Contains(_0024hN._0024oGC()))
 		{
-			return _0024Vzc();
+			return GetCurrGrid();
 		}
-		_0024WaA();
-		_0024xaA();
-		BattleGrid battleGrid = _0024NZ(_1) ?? _0024oZ(_1);
+		_0024AAA();
+		_0024bAA();
+		BattleGrid battleGrid = _0024RZ(p1) ?? _0024sZ(p1);
 		if (battleGrid == null)
 		{
-			DebugUtility._0024Qdb("Move2DestZone Cant find Grid in ZoneGrids");
-			return _0024Vzc();
+			DebugUtility._0024wDb("Move2DestZone Cant find Grid in ZoneGrids");
+			return GetCurrGrid();
 		}
-		return _0024MZ(battleGrid._0024DH());
+		return _0024QZ(battleGrid._0024DH());
 	}
 
-	public bool _0024Zzc()
+	public bool IsMoveFirst()
 	{
-		return _0024dN;
+		return _0024IN;
 	}
 
-	public bool _0024aZc()
+	public bool IsFreedomFireWhenMove()
 	{
-		return _0024gN;
+		return _0024LN;
 	}
 
-	public bool _0024AZc()
+	public bool IsFreedomFire()
 	{
-		return _0024gN;
+		return _0024LN;
 	}
 
-	public BattleActorChar _0024Xzc()
+	public BattleActorChar GetTeamMemberFollowActor()
 	{
-		if (_0024fN == null || _0024fN._0024MFC() || _0024fN._0024ojC())
+		if (_0024KN == null || _0024KN._0024iGC() || _0024KN._0024kkC())
 		{
 			return null;
 		}
-		return _0024fN;
+		return _0024KN;
 	}
 
-	public BattleGrid _0024eZc(BattleActorChar _1)
+	public BattleGrid Move2DestActor(BattleActorChar p1)
 	{
-		if (_1 == null || _1._0024MFC() || _1._0024ojC())
+		if (p1 == null || p1._0024iGC() || p1._0024kkC())
 		{
-			DebugUtility._0024qdb("Move2DestActor actor cant selected");
-			return _0024Vzc();
+			DebugUtility._0024VDb("Move2DestActor actor cant selected");
+			return GetCurrGrid();
 		}
-		return _0024MZ(_1._0024lFC());
+		return _0024QZ(p1._0024GGC());
 	}
 
-	public List<BattleGrid> _0024EZc()
+	public List<BattleGrid> GetDestZoneGridsByTeamMember()
 	{
-		return _0024GN;
+		return _0024mN;
 	}
 
-	public BattleActorChar _0024FZc()
+	public BattleActorChar GetTeamFollowActor()
 	{
-		int num = m_compBasicCtx._0024GFC()._0024ZHA();
-		if (!(m_env._0024Tdd(num) is BattleActorChar battleActorChar) || battleActorChar._0024MFC() || battleActorChar._0024ojC())
+		int p = m_compBasicCtx._0024cGC()._0024oiA();
+		if (!(m_env._0024Ved(p) is BattleActorChar battleActorChar) || battleActorChar._0024iGC() || battleActorChar._0024kkC())
 		{
 			return null;
 		}
 		return battleActorChar;
 	}
 
-	public bool _0024KZc()
+	public bool HasAttackActorInTeamNormalAttackRange()
 	{
-		foreach (BattleActorBase item in m_compBasicCtx._0024GFC()._0024JHA())
+		foreach (BattleActorBase item in m_compBasicCtx._0024cGC()._0024yHA())
 		{
-			if (item is BattleActorChar battleActorChar && battleActorChar._0024gjC().Any((BattleGridInfo4Select battleGridInfo4Select) => battleGridInfo4Select.m_selectable))
+			if (item is BattleActorChar battleActorChar && battleActorChar._0024ckC().Any((BattleGridInfo4Select p1) => p1.m_selectable))
 			{
 				return true;
 			}
@@ -846,132 +847,132 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return false;
 	}
 
-	public bool _0024ozc(ref ActorSkillBase _1)
+	public bool GetNextSkillByAll(ref ActorSkillBase p1)
 	{
-		if (_0024uzc())
+		if (IsExtraMove())
 		{
-			return _0024Ozc(ref _1);
+			return GetNextSkillByExtra(ref p1);
 		}
-		if (_0024lN >= _0024LN.Count)
-		{
-			return false;
-		}
-		_1 = _0024LN.get_Item(_0024lN++);
-		return true;
-	}
-
-	public bool _0024Ozc(ref ActorSkillBase _1)
-	{
-		if (_0024lN >= _0024mN.Count)
+		if (_0024QN >= _0024rN.Count)
 		{
 			return false;
 		}
-		_1 = _0024mN.get_Item(_0024lN++);
+		p1 = _0024rN.get_Item(_0024QN++);
 		return true;
 	}
 
-	public BattleGrid _0024CZc()
+	public bool GetNextSkillByExtra(ref ActorSkillBase p1)
 	{
-		List<BattleActorChar> list = _0024aaA();
-		if (!list.Any())
+		if (_0024QN >= _0024RN.Count)
 		{
-			DebugUtility._0024qdb("Move2EnemyActor cant found any enemy actor");
-			return _0024Vzc();
+			return false;
 		}
-		list.RemoveAll((BattleActorChar battleActorChar) => !m_compBasicCtx._0024GFC()._0024HiA(battleActorChar._0024FFC()));
-		if (!list.Any())
-		{
-			return _0024Vzc();
-		}
-		return _0024nZ(list);
+		p1 = _0024RN.get_Item(_0024QN++);
+		return true;
 	}
 
-	public BattleGrid _0024BZc()
+	public BattleGrid Move2EnemyActor()
 	{
-		List<BattleActorChar> list = _0024AaA(m_compBasicCtx._0024FFC());
+		List<BattleActorChar> list = _0024eaA();
 		if (!list.Any())
 		{
-			DebugUtility._0024qdb("Move2TeammateActor cant found any teammate actor");
-			return _0024Vzc();
+			DebugUtility._0024VDb("Move2EnemyActor cant found any enemy actor");
+			return GetCurrGrid();
 		}
-		return _0024nZ(list);
+		list.RemoveAll((BattleActorChar p1) => !m_compBasicCtx._0024cGC()._0024WiA(p1._0024bGC()));
+		if (!list.Any())
+		{
+			return GetCurrGrid();
+		}
+		return _0024rZ(list);
 	}
 
-	public BattleGrid _0024DZc()
+	public BattleGrid Move2TeammateActor()
 	{
-		IEnumerable<BattleGrid> enumerable = m_compMoveable._0024vpC();
-		IEnumerable<BattleGrid> enumerable2 = _0024haA(enumerable);
-		return _0024iaA(enumerable2).FirstOrDefault();
+		List<BattleActorChar> list = _0024EaA(m_compBasicCtx._0024bGC());
+		if (!list.Any())
+		{
+			DebugUtility._0024VDb("Move2TeammateActor cant found any teammate actor");
+			return GetCurrGrid();
+		}
+		return _0024rZ(list);
 	}
 
-	public bool _0024PaC(List<SkillCastPreview> _1)
+	public BattleGrid Move2MostFriendlyActor()
 	{
-		if (_0024EZ())
+		IEnumerable<BattleGrid> p = m_compMoveable._0024TqC();
+		IEnumerable<BattleGrid> p2 = _0024laA(p);
+		return _0024maA(p2).FirstOrDefault();
+	}
+
+	public bool GenerateSkillCastCmd(List<SkillCastPreview> p1)
+	{
+		if (_0024IZ())
 		{
 			return true;
 		}
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("GenerateSkillCastCmd skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("GenerateSkillCastCmd skillCastPreviews param is null or empty");
 			return false;
 		}
-		SkillCastPreview skillCastPreview = _1.First();
-		ActorSkillBase actorSkillBase = m_compSkill4Char._0024thC(skillCastPreview.m_skillId);
+		SkillCastPreview skillCastPreview = p1.First();
+		ActorSkillBase actorSkillBase = m_compSkill4Char._0024piC(skillCastPreview.m_skillId);
 		if (actorSkillBase == null)
 		{
-			DebugUtility._0024qdb("GenerateSkillCastCmd skill is null");
+			DebugUtility._0024VDb("GenerateSkillCastCmd skill is null");
 			return false;
 		}
-		if (actorSkillBase._0024JCA())
+		if (actorSkillBase._0024OCA())
 		{
-			return _0024raC(_1);
+			return GenerateCastPredictSkillCmd(p1);
 		}
-		return _0024fZ(_1);
+		return _0024jZ(p1);
 	}
 
-	public bool _0024fZ(List<SkillCastPreview> _1)
+	public bool _0024jZ(List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("GenerateSkillCastCmd skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("GenerateSkillCastCmd skillCastPreviews param is null or empty");
 			return false;
 		}
-		SkillCastPreview skillCastPreview = _1.First();
+		SkillCastPreview skillCastPreview = p1.First();
 		if (!m_skillCastPreviews.ContainsKey(skillCastPreview.m_key))
 		{
-			DebugUtility._0024qdb("GenerateSkillCastCmd skillCastPreviews first element invalid");
+			DebugUtility._0024VDb("GenerateSkillCastCmd skillCastPreviews first element invalid");
 			return false;
 		}
-		ActorSkillBase actorSkillBase = m_compSkill4Char._0024thC(_1.First().m_skillId);
+		ActorSkillBase actorSkillBase = m_compSkill4Char._0024piC(p1.First().m_skillId);
 		if (actorSkillBase == null)
 		{
-			DebugUtility._0024qdb("GenerateSkillCastCmd skill is null");
+			DebugUtility._0024VDb("GenerateSkillCastCmd skill is null");
 			return false;
 		}
 		if (m_genAIFightCmd != null)
 		{
-			DebugUtility._0024rdb("GenerateSkillCastCmd Is Already Generate Fight Command");
+			DebugUtility._0024WDb("GenerateSkillCastCmd Is Already Generate Fight Command");
 			return false;
 		}
-		BattleActorChar battleActorChar = actorSkillBase._0024ysC() as BattleActorChar;
+		BattleActorChar battleActorChar = actorSkillBase._0024WtC() as BattleActorChar;
 		Grid2D grid2D = ((skillCastPreview.m_selectGrid2 != null) ? skillCastPreview.m_selectGrid2._0024DH() : Grid2D.Null);
-		if (battleActorChar != null && battleActorChar._0024kIC())
+		if (battleActorChar != null && battleActorChar._0024gJC())
 		{
-			m_genAIFightCmd = FightCmdGenerator._0024jHb(battleActorChar._0024AFC(), skillCastPreview.m_skillId, skillCastPreview.m_selectGrid._0024DH(), grid2D);
+			m_genAIFightCmd = FightCmdGenerator._0024pib(battleActorChar._0024wgC(), skillCastPreview.m_skillId, skillCastPreview.m_selectGrid._0024DH(), grid2D);
 		}
 		else
 		{
-			m_genAIFightCmd = FightCmdGenerator._0024HHb(m_compBasicCtx._0024AFC(), skillCastPreview.m_stayGrid._0024DH(), skillCastPreview.m_skillId, skillCastPreview.m_selectGrid._0024DH(), grid2D);
+			m_genAIFightCmd = FightCmdGenerator._0024Nib(m_compBasicCtx._0024wgC(), skillCastPreview.m_stayGrid._0024DH(), skillCastPreview.m_skillId, skillCastPreview.m_selectGrid._0024DH(), grid2D);
 		}
 		return true;
 	}
 
-	public bool _0024jZc()
+	public bool ExistsEnemyActor()
 	{
-		BattleTeamType battleTeamType = m_compBasicCtx._0024gFC();
-		foreach (BattleActorChar item in m_env._0024qUC())
+		BattleTeamType p = m_compBasicCtx._0024BGC();
+		foreach (BattleActorChar item in m_env._0024QVC())
 		{
-			if (item._0024wI() && !BattleTeamTypeRelationship._0024GyA(item) && !BattleTeamTypeRelationship._0024HyA(item._0024GFC()._0024hHA(), battleTeamType))
+			if (item._0024wI() && !BattleTeamTypeRelationship._0024AYA(item) && !BattleTeamTypeRelationship._0024BYA(item._0024cGC()._0024VHA(), p))
 			{
 				return true;
 			}
@@ -979,12 +980,12 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return false;
 	}
 
-	public bool _0024JZc()
+	public bool ExistsTeammateActor()
 	{
-		int num = m_compBasicCtx._0024FFC();
-		foreach (BattleActorChar item in m_env._0024qUC())
+		int num = m_compBasicCtx._0024bGC();
+		foreach (BattleActorChar item in m_env._0024QVC())
 		{
-			if (item != m_owner && !BattleTeamTypeRelationship._0024GyA(item) && num == item._0024FFC())
+			if (item != m_owner && !BattleTeamTypeRelationship._0024AYA(item) && num == item._0024bGC())
 			{
 				return true;
 			}
@@ -992,12 +993,12 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return false;
 	}
 
-	public bool _0024kZc()
+	public bool ExistsFriendlyActor()
 	{
-		BattleTeamType battleTeamType = m_compBasicCtx._0024gFC();
-		foreach (BattleActorChar item in m_env._0024qUC())
+		BattleTeamType p = m_compBasicCtx._0024BGC();
+		foreach (BattleActorChar item in m_env._0024QVC())
 		{
-			if (item != m_owner && !BattleTeamTypeRelationship._0024GyA(item) && BattleTeamTypeRelationship._0024HyA(item._0024GFC()._0024hHA(), battleTeamType))
+			if (item != m_owner && !BattleTeamTypeRelationship._0024AYA(item) && BattleTeamTypeRelationship._0024BYA(item._0024cGC()._0024VHA(), p))
 			{
 				return true;
 			}
@@ -1005,27 +1006,27 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return false;
 	}
 
-	public List<BattleGrid> _0024gZc()
+	public List<BattleGrid> GetDestZoneGridsByTeam()
 	{
-		return m_compBasicCtx._0024GFC()._0024aiA();
+		return m_compBasicCtx._0024cGC()._0024OiA();
 	}
 
-	public int _0024GZc()
+	public int GetDependentHealthPercentByTeam()
 	{
-		return m_compBasicCtx._0024GFC()._0024uHA();
+		return m_compBasicCtx._0024cGC()._0024IiA();
 	}
 
-	public List<BattleActorChar> _0024hZc()
+	public List<BattleActorChar> GetTeamFirstAttackActors()
 	{
-		HashSet<BattleTeamType> hashSet = m_compBasicCtx._0024GFC()._0024CiA();
+		HashSet<BattleTeamType> hashSet = m_compBasicCtx._0024cGC()._0024riA();
 		if (!hashSet.Any())
 		{
 			return EnumerableEmptyRefs.EmptyActorChars;
 		}
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (BattleActorChar item in m_env._0024qUC())
+		foreach (BattleActorChar item in m_env._0024QVC())
 		{
-			if (item._0024wI() && !BattleTeamTypeRelationship._0024GyA(item) && hashSet.Contains(item._0024gFC()))
+			if (item._0024wI() && !BattleTeamTypeRelationship._0024AYA(item) && hashSet.Contains(item._0024BGC()))
 			{
 				list.Add(item);
 			}
@@ -1033,137 +1034,141 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	public BattleActorChar _0024HZc()
+	public BattleActorChar GetNearestEnemyActor()
 	{
-		List<BattleActorChar> list = _0024aaA();
-		return _0024XZ(list);
+		List<BattleActorChar> p = _0024eaA();
+		return _0024BaA(p);
 	}
 
-	public BattleActorChar _0024iZc()
+	public BattleActorChar GetNearestFriendlyActor()
 	{
-		List<BattleActorChar> list = _0024zZ();
-		return _0024XZ(list);
+		List<BattleActorChar> p = _0024daA();
+		return _0024BaA(p);
 	}
 
-	public BattleActorChar _0024IZc(BattleTeamType _1)
+	public BattleActorChar GetNearestActorByTeam(BattleTeamType p1)
 	{
-		List<BattleActorChar> list = _0024baA(_1);
-		return _0024XZ(list);
+		List<BattleActorChar> p2 = _0024faA(p1);
+		return _0024BaA(p2);
 	}
 
-	public bool _0024fZc(ActorSkillBase _1, BattleGrid _1, BattleActorChar _1, List<BattleActorChar> _1, ref List<SkillCastPreview> _1)
+	public bool CanCastSkill(ActorSkillBase p1, BattleGrid p2, BattleActorChar p3, List<BattleActorChar> p4, ref List<SkillCastPreview> p5)
 	{
-		if (_0024uzc())
+		if (IsExtraMove())
 		{
-			if (!_0024mN.Contains(_1))
+			if (!_0024RN.Contains(p1))
 			{
-				DebugUtility._0024qdb("CanCastSkill Extra skill is invalid");
+				DebugUtility._0024VDb("CanCastSkill Extra skill is invalid");
 				return false;
 			}
 		}
-		else if (!_0024LN.Contains(_1))
+		else if (!_0024rN.Contains(p1))
 		{
-			DebugUtility._0024qdb("CanCastSkill Normal skill is invalid");
+			DebugUtility._0024VDb("CanCastSkill Normal skill is invalid");
 			return false;
 		}
-		if (_1 != null && _1 != null && _1.Count != 0)
+		if (p3 != null && p4 != null && p4.Count != 0)
 		{
-			DebugUtility._0024qdb("CanCastSkill Actor And Actors is mutex");
+			DebugUtility._0024VDb("CanCastSkill Actor And Actors is mutex");
 			return false;
 		}
-		_0024XaA(_1);
-		List<SkillCastPreview> list = _0024eAA(_1._0024XsC(), _1);
-		if (_1 != null)
+		_0024BAA(p1);
+		List<SkillCastPreview> list = _0024iAA(p1._0024wtC(), p2);
+		if (p3 != null)
 		{
-			list = _0024caA(list, _1);
+			list = _0024gaA(list, p3);
 		}
-		if (_1 != null && _1.Count != 0 && _1._0024dCA())
+		if (p4 != null && p4.Count != 0 && p1._0024iCA())
 		{
-			list = _0024CaA(list, _1);
+			list = _0024GaA(list, p4);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_HealAndConvertSummon))
+		{
+			list = _0024abA(p1, list, p3: true, p4: true);
 		}
 		if (list == null || list.Count == 0)
 		{
 			return false;
 		}
-		_1 = list;
+		p5 = list;
 		return true;
 	}
 
-	public BattleGrid _0024Kzc()
+	public BattleGrid GetRandomBattleGridFromMaxCostBattleGrids()
 	{
-		_0024WaA();
+		_0024AAA();
 		int count = m_maxCostStayableGrids.Count;
 		switch (count)
 		{
 		case 0:
-			return _0024Vzc();
+			return GetCurrGrid();
 		case 1:
 			return m_maxCostStayableGrids.First();
 		default:
 		{
-			int index = m_env._0024Ged() % count;
+			int index = m_env._0024Ifd() % count;
 			return m_maxCostStayableGrids.get_Item(index);
 		}
 		}
 	}
 
-	public BattleActorChar _0024lzc(List<BattleActorChar> _1)
+	public BattleActorChar FindNearestActor(List<BattleActorChar> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FindNearestActor actors param is null or empty");
+			DebugUtility._0024VDb("FindNearestActor actors param is null or empty");
 			return null;
 		}
-		return _0024XZ(_1);
+		return _0024BaA(p1);
 	}
 
-	public void _0024Lzc()
+	public void UpdateTeamHatredActors()
 	{
-		m_compBasicCtx._0024GFC()._0024hiA();
+		m_compBasicCtx._0024cGC()._0024wiA();
 	}
 
-	public void _0024mzc()
+	public void UpdateTargetActors()
 	{
-		if (_0024CN == TeamMemberAIType.TeamMemberAIType_PursueAttack)
+		if (_0024iN == TeamMemberAIType.TeamMemberAIType_PursueAttack)
 		{
-			_0024FZ();
+			_0024JZ();
 		}
 	}
 
-	public List<BattleActorChar> _0024Pzc()
+	public List<BattleActorChar> GetTargetActors()
 	{
-		return _0024KN;
+		return _0024qN;
 	}
 
-	private void _0024FZ()
+	private void _0024JZ()
 	{
-		_0024KN.Clear();
-		foreach (BattleActorChar item in _0024aaA())
+		_0024qN.Clear();
+		foreach (BattleActorChar item in _0024eaA())
 		{
-			if (item._0024mgC(_0024JN) == null)
+			if (item._0024ihC(_0024pN) == null)
 			{
-				if (_0024kN)
+				if (_0024PN)
 				{
-					_0024KN.Add(item);
+					_0024qN.Add(item);
 				}
 			}
-			else if (!_0024kN)
+			else if (!_0024PN)
 			{
-				_0024KN.Add(item);
+				_0024qN.Add(item);
 			}
 		}
 	}
 
-	public BattleGrid _0024Mzc()
+	public BattleGrid GetSafeGrid()
 	{
-		List<BattleActorChar> list = _0024aaA();
+		List<BattleActorChar> list = _0024eaA();
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		foreach (BattleActorChar item in list)
 		{
-			foreach (BattleGrid item2 in from battleGridInfo4Select in item._0024rIC(item._0024SFC()._0024DH())
+			foreach (BattleGrid item2 in from battleGridInfo4Select in item._0024nJC(item._0024oGC()._0024DH())
 				select battleGridInfo4Select.m_battleGrid)
 			{
-				int key = item2._0024DH()._0024yEb();
+				int key = item2._0024DH()._0024eFb();
 				int value = 0;
 				dictionary.TryGetValue(key, out value);
 				dictionary.set_Item(key, value + 1);
@@ -1174,7 +1179,7 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		foreach (BattleGrid stayableGrid in m_stayableGrids)
 		{
 			int value2 = 0;
-			dictionary.TryGetValue(stayableGrid._0024DH()._0024yEb(), out value2);
+			dictionary.TryGetValue(stayableGrid._0024DH()._0024eFb(), out value2);
 			if (value2 < num)
 			{
 				list2.Clear();
@@ -1185,292 +1190,331 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 				list2.Add(stayableGrid);
 			}
 		}
-		List<BattleActorChar> list3 = _0024PZ(list);
-		IEnumerable<BattleGrid> source = _0024rZ(list2, list3);
+		List<BattleActorChar> p = _0024TZ(list);
+		IEnumerable<BattleGrid> source = _0024vZ(list2, p);
 		if (!source.Any())
 		{
-			return _0024Vzc();
+			return GetCurrGrid();
 		}
 		return source.First();
 	}
 
-	public int _0024nzc()
+	public int GetDependentHealthPercentByTeamMember()
 	{
-		return _0024HN;
+		return _0024nN;
 	}
 
-	public BattleTeamType _0024Nzc()
+	public BattleTeamType GetDependentBattleTeamTypeByTeamMember()
 	{
-		return _0024hN;
+		return _0024MN;
 	}
 
-	public TeamAIType _0024OaC()
+	public TeamAIType GetTeamAIType()
 	{
-		return m_compBasicCtx._0024GFC()._0024qHA();
+		return m_compBasicCtx._0024cGC()._0024EiA();
 	}
 
-	public TeamMemberAIType _0024paC()
+	public TeamMemberAIType GetTeamMemberAIType()
 	{
-		return _0024CN;
+		return _0024iN;
 	}
 
-	public void _0024LZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByHealthPercentHighest(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByHealthPercentHighest skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByHealthPercentHighest skillCastPreviews param is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024xZ(_0024BAA(_1), (BattleActorChar battleActorChar) => battleActorChar.GetHpPercent());
-		_1 = _0024daA(_1, list);
+		List<BattleActorChar> list = _0024baA(_0024FAA(p1), (BattleActorChar battleActorChar) => battleActorChar.GetHpPercent());
+		if (list.Count != 0)
+		{
+			p1 = _0024haA(p1, list);
+		}
 	}
 
-	public void _0024mZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByEffectableActorsExistsDebuffCountMax(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByEffectableActorsExistsDebuffCountMax skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByEffectableActorsExistsDebuffCountMax skillCastPreviews param is null or empty");
 			return;
 		}
-		Func<BattleActorChar, bool> func = (BattleActorChar battleActorChar) => battleActorChar._0024bhC(BufCategory.BufCategory_Weak);
-		_1 = _0024GaA(_1, func);
+		Func<BattleActorChar, bool> p2 = (BattleActorChar battleActorChar) => battleActorChar._0024xHC(BufCategory.BufCategory_Weak);
+		p1 = _0024KaA(p1, p2);
 	}
 
-	public void _0024MZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByEffectableActorsExistsBuffCountMax(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByEffectableActorsExistsBuffCountMax skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByEffectableActorsExistsBuffCountMax skillCastPreviews param is null or empty");
 			return;
 		}
-		Func<BattleActorChar, bool> func = (BattleActorChar battleActorChar) => battleActorChar._0024bhC(BufCategory.BufCategory_Enhance);
-		_1 = _0024GaA(_1, func);
+		Func<BattleActorChar, bool> p2 = (BattleActorChar battleActorChar) => battleActorChar._0024xHC(BufCategory.BufCategory_Enhance);
+		p1 = _0024KaA(p1, p2);
 	}
 
-	public void _0024nZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByEffectableActorsCountMax(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByEffectableActorsCountMax skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByEffectableActorsCountMax skillCastPreviews param is null or empty");
 		}
 		else
 		{
-			_1 = _0024GaA(_1);
+			p1 = _0024KaA(p1);
 		}
 	}
 
-	public void _0024NZc(int _1, ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByEffectableActorsHealthPercentLessCountMax(int p1, ref List<SkillCastPreview> p2)
 	{
-		if (_1 == null || !_1.Any())
+		if (p2 == null || !p2.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByEffectableActorsHealthPercentLessThanCountMax skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByEffectableActorsHealthPercentLessThanCountMax skillCastPreviews param is null or empty");
 			return;
 		}
-		_1 = _0024GaA(_1, (BattleActorChar battleActorChar) => battleActorChar.GetHpPercent() < _1);
+		p2 = _0024KaA(p2, (BattleActorChar battleActorChar) => battleActorChar.GetHpPercent() < p1);
 	}
 
-	public void _0024oZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByEffectableActorsExceptSelfCountMax(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByEffectableActorsHealthPercentLessThanCountMax skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByEffectableActorsHealthPercentLessThanCountMax skillCastPreviews param is null or empty");
 			return;
 		}
 		BattleActorChar owner = m_owner as BattleActorChar;
-		_1 = _0024GaA(_1, (BattleActorChar battleActorChar) => battleActorChar != owner);
+		p1 = _0024KaA(p1, (BattleActorChar battleActorChar) => battleActorChar != owner);
 	}
 
-	public void _0024OZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByEffectableActorsCountMin(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByEffectableActorsCountMin skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByEffectableActorsCountMin skillCastPreviews param is null or empty");
 		}
 		else
 		{
-			_1 = _0024gaA(_1);
+			p1 = _0024kaA(p1);
 		}
 	}
 
-	public void _0024pZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByActorArmorLowest(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorArmorLowest skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorArmorLowest skillCastPreviews param is null or empty");
 			return;
 		}
-		ActorSkillBase actorSkillBase = m_compSkill4Char._0024thC(_1.First().m_skillId);
+		ActorSkillBase actorSkillBase = m_compSkill4Char._0024piC(p1.First().m_skillId);
 		if (actorSkillBase == null)
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorArmorLowest skill is null");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorArmorLowest skill is null");
 		}
-		else if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Magic))
+		else if (actorSkillBase._0024vCA(SkillGroup.SkillGroup_Magic))
 		{
-			List<BattleActorChar> list = _0024WZ(_0024bAA(_1), (BattleActorChar battleActorChar) => (int)(long)battleActorChar._0024TfC());
-			_1 = _0024CaA(_1, list);
+			List<BattleActorChar> list = _0024AaA(_0024fAA(p1), (BattleActorChar battleActorChar) => (int)(long)battleActorChar._0024pgC());
+			if (list.Count != 0)
+			{
+				p1 = _0024GaA(p1, list);
+			}
 		}
-		else if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Physic))
+		else if (actorSkillBase._0024vCA(SkillGroup.SkillGroup_Physic))
 		{
-			List<BattleActorChar> list2 = _0024WZ(_0024bAA(_1), (BattleActorChar battleActorChar) => (int)(long)battleActorChar._0024SfC());
-			_1 = _0024CaA(_1, list2);
+			List<BattleActorChar> list2 = _0024AaA(_0024fAA(p1), (BattleActorChar battleActorChar) => (int)(long)battleActorChar._0024ogC());
+			if (list2.Count != 0)
+			{
+				p1 = _0024GaA(p1, list2);
+			}
 		}
 	}
 
-	public void _0024PZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByActorArmorHighest(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByArmorHighestActor skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByArmorHighestActor skillCastPreviews param is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024xZ(_0024bAA(_1), (BattleActorChar battleActorChar) => Math.Max((int)(long)battleActorChar._0024SfC(), (int)(long)battleActorChar._0024TfC()));
-		_1 = _0024CaA(_1, list);
+		List<BattleActorChar> list = _0024baA(_0024fAA(p1), (BattleActorChar battleActorChar) => Math.Max((int)(long)battleActorChar._0024ogC(), (int)(long)battleActorChar._0024pgC()));
+		if (list.Count != 0)
+		{
+			p1 = _0024GaA(p1, list);
+		}
 	}
 
-	public void _0024qZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByActorAttackHighest(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorAttackHighest skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorAttackHighest skillCastPreviews param is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024xZ(_0024bAA(_1), (BattleActorChar battleActorChar) => Math.Max((int)(long)battleActorChar.GetSpirit(), (int)(long)battleActorChar.GetAttack()));
-		_1 = _0024CaA(_1, list);
+		List<BattleActorChar> list = _0024baA(_0024fAA(p1), (BattleActorChar battleActorChar) => Math.Max((int)(long)battleActorChar.GetSpirit(), (int)(long)battleActorChar.GetAttack()));
+		if (list.Count != 0)
+		{
+			p1 = _0024GaA(p1, list);
+		}
 	}
 
-	public void _0024QZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByActorPhysicAttackHighest(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorAttackHighest skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorAttackHighest skillCastPreviews param is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024xZ(_0024bAA(_1), (BattleActorChar battleActorChar) => (int)(long)battleActorChar.GetAttack());
-		_1 = _0024CaA(_1, list);
+		List<BattleActorChar> list = _0024baA(_0024fAA(p1), (BattleActorChar battleActorChar) => (int)(long)battleActorChar.GetAttack());
+		if (list.Count != 0)
+		{
+			p1 = _0024GaA(p1, list);
+		}
 	}
 
-	public void _0024rZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByActorSpiritAttackHighest(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorAttackHighest skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorAttackHighest skillCastPreviews param is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024xZ(_0024bAA(_1), (BattleActorChar battleActorChar) => (int)(long)battleActorChar.GetSpirit());
-		_1 = _0024CaA(_1, list);
-	}
-
-	public void _0024RZc(ref List<SkillCastPreview> _1)
-	{
-		if (_1 == null || !_1.Any())
+		List<BattleActorChar> list = _0024baA(_0024fAA(p1), (BattleActorChar battleActorChar) => (int)(long)battleActorChar.GetSpirit());
+		if (list.Count != 0)
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorDistanceShortest skillCastPreviews param is null or empty");
-		}
-		else if (!_1.All((SkillCastPreview skillCastPreview) => skillCastPreview.m_isSelectSelfAsTarget))
-		{
-			List<BattleActorChar> list = _0024BAA(_1);
-			List<BattleActorChar> list2 = _0024PZ(list);
-			_1 = _0024daA(_1, list2);
+			p1 = _0024GaA(p1, list);
 		}
 	}
 
-	public void _0024sZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByActorDistanceShortest(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorDistanceLongest skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorDistanceShortest skillCastPreviews param is null or empty");
 		}
-		else if (!_1.All((SkillCastPreview skillCastPreview) => skillCastPreview.m_isSelectSelfAsTarget))
+		else if (!p1.All((SkillCastPreview skillCastPreview) => skillCastPreview.m_isSelectSelfAsTarget))
 		{
-			List<BattleActorChar> list = _0024BAA(_1);
-			List<BattleActorChar> list2 = _0024OZ(list);
-			_1 = _0024daA(_1, list2);
+			List<BattleActorChar> p2 = _0024FAA(p1);
+			List<BattleActorChar> list = _0024TZ(p2);
+			if (list.Count != 0)
+			{
+				p1 = _0024haA(p1, list);
+			}
 		}
 	}
 
-	public void _0024SZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByActorDistanceLongest(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorDebuffCountMax skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorDistanceLongest skillCastPreviews param is null or empty");
+		}
+		else if (!p1.All((SkillCastPreview skillCastPreview) => skillCastPreview.m_isSelectSelfAsTarget))
+		{
+			List<BattleActorChar> p2 = _0024FAA(p1);
+			List<BattleActorChar> list = _0024SZ(p2);
+			if (list.Count != 0)
+			{
+				p1 = _0024haA(p1, list);
+			}
+		}
+	}
+
+	public void FilterSkillCastPreviewsByActorDebuffCountMax(ref List<SkillCastPreview> p1)
+	{
+		if (p1 == null || !p1.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorDebuffCountMax skillCastPreviews param is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024xZ(_0024bAA(_1), (BattleActorChar battleActorChar) => battleActorChar._0024BhC(BufCategory.BufCategory_Weak));
-		_1 = _0024CaA(_1, list);
+		List<BattleActorChar> list = _0024baA(_0024fAA(p1), (BattleActorChar battleActorChar) => battleActorChar._0024XHC(BufCategory.BufCategory_Weak));
+		if (list.Count != 0)
+		{
+			p1 = _0024GaA(p1, list);
+		}
 	}
 
-	public void _0024tZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByActorBuffCountMax(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorBuffCountMax skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorBuffCountMax skillCastPreviews param is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024xZ(_0024bAA(_1), (BattleActorChar battleActorChar) => battleActorChar._0024BhC(BufCategory.BufCategory_Enhance));
-		_1 = _0024CaA(_1, list);
+		List<BattleActorChar> list = _0024baA(_0024fAA(p1), (BattleActorChar battleActorChar) => battleActorChar._0024XHC(BufCategory.BufCategory_Enhance));
+		if (list.Count != 0)
+		{
+			p1 = _0024GaA(p1, list);
+		}
 	}
 
-	public void _0024TZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByActorRestraint(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByRestraint skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByRestraint skillCastPreviews param is null or empty");
 			return;
 		}
-		ActorSkillBase actorSkillBase = m_compSkill4Char._0024thC(_1.First().m_skillId);
+		ActorSkillBase actorSkillBase = m_compSkill4Char._0024piC(p1.First().m_skillId);
 		if (actorSkillBase == null)
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByRestraint skill is null");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByRestraint skill is null");
 			return;
 		}
-		List<BattleActorChar> list = _0024uZ(_0024BAA(_1), actorSkillBase);
+		List<BattleActorChar> list = _0024yZ(_0024FAA(p1), actorSkillBase);
 		if (list.Any())
 		{
-			_1 = _0024daA(_1, list);
+			p1 = _0024haA(p1, list);
 		}
 	}
 
-	public void _0024uZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByActorHpValueMin(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorHpValueMin skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorHpValueMin skillCastPreviews param is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024WZ(_0024BAA(_1), (BattleActorChar battleActorChar) => battleActorChar._0024zFC());
-		_1 = _0024daA(_1, list);
+		List<BattleActorChar> list = _0024AaA(_0024FAA(p1), (BattleActorChar battleActorChar) => battleActorChar._0024UGC());
+		if (list.Count != 0)
+		{
+			p1 = _0024haA(p1, list);
+		}
 	}
 
-	public void _0024UZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByActorHpValueMax(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorHpValueMax skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorHpValueMax skillCastPreviews param is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024xZ(_0024BAA(_1), (BattleActorChar battleActorChar) => battleActorChar._0024zFC());
-		_1 = _0024daA(_1, list);
+		List<BattleActorChar> list = _0024baA(_0024FAA(p1), (BattleActorChar battleActorChar) => battleActorChar._0024UGC());
+		if (list.Count != 0)
+		{
+			p1 = _0024haA(p1, list);
+		}
 	}
 
-	public void _0024yZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsBySpecialRestraint(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsBySpecialRestraint skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsBySpecialRestraint skillCastPreviews param is null or empty");
 			return;
 		}
-		ActorSkillBase actorSkillBase = m_compSkill4Char._0024thC(_1.First().m_skillId);
+		ActorSkillBase actorSkillBase = m_compSkill4Char._0024piC(p1.First().m_skillId);
 		if (actorSkillBase == null)
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsBySpecialRestraint skill is null");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsBySpecialRestraint skill is null");
 		}
 		else
 		{
-			if (actorSkillBase._0024SCA() != AITargetFlag.AITargetFlag_AttackFly && !m_owner._0024TsC()._0024AhC(BufCategory.BufCategory_AIAttackFly))
+			if (actorSkillBase._0024XCA() != AITargetFlag.AITargetFlag_AttackFly && !m_owner._0024stC()._0024WHC(BufCategory.BufCategory_AIAttackFly))
 			{
 				return;
 			}
-			List<BattleActorChar> list = _0024BAA(_1);
+			List<BattleActorChar> list = _0024FAA(p1);
 			List<BattleActorChar> list2 = new List<BattleActorChar>();
 			foreach (BattleActorChar item in list)
 			{
@@ -1481,22 +1525,22 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 			}
 			if (list2.Any())
 			{
-				_1 = _0024daA(_1, list2);
+				p1 = _0024haA(p1, list2);
 			}
 		}
 	}
 
-	public void _0024daC(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByNonFightBack(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByNonFightBack skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByNonFightBack skillCastPreviews param is null or empty");
 			return;
 		}
 		List<SkillCastPreview> list = null;
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
-			if (!item._0024MbA())
+			if (!item._0024QbA())
 			{
 				if (list == null)
 				{
@@ -1507,100 +1551,100 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		}
 		if (list != null)
 		{
-			_1 = list;
+			p1 = list;
 		}
 	}
 
-	public void _0024DaC(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByNonActorRestraint(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByNonActorRestraint skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByNonActorRestraint skillCastPreviews param is null or empty");
 			return;
 		}
-		ActorSkillBase actorSkillBase = m_compSkill4Char._0024thC(_1.First().m_skillId);
+		ActorSkillBase actorSkillBase = m_compSkill4Char._0024piC(p1.First().m_skillId);
 		if (actorSkillBase == null)
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByNonActorRestraint skill is null");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByNonActorRestraint skill is null");
 			return;
 		}
-		List<BattleActorChar> list = _0024UZ(_0024BAA(_1), actorSkillBase);
+		List<BattleActorChar> list = _0024YZ(_0024FAA(p1), actorSkillBase);
 		if (list.Any())
 		{
-			_1 = _0024daA(_1, list);
+			p1 = _0024haA(p1, list);
 		}
 	}
 
-	public int _0024eaC()
+	public int GetCurrHealthPercent()
 	{
-		return m_owner._0024tsC().GetHpPercent();
+		return m_owner._0024RtC().GetHpPercent();
 	}
 
-	public int _0024EaC(ActorSkillBase _1)
+	public int GetSkillId(ActorSkillBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			DebugUtility._0024qdb("GetSkillId skill is null");
+			DebugUtility._0024VDb("GetSkillId skill is null");
 			return 0;
 		}
-		return _1._0024XsC();
+		return p1._0024wtC();
 	}
 
-	public AITargetFlag _0024faC(ActorSkillBase _1)
+	public AITargetFlag GetSkillAITargetFlag(ActorSkillBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			DebugUtility._0024qdb("GetSkillAITargetFlag skill is null");
+			DebugUtility._0024VDb("GetSkillAITargetFlag skill is null");
 			return AITargetFlag.AITargetFlag_None;
 		}
-		return _1._0024SCA();
+		return p1._0024XCA();
 	}
 
-	public bool _0024FaC(bool _1, ref List<SkillCastPreview> _1)
+	public bool FilterSkillCastPreviewsByKillActor(bool p1, ref List<SkillCastPreview> p2)
 	{
-		if (_1 == null || !_1.Any())
+		if (p2 == null || !p2.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByKillActor skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByKillActor skillCastPreviews param is null or empty");
 			return false;
 		}
-		ActorSkillBase actorSkillBase = m_compSkill4Char._0024thC(_1.First().m_skillId);
+		ActorSkillBase actorSkillBase = m_compSkill4Char._0024piC(p2.First().m_skillId);
 		if (actorSkillBase == null)
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByKillActor skill is null");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByKillActor skill is null");
 			return false;
 		}
 		if (!(actorSkillBase is ActorSkillNormalAttackBase actorSkillNormalAttackBase))
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByKillActor skill is not ActorSkillNormalAttackBase");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByKillActor skill is not ActorSkillNormalAttackBase");
 			return false;
 		}
-		List<BattleActorChar> list = _0024BAA(_1);
+		List<BattleActorChar> list = _0024FAA(p2);
 		List<BattleActorChar> list2 = new List<BattleActorChar>();
 		foreach (BattleActorChar item in list)
 		{
-			actorSkillNormalAttackBase._0024mhA(item, out var _2, out var _, out var _, out var _, out var _, out var _, out var _, out var _, out var _, out var _, out var _);
-			if (item.GetCurrHp() + item._0024XjC() <= _2 && !list2.Contains(item))
+			actorSkillNormalAttackBase._0024AHA(item, out var p3, out var _, out var _, out var _, out var _, out var _, out var _, out var _, out var _, out var _, out var _);
+			if (item.GetCurrHp() + item._0024VkC() <= p3 && !list2.Contains(item))
 			{
 				list2.Add(item);
 			}
 		}
 		if (!list2.Any())
 		{
-			return _1;
+			return p1;
 		}
-		_1 = _0024daA(_1, list2);
+		p2 = _0024haA(p2, list2);
 		return true;
 	}
 
-	public void _0024vZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByExceptSelf(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByExceptSelf skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByExceptSelf skillCastPreviews param is null or empty");
 			return;
 		}
 		List<SkillCastPreview> list = new List<SkillCastPreview>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
 			if (!item.m_isSelectSelfAsTarget)
 			{
@@ -1609,97 +1653,97 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		}
 		if (list.Any())
 		{
-			_1 = list;
+			p1 = list;
 		}
 	}
 
-	public void _0024VZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsBySelectGridNearestThenNearestEnemyActor(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsBySelectGridNearestThenNearestEnemyActor skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsBySelectGridNearestThenNearestEnemyActor skillCastPreviews param is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024aaA();
+		List<BattleActorChar> list = _0024eaA();
 		if (list.Any())
 		{
-			IEnumerable<BattleGrid> enumerable = _0024lZ(_1);
-			List<BattleActorChar> list2 = _0024PZ(list);
-			enumerable = _0024QZ(enumerable, list2);
-			_1 = _0024FaA(_1, enumerable);
-			_1 = _0024faA(_1);
+			IEnumerable<BattleGrid> p2 = _0024pZ(p1);
+			List<BattleActorChar> p3 = _0024TZ(list);
+			p2 = _0024UZ(p2, p3);
+			p1 = _0024JaA(p1, p2);
+			p1 = _0024jaA(p1);
 		}
 		else
 		{
-			_1 = _0024eaA(_1);
+			p1 = _0024iaA(p1);
 		}
 	}
 
-	public bool _0024wZc(ref List<SkillCastPreview> _1)
+	public bool FilterSkillCastPreviewsBySelectGridMostEnemyNearestFriendlyActor(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsBySelectGridMostEnemyNearestFriendlyActor skillCastPreviews params is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsBySelectGridMostEnemyNearestFriendlyActor skillCastPreviews params is null or empty");
 			return false;
 		}
-		if (!_0024aaA().Any())
+		if (!_0024eaA().Any())
 		{
 			return false;
 		}
-		IEnumerable<BattleGrid> enumerable = _0024lZ(_1);
-		UTuple<IEnumerable<BattleGrid>, int> uTuple = _0024HaA(enumerable);
+		IEnumerable<BattleGrid> p2 = _0024pZ(p1);
+		UTuple<IEnumerable<BattleGrid>, int> uTuple = _0024LaA(p2);
 		if (uTuple.Item2 <= 0)
 		{
 			return false;
 		}
-		enumerable = uTuple.Item1;
-		List<BattleActorChar> list = _0024zZ();
+		p2 = uTuple.Item1;
+		List<BattleActorChar> list = _0024daA();
 		if (list.Any())
 		{
-			enumerable = _0024QZ(enumerable, list);
+			p2 = _0024UZ(p2, list);
 		}
-		_1 = _0024FaA(_1, enumerable);
+		p1 = _0024JaA(p1, p2);
 		return true;
 	}
 
-	public bool _0024WZc(ref List<SkillCastPreview> _1)
+	public bool FilterSkillCastPreviewsBySelectGridMostFriendlyNearestEnemyActor(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsBySelectGridMostEnemyNearestFriendlyActor skillCastPreviews params is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsBySelectGridMostEnemyNearestFriendlyActor skillCastPreviews params is null or empty");
 			return false;
 		}
-		if (!_0024ZZ().Any())
+		if (!_0024DaA().Any())
 		{
 			return false;
 		}
-		IEnumerable<BattleGrid> enumerable = _0024lZ(_1);
-		enumerable = _0024haA(enumerable);
-		List<BattleActorChar> list = _0024aaA();
+		IEnumerable<BattleGrid> p2 = _0024pZ(p1);
+		p2 = _0024laA(p2);
+		List<BattleActorChar> list = _0024eaA();
 		if (list.Any())
 		{
-			enumerable = _0024QZ(enumerable, list);
+			p2 = _0024UZ(p2, list);
 		}
-		_1 = _0024FaA(_1, enumerable);
+		p1 = _0024JaA(p1, p2);
 		return true;
 	}
 
-	public void _0024xZc(List<CareerType> _1, ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByCareerTypes(List<CareerType> p1, ref List<SkillCastPreview> p2)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByCareerTypes careerTypes params is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByCareerTypes careerTypes params is null or empty");
 			return;
 		}
-		foreach (CareerType item in _1)
+		foreach (CareerType item in p1)
 		{
 			List<SkillCastPreview> list = new List<SkillCastPreview>();
-			foreach (SkillCastPreview item2 in _1)
+			foreach (SkillCastPreview item2 in p2)
 			{
 				if (!item2.m_isSelectSelfAsTarget)
 				{
 					BattleActorChar battleActorChar = item2.m_selectGrid._0024JH();
-					if (battleActorChar != null && battleActorChar._0024eFC() == item)
+					if (battleActorChar != null && battleActorChar._0024ZgC() == item)
 					{
 						list.Add(item2);
 					}
@@ -1707,238 +1751,237 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 			}
 			if (list.Any())
 			{
-				_1 = list;
+				p2 = list;
 				break;
 			}
 		}
 	}
 
-	public string _0024XZc()
+	public string GetCurrentBtName()
 	{
 		return m_currentBtName;
 	}
 
-	public void _0024YZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByStayGridMostFriendlyActorNearestEnemy(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByStayGridMostFriendly skillCastPreviews params is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByStayGridMostFriendly skillCastPreviews params is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024zZ();
+		List<BattleActorChar> list = _0024daA();
 		if (list.Any())
 		{
-			IEnumerable<BattleGrid> enumerable = _0024kZ(_1);
-			IList<BattleActorChar> source = _0024mZ(_1);
+			IEnumerable<BattleGrid> p2 = _0024oZ(p1);
+			IList<BattleActorChar> source = _0024qZ(p1);
 			if (Enumerable.Count(source) == 1 && source.First() == m_owner)
 			{
-				List<BattleActorChar> list2 = _0024PZ(list);
-				enumerable = _0024QZ(enumerable, list2);
+				List<BattleActorChar> p3 = _0024TZ(list);
+				p2 = _0024UZ(p2, p3);
 			}
 			else
 			{
-				enumerable = _0024haA(enumerable);
-				enumerable = _0024iaA(enumerable);
+				p2 = _0024laA(p2);
+				p2 = _0024maA(p2);
 			}
-			_1 = _0024DaA(_1, enumerable);
-			_1 = _0024faA(_1);
+			p1 = _0024HaA(p1, p2);
+			p1 = _0024jaA(p1);
 		}
 		else
 		{
-			List<BattleActorChar> list3 = _0024aaA();
-			if (list3.Any())
+			List<BattleActorChar> list2 = _0024eaA();
+			if (list2.Any())
 			{
-				List<BattleActorChar> list4 = _0024PZ(list3);
-				IEnumerable<BattleGrid> enumerable2 = _0024kZ(_1);
-				enumerable2 = _0024QZ(enumerable2, list4);
-				_1 = _0024DaA(_1, enumerable2);
-				_1 = _0024faA(_1);
+				List<BattleActorChar> p4 = _0024TZ(list2);
+				IEnumerable<BattleGrid> p5 = _0024oZ(p1);
+				p5 = _0024UZ(p5, p4);
+				p1 = _0024HaA(p1, p5);
+				p1 = _0024jaA(p1);
 			}
 			else
 			{
-				_1 = _0024eaA(_1);
+				p1 = _0024iaA(p1);
 			}
 		}
 	}
 
-	public void _0024zZc(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByStayGridMostFriendlyActorNearestFriendly(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByStayGridMostFriendly skillCastPreviews params is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByStayGridMostFriendly skillCastPreviews params is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024zZ();
+		List<BattleActorChar> list = _0024daA();
 		if (list.Any())
 		{
-			IEnumerable<BattleGrid> enumerable = _0024kZ(_1);
-			IList<BattleActorChar> source = _0024mZ(_1);
+			IEnumerable<BattleGrid> p2 = _0024oZ(p1);
+			IList<BattleActorChar> source = _0024qZ(p1);
 			if (Enumerable.Count(source) == 1 && source.First() == m_owner)
 			{
-				List<BattleActorChar> list2 = _0024PZ(list);
-				enumerable = _0024QZ(enumerable, list2);
+				List<BattleActorChar> p3 = _0024TZ(list);
+				p2 = _0024UZ(p2, p3);
 			}
 			else
 			{
-				enumerable = _0024haA(enumerable);
-				List<BattleActorChar> list3 = _0024PZ(list);
-				enumerable = _0024QZ(enumerable, list3);
+				p2 = _0024laA(p2);
+				List<BattleActorChar> p4 = _0024TZ(list);
+				p2 = _0024UZ(p2, p4);
 			}
-			_1 = _0024DaA(_1, enumerable);
-			_1 = _0024faA(_1);
+			p1 = _0024HaA(p1, p2);
+			p1 = _0024jaA(p1);
 		}
 		else
 		{
-			List<BattleActorChar> list4 = _0024aaA();
-			if (list4.Any())
+			List<BattleActorChar> list2 = _0024eaA();
+			if (list2.Any())
 			{
-				List<BattleActorChar> list5 = _0024PZ(list4);
-				IEnumerable<BattleGrid> enumerable2 = _0024kZ(_1);
-				enumerable2 = _0024QZ(enumerable2, list5);
-				_1 = _0024DaA(_1, enumerable2);
-				_1 = _0024faA(_1);
+				List<BattleActorChar> p5 = _0024TZ(list2);
+				IEnumerable<BattleGrid> p6 = _0024oZ(p1);
+				p6 = _0024UZ(p6, p5);
+				p1 = _0024HaA(p1, p6);
+				p1 = _0024jaA(p1);
 			}
 			else
 			{
-				_1 = _0024eaA(_1);
+				p1 = _0024iaA(p1);
 			}
 		}
 	}
 
-	public void _0024ZZc(int _1, ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByStayGridExistsFacilitie(int p1, ref List<SkillCastPreview> p2)
 	{
-		if (_1 == null || !_1.Any())
+		if (p2 == null || !p2.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByStayGridMostFriendly skillCastPreviews params is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByStayGridMostFriendly skillCastPreviews params is null or empty");
 			return;
 		}
-		IEnumerable<BattleGrid> enumerable = _0024KZ(_1, (BattleGrid battleGrid) => battleGrid._0024oH() != null && battleGrid._0024oH().FacilitieId == _1);
+		IEnumerable<BattleGrid> enumerable = _0024OZ(p2, (BattleGrid battleGrid) => battleGrid._0024oH() != null && battleGrid._0024oH().FacilitieId == p1);
 		if (enumerable.Any())
 		{
-			_1 = _0024DaA(_1, enumerable);
+			p2 = _0024HaA(p2, enumerable);
 		}
 	}
 
-	public void _0024aaC(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByStayGridMoveGridCountMax(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByStayGridMoveGridCountMax skillCastPreviews params is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByStayGridMoveGridCountMax skillCastPreviews params is null or empty");
 		}
-		else if (_0024aaA().Any())
+		else if (_0024eaA().Any())
 		{
-			IEnumerable<BattleGrid> enumerable = _0024kZ(_1);
-			enumerable = _0024RZ(enumerable);
-			_1 = _0024DaA(_1, enumerable);
-			_1 = _0024faA(_1);
+			IEnumerable<BattleGrid> p2 = _0024oZ(p1);
+			p2 = _0024VZ(p2);
+			p1 = _0024HaA(p1, p2);
+			p1 = _0024jaA(p1);
 		}
 		else
 		{
-			_1 = _0024eaA(_1);
+			p1 = _0024iaA(p1);
 		}
 	}
 
-	public void _0024AaC(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByStayGridNearestTheNearestEnemyActor(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByStayGridNearestTheNearestEnemyActor skillCastPreviews params is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByStayGridNearestTheNearestEnemyActor skillCastPreviews params is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024aaA();
+		List<BattleActorChar> list = _0024eaA();
 		if (list.Any())
 		{
-			List<BattleActorChar> list2 = _0024PZ(list);
-			IEnumerable<BattleGrid> enumerable = _0024kZ(_1);
-			enumerable = _0024QZ(enumerable, list2);
-			_1 = _0024DaA(_1, enumerable);
-			_1 = _0024faA(_1);
+			List<BattleActorChar> p2 = _0024TZ(list);
+			IEnumerable<BattleGrid> p3 = _0024oZ(p1);
+			p3 = _0024UZ(p3, p2);
+			p1 = _0024HaA(p1, p3);
+			p1 = _0024jaA(p1);
 		}
 		else
 		{
-			_1 = _0024eaA(_1);
+			p1 = _0024iaA(p1);
 		}
 	}
 
-	public void _0024baC(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByStayGridNearestTheNearestTeammateActor(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByStayGridNearestTheNearestEnemyActor skillCastPreviews params is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByStayGridNearestTheNearestEnemyActor skillCastPreviews params is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024AaA(m_compBasicCtx._0024FFC());
+		List<BattleActorChar> list = _0024EaA(m_compBasicCtx._0024bGC());
 		if (list.Any())
 		{
-			IEnumerable<BattleGrid> enumerable = _0024kZ(_1);
-			enumerable = _0024QZ(enumerable, list);
-			_1 = _0024DaA(_1, enumerable);
-			_1 = _0024faA(_1);
+			IEnumerable<BattleGrid> p2 = _0024oZ(p1);
+			p2 = _0024UZ(p2, list);
+			p1 = _0024HaA(p1, p2);
+			p1 = _0024jaA(p1);
 		}
 		else
 		{
-			_0024BaC(ref _1);
+			FilterSkillCastPreviewsByStayGridNearestThenNearestFriendlyActor(ref p1);
 		}
 	}
 
-	public void _0024BaC(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByStayGridNearestThenNearestFriendlyActor(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByStayGridNearestThenNearestFriendlyActor skillCastPreviews params is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByStayGridNearestThenNearestFriendlyActor skillCastPreviews params is null or empty");
 			return;
 		}
-		IEnumerable<BattleGrid> enumerable = _0024kZ(_1);
-		List<BattleActorChar> list = _0024zZ();
+		IEnumerable<BattleGrid> p2 = _0024oZ(p1);
+		List<BattleActorChar> list = _0024daA();
 		if (list.Any())
 		{
-			enumerable = _0024QZ(enumerable, list);
-			_1 = _0024DaA(_1, enumerable);
-			_1 = _0024faA(_1);
+			p2 = _0024UZ(p2, list);
+			p1 = _0024HaA(p1, p2);
+			p1 = _0024jaA(p1);
 			return;
 		}
-		List<BattleActorChar> list2 = _0024aaA();
+		List<BattleActorChar> list2 = _0024eaA();
 		if (list2.Any())
 		{
-			enumerable = _0024QZ(enumerable, list2);
-			_1 = _0024DaA(_1, enumerable);
-			_1 = _0024faA(_1);
+			p2 = _0024UZ(p2, list2);
+			p1 = _0024HaA(p1, p2);
+			p1 = _0024jaA(p1);
 		}
 		else
 		{
-			_1 = _0024eaA(_1);
+			p1 = _0024iaA(p1);
 		}
 	}
 
-	public void _0024caC(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByStayGridFarthestNormalAttack2EnemyActor(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByStayGridFarthestNormalAttack2EnemyActor skillCastPreviews params is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByStayGridFarthestNormalAttack2EnemyActor skillCastPreviews params is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024aaA();
+		List<BattleActorChar> list = _0024eaA();
 		if (list.Any())
 		{
-			IEnumerable<BattleGrid> enumerable = _0024kZ(_1);
-			IEnumerable<BattleGrid> enumerable2 = _0024gZ(enumerable);
-			enumerable = ((!enumerable2.Any()) ? _0024QZ(enumerable, list) : enumerable2);
-			_1 = _0024DaA(_1, enumerable);
-			_1 = _0024faA(_1);
+			IEnumerable<BattleGrid> p2 = _0024oZ(p1);
+			IEnumerable<BattleGrid> enumerable = _0024kZ(p2);
+			p1 = _0024HaA(p2: (!enumerable.Any()) ? _0024UZ(p2, list) : enumerable, p1: p1);
+			p1 = _0024jaA(p1);
 		}
 		else
 		{
-			_1 = _0024eaA(_1);
+			p1 = _0024iaA(p1);
 		}
 	}
 
-	private IEnumerable<BattleGrid> _0024gZ(IEnumerable<BattleGrid> _1)
+	private IEnumerable<BattleGrid> _0024kZ(IEnumerable<BattleGrid> p1)
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
 		int num = int.MinValue;
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p1)
 		{
-			foreach (BattleGrid item2 in from battleGridInfo4Select in m_compSkill4Char._0024rIC(item._0024DH())
+			foreach (BattleGrid item2 in from battleGridInfo4Select in m_compSkill4Char._0024nJC(item._0024DH())
 				where battleGridInfo4Select.m_selectable
 				select battleGridInfo4Select.m_battleGrid)
 			{
@@ -1957,511 +2000,104 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	public void _0024CaC(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByStayGridFarthestTheNearestEnemyActor(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByStayGridFarthestTheNearestEnemyActor skillCastPreviews params is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByStayGridFarthestTheNearestEnemyActor skillCastPreviews params is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024aaA();
+		List<BattleActorChar> list = _0024eaA();
 		if (list.Any())
 		{
-			IEnumerable<BattleGrid> enumerable = _0024kZ(_1);
-			List<BattleActorChar> list2 = _0024PZ(list);
-			enumerable = _0024rZ(enumerable, list2);
-			_1 = _0024DaA(_1, enumerable);
-			_1 = _0024faA(_1);
+			IEnumerable<BattleGrid> p2 = _0024oZ(p1);
+			List<BattleActorChar> p3 = _0024TZ(list);
+			p2 = _0024vZ(p2, p3);
+			p1 = _0024HaA(p1, p2);
+			p1 = _0024jaA(p1);
 		}
 		else
 		{
-			_1 = _0024eaA(_1);
+			p1 = _0024iaA(p1);
 		}
 	}
 
-	public void _0024gaC(ref List<SkillCastPreview> _1)
+	public void FilterSkillCastPreviewsByActorHealthPercentLowest(ref List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorHealthPercentLowest skillCastPreviews param is null or empty");
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorHealthPercentLowest skillCastPreviews param is null or empty");
 			return;
 		}
-		List<BattleActorChar> list = _0024WZ(_0024BAA(_1), (BattleActorChar battleActorChar) => battleActorChar.GetHpPercent());
-		_1 = _0024daA(_1, list);
+		List<BattleActorChar> list = _0024AaA(_0024FAA(p1), (BattleActorChar battleActorChar) => battleActorChar.GetHpPercent());
+		if (list.Count != 0)
+		{
+			p1 = _0024haA(p1, list);
+		}
 	}
 
-	public bool _0024GaC(bool _1, ref List<SkillCastPreview> _1)
+	public bool FilterSkillCastPreviewsByHealAndConvertSummonFriendlyTargets(ActorSkillBase p1, ref List<SkillCastPreview> p2)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || p2 == null || p2.Count == 0)
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorExistsCoolDownSkill skillCastPreviews param is null or empty");
 			return false;
 		}
-		IEnumerable<BattleActorChar> enumerable = _0024bAA(_1);
-		IEnumerable<BattleActorChar> enumerable2 = _0024vZ(enumerable);
-		if (enumerable2 == null)
+		if (p1._0024vCA(SkillGroup.SkillGroup_HealAndConvertSummon))
 		{
-			return _1;
+			p2 = _0024abA(p1, p2, p3: true, p4: false);
 		}
-		_1 = _0024CaA(_1, enumerable2);
-		return true;
+		return p2.Count > 0;
 	}
 
-	public bool _0024haC(bool _1, ref List<SkillCastPreview> _1)
+	public bool FilterSkillCastPreviewsByConvertibleSummon(ActorSkillBase p1, ref List<SkillCastPreview> p2)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1._0024vCA(SkillGroup.SkillGroup_HealAndConvertSummon) || p2 == null || p2.Count == 0)
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorExistsDebuff skillCastPreviews param is null or empty");
 			return false;
 		}
-		IEnumerable<BattleActorChar> enumerable = _0024bAA(_1);
-		IEnumerable<BattleActorChar> enumerable2 = _0024VZ(enumerable);
-		if (enumerable2 == null)
-		{
-			return _1;
-		}
-		_1 = _0024CaA(_1, enumerable2);
-		return true;
+		p2 = _0024abA(p1, p2, p3: false, p4: true);
+		return p2.Count > 0;
 	}
 
-	public bool _0024HaC(bool _1, ref List<SkillCastPreview> _1)
+	private List<SkillCastPreview> _0024abA(ActorSkillBase p1, List<SkillCastPreview> p2, bool p3, bool p4)
 	{
-		if (_1 == null || !_1.Any())
+		List<SkillCastPreview> list = new List<SkillCastPreview>();
+		if (p2 == null)
 		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorExistsBuff skillCastPreviews param is null or empty");
-			return false;
+			return list;
 		}
-		IEnumerable<BattleActorChar> enumerable = _0024bAA(_1);
-		IEnumerable<BattleActorChar> enumerable2 = _0024wZ(enumerable);
-		if (enumerable2 == null)
+		foreach (SkillCastPreview item in p2)
 		{
-			return _1;
-		}
-		_1 = _0024CaA(_1, enumerable2);
-		return true;
-	}
-
-	public bool _0024iaC(int _1, bool _1, ref List<SkillCastPreview> _1)
-	{
-		if (_1 == null || !_1.Any())
-		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByEffectableActorCountGreaterThan skillCastPreviews param is null or empty");
-			return false;
-		}
-		List<SkillCastPreview> list = _0024YZ(_1, _1);
-		if (!list.Any())
-		{
-			return _1;
-		}
-		_1 = list;
-		return true;
-	}
-
-	public bool _0024IaC(int _1, bool _1, ref List<SkillCastPreview> _1)
-	{
-		if (_1 == null || !_1.Any())
-		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByEffectableActorExistSkillInCDCountGreaterThan skillCastPreviews param is null or empty");
-			return false;
-		}
-		Func<BattleActorChar, bool> func = (BattleActorChar battleActorChar) => battleActorChar._0024VHC();
-		if (!_0024YZ(_1, _1, func).Any())
-		{
-			return _1;
-		}
-		return true;
-	}
-
-	public bool _0024jaC(int _1, bool _1, ref List<SkillCastPreview> _1)
-	{
-		if (_1 == null || !_1.Any())
-		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByEffectableActorExistDebuffCountGreaterThan skillCastPreviews param is null or empty");
-			return false;
-		}
-		Func<BattleActorChar, bool> func = (BattleActorChar battleActorChar) => battleActorChar._0024BhC(BufCategory.BufCategory_Weak) >= _1;
-		List<SkillCastPreview> list = _0024YZ(_1, _1, func);
-		if (!list.Any())
-		{
-			return _1;
-		}
-		_1 = list;
-		return true;
-	}
-
-	public bool _0024JaC(int _1, bool _1, ref List<SkillCastPreview> _1)
-	{
-		if (_1 == null || !_1.Any())
-		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByEffectableActorExistBuffCountGreaterThan skillCastPreviews param is null or empty");
-			return false;
-		}
-		Func<BattleActorChar, bool> func = (BattleActorChar battleActorChar) => battleActorChar._0024BhC(BufCategory.BufCategory_Enhance) >= _1;
-		List<SkillCastPreview> list = _0024YZ(_1, _1, func);
-		if (!list.Any())
-		{
-			return _1;
-		}
-		_1 = list;
-		return true;
-	}
-
-	public bool _0024kaC(bool _1, int _1, ref List<SkillCastPreview> _1)
-	{
-		if (_1 == null || !_1.Any())
-		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByEffectableActorsCountLess skillCastPreviews param is null or empty");
-			return false;
-		}
-		List<SkillCastPreview> list = _0024yZ(_1, _1);
-		if (!list.Any())
-		{
-			return _1;
-		}
-		_1 = list;
-		return true;
-	}
-
-	public bool _0024KaC(ActorSkillBase _1, SkillGroup _1)
-	{
-		if (_1 == null)
-		{
-			DebugUtility._0024qdb("IsSkillGroup skill params is null");
-			return false;
-		}
-		return _1._0024qCA(_1);
-	}
-
-	public bool _0024laC(int _1, int _1, bool _1, ref List<SkillCastPreview> _1)
-	{
-		if (_1 == null || !_1.Any())
-		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByEffectableActorHealthPercentLessThanCountGreaterThan skillCastPreviews param is null or empty");
-			return false;
-		}
-		Func<BattleActorChar, bool> func = (BattleActorChar battleActorChar) => battleActorChar.GetHpPercent() <= _1;
-		List<SkillCastPreview> list = _0024YZ(_1, _1, func);
-		if (!list.Any())
-		{
-			return _1;
-		}
-		_1 = list;
-		return true;
-	}
-
-	public bool _0024LaC(int _1, bool _1, ref List<SkillCastPreview> _1)
-	{
-		if (_1 == null || !_1.Any())
-		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByActorHealthPercentLess param skillCastPreviews is null or empty");
-			return false;
-		}
-		IEnumerable<BattleActorChar> enumerable = _0024bAA(_1);
-		IEnumerable<BattleActorChar> enumerable2 = _0024tZ(enumerable, _1);
-		if (!enumerable2.Any())
-		{
-			return _1;
-		}
-		_1 = _0024CaA(_1, enumerable2);
-		return true;
-	}
-
-	public bool _0024maC(int _1, bool _1, ref List<SkillCastPreview> _1)
-	{
-		if (_1 == null || !_1.Any())
-		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByInEnemyNormalAttackRangeActorCountGreaterThan param skillCastPreviews is null or empty");
-			return false;
-		}
-		IEnumerable<BattleActorChar> actors = _0024jaA();
-		if (!actors.Any())
-		{
-			return _1;
-		}
-		Func<BattleActorChar, bool> func = (BattleActorChar value) => actors.Contains(value);
-		List<SkillCastPreview> list = _0024YZ(_1, _1, func);
-		if (!list.Any())
-		{
-			return _1;
-		}
-		_1 = list;
-		return true;
-	}
-
-	public bool _0024MaC(ref List<SkillCastPreview> _1)
-	{
-		if (_1 == null || !_1.Any())
-		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByInEnemyNormalAttackRangeActorCountMax param skillCastPreviews is null or empty");
-			return false;
-		}
-		IEnumerable<BattleActorChar> actors = _0024jaA();
-		if (!actors.Any())
-		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsByInEnemyNormalAttackRangeActorCountMax actors is empty");
-			return false;
-		}
-		Func<BattleActorChar, bool> func = (BattleActorChar value) => actors.Contains(value);
-		_1 = _0024GaA(_1, func);
-		return true;
-	}
-
-	public void _0024naC(ref List<SkillCastPreview> _1)
-	{
-		if (_1 == null || !_1.Any())
-		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsNotSelf skillCastPreviews param is null or empty");
-			return;
-		}
-		_1.RemoveAll((SkillCastPreview skillCastPreview) => skillCastPreview.m_selectGrid == skillCastPreview.m_stayGrid);
-	}
-
-	public void _0024NaC(ref List<SkillCastPreview> _1)
-	{
-		if (_1 == null || !_1.Any())
-		{
-			DebugUtility._0024qdb("FilterSkillCastPreviewsBySelectGrid2MostFriendlyActorNearestEnemy skillCastPreviews params is null or empty");
-		}
-		else if (_0024ZZ().Any())
-		{
-			IEnumerable<BattleGrid> enumerable = _0024LZ(_1);
-			enumerable = _0024haA(enumerable);
-			enumerable = _0024iaA(enumerable);
-			_1 = _0024EaA(_1, enumerable);
-			_1 = _0024faA(_1);
-		}
-		else
-		{
-			DebugUtility._0024rdb("FilterSkillCastPreviewsBySelectGrid2MostFriendlyActorNearestEnemy not have friendly actor");
-		}
-	}
-
-	public void _0024oaC()
-	{
-		_0024lN = 0;
-	}
-
-	public BattleGrid _0024lZc()
-	{
-		_0024WaA();
-		BattleGrid result = _0024BN._0024SFC();
-		BattleActorChar battleActorChar = m_owner as BattleActorChar;
-		foreach (BattleGrid stayableGrid in m_stayableGrids)
-		{
-			if (_0024GZ(battleActorChar, stayableGrid))
+			BattleActorChar battleActorChar = (item.m_isSelectSelfAsTarget ? item.m_owner : item.m_selectGrid._0024JH());
+			if (battleActorChar == null)
 			{
-				return stayableGrid;
+				continue;
 			}
-		}
-		return result;
-	}
-
-	private bool _0024GZ(BattleActorChar _1, BattleGrid _1)
-	{
-		for (int i = -1; i <= 1; i++)
-		{
-			for (int j = -1; j <= 1; j++)
+			if (BattleTeamTypeRelationship._0024bYA(item.m_owner, battleActorChar))
 			{
-				Grid2D grid2D = new Grid2D(_1._0024ueC() + i, _1._0024UeC() + j);
-				BattleGrid battleGrid = m_compMap._0024AeC(grid2D);
-				if (battleGrid == null)
+				if (p3)
 				{
-					return false;
-				}
-				if (!battleGrid._0024FH(_1))
-				{
-					return false;
+					list.Add(item);
 				}
 			}
-		}
-		return true;
-	}
-
-	private void _0024hZ()
-	{
-		if (((IBattleActorCharCompOwner)m_owner)._0024OsC()._0024njC())
-		{
-			return;
-		}
-		foreach (ActorSkillBase item in m_compSkill4Char._0024SqC())
-		{
-			if (item != null && item._0024sCA() == AISkillCastType.AISkillCastType_Normal && _0024JZ(item) && m_compSkill4Char._0024whC(item._0024XsC(), out var _))
+			else if (p4 && _0024AbA(p1, item, battleActorChar))
 			{
-				_0024LN.Add(item);
+				list.Add(item);
 			}
-		}
-		foreach (int item2 in m_compBasicCtx._0024jFC())
-		{
-			ActorSkillBase actorSkillBase = m_compSkill4Char._0024WHC(item2);
-			if (actorSkillBase != null && actorSkillBase._0024sCA() == AISkillCastType.AISkillCastType_Normal && _0024JZ(actorSkillBase) && actorSkillBase._0024CSC(out var _))
-			{
-				_0024mN.Add(actorSkillBase);
-			}
-		}
-	}
-
-	private void _0024HZ()
-	{
-		_0024LN.Sort((ActorSkillBase actorSkillBase2, ActorSkillBase actorSkillBase) =>
-		{
-			int num = actorSkillBase._0024jCA() - actorSkillBase2._0024jCA();
-			return (num != 0) ? num : (actorSkillBase._0024XsC() - actorSkillBase2._0024XsC());
-		});
-		_0024mN.Sort((ActorSkillBase actorSkillBase2, ActorSkillBase actorSkillBase) =>
-		{
-			int num = actorSkillBase._0024jCA() - actorSkillBase2._0024jCA();
-			return (num != 0) ? num : (actorSkillBase._0024XsC() - actorSkillBase2._0024XsC());
-		});
-	}
-
-	private void _0024iZ()
-	{
-		_0024lN = 0;
-		_0024LN.Clear();
-		_0024mN.Clear();
-		m_skillCastPreviews.Clear();
-		_0024tN.Clear();
-	}
-
-	private void _0024IZ()
-	{
-		m_stayableGrids.Clear();
-		m_maxCostStayableGrids.Clear();
-		_0024oN = false;
-		m_stayableGrid2Costs.Clear();
-		_0024ON = false;
-		m_stayableGrid2CostsIngoreCost.Clear();
-	}
-
-	public void _0024MrC()
-	{
-		_0024eN = null;
-		_0024EN = null;
-		_0024fN = null;
-		_0024FN = false;
-		_0024dN = false;
-		_0024gN = false;
-		_0024DN = false;
-		_0024GN.Clear();
-		_0024hN = BattleTeamType.Invalid;
-		_0024HN = 0;
-	}
-
-	private static IEnumerable<SkillGroup> _0024jZ(ActorSkillBase _1)
-	{
-		List<SkillGroup> list = new List<SkillGroup>();
-		if (_1._0024qCA(SkillGroup.SkillGroup_Show))
-		{
-			list.Add(SkillGroup.SkillGroup_Show);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_SingleAttack))
-		{
-			list.Add(SkillGroup.SkillGroup_SingleAttack);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_AOEAttack))
-		{
-			list.Add(SkillGroup.SkillGroup_AOEAttack);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_SingleHeal))
-		{
-			list.Add(SkillGroup.SkillGroup_SingleHeal);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_AOEHeal))
-		{
-			list.Add(SkillGroup.SkillGroup_AOEHeal);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_SingleAttackEnhance))
-		{
-			list.Add(SkillGroup.SkillGroup_SingleAttackEnhance);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_SingleArmorEnhance))
-		{
-			list.Add(SkillGroup.SkillGroup_SingleArmorEnhance);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_AOEEnhance))
-		{
-			list.Add(SkillGroup.SkillGroup_AOEEnhance);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_SingleWeak))
-		{
-			list.Add(SkillGroup.SkillGroup_SingleWeak);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_AOEWeak))
-		{
-			list.Add(SkillGroup.SkillGroup_AOEWeak);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_SingleDisperseDebuff))
-		{
-			list.Add(SkillGroup.SkillGroup_SingleDisperseDebuff);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_AOEDisperseDebuff))
-		{
-			list.Add(SkillGroup.SkillGroup_AOEDisperseDebuff);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_SingleDisperseBuff))
-		{
-			list.Add(SkillGroup.SkillGroup_SingleDisperseBuff);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_AOEDisperseBuff))
-		{
-			list.Add(SkillGroup.SkillGroup_AOEDisperseBuff);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_SelfEnhance))
-		{
-			list.Add(SkillGroup.SkillGroup_SelfEnhance);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_Protected))
-		{
-			list.Add(SkillGroup.SkillGroup_Protected);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_Aura))
-		{
-			list.Add(SkillGroup.SkillGroup_Aura);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_ActiveAgin))
-		{
-			list.Add(SkillGroup.SkillGroup_ActiveAgin);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_SingleMinusCoolDown))
-		{
-			list.Add(SkillGroup.SkillGroup_SingleMinusCoolDown);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_AOEMinusCoolDown))
-		{
-			list.Add(SkillGroup.SkillGroup_AOEMinusCoolDown);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_Summon))
-		{
-			list.Add(SkillGroup.SkillGroup_Summon);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_CooperateAttack))
-		{
-			list.Add(SkillGroup.SkillGroup_CooperateAttack);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_CooperateEnhance))
-		{
-			list.Add(SkillGroup.SkillGroup_CooperateEnhance);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_FacilitieWeak))
-		{
-			list.Add(SkillGroup.SkillGroup_FacilitieWeak);
-		}
-		if (_1._0024qCA(SkillGroup.SkillGroup_FacilitieEnhance))
-		{
-			list.Add(SkillGroup.SkillGroup_FacilitieEnhance);
 		}
 		return list;
 	}
 
-	private static bool _0024JZ(ActorSkillBase _1)
+	private bool _0024AbA(ActorSkillBase p1, SkillCastPreview p2, BattleActorChar p3)
 	{
-		if (_0024NN.ContainsForSkillFuncType(_1._0024gCA()))
+		if (p3.MasterID <= 0 || p3._0024iGC())
 		{
 			return false;
 		}
-		foreach (SkillGroup item in _0024nN)
+		foreach (int item in ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1._0024wtC()).BufIds4SelfBeforeCastSkill)
 		{
-			if (_1._0024qCA(item))
+			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(item);
+			if (configDataActorBufInfo != null && configDataActorBufInfo.FuncType == BufFuncType.BufFuncType_DepriveSummonBySelfAfterCastSkill && configDataActorBufInfo.FuncParams.Count >= 2 && ActorBufTargetFilter._0024vx(p2.m_owner, p3, configDataActorBufInfo.FuncParams.get_Item(1), null, p5: true, null, null, p2.m_effectableInfo.m_effectableActors))
 			{
 				return true;
 			}
@@ -2469,10 +2105,489 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return false;
 	}
 
-	private IEnumerable<BattleGrid> _0024kZ(IEnumerable<SkillCastPreview> _1)
+	public bool FilterSkillCastPreviewsByActorExistsCoolDownSkill(bool p1, ref List<SkillCastPreview> p2)
+	{
+		if (p2 == null || !p2.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorExistsCoolDownSkill skillCastPreviews param is null or empty");
+			return false;
+		}
+		IEnumerable<BattleActorChar> p3 = _0024fAA(p2);
+		IEnumerable<BattleActorChar> enumerable = _0024zZ(p3);
+		if (enumerable == null)
+		{
+			return p1;
+		}
+		p2 = _0024GaA(p2, enumerable);
+		return true;
+	}
+
+	public bool FilterSkillCastPreviewsByActorExistsDebuff(bool p1, ref List<SkillCastPreview> p2)
+	{
+		if (p2 == null || !p2.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorExistsDebuff skillCastPreviews param is null or empty");
+			return false;
+		}
+		IEnumerable<BattleActorChar> p3 = _0024fAA(p2);
+		IEnumerable<BattleActorChar> enumerable = _0024ZZ(p3);
+		if (enumerable == null)
+		{
+			return p1;
+		}
+		p2 = _0024GaA(p2, enumerable);
+		return true;
+	}
+
+	public bool FilterSkillCastPreviewsByActorExistsBuff(bool p1, ref List<SkillCastPreview> p2)
+	{
+		if (p2 == null || !p2.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorExistsBuff skillCastPreviews param is null or empty");
+			return false;
+		}
+		IEnumerable<BattleActorChar> p3 = _0024fAA(p2);
+		IEnumerable<BattleActorChar> enumerable = _0024aaA(p3);
+		if (enumerable == null)
+		{
+			return p1;
+		}
+		p2 = _0024GaA(p2, enumerable);
+		return true;
+	}
+
+	public bool FilterSkillCastPreviewsByEffectableActorCountGreaterThan(int p1, bool p2, ref List<SkillCastPreview> p3)
+	{
+		if (p3 == null || !p3.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByEffectableActorCountGreaterThan skillCastPreviews param is null or empty");
+			return false;
+		}
+		List<SkillCastPreview> list = _0024CaA(p3, p1);
+		if (!list.Any())
+		{
+			return p2;
+		}
+		p3 = list;
+		return true;
+	}
+
+	public bool FilterSkillCastPreviewsByEffectableActorExistSkillInCDCountGreaterThan(int p1, bool p2, ref List<SkillCastPreview> p3)
+	{
+		if (p3 == null || !p3.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByEffectableActorExistSkillInCDCountGreaterThan skillCastPreviews param is null or empty");
+			return false;
+		}
+		Func<BattleActorChar, bool> p4 = (BattleActorChar battleActorChar) => battleActorChar._0024RIC();
+		if (!_0024CaA(p3, p1, p4).Any())
+		{
+			return p2;
+		}
+		return true;
+	}
+
+	public bool FilterSkillCastPreviewsByEffectableActorExistDebuffCountGreaterThan(int p1, bool p2, ref List<SkillCastPreview> p3)
+	{
+		if (p3 == null || !p3.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByEffectableActorExistDebuffCountGreaterThan skillCastPreviews param is null or empty");
+			return false;
+		}
+		Func<BattleActorChar, bool> p4 = (BattleActorChar battleActorChar) => battleActorChar._0024XHC(BufCategory.BufCategory_Weak) >= p1;
+		List<SkillCastPreview> list = _0024CaA(p3, p1, p4);
+		if (!list.Any())
+		{
+			return p2;
+		}
+		p3 = list;
+		return true;
+	}
+
+	public bool FilterSkillCastPreviewsByEffectableActorExistBuffCountGreaterThan(int p1, bool p2, ref List<SkillCastPreview> p3)
+	{
+		if (p3 == null || !p3.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByEffectableActorExistBuffCountGreaterThan skillCastPreviews param is null or empty");
+			return false;
+		}
+		Func<BattleActorChar, bool> p4 = (BattleActorChar battleActorChar) => battleActorChar._0024XHC(BufCategory.BufCategory_Enhance) >= p1;
+		List<SkillCastPreview> list = _0024CaA(p3, p1, p4);
+		if (!list.Any())
+		{
+			return p2;
+		}
+		p3 = list;
+		return true;
+	}
+
+	public bool FilterSkillCastPreviewsByEffectableActorsCountLess(bool p1, int p2, ref List<SkillCastPreview> p3)
+	{
+		if (p3 == null || !p3.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByEffectableActorsCountLess skillCastPreviews param is null or empty");
+			return false;
+		}
+		List<SkillCastPreview> list = _0024caA(p3, p2);
+		if (!list.Any())
+		{
+			return p1;
+		}
+		p3 = list;
+		return true;
+	}
+
+	public bool IsSkillGroup(ActorSkillBase p1, SkillGroup p2)
+	{
+		if (p1 == null)
+		{
+			DebugUtility._0024VDb("IsSkillGroup skill params is null");
+			return false;
+		}
+		return p1._0024vCA(p2);
+	}
+
+	public bool FilterSkillCastPreviewsByEffectableActorHealthPercentLessThanCountGreaterThan(int p1, int p2, bool p3, ref List<SkillCastPreview> p4)
+	{
+		if (p4 == null || !p4.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByEffectableActorHealthPercentLessThanCountGreaterThan skillCastPreviews param is null or empty");
+			return false;
+		}
+		Func<BattleActorChar, bool> p5 = (BattleActorChar battleActorChar) => battleActorChar.GetHpPercent() <= p1;
+		List<SkillCastPreview> list = _0024CaA(p4, p2, p5);
+		if (!list.Any())
+		{
+			return p3;
+		}
+		p4 = list;
+		return true;
+	}
+
+	public bool FilterSkillCastPreviewsByActorHealthPercentLess(int p1, bool p2, ref List<SkillCastPreview> p3)
+	{
+		if (p3 == null || !p3.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByActorHealthPercentLess param skillCastPreviews is null or empty");
+			return false;
+		}
+		IEnumerable<BattleActorChar> p4 = _0024fAA(p3);
+		IEnumerable<BattleActorChar> enumerable = _0024xZ(p4, p1);
+		if (!enumerable.Any())
+		{
+			return p2;
+		}
+		p3 = _0024GaA(p3, enumerable);
+		return true;
+	}
+
+	public bool FilterSkillCastPreviewsByInEnemyNormalAttackRangeActorCountGreaterThan(int p1, bool p2, ref List<SkillCastPreview> p3)
+	{
+		if (p3 == null || !p3.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByInEnemyNormalAttackRangeActorCountGreaterThan param skillCastPreviews is null or empty");
+			return false;
+		}
+		IEnumerable<BattleActorChar> actors = _0024naA();
+		if (!actors.Any())
+		{
+			return p2;
+		}
+		Func<BattleActorChar, bool> p4 = (BattleActorChar value) => actors.Contains(value);
+		List<SkillCastPreview> list = _0024CaA(p3, p1, p4);
+		if (!list.Any())
+		{
+			return p2;
+		}
+		p3 = list;
+		return true;
+	}
+
+	public bool _0024HbC(ref List<SkillCastPreview> p1)
+	{
+		if (p1 == null || !p1.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByInEnemyNormalAttackRangeActorCountMax param skillCastPreviews is null or empty");
+			return false;
+		}
+		IEnumerable<BattleActorChar> actors = _0024naA();
+		if (!actors.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsByInEnemyNormalAttackRangeActorCountMax actors is empty");
+			return false;
+		}
+		Func<BattleActorChar, bool> p2 = (BattleActorChar value) => actors.Contains(value);
+		p1 = _0024KaA(p1, p2);
+		return true;
+	}
+
+	public void FilterSkillCastPreviewsNotSelf(ref List<SkillCastPreview> p1)
+	{
+		if (p1 == null || !p1.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsNotSelf skillCastPreviews param is null or empty");
+			return;
+		}
+		p1.RemoveAll((SkillCastPreview skillCastPreview) => skillCastPreview.m_selectGrid == skillCastPreview.m_stayGrid);
+	}
+
+	public void FilterSkillCastPreviewsBySelectGrid2MostFriendlyActorNearestEnemy(ref List<SkillCastPreview> p1)
+	{
+		if (p1 == null || !p1.Any())
+		{
+			DebugUtility._0024VDb("FilterSkillCastPreviewsBySelectGrid2MostFriendlyActorNearestEnemy skillCastPreviews params is null or empty");
+		}
+		else if (_0024DaA().Any())
+		{
+			IEnumerable<BattleGrid> p2 = _0024PZ(p1);
+			p2 = _0024laA(p2);
+			p2 = _0024maA(p2);
+			p1 = _0024IaA(p1, p2);
+			p1 = _0024jaA(p1);
+		}
+		else
+		{
+			DebugUtility._0024WDb("FilterSkillCastPreviewsBySelectGrid2MostFriendlyActorNearestEnemy not have friendly actor");
+		}
+	}
+
+	public void ResetSkillForEach()
+	{
+		_0024QN = 0;
+	}
+
+	public BattleGrid Get3By3Grid()
+	{
+		_0024AAA();
+		BattleGrid result = _0024hN._0024oGC();
+		BattleActorChar p = m_owner as BattleActorChar;
+		foreach (BattleGrid stayableGrid in m_stayableGrids)
+		{
+			if (_0024KZ(p, stayableGrid))
+			{
+				return stayableGrid;
+			}
+		}
+		return result;
+	}
+
+	private bool _0024KZ(BattleActorChar p1, BattleGrid p2)
+	{
+		for (int i = -1; i <= 1; i++)
+		{
+			for (int j = -1; j <= 1; j++)
+			{
+				Grid2D p3 = new Grid2D(p2._0024PfC() + i, p2._0024qfC() + j);
+				BattleGrid battleGrid = m_compMap._0024wEC(p3);
+				if (battleGrid == null)
+				{
+					return false;
+				}
+				if (!battleGrid._0024FH(p1))
+				{
+					return false;
+				}
+			}
+		}
+		return true;
+	}
+
+	private void _0024lZ()
+	{
+		if (((IBattleActorCharCompOwner)m_owner)._0024ntC()._0024jkC())
+		{
+			return;
+		}
+		foreach (ActorSkillBase item in m_compSkill4Char._0024rrC())
+		{
+			if (item != null && item._0024xCA() == AISkillCastType.AISkillCastType_Normal && _0024NZ(item) && m_compSkill4Char._0024siC(item._0024wtC(), out var _))
+			{
+				_0024rN.Add(item);
+			}
+		}
+		foreach (int item2 in m_compBasicCtx._0024EGC())
+		{
+			ActorSkillBase actorSkillBase = m_compSkill4Char._0024SIC(item2);
+			if (actorSkillBase != null && actorSkillBase._0024xCA() == AISkillCastType.AISkillCastType_Normal && _0024NZ(actorSkillBase) && actorSkillBase._0024bTC(out var _))
+			{
+				_0024RN.Add(actorSkillBase);
+			}
+		}
+	}
+
+	private void _0024LZ()
+	{
+		_0024rN.Sort((ActorSkillBase p1, ActorSkillBase p2) =>
+		{
+			int num = p2._0024oCA() - p1._0024oCA();
+			return (num != 0) ? num : (p2._0024wtC() - p1._0024wtC());
+		});
+		_0024RN.Sort((ActorSkillBase p1, ActorSkillBase p2) =>
+		{
+			int num = p2._0024oCA() - p1._0024oCA();
+			return (num != 0) ? num : (p2._0024wtC() - p1._0024wtC());
+		});
+	}
+
+	private void _0024mZ()
+	{
+		_0024QN = 0;
+		_0024rN.Clear();
+		_0024RN.Clear();
+		m_skillCastPreviews.Clear();
+		_0024YN.Clear();
+	}
+
+	private void _0024MZ()
+	{
+		m_stayableGrids.Clear();
+		m_maxCostStayableGrids.Clear();
+		_0024TN = false;
+		m_stayableGrid2Costs.Clear();
+		_0024uN = false;
+		m_stayableGrid2CostsIngoreCost.Clear();
+	}
+
+	public void _0024lsC()
+	{
+		_0024JN = null;
+		_0024kN = null;
+		_0024KN = null;
+		_0024lN = false;
+		_0024IN = false;
+		_0024LN = false;
+		_0024jN = false;
+		_0024mN.Clear();
+		_0024MN = BattleTeamType.Invalid;
+		_0024nN = 0;
+	}
+
+	private static IEnumerable<SkillGroup> _0024nZ(ActorSkillBase p1)
+	{
+		List<SkillGroup> list = new List<SkillGroup>();
+		if (p1._0024vCA(SkillGroup.SkillGroup_Show))
+		{
+			list.Add(SkillGroup.SkillGroup_Show);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_SingleAttack))
+		{
+			list.Add(SkillGroup.SkillGroup_SingleAttack);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_AOEAttack))
+		{
+			list.Add(SkillGroup.SkillGroup_AOEAttack);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_SingleHeal))
+		{
+			list.Add(SkillGroup.SkillGroup_SingleHeal);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_AOEHeal))
+		{
+			list.Add(SkillGroup.SkillGroup_AOEHeal);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_SingleAttackEnhance))
+		{
+			list.Add(SkillGroup.SkillGroup_SingleAttackEnhance);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_SingleArmorEnhance))
+		{
+			list.Add(SkillGroup.SkillGroup_SingleArmorEnhance);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_AOEEnhance))
+		{
+			list.Add(SkillGroup.SkillGroup_AOEEnhance);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_SingleWeak))
+		{
+			list.Add(SkillGroup.SkillGroup_SingleWeak);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_AOEWeak))
+		{
+			list.Add(SkillGroup.SkillGroup_AOEWeak);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_SingleDisperseDebuff))
+		{
+			list.Add(SkillGroup.SkillGroup_SingleDisperseDebuff);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_AOEDisperseDebuff))
+		{
+			list.Add(SkillGroup.SkillGroup_AOEDisperseDebuff);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_SingleDisperseBuff))
+		{
+			list.Add(SkillGroup.SkillGroup_SingleDisperseBuff);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_AOEDisperseBuff))
+		{
+			list.Add(SkillGroup.SkillGroup_AOEDisperseBuff);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_SelfEnhance))
+		{
+			list.Add(SkillGroup.SkillGroup_SelfEnhance);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_Protected))
+		{
+			list.Add(SkillGroup.SkillGroup_Protected);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_Aura))
+		{
+			list.Add(SkillGroup.SkillGroup_Aura);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_ActiveAgin))
+		{
+			list.Add(SkillGroup.SkillGroup_ActiveAgin);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_SingleMinusCoolDown))
+		{
+			list.Add(SkillGroup.SkillGroup_SingleMinusCoolDown);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_AOEMinusCoolDown))
+		{
+			list.Add(SkillGroup.SkillGroup_AOEMinusCoolDown);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_Summon))
+		{
+			list.Add(SkillGroup.SkillGroup_Summon);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_CooperateAttack))
+		{
+			list.Add(SkillGroup.SkillGroup_CooperateAttack);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_CooperateEnhance))
+		{
+			list.Add(SkillGroup.SkillGroup_CooperateEnhance);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_FacilitieWeak))
+		{
+			list.Add(SkillGroup.SkillGroup_FacilitieWeak);
+		}
+		if (p1._0024vCA(SkillGroup.SkillGroup_FacilitieEnhance))
+		{
+			list.Add(SkillGroup.SkillGroup_FacilitieEnhance);
+		}
+		return list;
+	}
+
+	private static bool _0024NZ(ActorSkillBase p1)
+	{
+		if (_0024tN.ContainsForSkillFuncType(p1._0024lCA()))
+		{
+			return false;
+		}
+		foreach (SkillGroup item in _0024SN)
+		{
+			if (p1._0024vCA(item))
+			{
+				return true;
+			}
+		}
+		return false;
+	}
+
+	private IEnumerable<BattleGrid> _0024oZ(IEnumerable<SkillCastPreview> p1)
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
 			BattleGrid stayGrid = item.m_stayGrid;
 			if (!list.Contains(stayGrid))
@@ -2483,13 +2598,13 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private IEnumerable<BattleGrid> _0024KZ(IEnumerable<SkillCastPreview> _1, Predicate<BattleGrid> _1)
+	private IEnumerable<BattleGrid> _0024OZ(IEnumerable<SkillCastPreview> p1, Predicate<BattleGrid> p2)
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
 			BattleGrid stayGrid = item.m_stayGrid;
-			if (!list.Contains(stayGrid) && _1(stayGrid))
+			if (!list.Contains(stayGrid) && p2(stayGrid))
 			{
 				list.Add(stayGrid);
 			}
@@ -2497,10 +2612,10 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private IEnumerable<BattleGrid> _0024lZ(IEnumerable<SkillCastPreview> _1)
+	private IEnumerable<BattleGrid> _0024pZ(IEnumerable<SkillCastPreview> p1)
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
 			BattleGrid selectGrid = item.m_selectGrid;
 			if (!list.Contains(selectGrid))
@@ -2511,10 +2626,10 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private IEnumerable<BattleGrid> _0024LZ(IEnumerable<SkillCastPreview> _1)
+	private IEnumerable<BattleGrid> _0024PZ(IEnumerable<SkillCastPreview> p1)
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
 			BattleGrid selectGrid = item.m_selectGrid2;
 			if (selectGrid != null && !list.Contains(selectGrid))
@@ -2525,14 +2640,14 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private IList<BattleActorChar> _0024mZ(IEnumerable<SkillCastPreview> _1)
+	private IList<BattleActorChar> _0024qZ(IEnumerable<SkillCastPreview> p1)
 	{
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
 			foreach (BattleActorChar effectableActor in item.m_effectableInfo.m_effectableActors)
 			{
-				if (!list.Contains(effectableActor))
+				if (effectableActor != null && !list.Contains(effectableActor))
 				{
 					list.Add(effectableActor);
 				}
@@ -2541,33 +2656,36 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private BattleGrid _0024MZ(Grid2D _1)
+	private BattleGrid _0024QZ(Grid2D p1)
 	{
-		List<BattleGrid> list = m_compMoveable._0024ypC(m_compBasicCtx._0024lFC(), _1, out var _);
-		return _0024BaA(list);
+		List<BattleGrid> p2 = m_compMoveable._0024WqC(m_compBasicCtx._0024GGC(), p1, out var _);
+		return _0024FaA(p2);
 	}
 
-	private BattleGrid _0024nZ(IEnumerable<BattleActorChar> _1)
+	private BattleGrid _0024rZ(IEnumerable<BattleActorChar> p1)
 	{
 		int num = int.MaxValue;
-		IEnumerable<BattleGrid> enumerable = null;
-		foreach (BattleActorChar item in _1)
+		IEnumerable<BattleGrid> p2 = null;
+		foreach (BattleActorChar item in p1)
 		{
-			List<BattleGrid> list = m_compMoveable._0024ypC(m_compBasicCtx._0024lFC(), item._0024lFC(), out var _2);
-			if (_2 < num)
+			if (item != null)
 			{
-				num = _2;
-				enumerable = list;
+				List<BattleGrid> list = m_compMoveable._0024WqC(m_compBasicCtx._0024GGC(), item._0024GGC(), out var p3);
+				if (p3 < num)
+				{
+					num = p3;
+					p2 = list;
+				}
 			}
 		}
-		return _0024BaA(enumerable);
+		return _0024FaA(p2);
 	}
 
-	private BattleGrid _0024NZ(IEnumerable<BattleGrid> _1)
+	private BattleGrid _0024RZ(IEnumerable<BattleGrid> p1)
 	{
 		int num = int.MaxValue;
 		BattleGrid result = null;
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p1)
 		{
 			if (item._0024FH(m_owner as BattleActorChar) && m_stayableGrid2CostsIngoreCost.ContainsKey(item))
 			{
@@ -2582,29 +2700,29 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return result;
 	}
 
-	private BattleGrid _0024oZ(IEnumerable<BattleGrid> _1)
+	private BattleGrid _0024sZ(IEnumerable<BattleGrid> p1)
 	{
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p1)
 		{
 			BattleActorChar battleActorChar = item._0024JH();
-			if (battleActorChar != null && !BattleTeamTypeRelationship._0024hyA(battleActorChar, m_owner as BattleActorChar))
+			if (battleActorChar != null && !BattleTeamTypeRelationship._0024bYA(battleActorChar, m_owner as BattleActorChar))
 			{
-				return battleActorChar._0024SFC();
+				return battleActorChar._0024oGC();
 			}
 		}
 		return null;
 	}
 
-	private List<BattleActorChar> _0024OZ(IEnumerable<BattleActorChar> _1)
+	private List<BattleActorChar> _0024SZ(IEnumerable<BattleActorChar> p1)
 	{
-		BattleGrid battleGrid = _0024Vzc();
+		BattleGrid p2 = GetCurrGrid();
 		int num = int.MinValue;
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (BattleActorChar item in _1)
+		foreach (BattleActorChar item in p1)
 		{
-			if (item._0024wI())
+			if (item != null && item._0024wI())
 			{
-				int num2 = battleGrid._0024Cf(item._0024SFC());
+				int num2 = p2._0024Cf(item._0024oGC());
 				if (num2 > num)
 				{
 					num = num2;
@@ -2619,14 +2737,14 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private List<BattleGrid> _0024pZ(IEnumerable<BattleGrid> _1)
+	private List<BattleGrid> _0024tZ(IEnumerable<BattleGrid> p1)
 	{
-		BattleGrid battleGrid = _0024Vzc();
+		BattleGrid p2 = GetCurrGrid();
 		int num = int.MaxValue;
 		List<BattleGrid> list = new List<BattleGrid>();
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p1)
 		{
-			int num2 = item._0024Cf(battleGrid);
+			int num2 = item._0024Cf(p2);
 			if (num2 < num)
 			{
 				num = num2;
@@ -2640,28 +2758,28 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private List<BattleActorChar> _0024PZ(IEnumerable<BattleActorChar> _1)
+	private List<BattleActorChar> _0024TZ(IEnumerable<BattleActorChar> p1)
 	{
-		int _2;
-		return _0024qZ(_1, m_owner, out _2);
+		int p2;
+		return _0024uZ(p1, m_owner, out p2);
 	}
 
-	private List<BattleActorChar> _0024qZ(IEnumerable<BattleActorChar> _1, IBattleActorCompOwner _1, out int _1)
+	private List<BattleActorChar> _0024uZ(IEnumerable<BattleActorChar> p1, IBattleActorCompOwner p2, out int p3)
 	{
-		BattleGrid battleGrid = _1._0024ssC()._0024SFC();
-		_1 = int.MaxValue;
+		BattleGrid p4 = p2._0024QtC()._0024oGC();
+		p3 = int.MaxValue;
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (BattleActorChar item in _1)
+		foreach (BattleActorChar item in p1)
 		{
-			if (item._0024wI())
+			if (item != null && item._0024wI())
 			{
-				int num = battleGrid._0024Cf(item._0024SFC());
-				if (num < _1)
+				int num = p4._0024Cf(item._0024oGC());
+				if (num < p3)
 				{
-					_1 = num;
+					p3 = num;
 					list.Clear();
 				}
-				if (num == _1)
+				if (num == p3)
 				{
 					list.Add(item);
 				}
@@ -2670,60 +2788,66 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private IEnumerable<BattleGrid> _0024QZ(IEnumerable<BattleGrid> _1, IEnumerable<BattleActorChar> _1)
+	private IEnumerable<BattleGrid> _0024UZ(IEnumerable<BattleGrid> p1, IEnumerable<BattleActorChar> p2)
 	{
 		int num = int.MaxValue;
 		List<BattleGrid> list = new List<BattleGrid>();
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p1)
 		{
-			foreach (BattleActorChar item2 in _1)
+			foreach (BattleActorChar item2 in p2)
 			{
-				int num2 = item._0024Cf(item2._0024SFC());
-				if (num2 < num)
+				if (item2 != null)
 				{
-					num = num2;
-					list.Clear();
-				}
-				if (num2 == num && !list.Contains(item))
-				{
-					list.Add(item);
+					int num2 = item._0024Cf(item2._0024oGC());
+					if (num2 < num)
+					{
+						num = num2;
+						list.Clear();
+					}
+					if (num2 == num && !list.Contains(item))
+					{
+						list.Add(item);
+					}
 				}
 			}
 		}
 		return list;
 	}
 
-	private IEnumerable<BattleGrid> _0024rZ(IEnumerable<BattleGrid> _1, IEnumerable<BattleActorChar> _1)
+	private IEnumerable<BattleGrid> _0024vZ(IEnumerable<BattleGrid> p1, IEnumerable<BattleActorChar> p2)
 	{
 		int num = int.MinValue;
 		List<BattleGrid> list = new List<BattleGrid>();
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p1)
 		{
-			foreach (BattleActorChar item2 in _1)
+			foreach (BattleActorChar item2 in p2)
 			{
-				int num2 = item._0024Cf(item2._0024SFC());
-				if (num2 > num)
+				if (item2 != null)
 				{
-					num = num2;
-					list.Clear();
-				}
-				if (num2 == num && !list.Contains(item))
-				{
-					list.Add(item);
+					int num2 = item._0024Cf(item2._0024oGC());
+					if (num2 > num)
+					{
+						num = num2;
+						list.Clear();
+					}
+					if (num2 == num && !list.Contains(item))
+					{
+						list.Add(item);
+					}
 				}
 			}
 		}
 		return list;
 	}
 
-	private IEnumerable<BattleGrid> _0024RZ(IEnumerable<BattleGrid> _1)
+	private IEnumerable<BattleGrid> _0024VZ(IEnumerable<BattleGrid> p1)
 	{
 		int num = int.MinValue;
 		List<BattleGrid> list = new List<BattleGrid>();
-		BattleGrid battleGrid = _0024Vzc();
-		foreach (BattleGrid item in _1)
+		BattleGrid p2 = GetCurrGrid();
+		foreach (BattleGrid item in p1)
 		{
-			int num2 = battleGrid._0024Cf(item);
+			int num2 = p2._0024Cf(item);
 			if (num2 > num)
 			{
 				num = num2;
@@ -2737,9 +2861,9 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private int _0024sZ(Grid2D _1, int _1)
+	private int _0024wZ(Grid2D p1, int p2)
 	{
-		IEnumerable<BattleGrid> source = m_env._0024Hdd(_1, _1);
+		IEnumerable<BattleGrid> source = m_env._0024Jed(p1, p2);
 		Func<BattleGrid, bool> predicate = (BattleGrid battleGrid) =>
 		{
 			BattleActorChar battleActorChar = battleGrid._0024JH();
@@ -2751,18 +2875,18 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 			{
 				return false;
 			}
-			if (BattleTeamTypeRelationship._0024GyA(battleActorChar))
+			if (BattleTeamTypeRelationship._0024AYA(battleActorChar))
 			{
 				return false;
 			}
-			return !BattleTeamTypeRelationship._0024HyA(battleActorChar._0024gFC(), m_compBasicCtx._0024gFC());
+			return !BattleTeamTypeRelationship._0024BYA(battleActorChar._0024BGC(), m_compBasicCtx._0024BGC());
 		};
 		return source.Count(predicate);
 	}
 
-	private int _0024SZ(Grid2D _1, int _1)
+	private int _0024WZ(Grid2D p1, int p2)
 	{
-		IEnumerable<BattleGrid> source = m_env._0024Hdd(_1, _1);
+		IEnumerable<BattleGrid> source = m_env._0024Jed(p1, p2);
 		Func<BattleGrid, bool> predicate = (BattleGrid battleGrid) =>
 		{
 			BattleActorChar battleActorChar = battleGrid._0024JH();
@@ -2774,21 +2898,21 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 			{
 				return false;
 			}
-			if (BattleTeamTypeRelationship._0024GyA(battleActorChar))
+			if (BattleTeamTypeRelationship._0024AYA(battleActorChar))
 			{
 				return false;
 			}
-			return BattleTeamTypeRelationship._0024HyA(battleActorChar._0024gFC(), m_compBasicCtx._0024gFC()) ? true : false;
+			return BattleTeamTypeRelationship._0024BYA(battleActorChar._0024BGC(), m_compBasicCtx._0024BGC()) ? true : false;
 		};
 		return source.Count(predicate);
 	}
 
-	protected IEnumerable<BattleActorChar> _0024tZ(IEnumerable<BattleActorChar> _1, int _1)
+	protected IEnumerable<BattleActorChar> _0024xZ(IEnumerable<BattleActorChar> p1, int p2)
 	{
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (BattleActorChar item in _1)
+		foreach (BattleActorChar item in p1)
 		{
-			if (item._0024wI() && item.GetHpPercent() < _1)
+			if (item != null && item._0024wI() && item.GetHpPercent() < p2)
 			{
 				list.Add(item);
 			}
@@ -2796,12 +2920,12 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private int _0024TZ(IEnumerable<BattleActorChar> _1, int _1)
+	private int _0024XZ(IEnumerable<BattleActorChar> p1, int p2)
 	{
 		int num = 0;
-		foreach (BattleActorChar item in _1)
+		foreach (BattleActorChar item in p1)
 		{
-			if (item._0024wI() && item.GetHpPercent() < _1)
+			if (item != null && item._0024wI() && item.GetHpPercent() < p2)
 			{
 				num++;
 			}
@@ -2809,13 +2933,13 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return num;
 	}
 
-	private static List<BattleActorChar> _0024uZ(IEnumerable<BattleActorChar> _1, ActorSkillBase _1)
+	private static List<BattleActorChar> _0024yZ(IEnumerable<BattleActorChar> p1, ActorSkillBase p2)
 	{
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		ActorSign actorSign = _1._0024HCA();
-		foreach (BattleActorChar item in _1)
+		ActorSign p3 = p2._0024MCA();
+		foreach (BattleActorChar item in p1)
 		{
-			if (item._0024wI() && ActorSignMultHelper.GetActorSignRestraint(actorSign, item._0024cFC()) > 0)
+			if (item != null && item._0024wI() && ActorSignMultHelper.GetActorSignRestraint(p3, item._0024XgC()) > 0)
 			{
 				list.Add(item);
 			}
@@ -2823,13 +2947,13 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private static List<BattleActorChar> _0024UZ(IEnumerable<BattleActorChar> _1, ActorSkillBase _1)
+	private static List<BattleActorChar> _0024YZ(IEnumerable<BattleActorChar> p1, ActorSkillBase p2)
 	{
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		ActorSign actorSign = _1._0024HCA();
-		foreach (BattleActorChar item in _1)
+		ActorSign p3 = p2._0024MCA();
+		foreach (BattleActorChar item in p1)
 		{
-			if (item._0024wI() && ActorSignMultHelper.GetActorSignRestraint(actorSign, item._0024cFC()) == 0)
+			if (item != null && item._0024wI() && ActorSignMultHelper.GetActorSignRestraint(p3, item._0024XgC()) == 0)
 			{
 				list.Add(item);
 			}
@@ -2837,12 +2961,12 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private IEnumerable<BattleActorChar> _0024vZ(IEnumerable<BattleActorChar> _1)
+	private IEnumerable<BattleActorChar> _0024zZ(IEnumerable<BattleActorChar> p1)
 	{
 		List<BattleActorChar> list = null;
-		foreach (BattleActorChar item in _1)
+		foreach (BattleActorChar item in p1)
 		{
-			if (item._0024wI() && item._0024VHC())
+			if (item != null && item._0024wI() && item._0024RIC())
 			{
 				if (list == null)
 				{
@@ -2857,12 +2981,12 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private IEnumerable<BattleActorChar> _0024VZ(IEnumerable<BattleActorChar> _1)
+	private IEnumerable<BattleActorChar> _0024ZZ(IEnumerable<BattleActorChar> p1)
 	{
 		List<BattleActorChar> list = null;
-		foreach (BattleActorChar item in _1)
+		foreach (BattleActorChar item in p1)
 		{
-			if (item._0024wI() && item._0024bhC(BufCategory.BufCategory_Weak))
+			if (item != null && item._0024wI() && item._0024xHC(BufCategory.BufCategory_Weak))
 			{
 				if (list == null)
 				{
@@ -2877,12 +3001,12 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private IEnumerable<BattleActorChar> _0024wZ(IEnumerable<BattleActorChar> _1)
+	private IEnumerable<BattleActorChar> _0024aaA(IEnumerable<BattleActorChar> p1)
 	{
 		List<BattleActorChar> list = null;
-		foreach (BattleActorChar item in _1)
+		foreach (BattleActorChar item in p1)
 		{
-			if (item._0024wI() && item._0024bhC(BufCategory.BufCategory_Enhance))
+			if (item != null && item._0024wI() && item._0024xHC(BufCategory.BufCategory_Enhance))
 			{
 				if (list == null)
 				{
@@ -2897,15 +3021,15 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private static List<BattleActorChar> _0024WZ(IEnumerable<BattleActorChar> _1, Func<BattleActorChar, int> _1)
+	private static List<BattleActorChar> _0024AaA(IEnumerable<BattleActorChar> p1, Func<BattleActorChar, int> p2)
 	{
 		int num = int.MaxValue;
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (BattleActorChar item in _1)
+		foreach (BattleActorChar item in p1)
 		{
-			if (item._0024wI())
+			if (item != null && item._0024wI())
 			{
-				int num2 = _1(item);
+				int num2 = p2(item);
 				if (num2 < num)
 				{
 					list.Clear();
@@ -2920,15 +3044,15 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private static List<BattleActorChar> _0024xZ(IEnumerable<BattleActorChar> _1, Func<BattleActorChar, int> _1)
+	private static List<BattleActorChar> _0024baA(IEnumerable<BattleActorChar> p1, Func<BattleActorChar, int> p2)
 	{
 		int num = int.MinValue;
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (BattleActorChar item in _1)
+		foreach (BattleActorChar item in p1)
 		{
-			if (item._0024wI())
+			if (item != null && item._0024wI())
 			{
-				int num2 = _1(item);
+				int num2 = p2(item);
 				if (num2 > num)
 				{
 					num = num2;
@@ -2943,19 +3067,19 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private BattleActorChar _0024XZ(IEnumerable<BattleActorChar> _1)
+	private BattleActorChar _0024BaA(IEnumerable<BattleActorChar> p1)
 	{
-		BattleGrid battleGrid = _0024Vzc();
+		BattleGrid battleGrid = GetCurrGrid();
 		int num = int.MaxValue;
 		BattleActorChar result = null;
-		foreach (BattleActorChar item in _1)
+		foreach (BattleActorChar item in p1)
 		{
-			if (item._0024wI())
+			if (item != null && item._0024wI())
 			{
-				m_compMoveable._0024ypC(battleGrid._0024DH(), item._0024lFC(), out var _2);
-				if (_2 <= num)
+				m_compMoveable._0024WqC(battleGrid._0024DH(), item._0024GGC(), out var p2);
+				if (p2 <= num)
 				{
-					num = _2;
+					num = p2;
 					result = item;
 				}
 			}
@@ -2963,12 +3087,12 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return result;
 	}
 
-	private static List<SkillCastPreview> _0024yZ(List<SkillCastPreview> _1, int _1)
+	private static List<SkillCastPreview> _0024caA(List<SkillCastPreview> p1, int p2)
 	{
 		List<SkillCastPreview> list = new List<SkillCastPreview>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
-			if (item._0024nbA() < _1)
+			if (item._0024rbA() < p2)
 			{
 				list.Add(item);
 			}
@@ -2976,12 +3100,12 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private static List<SkillCastPreview> _0024YZ(List<SkillCastPreview> _1, int _1, Func<BattleActorChar, bool> _1 = null)
+	private static List<SkillCastPreview> _0024CaA(List<SkillCastPreview> p1, int p2, Func<BattleActorChar, bool> p3 = null)
 	{
 		List<SkillCastPreview> list = new List<SkillCastPreview>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
-			if (item._0024nbA(_1) >= _1)
+			if (item._0024rbA(p3) >= p2)
 			{
 				list.Add(item);
 			}
@@ -2989,13 +3113,13 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	protected List<BattleActorChar> _0024zZ()
+	protected List<BattleActorChar> _0024daA()
 	{
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		BattleTeamType battleTeamType = m_compBasicCtx._0024gFC();
-		foreach (BattleActorChar item in m_env._0024qUC())
+		BattleTeamType p = m_compBasicCtx._0024BGC();
+		foreach (BattleActorChar item in m_env._0024QVC())
 		{
-			if (item._0024wI() && item != m_owner && !BattleTeamTypeRelationship._0024GyA(item) && BattleTeamTypeRelationship._0024HyA(item._0024GFC()._0024hHA(), battleTeamType))
+			if (item._0024wI() && item != m_owner && !BattleTeamTypeRelationship._0024AYA(item) && BattleTeamTypeRelationship._0024BYA(item._0024cGC()._0024VHA(), p))
 			{
 				list.Add(item);
 			}
@@ -3003,13 +3127,13 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	protected List<BattleActorChar> _0024ZZ()
+	protected List<BattleActorChar> _0024DaA()
 	{
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		BattleTeamType battleTeamType = m_compBasicCtx._0024gFC();
-		foreach (BattleActorChar item in m_env._0024qUC())
+		BattleTeamType p = m_compBasicCtx._0024BGC();
+		foreach (BattleActorChar item in m_env._0024QVC())
 		{
-			if (item._0024wI() && !BattleTeamTypeRelationship._0024GyA(item) && BattleTeamTypeRelationship._0024HyA(item._0024GFC()._0024hHA(), battleTeamType))
+			if (item._0024wI() && !BattleTeamTypeRelationship._0024AYA(item) && BattleTeamTypeRelationship._0024BYA(item._0024cGC()._0024VHA(), p))
 			{
 				list.Add(item);
 			}
@@ -3017,13 +3141,13 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	protected List<BattleActorChar> _0024aaA()
+	protected List<BattleActorChar> _0024eaA()
 	{
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		BattleTeamType battleTeamType = m_compBasicCtx._0024gFC();
-		foreach (BattleActorChar item in m_env._0024qUC())
+		BattleTeamType p = m_compBasicCtx._0024BGC();
+		foreach (BattleActorChar item in m_env._0024QVC())
 		{
-			if (item._0024wI() && !BattleTeamTypeRelationship._0024GyA(item) && !BattleTeamTypeRelationship._0024HyA(item._0024GFC()._0024hHA(), battleTeamType))
+			if (item._0024wI() && !BattleTeamTypeRelationship._0024AYA(item) && !BattleTeamTypeRelationship._0024BYA(item._0024cGC()._0024VHA(), p))
 			{
 				list.Add(item);
 			}
@@ -3031,12 +3155,12 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	protected List<BattleActorChar> _0024AaA(int _1)
+	protected List<BattleActorChar> _0024EaA(int p1)
 	{
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (BattleActorChar item in m_env._0024qUC())
+		foreach (BattleActorChar item in m_env._0024QVC())
 		{
-			if (item._0024wI() && item != m_owner && !BattleTeamTypeRelationship._0024GyA(item) && _1 == item._0024FFC())
+			if (item._0024wI() && item != m_owner && !BattleTeamTypeRelationship._0024AYA(item) && p1 == item._0024bGC())
 			{
 				list.Add(item);
 			}
@@ -3044,12 +3168,12 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	protected List<BattleActorChar> _0024baA(BattleTeamType _1)
+	protected List<BattleActorChar> _0024faA(BattleTeamType p1)
 	{
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (BattleActorChar item in m_env._0024qUC())
+		foreach (BattleActorChar item in m_env._0024QVC())
 		{
-			if (item._0024wI() && item != m_owner && !BattleTeamTypeRelationship._0024GyA(item) && _1 == item._0024gFC())
+			if (item._0024wI() && item != m_owner && !BattleTeamTypeRelationship._0024AYA(item) && p1 == item._0024BGC())
 			{
 				list.Add(item);
 			}
@@ -3057,15 +3181,15 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private BattleGrid _0024BaA(IEnumerable<BattleGrid> _1)
+	private BattleGrid _0024FaA(IEnumerable<BattleGrid> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			return _0024BN._0024SFC();
+			return _0024hN._0024oGC();
 		}
 		BattleGrid battleGrid = null;
 		BattleActorChar battleActorChar = m_owner as BattleActorChar;
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p1)
 		{
 			if (m_stayableGrid2Costs.ContainsKey(item) && item._0024FH(battleActorChar))
 			{
@@ -3074,17 +3198,17 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		}
 		if (battleGrid == null)
 		{
-			battleGrid = battleActorChar._0024SFC();
+			battleGrid = battleActorChar._0024oGC();
 		}
 		return battleGrid;
 	}
 
-	private List<SkillCastPreview> _0024caA(IEnumerable<SkillCastPreview> _1, BattleActorChar _1)
+	private List<SkillCastPreview> _0024gaA(IEnumerable<SkillCastPreview> p1, BattleActorChar p2)
 	{
 		List<SkillCastPreview> list = null;
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
-			if (item._0024NbA(_1))
+			if (item._0024RbA(p2))
 			{
 				if (list == null)
 				{
@@ -3100,14 +3224,14 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private List<SkillCastPreview> _0024CaA(IEnumerable<SkillCastPreview> _1, IEnumerable<BattleActorChar> _1)
+	private List<SkillCastPreview> _0024GaA(IEnumerable<SkillCastPreview> p1, IEnumerable<BattleActorChar> p2)
 	{
 		List<SkillCastPreview> list = null;
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
-			foreach (BattleActorChar item2 in _1)
+			foreach (BattleActorChar item2 in p2)
 			{
-				if (item._0024NbA(item2))
+				if (item._0024RbA(item2))
 				{
 					if (list == null)
 					{
@@ -3125,14 +3249,14 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private List<SkillCastPreview> _0024daA(IEnumerable<SkillCastPreview> _1, ICollection<BattleActorChar> _1)
+	private List<SkillCastPreview> _0024haA(IEnumerable<SkillCastPreview> p1, ICollection<BattleActorChar> p2)
 	{
 		List<SkillCastPreview> list = new List<SkillCastPreview>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
 			BattleActorChar battleActorChar = null;
 			battleActorChar = ((!item.m_isSelectSelfAsTarget) ? item.m_selectGrid._0024JH() : item.m_owner);
-			if ((battleActorChar != null && _1.Contains(battleActorChar)) || (battleActorChar == null && _1.Count == 0))
+			if ((battleActorChar != null && p2.Contains(battleActorChar)) || (battleActorChar == null && p2.Count == 0))
 			{
 				list.Add(item);
 			}
@@ -3140,12 +3264,12 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private List<SkillCastPreview> _0024DaA(IEnumerable<SkillCastPreview> _1, IEnumerable<BattleGrid> _1)
+	private List<SkillCastPreview> _0024HaA(IEnumerable<SkillCastPreview> p1, IEnumerable<BattleGrid> p2)
 	{
 		List<SkillCastPreview> list = new List<SkillCastPreview>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
-			foreach (BattleGrid item2 in _1)
+			foreach (BattleGrid item2 in p2)
 			{
 				if (item.m_stayGrid == item2)
 				{
@@ -3157,11 +3281,11 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private List<SkillCastPreview> _0024eaA(IEnumerable<SkillCastPreview> _1)
+	private List<SkillCastPreview> _0024iaA(IEnumerable<SkillCastPreview> p1)
 	{
-		BattleGrid battleGrid = _0024Vzc();
+		BattleGrid battleGrid = GetCurrGrid();
 		List<SkillCastPreview> list = null;
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
 			if (item.m_stayGrid == battleGrid)
 			{
@@ -3175,12 +3299,12 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private List<SkillCastPreview> _0024EaA(IEnumerable<SkillCastPreview> _1, IEnumerable<BattleGrid> _1)
+	private List<SkillCastPreview> _0024IaA(IEnumerable<SkillCastPreview> p1, IEnumerable<BattleGrid> p2)
 	{
 		List<SkillCastPreview> list = new List<SkillCastPreview>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
-			foreach (BattleGrid item2 in _1)
+			foreach (BattleGrid item2 in p2)
 			{
 				if (item.m_selectGrid2 == item2)
 				{
@@ -3192,11 +3316,11 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private List<SkillCastPreview> _0024faA(IEnumerable<SkillCastPreview> _1)
+	private List<SkillCastPreview> _0024jaA(IEnumerable<SkillCastPreview> p1)
 	{
 		List<SkillCastPreview> list = new List<SkillCastPreview>();
 		int num = int.MaxValue;
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
 			if (item.m_moveCost < num)
 			{
@@ -3211,12 +3335,12 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private List<SkillCastPreview> _0024FaA(IEnumerable<SkillCastPreview> _1, IEnumerable<BattleGrid> _1)
+	private List<SkillCastPreview> _0024JaA(IEnumerable<SkillCastPreview> p1, IEnumerable<BattleGrid> p2)
 	{
 		List<SkillCastPreview> list = new List<SkillCastPreview>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
-			foreach (BattleGrid item2 in _1)
+			foreach (BattleGrid item2 in p2)
 			{
 				if (item.m_selectGrid == item2)
 				{
@@ -3228,13 +3352,13 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private static List<SkillCastPreview> _0024gaA(List<SkillCastPreview> _1)
+	private static List<SkillCastPreview> _0024kaA(List<SkillCastPreview> p1)
 	{
 		int num = int.MaxValue;
 		List<SkillCastPreview> list = new List<SkillCastPreview>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
-			int num2 = item._0024nbA();
+			int num2 = item._0024rbA();
 			if (num2 < num)
 			{
 				num = num2;
@@ -3248,13 +3372,13 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private static List<SkillCastPreview> _0024GaA(List<SkillCastPreview> _1, Func<BattleActorChar, bool> _1 = null)
+	private static List<SkillCastPreview> _0024KaA(List<SkillCastPreview> p1, Func<BattleActorChar, bool> p2 = null)
 	{
 		int num = 0;
 		List<SkillCastPreview> list = new List<SkillCastPreview>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
-			int num2 = item._0024nbA(_1);
+			int num2 = item._0024rbA(p2);
 			if (num2 > num)
 			{
 				num = num2;
@@ -3268,13 +3392,13 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	protected IEnumerable<BattleGrid> _0024haA(IEnumerable<BattleGrid> _1)
+	protected IEnumerable<BattleGrid> _0024laA(IEnumerable<BattleGrid> p1)
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
 		int num = int.MinValue;
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p1)
 		{
-			int num2 = _0024SZ(item._0024DH(), 2);
+			int num2 = _0024WZ(item._0024DH(), 2);
 			if (num2 > num)
 			{
 				num = num2;
@@ -3288,13 +3412,13 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private UTuple<IEnumerable<BattleGrid>, int> _0024HaA(IEnumerable<BattleGrid> _1)
+	private UTuple<IEnumerable<BattleGrid>, int> _0024LaA(IEnumerable<BattleGrid> p1)
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
 		int num = int.MinValue;
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p1)
 		{
-			int num2 = _0024sZ(item._0024DH(), 2);
+			int num2 = _0024wZ(item._0024DH(), 2);
 			if (num2 > num)
 			{
 				num = num2;
@@ -3308,63 +3432,63 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return new UTuple<IEnumerable<BattleGrid>, int>(list, num);
 	}
 
-	protected IEnumerable<BattleGrid> _0024iaA(IEnumerable<BattleGrid> _1)
+	protected IEnumerable<BattleGrid> _0024maA(IEnumerable<BattleGrid> p1)
 	{
-		List<BattleActorChar> list = _0024aaA();
+		List<BattleActorChar> list = _0024eaA();
 		if (!list.Any())
 		{
-			return _1;
+			return p1;
 		}
-		List<BattleActorChar> list2 = _0024PZ(list);
-		return _0024QZ(_1, list2);
+		List<BattleActorChar> p2 = _0024TZ(list);
+		return _0024UZ(p1, p2);
 	}
 
-	protected IEnumerable<BattleGrid> _0024IaA(IEnumerable<BattleGrid> _1)
+	protected IEnumerable<BattleGrid> _0024MaA(IEnumerable<BattleGrid> p1)
 	{
-		List<BattleActorChar> list = _0024aaA();
+		List<BattleActorChar> list = _0024eaA();
 		if (!list.Any())
 		{
-			return _1;
+			return p1;
 		}
 		if (!(m_owner is BattleActorChar battleActorChar))
 		{
-			return _1;
+			return p1;
 		}
-		BattleTeamBase battleTeamBase = battleActorChar._0024GFC();
+		BattleTeamBase battleTeamBase = battleActorChar._0024cGC();
 		if (battleTeamBase == null)
 		{
-			return _1;
+			return p1;
 		}
 		int num = int.MaxValue;
 		IEnumerable<BattleActorChar> enumerable = null;
-		foreach (BattleActorBase item in battleTeamBase._0024JHA())
+		foreach (BattleActorBase item in battleTeamBase._0024yHA())
 		{
-			if (item._0024aFC() == BattleActorType.Player || item._0024aFC() == BattleActorType.Npc)
+			if (item._0024VgC() == BattleActorType.Player || item._0024VgC() == BattleActorType.Npc)
 			{
-				List<BattleActorChar> list2 = _0024qZ(list, item, out var _2);
-				if (_2 < num)
+				List<BattleActorChar> list2 = _0024uZ(list, item, out var p2);
+				if (p2 < num)
 				{
-					num = _2;
+					num = p2;
 					enumerable = list2;
 				}
 			}
 		}
 		if (enumerable == null)
 		{
-			return _1;
+			return p1;
 		}
-		return _0024QZ(_1, enumerable);
+		return _0024UZ(p1, enumerable);
 	}
 
-	private IEnumerable<BattleActorChar> _0024jaA()
+	private IEnumerable<BattleActorChar> _0024naA()
 	{
-		List<BattleActorChar> list = _0024aaA();
+		List<BattleActorChar> list = _0024eaA();
 		List<BattleGrid> list2 = new List<BattleGrid>();
 		foreach (BattleActorChar item in list)
 		{
-			foreach (BattleGrid item2 in from battleGridInfo4Select in item._0024gjC()
-				where battleGridInfo4Select.m_selectable
-				select battleGridInfo4Select.m_battleGrid)
+			foreach (BattleGrid item2 in from p1 in item._0024ckC()
+				where p1.m_selectable
+				select p1.m_battleGrid)
 			{
 				if (!list2.Contains(item2))
 				{
@@ -3377,9 +3501,9 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 			return EnumerableEmptyRefs.EmptyActorChars;
 		}
 		List<BattleActorChar> list3 = new List<BattleActorChar>();
-		foreach (BattleActorChar item3 in _0024zZ())
+		foreach (BattleActorChar item3 in _0024daA())
 		{
-			if (list2.Contains(item3._0024SFC()))
+			if (list2.Contains(item3._0024oGC()))
 			{
 				list3.Add(item3);
 			}
@@ -3387,567 +3511,567 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list3;
 	}
 
-	private void _0024JaA()
+	private void _0024NaA()
 	{
-		m_compBasicCtx._0024GFC()._0024SHA();
-		_0024kaA();
+		m_compBasicCtx._0024cGC()._0024hiA();
+		_0024oaA();
 	}
 
-	private void _0024kaA()
+	private void _0024oaA()
 	{
-		if (_0024CN == TeamMemberAIType.TeamMemberAIType_Turret && m_compCmdExec._0024gjC().Any((BattleGridInfo4Select battleGridInfo4Select) => battleGridInfo4Select.m_selectable))
+		if (_0024iN == TeamMemberAIType.TeamMemberAIType_Turret && m_compCmdExec._0024ckC().Any((BattleGridInfo4Select battleGridInfo4Select) => battleGridInfo4Select.m_selectable))
 		{
-			BattleTeamType battleTeamType = _0024hN;
-			int num = _0024HN;
-			_0024EiC((int)battleTeamType, num);
+			BattleTeamType p = _0024MN;
+			int p2 = _0024nN;
+			_0024AjC((int)p, p2);
 		}
 	}
 
-	public List<string> _0024KaA()
+	public List<string> _0024OaA()
 	{
 		List<string> list = new List<string>();
 		string value = "#";
-		list.Add("角色AI模式@" + _0024CN);
+		list.Add("角色AI模式@" + _0024iN);
 		list.Add(" 1默认(Default)");
 		list.Add(" 2跟随(Follow)");
-		list.Add("  跟随角色@" + ((_0024fN == null) ? "#" : $"{ConfigDataUtils._0024MGb(_0024fN._0024EI().NameStrKey)}:{_0024fN._0024MIC()}:{_0024fN._0024AFC()}"));
-		list.Add("  是否跟随优先@" + _0024FN);
-		list.Add("  是否自由攻击@" + _0024gN);
-		list.Add("  依赖阵营@" + _0024hN);
-		list.Add("  依赖血量@" + _0024HN);
+		list.Add("  跟随角色@" + ((_0024KN == null) ? "#" : $"{ConfigDataUtils._0024Shb(_0024KN._0024EI().NameStrKey)}:{_0024KN._0024IJC()}:{_0024KN._0024wgC()}"));
+		list.Add("  是否跟随优先@" + _0024lN);
+		list.Add("  是否自由攻击@" + _0024LN);
+		list.Add("  依赖阵营@" + _0024MN);
+		list.Add("  依赖血量@" + _0024nN);
 		list.Add(" 3移动(Transfer)");
-		_0024GN.ForEach((BattleGrid battleGrid) =>
+		_0024mN.ForEach((BattleGrid p1) =>
 		{
-			value += battleGrid._0024DH().ToString();
+			value += p1._0024DH().ToString();
 		});
 		list.Add("  移动区域@" + value);
-		list.Add("  是否移动优先@" + _0024dN);
-		list.Add("  是否自由攻击@" + _0024gN);
-		list.Add("  依赖阵营@" + _0024hN);
-		list.Add("  依赖血量@" + _0024HN);
+		list.Add("  是否移动优先@" + _0024IN);
+		list.Add("  是否自由攻击@" + _0024LN);
+		list.Add("  依赖阵营@" + _0024MN);
+		list.Add("  依赖血量@" + _0024nN);
 		list.Add(" 4集火(Harted)");
-		list.Add("  是否移动优先@" + _0024dN);
-		list.Add("  集火角色@" + ((_0024EN == null) ? "#" : $"{ConfigDataUtils._0024MGb(_0024EN._0024EI().NameStrKey)}:{_0024EN._0024MIC()}:{_0024EN._0024AFC()}"));
-		list.Add("  是否自由攻击@" + _0024gN);
-		list.Add("  依赖阵营@" + _0024hN);
-		list.Add("  依赖血量@" + _0024HN);
+		list.Add("  是否移动优先@" + _0024IN);
+		list.Add("  集火角色@" + ((_0024kN == null) ? "#" : $"{ConfigDataUtils._0024Shb(_0024kN._0024EI().NameStrKey)}:{_0024kN._0024IJC()}:{_0024kN._0024wgC()}"));
+		list.Add("  是否自由攻击@" + _0024LN);
+		list.Add("  依赖阵营@" + _0024MN);
+		list.Add("  依赖血量@" + _0024nN);
 		list.Add(" 5坚守(Guard)");
-		list.Add("  坚守网格@" + ((_0024eN == null) ? "#" : _0024eN._0024DH().ToString()));
-		list.Add("  依赖阵营@" + _0024hN);
-		list.Add("  依赖血量@" + _0024HN);
+		list.Add("  坚守网格@" + ((_0024JN == null) ? "#" : _0024JN._0024DH().ToString()));
+		list.Add("  依赖阵营@" + _0024MN);
+		list.Add("  依赖血量@" + _0024nN);
 		list.Add(" 6依赖(Dependent)");
-		list.Add("  依赖小队@" + _0024hN);
-		list.Add("  获取依赖血量@" + _0024HN);
+		list.Add("  依赖小队@" + _0024MN);
+		list.Add("  获取依赖血量@" + _0024nN);
 		list.Add(" 7炮台(Turret)");
-		list.Add("  依赖阵营@" + _0024hN);
-		list.Add("  依赖血量@" + _0024HN);
+		list.Add("  依赖阵营@" + _0024MN);
+		list.Add("  依赖血量@" + _0024nN);
 		list.Add(" 8逃离(Escape)");
-		list.Add("  警戒范围@" + _0024iN);
-		list.Add("  依赖阵营@" + _0024hN);
-		list.Add("  依赖血量@" + _0024HN);
+		list.Add("  警戒范围@" + _0024NN);
+		list.Add("  依赖阵营@" + _0024MN);
+		list.Add("  依赖血量@" + _0024nN);
 		list.Add(" 9追击(PursueAttack)");
-		list.Add("  追击BufId@" + _0024JN);
-		list.Add("  是否BufId取反@" + _0024kN);
-		list.Add("  自由开火@" + _0024gN);
-		list.Add("  攻击优先@" + _0024DN);
-		if (_0024CN == TeamMemberAIType.TeamMemberAIType_PursueAttack)
+		list.Add("  追击BufId@" + _0024pN);
+		list.Add("  是否BufId取反@" + _0024PN);
+		list.Add("  自由开火@" + _0024LN);
+		list.Add("  攻击优先@" + _0024jN);
+		if (_0024iN == TeamMemberAIType.TeamMemberAIType_PursueAttack)
 		{
-			_0024mzc();
+			UpdateTargetActors();
 		}
-		_0024KN.ForEach((BattleActorChar battleActorChar) =>
+		_0024qN.ForEach((BattleActorChar p1) =>
 		{
-			if (battleActorChar != null)
+			if (p1 != null)
 			{
-				value += $"{battleActorChar._0024EI().ID}:{battleActorChar._0024MIC()}:{battleActorChar._0024AFC()}/";
+				value += $"{p1._0024EI().ID}:{p1._0024IJC()}:{p1._0024wgC()}/";
 			}
 		});
 		list.Add("  目标角色列表@" + value);
 		return list;
 	}
 
-	public void _0024hiC(int _1)
+	public void _0024djC(int p1)
 	{
-		ConfigDataActorAiInfo configDataActorAiInfo = ConfigDataLoader.Instance.GetConfigDataActorAiInfo(_1);
+		ConfigDataActorAiInfo configDataActorAiInfo = ConfigDataLoader.Instance.GetConfigDataActorAiInfo(p1);
 		if (configDataActorAiInfo != null)
 		{
-			_0024laA(configDataActorAiInfo);
+			_0024paA(configDataActorAiInfo);
 		}
 	}
 
-	private void _0024laA(ConfigDataActorAiInfo _1)
+	private void _0024paA(ConfigDataActorAiInfo p1)
 	{
 		bool flag = false;
-		switch (_1.AiType)
+		switch (p1.AiType)
 		{
 		case TeamMemberAIType.TeamMemberAIType_Default:
-			_0024AiC();
+			_0024WIC();
 			break;
 		case TeamMemberAIType.TeamMemberAIType_Follow:
 		{
-			int num21 = _1.AiTypeParam.get_Item(0);
-			bool flag12 = _1.AiTypeParam.get_Item(1) != 0;
-			bool flag13 = _1.AiTypeParam.get_Item(2) != 0;
-			int num22 = _1.AiTypeParam.get_Item(3);
-			int num23 = _1.AiTypeParam.get_Item(4);
-			flag = _0024DiC(num21, flag12, flag13, num22, num23);
+			int p32 = p1.AiTypeParam.get_Item(0);
+			bool p33 = p1.AiTypeParam.get_Item(1) != 0;
+			bool p34 = p1.AiTypeParam.get_Item(2) != 0;
+			int p35 = p1.AiTypeParam.get_Item(3);
+			int p36 = p1.AiTypeParam.get_Item(4);
+			flag = _0024ZIC(p32, p33, p34, p35, p36);
 			break;
 		}
 		case TeamMemberAIType.TeamMemberAIType_Transfer:
 		{
-			int num18 = _1.AiTypeParam.get_Item(0);
-			bool flag10 = _1.AiTypeParam.get_Item(1) != 0;
-			bool flag11 = _1.AiTypeParam.get_Item(2) != 0;
-			int num19 = _1.AiTypeParam.get_Item(3);
-			int num20 = _1.AiTypeParam.get_Item(4);
-			flag = _0024eiC(num18, flag10, flag11, num19, num20);
+			int p27 = p1.AiTypeParam.get_Item(0);
+			bool p28 = p1.AiTypeParam.get_Item(1) != 0;
+			bool p29 = p1.AiTypeParam.get_Item(2) != 0;
+			int p30 = p1.AiTypeParam.get_Item(3);
+			int p31 = p1.AiTypeParam.get_Item(4);
+			flag = _0024ajC(p27, p28, p29, p30, p31);
 			break;
 		}
 		case TeamMemberAIType.TeamMemberAIType_Harted:
 		{
-			int num15 = _1.AiTypeParam.get_Item(0);
-			bool flag8 = _1.AiTypeParam.get_Item(1) != 0;
-			bool flag9 = _1.AiTypeParam.get_Item(2) != 0;
-			int num16 = _1.AiTypeParam.get_Item(3);
-			int num17 = _1.AiTypeParam.get_Item(4);
-			flag = _0024CiC(num15, flag8, flag9, num16, num17);
+			int p22 = p1.AiTypeParam.get_Item(0);
+			bool p23 = p1.AiTypeParam.get_Item(1) != 0;
+			bool p24 = p1.AiTypeParam.get_Item(2) != 0;
+			int p25 = p1.AiTypeParam.get_Item(3);
+			int p26 = p1.AiTypeParam.get_Item(4);
+			flag = _0024YIC(p22, p23, p24, p25, p26);
 			break;
 		}
 		case TeamMemberAIType.TeamMemberAIType_Harted2:
 		{
-			int num12 = _1.AiTypeParam.get_Item(0);
-			bool flag6 = _1.AiTypeParam.get_Item(1) != 0;
-			bool flag7 = _1.AiTypeParam.get_Item(2) != 0;
-			int num13 = _1.AiTypeParam.get_Item(3);
-			int num14 = _1.AiTypeParam.get_Item(4);
-			flag = _0024diC(num12, flag6, flag7, num13, num14);
+			int p17 = p1.AiTypeParam.get_Item(0);
+			bool p18 = p1.AiTypeParam.get_Item(1) != 0;
+			bool p19 = p1.AiTypeParam.get_Item(2) != 0;
+			int p20 = p1.AiTypeParam.get_Item(3);
+			int p21 = p1.AiTypeParam.get_Item(4);
+			flag = _0024zIC(p17, p18, p19, p20, p21);
 			break;
 		}
 		case TeamMemberAIType.TeamMemberAIType_Guard:
 		{
-			int num8 = _1.AiTypeParam.get_Item(0);
-			int num9 = _1.AiTypeParam.get_Item(1);
-			int num10 = _1.AiTypeParam.get_Item(2);
-			int num11 = _1.AiTypeParam.get_Item(3);
-			flag = _0024biC(num8, num9, num10, num11);
+			int p13 = p1.AiTypeParam.get_Item(0);
+			int p14 = p1.AiTypeParam.get_Item(1);
+			int p15 = p1.AiTypeParam.get_Item(2);
+			int p16 = p1.AiTypeParam.get_Item(3);
+			flag = _0024xIC(p13, p14, p15, p16);
 			break;
 		}
 		case TeamMemberAIType.TeamMemberAIType_Turret:
 		{
-			int num6 = _1.AiTypeParam.get_Item(0);
-			int num7 = _1.AiTypeParam.get_Item(1);
-			flag = _0024BiC(num6, num7);
+			int p11 = p1.AiTypeParam.get_Item(0);
+			int p12 = p1.AiTypeParam.get_Item(1);
+			flag = _0024XIC(p11, p12);
 			break;
 		}
 		case TeamMemberAIType.TeamMemberAIType_Dependent:
 		{
-			int num4 = _1.AiTypeParam.get_Item(0);
-			int num5 = _1.AiTypeParam.get_Item(1);
-			flag = _0024EiC(num4, num5);
+			int p9 = p1.AiTypeParam.get_Item(0);
+			int p10 = p1.AiTypeParam.get_Item(1);
+			flag = _0024AjC(p9, p10);
 			break;
 		}
 		case TeamMemberAIType.TeamMemberAIType_Escape:
 		{
-			int num2 = _1.AiTypeParam.get_Item(0);
-			bool flag5 = _1.AiTypeParam.get_Item(1) == 1;
-			int num3 = _1.AiTypeParam.get_Item(2);
-			_0024fiC(num2, flag5, num3);
+			int p6 = p1.AiTypeParam.get_Item(0);
+			bool p7 = p1.AiTypeParam.get_Item(1) == 1;
+			int p8 = p1.AiTypeParam.get_Item(2);
+			_0024bjC(p6, p7, p8);
 			flag = true;
 			break;
 		}
 		case TeamMemberAIType.TeamMemberAIType_PursueAttack:
 		{
-			int num = _1.AiTypeParam.get_Item(0);
-			bool flag2 = _1.AiTypeParam.get_Item(1) != 0;
-			bool flag3 = _1.AiTypeParam.get_Item(2) != 0;
-			bool flag4 = _1.AiTypeParam.get_Item(3) != 0;
-			_0024FiC(num, flag2, flag3, flag4);
+			int p2 = p1.AiTypeParam.get_Item(0);
+			bool p3 = p1.AiTypeParam.get_Item(1) != 0;
+			bool p4 = p1.AiTypeParam.get_Item(2) != 0;
+			bool p5 = p1.AiTypeParam.get_Item(3) != 0;
+			_0024BjC(p2, p3, p4, p5);
 			flag = true;
 			break;
 		}
 		default:
-			DebugUtility._0024rdb("BattleActorCompAI.ChangeAiType not support. aiId:{0} type:{1} actorId:{2} charId:{3}", _1.ID, _1.AiType, m_compBasicCtx._0024AFC(), m_compBasicCommon._0024MIC());
+			DebugUtility._0024WDb("BattleActorCompAI.ChangeAiType not support. aiId:{0} type:{1} actorId:{2} charId:{3}", p1.ID, p1.AiType, m_compBasicCtx._0024wgC(), m_compBasicCommon._0024IJC());
 			break;
 		}
 		if (!flag)
 		{
-			DebugUtility._0024rdb("BattleActorCompAI.ChangeAiType fail. aiId:{0} type:{1} actorId:{2} charId:{3}", _1.ID, _1.AiType, m_compBasicCtx._0024AFC(), m_compBasicCommon._0024MIC());
+			DebugUtility._0024WDb("BattleActorCompAI.ChangeAiType fail. aiId:{0} type:{1} actorId:{2} charId:{3}", p1.ID, p1.AiType, m_compBasicCtx._0024wgC(), m_compBasicCommon._0024IJC());
 		}
 	}
 
-	public LogicEventCategory _0024wOC()
+	public LogicEventCategory _0024UPC()
 	{
 		return LogicEventCategory.LogicEventCategory_SkillAndBattle;
 	}
 
-	public void _0024WOC(LogicEvent _1)
+	public void _0024vPC(LogicEvent p1)
 	{
-		switch (_1.m_eventId)
+		switch (p1.m_eventId)
 		{
 		case LogicEventIDDefine.LogicEventIDDefine_ActorDead:
 		{
-			LogicEventActorDead logicEventActorDead = _1 as LogicEventActorDead;
-			_0024oaA(logicEventActorDead.Actor._0024AFC());
+			LogicEventActorDead logicEventActorDead = p1 as LogicEventActorDead;
+			_0024saA(logicEventActorDead.Actor._0024wgC());
 			break;
 		}
 		case LogicEventIDDefine.LogicEventIDDefine_PostCastSkill:
 		{
-			LogicEventPostCastSkill logicEventPostCastSkill = _1 as LogicEventPostCastSkill;
-			_0024paA(logicEventPostCastSkill.SkillId);
+			LogicEventPostCastSkill logicEventPostCastSkill = p1 as LogicEventPostCastSkill;
+			_0024taA(logicEventPostCastSkill.SkillId);
 			break;
 		}
 		case LogicEventIDDefine.LogicEventIDDefine_BufAttach:
 		{
-			LogicEventBufAttach logicEventBufAttach = _1 as LogicEventBufAttach;
-			_0024naA(logicEventBufAttach.Buf);
+			LogicEventBufAttach logicEventBufAttach = p1 as LogicEventBufAttach;
+			_0024raA(logicEventBufAttach.Buf);
 			break;
 		}
 		case LogicEventIDDefine.LogicEventIDDefine_SwapSkill:
 		{
-			LogicEventSwapSkill logicEventSwapSkill = _1 as LogicEventSwapSkill;
-			_0024NaA(logicEventSwapSkill.SrcSkillId, logicEventSwapSkill.SwapSkillId);
+			LogicEventSwapSkill logicEventSwapSkill = p1 as LogicEventSwapSkill;
+			_0024RaA(logicEventSwapSkill.SrcSkillId, logicEventSwapSkill.SwapSkillId);
 			break;
 		}
 		case LogicEventIDDefine.LogicEventIDDefine_ActorLeaveBattle:
 		{
-			LogicEventActorLeaveBattle logicEventActorLeaveBattle = _1 as LogicEventActorLeaveBattle;
-			_0024OaA(logicEventActorLeaveBattle.Actor);
+			LogicEventActorLeaveBattle logicEventActorLeaveBattle = p1 as LogicEventActorLeaveBattle;
+			_0024SaA(logicEventActorLeaveBattle.Actor);
 			break;
 		}
 		}
 	}
 
-	public bool _0024aiC()
+	public bool _0024wIC()
 	{
-		return _0024qN != null;
+		return _0024VN != null;
 	}
 
-	private bool _0024LaA()
+	private bool _0024PaA()
 	{
-		if (_0024aiC())
+		if (_0024wIC())
 		{
-			if (m_env._0024izC() < _0024qN.m_castTurn)
+			if (m_env._0024jad() < _0024VN.m_castTurn)
 			{
 				return false;
 			}
 			Grid2D? grid2D = null;
-			if (_0024qN.m_lockedActorId.HasValue)
+			if (_0024VN.m_lockedActorId.HasValue)
 			{
-				BattleActorBase battleActorBase = m_env._0024Tdd(_0024qN.m_lockedActorId.Value);
+				BattleActorBase battleActorBase = m_env._0024Ved(_0024VN.m_lockedActorId.Value);
 				if (battleActorBase == null)
 				{
-					DebugUtility._0024Qdb("TryCastPredictSkill skillId:{0} could not find actor:{1}", _0024qN.m_predictedSkillId, _0024qN.m_lockedActorId.Value);
+					DebugUtility._0024wDb("TryCastPredictSkill skillId:{0} could not find actor:{1}", _0024VN.m_predictedSkillId, _0024VN.m_lockedActorId.Value);
 					return false;
 				}
-				grid2D = battleActorBase._0024lFC();
+				grid2D = battleActorBase._0024GGC();
 			}
-			else if (_0024qN.m_lockedLocation.HasValue)
+			else if (_0024VN.m_lockedLocation.HasValue)
 			{
-				grid2D = _0024qN.m_lockedLocation;
+				grid2D = _0024VN.m_lockedLocation;
 			}
-			else if (_0024qN.m_isAll)
+			else if (_0024VN.m_isAll)
 			{
-				grid2D = m_compBasicCtx._0024lFC();
+				grid2D = m_compBasicCtx._0024GGC();
 			}
 			Grid2D? grid2D2 = null;
-			if (_0024qN.m_lockedActorId2.HasValue)
+			if (_0024VN.m_lockedActorId2.HasValue)
 			{
-				BattleActorBase battleActorBase2 = m_env._0024Tdd(_0024qN.m_lockedActorId2.Value);
+				BattleActorBase battleActorBase2 = m_env._0024Ved(_0024VN.m_lockedActorId2.Value);
 				if (battleActorBase2 == null)
 				{
-					DebugUtility._0024Qdb("TryCastPredictSkill skillId:{0} could not find actor2:{1}", _0024qN.m_predictedSkillId, _0024qN.m_lockedActorId2.Value);
+					DebugUtility._0024wDb("TryCastPredictSkill skillId:{0} could not find actor2:{1}", _0024VN.m_predictedSkillId, _0024VN.m_lockedActorId2.Value);
 					return false;
 				}
-				grid2D2 = battleActorBase2._0024lFC();
+				grid2D2 = battleActorBase2._0024GGC();
 			}
-			else if (_0024qN.m_lockedLocation2.HasValue)
+			else if (_0024VN.m_lockedLocation2.HasValue)
 			{
-				grid2D2 = _0024qN.m_lockedLocation2;
+				grid2D2 = _0024VN.m_lockedLocation2;
 			}
 			if (grid2D.HasValue)
 			{
-				int predictedSkillId = _0024qN.m_predictedSkillId;
-				ActorSkillBase actorSkillBase = m_compSkill4Char._0024thC(predictedSkillId);
-				int  = 0;
-				if (actorSkillBase == null || !actorSkillBase._0024CSC(out ))
+				int predictedSkillId = _0024VN.m_predictedSkillId;
+				ActorSkillBase actorSkillBase = m_compSkill4Char._0024piC(predictedSkillId);
+				int p = 0;
+				if (actorSkillBase == null || !actorSkillBase._0024bTC(out p))
 				{
-					_0024MaA();
+					_0024QaA();
 					return false;
 				}
-				Grid2D grid2D3 = (grid2D2.HasValue ? grid2D2.Value : Grid2D.Null);
-				m_genAIFightCmd = FightCmdGenerator._0024HHb(m_compBasicCtx._0024AFC(), m_compBasicCtx._0024lFC(), predictedSkillId, grid2D.Value, grid2D3);
+				Grid2D p2 = (grid2D2.HasValue ? grid2D2.Value : Grid2D.Null);
+				m_genAIFightCmd = FightCmdGenerator._0024Nib(m_compBasicCtx._0024wgC(), m_compBasicCtx._0024GGC(), predictedSkillId, grid2D.Value, p2);
 				return true;
 			}
 		}
 		return false;
 	}
 
-	public void _0024nrC()
+	public void _0024LsC()
 	{
-		_0024SN.ResetState();
-		for (EBTStatus eBTStatus = EBTStatus.BT_RUNNING; eBTStatus == EBTStatus.BT_RUNNING; eBTStatus = _0024SN.btexec())
+		_0024yN.ResetState();
+		for (EBTStatus eBTStatus = EBTStatus.BT_RUNNING; eBTStatus == EBTStatus.BT_RUNNING; eBTStatus = _0024yN.btexec())
 		{
 			Workspace.Instance._0024mE();
 		}
 	}
 
-	public void _0024NrC()
+	public void _0024msC()
 	{
-		if (!_0024maA() || _0024qN != null || !_0024SaA())
+		if (!_0024qaA() || _0024VN != null || !_0024WaA())
 		{
 			return;
 		}
-		_0024LrC();
-		_0024nrC();
+		_0024ksC();
+		_0024LsC();
 		foreach (KeyValuePair<long, SkillCastPreview> skillCastPreview in m_skillCastPreviews)
 		{
-			m_env._0024nfd(skillCastPreview.Value);
+			m_env._0024pgd(skillCastPreview.Value);
 		}
 	}
 
-	private bool _0024maA()
+	private bool _0024qaA()
 	{
-		return _0024pN;
-	}
-
-	private void _0024MaA()
-	{
-		if (_0024qN != null)
-		{
-			_0024RaA();
-			_0024TaA();
-		}
-	}
-
-	private void _0024naA(ActorBufBase _1)
-	{
-		if ((_1._0024vl(false) || _1._0024Ul(FightLogicFlag.FightLogicFlag_BanActiveSkill)) && _0024aiC())
-		{
-			_0024PaA();
-		}
-	}
-
-	private void _0024NaA(int _1, int _1)
-	{
-		if (_0024aiC() && _0024qN.m_predictedSkillId == _1)
-		{
-			_0024MaA();
-		}
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
-		if (configDataSkillInfo != null && configDataSkillInfo.AISkillCastType == AISkillCastType.AISkillCastType_Predict && !_0024pN)
-		{
-			_0024cZ();
-		}
-	}
-
-	private void _0024oaA(int _1)
-	{
-		if (_0024aiC() && (_0024qN.m_lockedActorId == _1 || _0024qN.m_lockedActorId2 == _1))
-		{
-			_0024PaA();
-		}
-	}
-
-	private void _0024OaA(BattleActorBase _1)
-	{
-		if (_0024aiC() && (_0024qN.m_lockedActorId == _1._0024AFC() || _0024qN.m_lockedActorId2 == _1._0024AFC()))
-		{
-			bool flag = _1._0024MFC();
-			_0024PaA(flag);
-		}
-	}
-
-	private void _0024paA(int _1)
-	{
-		if (_0024aiC() && _0024qN.m_predictedSkillId == _1)
-		{
-			_0024qaA();
-		}
-	}
-
-	private void _0024PaA(bool _1 = true)
-	{
-		if (_0024qN != null)
-		{
-			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_0024qN.m_predictedSkillId);
-			if (_1 && configDataSkillInfo.ContinueAfterBreakPredict == 0)
-			{
-				ActorSkillBase actorSkillBase = m_compSkill4Char._0024thC(_0024qN.m_predictedSkillId);
-				actorSkillBase._0024cCA();
-				DebugUtility._0024qdb("OnPredictSkillBreak skillId:{0} StartCoolDown charId:{1}", actorSkillBase._0024XsC(), m_owner._0024rsC()._0024AFC());
-			}
-			_0024saA();
-			_0024TaA();
-		}
-	}
-
-	private void _0024qaA()
-	{
-		if (_0024qN != null)
-		{
-			_0024RaA();
-			_0024TaA();
-		}
+		return _0024UN;
 	}
 
 	private void _0024QaA()
 	{
-		if (_0024qN != null)
+		if (_0024VN != null)
 		{
-			_0024RaA();
+			_0024VaA();
+			_0024XaA();
+		}
+	}
+
+	private void _0024raA(ActorBufBase p1)
+	{
+		if ((p1._0024vl(p1: false) || p1._0024Ul(FightLogicFlag.FightLogicFlag_BanActiveSkill)) && _0024wIC())
+		{
 			_0024TaA();
 		}
 	}
 
-	private void _0024raA()
+	private void _0024RaA(int p1, int p2)
 	{
-		if (!_0024rN)
+		if (_0024wIC() && _0024VN.m_predictedSkillId == p1)
 		{
-			m_owner._0024qsC()._0024Cab();
-			m_owner._0024qsC()._0024wZA(_0024qN._0024kbA());
-			m_owner._0024qsC()._0024Cab();
-			_0024rN = true;
+			_0024QaA();
+		}
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p2);
+		if (configDataSkillInfo != null && configDataSkillInfo.AISkillCastType == AISkillCastType.AISkillCastType_Predict && !_0024UN)
+		{
+			_0024gZ();
 		}
 	}
 
-	private void _0024RaA()
+	private void _0024saA(int p1)
 	{
-		if (!_0024RN)
+		if (_0024wIC() && (_0024VN.m_lockedActorId == p1 || _0024VN.m_lockedActorId2 == p1))
 		{
-			m_owner._0024qsC()._0024Cab();
-			m_owner._0024qsC()._0024WZA(_0024qN.m_id);
-			m_owner._0024qsC()._0024Cab();
-			_0024RN = true;
+			_0024TaA();
 		}
 	}
 
-	private void _0024saA()
+	private void _0024SaA(BattleActorBase p1)
 	{
-		if (!_0024sN)
+		if (_0024wIC() && (_0024VN.m_lockedActorId == p1._0024wgC() || _0024VN.m_lockedActorId2 == p1._0024wgC()))
 		{
-			m_owner._0024qsC()._0024Cab();
-			m_owner._0024qsC()._0024VZA(_0024qN.m_id);
-			m_owner._0024qsC()._0024Cab();
-			_0024sN = true;
+			bool p2 = p1._0024iGC();
+			_0024TaA(p2);
 		}
 	}
 
-	private bool _0024SaA()
+	private void _0024taA(int p1)
+	{
+		if (_0024wIC() && _0024VN.m_predictedSkillId == p1)
+		{
+			_0024uaA();
+		}
+	}
+
+	private void _0024TaA(bool p1 = true)
+	{
+		if (_0024VN != null)
+		{
+			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_0024VN.m_predictedSkillId);
+			if (p1 && configDataSkillInfo.ContinueAfterBreakPredict == 0)
+			{
+				ActorSkillBase actorSkillBase = m_compSkill4Char._0024piC(_0024VN.m_predictedSkillId);
+				actorSkillBase._0024hCA();
+				DebugUtility._0024VDb("OnPredictSkillBreak skillId:{0} StartCoolDown charId:{1}", actorSkillBase._0024wtC(), m_owner._0024PtC()._0024wgC());
+			}
+			_0024waA();
+			_0024XaA();
+		}
+	}
+
+	private void _0024uaA()
+	{
+		if (_0024VN != null)
+		{
+			_0024VaA();
+			_0024XaA();
+		}
+	}
+
+	private void _0024UaA()
+	{
+		if (_0024VN != null)
+		{
+			_0024VaA();
+			_0024XaA();
+		}
+	}
+
+	private void _0024vaA()
+	{
+		if (!_0024WN)
+		{
+			m_owner._0024OtC()._0024hAb();
+			m_owner._0024OtC()._0024AAb(_0024VN._0024obA());
+			m_owner._0024OtC()._0024hAb();
+			_0024WN = true;
+		}
+	}
+
+	private void _0024VaA()
+	{
+		if (!_0024xN)
+		{
+			m_owner._0024OtC()._0024hAb();
+			m_owner._0024OtC()._0024bAb(_0024VN.m_id);
+			m_owner._0024OtC()._0024hAb();
+			_0024xN = true;
+		}
+	}
+
+	private void _0024waA()
+	{
+		if (!_0024XN)
+		{
+			m_owner._0024OtC()._0024hAb();
+			m_owner._0024OtC()._0024aAb(_0024VN.m_id);
+			m_owner._0024OtC()._0024hAb();
+			_0024XN = true;
+		}
+	}
+
+	private bool _0024WaA()
 	{
 		bool flag = false;
-		_0024PN.Clear();
-		foreach (ActorSkillBase item in m_compSkill4Char._0024fhC())
+		_0024vN.Clear();
+		foreach (ActorSkillBase item in m_compSkill4Char._0024biC())
 		{
-			if (item._0024CSC(out var _))
+			if (item._0024bTC(out var _))
 			{
-				if (item._0024JCA())
+				if (item._0024OCA())
 				{
 					flag = true;
 				}
-				_0024PN.Add(item);
+				_0024vN.Add(item);
 			}
 		}
 		if (!flag)
 		{
 			return false;
 		}
-		_0024PN.Sort((ActorSkillBase actorSkillBase2, ActorSkillBase actorSkillBase) =>
+		_0024vN.Sort((ActorSkillBase actorSkillBase2, ActorSkillBase actorSkillBase) =>
 		{
-			int num = actorSkillBase._0024jCA() - actorSkillBase2._0024jCA();
-			return (num != 0) ? num : (actorSkillBase._0024XsC() - actorSkillBase2._0024XsC());
+			int num = actorSkillBase._0024oCA() - actorSkillBase2._0024oCA();
+			return (num != 0) ? num : (actorSkillBase._0024wtC() - actorSkillBase2._0024wtC());
 		});
 		return true;
 	}
 
-	private long _0024taA()
+	private long _0024xaA()
 	{
-		return m_compBasicCtx._0024AFC() * 100000 + _0024QN++;
+		return m_compBasicCtx._0024wgC() * 100000 + _0024wN++;
 	}
 
-	private void _0024TaA()
+	private void _0024XaA()
 	{
-		_0024rN = false;
-		_0024sN = false;
-		_0024RN = false;
-		_0024qN = null;
+		_0024WN = false;
+		_0024XN = false;
+		_0024xN = false;
+		_0024VN = null;
 	}
 
-	public BattleGrid _0024qaC(int _1, int _1)
+	public BattleGrid GetBattleGrid(int p1, int p2)
 	{
-		return m_env._0024jzc(_1, _1);
+		return m_env._0024eaC(p1, p2);
 	}
 
-	public bool _0024QaC(ref ActorSkillBase _1)
+	public bool GetNextSkillFromNextTurnByAll(ref ActorSkillBase p1)
 	{
-		if (_0024lN >= _0024PN.Count)
+		if (_0024QN >= _0024vN.Count)
 		{
 			return false;
 		}
-		_1 = _0024PN.get_Item(_0024lN++);
+		p1 = _0024vN.get_Item(_0024QN++);
 		return true;
 	}
 
-	public bool _0024raC(List<SkillCastPreview> _1)
+	public bool GenerateCastPredictSkillCmd(List<SkillCastPreview> p1)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			DebugUtility._0024rdb("GenerateCastPredictSkillCmd skillCastPreviews Params is null or empty");
+			DebugUtility._0024WDb("GenerateCastPredictSkillCmd skillCastPreviews Params is null or empty");
 			return false;
 		}
-		if (_0024aiC())
+		if (_0024wIC())
 		{
-			DebugUtility._0024rdb("GenerateCastPredictSkillCmd already in SkillPredictState");
+			DebugUtility._0024WDb("GenerateCastPredictSkillCmd already in SkillPredictState");
 			return false;
 		}
-		SkillCastPreview skillCastPreview = _0024uaA(_1);
-		ActorSkillBase actorSkillBase = m_compSkill4Char._0024thC(skillCastPreview.m_skillId);
-		if (!actorSkillBase._0024JCA())
+		SkillCastPreview skillCastPreview = _0024yaA(p1);
+		ActorSkillBase actorSkillBase = m_compSkill4Char._0024piC(skillCastPreview.m_skillId);
+		if (!actorSkillBase._0024OCA())
 		{
-			DebugUtility._0024rdb("Skill is not predict,skillId:{0}", actorSkillBase._0024XsC());
+			DebugUtility._0024WDb("Skill is not predict,skillId:{0}", actorSkillBase._0024wtC());
 			return false;
 		}
-		if (!actorSkillBase._0024kCA() && !actorSkillBase._0024KCA() && !actorSkillBase._0024lCA())
+		if (!actorSkillBase._0024pCA() && !actorSkillBase._0024PCA() && !actorSkillBase._0024qCA())
 		{
-			DebugUtility._0024rdb("predictSkill lockTargetType is invalid skillId:{0}", actorSkillBase._0024XsC());
+			DebugUtility._0024WDb("predictSkill lockTargetType is invalid skillId:{0}", actorSkillBase._0024wtC());
 			return false;
 		}
-		_0024waA(skillCastPreview, actorSkillBase);
-		_0024raA();
+		_0024aAA(skillCastPreview, actorSkillBase);
+		_0024vaA();
 		return true;
 	}
 
-	private SkillCastPreview _0024uaA(List<SkillCastPreview> _1)
+	private SkillCastPreview _0024yaA(List<SkillCastPreview> p1)
 	{
-		SkillCastPreview skillCastPreview = _1.get_Item(0);
-		if (_1.Count == 1)
+		SkillCastPreview skillCastPreview = p1.get_Item(0);
+		if (p1.Count == 1)
 		{
 			return skillCastPreview;
 		}
-		ActorSkillBase actorSkillBase = m_compSkill4Char._0024thC(skillCastPreview.m_skillId);
-		switch (actorSkillBase._0024SCA())
+		ActorSkillBase actorSkillBase = m_compSkill4Char._0024piC(skillCastPreview.m_skillId);
+		switch (actorSkillBase._0024XCA())
 		{
 		case AITargetFlag.AITargetFlag_FirstHpValueMax:
-			return _0024vaA(_1, (BattleActorChar battleActorChar) => battleActorChar._0024zFC());
+			return _0024zaA(p1, (BattleActorChar battleActorChar) => battleActorChar._0024UGC());
 		case AITargetFlag.AITargetFlag_FirstHpValueMin:
-			return _0024UaA(_1, (BattleActorChar battleActorChar) => battleActorChar._0024zFC());
+			return _0024YaA(p1, (BattleActorChar battleActorChar) => battleActorChar._0024UGC());
 		case AITargetFlag.AITargetFlag_FirstHpMax:
-			return _0024vaA(_1, (BattleActorChar battleActorChar) => battleActorChar.GetHpPercent());
+			return _0024zaA(p1, (BattleActorChar battleActorChar) => battleActorChar.GetHpPercent());
 		case AITargetFlag.AITargetFlag_FirstHpMix:
-			return _0024UaA(_1, (BattleActorChar battleActorChar) => battleActorChar.GetHpPercent());
+			return _0024YaA(p1, (BattleActorChar battleActorChar) => battleActorChar.GetHpPercent());
 		case AITargetFlag.AITargetFlag_FirstAttackAndSpiritHighest:
-			if (actorSkillBase._0024gCA() == SkillFuncType.SkillFuncType_DoubleNonNormal)
+			if (actorSkillBase._0024lCA() == SkillFuncType.SkillFuncType_DoubleNonNormal)
 			{
-				return _0024VaA(m_skillCastPreviews.Values.ToList(), (BattleActorChar battleActorChar) => (int)(long)battleActorChar.GetAttack(), (BattleActorChar battleActorChar) => (int)(long)battleActorChar.GetSpirit());
+				return _0024ZaA(m_skillCastPreviews.Values.ToList(), (BattleActorChar battleActorChar) => (int)(long)battleActorChar.GetAttack(), (BattleActorChar battleActorChar) => (int)(long)battleActorChar.GetSpirit());
 			}
 			break;
 		}
 		return skillCastPreview;
 	}
 
-	private static SkillCastPreview _0024UaA(List<SkillCastPreview> _1, Func<BattleActorChar, int> _1)
+	private static SkillCastPreview _0024YaA(List<SkillCastPreview> p1, Func<BattleActorChar, int> p2)
 	{
 		int num = int.MaxValue;
-		SkillCastPreview result = _1.get_Item(0);
-		foreach (SkillCastPreview item in _1)
+		SkillCastPreview result = p1.get_Item(0);
+		foreach (SkillCastPreview item in p1)
 		{
 			if (item.m_selectGrid == null)
 			{
@@ -3956,7 +4080,7 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 			BattleActorChar battleActorChar = item.m_selectGrid._0024JH();
 			if (battleActorChar != null)
 			{
-				int num2 = _1(battleActorChar);
+				int num2 = p2(battleActorChar);
 				if (num2 < num)
 				{
 					num = num2;
@@ -3967,11 +4091,11 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return result;
 	}
 
-	private static SkillCastPreview _0024vaA(List<SkillCastPreview> _1, Func<BattleActorChar, int> _1)
+	private static SkillCastPreview _0024zaA(List<SkillCastPreview> p1, Func<BattleActorChar, int> p2)
 	{
 		int num = int.MinValue;
-		SkillCastPreview result = _1.get_Item(0);
-		foreach (SkillCastPreview item in _1)
+		SkillCastPreview result = p1.get_Item(0);
+		foreach (SkillCastPreview item in p1)
 		{
 			if (item.m_selectGrid == null)
 			{
@@ -3980,7 +4104,7 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 			BattleActorChar battleActorChar = item.m_selectGrid._0024JH();
 			if (battleActorChar != null)
 			{
-				int num2 = _1(battleActorChar);
+				int num2 = p2(battleActorChar);
 				if (num2 > num)
 				{
 					num = num2;
@@ -3991,12 +4115,12 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return result;
 	}
 
-	private static SkillCastPreview _0024VaA(List<SkillCastPreview> _1, Func<BattleActorChar, int> _1, Func<BattleActorChar, int> _1)
+	private static SkillCastPreview _0024ZaA(List<SkillCastPreview> p1, Func<BattleActorChar, int> p2, Func<BattleActorChar, int> p3)
 	{
 		int num = int.MinValue;
-		SkillCastPreview result = _1.get_Item(0);
+		SkillCastPreview result = p1.get_Item(0);
 		List<SkillCastPreview> list = new List<SkillCastPreview>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
 			if (item.m_selectGrid == null)
 			{
@@ -4005,7 +4129,7 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 			BattleActorChar battleActorChar = item.m_selectGrid._0024JH();
 			if (battleActorChar != null)
 			{
-				int num2 = _1(battleActorChar);
+				int num2 = p2(battleActorChar);
 				if (num2 > num)
 				{
 					num = num2;
@@ -4029,7 +4153,7 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 			BattleActorChar battleActorChar2 = item2.m_selectGrid2._0024JH();
 			if (battleActorChar2 != null)
 			{
-				int num3 = _1(battleActorChar2);
+				int num3 = p3(battleActorChar2);
 				if (num3 > num)
 				{
 					num = num3;
@@ -4040,81 +4164,81 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return result;
 	}
 
-	public bool _0024RaC(BattleGrid _1, ActorSkillBase _1, ref List<SkillCastPreview> _1)
+	public bool CanCastNextTurnSkill(BattleGrid p1, ActorSkillBase p2, ref List<SkillCastPreview> p3)
 	{
-		if (!_0024PN.Contains(_1))
+		if (!_0024vN.Contains(p2))
 		{
-			DebugUtility._0024rdb("CanCastNextTurnSkill skill is invalid");
+			DebugUtility._0024WDb("CanCastNextTurnSkill skill is invalid");
 			return false;
 		}
-		_0024XaA(_1);
-		_1 = _0024EAA(_1._0024XsC(), _1);
-		return _1.Count != 0;
+		_0024BAA(p2);
+		p3 = _0024IAA(p2._0024wtC(), p1);
+		return p3.Count != 0;
 	}
 
-	public bool _0024saC(ActorSkillBase _1)
+	public bool IsPredictSkill(ActorSkillBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			DebugUtility._0024rdb("IsPredictSkill is null");
+			DebugUtility._0024WDb("IsPredictSkill is null");
 			return false;
 		}
-		return _1._0024JCA();
+		return p1._0024OCA();
 	}
 
-	private void _0024waA(SkillCastPreview _1, ActorSkillBase _1)
+	private void _0024aAA(SkillCastPreview p1, ActorSkillBase p2)
 	{
-		BattleActorChar battleActorChar = _1.m_selectGrid._0024JH();
+		BattleActorChar battleActorChar = p1.m_selectGrid._0024JH();
 		int? lockedActorId = null;
 		if (battleActorChar != null)
 		{
-			lockedActorId = battleActorChar._0024AFC();
+			lockedActorId = battleActorChar._0024wgC();
 		}
-		BattleGrid selectGrid = _1.m_selectGrid2;
+		BattleGrid selectGrid = p1.m_selectGrid2;
 		int? lockedActorId2 = null;
 		if (selectGrid != null)
 		{
 			BattleActorChar battleActorChar2 = selectGrid._0024JH();
 			if (battleActorChar2 != null)
 			{
-				lockedActorId2 = battleActorChar2._0024AFC();
+				lockedActorId2 = battleActorChar2._0024wgC();
 			}
 		}
-		_0024qN = new SkillPredictInfo();
-		_0024qN.m_id = _0024taA();
-		_0024qN.m_srcActorId = m_compBasicCtx._0024AFC();
-		_0024qN.m_predictedSkillId = _1.m_skillId;
-		if (_1._0024kCA())
+		_0024VN = new SkillPredictInfo();
+		_0024VN.m_id = _0024xaA();
+		_0024VN.m_srcActorId = m_compBasicCtx._0024wgC();
+		_0024VN.m_predictedSkillId = p1.m_skillId;
+		if (p2._0024pCA())
 		{
-			_0024qN.m_lockedActorId = lockedActorId;
-			_0024qN.m_lockedActorId2 = lockedActorId2;
+			_0024VN.m_lockedActorId = lockedActorId;
+			_0024VN.m_lockedActorId2 = lockedActorId2;
 		}
-		else if (_1._0024KCA())
+		else if (p2._0024PCA())
 		{
-			_0024qN.m_lockedLocation = _1.m_selectGrid._0024DH();
+			_0024VN.m_lockedLocation = p1.m_selectGrid._0024DH();
 			if (selectGrid != null)
 			{
-				_0024qN.m_lockedLocation2 = selectGrid._0024DH();
+				_0024VN.m_lockedLocation2 = selectGrid._0024DH();
 			}
 		}
-		else if (_1._0024lCA())
+		else if (p2._0024qCA())
 		{
-			_0024qN.m_isAll = true;
+			_0024VN.m_isAll = true;
 		}
-		_0024qN.m_castTurn = m_env._0024izC() + _1._0024LCA() + 1;
+		_0024VN.m_castTurn = m_env._0024jad() + p2._0024QCA() + 1;
 	}
 
-	protected void _0024WaA()
+	protected void _0024AAA()
 	{
-		if (_0024oN)
+		if (_0024TN)
 		{
 			return;
 		}
-		_0024oN = true;
+		_0024TN = true;
 		m_stayableGrid2Costs.Clear();
 		m_maxCostStayableGrids.Clear();
 		int num = 0;
-		IEnumerable<KeyValuePair<BattleGrid, int>> enumerable = m_compMoveable._0024wpC();
+		IEnumerable<KeyValuePair<BattleGrid, int>> enumerable = m_compMoveable._0024UqC();
 		if (enumerable == null)
 		{
 			return;
@@ -4135,47 +4259,47 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		}
 	}
 
-	protected void _0024xaA()
+	protected void _0024bAA()
 	{
-		if (_0024ON)
+		if (_0024uN)
 		{
 			return;
 		}
-		_0024ON = true;
+		_0024uN = true;
 		m_stayableGrid2CostsIngoreCost.Clear();
-		foreach (KeyValuePair<BattleGrid, int> item in m_compMoveable._0024WpC())
+		foreach (KeyValuePair<BattleGrid, int> item in m_compMoveable._0024vqC())
 		{
 			m_stayableGridsIngoreCost.Add(item.Key);
 			m_stayableGrid2CostsIngoreCost.Add(item.Key, item.Value);
 		}
 	}
 
-	protected void _0024XaA(ActorSkillBase _1)
+	protected void _0024BAA(ActorSkillBase p1)
 	{
-		if (_1 == null || _0024tN.Contains(_1._0024XsC()))
+		if (p1 == null || _0024YN.Contains(p1._0024wtC()))
 		{
 			return;
 		}
-		_0024tN.Add(_1._0024XsC());
-		_0024WaA();
-		BattleGrid battleGrid = m_owner._0024ssC()._0024SFC();
-		if (_1._0024gCA() == SkillFuncType.SkillFuncType_SummonOnTwoPos || _1._0024gCA() == SkillFuncType.SkillFuncType_SummonFacilitieOnTwoPos)
+		_0024YN.Add(p1._0024wtC());
+		_0024AAA();
+		BattleGrid battleGrid = m_owner._0024QtC()._0024oGC();
+		if (p1._0024lCA() == SkillFuncType.SkillFuncType_SummonOnTwoPos || p1._0024lCA() == SkillFuncType.SkillFuncType_SummonFacilitieOnTwoPos)
 		{
-			_0024yaA(battleGrid, _1);
+			_0024cAA(battleGrid, p1);
 			return;
 		}
 		foreach (BattleGrid stayableGrid in m_stayableGrids)
 		{
-			m_compMoveable._0024cjC(stayableGrid._0024DH());
-			_0024yaA(stayableGrid, _1);
+			m_compMoveable._0024yJC(stayableGrid._0024DH());
+			_0024cAA(stayableGrid, p1);
 		}
-		m_compMoveable._0024cjC(battleGrid._0024DH(), _1: false);
+		m_compMoveable._0024yJC(battleGrid._0024DH(), p2: false);
 	}
 
-	private void _0024yaA(BattleGrid _1, ActorSkillBase _1)
+	private void _0024cAA(BattleGrid p1, ActorSkillBase p2)
 	{
-		List<BattleGridInfo4Select> list = _1._0024jtC(_1);
-		SkillFuncType skillFuncType = _1._0024gCA();
+		List<BattleGridInfo4Select> list = p2._0024juC(p1);
+		SkillFuncType skillFuncType = p2._0024lCA();
 		foreach (BattleGridInfo4Select item in (IEnumerable<BattleGridInfo4Select>)list)
 		{
 			if (item.m_selectable)
@@ -4187,41 +4311,43 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 				case SkillFuncType.SkillFuncType_TeleportFacilitie:
 				case SkillFuncType.SkillFuncType_SummonFacilitieOnTwoPos:
 				case SkillFuncType.SkillFuncType_NorNormalLine:
-					_0024zaA(_1, item.m_battleGrid, _1, _1: false);
+					_0024dAA(p1, item.m_battleGrid, p2, p4: false);
 					break;
 				case SkillFuncType.SkillFuncType_TeleportAndCastDirSkill:
 				case SkillFuncType.SkillFuncType_SelectTargetAndDir:
 				case SkillFuncType.SkillFuncType_DisplaceToFacilitie:
 				case SkillFuncType.SkillFuncType_TeleportAndSummonRush:
-					_0024zaA(_1, item.m_battleGrid, _1, _1: true);
+				case SkillFuncType.SkillFuncType_SelectTargetAndDirWithOtherCharacter:
+				case SkillFuncType.SkillFuncType_DivertBufBetweenTwoSelect:
+					_0024dAA(p1, item.m_battleGrid, p2, p4: true);
 					break;
 				case SkillFuncType.SkillFuncType_AttachBufOnTwoPos:
 				case SkillFuncType.SkillFuncType_DoubleNonNormal:
-					_0024aAA(_1, item.m_battleGrid, _1);
+					_0024eAA(p1, item.m_battleGrid, p2);
 					break;
 				default:
-					_0024YaA(_1, item.m_battleGrid, _1);
+					_0024CAA(p1, item.m_battleGrid, p2);
 					break;
 				}
 			}
 		}
 	}
 
-	private void _0024YaA(BattleGrid _1, BattleGrid _1, ActorSkillBase _1)
+	private void _0024CAA(BattleGrid p1, BattleGrid p2, ActorSkillBase p3)
 	{
-		if (_1 != null && _1._0024JH() != null && !_1._0024JH()._0024wI())
+		if (p2 != null && p2._0024JH() != null && !p2._0024JH()._0024wI())
 		{
 			return;
 		}
-		long num = SkillCastPreview._0024LbA(_1, _1, _1._0024XsC());
-		if (!_0024CAA(num))
+		long p4 = SkillCastPreview._0024PbA(p1, p2, p3._0024wtC());
+		if (!_0024GAA(p4))
 		{
-			BattleActorChar battleActorChar = _1._0024JH();
-			if (battleActorChar != null && !m_compBasicCtx._0024GFC()._0024HiA(battleActorChar._0024FFC()))
+			BattleActorChar battleActorChar = p2._0024JH();
+			if (battleActorChar != null && !m_compBasicCtx._0024cGC()._0024WiA(battleActorChar._0024bGC()))
 			{
 				return;
 			}
-			PreviewEffectableInfo previewEffectableInfo = _0024AAA(_1, _1, _1);
+			PreviewEffectableInfo previewEffectableInfo = _0024EAA(p1, p2, p3);
 			if (!previewEffectableInfo.m_effectableActors.Any())
 			{
 				return;
@@ -4234,7 +4360,7 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 					flag = true;
 					break;
 				}
-				if (m_compBasicCtx._0024GFC()._0024HiA(effectableActor._0024FFC()))
+				if (m_compBasicCtx._0024cGC()._0024WiA(effectableActor._0024bGC()))
 				{
 					flag = true;
 					break;
@@ -4242,92 +4368,92 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 			}
 			if (flag)
 			{
-				bool flag2 = _1._0024MtC(_1, _1);
-				SkillCastPreview skillCastPreview = m_env._0024Mfd();
-				skillCastPreview._0024KbA((BattleActorChar)m_owner, _1, m_stayableGrid2Costs.get_Item(_1), _1, _1._0024XsC(), previewEffectableInfo, flag2);
-				_0024cAA(skillCastPreview);
+				bool p5 = p3._0024MuC(p2, p1);
+				SkillCastPreview skillCastPreview = m_env._0024Ogd();
+				skillCastPreview._0024ObA((BattleActorChar)m_owner, p1, m_stayableGrid2Costs.get_Item(p1), p2, p3._0024wtC(), previewEffectableInfo, p5);
+				_0024gAA(skillCastPreview);
 			}
 		}
 		else
 		{
-			DebugUtility._0024rdb("key duplicate");
+			DebugUtility._0024WDb("key duplicate");
 		}
 	}
 
-	private bool _0024zaA(BattleGrid _1, BattleGrid _1, ActorSkillBase _1, bool _1)
+	private bool _0024dAA(BattleGrid p1, BattleGrid p2, ActorSkillBase p3, bool p4)
 	{
-		if (_1 != null && _1._0024JH() != null && !_1._0024JH()._0024wI())
+		if (p2 != null && p2._0024JH() != null && !p2._0024JH()._0024wI())
 		{
 			return false;
 		}
-		BattleActorChar battleActorChar = _1._0024JH();
-		if (battleActorChar != null && !m_compBasicCtx._0024GFC()._0024HiA(battleActorChar._0024FFC()))
+		BattleActorChar battleActorChar = p2._0024JH();
+		if (battleActorChar != null && !m_compBasicCtx._0024cGC()._0024WiA(battleActorChar._0024bGC()))
 		{
 			return false;
 		}
-		PreviewEffectableInfo _2 = _0024AAA(_1, _1, _1);
-		if (!_2.m_effectableActors.Any())
+		PreviewEffectableInfo p5 = _0024EAA(p1, p2, p3);
+		if (!p5.m_effectableActors.Any())
 		{
 			return false;
 		}
 		bool result = false;
-		bool flag = _1._0024MtC(_1, _1);
-		foreach (BattleGridInfo4Select item in _1._0024VeA(_1))
+		bool p6 = p3._0024MuC(p2, p1);
+		foreach (BattleGridInfo4Select item in p3._0024aEA(p2))
 		{
 			if (!item.m_selectable)
 			{
 				continue;
 			}
 			BattleGrid battleGrid = item.m_battleGrid;
-			long num = SkillCastPreview._0024mbA(_1, _1, battleGrid, _1._0024XsC());
-			if (!_0024CAA(num))
+			long p7 = SkillCastPreview._0024qbA(p1, p2, battleGrid, p3._0024wtC());
+			if (!_0024GAA(p7))
 			{
-				if (_1)
+				if (p4)
 				{
-					_0024ZaA(_1, _1, _1, battleGrid, ref _2);
+					_0024DAA(p3, p1, p2, battleGrid, ref p5);
 				}
-				SkillCastPreview skillCastPreview = m_env._0024Mfd();
-				skillCastPreview._0024lbA((BattleActorChar)m_owner, _1, m_stayableGrid2Costs.get_Item(_1), _1, battleGrid, _1._0024XsC(), _2, flag);
-				_0024cAA(skillCastPreview);
+				SkillCastPreview skillCastPreview = m_env._0024Ogd();
+				skillCastPreview._0024pbA((BattleActorChar)m_owner, p1, m_stayableGrid2Costs.get_Item(p1), p2, battleGrid, p3._0024wtC(), p5, p6);
+				_0024gAA(skillCastPreview);
 				result = true;
 			}
 		}
 		return result;
 	}
 
-	private void _0024ZaA(ActorSkillBase _1, BattleGrid _1, BattleGrid _1, BattleGrid _1, ref PreviewEffectableInfo _1)
+	private void _0024DAA(ActorSkillBase p1, BattleGrid p2, BattleGrid p3, BattleGrid p4, ref PreviewEffectableInfo p5)
 	{
-		List<BattleActorChar> list = _1._0024mtC(_1, _1, _1);
-		if (_1.m_effectableActors.Count > 0)
+		List<BattleActorChar> list = p1._0024muC(p2, p3, p4);
+		if (p5.m_effectableActors.Count > 0)
 		{
-			_1 = new PreviewEffectableInfo();
+			p5 = new PreviewEffectableInfo();
 		}
 		foreach (BattleActorChar item in list)
 		{
 			if (item == null || item._0024wI())
 			{
-				_1.m_effectableActors.Add(item);
+				p5.m_effectableActors.Add(item);
 			}
 		}
 	}
 
-	private void _0024aAA(BattleGrid _1, BattleGrid _1, ActorSkillBase _1)
+	private void _0024eAA(BattleGrid p1, BattleGrid p2, ActorSkillBase p3)
 	{
-		if (!_0024zaA(_1, _1, _1, _1: false))
+		if (!_0024dAA(p1, p2, p3, p4: false))
 		{
-			_0024YaA(_1, _1, _1);
+			_0024CAA(p1, p2, p3);
 		}
 	}
 
-	private PreviewEffectableInfo _0024AAA(BattleGrid _1, BattleGrid _1, ActorSkillBase _1)
+	private PreviewEffectableInfo _0024EAA(BattleGrid p1, BattleGrid p2, ActorSkillBase p3)
 	{
 		PreviewEffectableInfo previewEffectableInfo = null;
-		if (!_1._0024BEA())
+		if (!p3._0024gEA())
 		{
 			foreach (KeyValuePair<long, SkillCastPreview> skillCastPreview in m_skillCastPreviews)
 			{
 				SkillCastPreview value = skillCastPreview.Value;
-				if (value.m_skillId == _1._0024XsC() && value.m_selectGrid == _1 && value.m_stayGrid == _1)
+				if (value.m_skillId == p3._0024wtC() && value.m_selectGrid == p2 && value.m_stayGrid == p1)
 				{
 					previewEffectableInfo = value.m_effectableInfo;
 					break;
@@ -4337,7 +4463,7 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		if (previewEffectableInfo == null)
 		{
 			previewEffectableInfo = new PreviewEffectableInfo();
-			foreach (BattleActorChar item in _1._0024mtC(_1, _1))
+			foreach (BattleActorChar item in p3._0024muC(p1, p2))
 			{
 				if (item == null || item._0024wI())
 				{
@@ -4348,10 +4474,10 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return previewEffectableInfo;
 	}
 
-	private IEnumerable<BattleActorChar> _0024bAA(IEnumerable<SkillCastPreview> _1, Func<BattleActorChar, bool> _1 = null)
+	private IEnumerable<BattleActorChar> _0024fAA(IEnumerable<SkillCastPreview> p1, Func<BattleActorChar, bool> p2 = null)
 	{
 		List<BattleActorChar> list = null;
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
 			foreach (BattleActorChar effectableActor in item.m_effectableInfo.m_effectableActors)
 			{
@@ -4359,7 +4485,7 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 				{
 					list = new List<BattleActorChar>();
 				}
-				if (!list.Contains(effectableActor) && (_1 == null || _1(effectableActor)))
+				if (effectableActor != null && !list.Contains(effectableActor) && (p2 == null || p2(effectableActor)))
 				{
 					list.Add(effectableActor);
 				}
@@ -4372,10 +4498,10 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return EnumerableEmptyRefs.EmptyActorChars;
 	}
 
-	private static List<BattleActorChar> _0024BAA(IEnumerable<SkillCastPreview> _1)
+	private static List<BattleActorChar> _0024FAA(IEnumerable<SkillCastPreview> p1)
 	{
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
 			BattleActorChar battleActorChar = null;
 			battleActorChar = ((!item.m_isSelectSelfAsTarget) ? item.m_selectGrid._0024JH() : item.m_owner);
@@ -4387,34 +4513,34 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	protected void _0024cAA(SkillCastPreview _1)
+	protected void _0024gAA(SkillCastPreview p1)
 	{
-		if (!m_skillCastPreviews.ContainsKey(_1.m_key))
+		if (!m_skillCastPreviews.ContainsKey(p1.m_key))
 		{
-			m_skillCastPreviews.set_Item(_1.m_key, _1);
+			m_skillCastPreviews.set_Item(p1.m_key, p1);
 		}
 	}
 
-	protected bool _0024CAA(long _1)
+	protected bool _0024GAA(long p1)
 	{
-		return m_skillCastPreviews.ContainsKey(_1);
+		return m_skillCastPreviews.ContainsKey(p1);
 	}
 
-	protected SkillCastPreview _0024dAA(long _1)
+	protected SkillCastPreview _0024hAA(long p1)
 	{
-		if (m_skillCastPreviews.TryGetValue(_1, out var value))
+		if (m_skillCastPreviews.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
 		return null;
 	}
 
-	protected List<SkillCastPreview> _0024DAA(int _1)
+	protected List<SkillCastPreview> _0024HAA(int p1)
 	{
 		List<SkillCastPreview> list = null;
 		foreach (KeyValuePair<long, SkillCastPreview> skillCastPreview in m_skillCastPreviews)
 		{
-			if (skillCastPreview.Value.m_skillId == _1)
+			if (skillCastPreview.Value.m_skillId == p1)
 			{
 				if (list == null)
 				{
@@ -4425,17 +4551,17 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		}
 		if (list == null)
 		{
-			return _0024MN;
+			return _0024sN;
 		}
 		return list;
 	}
 
-	protected List<SkillCastPreview> _0024eAA(int _1, BattleGrid _1 = null)
+	protected List<SkillCastPreview> _0024iAA(int p1, BattleGrid p2 = null)
 	{
 		List<SkillCastPreview> list = null;
 		foreach (KeyValuePair<long, SkillCastPreview> skillCastPreview in m_skillCastPreviews)
 		{
-			if (skillCastPreview.Value.m_skillId == _1 && (_1 == null || skillCastPreview.Value.m_stayGrid == _1))
+			if (skillCastPreview.Value.m_skillId == p1 && (p2 == null || skillCastPreview.Value.m_stayGrid == p2))
 			{
 				if (list == null)
 				{
@@ -4446,17 +4572,17 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		}
 		if (list == null)
 		{
-			return _0024MN;
+			return _0024sN;
 		}
 		return list;
 	}
 
-	protected List<SkillCastPreview> _0024EAA(int _1, BattleGrid _1 = null)
+	protected List<SkillCastPreview> _0024IAA(int p1, BattleGrid p2 = null)
 	{
 		List<SkillCastPreview> list = null;
 		foreach (KeyValuePair<long, SkillCastPreview> skillCastPreview in m_skillCastPreviews)
 		{
-			if (skillCastPreview.Value.m_skillId == _1 && (_1 == null || skillCastPreview.Value.m_selectGrid == _1))
+			if (skillCastPreview.Value.m_skillId == p1 && (p2 == null || skillCastPreview.Value.m_selectGrid == p2))
 			{
 				if (list == null)
 				{
@@ -4467,22 +4593,22 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		}
 		if (list == null)
 		{
-			return _0024MN;
+			return _0024sN;
 		}
 		return list;
 	}
 
-	private IEnumerable<long> _0024fAA(IEnumerable<SkillCastPreview> _1, int _1)
+	private IEnumerable<long> _0024jAA(IEnumerable<SkillCastPreview> p1, int p2)
 	{
-		if (!_1.Any())
+		if (!p1.Any())
 		{
 			return EnumerableEmptyRefs.EmptyLongs;
 		}
 		List<long> list = new List<long>();
 		int num = 0;
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
-			int num2 = _0024TZ(item.m_effectableInfo.m_effectableActors, _1);
+			int num2 = _0024XZ(item.m_effectableInfo.m_effectableActors, p2);
 			if (num2 > num)
 			{
 				num = num2;
@@ -4497,20 +4623,20 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private IEnumerable<long> _0024FAA(IEnumerable<SkillCastPreview> _1)
+	private IEnumerable<long> _0024JAA(IEnumerable<SkillCastPreview> p1)
 	{
-		if (!_1.Any())
+		if (!p1.Any())
 		{
 			return EnumerableEmptyRefs.EmptyLongs;
 		}
 		List<long> list = new List<long>();
 		int num = int.MaxValue;
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
 			int num2 = int.MaxValue;
 			foreach (BattleActorChar effectableActor in item.m_effectableInfo.m_effectableActors)
 			{
-				if (effectableActor.GetCurrHp() < num2)
+				if (effectableActor != null && effectableActor.GetCurrHp() < num2)
 				{
 					num2 = effectableActor.GetCurrHp();
 				}
@@ -4529,15 +4655,15 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private IEnumerable<long> _0024gAA(IEnumerable<SkillCastPreview> _1)
+	private IEnumerable<long> _0024kAA(IEnumerable<SkillCastPreview> p1)
 	{
-		if (!_1.Any())
+		if (!p1.Any())
 		{
 			return EnumerableEmptyRefs.EmptyLongs;
 		}
 		int num = 0;
 		List<long> list = new List<long>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
 			int count = item.m_effectableInfo.m_effectableActors.Count;
 			if (count > num)
@@ -4554,17 +4680,17 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private IEnumerable<long> _0024GAA(IEnumerable<SkillCastPreview> _1, ActorSkillBase _1)
+	private IEnumerable<long> _0024KAA(IEnumerable<SkillCastPreview> p1, ActorSkillBase p2)
 	{
-		if (!_1.Any())
+		if (!p1.Any())
 		{
 			return EnumerableEmptyRefs.EmptyLongs;
 		}
 		int num = 0;
 		List<long> list = new List<long>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
-			int num2 = Enumerable.Count(item.m_effectableInfo.m_effectableActors, (BattleActorChar battleActorChar) => ActorSignMultHelper.GetActorSignRestraint(_1._0024HCA(), battleActorChar._0024cFC()) > 0);
+			int num2 = Enumerable.Count(item.m_effectableInfo.m_effectableActors, (BattleActorChar battleActorChar) => battleActorChar != null && ActorSignMultHelper.GetActorSignRestraint(p2._0024MCA(), battleActorChar._0024XgC()) > 0);
 			if (num2 > num)
 			{
 				num = num2;
@@ -4579,17 +4705,17 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	private IEnumerable<long> _0024hAA(IEnumerable<SkillCastPreview> _1, ActorSkillBase _1)
+	private IEnumerable<long> _0024lAA(IEnumerable<SkillCastPreview> p1, ActorSkillBase p2)
 	{
-		if (!_1.Any())
+		if (!p1.Any())
 		{
 			return EnumerableEmptyRefs.EmptyLongs;
 		}
 		int num = int.MaxValue;
 		List<long> list = new List<long>();
-		foreach (SkillCastPreview item in _1)
+		foreach (SkillCastPreview item in p1)
 		{
-			int num2 = Enumerable.Count(item.m_effectableInfo.m_effectableActors, (BattleActorChar battleActorChar) => ActorSignMultHelper.GetActorSignRestraint(_1._0024HCA(), battleActorChar._0024cFC()) > 0);
+			int num2 = Enumerable.Count(item.m_effectableInfo.m_effectableActors, (BattleActorChar battleActorChar) => battleActorChar != null && ActorSignMultHelper.GetActorSignRestraint(p2._0024MCA(), battleActorChar._0024XgC()) > 0);
 			if (num2 < num)
 			{
 				num = num2;
@@ -4604,85 +4730,85 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return list;
 	}
 
-	public int _0024GiC()
+	public int _0024CjC()
 	{
-		return _0024TN;
+		return _0024zN;
 	}
 
-	public void _0024giC(int _1)
+	public void _0024cjC(int p1)
 	{
-		ConfigDataSBSectActorAiTacticInfo configDataSBSectActorAiTacticInfo = ConfigDataLoader.Instance.GetConfigDataSBSectActorAiTacticInfo(_1);
+		ConfigDataSBSectActorAiTacticInfo configDataSBSectActorAiTacticInfo = ConfigDataLoader.Instance.GetConfigDataSBSectActorAiTacticInfo(p1);
 		if (configDataSBSectActorAiTacticInfo != null)
 		{
-			_0024TN = _1;
+			_0024zN = p1;
 			if (configDataSBSectActorAiTacticInfo.BtName != BtName.BtName_Null)
 			{
-				_0024ZHC(configDataSBSectActorAiTacticInfo.BtName);
+				_0024VIC(configDataSBSectActorAiTacticInfo.BtName);
 			}
 			if (configDataSBSectActorAiTacticInfo.AiType != TeamMemberAIType.TeamMemberAIType_Default)
 			{
-				_0024HAA(configDataSBSectActorAiTacticInfo.AiType);
+				_0024LAA(configDataSBSectActorAiTacticInfo.AiType);
 			}
 		}
 	}
 
-	private void _0024HAA(TeamMemberAIType _1)
+	private void _0024LAA(TeamMemberAIType p1)
 	{
-		ConfigDataSBSectActorAiTacticInfo configDataSBSectActorAiTacticInfo = ConfigDataLoader.Instance.GetConfigDataSBSectActorAiTacticInfo(_0024TN);
-		switch (_1)
+		ConfigDataSBSectActorAiTacticInfo configDataSBSectActorAiTacticInfo = ConfigDataLoader.Instance.GetConfigDataSBSectActorAiTacticInfo(_0024zN);
+		switch (p1)
 		{
 		case TeamMemberAIType.TeamMemberAIType_Guard:
 		{
-			Grid2D grid2D = m_compBasicCtx._0024lFC();
-			if (Grid2D._0024Bfb(grid2D, Grid2D.Null) && Grid2D._0024Bfb(grid2D, Grid2D.Zero))
+			Grid2D p3 = m_compBasicCtx._0024GGC();
+			if (Grid2D._0024HFb(p3, Grid2D.Null) && Grid2D._0024HFb(p3, Grid2D.Zero))
 			{
-				int num = ((configDataSBSectActorAiTacticInfo.AiTypeParam.Count > 0) ? configDataSBSectActorAiTacticInfo.AiTypeParam.get_Item(0) : 0);
-				_0024CZ(grid2D.X, grid2D.Y, (int)m_compBasicCtx._0024gFC(), num);
+				int p2 = ((configDataSBSectActorAiTacticInfo.AiTypeParam.Count > 0) ? configDataSBSectActorAiTacticInfo.AiTypeParam.get_Item(0) : 0);
+				_0024GZ(p3.X, p3.Y, (int)m_compBasicCtx._0024BGC(), p2);
 			}
 			break;
 		}
 		case TeamMemberAIType.TeamMemberAIType_Turret:
 		{
-			int num = ((configDataSBSectActorAiTacticInfo.AiTypeParam.Count > 0) ? configDataSBSectActorAiTacticInfo.AiTypeParam.get_Item(0) : 0);
-			_0024BiC((int)m_compBasicCtx._0024gFC(), num);
+			int p2 = ((configDataSBSectActorAiTacticInfo.AiTypeParam.Count > 0) ? configDataSBSectActorAiTacticInfo.AiTypeParam.get_Item(0) : 0);
+			_0024XIC((int)m_compBasicCtx._0024BGC(), p2);
 			break;
 		}
 		case TeamMemberAIType.TeamMemberAIType_Dependent:
 		{
-			int num = ((configDataSBSectActorAiTacticInfo.AiTypeParam.Count > 0) ? configDataSBSectActorAiTacticInfo.AiTypeParam.get_Item(0) : 0);
-			_0024EiC((int)m_compBasicCtx._0024gFC(), num);
+			int p2 = ((configDataSBSectActorAiTacticInfo.AiTypeParam.Count > 0) ? configDataSBSectActorAiTacticInfo.AiTypeParam.get_Item(0) : 0);
+			_0024AjC((int)m_compBasicCtx._0024BGC(), p2);
 			break;
 		}
 		default:
-			DebugUtility._0024rdb("BattleActorCompAI.ChangeAiTypeByTactic not support. aiTacticId:{0} type:{1} actorId:{2} charId:{3}", _0024TN, _1, m_compBasicCtx._0024AFC(), m_compBasicCommon._0024MIC());
+			DebugUtility._0024WDb("BattleActorCompAI.ChangeAiTypeByTactic not support. aiTacticId:{0} type:{1} actorId:{2} charId:{3}", _0024zN, p1, m_compBasicCtx._0024wgC(), m_compBasicCommon._0024IJC());
 			break;
 		}
 	}
 
-	private BattleGrid _0024iAA(IEnumerable<BattleGrid> _1)
+	private BattleGrid _0024mAA(IEnumerable<BattleGrid> p1)
 	{
-		return _0024IAA(_1, (BattleActorBase battleActorBase, BattleActorBase battleActorBase2) =>
+		return _0024MAA(p1, (BattleActorBase battleActorBase, BattleActorBase battleActorBase2) =>
 		{
 			if (battleActorBase == null || battleActorBase2 == null)
 			{
 				return false;
 			}
-			return battleActorBase != battleActorBase2 && BattleTeamTypeRelationship._0024HyA(battleActorBase._0024gFC(), battleActorBase2._0024gFC());
+			return battleActorBase != battleActorBase2 && BattleTeamTypeRelationship._0024BYA(battleActorBase._0024BGC(), battleActorBase2._0024BGC());
 		});
 	}
 
-	private BattleGrid _0024IAA(IEnumerable<BattleGrid> _1, Func<BattleActorBase, BattleActorBase, bool> _1)
+	private BattleGrid _0024MAA(IEnumerable<BattleGrid> p1, Func<BattleActorBase, BattleActorBase, bool> p2)
 	{
 		BattleGrid result = null;
 		int num = int.MaxValue;
-		foreach (BattleActorChar item in m_env._0024qUC())
+		foreach (BattleActorChar item in m_env._0024QVC())
 		{
-			if (item._0024wI() && !BattleTeamTypeRelationship._0024GyA(item) && _1((BattleActorBase)m_owner, item))
+			if (item._0024wI() && !BattleTeamTypeRelationship._0024AYA(item) && p2((BattleActorBase)m_owner, item))
 			{
-				BattleGrid battleGrid = _0024jAA(_1, item._0024SFC(), out var _2);
-				if (_2 < num)
+				BattleGrid battleGrid = _0024nAA(p1, item._0024oGC(), out var p3);
+				if (p3 < num)
 				{
-					num = _2;
+					num = p3;
 					result = battleGrid;
 				}
 			}
@@ -4690,35 +4816,35 @@ public class BattleActorCompAI : BattleActorCompBase, IBattleActorCompAI, IBattl
 		return result;
 	}
 
-	private BattleGrid _0024jAA(IEnumerable<BattleGrid> _1, BattleGrid _1, out int _1)
+	private BattleGrid _0024nAA(IEnumerable<BattleGrid> p1, BattleGrid p2, out int p3)
 	{
-		BattleGrid battleGrid = _0024BN._0024SFC();
-		_1 = int.MaxValue;
+		BattleGrid battleGrid = _0024hN._0024oGC();
+		p3 = int.MaxValue;
 		BattleGrid result = null;
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p1)
 		{
-			m_compMoveable._0024cjC(item._0024DH());
-			m_compMoveable._0024ypC(item._0024DH(), _1._0024DH(), out var _2);
-			if (_1 > _2)
+			m_compMoveable._0024yJC(item._0024DH());
+			m_compMoveable._0024WqC(item._0024DH(), p2._0024DH(), out var p4);
+			if (p3 > p4)
 			{
-				_1 = _2;
+				p3 = p4;
 				result = item;
 			}
 		}
-		m_compMoveable._0024cjC(battleGrid._0024DH(), _1: false);
+		m_compMoveable._0024yJC(battleGrid._0024DH(), p2: false);
 		return result;
 	}
 
-	private bool _0024JAA(BattleActorBase _1, BattleActorBase _1)
+	private bool _0024NAA(BattleActorBase p1, BattleActorBase p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return false;
 		}
-		if (_1 == _1)
+		if (p1 == p2)
 		{
 			return false;
 		}
-		return BattleTeamTypeRelationship._0024HyA(_1._0024gFC(), _1._0024gFC());
+		return BattleTeamTypeRelationship._0024BYA(p1._0024BGC(), p2._0024BGC());
 	}
 }
